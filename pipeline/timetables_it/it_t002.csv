@@ -1,0 +1,46 @@
+# Illinois Terminal Railroad, Table 2, Springfield, Decatur, Champaign, Urbana and Danville (Official Guide, May 1948; table dated April 20, 1945; Brendan's image,
+# 29 Nov 2026; scan in the private repo, scans/og1948_it/it_2.png). CENTRAL STANDARD TIME. Miles as printed from Springfield. All trains daily (*); f stops only on signal.
+# All trains Loc. (Local); the stars over Nos. 74, 72, 70, 75, 77, 79 mark regularly assigned air-conditioned cars. Champaign printed twice (arr. / lve.), the same time
+# for all but No. 71 (entered once). No. 71 at Decatur: a square, connects at North Junction, Decatur, with No. 40 (Table 3).
+#train col=No78 num=78 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 78 (Local), daily: Springfield 8.30p to Danville 12.05a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No76 num=76 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 76 (Local), daily: Springfield 4.05p to Danville 7.50p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No74 num=74 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 74 (Local), daily: Springfield 1.00p to Danville 4.35p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No72 num=72 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 72 (Local), daily: Springfield 10.00a to Danville 1.30p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No70 num=70 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 70 (Local), daily: Springfield 7.30a to Danville 11.00a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No68 num=68 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 68 (Local), daily: Champaign 5.55a to Danville 7.00a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No66 num=66 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 66 (Local), daily: Springfield 1.30a to Champaign 3.45a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No69 num=69 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 69 (Local), daily: Champaign 1.50a to Springfield 4.00a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No71 num=71 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 71 (Local), daily: Danville 4.30a to Springfield 8.35a (connects at North Junction, Decatur, with No. 40 for Clinton, Bloomington and Peoria) (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No73 num=73 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 73 (Local), daily: Danville 7.20a to Springfield 10.50a (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No75 num=75 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 75 (Local), daily: Danville 11.20a to Springfield 2.55p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No77 num=77 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 77 (Local), daily: Danville 2.25p to Springfield 5.55p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No79 num=79 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 79 (Local), daily: Danville 5.30p to Springfield 9.00p (Official Guide, May 1948; table dated April 20, 1945)."
+#train col=No81 num=81 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 81 (Local), daily: Danville 9.00p to Champaign 10.05p (Official Guide, May 1948; table dated April 20, 1945)."
+mile,station,principal,prov,tz,No78,No76,No74,No72,No70,No68,No66,No69,No71,No73,No75,No77,No79,No81
+0,"Springfield, Ill.",1,IL,C,lv 8.30p,lv 4.05p,lv 1.00p,lv 10.00a,lv 7.30a,,lv 1.30a,ar 4.00a,ar 8.35a,ar 10.50a,ar 2.55p,ar 5.55p,ar 9.00p,
+5.6,"Riverton, Ill.",0,IL,C,8.42p,4.17p,1.12p,10.12a,7.42a,,f1.40a,f3.49a,8.22a,10.37a,2.42p,5.42p,8.47p,
+10.4,"Dawson, Ill.",0,IL,C,f8.50p,f4.25p,f1.19p,f10.19a,f7.49a,,f1.47a,f3.42a,f8.14a,f10.30a,f2.35p,f5.33p,f8.38p,
+13.0,"Buffalo, Ill.",0,IL,C,8.54p,4.30p,1.24p,10.24a,7.54a,,f1.50a,f3.38a,8.10a,10.26a,2.30p,5.30p,8.35p,
+16.2,"Lanesville, Ill.",0,IL,C,f8.58p,f4.34p,f1.29p,f10.29a,f7.59a,,f1.54a,f3.34a,f8.06a,f10.20a,f2.26p,f5.26p,f8.31p,
+21.8,"Illiopolis, Ill.",0,IL,C,9.06p,4.43p,1.35p,10.35a,8.06a,,f2.00a,f3.28a,7.58a,10.13a,2.18p,5.18p,8.23p,
+25.8,"Niantic, Ill.",0,IL,C,f9.10p,f4.50p,f1.40p,f10.40a,f8.12a,,f2.04a,f3.23a,f7.53a,f10.08a,f2.13p,f5.14p,f8.19p,
+30.3,"Harristown, Ill.",0,IL,C,f9.19p,f4.58p,f1.48p,f10.48a,f8.19a,,f2.09a,f3.18a,f7.46a,f10.01a,f2.06p,f5.06p,f8.11p,
+37.1,"Decatur, Ill.",1,IL,C,9.33p,5.13p,2.03p,11.03a,8.33a,,2.30a,3.07a,7.35a,9.50a,1.52p,4.55p,8.00p,
+47.5,"Oakley, Ill.",0,IL,C,f9.52p,f5.34p,f2.22p,f11.21a,f8.51a,,f2.47a,f2.47a,f7.09a,f9.25a,f1.27p,f4.32p,f7.39p,
+51.6,"Cerro Gordo, Ill.",0,IL,C,9.57p,5.40p,2.28p,11.26a,8.57a,,f2.51a,f2.42a,7.04a,9.20a,1.22p,4.27p,7.34p,
+55.8,"Milmine, Ill.",0,IL,C,f10.04p,f5.47p,f2.35p,f11.32a,f9.03a,,f2.57a,f2.35a,f6.57a,f9.13a,f1.15p,f4.20p,f7.27p,
+60.2,"Bement, Ill.",0,IL,C,10.11p,5.54p,2.42p,11.39a,9.10a,,f3.04a,f2.29a,6.49a,9.05a,1.07p,4.12p,7.20p,
+67.2,"Monticello, Ill.",1,IL,C,10.21p,6.04p,2.52p,11.49a,9.20a,,3.14a,2.19a,6.36a,8.55a,12.57p,4.02p,7.09p,
+73.0,"White Heath, Ill.",0,IL,C,f10.30p,f6.15p,f3.01p,f11.58a,f9.30a,,f3.23a,f2.12a,f6.28a,f8.47a,f12.48p,f3.53p,f7.00p,
+78.1,"Seymour, Ill.",0,IL,C,f10.38p,f6.23p,f3.09p,f12.06p,f9.38a,,f3.30a,f2.06a,f6.21a,f8.40a,f12.41p,f3.46p,f6.53p,
+80.6,"Bondville, Ill.",0,IL,C,f10.43p,f6.28p,f3.14p,f12.11p,f9.42a,,f3.34a,f2.02a,f6.16a,f8.35a,f12.36p,f3.41p,f6.48p,
+88.0,"Champaign, Ill.",1,IL,C,10.55p,6.40p,3.28p,12.23p,9.54a,lv 5.55a,ar 3.45a,lv 1.50a,ar 5.40a / lv 6.05a,8.22a,12.23p,3.28p,6.36p,ar 10.05p
+90.1,"Urbana, Ill.",1,IL,C,11.02p,6.47p,3.33p,12.28p,9.59a,6.00a,,,5.31a,8.17a,12.17p,3.22p,6.30p,9.58p
+98.9,"St. Joseph, Ill.",0,IL,C,f11.21p,7.06p,3.49p,12.46p,10.16a,6.17a,,,f5.14a,8.01a,12.01p,3.06p,6.13p,9.41p
+100.4,"Glover, Ill.",0,IL,C,f11.24p,f7.09p,f3.52p,f12.50p,f10.19a,f6.20a,,,f5.11a,f7.58a,f11.58a,f3.03p,f6.10p,f9.38p
+103.5,"Ogden, Ill.",0,IL,C,f11.29p,f7.14p,f3.57p,f12.54p,f10.24a,f6.25a,,,f5.06a,f7.53a,f11.53a,f2.58p,f6.05p,f9.33p
+107.5,"Fithian, Ill.",0,IL,C,f11.36p,f7.21p,f4.04p,f1.02p,f10.31a,f6.32a,,,f4.57a,f7.44a,f11.44a,f2.49p,f5.56p,f9.24p
+109.4,"Muncie, Ill.",0,IL,C,f11.38p,f7.23p,f4.06p,f1.04p,f10.33a,f6.34a,,,f4.55a,f7.42a,f11.42a,f2.46p,f5.53p,f9.21p
+111.4,"Bronson, Ill.",0,IL,C,f11.42p,f7.27p,f4.10p,f1.07p,f10.37a,f6.37a,,,f4.51a,f7.38a,f11.38a,f2.43p,f5.49p,f9.18p
+113.0,"Oakwood, Ill.",0,IL,C,f11.45p,f7.30p,f4.13p,f1.10p,f10.40a,f6.40a,,,f4.48a,f7.36a,f11.36a,f2.41p,f5.47p,f9.16p
+121.4,"Danville, Ill.",1,IL,C,ar 12.05a,ar 7.50p,ar 4.35p,ar 1.30p,ar 11.00a,ar 7.00a,,,lv 4.30a,lv 7.20a,lv 11.20a,lv 2.25p,lv 5.30p,lv 9.00p

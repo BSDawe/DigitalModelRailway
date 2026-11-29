@@ -1,0 +1,33 @@
+# Illinois Terminal Railroad, Table 3, Peoria, Bloomington, Clinton, Decatur (Official Guide, May 1948; table dated April 27, 1941; Brendan's image, 29 Nov 2026; scan in the
+# private repo, scans/og1948_it/it_3.png). CENTRAL STANDARD TIME. Miles as printed from Peoria. All trains daily (*) and Loc. (Local); f stops only on signal.
+# Mackinaw Jn. printed twice (arr. / lve., the same times) and Bloomington twice (arr. / lve.). The Springfield - Mackinaw Junction connecting rows are Table 1's trains
+# (Nos. 96, 94, 92 ...) and are left to Table 1. No. 103 at Peoria: printed *10.15 (a mark before the figure read as part of the daily sign).
+#train col=No105 num=105 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 105 (Local), daily: Peoria 9.15p to Decatur 11.45p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No45 num=45 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 45 (Local), daily: Peoria 5.15p to Decatur 7.50p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No43 num=43 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 43 (Local), daily: Peoria 1.50p to Decatur 4.25p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No103 num=103 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 103 (Local), daily: Peoria 10.15a to Decatur 12.55p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No41 num=41 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 41 (Local), daily: Peoria 7.15a to Decatur 9.48a (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No39 num=39 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 39 (Local), daily: Peoria 12.05a to Decatur 2.25a (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No38 num=38 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 38 (Local), daily: Decatur 4.20a to Peoria 6.55a (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No40 num=40 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 40 (Local), daily: Decatur 7.20a to Peoria 9.55a (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No102 num=102 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 102 (Local), daily: Decatur 10.30a to Peoria 1.05p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No42 num=42 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 42 (Local), daily: Decatur 2.05p to Peoria 4.50p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No44 num=44 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 44 (Local), daily: Decatur 5.15p to Peoria 7.55p (Official Guide, May 1948; table dated April 27, 1941)."
+#train col=No104 num=104 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 104 (Local), daily: Decatur 8.50p to Peoria 11.25p (Official Guide, May 1948; table dated April 27, 1941)."
+mile,station,principal,prov,tz,No105,No45,No43,No103,No41,No39,No38,No40,No102,No42,No44,No104
+0,"Peoria, Ill.",1,IL,C,lv 9.15p,lv 5.15p,lv 1.50p,lv 10.15a,lv 7.15a,lv 12.05a,ar 6.55a,ar 9.55a,ar 1.05p,ar 4.50p,ar 7.55p,ar 11.25p
+9.1,"Morton, Ill.",0,IL,C,9.35p,5.35p,2.09p,10.35a,7.35a,12.24a,6.30a,9.34a,12.43p,4.22p,7.34p,11.04p
+14.2,"Allentown, Ill.",0,IL,C,f9.42p,f5.42p,f2.16p,f10.43a,f7.41a,f12.31a,f6.20a,f9.26a,f12.35p,f4.14p,f7.25p,f10.56p
+16.0,"Mackinaw Junction, Ill.",1,IL,C,9.46p,5.46p,2.20p,10.48a,7.45a,12.35a,6.16a,9.22a,12.30p,4.10p,7.21p,10.52p
+16.7,"Mackinaw, Ill.",0,IL,C,9.49p,5.48p,2.22p,10.52a,7.47a,12.37a,6.12a,9.20a,12.28p,4.07p,7.19p,10.49p
+20.5,"Lilly, Ill.",0,IL,C,f9.54p,f5.54p,f2.27p,f10.58a,f7.53a,f12.43a,f6.05a,f9.14a,f12.23p,f4.01p,f7.13p,f10.43p
+26.4,"Danvers, Ill.",0,IL,C,10.02p,6.02p,2.34p,11.06a,8.01a,12.50a,5.56a,9.06a,12.15p,3.51p,7.05p,10.36p
+37.0,"Bloomington, Ill.",1,IL,C,10.30p,6.25p,ar 3.00p / lv 3.02p,11.30a,8.25a,ar 1.07a / lv 1.16a,ar 5.26a / lv 5.35a,ar 8.42a / lv 8.45a,ar 11.50a / lv 11.55a,ar 3.26p / lv 3.30p,ar 6.42p / lv 6.45p,ar 10.04p / lv 10.13p
+44.9,"Randolph, Ill.",0,IL,C,f10.45p,f6.45p,f3.20p,f11.49a,f8.44a,f1.28a,f5.15a,f8.24a,f11.30a,f3.10p,f6.24p,f9.48p
+49.1,"Heyworth, Ill.",0,IL,C,f10.50p,6.51p,3.26p,11.55a,8.50a,f1.34a,f5.10a,8.19a,11.24a,3.04p,6.18p,f9.43p
+55.6,"Wapella, Ill.",0,IL,C,f10.59p,7.02p,3.37p,12.05p,9.00a,f1.43a,f5.01a,8.08a,11.14a,2.54p,6.06p,f9.33p
+60.4,"Clinton, Ill.",1,IL,C,11.08p,7.13p,3.47p,12.15p,9.10a,1.52a,4.52a,7.58a,11.04a,2.44p,5.55p,9.24p
+68.6,"Maroa, Ill.",0,IL,C,f11.21p,7.26p,4.01p,12.28p,9.23a,f2.03a,f4.41a,7.44a,10.51a,2.30p,5.41p,f9.12p
+72.6,"Emery, Ill.",0,IL,C,f11.27p,f7.32p,f4.07p,f12.35p,f9.30a,f2.08a,f4.35a,f7.37a,f10.45a,f2.23p,f5.33p,f9.06p
+74.9,"Forsyth, Ill.",0,IL,C,f11.33p,f7.38p,f4.12p,f12.39p,f9.34a,f2.12a,f4.31a,f7.32a,f10.41a,f2.18p,f5.28p,f9.01p
+82.3,"Decatur, Ill.",1,IL,C,ar 11.45p,ar 7.50p,ar 4.25p,ar 12.55p,ar 9.48a,ar 2.25a,lv 4.20a,lv 7.20a,lv 10.30a,lv 2.05p,lv 5.15p,lv 8.50p

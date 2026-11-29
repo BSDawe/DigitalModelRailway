@@ -721,6 +721,20 @@
     "traces/fddm/fddm.geojson",
     "timetables_fddm/fddm_t001.csv"
    ]
+  },
+  {
+   "name": "it_build",
+   "script": "it_build.py",
+   "inputs": [
+    "it_lines.py",
+    "traces/it/it_kml.geojson",
+    "traces/it/it_brendan.geojson",
+    "timetables_it/it_t001.csv",
+    "timetables_it/it_t002.csv",
+    "timetables_it/it_t003.csv",
+    "timetables_it/it_t004.csv",
+    "timetables_it/itsd_t005.csv"
+   ]
   }
  ]
 }

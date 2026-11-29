@@ -1,0 +1,51 @@
+# Illinois Terminal Railroad, Table 1, Peoria, Springfield, Carlinville, Staunton and St. Louis (Official Guide, May 1948; table dated September 28, 1947; Brendan's image,
+# 29 Nov 2026; scan in the private repo, scans/og1948_it/it_1.png). CENTRAL STANDARD TIME. Miles as printed from Peoria. All trains daily (*). f stops only on signal;
+# b (No. 91: Mindale, Union, Elkhart, Williamsville: stops on signal to discharge passengers from Peoria, Morton and points east of Mackinaw Junction) entered as f.
+# Springfield printed twice (arr. / lve.). The star over Nos. 89 ... 98 marks regularly assigned air-conditioned cars, not limited trains: names are Local / Limited as printed
+# (Loc. / Ltd.; Brendan, 29 Nov 2026), and The Capitol Limited (Nos. 97 and 96) and The Illini Limited (Nos. 93 and 92) from the names printed down the columns.
+# The Bloomington - Mackinaw Junction connecting rows are Table 3's trains (Nos. 104, 44, 43 ...) and are left to Table 3.
+# An electric interurban (the cars reach the city stations over the street railways).
+#train col=No89 num=89 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 89 (Local), daily: Peoria 11.45p to St. Louis 7.45a (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No99 num=99 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 99 (Local), daily: Peoria 7.10p to St. Louis 11.55p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No97 num=97 dir=down days=daily kind=passenger name="The Capitol Limited" note="Illinois Terminal No. 97 (The Capitol Limited), daily: Peoria 4.30p to St. Louis 9.10p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No95 num=95 dir=down days=daily kind=passenger name="Limited" note="Illinois Terminal No. 95 (Limited), daily: Peoria 1.30p to St. Louis 6.00p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No93 num=93 dir=down days=daily kind=passenger name="The Illini Limited" note="Illinois Terminal No. 93 (The Illini Limited), daily: Peoria 11.00a to St. Louis 3.25p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No91 num=91 dir=down days=daily kind=passenger name="Limited" note="Illinois Terminal No. 91 (Limited), daily: Peoria 7.40a to St. Louis 11.40a (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No31 num=31 dir=down days=daily kind=passenger name="Local" note="Illinois Terminal No. 31 (Local), daily: Springfield 7.40a to St. Louis 10.50a (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No90 num=90 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 90 (Local), daily: St. Louis 4.10a to Peoria 9.25a (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No92 num=92 dir=up days=daily kind=passenger name="The Illini Limited" note="Illinois Terminal No. 92 (The Illini Limited), daily: St. Louis 8.50a to Peoria 1.15p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No94 num=94 dir=up days=daily kind=passenger name="Limited" note="Illinois Terminal No. 94 (Limited), daily: St. Louis 1.10p to Peoria 5.40p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No96 num=96 dir=up days=daily kind=passenger name="The Capitol Limited" note="Illinois Terminal No. 96 (The Capitol Limited), daily: St. Louis 4.30p to Peoria 8.45p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No30 num=30 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 30 (Local), daily: St. Louis 5.35p to Springfield 8.25p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No98 num=98 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 98 (Local), daily: St. Louis 6.45p to Peoria 11.40p (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=No88 num=88 dir=up days=daily kind=passenger name="Local" note="Illinois Terminal No. 88 (Local), daily: St. Louis 11.55p to Peoria 5.30a (Official Guide, May 1948; table dated September 28, 1947)."
+mile,station,principal,prov,tz,No89,No99,No97,No95,No93,No91,No31,No90,No92,No94,No96,No30,No98,No88
+0,"Peoria, Ill.",1,IL,C,lv 11.45p,lv 7.10p,lv 4.30p,lv 1.30p,lv 11.00a,lv 7.40a,,ar 9.25a,ar 1.15p,ar 5.40p,ar 8.45p,,ar 11.40p,ar 5.30a
+9.1,"Morton, Ill.",0,IL,C,12.04a,7.30p,4.48p,1.48p,11.18a,7.56a,,9.06a,12.56p,5.20p,8.27p,,11.17p,5.11a
+14.2,"Allentown, Ill.",0,IL,C,f12.11a,f7.36p,f4.54p,,,,,f8.59a,,,,,f11.09p,f5.04a
+16.0,"Mackinaw Junction, Ill.",1,IL,C,12.15a,7.40p,4.58p,1.58p,11.28a,8.06a,,8.55a,12.46p,5.09p,8.18p,,11.05p,5.00a
+23.9,"Mindale, Ill.",0,IL,C,f12.25a,f7.52p,f5.09p,f2.07p,f11.37a,f8.15a,,f8.43a,f12.36p,f4.58p,f8.09p,,f10.54p,f4.47a
+33.5,"Union, Ill.",0,IL,C,f12.37a,f8.07p,f5.21p,f2.18p,f11.46a,f8.23a,,f8.32a,f12.27p,f4.47p,f7.59p,,f10.42p,f4.35a
+43.4,"Lincoln, Ill.",1,IL,C,12.50a,8.20p,5.34p,2.31p,11.59a,8.34a,,8.14a,12.14p,4.33p,7.46p,,10.27p,4.20a
+50.5,"Broadwell, Ill.",0,IL,C,f1.01a,f8.31p,f5.45p,f2.41p,f12.13p,,,f8.02a,f12.04p,f4.23p,,,f10.15p,f4.10a
+54.2,"Elkhart, Ill.",0,IL,C,f1.05a,f8.36p,f5.50p,f2.47p,f12.18p,f8.48a,,7.57a,f11.59a,f4.18p,f7.31p,,f10.09p,f4.02a
+60.0,"Williamsville, Ill.",0,IL,C,f1.13a,f8.44p,f5.58p,f2.55p,f12.25p,f8.55a,,7.47a,f11.51a,f4.10p,f7.23p,,f9.58p,f3.51a
+65.1,"Sherman, Ill.",0,IL,C,f1.19a,f8.49p,,,,,,f7.41a,,f4.04p,,,f9.51p,f3.44a
+71.7,"Springfield, Ill.",1,IL,C,ar 1.30a / lv 4.20a,ar 9.01p / lv 9.05p,ar 6.13p / lv 6.16p,ar 3.11p / lv 3.14p,ar 12.42p / lv 12.45p,ar 9.12a / lv 9.15a,lv 7.40a,ar 7.27a / lv 7.30a,ar 11.32a / lv 11.35a,ar 3.52p / lv 3.55p,ar 7.04p / lv 7.07p,ar 8.25p,ar 9.35p / lv 9.40p,ar 3.18a / lv 3.30a
+75.1,"Harvard Park, Ill.",0,IL,C,4.31a,9.16p,6.29p,3.25p,12.56p,9.25a,7.51a,7.15a,11.20a,3.40p,6.52p,8.13p,9.22p,3.07a
+82.9,"Chatham, Ill.",0,IL,C,f4.42a,f9.28p,f6.41p,f3.38p,f1.06p,,f8.02a,7.04a,f11.09a,f3.29p,,f8.02p,f9.09p,f2.54a
+88.9,"Auburn, Ill.",0,IL,C,f4.51a,f9.37p,f6.50p,f3.47p,f1.14p,f9.40a,8.09a,6.54a,f11.02a,3.21p,f6.34p,7.54p,f9.01p,f2.45a
+93.3,"Thayer, Ill.",0,IL,C,f4.56a,f9.40p,f6.53p,f3.50p,f1.17p,,f8.12a,f6.46a,f10.56a,f3.14p,,f7.47p,f8.54p,f2.38a
+95.9,"Virden, Ill.",0,IL,C,5.02a,9.47p,7.00p,3.58p,1.24p,9.49a,8.21a,6.43a,10.53a,3.11p,6.24p,7.44p,8.51p,2.34a
+99.7,"Girard, Ill.",0,IL,C,f5.10a,9.53p,7.05p,4.05p,1.30p,9.54a,8.29a,6.37a,10.46a,3.04p,6.18p,7.37p,8.44p,2.27a
+103.5,"Nilwood, Ill.",0,IL,C,f5.17a,f9.59p,f7.11p,f4.10p,f1.35p,,8.35a,6.31a,f10.40a,f2.59p,,f7.31p,f8.38p,f2.20a
+112.7,"Carlinville, Ill.",1,IL,C,5.33a,10.14p,7.27p,4.22p,1.49p,10.10a,8.49a,6.18a,10.29a,2.48p,6.03p,7.16p,8.27p,2.00a
+124.9,"Gillespie, Ill.",0,IL,C,5.56a,10.33p,7.46p,4.40p,2.06p,10.26a,9.12a,5.56a,10.08a,2.30p,5.47p,6.58p,8.11p,1.35a
+127.2,"Benld, Ill.",0,IL,C,f6.02a,f10.38p,f7.51p,f4.45p,f2.10p,f10.30a,9.17a,5.47a,f10.03a,f2.25p,f5.42p,f6.53p,f8.06p,f1.29a
+128.2,"Sawyerville, Ill.",0,IL,C,f6.06a,f10.40p,f7.53p,f4.47p,f2.13p,,f9.20a,f5.43a,f10.01a,f2.23p,,f6.50p,f8.03p,f1.26a
+133.1,"Staunton, Ill.",1,IL,C,6.17a,10.48p,8.01p,4.55p,2.21p,10.38a,9.33a,5.34a,9.53a,2.14p,5.33p,6.42p,7.53p,1.16a
+139.3,"Worden, Ill.",0,IL,C,f6.29a,f10.57p,f8.12p,f5.03p,f2.29p,,9.48a,5.19a,f9.43a,f2.03p,,f6.31p,f7.42p,f1.03a
+142.5,"Hamel, Ill.",0,IL,C,f6.35a,f11.02p,f8.17p,f5.08p,f2.34p,,f9.54a,f5.13a,f9.38a,f1.58p,,f6.26p,f7.37p,f12.56a
+151.5,"Edwardsville, Ill.",1,IL,C,6.54a,11.14p,8.29p,5.22p,2.46p,11.02a,10.07a,4.56a,9.26a,1.46p,5.06p,6.13p,7.24p,12.42a
+164.6,"Granite City, Ill.",1,IL,C,7.18a,11.34p,8.48p,5.40p,3.05p,11.21a,10.30a,4.30a,9.08a,1.28p,4.48p,5.53p,7.03p,12.15a
+171.9,"St. Louis, Mo.",1,MO,C,ar 7.45a,ar 11.55p,ar 9.10p,ar 6.00p,ar 3.25p,ar 11.40a,ar 10.50a,lv 4.10a,lv 8.50a,lv 1.10p,lv 4.30p,lv 5.35p,lv 6.45p,lv 11.55p

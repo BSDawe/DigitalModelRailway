@@ -2,20 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 27 November 2026 (Version 249).
+Last updated 29 November 2026 (Version 250).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Illinois Terminal (Brendan, 29 Nov 2026): Official Guide Tables 1 - 5 (Peoria / Bloomington - Springfield - St. Louis; Springfield - Decatur - Champaign - Danville; Peoria -
-  Bloomington - Clinton - Decatur; St. Louis - Alton; Alton & Eastern rail motor bus Alton - Grafton) and Illinois_Traction.kml (private repo traces/msrails/: the IT and Illinois
-  electric railways, urban terminals as polygons; the IT reached city centres over local streetcar lines). NOT BUILT. Terminal polygons found: Peoria (Station), Springfield
-  (Passenger Depot), Decatur, Bloomington, Clinton, Lincoln, Carlinville, Staunton, Champaign and Urbana (U&C stations). Still wanted: Grafton and the track Alton - Elsah - Grafton (none in the file). Received (traces/it/it_brendan.geojson, 29 Nov 2026): St. Louis,
-  the Midwest Terminal, and its approach track; Granite City; Edwardsville (estimated: the belt line after 1937); Alton; Danville; Mackinaw Junction (the wye). Grafton to follow.
-  Sources: all tables from the Official Guide, May 1948 (table dates as printed). Train names (Brendan, 29 Nov 2026): "Local" and "Limited" where the heading says Loc. / Ltd.
-  and no more specific name is printed (The Capitol Limited, The Illini Limited keep theirs).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
@@ -337,6 +330,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 250 (29 Nov 2026)
+- The Illinois Terminal, Tables 1 - 5 (with Brendan's terminal points and the Grafton steam-division track). Open: colour (Claude's pick); Table 4 and 5 times other than
+  departures are Claude's estimates; most stations by printed mileage; Edwardsville at Brendan's estimated belt-line point; the Bloomington - Mackinaw Jn. and Springfield -
+  Mackinaw Jn. connecting rows built once (from Tables 3 and 1); Auburn - Thayer (4.4 mi in 3 min) and Mindale - Union run as printed.
 ### Done in Version 249 (28 Nov 2026)
 - FDDM&S into Des Moines on Brendan's piece.
 ### Done in Version 248 (28 Nov 2026)

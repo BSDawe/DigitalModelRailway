@@ -3479,3 +3479,18 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 
 ## Version 249
 - FDDM&S into Des Moines on Brendan's piece (28 Nov 2026; traces/fddm/fddm.geojson, "Des Moines terminal approach"); the Des Moines terminal at its west end. 83.7 mi traced, 84.8 printed.
+
+## Version 250
+- The Illinois Terminal (Brendan, 29 Nov 2026; Official Guide, May 1948, Tables 1 - 5, table dates as printed 1941 - 1947; timetables_it/*.csv; scans in the private repo,
+  scans/og1948_it/). New step it_build.py with it_lines.py (own Lambert conic for Illinois): Table 1 Peoria - Springfield - Carlinville - Staunton - St. Louis (Midwest Terminal),
+  14 trains; Table 2 Springfield - Decatur - Champaign - Urbana - Danville, 14; Table 3 Peoria - Mackinaw Jn. - Bloomington - Clinton - Decatur, 12; Table 4 St. Louis - Alton
+  via Granite City, 40 (departures only: the Granite City and far-end times are Claude's estimates, Limited 45 / Local 55 min, shown "est."); Table 5 Alton & Eastern Division
+  rail motor bus Grafton - Chautauqua - Elsah - Alton, 6 (motor trains, departures only, 40 min estimated). The Bloomington rows of Table 1 and the Springfield rows of Table 3
+  are each other's trains and are left to the other table. Names: Local / Limited, The Capitol Limited (Nos. 97 / 96) and The Illini Limited (Nos. 93 / 92), read from the
+  names printed down the columns. Kind IT, indigo #5b4fa0 (Claude's pick), electric (owner it in INTER_OWN); the steam division (owner itsd) drawn as ordinary track.
+- Track: Mississippi Rails' Illinois_Traction.kml (tools/it_import.py -> traces/it/it_kml.geojson: the IT folder, the Alton, Granite & St. Louis line and the city street
+  railways of Peoria, Springfield, Decatur, Bloomington, Champaign - Urbana and Danville, all counted as IT track: Brendan) and Brendan's pieces (traces/it/it_brendan.geojson:
+  the Midwest Terminal approach; Grafton - Elsah - Alton). Stations: Brendan's points (St. Louis, Granite City, Edwardsville, Alton, Danville, Mackinaw Junction, Grafton), the
+  KML depot polygons (one labelled Staunton is at Litchfield: left out), else by printed mileage. Traced: Table 1 171.6 mi / 171.9 printed; 2 121.7 / 121.4; 3 82.6 / 82.3;
+  4 24.3 / 24.0; 5 15.4 / 14.9. View "Illinois Terminal" (Central).
+- Counts: 824 lines, 5722 trips, 9706 stops, 82 agencies; check_gtfs 0 problems.

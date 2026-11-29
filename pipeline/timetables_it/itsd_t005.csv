@@ -1,0 +1,16 @@
+# Illinois Terminal Railroad, Table 5, Alton & Eastern Division (Official Guide, May 1948; table dated September 28, 1947; Brendan's image, 29 Nov 2026; scan in the
+# private repo, scans/og1948_it/it_5.png). CENTRAL STANDARD TIME. "Trains (Rail Motor Bus) leave Grafton for Chautauqua, Elsah and Alton (14.9 miles) at 8.20, 10.50 a.m.
+# and 5.25 p.m. Leave Alton for Elsah, Chautauqua and Grafton at 7.15, 9.30 a.m. and 4.10 p.m. All trains daily. Baggage checked." Departures only: the other times are
+# Claude's estimates, marked ~ (40 minutes end to end). Miles: Alton 14.9 as printed; Chautauqua and Elsah not printed (Claude's, from the track). The steam division
+# (the former Chicago, Peoria & St. Louis), not electric (Brendan, 29 Nov 2026): drawn as ordinary track.
+#train col=G1 num= dir=down days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Grafton 8.20a for Chautauqua, Elsah and Alton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=G2 num= dir=down days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Grafton 10.50a for Chautauqua, Elsah and Alton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=G3 num= dir=down days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Grafton 5.25p for Chautauqua, Elsah and Alton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=A1 num= dir=up days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Alton 7.15a for Elsah, Chautauqua and Grafton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=A2 num= dir=up days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Alton 9.30a for Elsah, Chautauqua and Grafton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+#train col=A3 num= dir=up days=daily kind=motor name="Rail Motor Bus" note="Illinois Terminal, Alton & Eastern Division, rail motor bus, daily: leaves Alton 4.10p for Elsah, Chautauqua and Grafton; no running times printed, the later times are Claude's estimates (Official Guide, May 1948; table dated September 28, 1947)."
+mile,station,principal,prov,tz,G1,G2,G3,A1,A2,A3
+0,"Grafton, Ill.",1,IL,C,lv 8.20a,lv 10.50a,lv 5.25p,ar ~7.55a,ar ~10.10a,ar ~4.50p
+3.5,"Chautauqua, Ill.",0,IL,C,~8.29a,~10.59a,~5.34p,~7.46a,~10.01a,~4.41p
+4.1,"Elsah, Ill.",0,IL,C,~8.31a,~11.01a,~5.36p,~7.44a,~9.59a,~4.39p
+14.9,"Alton, Ill.",1,IL,C,ar ~9.00a,ar ~11.30a,ar ~6.05p,lv 7.15a,lv 9.30a,lv 4.10p
