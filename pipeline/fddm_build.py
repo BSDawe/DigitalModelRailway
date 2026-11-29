@@ -16,7 +16,7 @@ def _feed(add):
     for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
 ab_lines.EXT_GRAPH['sk:fddm'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
-ENDS = {'fort dodge': _g['Fort Dodge Jct to Fort Dodge IA'][-1], 'des moines': _g['Midvale IA to Des Moines IA'][-1]}
+ENDS = {'fort dodge': _g['Fort Dodge Jct to Fort Dodge IA'][-1], 'des moines': _g['Des Moines terminal approach'][-1]}   # Brendan's piece into Des Moines (28 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None

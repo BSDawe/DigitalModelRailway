@@ -3476,3 +3476,6 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   with a cream band (Claude's pick). Track: Mississippi Rails' KMZ (traces/fddm/fddm.geojson; Midvale - Newton and Goddard - Colfax, abandoned 1912, left out): 81.6 mi traced,
   84.8 printed. Terminals at the trace ends (the Des Moines end may be east of East 7th and Court Ave.); other stations by printed mileage. View "Fort Dodge and Des Moines" (Central).
 - Counts: 819 lines, 5636 trips, 9636 stops, 81 agencies; check_gtfs 0 problems.
+
+## Version 249
+- FDDM&S into Des Moines on Brendan's piece (28 Nov 2026; traces/fddm/fddm.geojson, "Des Moines terminal approach"); the Des Moines terminal at its west end. 83.7 mi traced, 84.8 printed.
