@@ -1,0 +1,33 @@
+# Fort Dodge, Des Moines & Southern Railway, Fort Dodge - Boone - Des Moines (East 7th and Court Ave.) (Official Guide, May 1948; table dated March 1947; Brendan's image,
+# 28 Nov 2026; scan in the private repo, scans/og1948_fddm/). CENTRAL TIME (Standard). Miles as printed from Fort Dodge. All trains daily (*); f flag stop.
+# Boone printed twice (arr. / lve.). Nos. 2, 4, 6, 8 Fort Dodge - Des Moines; Nos. 1, 3, 5, 7 Des Moines - Fort Dodge. An electric interurban.
+#train col=No8 num=8 dir=down days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 8, daily: Fort Dodge 4.00p to Des Moines 6.50p (Official Guide, May 1948; table dated March 1947)."
+#train col=No6 num=6 dir=down days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 6, daily: Fort Dodge 1.00p to Des Moines 3.50p (Official Guide, May 1948; table dated March 1947)."
+#train col=No4 num=4 dir=down days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 4, daily: Fort Dodge 10.00a to Des Moines 12.50p (Official Guide, May 1948; table dated March 1947)."
+#train col=No2 num=2 dir=down days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 2, daily: Fort Dodge 7.00a to Des Moines 9.50a (Official Guide, May 1948; table dated March 1947)."
+#train col=No1 num=1 dir=up days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 1, daily: Des Moines 7.00a to Fort Dodge 9.50a (Official Guide, May 1948; table dated March 1947)."
+#train col=No3 num=3 dir=up days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 3, daily: Des Moines 10.05a to Fort Dodge 12.50p (Official Guide, May 1948; table dated March 1947)."
+#train col=No5 num=5 dir=up days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 5, daily: Des Moines 1.05p to Fort Dodge 3.50p (Official Guide, May 1948; table dated March 1947)."
+#train col=No7 num=7 dir=up days=daily kind=passenger note="Fort Dodge, Des Moines & Southern No. 7, daily: Des Moines 4.05p to Fort Dodge 6.50p (Official Guide, May 1948; table dated March 1947)."
+mile,station,principal,prov,tz,No8,No6,No4,No2,No1,No3,No5,No7
+0,"Fort Dodge, Iowa",1,IA,C,lv 4.00p,lv 1.00p,lv 10.00a,lv 7.00a,ar 9.50a,ar 12.50p,ar 3.50p,ar 6.50p
+4.8,"Shady Oak, Iowa",0,IA,C,f4.12p,f1.12p,f10.12a,f7.12a,f9.37a,f12.37p,f3.37p,f6.37p
+6.8,"Roberts, Iowa",0,IA,C,f4.19p,f1.19p,f10.19a,f7.19a,f9.30a,f12.30p,f3.30p,f6.30p
+10.9,"Lundgren, Iowa",0,IA,C,f4.25p,f1.25p,f10.25a,f7.25a,f9.24a,f12.24p,f3.24p,f6.24p
+13.8,"Palm Grove, Iowa",0,IA,C,f4.30p,f1.30p,f10.30a,f7.30a,f9.19a,f12.19p,f3.19p,f6.19p
+18.1,"Harcourt, Iowa",1,IA,C,4.36p,1.36p,10.36a,7.36a,9.13a,12.13p,3.13p,6.13p
+22.0,"Hope, Iowa",1,IA,C,4.41p,1.41p,10.41a,7.41a,9.08a,12.08p,3.08p,6.08p
+26.1,"Boxholm, Iowa",0,IA,C,4.47p,1.47p,10.47a,7.47a,9.02a,12.02p,3.02p,6.02p
+31.1,"Wolf, Iowa",0,IA,C,4.57p,1.57p,10.57a,7.57a,8.53a,11.53a,2.53p,5.53p
+34.2,"Fraser, Iowa",0,IA,C,5.05p,2.05p,11.05a,8.05a,8.45a,11.45a,2.45p,5.45p
+42.4,"Boone, Iowa",1,IA,C,ar 5.25p / lv 5.30p,ar 2.25p / lv 2.30p,ar 11.25a / lv 11.30a,ar 8.25a / lv 8.30a,ar 8.15a / lv 8.25a,ar 11.20a / lv 11.25a,ar 2.20p / lv 2.25p,ar 5.20p / lv 5.25p
+48.0,"Ericson, Iowa",0,IA,C,f5.40p,f2.40p,f11.40a,f8.40a,f8.04a,f11.09a,f2.09p,f5.09p
+53.3,"Napier, Iowa",0,IA,C,f5.48p,f2.48p,f11.48a,f8.48a,f7.55a,f11.00a,f2.00p,f5.00p
+56.4,"Kelley, Iowa",1,IA,C,5.55p,2.55p,11.55a,8.55a,7.50a,10.55a,1.55p,4.55p
+59.9,"Midvale, Iowa",1,IA,C,f6.00p,f3.00p,f12.00p,f9.00a,f7.43a,f10.48a,f1.48p,f4.48p
+62.3,"Huxley, Iowa",1,IA,C,6.06p,3.06p,12.06p,9.06a,7.38a,10.43a,1.43p,4.43p
+67.3,"Alleman, Iowa",0,IA,C,6.14p,3.14p,12.14p,9.14a,7.31a,10.36a,1.36p,4.36p
+73.5,"Ankeny, Iowa",0,IA,C,6.24p,3.24p,12.24p,9.24a,f7.22a,10.27a,1.27p,4.27p
+75.6,"Oralabor, Iowa",0,IA,C,f6.28p,f3.28p,f12.28p,f9.28a,f7.17a,f10.22a,f1.22p,f4.22p
+79.2,"Swanwood, Iowa",0,IA,C,f6.33p,f3.33p,f12.33p,f9.33a,f7.12a,f10.17a,f1.17p,f4.17p
+84.8,"Des Moines, Iowa",1,IA,C,ar 6.50p,ar 3.50p,ar 12.50p,ar 9.50a,lv 7.00a,lv 10.05a,lv 1.05p,lv 4.05p

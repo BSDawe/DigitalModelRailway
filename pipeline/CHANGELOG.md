@@ -3469,3 +3469,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   (traces/bam/bamberger.geojson), 36.2 mi traced against 36 printed; terminals at the trace ends, the other stations by printed mileage. View "Salt Lake City and Ogden" (Mountain).
   The Salt Lake & Utah (ended 1 March 1946) and the Utah-Idaho Central (ended 28 Feb 1947) are left out.
 - Counts: 818 lines, 5628 trips, 9615 stops, 80 agencies; check_gtfs 0 problems.
+
+## Version 248
+- The Fort Dodge, Des Moines & Southern (Brendan, 28 Nov 2026; Official Guide, May 1948, table of March 1947; timetables_fddm/fddm_t001.csv): Nos. 1 - 8, four each way daily,
+  Fort Dodge - Boone - Des Moines (East 7th and Court Ave.). New step fddm_build.py (as bam_build.py); electric interurban (owner fddm in INTER_OWN, kind FD), dark green #3e6b48
+  with a cream band (Claude's pick). Track: Mississippi Rails' KMZ (traces/fddm/fddm.geojson; Midvale - Newton and Goddard - Colfax, abandoned 1912, left out): 81.6 mi traced,
+  84.8 printed. Terminals at the trace ends (the Des Moines end may be east of East 7th and Court Ave.); other stations by printed mileage. View "Fort Dodge and Des Moines" (Central).
+- Counts: 819 lines, 5636 trips, 9636 stops, 81 agencies; check_gtfs 0 problems.

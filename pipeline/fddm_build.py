@@ -1,0 +1,44 @@
+"""Fort Dodge, Des Moines & Southern, Fort Dodge - Boone - Des Moines (Brendan, 28 Nov 2026): Official Guide, May 1948 (table of March 1947), timetables_fddm/fddm_t001.csv; an electric interurban
+(owner 'fddm', drawn as interurban track), dark green with a cream band (Claude's pick; Brendan: interurban colours are unimportant). Track: Mississippi Rails'
+Fort_Dodge_Des_Moines__Southern_RR.kmz (traces/fddm/fddm.geojson; the Midvale - Newton and Goddard - Colfax pieces, abandoned 1912, left out). Terminals at the trace ends
+(Fort Dodge; Des Moines, approximate for East 7th and Court Ave.); other stations by printed mileage. Central time, shown on the Pacific clock."""
+import csv, json, os
+from pyproj import Transformer
+import ab_lines
+from ab_lines import build, trace, report
+HERE = os.path.dirname(os.path.abspath(__file__))
+_P = '+proj=lcc +lat_1=41 +lat_2=43 +lon_0=-94 +lat_0=42 +datum=WGS84 +units=m +no_defs'
+_T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
+ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
+ab_lines.RAILS['fddm'] = dict(kind='FD', label='Fort Dodge, Des Moines & Southern', own='fddm', agency='FDDM', color='3E6B48', pfx='FDDM')
+F = json.load(open(os.path.join(HERE, 'traces', 'fddm', 'fddm.geojson')))['features']
+def _feed(add):
+    for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+ab_lines.EXT_GRAPH['sk:fddm'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
+_g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
+ENDS = {'fort dodge': _g['Fort Dodge Jct to Fort Dodge IA'][-1], 'des moines': _g['Midvale IA to Des Moines IA'][-1]}
+def place(name):
+    k = name.split(',')[0].lower()
+    return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
+ab_lines.EXT_PLACE['fddm'] = place
+_G0 = ab_lines.EXT_GID.get
+class _G(dict):
+    def get(self, k, d=None): return ('FDDM_' + k[1].split(',')[0].upper().replace(' ', '_') + '_IA') if k[0] == 'fddm' else _G0(k, d)
+ab_lines.EXT_GID = _G()
+S = dict(key='fddm', rail='fddm', graph='sk:fddm', legs=[dict(csv='timetables_fddm/fddm_t001.csv')], dirs=['to Des Moines', 'to Fort Dodge'], short='FDDM&S', long='Fort Dodge – Des Moines',
+         src='Fort Dodge, Des Moines & Southern (Official Guide, May 1948)', cols=None, shift=-7200, tzrows=True, tznote=' Central Standard Time printed; shown in Pacific time, two hours earlier.',
+         names={}, notes={}, via=(), noplace=(), force=(), ends=True, realends=False)
+if __name__ == '__main__':
+    if os.environ.get('FDDM_DRY'):
+        rows, trains, pieces = trace(S); report(S, rows, pieces)
+    else:
+        vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
+        vd['lines'] = [L for L in vd['lines'] if L['key'] != 'fddm']; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        build([S])
+        vd = json.load(open(vp))
+        for L in vd['lines']:
+            if L['key'] == 'fddm': L['livery'] = 'fddm'                     # green cars with a cream band
+        open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
+        if not any(r[0] == 'FDDM' for r in rows):
+            with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['FDDM', 'Fort Dodge, Des Moines and Southern Railway', 'https://en.wikipedia.org/wiki/Fort_Dodge,_Des_Moines_and_Southern_Railway', 'America/Vancouver', 'en', ''])

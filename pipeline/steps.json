@@ -713,6 +713,14 @@
     "traces/bam/bamberger.geojson",
     "timetables_bam/bam_t001.csv"
    ]
+  },
+  {
+   "name": "fddm_build",
+   "script": "fddm_build.py",
+   "inputs": [
+    "traces/fddm/fddm.geojson",
+    "timetables_fddm/fddm_t001.csv"
+   ]
   }
  ]
 }
