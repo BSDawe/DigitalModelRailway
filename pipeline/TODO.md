@@ -12,8 +12,8 @@ Last updated 27 November 2026 (Version 249).
 - [ ] Illinois Terminal (Brendan, 29 Nov 2026): Official Guide Tables 1 - 5 (Peoria / Bloomington - Springfield - St. Louis; Springfield - Decatur - Champaign - Danville; Peoria -
   Bloomington - Clinton - Decatur; St. Louis - Alton; Alton & Eastern rail motor bus Alton - Grafton) and Illinois_Traction.kml (private repo traces/msrails/: the IT and Illinois
   electric railways, urban terminals as polygons; the IT reached city centres over local streetcar lines). NOT BUILT. Terminal polygons found: Peoria (Station), Springfield
-  (Passenger Depot), Decatur, Bloomington, Clinton, Lincoln, Carlinville, Staunton, Champaign and Urbana (U&C stations). Asked Brendan for: Granite City, Edwardsville, Alton passenger station, Danville (an unnamed polygon at 40.1357, -87.6183), Mackinaw Junction; track Alton - Elsah - Grafton (none in the file). Received: St. Louis, the Midwest Terminal
-  (38 37 56.98 N, 90 11 44.58 W) and its approach track (traces/it/it_brendan.geojson, 29 Nov 2026).
+  (Passenger Depot), Decatur, Bloomington, Clinton, Lincoln, Carlinville, Staunton, Champaign and Urbana (U&C stations). Asked Brendan for: Granite City, Edwardsville, Alton passenger station, Danville (an unnamed polygon at 40.1357, -87.6183), Mackinaw Junction; track Alton - Elsah - Grafton (none in the file). Received (traces/it/it_brendan.geojson, 29 Nov 2026): St. Louis,
+  the Midwest Terminal, and its approach track; Granite City; Edwardsville (estimated: the belt line after 1937); Alton; Danville; Mackinaw Junction (the wye). Grafton to follow.
   Sources: all tables from the Official Guide, May 1948 (table dates as printed). Train names (Brendan, 29 Nov 2026): "Local" and "Limited" where the heading says Loc. / Ltd.
   and no more specific name is printed (The Capitol Limited, The Illini Limited keep theirs).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);

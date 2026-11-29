@@ -37,6 +37,81 @@
 ]
 ]
 }
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "terminal",
+"name": "Granite City",
+"note": "Brendan, 29 Nov 2026"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-90.1451361,
+38.7005056
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "terminal",
+"name": "Edwardsville",
+"note": "Brendan, 29 Nov 2026: estimated by Brendan; passenger trains on the belt line after 1937"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-89.9511,
+38.7961861
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "terminal",
+"name": "Alton",
+"note": "Brendan, 29 Nov 2026"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-90.176025,
+38.8883389
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "terminal",
+"name": "Danville",
+"note": "Brendan, 29 Nov 2026"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-87.6303306,
+40.124175
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "junction",
+"name": "Mackinaw Junction",
+"note": "Brendan, 29 Nov 2026: the physical junction (a crudely drawn wye in the KML)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-89.3700917,
+40.5389444
+]
+}
 }
 ]
 }
