@@ -14,6 +14,8 @@ Last updated 27 November 2026 (Version 249).
   electric railways, urban terminals as polygons; the IT reached city centres over local streetcar lines). NOT BUILT. Terminal polygons found: Peoria (Station), Springfield
   (Passenger Depot), Decatur, Bloomington, Clinton, Lincoln, Carlinville, Staunton, Champaign and Urbana (U&C stations). Asked Brendan for: St. Louis (710 N. 12th Blvd),
   Granite City, Edwardsville, Alton passenger station, Danville (an unnamed polygon at 40.1357, -87.6183), Mackinaw Junction; track Alton - Elsah - Grafton (none in the file).
+  Sources: all tables from the Official Guide, May 1948 (table dates as printed). Train names (Brendan, 29 Nov 2026): "Local" and "Limited" where the heading says Loc. / Ltd.
+  and no more specific name is printed (The Capitol Limited, The Illini Limited keep theirs).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
