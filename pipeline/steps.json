@@ -705,6 +705,14 @@
     "timetables_irca/irca_sanjose.csv",
     "timetables_irca/irca_zacapa.csv"
    ]
+  },
+  {
+   "name": "bam_build",
+   "script": "bam_build.py",
+   "inputs": [
+    "traces/bam/bamberger.geojson",
+    "timetables_bam/bam_t001.csv"
+   ]
   }
  ]
 }

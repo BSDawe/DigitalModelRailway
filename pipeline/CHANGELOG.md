@@ -3461,3 +3461,11 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Page: shortName drops ", Guat." / ", Salv.".
 - The Salvador Railway is not in the 1948 Official Guide (Brendan): left out until a source is found.
 - Counts: 817 lines, 5593 trips, 9605 stops, 79 agencies; check_gtfs 0 problems.
+
+## Version 247
+- The Bamberger Railroad, Salt Lake City - Ogden (Brendan, 28 Nov 2026; Official Guide, May 1948, table of April 4, 1948; timetables_bam/bam_t001.csv): 18 trains to Ogden and 17 to
+  Salt Lake City (a: daily except Sunday; holidays ignored), the additional 10.30 p.m. train with its ends only. New step bam_build.py; an electric interurban (owner bam in
+  INTER_OWN, kind BM, interurban cars), orange #e2741d with a cream band (Brendan: the 1948 livery). Track: the Bamberger pieces of Mississippi Rails' Utah_Interurbans.kmz
+  (traces/bam/bamberger.geojson), 36.2 mi traced against 36 printed; terminals at the trace ends, the other stations by printed mileage. View "Salt Lake City and Ogden" (Mountain).
+  The Salt Lake & Utah (ended 1 March 1946) and the Utah-Idaho Central (ended 28 Feb 1947) are left out.
+- Counts: 818 lines, 5628 trips, 9615 stops, 80 agencies; check_gtfs 0 problems.

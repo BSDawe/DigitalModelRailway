@@ -2,16 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 27 November 2026 (Version 246).
+Last updated 27 November 2026 (Version 247).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Utah interurbans (Brendan, 28 Nov 2026): Mississippi Rails Utah_Interurbans.kmz (private repo traces/msrails/): Bamberger RR Salt Lake City - Ogden (43 mi), Salt Lake &
-  Utah (80 mi), Ogden Logan & Idaho / Utah-Idaho Central (158 mi). By the file's own notes only the Bamberger ran in 1948 (to 6 Sept 1952); the Salt Lake & Utah ended 1 March 1946
-  and the Utah-Idaho Central 28 Feb 1947. NOT BUILT: waiting for the Bamberger timetable (Official Guide page).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
   (Chicago_Interurbans_1948.kml, private repo traces/chicago/): CNS&M 263 mi of pieces (with some Milwaukee Road), CA&E 101 mi (main line, Aurora, Batavia, Elgin, Geneva,
   Hillside and Mount Carmel spurs), and the Chicago 'L' by its pre-1947 companies. Stations are unnamed polygons on the interurbans (centroid onto the track; names from the
@@ -331,6 +328,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 247 (28 Nov 2026)
+- The Bamberger Railroad (orange and cream). Open: station points by printed mileage; terminal positions at the trace ends (approximate).
 ### Done in Version 246 (28 Nov 2026)
 - The IRCA (Guatemala and El Salvador), banana yellow. Open: the Ocos, San Felipe and San Antonio branches dashed (no track; Mulua - San Felipe 4.4 mi straight against 9.4
   printed: the San Felipe point is Claude's, approximate); Claude's points for Champerico, San Jose, Ocos, San Felipe, San Antonio; most stations by printed mileage; the
