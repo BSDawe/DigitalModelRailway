@@ -9,6 +9,12 @@ Last updated 27 November 2026 (Version 245).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] International Railways of Central America and the Salvador Railway (Brendan, 28 Nov 2026: "a fun one"). Received (private repo traces/irca/): IRCA_SRy_Tracks.gpkg (680 OSM ways,
+  about 1,420 km, nearly all tagged abandoned / disused, 914 mm gauge: Ayutla - Guatemala - Puerto Barrios, Zacapa - Texis Jct. - San Salvador, San Salvador - Cojutepeque - San
+  Miguel - La Union, the Ahuachapan and Sonsonate lines) and IRCA_SRy_Station_Points.gpkg (14 points: Guatemala, Puerto Barrios, Zacapa, Texis Junction, San Salvador,
+  Cojutepeque, Zacatecoluca, San Miguel, Miraflores, La Union, Aguilares, Ahuachapan, Sonsonate, and an unnamed one at the Mexican border, Ayutla). NOT BUILT. Needed:
+  1948 timetables (Official Guide IRCA / Salvador Railway pages, if the Guide carries them); a basemap for Central America (the water layers stop at the U.S.: the Pacific and
+  the Caribbean would draw as land; Natural Earth coast / ocean from GitHub would do); local time zones (Guatemala and El Salvador, Central time in 1948?); a view.
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
   (Chicago_Interurbans_1948.kml, private repo traces/chicago/): CNS&M 263 mi of pieces (with some Milwaukee Road), CA&E 101 mi (main line, Aurora, Batavia, Elgin, Geneva,
   Hillside and Mount Carmel spurs), and the Chicago 'L' by its pre-1947 companies. Stations are unnamed polygons on the interurbans (centroid onto the track; names from the
