@@ -1,0 +1,42 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"kind": "terminal",
+"name": "St. Louis (Midwest Terminal)",
+"note": "Brendan, 29 Nov 2026: 38 37 56.98 N, 90 11 44.58 W"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-90.1957167,
+38.6324944
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"kind": "track",
+"own": "it",
+"name": "Midwest Terminal approach",
+"note": "Brendan, 29 Nov 2026: the tracks into the Midwest Terminal"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-90.1947551,
+38.6352071
+],
+[
+-90.1956095,
+38.6326711
+]
+]
+}
+}
+]
+}
