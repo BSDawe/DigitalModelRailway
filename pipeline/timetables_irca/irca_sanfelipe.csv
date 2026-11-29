@@ -1,0 +1,10 @@
+# International Railways of Central America (I.R.C.A.), Mulua and San Felipe (Guatemala) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Mulua 4.15 p.m. to San Felipe 5.10 p.m. (Official Guide, May 1948, IRCA, Mulua and San Felipe (Guatemala))."
+#train col=T1 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Felipe 1.00 p.m. to Mulua 1.50 p.m. (Official Guide, May 1948, IRCA, Mulua and San Felipe (Guatemala))."
+mile,station,principal,prov,tz,T0,T1
+0,"Mulua, Guat.",1,Guat.,C,lv 4.15p,ar 1.50p
+9.4,"San Felipe, Guat.",0,Guat.,C,ar 5.10p,lv 1.00p

@@ -1,0 +1,23 @@
+# International Railways of Central America (I.R.C.A.), Zacapa (Guatemala) and San Salvador (El Salvador) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Anguiatu is the frontier (printed "(Frontier)" below it). Texis Junction printed twice (ar. / lv.).
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Zacapa 5.20 a.m. to San Salvador 4.20 p.m. (Official Guide, May 1948, IRCA, Zacapa (Guatemala) and San Salvador (El Salvador))."
+#train col=T1 num="" dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Zacapa 4.15 p.m. to Chiquimula 5.05 p.m., daily except Monday (Official Guide, May 1948, IRCA, Zacapa (Guatemala) and San Salvador (El Salvador))."
+#train col=T2 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Salvador 7.35 a.m. to Zacapa 7.00 p.m. (Official Guide, May 1948, IRCA, Zacapa (Guatemala) and San Salvador (El Salvador))."
+#train col=T3 num="" dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Chiquimula 5.50 a.m. to Zacapa 6.40 a.m., daily except Monday (Official Guide, May 1948, IRCA, Zacapa (Guatemala) and San Salvador (El Salvador))."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Zacapa, Guat.",1,Guat.,C,lv 5.20a,lv 4.15p,ar 7.00p,ar 6.40a
+17.9,"Chiquimula, Guat.",0,Guat.,C,6.20a,ar 5.05p,6.00p,lv 5.50a
+44.0,"Ipala, Guat.",0,Guat.,C,7.45a,,4.30p,
+51.2,"Agua Blanca, Guat.",0,Guat.,C,8.10a,,4.00p,
+70.0,"Anguiatu, Guat.",0,Guat.,C,9.30a,,2.45p,
+70.3,"San Jeronimo, Salv.",0,Salv.,C,9.55a,,2.20p,
+81.1,"Metapan, Salv.",0,Salv.,C,10.50a,,1.30p,
+103.7,"Texis Junction, Salv.",1,Salv.,C,ar 12.10p / lv 12.30p,,ar 11.30a / lv 11.57a,
+138.1,"La Toma, Salv.",0,Salv.,C,2.35p,,9.27a,
+151.2,"Apopa, Salv.",0,Salv.,C,3.20p,,8.38a,
+161.2,"Soyapango, Salv.",0,Salv.,C,4.05p,,8.00a,
+165.5,"San Salvador, Salv.",1,Salv.,C,ar 4.20p,,lv 7.35a,

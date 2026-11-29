@@ -1,0 +1,31 @@
+# International Railways of Central America (I.R.C.A.), San Salvador - Cutuco (Bay of Fonseca) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# San Marcos Lempa printed twice (ar. / lv.). San Miguel printed "lve. San Miguel lve.". Cutuco: the port on the Bay of Fonseca (La Union).
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: San Salvador 6.20 a.m. to San Miguel 11.40 a.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: San Salvador 9.45 a.m. to Cutuco 6.15 p.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+#train col=T2 num="" dir=down days=daily kind=passenger note="International Railways of Central America: San Salvador 3.05 p.m. to San Miguel 8.35 p.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+#train col=T3 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Miguel 5.05 a.m. to San Salvador 10.35 a.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+#train col=T4 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Cutuco 5.45 a.m. to San Salvador 2.35 p.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+#train col=T5 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Miguel 3.10 p.m. to San Salvador 8.40 p.m. (Official Guide, May 1948, IRCA, San Salvador - Cutuco (Bay of Fonseca))."
+mile,station,principal,prov,tz,T0,T1,T2,T3,T4,T5
+0,"San Salvador, Salv.",1,Salv.,C,lv 6.20a,lv 9.45a,lv 3.05p,ar 10.35a,ar 2.35p,ar 8.40p
+4.3,"Soyapango, Salv.",0,Salv.,C,6.33a,10.03a,3.18p,10.24a,2.20p,8.28p
+22.8,"Cojutepeque, Salv.",1,Salv.,C,7.22a,10.59a,4.09p,9.30a,1.25p,7.35p
+28.8,"San Rafael, Salv.",0,Salv.,C,7.40a,11.18a,4.28p,9.10a,1.03p,7.12p
+38.1,"Molineros, Salv.",0,Salv.,C,8.07a,11.46a,4.55p,8.42a,12.33p,6.45p
+44.3,"San Vicente, Salv.",1,Salv.,C,8.26a,12.13p,5.12p,8.25a,12.09p,6.28p
+52.1,"Tehuacan, Salv.",0,Salv.,C,8.45a,12.37p,5.31p,8.06a,11.43a,6.09p
+60.7,"Zacatecoluca, Salv.",1,Salv.,C,9.12a,1.09p,6.02p,7.40a,11.13a,5.44p
+67.3,"Santa Cruz, Salv.",0,Salv.,C,9.29a,1.28p,6.19p,7.18a,10.50a,5.24p
+74.4,"San Marcos Lempa, Salv.",0,Salv.,C,ar 9.46a / lv 9.50a,ar 1.53p / lv 1.59p,ar 6.39p / lv 6.44p,ar 6.51a / lv 6.55a,ar 10.15a / lv 10.21a,ar 4.58p / lv 5.04p
+82.0,"Valle San Juan, Salv.",0,Salv.,C,10.11a,2.22p,7.05p,6.32a,9.50a,4.39p
+86.1,"Jiquilisco, Salv.",0,Salv.,C,10.22a,2.34p,7.16p,6.21a,9.36a,4.28p
+95.2,"Usulutan, Salv.",1,Salv.,C,10.47a,3.00p,7.41p,5.57a,9.07a,4.04p
+100.8,"Batres, Salv.",0,Salv.,C,11.01a,3.14p,7.55p,5.44a,8.43a,3.50p
+118.6,"San Miguel, Salv.",1,Salv.,C,ar 11.40a,4.10p,ar 8.35p,lv 5.05a,7.58a,lv 3.10p
+136.5,"Olomega, Salv.",0,Salv.,C,,5.07p,,,6.58a,
+155.1,"La Union, Salv.",1,Salv.,C,,6.10p,,,5.55a,
+156.4,"Cutuco, Salv.",1,Salv.,C,,ar 6.15p,,,lv 5.45a,

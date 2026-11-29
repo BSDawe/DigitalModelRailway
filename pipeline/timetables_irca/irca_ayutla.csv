@@ -1,0 +1,49 @@
+# International Railways of Central America (I.R.C.A.), Guatemala City - Ayutla (Mexican Frontier) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Santa Maria, Palo Gordo and Mazatenango are printed twice (ar. / lve.). The Guatemala City 2.00 p.m. train is daily to Mazatenango and daily except Tuesday (bullet) on to
+# Retalhuleu; the return from Las Cruces 7.05 p.m. daily except Tuesday to Mazatenango, then daily (Mazatenango *10.45 p.m.): entered as two trips each way, to be joined.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Guatemala City 8.00 a.m. to Ayutla 5.20 p.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Guatemala City 2.00 p.m. to Mazatenango 9.10 p.m. (on to Retalhuleu daily except Tuesday: next column) (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T2 num="" dir=down days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Mazatenango 10.00 p.m. to Retalhuleu 10.45 p.m., daily except Tuesday (the Guatemala City 2.00 p.m. train continued) (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T3 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Guatemala City 4.15 p.m. to Santa Maria 7.46 p.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T4 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Guatemala City 7.00 a.m. to Santa Maria 9.52 a.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T5 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Rio Bravo 6.50 a.m. to Las Cruces 10.50 a.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T6 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Ayutla 5.55 a.m. to Guatemala City 3.40 p.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T7 num="" dir=up days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Las Cruces 7.05 p.m. to Mazatenango 9.10 p.m., daily except Tuesday (on to Guatemala City daily: next column) (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T8 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Mazatenango 10.45 p.m. to Guatemala City 6.20 a.m. (overnight) (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T9 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Las Cruces 2.45 p.m. to Rio Bravo 7.23 p.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T10 num="" dir=up days=Sun kind=passenger note="International Railways of Central America: Santa Maria 2.21 p.m. to Guatemala City 6.10 p.m., Sunday only (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+#train col=T11 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Santa Maria 6.35 a.m. to Guatemala City 10.35 a.m. (Official Guide, May 1948, IRCA, Guatemala City - Ayutla (Mexican Frontier))."
+mile,station,principal,prov,tz,T0,T1,T2,T3,T4,T5,T6,T7,T8,T9,T10,T11
+0,"Guatemala City, Guat.",1,Guat.,C,lv 8.00a,lv 2.00p,,lv 4.15p,lv 7.00a,,ar 3.40p,,ar 6.20a,,ar 6.10p,ar 10.35a
+2.4,"Pamplona, Guat.",0,Guat.,C,8.08a,2.12p,,4.27p,7.10a,,3.30p,,6.10a,,6.00p,10.25a
+15.3,"Moran, Guat.",0,Guat.,C,8.40a,2.54p,,5.10p,7.45a,,2.54p,,5.15a,,5.10p,9.31a
+24.1,"Amatitlan, Guat.",0,Guat.,C,9.01a,3.27p,,5.45p,8.15a,,2.33p,,4.45a,,4.40p,9.01a
+31.6,"Palin, Guat.",0,Guat.,C,9.20a,3.52p,,6.08p,8.37a,,2.16p,,4.13a,,4.08p,8.37a
+40.2,"San Fernando, Guat.",0,Guat.,C,9.42a,4.21p,,6.43p,9.02a,,1.46p,,,,3.30p,7.55a
+45.8,"Concepcion, Guat.",0,Guat.,C,9.56a,4.39p,,7.03p,9.17a,,1.26p,,,,3.06p,7.27a
+47.7,"Escuintla, Guat.",1,Guat.,C,10.10a,5.05p,,7.23p,9.32a,,1.20p,,3.10a,,2.58p,7.20a
+54.9,"Santa Maria, Guat.",1,Guat.,C,ar 10.27a / lv 10.30a,ar 5.28p / lv 5.30p,,ar 7.46p,ar 9.52a,,ar 12.48p / lv 12.52p,,ar 2.19a / lv 2.25a,,lv 2.21p,lv 6.35a
+64.1,"Obispo, Guat.",0,Guat.,C,11.00a,6.00p,,,,,12.18p,,1.47a,,,
+67.2,"Velasquez, Guat.",0,Guat.,C,11.10a,6.11p,,,,,11.59a,,1.36a,,,
+70.0,"Pantaleon, Guat.",0,Guat.,C,11.20a,6.22p,,,,,11.48a,,1.25a,,,
+70.3,"Santa Lucia, Guat.",0,Guat.,C,11.25a,6.27p,,,,,11.45a,,1.21a,,,
+77.4,"Buena Vista, Guat.",0,Guat.,C,11.50a,6.55p,,,,,11.15a,,12.51a,,,
+87.7,"Patulul, Guat.",0,Guat.,C,12.22p,7.28p,,,,,10.46a,,12.20a,,,
+95.5,"Guatalon, Guat.",0,Guat.,C,12.44p,7.54p,,,,,10.22a,,11.55p,,,
+97.4,"Rio Bravo, Guat.",0,Guat.,C,12.56p,8.09p,,,,lv 6.50a,10.15a,,11.48p,ar 7.23p,,
+102.4,"Nahualate, Guat.",0,Guat.,C,1.12p,8.25p,,,,7.07a,9.54a,,11.30p,7.08p,,
+108.2,"Palo Gordo, Guat.",1,Guat.,C,1.30p,8.46p,,,,ar 7.27a / lv 8.25a,9.36a,,11.10p,ar 5.36p / lv 6.48p,,
+115.0,"Mazatenango, Guat.",1,Guat.,C,ar 1.52p / lv 1.57p,ar 9.10p,lv 10.00p,,,ar 8.47a / lv 9.09a,ar 9.03a / lv 9.13a,ar 9.10p,lv 10.45p,ar 4.46p / lv 5.11p,,
+119.9,"Cuyotenango, Guat.",0,Guat.,C,2.12p,,10.15p,,,9.27a,8.50a,8.58p,,4.28p,,
+124.4,"Mulua, Guat.",1,Guat.,C,2.25p,,10.28p,,,9.47a,8.37a,8.45p,,4.05p,,
+126.1,"San Sebastian, Guat.",0,Guat.,C,2.32p,,10.35p,,,9.57a,8.30a,8.39p,,3.45p,,
+128.6,"Retalhuleu, Guat.",1,Guat.,C,2.45p,,ar 10.45p,,,10.28a,8.22a,8.30p,,3.35p,,
+137.3,"Las Cruces, Guat.",1,Guat.,C,3.07p,,,,,ar 10.50a,7.59a,lv 7.05p,,lv 2.45p,,
+148.9,"Genova, Guat.",0,Guat.,C,3.42p,,,,,,7.24a,,,,,
+156.5,"Coatepeque, Guat.",0,Guat.,C,4.17p,,,,,,7.02a,,,,,
+169.5,"Pajapita, Guat.",0,Guat.,C,4.57p,,,,,,6.18a,,,,,
+177.2,"Ayutla, Guat.",1,Guat.,C,ar 5.20p,,,,,,lv 5.55a,,,,,

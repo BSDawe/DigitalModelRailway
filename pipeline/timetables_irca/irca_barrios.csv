@@ -1,0 +1,41 @@
+# International Railways of Central America (I.R.C.A.), Puerto Barrios - Guatemala City (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Zacapa printed twice (arr. / lve.). Bananera (36.3) is printed after Morales (35.6); eastbound the times run Bananera then Morales: as printed.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Puerto Barrios 7.30 a.m. to Guatemala City 5.25 p.m. (meals at Zacapa) (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Puerto Barrios 9.00 p.m. to Guatemala City 8.45 a.m. (overnight) (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T2 num="" dir=down days="Tue,Thu,Sat" kind=passenger note="International Railways of Central America: Puerto Barrios 6.00 a.m. to Zacapa 3.30 p.m., Tuesday, Thursday and Saturday (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T3 num="" dir=down days="Wed,Fri,Sun" kind=passenger note="International Railways of Central America: Puerto Barrios 6.50 a.m. to Zacapa 3.30 p.m., Wednesday, Friday and Sunday (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T4 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Guatemala City 7.30 a.m. to Puerto Barrios 5.15 p.m. (meals at Zacapa) (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T5 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Guatemala City 3.30 p.m. to Puerto Barrios 2.40 a.m. (overnight) (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T6 num="" dir=up days="Tue,Thu,Sat" kind=passenger note="International Railways of Central America: Zacapa 7.15 a.m. to Puerto Barrios 4.00 p.m., Tuesday, Thursday and Saturday (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+#train col=T7 num="" dir=up days="Wed,Fri,Sun" kind=passenger note="International Railways of Central America: Zacapa 7.15 a.m. to Puerto Barrios 4.50 p.m., Wednesday, Friday and Sunday (Official Guide, May 1948, IRCA, Puerto Barrios - Guatemala City)."
+mile,station,principal,prov,tz,T0,T1,T2,T3,T4,T5,T6,T7
+0,"Puerto Barrios, Guat.",1,Guat.,C,lv 7.30a,lv 9.00p,lv 6.00a,lv 6.50a,ar 5.15p,ar 2.40a,ar 4.00p,ar 4.50p
+11.6,"Entre Rios, Guat.",0,Guat.,C,7.58a,9.35p,6.55a,7.45a,4.45p,1.56a,3.00p,3.50p
+20.1,"Tenedores, Guat.",0,Guat.,C,8.18a,10.00p,7.25a,8.28a,4.24p,1.29a,2.05p,2.50p
+35.6,"Morales, Guat.",0,Guat.,C,8.52a,10.39p,8.10a,9.10a,3.49p,12.49a,1.10p,1.52p
+36.3,"Bananera, Guat.",1,Guat.,C,9.00a,10.50p,8.45a,9.45a,3.45p,12.45a,12.50p,1.40p
+47.7,"Montufar, Guat.",0,Guat.,C,9.26a,11.21p,,10.30a,3.17p,12.09a,11.42a,
+59.1,"Quirigua, Guat.",1,Guat.,C,9.55a,11.58p,11.33a,11.33a,2.47p,11.36p,11.10a,11.10a
+61.1,"Los Amates, Guat.",0,Guat.,C,10.01a,12.05a,12.03p,12.01p,2.40p,11.27p,10.50a,10.50a
+66.4,"Santa Ines, Guat.",0,Guat.,C,10.16a,12.29a,12.27p,12.27p,2.25p,11.11p,10.23a,10.23a
+74.4,"Iguana, Guat.",0,Guat.,C,10.40a,12.59a,1.07p,1.07p,2.03p,10.45p,9.37a,9.37a
+82.1,"Gualan, Guat.",0,Guat.,C,11.01a,1.27a,2.00p,2.00p,1.40p,10.19p,9.05a,9.05a
+94.3,"San Pablo, Guat.",0,Guat.,C,11.37a,2.07a,2.50p,2.50p,1.06p,9.39p,8.00a,8.00a
+97.7,"Pepesca, Guat.",0,Guat.,C,11.48a,,3.15p,3.15p,12.54p,,7.45a,7.45a
+103.0,"Zacapa, Guat.",1,Guat.,C,ar 12.00p / lv 12.25p,ar 2.32a / lv 2.55a,ar 3.30p,ar 3.30p,ar 12.10p / lv 12.40p,ar 8.49p / lv 9.14p,lv 7.15a,lv 7.15a
+114.6,"Reforma, Guat.",0,Guat.,C,12.53p,3.27a,,,11.44a,8.18p,,
+121.1,"Cabanas, Guat.",0,Guat.,C,1.09p,3.44a,,,11.27a,8.01p,,
+128.4,"Jicaro, Guat.",0,Guat.,C,1.28p,4.05a,,,11.08a,7.41p,,
+136.0,"Rancho, Guat.",0,Guat.,C,1.52p,4.32a,,,10.50a,7.20p,,
+143.9,"Progreso, Guat.",0,Guat.,C,2.18p,5.02a,,,10.25a,6.48p,,
+152.1,"Jalapa, Guat.",0,Guat.,C,2.43p,5.31a,,,10.00a,6.20p,,
+158.7,"Sanarate, Guat.",0,Guat.,C,3.03p,5.53a,,,9.39a,5.58p,,
+164.7,"Chile, Guat.",0,Guat.,C,3.25p,6.18a,,,9.17a,5.32p,,
+176.0,"Agua Caliente, Guat.",0,Guat.,C,4.00p,6.58a,,,8.40a,4.50p,,
+182.9,"Fiscal, Guat.",0,Guat.,C,4.27p,7.34a,,,8.19a,4.27p,,
+195.4,"Ermita, Guat.",0,Guat.,C,5.10p,8.30a,,,7.45a,3.45p,,
+197.4,"Guatemala City, Guat.",1,Guat.,C,ar 5.25p,ar 8.45a,,,lv 7.30a,lv 3.30p,,

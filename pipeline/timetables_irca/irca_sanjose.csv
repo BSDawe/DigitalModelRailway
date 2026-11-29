@@ -1,0 +1,14 @@
+# International Railways of Central America (I.R.C.A.), San Jose Branch (Guatemala) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Santa Maria 9.57 a.m. to San Jose 11.05 a.m. (Official Guide, May 1948, IRCA, San Jose Branch (Guatemala))."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Santa Maria 7.50 p.m. to San Jose 9.05 p.m. (Official Guide, May 1948, IRCA, San Jose Branch (Guatemala))."
+#train col=T2 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Jose 5.20 a.m. to Santa Maria 6.25 a.m. (Official Guide, May 1948, IRCA, San Jose Branch (Guatemala))."
+#train col=T3 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Jose 1.15 p.m. to Santa Maria 2.16 p.m. (Official Guide, May 1948, IRCA, San Jose Branch (Guatemala))."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Santa Maria, Guat.",1,Guat.,C,lv 9.57a,lv 7.50p,ar 6.25a,ar 2.16p
+7.4,"Naranjo, Guat.",0,Guat.,C,10.20a,8.13p,6.00a,1.51p
+12.5,"Obero, Guat.",0,Guat.,C,10.33a,8.26p,5.45a,1.38p
+20.6,"San Jose, Guat.",1,Guat.,C,ar 11.05a,ar 9.05p,lv 5.20a,lv 1.15p

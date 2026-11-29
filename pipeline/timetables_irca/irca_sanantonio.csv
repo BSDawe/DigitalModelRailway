@@ -1,0 +1,12 @@
+# International Railways of Central America (I.R.C.A.), San Antonio Branch (Guatemala) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Palo Gordo 7.32 a.m. to San Antonio 7.47 a.m. (Official Guide, May 1948, IRCA, San Antonio Branch (Guatemala))."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Palo Gordo 5.43 p.m. to San Antonio 6.01 p.m. (Official Guide, May 1948, IRCA, San Antonio Branch (Guatemala))."
+#train col=T2 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Antonio 8.05 a.m. to Palo Gordo 8.20 a.m. (Official Guide, May 1948, IRCA, San Antonio Branch (Guatemala))."
+#train col=T3 num="" dir=up days=daily kind=passenger note="International Railways of Central America: San Antonio 6.21 p.m. to Palo Gordo 6.39 p.m. (Official Guide, May 1948, IRCA, San Antonio Branch (Guatemala))."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Palo Gordo, Guat.",1,Guat.,C,lv 7.32a,lv 5.43p,ar 8.20a,ar 6.39p
+3.0,"San Antonio, Guat.",0,Guat.,C,ar 7.47a,ar 6.01p,lv 8.05a,lv 6.21p

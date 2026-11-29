@@ -1,0 +1,14 @@
+# International Railways of Central America (I.R.C.A.), Texis Junction - Santa Ana - Ahuachapan (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# UNSURE: Texis Junction 12.35 p.m. - Santa Ana 4.00 p.m. (12 mi in 3 1/2 hours) as printed; perhaps a mixed train or a wait at Santa Ana.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Texis Junction 12.35 p.m. to Ahuachapan 6.00 p.m. (Official Guide, May 1948, IRCA, Texis Junction - Santa Ana - Ahuachapan)."
+#train col=T1 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Santa Ana 12.05 p.m. to Ahuachapan 2.00 p.m. (Official Guide, May 1948, IRCA, Texis Junction - Santa Ana - Ahuachapan)."
+#train col=T2 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Ahuachapan 6.30 a.m. to Texis Junction 11.35 a.m. (Official Guide, May 1948, IRCA, Texis Junction - Santa Ana - Ahuachapan)."
+#train col=T3 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Ahuachapan 2.40 p.m. to Santa Ana 4.25 p.m. (Official Guide, May 1948, IRCA, Texis Junction - Santa Ana - Ahuachapan)."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Texis Junction, Salv.",1,Salv.,C,lv 12.35p,,ar 11.35a,
+12.1,"Santa Ana, Salv.",1,Salv.,C,4.00p,lv 12.05p,10.45a,ar 4.25p
+36.3,"Ahuachapan, Salv.",1,Salv.,C,ar 6.00p,ar 2.00p,lv 6.30a,lv 2.40p

@@ -1,0 +1,14 @@
+# International Railways of Central America (I.R.C.A.), Champerico Branch (Guatemala) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Champerico: Retalhuleu - Las Cruces is the main line (Las Cruces 8.7 mi from Retalhuleu here).
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days=daily kind=passenger note="International Railways of Central America: Retalhuleu 10.28 a.m. to Champerico 12.30 p.m. (Official Guide, May 1948, IRCA, Champerico Branch (Guatemala))."
+#train col=T1 num="" dir=down days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Retalhuleu 4.15 p.m. to Champerico 5.40 p.m., daily except Tuesday (Official Guide, May 1948, IRCA, Champerico Branch (Guatemala))."
+#train col=T2 num="" dir=up days=daily kind=passenger note="International Railways of Central America: Champerico 1.10 p.m. to Retalhuleu 3.35 p.m. (Official Guide, May 1948, IRCA, Champerico Branch (Guatemala))."
+#train col=T3 num="" dir=up days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger note="International Railways of Central America: Champerico 6.00 p.m. to Retalhuleu 7.30 p.m., daily except Tuesday (Official Guide, May 1948, IRCA, Champerico Branch (Guatemala))."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Retalhuleu, Guat.",1,Guat.,C,lv 10.28a,lv 4.15p,ar 3.35p,ar 7.30p
+8.7,"Las Cruces, Guat.",1,Guat.,C,11.00a,4.45p,2.45p,7.05p
+27.1,"Champerico, Guat.",1,Guat.,C,ar 12.30p,ar 5.40p,lv 1.10p,lv 6.00p

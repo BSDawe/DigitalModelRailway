@@ -1,0 +1,12 @@
+# International Railways of Central America (I.R.C.A.), Ocos Branch (Guatemala) (Official Guide, May 1948; no table numbers or dates printed; Brendan's images, 28 Nov 2026;
+# scans in the private repo, scans/og1948_irca/). LOCAL TIME (Central America: entered as Central time, tz C, two hours earlier on the Pacific clock; to confirm).
+# Miles as printed. No train numbers printed: columns are named T1, T2 ... NOT BUILT YET.
+# Signs (Official Guide key): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday only; # Sunday, Tuesday and Friday only;
+# natural sign Tuesday, Thursday and Saturday only; black square Wednesday, Friday and Sunday only; bullet daily except Tuesday; || meals.
+#train col=T0 num="" dir=down days="Sun,Tue,Fri" kind=passenger note="International Railways of Central America: Ayutla 3.05 a.m. to Ocos 4.11 a.m., Sunday, Tuesday and Friday (Official Guide, May 1948, IRCA, Ocos Branch (Guatemala))."
+#train col=T1 num="" dir=down days="Sun,Tue,Fri" kind=passenger note="International Railways of Central America: Ayutla 5.35 p.m. to Ocos 6.41 p.m., Sunday, Tuesday and Friday (Official Guide, May 1948, IRCA, Ocos Branch (Guatemala))."
+#train col=T2 num="" dir=up days="Sun,Tue,Fri" kind=passenger note="International Railways of Central America: Ocos 4.30 a.m. to Ayutla 5.35 a.m., Sunday, Tuesday and Friday (Official Guide, May 1948, IRCA, Ocos Branch (Guatemala))."
+#train col=T3 num="" dir=up days="Sun,Tue,Fri" kind=passenger note="International Railways of Central America: Ocos 7.10 p.m. to Ayutla 8.40 p.m., Sunday, Tuesday and Friday (Official Guide, May 1948, IRCA, Ocos Branch (Guatemala))."
+mile,station,principal,prov,tz,T0,T1,T2,T3
+0,"Ayutla, Guat.",1,Guat.,C,lv 3.05a,lv 5.35p,ar 5.35a,ar 8.40p
+13.0,"Ocos, Guat.",0,Guat.,C,ar 4.11a,ar 6.41p,lv 4.30a,lv 7.10p
