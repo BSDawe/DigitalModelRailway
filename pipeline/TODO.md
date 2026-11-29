@@ -9,6 +9,9 @@ Last updated 27 November 2026 (Version 246).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Utah interurbans (Brendan, 28 Nov 2026): Mississippi Rails Utah_Interurbans.kmz (private repo traces/msrails/): Bamberger RR Salt Lake City - Ogden (43 mi), Salt Lake &
+  Utah (80 mi), Ogden Logan & Idaho / Utah-Idaho Central (158 mi). By the file's own notes only the Bamberger ran in 1948 (to 6 Sept 1952); the Salt Lake & Utah ended 1 March 1946
+  and the Utah-Idaho Central 28 Feb 1947. NOT BUILT: waiting for the Bamberger timetable (Official Guide page).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
   (Chicago_Interurbans_1948.kml, private repo traces/chicago/): CNS&M 263 mi of pieces (with some Milwaukee Road), CA&E 101 mi (main line, Aurora, Batavia, Elgin, Geneva,
   Hillside and Mount Carmel spurs), and the Chicago 'L' by its pre-1947 companies. Stations are unnamed polygons on the interurbans (centroid onto the track; names from the
