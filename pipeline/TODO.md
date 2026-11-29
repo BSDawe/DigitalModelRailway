@@ -2,22 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 27 November 2026 (Version 245).
+Last updated 27 November 2026 (Version 246).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] International Railways of Central America and the Salvador Railway (Brendan, 28 Nov 2026: "a fun one"). Received (private repo traces/irca/): IRCA_SRy_Tracks.gpkg (680 OSM ways,
-  about 1,420 km, nearly all tagged abandoned / disused, 914 mm gauge: Ayutla - Guatemala - Puerto Barrios, Zacapa - Texis Jct. - San Salvador, San Salvador - Cojutepeque - San
-  Miguel - La Union, the Ahuachapan and Sonsonate lines) and IRCA_SRy_Station_Points.gpkg (14 points: Guatemala, Puerto Barrios, Zacapa, Texis Junction, San Salvador,
-  Cojutepeque, Zacatecoluca, San Miguel, Miraflores, La Union, Aguilares, Ahuachapan, Sonsonate, and an unnamed one at the Mexican border, Ayutla). NOT BUILT.
-  Transcribed 28 Nov 2026 (timetables_irca/, Official Guide May 1948, no table numbers): Guatemala City - Ayutla, Puerto Barrios - Guatemala City, Zacapa - San Salvador,
-  Texis Jct. - Santa Ana - Ahuachapan, San Salvador - Cutuco, and the San Felipe, San Jose, San Antonio, Champerico and Ocos branches. Livery: banana yellow (Brendan, 28 Nov 2026:
-  a United Fruit client). The Salvador Railway (British-owned, San Salvador - Santa Ana - Sonsonate - Acajutla) is not in the 1948 Official Guide (Brendan): source wanted.
-  Still needed: a basemap for Central America (the water layers stop at the U.S.: the Pacific and
-  the Caribbean would draw as land; Natural Earth coast / ocean from GitHub would do); local time zones (Guatemala and El Salvador, Central time in 1948?); a view.
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
   (Chicago_Interurbans_1948.kml, private repo traces/chicago/): CNS&M 263 mi of pieces (with some Milwaukee Road), CA&E 101 mi (main line, Aurora, Batavia, Elgin, Geneva,
   Hillside and Mount Carmel spurs), and the Chicago 'L' by its pre-1947 companies. Stations are unnamed polygons on the interurbans (centroid onto the track; names from the
@@ -337,6 +328,11 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 246 (28 Nov 2026)
+- The IRCA (Guatemala and El Salvador), banana yellow. Open: the Ocos, San Felipe and San Antonio branches dashed (no track; Mulua - San Felipe 4.4 mi straight against 9.4
+  printed: the San Felipe point is Claude's, approximate); Claude's points for Champerico, San Jose, Ocos, San Felipe, San Antonio; most stations by printed mileage; the
+  Texis Jct. 12.35 p.m. - Santa Ana 4.00 p.m. run as printed; the split trains at Mazatenango (daily / daily except Tuesday) not joined; no basemap south of the U.S.;
+  the Salvador Railway (San Salvador - Santa Ana - Sonsonate - Acajutla, British-owned) wanted: not in the 1948 Official Guide.
 ### Done in Version 245 (28 Nov 2026)
 - NP Sand Point and GN Bonner's Ferry at Brendan's points. GN Bonner's Ferry - Sand Point traces 33.9 mi against 29 printed.
 ### Done in Version 244 (28 Nov 2026)

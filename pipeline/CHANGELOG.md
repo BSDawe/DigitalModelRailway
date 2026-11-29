@@ -3448,3 +3448,16 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Brendan's station points (28 Nov 2026): NP Sand Point, Idaho (48.276452, -116.545449; np_lines.HAND, was Claude's town point) and GN Bonner's Ferry, Idaho (48.695184,
   -116.313651, approximate; gn_lines.HAND, was by printed mileage). Bonner's Ferry - Sand Point accepted at 33.9 mi traced against 29 printed (gnmw_build OVER gn_t004 force).
 - Counts unchanged: 807 lines, 5541 trips, 9515 stops, 78 agencies; check_gtfs 0 problems.
+
+## Version 246
+- The International Railways of Central America (Brendan, 28 Nov 2026; Official Guide, May 1948, no table numbers; timetables_irca/*.csv): Guatemala City - Ayutla (Mexican
+  frontier), Puerto Barrios - Guatemala City, Zacapa - San Salvador, Texis Jct. - Santa Ana - Ahuachapan, San Salvador - Cutuco, and the San Felipe, San Jose, San Antonio,
+  Champerico and Ocos branches. New step irca_build.py with irca_lines.py (its own Lambert projection); kind IR, banana yellow #e6bf1a (Brendan: a United Fruit client).
+  Local time entered as Central (Brendan: fine), shown on the Pacific clock. View "Guatemala and El Salvador" (Central time).
+- Track: Brendan's OSM GeoPackage (tools/irca_import.py -> traces/irca/irca.geojson; (c) OpenStreetMap contributors, ODbL) with six ties of 0.15 - 0.65 km across gaps in the
+  OSM pieces (traces/irca/irca_links.geojson). All main lines and the San Jose and Champerico branches on track. No track (Brendan): the Ocos, San Felipe and San Antonio branches,
+  drawn dashed. Stations: Brendan's 13 points; Claude's approximate points for Champerico, San Jose, Ocos, San Felipe, San Antonio; Cutuco at the trace's end beyond La Union;
+  the rest by printed mileage. The basemap is unchanged (Brendan): no coast or water south of the U.S.
+- Page: shortName drops ", Guat." / ", Salv.".
+- The Salvador Railway is not in the 1948 Official Guide (Brendan): left out until a source is found.
+- Counts: 817 lines, 5593 trips, 9605 stops, 79 agencies; check_gtfs 0 problems.

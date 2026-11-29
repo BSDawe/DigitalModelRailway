@@ -685,6 +685,26 @@
     "timetables_np/np_t044i.csv",
     "timetables_np/np_t066.csv"
    ]
+  },
+  {
+   "name": "irca_build",
+   "script": "irca_build.py",
+   "inputs": [
+    "irca_lines.py",
+    "traces/irca/irca.geojson",
+    "traces/irca/irca_links.geojson",
+    "traces/irca/irca_stations.geojson",
+    "timetables_irca/irca_ahuachapan.csv",
+    "timetables_irca/irca_ayutla.csv",
+    "timetables_irca/irca_barrios.csv",
+    "timetables_irca/irca_champerico.csv",
+    "timetables_irca/irca_cutuco.csv",
+    "timetables_irca/irca_ocos.csv",
+    "timetables_irca/irca_sanantonio.csv",
+    "timetables_irca/irca_sanfelipe.csv",
+    "timetables_irca/irca_sanjose.csv",
+    "timetables_irca/irca_zacapa.csv"
+   ]
   }
  ]
 }
