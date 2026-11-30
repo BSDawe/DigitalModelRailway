@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 262). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 263). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -360,6 +360,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 263: Cedar Falls cars half-hourly; search in the title card; zoom out to the continent, minor stations thinned; Milwaukee Spokane - Marengo on UP track; CPR Vancouver stub and BL Sapperton - New Westminster pared (track_fixes.py).
 - 262: Waterloo - Cedar Falls cars end at Waterloo Road and 14th Street (1948; Alexander Rapp).
 - 261: electrified main-line track drawn solid (electrified.py, at assembly); MC - IC connector is MC track.
 - 260: Charles City Western terminal at the start of the Marble Rock piece (no gap).
@@ -388,7 +389,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
-- 169 - 171: Furness Red Cross and Blue Peter ships; Fort Amherst to Bermuda; ocean lanes kept off land; Argentia branch from OSM.
 - 168: CN Montreal District employee timetable (June 1948): stations, Montreal Nord locals, Oka trains (ETT_MONTREAL_1948.md).
 - 167: through-train joins on overlapping days.
 

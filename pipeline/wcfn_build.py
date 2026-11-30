@@ -2,8 +2,8 @@
 (timetables_wcfn/wcfn_t001.csv, rail trains only) and Waterloo - Waverly (wcfn_t002.csv); an electric interurban (owner 'wcfn', drawn as interurban track), colour Claude's
 pick (Brendan: interurban colours are unimportant). Track: Mississippi Rails' Waterloo_Cedar_Falls__Northern_RR.kmz (traces/wcfn/wcfn.geojson: the WCF&N folder less
 the "Cedar Rapids abandoned" stub; "Waterloo abandoned" kept, the only link to the Waverly line; and the 1910 Waterloo streetcar folder, which reaches the downtown terminal). Waterloo station: Brendan's terminal point (29 Nov 2026), reached over the 1910 streetcar pieces (now
-included: Cedar Rapids 61.7 mi traced / 59.28 printed, Waverly 21.3 / 22.09); Cedar Rapids at Brendan's approximate 1948 terminal (29 Nov 2026) on his approach piece; Waverly at the trace end; other stations by printed mileage. Waterloo - Cedar Falls street cars (wcfn_t003.csv): simulated, three round trips a.m. and three p.m. as the Guide says,
-no times printed (Brendan, 29 Nov 2026); Cedar Falls at Waterloo Road and 14th Street / Utility Parkway (the CGW tracks): the
+included: Cedar Rapids 61.7 mi traced / 59.28 printed, Waverly 21.3 / 22.09); Cedar Rapids at Brendan's approximate 1948 terminal (29 Nov 2026) on his approach piece; Waverly at the trace end; other stations by printed mileage. Waterloo - Cedar Falls street cars (wcfn_t003.csv): simulated half-hourly, 6.00 a.m. - 11.30 p.m. (more cars delivered
+March 1948: Alexander Rapp; Brendan, 30 Nov 2026; the Guide prints three round trips a.m. and three p.m., no times); Cedar Falls at Waterloo Road and 14th Street / Utility Parkway (the CGW tracks): the
 line along Main Street to downtown was abandoned in 1941, passengers changing to the "loop bus" (Alexander Rapp, via Brendan, 30 Nov 2026). Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer

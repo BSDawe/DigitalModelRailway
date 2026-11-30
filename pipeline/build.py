@@ -202,6 +202,7 @@ def finish(state):
     if miss: print('  real_ends: no such trips', miss)
     import station_names                                               # names by zoom (city / station), owners, CPR (22 November 2026)
     print('  station_names:', station_names.apply(viz, gt), 'stations renamed')
+    import track_fixes; print('  track fixes:', track_fixes.apply(viz), 'lines trimmed')
     import electrified                                                 # electrified main-line track: solid at main-line width (29 November 2026)
     _el = electrified.apply(viz); print(f'  electrified: {_el[0]} lines', ('; missing lines ' + str(_el[1])) if _el[1] else '')
     write_state(viz, gt)

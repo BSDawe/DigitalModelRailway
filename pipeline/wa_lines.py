@@ -58,6 +58,7 @@ def _owner(f):
     if 'rts on Northern Pacific' in (f['name'] or ''): return [dict(f, own='np')]   # the SP&S over the NP (Pasco - Ainsworth Jct): NP track
     if f['rail'] not in ('up', 'milw'): return [f]
     if f['name'] == 'Tacoma WA to Renton WA': return [dict(f, own='milw')]
+    if f['rail'] == 'milw' and f['name'] in ('Spokane WA to Cheney WA', 'Cheney WA to Marengo WA'): return [dict(f, own='up')]   # the Milwaukee over the UP, Spokane - Marengo (Brendan, 30 Nov 2026)
     if f['name'] == 'Renton WA to Seattle WA':
         c = f['coords']; P = fwd(*BLACK_RIVER); k = min(range(len(c)), key=lambda i: math.dist(fwd(*c[i]), P))
         return [g for g in (dict(f, coords=c[:k + 1], own='milw'), dict(f, coords=c[k:], own='up')) if len(g['coords']) > 1]

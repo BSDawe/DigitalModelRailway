@@ -3581,3 +3581,15 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - WCF&N Waterloo - Cedar Falls street cars end at Waterloo Road and 14th Street / Utility Parkway (the CGW tracks) in Cedar Falls: the Main Street line to downtown was
   abandoned in 1941 and passengers changed to the "loop bus" (Alexander Rapp, via Brendan, 30 Nov 2026). 6.5 mi traced (the simulated schedule unchanged, 30 minutes).
 - Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 263
+- Waterloo - Cedar Falls street cars half-hourly (Brendan, 30 Nov 2026: the WCF&N took more street cars in March 1948, Alexander Rapp; half-hourly by 1950): simulated, every
+  30 minutes from both ends 6.00 a.m. - 11.30 p.m., 25 minutes each way, all times estimated (timetables_wcfn/wcfn_t003.csv; 72 trips).
+- Page (Brendan, 29 - 30 Nov 2026): the search box moved into the title card (hidden with the boxes; results open below it); the hand zoom goes out to the whole continent
+  (view.k down to 0.00025, was 0.0025); minor stations are dropped from FAR_K 0.0026 outwards (was 0.0009, below the old hand-zoom limit, so only some views reached it), by
+  hand or by a view (the Regina view now thins too). Frame times unchanged (tools/perf.py: 3 - 4 ms; whole map 10 ms).
+- Milwaukee Road Spokane - Marengo drawn as Union Pacific track (Brendan, 30 Nov 2026: the Milwaukee ran over the UP there; wa_lines.py _owner: the Milwaukee KMZ's Spokane -
+  Cheney and Cheney - Marengo pieces own up); wa_build re-run (its readers unaffected: stations unchanged).
+- New track_fixes.py, applied at assembly: the CP lines' 150 m stub west of Vancouver (CPR) pared (cp, cpm, cpc, kv start at the station); the Burnaby Lake line ends at
+  Sapperton, its Sapperton - New Westminster (Columbia Street) track out of use in 1948 moved to the background interurban track (no 1942 trip went beyond Sapperton).
+- Counts: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
