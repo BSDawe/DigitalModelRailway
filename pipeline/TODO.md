@@ -152,6 +152,9 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] ESL livery colour: the placeholder is #7a2430. (V145)
 
 ## Work for Claude
+- [ ] New Westminster (Brendan, 29 Nov 2026): prune the B.C. Electric track from Sapperton to the Columbia Street station, out of use in 1948, from the drawn lines; keep it in the
+  background like the other BCER context track.
+- [ ] Vancouver (CPR) (Brendan, 29 Nov 2026): pare back the CPR track drawn west of the station.
 - [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
