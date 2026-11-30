@@ -6,8 +6,9 @@ H0 = ['Milwaukee Road, Table 20, Chicago - Milwaukee - Green Bay - Iron Mountain
  'Chicago - Milwaukee rows not entered (No. 9 *7.40 - 9.05 p.m., No. 19 *5.15 - 6.35, No. 21 *12.30 - 1.50 p.m.; up No. 2 Milwaukee 5.05 - Chicago 6.50 a.m., Nos. 10 / 12 10.10 - 11.30 a.m.,',
  'No. 14 8.05 - 9.40 p.m.: Table 1 has Nos. 14 and the main-line trains; the others to check at the build). Marinette / Menominee rows (square: via connecting bus from Coleman):',
  'not entered. Champion - Calumet is the Duluth, South Shore & Atlantic and Mineral Range ("D.S.S.& Atl.& M.R."; Calumet Mineral Range Station): track to find at the build.',
- 'No. 10 (dagger, daily except Sunday; Milwaukee - Green Bay Washington St.) is under the page gutter and is NOT ENTERED (Brendan: "a bit of a mess"). No. 12 (section sign, Sunday)',
- 'Green Bay 7.25 - Milwaukee 10.00 a.m. is the same run on Sundays.']
+ 'No. 10 (dagger, daily except Sunday; Green Bay Washington St. 7.00 - Milwaukee 10.00 a.m.) is under the page gutter in the May Guide: its times are taken from Brendan\'s image',
+ 'of the same table in an April 1948 timetable (30 Nov 2026; private repo scans/og1948_milw/milw_t020_april_no10.png), matching what shows of the May column. No. 12 (section sign,',
+ 'Sunday) Green Bay 7.25 - Milwaukee 10.00 a.m. is the Sunday run.']
 S = '''85 Milwaukee*
 93 North Milwaukee
 102 Thiensville
@@ -66,6 +67,8 @@ T = [
    links='from Chicago (*12.30 p.m.); same 21 at Channing (to Ontonagon, milw_t020o)'),
  train(ST, 'No2', '2', 'up', 'daily', 'p', 'The Copper Country Limited', rev('4.45,5.10,5.27,6.23,7.10,7.28,ar 7.42 / lv 7.55,8.16,f8.29,f8.34,ar 8.55 / lv 9.15,9.21,f9.31,10.00,ar 10.20 / lv 10.45,f11.00,11.15,f11.24,11.40,f11.50,f11.55,12.01,12.15,f12.22,f12.33,f12.40,ar 1.10 / lv 1.30,ar 1.40 / lv 1.50,2.00,-,-,2.34,2.47,b2.57,-,-,3.27,-,-,-,-,-,-,-,-,-,4.55'), SRC,
    links='on to Chicago (6.50 a.m.); cars from Sault Ste. Marie by Soo Line No. 7 at Pembine (Table 23)'),
+ train(ST, 'No10', '10', 'up', 'ex Sun', 'a', '', rev('-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,7.00,7.08,7.20,7.29,7.38,7.50,8.00,8.07,8.17,8.30,8.38,8.42,8.51,9.00,9.08,9.14,9.21,9.31,-,10.00'), SRC + '; No. 10 times from the same table in the April 1948 timetable',
+   links='on to Chicago (11.30 a.m.; Milwaukee lve. 10.10)'),
  train(ST, 'No12', '12', 'up', 'Sun', 'a', '', rev('-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,7.25,7.33,f7.44,f7.53,f8.00,8.11,8.20,8.25,f8.35,f8.47,f8.54,f8.58,9.05,f9.12,f9.20,f9.25,f9.28,f9.34,-,10.00'), SRC,
    links='on to Chicago (11.30 a.m.; column 12-10)'),
  train(ST, 'No14', '14', 'up', 'daily', 'p', 'The Chippewa', rev('-,-,-,-,-,-,-,-,-,-,2.00,2.08,-,2.45,ar 3.05 / lv 3.05,-,3.32,-,3.55,-,-,4.11,-,f4.26,-,-,ar 5.00 / lv 5.10,ar 5.19 / lv 5.25,-,-,-,6.02,6.13,e6.22,e6.27,e6.34,6.48,-,-,-,-,-,-,-,-,-,7.55'), SRC,

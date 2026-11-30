@@ -4,8 +4,9 @@
 # Chicago - Milwaukee rows not entered (No. 9 *7.40 - 9.05 p.m., No. 19 *5.15 - 6.35, No. 21 *12.30 - 1.50 p.m.; up No. 2 Milwaukee 5.05 - Chicago 6.50 a.m., Nos. 10 / 12 10.10 - 11.30 a.m.,
 # No. 14 8.05 - 9.40 p.m.: Table 1 has Nos. 14 and the main-line trains; the others to check at the build). Marinette / Menominee rows (square: via connecting bus from Coleman):
 # not entered. Champion - Calumet is the Duluth, South Shore & Atlantic and Mineral Range ("D.S.S.& Atl.& M.R."; Calumet Mineral Range Station): track to find at the build.
-# No. 10 (dagger, daily except Sunday; Milwaukee - Green Bay Washington St.) is under the page gutter and is NOT ENTERED (Brendan: "a bit of a mess"). No. 12 (section sign, Sunday)
-# Green Bay 7.25 - Milwaukee 10.00 a.m. is the same run on Sundays.
+# No. 10 (dagger, daily except Sunday; Green Bay Washington St. 7.00 - Milwaukee 10.00 a.m.) is under the page gutter in the May Guide: its times are taken from Brendan's image
+# of the same table in an April 1948 timetable (30 Nov 2026; private repo scans/og1948_milw/milw_t020_april_no10.png), matching what shows of the May column. No. 12 (section sign,
+# Sunday) Green Bay 7.25 - Milwaukee 10.00 a.m. is the Sunday run.
 # This file: Channing - Ontonagon. No. 21 arr. Channing 7.55, lve. 8.02 p.m.; No. 14 arr. Channing 1.50, lve. *2.00 p.m.
 # x (No. 21 Sidnaw 9.23): will wait until 10.00 p.m. for passengers from D.S.S.& A. Ry. train No. 7.
 #train col=No21 num=21 dir=down days=daily kind=passenger name="The Chippewa" note="Milwaukee Road No. 21 (The Chippewa), daily: Channing 8.02 p.m. to Ontonagon 10.50 p.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="same 21 at Channing (milw_t020)"

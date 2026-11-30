@@ -13,8 +13,7 @@ Last updated 29 November 2026 (Version 269).
   (Brendan, 30 Nov 2026), so expect Tables 1 - 109.
   Transcribing as pages arrive (build after all are in): Tables 1 - 23 done (no file for Table 18, Milton - Janesville, which repeats Tables 13 / 16, or Table 23, Chicago - Sault Ste. Marie, which is Milwaukee No. 9 / 2 to Pembine plus Soo Line Nos. 8 / 7, on_soo_t007) (timetables_milw/milw_t001 - t010.csv; generator scripts in timetables_milw/src/;
   scans in the private repo scans/og1948_milw/). Brendan's approach into Chicago Union Station (30 Nov 2026): private repo traces/milw/milw_chicago_union_station_approach.kml.
-  Table 20 No. 10 (dagger, Milwaukee - Green Bay, Chicago 11.30 a.m.) is under the page gutter: not entered (Sunday No. 12 is). Table 20 Champion - Calumet runs on the
-  DSS&A / Mineral Range: needs track.
+  Table 20 No. 10 entered from Brendan's April 1948 image (the May column is under the gutter). Table 20 Champion - Calumet runs on the DSS&A / Mineral Range: needs track.
   Table 16 No. 137 (Chicago 2.05 p.m. - Fox Lake): day sign hidden by the gutter, entered daily except Sunday as a guess; the first additional train (leave Chicago
   section-sign 7.?3 a.m.) entered 7.53 per Brendan. Table 11 is entered Marquette west only (Madison - Marquette from Table 13, Chicago / Milwaukee - Madison from Tables 16, 17).
   Chicago - Milwaukee trains not in Table 1 are in milw_t017c (Chicago, Western Ave., Milwaukee only): check against any later Chicago - Milwaukee table.
