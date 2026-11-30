@@ -1,0 +1,86 @@
+# Milwaukee Road, Table 3, Chicago - Milwaukee - St. Paul - Minneapolis - Gallatin Gateway - Butte - Spokane - Seattle - Tacoma, continued from Table 2 (Official Guide, May 1948,
+# page 985; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t002c.png, printed sideways). Missoula - Seattle - Tacoma.
+# MOUNTAIN TIME to Avery, PACIFIC TIME from Avery (Avery tz M/P: both printed). Miles from Chicago; Seattle - Tacoma printed from Seattle (0 - 38) and entered as 2189 + that. NOT BUILT YET.
+# "Electrically Operated" Missoula - Avery and Othello - Seattle (bracketed in the table).
+# Arrive / leave rows (Alberton, Avery, Spokane, Cle Elum, Seattle) entered as one row; up trains read the lower row as the arrival. Black River is printed twice (Seattle line,
+# 2179, and Tacoma line, 9 from Seattle): no train stops at either; entered once.
+# Signs kept as printed where a letter: f stops on signal; o (stops to take or leave revenue passengers for or from Spokane and beyond and to take or leave revenue passengers
+# for or from Seattle or beyond); y (stops on signal to take or leave revenue passengers). Signs without a letter dropped from the time: colon (stops to take or leave revenue
+# passengers for or from Spokane or beyond): Superior, Nos. 17 and 18; square-root sign (stops to take or leave revenue passengers for or from west of Spokane, or for or from
+# Missoula and east): Plummer Junction and Worley, Nos. 17 and 18; square (from or for beyond Harlowton, or for or from Spokane or beyond): Haugan, No. 18; Psi on No. 15 Othello
+# 5.00 ("Arrives 4.45 a.m."): entered ar 4.45 / lv 5.00. Squares with no time (No. 17 Primrose - Falcon, No. 18 likewise): not entered.
+# "Rail-Auto Service available at this point" (car sign) at Missoula, Spokane, Seattle, Tacoma.
+#train col=No15 num=15 dir=down days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 15 (The Olympian Hiawatha), daily: Missoula 8.19 p.m. to Tacoma 11.45 a.m. Pacific time (Official Guide, May 1948, Table 3, February 22, 1948)." links="same 15 at Missoula (Table 2)"
+#train col=No17 num=17 dir=down days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 17 (The Columbian), daily: Missoula 2.50 p.m. to Tacoma 9.05 a.m. Pacific time (Official Guide, May 1948, Table 3, February 22, 1948)." links="same 17 at Missoula (Table 2)"
+#train col=No16 num=16 dir=up days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 16 (The Olympian Hiawatha), daily: Tacoma 1.30 p.m. to Missoula 5.49 a.m. Mountain time (Official Guide, May 1948, Table 3, February 22, 1948)." links="same 16 at Missoula (Table 2)"
+#train col=No18 num=18 dir=up days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 18 (The Columbian), daily: Tacoma 8.45 p.m. to Missoula 4.01 p.m. Mountain time (Official Guide, May 1948, Table 3, February 22, 1948)." links="same 18 at Missoula (Table 2)"
+mile,station,principal,prov,tz,No15,No17,No16,No18
+1642,"Missoula, Mont.",1,MT,M,lv 8.19p,lv 2.50p,ar 5.49a,ar 4.01p
+1651,"Primrose, Mont.",0,MT,M,,,,
+1657,"Frenchtown, Mont.",0,MT,M,,,,
+1668,"Soudan, Mont.",0,MT,M,,,,
+1673,"Alberton, Mont.",0,MT,M,,,,
+1680,"Cyr, Mont.",0,MT,M,,,,
+1688,"Tarkio, Mont.",0,MT,M,,,,
+1696,"Cobden, Mont.",0,MT,M,,,,
+1704,"Superior, Mont.",1,MT,M,,4.19p,,2.40p
+1710,"Ashmore, Mont.",0,MT,M,,,,
+1717,"St. Regis, Mont.",0,MT,M,,,,
+1726,"Drexel, Mont.",0,MT,M,,,,
+1730,"Henderson, Mont.",0,MT,M,,,,
+1732,"DeBorgia, Mont.",0,MT,M,,,,
+1736,"Haugan, Mont.",0,MT,M,,o5.18p,,1.45p
+1741,"Saltese, Mont.",0,MT,M,,,,
+1750,"East Portal, Mont.",0,MT,M,,,,
+1752,"Roland, Idaho",0,ID,M,,,,
+1757,"Adair, Idaho",0,ID,M,,,,
+1761,"Falcon, Idaho",0,ID,M,,,,
+1774,"Avery, Idaho",1,ID,M/P,ar 11.30p / lv 10.35p,ar 6.53p / lv 6.03p,ar 1.20a / lv 2.25a,ar 11.15a / lv 12.25p
+1779,"Ethelton, Idaho",0,ID,P,,,,
+1786,"Marble Creek, Idaho",0,ID,P,,,,
+1796,"Calder, Idaho",0,ID,P,,f6.44p,,f10.27a
+1807,"St. Joe, Idaho",0,ID,P,,f7.01p,,f10.08a
+1819,"St. Maries, Idaho",1,ID,P,,7.25p,,9.48a
+1825,"Ramsdell, Idaho",0,ID,P,,,,
+1831,"Pedee, Idaho",0,ID,P,,,,
+1838,"Plummer Junction, Idaho",0,ID,P,,8.01p,,9.10a
+1844,"Worley, Idaho",0,ID,P,,8.11p,,8.58a
+1851,"Setters, Idaho",0,ID,P,,,,
+1858,"Manito, Wash.",0,WA,P,,,,
+1879,"Spokane, Wash.",1,WA,P,ar 1.45a / lv 1.55a,ar 9.15p / lv 9.40p,ar 9.55p / lv 10.15p,ar 7.30a / lv 8.00a
+1896,"Cheney, Wash.",0,WA,P,,10.14p,,6.56a
+1941,"Marengo, Wash.",0,WA,P,,11.13p,,6.00a
+1950,"Ralston, Wash.",0,WA,P,,f11.27p,,f5.33a
+1965,"Lind, Wash.",0,WA,P,,11.45p,,5.13a
+1977,"Roxboro, Wash.",0,WA,P,,f12.05a,,f4.52a
+1987,"Warden, Wash.",0,WA,P,,f12.20a,,f4.42a
+2000,"Othello, Wash.",1,WA,P,ar 4.45a / lv 5.00a,12.55a,7.35p,4.27a
+2009,"Taunton, Wash.",0,WA,P,,,,
+2015,"Corfu, Wash.",0,WA,P,,o1.14a,,o3.50a
+2025,"Smyrna, Wash.",0,WA,P,,o1.25a,,o3.35a
+2038,"Beverly, Wash.",0,WA,P,,1.44a,,3.15a
+2067,"Kittitas, Wash.",0,WA,P,,2.58a,,2.08a
+2074,"Ellensburg, Wash.",1,WA,P,6.57a,3.11a,5.33p,1.54a
+2080,"Thorp, Wash.",0,WA,P,,o3.23a,,o1.42a
+2089,"Horlick, Wash.",0,WA,P,,,,
+2099,"Cle Elum, Wash.",1,WA,P,ar 7.31a / lv 7.31a,ar 3.58a / lv 3.58a,ar 5.01p / lv 5.01p,ar 1.15a / lv 1.15a
+2110,"Easton, Wash.",0,WA,P,,o4.18a,,o12.58a
+2119,"Whittier, Wash.",0,WA,P,,,,
+2128,"Hyak, Wash.",0,WA,P,,o4.53a,,o12.32a
+2130,"Rockdale, Wash.",0,WA,P,,o5.00a,,o12.25a
+2136,"Bandera, Wash.",0,WA,P,,,,
+2141,"Garcia, Wash.",0,WA,P,,,,
+2150,"Cedar Falls, Wash.",0,WA,P,,5.53a,,11.40p
+2154,"Barneston, Wash.",0,WA,P,,,,
+2161,"Landsburg, Wash.",0,WA,P,,,,
+2163,"Noble, Wash.",0,WA,P,,,,
+2166,"Maple Valley, Wash.",0,WA,P,,o6.30a,,o11.12p
+2170,"Cedar Mountain, Wash.",0,WA,P,,,,
+2177,"Renton, Wash.",0,WA,P,9.53a,6.45a,3.06p,10.54p
+2179,"Black River, Wash.",0,WA,P,,,,
+2189,"Seattle, Wash.",1,WA,P,ar 10.30a / lv 10.45a,ar 7.30a / lv 7.50a,ar 2.30p / lv 2.45p,ar 10.00p / lv 10.30p
+2198,"Kent, Wash.",0,WA,P,,y8.20a,,y9.20p
+2203,"Auburn, Wash.",0,WA,P,,y8.28a,,y9.12p
+2210,"Sumner, Wash.",0,WA,P,,8.40a,,9.02p
+2212,"North Puyallup, Wash.",0,WA,P,,y8.44a,,y8.58p
+2220,"Tacoma, Wash.",1,WA,P,ar 11.45a,ar 9.05a,lv 1.30p,lv 8.45p

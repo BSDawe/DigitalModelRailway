@@ -1,0 +1,190 @@
+# Milwaukee Road, Table 2, Chicago - Milwaukee - St. Paul - Minneapolis - Gallatin Gateway - Butte - Spokane - Seattle - Tacoma (Official Guide, May 1948; table dated
+# February 22, 1948; Brendan's images, 30 Nov 2026; scans in the private repo, scans/og1948_milw/milw_t002a/b.png). Minneapolis - Missoula. CENTRAL TIME to Mobridge, MOUNTAIN TIME
+# from Mobridge (Mobridge tz C/M: arrival Central, departure Mountain, both printed). Miles from Chicago. NOT BUILT YET.
+# The Chicago, Milwaukee and St. Paul rows at the head of the table repeat Table 1 (with older times: No. 101 St. Paul 7.18, No. 17 St. Paul 8.20): not entered; Table 1 has them.
+# Arrive / leave rows (Montevideo, Aberdeen, Mobridge, Marmarth, Miles City, Melstone, Harlowton, Three Forks, Butte, Deer Lodge, Minneapolis) entered as one row; up trains read
+# the lower row as the arrival.
+# Column 101-5: No. 101 (Table 1) to Minneapolis, then No. 5 from Minneapolis 9.30 p.m. daily to Aberdeen (*6.35 a.m.), then daily except Sunday (dagger) Aberdeen 7.20 a.m. -
+# Marmarth 5.10 p.m.: two trips, No5 and No5x. No. 6 likewise: Marmarth (dagger) 9.30 a.m. - Aberdeen 8.20 p.m., then daily (*) Aberdeen 9.15 p.m. - Minneapolis 7.15 a.m.; it
+# goes on as Table 1's No. 6 (The Morning Hiawatha, Minneapolis 7.50 a.m.).
+# Gallatin Gateway (1482, branch from Three Forks) has rows marked with a triangle: "During Yellowstone Park season only"; no times: not entered.
+# The Lewistown and Great Falls rows under Harlowton (No. 17 column: arr. Lewistown 9.10, Great Falls 2.00; No. 18 column: lve. Great Falls *4.35, Lewistown 9.15) are branch
+# connections: not entered.
+# Signs kept as printed where a letter (the cell parser takes one letter): f stops on signal; e (stops on signal only to take or leave revenue passengers); q (stops daily, except
+# Sunday); u, v, x, y, z conditional stops per the legend. Signs without a letter are dropped from the time and listed here: square (stops to leave or take revenue passengers
+# from or for beyond Harlowton or for or from Spokane or beyond): No. 18 Mildred 6.23, Vananda 3.48, Melstone 2.50, Lavina 1.45, Ryegate 1.24, McIntosh 11.13, Reeder 8.54, Rhame
+# 8.35; natural sign (stops to leave or take revenue passengers from or for Aberdeen or beyond or to leave revenue passengers for Marmarth or beyond): Selby, Nos. 17 and 18.
+# Stops with a sign and no time are not entered: squares (No. 18, between Harlowton and Missoula), triangles (stops to leave or take revenue passengers from or for Othello or
+# beyond; No. 18, Silver Bow and Garrison - Bonner Junction), x and double dagger at McLaughlin (Nos. 17, 18), b and flat sign (No. 18 Appleton), reversed moon (No. 18,
+# Granite Falls: stops at North Granite Falls to let off revenue passengers from Spokane and west).
+# As printed: No. 18 Reeder 8.54 a.m. (the same as Bowman, 23 miles on); No. 6 Bongards 5.32 a.m. after Cologne 5.55 a.m. reading up (3 miles).
+#train col=No5 num=5 dir=down days=daily kind=passenger note="Milwaukee Road No. 5, daily: Minneapolis 9.30 p.m. to Aberdeen 6.35 a.m. (Official Guide, May 1948, Table 2, February 22, 1948)." links="connection from 101 at Minneapolis (Table 1, column 101-5); same 5x at Aberdeen (ex Sun)"
+#train col=No5x num=5 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 5, daily except Sunday: Aberdeen 7.20 a.m. to Marmarth 5.10 p.m. Mountain time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 5 at Aberdeen"
+#train col=No15 num=15 dir=down days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 15 (The Olympian Hiawatha), daily: Minneapolis 10.30 p.m. to Missoula 8.18 p.m. Mountain time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 15 at Minneapolis (Table 1) and at Missoula (Table 3)"
+#train col=No17 num=17 dir=down days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 17 (The Columbian), daily: Minneapolis 9.15 a.m. to Missoula 2.50 p.m. Mountain time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 17 at Minneapolis (Table 1) and at Missoula (Table 3)"
+#train col=No16 num=16 dir=up days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 16 (The Olympian Hiawatha), daily: Missoula 5.50 a.m. to Minneapolis 6.45 a.m. Central time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 16 at Missoula (Table 3) and at Minneapolis (Table 1)"
+#train col=No18 num=18 dir=up days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 18 (The Columbian), daily: Missoula 4.01 p.m. to Minneapolis 10.35 p.m. Central time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 18 at Missoula (Table 3) and at Minneapolis (Table 1)"
+#train col=No6x num=6 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 6, daily except Sunday: Marmarth 9.30 a.m. to Aberdeen 8.20 p.m. Central time (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 6 at Aberdeen (daily)"
+#train col=No6 num=6 dir=up days=daily kind=passenger note="Milwaukee Road No. 6, daily: Aberdeen 9.15 p.m. to Minneapolis 7.15 a.m. (Official Guide, May 1948, Table 2, February 22, 1948)." links="same 6x at Aberdeen; same 6 (The Morning Hiawatha) at Minneapolis (Table 1)"
+mile,station,principal,prov,tz,No5,No5x,No15,No17,No16,No18,No6x,No6
+421,"Minneapolis, Minn.",1,MN,C,lv 9.30p,,lv 10.30p,lv 9.15a,ar 6.45a,ar 10.35p,,ar 7.15a
+429,"St. Louis Park, Minn.",0,MN,C,f9.50p,,,,,,,f6.38a
+431,"Hopkins, Minn.",0,MN,C,f9.54p,,,,,,,f6.30a
+439,"Chanhassen, Minn.",0,MN,C,f10.05p,,,,,,,6.13a
+448,"Augusta, Minn.",0,MN,C,f10.14p,,,,,,,f5.59a
+453,"Cologne, Minn.",0,MN,C,f10.20p,,,,,,,5.55a
+456,"Bongards, Minn.",0,MN,C,f10.24p,,,,,,,5.32a
+460,"Norwood, Minn.",0,MN,C,f10.29p,,,,,,,5.25a
+466,"Plato, Minn.",0,MN,C,f10.35p,,,,,,,5.12a
+471,"Glencoe, Minn.",1,MN,C,10.49p,,,10.27a,,9.20p,,5.00a
+477,"Sumter, Minn.",0,MN,C,,,,,,,,f4.43a
+482,"Brownton, Minn.",0,MN,C,f11.01p,,,,,,,4.36a
+488,"Stewart, Minn.",0,MN,C,f11.08p,,,,,,,4.23a
+495,"Buffalo Lake, Minn.",0,MN,C,f11.15p,,,,,,,4.11a
+500,"Hector, Minn.",0,MN,C,11.20p,,,,,,,f4.01a
+509,"Bird Island, Minn.",0,MN,C,11.31p,,,,,,,3.45a
+513,"Olivia, Minn.",1,MN,C,11.45p,,,11.16a,,8.32p,,3.25a
+519,"Danube, Minn.",0,MN,C,f11.52p,,,,,,,3.10a
+525,"Renville, Minn.",0,MN,C,11.58p,,,,,,,3.00a
+531,"Sacred Heart, Minn.",0,MN,C,f12.06a,,,,,,,2.44a
+541,"Granite Falls, Minn.",1,MN,C,12.30a,,,z11.46a,,,,2.20a
+549,"Wegdahl, Minn.",0,MN,C,f12.45a,,,,,,,2.02a
+554,"Montevideo, Minn.",1,MN,C,ar 1.00a / lv 1.15a,,ar 12.45a / lv 12.50a,ar 12.05p / lv 12.10p,ar 4.17a / lv 4.22a,ar 7.32p / lv 7.42p,,ar 1.45a / lv 1.55a
+560,"North Watson, Minn.",0,MN,C,,,,,,,,
+569,"Milan, Minn.",0,MN,C,1.44a,,,,,,,1.22a
+577,"Appleton, Minn.",1,MN,C,1.57a,,,z12.36p,,,,1.12a
+584,"Correll, Minn.",0,MN,C,2.07a,,,,,,,12.43a
+593,"Odessa, Minn.",0,MN,C,2.17a,,,,,,,12.32a
+599,"Ortonville, Minn.",1,MN,C,2.27a,,,1.03p,,6.36p,,12.23a
+600,"Big Stone City, S.D.",0,SD,C,2.41a,,,,,,,12.15a
+610,"Milbank, S.D.",1,SD,C,3.14a,,,1.25p,,6.19p,,12.01a
+618,"Twin Brooks, S.D.",0,SD,C,3.27a,,,,,,,11.40p
+625,"Marvin, S.D.",0,SD,C,3.44a,,,,,,,q11.28p
+633,"Summit, S.D.",0,SD,C,4.06a,,,,,,,11.18p
+640,"Ortley, S.D.",0,SD,C,4.17a,,,,,,,11.08p
+646,"Waubay, S.D.",0,SD,C,4.32a,,,,,,,11.00p
+657,"Webster, S.D.",1,SD,C,4.55a,,,2.30p,,5.25p,,10.44p
+663,"Holmquist, S.D.",0,SD,C,5.02a,,,,,,,f10.32p
+668,"Bristol, S.D.",1,SD,C,5.24a,,,2.50p,,5.07p,,10.25p
+678,"Andover, S.D.",0,SD,C,5.44a,,,,,,,9.58p
+687,"Groton, S.D.",0,SD,C,5.59a,,,,,,,9.43p
+693,"James, S.D.",0,SD,C,f6.08a,,,,,,,f9.33p
+698,"Bath, S.D.",0,SD,C,f6.15a,,,,,,,f9.27p
+706,"Aberdeen, S.D.",1,SD,C,ar 6.35a,lv 7.20a,ar 3.15a / lv 3.30a,ar 3.40p / lv 3.55p,ar 1.30a / lv 1.45a,ar 3.55p / lv 4.10p,ar 8.20p,lv 9.15p
+720,"Mina, S.D.",0,SD,C,,7.40a,,,,,7.48p,
+728,"Craven, S.D.",0,SD,C,,f7.50a,,,,,f7.36p,
+733,"Ipswich, S.D.",0,SD,C,,8.02a,,y4.27p,,y3.18p,7.27p,
+741,"Beebe, S.D.",0,SD,C,,8.13a,,,,,7.14p,
+748,"Roscoe, S.D.",0,SD,C,,8.28a,,u4.46p,,v3.01p,6.54p,
+757,"Gretna, S.D.",0,SD,C,,f8.40a,,,,,f6.44p,
+763,"Bowdle, S.D.",0,SD,C,,8.54a,,y5.05p,,y2.43p,6.36p,
+776,"Java, S.D.",0,SD,C,,9.17a,,,,,6.07p,
+784,"Selby, S.D.",0,SD,C,,f9.38a,,5.30p,,2.18p,5.50p,
+792,"Sitka, S.D.",0,SD,C,,f9.50a,,,,,f5.38p,
+796,"Glenham, S.D.",0,SD,C,,9.59a,,,,,5.28p,
+805,"Mobridge, S.D.",1,SD,C/M,,ar 10.15a / lv 10.15a,ar 5.05a / lv 4.10a,ar 6.00p / lv 5.15p,ar 10.45p / lv 11.50p,ar 12.35p / lv 1.50p,ar 3.20p / lv 5.15p,
+808,"Moreau Junction, S.D.",0,SD,M,,,,,,,3.01p,
+817,"Wakpala, S.D.",0,SD,M,,10.35a,,,,,2.45p,
+828,"Mahto, S.D.",0,SD,M,,10.50a,,,,,2.30p,
+835,"McLaughlin, S.D.",1,SD,M,,11.20a,,,,,2.15p,
+843,"Cadillac, S.D.",0,SD,M,,f11.40a,,,,,f1.50p,
+850,"Walker, S.D.",0,SD,M,,11.55a,,,,,1.40p,
+863,"McIntosh, S.D.",1,SD,M,,12.20p,,6.34p,,11.13a,1.20p,
+873,"Watauga, S.D.",0,SD,M,,12.35p,,,,,1.05p,
+882,"Morristown, S.D.",0,SD,M,,12.50p,,,,,12.50p,
+886,"Keldron, S.D.",0,SD,M,,12.59p,,,,,12.42p,
+894,"Thunder Hawk, S.D.",0,SD,M,,1.15p,,,,,12.30p,
+903,"Lemmon, S.D.",1,SD,M,,1.35p,,7.28p,,10.23a,12.15p,
+909,"Petrel, N.D.",0,ND,M,,f1.45p,,,,,f11.57a,
+913,"White Butte, S.D.",0,SD,M,,1.55p,,,,,11.50a,
+919,"Haynes, N.D.",0,ND,M,,2.05p,,,,,11.40a,
+927,"Hettinger, N.D.",1,ND,M,,2.30p,6.10a,8.03p,8.31p,9.50a,11.25a,
+936,"Bucyrus, N.D.",0,ND,M,,2.45p,,,,,11.10a,
+944,"Reeder, N.D.",0,ND,M,,3.05p,,x8.31p,,8.54a,10.59a,
+951,"Gascoyne, N.D.",0,ND,M,,3.15p,,,,,10.50a,
+955,"Scranton, N.D.",0,ND,M,,3.30p,,,,,10.43a,
+959,"Buffalo Springs, N.D.",0,ND,M,,3.45p,,,,,10.35a,
+967,"Bowman, N.D.",1,ND,M,,4.15p,,9.05p,,8.54a,10.25a,
+974,"Griffin, N.D.",0,ND,M,,f4.25p,,,,,f10.09a,
+980,"Rhame, N.D.",0,ND,M,,4.40p,,x9.24p,,8.35a,9.59a,
+985,"Ives, N.D.",0,ND,M,,f4.50p,,,,,f9.50a,
+995,"Marmarth, N.D.",1,ND,M,,ar 5.10p,ar 7.20a / lv 7.23a,ar 9.45p / lv 9.58p,ar 7.15p / lv 7.18p,ar 8.00a / lv 8.10a,lv 9.30a,
+1009,"Kingmont, Mont.",0,MT,M,,,,,,,,
+1015,"Baker, Mont.",1,MT,M,,,,10.33p,,7.25a,,
+1028,"Plevna, Mont.",0,MT,M,,,,,,,,
+1035,"Westmore, Mont.",0,MT,M,,,,,,,,
+1043,"Ismay, Mont.",0,MT,M,,,,,,,,
+1050,"Lacomb, Mont.",0,MT,M,,,,,,,,
+1058,"Mildred, Mont.",0,MT,M,,,,x11.21p,,6.23a,,
+1066,"Whitney, Mont.",0,MT,M,,,,,,,,
+1073,"Bluffport, Mont.",0,MT,M,,,,,,,,
+1080,"Terry, Mont.",1,MT,M,,,,f11.46p,,f5.55a,,
+1086,"Calypso, Mont.",0,MT,M,,,,,,,,
+1093,"Susan, Mont.",0,MT,M,,,,,,,,
+1099,"Bonfield, Mont.",0,MT,M,,,,,,,,
+1104,"Kinsey, Mont.",0,MT,M,,,,,,,,
+1110,"Tusler, Mont.",0,MT,M,,,,,,,,
+1119,"Miles City, Mont.",1,MT,M,,,ar 9.45a / lv 9.45a,ar 12.45a / lv 12.45a,ar 4.50p / lv 4.50p,ar 4.58a / lv 4.58a,,
+1127,"Paragon, Mont.",0,MT,M,,,,,,,,
+1135,"Sheffield, Mont.",0,MT,M,,,,,,,,
+1144,"Thurlow, Mont.",0,MT,M,,,,,,,,
+1152,"Carterville, Mont.",0,MT,M,,,,,,,,
+1159,"Orinoco, Mont.",0,MT,M,,,,,,,,
+1164,"Forsyth, Mont.",1,MT,M,,,,e1.40a,,e4.09a,,
+1176,"Antwerp, Mont.",0,MT,M,,,,,,,,
+1181,"Vananda, Mont.",0,MT,M,,,,x2.01a,,3.48a,,
+1191,"Ahles, Mont.",0,MT,M,,,,,,,,
+1196,"Thebes, Mont.",0,MT,M,,,,,,,,
+1204,"Ingomar, Mont.",0,MT,M,,,,,,,,
+1210,"Galbraith, Mont.",0,MT,M,,,,,,,,
+1214,"Sumatra, Mont.",0,MT,M,,,,,,,,
+1224,"Bascom, Mont.",0,MT,M,,,,,,,,
+1231,"Melstone, Mont.",1,MT,M,,,,ar x3.09a / lv x3.09a,,ar 2.50a / lv 2.50a,,
+1236,"Keene, Mont.",0,MT,M,,,,,,,,
+1243,"Musselshell, Mont.",0,MT,M,,,,,,,,
+1249,"Delphia, Mont.",0,MT,M,,,,,,,,
+1258,"Gage, Mont.",0,MT,M,,,,,,,,
+1265,"Roundup, Mont.",1,MT,M,,,11.59a,4.00a,2.35p,2.16a,,
+1282,"Bundy, Mont.",0,MT,M,,,,,,,,
+1290,"Lavina, Mont.",0,MT,M,,,,x4.31a,,1.45a,,
+1296,"Slayton, Mont.",0,MT,M,,,,4.42a,,1.38a,,
+1306,"Ryegate, Mont.",0,MT,M,,,,x4.57a,,1.24a,,
+1312,"Barber, Mont.",0,MT,M,,,,,,,,
+1319,"Shawmut, Mont.",0,MT,M,,,,,,,,
+1335,"Harlowton, Mont.",1,MT,M,,,ar 1.00p / lv 1.05p,ar 5.45a / lv 6.00a,ar 1.25p / lv 1.30p,ar 12.36a / lv 12.50a,,
+1347,"Two Dot, Mont.",0,MT,M,,,,6.18a,,12.18a,,
+1360,"Martinsdale, Mont.",0,MT,M,,,,6.37a,,12.01a,,
+1364,"Groveland, Mont.",0,MT,M,,,,,,,,
+1371,"Lennep, Mont.",0,MT,M,,,,,,,,
+1381,"Loweth, Mont.",0,MT,M,,,,,,,,
+1392,"Ringling, Mont.",1,MT,M,,,,7.36a,,11.06p,,
+1403,"Sixteen, Mont.",0,MT,M,,,,,,,,
+1411,"Francis, Mont.",0,MT,M,,,,,,,,
+1417,"Maudlow, Mont.",0,MT,M,,,,,,,,
+1423,"Deer Park, Mont.",0,MT,M,,,,,,,,
+1428,"Cardinal, Mont.",0,MT,M,,,,,,,,
+1430,"Lombard, Mont.",0,MT,M,,,,8.40a,,9.50p,,
+1433,"Barron, Mont.",0,MT,M,,,,,,,,
+1441,"Eustis, Mont.",0,MT,M,,,,,,,,
+1450,"Three Forks, Mont.",1,MT,M,,,ar 3.57p / lv 3.59p,ar 9.08a / lv 9.18a,ar 10.28a / lv 10.30a,ar 9.15p / lv 9.20p,,
+1456,"Willow Creek, Mont.",0,MT,M,,,,,,,,
+1463,"Sappington, Mont.",0,MT,M,,,,,,,,
+1474,"Jefferson Island, Mont.",0,MT,M,,,,,,,,
+1484,"Piedmont, Mont.",0,MT,M,,,,f10.10a,,,,
+1489,"Vendome, Mont.",0,MT,M,,,,,,,,
+1493,"Cedric, Mont.",0,MT,M,,,,,,,,
+1498,"Grace, Mont.",0,MT,M,,,,,,,,
+1505,"Donald, Mont.",0,MT,M,,,,,,,,
+1511,"Janney, Mont.",0,MT,M,,,,,,,,
+1515,"Newcomb, Mont.",0,MT,M,,,,,,,,
+1522,"Butte, Mont.",1,MT,M,,,ar 5.48p / lv 5.51p,ar 11.44a / lv 11.55a,ar 8.35a / lv 8.38a,ar 7.10p / lv 7.23p,,
+1528,"Silver Bow, Mont.",0,MT,M,,,,,,,,
+1562,"Deer Lodge, Mont.",1,MT,M,,,ar 6.40p / lv 6.55p,ar 12.50p / lv 1.05p,ar 7.20a / lv 7.35a,ar 5.45p / lv 6.00p,,
+1573,"Garrison, Mont.",0,MT,M,,,,,,,,
+1581,"Gold Creek, Mont.",0,MT,M,,,,,,,,
+1593,"Drummond, Mont.",0,MT,M,,,,,,,,
+1604,"Bearmouth, Mont.",0,MT,M,,,,,,,,
+1614,"Ravenna, Mont.",0,MT,M,,,,,,,,
+1626,"Clinton, Mont.",0,MT,M,,,,,,,,
+1636,"Bonner Junction, Mont.",0,MT,M,,,,,,,,
+1642,"Missoula, Mont.",1,MT,M,,,ar 8.18p,ar 2.50p,lv 5.50a,lv 4.01p,,

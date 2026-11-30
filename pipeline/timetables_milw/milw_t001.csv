@@ -1,0 +1,87 @@
+# Milwaukee Road (Chicago, Milwaukee, St. Paul & Pacific), Table 1, Chicago - Milwaukee - St. Paul - Minneapolis (Official Guide, May 1948; table dated March 1948;
+# Brendan's images, 30 Nov 2026; scans in the private repo, scans/og1948_milw/milw_t001a/b.png). CENTRAL TIME (Union Station, Chicago). Miles from Chicago. All trains daily (*). NOT BUILT YET.
+# Milwaukee, Portage, New Lisbon and La Crosse print arrive and leave rows: entered as one row (ar / lv). Up trains read the lower row as the arrival.
+# No. 17 runs as The Tomahawk and The Columbian combined to New Lisbon (two columns, same times); The Tomahawk goes on by Table 21 ("See Table 21"): entered once, as The Columbian.
+# No. 56 likewise: The Tomahawk (from Table 21) and the Fast Mail, the same times New Lisbon - Chicago: entered once, as the Fast Mail.
+# No. 57, Fast Mail and Express (Chicago 9.00 p.m., stops at Milwaukee, Portage, New Lisbon, Camp Douglas, Sparta, La Crosse, Winona, Red Wing; St. Paul 5.40 a.m., Minneapolis
+# 6.15 a.m.) does not carry passengers or baggage: not entered. No. 14 is No. 58 east of Portage (column heading changes): one column.
+# Nos. 3-103 and 118 (The Minnesota Marquette, via Janesville, Madison, Calmar, Austin, Owatonna, Faribault, Northfield, Table 14) and 122-22 (The Sioux, same route) show only
+# their Chicago, St. Paul and Minneapolis times here (and No. 122-22 Western Avenue 8.40, Deerfield #8.14): left to Table 14.
+# The Madison rows (lve. Madison *10.30 p.m. for Nos. 17 and 1, *2.00 p.m. for Nos. 15 and 101; arr. *6.05 p.m. No. 100, *8.05 a.m. No. 18) are connections from Tables 16-17: not entered.
+# Signs kept as printed where a letter: f stops on signal; m, n, u, v, y conditional stops (see the legend); stops printed with a sign and no time are not entered
+# (b at Deerfield, Nos. 17; n with a dot, No. 1, and diamond, No. 6, and square-root sign, No. 101, at Wisconsin Dells; m, y, g, o rows of Nos. 14/58, 56 and 18;
+# Psi and circle-dot, No. 56, Wisconsin Dells; squares, No. 18, Hastings and Wabasha). Signs by times entered as the plain time: natural sign (No. 55 Dresbach 9.55, Homer 10.16),
+# reversed C (No. 55 Lamoille 10.11), colon (No. 14 Deerfield 9.04).
+# Through running: Nos. 15, 16, 17, 18 continue by Table 2; No. 101 connects at Minneapolis with No. 5 west (column headed 101-5).
+#train col=No17 num=17 dir=down days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 17 (The Columbian), daily: Chicago 11.15 p.m. to Minneapolis 8.50 a.m. (Official Guide, May 1948, Table 1, March 1948)." links="has section 17 (The Tomahawk, Table 21) at New Lisbon; same 17 at Minneapolis (Table 2)"
+#train col=No1 num=1 dir=down days=daily kind=passenger name="The Pioneer Limited" note="Milwaukee Road No. 1 (The Pioneer Limited), daily: Chicago 10.15 p.m. to Minneapolis 8.20 a.m. (Official Guide, May 1948, Table 1, March 1948)."
+#train col=No15 num=15 dir=down days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 15 (The Olympian Hiawatha), daily: Chicago 3.30 p.m. to Minneapolis 10.15 p.m. (Official Guide, May 1948, Table 1, March 1948)." links="same 15 at Minneapolis (Table 2)"
+#train col=No101 num=101 dir=down days=daily kind=passenger name="The Afternoon Hiawatha" note="Milwaukee Road No. 101 (The Afternoon Hiawatha), daily: Chicago 1.00 p.m. to Minneapolis 7.45 p.m. (Official Guide, May 1948, Table 1, March 1948)." links="101-5: No. 5 leaves Minneapolis 9.30 p.m. (Table 2)"
+#train col=No5 num=5 dir=down days=daily kind=passenger name="The Morning Hiawatha" note="Milwaukee Road No. 5 (The Morning Hiawatha), daily: Chicago 10.30 a.m. to Minneapolis 6.45 p.m. (Official Guide, May 1948, Table 1, March 1948)."
+#train col=No55 num=55 dir=down days=daily kind=passenger note="Milwaukee Road No. 55, daily: Chicago 1.30 a.m. to Minneapolis 1.45 p.m. (Official Guide, May 1948, Table 1, March 1948)."
+#train col=No16 num=16 dir=up days=daily kind=passenger name="The Olympian Hiawatha" note="Milwaukee Road No. 16 (The Olympian Hiawatha), daily: Minneapolis 7.00 a.m. to Chicago 1.45 p.m. (Official Guide, May 1948, Table 1, March 1948)." links="same 16 at Minneapolis (Table 2)"
+#train col=No6 num=6 dir=up days=daily kind=passenger name="The Morning Hiawatha" note="Milwaukee Road No. 6 (The Morning Hiawatha), daily: Minneapolis 7.50 a.m. to Chicago 2.40 p.m. (Official Guide, May 1948, Table 1, March 1948)."
+#train col=No14 num=14 dir=up days=daily kind=passenger note="Milwaukee Road No. 14, daily: Minneapolis 10.00 a.m. to Chicago 9.40 p.m. (No. 58 from Portage) (Official Guide, May 1948, Table 1, March 1948)." links="same 58 at Portage"
+#train col=No100 num=100 dir=up days=daily kind=passenger name="The Afternoon Hiawatha" note="Milwaukee Road No. 100 (The Afternoon Hiawatha), daily: Minneapolis 12.30 p.m. to Chicago 7.15 p.m. (Official Guide, May 1948, Table 1, March 1948)."
+#train col=No56 num=56 dir=up days=daily kind=passenger name="Fast Mail" note="Milwaukee Road No. 56 (Fast Mail), daily: Minneapolis 8.40 p.m. to Chicago 6.30 a.m. (Official Guide, May 1948, Table 1, March 1948)." links="joined by 56 (The Tomahawk, Table 21) at New Lisbon"
+#train col=No18 num=18 dir=up days=daily kind=passenger name="The Columbian" note="Milwaukee Road No. 18 (The Columbian), daily: Minneapolis 11.00 p.m. to Chicago 8.45 a.m. (Official Guide, May 1948, Table 1, March 1948)." links="same 18 at Minneapolis (Table 2)"
+#train col=No4 num=4 dir=up days=daily kind=passenger name="The Pioneer Limited" note="Milwaukee Road No. 4 (The Pioneer Limited), daily: Minneapolis 11.10 p.m. to Chicago 8.00 a.m. (Official Guide, May 1948, Table 1, March 1948)."
+mile,station,principal,prov,tz,No17,No1,No15,No101,No5,No55,No16,No6,No14,No100,No56,No18,No4
+0,"Chicago, Ill.",1,IL,C,lv 11.15p,lv 10.15p,lv 3.30p,lv 1.00p,lv 10.30a,lv 1.30a,ar 1.45p,ar 2.40p,ar 9.40p,ar 7.15p,ar 6.30a,ar 8.45a,ar 8.00a
+3,"Western Avenue, Ill.",0,IL,C,,,,,,,,,,,6.20a,,v7.49a
+24,"Deerfield, Ill.",0,IL,C,,,,,,,,,9.04p,,u5.47a,v8.03a,
+62,"Sturtevant, Wis.",1,WI,C,,,,,,,,,8.30p,,u5.12a,,
+85,"Milwaukee, Wis.",1,WI,C,ar 12.45a / lv 12.55a,ar 11.45p / lv 11.55p,ar 4.45p / lv 4.45p,ar 2.15p / lv 2.15p,ar 11.45a / lv 11.52a,ar 3.05a / lv 3.25a,ar 12.25p / lv 12.30p,ar 1.20p / lv 1.25p,ar 7.40p / lv 8.05p,ar 5.55p / lv 6.00p,ar 4.32a / lv 4.45a,ar 6.55a / lv 7.05a,ar 6.00a / lv 6.10a
+90,"Wauwatosa, Wis.",0,WI,C,,,,,,,,,,,,,
+95,"Elm Grove, Wis.",0,WI,C,,,,,,,,,,,,,
+99,"Brookfield, Wis.",0,WI,C,,,,,,,,,,,,,
+102,"Duplainville, Wis.",0,WI,C,,,,,,,,,,,,,
+105,"Pewaukee, Wis.",0,WI,C,,,,,,f3.52a,,,,,,,
+110,"Hartland, Wis.",0,WI,C,,,,,,,,,,,,,
+113,"Nashotah, Wis.",0,WI,C,,,,,,f4.01a,,,,,,,
+115,"Okauchee, Wis.",0,WI,C,,,,,,,,,,,,,
+118,"Oconomowoc, Wis.",1,WI,C,,12.35a,,,12.28p,4.15a,,,6.50p,,,,
+124,"Ixonia, Wis.",0,WI,C,,,,,,,,,,,,,
+131,"Watertown, Wis.",1,WI,C,,12.52a,,,12.44p,4.50a,,,6.30p,5.10p,3.38a,5.49a,
+135,"Richwood, Wis.",0,WI,C,,,,,,,,,f6.19p,,,,
+141,"Reeseville, Wis.",0,WI,C,,,,,,5.05a,,,f6.12p,,,,
+146,"Astico, Wis.",0,WI,C,,,,,,5.14a,,,f6.04p,,,,
+150,"Columbus, Wis.",1,WI,C,2.11a,,,,1.04p,5.28a,,12.20p,5.59p,,,,
+153,"Fall River, Wis.",0,WI,C,,,,,,5.35a,,,f5.50p,,,,
+159,"Doylestown, Wis.",0,WI,C,,,,,,5.44a,,,f5.43p,,,,
+164,"Rio, Wis.",0,WI,C,,,,,,5.53a,,,f5.36p,,,,
+169,"Wyocena, Wis.",0,WI,C,,,,,,6.01a,,,f5.28p,,,,
+178,"Portage, Wis.",1,WI,C,ar 2.42a / lv 2.52a,ar 1.47a / lv 1.58a,ar 6.05p / lv 6.07p,ar 3.32p / lv 3.34p,ar 1.30p / lv 1.35p,ar 6.14a / lv 6.30a,ar 11.00a / lv 11.02a,ar 11.54a / lv 11.56a,ar 5.05p / lv 5.15p,ar 4.30p / lv 4.32p,ar 2.39a / lv 2.48a,ar 4.46a / lv 4.56a,ar 4.08a / lv 4.15a
+195,"Wisconsin Dells, Wis.",1,WI,C,,,,,1.50p,6.56a,,,4.46p,,,,
+203,"Lyndon, Wis.",0,WI,C,,,,,,7.07a,,,4.33p,,,,
+214,"Mauston, Wis.",0,WI,C,,n2.38a,,,2.07p,7.25a,,,4.18p,,,,
+221,"New Lisbon, Wis.",1,WI,C,ar 3.43a / lv 3.43a,ar 2.57a / lv 2.57a,,ar 4.11p / lv 4.11p,ar 2.24p / lv 2.24p,ar 7.43a / lv 7.43a,,,ar 3.25p / lv 4.05p,ar 3.57p / lv 3.57p,ar 1.53a / lv 1.53a,ar 4.05a / lv 4.05a,
+227,"Camp Douglas, Wis.",0,WI,C,,,,,,7.55a,,,3.14p,,1.34a,,
+233,"Oakdale, Wis.",0,WI,C,,,,,,8.04a,,,,,,,
+240,"Tomah, Wis.",1,WI,C,,3.23a,,,2.42p,8.20a,,,2.59p,,1.18a,,
+243,"Tunnel City, Wis.",0,WI,C,,,,,,8.27a,,,f2.51p,,,,
+249,"Camp McCoy, Wis.",0,WI,C,,,,,,8.37a,,,2.40p,,,,
+256,"Sparta, Wis.",1,WI,C,,4.01a,,,3.07p,8.54a,,10.55a,2.28p,,12.52a,3.25a,
+263,"Rockland, Wis.",0,WI,C,,,,,,9.03a,,,,,,,
+266,"Bangor, Wis.",0,WI,C,,,,,,9.10a,,,2.12p,,,,
+271,"West Salem, Wis.",0,WI,C,,,,,,9.20a,,,2.05p,,,,
+281,"La Crosse, Wis.",1,WI,C,ar 4.50a / lv 5.00a,ar 4.40a / lv 4.50a,ar 7.28p / lv 7.33p,ar 5.00p / lv 5.05p,ar 3.32p / lv 3.37p,ar 9.35a / lv 9.45a,ar 9.35a / lv 9.40a,ar 10.28a / lv 10.33a,ar 1.43p / lv 1.53p,ar 3.03p / lv 3.08p,ar 12.10a / lv 12.22a,ar 2.45a / lv 2.55a,ar 2.20a / lv 2.25a
+283,"Bridge Switch, Wis.",0,WI,C,,,,,,,,,,,,,
+288,"Dresbach, Minn.",0,MN,C,,,,,,9.55a,,,f1.26p,,,,
+290,"Dakota, Minn.",0,MN,C,,,,,,10.01a,,,f1.22p,,,,
+299,"Lamoille, Minn.",0,MN,C,,,,,,10.11a,,,f1.11p,,,,
+303,"Homer, Minn.",0,MN,C,,,,,,10.16a,,,f1.04p,,,,
+308,"Winona, Minn.",1,MN,C,5.42a,,,5.34p,4.09p,10.26a,,9.59a,12.57p,2.34p,11.34p,2.01a,1.41a
+314,"Minnesota City, Minn.",0,MN,C,,,,,,10.37a,,,12.43p,,,,
+324,"Minneiska, Minn.",0,MN,C,,,,,,10.47a,,,f12.30p,,,,
+327,"Weaver, Minn.",0,MN,C,,,,,,10.53a,,,12.25p,,,,
+334,"Kellogg, Minn.",0,MN,C,,,,,,11.03a,,,12.17p,,,,
+340,"Wabasha, Minn.",1,MN,C,,6.09a,,,4.41p,11.15a,,,12.09p,,10.50p,,
+353,"Lake City, Minn.",1,MN,C,6.30a,,,,4.55p,11.32a,,,11.52a,,10.34p,,
+359,"Frontenac, Minn.",0,MN,C,,,,,,11.40a,,,11.44a,,,,
+370,"Red Wing, Minn.",1,MN,C,6.55a,,,6.32p,5.15p,11.57a,,9.03a,11.31a,1.38p,10.13p,12.51a,
+390,"Hastings, Minn.",1,MN,C,7.20a,,,,5.35p,12.23p,,,11.05a,,9.46p,,
+397,"Langdon, Minn.",0,MN,C,,,,,,,,,,,,,
+402,"Newport, Minn.",0,MN,C,,,,,,,,,,,,,
+410,"St. Paul, Minn.",1,MN,C,8.00a,7.40a,9.45p,7.15p,6.05p,1.00p,7.30a,8.25a,10.40a,1.00p,9.20p,12.01a,11.59p
+421,"Minneapolis, Minn.",1,MN,C,ar 8.50a,ar 8.20a,ar 10.15p,ar 7.45p,ar 6.45p,ar 1.45p,lv 7.00a,lv 7.50a,lv 10.00a,lv 12.30p,lv 8.40p,lv 11.00p,lv 11.10p
