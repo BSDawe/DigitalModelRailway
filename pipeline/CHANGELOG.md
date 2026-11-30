@@ -3621,3 +3621,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - One station each at Auburn and Cheney, Wash. for the UP and the Milwaukee (merge_stations.py): Auburn (Brendan, 30 Nov 2026: "I doubt the Auburn Milwaukee and UP stations
   are separate"; 130 m apart on the same track), Cheney (Claude, with it: the Milwaukee over the UP since V263; 320 m apart). The UP ids kept.
 - Counts: 830 lines, 5842 trips, 9753 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 269
+- "Tacoma (CMSt.P&P)" and "Minneapolis (CMSt.P&P)" (were "(Milwaukee)": the two hand-named Milwaukee stations in station_names.py; Brendan, 30 Nov 2026). Auburn, Wash. now
+  labelled at both zooms (the UP / Milwaukee pair, 130 m apart, had hidden each other's labels; merged in V268).
+- Counts unchanged: 830 lines, 5842 trips, 9753 stops, 86 agencies; check_gtfs 0 problems.

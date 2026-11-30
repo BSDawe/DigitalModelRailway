@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 268). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 269). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -361,6 +361,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 269: Tacoma and Minneapolis "(CMSt.P&P)".
 - 268: Auburn and Cheney, Wash.: one UP / Milwaukee station each.
 - 267: Milwaukee stations labelled "(CMSt.P&P)".
 - 266: FDDM&S Fort Dodge downtown terminal (CERA Bulletin 114); Shady Oak, Roberts at Brendan's points.
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 242: WI&M track restored (the Palouse station had moved 0.9 km in the Washington rebuild).
 - 241: the Northern Pacific east of Spokane (pages 1090 - 1097; npmw_build.py) and the Camas Prairie in Idaho; BA&P copper, SP&S Pullman green and yellow.
 - 240: the Butte, Anaconda & Pacific (Butte Union Depot - Anaconda; NP trackage rights Butte - Silver Bow).
-- 239: the Washington, Idaho & Montana (Palouse - Potlatch - Bovill).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 
 ## After each version
