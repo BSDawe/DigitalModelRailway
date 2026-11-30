@@ -1,0 +1,17 @@
+# Milwaukee Road, Table 88, Horicon - Portage (Official Guide, May 1948, page 997; table dated March 28, 1948; Brendan's image, 30 Nov 2026; scan in the
+# private repo, scans/og1948_milw/milw_t088_089.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET. Signs (legend, page 997): * daily; dagger daily except Sunday; double dagger daily
+# except Saturday; section sign Sunday only; c Tuesday, Thursday and Saturday; natural sign Monday, Wednesday and Friday; sharp sign mixed train; bullet "Arrives 8.40 a.m."; f.
+# Mixed (sharp sign). The Chicago / Milwaukee rows (dagger 1.30 / 6.55 a.m.; arr. 7.35 / 9.40 p.m.) are Nos. 55-31 and 36-14 (Table 85). Columns A and B are buses Beaver Dam (Hotel
+# Rogers) - Beaver Dam Junction - Portage: not entered.
+#train col=No531 num=531 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 531, daily except Sunday: Horicon 8.55 a.m. to Portage 11.45 a.m. (Official Guide, May 1948, Table 88, March 28, 1948)." links="connection from 31 at Horicon"
+#train col=No536 num=536 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 536, daily except Sunday: Portage 1.30 p.m. to Horicon 5.15 p.m. (Official Guide, May 1948, Table 88, March 28, 1948)." links="connection to 36 at Horicon"
+mile,station,principal,prov,tz,No531,No536
+139,"Horicon, Wis.",1,WI,C,lv 8.55a,ar 5.15p
+142,"Minnesota Junction, Wis.",0,WI,C,9.01a,5.00p
+144,"Rolling Prairie, Wis.",0,WI,C,9.05a,4.50p
+148,"Beaver Dam Junction, Wis.",0,WI,C,9.15a,4.40p
+155,"Fox Lake, Wis.",0,WI,C,10.00a,3.40p
+159,"Randolph, Wis.",0,WI,C,10.30a,3.00p
+165,"Cambria, Wis.",0,WI,C,10.50a,2.30p
+174,"Pardeeville, Wis.",0,WI,C,11.15a,2.00p
+183,"Portage, Wis.",1,WI,C,ar 11.45a,lv 1.30p

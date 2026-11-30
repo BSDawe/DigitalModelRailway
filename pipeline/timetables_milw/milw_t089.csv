@@ -1,0 +1,13 @@
+# Milwaukee Road, Table 89, Ripon - Winneconne (Official Guide, May 1948, page 997; table dated March 28, 1948; Brendan's image, 30 Nov 2026; scan in the
+# private repo, scans/og1948_milw/milw_t088_089.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET. Signs (legend, page 997): * daily; dagger daily except Sunday; double dagger daily
+# except Saturday; section sign Sunday only; c Tuesday, Thursday and Saturday; natural sign Monday, Wednesday and Friday; sharp sign mixed train; bullet "Arrives 8.40 a.m."; f.
+# Mixed (sharp sign), c. Miles printed from Rush Lake (0 - 15): entered as 175 + that. No. 834 Rush Lake prints arr. 11.30 a.m., lve. 1.35 p.m. for Ripon (2.10): the Rush Lake - Ripon
+# part is No. 738 (Table 85).
+#train col=No835 num=835 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 835, Tuesday, Thursday and Saturday: Ripon 8.15 a.m. to Winneconne 9.50 a.m. (Official Guide, May 1948, Table 89, March 28, 1948)."
+#train col=No834 num=834 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 834, Tuesday, Thursday and Saturday: Winneconne 10.30 a.m. to Rush Lake 11.30 a.m. (Official Guide, May 1948, Table 89, March 28, 1948)." links="at Rush Lake to 733 (Berlin) and 738 (Ripon), Table 85"
+mile,station,principal,prov,tz,No835,No834
+169,"Ripon, Wis.",1,WI,C,lv 8.15a,
+175,"Rush Lake, Wis.",0,WI,C,ar 8.40a / lv 8.45a,ar 11.30a
+180,"Waukau, Wis.",0,WI,C,9.00a,11.05a
+184,"Omro, Wis.",0,WI,C,9.25a,10.45a
+190,"Winneconne, Wis.",0,WI,C,ar 9.50a,lv 10.30a

@@ -1,0 +1,36 @@
+# Milwaukee Road, Table 85, Chicago - Milwaukee - Ripon - Berlin - Oshkosh (Official Guide, May 1948, page 997; table dated March 28, 1948; Brendan's image, 30 Nov 2026; scan in the
+# private repo, scans/og1948_milw/milw_t085.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET. Signs (legend, page 997): * daily; dagger daily except Sunday; double dagger daily
+# except Saturday; section sign Sunday only; c Tuesday, Thursday and Saturday; natural sign Monday, Wednesday and Friday; sharp sign mixed train; bullet "Arrives 8.40 a.m."; f.
+# The table ends at Berlin (no Oshkosh rows in the image). The Chicago row (Nos. 23 3.45 p.m., 55 1.30 a.m.; up Nos. 10 11.30 a.m., 14 9.40 p.m., 8 11.50 p.m.) is Tables 1 / 24.
+# Mixed No. 733 (c) Ripon 8.15 - Rush Lake (bullet: arrives 8.40 a.m.) is Table 89's No. 835 to Winneconne; it leaves Rush Lake again 11.40 for Berlin 12.01 p.m.: entered from Rush
+# Lake only. Mixed No. 738 (dagger) Berlin 1.15 - Rush Lake 1.35 - Ripon 2.10 p.m. is also Table 89's No. 834 (Rush Lake 1.35 - Ripon 2.10).
+#train col=No35 num=35 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 35, daily except Sunday: Milwaukee 5.35 p.m. to Berlin 8.55 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="from Chicago as 23 (dagger 3.45 p.m., Table 24; column 23-35)"
+#train col=No37 num=37 dir=down days=Sun kind=passenger note="Milwaukee Road No. 37, Sunday only: Milwaukee 5.20 p.m. to Berlin 7.50 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="from Chicago as 23 (3.45 p.m., Table 24; column 23-37)"
+#train col=No31 num=31 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 31, daily except Sunday: Milwaukee 6.55 a.m. to Berlin 10.20 a.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="from Chicago as 55 (1.30 a.m., Table 1; column 55-31)"
+#train col=No737 num=737 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 737, Monday, Wednesday and Friday: Ripon 10.00 a.m. to Berlin 10.45 a.m. (Official Guide, May 1948, Table 85, March 28, 1948)."
+#train col=No733 num=733 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 733, Tuesday, Thursday and Saturday: Rush Lake 11.40 a.m. to Berlin 12.01 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="same 834 at Rush Lake (from Winneconne, Table 89)"
+#train col=No30 num=30 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 30, daily except Sunday: Berlin 6.40 a.m. to Milwaukee 9.45 a.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="on to Chicago as 10 (Milwaukee 10.10, Chicago 11.30 a.m., Table 24; column 30-10)"
+#train col=No36 num=36 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 36, daily except Sunday: Berlin 4.05 p.m. to Milwaukee 7.35 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="joins 14 at Milwaukee (Chicago 9.40 p.m., Table 1; column 36-14)"
+#train col=No8 num=8 dir=up days=Sun kind=passenger note="Milwaukee Road No. 8, Sunday only: Berlin 7.50 p.m. to Milwaukee 10.20 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="on to Chicago (Milwaukee 10.30, Chicago 11.50 p.m., Table 24)"
+#train col=No738 num=738 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 738, daily except Sunday: Berlin 1.15 p.m. to Ripon 2.10 p.m. (Official Guide, May 1948, Table 85, March 28, 1948)." links="same 834 Rush Lake - Ripon (Table 89)"
+mile,station,principal,prov,tz,No35,No37,No31,No737,No733,No30,No36,No8,No738
+85,"Milwaukee, Wis.",1,WI,C,lv 5.35p,lv 5.20p,lv 6.55a,,,ar 9.45a,ar 7.35p,ar 10.20p,
+90,"North Avenue, Wis.",0,WI,C,,,,,,,,,
+93,"North Milwaukee, Wis.",0,WI,C,,,,,,,,,
+100,"Granville, Wis.",0,WI,C,5.58p,,7.18a,,,f9.14a,7.04p,,
+105,"Germantown, Wis.",0,WI,C,f6.08p,,7.28a,,,f9.04a,6.54p,,
+110,"Richfield, Wis.",0,WI,C,,,7.35a,,,,f6.45p,,
+112,"Rugby Junction, Wis.",0,WI,C,,,f7.39a,,,,,,
+117,"Slinger, Wis.",0,WI,C,6.30p,6.09p,7.45a,,,8.43a,6.30p,9.31p,
+122,"Hartford, Wis.",0,WI,C,6.41p,6.17p,7.52a,,,8.35a,6.18p,9.23p,
+126,"Rubicon, Wis.",0,WI,C,,,8.08a,,,,f6.08p,,
+131,"Woodland, Wis.",0,WI,C,f7.01p,,8.20a,,,8.20a,6.01p,,
+132,"Iron Ridge, Wis.",0,WI,C,7.08p,,8.31a,,,8.15a,5.58p,9.07p,
+139,"Horicon, Wis.",1,WI,C,7.25p,6.43p,8.52a,,,8.00a,5.34p,8.56p,
+144,"Burnett, Wis.",0,WI,C,f7.33p,,8.58a,,,,5.26p,,
+149,"Atwater, Wis.",0,WI,C,,,f9.05a,,,,f5.18p,,
+154,"Waupun, Wis.",0,WI,C,7.55p,7.06p,9.18a,,,7.35a,5.10p,8.32p,
+161,"Brandon, Wis.",0,WI,C,8.07p,7.16p,9.30a,,,7.22a,4.53p,8.22p,
+169,"Ripon, Wis.",1,WI,C,8.26p,7.27p,9.50a,lv 10.00a,,7.08a,4.42p,8.11p,ar 2.10p
+175,"Rush Lake, Wis.",0,WI,C,,,10.05a,10.25a,lv 11.40a,,4.15p,,1.35p
+182,"Berlin, Wis.",1,WI,C,ar 8.55p,ar 7.50p,ar 10.20a,ar 10.45a,ar 12.01p,lv 6.40a,lv 4.05p,lv 7.50p,lv 1.15p
