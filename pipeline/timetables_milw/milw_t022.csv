@@ -1,0 +1,16 @@
+# Milwaukee Road, Table 22, Chicago - Channing - Crystal Falls - Iron River (Official Guide, May 1948, page 991; table dated February 22, 1948; Brendan's image,
+# 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t022.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET.
+# Rail: No. 709 (crescent sign: mixed train, Table 23 legend) Channing *5.20 - Iron River 7.10 a.m. and No. 714 (Mix.) Iron River *8.00 - Channing 10.00 a.m. The other columns are
+# Milwaukee Road buses, not entered: No. 21 (The Chippewa) arr. Channing 7.55, bus (double dagger) Channing 8.05 - Crystal Falls 8.28 - Stambaugh 8.55 - Iron River 9.00 p.m.;
+# "Bus." column Sagola z2.10 - Crystal Falls 2.30 - Iron River 3.00 p.m. (z: bus service between Sagola and Iron River); No. 14 Iron River z12.45 - Crystal Falls 1.30 - Sagola
+# z2.00 p.m. (lve. Channing *2.00, Table 20); No. 2 Iron River (double dagger) 6.45 - Crystal Falls 7.18 - Channing 8.00 p.m. (lve. Channing 9.15, Table 20).
+# The Chicago / Milwaukee / Green Bay / Iron Mountain / Sagola rows repeat Table 20. f stops on signal.
+#train col=No709 num=709 dir=down days=daily kind=mixed note="Milwaukee Road No. 709, daily: Channing 5.20 a.m. to Iron River 7.10 a.m. (Official Guide, May 1948, Table 22, February 22, 1948)." links="connection from 9 (The Copper Country Limited, arr. Channing 4.40 a.m., Table 20; column 9-709)"
+#train col=No714 num=714 dir=up days=daily kind=mixed note="Milwaukee Road No. 714, daily: Iron River 8.00 a.m. to Channing 10.00 a.m. (Official Guide, May 1948, Table 22, February 22, 1948)."
+mile,station,principal,prov,tz,No709,No714
+315,"Channing, Mich.",1,MI,C,lv 5.20a,ar 10.00a
+323,"Kelso Junction, Mich.",0,MI,C,5.40a,9.30a
+330,"Crystal Falls, Mich.",1,MI,C,6.05a,9.05a
+333,"Fortune Lake, Mich.",0,MI,C,f6.25a,f8.40a
+349,"Stambaugh, Mich.",0,MI,C,7.00a,8.05a
+350,"Iron River, Mich.",1,MI,C,ar 7.10a,lv 8.00a

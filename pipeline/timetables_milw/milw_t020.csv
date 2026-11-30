@@ -1,0 +1,67 @@
+# Milwaukee Road, Table 20, Chicago - Milwaukee - Green Bay - Iron Mountain - Ontonagon - Houghton - Calumet (Official Guide, May 1948, page 991; table dated March 17, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t020.png, printed sideways; the page gutter covers column 10). CENTRAL TIME. Miles from Chicago.
+# NOT BUILT YET. Entered as milw_t020 (Milwaukee - Green Bay - Channing - Champion - Calumet) and milw_t020o (Channing - Ontonagon).
+# Chicago - Milwaukee rows not entered (No. 9 *7.40 - 9.05 p.m., No. 19 *5.15 - 6.35, No. 21 *12.30 - 1.50 p.m.; up No. 2 Milwaukee 5.05 - Chicago 6.50 a.m., Nos. 10 / 12 10.10 - 11.30 a.m.,
+# No. 14 8.05 - 9.40 p.m.: Table 1 has Nos. 14 and the main-line trains; the others to check at the build). Marinette / Menominee rows (square: via connecting bus from Coleman):
+# not entered. Champion - Calumet is the Duluth, South Shore & Atlantic and Mineral Range ("D.S.S.& Atl.& M.R."; Calumet Mineral Range Station): track to find at the build.
+# No. 10 (dagger, daily except Sunday; Milwaukee - Green Bay Washington St.) is under the page gutter and is NOT ENTERED (Brendan: "a bit of a mess"). No. 12 (section sign, Sunday)
+# Green Bay 7.25 - Milwaukee 10.00 a.m. is the same run on Sundays.
+# This file: Milwaukee - Channing - Champion - Calumet. Green Bay prints four rows: arr. / lve. Washington St. (196) and arr. / lve. Oakland Ave. (198): two stations.
+# Pembine, Channing and Champion print arr. / lve. rows: one row each; up trains read the lower row as the arrival.
+# Signs kept as printed where a letter (legend, page 991): b stops to leave from or take for Milwaukee and beyond; c stops to leave from Milwaukee or beyond or take for Green Bay or
+# beyond; e stops to leave from Green Bay or beyond or take for Milwaukee and beyond; f; v will wait 30 minutes for passengers from No. 9 (No. 9 Champion v6.20). Psi at Pound
+# (Nos. 21, 14, no time: connection by bus to and from Coleman, Table 105): not entered.
+#train col=No9 num=9 dir=down days=daily kind=passenger name="The Copper Country Limited" note="Milwaukee Road No. 9 (The Copper Country Limited), daily: Milwaukee 9.15 p.m. to Calumet 9.15 a.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="from Chicago (*7.40 p.m.); cars to Sault Ste. Marie by Soo Line No. 8 at Pembine (Table 23; on_soo_t007)"
+#train col=No19 num=19 dir=down days=daily kind=passenger note="Milwaukee Road No. 19, daily: Milwaukee 6.45 p.m. to Green Bay (Washington St.) 9.55 p.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="from Chicago (*5.15 p.m.)"
+#train col=No21 num=21 dir=down days=daily kind=passenger name="The Chippewa" note="Milwaukee Road No. 21 (The Chippewa), daily: Milwaukee 2.00 p.m. to Channing 7.55 p.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="from Chicago (*12.30 p.m.); same 21 at Channing (to Ontonagon, milw_t020o)"
+#train col=No2 num=2 dir=up days=daily kind=passenger name="The Copper Country Limited" note="Milwaukee Road No. 2 (The Copper Country Limited), daily: Calumet 4.45 p.m. to Milwaukee 4.55 a.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="on to Chicago (6.50 a.m.); cars from Sault Ste. Marie by Soo Line No. 7 at Pembine (Table 23)"
+#train col=No12 num=12 dir=up days=Sun kind=passenger note="Milwaukee Road No. 12, Sunday only: Green Bay (Washington St.) 7.25 a.m. to Milwaukee 10.00 a.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="on to Chicago (11.30 a.m.; column 12-10)"
+#train col=No14 num=14 dir=up days=daily kind=passenger name="The Chippewa" note="Milwaukee Road No. 14 (The Chippewa), daily: Channing 2.00 p.m. to Milwaukee 7.55 p.m. (Official Guide, May 1948, Table 20, March 17, 1948)." links="same 14 at Channing (from Ontonagon, milw_t020o); on to Chicago (9.40 p.m., Table 1)"
+mile,station,principal,prov,tz,No9,No19,No21,No2,No12,No14
+85,"Milwaukee, Wis.",1,WI,C,lv 9.15p,lv 6.45p,lv 2.00p,ar 4.55a,ar 10.00a,ar 7.55p
+93,"North Milwaukee, Wis.",0,WI,C,,,,,,
+102,"Thiensville, Wis.",0,WI,C,,7.13p,,,f9.34a,
+107,"Cedarburg, Wis.",0,WI,C,,7.23p,,,f9.28a,
+109,"Grafton, Wis.",0,WI,C,,f7.30p,,,f9.25a,
+113,"Saukville, Wis.",0,WI,C,,f7.37p,,,f9.20a,
+120,"Fredonia, Wis.",0,WI,C,,7.45p,,,f9.12a,
+125,"Random Lake, Wis.",0,WI,C,,7.55p,,,9.05a,
+130,"Adell, Wis.",0,WI,C,,f8.01p,,,f8.58a,
+134,"Waldo, Wis.",0,WI,C,,f8.07p,,,f8.54a,
+139,"Plymouth, Wis.",1,WI,C,10.26p,8.15p,3.03p,3.27a,f8.47a,6.48p
+146,"Elkhart Lake, Wis.",0,WI,C,,8.27p,c3.15p,,f8.35a,e6.34p
+152,"Kiel, Wis.",0,WI,C,b10.48p,8.37p,,,8.25a,e6.27p
+156,"New Holstein, Wis.",0,WI,C,,8.44p,,b2.57a,8.20a,e6.22p
+163,"Chilton, Wis.",0,WI,C,11.03p,8.55p,3.33p,2.47a,8.11a,6.13p
+170,"Hilbert, Wis.",0,WI,C,,9.07p,3.44p,2.34a,f8.00a,6.02p
+175,"Forest Junction, Wis.",0,WI,C,,f9.18p,,,f7.53a,
+183,"Greenleaf, Wis.",0,WI,C,,f9.28p,,,f7.44a,
+192,"De Pere, Wis.",0,WI,C,b11.48p,9.41p,,2.00a,7.33a,
+196,"Green Bay (Washington St.), Wis.",1,WI,C,ar 11.59p / lv 12.12a,ar 9.55p,ar 4.23p / lv 4.28p,ar 1.40a / lv 1.50a,lv 7.25a,ar 5.19p / lv 5.25p
+198,"Green Bay (Oakland Ave.), Wis.",0,WI,C,ar 12.20a / lv 12.35a,,ar 4.35p / lv 4.42p,ar 1.10a / lv 1.30a,,ar 5.00p / lv 5.10p
+213,"Sobieski, Wis.",0,WI,C,f1.00a,,,f12.40a,,
+217,"Abrams, Wis.",0,WI,C,f1.10a,,,f12.33a,,
+224,"Stiles Junction, Wis.",0,WI,C,f1.20a,,f5.22p,f12.22a,,f4.26p
+229,"Lena, Wis.",0,WI,C,1.30a,,,12.15a,,
+237,"Coleman, Wis.",0,WI,C,1.43a,,5.40p,12.01a,,4.11p
+239,"Pound, Wis.",0,WI,C,f1.48a,,,f11.55p,,
+242,"Beaver, Wis.",0,WI,C,f1.53a,,,f11.50p,,
+248,"Crivitz, Wis.",0,WI,C,2.10a,,6.04p,11.40p,,3.55p
+253,"Middle Inlet, Wis.",0,WI,C,f2.19a,,,f11.24p,,
+259,"Wausaukee, Wis.",0,WI,C,2.30a,,6.18p,11.15p,,3.32p
+268,"Amberg, Wis.",0,WI,C,,,f6.33p,f11.00p,,
+278,"Pembine, Mich.",1,MI,C,ar 3.25a / lv 3.25a,,ar 6.50p / lv 6.50p,ar 10.20p / lv 10.45p,,ar 3.05p / lv 3.05p
+291,"Iron Mountain, Mich.",1,MI,C,3.55a,,7.10p,10.00p,,2.45p
+305,"Randville, Mich.",0,MI,C,f4.19a,,,f9.31p,,
+312,"Sagola, Mich.",0,MI,C,f4.30a,,7.45p,9.21p,,2.08p
+315,"Channing, Mich.",1,MI,C,ar 4.40a / lv 5.00a,,ar 7.55p,ar 8.55p / lv 9.15p,,lv 2.00p
+327,"Witch Lake, Mich.",0,MI,C,f5.23a,,,f8.34p,,
+330,"Witbeck, Mich.",0,MI,C,f5.27a,,,f8.29p,,
+337,"Republic, Mich.",0,MI,C,5.40a,,,8.16p,,
+347,"Champion, Mich.",1,MI,C,ar 6.05a / lv v6.20a,,,ar 7.42p / lv 7.55p,,
+353,"Michigamme, Mich.",0,MI,C,f6.34a,,,7.28p,,
+358,"Nestoria, Mich.",0,MI,C,6.55a,,,7.10p,,
+378,"L'Anse, Mich.",1,MI,C,7.27a,,,6.23p,,
+410,"Houghton, Mich.",1,MI,C,8.30a,,,5.27p,,
+411,"Hancock, Mich.",1,MI,C,8.40a,,,5.10p,,
+424,"Calumet, Mich.",1,MI,C,ar 9.15a,,,lv 4.45p,,

@@ -1,0 +1,41 @@
+# Milwaukee Road, Table 21, Chicago - Wisconsin Rapids - Wausau - Merrill - Tomahawk - Minocqua - Woodruff (Official Guide, May 1948, page 991; table dated February 22, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t021.png, printed sideways). CENTRAL TIME. Miles from Chicago. All trains daily (*). NOT BUILT YET.
+# New Lisbon - Woodruff only: Chicago - Milwaukee - Watertown - Portage - New Lisbon rows repeat Table 1 ("For complete service between Chicago-Milwaukee and New Lisbon, see
+# Table 1"): No. 17 Chicago *11.15 p.m., Deerfield d11.45, Milwaukee 12.45 / 12.55, Portage 2.52, arr. New Lisbon 3.49 a.m.; No. 101 Chicago *1.00 p.m., Milwaukee 2.15, Portage 3.34,
+# Wisconsin Dells (triangle: connection made by bus from Portage), arr. New Lisbon 4.11 p.m.; No. 100 New Lisbon 3.57 - Portage 4.32 - Watertown 5.10 - Milwaukee 5.55 / 6.00 -
+# Chicago 7.15 p.m.; No. 56 New Lisbon 1.53 a.m. - Wisconsin Dells y2.20 - Portage 2.48 - Watertown 3.38 - Milwaukee 4.32 / 4.45 - Deerfield (natural sign) 5.47 - Chicago 6.30 a.m.
+# Minocqua and Wausau print arr. / lve. rows: one row; up trains read the lower row as the arrival. No. 201 ends at Minocqua 9.00 p.m.; No. 256 starts there (*6.30 p.m.).
+# Signs: f; u stops to leave revenue passengers from Wausau or beyond (No. 201 Harshaw).
+#train col=No217 num=217 dir=down days=daily kind=passenger name="The Tomahawk" note="Milwaukee Road No. 217 (The Tomahawk), daily: New Lisbon 4.15 a.m. to Woodruff 10.50 a.m. (Official Guide, May 1948, Table 21, February 22, 1948)." links="section of 17 (The Tomahawk with The Columbian, Chicago *11.15 p.m., Table 1) at New Lisbon (arr. 3.49 a.m.; column 17-217)"
+#train col=No201 num=201 dir=down days=daily kind=passenger name="The Hiawatha-North Woods Service" note="Milwaukee Road No. 201 (The Hiawatha-North Woods Service), daily: New Lisbon 4.15 p.m. to Minocqua 9.00 p.m. (Official Guide, May 1948, Table 21, February 22, 1948)." links="section of 101 (The Afternoon Hiawatha, Chicago *1.00 p.m., Table 1) at New Lisbon (arr. 4.11 p.m.; column 101-201)"
+#train col=No200 num=200 dir=up days=daily kind=passenger name="The Hiawatha-North Woods Service" note="Milwaukee Road No. 200 (The Hiawatha-North Woods Service), daily: Woodruff 10.40 a.m. to New Lisbon 3.35 p.m. (Official Guide, May 1948, Table 21, February 22, 1948)." links="joins 100 (The Afternoon Hiawatha) at New Lisbon (lv. 3.57 p.m., Chicago 7.15 p.m., Table 1; column 200-100)"
+#train col=No256 num=256 dir=up days=daily kind=passenger name="The Tomahawk" note="Milwaukee Road No. 256 (The Tomahawk), daily: Minocqua 6.30 p.m. to New Lisbon 12.20 a.m. (Official Guide, May 1948, Table 21, February 22, 1948)." links="joins 56 (The Tomahawk with the Fast Mail, New Lisbon 1.53 a.m., Chicago 6.30 a.m., Table 1) at New Lisbon (column 256-56)"
+mile,station,principal,prov,tz,No217,No201,No200,No256
+221,"New Lisbon, Wis.",1,WI,C,lv 4.15a,lv 4.15p,ar 3.35p,ar 12.20a
+233,"Necedah, Wis.",0,WI,C,4.33a,f4.30p,3.10p,12.01a
+247,"Finley, Wis.",0,WI,C,,,,
+254,"Babcock, Wis.",0,WI,C,5.07a,f5.00p,2.40p,11.27p
+267,"Nekoosa, Wis.",0,WI,C,5.31a,,,11.00p
+270,"Port Edwards, Wis.",0,WI,C,5.43a,5.18p,2.23p,10.48p
+274,"Wisconsin Rapids, Wis.",1,WI,C,6.10a,5.30p,2.15p,10.40p
+281,"Rudolph, Wis.",0,WI,C,6.24a,,,10.21p
+287,"Junction City, Wis.",0,WI,C,6.38a,5.55p,1.48p,10.07p
+296,"Dancy, Wis.",0,WI,C,6.50a,,,9.57p
+298,"Knowlton, Wis.",0,WI,C,6.55a,,,9.51p
+304,"Mosinee, Wis.",0,WI,C,7.10a,6.20p,1.25p,9.42p
+311,"Rothschild, Wis.",0,WI,C,7.25a,f6.30p,1.14p,9.29p
+313,"Schofield, Wis.",0,WI,C,7.30a,,,9.24p
+317,"Wausau, Wis.",1,WI,C,ar 7.50a / lv 8.00a,ar 6.45p / lv 6.50p,ar 12.56p / lv 1.01p,ar 9.00p / lv 9.15p
+322,"Brokaw, Wis.",0,WI,C,8.13a,,f12.42p,8.40p
+336,"Merrill, Wis.",1,WI,C,8.43a,7.25p,12.15p,8.10p
+349,"Irma, Wis.",0,WI,C,f9.10a,,11.58a,f7.46p
+358,"Tomahawk, Wis.",1,WI,C,9.29a,8.02p,11.44a,7.29p
+364,"Heafford Junction, Wis.",0,WI,C,9.43a,8.10p,f11.33a,7.15p
+368,"Deer Trail, Wis.",0,WI,C,,,,f7.08p
+373,"Harshaw, Wis.",0,WI,C,10.00a,u8.24p,f11.19a,7.00p
+375,"Goodnow, Wis.",0,WI,C,f10.09a,,,f6.52p
+384,"Hazelhurst, Wis.",0,WI,C,10.25a,f8.47p,10.59a,6.39p
+386,"Rantz, Wis.",0,WI,C,f10.30a,,,f6.36p
+388,"Kawaga, Wis.",0,WI,C,,,,f6.33p
+389,"Minocqua, Wis.",1,WI,C,ar 10.40a / lv 10.45a,ar 9.00p,ar 10.45a / lv 10.50a,lv 6.30p
+391,"Woodruff, Wis.",0,WI,C,ar 10.50a,,lv 10.40a,
