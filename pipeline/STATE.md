@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 264). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 265). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -252,6 +252,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Holidays are ignored** (Brendan, 25 Nov 2026), except where a table names the week's holiday itself (the South Shore Line: "Sunday schedules operated on ... July 5"; Brendan, 26 Nov 2026): "except holidays" / "will not run holidays" signs do not take trains off any day of the target week (Monday 5 July 1948 included).
 - **Colour guide** (Brendan, 23 Nov 2026): tools/legend.py rewrites it (a list that opens and closes, one swatch per railway, by trains per week, subsidiaries under parents);
   run it by hand after adding a railway (its NAME table needs the new railway's name).
+- **Sources** (Brendan, 30 Nov 2026): the full list is pipeline/sources.html (hand-maintained; site/sources.html), linked from the one-line panel footer; add a new source there when a railway comes in.
 - **Station panels** (Brendan, 26 Nov 2026): "<railway short name> Mile <n>" and "<owner> station, also served by <railways, once each>"; placement and source remarks stay out
   of the panel (station_names.panel_note) and in the feed's stop descriptions.
 - **Electrified main line** (Brendan, 29 Nov 2026): electrified stretches of steam railways and the BA&P drawn solid at main-line width in the owner's colour; interurbans keep their style; shared track drawn as main line where it is main line (the BCER over the New Westminster bridge). The stretches are the table in electrified.py (applied at assembly).
@@ -360,6 +361,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 265: Sources page (sources.html), the footer one line linking to it.
 - 264: WCF&N Waverly cars by Brendan's Waterloo wye.
 - 263: Cedar Falls cars half-hourly; search in the title card; zoom out to the continent, minor stations thinned; Milwaukee Spokane - Marengo on UP track; CPR Vancouver stub and BL Sapperton - New Westminster pared (track_fixes.py).
 - 262: Waterloo - Cedar Falls cars end at Waterloo Road and 14th Street (1948; Alexander Rapp).
@@ -390,7 +392,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
-- 167: through-train joins on overlapping days.
 
 ## After each version
 

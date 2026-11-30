@@ -104,6 +104,7 @@ def main():
     page = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta name="description" content="Passenger trains and steamships of the summer of 1948, running to their timetables.">\n' + page)
     open(os.path.join(SITE, 'index.html'), 'w').write(page)
+    shutil.copyfile('sources.html', os.path.join(SITE, 'sources.html'))   # the Sources page (hand-maintained; Brendan, 30 Nov 2026)
     tot = sum(f['bytes'] for f in files)
     print(f'site: page {len(page)} bytes, app {len(app)} bytes, data {tot} bytes in {len(files)} files')
 

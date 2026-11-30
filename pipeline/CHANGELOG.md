@@ -3598,3 +3598,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - WCF&N Waverly cars into Waterloo by the wye a little further west (Alexander Rapp, via Brendan, 30 Nov 2026; Brendan's traced wye piece, missing from the KMZ, in
   traces/wcfn/wcfn.geojson; reference: the 1939 Black Hawk County map, Historic Map Works). 21.3 mi traced / 22.09 printed.
 - Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 265
+- Sources page (Brendan, 30 Nov 2026, from the "Digital Model Railway — Sources" doc he edited): pipeline/sources.html (hand-maintained; make_site.py copies it to
+  site/sources.html), headings Timetables (the Official Guide, May 1948 as the general source, linked; railway, interurban and employee timetables), Geometry, Stations,
+  Marine, Additional works consulted, Inspiration, and a short Notes paragraph (Claude's, from the old footer: standard time, dated sailings, estimates, steamer lanes).
+  The side-panel footer is now one line linking to it.
+- Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
