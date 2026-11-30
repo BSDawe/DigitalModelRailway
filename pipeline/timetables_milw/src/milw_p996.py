@@ -20,8 +20,8 @@ one('milw_t065.csv', 65, 'Aberdeen - Edgeley', IMG, '0 Aberdeen*\n8 Gage\n13 Wes
  [('No705', '705', 'down', 'ex Sun', 'a', 'mixed', full('8.15,f8.35,8.50,9.07,9.30,f9.48,10.15,f10.31,10.48,10.55,f11.13,11.30'), ''),
   ('No706', '706', 'up', 'ex Sun', 'p', 'mixed', lambda ST: rev(ST, '1.20,f1.38,1.58,2.03,f2.19,2.41,f2.55,3.14,3.36,3.52,f4.07,4.30'), '')])
 one('milw_t066.csv', 66, 'Marion Junction - Menno', IMG, '0 Marion Junction*\n10 Freeman\n21 Menno', SD, 'C',
- [('No465', '465', 'down', 'MWF', 'p', 'mixed', full('9.30,10.02,10.40'), ''), ('No466', '466', 'up', 'MWF', 'a', 'mixed', lambda ST: rev(ST, '11.00,11.35,12.10'), '')],
- ['Mixed, c (Monday, Wednesday and Friday). P M printed at the foot of both columns: No. 465 entered 9.30 - 10.40 p.m. and No. 466 11.00 a.m. - 12.10 p.m. (TO CHECK: the P M may cover both).'])
+ [('No465', '465', 'down', 'MWF', 'p', 'mixed', full('9.30,10.02,10.40'), ''), ('No466', '466', 'up', 'MWF', 'p', 'mixed', lambda ST: rev(ST, '11.00,11.35,12.10'), '')],
+ ['Mixed, c (Monday, Wednesday and Friday). No. 465 Marion Junction 9.30 - Menno 10.40 p.m.; No. 466 back from Menno 11.00 p.m., arriving Marion Junction 12.10 a.m. (Brendan, 30 Nov 2026).'])
 one('milw_t066a.csv', '66a', 'Tyndall - Springfield', IMG, '0 Tyndall*\n7 Kingsburg\n12 Springfield', SD, 'C',
  [('No497', '497', 'down', 'MWF', 'a', 'mixed', full('8.00,8.20,8.35'), ''), ('No498', '498', 'up', 'MWF', 'a', 'mixed', lambda ST: rev(ST, '9.00,9.25,9.50'), '')], ['Mixed, c.'])
 S67 = '0 Mobridge*\n13 Snake Creek\n26 Trail City*\n33 Du Charme\n39 Promise\n46 Virginia\n56 La Plant\n66 Ridgeview\n74 Thatcher\n83 Parade\n90 Eagle Butte*\n100 Lantry\n109 Dupree\n118 Red Elm\n132 Faith*'

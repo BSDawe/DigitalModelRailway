@@ -20,7 +20,6 @@ Last updated 29 November 2026 (Version 269).
   Page 994 checks: Table 40 Albert Lea - St. Clair day sign z (Tue, Thu, Sat; Brendan);
   Table 61 Nos. 305 / 306 print no mixed sign: entered as passenger.
   DUPLICATE AT BUILD: milw_t003 (Missoula - Tacoma) overlaps the built Washington wa_milw_t003a/b (Spokane - Tacoma): use milw_t003 only Missoula - Spokane.
-  Table 66 Nos. 465 / 466 a.m. / p.m. to check.
   Table 16 No. 137 (Chicago 2.05 p.m. - Fox Lake): day sign hidden by the gutter, entered daily except Sunday as a guess; the first additional train (leave Chicago
   section-sign 7.?3 a.m.) entered 7.53 per Brendan. Table 11 is entered Marquette west only (Madison - Marquette from Table 13, Chicago / Milwaukee - Madison from Tables 16, 17).
   Chicago - Milwaukee trains not in Table 1 are in milw_t017c (Chicago, Western Ave., Milwaukee only): check against any later Chicago - Milwaukee table.
