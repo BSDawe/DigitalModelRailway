@@ -11,7 +11,10 @@ Last updated 29 November 2026 (Version 265).
 ## Waiting for Brendan
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
-  1948 timetable (Official Guide page) and a go-ahead.
+  1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
+  issued December 15, 1946 (private repo scans/lvt_1946/): 69th St. (Philadelphia) - Norristown - Allentown - Bethlehem - Easton, 62 trips each way (Local / Limited, daily, ex Sat.
+  Sun. & Holidays, Sat. Sun. & Holidays; some bus-substituted runs "see note"; P&W connections 69th St. - Norristown, d = Sat. Sun. Hol. only). Needs track for the P&W
+  (69th St. - Norristown, the Chestnut Hill branch?) and Allentown - Bethlehem - Easton, which the KML may lack.
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
