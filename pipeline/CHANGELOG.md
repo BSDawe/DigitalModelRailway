@@ -3498,3 +3498,11 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 251
 - The Illinois Terminal's St. Louis station named Midwest Terminal (zoomed in; "Midwest Terminal, St. Louis" in panels and the feed; station_names.py; Brendan, 29 Nov 2026).
 - Counts unchanged: 824 lines, 5722 trips, 9706 stops, 82 agencies; check_gtfs 0 problems.
+
+## Version 252
+- The Cedar Rapids and Iowa City Railway, the Crandic (Brendan, 29 Nov 2026; Official Guide, May 1948, table dated March, 1948; timetables_crandic/cr_t001.csv): Nos. 2 - 34
+  and 1 - 33, 13 cars each way daily, Cedar Rapids - Iowa City. New step crandic_build.py (as fddm_build.py); electric interurban (owner crandic in INTER_OWN, kind CI), mustard
+  brown #8a6a1f (Claude's pick). Track: Mississippi Rails' KMZ (traces/crandic/crandic.geojson: the main line and the "Cedar Rapids abandoned" piece, route approximate, into
+  downtown Cedar Rapids; the Marion and Lisbon lines, abandoned 1938 / 1928, left out): 27.8 mi traced, 27.25 printed. Terminals at the trace ends (approximate); other stations
+  by printed mileage. View "Cedar Rapids and Iowa City" (Central).
+- Counts: 825 lines, 5748 trips, 9717 stops, 83 agencies; check_gtfs 0 problems.

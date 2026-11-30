@@ -1,0 +1,42 @@
+# Cedar Rapids and Iowa City Railway (the Crandic), Cedar Rapids - Iowa City (Official Guide, May 1948; table dated March, 1948; Brendan's image, 29 Nov 2026; private repo scans/og1948_crandic/).
+# STANDARD - CENTRAL TIME. Miles as printed from Cedar Rapids. All trains daily (*). No flag stops marked. Nos. 2 ... 34 Cedar Rapids - Iowa City; Nos. 1 ... 33 Iowa City -
+# Cedar Rapids (No. 11 leaves Iowa City at Noon). An electric interurban. Connections: Cedar Rapids with the C&NW, Milwaukee Road, Illinois Central, Rock Island and the
+# Waterloo, Cedar Falls & Northern; Iowa City with the Rock Island.
+#train col=No2 num=2 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 2, daily: Cedar Rapids 4.20a to Iowa City 5.19a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No4 num=4 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 4, daily: Cedar Rapids 5.30a to Iowa City 6.29a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No6 num=6 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 6, daily: Cedar Rapids 6.28a to Iowa City 7.22a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No8 num=8 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 8, daily: Cedar Rapids 7.40a to Iowa City 8.39a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No10 num=10 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 10, daily: Cedar Rapids 10.05a to Iowa City 11.04a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No14 num=14 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 14, daily: Cedar Rapids 12.05p to Iowa City 1.04p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No18 num=18 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 18, daily: Cedar Rapids 2.15p to Iowa City 3.14p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No22 num=22 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 22, daily: Cedar Rapids 4.06p to Iowa City 5.05p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No24 num=24 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 24, daily: Cedar Rapids 5.20p to Iowa City 6.19p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No26 num=26 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 26, daily: Cedar Rapids 6.20p to Iowa City 7.19p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No28 num=28 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 28, daily: Cedar Rapids 7.45p to Iowa City 8.44p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No32 num=32 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 32, daily: Cedar Rapids 10.00p to Iowa City 10.59p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No34 num=34 dir=down days=daily kind=passenger note="Cedar Rapids and Iowa City No. 34, daily: Cedar Rapids 12.05a to Iowa City 1.04a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No1 num=1 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 1, daily: Iowa City 5.24a to Cedar Rapids 6.20a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No3 num=3 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 3, daily: Iowa City 6.35a to Cedar Rapids 7.34a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No5 num=5 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 5, daily: Iowa City 7.35a to Cedar Rapids 8.34a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No7 num=7 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 7, daily: Iowa City 10.00a to Cedar Rapids 10.59a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No11 num=11 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 11, daily: Iowa City 12.00p to Cedar Rapids 12.59p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No13 num=13 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 13, daily: Iowa City 1.10p to Cedar Rapids 2.09p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No19 num=19 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 19, daily: Iowa City 4.01p to Cedar Rapids 5.00p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No21 num=21 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 21, daily: Iowa City 5.15p to Cedar Rapids 6.14p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No23 num=23 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 23, daily: Iowa City 6.27p to Cedar Rapids 7.26p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No25 num=25 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 25, daily: Iowa City 7.40p to Cedar Rapids 8.39p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No29 num=29 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 29, daily: Iowa City 9.45p to Cedar Rapids 10.44p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No31 num=31 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 31, daily: Iowa City 11.42p to Cedar Rapids 12.41a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No33 num=33 dir=up days=daily kind=passenger note="Cedar Rapids and Iowa City No. 33, daily: Iowa City 1.10a to Cedar Rapids 2.09a (Official Guide, May 1948; table dated March, 1948)."
+mile,station,principal,prov,tz,No2,No4,No6,No8,No10,No14,No18,No22,No24,No26,No28,No32,No34,No1,No3,No5,No7,No11,No13,No19,No21,No23,No25,No29,No31,No33
+0,"Cedar Rapids, Iowa",1,IA,C,lv 4.20a,lv 5.30a,lv 6.28a,lv 7.40a,lv 10.05a,lv 12.05p,lv 2.15p,lv 4.06p,lv 5.20p,lv 6.20p,lv 7.45p,lv 10.00p,lv 12.05a,ar 6.20a,ar 7.34a,ar 8.34a,ar 10.59a,ar 12.59p,ar 2.09p,ar 5.00p,ar 6.14p,ar 7.26p,ar 8.39p,ar 10.44p,ar 12.41a,ar 2.09a
+1.78,"Crandic, Iowa",0,IA,C,4.27a,5.37a,6.34a,7.47a,10.12a,12.12p,2.22p,4.13p,5.27p,6.27p,7.52p,10.06p,12.12a,6.14a,7.27a,8.27a,10.52a,12.52p,2.02p,4.53p,6.07p,7.19p,8.32p,10.37p,12.34a,2.02a
+3.9,"Pinney-Hawkeye Downs, Iowa",0,IA,C,4.31a,5.41a,6.38a,7.51a,10.16a,12.16p,2.26p,4.17p,5.31p,6.31p,7.56p,10.10p,12.16a,6.10a,7.23a,8.23a,10.48a,12.48p,1.58p,4.49p,6.03p,7.15p,8.28p,10.33p,12.30a,1.58a
+4.41,"Waconia, Iowa",0,IA,C,4.32a,5.42a,6.39a,7.52a,10.17a,12.17p,2.27p,4.18p,5.32p,6.32p,7.57p,10.11p,12.17a,6.09a,7.22a,8.22a,10.47a,12.47p,1.57p,4.48p,6.02p,7.14p,8.27p,10.32p,12.29a,1.57a
+7.2,"Konigsmark, Iowa",0,IA,C,4.38a,5.48a,6.45a,7.58a,10.23a,12.23p,2.33p,4.24p,5.38p,6.38p,8.03p,10.16p,12.23a,6.05a,7.16a,8.16a,10.41a,12.41p,1.51p,4.42p,5.56p,7.08p,8.21p,10.26p,12.23a,1.51a
+10.2,"Swisher, Iowa",0,IA,C,4.43a,5.53a,6.50a,8.03a,10.28a,12.28p,2.38p,4.28p,5.43p,6.43p,8.08p,10.21p,12.28a,6.00a,7.11a,8.11a,10.36a,12.36p,1.46p,4.37p,5.51p,7.03p,8.16p,10.21p,12.18a,1.46a
+12.5,"Cou Falls, Iowa",0,IA,C,4.47a,5.57a,6.54a,8.07a,10.32a,12.32p,2.42p,4.33p,5.47p,6.47p,8.12p,10.26p,12.32a,5.57a,7.07a,8.07a,10.32a,12.32p,1.42p,4.33p,5.47p,6.59p,8.12p,10.17p,12.14a,1.42a
+18.58,"North Liberty, Iowa",0,IA,C,4.58a,6.08a,7.05a,8.18a,10.43a,12.43p,2.53p,4.44p,5.58p,6.58p,8.23p,10.38p,12.43a,5.45a,6.56a,7.56a,10.21a,12.21p,1.31p,4.22p,5.36p,6.48p,8.01p,10.06p,12.03a,1.31a
+21.31,"Oakdale, Iowa",0,IA,C,5.02a,6.12a,7.08a,8.22a,10.47a,12.47p,2.57p,4.48p,6.02p,7.02p,8.27p,10.42p,12.47a,5.41a,6.52a,7.52a,10.17a,12.17p,1.27p,4.18p,5.32p,6.44p,7.57p,10.02p,11.59p,1.27a
+24.82,"Coralville, Iowa",0,IA,C,5.08a,6.18a,7.13a,8.28a,10.53a,12.53p,3.03p,4.54p,6.08p,7.08p,8.33p,10.48p,12.53a,5.35a,6.46a,7.46a,10.11a,12.11p,1.21p,4.12p,5.26p,6.38p,7.51p,9.56p,11.53p,1.21a
+27.25,"Iowa City, Iowa",1,IA,C,ar 5.19a,ar 6.29a,ar 7.22a,ar 8.39a,ar 11.04a,ar 1.04p,ar 3.14p,ar 5.05p,ar 6.19p,ar 7.19p,ar 8.44p,ar 10.59p,ar 1.04a,lv 5.24a,lv 6.35a,lv 7.35a,lv 10.00a,lv 12.00p,lv 1.10p,lv 4.01p,lv 5.15p,lv 6.27p,lv 7.40p,lv 9.45p,lv 11.42p,lv 1.10a

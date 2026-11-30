@@ -735,6 +735,14 @@
     "timetables_it/it_t004.csv",
     "timetables_it/itsd_t005.csv"
    ]
+  },
+  {
+   "name": "crandic_build",
+   "script": "crandic_build.py",
+   "inputs": [
+    "timetables_crandic/cr_t001.csv",
+    "traces/crandic/crandic.geojson"
+   ]
   }
  ]
 }

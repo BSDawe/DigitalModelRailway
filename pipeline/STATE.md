@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 251). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 252). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -97,6 +97,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `irca_build` | irca* (International Railways of Central America, 11 lines) | – | irca_lines.py, timetables_irca/*.csv, traces/irca/*.geojson (tools/irca_import.py) |
 | `fddm_build` | fddm (Fort Dodge, Des Moines & Southern) | – | fddm_build.py, timetables_fddm/fddm_t001.csv, traces/fddm/fddm.geojson |
 | `it_build` | it, itsd (Illinois Terminal; the Alton & Eastern steam division) | – | it_build.py, it_lines.py, timetables_it/*.csv, traces/it/it_kml.geojson (tools/it_import.py), traces/it/it_brendan.geojson |
+| `crandic_build` | crandic (Cedar Rapids and Iowa City) | – | crandic_build.py, timetables_crandic/cr_t001.csv, traces/crandic/crandic.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -355,6 +356,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 252: the Cedar Rapids and Iowa City (crandic_build.py).
 - 251: the IT St. Louis station named Midwest Terminal.
 - 250: the Illinois Terminal (it_build.py), Tables 1 - 5, with the Grafton steam division.
 - 249: FDDM&S into Des Moines on Brendan's piece.
@@ -370,7 +372,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 239: the Washington, Idaho & Montana (Palouse - Potlatch - Bovill).
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
-- 234: GN over the Stone Arch Bridge; Milaca - St. Cloud, Moccasin - Lewistown, Garretson - Sioux Falls on track; Toronto Union Station one stop again.
 - 233: the Great Northern east of Spokane (50 lines, Official Guide May 1948; gnmw_build.py), Chicago - St. Paul over the Burlington; through trains to Seattle.
 - 232: the Alaska Transportation Co. S.S. George Washington, Seattle - Southeast Alaska 8-day cruise.
 - 197: the Washingtonian and the Montrealer through to New York (Penn Station) and Washington over the New Haven, Hell Gate and the Pennsylvania (Brendan's NEC2 track).
