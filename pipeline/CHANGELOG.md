@@ -3506,3 +3506,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   downtown Cedar Rapids; the Marion and Lisbon lines, abandoned 1938 / 1928, left out): 27.8 mi traced, 27.25 printed. Terminals at the trace ends (approximate); other stations
   by printed mileage. View "Cedar Rapids and Iowa City" (Central).
 - Counts: 825 lines, 5748 trips, 9717 stops, 83 agencies; check_gtfs 0 problems.
+
+## Version 253
+- Crandic terminals at Brendan's points (29 Nov 2026): Cedar Rapids 41 58 46.63 N, 91 40 00.07 W; Iowa City (estimated) 41 39 08.08 N, 91 32 02.05 W; snapped to the track
+  (Cedar Rapids 0.1 km, the end of the "Cedar Rapids abandoned" piece). 27.6 mi traced, 27.25 printed.
+- Counts unchanged: 825 lines, 5748 trips, 9717 stops, 83 agencies; check_gtfs 0 problems.

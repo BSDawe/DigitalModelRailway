@@ -1,7 +1,7 @@
 """Cedar Rapids and Iowa City Railway (the Crandic), Cedar Rapids - Iowa City (Brendan, 29 Nov 2026): Official Guide, May 1948 (table dated March, 1948),
 timetables_crandic/cr_t001.csv; an electric interurban (owner 'crandic', drawn as interurban track), colour Claude's pick (Brendan: interurban colours are unimportant).
 Track: Mississippi Rails' Cedar_Rapids__Iowa_City_Ry.kmz (traces/crandic/crandic.geojson): the main line and the "Cedar Rapids abandoned" piece (route approximate) into
-downtown Cedar Rapids; the Marion and Lisbon lines (abandoned 1938 and 1928) left out. Terminals at the trace ends (approximate); other stations by printed mileage.
+downtown Cedar Rapids; the Marion and Lisbon lines (abandoned 1938 and 1928) left out. Terminals at Brendan's points (29 Nov 2026; Iowa City estimated); other stations by printed mileage.
 Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -17,10 +17,10 @@ def _feed(add):
     for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
 ab_lines.EXT_GRAPH['sk:crandic'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
-ENDS = {'cedar rapids': _g['Cedar Rapids abandoned'][-1], 'iowa city': _g['Cedar Rapids to Iowa City'][0]}
+ENDS = {'cedar rapids': (-91.666686, 41.979619), 'iowa city': (-91.533903, 41.652244)}   # Brendan's terminal points (29 Nov 2026; Iowa City estimated)
 def place(name):
     k = name.split(',')[0].lower()
-    return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
+    return (ENDS[k][0], ENDS[k][1], 'hand', 500) if k in ENDS else None
 ab_lines.EXT_PLACE['crandic'] = place
 _G0 = ab_lines.EXT_GID.get
 class _G(dict):
