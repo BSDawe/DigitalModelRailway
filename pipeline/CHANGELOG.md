@@ -3616,3 +3616,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Milwaukee Road stations that share a town's name with another railway's station are labelled "Town (CMSt.P&P)", was "(Milwaukee)" (Brendan, 30 Nov 2026; station_names.py
   ABBR_OWN; panels still say "Milwaukee Road station"). Applies now to the Washington Milwaukee stations and to the coming Milwaukee build.
 - Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 268
+- One station each at Auburn and Cheney, Wash. for the UP and the Milwaukee (merge_stations.py): Auburn (Brendan, 30 Nov 2026: "I doubt the Auburn Milwaukee and UP stations
+  are separate"; 130 m apart on the same track), Cheney (Claude, with it: the Milwaukee over the UP since V263; 320 m apart). The UP ids kept.
+- Counts: 830 lines, 5842 trips, 9753 stops, 86 agencies; check_gtfs 0 problems.
