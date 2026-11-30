@@ -15,6 +15,9 @@ Last updated 29 November 2026 (Version 265).
   issued December 15, 1946 (private repo scans/lvt_1946/; photographs from an eBay listing, https://www.ebay.com/itm/185746395804): 69th St. (Philadelphia) - Norristown - Allentown - Bethlehem - Easton, 62 trips each way (Local / Limited, daily, ex Sat.
   Sun. & Holidays, Sat. Sun. & Holidays; some bus-substituted runs "see note"; P&W connections 69th St. - Norristown, d = Sat. Sun. Hol. only). Needs track for the P&W
   (69th St. - Norristown, the Chestnut Hill branch?) and Allentown - Bethlehem - Easton, which the KML may lack.
+  Also (Brendan, 30 Nov 2026: easier to read): LVT timetable effective July 14, 1950 (private repo scans/lvt_1950/; eBay listing https://www.ebay.com/itm/298538355540):
+  Norristown (P&W Lines) - Lansdale - Allentown (8th & Hamilton) only, weekdays (Mon. - Fri. and Saturday marks) and Sundays & holidays; P&W connections to 69th St.
+  "frequent" (not timed); no Bethlehem / Easton. Choice to make at build: the 1946 table (closer to 1948, through to 69th St. and Easton) or the 1950 (clearer, summer).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
