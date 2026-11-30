@@ -11,6 +11,9 @@ Last updated 29 November 2026 (Version 266).
 ## Waiting for Brendan
 - [ ] Milwaukee Road east of Washington (Chicago - Twin Cities - Montana; the Olympian Hiawatha etc.): not started. When it is done, the last Official Guide table is Table 109
   (Brendan, 30 Nov 2026), so expect Tables 1 - 109.
+  Track received (Brendan, 30 Nov 2026): Mississippi Rails' Chicago_Milwaukee__St_Paul_Ry.kmz (private repo traces/msrails/): the whole system, about 10,700 mi of main and branch
+  lines at the top level, plus folders of abandoned track, sidings and spurs, logging spurs, the Chicago Terre Haute & Southeastern and the Chicago Milwaukee & Gary; 34
+  station / structure polygons. Waiting for the timetable pages.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
