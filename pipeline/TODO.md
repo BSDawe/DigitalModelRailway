@@ -11,6 +11,9 @@ Last updated 29 November 2026 (Version 269).
 ## Waiting for Brendan
 - [ ] Milwaukee Road east of Washington (Chicago - Twin Cities - Montana; the Olympian Hiawatha etc.): not started. When it is done, the last Official Guide table is Table 109
   (Brendan, 30 Nov 2026), so expect Tables 1 - 109.
+  Transcribing as pages arrive (build after all are in): Tables 1 - 10 done (timetables_milw/milw_t001 - t010.csv; generator scripts in timetables_milw/src/;
+  scans in the private repo scans/og1948_milw/). Brendan's approach into Chicago Union Station (30 Nov 2026): private repo traces/milw/milw_chicago_union_station_approach.kml.
+  Table 6's image has the left edge of its title cut off: check with Brendan whether there were train columns left of No. 107 "The Arrow".
   Track received (Brendan, 30 Nov 2026): Mississippi Rails' Chicago_Milwaukee__St_Paul_Ry.kmz (private repo traces/msrails/): the whole system, about 10,700 mi of main and branch
   lines at the top level, plus folders of abandoned track, sidings and spurs, logging spurs, the Chicago Terre Haute & Southeastern and the Chicago Milwaukee & Gary; 34
   station / structure polygons. Waiting for the timetable pages.
