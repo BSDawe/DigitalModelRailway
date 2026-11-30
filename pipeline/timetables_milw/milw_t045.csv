@@ -1,0 +1,10 @@
+# Milwaukee Road, Table 45, Red Wing - Cannon Falls (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t045.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# No. 356 column headed P M at top and foot: Cannon Falls 10.30 - Red Wing 11.45 p.m., after No. 315 arrives 8.45 p.m.
+#train col=No315 num=315 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 315, daily except Sunday: Red Wing 7.00 p.m. to Cannon Falls 8.45 p.m. (Official Guide, May 1948, Table 45, February 22, 1948)."
+#train col=No356 num=356 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 356, daily except Sunday: Cannon Falls 10.30 p.m. to Red Wing 11.45 p.m. (Official Guide, May 1948, Table 45, February 22, 1948)."
+mile,station,principal,prov,tz,No315,No356
+0,"Red Wing, Minn.",1,MN,C,lv 7.00p,ar 11.45p
+12,"Welch, Minn.",0,MN,C,8.00p,11.00p
+21,"Cannon Falls, Minn.",1,MN,C,ar 8.45p,lv 10.30p

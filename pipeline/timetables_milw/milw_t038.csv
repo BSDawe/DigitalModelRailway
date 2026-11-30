@@ -1,0 +1,42 @@
+# Milwaukee Road, Table 38, Des Moines - Spencer - Spirit Lake (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t038.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Motor trains (small square), dagger. "Trains 33 and 36 carry Air-Conditioned Lounge Coach." Rockwell City and Spencer print arr. / lve. rows: one row.
+#train col=No33 num=33 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 33, daily except Sunday: Des Moines 7.40 a.m. to Spirit Lake 1.45 p.m. (Official Guide, May 1948, Table 38, February 22, 1948)."
+#train col=No36 num=36 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 36, daily except Sunday: Spirit Lake 6.20 a.m. to Des Moines 12.05 p.m. (Official Guide, May 1948, Table 38, February 22, 1948)."
+mile,station,principal,prov,tz,No33,No36
+0,"Des Moines, Iowa",1,IA,C,lv 7.40a,ar 12.05p
+7,"Clive, Iowa",0,IA,C,f7.53a,
+10,"Campbell, Iowa",0,IA,C,,
+15,"Waukee, Iowa",0,IA,C,f8.10a,f11.30a
+19,"Ortonville, Iowa",0,IA,C,,
+22,"Adel, Iowa",0,IA,C,8.24a,11.13a
+28,"Kennedy, Iowa",0,IA,C,,
+32,"Redfield, Iowa",0,IA,C,8.41a,f10.58a
+37,"Linden, Iowa",0,IA,C,8.54a,f10.48a
+42,"Panora, Iowa",0,IA,C,9.03a,10.38a
+47,"Yale, Iowa",0,IA,C,9.13a,f10.25a
+54,"Herndon, Iowa",0,IA,C,9.25a,10.18a
+59,"Cooper, Iowa",0,IA,C,9.34a,f10.06a
+62,"Winkelmans, Iowa",0,IA,C,,
+66,"Jefferson, Iowa",1,IA,C,9.52a,9.55a
+72,"Farlin, Iowa",0,IA,C,f10.04a,f9.42a
+76,"Churdan, Iowa",0,IA,C,10.16a,9.27a
+81,"Adaza, Iowa",0,IA,C,f10.22a,f9.21a
+87,"Lohrville, Iowa",0,IA,C,10.32a,f9.13a
+91,"Rands, Iowa",0,IA,C,,
+97,"Rockwell City, Iowa",1,IA,C,ar 10.55a / lv 10.55a,ar 8.56a / lv 8.56a
+103,"Jolley, Iowa",0,IA,C,11.07a,f8.36a
+108,"Knoke, Iowa",0,IA,C,11.17a,f8.26a
+114,"Fonda, Iowa",0,IA,C,11.27a,8.19a
+120,"Varina, Iowa",0,IA,C,11.39a,f8.08a
+124,"Albert City, Iowa",0,IA,C,11.49a,7.54a
+134,"Marathon, Iowa",0,IA,C,12.10p,7.43a
+141,"Webb, Iowa",0,IA,C,12.20p,f7.32a
+145,"Gillett Grove, Iowa",0,IA,C,f12.31p,f7.23a
+156,"Spencer, Iowa",1,IA,C,ar 12.54p / lv 1.00p,ar 6.53a / lv 7.02a
+161,"Fostoria, Iowa",0,IA,C,f1.12p,f6.44a
+167,"Milford, Iowa",0,IA,C,1.22p,6.34a
+173,"Arnold's Park, Iowa",0,IA,C,1.32p,6.28a
+175,"Okoboji, Iowa",0,IA,C,f1.35p,6.25a
+178,"Spirit Lake, Iowa",1,IA,C,ar 1.45p,lv 6.20a

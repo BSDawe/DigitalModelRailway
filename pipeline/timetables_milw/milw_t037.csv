@@ -1,0 +1,9 @@
+# Milwaukee Road, Table 37, Calmar - Decorah (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t037.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+#train col=No205 num=205 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 205, daily except Sunday: Calmar 4.00 p.m. to Decorah 4.45 p.m. (Official Guide, May 1948, Table 37, February 22, 1948)."
+#train col=No222 num=222 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 222, daily except Sunday: Decorah 6.00 p.m. to Calmar 6.35 p.m. (Official Guide, May 1948, Table 37, February 22, 1948)."
+mile,station,principal,prov,tz,No205,No222
+0,"Calmar, Iowa",1,IA,C,lv 4.00p,ar 6.35p
+3,"Conover, Iowa",0,IA,C,4.10p,6.29p
+12,"Decorah, Iowa",1,IA,C,ar 4.45p,lv 6.00p

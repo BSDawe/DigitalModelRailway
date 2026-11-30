@@ -1,0 +1,12 @@
+# Milwaukee Road, Table 52, Marquette - Waukon Junction - Waukon (Official Guide, May 1948, page 994; table dated March 28, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t052_053.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Waukon Junction is on Table 15 (miles 247 from Chicago). Table 52a Kirkland - De Kalb: freight service only.
+#train col=No303 num=303 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 303, daily except Sunday: Marquette 6.15 a.m. to Waukon 8.15 a.m. (Official Guide, May 1948, Table 52, March 28, 1948)."
+#train col=No368 num=368 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 368, daily except Sunday: Waukon 11.55 a.m. to Marquette 1.25 p.m. (Official Guide, May 1948, Table 52, March 28, 1948)."
+mile,station,principal,prov,tz,No303,No368
+0,"Marquette, Iowa",1,IA,C,lv 6.15a,ar 1.25p
+8,"Waukon Junction, Iowa",0,IA,C,6.35a,1.05p
+17,"Waterville, Iowa",0,IA,C,7.20a,12.36p
+22,"Rossville, Iowa",0,IA,C,f7.37a,f12.21p
+31,"Waukon, Iowa",1,IA,C,ar 8.15a,lv 11.55a

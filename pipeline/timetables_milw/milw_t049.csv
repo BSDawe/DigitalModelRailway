@@ -1,0 +1,22 @@
+# Milwaukee Road, Table 49, Farmington - Mankato - Wells (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t049.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Miles from Minneapolis. Motor between Farmington and Wells (filled square), dagger. The Minneapolis / St. Paul rows are Table 14 trains: not entered.
+#train col=No40 num=40 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 40, daily except Sunday: Farmington 10.10 a.m. to Wells 1.30 p.m. (Official Guide, May 1948, Table 49, February 22, 1948)." links="from Minneapolis as 118 (lv. 8.20, St. Paul 9.00 a.m., Table 14; column 118-40)"
+#train col=No41 num=41 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 41, daily except Sunday: Wells 2.00 p.m. to Farmington 5.20 p.m. (Official Guide, May 1948, Table 49, February 22, 1948)." links="on to Minneapolis as 121 (St. Paul 7.00, Minneapolis 7.50 p.m., Table 14; column 41-121)"
+mile,station,principal,prov,tz,No40,No41
+40,"Farmington, Minn.",1,MN,C,lv 10.10a,ar 5.20p
+51,"Elko, Minn.",0,MN,C,10.31a,5.03p
+54,"Webster, Minn.",0,MN,C,10.36a,4.57p
+59,"Lonsdale, Minn.",0,MN,C,10.46a,4.46p
+68,"Montgomery, Minn.",0,MN,C,11.00a,4.30p
+76,"Le Center, Minn.",0,MN,C,11.21a,4.14p
+83,"Cleveland, Minn.",0,MN,C,11.33a,3.53p
+91,"Kasota, Minn.",0,MN,C,11.46a,3.40p
+96,"Benning, Minn.",0,MN,C,,
+100,"Mankato, Minn.",1,MN,C,ar 12.05p / lv 12.10p,ar 3.15p / lv 3.20p
+107,"Rapidan, Minn.",0,MN,C,12.27p,2.58p
+113,"Good Thunder, Minn.",0,MN,C,12.38p,2.46p
+121,"Mapleton, Minn.",0,MN,C,12.54p,2.31p
+130,"Minnesota Lake, Minn.",0,MN,C,1.09p,2.16p
+138,"Wells, Minn.",1,MN,C,ar 1.30p,lv 2.00p

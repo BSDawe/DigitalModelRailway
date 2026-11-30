@@ -1,0 +1,14 @@
+# Milwaukee Road, Table 51, Marquette - Beulah - Elkader (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t050_051.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Mixed columns 203-305 and 316-214 (dagger), entered as Nos. 203 and 316 (no change point printed). Beulah double dagger 10.15: "Arrives 8.40 a.m." (legend).
+#train col=No203 num=203 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 203, daily except Sunday: Marquette 8.05 a.m. to Elkader 11.35 a.m. (Official Guide, May 1948, Table 51, February 22, 1948)."
+#train col=No316 num=316 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 316, daily except Sunday: Elkader 12.30 p.m. to Marquette 2.15 p.m. (Official Guide, May 1948, Table 51, February 22, 1948)."
+mile,station,principal,prov,tz,No203,No316
+0,"Marquette, Iowa",1,IA,C,lv 8.05a,ar 2.15p
+5,"Giard, Iowa",0,IA,C,,f1.59p
+9,"Beulah, Iowa",0,IA,C,ar 8.40a / lv 10.15a,1.47p
+10,"Froelich, Iowa",0,IA,C,10.20a,1.37p
+15,"Farmersburg, Iowa",0,IA,C,10.40a,1.20p
+18,"St. Olaf, Iowa",0,IA,C,11.00a,1.05p
+28,"Elkader, Iowa",1,IA,C,ar 11.35a,lv 12.30p

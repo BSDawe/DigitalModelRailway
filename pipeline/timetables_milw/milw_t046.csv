@@ -1,0 +1,18 @@
+# Milwaukee Road, Table 46, Des Moines - Madrid (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t046.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Nos. 203, 201, 200, 202 motor (small square); Nos. 209, 208 no kind printed. All daily (*).
+#train col=No209 num=209 dir=down days=daily kind=passenger note="Milwaukee Road No. 209, daily: Des Moines 10.50 p.m. to Madrid 11.50 p.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection to 107 (The Arrow) at Madrid (Table 6)"
+#train col=No203 num=203 dir=down days=daily kind=motor note="Milwaukee Road No. 203, daily: Des Moines 5.25 p.m. to Madrid 6.20 p.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection to 103 at Madrid (Table 6)"
+#train col=No201 num=201 dir=down days=daily kind=motor note="Milwaukee Road No. 201, daily: Des Moines 2.05 p.m. to Madrid 2.56 p.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection to 102 at Madrid (Table 6)"
+#train col=No208 num=208 dir=up days=daily kind=passenger note="Milwaukee Road No. 208, daily: Madrid 3.30 a.m. to Des Moines 4.35 a.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection from 108 at Madrid (Table 6)"
+#train col=No200 num=200 dir=up days=daily kind=motor note="Milwaukee Road No. 200, daily: Madrid 3.19 p.m. to Des Moines 4.10 p.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection from 103 at Madrid (Table 6)"
+#train col=No202 num=202 dir=up days=daily kind=motor note="Milwaukee Road No. 202, daily: Madrid 6.38 p.m. to Des Moines 7.35 p.m. (Official Guide, May 1948, Table 46, February 22, 1948)." links="connection from 102 / 107 at Madrid (Table 6)"
+mile,station,principal,prov,tz,No209,No203,No201,No208,No200,No202
+0,"Des Moines, Iowa",1,IA,C,lv 10.50p,lv 5.25p,lv 2.05p,ar 4.35a,ar 4.10p,ar 7.35p
+7,"Clive, Iowa",0,IA,C,,,,,,
+14,"Grimes, Iowa",0,IA,C,f11.12p,c5.46p,a2.26p,4.06a,c3.48p,a7.11p
+17,"Ingersoll, Iowa",0,IA,C,,,,,,
+19,"Granger, Iowa",0,IA,C,f11.19p,c5.54p,a2.35p,3.54a,c3.39p,a7.03p
+28,"South Woodward, Iowa",0,IA,C,f11.38p,f6.08p,f2.46p,f3.39a,f3.27p,f6.47p
+34,"Madrid, Iowa",1,IA,C,ar 11.50p,ar 6.20p,ar 2.56p,lv 3.30a,lv 3.19p,lv 6.38p

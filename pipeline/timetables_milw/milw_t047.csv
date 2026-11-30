@@ -1,0 +1,23 @@
+# Milwaukee Road, Table 47, Caledonia - Preston - Isinours (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t047.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# All mixed (natural sign / Mix.), dagger. Preston prints arr. / lve. rows; the Preston - Isinours trips (Nos. 422, 420, 403, 405) are separate trains.
+#train col=No433 num=433 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 433, daily except Sunday: Caledonia 4.00 p.m. to Preston 7.00 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No471 num=471 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 471, daily except Sunday: Caledonia 12.01 p.m. to Preston 3.30 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No422 num=422 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 422, daily except Sunday: Preston 7.30 p.m. to Isinours 8.00 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No420 num=420 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 420, daily except Sunday: Preston 4.00 p.m. to Isinours 4.30 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No404 num=404 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 404, daily except Sunday: Preston 8.30 a.m. to Caledonia 11.30 a.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No472 num=472 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 472, daily except Sunday: Preston 12.30 p.m. to Caledonia 3.30 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No403 num=403 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 403, daily except Sunday: Isinours 4.35 p.m. to Preston 5.00 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+#train col=No405 num=405 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 405, daily except Sunday: Isinours 8.30 p.m. to Preston 9.00 p.m. (Official Guide, May 1948, Table 47, February 22, 1948)."
+mile,station,principal,prov,tz,No433,No471,No422,No420,No404,No472,No403,No405
+0,"Caledonia, Minn.",1,MN,C,lv 4.00p,lv 12.01p,,,ar 11.30a,ar 3.30p,,
+10,"Spring Grove, Minn.",0,MN,C,4.30p,12.30p,,,10.50a,2.55p,,
+15,"Newhouse, Minn.",0,MN,C,f4.45p,f12.45p,,,f10.14a,f2.30p,,
+19,"Mabel, Minn.",0,MN,C,5.10p,1.15p,,,10.05a,2.15p,,
+24,"Prosper, Minn.",0,MN,C,5.30p,1.30p,,,9.35a,1.55p,,
+28,"Canton, Minn.",0,MN,C,5.45p,1.45p,,,9.20a,1.45p,,
+33,"Harmony, Minn.",0,MN,C,6.10p,2.40p,,,9.00a,1.15p,,
+37,"Hutton, Minn.",0,MN,C,f6.22p,f2.52p,,,f8.45a,f12.50p,,
+44,"Preston, Minn.",1,MN,C,ar 7.00p,ar 3.30p,lv 7.30p,lv 4.00p,lv 8.30a,lv 12.30p,ar 5.00p,ar 9.00p
+50,"Isinours, Minn.",0,MN,C,,,ar 8.00p,ar 4.30p,,,lv 4.35p,lv 8.30p

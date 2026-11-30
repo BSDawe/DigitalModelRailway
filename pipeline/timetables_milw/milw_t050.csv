@@ -1,0 +1,9 @@
+# Milwaukee Road, Table 50, Glencoe - Hutchinson (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t050_051.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+#train col=No315 num=315 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 315, daily except Sunday: Glencoe 10.45 a.m. to Hutchinson 11.25 a.m. (Official Guide, May 1948, Table 50, February 22, 1948)."
+#train col=No392 num=392 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 392, daily except Sunday: Hutchinson 12.30 p.m. to Glencoe 1.10 p.m. (Official Guide, May 1948, Table 50, February 22, 1948)."
+mile,station,principal,prov,tz,No315,No392
+0,"Glencoe, Minn.",1,MN,C,lv 10.45a,ar 1.10p
+7,"Biscay, Minn.",0,MN,C,11.05a,12.46p
+14,"Hutchinson, Minn.",1,MN,C,ar 11.25a,lv 12.30p

@@ -1,0 +1,15 @@
+# Milwaukee Road, Table 48, Rockwell City - Storm Lake (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t048.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+# Mixed Nos. 263 / 260 (dagger). The "Bus." and Psi columns are buses (Psi: bus service between Rockwell City and Storm Lake; y stops at intersecting highway 3/4 mile south
+# of Lavinia), meeting Nos. 33 / 36 at Rockwell City: not entered.
+#train col=No263 num=263 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 263, daily except Sunday: Rockwell City 8.00 a.m. to Storm Lake 10.50 a.m. (Official Guide, May 1948, Table 48, February 22, 1948)."
+#train col=No260 num=260 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 260, daily except Sunday: Storm Lake 1.00 p.m. to Rockwell City 3.30 p.m. (Official Guide, May 1948, Table 48, February 22, 1948)."
+mile,station,principal,prov,tz,No263,No260
+0,"Rockwell City, Iowa",1,IA,C,lv 8.00a,ar 3.30p
+6,"Lavinia, Iowa",0,IA,C,8.20a,3.10p
+12,"Lytton, Iowa",0,IA,C,8.50a,2.50p
+19,"Sac City, Iowa",1,IA,C,9.30a,2.30p
+27,"Nemaha, Iowa",0,IA,C,10.00a,1.35p
+33,"Juniata, Iowa",0,IA,C,10.15a,1.15p
+38,"Storm Lake, Iowa",1,IA,C,ar 10.50a,lv 1.00p

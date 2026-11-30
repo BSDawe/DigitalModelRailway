@@ -1,0 +1,13 @@
+# Milwaukee Road, Table 44, Hastings - Stillwater (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t044.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
+# bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
+#train col=No301 num=301 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 301, daily except Sunday: Hastings 8.15 a.m. to Stillwater 10.10 a.m. (Official Guide, May 1948, Table 44, February 22, 1948)."
+#train col=No302 num=302 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 302, daily except Sunday: Stillwater 11.30 a.m. to Hastings 1.00 p.m. (Official Guide, May 1948, Table 44, February 22, 1948)."
+mile,station,principal,prov,tz,No301,No302
+0,"Hastings, Minn.",1,MN,C,lv 8.15a,ar 1.00p
+8,"Elevator Bay, Minn.",0,MN,C,,
+15,"Afton, Minn.",0,MN,C,9.10a,12.15p
+18,"Lakeland, Minn.",0,MN,C,9.24a,12.01p
+20,"Lakeland Junction, Minn.",0,MN,C,9.43a,11.55a
+23,"Bayport, Minn.",0,MN,C,9.53a,11.45a
+26,"Stillwater, Minn.",1,MN,C,ar 10.10a,lv 11.30a
