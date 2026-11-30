@@ -18,7 +18,7 @@ Last updated 29 November 2026 (Version 269).
   (Nos. 132, 142, 144, 153, 154, 155, 156 / 158). At the build check Table 1's Chicago - Milwaukee times against Table 24. Gutter guesses: Table 24 additional k12.33 (Chicago) and
   5.52 (Deerfield). Freight trains headed "Fht." (Tables 11, 27) carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
   Page 994 checks: Table 40 Albert Lea - St. Clair day sign z (Tue, Thu, Sat; Brendan);
-  Table 40 No. 461 Matawan illegible. Table 61 Nos. 305 / 306 print no mixed sign: entered as passenger.
+  Table 61 Nos. 305 / 306 print no mixed sign: entered as passenger.
   DUPLICATE AT BUILD: milw_t003 (Missoula - Tacoma) overlaps the built Washington wa_milw_t003a/b (Spokane - Tacoma): use milw_t003 only Missoula - Spokane.
   Table 66 Nos. 465 / 466 a.m. / p.m. to check.
   Table 16 No. 137 (Chicago 2.05 p.m. - Fox Lake): day sign hidden by the gutter, entered daily except Sunday as a guess; the first additional train (leave Chicago
