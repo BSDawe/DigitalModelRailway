@@ -1,0 +1,25 @@
+# Milwaukee Road, Table 59, Ortonville - Fargo (Official Guide, May 1948, page 995; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t059.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 995): * daily; dagger daily except Sunday; double dagger daily except Saturday; filled square mixed train;
+# f stops on signal. Trains headed "Fht." carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
+# Mixed. "See Table 2 for connections at Ortonville."
+#train col=No463 num=463 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 463, daily except Sunday: Ortonville 9.45 a.m. to Fargo 6.30 p.m. (Official Guide, May 1948, Table 59, February 22, 1948)."
+#train col=No464 num=464 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 464, daily except Sunday: Fargo 6.45 a.m. to Ortonville 2.30 p.m. (Official Guide, May 1948, Table 59, February 22, 1948)."
+mile,station,principal,prov,tz,No463,No464
+0,"Ortonville, Minn.",1,MN,C,lv 9.45a,ar 2.30p
+13,"Clinton, Minn.",0,MN,C,10.30a,1.45p
+20,"Graceville, Minn.",0,MN,C,11.00a,1.00p
+26,"Collis, Minn.",0,MN,C,f11.15a,f12.30p
+31,"Dumont, Minn.",0,MN,C,11.30a,12.10p
+38,"Wheaton, Minn.",0,MN,C,12.20p,11.50a
+47,"White Rock, S.D.",0,SD,C,1.00p,10.52a
+51,"Blackmer, N.D.",0,ND,C,f1.15p,f10.40a
+57,"Fairmount, N.D.",0,ND,C,1.35p,10.25a
+63,"Tyler, N.D.",0,ND,C,f1.55p,f9.45a
+71,"Wahpeton, N.D.",1,ND,C,2.45p,9.15a
+85,"Abercrombie, N.D.",0,ND,C,3.45p,8.15a
+90,"Enloe, N.D.",0,ND,C,f4.00p,f8.03a
+95,"Christine, N.D.",0,ND,C,4.30p,7.50a
+98,"Lithia, N.D.",0,ND,C,f4.40p,f7.35a
+102,"Hickson, N.D.",0,ND,C,5.00p,7.25a
+107,"Wild Rice, N.D.",0,ND,C,5.20p,7.10a
+117,"Fargo, N.D.",1,ND,C,ar 6.30p,lv 6.45a

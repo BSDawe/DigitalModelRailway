@@ -1,0 +1,25 @@
+# Milwaukee Road, Table 58, Three Forks - Bozeman Hot Springs - Bozeman (Official Guide, May 1948, page 995; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t058.png). MOUNTAIN TIME. NOT BUILT YET. Signs (legend, page 995): * daily; dagger daily except Sunday; double dagger daily except Saturday; filled square mixed train;
+# f stops on signal. Trains headed "Fht." carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
+# Mixed (filled square). Nos. 593 (dagger) / 592 (double dagger) as printed in Table 58 (Three Forks, Manhattan, Bozeman Hot Springs - Bozeman) and Table 60 (Three Forks - Gallatin
+# Gateway, page 995, scans/og1948_milw/milw_t060.png: the same two trains with Carpenter, Logan, Camp Creek, Belgrade Junction, Holland and West Gallatin): stations combined here.
+# Table 60 Bozeman Hot Springs - Atkins - Gallatin Gateway: buses only ("See Note"; steam service in connection with the Olympian Hiawatha or Columbian whenever required for
+# special equipment or more passengers than the buses seat): not entered. Bozeman - Menard (63): freight service only.
+#train col=No593 num=593 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 593, daily except Sunday: Three Forks 2.00 a.m. to Bozeman 4.15 a.m. (Official Guide, May 1948, Table 58, February 22, 1948)."
+#train col=No592 num=592 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed note="Milwaukee Road No. 592, daily except Saturday: Bozeman 10.00 p.m. to Three Forks 12.45 a.m. (Official Guide, May 1948, Table 58, February 22, 1948)."
+mile,station,principal,prov,tz,No593,No592
+0,"Three Forks, Mont.",1,MT,M,lv 2.00a,ar 12.45a
+4,"Carpenter, Mont.",0,MT,M,f2.15a,f12.30a
+6,"Logan, Mont.",0,MT,M,f2.22a,f12.24a
+12,"Manhattan, Mont.",0,MT,M,2.38a,12.08a
+16,"Camp Creek, Mont.",0,MT,M,f2.51a,f11.36p
+17,"Belgrade Junction, Mont.",0,MT,M,f2.54a,
+20,"Holland, Mont.",0,MT,M,f3.03a,f11.15p
+24,"West Gallatin, Mont.",0,MT,M,f3.15a,f11.05p
+27,"Bozeman Hot Springs, Mont.",0,MT,M,3.30a,f10.50p
+30,"Blackwood, Mont.",0,MT,M,f3.38a,f10.40p
+31,"Potter, Mont.",0,MT,M,f3.43a,f10.35p
+32,"Balmont, Mont.",0,MT,M,f3.49a,f10.25p
+34,"Matthews, Mont.",0,MT,M,f3.52a,f10.20p
+35,"Patterson, Mont.",0,MT,M,f3.58a,f10.15p
+39,"Bozeman, Mont.",1,MT,M,ar 4.15a,lv 10.00p

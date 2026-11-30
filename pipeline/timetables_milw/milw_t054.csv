@@ -1,0 +1,52 @@
+# Milwaukee Road, Table 54, Harlowton - Lewistown - Great Falls - Agawam (Official Guide, May 1948, page 995; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t054.png). MOUNTAIN TIME. NOT BUILT YET. Signs (legend, page 995): * daily; dagger daily except Sunday; double dagger daily except Saturday; filled square mixed train;
+# f stops on signal. Trains headed "Fht." carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
+# Miles from Harlowton. Nos. 117 / 118 motor (*); Nos. 195, 196, 403, 404 headed "Fht.". No. 195 Lewistown double dagger 10.00 a.m. - Falls Yard 4.44 p.m. (the Great Falls cell reads
+# "P M"); No. 196 Falls Yard dagger 5.00 a.m. - Lewistown 1.00 p.m. Lewistown prints arr. / lve. rows: one row. "See Table 2 for connections at Harlowton." The Great Falls -
+# Agawam part (miles 199 - 265 from Harlowton) is a branch from Great Falls.
+#train col=No117 num=117 dir=down days=daily kind=motor note="Milwaukee Road No. 117, daily: Harlowton 7.15 a.m. to Great Falls 2.00 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+#train col=No195 num=195 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed note="Milwaukee Road No. 195, daily except Saturday: Lewistown 10.00 a.m. to Falls Yard 4.44 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+#train col=No403 num=403 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 403, daily except Sunday: Great Falls 9.00 a.m. to Agawam 12.25 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+#train col=No118 num=118 dir=up days=daily kind=motor note="Milwaukee Road No. 118, daily: Great Falls 4.35 p.m. to Harlowton 11.30 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+#train col=No196 num=196 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 196, daily except Sunday: Falls Yard 5.00 a.m. to Lewistown 1.00 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+#train col=No404 num=404 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 404, daily except Sunday: Agawam 12.35 p.m. to Great Falls 3.50 p.m. (Official Guide, May 1948, Table 54, February 22, 1948)."
+mile,station,principal,prov,tz,No117,No195,No403,No118,No196,No404
+0,"Harlowton, Mont.",1,MT,M,lv 7.15a,,,ar 11.30p,,
+8,"Wright, Mont.",0,MT,M,f7.30a,,,f11.04p,,
+15,"Oka, Mont.",0,MT,M,f7.42a,,,f10.52p,,
+22,"Judith Gap, Mont.",0,MT,M,f7.54a,,,f10.38p,,
+27,"Garneill, Mont.",0,MT,M,8.04a,,,10.25p,,
+34,"Straw, Mont.",0,MT,M,8.18a,,,10.10p,,
+39,"Sipple, Mont.",0,MT,M,f8.28a,,,f9.58p,,
+44,"Moore, Mont.",0,MT,M,8.37a,,,9.49p,,
+53,"Glengarry, Mont.",0,MT,M,f8.54a,,,f9.31p,,
+63,"Lewistown, Mont.",1,MT,M,ar 9.15a / lv 9.25a,lv 10.00a,,ar 9.00p / lv 9.10p,ar 1.00p,
+69,"McDonnell, Mont.",0,MT,M,f9.35a,,,f8.42p,,
+70,"Hanover, Mont.",0,MT,M,9.39a,f10.30a,,f8.38p,f12.35p,
+75,"Amherst, Mont.",0,MT,M,f9.48a,f10.50a,,f8.28p,f12.15p,
+78,"Ware, Mont.",0,MT,M,f9.53a,,,f8.22p,,
+81,"Danvers, Mont.",0,MT,M,9.59a,f11.10a,,8.16p,f11.50a,
+90,"Hoosac, Mont.",0,MT,M,f10.17a,,,f7.58p,,
+96,"Denton, Mont.",0,MT,M,10.31a,12.01p,,7.46p,11.05a,
+102,"Coffee Creek, Mont.",0,MT,M,10.43a,f12.25p,,7.34p,f10.43a,
+107,"Arrow Creek, Mont.",0,MT,M,f10.52a,,,f7.26p,,
+118,"Pownal, Mont.",0,MT,M,f11.12a,,,f7.01p,,
+130,"Square Butte, Mont.",0,MT,M,11.36a,1.50p,,6.41p,9.00a,
+137,"Geraldine, Mont.",0,MT,M,11.50a,2.10p,,6.30p,8.25a,
+149,"Montague, Mont.",0,MT,M,12.09p,f2.30p,,6.03p,f7.45a,
+158,"Shonkin, Mont.",0,MT,M,12.24p,f2.50p,,5.52p,f7.15a,
+165,"Big Sag, Mont.",0,MT,M,f12.37p,,,f5.41p,,
+169,"Highwood, Mont.",0,MT,M,12.44p,f3.25p,,5.35p,6.30a,
+176,"Waltham, Mont.",0,MT,M,12.58p,f3.45p,,5.23p,f6.10a,
+186,"Salem, Mont.",0,MT,M,f1.23p,,,f4.59p,,
+196,"Falls Yard, Mont.",0,MT,M,f1.46p,ar 4.44p,,f4.44p,lv 5.00a,
+199,"Great Falls, Mont.",1,MT,M,ar 2.00p,,lv 9.00a,lv 4.35p,,ar 3.50p
+207,"Manchester, Mont.",0,MT,M,,,,,,
+212,"Vaughn, Mont.",0,MT,M,,,,,,
+219,"Dracut, Mont.",0,MT,M,,,f9.55a,,,f3.00p
+224,"Ashuelot, Mont.",0,MT,M,,,f10.15a,,,f2.45p
+234,"Fairfield, Mont.",0,MT,M,,,10.45a,,,2.20p
+244,"Eastham Junction, Mont.",0,MT,M,,,11.10a,,,1.40p
+252,"Choteau, Mont.",1,MT,M,,,11.45a,,,1.15p
+258,"Farmington, Mont.",0,MT,M,,,12.05p,,,12.55p
+265,"Agawam, Mont.",0,MT,M,,,ar 12.25p,,,lv 12.35p

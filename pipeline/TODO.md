@@ -11,14 +11,14 @@ Last updated 29 November 2026 (Version 269).
 ## Waiting for Brendan
 - [ ] Milwaukee Road east of Washington (Chicago - Twin Cities - Montana; the Olympian Hiawatha etc.): not started. When it is done, the last Official Guide table is Table 109
   (Brendan, 30 Nov 2026), so expect Tables 1 - 109.
-  Transcribing as pages arrive (build after all are in): Tables 1 - 53 done (to page 994; no file for Table 18, Milton - Janesville, which repeats Tables 13 / 16, or Table 23, Chicago - Sault Ste. Marie, which is Milwaukee No. 9 / 2 to Pembine plus Soo Line Nos. 8 / 7, on_soo_t007; Table 25a, Chicago - Sturtevant - Beloit - Freeport, all through times of Table 24 / 9 / 16 / 19 trains; Table 36, Savanna - Davenport, freight only) (timetables_milw/milw_t001 - t010.csv; generator scripts in timetables_milw/src/;
+  Transcribing as pages arrive (build after all are in): Tables 1 - 62 done (to page 995; Table 60 Three Forks - Gallatin Gateway merged into milw_t058; no file for Table 18, Milton - Janesville, which repeats Tables 13 / 16, or Table 23, Chicago - Sault Ste. Marie, which is Milwaukee No. 9 / 2 to Pembine plus Soo Line Nos. 8 / 7, on_soo_t007; Table 25a, Chicago - Sturtevant - Beloit - Freeport, all through times of Table 24 / 9 / 16 / 19 trains; Table 36, Savanna - Davenport, freight only) (timetables_milw/milw_t001 - t010.csv; generator scripts in timetables_milw/src/;
   scans in the private repo scans/og1948_milw/). Brendan's approach into Chicago Union Station (30 Nov 2026): private repo traces/milw/milw_chicago_union_station_approach.kml.
   Table 20 No. 10 entered from Brendan's April 1948 image (the May column is under the gutter). Table 20 Champion - Calumet runs on the DSS&A / Mineral Range: needs track.
   Table 24 (Chicago - Milwaukee, April 25) is entered for the trains not in Table 1 (replacing milw_t017c); Table 16 widened to Table 24's Chicago - Rondout stations and numbers
   (Nos. 132, 142, 144, 153, 154, 155, 156 / 158). At the build check Table 1's Chicago - Milwaukee times against Table 24. Gutter guesses: Table 24 additional k12.33 (Chicago) and
   5.52 (Deerfield). Freight trains headed "Fht." (Tables 11, 27) carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
   Page 994 checks: Table 40 Albert Lea - St. Clair day sign reads as a section sign (Sunday only), entered so; Table 42 No. 205 Carver f11.55 after Chaska 12.05 not entered;
-  Table 40 No. 461 Matawan illegible.
+  Table 40 No. 461 Matawan illegible. Table 61 Nos. 305 / 306 print no mixed sign: entered as passenger.
   Table 16 No. 137 (Chicago 2.05 p.m. - Fox Lake): day sign hidden by the gutter, entered daily except Sunday as a guess; the first additional train (leave Chicago
   section-sign 7.?3 a.m.) entered 7.53 per Brendan. Table 11 is entered Marquette west only (Madison - Marquette from Table 13, Chicago / Milwaukee - Madison from Tables 16, 17).
   Chicago - Milwaukee trains not in Table 1 are in milw_t017c (Chicago, Western Ave., Milwaukee only): check against any later Chicago - Milwaukee table.
