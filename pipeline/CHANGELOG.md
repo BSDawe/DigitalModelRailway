@@ -3530,3 +3530,11 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   miles match the printed (Cedar Rapids 59.9 / 59.28, Waverly 22.0 / 22.09); Cedar Rapids (separate from the Crandic's station, 1 km away) and Waverly at the trace ends;
   other stations by printed mileage. View "Waterloo, Cedar Rapids and Waverly" (Central).
 - Counts: 828 lines, 5764 trips, 9747 stops, 85 agencies; check_gtfs 0 problems.
+
+## Version 256
+- WCF&N Waterloo terminal at Brendan's point (29 Nov 2026: 42 30 02.34 N, 92 20 06.90 W), reached over the KMZ's 1910 Waterloo streetcar pieces (now in
+  traces/wcfn/wcfn.geojson): Cedar Rapids 61.7 mi traced / 59.28 printed (the cars thread the street grid east of downtown: the 1948 route wanted), Waverly 21.3 / 22.09.
+- Waterloo - Cedar Falls street cars SIMULATED (Brendan, 29 Nov 2026: "worth simulating"; timetables_wcfn/wcfn_t003.csv): the Guide prints "three round trips daily in the
+  a.m., three in the p.m." without times; Claude's schedule: from Waterloo 6, 8, 10 a.m., 1, 3, 5 p.m., from Cedar Falls an hour later, 30 minutes each way, every time
+  shown "est.". 7.4 mi on track; Cedar Falls at Claude's point downtown. (The service went half-hourly in 1950: Brendan.)
+- Counts: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.

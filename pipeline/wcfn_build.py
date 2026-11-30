@@ -1,8 +1,9 @@
 """Waterloo, Cedar Falls & Northern Railroad (Brendan, 29 Nov 2026): Official Guide, May 1948 (tables dated March, 1948): Waterloo - Cedar Rapids
 (timetables_wcfn/wcfn_t001.csv, rail trains only) and Waterloo - Waverly (wcfn_t002.csv); an electric interurban (owner 'wcfn', drawn as interurban track), colour Claude's
 pick (Brendan: interurban colours are unimportant). Track: Mississippi Rails' Waterloo_Cedar_Falls__Northern_RR.kmz (traces/wcfn/wcfn.geojson: the WCF&N folder less
-the "Cedar Rapids abandoned" stub; "Waterloo abandoned" kept, the only link to the Waverly line; the 1910 Waterloo streetcar folder left out). Waterloo station: Claude's provisional point where the two lines' traced miles both match the printed
-(59.9 / 59.28 and 22.0 / 22.09); Cedar Rapids and Waverly at the trace ends; other stations by printed mileage. Central time, shown on the Pacific clock."""
+the "Cedar Rapids abandoned" stub; "Waterloo abandoned" kept, the only link to the Waverly line; and the 1910 Waterloo streetcar folder, which reaches the downtown terminal). Waterloo station: Brendan's terminal point (29 Nov 2026), reached over the 1910 streetcar pieces (now
+included: Cedar Rapids 61.7 mi traced / 59.28 printed, Waverly 21.3 / 22.09); Cedar Rapids and Waverly at the trace ends; other stations by printed mileage. Waterloo - Cedar Falls street cars (wcfn_t003.csv): simulated, three round trips a.m. and three p.m. as the Guide says,
+no times printed (Brendan, 29 Nov 2026); Cedar Falls at Claude's point in the town (the end of a street piece). Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
 import ab_lines
@@ -18,7 +19,7 @@ def _feed(add):
 ab_lines.EXT_GRAPH['sk:wcfn'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
 _cr = [f['geometry']['coordinates'] for f in F if f['properties']['name'] == 'Cedar Rapids existing']
-ENDS = {'waterloo': (-92.31742, 42.50265), 'cedar rapids': _cr[1][-1], 'waverly': _g['Denver Jct to Waverly'][-1]}   # Waterloo: Claude's provisional point
+ENDS = {'cedar falls': (-92.4455, 42.5367), 'waterloo': (-92.335250, 42.500650), 'cedar rapids': _cr[1][-1], 'waverly': _g['Denver Jct to Waverly'][-1]}   # Waterloo: Brendan's terminal point (29 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
@@ -31,14 +32,15 @@ S = dict(key='wcfn_cr', rail='wcfn', graph='sk:wcfn', legs=[dict(csv='timetables
          src='Waterloo, Cedar Falls & Northern Railroad (Official Guide, May 1948)', cols=None, shift=-7200, tzrows=True, tznote=' Central Standard Time printed; shown in Pacific time, two hours earlier.',
          names={}, notes={}, via=(), noplace=(), force=(), ends=True, realends=False)
 S2 = dict(S, key='wcfn_wv', legs=[dict(csv='timetables_wcfn/wcfn_t002.csv')], dirs=['to Waverly', 'to Waterloo'], long='Waterloo – Waverly')
-SPECS = [S, S2]
+S3 = dict(S, key='wcfn_cf', legs=[dict(csv='timetables_wcfn/wcfn_t003.csv')], dirs=['to Cedar Falls', 'to Waterloo'], long='Waterloo – Cedar Falls (street car)')
+SPECS = [S, S2, S3]
 if __name__ == '__main__':
     if os.environ.get('WCFN_DRY'):
         for s in SPECS: rows, trains, pieces = trace(s); report(s, rows, pieces)
     else:
         vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
         vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith('wcfn')]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
-        build([S]); build([S2])
+        build([S]); build([S2]); build([S3])
         ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
         if not any(r[0] == 'WCFN' for r in rows):
             with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['WCFN', 'Waterloo, Cedar Falls and Northern Railroad', 'https://en.wikipedia.org/wiki/Waterloo,_Cedar_Falls_and_Northern_Railroad', 'America/Vancouver', 'en', ''])

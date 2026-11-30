@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 255). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 256). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -99,7 +99,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `it_build` | it, itsd (Illinois Terminal; the Alton & Eastern steam division) | – | it_build.py, it_lines.py, timetables_it/*.csv, traces/it/it_kml.geojson (tools/it_import.py), traces/it/it_brendan.geojson |
 | `crandic_build` | crandic (Cedar Rapids and Iowa City) | – | crandic_build.py, timetables_crandic/cr_t001.csv, traces/crandic/crandic.geojson |
 | `dmci_build` | dmci (Des Moines & Central Iowa) | – | dmci_build.py, timetables_dmci/dmci_t001.csv, traces/dmci/dmci.geojson |
-| `wcfn_build` | wcfn_cr, wcfn_wv (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
+| `wcfn_build` | wcfn_cr, wcfn_wv, wcfn_cf (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -358,6 +358,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 256: WCF&N Waterloo terminal at Brendan's point; Waterloo - Cedar Falls street cars simulated.
 - 255: the Waterloo, Cedar Falls & Northern (wcfn_build.py).
 - 254: the Des Moines & Central Iowa, Perry - Des Moines (dmci_build.py).
 - 253: Crandic terminals at Brendan's points.

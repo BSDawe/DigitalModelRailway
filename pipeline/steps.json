@@ -758,7 +758,8 @@
    "inputs": [
     "timetables_wcfn/wcfn_t001.csv",
     "timetables_wcfn/wcfn_t002.csv",
-    "traces/wcfn/wcfn.geojson"
+    "traces/wcfn/wcfn.geojson",
+    "timetables_wcfn/wcfn_t003.csv"
    ]
   }
  ]
