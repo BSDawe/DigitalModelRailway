@@ -155,7 +155,12 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] New Westminster (Brendan, 29 Nov 2026): prune the B.C. Electric track from Sapperton to the Columbia Street station, out of use in 1948, from the drawn lines; keep it in the
   background like the other BCER context track.
 - [ ] Vancouver (CPR) (Brendan, 29 Nov 2026): pare back the CPR track drawn west of the station.
-- [ ] Milwaukee Road, Spokane - Marengo (Brendan, 29 Nov 2026): the Milwaukee ran over the Union Pacific (OWR&N) here by trackage rights into Spokane Union Station (Brendan
+- [ ] Page (Brendan, 29 Nov 2026): move the search box into the expanded (menu) panel, out of the always-visible control bar.
+- [ ] Page (Brendan, 29 Nov 2026): more zoom range. The hand zoom stops at 0.0025 px/m (view.k clamp in the template) while the view presets go further out (Saskatchewan,
+  Ontario, Quebec): let the hand zoom reach the presets' scale and beyond (the whole continent), and check the base redraw cost there (tools/perf.py).
+- [ ] Page (Brendan, 29 Nov 2026): drop minor stations when zoomed out by hand, not only in the presets. Cause: the "far" rule (only junctions and terminals, FAR_K 0.0009)
+  lies below the hand zoom's limit (0.0025), so only a preset reaches it. Fix with the zoom item: tie the rule to the zoom level (a threshold above the hand limit, or graded).
+ (Brendan, 29 Nov 2026): the Milwaukee ran over the Union Pacific (OWR&N) here by trackage rights into Spokane Union Station (Brendan
   believes; to confirm): draw that stretch as UP track (owner up), not Milwaukee.
 - [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
