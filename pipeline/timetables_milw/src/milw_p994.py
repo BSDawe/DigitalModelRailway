@@ -56,8 +56,8 @@ one('milw_t040.csv', 40, 'Albert Lea - St. Clair', 'February 22, 1948', 'milw_t0
  ['Mixed (natural sign). The day sign by Albert Lea 10.00 a.m. and St. Clair 12.50 p.m. is z (Tuesday, Thursday and Saturday; Brendan, 30 Nov 2026). No. 461 Matawan: no',
   'time legible (between Freeborn 10.45 and Waldorf 11.35): not entered.'])
 one('milw_t042.csv', 42, 'Farmington - Cologne', 'February 22, 1948', 'milw_t042.png', '0 Farmington*\n5 Lakeville\n16 Prior Lake\n24 Shakopee\n26 Chaska\n30 Carver\n38 Cologne', MN,
- [('205', 'down', 'ex Sun', 'a', 'mixed', full('10.10,10.25,10.50,11.35,12.05,-,12.30'), ''), ('206', 'up', 'ex Sun', 'p', 'mixed', lambda ST: rev(ST, '1.30,f1.48,2.05,2.25,2.50,3.30,3.45'), '')],
- ['Mixed (Mix.), dagger. No. 205 Carver prints f11.55 (after Chaska 12.05): looks like a misprint or a misreading; not entered.'])
+ [('205', 'down', 'ex Sun', 'a', 'mixed', full('10.10,10.25,10.50,11.35,11.50,f11.55,12.30'), ''), ('206', 'up', 'ex Sun', 'p', 'mixed', lambda ST: rev(ST, '1.30,f1.48,2.05,2.25,2.50,3.30,3.45'), '')],
+ ['Mixed (Mix.), dagger. No. 205 Chaska 11.50, Carver f11.55 (Brendan\'s reading, 30 Nov 2026).'])
 one('milw_t044.csv', 44, 'Hastings - Stillwater', 'February 22, 1948', 'milw_t044.png', '0 Hastings*\n8 Elevator Bay\n15 Afton\n18 Lakeland\n20 Lakeland Junction\n23 Bayport\n26 Stillwater*', MN,
  [('301', 'down', 'ex Sun', 'a', 'mixed', full('8.15,-,9.10,9.24,9.43,9.53,10.10'), ''), ('302', 'up', 'ex Sun', 'a', 'mixed', lambda ST: rev(ST, '11.30,11.45,11.55,12.01,12.15,-,1.00'), '')])
 one('milw_t045.csv', 45, 'Red Wing - Cannon Falls', 'February 22, 1948', 'milw_t045.png', '0 Red Wing*\n12 Welch\n21 Cannon Falls*', MN,

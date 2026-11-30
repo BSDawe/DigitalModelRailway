@@ -1,7 +1,7 @@
 # Milwaukee Road, Table 42, Farmington - Cologne (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
 # scans/og1948_milw/milw_t042.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
 # bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
-# Mixed (Mix.), dagger. No. 205 Carver prints f11.55 (after Chaska 12.05): looks like a misprint or a misreading; not entered.
+# Mixed (Mix.), dagger. No. 205 Chaska 11.50, Carver f11.55 (Brendan's reading, 30 Nov 2026).
 #train col=No205 num=205 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 205, daily except Sunday: Farmington 10.10 a.m. to Cologne 12.30 p.m. (Official Guide, May 1948, Table 42, February 22, 1948)."
 #train col=No206 num=206 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 206, daily except Sunday: Cologne 1.30 p.m. to Farmington 3.45 p.m. (Official Guide, May 1948, Table 42, February 22, 1948)."
 mile,station,principal,prov,tz,No205,No206
@@ -9,6 +9,6 @@ mile,station,principal,prov,tz,No205,No206
 5,"Lakeville, Minn.",0,MN,C,10.25a,3.30p
 16,"Prior Lake, Minn.",0,MN,C,10.50a,2.50p
 24,"Shakopee, Minn.",0,MN,C,11.35a,2.25p
-26,"Chaska, Minn.",0,MN,C,12.05p,2.05p
-30,"Carver, Minn.",0,MN,C,,f1.48p
+26,"Chaska, Minn.",0,MN,C,11.50a,2.05p
+30,"Carver, Minn.",0,MN,C,f11.55a,f1.48p
 38,"Cologne, Minn.",0,MN,C,ar 12.30p,lv 1.30p
