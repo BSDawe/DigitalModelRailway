@@ -1,7 +1,8 @@
 """Charles City Western Railway, Colwell - Charles City - Marble Rock (Brendan, 29 Nov 2026): Official Guide, May 1948 (table dated March, 1948),
 timetables_ccw/ccw_t001.csv; electrified (1910), drawn as interurban track (owner 'ccw'), colour Claude's pick. Track: Mississippi Rails' Charles_City_Western_Ry.kmz
-(traces/ccw/ccw.geojson; the Charles City spur left out). The file lacks the street railway track across Charles City that the passenger cars used (Brendan): a dashed
-straight link (est) joins the two pieces until his trace. Colwell and Marble Rock at the trace ends; other stations, Charles City included, by printed mileage.
+(traces/ccw/ccw.geojson; the Charles City spur left out). Complete for 1948 (Brendan, 29 Nov 2026): the Charles City terminal is the start of the Marble Rock
+piece, with a partial loop round the city; the Colwell line joins it just east of the terminal. Colwell, Charles City and Marble Rock at the trace ends; the rest by
+printed mileage.
 Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -17,7 +18,7 @@ def _feed(add):
     for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'est' if f['properties'].get('est') else None)   # est: a straight link, drawn dashed
 ab_lines.EXT_GRAPH['sk:ccw'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
-ENDS = {'colwell': _g['Charles City to Colwell IA'][-1], 'marble rock': _g['Charles City IA to Marble Rock IA'][-1]}
+ENDS = {'colwell': _g['Charles City to Colwell IA'][-1], 'marble rock': _g['Charles City IA to Marble Rock IA'][-1], 'charles city': _g['Charles City IA to Marble Rock IA'][0]}   # Charles City: the terminal at the start of the Marble Rock piece (Brendan, 29 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 259). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 260). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -359,6 +359,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 260: Charles City Western terminal at the start of the Marble Rock piece (no gap).
 - 259: the Charles City Western (ccw_build.py).
 - 258: WCF&N Cedar Rapids cars out of Waterloo on Brendan's route.
 - 257: WCF&N Cedar Rapids terminal on Brendan's approach piece.
@@ -383,7 +384,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
-- 177: trips setting out between midnight and 3 a.m. Pacific shown the night before (the Bar Haven; 152 trips in all).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 - 175: the North Sydney - Port aux Basques steamer named Cabot Strait.
 - 172 - 174: the Newfoundland Railway coastal boats from reported positions; outports as minor stops; the Burgeo run whole.

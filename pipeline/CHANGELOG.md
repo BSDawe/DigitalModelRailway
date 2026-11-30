@@ -3557,3 +3557,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   link (0.8 km) joins the two pieces until his trace. 20.5 mi traced, 21.0 printed. Colwell and Marble Rock at the trace ends; Charles City and the rest by printed
   mileage. View "Charles City" (Central).
 - Counts: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 260
+- Charles City Western: the KMZ is complete for 1948 (Brendan, 29 Nov 2026): the Charles City terminal is the start of the Marble Rock piece, with a partial loop round
+  the city; the Colwell line joins it just east of the terminal. The dashed link is gone; Charles City at the piece start. Colwell - Charles City 7.8 mi traced / 7.9
+  printed, Charles City - Marble Rock 14.1 / 13.1.
+- Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
