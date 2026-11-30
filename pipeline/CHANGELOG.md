@@ -3593,3 +3593,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - New track_fixes.py, applied at assembly: the CP lines' 150 m stub west of Vancouver (CPR) pared (cp, cpm, cpc, kv start at the station); the Burnaby Lake line ends at
   Sapperton, its Sapperton - New Westminster (Columbia Street) track out of use in 1948 moved to the background interurban track (no 1942 trip went beyond Sapperton).
 - Counts: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 264
+- WCF&N Waverly cars into Waterloo by the wye a little further west (Alexander Rapp, via Brendan, 30 Nov 2026; Brendan's traced wye piece, missing from the KMZ, in
+  traces/wcfn/wcfn.geojson; reference: the 1939 Black Hawk County map, Historic Map Works). 21.3 mi traced / 22.09 printed.
+- Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
