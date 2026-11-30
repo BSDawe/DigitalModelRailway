@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 250). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 251). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -355,6 +355,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 251: the IT St. Louis station named Midwest Terminal.
 - 250: the Illinois Terminal (it_build.py), Tables 1 - 5, with the Grafton steam division.
 - 249: FDDM&S into Des Moines on Brendan's piece.
 - 248: the Fort Dodge, Des Moines & Southern (fddm_build.py).
@@ -369,7 +370,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 239: the Washington, Idaho & Montana (Palouse - Potlatch - Bovill).
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
-- 235: Minneapolis - St. Paul over the Stone Arch Bridge on Brendan's piece; the Great Northern station approaches tidied.
 - 234: GN over the Stone Arch Bridge; Milaca - St. Cloud, Moccasin - Lewistown, Garretson - Sioux Falls on track; Toronto Union Station one stop again.
 - 233: the Great Northern east of Spokane (50 lines, Official Guide May 1948; gnmw_build.py), Chicago - St. Paul over the Burlington; through trains to Seattle.
 - 232: the Alaska Transportation Co. S.S. George Washington, Seattle - Southeast Alaska 8-day cruise.

@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 29 November 2026 (Version 250).
+Last updated 29 November 2026 (Version 251).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -330,6 +330,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 251 (29 Nov 2026)
+- Illinois Terminal St. Louis station named Midwest Terminal.
 ### Done in Version 250 (29 Nov 2026)
 - The Illinois Terminal, Tables 1 - 5 (with Brendan's terminal points and the Grafton steam-division track). Open: colour (Claude's pick); Table 4 and 5 times other than
   departures are Claude's estimates; most stations by printed mileage; Edwardsville at Brendan's estimated belt-line point; the Bloomington - Mackinaw Jn. and Springfield -

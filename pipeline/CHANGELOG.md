@@ -3494,3 +3494,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   KML depot polygons (one labelled Staunton is at Litchfield: left out), else by printed mileage. Traced: Table 1 171.6 mi / 171.9 printed; 2 121.7 / 121.4; 3 82.6 / 82.3;
   4 24.3 / 24.0; 5 15.4 / 14.9. View "Illinois Terminal" (Central).
 - Counts: 824 lines, 5722 trips, 9706 stops, 82 agencies; check_gtfs 0 problems.
+
+## Version 251
+- The Illinois Terminal's St. Louis station named Midwest Terminal (zoomed in; "Midwest Terminal, St. Louis" in panels and the feed; station_names.py; Brendan, 29 Nov 2026).
+- Counts unchanged: 824 lines, 5722 trips, 9706 stops, 82 agencies; check_gtfs 0 problems.
