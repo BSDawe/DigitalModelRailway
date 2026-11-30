@@ -3576,3 +3576,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Checked against Trains Magazine's list of electrifications (route miles: Detroit River Tunnel 5, St. Clair Tunnel 4, GN Cascade 73).
 - The MC - IC Connector at Kensington is Michigan Central track to the IC main line (Brendan: mislabelled IC; traces/maritimes/mc.geojson, tools/mar_import_mc.py); on_build re-run.
 - Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 262
+- WCF&N Waterloo - Cedar Falls street cars end at Waterloo Road and 14th Street / Utility Parkway (the CGW tracks) in Cedar Falls: the Main Street line to downtown was
+  abandoned in 1941 and passengers changed to the "loop bus" (Alexander Rapp, via Brendan, 30 Nov 2026). 6.5 mi traced (the simulated schedule unchanged, 30 minutes).
+- Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
