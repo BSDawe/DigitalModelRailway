@@ -1,0 +1,62 @@
+# Milwaukee Road, Table 7, Chicago - Mont Clare - Bensenville - Roselle - Elgin (suburban; Official Guide, May 1948, page 986; table dated April 25, 1948; Brendan's image,
+# 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t007.png). CENTRAL TIME. Miles from Chicago Union Station. NOT BUILT YET.
+# Days from the sign by the first time: * daily; dagger daily except Sunday; double dagger daily except Saturday (No. 211); section sign Sunday only (No. 224); g daily except
+# Saturday and Sunday (Nos. 233, 229, 227, 225: the g on Nos. 227 and 225 is faint); k Saturday only (Nos. 219, 217, 215, 251).
+# Short workings as printed: No. 229 and No. 217 end at Bensenville; No. 218 starts at Bensenville (dagger 6.45 a.m.).
+# Signs kept as printed where a letter: f stops on signal; c, o, t conditional stops (legend, page 986). Dropped from the time: colon (No. 231 Spaulding 5.42), Psi (No. 227
+# Spaulding 5.12, No. 219 Ontarioville 2.17), natural sign (No. 220 Ontarioville 6.49: stops on signal to take passengers for Western Ave. or Chicago).
+# NOTE (boxed sign in the heading): Holiday Train Service - on New Year's Day, Memorial Day, Fourth of July, Labor Day, Thanksgiving and Christmas trains will be operated on
+# Sunday schedules (the model week includes Monday 5 July 1948, but holidays are ignored).
+#train col=No259 num=259 dir=down days=daily kind=passenger note="Milwaukee Road No. 259, daily: Chicago 11.10 p.m. to Elgin 12.30 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No257 num=257 dir=down days=daily kind=passenger note="Milwaukee Road No. 257, daily: Chicago 8.15 p.m. to Elgin 9.35 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No255 num=255 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 255, daily except Sunday: Chicago 6.35 p.m. to Elgin 7.55 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No253 num=253 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 253, daily except Sunday: Chicago 5.30 p.m. to Elgin 6.50 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No233 num=233 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 233, daily except Saturday and Sunday: Chicago 4.50 p.m. to Elgin 6.01 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No231 num=231 dir=down days=daily kind=passenger note="Milwaukee Road No. 231, daily: Chicago 4.27 p.m. to Elgin 5.50 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No229 num=229 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 229, daily except Saturday and Sunday: Chicago 4.18 p.m. to Bensenville 4.59 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No227 num=227 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 227, daily except Saturday and Sunday: Chicago 4.12 p.m. to Elgin 5.23 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No225 num=225 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 225, daily except Saturday and Sunday: Chicago 4.10 p.m. to Elgin 5.03 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No223 num=223 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 223, daily except Sunday: Chicago 3.33 p.m. to Elgin 4.55 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No221 num=221 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 221, daily except Sunday: Chicago 2.40 p.m. to Elgin 4.05 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No219 num=219 dir=down days=Sat kind=passenger note="Milwaukee Road No. 219, Saturday only: Chicago 1.10 p.m. to Elgin 2.35 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No217 num=217 dir=down days=Sat kind=passenger note="Milwaukee Road No. 217, Saturday only: Chicago 12.24 p.m. to Bensenville 1.05 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No215 num=215 dir=down days=Sat kind=passenger note="Milwaukee Road No. 215, Saturday only: Chicago 12.16 p.m. to Elgin 1.20 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No211 num=211 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="Milwaukee Road No. 211, daily except Saturday: Chicago 11.55 a.m. to Elgin 1.14 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No251 num=251 dir=down days=Sat kind=passenger note="Milwaukee Road No. 251, Saturday only: Chicago 11.52 a.m. to Elgin 12.57 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No209 num=209 dir=down days=daily kind=passenger note="Milwaukee Road No. 209, daily: Chicago 8.13 a.m. to Elgin 9.33 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No205 num=205 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 205, daily except Sunday: Chicago 5.45 a.m. to Elgin 7.20 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No204 num=204 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 204, daily except Sunday: Elgin 4.15 a.m. to Chicago 5.33 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No206 num=206 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 206, daily except Sunday: Elgin 4.58 a.m. to Chicago 6.18 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No210 num=210 dir=up days=daily kind=passenger note="Milwaukee Road No. 210, daily: Elgin 5.22 a.m. to Chicago 6.44 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No212 num=212 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 212, daily except Sunday: Elgin 5.37 a.m. to Chicago 6.57 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No214 num=214 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 214, daily except Sunday: Elgin 5.47 a.m. to Chicago 7.08 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No216 num=216 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 216, daily except Sunday: Elgin 6.05 a.m. to Chicago 7.11 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No218 num=218 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 218, daily except Sunday: Bensenville 6.45 a.m. to Chicago 7.30 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No220 num=220 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 220, daily except Sunday: Elgin 6.35 a.m. to Chicago 7.41 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No224 num=224 dir=up days=Sun kind=passenger note="Milwaukee Road No. 224, Sunday only: Elgin 7.15 a.m. to Chicago 8.30 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No226 num=226 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 226, daily except Sunday: Elgin 8.00 a.m. to Chicago 9.20 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No228 num=228 dir=up days=daily kind=passenger note="Milwaukee Road No. 228, daily: Elgin 10.15 a.m. to Chicago 11.35 a.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No242 num=242 dir=up days=daily kind=passenger note="Milwaukee Road No. 242, daily: Elgin 12.55 p.m. to Chicago 2.15 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No246 num=246 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 246, daily except Sunday: Elgin 3.30 p.m. to Chicago 4.50 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No250 num=250 dir=up days=daily kind=passenger note="Milwaukee Road No. 250, daily: Elgin 5.33 p.m. to Chicago 6.53 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+#train col=No258 num=258 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 258, daily except Sunday: Elgin 8.25 p.m. to Chicago 9.45 p.m. (Official Guide, May 1948, Table 7, April 25, 1948)."
+mile,station,principal,prov,tz,No259,No257,No255,No253,No233,No231,No229,No227,No225,No223,No221,No219,No217,No215,No211,No251,No209,No205,No204,No206,No210,No212,No214,No216,No218,No220,No224,No226,No228,No242,No246,No250,No258
+0,"Chicago, Ill.",1,IL,C,lv 11.10p,lv 8.15p,lv 6.35p,lv 5.30p,lv 4.50p,lv 4.27p,lv 4.18p,lv 4.12p,lv 4.10p,lv 3.33p,lv 2.40p,lv 1.10p,lv 12.24p,lv 12.16p,lv 11.55a,lv 11.52a,lv 8.13a,lv 5.45a,ar 5.33a,ar 6.18a,ar 6.44a,ar 6.57a,ar 7.08a,ar 7.11a,ar 7.30a,ar 7.41a,ar 8.30a,ar 9.20a,ar 11.35a,ar 2.15p,ar 4.50p,ar 6.53p,ar 9.45p
+3,"Western Avenue, Ill.",0,IL,C,11.18p,8.23p,6.43p,5.38p,4.58p,4.35p,4.26p,4.20p,4.18p,3.41p,2.48p,1.18p,12.32p,12.24p,12.03p,11.59a,8.21a,5.53a,5.23a,6.08a,6.34a,6.46a,6.58a,7.01a,7.20a,7.31a,8.20a,9.10a,11.25a,2.05p,4.40p,6.43p,9.35p
+5,"Hermosa, Ill.",0,IL,C,11.24p,8.28p,6.50p,5.44p,5.04p,4.41p,,,,3.47p,2.54p,1.25p,12.38p,,12.08p,,8.26a,5.58a,5.18a,6.02a,6.28a,6.38a,6.51a,,7.15a,,8.15a,9.04a,11.18a,2.00p,4.35p,6.35p,9.29p
+6,"Cragin, Ill.",0,IL,C,11.27p,8.32p,6.53p,5.47p,5.07p,4.45p,,,,3.50p,2.57p,1.29p,12.41p,,12.11p,,8.29a,6.01a,5.15a,5.59a,6.24a,6.35a,6.46a,,7.12a,,8.13a,9.01a,11.15a,1.55p,4.31p,6.33p,9.26p
+7,"Hanson Park, Ill.",0,IL,C,f11.29p,8.34p,f6.55p,5.49p,5.09p,4.47p,,,,3.52p,2.59p,f1.31p,12.43p,,12.13p,,8.31a,f6.02a,5.13a,5.57a,6.21a,6.33a,6.43a,,7.09a,,8.11a,8.59a,11.14a,1.52p,4.28p,f6.31p,f9.24p
+10,"Mont Clare, Ill.",0,IL,C,11.35p,8.40p,7.01p,5.55p,5.16p,4.55p,4.39p,,,3.59p,3.05p,1.37p,12.49p,,12.18p,,8.38a,6.12a,5.07a,5.51a,6.14a,6.27a,6.36a,,7.02a,,8.05a,8.53a,11.08a,1.46p,4.23p,6.26p,9.18p
+11,"Elmwood Park, Ill.",0,IL,C,11.37p,8.43p,7.03p,5.57p,5.18p,4.58p,4.41p,,,4.02p,3.07p,1.40p,12.52p,,12.21p,,8.40a,6.15a,5.04a,5.48a,6.11a,6.24a,6.33a,,6.59a,,8.03a,8.50a,11.06a,1.44p,4.20p,6.24p,9.16p
+12,"River Grove, Ill.",0,IL,C,11.40p,8.46p,7.06p,6.00p,5.21p,5.02p,4.45p,,,4.06p,3.10p,1.44p,12.55p,,12.23p,,8.43a,6.18a,5.02a,5.45a,6.07a,6.21a,6.29a,,6.55a,,8.01a,8.47a,11.04a,1.42p,4.18p,6.20p,9.14p
+13,"Franklin Park, Ill.",1,IL,C,11.43p,8.49p,7.09p,6.03p,5.24p,5.06p,4.49p,4.36p,,4.10p,3.13p,1.51p,12.58p,,12.27p,,8.47a,6.24a,4.58a,5.41a,6.04a,6.17a,6.25a,,6.52a,,7.58a,8.44a,11.01a,1.39p,4.13p,6.17p,9.10p
+14,"Mannheim, Ill.",0,IL,C,11.45p,8.51p,7.12p,6.05p,,c5.08p,4.53p,,,4.13p,3.16p,1.54p,1.00p,,12.29p,,8.49a,6.28a,4.56a,5.39a,6.02a,6.14a,6.22a,,,,7.55a,8.41a,10.57a,1.36p,4.11p,6.15p,9.08p
+17,"Bensenville, Ill.",1,IL,C,11.51p,8.59p,7.17p,6.12p,5.29p,5.15p,ar 4.59p,4.44p,,4.18p,3.26p,2.01p,ar 1.05p,12.45p,12.36p,12.21p,8.56a,6.42a,4.50a,5.33a,5.57a,6.09a,6.16a,6.39a,lv 6.45a,7.10a,7.49a,8.36a,10.51a,1.30p,4.06p,6.09p,9.00p
+19,"Wooddale, Ill.",0,IL,C,f11.55p,f9.02p,f7.21p,6.16p,5.32p,5.18p,,4.47p,,4.22p,f3.29p,f2.03p,,12.49p,f12.40p,12.25p,9.00a,6.45a,4.46a,5.29a,5.52a,6.04a,6.12a,6.34a,,7.07a,f7.44a,8.31a,10.46a,1.26p,4.01p,6.03p,f8.55p
+21,"Itasca, Ill.",0,IL,C,11.59p,9.06p,7.25p,6.19p,5.36p,5.22p,,4.51p,,4.26p,3.32p,2.06p,,12.52p,12.44p,12.30p,9.04a,6.49a,4.43a,5.25a,5.47a,6.00a,,6.30a,,7.03a,7.41a,8.28a,10.42a,1.22p,3.58p,6.00p,8.52p
+23,"Medinah, Ill.",0,IL,C,12.02a,9.10p,7.29p,6.22p,,f5.25p,,o4.54p,,t4.29p,f3.35p,f2.09p,,,12.47p,f12.33p,9.07a,6.53a,f4.40a,5.21a,f5.44a,,f6.07a,,,6.58a,f7.38a,8.22a,10.39a,f1.19p,3.55p,5.57p,f8.49p
+25,"Roselle, Ill.",0,IL,C,12.05a,9.13p,7.32p,6.25p,5.41p,5.28p,,4.58p,,4.32p,3.39p,2.12p,,12.57p,12.50p,12.37p,9.11a,6.56a,4.37a,5.18a,5.42a,5.55a,,6.25a,,6.55a,7.36a,8.18a,10.36a,1.16p,3.52p,5.54p,8.46p
+29,"Ontarioville, Ill.",0,IL,C,12.12a,9.19p,f7.38p,6.32p,,5.35p,,5.04p,,4.38p,3.45p,2.17p,,f1.01p,12.56p,12.43p,9.17a,7.03a,4.31a,5.12a,5.36a,,5.59a,,,6.49a,7.29a,8.13a,10.30a,1.10p,3.45p,5.48p,8.40p
+30,"Bartlett, Ill.",0,IL,C,12.15a,9.22p,7.41p,6.36p,5.48p,5.38p,,5.08p,,4.41p,3.49p,2.22p,,1.05p,12.59p,12.46p,9.20a,7.07a,4.28a,5.09a,5.33a,5.47a,,6.16a,,6.45a,7.26a,8.10a,10.27a,1.07p,3.42p,5.45p,8.37p
+33,"Spaulding, Ill.",0,IL,C,f12.19a,9.26p,f7.45p,6.39p,,5.42p,,5.12p,,t4.45p,f3.53p,,,,f1.04p,,f9.24a,f7.11a,,,,,,,,,7.22a,f8.06a,10.22a,f1.02p,f3.37p,5.41p,f8.33p
+37,"Elgin, Ill.",1,IL,C,ar 12.30a,ar 9.35p,ar 7.55p,ar 6.50p,ar 6.01p,ar 5.50p,,ar 5.23p,ar 5.03p,ar 4.55p,ar 4.05p,ar 2.35p,,ar 1.20p,ar 1.14p,ar 12.57p,ar 9.33a,ar 7.20a,lv 4.15a,lv 4.58a,lv 5.22a,lv 5.37a,lv 5.47a,lv 6.05a,,lv 6.35a,lv 7.15a,lv 8.00a,lv 10.15a,lv 12.55p,lv 3.30p,lv 5.33p,lv 8.25p

@@ -1,0 +1,43 @@
+# Milwaukee Road, Table 9, Milwaukee - Beloit - Savanna - Kansas City - Des Moines - Omaha - Sioux City - Sioux Falls (Official Guide, May 1948, page 987; table dated February 22,
+# 1948; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t009.png, printed sideways). CENTRAL TIME. Miles from Milwaukee. NOT BUILT YET.
+# Milwaukee - Sturtevant is the Chicago main line (Table 1); the branch leaves at Sturtevant. Sturtevant prints arr. / lve. rows: entered as one row.
+# Columns 270-27 (section sign, Sunday only), 210-21 (dagger, daily except Sunday), 36-361 (dagger), 20-201 (section sign): one trip each, numbered by the branch train.
+# Racine (Bus) - Sturtevant rows (Nos. 270, 210 lv. 8.20, arr. 8.50; No. 25 lv. *5.00 p.m., arr. 5.30; No. 26 lv. Sturtevant 9.20, arr. Racine 9.50 a.m.): bus, not entered.
+# Through times printed at the foot for Nos. 25 / 26 (Savanna - Des Moines, Omaha, Sioux City, Sioux Falls, Davenport, Ottumwa, Chillicothe, Excelsior Springs, Kansas City) repeat
+# Tables 4, 5, 6, 8: not entered. "See Table 6 for complete service west of Savanna." Mt. Carroll here is Mount Carroll of Table 6 (same station).
+# Signs kept as printed where a letter (legend, page 987): f; n stops to leave revenue passengers from Chicago or Milwaukee; r stops to take passengers for beyond Savanna and to
+# leave from Beloit or beyond. Dropped from the time: sharp sign (No. 25 Mt. Carroll 9.14: stops to leave from Freeport and beyond and take for beyond Savanna); square-root
+# (No. 26 Lanark 5.51) and Psi (No. 26 Mt. Carroll 5.42); natural sign (No. 26 Union Grove 8.44: stops to take revenue passengers for Chicago or Milwaukee).
+#train col=No25 num=25 dir=down days=daily kind=passenger name="The Southwest Limited" note="Milwaukee Road No. 25 (The Southwest Limited), daily: Milwaukee 5.15 p.m. to Savanna 9.30 p.m. (Official Guide, May 1948, Table 9, February 22, 1948)." links="Milwaukee section: at Savanna to No. 25 (Kansas City, Table 8, lv. 10.15 p.m.) and The Arrow No. 107 (Omaha, Table 6, lv. 10.20 p.m.)"
+#train col=No21 num=21 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 21, daily except Sunday: Milwaukee 8.45 a.m. to Freeport 12.35 p.m. (No. 210 Milwaukee - Sturtevant) (Official Guide, May 1948, Table 9, February 22, 1948)." links="same 210 Milwaukee - Sturtevant (column 210-21)"
+#train col=No27 num=27 dir=down days=Sun kind=passenger note="Milwaukee Road No. 27, Sunday only: Milwaukee 9.20 a.m. to Beloit 11.31 a.m. (No. 270 Milwaukee - Sturtevant) (Official Guide, May 1948, Table 9, February 22, 1948)." links="same 270 Milwaukee - Sturtevant (column 270-27)"
+#train col=No26 num=26 dir=up days=daily kind=passenger name="The Southwest Limited" note="Milwaukee Road No. 26 (The Southwest Limited), daily: Savanna 5.25 a.m. to Milwaukee 9.30 a.m. (Official Guide, May 1948, Table 9, February 22, 1948)." links="Milwaukee section of No. 26 (from Kansas City, Table 8, arr. Savanna 4.45 a.m.) and The Arrow No. 108 (from Omaha, Table 6, arr. Savanna 5.00 a.m.)"
+#train col=No36 num=36 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 36, daily except Sunday: Freeport 4.45 p.m. to Milwaukee 8.10 p.m. (No. 361 Sturtevant - Milwaukee) (Official Guide, May 1948, Table 9, February 22, 1948)." links="same 361 Sturtevant - Milwaukee (column 36-361)"
+#train col=No20 num=20 dir=up days=Sun kind=passenger note="Milwaukee Road No. 20, Sunday only: Beloit 5.48 p.m. to Milwaukee 8.10 p.m. (No. 201 Sturtevant - Milwaukee) (Official Guide, May 1948, Table 9, February 22, 1948)." links="same 201 Sturtevant - Milwaukee (column 20-201)"
+mile,station,principal,prov,tz,No25,No21,No27,No26,No36,No20
+0,"Milwaukee, Wis.",1,WI,C,lv 5.15p,lv 8.45a,lv 9.20a,ar 9.30a,ar 8.10p,ar 8.10p
+23,"Sturtevant, Wis.",1,WI,C,ar 5.45p / lv 5.47p,ar 9.25a / lv 9.28a,ar 9.50a / lv 9.53a,ar 8.57a / lv 9.00a,ar 7.35p / lv 7.37p,ar 7.35p / lv 7.37p
+31,"Union Grove, Wis.",0,WI,C,n5.58p,9.39a,10.03a,8.44a,7.21p,7.21p
+34,"Kansasville, Wis.",0,WI,C,,9.43a,10.08a,,7.16p,7.16p
+43,"Burlington, Wis.",1,WI,C,6.13p,10.01a,10.21a,8.27a,7.03p,7.03p
+47,"Lyons, Wis.",0,WI,C,,10.06a,f10.26a,,f6.55p,f6.55p
+49,"Springfield, Wis.",0,WI,C,,f10.10a,f10.30a,,f6.50p,f6.50p
+57,"Elkhorn, Wis.",1,WI,C,6.38p,10.24a,10.39a,8.06a,6.38p,6.38p
+62,"Delavan, Wis.",1,WI,C,6.45p,10.31a,10.45a,7.58a,6.22p,6.22p
+66,"Darien, Wis.",0,WI,C,,10.41a,10.50a,,6.13p,6.13p
+68,"Bardwell, Wis.",0,WI,C,,11.05a,11.05a,,6.09p,6.09p
+75,"Clinton Junction, Wis.",0,WI,C,,11.14a,11.14a,,6.01p,6.01p
+85,"Beloit, Wis.",1,WI,C,7.30p,11.31a,ar 11.31a,7.23a,5.48p,lv 5.48p
+88,"Rockton, Ill.",0,IL,C,,11.37a,,,5.31p,
+94,"Shirland, Ill.",0,IL,C,,11.47a,,,5.22p,
+101,"Durand, Ill.",0,IL,C,,11.58a,,,5.13p,
+106,"Davis, Ill.",0,IL,C,,12.05p,,,5.06p,
+109,"Rock City, Ill.",0,IL,C,,12.10p,,,5.01p,
+112,"Dakota, Ill.",0,IL,C,,12.17p,,,4.55p,
+120,"Freeport, Ill.",1,IL,C,8.28p,ar 12.35p,,6.27a,lv 4.45p,
+127,"Florence, Ill.",0,IL,C,,,,,,
+133,"Shannon, Ill.",0,IL,C,f8.50p,,,f5.59a,,
+135,"Kittredge, Ill.",0,IL,C,,,,,,
+139,"Lanark, Ill.",0,IL,C,r9.05p,,,5.51a,,
+146,"Mount Carroll, Ill.",0,IL,C,9.14p,,,5.42a,,
+157,"Savanna, Ill.",1,IL,C,ar 9.30p,,,lv 5.25a,,

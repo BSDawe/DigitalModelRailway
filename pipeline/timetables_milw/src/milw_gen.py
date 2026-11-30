@@ -1,7 +1,8 @@
 # Milwaukee Road timetable generator (Official Guide, May 1948). Cells given sparsely {row index: text}; a time already ending a/p is kept and resets the half.
 import csv, io, re
 import os; OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
-DAYS = {'daily': 'daily', 'ex Sun': 'daily except Sunday', 'Sun': 'Sunday only'}
+DAYS = {'daily': 'daily', 'ex Sun': 'daily except Sunday', 'Sun': 'Sunday only', 'Sat': 'Saturday only', 'ex Sat': 'daily except Saturday', 'ex Sat Sun': 'daily except Saturday and Sunday'}
+DSTR = {'daily': 'daily', 'ex Sun': 'ex Sun', 'Sun': 'Sun', 'Sat': 'Sat', 'ex Sat': 'Mon,Tue,Wed,Thu,Fri,Sun', 'ex Sat Sun': 'Mon,Tue,Wed,Thu,Fri'}
 def ampm(cells, start, dirn):
     order = list(range(len(cells))) if dirn == 'down' else list(range(len(cells) - 1, -1, -1))
     half = start; prev = None; out = list(cells)
@@ -30,7 +31,7 @@ def train(ST, col, num, dirn, days, half, name, cells, src, extra='', links='', 
     L[ia] = 'lv ' + bare(L[ia].split(' / ')[-1]); L[ib] = 'ar ' + bare(L[ib].split(' / ')[0])
     nm = f' ({name})' if name else ''
     note = f'Milwaukee Road No. {num}{nm}, {DAYS[days]}: {ST[ia][1].split(",")[0]} {fmt(a)} to {ST[ib][1].split(",")[0]} {fmt(b)}{extra} ({src}).'
-    return dict(col=col, num=num, dir=dirn, days=f'"{days}"' if ' ' in days else days, name=name, note=note, links=links, cells=L, kind=kind)
+    return dict(col=col, num=num, dir=dirn, days=f'"{DSTR[days]}"' if ' ' in DSTR[days] or ',' in DSTR[days] else DSTR[days], name=name, note=note, links=links, cells=L, kind=kind)
 def write(fn, head, ST, trains):
     o = io.StringIO()
     for h in head: o.write('# ' + h + '\n')

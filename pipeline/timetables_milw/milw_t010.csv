@@ -1,0 +1,28 @@
+# Milwaukee Road, Table 10, Cedar Rapids - Ottumwa - Excelsior Springs - Kansas City (Official Guide, May 1948, page 987; table dated February 22, 1948; Brendan's image,
+# 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t010.png). CENTRAL TIME. Miles from Cedar Rapids. NOT BUILT YET.
+# No. 197 mixed (Mix.), Nos. 103 and 108 motor cars (boxed sign), all dagger (daily except Sunday).
+# Ottumwa prints four rows: arr. Sherman St. (89), arr. Jefferson St. (90), lve. Jefferson St., lve. Sherman St. No. 103 arr. Sherman St. 11.12, Jefferson St. 11.19 a.m.; the
+# column goes on as No. 3 (Jefferson St. 11.40, Sherman St. 11.46, Seymour 1.25, Galt 2.53, Chillicothe 3.38, Excelsior Springs 5.25, Kansas City 6.40 p.m.: Table 8). Up, No. 8
+# (Table 8) arr. Sherman St. 3.16, Jefferson St. 3.22; No. 108 lve. Jefferson St. 3.30, Sherman St. 3.45 p.m. No. 197 ends at Sherman St. 10.00 a.m.
+# The Seymour - Kansas City rows are No. 3 / No. 8 (Table 8): not entered. f stops on signal.
+#train col=No197 num=197 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 197, daily except Sunday: Cedar Rapids 3.30 a.m. to Ottumwa (Sherman St.) 10.00 a.m. (Official Guide, May 1948, Table 10, February 22, 1948)."
+#train col=No103 num=103 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 103, daily except Sunday: Cedar Rapids 7.45 a.m. to Ottumwa 11.19 a.m. (Official Guide, May 1948, Table 10, February 22, 1948)." links="connection to No. 3 (motor, Ottumwa Jefferson St. lv. 11.40 a.m. to Kansas City 6.40 p.m., Table 8; column 103-3)"
+#train col=No108 num=108 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 108, daily except Sunday: Ottumwa 3.30 p.m. to Cedar Rapids 6.55 p.m. (Official Guide, May 1948, Table 10, February 22, 1948)." links="connection from No. 8 (motor, Kansas City 9.00 a.m., arr. Ottumwa Jefferson St. 3.22 p.m., Table 8; column 8-108)"
+mile,station,principal,prov,tz,No197,No103,No108
+0,"Cedar Rapids, Iowa",1,IA,C,lv 3.30a,lv 7.45a,ar 6.55p
+9,"Fairfax, Iowa",0,IA,C,f4.00a,f8.07a,f6.32p
+12,"Walford, Iowa",0,IA,C,f4.10a,8.16a,6.24p
+19,"Amana, Iowa",0,IA,C,f4.40a,8.30a,6.11p
+26,"South Amana, Iowa",0,IA,C,f4.54a,8.44a,5.58p
+29,"Conroy, Iowa",0,IA,C,f5.05a,8.52a,5.51p
+34,"Williamsburg, Iowa",0,IA,C,6.15a,9.09a,5.39p
+40,"Parnell, Iowa",0,IA,C,f6.30a,9.21a,5.28p
+46,"North English, Iowa",0,IA,C,f7.10a,9.34a,5.14p
+54,"Webster, Iowa",0,IA,C,f7.30a,9.54a,4.59p
+62,"Sigourney, Iowa",1,IA,C,8.15a,10.10a,4.44p
+68,"Hayesville, Iowa",0,IA,C,f8.30a,10.25a,4.30p
+77,"Hedrick, Iowa",0,IA,C,f8.50a,10.44a,4.15p
+81,"Highland, Iowa",0,IA,C,f9.20a,10.53a,4.05p
+86,"Rutledge, Iowa",0,IA,C,f9.44a,f11.05a,f3.55p
+89,"Ottumwa (Sherman St.), Iowa",0,IA,C,ar 10.00a,11.12a,3.45p
+90,"Ottumwa, Iowa",1,IA,C,,ar 11.19a,lv 3.30p

@@ -1,0 +1,93 @@
+# Milwaukee Road, Table 6, Chicago - Savanna - Cedar Rapids (Marion) - Des Moines (Madrid) - Sioux City - Sioux Falls - Council Bluffs - Omaha (Official Guide, May 1948, page 986;
+# table dated April 25, 1948; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t006.png, printed sideways; the left edge of the title is cut off).
+# CENTRAL TIME. Miles from Chicago. All trains daily (*). NOT BUILT YET.
+# Columns: 107 "The Arrow", 107 The Southwest Limited ("To Kansas City, see Table 8"), 103 The Midwest Hiawatha; up 102 The Midwest Hiawatha, 108 The Southwest Limited ("From
+# Kansas City, see Table 8"), 108 "The Arrow". The two No. 107 columns are the same train Chicago - Savanna (Southwest Limited leaves Savanna 10.15 p.m., The Arrow 10.20): entered
+# once, as The Arrow; the two No. 108 columns likewise Savanna - Chicago (Southwest Limited arr. Savanna 4.45 a.m. via Sabula *4.36, The Arrow arr. 5.00, both leave 5.28).
+# Connection rows not entered: Rockford (Bus) from Davis Junction (Nos. 107 arr. 8.55, 103 arr. 2.40; lv. Rockford *7.40, *1.30 p.m.; Nos. 102, 108 lv. Rockford *7.00, *6.25,
+# arr. 8.15, 7.35); Milwaukee - Savanna (Nos. 107 *5.15 p.m. - 9.30; up: Savanna *5.25 a.m. - Milwaukee 9.30, Table 9); Dubuque (No. 107 lv. *7.10 p.m.; No. 103 arr. 4.30 p.m.,
+# lv. (square) 2.10; No. 102 arr. (square) 7.08, lv. *5.05; No. 108 lv. x6.00 / z6.00 a.m.); Cedar Rapids (diamond: connection made by bus, Nos. 103, 102); Des Moines (No. 107 arr.
+# 4.35, lv. *10.50; No. 103 arr. 7.35, lv. *5.25; No. 102 lv. *2.05, arr. 4.10; No. 108 lv. *10.50, arr. 4.35; "For complete service between Madrid and Des Moines, see Table 46");
+# Sioux City and Sioux Falls (through times of the Manilla sections, Tables 4 and 5). Woodward rows carry a triangle: "Passengers traveling to Woodward, Iowa, will use trains at
+# South Woodward to and from Madrid where connection is made with main line trains. See Table 46."
+# No. 103 leaves Manilla for Omaha at 7.56 p.m.; its Sioux City section (Table 4) leaves at 7.59.
+# Signs kept as printed where a letter (legend, page 986): a, b, c, d, h, i, n, p, q, r, v, y conditional stops; f stops on signal. Dropped from the time: double dagger
+# (No. 107 Atkins 12.43, Van Horne 12.57, Keystone 1.02, Ferguson 2.00, Cambridge 2.43: stops to leave revenue passengers from Savanna and beyond and to take for beyond Madrid);
+# square (No. 108 Atkins 2.36, Van Horne 2.25, Keystone 2.19, Melbourne 1.16, Maxwell 12.56: stops to leave from beyond Madrid and take for beyond Green Island); bullet (No. 108
+# Green Island 4.36: daily connection made via Green Island).
+#train col=No107 num=107 dir=down days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 107 (The Arrow), daily: Chicago 6.25 p.m. to Omaha 8.00 a.m. (Official Guide, May 1948, Table 6, April 25, 1948)." links="has section 107 (The Southwest Limited, to Kansas City, Table 8) at Savanna; cars 217 at Manilla (Table 4, column 107-217-115)"
+#train col=No103 num=103 dir=down days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 103 (The Midwest Hiawatha), daily: Chicago 12.50 p.m. to Omaha 9.20 p.m. (Official Guide, May 1948, Table 6, April 25, 1948)." links="has section 103 at Manilla (to Sioux City and Sioux Falls, Tables 4 and 5, column 103-133)"
+#train col=No102 num=102 dir=up days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 102 (The Midwest Hiawatha), daily: Omaha 12.40 p.m. to Chicago 9.10 p.m. (Official Guide, May 1948, Table 6, April 25, 1948)." links="joined by 132 at Manilla (from Sioux Falls and Sioux City, Tables 5 and 4, column 132-102)"
+#train col=No108 num=108 dir=up days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 108 (The Arrow), daily: Omaha 8.10 p.m. to Chicago 9.10 a.m. (Official Guide, May 1948, Table 6, April 25, 1948)." links="joined by 218 at Manilla (from Sioux City, Table 4, column 108-218-108); joined by 108 (The Southwest Limited, from Kansas City, Table 8) at Savanna"
+mile,station,principal,prov,tz,No107,No103,No102,No108
+0,"Chicago, Ill.",1,IL,C,lv 6.25p,lv 12.50p,ar 9.10p,ar 9.10a
+3,"Western Avenue, Ill.",0,IL,C,,,,
+37,"Elgin, Ill.",1,IL,C,d7.16p,b1.30p,y8.21p,q8.10a
+45,"Pingree Grove, Ill.",0,IL,C,,,,
+51,"Hampshire, Ill.",0,IL,C,7.37p,,,7.47a
+55,"New Lebanon, Ill.",0,IL,C,,,,
+59,"Genoa, Ill.",0,IL,C,f7.48p,,,f7.32a
+63,"Kingston, Ill.",0,IL,C,,,,
+68,"Kirkland, Ill.",0,IL,C,f7.58p,,,f7.21a
+75,"Monroe Center, Ill.",0,IL,C,,,,
+80,"Davis Junction, Ill.",1,IL,C,8.22p,2.09p,7.44p,7.05a
+85,"Stillman Valley, Ill.",0,IL,C,,,,
+89,"Byron, Ill.",0,IL,C,f8.35p,,,f6.39a
+97,"Leaf River, Ill.",0,IL,C,f8.45p,,,f6.29a
+107,"Forreston, Ill.",0,IL,C,f8.57p,,,f6.17a
+117,"Kittredge, Ill.",0,IL,C,,,,
+120,"Lanark, Ill.",0,IL,C,9.18p,,,6.02a
+128,"Mount Carroll, Ill.",0,IL,C,9.31p,a2.53p,i6.51p,
+138,"Savanna, Ill.",1,IL,C,ar 9.50p / lv 10.20p,ar 3.10p / lv 3.18p,ar 6.32p / lv 6.39p,ar 5.00a / lv 5.28a
+141,"Sabula, Iowa",0,IA,C,,,,
+153,"Green Island, Iowa",0,IA,C,,3.36p,6.12p,4.36a
+161,"Preston, Iowa",0,IA,C,,,,
+173,"Delmar, Iowa",0,IA,C,11.07p,3.56p,5.53p,4.05a
+180,"Elwood, Iowa",0,IA,C,,,,
+185,"Lost Nation, Iowa",0,IA,C,h11.18p,,,
+192,"Oxford Junction, Iowa",0,IA,C,11.30p,,,3.37a
+198,"Hale, Iowa",0,IA,C,,,,
+202,"Olin, Iowa",0,IA,C,h11.42p,,,n3.27a
+208,"Morley, Iowa",0,IA,C,,,,
+214,"Martelle, Iowa",0,IA,C,,,,
+219,"Paralta, Iowa",0,IA,C,,,,
+227,"Marion, Iowa",1,IA,C,ar 12.14a / lv 12.26a,ar 4.45p / lv 4.45p,ar 5.08p / lv 5.08p,ar 2.52a / lv 3.04a
+242,"Atkins, Iowa",0,IA,C,12.43a,,,2.36a
+247,"Newhall, Iowa",0,IA,C,,,,
+254,"Van Horne, Iowa",0,IA,C,12.57a,,,2.25a
+259,"Keystone, Iowa",0,IA,C,1.02a,,,2.19a
+265,"Elberon, Iowa",0,IA,C,,,,
+269,"Vining, Iowa",0,IA,C,,,,
+281,"Tama, Iowa",1,IA,C,1.42a,5.33p,4.17p,1.47a
+293,"Pickering, Iowa",0,IA,C,,,,
+296,"Ferguson, Iowa",0,IA,C,2.00a,,,
+301,"Haverhill, Iowa",0,IA,C,,,,
+308,"Melbourne, Iowa",0,IA,C,,,,1.16a
+313,"Rhodes, Iowa",0,IA,C,,,,
+320,"Collins, Iowa",0,IA,C,r2.30a,,,c1.02a
+325,"Maxwell, Iowa",0,IA,C,r2.35a,,,12.56a
+332,"Cambridge, Iowa",0,IA,C,2.43a,,,
+336,"Huxley, Iowa",0,IA,C,,,,
+340,"Slater, Iowa",0,IA,C,,,,
+347,"Madrid, Iowa",1,IA,C,ar 3.09a / lv 3.27a,ar 6.33p / lv 6.33p,ar 3.16p / lv 3.16p,ar 12.15a / lv 12.32a
+352,"Woodward, Iowa",0,IA,C,,,,
+357,"Bouton, Iowa",0,IA,C,,,,
+362,"Perry, Iowa",1,IA,C,3.58a,6.53p,2.53p,11.53p
+368,"Dawson, Iowa",0,IA,C,,,,
+372,"Jamaica, Iowa",0,IA,C,,,,
+374,"Herndon, Iowa",0,IA,C,,,,11.29p
+379,"Bagley, Iowa",0,IA,C,,,,
+385,"Bayard, Iowa",0,IA,C,v4.28a,,,
+392,"Coon Rapids, Iowa",0,IA,C,4.37a,,,11.08p
+406,"Templeton, Iowa",0,IA,C,,,,p10.50p
+412,"Manning, Iowa",0,IA,C,5.06a,,,10.39p
+423,"Manilla, Iowa",1,IA,C,ar 5.23a / lv 5.55a,ar 7.46p / lv 7.56p,ar 1.52p / lv 1.59p,ar 9.50p / lv 10.20p
+431,"Defiance, Iowa",0,IA,C,6.06a,,,f9.28p
+436,"Earling, Iowa",0,IA,C,6.16a,,,f9.22p
+441,"Panama, Iowa",0,IA,C,6.25a,,,f9.15p
+447,"Portsmouth, Iowa",0,IA,C,6.33a,,,f9.07p
+453,"Persia, Iowa",0,IA,C,6.41a,,,f9.00p
+463,"Neola, Iowa",0,IA,C,6.59a,,,8.49p
+484,"Council Bluffs, Iowa",1,IA,C,7.29a,8.56p,12.54p,8.26p
+485,"U. P. Transfer, Iowa",0,IA,C,7.39a,,,
+488,"Omaha, Neb.",1,NE,C,ar 8.00a,ar 9.20p,lv 12.40p,lv 8.10p

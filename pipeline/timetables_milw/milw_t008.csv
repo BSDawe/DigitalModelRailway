@@ -1,0 +1,80 @@
+# Milwaukee Road, Table 8, Chicago - Savanna - Davenport - Ottumwa - Excelsior Springs - Kansas City (Official Guide, May 1948, page 987; table dated April 25, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t008.png, printed sideways). CENTRAL TIME. Miles from Chicago. NOT BUILT YET.
+# The Chicago - Savanna rows (No. 107-25 Chicago *6.25 p.m., Elgin v7.16, Davis Junction 8.22, Lanark 9.18, Mount Carroll 9.31, Savanna 9.50; No. 26-108 Savanna 5.28 a.m. -
+# Chicago 9.10 a.m., Elgin (bullet) 8.10) repeat Table 6: not entered. Milwaukee rows (No. 25 lv. *5.15 p.m.; No. 26 arr. 9.30 a.m.) are connections (Table 9): not entered.
+# No. 25 Savanna lv. 10.15 p.m.; No. 26 arr. Savanna 4.45 a.m. (Sabula 4.36, square: connects with No. 35, Table 15).
+# Ottumwa: the table prints Ottumwa, Sherman St. (301) above and below arr. / lve. Ottumwa, Jefferson St. (302). The Southwest Limited calls at Sherman St. only (ar 2.32 / lv
+# 2.42 down, ar 12.08 / lv 12.18 up); the motor trains run in to Jefferson St. and back out (No. 3: Sherman St. 11.21, Jefferson St. arr. 11.28, lve. 11.40, Sherman St. 11.46;
+# No. 8: Sherman St. 3.16, Jefferson St. arr. 3.22, lve. 3.40, Sherman St. 3.50): entered at Jefferson St. only.
+# Nos. 3 and 8 are motor trains (dagger, daily except Sunday). Signs kept as printed (legend, page 987): f stops on signal to take or leave passengers; u stops for passengers
+# from stations that are schedule stops between Kansas City and Davenport, also for passengers north and east of Sabula; x stops to leave passengers from Savanna and beyond, also
+# for passengers to stations that are schedule stops between Davenport and Kansas City; y stops to discharge passengers from Chicago, St. Paul, Milwaukee or beyond.
+#train col=No25 num=25 dir=down days=daily kind=passenger name="The Southwest Limited" note="Milwaukee Road No. 25 (The Southwest Limited), daily: Savanna 10.15 p.m. to Kansas City 7.30 a.m. (Official Guide, May 1948, Table 8, April 25, 1948)." links="section of 107 at Savanna (Chicago *6.25 p.m., Table 6; column 107-25)"
+#train col=No3 num=3 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 3, daily except Sunday: Davenport 7.35 a.m. to Kansas City 6.40 p.m. (Official Guide, May 1948, Table 8, April 25, 1948)."
+#train col=No26 num=26 dir=up days=daily kind=passenger name="The Southwest Limited" note="Milwaukee Road No. 26 (The Southwest Limited), daily: Kansas City 7.25 p.m. to Savanna 4.45 a.m. (Official Guide, May 1948, Table 8, April 25, 1948)." links="joins 108 at Savanna (to Chicago, Table 6; column 26-108)"
+#train col=No8 num=8 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 8, daily except Sunday: Kansas City 9.00 a.m. to Davenport 7.10 p.m. (Official Guide, May 1948, Table 8, April 25, 1948)."
+mile,station,principal,prov,tz,No25,No3,No26,No8
+138,"Savanna, Ill.",1,IL,C,lv 10.15p,,ar 4.45a,
+141,"Sabula, Iowa",0,IA,C,,,4.36a,
+147,"Elk River Junction, Iowa",0,IA,C,,,,
+155,"Lyons, Iowa",0,IA,C,,,,
+158,"Clinton, Iowa",1,IA,C,10.58p,,4.00a,
+163,"Camanche, Iowa",0,IA,C,x11.06p,,u3.42a,
+173,"Princeton, Iowa",0,IA,C,x11.20p,,u3.30a,
+179,"Le Claire, Iowa",0,IA,C,x11.27p,,u3.23a,
+184,"Pleasant Valley, Iowa",0,IA,C,,,,
+190,"Bettendorf, Iowa",0,IA,C,y11.41p,,,
+193,"Davenport, Iowa",1,IA,C,ar 11.51p / lv 12.01a,lv 7.35a,ar 2.55a / lv 3.05a,ar 7.10p
+197,"Nahant, Iowa",0,IA,C,,7.48a,,f6.55p
+201,"Linwood, Iowa",0,IA,C,,f7.56a,,f6.49p
+202,"Buffalo, Iowa",0,IA,C,,,,
+207,"Montpelier, Iowa",0,IA,C,,f8.08a,,f6.38p
+213,"Fairport, Iowa",0,IA,C,,,,f6.29p
+221,"Muscatine, Iowa",1,IA,C,12.30a,8.40a,2.15a,6.17p
+229,"Ardon, Iowa",0,IA,C,,9.00a,,5.58p
+233,"Cranston, Iowa",0,IA,C,,9.07a,,f5.51p
+238,"Cone, Iowa",0,IA,C,,9.15a,,5.42p
+242,"Gladwin, Iowa",0,IA,C,,f9.22a,,f5.34p
+248,"Haskins, Iowa",0,IA,C,,9.34a,,5.26p
+256,"Washington, Iowa",1,IA,C,1.12a,9.48a,1.12a,5.14p
+262,"Titus, Iowa",0,IA,C,,f10.00a,,f5.00p
+265,"Wellston, Iowa",0,IA,C,,f10.05a,,f4.54p
+271,"Rubio, Iowa",0,IA,C,,10.14a,,4.43p
+274,"Richland, Iowa",0,IA,C,,10.23a,,4.37p
+282,"Linby, Iowa",0,IA,C,,10.40a,,4.25p
+289,"Farson, Iowa",0,IA,C,,10.53a,,4.14p
+298,"Rutledge, Iowa",0,IA,C,,f11.12a,,f3.59p
+301,"Ottumwa (Sherman St.), Iowa",0,IA,C,ar 2.32a / lv 2.42a,,ar 12.08a / lv 12.18a,
+302,"Ottumwa, Iowa",1,IA,C,,ar 11.28a / lv 11.40a,,ar 3.22p / lv 3.40p
+308,"Bidwell, Iowa",0,IA,C,,f12.02p,,f3.03p
+315,"Blakesburg, Iowa",0,IA,C,,12.17p,,2.54p
+321,"Brompton, Iowa",0,IA,C,,f12.29p,,f2.44p
+326,"Moravia, Iowa",0,IA,C,,12.40p,,2.36p
+334,"Rathbun, Iowa",0,IA,C,,12.51p,,2.25p
+338,"Mystic, Iowa",0,IA,C,3.32a,1.00p,11.12p,2.20p
+344,"Jerome, Iowa",0,IA,C,,1.15p,,2.09p
+350,"Seymour, Iowa",1,IA,C,3.48a,1.25p,10.55p,2.00p
+358,"Sewal, Iowa",0,IA,C,,1.47p,,1.47p
+366,"Powersville, Mo.",0,MO,C,,1.59p,,1.32p
+372,"Lucerne, Mo.",0,MO,C,,2.10p,,1.21p
+379,"Newtown, Mo.",0,MO,C,,2.22p,,1.05p
+384,"Harris, Mo.",0,MO,C,4.25a,2.31p,10.15p,1.00p
+391,"Osgood, Mo.",0,MO,C,,2.43p,,12.47p
+397,"Galt, Mo.",0,MO,C,,2.53p,,12.36p
+405,"Laredo, Mo.",0,MO,C,,3.07p,,12.22p
+412,"Chula, Mo.",0,MO,C,,3.19p,,12.07p
+416,"Sturges, Mo.",0,MO,C,,f3.25p,,f12.01p
+422,"Chillicothe, Mo.",1,MO,C,5.22a,3.38p,9.24p,11.50a
+432,"Dawn, Mo.",0,MO,C,,3.52p,,11.23a
+436,"Ludlow, Mo.",0,MO,C,,4.00p,,11.15a
+442,"Braymer, Mo.",0,MO,C,5.43a,4.14p,8.53p,11.03a
+450,"Cowgill, Mo.",0,MO,C,,4.32p,,10.51a
+456,"Polo, Mo.",0,MO,C,,4.46p,,10.41a
+463,"Elmira, Mo.",0,MO,C,,4.58p,,10.28a
+469,"Lawson, Mo.",0,MO,C,,5.10p,,10.18a
+475,"Excelsior Springs, Mo.",1,MO,C,6.31a,5.25p,8.07p,10.05a
+480,"Moseby, Mo.",0,MO,C,,f5.33p,,f9.50a
+483,"Stockdale, Mo.",0,MO,C,,f5.40p,,f9.44a
+488,"Liberty, Mo.",0,MO,C,,5.49p,,9.33a
+493,"Birmingham, Mo.",0,MO,C,,,,
+504,"Kansas City, Mo.",1,MO,C,ar 7.30a,ar 6.40p,lv 7.25p,lv 9.00a

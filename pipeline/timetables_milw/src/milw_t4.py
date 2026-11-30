@@ -47,7 +47,7 @@ S = '''423 Manilla*
 ST = stations(S, lambda i: ('Iowa', 'IA') if i <= 11 else ('S.D.', 'SD'), lambda i: 'C')
 SRC = 'Official Guide, May 1948, Table 4, February 22, 1948'
 T = [
- train(ST, 'No103', '103', 'down', 'daily', 'p', 'The Midwest Hiawatha', {0:'7.59',3:'8.36',5:'9.02',11:'10.08'}, SRC, links='103-133: from Chicago (Table 6, joined at Manilla); same 133 at Sioux City (Table 5)'),
+ train(ST, 'No103', '103', 'down', 'daily', 'p', 'The Midwest Hiawatha', {0:'7.59',3:'8.36',5:'9.02',11:'10.08'}, SRC, links='103-133: section of 103 at Manilla (Chicago - Omaha, Table 6: arr. Manilla 7.46, the Omaha section leaves 7.56); same 133 at Sioux City (Table 5)'),
  train(ST, 'No123', '123', 'down', 'daily', 'p', '', {11:'2.30',12:'2.50',13:'3.03',14:'3.15',15:'3.25',16:'3.35',17:'3.48',18:'4.30',19:'4.46',20:'4.57',21:'5.13',22:'f5.24',23:'5.38',24:'5.58',25:'f6.08',26:'6.18',27:'ar 6.40 / lv 7.00',29:'7.20',30:'f7.30',31:'7.40',32:'7.55',33:'8.07',34:'8.25',35:'8.45',37:'9.02',38:'9.15',39:'9.30',41:'9.50',44:'10.45'}, SRC),
  train(ST, 'No217', '217', 'down', 'daily', 'a', 'The Arrow', {0:'5.48',1:'6.05',2:'6.14',3:'6.39',4:'p6.49',5:'7.10',8:'p7.43',11:'8.25'}, SRC, links='107-217-115: from Chicago as No. 107 (Table 6) to Manilla; same 217 at Sioux City (Table 5, to Sioux Falls); cars 115 at Sioux City'),
  train(ST, 'No115', '115', 'down', 'daily', 'a', '', {11:'8.50',12:'f9.08',13:'9.18',15:'9.41',18:'10.20',21:'10.57',23:'11.19',24:'11.36',27:'ar 12.10 / lv 12.30',31:'1.05',34:'1.37',38:'2.18',44:'3.15'}, SRC, links='107-217-115: connection from 217 at Sioux City'),
