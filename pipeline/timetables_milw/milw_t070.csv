@@ -1,0 +1,11 @@
+# Milwaukee Road, Table 70, Tripp - Stickney (Official Guide, May 1948, page 996, "Branch Lines in South Dakota and Washington"; table dated February 22, 1948
+# unless noted; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_p996.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 996): * daily; dagger daily except
+# Sunday; a Tuesday, Thursday and Saturday; c Monday, Wednesday and Friday; d Tuesday and Saturday; f stops on signal; triangle motor; filled square mixed train.
+#train col=No203 num=203 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 203, daily except Sunday: Tripp 7.30 a.m. to Stickney 10.30 a.m. (Official Guide, May 1948, Table 70, February 22, 1948)."
+#train col=No208 num=208 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 208, daily except Sunday: Stickney 11.00 a.m. to Tripp 1.15 p.m. (Official Guide, May 1948, Table 70, February 22, 1948)."
+mile,station,principal,prov,tz,No203,No208
+0,"Tripp, S.D.",1,SD,C,lv 7.30a,ar 1.15p
+11,"Delmont, S.D.",0,SD,C,8.15a,12.45p
+20,"Armour, S.D.",1,SD,C,9.00a,12.15p
+29,"Corsica, S.D.",0,SD,C,9.45a,11.40a
+41,"Stickney, S.D.",0,SD,C,ar 10.30a,lv 11.00a

@@ -52,8 +52,8 @@ one('milw_t038.csv', 38, 'Des Moines - Spencer - Spirit Lake', 'February 22, 194
   ('36', 'up', 'ex Sun', 'a', 'motor', lambda ST: rev(ST, '6.20,6.25,6.28,6.34,f6.44,ar 6.53 / lv 7.02,f7.23,f7.32,7.43,7.54,f8.08,8.19,f8.26,f8.36,ar 8.56 / lv 8.56,-,f9.13,f9.21,9.27,f9.42,9.55,-,f10.06,10.18,f10.25,10.38,f10.48,f10.58,-,11.13,-,f11.30,-,-,12.05'), '')],
  ['Motor trains (small square), dagger. "Trains 33 and 36 carry Air-Conditioned Lounge Coach." Rockwell City and Spencer print arr. / lve. rows: one row.'])
 one('milw_t040.csv', 40, 'Albert Lea - St. Clair', 'February 22, 1948', 'milw_t040.png', '0 Albert Lea*\n13 Freeborn\n21 Matawan\n27 Waldorf\n34 Pemberton\n40 St. Clair', MN,
- [('461', 'down', 'Sun', 'a', 'mixed', full('10.00,10.45,-,11.35,12.10,12.30'), ''), ('460', 'up', 'Sun', 'p', 'mixed', lambda ST: rev(ST, '12.50,1.15,1.40,2.05,2.35,3.20'), '')],
- ['Mixed (natural sign). The day sign by Albert Lea 10.00 a.m. and St. Clair 12.50 p.m. reads as a section sign (Sunday only): entered Sunday as printed, TO CHECK. No. 461 Matawan: no',
+ [('461', 'down', 'TTS', 'a', 'mixed', full('10.00,10.45,-,11.35,12.10,12.30'), ''), ('460', 'up', 'TTS', 'p', 'mixed', lambda ST: rev(ST, '12.50,1.15,1.40,2.05,2.35,3.20'), '')],
+ ['Mixed (natural sign). The day sign by Albert Lea 10.00 a.m. and St. Clair 12.50 p.m. is z (Tuesday, Thursday and Saturday; Brendan, 30 Nov 2026). No. 461 Matawan: no',
   'time legible (between Freeborn 10.45 and Waldorf 11.35): not entered.'])
 one('milw_t042.csv', 42, 'Farmington - Cologne', 'February 22, 1948', 'milw_t042.png', '0 Farmington*\n5 Lakeville\n16 Prior Lake\n24 Shakopee\n26 Chaska\n30 Carver\n38 Cologne', MN,
  [('205', 'down', 'ex Sun', 'a', 'mixed', full('10.10,10.25,10.50,11.35,12.05,-,12.30'), ''), ('206', 'up', 'ex Sun', 'p', 'mixed', lambda ST: rev(ST, '1.30,f1.48,2.05,2.25,2.50,3.30,3.45'), '')],

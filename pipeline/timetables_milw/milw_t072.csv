@@ -1,0 +1,18 @@
+# Milwaukee Road, Table 72, Yankton - Platte (Official Guide, May 1948, page 996, "Branch Lines in South Dakota and Washington"; table dated February 22, 1948
+# unless noted; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_p996.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 996): * daily; dagger daily except
+# Sunday; a Tuesday, Thursday and Saturday; c Monday, Wednesday and Friday; d Tuesday and Saturday; f stops on signal; triangle motor; filled square mixed train.
+# Nos. 503, 508 motor (triangle); Nos. 597, 598 mixed (filled square); all dagger. Tyndall prints arr. / lve. rows.
+#train col=No503 num=503 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 503, daily except Sunday: Yankton 5.15 p.m. to Platte 9.00 p.m. (Official Guide, May 1948, Table 72, February 22, 1948)."
+#train col=No597 num=597 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 597, daily except Sunday: Yankton 6.15 a.m. to Platte 2.35 p.m. (Official Guide, May 1948, Table 72, February 22, 1948)."
+#train col=No598 num=598 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 598, daily except Sunday: Platte 7.45 a.m. to Yankton 2.00 p.m. (Official Guide, May 1948, Table 72, February 22, 1948)."
+#train col=No508 num=508 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 508, daily except Sunday: Platte 11.05 a.m. to Yankton 2.25 p.m. (Official Guide, May 1948, Table 72, February 22, 1948)."
+mile,station,principal,prov,tz,No503,No597,No598,No508
+0,"Yankton, S.D.",1,SD,C,lv 5.15p,lv 6.15a,ar 2.00p,ar 2.25p
+6,"Napa, S.D.",0,SD,C,5.30p,6.30a,1.45p,2.16p
+16,"Tabor, S.D.",0,SD,C,5.56p,7.05a,1.00p,1.50p
+27,"Tyndall, S.D.",1,SD,C,ar 6.22p / lv 6.22p,ar 7.35a / lv 10.00a,ar 12.20p / lv 12.20p,ar 1.30p / lv 1.30p
+38,"Avon, S.D.",0,SD,C,6.50p,10.45a,11.40a,1.06p
+52,"Wagner, S.D.",1,SD,C,7.27p,11.45a,10.20a,12.31p
+66,"Lake Andes, S.D.",0,SD,C,8.03p,1.01p,9.00a,12.01p
+76,"Geddes, S.D.",0,SD,C,8.27p,1.55p,8.30a,11.36a
+88,"Platte, S.D.",1,SD,C,ar 9.00p,ar 2.35p,lv 7.45a,lv 11.05a

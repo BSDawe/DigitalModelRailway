@@ -1,0 +1,11 @@
+# Milwaukee Road, Table 73, Sioux Falls - Egan (Official Guide, May 1948, page 996, "Branch Lines in South Dakota and Washington"; table dated February 22, 1948
+# unless noted; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_p996.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 996): * daily; dagger daily except
+# Sunday; a Tuesday, Thursday and Saturday; c Monday, Wednesday and Friday; d Tuesday and Saturday; f stops on signal; triangle motor; filled square mixed train.
+# (Table dated March 1948.) Table 73 prints Sioux City - Canton - Sioux Falls - Renner - Baltic - Dell Rapids - Trent - Egan for motor Nos. 315 / 316 and mixed Nos. 395 / 396: the same
+# trains as Table 5 (Sioux Falls - Sioux Falls Junction), where Table 5's notes give No. 395 "arrives Egan 12.15 p.m." and No. 396 "leaves Egan 2.50 p.m.". Entered here only the
+# Sioux Falls Junction - Egan hop (miles as Table 12: Egan 591, Sioux Falls Junction 593), times from Table 5 (12.10 / 3.00) and Table 73 (12.15 / 2.50).
+#train col=No395 num=395 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 395, daily except Sunday: Sioux Falls Junction 12.10 p.m. to Egan 12.15 p.m. (Official Guide, May 1948, Table 73, March 1948)." links="same 395 from Sioux Falls (Table 5)"
+#train col=No396 num=396 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 396, daily except Sunday: Egan 2.50 p.m. to Sioux Falls Junction 3.00 p.m. (Official Guide, May 1948, Table 73, March 1948)." links="same 396 to Sioux Falls (Table 5)"
+mile,station,principal,prov,tz,No395,No396
+593,"Sioux Falls Junction, S.D.",0,SD,C,lv 12.10p,ar 3.00p
+591,"Egan, S.D.",0,SD,C,ar 12.15p,lv 2.50p

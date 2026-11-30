@@ -1,0 +1,26 @@
+# Milwaukee Road, Table 67, Mobridge - Trail City - Faith (Official Guide, May 1948, page 996, "Branch Lines in South Dakota and Washington"; table dated February 22, 1948
+# unless noted; Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_p996.png). MOUNTAIN TIME. NOT BUILT YET. Signs (legend, page 996): * daily; dagger daily except
+# Sunday; a Tuesday, Thursday and Saturday; c Monday, Wednesday and Friday; d Tuesday and Saturday; f stops on signal; triangle motor; filled square mixed train.
+# Nos. 205, 206 mixed; Nos. 405, 406 motor (triangle). Days: No. 205 c, No. 405 a, No. 406 c, No. 206 a. Trail City prints arr. / lve. rows. No. 405 Mobridge a10.30 - Trail City
+# arr. 11.30 a.m. is the same run as Table 69's No. 405 (to Isabel 12.55): entered there; here from Trail City 2.15 p.m. No. 206 Trail City lve. 2.20 - Snake Creek f3.01 - Mobridge
+# 3.45 p.m. is Table 69's column 408-206: entered there.
+#train col=No205 num=205 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 205, Monday, Wednesday and Friday: Mobridge 11.30 a.m. to Faith 6.50 p.m. (Official Guide, May 1948, Table 67, February 22, 1948)."
+#train col=No405 num=405 dir=down days="Tue,Thu,Sat" kind=motor note="Milwaukee Road No. 405, Tuesday, Thursday and Saturday: Trail City 2.15 p.m. to Faith 6.25 p.m. (Official Guide, May 1948, Table 67, February 22, 1948)." links="from Mobridge (10.30 a.m., arr. Trail City 11.30 a.m., as in Table 69: entered there)"
+#train col=No406 num=406 dir=up days="Mon,Wed,Fri" kind=motor note="Milwaukee Road No. 406, Monday, Wednesday and Friday: Faith 6.30 a.m. to Mobridge 11.30 a.m. (Official Guide, May 1948, Table 67, February 22, 1948)."
+#train col=No206 num=206 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 206, Tuesday, Thursday and Saturday: Faith 8.00 a.m. to Trail City 1.35 p.m. (Official Guide, May 1948, Table 67, February 22, 1948)." links="on to Mobridge with 408 (Trail City 2.20, Table 69, column 408-206)"
+mile,station,principal,prov,tz,No205,No405,No406,No206
+0,"Mobridge, S.D.",1,SD,M,lv 11.30a,,ar 11.30a,
+13,"Snake Creek, S.D.",0,SD,M,f12.10p,,f11.03a,
+26,"Trail City, S.D.",1,SD,M,ar 12.35p / lv 1.10p,lv 2.15p,ar 10.33a / lv 10.36a,ar 1.35p
+33,"Du Charme, S.D.",0,SD,M,f1.35p,f2.35p,f10.13a,f1.10p
+39,"Promise, S.D.",0,SD,M,f1.55p,f2.50p,f9.59a,f12.50p
+46,"Virginia, S.D.",0,SD,M,f2.15p,f3.05p,f9.43a,f12.30p
+56,"La Plant, S.D.",0,SD,M,2.55p,3.30p,9.23a,12.01p
+66,"Ridgeview, S.D.",0,SD,M,f3.25p,3.53p,f9.01a,f11.22a
+74,"Thatcher, S.D.",0,SD,M,f3.45p,f4.11p,f8.43a,f11.01a
+83,"Parade, S.D.",0,SD,M,f4.10p,4.33p,f8.23a,f10.38a
+90,"Eagle Butte, S.D.",1,SD,M,4.45p,4.50p,8.07a,10.20a
+100,"Lantry, S.D.",0,SD,M,5.15p,5.12p,7.43a,9.35a
+109,"Dupree, S.D.",0,SD,M,5.45p,5.35p,7.21a,9.05a
+118,"Red Elm, S.D.",0,SD,M,6.10p,5.55p,6.59a,8.35a
+132,"Faith, S.D.",1,SD,M,ar 6.50p,ar 6.25p,lv 6.30a,lv 8.00a

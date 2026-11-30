@@ -1,10 +1,10 @@
 # Milwaukee Road, Table 40, Albert Lea - St. Clair (Official Guide, May 1948, page 994; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
 # scans/og1948_milw/milw_t040.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 994): * daily; dagger daily except Sunday; section sign Sunday only; z Tuesday, Thursday and Saturday;
 # bullet Monday, Wednesday and Friday; natural sign mixed train; small square motor train; f stops on signal; a, c stop for Savanna / Manilla passengers (Table 46).
-# Mixed (natural sign). The day sign by Albert Lea 10.00 a.m. and St. Clair 12.50 p.m. reads as a section sign (Sunday only): entered Sunday as printed, TO CHECK. No. 461 Matawan: no
+# Mixed (natural sign). The day sign by Albert Lea 10.00 a.m. and St. Clair 12.50 p.m. is z (Tuesday, Thursday and Saturday; Brendan, 30 Nov 2026). No. 461 Matawan: no
 # time legible (between Freeborn 10.45 and Waldorf 11.35): not entered.
-#train col=No461 num=461 dir=down days=Sun kind=mixed note="Milwaukee Road No. 461, Sunday only: Albert Lea 10.00 a.m. to St. Clair 12.30 p.m. (Official Guide, May 1948, Table 40, February 22, 1948)."
-#train col=No460 num=460 dir=up days=Sun kind=mixed note="Milwaukee Road No. 460, Sunday only: St. Clair 12.50 p.m. to Albert Lea 3.20 p.m. (Official Guide, May 1948, Table 40, February 22, 1948)."
+#train col=No461 num=461 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 461, Tuesday, Thursday and Saturday: Albert Lea 10.00 a.m. to St. Clair 12.30 p.m. (Official Guide, May 1948, Table 40, February 22, 1948)."
+#train col=No460 num=460 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 460, Tuesday, Thursday and Saturday: St. Clair 12.50 p.m. to Albert Lea 3.20 p.m. (Official Guide, May 1948, Table 40, February 22, 1948)."
 mile,station,principal,prov,tz,No461,No460
 0,"Albert Lea, Minn.",1,MN,C,lv 10.00a,ar 3.20p
 13,"Freeborn, Minn.",0,MN,C,10.45a,2.35p
