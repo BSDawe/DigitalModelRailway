@@ -1,0 +1,18 @@
+# Milwaukee Road, Table 27, Terre Haute - Seymour - Westport (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t027.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from Terre Haute (Hulman St.). Entered as milw_t027 (Terre Haute - Bedford -
+# Seymour) and milw_t027w (Seymour Jn. - Westport, miles restart). Nos. 4 and 1 motor (filled square), dagger. Nos. 182, 82, 71, 171 are headed "Fht." (freight): they take passengers
+# on signal (Brendan, 30 Nov 2026), entered as mixed. Days: a Tuesday, Thursday and Saturday (Nos. 182, 171); c Sunday, Monday, Wednesday and Friday only (Nos. 82, 71).
+# f stops on signal. As printed: No. 71 has no days sign by its first time (Seymour c1.00 p.m.: c).
+# This file: Seymour Jn. - Westport (miles printed 0 - 25 from Seymour Jn., entered as 120 + that). No time printed at Seymour Jn.: the trips start / end at Reddington.
+#train col=No182w num=182 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 182, Tuesday, Thursday and Saturday: Reddington 11.05 a.m. to Westport 12.15 p.m. (Official Guide, May 1948, Table 27, February 22, 1948)." links="same 182 from Seymour (milw_t027)"
+#train col=No171w num=171 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 171, Tuesday, Thursday and Saturday: Westport 12.50 p.m. to Reddington 2.10 p.m. (Official Guide, May 1948, Table 27, February 22, 1948)." links="same 171 to Seymour (milw_t027)"
+mile,station,principal,prov,tz,No182w,No171w
+120,"Seymour Junction, Ind.",0,IN,C,,
+125,"Reddington, Ind.",0,IN,C,lv f11.05a,ar f2.10p
+128,"Azalia, Ind.",0,IN,C,f11.20a,f1.50p
+132,"Elizabethtown, Ind.",0,IN,C,f11.35a,f1.35p
+137,"Grammer, Ind.",0,IN,C,f11.50a,f1.20p
+139,"Alert, Ind.",0,IN,C,f12.01p,f1.10p
+142,"Sardinia, Ind.",0,IN,C,f12.10p,f1.00p
+145,"Westport, Ind.",0,IN,C,ar 12.15p,lv 12.50p

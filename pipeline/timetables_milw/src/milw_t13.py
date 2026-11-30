@@ -5,7 +5,7 @@ H0 = ["Milwaukee Road, Table 13, Chicago - Milwaukee - Waukesha - Madison - Prai
  'Entered as two files: milw_t013 (Milwaukee - Waukesha - Milton - Janesville) and milw_t013m (Madison - Prairie du Chien - Marquette). Not entered: the Chicago - Milwaukee rows',
  '(Nos. 3 ... 58; their Chicago - Milwaukee trains, e.g. No. 23 Chicago *3.45 - Milwaukee 5.10 p.m., No. 7 *6.20 - 7.40, No. 19 section sign 5.15 - 6.35, Nos. 101 1.00 - 2.15,',
  'No. 55 *1.30 - 3.05 a.m.; up No. 28 Milwaukee *12.01 - Chicago 1.21, No. 46 *4.00 - 5.20, No. 14 *8.05 - 9.40, No. 58 *9.00 / section 9.00 - 10.30 p.m., are in Table 1 or',
- 'milw_t017c, Table 17); the Janesville - Madison rows (Table 16 has every train with all its stops); the columns marked "Via Watertown, See Table 17".']
+ 'Table 24); the Janesville - Madison rows (Table 16 has every train with all its stops); the columns marked "Via Watertown, See Table 17".']
 S = '''85 Milwaukee*
 90 Wauwatosa
 99 Brookfield

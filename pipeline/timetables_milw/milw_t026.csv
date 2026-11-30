@@ -1,0 +1,19 @@
+# Milwaukee Road, Table 26, Chicago - Rockford - Janesville - Madison (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t026.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from Chicago (via Davis Junction).
+# Rail: motor No. 330 Rockford *6.30 - Janesville 8.05 a.m. (column 330-33: on as No. 33 to Madison 9.30 a.m., Table 16, entered there) and motor No. 325 Janesville 6.32 - Rockford 8.15
+# p.m. (column 26-325: No. 26 Madison *5.25 - Janesville 6.30 p.m., Table 16). Janesville - Madison rows: Table 16. Not entered: Chicago - Davis Junction (Nos. 107, 103, 108, 102, Table
+# 6) and the buses Davis Junction - Camp Grant - Rockford ("Bus." columns: *8.23 - 8.55 p.m. after No. 107, *7.45 - 8.15 p.m., *2.10 - 2.40 p.m. after No. 103, *7.05 - 7.35 a.m.;
+# Rockford *6.25 / *1.30 / *7.00 / *7.40 - Davis Junction 6.55 / 2.00 / 7.30 / 8.10 for Nos. 108, 102). Latham Park printed 109 miles between Ruby 97 and Roscoe 103: as printed.
+# Beloit and Janesville print arr. / lve. rows: one row. "See Table 6 for Midwest Hiawatha connections at Davis Junc."
+#train col=No330 num=330 dir=down days=daily kind=motor note="Milwaukee Road No. 330, daily: Rockford 6.30 a.m. to Janesville 8.05 a.m. (Official Guide, May 1948, Table 26, February 22, 1948)." links="same 33 at Janesville (lv. 8.20, Madison 9.30 a.m., Table 16; column 330-33)"
+#train col=No325 num=325 dir=up days=daily kind=motor note="Milwaukee Road No. 325, daily: Janesville 6.32 p.m. to Rockford 8.15 p.m. (Official Guide, May 1948, Table 26, February 22, 1948)." links="from 26 at Janesville (Madison *5.25, arr. Janesville 6.30 p.m., Table 16; column 26-325)"
+mile,station,principal,prov,tz,No330,No325
+92,"Rockford, Ill.",1,IL,C,lv 6.30a,ar 8.15p
+97,"Ruby, Ill.",0,IL,C,,
+109,"Latham Park, Ill.",0,IL,C,,
+103,"Roscoe, Ill.",0,IL,C,,
+107,"Rockton, Ill.",0,IL,C,6.58a,7.45p
+110,"Beloit, Wis.",1,WI,C,ar 7.04a / lv 7.25a,ar 7.00p / lv 7.33p
+120,"Afton, Wis.",0,WI,C,f7.45a,f6.41p
+126,"Janesville, Wis.",1,WI,C,ar 8.05a,lv 6.32p

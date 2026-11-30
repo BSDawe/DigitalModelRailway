@@ -1,0 +1,15 @@
+# Milwaukee Road, Table 27a, St. Bernice - Terre Haute (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t027a.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from St. Bernice; Terre Haute has no mileage printed (entered 30).
+# Only Bridge Junction - Grover - Maple Avenue has trains (Nos. 104 / 101, dagger, no kind printed).
+#train col=No104 num=104 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 104, daily except Sunday: Bridge Junction 4.02 p.m. to Maple Avenue 4.10 p.m. (Official Guide, May 1948, Table 27a, February 22, 1948)."
+#train col=No101 num=101 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 101, daily except Sunday: Maple Avenue 5.55 a.m. to Bridge Junction 6.07 a.m. (Official Guide, May 1948, Table 27a, February 22, 1948)."
+mile,station,principal,prov,tz,No104,No101
+0,"St. Bernice, Ind.",0,IN,C,,
+7,"Bradshaw, Ind.",0,IN,C,,
+13,"Fayette, Ind.",0,IN,C,,
+15,"Bridge Junction, Ind.",0,IN,C,lv 4.02p,ar 6.07a
+18,"Grover, Ind.",0,IN,C,4.07p,6.00a
+19,"Maple Avenue, Ind.",0,IN,C,ar 4.10p,lv 5.55a
+28,"Hulman Street, Ind.",0,IN,C,,
+30,"Terre Haute, Ind.",0,IN,C,,

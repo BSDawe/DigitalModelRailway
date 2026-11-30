@@ -1,0 +1,73 @@
+# Milwaukee Road, Table 24, Chicago - Milwaukee and Milwaukee - Chicago (Official Guide, May 1948, page 992; table dated April 25, 1948; Brendan's images, 30 Nov 2026; scans in
+# the private repo, scans/og1948_milw/milw_t024a/b.png). CENTRAL STANDARD TIME. Miles from Chicago Union Station. NOT BUILT YET.
+# Entered here: the Chicago - Milwaukee trains NOT in Table 1 (Table 1 has Nos. 55, 5, 15, 101, 1, 17 down and 16, 6, 14, 100, 56, 18, 4 up; Table 24 prints the same times except
+# as noted at the build), the Sunday Chicago - Rondout No. 133, and the additional Chicago - Deerfield trains. This file replaces milw_t017c.
+# Not entered here (already in other files, which hold them in full): the Fox Lake line trains (Nos. 135, 145-113, 137, 143, 155, 139, 153, 141, 131, 151, 147 down; 130, 132, 134,
+# 142, 136, 138, 146, 140, 144, 152, 154, 156, 158 up), entered in Table 16 with these intermediate stops (milw_t016); the Milwaukee - Sturtevant connections of the Beloit line
+# (No. 261 Sturtevant *9.00 - Milwaukee 9.30 a.m. and No. 361-201 Sturtevant *7.37 - Franksville f7.42 - Caledonia f7.47 - Oakwood f7.52 - Lake f7.57 - Milwaukee 8.10 p.m.,
+# down; Nos. 210 Milwaukee dagger 8.45 - Lake f8.58 - Oakwood 9.05 - Caledonia 9.10 - Franksville 9.17 - Sturtevant 9.25 a.m., 270 section-sign 9.20 - f9.30 - f9.36 - f9.40 -
+# f9.45 - 9.50 a.m. and 250 *5.15 - Sturtevant 5.45 p.m., up: Table 9 has them as the Milwaukee ends of Nos. 26, 36 / 20, 21, 27 and 25, without the four local stops).
+# Days: * daily; dagger daily except Sunday; section sign Sunday only; k Saturday only; small square (Nos. 143, 155 b; the 4.21 additional train) daily except Saturday and
+# Sunday. Signs kept where a letter (legend, page 992): a stops to leave passengers from Superior Division points; b stops to take passengers for Green Bay or beyond; y stops
+# to take passengers for beyond Milwaukee. Dropped: Psi (No. 56 Sturtevant 5.12, Deerfield 5.47: stops to leave passengers from points beyond Milwaukee) - No. 56 is in Table 1.
+# Additional trains (no numbers; two stops each): leave Chicago k12.?3 (gutter), dagger 3.58, small-square 4.21, dagger 4.24, dagger 4.45 p.m., arrive Deerfield 1.37, 4.51, 5.12,
+# 5.20, 5.40 p.m.; leave Deerfield dagger 5.5? (gutter), 6.27, 6.36 a.m., 5.10 p.m., arrive Chicago 6.47, 7.22, 7.33 a.m., 6.20 p.m. Also printed: leaves Chicago k12.13 p.m.,
+# arrives Rondout 1.16 p.m., and leave West Lake Forest section-sign 2.40, k2.45 p.m., arrive Chicago 3.35, 3.50 p.m.: the Table 16 additional Fox Lake trains.
+# Table 25a (Chicago - Sturtevant - Bardwell - Beloit - Freeport, February 22, 1948) prints no train of its own: its columns are these Chicago trains (23, 27, 12, 14) joined at
+# Sturtevant to the Table 9 branch trains, and Table 16 / 19 trains via Walworth (117-27, 117-21): no file.
+#train col=No27 num=27 dir=down days=daily kind=passenger note="Milwaukee Road No. 27, daily: Chicago 8.10 a.m. to Milwaukee 9.35 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="connection at Sturtevant to 21 / 27 for Beloit and Freeport (Table 9; Table 25a columns 27-21, 27)"
+#train col=No29 num=29 dir=down days=daily kind=passenger note="Milwaukee Road No. 29, daily: Chicago 9.10 a.m. to Milwaukee 10.30 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=No21 num=21 dir=down days=daily kind=passenger name="The Chippewa" note="Milwaukee Road No. 21 (The Chippewa), daily: Chicago 12.30 p.m. to Milwaukee 1.50 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="same 21 at Milwaukee (Table 20)"
+#train col=No23 num=23 dir=down days=daily kind=passenger note="Milwaukee Road No. 23, daily: Chicago 3.45 p.m. to Milwaukee 5.10 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="has sections at Milwaukee (Tables 13, 17); connection at Sturtevant to 25 (The Southwest Limited, Table 9; Table 25a column 23-25)"
+#train col=No19 num=19 dir=down days=daily kind=passenger note="Milwaukee Road No. 19, daily: Chicago 5.15 p.m. to Milwaukee 6.35 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="same 19 at Milwaukee (Table 20, to Green Bay); same 27 at Milwaukee (Sundays, Table 17)"
+#train col=No7 num=7 dir=down days=daily kind=passenger note="Milwaukee Road No. 7, daily: Chicago 6.20 p.m. to Milwaukee 7.40 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="same 111 at Milwaukee (Table 17)"
+#train col=No9 num=9 dir=down days=daily kind=passenger name="The Copper Country Limited" note="Milwaukee Road No. 9 (The Copper Country Limited), daily: Chicago 7.40 p.m. to Milwaukee 9.05 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="same 9 at Milwaukee (Table 20)"
+#train col=No51 num=51 dir=down days=daily kind=passenger note="Milwaukee Road No. 51, daily: Chicago 9.25 p.m. to Milwaukee 10.45 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=No133 num=133 dir=down days=Sun kind=passenger note="Milwaukee Road No. 133, Sunday only: Chicago 7.13 a.m. to Rondout 8.13 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=No2 num=2 dir=up days=daily kind=passenger name="The Copper Country Limited" note="Milwaukee Road No. 2 (The Copper Country Limited), daily: Milwaukee 5.05 a.m. to Chicago 6.50 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Calumet (Table 20)"
+#train col=No24 num=24 dir=up days=daily kind=passenger name="The Traveler" note="Milwaukee Road No. 24 (The Traveler), daily: Milwaukee 7.45 a.m. to Chicago 9.05 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=No12 num=12 dir=up days=daily kind=passenger note="Milwaukee Road No. 12, daily: Milwaukee 9.15 a.m. to Chicago 10.40 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Green Bay on Sundays (No. 12, Table 20) and Watertown on weekdays (No. 12, Table 17); connection at Sturtevant from 26 (Table 25a column 26-12)"
+#train col=No10 num=10 dir=up days=daily kind=passenger note="Milwaukee Road No. 10, daily: Milwaukee 10.10 a.m. to Chicago 11.30 a.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Green Bay (No. 10, Table 20, weekdays)"
+#train col=No28 num=28 dir=up days=daily kind=passenger note="Milwaukee Road No. 28, daily: Milwaukee 12.01 p.m. to Chicago 1.21 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Madison (No. 28 via Watertown, Table 17; No. 20 via Waukesha, Table 13)"
+#train col=No46 num=46 dir=up days=daily kind=passenger note="Milwaukee Road No. 46, daily: Milwaukee 4.00 p.m. to Chicago 5.20 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Madison (Table 17)"
+#train col=No58 num=58 dir=up days=daily kind=passenger note="Milwaukee Road No. 58, daily: Milwaukee 9.00 p.m. to Chicago 10.30 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)." links="from Madison (No. 118-6 via Waukesha, Table 13; No. 40 Sundays via Watertown, Table 17)"
+#train col=No8 num=8 dir=up days=Sun kind=passenger note="Milwaukee Road No. 8, Sunday only: Milwaukee 10.30 p.m. to Chicago 11.50 p.m. (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddD1 num=additional dir=down days=Sat kind=passenger note="Milwaukee Road No. additional, Saturday only: Chicago 12.33 p.m. to Deerfield 1.37 p.m. (an additional train printed under the table, no number; the Chicago minute is hidden by the gutter, 12.33 a guess) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddD2 num=additional dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Chicago 3.58 p.m. to Deerfield 4.51 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddD3 num=additional dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. additional, daily except Saturday and Sunday: Chicago 4.21 p.m. to Deerfield 5.12 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddD4 num=additional dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Chicago 4.24 p.m. to Deerfield 5.20 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddD5 num=additional dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Chicago 4.45 p.m. to Deerfield 5.40 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddU1 num=additional dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Deerfield 5.52 a.m. to Chicago 6.47 a.m. (an additional train printed under the table, no number; the Deerfield minute is hidden by the gutter, 5.52 a guess) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddU2 num=additional dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Deerfield 6.27 a.m. to Chicago 7.22 a.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddU3 num=additional dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Deerfield 6.36 a.m. to Chicago 7.33 a.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+#train col=AddU4 num=additional dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Deerfield 5.10 p.m. to Chicago 6.20 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 24, April 25, 1948)."
+mile,station,principal,prov,tz,No27,No29,No21,No23,No19,No7,No9,No51,No133,No2,No24,No12,No10,No28,No46,No58,No8,AddD1,AddD2,AddD3,AddD4,AddD5,AddU1,AddU2,AddU3,AddU4
+0,"Chicago, Ill.",1,IL,C,lv 8.10a,lv 9.10a,lv 12.30p,lv 3.45p,lv 5.15p,lv 6.20p,lv 7.40p,lv 9.25p,lv 7.13a,ar 6.50a,ar 9.05a,ar 10.40a,ar 11.30a,ar 1.21p,ar 5.20p,ar 10.30p,ar 11.50p,lv 12.33p,lv 3.58p,lv 4.21p,lv 4.24p,lv 4.45p,ar 6.47a,ar 7.22a,ar 7.33a,ar 6.20p
+3,"Western Avenue, Ill.",0,IL,C,,,,,,,,,7.21a,6.40a,,,,,,10.20p,,,,,,,,,,
+6,"Healy, Ill.",0,IL,C,,,,,,,,,7.26a,,,,,,,,,,,,,,,,,
+8,"Grayland, Ill.",0,IL,C,,,,,,,,,7.29a,,,,,,,,,,,,,,,,,
+9,"Mayfair, Ill.",0,IL,C,,,,,,,,,7.31a,,,,,,,,,,,,,,,,,
+10,"Forest Glen, Ill.",0,IL,C,,,,,,,,,7.34a,,,,,,,,,,,,,,,,,
+11,"Edgebrook, Ill.",0,IL,C,,,,,,,,,7.37a,,,,,,,,,,,,,,,,,
+14,"Morton Grove, Ill.",0,IL,C,,,,,,,,,7.42a,,,,,,,,,,,,,,,,,
+16,"Golf, Ill.",0,IL,C,,,,,,,,,7.46a,,,,,,,,,,,,,,,,,
+18,"Glenview, Ill.",0,IL,C,,,,,,,,,7.49a,,,,,,,,,,,,,,,,,
+20,"Techny, Ill.",0,IL,C,,,,,,,,,7.54a,,,,,,,,,,,,,,,,,
+21,"Northbrook, Ill.",0,IL,C,,,,,,,,,7.57a,,,,,,,,,,,,,,,,,
+24,"Deerfield, Ill.",1,IL,C,,,y12.53p,,,,b8.06p,,8.02a,a6.03a,,,,,,,,ar 1.37p,ar 4.51p,ar 5.12p,ar 5.20p,ar 5.40p,lv 5.52a,lv 6.27a,lv 6.36a,lv 5.10p
+28,"West Lake Forest, Ill.",0,IL,C,,,,,,,,,f8.07a,,,,,,,,,,,,,,,,,
+32,"Rondout, Ill.",0,IL,C,,,,,,,,,ar 8.13a,,,,,,,,,,,,,,,,,
+37,"Wilson, Ill.",0,IL,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+39,"Gurnee, Ill.",0,IL,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+43,"Wadsworth, Ill.",0,IL,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+47,"Russell, Ill.",0,IL,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+52,"Ranney, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+53,"Truesdell, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+58,"Somers, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+62,"Sturtevant, Wis.",1,WI,C,ar 9.10a / lv 9.10a,,,ar 4.41p / lv 4.41p,,,,,,a5.30a,,ar 9.42a / lv 9.42a,,,,,,,,,,,,,,
+66,"Franksville, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+70,"Caledonia, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+73,"Oakwood, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+78,"Lake, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+83,"Stowell, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,
+85,"Milwaukee, Wis.",1,WI,C,ar 9.35a,ar 10.30a,ar 1.50p,ar 5.10p,ar 6.35p,ar 7.40p,ar 9.05p,ar 10.45p,,lv 5.05a,lv 7.45a,lv 9.15a,lv 10.10a,lv 12.01p,lv 4.00p,lv 9.00p,lv 10.30p,,,,,,,,,

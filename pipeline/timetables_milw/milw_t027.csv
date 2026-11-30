@@ -1,0 +1,44 @@
+# Milwaukee Road, Table 27, Terre Haute - Seymour - Westport (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t027.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from Terre Haute (Hulman St.). Entered as milw_t027 (Terre Haute - Bedford -
+# Seymour) and milw_t027w (Seymour Jn. - Westport, miles restart). Nos. 4 and 1 motor (filled square), dagger. Nos. 182, 82, 71, 171 are headed "Fht." (freight): they take passengers
+# on signal (Brendan, 30 Nov 2026), entered as mixed. Days: a Tuesday, Thursday and Saturday (Nos. 182, 171); c Sunday, Monday, Wednesday and Friday only (Nos. 82, 71).
+# f stops on signal. As printed: No. 71 has no days sign by its first time (Seymour c1.00 p.m.: c).
+#train col=No4 num=4 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 4, daily except Sunday: Terre Haute (Hulman St.) 6.45 a.m. to Bedford 10.00 a.m. (Official Guide, May 1948, Table 27, February 22, 1948)."
+#train col=No182 num=182 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 182, Tuesday, Thursday and Saturday: Bedford 7.30 a.m. to Seymour 10.50 a.m. (Official Guide, May 1948, Table 27, February 22, 1948)." links="same 182 at Seymour (to Westport, milw_t027w)"
+#train col=No82 num=82 dir=down days="Mon,Wed,Fri,Sun" kind=mixed note="Milwaukee Road No. 82, Sunday, Monday, Wednesday and Friday: Bedford 7.30 a.m. to Seymour 9.30 a.m. (Official Guide, May 1948, Table 27, February 22, 1948)."
+#train col=No71 num=71 dir=up days="Mon,Wed,Fri,Sun" kind=mixed note="Milwaukee Road No. 71, Sunday, Monday, Wednesday and Friday: Seymour 1.00 p.m. to Bedford 3.00 p.m. (Official Guide, May 1948, Table 27, February 22, 1948)."
+#train col=No1 num=1 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 1, daily except Sunday: Bedford 11.30 a.m. to Terre Haute (Hulman St.) 2.30 p.m. (Official Guide, May 1948, Table 27, February 22, 1948)."
+#train col=No171 num=171 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 171, Tuesday, Thursday and Saturday: Seymour 3.20 p.m. to Bedford 5.30 p.m. (Official Guide, May 1948, Table 27, February 22, 1948)." links="same 171 from Westport (milw_t027w)"
+mile,station,principal,prov,tz,No4,No182,No82,No71,No1,No171
+0,"Terre Haute (Hulman St.), Ind.",1,IN,C,lv 6.45a,,,,ar 2.30p,
+8,"Keller, Ind.",0,IN,C,f7.00a,,,,f2.13p,
+11,"Blackhawk, Ind.",0,IN,C,f7.05a,,,,f2.08p,
+15,"Lewis, Ind.",0,IN,C,7.12a,,,,2.01p,
+20,"Coalmont, Ind.",0,IN,C,7.22a,,,,1.52p,
+23,"Jasonville, Ind.",0,IN,C,7.30a,,,,1.46p,
+24,"Latta, Ind.",0,IN,C,7.33a,,,,f1.42p,
+26,"Midland, Ind.",0,IN,C,f7.37a,,,,f1.38p,
+28,"Vicksburg, Ind.",0,IN,C,f7.41a,,,,f1.33p,
+32,"Linton, Ind.",1,IN,C,7.57a,,,,1.23p,
+35,"Sponsler, Ind.",0,IN,C,8.03a,,,,1.15p,
+38,"Beehunter, Ind.",0,IN,C,f8.09a,,,,f1.08p,
+40,"Ilene, Ind.",0,IN,C,f8.11a,,,,f1.06p,
+44,"Elnora, Ind.",0,IN,C,8.20a,,,,12.59p,
+50,"Odon, Ind.",0,IN,C,8.35a,,,,12.47p,
+56,"Crane, Ind.",0,IN,C,8.50a,,,,12.36p,
+60,"Blankenship, Ind.",0,IN,C,f8.57a,,,,f12.12p,
+64,"Indian Springs, Ind.",0,IN,C,9.07a,,,,12.10p,
+65,"Cale, Ind.",0,IN,C,f9.09a,,,,f12.08p,
+68,"Mt. Olive, Ind.",0,IN,C,f9.17a,,,,f11.59a,
+72,"Williams, Ind.",0,IN,C,9.25a,,,,11.52a,
+77,"Coxton, Ind.",0,IN,C,f9.37a,,,,f11.41a,
+82,"Bedford, Ind.",1,IN,C,ar 10.00a,lv 7.30a,lv 7.30a,ar 3.00p,lv 11.30a,ar 5.30p
+90,"Heltonville, Ind.",0,IN,C,,f7.50a,f7.50a,f2.25p,,f5.00p
+95,"Zelma, Ind.",0,IN,C,,f8.05a,f8.05a,f2.15p,,f4.45p
+97,"Norman, Ind.",0,IN,C,,f8.10a,f8.10a,f2.05p,,f4.40p
+101,"Kurtz, Ind.",0,IN,C,,f8.25a,f8.25a,f1.55p,,f4.25p
+105,"Freetown, Ind.",0,IN,C,,f8.40a,f8.40a,f1.45p,,f4.10p
+110,"Surprise, Ind.",0,IN,C,,f8.55a,f8.55a,f1.35p,,f3.55p
+115,"Cortland, Ind.",0,IN,C,,f9.10a,f9.10a,f1.25p,,f3.40p
+120,"Seymour, Ind.",1,IN,C,,ar 10.50a,ar 9.30a,lv 1.00p,,lv 3.20p

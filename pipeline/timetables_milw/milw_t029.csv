@@ -1,0 +1,20 @@
+# Milwaukee Road, Table 29, St. Maries - Bovill - Elk River (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t029.png). NOT BUILT YET.
+# PACIFIC TIME (P. T.). Miles from St. Maries. Mixed Nos. 103 / 102, dagger (daily except Sunday).
+# Bovill - Neva (61) - Jersey (70) - Elk River (72): rows printed with no trains: not entered. f stops on signal.
+#train col=No103 num=103 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 103, daily except Sunday: St. Maries 9.30 a.m. to Bovill 1.05 p.m. (Official Guide, May 1948, Table 29, February 22, 1948)."
+#train col=No102 num=102 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 102, daily except Sunday: Bovill 1.15 p.m. to St. Maries 4.15 p.m. (Official Guide, May 1948, Table 29, February 22, 1948)."
+mile,station,principal,prov,tz,No103,No102
+0,"St. Maries, Idaho",1,ID,P,lv 9.30a,ar 4.15p
+9,"Lotus, Idaho",0,ID,P,f10.00a,f3.41p
+11,"Alder Creek, Idaho",0,ID,P,f10.10a,f3.35p
+14,"Rover, Idaho",0,ID,P,f10.25a,f3.25p
+20,"Mashburn, Idaho",0,ID,P,f10.50a,f3.05p
+23,"Santa, Idaho",0,ID,P,f11.05a,f2.53p
+25,"Tyson Creek, Idaho",0,ID,P,f11.12a,f2.46p
+27,"Fernwood, Idaho",0,ID,P,11.20a,f2.39p
+31,"Emerald Creek, Idaho",0,ID,P,f11.35a,f2.23p
+37,"Clarkia, Idaho",0,ID,P,12.10p,2.05p
+45,"Sherwin, Idaho",0,ID,P,f12.40p,f1.40p
+50,"Purdue, Idaho",0,ID,P,f12.58p,f1.20p
+52,"Bovill, Idaho",1,ID,P,ar 1.05p,lv 1.15p

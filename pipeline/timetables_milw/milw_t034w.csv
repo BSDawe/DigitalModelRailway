@@ -1,0 +1,13 @@
+# Milwaukee Road, Table 34, Cedar Rapids - Monticello - Calmar (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t034.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from Cedar Rapids. Nos. 94 and 93 mixed (Mix.); Nos. 24 and 23 motor (filled
+# square); all dagger (daily except Sunday). Entered as milw_t034 (Cedar Rapids - Calmar) and milw_t034w (Junction Switch - Sand Springs - Worthington).
+# No. 94 leaves Marion dagger 6.20, arr. Junction Switch 9.20, lve. dagger 9.25 for Worthington (arr. 9.55), back from Worthington dagger 10.05 (printed in the No. 93 column, read up:
+# Sand Springs f10.25, Junction Switch 10.35) and on to Hopkinton 11.10 a.m. and Calmar 4.40 p.m.: entered as one trip with Junction Switch ar 9.20 / lv 10.35 and the Worthington
+# trip in milw_t034w (a reading of the table, not printed as such). No. 93 Calmar dagger 6.00 a.m. - Marion 2.15 p.m. (ends at Marion). Marion prints lve. / arr. f stops on signal.
+#train col=No94w num=94 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 94, daily except Sunday: Junction Switch 9.25 a.m. to Worthington 9.55 a.m. (Official Guide, May 1948, Table 34, February 22, 1948)." links="part of 94 (Junction Switch, milw_t034)"
+#train col=No94r num=94 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 94, daily except Sunday: Worthington 10.05 a.m. to Junction Switch 10.35 a.m. (Official Guide, May 1948, Table 34, February 22, 1948)." links="part of 94 (Junction Switch, milw_t034)"
+mile,station,principal,prov,tz,No94w,No94r
+41,"Junction Switch, Iowa",0,IA,C,lv 9.25a,ar 10.35a
+44,"Sand Springs, Iowa",0,IA,C,f9.35a,f10.25a
+51,"Worthington, Iowa",0,IA,C,ar 9.55a,lv 10.05a

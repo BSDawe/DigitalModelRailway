@@ -82,3 +82,76 @@ head = ['Milwaukee Road, Table 16, Chicago - Fox Lake - Walworth - Janesville - 
  'Libertyville 8.15, 4 miles away).',
  'Janesville prints arr. / lve. rows: one row.']
 write('milw_t016.csv', head, ST, T)
+# ---- Table 24 (April 25, 1948) prints the Chicago - Rondout part of these trains with all the intermediate stations: widen the station list and add them.
+NEW = ['6 Healy', '8 Grayland', '9 Mayfair', '10 Forest Glen', '11 Edgebrook', '14 Morton Grove', '16 Golf', '18 Glenview', '20 Techny', '21 Northbrook']
+ST2 = ST[:2] + [(m, f'{n}, Ill.', 0, 'IL', 'C') for m, n in (x.split(' ', 1) for x in NEW)] + [('24',) + ST[2][1:], ('28', 'West Lake Forest, Ill.', 0, 'IL', 'C')] + ST[3:]
+remap = lambda i: i if i < 2 else 12 if i == 2 else i + 11
+def ap(v, h):
+    out = []; 
+    for x in v.split(','):
+        out.append(x if x[-1] in 'ap' else x + h)
+    return out
+OV = {  # col: (half, {new index: time}) from Table 24
+ 'No137': {2:'2.19p',3:'2.22p',4:'2.24p',5:'2.27p',6:'2.29p',7:'2.35p',8:'2.39p',9:'2.45p',10:'2.50p',11:'2.55p',13:'f3.07p'},
+ 'No143': {2:'4.03p'}, 'No139': {2:'4.30p',9:'4.44p',11:'4.53p',13:'5.05p'},
+ 'No141': {2:'4.57p',9:'5.11p',10:'f5.15p',11:'5.20p',13:'u5.30p'},
+ 'No131': dict(zip([2,3,4,5,6,7,8,9,10,11,13], ap('5.59,6.02,6.04,6.07,6.10,6.16,6.20,6.24,6.29,6.32,6.43', 'p'))),
+ 'No151': dict(zip([2,3,4,5,6,7,8,9,10,11,13], ap('8.34,8.37,8.39,8.42,8.45,8.51,8.55,8.59,9.04,9.07,u9.18', 'p'))),
+ 'No147': dict(zip([2,3,4,5,6,7,8,9,10,11,13], ap('10.54,10.57,10.59,11.02,11.05,11.11,f11.15,11.18,11.24,11.27,f11.38', 'p'))),
+ 'No145': dict(zip([2,3,4,5,6,7,8,9,10,11,13], ap('11.30a,11.34a,11.38a,11.41a,11.44a,11.49a,11.53a,11.56a,11.59a,12.03p,f12.14p', ''))),
+ 'No135': dict(zip([2,3,4,5,6,7,8,9,10,11,13], ap('6.33,6.36,6.38,6.41,6.46,6.51,6.55,7.07,7.14,7.19,f7.36', 'a'))),
+ 'No130': dict(zip([14,13,11,10,9,8,7,6,5,4,3,2], ap('4.46,4.50,4.59,5.01,5.05,5.07,5.10,5.14,5.16,5.18,5.21,5.25', 'a'))),
+ 'No134': dict(zip([13,11,8,5,4,3,2], ap('6.10,6.20,6.26,6.34,6.39,6.43,6.47', 'a'))),
+ 'No138': {13:'6.49a',9:'7.04a',2:'7.21a'}, 'No146': {2:'7.29a'},
+ 'No140': dict(zip([14,13,11,10,9,8,7,6,5,4,3,2], ap('7.35,7.40,7.52,7.54,8.00,f8.03,8.07,8.12,8.15,8.18,8.20,8.24', 'a'))),
+ 'No152': dict(zip([13,11,10,9,8,7,6,5,4,3,2], ap('f2.24,2.37,2.39,2.44,2.47,2.54,3.00,3.04,3.06,3.10,3.14', 'p'))),
+}
+UPN = {'AddU1': ('132', 'ex Sun', 'a', '4.40', '5.14,5.21,5.28,5.32,5.34,5.39,f5.42,5.46,5.51,5.54,5.58,6.01,6.05,6.11,6.21'),
+       'AddU2': ('142', 'Sun', 'a', '5.35', '6.05,6.10,6.15,6.19,f6.21,6.25,6.28,6.32,6.37,6.40,6.43,6.45,6.49,6.55,7.05'),
+       'AddU3': ('144', 'daily', 'a', '10.35', '11.08,f11.13,11.19,11.24,11.26,11.31,11.34,11.39,11.44,11.47,11.50,11.53,11.59,12.05p,12.15p'),
+       'AddU6': ('154', 'Sun', 'p', '4.20', '4.52,f4.58,5.05,5.10,5.13,5.19,5.22,5.25,5.30,5.33,5.36,5.40,5.43,5.50,6.00')}
+DNN = {'Add3': ('155', 'ex Sat Sun', 'p', '3.51,3.59,4.05', '5.06'), 'Add4': ('153', 'Sun', 'p', '4.17,4.25,4.32,4.35,4.37,4.40,4.43,4.49,u4.53,4.56,u5.01,5.04,5.09,u5.14,5.20', '5.55')}
+T2 = []
+q = lambda d: f'"{d}"' if (' ' in d or ',' in d) else d
+for t in T:
+    L = [''] * len(ST2)
+    for i, c in enumerate(t['cells']):
+        if c: L[remap(i)] = c
+    col = t['col']
+    if col in OV:
+        for k, v in OV[col].items(): L[k] = v
+    if col in UPN:
+        num, d, h, fl, s = UPN[col]; vals = ap(s, h); L = [''] * len(ST2)
+        L[remap(9)] = 'lv ' + fl + h
+        for k, v in zip(range(14, -1, -1), vals): L[k] = v
+        L[0] = 'ar ' + L[0]
+        t = dict(t, col='No' + num, num=num, days=q(DSTR[d]), note=f'Milwaukee Road No. {num}, {DAYS[d]}: Fox Lake {fmt(fl + h)} to Chicago {fmt(vals[-1])} ({SRC}; the stops from Table 24, April 25, 1948).')
+    if col in DNN:
+        num, d, h, s, fx = DNN[col]; vals = ap(s, h); L = [''] * len(ST2)
+        for k, v in enumerate(vals): L[k] = v
+        L[0] = 'lv ' + L[0]; L[remap(9)] = 'ar ' + fx + h
+        t = dict(t, col='No' + num, num=num, days=q(DSTR[d]), note=f'Milwaukee Road No. {num}, {DAYS[d]}: Chicago {fmt(vals[0])} to Fox Lake {fmt(fx + h)} ({SRC}; the stops from Table 24, April 25, 1948).')
+    if col == 'Add2': L[14] = '1.16p'
+    if col == 'AddU4' or col == 'AddU5':
+        L[13] = '2.40p' if col == 'AddU4' else '2.45p'
+    if col == 'No158':   # Table 24: No. 156 dagger Rondout 8.16 - Chicago 9.20 p.m.; No. 158 section sign Rondout 8.20 - Chicago 9.35 p.m.
+        L = [''] * len(ST2)
+        for k, v in zip(range(14, -1, -1), ap('8.16,f8.21,8.27,8.31,f8.33,8.37,8.40,8.44,8.49,8.52,8.55,8.58,9.03,9.10,9.20', 'p')): L[k] = v
+        for i in range(4, 10): L[remap(i)] = t['cells'][i]
+        L[remap(9)] = 'lv ' + t['cells'][9].replace('lv ', ''); L[0] = 'ar ' + L[0]
+        T2.append(dict(t, col='No156', num='156', days='"ex Sun"', cells=L, note=f'Milwaukee Road No. 156, daily except Sunday: Fox Lake 7.42 p.m. to Chicago 9.20 p.m. ({SRC}; Table 24, April 25, 1948, for the number and the stops).'))
+        L = [''] * len(ST2)
+        for k, v in zip(range(14, -1, -1), ap('8.20,f8.25,8.32,8.37,8.39,8.45,8.48,8.54,8.59,9.04,9.09,9.12,9.17,9.25,9.35', 'p')): L[k] = v
+        for i in range(4, 10): L[remap(i)] = t['cells'][i]
+        t = dict(t, col='No158', num='158', days='Sun', note=f'Milwaukee Road No. 158, Sunday only: Walworth 7.00 p.m. to Chicago 9.35 p.m. ({SRC}; Table 24, April 25, 1948, for the Rondout - Chicago times).', links='same 156 (Walworth - Fox Lake, Sundays)')
+        T2.append(dict(t, cells=L)); continue
+    if col == 'No156':
+        t = dict(t, links='same 158 at Fox Lake (Sundays)')
+    T2.append(dict(t, cells=L))
+for t in T2:
+    if t['col'] == 'No156' and 'Walworth' in t['note']: t['col'] = 'No156w'
+write('milw_t016.csv', head + ['Stations widened to Table 24\'s Chicago - Rondout list (Healy ... Northbrook, West Lake Forest; Deerfield 24 miles as in Table 24, 23 in Table 16), with the stops',
+ 'from Table 24 (April 25, 1948). Table 24 numbers the additional Fox Lake trains: No. 155 (b 3.51 p.m.), No. 153 (section sign 4.17 p.m.), up No. 132 (dagger 4.40 a.m.), No. 142',
+ '(section sign 5.35 a.m.), No. 144 (* 10.35 a.m.), No. 154 (section sign 4.20 p.m.); and splits column 156-158: No. 156 dagger Fox Lake 7.42 - Rondout 8.16 - Chicago 9.20 p.m.,',
+ 'No. 158 section sign (from Walworth 7.00) Rondout 8.20 - Chicago 9.35 p.m. (the Sunday Walworth - Fox Lake trip is No156w). No. 136: its Table 24 column is under the gutter: Table 16',
+ 'stops only.'], ST2, T2)

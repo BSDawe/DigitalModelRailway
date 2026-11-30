@@ -1,0 +1,11 @@
+# Milwaukee Road, Table 35a, Oxford Junction - Monticello (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t035.png). NOT BUILT YET.
+# CENTRAL TIME. Mixed service (small square), dagger.
+#train col=No190 num=190 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 190, daily except Sunday: Oxford Junction 8.00 a.m. to Monticello 9.15 a.m. (Official Guide, May 1948, Table 35a, February 22, 1948)."
+#train col=No197 num=197 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 197, daily except Sunday: Monticello 12.30 p.m. to Oxford Junction 1.40 p.m. (Official Guide, May 1948, Table 35a, February 22, 1948)."
+mile,station,principal,prov,tz,No190,No197
+0,"Oxford Junction, Iowa",1,IA,C,lv 8.00a,ar 1.40p
+6,"Wyoming, Iowa",0,IA,C,8.25a,1.20p
+13,"Center Junction, Iowa",0,IA,C,f8.40a,f1.00p
+17,"Scotch Grove, Iowa",0,IA,C,8.55a,12.45p
+23,"Monticello, Iowa",1,IA,C,ar 9.15a,lv 12.30p

@@ -1,0 +1,37 @@
+# Milwaukee Road, Table 34, Cedar Rapids - Monticello - Calmar (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t034.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from Cedar Rapids. Nos. 94 and 93 mixed (Mix.); Nos. 24 and 23 motor (filled
+# square); all dagger (daily except Sunday). Entered as milw_t034 (Cedar Rapids - Calmar) and milw_t034w (Junction Switch - Sand Springs - Worthington).
+# No. 94 leaves Marion dagger 6.20, arr. Junction Switch 9.20, lve. dagger 9.25 for Worthington (arr. 9.55), back from Worthington dagger 10.05 (printed in the No. 93 column, read up:
+# Sand Springs f10.25, Junction Switch 10.35) and on to Hopkinton 11.10 a.m. and Calmar 4.40 p.m.: entered as one trip with Junction Switch ar 9.20 / lv 10.35 and the Worthington
+# trip in milw_t034w (a reading of the table, not printed as such). No. 93 Calmar dagger 6.00 a.m. - Marion 2.15 p.m. (ends at Marion). Marion prints lve. / arr. f stops on signal.
+#train col=No94 num=94 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 94, daily except Sunday: Marion 6.20 a.m. to Calmar 4.40 p.m. (Official Guide, May 1948, Table 34, February 22, 1948)." links="out and back to Worthington from Junction Switch (milw_t034w)"
+#train col=No24 num=24 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 24, daily except Sunday: Cedar Rapids 6.30 a.m. to Calmar 12.05 p.m. (Official Guide, May 1948, Table 34, February 22, 1948)."
+#train col=No93 num=93 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 93, daily except Sunday: Calmar 6.00 a.m. to Marion 2.15 p.m. (Official Guide, May 1948, Table 34, February 22, 1948)."
+#train col=No23 num=23 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 23, daily except Sunday: Calmar 1.55 p.m. to Cedar Rapids 6.55 p.m. (Official Guide, May 1948, Table 34, February 22, 1948)."
+mile,station,principal,prov,tz,No94,No24,No93,No23
+0,"Cedar Rapids, Iowa",1,IA,C,,lv 6.30a,,ar 6.55p
+6,"Marion, Iowa",1,IA,C,lv 6.20a,7.00a,ar 2.15p,6.38p
+14,"Paralta, Iowa",0,IA,C,f6.35a,f7.13a,f2.00p,6.17p
+17,"Springville, Iowa",0,IA,C,7.05a,7.20a,f1.50p,6.09p
+20,"Viola, Iowa",0,IA,C,f7.15a,7.29a,f1.35p,6.01p
+23,"Stone City, Iowa",0,IA,C,f7.25a,7.36a,f1.20p,5.55p
+27,"Anamosa, Iowa",1,IA,C,7.58a,7.48a,1.05p,5.47p
+34,"Langworthy, Iowa",0,IA,C,f8.15a,8.03a,f12.35p,5.32p
+38,"Monticello, Iowa",1,IA,C,9.05a,8.20a,12.20p,5.25p
+41,"Junction Switch, Iowa",0,IA,C,ar 9.20a / lv 10.35a,,,
+46,"Hopkinton, Iowa",0,IA,C,11.10a,8.37a,11.10a,5.06p
+54,"Delhi, Iowa",0,IA,C,11.35a,8.56a,10.40a,4.49p
+58,"Delaware, Iowa",0,IA,C,f11.50a,9.06a,f10.25a,4.40p
+63,"Oneida, Iowa",0,IA,C,12.05p,9.15a,10.10a,4.30p
+66,"Greeley, Iowa",0,IA,C,12.30p,9.22a,9.55a,4.23p
+71,"Edgewood, Iowa",0,IA,C,12.55p,9.35a,9.35a,4.12p
+79,"Strawberry Point, Iowa",0,IA,C,1.25p,9.53a,9.05a,3.59p
+87,"Arlington, Iowa",0,IA,C,1.50p,10.11a,8.35a,3.38p
+97,"Fayette, Iowa",0,IA,C,2.20p,10.31a,8.05a,3.18p
+107,"Donnan, Iowa",0,IA,C,f2.35p,10.47a,f7.35a,3.04p
+109,"Hawkeye, Iowa",0,IA,C,2.53p,10.59a,7.20a,2.53p
+118,"Waucoma, Iowa",0,IA,C,3.45p,11.21a,6.50a,2.32p
+123,"Jackson Junction, Iowa",0,IA,C,4.05p,11.33a,6.35a,2.22p
+128,"Fort Atkinson, Iowa",0,IA,C,,11.45a,,2.06p
+134,"Calmar, Iowa",1,IA,C,ar 4.40p,ar 12.05p,lv 6.00a,lv 1.55p

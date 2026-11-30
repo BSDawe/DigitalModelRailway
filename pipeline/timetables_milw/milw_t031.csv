@@ -1,0 +1,10 @@
+# Milwaukee Road, Table 31, De Witt - Delmar - Maquoketa (Official Guide, May 1948, page 993; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private repo,
+# scans/og1948_milw/milw_t031.png). NOT BUILT YET.
+# CENTRAL TIME. Miles from De Witt. Mixed service (small square), dagger. Delmar prints arr. / lve. rows: one row.
+#train col=No272 num=272 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 272, daily except Sunday: De Witt 11.00 a.m. to Maquoketa 1.00 p.m. (Official Guide, May 1948, Table 31, February 22, 1948)."
+#train col=No261 num=261 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 261, daily except Sunday: Maquoketa 9.10 a.m. to De Witt 10.40 a.m. (Official Guide, May 1948, Table 31, February 22, 1948)."
+mile,station,principal,prov,tz,No272,No261
+0,"De Witt, Iowa",1,IA,C,lv 11.00a,ar 10.40a
+7,"Welton, Iowa",0,IA,C,11.25a,10.10a
+14,"Delmar, Iowa",1,IA,C,ar 11.50a / lv 12.40p,ar 9.30a / lv 9.50a
+20,"Maquoketa, Iowa",1,IA,C,ar 1.00p,lv 9.10a

@@ -3,7 +3,7 @@
 # Entered as two files: milw_t013 (Milwaukee - Waukesha - Milton - Janesville) and milw_t013m (Madison - Prairie du Chien - Marquette). Not entered: the Chicago - Milwaukee rows
 # (Nos. 3 ... 58; their Chicago - Milwaukee trains, e.g. No. 23 Chicago *3.45 - Milwaukee 5.10 p.m., No. 7 *6.20 - 7.40, No. 19 section sign 5.15 - 6.35, Nos. 101 1.00 - 2.15,
 # No. 55 *1.30 - 3.05 a.m.; up No. 28 Milwaukee *12.01 - Chicago 1.21, No. 46 *4.00 - 5.20, No. 14 *8.05 - 9.40, No. 58 *9.00 / section 9.00 - 10.30 p.m., are in Table 1 or
-# milw_t017c, Table 17); the Janesville - Madison rows (Table 16 has every train with all its stops); the columns marked "Via Watertown, See Table 17".
+# Table 24); the Janesville - Madison rows (Table 16 has every train with all its stops); the columns marked "Via Watertown, See Table 17".
 # This file: Milwaukee - Janesville (Madison Division). Milton prints arr. / lve. rows (same times): one row. The Milton Jn. row (no mileage printed; No. 20 "f" with
 # no time) is not entered. Brookfield 6.15 (No. 23) has a square: "Will wait for passengers from Train 23" (legend). f stops on signal.
 #train col=No21 num=21 dir=down days=daily kind=passenger note="Milwaukee Road No. 21, daily: Milwaukee 8.20 a.m. to Janesville 10.30 a.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="joins 117 at Janesville (to Mineral Point, Table 19, column 117-21)"

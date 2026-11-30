@@ -15,6 +15,11 @@
 # 6.55: stops daily except Sunday and holidays), filled square (No. 158 Rondout 8.16: flag stop week-days, regular stop Sunday; as printed, a minute after
 # Libertyville 8.15, 4 miles away).
 # Janesville prints arr. / lve. rows: one row.
+# Stations widened to Table 24's Chicago - Rondout list (Healy ... Northbrook, West Lake Forest; Deerfield 24 miles as in Table 24, 23 in Table 16), with the stops
+# from Table 24 (April 25, 1948). Table 24 numbers the additional Fox Lake trains: No. 155 (b 3.51 p.m.), No. 153 (section sign 4.17 p.m.), up No. 132 (dagger 4.40 a.m.), No. 142
+# (section sign 5.35 a.m.), No. 144 (* 10.35 a.m.), No. 154 (section sign 4.20 p.m.); and splits column 156-158: No. 156 dagger Fox Lake 7.42 - Rondout 8.16 - Chicago 9.20 p.m.,
+# No. 158 section sign (from Walworth 7.00) Rondout 8.20 - Chicago 9.35 p.m. (the Sunday Walworth - Fox Lake trip is No156w). No. 136: its Table 24 column is under the gutter: Table 16
+# stops only.
 #train col=No147 num=147 dir=down days=daily kind=passenger note="Milwaukee Road No. 147, daily: Chicago 10.40 p.m. to Fox Lake 12.20 a.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=No151 num=151 dir=down days=daily kind=passenger note="Milwaukee Road No. 151, daily: Chicago 8.20 p.m. to Fox Lake 10.00 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=No131 num=131 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 131, daily except Sunday: Chicago 5.45 p.m. to Fox Lake 7.32 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
@@ -37,44 +42,56 @@
 #train col=No146 num=146 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 146, daily except Sunday: Walworth 6.05 a.m. to Chicago 7.45 a.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=No140 num=140 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 140, daily except Sunday: Fox Lake 7.02 a.m. to Chicago 8.40 a.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=No152 num=152 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 152, daily except Saturday and Sunday: Fox Lake 1.45 p.m. to Chicago 3.30 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=No156 num=156 dir=up days=Sun kind=passenger note="Milwaukee Road No. 156, Sunday only: Walworth 7.00 p.m. to Fox Lake 7.42 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="same 158 at Fox Lake (column 156-158)"
-#train col=No158 num=158 dir=up days=daily kind=passenger note="Milwaukee Road No. 158, daily: Fox Lake 7.42 p.m. to Chicago 9.20 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="same 156 at Fox Lake (Sundays)"
+#train col=No156w num=156 dir=up days=Sun kind=passenger note="Milwaukee Road No. 156, Sunday only: Walworth 7.00 p.m. to Fox Lake 7.42 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="same 158 at Fox Lake (Sundays)"
+#train col=No156 num=156 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 156, daily except Sunday: Fox Lake 7.42 p.m. to Chicago 9.20 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; Table 24, April 25, 1948, for the number and the stops)." links="same 156 at Fox Lake (Sundays)"
+#train col=No158 num=158 dir=up days=Sun kind=passenger note="Milwaukee Road No. 158, Sunday only: Walworth 7.00 p.m. to Chicago 9.35 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; Table 24, April 25, 1948, for the Rondout - Chicago times)." links="same 156 (Walworth - Fox Lake, Sundays)"
 #train col=No22 num=22 dir=up days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 22 (The Sioux), daily: Madison 5.26 a.m. to Chicago 8.50 a.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="from Marquette (Table 13)"
 #train col=No20 num=20 dir=up days=daily kind=passenger name="The Varsity" note="Milwaukee Road No. 20 (The Varsity), daily: Madison 8.00 a.m. to Chicago 10.50 a.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="connection to 20 (Janesville *9.05 - Milwaukee, Table 13)"
 #train col=No118 num=118 dir=up days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 118 (The Marquette), daily: Madison 4.55 p.m. to Chicago 7.50 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)." links="from Marquette (Table 13); has section 118 to Milwaukee at Janesville (lv. *5.58, Table 13)"
 #train col=No26 num=26 dir=up days=daily kind=motor note="Milwaukee Road No. 26, daily: Madison 5.25 p.m. to Janesville 6.30 p.m. (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=Add1 num=additional dir=down days=Sun kind=passenger note="Milwaukee Road No. additional, Sunday only: Chicago 7.53 a.m. to Fox Lake 8.53 a.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=Add2 num=additional dir=down days=Sat kind=passenger note="Milwaukee Road No. additional, Saturday only: Chicago 12.13 p.m. to Fox Lake 2.00 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=Add3 num=additional dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. additional, daily except Saturday and Sunday: Chicago 3.51 p.m. to Fox Lake 5.06 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=Add4 num=additional dir=down days=Sun kind=passenger note="Milwaukee Road No. additional, Sunday only: Chicago 4.17 p.m. to Fox Lake 5.55 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=AddU1 num=additional dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. additional, daily except Sunday: Fox Lake 4.40 a.m. to Chicago 6.21 a.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=AddU2 num=additional dir=up days=Sun kind=passenger note="Milwaukee Road No. additional, Sunday only: Fox Lake 5.35 a.m. to Chicago 7.05 a.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=AddU3 num=additional dir=up days=daily kind=passenger note="Milwaukee Road No. additional, daily: Fox Lake 10.35 a.m. to Chicago 12.15 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
+#train col=No155 num=155 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Milwaukee Road No. 155, daily except Saturday and Sunday: Chicago 3.51 p.m. to Fox Lake 5.06 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
+#train col=No153 num=153 dir=down days=Sun kind=passenger note="Milwaukee Road No. 153, Sunday only: Chicago 4.17 p.m. to Fox Lake 5.55 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
+#train col=No132 num=132 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 132, daily except Sunday: Fox Lake 4.40 a.m. to Chicago 6.21 a.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
+#train col=No142 num=142 dir=up days=Sun kind=passenger note="Milwaukee Road No. 142, Sunday only: Fox Lake 5.35 a.m. to Chicago 7.05 a.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
+#train col=No144 num=144 dir=up days=daily kind=passenger note="Milwaukee Road No. 144, daily: Fox Lake 10.35 a.m. to Chicago 12.15 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
 #train col=AddU4 num=additional dir=up days=Sun kind=passenger note="Milwaukee Road No. additional, Sunday only: Fox Lake 2.05 p.m. to Chicago 3.35 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
 #train col=AddU5 num=additional dir=up days=Sat kind=passenger note="Milwaukee Road No. additional, Saturday only: Fox Lake 2.05 p.m. to Chicago 3.50 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-#train col=AddU6 num=additional dir=up days=Sun kind=passenger note="Milwaukee Road No. additional, Sunday only: Fox Lake 4.20 p.m. to Chicago 6.00 p.m. (an additional train printed under the table, no number) (Official Guide, May 1948, Table 16, April 25, 1948)."
-mile,station,principal,prov,tz,No147,No151,No131,No141,No139,No143,No159,No137,No145,No135,No113,No3,No11,No117,No33,No130,No134,No136,No138,No146,No140,No152,No156,No158,No22,No20,No118,No26,Add1,Add2,Add3,Add4,AddU1,AddU2,AddU3,AddU4,AddU5,AddU6
-0,"Chicago, Ill.",1,IL,C,lv 10.40p,lv 8.20p,lv 5.45p,lv 4.42p,lv 4.15p,lv 3.48p,lv 3.00p,lv 2.05p,lv 11.15a,lv 6.20a,,lv 10.30p,lv 6.45p,lv 9.20a,,ar 5.42a,ar 7.05a,ar 7.14a,ar 7.38a,ar 7.45a,ar 8.40a,ar 3.30p,,ar 9.20p,ar 8.50a,ar 10.50a,ar 7.50p,,lv 7.53a,lv 12.13p,lv 3.51p,lv 4.17p,ar 6.21a,ar 7.05a,ar 12.15p,ar 3.35p,ar 3.50p,ar 6.00p
-3,"Western Avenue, Ill.",0,IL,C,10.48p,8.28p,5.53p,4.50p,4.23p,3.56p,3.08p,2.13p,11.23a,6.28a,,,,,,5.32a,6.55a,7.04a,7.28a,7.35a,8.30a,3.20p,,9.10p,8.40a,,,,,,,,,,,,,
-23,"Deerfield, Ill.",0,IL,C,11.32p,9.12p,6.37p,5.24p,4.59p,,,3.02p,12.08p,7.28a,,,,,,4.55a,,6.24a,,7.11a,7.46a,2.30p,,8.27p,t8.14a,,,,,,,,,,,,,
-32,"Rondout, Ill.",0,IL,C,f11.45p,,6.50p,,o5.12p,,,3.15p,f12.20p,7.43a,,,,,,f4.46a,o6.04a,,,,f7.35a,f2.18p,,8.16p,,,,,,,,,,,,,,
-36,"Libertyville, Ill.",0,IL,C,11.53p,9.30p,6.55p,5.41p,5.18p,,3.45p,3.21p,12.26p,7.59a,,,,,,4.39a,,6.10a,6.38a,,7.30a,2.12p,,8.15p,,,,,,,,,,,,,,
-41,"Gray's Lake, Ill.",0,IL,C,12.01a,9.38p,7.03p,5.48p,5.26p,,3.53p,3.29p,12.33p,8.10a,,,,,,4.32a,5.51a,,6.30a,,7.22a,2.03p,,8.05p,,,,,,,,,,,,,,
-44,"Round Lake, Ill.",0,IL,C,12.06a,9.43p,7.12p,5.54p,5.32p,4.42p,3.59p,3.35p,12.38p,8.18a,,,,,,4.28a,,5.57a,,6.45a,7.16a,1.58p,,8.00p,,,,,,,,,,,,,,
-46,"Long Lake, Ill.",0,IL,C,12.10a,9.48p,7.20p,f6.00p,5.37p,,4.04p,3.41p,12.42p,f8.24a,,,,,,f4.24a,5.40a,,6.22a,,7.11a,1.54p,,7.55p,,,,,,,,,,,,,,
-48,"Ingleside, Ill.",0,IL,C,12.15a,9.53p,7.26p,6.06p,5.44p,,4.11p,3.48p,12.48p,8.33a,,,,,,4.20a,5.34a,,6.19a,,7.05a,1.49p,,7.50p,,,,,,,,,,,,,,
-50,"Fox Lake, Ill.",1,IL,C,ar 12.20a,ar 10.00p,ar 7.32p,ar 6.12p,ar 5.53p,4.50p,4.17p,ar 3.55p,ar 12.58p,ar 8.45a,lv 12.58p,,,10.20a,,lv 4.17a,lv 5.30a,lv 5.48a,lv 6.15a,6.37a,lv 7.02a,lv 1.45p,ar 7.42p,lv 7.42p,e7.42a,9.54a,6.55p,,ar 8.53a,ar 2.00p,ar 5.06p,ar 5.55p,lv 4.40a,lv 5.35a,lv 10.35a,lv 2.05p,lv 2.05p,lv 4.20p
-54,"Spring Grove, Ill.",0,IL,C,,,,,,f4.55p,f4.22p,,,,1.04p,,,,,,,,,f6.32a,,,7.28p,,,,,,,,,,,,,,,
-56,"Solon Mills, Ill.",0,IL,C,,,,,,f4.58p,f4.25p,,,,f1.08p,,,,,,,,,f6.28a,,,f7.24p,,,,,,,,,,,,,,,
-68,"Zenda, Wis.",0,WI,C,,,,,,f5.12p,f4.39p,,,,f1.29p,,,,,,,,,f6.14a,,,f7.10p,,,,,,,,,,,,,,,
-74,"Walworth, Wis.",1,WI,C,,,,,,ar 5.23p,ar 4.50p,,,,ar 1.40p,11.56p,8.11p,10.50a,,,,,,lv 6.05a,,,lv 7.00p,,7.09a,9.23a,6.26p,,,,,,,,,,,
-82,"Bardwell, Wis.",0,WI,C,,,,,,,,,,,,,,g11.00a,,,,,,,,,,,,,,,,,,,,,,,,
-89,"Avalon, Wis.",0,WI,C,,,,,,,,,,,,,,f11.10a,,,,,,,,,,,,,,,,,,,,,,,,
-99,"Janesville, Wis.",1,WI,C,,,,,,,,,,,,ar 12.28a / lv 12.32a,ar 8.45p / lv 8.49p,ar 11.25a / lv 11.29a,lv 8.20a,,,,,,,,,,ar 6.31a / lv 6.36a,ar 8.53a / lv 8.55a,ar 5.53p / lv 5.57p,ar 6.30p,,,,,,,,,,
-107,"Milton Junction, Wis.",0,WI,C,,,,,,,,,,,,,f9.01p,,8.40a,,,,,,,,,,,f8.40a,,6.11p,,,,,,,,,,
-115,"Edgerton, Wis.",0,WI,C,,,,,,,,,,,,u12.53a,9.13p,11.51a,8.51a,,,,,,,,,,6.02a,8.30a,5.29p,6.00p,,,,,,,,,,
-124,"Stoughton, Wis.",0,WI,C,,,,,,,,,,,,a1.04a,9.28p,12.04p,9.04a,,,,,,,,,,5.49a,8.17a,5.15p,5.49p,,,,,,,,,,
-127,"Lake Kegonsa, Wis.",0,WI,C,,,,,,,,,,,,,,,f9.08a,,,,,,,,,,,,,,,,,,,,,,,
-133,"McFarland, Wis.",0,WI,C,,,,,,,,,,,,,u9.38p,,9.16a,,,,,,,,,,,v8.08a,,5.37p,,,,,,,,,,
-134,"Lake Waubesa, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-140,"Madison, Wis.",1,WI,C,,,,,,,,,,,,ar 1.24a,ar 9.49p,ar 12.25p,ar 9.30a,,,,,,,,,,lv 5.26a,lv 8.00a,lv 4.55p,lv 5.25p,,,,,,,,,,
+#train col=No154 num=154 dir=up days=Sun kind=passenger note="Milwaukee Road No. 154, Sunday only: Fox Lake 4.20 p.m. to Chicago 6.00 p.m. (Official Guide, May 1948, Table 16, April 25, 1948; the stops from Table 24, April 25, 1948)."
+mile,station,principal,prov,tz,No147,No151,No131,No141,No139,No143,No159,No137,No145,No135,No113,No3,No11,No117,No33,No130,No134,No136,No138,No146,No140,No152,No156w,No156,No158,No22,No20,No118,No26,Add1,Add2,No155,No153,No132,No142,No144,AddU4,AddU5,No154
+0,"Chicago, Ill.",1,IL,C,lv 10.40p,lv 8.20p,lv 5.45p,lv 4.42p,lv 4.15p,lv 3.48p,lv 3.00p,lv 2.05p,lv 11.15a,lv 6.20a,,lv 10.30p,lv 6.45p,lv 9.20a,,ar 5.42a,ar 7.05a,ar 7.14a,ar 7.38a,ar 7.45a,ar 8.40a,ar 3.30p,,ar 9.20p,9.35p,ar 8.50a,ar 10.50a,ar 7.50p,,lv 7.53a,lv 12.13p,lv 3.51p,lv 4.17p,ar 6.21a,ar 7.05a,ar 12.15p,ar 3.35p,ar 3.50p,ar 6.00p
+3,"Western Avenue, Ill.",0,IL,C,10.48p,8.28p,5.53p,4.50p,4.23p,3.56p,3.08p,2.13p,11.23a,6.28a,,,,,,5.32a,6.55a,7.04a,7.28a,7.35a,8.30a,3.20p,,9.10p,9.25p,8.40a,,,,,,3.59p,4.25p,6.11a,6.55a,12.05p,,,5.50p
+6,"Healy, Ill.",0,IL,C,10.54p,8.34p,5.59p,4.57p,4.30p,4.03p,,2.19p,11.30a,6.33a,,,,,,5.25a,6.47a,,7.21a,7.29a,8.24a,3.14p,,9.03p,9.17p,,,,,,,4.05p,4.32p,6.05a,6.49a,11.59a,,,5.43p
+8,"Grayland, Ill.",0,IL,C,10.57p,8.37p,6.02p,,,,,2.22p,11.34a,6.36a,,,,,,5.21a,6.43a,,,,8.20a,3.10p,,8.58p,9.12p,,,,,,,,4.35p,6.01a,6.45a,11.53a,,,5.40p
+9,"Mayfair, Ill.",0,IL,C,10.59p,8.39p,6.04p,,,,,2.24p,11.38a,6.38a,,,,,,5.18a,6.39a,,,,8.18a,3.06p,,8.55p,9.09p,,,,,,,,4.37p,5.58a,6.43a,11.50a,,,5.36p
+10,"Forest Glen, Ill.",0,IL,C,11.02p,8.42p,6.07p,,,,,2.27p,11.41a,6.41a,,,,,,5.16a,6.34a,,,,8.15a,3.04p,,8.52p,9.04p,,,,,,,,4.40p,5.54a,6.40a,11.47a,,,5.33p
+11,"Edgebrook, Ill.",0,IL,C,11.05p,8.45p,6.10p,,,,,2.29p,11.44a,6.46a,,,,,,5.14a,,,,,8.12a,3.00p,,8.49p,8.59p,,,,,,,,4.43p,5.51a,6.37a,11.44a,,,5.30p
+14,"Morton Grove, Ill.",0,IL,C,11.11p,8.51p,6.16p,,,,,2.35p,11.49a,6.51a,,,,,,5.10a,,,,,8.07a,2.54p,,8.44p,8.54p,,,,,,,,4.49p,5.46a,6.32a,11.39a,,,5.25p
+16,"Golf, Ill.",0,IL,C,f11.15p,8.55p,6.20p,,,,,2.39p,11.53a,6.55a,,,,,,5.07a,6.26a,,,,f8.03a,2.47p,,8.40p,8.48p,,,,,,,,u4.53p,f5.42a,6.28a,11.34a,,,5.22p
+18,"Glenview, Ill.",0,IL,C,11.18p,8.59p,6.24p,5.11p,4.44p,,,2.45p,11.56a,7.07a,,,,,,5.05a,,,7.04a,,8.00a,2.44p,,8.37p,8.45p,,,,,,,,4.56p,5.39a,6.25a,11.31a,,,5.19p
+20,"Techny, Ill.",0,IL,C,11.24p,9.04p,6.29p,f5.15p,,,,2.50p,11.59a,7.14a,,,,,,5.01a,,,,,7.54a,2.39p,,f8.33p,8.39p,,,,,,,,u5.01p,5.34a,f6.21a,11.26a,,,5.13p
+21,"Northbrook, Ill.",0,IL,C,11.27p,9.07p,6.32p,5.20p,4.53p,,,2.55p,12.03p,7.19a,,,,,,4.59a,6.20a,,,,7.52a,2.37p,,8.31p,8.37p,,,,,,,,5.04p,5.32a,6.19a,11.24a,,,5.10p
+24,"Deerfield, Ill.",0,IL,C,11.32p,9.12p,6.37p,5.24p,4.59p,,,3.02p,12.08p,7.28a,,,,,,4.55a,,6.24a,,7.11a,7.46a,2.30p,,8.27p,8.32p,t8.14a,,,,,,,5.09p,5.28a,6.15a,11.19a,,,5.05p
+28,"West Lake Forest, Ill.",0,IL,C,f11.38p,u9.18p,6.43p,u5.30p,5.05p,,,f3.07p,f12.14p,f7.36a,,,,,,4.50a,6.10a,,6.49a,,7.40a,f2.24p,,f8.21p,f8.25p,,,,,,,,u5.14p,5.21a,6.10a,f11.13a,2.40p,2.45p,f4.58p
+32,"Rondout, Ill.",0,IL,C,f11.45p,,6.50p,,o5.12p,,,3.15p,f12.20p,7.43a,,,,,,4.46a,o6.04a,,,,7.35a,f2.18p,,8.16p,8.20p,,,,,,1.16p,,5.20p,5.14a,6.05a,11.08a,,,4.52p
+36,"Libertyville, Ill.",0,IL,C,11.53p,9.30p,6.55p,5.41p,5.18p,,3.45p,3.21p,12.26p,7.59a,,,,,,4.39a,,6.10a,6.38a,,7.30a,2.12p,,8.15p,8.15p,,,,,,,,,,,,,,
+41,"Gray's Lake, Ill.",0,IL,C,12.01a,9.38p,7.03p,5.48p,5.26p,,3.53p,3.29p,12.33p,8.10a,,,,,,4.32a,5.51a,,6.30a,,7.22a,2.03p,,8.05p,8.05p,,,,,,,,,,,,,,
+44,"Round Lake, Ill.",0,IL,C,12.06a,9.43p,7.12p,5.54p,5.32p,4.42p,3.59p,3.35p,12.38p,8.18a,,,,,,4.28a,,5.57a,,6.45a,7.16a,1.58p,,8.00p,8.00p,,,,,,,,,,,,,,
+46,"Long Lake, Ill.",0,IL,C,12.10a,9.48p,7.20p,f6.00p,5.37p,,4.04p,3.41p,12.42p,f8.24a,,,,,,f4.24a,5.40a,,6.22a,,7.11a,1.54p,,7.55p,7.55p,,,,,,,,,,,,,,
+48,"Ingleside, Ill.",0,IL,C,12.15a,9.53p,7.26p,6.06p,5.44p,,4.11p,3.48p,12.48p,8.33a,,,,,,4.20a,5.34a,,6.19a,,7.05a,1.49p,,7.50p,7.50p,,,,,,,,,,,,,,
+50,"Fox Lake, Ill.",1,IL,C,ar 12.20a,ar 10.00p,ar 7.32p,ar 6.12p,ar 5.53p,4.50p,4.17p,ar 3.55p,ar 12.58p,ar 8.45a,lv 12.58p,,,10.20a,,lv 4.17a,lv 5.30a,lv 5.48a,lv 6.15a,6.37a,lv 7.02a,lv 1.45p,ar 7.42p,lv 7.42p,lv 7.42p,e7.42a,9.54a,6.55p,,ar 8.53a,ar 2.00p,ar 5.06p,ar 5.55p,lv 4.40a,lv 5.35a,lv 10.35a,lv 2.05p,lv 2.05p,lv 4.20p
+54,"Spring Grove, Ill.",0,IL,C,,,,,,f4.55p,f4.22p,,,,1.04p,,,,,,,,,f6.32a,,,7.28p,,,,,,,,,,,,,,,,
+56,"Solon Mills, Ill.",0,IL,C,,,,,,f4.58p,f4.25p,,,,f1.08p,,,,,,,,,f6.28a,,,f7.24p,,,,,,,,,,,,,,,,
+68,"Zenda, Wis.",0,WI,C,,,,,,f5.12p,f4.39p,,,,f1.29p,,,,,,,,,f6.14a,,,f7.10p,,,,,,,,,,,,,,,,
+74,"Walworth, Wis.",1,WI,C,,,,,,ar 5.23p,ar 4.50p,,,,ar 1.40p,11.56p,8.11p,10.50a,,,,,,lv 6.05a,,,lv 7.00p,,,7.09a,9.23a,6.26p,,,,,,,,,,,
+82,"Bardwell, Wis.",0,WI,C,,,,,,,,,,,,,,g11.00a,,,,,,,,,,,,,,,,,,,,,,,,,
+89,"Avalon, Wis.",0,WI,C,,,,,,,,,,,,,,f11.10a,,,,,,,,,,,,,,,,,,,,,,,,,
+99,"Janesville, Wis.",1,WI,C,,,,,,,,,,,,ar 12.28a / lv 12.32a,ar 8.45p / lv 8.49p,ar 11.25a / lv 11.29a,lv 8.20a,,,,,,,,,,,ar 6.31a / lv 6.36a,ar 8.53a / lv 8.55a,ar 5.53p / lv 5.57p,ar 6.30p,,,,,,,,,,
+107,"Milton Junction, Wis.",0,WI,C,,,,,,,,,,,,,f9.01p,,8.40a,,,,,,,,,,,,f8.40a,,6.11p,,,,,,,,,,
+115,"Edgerton, Wis.",0,WI,C,,,,,,,,,,,,u12.53a,9.13p,11.51a,8.51a,,,,,,,,,,,6.02a,8.30a,5.29p,6.00p,,,,,,,,,,
+124,"Stoughton, Wis.",0,WI,C,,,,,,,,,,,,a1.04a,9.28p,12.04p,9.04a,,,,,,,,,,,5.49a,8.17a,5.15p,5.49p,,,,,,,,,,
+127,"Lake Kegonsa, Wis.",0,WI,C,,,,,,,,,,,,,,,f9.08a,,,,,,,,,,,,,,,,,,,,,,,,
+133,"McFarland, Wis.",0,WI,C,,,,,,,,,,,,,u9.38p,,9.16a,,,,,,,,,,,,v8.08a,,5.37p,,,,,,,,,,
+134,"Lake Waubesa, Wis.",0,WI,C,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+140,"Madison, Wis.",1,WI,C,,,,,,,,,,,,ar 1.24a,ar 9.49p,ar 12.25p,ar 9.30a,,,,,,,,,,,lv 5.26a,lv 8.00a,lv 4.55p,lv 5.25p,,,,,,,,,,
