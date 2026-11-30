@@ -1,0 +1,80 @@
+# Milwaukee Road, Table 12, Chicago - La Crosse - Austin - Sioux Falls - Wessington Springs (Official Guide, May 1948, page 988; table dated March 1948; Brendan's image,
+# 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t012.png, printed sideways). CENTRAL TIME. Miles from Chicago. All trains dagger (daily except Sunday). NOT BUILT YET.
+# Not entered: the Chicago / Milwaukee - La Crosse rows (No. 5 Chicago 10.30, Milwaukee 11.52, La Crosse 3.32 p.m.; No. 100 La Crosse 3.08 - Milwaukee 5.55 - Chicago 7.15 p.m.:
+# Table 1); Chicago - Austin (Nos. 3-103 *10.30 p.m. - *7.30 a.m.; 122-22 *10.40 p.m. - *8.50 a.m.: Tables 11 and 14); motor Nos. 315 / 316 Sioux Falls - Sioux Falls Junction -
+# Madison and mixed Nos. 395 / 396 Sioux Falls - Sioux Falls Junction - Egan (Table 5 has them; here No. 315 Madison 10.50, Table 5 10.55).
+# Column 3-103-203-303 entered as No. 203 Austin - Madison and No. 303 Madison - Wessington Springs; column 322-222-122-22 as No. 322 Wessington Springs - Madison and No. 222
+# Madison - Austin: the split of numbers at Madison is a guess (the column prints no change point). Both pass Sioux Falls Junction (No. 222 arr. 9.59, lve. 10.00; No. 203 no time).
+# Nos. 105 and 172 mixed (square); Nos. 157 and 158 motor (natural sign); column 158 headed 100 (connects with No. 100 at La Crosse).
+# Psi (No. 303 Woonsocket 8.00): "Arrives 6.35 p.m.": entered ar 6.35 / lv 8.00. f stops on signal. Jackson prints arr. / lve. rows: one row.
+#train col=No105 num=105 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 105, daily except Sunday: La Crosse 4.00 p.m. to Austin 11.15 p.m. (Official Guide, May 1948, Table 12, March 1948)." links="connection from 5 at La Crosse (The Morning Hiawatha, arr. 3.32 p.m., Table 1)"
+#train col=No157 num=157 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 157, daily except Sunday: La Crosse 3.05 a.m. to Austin 6.55 a.m. (Official Guide, May 1948, Table 12, March 1948)."
+#train col=No203 num=203 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 203, daily except Sunday: Austin 7.50 a.m. to Madison 3.35 p.m. (Official Guide, May 1948, Table 12, March 1948)." links="from Chicago as 3-103 (The Marquette, Chicago *10.30 p.m. - Austin *7.30 a.m., Tables 11 and 14); same 303 at Madison (column 3-103-203-303)"
+#train col=No303 num=303 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 303, daily except Sunday: Madison 3.45 p.m. to Wessington Springs 8.45 p.m. (Official Guide, May 1948, Table 12, March 1948)." links="same 203 at Madison"
+#train col=No322 num=322 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 322, daily except Sunday: Wessington Springs 4.00 a.m. to Madison 8.35 a.m. (Official Guide, May 1948, Table 12, March 1948)." links="same 222 at Madison (column 322-222-122-22)"
+#train col=No222 num=222 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 222, daily except Sunday: Madison 9.10 a.m. to Austin 6.45 p.m. (Official Guide, May 1948, Table 12, March 1948)." links="same 322 at Madison; on as 122-22 Austin *10.40 p.m. - Chicago *8.50 a.m. (The Marquette and The Sioux, Tables 14 and 11)"
+#train col=No158 num=158 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 158, daily except Sunday: Austin 9.20 a.m. to La Crosse 1.05 p.m. (Official Guide, May 1948, Table 12, March 1948)." links="connection to 100 at La Crosse (The Afternoon Hiawatha, lv. 3.08 p.m., Table 1)"
+#train col=No172 num=172 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 172, daily except Sunday: Austin 12.15 p.m. to La Crosse 8.00 p.m. (Official Guide, May 1948, Table 12, March 1948)."
+mile,station,principal,prov,tz,No105,No157,No203,No303,No322,No222,No158,No172
+281,"La Crosse, Wis.",1,WI,C,lv 4.00p,lv 3.05a,,,,,ar 1.05p,ar 8.00p
+284,"La Crescent, Minn.",0,MN,C,4.10p,3.15a,,,,,12.50p,7.00p
+289,"Hokah, Minn.",0,MN,C,4.45p,3.25a,,,,,12.38p,6.45p
+295,"Mound Prairie, Minn.",0,MN,C,f4.55p,3.35a,,,,,12.27p,f6.20p
+302,"Houston, Minn.",0,MN,C,5.30p,3.48a,,,,,12.16p,6.00p
+306,"Perkins, Minn.",0,MN,C,f5.40p,f3.54a,,,,,f12.06p,f5.40p
+313,"Rushford, Minn.",0,MN,C,6.15p,4.08a,,,,,11.56a,5.20p
+318,"Peterson, Minn.",0,MN,C,6.30p,4.17a,,,,,11.46a,4.45p
+327,"Whalan, Minn.",0,MN,C,f6.50p,4.35a,,,,,11.30a,4.15p
+331,"Lanesboro, Minn.",0,MN,C,7.45p,4.45a,,,,,11.20a,4.00p
+337,"Isinours, Minn.",0,MN,C,8.30p,f4.55a,,,,,f11.06a,f3.05p
+342,"Fountain, Minn.",0,MN,C,9.00p,5.15a,,,,,10.53a,2.40p
+350,"Wykoff, Minn.",0,MN,C,9.15p,5.28a,,,,,10.38a,2.15p
+357,"Spring Valley, Minn.",0,MN,C,9.35p,5.45a,,,,,10.22a,1.50p
+366,"Grand Meadow, Minn.",0,MN,C,10.10p,6.05a,,,,,10.05a,1.25p
+373,"Dexter, Minn.",0,MN,C,10.35p,6.19a,,,,,9.53a,1.05p
+381,"Brownsdale, Minn.",0,MN,C,10.50p,6.36a,,,,,9.37a,12.40p
+389,"Austin, Minn.",1,MN,C,ar 11.15p,ar 6.55a,lv 7.50a,,,ar 6.45p,lv 9.20a,lv 12.15p
+393,"Oakland, Minn.",0,MN,C,,,8.08a,,,f6.20p,,
+398,"Hollandale Junction, Minn.",0,MN,C,,,,,,,,
+401,"Hayward, Minn.",0,MN,C,,,8.21a,,,6.00p,,
+408,"Albert Lea, Minn.",1,MN,C,,,8.50a,,,5.35p,,
+418,"Alden, Minn.",0,MN,C,,,9.08a,,,5.10p,,
+427,"Wells, Minn.",0,MN,C,,,9.27a,,,4.50p,,
+436,"Easton, Minn.",0,MN,C,,,9.44a,,,4.25p,,
+442,"Delavan, Minn.",0,MN,C,,,9.55a,,,4.10p,,
+449,"Winnebago, Minn.",0,MN,C,,,10.08a,,,3.50p,,
+454,"Huntley, Minn.",0,MN,C,,,10.16a,,,3.40p,,
+460,"Granada, Minn.",0,MN,C,,,10.27a,,,3.25p,,
+466,"Fairmont, Minn.",1,MN,C,,,10.42a,,,3.10p,,
+474,"Welcome, Minn.",0,MN,C,,,10.58a,,,2.50p,,
+480,"Sherburn, Minn.",0,MN,C,,,11.08a,,,2.40p,,
+487,"Alpha, Minn.",0,MN,C,,,11.20a,,,2.22p,,
+493,"Jackson, Minn.",1,MN,C,,,ar 11.35a / lv 11.42a,,,ar 1.50p / lv 2.10p,,
+504,"Lakefield, Minn.",0,MN,C,,,12.05p,,,1.20p,,
+512,"Okabena, Minn.",0,MN,C,,,12.21p,,,12.59p,,
+515,"Miloma, Minn.",0,MN,C,,,12.28p,,,12.53p,,
+523,"Kinbrae, Minn.",0,MN,C,,,12.40p,,,12.40p,,
+529,"Fulda, Minn.",0,MN,C,,,12.53p,,,12.22p,,
+539,"Iona Lake, Minn.",0,MN,C,,,1.10p,,,11.58a,,
+548,"Chandler, Minn.",0,MN,C,,,1.30p,,,11.40a,,
+558,"Edgerton, Minn.",0,MN,C,,,1.47p,,,11.18a,,
+565,"Hatfield, Minn.",0,MN,C,,,f2.00p,,,11.01a,,
+572,"Pipestone, Minn.",1,MN,C,,,2.13p,,,10.44a,,
+578,"Airlie, S.D.",0,SD,C,,,f2.25p,,,f10.31a,,
+587,"Flandreau, S.D.",1,SD,C,,,2.40p,,,10.15a,,
+591,"Egan, S.D.",0,SD,C,,,2.46p,,,10.04a,,
+593,"Sioux Falls Junction, S.D.",0,SD,C,,,,,,ar 9.59a / lv 10.00a,,
+601,"Colman, S.D.",0,SD,C,,,3.05p,,,9.40a,,
+609,"Wentworth, S.D.",0,SD,C,,,3.20p,,,9.25a,,
+617,"Madison, S.D.",1,SD,C,,,ar 3.35p,lv 3.45p,ar 8.35a,lv 9.10a,,
+623,"Junius, S.D.",0,SD,C,,,,4.02p,8.10a,,,
+630,"Winfred, S.D.",0,SD,C,,,,4.18p,7.45a,,,
+638,"Howard, S.D.",0,SD,C,,,,4.50p,7.20a,,,
+642,"Vilas, S.D.",0,SD,C,,,,5.00p,6.55a,,,
+647,"Roswell, S.D.",0,SD,C,,,,5.12p,6.42a,,,
+651,"Fedora, S.D.",0,SD,C,,,,5.25p,6.30a,,,
+658,"Artesian, S.D.",0,SD,C,,,,5.45p,6.15a,,,
+667,"Forestburg, S.D.",0,SD,C,,,,6.09p,5.50a,,,
+676,"Woonsocket, S.D.",1,SD,C,,,,ar 6.35p / lv 8.00p,5.25a,,,
+684,"Lane, S.D.",0,SD,C,,,,8.25p,4.20a,,,
+692,"Wessington Springs, S.D.",1,SD,C,,,,ar 8.45p,lv 4.00a,,,

@@ -1,0 +1,43 @@
+# Milwaukee Road, Table 15, Chicago - Savanna - Dubuque - La Crosse - St. Paul - Minneapolis (Official Guide, May 1948, page 989; table dated March 28, 1948; Brendan's
+# image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t015.png). CENTRAL TIME. Miles from Chicago (via Savanna). NOT BUILT YET.
+# Savanna - Dubuque - La Crosse only. Not entered: Chicago - Savanna (No. 103 *12.50 - 3.10 p.m.; No. 102 6.39 - 9.10 p.m.: Table 6); the Sioux Falls / Sioux City / Omaha /
+# Des Moines - Green Island through times (Tables 4-6); La Crosse - St. Paul - Minneapolis "Via L.C.-Riv. Div." (lve. La Crosse dagger 3.37 p.m. - St. Paul 6.05, Minneapolis
+# dagger 6.45 p.m.; Minneapolis dagger 10.00 a.m. - St. Paul 10.40 - La Crosse 1.43 p.m.: the main-line Nos. 5 and 14, Table 1).
+# Nos. 35-37, 38 and 36 are motor trains (crescent sign). Days: No. 35 Savanna *4.20 - Marquette *8.17 p.m. daily, No. 37 Marquette dagger 8.25 - La Crosse dagger 10.44 p.m.;
+# No. 38 La Crosse dagger 2.45 - Dubuque dagger 6.55 p.m., then *7.10 - Savanna *8.45 p.m. daily; No. 36 Marquette section sign (Sunday) 2.50 - Dubuque 4.40 p.m.
+# Dubuque, Dubuque Shops and Marquette print arr. / lve. rows: one row each; up trains read the lower row as the arrival.
+# Signs: f stops on signal. Dropped from the time (legend, page 989): Psi (No. 35 Sabula 4.40: waits not exceeding 20 minutes for No. 26, Table 8); natural sign (No. 35
+# Green Island 5.00: waits not exceeding 30 minutes for No. 108, Table 6); the anchor-like sign (No. 35 Turkey River 7.20: stops on signal Sunday only); u (No. 38 column,
+# connection made at Savanna) on the Sioux Falls - Des Moines rows.
+#train col=No35 num=35 dir=down days=daily kind=motor note="Milwaukee Road No. 35, daily: Savanna 4.20 p.m. to Marquette 8.17 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="same 37 at Marquette (ex Sun; column 35-37)"
+#train col=No37 num=37 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 37, daily except Sunday: Marquette 8.25 p.m. to La Crosse 10.44 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="same 35 at Marquette"
+#train col=No23 num=23 dir=down days=daily kind=passenger note="Milwaukee Road No. 23, daily: Green Island 6.15 p.m. to Dubuque 7.08 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="connection from 102 (The Midwest Hiawatha) at Green Island (arr. 6.12 p.m., Table 6; column 102-23)"
+#train col=No21 num=21 dir=down days=daily kind=passenger note="Milwaukee Road No. 21, daily: Green Island 3.37 p.m. to Dubuque 4.30 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="section of 103 (The Midwest Hiawatha, Chicago *12.50, Savanna 3.18 p.m., Table 6) at Green Island (column 103-21)"
+#train col=No22 num=22 dir=up days=daily kind=passenger note="Milwaukee Road No. 22, daily: Dubuque 2.10 p.m. to Green Island 3.05 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="joins 103 (The Midwest Hiawatha, lv. Green Island *3.36 p.m., Table 6) at Green Island (column 22-103)"
+#train col=No24 num=24 dir=up days=daily kind=passenger note="Milwaukee Road No. 24, daily: Dubuque 5.05 p.m. to Green Island 6.12 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="joins 102 (The Midwest Hiawatha, Green Island 6.12, Savanna 6.32, Chicago 9.10 p.m., Table 6) at Green Island (column 24-102)"
+#train col=No38 num=38 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 38, daily except Sunday: La Crosse 2.45 p.m. to Dubuque 6.55 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="same 38x at Dubuque (daily)"
+#train col=No38x num=38 dir=up days=daily kind=motor note="Milwaukee Road No. 38, daily: Dubuque 7.10 p.m. to Savanna 8.45 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="same 38 at Dubuque"
+#train col=No36 num=36 dir=up days=Sun kind=motor note="Milwaukee Road No. 36, Sunday only: Marquette 2.50 p.m. to Dubuque 4.40 p.m. (Official Guide, May 1948, Table 15, March 28, 1948)." links="connection to 24 at Dubuque (lv. 5.05 p.m.; column 36-24-102)"
+mile,station,principal,prov,tz,No35,No37,No23,No21,No22,No24,No38,No38x,No36
+138,"Savanna, Ill.",1,IL,C,lv 4.20p,,,,,,,ar 8.45p,
+141,"Sabula, Iowa",0,IA,C,4.40p,,,,,,,f8.36p,
+153,"Green Island, Iowa",1,IA,C,5.00p,,lv 6.15p,lv 3.37p,ar 3.05p,ar 6.12p,,f8.20p,
+162,"Bellevue, Iowa",0,IA,C,5.15p,,f6.29p,f3.53p,f2.47p,f5.42p,,8.00p,
+185,"Dubuque, Iowa",1,IA,C,ar 6.00p / lv 6.20p,,ar 7.08p,ar 4.30p,lv 2.10p,lv 5.05p,ar 6.55p,lv 7.10p,ar 4.40p
+187,"Dubuque Shops, Iowa",0,IA,C,ar 6.25p / lv 6.27p,,,,,,ar 6.50p / lv 6.51p,,ar 4.30p / lv 4.35p
+197,"Specht's Ferry, Iowa",0,IA,C,,,,,,,,,4.08p
+205,"Waupeton, Iowa",0,IA,C,7.03p,,,,,,6.17p,,3.54p
+209,"North Buena Vista, Iowa",0,IA,C,7.11p,,,,,,,,3.46p
+213,"Turkey River, Iowa",0,IA,C,7.20p,,,,,,,,f3.38p
+220,"Guttenberg, Iowa",0,IA,C,7.35p,,,,,,5.50p,,3.28p
+229,"Clayton, Iowa",0,IA,C,7.55p,,,,,,5.28p,,f3.10p
+238,"McGregor, Iowa",1,IA,C,8.09p,,,,,,5.14p,,2.55p
+240,"Marquette, Iowa",1,IA,C,ar 8.17p,lv 8.25p,,,,,ar 4.59p / lv 5.07p,,lv 2.50p
+247,"Waukon Junction, Iowa",0,IA,C,,,,,,,f4.45p,,
+251,"Harpers Ferry, Iowa",0,IA,C,,8.47p,,,,,4.39p,,
+266,"Lansing, Iowa",0,IA,C,,9.15p,,,,,4.15p,,
+278,"New Albin, Iowa",0,IA,C,,9.38p,,,,,3.36p,,
+285,"Reno, Minn.",0,MN,C,,9.55p,,,,,3.22p,,
+292,"Brownsville, Minn.",0,MN,C,,f10.08p,,,,,f3.10p,,
+301,"La Crescent, Minn.",0,MN,C,,10.29p,,,,,2.53p,,
+305,"La Crosse, Wis.",1,WI,C,,ar 10.44p,,,,,lv 2.45p,,

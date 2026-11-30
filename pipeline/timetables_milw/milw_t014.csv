@@ -1,0 +1,41 @@
+# Milwaukee Road, Table 14, Chicago - Milwaukee - Calmar - Austin - St. Paul - Minneapolis (Official Guide, May 1948, page 989; table dated February 22, 1948; Brendan's
+# image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t014.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET.
+# Calmar - Minneapolis only: the Chicago / Milwaukee - Madison - Marquette - Calmar rows repeat Tables 16, 17, 13 and 11 (No. 3-103: Chicago *10.30 p.m., Madison 1.24 / *1.34,
+# Marquette 4.03, arr. Calmar 5.21 a.m., where Table 11 prints No. 3 at 5.35 going on to Mason City; Milwaukee *7.55 - Madison 9.40 p.m. via Watertown; No. 118 lve. Calmar *1.27,
+# Marquette *2.39, Madison *4.38, arr. Chicago *7.50 p.m., Madison †4.51 - Milwaukee †6.42; No. 122-22 lve. Calmar *12.40, Marquette 2.25, Madison 5.11 / 5.26, Chicago 8.50 a.m.).
+# Days: section sign No. 123 Sunday only; dagger No. 121 daily except Sunday; others daily. Austin prints arr. / lve. rows: one row.
+# Signs: f stops on signal. No. 118 stops with a sign and no time not entered: square (Conover, Ridgeway, Lime Springs, Chester, Taopi, Adams, Rose Creek, Bixby, Pratt, Medford:
+# stops to take revenue passengers for points beyond Marquette and south of Calmar and to leave from St. Paul and beyond) and square-root (Dundas, Castle Rock, Mendota: stops
+# to take revenue passengers for points beyond Marquette and south of Calmar).
+#train col=No123 num=123 dir=down days=Sun kind=passenger note="Milwaukee Road No. 123, Sunday only: Calmar 2.45 p.m. to Minneapolis 7.50 p.m. (Official Guide, May 1948, Table 14, February 22, 1948)."
+#train col=No121 num=121 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 121, daily except Sunday: Calmar 1.55 p.m. to Minneapolis 7.50 p.m. (Official Guide, May 1948, Table 14, February 22, 1948)."
+#train col=No103 num=103 dir=down days=daily kind=passenger note="Milwaukee Road No. 103, daily: Calmar 5.50 a.m. to Minneapolis 10.50 a.m. (Official Guide, May 1948, Table 14, February 22, 1948)." links="section of 3 (The Marquette, Chicago *10.30 p.m.) at Calmar (arr. 5.21 a.m.; Tables 13, 11; column 3-103); cars 203 at Austin (Table 12)"
+#train col=No118 num=118 dir=up days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 118 (The Marquette), daily: Minneapolis 8.20 a.m. to Calmar 1.15 p.m. (Official Guide, May 1948, Table 14, February 22, 1948)." links="joins 118 (from Mason City, Table 11) at Calmar (lv. *1.27 p.m.)"
+#train col=No122 num=122 dir=up days=daily kind=passenger note="Milwaukee Road No. 122, daily: Minneapolis 7.00 p.m. to Calmar 12.25 a.m. (Official Guide, May 1948, Table 14, February 22, 1948)." links="joins 22 (The Sioux, from Canton, Table 11) at Calmar (lv. *12.40 a.m.; column 122-22); cars from 222 at Austin (Table 12)"
+mile,station,principal,prov,tz,No123,No121,No103,No118,No122
+281,"Calmar, Iowa",1,IA,C,lv 2.45p,lv 1.55p,lv 5.50a,ar 1.15p,ar 12.25a
+284,"Conover, Iowa",0,IA,C,,2.00p,,,
+291,"Ridgeway, Iowa",0,IA,C,f3.01p,2.11p,6.06a,,12.07a
+299,"Cresco, Iowa",1,IA,C,3.15p,2.25p,6.21a,12.49p,11.55p
+310,"Lime Springs, Iowa",0,IA,C,f3.29p,2.39p,6.36a,,11.36p
+315,"Chester, Iowa",0,IA,C,f3.36p,2.47p,f6.43a,,f11.28p
+323,"Le Roy, Minn.",0,MN,C,3.45p,2.57p,6.53a,12.20p,11.18p
+331,"Taopi, Minn.",0,MN,C,f3.55p,3.07p,f7.03a,,f11.06p
+335,"Adams, Minn.",0,MN,C,4.00p,3.14p,7.09a,,11.01p
+341,"Rose Creek, Minn.",0,MN,C,4.10p,3.24p,,,f10.52p
+349,"Austin, Minn.",1,MN,C,ar 4.20p / lv 4.25p,ar 3.35p / lv 3.50p,ar 7.30a / lv 7.45a,ar 11.35a / lv 11.45a,ar 10.25p / lv 10.40p
+352,"Ramsey, Minn.",0,MN,C,,,,,
+364,"Blooming Prairie, Minn.",0,MN,C,4.41p,4.09p,8.04a,11.17a,10.03p
+370,"Bixby, Minn.",0,MN,C,f4.48p,4.18p,,,
+376,"Pratt, Minn.",0,MN,C,f4.54p,f4.26p,,,
+382,"Owatonna, Minn.",1,MN,C,5.05p,4.36p,8.29a,10.53a,9.38p
+387,"Medford, Minn.",0,MN,C,f5.11p,4.45p,,,f9.25p
+397,"Faribault, Minn.",1,MN,C,5.25p,5.00p,8.50a,10.30a,9.13p
+407,"Dundas, Minn.",0,MN,C,f5.38p,5.15p,,,
+410,"Northfield, Minn.",1,MN,C,5.45p,5.20p,9.07a,10.09a,8.49p
+416,"Castle Rock, Minn.",0,MN,C,f5.52p,5.30p,,,
+423,"Farmington, Minn.",0,MN,C,6.05p,6.05p,9.27a,9.42a,8.27p
+430,"Rosemount, Minn.",0,MN,C,f6.19p,6.15p,,9.35a,
+443,"Mendota, Minn.",0,MN,C,6.35p,6.35p,9.53a,,
+449,"St. Paul, Minn.",1,MN,C,7.00p,7.00p,10.10a,9.00a,7.45p
+460,"Minneapolis, Minn.",1,MN,C,ar 7.50p,ar 7.50p,ar 10.50a,lv 8.20a,lv 7.00p

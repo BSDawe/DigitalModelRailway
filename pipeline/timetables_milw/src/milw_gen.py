@@ -1,8 +1,8 @@
 # Milwaukee Road timetable generator (Official Guide, May 1948). Cells given sparsely {row index: text}; a time already ending a/p is kept and resets the half.
 import csv, io, re
 import os; OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
-DAYS = {'daily': 'daily', 'ex Sun': 'daily except Sunday', 'Sun': 'Sunday only', 'Sat': 'Saturday only', 'ex Sat': 'daily except Saturday', 'ex Sat Sun': 'daily except Saturday and Sunday'}
-DSTR = {'daily': 'daily', 'ex Sun': 'ex Sun', 'Sun': 'Sun', 'Sat': 'Sat', 'ex Sat': 'Mon,Tue,Wed,Thu,Fri,Sun', 'ex Sat Sun': 'Mon,Tue,Wed,Thu,Fri'}
+DAYS = {'daily': 'daily', 'ex Sun': 'daily except Sunday', 'Sun': 'Sunday only', 'Sat': 'Saturday only', 'ex Sat': 'daily except Saturday', 'ex Sat Sun': 'daily except Saturday and Sunday', 'MWF': 'Monday, Wednesday and Friday', 'TTS': 'Tuesday, Thursday and Saturday'}
+DSTR = {'daily': 'daily', 'ex Sun': 'ex Sun', 'Sun': 'Sun', 'Sat': 'Sat', 'ex Sat': 'Mon,Tue,Wed,Thu,Fri,Sun', 'ex Sat Sun': 'Mon,Tue,Wed,Thu,Fri', 'MWF': 'Mon,Wed,Fri', 'TTS': 'Tue,Thu,Sat'}
 def ampm(cells, start, dirn):
     order = list(range(len(cells))) if dirn == 'down' else list(range(len(cells) - 1, -1, -1))
     half = start; prev = None; out = list(cells)

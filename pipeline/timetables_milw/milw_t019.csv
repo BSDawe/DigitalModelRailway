@@ -1,0 +1,24 @@
+# Milwaukee Road, Table 19, Chicago - Janesville - Mineral Point (Official Guide, May 1948, page 990; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in
+# the private repo, scans/og1948_milw/milw_t019.png). CENTRAL TIME. Miles from Janesville. NOT BUILT YET.
+# Not entered: Chicago - Janesville (No. 117 *9.20 - 11.25 a.m.; No. 118 Janesville 5.57 - Chicago 7.50 p.m.: Table 16) and Milwaukee - Janesville (No. 21 *8.20 - 10.30 a.m.;
+# No. 118 Janesville 5.58 - Milwaukee 8.15 p.m.: Table 13). No. 91 (dagger) ends at Brodhead. Nos. 193 and 194 mixed (Mix.): x Tuesday, Thursday and Saturday (No. 193, from
+# Monroe); y Monday, Wednesday and Friday (No. 194, to Monroe). No. 24 section sign (Sunday only), No. 6 dagger. f stops on signal.
+#train col=No91 num=91 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 91, daily except Sunday: Janesville 7.30 a.m. to Brodhead 8.15 a.m. (Official Guide, May 1948, Table 19, February 22, 1948)."
+#train col=No117 num=117 dir=down days=daily kind=passenger note="Milwaukee Road No. 117, daily: Janesville 11.30 a.m. to Mineral Point 3.00 p.m. (Official Guide, May 1948, Table 19, February 22, 1948)." links="section of 117 (The Varsity, Chicago *9.20 a.m., Table 16) at Janesville; joined by 21 (Milwaukee *8.20 a.m., Table 13) at Janesville (column 117-21)"
+#train col=No193 num=193 dir=down days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 193, Tuesday, Thursday and Saturday: Monroe 1.25 p.m. to Mineral Point 5.00 p.m. (Official Guide, May 1948, Table 19, February 22, 1948)."
+#train col=No6 num=6 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 6, daily except Sunday: Mineral Point 1.40 p.m. to Janesville 5.35 p.m. (Official Guide, May 1948, Table 19, February 22, 1948)." links="joins 118 (The Marquette) at Janesville (to Chicago 7.50 p.m., Table 16, and Milwaukee 8.15 p.m., Table 13; column 6-118)"
+#train col=No24 num=24 dir=up days=Sun kind=passenger note="Milwaukee Road No. 24, Sunday only: Mineral Point 3.05 p.m. to Janesville 5.45 p.m. (Official Guide, May 1948, Table 19, February 22, 1948)." links="joins 118 at Janesville (column 24-6-118)"
+#train col=No194 num=194 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 194, Monday, Wednesday and Friday: Mineral Point 6.45 a.m. to Monroe 11.40 a.m. (Official Guide, May 1948, Table 19, February 22, 1948)."
+mile,station,principal,prov,tz,No91,No117,No193,No6,No24,No194
+0,"Janesville, Wis.",1,WI,C,lv 7.30a,lv 11.30a,,ar 5.35p,ar 5.45p,
+8,"Hanover, Wis.",0,WI,C,7.45a,f11.50a,,f5.10p,f5.30p,
+12,"Orfordville, Wis.",0,WI,C,8.00a,12.02p,,5.00p,f5.21p,
+19,"Brodhead, Wis.",1,WI,C,ar 8.15a,12.17p,,4.45p,5.10p,
+25,"Juda, Wis.",0,WI,C,,12.29p,,4.25p,f4.58p,
+34,"Monroe, Wis.",1,WI,C,,12.55p,lv 1.25p,4.05p,4.43p,ar 11.40a
+42,"Browntown, Wis.",0,WI,C,,1.15p,2.00p,3.33p,f4.23p,11.10a
+47,"South Wayne, Wis.",0,WI,C,,1.25p,2.20p,3.18p,f4.13p,10.50a
+56,"Gratiot, Wis.",0,WI,C,,1.53p,3.25p,2.55p,3.53p,10.30a
+66,"Darlington, Wis.",1,WI,C,,2.25p,4.00p,2.25p,3.30p,7.35a
+72,"Calamine, Wis.",0,WI,C,,2.40p,4.30p,2.05p,3.17p,7.05a
+82,"Mineral Point, Wis.",1,WI,C,,ar 3.00p,ar 5.00p,lv 1.40p,lv 3.05p,lv 6.45a

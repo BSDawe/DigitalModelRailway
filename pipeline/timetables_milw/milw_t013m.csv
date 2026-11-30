@@ -1,0 +1,35 @@
+# Milwaukee Road, Table 13, Chicago - Milwaukee - Waukesha - Madison - Prairie du Chien - Marquette (Official Guide, May 1948, page 989; table dated February 22, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t013.png). CENTRAL TIME. Miles from Chicago (via Milwaukee and Waukesha). NOT BUILT YET.
+# Entered as two files: milw_t013 (Milwaukee - Waukesha - Milton - Janesville) and milw_t013m (Madison - Prairie du Chien - Marquette). Not entered: the Chicago - Milwaukee rows
+# (Nos. 3 ... 58; their Chicago - Milwaukee trains, e.g. No. 23 Chicago *3.45 - Milwaukee 5.10 p.m., No. 7 *6.20 - 7.40, No. 19 section sign 5.15 - 6.35, Nos. 101 1.00 - 2.15,
+# No. 55 *1.30 - 3.05 a.m.; up No. 28 Milwaukee *12.01 - Chicago 1.21, No. 46 *4.00 - 5.20, No. 14 *8.05 - 9.40, No. 58 *9.00 / section 9.00 - 10.30 p.m., are in Table 1 or
+# milw_t017c, Table 17); the Janesville - Madison rows (Table 16 has every train with all its stops); the columns marked "Via Watertown, See Table 17".
+# This file: Madison - Marquette (Iowa). Nos. 3, 11, 33 and 22 / 118 continue by Table 11 at Marquette; Table 11 is entered from Marquette west only.
+# Columns 7 (111-11) and 23 (7-11) both show No. 11 from Madison 10.00 p.m. (via Watertown and via Waukesha / Janesville): one trip.
+# Signs kept as printed where a letter (legend, page 989): b stops to leave revenue passengers from Madison and east or take for west of Marquette; r stops Sunday to leave from
+# west of Marquette. No. 22: r and j stops with no time (Middleton ... Bridgeport) not entered. Dropped: sharp (No. 3 Boscobel 2.56: stops Sunday only to leave revenue
+# passengers), bullet (No. 118 Muscoda 3.33: stops to take passengers for Madison, Milwaukee and Chicago).
+#train col=No3 num=3 dir=down days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 3 (The Marquette), daily: Madison 1.34 a.m. to Marquette 3.55 a.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="from Chicago (Table 16); same 3 at Marquette (Table 11)"
+#train col=No11 num=11 dir=down days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 11 (The Sioux), daily: Madison 10.00 p.m. to Marquette 12.48 a.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="from Chicago (Table 16), joined by 23 at Janesville and 111 (via Watertown, Table 17) at Madison; same 11 at Marquette (Table 11)"
+#train col=No33 num=33 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 33, daily except Sunday: Madison 9.50 a.m. to Marquette 2.00 p.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="connection from 33 (Milwaukee *7.35 a.m. via Watertown, Table 17; column 55-33)"
+#train col=No22 num=22 dir=up days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 22 (The Sioux), daily: Marquette 2.32 a.m. to Madison 5.11 a.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="same 22 at Marquette (Table 11); on to Chicago (Table 16)"
+#train col=No32 num=32 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 32, daily except Sunday: Marquette 5.15 a.m. to Madison 9.15 a.m. (Official Guide, May 1948, Table 13, February 22, 1948)."
+#train col=No118 num=118 dir=up days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 118 (The Marquette), daily: Marquette 2.42 p.m. to Madison 4.38 p.m. (Official Guide, May 1948, Table 13, February 22, 1948)." links="same 118 at Marquette (Table 11); on to Chicago (Table 16) and Milwaukee (milw_t013)"
+mile,station,principal,prov,tz,No3,No11,No33,No22,No32,No118
+197,"Madison, Wis.",1,WI,C,lv 1.34a,lv 10.00p,lv 9.50a,ar 5.11a,ar 9.15a,ar 4.38p
+204,"Middleton, Wis.",0,WI,C,,,10.25a,,8.58a,
+212,"Cross Plains, Wis.",0,WI,C,,,10.47a,,8.38a,
+216,"Black Earth, Wis.",0,WI,C,,,10.59a,,8.28a,
+220,"Mazomanie, Wis.",0,WI,C,,10.29p,11.09a,,8.20a,
+226,"Arena, Wis.",0,WI,C,,,11.19a,,8.06a,
+234,"Spring Green, Wis.",0,WI,C,,10.46p,11.33a,,7.49a,r3.56p
+240,"Lone Rock, Wis.",1,WI,C,2.25a,11.02p,11.59a,4.07a,7.35a,3.48p
+247,"Avoca, Wis.",0,WI,C,,b11.11p,12.09p,,7.18a,
+253,"Muscoda, Wis.",0,WI,C,,11.21p,12.22p,,7.03a,3.33p
+259,"Blue River, Wis.",0,WI,C,,b11.31p,12.37p,,6.48a,
+267,"Boscobel, Wis.",1,WI,C,2.56a,11.46p,12.57p,3.23a,6.32a,3.19p
+273,"Woodman, Wis.",0,WI,C,,,1.07p,,6.17a,
+277,"Wauzeka, Wis.",0,WI,C,,12.01a,1.17p,,6.08a,
+287,"Bridgeport, Wis.",0,WI,C,,,1.37p,,5.48a,
+294,"Prairie du Chien, Wis.",1,WI,C,3.40a,12.30a,1.45p,2.46a,5.35a,2.51p
+296,"Marquette, Iowa",1,IA,C,ar 3.55a,ar 12.48a,ar 2.00p,lv 2.32a,lv 5.15a,lv 2.42p

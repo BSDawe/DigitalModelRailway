@@ -1,0 +1,91 @@
+# Milwaukee Road, Table 11, Chicago - Milwaukee - Madison - Mason City - Sioux Falls, Mitchell, Rapid City (Official Guide, May 1948, page 988; table dated February 22, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t011.png, printed sideways). CENTRAL TIME; MOUNTAIN TIME west of Murdo. NOT BUILT YET.
+# The table is entered as two files; the Chicago / Milwaukee - Madison rows left to Tables 16, 17 and 13 (full stops there),
+# milw_t011 (Marquette - Mason City - Canton - Mitchell - Rapid City) and milw_t011s (Canton - Sioux Falls, mixed No. 98 only). Only the stations printed are entered;
+# "See Table 13 for complete service between Chicago - Milwaukee - Madison and Marquette" (and Tables 16-17): the Madison - Marquette and Chicago / Milwaukee - Madison trips may
+# duplicate Table 13 / 16 / 17 trips; to sort out at the build.
+# This file: Marquette - Rapid City (Madison - Marquette is in milw_t013m, Table 13; the Madison row is left empty). Murdo prints arr. (C.T.) and lve. (M.T.) rows: tz C/M. Marquette, Mason City, Canton, Mitchell print arr. / lve. rows: one row each.
+# No. 11 (The Sioux) divides at Canton: Sioux Falls section Canton *10.10 - Sioux Falls 10.45 a.m. (already in Table 5); main train to Mitchell and Rapid City. Up, the column
+# headed 2-22: No. 2 Rapid City *8.30 p.m. - Mitchell 6.40 / 7.00 a.m. - Canton 9.20 a.m.; No. 22 leaves Canton 4.50 p.m. (from Sioux Falls *4.05, Table 5). Entered as two trips.
+# No. 33 Milwaukee *7.35 a.m. (daily) - Madison 9.35; Madison dagger 9.50 - Marquette 2.00 p.m. "See Table 13".
+# Freight and mixed trains: No. 65 "Fht." (freight; dagger) Sanborn 7.30 p.m. - Canton 12.01 a.m., entered as mixed; mixed No. 3 (column 22-3, dagger) Canton 4.45 - Mitchell
+# 6.55 p.m.; mixed No. 98 (dagger) Mitchell 12.45 - Canton 3.55 p.m., then Canton 5.20 - Sioux Falls 5.55 p.m. ("Connects with No. 22 leaving Canton 4.50 p.m."); mixed No. 66
+# (a: Monday, Wednesday and Friday) and No. 64 (v: Tuesday, Thursday and Saturday) Mitchell 7.05 / 10.00 p.m. - Canton 4.05 - Sanborn 7.15 a.m.; No. 66 Marion Junction y12.35
+# ("y arrives 9.20 p.m."): entered ar 9.20 p.m. / lv 12.35 a.m.
+# Connection rows not entered: Sioux Falls / Canton (Nos. 11, 22 with Table 5 trains), Chicago - Des Moines - Sioux City - Canton - Sioux Falls (columns 107-217, 103-133, 218-108),
+# Sioux City *8.50 - Mitchell 12.10 (Table 4). "Fast thru service to Chicago via Sioux City, see Table 4." "The Black Hills" printed under Rapid City.
+# Signs kept as printed where a letter (legend, page 988): d stops to leave revenue passengers from points between Milwaukee and Madison (not Madison) and to receive for Clear
+# Lake and beyond; f; t stops on flag to leave passengers from Marquette or beyond; u stops for passengers destined north and south of Calmar or beyond Marquette.
+# Dropped from the time: colon (No. 22 Calmar 12.40: "Arrives 12.15 a.m.", entered ar 12.15 / lv 12.40), bullet (Nos. 22, 118 Ossian: stops to leave from beyond Calmar and take
+# for beyond Marquette), raised dot (No. 11 Calmar 2.12).
+#train col=No3 num=3 dir=down days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 3 (The Marquette), daily: Marquette 4.03 a.m. to Mason City 7.45 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Chicago (milw_t011a); on to Austin, St. Paul and Minneapolis by Table 14?"
+#train col=No11 num=11 dir=down days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 11 (The Sioux), daily: Marquette 12.55 p.m. to Rapid City 9.00 p.m. Mountain time (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Chicago (milw_t011a) and Milwaukee (milw_t011b, section 11m) joined at Madison; has section 11 at Canton (Canton 10.10 - Sioux Falls 10.45 a.m., Table 5)"
+#train col=No65 num=65 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 65, daily except Sunday: Sanborn 7.30 p.m. to Canton 12.01 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)."
+#train col=No3x num=3 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 3, daily except Sunday: Canton 4.45 p.m. to Mitchell 6.55 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="connection from No. 22 (Sioux Falls 4.05 - Canton 4.40 p.m., Table 5; column 22-3)"
+#train col=No2 num=2 dir=up days=daily kind=passenger note="Milwaukee Road No. 2, daily: Rapid City 8.30 p.m. to Canton 9.20 a.m. Central time (Official Guide, May 1948, Table 11, February 22, 1948)." links="column 2-22: No. 22 (The Sioux) leaves Canton 4.50 p.m."
+#train col=No22 num=22 dir=up days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 22 (The Sioux), daily: Canton 4.50 p.m. to Marquette 2.25 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="same 22 from Sioux Falls (Table 5, arr. Canton 4.40 p.m.); has sections at Madison to Chicago (milw_t011a) and Milwaukee (milw_t011c)"
+#train col=No118 num=118 dir=up days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 118 (The Marquette), daily: Mason City 11.50 a.m. to Marquette 2.39 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Minneapolis and Austin (Table 14?); has sections at Madison to Chicago (milw_t011a) and Milwaukee (milw_t011c)"
+#train col=No98 num=98 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 98, daily except Sunday: Mitchell 12.45 p.m. to Canton 3.55 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="same 98 Canton 5.20 - Sioux Falls 5.55 p.m. (milw_t011s)"
+#train col=No66 num=66 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 66, Monday, Wednesday and Friday: Mitchell 7.05 p.m. to Sanborn 7.15 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)."
+#train col=No64 num=64 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 64, Tuesday, Thursday and Saturday: Mitchell 10.00 p.m. to Sanborn 7.15 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)."
+mile,station,principal,prov,tz,No3,No11,No65,No3x,No2,No22,No118,No98,No66,No64
+140,"Madison, Wis.",1,WI,C,,,,,,,,,,
+239,"Marquette, Iowa",1,IA,C,lv 4.03a,lv 12.55p,,,,ar 2.25a,ar 2.39p,,,
+253,"Monona, Iowa",0,IA,C,4.32a,d1.23p,,,,1.50a,2.07p,,,
+264,"Postville, Iowa",0,IA,C,4.52a,1.39p,,,,1.18a,1.53p,,,
+274,"Ossian, Iowa",0,IA,C,5.11a,d1.54p,,,,12.50a,1.37p,,,
+281,"Calmar, Iowa",1,IA,C,5.35a,2.12p,,,,ar 12.15a / lv 12.40a,1.27p,,,
+287,"Fort Atkinson, Iowa",0,IA,C,5.45a,,,,,,,,,
+292,"Jackson Junction, Iowa",0,IA,C,t5.54a,,,,,,,,,
+299,"Lawler, Iowa",0,IA,C,6.04a,d2.39p,,,,f11.46p,u12.55p,,,
+308,"New Hampton, Iowa",0,IA,C,6.21a,2.54p,,,,11.33p,12.45p,,,
+328,"Charles City, Iowa",1,IA,C,6.56a,3.21p,,,,11.02p,12.22p,,,
+345,"Nora Springs, Iowa",0,IA,C,7.21a,,,,,,,,,
+346,"Nora Junction, Iowa",0,IA,C,f7.22a,3.44p,,,,10.35p,,,,
+356,"Mason City, Iowa",1,IA,C,ar 7.45a,ar 4.05p / lv 4.20p,,,,ar 10.00p / lv 10.20p,lv 11.50a,,,
+365,"Clear Lake, Iowa",0,IA,C,,4.37p,,,,9.45p,,,,
+376,"Garner, Iowa",0,IA,C,,5.02p,,,,9.25p,,,,
+386,"Britt, Iowa",0,IA,C,,5.27p,,,,9.10p,,,,
+408,"Algona, Iowa",1,IA,C,,6.04p,,,,8.32p,,,,
+419,"Whittemore, Iowa",0,IA,C,,6.21p,,,,8.14p,,,,
+432,"Emmetsburg, Iowa",0,IA,C,,6.45p,,,,7.53p,,,,
+443,"Ruthven, Iowa",0,IA,C,,7.05p,,,,7.32p,,,,
+456,"Spencer, Iowa",1,IA,C,,7.30p,,,,7.10p,,,,
+465,"Everly, Iowa",0,IA,C,,7.43p,,,,6.44p,,,,
+473,"Hartley, Iowa",0,IA,C,,7.56p,,,,6.34p,,,,
+482,"Sanborn, Iowa",0,IA,C,,8.15p,lv 7.30p,,,6.18p,,,ar 7.15a,ar 7.15a
+492,"Sheldon, Iowa",1,IA,C,,8.28p,8.10p,,,6.01p,,,f6.40a,f6.40a
+499,"Boyden, Iowa",0,IA,C,,8.48p,8.35p,,,5.43p,,,f6.05a,f6.05a
+506,"Hull, Iowa",0,IA,C,,8.58p,9.00p,,,5.33p,,,f5.35a,f5.35a
+514,"Rock Valley, Iowa",0,IA,C,,9.12p,9.50p,,,5.18p,,,f5.10a,f5.10a
+525,"Inwood, Iowa",0,IA,C,,9.28p,10.20p,,,5.04p,,,f4.35a,f4.35a
+534,"Canton, S.D.",1,SD,C,,ar 9.45p / lv 10.05p,ar 12.01a,lv 4.45p,ar 9.20a,lv 4.50p,,ar 3.55p,4.05a,4.05a
+543,"Worthing, S.D.",0,SD,C,,f10.17p,,f4.58p,f9.05a,,,3.30p,f2.20a,f2.35a
+550,"Lennox, S.D.",0,SD,C,,10.27p,,f5.08p,8.55a,,,3.20p,2.00a,f2.15a
+562,"Parker, S.D.",0,SD,C,,10.47p,,5.29p,8.34a,,,2.50p,f12.55a,f1.20a
+569,"Marion Junction, S.D.",0,SD,C,,10.59p,,5.40p,8.22a,,,2.30p,ar 9.20p / lv 12.35a,f12.50a
+584,"Bridgewater, S.D.",0,SD,C,,11.23p,,f6.03p,f7.52a,,,1.50p,t8.20p,f11.50p
+600,"Alexandria, S.D.",0,SD,C,,11.51p,,f6.32p,f7.21a,,,1.10p,f7.30p,f10.45p
+613,"Mitchell, S.D.",1,SD,C,,ar 12.15a / lv 12.45a,,ar 6.55p,ar 6.40a / lv 7.00a,,,lv 12.45p,lv 7.05p,lv 10.00p
+625,"Mount Vernon, S.D.",0,SD,C,,1.05a,,,f6.11a,,,,,
+636,"Plankinton, S.D.",0,SD,C,,1.24a,,,5.52a,,,,,
+648,"White Lake, S.D.",0,SD,C,,1.45a,,,5.32a,,,,,
+660,"Kimball, S.D.",0,SD,C,,2.06a,,,5.11a,,,,,
+680,"Chamberlain, S.D.",1,SD,C,,2.45a,,,4.32a,,,,,
+697,"Reliance, S.D.",0,SD,C,,3.17a,,,4.00a,,,,,
+710,"Kennebec, S.D.",0,SD,C,,3.43a,,,3.35a,,,,,
+720,"Presho, S.D.",0,SD,C,,4.02a,,,3.15a,,,,,
+732,"Vivian, S.D.",0,SD,C,,4.22a,,,f2.55a,,,,,
+745,"Draper, S.D.",0,SD,C,,4.46a,,,f2.33a,,,,,
+755,"Murdo, S.D.",1,SD,C/M,,ar 5.05p / lv 4.07p,,,ar 1.04a / lv 2.12a,,,,,
+766,"Okaton, S.D.",0,SD,M,,4.25p,,,f12.40a,,,,,
+788,"Belvidere, S.D.",0,SD,M,,5.06p,,,12.01a,,,,,
+801,"Kadoka, S.D.",0,SD,M,,5.50p,,,11.30p,,,,,
+827,"Interior, S.D.",0,SD,M,,6.39p,,,10.51p,,,,,
+838,"Conata, S.D.",0,SD,M,,6.59p,,,f10.30p,,,,,
+848,"Imlay, S.D.",0,SD,M,,7.15p,,,f10.10p,,,,,
+857,"Scenic, S.D.",0,SD,M,,7.32p,,,9.53p,,,,,
+870,"Creston, S.D.",0,SD,M,,f7.53p,,,f9.31p,,,,,
+880,"Farmingdale, S.D.",0,SD,M,,f8.13p,,,9.15p,,,,,
+886,"Caputa, S.D.",0,SD,M,,8.23p,,,9.05p,,,,,
+899,"Rapid City, S.D.",1,SD,M,,ar 9.00p,,,lv 8.30p,,,,,

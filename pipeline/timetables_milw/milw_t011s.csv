@@ -1,0 +1,11 @@
+# Milwaukee Road, Table 11, Chicago - Milwaukee - Madison - Mason City - Sioux Falls, Mitchell, Rapid City (Official Guide, May 1948, page 988; table dated February 22, 1948;
+# Brendan's image, 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t011.png, printed sideways). CENTRAL TIME; MOUNTAIN TIME west of Murdo. NOT BUILT YET.
+# The table is entered as two files; the Chicago / Milwaukee - Madison rows left to Tables 16, 17 and 13 (full stops there),
+# milw_t011 (Marquette - Mason City - Canton - Mitchell - Rapid City) and milw_t011s (Canton - Sioux Falls, mixed No. 98 only). Only the stations printed are entered;
+# "See Table 13 for complete service between Chicago - Milwaukee - Madison and Marquette" (and Tables 16-17): the Madison - Marquette and Chicago / Milwaukee - Madison trips may
+# duplicate Table 13 / 16 / 17 trips; to sort out at the build.
+# This file: mixed No. 98 Canton dagger 5.20 - Sioux Falls 5.55 p.m. (the up column under "lve. Sioux Falls arr. / arr. Canton lve.").
+#train col=No98 num=98 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 98, daily except Sunday: Canton 5.20 p.m. to Sioux Falls 5.55 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="same 98 from Mitchell (milw_t011)"
+mile,station,principal,prov,tz,No98
+534,"Canton, S.D.",1,SD,C,lv 5.20p
+555,"Sioux Falls, S.D.",1,SD,C,ar 5.55p
