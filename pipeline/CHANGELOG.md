@@ -3538,3 +3538,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   a.m., three in the p.m." without times; Claude's schedule: from Waterloo 6, 8, 10 a.m., 1, 3, 5 p.m., from Cedar Falls an hour later, 30 minutes each way, every time
   shown "est.". 7.4 mi on track; Cedar Falls at Claude's point downtown. (The service went half-hourly in 1950: Brendan.)
 - Counts: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.
+
+## Version 257
+- WCF&N Cedar Rapids terminal at Brendan's approximate 1948 point (29 Nov 2026: 41 59 04.70 N, 91 39 38.69 W) on his approach piece (traces/wcfn/wcfn.geojson,
+  "Cedar Rapids terminal approach (Brendan)"). Waterloo - Cedar Rapids 61.9 mi traced / 59.28 printed: the extra is the zig-zag through the 1910 Waterloo street grid.
+- Counts unchanged: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.

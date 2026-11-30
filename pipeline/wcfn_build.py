@@ -2,7 +2,7 @@
 (timetables_wcfn/wcfn_t001.csv, rail trains only) and Waterloo - Waverly (wcfn_t002.csv); an electric interurban (owner 'wcfn', drawn as interurban track), colour Claude's
 pick (Brendan: interurban colours are unimportant). Track: Mississippi Rails' Waterloo_Cedar_Falls__Northern_RR.kmz (traces/wcfn/wcfn.geojson: the WCF&N folder less
 the "Cedar Rapids abandoned" stub; "Waterloo abandoned" kept, the only link to the Waverly line; and the 1910 Waterloo streetcar folder, which reaches the downtown terminal). Waterloo station: Brendan's terminal point (29 Nov 2026), reached over the 1910 streetcar pieces (now
-included: Cedar Rapids 61.7 mi traced / 59.28 printed, Waverly 21.3 / 22.09); Cedar Rapids and Waverly at the trace ends; other stations by printed mileage. Waterloo - Cedar Falls street cars (wcfn_t003.csv): simulated, three round trips a.m. and three p.m. as the Guide says,
+included: Cedar Rapids 61.7 mi traced / 59.28 printed, Waverly 21.3 / 22.09); Cedar Rapids at Brendan's approximate 1948 terminal (29 Nov 2026) on his approach piece; Waverly at the trace end; other stations by printed mileage. Waterloo - Cedar Falls street cars (wcfn_t003.csv): simulated, three round trips a.m. and three p.m. as the Guide says,
 no times printed (Brendan, 29 Nov 2026); Cedar Falls at Claude's point in the town (the end of a street piece). Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -15,11 +15,11 @@ ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._
 ab_lines.RAILS['wcfn'] = dict(kind='WC', label='Waterloo, Cedar Falls & Northern', own='wcfn', agency='WCFN', color='7D3C6B', pfx='WCFN')
 F = json.load(open(os.path.join(HERE, 'traces', 'wcfn', 'wcfn.geojson')))['features']
 def _feed(add):
-    for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+    for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'est' if f['properties'].get('est') else None)   # est: a straight link, drawn dashed
 ab_lines.EXT_GRAPH['sk:wcfn'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
 _cr = [f['geometry']['coordinates'] for f in F if f['properties']['name'] == 'Cedar Rapids existing']
-ENDS = {'cedar falls': (-92.4455, 42.5367), 'waterloo': (-92.335250, 42.500650), 'cedar rapids': _cr[1][-1], 'waverly': _g['Denver Jct to Waverly'][-1]}   # Waterloo: Brendan's terminal point (29 Nov 2026)
+ENDS = {'cedar falls': (-92.4455, 42.5367), 'waterloo': (-92.335250, 42.500650), 'cedar rapids': (-91.660747, 41.984639), 'waverly': _g['Denver Jct to Waverly'][-1]}   # Waterloo: Brendan's terminal point (29 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
