@@ -1,0 +1,14 @@
+# Milwaukee Road, Table 105, Coleman - Crivitz - Menominee (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t105.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed. Miles from Crivitz. The Coleman and Pound rows and the left-hand columns are cut off in the image (Table 20: Coleman, Pound, Crivitz on the Channing line): not entered.
+# No. 464 Menominee section sign 1.00 a.m. - Crivitz 2.30 a.m. (Sundays), no intermediate times.
+#train col=No469 num=469 dir=down days=daily kind=mixed note="Milwaukee Road No. 469, daily: Crivitz 11.35 a.m. to Menominee 1.05 p.m. (Official Guide, May 1948, Table 105, February 22, 1948)."
+#train col=No464 num=464 dir=up days=Sun kind=mixed note="Milwaukee Road No. 464, Sunday only: Menominee 1.00 a.m. to Crivitz 2.30 a.m. (Official Guide, May 1948, Table 105, February 22, 1948)."
+#train col=No474 num=474 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 474, daily except Sunday: Menominee 5.45 a.m. to Crivitz 7.15 a.m. (Official Guide, May 1948, Table 105, February 22, 1948)."
+mile,station,principal,prov,tz,No469,No464,No474
+0,"Crivitz, Wis.",1,WI,C,lv 11.35a,ar 2.30a,ar 7.15a
+6,"Loomis, Wis.",0,WI,C,11.59a,,f7.00a
+12,"Porterfield, Wis.",0,WI,C,12.20p,,f6.35a
+20,"Marinette, Wis.",1,WI,C,12.50p,,6.00a
+22,"Menominee, Mich.",1,MI,C,ar 1.05p,lv 1.00a,lv 5.45a

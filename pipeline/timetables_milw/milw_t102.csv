@@ -1,0 +1,9 @@
+# Milwaukee Road, Table 102, Gratiot - Shullsburg (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t102.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+#train col=No665 num=665 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 665, Monday, Wednesday and Friday: Gratiot 8.30 a.m. to Shullsburg 9.17 a.m. (Official Guide, May 1948, Table 102, February 22, 1948)."
+#train col=No666 num=666 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 666, Monday, Wednesday and Friday: Shullsburg 9.30 a.m. to Gratiot 10.16 a.m. (Official Guide, May 1948, Table 102, February 22, 1948)."
+mile,station,principal,prov,tz,No665,No666
+0,"Gratiot, Wis.",0,WI,C,lv 8.30a,ar 10.16a
+6,"Dunbarton, Wis.",0,WI,C,8.56a,9.51a
+11,"Shullsburg, Wis.",0,WI,C,ar 9.17a,lv 9.30a

@@ -1,0 +1,18 @@
+# Milwaukee Road, Table 93, Wabasha - Chippewa Falls (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t093.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond), dagger. No trains print a Chippewa Falls time: No. 561 ends and No. 550 starts at Eau Claire.
+#train col=No561 num=561 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 561, daily except Sunday: Wabasha 2.00 a.m. to Eau Claire 5.00 a.m. (Official Guide, May 1948, Table 93, February 22, 1948)."
+#train col=No555 num=555 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 555, daily except Sunday: Durand 11.45 a.m. to Red Cedar 12.05 p.m. (Official Guide, May 1948, Table 93, February 22, 1948)." links="connection to 557 at Red Cedar (Table 95)"
+#train col=No506 num=506 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 506, daily except Sunday: Red Cedar 9.30 a.m. to Durand 9.50 a.m. (Official Guide, May 1948, Table 93, February 22, 1948)." links="connection from 508 at Red Cedar (Table 95)"
+#train col=No550 num=550 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 550, daily except Sunday: Eau Claire 5.00 p.m. to Wabasha 8.00 p.m. (Official Guide, May 1948, Table 93, February 22, 1948)."
+mile,station,principal,prov,tz,No561,No555,No506,No550
+0,"Wabasha, Minn.",1,MN,C,lv 2.00a,,,ar 8.00p
+4,"Trevino, Wis.",0,WI,C,f2.15a,,,f7.15p
+19,"Durand, Wis.",1,WI,C,3.05a,lv 11.45a,ar 9.50a,6.35p
+25,"Red Cedar, Wis.",0,WI,C,3.20a,ar 12.05p,lv 9.30a,6.00p
+30,"Meridean, Wis.",0,WI,C,3.45a,,,5.46p
+37,"Caryville, Wis.",0,WI,C,4.05a,,,5.29p
+43,"Porter's Mills, Wis.",0,WI,C,f4.25a,,,f5.13p
+48,"Eau Claire, Wis.",1,WI,C,ar 5.00a,,,lv 5.00p
+60,"Chippewa Falls, Wis.",1,WI,C,,,,

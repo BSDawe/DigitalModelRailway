@@ -1,0 +1,18 @@
+# Milwaukee Road, Table 92, Madison - Portage (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t092.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Motor (triangle), daily. Miles from Madison (Madison station, then Franklin Street, as in Table 17 read the other way).
+#train col=No711 num=711 dir=down days=daily kind=motor note="Milwaukee Road No. 711, daily: Madison 10.30 p.m. to Portage 11.45 p.m. (Official Guide, May 1948, Table 92, February 22, 1948)."
+#train col=No701 num=701 dir=down days=daily kind=motor note="Milwaukee Road No. 701, daily: Madison 2.00 p.m. to Portage 3.15 p.m. (Official Guide, May 1948, Table 92, February 22, 1948)."
+#train col=No718 num=718 dir=up days=daily kind=motor note="Milwaukee Road No. 718, daily: Portage 6.40 a.m. to Madison 8.05 a.m. (Official Guide, May 1948, Table 92, February 22, 1948)."
+#train col=No700 num=700 dir=up days=daily kind=motor note="Milwaukee Road No. 700, daily: Portage 4.45 p.m. to Madison 6.05 p.m. (Official Guide, May 1948, Table 92, February 22, 1948)."
+mile,station,principal,prov,tz,No711,No701,No718,No700
+0,"Madison, Wis.",1,WI,C,lv 10.30p,lv 2.00p,ar 8.05a,ar 6.05p
+1,"Franklin Street, Wis.",0,WI,C,10.35p,2.07p,7.55a,5.57p
+5,"Darwin, Wis.",0,WI,C,f10.45p,f2.17p,f7.41a,f5.45p
+12,"Windsor, Wis.",0,WI,C,10.54p,2.28p,7.29a,
+13,"DeForest, Wis.",0,WI,C,10.58p,2.32p,7.26a,5.26p
+16,"Morrisonville, Wis.",0,WI,C,11.03p,2.36p,7.20a,5.22p
+20,"Arlington, Wis.",0,WI,C,11.12p,2.45p,7.13a,5.15p
+25,"Poynette, Wis.",0,WI,C,11.20p,2.52p,7.03a,5.06p
+37,"Portage, Wis.",1,WI,C,ar 11.45p,ar 3.15p,lv 6.40a,lv 4.45p

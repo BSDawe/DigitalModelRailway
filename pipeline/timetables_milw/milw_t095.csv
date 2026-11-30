@@ -1,0 +1,10 @@
+# Milwaukee Road, Table 95, Red Cedar - Menomonie (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t095.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+#train col=No557 num=557 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 557, daily except Sunday: Red Cedar 12.05 p.m. to Menomonie 1.15 p.m. (Official Guide, May 1948, Table 95, February 22, 1948)." links="connection from 555 at Red Cedar (Table 93)"
+#train col=No508 num=508 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 508, daily except Sunday: Menomonie 8.35 a.m. to Red Cedar 9.30 a.m. (Official Guide, May 1948, Table 95, February 22, 1948)." links="connection to 506 at Red Cedar (Table 93)"
+mile,station,principal,prov,tz,No557,No508
+0,"Red Cedar, Wis.",0,WI,C,lv 12.05p,ar 9.30a
+3,"Dunnville, Wis.",0,WI,C,f12.20p,f9.15a
+8,"Downsville, Wis.",0,WI,C,12.40p,9.00a
+17,"Menomonie, Wis.",1,WI,C,ar 1.15p,lv 8.35a

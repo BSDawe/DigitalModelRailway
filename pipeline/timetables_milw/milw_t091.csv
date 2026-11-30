@@ -1,0 +1,15 @@
+# Milwaukee Road, Table 91, Granville - North Lake (Official Guide, May 1948, page 998; table dated March 28, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t091.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond). Miles printed from Granville (0 - 20): entered as 100 + that (Granville is mile 100 of Table 85). No. 333 a (Monday, Wednesday and Friday); No. 332's sign
+# at North Lake 10.00 looks like a section sign: entered a like No. 333 (TO CHECK).
+#train col=No333 num=333 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 333, Monday, Wednesday and Friday: Granville 7.00 a.m. to North Lake 9.45 a.m. (Official Guide, May 1948, Table 91, March 28, 1948)."
+#train col=No332 num=332 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 332, Monday, Wednesday and Friday: North Lake 10.00 a.m. to Granville 11.50 a.m. (Official Guide, May 1948, Table 91, March 28, 1948)."
+mile,station,principal,prov,tz,No333,No332
+100,"Granville, Wis.",0,WI,C,lv 7.00a,ar 11.50a
+104,"Menomonee Falls, Wis.",0,WI,C,7.30a,11.35a
+108,"Lannon, Wis.",0,WI,C,7.45a,11.15a
+111,"Sussex, Wis.",0,WI,C,8.30a,10.55a
+112,"West Sussex, Wis.",0,WI,C,8.45a,10.40a
+117,"Merton, Wis.",0,WI,C,9.30a,10.15a
+120,"North Lake, Wis.",0,WI,C,ar 9.45a,lv 10.00a

@@ -1,0 +1,14 @@
+# Milwaukee Road, Table 109, Lone Rock - Richland Center (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t109.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond). No. 333's day sign at Lone Rock 12.03 is unclear (dagger or double dagger): entered dagger. The five "Bus." columns are buses (Lone Rock *11.15 p.m., *3.55 p.m.,
+# dagger 7.40 a.m.; Richland Center dagger 7.00 a.m., *3.00 p.m., *10.20 p.m.): not entered.
+#train col=No333 num=333 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 333, daily except Sunday: Lone Rock 12.03 p.m. to Richland Center 12.48 p.m. (Official Guide, May 1948, Table 109, February 22, 1948)."
+#train col=No395 num=395 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 395, daily except Sunday: Lone Rock 3.15 p.m. to Richland Center 3.55 p.m. (Official Guide, May 1948, Table 109, February 22, 1948)."
+#train col=No396 num=396 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 396, daily except Sunday: Richland Center 9.10 a.m. to Lone Rock 9.50 a.m. (Official Guide, May 1948, Table 109, February 22, 1948)."
+#train col=No318 num=318 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 318, daily except Sunday: Richland Center 2.00 p.m. to Lone Rock 2.45 p.m. (Official Guide, May 1948, Table 109, February 22, 1948)."
+mile,station,principal,prov,tz,No333,No395,No396,No318
+0,"Lone Rock, Wis.",1,WI,C,lv 12.03p,lv 3.15p,ar 9.50a,ar 2.45p
+6,"Gotham, Wis.",0,WI,C,f12.18p,f3.30p,f9.35a,f2.30p
+10,"Twin Bluffs, Wis.",0,WI,C,12.28p,3.40p,9.25a,2.15p
+16,"Richland Center, Wis.",1,WI,C,ar 12.48p,ar 3.55p,lv 9.10a,lv 2.00p

@@ -1,0 +1,12 @@
+# Milwaukee Road, Table 100, Calamine - Platteville (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t100.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond). Nos. 767 / 766 n (Tuesday only), Belmont - Platteville.
+#train col=No721 num=721 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 721, daily except Sunday: Calamine 2.45 p.m. to Platteville 3.40 p.m. (Official Guide, May 1948, Table 100, February 22, 1948)."
+#train col=No767 num=767 dir=down days=Tue kind=mixed note="Milwaukee Road No. 767, Tuesday only: Belmont 11.55 a.m. to Platteville 12.20 p.m. (Official Guide, May 1948, Table 100, February 22, 1948)."
+#train col=No766 num=766 dir=up days=Tue kind=mixed note="Milwaukee Road No. 766, Tuesday only: Platteville 10.30 a.m. to Belmont 10.55 a.m. (Official Guide, May 1948, Table 100, February 22, 1948)."
+#train col=No706 num=706 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 706, daily except Sunday: Platteville 12.50 p.m. to Calamine 1.45 p.m. (Official Guide, May 1948, Table 100, February 22, 1948)."
+mile,station,principal,prov,tz,No721,No767,No766,No706
+0,"Calamine, Wis.",0,WI,C,lv 2.45p,,,ar 1.45p
+10,"Belmont, Wis.",0,WI,C,3.10p,lv 11.55a,ar 10.55a,1.15p
+17,"Platteville, Wis.",1,WI,C,ar 3.40p,ar 12.20p,lv 10.30a,lv 12.50p

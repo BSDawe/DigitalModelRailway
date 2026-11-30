@@ -1,0 +1,14 @@
+# Milwaukee Road, Table 94, Sparta - Viroqua (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t094.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond), dagger. Entered as milw_t094 (Sparta - Westby - Viroqua) and milw_t094c (Sparta - Westby Junction - Coon Valley - Chaseburg).
+#train col=No655 num=655 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 655, daily except Sunday: Sparta 9.00 a.m. to Viroqua 11.15 a.m. (Official Guide, May 1948, Table 94, February 22, 1948)."
+#train col=No658 num=658 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 658, daily except Sunday: Viroqua 1.45 p.m. to Sparta 3.15 p.m. (Official Guide, May 1948, Table 94, February 22, 1948)."
+mile,station,principal,prov,tz,No655,No658
+0,"Sparta, Wis.",1,WI,C,lv 9.00a,ar 3.15p
+6,"Leon, Wis.",0,WI,C,f9.08a,f3.00p
+12,"Melvina, Wis.",0,WI,C,9.25a,2.45p
+19,"Cashton, Wis.",0,WI,C,9.55a,2.30p
+22,"Newry, Wis.",0,WI,C,f10.05a,f2.15p
+27,"Westby, Wis.",0,WI,C,10.35a,2.00p
+35,"Viroqua, Wis.",1,WI,C,ar 11.15a,lv 1.45p

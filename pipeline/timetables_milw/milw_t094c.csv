@@ -1,0 +1,12 @@
+# Milwaukee Road, Table 94, Sparta - Westby Junction - Chaseburg (Official Guide, May 1948, page 998; table dated February 22, 1948; Brendan's image, 30 Nov 2026; scan in the private
+# repo, scans/og1948_milw/milw_t094.png). CENTRAL TIME. NOT BUILT YET. Signs (legend, page 998): * daily; dagger daily except Sunday; pilcrow daily except Monday; section sign Sunday
+# only; a Monday, Wednesday and Friday; e Monday, Wednesday and Saturday only; n Tuesday only; diamond mixed train; triangle motor; f stops on signal.
+# Mixed (diamond), a (Monday, Wednesday and Friday). Nos. 955 / 958 run through Sparta - Westby Junction without stopping (Leon - Newry "--"); the Chaseburg branch miles are printed
+# from Westby Junction (0 - 16). Westby Junction's mileage from Sparta is not printed: entered 27 (as Westby), a guess.
+#train col=No955 num=955 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 955, Monday, Wednesday and Friday: Sparta 10.00 a.m. to Chaseburg 12.10 p.m. (Official Guide, May 1948, Table 94, February 22, 1948)."
+#train col=No958 num=958 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 958, Monday, Wednesday and Friday: Chaseburg 12.50 p.m. to Sparta 2.50 p.m. (Official Guide, May 1948, Table 94, February 22, 1948)."
+mile,station,principal,prov,tz,No955,No958
+0,"Sparta, Wis.",1,WI,C,lv 10.00a,ar 2.50p
+27,"Westby Junction, Wis.",0,WI,C,11.20a,1.45p
+37,"Coon Valley, Wis.",0,WI,C,11.50a,1.15p
+43,"Chaseburg, Wis.",0,WI,C,ar 12.10p,lv 12.50p
