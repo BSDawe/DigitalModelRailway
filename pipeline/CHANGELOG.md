@@ -3511,3 +3511,11 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Crandic terminals at Brendan's points (29 Nov 2026): Cedar Rapids 41 58 46.63 N, 91 40 00.07 W; Iowa City (estimated) 41 39 08.08 N, 91 32 02.05 W; snapped to the track
   (Cedar Rapids 0.1 km, the end of the "Cedar Rapids abandoned" piece). 27.6 mi traced, 27.25 printed.
 - Counts unchanged: 825 lines, 5748 trips, 9717 stops, 83 agencies; check_gtfs 0 problems.
+
+## Version 254
+- The Des Moines & Central Iowa, Beaver Valley Division (Brendan, 29 Nov 2026; Official Guide, May 1948, table dated March, 1948; timetables_dmci/dmci_t001.csv): Nos. 2, 4, 6
+  Perry - Des Moines and 3, 5, 7 back, daily. New step dmci_build.py (as crandic_build.py); electric interurban (owner dmci in INTER_OWN, kind DC), steel blue #4a7a96 (Claude's
+  pick). Track: Mississippi Rails' KMZ (traces/dmci/dmci.geojson: Perry - Granger - Camp Dodge - Beaver Valley Jct. and the Harris line into Des Moines; the Woodward, Urbandale,
+  Colfax and Fort Des Moines pieces left out): 34.8 mi traced, 34.7 printed. Terminals at the trace ends (Des Moines approximate, 0.6 km from the FDDM&S terminal: a separate
+  station for now); other stations by printed mileage. In the "Fort Dodge and Des Moines" view.
+- Counts: 826 lines, 5754 trips, 9732 stops, 84 agencies; check_gtfs 0 problems.

@@ -1,0 +1,25 @@
+# Des Moines & Central Iowa Railway, Beaver Valley Division, between Perry and Des Moines (Official Guide, May 1948; table dated March, 1948; Brendan's image, 29 Nov 2026;
+# private repo scans/og1948_dmci/). CENTRAL TIME. Miles as printed from Perry. All trains daily (*); + coupon stations (Perry, Granger, Herrold, Des Moines; not a stopping sign).
+# Nos. 2, 4, 6 Perry - Des Moines; Nos. 3, 5, 7 Des Moines - Perry. Total miles operated 50.12. An electric interurban.
+#train col=No6 num=6 dir=down days=daily kind=passenger note="Des Moines & Central Iowa No. 6, daily: Perry 4.50p to Des Moines 6.00p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No4 num=4 dir=down days=daily kind=passenger note="Des Moines & Central Iowa No. 4, daily: Perry 8.50a to Des Moines 10.00a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No2 num=2 dir=down days=daily kind=passenger note="Des Moines & Central Iowa No. 2, daily: Perry 6.10a to Des Moines 7.20a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No3 num=3 dir=up days=daily kind=passenger note="Des Moines & Central Iowa No. 3, daily: Des Moines 7.30a to Perry 8.40a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No5 num=5 dir=up days=daily kind=passenger note="Des Moines & Central Iowa No. 5, daily: Des Moines 3.30p to Perry 4.40p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No7 num=7 dir=up days=daily kind=passenger note="Des Moines & Central Iowa No. 7, daily: Des Moines 6.15p to Perry 7.25p (Official Guide, May 1948; table dated March, 1948)."
+mile,station,principal,prov,tz,No6,No4,No2,No3,No5,No7
+0,"Perry, Iowa",1,IA,C,lv 4.50p,lv 8.50a,lv 6.10a,ar 8.40a,ar 4.40p,ar 7.25p
+5.0,"Gardiner, Iowa",0,IA,C,4.59p,8.59a,6.19a,8.29a,4.29p,7.14p
+8.1,"Beaver Park, Iowa",0,IA,C,5.03p,9.03a,6.23a,8.24a,4.24p,7.09p
+11.3,"Moran, Iowa",1,IA,C,5.09p,9.09a,6.29a,8.20a,4.20p,7.05p
+13.9,"Chamberlin, Iowa",0,IA,C,5.13p,9.13a,6.33a,8.15a,4.15p,7.00p
+17.0,"Granger, Iowa",1,IA,C,5.19p,9.19a,6.39a,8.10a,4.10p,6.55p
+18.7,"Miller, Iowa",0,IA,C,5.24p,9.24a,6.44a,8.05a,4.05p,6.50p
+19.7,"Stowes, Iowa",0,IA,C,5.26p,9.26a,6.46a,8.03a,4.03p,6.48p
+22.3,"Herrold, Iowa",0,IA,C,5.29p,9.29a,6.49a,8.00a,4.00p,6.45p
+24.2,"Camp Dodge, Iowa",0,IA,C,5.32p,9.32a,6.52a,7.55a,3.55p,6.40p
+26.3,"Johnston, Iowa",0,IA,C,5.35p,9.35a,6.55a,7.51a,3.51p,6.36p
+28.6,"Lovington, Iowa",0,IA,C,5.39p,9.39a,6.59a,7.47a,3.47p,6.32p
+29.8,"Acme, Iowa",0,IA,C,5.42p,9.42a,7.02a,7.44a,3.44p,6.29p
+31.0,"Beaver Valley Junction, Iowa",0,IA,C,5.45p,9.45a,7.05a,7.42a,3.42p,6.27p
+34.7,"Des Moines, Iowa",1,IA,C,ar 6.00p,ar 10.00a,ar 7.20a,lv 7.30a,lv 3.30p,lv 6.15p

@@ -743,6 +743,14 @@
     "timetables_crandic/cr_t001.csv",
     "traces/crandic/crandic.geojson"
    ]
+  },
+  {
+   "name": "dmci_build",
+   "script": "dmci_build.py",
+   "inputs": [
+    "timetables_dmci/dmci_t001.csv",
+    "traces/dmci/dmci.geojson"
+   ]
   }
  ]
 }
