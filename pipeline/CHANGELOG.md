@@ -3563,3 +3563,16 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   the city; the Colwell line joins it just east of the terminal. The dashed link is gone; Charles City at the piece start. Colwell - Charles City 7.8 mi traced / 7.9
   printed, Charles City - Marble Rock 14.1 / 13.1.
 - Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 261
+- Electrified main line (Brendan, 29 Nov 2026; IDEAS.md): electrified stretches of steam railways, and the Butte, Anaconda & Pacific, drawn solid at main-line width in the
+  railway's colour (no white dashes); interurbans (L&PS, Illinois Terminal ...) keep the interurban style. New electrified.py, applied at assembly (build.finish): corridors
+  between named stations / points, and every main-line track drawn within 30 m of one is marked ('elec' on the line's segments; owners unchanged), so shared track is
+  marked whoever draws it (the B.C. Electric's run over the New Westminster bridge: the CN / GN track there). Stretches: CN Montreal (Central - Mount Royal Tunnel -
+  St. Eustache, - Montreal Nord, - Turcot (Claude's approximate point), - Bridge Street); N.Y.C. Grand Central - Harmon; New Haven Grand Central - New Haven; New Haven /
+  Pennsylvania Hell Gate - Washington; St. Clair Tunnel Sarnia - Port Huron; Detroit River Tunnel Detroit - Windsor (to Windsor Towers 2 and 3: points wanted); GN Skykomish -
+  Wenatchee; Milwaukee Othello - Seattle / Tacoma; IC Kensington - Randolph Street (the South Shore zone); BA&P throughout (owner bap; not the NP's Butte - Silver Bow).
+  The NP and CP are never marked (their track runs beside two stretches); runs under 300 m (crossings) dropped. Colour guide: Main line / Electrified main line / Interurban.
+  Checked against Trains Magazine's list of electrifications (route miles: Detroit River Tunnel 5, St. Clair Tunnel 4, GN Cascade 73).
+- The MC - IC Connector at Kensington is Michigan Central track to the IC main line (Brendan: mislabelled IC; traces/maritimes/mc.geojson, tools/mar_import_mc.py); on_build re-run.
+- Counts unchanged: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.

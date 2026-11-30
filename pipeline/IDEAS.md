@@ -5,7 +5,7 @@ done one day. When an idea is taken up, it moves to TODO.md (or straight into a 
 Started 27 November 2026 (Brendan: "an ideas md for things like this").
 
 ## Map and drawing
-- **Electrified track** (Brendan, 27 Nov 2026). Show electrified stretches of steam railways. Claude's suggestion: draw them like interurban track (solid, no white
+- **Electrified track** (Brendan, 27 Nov 2026). BUILT in Version 261 (electrified.py); the notes below kept for the history. Show electrified stretches of steam railways. Claude's suggestion: draw them like interurban track (solid, no white
   dashes) but at main-line width, with one line in the colour guide ("Solid line: electrified"); interurbans already read as electric. Data: a short table of
   electrified stretches by railway and end points, applied like the owner segments; no control. On the map now: CN Mount Royal Tunnel (Montreal Central), N.Y.C. into
   Grand Central, New Haven and Pennsylvania New York - Washington, Michigan Central Detroit River tunnel, CN St. Clair Tunnel (electric to 1958), GN Cascade Tunnel

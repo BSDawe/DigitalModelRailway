@@ -52,7 +52,7 @@ def km(a, b): return math.hypot((a[0] - b[0]) * 111.32 * math.cos(math.radians(a
 # Michigan Southern (Porter wye - the state line - Englewood - La Salle Street; Brendan: "a MC train to La Salle will diverge at Porter and take the main NYC line into La Salle Street").
 # The V210 dashed estimates are gone.
 CHI = {'IL/IN State Line to South Bend IN': 'nyc', 'LS&MS NYC': 'nyc', 'NYC-LaSalle Track': 'nyc', 'Terminal Track': 'nyc', 'Porter (Wye Track)': 'nyc', 'Untitled Path@-87.612': 'nyc',
-       'Centralia to Chicago': 'ic', 'Central Station Connector': 'ic', 'MC-IC Connector': 'ic'}
+       'Centralia to Chicago': 'ic', 'Central Station Connector': 'ic', 'MC-IC Connector': 'nyc'}   # MC-IC Connector: Michigan Central track to the IC main line (Brendan, 29 Nov 2026: mislabelled IC)
 if len(sys.argv) > 2:
     z2 = zipfile.ZipFile(sys.argv[2]); s2 = z2.read([n for n in z2.namelist() if n.endswith('.kml')][0])
     got = set()

@@ -1,0 +1,111 @@
+"""Electrified main-line track (Brendan, 29 Nov 2026): steam railways' electrified stretches, and the Butte, Anaconda & Pacific, are drawn solid at main-line width
+(no white dashes) in the railway's own colour; one line in the colour guide. Interurbans (L&PS, Illinois Terminal and the rest) keep the interurban style.
+Applied at assembly (build.finish): each stretch below gives a corridor (a slice of one line's route between two stations or points); every main-line route point within
+TOL metres of a corridor is electric, so a stretch drawn by another line (owner 'none' elsewhere) or by a different owner is marked wherever it is drawn. The line's
+segments are rewritten with 'elec': 1 on the electric parts (owners unchanged). OWNERS: railways electric throughout.
+Limits (Brendan, 29 Nov 2026; Trains Magazine's list of electrifications as a check):
+- CN Montreal: Central Station - Mount Royal Tunnel - St. Eustache (the Deux Montagnes line), Central - Montreal Nord, Central - Turcot (yard; Claude's approximate point),
+  Central - Bridge Street.
+- N.Y.C.: Grand Central - Harmon. New Haven: Grand Central - New Haven station (New Haven Union Station point, Claude's). Pennsylvania: the whole Hell Gate - Washington
+  main line on the map (with the New Haven's New Rochelle - Hell Gate - Penn Station route).
+- CN St. Clair Tunnel, Sarnia - Port Huron (4 route miles). Michigan Central Detroit River Tunnel, Detroit - Windsor (5 route miles; on to Windsor Towers 2 and 3:
+  points wanted, the station meanwhile).
+- GN Cascade Tunnel, Skykomish - Wenatchee (73 route miles). Milwaukee Road Coast Division, Othello - Seattle and the Tacoma line.
+- Illinois Central suburban zone where the South Shore runs: Kensington - Randolph Street.
+- B.C. Electric over the New Westminster bridge: the CN / GN track the Chilliwack line shares there, between the BCER junction points.
+- Butte, Anaconda & Pacific: all its own track (owner bap; not the NP's Butte - Silver Bow track)."""
+import math
+TOL = 30.0
+NEW_HAVEN = (-72.9267, 41.2977)        # New Haven Union Station (Claude's point)
+TURCOT = (-73.5925, 45.4718)           # CN Turcot yard (Claude's approximate point, 29 Nov 2026)
+STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
+    ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
+    ('oncn064m', 'CN_MONTREAL_CENTRAL', 'CN_MONTREAL_NORD'),
+    ('oncn075a', 'CN_MONTREAL_CENTRAL', TURCOT),
+    ('oncn001', 'CN_BRIDGE_STREET', 'CN_MONTREAL_CENTRAL'),
+    ('onmc006', 'NYC_HARMON_N_Y', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y'),
+    ('oncn051n', NEW_HAVEN, 'CN_NEW_YORK_GRAND_CENTRAL_N_Y'),
+    ('oncn051v', NEW_HAVEN, 'CN_WASHINGTON_UNION_D_C'),
+    ('oncn090s', 'CN_SARNIA', 'CN_PORT_HURON_TUNNEL_MICH'),
+    ('onmc006', 'NYC_DETROIT_MICH', 'NYC_WINDSOR'),
+    ('gn_main', 'GN_SKYKOMISH', 'GN_WENATCHEE'),
+    ('milw_main', 'MILW_OTHELLO', None),
+    ('milw_tac', None, None),
+    ('cssb', 'IC_RANDOLPH_STREET', 'NYC_KENSINGTON_ILL'),
+]
+OWNERS = {'bap'}
+NEVER = {'np', 'cp'}       # railways with no electrification in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster)
+MIN_RUN = 300.0            # metres: shorter electric runs (crossings, a touch at a junction) are dropped
+BCER_BOX = (-122.92, -122.87, 49.19, 49.23)   # the New Westminster bridge: main-line track within TOL of the BCER Chilliwack route here
+
+def _m(lat): return 111320.0 * math.cos(math.radians(lat)), 110540.0
+def _chain_of(L, ref):
+    if ref is None: return None
+    if isinstance(ref, str):
+        for s in L['stations']:
+            if s['gid'] == ref: return s['chain']
+        raise KeyError(f"electrified: {ref} not on {L['key']}")
+    kx, ky = _m(ref[1]); best = min(L['route'], key=lambda q: ((q[0] - ref[0]) * kx) ** 2 + ((q[1] - ref[1]) * ky) ** 2)
+    return best[2]
+def _slice(L, a, b):
+    R = L['route']; a = R[0][2] if a is None else a; b = R[-1][2] if b is None else b
+    lo, hi = min(a, b), max(a, b)
+    return [q for q in R if lo - 1 <= q[2] <= hi + 1]
+
+class _Index:   # corridor segments in a coarse grid, for point-distance tests
+    def __init__(self): self.g = {}
+    def add(self, P):
+        for p, q in zip(P, P[1:]):
+            for cx in range(int(min(p[0], q[0]) * 100) - 1, int(max(p[0], q[0]) * 100) + 2):
+                for cy in range(int(min(p[1], q[1]) * 100) - 1, int(max(p[1], q[1]) * 100) + 2): self.g.setdefault((cx, cy), []).append((p, q))
+    def near(self, x, y):
+        kx, ky = _m(y)
+        for p, q in self.g.get((int(x * 100), int(y * 100)), ()):
+            ax, ay = (p[0] - x) * kx, (p[1] - y) * ky; bx, by = (q[0] - x) * kx, (q[1] - y) * ky
+            dx, dy = bx - ax, by - ay; L2 = dx * dx + dy * dy
+            t = 0 if L2 == 0 else max(0, min(1, -(ax * dx + ay * dy) / L2))
+            if (ax + t * dx) ** 2 + (ay + t * dy) ** 2 <= TOL * TOL: return True
+        return False
+
+def apply(viz):
+    LK = {L['key']: L for L in viz['lines']}; ix = _Index(); missing = []
+    for key, a, b in STRETCHES:
+        L = LK.get(key)
+        if not L: missing.append(key); continue
+        ix.add(_slice(L, _chain_of(L, a), _chain_of(L, b)))
+    x0, x1, y0, y1 = BCER_BOX
+    ix.add([q for q in viz.get('route', []) if x0 < q[0] < x1 and y0 < q[1] < y1])
+    n = 0
+    for L in viz['lines']:
+        if not L.get('mainline') or L.get('water'): continue
+        R = L['route']; segs = L.get('segments') or []
+        def owner_est(d):
+            s = next((s for s in segs if s['a'] <= d <= s['b']), None)
+            return (s['owner'], bool(s.get('est'))) if s else (L.get('owner'), False)
+        el = [ix.near(q[0], q[1]) for q in R]
+        for i in range(len(R)):                                       # a short run (a crossing) is not an electrification
+            if el[i] and (i == 0 or not el[i - 1]):
+                j = i
+                while j + 1 < len(R) and el[j + 1]: j += 1
+                if R[j][2] - R[i][2] < MIN_RUN:
+                    for k in range(i, j + 1): el[k] = False
+        cuts = sorted({c for s in segs for c in (s['a'], s['b'])} | {q[2] for q in R})
+        elec_iv = [(R[i][2], R[i + 1][2]) for i in range(len(R) - 1) if el[i] and el[i + 1]]
+        if not elec_iv and not any(owner_est((R[i][2] + R[i + 1][2]) / 2)[0] in OWNERS for i in range(len(R) - 1)): continue
+        ev = set(); j = 0
+        out = []
+        for c0, c1 in zip(cuts, cuts[1:]):
+            if c1 <= c0: continue
+            mid = (c0 + c1) / 2; o, est = owner_est(mid)
+            while j < len(elec_iv) and elec_iv[j][1] < mid: j += 1
+            e = (j < len(elec_iv) and elec_iv[j][0] <= mid <= elec_iv[j][1]) or o in OWNERS
+            if est or o in NEVER: e = False
+            if o == L.get('owner') and not est and not e: continue
+            seg = dict(owner=o, a=c0, b=c1)
+            if est: seg['est'] = 1
+            if e: seg['elec'] = 1
+            if out and out[-1]['owner'] == o and bool(out[-1].get('est')) == est and bool(out[-1].get('elec')) == e and abs(out[-1]['b'] - c0) < 1e-6: out[-1]['b'] = c1
+            else: out.append(seg)
+        if any(s.get('elec') for s in out): n += 1
+        L['segments'] = out
+    return n, missing

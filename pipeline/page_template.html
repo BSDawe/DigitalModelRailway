@@ -109,6 +109,7 @@ details.rails summary { cursor: pointer; font: 600 12px/1.6 var(--display); colo
 details.rails .legend { margin-top: 4px; }
 .sw.ring { width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
 .sw.ring.c { border-color: var(--local); } .sw.ring.b { border-color: var(--lake); } .sw.ring.l { border-color: var(--lulu); } .sw.ring.n { border-color: var(--nwm); }
+.sw.trk { width: 24px; height: 5px; border-radius: 0; background: var(--ink); } .sw.trk.dash { background: repeating-linear-gradient(90deg, var(--dash) 0 5px, transparent 5px 10px) center / 100% 2px no-repeat, var(--ink); } .sw.trk.inter { height: 4px; }
 .sw.sq { width: 9px; height: 9px; border-radius: 1px; background: var(--paper); border: 2px solid var(--tie); }
 .sw.dia { width: 8px; height: 8px; border-radius: 1px; background: var(--paper); border: 2px solid var(--tie); transform: rotate(45deg); margin: 0 2px; }
 .sw.boat { width: 20px; height: 8px; border-radius: 2px 8px 8px 2px / 2px 4px 4px 2px; background: linear-gradient(90deg, var(--loco) 0 12%, var(--paper) 12% 34%, var(--cpss-funnel) 34% 46%, var(--paper) 46% 62%, var(--loco) 62%); border: 1.5px solid var(--loco); box-sizing: border-box; }
@@ -248,6 +249,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, .trow:focus-vis
     <!-- legend:end -->
     <div class="legend"><span><i class="sw ring bcer"></i>Interurban station</span><span><i class="sw sq"></i>Railway station</span><span><i class="sw dia"></i>Steamer landing</span>
     </div>
+    <div class="legend"><span><i class="sw trk dash"></i>Main line</span><span><i class="sw trk"></i>Electrified main line</span><span><i class="sw trk inter"></i>Interurban</span></div>
     <div class="typenote">Light face type, a.m. hours; heavy face type, p.m. hours.</div>
   </header>
 
@@ -630,7 +632,7 @@ const INTER_KIND = new Set(['CW', 'WC', 'DC', 'CI', 'IT', 'FD', 'BM', 'P', 'E', 
 for (const s of ST) { const ks = Object.keys(s.chains || {}); s.inter = ks.length > 0 && ks.every(k => INTER_KIND.has(LINE_OF[k]?.kind)); }   // a station only interurbans use (not one shared with a steam railway)
 const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
   const RR = ROUTES[L.key], runs = [];
-  const ownerAt = d => { const s = (L.segments || []).find(s => d >= s.a && d <= s.b); return s ? s.owner + (s.est ? '~' : '') : L.owner; };   // ~: a straight-line estimate
+  const ownerAt = d => { const s = (L.segments || []).find(s => d >= s.a && d <= s.b); return s ? s.owner + (s.est ? '~' : '') + (s.elec ? '^' : '') : L.owner; };   // ~: a straight-line estimate; ^: electrified (electrified.py)
   let cur = null;                                                 // each stretch between two points takes the owner at its middle (a long straight
   const cuts = [...new Set((L.segments || []).flatMap(s => [s.a, s.b]))].sort((a, b) => a - b);
   for (let i = 1; i < RR.pts.length; i++) {                       // stretch of track has no points between its ends)
@@ -643,7 +645,7 @@ const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
       cur.pts.push(q);
     }
   }
-  for (const r of runs) { r.est = r.owner.endsWith('~'); r.owner = r.owner.replace('~', ''); r.pts = r.pts.filter(Boolean); if (r.owner !== 'none' && r.pts.length > 1) r.lods = pieces(r.pts); }
+  for (const r of runs) { r.elec = r.owner.endsWith('^'); r.owner = r.owner.replace('^', ''); r.est = r.owner.endsWith('~'); r.owner = r.owner.replace('~', ''); r.pts = r.pts.filter(Boolean); if (r.owner !== 'none' && r.pts.length > 1) r.lods = pieces(r.pts); }
   return { L, runs };
 });
 
@@ -726,8 +728,8 @@ function renderBase() {
     if (!r.lods) continue;
     if (r.owner === 'water') { g.setLineDash([1 / k, 5 / k]); g.lineCap = 'round'; g.strokeStyle = colors['ink-soft']; g.lineWidth = 1.6 / k; strokePieces(g, r.lods, k, box); g.lineCap = 'butt'; continue; }   // a train ferry: the train crosses on a water line, no track (Windsor - Detroit, Brendan 31 Oct 2026)
     if (r.est) { g.setLineDash([7 / k, 7 / k]); g.strokeStyle = colors[r.owner]; g.lineWidth = 2.2 / k; strokePieces(g, r.lods, k, box); continue; }   // no track to follow: a straight line from station to station, drawn broken
-    g.setLineDash([]); g.strokeStyle = colors[r.owner]; g.lineWidth = (INTER_OWN.has(r.owner) ? 2.6 : 3.2) / k; strokePieces(g, r.lods, k, box);
-    if (INTER_OWN.has(r.owner)) continue;                           // interurban track: a solid line, like the Chilliwack line
+    g.setLineDash([]); g.strokeStyle = colors[r.owner]; g.lineWidth = (INTER_OWN.has(r.owner) && !r.elec ? 2.6 : 3.2) / k; strokePieces(g, r.lods, k, box);
+    if (INTER_OWN.has(r.owner) || r.elec) continue;                // electrified main line (Brendan, 29 Nov 2026): solid, main-line width, no white dashes                           // interurban track: a solid line, like the Chilliwack line
     g.setLineDash([6 / k, 6 / k]); g.strokeStyle = colors.dash; g.lineWidth = 1.6 / k; strokePieces(g, r.lods, k, box);
   }
   g.setLineDash([]); g.lineCap = 'round';

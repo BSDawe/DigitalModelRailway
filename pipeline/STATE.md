@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 260). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 261). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -254,6 +254,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   run it by hand after adding a railway (its NAME table needs the new railway's name).
 - **Station panels** (Brendan, 26 Nov 2026): "<railway short name> Mile <n>" and "<owner> station, also served by <railways, once each>"; placement and source remarks stay out
   of the panel (station_names.panel_note) and in the feed's stop descriptions.
+- **Electrified main line** (Brendan, 29 Nov 2026): electrified stretches of steam railways and the BA&P drawn solid at main-line width in the owner's colour; interurbans keep their style; shared track drawn as main line where it is main line (the BCER over the New Westminster bridge). The stretches are the table in electrified.py (applied at assembly).
 - **Rapid transit** (Brendan, 25 Nov 2026): 'L' (CTA) track is its own owner class (RAPID_OWN in the page), drawn like interurban track, dark blue; no on / off control. Lines whose
   two directions use different track (the Loop) are two lines, one per direction, the shared track drawn once (owner none on the second).
 - Track hand correction (24 Nov 2026): tools/export_track_kml.py OUT.kml KEY... writes the drawn lines as a KML (pieces "<key>-NN | A - B", station pins "<gid> | name");
@@ -359,6 +360,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 261: electrified main-line track drawn solid (electrified.py, at assembly); MC - IC connector is MC track.
 - 260: Charles City Western terminal at the start of the Marble Rock piece (no gap).
 - 259: the Charles City Western (ccw_build.py).
 - 258: WCF&N Cedar Rapids cars out of Waterloo on Brendan's route.
@@ -385,7 +387,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
-- 175: the North Sydney - Port aux Basques steamer named Cabot Strait.
 - 172 - 174: the Newfoundland Railway coastal boats from reported positions; outports as minor stops; the Burgeo run whole.
 - 169 - 171: Furness Red Cross and Blue Peter ships; Fort Amherst to Bermuda; ocean lanes kept off land; Argentia branch from OSM.
 - 168: CN Montreal District employee timetable (June 1948): stations, Montreal Nord locals, Oka trains (ETT_MONTREAL_1948.md).
