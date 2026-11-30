@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 257). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 258). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -358,6 +358,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 258: WCF&N Cedar Rapids cars out of Waterloo on Brendan's route.
 - 257: WCF&N Cedar Rapids terminal on Brendan's approach piece.
 - 256: WCF&N Waterloo terminal at Brendan's point; Waterloo - Cedar Falls street cars simulated.
 - 255: the Waterloo, Cedar Falls & Northern (wcfn_build.py).
@@ -380,7 +381,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
-- 179: the Newfoundland Railway on its summer schedule (May 1949 folder times, July 1948 notice days; tools/nfr_1949.py).
 - 178: CP No. 14 arrives Minneapolis 6.10 a.m. (1948 C&NW timetable); the feed check is clean.
 - 177: trips setting out between midnight and 3 a.m. Pacific shown the night before (the Bar Haven; 152 trips in all).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.

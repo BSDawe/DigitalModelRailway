@@ -3543,3 +3543,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - WCF&N Cedar Rapids terminal at Brendan's approximate 1948 point (29 Nov 2026: 41 59 04.70 N, 91 39 38.69 W) on his approach piece (traces/wcfn/wcfn.geojson,
   "Cedar Rapids terminal approach (Brendan)"). Waterloo - Cedar Rapids 61.9 mi traced / 59.28 printed: the extra is the zig-zag through the 1910 Waterloo street grid.
 - Counts unchanged: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.
+
+## Version 258
+- WCF&N Cedar Rapids cars out of Waterloo on Brendan's route (29 Nov 2026; traces/wcfn/wcfn.geojson, "route out of Waterloo (Brendan)"): the street-grid zig-zag is gone.
+  Waterloo - Cedar Rapids 59.5 mi traced / 59.28 printed.
+- Counts unchanged: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.
