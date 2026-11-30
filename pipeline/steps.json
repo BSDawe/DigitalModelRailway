@@ -751,6 +751,15 @@
     "timetables_dmci/dmci_t001.csv",
     "traces/dmci/dmci.geojson"
    ]
+  },
+  {
+   "name": "wcfn_build",
+   "script": "wcfn_build.py",
+   "inputs": [
+    "timetables_wcfn/wcfn_t001.csv",
+    "timetables_wcfn/wcfn_t002.csv",
+    "traces/wcfn/wcfn.geojson"
+   ]
   }
  ]
 }

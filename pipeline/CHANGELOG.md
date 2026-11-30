@@ -3520,3 +3520,13 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   station for now); other stations by printed mileage. In the "Fort Dodge and Des Moines" view.
 - Counts: 826 lines, 5754 trips, 9732 stops, 84 agencies; check_gtfs 0 problems.
 - Des Moines terminal at Brendan's point (29 Nov 2026: 41 35 20.91 N, 93 37 12.56 W); it lies 60 m past the trace end, so the drawn station is unchanged.
+
+## Version 255
+- The Waterloo, Cedar Falls & Northern (Brendan, 29 Nov 2026; Official Guide, May 1948, tables dated March, 1948; timetables_wcfn/): Waterloo - Cedar Rapids rail trains
+  Nos. 4, 18, 20 / 15, 19, 21 (the bus columns and the bus-only Washburn and Vinton left out) and Waterloo - Waverly Nos. 35, 37 / 36, 38, all daily. The Waterloo - Cedar Falls
+  street car service (three round trips a.m., three p.m., no times) not entered. New step wcfn_build.py (as dmci_build.py, two lines); electric interurban (owner wcfn in
+  INTER_OWN, kind WC), plum #7d3c6b (Claude's pick). Track: Mississippi Rails' KMZ (traces/wcfn/wcfn.geojson: the WCF&N folder; "Waterloo abandoned" kept as the only link to
+  the Waverly line; the Cedar Rapids abandoned stub and the 1910 Waterloo streetcar folder left out). Waterloo station: Claude's provisional point where both lines' traced
+  miles match the printed (Cedar Rapids 59.9 / 59.28, Waverly 22.0 / 22.09); Cedar Rapids (separate from the Crandic's station, 1 km away) and Waverly at the trace ends;
+  other stations by printed mileage. View "Waterloo, Cedar Rapids and Waverly" (Central).
+- Counts: 828 lines, 5764 trips, 9747 stops, 85 agencies; check_gtfs 0 problems.

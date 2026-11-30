@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 254). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 255). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -99,6 +99,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `it_build` | it, itsd (Illinois Terminal; the Alton & Eastern steam division) | – | it_build.py, it_lines.py, timetables_it/*.csv, traces/it/it_kml.geojson (tools/it_import.py), traces/it/it_brendan.geojson |
 | `crandic_build` | crandic (Cedar Rapids and Iowa City) | – | crandic_build.py, timetables_crandic/cr_t001.csv, traces/crandic/crandic.geojson |
 | `dmci_build` | dmci (Des Moines & Central Iowa) | – | dmci_build.py, timetables_dmci/dmci_t001.csv, traces/dmci/dmci.geojson |
+| `wcfn_build` | wcfn_cr, wcfn_wv (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -357,6 +358,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 255: the Waterloo, Cedar Falls & Northern (wcfn_build.py).
 - 254: the Des Moines & Central Iowa, Perry - Des Moines (dmci_build.py).
 - 253: Crandic terminals at Brendan's points.
 - 252: the Cedar Rapids and Iowa City (crandic_build.py).
@@ -375,7 +377,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 239: the Washington, Idaho & Montana (Palouse - Potlatch - Bovill).
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
-- 197: the Washingtonian and the Montrealer through to New York (Penn Station) and Washington over the New Haven, Hell Gate and the Pennsylvania (Brendan's NEC2 track).
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
 - 180: ocean liners to the edge of the map's water, in their own step (ocean_build.py) and list heading; Island Connector; Fort Amherst and Denali cut at the edge.
 - 179: the Newfoundland Railway on its summer schedule (May 1949 folder times, July 1948 notice days; tools/nfr_1949.py).

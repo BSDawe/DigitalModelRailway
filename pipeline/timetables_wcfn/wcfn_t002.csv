@@ -1,0 +1,14 @@
+# Waterloo, Cedar Falls & Northern Railroad, Waterloo and Waverly (Official Guide, May 1948; table dated March, 1948; Brendan's image, 29 Nov 2026; private repo scans/og1948_wcfn/). STANDARD - CENTRAL TIME. Miles as printed from Waterloo.
+# All trains daily (*): Nos. 35, 37 Waterloo - Waverly; Nos. 36, 38 Waverly - Waterloo. An electric interurban. Waterloo and Cedar Falls (same page): bus and street car
+# service, "three round trips daily in the a.m., three in the p.m." with no times: not entered.
+#train col=No35 num=35 dir=down days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 35, daily: Waterloo 8.40a to Waverly 9.45a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No37 num=37 dir=down days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 37, daily: Waterloo 1.15p to Waverly 2.20p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No36 num=36 dir=up days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 36, daily: Waverly 10.45a to Waterloo 11.45a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No38 num=38 dir=up days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 38, daily: Waverly 3.00p to Waterloo 4.00p (Official Guide, May 1948; table dated March, 1948)."
+mile,station,principal,prov,tz,No35,No37,No36,No38
+0,"Waterloo, Iowa",1,IA,C,lv 8.40a,lv 1.15p,ar 11.45a,ar 4.00p
+5.85,"County, Iowa",0,IA,C,9.02a,1.37p,11.25a,3.40p
+7.88,"Farmer, Iowa",0,IA,C,9.07a,1.42p,11.20a,3.35p
+13.32,"Denver, Iowa",0,IA,C,9.20a,1.55p,11.07a,3.22p
+18.43,"Rust, Iowa",0,IA,C,9.31a,2.06p,10.55a,3.10p
+22.09,"Waverly, Iowa",1,IA,C,ar 9.45a,ar 2.20p,lv 10.45a,lv 3.00p

@@ -1,0 +1,23 @@
+# Waterloo, Cedar Falls & Northern Railroad, Waterloo, La Porte City, Vinton, Cedar Rapids (Official Guide, May 1948; table dated March, 1948; Brendan's image, 29 Nov 2026; private repo scans/og1948_wcfn/).
+# STANDARD - CENTRAL TIME. Rail miles as printed from Waterloo (southbound) and from Cedar Rapids (northbound; entered here from Waterloo, 59.28 less the printed figure,
+# which agree). All trains daily (*). Rail trains only: Nos. 4, 18, 20 Waterloo - Cedar Rapids; Nos. 15, 19, 21 Cedar Rapids - Waterloo. The bus columns (Waterloo - Washburn -
+# La Porte City - Vinton - Cedar Rapids by highway) are not trains and are left out, as are Washburn and Vinton (bus only). Shaver printed "- -" (passes, no stop).
+# Aladdin: freight only. An electric interurban.
+#train col=No4 num=4 dir=down days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 4, daily: Waterloo 9.45a to Cedar Rapids 11.45a (Official Guide, May 1948; table dated March, 1948)."
+#train col=No18 num=18 dir=down days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 18, daily: Waterloo 3.55p to Cedar Rapids 5.55p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No20 num=20 dir=down days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 20, daily: Waterloo 6.40p to Cedar Rapids 8.40p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No15 num=15 dir=up days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 15, daily: Cedar Rapids 1.20p to Waterloo 3.20p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No19 num=19 dir=up days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 19, daily: Cedar Rapids 6.25p to Waterloo 8.25p (Official Guide, May 1948; table dated March, 1948)."
+#train col=No21 num=21 dir=up days=daily kind=passenger note="Waterloo, Cedar Falls & Northern No. 21, daily: Cedar Rapids 10.05p to Waterloo 12.05a (Official Guide, May 1948; table dated March, 1948)."
+mile,station,principal,prov,tz,No4,No18,No20,No15,No19,No21
+0,"Waterloo, Iowa",1,IA,C,lv 9.45a,lv 3.55p,lv 6.40p,ar 3.20p,ar 8.25p,ar 12.05a
+8.72,"Gilbertville, Iowa",0,IA,C,10.12a,4.22p,7.07p,2.53p,7.58p,11.38p
+16.46,"La Porte City, Iowa",1,IA,C,10.25a,4.35p,7.20p,2.40p,7.45p,11.25p
+26.48,"Brandon, Iowa",0,IA,C,10.45a,4.55p,7.40p,2.20p,7.25p,11.05p
+32.63,"Cheney, Iowa",0,IA,C,10.56a,5.06p,7.51p,2.09p,7.14p,10.54p
+35.89,"Urbana, Iowa",1,IA,C,11.01a,5.11p,7.56p,2.04p,7.09p,10.49p
+41.64,"Center Point, Iowa",1,IA,C,11.11a,5.21p,8.06p,1.54p,6.59p,10.39p
+47.76,"Lafayette, Iowa",0,IA,C,11.21a,5.31p,8.16p,1.45p,6.50p,10.30p
+53.22,"Robins, Iowa",0,IA,C,11.31a,5.41p,8.26p,1.35p,6.40p,10.20p
+58.45,"Shaver, Iowa",0,IA,C,,,,,,
+59.28,"Cedar Rapids, Iowa",1,IA,C,ar 11.45a,ar 5.55p,ar 8.40p,lv 1.20p,lv 6.25p,lv 10.05p
