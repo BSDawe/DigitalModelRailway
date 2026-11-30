@@ -331,7 +331,7 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 
 ## Done and answered
 ### Done in Version 254 (29 Nov 2026)
-- The Des Moines & Central Iowa, Perry - Des Moines. Open: colour (Claude's pick); the Des Moines terminal at the trace end (approximate; shared with the FDDM&S?); stations by
+- The Des Moines & Central Iowa, Perry - Des Moines. Open: colour (Claude's pick); the Des Moines terminal at Brendan's point (0.6 km from the FDDM&S terminal, East 7th and Court Ave.: separate stations); stations by
   printed mileage.
 ### Done in Version 253 (29 Nov 2026)
 - Crandic terminals at Brendan's points (Iowa City estimated).

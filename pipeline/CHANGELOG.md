@@ -3519,3 +3519,4 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Colfax and Fort Des Moines pieces left out): 34.8 mi traced, 34.7 printed. Terminals at the trace ends (Des Moines approximate, 0.6 km from the FDDM&S terminal: a separate
   station for now); other stations by printed mileage. In the "Fort Dodge and Des Moines" view.
 - Counts: 826 lines, 5754 trips, 9732 stops, 84 agencies; check_gtfs 0 problems.
+- Des Moines terminal at Brendan's point (29 Nov 2026: 41 35 20.91 N, 93 37 12.56 W); it lies 60 m past the trace end, so the drawn station is unchanged.

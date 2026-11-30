@@ -1,7 +1,7 @@
 """Des Moines & Central Iowa Railway, Beaver Valley Division, Perry - Des Moines (Brendan, 29 Nov 2026): Official Guide, May 1948 (table dated March, 1948),
 timetables_dmci/dmci_t001.csv; an electric interurban (owner 'dmci', drawn as interurban track), colour Claude's pick (Brendan: interurban colours are unimportant).
 Track: Mississippi Rails' Des_Moines__Central_Iowa_Ry.kmz (traces/dmci/dmci.geojson): Perry - Granger - Camp Dodge - Beaver Valley Jct. and the Harris line south into
-Des Moines; Woodward, Urbandale, Colfax (abandoned 1946) and Fort Des Moines pieces left out. Terminals at the trace ends (Des Moines approximate); other stations by
+Des Moines; Woodward, Urbandale, Colfax (abandoned 1946) and Fort Des Moines pieces left out. Terminals: Perry at the trace end, Des Moines at Brendan's point (29 Nov 2026); other stations by
 printed mileage. Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -17,7 +17,7 @@ def _feed(add):
     for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
 ab_lines.EXT_GRAPH['sk:dmci'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
-ENDS = {'perry': _g['Granger IA to Perry IA'][0], 'des moines': _g['Des Moines to Harris'][0]}
+ENDS = {'perry': _g['Granger IA to Perry IA'][0], 'des moines': (-93.620156, 41.589142)}   # Des Moines: Brendan's terminal point (29 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
