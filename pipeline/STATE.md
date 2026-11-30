@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 263). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 263). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
