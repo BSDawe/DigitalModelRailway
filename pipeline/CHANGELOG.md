@@ -3605,3 +3605,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Marine, Additional works consulted, Inspiration, and a short Notes paragraph (Claude's, from the old footer: standard time, dated sailings, estimates, steamer lanes).
   The side-panel footer is now one line linking to it.
 - Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 266
+- FDDM&S Fort Dodge terminal at the 1948 downtown station (Brendan, 30 Nov 2026: 42 30 18.80 N, 94 10 46.71 W, from CERA Bulletin 114, "Iowa Trolleys", 1975), reached over the
+  KMZ's "Fort Dodge Existing" and "abandoned" pieces (the KMZ's own end, south-east of town, is 2.6 km off). Shady Oak and Roberts at Brendan's points (on the track).
+  Fort Dodge - Shady Oak 4.0 mi traced / 4.8 printed, Shady Oak - Roberts 2.9 / 2.0; the whole line 85.7 / 84.8.
+- Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.

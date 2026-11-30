@@ -1,7 +1,8 @@
 """Fort Dodge, Des Moines & Southern, Fort Dodge - Boone - Des Moines (Brendan, 28 Nov 2026): Official Guide, May 1948 (table of March 1947), timetables_fddm/fddm_t001.csv; an electric interurban
 (owner 'fddm', drawn as interurban track), dark green with a cream band (Claude's pick; Brendan: interurban colours are unimportant). Track: Mississippi Rails'
-Fort_Dodge_Des_Moines__Southern_RR.kmz (traces/fddm/fddm.geojson; the Midvale - Newton and Goddard - Colfax pieces, abandoned 1912, left out). Terminals at the trace ends
-(Fort Dodge; Des Moines, approximate for East 7th and Court Ave.); other stations by printed mileage. Central time, shown on the Pacific clock."""
+Fort_Dodge_Des_Moines__Southern_RR.kmz (traces/fddm/fddm.geojson; the Midvale - Newton and Goddard - Colfax pieces, abandoned 1912, left out). Fort Dodge at the 1948 downtown terminal
+(Brendan's point from CERA Bulletin 114); Des Moines at the end of Brendan's piece (approximate for East 7th and Court Ave.); Shady Oak and Roberts at Brendan's points; other
+stations by printed mileage. Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
 import ab_lines
@@ -16,9 +17,13 @@ def _feed(add):
     for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
 ab_lines.EXT_GRAPH['sk:fddm'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
-ENDS = {'fort dodge': _g['Fort Dodge Jct to Fort Dodge IA'][-1], 'des moines': _g['Des Moines terminal approach'][-1]}   # Brendan's piece into Des Moines (28 Nov 2026)
+ENDS = {'des moines': _g['Des Moines terminal approach'][-1]}   # Brendan's piece into Des Moines (28 Nov 2026)
+HAND = {'fort dodge': (-94.179642, 42.505222),   # the 1948 downtown terminal (Brendan, 30 Nov 2026, from CERA Bulletin 114, "Iowa Trolleys", 1975), over the KMZ's "Fort Dodge
+        #   Existing" and "abandoned" pieces; the KMZ's own end (south-east of town) is 2.6 km off
+        'shady oak': (-94.157822, 42.461989), 'roberts': (-94.174139, 42.426908)}   # Brendan's points (30 Nov 2026)
 def place(name):
     k = name.split(',')[0].lower()
+    if k in HAND: return (HAND[k][0], HAND[k][1], 'hand', 300)
     return (ENDS[k][0], ENDS[k][1], 'piece end', 300) if k in ENDS else None
 ab_lines.EXT_PLACE['fddm'] = place
 _G0 = ab_lines.EXT_GID.get
