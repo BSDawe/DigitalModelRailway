@@ -1,0 +1,51 @@
+# Milwaukee Road, Table 5, Chicago - Sioux City - Sioux Falls - Madison - Bristol (Official Guide, May 1948, page 985; table dated March 1948; Brendan's image, 30 Nov 2026;
+# scan in the private repo, scans/og1948_milw/milw_t005.png). CENTRAL TIME. Miles from Chicago. NOT BUILT YET.
+# The Chicago row (Nos. 133 *12.50 p.m., 217 *6.25 p.m., 11 *6.45 p.m.; arr. Nos. 132 9.10 p.m., 22 8.50 a.m., 218 9.10 a.m.) is the through time: Chicago - Sioux City by Tables 6
+# and 4, Nos. 11 and 22 via Janesville, Wis. (Tables 11-12): not entered. Sioux Falls (lv. / ar.) and Sioux Falls Junction (lv. / ar.) print two rows: entered as one row.
+# Nos. 315 and 316 are motor trains; Nos. 395 and 396 mixed. Daggers: Nos. 315, 316, 395, 396 daily except Sunday; others daily (*).
+# Signs kept as printed where a letter: f stops on signal. Bullet (No. 395 Sioux Falls Junction 12.10 p.m.): "Arrives Egan 12.15 p.m., see Table 73"; square (No. 396 Sioux Falls
+# Junction 3.00 p.m.): "Leaves Egan 2.50 p.m., see Table 73". "For connections at Madison, see Table 12. For connections at Bristol, see Table 2."
+#train col=No133 num=133 dir=down days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 133 (The Midwest Hiawatha), daily: Sioux City 10.18 p.m. to Sioux Falls 12.25 a.m. (Official Guide, May 1948, Table 5, March 1948)." links="same 103 at Sioux City (Table 4, column 103-133)"
+#train col=No217 num=217 dir=down days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 217 (The Arrow), daily: Sioux City 8.35 a.m. to Sioux Falls 11.15 a.m. (Official Guide, May 1948, Table 5, March 1948)." links="same 217 at Sioux City (Table 4)"
+#train col=No11 num=11 dir=down days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 11 (The Sioux), daily: Canton 10.10 a.m. to Sioux Falls 10.45 a.m. (Official Guide, May 1948, Table 5, March 1948)." links="from Chicago via Janesville (Chicago *6.45 p.m.), joining this line at Canton"
+#train col=No303 num=303 dir=down days=daily kind=passenger note="Milwaukee Road No. 303, daily: Canton 5.20 p.m. to Sioux Falls 5.55 p.m. (Official Guide, May 1948, Table 5, March 1948)."
+#train col=No315 num=315 dir=down days="ex Sun" kind=motor note="Milwaukee Road No. 315, daily except Sunday: Sioux Falls 8.50 a.m. to Bristol 2.20 p.m. (Official Guide, May 1948, Table 5, March 1948)."
+#train col=No395 num=395 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 395, daily except Sunday: Sioux Falls 8.30 a.m. to Sioux Falls Junction 12.10 p.m. (Egan 12.15 p.m., Table 73) (Official Guide, May 1948, Table 5, March 1948)." links="goes on to Egan (Table 73)"
+#train col=No304 num=304 dir=up days=daily kind=passenger note="Milwaukee Road No. 304, daily: Sioux Falls 8.20 a.m. to Canton 9.00 a.m. (Official Guide, May 1948, Table 5, March 1948)."
+#train col=No132 num=132 dir=up days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 132 (The Midwest Hiawatha), daily: Sioux Falls 9.25 a.m. to Sioux City 11.35 a.m. (Official Guide, May 1948, Table 5, March 1948)." links="same 132 at Sioux City (Table 4, column 132-102)"
+#train col=No396 num=396 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 396, daily except Sunday: Sioux Falls Junction 3.00 p.m. to Sioux Falls 4.45 p.m. (leaves Egan 2.50 p.m., Table 73) (Official Guide, May 1948, Table 5, March 1948)." links="from Egan (Table 73)"
+#train col=No22 num=22 dir=up days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 22 (The Sioux), daily: Sioux Falls 4.05 p.m. to Canton 4.50 p.m. (Official Guide, May 1948, Table 5, March 1948)." links="to Chicago via Janesville (Chicago 8.50 a.m.), leaving this line at Canton"
+#train col=No218 num=218 dir=up days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 218 (The Arrow), daily: Sioux Falls 4.40 p.m. to Sioux City 7.00 p.m. (Official Guide, May 1948, Table 5, March 1948)." links="same 218 at Sioux City (Table 4)"
+#train col=No316 num=316 dir=up days="ex Sun" kind=motor note="Milwaukee Road No. 316, daily except Sunday: Bristol 5.10 p.m. to Sioux Falls 10.30 p.m. (Official Guide, May 1948, Table 5, March 1948)."
+mile,station,principal,prov,tz,No133,No217,No11,No303,No315,No395,No304,No132,No396,No22,No218,No316
+513,"Sioux City, Iowa",1,IA,C,lv 10.18p,lv 8.35a,,,,,,ar 11.35a,,,ar 7.00p,
+534,"East Wye Switch, Iowa",0,IA,C,f10.43p,f9.01a,,,,,,f11.00a,,,f6.24p,
+540,"Westfield, Iowa",0,IA,C,,9.11a,,,,,,,,,f6.14p,
+546,"Akron, Iowa",0,IA,C,f10.57p,9.22a,,,,,,f10.45a,,,6.04p,
+558,"Hawarden, Iowa",1,IA,C,11.14p,9.45a,,,,,,10.27a,,,5.43p,
+568,"Hudson, S.D.",0,SD,C,,10.00a,,,,,,,,,f5.31p,
+575,"Fairview, S.D.",0,SD,C,,10.15a,,,,,,,,,f5.21p,
+583,"Canton, S.D.",1,SD,C,11.46p,10.38a,lv 10.10a,lv 5.20p,,,ar 9.00a,9.55a,,ar 4.50p,5.10p,
+595,"Harrisburg, S.D.",0,SD,C,,,10.26a,5.36p,,,f8.39a,,,f4.21p,,
+604,"Sioux Falls, S.D.",1,SD,C,ar 12.25a,ar 11.15a,ar 10.45a,ar 5.55p,lv 8.50a,lv 8.30a,lv 8.20a,lv 9.25a,ar 4.45p,lv 4.05p,lv 4.40p,ar 10.30p
+611,"Renner, S.D.",0,SD,C,,,,,9.02a,f8.50a,,,4.20p,,,10.12p
+619,"Baltic, S.D.",0,SD,C,,,,,9.16a,9.30a,,,4.01p,,,9.56p
+624,"Dell Rapids, S.D.",0,SD,C,,,,,9.30a,10.00a,,,3.45p,,,9.45p
+631,"Trent, S.D.",0,SD,C,,,,,9.44a,11.55a,,,3.20p,,,9.33p
+636,"Sioux Falls Junction, S.D.",0,SD,C,,,,,ar 9.59a / lv 10.00a,ar 12.10p,,,lv 3.00p,,,ar 9.23p / lv 9.23p
+644,"Colman, S.D.",0,SD,C,,,,,10.19a,,,,,,,9.11p
+652,"Wentworth, S.D.",0,SD,C,,,,,10.35a,,,,,,,8.58p
+659,"Madison, S.D.",1,SD,C,,,,,10.55a,,,,,,,8.45p
+669,"Ramona, S.D.",0,SD,C,,,,,11.15a,,,,,,,8.20p
+679,"Oldham, S.D.",0,SD,C,,,,,11.33a,,,,,,,8.00p
+689,"Lake Preston, S.D.",1,SD,C,,,,,11.53a,,,,,,,7.40p
+699,"Erwin, S.D.",0,SD,C,,,,,12.13p,,,,,,,7.20p
+706,"Bryant, S.D.",0,SD,C,,,,,12.28p,,,,,,,7.04p
+715,"Vienna, S.D.",0,SD,C,,,,,12.43p,,,,,,,6.45p
+720,"Naples, S.D.",0,SD,C,,,,,12.53p,,,,,,,6.34p
+728,"Elrod, S.D.",0,SD,C,,,,,1.10p,,,,,,,6.15p
+733,"Garden City, S.D.",0,SD,C,,,,,1.20p,,,,,,,6.06p
+743,"Bradley, S.D.",0,SD,C,,,,,1.38p,,,,,,,5.47p
+750,"Lily, S.D.",0,SD,C,,,,,1.54p,,,,,,,5.34p
+756,"Butler, S.D.",0,SD,C,,,,,2.03p,,,,,,,5.23p
+762,"Bristol, S.D.",1,SD,C,,,,,ar 2.20p,,,,,,,lv 5.10p

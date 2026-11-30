@@ -1,0 +1,67 @@
+# Milwaukee Road, Table 4, Chicago - Sioux City - Yankton - Mitchell - Aberdeen (Official Guide, May 1948, page 985; table dated February 22, 1948; Brendan's image,
+# 30 Nov 2026; scan in the private repo, scans/og1948_milw/milw_t004.png). CENTRAL TIME. Miles from Chicago (via Savanna). All trains daily (*). NOT BUILT YET.
+# The Chicago - Elgin - Savanna - Manilla rows and the Omaha - Manilla rows at the head of the table are the Chicago - Omaha main line (Table 6, "For complete service between
+# Chicago and Manilla, see Table 6"): not entered here. As printed there: No. 103-133 Chicago *12.50 p.m., Elgin 1.30 (natural sign), Savanna 3.18, Manilla 7.46 p.m.; No. 107
+# Chicago *6.25 p.m., Elgin x7.16, Savanna 10.20, Manilla 5.23 a.m.; Omaha *8.10, arr. Manilla 9.50 (column 107-217-115); No. 108 Manilla 10.20 p.m., Savanna 5.28, Elgin v8.10,
+# Chicago 9.10 a.m.; No. 102 Manilla 1.59 p.m., Savanna 6.39, Elgin (sharp sign) 8.21, Chicago 9.10 p.m.
+# Sioux City and Mitchell print arrive and leave rows: entered as one row. Columns with two or three numbers (103-133, 107-217-115, 108-218-108, 132-102) are entered as one trip
+# per section, numbered as the section between the junctions: No. 103 Manilla - Sioux City (arr. 10.08 p.m.; No. 133 leaves at 10.18 by Table 5); No. 217 Manilla - Sioux City
+# (on to Sioux Falls by Table 5); No. 115 Sioux City 8.50 a.m. - Aberdeen; No. 108 Aberdeen - Sioux City (arr. 4.55 p.m.); No. 218 Sioux City 7.10 p.m. - Manilla, then No. 108
+# to Chicago (Table 6); No. 132 Sioux City 11.40 a.m. - Manilla, then No. 102.
+# Signs kept as printed where a letter: f stops on signal; p (stops to leave passengers from beyond Manilla and pick up for Sioux City and beyond); r (stops to leave passengers
+# from Sioux City and beyond and pick up for beyond Manilla); t, u, w, z conditional (legend). Stops with a sign and no time are not entered: t, tz, uz (No. 115), t, w, circle-dot
+# (No. 116), reversed moon (No. 218 Hornick: stops to leave from Sioux City or beyond). Double bar (No. 116 Mitchell 7.40): Meals.
+#train col=No103 num=103 dir=down days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 103 (The Midwest Hiawatha), daily: Manilla 7.59 p.m. to Sioux City 10.08 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="103-133: from Chicago (Table 6, joined at Manilla); same 133 at Sioux City (Table 5)"
+#train col=No123 num=123 dir=down days=daily kind=passenger note="Milwaukee Road No. 123, daily: Sioux City 2.30 p.m. to Aberdeen 10.45 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)."
+#train col=No217 num=217 dir=down days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 217 (The Arrow), daily: Manilla 5.48 a.m. to Sioux City 8.25 a.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="107-217-115: from Chicago as No. 107 (Table 6) to Manilla; same 217 at Sioux City (Table 5, to Sioux Falls); cars 115 at Sioux City"
+#train col=No115 num=115 dir=down days=daily kind=passenger note="Milwaukee Road No. 115, daily: Sioux City 8.50 a.m. to Aberdeen 3.15 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="107-217-115: connection from 217 at Sioux City"
+#train col=No108 num=108 dir=up days=daily kind=passenger note="Milwaukee Road No. 108, daily: Aberdeen 7.30 a.m. to Sioux City 4.55 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="108-218-108: connection to 218 at Sioux City"
+#train col=No218 num=218 dir=up days=daily kind=passenger name="The Arrow" note="Milwaukee Road No. 218 (The Arrow), daily: Sioux City 7.10 p.m. to Manilla 9.45 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="108-218-108: from Sioux Falls (Table 5); same 108 at Manilla (Table 6, to Chicago)"
+#train col=No116 num=116 dir=up days=daily kind=passenger note="Milwaukee Road No. 116, daily: Aberdeen 4.20 p.m. to Sioux City 11.25 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)."
+#train col=No132 num=132 dir=up days=daily kind=passenger name="The Midwest Hiawatha" note="Milwaukee Road No. 132 (The Midwest Hiawatha), daily: Sioux City 11.40 a.m. to Manilla 1.35 p.m. (Official Guide, May 1948, Table 4, February 22, 1948)." links="132-102: from Sioux Falls (Table 5); same 102 at Manilla (Table 6, to Chicago)"
+mile,station,principal,prov,tz,No103,No123,No217,No115,No108,No218,No116,No132
+423,"Manilla, Iowa",1,IA,C,lv 7.59p,,lv 5.48a,,,ar 9.45p,,ar 1.35p
+433,"Buck Grove, Iowa",0,IA,C,,,6.05a,,,,,
+437,"Arion, Iowa",0,IA,C,,,6.14a,,,,,
+449,"Charter Oak, Iowa",0,IA,C,8.36p,,6.39a,,,8.57p,,
+456,"Ute, Iowa",0,IA,C,,,p6.49a,,,r8.45p,,
+466,"Mapleton, Iowa",1,IA,C,9.02p,,7.10a,,,8.22p,,12.40p
+476,"Rodney, Iowa",0,IA,C,,,,,,,,
+480,"Grant Center, Iowa",0,IA,C,,,,,,,,
+488,"Hornick, Iowa",0,IA,C,,,p7.43a,,,,,
+498,"Luton, Iowa",0,IA,C,,,,,,,,
+509,"Morningside, Iowa",0,IA,C,,,,,,,,
+513,"Sioux City, Iowa",1,IA,C,ar 10.08p,lv 2.30p,ar 8.25a,lv 8.50a,ar 4.55p,lv 7.10p,ar 11.25p,lv 11.40a
+525,"Jefferson, S.D.",0,SD,C,,2.50p,,f9.08a,f4.25p,,,
+534,"Elk Point, S.D.",0,SD,C,,3.03p,,9.18a,4.07p,,,
+542,"Burbank, S.D.",0,SD,C,,3.15p,,,3.56p,,,
+548,"Vermillion, S.D.",1,SD,C,,3.25p,,9.41a,3.45p,,10.27p,
+557,"Meckling, S.D.",0,SD,C,,3.35p,,,3.35p,,,
+563,"Gayville, S.D.",0,SD,C,,3.48p,,,3.20p,,,
+575,"Yankton, S.D.",1,SD,C,,4.30p,,10.20a,3.00p,,9.50p,
+584,"Utica, S.D.",0,SD,C,,4.46p,,,2.34p,,,
+591,"Lesterville, S.D.",0,SD,C,,4.57p,,,2.25p,,,
+602,"Scotland, S.D.",0,SD,C,,5.13p,,10.57a,2.10p,,9.11p,
+609,"Kaylor, S.D.",0,SD,C,,f5.24p,,,1.55p,,,
+616,"Tripp, S.D.",0,SD,C,,5.38p,,11.19a,1.41p,,8.48p,
+628,"Parkston, S.D.",0,SD,C,,5.58p,,11.36a,1.24p,,8.31p,
+633,"Dimock, S.D.",0,SD,C,,f6.08p,,,1.14p,,,
+638,"Ethan, S.D.",0,SD,C,,6.18p,,,1.07p,,,
+650,"Mitchell, S.D.",1,SD,C,,ar 6.40p / lv 7.00p,,ar 12.10p / lv 12.30p,ar 12.25p / lv 12.50p,,ar 7.40p / lv 8.00p,
+657,"Loomis, S.D.",0,SD,C,,,,,11.58a,,,
+665,"Letcher, S.D.",0,SD,C,,7.20p,,,11.42a,,,
+672,"Cuthbert, S.D.",0,SD,C,,f7.30p,,,11.25a,,,
+678,"Woonsocket, S.D.",0,SD,C,,7.40p,,1.05p,11.10a,,7.01p,
+688,"Alpena, S.D.",0,SD,C,,7.55p,,,10.43a,,,
+696,"Virgil, S.D.",0,SD,C,,8.07p,,,10.23a,,,
+704,"Wolsey, S.D.",0,SD,C,,8.25p,,1.37p,10.07a,,6.22p,
+717,"Bonilla, S.D.",0,SD,C,,8.45p,,,9.37a,,,
+722,"Spottswood, S.D.",0,SD,C,,,,,f9.22a,,,
+728,"Tulare, S.D.",0,SD,C,,9.02p,,,9.10a,,,
+738,"Redfield, S.D.",1,SD,C,,9.15p,,2.18p,8.52a,,5.26p,
+749,"Ashton, S.D.",0,SD,C,,9.30p,,,8.32a,,,
+751,"Gallup, S.D.",0,SD,C,,,,,f8.20a,,,
+757,"Mellette, S.D.",0,SD,C,,9.50p,,,8.10a,,4.52p,
+763,"Duxbury, S.D.",0,SD,C,,,,,f8.00a,,,
+769,"Warner, S.D.",0,SD,C,,,,,7.50a,,,
+778,"Aberdeen, S.D.",1,SD,C,,ar 10.45p,,ar 3.15p,lv 7.30a,,lv 4.20p,
