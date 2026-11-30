@@ -761,6 +761,14 @@
     "traces/wcfn/wcfn.geojson",
     "timetables_wcfn/wcfn_t003.csv"
    ]
+  },
+  {
+   "name": "ccw_build",
+   "script": "ccw_build.py",
+   "inputs": [
+    "timetables_ccw/ccw_t001.csv",
+    "traces/ccw/ccw.geojson"
+   ]
   }
  ]
 }

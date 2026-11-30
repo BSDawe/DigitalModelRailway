@@ -3548,3 +3548,12 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - WCF&N Cedar Rapids cars out of Waterloo on Brendan's route (29 Nov 2026; traces/wcfn/wcfn.geojson, "route out of Waterloo (Brendan)"): the street-grid zig-zag is gone.
   Waterloo - Cedar Rapids 59.5 mi traced / 59.28 printed.
 - Counts unchanged: 829 lines, 5776 trips, 9748 stops, 85 agencies; check_gtfs 0 problems.
+
+## Version 259
+- The Charles City Western (Brendan, 29 Nov 2026; Official Guide, May 1948, table dated March, 1948; timetables_ccw/ccw_t001.csv): Nos. 7 and 3 Colwell - Charles City -
+  Marble Rock, No. 2 and 6 Charles City - Colwell, Nos. 4 and 8 Marble Rock - Charles City, all daily except Sunday (the natural sign, "except Sunday and holidays"; holidays
+  ignored). New step ccw_build.py (as dmci_build.py); electrified, drawn as interurban track (owner ccw in INTER_OWN, kind CW), rust #9a5b2e (Claude's pick). Track: Mississippi
+  Rails' KMZ (traces/ccw/ccw.geojson; the Charles City spur left out). The street railway track across Charles City is missing from the file (Brendan): a dashed straight
+  link (0.8 km) joins the two pieces until his trace. 20.5 mi traced, 21.0 printed. Colwell and Marble Rock at the trace ends; Charles City and the rest by printed
+  mileage. View "Charles City" (Central).
+- Counts: 830 lines, 5782 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.

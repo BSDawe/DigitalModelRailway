@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 November 2026 (Version 258). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 November 2026 (Version 259). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -100,6 +100,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `crandic_build` | crandic (Cedar Rapids and Iowa City) | – | crandic_build.py, timetables_crandic/cr_t001.csv, traces/crandic/crandic.geojson |
 | `dmci_build` | dmci (Des Moines & Central Iowa) | – | dmci_build.py, timetables_dmci/dmci_t001.csv, traces/dmci/dmci.geojson |
 | `wcfn_build` | wcfn_cr, wcfn_wv, wcfn_cf (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
+| `ccw_build` | ccw (Charles City Western) | – | ccw_build.py, timetables_ccw/ccw_t001.csv, traces/ccw/ccw.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -358,6 +359,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 259: the Charles City Western (ccw_build.py).
 - 258: WCF&N Cedar Rapids cars out of Waterloo on Brendan's route.
 - 257: WCF&N Cedar Rapids terminal on Brendan's approach piece.
 - 256: WCF&N Waterloo terminal at Brendan's point; Waterloo - Cedar Falls street cars simulated.
@@ -381,7 +383,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 238: Superior - Duluth on NP track through Superior Union Station (Brendan's piece).
 - 237: GN over NP track: Tilden Jct. - Red Lake Falls and Mossmain - Billings.
 - 181: Detroit and Cleveland Navigation Co. (dcn_build.py): Detroit - Cleveland, Detroit - Buffalo, and the cruises to Mackinac, Chicago, Harbor Springs, Midland.
-- 178: CP No. 14 arrives Minneapolis 6.10 a.m. (1948 C&NW timetable); the feed check is clean.
 - 177: trips setting out between midnight and 3 a.m. Pacific shown the night before (the Bar Haven; 152 trips in all).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 - 175: the North Sydney - Port aux Basques steamer named Cabot Strait.
