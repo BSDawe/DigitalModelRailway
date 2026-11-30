@@ -3611,3 +3611,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   KMZ's "Fort Dodge Existing" and "abandoned" pieces (the KMZ's own end, south-east of town, is 2.6 km off). Shady Oak and Roberts at Brendan's points (on the track).
   Fort Dodge - Shady Oak 4.0 mi traced / 4.8 printed, Shady Oak - Roberts 2.9 / 2.0; the whole line 85.7 / 84.8.
 - Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 267
+- Milwaukee Road stations that share a town's name with another railway's station are labelled "Town (CMSt.P&P)", was "(Milwaukee)" (Brendan, 30 Nov 2026; station_names.py
+  ABBR_OWN; panels still say "Milwaukee Road station"). Applies now to the Washington Milwaukee stations and to the coming Milwaukee build.
+- Counts unchanged: 830 lines, 5842 trips, 9755 stops, 86 agencies; check_gtfs 0 problems.
