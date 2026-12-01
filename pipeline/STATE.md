@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 December 2026 (Version 281). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 December 2026 (Version 282). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -43,7 +43,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   pixels). Hashed names: after an update a visitor downloads only the files that changed.
 - `fraser_valley_1949.html` (single file, inline data and water) is still written for the checking tools (`tools/shots.py`, `tools/perf.py`).
 - Basemap: `basemap/build_tiles.py` (about 5 minutes) merges the page's water layers (`water_*.json`, the same list as `make_page.py`) and adds
-  Natural Earth borders (provinces/states and the international land boundary; cut copies in `basemap/sources/`), and cuts them into tiles
+  Natural Earth borders (provinces/states of Canada, the U.S. and Mexico, Nunavut and the N.W.T. as one; the international land boundaries of North and Central America to Panama; cut copies in `basemap/sources/`; `build_tiles.py --borders-only` re-cuts them into the existing tiles without the water file), and cuts them into tiles
   at levels 0-7 (finest 40 km, source detail; coarser levels simplified to about a pixel), in the page's projection. **Re-run it after any
   change to the water files or to the projection (`PROJ` in build_tiles.py must match `P` in the template)**, and commit `basemap/tiles/`.
   The page (`TILES`, `tilesFor`, `loadTile` in the template) draws the tiles the view needs, a loaded parent standing in until a tile
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 282: borders to Panama; Mexican states; Nunavut and the N.W.T. as one (tiles' water kept).
 - 281: Brendan's new basemap water, south to Panama (tiles built on his computer).
 - 280: Milwaukee trains into the WI&M station at Bovill.
 - 279: NP track Butte - Silver Bow drawn again, beside the BA&P.
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 256: WCF&N Waterloo terminal at Brendan's point; Waterloo - Cedar Falls street cars simulated.
 - 255: the Waterloo, Cedar Falls & Northern (wcfn_build.py).
 - 254: the Des Moines & Central Iowa, Perry - Des Moines (dmci_build.py).
-- 253: Crandic terminals at Brendan's points.
 
 ## After each version
 

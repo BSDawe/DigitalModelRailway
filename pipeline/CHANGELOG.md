@@ -3708,3 +3708,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 281 (1 Dec 2026)
 
 - Basemap: Brendan's new water layer reaching south to Panama ("Tiling Base.geojson" from QGIS, EPSG:4326), tiled on his computer with basemap/build_tiles.py --water in the OSGeo4W Shell and pushed on branch new-tiles; merged here. 30,460 tiles, 173 MB, levels 0 - 8. Checked in the site build: Central America (the IRCA now has its coasts), Texas, the Lower Mainland, the Great Lakes, the Atlantic; page errors none. Borders unchanged (Natural Earth cut to 38 N).
+
+## Version 282 (1 Dec 2026)
+
+- Basemap borders (Brendan, 1 Dec 2026): Natural Earth 1:10m re-cut to EXTENT lon -170 to -50, lat 5 to 72. International boundaries kept where either side is a North or Central American country (Canada to Panama, Cuba, Haiti, Dominican Republic; Colombia - Panama kept, Colombia - Venezuela and South America left out; the Guantanamo lease limit left out). States and provinces only for Canada, the United States and Mexico; the Northwest Territories - Nunavut boundary dropped (Natural Earth group Canada_8, some pieces unnamed), so the two show as one territory as in 1948. New mode build_tiles.py --borders-only rewrites only the border lines of the existing tiles (Brendan's water from V281 kept); 782 tiles added (borders without water), one removed. The cut files in basemap/sources/ are the new ones, so Brendan's next full tiler run gives the same borders.

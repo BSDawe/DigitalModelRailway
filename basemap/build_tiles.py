@@ -5,12 +5,15 @@ r"""Build the map's own tiled basemap: water from Brendan's layers and province/
   python3 basemap/build_tiles.py --water C:\path\to\water_na.geojson
                                             the same, with the water from one GeoJSON file (Brendan's QGIS layer, exported in EPSG:4326,
                                             polygons or multipolygons) in place of the pipeline's water files
+  python3 basemap/build_tiles.py --borders-only
+                                            re-cut only the border lines into the existing tiles (the water is kept)
 
 Sources
 - Water: the water layers the page has always drawn (pipeline/water_*.json, made by pipeline/water_extra.py and water_alberta.py from the
   Statistics Canada, Washington State and Alaska polygons Brendan supplied). They are merged, so where two layers overlap there is one water.
-- Borders: Natural Earth 1:10m, provinces and states (admin 1) and the international boundary on land (admin 0), public domain; cut to the
-  map's part of the continent and kept in basemap/sources/.
+- Borders: Natural Earth 1:10m, public domain: the international boundaries on land of North and Central America, south to Panama's border
+  with Colombia (admin 0), and the states and provinces of Canada, the United States and Mexico (admin 1; Nunavut and the N.W.T. as one);
+  cut to EXTENT and kept in basemap/sources/ (*_cut.geojson). To re-cut, put the full Natural Earth files beside them and delete the cuts.
 
 Tiles are in the page's own projection (the Lambert conformal conic in page_template.html, metres, y down, Vancouver at the origin), so the
 page draws them as they are. If the projection in the page changes, change PROJ here to match and rebuild.
@@ -31,7 +34,11 @@ from shapely import set_precision
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PIPE = os.path.join(ROOT, 'pipeline')
 OUT = os.path.join(HERE, 'tiles'); SRC = os.path.join(HERE, 'sources')
 PROJ = dict(kind='lcc-sphere', R=6371008, lat1=20, lat2=60, lon0=-96, origin=[-122.5, 49.12])   # must match P() in page_template.html: North America Lambert (ESRI:102009's parallels and meridian, on a sphere; Brendan, 5 Nov 2026), origin still Vancouver
-EXTENT = (-170.0, 38.0, -50.0, 72.0)                           # lon/lat box the borders are cut to
+EXTENT = (-170.0, 5.0, -50.0, 72.0)                            # lon/lat box the borders are cut to (to Panama's southern border; Brendan, 1 Dec 2026)
+NA = {'Canada', 'United States of America', 'Mexico', 'Belize', 'Guatemala', 'El Salvador', 'Honduras', 'Nicaragua', 'Costa Rica', 'Panama', 'Cuba', 'Haiti', 'Dominican Republic'}
+ADM1 = ('CAN', 'USA', 'MEX')                                    # states and provinces drawn only for these (Brendan, 1 Dec 2026)
+ADM1_DROP = {'Northwest Territories - Nunavut'}                # Nunavut and the N.W.T. drawn as one, as in 1948 (Brendan, 1 Dec 2026)
+ADM1_DROP_NOTE = {'Canada_8'}                                  # Natural Earth's group for that boundary (some pieces are unnamed)
 FINEST = 64000                                                  # the last level's tiles are at most this many metres across
 WATER_FILES = ['water_bc_cut.json', 'water_wa.json', 'water_ak.json', 'water_fill.json', 'water_north.json', 'water_sk.json', 'water_alberta.json', 'water_east.json']
 
@@ -92,7 +99,9 @@ def border_geoms():
                 if not ft.get('geometry'): continue
                 g = shape(ft['geometry'])
                 if not g.intersects(ext): continue
-                if kind == 1 and ft['properties'].get('ADM0_A3') not in ('CAN', 'USA'): continue
+                pr = ft['properties']
+                if kind == 1 and (pr.get('ADM0_A3') not in ADM1 or pr.get('NAME') in ADM1_DROP or pr.get('NOTE') in ADM1_DROP_NOTE): continue
+                if kind == 0 and (not ({pr.get('ADM0_LEFT'), pr.get('ADM0_RIGHT')} & NA) or 'Lease' in (pr.get('FEATURECLA') or '')): continue   # North and Central America (Colombia - Panama kept)
                 keep.append({'type': 'Feature', 'properties': {}, 'geometry': mapping(g.intersection(ext))})
             json.dump({'type': 'FeatureCollection', 'features': keep}, open(cut, 'w'))
         for ft in json.load(open(cut))['features']:
@@ -121,7 +130,36 @@ def lines(g):
     if hasattr(g, 'geoms'): return [q for h in g.geoms for q in lines(h)]
     return []
 
+def borders_only():
+    """re-cut the border lines into the existing tiles, keeping their water (Brendan's tiles stay as he built them)"""
+    idx = json.load(open(os.path.join(OUT, 'index.json'))); x0, y0 = idx['origin']; side = idx['side']; B = border_geoms(); n_new = 0
+    for z in range(idx['zmax'] + 1):
+        s = side / 2 ** z; tol = idx['tol'][z]; bz = [(k, ln.simplify(tol) if tol else ln) for k, ln in B]; btree = STRtree([ln for _, ln in bz])
+        names = set(idx['tiles'].get(str(z), [])); n = int(2 ** z); cand = set(names)
+        for i in range(len(bz)):
+            bx0, by0, bx1, by1 = bz[i][1].bounds
+            for tx in range(max(0, int((bx0 - x0) // s)), min(n - 1, int((bx1 - x0) // s)) + 1):
+                for ty in range(max(0, int((by0 - y0) // s)), min(n - 1, int((by1 - y0) // s)) + 1): cand.add(f'{tx}_{ty}')
+        keep = []
+        for nm in sorted(cand):
+            tx, ty = map(int, nm.split('_')); p = os.path.join(OUT, str(z), nm + '.json')
+            tile = json.load(open(p)) if nm in names else {'w': []}
+            bx0 = box(x0 + tx * s, y0 + ty * s, x0 + (tx + 1) * s, y0 + (ty + 1) * s); tile['b'] = []
+            for i in btree.query(bx0, predicate='intersects'):
+                for ln in lines(bz[i][1].intersection(bx0)):
+                    e = enc(ln.coords)
+                    if e: tile['b'].append([bz[i][0], e])
+            if not tile['w'] and not tile['b']:
+                if nm in names: os.remove(p)
+                continue
+            os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w').write(json.dumps(tile, separators=(',', ':'))); keep.append(nm); n_new += nm not in names
+        idx['tiles'][str(z)] = keep
+        print(f'  level {z}: {len(keep)} tiles')
+    json.dump(idx, open(os.path.join(OUT, 'index.json'), 'w'), separators=(',', ':'))
+    print(f'borders re-cut; {n_new} tiles added')
+
 def main():
+    if '--borders-only' in sys.argv: return borders_only()
     src = sys.argv[sys.argv.index('--water') + 1] if '--water' in sys.argv else None
     print('reading water', src or '(the pipeline water files)'); W = water_geojson(src) if src else water_geoms()
     print(f'  {len(W)} bodies; merging'); water = unary_union(W)
