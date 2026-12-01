@@ -1,0 +1,30 @@
+# Panama Railroad Company, Condensed Time-Table between Colon and Panama, Republic of Panama, February 3, 1946 (Brendan's image, 1 Dec 2026; the nearest table to 1948 on hand).
+# Times as printed: local time (EASTERN, UTC-5). * daily; f flag stop; a crossed sign (read as the "Daily, except Sunday and holidays" sign; holidays ignored) on Nos. 31 and 32.
+# Nos. 31 and 32 are mixed trains, Mount Hope - Diablo (31: Mount Hope 5.30 a.m., Diablo 7.45 a.m.; 32: Diablo 8.50 a.m., Mount Hope 11.30 a.m.). No. 31 Pedro Miguel 7.00 -
+# Corozal f7.43 and No. 32 Diablo 8.50 - Corozal f8.55 as printed. "- -" = does not stop.
+#train col=No9 num=9 dir=down days="daily" kind=passenger from="Colon" to="Panama" note="Panama Railroad No. 9, daily: Colon 10.00 p.m. to Panama 11.30 p.m."
+#train col=No7 num=7 dir=down days="daily" kind=passenger from="Colon" to="Panama" note="Panama Railroad No. 7, daily: Colon 4.40 p.m. to Panama 6.20 p.m."
+#train col=No5 num=5 dir=down days="daily" kind=passenger from="Colon" to="Panama" note="Panama Railroad No. 5, daily: Colon 12.15 p.m. to Panama 1.50 p.m."
+#train col=No3 num=3 dir=down days="daily" kind=passenger from="Colon" to="Panama" note="Panama Railroad No. 3, daily: Colon 7.00 a.m. to Panama 8.30 a.m."
+#train col=No31 num=31 dir=down days="ex Sun" kind=mixed from="Mount Hope" to="Diablo" note="Panama Railroad mixed No. 31, daily except Sunday: Mount Hope 5.30 a.m. to Diablo 7.45 a.m."
+#train col=No2 num=2 dir=up days="daily" kind=passenger from="Panama" to="Colon" note="Panama Railroad No. 2, daily: Panama 7.00 a.m. to Colon 8.40 a.m."
+#train col=No32 num=32 dir=up days="ex Sun" kind=mixed from="Diablo" to="Mount Hope" note="Panama Railroad mixed No. 32, daily except Sunday: Diablo 8.50 a.m. to Mount Hope 11.30 a.m."
+#train col=No4 num=4 dir=up days="daily" kind=passenger from="Panama" to="Colon" note="Panama Railroad No. 4, daily: Panama 12.15 p.m. to Colon 1.50 p.m."
+#train col=No6 num=6 dir=up days="daily" kind=passenger from="Panama" to="Colon" note="Panama Railroad No. 6, daily: Panama 4.40 p.m. to Colon 6.20 p.m."
+#train col=No8 num=8 dir=up days="daily" kind=passenger from="Panama" to="Colon" note="Panama Railroad No. 8, daily: Panama 10.00 p.m. to Colon 11.30 p.m."
+mile,station,principal,No9,No7,No5,No3,No31,No2,No32,No4,No6,No8
+0,Colon,1,lv 10.00p,lv 4.40p,lv 12.15p,lv 7.00a,,ar 8.40a,,ar 1.50p,ar 6.20p,ar 11.30p
+1.58,Mount Hope,1,10.05p,4.45p,12.20p,7.05a,lv 5.30a,8.37a,ar 11.30a,1.47p,6.17p,11.27p
+6.80,Gatun,1,10.15p,4.57p,12.32p,7.17a,5.45a,8.27a,11.18a,1.37p,6.06p,11.17p
+11.72,Quebrancha,0,,,,,f5.54a,,f10.51a,,,
+14.50,Monte Lirio,0,,f5.09p,,f7.29a,f6.00a,f8.12a,f10.45a,,f5.51p,
+17.85,Bohio,0,,,,,f6.05a,,f10.37a,,,
+20.96,Frijoles,0,,5.19p,,7.39a,6.15a,8.02a,10.30a,,5.41p,
+25.36,Darien,0,,f5.25p,,f7.47a,f6.23a,f7.50a,f10.10a,,,
+30.21,Gamboa,1,10.54p,5.38p,1.09p,7.54a,6.40a,7.42a,10.00a,12.57p,5.23p,10.39p
+35.22,Summit,0,f11.04p,f5.48p,f1.18p,f8.03a,f6.50a,7.32a,f9.30a,f12.47p,f5.13p,f10.29p
+40.28,Pedro Miguel,1,11.13p,5.59p,1.29p,8.12a,7.00a,7.22a,9.10a,12.38p,5.03p,10.21p
+44.26,Corozal,0,f11.20p,6.07p,1.36p,8.19a,f7.43a,7.13a,f8.55a,12.28p,4.53p,10.10p
+44.99,Diablo,0,,,,,ar 7.45a,,lv 8.50a,,,
+46.30,Balboa Heights,1,11.25p,6.15p,1.45p,8.25a,,7.07a,,12.23p,4.47p,10.05p
+47.64,Panama,1,ar 11.30p,ar 6.20p,ar 1.50p,ar 8.30a,,lv 7.00a,,lv 12.15p,lv 4.40p,lv 10.00p

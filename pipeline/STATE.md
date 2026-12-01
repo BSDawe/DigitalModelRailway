@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 December 2026 (Version 287). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 December 2026 (Version 288). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -102,6 +102,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `wcfn_build` | wcfn_cr, wcfn_wv, wcfn_cf (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
 | `ccw_build` | ccw (Charles City Western) | – | ccw_build.py, timetables_ccw/ccw_t001.csv, traces/ccw/ccw.geojson |
 | `milw_build` | milwmw* (Milwaukee Road east of Washington, 82 lines) | gnmw_build, npmw_build, wa_build, sk_build, on_build (the shared stations) | milw_build.py, milw_lines.py, timetables_milw/*.csv, traces/milw/*.geojson, places/us/us_cities.csv |
+| `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -362,6 +363,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 288: the Panama Railroad, Colon - Panama (pan_build.py; February 1946 table).
 - 287: SP&S in Oregon: Portland - Astoria - Seaside (Table 2) and the Oregon Trunk Wishram - Bend (Table 3; over the UP South Junction - Metolius).
 - 286: Milwaukee Table 46 by Woodward (Granger - Madrid due north abandoned 1943); 33.9 mi traced / 34 printed.
 - 285: Milwaukee trains into Des Moines Union Station on the Des Moines Union Railway (Brendan's KMZ and point).
@@ -390,7 +392,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 262: Waterloo - Cedar Falls cars end at Waterloo Road and 14th Street (1948; Alexander Rapp).
 - 261: electrified main-line track drawn solid (electrified.py, at assembly); MC - IC connector is MC track.
 - 260: Charles City Western terminal at the start of the Marble Rock piece (no gap).
-- 259: the Charles City Western (ccw_build.py).
 
 ## After each version
 

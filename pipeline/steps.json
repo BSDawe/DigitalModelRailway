@@ -712,6 +712,15 @@
       ]
     },
     {
+      "name": "pan_build",
+      "script": "pan_build.py",
+      "inputs": [
+        "pan_lines.py",
+        "traces/panama/panrr.geojson",
+        "timetables_panrr/panrr_t001.csv"
+      ]
+    },
+    {
       "name": "bam_build",
       "script": "bam_build.py",
       "inputs": [

@@ -2,20 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 287).
+Last updated 1 December 2026 (Version 288).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Panama Railroad (Brendan, 1 Dec 2026): track received, NOT BUILT, waiting for a 1948 timetable. Panama_Railway.kmz (private repo, traces/panama/): the present-day
-  Colon - Panama City line with yards and sidings (unnamed, OSM-like), plus two 1948 pieces of Brendan's: "2000s rebuild" (the 1948 main line near Gatun, 5.9 mi, bypassed
-  in the 2000s rebuild; from the Panama Railroad Historical Society maps, https://www.panamarailroad.org/maps.html) and "Old panama City Right of Way" (2.3 mi into the
-  1948 Panama City station, from the Danello 1950 city map, https://www.geographicus.com/P/AntiqueMap/panamacity-danello-1950). At the build: main line only, the 1948
-  pieces in place of the modern ones they replace; stations from the timetable.
-- [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: no track for Bridge Junction - Maple Avenue (Terre Haute): a Maple Avenue point wanted. Brampton is Claude's point (43 mi along the piece from Andover). The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
-  (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
@@ -350,6 +343,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 288 (1 Dec 2026)
+- The Panama Railroad, Colon - Panama (Condensed Time-Table, February 3, 1946; 10 trains incl. mixed 31 / 32 Mount Hope - Diablo): 47.4 mi traced, 47.6 printed, on OSM track with Brendan's 1948 pieces (Gatun bypass, Panama City right of way, the 1909 Colon passenger station). Open: intermediate stations by printed mileage; colour steel blue #3B6E8F (Claude's pick); the 1946 table stands in for 1948; the Panama Line steamers (New York - Cristobal, Wednesdays).
 ### Done in Version 287 (1 Dec 2026)
 - SP&S in Oregon (Brendan's KMZs and Official Guide Tables 2 and 3, April 4, 1948): Portland - Astoria - Warrenton - Seaside, Nos. 21 / 22 (117.9 mi traced, 118.0 printed); Oregon Trunk Wishram - Bend, Nos. 102 / 103 (152.3 / 151.5), over the UP (Des Chutes line) South Junction - Metolius. Open: all intermediate stations by printed mileage; Seaside and Bend at the trace ends (depot points wanted); No. 102's 30 minutes Prineville Junction - Redmond as printed.
 ### Done in Version 286 (1 Dec 2026)
