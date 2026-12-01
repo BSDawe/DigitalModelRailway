@@ -9,6 +9,7 @@ Last updated 1 December 2026 (Version 284).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Des Moines (Brendan, 1 Dec 2026: tracking down the union depot and union railway): the Milwaukee station sits at the end of the Grimes - Des Moines piece (41.5693 N, 93.6746 W); Table 38 Des Moines - Clive traces 4.3 mi against 7.0 printed, Table 46 Des Moines - Grimes 14.1 against 14. Wanted: the 1948 depot point and the union railway's track.
 - [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: no track for Bridge Junction - Maple Avenue (Terre Haute): a Maple Avenue point wanted. Brampton is Claude's point (43 mi along the piece from Andover). The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
   (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
