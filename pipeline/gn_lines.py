@@ -164,16 +164,19 @@ ab_lines.RAILS['bap'] = dict(kind='BA', label='Butte, Anaconda & Pacific', own='
 def _bap_graph():
     def feed(add):
         for f in json.load(open(os.path.join(HERE, 'traces', 'gnmw', 'bap.geojson')))['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        # into the Milwaukee Road depot (Brendan, 30 Nov 2026: the BA&P used the Milwaukee station, not the Union Depot): Milwaukee main line from east of Rocker, the depot's west leg
+        for f in json.load(open(os.path.join(HERE, 'traces', 'gnmw', 'bap_butte_milw.geojson')))['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', f['properties']['own'])
+        for f in json.load(open(os.path.join(HERE, 'traces', 'milw', 'butte_depot.geojson')))['features'][1:]: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'milw')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:bap'] = _bap_graph()
 _BAP = json.load(open(os.path.join(HERE, 'traces', 'gnmw', 'bap.geojson')))['features'][0]['geometry']['coordinates']
 def bap_gid(name):
     c = canon(split(name)[0])
-    if c == 'butte': return 'BUTTE_UNION_MT'                              # Butte Union Depot, joint UP - NP, used by the BA&P (Brendan, 27 Nov 2026)
+    if c == 'butte': return 'MILW_BUTTE_MT'                               # the Milwaukee Road depot (Brendan, 30 Nov 2026; was the Union Depot)
     return 'BAP_' + re.sub(r'\W+', '_', c.upper()).strip('_')
 def bap_place(name):
     c = canon(split(name)[0])
-    if c == 'butte': return (-(112 + 31 / 60 + 35.95 / 3600), 46 + 0 / 60 + 3.58 / 3600, 'hand', 700)   # Butte Union Depot (Brendan: 46 0 3.58 N, 112 31 35.95 W)
+    if c == 'butte': return (-112.5399266915951, 46.00062753744414, 'hand', 700)   # Milwaukee depot, the stub end of Brendan's trace (30 Nov 2026)
     if c == 'anaconda': return (_BAP[-1][0], _BAP[-1][1], 'piece end', 400)
     return None
 ab_lines.EXT_PLACE['bap'] = bap_place

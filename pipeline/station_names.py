@@ -70,6 +70,7 @@ NAMED = {
     'GN_SEATTLE': ('King Street Station', 'Seattle'), 'WA_SEATTLE_UNION_STATION': ('Union Station', 'Seattle'),
     'WA_SPOKANE_UNION_STATION': ('Union Station', 'Spokane'), 'WA_TACOMA_UNION_STATION': ('Union Station', 'Tacoma'),
     'WA_TACOMA_MILW_STATION': ('Tacoma (CMSt.P&P)', 'Tacoma'),
+    'MILW_BUTTE_MT': ('Butte (CMSt.P&P)', 'Butte'),   # Milwaukee depot, also the BA&P's (Brendan, 30 Nov 2026); the BA&P table prints "Butte (Union Depot)"
     'CN_WINNIPEG': ('Union Station', 'Winnipeg'),
     'CN_DULUTH': ('Union Depot', 'Duluth'), 'CP_DULUTH_MINN': ('Duluth (Soo Line)', 'Duluth'),
     'CP_ST_PAUL': ('Union Depot', 'St. Paul'),

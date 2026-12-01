@@ -3688,3 +3688,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 276
 
 - Great Northern recoloured to Omaha Orange, #E8582A (dark theme #FF8A5C; Claude's shade of the dark tint), from amber #D98A1C (Brendan, 30 Nov 2026: more distinct from the Milwaukee in light mode). The GTFS route colours of the GN (D98A1C, E07B1A) and the BA&P (B87333) are rewritten at assembly (RECOLOUR in build.py), so the GN / BA&P steps did not need re-running; their scripts still name the old colours.
+
+## Version 277
+
+- Butte: the BA&P used the Milwaukee Road depot, not the Union Depot (Brendan, 30 Nov 2026). Brendan's trace of the stub-end depot (traces/milw/butte_depot.geojson: south leg and west leg, the station at the east point) is in the Milwaukee graph, and MILW_BUTTE_MT is at the stub end; Milwaukee trains run in by the south leg and out by the west leg. BA&P trains leave their own track east of Rocker by a 0.2 km tie of Claude's (position not known) and run on the Milwaukee main line and the west leg into the depot (traces/gnmw/bap_butte_milw.geojson). The station is labelled Butte (CMSt.P&P). Rebuilt gnmw_build, npmw_build, milw_build.
