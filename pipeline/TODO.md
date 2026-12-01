@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 285).
+Last updated 1 December 2026 (Version 286).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -344,8 +344,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 286 (1 Dec 2026)
+- Milwaukee Table 46 Des Moines - Madrid by Granger, Woodward and the main line (Brendan: the due-north Granger - Madrid line abandoned 1943): 33.9 mi traced, 34.0 printed. Open: the 0.3 km tie at Woodward onto the main line is Claude's.
 ### Done in Version 285 (1 Dec 2026)
-- Milwaukee trains into Des Moines Union Station (Brendan's point; the Des Moines Union Railway, owned by the Milwaukee and the Wabash, the Burlington and CGW tenants; union colours). Table 38 now traces 178.7 mi against 178.0. Open: Table 46 Clive - Granger 15.2 mi traced / 12 printed (forced) and Granger - Madrid 5.9 / 15 (forced, as before): the 1948 route north of Clive may differ from the traces.
+- Milwaukee trains into Des Moines Union Station (Brendan's point; the Des Moines Union Railway, owned by the Milwaukee and the Wabash, the Burlington and CGW tenants; union colours). Table 38 now traces 178.7 mi against 178.0. V286: Table 46 by Woodward, all stations by mileage, 33.9 / 34.0.
 ### Done in Version 284 (1 Dec 2026)
 - Labrador's boundaries (with Quebec, and with the N.W.T. at Killiniq) drawn as international: Newfoundland a separate dominion until 1949 (Brendan).
 ### Done in Version 283 (1 Dec 2026)

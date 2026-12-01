@@ -43,7 +43,16 @@ DSSA_BOX = (-88.80, -87.85, 46.45, 47.30)
 def _graph():
     def feed(add):
         for f in json.load(open(os.path.join(HERE, 'traces', 'milw', 'milw_mw.geojson')))['features']:
-            if f['geometry']['type'] == 'LineString': add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+            if f['geometry']['type'] != 'LineString': continue
+            c = f['geometry']['coordinates']
+            for nm, (a, b) in GONE.items():                                 # a stretch of a piece abandoned before 1948 (by Brendan's word) left out
+                if f['properties']['name'] == nm:
+                    ia = min(range(len(c)), key=lambda i: abs(c[i][0] - a[0]) + abs(c[i][1] - a[1])); ib = min(range(len(c)), key=lambda i: abs(c[i][0] - b[0]) + abs(c[i][1] - b[1]))
+                    ia, ib = min(ia, ib), max(ia, ib)
+                    for part in (c[:ia + 1], c[ib:]):
+                        if len(part) > 1: add(ab_lines._xy(part), 1.0, 'b', None)
+                    break
+            else: add(ab_lines._xy(c), 1.0, 'b', None)
         for fn, own in (('chicago_union_approach.geojson', None), ('mpls_stpaul.geojson', None)):   # the approach in Milwaukee colours (Brendan, 30 Nov 2026)
             for f in json.load(open(os.path.join(HERE, 'traces', 'milw', fn)))['features']: add(ab_lines._xy(f['geometry']['coordinates']), 0.95, 'b', own)
         for f in json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'dssa.geojson')))['features']:
@@ -82,6 +91,7 @@ HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49
         ('kansas city', 'MO'): (-94.58572425213069, 39.08571194375291, 'Kansas City Union Station: the end of Brendan\'s Kansas City Terminal piece (Brendan, 30 Nov 2026)'),
         ('butte', 'MT'): (-112.5399266915951, 46.00062753744414, 'Butte Milwaukee depot: the stub end of Brendan\'s depot trace (Brendan, 30 Nov 2026)'),
         ('omaha', 'NE'): (-(95 + 55 / 60 + 42.33 / 3600), 41 + 15 / 60 + 4.40 / 3600, 'Omaha Union Station (Brendan, 30 Nov 2026: 41 15 04.40 N, 95 55 42.33 W)')}
+GONE = {'Grimes IA to Boone IA': ((-93.8246, 41.7961), (-93.8129, 41.8742))}   # Granger - Madrid, due north, abandoned 1943: the 1948 trains ran by Woodward and the main line (Brendan, 1 Dec 2026)
 SHARE = {('bovill', 'ID'): 'WIM_BOVILL',   # the WI&M station, Milwaukee trains on trackage (Brendan, 30 Nov 2026)
          ('chicago', 'IL'): 'GN_CHICAGO_IL', ('champion', 'MI'): 'CP_CHAMPION_MICH', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
          ('sioux city', 'IA'): 'GN_SIOUX_CITY_IA', ('pembine', 'WI'): 'CP_PEMBINE_WIS', ('menasha', 'WI'): 'CP_MENASHA_WIS',
