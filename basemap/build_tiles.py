@@ -12,7 +12,8 @@ Sources
 - Water: the water layers the page has always drawn (pipeline/water_*.json, made by pipeline/water_extra.py and water_alberta.py from the
   Statistics Canada, Washington State and Alaska polygons Brendan supplied). They are merged, so where two layers overlap there is one water.
 - Borders: Natural Earth 1:10m, public domain: the international boundaries on land of North and Central America, south to Panama's border
-  with Colombia (admin 0), and the states and provinces of Canada, the United States and Mexico (admin 1; Nunavut and the N.W.T. as one);
+  with Colombia (admin 0), and the states and provinces of Canada, the United States and Mexico (admin 1; Nunavut and the N.W.T. as one;
+  Labrador's boundaries drawn as international, Newfoundland not yet part of Canada in 1948);
   cut to EXTENT and kept in basemap/sources/ (*_cut.geojson). To re-cut, put the full Natural Earth files beside them and delete the cuts.
 
 Tiles are in the page's own projection (the Lambert conformal conic in page_template.html, metres, y down, Vancouver at the origin), so the
@@ -102,12 +103,13 @@ def border_geoms():
                 pr = ft['properties']
                 if kind == 1 and (pr.get('ADM0_A3') not in ADM1 or pr.get('NAME') in ADM1_DROP or pr.get('NOTE') in ADM1_DROP_NOTE): continue
                 if kind == 0 and (not ({pr.get('ADM0_LEFT'), pr.get('ADM0_RIGHT')} & NA) or 'Lease' in (pr.get('FEATURECLA') or '')): continue   # North and Central America (Colombia - Panama kept)
-                keep.append({'type': 'Feature', 'properties': {}, 'geometry': mapping(g.intersection(ext))})
+                k = 0 if kind == 1 and 'Newfoundland and Labrador' in (pr.get('NAME_L'), pr.get('NAME_R')) else kind   # Newfoundland a separate dominion until 1949 (Brendan, 1 Dec 2026)
+                keep.append({'type': 'Feature', 'properties': {'kind': k}, 'geometry': mapping(g.intersection(ext))})
             json.dump({'type': 'FeatureCollection', 'features': keep}, open(cut, 'w'))
         for ft in json.load(open(cut))['features']:
-            g = shape(ft['geometry'])
+            g = shape(ft['geometry']); k = ft['properties'].get('kind', kind)
             for ln in (g.geoms if hasattr(g, 'geoms') else [g]):
-                if ln.geom_type == 'LineString' and len(ln.coords) > 1: out.append((kind, LineString(proj_coords(ln.coords))))
+                if ln.geom_type == 'LineString' and len(ln.coords) > 1: out.append((k, LineString(proj_coords(ln.coords))))
     return out
 
 def enc(coords):

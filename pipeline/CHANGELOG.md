@@ -3718,3 +3718,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Bermuda on the map (Brendan: Hamilton, No. 1 Dock, 32.29187 N, 64.78596 W): the Fort Amherst's New York - Bermuda sailing (lo_build.py, line frb) now runs to Hamilton instead of the edge of the water: New York harbour by the lanes, open sea to the sea buoy off St. David's, the Narrows, the North Channel inside the reefs, round the west end into the Great Sound, Two Rock Passage, Hamilton (Claude's course, checked against the basemap water). Arrival estimated at 12.5 knots (about Friday 9 July).
 - Kodiak on the map (Brendan: 57.78690 N, 152.40235 W): the Denali (boats_build.py, line bad) runs Seattle - Ketchikan - Kodiak, the lane to the old edge point and then straight on by hand into Chiniak Bay and St. Paul Harbor (HAND_PTS); Kodiak about Tuesday 13 (standing for the outports and Kodiak), outside the week, so in the week she is seen on the way.
 - Rebuilt lo_build, boats_build.
+
+## Version 284 (1 Dec 2026)
+
+- Basemap: the Natural Earth province lines with Newfoundland and Labrador on one side (Labrador - Quebec, and Labrador - Nunavut at Killiniq) are drawn as international boundaries (Brendan, 1 Dec 2026: Newfoundland joined Canada in 1949). build_tiles.py keeps a 'kind' on each cut line; re-cut with --borders-only (water untouched).
