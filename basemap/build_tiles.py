@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the map's own tiled basemap: water from Brendan's layers and province/state borders, cut into tiles at several levels of detail.
+r"""Build the map's own tiled basemap: water from Brendan's layers and province/state borders, cut into tiles at several levels of detail.
 
   python3 basemap/build_tiles.py            writes basemap/tiles/index.json and basemap/tiles/<z>/<x>_<y>.json
   python3 basemap/build_tiles.py --water C:\path\to\water_na.geojson
