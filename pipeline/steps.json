@@ -873,7 +873,8 @@
         "timetables_milw/milw_t105.csv",
         "timetables_milw/milw_t107.csv",
         "timetables_milw/milw_t109.csv",
-        "traces/milw/butte_depot.geojson"
+        "traces/milw/butte_depot.geojson",
+        "traces/milw/des_moines_union.geojson"
       ]
     }
   ]

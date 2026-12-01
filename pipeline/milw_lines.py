@@ -59,6 +59,8 @@ def _graph():
         if os.path.exists(lk):
             for f in json.load(open(lk))['features']:
                 pr = f['properties']; add(ab_lines._xy(f['geometry']['coordinates']), pr.get('cost', 1.0), 'b', 'est' if pr.get('est') else pr.get('own'))      # own 'rock': Rock Island track (Cedar Rapids)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'milw', 'des_moines_union.geojson')))['features']:   # Des Moines Union Railway (Brendan, 1 Dec 2026)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
         for f in json.load(open(os.path.join(HERE, 'traces', 'milw', 'butte_depot.geojson')))['features']:   # Butte: stub-end depot, in by one leg, out by the other (Brendan, 30 Nov 2026)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'milw')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
@@ -76,6 +78,7 @@ HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49
         ('hulman street', 'IN'): (-(87 + 21 / 60 + 55.57 / 3600), 39 + 27 / 60 + 0.09 / 3600, 'Terre Haute, Hulman Street station (Brendan, 30 Nov 2026)'),
         ('bridge jct', 'IN'): (-(87 + 25 / 60 + 25.30 / 3600), 39 + 32 / 60 + 29.08 / 3600, 'Bridge Junction (Brendan, 30 Nov 2026; estimated)'),
         ('milwaukee', 'WI'): (-87.91574976921964, 43.03621097767189, 'Milwaukee Union Depot, Everett Street: the tracks through the train shed (Brendan, 30 Nov 2026; the shed polygon in the Mississippi Rails KMZ)'),
+        ('des moines', 'IA'): (-(93 + 37 / 60 + 23.66 / 3600), 41 + 35 / 60 + 2.18 / 3600, 'Des Moines Union Station, Des Moines Union Railway (Brendan, 1 Dec 2026)'),
         ('kansas city', 'MO'): (-94.58572425213069, 39.08571194375291, 'Kansas City Union Station: the end of Brendan\'s Kansas City Terminal piece (Brendan, 30 Nov 2026)'),
         ('butte', 'MT'): (-112.5399266915951, 46.00062753744414, 'Butte Milwaukee depot: the stub end of Brendan\'s depot trace (Brendan, 30 Nov 2026)'),
         ('omaha', 'NE'): (-(95 + 55 / 60 + 42.33 / 3600), 41 + 15 / 60 + 4.40 / 3600, 'Omaha Union Station (Brendan, 30 Nov 2026: 41 15 04.40 N, 95 55 42.33 W)')}

@@ -3722,3 +3722,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 284 (1 Dec 2026)
 
 - Basemap: the Natural Earth province lines with Newfoundland and Labrador on one side (Labrador - Quebec, and Labrador - Nunavut at Killiniq) are drawn as international boundaries (Brendan, 1 Dec 2026: Newfoundland joined Canada in 1949). build_tiles.py keeps a 'kind' on each cut line; re-cut with --borders-only (water untouched).
+
+## Version 285 (1 Dec 2026)
+
+- Des Moines: the Milwaukee station is Des Moines Union Station (Brendan, 1 Dec 2026: 41 35 2.18 N, 93 37 23.66 W; jointly owned by the Milwaukee and the Wabash, used by the Burlington and the CGW). Brendan's Des_Moines_Union_Ry.kmz (private repo, traces/msrails/) is traces/milw/des_moines_union.geojson, in the Milwaukee graph as own union. Station named Union Station, owner described as the Des Moines Union Railway. Table 38 Des Moines - Spirit Lake now 178.7 mi traced against 178.0 (Clive 6.9 / 7.0; was 4.3 / 7.0). Table 46 Clive - Granger forced (15.2 traced, 12 printed). Rebuilt milw_build.

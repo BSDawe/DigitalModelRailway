@@ -2,14 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 284).
+Last updated 1 December 2026 (Version 285).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Des Moines (Brendan, 1 Dec 2026: tracking down the union depot and union railway): the Milwaukee station sits at the end of the Grimes - Des Moines piece (41.5693 N, 93.6746 W); Table 38 Des Moines - Clive traces 4.3 mi against 7.0 printed, Table 46 Des Moines - Grimes 14.1 against 14. Wanted: the 1948 depot point and the union railway's track.
 - [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: no track for Bridge Junction - Maple Avenue (Terre Haute): a Maple Avenue point wanted. Brampton is Claude's point (43 mi along the piece from Andover). The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
   (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
@@ -345,6 +344,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 285 (1 Dec 2026)
+- Milwaukee trains into Des Moines Union Station (Brendan's point; the Des Moines Union Railway, owned by the Milwaukee and the Wabash, the Burlington and CGW tenants; union colours). Table 38 now traces 178.7 mi against 178.0. Open: Table 46 Clive - Granger 15.2 mi traced / 12 printed (forced) and Granger - Madrid 5.9 / 15 (forced, as before): the 1948 route north of Clive may differ from the traces.
 ### Done in Version 284 (1 Dec 2026)
 - Labrador's boundaries (with Quebec, and with the N.W.T. at Killiniq) drawn as international: Newfoundland a separate dominion until 1949 (Brendan).
 ### Done in Version 283 (1 Dec 2026)
