@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 275). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 276). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 276: Great Northern in Omaha Orange (#E8582A).
 - 275: BA&P track in copper verdigris (#3A9A87), apart from the Milwaukee orange.
 - 274: Champion Union Depot (Milwaukee / DSS&A); Chaseburg, North Lake, Terre Haute on track.
 - 273: Milwaukee into Kansas City and Omaha Union Stations, through Milwaukee's train shed, Muscatine - Washington on Rock Island track (Brendan's pieces).
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 250: the Illinois Terminal (it_build.py), Tables 1 - 5, with the Grafton steam division.
 - 249: FDDM&S into Des Moines on Brendan's piece.
 - 248: the Fort Dodge, Des Moines & Southern (fddm_build.py).
-- 247: the Bamberger Railroad, Salt Lake City - Ogden (bam_build.py), orange and cream.
 
 ## After each version
 

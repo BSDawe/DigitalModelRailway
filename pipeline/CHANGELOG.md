@@ -3684,3 +3684,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 275
 
 - Butte, Anaconda & Pacific recoloured from copper (#B87333) to copper verdigris (#3A9A87; dark theme #7FD0BD): Brendan found it too close to the Milwaukee Road orange. Shade is Claude's pick.
+
+## Version 276
+
+- Great Northern recoloured to Omaha Orange, #E8582A (dark theme #FF8A5C; Claude's shade of the dark tint), from amber #D98A1C (Brendan, 30 Nov 2026: more distinct from the Milwaukee in light mode). The GTFS route colours of the GN (D98A1C, E07B1A) and the BA&P (B87333) are rewritten at assembly (RECOLOUR in build.py), so the GN / BA&P steps did not need re-running; their scripts still name the old colours.

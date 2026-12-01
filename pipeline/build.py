@@ -205,6 +205,11 @@ def finish(state):
     import track_fixes; print('  track fixes:', track_fixes.apply(viz), 'lines trimmed')
     import electrified                                                 # electrified main-line track: solid at main-line width (29 November 2026)
     _el = electrified.apply(viz); print(f'  electrified: {_el[0]} lines', ('; missing lines ' + str(_el[1])) if _el[1] else '')
+    RECOLOUR = {',D98A1C,': ',E8582A,', ',E07B1A,': ',E8582A,', ',B87333,': ',3A9A87,'}   # feed colours changed after the steps ran: GN Omaha Orange, BA&P verdigris (Brendan, 30 Nov 2026)
+    if 'routes.txt' in gt:
+        for i, l in enumerate(gt['routes.txt']):
+            for a, b in RECOLOUR.items(): l = l.replace(a, b)
+            gt['routes.txt'][i] = l
     write_state(viz, gt)
     with zipfile.ZipFile(ZIP, 'w', zipfile.ZIP_DEFLATED) as z:
         for fn in sorted(gt): z.write(os.path.join(GT, fn), fn)
