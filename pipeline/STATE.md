@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 December 2026 (Version 288). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 December 2026 (Version 289). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -363,6 +363,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 289: the Panama Line, New York - Cristobal (Wednesdays; dates and times estimated).
 - 288: the Panama Railroad, Colon - Panama (pan_build.py; February 1946 table).
 - 287: SP&S in Oregon: Portland - Astoria - Seaside (Table 2) and the Oregon Trunk Wishram - Bend (Table 3; over the UP South Junction - Metolius).
 - 286: Milwaukee Table 46 by Woodward (Granger - Madrid due north abandoned 1943); 33.9 mi traced / 34 printed.
@@ -391,7 +392,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 263: Cedar Falls cars half-hourly; search in the title card; zoom out to the continent, minor stations thinned; Milwaukee Spokane - Marengo on UP track; CPR Vancouver stub and BL Sapperton - New Westminster pared (track_fixes.py).
 - 262: Waterloo - Cedar Falls cars end at Waterloo Road and 14th Street (1948; Alexander Rapp).
 - 261: electrified main-line track drawn solid (electrified.py, at assembly); MC - IC connector is MC track.
-- 260: Charles City Western terminal at the start of the Marble Rock piece (no gap).
 
 ## After each version
 

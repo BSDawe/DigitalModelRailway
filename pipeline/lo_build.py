@@ -453,6 +453,24 @@ FB = [dict(id='FRC-AMHERST-BDA-S', d0=2, num='Fort Amherst', name='Furness Red C
            note='S.S. Fort Amherst: New York Wednesday July 7 for Hamilton, Bermuda. Dates and times ESTIMATED (Claude: 12.5 knots): The Daily News gives only "en route Bermuda", back at New York to sail July 17 for Halifax and St. John\'s.' + FRN)]
 mkline('frb', 'New York – Bermuda (Furness Red Cross Line, Fort Amherst)', bd_route, bd_st, FB, ['to Bermuda', 'to New York'],
        "Furness Red Cross Line, S.S. Fort Amherst: shipping news, The Daily News, St. John's, 3 - 6 July 1948 (Brendan); dates and times estimated", 'frc')
+# Panama Line (Panama Railroad Steamship Co.; Brendan, 1 Dec 2026, from the Panama Railroad advertisement): "4 1/2 day service from New York every Wednesday for
+# Colon, Panama City, Cristobal, Balboa ... Steamships Ancon, Cristobal, Panama". Drawn: the sailings of Wednesday June 30 (at Cristobal Monday July 5) and July 7 (in the
+# Caribbean at the week's end); hours, piers and course Claude's (Windward Passage). Which ship sails which week is not known, so the ships are unnamed. The northbound
+# sailings are not advertised in the piece on hand: not drawn.
+PLP = port('New York (Panama Line pier)', -74.0108, 40.7487, 'Panama Line pier, North River, New York (the point APPROXIMATE, Claude).')
+CRB = port('Cristobal (Panama Line pier)', -79.9035, 9.3555, 'Cristobal, Canal Zone: the Panama Line pier (the point APPROXIMATE, Claude); the Panama Railroad at Colon beside it.')
+PL_WAY = [(-74.0, 39.5), (-74.6, 36.3), (-74.2, 32.0), (-73.0, 27.0), (-73.25, 23.0), (-74.0, 20.6), (-74.05, 19.8), (-75.0, 17.5), (-79.0, 11.0), (-79.88, 9.42), (-79.905, 9.385)]
+_r, _s = water_route([PLP, (-73.80, 40.45)], 500, 8000.0)
+pl_route = chain([(p[0], p[1]) for p in _r] + open_sea([(_r[-1][0], _r[-1][1])] + PL_WAY + [(CRB['lon'], CRB['lat'])], 0.05)[1:])
+pl_st = [dict(_s[0], chain=0.0), dict(name=CRB['name'], chain=pl_route[-1][2], lon=CRB['lon'], lat=CRB['lat'], mile=round(pl_route[-1][2] / MI, 1), lmile=round(pl_route[-1][2] / MI, 1),
+              principal=True, kml='', gid=CRB['gid'], xy=[CRB['lon'], CRB['lat']], note=CRB['note'])]
+PLN = (' Panama Line (Panama Railroad Steamship Co.), New York - Cristobal, every Wednesday, 4 1/2 days (advertisement, Brendan); the Ancon, Cristobal and Panama.'
+       ' Times ESTIMATED (New York 4 p.m. daylight time; Cristobal 4 1/2 days later); the northbound sailings not drawn.')
+PL = [dict(id=f'PANL-S{d0 + 5}', d0=d0, num='', name='Panama Line', svc=_dsvc(d0), dir=0,
+           stops=[[0, 16 * H - PAC_NY, 16 * H - PAC_NY, 0], [1, 16 * H - PAC_NY + 108 * H, 16 * H - PAC_NY + 108 * H, 0]],
+           note=f'Panama Line steamer: New York Wednesday {dt} for Cristobal.' + PLN) for d0, dt in ((-5, 'June 30'), (2, 'July 7'))]
+mkline('panl', 'New York – Cristobal (Panama Line)', pl_route, pl_st, PL, ['to Cristobal', 'to New York'],
+       'Panama Line advertisement (with the Panama Railroad time-table of February 3, 1946; Brendan); dates and times estimated', 'panl')
 BPN = (' M.V. Atlantic Charter, Blue Peter Steamships Ltd. (Montreal Shipping Co.), St. John\'s - St. Pierre - North Sydney - Halifax, passengers and freight;'
        ' a round trip every 12 days, sailing from St. John\'s June 26, July 9, July 20, Aug. 1 ... (The Daily News, St. John\'s, July 1948). Times ESTIMATED: the sailings are advertised by date only.')
 BP = [dict(id='BPS-CHARTER-N', d0=-2, num='Atlantic Charter', name='Blue Peter Steamships', svc=_dsvc(-2), dir=1, vessel='Atlantic Charter',
@@ -649,6 +667,7 @@ if 'FRC' not in have('agency.txt'): app('agency.txt', [['FRC', 'Furness Red Cros
 if 'BPS' not in have('agency.txt'): app('agency.txt', [['BPS', 'Blue Peter Steamships Ltd.', 'https://en.wikipedia.org/wiki/Montreal_Shipping_Company', 'America/Vancouver', 'en', '']])
 for _a in (['CLK', 'Clarke Steamship Company', 'https://en.wikipedia.org/wiki/Clarke_Steamship_Company'],):
     if _a[0] not in have('agency.txt'): app('agency.txt', [_a + ['America/Vancouver', 'en', '']])
+if 'PANL' not in have('agency.txt'): app('agency.txt', [['PANL', 'Panama Line (Panama Railroad Steamship Co.)', 'https://en.wikipedia.org/wiki/Panama_Railroad', 'America/Vancouver', 'en', '']])
 if 'OCF' not in have('agency.txt'): app('agency.txt', [['OCF', 'Ontario Car Ferry Company (Canadian National and Baltimore & Ohio)', 'https://en.wikipedia.org/wiki/SS_Ontario_No._1', 'America/Vancouver', 'en', '']])
 gseen = have('stops.txt')
 _PDESC = 'Island boat, June 1 - Sept. 6, 1948. Times on the Pacific clock, three hours earlier than the Eastern Standard time printed.'
@@ -662,11 +681,12 @@ for L, ag, desc in ((LINES[0], 'CN', 'Canadian National steamers, May 21 - June 
                     (LINES[13], 'CP', 'Canadian Pacific Steamships, Bay of Fundy service, Saint John - Digby. Times on the Pacific clock, four hours earlier than the Atlantic time printed.'),
                     (LINES[14], 'FRC', 'Furness Red Cross Line, New York - Halifax - St. John\'s, sailings of the week of 5 July 1948. Times estimated, on the Pacific clock.'),
                     (LINES[15], 'FRC', 'Furness Red Cross Line, S.S. Fort Amherst, New York - Bermuda, week of 5 July 1948. Dates and times estimated, on the Pacific clock.'),
-                    (LINES[16], 'BPS', 'Blue Peter Steamships, M.V. Atlantic Charter, sailings of the week of 5 July 1948. Times estimated, on the Pacific clock.'),
+                    (next(L_ for L_ in LINES if L_['key'] == 'panl'), 'PANL', 'Panama Line (Panama Railroad Steamship Co.), New York - Cristobal, sailings of June 30 and July 7, 1948. Dates and times estimated, on the Pacific clock.'),
+                    (next(L_ for L_ in LINES if L_['key'] == 'bps'), 'BPS', 'Blue Peter Steamships, M.V. Atlantic Charter, sailings of the week of 5 July 1948. Times estimated, on the Pacific clock.'),
                     *((L_, 'NFR', 'Newfoundland Railway coastal boat, week of 5 July 1948, from reported positions; times estimated, on the Pacific clock.') for L_ in NFL_LINES),
                     *LINER_LINES):
     rid = L['key'].upper(); st = L['stations']
-    app('routes.txt', [[rid, ag, L['label'], ' – '.join(s['name'] for s in st), 4, {'PABIT': '8B4A2B', 'MLN': '1F4E79', 'CSL': 'D93A1C', 'CP': '7A1E2C', 'FRC': '9E1B1B', 'BPS': '1F4F9A', 'CUN': 'B5121B', 'USL': '1B365D', 'CLK': '2E6B4F'}.get(ag, '2F6B44'), 'FFFFFF', desc]])
+    app('routes.txt', [[rid, ag, L['label'], ' – '.join(s['name'] for s in st), 4, {'PABIT': '8B4A2B', 'MLN': '1F4E79', 'CSL': 'D93A1C', 'CP': '7A1E2C', 'FRC': '9E1B1B', 'BPS': '1F4F9A', 'CUN': 'B5121B', 'USL': '1B365D', 'CLK': '2E6B4F', 'PANL': '3B6E8F'}.get(ag, '2F6B44'), 'FFFFFF', desc]])
     new = [[s['gid'], s['name'] + ' (steamer landing)', f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
     gseen |= {r[0] for r in new}; app('stops.txt', new)
     for t in L['trips']:

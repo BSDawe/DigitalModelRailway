@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 288).
+Last updated 1 December 2026 (Version 289).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -343,8 +343,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 289 (1 Dec 2026)
+- The Panama Line, New York - Cristobal, every Wednesday, 4 1/2 days (advertisement): the sailings of June 30 and July 7, unnamed (which of the Ancon, Cristobal, Panama is not known). Open: the northbound sailings (days not advertised); pier points in New York and Cristobal and the hours are Claude's; course by the Windward Passage (Claude). Fixed: lo_build's GTFS route list was by position (a new line shifted the Blue Peter entry); now by key.
 ### Done in Version 288 (1 Dec 2026)
-- The Panama Railroad, Colon - Panama (Condensed Time-Table, February 3, 1946; 10 trains incl. mixed 31 / 32 Mount Hope - Diablo): 47.4 mi traced, 47.6 printed, on OSM track with Brendan's 1948 pieces (Gatun bypass, Panama City right of way, the 1909 Colon passenger station). Open: intermediate stations by printed mileage; colour steel blue #3B6E8F (Claude's pick); the 1946 table stands in for 1948; the Panama Line steamers (New York - Cristobal, Wednesdays).
+- The Panama Railroad, Colon - Panama (Condensed Time-Table, February 3, 1946; 10 trains incl. mixed 31 / 32 Mount Hope - Diablo): 47.4 mi traced, 47.6 printed, on OSM track with Brendan's 1948 pieces (Gatun bypass, Panama City right of way, the 1909 Colon passenger station). Open: intermediate stations by printed mileage; colour steel blue #3B6E8F (Claude's pick); the 1946 table stands in for 1948.
 ### Done in Version 287 (1 Dec 2026)
 - SP&S in Oregon (Brendan's KMZs and Official Guide Tables 2 and 3, April 4, 1948): Portland - Astoria - Warrenton - Seaside, Nos. 21 / 22 (117.9 mi traced, 118.0 printed); Oregon Trunk Wishram - Bend, Nos. 102 / 103 (152.3 / 151.5), over the UP (Des Chutes line) South Junction - Metolius. Open: all intermediate stations by printed mileage; Seaside and Bend at the trace ends (depot points wanted); No. 102's 30 minutes Prineville Junction - Redmond as printed.
 ### Done in Version 286 (1 Dec 2026)
