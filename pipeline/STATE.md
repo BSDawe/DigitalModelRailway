@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 269). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 270). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -101,6 +101,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `dmci_build` | dmci (Des Moines & Central Iowa) | – | dmci_build.py, timetables_dmci/dmci_t001.csv, traces/dmci/dmci.geojson |
 | `wcfn_build` | wcfn_cr, wcfn_wv, wcfn_cf (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
 | `ccw_build` | ccw (Charles City Western) | – | ccw_build.py, timetables_ccw/ccw_t001.csv, traces/ccw/ccw.geojson |
+| `milw_build` | milwmw* (Milwaukee Road east of Washington, 82 lines) | gnmw_build, npmw_build, wa_build, sk_build, on_build (the shared stations) | milw_build.py, milw_lines.py, timetables_milw/*.csv, traces/milw/*.geojson, places/us/us_cities.csv |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -361,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 270: the Milwaukee Road east of Washington, Tables 1 - 109 (milw_build.py).
 - 269: Tacoma and Minneapolis "(CMSt.P&P)".
 - 268: Auburn and Cheney, Wash.: one UP / Milwaukee station each.
 - 267: Milwaukee stations labelled "(CMSt.P&P)".
@@ -389,8 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 244: GN Sand Point at Brendan's point.
 - 243: NP Duluth Short Line trains through St. Paul Union Depot (not the Soo track).
 - 242: WI&M track restored (the Palouse station had moved 0.9 km in the Washington rebuild).
-- 241: the Northern Pacific east of Spokane (pages 1090 - 1097; npmw_build.py) and the Camas Prairie in Idaho; BA&P copper, SP&S Pullman green and yellow.
-- 240: the Butte, Anaconda & Pacific (Butte Union Depot - Anaconda; NP trackage rights Butte - Silver Bow).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 
 ## After each version

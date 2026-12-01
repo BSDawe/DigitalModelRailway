@@ -5,9 +5,9 @@
 #train col=No972 num=972 dir=down days="Tue,Sat" kind=mixed note="Milwaukee Road No. 972, Tuesday and Saturday: Roscoe 2.10 p.m. to Orient 4.25 p.m. (Official Guide, May 1948, Table 64, February 22, 1948)."
 #train col=No971 num=971 dir=up days="Tue,Sat" kind=mixed note="Milwaukee Road No. 971, Tuesday and Saturday: Orient 4.40 p.m. to Roscoe 6.45 p.m. (Official Guide, May 1948, Table 64, February 22, 1948)."
 mile,station,principal,prov,tz,No972,No971
-0,"Roscoe, S.D.",1,SD,C,lv 2.10p,ar 6.45p
-12,"Loyalton, S.D.",0,SD,C,f2.45p,f6.10p
-20,"Norbeck, S.D.",0,SD,C,f3.10p,f5.40p
-23,"Millard, S.D.",0,SD,C,,
-32,"Faulkton, S.D.",1,SD,C,4.00p,5.10p
-41,"Orient, S.D.",0,SD,C,ar 4.25p,lv 4.40p
+0,"Roscoe, S. Dak.",1,SD,C,lv 2.10p,ar 6.45p
+12,"Loyalton, S. Dak.",0,SD,C,f2.45p,f6.10p
+20,"Norbeck, S. Dak.",0,SD,C,f3.10p,f5.40p
+23,"Millard, S. Dak.",0,SD,C,,
+32,"Faulkton, S. Dak.",1,SD,C,4.00p,5.10p
+41,"Orient, S. Dak.",0,SD,C,ar 4.25p,lv 4.40p

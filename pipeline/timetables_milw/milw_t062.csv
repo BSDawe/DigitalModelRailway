@@ -5,13 +5,13 @@
 #train col=No805 num=805 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 805, daily except Sunday: Roscoe 9.00 a.m. to Linton 2.00 p.m. (Official Guide, May 1948, Table 62, February 22, 1948)."
 #train col=No806 num=806 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 806, daily except Sunday: Linton 8.00 a.m. to Roscoe 1.15 p.m. (Official Guide, May 1948, Table 62, February 22, 1948)."
 mile,station,principal,prov,tz,No805,No806
-0,"Roscoe, S.D.",1,SD,C,lv 9.00a,ar 1.15p
-11,"Hosmer, S.D.",0,SD,C,9.40a,12.50p
-18,"Hillsview, S.D.",0,SD,C,10.10a,12.20p
-26,"Eureka, S.D.",0,SD,C,11.10a,11.50a
-37,"Greenway, S.D.",0,SD,C,11.35a,10.30a
-38,"Madra, S.D.",0,SD,C,11.50a,10.20a
-45,"Zeeland, N.D.",0,ND,C,12.10p,10.00a
-54,"Hague, N.D.",0,ND,C,12.50p,9.20a
-65,"Strasburg, N.D.",0,ND,C,1.30p,8.35a
-75,"Linton, N.D.",1,ND,C,ar 2.00p,lv 8.00a
+0,"Roscoe, S. Dak.",1,SD,C,lv 9.00a,ar 1.15p
+11,"Hosmer, S. Dak.",0,SD,C,9.40a,12.50p
+18,"Hillsview, S. Dak.",0,SD,C,10.10a,12.20p
+26,"Eureka, S. Dak.",0,SD,C,11.10a,11.50a
+37,"Greenway, S. Dak.",0,SD,C,11.35a,10.30a
+38,"Madra, S. Dak.",0,SD,C,11.50a,10.20a
+45,"Zeeland, N. Dak.",0,ND,C,12.10p,10.00a
+54,"Hague, N. Dak.",0,ND,C,12.50p,9.20a
+65,"Strasburg, N. Dak.",0,ND,C,1.30p,8.35a
+75,"Linton, N. Dak.",1,ND,C,ar 2.00p,lv 8.00a

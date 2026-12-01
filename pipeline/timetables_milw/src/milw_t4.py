@@ -44,7 +44,7 @@ S = '''423 Manilla*
 763 Duxbury
 769 Warner
 778 Aberdeen*'''
-ST = stations(S, lambda i: ('Iowa', 'IA') if i <= 11 else ('S.D.', 'SD'), lambda i: 'C')
+ST = stations(S, lambda i: ('Iowa', 'IA') if i <= 11 else ('S. Dak.', 'SD'), lambda i: 'C')
 SRC = 'Official Guide, May 1948, Table 4, February 22, 1948'
 T = [
  train(ST, 'No103', '103', 'down', 'daily', 'p', 'The Midwest Hiawatha', {0:'7.59',3:'8.36',5:'9.02',11:'10.08'}, SRC, links='103-133: section of 103 at Manilla (Chicago - Omaha, Table 6: arr. Manilla 7.46, the Omaha section leaves 7.56); same 133 at Sioux City (Table 5)'),

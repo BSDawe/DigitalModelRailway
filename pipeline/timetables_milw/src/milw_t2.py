@@ -163,8 +163,8 @@ S = '''421 Minneapolis*
 def st(i):
     nm = S.split('\n')[i]
     if i <= 28: return ('Minn.', 'MN')
-    if i <= 67 or i == 69: return ('S.D.', 'SD')
-    if i <= 81: return ('N.D.', 'ND')
+    if i <= 67 or i == 69: return ('S. Dak.', 'SD')
+    if i <= 81: return ('N. Dak.', 'ND')
     return ('Mont.', 'MT')
 ST = stations(S, st, lambda i: 'C' if i < 55 else 'C/M' if i == 55 else 'M')
 SRC = 'Official Guide, May 1948, Table 2, February 22, 1948'

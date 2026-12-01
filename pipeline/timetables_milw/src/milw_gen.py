@@ -30,13 +30,13 @@ def train(ST, col, num, dirn, days, half, name, cells, src, extra='', links='', 
     a = bare(L[ia].split(' / ')[-1]).lstrip('abcdefghijklmnopqrstuvwxyz'); b = bare(L[ib].split(' / ')[0]).lstrip('abcdefghijklmnopqrstuvwxyz')
     L[ia] = 'lv ' + bare(L[ia].split(' / ')[-1]); L[ib] = 'ar ' + bare(L[ib].split(' / ')[0])
     nm = f' ({name})' if name else ''
-    note = f'Milwaukee Road No. {num}{nm}, {DAYS[days]}: {ST[ia][1].split(",")[0]} {fmt(a)} to {ST[ib][1].split(",")[0]} {fmt(b)}{extra} ({src}).'
+    note = f'Milwaukee Road {"additional train" if num == "additional" else "No. " + num}{nm}, {DAYS[days]}: {ST[ia][1].split(",")[0]} {fmt(a)} to {ST[ib][1].split(",")[0]} {fmt(b)}{extra} ({src}).'
     return dict(col=col, num=num, dir=dirn, days=f'"{DSTR[days]}"' if ' ' in DSTR[days] or ',' in DSTR[days] else DSTR[days], name=name, note=note, links=links, cells=L, kind=kind)
 def write(fn, head, ST, trains):
     o = io.StringIO()
     for h in head: o.write('# ' + h + '\n')
     for t in trains:
-        o.write(f'#train col={t["col"]} num={t["num"]} dir={t["dir"]} days={t["days"]} kind={t["kind"]}' + (f' name="{t["name"]}"' if t['name'] else '') + f' note="{t["note"]}"' + (f' links="{t["links"]}"' if t['links'] else '') + '\n')
+        o.write(f'#train col={t["col"]} num={"" if t["num"] == "additional" else t["num"]} dir={t["dir"]} days={t["days"]} kind={t["kind"]}' + (f' name="{t["name"]}"' if t['name'] else '') + f' note="{t["note"]}"' + (f' links="{t["links"]}"' if t['links'] else '') + '\n')
     w = csv.writer(o, lineterminator='\n'); w.writerow(['mile', 'station', 'principal', 'prov', 'tz'] + [t['col'] for t in trains])
     for i, s in enumerate(ST): w.writerow(list(s) + [t['cells'][i] for t in trains])
     open(OUT + fn, 'w').write(o.getvalue())

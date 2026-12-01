@@ -67,7 +67,7 @@ S = '''140 Madison*
 880 Farmingdale
 886 Caputa
 899 Rapid City*'''
-ST = stations(S, lambda i: ('Wis.', 'WI') if i == 0 else ('Iowa', 'IA') if i <= 29 else ('S.D.', 'SD'), lambda i: 'C' if i < 48 else 'C/M' if i == 48 else 'M')
+ST = stations(S, lambda i: ('Wis.', 'WI') if i == 0 else ('Iowa', 'IA') if i <= 29 else ('S. Dak.', 'SD'), lambda i: 'C' if i < 48 else 'C/M' if i == 48 else 'M')
 T = [
  train(ST, 'No3', '3', 'down', 'daily', 'a', 'The Marquette', {1:'ar 3.55 / lv 4.03',2:'4.32',3:'4.52',4:'5.11',5:'5.35',6:'5.45',7:'t5.54',8:'6.04',9:'6.21',10:'6.56',11:'7.21',12:'f7.22',13:'7.45'}, SRC, links='from Chicago (milw_t011a); on to Austin, St. Paul and Minneapolis by Table 14?'),
  train(ST, 'No11', '11', 'down', 'daily', 'p', 'The Sioux', {1:'ar 12.48 / lv 12.55',2:'d1.23',3:'1.39',4:'d1.54',5:'2.12',8:'d2.39',9:'2.54',10:'3.21',12:'3.44',13:'ar 4.05 / lv 4.20',14:'4.37',15:'5.02',16:'5.27',17:'6.04',18:'6.21',19:'6.45',20:'7.05',21:'7.30',22:'7.43',23:'7.56',24:'8.15',25:'8.28',26:'8.48',27:'8.58',28:'9.12',29:'9.28',30:'ar 9.45 / lv 10.05',31:'f10.17',32:'10.27',33:'10.47',34:'10.59',35:'11.23',36:'11.51',37:'ar 12.15 / lv 12.45',38:'1.05',39:'1.24',40:'1.45',41:'2.06',42:'2.45',43:'3.17',44:'3.43',45:'4.02',46:'4.22',47:'4.46',48:'ar 5.05p / lv 4.07p',49:'4.25',50:'5.06',51:'5.50',52:'6.39',53:'6.59',54:'7.15',55:'7.32',56:'f7.53',57:'f8.13',58:'8.23',59:'9.00'}, SRC, extra=' Mountain time',
@@ -100,6 +100,6 @@ write('milw_t011.csv', H0 + [
  'Dropped from the time: colon (No. 22 Calmar 12.40: "Arrives 12.15 a.m.", entered ar 12.15 / lv 12.40), bullet (Nos. 22, 118 Ossian: stops to leave from beyond Calmar and take',
  'for beyond Marquette), raised dot (No. 11 Calmar 2.12).'], ST, T)
 # Chicago / Milwaukee - Madison rows: Tables 16, 17 and 13 have the same trains with all their stops (milw_t011a/b/c dropped).
-Ss = stations('534 Canton*\n555 Sioux Falls*', lambda i: ('S.D.', 'SD'), lambda i: 'C')
+Ss = stations('534 Canton*\n555 Sioux Falls*', lambda i: ('S. Dak.', 'SD'), lambda i: 'C')
 Ts = [train(Ss, 'No98', '98', 'down', 'ex Sun', 'p', '', {0:'5.20',1:'5.55'}, SRC, kind='mixed', links='same 98 from Mitchell (milw_t011)')]
 write('milw_t011s.csv', H0 + ['This file: mixed No. 98 Canton dagger 5.20 - Sioux Falls 5.55 p.m. (the up column under "lve. Sioux Falls arr. / arr. Canton lve.").'], Ss, Ts)

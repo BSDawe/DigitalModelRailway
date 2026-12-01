@@ -1,0 +1,131 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"name": "Chicago: the Milwaukee Road main line's end - Brendan's approach to Union Station (gap in the traces; estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-87.64328245918267,
+41.89790058450694
+],
+[
+-87.6477398852134,
+41.88802353127812
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Davenport: gap between the Clinton and Muscatine pieces (estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-90.55675219463055,
+41.526730129943246
+],
+[
+-90.6056286369299,
+41.51373506312269
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Cedar Rapids: gap between pieces (estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-91.66103594168412,
+41.97469119720262
+],
+[
+-91.66825898624893,
+41.981825977762966
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Mankato: the Farmington line - the Wells line (estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-93.98772627949151,
+44.20886337392538
+],
+[
+-94.01177911971709,
+44.162740098275776
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Council Bluffs - Omaha Union Station over the Union Pacific bridge (estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-95.86120587471905,
+41.24962715207543
+],
+[
+-95.9286,
+41.252
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Birmingham - Kansas City Union Station (estimated)",
+"est": 1,
+"cost": 1.0
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-94.48086011175526,
+39.147399129392824
+],
+[
+-94.5858,
+39.0849
+]
+]
+}
+}
+]
+}

@@ -2,32 +2,18 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 29 November 2026 (Version 269).
+Last updated 30 November 2026 (Version 270).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Milwaukee Road east of Washington (Chicago - Twin Cities - Montana; the Olympian Hiawatha etc.): not started. When it is done, the last Official Guide table is Table 109
-  (Brendan, 30 Nov 2026), so expect Tables 1 - 109.
-  Transcribing as pages arrive (build after all are in): ALL PAGES IN (to Table 109, page 998; tables not sent / no passenger trains: 28, 30, 32, 33, 39, 41, 43, 55, 56, 75, 78 - 84 (78 - 84 partly built for Washington), 86, 96, 97, 99, 101, 103, 106, 108 - to confirm with Brendan); Table 87 buses only; Table 68 is through times only, Table 74 freight only; Tables 76 / 77 were already built (wa_milw_t076 / t077); Table 60 Three Forks - Gallatin Gateway merged into milw_t058; no file for Table 18, Milton - Janesville, which repeats Tables 13 / 16, or Table 23, Chicago - Sault Ste. Marie, which is Milwaukee No. 9 / 2 to Pembine plus Soo Line Nos. 8 / 7, on_soo_t007; Table 25a, Chicago - Sturtevant - Beloit - Freeport, all through times of Table 24 / 9 / 16 / 19 trains; Table 36, Savanna - Davenport, freight only) (timetables_milw/milw_t001 - t010.csv; generator scripts in timetables_milw/src/;
-  scans in the private repo scans/og1948_milw/). Brendan's approach into Chicago Union Station (30 Nov 2026): private repo traces/milw/milw_chicago_union_station_approach.kml.
-  Table 20 No. 10 entered from Brendan's April 1948 image (the May column is under the gutter). Table 20 Champion - Calumet runs on the DSS&A / Mineral Range: needs track.
-  Table 24 (Chicago - Milwaukee, April 25) is entered for the trains not in Table 1 (replacing milw_t017c); Table 16 widened to Table 24's Chicago - Rondout stations and numbers
-  (Nos. 132, 142, 144, 153, 154, 155, 156 / 158). At the build check Table 1's Chicago - Milwaukee times against Table 24. Gutter guesses: Table 24 additional k12.33 (Chicago) and
-  5.52 (Deerfield). Freight trains headed "Fht." (Tables 11, 27) carry passengers on signal (Brendan, 30 Nov 2026): entered as mixed.
-  Page 994 checks: Table 40 Albert Lea - St. Clair day sign z (Tue, Thu, Sat; Brendan);
-  Table 61 Nos. 305 / 306 print no mixed sign: entered as passenger.
-  DUPLICATE AT BUILD: milw_t003 (Missoula - Tacoma) overlaps the built Washington wa_milw_t003a/b (Spokane - Tacoma): use milw_t003 only Missoula - Spokane.
-  Page 998 checks: Table 91 No. 332 day sign (section sign or a?), entered a; Table 109 No. 333 dagger?; Table 94 Westby Junction mileage guessed.
-  Table 16 No. 137 (Chicago 2.05 p.m. - Fox Lake): day sign hidden by the gutter, entered daily except Sunday as a guess; the first additional train (leave Chicago
-  section-sign 7.?3 a.m.) entered 7.53 per Brendan. Table 11 is entered Marquette west only (Madison - Marquette from Table 13, Chicago / Milwaukee - Madison from Tables 16, 17).
-  Chicago - Milwaukee trains not in Table 1 are in milw_t017c (Chicago, Western Ave., Milwaukee only): check against any later Chicago - Milwaukee table.
-  Table 6: nothing left of No. 107 "The Arrow" (the cut-off part is the explanation of signs; Brendan, 30 Nov 2026).
-  Track received (Brendan, 30 Nov 2026): Mississippi Rails' Chicago_Milwaukee__St_Paul_Ry.kmz (private repo traces/msrails/): the whole system, about 10,700 mi of main and branch
-  lines at the top level, plus folders of abandoned track, sidings and spurs, logging spurs, the Chicago Terre Haute & Southeastern and the Chicago Milwaukee & Gary; 34
-  station / structure polygons. Waiting for the timetable pages.
+- [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: estimated links (Chicago main line to Brendan's Union Station approach, Davenport,
+  Cedar Rapids, Mankato, Council Bluffs - Omaha Union Station, Birmingham - Kansas City Union Station) and no track in the traces for Muscatine - Washington (Iowa), Westby
+  Junction - Chaseburg, Granville - North Lake, Bridge Junction - Maple Avenue (Terre Haute): traces wanted. Omaha and Kansas City Union Stations, Westby Junction, Brampton and the
+  Terre Haute stations are Claude's approximate points. The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
+  (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
@@ -364,6 +350,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 270 (30 Nov 2026)
+- The Milwaukee Road east of Washington built (Tables 1 - 109, milw_build.py).
 ### Done in Version 269 (30 Nov 2026)
 - Tacoma and Minneapolis Milwaukee stations labelled "(CMSt.P&P)"; Auburn labels back.
 ### Done in Version 268 (30 Nov 2026)

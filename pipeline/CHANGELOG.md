@@ -3626,3 +3626,20 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - "Tacoma (CMSt.P&P)" and "Minneapolis (CMSt.P&P)" (were "(Milwaukee)": the two hand-named Milwaukee stations in station_names.py; Brendan, 30 Nov 2026). Auburn, Wash. now
   labelled at both zooms (the UP / Milwaukee pair, 130 m apart, had hidden each other's labels; merged in V268).
 - Counts unchanged: 830 lines, 5842 trips, 9753 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 270
+- The Milwaukee Road east of Washington (milw_build.py, milw_lines.py; Brendan, 30 Nov 2026): the Official Guide, May 1948, pages 984 - 998, Tables 1 - 109 (tables of February -
+  April 1948; No. 10 of Table 20 from an April 1948 timetable, the May column being under the binding), 83 files in timetables_milw/ (generator scripts in timetables_milw/src/).
+  Chicago - Milwaukee - St. Paul - Minneapolis (the Hiawathas, the Pioneer Limited), Minneapolis - Aberdeen - Mobridge - Miles City - Harlowton - Butte - Missoula - Avery - Spokane
+  (the Olympian Hiawatha and the Columbian, joining the Washington line at Spokane), Chicago - Savanna - Omaha, Savanna - Kansas City, Sioux City - Aberdeen, the Chicago suburban
+  lines (Elgin, Fox Lake), the Wisconsin, Iowa, Minnesota, Dakota, Montana, Upper Michigan and Indiana (Terre Haute) branches, motor and mixed trains.
+- Track: Mississippi Rails' Milwaukee Road KMZ (tools/milw_import.py: the main folder, the Chicago, Terre Haute & Southeastern and the Minnesota lines abandoned after 1948;
+  pieces abandoned before 1948 by their descriptions left out; "old alignment" pieces kept, several being the 1948 line moved later for Lake Oahe), Brendan's approach to Chicago
+  Union Station, his Minneapolis - St. Paul trace, the DSS&A / Mineral Range Champion - Calumet. Estimated links (dashed): Chicago (the main line to Brendan's approach),
+  Davenport, Cedar Rapids, Mankato, Council Bluffs - Omaha Union Station, Birmingham - Kansas City Union Station. No track in the traces (straight estimates): Muscatine -
+  Washington, Iowa; Westby Junction - Chaseburg; Granville - North Lake; Bridge Junction - Maple Avenue (Terre Haute).
+- Stations: shared with the map at Chicago Union Station, the Milwaukee Road station at Minneapolis, St. Paul Union Depot, Spokane Union Station, Sioux City Union Depot, the Soo
+  Line's Pembine and Menasha, the DSS&A's Michigamme - Calumet; else piece ends, the U.S. Cities Database (places/us/us_cities.csv, MIT) snapped to the track within 3.5 km,
+  and printed mileage. Electrified: Harlowton - Avery (electrified.py).
+- Page: views "Iowa, Wisconsin and the Dakotas" and "The Milwaukee Road, Chicago to Spokane". Sources page: the U.S. Cities Database, the April 1948 Milwaukee timetable.
+- Counts: 913 lines, 6235 trips, 10854 stops, 86 agencies; check_gtfs 0 problems.

@@ -5,6 +5,6 @@
 #train col=No465 num=465 dir=down days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 465, Monday, Wednesday and Friday: Marion Junction 9.30 p.m. to Menno 10.40 p.m. (Official Guide, May 1948, Table 66, February 22, 1948)."
 #train col=No466 num=466 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 466, Monday, Wednesday and Friday: Menno 11.00 p.m. to Marion Junction 12.10 a.m. (Official Guide, May 1948, Table 66, February 22, 1948)."
 mile,station,principal,prov,tz,No465,No466
-0,"Marion Junction, S.D.",1,SD,C,lv 9.30p,ar 12.10a
-10,"Freeman, S.D.",0,SD,C,10.02p,11.35p
-21,"Menno, S.D.",0,SD,C,ar 10.40p,lv 11.00p
+0,"Marion Junction, S. Dak.",1,SD,C,lv 9.30p,ar 12.10a
+10,"Freeman, S. Dak.",0,SD,C,10.02p,11.35p
+21,"Menno, S. Dak.",0,SD,C,ar 10.40p,lv 11.00p

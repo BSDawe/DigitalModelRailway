@@ -7,5 +7,5 @@
 # This file: mixed No. 98 Canton dagger 5.20 - Sioux Falls 5.55 p.m. (the up column under "lve. Sioux Falls arr. / arr. Canton lve.").
 #train col=No98 num=98 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 98, daily except Sunday: Canton 5.20 p.m. to Sioux Falls 5.55 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="same 98 from Mitchell (milw_t011)"
 mile,station,principal,prov,tz,No98
-534,"Canton, S.D.",1,SD,C,lv 5.20p
-555,"Sioux Falls, S.D.",1,SD,C,ar 5.55p
+534,"Canton, S. Dak.",1,SD,C,lv 5.20p
+555,"Sioux Falls, S. Dak.",1,SD,C,ar 5.55p

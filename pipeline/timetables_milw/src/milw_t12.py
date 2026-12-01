@@ -61,7 +61,7 @@ S = '''281 La Crosse*
 676 Woonsocket*
 684 Lane
 692 Wessington Springs*'''
-ST = stations(S, lambda i: ('Wis.', 'WI') if i == 0 else ('Minn.', 'MN') if i <= 43 else ('S.D.', 'SD'), lambda i: 'C')
+ST = stations(S, lambda i: ('Wis.', 'WI') if i == 0 else ('Minn.', 'MN') if i <= 43 else ('S. Dak.', 'SD'), lambda i: 'C')
 SRC = 'Official Guide, May 1948, Table 12, March 1948'
 def seq(start, vals): return {start + k: v for k, v in enumerate(vals.split(',')) if v != '-'}
 T = [

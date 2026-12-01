@@ -7,5 +7,5 @@
 #train col=No395 num=395 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 395, daily except Sunday: Sioux Falls Junction 12.10 p.m. to Egan 12.15 p.m. (Official Guide, May 1948, Table 73, March 1948)." links="same 395 from Sioux Falls (Table 5)"
 #train col=No396 num=396 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 396, daily except Sunday: Egan 2.50 p.m. to Sioux Falls Junction 3.00 p.m. (Official Guide, May 1948, Table 73, March 1948)." links="same 396 to Sioux Falls (Table 5)"
 mile,station,principal,prov,tz,No395,No396
-593,"Sioux Falls Junction, S.D.",0,SD,C,lv 12.10p,ar 3.00p
-591,"Egan, S.D.",0,SD,C,ar 12.15p,lv 2.50p
+593,"Sioux Falls Junction, S. Dak.",0,SD,C,lv 12.10p,ar 3.00p
+591,"Egan, S. Dak.",0,SD,C,ar 12.15p,lv 2.50p

@@ -4,15 +4,15 @@
 #train col=No705 num=705 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 705, daily except Sunday: Aberdeen 8.15 a.m. to Edgeley 11.30 a.m. (Official Guide, May 1948, Table 65, February 22, 1948)."
 #train col=No706 num=706 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 706, daily except Sunday: Edgeley 1.20 p.m. to Aberdeen 4.30 p.m. (Official Guide, May 1948, Table 65, February 22, 1948)."
 mile,station,principal,prov,tz,No705,No706
-0,"Aberdeen, S.D.",1,SD,C,lv 8.15a,ar 4.30p
-8,"Gage, S.D.",0,SD,C,f8.35a,f4.07p
-13,"Westport, S.D.",0,SD,C,8.50a,3.52p
-19,"Barnard, S.D.",0,SD,C,9.07a,3.36p
-26,"Frederick, S.D.",0,SD,C,9.30a,3.14p
-32,"Winship, N.D.",0,ND,C,f9.48a,f2.55p
-37,"Ellendale, N.D.",1,ND,C,10.15a,2.41p
-42,"Duane, N.D.",0,ND,C,f10.31a,f2.19p
-49,"Monango Crossing, N.D.",0,ND,C,10.48a,2.03p
-50,"Monango, N.D.",0,ND,C,10.55a,1.58p
-57,"Potts, N.D.",0,ND,C,f11.13a,f1.38p
-64,"Edgeley, N.D.",1,ND,C,ar 11.30a,lv 1.20p
+0,"Aberdeen, S. Dak.",1,SD,C,lv 8.15a,ar 4.30p
+8,"Gage, S. Dak.",0,SD,C,f8.35a,f4.07p
+13,"Westport, S. Dak.",0,SD,C,8.50a,3.52p
+19,"Barnard, S. Dak.",0,SD,C,9.07a,3.36p
+26,"Frederick, S. Dak.",0,SD,C,9.30a,3.14p
+32,"Winship, N. Dak.",0,ND,C,f9.48a,f2.55p
+37,"Ellendale, N. Dak.",1,ND,C,10.15a,2.41p
+42,"Duane, N. Dak.",0,ND,C,f10.31a,f2.19p
+49,"Monango Crossing, N. Dak.",0,ND,C,10.48a,2.03p
+50,"Monango, N. Dak.",0,ND,C,10.55a,1.58p
+57,"Potts, N. Dak.",0,ND,C,f11.13a,f1.38p
+64,"Edgeley, N. Dak.",1,ND,C,ar 11.30a,lv 1.20p

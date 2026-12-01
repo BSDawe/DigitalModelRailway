@@ -8,15 +8,15 @@ def one(fn, t, title, img, spec, stf, tz, trains, extra=[], date='February 22, 1
     ST = stations(spec, stf, lambda i: tz); S = f'Official Guide, May 1948, Table {t}, {date}'
     T = [train(ST, c, n, dirn, days, h, '', cells(ST) if callable(cells) else cells, S, kind=k, links=l) for c, n, dirn, days, h, k, cells, l in trains]
     write(fn, H(t, title, img, 'MOUNTAIN TIME' if tz == 'M' else 'CENTRAL TIME', extra), ST, T)
-SD = lambda i: ('S.D.', 'SD'); IMG = 'milw_p996.png'
-one('milw_t063.csv', 63, 'Andover - Brampton', IMG, '0 Andover*\n7 Pierpont\n15 Langford\n22 Spain\n28 Britton*\n38 Newark\n43 Brampton', lambda i: ('N.D.', 'ND') if i == 6 else ('S.D.', 'SD'), 'C',
+SD = lambda i: ('S. Dak.', 'SD'); IMG = 'milw_p996.png'
+one('milw_t063.csv', 63, 'Andover - Brampton', IMG, '0 Andover*\n7 Pierpont\n15 Langford\n22 Spain\n28 Britton*\n38 Newark\n43 Brampton', lambda i: ('N. Dak.', 'ND') if i == 6 else ('S. Dak.', 'SD'), 'C',
  [('No605', '605', 'down', 'ex Sun', 'a', 'mixed', full('8.30,9.00,9.35,9.57,10.50,11.20,11.35'), ''),
   ('No606', '606', 'up', 'ex Sun', 'a', 'mixed', lambda ST: rev(ST, '11.45,11.59,1.10,1.25,2.05,2.40,3.00'), '')])
 one('milw_t064.csv', 64, 'Roscoe - Orient', IMG, '0 Roscoe*\n12 Loyalton\n20 Norbeck\n23 Millard\n32 Faulkton*\n41 Orient', SD, 'C',
  [('No972', '972', 'down', 'TS', 'p', 'mixed', full('2.10,f2.45,f3.10,-,4.00,4.25'), ''),
   ('No971', '971', 'up', 'TS', 'p', 'mixed', lambda ST: rev(ST, '4.40,5.10,-,f5.40,f6.10,6.45'), '')], ['Mixed, d (Tuesday and Saturday).'])
 one('milw_t065.csv', 65, 'Aberdeen - Edgeley', IMG, '0 Aberdeen*\n8 Gage\n13 Westport\n19 Barnard\n26 Frederick\n32 Winship\n37 Ellendale*\n42 Duane\n49 Monango Crossing\n50 Monango\n57 Potts\n64 Edgeley*',
- lambda i: ('S.D.', 'SD') if i <= 4 else ('N.D.', 'ND'), 'C',
+ lambda i: ('S. Dak.', 'SD') if i <= 4 else ('N. Dak.', 'ND'), 'C',
  [('No705', '705', 'down', 'ex Sun', 'a', 'mixed', full('8.15,f8.35,8.50,9.07,9.30,f9.48,10.15,f10.31,10.48,10.55,f11.13,11.30'), ''),
   ('No706', '706', 'up', 'ex Sun', 'p', 'mixed', lambda ST: rev(ST, '1.20,f1.38,1.58,2.03,f2.19,2.41,f2.55,3.14,3.36,3.52,f4.07,4.30'), '')])
 one('milw_t066.csv', 66, 'Marion Junction - Menno', IMG, '0 Marion Junction*\n10 Freeman\n21 Menno', SD, 'C',

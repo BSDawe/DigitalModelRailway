@@ -30,7 +30,7 @@ S = '''513 Sioux City*
 750 Lily
 756 Butler
 762 Bristol*'''
-ST = stations(S, lambda i: ('Iowa', 'IA') if i <= 4 else ('S.D.', 'SD'), lambda i: 'C')
+ST = stations(S, lambda i: ('Iowa', 'IA') if i <= 4 else ('S. Dak.', 'SD'), lambda i: 'C')
 SRC = 'Official Guide, May 1948, Table 5, March 1948'
 T = [
  train(ST, 'No133', '133', 'down', 'daily', 'p', 'The Midwest Hiawatha', {0:'10.18',1:'f10.43',3:'f10.57',4:'11.14',7:'11.46',9:'12.25'}, SRC, links='same 103 at Sioux City (Table 4, column 103-133)'),

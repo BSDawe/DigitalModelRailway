@@ -4,10 +4,10 @@
 #train col=No605 num=605 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 605, daily except Sunday: Andover 8.30 a.m. to Brampton 11.35 a.m. (Official Guide, May 1948, Table 63, February 22, 1948)."
 #train col=No606 num=606 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 606, daily except Sunday: Brampton 11.45 a.m. to Andover 3.00 p.m. (Official Guide, May 1948, Table 63, February 22, 1948)."
 mile,station,principal,prov,tz,No605,No606
-0,"Andover, S.D.",1,SD,C,lv 8.30a,ar 3.00p
-7,"Pierpont, S.D.",0,SD,C,9.00a,2.40p
-15,"Langford, S.D.",0,SD,C,9.35a,2.05p
-22,"Spain, S.D.",0,SD,C,9.57a,1.25p
-28,"Britton, S.D.",1,SD,C,10.50a,1.10p
-38,"Newark, S.D.",0,SD,C,11.20a,11.59a
-43,"Brampton, N.D.",0,ND,C,ar 11.35a,lv 11.45a
+0,"Andover, S. Dak.",1,SD,C,lv 8.30a,ar 3.00p
+7,"Pierpont, S. Dak.",0,SD,C,9.00a,2.40p
+15,"Langford, S. Dak.",0,SD,C,9.35a,2.05p
+22,"Spain, S. Dak.",0,SD,C,9.57a,1.25p
+28,"Britton, S. Dak.",1,SD,C,10.50a,1.10p
+38,"Newark, S. Dak.",0,SD,C,11.20a,11.59a
+43,"Brampton, N. Dak.",0,ND,C,ar 11.35a,lv 11.45a

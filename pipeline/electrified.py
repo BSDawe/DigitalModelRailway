@@ -31,6 +31,8 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('gn_main', 'GN_SKYKOMISH', 'GN_WENATCHEE'),
     ('milw_main', 'MILW_OTHELLO', None),
     ('milw_tac', None, None),
+    ('milwmw2', 'MILW_HARLOWTON_MT', None),                         # the Rocky Mountain Division, Harlowton - Avery (Table 2 to Missoula, Table 3 on)
+    ('milwmw3', None, 'MILW_AVERY_ID'),
     ('cssb', 'IC_RANDOLPH_STREET', 'NYC_KENSINGTON_ILL'),
 ]
 OWNERS = {'bap'}

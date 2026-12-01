@@ -5,20 +5,20 @@
 #train col=No305 num=305 dir=down days="ex Sun" kind=passenger note="Milwaukee Road No. 305, daily except Sunday: McLaughlin 1.00 p.m. to New England 6.20 p.m. (Official Guide, May 1948, Table 61, February 22, 1948)."
 #train col=No306 num=306 dir=up days="ex Sun" kind=passenger note="Milwaukee Road No. 306, daily except Sunday: New England 7.00 a.m. to McLaughlin 12.10 p.m. (Official Guide, May 1948, Table 61, February 22, 1948)."
 mile,station,principal,prov,tz,No305,No306
-0,"McLaughlin, S.D.",1,SD,M,lv 1.00p,ar 12.10p
-9,"Maple Leaf, N.D.",0,ND,M,f1.20p,f11.50a
-17,"Selfridge, N.D.",0,ND,M,1.40p,11.30a
-27,"Chadwick, N.D.",0,ND,M,f2.05p,f11.05a
-35,"Shields, N.D.",0,ND,M,2.22p,10.50a
-44,"Freda, N.D.",0,ND,M,2.42p,f10.30a
-51,"Raleigh, N.D.",0,ND,M,2.57p,10.15a
-61,"Brisbane, N.D.",0,ND,M,3.20p,9.50a
-68,"Leith, N.D.",0,ND,M,3.35p,9.35a
-79,"Elgin, N.D.",0,ND,M,3.59p,f9.11a
-84,"New Leipzig, N.D.",0,ND,M,4.15p,8.59a
-91,"Bentley, N.D.",0,ND,M,4.32p,8.44a
-97,"Watrous, N.D.",0,ND,M,f4.45p,f8.30a
-104,"Mott, N.D.",1,ND,M,5.05p,8.15a
-116,"Regent, N.D.",0,ND,M,5.30p,7.45a
-126,"Havelock, N.D.",0,ND,M,6.00p,7.20a
-134,"New England, N.D.",1,ND,M,ar 6.20p,lv 7.00a
+0,"McLaughlin, S. Dak.",1,SD,M,lv 1.00p,ar 12.10p
+9,"Maple Leaf, N. Dak.",0,ND,M,f1.20p,f11.50a
+17,"Selfridge, N. Dak.",0,ND,M,1.40p,11.30a
+27,"Chadwick, N. Dak.",0,ND,M,f2.05p,f11.05a
+35,"Shields, N. Dak.",0,ND,M,2.22p,10.50a
+44,"Freda, N. Dak.",0,ND,M,2.42p,f10.30a
+51,"Raleigh, N. Dak.",0,ND,M,2.57p,10.15a
+61,"Brisbane, N. Dak.",0,ND,M,3.20p,9.50a
+68,"Leith, N. Dak.",0,ND,M,3.35p,9.35a
+79,"Elgin, N. Dak.",0,ND,M,3.59p,f9.11a
+84,"New Leipzig, N. Dak.",0,ND,M,4.15p,8.59a
+91,"Bentley, N. Dak.",0,ND,M,4.32p,8.44a
+97,"Watrous, N. Dak.",0,ND,M,f4.45p,f8.30a
+104,"Mott, N. Dak.",1,ND,M,5.05p,8.15a
+116,"Regent, N. Dak.",0,ND,M,5.30p,7.45a
+126,"Havelock, N. Dak.",0,ND,M,6.00p,7.20a
+134,"New England, N. Dak.",1,ND,M,ar 6.20p,lv 7.00a

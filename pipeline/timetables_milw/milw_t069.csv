@@ -8,10 +8,10 @@
 #train col=No408 num=408 dir=up days="Tue,Thu,Sat" kind=motor note="Milwaukee Road No. 408, Tuesday, Thursday and Saturday: Isabel 12.55 p.m. to Mobridge 3.45 p.m. (Official Guide, May 1948, Table 69, February 22, 1948)." links="joined by 206 (from Faith, Table 67) at Trail City; column 408-206"
 #train col=No106 num=106 dir=up days="Mon,Wed,Fri" kind=mixed note="Milwaukee Road No. 106, Monday, Wednesday and Friday: Isabel 1.20 p.m. to Mobridge 4.05 p.m. (Official Guide, May 1948, Table 69, February 22, 1948)."
 mile,station,principal,prov,tz,No105,No405,No408,No106
-0,"Mobridge, S.D.",1,SD,M,lv 10.30a,lv 10.30a,ar 3.45p,ar 4.05p
-4,"Moreau Junction, S.D.",0,SD,M,10.40a,10.40a,3.30p,3.55p
-26,"Trail City, S.D.",1,SD,M,11.35a,11.30a,2.20p,3.05p
-36,"Glencross, S.D.",0,SD,M,12.01p,11.50a,1.55p,2.35p
-44,"Timber Lake, S.D.",0,SD,M,12.20p,12.10p,1.38p,2.15p
-54,"Firesteel, S.D.",0,SD,M,12.50p,12.35p,1.15p,1.40p
-62,"Isabel, S.D.",0,SD,M,ar 1.15p,ar 12.55p,lv 12.55p,lv 1.20p
+0,"Mobridge, S. Dak.",1,SD,M,lv 10.30a,lv 10.30a,ar 3.45p,ar 4.05p
+4,"Moreau Junction, S. Dak.",0,SD,M,10.40a,10.40a,3.30p,3.55p
+26,"Trail City, S. Dak.",1,SD,M,11.35a,11.30a,2.20p,3.05p
+36,"Glencross, S. Dak.",0,SD,M,12.01p,11.50a,1.55p,2.35p
+44,"Timber Lake, S. Dak.",0,SD,M,12.20p,12.10p,1.38p,2.15p
+54,"Firesteel, S. Dak.",0,SD,M,12.50p,12.35p,1.15p,1.40p
+62,"Isabel, S. Dak.",0,SD,M,ar 1.15p,ar 12.55p,lv 12.55p,lv 1.20p

@@ -4,8 +4,8 @@
 #train col=No505 num=505 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 505, daily except Sunday: Milbank 10.00 a.m. to Sisseton 12.15 p.m. (Official Guide, May 1948, Table 71, February 22, 1948)."
 #train col=No516 num=516 dir=up days="ex Sun" kind=mixed note="Milwaukee Road No. 516, daily except Sunday: Sisseton 1.30 p.m. to Milbank 3.45 p.m. (Official Guide, May 1948, Table 71, February 22, 1948)."
 mile,station,principal,prov,tz,No505,No516
-0,"Milbank, S.D.",1,SD,C,lv 10.00a,ar 3.45p
-10,"Corona, S.D.",0,SD,C,10.30a,2.55p
-17,"Wilmot, S.D.",0,SD,C,11.05a,2.30p
-27,"Peever, S.D.",0,SD,C,11.35a,2.00p
-37,"Sisseton, S.D.",1,SD,C,ar 12.15p,lv 1.30p
+0,"Milbank, S. Dak.",1,SD,C,lv 10.00a,ar 3.45p
+10,"Corona, S. Dak.",0,SD,C,10.30a,2.55p
+17,"Wilmot, S. Dak.",0,SD,C,11.05a,2.30p
+27,"Peever, S. Dak.",0,SD,C,11.35a,2.00p
+37,"Sisseton, S. Dak.",1,SD,C,ar 12.15p,lv 1.30p
