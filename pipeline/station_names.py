@@ -57,7 +57,7 @@ NAMED = {
     'CP_MONTREAL_PLACE_VIGER': ('Place Viger Station', 'Montreal'), 'CP_MONTREAL_PARK_AVENUE': ('Park Avenue', 'Montreal'),
     'MSC_MONTREAL': ('Montreal (M&SC)', 'Montreal'),
     'BUTTE_UNION_MT': ('Union Depot', 'Butte'), 'GN_CHICAGO_IL': ('Union Station', 'Chicago'), 'GN_SUPERIOR_WI': ('Union Station', 'Superior'), 'GN_SIOUX_CITY_IA': ('Union Depot', 'Sioux City'),
-    'MILW_KANSAS_CITY_MO': ('Union Station', 'Kansas City'), 'MILW_OMAHA_NE': ('Union Station', 'Omaha'),   # V273 (Brendan, 30 Nov 2026)   # V233 (Brendan, 27 Nov 2026)
+    'MILW_KANSAS_CITY_MO': ('Union Station', 'Kansas City'), 'CP_CHAMPION_MICH': ('Union Depot', 'Champion'), 'MILW_OMAHA_NE': ('Union Station', 'Omaha'),   # V273 (Brendan, 30 Nov 2026)   # V233 (Brendan, 27 Nov 2026)
     'TORONTO_UNION': ('Union Station', 'Toronto'), 'OTTAWA_UNION': ('Union Station', 'Ottawa'), 'CN_OTTAWA_BANK_STREET': ('Bank Street', 'Ottawa'),
     'NYC_OTTAWA_N_Y_C': ('Ottawa (NYC)', 'Ottawa'),
     'CN_QUEBEC_PALAIS': ('Palais Station', 'Quebec'), 'QRL_QUEBEC_ST_PAUL_STREET': ('St. Paul Street', 'Quebec'),
@@ -87,13 +87,13 @@ BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
               'Dominion Atlantic': 'DAR', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
-ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P',   # Brendan, 30 Nov 2026 (was Milwaukee)
+ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW',   # Brendan, 30 Nov 2026 (was Milwaukee)
             'up': 'UP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
             'gwwd': 'GWWD', 'bc': 'B&C', 'union': 'Union', 'bcer': 'BCER'}
-OWNER_NAME = {'CRI&P': 'Rock Island', 'CSS&SB': 'South Shore Line', 'CA&E': 'Chicago Aurora & Elgin', 'B&A': 'Baltimore & Annapolis', 'PTC': 'Portland Traction', 'TER': 'Texas Electric', 'M&SC': 'Montreal & Southern Counties',
+OWNER_NAME = {'CRI&P': 'Rock Island', 'CGW': 'Chicago Great Western', 'CSS&SB': 'South Shore Line', 'CA&E': 'Chicago Aurora & Elgin', 'B&A': 'Baltimore & Annapolis', 'PTC': 'Portland Traction', 'TER': 'Texas Electric', 'M&SC': 'Montreal & Southern Counties',
               'NS&T': 'Niagara, St. Catharines & Toronto', 'L&PS': 'London & Port Stanley', 'QRL&P': 'Quebec Railway, Light & Power', 'GRR': 'Grand River Railway',
               'L&N': 'Lake Erie & Northern', 'BCER': 'B.C. Electric', 'WP&Y': 'White Pass & Yukon', 'SI': 'Spokane International', 'ACR': 'Algoma Central',
               'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road',

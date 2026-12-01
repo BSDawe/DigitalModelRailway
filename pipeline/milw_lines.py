@@ -69,10 +69,14 @@ HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49
         ('green island', 'IA'): (-(90 + 19 / 60 + 3.66 / 3600), 42 + 9 / 60 + 13.78 / 3600, 'Green Island (Brendan, 30 Nov 2026: 42 09 13.78 N, 90 19 03.66 W)'),
         ('cedar rapids', 'IA'): (-91.66603247302345, 41.97991051813101, 'Milwaukee Road station, Cedar Rapids (Brendan, 30 Nov 2026)'),
         ('wauwatosa', 'WI'): (-(88 + 0 / 60 + 28.20 / 3600), 43 + 2 / 60 + 56.44 / 3600, 'Wauwatosa: the line westbound trains take out of Milwaukee Union Depot (Brendan, 30 Nov 2026: 43 02 56.44 N, 88 00 28.20 W)'),
+        ('champion', 'MI'): (-(87 + 57 / 60 + 48.94 / 3600), 46 + 30 / 60 + 47.67 / 3600, 'Champion Union Depot, Milwaukee Road and DSS&A (Brendan, 30 Nov 2026; estimated)'),
+        ('terre haute hulman st', 'IN'): (-(87 + 21 / 60 + 55.57 / 3600), 39 + 27 / 60 + 0.09 / 3600, 'Terre Haute, Hulman Street station (Brendan, 30 Nov 2026)'),
+        ('hulman street', 'IN'): (-(87 + 21 / 60 + 55.57 / 3600), 39 + 27 / 60 + 0.09 / 3600, 'Terre Haute, Hulman Street station (Brendan, 30 Nov 2026)'),
+        ('bridge jct', 'IN'): (-(87 + 25 / 60 + 25.30 / 3600), 39 + 32 / 60 + 29.08 / 3600, 'Bridge Junction (Brendan, 30 Nov 2026; estimated)'),
         ('milwaukee', 'WI'): (-87.91574976921964, 43.03621097767189, 'Milwaukee Union Depot, Everett Street: the tracks through the train shed (Brendan, 30 Nov 2026; the shed polygon in the Mississippi Rails KMZ)'),
         ('kansas city', 'MO'): (-94.58572425213069, 39.08571194375291, 'Kansas City Union Station: the end of Brendan\'s Kansas City Terminal piece (Brendan, 30 Nov 2026)'),
         ('omaha', 'NE'): (-(95 + 55 / 60 + 42.33 / 3600), 41 + 15 / 60 + 4.40 / 3600, 'Omaha Union Station (Brendan, 30 Nov 2026: 41 15 04.40 N, 95 55 42.33 W)')}
-SHARE = {('chicago', 'IL'): 'GN_CHICAGO_IL', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
+SHARE = {('chicago', 'IL'): 'GN_CHICAGO_IL', ('champion', 'MI'): 'CP_CHAMPION_MICH', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
          ('sioux city', 'IA'): 'GN_SIOUX_CITY_IA', ('pembine', 'WI'): 'CP_PEMBINE_WIS', ('menasha', 'WI'): 'CP_MENASHA_WIS',
          ('michigamme', 'MI'): 'CP_MICHIGAMME_MICH', ('nestoria', 'MI'): 'CP_NESTORIA_MICH', ('lanse', 'MI'): 'CP_LANSE_MICH', ('houghton', 'MI'): 'CP_HOUGHTON_MICH',
          ('hancock', 'MI'): 'CP_HANCOCK_MICH', ('calumet', 'MI'): 'CP_CALUMET_MICH'}
@@ -97,7 +101,7 @@ USALIAS = {('lanse', 'MI'): ('l anse', 'MI'), ('st maries', 'ID'): ('saint marie
 BADANCH = {('rapid city', 'SD'), ('chamberlain', 'SD')}              # two pieces named alike ("Chamberlain SD to Rapid City SD", "... abandoned"): the anchors go wrong
 NOTOWN = {('amana', 'IA'), ('williamsburg', 'IA'), ('arnolds park', 'IA'), ('milford', 'IA'), ('okoboji', 'IA')}  # the town's point is off the line: by mileage
 FAR = {('terre haute hulman st', 'IN'), ('terre haute', 'IN'), ('seymour jct', 'IN'), ('chaseburg', 'WI'), ('north lake', 'WI'), ('granville', 'WI'), ('maple avenue', 'IN')}
-ALONG = {('brampton', 'ND'): ('Harlem ND to Andover SD', -1, 43.0), ('bridge jct', 'IN'): ('Bridge Jct to Windsor Jct', 0, 0.0)}    # no piece named for it: so many printed miles along the piece from its end (-1: the last point)
+ALONG = {('brampton', 'ND'): ('Harlem ND to Andover SD', -1, 43.0)}    # no piece named for it: so many printed miles along the piece from its end (-1: the last point)
 def _along(piece, end, miles):
     c = next(f['geometry']['coordinates'] for f in json.load(open(os.path.join(HERE, 'traces', 'milw', 'milw_mw.geojson')))['features'] if f['properties']['name'] == piece)
     c = c[::-1] if end == -1 else c; d = 0.0

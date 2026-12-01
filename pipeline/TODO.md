@@ -2,16 +2,14 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 30 November 2026 (Version 273).
+Last updated 30 November 2026 (Version 274).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: estimated links (Davenport, Mankato) and no track in the traces for Westby
-  Junction - Chaseburg, Granville - North Lake, Bridge Junction - Maple Avenue (Terre Haute): traces wanted. Westby Junction, Brampton and the
-  Terre Haute stations are Claude's approximate points. The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
+- [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: no track for Bridge Junction - Maple Avenue (Terre Haute): a Maple Avenue point wanted. Brampton is Claude's point (43 mi along the piece from Andover). The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
   (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
@@ -349,6 +347,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 274 (30 Nov 2026)
+- Champion Union Depot shared by the Milwaukee and the DSS&A; Westby Jct. - Chaseburg (La Crosse & Southeastern), Granville - North Lake, Terre Haute (Hulman Street,
+  Bridge Junction) on track or at Brendan's points; Davenport on Rock Island track and Mankato on Chicago Great Western track (Brendan's pieces; CGW
+  colour a corn green-gold, #9AA33A, Claude's pick).
 ### Done in Version 273 (30 Nov 2026)
 - Milwaukee into Kansas City and Omaha Union Stations on Brendan's pieces (Kansas City Terminal; UP over the Missouri); Milwaukee Union Depot through the train shed and
   out by Wauwatosa; Muscatine - Washington on Rock Island track.

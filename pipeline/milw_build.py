@@ -15,7 +15,8 @@ OVER = {'milw_t003': dict(b='Spokane, Wash.', long='Missoula – Avery – St. M
         'milw_t093': dict(b='Eau Claire, Wis.'), 'milw_t027a': dict(a='Bridge Junction, Ind.', b='Maple Avenue, Ind.'),   # 27a: trains only Bridge Junction - Maple Avenue                       # no train runs on to Chippewa Falls
         'milw_t002': dict(force=[('Minneapolis, Minn.', 'St. Louis Park, Minn.')]), 'milw_t045': dict(force=[('Red Wing, Minn.', 'Cannon Falls, Minn.')]),
         'milw_t046': dict(force=[('Granger, Iowa', 'Madrid, Iowa')]), 'milw_t053': dict(force=[('Zumbro Falls, Minn.', 'Mazeppa, Minn.')]),
-        'milw_t066a': dict(force=[('Tyndall, S. Dak.', 'Springfield, S. Dak.')]), 'milw_t038': dict(force=[('Des Moines, Iowa', 'Clive, Iowa')])}
+        'milw_t066a': dict(force=[('Tyndall, S. Dak.', 'Springfield, S. Dak.')]), 'milw_t038': dict(force=[('Des Moines, Iowa', 'Clive, Iowa')]),
+        'milw_t020': dict(force=[('Champion, Mich.', 'Michigamme, Mich.')])}   # 7.5 mi by the track from the Union Depot, 6 printed
 _ST = r',\s*(' + '|'.join(re.escape(k) for k in milw_lines.STATES) + r')$'
 sh = lambda s: re.sub(_ST, '', s)
 def spec(stem):

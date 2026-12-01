@@ -3670,3 +3670,13 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   of backing out.
 - Muscatine - Washington, Iowa on Rock Island track by trackage rights (Brendan's Mississippi Rails piece, own rock): the straight estimate is gone.
 - Counts unchanged: 913 lines, 6235 trips, 10853 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 274
+- Champion, Mich.: one Union Depot for the Milwaukee Road and the DSS&A at Brendan's estimated point (46 30 47.67 N, 87 57 48.94 W; on_build DSSA_PLACES, milw_lines SHARE;
+  named "Union Depot"); Champion - Michigamme 7.5 mi by the track, 6 printed (forced).
+- Westby Junction - Chaseburg on the La Crosse & Southeastern (Mississippi Rails KMZ from Brendan; Westby - Chaseburg sold to the Milwaukee in 1933): on track, 40.5 mi traced /
+  43 printed. Granville - North Lake on Brendan's trace (19.6 / 20). Terre Haute Hulman Street and Bridge Junction at Brendan's points; Table 27 Terre Haute - Seymour 119.9 / 120.
+  Still a straight estimate: Bridge Junction - Maple Avenue (Maple Avenue point wanted).- Davenport: the Milwaukee pieces joined over the Rock Island's Bennett - Davenport line by trackage rights (Brendan's Mississippi Rails piece, own rock); Mankato: over the
+  Chicago Great Western's Eagle Lake - Mankato line (own cgw, a new railway colour, corn green-gold #9AA33A / dark #C9D36A: Claude's pick, Brendan: "corn-themed") with his
+  Milwaukee connecting piece. The two estimated links are gone.
+
