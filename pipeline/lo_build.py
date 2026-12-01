@@ -419,7 +419,7 @@ mkline('frc', "New York – Halifax – St. John's (Furness Red Cross Line)", fr
        "Furness Red Cross Line, New York - Halifax - St. John's: advertisements and shipping news, The Daily News, St. John's, 2 - 5 July 1948 (Brendan); times estimated", 'frc')
 # Fort Amherst, New York - Bermuda - New York between her July 5 arrival and July 17 sailing (Brendan, 13 Nov 2026: "Bermuda can be on the map"; The Daily News, July 3
 # and 6: "en route Bermuda"). Dates and times ESTIMATED (Claude): about 12.5 knots; Bermuda on Atlantic standard time (= New York daylight time).
-# Brendan, 15 Nov 2026: ocean ships "sail to the edge of the water file and then disappear" (the Bermuda trip cut there, 17 Nov 2026).
+# Brendan, 15 Nov 2026: ocean ships "sail to the edge of the water file and then disappear" (the Bermuda trip cut there, 17 Nov 2026; to Hamilton since 1 Dec 2026).
 def open_sea(seq, step=0.05):   # straight courses between points (open sea beyond the lanes), densified
     out = [seq[0]]
     for (a, b), (c, d) in zip(seq, seq[1:]):
@@ -438,12 +438,19 @@ def edge_line(ports, out, res=500, shore=8000.0, edge_name='At sea'):
                    gid=gid(edge_name + f' {out[0]:.1f} {out[1]:.1f}'), xy=list(out), note=edge_name + ': the edge of the map\'s water; the ship sails on beyond it (or comes in from beyond it).'))
     return route, st
 def ri(route, st, k): return min(range(len(route)), key=lambda i: abs(route[i][2] - st[k]['chain']))
-EDGE_BDA = (-68.99, 36.25)      # the edge of the water south-east of New York, on the course for Bermuda
-bd_route, bd_st = edge_line([NYP, (-73.80, 40.45)], EDGE_BDA, edge_name='At sea (for Bermuda)')
-_bd_h = gmi(bd_route, 0, len(bd_route) - 1) / 14.4   # 12.5 knots
+BDA = port('Hamilton, Bermuda (No. 1 Dock)', -64.78596181954445, 32.29186871618858, 'No. 1 Dock, Front Street, Hamilton, Bermuda (Brendan, 1 Dec 2026)')
+# Bermuda on the map since Brendan's new water (V281; Brendan, 1 Dec 2026). The steamer lanes' water (sea.py) has no Bermuda, so the run is drawn by hand
+# (Claude): New York harbour by the lanes, open sea to the sea buoy off St. David's, in by the Narrows and the North Channel inside the reefs, round the west end
+# into the Great Sound and by Two Rock Passage to Hamilton (the course checked against the basemap water; approximate).
+BDA_WAY = [(-64.62, 32.48), (-64.62, 32.40), (-64.645, 32.395), (-64.72, 32.41), (-64.80, 32.40), (-64.85, 32.38), (-64.86, 32.33), (-64.83, 32.30), (-64.80, 32.29)]
+_r, _s = water_route([NYP, (-73.80, 40.45)], 500, 8000.0)
+bd_route = chain([(p[0], p[1]) for p in _r] + open_sea([(_r[-1][0], _r[-1][1]), BDA_WAY[0]])[1:] + open_sea(BDA_WAY + [(BDA['lon'], BDA['lat'])], 0.005)[1:])
+bd_st = [dict(_s[0], chain=0.0), dict(name=BDA['name'], chain=bd_route[-1][2], lon=BDA['lon'], lat=BDA['lat'], mile=round(bd_route[-1][2] / MI, 1), lmile=round(bd_route[-1][2] / MI, 1),
+              principal=True, kml='', gid=BDA['gid'], xy=[BDA['lon'], BDA['lat']], note=BDA['note'])]
+_bd_h = gmi(bd_route, 0, len(bd_route) - 1) / 14.4   # 12.5 knots; Bermuda on Atlantic standard time (= New York daylight time)
 FB = [dict(id='FRC-AMHERST-BDA-S', d0=2, num='Fort Amherst', name='Furness Red Cross Line', svc=_dsvc(2), dir=0, vessel='Fort Amherst',
            stops=[[0, 15 * H - PAC_NY, 15 * H - PAC_NY, 0], [1, 15 * H - PAC_NY + round(_bd_h * H), 15 * H - PAC_NY + round(_bd_h * H), 0]],
-           note='S.S. Fort Amherst: New York Wednesday July 7 for Bermuda, out to the edge of the map\'s water. Dates ESTIMATED: The Daily News gives only "en route Bermuda", back at New York to sail July 17 for Halifax and St. John\'s.' + FRN)]
+           note='S.S. Fort Amherst: New York Wednesday July 7 for Hamilton, Bermuda. Dates and times ESTIMATED (Claude: 12.5 knots): The Daily News gives only "en route Bermuda", back at New York to sail July 17 for Halifax and St. John\'s.' + FRN)]
 mkline('frb', 'New York – Bermuda (Furness Red Cross Line, Fort Amherst)', bd_route, bd_st, FB, ['to Bermuda', 'to New York'],
        "Furness Red Cross Line, S.S. Fort Amherst: shipping news, The Daily News, St. John's, 3 - 6 July 1948 (Brendan); dates and times estimated", 'frc')
 BPN = (' M.V. Atlantic Charter, Blue Peter Steamships Ltd. (Montreal Shipping Co.), St. John\'s - St. Pierre - North Sydney - Halifax, passengers and freight;'

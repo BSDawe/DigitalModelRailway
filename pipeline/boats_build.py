@@ -518,8 +518,7 @@ FULL.update({'Seward (steamer dock)': 'Seward', 'Refuge Cove (West Coast)': 'Ref
 PLACED.update({'Seattle (Pier 42)': 'Alaska Steamship Co., Pier 42 (Brendan, est.)', 'Juneau': 'Steamer dock (Brendan, est.)', 'Valdez': 'Steamer dock (Brendan, est.)',
                'Cordova': 'Steamer dock (Brendan, est.)', 'Seward (steamer dock)': 'Steamer dock, for the Alaska Railroad (Brendan, est.)',
                'Refuge Cove (West Coast)': 'Refuge Cove, at Hot Springs Cove (B.C. names file: the Refuge Cove reserve at Hot Springs Cove)',
-               'Gardner Canal': 'Cruising point, not a port of call (B.C. names file: Gardner Canal)', 'Kodiak': 'Kodiak (Brendan): beyond the edge of the water layer; the lane there is not on water',
-               'Sechart': 'Sechart Lodge (Brendan)', 'Broken Group': 'Estimated (Brendan): no regular landing, a pier where the boat met fishermen to trade',
+               'Gardner Canal': 'Cruising point, not a port of call (B.C. names file: Gardner Canal)',                'Sechart': 'Sechart Lodge (Brendan)', 'Broken Group': 'Estimated (Brendan): no regular landing, a pier where the boat met fishermen to trade',
                'Pacofi': 'Landing by Pacofi Creek (Brendan, est.)', 'Whitehorse Landing': 'British Yukon Navigation landing, Whitehorse (Brendan)',
                'Ben-My-Chree': 'Ben-My-Chree, West Taku Arm (Brendan)', 'Tagish': 'Tagish (Brendan)', 'Rupert': 'Rupert, the Graham Inlet call (Brendan: a guess)',
                'Taku Landing': 'Taku Landing, the old Taku Tram landing (Brendan)', 'Sandspit': 'Landing (B.C. names file)', 'Skidegate': 'Landing (B.C. names file)',
@@ -532,10 +531,15 @@ VIA[('Queen Charlotte City', 'Masset')] = [(-131.93, 53.235), (-131.78, 53.27), 
                                            (-131.80, 54.15), (-131.98, 54.10), (-132.12, 54.07)]
 # north from Ketchikan: up Tongass Narrows past the Guard Islands into Clarence Strait (Brendan, 15 October 2026: the lanes went south first)
 _KTN = [(-131.672, 55.356), (-131.700, 55.372), (-131.740, 55.398), (-131.800, 55.440)]
-for _q in ('Wrangell', 'Juneau', 'Taku Glacier', 'Kodiak', 'At sea (for Kodiak)'): VIA[('Ketchikan', _q)] = _KTN
+for _q in ('Wrangell', 'Juneau', 'Taku Glacier'): VIA[('Ketchikan', _q)] = _KTN
 # the edge of the map's water on the Ketchikan - Kodiak lane (Claude, 17 Nov 2026, from the basemap): the Denali sails out to it and is gone
 # (Brendan, 15 Nov 2026: ocean ships "sail to the edge of the water file and then disappear")
-P['At sea (for Kodiak)'] = (-145.0537, 57.2599, False); PLACED['At sea (for Kodiak)'] = "At sea: the edge of the map's water on the course from Ketchikan to Kodiak; the ship sails on beyond it"
+# Kodiak on the map since Brendan's new water (V281; Brendan, 1 Dec 2026: Kodiak at his point). The steamer lanes' water ends at that edge point, so the lane
+# runs to it as before and on to Kodiak by hand (Claude: straight across the Gulf of Alaska and into Chiniak Bay and St. Paul Harbor; checked against the basemap water)
+P['Kodiak'] = (-152.40235131027111, 57.78689743253119, True); PLACED['Kodiak'] = 'Kodiak (Brendan, 1 Dec 2026)'
+KODIAK_HAND = [(-145.0537, 57.2599), (-151.7, 57.68), (-152.10, 57.70), (-152.30, 57.76)]
+VIA[('Ketchikan', 'Kodiak')] = _KTN + KODIAK_HAND
+HAND_PTS = set(KODIAK_HAND) | {P['Kodiak'][:2]}                                    # a segment between two of these is drawn straight, not by the lanes
 def Wd(day=0):
     """a call the schedule gives only by its date: timed by distance, kept inside that day"""
     return ('W', day + 6 * 3600, day + 22 * 3600)
@@ -572,9 +576,9 @@ service('bas', ASS, 'Seattle – Ketchikan – Juneau – Cordova – Valdez –
 # ---- Alaska Steamship Co.: Denali, Kodiak Island - Cook Inlet - Yakutat route, every three weeks (ak_ass_denali_1948.csv; the 8 July sailing follows
 # the printed 27 May pattern: Ketchikan, the Kodiak outports, Kodiak, Seldovia, Seward, Yakutat, Ketchikan)
 service('bad', ASS, 'Seattle – Ketchikan – Kodiak (Alaska Steamship, Denali)', 'Alaska Steamship Co. sailing schedule, 1948', 250,
-  ['Seattle (Pier 42)', 'Ketchikan', 'At sea (for Kodiak)'], [
-  dsail('DN', 'Denali', 'Kodiak boat', 'Denali', 3, [(0, T('9.00a')), (1, Wd(D2)), (2, Wd(D4))],
-        'S.S. Denali, Kodiak Island - Cook Inlet - Yakutat route: sails from Seattle Thursday 8 July at 9.00 a.m. (every three weeks; the July date continues the printed 6 May, 27 May and 17 June sailings); Ketchikan Saturday 10, then the Kodiak outports (Tuesday and Wednesday, not named; drawn as Kodiak), Kodiak, Seldovia, Seward, Yakutat and home to Seattle about 31 July. Drawn out to the edge of the map\'s water in the Gulf of Alaska (about Monday 12), and gone beyond it.' + _as.replace(' The Aleutian and the Baranof sail from Seattle (Pier 42) on alternate Saturdays at 9.00 a.m., so each ship sails fortnightly; the', ' The'))],
+  ['Seattle (Pier 42)', 'Ketchikan', 'Kodiak'], [
+  dsail('DN', 'Denali', 'Kodiak boat', 'Denali', 3, [(0, T('9.00a')), (1, Wd(D2)), (2, Wd(D5))],
+        'S.S. Denali, Kodiak Island - Cook Inlet - Yakutat route: sails from Seattle Thursday 8 July at 9.00 a.m. (every three weeks; the July date continues the printed 6 May, 27 May and 17 June sailings); Ketchikan Saturday 10, then the Kodiak outports (Tuesday and Wednesday, not named; drawn as Kodiak), Kodiak, Seldovia, Seward, Yakutat and home to Seattle about 31 July. Drawn to Kodiak (about Tuesday 13, standing for the outports and Kodiak; Kodiak at Brendan\'s point), the rest of the voyage beyond the week.' + _as.replace(' The Aleutian and the Baranof sail from Seattle (Pier 42) on alternate Saturdays at 9.00 a.m., so each ship sails fortnightly; the', ' The'))],
   ['to Kodiak', 'to Seattle'])
 # ---- the S.S. Alaska (a subsidiary of the Alaska Steamship Co.; Official Guide): Seattle every second Thursday (1 and 15 July), 9.00 a.m. (est),
 # Ketchikan, Wrangell, Petersburg, Juneau, Haines, Skagway and Sitka; the same calls coming back (Brendan, 14 October). All hours estimated.
@@ -776,6 +780,7 @@ def lane(a, b, res):
     if frozenset((P_NAME[a['name']], P_NAME[b['name']])) in BY_HAND:            # drawn by hand through the points: the water layer is too coarse here
         LEGS[(a['name'], b['name'])] = pts; return pts
     for p, q in zip(pts, pts[1:]):
+        if tuple(p) in HAND_PTS and tuple(q) in HAND_PTS: out += [tuple(p), tuple(q)] if not out else [tuple(q)]; continue
         ck = f'{SEA_VERSION}|{p[0]:.4f},{p[1]:.4f}|{q[0]:.4f},{q[1]:.4f}|{res}'
         if ck not in CACHE:
             d = math.dist(fwd(*p), fwd(*q)); S = Sea([p, q], res=res, margin=max(8000.0, 0.3 * d))

@@ -3712,3 +3712,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 282 (1 Dec 2026)
 
 - Basemap borders (Brendan, 1 Dec 2026): Natural Earth 1:10m re-cut to EXTENT lon -170 to -50, lat 5 to 72. International boundaries kept where either side is a North or Central American country (Canada to Panama, Cuba, Haiti, Dominican Republic; Colombia - Panama kept, Colombia - Venezuela and South America left out; the Guantanamo lease limit left out). States and provinces only for Canada, the United States and Mexico; the Northwest Territories - Nunavut boundary dropped (Natural Earth group Canada_8, some pieces unnamed), so the two show as one territory as in 1948. New mode build_tiles.py --borders-only rewrites only the border lines of the existing tiles (Brendan's water from V281 kept); 782 tiles added (borders without water), one removed. The cut files in basemap/sources/ are the new ones, so Brendan's next full tiler run gives the same borders.
+
+## Version 283 (1 Dec 2026)
+
+- Bermuda on the map (Brendan: Hamilton, No. 1 Dock, 32.29187 N, 64.78596 W): the Fort Amherst's New York - Bermuda sailing (lo_build.py, line frb) now runs to Hamilton instead of the edge of the water: New York harbour by the lanes, open sea to the sea buoy off St. David's, the Narrows, the North Channel inside the reefs, round the west end into the Great Sound, Two Rock Passage, Hamilton (Claude's course, checked against the basemap water). Arrival estimated at 12.5 knots (about Friday 9 July).
+- Kodiak on the map (Brendan: 57.78690 N, 152.40235 W): the Denali (boats_build.py, line bad) runs Seattle - Ketchikan - Kodiak, the lane to the old edge point and then straight on by hand into Chiniak Bay and St. Paul Harbor (HAND_PTS); Kodiak about Tuesday 13 (standing for the outports and Kodiak), outside the week, so in the week she is seen on the way.
+- Rebuilt lo_build, boats_build.

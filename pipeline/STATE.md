@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 December 2026 (Version 282). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 December 2026 (Version 283). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 283: Bermuda (Hamilton, No. 1 Dock) and Kodiak on the map: the Fort Amherst and the Denali sail there.
 - 282: borders to Panama; Mexican states; Nunavut and the N.W.T. as one (tiles' water kept).
 - 281: Brendan's new basemap water, south to Panama (tiles built on his computer).
 - 280: Milwaukee trains into the WI&M station at Bovill.
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 257: WCF&N Cedar Rapids terminal on Brendan's approach piece.
 - 256: WCF&N Waterloo terminal at Brendan's point; Waterloo - Cedar Falls street cars simulated.
 - 255: the Waterloo, Cedar Falls & Northern (wcfn_build.py).
-- 254: the Des Moines & Central Iowa, Perry - Des Moines (dmci_build.py).
 
 ## After each version
 
