@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 30 November 2026 (Version 277).
+Last updated 30 November 2026 (Version 278).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -347,7 +347,7 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 
 ## Done and answered
 ### Done in Version 277 (30 Nov 2026)
-- BA&P trains use the Milwaukee Road depot at Butte, not the NP / UP Union Depot (Brendan: both electrified); the depot is a stub end at the east point of Brendan's trace; Milwaukee trains run in by the south leg and out by the west leg. Open: where the BA&P joined the Milwaukee east of Rocker (a 0.2 km tie of Claude's, drawn solid); the BA&P runs on Milwaukee track from there (1.5 mi).
+- BA&P trains use the Milwaukee Road depot at Butte, not the NP / UP Union Depot (Brendan: both electrified); the depot is a stub end at the east point of Brendan's trace; Milwaukee trains run in by the south leg and out by the west leg. V278: the BA&P joins the Milwaukee at Rocker (Brendan's point, 46 0 7.82 N, 112 36 14.75 W) and runs on Milwaukee track from there.
 ### Done in Version 276 (30 Nov 2026)
 - Great Northern in Omaha Orange (#E8582A; dark #FF8A5C; Brendan), the 1947 Empire Builder colour; was amber #D98A1C. Feed route colours recoloured at assembly (build.py RECOLOUR) until the GN steps are next re-run.
 ### Done in Version 275 (30 Nov 2026)

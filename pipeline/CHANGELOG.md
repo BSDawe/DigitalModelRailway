@@ -3692,3 +3692,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 277
 
 - Butte: the BA&P used the Milwaukee Road depot, not the Union Depot (Brendan, 30 Nov 2026). Brendan's trace of the stub-end depot (traces/milw/butte_depot.geojson: south leg and west leg, the station at the east point) is in the Milwaukee graph, and MILW_BUTTE_MT is at the stub end; Milwaukee trains run in by the south leg and out by the west leg. BA&P trains leave their own track east of Rocker by a 0.2 km tie of Claude's (position not known) and run on the Milwaukee main line and the west leg into the depot (traces/gnmw/bap_butte_milw.geojson). The station is labelled Butte (CMSt.P&P). Rebuilt gnmw_build, npmw_build, milw_build.
+
+## Version 278
+
+- BA&P trains diverge onto the Milwaukee at Rocker (Brendan, 30 Nov 2026: about 46 0 7.82 N, 112 36 14.75 W), not by Claude's tie east of Rocker: traces/gnmw/bap_butte_milw.geojson now holds the Milwaukee main line from that point to the depot's west leg (2.6 mi) and a 0.3 km turnout from the BA&P. Butte - Anaconda 25.1 mi traced, 25.7 printed. Rebuilt gnmw_build only.
