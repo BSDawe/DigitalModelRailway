@@ -86,13 +86,13 @@ BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
               'Dominion Atlantic': 'DAR', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
-ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P',   # Brendan, 30 Nov 2026 (was Milwaukee)
+ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P',   # Brendan, 30 Nov 2026 (was Milwaukee)
             'up': 'UP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
             'gwwd': 'GWWD', 'bc': 'B&C', 'union': 'Union', 'bcer': 'BCER'}
-OWNER_NAME = {'CSS&SB': 'South Shore Line', 'CA&E': 'Chicago Aurora & Elgin', 'B&A': 'Baltimore & Annapolis', 'PTC': 'Portland Traction', 'TER': 'Texas Electric', 'M&SC': 'Montreal & Southern Counties',
+OWNER_NAME = {'CRI&P': 'Rock Island', 'CSS&SB': 'South Shore Line', 'CA&E': 'Chicago Aurora & Elgin', 'B&A': 'Baltimore & Annapolis', 'PTC': 'Portland Traction', 'TER': 'Texas Electric', 'M&SC': 'Montreal & Southern Counties',
               'NS&T': 'Niagara, St. Catharines & Toronto', 'L&PS': 'London & Port Stanley', 'QRL&P': 'Quebec Railway, Light & Power', 'GRR': 'Grand River Railway',
               'L&N': 'Lake Erie & Northern', 'BCER': 'B.C. Electric', 'WP&Y': 'White Pass & Yukon', 'SI': 'Spokane International', 'ACR': 'Algoma Central',
               'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road',
@@ -130,7 +130,8 @@ def tagless(n): return TAG.sub('', n)
 def base(n): return tagless(n).split(' (')[0].strip()
 OWNER_FIX = {'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
              # Brendan, 23 Nov 2026: owners of the union stations
-             'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP'}
+             'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
+             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
 OWNER_DESC = {'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',

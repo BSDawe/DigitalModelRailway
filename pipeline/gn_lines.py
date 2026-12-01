@@ -53,7 +53,7 @@ HAND = {('bonners ferry', 'ID'): (-116.31365093752477, 48.69518364539806, 'GN Bo
         ('sand point', 'ID'): (-116.5779, 48.2801, 'GN Sand Point station (Brendan, 28 Nov 2026)'),
         ('portland jct', 'ND'): (-dms(97, 22, 10.72), dms(47, 33, 39.72), 'Portland Junction (Brendan, 27 Nov 2026)'),
         ('superior', 'WI'): (-92.107400, 46.726609, 'Superior Union Station (Brendan, 27 Nov 2026; GN, shared with the NP)'),
-        ('chicago', 'IL'): (-87.638917, 41.878867, 'Chicago Union Station (Brendan, 26 Nov 2026: 41 52 43.92 N, 87 38 20.10 W)'),
+        ('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49 / 3600, 'Chicago Union Station (Brendan, 30 Nov 2026: 41 52 43.49 N, 87 38 20.31 W; the Burlington trace extended to it)'),
         # towns on the main line that no piece is named for (Claude's points for the towns, approximate; the station snaps to the track)
         ('havre', 'MT'): (-109.6841, 48.5500, 'Havre (town; approximate)'), ('shelby', 'MT'): (-111.8569, 48.5053, 'Shelby (town; approximate)'),
         ('williston', 'ND'): (-103.6177, 48.1467, 'Williston (town; approximate)'), ('whitefish', 'MT'): (-114.3376, 48.4111, 'Whitefish (town; approximate)'),

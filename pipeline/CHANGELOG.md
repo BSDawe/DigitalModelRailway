@@ -3649,3 +3649,12 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   smooth connection (drawn solid, as asked) onto Brendan's approach; the estimated link from the Savanna piece's end is gone. Union Station at Brendan's point, 41 52 43.49 N,
   87 38 20.31 W. Western Avenue station (extant) at Brendan's point, 41 53 21.1 N, 87 41 17.2 W. Chicago - Milwaukee 85.7 mi traced / 85 printed, Chicago - Elgin 37.1 / 37, all on track.
 
+## Version 272
+- Chicago Union Station at Brendan's point (41 52 43.49 N, 87 38 20.31 W) for the Great Northern / Burlington trains too: the Burlington trace is extended to it by a straight
+  line (Brendan, 30 Nov 2026; traces/gnmw/gn_links.geojson, own cbq, solid; gn_lines.py HAND). The Milwaukee approach on the north side of the station is drawn in Milwaukee
+  colours (was union grey). gnmw_build, npmw_build and milw_build re-run.
+- Milwaukee Road Green Island, Iowa at Brendan's point (42 09 13.78 N, 90 19 03.66 W).- Cedar Rapids: the short link between the Milwaukee pieces is the Rock Island's track, used by the Milwaukee by trackage rights (Brendan, 30 Nov 2026): drawn solid as Rock
+  Island track (own rock; a new railway colour, Rock Island red #A31F34, dark theme #E0707E: Claude's pick), not dashed.
+- Milwaukee Road station at Cedar Rapids at Brendan's point (41.979911, -91.666032).
+- Cedar Rapids labelled "(CMSt.P&P)", a Milwaukee Road station though it stands on the Rock Island link (station_names.py OWNER_FIX; CRI&P / Rock Island names added).
+- Counts: 913 lines, 6235 trips, 10853 stops, 86 agencies; check_gtfs 0 problems.
