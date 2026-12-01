@@ -88,7 +88,7 @@ BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
               'Dominion Atlantic': 'DAR', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
-ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW',   # Brendan, 30 Nov 2026 (was Milwaukee)
+ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P',   # Brendan, 30 Nov 2026 (was Milwaukee)
             'up': 'UP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
@@ -97,7 +97,7 @@ ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': '
 OWNER_NAME = {'CRI&P': 'Rock Island', 'CGW': 'Chicago Great Western', 'CSS&SB': 'South Shore Line', 'CA&E': 'Chicago Aurora & Elgin', 'B&A': 'Baltimore & Annapolis', 'PTC': 'Portland Traction', 'TER': 'Texas Electric', 'M&SC': 'Montreal & Southern Counties',
               'NS&T': 'Niagara, St. Catharines & Toronto', 'L&PS': 'London & Port Stanley', 'QRL&P': 'Quebec Railway, Light & Power', 'GRR': 'Grand River Railway',
               'L&N': 'Lake Erie & Northern', 'BCER': 'B.C. Electric', 'WP&Y': 'White Pass & Yukon', 'SI': 'Spokane International', 'ACR': 'Algoma Central',
-              'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road',
+              'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road', 'WI&M': 'Washington, Idaho & Montana', 'BA&P': 'Butte, Anaconda & Pacific',
               'UP': 'Union Pacific', 'SP&S': 'Spokane, Portland & Seattle', 'NYC': 'New York Central', 'D&H': 'Delaware & Hudson', 'Rutland': 'Rutland Railroad',
               'B&M': 'Boston & Maine', 'New Haven': 'New York, New Haven & Hartford', 'PRR': 'Pennsylvania Railroad', 'B&O': 'Baltimore & Ohio', 'LV': 'Lehigh Valley',
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
@@ -218,7 +218,7 @@ def apply(viz, gt):
                 on = OWNER_NAME.get(d['owner'], d['owner']); others = [x for x in d['served'] if x != d['owner']]
                 old = s.get('note') or ''
                 if s.get('gid') in OWNER_DESC and old.startswith(OWNER_DESC[s['gid']]): old = re.sub(r"^([;,] also served by [^;.]*)?[;.,]?\s*", '', old[len(OWNER_DESC[s['gid']]):])
-                old = re.sub(r"^(Canadian National|Canadian Pacific|Ontario Northland|Delaware & Hudson|New York Central|Rutland|Soo Line|Great Northern|Northern Pacific|[A-Z][\w&.' -]{0,40}) station[;.,]?\s*", '', old)   # the default "<railway> station"
+                old = re.sub(r"^(Canadian National|Canadian Pacific|Ontario Northland|Delaware & Hudson|New York Central|Rutland|Soo Line|Great Northern|Northern Pacific|Butte, Anaconda & Pacific|Washington, Idaho & Montana|[A-Z][\w&.' -]{0,40}) station[;.,]?\s*", '', old)   # the default "<railway> station"
                 old = panel_note(old)
                 s['note'] = OWNER_DESC.get(s.get('gid'), f"{on} station") + (f", also served by {', '.join(OWNER_NAME.get(x, x) for x in others)}" if others else '') + (f". {old}" if old else '')
     for s in viz.get('stations', []):                    # the Chilliwack line's base data (B.C. Electric): the Vancouver terminal is Carrall Street

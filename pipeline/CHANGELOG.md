@@ -3700,3 +3700,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 279
 
 - NP track Butte - Silver Bow back (Brendan, 30 Nov 2026: "put the NP track back"; and his 27 Nov request to draw it beside the BA&P). NP No. 3 / 4's line (npmw003) had its Butte - Silver Bow stretch marked as drawn by another line (owner none): Butte - Rocker by the BA&P until V277, so blank after the BA&P moved to the Milwaukee depot; Rocker - Silver Bow is one line in the NP and BA&P traces. track_fixes.np_butte (at assembly) drops those owner-none segments and moves the NP 40 m north of the BA&P where the two coincide, tapering over 300 m.
+
+## Version 280
+
+- Bovill, Idaho: Milwaukee Road trains (Table 29) use the WI&M station, on trackage (Brendan, 30 Nov 2026): SHARE ('bovill', 'ID') -> WIM_BOVILL in milw_lines.py; one station for both railways. Rebuilt milw_build. Station panels: WI&M and BA&P owners named in full (ABBR_OWN / OWNER_NAME), and the build's duplicate "<railway> station" note dropped for them.

@@ -79,7 +79,8 @@ HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49
         ('kansas city', 'MO'): (-94.58572425213069, 39.08571194375291, 'Kansas City Union Station: the end of Brendan\'s Kansas City Terminal piece (Brendan, 30 Nov 2026)'),
         ('butte', 'MT'): (-112.5399266915951, 46.00062753744414, 'Butte Milwaukee depot: the stub end of Brendan\'s depot trace (Brendan, 30 Nov 2026)'),
         ('omaha', 'NE'): (-(95 + 55 / 60 + 42.33 / 3600), 41 + 15 / 60 + 4.40 / 3600, 'Omaha Union Station (Brendan, 30 Nov 2026: 41 15 04.40 N, 95 55 42.33 W)')}
-SHARE = {('chicago', 'IL'): 'GN_CHICAGO_IL', ('champion', 'MI'): 'CP_CHAMPION_MICH', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
+SHARE = {('bovill', 'ID'): 'WIM_BOVILL',   # the WI&M station, Milwaukee trains on trackage (Brendan, 30 Nov 2026)
+         ('chicago', 'IL'): 'GN_CHICAGO_IL', ('champion', 'MI'): 'CP_CHAMPION_MICH', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
          ('sioux city', 'IA'): 'GN_SIOUX_CITY_IA', ('pembine', 'WI'): 'CP_PEMBINE_WIS', ('menasha', 'WI'): 'CP_MENASHA_WIS',
          ('michigamme', 'MI'): 'CP_MICHIGAMME_MICH', ('nestoria', 'MI'): 'CP_NESTORIA_MICH', ('lanse', 'MI'): 'CP_LANSE_MICH', ('houghton', 'MI'): 'CP_HOUGHTON_MICH',
          ('hancock', 'MI'): 'CP_HANCOCK_MICH', ('calumet', 'MI'): 'CP_CALUMET_MICH'}
