@@ -3704,3 +3704,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 280
 
 - Bovill, Idaho: Milwaukee Road trains (Table 29) use the WI&M station, on trackage (Brendan, 30 Nov 2026): SHARE ('bovill', 'ID') -> WIM_BOVILL in milw_lines.py; one station for both railways. Rebuilt milw_build. Station panels: WI&M and BA&P owners named in full (ABBR_OWN / OWNER_NAME), and the build's duplicate "<railway> station" note dropped for them.
+
+## Version 281 (1 Dec 2026)
+
+- Basemap: Brendan's new water layer reaching south to Panama ("Tiling Base.geojson" from QGIS, EPSG:4326), tiled on his computer with basemap/build_tiles.py --water in the OSGeo4W Shell and pushed on branch new-tiles; merged here. 30,460 tiles, 173 MB, levels 0 - 8. Checked in the site build: Central America (the IRCA now has its coasts), Texas, the Lower Mainland, the Great Lakes, the Atlantic; page errors none. Borders unchanged (Natural Earth cut to 38 N).

@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 30 November 2026 (Version 280).
+Last updated 1 December 2026 (Version 281).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -344,6 +344,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 281 (1 Dec 2026)
+- New basemap water south to Panama (Brendan's QGIS file "Tiling Base.geojson", tiled on his computer, branch new-tiles: 30,000 tiles, 173 MB, levels 0 - 8). Open: borders still stop at 38 N (EXTENT in build_tiles.py): re-cut the Natural Earth files to reach Mexico and Central America.
 ### Done in Version 280 (30 Nov 2026)
 - Milwaukee Table 29 trains call at the WI&M station at Bovill (Brendan: on trackage); one station. Station panels name the WI&M and BA&P in full.
 ### Done in Version 279 (30 Nov 2026)
