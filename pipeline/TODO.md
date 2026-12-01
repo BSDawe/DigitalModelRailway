@@ -9,6 +9,11 @@ Last updated 1 December 2026 (Version 287).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Panama Railroad (Brendan, 1 Dec 2026): track received, NOT BUILT, waiting for a 1948 timetable. Panama_Railway.kmz (private repo, traces/panama/): the present-day
+  Colon - Panama City line with yards and sidings (unnamed, OSM-like), plus two 1948 pieces of Brendan's: "2000s rebuild" (the 1948 main line near Gatun, 5.9 mi, bypassed
+  in the 2000s rebuild; from the Panama Railroad Historical Society maps, https://www.panamarailroad.org/maps.html) and "Old panama City Right of Way" (2.3 mi into the
+  1948 Panama City station, from the Danello 1950 city map, https://www.geographicus.com/P/AntiqueMap/panamacity-danello-1950). At the build: main line only, the 1948
+  pieces in place of the modern ones they replace; stations from the timetable.
 - [x] Milwaukee Road east of Washington: built (V270), Tables 1 - 109 (milw_build.py). Open: no track for Bridge Junction - Maple Avenue (Terre Haute): a Maple Avenue point wanted. Brampton is Claude's point (43 mi along the piece from Andover). The Milwaukee's Butte station is its own (MILW_BUTTE_MT), apart from the Union Depot. Table 91 No. 332's day sign
   (section sign or a): entered a. Table 3 is built Missoula - Spokane only (the Washington Milwaukee carries on). Chicago - Milwaukee times of Table 1 against Table 24 not compared.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
