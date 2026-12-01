@@ -68,9 +68,10 @@ HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49
         ('western avenue', 'IL'): (-(87 + 41 / 60 + 17.2 / 3600), 41 + 53 / 60 + 21.1 / 3600, 'Western Avenue station, extant (Brendan, 30 Nov 2026: 41 53 21.1 N, 87 41 17.2 W)'),
         ('green island', 'IA'): (-(90 + 19 / 60 + 3.66 / 3600), 42 + 9 / 60 + 13.78 / 3600, 'Green Island (Brendan, 30 Nov 2026: 42 09 13.78 N, 90 19 03.66 W)'),
         ('cedar rapids', 'IA'): (-91.66603247302345, 41.97991051813101, 'Milwaukee Road station, Cedar Rapids (Brendan, 30 Nov 2026)'),
-        ('milwaukee', 'WI'): (-87.915410, 43.036661, 'Milwaukee Union Depot, Everett Street (the depot polygon in the Mississippi Rails KMZ)'),
-        ('kansas city', 'MO'): (-94.5858, 39.0849, 'Kansas City Union Station (approximate)'),
-        ('omaha', 'NE'): (-95.9286, 41.2520, 'Omaha Union Station (approximate)')}
+        ('wauwatosa', 'WI'): (-(88 + 0 / 60 + 28.20 / 3600), 43 + 2 / 60 + 56.44 / 3600, 'Wauwatosa: the line westbound trains take out of Milwaukee Union Depot (Brendan, 30 Nov 2026: 43 02 56.44 N, 88 00 28.20 W)'),
+        ('milwaukee', 'WI'): (-87.91574976921964, 43.03621097767189, 'Milwaukee Union Depot, Everett Street: the tracks through the train shed (Brendan, 30 Nov 2026; the shed polygon in the Mississippi Rails KMZ)'),
+        ('kansas city', 'MO'): (-94.58572425213069, 39.08571194375291, 'Kansas City Union Station: the end of Brendan\'s Kansas City Terminal piece (Brendan, 30 Nov 2026)'),
+        ('omaha', 'NE'): (-(95 + 55 / 60 + 42.33 / 3600), 41 + 15 / 60 + 4.40 / 3600, 'Omaha Union Station (Brendan, 30 Nov 2026: 41 15 04.40 N, 95 55 42.33 W)')}
 SHARE = {('chicago', 'IL'): 'GN_CHICAGO_IL', ('minneapolis', 'MN'): 'CP_MINNEAPOLIS', ('st paul', 'MN'): 'CP_ST_PAUL', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION',
          ('sioux city', 'IA'): 'GN_SIOUX_CITY_IA', ('pembine', 'WI'): 'CP_PEMBINE_WIS', ('menasha', 'WI'): 'CP_MENASHA_WIS',
          ('michigamme', 'MI'): 'CP_MICHIGAMME_MICH', ('nestoria', 'MI'): 'CP_NESTORIA_MICH', ('lanse', 'MI'): 'CP_LANSE_MICH', ('houghton', 'MI'): 'CP_HOUGHTON_MICH',

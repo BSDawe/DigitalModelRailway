@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 272). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 273). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 273: Milwaukee into Kansas City and Omaha Union Stations, through Milwaukee's train shed, Muscatine - Washington on Rock Island track (Brendan's pieces).
 - 272: Chicago Union Station at Brendan's point for the Burlington too; the Milwaukee approach in Milwaukee colours.
 - 271: Milwaukee Road into Chicago Union Station by the Healy junction and Western Avenue (Brendan).
 - 270: the Milwaukee Road east of Washington, Tables 1 - 109 (milw_build.py).
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 247: the Bamberger Railroad, Salt Lake City - Ogden (bam_build.py), orange and cream.
 - 246: the International Railways of Central America (Guatemala and El Salvador; irca_build.py), banana yellow.
 - 245: NP Sand Point and GN Bonner's Ferry at Brendan's points.
-- 244: GN Sand Point at Brendan's point.
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 
 ## After each version

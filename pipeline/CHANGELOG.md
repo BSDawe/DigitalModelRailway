@@ -3658,3 +3658,15 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Milwaukee Road station at Cedar Rapids at Brendan's point (41.979911, -91.666032).
 - Cedar Rapids labelled "(CMSt.P&P)", a Milwaukee Road station though it stands on the Rock Island link (station_names.py OWNER_FIX; CRI&P / Rock Island names added).
 - Counts: 913 lines, 6235 trips, 10853 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 273
+- Milwaukee Road into Kansas City Union Station on Brendan's two pieces (30 Nov 2026): the Milwaukee south from Birmingham, then the Kansas City Terminal Railway (the operator
+  of Union Station; union livery) into the station; the estimated straight link is gone. Kansas City Union Station at the end of his piece.
+- Kansas City and Omaha stations named "Union Station"; Kansas City's note names the Kansas City Terminal Railway.
+- Counts unchanged: 913 lines, 6235 trips, 10853 stops, 86 agencies; check_gtfs 0 problems.- Milwaukee Road into Omaha Union Station on Brendan's pieces (30 Nov 2026): Council Bluffs - U.P. Transfer (Milwaukee), the Union Pacific's Lane Cut-Off piece over the
+  Missouri (Mississippi Rails) and his UP piece into the station; the estimated link is gone. Omaha Union Station at his point (41 15 04.40 N, 95 55 42.33 W), a Union Pacific
+  station (station_names OWNER_FIX).- Milwaukee Union Depot (Everett Street) on the tracks through the train shed (Brendan, 30 Nov 2026; the shed polygon and the sidings-folder tracks of the Mississippi Rails
+  KMZ added: the line from the south and the line west); westbound trains run through the station and out by Wauwatosa (his point, 43 02 56.44 N, 88 00 28.20 W) instead
+  of backing out.
+- Muscatine - Washington, Iowa on Rock Island track by trackage rights (Brendan's Mississippi Rails piece, own rock): the straight estimate is gone.
+- Counts unchanged: 913 lines, 6235 trips, 10853 stops, 86 agencies; check_gtfs 0 problems.

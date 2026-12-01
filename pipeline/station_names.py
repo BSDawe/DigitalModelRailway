@@ -56,7 +56,8 @@ NAMED = {
     'CN_MONTREAL_BONAVENTURE': ('Bonaventure Station', 'Montreal'), 'CN_BONAVENTURE': ('Bonaventure Station', 'Montreal'),
     'CP_MONTREAL_PLACE_VIGER': ('Place Viger Station', 'Montreal'), 'CP_MONTREAL_PARK_AVENUE': ('Park Avenue', 'Montreal'),
     'MSC_MONTREAL': ('Montreal (M&SC)', 'Montreal'),
-    'BUTTE_UNION_MT': ('Union Depot', 'Butte'), 'GN_CHICAGO_IL': ('Union Station', 'Chicago'), 'GN_SUPERIOR_WI': ('Union Station', 'Superior'), 'GN_SIOUX_CITY_IA': ('Union Depot', 'Sioux City'),   # V233 (Brendan, 27 Nov 2026)
+    'BUTTE_UNION_MT': ('Union Depot', 'Butte'), 'GN_CHICAGO_IL': ('Union Station', 'Chicago'), 'GN_SUPERIOR_WI': ('Union Station', 'Superior'), 'GN_SIOUX_CITY_IA': ('Union Depot', 'Sioux City'),
+    'MILW_KANSAS_CITY_MO': ('Union Station', 'Kansas City'), 'MILW_OMAHA_NE': ('Union Station', 'Omaha'),   # V273 (Brendan, 30 Nov 2026)   # V233 (Brendan, 27 Nov 2026)
     'TORONTO_UNION': ('Union Station', 'Toronto'), 'OTTAWA_UNION': ('Union Station', 'Ottawa'), 'CN_OTTAWA_BANK_STREET': ('Bank Street', 'Ottawa'),
     'NYC_OTTAWA_N_Y_C': ('Ottawa (NYC)', 'Ottawa'),
     'CN_QUEBEC_PALAIS': ('Palais Station', 'Quebec'), 'QRL_QUEBEC_ST_PAUL_STREET': ('St. Paul Street', 'Quebec'),
@@ -131,9 +132,9 @@ def base(n): return tagless(n).split(' (')[0].strip()
 OWNER_FIX = {'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
-             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
+             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
-OWNER_DESC = {'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
+OWNER_DESC = {'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',
               'CP_ST_PAUL': 'St. Paul Union Depot Company station (a joint terminal of nine railways)',
               'DH_TROY_N_Y': 'Troy Union Railroad station (New York Central 50%, Delaware & Hudson 25%, Boston & Maine 25%)',
