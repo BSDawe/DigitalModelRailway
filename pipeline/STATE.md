@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 278). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 279). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 279: NP track Butte - Silver Bow drawn again, beside the BA&P.
 - 278: BA&P onto the Milwaukee at Rocker (Brendan's point).
 - 277: BA&P and Milwaukee trains into the Milwaukee Butte depot (stub end; Brendan's trace).
 - 276: Great Northern in Omaha Orange (#E8582A).
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 253: Crandic terminals at Brendan's points.
 - 252: the Cedar Rapids and Iowa City (crandic_build.py).
 - 251: the IT St. Louis station named Midwest Terminal.
-- 250: the Illinois Terminal (it_build.py), Tables 1 - 5, with the Grafton steam division.
 
 ## After each version
 

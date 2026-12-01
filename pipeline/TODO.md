@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 30 November 2026 (Version 278).
+Last updated 30 November 2026 (Version 279).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -168,8 +168,6 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
-- [ ] Butte - Silver Bow (Brendan, 27 Nov 2026): the NP line is hidden where it runs beside the BA&P (the shared-track rule draws the stretch once): draw the NP's own track there as well,
-  parallel to the BA&P. Do at the next gnmw / npmw build.
 - [ ] Build-out order (Brendan, 8 Nov 2026): 1 CN Maritimes (done, V148), 2 CP Maritimes, 3 short lines with 1948 passenger service, 4 U.S. connections (whole U.S. railways in time).
 - [ ] Before the U.S. build-out: split parts/on_build.json (25 MB: Ontario, Quebec and the Maritimes in one file) by region or railway, so it stays under GitHub's 50 MB warning (100 MB refuses a push) and each version commits only the changed region; then have the page load a region's data when it is viewed. CP Maritimes is small enough to go first (Brendan, 10 Nov 2026).
 - [ ] CP Table 8 south of the border (Newport - Wells River - Boston / New York); Table 25 (Montreal - Maine coast; Table 26, the Barre & Chelsea, done in Version 189); the Bangor & Aroostook and Maine Central / B&M connections at Brownville Jct., Mattawamkeag and Vanceboro (The Gull and The Pine Tree beyond Vanceboro); the Quebec - Levis ferry (QC Nos. 2 / 5); the Beebe Jct. - Rock Island bus. (25 Oct; U.S. stage) CP Table 10 east of Boundary and the N.B. tables: built (V159).
@@ -346,6 +344,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 279 (30 Nov 2026)
+- NP track Butte - Rocker - Silver Bow drawn (Brendan): Butte - Rocker had gone blank when the BA&P moved to the Milwaukee depot; Rocker - Silver Bow is one line in the traces, so the NP is drawn 40 m north of the BA&P (track_fixes.np_butte, at assembly).
 ### Done in Version 277 (30 Nov 2026)
 - BA&P trains use the Milwaukee Road depot at Butte, not the NP / UP Union Depot (Brendan: both electrified); the depot is a stub end at the east point of Brendan's trace; Milwaukee trains run in by the south leg and out by the west leg. V278: the BA&P joins the Milwaukee at Rocker (Brendan's point, 46 0 7.82 N, 112 36 14.75 W) and runs on Milwaukee track from there.
 ### Done in Version 276 (30 Nov 2026)

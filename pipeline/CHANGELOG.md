@@ -3696,3 +3696,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 278
 
 - BA&P trains diverge onto the Milwaukee at Rocker (Brendan, 30 Nov 2026: about 46 0 7.82 N, 112 36 14.75 W), not by Claude's tie east of Rocker: traces/gnmw/bap_butte_milw.geojson now holds the Milwaukee main line from that point to the depot's west leg (2.6 mi) and a 0.3 km turnout from the BA&P. Butte - Anaconda 25.1 mi traced, 25.7 printed. Rebuilt gnmw_build only.
+
+## Version 279
+
+- NP track Butte - Silver Bow back (Brendan, 30 Nov 2026: "put the NP track back"; and his 27 Nov request to draw it beside the BA&P). NP No. 3 / 4's line (npmw003) had its Butte - Silver Bow stretch marked as drawn by another line (owner none): Butte - Rocker by the BA&P until V277, so blank after the BA&P moved to the Milwaukee depot; Rocker - Silver Bow is one line in the NP and BA&P traces. track_fixes.np_butte (at assembly) drops those owner-none segments and moves the NP 40 m north of the BA&P where the two coincide, tapering over 300 m.

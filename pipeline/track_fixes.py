@@ -2,7 +2,10 @@
 - Vancouver (CPR) (Brendan, 29 - 30 Nov 2026): the CP lines' track west of the station (a 150 m stub towards the pier) is pared: their routes start at the station.
 - Burnaby Lake line (Brendan, 30 Nov 2026): the track from Sapperton to the New Westminster (Columbia Street) depot was out of use in 1948 (the cars ended at Sapperton,
   a bus on to New Westminster; no trip of the 1942 timetable goes beyond): the route ends at Sapperton, the rest goes to the background interurban track (ctx), and the
-  New Westminster stop leaves the line."""
+  New Westminster stop leaves the line.
+- Butte - Silver Bow (Brendan, 27 and 30 Nov 2026): the NP's track is drawn as well as the BA&P's. The traces are one line there (Rocker - Silver Bow), so the NP is
+  drawn 40 m to the north of the BA&P, tapering in and out over 300 m; the NP's own track Butte - Rocker (no longer drawn by the BA&P, which runs into the Milwaukee
+  depot since V277) is drawn as NP."""
 TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: lines whose route is cut at that station (the part with smaller chain dropped)
 
 def apply(viz):
@@ -18,7 +21,7 @@ def apply(viz):
                 i = len(R) - len(keep); a, b = R[i - 1], R[i]; t = (c - a[2]) / (b[2] - a[2])
                 keep.insert(0, [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), c] + list(a[3:]))
             L['route'] = keep; n += 1
-    return n + trim_bl(viz)
+    return n + trim_bl(viz) + np_butte(viz)
 
 def trim_bl(viz):
     B = viz.get('bl')
@@ -29,4 +32,35 @@ def trim_bl(viz):
     n = len(B['stations']) - 1; B['stations'] = B['stations'][:-1]
     B['pattern'] = {k: [s for s in v if s[0] != n] for k, v in B['pattern'].items()}
     for t in B['trips']: t['stops'] = [s for s in t['stops'] if s[0] != n]
+    return 1
+
+def np_butte(viz, key='npmw003', other='bapt001', upto=12500.0, off=40.0, taper=300.0):
+    import math
+    L = next((l for l in viz['lines'] if l['key'] == key), None); B = next((l for l in viz['lines'] if l['key'] == other), None)
+    if not L or not B: return 0
+    k = math.cos(math.radians(46.0)) * 111320.0
+    bp = [(q[0] * k, q[1] * 111320.0) for q in B['route']]
+    def dist(x, y):
+        best = 1e18
+        for (ax, ay), (bx, by) in zip(bp, bp[1:]):
+            dx, dy = bx - ax, by - ay; t = max(0.0, min(1.0, ((x - ax) * dx + (y - ay) * dy) / ((dx * dx + dy * dy) or 1)))
+            best = min(best, math.hypot(ax + t * dx - x, ay + t * dy - y))
+        return best
+    R = L['route']; idx = [i for i, q in enumerate(R) if q[2] <= upto]
+    on = [i for i in idx if dist(R[i][0] * k, R[i][1] * 111320.0) < 15.0]
+    if not on: return 0
+    c0, c1 = R[on[0]][2], R[on[-1]][2]
+    new = []
+    for i, q in enumerate(R):
+        c = q[2]
+        if i in idx and c0 - taper < c < c1 + taper:
+            w = 1.0 if c0 <= c <= c1 else max(0.0, 1 - (c0 - c) / taper if c < c0 else 1 - (c - c1) / taper)
+            a, b = R[max(i - 1, 0)], R[min(i + 1, len(R) - 1)]
+            dx, dy = (b[0] - a[0]) * k, (b[1] - a[1]) * 111320.0; h = math.hypot(dx, dy) or 1
+            nx, ny = -dy / h, dx / h
+            if ny < 0: nx, ny = -nx, -ny                                  # to the north
+            q = [q[0] + nx * off * w / k, q[1] + ny * off * w / 111320.0] + list(q[2:])
+        new.append(q)
+    L['route'] = new
+    L['segments'] = [s for s in L.get('segments', []) if not (s['owner'] == 'none' and s['a'] < upto)]
     return 1
