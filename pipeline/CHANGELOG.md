@@ -3680,3 +3680,7 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Chicago Great Western's Eagle Lake - Mankato line (own cgw, a new railway colour, corn green-gold #9AA33A / dark #C9D36A: Claude's pick, Brendan: "corn-themed") with his
   Milwaukee connecting piece. The two estimated links are gone.
 
+
+## Version 275
+
+- Butte, Anaconda & Pacific recoloured from copper (#B87333) to copper verdigris (#3A9A87; dark theme #7FD0BD): Brendan found it too close to the Milwaukee Road orange. Shade is Claude's pick.
