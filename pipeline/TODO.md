@@ -58,6 +58,7 @@ Last updated 1 December 2026 (Version 286).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] B&A into Camden Station (Brendan, 1 Dec 2026, "in the next refresh"): the B&O track the Baltimore & Annapolis interurban uses into Camden Station drawn as electrified (electrified.py STRETCHES). Later, with the B&O main line: the Howard Street Tunnel electrification.
 - [ ] SCALING WORK, scheduled (Brendan, 26 Nov 2026: do 1 and 2 on the first build after Thursday 26 Nov, 9 p.m. his time, when his weekly usage resets), planning for
   timetables all the way to Panama (perhaps 4 - 6 times today's data):
   1. DONE (V229 list skip; V230 parts/on_build/ folder of groups, site data by group). Was: split parts/on_build.json (35 MB, 60 commits, repository history
