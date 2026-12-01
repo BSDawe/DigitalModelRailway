@@ -4,16 +4,23 @@
 {
 "type": "Feature",
 "properties": {
-"name": "Chicago: the Milwaukee Road main line's end - Brendan's approach to Union Station (gap in the traces; estimated)",
-"est": 1,
+"name": "Chicago: the end of the Western Avenue piece (from the junction by Healy, south) - Brendan's approach to Union Station (Brendan, 30 Nov 2026: a smooth connection; drawn solid)",
 "cost": 1.0
 },
 "geometry": {
 "type": "LineString",
 "coordinates": [
 [
--87.64328245918267,
-41.89790058450694
+-87.6860599,
+41.8885355
+],
+[
+-87.67,
+41.88815
+],
+[
+-87.655,
+41.88803
 ],
 [
 -87.6477398852134,

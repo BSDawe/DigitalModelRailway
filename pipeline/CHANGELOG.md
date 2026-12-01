@@ -3643,3 +3643,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   and printed mileage. Electrified: Harlowton - Avery (electrified.py).
 - Page: views "Iowa, Wisconsin and the Dakotas" and "The Milwaukee Road, Chicago to Spokane". Sources page: the U.S. Cities Database, the April 1948 Milwaukee timetable.
 - Counts: 913 lines, 6235 trips, 10854 stops, 86 agencies; check_gtfs 0 problems.
+
+## Version 271
+- Milwaukee Road into Chicago Union Station (Brendan, 30 Nov 2026): from the main line's junction by Healy south down the Western Avenue piece to Western and Kinzie, then a
+  smooth connection (drawn solid, as asked) onto Brendan's approach; the estimated link from the Savanna piece's end is gone. Union Station at Brendan's point, 41 52 43.49 N,
+  87 38 20.31 W. Western Avenue station (extant) at Brendan's point, 41 53 21.1 N, 87 41 17.2 W. Chicago - Milwaukee 85.7 mi traced / 85 printed, Chicago - Elgin 37.1 / 37, all on track.
+

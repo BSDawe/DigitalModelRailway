@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 November 2026 (Version 270). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 November 2026 (Version 271). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -362,6 +362,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 271: Milwaukee Road into Chicago Union Station by the Healy junction and Western Avenue (Brendan).
 - 270: the Milwaukee Road east of Washington, Tables 1 - 109 (milw_build.py).
 - 269: Tacoma and Minneapolis "(CMSt.P&P)".
 - 268: Auburn and Cheney, Wash.: one UP / Milwaukee station each.
@@ -390,7 +391,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 245: NP Sand Point and GN Bonner's Ferry at Brendan's points.
 - 244: GN Sand Point at Brendan's point.
 - 243: NP Duluth Short Line trains through St. Paul Union Depot (not the Soo track).
-- 242: WI&M track restored (the Palouse station had moved 0.9 km in the Washington rebuild).
   search box; title; one spelling for one place; speed check at assembly; STATE.md split from CHANGELOG.md.
 
 ## After each version

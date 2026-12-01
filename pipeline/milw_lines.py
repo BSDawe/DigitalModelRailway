@@ -64,7 +64,8 @@ def _graph():
 ab_lines.EXT_GRAPH['sk:milwmw'] = _graph()
 # ---------------------------------------------------------------- places
 _CHI = json.load(open(os.path.join(HERE, 'traces', 'milw', 'chicago_union_approach.geojson')))['features'][0]['geometry']['coordinates'][-1]
-HAND = {('chicago', 'IL'): (_CHI[0], _CHI[1], 'Chicago Union Station: the end of Brendan\'s approach (Brendan, 30 Nov 2026)'),
+HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49 / 3600, 'Chicago Union Station (Brendan, 30 Nov 2026: 41 52 43.49 N, 87 38 20.31 W)'),
+        ('western avenue', 'IL'): (-(87 + 41 / 60 + 17.2 / 3600), 41 + 53 / 60 + 21.1 / 3600, 'Western Avenue station, extant (Brendan, 30 Nov 2026: 41 53 21.1 N, 87 41 17.2 W)'),
         ('milwaukee', 'WI'): (-87.915410, 43.036661, 'Milwaukee Union Depot, Everett Street (the depot polygon in the Mississippi Rails KMZ)'),
         ('kansas city', 'MO'): (-94.5858, 39.0849, 'Kansas City Union Station (approximate)'),
         ('omaha', 'NE'): (-95.9286, 41.2520, 'Omaha Union Station (approximate)')}
