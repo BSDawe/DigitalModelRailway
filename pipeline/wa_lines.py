@@ -69,6 +69,12 @@ import json as _json
 for _f in _json.load(open(os.path.join(HERE, 'traces', 'washington', 'walla_walla_stations.geojson')))['features']:
     FEAT.append(dict(file='walla_walla_stations.geojson', path='', rail=_f['properties']['rail'], name=_f['properties']['name'], built=None, aband=None,
                      rights=False, coords=[tuple(p) for p in _f['geometry']['coordinates']]))
+# the SP&S in Oregon (Brendan, 1 Dec 2026; Mississippi Rails KMZs, private repo traces/msrails/): the Astoria line (Portland - Goble - Astoria - Seaside, with
+# Warrenton - Fort Stevens) and the Oregon Trunk (Wishram (Fallbridge) - South Junction - Metolius - Bend). The Oregon Trunk's own South Junction - Metolius line
+# was abandoned in 1923: its trains ran over the UP's (Des Chutes RR) line there by trackage rights (own up)
+for _f in _json.load(open(os.path.join(HERE, 'traces', 'oregon', 'sps_oregon.geojson')))['features']:
+    FEAT.append(dict(file='sps_oregon.geojson', path='', rail='sps', name=_f['properties']['name'], built=None, aband=None, rights=_f['properties']['own'] == 'up',
+                     own=_f['properties']['own'], coords=[tuple(p) for p in _f['geometry']['coordinates']]))
 # lines that stood in 1948 only in part: (name, cut near this point, keep the part 'before' or 'after' it along the trace).
 # The Milwaukee's Raymond branch (Brendan, 9 October 2026): by a joint trackage agreement of 1935 its trains ran over the NP between Chehalis
 # Junction and Dryad (16.83 mi), and its own line between Chehalis and Dryad was sold to loggers; Milwaukee rails again from Dryad to Raymond.
@@ -127,6 +133,8 @@ HAND = {  # points given by hand (city stations, which the names file gives only
     'union mill': (-122.775020, 47.032424, 'Union Mill, on the track (Brendan, 17 Oct; east of Lacey; both mile 68 in the tables)'),
     'lacey': (-122.810213, 47.036738, 'Lacey depot, still standing (Brendan, 17 Oct)'),
     'north portland': (-122.710337, 45.607388, 'one station for all roads (Brendan, 15 Oct: about 45 36 22 N, 122 42 43 W; on the SP&S track nearest it)'),
+    'seaside': (-123.9200, 45.9934, 'Seaside: the end of the Youngs Bay - Seaside piece (Claude; the depot point wanted)'),
+    'bend': (-121.3036, 44.0514, 'Bend: the end of the Oregon Trunk trace (Claude; the depot point wanted)'),
     'tucannon': (-118.18946, 46.56289, 'the names file\'s locality at the mouth of the Tucannon, on the Snake River line'),
 }
 ab_lines.EXT_GID.update({('gnw', 'Seattle (King St. Sta.)'): 'GN_SEATTLE', ('gnw', 'Seattle'): 'GN_SEATTLE',

@@ -1,0 +1,39 @@
+# Spokane, Portland & Seattle Railway, Table 2, Portland, Astoria and Seaside, table of April 4, 1948 (Official Guide, May 1948; Brendan's image, 1 Dec 2026).
+# Times as printed: PACIFIC TIME. Portland: Union Station. "Nos. 21 and 22 carry Coaches only." * daily; f stops on flag; Holbrook (12.6) printed "- -" (no stop).
+# The Longview bus connection at Rainier (arr. Longview 10.35 a.m. / lve. Longview *8.00 a.m.; lve. Longview *4.00 p.m. / arr. 6.40 p.m.) is not entered (a bus).
+# Astoria and Warrenton print one time each. Camp Clatsop, West and Gearhart bracketed "Clatsop Beach". Westport's mileage printed 71.2 (the 1 faint).
+#train col=No21 num=21 dir=down days="daily" kind=passenger from="Portland" to="Seaside" note="SP&S No. 21, daily: Portland (Union Station) 8.10 a.m. to Astoria 12.10 p.m. and Seaside 1.00 p.m. Coaches only."
+#train col=No22 num=22 dir=up days="daily" kind=passenger from="Seaside" to="Portland" note="SP&S No. 22, daily: Seaside 2.00 p.m., Astoria 3.00 p.m., to Portland (Union Station) 6.45 p.m. Coaches only."
+mile,station,principal,No21,No22
+0,Portland,1,lv 8.10a,ar 6.45p
+7.3,Linnton,0,f8.26a,f6.24p
+12.6,Holbrook,0,,
+19.9,Scappoose,0,8.50a,5.55p
+24.3,Warren,0,f8.58a,f5.45p
+27.6,St. Helens,1,9.06a,5.38p
+30.0,Columbia City,0,f9.11a,f5.31p
+33.2,Deer Island,0,f9.18a,f5.25p
+39.4,Goble,0,f9.31a,f5.11p
+42.2,Prescott,0,f9.37a,f5.05p
+45.8,Rainier,1,9.47a,4.57p
+55.8,Mayger,0,10.12a,f4.34p
+58.0,Locoda,0,f10.16a,f4.30p
+59.3,Quincy,0,10.20a,f4.27p
+62.2,Clatskanie,0,10.28a,4.21p
+66.6,Marshland,0,f10.38a,f4.11p
+68.5,Woodson,0,f10.40a,f4.07p
+71.2,Westport,0,10.49a,4.01p
+73.5,Wauna,0,10.55a,3.55p
+76.8,Bradwood,0,f11.02a,f3.49p
+78.4,Clifton,0,f11.07a,f3.45p
+83.3,Brownsmead,0,f11.18a,f3.36p
+84.9,Blind Slough,0,f11.24a,f3.32p
+86.5,Knappa,0,f11.28a,f3.28p
+88.5,Ivy,0,f11.33a,f3.23p
+90.2,Svensen,0,f11.37a,f3.20p
+99.7,Astoria,1,12.10p,3.00p
+105.6,Warrenton,1,12.29p,2.30p
+108.3,Camp Clatsop,0,f12.36p,f2.23p
+112.1,West,0,f12.44p,f2.14p
+115.7,Gearhart,0,f12.52p,f2.05p
+118.0,Seaside,1,ar 1.00p,lv 2.00p

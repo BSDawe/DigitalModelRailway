@@ -172,7 +172,10 @@
       "inputs": [
         "traces/washington/Washington State/Washington State Map 6-3-2018.kmz",
         "traces/washington/Oregon-Washington_RR_Navigation_Co.kmz",
-        "places/wa/wa_places.csv"
+        "places/wa/wa_places.csv",
+        "wa_sps_t002.csv",
+        "wa_sps_t003.csv",
+        "traces/oregon/sps_oregon.geojson"
       ]
     },
     {

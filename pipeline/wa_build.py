@@ -54,6 +54,10 @@ SPECS = [
    'SP&S Table 1', cols=['No1', 'No2', 'No3', 'No4'], places=SPS_PLACES, force=[('Spokane (N. P. Station)', 'Spokane (G. N. Station)')],
    names={'No1': 'The New Empire Builder', 'No2': 'The New Empire Builder', 'No3': 'The Oriental Limited', 'No4': 'The Oriental Limited'}),
  L('sps_004', 'sps', 'sps', ['wa_sps_t004.csv'], ['to Lyle', 'to Goldendale'], 'Goldendale – Lyle', 'SP&S Table 4'),
+ # Oregon (Brendan, 1 Dec 2026): the Astoria line and the Oregon Trunk (an SP&S company), on the Mississippi Rails traces (traces/oregon/sps_oregon.geojson)
+ L('sps_002', 'sps', 'sps+np', ['wa_sps_t002.csv'], ['to Astoria and Seaside', 'to Portland'], 'Portland – Astoria – Warrenton – Seaside', 'SP&S Table 2'),
+ L('sps_003', 'sps', 'sps', ['wa_sps_t003.csv'], ['to Bend', 'to Wishram'], 'Wishram – Madras – Redmond – Bend (Oregon Trunk Ry.; over the UP South Junction – Metolius)', 'SP&S Table 3',
+   names={}),
  # Union Pacific
  L('up_main', 'up', 'up+np', [('wa_up_t056a.csv', 'Portland', 'Umatilla'), ('wa_up_t056c.csv', 'Umatilla', 'Spokane')], ['to Spokane', 'to Portland'],
    'Portland – The Dalles – Umatilla – Ayer – Spokane', 'UP Table 56', cols=['No19', 'No20'], noplace=['Cheney']),   # Cheney: the UP's, by mileage (not the NP's point)
