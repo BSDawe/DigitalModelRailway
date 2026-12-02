@@ -2,26 +2,13 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 289).
+Last updated 1 December 2026 (Version 290).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Pacific Electric (Brendan, 1 Dec 2026): track received, NOT BUILT, waiting for 1948 timetables. Pacific_Electric.kmz (private repo, traces/pe/; Mississippi Rails, from
-  the files of http://www.archartis.com/remnants/ : credit both): 56 line pieces in folders by line (Western and Southern Districts: Westgate, Venice Short Line, Santa Monica
-  Air Line and via Sawtelle, Hollywood - Venice, Glendale - Burbank, Inglewood, Redondo via Gardena and via Del Rey, El Segundo, San Pedro via Dominguez and via Torrance,
-  Long Beach, Newport - Balboa, Santa Ana, Santa Ana - Huntington Beach, La Habra - Yorba Linda - Fullerton, San Bernardino (with Pomona - Claremont), Arrowhead, ...)
-  and 568 named station points. Not in it: most of the Northern District (Pasadena, Sierra Madre, Monrovia - Glendora, Mount Lowe), Riverside - Corona, Redlands. Several
-  lines in it had no passenger service by 1948 (to check against the timetables).
-  Brendan (1 Dec 2026): the geometry is crude (straight-line corners); he is looking for a better track file. Keep this one for the station points and the line routings.
-  Second file (Brendan, 1 Dec 2026): pacific_electric_lines.gpkg (private repo, traces/pe/; from the Wikipedia map collection, CC BY-SA: credit as the other Wikipedia traces): 23 lines, smoother, one piece each: Balboa, Colton, Echo Park Ave,
-  Fullerton, La Habra - Yorba Linda, Long Beach, Monrovia - Glendora, North Lake, Owensmouth, Pasadena Short Line, San Bernardino - Riverside, San Fernando, Santa Ana,
-  Santa Ana - Orange, Santa Monica Air Line, Sawtelle, Shorb, Sierra Madre, Venice Short Line, Venice - Inglewood, Watts, Western and Franklin Ave, Whittier. Not in it:
-  San Pedro, Redondo, Glendale - Burbank, Hollywood, the San Bernardino main line (the KMZ has these).
-  Rule (Brendan, 1 Dec 2026): the Wikipedia GeoPackage is the PREFERRED track source for the Pacific Electric; the Mississippi Rails KMZ is supplementary (lines the
-  GeoPackage lacks, and the station points).
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
@@ -356,6 +343,14 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 290 (1 Dec 2026)
+- The Pacific Electric rail lines (Brendan: "transcribe, simulate"), from the Official Guide page of Los Angeles departures: Long Beach, San Pedro (and the Catalina boat
+  train to Wilmington), Santa Ana, Newport - Balboa (its two rail trains), Venice Short Line, Hollywood - Beverly Hills, San Fernando Valley (to Van Nuys), Glendale - Burbank,
+  Pasadena Short Line, Sierra Madre, Monrovia - Glendora, El Monte - Baldwin Park. Track: Wikipedia lines preferred, the Mississippi Rails KMZ for the rest; stations from the
+  KMZ points and town points. ESTIMATED (timetables_pe/pe_gen.py): running times; all returns (10 min after arriving); "frequent service" as every 15 min (Sundays 20);
+  "15 - 20 minute" as 20; the Union Station lines start at Main Street Station 8 min before the printed passing time; Glendale-only cars every 10 min as printed (Sundays
+  every 20 for the "12 minute alternate service"). Not built: the Pasadena - Oak Knoll Line (no Oak Knoll track), the motor coach lines. Open: a 1948 PE timetable with
+  running times; Venice Short Line stops at Culver City and Palms left out (not on its track); colour PE red #B22234 (Claude's shade).
 ### Done in Version 289 (1 Dec 2026)
 - The Panama Line, New York - Cristobal, every Wednesday, 4 1/2 days (advertisement): the sailings of June 30 and July 7, unnamed (which of the Ancon, Cristobal, Panama is not known). Open: the northbound sailings (days not advertised); pier points in New York and Cristobal and the hours are Claude's; course by the Windward Passage (Claude). Fixed: lo_build's GTFS route list was by position (a new line shifted the Blue Peter entry); now by key.
 ### Done in Version 288 (1 Dec 2026)

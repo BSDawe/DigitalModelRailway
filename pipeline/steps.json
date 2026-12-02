@@ -721,6 +721,30 @@
       ]
     },
     {
+      "name": "pe_build",
+      "script": "pe_build.py",
+      "inputs": [
+        "pe_lines.py",
+        "traces/pe/pe_wiki.geojson",
+        "traces/pe/pe_msr.geojson",
+        "timetables_pe/pe_gen.py",
+        "timetables_pe/pe_cat.csv",
+        "timetables_pe/pe_em.csv",
+        "timetables_pe/pe_gb.csv",
+        "timetables_pe/pe_gbg.csv",
+        "timetables_pe/pe_hb.csv",
+        "timetables_pe/pe_lb.csv",
+        "timetables_pe/pe_mg.csv",
+        "timetables_pe/pe_nb.csv",
+        "timetables_pe/pe_ps.csv",
+        "timetables_pe/pe_sa.csv",
+        "timetables_pe/pe_sf.csv",
+        "timetables_pe/pe_sm.csv",
+        "timetables_pe/pe_sp.csv",
+        "timetables_pe/pe_vs.csv"
+      ]
+    },
+    {
       "name": "bam_build",
       "script": "bam_build.py",
       "inputs": [
