@@ -1,3 +1,4 @@
+# Miles (not printed in these rows) from Table 6 (Denver 640, La Salle 687, Greeley 692, Cheyenne 746).
 # Union Pacific, Table 1 (Official Guide, May 1948; April 1948; page 832): the Denver - La Salle - Greeley - Cheyenne rows. MOUNTAIN TIME. NOT BUILT YET.
 # Denver *7.55 a.m. (o La Salle 8.46, Greeley 8.56, Cheyenne arr. 10.20 a.m.) is printed under both No. 27 and No. 13-3 (Utahn): the Utahn No. 3 from Denver, leaving Cheyenne
 # 10.45 a.m. (next page); entered once as No3. Denver *5.20 p.m. (La Salle 6.07, Greeley 6.17) is printed under Nos. 21, 23 and 37 Pony Express: entered once as No37.
@@ -8,6 +9,6 @@
 #train col=No37 num=37 dir=down days="daily" kind=passenger name="Pony Express" note="Pony Express, No. 37, from Denver."
 mile,station,principal,prov,tz,No3,No17,No37
 0,"Denver, Colo.",1,CO,M,lv 7.55a,lv 5.05p,lv 5.20p
-,"La Salle, Colo.",0,CO,M,8.46a,5.52p,6.07p
-,"Greeley, Colo.",1,CO,M,8.56a,6.02p,6.17p
-,"Cheyenne, Wyo.",1,WY,M,ar 10.20a,,
+47,"La Salle, Colo.",0,CO,M,8.46a,5.52p,6.07p
+52,"Greeley, Colo.",1,CO,M,8.56a,6.02p,6.17p
+106,"Cheyenne, Wyo.",1,WY,M,ar 10.20a,,

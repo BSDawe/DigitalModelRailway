@@ -1,0 +1,152 @@
+"""Union Pacific system (Brendan, 2 Dec 2026): track graph and station places for the ab_lines.py machinery. A helper, imported by up_build.py (its own process: the
+projection is switched here, to a Lambert conformal conic for the West, parallels 37 and 45 N, central meridian 108 W).
+
+Track: traces/up/up_mw.geojson (tools/up_import.py: Mississippi Rails' Union Pacific KMZ, with the trackage rights over the Santa Fe, Daggett - San Bernardino - Riverside,
+drawn in UP colours for now), and the track of lines already on the map near the stations the UP shares (Spokane, Omaha, Kansas City, the Palouse).
+Stations, in order: a point given by hand (HAND: the union stations at Los Angeles, Ogden and Denver, Brendan 2 Dec 2026); a station already on the map (SHARE); the end
+of a KMZ piece named for the place; the town in the U.S. Cities Database (the track nearest the town's point, within 3.5 km); else by printed mileage.
+Stop ids: UP_<NAME>_<STATE>, so Lincoln, Nebr. is not another Lincoln."""
+import csv, json, math, os, re, unicodedata
+from pyproj import Transformer
+import ab_lines
+HERE = os.path.dirname(os.path.abspath(__file__))
+_P = '+proj=lcc +lat_1=37 +lat_2=45 +lon_0=-108 +lat_0=41 +datum=WGS84 +units=m +no_defs'
+_T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
+ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform
+ab_lines._T, ab_lines._I = _T, _I
+ab_lines.RAILS['upmw'] = dict(kind='u', label='Union Pacific', own='up', agency='UP', color='C9A227', pfx='UP')
+STATES = {'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',
+          'Nev.': 'NV', 'Calif.': 'CA', 'Ore.': 'OR', 'Wash.': 'WA', 'Ariz.': 'AZ'}
+_RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in STATES) + r')$')
+def split(name):
+    m = _RX.match(name)
+    return (m.group(1), STATES[m.group(2)]) if m else (name, '')
+def canon(n):
+    n = unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower().replace('(', ' ').replace(')', ' ')
+    n = n.replace("'", '').replace('.', '').replace('junction', 'jct').replace('junc', 'jct')
+    n = re.sub(r'\bsaint\b', 'st', n); n = n.replace('jcttion', 'jct').replace('jctt', 'jct')
+    return re.sub(r'\s+', ' ', n).strip()
+# ---------------------------------------------------------------- track
+BOXES = [(-117.50, -117.30, 47.60, 47.70), (-96.00, -95.80, 41.20, 41.30), (-94.70, -94.50, 39.05, 39.15)]       # Spokane, Omaha - Council Bluffs, Kansas City
+def _map_pieces():
+    out = []
+    for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
+        if L['key'].startswith('upmw') or L.get('water') or L.get('ocean'): continue
+        c = [p[:2] for p in L['route']]
+        for x0, x1, y0, y1 in BOXES:
+            cur = []
+            for p in c:
+                if x0 < p[0] < x1 and y0 < p[1] < y1: cur.append(p)
+                elif cur:
+                    if len(cur) > 1: out.append(cur)
+                    cur = []
+            if len(cur) > 1: out.append(cur)
+    return out
+def _graph():
+    def feed(add):
+        for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'up_mw.geojson')))['features']:
+            pr = f['properties']
+            own = 'np' if 'Trackage Rights on NP' in pr.get('folder', '') else None
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', own)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'up_links.geojson')))['features']:   # short gaps in the KMZ, and estimated links (dashed)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'est' if f['properties'].get('est') else None)
+        for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
+    return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
+ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
+# ---------------------------------------------------------------- places
+dmsx = lambda d, m, s: d + m / 60 + s / 3600
+HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passenger Terminal (Brendan, 2 Dec 2026)'),
+        ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
+        ('salt lake city', 'UT'): (-111.9053633, 40.7719253, 'Salt Lake City: the UP depot tracks at South Temple (estimated)'),
+        ('wells', 'NV'): (-114.9754994, 41.1129537, 'Wells: the end of the KMZ piece (estimated)'),
+        ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
+SHARE = {('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('pendleton', 'OR'): 'UP_PENDLETON',
+         ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
+_MAPX = {}
+def _map():
+    if not _MAPX:
+        for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
+            for s in L['stations']:
+                if s.get('gid'): _MAPX.setdefault(s['gid'], (s['lon'], s['lat']))
+    return _MAPX
+_US = {}
+def _us():
+    if not _US:
+        for r in csv.DictReader(open(os.path.join(HERE, 'places', 'us', 'us_cities.csv'))):
+            _US.setdefault((canon(r['CITY']), r['STATE_CODE']), (float(r['LONGITUDE']), float(r['LATITUDE'])))
+    return _US
+ALIAS = {('coalmont', 'WY'): ('coalmont', 'CO'), ('w yellowstone', 'MT'): ('west yellowstone', 'MT')}   # names as the KMZ spells them
+USALIAS = {('malad', 'ID'): ('malad city', 'ID'), ('brigham', 'UT'): ('brigham city', 'UT'),
+           ('w yellowstone', 'MT'): ('west yellowstone', 'MT')}
+BADANCH = {('burley', 'ID'), ('oakley', 'ID')}       # "Burley ID to Oakley ID" runs from Oakley: the pieces' names are out of order
+NOTOWN = {('milliken', 'CO'), ('lemoyne', 'NE')}   # the town's point is off the 1948 line (Lemoyne: the line moved for Lake McConaughy): by mileage
+FAR = {('st joseph', 'MO')}                          # St. Joseph, Mo.: no UP track across the river in the KMZ (it ends at Elwood, Kan.): a straight estimate to the town
+ANCH = {}
+_ST2 = '|'.join(sorted(set(STATES.values())))
+def _anchors():
+    """(canon name, state) -> (lon, lat): the ends of KMZ pieces named "A ST to B ST" (as milw_lines._anchors)"""
+    if ANCH: return ANCH
+    cand = {}
+    for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'up_mw.geojson')))['features']:
+        m = re.match(r'^(.+?)\s+to\s+(.+)$', f['properties']['name'])
+        if not m: continue
+        c = f['geometry']['coordinates']; ends = (tuple(c[0]), tuple(c[-1])); keys = []
+        for nm in (m.group(1), m.group(2)):
+            nm = nm.strip().rstrip(',')
+            if re.search(r'State Line|^\d|\bvia\b|\bPt\b|near ', nm, re.I): keys.append(None); continue
+            mm = re.match(r'^(.*?),?\s+(' + _ST2 + r')$', nm)
+            k = (canon(mm.group(1)), mm.group(2)) if mm else (canon(nm), '')
+            keys.append(ALIAS.get(k, k))
+        if keys[0] and keys[1]:
+            if keys[0][1] == '' and keys[1][1]: keys[0] = (keys[0][0], keys[1][1])
+            if keys[1][1] == '' and keys[0][1]: keys[1] = (keys[1][0], keys[0][1])
+        for i, k in enumerate(keys):
+            if k: cand.setdefault(k, []).append((ends, i, keys))
+    km = lambda a, b: math.hypot((a[0] - b[0]) * 85.0, (a[1] - b[1]) * 111.0)
+    seed = {}
+    for k, h in HAND.items(): seed[k] = h[:2]
+    for k in cand:
+        g = SHARE.get(k)
+        if g and g in _map(): seed[k] = _map()[g]
+    for k, L in cand.items():
+        if k in seed or len(L) < 2: continue
+        pts = [e for ends, _, _ in L for e in ends]
+        n = lambda p: sum(1 for ends, _, _ in L if min(km(p, e) for e in ends) < 2.0)
+        best = max(pts, key=n)
+        if n(best) > 1: ANCH[k] = best
+    known = lambda k: seed.get(k) or ANCH.get(k) or _us().get(USALIAS.get(k, k))
+    for _ in range(4):
+        for k, L in cand.items():
+            if k in ANCH or k in seed: continue
+            for ends, i, keys in L:
+                other = keys[1 - i]; o = known(other) if other else None
+                if o: ANCH[k] = max(ends, key=lambda e: km(e, o)); break
+            else:
+                t = _us().get(USALIAS.get(k, k))
+                if t:
+                    e = min((e for ends, _, _ in L for e in ends), key=lambda e: km(e, t))
+                    if km(e, t) < 4.0: ANCH[k] = e
+    for k, v in seed.items(): ANCH.setdefault(k, v)
+    return ANCH
+def gid(name):
+    n, st = split(name); c = canon(n)
+    return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
+def place(name):
+    n, st = split(name); c = canon(n)
+    if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', 700)
+    m = _map().get(gid(name))
+    if m: return (m[0], m[1], 'map', 300)
+    a = None if (c, st) in BADANCH else (_anchors().get((c, st)) or _anchors().get((c, '')))
+    if a: return (a[0], a[1], 'piece end', 1500)
+    if (c, st) in NOTOWN: return None
+    t = _us().get(USALIAS.get((c, st), (c, st)))
+    if t and (c, st) in FAR: return (t[0], t[1], 'town', 5000)
+    if t:
+        G, nodes, tree = ab_lines.graph('sk:upmw'); d, i = tree.query(ab_lines.fwd(*t))
+        if d <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
+    return None
+ab_lines.EXT_PLACE['upmw'] = place
+_G0 = ab_lines.EXT_GID.get
+class _G(dict):
+    def get(self, k, d=None): return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)
+ab_lines.EXT_GID = _G()

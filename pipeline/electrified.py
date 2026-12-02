@@ -13,6 +13,7 @@ Limits (Brendan, 29 Nov 2026; Trains Magazine's list of electrifications as a ch
 - GN Cascade Tunnel, Skykomish - Wenatchee (73 route miles). Milwaukee Road Coast Division, Othello - Seattle and the Tacoma line.
 - Illinois Central suburban zone where the South Shore runs: Kensington - Randolph Street.
 - B.C. Electric over the New Westminster bridge: the CN / GN track the Chilliwack line shares there, between the BCER junction points.
+- B&O into Camden Station, Baltimore: the track the Baltimore & Annapolis interurban uses (Brendan, 1 Dec 2026; the Howard Street Tunnel to come with the B&O main line).
 - Butte, Anaconda & Pacific: all its own track (owner bap; not the NP's Butte - Silver Bow track)."""
 import math
 TOL = 30.0
@@ -34,6 +35,7 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('milwmw2', 'MILW_HARLOWTON_MT', None),                         # the Rocky Mountain Division, Harlowton - Avery (Table 2 to Missoula, Table 3 on)
     ('milwmw3', None, 'MILW_AVERY_ID'),
     ('cssb', 'IC_RANDOLPH_STREET', 'NYC_KENSINGTON_ILL'),
+    ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}
 NEVER = {'np', 'cp'}       # railways with no electrification in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster)

@@ -3746,3 +3746,26 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 ## Version 290 (1 Dec 2026)
 
 - The Pacific Electric (Brendan, 1 Dec 2026), new step pe_build.py: 14 lines simulated from the Official Guide's PE page (Los Angeles departures only, California Daylight Saving time, shown an hour earlier). timetables_pe/pe_gen.py transcribes the rail lines' departure lists as printed (with "every N minutes until" expanded) and writes the timetables, ESTIMATING running times (per line, by distance), all return trips (10 minutes after arrival), "frequent service" (every 15 min; Sundays 20), and the Union Station lines' start at Main Street Station (8 min before the printed passing time). Track (pe_lines.py, its own Lambert projection): the Wikipedia lines (traces/pe/pe_wiki.geojson, from Brendan's GeoPackage) preferred, the Mississippi Rails KMZ (traces/pe/pe_msr.geojson) supplementary at a small cost; stations at the KMZ's station points or town points. Left out: the Pasadena - Oak Knoll Line (no track for it), the motor coach lines. Colour PE red #B22234 (dark #E8707A), interurban class; view "Los Angeles"; sources page. 1,865 trips.
+
+## Version 291 (2 Dec 2026)
+
+- The Union Pacific east of Washington (Brendan, 2 Dec 2026: "You can start building"), new step up_build.py (up_lines.py: its own Lambert conic, 37 and 45 N, 108 W): 70 lines, 241 trains,
+  from the Official Guide, May 1948, pages 832 - 851 (Tables 1 - 92 of February - April 1948; timetables_up/*.csv), with the Saratoga & Encampment Valley (May 5, 1942) and the
+  Laramie, North Park & Western (July 1, 1940), UP subsidiaries drawn as UP with their own labels. Omaha and Kansas City - Cheyenne - Ogden - Salt Lake City, Salt Lake City - Los Angeles
+  (Table 3 printed in two halves meeting at Leith: one line each way), Granger - Pocatello - Pendleton (Table 5's trains join the Oregon line built in October at Pendleton),
+  Denver, Julesburg, the Nebraska, Kansas, Colorado, Utah, Idaho, Montana and eastern Oregon branches, Colfax - Moscow and Tekoa - Wallace.
+- Track: Mississippi Rails' Union_Pacific.kmz (private repo traces/msrails/; tools/up_import.py -> traces/up/up_mw.geojson): left out the pieces abandoned or removed before 1948,
+  "old route" / "Old Line" / "abandoned" pieces, the Garfield and Echo old alignments, Hinkle - Cold Springs (1951), and the Colorado Central folder (Colorado & Southern from 1898);
+  kept Boelus - Pleasanton ("abandoned 1947", still in the February 1948 table) and Deweyville - Logan (only Dewey - Mendon went, 1890). The LA&SL over the Santa Fe (Daggett -
+  San Bernardino - Riverside) is drawn in UP colours for now. Short links (traces/up/up_links.geojson): Ogden (1.6 km), Salt Lake City (370 m), the Los Angeles Union Passenger
+  Terminal approach (0.7 km, not in the KMZ), the Loup City branch at St. Paul (230 m); Kansas City Union Station from the Kansas Pacific (dashed estimate, 2.3 km).
+- Stations (Brendan, 2 Dec 2026): Los Angeles Union Station (34.05515, -118.23525), Ogden Union Station (41.220833, -111.979722; Ogden Union Railway & Depot Co., UP and SP),
+  Denver Union Station (39 45 12.88 N, 105 00 02.24 W; Denver Union Terminal Railway); Omaha and Kansas City union stations shared with the Milwaukee Road; Spokane, Pendleton,
+  Portland, Colfax, Tekoa shared with the October lines. Salt Lake City: the UP depot tracks at South Temple (Claude's estimate). Wells, Nev.: the KMZ piece end.
+- Not built here: Ogden - Oakland - San Francisco over the SP (Tables 1e, 2b: waiting for the SP track, Brendan 2 Dec 2026); Tables 1f / 2a (condensed; Table 3 has the trains);
+  the Washington and Camas Prairie tables built in October (5g - 5l, 56, 58, 60, 61, 62, 65; 74 Fort Lewis waits for wa_build).
+- Straight estimates left: St. Joseph, Mo. (1.6 mi from the end of the KMZ track at Elwood, Kan., to the town point); Table 37 Ucon - St. Anthony by Menan (29 mi straight, 21 printed:
+  the reading of a cramped table is in doubt).
+- Table 1, No. 111 at Grand Island: printed arr. 2.45, lve. 2.40 a.m.; entered 2.40 both (check_gtfs). Table 1 Denver - Cheyenne rows (up_t001c): miles from Table 6.
+- Page: view "The Union Pacific" (Mountain time); state tags Nebr., Kan., Colo., Wyo., Nev., Calif., Ariz. hidden. Station names: the three union stations named and owned 'Union'.
+- B&A: the B&O track into Camden Station drawn electrified (electrified.py; Brendan, 1 Dec 2026: "in the next refresh").

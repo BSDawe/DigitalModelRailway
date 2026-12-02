@@ -83,11 +83,13 @@ NAMED = {
     'CP_FREDERICTON': ('Union Station', 'Fredericton'),
     'CN_SAINT_JOHN': ('Union Station', 'Saint John'),                 # CN and CPR (Brendan, 22 Nov 2026)
     'S00': ('Carrall Street', 'Vancouver'),
+    # Union Pacific union stations (Brendan, 2 Dec 2026)
+    'UP_OGDEN_UT': ('Union Station', 'Ogden'), 'UP_DENVER_CO': ('Union Station', 'Denver'), 'UP_LOS_ANGELES_CA': ('Union Station', 'Los Angeles'),
 }
 BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall Street', 'Vancouver')}   # gid-less: the B.C. Electric     # B.C. Electric stations without ids on the page
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
-              'Dominion Atlantic': 'DAR', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
+              'Dominion Atlantic': 'DAR', 'Saratoga & Encampment Valley': 'SE&V', 'Laramie, North Park & Western': 'LNP&W', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
 ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P', 'panrr': 'Panama RR',   # Brendan, 30 Nov 2026 (was Milwaukee)
             'up': 'UP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
@@ -103,7 +105,7 @@ OWNER_NAME = {'CRI&P': 'Rock Island', 'CGW': 'Chicago Great Western', 'CSS&SB': 
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',
               'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}
-TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|Alaska|D\.\s?C)\.?$')
+TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|Alaska|D\.\s?C|N\.\s?Dak|S\.\s?Dak|Iowa|Mo|Utah|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz)\.?$')
 STREET = re.compile(r'\b(St\.|Street|Avenue|Ave\.|Road|Rd\.)$')
 import os as _os
 _KB = {}
@@ -133,9 +135,10 @@ def base(n): return tagless(n).split(' (')[0].strip()
 OWNER_FIX = {'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
-             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
+             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
-OWNER_DESC = {'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'MILW_DES_MOINES_IA': 'Des Moines Union Railway station (Milwaukee Road and Wabash jointly; Burlington and CGW tenants)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
+OWNER_DESC = {'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
+              'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'MILW_DES_MOINES_IA': 'Des Moines Union Railway station (Milwaukee Road and Wabash jointly; Burlington and CGW tenants)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',
               'CP_ST_PAUL': 'St. Paul Union Depot Company station (a joint terminal of nine railways)',
               'DH_TROY_N_Y': 'Troy Union Railroad station (New York Central 50%, Delaware & Hudson 25%, Boston & Maine 25%)',

@@ -1,0 +1,113 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"name": "Ogden: the Salt Lake City line to the Union Station tracks (a gap in the KMZ, 1.6 km along Wall Avenue)",
+"est": false
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-111.9846265,
+41.2068091
+],
+[
+-111.9822,
+41.214
+],
+[
+-111.9801503,
+41.2212528
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Kansas City: the Kansas Pacific line to Union Station over the Kansas City Terminal (Claude, estimated)",
+"est": true
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-94.5947689,
+39.1052587
+],
+[
+-94.59,
+39.0935
+],
+[
+-94.58572425,
+39.08571194
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Salt Lake City: the Ogden line at the UP depot to the Los Angeles & Salt Lake line south (a gap in the KMZ, 370 m)",
+"est": false
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-111.9053633,
+40.7719253
+],
+[
+-111.9052427,
+40.7686348
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "Los Angeles: the LA&SL to Union Passenger Terminal (opened 1939; not in the KMZ; 0.7 km, Claude)",
+"est": false
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-118.2282585,
+34.0526875
+],
+[
+-118.23525,
+34.05515
+]
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "St. Paul, Nebr.: the Loup City branch to the Grand Island line (a gap in the KMZ, 230 m)",
+"est": false
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-98.452554,
+41.208301
+],
+[
+-98.4546731,
+41.2065361
+]
+]
+}
+}
+]
+}

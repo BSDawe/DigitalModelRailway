@@ -11,7 +11,7 @@
 # Signs: * daily. f stops on signal. Signs printed without a time (x, u, n, y, psi, open square, solid square, crescent: conditional stops) are not stops here and are not
 # entered. a (Utahn at Valley, a11.32 p.m.): "stops to take paying passengers for North Platte or beyond" (kept). # at Julesburg (City of Denver): "stops to take paying
 # passengers for Denver" (entered at Julesburg).
-# AS PRINTED: No. 111 Grand Island arr. 2.45, lve. 2.40 a.m. (one is a misprint; entered as printed).
+# AS PRINTED: No. 111 Grand Island arr. 2.45, lve. 2.40 a.m. (one is a misprint): entered as arr. and lve. 2.40, so the times run forward.
 #train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" note="Streamliner City of Portland, No. 105."
 #train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" note="Streamliner City of Los Angeles, No. 103."
 #train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 101 (extra fare)."
@@ -45,7 +45,7 @@ mile,station,principal,prov,tz,No105,No103,No101,No27,No21,No23,No5,No53,No1,No1
 111,"Clarks, Nebr.",0,NE,C,,,,,,,,f9.33p,,,,,
 122,"Central City, Nebr.",0,NE,C,,,,,,f11.48a,,9.49p,,f1.20a,,lv 6.55p,
 132,"Chapman, Nebr.",0,NE,C,,,,,,,,,,,,f7.10p,
-144,"Grand Island, Nebr.",1,NE,C,ar 4.20a / lv 4.21a,ar 5.10a / lv 5.11a,ar 5.25a / lv 5.26a,ar 8.15a / lv 8.25a,ar 11.15a / lv 11.25a,ar 12.20p / lv 12.30p,ar 12.08p / lv 12.18p,ar 10.20p / lv 10.30p,ar 11.58p / lv 12.08a,ar 1.45a / lv 1.55a,ar 2.45a / lv 2.40a,ar 7.30p,
+144,"Grand Island, Nebr.",1,NE,C,ar 4.20a / lv 4.21a,ar 5.10a / lv 5.11a,ar 5.25a / lv 5.26a,ar 8.15a / lv 8.25a,ar 11.15a / lv 11.25a,ar 12.20p / lv 12.30p,ar 12.08p / lv 12.18p,ar 10.20p / lv 10.30p,ar 11.58p / lv 12.08a,ar 1.45a / lv 1.55a,ar 2.40a / lv 2.40a,ar 7.30p,
 152,"Alda, Nebr.",0,NE,C,,,,,,,,f10.41p,,,,,
 160,"Wood River, Nebr.",0,NE,C,,,,,,,,f10.51p,,,,,
 167,"Shelton, Nebr.",0,NE,C,,,,,,,,f11.01p,,,,,

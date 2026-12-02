@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 December 2026 (Version 290). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 December 2026 (Version 291). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -103,6 +103,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ccw_build` | ccw (Charles City Western) | – | ccw_build.py, timetables_ccw/ccw_t001.csv, traces/ccw/ccw.geojson |
 | `milw_build` | milwmw* (Milwaukee Road east of Washington, 82 lines) | gnmw_build, npmw_build, wa_build, sk_build, on_build (the shared stations) | milw_build.py, milw_lines.py, timetables_milw/*.csv, traces/milw/*.geojson, places/us/us_cities.csv |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
+| `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, places/us/us_cities.csv |
 | `pe_build` | pe* (Pacific Electric, 14 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
@@ -364,6 +365,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 291: the Union Pacific east of Washington, Omaha / Kansas City to Los Angeles and Pendleton, with branches (up_build.py); B&A into Camden electrified.
 - 290: the Pacific Electric rail lines, simulated from the Official Guide's Los Angeles departures (pe_build.py).
 - 289: the Panama Line, New York - Cristobal (Wednesdays; dates and times estimated).
 - 288: the Panama Railroad, Colon - Panama (pan_build.py; February 1946 table).
@@ -392,7 +394,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 265: Sources page (sources.html), the footer one line linking to it.
 - 264: WCF&N Waverly cars by Brendan's Waterloo wye.
 - 263: Cedar Falls cars half-hourly; search in the title card; zoom out to the continent, minor stations thinned; Milwaukee Spokane - Marengo on UP track; CPR Vancouver stub and BL Sapperton - New Westminster pared (track_fixes.py).
-- 262: Waterloo - Cedar Falls cars end at Waterloo Road and 14th Street (1948; Alexander Rapp).
 
 ## After each version
 

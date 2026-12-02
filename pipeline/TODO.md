@@ -2,13 +2,20 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 1 December 2026 (Version 290).
+Last updated 2 December 2026 (Version 291).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Southern Pacific Ogden - Oakland - San Francisco for the UP through trains (Tables 1e, 2b; Brendan, 2 Dec 2026): the SP KMZ (private repo traces/msrails/Southern_Pacific.kmz) lacks the
+  Benicia trace and Harriman improvements in California, which Brendan will provide. Points on file: San Francisco Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W; "for transcontinental
+  purposes"), Oakland (37 48 56.11 N, 122 17 50.72 W: Oakland 16th Street) and Oakland Pier (37 48 36.0 N, 122 19 33.6 W); Oakland - San Francisco by ferry, unless the SP table says buses.
+- [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
+  (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
+- [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
+- [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours; a Santa Fe colour when the Santa Fe comes in?
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
@@ -56,7 +63,7 @@ Last updated 1 December 2026 (Version 290).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- [ ] B&A into Camden Station (Brendan, 1 Dec 2026, "in the next refresh"): the B&O track the Baltimore & Annapolis interurban uses into Camden Station drawn as electrified (electrified.py STRETCHES). Later, with the B&O main line: the Howard Street Tunnel electrification.
+- [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] SCALING WORK, scheduled (Brendan, 26 Nov 2026: do 1 and 2 on the first build after Thursday 26 Nov, 9 p.m. his time, when his weekly usage resets), planning for
   timetables all the way to Panama (perhaps 4 - 6 times today's data):
   1. DONE (V229 list skip; V230 parts/on_build/ folder of groups, site data by group). Was: split parts/on_build.json (35 MB, 60 commits, repository history
@@ -343,6 +350,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 291 (2 Dec 2026)
+- The Union Pacific east of Washington built (up_build.py, 70 lines, Tables 1 - 92 of the May 1948 Guide, with the SE&V and the LNP&W).
+- B&A into Camden Station: the B&O track drawn electrified.
+
 ### Done in Version 290 (1 Dec 2026)
 - The Pacific Electric rail lines (Brendan: "transcribe, simulate"), from the Official Guide page of Los Angeles departures: Long Beach, San Pedro (and the Catalina boat
   train to Wilmington), Santa Ana, Newport - Balboa (its two rail trains), Venice Short Line, Hollywood - Beverly Hills, San Fernando Valley (to Van Nuys), Glendale - Burbank,
