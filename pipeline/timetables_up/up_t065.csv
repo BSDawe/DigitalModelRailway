@@ -1,0 +1,15 @@
+# Camas Prairie Railroad, Table 65 in the UP section, Lewiston and Stites (page 850; February 1, 1948). PACIFIC TIME. NOT BUILT YET. Nos. 324 / 323, daily. 323 read upward.
+#train col=No324 num=324 dir=down days="daily" kind=passenger note="No. 324, Lewiston - Orofino - Kamiah - Stites."
+#train col=No323 num=323 dir=up days="daily" kind=passenger note="No. 323, Stites - Kamiah - Orofino - Lewiston."
+mile,station,principal,prov,tz,No324,No323
+0,"Lewiston, Idaho",1,ID,P,lv 9.10a,ar 4.00p
+9,"North Lapwai, Idaho",0,ID,P,f9.32a,f3.40p
+10,"Spalding, Idaho",0,ID,P,9.35a,3.33p
+14,"Arrow, Idaho",1,ID,P,9.45a,3.25p
+27,"Lenore, Idaho",0,ID,P,10.13a,2.49p
+34,"Peck, Idaho",0,ID,P,10.29a,2.32p
+43,"Orofino, Idaho",1,ID,P,10.51a,2.12p
+51,"Greer, Idaho",0,ID,P,11.14a,1.47p
+65,"Kamiah, Idaho",1,ID,P,11.56a,1.06p
+73,"Kooskia, Idaho",0,ID,P,12.18p,12.45p
+76,"Stites, Idaho",1,ID,P,ar 12.30p,lv 12.34p

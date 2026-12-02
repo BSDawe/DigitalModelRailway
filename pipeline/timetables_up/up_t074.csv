@@ -1,0 +1,10 @@
+# Union Pacific, Table 74, Seattle, Tacoma and Fort Lewis (page 850; April 4, 1948). PACIFIC TIME. NOT BUILT YET. 422 / 423, daily except Sunday: Seattle - Tacoma - Lakeview (on the
+# way to Nisqually, 63) - Fort Lewis (4 from Nisqually over the NP). Lakeview and Fort Lewis miles: CLAUDE'S ESTIMATES (Lakeview not printed; Fort Lewis by Lakeview, not
+# Nisqually). 423 read upward. Table 75 (Portland - East Olympia - Tacoma - Seattle, 407 / 408 / 457 / 458) repeats Table 5's pool trains; its Olympia rows are busses: not entered.
+#train col=No422 num=422 dir=down days="ex Sun" kind=passenger note="No. 422, Seattle - Tacoma - Fort Lewis."
+#train col=No423 num=423 dir=up days="ex Sun" kind=passenger note="No. 423, Fort Lewis - Tacoma - Seattle."
+mile,station,principal,prov,tz,No422,No423
+0,"Seattle, Wash.",1,WA,P,lv 7.45a,ar 8.20p
+40,"Tacoma, Wash.",0,WA,P,9.25a,6.42p
+48,"Lakeview, Wash.",0,WA,P,9.46a,6.19p
+52,"Fort Lewis, Wash.",1,WA,P,ar 10.17a,lv 6.00p

@@ -1,0 +1,32 @@
+# Camas Prairie Railroad (NP / UP joint), Table 62 in the UP section, Riparia, Lewiston and Grangeville (page 849; February 1, 1948). PACIFIC TIME. Miles from Ayer (Riparia's
+# miles + 18; Ayer - Riparia over the UP, Table 57). NOT BUILT YET. "20-74-344" / "343-73-19": Nos. 344 / 343 daily, connecting with 20 / 19 (Portland lve. 9.20 p.m., Wallula 3.30
+# a.m.; Wallula 11.30 p.m., Portland arr. 7.30 a.m.; not entered). 343 read upward.
+#train col=No344 num=344 dir=down days="daily" kind=passenger note="No. 344, Ayer - Riparia - Lewiston - Grangeville."
+#train col=No343 num=343 dir=up days="daily" kind=passenger note="No. 343, Grangeville - Lewiston - Riparia - Ayer."
+mile,station,principal,prov,tz,No344,No343
+0,"Ayer, Wash.",1,WA,P,lv 5.30a,ar 9.10p
+18,"Riparia, Wash.",1,WA,P,ar 6.10a / lv 6.15a,ar 8.30p / lv 8.35p
+33,"Central Ferry, Wash.",0,WA,P,f6.39a,f7.53p
+42,"Penawawa, Wash.",0,WA,P,f6.55a,f7.39p
+47,"Swift, Wash.",0,WA,P,f7.03a,f7.31p
+54,"Almota, Wash.",0,WA,P,7.15a,7.18p
+61,"Wawawai, Wash.",0,WA,P,7.31a,7.06p
+62,"Crum, Wash.",0,WA,P,f7.33a,f7.04p
+66,"Truax, Wash.",0,WA,P,f7.40a,f6.58p
+73,"Indian, Wash.",0,WA,P,f7.53a,f6.47p
+80,"Moses, Wash.",0,WA,P,f8.05a,f6.37p
+84,"Wilma, Wash.",0,WA,P,f8.11a,f6.31p
+90,"Lewiston, Idaho",1,ID,P,ar 8.25a / lv 9.00a,ar 3.00p / lv 6.20p
+99,"North Lapwai, Idaho",0,ID,P,f9.18a,f2.37p
+100,"Spalding, Idaho",0,ID,P,9.20a,2.34p
+104,"Lapwai, Idaho",0,ID,P,9.26a,2.30p
+106,"Sweetwater, Idaho",0,ID,P,9.30a,2.25p
+110,"Jacques, Idaho",0,ID,P,f9.39a,f2.18p
+112,"Culdesac, Idaho",1,ID,P,9.44a,2.14p
+126,"Reubens, Idaho",0,ID,P,10.34a,1.30p
+130,"Craig Junction, Idaho",0,ID,P,f10.40a,f1.24p
+135,"Craigmont, Idaho",1,ID,P,10.51a,1.17p
+143,"Ferdinand, Idaho",0,ID,P,11.06a,1.02p
+151,"Cottonwood, Idaho",1,ID,P,11.21a,12.47p
+160,"Fenn, Idaho",0,ID,P,11.39a,12.27p
+167,"Grangeville, Idaho",1,ID,P,ar 11.58a,lv 12.08p

@@ -1,0 +1,10 @@
+# Union Pacific, Table 61, Wallula and Walla Walla (page 849; April 4, 1948). PACIFIC TIME. NOT BUILT YET. Nos. 63 / 64, daily, connecting with Table 56 / 58 trains at Wallula. The
+# diamond columns are busses, not entered. 64 read upward.
+#train col=No63 num=63 dir=down days="daily" kind=passenger note="No. 63, Wallula - Walla Walla."
+#train col=No64 num=64 dir=up days="daily" kind=passenger note="No. 64, Walla Walla - Wallula."
+mile,station,principal,prov,tz,No63,No64
+0,"Wallula, Wash.",1,WA,P,lv 4.20a,ar 10.50p
+15.2,"Touchet, Wash.",0,WA,P,4.50a,10.20p
+19.6,"Lowden, Wash.",0,WA,P,f5.00a,f10.10p
+24.2,"Whitman, Wash.",0,WA,P,f5.10a,f10.00p
+31.1,"Walla Walla, Wash.",1,WA,P,ar 5.30a,lv 9.45p

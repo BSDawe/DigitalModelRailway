@@ -1,0 +1,34 @@
+# Union Pacific, Table 78, Salt Lake City and Lynndyl (page 851; April 11, 1948). MOUNTAIN TIME. NOT BUILT YET. 305 / 306, daily, with a square sign (the page's explanation not
+# sent; on page 848 the square is local freight with caboose, hand baggage only): entered as mixed. 306 read upward.
+#train col=No305 num=305 dir=down days="daily" kind=mixed note="No. 305, Salt Lake City - Provo - Nephi - Lynndyl."
+#train col=No306 num=306 dir=up days="daily" kind=mixed note="No. 306, Lynndyl - Nephi - Provo - Salt Lake City."
+mile,station,principal,prov,tz,No305,No306
+0,"Salt Lake City, Utah",1,UT,M,lv 7.30a,ar 1.45p
+7.2,"Murray, Utah",0,UT,M,f8.10a,f1.00p
+12.6,"Sandy, Utah",0,UT,M,f8.25a,f12.30p
+17.1,"Draper, Utah",0,UT,M,9.05a,12.15p
+24.5,"Mount, Utah",0,UT,M,f9.25a,f11.40a
+29.0,"Cutler, Utah",0,UT,M,f9.35a,f11.25a
+30.5,"Lehi, Utah",0,UT,M,f9.50a,f11.15a
+33.5,"American Fork, Utah",0,UT,M,f10.25a,f11.05a
+36.5,"Pleasant Grove, Utah",0,UT,M,f10.50a,f10.50a
+42.6,"Geneva, Utah",0,UT,M,f11.00a,f10.25a
+47.3,"Provo, Utah",1,UT,M,1.00p,10.15a
+52.0,"Springville, Utah",0,UT,M,f1.10p,f9.00a
+55.6,"Spanish Fork, Utah",0,UT,M,1.20p,f8.47a
+58.4,"Benjamin, Utah",0,UT,M,f1.27p,f8.40a
+63.2,"Payson, Utah",0,UT,M,1.44p,f8.30a
+69.3,"Santaquin, Utah",0,UT,M,f1.57p,f8.11a
+72.0,"York, Utah",0,UT,M,f2.03p,f8.05a
+78.0,"Starr, Utah",0,UT,M,f2.15p,f7.50a
+81.6,"Mona, Utah",0,UT,M,f2.22p,f7.40a
+83.3,"Burriston, Utah",0,UT,M,f2.26p,f7.35a
+89.2,"Nephi, Utah",1,UT,M,3.00p,7.15a
+96.4,"Sharp, Utah",0,UT,M,f3.15p,f6.45a
+103.7,"Juab, Utah",0,UT,M,f3.30p,f6.20a
+110.7,"Mills, Utah",0,UT,M,f3.45p,f6.00a
+118.9,"Parley, Utah",0,UT,M,f4.11p,f5.40a
+121.0,"Soma, Utah",0,UT,M,f4.16p,f5.30a
+128.7,"Leamington, Utah",0,UT,M,f4.31p,f5.15a
+130.1,"Mack, Utah",0,UT,M,f4.36p,f5.10a
+134.1,"Lynndyl, Utah",1,UT,M,ar 4.45p,lv 5.00a

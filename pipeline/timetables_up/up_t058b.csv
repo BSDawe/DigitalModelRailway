@@ -1,0 +1,11 @@
+# Union Pacific, Table 58, Portland - Wallula and Yakima (page 849; April 4, 1948). PACIFIC TIME. NOT BUILT YET. "20-66-64" / "63-65-19": No. 64 Wallula - Yakima, No. 63 Yakima - Wallula,
+# daily, connecting with 20 / 66 / 19 / 65 at Wallula (and the Walla Walla trains of Table 61). The diamond columns are busses, not entered. Sunnyside is on a spur from Midvale
+# (66.2 - 69.1 - back to Midvale 66.2): the Sunnyside trips are in up_t058b.csv. 63 read upward.
+# Part b: Midvale - Sunnyside spur trips of Nos. 64 and 63 (Midvale lve. times taken from arr.).
+#train col=No64S num=64 dir=down days="daily" kind=passenger note="No. 64, Midvale - Sunnyside."
+#train col=No64R num=64 dir=up days="daily" kind=passenger note="No. 64, Sunnyside - Midvale."
+#train col=No63S num=63 dir=down days="daily" kind=passenger note="No. 63, Midvale - Sunnyside."
+#train col=No63R num=63 dir=up days="daily" kind=passenger note="No. 63, Sunnyside - Midvale."
+mile,station,principal,prov,tz,No64S,No64R,No63S,No63R
+0,"Midvale, Wash.",1,WA,P,lv 6.23a,ar 6.45a,lv 8.14p,ar 8.36p
+2.9,"Sunnyside, Wash.",1,WA,P,ar 6.33a,lv 6.35a,ar 8.24p,lv 8.27p

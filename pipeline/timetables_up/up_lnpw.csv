@@ -1,0 +1,13 @@
+# Laramie, North Park & Western Railroad (Union Pacific; General Offices, Union Pacific Building, Omaha) (Official Guide, May 1948, page 851; schedule of July 1, 1940). MOUNTAIN TIME.
+# NOT BUILT YET. Nos. 1 / 2, "Mixed or motor" (square): entered as mixed. No. 1 Monday, Wednesday and Friday (z); No. 2 Tuesday, Thursday and Saturday (x). 2 read upward.
+#train col=No1 num=1 dir=down days="Mon,Wed,Fri" kind=mixed note="No. 1 (mixed or motor), Laramie - Walden - Coalmont."
+#train col=No2 num=2 dir=up days="Tue,Thu,Sat" kind=mixed note="No. 2 (mixed or motor), Coalmont - Walden - Laramie."
+mile,station,principal,prov,tz,No1,No2
+0,"Laramie, Wyo.",1,WY,M,lv 8.00a,ar 2.05p
+18,"Millbrook, Wyo.",0,WY,M,9.00a,1.10p
+30,"Centennial, Wyo.",1,WY,M,9.50a,12.30p
+40,"Albany, Wyo.",0,WY,M,10.40a,11.40a
+55,"Fox Park, Wyo.",0,WY,M,12.10p,10.30a
+80,"Northgate, Colo.",0,CO,M,1.52p,7.45a
+92,"Walden, Colo.",1,CO,M,2.33p,7.15a
+111,"Coalmont, Colo.",1,CO,M,ar 3.43p,lv 6.00a

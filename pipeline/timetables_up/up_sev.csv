@@ -1,0 +1,16 @@
+# Saratoga & Encampment Valley Railroad (Union Pacific; General Offices, Union Pacific Building, Omaha) (Official Guide, May 1948, page 851; schedule of May 5, 1942). MOUNTAIN TIME.
+# NOT BUILT YET. Mixed 201 / 202, Tuesday, Thursday and Saturday (b). 202 read upward.
+#train col=No201 num=201 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed No. 201, Walcott - Saratoga - Encampment."
+#train col=No202 num=202 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 202, Encampment - Saratoga - Walcott."
+mile,station,principal,prov,tz,No201,No202
+0,"Walcott, Wyo.",1,WY,M,lv 11.15a,ar 10.30a
+7,"Meads, Wyo.",0,WY,M,f11.35a,f10.10a
+12,"Overland, Wyo.",0,WY,M,f11.55a,f9.53a
+21,"Fish Hatchery, Wyo.",0,WY,M,f12.20p,f9.28a
+24,"Saratoga, Wyo.",1,WY,M,12.45p,9.16a
+28,"Dahlstrom, Wyo.",0,WY,M,f1.00p,f9.00a
+30,"Davis, Wyo.",0,WY,M,f1.06p,f8.52a
+32,"Days, Wyo.",0,WY,M,f1.12p,f8.46a
+34,"Cow Creek, Wyo.",0,WY,M,f1.16p,f8.42a
+40,"Canyon, Wyo.",0,WY,M,f1.40p,f8.17a
+44,"Encampment, Wyo.",1,WY,M,ar 2.00p,lv 8.00a

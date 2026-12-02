@@ -1,0 +1,23 @@
+# Union Pacific, Table 64, Weiser and New Meadows (page 850; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Motor 557 / 558, daily except Sunday. Weiser: Union Station. Rebecca:
+# no stop shown. 558 read upward.
+#train col=No557 num=557 dir=down days="ex Sun" kind=motor note="Motor No. 557, Weiser - Council - New Meadows."
+#train col=No558 num=558 dir=up days="ex Sun" kind=motor note="Motor No. 558, New Meadows - Council - Weiser."
+mile,station,principal,prov,tz,No557,No558
+0,"Weiser, Idaho",1,ID,M,lv 10.00a,ar 5.30p
+6,"Rebecca, Idaho",0,ID,M,,
+12,"Presley, Idaho",0,ID,M,f10.25a,f5.05p
+19,"Concrete, Idaho",0,ID,M,f10.40a,f4.49p
+27,"Diamond, Idaho",0,ID,M,f11.00a,f4.32p
+32,"Midvale, Idaho",0,ID,M,11.12a,4.22p
+41,"Cambridge, Idaho",1,ID,M,11.36a,4.02p
+50,"Goodrich, Idaho",0,ID,M,11.59a,3.40p
+57,"Mesa, Idaho",0,ID,M,12.17p,f3.24p
+60,"Council, Idaho",1,ID,M,12.25p,3.15p
+62,"Hoover, Idaho",0,ID,M,f12.28p,f3.07p
+67,"Fruitvale, Idaho",0,ID,M,12.37p,2.55p
+69,"Starkey, Idaho",0,ID,M,f12.47p,f2.48p
+72,"Glendale, Idaho",0,ID,M,f12.53p,f2.42p
+80,"Woodland, Idaho",0,ID,M,f1.18p,f2.24p
+82,"Tamarack, Idaho",0,ID,M,1.23p,2.19p
+84,"Rubicon, Idaho",0,ID,M,f1.30p,f2.14p
+90,"New Meadows, Idaho",1,ID,M,ar 1.45p,lv 2.00p

@@ -1,0 +1,33 @@
+# Union Pacific, Tables 66 and 57, Spokane, Tekoa, Wallace (pages 849 - 850; April 4, 1948). PACIFIC TIME. NOT BUILT YET. Nos. 67 / 68 daily. Table 66 shows only Manito between
+# Spokane and Tekoa; the other Spokane - Tekoa stops are from Table 57. Lovell: state Claude's guess (Idaho). 68 read upward.
+#train col=No67 num=67 dir=down days="daily" kind=passenger note="No. 67, Spokane - Tekoa - Plummer - Harrison - Wallace."
+#train col=No68 num=68 dir=up days="daily" kind=passenger note="No. 68, Wallace - Harrison - Plummer - Tekoa - Spokane."
+mile,station,principal,prov,tz,No67,No68
+0,"Spokane, Wash.",1,WA,P,lv 8.10a,ar 7.05p
+3,"East Spokane, Wash.",0,WA,P,,
+7,"Dishman, Wash.",0,WA,P,8.25a,6.45p
+10,"Chester, Wash.",0,WA,P,f8.29a,f6.39p
+13,"Redlin, Wash.",0,WA,P,,
+16,"Mica, Wash.",0,WA,P,8.40a,f6.27p
+19,"Freeman, Wash.",0,WA,P,f8.45a,f6.21p
+22,"Manito, Wash.",1,WA,P,8.51a,f6.16p
+27,"Rockford, Wash.",0,WA,P,8.58a,6.05p
+34,"Fairfield, Wash.",0,WA,P,9.11a,5.53p
+42,"Latah, Wash.",0,WA,P,9.25a,5.38p
+49,"Tekoa, Wash.",1,WA,P,ar 9.45a / lv 9.50a,ar 5.20p / lv 5.25p
+56,"Lovell, Idaho",0,ID,P,f10.02a,f5.08p
+65,"Plummer, Idaho",1,ID,P,10.19a,4.48p
+72,"Chatcolet, Idaho",0,ID,P,10.33a,f4.28p
+75,"O'Gara, Idaho",0,ID,P,f10.41a,f4.20p
+80,"Harrison, Idaho",1,ID,P,10.52a,4.12p
+83,"Springston, Idaho",0,ID,P,10.59a,4.05p
+88,"Black Lake, Idaho",0,ID,P,11.07a,f3.57p
+91,"Medimont, Idaho",0,ID,P,11.14a,3.51p
+95,"Lane, Idaho",0,ID,P,11.21a,3.44p
+99,"Rose Lake, Idaho",0,ID,P,11.27a,3.37p
+101,"Dudley, Idaho",0,ID,P,11.34a,f3.32p
+107,"Cataldo, Idaho",0,ID,P,11.45a,f3.24p
+112,"Enaville, Idaho",0,ID,P,11.56a,3.17p
+119,"Kellogg-Wardner, Idaho",1,ID,P,12.12p,3.05p
+125,"Osburn, Idaho",0,ID,P,12.28p,f2.52p
+130,"Wallace, Idaho",1,ID,P,ar 12.45p,lv 2.45p

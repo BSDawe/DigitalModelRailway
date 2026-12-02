@@ -1,0 +1,12 @@
+# Union Pacific, Table 92, Cedar City Branch (page 851; April 11, 1948). MOUNTAIN TIME. NOT BUILT YET. Nos. 301 / 302, "Operates only during Summer season about June 1 to September 25"
+# (runs in July), daily at Lund / Cedar City; through from / to Salt Lake City (lve. 11.20 p.m. / arr. 4.30 a.m., daily except Saturday; not entered). Bus columns not entered.
+# Avon, Iron Springs, Halivah, Stock Yards: no stops shown. 302 read upward.
+#train col=No301 num=301 dir=down days="daily" kind=passenger note="No. 301 (summer season), Lund - Cedar City."
+#train col=No302 num=302 dir=up days="daily" kind=passenger note="No. 302 (summer season), Cedar City - Lund."
+mile,station,principal,prov,tz,No301,No302
+0,"Lund, Utah",1,UT,M,lv 4.30a,ar 11.30p
+9.4,"Avon, Utah",0,UT,M,,
+21.0,"Iron Springs, Utah",0,UT,M,,
+25.2,"Halivah, Utah",0,UT,M,,
+30.3,"Stock Yards, Utah",0,UT,M,,
+32.5,"Cedar City, Utah",1,UT,M,ar 6.00a,lv 10.15p

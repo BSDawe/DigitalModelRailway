@@ -1,0 +1,24 @@
+# Union Pacific, Tables 57 and 67, Ayer - Riparia - Colfax - Pullman - Moscow (pages 849 - 850; April 4, 1948). PACIFIC TIME. Miles from Ayer (Table 57's miles less 81; Table 67's
+# Colfax - Moscow miles added). NOT BUILT YET. Nos. 62 / 61 daily. No passenger trains Pendleton - Walla Walla - Bolles - Alto, Relief - Starbuck - Tucannon, Colfax - Garfield - Tekoa
+# (bus). 66 / 20 / 65 / 19: see Table 56. 67 / 68 Spokane - Tekoa: see up_t066.csv. Table 67's diamond columns are busses, not entered. 61 read upward.
+#train col=No62 num=62 dir=down days="daily" kind=passenger note="No. 62, Ayer - Riparia - Colfax - Pullman - Moscow."
+#train col=No61 num=61 dir=up days="daily" kind=passenger note="No. 61, Moscow - Pullman - Colfax - Riparia - Ayer."
+mile,station,principal,prov,tz,No62,No61
+0,"Ayer, Wash.",1,WA,P,lv 5.45a,ar 9.30p
+13,"Tucannon, Wash.",0,WA,P,6.12a,9.01p
+18,"Riparia, Wash.",1,WA,P,6.22a,8.50p
+23,"Canyon, Wash.",0,WA,P,f6.31a,f8.36p
+31,"Hay, Wash.",0,WA,P,f6.45a,f8.21p
+42,"La Crosse, Wash.",1,WA,P,7.06a,7.57p
+52,"Winona, Wash.",0,WA,P,7.20a,7.40p
+58,"Endicott, Wash.",0,WA,P,7.29a,7.29p
+65,"Thera, Wash.",0,WA,P,f7.39a,f7.16p
+69,"Diamond, Wash.",0,WA,P,f7.45a,f7.09p
+73,"Mockonema, Wash.",0,WA,P,f7.51a,f7.02p
+78,"Colfax, Wash.",1,WA,P,ar 8.05a / lv 8.10a,ar 6.45p / lv 6.50p
+82,"Risbeck, Wash.",0,WA,P,f8.22a,f6.36p
+86,"Parvin, Wash.",0,WA,P,f8.29a,f6.29p
+88,"Shawnee, Wash.",0,WA,P,f8.33a,f6.25p
+91,"Albion, Wash.",0,WA,P,8.40a,6.18p
+97,"Pullman, Wash.",1,WA,P,8.58a,6.05p
+106,"Moscow, Idaho",1,ID,P,ar 9.15a,lv 5.45p
