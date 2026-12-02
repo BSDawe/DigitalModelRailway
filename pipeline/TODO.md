@@ -13,6 +13,7 @@ Last updated 2 December 2026 (Version 293).
 - [ ] Southern Pacific Ogden - Oakland - San Francisco for the UP through trains (Tables 1e, 2b; Brendan, 2 Dec 2026): the SP KMZ (private repo traces/msrails/Southern_Pacific.kmz) lacks the
   Benicia trace and Harriman improvements in California, which Brendan will provide. Points on file: San Francisco Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W; "for transcontinental
   purposes"), Oakland (37 48 56.11 N, 122 17 50.72 W: Oakland 16th Street) and Oakland Pier (37 48 36.0 N, 122 19 33.6 W); Oakland - San Francisco by ferry, unless the SP table says buses.
+  Received (2 Dec 2026): Brendan's Martinez - Benicia bridge trace (1930), traces/sp/benicia_bridge.geojson; both ends meet the SP KMZ track (14 m and 5 m). Still to come: other Harriman improvements (Lucin Cutoff etc.).
 - [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
