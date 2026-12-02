@@ -1,0 +1,7 @@
+# Union Pacific, Table 2 (Official Guide, May 1948; March 1948; page 835): Denver - Julesburg, Nos. 54 Columbine and 112 City of Denver (on in up_t002d.csv). MOUNTAIN TIME.
+# Miles from Denver (Julesburg 197). NOT BUILT YET.
+#train col=No54 num=54 dir=down days="daily" kind=passenger name="Columbine" to="Omaha" note="Columbine, No. 54: carries only a coach for passengers."
+#train col=No112 num=112 dir=down days="daily" kind=passenger name="City of Denver" to="Omaha" note="Streamliner City of Denver, No. 112. All coach seats reserved."
+mile,station,principal,prov,tz,No54,No112
+0,"Denver, Colo.",1,CO,M,lv 4.30p,lv 5.00p
+197,"Julesburg, Colo.",1,CO,M,ar 9.15p,ar 7.44p

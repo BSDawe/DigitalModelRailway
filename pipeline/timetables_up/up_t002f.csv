@@ -1,0 +1,14 @@
+# Union Pacific, Table 2 (Official Guide, May 1948; March 1948; page 835): Cheyenne - Greeley - La Salle - Denver. MOUNTAIN TIME. NOT BUILT YET.
+# Greeley 6.10 - Denver 7.45 a.m. is printed under Nos. 24, 22 and 38 Pony Express (cancelled-square sign at Cheyenne: "Runs via Borie Cut-off"): one train, No. 38 from
+# Laramie by the Borie cut-off (up_t002c.csv): entered as No38 (Greeley, Denver). No. 18 Portland Rose likewise (Greeley 6.39, Denver 8.10 a.m.).
+# Cheyenne *8.00 a.m. (Greeley 9.18, La Salle 9.30, Denver 10.45 a.m.), printed under No. 6, and Cheyenne *5.30 p.m. (Greeley 6.29, Denver 7.40 p.m.), under No. 28:
+# connecting trains (numbers not printed); entered without numbers.
+#train col=No38 num=38 dir=down days="daily" kind=passenger name="Pony Express" from="Los Angeles" note="Pony Express, No. 38, by the Borie cut-off to Denver."
+#train col=No18 num=18 dir=down days="daily" kind=passenger name="Portland Rose" from="Portland" note="Portland Rose, No. 18, by the Borie cut-off to Denver."
+#train col=C6 num="" dir=down days="daily" kind=passenger note="Cheyenne - Denver, connecting from No. 6 (printed in its column)."
+#train col=C28 num="" dir=down days="daily" kind=passenger note="Cheyenne - Denver, connecting from No. 28 San Francisco Overland (printed in its column)."
+mile,station,principal,prov,tz,No38,No18,C6,C28
+0,"Cheyenne, Wyo.",1,WY,M,,,lv 8.00a,lv 5.30p
+54,"Greeley, Colo.",1,CO,M,6.10a,6.39a,9.18a,6.29p
+59,"La Salle, Colo.",0,CO,M,,,9.30a,
+106,"Denver, Colo.",1,CO,M,ar 7.45a,ar 8.10a,ar 10.45a,ar 7.40p

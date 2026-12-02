@@ -1,0 +1,84 @@
+# Union Pacific, Table 2, Main Line - California, Salt Lake City, Ogden and Denver to Omaha, continued (Official Guide, May 1948; table of March 1948; Brendan's images of
+# page 835, 1 Dec 2026). Part d: Cheyenne - Omaha. MOUNTAIN TIME to North Platte (arr.), CENTRAL TIME from North Platte (lve.). Miles from Los Angeles. NOT BUILT YET.
+# Columns: 24 Gold Coast, 6, 22 Pacific, 28 San Francisco Overland, 4-14 Utahn (No. 4 to Cheyenne, through coach and sleeping car on in No. 14: entered as No14),
+# 104 City of Los Angeles, 102 City of San Francisco, 2 Los Angeles Limited, 106 City of Portland, 54 Columbine (from Denver, up_t002e.csv), 112 City of Denver (from Denver),
+# 354-94 North Platte Valley Exp. ("Operates via North Platte Cut-off from Cheyenne; see Table 15": entered as two pieces, No354 Cheyenne - Egbert and No94 O'Fallons - North
+# Platte), 548 Motor (Grand Island - Central City). Nos. 38 Pony Express and 18 Portland Rose run to Denver (up_t002f.csv).
+# Signs: * daily; f on signal; # (Columbine) stops to let off paying passengers from Colorado: kept as a stop. Signs without a time not entered: o, t, u, v, y, z, psi, crescent.
+# Not entered: the C.&N.W. Omaha - Council Bluffs - Chicago and Omaha - St. Paul - Minneapolis rows and the Wabash Omaha - St. Louis rows.
+#train col=No24 num=24 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 24."
+#train col=No6 num=6 dir=down days="daily" kind=passenger note="No. 6."
+#train col=No22 num=22 dir=down days="daily" kind=passenger name="Pacific" note="Pacific, No. 22."
+#train col=No28 num=28 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 28."
+#train col=No14 num=14 dir=down days="daily" kind=passenger name="Utahn" from="Los Angeles" note="Utahn, No. 14."
+#train col=No104 num=104 dir=down days="daily" kind=passenger name="City of Los Angeles" note="City of Los Angeles, No. 104."
+#train col=No102 num=102 dir=down days="daily" kind=passenger name="City of San Francisco" note="City of San Francisco, No. 102."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 2."
+#train col=No106 num=106 dir=down days="daily" kind=passenger name="City of Portland" note="City of Portland, No. 106."
+#train col=No54 num=54 dir=down days="daily" kind=passenger name="Columbine" from="Denver" note="Columbine, No. 54."
+#train col=No112 num=112 dir=down days="daily" kind=passenger name="City of Denver" from="Denver" note="City of Denver, No. 112."
+#train col=No354 num=354 dir=down days="daily" kind=passenger name="North Platte Valley Express" to="North Platte" note="North Platte Valley Express, No. 354."
+#train col=No94 num=94 dir=down days="daily" kind=passenger name="North Platte Valley Express" from="Cheyenne" note="North Platte Valley Express, No. 94."
+#train col=No548 num=548 dir=down days="daily" kind=motor note="No. 548."
+mile,station,principal,prov,tz,No24,No6,No22,No28,No14,No104,No102,No2,No106,No54,No112,No354,No94,No548
+1303,"Cheyenne, Wyo.",1,WY,M,ar 7.00a / lv 7.30a,ar 7.05a / lv 7.25a,ar 7.30a / lv 7.55a,ar 5.10p / lv 5.25p,lv 5.35p,ar 6.20p / lv 6.30p,ar 6.30p / lv 6.40p,ar 6.15p / lv 6.45p,ar 7.25p / lv 7.35p,,,lv 8.15a,,
+1323,"Hillsdale, Wyo.",0,WY,M,,,,,,,,,,,,8.45a,,
+1330,"Burns, Wyo.",0,WY,M,,,,,,,,,,,,9.00a,,
+1335,"Egbert, Wyo.",0,WY,M,,,,,f6.13p,,,,,,,9.15a,,
+1346,"Pine Bluffs, Wyo.",0,WY,M,,,,,6.28p,,,,,,,,,
+1356,"Bushnell, Nebr.",0,NE,M,,,,,6.41p,,,,,,,,,
+1368,"Kimball, Nebr.",0,NE,M,f8.43a,,f9.08a,,6.57p,,,,,,,,,
+1377,"Dix, Nebr.",0,NE,M,,,,,7.12p,,,,,,,,,
+1386,"Potter, Nebr.",0,NE,M,,,,,7.25p,,,,,,,,,
+1397,"Brownson, Nebr.",0,NE,M,,,,,,,,,,,,,,
+1405,"Sidney, Nebr.",1,NE,M,9.35a,9.20a,10.00a,7.10p,8.15p,7.57p,8.02p,8.32p,8.58p,,,,,
+1416,"Sunol, Nebr.",0,NE,M,,,,,8.35p,,,,,,,,,
+1423,"Lodge Pole, Nebr.",0,NE,M,f9.52a,,,,8.47p,,,,,,,,,
+1432,"Chappell, Nebr.",0,NE,M,f10.02a,,,,9.01p,,,,,,,,,
+1447,"Julesburg, Colo.",1,CO,M,f10.19a,,f10.41a,,f9.25p,,,,,lv 9.20p,lv 7.44p,,,
+1459,"Big Springs, Nebr.",0,NE,M,f10.32a,,,,,,,,,9.36p,,,,
+1469,"Brule, Nebr.",0,NE,M,f10.42a,,,,,,,,,9.48p,,,,
+1478,"Ogallala, Nebr.",0,NE,M,f10.53a,,,,f10.06p,,,,,10.00p,,,,
+1485,"Roscoe, Nebr.",0,NE,M,,,,,,,,,,10.10p,,,,
+1497,"Paxton, Nebr.",0,NE,M,f11.14a,,,,,,,,,10.25p,,,,
+1509,"Sutherland, Nebr.",0,NE,M,f11.29a,,,,,,,,,10.37p,,,,
+1512,"O'Fallons, Nebr.",0,NE,M,,,,,,,,,,,,,lv 7.05p,
+1516,"Hershey, Nebr.",0,NE,M,,,,,,,,,,,,,f7.10p,
+1522,"Birdwood, Nebr.",0,NE,M,,,,,,,,,,,,,,
+1529,"North Platte, Nebr.",1,NE,M/C,ar 11.59a / lv 1.10p,ar 11.20a / lv 12.30p,ar 12.15p / lv 1.25p,ar 9.02p / lv 10.12p,ar 11.15p / lv 12.30a,ar 9.37p / lv 10.40p,ar 9.45p / lv 10.48p,ar 10.25p / lv 11.40p,ar 10.35p / lv 11.38p,ar 11.10p / lv 12.35a,ar 8.47p / lv 9.50p,,ar 7.35p,
+1542,"Maxwell, Nebr.",0,NE,C,,,,,,,,,,f12.52a,,,,
+1551,"Brady Island, Nebr.",0,NE,C,,,,,,,,,,f1.01a,,,,
+1564,"Gothenburg, Nebr.",0,NE,C,f1.52p,,,,f1.12a,,,,,1.17a,,,,
+1570,"Willow Island, Nebr.",0,NE,C,,,,,,,,,,1.23a,,,,
+1574,"Cozad, Nebr.",0,NE,C,f2.09p,,,,f1.27a,,,,,1.32a,,,,
+1580,"Darr, Nebr.",0,NE,C,,,,,,,,,,1.38a,,,,
+1588,"Lexington, Nebr.",0,NE,C,f2.28p,,,,f1.45a,,,,,1.50a,,,,
+1599,"Overton, Nebr.",0,NE,C,,,,,,,,,,f2.03a,,,,
+1608,"Elm Creek, Nebr.",0,NE,C,,,,,,,,,,f2.13a,,,,
+1614,"Odessa, Nebr.",0,NE,C,,,,,,,,,,2.19a,,,,
+1624,"Kearney, Nebr.",1,NE,C,3.10p,2.01p,3.22p,,2.25a,,,,,2.33a,10.59p,,,
+1628,"Buda, Nebr.",0,NE,C,,,,,,,,,,2.41a,,,,
+1637,"Gibbon, Nebr.",0,NE,C,,,,,,,,,,f2.49a,,,,
+1643,"Shelton, Nebr.",0,NE,C,,,,,,,,,,f2.57a,,,,
+1650,"Wood River, Nebr.",0,NE,C,,,,,,,,,,f3.05a,,,,
+1658,"Alda, Nebr.",0,NE,C,,,,,,,,,,3.15a,,,,
+1666,"Grand Island, Nebr.",1,NE,C,ar 4.10p / lv 4.20p,ar 2.50p / lv 3.00p,ar 4.22p / lv 4.32p,ar 12.17a / lv 12.27a,ar 3.15a / lv 3.25a,ar 12.32a / lv 12.33a,ar 12.35a / lv 12.36a,ar 1.53a / lv 2.03a,ar 1.22a / lv 1.23a,ar 3.30a / lv 3.40a,ar 11.33p / lv 11.34p,,,lv 6.00a
+1678,"Chapman, Nebr.",0,NE,C,,,,,,,,,,3.52a,,,,f6.18a
+1688,"Central City, Nebr.",0,NE,C,f4.46p,,,,f3.52a,,,,,4.05a,,,,ar 6.40a
+1699,"Clarks, Nebr.",0,NE,C,,,,,,,,,,f4.16a,,,,
+1705,"Havens, Nebr.",0,NE,C,,,,,,,,,,4.21a,,,,
+1710,"Silver Creek, Nebr.",0,NE,C,,,,,,,,,,f4.28a,,,,
+1721,"Duncan, Nebr.",0,NE,C,,,,,,,,,,f4.38a,,,,
+1728,"Columbus, Nebr.",1,NE,C,5.29p,4.05p,f5.41p,,4.37a,,,,,4.58a,12.23a,,,
+1736,"Richland, Nebr.",0,NE,C,,,,,,,,,,f5.06a,,,,
+1744,"Schuyler, Nebr.",0,NE,C,5.49p,,,,f4.57a,,,,,5.16a,,,,
+1751,"Rogers, Nebr.",0,NE,C,,,,,,,,,,f5.24a,,,,
+1758,"North Bend, Nebr.",0,NE,C,,,,,,,,,,f5.33a,,,,
+1766,"Ames, Nebr.",0,NE,C,,,,,,,,,,f5.41a,,,,
+1773,"Fremont, Nebr.",1,NE,C,6.29p,4.49p,f6.43p,,5.32a,,,,,5.52a,,,,
+1778,"Mercer, Nebr.",0,NE,C,,,,,,,,,,5.58a,,,,
+1785,"Valley, Nebr.",0,NE,C,,,,,,,,,,f6.07a,,,,
+1788,"Waterloo, Nebr.",0,NE,C,,,,,,,,,,f6.12a,,,,
+1791,"Elkhorn, Nebr.",0,NE,C,,,,,,,,,,f6.16a,,,,
+1796,"Lane, Nebr.",0,NE,C,,,,,,,,,,6.21a,,,,
+1811,"Omaha, Nebr.",1,NE,C,ar 7.30p,ar 5.40p,ar 7.50p,ar 3.05a,ar 6.30a,ar 2.40a,ar 2.50a,ar 4.35a,ar 3.25a,ar 6.50a,ar 1.35a,,,
