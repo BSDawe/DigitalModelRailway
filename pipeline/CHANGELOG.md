@@ -3774,3 +3774,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 
 - Portland: the station all the Portland trains share (PORTLAND_UNION_STATION) is named Union Station, Portland, owned 'Union': the Portland Terminal Railroad, a joint
   terminal company (Brendan, 2 Dec 2026); it was labelled "Portland (SP&S)" (station_names.py NAMED, OWNER_FIX, OWNER_DESC). No change to position or track.
+
+## Version 293 (2 Dec 2026)
+
+- UP No. 105 (City of Portland) stood 24 hours at Huntington, Ore. (Brendan's screenshot, 2 Dec 2026: two No. 105s on the line). Table 5 prints arr. 12.20 a.m. Mountain time,
+  lve. 11.30 p.m. Pacific time; ab_lines.trips_of counted the departure a day after the arrival. Fixed in up_lines.py (a wrapper: a stand or run of more than 20 hours on a UP
+  line is taken back a day, with every later time); ab_lines.py itself is unchanged so the other steps are not re-run. Checked: no other train on the map has such a stand.
+  Now arr. 11.20 p.m., lve. 11.30 p.m. Pacific.

@@ -150,3 +150,21 @@ _G0 = ab_lines.EXT_GID.get
 class _G(dict):
     def get(self, k, d=None): return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)
 ab_lines.EXT_GID = _G()
+# ---------------------------------------------------------------- a zone change at midnight
+# UP No. 105 at Huntington, Ore.: arr. 12.20 a.m. Mountain time, lve. 11.30 p.m. Pacific time. ab_lines.trips_of counts the departure a day after the arrival, so the
+# train would stand there 24 hours (Brendan's screenshot, 2 Dec 2026). Here a stand or run of more than 20 hours is taken back a day, with every later time.
+_trips_of = ab_lines.trips_of
+def _trips_fixed(spec, *a, **k):
+    out = _trips_of(spec, *a, **k)
+    if spec.get('rail') != 'upmw': return out
+    for t in out:
+        s = t['stops']; prev = None
+        for j, st in enumerate(s):
+            for f in (1, 2):
+                if prev is not None and st[f] - prev > 20 * 3600:
+                    for q in s[j:]:
+                        for g in (1, 2):
+                            if q is not st or g >= f: q[g] -= 86400
+                prev = st[f]
+    return out
+ab_lines.trips_of = _trips_fixed
