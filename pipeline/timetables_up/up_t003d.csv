@@ -1,0 +1,82 @@
+# Union Pacific, Table 3 continued (Official Guide, May 1948; April 11, 1948; Brendan's images of page 837, 1 Dec 2026): Leith - Las Vegas - Barstow - San Bernardino -
+# Los Angeles. PACIFIC TIME. Miles from Salt Lake City. NOT BUILT YET. Continues up_t003a / b. Barstow - Daggett - San Bernardino (Cajon Pass) is Santa Fe track (UP trackage
+# rights), San Bernardino - Riverside - East Los Angeles UP. Not entered: the bus rows from East Los Angeles (Pasadena, Glendale, Anaheim, Long Beach, San Pedro). Signs without
+# times not entered (crescent, diamonds: stops for / from Salt Lake City or beyond, dot-circle). # (No. 103 Riverside) "stops only to let off passengers from Omaha or beyond",
+# d (No. 104 Riverside) "stops to take on passengers for scheduled stops in Colorado": kept as stops.
+# Part d: eastbound, read upward, Los Angeles - Leith (Nos. 4, 2, 104, 38-22 as No38). Miles from Los Angeles (+355 = 1140 - miles from Salt Lake City).
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Utahn" from="Los Angeles" to="Salt Lake City" note="Utahn, No. 4."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Los Angeles Limited" from="Los Angeles" to="Salt Lake City" note="Los Angeles Limited, No. 2."
+#train col=No104 num=104 dir=down days="daily" kind=passenger name="City of Los Angeles" from="Los Angeles" to="Salt Lake City" note="City of Los Angeles, No. 104."
+#train col=No38 num=38 dir=down days="daily" kind=passenger name="Pony Express" from="Los Angeles" to="Salt Lake City" note="Pony Express, No. 38."
+mile,station,principal,prov,tz,No4,No2,No104,No38
+355,"Los Angeles, Calif.",1,CA,P,lv 9.30a,lv 12.01p,lv 5.00p,lv 6.00p
+362,"East Los Angeles, Calif.",1,CA,P,9.55a,12.25p,5.20p,6.25p
+365,"Montebello, Calif.",0,CA,P,,,,
+367,"Pico, Calif.",0,CA,P,,,,
+373,"Hillgrove, Calif.",0,CA,P,,,,
+376,"Rowland, Calif.",0,CA,P,,,,
+381,"Walnut, Calif.",0,CA,P,,,,
+388,"Pomona, Calif.",1,CA,P,,,,7.00p
+394,"Ontario, Calif.",0,CA,P,,,,7.10p
+399,"Collins, Calif.",0,CA,P,,,,
+402,"Mira Loma, Calif.",0,CA,P,,,,
+406,"Pedley, Calif.",0,CA,P,,,,
+411,"Magnolia Ave., Calif.",0,CA,P,,,,
+414,"Riverside, Calif.",1,CA,P,11.00a,1.30p,d6.12p,7.40p
+417,"Highgrove, Calif.",0,CA,P,,,,
+421,"Colton, Calif.",0,CA,P,,,,7.55p
+424,"San Bernardino, Calif.",1,CA,P,ar 11.20a / lv 11.25a,ar 1.50p / lv 1.55p,ar 6.33p / lv 6.38p,ar 8.05p / lv 8.15p
+434,"Devore, Calif.",0,CA,P,,,,
+439,"Keenbrook, Calif.",0,CA,P,,,,
+443,"Cajon, Calif.",0,CA,P,,,,
+450,"Summit, Calif.",0,CA,P,,,,
+461,"Hesperia, Calif.",0,CA,P,,,,
+469,"Victorville, Calif.",1,CA,P,,,,9.46p
+474,"Oro Grande, Calif.",0,CA,P,,,,
+484,"Helendale, Calif.",0,CA,P,,,,
+494,"Hodge, Calif.",0,CA,P,,,,
+506,"Barstow, Calif.",1,CA,P,1.33p,3.58p,,10.35p
+515,"Daggett, Calif.",0,CA,P,,,,
+519,"Yermo, Calif.",1,CA,P,2.00p,4.25p,,11.10p
+525,"Toomey, Calif.",0,CA,P,,,,
+530,"Harvard, Calif.",0,CA,P,,,,
+534,"Manix, Calif.",0,CA,P,,,,
+539,"Field, Calif.",0,CA,P,,,,
+544,"Dunn, Calif.",0,CA,P,,,,
+548,"Afton, Calif.",0,CA,P,,,,
+553,"Basin, Calif.",0,CA,P,,,,
+561,"Crucero, Calif.",0,CA,P,,,,
+568,"Balch, Calif.",0,CA,P,,,,
+574,"Sands, Calif.",0,CA,P,,,,
+578,"Glasgow, Calif.",0,CA,P,,,,
+582,"Kerens, Calif.",0,CA,P,,,,
+587,"Flynn, Calif.",0,CA,P,,,,
+592,"Kelso, Calif.",1,CA,P,3.20p,,,12.40a
+595,"Hayden, Calif.",0,CA,P,,,,
+600,"Dawes, Calif.",0,CA,P,,,,
+606,"Chase, Calif.",0,CA,P,,,,
+610,"Cima, Calif.",0,CA,P,,,,f1.28a
+614,"Joshua, Calif.",0,CA,P,,,,
+619,"Brant, Calif.",0,CA,P,,,,
+623,"Ivanpah, Calif.",0,CA,P,,,,f1.48a
+628,"Moore, Nev.",0,NV,P,,,,
+634,"Nipton, Nev.",0,NV,P,,,,2.05a
+639,"Desert, Nev.",0,NV,P,,,,
+643,"Calada, Nev.",0,NV,P,,,,
+657,"Jean, Nev.",0,NV,P,,,,2.37a
+666,"Erie, Nev.",0,NV,P,,,,
+671,"Sloan, Nev.",0,NV,P,,,,f3.07a
+679,"Arden, Nev.",0,NV,P,,,,f3.18a
+690,"Las Vegas, Nev.",1,NV,P,ar 5.30p / lv 5.45p,ar 7.50p / lv 8.05p,ar 11.45p / lv 11.55p,ar 3.45a / lv 4.05a
+695,"Wann, Nev.",0,NV,P,,,,
+703,"Dike, Nev.",0,NV,P,,,,
+708,"Apex, Nev.",0,NV,P,,,,
+714,"Garnet, Nev.",0,NV,P,,,,
+719,"Dry Lake, Nev.",0,NV,P,,,,
+725,"Crystal, Nev.",0,NV,P,,,,
+734,"Byron, Nev.",0,NV,P,,,,
+739,"Moapa, Nev.",1,NV,P,,,,5.05a
+754,"Rox, Nev.",0,NV,P,,,,f5.22a
+765,"Galt, Nev.",0,NV,P,,,,
+775,"Carp, Nev.",0,NV,P,,,,f5.58a
+785,"Leith, Nev.",1,NV,P,,,,

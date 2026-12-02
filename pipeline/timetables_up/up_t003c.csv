@@ -1,0 +1,82 @@
+# Union Pacific, Table 3 continued (Official Guide, May 1948; April 11, 1948; Brendan's images of page 837, 1 Dec 2026): Leith - Las Vegas - Barstow - San Bernardino -
+# Los Angeles. PACIFIC TIME. Miles from Salt Lake City. NOT BUILT YET. Continues up_t003a / b. Barstow - Daggett - San Bernardino (Cajon Pass) is Santa Fe track (UP trackage
+# rights), San Bernardino - Riverside - East Los Angeles UP. Not entered: the bus rows from East Los Angeles (Pasadena, Glendale, Anaheim, Long Beach, San Pedro). Signs without
+# times not entered (crescent, diamonds: stops for / from Salt Lake City or beyond, dot-circle). # (No. 103 Riverside) "stops only to let off passengers from Omaha or beyond",
+# d (No. 104 Riverside) "stops to take on passengers for scheduled stops in Colorado": kept as stops.
+# Part c: westbound, Leith - Los Angeles (Nos. 21-37 as No21, 3, 1, 103).
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" from="Salt Lake City" to="Los Angeles" note="Pacific, No. 21."
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Utahn" from="Salt Lake City" to="Los Angeles" note="Utahn, No. 3."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" from="Salt Lake City" to="Los Angeles" note="Los Angeles Limited, No. 1."
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" from="Salt Lake City" to="Los Angeles" note="City of Los Angeles, No. 103."
+mile,station,principal,prov,tz,No21,No3,No1,No103
+355,"Leith, Nev.",1,NV,P,,,,
+365,"Carp, Nev.",0,NV,P,,,,
+375,"Galt, Nev.",0,NV,P,,,,
+386,"Rox, Nev.",0,NV,P,,,,
+401,"Moapa, Nev.",1,NV,P,7.15p,,,
+406,"Byron, Nev.",0,NV,P,,,,
+415,"Crystal, Nev.",0,NV,P,,,,
+421,"Dry Lake, Nev.",0,NV,P,,,,
+426,"Garnet, Nev.",0,NV,P,,,,
+432,"Apex, Nev.",0,NV,P,,,,
+437,"Dike, Nev.",0,NV,P,,,,
+445,"Wann, Nev.",0,NV,P,,,,
+450,"Las Vegas, Nev.",1,NV,P,ar 8.25p / lv 8.45p,ar 7.55a / lv 8.10a,ar 2.05a / lv 2.15a,ar 2.15a / lv 2.25a
+461,"Arden, Nev.",0,NV,P,f9.07p,,,
+469,"Sloan, Nev.",0,NV,P,f9.19p,,,
+474,"Erie, Nev.",0,NV,P,,,,
+483,"Jean, Nev.",0,NV,P,,,,
+497,"Calada, Nev.",0,NV,P,,,,
+501,"Desert, Nev.",0,NV,P,,,,
+506,"Nipton, Nev.",0,NV,P,,,,
+512,"Moore, Nev.",0,NV,P,,,,
+517,"Ivanpah, Calif.",0,CA,P,f10.19p,,,
+521,"Brant, Calif.",0,CA,P,,,,
+526,"Joshua, Calif.",0,CA,P,,,,
+530,"Cima, Calif.",0,CA,P,f10.45p,,,
+534,"Chase, Calif.",0,CA,P,,,,
+540,"Dawes, Calif.",0,CA,P,,,,
+545,"Hayden, Calif.",0,CA,P,,,,
+548,"Kelso, Calif.",1,CA,P,11.30p,,,
+553,"Flynn, Calif.",0,CA,P,,,,
+558,"Kerens, Calif.",0,CA,P,,,,
+562,"Glasgow, Calif.",0,CA,P,,,,
+566,"Sands, Calif.",0,CA,P,,,,
+572,"Balch, Calif.",0,CA,P,,,,
+579,"Crucero, Calif.",0,CA,P,,,,
+587,"Basin, Calif.",0,CA,P,,,,
+592,"Afton, Calif.",0,CA,P,,,,
+596,"Dunn, Calif.",0,CA,P,,,,
+601,"Field, Calif.",0,CA,P,,,,
+606,"Manix, Calif.",0,CA,P,,,,
+610,"Harvard, Calif.",0,CA,P,,,,
+615,"Toomey, Calif.",0,CA,P,,,,
+621,"Yermo, Calif.",1,CA,P,1.30a,11.35a,6.00a,
+625,"Daggett, Calif.",0,CA,P,,,,
+634,"Barstow, Calif.",1,CA,P,2.05a,11.59a,6.25a,
+646,"Hodge, Calif.",0,CA,P,,,,
+656,"Helendale, Calif.",0,CA,P,,,,
+666,"Oro Grande, Calif.",0,CA,P,,,,
+671,"Victorville, Calif.",1,CA,P,2.49a,,,
+679,"Hesperia, Calif.",0,CA,P,,,,
+690,"Summit, Calif.",0,CA,P,,,,
+697,"Cajon, Calif.",0,CA,P,,,,
+701,"Keenbrook, Calif.",0,CA,P,,,,
+706,"Devore, Calif.",0,CA,P,,,,
+716,"San Bernardino, Calif.",1,CA,P,ar 4.25a / lv 4.35a,ar 2.05p / lv 2.10p,ar 8.30a / lv 8.35a,ar 7.20a / lv 7.25a
+719,"Colton, Calif.",0,CA,P,4.45a,,,
+723,"Highgrove, Calif.",0,CA,P,,,,
+726,"Riverside, Calif.",1,CA,P,5.05a,2.35p,8.59a,7.45a
+729,"Magnolia Ave., Calif.",0,CA,P,,,,
+734,"Pedley, Calif.",0,CA,P,,,,
+738,"Mira Loma, Calif.",0,CA,P,5.28a,,,
+741,"Collins, Calif.",0,CA,P,,,,
+746,"Ontario, Calif.",0,CA,P,5.42a,,,
+752,"Pomona, Calif.",1,CA,P,5.55a,3.05p,,
+759,"Walnut, Calif.",0,CA,P,,,,
+764,"Rowland, Calif.",0,CA,P,,,,
+767,"Hillgrove, Calif.",0,CA,P,,,,
+773,"Pico, Calif.",0,CA,P,6.25a,,,
+775,"Montebello, Calif.",0,CA,P,6.30a,,,
+778,"East Los Angeles, Calif.",1,CA,P,6.40a,3.40p,10.15a,8.40a
+785,"Los Angeles, Calif.",1,CA,P,ar 7.15a,ar 4.00p,ar 10.40a,ar 9.00a

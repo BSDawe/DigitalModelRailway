@@ -1,7 +1,38 @@
-# Union Pacific, Table 2 (Official Guide, May 1948; March 1948; page 835): Denver - Julesburg, Nos. 54 Columbine and 112 City of Denver (on in up_t002d.csv). MOUNTAIN TIME.
-# Miles from Denver (Julesburg 197). NOT BUILT YET.
-#train col=No54 num=54 dir=down days="daily" kind=passenger name="Columbine" to="Omaha" note="Columbine, No. 54: carries only a coach for passengers."
-#train col=No112 num=112 dir=down days="daily" kind=passenger name="City of Denver" to="Omaha" note="Streamliner City of Denver, No. 112. All coach seats reserved."
+# Union Pacific, Table 4, Chicago, Omaha and Denver (Official Guide, May 1948; April 1948; Brendan's images of page 837, 1 Dec 2026): Julesburg - Sterling - La Salle - Denver,
+# with all stations (replaces the two-row up_t001d.csv / up_t002e.csv). MOUNTAIN TIME. Miles from Omaha. NOT BUILT YET.
+# No. 53 Columbine La Salle - Denver "Runs via Dent." (not by Brighton: the La Salle - Denver line via Dent): its route between La Salle and Denver to check. The National Parks
+# Special (1-53 westbound, first trip from Chicago June 19; 16-2 eastbound, first trip June 21; summer only) runs with the same times as No. 53 / its own column east from Denver
+# 5.05 p.m. (La Salle 5.58 / 6.00, Omaha 4.35 a.m.): in July it runs; not entered yet (Note: "During Summer season, National Parks Special No. 15 will arrive Denver 7.45 a.m."; the
+# Omaha - Julesburg rows of Table 4 repeat Tables 1 / 2). Greeley: Yellow Cab Company between La Salle and Greeley, meets all trains (not a train). Signs without times
+# (b, d, o, p, check-mark) not entered.
+# Eastbound, read upward: Nos. 54 Columbine, 112 City of Denver (miles from Omaha, rows Denver first).
+#train col=No54 num=54 dir=down days="daily" kind=passenger name="Columbine" from="Denver" to="Omaha" note="Columbine, No. 54."
+#train col=No112 num=112 dir=down days="daily" kind=passenger name="City of Denver" from="Denver" to="Omaha" note="City of Denver, No. 112."
 mile,station,principal,prov,tz,No54,No112
 0,"Denver, Colo.",1,CO,M,lv 4.30p,lv 5.00p
-197,"Julesburg, Colo.",1,CO,M,ar 9.15p,ar 7.44p
+14,"Henderson, Colo.",0,CO,M,,
+19,"Brighton, Colo.",0,CO,M,,
+26,"Lupton, Colo.",0,CO,M,,
+35,"Platteville, Colo.",0,CO,M,,
+40,"Gilcrest, Colo.",0,CO,M,,
+47,"La Salle, Colo.",1,CO,M,ar 5.25p / lv 5.30p,ar 5.40p / lv 5.43p
+54,"Kersey, Colo.",0,CO,M,f5.41p,
+63,"Hardin, Colo.",0,CO,M,f5.55p,
+73,"Masters, Colo.",0,CO,M,f6.10p,
+80,"Orchard, Colo.",0,CO,M,f6.19p,
+83,"Goodrich, Colo.",0,CO,M,f6.24p,
+88,"Weldona, Colo.",0,CO,M,f6.31p,
+99,"Fort Morgan, Colo.",1,CO,M,6.44p,
+110,"Snyder, Colo.",0,CO,M,f6.58p,
+116,"Union, Colo.",0,CO,M,f7.07p,
+121,"Messex, Colo.",0,CO,M,f7.16p,
+127,"Merino, Colo.",0,CO,M,f7.21p,
+133,"Atwood, Colo.",0,CO,M,f7.30p,
+140,"Sterling, Colo.",1,CO,M,7.50p,6.57p
+152,"Iliff, Colo.",0,CO,M,8.05p,
+159,"Proctor, Colo.",0,CO,M,f8.13p,
+167,"Crook, Colo.",0,CO,M,8.24p,
+175,"Red Lion, Colo.",0,CO,M,f8.32p,
+183,"Sedgwick, Colo.",0,CO,M,8.45p,
+190,"Ovid, Colo.",0,CO,M,9.00p,
+197,"Julesburg, Colo.",1,CO,M,ar 9.15p / lv 9.20p,7.44p
