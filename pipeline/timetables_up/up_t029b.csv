@@ -1,0 +1,17 @@
+# Union Pacific, Table 29 (page 846): Pocatello - Idaho Falls - St. Anthony - Ashton - West Yellowstone. MOUNTAIN TIME. Miles from Pocatello. NOT BUILT YET. Nos. 35 / 36 (square:
+# "Operates only during Yellowstone Park Season, June 20 to September 10": runs in July), with through cars from Chicago, Omaha, St. Louis, Kansas City, Denver, Green River (not
+# entered); "29-35" / "36-30": connecting with Nos. 29 / 30 at Pocatello. 33A / 34A: No. 33's Idaho Falls - Ashton section and No. 34's Ashton - Idaho Falls section. 34A / 36 read
+# upward.
+#train col=No35 num=35 dir=down days="daily" kind=passenger note="No. 35 (Yellowstone Park season, June 20 - Sept. 10), Pocatello - Ashton - West Yellowstone."
+#train col=No33A num=33 dir=down days="daily" kind=passenger note="No. 33, Idaho Falls - St. Anthony - Ashton section."
+#train col=No34A num=34 dir=up days="daily" kind=passenger note="No. 34, Ashton - St. Anthony - Idaho Falls section."
+#train col=No36 num=36 dir=up days="daily" kind=passenger note="No. 36 (Yellowstone Park season, June 20 - Sept. 10), West Yellowstone - Ashton - Pocatello."
+mile,station,principal,prov,tz,No35,No33A,No34A,No36
+0,"Pocatello, Idaho",1,ID,M,lv 1.55a,,,ar 1.40a
+12,"Fort Hall, Idaho",1,ID,M,,,,
+24,"Blackfoot, Idaho",1,ID,M,2.30a,,,12.50a
+42,"Shelley, Idaho",1,ID,M,f2.50a,,,f12.19a
+51,"Idaho Falls, Idaho",1,ID,M,ar 3.15a / lv 3.25a,lv 7.30a,ar 3.10p,ar 11.50p / lv 12.05a
+88,"St. Anthony, Idaho",1,ID,M,4.27a,8.35a,1.58p,10.39p
+102,"Ashton, Idaho",1,ID,M,ar 5.00a / lv 5.00a,ar 9.05a,lv 1.35p,ar 10.15p / lv 10.15p
+158,"West Yellowstone, Mont.",1,MT,M,ar 7.30a,,,lv 7.30p

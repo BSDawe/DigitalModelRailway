@@ -1,0 +1,20 @@
+# Union Pacific, Table 31, Brigham and Malad (page 846; February 29, 1948). MOUNTAIN TIME. Miles from Ogden (36 less than printed). NOT BUILT YET. Motor (solid triangle: "Motor train
+# between Ogden and Malad"), daily: 559 Ogden 8.15 a.m. - Malad 11.00 a.m. (with No. 33 from Salt Lake City, "33-559"), 560 Malad 3.15 p.m. - Ogden 5.45 p.m. (on as No. 34, "560-34").
+# AS READ, TO CHECK: 559 Brigham arr. 8.55, lve. 9.10; 560 Brigham 5.05 only. 560 read upward.
+#train col=No559 num=559 dir=down days="daily" kind=motor note="Motor No. 559, Ogden - Brigham - Malad."
+#train col=No560 num=560 dir=up days="daily" kind=motor note="Motor No. 560, Malad - Brigham - Ogden."
+mile,station,principal,prov,tz,No559,No560
+0,"Ogden, Utah",1,UT,M,lv 8.15a,ar 5.45p
+5,"Harrisville, Utah",0,UT,M,f8.30a,f5.30p
+9,"Hot Springs, Utah",0,UT,M,f8.36a,f5.24p
+14,"Willard, Utah",0,UT,M,f8.41a,f5.17p
+21,"Brigham, Utah",1,UT,M,ar 8.55a / lv 9.10a,5.05p
+27,"Corinne, Utah",0,UT,M,f9.20a,f4.41p
+31,"Cropley, Utah",0,UT,M,f9.32a,f4.27p
+39,"Tremonton, Utah",1,UT,M,9.43a,4.19p
+41,"Garland, Utah",0,UT,M,9.48a,4.13p
+44,"Belmont, Utah",0,UT,M,f9.59a,f4.06p
+46,"Fielding, Utah",0,UT,M,f10.03a,f4.03p
+58,"Portage, Utah",0,UT,M,f10.28a,f3.40p
+66,"Cherry Creek, Idaho",0,ID,M,f10.42a,f3.27p
+72,"Malad, Idaho",1,ID,M,ar 11.00a,lv 3.15p

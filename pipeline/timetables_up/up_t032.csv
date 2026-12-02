@@ -1,0 +1,14 @@
+# Union Pacific, Table 32, Cache Junction, Logan and Preston (page 846; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 303 / 304: local freight with combination coach-baggage car
+# (natural sign), daily except Sunday: entered as mixed. AS READ, TO CHECK (small print): 303 Logan f6.57, Richmond f7.38; 304 Preston 10.05, Franklin f10.15. 304 read upward.
+#train col=No303 num=303 dir=down days="ex Sun" kind=mixed note="No. 303, local freight with coach-baggage car, Cache Junction - Logan - Preston."
+#train col=No304 num=304 dir=up days="ex Sun" kind=mixed note="No. 304, local freight with coach-baggage car, Preston - Logan - Cache Junction."
+mile,station,principal,prov,tz,No303,No304
+0,"Cache Junction, Utah",1,UT,M,lv 5.00a,ar 12.45p
+9,"Mendon, Utah",0,UT,M,f5.30a,f12.15p
+14,"Wellsville, Utah",0,UT,M,f5.45a,f12.01p
+18,"Hyrum, Utah",0,UT,M,f5.59a,f11.40a
+25,"Logan, Utah",1,UT,M,6.57a,11.15a
+32,"Smithfield, Utah",0,UT,M,f7.20a,f10.50a
+38,"Richmond, Utah",0,UT,M,f7.38a,f10.30a
+44,"Franklin, Idaho",0,ID,M,8.00a,f10.15a
+51,"Preston, Idaho",1,ID,M,ar 9.00a,lv 10.05a

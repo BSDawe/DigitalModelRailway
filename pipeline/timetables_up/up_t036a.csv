@@ -1,0 +1,11 @@
+# Union Pacific, Table 36, Blackfoot, Aberdeen and Mackay (page 846; February 29, 1948): Blackfoot - Aberdeen. MOUNTAIN TIME. NOT BUILT YET. 321 / 322: local freight with caboose,
+# hand baggage only (psi), daily except Sunday: entered as mixed. 322 read upward.
+#train col=No321 num=321 dir=down days="ex Sun" kind=mixed note="No. 321, local freight with caboose, Blackfoot - Aberdeen."
+#train col=No322 num=322 dir=up days="ex Sun" kind=mixed note="No. 322, local freight with caboose, Aberdeen - Blackfoot."
+mile,station,principal,prov,tz,No321,No322
+0,"Blackfoot, Idaho",1,ID,M,lv 8.15a,ar 2.20p
+5,"Moreland, Idaho",0,ID,M,f8.30a,f1.55p
+7,"Aberdeen Junction, Idaho",0,ID,M,f8.35a,1.45p
+17,"Pingree, Idaho",0,ID,M,9.13a,f12.55p
+27,"Sterling, Idaho",0,ID,M,9.50a,f12.25p
+35,"Aberdeen, Idaho",1,ID,M,ar 10.25a,lv 11.50a

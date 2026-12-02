@@ -1,0 +1,78 @@
+# Union Pacific, Tables 29 and 30, Salt Lake City - Ogden - Pocatello - Idaho Falls - Butte (Official Guide, May 1948; February 29, 1948; Brendan's images of page 846, 1 Dec 2026).
+# MOUNTAIN TIME. Miles from Salt Lake City (Table 29's miles from Ogden + 36; Ogden - Salt Lake City stations from Table 30). NOT BUILT YET.
+# Nos. 29 / 30 Salt Lake City - Butte, 31 Salt Lake City - Pocatello, 33 / 34 Salt Lake City - Butte, 32 Pocatello - Salt Lake City; all daily. No. 33's Idaho Falls - Ashton section is
+# in up_t029b.csv. The bus columns (diamond) are not entered. Table 30 signs: square (No. 30, stops only to leave passengers from north of Pocatello) and dot (No. 33, to take on for
+# beyond Pocatello): not entered. Table 30's Nos. 3, 4, 37, 38 (Ogden - Salt Lake City) are the main-line trains (Tables 1 - 3). Pocatello: meals (double bar) for 33.
+#train col=No29 num=29 dir=down days="daily" kind=passenger note="No. 29, Salt Lake City - Pocatello - Butte."
+#train col=No31 num=31 dir=down days="daily" kind=passenger note="No. 31, Salt Lake City - Pocatello."
+#train col=No33 num=33 dir=down days="daily" kind=passenger note="No. 33, Salt Lake City - Pocatello - Butte."
+#train col=No34 num=34 dir=up days="daily" kind=passenger note="No. 34, Butte - Pocatello - Salt Lake City."
+#train col=No30 num=30 dir=up days="daily" kind=passenger note="No. 30, Butte - Pocatello - Salt Lake City."
+#train col=No32 num=32 dir=up days="daily" kind=passenger note="No. 32, Pocatello - Salt Lake City."
+mile,station,principal,prov,tz,No29,No31,No33,No34,No30,No32
+0,"Salt Lake City, Utah",1,UT,M,lv 8.00p,lv 5.45p,lv 11.55p,ar 10.15p,ar 8.00a,ar 9.45a
+5,"North Salt Lake, Utah",0,UT,M,,f5.57p,,f9.57p,,f9.15a
+8,"Woods Cross, Utah",0,UT,M,f8.16p,f6.02p,,f9.53p,,9.10a
+10,"Centerville, Utah",0,UT,M,,,,,,
+15,"Farmington, Utah",0,UT,M,,f6.11p,,,,8.59a
+19,"Kaysville, Utah",0,UT,M,,f6.19p,,f9.40p,,8.52a
+21,"Layton, Utah",0,UT,M,,f6.26p,,f9.37p,,8.48a
+26,"Clearfield, Utah",0,UT,M,8.37p,f6.33p,,f9.32p,,8.40a
+30,"Roy, Utah",0,UT,M,,f6.40p,,,,f8.34a
+36,"Ogden, Utah",1,UT,M,ar 9.05p / lv 9.35p,ar 6.55p / lv 7.20p,ar 12.55a / lv 1.25a,ar 8.55p / lv 9.15p,ar 6.35a / lv 7.00a,ar 8.00a / lv 8.20a
+45,"Hot Springs, Utah",0,UT,M,,,f1.42a,,,f7.43a
+50,"Willard, Utah",0,UT,M,,,f1.48a,,,f7.37a
+57,"Brigham, Utah",1,UT,M,10.15p,7.56p,2.00a,8.25p,6.05a,7.28a
+66,"Honeyville, Utah",0,UT,M,,f8.09p,f2.12a,f8.09p,f5.50a,f7.10a
+72,"Dewey, Utah",0,UT,M,,f8.17p,f2.19a,f8.03p,,f7.03a
+76,"Collinston, Utah",0,UT,M,,f8.23p,f2.25a,f7.58p,,f6.57a
+81,"Wheelon, Utah",0,UT,M,,,,f7.53p,,f6.51a
+85,"Cache Junction, Utah",1,UT,M,11.10p,8.50p,2.50a,7.40p,5.22a,6.37a
+93,"Trenton, Utah",0,UT,M,f11.20p,f9.00p,f3.01a,f7.22p,,6.15a
+97,"Cornish, Utah",0,UT,M,,9.06p,3.07a,7.17p,5.00a,6.11a
+98,"Utida, Utah",0,UT,M,,,f3.09a,,,
+101,"Weston, Idaho",0,ID,M,,f9.12p,f3.13a,f7.10p,,6.05a
+107,"Dayton, Idaho",0,ID,M,f11.40p,f9.20p,f3.21a,f7.01p,f4.45a,5.54a
+111,"Clifton, Idaho",0,ID,M,,,f3.26a,f6.56p,,f5.48a
+117,"Oxford, Idaho",0,ID,M,,,f3.34a,f6.47p,,f5.41a
+120,"Swan Lake, Idaho",0,ID,M,,,f3.38a,f6.42p,,f5.37a
+131,"Downey, Idaho",1,ID,M,12.10a,9.55p,3.51a,6.31p,4.15a,5.25a
+136,"Virginia, Idaho",0,ID,M,,,f4.02a,f6.21p,,f5.16a
+141,"Arimo, Idaho",0,ID,M,f12.21a,,f4.10a,f6.15p,,f5.10a
+147,"McCammon, Idaho",1,ID,M,12.35a,10.25p,4.30a,6.05p,3.45a,5.00a
+157,"Inkom, Idaho",0,ID,M,,f10.38p,f4.43a,f5.51p,,4.46a
+170,"Pocatello, Idaho",1,ID,M,ar 1.10a / lv 1.40a,ar 11.00p,ar 5.05a / lv 5.40a,ar 4.55p / lv 5.35p,ar 2.40a / lv 3.15a,lv 4.30a
+176,"Tyhee, Idaho",0,ID,M,,,f5.54a,f4.34p,,
+182,"Fort Hall, Idaho",0,ID,M,f2.00a,,6.02a,4.27p,f2.15a,
+187,"Gibson, Idaho",0,ID,M,,,f6.08a,f4.18p,,
+194,"Blackfoot, Idaho",1,ID,M,2.23a,,6.28a,4.10p,1.57a,
+205,"Firth, Idaho",0,ID,M,f2.37a,,6.42a,3.49p,f1.33a,
+212,"Shelley, Idaho",0,ID,M,f2.45a,,6.52a,3.40p,1.25a,
+221,"Idaho Falls, Idaho",1,ID,M,ar 3.15a / lv 3.15a,,ar 7.25a / lv 7.25a,ar 3.25p / lv 3.25p,ar 1.10a / lv 1.10a,
+227,"Payne, Idaho",0,ID,M,,,f7.37a,f2.50p,,
+238,"Roberts, Idaho",0,ID,M,3.40a,,7.53a,2.37p,12.29a,
+253,"Hamer, Idaho",0,ID,M,,,8.14a,2.15p,12.09a,
+259,"Camas, Idaho",0,ID,M,,,8.22a,2.07p,,
+264,"Jones, Idaho",0,ID,M,,,,,,
+271,"Dubois, Idaho",1,ID,M,4.32a,,8.44a,1.50p,11.45p,
+279,"High Bridge, Idaho",0,ID,M,,,,,,
+284,"Spencer, Idaho",0,ID,M,4.53a,,9.05a,1.25p,11.22p,
+294,"Humphrey, Idaho",0,ID,M,,,9.24a,1.06p,,
+301,"Monida, Mont.",1,MT,M,5.25a,,9.37a,12.54p,10.53p,
+316,"Lima, Mont.",1,MT,M,6.05a,,10.15a,12.30p,10.30p,
+324,"Dell, Mont.",0,MT,M,6.17a,,10.27a,12.01p,9.58p,
+330,"Kidd, Mont.",0,MT,M,,,f10.34a,f11.53a,,
+339,"Red Rock, Mont.",0,MT,M,,,f10.44a,f11.41a,,
+343,"Armstead, Mont.",0,MT,M,6.47a,,10.52a,11.35a,9.33p,
+356,"Barratts, Mont.",0,MT,M,,,f11.11a,f11.11a,,
+364,"Dillon, Mont.",1,MT,M,7.23a,,11.50a,10.57a,8.58p,
+370,"Bond, Mont.",0,MT,M,,,f11.59a,f10.42a,,
+376,"Apex, Mont.",0,MT,M,,,f12.07p,f10.34a,,
+388,"Lavon, Mont.",0,MT,M,,,f12.28p,f10.15a,,
+395,"Melrose, Mont.",0,MT,M,8.10a,,12.39p,10.05a,8.03p,
+401,"Quinn, Mont.",0,MT,M,,,f12.49p,f9.51a,,
+406,"Divide, Mont.",0,MT,M,8.29a,,12.59p,9.42a,7.41p,
+411,"Woodin, Mont.",0,MT,M,,,f1.07p,f9.34a,,
+421,"Buxton, Mont.",0,MT,M,,,f1.27p,f9.18a,,
+426,"Silver Bow, Mont.",0,MT,M,9.10a,,1.40p,9.10a,7.05p,
+433,"Butte, Mont.",1,MT,M,ar 9.30a,,ar 2.00p,lv 8.50a,lv 6.45p,

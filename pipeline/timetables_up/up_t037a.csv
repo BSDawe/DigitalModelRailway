@@ -1,0 +1,14 @@
+# Union Pacific, Table 37, Idaho Falls and St. Anthony (page 846; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Local freights (open triangle) read as a circuit: 391 (x: Tue., Thu., Sat.)
+# out by Iona - Ririe - Newdale, back as 392 (x) by Menan; 397 (y: Mon., Wed., Fri.) out by Menan, back as 398 (y) by Newdale - Ririe - Iona. Entered as mixed. CLAUDE'S READING OF A
+# SMALL, CRAMPED TABLE, TO CHECK (the routes, miles and 398's St. Anthony time, not printed).
+# Part a: by Iona and Newdale.
+#train col=No391 num=391 dir=down days="Tue,Thu,Sat" kind=mixed note="No. 391, local freight, Idaho Falls - Iona - Newdale - St. Anthony, Tue., Thu., Sat."
+#train col=No398 num=398 dir=up days="Mon,Wed,Fri" kind=mixed note="No. 398, local freight, Newdale - Iona - Idaho Falls, Mon., Wed., Fri."
+mile,station,principal,prov,tz,No391,No398
+0,"Idaho Falls, Idaho",1,ID,M,lv 7.55a,ar 2.10p
+3,"Orvin, Idaho",0,ID,M,8.05a,1.55p
+8,"Ucon, Idaho",0,ID,M,8.15a,
+13,"Iona, Idaho",0,ID,M,8.27a,1.25p
+19,"Ririe, Idaho",0,ID,M,9.05a,12.45p
+41,"Newdale, Idaho",0,ID,M,10.19a,lv 10.50a
+49,"St. Anthony, Idaho",1,ID,M,ar 10.40a,

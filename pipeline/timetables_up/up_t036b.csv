@@ -1,0 +1,15 @@
+# Union Pacific, Table 36 (page 846): Blackfoot - Aberdeen Junction - Arco - Mackay. MOUNTAIN TIME. NOT BUILT YET. Mixed 309 / 310, daily except Sunday. Miles partly unreadable:
+# Taber 20, Moore 64 are Claude's readings. 310 read upward.
+#train col=No309 num=309 dir=down days="ex Sun" kind=mixed note="Mixed No. 309, Blackfoot - Arco - Mackay."
+#train col=No310 num=310 dir=up days="ex Sun" kind=mixed note="Mixed No. 310, Mackay - Arco - Blackfoot."
+mile,station,principal,prov,tz,No309,No310
+0,"Blackfoot, Idaho",1,ID,M,lv 7.30a,ar 3.35p
+5,"Moreland, Idaho",0,ID,M,f7.45a,f3.14p
+7,"Aberdeen Junction, Idaho",0,ID,M,f7.49a,f3.10p
+20,"Taber, Idaho",0,ID,M,f8.20a,f2.39p
+40,"Scoville, Idaho",0,ID,M,f9.10a,f1.50p
+56,"Arco, Idaho",1,ID,M,9.53a,1.05p
+64,"Moore, Idaho",0,ID,M,10.10a,12.38p
+73,"Darlington, Idaho",0,ID,M,10.34a,12.22p
+77,"Leslie, Idaho",0,ID,M,10.46a,12.10p
+85,"Mackay, Idaho",1,ID,M,ar 11.05a,lv 11.50a
