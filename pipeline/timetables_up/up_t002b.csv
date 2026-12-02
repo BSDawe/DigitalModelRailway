@@ -1,0 +1,12 @@
+# Union Pacific, Table 2 (Official Guide, May 1948; February 29, 1948; page 834): the Southern Pacific rows, San Francisco - Sacramento - Truckee - Reno - Ogden, for Nos. 28
+# San Francisco Overland, 102 City of San Francisco and 24 Gold Coast (Pacific time to Reno; Ogden Mountain). Miles from San Francisco. NOT BUILT YET (wants SP track).
+# The 7.00 p.m. train is printed under Nos. 24 and 6 (the same times): entered once as No24.
+#train col=No28 num=28 dir=down days="daily" kind=passenger name="San Francisco Overland" to="Omaha" note="San Francisco Overland, No. 28, over the Southern Pacific to Ogden."
+#train col=No102 num=102 dir=down days="daily" kind=passenger name="City of San Francisco" to="Omaha" note="Streamliner City of San Francisco, No. 102, over the Southern Pacific to Ogden."
+#train col=No24 num=24 dir=down days="daily" kind=passenger name="Gold Coast" to="Omaha" note="Gold Coast, No. 24, over the Southern Pacific to Ogden."
+mile,station,principal,prov,tz,No28,No102,No24
+0,"San Francisco, Calif.",1,CA,P,lv 11.00a,lv 5.00p,lv 7.00p
+88,"Sacramento, Calif.",1,CA,P,1.40p,7.18p,10.40p
+207,"Truckee, Calif.",1,CA,P,5.40p,,f3.30a
+242,"Reno, Nev.",1,NV,P,6.40p,11.52p,4.45a
+782,"Ogden, Utah",1,UT,M,ar 6.25a,ar 9.40a,ar 6.00p

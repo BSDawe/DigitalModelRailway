@@ -1,0 +1,94 @@
+# Union Pacific, Table 1, Main Line - Omaha to Ogden, Salt Lake City and California, continued (Official Guide, May 1948; table of February 29, 1948; Brendan's images of
+# page 833, 1 Dec 2026). Part b: Cheyenne - Ogden - Salt Lake City. MOUNTAIN TIME. Miles from Omaha. NOT BUILT YET. Continues up_t001a.csv (Nos. 1, 105, 103, 101, 27, 21, 23, 5
+# from Omaha; No. 3 Utahn from Denver (up_t001c.csv), with No. 13's through cars from Omaha; Nos. 17 and 37 from Denver, "see Table 6", no Cheyenne time printed).
+# Nos. 1 and 103 "do not operate into Ogden Union Station" (box sign): no Ogden stop. No. 105 City of Portland leaves the main line at Granger for Portland (dot sign, "See note":
+# Table 5), no Granger time printed: entered to Green River. No. 17 Portland Rose likewise leaves at Granger (f3.55 a.m.) for Portland (Table 5).
+# Signs without times not entered: h (to discharge passengers from east of Cheyenne), t (to take passengers for Ogden or beyond), ) crescent, triangles, circled dot, psi, open circle,
+# the check-mark-triangle at Rock Springs (No. 27). No. 105 Rock Springs printed with a sign before 1.51 (kept as a stop).
+# No. 225 Mixed Train (dagger: daily except Sunday), Echo - Ogden. The last column's Ogden lve. 9.15 / Salt Lake City arr. 10.15 (no number) is not entered.
+# The Salt Lake City lve. 11.55 p.m. - Ogden arr. 12.55 a.m. rows under No. 27 (through cars to join it) are not entered. West Yellowstone (x, summer connection) not entered.
+# Nos. 21, 5 and 37: Ogden - Salt Lake City each in its own column (Nos. 21 and 37 both 7.15 - 8.10 a.m.: one train, entered under both as printed).
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 1."
+#train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" to="Portland" note="City of Portland, No. 105."
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" note="City of Los Angeles, No. 103."
+#train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" note="City of San Francisco, No. 101."
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Utahn" from="Denver" note="Utahn, No. 3."
+#train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 27."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" note="Pacific, No. 21."
+#train col=No5 num=5 dir=down days="daily" kind=passenger note="No. 5."
+#train col=No17 num=17 dir=down days="daily" kind=passenger name="Portland Rose" from="Denver" to="Portland" note="Portland Rose, No. 17."
+#train col=No37 num=37 dir=down days="daily" kind=passenger name="Pony Express" from="Denver" note="Pony Express, No. 37."
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 23."
+#train col=No225 num=225 dir=down days="ex Sun" kind=mixed note="No. 225."
+mile,station,principal,prov,tz,No1,No105,No103,No101,No3,No27,No21,No5,No17,No37,No23,No225
+507,"Cheyenne, Wyo.",1,WY,M,lv 6.15a,lv 8.53a,lv 9.40a,lv 9.58a,lv 10.45a,lv 2.30p,lv 6.25p,lv 6.50p,,,lv 8.10p,
+516,"Borie, Wyo.",0,WY,M,,,,,,,,,,,,
+526,"Granite Canon, Wyo.",0,WY,M,,,,,,,,,,,,
+529,"Ozone, Wyo.",0,WY,M,,,,,,,,,,,,
+534,"Buford, Wyo.",0,WY,M,,,,,,,,,,,,
+538,"Sherman, Wyo.",0,WY,M,,,,,,,,,,,,
+540,"Dale Creek, Wyo.",0,WY,M,,,,,,,,,,,,
+545,"Hermosa, Wyo.",0,WY,M,,,,,,,,,,,,
+555,"Red Buttes, Wyo.",0,WY,M,,,,,,,,,,,,
+563,"Laramie, Wyo.",1,WY,M,ar 7.35a / lv 7.43a,ar 10.12a / lv 10.13a,ar 11.01a / lv 11.02a,ar 11.17a / lv 11.18a,ar 12.15p / lv 12.25p,ar 3.52p / lv 4.00p,ar 8.00p / lv 8.10p,ar 8.20p / lv 8.30p,ar 8.40p / lv 8.50p,ar 8.55p / lv 9.05p,ar 9.55p / lv 10.05p,
+571,"Howell, Wyo.",0,WY,M,,,,,,,,,,,,
+575,"Wyoming, Wyo.",0,WY,M,,,,,,,,,,,,
+583,"Bosler, Wyo.",0,WY,M,,,,,,,,,,,f10.29p,
+588,"Cooper Lake, Wyo.",0,WY,M,,,,,,,,,,,,
+591,"Lookout, Wyo.",0,WY,M,,,,,,,,,,,f10.42p,
+596,"Harper, Wyo.",0,WY,M,,,,,,,,,,,f10.49p,
+603,"Rock River, Wyo.",0,WY,M,,,,,,,,,,,f11.01p,
+606,"Wilcox, Wyo.",0,WY,M,,,,,,,,,,,,
+614,"Ridge, Wyo.",0,WY,M,,,,,,,,,,,,
+620,"Medicine Bow, Wyo.",0,WY,M,,,,,,,,,,,f11.26p,
+624,"Calvin, Wyo.",0,WY,M,,,,,,,,,,,,
+630,"Como, Wyo.",0,WY,M,,,,,,,,,,,,
+640,"Hanna, Wyo.",0,WY,M,,,,,,,,,f10.27p,,f11.56p,
+649,"Dana, Wyo.",0,WY,M,,,,,,,,,,,,
+654,"Edson, Wyo.",0,WY,M,,,,,,,,,,,,
+659,"Walcott, Wyo.",0,WY,M,,,,,,,,,,,f12.24a,
+665,"Fort Steele, Wyo.",0,WY,M,,,,,,,,,,,,
+673,"Sinclair, Wyo.",0,WY,M,,,,,,,,,,,f12.43a,
+680,"Rawlins, Wyo.",1,WY,M,10.00a,12.01p,12.49p,1.05p,2.45p,6.17p,10.50p,11.10p,11.30p,11.45p,1.10a,
+687,"Hadsell, Wyo.",0,WY,M,,,,,,,,,,,,
+698,"Riner, Wyo.",0,WY,M,,,,,,,,,,,,
+703,"Cherokee, Wyo.",0,WY,M,,,,,,,,,,,,
+709,"Creston, Wyo.",0,WY,M,,,,,,,,,,,,
+713,"Latham, Wyo.",0,WY,M,,,,,,,,,,,,
+721,"Wamsutter, Wyo.",0,WY,M,,,,,,,,,,,f2.11a,
+730,"Red Desert, Wyo.",0,WY,M,,,,,,,,,,,,
+737,"Tipton, Wyo.",0,WY,M,,,,,,,,,,,f2.32a,
+744,"Table Rock, Wyo.",0,WY,M,,,,,,,,,,,,
+754,"Bitter Creek, Wyo.",0,WY,M,,,,,,,,,,,f2.58a,
+763,"Black Buttes, Wyo.",0,WY,M,,,,,,,,,,,,
+768,"Hallville, Wyo.",0,WY,M,,,,,,,,,,,,
+774,"Point of Rocks, Wyo.",0,WY,M,,,,,,,,,,,f3.24a,
+781,"Thayer Junction, Wyo.",0,WY,M,,,,,,,,,,,,
+786,"Salt Wells, Wyo.",0,WY,M,,,,,,,,,,,,
+793,"Baxter, Wyo.",0,WY,M,,,,,,,,,,,,
+799,"Rock Springs, Wyo.",1,WY,M,,1.51p,,,5.01p,,1.25a,1.40a,2.00a,2.12a,4.12a,
+814,"Green River, Wyo.",1,WY,M,ar 12.35p / lv 12.45p,ar 2.10p / lv 2.20p,ar 3.00p / lv 3.10p,ar 3.15p / lv 3.20p,ar 5.25p / lv 5.55p,ar 9.00p / lv 9.10p,ar 1.50a / lv 2.10a,ar 2.05a / lv 2.25a,ar 2.25a / lv 3.15a,ar 2.35a / lv 2.45a,ar 4.40a / lv 5.00a,
+822,"Peru, Wyo.",0,WY,M,,,,,,,,,,,,
+827,"Bryan, Wyo.",0,WY,M,,,,,,,,,,,,
+835,"Westvaco, Wyo.",0,WY,M,,,,,,,,,,,,
+844,"Granger, Wyo.",1,WY,M,,,,,,,,,f3.55a,,f5.41a,
+856,"Church Buttes, Wyo.",0,WY,M,,,,,,,,,,,,
+863,"Hampton, Wyo.",0,WY,M,,,,,,,,,,,,
+873,"Carter, Wyo.",0,WY,M,,,,,,,,,,,f6.16a,
+883,"Bridger, Wyo.",0,WY,M,,,,,,,,,,,,
+888,"Leroy, Wyo.",0,WY,M,,,,,,,,,,,,
+899,"Aspen, Wyo.",0,WY,M,,,,,,,,,,,f6.53a,
+901,"Altamont, Wyo.",0,WY,M,,,,,,,,,,,f6.59a,
+910,"Millis, Wyo.",0,WY,M,,,,,,,,,,,,
+914,"Evanston, Wyo.",1,WY,M,2.50p,,4.54p,5.04p,7.55p,11.17p,4.25a,4.40a,,4.55a,7.30a,
+925,"Wahsatch, Utah",0,UT,M,,,,,,,,,,,f7.46a,
+934,"Castle Rock, Utah",0,UT,M,,,,,,,,,,,,
+941,"Emory, Utah",0,UT,M,,,,,,,,,,,,
+950,"Echo, Utah",0,UT,M,,,,,,,,,,,f8.26a,lv 3.45p
+954,"Henefer, Utah",0,UT,M,,,,,,,,,,,,f3.55p
+959,"Devil's Slide, Utah",0,UT,M,,,,,,,,,,,,4.26p
+966,"Morgan, Utah",0,UT,M,,,,,,,,,,,f8.48a,4.55p
+973,"Peterson, Utah",0,UT,M,,,,,,,,,,,,f5.10p
+983,"Uintah, Utah",0,UT,M,,,,,,,,,,,,f5.38p
+990,"Ogden, Utah",1,UT,M,,,,ar 6.35p,ar 9.45p / lv 10.10p,ar 1.03a,ar 6.15a / lv 7.15a,ar 6.25a / lv 7.00a,,ar 6.35a / lv 7.15a,ar 9.30a,ar 6.00p
+1026,"Salt Lake City, Utah",1,UT,M,ar 5.25p,,ar 7.05p,,ar 11.00p,,ar 8.10a,ar 8.00a,,ar 8.10a,,

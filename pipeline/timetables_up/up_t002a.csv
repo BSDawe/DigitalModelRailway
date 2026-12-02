@@ -1,0 +1,16 @@
+# Union Pacific, Table 2 (Official Guide, May 1948; February 29, 1948; page 834): Los Angeles - San Bernardino - Lund - Salt Lake City (Los Angeles & Salt Lake line).
+# Los Angeles - San Bernardino Pacific time; Lund and Salt Lake City Mountain time. Miles from Los Angeles. NOT BUILT YET (wants the track and the stations between).
+# dir=down: the rows are in the order travelled (westbound-to-eastbound Table 2 printed top to bottom).
+# The 6.00 p.m. train is printed under Nos. 38 Pony Express and 6 (one train): entered once as No6, which goes on from Salt Lake City 5.45 p.m. (No. 38 at 5.20 p.m.).
+# x rows (San Pedro, Long Beach, Anaheim, Glendale, Pasadena: motor bus connections to East Los Angeles) and the Cedar City rows (z summer connection; daily bus Lund - Cedar City)
+# not entered. d (Riverside, No. 104): "stops to leave paying passengers from Granger or beyond"? -- legend letter d: "Stops to take paying passengers for Omaha and beyond": kept.
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Utahn" to="Omaha" note="Utahn, No. 4."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Los Angeles Limited" to="Omaha" note="Los Angeles Limited, No. 2. All coach seats reserved."
+#train col=No104 num=104 dir=down days="daily" kind=passenger name="City of Los Angeles" to="Omaha" note="Streamliner City of Los Angeles, No. 104 (extra fare)."
+#train col=No6 num=6 dir=down days="daily" kind=passenger to="Omaha" note="Los Angeles 6.00 p.m.: printed under Nos. 38 (Pony Express) and 6."
+mile,station,principal,prov,tz,No4,No2,No104,No6
+0,"Los Angeles, Calif.",1,CA,P,lv 9.30a,lv 12.01p,lv 5.00p,lv 6.00p
+57,"Riverside, Calif.",1,CA,P,11.00a,1.30p,d6.12p,7.40p
+67,"San Bernardino, Calif.",1,CA,P,11.25a,1.55p,6.38p,8.15p
+540,"Lund, Utah",0,UT,M,11.50p,,,10.55a
+783,"Salt Lake City, Utah",1,UT,M,ar 4.30a,ar 6.40a,ar 8.45a,ar 4.45p

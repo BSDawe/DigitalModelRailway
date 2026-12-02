@@ -1,0 +1,15 @@
+# Union Pacific Table 1 (Official Guide, May 1948; February 29, 1948; page 833): Salt Lake City - Lund - San Bernardino - Riverside - Los Angeles (Los Angeles & Salt Lake line).
+# Salt Lake City and Lund Mountain time; San Bernardino and west Pacific time. Miles from Omaha. NOT BUILT YET. Stations between are in Table 5/other UP tables (wanted).
+# No. 3 Utahn: "will not operate between Salt Lake City and Los Angeles from April 13 to May 31, inclusive" (runs in July). Its Cedar City x6.00 / x10.15 (summer connecting
+# train, about June 1 - Sept. 25) not entered. The 9.10 a.m. train is printed under Nos. 21, 5 and 37 (one train): entered once as No21. Cedar City # rows (daily bus between
+# Lund and Cedar City) not entered. z rows (Pasadena, Glendale, Anaheim, Long Beach, San Pedro): motor bus connections from East Los Angeles: not entered.
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" from="Omaha" note="Los Angeles Limited, No. 1."
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" from="Omaha" note="Streamliner City of Los Angeles, No. 103."
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Utahn" from="Denver" note="Utahn, No. 3."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" from="Omaha" note="Salt Lake City 9.10 a.m. to Los Angeles: printed under Nos. 21, 5 and 37."
+mile,station,principal,prov,tz,No1,No103,No3,No21
+1026,"Salt Lake City, Utah",1,UT,M,lv 5.50p,lv 7.20p,lv 11.20p,lv 9.10a
+1269,"Lund, Utah",0,UT,M,,,3.58a,3.30p
+1741,"San Bernardino, Calif.",1,CA,P,8.30a,7.20a,2.05p,4.25a
+1752,"Riverside, Calif.",1,CA,P,8.59a,7.45a,2.35p,5.03a
+1811,"Los Angeles, Calif.",1,CA,P,ar 10.40a,ar 9.00a,ar 4.00p,ar 7.15a
