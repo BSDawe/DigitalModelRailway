@@ -9,6 +9,7 @@ Last updated 2 December 2026 (Version 293).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
 - [ ] Southern Pacific Ogden - Oakland - San Francisco for the UP through trains (Tables 1e, 2b; Brendan, 2 Dec 2026): the SP KMZ (private repo traces/msrails/Southern_Pacific.kmz) lacks the
   Benicia trace and Harriman improvements in California, which Brendan will provide. Points on file: San Francisco Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W; "for transcontinental
   purposes"), Oakland (37 48 56.11 N, 122 17 50.72 W: Oakland 16th Street) and Oakland Pier (37 48 36.0 N, 122 19 33.6 W); Oakland - San Francisco by ferry, unless the SP table says buses.
