@@ -1,0 +1,7 @@
+# Union Pacific, Table 1 (Official Guide, May 1948; April 1948; page 832): the Julesburg - Denver rows: Nos. 53 Columbine and 111 City of Denver, on from up_t001a.csv
+# (Julesburg - Sterling - Denver, 197 miles; intermediate stations not printed in Table 1). MOUNTAIN TIME. NOT BUILT YET.
+#train col=No53 num=53 dir=down days="daily" kind=passenger name="Columbine" from="Omaha" note="Columbine, No. 53."
+#train col=No111 num=111 dir=down days="daily" kind=passenger name="City of Denver" from="Omaha" note="Streamliner City of Denver, No. 111."
+mile,station,principal,prov,tz,No53,No111
+363,"Julesburg, Colo.",1,CO,M,lv 3.30a,lv 4.50a
+560,"Denver, Colo.",1,CO,M,ar 9.00a,ar 8.00a

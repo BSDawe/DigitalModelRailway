@@ -1,0 +1,88 @@
+# Union Pacific, Table 1, Main Line - Omaha to Denver, Ogden, Salt Lake City and California (Official Guide, May 1948; table of April 1948; Brendan's images of page 832,
+# 1 Dec 2026). Part a: Omaha - Cheyenne (the table goes on on the next page). CENTRAL TIME to North Platte (arr.), MOUNTAIN TIME from North Platte (lve.). Miles from Omaha.
+# NOT BUILT YET (UP pages coming in).
+# Not entered: the Chicago & North Western, Minneapolis - St. Paul and Wabash (St. Louis) connecting rows at the head of the table (Chicago - Council Bluffs - Omaha);
+# the Julesburg - Denver rows (up_t001d.csv) and the Denver - Greeley - Cheyenne rows (up_t001c.csv).
+# Columns: 105 Streamliner City of Portland, 103 Streamliner City of Los Angeles, 101 Streamliner City of San Francisco (all three "No Extra Fare. Daily Service." except 101
+# "Extra Fare"), 27 San Francisco Overland, 21 Pacific, 23 Gold Coast, 5, 53 Columbine (to Denver: "Carries only a coach for passengers; no dining car or sleeping cars"),
+# 1 Los Angeles Limited ("All Coach Seats Reserved"), 13-3 Utahn (No. 13 Omaha - Cheyenne, carrying through sleeping car and coach from Omaha for Los Angeles, connecting at
+# Cheyenne with Utahn No. 3: entered as No13), 111 Streamliner City of Denver (to Denver, "All Coach Seats Reserved"), 547 Motor, 93-353 North Platte Valley Express (North
+# Platte - Hershey - O'Fallons, then "Operates via North Platte Cut-off to Cheyenne, see Table 15"). Nos. 17 Portland Rose and 37 Pony Express start at Denver (up_t001c.csv).
+# Signs: * daily. f stops on signal. Signs printed without a time (x, u, n, y, psi, open square, solid square, crescent: conditional stops) are not stops here and are not
+# entered. a (Utahn at Valley, a11.32 p.m.): "stops to take paying passengers for North Platte or beyond" (kept). # at Julesburg (City of Denver): "stops to take paying
+# passengers for Denver" (entered at Julesburg).
+# AS PRINTED: No. 111 Grand Island arr. 2.45, lve. 2.40 a.m. (one is a misprint; entered as printed).
+#train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" note="Streamliner City of Portland, No. 105."
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" note="Streamliner City of Los Angeles, No. 103."
+#train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 101 (extra fare)."
+#train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 27."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" note="The Pacific, No. 21."
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 23."
+#train col=No5 num=5 dir=down days="daily" kind=passenger note="Union Pacific No. 5."
+#train col=No53 num=53 dir=down days="daily" kind=passenger name="Columbine" to="Denver" note="Columbine, No. 53, Omaha - Julesburg - Denver: carries only a coach for passengers."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 1. All coach seats reserved."
+#train col=No13 num=13 dir=down days="daily" kind=passenger name="Utahn" links="connects at Cheyenne with the Utahn No. 3 (through sleeping car and coach for Los Angeles)" note="No. 13 (Utahn), Omaha - Cheyenne, through sleeping car and coach for Los Angeles via Utahn No. 3 from Cheyenne."
+#train col=No111 num=111 dir=down days="daily" kind=passenger name="City of Denver" to="Denver" note="Streamliner City of Denver, No. 111, Omaha - Julesburg - Denver. All coach seats reserved."
+#train col=No547 num=547 dir=down days="daily" kind=motor note="Union Pacific motor No. 547, Central City - Grand Island."
+#train col=No93 num=93 dir=down days="daily" kind=passenger name="North Platte Valley Express" to="Cheyenne" links="No. 93-353: on by the North Platte Cut-off to Cheyenne (Table 15)" note="North Platte Valley Express, No. 93-353: North Platte, then by the North Platte Cut-off to Cheyenne (Table 15)."
+mile,station,principal,prov,tz,No105,No103,No101,No27,No21,No23,No5,No53,No1,No13,No111,No547,No93
+0,"Omaha, Nebr.",1,NE,C,lv 2.20a,lv 3.10a,lv 3.25a,lv 5.45a,lv 8.30a,lv 9.10a,lv 9.25a,lv 7.00p,lv 9.25p,lv 11.00p,lv 12.40a,,
+14,"Lane, Nebr.",0,NE,C,,,,,,,,,,,,,
+19,"Elkhorn, Nebr.",0,NE,C,,,,,,,,,,,,,
+22,"Waterloo, Nebr.",0,NE,C,,,,,,,,f7.25p,,,,,
+25,"Valley, Nebr.",0,NE,C,,,,,,,,7.31p,,a11.32p,,,
+32,"Mercer, Nebr.",0,NE,C,,,,,,,,,,,,,
+37,"Fremont, Nebr.",1,NE,C,,,,,,9.59a,10.07a,7.56p,,11.47p,,,
+44,"Ames, Nebr.",0,NE,C,,,,,,,,,,,,,
+52,"North Bend, Nebr.",0,NE,C,,,,,,,,f8.13p,,,,,
+59,"Rogers, Nebr.",0,NE,C,,,,,,,,,,,,,
+66,"Schuyler, Nebr.",0,NE,C,,,,,,f10.35a,,f8.29p,,f12.16a,,,
+74,"Richland, Nebr.",0,NE,C,,,,,,,,,,,,,
+82,"Columbus, Nebr.",1,NE,C,,,,,,10.58a,10.54a,8.55p,,12.38a,1.51a,,
+89,"Duncan, Nebr.",0,NE,C,,,,,,,,f9.07p,,,,,
+100,"Silver Creek, Nebr.",0,NE,C,,,,,,,,f9.19p,,,,,
+108,"Havens, Nebr.",0,NE,C,,,,,,,,,,,,,
+111,"Clarks, Nebr.",0,NE,C,,,,,,,,f9.33p,,,,,
+122,"Central City, Nebr.",0,NE,C,,,,,,f11.48a,,9.49p,,f1.20a,,lv 6.55p,
+132,"Chapman, Nebr.",0,NE,C,,,,,,,,,,,,f7.10p,
+144,"Grand Island, Nebr.",1,NE,C,ar 4.20a / lv 4.21a,ar 5.10a / lv 5.11a,ar 5.25a / lv 5.26a,ar 8.15a / lv 8.25a,ar 11.15a / lv 11.25a,ar 12.20p / lv 12.30p,ar 12.08p / lv 12.18p,ar 10.20p / lv 10.30p,ar 11.58p / lv 12.08a,ar 1.45a / lv 1.55a,ar 2.45a / lv 2.40a,ar 7.30p,
+152,"Alda, Nebr.",0,NE,C,,,,,,,,f10.41p,,,,,
+160,"Wood River, Nebr.",0,NE,C,,,,,,,,f10.51p,,,,,
+167,"Shelton, Nebr.",0,NE,C,,,,,,,,f11.01p,,,,,
+173,"Gibbon, Nebr.",0,NE,C,,,,,,,,f11.10p,,,,,
+182,"Buda, Nebr.",0,NE,C,,,,,,,,,,,,,
+186,"Kearney, Nebr.",1,NE,C,,,,,12.11p,1.25p,1.07p,11.44p,,2.44a,3.21a,,
+196,"Odessa, Nebr.",0,NE,C,,,,,,,,f11.57p,,,,,
+202,"Elm Creek, Nebr.",0,NE,C,,,,,,,,f12.05a,,,,,
+211,"Overton, Nebr.",0,NE,C,,,,,,,,f12.16a,,,,,
+222,"Lexington, Nebr.",0,NE,C,,,,,,2.06p,,12.34a,,3.18a,,,
+230,"Darr, Nebr.",0,NE,C,,,,,,,,,,,,,
+236,"Cozad, Nebr.",0,NE,C,,,,,,f2.24p,,12.56a,,3.31a,,,
+240,"Willow Island, Nebr.",0,NE,C,,,,,,,,,,,,,
+246,"Gothenburg, Nebr.",0,NE,C,,,,,,f2.39p,,1.17a,,3.43a,,,
+259,"Brady Island, Nebr.",0,NE,C,,,,,,,,f1.34a,,,,,
+268,"Maxwell, Nebr.",0,NE,C,,,,,,,,f1.46a,,,,,
+281,"North Platte, Nebr.",1,NE,C/M,ar 6.11a / lv 5.14a,ar 7.01a / lv 6.02a,ar 7.16a / lv 6.17a,ar 10.40a / lv 9.50a,ar 2.00p / lv 1.10p,ar 3.25p / lv 2.35p,ar 2.51p / lv 2.01p,ar 2.10a / lv 1.40a,ar 2.20a / lv 1.35a,ar 4.25a / lv 3.50a,ar 4.37a / lv 3.40a,,lv 6.25a
+288,"Birdwood, Nebr.",0,NE,M,,,,,,,,,,,,,
+294,"Hershey, Nebr.",0,NE,M,,,,,,,,,,,,,6.43a
+298,"O'Fallons, Nebr.",0,NE,M,,,,,,,,,,,,,6.55a
+301,"Sutherland, Nebr.",0,NE,M,,,,,,,,f2.04a,,,,,
+313,"Paxton, Nebr.",0,NE,M,,,,,,,,f2.19a,,,,,
+325,"Roscoe, Nebr.",0,NE,M,,,,,,,,f2.34a,,,,,
+332,"Ogallala, Nebr.",0,NE,M,,,,,,f3.35p,,2.45a,,4.52a,,,
+341,"Brule, Nebr.",0,NE,M,,,,,,,,f2.58a,,,,,
+351,"Big Springs, Nebr.",0,NE,M,,,,,,,,f3.11a,,f5.17a,,,
+363,"Julesburg, Colo.",1,CO,M,,,,,,f4.12p,,ar 3.30a,,ar 5.40a / lv 5.40a,ar 4.50a,,
+378,"Chappell, Nebr.",0,NE,M,,,,,,,,,,f6.02a,,,
+387,"Lodge Pole, Nebr.",0,NE,M,,,,,,,,,,f6.16a,,,
+394,"Sunol, Nebr.",0,NE,M,,,,,,,,,,f6.29a,,,
+405,"Sidney, Nebr.",1,NE,M,6.58a,7.45a,8.03a,12.13p,3.50p,5.25p,4.26p,,3.58a,7.00a,,,
+424,"Potter, Nebr.",0,NE,M,,,,,,,,,,f7.31a,,,
+433,"Dix, Nebr.",0,NE,M,,,,,,,,,,f7.44a,,,
+442,"Kimball, Nebr.",0,NE,M,,,,,,f6.11p,,,,7.56a,,,
+454,"Bushnell, Nebr.",0,NE,M,,,,,,,,,,8.17a,,,
+464,"Pine Bluffs, Wyo.",0,WY,M,,,,,,,,,,8.40a,,,
+475,"Egbert, Wyo.",0,WY,M,,,,,,,,,,f9.00a,,,
+480,"Burns, Wyo.",0,WY,M,,,,,,,,,,f9.15a,,,
+487,"Hillsdale, Wyo.",0,WY,M,,,,,,,,,,f9.27a,,,
+507,"Cheyenne, Wyo.",1,WY,M,ar 8.43a / lv 8.53a,ar 9.30a / lv 9.40a,ar 9.48a / lv 9.58a,ar 2.20p / lv 2.30p,ar 6.15p / lv 6.25p,ar 7.50p / lv 8.10p,ar 6.35p / lv 6.50p,,ar 6.05a / lv 6.15a,ar 10.10a,,,
