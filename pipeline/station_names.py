@@ -91,7 +91,7 @@ BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
               'Dominion Atlantic': 'DAR', 'Saratoga & Encampment Valley': 'SE&V', 'Laramie, North Park & Western': 'LNP&W', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
 ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P', 'panrr': 'Panama RR',   # Brendan, 30 Nov 2026 (was Milwaukee)
-            'up': 'UP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
+            'up': 'UP', 'sp': 'SP', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
@@ -100,7 +100,7 @@ OWNER_NAME = {'CRI&P': 'Rock Island', 'CGW': 'Chicago Great Western', 'CSS&SB': 
               'NS&T': 'Niagara, St. Catharines & Toronto', 'L&PS': 'London & Port Stanley', 'QRL&P': 'Quebec Railway, Light & Power', 'GRR': 'Grand River Railway',
               'L&N': 'Lake Erie & Northern', 'BCER': 'B.C. Electric', 'WP&Y': 'White Pass & Yukon', 'SI': 'Spokane International', 'ACR': 'Algoma Central',
               'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road', 'WI&M': 'Washington, Idaho & Montana', 'Panama RR': 'Panama Railroad', 'BA&P': 'Butte, Anaconda & Pacific',
-              'UP': 'Union Pacific', 'SP&S': 'Spokane, Portland & Seattle', 'NYC': 'New York Central', 'D&H': 'Delaware & Hudson', 'Rutland': 'Rutland Railroad',
+              'UP': 'Union Pacific', 'SP': 'Southern Pacific', 'SP&S': 'Spokane, Portland & Seattle', 'NYC': 'New York Central', 'D&H': 'Delaware & Hudson', 'Rutland': 'Rutland Railroad',
               'B&M': 'Boston & Maine', 'New Haven': 'New York, New Haven & Hartford', 'PRR': 'Pennsylvania Railroad', 'B&O': 'Baltimore & Ohio', 'LV': 'Lehigh Valley',
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',

@@ -1016,7 +1016,10 @@
         "timetables_up/up_t066.csv",
         "timetables_up/up_t074.csv",
         "timetables_up/up_t078.csv",
-        "timetables_up/up_t092.csv"
+        "timetables_up/up_t092.csv",
+        "traces/up/la_union_access.geojson",
+        "traces/sp/sp_overland.geojson",
+        "traces/sp/benicia_bridge.geojson"
       ]
     }
   ]

@@ -3,8 +3,8 @@ Saratoga & Encampment Valley and the Laramie, North Park & Western (UP subsidiar
 row's zone; shown in Pacific time). Machinery: ab_lines.py with the track and places of up_lines.py. The main lines are built first, one file at a time, so the
 branches find their junction stations on the map; a file whose end stations are not placed yet is tried again after the others.
 Not built here: the lines built in October (wa_build.py: Portland - Pendleton - Spokane, Washington and the Camas Prairie, so Tables 5g - 5l, 56, 58, 60, 61, 62, 65 and
-74 are not used; Table 5's trains end at Pendleton and are joined to the Oregon line there; Tables 57 and 66 are built from Colfax and Tekoa only); Ogden - Oakland -
-San Francisco over the Southern Pacific (Tables 1e, 2b: waiting for the SP track, Brendan 2 Dec 2026); the condensed Salt Lake City - Los Angeles rows of Tables 1f
+74 are not used; Table 5's trains end at Pendleton and are joined to the Oregon line there; Tables 57 and 66 are built from Colfax and Tekoa only); the ferry Oakland Pier - San Francisco (Tables 1e and 2b are built to
+Oakland Pier over the Southern Pacific, Brendan 2 Dec 2026); the condensed Salt Lake City - Los Angeles rows of Tables 1f
 and 2a (Table 3 has the same trains in full)."""
 import glob, os, re
 import up_lines, ab_table, ab_lines
@@ -12,12 +12,14 @@ from ab_lines import build, trace, report
 HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ' Shown in Pacific time: two hours earlier than the Central time printed, an hour earlier than the Mountain time.'
 SRC = 'Official Guide, May 1948'
-SKIP = {'up_t001e', 'up_t002b', 'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
+SKIP = {'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
         'up_t058a', 'up_t058b', 'up_t060', 'up_t061', 'up_t062', 'up_t065', 'up_t074'}
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']
 JOIN = {'up_t003a': ['up_t003a', 'up_t003c'], 'up_t003d': ['up_t003d', 'up_t003b']}   # Table 3 is printed in two halves meeting at Leith (no times there): one line each way
-OVER = {'up_t043': dict(force=[('Burley, Idaho', 'Declo, Idaho')]), 'up_t037b': dict(force=[('Ucon, Idaho', 'Menan, Idaho'), ('Menan, Idaho', 'St. Anthony, Idaho'), ('Idaho Falls, Idaho', 'Ucon, Idaho')]),'up_t005e': dict(b='Pendleton, Ore.'), 'up_t005f': dict(a='Pendleton, Ore.'),
+OVER = {'up_t001e': dict(b='Oakland Pier, Calif.', short='UP Table 1 (SP)', long='Ogden – Reno – Sacramento – Oakland Pier (Southern Pacific)'),
+        'up_t002b': dict(a='Oakland Pier, Calif.', short='UP Table 2 (SP)', long='Oakland Pier – Sacramento – Reno – Ogden (Southern Pacific)'),
+        'up_t043': dict(force=[('Burley, Idaho', 'Declo, Idaho')]), 'up_t037b': dict(force=[('Ucon, Idaho', 'Menan, Idaho'), ('Menan, Idaho', 'St. Anthony, Idaho'), ('Idaho Falls, Idaho', 'Ucon, Idaho')]),'up_t005e': dict(b='Pendleton, Ore.'), 'up_t005f': dict(a='Pendleton, Ore.'),
         'up_t057': dict(a='Colfax, Wash.', short='UP Table 67', long='Colfax – Pullman – Moscow'),
         'up_t066': dict(a='Tekoa, Wash.', long='Tekoa – Plummer – Harrison – Wallace'),
         'up_sev': dict(rail='upmw', label='Saratoga & Encampment Valley', short='SE&V', src='SE&V (Official Guide, May 1948; table of May 5, 1942)'),

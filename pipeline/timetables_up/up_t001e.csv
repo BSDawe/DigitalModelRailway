@@ -1,6 +1,7 @@
 # Union Pacific Table 1 (Official Guide, May 1948; February 29, 1948; page 833): the Southern Pacific rows, Ogden - Reno - Truckee - Sacramento - San Francisco, for Nos. 101
 # City of San Francisco, 27 San Francisco Overland and 23 Gold Coast (Ogden Mountain time; Reno and west Pacific time). Miles from Omaha. NOT BUILT YET (wants SP track).
-# San Francisco: the trains end at Oakland Pier, the ferry on to San Francisco (the table prints San Francisco only).
+# San Francisco: the trains end at Oakland Pier, the ferry on to San Francisco (the table prints San Francisco only). Oakland Pier row (mile 1771) added by Claude: times
+# ESTIMATED (~), 25 minutes before the printed San Francisco arrival (the ferry crossing); built to Oakland Pier, the ferry not drawn yet.
 #train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" from="Omaha" note="Streamliner City of San Francisco, No. 101, over the Southern Pacific from Ogden."
 #train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" from="Omaha" note="San Francisco Overland, No. 27, over the Southern Pacific from Ogden."
 #train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" from="Omaha" note="Gold Coast, No. 23, over the Southern Pacific from Ogden."
@@ -9,4 +10,5 @@ mile,station,principal,prov,tz,No101,No27,No23
 1530,"Reno, Nev.",1,NV,P,2.27a,11.11a,10.50p
 1565,"Truckee, Calif.",1,CA,P,,12.09p,12.01a
 1683,"Sacramento, Calif.",1,CA,P,6.55a,4.10p,5.05a
+1771,"Oakland Pier, Calif.",1,CA,P,~8.50a,~6.25p,~8.25a
 1775,"San Francisco, Calif.",1,CA,P,ar 9.15a,ar 6.50p,ar 8.50a

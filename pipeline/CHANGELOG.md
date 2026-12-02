@@ -3781,3 +3781,15 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   lve. 11.30 p.m. Pacific time; ab_lines.trips_of counted the departure a day after the arrival. Fixed in up_lines.py (a wrapper: a stand or run of more than 20 hours on a UP
   line is taken back a day, with every later time); ab_lines.py itself is unchanged so the other steps are not re-run. Checked: no other train on the map has such a stand.
   Now arr. 11.20 p.m., lve. 11.30 p.m. Pacific.
+
+## Version 294 (2 Dec 2026)
+
+- The UP's San Francisco trains over the Southern Pacific, Ogden - Reno - Truckee - Sacramento - Oakland Pier (Tables 1e and 2b: Nos. 101 / 102 City of San Francisco, 27 / 28
+  San Francisco Overland, 23 / 24 Gold Coast), joined to the UP pieces at Ogden. Brendan (2 Dec 2026): the Central Pacific line is good enough for now; the Harriman second
+  line in the Sierra (used by eastbound trains) to be modelled later. Track: tools/sp_import.py -> traces/sp/sp_overland.geojson (Mississippi Rails Southern_Pacific.kmz, Utah west
+  of Ogden, Nevada and northern California; the Lucin Cutoff is in it) and Brendan's Martinez - Benicia bridge (traces/sp/benicia_bridge.geojson). 773 mi traced, 781 / 778 printed
+  to Oakland Pier. Oakland Pier at Brendan's point; its times ESTIMATED, 25 minutes from the printed San Francisco times (the ferry, not drawn yet). Stations Reno, Truckee,
+  Sacramento, Oakland Pier get SP_ ids (for the SP lines to come).
+- Southern Pacific track colour: Black Widow charcoal (Brendan, 2 Dec 2026), #2C2D31 (dark theme #B4B8BF; Claude's shades); owner 'sp', legend "Southern Pacific".
+- Los Angeles Union Station: the UP access is Brendan's trace (traces/up/la_union_access.geojson), replacing Claude's 0.7 km link.
+- Filed, not used yet: Brendan's C&NW Council Bluffs connector (traces/cnw/council_bluffs_connector.geojson), for the C&NW Chicago - Omaha trains.

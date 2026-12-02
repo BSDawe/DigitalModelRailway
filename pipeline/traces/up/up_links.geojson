@@ -72,26 +72,6 @@
 {
 "type": "Feature",
 "properties": {
-"name": "Los Angeles: the LA&SL to Union Passenger Terminal (opened 1939; not in the KMZ; 0.7 km, Claude)",
-"est": false
-},
-"geometry": {
-"type": "LineString",
-"coordinates": [
-[
--118.2282585,
-34.0526875
-],
-[
--118.23525,
-34.05515
-]
-]
-}
-},
-{
-"type": "Feature",
-"properties": {
 "name": "St. Paul, Nebr.: the Loup City branch to the Grand Island line (a gap in the KMZ, 230 m)",
 "est": false
 },

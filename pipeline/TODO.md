@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 293).
+Last updated 2 December 2026 (Version 294).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -10,15 +10,14 @@ Last updated 2 December 2026 (Version 293).
 
 ## Waiting for Brendan
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
-- [ ] Southern Pacific Ogden - Oakland - San Francisco for the UP through trains (Tables 1e, 2b; Brendan, 2 Dec 2026): the SP KMZ (private repo traces/msrails/Southern_Pacific.kmz) lacks the
-  Benicia trace and Harriman improvements in California, which Brendan will provide. Points on file: San Francisco Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W; "for transcontinental
-  purposes"), Oakland (37 48 56.11 N, 122 17 50.72 W: Oakland 16th Street) and Oakland Pier (37 48 36.0 N, 122 19 33.6 W); Oakland - San Francisco by ferry, unless the SP table says buses.
-  Received (2 Dec 2026): Brendan's Martinez - Benicia bridge trace (1930), traces/sp/benicia_bridge.geojson; both ends meet the SP KMZ track (14 m and 5 m). The Lucin Cutoff is in the KMZ ("Lucin UT to Ogden UT", built 1902 - 1904). Still to come (Brendan, 2 Dec 2026): probably only the Harriman line in the Sierra (the line changes and second track over Donner); then build Ogden - Oakland Pier and the ferry.
+- [ ] Southern Pacific for the UP San Francisco trains: BUILT to Oakland Pier in V294 (Central Pacific line). Still to do: the Oakland Pier - San Francisco (Union Ferry Depot,
+  37 47 43.80 N, 122 23 35.99 W) ferry, with the SP tables (ferry or bus: the table will say); the Harriman second line in the Sierra, used by eastbound trains as a paired track
+  (Brendan, 2 Dec 2026: later); Oakland 16th Street (37 48 56.11 N, 122 17 50.72 W) when a table times it.
 - [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
 - [ ] Butte, Mont.: the Union Pacific station (Brendan, 2 Dec 2026: to the to-do list). The UP trains (Table 29, Nos. 29 - 34) end at the end of the KMZ piece meanwhile; a station point wanted.
-- [ ] UP links in traces/up/up_links.geojson drawn solid in V291: Ogden (1.6 km) and the Los Angeles Union Station approach (0.7 km). Brendan (2 Dec 2026): he would have drawn them dashed and will fix them himself shortly; wait for his traces (links of 1 km and more are not "trivially short").
+- [ ] UP Ogden link (traces/up/up_links.geojson, 1.6 km, drawn solid in V291): Brendan would have drawn it dashed and will fix it (2 Dec 2026). Los Angeles Union Station: his trace, V294.
 - [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours for now. A Santa Fe colour is wanted (Brendan, 2 Dec 2026: "we can fix that later"); do it when the Santa Fe comes in or when he asks.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
@@ -356,6 +355,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 294 (2 Dec 2026)
+- UP San Francisco trains to Oakland Pier over the SP; SP charcoal; Brendan's Los Angeles Union Station access; C&NW Council Bluffs connector filed.
+
 ### Done in Version 293 (2 Dec 2026)
 - UP No. 105 no longer stands 24 hours at Huntington (arr. Mountain 12.20 a.m. / lve. Pacific 11.30 p.m.).
 

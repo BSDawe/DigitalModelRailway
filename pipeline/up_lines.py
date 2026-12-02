@@ -48,6 +48,11 @@ def _graph():
             pr = f['properties']
             own = 'np' if 'Trackage Rights on NP' in pr.get('folder', '') else None
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', own)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'la_union_access.geojson')))['features']:   # Brendan's UP access to Los Angeles Union Station (2 Dec 2026)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        for fn in ('sp_overland.geojson', 'benicia_bridge.geojson'):     # the Southern Pacific, Ogden - Oakland Pier (tools/sp_import.py; Brendan's Benicia bridge): SP track
+            for f in json.load(open(os.path.join(HERE, 'traces', 'sp', fn)))['features']:
+                add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')
         for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'up_links.geojson')))['features']:   # short gaps in the KMZ, and estimated links (dashed)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'est' if f['properties'].get('est') else None)
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
@@ -59,6 +64,7 @@ HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passeng
         ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
         ('salt lake city', 'UT'): (-111.9053633, 40.7719253, 'Salt Lake City: the UP depot tracks at South Temple (estimated)'),
         ('wells', 'NV'): (-114.9754994, 41.1129537, 'Wells: the end of the KMZ piece (estimated)'),
+        ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
 SHARE = {('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('pendleton', 'OR'): 'UP_PENDLETON',
          ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
@@ -128,8 +134,10 @@ def _anchors():
                     if km(e, t) < 4.0: ANCH[k] = e
     for k, v in seed.items(): ANCH.setdefault(k, v)
     return ANCH
+SP_ST = {('reno', 'NV'), ('truckee', 'CA'), ('sacramento', 'CA'), ('oakland pier', 'CA')}   # Southern Pacific stations (ids SP_..., for the SP lines to come)
 def gid(name):
     n, st = split(name); c = canon(n)
+    if (c, st) in SP_ST: return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
 def place(name):
     n, st = split(name); c = canon(n)
