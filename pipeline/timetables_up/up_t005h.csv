@@ -1,0 +1,12 @@
+# Union Pacific, Table 5 continued (page 839): Nos. 65 / 66, Spokane - Umatilla - Pendleton, and the Walla Walla sections 17W / 18W. PACIFIC TIME. NOT BUILT YET.
+# No. 66: Pendleton *12.30 a.m., Echo f1.22, Stanfield f1.30, Hermiston f1.55, Umatilla arr. 2.20, Spokane arr. 7.40 a.m. No. 65: Spokane *7.40 p.m., Umatilla 12.20 a.m., Hermiston
+# f12.29, Pendleton arr. 1.30 a.m. (Pendleton - Umatilla mileage: Hermiston 1604, Umatilla 1610 from Omaha; Pendleton 1568.)
+#train col=No66 num=66 dir=down days="daily" kind=passenger note="No. 66, Pendleton - Umatilla - Spokane."
+#train col=No65 num=65 dir=up days="daily" kind=passenger note="No. 65, Spokane - Umatilla - Pendleton."
+mile,station,principal,prov,tz,No66,No65
+0,"Pendleton, Ore.",1,OR,P,lv 12.30a,ar 1.30a
+24,"Echo, Ore.",0,OR,P,f1.22a,
+27,"Stanfield, Ore.",0,OR,P,f1.30a,
+36,"Hermiston, Ore.",0,OR,P,f1.55a,f12.29a
+42,"Umatilla, Ore.",1,OR,P,2.20a,12.20a
+227,"Spokane, Wash.",1,WA,P,ar 7.40a,lv 7.40p

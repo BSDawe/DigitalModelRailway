@@ -1,0 +1,78 @@
+# Union Pacific, Table 5 continued (Official Guide, May 1948; April 4, 1948; Brendan's images of page 839, 1 Dec 2026): Mountain Home - Boise - Nampa - Huntington - La Grande -
+# Pendleton - The Dalles (continued next page). MOUNTAIN TIME to Huntington (arr.), PACIFIC TIME from Huntington (lve.). Miles from Omaha. NOT BUILT YET.
+# All through trains run "Via Boise. Main Line." (Orchard - Boise - Nampa, not the Orchard - Kuna - Nampa cut-off) and "Via Cut-off" Hinkle - Ordnance (not through Umatilla).
+# No. 105 Mountain Home printed * without a time. Signs without times (n, d, c, y, z, p, psi, #, solid square: Tuesday only) not entered.
+# Pendleton - Walla Walla - Spokane sections of Nos. 17 and 18 and the Spokane trains (Nos. 19 / 20, 65 / 66) are in up_t005g.csv.
+# Part e: westbound.
+#train col=No17 num=17 dir=down days="daily" kind=passenger name="Portland Rose" from="Denver" to="Portland" note="Portland Rose, No. 17."
+#train col=No11 num=11 dir=down days="daily" kind=passenger name="Idahoan" from="Omaha" to="Portland" note="Idahoan, No. 11."
+#train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" from="Omaha" to="Portland" note="City of Portland, No. 105."
+mile,station,principal,prov,tz,No17,No11,No105
+1246,"Mountain Home, Idaho",1,ID,M,lv 2.42p,lv 3.53a,
+1263,"Sunnyside, Idaho",0,ID,M,,,
+1267,"Orchard, Idaho",0,ID,M,,,
+1274,"Leone, Idaho",0,ID,M,,,
+1286,"Shafer, Idaho",0,ID,M,,,
+1289,"Hillcrest, Idaho",0,ID,M,,,
+1293,"Boise, Idaho",1,ID,M,ar 3.35p / lv 3.45p,ar 4.45a / lv 4.55a,10.30p
+1295,"Perkins, Idaho",0,ID,M,,,
+1299,"Beatty, Idaho",0,ID,M,,,
+1301,"Meridian, Idaho",0,ID,M,f3.56p,5.11a,
+1312,"Nampa, Idaho",1,ID,M,ar 4.15p / lv 4.25p,ar 5.35a / lv 5.50a,f10.53p
+1316,"Moss, Idaho",0,ID,M,,,
+1321,"Caldwell, Idaho",1,ID,M,4.40p,6.05a,f11.03p
+1328,"Notus, Idaho",0,ID,M,4.50p,,
+1336,"Parma, Idaho",0,ID,M,5.00p,,
+1344,"Nyssa, Ore.",1,OR,M,5.10p,6.31a,f11.23p
+1347,"Arcadia, Ore.",0,OR,M,,,
+1354,"Ontario, Ore.",1,OR,M,5.28p,6.45a,f11.34p
+1358,"Payette, Idaho",1,ID,M,5.38p,6.55a,f11.40p
+1365,"Crystal, Idaho",0,ID,M,,,
+1371,"Weiser, Idaho",1,ID,M,5.55p,7.13a,f11.52p
+1377,"Eaton, Idaho",0,ID,M,,,
+1381,"Cobb, Ore.",0,OR,M,,,
+1385,"Old's Ferry, Idaho",0,ID,M,,,
+1394,"Huntington, Ore.",1,OR,M/P,ar 6.35p / lv 5.50p,ar 7.50a / lv 7.05a,ar 12.20a / lv 11.30p
+1399,"Lime, Ore.",0,OR,P,,,
+1406,"Weatherby, Ore.",0,OR,P,,,
+1415,"Durkee, Ore.",0,OR,P,,,
+1421,"Oxman, Ore.",0,OR,P,,,
+1428,"Pleasant Valley, Ore.",0,OR,P,,,
+1442,"Baker, Ore.",1,OR,P,7.25p,8.35a,f12.46a
+1446,"Wing, Ore.",0,OR,P,,,
+1452,"Haines, Ore.",0,OR,P,,f8.48a,
+1462,"North Powder, Ore.",0,OR,P,,f9.00a,
+1468,"Sago, Ore.",0,OR,P,,,
+1471,"Telocaset, Ore.",0,OR,P,,,
+1475,"Crooks, Ore.",0,OR,P,,,
+1481,"Union Junction, Ore.",0,OR,P,,,
+1485,"Hot Lake, Ore.",0,OR,P,,,
+1494,"La Grande, Ore.",1,OR,P,9.00p,10.05a,1.46a
+1497,"Perry, Ore.",0,OR,P,,,
+1502,"Hilgard, Ore.",0,OR,P,,,
+1513,"Kamela, Ore.",0,OR,P,,,
+1519,"Meacham, Ore.",0,OR,P,,,
+1526,"Huron, Ore.",0,OR,P,,,
+1536,"Duncan, Ore.",0,OR,P,,f11.30a,
+1547,"Gibbon, Ore.",0,OR,P,,,
+1551,"Thorn Hollow, Ore.",0,OR,P,,,
+1557,"Cayuse, Ore.",0,OR,P,,,
+1568,"Pendleton, Ore.",1,OR,P,ar 11.40p / lv 12.10a,ar 12.25p / lv 12.35p,ar 3.50a / lv 3.55a
+1572,"Rieth, Ore.",0,OR,P,,,
+1585,"Nolin, Ore.",0,OR,P,,,
+1592,"Echo, Ore.",0,OR,P,,,
+1595,"Stanfield, Ore.",0,OR,P,,,
+1600,"Hinkle, Ore.",1,OR,P,,,
+1613,"Ordnance, Ore.",0,OR,P,f1.13a,f1.39p,
+1620,"Boardman, Ore.",0,OR,P,,,
+1635,"Heppner Junction, Ore.",0,OR,P,,,
+1646,"Arlington, Ore.",1,OR,P,2.20a,2.25p,
+1654,"Blalock, Ore.",0,OR,P,,,
+1660,"Quinton, Ore.",0,OR,P,,,
+1668,"Goff, Ore.",0,OR,P,,,
+1674,"Rufus, Ore.",0,OR,P,,,
+1677,"Grant, Ore.",0,OR,P,,,
+1680,"Biggs, Ore.",0,OR,P,,,
+1683,"Miller, Ore.",0,OR,P,,,
+1687,"Celilo, Ore.",0,OR,P,,,
+1700,"The Dalles, Ore.",1,OR,P,ar 3.50a,ar 3.45p,ar 6.10a

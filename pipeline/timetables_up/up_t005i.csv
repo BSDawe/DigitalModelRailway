@@ -1,0 +1,9 @@
+# Union Pacific, Table 5 continued (page 839): the Pendleton - Walla Walla - Spokane sections of No. 17 Portland Rose (westbound column) and No. 18 (eastbound column). PACIFIC TIME.
+# NOT BUILT YET (stations between in Table 57).
+# TO CHECK: Walla Walla 5.30 a.m. - Spokane 7.40 a.m. (205 mi in 2 h 10 min) and Spokane 7.40 p.m. - Walla Walla 9.45 p.m. cannot both be right as read; entered as read.
+#train col=No17W num=17 dir=down days="daily" kind=passenger name="Portland Rose" note="Portland Rose, Spokane section: Pendleton - Walla Walla - Spokane."
+#train col=No18W num=18 dir=up days="daily" kind=passenger name="Portland Rose" note="Portland Rose, Spokane section: Spokane - Walla Walla - Pendleton."
+mile,station,principal,prov,tz,No17W,No18W
+0,"Pendleton, Ore.",1,OR,P,lv 12.30a,ar 1.30a
+47,"Walla Walla, Wash.",1,WA,P,5.30a,9.45p
+252,"Spokane, Wash.",1,WA,P,ar 7.40a,lv 7.40p

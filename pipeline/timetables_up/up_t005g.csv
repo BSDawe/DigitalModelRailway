@@ -1,0 +1,11 @@
+# Union Pacific, Table 5 continued (page 839): the Spokane trains and sections. PACIFIC TIME. NOT BUILT YET (Spokane - Umatilla in Table 56, Pendleton - Walla Walla - Spokane in
+# Table 57: stations between wanted). Spokane No. 19: Spokane - Umatilla - The Dalles (to Portland); No. 20 back. No. 65 Spokane - Umatilla - Hermiston - Pendleton, No. 66 back
+# (Pendleton - Echo - Stanfield - Hermiston - Umatilla - Spokane). Nos. 17W / 18W: the Walla Walla - Spokane sections of Nos. 17 and 18 (Pendleton 12.30 a.m. - Spokane 7.40 a.m.;
+# Spokane 7.40 p.m. - Pendleton 1.30 a.m.). Each train in its own row group; miles per route not printed except Umatilla 1610 / Spokane 185 from Umatilla.
+#train col=No19 num=19 dir=down days="daily" kind=passenger name="Spokane" note="Spokane, No. 19, Spokane - Umatilla - The Dalles - Portland."
+#train col=No20 num=20 dir=up days="daily" kind=passenger name="Spokane" note="Spokane, No. 20, Portland - The Dalles - Umatilla - Spokane."
+mile,station,principal,prov,tz,No19,No20
+0,"Spokane, Wash.",1,WA,P,lv 9.30p,ar 7.00a
+185,"Umatilla, Ore.",1,OR,P,2.20a,1.50a
+221,"Arlington, Ore.",1,OR,P,3.29a,12.39a
+275,"The Dalles, Ore.",1,OR,P,ar 4.50a,lv 11.25p
