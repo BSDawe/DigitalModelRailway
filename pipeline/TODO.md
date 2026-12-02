@@ -12,6 +12,10 @@ Last updated 2 December 2026 (Version 297).
 - [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
+- [ ] Directional running (Brendan, 2 Dec 2026, for a future rebuild): SP and WP paired track in the Nevada desert, Weso (near Winnemucca) - Alazon (near Wells): eastbound
+  trains on the former Western Pacific track, westbound on the Southern Pacific (source he cited: https://www.amtraktrains.com/threads/are-there-eastbound-tracks-and-westbound-tracks-on-the-north-empire-builder-route-for-example.79229/).
+  It dates from the USRA period (Brendan: "starting after the USRA"; check that it was in force in 1948). Build it with the revised SP track and the WP track, together with the
+  Harriman second line in the Sierra (eastbound trains). Needs: per-direction routing on one line (the 'L' Loop precedent: two lines, one per direction, shared track drawn once).
 - [ ] Southern Pacific for the UP San Francisco trains: BUILT to Oakland Pier in V294 (Central Pacific line). Still to do: the Oakland Pier - San Francisco (Union Ferry Depot,
   37 47 43.80 N, 122 23 35.99 W) ferry, with the SP tables (ferry or bus: the table will say); the Harriman second line in the Sierra, used by eastbound trains as a paired track
   (Brendan, 2 Dec 2026: later); Oakland 16th Street (37 48 56.11 N, 122 17 50.72 W) when a table times it.
