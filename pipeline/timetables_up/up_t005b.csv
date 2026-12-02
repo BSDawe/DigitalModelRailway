@@ -1,0 +1,75 @@
+# Union Pacific, Table 5, Chicago, Omaha, Spokane, Portland, Tacoma and Seattle (Official Guide, May 1948; April 1948; Brendan's images of page 838, 1 Dec 2026): Green River -
+# Granger - Pocatello - Shoshone - Mountain Home (continued next page). MOUNTAIN TIME. Miles from Omaha. NOT BUILT YET. The trains leave the main line at Granger (Tables 1 / 2).
+# Columns: 21-17 Pacific-Portland Rose (No. 21 to Green River, No. 17 on: entered No17; its Cheyenne 6.25 p.m. and Green River arr. 1.50 a.m. are No. 21's, No. 17 coming
+# from Denver by the Borie cut-off), 1-3-11 Los Angeles Limited-Idahoan (No. 11 the Idahoan from Green River, with No. 3's Utahn times from Cheyenne: entered No11),
+# 105 City of Portland; eastbound 106, 12-4-28 Idahoan-Overland (entered No12), 18-22 Portland Rose-Pacific (entered No18). Nos. 49 / 50 run Pocatello - Minidoka - Buhl
+# (Table 40). Signs without times (h, c, a, the stepped bars, #, psi) not entered. The Salt Lake City - Ogden - Pocatello sections are in up_t005c.csv. Not entered: the
+# C.&N.W., Wabash and UP Kansas City - Denver - Cheyenne head rows (Tables 1 - 4), West Yellowstone (summer), Shoshone - Sun Valley (motor bus, dot sign).
+# Part b: eastbound, read upward. Miles from Mountain Home. No. 106 Mountain Home printed * without a time: from Glenn's Ferry.
+#train col=No106 num=106 dir=down days="daily" kind=passenger name="City of Portland" from="Portland" to="Omaha" note="City of Portland, No. 106."
+#train col=No12 num=12 dir=down days="daily" kind=passenger name="Idahoan" from="Portland" to="Omaha" note="Idahoan, No. 12."
+#train col=No18 num=18 dir=down days="daily" kind=passenger name="Portland Rose" from="Portland" to="Denver" note="Portland Rose, No. 18."
+#train col=No50 num=50 dir=down days="daily" kind=passenger from="Buhl" to="Salt Lake City" note="No. 50."
+mile,station,principal,prov,tz,No106,No12,No18,No50
+0,"Mountain Home, Idaho",1,ID,M,,lv 11.37p,lv 12.47p,
+10,"Reverse, Idaho",0,ID,M,,,,
+19,"Hammett, Idaho",0,ID,M,,,,
+28,"Glenn's Ferry, Idaho",1,ID,M,lv 6.55a,12.30a,1.35p,
+35,"King Hill, Idaho",0,ID,M,,,,
+51,"Bliss, Idaho",0,ID,M,,,,
+64,"Gooding, Idaho",0,ID,M,,1.20a,2.25p,
+80,"Shoshone, Idaho",1,ID,M,7.50a,1.42a,2.50p,
+88,"Dietrich, Idaho",0,ID,M,,,,
+93,"Besslen, Idaho",0,ID,M,,,,
+98,"Owinza, Idaho",0,ID,M,,,,
+106,"Senter, Idaho",0,ID,M,,,,
+113,"Kimama, Idaho",0,ID,M,,,,
+129,"Minidoka, Idaho",1,ID,M,f8.34a,2.42a,3.50p,lv 9.40p
+135,"Hawley, Idaho",0,ID,M,,,,
+146,"Wapi, Idaho",0,ID,M,,,,f10.05p
+155,"Coolidge, Idaho",0,ID,M,,,,
+163,"American Falls, Idaho",0,ID,M,,3.20a,f4.29p,10.35p
+172,"Bannock, Idaho",0,ID,M,,,,
+178,"Michaud, Idaho",0,ID,M,,,,f10.58p
+188,"Pocatello, Idaho",1,ID,M,ar 9.30a / lv 9.40a,ar 3.55a / lv 4.20a,ar 5.05p / lv 5.30p,ar 11.25p
+194,"Portneuf, Idaho",0,ID,M,,,,
+200,"Inkom, Idaho",0,ID,M,,,,
+205,"Onyx, Idaho",0,ID,M,,,,
+210,"McCammon, Idaho",0,ID,M,,4.50a,,
+217,"Topaz, Idaho",0,ID,M,,,,
+222,"Lava Hot Springs, Idaho",0,ID,M,,5.06a,f6.15p,
+224,"Blaser, Idaho",0,ID,M,,,,
+227,"Broxon, Idaho",0,ID,M,,,,
+231,"Pebble, Idaho",0,ID,M,,,,
+236,"Kinport, Idaho",0,ID,M,,,,
+240,"Bancroft, Idaho",0,ID,M,,5.30a,f6.44p,
+245,"Talmage, Idaho",0,ID,M,,,,
+250,"Alexander, Idaho",0,ID,M,,,7.00p,
+256,"Soda Springs, Idaho",1,ID,M,,5.54a,7.14p,
+262,"Rose, Idaho",0,ID,M,,,,
+266,"Manson, Idaho",0,ID,M,,,,
+270,"Cavanaugh, Idaho",0,ID,M,,,,
+275,"Georgetown, Idaho",0,ID,M,,,,
+280,"Pescadero, Idaho",0,ID,M,,,,
+287,"Montpelier, Idaho",1,ID,M,11.30a,6.45a,8.10p,
+294,"Dingle, Idaho",0,ID,M,,,,
+299,"Harer, Idaho",0,ID,M,,,,
+304,"Pegram, Idaho",0,ID,M,,f7.07a,,
+310,"Border, Wyo.",0,WY,M,,,,
+314,"Marse, Idaho",0,ID,M,,,,
+318,"Cokeville, Wyo.",0,WY,M,,7.24a,8.48p,
+324,"Pixley, Wyo.",0,WY,M,,,,
+330,"Beckwith, Wyo.",0,WY,M,,,,
+335,"Carlson, Wyo.",0,WY,M,,,,
+339,"Sage, Wyo.",0,WY,M,,f7.45a,,
+342,"Orr, Wyo.",0,WY,M,,,,
+346,"Nugget, Wyo.",0,WY,M,,,,
+351,"Fossil, Wyo.",0,WY,M,,f8.03a,,
+359,"Moyer Junction, Wyo.",0,WY,M,,,,
+362,"Kemmerer, Wyo.",1,WY,M,f12.47p,8.26a,9.50p,
+368,"Waterfall, Wyo.",0,WY,M,,,,
+377,"Opal, Wyo.",0,WY,M,,f8.45a,,
+386,"Nutria, Wyo.",0,WY,M,,,,
+394,"Moxa, Wyo.",0,WY,M,,,,
+402,"Granger, Wyo.",1,WY,M,,f9.13a,,
+432,"Green River, Wyo.",1,WY,M,ar 2.00p / lv 2.10p,ar 9.50a / lv 10.20a,ar 11.15p / lv 12.25a,

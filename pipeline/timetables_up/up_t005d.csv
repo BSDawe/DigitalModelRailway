@@ -1,0 +1,8 @@
+# Union Pacific, Table 5 (page 838): Pocatello - Ogden - Salt Lake City sections, eastbound (see up_t005c.csv). MOUNTAIN TIME. NOT BUILT YET.
+#train col=No12S num=12 dir=down days="daily" kind=passenger name="Idahoan" from="Portland" note="Idahoan, Salt Lake City section (from Pocatello)."
+#train col=No18S num=18 dir=down days="daily" kind=passenger name="Portland Rose" from="Portland" note="Portland Rose, Salt Lake City section (from Pocatello)."
+#train col=No50 num=50 dir=down days="daily" kind=passenger from="Buhl" note="No. 50, Buhl - Minidoka - Pocatello - Salt Lake City."
+mile,station,principal,prov,tz,No12S,No18S,No50
+0,"Pocatello, Idaho",1,ID,M,lv 4.30a,lv 5.35p,lv 3.15a
+134,"Ogden, Utah",1,UT,M,8.00a,8.55p,6.35a
+170,"Salt Lake City, Utah",1,UT,M,ar 9.45a,ar 10.15p,ar 8.00a

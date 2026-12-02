@@ -1,0 +1,10 @@
+# Union Pacific, Table 5 (Official Guide, May 1948; April 1948; page 838): the Salt Lake City - Ogden - Pocatello sections. MOUNTAIN TIME. NOT BUILT YET.
+# Each is printed in a through train's column (21-17, 1-3-11, 12-4-28, 18-22) and 49 / 50: the Salt Lake City sections, joining or leaving those trains at Pocatello.
+# Entered with the column's number and an S (section) suffix in the column name; numbers as printed.
+#train col=No17S num=17 dir=down days="daily" kind=passenger name="Portland Rose" to="Portland" note="Portland Rose, Salt Lake City section (joins at Pocatello)."
+#train col=No11S num=11 dir=down days="daily" kind=passenger name="Idahoan" to="Portland" note="Idahoan, Salt Lake City section (joins at Pocatello)."
+#train col=No49 num=49 dir=down days="daily" kind=passenger to="Buhl" note="No. 49, Salt Lake City - Pocatello - Minidoka - Buhl."
+mile,station,principal,prov,tz,No17S,No11S,No49
+0,"Salt Lake City, Utah",1,UT,M,lv 11.55p,lv 5.45p,lv 8.00p
+36,"Ogden, Utah",1,UT,M,1.25a,7.20p,9.35p
+170,"Pocatello, Idaho",1,ID,M,ar 5.05a,ar 11.00p,ar 1.10a
