@@ -1,0 +1,12 @@
+# Union Pacific, Table 51, Nyssa and Marsing (page 848; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 363 / 364: local freight with caboose, hand baggage only (square), Monday and
+# Friday (z): entered as mixed. States of Overstreet, Adrian, Napton: Claude's guess (Oregon). 364 read upward.
+#train col=No363 num=363 dir=down days="Mon,Fri" kind=mixed note="No. 363, local freight with caboose, Nyssa - Homedale - Marsing."
+#train col=No364 num=364 dir=up days="Mon,Fri" kind=mixed note="No. 364, local freight with caboose, Marsing - Homedale - Nyssa."
+mile,station,principal,prov,tz,No363,No364
+0,"Nyssa, Ore.",1,OR,M,lv 8.45a,ar 1.15p
+8,"Overstreet, Ore.",0,OR,M,f9.20a,f12.40p
+11,"Adrian, Ore.",0,OR,M,f9.35a,f12.30p
+17,"Napton, Ore.",0,OR,M,f9.55a,f12.10p
+25,"Homedale, Idaho",1,ID,M,10.30a,11.45a
+31,"Claytonia, Idaho",0,ID,M,f10.50a,f11.25a
+33,"Marsing, Idaho",1,ID,M,ar 11.00a,lv 11.15a

@@ -1,0 +1,6 @@
+# Union Pacific, Table 43, Burley and Declo (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Mixed 387 / 388, daily except Sunday. 388 read upward.
+#train col=No387 num=387 dir=down days="ex Sun" kind=mixed note="Mixed No. 387, Burley - Declo."
+#train col=No388 num=388 dir=up days="ex Sun" kind=mixed note="Mixed No. 388, Declo - Burley."
+mile,station,principal,prov,tz,No387,No388
+0,"Burley, Idaho",1,ID,M,lv 12.01p,ar 1.10p
+9,"Declo, Idaho",1,ID,M,ar 12.30p,lv 12.40p

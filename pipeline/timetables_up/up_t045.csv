@@ -1,0 +1,16 @@
+# Union Pacific, Table 45, Shoshone and Sun Valley (Ketchum) (page 847; March, 1948). MOUNTAIN TIME. NOT BUILT YET. 341 / 342: local freight with combination coach-baggage car
+# (natural sign), daily except Sunday: entered as mixed. 342 read upward.
+#train col=No341 num=341 dir=down days="ex Sun" kind=mixed note="No. 341, local freight with coach-baggage car, Shoshone - Hailey - Sun Valley."
+#train col=No342 num=342 dir=up days="ex Sun" kind=mixed note="No. 342, local freight with coach-baggage car, Sun Valley - Hailey - Shoshone."
+mile,station,principal,prov,tz,No341,No342
+0,"Shoshone, Idaho",1,ID,M,lv 7.30a,ar 2.15p
+15,"Richfield, Idaho",1,ID,M,8.05a,1.35p
+22,"Pagari, Idaho",0,ID,M,f8.20a,f1.15p
+30,"Tikura, Idaho",0,ID,M,f8.40a,f12.55p
+34,"Priest, Idaho",0,ID,M,f8.50a,f12.45p
+37,"Picabo, Idaho",0,ID,M,9.00a,12.35p
+44,"Gannett, Idaho",0,ID,M,9.15a,f12.15p
+52,"Bellevue, Idaho",0,ID,M,9.35a,11.55a
+57,"Hailey, Idaho",1,ID,M,9.46a,11.35a
+63,"Gimlet, Idaho",0,ID,M,f9.59a,f11.15a
+69,"Sun Valley, Idaho",1,ID,M,ar 10.15a,lv 11.00a

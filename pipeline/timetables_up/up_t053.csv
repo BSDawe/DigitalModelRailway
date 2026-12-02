@@ -1,0 +1,11 @@
+# Union Pacific, Table 53, Payette and Emmett (page 848; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 383 / 384: local freight with passenger coach (solid triangle), daily except
+# Sunday: entered as mixed. 384 read upward.
+#train col=No383 num=383 dir=down days="ex Sun" kind=mixed note="No. 383, local freight with passenger coach, Payette - Emmett."
+#train col=No384 num=384 dir=up days="ex Sun" kind=mixed note="No. 384, local freight with passenger coach, Emmett - Payette."
+mile,station,principal,prov,tz,No383,No384
+0,"Payette, Idaho",1,ID,M,lv 7.00a,ar 2.45p
+5,"Fruitland, Idaho",0,ID,M,7.30a,2.25p
+7,"Buckingham, Idaho",0,ID,M,f7.40a,f2.06p
+17,"New Plymouth, Idaho",0,ID,M,8.00a,1.55p
+21,"Letha, Idaho",0,ID,M,f8.27a,f1.23p
+29,"Emmett, Idaho",1,ID,M,ar 8.50a,lv 1.00p

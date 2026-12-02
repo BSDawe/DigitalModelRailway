@@ -1,0 +1,10 @@
+# Union Pacific, Table 50, Caldwell and Wilder (page 848; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 361 / 362: local freight with caboose, hand baggage only (square), Tuesday,
+# Thursday and Saturday: entered as mixed. 362 read upward.
+#train col=No361 num=361 dir=down days="Tue,Thu,Sat" kind=mixed note="No. 361, local freight with caboose, Caldwell - Wilder."
+#train col=No362 num=362 dir=up days="Tue,Thu,Sat" kind=mixed note="No. 362, local freight with caboose, Wilder - Caldwell."
+mile,station,principal,prov,tz,No361,No362
+0,"Caldwell, Idaho",1,ID,M,lv 1.00p,ar 3.15p
+3.3,"Shelp, Idaho",0,ID,M,f1.15p,f3.00p
+7.3,"Greenleaf, Idaho",0,ID,M,f1.35p,f2.40p
+10.5,"Allendale, Idaho",0,ID,M,f1.50p,f2.25p
+11.3,"Wilder, Idaho",1,ID,M,ar 2.00p,lv 2.15p

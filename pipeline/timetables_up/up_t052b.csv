@@ -1,0 +1,16 @@
+# Union Pacific, Table 52, Ontario, Vale, Brogan. - Vale, Crane, Burns (page 848; February 29, 1948). MOUNTAIN TIME (note: Pacific time prevails in the territory, but the trains are
+# operated under Mountain time as shown). NOT BUILT YET. 359 / 360: local freight with passenger coach (solid triangle): entered as mixed; 360 daily except Sunday, 359 no day sign
+# printed (entered daily, as printed). 373 / 374 mixed, Tuesday, Thursday and Saturday (natural sign). Flag stops with no time (Kime, Bohna, Fort; Malheur Junction for 373 / 374, 360)
+# not entered. 359 lve. Ontario printed "f10.20". Up trains read upward.
+# Part b: Ontario - Vale - Brogan.
+#train col=No373 num=373 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed No. 373, Ontario - Vale - Brogan."
+#train col=No374 num=374 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 374, Brogan - Vale - Ontario."
+mile,station,principal,prov,tz,No373,No374
+0,"Ontario, Ore.",1,OR,M,lv 11.15a,ar 4.15p
+2,"Malheur Junction, Ore.",0,OR,M,,
+4,"Cairo, Ore.",0,OR,M,f11.30a,f3.55p
+7,"Luse, Ore.",0,OR,M,f11.40a,f3.47p
+10,"Mallett, Ore.",0,OR,M,f11.50a,f3.39p
+16,"Vale, Ore.",1,OR,M,ar 12.05p / lv 12.30p,ar 3.15p / lv 3.25p
+33,"Jamieson, Ore.",0,OR,M,f1.22p,f2.20p
+39,"Brogan, Ore.",1,OR,M,ar 1.45p,lv 2.00p

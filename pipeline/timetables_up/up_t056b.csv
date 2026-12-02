@@ -1,0 +1,6 @@
+# Union Pacific, Table 56 (page 848; April 4, 1948): Pendleton - Umatilla, Nos. 66 / 65 (see up_t056a.csv). PACIFIC TIME. NOT BUILT YET. 65 read upward.
+#train col=No66 num=66 dir=down days="daily" kind=passenger note="No. 66, Pendleton - Umatilla (- Spokane)."
+#train col=No65 num=65 dir=up days="daily" kind=passenger note="No. 65, (Spokane -) Umatilla - Pendleton."
+mile,station,principal,prov,tz,No66,No65
+0,"Pendleton, Ore.",1,OR,P,lv 12.30a,ar 1.30a
+42,"Umatilla, Ore.",1,OR,P,ar 2.20a,lv 12.20a

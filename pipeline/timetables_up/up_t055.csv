@@ -1,0 +1,16 @@
+# Union Pacific, Table 55, La Grande and Joseph (page 848; February 29, 1948). PACIFIC TIME. NOT BUILT YET. 304 / 305: local freight with combination coach-baggage car (dot), daily
+# except Sunday: entered as mixed. "18-304" / "305-17": connecting with Nos. 18 / 17 (Portland lve. 9.10 p.m., arr. 6.30 a.m.; not entered). 305 read upward.
+#train col=No304 num=304 dir=down days="ex Sun" kind=mixed note="No. 304, local freight with coach-baggage car, La Grande - Enterprise - Joseph."
+#train col=No305 num=305 dir=up days="ex Sun" kind=mixed note="No. 305, local freight with coach-baggage car, Joseph - Enterprise - La Grande."
+mile,station,principal,prov,tz,No304,No305
+0,"La Grande, Ore.",1,OR,P,lv 7.00a,ar 5.00p
+3,"Island City, Ore.",0,OR,P,f7.10a,f4.40p
+8,"Alicel, Ore.",0,OR,P,f7.22a,f4.25p
+12,"Imbler, Ore.",0,OR,P,7.32a,4.15p
+21,"Elgin, Ore.",1,OR,P,8.05a,3.50p
+34,"Looking Glass, Ore.",0,OR,P,f8.37a,f3.15p
+47,"Minam, Ore.",0,OR,P,9.10a,2.42p
+60,"Wallowa, Ore.",1,OR,P,9.50a,2.10p
+68,"Lostine, Ore.",0,OR,P,10.07a,1.53p
+78,"Enterprise, Ore.",1,OR,P,11.00a,1.30p
+84,"Joseph, Ore.",1,OR,P,ar 11.15a,lv 12.45p

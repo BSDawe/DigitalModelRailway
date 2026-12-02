@@ -1,0 +1,28 @@
+# Union Pacific, Table 40, Twin Falls Branch (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 573 / 574: motor (solid triangle, "Motor trains between Minidoka and Buhl");
+# 49 / 50 trains. All daily. Connections shown (not entered): 573 from Salt Lake City 11.55 p.m., Ogden 1.25, Pocatello 10.15 a.m.; 49 from Salt Lake City 8.00 p.m., Ogden 9.35,
+# Pocatello 3.30 a.m.; 574 to Pocatello 5.05 p.m., Ogden 8.55, Salt Lake City 10.15 p.m.; 50 to Pocatello 11.25 p.m., Ogden 6.35, Salt Lake City 8.00 a.m. Bickel and McMillan:
+# no stop shown. 574 / 50 read upward.
+#train col=No573 num=573 dir=down days="daily" kind=motor note="Motor No. 573, Minidoka - Twin Falls - Buhl."
+#train col=No49 num=49 dir=down days="daily" kind=passenger note="No. 49, Minidoka - Twin Falls - Buhl."
+#train col=No574 num=574 dir=up days="daily" kind=motor note="Motor No. 574, Buhl - Twin Falls - Minidoka."
+#train col=No50 num=50 dir=up days="daily" kind=passenger note="No. 50, Buhl - Twin Falls - Minidoka."
+mile,station,principal,prov,tz,No573,No49,No574,No50
+0,"Minidoka, Idaho",1,ID,M,lv 4.20p,lv 5.10a,ar 3.20p,ar 9.20p
+8,"Acequia, Idaho",0,ID,M,f4.35p,f5.23a,f2.55p,f8.59p
+14,"Rupert, Idaho",1,ID,M,4.50p,5.45a,2.45p,8.50p
+20,"Heyburn, Idaho",0,ID,M,4.58p,5.53a,2.30p,f8.35p
+22,"Burley, Idaho",1,ID,M,5.10p,6.13a,2.25p,8.30p
+26,"Starrh's Ferry, Idaho",0,ID,M,f5.18p,f6.21a,f2.12p,f8.12p
+34,"Milner, Idaho",0,ID,M,f5.29p,f6.31a,f2.00p,f8.00p
+36,"Parsons, Idaho",0,ID,M,f5.33p,f6.34a,f1.55p,f7.56p
+41,"Murtaugh, Idaho",0,ID,M,5.43p,6.44a,1.45p,7.47p
+45,"Bickel, Idaho",0,ID,M,,,,
+50,"Hansen, Idaho",0,ID,M,5.58p,6.58a,1.29p,7.32p
+53,"Kimberly, Idaho",0,ID,M,6.07p,7.06a,1.18p,7.22p
+56,"McMillan, Idaho",0,ID,M,,,,
+59,"Twin Falls, Idaho",1,ID,M,ar 6.20p / lv 6.35p,ar 7.20a / lv 7.40a,ar 12.50p / lv 1.05p,ar 6.55p / lv 7.10p
+63,"Curry, Idaho",0,ID,M,f6.46p,f7.47a,f12.40p,f6.46p
+66,"Filer, Idaho",0,ID,M,6.52p,7.52a,12.35p,6.41p
+69,"Peavey, Idaho",0,ID,M,f6.57p,f7.56a,f12.28p,f6.35p
+71,"Cedar, Idaho",0,ID,M,f7.02p,f8.00a,f12.24p,f6.30p
+74,"Buhl, Idaho",1,ID,M,ar 7.10p,ar 8.10a,lv 12.20p,lv 6.25p

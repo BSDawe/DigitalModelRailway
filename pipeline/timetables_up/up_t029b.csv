@@ -1,17 +1,29 @@
-# Union Pacific, Table 29 (page 846): Pocatello - Idaho Falls - St. Anthony - Ashton - West Yellowstone. MOUNTAIN TIME. Miles from Pocatello. NOT BUILT YET. Nos. 35 / 36 (square:
-# "Operates only during Yellowstone Park Season, June 20 to September 10": runs in July), with through cars from Chicago, Omaha, St. Louis, Kansas City, Denver, Green River (not
-# entered); "29-35" / "36-30": connecting with Nos. 29 / 30 at Pocatello. 33A / 34A: No. 33's Idaho Falls - Ashton section and No. 34's Ashton - Idaho Falls section. 34A / 36 read
-# upward.
+# Union Pacific, Tables 29 and 38 (Yellowstone Branch; pages 846 - 847; February 29, 1948): Pocatello - Idaho Falls - St. Anthony - Ashton - West Yellowstone. MOUNTAIN TIME.
+# Miles from Pocatello (Table 38's miles from Idaho Falls + 51). NOT BUILT YET. Nos. 35 / 36 (square: "Operates only during Yellowstone Park Season, June 20 to September 10": runs in
+# July); "29-35" / "36-30": connecting with Nos. 29 / 30 at Pocatello. 33A / 34A: No. 33's Idaho Falls - Ashton section ("33-45") and No. 34's Ashton - Idaho Falls section ("46-34");
+# Nos. 45 / 46 beyond Ashton are busses (through the Park), not entered, nor the other bus columns. MISPRINT: Table 38 prints No. 35 arr. Ashton 6.00, lve. 5.00; Table 29's 5.00 entered.
+# 34A / 36 read upward.
 #train col=No35 num=35 dir=down days="daily" kind=passenger note="No. 35 (Yellowstone Park season, June 20 - Sept. 10), Pocatello - Ashton - West Yellowstone."
 #train col=No33A num=33 dir=down days="daily" kind=passenger note="No. 33, Idaho Falls - St. Anthony - Ashton section."
 #train col=No34A num=34 dir=up days="daily" kind=passenger note="No. 34, Ashton - St. Anthony - Idaho Falls section."
 #train col=No36 num=36 dir=up days="daily" kind=passenger note="No. 36 (Yellowstone Park season, June 20 - Sept. 10), West Yellowstone - Ashton - Pocatello."
 mile,station,principal,prov,tz,No35,No33A,No34A,No36
 0,"Pocatello, Idaho",1,ID,M,lv 1.55a,,,ar 1.40a
-12,"Fort Hall, Idaho",1,ID,M,,,,
+12,"Fort Hall, Idaho",0,ID,M,,,,
 24,"Blackfoot, Idaho",1,ID,M,2.30a,,,12.50a
-42,"Shelley, Idaho",1,ID,M,f2.50a,,,f12.19a
+42,"Shelley, Idaho",0,ID,M,f2.50a,,,f12.19a
 51,"Idaho Falls, Idaho",1,ID,M,ar 3.15a / lv 3.25a,lv 7.30a,ar 3.10p,ar 11.50p / lv 12.05a
+59,"Ucon, Idaho",0,ID,M,f3.38a,7.44a,2.45p,f11.33p
+66,"Rigby, Idaho",0,ID,M,3.48a,7.55a,2.35p,11.23p
+69,"Lorenzo, Idaho",0,ID,M,f3.54a,f8.01a,2.28p,f11.13p
+72,"Thornton, Idaho",0,ID,M,f3.58a,8.06a,2.23p,f11.09p
+77,"Rexburg, Idaho",0,ID,M,4.08a,8.16a,2.15p,11.01p
+81,"Sugar City, Idaho",0,ID,M,f4.15a,8.23a,2.08p,f10.50p
 88,"St. Anthony, Idaho",1,ID,M,4.27a,8.35a,1.58p,10.39p
 102,"Ashton, Idaho",1,ID,M,ar 5.00a / lv 5.00a,ar 9.05a,lv 1.35p,ar 10.15p / lv 10.15p
+109,"Warm River, Idaho",0,ID,M,f5.17a,,,f9.42p
+127,"Eccles, Idaho",0,ID,M,f6.00a,,,f8.52p
+132,"Island Park, Idaho",0,ID,M,f6.10a,,,f8.43p
+137,"Trude, Idaho",0,ID,M,6.21a,,,8.34p
+142,"Big Springs, Idaho",0,ID,M,6.35a,,,8.20p
 158,"West Yellowstone, Mont.",1,MT,M,ar 7.30a,,,lv 7.30p

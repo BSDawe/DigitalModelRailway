@@ -1,0 +1,26 @@
+# Union Pacific, Table 42, Wells Branch (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 339 / 340: local freight with combination coach-baggage car (natural sign), daily
+# except Sunday: entered as mixed. Knull, Godwin, Amsterdam: flag, no time. 340 read upward.
+#train col=No339 num=339 dir=down days="ex Sun" kind=mixed note="No. 339, local freight with coach-baggage car, Twin Falls - Contact - Wells."
+#train col=No340 num=340 dir=up days="ex Sun" kind=mixed note="No. 340, local freight with coach-baggage car, Wells - Contact - Twin Falls."
+mile,station,principal,prov,tz,No339,No340
+0,"Twin Falls, Idaho",1,ID,M,lv 9.00p,ar 6.30p
+6,"Knull, Idaho",0,ID,M,,
+7,"Godwin, Idaho",0,ID,M,,
+11,"Berger, Idaho",0,ID,M,f9.25p,f5.40p
+19,"Hollister, Idaho",0,ID,M,9.50p,5.20p
+23,"Amsterdam, Idaho",0,ID,M,,
+29,"Rogerson, Idaho",1,ID,M,10.30p,4.55p
+39,"Meteor, Idaho",0,ID,M,f10.55p,f4.28p
+50,"Idavada, Idaho",0,ID,M,f11.25p,f4.01p
+56,"Delaplain, Nev.",0,NV,M,f11.39p,f3.47p
+61,"San Jacinto, Nev.",0,NV,M,f11.50p,f3.37p
+69,"Contact, Nev.",1,NV,M,12.10a,3.20p
+75,"Henry, Nev.",0,NV,M,f12.30a,f3.03p
+81,"Hubbard, Nev.",0,NV,M,f12.45a,f2.51p
+87,"Shores, Nev.",0,NV,M,f1.05a,f2.39p
+94,"Red Point, Nev.",0,NV,M,f1.30a,f2.24p
+97,"Herrell, Nev.",0,NV,M,f1.40a,f2.14p
+103,"Summer Camp, Nev.",0,NV,M,2.00a,1.58p
+109,"Melandco, Nev.",0,NV,M,f2.20a,f1.34p
+116,"Town Creek, Nev.",0,NV,M,f2.35a,f1.17p
+124,"Wells, Nev.",1,NV,M,ar 3.00a,lv 1.00p

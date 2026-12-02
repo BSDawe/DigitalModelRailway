@@ -1,0 +1,23 @@
+# Union Pacific, Table 41, North Side Branch (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Mixed 365 / 366, daily except Sunday. Travers: flag, no time. 366 read upward.
+#train col=No365 num=365 dir=down days="ex Sun" kind=mixed note="Mixed No. 365, Minidoka - Jerome - Bliss."
+#train col=No366 num=366 dir=up days="ex Sun" kind=mixed note="Mixed No. 366, Bliss - Jerome - Minidoka."
+mile,station,principal,prov,tz,No365,No366
+0,"Minidoka, Idaho",1,ID,M,lv 5.20a,ar 2.35p
+8,"Acequia, Idaho",0,ID,M,f5.35a,f2.15p
+14,"Rupert, Idaho",1,ID,M,5.55a,2.00p
+18,"Travers, Idaho",0,ID,M,,
+19,"Paul, Idaho",0,ID,M,6.07a,1.35p
+21,"Budge, Idaho",0,ID,M,f6.11a,f1.26p
+29,"Schodde, Idaho",0,ID,M,f6.27a,f1.10p
+33,"McHenry, Idaho",0,ID,M,f6.36a,f1.02p
+38,"Hazelton, Idaho",0,ID,M,6.46a,12.55p
+42,"Eden, Idaho",0,ID,M,6.56a,12.45p
+45,"Hunt, Idaho",0,ID,M,f7.04a,f12.35p
+49,"Perrine, Idaho",0,ID,M,f7.11a,f12.28p
+55,"Falls City, Idaho",0,ID,M,f7.24a,f12.17p
+57,"Barrymore, Idaho",0,ID,M,f7.29a,f12.13p
+61,"Jerome, Idaho",1,ID,M,7.50a,12.01p
+67,"Appleton, Idaho",0,ID,M,f8.01a,f11.42a
+70,"Wendell, Idaho",0,ID,M,8.10a,11.35a
+80,"Tuttle, Idaho",0,ID,M,8.30a,11.15a
+87,"Bliss, Idaho",1,ID,M,ar 8.45a,lv 11.00a

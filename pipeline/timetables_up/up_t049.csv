@@ -1,0 +1,22 @@
+# Union Pacific, Table 49, Nampa and McCall (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 385 / 386: local freight with combination coach-baggage car (natural sign),
+# daily except Sunday: entered as mixed. "11-385" / "386-12": connecting with Nos. 11 / 12 (Boise lve. 4.55 a.m., arr. 10.25 p.m.; not entered). 386 read upward.
+#train col=No385 num=385 dir=down days="ex Sun" kind=mixed note="No. 385, local freight with coach-baggage car, Nampa - Emmett - McCall."
+#train col=No386 num=386 dir=up days="ex Sun" kind=mixed note="No. 386, local freight with coach-baggage car, McCall - Emmett - Nampa."
+mile,station,principal,prov,tz,No385,No386
+0,"Nampa, Idaho",1,ID,M,lv 8.30a,ar 4.30p
+9,"Middleton, Idaho",0,ID,M,9.00a,4.05p
+19,"Jenness, Idaho",0,ID,M,f9.20a,f3.40p
+22,"Bramwell, Idaho",0,ID,M,f9.35a,f3.25p
+27,"Emmett, Idaho",1,ID,M,10.20a,3.10p
+41,"Montour, Idaho",0,ID,M,11.20a,1.55p
+50,"Horseshoe Bend, Idaho",0,ID,M,11.55a,1.30p
+55,"Gardena, Idaho",0,ID,M,f12.40p,f12.40p
+64,"Banks, Idaho",0,ID,M,1.30p,12.05p
+75,"Big Eddy, Idaho",0,ID,M,f2.20p,f10.55a
+83,"Smith's Ferry, Idaho",0,ID,M,3.00p,10.25a
+93,"Cabarton, Idaho",0,ID,M,f3.35p,f9.50a
+96,"Belvidere, Idaho",0,ID,M,f3.45p,f9.40a
+99,"Cascade, Idaho",1,ID,M,4.30p,9.30a
+111,"Arling, Idaho",0,ID,M,f5.00p,f8.00a
+119,"Donnelly, Idaho",0,ID,M,5.30p,7.35a
+133,"McCall, Idaho",1,ID,M,ar 6.15p,lv 7.00a

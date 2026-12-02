@@ -1,0 +1,14 @@
+# Union Pacific, Table 39, Teton Valley Branch (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Nos. 45 / 46, daily ("Gateway to Gd. Teton National Park"). 46 read upward.
+#train col=No45 num=45 dir=down days="daily" kind=passenger note="No. 45, Ashton - Driggs - Victor."
+#train col=No46 num=46 dir=up days="daily" kind=passenger note="No. 46, Victor - Driggs - Ashton."
+mile,station,principal,prov,tz,No45,No46
+0,"Ashton, Idaho",1,ID,M,lv 9.10a,ar 1.30p
+2,"Marysville, Idaho",0,ID,M,f9.17a,f1.19p
+6,"Grainville, Idaho",0,ID,M,f9.25a,f1.09p
+9,"Drummond, Idaho",0,ID,M,9.32a,1.03p
+13,"France, Idaho",0,ID,M,f9.41a,f12.53p
+16,"Lamont, Idaho",0,ID,M,9.48a,12.47p
+22,"Judkins, Idaho",0,ID,M,f10.03a,f12.32p
+30,"Tetonia, Idaho",0,ID,M,10.20a,12.15p
+37,"Driggs, Idaho",1,ID,M,10.37a,11.59a
+46,"Victor, Idaho",1,ID,M,ar 11.05a,lv 11.40a

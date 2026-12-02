@@ -1,0 +1,33 @@
+# Union Pacific, Table 56, Portland and Spokane (page 848; April 4, 1948). PACIFIC TIME. Miles from Portland. NOT BUILT YET. Nos. 19 / 20 "The Spokane", 65 / 66 (Spokane - Umatilla -
+# Pendleton: the Pendleton - Umatilla part in up_t056b.csv); all daily. Portland - Umatilla stations without times here (see Table 5) are not entered. Signs not entered: c (66, stops to
+# let off from Pendleton or beyond), y (20, stops to let off from points west of Ayer), # / psi (stops for Umatilla or beyond, Portland - Umatilla), square / circle at Hooper
+# Junction (19 / 65). The Ayer - Riparia - Lewiston and Ayer - Colfax sections (same times for 66 and 20, 19 and 65) and the Walla Walla connections are the trains of Tables 57, 61, 62.
+# 19 / 65 read upward.
+#train col=No20 num=20 dir=down days="daily" kind=passenger note="No. 20, The Spokane, Portland - Umatilla - Ayer - Spokane."
+#train col=No66 num=66 dir=down days="daily" kind=passenger note="No. 66, (Pendleton -) Umatilla - Ayer - Spokane."
+#train col=No19 num=19 dir=up days="daily" kind=passenger note="No. 19, The Spokane, Spokane - Ayer - Umatilla - Portland."
+#train col=No65 num=65 dir=up days="daily" kind=passenger note="No. 65, Spokane - Ayer - Umatilla (- Pendleton)."
+mile,station,principal,prov,tz,No20,No66,No19,No65
+0,"Portland, Ore.",1,OR,P,lv 9.20p,,ar 7.30a,
+63,"Hood River, Ore.",0,OR,P,10.48p,,5.40a,
+88,"The Dalles, Ore.",0,OR,P,11.25p,,5.00a,
+138,"Arlington, Ore.",0,OR,P,12.39a,,3.29a,
+148,"Heppner Junction, Ore.",0,OR,P,,,,
+176,"Irrigon, Ore.",0,OR,P,f1.30a,,f2.33a,
+183,"Umatilla, Ore.",1,OR,P,ar 1.50a / lv 2.05a,lv 2.25a,ar 2.05a / lv 2.20a,ar 12.15a
+197,"Sand, Ore.",0,OR,P,,,,
+203,"Juniper, Ore.",0,OR,P,,,,
+211,"Wallula, Wash.",1,WA,P,ar 2.45a / lv 3.05a,ar 3.10a / lv 3.30a,ar 12.59a / lv 1.20a,ar 11.10p / lv 11.30p
+213,"Attalia, Wash.",0,WA,P,,,,
+220,"Humorist, Wash.",0,WA,P,,,,
+226,"Ash, Wash.",0,WA,P,,,,
+233,"Page, Wash.",0,WA,P,,,,
+241,"Simmons, Wash.",0,WA,P,,,,
+250,"Scott, Wash.",0,WA,P,,,,
+257,"Ruxby, Wash.",0,WA,P,,,,
+264,"Ayer, Wash.",1,WA,P,ar 4.23a / lv 4.23a,ar 4.55a / lv 4.55a,ar 11.48p / lv 11.48p,ar 10.00p / lv 10.00p
+286,"Hooper Junction, Wash.",0,WA,P,,f5.33a,,
+307,"Marengo, Wash.",0,WA,P,5.37a,6.10a,10.46p,8.51p
+313,"Emden, Wash.",0,WA,P,,,,
+351,"Cheney, Wash.",0,WA,P,6.32a,f7.06a,9.56p,8.04p
+368,"Spokane, Wash.",1,WA,P,ar 7.00a,ar 7.40a,lv 9.30p,lv 7.40p

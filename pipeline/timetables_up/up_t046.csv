@@ -1,0 +1,16 @@
+# Union Pacific, Table 46, Richfield and Hill City (page 847; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. 379 / 380: local freight with combination coach-baggage car (natural
+# sign), daily except Sunday: entered as mixed. Shoshone - Richfield over Table 45. 380 read upward.
+#train col=No379 num=379 dir=down days="ex Sun" kind=mixed note="No. 379, local freight with coach-baggage car, Shoshone - Richfield - Hill City."
+#train col=No380 num=380 dir=up days="ex Sun" kind=mixed note="No. 380, local freight with coach-baggage car, Hill City - Richfield - Shoshone."
+mile,station,principal,prov,tz,No379,No380
+0,"Shoshone, Idaho",1,ID,M,lv 7.10a,ar 2.00p
+15,"Richfield, Idaho",1,ID,M,ar 7.50a / lv 7.50a,1.15p
+20,"Rawson, Idaho",0,ID,M,f8.02a,f1.00p
+25,"Burmah, Idaho",0,ID,M,f8.15a,f12.47p
+37,"Magic, Idaho",0,ID,M,f8.47a,f12.15p
+47,"Macon, Idaho",0,ID,M,f9.12a,f11.50a
+50,"Blaine, Idaho",0,ID,M,f9.20a,f11.42a
+55,"Selby, Idaho",0,ID,M,f9.35a,f11.27a
+59,"Fairfield, Idaho",1,ID,M,9.50a,11.17a
+67,"Corral, Idaho",0,ID,M,f10.10a,f10.55a
+73,"Hill City, Idaho",1,ID,M,ar 10.25a,lv 10.40a

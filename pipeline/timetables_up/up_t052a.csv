@@ -1,0 +1,32 @@
+# Union Pacific, Table 52, Ontario, Vale, Brogan. - Vale, Crane, Burns (page 848; February 29, 1948). MOUNTAIN TIME (note: Pacific time prevails in the territory, but the trains are
+# operated under Mountain time as shown). NOT BUILT YET. 359 / 360: local freight with passenger coach (solid triangle): entered as mixed; 360 daily except Sunday, 359 no day sign
+# printed (entered daily, as printed). 373 / 374 mixed, Tuesday, Thursday and Saturday (natural sign). Flag stops with no time (Kime, Bohna, Fort; Malheur Junction for 373 / 374, 360)
+# not entered. 359 lve. Ontario printed "f10.20". Up trains read upward.
+# Part a: Ontario - Vale - Burns.
+#train col=No359 num=359 dir=down days="daily" kind=mixed note="No. 359, local freight with passenger coach, Ontario - Vale - Burns."
+#train col=No360 num=360 dir=up days="ex Sun" kind=mixed note="No. 360, local freight with passenger coach, Burns - Vale - Ontario."
+mile,station,principal,prov,tz,No359,No360
+0,"Ontario, Ore.",1,OR,M,lv 10.20a,ar 4.00p
+2,"Malheur Junction, Ore.",0,OR,M,f10.30a,
+4,"Cairo, Ore.",0,OR,M,f10.35a,f3.35p
+7,"Luse, Ore.",0,OR,M,f10.45a,f3.25p
+10,"Mallett, Ore.",0,OR,M,f10.55a,f3.15p
+16,"Vale, Ore.",1,OR,M,ar 11.15a / lv 11.15a,ar 3.00p / lv 3.00p
+24,"Hope, Ore.",0,OR,M,f11.35a,f2.30p
+35,"Little Valley, Ore.",0,OR,M,f12.05p,f1.55p
+42,"Harper, Ore.",0,OR,M,12.30p,1.30p
+48,"Kime, Ore.",0,OR,M,,
+51,"Namorf, Ore.",0,OR,M,f12.55p,f12.55p
+56,"Bohna, Ore.",0,OR,M,,
+62,"Jonesboro, Ore.",0,OR,M,f1.22p,f12.28p
+74,"Juntura, Ore.",1,OR,M,1.55p,11.50a
+87,"Long, Ore.",0,OR,M,f2.40p,f11.10a
+93,"Riverside, Ore.",0,OR,M,3.05p,10.50a
+100,"Fort, Ore.",0,OR,M,,
+103,"Dunnean, Ore.",0,OR,M,f3.30p,f10.25a
+110,"Venator, Ore.",0,OR,M,f3.55p,f10.05a
+118,"Circle Bar, Ore.",0,OR,M,f4.15p,f9.45a
+127,"Crane, Ore.",1,OR,M,4.45p,9.15a
+138,"Lawen, Ore.",0,OR,M,f5.15p,f8.45a
+151,"Redess, Ore.",0,OR,M,f5.35p,f8.32a
+157,"Burns, Ore.",1,OR,M,ar 6.15p,lv 8.00a
