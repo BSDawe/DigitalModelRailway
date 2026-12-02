@@ -66,6 +66,7 @@ Last updated 2 December 2026 (Version 292).
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] Pacific Electric Los Angeles terminals (Brendan, 2 Dec 2026, queued): at close zoom show only the station name, "Main Street Station" and "Subway Terminal", not "Los Angeles (Main Street Station)" / "Los Angeles (Subway Terminal)" (station_names NAMED for PE_LOS_ANGELES_MAIN_STREET_STATION and PE_LOS_ANGELES_SUBWAY_TERMINAL, city Los Angeles).
+- [ ] Boat landings the same way (Brendan, 2 Dec 2026, queued): in cities with both rail stations and steamer landings, a landing named "City (Pier)" shows only the pier at close zoom ("CP Pier", "Union Pier", "C.N. dock", "CPR Steamship Terminal", "Black Ball Terminal"), the city when zoomed out. station_names.py leaves landings alone now (water gids skipped): list the landings affected at the fix and check with Brendan.
 - [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] SCALING WORK, scheduled (Brendan, 26 Nov 2026: do 1 and 2 on the first build after Thursday 26 Nov, 9 p.m. his time, when his weekly usage resets), planning for
   timetables all the way to Panama (perhaps 4 - 6 times today's data):
