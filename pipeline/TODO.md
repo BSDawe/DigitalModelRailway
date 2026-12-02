@@ -15,6 +15,7 @@ Last updated 2 December 2026 (Version 291).
 - [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
+- [ ] UP links in traces/up/up_links.geojson drawn solid in V291: Ogden (1.6 km) and the Los Angeles Union Station approach (0.7 km). Brendan (2 Dec 2026): he would have drawn them dashed and will fix them himself shortly; wait for his traces (links of 1 km and more are not "trivially short").
 - [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours for now. A Santa Fe colour is wanted (Brendan, 2 Dec 2026: "we can fix that later"); do it when the Santa Fe comes in or when he asks.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
