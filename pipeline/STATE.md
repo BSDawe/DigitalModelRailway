@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 2 December 2026 (Version 291). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 December 2026 (Version 292). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -365,6 +365,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 292: Portland Union Station named (Portland Terminal Railroad, joint).
 - 291: the Union Pacific east of Washington, Omaha / Kansas City to Los Angeles and Pendleton, with branches (up_build.py); B&A into Camden electrified.
 - 290: the Pacific Electric rail lines, simulated from the Official Guide's Los Angeles departures (pe_build.py).
 - 289: the Panama Line, New York - Cristobal (Wednesdays; dates and times estimated).
@@ -393,7 +394,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 266: FDDM&S Fort Dodge downtown terminal (CERA Bulletin 114); Shady Oak, Roberts at Brendan's points.
 - 265: Sources page (sources.html), the footer one line linking to it.
 - 264: WCF&N Waverly cars by Brendan's Waterloo wye.
-- 263: Cedar Falls cars half-hourly; search in the title card; zoom out to the continent, minor stations thinned; Milwaukee Spokane - Marengo on UP track; CPR Vancouver stub and BL Sapperton - New Westminster pared (track_fixes.py).
 
 ## After each version
 

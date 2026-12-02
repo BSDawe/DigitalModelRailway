@@ -84,7 +84,7 @@ NAMED = {
     'CN_SAINT_JOHN': ('Union Station', 'Saint John'),                 # CN and CPR (Brendan, 22 Nov 2026)
     'S00': ('Carrall Street', 'Vancouver'),
     # Union Pacific union stations (Brendan, 2 Dec 2026)
-    'UP_OGDEN_UT': ('Union Station', 'Ogden'), 'UP_DENVER_CO': ('Union Station', 'Denver'), 'UP_LOS_ANGELES_CA': ('Union Station', 'Los Angeles'),
+    'PORTLAND_UNION_STATION': ('Union Station', 'Portland'), 'UP_OGDEN_UT': ('Union Station', 'Ogden'), 'UP_DENVER_CO': ('Union Station', 'Denver'), 'UP_LOS_ANGELES_CA': ('Union Station', 'Los Angeles'),
 }
 BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall Street', 'Vancouver')}   # gid-less: the B.C. Electric     # B.C. Electric stations without ids on the page
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
@@ -135,9 +135,9 @@ def base(n): return tagless(n).split(' (')[0].strip()
 OWNER_FIX = {'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
-             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
+             'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'PORTLAND_UNION_STATION': 'Union', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
-OWNER_DESC = {'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
+OWNER_DESC = {'PORTLAND_UNION_STATION': 'Portland Terminal Railroad station (a joint terminal company)', 'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
               'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'MILW_DES_MOINES_IA': 'Des Moines Union Railway station (Milwaukee Road and Wabash jointly; Burlington and CGW tenants)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',
               'CP_ST_PAUL': 'St. Paul Union Depot Company station (a joint terminal of nine railways)',

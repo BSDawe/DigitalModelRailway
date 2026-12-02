@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 291).
+Last updated 2 December 2026 (Version 292).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -15,6 +15,7 @@ Last updated 2 December 2026 (Version 291).
 - [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
+- [ ] Butte, Mont.: the Union Pacific station (Brendan, 2 Dec 2026: to the to-do list). The UP trains (Table 29, Nos. 29 - 34) end at the end of the KMZ piece meanwhile; a station point wanted.
 - [ ] UP links in traces/up/up_links.geojson drawn solid in V291: Ogden (1.6 km) and the Los Angeles Union Station approach (0.7 km). Brendan (2 Dec 2026): he would have drawn them dashed and will fix them himself shortly; wait for his traces (links of 1 km and more are not "trivially short").
 - [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours for now. A Santa Fe colour is wanted (Brendan, 2 Dec 2026: "we can fix that later"); do it when the Santa Fe comes in or when he asks.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
@@ -351,6 +352,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 292 (2 Dec 2026)
+- Portland: the shared station named Union Station (Portland Terminal Railroad, a joint terminal; Brendan); was "Portland (SP&S)".
+
 ### Done in Version 291 (2 Dec 2026)
 - The Union Pacific east of Washington built (up_build.py, 70 lines, Tables 1 - 92 of the May 1948 Guide, with the SE&V and the LNP&W).
 - B&A into Camden Station: the B&O track drawn electrified.

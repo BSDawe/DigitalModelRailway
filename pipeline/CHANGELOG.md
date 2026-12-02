@@ -3769,3 +3769,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Table 1, No. 111 at Grand Island: printed arr. 2.45, lve. 2.40 a.m.; entered 2.40 both (check_gtfs). Table 1 Denver - Cheyenne rows (up_t001c): miles from Table 6.
 - Page: view "The Union Pacific" (Mountain time); state tags Nebr., Kan., Colo., Wyo., Nev., Calif., Ariz. hidden. Station names: the three union stations named and owned 'Union'.
 - B&A: the B&O track into Camden Station drawn electrified (electrified.py; Brendan, 1 Dec 2026: "in the next refresh").
+
+## Version 292 (2 Dec 2026)
+
+- Portland: the station all the Portland trains share (PORTLAND_UNION_STATION) is named Union Station, Portland, owned 'Union': the Portland Terminal Railroad, a joint
+  terminal company (Brendan, 2 Dec 2026); it was labelled "Portland (SP&S)" (station_names.py NAMED, OWNER_FIX, OWNER_DESC). No change to position or track.
