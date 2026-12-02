@@ -3828,3 +3828,8 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - SP is its own railway on the page: kind SP (badge "SP", Black Widow charcoal), agency SP (Southern Pacific Company), station ids SP_ (Ogden: the Union Station). The UP and SP
   pieces join at Ogden as one train (real_ends JOINT: Union Pacific with Southern Pacific), e.g. the City of San Francisco Chicago - Oakland Pier.
 - Not built: the Oakland Pier - San Francisco (Market Street) ferry: a ferry boat, not a train ferry (Brendan, 2 Dec 2026); its times are in the trip notes.
+
+## Version 299 (2 Dec 2026)
+
+- Davis, Calif.: on the main line beside the SP depot (today's Amtrak station), by the Woodland branch junction (Brendan, 2 Dec 2026); the town point had put it on the Woodland branch,
+  so the trains ran up the wye and back.

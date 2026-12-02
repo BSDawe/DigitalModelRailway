@@ -71,6 +71,7 @@ HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passeng
         ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
         ('salt lake city', 'UT'): (-dmsx(111, 54, 12.84), dmsx(40, 46, 9.73), 'Salt Lake City, Union Pacific station (Brendan, 2 Dec 2026: 40 46 9.73 N, 111 54 12.84 W)'),
         ('wells', 'NV'): (-dmsx(114, 57, 47.76), dmsx(41, 6, 43.72), 'Wells, the Southern Pacific depot (Brendan, 2 Dec 2026: 41 6 43.72 N, 114 57 47.76 W; the Central Pacific trace there is off, Brendan to correct)', 2500),
+        ('davis', 'CA'): (-121.737733, 38.543093, 'Davis, Southern Pacific station on the main line beside the depot at 2nd and H Streets, by the Woodland branch junction (Brendan, 2 Dec 2026; the depot is today's Amtrak station)'),
         ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
 SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('butte', 'MT'): 'BUTTE_UNION_MT', ('pendleton', 'OR'): 'UP_PENDLETON',
