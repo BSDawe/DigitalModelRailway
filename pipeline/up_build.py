@@ -12,7 +12,7 @@ from ab_lines import build, trace, report
 HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ' Shown in Pacific time: two hours earlier than the Central time printed, an hour earlier than the Mountain time.'
 SRC = 'Official Guide, May 1948'
-SKIP = {'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
+SKIP = {'up_t001e', 'up_t002b', 'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
         'up_t058a', 'up_t058b', 'up_t060', 'up_t061', 'up_t062', 'up_t065', 'up_t074'}
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']
@@ -42,8 +42,14 @@ def spec(stem):
     return dict(key=key, rail='upmw', graph='sk:upmw', legs=legs, dirs=['to ' + sh(b), 'to ' + sh(a)], short=short, label=o.get('label'),
                 long=o.get('long', f'{sh(a)} – {sh(b)}'), src=o.get('src') or f"{short} ({SRC})", cols=o.get('cols'), shift=-7200, tzrows=True, tznote=TZ, names=names, notes={},
                 via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), drop=o.get('drop'), ends=True, realends=True)
+SP_SPECS = [dict(key='spmw15' + x, rail='spmw', graph='sk:upmw', legs=[dict(csv=f'timetables_sp/sp_t015{x}.csv')], dirs=d, short='SP Table 15',
+                 long=lg, src='SP Table 15 (Official Guide, May 1948; March 1948)', cols=None, shift=-3600, tzrows=True,
+                 tznote=' Shown in Pacific Standard time: the Guide prints Mountain time at Ogden, Pacific Standard time to Fernley and California Daylight Saving time from Sparks west (an hour later).',
+                 names={t['col']: t['name'] for t in ab_table.load(os.path.join(HERE, f'timetables_sp/sp_t015{x}.csv'))['trains'] if t.get('name')}, notes={},
+                 via=(), noplace=(), force=(), drop=None, ends=True, realends=True, tidpfx='UP')   # 'UP' trip ids: one train with the UP pieces at Ogden
+            for x, d, lg in (('a', ['to Oakland Pier', 'to Ogden'], 'Ogden – Reno – Sacramento – Oakland Pier'), ('b', ['to Ogden', 'to Oakland Pier'], 'Oakland Pier – Sacramento – Reno – Ogden'))]
 STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_up', 'up_*.csv')))
-SPECS = [spec(s) for s in FIRST] + [spec(s) for s in STEMS if s not in FIRST and s not in SKIP and s not in {j for v in JOIN.values() for j in v}]
+SPECS = [spec(s) for s in FIRST] + SP_SPECS + [spec(s) for s in STEMS if s not in FIRST and s not in SKIP and s not in {j for v in JOIN.values() for j in v}]
 if __name__ == '__main__':
     if os.environ.get('UP_DRY'):
         for s in SPECS:
@@ -53,7 +59,11 @@ if __name__ == '__main__':
     else:
         import json
         vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
-        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith('upmw')]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith(('upmw', 'spmw'))]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        import csv
+        ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
+        if not any(r[0] == 'SP' for r in rows):
+            with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['SP', 'Southern Pacific Company', 'https://en.wikipedia.org/wiki/Southern_Pacific_Transportation_Company', 'America/Vancouver', 'en', ''])
         todo = list(SPECS)
         while todo:
             left = []

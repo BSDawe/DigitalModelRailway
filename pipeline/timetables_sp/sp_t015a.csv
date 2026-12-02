@@ -1,0 +1,75 @@
+# Southern Pacific, Table 15, Overland Route: Ogden - Reno - Sacramento - San Francisco (Official Guide, May 1948, page 873; table of March 1948; Brendan's images, 2 Dec 2026).
+# TIME ZONES AS PRINTED: Ogden Mountain time; Promontory Point to Fernley Pacific Standard time (the eastbound column marks "Promontory Point (P.S.T.)"); Sparks to San Francisco
+# California Daylight Saving time ("Cal. Daylight Sav. time", tz D in this file: an hour later than Pacific Standard; shown on the map in Pacific Standard time).
+# Built to Oakland Pier; the ferry to San Francisco (Market Street) not drawn yet (San Francisco times in the notes). Signs: c (on signal for Sacramento and beyond / from beyond
+# Ogden), v (to discharge from Ogden or beyond), z (to discharge from Sacramento or beyond, on signal for beyond Ogden), dot (to detrain from Ogden and beyond), double dagger
+# (on signal for Sparks or beyond): entered as flag stops (f) where a time is printed; signs without times not entered. Truckee - Lake Tahoe (triangle): Pacific Greyhound bus, not
+# entered. Chicago (C&NW) and Salt Lake City (UP / D&RGW) rows: the UP trains (Tables 1 / 2). "West Applegate" (westbound) and "East Applegate" (eastbound) entered as one station,
+# Applegate (Claude). Replaces the condensed Ogden - San Francisco rows of UP Tables 1 / 2 (up_t001e, up_t002b).
+# Part a: westbound. Miles from Ogden. No. 25's Promontory Point f10.05 a.m. is Pacific time (Ogden 10.30 Mountain = 9.30 Pacific).
+#train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 27, Ogden - Oakland Pier (San Francisco ferry lve. Oakland Pier 7.30 p.m., arr. 7.50 p.m.)."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" note="Pacific (mail), No. 21, Ogden - Oakland Pier (ferry lve. 6.30 a.m., San Francisco 6.50 a.m.)."
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 23, Ogden - Oakland Pier (ferry lve. 9.30 a.m., San Francisco 9.50 a.m.)."
+#train col=No25 num=25 dir=down days="daily" kind=passenger note="No. 25 ("31-25"), Ogden - Sacramento."
+#train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 101, Ogden - Oakland Pier (ferry lve. 9.55 a.m., San Francisco 10.15 a.m.)."
+mile,station,principal,prov,tz,No27,No21,No23,No25,No101
+0,"Ogden, Utah",1,UT,M,lv 1.18a,lv 8.15a,lv 10.15a,lv 10.30a,lv 6.45p
+24,"Promontory Point, Utah",0,UT,P,,,,f10.05a,
+47,"Lakeside, Utah",0,UT,P,,,f10.37a,11.02a,
+103,"Lucin, Utah",1,UT,P,,,f11.36a,12.18p,
+115,"Tecoma, Nev.",0,NV,P,,,f11.53a,f12.37p,
+121,"Montello, Nev.",1,NV,P,2.51a,10.13a,12.09p,12.53p,
+138,"Cobre, Nev.",0,NV,P,,,,1.28p,
+176,"Wells, Nev.",1,NV,P,,11.45a,1.41p,2.32p,
+180,"Alazon, Nev.",0,NV,P,,,f1.48p,f2.39p,
+199,"Deeth, Nev.",0,NV,P,,,f2.05p,3.05p,
+211,"Halleck, Nev.",0,NV,P,,,f2.20p,3.23p,
+233,"Elko, Nev.",1,NV,P,,12.46p,2.51p,3.59p,
+254,"Carlin, Nev.",1,NV,P,5.41a,1.23p,3.32p,4.40p,10.01p
+263,"Palisade, Nev.",1,NV,P,,,f3.45p,4.55p,
+280,"Beowawe, Nev.",0,NV,P,,,f4.06p,5.16p,
+310,"Battle Mountain, Nev.",1,NV,P,,2.32p,f4.49p,6.00p,
+350,"Golconda, Nev.",0,NV,P,,,f5.39p,6.51p,
+362,"Weso, Nev.",1,NV,P,,,f5.56p,f7.07p,
+366,"Winnemucca, Nev.",1,NV,P,,3.48p,6.10p,7.20p,
+394,"Mill City, Nev.",0,NV,P,,,f6.45p,f7.55p,
+399,"Imlay, Nev.",0,NV,P,8.18a,4.35p,7.05p,8.11p,
+406,"Humboldt, Nev.",1,NV,P,,,f7.13p,f8.21p,
+425,"Oreana, Nev.",0,NV,P,,,f7.34p,8.41p,
+439,"Lovelock, Nev.",1,NV,P,,5.25p,7.50p,9.05p,
+495,"Hazen, Nev.",1,NV,P,,6.32p,f8.59p,10.25p,
+507,"Fernley, Nev.",0,NV,P,,f6.50p,,10.50p,
+538,"Sparks, Nev.",1,NV,D,12.01p,9.00p,11.25p,1.01a,
+540,"Reno, Nev.",1,NV,D,ar 12.11p / lv 12.11p,ar 9.25p / lv 9.25p,ar 11.50p / lv 11.50p,ar 1.26a / lv 1.26a,ar 3.27a / lv 3.27a
+551,"Verdi, Nev.",0,NV,D,,,f12.08a,f1.44a,
+561,"Floriston, Calif.",0,CA,D,,,,,
+567,"Boca, Calif.",0,CA,D,,,f12.36a,f2.12a,
+575,"Truckee, Calif.",1,CA,D,1.09p,10.25p,1.01a,2.35a,
+591,"Norden, Calif.",0,CA,D,,,f1.51a,3.14a,
+593,"Soda Springs, Calif.",0,CA,D,,,,,
+603,"Cisco, Calif.",0,CA,D,,,,,
+612,"Emigrant Gap, Calif.",0,CA,D,,,f2.37a,f3.57a,
+617,"Blue Canon, Calif.",0,CA,D,,,,,
+625,"Towle, Calif.",0,CA,D,,,,,
+628,"Dutch Flat, Calif.",0,CA,D,,,,,
+630,"Gold Run, Calif.",0,CA,D,,,f3.26a,f4.41a,
+637,"Cape Horn, Calif.",0,CA,D,,,f3.40a,f4.55a,
+641,"Colfax, Calif.",1,CA,D,,12.46a,3.55a,5.15a,
+646,"New England Mills, Calif.",0,CA,D,,,,,
+649,"Applegate, Calif.",0,CA,D,,,,,
+654,"Bowman, Calif.",0,CA,D,,,f4.23a,f5.43a,
+658,"Auburn, Calif.",0,CA,D,,,4.38a,5.58a,
+662,"Newcastle, Calif.",0,CA,D,,,f4.48a,f6.08a,
+666,"Penryn, Calif.",0,CA,D,,,,,
+669,"Loomis, Calif.",0,CA,D,,,f5.03a,f6.20a,
+676,"Roseville, Calif.",1,CA,D,4.39p,2.10a,5.30a,6.45a,
+694,"Sacramento, Calif.",1,CA,D,ar 5.10p / lv 5.15p,ar 2.50a / lv 3.20a,ar 6.05a / lv 6.25a,ar 7.20a,ar 7.55a / lv 8.00a
+707,"Davis, Calif.",1,CA,D,,f3.36a,f6.43a,,
+715,"Dixon, Calif.",0,CA,D,,,f6.53a,,
+734,"Suisun-Fairfield, Calif.",0,CA,D,,4.06a,f7.16a,,
+751,"Martinez, Calif.",0,CA,D,,,7.40a,,
+757,"Crockett, Calif.",0,CA,D,6.28p,4.41a,7.58a,,
+771,"Richmond, Calif.",0,CA,D,f6.49p,5.10a,8.28a,,
+777,"Berkeley, Calif.",0,CA,D,7.01p,5.30a,8.46a,,9.28a
+780,"Oakland (16th Street), Calif.",1,CA,D,7.12p,5.50a,8.58a,,9.38a
+782,"Oakland Pier, Calif.",1,CA,D,ar 7.20p,ar 6.00a,ar 9.05a,,ar 9.45a

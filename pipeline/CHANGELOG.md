@@ -3818,3 +3818,13 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Butte: the UP trains (Table 29) run from Silver Bow into the NP station, Union Depot (Brendan, 2 Dec 2026), on NP track (4.8 mi traced, 7.0 printed: forced).
 - Wells, Nev.: the UP Wells Branch trains (Table 42) end at the Southern Pacific depot, Brendan's point (41 6 43.72 N, 114 57 47.76 W); the Central Pacific trace there is off
   (Brendan will correct it). Station id SP_WELLS_NV, owner SP.
+
+## Version 298 (2 Dec 2026)
+
+- Southern Pacific Overland Route, partial build-out (Brendan, 2 Dec 2026): SP Table 15, Ogden - Reno - Sacramento - Oakland Pier, every station (Official Guide, May 1948,
+  page 873; March 1948; timetables_sp/sp_t015a / b.csv, scans in the private repo, scans/og1948_sp/). Westbound 27, 21, 23, 25 ("31-25", to Sacramento), 101; eastbound 28, 102,
+  24, 22, 26 ("26-32"). Replaces the condensed UP Tables 1e / 2b rows. Time zones as printed: Mountain at Ogden, Pacific Standard to Fernley, California Daylight Saving from Sparks
+  west (tz D, shown an hour earlier). Signs c, v, z, dot, double dagger entered as flag stops where timed. West / East Applegate entered as one station. 777.5 mi traced, 782 printed.
+- SP is its own railway on the page: kind SP (badge "SP", Black Widow charcoal), agency SP (Southern Pacific Company), station ids SP_ (Ogden: the Union Station). The UP and SP
+  pieces join at Ogden as one train (real_ends JOINT: Union Pacific with Southern Pacific), e.g. the City of San Francisco Chicago - Oakland Pier.
+- Not built: the Oakland Pier - San Francisco (Market Street) ferry: a ferry boat, not a train ferry (Brendan, 2 Dec 2026); its times are in the trip notes.

@@ -107,6 +107,7 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 NUM_JOINS = {('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)')}
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
+JOINT = (CPF, {'Union Pacific', 'Southern Pacific'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -140,7 +141,7 @@ def _auto_chain(viz, gt):
         for x in E:
             for y in starts.get(g, []):
                 if x['t'] is y['t'] or (x['num'] != y['num'] and not any(x['num'] == p and y['num'] == q and x['b']['name'].startswith(h) for p, q, h in NUM_JOINS)): continue
-                if x['L']['label'] != y['L']['label'] and not {x['L']['label'], y['L']['label']} <= CPF: continue
+                if x['L']['label'] != y['L']['label'] and not any({x['L']['label'], y['L']['label']} <= J for J in JOINT): continue
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400

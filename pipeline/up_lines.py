@@ -15,6 +15,8 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform
 ab_lines._T, ab_lines._I = _T, _I
 ab_lines.RAILS['upmw'] = dict(kind='u', label='Union Pacific', own='up', agency='UP', color='C9A227', pfx='UP')
+ab_lines.RAILS['spmw'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='2C2D31', pfx='SP')     # Black Widow charcoal (Brendan, 2 Dec 2026)
+ab_lines.TZ_SHIFT['D'] = -3600      # California Daylight Saving time, as the SP prints it from Sparks west (Table 15): shown in Pacific Standard time
 STATES = {'Ill.': 'IL', 'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',
           'Nev.': 'NV', 'Calif.': 'CA', 'Ore.': 'OR', 'Wash.': 'WA', 'Ariz.': 'AZ'}
 _RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in STATES) + r')$')
@@ -160,9 +162,15 @@ def place(name):
         if d <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
     return None
 ab_lines.EXT_PLACE['upmw'] = place
+ab_lines.EXT_PLACE['spmw'] = place
 _G0 = ab_lines.EXT_GID.get
 class _G(dict):
-    def get(self, k, d=None): return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)
+    def get(self, k, d=None):
+        if k[0] == 'spmw':
+            n, st = split(k[1]); c = canon(n)
+            if (c, st) in HAND and (c, st) != ('wells', 'NV') and (c, st) != ('oakland pier', 'CA'): return gid(k[1])      # Ogden Union Station
+            return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
+        return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)
 ab_lines.EXT_GID = _G()
 # ---------------------------------------------------------------- a zone change at midnight
 # UP No. 105 at Huntington, Ore.: arr. 12.20 a.m. Mountain time, lve. 11.30 p.m. Pacific time. ab_lines.trips_of counts the departure a day after the arrival, so the
