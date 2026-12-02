@@ -16,7 +16,7 @@ Last updated 1 December 2026 (Version 289).
   and 568 named station points. Not in it: most of the Northern District (Pasadena, Sierra Madre, Monrovia - Glendora, Mount Lowe), Riverside - Corona, Redlands. Several
   lines in it had no passenger service by 1948 (to check against the timetables).
   Brendan (1 Dec 2026): the geometry is crude (straight-line corners); he is looking for a better track file. Keep this one for the station points and the line routings.
-  Second file (Brendan, 1 Dec 2026): pacific_electric_lines.gpkg (private repo, traces/pe/; source to record): 23 lines, smoother, one piece each: Balboa, Colton, Echo Park Ave,
+  Second file (Brendan, 1 Dec 2026): pacific_electric_lines.gpkg (private repo, traces/pe/; from the Wikipedia map collection, CC BY-SA: credit as the other Wikipedia traces): 23 lines, smoother, one piece each: Balboa, Colton, Echo Park Ave,
   Fullerton, La Habra - Yorba Linda, Long Beach, Monrovia - Glendora, North Lake, Owensmouth, Pasadena Short Line, San Bernardino - Riverside, San Fernando, Santa Ana,
   Santa Ana - Orange, Santa Monica Air Line, Sawtelle, Shorb, Sierra Madre, Venice Short Line, Venice - Inglewood, Watts, Western and Franklin Ave, Whittier. Not in it:
   San Pedro, Redondo, Glendale - Burbank, Hollywood, the San Bernardino main line, Newport beyond Balboa? (the KMZ has these).
