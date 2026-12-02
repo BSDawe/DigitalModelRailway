@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 295).
+Last updated 2 December 2026 (Version 296).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -175,6 +175,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] ESL livery colour: the placeholder is #7a2430. (V145)
 
 ## Work for Claude
+- [ ] Duplicate-train audit (V296): same times between the same two stations on two lines. Pairs to look at (count of shared hops): skcp099a / skjcp123 68, skcp107a / b 48, skcn199a / skjcn27 36, skcn180 / skjcn71 23, onnfr002 / 003 24, skcp116f / skcp131 11, cp_143 / cp_143w 11, oncn061 / oncn082b 10, and smaller ones. Some are by design (B.C. Electric lulu / nwm, QRL, CA&E and North Shore branches sharing a trunk); check the rest.
  (Brendan, 29 Nov 2026): the Milwaukee ran over the Union Pacific (OWR&N) here by trackage rights into Spokane Union Station (Brendan
   believes; to confirm): draw that stretch as UP track (owner up), not Milwaukee.
 - [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
@@ -356,6 +357,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 296 (2 Dec 2026)
+- City of Portland Chicago - Portland in one piece; Camas Prairie Riparia - Lewiston duplicates removed (Brendan).
+
 ### Done in Version 295 (2 Dec 2026)
 - UP through trains on to Chicago (North Western Terminal) over the C&NW.
 

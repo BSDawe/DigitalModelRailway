@@ -195,6 +195,7 @@ def finish(state):
     print('  names:', names.apply(viz, gt), 'stations respelled')
     import stubs                                                       # stations off the track: stop beside it, no out-and-back stub (1 November 2026)
     _st = stubs.apply(viz, gt); print(f'  stubs: {len(_st)} cut;', '; '.join(x for x in _st if int(x.rsplit(' ', 2)[1]) > 250))
+    import track_fixes; print('  cut trips:', track_fixes.cut_trips(viz, gt))   # one train in two lines' files (Camas Prairie, 2 Dec 2026)
     import real_ends                                                   # where trains that run off the map really start and end
     miss = real_ends.apply(viz, gt)
     if 'calendar.txt' in gt:                                           # a service added by two steps (W_ day lists) is written once

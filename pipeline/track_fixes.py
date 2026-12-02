@@ -64,3 +64,31 @@ def np_butte(viz, key='npmw003', other='bapt001', upto=12500.0, off=40.0, taper=
     L['route'] = new
     L['segments'] = [s for s in L.get('segments', []) if not (s['owner'] == 'none' and s['a'] < upto)]
     return 1
+
+# trips cut at a station, before real_ends (build.finish): the same train is in two lines' files
+CUT_TRIPS = {'cprr': 'CPRR_RIPARIA'}   # UP Tables 56 / 62 (Nos. 74 / 73) and Camas Prairie Table 49 (M74 / M73) are one train Riparia - Lewiston (Brendan, 2 Dec 2026:
+                                       # duplicated); the cprr line keeps Ayer - Riparia and joins the CPRR Table 49 train at Riparia by its number
+def cut_trips(viz, gt=None):
+    n = 0; cut = {}
+    for L in viz['lines']:
+        g = CUT_TRIPS.get(L['key'])
+        if not g: continue
+        idx = {i for i, s in enumerate(L['stations']) if s.get('gid') == g}
+        for t in L.get('trips', []):
+            s = t['stops']; k = next((j for j, x in enumerate(s) if x[0] in idx), None)
+            if k is None: continue
+            if t['dir'] == 0 and k < len(s) - 1: t['stops'] = s[:k + 1]; n += 1; cut[t['id']] = (g, 0)
+            elif t['dir'] == 1 and k > 0: t['stops'] = s[k:]; n += 1; cut[t['id']] = (g, 1)
+    if gt and 'stop_times.txt' in gt and cut:                          # the feed: the same cut, stops renumbered
+        rows = gt['stop_times.txt']; head, out, by = rows[0], [rows[0]], {}
+        for l in rows[1:]:
+            tid = l.split(',', 1)[0]
+            if tid in cut: by.setdefault(tid, []).append(l)
+            else: out.append(l)
+        for tid, ls in by.items():
+            g, d = cut[tid]; ls.sort(key=lambda l: int(l.split(',')[4])); k = next(j for j, l in enumerate(ls) if l.split(',')[3] == g)
+            keep = ls[:k + 1] if d == 0 else ls[k:]
+            for q, l in enumerate(keep, 1):
+                f = l.split(','); f[4] = str(q); out.append(','.join(f))
+        gt['stop_times.txt'] = out
+    return n

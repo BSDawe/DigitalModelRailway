@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 2 December 2026 (Version 295). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 December 2026 (Version 296). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -365,6 +365,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 296: City of Portland joined at Mountain Home (Chicago - Portland again); Camas Prairie duplicate Riparia - Lewiston trains removed.
 - 295: UP through trains on to Chicago over the C&NW (no stops across Iowa).
 - 294: UP San Francisco trains over the SP to Oakland Pier (SP in Black Widow charcoal); Brendan's LA Union Station access.
 - 293: UP No. 105's 24-hour stand at Huntington (a midnight zone change) fixed.
@@ -393,7 +394,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 270: the Milwaukee Road east of Washington, Tables 1 - 109 (milw_build.py).
 - 269: Tacoma and Minneapolis "(CMSt.P&P)".
 - 268: Auburn and Cheney, Wash.: one UP / Milwaukee station each.
-- 267: Milwaukee stations labelled "(CMSt.P&P)".
 
 ## After each version
 

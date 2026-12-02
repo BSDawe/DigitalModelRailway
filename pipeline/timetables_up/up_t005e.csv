@@ -4,11 +4,12 @@
 # No. 105 Mountain Home printed * without a time. Signs without times (n, d, c, y, z, p, psi, #, solid square: Tuesday only) not entered.
 # Pendleton - Walla Walla - Spokane sections of Nos. 17 and 18 and the Spokane trains (Nos. 19 / 20, 65 / 66) are in up_t005g.csv.
 # Part e: westbound.
+# Mountain Home, No. 105: printed * without a time (the train passes); a passing time ESTIMATED (~) by Claude from the Glenn's Ferry and Boise times, so the two halves of Table 5 join there.
 #train col=No17 num=17 dir=down days="daily" kind=passenger name="Portland Rose" from="Denver" to="Portland" note="Portland Rose, No. 17."
 #train col=No11 num=11 dir=down days="daily" kind=passenger name="Idahoan" from="Omaha" to="Portland" note="Idahoan, No. 11."
 #train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" from="Omaha" to="Portland" note="City of Portland, No. 105."
 mile,station,principal,prov,tz,No17,No11,No105
-1246,"Mountain Home, Idaho",1,ID,M,lv 2.42p,lv 3.53a,
+1246,"Mountain Home, Idaho",1,ID,M,lv 2.42p,lv 3.53a,~9.40p
 1263,"Sunnyside, Idaho",0,ID,M,,,
 1267,"Orchard, Idaho",0,ID,M,,,
 1274,"Leone, Idaho",0,ID,M,,,

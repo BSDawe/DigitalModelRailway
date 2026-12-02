@@ -6,12 +6,13 @@
 # (Table 40). Signs without times (h, c, a, the stepped bars, #, psi) not entered. The Salt Lake City - Ogden - Pocatello sections are in up_t005c.csv. Not entered: the
 # C.&N.W., Wabash and UP Kansas City - Denver - Cheyenne head rows (Tables 1 - 4), West Yellowstone (summer), Shoshone - Sun Valley (motor bus, dot sign).
 # Part b: eastbound, read upward. Miles from Mountain Home. No. 106 Mountain Home printed * without a time: from Glenn's Ferry.
+# Mountain Home, No. 106: printed * without a time (the train passes); a passing time ESTIMATED (~) by Claude from the Glenn's Ferry and Boise times, so the two halves of Table 5 join there.
 #train col=No106 num=106 dir=down days="daily" kind=passenger name="City of Portland" from="Portland" to="Omaha" note="City of Portland, No. 106."
 #train col=No12 num=12 dir=down days="daily" kind=passenger name="Idahoan" from="Portland" to="Omaha" note="Idahoan, No. 12."
 #train col=No18 num=18 dir=down days="daily" kind=passenger name="Portland Rose" from="Portland" to="Denver" note="Portland Rose, No. 18."
 #train col=No50 num=50 dir=down days="daily" kind=passenger from="Buhl" to="Salt Lake City" note="No. 50."
 mile,station,principal,prov,tz,No106,No12,No18,No50
-0,"Mountain Home, Idaho",1,ID,M,,lv 11.37p,lv 12.47p,
+0,"Mountain Home, Idaho",1,ID,M,~6.25a,lv 11.37p,lv 12.47p,
 10,"Reverse, Idaho",0,ID,M,,,,
 19,"Hammett, Idaho",0,ID,M,,,,
 28,"Glenn's Ferry, Idaho",1,ID,M,lv 6.55a,12.30a,1.35p,

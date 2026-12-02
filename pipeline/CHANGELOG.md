@@ -3802,3 +3802,12 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Western Terminal (CP_CHICAGO, shared with the Soo / CP trains); Council Bluffs: the C&NW station (CNW_COUNCIL_BLUFFS_IA, apart from the Milwaukee's). Track: tools/cnw_import.py
   -> traces/cnw/cnw_overland.geojson (Mississippi Rails Chicago__Northwestern.kmz, northern Illinois and Iowa) with Brendan's Council Bluffs connector; 483.9 mi traced, 488 printed.
   Not entered: the C&NW Omaha - St. Paul - Minneapolis rows and the Wabash St. Louis rows.
+
+## Version 296 (2 Dec 2026)
+
+- City of Portland (Nos. 105 / 106) ran only to / from Glenn's Ferry, Idaho (Brendan's report, 2 Dec 2026): Table 5 prints "*" without a time at Mountain Home, where the two
+  halves of the table meet, so the pieces did not join. A passing time is ESTIMATED there (~9.40 p.m. / ~6.25 a.m.; up_t005a / b / e / f): one train Chicago - Portland again.
+  No. 17 Portland Rose: its Granger call is left out of Table 1 (up_t001b) so it joins Table 5's No. 17 at Green River (Laramie - Portland one train).
+- Camas Prairie duplicates (Brendan, 2 Dec 2026): Nos. 74 / 73 of UP Tables 56 / 62 (line cprr, built in October to Wilma) and M74 / M73 of CPRR Table 49 (cpmw049) are
+  one train between Riparia and Lewiston. track_fixes.cut_trips (at assembly, before real_ends) cuts the cprr trips at Riparia, in the page and the feed; they join the Table 49
+  train there by number (Ayer - Lewiston one train).

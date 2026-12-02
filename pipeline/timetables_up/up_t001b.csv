@@ -8,6 +8,7 @@
 # No. 225 Mixed Train (dagger: daily except Sunday), Echo - Ogden. The last column's Ogden lve. 9.15 / Salt Lake City arr. 10.15 (no number) is not entered.
 # The Salt Lake City lve. 11.55 p.m. - Ogden arr. 12.55 a.m. rows under No. 27 (through cars to join it) are not entered. West Yellowstone (x, summer connection) not entered.
 # Nos. 21, 5 and 37: Ogden - Salt Lake City each in its own column (Nos. 21 and 37 both 7.15 - 8.10 a.m.: one train, entered under both as printed).
+# No. 17's Granger f3.55 a.m. is entered in Table 5 (up_t005a.csv), where No. 17 continues from Green River: left out here so the two pieces join at Green River.
 #train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 1."
 #train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" to="Portland" note="City of Portland, No. 105."
 #train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" note="City of Los Angeles, No. 103."
@@ -71,7 +72,7 @@ mile,station,principal,prov,tz,No1,No105,No103,No101,No3,No27,No21,No5,No17,No37
 822,"Peru, Wyo.",0,WY,M,,,,,,,,,,,,
 827,"Bryan, Wyo.",0,WY,M,,,,,,,,,,,,
 835,"Westvaco, Wyo.",0,WY,M,,,,,,,,,,,,
-844,"Granger, Wyo.",1,WY,M,,,,,,,,,f3.55a,,f5.41a,
+844,"Granger, Wyo.",1,WY,M,,,,,,,,,,,f5.41a,
 856,"Church Buttes, Wyo.",0,WY,M,,,,,,,,,,,,
 863,"Hampton, Wyo.",0,WY,M,,,,,,,,,,,,
 873,"Carter, Wyo.",0,WY,M,,,,,,,,,,,f6.16a,
