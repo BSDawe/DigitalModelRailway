@@ -17,7 +17,8 @@ SKIP = {'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']
 JOIN = {'up_t003a': ['up_t003a', 'up_t003c'], 'up_t003d': ['up_t003d', 'up_t003b']}   # Table 3 is printed in two halves meeting at Leith (no times there): one line each way
-OVER = {'up_t001x_cnw': dict(short='UP Table 1 (C&NW)', long='Chicago – Council Bluffs – Omaha (Chicago & North Western)'),
+OVER = {'up_t029a': dict(force=[('Silver Bow, Mont.', 'Butte, Mont.')]),   # into the NP station at Butte (Brendan, 2 Dec 2026) by NP track: 4.8 mi, 7.0 printed
+        'up_t001x_cnw': dict(short='UP Table 1 (C&NW)', long='Chicago – Council Bluffs – Omaha (Chicago & North Western)'),
         'up_t002x_cnw': dict(short='UP Table 2 (C&NW)', long='Omaha – Council Bluffs – Chicago (Chicago & North Western)'),
         'up_t001e': dict(b='Oakland Pier, Calif.', short='UP Table 1 (SP)', long='Ogden – Reno – Sacramento – Oakland Pier (Southern Pacific)'),
         'up_t002b': dict(a='Oakland Pier, Calif.', short='UP Table 2 (SP)', long='Oakland Pier – Sacramento – Reno – Ogden (Southern Pacific)'),

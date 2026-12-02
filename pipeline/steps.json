@@ -1023,7 +1023,8 @@
         "traces/cnw/cnw_overland.geojson",
         "traces/cnw/council_bluffs_connector.geojson",
         "timetables_up/up_t001x_cnw.csv",
-        "timetables_up/up_t002x_cnw.csv"
+        "timetables_up/up_t002x_cnw.csv",
+        "traces/up/slc_approach.geojson"
       ]
     }
   ]

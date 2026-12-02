@@ -2,22 +2,22 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 296).
+Last updated 2 December 2026 (Version 297).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
 - [ ] Southern Pacific for the UP San Francisco trains: BUILT to Oakland Pier in V294 (Central Pacific line). Still to do: the Oakland Pier - San Francisco (Union Ferry Depot,
   37 47 43.80 N, 122 23 35.99 W) ferry, with the SP tables (ferry or bus: the table will say); the Harriman second line in the Sierra, used by eastbound trains as a paired track
   (Brendan, 2 Dec 2026: later); Oakland 16th Street (37 48 56.11 N, 122 17 50.72 W) when a table times it.
-- [ ] UP stations for Brendan to check (V291): Salt Lake City (Claude's point at the UP depot tracks, South Temple), Butte (the UP trains end at the KMZ piece end: which depot?), St. Joseph, Mo.
-  (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Wells, Nev. (KMZ piece end), Kansas City Union Station approach (dashed estimate).
+- [ ] UP stations for Brendan to check (V291; Salt Lake City, Butte and Wells answered in V297): St. Joseph, Mo.
+  (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
-- [ ] Butte, Mont.: the Union Pacific station (Brendan, 2 Dec 2026: to the to-do list). The UP trains (Table 29, Nos. 29 - 34) end at the end of the KMZ piece meanwhile; a station point wanted.
 - [ ] UP Ogden link (traces/up/up_links.geojson, 1.6 km, drawn solid in V291): Brendan would have drawn it dashed and will fix it (2 Dec 2026). Los Angeles Union Station: his trace, V294.
 - [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours for now. A Santa Fe colour is wanted (Brendan, 2 Dec 2026: "we can fix that later"); do it when the Santa Fe comes in or when he asks.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
@@ -357,6 +357,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 297 (2 Dec 2026)
+- UP Salt Lake City station and approach, Butte into the NP Union Depot, Wells at the SP depot (Brendan's points and trace).
+
 ### Done in Version 296 (2 Dec 2026)
 - City of Portland Chicago - Portland in one piece; Camas Prairie Riparia - Lewiston duplicates removed (Brendan).
 

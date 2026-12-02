@@ -52,26 +52,6 @@
 {
 "type": "Feature",
 "properties": {
-"name": "Salt Lake City: the Ogden line at the UP depot to the Los Angeles & Salt Lake line south (a gap in the KMZ, 370 m)",
-"est": false
-},
-"geometry": {
-"type": "LineString",
-"coordinates": [
-[
--111.9053633,
-40.7719253
-],
-[
--111.9052427,
-40.7686348
-]
-]
-}
-},
-{
-"type": "Feature",
-"properties": {
 "name": "St. Paul, Nebr.: the Loup City branch to the Grand Island line (a gap in the KMZ, 230 m)",
 "est": false
 },

@@ -3811,3 +3811,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Camas Prairie duplicates (Brendan, 2 Dec 2026): Nos. 74 / 73 of UP Tables 56 / 62 (line cprr, built in October to Wilma) and M74 / M73 of CPRR Table 49 (cpmw049) are
   one train between Riparia and Lewiston. track_fixes.cut_trips (at assembly, before real_ends) cuts the cprr trips at Riparia, in the page and the feed; they join the Table 49
   train there by number (Ayer - Lewiston one train).
+
+## Version 297 (2 Dec 2026)
+
+- Salt Lake City: Brendan's UP station approach (traces/up/slc_approach.geojson) and the UP station at his point (40 46 9.73 N, 111 54 12.84 W); Claude's 370 m link removed.
+- Butte: the UP trains (Table 29) run from Silver Bow into the NP station, Union Depot (Brendan, 2 Dec 2026), on NP track (4.8 mi traced, 7.0 printed: forced).
+- Wells, Nev.: the UP Wells Branch trains (Table 42) end at the Southern Pacific depot, Brendan's point (41 6 43.72 N, 114 57 47.76 W); the Central Pacific trace there is off
+  (Brendan will correct it). Station id SP_WELLS_NV, owner SP.

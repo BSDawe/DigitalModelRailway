@@ -27,7 +27,7 @@ def canon(n):
     n = re.sub(r'\bsaint\b', 'st', n); n = n.replace('jcttion', 'jct').replace('jctt', 'jct')
     return re.sub(r'\s+', ' ', n).strip()
 # ---------------------------------------------------------------- track
-BOXES = [(-87.70, -87.62, 41.87, 41.92), (-117.50, -117.30, 47.60, 47.70), (-96.00, -95.80, 41.20, 41.30), (-94.70, -94.50, 39.05, 39.15)]       # Spokane, Omaha - Council Bluffs, Kansas City
+BOXES = [(-112.72, -112.47, 45.95, 46.03), (-87.70, -87.62, 41.87, 41.92), (-117.50, -117.30, 47.60, 47.70), (-96.00, -95.80, 41.20, 41.30), (-94.70, -94.50, 39.05, 39.15)]       # Spokane, Omaha - Council Bluffs, Kansas City
 def _map_pieces():
     out = []
     for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
@@ -48,6 +48,8 @@ def _graph():
             pr = f['properties']
             own = 'np' if 'Trackage Rights on NP' in pr.get('folder', '') else None
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', own)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'slc_approach.geojson')))['features']:   # Brendan's Salt Lake City station approach (2 Dec 2026)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
         for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'la_union_access.geojson')))['features']:   # Brendan's UP access to Los Angeles Union Station (2 Dec 2026)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
         for fn in ('cnw_overland.geojson', 'council_bluffs_connector.geojson'):   # the C&NW, Chicago - Council Bluffs (tools/cnw_import.py; Brendan's connector)
@@ -65,11 +67,11 @@ ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
 dmsx = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passenger Terminal (Brendan, 2 Dec 2026)'),
         ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
-        ('salt lake city', 'UT'): (-111.9053633, 40.7719253, 'Salt Lake City: the UP depot tracks at South Temple (estimated)'),
-        ('wells', 'NV'): (-114.9754994, 41.1129537, 'Wells: the end of the KMZ piece (estimated)'),
+        ('salt lake city', 'UT'): (-dmsx(111, 54, 12.84), dmsx(40, 46, 9.73), 'Salt Lake City, Union Pacific station (Brendan, 2 Dec 2026: 40 46 9.73 N, 111 54 12.84 W)'),
+        ('wells', 'NV'): (-dmsx(114, 57, 47.76), dmsx(41, 6, 43.72), 'Wells, the Southern Pacific depot (Brendan, 2 Dec 2026: 41 6 43.72 N, 114 57 47.76 W; the Central Pacific trace there is off, Brendan to correct)', 2500),
         ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
-SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('pendleton', 'OR'): 'UP_PENDLETON',
+SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('butte', 'MT'): 'BUTTE_UNION_MT', ('pendleton', 'OR'): 'UP_PENDLETON',
          ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
 _MAPX = {}
 def _map():
@@ -113,7 +115,7 @@ def _anchors():
             if k: cand.setdefault(k, []).append((ends, i, keys))
     km = lambda a, b: math.hypot((a[0] - b[0]) * 85.0, (a[1] - b[1]) * 111.0)
     seed = {}
-    for k, h in HAND.items(): seed[k] = h[:2]
+    for k, h in HAND.items(): seed[k] = tuple(h[:2])
     for k in cand:
         g = SHARE.get(k)
         if g and g in _map(): seed[k] = _map()[g]
@@ -137,7 +139,7 @@ def _anchors():
                     if km(e, t) < 4.0: ANCH[k] = e
     for k, v in seed.items(): ANCH.setdefault(k, v)
     return ANCH
-SP_ST = {('reno', 'NV'), ('truckee', 'CA'), ('sacramento', 'CA'), ('oakland pier', 'CA')}   # Southern Pacific stations (ids SP_..., for the SP lines to come)
+SP_ST = {('wells', 'NV'), ('reno', 'NV'), ('truckee', 'CA'), ('sacramento', 'CA'), ('oakland pier', 'CA')}   # Southern Pacific stations (ids SP_..., for the SP lines to come)
 def gid(name):
     n, st = split(name); c = canon(n)
     if (c, st) == ('council bluffs', 'IA'): return 'CNW_COUNCIL_BLUFFS_IA'       # the C&NW station (the Milwaukee's is MILW_COUNCIL_BLUFFS_IA)
@@ -145,7 +147,7 @@ def gid(name):
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
 def place(name):
     n, st = split(name); c = canon(n)
-    if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', 700)
+    if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3] if len(h) > 3 else 700)
     m = _map().get(gid(name))
     if m: return (m[0], m[1], 'map', 300)
     a = None if (c, st) in BADANCH else (_anchors().get((c, st)) or _anchors().get((c, '')))
