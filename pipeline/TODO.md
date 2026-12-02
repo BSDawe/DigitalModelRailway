@@ -16,6 +16,10 @@ Last updated 1 December 2026 (Version 289).
   and 568 named station points. Not in it: most of the Northern District (Pasadena, Sierra Madre, Monrovia - Glendora, Mount Lowe), Riverside - Corona, Redlands. Several
   lines in it had no passenger service by 1948 (to check against the timetables).
   Brendan (1 Dec 2026): the geometry is crude (straight-line corners); he is looking for a better track file. Keep this one for the station points and the line routings.
+  Second file (Brendan, 1 Dec 2026): pacific_electric_lines.gpkg (private repo, traces/pe/; source to record): 23 lines, smoother, one piece each: Balboa, Colton, Echo Park Ave,
+  Fullerton, La Habra - Yorba Linda, Long Beach, Monrovia - Glendora, North Lake, Owensmouth, Pasadena Short Line, San Bernardino - Riverside, San Fernando, Santa Ana,
+  Santa Ana - Orange, Santa Monica Air Line, Sawtelle, Shorb, Sierra Madre, Venice Short Line, Venice - Inglewood, Watts, Western and Franklin Ave, Whittier. Not in it:
+  San Pedro, Redondo, Glendale - Burbank, Hollywood, the San Bernardino main line, Newport beyond Balboa? (the KMZ has these).
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
