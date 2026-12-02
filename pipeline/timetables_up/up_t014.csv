@@ -1,0 +1,27 @@
+# Union Pacific, Table 14, Kearney and Stapleton (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. Motors 517 (Sunday only), 519 (daily except Saturday and Sunday),
+# 518 (daily except Monday); mixed 95 Tue., Thu., Sat. (a), 96 Sun., Wed., Fri. (d). 518 / 96 read upward.
+#train col=No517 num=517 dir=down days="Sun" kind=motor note="Motor No. 517, Kearney - Stapleton, Sunday only."
+#train col=No519 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor note="Motor No. 519, Kearney - Stapleton, daily except Saturday and Sunday."
+#train col=No95 num=95 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed No. 95, Kearney - Stapleton, Tue., Thu., Sat."
+#train col=No518 num=518 dir=up days="Sun,Tue,Wed,Thu,Fri,Sat" kind=motor note="Motor No. 518, Stapleton - Kearney, daily except Monday."
+#train col=No96 num=96 dir=up days="Sun,Wed,Fri" kind=mixed note="Mixed No. 96, Stapleton - Kearney, Sun., Wed., Fri."
+mile,station,principal,prov,tz,No517,No519,No95,No518,No96
+0,"Kearney, Nebr.",1,NE,C,lv 5.00a,lv 4.05p,lv 9.00a,ar 11.59a,ar 9.20p
+6,"Glenwood Park, Nebr.",0,NE,C,f5.10a,f4.15p,f9.12a,f11.43a,f8.32p
+10,"Riverdale, Nebr.",0,NE,C,5.17a,4.22p,9.19a,11.35a,8.22p
+17,"Amherst, Nebr.",0,NE,C,5.28a,4.33p,9.30a,11.23a,8.00p
+23,"Watertown, Nebr.",0,NE,C,f5.38a,f4.43p,f9.52a,f11.12a,f7.41p
+26,"Miller, Nebr.",0,NE,C,5.45a,4.50p,10.06a,11.05a,7.33p
+33,"Sumner, Nebr.",0,NE,C,5.57a,5.02p,10.20a,10.53a,7.15p
+40,"Eddyville, Nebr.",0,NE,C,6.09a,5.14p,10.40a,10.40a,6.59p
+46,"Lomax, Nebr.",0,NE,C,f6.18a,f5.22p,f10.52a,f10.28a,f6.40p
+52,"Oconto, Nebr.",0,NE,C,6.30a,5.34p,11.13a,10.19a,6.28p
+59,"Lodi, Nebr.",0,NE,C,f6.46a,f5.47p,f11.27a,f10.03a,f6.14p
+66,"Callaway, Nebr.",1,NE,C,6.57a,6.00p,12.30p,9.52a,6.00p
+73,"Milldale, Nebr.",0,NE,C,f7.08a,f6.12p,12.50p,f9.36a,f5.06p
+76,"Finchville, Nebr.",0,NE,C,f7.12a,f6.17p,f12.55p,f9.31a,f5.00p
+83,"Arnold, Nebr.",0,NE,C,7.24a,6.30p,1.30p,9.20a,4.45p
+91,"Logan, Nebr.",0,NE,C,7.35a,f6.45p,1.55p,9.07a,f4.26p
+95,"Hoagland, Nebr.",0,NE,C,f7.42a,f6.55p,f2.10p,f9.00a,f4.18p
+99,"Gandy, Nebr.",0,NE,C,7.49a,7.04p,f2.30p,8.50a,f4.08p
+102,"Stapleton, Nebr.",1,NE,C,ar 8.00a,ar 7.15p,ar 2.55p,lv 8.45a,lv 4.00p

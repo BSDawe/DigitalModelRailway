@@ -1,0 +1,13 @@
+# Union Pacific, Table 15, North Platte, South Torrington and Egbert (Official Guide, May 1948; February 29, 1948; Brendan's image of page 844, 1 Dec 2026). MOUNTAIN TIME.
+# The North Platte cut-off (O'Fallons - Gering - Yoder) and its branches. Miles from O'Fallons (North Platte -17, Table 1). NOT BUILT YET. No. 93 North Platte Valley Express (mixed)
+# North Platte - Gering - Yoder, on as 353 Yoder - Egbert - Cheyenne (- Denver); back 354 - 94. These replace the short pieces No93 (up_t001a), No354 / No94 (up_t002d).
+# 97 / 98: local freight with caboose, hand baggage only (psi), daily: entered as mixed. 59 / 60 mixed Gering - Yoder - South Torrington. Eastbound read upward.
+# AS READ: No. 59 South Morrill 6.45 a.m., Lyman 9.45 a.m. (3 hours; as printed).
+# Part b: Yoder - South Torrington, Nos. 59 / 60 (60 read upward).
+#train col=No59 num=59 dir=down days="daily" kind=mixed note="Mixed No. 59, Gering - Yoder - South Torrington."
+#train col=No60 num=60 dir=up days="daily" kind=mixed note="Mixed No. 60, South Torrington - Yoder - Gering."
+mile,station,principal,prov,tz,No59,No60
+182,"Yoder, Wyo.",1,WY,M,lv 12.50p,ar 8.50a
+188,"Veteran, Wyo.",0,WY,M,1.01p,8.37a
+196,"Cottier, Wyo.",0,WY,M,f1.16p,f8.19a
+201,"South Torrington, Wyo.",1,WY,M,ar 1.30p,lv 8.10a

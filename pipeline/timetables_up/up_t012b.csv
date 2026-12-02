@@ -1,0 +1,9 @@
+# Union Pacific, Table 12 (page 844): Boelus - Pleasanton, mixed 85 / 86, Mon., Wed., Fri. (b). CENTRAL TIME. NOT BUILT YET. 86 read upward.
+#train col=No85 num=85 dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed No. 85, Boelus - Pleasanton."
+#train col=No86 num=86 dir=up days="Mon,Wed,Fri" kind=mixed note="Mixed No. 86, Pleasanton - Boelus."
+mile,station,principal,prov,tz,No85,No86
+0,"Boelus, Nebr.",1,NE,C,lv 9.45a,ar 12.37p
+10,"Nantasket, Nebr.",0,NE,C,,
+12,"South Ravenna, Nebr.",0,NE,C,f10.15a,f12.08p
+16,"Poole, Nebr.",0,NE,C,10.25a,12.01p
+22,"Pleasanton, Nebr.",1,NE,C,ar 10.45a,lv 11.45a

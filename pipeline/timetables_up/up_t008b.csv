@@ -1,0 +1,14 @@
+# Union Pacific, Table 8b, Manhattan - Marysville - Beatrice (Official Guide, May 1948; March 1948; page 843). CENTRAL TIME. NOT BUILT YET.
+# Nos. 173 / 174: local freight with caboose, hand baggage only (triangle), daily except Sunday (dagger): entered as mixed. Marysville - Beatrice: "Freight service only".
+#train col=No173 num=173 dir=down days="ex Sun" kind=mixed note="No. 173, local freight with caboose (hand baggage only), Manhattan - Marysville, daily except Sunday."
+#train col=No174 num=174 dir=up days="ex Sun" kind=mixed note="No. 174, local freight with caboose (hand baggage only), Marysville - Manhattan, daily except Sunday."
+mile,station,principal,prov,tz,No173,No174
+0,"Manhattan, Kan.",1,KS,C,lv 7.00a,ar 3.15p
+11,"Stockdale, Kan.",0,KS,C,7.25a,f2.30p
+17,"Garrison, Kan.",0,KS,C,7.45a,2.15p
+22,"Randolph, Kan.",0,KS,C,8.10a,1.55p
+29,"Cleburne, Kan.",0,KS,C,8.30a,1.35p
+38,"Irving, Kan.",0,KS,C,9.05a,1.10p
+43,"Blue Rapids, Kan.",0,KS,C,10.00a,12.50p
+49,"Schroyer, Kan.",0,KS,C,f10.15a,f12.30p
+55,"Marysville, Kan.",1,KS,C,ar 10.30a,lv 12.15p

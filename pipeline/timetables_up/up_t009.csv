@@ -1,0 +1,13 @@
+# Union Pacific, Table 9, Columbus and Albion (Official Guide, May 1948; February 29, 1948; page 844). CENTRAL TIME. NOT BUILT YET. Mixed trains (#), daily except Sunday (dagger).
+# No. 82: "on days live stock is to be carried, runs about one-half hour later". 82 read upward.
+#train col=No81 num=81 dir=down days="ex Sun" kind=mixed note="Mixed No. 81, Columbus - Albion."
+#train col=No82 num=82 dir=up days="ex Sun" kind=mixed note="Mixed No. 82, Albion - Columbus (about half an hour later on stock days)."
+mile,station,principal,prov,tz,No81,No82
+0,"Columbus, Nebr.",1,NE,C,lv 6.50a,ar 3.20p
+9,"Oconee, Nebr.",0,NE,C,7.08a,3.00p
+14,"Monroe, Nebr.",0,NE,C,7.18a,2.50p
+21,"Genoa, Nebr.",1,NE,C,7.40a,2.35p
+28,"Woodville, Nebr.",0,NE,C,f7.52a,f2.05p
+32,"St. Edward, Nebr.",0,NE,C,8.10a,1.55p
+37,"Boone, Nebr.",0,NE,C,8.25a,1.42p
+43,"Albion, Nebr.",1,NE,C,ar 8.50a,lv 1.30p

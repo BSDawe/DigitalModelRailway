@@ -1,0 +1,13 @@
+# Union Pacific, Table 9a, Columbus and Norfolk (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. Mixed trains. No. 321 Columbus 1.40 a.m. daily except Monday
+# (pilcrow; after Omaha 11.00 p.m. daily except Saturday); No. 312 Norfolk 8.30 p.m. daily except Sunday. 312 read upward.
+#train col=No321 num=321 dir=down days="Sun,Tue,Wed,Thu,Fri,Sat" kind=mixed note="Mixed No. 321, Columbus - Norfolk."
+#train col=No312 num=312 dir=up days="ex Sun" kind=mixed note="Mixed No. 312, Norfolk - Columbus."
+mile,station,principal,prov,tz,No321,No312
+0,"Columbus, Nebr.",1,NE,C,lv 1.40a,ar 11.30p
+9,"Oconee, Nebr.",0,NE,C,f2.00a,f11.05p
+15,"Platte Center, Nebr.",0,NE,C,f2.30a,10.50p
+20,"Tarnov, Nebr.",0,NE,C,f2.45a,f10.25p
+26,"Humphrey, Nebr.",1,NE,C,3.17a,10.10p
+35,"Madison, Nebr.",1,NE,C,3.55a,9.32p
+41,"Enola, Nebr.",0,NE,C,f4.10a,8.57p
+50,"Norfolk, Nebr.",1,NE,C,ar 5.00a,lv 8.30p

@@ -1,0 +1,24 @@
+# Union Pacific, Table 8a, Kansas City - Topeka - Marysville - Grand Island (Official Guide, May 1948; February 29, 1948; page 843). CENTRAL TIME. NOT BUILT YET.
+# Motor 537 (Table 6's No. 537 Kansas City - Menoken, on to Marysville; from Marysville its car goes on with No. 543 to Grand Island, Table 7) and 538 back (Marysville 1.20 p.m.;
+# from Grand Island with No. 544). 187 / 188: local freight with caboose, hand baggage only (triangle), daily except Saturday (double dagger): entered as mixed.
+# AS READ, TO CHECK: No. 187 Lillis 9.20 and Sullivan f9.20; No. 188 Marysville lve. 4.15 a.m. (sign smudged). 538 / 188 read upward.
+#train col=No537 num=537 dir=down days="daily" kind=motor note="Motor No. 537, Kansas City - Topeka - Marysville."
+#train col=No187 num=187 dir=down days="Sun,Mon,Tue,Wed,Thu,Fri" kind=mixed note="No. 187, local freight with caboose (hand baggage only), Topeka - Marysville, daily except Saturday."
+#train col=No538 num=538 dir=up days="daily" kind=motor note="Motor No. 538, Marysville - Topeka - Kansas City."
+#train col=No188 num=188 dir=up days="Sun,Mon,Tue,Wed,Thu,Fri" kind=mixed note="No. 188, local freight with caboose (hand baggage only), Marysville - Topeka, daily except Saturday."
+mile,station,principal,prov,tz,No537,No187,No538,No188
+0,"Kansas City, Mo.",1,MO,C,lv 8.00a,,ar 6.00p,
+40,"Lawrence, Kan.",1,KS,C,9.05a,,4.43p,
+68,"Topeka, Kan.",1,KS,C,ar 10.00a / lv 10.00a,lv 4.00a,ar 4.00p / lv 4.00p,ar 9.45a
+73,"Menoken, Kan.",0,KS,C,10.10a,4.20a,3.30p,9.30a
+81,"Grove, Kan.",0,KS,C,f10.21a,f4.45a,f3.19p,f8.55a
+89,"Delia, Kan.",0,KS,C,10.33a,5.20a,3.09p,8.37a
+95,"Emmett, Kan.",0,KS,C,10.44a,6.15a,2.49p,8.10a
+100,"Aikins, Kan.",0,KS,C,f10.51a,f6.50a,f2.40p,f7.40a
+106,"Onaga, Kan.",0,KS,C,11.09a,8.15a,2.25p,7.00a
+114,"Duluth, Kan.",0,KS,C,f11.17a,f8.30a,f2.15p,f6.40a
+122,"Lillis, Kan.",0,KS,C,11.31a,9.20a,2.03p,6.10a
+127,"Sullivan, Kan.",0,KS,C,f11.38a,f9.20a,f1.55p,f5.55a
+132,"Frankfort, Kan.",0,KS,C,11.47a,9.42a,1.49p,5.40a
+139,"Winifred, Kan.",0,KS,C,f11.57a,f10.30a,1.39p,f5.10a
+148,"Marysville, Kan.",1,KS,C,ar 12.30p,ar 11.30a,lv 1.20p,lv 4.15a

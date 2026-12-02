@@ -1,0 +1,18 @@
+# Union Pacific, Table 10, Columbus and Spalding (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. All mixed. Days as printed: 79 and 522 daily except Sunday,
+# 521 and 80 daily (*). 522 / 80 read upward.
+#train col=No521 num=521 dir=down days="daily" kind=mixed note="Mixed No. 521, Columbus - Spalding."
+#train col=No79 num=79 dir=down days="ex Sun" kind=mixed note="Mixed No. 79, Columbus - Spalding."
+#train col=No522 num=522 dir=up days="ex Sun" kind=mixed note="Mixed No. 522, Spalding - Columbus."
+#train col=No80 num=80 dir=up days="daily" kind=mixed note="Mixed No. 80, Spalding - Columbus."
+mile,station,principal,prov,tz,No521,No79,No522,No80
+0,"Columbus, Nebr.",1,NE,C,lv 5.00a,lv 11.40a,ar 10.00a,ar 6.05p
+9,"Oconee, Nebr.",0,NE,C,5.17a,12.02p,9.37a,5.38p
+14,"Monroe, Nebr.",0,NE,C,5.26a,,9.29a,5.27p
+21,"Genoa, Nebr.",1,NE,C,5.40a,12.32p,9.13a,5.08p
+26,"Kent, Nebr.",0,NE,C,f5.49a,f12.44p,f9.01a,f4.56p
+30,"Merchiston, Nebr.",0,NE,C,f5.56a,f12.52p,f8.54a,f4.48p
+34,"Fullerton, Nebr.",1,NE,C,6.03a,1.08p,8.45a,4.32p
+44,"Belgrade, Nebr.",0,NE,C,6.22a,1.33p,8.24a,4.07p
+51,"Cedar Rapids, Nebr.",0,NE,C,6.37a,1.53p,8.09a,3.47p
+57,"Primrose, Nebr.",0,NE,C,6.47a,2.13p,7.50a,f3.27p
+65,"Spalding, Nebr.",1,NE,C,ar 7.05a,ar 2.40p,lv 7.30a,lv 3.00p

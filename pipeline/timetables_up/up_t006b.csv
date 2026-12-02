@@ -1,0 +1,113 @@
+# Union Pacific, Table 6, St. Louis, Kansas City, Colorado, California, Idaho, Oregon and Washington (Official Guide, May 1948; February 29, 1948; Brendan's images of pages
+# 841 - 842, 1 Dec 2026): Kansas City - Topeka - Salina - Ellis - Cheyenne Wells - Limon - Denver (the Kansas Pacific line). CENTRAL TIME to Ellis (arr.), MOUNTAIN TIME from Ellis.
+# Miles from Kansas City. NOT BUILT YET. Kansas City, Kan.: the row "Kansas City K". Not entered: the Wabash St. Louis - Kansas City rows; the lower half of page 842 (repeats
+# of Tables 1, 2, 3, 5: Cheyenne / Denver to San Francisco, Los Angeles, Portland and Seattle). Signs without times (#, d, g, t, x, y, z, psi) not entered.
+# No. 69 to Ellis, then No. 369 Mixed Ellis - Denver (the "69-369" column; the mixed "between Ellis and Cheyenne Wells" sign, run on to Denver on page 842). Back: 370 Mixed
+# Denver - Ellis, No. 70 Ellis - Kansas City (dagger: daily except Sunday). No. 9 goes on from Denver as the Utahn No. 3 (up_t001c.csv; "9-3-11"). No. 39 City of St. Louis:
+# times printed only to Salina on page 841 (continued in Tables 1 / 5 via Denver). No. 10: from Cheyenne 5.30 p.m. (Greeley 6.29) and Denver; Cheyenne - Denver rows entered here
+# from Denver. No. 38 Pony Express from Denver 8.50 a.m. (Nos. 18-38: No. 18 Portland Rose joins at Denver). Nos. 531 / 532 Motor (Solomon - Salina) daily except Sunday;
+# No. 537 / 538 Kansas City - Menoken. AS READ, TO CHECK: No. 370 Ogallah not read (Riga f9.50 a.m.); No. 369 Wallace read f12.25 a.m.
+# Part b: eastbound, read upward (miles from Denver). Ellis: arrival Mountain, departure Central.
+#train col=No538 num=538 dir=down days="daily" kind=passenger note="No. 538."
+#train col=No38 num=38 dir=down days="daily" kind=passenger name="Pony Express" note="Pony Express, No. 38."
+#train col=No40 num=40 dir=down days="daily" kind=passenger note="No. 40."
+#train col=No370 num=370 dir=down days="daily" kind=mixed note="No. 370."
+#train col=No70 num=70 dir=down days="ex Sun" kind=passenger note="No. 70."
+#train col=No10 num=10 dir=down days="daily" kind=passenger name="City of St. Louis" note="City of St. Louis, No. 10."
+#train col=No532 num=532 dir=down days="ex Sun" kind=motor note="No. 532."
+mile,station,principal,prov,tz,No538,No38,No40,No370,No70,No10,No532
+0,"Denver, Colo.",1,CO,M,,lv 8.50a,,lv 6.50p,,lv 7.55p,
+22,"Watkins, Colo.",0,CO,M,,,,f8.21p,,,
+31,"Bennett, Colo.",0,CO,M,,,,f8.45p,,,
+37,"Strasburg, Colo.",0,CO,M,,,,f9.00p,,,
+43,"Byers, Colo.",0,CO,M,,,,f9.15p,,,
+56,"Deer Trail, Colo.",0,CO,M,,,,9.40p,,,
+68,"Agate, Colo.",0,CO,M,,,,f10.04p,,,
+73,"Buick, Colo.",0,CO,M,,,,f10.15p,,,
+83,"River Bend, Colo.",0,CO,M,,,,f10.40p,,,
+89,"Limon, Colo.",1,CO,M,,10.32a,,11.15p,,9.22p,
+104,"Hugo, Colo.",1,CO,M,,10.58a,,12.10a,,9.40p,
+122,"Boyero, Colo.",0,CO,M,,,,f12.40a,,,
+132,"Aroya, Colo.",0,CO,M,,,,f12.55a,,,
+140,"Wild Horse, Colo.",0,CO,M,,,,f1.05a,,,
+152,"Kit Carson, Colo.",0,CO,M,,,,1.35a,,,
+166,"First View, Colo.",0,CO,M,,,,f2.00a,,,
+177,"Cheyenne Wells, Colo.",1,CO,M,,12.11p,,2.20a,,,
+187,"Arapahoe, Kan.",0,KS,M,,,,f2.40a,,,
+198,"Weskan, Kan.",0,KS,M,,,,f2.55a,,,
+210,"Sharon Springs, Kan.",1,KS,M,,12.55p,,4.10a,,11.15p,
+219,"Wallace, Kan.",0,KS,M,,,,f4.28a,,,
+232,"McAllaster, Kan.",0,KS,M,,,,f4.44a,,,
+239,"Winona, Kan.",0,KS,M,,,,f5.00a,,,
+246,"Page City, Kan.",0,KS,M,,,,f5.08a,,,
+254,"Monument, Kan.",0,KS,M,,,,f5.18a,,,
+263,"Oakley, Kan.",1,KS,M,,1.53p,,5.50a,,12.01a,
+269,"Campus, Kan.",0,KS,M,,,,f6.05a,,,
+275,"Grinnell, Kan.",0,KS,M,,,,f6.20a,,,
+284,"Grainfield, Kan.",0,KS,M,,,,f6.40a,,,
+289,"Buffalo Park, Kan.",0,KS,M,,,,f6.50a,,,
+297,"Quinter, Kan.",0,KS,M,,,,7.10a,,,
+304,"Collyer, Kan.",0,KS,M,,,,f7.30a,,,
+310,"Voda, Kan.",0,KS,M,,,,f8.00a,,,
+317,"Wakeeney, Kan.",1,KS,M,,2.58p,,8.20a,,,
+326,"Ogallah, Kan.",0,KS,M,,,,,,,
+332,"Riga, Kan.",0,KS,M,,,,f9.50a,,,
+337,"Ellis, Kan.",1,KS,M/C,,ar 3.35p / lv 4.40p,,ar 10.05a,lv 11.15a,ar 1.10a / lv 2.15a,
+341,"Hog Back, Kan.",0,KS,C,,,,,f11.21a,,
+345,"Yocemento, Kan.",0,KS,C,,,,,f11.26a,,
+350,"Hays, Kan.",1,KS,C,,5.00p,,,11.35a,2.30a,
+355,"Toulon, Kan.",0,KS,C,,,,,f11.41a,,
+360,"Victoria, Kan.",0,KS,C,,,,,11.49a,,
+364,"Walker, Kan.",0,KS,C,,,,,f11.55a,,
+368,"Gorham, Kan.",0,KS,C,,,,,11.59a,,
+373,"Balta, Kan.",0,KS,C,,,,,f12.06p,,
+377,"Russell, Kan.",1,KS,C,,5.30p,,,12.15p,,
+387,"Bunker Hill, Kan.",0,KS,C,,,,,12.29p,,
+394,"Dorrance, Kan.",0,KS,C,,,,,12.39p,,
+400,"Wilson, Kan.",0,KS,C,,,,,12.50p,,
+408,"Black Wolf, Kan.",0,KS,C,,,,,f1.03p,,
+416,"Ellsworth, Kan.",1,KS,C,,6.15p,,,1.17p,,
+421,"Kanopolis, Kan.",0,KS,C,,,,,1.25p,,
+428,"Carneiro, Kan.",0,KS,C,,,,,f1.35p,,
+433,"Terra Cotta, Kan.",0,KS,C,,,,,f1.40p,,
+435,"Arcola, Kan.",0,KS,C,,,,,f1.42p,,
+439,"Brookville, Kan.",0,KS,C,,,,,1.50p,,
+445,"Bavaria, Kan.",0,KS,C,,,,,f2.00p,,
+453,"Salina, Kan.",1,KS,C,,ar 7.00p / lv 7.10p,lv 7.30a,,ar 2.20p / lv 2.40p,4.15a,lv 8.15a
+460,"New Cambria, Kan.",0,KS,C,,,,,f2.49p,,f8.30a
+468,"Solomon, Kan.",0,KS,C,,,7.46a,,2.58p,,ar 8.45a
+472,"Sand Spring, Kan.",0,KS,C,,,,,,,
+476,"Abilene, Kan.",1,KS,C,,7.45p,8.00a,,3.15p,,
+481,"Detroit, Kan.",0,KS,C,,,f8.06a,,3.23p,,
+488,"Chapman, Kan.",0,KS,C,,,f8.12a,,3.32p,,
+494,"Kansas Falls, Kan.",0,KS,C,,,,,,,
+500,"Junction City, Kan.",1,KS,C,,8.35p,8.40a,,4.00p,5.10a,
+504,"Fort Riley, Kan.",0,KS,C,,,8.48a,,4.10p,,
+506,"Funston, Kan.",0,KS,C,,,,,,,
+510,"Ogdensburg, Kan.",0,KS,C,,,,,f4.20p,,
+514,"Eureka Lake, Kan.",0,KS,C,,,,,,,
+521,"Manhattan, Kan.",1,KS,C,,9.10p,9.10a,,4.45p,5.35a,
+528,"St. George, Kan.",0,KS,C,,,,,f4.55p,,
+535,"Wamego, Kan.",0,KS,C,,,9.28a,,5.07p,,
+542,"Belvue, Kan.",0,KS,C,,,,,f5.15p,,
+548,"St. Marys, Kan.",0,KS,C,,,f9.45a,,5.27p,,
+556,"Rossville, Kan.",0,KS,C,,,,,f5.40p,,
+561,"Silver Lake, Kan.",0,KS,C,,,,,f5.48p,,
+565,"Kiro, Kan.",0,KS,C,,,,,,,
+567,"Menoken, Kan.",0,KS,C,lv 3.30p,,,,,,
+572,"Topeka, Kan.",1,KS,C,4.00p,10.20p,10.25a,,6.25p,6.30a,
+579,"Grantville, Kan.",0,KS,C,f4.10p,,,,,,
+584,"Newman, Kan.",0,KS,C,f4.16p,,,,,,
+588,"Perry, Kan.",0,KS,C,4.23p,,,,,,
+591,"Williamstown, Kan.",0,KS,C,f4.29p,,,,,,
+594,"Buck Creek, Kan.",0,KS,C,f4.33p,,,,,,
+600,"Lawrence, Kan.",1,KS,C,4.43p,10.50p,10.55a,,7.05p,,
+607,"Fall Leaf, Kan.",0,KS,C,f4.53p,,,,,,
+612,"Linwood, Kan.",0,KS,C,5.00p,,,,,,
+616,"Lenape, Kan.",0,KS,C,f5.08p,,,,,,
+619,"Loring, Kan.",0,KS,C,f5.13p,,,,,,
+622,"Bonner Springs, Kan.",0,KS,C,5.18p,,,,,,
+626,"Edwardsville, Kan.",0,KS,C,f5.25p,,,,,,
+630,"Muncie, Kan.",0,KS,C,f5.32p,,,,,,
+638,"Kansas City, Kan.",1,KS,C,5.45p,,11.37a,,7.55p,,
+640,"Kansas City, Mo.",1,MO,C,ar 6.00p,ar 11.50p,ar 11.45a,,ar 8.15p,ar 7.45a,

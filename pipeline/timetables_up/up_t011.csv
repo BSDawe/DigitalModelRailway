@@ -1,0 +1,15 @@
+# Union Pacific, Table 11, Grand Island and Ord (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. Mixed trains. Grand Island - St. Paul daily except Sunday,
+# St. Paul - Ord Tue., Thu., Sat. (a): Nos. 83 and 84 entered as two pieces each (83G / 83O, 84O / 84G). 84 read upward.
+#train col=No83G num=83 dir=down days="ex Sun" kind=mixed note="Mixed No. 83, Grand Island - St. Paul."
+#train col=No83O num=83 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed No. 83, St. Paul - Ord, Tue., Thu., Sat."
+#train col=No84O num=84 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 84, Ord - St. Paul, Tue., Thu., Sat."
+#train col=No84G num=84 dir=up days="ex Sun" kind=mixed note="Mixed No. 84, St. Paul - Grand Island."
+mile,station,principal,prov,tz,No83G,No83O,No84O,No84G
+0,"Grand Island, Nebr.",1,NE,C,lv 7.30a,,,ar 5.15p
+11,"St. Libory, Nebr.",0,NE,C,7.48a,,,4.42p
+22,"St. Paul, Nebr.",1,NE,C,ar 8.15a,lv 8.15a,ar 4.20p,lv 4.20p
+31,"Elba, Nebr.",0,NE,C,,8.40a,3.48p,
+37,"Cotesfield, Nebr.",0,NE,C,,8.56a,3.41p,
+46,"Scotia, Nebr.",1,NE,C,,9.22a,3.14p,
+49,"North Loup, Nebr.",0,NE,C,,9.50a,2.57p,
+61,"Ord, Nebr.",1,NE,C,,ar 10.30a,lv 2.30p,

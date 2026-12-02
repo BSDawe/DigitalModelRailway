@@ -1,0 +1,23 @@
+# Union Pacific, Table 15, North Platte, South Torrington and Egbert (Official Guide, May 1948; February 29, 1948; Brendan's image of page 844, 1 Dec 2026). MOUNTAIN TIME.
+# The North Platte cut-off (O'Fallons - Gering - Yoder) and its branches. Miles from O'Fallons (North Platte -17, Table 1). NOT BUILT YET. No. 93 North Platte Valley Express (mixed)
+# North Platte - Gering - Yoder, on as 353 Yoder - Egbert - Cheyenne (- Denver); back 354 - 94. These replace the short pieces No93 (up_t001a), No354 / No94 (up_t002d).
+# 97 / 98: local freight with caboose, hand baggage only (psi), daily: entered as mixed. 59 / 60 mixed Gering - Yoder - South Torrington. Eastbound read upward.
+# AS READ: No. 59 South Morrill 6.45 a.m., Lyman 9.45 a.m. (3 hours; as printed).
+# Part c: Yoder - Egbert - Cheyenne (- Denver), mixed 353 / 354 (354 read upward). Lindbergh is in Nebraska? (state not printed; Wyo. assumed for the others). No. 353 Denver 7.40 p.m.
+# (by the Cheyenne - Denver line, Table 6); No. 354 from Cheyenne 8.15 a.m. (Denver not printed).
+#train col=No353 num=353 dir=down days="daily" kind=mixed note="Mixed No. 353 (North Platte Valley Express), Yoder - Egbert - Cheyenne - Denver."
+#train col=No354 num=354 dir=up days="daily" kind=mixed note="Mixed No. 354, Cheyenne - Egbert - Yoder (on as No. 94 to North Platte)."
+mile,station,principal,prov,tz,No353,No354
+182,"Yoder, Wyo.",1,WY,M,lv 12.55p,ar 11.45a
+185,"Goodland, Wyo.",0,WY,M,f1.06p,f11.37a
+191,"Creighton, Wyo.",0,WY,M,f1.18p,f11.25a
+192,"Hawk Springs, Wyo.",0,WY,M,1.21p,11.20a
+195,"Duroc, Wyo.",0,WY,M,f1.29p,f11.07a
+201,"Wycross, Wyo.",0,WY,M,f1.44p,f10.56a
+204,"La Grange, Wyo.",0,WY,M,1.55p,10.51a
+211,"Tremain, Wyo.",0,WY,M,f2.11p,f10.25a
+223,"Albin, Wyo.",0,WY,M,2.41p,10.00a
+230,"Lindbergh, Nebr.",0,NE,M,f3.01p,9.45a
+244,"Egbert, Wyo.",1,WY,M,3.55p,9.20a
+276,"Cheyenne, Wyo.",1,WY,M,4.55p,lv 8.15a
+382,"Denver, Colo.",1,CO,M,ar 7.40p,

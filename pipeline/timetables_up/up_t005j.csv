@@ -1,0 +1,29 @@
+# Union Pacific, Table 5 continued (Official Guide, May 1948; April 4, 1948; Brendan's images of page 840, 1 Dec 2026): The Dalles - Hood River - Portland (the Columbia
+# River Gorge). PACIFIC TIME. Miles from Omaha. NOT BUILT YET. Signs without times (#, psi, crescent, z: conditional stops) not entered.
+# The page's Portland - Tacoma - Seattle pool trains (459, 407, 457, 401 north; 408, 402, 458, 460 south) are already transcribed northbound in wa_up_t005b.csv (V209 build).
+# Part j: westbound.
+#train col=No19 num=19 dir=down days="daily" kind=passenger name="Spokane" from="Spokane" to="Portland" note="Spokane, No. 19."
+#train col=No17 num=17 dir=down days="daily" kind=passenger name="Portland Rose" from="Denver" to="Portland" note="Portland Rose, No. 17."
+#train col=No11 num=11 dir=down days="daily" kind=passenger name="Idahoan" from="Omaha" to="Portland" note="Idahoan, No. 11."
+#train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" from="Omaha" to="Portland" note="City of Portland, No. 105."
+mile,station,principal,prov,tz,No19,No17,No11,No105
+1700,"The Dalles, Ore.",1,OR,P,lv 5.00a,lv 4.00a,lv 3.50p,lv 6.10a
+1707,"Rowena, Ore.",0,OR,P,,,,
+1711,"Chatfield, Ore.",0,OR,P,,,,
+1715,"Mosier, Ore.",0,OR,P,,,,
+1721,"Hood River, Ore.",1,OR,P,5.40a,4.40a,4.27p,f6.38a
+1730,"Lindsey, Ore.",0,OR,P,,,,
+1734,"Wyeth, Ore.",0,OR,P,,,,
+1737,"Farley, Ore.",0,OR,P,,,,
+1741,"Cascade Locks, Ore.",0,OR,P,,,,
+1745,"Bonneville, Ore.",0,OR,P,,,,
+1750,"Dodson, Ore.",0,OR,P,,,,
+1752,"Oneonta, Ore.",0,OR,P,,,,
+1754,"Multnomah Falls, Ore.",0,OR,P,,,,
+1757,"Bridal Veil, Ore.",0,OR,P,,,,
+1761,"Rooster Rock, Ore.",0,OR,P,,,,
+1768,"Troutdale, Ore.",0,OR,P,,,,
+1771,"Fairview, Ore.",0,OR,P,,,,
+1775,"Clarnie, Ore.",0,OR,P,,,,
+1780,"Graham, Ore.",0,OR,P,,,,
+1784,"Portland, Ore.",1,OR,P,ar 7.30a,ar 6.30a,ar 6.15p,ar 8.00a

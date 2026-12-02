@@ -1,0 +1,28 @@
+# Union Pacific, Table 8, Grand Island - Stromsburg - Lincoln (Official Guide, May 1948; February 29, 1948; page 843). CENTRAL TIME. NOT BUILT YET.
+# Motors 548 (Grand Island 6.00 a.m. - Lincoln 9.55 a.m.) and 547 (Lincoln 3.35 p.m. - Grand Island 7.30 p.m.), daily; No. 548 is the Grand Island - Central City motor of
+# Table 2 (up_t002d.csv No548) run on to Lincoln, No. 547 likewise (up_t001a.csv No547). Mixed 76 Central City - Valparaiso Mon., Wed., Fri. (v); Mixed 75 Valparaiso -
+# Central City Tue., Thu., Sat. (x). 547 / 75 read upward.
+#train col=No548 num=548 dir=down days="daily" kind=motor note="Motor No. 548, Grand Island - Lincoln."
+#train col=No76 num=76 dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed No. 76, Central City - Valparaiso, Mon., Wed., Fri."
+#train col=No547 num=547 dir=up days="daily" kind=motor note="Motor No. 547, Lincoln - Grand Island."
+#train col=No75 num=75 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 75, Valparaiso - Central City, Tue., Thu., Sat."
+mile,station,principal,prov,tz,No548,No76,No547,No75
+0,"Grand Island, Nebr.",1,NE,C,lv 6.00a,,ar 7.30p,
+12,"Chapman, Nebr.",0,NE,C,f6.18a,,f7.10p,
+22,"Central City, Nebr.",1,NE,C,6.40a,lv 7.05a,6.55p,ar 9.20a
+25,"Heber, Nebr.",0,NE,C,f6.45a,f7.10a,f6.42p,f9.10a
+29,"Hordville, Nebr.",0,NE,C,6.54a,7.30a,6.33p,8.55a
+35,"Polk, Nebr.",0,NE,C,7.05a,7.50a,6.21p,8.35a
+41,"Durant, Nebr.",0,NE,C,f7.15a,f8.10a,f6.10p,f8.15a
+45,"Stromsburg, Nebr.",1,NE,C,7.25a,8.40a,6.03p,8.00a
+50,"Osceola, Nebr.",0,NE,C,7.36a,8.55a,5.51p,7.34a
+58,"Shelby, Nebr.",0,NE,C,7.50a,9.20a,5.36p,7.05a
+65,"Rising City, Nebr.",0,NE,C,8.05a,9.40a,5.23p,6.40a
+70,"Foley, Nebr.",0,NE,C,f8.11a,f9.55a,f5.12p,f6.30a
+76,"David City, Nebr.",1,NE,C,8.25a,10.25a,5.05p,6.10a
+84,"Brainard, Nebr.",0,NE,C,8.42a,10.45a,4.46p,5.40a
+91,"Loma, Nebr.",0,NE,C,f8.53a,f11.02a,f4.36p,f5.20a
+98,"Valparaiso, Nebr.",1,NE,C,ar 9.10a / lv 9.15a,ar 11.35a,ar 4.07p / lv 4.15p,lv 5.00a
+104,"Agnew, Nebr.",0,NE,C,f9.22a,,f3.58p,
+108,"Raymond, Nebr.",0,NE,C,f9.30a,,f3.50p,
+120,"Lincoln, Nebr.",1,NE,C,ar 9.55a,,lv 3.35p,

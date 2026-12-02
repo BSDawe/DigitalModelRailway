@@ -1,0 +1,26 @@
+# Union Pacific, Table 6 (page 842; February 29, 1948): Denver - Brighton - La Salle - Greeley - Cheyenne locals. MOUNTAIN TIME. Miles from Kansas City. NOT BUILT YET.
+# No. 57 Denver *7.00 a.m. - Cheyenne 10.05 a.m.; No. 52 Cheyenne *8.00 a.m. - Denver 10.45 a.m. (the connecting train entered as C6 in up_t002f.csv, which this replaces);
+# No. 334 Mixed Cheyenne *7.00 p.m. - La Salle 9.45 p.m., then "Via Dent Sub-Division" to Denver 11.50 p.m. (the Dent line not entered: La Salle - Denver route wanted);
+# dot rows (stops to let off from Cheyenne or beyond) not entered. 52 and 334 read upward, entered with dir=up.
+#train col=No57 num=57 dir=down days="daily" kind=passenger note="No. 57, Denver - Greeley - Cheyenne."
+#train col=No52 num=52 dir=up days="daily" kind=passenger note="No. 52, Cheyenne - Greeley - Denver."
+#train col=No334 num=334 dir=up days="daily" kind=mixed note="No. 334 Mixed, Cheyenne - Greeley - La Salle, on to Denver by the Dent Sub-Division (11.50 p.m.)."
+mile,station,principal,prov,tz,No57,No52,No334
+640,"Denver, Colo.",1,CO,M,lv 7.00a,ar 10.45a,
+654,"Henderson, Colo.",0,CO,M,f7.23a,f10.11a,
+659,"Brighton, Colo.",1,CO,M,7.30a,10.05a,
+665,"Lupton, Colo.",0,CO,M,f7.39a,9.56a,
+670,"Ione, Colo.",0,CO,M,f7.45a,f9.50a,
+675,"Platteville, Colo.",0,CO,M,f7.52a,f9.44a,
+680,"Gilcrest, Colo.",0,CO,M,f7.59a,f9.38a,
+687,"La Salle, Colo.",1,CO,M,8.10a,9.30a,ar 9.45p
+689,"Evans, Colo.",0,CO,M,f8.15a,f9.23a,
+692,"Greeley, Colo.",1,CO,M,8.37a,9.18a,9.05p
+696,"Lucerne, Colo.",0,CO,M,f8.43a,f9.10a,
+700,"Eaton, Colo.",0,CO,M,f8.48a,9.05a,8.32p
+703,"Ault, Colo.",0,CO,M,f8.54a,8.55a,8.25p
+707,"Pierce, Colo.",0,CO,M,f9.00a,f8.50a,
+712,"Nunn, Colo.",0,CO,M,f9.06a,f8.45a,
+726,"Carr, Colo.",0,CO,M,f9.23a,8.29a,7.47p
+738,"Speer, Colo.",0,CO,M,f9.43a,f8.12a,f7.19p
+746,"Cheyenne, Wyo.",1,WY,M,ar 10.05a,lv 8.00a,lv 7.00p

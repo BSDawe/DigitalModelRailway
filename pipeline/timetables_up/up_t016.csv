@@ -1,0 +1,13 @@
+# Union Pacific, Table 16, Lawrence and Leavenworth (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. Nos. 172 / 171: local freight, combination coach-baggage car
+# (triangle), Mon., Wed., Fri. (b): entered as mixed. 171 read upward.
+#train col=No172 num=172 dir=down days="Mon,Wed,Fri" kind=mixed note="No. 172, local freight with coach-baggage car, Lawrence - Leavenworth, Mon., Wed., Fri."
+#train col=No171 num=171 dir=up days="Mon,Wed,Fri" kind=mixed note="No. 171, local freight with coach-baggage car, Leavenworth - Lawrence, Mon., Wed., Fri."
+mile,station,principal,prov,tz,No172,No171
+0,"Lawrence, Kan.",1,KS,C,lv 7.00a,ar 12.30p
+1,"Bismarck Grove, Kan.",0,KS,C,,
+3,"Rex, Kan.",0,KS,C,,
+13,"Tonganoxie, Kan.",0,KS,C,7.40a,11.55a
+24,"Fairmount, Kan.",0,KS,C,f8.06a,f11.22a
+29,"Lansing, Kan.",0,KS,C,f8.20a,f11.12a
+30,"Cochrane, Kan.",0,KS,C,f8.25a,f11.08a
+34,"Leavenworth, Kan.",1,KS,C,ar 8.45a,lv 11.00a

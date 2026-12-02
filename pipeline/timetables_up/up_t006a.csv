@@ -1,0 +1,113 @@
+# Union Pacific, Table 6, St. Louis, Kansas City, Colorado, California, Idaho, Oregon and Washington (Official Guide, May 1948; February 29, 1948; Brendan's images of pages
+# 841 - 842, 1 Dec 2026): Kansas City - Topeka - Salina - Ellis - Cheyenne Wells - Limon - Denver (the Kansas Pacific line). CENTRAL TIME to Ellis (arr.), MOUNTAIN TIME from Ellis.
+# Miles from Kansas City. NOT BUILT YET. Kansas City, Kan.: the row "Kansas City K". Not entered: the Wabash St. Louis - Kansas City rows; the lower half of page 842 (repeats
+# of Tables 1, 2, 3, 5: Cheyenne / Denver to San Francisco, Los Angeles, Portland and Seattle). Signs without times (#, d, g, t, x, y, z, psi) not entered.
+# No. 69 to Ellis, then No. 369 Mixed Ellis - Denver (the "69-369" column; the mixed "between Ellis and Cheyenne Wells" sign, run on to Denver on page 842). Back: 370 Mixed
+# Denver - Ellis, No. 70 Ellis - Kansas City (dagger: daily except Sunday). No. 9 goes on from Denver as the Utahn No. 3 (up_t001c.csv; "9-3-11"). No. 39 City of St. Louis:
+# times printed only to Salina on page 841 (continued in Tables 1 / 5 via Denver). No. 10: from Cheyenne 5.30 p.m. (Greeley 6.29) and Denver; Cheyenne - Denver rows entered here
+# from Denver. No. 38 Pony Express from Denver 8.50 a.m. (Nos. 18-38: No. 18 Portland Rose joins at Denver). Nos. 531 / 532 Motor (Solomon - Salina) daily except Sunday;
+# No. 537 / 538 Kansas City - Menoken. AS READ, TO CHECK: No. 370 Ogallah not read (Riga f9.50 a.m.); No. 369 Wallace read f12.25 a.m.
+# Part a: westbound.
+#train col=No537 num=537 dir=down days="daily" kind=passenger note="No. 537."
+#train col=No69 num=69 dir=down days="daily" kind=passenger note="No. 69."
+#train col=No369 num=369 dir=down days="daily" kind=mixed note="No. 369."
+#train col=No37 num=37 dir=down days="daily" kind=passenger name="Pony Express" note="Pony Express, No. 37."
+#train col=No9 num=9 dir=down days="daily" kind=passenger note="No. 9."
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="City of St. Louis" note="City of St. Louis, No. 39."
+#train col=No531 num=531 dir=down days="ex Sun" kind=motor note="No. 531."
+mile,station,principal,prov,tz,No537,No69,No369,No37,No9,No39,No531
+0,"Kansas City, Mo.",1,MO,C,lv 8.00a,lv 10.00a,,lv 11.30p,lv 9.30p,lv 6.30p,
+2,"Kansas City, Kan.",1,KS,C,8.06a,10.08a,,11.38p,,6.38p,
+10,"Muncie, Kan.",0,KS,C,f8.17a,,,,,,
+14,"Edwardsville, Kan.",0,KS,C,f8.24a,,,,,,
+18,"Bonner Springs, Kan.",0,KS,C,8.31a,,,,,,
+21,"Loring, Kan.",0,KS,C,f8.36a,,,,,,
+24,"Lenape, Kan.",0,KS,C,f8.40a,,,,,,
+28,"Linwood, Kan.",0,KS,C,8.47a,,,,,,
+33,"Fall Leaf, Kan.",0,KS,C,f8.52a,,,,,,
+40,"Lawrence, Kan.",1,KS,C,9.05a,10.55a,,12.25a,,7.25p,
+46,"Buck Creek, Kan.",0,KS,C,f9.13a,,,,,,
+49,"Williamstown, Kan.",0,KS,C,f9.17a,,,,,,
+52,"Perry, Kan.",0,KS,C,9.22a,,,,,,
+56,"Newman, Kan.",0,KS,C,f9.28a,,,,,,
+61,"Grantville, Kan.",0,KS,C,f9.43a,,,,,,
+68,"Topeka, Kan.",1,KS,C,10.00a,11.45a,,1.05a,10.38p,8.05p,
+73,"Menoken, Kan.",0,KS,C,ar 10.10a,,,,,,
+75,"Kiro, Kan.",0,KS,C,,f11.58a,,,,,
+79,"Silver Lake, Kan.",0,KS,C,,f12.03p,,,,,
+84,"Rossville, Kan.",0,KS,C,,12.10p,,,,,
+92,"St. Marys, Kan.",0,KS,C,,12.20p,,,,8.34p,
+98,"Belvue, Kan.",0,KS,C,,f12.27p,,,,,
+105,"Wamego, Kan.",0,KS,C,,12.39p,,,,8.50p,
+112,"St. George, Kan.",0,KS,C,,f12.47p,,,,,
+119,"Manhattan, Kan.",1,KS,C,,1.05p,,2.10a,11.27p,9.10p,
+126,"Eureka Lake, Kan.",0,KS,C,,f1.15p,,,,,
+130,"Ogdensburg, Kan.",0,KS,C,,f1.20p,,,,,
+134,"Funston, Kan.",0,KS,C,,,,,,,
+136,"Fort Riley, Kan.",0,KS,C,,1.28p,,2.35a,,9.35p,
+140,"Junction City, Kan.",1,KS,C,,1.50p,,3.05a,11.55p,10.00p,
+146,"Kansas Falls, Kan.",0,KS,C,,f1.59p,,,,,
+152,"Chapman, Kan.",0,KS,C,,2.08p,,,,f10.16p,
+159,"Detroit, Kan.",0,KS,C,,2.16p,,,,f10.23p,
+164,"Abilene, Kan.",1,KS,C,,2.25p,,3.37a,,10.33p,
+168,"Sand Spring, Kan.",0,KS,C,,f2.31p,,,,,
+172,"Solomon, Kan.",0,KS,C,,2.37p,,,,10.45p,lv 2.58p
+180,"New Cambria, Kan.",0,KS,C,,f2.49p,,,,,f3.13p
+187,"Salina, Kan.",1,KS,C,,ar 3.10p / lv 3.45p,,ar 4.15a / lv 4.30a,12.45a,11.15p,ar 3.30p
+195,"Bavaria, Kan.",0,KS,C,,f3.55p,,,,,
+201,"Brookville, Kan.",0,KS,C,,4.06p,,,,,
+205,"Arcola, Kan.",0,KS,C,,f4.11p,,,,,
+207,"Terra Cotta, Kan.",0,KS,C,,f4.13p,,,,,
+212,"Carneiro, Kan.",0,KS,C,,f4.20p,,,,,
+219,"Kanopolis, Kan.",0,KS,C,,4.30p,,,,,
+224,"Ellsworth, Kan.",1,KS,C,,4.40p,,5.22a,,,
+232,"Black Wolf, Kan.",0,KS,C,,f4.52p,,,,,
+240,"Wilson, Kan.",0,KS,C,,5.05p,,5.45a,,,
+246,"Dorrance, Kan.",0,KS,C,,5.15p,,,,,
+253,"Bunker Hill, Kan.",0,KS,C,,5.26p,,,,,
+263,"Russell, Kan.",1,KS,C,,5.45p,,6.22a,,,
+267,"Balta, Kan.",0,KS,C,,f5.50p,,,,,
+272,"Gorham, Kan.",0,KS,C,,6.00p,,,,,
+276,"Walker, Kan.",0,KS,C,,f6.07p,,,,,
+280,"Victoria, Kan.",0,KS,C,,6.15p,,f6.42a,,,
+285,"Toulon, Kan.",0,KS,C,,f6.23p,,,,,
+290,"Hays, Kan.",1,KS,C,,6.30p,,6.54a,2.30a,,
+295,"Yocemento, Kan.",0,KS,C,,f6.40p,,,,,
+299,"Hog Back, Kan.",0,KS,C,,f6.45p,,,,,
+303,"Ellis, Kan.",1,KS,C/M,,ar 7.15p,lv 7.15p,ar 8.05a / lv 7.20a,ar 2.55a / lv 2.00a,,
+308,"Riga, Kan.",0,KS,M,,,f7.35p,,,,
+314,"Ogallah, Kan.",0,KS,M,,,f7.50p,f7.35a,,,
+323,"Wakeeney, Kan.",1,KS,M,,,8.20p,7.50a,,,
+330,"Voda, Kan.",0,KS,M,,,f8.35p,,,,
+336,"Collyer, Kan.",0,KS,M,,,f8.50p,f8.07a,,,
+343,"Quinter, Kan.",0,KS,M,,,9.10p,8.17a,,,
+351,"Buffalo Park, Kan.",0,KS,M,,,f9.25p,f8.27a,,,
+356,"Grainfield, Kan.",0,KS,M,,,f9.35p,8.35a,,,
+365,"Grinnell, Kan.",0,KS,M,,,f9.55p,8.47a,,,
+371,"Campus, Kan.",0,KS,M,,,f10.05p,,,,
+377,"Oakley, Kan.",1,KS,M,,,10.40p,9.10a,3.12a,,
+386,"Monument, Kan.",0,KS,M,,,f10.55p,f9.20a,,,
+394,"Page City, Kan.",0,KS,M,,,f11.10p,f9.29a,,,
+401,"Winona, Kan.",0,KS,M,,,f11.43p,9.37a,,,
+408,"McAllaster, Kan.",0,KS,M,,,f11.59p,f9.48a,,,
+421,"Wallace, Kan.",0,KS,M,,,f12.25a,f10.03a,,,
+430,"Sharon Springs, Kan.",1,KS,M,,,1.15a,10.23a,4.02a,,
+442,"Weskan, Kan.",0,KS,M,,,f1.55a,10.40a,,,
+453,"Arapahoe, Kan.",0,KS,M,,,f2.20a,f10.54a,,,
+463,"Cheyenne Wells, Colo.",1,CO,M,,,3.00a,11.08a,,,
+474,"First View, Colo.",0,CO,M,,,f3.30a,,,,
+488,"Kit Carson, Colo.",0,CO,M,,,3.55a,11.45a,,,
+500,"Wild Horse, Colo.",0,CO,M,,,f4.35a,,,,
+508,"Aroya, Colo.",0,CO,M,,,f4.50a,,,,
+518,"Boyero, Colo.",0,CO,M,,,f5.05a,,,,
+536,"Hugo, Colo.",1,CO,M,,,6.15a,12.50p,5.42a,,
+551,"Limon, Colo.",1,CO,M,,,6.50a,1.13p,6.01a,,
+557,"River Bend, Colo.",0,CO,M,,,f7.20a,,,,
+567,"Buick, Colo.",0,CO,M,,,f7.45a,,,,
+572,"Agate, Colo.",0,CO,M,,,f8.00a,,,,
+584,"Deer Trail, Colo.",0,CO,M,,,8.25a,,,,
+597,"Byers, Colo.",0,CO,M,,,f9.00a,,,,
+603,"Strasburg, Colo.",0,CO,M,,,f9.34a,,,,
+609,"Bennett, Colo.",0,CO,M,,,f9.55a,,,,
+618,"Watkins, Colo.",0,CO,M,,,f10.20a,,,,
+640,"Denver, Colo.",1,CO,M,,,ar 11.45a,ar 3.30p,ar 7.40a,,

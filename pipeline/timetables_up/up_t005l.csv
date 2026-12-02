@@ -1,0 +1,36 @@
+# Union Pacific Table 5 (Official Guide, May 1948; April 4, 1948; page 840): the Seattle - Tacoma - Portland pool trains SOUTHBOUND (the northbound are wa_up_t005b.csv).
+# PACIFIC TIME. Miles from Seattle (183.4 - the printed miles from Portland; Castle Rock's printed 52.6 kept, see wa_up_t005b.csv; Puyallup 151.0 as there). NOT BUILT YET.
+# All "Via Steilacoom". Seattle: No. 458 from Union Station, Nos. 408, 402, 460 from King Street Station. The Olympia bus rows (t) not entered. Signs b, x (flag, conditional)
+# kept as stops; signs without times not entered. No. 408 Chehalis triangle, Centralia one time (2.30) entered once.
+#train col=No408 num=408 dir=down days="daily" kind=passenger from="Seattle" to="Portland" note="Pool train No. 408, Seattle - Portland."
+#train col=No402 num=402 dir=down days="daily" kind=passenger from="Seattle" to="Portland" note="Pool train No. 402, Seattle - Portland."
+#train col=No458 num=458 dir=down days="daily" kind=passenger from="Seattle" to="Portland" note="Pool train No. 458, Seattle - Portland."
+#train col=No460 num=460 dir=down days="daily" kind=passenger from="Seattle" to="Portland" note="Pool train No. 460, Seattle - Portland."
+mile,station,principal,prov,tz,No408,No402,No458,No460
+0.0,"Seattle, Wash.",1,WA,P,lv 12.25p,lv 11.30p,lv 4.00p,lv 8.20a
+16.9,"Kent, Wash.",0,WA,P,,b11.54p,x4.24p,8.44a
+21.9,"Auburn, Wash.",0,WA,P,,12.02a,x4.31p,8.54a
+29.0,"Sumner, Wash.",0,WA,P,,f12.12a,x4.42p,
+30.8,"North Puyallup, Wash.",0,WA,P,,,x4.46p,
+32.4,"Puyallup, Wash.",0,WA,P,,12.20a,,
+38.7,"Tacoma, Wash.",1,WA,P,ar 1.15p / lv 1.19p,ar 12.40a / lv 1.00a,ar 5.00p / lv 5.10p,ar 9.25a / lv 9.35a
+54.3,"Steilacoom, Wash.",0,WA,P,,,,10.00a
+63.1,"Nisqually, Wash.",0,WA,P,,f1.38a,,f10.11a
+73.6,"East Olympia, Wash.",0,WA,P,2.03p,f1.51a,5.59p,
+81.6,"Tenino, Wash.",0,WA,P,,2.15a,,
+85.3,"Bucoda, Wash.",0,WA,P,,f2.23a,,10.39a
+92.6,"Centralia, Wash.",1,WA,P,2.30p,ar 2.33a / lv 2.53a,ar 6.23p / lv 6.28p,ar 10.50a / lv 10.55a
+96.3,"Chehalis, Wash.",0,WA,P,,3.05a,6.37p,11.08a
+103.4,"Napavine, Wash.",0,WA,P,,3.25a,,11.21a
+109.7,"Winlock, Wash.",0,WA,P,,3.36a,6.55p,11.33a
+116.2,"Vader, Wash.",0,WA,P,,3.47a,,11.44a
+130.8,"Castle Rock, Wash.",0,WA,P,,4.05a,,12.02p
+132.0,"Ostrander, Wash.",0,WA,P,,f4.15a,,f12.13p
+135.7,"Kelso-Longview, Wash.",1,WA,P,3.24p,4.35a,7.30p,12.20p
+145.9,"Kalama, Wash.",0,WA,P,,4.55a,,12.35p
+155.0,"Woodland, Wash.",0,WA,P,,5.16a,,12.48p
+160.4,"Ridgefield, Wash.",0,WA,P,,5.31a,,12.56p
+168.8,"Felida, Wash.",0,WA,P,,,,f1.07p
+174.7,"Vancouver, Wash.",1,WA,P,4.08p,6.10a,8.14p,1.15p
+176.1,"North Portland, Ore.",0,OR,P,,,,f1.25p
+183.4,"Portland, Ore.",1,OR,P,ar 4.35p,ar 6.45a,ar 8.45p,ar 1.50p

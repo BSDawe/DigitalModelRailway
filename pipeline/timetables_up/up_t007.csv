@@ -1,0 +1,54 @@
+# Union Pacific, Table 7, St. Joseph and Grand Island (Official Guide, May 1948; February 29, 1948; Brendan's image of page 843, 1 Dec 2026). CENTRAL TIME. NOT BUILT YET.
+# Motors 543 / 544, daily. At Marysville No. 543 meets No. 537 from Kansas City (Table 8a), which prints the same Marysville - Grand Island times (one car on to Grand Island);
+# No. 544 likewise with No. 538. Haspur (243) no stops. Hanover arr. / lve. rows the same time: one row.
+#train col=No543 num=543 dir=down days="daily" kind=motor note="Motor No. 543, St. Joseph - Marysville - Grand Island."
+#train col=No544 num=544 dir=up days="daily" kind=motor note="Motor No. 544, Grand Island - Marysville - St. Joseph."
+mile,station,principal,prov,tz,No543,No544
+0,"St. Joseph, Mo.",1,MO,C,lv 8.30a,ar 4.45p
+1,"Elwood, Kan.",0,KS,C,8.35a,4.37p
+5,"Wathena, Kan.",0,KS,C,8.45a,4.30p
+9,"Blair, Kan.",0,KS,C,8.55a,4.23p
+14,"Troy, Kan.",0,KS,C,9.05a,4.15p
+19,"Moray, Kan.",0,KS,C,f9.14a,f3.55p
+22,"Stout, Kan.",0,KS,C,f9.20a,f3.49p
+25,"Severance, Kan.",0,KS,C,9.26a,3.44p
+29,"Leona, Kan.",0,KS,C,9.35a,3.36p
+34,"Robinson, Kan.",0,KS,C,9.45a,3.25p
+43,"Hiawatha, Kan.",1,KS,C,10.15a,3.13p
+50,"Hamlin, Kan.",0,KS,C,10.30a,2.53p
+54,"Morrill, Kan.",0,KS,C,10.40a,2.47p
+61,"Sabetha, Kan.",0,KS,C,11.00a,2.37p
+69,"Oneida, Kan.",0,KS,C,11.15a,2.13p
+77,"Seneca, Kan.",1,KS,C,11.30a,2.00p
+84,"Baileyville, Kan.",0,KS,C,11.45a,1.45p
+89,"Axtell, Kan.",0,KS,C,11.55a,1.36p
+94,"Summit, Kan.",0,KS,C,f12.05p,f1.26p
+99,"Beattie, Kan.",0,KS,C,12.17p,1.16p
+105,"Home, Kan.",0,KS,C,12.30p,1.05p
+109,"Carden, Kan.",0,KS,C,f12.37p,f12.58p
+113,"Marysville, Kan.",1,KS,C,ar 12.50p / lv 1.05p,ar 12.20p / lv 12.50p
+118,"Herkimer, Kan.",0,KS,C,1.20p,11.56a
+122,"Bremen, Kan.",0,KS,C,1.30p,11.46a
+128,"Hanover, Kan.",0,KS,C,1.50p,11.34a
+133,"Spence, Kan.",0,KS,C,f1.58p,f11.24a
+137,"Hollenberg, Kan.",0,KS,C,2.05p,11.18a
+142,"Steele City, Nebr.",0,NE,C,2.15p,11.08a
+147,"Endicott, Nebr.",0,NE,C,2.25p,10.56a
+153,"Fairbury, Nebr.",1,NE,C,2.45p,10.45a
+159,"Hedrix, Nebr.",0,NE,C,f2.55p,
+161,"Powell, Nebr.",0,NE,C,3.00p,10.25a
+167,"Alexandria, Nebr.",0,NE,C,3.10p,10.16a
+174,"Belvidere, Nebr.",0,NE,C,3.25p,10.00a
+184,"Carleton, Nebr.",0,NE,C,3.40p,9.49a
+191,"Davenport, Nebr.",0,NE,C,4.00p,9.34a
+196,"Sedan, Nebr.",0,NE,C,f4.09p,
+202,"Edgar, Nebr.",0,NE,C,4.19p,9.15a
+209,"Fairfield, Nebr.",0,NE,C,4.34p,9.01a
+214,"Anan, Nebr.",0,NE,C,f4.41p,f8.53a
+218,"Glenvil, Nebr.",0,NE,C,4.50p,f8.47a
+222,"Level, Nebr.",0,NE,C,f4.55p,f8.40a
+227,"Hastings, Nebr.",1,NE,C,5.15p,8.30a
+235,"Hansen, Nebr.",0,NE,C,f5.32p,f7.53a
+240,"Doniphan, Nebr.",0,NE,C,5.47p,f7.46a
+245,"River, Nebr.",0,NE,C,f5.55p,f7.39a
+252,"Grand Island, Nebr.",1,NE,C,ar 6.20p,lv 7.30a

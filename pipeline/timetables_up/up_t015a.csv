@@ -1,0 +1,43 @@
+# Union Pacific, Table 15, North Platte, South Torrington and Egbert (Official Guide, May 1948; February 29, 1948; Brendan's image of page 844, 1 Dec 2026). MOUNTAIN TIME.
+# The North Platte cut-off (O'Fallons - Gering - Yoder) and its branches. Miles from O'Fallons (North Platte -17, Table 1). NOT BUILT YET. No. 93 North Platte Valley Express (mixed)
+# North Platte - Gering - Yoder, on as 353 Yoder - Egbert - Cheyenne (- Denver); back 354 - 94. These replace the short pieces No93 (up_t001a), No354 / No94 (up_t002d).
+# 97 / 98: local freight with caboose, hand baggage only (psi), daily: entered as mixed. 59 / 60 mixed Gering - Yoder - South Torrington. Eastbound read upward.
+# AS READ: No. 59 South Morrill 6.45 a.m., Lyman 9.45 a.m. (3 hours; as printed).
+# Part a: O'Fallons - Gering - Yoder.
+#train col=No93 num=93 dir=down days="daily" kind=mixed note="North Platte Valley Express, No. 93, North Platte - Gering - Yoder (on as No. 353 to Cheyenne)."
+#train col=No97 num=97 dir=down days="daily" kind=mixed note="No. 97, local freight with caboose (hand baggage only), North Platte - Gering."
+#train col=No59 num=59 dir=down days="daily" kind=mixed note="Mixed No. 59, Gering - Yoder - South Torrington."
+#train col=No94 num=94 dir=up days="daily" kind=mixed note="North Platte Valley Express, No. 94, Yoder - Gering - North Platte (from Cheyenne as No. 354)."
+#train col=No98 num=98 dir=up days="daily" kind=mixed note="No. 98, local freight with caboose (hand baggage only), Gering - North Platte."
+#train col=No60 num=60 dir=up days="daily" kind=mixed note="Mixed No. 60, South Torrington - Yoder - Gering."
+mile,station,principal,prov,tz,No93,No97,No59,No94,No98,No60
+-17,"North Platte, Nebr.",1,NE,M,lv 6.25a,lv 6.50a,,ar 7.35p,ar 4.50p,
+0,"O'Fallons, Nebr.",0,NE,M,6.55a,7.30a,,7.00p,4.20p,
+13,"Sarben, Nebr.",0,NE,M,7.15a,f7.56a,,6.29p,f3.30p,
+20,"Nevens, Nebr.",0,NE,M,f7.25a,f8.13a,,f6.19p,f3.15p,
+25,"Broganville, Nebr.",0,NE,M,f7.33a,f8.24a,,f6.12p,f3.05p,
+28,"Keystone, Nebr.",0,NE,M,7.40a,8.35a,,f6.07p,f2.55p,
+35,"Martin, Nebr.",0,NE,M,f7.50a,f8.50a,,f5.55p,f2.30p,
+41,"Lemoyne, Nebr.",0,NE,M,8.00a,f9.05a,,5.45p,f2.15p,
+47,"Belmar, Nebr.",0,NE,M,f8.09a,f9.20a,,f5.34p,f2.05p,
+52,"Ruthton, Nebr.",0,NE,M,f8.18a,f9.29a,,f5.26p,f1.55p,
+59,"Lewellen, Nebr.",0,NE,M,8.32a,10.00a,,5.15p,1.40p,
+63,"Lutherville, Nebr.",0,NE,M,f8.38a,f10.08a,,f5.06p,f1.20p,
+71,"Oshkosh, Nebr.",1,NE,M,8.54a,10.50a,,4.52p,f1.05p,
+82,"Lytle, Nebr.",0,NE,M,f9.09a,f11.12a,,f4.34p,f12.35p,
+86,"Lisco, Nebr.",0,NE,M,9.19a,11.35a,,4.24p,f12.25p,
+95,"Finley, Nebr.",0,NE,M,f9.33a,f11.53a,,f4.10p,f11.53a,
+100,"Broadwater, Nebr.",0,NE,M,9.43a,12.15p,,4.01p,f11.40a,
+108,"Kelly, Nebr.",0,NE,M,f9.57a,f12.31p,,f3.46p,f11.22a,
+114,"Northport, Nebr.",1,NE,M,10.11a,f1.15p,,3.36p,f11.12a,
+122,"Mohler, Nebr.",0,NE,M,f10.24a,f1.30p,,f3.17p,f10.58a,
+127,"South Bayard, Nebr.",0,NE,M,10.40a,f1.40p,,3.10p,10.40a,
+132,"McGrew, Nebr.",0,NE,M,10.50a,f1.50p,,2.59p,f10.28a,
+138,"Melbeta, Nebr.",0,NE,M,11.00a,f2.04p,,2.50p,f10.18a,
+146,"Gering, Nebr.",1,NE,M,ar 11.15a / lv 11.40a,ar 2.20p,lv 6.00a,ar 2.20p / lv 2.30p,lv 10.01a,ar 10.30a
+152,"Haig, Nebr.",0,NE,M,11.49a,,6.15a,2.01p,,10.14a
+156,"South Mitchell, Nebr.",0,NE,M,11.55a,,6.25a,1.52p,,10.08a
+162,"South Morrill, Nebr.",0,NE,M,12.05p,,6.45a,1.39p,,9.56a
+168,"Lyman, Nebr.",0,NE,M,12.15p,,9.45a,1.29p,,9.45a
+174,"Huntley, Wyo.",0,WY,M,12.25p,,10.07a,1.18p,,9.13a
+182,"Yoder, Wyo.",1,WY,M,ar 12.40p,,ar 10.35a / lv 12.50p,lv 1.05p,,ar 8.50a / lv 9.00a

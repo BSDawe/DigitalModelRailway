@@ -1,0 +1,10 @@
+# Union Pacific, Table 12, Grand Island, Loup City and Pleasanton (page 844; February 29, 1948). CENTRAL TIME. NOT BUILT YET. St. Paul - Boelus - Loup City, mixed
+# 287 / 288, Mon., Wed., Fri. (b), connecting with 83 / 84 at St. Paul ("83-287", "288-84"). Boelus: 287 arr. 9.40, lve. 12.40 (the Pleasanton trip between). 288 read upward.
+#train col=No287 num=287 dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed No. 287, St. Paul - Boelus - Loup City, Mon., Wed., Fri."
+#train col=No288 num=288 dir=up days="Mon,Wed,Fri" kind=mixed note="Mixed No. 288, Loup City - Boelus - St. Paul, Mon., Wed., Fri."
+mile,station,principal,prov,tz,No287,No288
+22,"St. Paul, Nebr.",1,NE,C,lv 8.50a,ar 4.05p
+30,"Dannebrog, Nebr.",0,NE,C,9.10a,3.50p
+41,"Boelus, Nebr.",1,NE,C,ar 9.40a / lv 12.40p,3.16p
+48,"Rockville, Nebr.",0,NE,C,12.55p,f3.00p
+61,"Loup City, Nebr.",1,NE,C,ar 1.30p,lv 2.30p
