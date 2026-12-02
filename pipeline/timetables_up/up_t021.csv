@@ -1,0 +1,45 @@
+# Union Pacific, Table 21, Salina, Plainville and Oakley (page 845; February 29, 1948). CENTRAL TIME. NOT BUILT YET. 533 / 534 motors (dot), daily. Local freights, caboose for
+# passengers (open triangle), entered as mixed: 183 Salina - Plainville daily, 184 Plainville - Salina daily, 185 Plainville - Oakley daily except Sunday, 186 Oakley - Plainville daily
+# except Sunday, 190 Plainville - Salina Saturday only (k; Plainville 8.00 p.m., Salina 1.00 a.m. Sunday, section sign). Eastbound read upward.
+#train col=No533 num=533 dir=down days="daily" kind=motor note="Motor No. 533, Salina - Plainville - Oakley."
+#train col=No183 num=183 dir=down days="daily" kind=mixed note="No. 183, local freight (caboose for passengers), Salina - Plainville."
+#train col=No185 num=185 dir=down days="ex Sun" kind=mixed note="No. 185, local freight (caboose for passengers), Plainville - Oakley."
+#train col=No534 num=534 dir=up days="daily" kind=motor note="Motor No. 534, Oakley - Plainville - Salina."
+#train col=No184 num=184 dir=up days="daily" kind=mixed note="No. 184, local freight (caboose for passengers), Plainville - Salina."
+#train col=No186 num=186 dir=up days="ex Sun" kind=mixed note="No. 186, local freight (caboose for passengers), Oakley - Plainville."
+#train col=No190 num=190 dir=up days="Sat" kind=mixed note="No. 190, local freight (caboose for passengers), Plainville - Salina, Saturday only."
+mile,station,principal,prov,tz,No533,No183,No185,No534,No184,No186,No190
+0,"Salina, Kan.",1,KS,C,lv 8.00a,lv 8.45a,,ar 2.30p,ar 3.15p,,ar 1.00a
+4,"Trenton, Kan.",0,KS,C,f8.06a,f8.52a,,f1.59p,f2.36p,,12.15a
+6,"Shipton, Kan.",0,KS,C,f8.10a,f8.58a,,f1.55p,f2.26p,,12.07a
+9,"Marydel, Kan.",0,KS,C,f8.15a,f9.03a,,f1.51p,f2.16p,,12.01a
+12,"Culver, Kan.",0,KS,C,8.20a,9.08a,,1.48p,f2.02p,,11.55p
+19,"Tescott, Kan.",0,KS,C,8.32a,9.30a,,1.37p,f1.37p,,11.35p
+24,"Beverly, Kan.",0,KS,C,8.42a,9.50a,,1.27p,f1.10p,,11.21p
+27,"Shady Bend, Kan.",0,KS,C,8.46a,f10.00a,,1.22p,f1.00p,,11.15p
+34,"Lincoln Center, Kan.",1,KS,C,9.00a,10.40a,,1.13p,f12.40p,,10.55p
+41,"Vesper, Kan.",0,KS,C,9.12a,11.05a,,12.59p,f12.05p,,10.40p
+47,"Sylvan Grove, Kan.",0,KS,C,9.24a,11.45a,,12.49p,f11.45a,,10.25p
+56,"Lucas, Kan.",0,KS,C,9.40a,12.33p,,12.33p,f11.05a,,9.59p
+66,"Luray, Kan.",0,KS,C,9.57a,1.15p,,12.17p,f10.35a,,9.35p
+72,"Waldo, Kan.",0,KS,C,10.10a,1.40p,,12.08p,f10.10a,,9.20p
+79,"Paradise, Kan.",0,KS,C,10.25a,2.10p,,11.53a,f9.45a,,9.00p
+87,"Natoma, Kan.",0,KS,C,10.40a,2.40p,,11.41a,f9.25a,,8.40p
+95,"Codell, Kan.",0,KS,C,10.56a,3.05p,,11.27a,f9.05a,,8.20p
+104,"Plainville, Kan.",1,KS,C,ar 11.15a / lv 11.20a,ar 3.30p,lv 8.00a,ar 11.10a / lv 11.15a,lv 8.45a,ar 2.30p,lv 8.00p
+111,"Zurich, Kan.",0,KS,C,11.35a,,8.20a,10.55a,,2.00p,
+118,"Palco, Kan.",0,KS,C,11.52a,,8.40a,10.40a,,1.40p,
+123,"Damar, Kan.",0,KS,C,12.03p,,9.00a,10.25a,,1.20p,
+129,"Bogue, Kan.",0,KS,C,12.15p,,9.20a,10.10a,,1.00p,
+138,"Hill City, Kan.",1,KS,C,12.35p,,9.52a,9.52a,,12.35p,
+145,"Penokee, Kan.",0,KS,C,12.50p,,10.25a,9.40a,,11.50a,
+150,"Morland, Kan.",0,KS,C,1.03p,,10.40a,9.30a,,11.30a,
+155,"Studley, Kan.",0,KS,C,1.16p,,11.00a,9.20a,,11.00a,
+163,"Tasco, Kan.",0,KS,C,1.30p,,11.20a,9.05a,,10.40a,
+170,"Hoxie, Kan.",1,KS,C,1.48p,,11.45a,8.50a,,10.10a,
+179,"Seguin, Kan.",0,KS,C,f2.05p,,f12.10p,f8.30a,,f9.00a,
+186,"Menlo, Kan.",0,KS,C,2.20p,,12.35p,8.15a,,8.35a,
+194,"Halford, Kan.",0,KS,C,2.35p,,f1.00p,7.58a,,f8.10a,
+204,"Colby, Kan.",1,KS,C,3.15p,,1.40p,7.40a,,7.40a,
+213,"Mingo, Kan.",0,KS,C,f3.33p,,f1.55p,f7.20a,,f6.45a,
+225,"Oakley, Kan.",1,KS,C,ar 4.00p,,ar 2.30p,lv 7.00a,,lv 6.15a,

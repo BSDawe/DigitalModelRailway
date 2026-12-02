@@ -1,0 +1,17 @@
+# Union Pacific, Table 18, Junction City and Concordia (Official Guide, May 1948; February 29, 1948; page 845). CENTRAL TIME. NOT BUILT YET. 507 / 506 motors (dot), daily;
+# 175 / 176 local freight carrying a combination coach-baggage car (solid triangle), daily except Sunday: entered as mixed. 506 / 176 read upward.
+#train col=No507 num=507 dir=down days="daily" kind=motor note="Motor No. 507, Junction City - Concordia."
+#train col=No175 num=175 dir=down days="ex Sun" kind=mixed note="No. 175, local freight with coach-baggage car, Junction City - Concordia."
+#train col=No506 num=506 dir=up days="daily" kind=motor note="Motor No. 506, Concordia - Junction City."
+#train col=No176 num=176 dir=up days="ex Sun" kind=mixed note="No. 176, local freight with coach-baggage car, Concordia - Junction City."
+mile,station,principal,prov,tz,No507,No175,No506,No176
+0,"Junction City, Kan.",1,KS,C,lv 2.00p,lv 3.25a,ar 8.30a,ar 6.30p
+8,"Alida, Kan.",0,KS,C,f2.17p,f3.45a,8.10a,f6.10p
+14,"Milford, Kan.",0,KS,C,2.27p,4.05a,8.00a,5.55p
+19,"Wakefield, Kan.",0,KS,C,2.38p,4.25a,7.48a,5.40p
+28,"Broughton, Kan.",0,KS,C,f2.55p,f4.47a,7.30a,f5.17p
+33,"Clay Center, Kan.",1,KS,C,3.10p,5.50a,7.20a,5.00p
+41,"Idana, Kan.",0,KS,C,3.25p,6.10a,7.05a,4.12p
+46,"Browndale, Kan.",0,KS,C,f3.33p,f6.20a,f6.55a,f4.02p
+52,"Miltonvale, Kan.",0,KS,C,3.50p,6.45a,6.45a,3.50p
+73,"Concordia, Kan.",1,KS,C,ar 4.30p,ar 7.30a,lv 6.00a,lv 3.00p

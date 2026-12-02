@@ -1,0 +1,14 @@
+# Union Pacific, Table 23 (page 845): La Salle - Dent - Fort Collins, mixed 211 / 212, daily. MOUNTAIN TIME. Miles from La Salle (Milliken 44 ... Fort Collins 68 printed from Denver
+# via Dent: less 35). NOT BUILT YET. 211 meets the Utahn No. 3 from Denver at La Salle ("9-211"); 212 Fort Collins 3.30 p.m. - La Salle 4.35 p.m. 212 read upward.
+#train col=No211 num=211 dir=down days="daily" kind=mixed note="Mixed No. 211, La Salle - Fort Collins."
+#train col=No212 num=212 dir=up days="daily" kind=mixed note="Mixed No. 212, Fort Collins - La Salle."
+mile,station,principal,prov,tz,No211,No212
+0,"La Salle, Colo.",1,CO,M,lv 9.30a,ar 4.35p
+8,"Dent, Colo.",0,CO,M,9.43a,4.20p
+9,"Milliken, Colo.",0,CO,M,f9.48a,f4.15p
+15,"Koenig, Colo.",0,CO,M,f9.55a,f4.04p
+17,"Kelim, Colo.",0,CO,M,f10.00a,f4.00p
+21,"Boyd Lake, Colo.",0,CO,M,f10.06a,f3.51p
+24,"Redmond, Colo.",0,CO,M,f10.10a,f3.46p
+27,"Harmony, Colo.",0,CO,M,f10.15a,f3.40p
+33,"Fort Collins, Colo.",1,CO,M,ar 10.30a,lv 3.30p

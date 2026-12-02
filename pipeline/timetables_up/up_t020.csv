@@ -1,0 +1,13 @@
+# Union Pacific, Table 20, Salina and McPherson (page 845; February 29, 1948). CENTRAL TIME. NOT BUILT YET. 181 / 182: local freight with combination coach-baggage car
+# (solid triangle), daily except Sunday: entered as mixed. 182 read upward.
+#train col=No181 num=181 dir=down days="ex Sun" kind=mixed note="No. 181, local freight with coach-baggage car, Salina - McPherson."
+#train col=No182 num=182 dir=up days="ex Sun" kind=mixed note="No. 182, local freight with coach-baggage car, McPherson - Salina."
+mile,station,principal,prov,tz,No181,No182
+0,"Salina, Kan.",1,KS,C,lv 7.40a,ar 2.00p
+8,"Mentor, Kan.",0,KS,C,f8.20a,f1.25p
+12,"Assaria, Kan.",0,KS,C,8.35a,1.10p
+16,"Bridgeport, Kan.",0,KS,C,f8.45a,f12.50p
+21,"Lindsborg, Kan.",1,KS,C,9.15a,12.31p
+27,"Johnstown, Kan.",0,KS,C,f9.28a,f12.09p
+30,"Hilton, Kan.",0,KS,C,f9.40a,f11.45a
+36,"McPherson, Kan.",1,KS,C,ar 10.00a,lv 11.30a

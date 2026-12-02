@@ -1,0 +1,11 @@
+# Union Pacific, Table 26, Ogden, Echo and Park City (page 845; February 29, 1948). MOUNTAIN TIME. NOT BUILT YET. Mixed 226 / 225, daily except Sunday: these are the Ogden - Echo
+# mixed trains of Tables 1 / 2 (No225 in up_t001b.csv, No226 in up_t002c.csv) run on to Park City; this file replaces those. Echo: 226 arr. 8.30 (d), lve. 9.00; 225 arr. 3.10 (e),
+# lve. 3.40. The main-line stations between (Uintah - Henefer) are in Tables 1 / 2. 225 read upward.
+#train col=No226 num=226 dir=down days="ex Sun" kind=mixed note="Mixed No. 226, Ogden - Echo - Park City."
+#train col=No225 num=225 dir=up days="ex Sun" kind=mixed note="Mixed No. 225, Park City - Echo - Ogden."
+mile,station,principal,prov,tz,No226,No225
+0,"Ogden, Utah",1,UT,M,lv 7.00a,ar 6.00p
+40,"Echo, Utah",0,UT,M,ar 8.30a / lv 9.00a,ar 3.10p / lv 3.40p
+45,"Coalville, Utah",0,UT,M,9.30a,2.45p
+53,"Wanship, Utah",0,UT,M,f10.05a,f2.10p
+68,"Park City, Utah",1,UT,M,ar 11.15a,lv 1.00p

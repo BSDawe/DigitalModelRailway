@@ -1,0 +1,22 @@
+# Union Pacific, Table 19, Salina, Solomon and Beloit (page 845; February 29, 1948). CENTRAL TIME. NOT BUILT YET. Motors 532 / 531 daily except Sunday (the Salina - Solomon
+# motors of Table 6, up_t006a / b, run on to Beloit: these replace them). 166 / 165 local freight, caboose for passengers (open triangle): 166 Mon., Wed., Fri. (sharp sign);
+# 165 printed with the double dagger (daily except Saturday), TO CHECK (probably Mon., Wed., Fri. too); entered as read. No. 532 Solomon read f8.55 (Table 6: arr. 8.45). 531 / 165 read upward.
+#train col=No532 num=532 dir=down days="ex Sun" kind=motor note="Motor No. 532, Salina - Solomon - Beloit."
+#train col=No166 num=166 dir=down days="Mon,Wed,Fri" kind=mixed note="No. 166, local freight (caboose for passengers), Salina - Beloit, Mon., Wed., Fri."
+#train col=No531 num=531 dir=up days="ex Sun" kind=motor note="Motor No. 531, Beloit - Solomon - Salina."
+#train col=No165 num=165 dir=up days="Sun,Mon,Tue,Wed,Thu,Fri" kind=mixed note="No. 165, local freight (caboose for passengers), Beloit - Salina."
+mile,station,principal,prov,tz,No532,No166,No531,No165
+0,"Salina, Kan.",1,KS,C,lv 8.15a,lv 6.30a,ar 3.30p,ar 4.45p
+6,"New Cambria, Kan.",0,KS,C,f8.30a,,f3.13p,
+14,"Solomon, Kan.",1,KS,C,8.55a,7.30a,2.45p,4.00p
+21,"Niles, Kan.",0,KS,C,9.07a,7.45a,2.22p,3.45p
+23,"Verdi, Kan.",0,KS,C,f9.17a,f7.55a,f2.15p,f3.35p
+29,"Bennington, Kan.",0,KS,C,9.21a,8.10a,2.07p,3.20p
+35,"Lindsey, Kan.",0,KS,C,f9.32a,f8.25a,f1.55p,f3.05p
+38,"Minneapolis, Kan.",1,KS,C,9.42a,8.40a,1.50p,2.55p
+43,"Sumnerville, Kan.",0,KS,C,f9.53a,f8.55a,f1.35p,f2.30p
+49,"Delphos, Kan.",0,KS,C,10.05a,9.15a,1.25p,2.15p
+56,"Glasco, Kan.",0,KS,C,10.20a,9.35a,1.10p,1.50p
+61,"Simpson, Kan.",0,KS,C,10.35a,9.55a,12.59p,1.30p
+64,"Asherville, Kan.",0,KS,C,10.45a,10.10a,12.54p,1.20p
+72,"Beloit, Kan.",1,KS,C,ar 11.05a,ar 10.45a,lv 12.40p,lv 1.00p

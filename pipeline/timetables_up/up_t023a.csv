@@ -1,0 +1,17 @@
+# Union Pacific, Table 23, Denver and Fort Collins (page 845; February 29, 1948): the Dent line, La Salle - Dent - Frederick - Denver. MOUNTAIN TIME. Miles from La Salle (51 - the
+# printed miles from Denver). NOT BUILT YET. No. 53 Columbine "runs via Dent" (Table 4): La Salle 7.25 a.m. - Denver 9.00 a.m. (replaces its La Salle - Denver rows in up_t001d.csv);
+# No. 334 Mixed (from Cheyenne, up_t006c.csv) La Salle 9.45 p.m. - Denver 11.50 p.m. Both read upward in the table. The 9-211 column (Denver 7.55 - La Salle 8.46 a.m.) is the Utahn
+# No. 3 by Brighton (up_t001c.csv), not entered here.
+#train col=No53 num=53 dir=down days="daily" kind=passenger note="Columbine, No. 53, La Salle - Dent - Denver."
+#train col=No334 num=334 dir=down days="daily" kind=mixed note="Mixed No. 334, La Salle - Dent - Denver (from Cheyenne)."
+mile,station,principal,prov,tz,No53,No334
+0,"La Salle, Colo.",1,CO,M,lv 7.25a,lv 9.45p
+8,"Dent, Colo.",0,CO,M,,
+16,"Gowanda, Colo.",0,CO,M,,
+21,"Harney, Colo.",0,CO,M,,
+23,"Firestone, Colo.",0,CO,M,,
+25,"Frederick, Colo.",0,CO,M,f7.59a,f10.37p
+29,"St. Vrains, Colo.",0,CO,M,f8.03a,f10.48p
+33,"Darlow, Colo.",0,CO,M,,
+37,"East Lake, Colo.",0,CO,M,,f11.04p
+51,"Denver, Colo.",1,CO,M,ar 9.00a,ar 11.50p
