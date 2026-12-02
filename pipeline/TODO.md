@@ -9,6 +9,12 @@ Last updated 1 December 2026 (Version 289).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Pacific Electric (Brendan, 1 Dec 2026): track received, NOT BUILT, waiting for 1948 timetables. Pacific_Electric.kmz (private repo, traces/pe/; Mississippi Rails, from
+  the files of http://www.archartis.com/remnants/ : credit both): 56 line pieces in folders by line (Western and Southern Districts: Westgate, Venice Short Line, Santa Monica
+  Air Line and via Sawtelle, Hollywood - Venice, Glendale - Burbank, Inglewood, Redondo via Gardena and via Del Rey, El Segundo, San Pedro via Dominguez and via Torrance,
+  Long Beach, Newport - Balboa, Santa Ana, Santa Ana - Huntington Beach, La Habra - Yorba Linda - Fullerton, San Bernardino (with Pomona - Claremont), Arrowhead, ...)
+  and 568 named station points. Not in it: most of the Northern District (Pasadena, Sierra Madre, Monrovia - Glendora, Mount Lowe), Riverside - Corona, Redlands. Several
+  lines in it had no passenger service by 1948 (to check against the timetables).
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
