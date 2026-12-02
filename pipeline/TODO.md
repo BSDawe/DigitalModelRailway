@@ -15,6 +15,7 @@ Last updated 1 December 2026 (Version 289).
   Long Beach, Newport - Balboa, Santa Ana, Santa Ana - Huntington Beach, La Habra - Yorba Linda - Fullerton, San Bernardino (with Pomona - Claremont), Arrowhead, ...)
   and 568 named station points. Not in it: most of the Northern District (Pasadena, Sierra Madre, Monrovia - Glendora, Mount Lowe), Riverside - Corona, Redlands. Several
   lines in it had no passenger service by 1948 (to check against the timetables).
+  Brendan (1 Dec 2026): the geometry is crude (straight-line corners); he is looking for a better track file. Keep this one for the station points and the line routings.
 - [ ] Lehigh Valley Transit, Liberty Bell High Speed Line (Philadelphia (69th St.) - Norristown - Allentown) (Brendan, 30 Nov 2026: "just stashing this for later"): track KML
   by Mike Szilagyi (Google My Maps: https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him), in the private repo, traces/lvt/. NOT BUILT: wants a
   1948 timetable (Official Guide page) and a go-ahead. Timetable received (Brendan, 30 Nov 2026: "don't build yet, but this might be the best we got"): LVT Philadelphia Division,
