@@ -1,0 +1,16 @@
+# Union Pacific, Table 2 (Official Guide, May 1948; table of March 1948; page 835): the Chicago & North Western rows at the foot of the table, Omaha - Council Bluffs - Chicago,
+# for the through trains. CENTRAL TIME. Miles from Omaha (Table 1's, reversed). Only these three stations are printed (see up_t001x_cnw.csv). Nos. 104 and 102 print no Council
+# Bluffs time; Nos. 6 and 54 have no C&NW times. 14 is the "4-14" Utahn column. Not entered: the Omaha - St. Paul - Minneapolis and Wabash Omaha - St. Louis rows.
+#train col=No24 num=24 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 24, Chicago & North Western section."
+#train col=No22 num=22 dir=down days="daily" kind=passenger name="Pacific" note="Pacific, No. 22, Chicago & North Western section."
+#train col=No28 num=28 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 28, Chicago & North Western section."
+#train col=No14 num=14 dir=down days="daily" kind=passenger name="Utahn" note="No. 14 (Utahn through cars), Chicago & North Western section."
+#train col=No104 num=104 dir=down days="daily" kind=passenger name="City of Los Angeles" note="Streamliner City of Los Angeles, No. 104, Chicago & North Western section."
+#train col=No102 num=102 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 102, Chicago & North Western section."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 2, Chicago & North Western section."
+#train col=No106 num=106 dir=down days="daily" kind=passenger name="City of Portland" note="Streamliner City of Portland, No. 106, Chicago & North Western section."
+#train col=No112 num=112 dir=down days="daily" kind=passenger name="City of Denver" note="Streamliner City of Denver, No. 112, Chicago & North Western section."
+mile,station,principal,prov,tz,No24,No22,No28,No14,No104,No102,No2,No106,No112
+0,"Omaha, Nebr.",1,NE,C,lv 7.50p,lv 8.45p,lv 3.40a,lv 8.30a,lv 2.50a,lv 3.00a,lv 4.55a,lv 3.35a,lv 1.45a
+3,"Council Bluffs, Iowa",1,IA,C,8.05p,9.00p,3.55a,8.55a,,,5.05a,3.45a,1.55a
+488,"Chicago, Ill.",1,IL,C,ar 7.30a,ar 8.15a,ar 1.00p,ar 7.30p,ar 10.45a,ar 10.45a,ar 2.35p,ar 11.50a,ar 9.35a

@@ -17,7 +17,9 @@ SKIP = {'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']
 JOIN = {'up_t003a': ['up_t003a', 'up_t003c'], 'up_t003d': ['up_t003d', 'up_t003b']}   # Table 3 is printed in two halves meeting at Leith (no times there): one line each way
-OVER = {'up_t001e': dict(b='Oakland Pier, Calif.', short='UP Table 1 (SP)', long='Ogden – Reno – Sacramento – Oakland Pier (Southern Pacific)'),
+OVER = {'up_t001x_cnw': dict(short='UP Table 1 (C&NW)', long='Chicago – Council Bluffs – Omaha (Chicago & North Western)'),
+        'up_t002x_cnw': dict(short='UP Table 2 (C&NW)', long='Omaha – Council Bluffs – Chicago (Chicago & North Western)'),
+        'up_t001e': dict(b='Oakland Pier, Calif.', short='UP Table 1 (SP)', long='Ogden – Reno – Sacramento – Oakland Pier (Southern Pacific)'),
         'up_t002b': dict(a='Oakland Pier, Calif.', short='UP Table 2 (SP)', long='Oakland Pier – Sacramento – Reno – Ogden (Southern Pacific)'),
         'up_t043': dict(force=[('Burley, Idaho', 'Declo, Idaho')]), 'up_t037b': dict(force=[('Ucon, Idaho', 'Menan, Idaho'), ('Menan, Idaho', 'St. Anthony, Idaho'), ('Idaho Falls, Idaho', 'Ucon, Idaho')]),'up_t005e': dict(b='Pendleton, Ore.'), 'up_t005f': dict(a='Pendleton, Ore.'),
         'up_t057': dict(a='Colfax, Wash.', short='UP Table 67', long='Colfax – Pullman – Moscow'),
@@ -29,7 +31,7 @@ sh = lambda s: re.sub(_ST, '', s)
 def spec(stem):
     o = OVER.get(stem, {}); fn = os.path.join('timetables_up', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']
     a = o.get('a') or R[0]['station']; b = o.get('b') or R[-1]['station']
-    m = re.match(r'up_t0*(\d+)(\w*)', stem)
+    m = re.match(r'up_t0*(\d+)([a-z]*)', stem)
     short = o.get('short') or ('UP Table ' + m.group(1) + m.group(2))
     names = {t['col']: t['name'] for t in tab['trains'] if t.get('name')}
     leg = dict(csv=fn, **{k: o[k] for k in ('a', 'b') if o.get(k)})

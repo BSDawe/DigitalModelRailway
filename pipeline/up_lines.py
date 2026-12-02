@@ -15,7 +15,7 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform
 ab_lines._T, ab_lines._I = _T, _I
 ab_lines.RAILS['upmw'] = dict(kind='u', label='Union Pacific', own='up', agency='UP', color='C9A227', pfx='UP')
-STATES = {'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',
+STATES = {'Ill.': 'IL', 'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',
           'Nev.': 'NV', 'Calif.': 'CA', 'Ore.': 'OR', 'Wash.': 'WA', 'Ariz.': 'AZ'}
 _RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in STATES) + r')$')
 def split(name):
@@ -27,7 +27,7 @@ def canon(n):
     n = re.sub(r'\bsaint\b', 'st', n); n = n.replace('jcttion', 'jct').replace('jctt', 'jct')
     return re.sub(r'\s+', ' ', n).strip()
 # ---------------------------------------------------------------- track
-BOXES = [(-117.50, -117.30, 47.60, 47.70), (-96.00, -95.80, 41.20, 41.30), (-94.70, -94.50, 39.05, 39.15)]       # Spokane, Omaha - Council Bluffs, Kansas City
+BOXES = [(-87.70, -87.62, 41.87, 41.92), (-117.50, -117.30, 47.60, 47.70), (-96.00, -95.80, 41.20, 41.30), (-94.70, -94.50, 39.05, 39.15)]       # Spokane, Omaha - Council Bluffs, Kansas City
 def _map_pieces():
     out = []
     for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
@@ -50,6 +50,9 @@ def _graph():
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', own)
         for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'la_union_access.geojson')))['features']:   # Brendan's UP access to Los Angeles Union Station (2 Dec 2026)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        for fn in ('cnw_overland.geojson', 'council_bluffs_connector.geojson'):   # the C&NW, Chicago - Council Bluffs (tools/cnw_import.py; Brendan's connector)
+            for f in json.load(open(os.path.join(HERE, 'traces', 'cnw', fn)))['features']:
+                add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'cnw')
         for fn in ('sp_overland.geojson', 'benicia_bridge.geojson'):     # the Southern Pacific, Ogden - Oakland Pier (tools/sp_import.py; Brendan's Benicia bridge): SP track
             for f in json.load(open(os.path.join(HERE, 'traces', 'sp', fn)))['features']:
                 add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')
@@ -66,7 +69,7 @@ HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passeng
         ('wells', 'NV'): (-114.9754994, 41.1129537, 'Wells: the end of the KMZ piece (estimated)'),
         ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
-SHARE = {('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('pendleton', 'OR'): 'UP_PENDLETON',
+SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('pendleton', 'OR'): 'UP_PENDLETON',
          ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
 _MAPX = {}
 def _map():
@@ -137,6 +140,7 @@ def _anchors():
 SP_ST = {('reno', 'NV'), ('truckee', 'CA'), ('sacramento', 'CA'), ('oakland pier', 'CA')}   # Southern Pacific stations (ids SP_..., for the SP lines to come)
 def gid(name):
     n, st = split(name); c = canon(n)
+    if (c, st) == ('council bluffs', 'IA'): return 'CNW_COUNCIL_BLUFFS_IA'       # the C&NW station (the Milwaukee's is MILW_COUNCIL_BLUFFS_IA)
     if (c, st) in SP_ST: return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
 def place(name):

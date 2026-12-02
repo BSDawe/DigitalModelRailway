@@ -2,13 +2,14 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 294).
+Last updated 2 December 2026 (Version 295).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
 - [ ] Southern Pacific for the UP San Francisco trains: BUILT to Oakland Pier in V294 (Central Pacific line). Still to do: the Oakland Pier - San Francisco (Union Ferry Depot,
   37 47 43.80 N, 122 23 35.99 W) ferry, with the SP tables (ferry or bus: the table will say); the Harriman second line in the Sierra, used by eastbound trains as a paired track
@@ -355,6 +356,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 295 (2 Dec 2026)
+- UP through trains on to Chicago (North Western Terminal) over the C&NW.
+
 ### Done in Version 294 (2 Dec 2026)
 - UP San Francisco trains to Oakland Pier over the SP; SP charcoal; Brendan's Los Angeles Union Station access; C&NW Council Bluffs connector filed.
 

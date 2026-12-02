@@ -3793,3 +3793,12 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Southern Pacific track colour: Black Widow charcoal (Brendan, 2 Dec 2026), #2C2D31 (dark theme #B4B8BF; Claude's shades); owner 'sp', legend "Southern Pacific".
 - Los Angeles Union Station: the UP access is Brendan's trace (traces/up/la_union_access.geojson), replacing Claude's 0.7 km link.
 - Filed, not used yet: Brendan's C&NW Council Bluffs connector (traces/cnw/council_bluffs_connector.geojson), for the C&NW Chicago - Omaha trains.
+
+## Version 295 (2 Dec 2026)
+
+- The UP through trains run on to Chicago over the Chicago & North Western (Brendan, 2 Dec 2026: "let's extend the Chicago to coast trains to Chicago"): Tables 1 and 2's
+  C&NW rows (timetables_up/up_t001x_cnw.csv, up_t002x_cnw.csv): westbound 105, 103, 101, 27, 21, 23, 1, 13, 111; eastbound 24, 22, 28, 14, 104, 102, 2, 106, 112. Only Chicago,
+  Council Bluffs and Omaha are printed: the trains cross Iowa without stops on the map. Joined to the UP pieces at Omaha (one train Chicago - the coast). Chicago: the North
+  Western Terminal (CP_CHICAGO, shared with the Soo / CP trains); Council Bluffs: the C&NW station (CNW_COUNCIL_BLUFFS_IA, apart from the Milwaukee's). Track: tools/cnw_import.py
+  -> traces/cnw/cnw_overland.geojson (Mississippi Rails Chicago__Northwestern.kmz, northern Illinois and Iowa) with Brendan's Council Bluffs connector; 483.9 mi traced, 488 printed.
+  Not entered: the C&NW Omaha - St. Paul - Minneapolis rows and the Wabash St. Louis rows.

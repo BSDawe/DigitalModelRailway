@@ -1,0 +1,18 @@
+# Union Pacific, Table 1 (Official Guide, May 1948; table of April 1948; page 832): the Chicago & North Western rows at the head of the table, Chicago - Council Bluffs - Omaha,
+# for the through trains. CENTRAL TIME. Miles from Chicago (as printed). Over the C&NW (track from the Mississippi Rails C&NW KMZ and Brendan's Council Bluffs connector) and
+# into Omaha Union Station. Only these three stations are printed: the trains run Chicago - Council Bluffs without stops on the map (Brendan, 2 Dec 2026: "let's extend the
+# Chicago to coast trains to Chicago"). Nos. 103 and 101 print no Council Bluffs time. 13 is the "13-3" Utahn column. Not entered: the Minneapolis - St. Paul - Omaha and Wabash
+# St. Louis - Omaha rows.
+#train col=No105 num=105 dir=down days="daily" kind=passenger name="City of Portland" note="Streamliner City of Portland, No. 105, Chicago & North Western section."
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles" note="Streamliner City of Los Angeles, No. 103, Chicago & North Western section."
+#train col=No101 num=101 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 101, Chicago & North Western section."
+#train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 27, Chicago & North Western section."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" note="Pacific, No. 21, Chicago & North Western section."
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 23, Chicago & North Western section."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited" note="Los Angeles Limited, No. 1, Chicago & North Western section."
+#train col=No13 num=13 dir=down days="daily" kind=passenger name="Utahn" note="No. 13 (Utahn through cars), Chicago & North Western section."
+#train col=No111 num=111 dir=down days="daily" kind=passenger name="City of Denver" note="Streamliner City of Denver, No. 111, Chicago & North Western section."
+mile,station,principal,prov,tz,No105,No103,No101,No27,No21,No23,No1,No13,No111
+0,"Chicago, Ill.",1,IL,C,lv 6.00p,lv 7.15p,lv 7.30p,lv 8.00p,lv 8.10p,lv 8.30p,lv 12.01p,lv 9.15a,lv 5.00p
+485,"Council Bluffs, Iowa",1,IA,C,1.55a,,,5.10a,7.30a,8.10a,8.45p,9.10p,12.17a
+488,"Omaha, Nebr.",1,NE,C,ar 2.10a,ar 3.00a,ar 3.15a,ar 5.30a,ar 8.00a,ar 8.40a,ar 9.00p,ar 9.45p,ar 12.30a
