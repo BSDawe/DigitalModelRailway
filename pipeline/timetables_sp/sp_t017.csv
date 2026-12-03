@@ -1,0 +1,21 @@
+# Southern Pacific Table 17, San Francisco - Sacramento - Reno - Hazen - Mina (March, 1948), Official Guide, May 1948, page 874 (Brendan's images, 3 Dec 2026; private repo
+# scans/og1948_sp/sp_p874_*.png). The table's columns are "28 - mixed 606" and "mixed 605 - 23": Nos. 28 and 23 (San Francisco - Reno) are the Overland trains of Table 15
+# (sp_t015a / b), not entered again; entered here: the mixed trains Reno - Mina (the Mina branch by Hazen).
+# Time: Reno California Daylight Saving time ("Reno (C.D.S.T.)"), Sparks and east Pacific Standard time ("Sparks (P.S.T.)", "Mina (P.S.T.)") as printed (Table 15 prints Sparks
+# in Daylight time: to check).
+# Days: No. 606 Reno lve. dagger 10.00 p.m. (daily except Sunday), after midnight Wabuska dagger 1.46, Schurz and Mina pilcrow (daily except Monday): entered Mon. - Sat. from Reno.
+# No. 605 Mina lve. dagger 11.30 a.m. (daily except Sunday), Reno arr. dagger 8.50 p.m.: Mon. - Sat. No. 606 Bango "- -".
+#train col=No606 num=606 dir=down days="ex Sun" kind=mixed note="Mixed No. 606, Reno - Hazen - Mina (connects from No. 28)."
+#train col=No605 num=605 dir=up days="ex Sun" kind=mixed note="Mixed No. 605, Mina - Hazen - Reno (connects with No. 23)."
+mile,station,principal,prov,tz,No606,No605
+245,"Reno, Nev.",1,NV,D,lv 10.00p,ar 8.50p
+248,"Sparks, Nev.",1,NV,P,f9.05p,f7.40p
+279,"Fernley, Nev.",0,NV,P,10.21p,6.28p
+291,"Hazen, Nev.",1,NV,P,11.15p,6.10p
+295,"Bango, Nev.",0,NV,P,,f5.30p
+319,"Churchill, Nev.",0,NV,P,f12.57a,f4.14p
+331,"Wabuska, Nev.",0,NV,P,1.46a,3.40p
+357,"Schurz, Nev.",0,NV,P,3.09a,2.23p
+387,"Thorne, Nev.",0,NV,P,4.50a,1.00p
+411,"Luning, Nev.",0,NV,P,6.07a,11.55a
+420,"Mina, Nev.",1,NV,P,ar 6.35a,lv 11.30a
