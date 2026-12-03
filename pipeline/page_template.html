@@ -283,7 +283,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, .trow:focus-vis
       <div class="ticks" id="ticks" aria-hidden="true"></div>
     </div>
     <div class="zoom">
-      <button class="iconbtn" id="mini" aria-pressed="false" title="Make the title card and the panel small, to see more of the map">Hide boxes</button>
+      <button class="iconbtn" id="mini" aria-pressed="false" title="Make the title card and the panel small, to see more of the map">Hide boxes</button><button class="iconbtn" id="linesonly" aria-pressed="false" title="Show only the lines: no trains, boats or stations; the main cities by name">Lines only</button>
       <button class="iconbtn" id="zin" aria-label="Zoom in">+</button>
       <button class="iconbtn" id="zout" aria-label="Zoom out">−</button>
       <label class="sr" for="view">Map view</label>
@@ -629,6 +629,23 @@ const LANES = LINES.filter(L => L.water).map(L => pieces(ROUTES[L.key].pts));   
 // main line track: split each route into owner runs
 const RAPID_OWN = new Set(['cta']);   // rapid-transit track ('L'): its own class, drawn like interurban track (Brendan, 25 Nov 2026); no on / off control
 const INTER_KIND = new Set(['CW', 'WC', 'DC', 'CI', 'IT', 'FD', 'BM', 'PE', 'P', 'E', 'M', 'N', 'Q', 'X', 'Y', 'Z', 'F', 'H', 'I']), INTER_OWN = new Set(['pe', 'lps', 'grr', 'len', 'msc', 'nst', 'qrl', 'ter', 'ptc', 'bna', 'cnsm', 'cta', 'cae', 'cssb', 'bam', 'fddm', 'it', 'crandic', 'dmci', 'wcfn', 'ccw']);   // electric interurbans outside B.C.: solid track, circle stations (Brendan, 29 Oct 2026)
+// "Lines only" (Brendan, 2 Dec 2026): the track, lanes, water and borders, and city names (no markers) ranked by the trains that really start or end there in the week
+// (through trains joined), interurbans and B.C. Electric cars not counted, with ten for each railway past the first that serves the city.
+const CITIES = (() => {
+  const by = [];
+  const grp = s => { let c = by.find(c => c.name === s.city && Math.hypot(c.x / c.n - s.x, c.y / c.n - s.y) < 40000); if (!c) by.push(c = { name: s.city, x: 0, y: 0, n: 0, sts: new Set(), per: new Map(), rails: new Set() });
+                     if (!c.sts.has(s.i)) { c.sts.add(s.i); c.x += s.x; c.y += s.y; c.n++; } return c; };
+  const CI = new Map(); for (const s of ST) CI.set(s.i, grp(s));
+  const days = svc => Object.keys(DAYI).filter(d => runsOn(svc, d)).length;
+  for (const t of TRIPS) {
+    if (!t.rk || INTER_KIND.has(t.kind) || (!t.mainline && !t.water)) continue;
+    const w = days(t.svc) || 1, S0 = t.stops;
+    for (const r of S0) CI.get(r[0])?.rails.add(t.railway);
+    for (const r of [!t.prev && S0[0], !t.next && S0[S0.length - 1]]) if (r) { const c = CI.get(r[0]); if (c) c.per.set(t.rk, (c.per.get(t.rk) || 0) + w); }
+  }
+  // each line counts for at most 14 a week at a city (two a day), so a ferry shuttling every half hour or a suburban line does not outweigh a terminal of many lines
+  return by.map(c => ({ name: c.name, x: c.x / c.n, y: c.y / c.n, score: [...c.per.values()].reduce((a, v) => a + Math.min(14, v), 0) + 10 * Math.max(0, c.rails.size - 1) })).filter(c => c.score > 0).sort((a, b) => b.score - a.score);
+})();
 for (const s of ST) { const ks = Object.keys(s.chains || {}); s.inter = ks.length > 0 && ks.every(k => INTER_KIND.has(LINE_OF[k]?.kind)); }   // a station only interurbans use (not one shared with a steam railway)
 const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
   const RR = ROUTES[L.key], runs = [];
@@ -735,6 +752,20 @@ function renderBase() {
   g.setLineDash([]); g.lineCap = 'round';
   g.restore();
 
+  if (S.lines) {                                                     // lines only: city names, busiest first, where they fit
+    const placed = [], pad = 18;
+    g.font = `700 12px ${getFont('display')}`; g.textAlign = 'center';
+    for (const c of CITIES) {
+      let [x, y] = toScreen(c.x, c.y); x += M; y += M;
+      if (x < -40 || y < -40 || x > w + 40 || y > h + 40) continue;
+      const tw = g.measureText(c.name).width, bx = [x - tw / 2 - pad, y - 10 - pad, tw + 2 * pad, 14 + 2 * pad];
+      if (placed.some(b => b[0] < bx[0] + bx[2] && bx[0] < b[0] + b[2] && b[1] < bx[1] + bx[3] && bx[1] < b[1] + b[3])) continue;
+      placed.push(bx); g.lineWidth = 3; g.strokeStyle = colors.paper; g.lineJoin = 'round'; g.strokeText(c.name, x, y); g.fillStyle = colors.ink; g.fillText(c.name, x, y);
+    }
+    g.textAlign = 'left';
+    base = { cx: view.cx, cy: view.cy, k, M, key: baseKey() };
+    return;
+  }
   // stations
   const labels = [];
   const zoomedIn = k > 0.028, selI = S.sel?.kind === 'station' ? S.sel.i : -1; ZIN = zoomedIn;
@@ -769,7 +800,7 @@ function renderBase() {
   }
   base = { cx: view.cx, cy: view.cy, k, M, key: baseKey() };
 }
-const baseKey = () => [W, H, DPR, baseRev, S.sel?.kind === 'station' ? S.sel.i : -1].join('|');
+const baseKey = () => [W, H, DPR, baseRev, S.sel?.kind === 'station' ? S.sel.i : -1, !!S.lines].join('|');
 function drawBase(now) {
   const vk = view.cx + '|' + view.cy + '|' + view.k;
   if (vk !== lastView) { lastView = vk; viewMovedAt = now; }
@@ -855,6 +886,7 @@ function draw(states, now = performance.now()) {
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   drawBase(now);
   const k = view.k;
+  if (S.lines) { trainHits = []; return; }
   if (S.sel?.kind === 'station') { const s = ST[S.sel.i], [x, y] = toScreen(s.x, s.y); ctx.beginPath(); ctx.arc(x, y, 9, 0, Math.PI * 2); ctx.strokeStyle = colors.ink; ctx.lineWidth = 1.5; ctx.stroke(); }
   drawSelRoute(S.T);
 
@@ -1115,6 +1147,13 @@ function setMin(on, refit = true) {
   panelKey = '';
 }
 miniBtn.onclick = () => setMin(!S.min);
+const linesBtn = document.getElementById('linesonly'); let minBefore = false;
+function setLines(on) {
+  S.lines = on; linesBtn.setAttribute('aria-pressed', on); linesBtn.textContent = on ? 'Trains' : 'Lines only';
+  if (on) { minBefore = !!S.min; S.sel = null; S.follow = false; setMin(true, false); } else setMin(minBefore, false);
+  panelKey = '';
+}
+linesBtn.onclick = () => setLines(!S.lines);
 document.querySelector('.masthead').addEventListener('click', () => { if (S.min) setMin(false); });
 document.getElementById('panelHead').addEventListener('click', e => { if (S.min && !e.target.closest('button')) setMin(false); });
 const viewSel = document.getElementById('view');
@@ -1192,6 +1231,7 @@ function endPtr(e) {
 cv.addEventListener('pointerup', endPtr); cv.addEventListener('pointercancel', endPtr);
 cv.addEventListener('wheel', e => { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); }, { passive: false });
 function hitTest(x, y) {
+  if (S.lines) return null;
   let best = null, bd = 16;
   for (const h of trainHits) { const d = Math.hypot(h.x - x, h.y - y); if (d < bd) { bd = d; best = { kind: 'train', id: h.t.id }; } }
   if (best) return best;

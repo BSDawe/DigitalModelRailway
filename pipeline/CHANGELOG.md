@@ -3840,3 +3840,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   both Pacific), but the two halves of Table 3 eastbound (up_t003d, up_t003b) had their miles on different scales, and the panel's speed reads the printed miles. Both files now count
   miles from Los Angeles. The page also falls back to the traced track when two stations' printed miles disagree with it by more than half (segSpeed), which fixes the same fault on
   older lines (Kettle Valley at Odlum and Nelson, CN Table 209 Munson, CP Table 92 Wetaskiwin, CP Table 143w, UP Umatilla - Wallula).
+
+## Version 301 (2 Dec 2026)
+
+- "Lines only" button (Brendan, 2 Dec 2026), beside Hide boxes: hides trains, boats, stations and the boxes; the track, steamer lanes, water and borders stay, with city names only
+  (no markers; one label per city at the mean of its stations). Cities ranked by the trains that really start or end there in the week (through trains joined; interurbans and
+  B.C. Electric cars not counted; steamers counted), each line counting at most 14 a week at a city (so half-hourly ferries and suburban lines do not dominate), plus 10 for each
+  railway past the first; drawn busiest first wherever a name fits. Pressing "Trains" brings everything back (and the boxes as they were). Station and train taps are off meanwhile.
