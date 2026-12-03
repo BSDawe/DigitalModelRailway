@@ -88,3 +88,10 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Table 91 / 92 / 99: Benson - Fairbank trains split by destination (Tombstone 940 / 941 Wed. Sat.; Fort Huachuca 942 / 945 Tue. Fri.; Patagonia 944 / 943 Mon. Thu.). Table 99 calls
   the Fort Huachuca return 943 (Table 91: 945); the up column assignment of Table 91 is my reading of the layout.
 - Table 93 (Dawson - Tucumcari): Tucumcari sign read as dagger.
+
+## Page 885 (Coast Line, April 1948, in full)
+- sp_t885a (southbound 98 Morning Daylight, 72, 96 Noon Daylight, 70, 76 S.F. Lark), b (northbound 71, 99, 97, 69, 75), c (Oakland Lark 74 / 73, Oakland Pier - San Jose), d (78 / 77
+  San Francisco - Pacific Grove). These replace the condensed Coast Line rows of pages 867 / 868 (sp_t867j, sp_t868a), which will not be built.
+- No. 71 Oceano 1.09 - Pismo 1.10 p.m. (3 mi in 1 min, as read).
+- No. 77 Pacific Grove 7.25 - Monterey 7.35 a.m. (1 mi, 10 min).
+- Train names: Morning / Noon Daylight and the Larks are printed; Nos. 69 - 72 have none on this page.

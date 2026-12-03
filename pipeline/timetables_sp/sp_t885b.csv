@@ -1,0 +1,56 @@
+# Official Guide, May 1948, page 885 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p885_*.png). SP Coast Line, April 1948, California Daylight Saving time.
+# Supersedes the condensed Coast Line rows of pages 867 / 868 (sp_t867j, sp_t868a: not to be built).
+# Northbound Los Angeles - Santa Barbara - San Luis Obispo - Salinas - San Jose - San Francisco. No. 71 Naples / Tangair "x" (stops to discharge from any station) entered as flag
+# stops; Oceano 1.09 - Pismo 1.10 as printed. The Oakland Lark (75 - 73) San Jose - Oakland Pier in sp_t885c; No. 77 (from Pacific Grove) in sp_t885d.
+#train col=71 num=71 dir=down days="daily" kind=passenger note="No. 71, Los Angeles - San Francisco (Coast Line local)."
+#train col=99 num=99 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 99, Los Angeles - San Francisco (all seats reserved)."
+#train col=97 num=97 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 97, Los Angeles - San Francisco (all seats reserved)."
+#train col=69 num=69 dir=down days="daily" kind=passenger note="No. 69, Los Angeles - San Francisco."
+#train col=75 num=75 dir=down days="daily" kind=passenger name="S.F. Lark" note="S.F. Lark, No. 75 (sleeping cars only), Los Angeles - San Francisco; the Oakland Lark (No. 73) leaves it at San Jose."
+mile,station,principal,prov,tz,71,99,97,69,75
+470,"Los Angeles, Calif.",1,CA,D,lv *6.00a,lv *8.15a,lv *12.15p,lv *7.55p,lv *9.00p
+464,"Glendale, Calif.",1,CA,D,6.20a,8.33a,12.33p,8.15p,9.22p
+459,"Burbank, Calif.",1,CA,D,f6.32a,,,,
+446,"Northridge, Calif.",0,CA,D,f6.50a,,,,
+442,"Chatsworth, Calif.",1,CA,D,f7.03a,,,,
+434,"Santa Susana, Calif.",0,CA,D,f7.26a,,,,
+423,"Moorpark, Calif.",0,CA,D,f7.54a,,,,
+413,"Camarillo, Calif.",0,CA,D,f8.10a,,,,
+404,"Oxnard, Calif.",1,CA,D,8.29a,,,9.37p,
+399,"Montalvo, Calif.",0,CA,D,f8.35a,,,,
+394,"Ventura, Calif.",1,CA,D,8.51a,,,10.01p,f10.55p
+378,"Carpinteria, Calif.",0,CA,D,9.25a,,,,
+367,"Santa Barbara, Calif.",1,CA,D,ar 9.45a / lv 10.00a,ar 10.30a / lv 10.35a,ar 2.28p / lv 2.32p,ar 10.45p / lv 10.55p,ar 11.37p / lv 11.44p
+359,"Goleta, Calif.",0,CA,D,f10.16a,,,,
+351,"Naples, Calif.",0,CA,D,f10.25a,,,,
+336,"Gaviota, Calif.",0,CA,D,10.48a,,,,
+321,"Concepcion, Calif.",0,CA,D,f11.06a,,,,
+299,"Surf, Calif.",1,CA,D,12.05p,,,12.31a,
+294,"Tangair, Calif.",0,CA,D,f12.12p,,,,
+284,"Casmalia, Calif.",0,CA,D,12.26p,,,,
+273,"Guadalupe, Calif.",1,CA,D,12.53p,,,1.12a,
+262,"Oceano, Calif.",0,CA,D,1.09p,,,,
+259,"Pismo, Calif.",0,CA,D,1.10p,,,,
+248,"San Luis Obispo, Calif.",1,CA,D,ar 1.35p / lv 1.50p,ar 12.50p / lv 12.53p,ar 4.47p / lv 4.52p,ar 1.50a / lv 2.00a,ar 2.28a / lv 2.40a
+232,"Santa Margarita, Calif.",0,CA,D,2.32p,,,2.46a,
+223,"Atascadero, Calif.",0,CA,D,2.45p,,,,
+218,"Templeton, Calif.",0,CA,D,2.53p,,,,
+212,"Paso Robles, Calif.",1,CA,D,3.05p,,,3.11a,
+203,"San Miguel, Calif.",0,CA,D,3.15p,,,,
+192,"Bradley, Calif.",0,CA,D,3.49p,,,,
+179,"San Ardo, Calif.",0,CA,D,4.08p,,,,
+169,"San Lucas, Calif.",0,CA,D,4.20p,,,,
+160,"King City, Calif.",1,CA,D,4.35p,,,4.16a,
+148,"Metz, Calif.",0,CA,D,f4.47p,,,,
+140,"Soledad, Calif.",0,CA,D,5.01p,,,,
+131,"Gonzales, Calif.",0,CA,D,5.11p,,,,
+125,"Chualar, Calif.",0,CA,D,5.20p,,,,
+114,"Salinas, Calif.",1,CA,D,5.55p,3.37p,7.35p,5.15a,5.42a
+107,"Castroville, Calif.",0,CA,D,6.06p,,,,
+97,"Watsonville Junction, Calif.",1,CA,D,ar 6.26p / lv 6.40p,,ar 7.57p / lv 7.58p,ar 5.40a / lv 5.50a,ar 6.08a / lv 6.20a
+77,"Gilroy, Calif.",1,CA,D,7.15p,,,6.22a,
+67,"Morganhill, Calif.",0,CA,D,7.28p,,,,
+47,"San Jose, Calif.",1,CA,D,ar 7.55p / lv 8.10p,ar 4.58p / lv 5.03p,ar 8.56p / lv 8.58p,ar 6.58a / lv 7.18a,ar 7.25a / lv 7.45a
+30,"Palo Alto, Calif.",1,CA,D,8.37p,,,7.45a,8.09a
+16,"Burlingame, Calif.",0,CA,D,9.01p,,,8.14a,f8.29a
+0,"San Francisco (Third Street), Calif.",1,CA,D,ar 9.30p,ar 6.00p,ar 9.55p,ar 8.45a,ar 9.00a
