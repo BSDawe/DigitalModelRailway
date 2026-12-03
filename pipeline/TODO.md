@@ -9,6 +9,8 @@ Last updated 3 December 2026 (Version 306).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] SP Sunset Route, Salton Sea (Brendan, 3 Dec 2026, for a future build): the Mississippi Rails SP trace lacks the Salton Sea reroute; his NTAD export (UP Yuma subdivision,
+  21 pieces, about -116.13 to -115.51) is in the private repo, traces/msrails/SP_Salton_Sea_NTAD.txt (tab-separated, WKT). Use it in place of the KMZ line there when the Sunset Route comes in.
 - [ ] Western Pacific (V305, V306): Salt Lake City (Rio Grande depot) is Claude's approximate point; Winnemucca, Wells, Stockton and the rest by town points or printed mileage.
   No. 40's "b" flag stops (Hayward, Pleasanton, Livermore) and the Portola - Reno branch (freight only) not entered.
 - [ ] Oakland (Brendan, 3 Dec 2026), for later builds: Oakland Pier becomes a joint rail - ferry station when the SP ferry to San Francisco comes in. SP Oakland station
