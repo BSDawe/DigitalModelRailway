@@ -3847,3 +3847,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   (no markers; one label per city at the mean of its stations). Cities ranked by the trains that really start or end there in the week (through trains joined; interurbans and
   B.C. Electric cars not counted; steamers counted), each line counting at most 14 a week at a city (so half-hourly ferries and suburban lines do not dominate), plus 10 for each
   railway past the first; drawn busiest first wherever a name fits. Pressing "Trains" brings everything back (and the boxes as they were). Station and train taps are off meanwhile.
+
+## Version 302 (2 Dec 2026)
+
+- The UP trains north of Ogden take the UP line, not the old Central Pacific Promontory line (abandoned 1942; Brendan, 2 Dec 2026): tools/sp_import.py leaves out the
+  Promontory - Union Jct. - Ogden pieces and cuts the Sacramento - Promontory placemark east of Lucin. The SP trains keep the Lucin Cutoff (775.7 mi traced, 782 printed).
+- Filed (not used yet): Brendan's NTAD export of the Overland Route and the Bayshore Cutoff (private repo traces/msrails/SP_Exports_NTAD.geojson; includes ex-WP paired track),
+  and his Summit Tunnel No. 1 line (traces/sp/summit_tunnel_1.geojson; private TunnelNo1.gpkg), for the directional running.

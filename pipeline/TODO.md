@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 301).
+Last updated 2 December 2026 (Version 302).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -12,6 +12,7 @@ Last updated 2 December 2026 (Version 301).
 - [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
+- [ ] Directional running: material in hand (V302): Brendan's NTAD export (Overland Route Roseville - Lucin incl. the paired ELKO / SHAFTER TRACK 1 and 2, and the Bayshore Cutoff), his Summit Tunnel No. 1 trace (eastbound over Donner); the Western Pacific trace offered (to tell ex-WP from ex-SP track). Mississippi Rails' CP trace Roseville - Lucin is the 1869 line: replace with NTAD (keep the 1904 Lucin Cutoff trestle in Utah; NTAD has the 1959 fill).
 - [ ] Directional running (Brendan, 2 Dec 2026, for a future rebuild): SP and WP paired track in the Nevada desert, Weso (near Winnemucca) - Alazon (near Wells): eastbound
   trains on the former Western Pacific track, westbound on the Southern Pacific (source he cited: https://www.amtraktrains.com/threads/are-there-eastbound-tracks-and-westbound-tracks-on-the-north-empire-builder-route-for-example.79229/).
   In force since the 1920s, so in 1948 (Brendan, 2 Dec 2026). Build it with the revised SP track and the WP track, together with the
@@ -362,6 +363,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 302 (2 Dec 2026)
+- UP trains north of Ogden on the UP line (Brendan).
+
 ### Done in Version 301 (2 Dec 2026)
 - "Lines only" toggle with traffic-ranked city names (Brendan's design: terminating trains, no interurbans, names only).
 
