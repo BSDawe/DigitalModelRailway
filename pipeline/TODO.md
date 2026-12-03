@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 309).
+Last updated 3 December 2026 (Version 310).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -104,7 +104,6 @@ Last updated 3 December 2026 (Version 309).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- [ ] Pacific Electric Los Angeles terminals (Brendan, 2 Dec 2026, queued): at close zoom show only the station name, "Main Street Station" and "Subway Terminal", not "Los Angeles (Main Street Station)" / "Los Angeles (Subway Terminal)" (station_names NAMED for PE_LOS_ANGELES_MAIN_STREET_STATION and PE_LOS_ANGELES_SUBWAY_TERMINAL, city Los Angeles).
 - [ ] Boat landings the same way (Brendan, 2 Dec 2026, queued): in cities with both rail stations and steamer landings, a landing named "City (Pier)" shows only the pier at close zoom ("CPR Pier B-C" for the Vancouver CP pier, Brendan 2 Dec 2026; "Union Pier", "C.N. dock", "CPR Steamship Terminal", "Black Ball Terminal"), the city when zoomed out. station_names.py leaves landings alone now (water gids skipped): list the landings affected at the fix and check with Brendan.
 - [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] SCALING WORK, scheduled (Brendan, 26 Nov 2026: do 1 and 2 on the first build after Thursday 26 Nov, 9 p.m. his time, when his weekly usage resets), planning for
@@ -394,6 +393,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 310 (3 Dec 2026)
+- SP review fixes (Brendan): stations off spurs, Bayshore Cutoff, Salton Sea reroute, San Jose point and bypass, Monterey branch, Los Gatos lines, extra Mississippi Rails pieces; no straight estimates left on the SP lines.
+- Named stations by name at close zoom (general rule); the queued PE Los Angeles terminals done by it.
+
 ### Done in Version 309 (3 Dec 2026)
 - New Orleans approach in Illinois Central colours; Union Station an IC station (Brendan).
 - Fort Worth Union Station (Santa Fe / SP joint) at Brendan's point; the Santa Fe approach in Santa Fe blue (new owner colour 'atsf').

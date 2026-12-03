@@ -17,6 +17,9 @@ CPR (Brendan, 22 Nov 2026): the period abbreviation for the Canadian Pacific is 
 import math, re
 from collections import Counter, defaultdict
 
+STN_NAME = re.compile(r'^(?!(Lower|Upper) Station$).+ (Station|Terminal|Depot)$')
+def INNER(n):
+    m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
     # North Shore Line (25 Nov 2026)
@@ -185,6 +188,7 @@ def apply(viz, gt):
         if g in NAMED: z, c = NAMED[g]
         elif g.startswith('NAME:') and n in BY_NAME: z, c = BY_NAME[n]
         elif g in water: z, c = n0, base(n0)
+        elif STN_NAME.search(INNER(n0)) and not g.startswith('NAME:'): z, c = INNER(n0), base(n0)     # a named station: its name at close zoom (Brendan, 3 Dec 2026: "Grand Central Station", the general rule)
         elif g in multi:
             b = base(n0); inner = re.search(r'\((.*)\)', tagless(n0))
             if inner and STREET.search(inner.group(1)): z = re.sub(r'\bSt\.$', 'Street', re.sub(r'\bAve\.$', 'Avenue', inner.group(1)))

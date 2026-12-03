@@ -3927,3 +3927,23 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Fort Worth: Union Station (Santa Fe and SP jointly; Rock Island and Frisco tenants) at Brendan's point; Tables 62 and 75 now share it. The final approach over Santa Fe
   track (Brendan's trace, traces/sp/fort_worth_atsf_approach.geojson) is drawn in a new Santa Fe colour, Santa Fe blue (#1f4e9c; Brendan chose blue over warbonnet red,
   which is too close to the Pacific Electric).
+
+## Version 310 (3 Dec 2026)
+SP system fixes from Brendan's review:
+- Stations on spurs (Brendan: town points had snapped to sidings and branch stubs, so trains ran out and back and threw off the mileage-placed stations): tools/sp_spur_fix.py
+  finds every station where a line doubles back and moves it to the nearest point of the through line (traces/sp/sp_spur_fix.json, read by sp_lines.place; Claude's
+  positions). Fixed: Lafayette, Beaumont, Hazen, Canby, Salem, Albany, Springfield, Tehama, Weed, Roseville, El Centro, Ventura, Palmdale, Galt, Santa Clara, Castroville,
+  Cuero, Niland. Re-run until it finds none (it finds none now).
+- San Jose at Brendan's point on the downtown bypass, with his bypass and station-track traces (traces/sp/san_jose_bypass.geojson).
+- San Francisco: SP trains reach Third Street by the Bayshore Cutoff (NTAD, from Brendan's export; traces/sp/bayshore_cutoff_ntad.geojson); the Colma line is cut out (not
+  through to San Francisco after 1942, Brendan).
+- Salton Sea: the trains take the NTAD reroute; the original line along the shore is cut out (Brendan).
+- Monterey branch: Brendan's Castroville connection and the Mississippi Rails Marina - Monterey - Pacific Grove pieces (the import had dropped them as abandoned in 1879,
+  though rebuilt in 1880).
+- Los Gatos: the South Pacific Coast line Newark - Santa Clara - San Jose - Campbell - Los Gatos (dropped by the import as narrow gauge; standard gauge by 1948) and the Los Altos
+  line Monta Vista - Vasona (in the KMZ as the Permanente Quarry spur).
+- Mississippi Rails pieces the import had left out only for an undated "abandoned" note, or for "yard" / "spur" in the name, now used at a small penalty
+  (traces/sp/sp_system_extra.geojson, 132 pieces): Wallis - Yoakum, Strang - Galveston, Englewood - Houston, Tucson - Vail and others. No straight estimates remain on the SP lines.
+- Tracy and Chandler: one station each (were two); points are Claude's (approximate, downtown on the line).
+- Named stations show their name at close zoom (Brendan, the general rule): a station printed "City (... Station / Terminal / Depot)" is "Grand Central Station" zoomed in,
+  "Houston" zoomed out. This also settles the queued Pacific Electric terminals ("Main Street Station", "Subway Terminal"). Steamer landings are not changed (still queued).

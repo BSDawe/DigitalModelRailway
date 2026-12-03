@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 309). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 310). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -254,6 +254,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Named stations** (Brendan, 3 Dec 2026): a station printed "City (... Station / Terminal / Depot)" shows that name at close zoom and the city zoomed out (station_names.STN_NAME).
 - **Holidays are ignored** (Brendan, 25 Nov 2026), except where a table names the week's holiday itself (the South Shore Line: "Sunday schedules operated on ... July 5"; Brendan, 26 Nov 2026): "except holidays" / "will not run holidays" signs do not take trains off any day of the target week (Monday 5 July 1948 included).
 - **Colour guide** (Brendan, 23 Nov 2026): tools/legend.py rewrites it (a list that opens and closes, one swatch per railway, by trains per week, subsidiaries under parents);
   run it by hand after adding a railway (its NAME table needs the new railway's name).
@@ -366,6 +367,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 310: SP fixes: stations off spurs (tools/sp_spur_fix.py), Bayshore Cutoff, Salton Sea reroute, San Jose, Monterey, Los Gatos lines; named stations by name at close zoom.
 - 309: New Orleans approach in IC colours; Fort Worth Union Station with the Santa Fe approach in a new Santa Fe blue.
 - 308: the Southern Pacific system beyond the Overland Route: 58 lines (Sunset, Golden State, Coast, San Joaquin, Shasta Routes, T&NO, NWP, SD&AE; sp_build.py).
 - 307: Oakland Pier approach smoothed (north track straight on to the pier track).
@@ -373,7 +375,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 301: "Lines only" button: track and city names only (cities ranked by terminating trains and railways).
 - 300: train-panel speeds from the traced track where printed miles disagree (UP No. 104 Las Vegas - Caliente).
 - 299: Davis on the SP main line at the depot.
 - 298: SP Overland Route, Ogden - Oakland Pier, every station (SP Table 15); SP its own railway; joined to the UP trains at Ogden.

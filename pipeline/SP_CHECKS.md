@@ -149,3 +149,10 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 
 ## Northwestern Pacific (nwp_t001.csv, September 1, 1947)
 - Nos. 4 / 3 San Rafael - Eureka; San Francisco - San Rafael by bus (not entered). Some intermediate miles rounded from the printed decimals.
+
+## From the Version 310 fixes (3 Dec 2026)
+- Tracy and Chandler: Claude's approximate downtown points on the line; Brendan's station points welcome.
+- Stations moved off spurs to the nearest point of the through line (traces/sp/sp_spur_fix.json; list in CHANGELOG Version 310): approximate, station points welcome.
+- Table 57 (San Antonio - Cuero - Yoakum - Houston): traces 252 mi against 233 printed; Cuero - Houston 146 / 129: the route east of Yoakum (Eagle Lake, Wallis) may take a wrong way.
+- Glidden, Tex.: two points (Tables 7 and 10 disagree with the track); a point wanted.
+- Pieces used from sp_system_extra.geojson (undated abandonment in the KMZ): check none was gone by 1948.

@@ -4,6 +4,8 @@ every folder (California, Oregon, Nevada, Arizona, New Mexico, the Texas & New O
 Left out: structures, sidings and spurs, yards, Sanborn-map detail, the San Francisco 1900 detail and Port Los Angeles, narrow gauge, pieces named old route / abandoned,
 pieces whose description dates their abandonment before 1948 or their construction after 1948, and "abandoned" pieces without a date (except the Inter-California Mexicali -
 Algodones line, "abandoned route uncertain", which ran in 1948). The Promontory line is left out as in tools/sp_import.py.
+Second set (Brendan, 3 Dec 2026): pieces left out only for an undated abandonment, or for "yard" / "spur" in the name, go to sp_system_extra.geojson, which sp_lines.py
+adds at a small penalty (used where a timetable needs them: Wallis - Yoakum, Strang - Galveston, Englewood - Houston, Tucson - Vail, the Los Altos line).
 Usage: python3 tools/sp_system_import.py <Southern_Pacific.kmz>"""
 import json, os, re, sys, zipfile
 import xml.etree.ElementTree as ET
@@ -20,14 +22,28 @@ def gone(nm, d):
     if m: return True
     return False
 z = zipfile.ZipFile(sys.argv[1]); root = ET.fromstring(z.read([n for n in z.namelist() if n.endswith('.kml')][0]))
-feats, dropped = [], []
+feats, dropped, extra = [], [], []
+YS = re.compile(r'yard|spur', re.I)
+def undated(nm, d):
+    """left out only for an undated "abandoned" (Brendan, 3 Dec 2026: most were abandoned after 1948 and are on file for 1948 lines)"""
+    if any(int(m.group(2)) < 1948 for m in re.finditer(r'(aband\w*|dismantl\w*|removed|rerouted)[^;]*?(1[89]\d\d)', d, re.I)): return False
+    if re.search(r'constr\w*\s*(?:by\s*)?(19[5-9]\d)', d) or re.match(r'(19[5-9]\d)\s*constr', nm): return False
+    return True
 def walk(e, path):
     for c in e:
         if c.tag in (K + 'Folder', K + 'Document'): walk(c, path + [c.findtext(K + 'name') or ''])
         elif c.tag == K + 'Placemark':
             p = '/'.join(path[1:]); nm = (c.findtext(K + 'name') or '').strip(); d = re.sub(r'\s+', ' ', (c.findtext(K + 'description') or '').strip())
             if 'Promontory UT-Union Jct' in d or 'Union Jct-Ogden' in d or 'Sacramento-Promontory' in d: continue
-            if SKIP.search(p + ' ' + nm + ' ' + d) or re.search(r'abandoned|old line|old route|old alignment', nm, re.I) or gone(nm, d): dropped.append(nm); continue
+            if SKIP.search(p + ' ' + nm + ' ' + d) or re.search(r'abandoned|old line|old route|old alignment', nm, re.I) or gone(nm, d):
+                dropped.append(nm)
+                rest = SKIP.pattern.replace('yard|', '').replace('|spur|', '|').replace('spur|', '')
+                if not re.search(rest, p + ' ' + nm + ' ' + d) and not re.search(r'old line|old route|old alignment', nm, re.I) and undated(nm, d):
+                    for ls in c.iter(K + 'LineString'):
+                        pts = [tuple(map(float, x.split(',')[:2])) for x in ls.findtext(K + 'coordinates').split()]
+                        if len(pts) > 1: extra.append(dict(type='Feature', properties=dict(own='sp', name=nm[:120], note=d[:200], folder=p, src='Mississippi Rails, Southern_Pacific.kmz'),
+                                                           geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in pts])))
+                continue
             for ls in c.iter(K + 'LineString'):
                 pts = [tuple(map(float, x.split(',')[:2])) for x in ls.findtext(K + 'coordinates').split()]
                 if len(pts) > 1:
@@ -35,4 +51,5 @@ def walk(e, path):
                                       geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in pts])))
 walk(root, [])
 json.dump(dict(type='FeatureCollection', features=feats), open(os.path.join(HERE, 'traces', 'sp', 'sp_system.geojson'), 'w'))
-print(len(feats), 'pieces;', len(dropped), 'left out')
+json.dump(dict(type='FeatureCollection', features=extra), open(os.path.join(HERE, 'traces', 'sp', 'sp_system_extra.geojson'), 'w'))
+print(len(feats), 'pieces;', len(dropped), 'left out, of which', len(extra), 'in sp_system_extra.geojson (undated abandonment, yards and spurs: used at a small penalty)')
