@@ -16,6 +16,7 @@ ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform
 ab_lines._T, ab_lines._I = _T, _I
 ab_lines.RAILS['upmw'] = dict(kind='u', label='Union Pacific', own='up', agency='UP', color='C9A227', pfx='UP')
 ab_lines.RAILS['spmw'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='2C2D31', pfx='SP')     # Black Widow charcoal (Brendan, 2 Dec 2026)
+ab_lines.RAILS['spme'] = dict(ab_lines.RAILS['spmw'])      # the eastbound SP line: its own track (paired track, Donner) and its own stations on the WP track
 ab_lines.TZ_SHIFT['D'] = -3600      # California Daylight Saving time, as the SP prints it from Sparks west (Table 15): shown in Pacific Standard time
 STATES = {'Ill.': 'IL', 'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',
           'Nev.': 'NV', 'Calif.': 'CA', 'Ore.': 'OR', 'Wash.': 'WA', 'Ariz.': 'AZ'}
@@ -65,12 +66,44 @@ def _graph():
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
+# The Southern Pacific lines (Table 15), one graph each way (Brendan, 2 Dec 2026). Roseville - Lucin: NTAD (tools/sp_ntad_import.py), with directional running: Weso - Alazon
+# westbound on the former SP, eastbound on the former Western Pacific; over Donner eastbound on the 1925 line, westbound through Summit Tunnel No. 1 (Brendan's trace).
+# Elsewhere Mississippi Rails' line, but across Great Salt Lake the Lucin Cutoff trestle (Brendan's trace) in place of the later causeway the KMZ follows.
+NTAD_W, NTAD_E = -121.2726, -113.8222   # the Mississippi Rails line is left out between these longitudes (NTAD has it: from its west end at Roseville to its east end near Lucin)
+CAUSEWAY = (-112.7617, -112.5229)        # the Mississippi Rails points between the ends of Brendan's trestle trace
+def _sp_graph(d):
+    def feed(add):
+        T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
+        for f in T('sp', 'sp_overland.geojson'):
+            run = []
+            for p in f['geometry']['coordinates'] + [None]:
+                if p is not None and not (NTAD_W < p[0] < NTAD_E) and not (CAUSEWAY[0] < p[0] < CAUSEWAY[1] and 41.1 < p[1] < 41.3): run.append(p); continue
+                if len(run) > 1: add(ab_lines._xy(run), 1.0, 'b', 'sp')
+                run = []
+        for fn in ('benicia_bridge.geojson', 'lucin_trestle.geojson'):
+            for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
+        for f in T('sp', 'sp_ntad.geojson'):
+            if f['properties']['dir'] in ('b', d): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
+        if d == 'w':
+            for f in T('sp', 'summit_tunnel_1.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
+        for f in T('sp', 'sp_links.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est' if f['properties'].get('est') else 'sp')
+        for f in T('up', 'up_links.geojson'):        # Ogden
+            if not f['properties'].get('est'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        for f in T('up', 'up_mw.geojson'):           # the UP at Ogden, to Union Station
+            c = f['geometry']['coordinates']
+            if any(-112.1 < x < -111.9 and 41.15 < y < 41.3 for x, y in c): add(ab_lines._xy(c), 1.0, 'b', 'up')
+    return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
+ab_lines.EXT_GRAPH['sk:spw'] = _sp_graph('w')
+ab_lines.EXT_GRAPH['sk:spe'] = _sp_graph('e')
 # ---------------------------------------------------------------- places
 dmsx = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passenger Terminal (Brendan, 2 Dec 2026)'),
         ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
         ('salt lake city', 'UT'): (-dmsx(111, 54, 12.84), dmsx(40, 46, 9.73), 'Salt Lake City, Union Pacific station (Brendan, 2 Dec 2026: 40 46 9.73 N, 111 54 12.84 W)'),
         ('wells', 'NV'): (-dmsx(114, 57, 47.76), dmsx(41, 6, 43.72), 'Wells, the Southern Pacific depot (Brendan, 2 Dec 2026: 41 6 43.72 N, 114 57 47.76 W; the Central Pacific trace there is off, Brendan to correct)', 2500),
+        ('golconda', 'NV'): (-117.4925, 40.957, 'Golconda (the town; the U.S. Cities point is 13 km east)', 1500),
+        ('norden', 'CA'): (-120.3577, 39.3173, 'Norden, at the summit where the 1925 line (eastbound) leaves the line through Summit Tunnel No. 1 (westbound) (Claude: the U.S. Cities point is 4 km west)', 300),
+        ('alazon', 'NV'): (-115.0284896, 41.1335577, 'Alazon, the east end of the paired track, where the eastbound (former WP) track joins (NTAD)', 300),
         ('davis', 'CA'): (-121.737733, 38.543093, 'Davis, Southern Pacific station on the main line beside the depot at 2nd and H Streets, by the Woodland branch junction (Brendan, 2 Dec 2026; the depot is the Amtrak station today)'),
         ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
@@ -93,7 +126,7 @@ ALIAS = {('coalmont', 'WY'): ('coalmont', 'CO'), ('w yellowstone', 'MT'): ('west
 USALIAS = {('malad', 'ID'): ('malad city', 'ID'), ('brigham', 'UT'): ('brigham city', 'UT'),
            ('w yellowstone', 'MT'): ('west yellowstone', 'MT')}
 BADANCH = {('burley', 'ID'), ('oakley', 'ID')}       # "Burley ID to Oakley ID" runs from Oakley: the pieces' names are out of order
-NOTOWN = {('milliken', 'CO'), ('lemoyne', 'NE')}   # the town's point is off the 1948 line (Lemoyne: the line moved for Lake McConaughy): by mileage
+NOTOWN = {('milliken', 'CO'), ('lemoyne', 'NE'), ('deeth', 'NV')}   # the town's point is off the 1948 line (Lemoyne: the line moved for Lake McConaughy): by mileage
 FAR = {('st joseph', 'MO')}                          # St. Joseph, Mo.: no UP track across the river in the KMZ (it ends at Elwood, Kan.): a straight estimate to the town
 ANCH = {}
 _ST2 = '|'.join(sorted(set(STATES.values())))
@@ -148,10 +181,17 @@ def gid(name):
     if (c, st) == ('council bluffs', 'IA'): return 'CNW_COUNCIL_BLUFFS_IA'       # the C&NW station (the Milwaukee's is MILW_COUNCIL_BLUFFS_IA)
     if (c, st) in SP_ST: return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
-def place(name):
+PAIRED = {'deeth', 'halleck', 'elko', 'palisade', 'beowawe', 'battle mountain', 'golconda'}   # Weso - Alazon: eastbound trains on the WP track stop at the WP depot (Carlin: one track through the town in NTAD, the SP depot both ways)
+def place(name, gk='sk:upmw', east=False):
     n, st = split(name); c = canon(n)
+    if east and st == 'NV' and c in PAIRED:          # the WP depot: the eastbound (WP) track nearest the SP station (the westbound line, built first)
+        t = _map().get('SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st)
+        if t:
+            G, nodes, tree = ab_lines.graph(gk); d, i = tree.query(ab_lines.fwd(*t))
+            if d <= 10000: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'hand', 200)
+        return None
     if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3] if len(h) > 3 else 700)
-    m = _map().get(gid(name))
+    m = _map().get(ab_lines.EXT_GID.get(('spmw', name)) if gk in ('sk:spw', 'sk:spe') else gid(name))    # the eastbound SP line: the westbound line's stations
     if m: return (m[0], m[1], 'map', 300)
     a = None if (c, st) in BADANCH else (_anchors().get((c, st)) or _anchors().get((c, '')))
     if a: return (a[0], a[1], 'piece end', 1500)
@@ -159,17 +199,19 @@ def place(name):
     t = _us().get(USALIAS.get((c, st), (c, st)))
     if t and (c, st) in FAR: return (t[0], t[1], 'town', 5000)
     if t:
-        G, nodes, tree = ab_lines.graph('sk:upmw'); d, i = tree.query(ab_lines.fwd(*t))
+        G, nodes, tree = ab_lines.graph(gk); d, i = tree.query(ab_lines.fwd(*t))
         if d <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
     return None
 ab_lines.EXT_PLACE['upmw'] = place
-ab_lines.EXT_PLACE['spmw'] = place
+ab_lines.EXT_PLACE['spmw'] = lambda n: place(n, 'sk:spw')
+ab_lines.EXT_PLACE['spme'] = lambda n: place(n, 'sk:spe', True)
 _G0 = ab_lines.EXT_GID.get
 class _G(dict):
     def get(self, k, d=None):
-        if k[0] == 'spmw':
+        if k[0] in ('spmw', 'spme'):
             n, st = split(k[1]); c = canon(n)
-            if (c, st) in HAND and (c, st) != ('wells', 'NV') and (c, st) != ('oakland pier', 'CA'): return gid(k[1])      # Ogden Union Station
+            if k[0] == 'spme' and st == 'NV' and c in PAIRED: return 'WP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st     # the Western Pacific depot
+            if (c, st) == ('ogden', 'UT'): return gid(k[1])      # Ogden Union Station
             return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
         return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)
 ab_lines.EXT_GID = _G()

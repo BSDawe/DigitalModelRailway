@@ -3854,3 +3854,14 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Promontory - Union Jct. - Ogden pieces and cuts the Sacramento - Promontory placemark east of Lucin. The SP trains keep the Lucin Cutoff (775.7 mi traced, 782 printed).
 - Filed (not used yet): Brendan's NTAD export of the Overland Route and the Bayshore Cutoff (private repo traces/msrails/SP_Exports_NTAD.geojson; includes ex-WP paired track),
   and his Summit Tunnel No. 1 line (traces/sp/summit_tunnel_1.geojson; private TunnelNo1.gpkg), for the directional running.
+
+## Version 303 (2 Dec 2026)
+
+- Southern Pacific directional running (Brendan, 2 Dec 2026). The SP Table 15 lines now have their own track each way (up_lines.py: graphs sk:spw and sk:spe; the
+  eastbound line is rail spme). Roseville - Lucin is NTAD (tools/sp_ntad_import.py -> traces/sp/sp_ntad.geojson, from Brendan's export) in place of Mississippi Rails' 1869
+  Central Pacific line. Weso - Alazon (paired track since the 1920s): westbound on the former SP (NTAD ELKO / SHAFTER TRACK 1), eastbound on the former Western Pacific
+  (TRACK 2), drawn in WP orange (#EE7F2D; dark #FFA25C; new owner 'wp'). Over Donner: eastbound on the 1925 line (NTAD), westbound through Summit Tunnel No. 1 (Brendan's
+  trace). Eastbound trains stop at the WP depots (ids WP_..._NV; Golconda, Battle Mountain, Beowawe, Palisade, Elko, Halleck, Deeth): the WP track nearest the SP station.
+  Across Great Salt Lake: Brendan's 1904 Lucin Cutoff trestle trace in place of the 1959 causeway. Reno: a dashed 1.5 km estimate over a gap in the NTAD export
+  (traces/sp/sp_links.geojson). Station points: Golconda (the U.S. Cities point is 13 km off), Norden (at the summit junction), Alazon (east end of the paired track)
+  by hand; Deeth by mileage. SP station ids at hand-placed points are SP_ ids now (Davis, Golconda, Norden). Westbound 777.6 mi traced, eastbound 772.3, printed 782.

@@ -1,0 +1,23 @@
+"""Southern Pacific Overland Route, Roseville - Lucin, from NTAD (Brendan's export, 2 Dec 2026; private repo traces/msrails/SP_Exports_NTAD.geojson; NTAD is U.S. public
+domain) -> traces/sp/sp_ntad.geojson, read by up_lines.py for the SP lines (Table 15). Each piece carries dir: 'w' (westbound only), 'e' (eastbound only) or 'b' (both), and own.
+Directional running (Brendan, 2 Dec 2026): Weso - Alazon on paired track, westbound on the former SP (NTAD ELKO / SHAFTER TRACK 1), eastbound on the former Western Pacific
+(TRACK 2: matched to the Western Pacific KML, 155 mi on it, none on the SP), own 'wp'. Over Donner, eastbound on the newer (1925) line, the NTAD main between Soda Springs and
+the east end of the Summit Tunnel No. 1 line (FRAARCIDs 328707, 337941, 344850); westbound on the older line through Summit Tunnel No. 1 (Brendan's trace,
+traces/sp/summit_tunnel_1.geojson). Left out: the WP through Winnemucca, west of the Weso crossover. Kept: main-line pieces (NET M) of the Roseville, Nevada, Elko, Shafter, Lakeside and Winnemucca subdivisions.
+Usage: python3 tools/sp_ntad_import.py <SP_Exports_NTAD.geojson>"""
+import json, os, sys
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SUBS = {'ROSEVILLE', 'NEVADA', 'ELKO', 'SHAFTER', 'LAKESIDE', 'WINNEMUCCA', 'ELKO TRACK 1', 'ELKO TRACK 2', 'SHAFTER TRACK 1', 'SHAFTER TRACK 2'}
+DONNER_NEW = {328707, 337941, 344850}
+WP_WINNEMUCCA = {326715, 332943, 335317, 335173, 340841}     # the WP west of the Weso crossover (ELKO 342476), through Winnemucca: SP trains used the SP depot there
+out = []
+for f in json.load(open(sys.argv[1]))['features']:
+    p = f['properties']
+    if p['NET'] != 'M' or p['SUBDIV'] not in SUBS or p['FRAARCID'] in WP_WINNEMUCCA: continue
+    sub = p['SUBDIV']
+    d, own = ('e', 'wp') if sub.endswith('TRACK 2') else ('w', 'sp') if sub.endswith('TRACK 1') else ('e', 'sp') if p['FRAARCID'] in DONNER_NEW else ('b', 'sp')
+    for l in f['geometry']['coordinates']:
+        out.append(dict(type='Feature', properties=dict(dir=d, own=own, sub=sub, arc=p['FRAARCID'], src='NTAD (U.S. DOT), North American Rail Network Lines'),
+                        geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in l])))
+json.dump(dict(type='FeatureCollection', features=out), open(os.path.join(HERE, 'traces', 'sp', 'sp_ntad.geojson'), 'w'))
+print(len(out), 'pieces')

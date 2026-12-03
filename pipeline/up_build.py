@@ -42,7 +42,7 @@ def spec(stem):
     return dict(key=key, rail='upmw', graph='sk:upmw', legs=legs, dirs=['to ' + sh(b), 'to ' + sh(a)], short=short, label=o.get('label'),
                 long=o.get('long', f'{sh(a)} – {sh(b)}'), src=o.get('src') or f"{short} ({SRC})", cols=o.get('cols'), shift=-7200, tzrows=True, tznote=TZ, names=names, notes={},
                 via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), drop=o.get('drop'), ends=True, realends=True)
-SP_SPECS = [dict(key='spmw15' + x, rail='spmw', graph='sk:upmw', legs=[dict(csv=f'timetables_sp/sp_t015{x}.csv')], dirs=d, short='SP Table 15',
+SP_SPECS = [dict(key='spmw15' + x, rail='spmw' if x == 'a' else 'spme', graph='sk:spw' if x == 'a' else 'sk:spe', legs=[dict(csv=f'timetables_sp/sp_t015{x}.csv')], dirs=d, short='SP Table 15',
                  long=lg, src='SP Table 15 (Official Guide, May 1948; March 1948)', cols=None, shift=-3600, tzrows=True,
                  tznote=' Shown in Pacific Standard time: the Guide prints Mountain time at Ogden, Pacific Standard time to Fernley and California Daylight Saving time from Sparks west (an hour later).',
                  names={t['col']: t['name'] for t in ab_table.load(os.path.join(HERE, f'timetables_sp/sp_t015{x}.csv'))['trains'] if t.get('name')}, notes={},

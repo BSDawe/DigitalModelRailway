@@ -1026,7 +1026,7 @@
         "timetables_up/up_t002x_cnw.csv",
         "traces/up/slc_approach.geojson",
         "timetables_sp/sp_t015a.csv",
-        "timetables_sp/sp_t015b.csv"
+        "timetables_sp/sp_t015b.csv", "traces/sp/sp_ntad.geojson", "traces/sp/sp_links.geojson", "traces/sp/summit_tunnel_1.geojson", "traces/sp/lucin_trestle.geojson"
       ]
     }
   ]

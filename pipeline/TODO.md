@@ -2,25 +2,22 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 2 December 2026 (Version 302).
+Last updated 2 December 2026 (Version 303).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] SP directional running (V303): the eastbound stops at WP depots (Golconda, Battle Mountain, Beowawe, Palisade, Elko, Halleck, Deeth) are the nearest point of the WP
+  track to the SP station, not the depots themselves. Battle Mountain (WP) comes out 7.6 km NE of the SP station: is that where the WP station was? Carlin is the SP depot
+  both ways (one track through the town in NTAD). Reno: a 1.5 km gap in the NTAD export east of the depot is a dashed straight estimate. His WP depot points welcome.
 - [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
-- [ ] Directional running: material in hand (V302): Brendan's NTAD export (Overland Route Roseville - Lucin incl. the paired ELKO / SHAFTER TRACK 1 and 2, and the Bayshore Cutoff), his Summit Tunnel No. 1 trace (eastbound over Donner); the Western Pacific trace (received 2 Dec 2026, private repo traces/msrails/Western_Pacific_Tracks.kml): matched against NTAD, ELKO / SHAFTER TRACK 2 is ex-WP throughout (155 mi on the WP trace, none on the SP), TRACK 1 the ex-SP. Lucin Cutoff: Mississippi Rails has the 1959 causeway, not the trestle; Brendan's 1904 trestle trace in traces/sp/lucin_trestle.geojson. Mississippi Rails' CP trace Roseville - Lucin is the 1869 line: replace with NTAD (keep the 1904 Lucin Cutoff trestle in Utah; NTAD has the 1959 fill).
-- [ ] Directional running (Brendan, 2 Dec 2026, for a future rebuild): SP and WP paired track in the Nevada desert, Weso (near Winnemucca) - Alazon (near Wells): eastbound
-  trains on the former Western Pacific track, westbound on the Southern Pacific (source he cited: https://www.amtraktrains.com/threads/are-there-eastbound-tracks-and-westbound-tracks-on-the-north-empire-builder-route-for-example.79229/).
-  In force since the 1920s, so in 1948 (Brendan, 2 Dec 2026). Build it with the revised SP track and the WP track, together with the
-  Harriman second line in the Sierra (eastbound trains). Needs: per-direction routing on one line (the 'L' Loop precedent: two lines, one per direction, shared track drawn once).
 - [ ] Southern Pacific Overland Route: BUILT Ogden - Oakland Pier from SP Table 15 (V298). Still to do: the Oakland Pier - San Francisco (Market Street) ferry, a FERRY BOAT
   (passengers only, not a train ferry; Brendan, 2 Dec 2026), to the Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W), times in the trip notes (e.g. lve. Oakland Pier 7.30 p.m.,
-  San Francisco 7.50 p.m.); the Harriman second line in the Sierra (eastbound trains); station points (most by printed mileage on the Mississippi Rails Central Pacific trace,
-  which Brendan will correct); Truckee - Lake Tahoe is a Pacific Greyhound bus (not drawn).
+  San Francisco 7.50 p.m.); station points (many by printed mileage; Roseville - Lucin now on NTAD, V303); Truckee - Lake Tahoe is a Pacific Greyhound bus (not drawn).
 - [ ] UP stations for Brendan to check (V291; Salt Lake City, Butte and Wells answered in V297): St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
@@ -363,6 +360,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 303 (2 Dec 2026)
+- SP directional running (Brendan): Weso - Alazon eastbound on the former WP (orange), westbound on the SP; over Donner eastbound on the 1925 line, westbound through
+  Summit Tunnel No. 1; eastbound stops at WP depots; Roseville - Lucin on NTAD; the Lucin Cutoff trestle in place of the causeway.
+
 ### Done in Version 302 (2 Dec 2026)
 - UP trains north of Ogden on the UP line (Brendan).
 
