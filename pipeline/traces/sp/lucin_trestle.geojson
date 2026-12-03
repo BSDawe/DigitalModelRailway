@@ -1,0 +1,26 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"name": "Lucin Cutoff trestle across the Great Salt Lake (1904; in use in 1948, the fill causeway is 1959) (Brendan, 2 Dec 2026)",
+"own": "sp",
+"src": "Brendan's trace"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-112.7617508,
+41.2208708
+],
+[
+-112.5228761,
+41.2164725
+]
+]
+}
+}
+]
+}
