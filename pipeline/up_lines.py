@@ -72,7 +72,7 @@ ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
 NTAD_W, NTAD_E = -121.2726, -113.8222   # the Mississippi Rails line is left out between these longitudes (NTAD has it: from its west end at Roseville to its east end near Lucin)
 CAUSEWAY = (-112.7617, -112.5229)
 SAC_CUT = (-121.5049340, -121.4914470, 38.57, 38.60)     # Mississippi Rails points replaced by Brendan's Sacramento station track (traces/sp/sp_sacramento.geojson)
-PIER_W = -122.3205567                                    # ... and west of here at Oakland Pier by his pier track (traces/sp/oakland_pier.geojson)
+PIER_W = -122.3103                                       # ... and west of here at Oakland Pier by his north and pier tracks (oakland_pier_north, oakland_pier_link, oakland_pier)
 def _mr_cut(run):
     """a Mississippi Rails run with the stretches Brendan's Sacramento and Oakland Pier tracks replace cut out, ended exactly at their ends"""
     out = [run]
@@ -89,7 +89,7 @@ def _sp_graph(d):
                 if len(run) > 1:
                     for r in _mr_cut(run): add(ab_lines._xy(r), 1.0, 'b', 'sp')
                 run = []
-        for fn in ('benicia_bridge.geojson', 'lucin_trestle.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_north.geojson'):
+        for fn in ('benicia_bridge.geojson', 'lucin_trestle.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_north.geojson', 'oakland_pier_link.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', d): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
@@ -278,7 +278,8 @@ def _wp_graph(d):
             if p['dir'] in ('b', d) and all(PAIR_W - 0.0002 <= x <= PAIR_E + 0.008 for x, y in c): add(ab_lines._xy(c), 1.0, 'n', p['own'] if p['own'] != 'wp' else None)
         for fn in (('wp_carlin.geojson', 'wp_elko.geojson') if d == 'e' else ('sp_elko.geojson',)):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', None if d == 'e' else 'sp')
-        for f in T('sp', 'oakland_pier.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
+        for fn in ('oakland_pier.geojson', 'oakland_pier_link.geojson'):
+            for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('wp', 'wp_oakland_pier_connection.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', None)
         for f in T('wp', 'wp_links.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est' if f['properties'].get('est') else None)
         x0, x1, y0, y1 = OAK_BOX

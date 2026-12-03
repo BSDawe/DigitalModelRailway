@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 306).
+Last updated 3 December 2026 (Version 307).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -15,8 +15,6 @@ Last updated 3 December 2026 (Version 306).
   No. 40's "b" flag stops (Hayward, Pleasanton, Livermore) and the Portola - Reno branch (freight only) not entered.
 - [ ] Oakland (Brendan, 3 Dec 2026), for later builds: Oakland Pier becomes a joint rail - ferry station when the SP ferry to San Francisco comes in. SP Oakland station
   (First and Broadway? no service on the map yet): 37 47 42.59 N, 122 16 34.10 W. AT&SF Oakland station: 37 49 48.96 N, 122 16 48.94 W (may have been shared with the Key System).
-- [ ] Oakland Pier from the north (Brendan, 3 Dec 2026): his trace (traces/sp/oakland_pier_north.geojson) is in the SP track, but the Table 15 trains stop at Oakland (16th Street),
-  so they still run 16th Street - the mole - the pier. Is the 16th Street point right, or did the trains reach the pier some other way after calling there?
 - [ ] SP directional running (V303, V304): the eastbound stops at WP depots (Golconda, Battle Mountain, Beowawe, Palisade, Carlin, Elko, Halleck, Deeth) are the nearest point of
   the WP track to the SP station, not the depots themselves. Battle Mountain (WP) comes out 7.6 km NE of the SP station: is that where the WP station was? His WP depot points welcome.
 - [ ] Harriman line in the Sierra (Brendan, 2 Dec 2026, future, unimportant now): the 1920s second-track relocations other than the Summit Tunnel No. 1 line are missing; eastbound
@@ -369,6 +367,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 307 (3 Dec 2026)
+- Oakland Pier: SP trains run smoothly 16th Street - north track - pier (the dogleg onto the Mississippi Rails track gone).
+
 ### Done in Version 306 (3 Dec 2026)
 - Sacramento SP and WP stations and the SP station track; Oakland Pier station and pier track; the WP Oakland station and the WP - Oakland Pier connecting track (Brendan); Oakland Pier grouped with Oakland's stations.
 

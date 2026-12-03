@@ -3898,3 +3898,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   V305's dashed estimate; his SP access to the pier from the north (traces/sp/oakland_pier_north.geojson) added to the SP track (not used by the Table 15 trains, which stop at
   16th Street: question in TODO.md). Oakland Pier named with Oakland's stations (city Oakland zoomed out).
 - Logged for later: SP Oakland station and AT&SF Oakland station points; Oakland Pier to be a joint rail - ferry station.
+
+## Version 307 (3 Dec 2026)
+
+- Oakland Pier (Brendan: trains should run smoothly from 16th Street): the SP trains already took his north access track after 16th Street, but stepped 25 m across onto the
+  Mississippi Rails track at its end. A straight piece now carries the north track on to the start of his pier track (traces/sp/oakland_pier_link.geojson, beside the Mississippi
+  Rails track, which is cut out west of -122.3103). The WP trains join it at its east end from the mole line.
