@@ -10,7 +10,7 @@ Last updated 3 December 2026 (Version 307).
 
 ## Waiting for Brendan
 - [ ] Liveries (Brendan, 3 Dec 2026): the Pacific Electric keeps its red (SP-owned, but famous for its colours); leave it for now.
-- [ ] Southern Pacific of Mexico track (Brendan, 3 Dec 2026; source to cite: MexList, by Lowell G. McManus): KMZ in the private repo, traces/spm/FC_Sud-Pacifico_de_Mexico_20260802.kmz (356 placemarks: existing and
+- [ ] Southern Pacific of Mexico track (Brendan, 3 Dec 2026; geometry to cite: MexList, by Lowell G. McManus, https://www.mexlist.com/maps.htm): KMZ in the private repo, traces/spm/FC_Sud-Pacifico_de_Mexico_20260802.kmz (356 placemarks: existing and
   abandoned lines with construction / abandonment histories, incl. FC de Sonora, FC Cananea Rio Yaqui y Pacifico). For the spm_t* timetables (page 896); not built.
 - [ ] SP Sunset and Golden State Routes (Brendan, 3 Dec 2026): Official Guide pages 866 - 869 TRANSCRIBED, NOT BUILT (track to follow from Brendan). Files (timetables_sp/):
   sp_t007a (Table 7 westbound New Orleans - San Antonio - El Paso), sp_t008a (Table 8 Golden State westbound, SP part Tucumcari - El Paso; Rock Island rows in its head),
