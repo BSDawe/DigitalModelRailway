@@ -19,6 +19,8 @@ Last updated 3 December 2026 (Version 307).
   eastbound), sp_t010a (Table 10 eastbound El Paso - New Orleans), sp_t011a (Table 11 El Paso - Tucumcari; Rock Island rows in its head). Scans: private repo scans/og1948_sp/sp_p866 - 869.
   Tables 12 and 16 do not exist; 13 and 14 are condensed Overland tables (not needed; Brendan). California times are California Daylight Saving time (Brendan: SP prints so).
   New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central.
+  Houston (Brendan, 3 Dec 2026): Grand Central Station is the SP's own station, 29 45 57.67 N, 95 21 54.74 W (gid SP_..., owner SP). For later: Houston Union Station,
+  29 45 24.45 N, 95 21 24.15 W, used by the Santa Fe, Burlington, Missouri Pacific and Rock Island (not by the SP).
   Tracks received 3 Dec 2026: the NOPB KML (private repo traces/msrails/New_Orleans_Public_Belt_RR.kml) and Brendan's IC approach (traces/sp/new_orleans_ic_approach.geojson);
   New Orleans Union Station (1948) is at the approach's east end (-90.0775867, 29.9458122).
   Not entered: buses (Galveston, Bisbee, Monterey / Santa Cruz), the Eagle Pass branch (no times), No. 30 (via Cuero), the Oakland Lark section; signs as listed in each file's head.
