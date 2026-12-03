@@ -3874,3 +3874,17 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Elko (consolidated after 1948, Brendan): NTAD's tracks through the town cut out; westbound on Brendan's SP trace (traces/sp/sp_elko.geojson), eastbound on Mississippi Rails'
   "WP Elko original line" (traces/sp/wp_elko.geojson, from the private Western_Pacific_Tracks.kml).
 - To do (Brendan, future): the rest of the Harriman line in the Sierra beyond Summit Tunnel No. 1.
+
+## Version 305 (2 Dec 2026)
+
+- The Western Pacific (Brendan, 2 Dec 2026; Official Guide, May 1948, table of July 6, 1947; timetables_wp/): Nos. 39 / 40 Exposition Flyer, Oakland Pier - Salt Lake City, Nos. 1 / 2
+  Feather River Express, Oakland Pier - Portola, and the Loyalton Branch (Mon., Wed., Fri.). Built in up_build (keys wpmwe, wpmww, wpmwloy; rails wpme / wpmw; kind WP, badge "WP",
+  WP orange). The trains start and end at the SP's Oakland Pier (Brendan: in 1948 the WP used it, with the SP ferry; San Francisco times in the notes), joined to the WP main line
+  in West Oakland over the SP mole line and a 283 m dashed estimate (traces/wp/wp_links.geojson).
+- Track: tools/wp_import.py -> traces/wp/wp_main.geojson from Mississippi Rails' Western_Pacific_Tracks.kml: the 1948 main line (the Feather River line abandoned for the
+  Oroville dam in 1963, the original line at Tunnel 15, the 1923 reroute near Salt Lake City; not the later relocations), and the Loyalton Branch. Weso - Alazon on the
+  paired track as the SP lines: eastbound on the former WP (NTAD TRACK 2, Carlin and Elko traces), westbound on the SP, where the Guide prints SP station names for the
+  westbound trains (Comus, Valmy, Battle Mountain, Argenta, Shoshone; Elko at the SP depot).
+- Stations: ids WP_...; Oakland (3rd & Washington) and Salt Lake City (Rio Grande depot) at Claude's approximate points; the rest by town points or printed mileage.
+  921.6 mi traced eastbound, 926.5 westbound, 924 printed.
+- Colour guide rerun (tools/legend.py): Western Pacific listed.

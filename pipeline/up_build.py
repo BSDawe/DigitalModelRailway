@@ -48,8 +48,20 @@ SP_SPECS = [dict(key='spmw15' + x, rail='spmw' if x == 'a' else 'spme', graph='s
                  names={t['col']: t['name'] for t in ab_table.load(os.path.join(HERE, f'timetables_sp/sp_t015{x}.csv'))['trains'] if t.get('name')}, notes={},
                  via=(), noplace=(), force=(), drop=None, ends=True, realends=True, tidpfx='UP')   # 'UP' trip ids: one train with the UP pieces at Ogden
             for x, d, lg in (('a', ['to Oakland Pier', 'to Ogden'], 'Ogden – Reno – Sacramento – Oakland Pier'), ('b', ['to Ogden', 'to Oakland Pier'], 'Oakland Pier – Sacramento – Reno – Ogden'))]
+WPTZ = ' Shown in Pacific time, as printed (Salt Lake City in Mountain time, an hour later).'
+WP_SRC = 'WP (Official Guide, May 1948; table of July 6, 1947)'
+_wpn = lambda f: {t['col']: t['name'] for t in ab_table.load(os.path.join(HERE, f))['trains'] if t.get('name')}
+WP_SPECS = [dict(key='wpmwe', rail='wpme', graph='sk:wpe', legs=[dict(csv='timetables_wp/wp_east.csv', a='Oakland Pier, Calif.')], dirs=['to Salt Lake City', 'to Oakland Pier'],
+                 short='WP', long='Oakland Pier – Sacramento – Portola – Winnemucca – Salt Lake City', src=WP_SRC, cols=None, shift=-3600, tzrows=True, tznote=WPTZ,
+                 names=_wpn('timetables_wp/wp_east.csv'), notes={}, via=(), noplace=(), force=(), drop=None, ends=True, realends=True, tidpfx='WP'),
+            dict(key='wpmww', rail='wpmw', graph='sk:wpw', legs=[dict(csv='timetables_wp/wp_west.csv', b='Oakland Pier, Calif.')], dirs=['to Oakland Pier', 'to Salt Lake City'],
+                 short='WP', long='Salt Lake City – Winnemucca – Portola – Sacramento – Oakland Pier', src=WP_SRC, cols=None, shift=-3600, tzrows=True, tznote=WPTZ,
+                 names=_wpn('timetables_wp/wp_west.csv'), notes={}, via=(), noplace=(), force=(), drop=None, ends=True, realends=True, tidpfx='WP'),
+            dict(key='wpmwloy', rail='wpmw', graph='sk:wpw', legs=[dict(csv='timetables_wp/wp_loyalton.csv')], dirs=['to Loyalton', 'to Portola'], short='WP Loyalton Branch',
+                 long='Portola – Loyalton', src=WP_SRC, cols=None, shift=-3600, tzrows=True, tznote=' Shown in Pacific time, as printed.', names={}, notes={}, via=(), noplace=(),
+                 force=(), drop=None, ends=True, realends=True, tidpfx='WP')]
 STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_up', 'up_*.csv')))
-SPECS = [spec(s) for s in FIRST] + SP_SPECS + [spec(s) for s in STEMS if s not in FIRST and s not in SKIP and s not in {j for v in JOIN.values() for j in v}]
+SPECS = [spec(s) for s in FIRST] + SP_SPECS + WP_SPECS + [spec(s) for s in STEMS if s not in FIRST and s not in SKIP and s not in {j for v in JOIN.values() for j in v}]
 if __name__ == '__main__':
     if os.environ.get('UP_DRY'):
         for s in SPECS:
@@ -59,11 +71,13 @@ if __name__ == '__main__':
     else:
         import json
         vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
-        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith(('upmw', 'spmw'))]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith(('upmw', 'spmw', 'wpmw'))]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
         import csv
         ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
         if not any(r[0] == 'SP' for r in rows):
             with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['SP', 'Southern Pacific Company', 'https://en.wikipedia.org/wiki/Southern_Pacific_Transportation_Company', 'America/Vancouver', 'en', ''])
+        if not any(r[0] == 'WP' for r in csv.reader(open(ap)) if r):
+            with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['WP', 'Western Pacific Railroad', 'https://en.wikipedia.org/wiki/Western_Pacific_Railroad', 'America/Vancouver', 'en', ''])
         todo = list(SPECS)
         while todo:
             left = []

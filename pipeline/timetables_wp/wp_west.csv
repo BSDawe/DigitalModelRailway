@@ -1,5 +1,5 @@
-# Western Pacific, San Francisco - Oakland - Sacramento - Portola - Winnemucca - Salt Lake City (Official Guide page; table dated July 6, 1947; Brendan's images, 2 Dec 2026;
-# private repo scans/og_wp/). Pacific time throughout, Salt Lake City Mountain time ("Fox (P.T.)", "Salt Lake City (M.T.)"). San Francisco - Oakland Pier is the ferry.
+# Western Pacific, San Francisco - Oakland - Sacramento - Portola - Winnemucca - Salt Lake City (Official Guide, May 1948; table of July 6, 1947 (Brendan: from the May 1948 Guide); Brendan's images, 2 Dec 2026;
+# private repo scans/og_wp/). Pacific time throughout, Salt Lake City Mountain time ("Fox (P.T.)", "Salt Lake City (M.T.)"). San Francisco - Oakland Pier is the SP ferry: in 1948 the WP trains used the SP's Oakland Pier (Brendan, 2 Dec 2026); built from Oakland Pier, the San Francisco times in the notes.
 # Signs: * daily; f flag; b (No. 40 at Hayward, Pleasanton, Livermore: stops on flag to receive revenue passengers for Salt Lake City or east; no time, not entered);
 # triangle (No. 40: will stop at any station east of Portola to pick up revenue passengers for Salt Lake City or beyond; stops arranged in advance); boxed note (No. 39: will
 # stop at any station to discharge revenue passengers from Salt Lake City or beyond upon advice to train conductor). Portola - Reno Junction - Reno (Hawley, Hindoo, Chilcoot):
@@ -8,8 +8,8 @@
 # (SP track) names Comus, Valmy, Battle Mountain, Argenta, Shoshone (same mileage rows). This file uses the westbound names.
 # Miles here are from Salt Lake City (928 less the printed miles from San Francisco).
 # Loyalton Branch: timetables_wp/wp_loyalton.csv.
-#train col=No39 num=39 dir=down days="daily" kind=passenger name="Exposition Flyer" note="Exposition Flyer, No. 39, Salt Lake City - San Francisco."
-#train col=No1 num=1 dir=down days="daily" kind=passenger name="Feather River Express" note="Feather River Express, No. 1, Portola - San Francisco."
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="Exposition Flyer" note="Exposition Flyer, No. 39, Salt Lake City - Oakland Pier (ferry to San Francisco, arr. 8.50 a.m.)."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Feather River Express" note="Feather River Express, No. 1, Portola - Oakland Pier (ferry to San Francisco, arr. 5.50 p.m.)."
 mile,station,principal,prov,tz,No39,No1
 0,"Salt Lake City, Utah",1,UT,M,lv 8.30a,
 7,"Fox, Utah",0,UT,P,,

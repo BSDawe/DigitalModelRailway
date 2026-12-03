@@ -236,3 +236,74 @@ def _trips_fixed(spec, *a, **k):
                 prev = st[f]
     return out
 ab_lines.trips_of = _trips_fixed
+# ---------------------------------------------------------------- the Western Pacific (Brendan, 2 Dec 2026)
+# Official Guide, May 1948 (table of July 6, 1947): San Francisco (ferry) - Oakland Pier (the SP's: WP trains used it in 1948, Brendan) - Sacramento - Portola - Winnemucca -
+# Salt Lake City, and the Loyalton Branch. Track: tools/wp_import.py (Mississippi Rails). Weso - Alazon (paired track): as the SP trains, eastbound on the former WP track
+# (NTAD TRACK 2, Brendan's Carlin trace, the WP Elko original line), westbound on the SP (NTAD TRACK 1, Brendan's Elko trace): the Guide prints SP station names for the
+# westbound trains there. Oakland: the SP's Mississippi Rails line from the WP to Oakland Pier.
+ab_lines.RAILS['wpmw'] = dict(kind='WP', label='Western Pacific', own='wp', agency='WP', color='EE7F2D', pfx='WP')
+ab_lines.RAILS['wpme'] = dict(ab_lines.RAILS['wpmw'])
+PAIR_W, PAIR_E = -117.6958307, -115.0284896     # the Weso crossover (NTAD 342476) and the east end of TRACK 2 at Alazon
+OAK_BOX = (-122.345, -122.265, 37.79, 37.83)
+def _clip(l, a, b):
+    runs, cur = [], []
+    for i, p in enumerate(l):
+        if i:
+            q = l[i - 1]
+            for x in (a, b):
+                if (q[0] - x) * (p[0] - x) < 0:
+                    t = (x - q[0]) / (p[0] - q[0]); m = [x, q[1] + t * (p[1] - q[1])]
+                    if a < q[0] < b: cur = [m]
+                    else: cur.append(m); runs.append(cur); cur = []
+        if not (a < p[0] < b): cur.append(p)
+    runs.append(cur)
+    return [r for r in runs if len(r) > 1]
+def _wp_graph(d):
+    def feed(add):
+        T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
+        for f in T('wp', 'wp_main.geojson'):
+            for r in _clip(f['geometry']['coordinates'], PAIR_W, PAIR_E): add(ab_lines._xy(r), 1.0, 'b', None)
+        for f in T('sp', 'sp_ntad.geojson'):              # the paired track, as the SP lines use it
+            c = f['geometry']['coordinates']; p = f['properties']
+            if p['dir'] in ('b', d) and all(PAIR_W - 0.0002 <= x <= PAIR_E + 0.008 for x, y in c): add(ab_lines._xy(c), 1.0, 'n', p['own'] if p['own'] != 'wp' else None)
+        for fn in (('wp_carlin.geojson', 'wp_elko.geojson') if d == 'e' else ('sp_elko.geojson',)):
+            for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', None if d == 'e' else 'sp')
+        for f in T('wp', 'wp_links.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est' if f['properties'].get('est') else None)
+        x0, x1, y0, y1 = OAK_BOX
+        for f in T('sp', 'sp_overland.geojson'):           # Oakland: the SP to Oakland Pier
+            run = []
+            for p in f['geometry']['coordinates'] + [None]:
+                if p is not None and x0 < p[0] < x1 and y0 < p[1] < y1: run.append(p); continue
+                if len(run) > 1: add(ab_lines._xy(run), 1.0, 'b', 'sp')
+                run = []
+    return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
+ab_lines.EXT_GRAPH['sk:wpw'] = _wp_graph('w')
+ab_lines.EXT_GRAPH['sk:wpe'] = _wp_graph('e')
+WP_HAND = {('oakland 3rd washington', 'CA'): (-122.2766, 37.7966, 'Oakland, WP station at 3rd and Washington Streets (Claude, approximate)', 600),
+           ('salt lake city', 'UT'): (-111.9048, 40.7618, 'Salt Lake City, the Rio Grande (D&RGW and WP) depot (Claude, approximate)', 1500)}
+WP_SP_WEST = {'comus', 'valmy', 'battle mountain', 'argenta', 'shoshone', 'golconda', 'beowawe', 'palisade', 'carlin', 'elko', 'halleck', 'deeth'}   # westbound on the SP: SP stations
+_wpk = lambda c: c.upper().replace(' ', '_')
+def _wpc(name):
+    n, st = split(name); return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', ' ', canon(n))).strip(), st
+def wp_gid(rail, name):
+    c, st = _wpc(name)
+    if (c, st) == ('oakland pier', 'CA'): return 'SP_OAKLAND_PIER_CA'
+    if c in ('weso', 'alazon') or (rail == 'wpmw' and c in WP_SP_WEST): return 'SP_' + _wpk(c) + '_' + st
+    return 'WP_' + _wpk(c) + '_' + st
+def wp_place(rail, name):
+    gk = 'sk:wpw' if rail == 'wpmw' else 'sk:wpe'; c, st = _wpc(name)
+    if (c, st) in WP_HAND: h = WP_HAND[(c, st)]; return (h[0], h[1], 'hand', h[3])
+    m = _map().get(wp_gid(rail, name))
+    if m: return (m[0], m[1], 'map', 300)
+    t = HAND[('wells', 'NV')][:2] if (c, st) == ('wells', 'NV') else _us().get((c, st))
+    if t:
+        G, nodes, tree = ab_lines.graph(gk); dd, i = tree.query(ab_lines.fwd(*t))
+        if dd <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
+    return None
+ab_lines.EXT_PLACE['wpmw'] = lambda n: wp_place('wpmw', n)
+ab_lines.EXT_PLACE['wpme'] = lambda n: wp_place('wpme', n)
+_G1 = ab_lines.EXT_GID.get
+class _GW(_G):
+    def get(self, k, d=None):
+        return wp_gid(k[0], k[1]) if k[0] in ('wpmw', 'wpme') else _G.get(self, k, d)
+ab_lines.EXT_GID = _GW()

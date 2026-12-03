@@ -1026,7 +1026,7 @@
         "timetables_up/up_t002x_cnw.csv",
         "traces/up/slc_approach.geojson",
         "timetables_sp/sp_t015a.csv",
-        "timetables_sp/sp_t015b.csv", "traces/sp/sp_ntad.geojson", "traces/sp/sp_links.geojson", "traces/sp/summit_tunnel_1.geojson", "traces/sp/lucin_trestle.geojson", "traces/sp/wp_carlin.geojson", "traces/sp/wp_elko.geojson", "traces/sp/sp_elko.geojson"
+        "timetables_sp/sp_t015b.csv", "traces/sp/sp_ntad.geojson", "traces/sp/sp_links.geojson", "traces/sp/summit_tunnel_1.geojson", "traces/sp/lucin_trestle.geojson", "traces/sp/wp_carlin.geojson", "traces/sp/wp_elko.geojson", "traces/sp/sp_elko.geojson", "traces/wp/wp_main.geojson", "traces/wp/wp_links.geojson", "timetables_wp/wp_east.csv", "timetables_wp/wp_west.csv", "timetables_wp/wp_loyalton.csv"
       ]
     }
   ]
