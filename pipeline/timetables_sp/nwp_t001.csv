@@ -2,7 +2,7 @@
 # scans/og1948_sp/nwp_*.png). Pacific Standard time. San Francisco - San Rafael by Pacific Greyhound bus (lve. San Francisco 7.10 p.m., arr. 8.45 a.m.): not entered; the NWP ran only
 # San Rafael - Eureka (note). Sleeper, chair car; "Redwood Empire" motor coach Eureka - Grants Pass to the Shasta Route (not entered). Hamilton Field and Penn Grove "f -": not entered.
 #train col=No4 num=4 dir=down days="daily" kind=passenger note="No. 4, San Rafael - Eureka (Northwestern Pacific); bus from San Francisco 7.10 p.m."
-#train col=No3 num=3 dir=down days="daily" kind=passenger note="No. 3, Eureka - San Rafael (Northwestern Pacific); bus to San Francisco, arr. 8.45 a.m."
+#train col=No3 num=3 dir=up days="daily" kind=passenger note="No. 3, Eureka - San Rafael (Northwestern Pacific); bus to San Francisco, arr. 8.45 a.m."
 mile,station,principal,prov,tz,No4,No3
 17,"San Rafael, Calif.",1,CA,P,lv *8.00p,ar 7.55a
 25,"Ignacio, Calif.",0,CA,P,f8.21p,f7.39a
