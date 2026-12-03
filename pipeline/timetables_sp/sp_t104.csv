@@ -1,0 +1,18 @@
+# Official Guide, May 1948, page 886 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p886_*.png). California Daylight Saving time.
+# Southern Pacific Table 104, Oakland Pier - Fruitvale - Newark - San Jose, the "Via Newark" trains (March, 1948): No. 250 (connects with No. 98 at San Jose), No. 74 Oakland Lark
+# (on with No. 76), No. 73 Oakland Lark (from No. 75), No. 255 (from No. 99). Replaces sp_t885c (the Lark without its Newark stations). The "Via Redwood City" columns are Table
+# 110's trains; the Fruitvale - Niles - San Jose (Market St.) rows have no rail times; the Peerless Stages buses San Jose - Los Gatos - Santa Cruz not entered. Miles from San
+# Francisco (Market St.) by the ferry as printed.
+#train col=250 num=250 dir=down days="daily" kind=passenger note="No. 250, Oakland Pier - Newark - San Jose (ferry from San Francisco 7.00 a.m.; connects with No. 98)."
+#train col=74 num=74 dir=down days="daily" kind=passenger name="Oakland Lark" note="Oakland Lark, No. 74, Oakland Pier - Newark - San Jose (on with No. 76 to Los Angeles; ferry from San Francisco 8.00 p.m.)."
+#train col=73 num=73 dir=up days="daily" kind=passenger name="Oakland Lark" note="Oakland Lark, No. 73, San Jose - Newark - Oakland Pier (from Los Angeles with No. 75; ferry to San Francisco, arr. 9.50 a.m.)."
+#train col=255 num=255 dir=up days="daily" kind=passenger note="No. 255, San Jose - Newark - Oakland Pier (from No. 99; ferry to San Francisco, arr. 6.50 p.m.)."
+mile,station,principal,prov,tz,250,74,73,255
+4,"Oakland Pier, Calif.",1,CA,D,lv 7.25a,lv 8.28p,ar 9.20a,ar 6.25p
+7,"Oakland (First Street), Calif.",1,CA,D,7.39a,8.42p,9.05a,6.10p
+10,"Fruitvale, Calif.",0,CA,D,7.47a,8.50p,8.52a,5.59p
+31,"Newark, Calif.",0,CA,D,8.20a,,,
+39,"Alviso, Calif.",0,CA,D,,,f8.01a,
+42,"Agnew, Calif.",0,CA,D,,f9.35p,f7.57a,
+45,"Santa Clara, Calif.",0,CA,D,,,,5.20p
+47,"San Jose, Calif.",1,CA,D,ar 8.45a,ar 9.50p,lv *7.47a,lv *5.05p

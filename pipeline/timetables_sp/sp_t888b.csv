@@ -1,0 +1,58 @@
+# Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
+# Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
+# Northbound Nos. 51 San Joaquin Daylight and 55 (Los Angeles - San Francisco). Miles from Los Angeles as printed. No. 51 Tehachapi 11.35 (the 51 - 53 column prints 11.25: to check);
+# Lathrop "does not stop" (black square). The Sacramento Daylight (53) leaves No. 51 at Lathrop (sp_t888d); the Stockton - Tracy buses (x) not entered.
+#train col=51 num=51 dir=down days="daily" kind=passenger name="San Joaquin Daylight" note="San Joaquin Daylight, No. 51, Los Angeles - San Francisco (seats reserved; ferry to San Francisco)."
+#train col=55 num=55 dir=down days="daily" kind=passenger note="No. 55, Los Angeles - San Francisco (San Joaquin Valley)."
+mile,station,principal,prov,tz,51,55
+0,"Los Angeles, Calif.",1,CA,D,lv *8.25a,lv *8.30p
+6,"Glendale, Calif.",1,CA,D,8.43a,8.57p
+11,"Burbank, Calif.",0,CA,D,,f9.05p
+21,"San Fernando, Calif.",0,CA,D,,9.33p
+32,"Saugus, Calif.",0,CA,D,,10.09p
+69,"Palmdale, Calif.",0,CA,D,,11.34p
+77,"Lancaster, Calif.",1,CA,D,10.37a,12.04a
+102,"Mojave, Calif.",1,CA,D,11.06a,1.05a
+118,"Monolith, Calif.",0,CA,D,,1.35a
+122,"Tehachapi, Calif.",0,CA,D,11.35a,2.00a
+134,"Woodford, Calif.",0,CA,D,,2.34a
+148,"Caliente, Calif.",0,CA,D,,f3.28a
+170,"Bakersfield, Calif.",1,CA,D,ar 1.08p / lv 1.16p,ar 4.20a / lv 4.50a
+182,"Lerdo, Calif.",0,CA,D,,f5.08a
+190,"Famoso, Calif.",0,CA,D,,f5.19a
+196,"McFarland, Calif.",0,CA,D,,5.29a
+202,"Delano, Calif.",0,CA,D,,5.35a
+216,"Pixley, Calif.",0,CA,D,,6.17a
+222,"Tipton, Calif.",0,CA,D,,6.33a
+232,"Tulare, Calif.",1,CA,D,2.24p,7.08a
+244,"Goshen Junction, Calif.",0,CA,D,,7.37a
+257,"Kingsburg, Calif.",0,CA,D,,8.02a
+262,"Selma, Calif.",0,CA,D,,8.15a
+268,"Fowler, Calif.",0,CA,D,,8.30a
+277,"Fresno, Calif.",1,CA,D,ar 3.20p / lv 3.28p,ar 9.00a / lv 10.30a
+299,"Madera, Calif.",0,CA,D,3.53p,11.03a
+315,"Chowchilla, Calif.",0,CA,D,,11.26a
+332,"Merced, Calif.",1,CA,D,4.30p,11.55a
+340,"Atwater, Calif.",0,CA,D,,12.25p
+346,"Livingston, Calif.",0,CA,D,,12.31p
+357,"Turlock, Calif.",0,CA,D,4.54p,12.47p
+365,"Ceres, Calif.",0,CA,D,,1.09p
+370,"Modesto, Calif.",1,CA,D,5.15p,1.45p
+376,"Salida, Calif.",0,CA,D,,1.55p
+380,"Ripon, Calif.",0,CA,D,,2.18p
+386,"Manteca, Calif.",0,CA,D,,2.39p
+390,"Lathrop, Calif.",1,CA,D,,2.50p
+401,"Tracy, Calif.",1,CA,D,ar 5.55p / lv 6.00p,ar 3.15p / lv 3.45p
+416,"Byron, Calif.",0,CA,D,,4.06p
+421,"Brentwood, Calif.",0,CA,D,,4.17p
+429,"Antioch, Calif.",0,CA,D,,4.30p
+434,"Pittsburg, Calif.",0,CA,D,6.35p,4.42p
+442,"Port Chicago, Calif.",0,CA,D,,5.04p
+445,"Avon, Calif.",0,CA,D,,5.10p
+448,"Martinez, Calif.",1,CA,D,6.55p,5.23p
+454,"Crockett, Calif.",0,CA,D,7.07p,5.41p
+468,"Richmond, Calif.",1,CA,D,7.28p,6.06p
+474,"Berkeley, Calif.",1,CA,D,7.39p,6.20p
+477,"Oakland (16th Street), Calif.",1,CA,D,7.51p,6.35p
+479,"Oakland Pier, Calif.",1,CA,D,7.58p,6.45p
+483,"San Francisco (Market Street), Calif.",1,CA,D,ar 8.30p,ar 7.20p

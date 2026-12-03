@@ -1,0 +1,29 @@
+# Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
+# Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
+# The Owl, No. 57, Los Angeles - Bakersfield - Fresno (on by Los Banos, Table 119, sp_t119); and No. 59 (the 59 - 16 column), Los Angeles - Fresno - Stockton - Sacramento (No. 16
+# West Coast from Sacramento to Portland, sp_t035o). Signs entered as flag stops: v, p, f, the bullet (Kingsburg, Selma). No. 57 Burbank (#) and No. 59 Delano (Psi): no times.
+#train col=57 num=57 dir=down days="daily" kind=passenger name="Owl" note="The Owl, No. 57, Los Angeles - Fresno (on to San Francisco by Los Banos)."
+#train col=59 num=59 dir=down days="daily" kind=passenger note="No. 59, Los Angeles - Sacramento (No. 16 West Coast on to Portland)."
+mile,station,principal,prov,tz,57,59
+0,"Los Angeles, Calif.",1,CA,D,lv *5.50p,lv *7.30p
+6,"Glendale, Calif.",1,CA,D,6.10p,7.53p
+21,"San Fernando, Calif.",0,CA,D,f6.35p,f8.16p
+32,"Saugus, Calif.",0,CA,D,7.06p,f8.40p
+69,"Palmdale, Calif.",0,CA,D,f8.21p,
+77,"Lancaster, Calif.",1,CA,D,f8.34p,f10.07p
+102,"Mojave, Calif.",1,CA,D,9.15p,10.47p
+122,"Tehachapi, Calif.",0,CA,D,f9.55p,
+170,"Bakersfield, Calif.",1,CA,D,ar 11.35p / lv 11.45p,ar 1.05a / lv 1.15a
+202,"Delano, Calif.",0,CA,D,f12.26a,
+232,"Tulare, Calif.",1,CA,D,1.07a,2.37a
+257,"Kingsburg, Calif.",0,CA,D,f1.52a,
+262,"Selma, Calif.",0,CA,D,f2.00a,
+277,"Fresno, Calif.",1,CA,D,ar 2.35a,ar 3.45a / lv 4.00a
+299,"Madera, Calif.",0,CA,D,,4.32a
+332,"Merced, Calif.",1,CA,D,,5.15a
+357,"Turlock, Calif.",0,CA,D,,5.41a
+370,"Modesto, Calif.",1,CA,D,,6.14a
+390,"Lathrop, Calif.",1,CA,D,,
+399,"Stockton, Calif.",1,CA,D,,6.53a
+412,"Lodi, Calif.",0,CA,D,,7.31a
+447,"Sacramento, Calif.",1,CA,D,,ar 8.30a

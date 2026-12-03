@@ -1,0 +1,11 @@
+# Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
+# Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
+# The Sacramento Daylight, No. 53 (the 51 - 53 column), Modesto - Lathrop - Stockton - Lodi - Sacramento (with No. 51 from Los Angeles to Lathrop; entered from Modesto, its last
+# time before Lathrop). Miles from Los Angeles; Lathrop - Sacramento by the Tracy - Sacramento rows (Lathrop 11, Stockton 20, Lodi 33, Sacramento 68 from Tracy).
+#train col=53 num=53 dir=down days="daily" kind=passenger name="Sacramento Daylight" note="Sacramento Daylight, No. 53, Los Angeles - Lathrop (with No. 51) - Sacramento."
+mile,station,principal,prov,tz,53
+370,"Modesto, Calif.",1,CA,D,lv 5.15p
+390,"Lathrop, Calif.",1,CA,D,
+399,"Stockton, Calif.",1,CA,D,6.10p
+412,"Lodi, Calif.",0,CA,D,6.28p
+447,"Sacramento, Calif.",1,CA,D,ar 7.30p

@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 886 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p886_*.png). California Daylight Saving time.
+# Southern Pacific Table 107, San Francisco - California Avenue - Los Altos - Los Gatos (March, 1948): the rail trains only. Los Gatos - Santa Cruz is a bus (the line was abandoned
+# in 1940; the sharp sign, "time shown is for bus station"); Nos. 78 and 72 "Via San Jose" are bus connections. No. 132 (x: daily except Saturday, Sunday and holidays) south and No. 129
+# north entered Mon. - Fri.; No. 170 and the 135 - 167 / 149 / 155 columns: readings too uncertain on this image, NOT entered (a clearer image wanted).
+#train col=132 num=132 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 132, San Francisco - Los Altos - Los Gatos."
+#train col=129 num=129 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 129, Los Gatos - Los Altos - San Francisco."
+mile,station,principal,prov,tz,132,129
+0,"San Francisco (Third Street), Calif.",1,CA,D,lv 5.17p,ar 8.20a
+32,"California Avenue, Calif.",0,CA,D,6.03p,7.33a
+36,"Los Altos, Calif.",0,CA,D,6.13p,7.17a
+41,"Monta Vista, Calif.",0,CA,D,6.24p,f7.04a
+45,"Congress Junction, Calif.",0,CA,D,f6.32p,f6.55a
+51,"Los Gatos, Calif.",1,CA,D,ar 6.53p,lv 6.45a

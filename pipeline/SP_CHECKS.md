@@ -95,3 +95,28 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - No. 71 Oceano 1.09 - Pismo 1.10 p.m. (3 mi in 1 min, as read).
 - No. 77 Pacific Grove 7.25 - Monterey 7.35 a.m. (1 mi, 10 min).
 - Train names: Morning / Noon Daylight and the Larks are printed; Nos. 69 - 72 have none on this page.
+
+## Page 886 (Tables 104, 106, 107, 108)
+- Table 104 (sp_t104): the "Via Newark" trains only (250, 74 Oakland Lark, 73 Oakland Lark, 255); replaces sp_t885c. No. 74 Agnew f9.35 p.m. read; Newark only for No. 250.
+- Table 106 (Watsonville Junction - Santa Cruz) and Table 108 (Los Angeles - Santa Cruz): buses from the Coast Line trains: not entered.
+- Table 107 (sp_t107): Los Gatos - Santa Cruz is a bus (line abandoned 1940?). Only No. 132 / No. 129 (Mon. - Fri.) entered; No. 170 and the 135 - 167 / 149 / 155 columns too small to
+  read: a clearer image wanted.
+- Table 108's Santa Cruz - Davenport rows: bus? not entered.
+
+## Page 887 (Table 110, Peninsula commute): NOT YET TRANSCRIBED (next).
+
+## Page 888 (San Joaquin Valley Line, March 1948, in full)
+- sp_t888a (52 San Joaquin Daylight, 56), b (51, 55), c (54 Sacramento Daylight Sacramento - Lathrop), d (53 Modesto - Sacramento), e (58 Owl Fresno - Los Angeles), f (57 Owl Los Angeles -
+  Fresno; 59 Los Angeles - Sacramento). Replace sp_t867k / sp_t868b (condensed).
+- The image is printed sideways and small: the southbound times especially want checking.
+- No. 58 Owl Bakersfield - Glendale: too faint, only Fresno, Tulare, Bakersfield, Glendale, Los Angeles entered.
+- No. 52: the Selma / Kingsburg "a" stops not placed in a column with certainty; not entered.
+- No. 15 - 60 West Coast (Sacramento - Los Angeles) here, "15 - 245" on Table 35: entered once (sp_t035b), the number to settle. Its local stops on this page (Lodi, Modesto, Turlock,
+  Madera, Lancaster, Saugus, San Fernando) not yet added to sp_t035b.
+- No. 59 - 16: Los Angeles - Sacramento is No. 59 here, "224" on Table 35; entered as No. 59 (sp_t888f), No. 16 from Sacramento (sp_t035o trimmed).
+- No. 51 Tehachapi 11.35 (the 51 - 53 column prints 11.25).
+- No. 53 entered from Modesto (it rides with No. 51 to Lathrop).
+
+## Page 889 (Tables 118, 119)
+- Table 118 (Yosemite via Merced and Fresno, October 19, 1947): the trains are the San Joaquin / Owl trains (and bus connections): not entered again.
+- Table 119 (sp_t119, The Owl 58 / 57 San Francisco - Los Banos - Fresno): No. 57 times read from a small image (Kerman - Mendota 16 mi in 15 min).

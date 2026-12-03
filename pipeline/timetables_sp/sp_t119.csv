@@ -1,0 +1,19 @@
+# Official Guide, May 1948, page 889 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p889_*.png). SP Table 119, San Francisco - Tracy - Los Banos - Fresno
+# (October 19, 1947; CDST): No. 58 The Owl south, No. 57 north (Fresno - Los Angeles in sp_t888e / f).
+#train col=58 num=58 dir=down days="daily" kind=passenger name="Owl" note="The Owl, No. 58, San Francisco - Los Banos - Fresno (ferry from San Francisco 6.30 p.m.)."
+#train col=57 num=57 dir=up days="daily" kind=passenger name="Owl" note="The Owl, No. 57, Fresno - Los Banos - San Francisco (ferry to San Francisco)."
+mile,station,principal,prov,tz,58,57
+4,"Oakland Pier, Calif.",1,CA,D,lv 7.00p,ar 8.15a
+6,"Oakland (16th Street), Calif.",1,CA,D,7.09p,8.07a
+15,"Richmond, Calif.",1,CA,D,7.32p,7.45a
+35,"Martinez, Calif.",1,CA,D,8.14p,7.03a
+82,"Tracy, Calif.",1,CA,D,ar 9.27p / lv 9.35p,ar 5.40a / lv 5.48a
+107,"Patterson, Calif.",0,CA,D,f10.11p,f5.04a
+117,"Newman, Calif.",0,CA,D,f10.26p,f4.48a
+124,"Gustine, Calif.",0,CA,D,f10.31p,f4.43a
+140,"Los Banos, Calif.",1,CA,D,ar 10.57p / lv 10.57p,ar 4.23a / lv 4.23a
+153,"Dos Palos, Calif.",0,CA,D,11.16p,4.05a
+166,"Firebaugh, Calif.",0,CA,D,f11.32p,f3.46a
+175,"Mendota, Calif.",0,CA,D,f11.44p,f3.30a
+191,"Kerman, Calif.",0,CA,D,12.06a,f3.15a
+208,"Fresno, Calif.",1,CA,D,ar 12.40a,lv *2.55a

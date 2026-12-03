@@ -1,17 +1,11 @@
 # Southern Pacific Table 35, No. 16 West Coast (224 - 16), Los Angeles - Fresno - Sacramento - Davis - Klamath Falls - Portland, northbound (April, 1948).
 # Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
-# Los Angeles - Sacramento is No. 224 ("224-16" and "224-202" columns, the same times). Miles: from Los Angeles to Davis (461) as printed, then the San Francisco miles plus 382.
+# Los Angeles - Sacramento is No. 59 (page 888, "59 - 16"; Table 35 prints "224-16" / "224-202"): sp_t888f; entered here from Sacramento. Miles: from Los Angeles to Davis (461) as printed, then the San Francisco miles plus 382.
 # Klamath Falls arr. 10.50 p.m. CDST entered 9.50 PST. Signs: o, q, p entered as flag stops; Cottonwood double dagger / Psi and Shasta Springs triangle, no times: not entered.
 # The Siskiyou Line bus connecting with No. 16 (Black Butte - Weed - Ashland - Grants Pass 11.04 p.m.; Dunsmuir 7.15 p.m. - Mt. Shasta 7.33 p.m.): not entered.
 #train col=16 num=16 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 16 (No. 224 to Sacramento), Los Angeles - Sacramento - Portland via the Cascade Line."
 mile,station,principal,prov,tz,16
-0,"Los Angeles, Calif.",1,CA,D,lv *7.30p
-6,"Glendale, Calif.",1,CA,D,7.53p
-170,"Bakersfield, Calif.",1,CA,D,1.15a
-277,"Fresno, Calif.",1,CA,D,4.00a
-332,"Merced, Calif.",1,CA,D,5.15a
-399,"Stockton, Calif.",1,CA,D,7.10a
-448,"Sacramento, Calif.",1,CA,D,ar 8.30a / lv 11.30a
+448,"Sacramento, Calif.",1,CA,D,lv 11.30a
 461,"Davis, Calif.",1,CA,D,ar 11.50a / lv 11.55a
 470,"Woodland, Calif.",1,CA,D,12.15p
 499,"Arbuckle, Calif.",0,CA,D,12.53p
