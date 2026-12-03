@@ -1,7 +1,7 @@
 """Southern Pacific system lines (Brendan, 3 Dec 2026): track and places for sp_build.py, on the machinery of ab_lines.py and the helpers of up_lines.py.
 Track (graph 'sk:spsys'): tools/sp_system_import.py (Mississippi Rails' whole SP KMZ, 1948 lines), the Overland pieces used by up_build (sp_overland, NTAD westbound and
 both-ways pieces, Summit Tunnel No. 1, Benicia bridge, Reno link), and Brendan's pieces: Sacramento station track, Oakland Pier tracks, the Dallas spur, the MKT Waxahachie -
-Dallas line (into Dallas Union Terminal), the IC approach to New Orleans Union Station, and the NTAD Salton Sea reroute. Track already on the map near the shared stations
+Dallas line (into Dallas Union Terminal), the IC approach to New Orleans Union Station, the Santa Fe approach to Fort Worth Union Station, and the NTAD Salton Sea reroute. Track already on the map near the shared stations
 (Portland, Los Angeles, Oakland) is added at a small penalty (BOXES).
 Stations: ids SP_<name>_<state>; the shared terminals keep their existing ids (Los Angeles Union Passenger Terminal, Portland Union Station). Points: by hand (HAND), else a
 station already on the map with the same id, else the U.S. Cities town point snapped to the track (3.5 km), else by printed mileage."""
@@ -17,11 +17,13 @@ dms = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
         ('dallas union station', 'TX'): (-dms(96, 48, 26.91), dms(32, 46, 33.84), 'Dallas Union Terminal (Union Terminal Co.; SP, T&P, MKT, Frisco, Santa Fe, Rock Island, Burlington, Cotton Belt) (Brendan, 3 Dec 2026)', 500),
         ('new orleans union station', 'LA'): (-90.0775867, 29.9458122, 'New Orleans Union Station, at the end of the Illinois Central approach (Brendan, 3 Dec 2026)', 300),
+        ('fort worth union station', 'TX'): (-dms(97, 19, 26.82), dms(32, 44, 57.37), 'Fort Worth Union Station: Santa Fe and SP jointly, also Rock Island and Frisco (Brendan, 3 Dec 2026)', 500),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
         ('san francisco third street', 'CA'): (-122.3947, 37.7766, 'San Francisco, Third and Townsend Streets station (Claude, approximate)', 600)}
-ALIAS = {('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX')}
+ALIAS = {('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX'),
+         ('fort worth', 'TX'): ('fort worth union station', 'TX'), ('fort worth union depot', 'TX'): ('fort worth union station', 'TX')}
 SHARE = {('los angeles', 'CA'): 'UP_LOS_ANGELES_CA', ('portland union station', 'OR'): 'PORTLAND_UNION_STATION', ('ogden', 'UT'): 'UP_OGDEN_UT'}
 def key(name):
     n, st = split(name); c = canon(n)
@@ -58,7 +60,9 @@ def _graph():
         for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
                    'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'sp_links.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
-        for f in T('sp', 'new_orleans_ic_approach.geojson') + T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
+        for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
+        for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
+        for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for f in T('up', 'la_union_access.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)

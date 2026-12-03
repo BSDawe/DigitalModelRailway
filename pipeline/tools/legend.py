@@ -24,7 +24,7 @@ NAME = {'sp': 'Southern Pacific', 'wp': 'Western Pacific', 'cn': 'Canadian Natio
         'tir': 'Thousand Islands', 'mcrp': 'Maritime Coal, Railway & Power', 'snl': 'Sydney & Louisburg and Cumberland Railway', 'thb': 'Toronto, Hamilton & Buffalo',
         'hlb': 'Huntsville & Lake of Bays', 'lps': 'London & Port Stanley', 'qrl': 'Quebec Railway, Light & Power', 'ter': 'Texas Electric', 'ptc': 'Portland Traction',
         'bna': 'Baltimore & Annapolis', 'cnsm': 'North Shore Line', 'cae': 'Chicago Aurora & Elgin', 'cssb': 'South Shore Line', 'rut': 'Rutland', 'mec': 'Maine Central', 'bc': 'Barre & Chelsea', 'wim': 'Washington, Idaho & Montana', 'bap': 'Butte, Anaconda & Pacific', 'cprr': 'Camas Prairie', 'irca': 'International Railways of Central America', 'panrr': 'Panama Railroad', 'bam': 'Bamberger', 'pe': 'Pacific Electric', 'fddm': 'Fort Dodge, Des Moines & Southern', 'it': 'Illinois Terminal', 'crandic': 'Cedar Rapids & Iowa City', 'dmci': 'Des Moines & Central Iowa', 'wcfn': 'Waterloo, Cedar Falls & Northern', 'ccw': 'Charles City Western'}
-TRACK_ONLY = {'prr': 'Pennsylvania', 'nh': 'New Haven', 'bm': 'Boston & Maine', 'cnw': 'Chicago & North Western', 'ic': 'Illinois Central', 'lv': 'Lehigh Valley',
+TRACK_ONLY = {'atsf': 'Santa Fe', 'prr': 'Pennsylvania', 'nh': 'New Haven', 'bm': 'Boston & Maine', 'cnw': 'Chicago & North Western', 'ic': 'Illinois Central', 'lv': 'Lehigh Valley',
               'bo': 'Baltimore & Ohio', 'cwi': 'Chicago & Western Indiana', 'cta': "Chicago Transit Authority ('L')", 'cbq': 'Burlington Route', 'rock': 'Rock Island', 'cgw': 'Chicago Great Western', 'union': 'Union and terminal stations'}
 def main():
     with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f: f.write(JS); js = f.name

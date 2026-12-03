@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 308). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 309). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -366,13 +366,13 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 309: New Orleans approach in IC colours; Fort Worth Union Station with the Santa Fe approach in a new Santa Fe blue.
 - 308: the Southern Pacific system beyond the Overland Route: 58 lines (Sunset, Golden State, Coast, San Joaquin, Shasta Routes, T&NO, NWP, SD&AE; sp_build.py).
 - 307: Oakland Pier approach smoothed (north track straight on to the pier track).
 - 306: Sacramento and Oakland stations and track (Brendan's points and traces); Oakland Pier with Oakland's stations.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 302: UP trains north of Ogden on the UP line (Promontory line left out).
 - 301: "Lines only" button: track and city names only (cities ranked by terminating trains and railways).
 - 300: train-panel speeds from the traced track where printed miles disagree (UP No. 104 Las Vegas - Caliente).
 - 299: Davis on the SP main line at the depot.

@@ -3921,3 +3921,9 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   has gaps (Tucson - Mescal, Houston - Crosby, Los Angeles - Alhambra, Newark - San Jose, and others: TODO.md).
 - Page: state tags La., Tex., N. Mex., Mex. hidden. Superseded transcriptions removed (the condensed Coast and San Joaquin rows of pages 867 / 868).
 - Readings to check: pipeline/SP_CHECKS.md (by page and table).
+
+## Version 309 (3 Dec 2026)
+- New Orleans: the final approach to Union Station drawn in Illinois Central colours; Union Station shown as an Illinois Central station (Brendan).
+- Fort Worth: Union Station (Santa Fe and SP jointly; Rock Island and Frisco tenants) at Brendan's point; Tables 62 and 75 now share it. The final approach over Santa Fe
+  track (Brendan's trace, traces/sp/fort_worth_atsf_approach.geojson) is drawn in a new Santa Fe colour, Santa Fe blue (#1f4e9c; Brendan chose blue over warbonnet red,
+  which is too close to the Pacific Electric).

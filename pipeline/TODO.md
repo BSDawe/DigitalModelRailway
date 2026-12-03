@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 308).
+Last updated 3 December 2026 (Version 309).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -29,7 +29,7 @@ Last updated 3 December 2026 (Version 308).
   Angeles, No. 39 by Mexicali and the Imperial Valley, the Inter-California / SD&AE trains, the Coast Line and San Joaquin Los Angeles - San Francisco), sp_t868a - j (the same
   eastbound), sp_t010a (Table 10 eastbound El Paso - New Orleans), sp_t011a (Table 11 El Paso - Tucumcari; Rock Island rows in its head). Scans: private repo scans/og1948_sp/sp_p866 - 869.
   Tables 12 and 16 do not exist; 13 and 14 are condensed Overland tables (not needed; Brendan). California times are California Daylight Saving time (Brendan: SP prints so).
-  New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central.
+  New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central (the final approach in IC colours; Union Station was an IC station: Brendan, 3 Dec 2026).
   Houston (Brendan, 3 Dec 2026): Grand Central Station is the SP's own station, 29 45 57.67 N, 95 21 54.74 W (gid SP_..., owner SP). For later: Houston Union Station,
   29 45 24.45 N, 95 21 24.15 W, used by the Santa Fe, Burlington, Missouri Pacific and Rock Island (not by the SP).
   Tracks received 3 Dec 2026: the NOPB KML (private repo traces/msrails/New_Orleans_Public_Belt_RR.kml) and Brendan's IC approach (traces/sp/new_orleans_ic_approach.geojson);
@@ -394,6 +394,10 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 309 (3 Dec 2026)
+- New Orleans approach in Illinois Central colours; Union Station an IC station (Brendan).
+- Fort Worth Union Station (Santa Fe / SP joint) at Brendan's point; the Santa Fe approach in Santa Fe blue (new owner colour 'atsf').
+
 ### Done in Version 308 (3 Dec 2026)
 - The Southern Pacific system beyond the Overland Route (sp_build.py): 58 lines from the Official Guide pages 866 - 897 (Brendan's images and traces).
 
