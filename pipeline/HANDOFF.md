@@ -35,7 +35,8 @@ search it, don't read it through.
 - After each version: follow "After each version" in STATE.md (a "## Version N" section at the end of CHANGELOG.md; STATE.md's top line and "Recent versions").
   Then mirror to the claude.ai project: `Projects project_write(path='claude/STATE.md', local_path=<repo>/pipeline/STATE.md)` (and this file as
   `claude/HANDOFF.md`, TODO.md as `claude/TODO.md`; CHANGELOG.md is not mirrored).
-- After a push to main, check that a run started for THAT commit (`gh run list -b main -L 1`, compare headSha). On 2 Dec 2026 two pushes started no run; start one by hand: `gh workflow run "Build and deploy the map" --ref main`.
+- After a push to main, check that a run started for THAT commit (`gh run list -b main -L 1`, compare headSha). On 2 Dec 2026 two pushes started no run; start one by hand: `gh workflow run "Build and deploy the map" --ref main`. Push runs may appear a minute late: wait for them before dispatching, or the two cancel each other (concurrency group "pages").
+- Before committing a rebuilt part, check the step did not fail (`build_logs/<step>.log`; the line count in the assembly line): on 2 Dec 2026 a syntax error in up_lines.py left the UP / SP lines out of a pushed commit (the deploy was cancelled in time).
 - If a stop hook says there are "unpushed commits" after a push, refresh the remote ref: `git fetch origin '+refs/heads/main:refs/remotes/origin/main'`.
 - Run one step only:
   `python3 -c "import build; build.stale_reason=lambda s,p,r: 'asked' if s['name']=='lo_build' else None; build.main([])"`
