@@ -1,0 +1,26 @@
+# Southern Pacific, eastbound Tucson - Benson - Bowie - Lordsburg - Deming - El Paso (March, 1948; Mountain time): Nos. 2 and 6, "via Bowie and Lordsburg".
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# No. 2 Willcox o5.20: entered as a flag stop. Bowie - Globe printed in No. 6's column (Bowie lve. 3.00 p.m., Globe arr. 7.10 p.m.; Globe lve. *8.45 a.m., Bowie 1.00 p.m.):
+# the same times as the westbound table's (sp_t867c_globe.csv).
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
+#train col=No6 num=6 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 6, Los Angeles - New Orleans."
+mile,station,principal,prov,tz,No2,No6
+972,"Tucson, Ariz.",1,AZ,M,lv 2.55a,lv 11.20a
+987,"Esmond, Ariz.",0,AZ,M,,
+991,"Vail, Ariz.",0,AZ,M,,f11.46a
+1001,"Pantano, Ariz.",0,AZ,M,,f12.04p
+1012,"Mescal, Ariz.",0,AZ,M,,
+1021,"Benson, Ariz.",1,AZ,M,4.15a,12.45p
+1042,"Dragoon, Ariz.",0,AZ,M,,1.30p
+1052,"Cochise, Ariz.",0,AZ,M,,f1.44p
+1063,"Willcox, Ariz.",0,AZ,M,f5.20a,2.00p
+1087,"Bowie, Ariz.",1,AZ,M,5.55a,2.47p
+1102,"San Simon, Ariz.",0,AZ,M,,3.08p
+1117,"Steins, N. Mex.",0,NM,M,,f3.35p
+1136,"Lordsburg, N. Mex.",1,NM,M,7.20a,4.25p
+1156,"Separ, N. Mex.",0,NM,M,,f4.49p
+1177,"Gage, N. Mex.",0,NM,M,,f5.19p
+1196,"Deming, N. Mex.",1,NM,M,8.33a,5.45p
+1222,"Cambray, N. Mex.",0,NM,M,,f6.15p
+1248,"Afton, N. Mex.",0,NM,M,,f6.45p
+1284,"El Paso (Union Station), Tex.",1,TX,M,ar 10.15a,ar 7.35p

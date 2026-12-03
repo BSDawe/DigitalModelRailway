@@ -1,0 +1,21 @@
+# Southern Pacific, Los Angeles to San Francisco via the Coast Line (California Daylight Saving time), westbound.
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Buses (the bullet sign) not entered: Salinas - Del Monte - Monterey - Pacific Grove, Salinas / Watsonville Junction - Watsonville - Santa Cruz.
+# No. 75: "Oakland Lark leaves San Jose 7.47 a.m., arrives Oakland (First Street) 9.05 a.m., Oakland Pier 9.20 a.m." (the Oakland section, not entered). Glendale, triangle:
+# "Gateway to Hollywood, Beverly Hills, Santa Monica and Pasadena; taxi service available". No. 99 Watsonville Junction "- -". Train names are not printed on this page.
+#train col=No71 num=71 dir=down days="daily" kind=passenger note="No. 71, Los Angeles - San Francisco (Coast Line)."
+#train col=No99 num=99 dir=down days="daily" kind=passenger note="No. 99, Los Angeles - San Francisco (Coast Line)."
+#train col=No97 num=97 dir=down days="daily" kind=passenger note="No. 97, Los Angeles - San Francisco (Coast Line)."
+#train col=No69 num=69 dir=down days="daily" kind=passenger note="No. 69, Los Angeles - San Francisco (Coast Line)."
+#train col=No75 num=75 dir=down days="daily" kind=passenger note="No. 75, Los Angeles - San Francisco (Coast Line); Oakland section from San Jose (the Oakland Lark)."
+mile,station,principal,prov,tz,No71,No99,No97,No69,No75
+2004,"Los Angeles, Calif.",1,CA,D,lv *6.00a,lv *8.15a,lv *12.15p,lv *7.55p,lv *9.00p
+2010,"Glendale, Calif.",1,CA,D,6.20a,8.33a,12.33p,8.15p,9.22p
+2107,"Santa Barbara, Calif.",1,CA,D,9.45a,10.30a,2.28p,10.45p,11.37p
+2226,"San Luis Obispo, Calif.",1,CA,D,1.35p,12.50p,4.47p,1.50a,2.28a
+2359,"Salinas, Calif.",1,CA,D,5.55p,3.37p,7.35p,5.15a,5.42a
+2377,"Watsonville Junction, Calif.",0,CA,D,ar 6.26p / lv 6.40p,,ar 7.57p / lv 7.58p,lv 5.50a,lv 6.20a
+2427,"San Jose, Calif.",1,CA,D,7.55p,4.58p,8.56p,6.58a,7.25a
+2444,"Palo Alto, Calif.",0,CA,D,8.37p,,,7.45a,8.09a
+2457,"Burlingame, Calif.",0,CA,D,9.01p,,,8.14a,f8.29a
+2474,"San Francisco (Third Street), Calif.",1,CA,D,ar 9.30p,ar 6.00p,ar 9.55p,ar 8.45a,ar 9.00a

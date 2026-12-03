@@ -1,0 +1,11 @@
+# Southern Pacific, San Francisco to Los Angeles via the San Joaquin Valley Line, condensed (four stations printed; California Daylight Saving time).
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# San Francisco (Market St.): the Ferry Building, by the Oakland Pier ferry.
+#train col=No52 num=52 dir=down days="daily" kind=passenger note="No. 52, San Francisco - Los Angeles (San Joaquin Valley Line)."
+#train col=No56 num=56 dir=down days="daily" kind=passenger note="No. 56, San Francisco - Los Angeles (San Joaquin Valley Line)."
+#train col=No58 num=58 dir=down days="daily" kind=passenger note="No. 58, San Francisco - Los Angeles (San Joaquin Valley Line)."
+mile,station,principal,prov,tz,No52,No56,No58
+0,"San Francisco (Market Street), Calif.",1,CA,D,lv *8.00a,lv *10.00a,lv *6.30p
+206,"Fresno, Calif.",1,CA,D,1.08p,6.10p,12.55a
+313,"Bakersfield, Calif.",1,CA,D,3.08p,10.05p,3.20a
+483,"Los Angeles, Calif.",1,CA,D,ar 7.50p,ar 6.00a,ar 9.10a

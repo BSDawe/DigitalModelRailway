@@ -1,0 +1,12 @@
+# San Diego & Arizona Eastern / SP mixed No. 358, Niland - Calipatria - Brawley - Imperial - El Centro - Heber - Calexico (California Daylight Saving time). Miles from San Francisco.
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+#train col=No358 num=358 dir=down days="daily" kind=passenger note="Mixed No. 358, Niland - El Centro - Calexico."
+mile,station,principal,prov,tz,No358
+656,"Niland, Calif.",1,CA,D,lv *4.30a
+664,"Calipatria, Calif.",0,CA,D,4.45a
+669,"Rockwood, Calif.",0,CA,D,
+674,"Brawley, Calif.",1,CA,D,5.20a
+684,"Imperial, Calif.",0,CA,D,5.35a
+688,"El Centro, Calif.",1,CA,D,6.05a
+693,"Heber, Calif.",0,CA,D,6.15a
+697,"Calexico, Calif.",1,CA,D,ar 6.30a

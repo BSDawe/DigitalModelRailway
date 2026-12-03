@@ -1,0 +1,33 @@
+# Southern Pacific, westbound Tucson - Picacho - Phoenix - Wellton - Yuma (January 4, 1948; Mountain time).
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Miles: Tucson 1502 - Picacho 1548 as printed; the Phoenix line is printed from Picacho (0 - 211 to Wellton): entered as 1548 plus those; Wellton - Yuma (printed 1715 - 1753 on the
+# main line) entered as 1759 - 1797. No. 5 runs the main line by Maricopa and Gila (sp_t867e_gila.csv).
+# Signs: a (Nos. 1 and 39 at Coolidge, Chandler, Mesa, Buckeye: "stops to discharge revenue passengers from El Paso and beyond"): entered as flag stops; No. 3 at Chandler "e" with
+# the diamond sign, no time: not entered.
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 3 (via Phoenix)."
+#train col=No43 num=43 dir=down days="daily" kind=passenger note="No. 43 (via Phoenix)."
+#train col=No47 num=47 dir=down days="daily" kind=passenger note="No. 47 (via Phoenix)."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 1 (via Phoenix)."
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 39 (via Phoenix)."
+mile,station,principal,prov,tz,No3,No43,No47,No1,No39
+1502,"Tucson, Ariz.",1,AZ,M,lv 7.10a,lv 5.05p,lv 6.40p,lv 9.40p,lv 1.00a
+1514,"Cortaro, Ariz.",0,AZ,M,,,,,
+1519,"Rillito, Ariz.",0,AZ,M,,,,,
+1524,"Marana, Ariz.",0,AZ,M,,,,,
+1528,"Naviska, Ariz.",0,AZ,M,,,,,
+1535,"Red Rock, Ariz.",0,AZ,M,,,,,
+1548,"Picacho, Ariz.",0,AZ,M,,,,,
+1567,"Coolidge, Ariz.",0,AZ,M,,6.20p,7.50p,,f2.02a
+1600,"Chandler, Ariz.",0,AZ,M,,7.05p,8.30p,f11.29p,f2.36a
+1605,"McQueen, Ariz.",0,AZ,M,,,,,
+1607,"Mesa, Ariz.",0,AZ,M,,7.25p,8.50p,f11.39p,f2.46a
+1614,"Tempe, Ariz.",0,AZ,M,,7.42p,9.10p,,
+1623,"Phoenix, Ariz.",1,AZ,M,ar 9.29a / lv 9.42a,ar 8.00p / lv 8.25p,ar 9.30p / lv 9.55p,ar 12.10a / lv 12.25a,ar 3.25a / lv 3.45a
+1639,"Litchfield, Ariz.",0,AZ,M,,f8.53p,10.25p,,
+1653,"Buckeye, Ariz.",0,AZ,M,,f9.15p,10.58p,,f4.23a
+1661,"Hassayampa, Ariz.",0,AZ,M,,,,,
+1706,"Hyder (Agua Caliente Springs), Ariz.",0,AZ,M,,10.40p,12.15a,,
+1753,"Ming, Ariz.",0,AZ,M,,,,,
+1759,"Wellton, Ariz.",0,AZ,M,,f11.50p,1.25a,,
+1783,"Blaisdell, Ariz.",0,AZ,M,,,,,
+1797,"Yuma, Ariz.",1,AZ,M,ar 12.49p,ar 12.55a,ar 2.30a,ar 4.10a,ar 7.15a

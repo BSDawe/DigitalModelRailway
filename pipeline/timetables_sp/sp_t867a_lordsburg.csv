@@ -1,0 +1,25 @@
+# Southern Pacific, westbound El Paso - Lordsburg - Bowie - Tucson (January 4, 1948; Mountain time).
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# The page's westbound table El Paso to Bowie, Douglas, Tucson, Phoenix, Yuma, Los Angeles and San Francisco is split here by route (sp_t867*.csv); miles from New Orleans as printed.
+# Nos. 43 and 1 run "via Lordsburg and Bowie"; Nos. 3, 5, 47, 39 "via Columbus and Douglas" (sp_t867b_douglas.csv). Willcox, No. 1 7.15 p.m. with the box sign ("stops to
+# detrain revenue passengers from El Paso and beyond; also entrain for Colton and beyond"): entered as a flag stop. Bowie - Globe (the Apache Trail): sp_t867c_globe.csv.
+#train col=No43 num=43 dir=down days="daily" kind=passenger note="No. 43, El Paso - Tucson - Phoenix - Los Angeles (via Lordsburg and Bowie)."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 1, New Orleans - Los Angeles (via Lordsburg and Bowie)."
+mile,station,principal,prov,tz,No43,No1
+1190,"El Paso (Union Station), Tex.",1,TX,M,lv *9.10a,lv *2.35p
+1226,"Afton, N. Mex.",0,NM,M,f10.06a,
+1251,"Cambray, N. Mex.",0,NM,M,f10.31a,
+1277,"Deming, N. Mex.",1,NM,M,11.02a,4.24p
+1297,"Gage, N. Mex.",0,NM,M,f11.27a,
+1317,"Separ, N. Mex.",0,NM,M,f11.53a,
+1337,"Lordsburg, N. Mex.",1,NM,M,12.30p,5.37p
+1357,"Steins, N. Mex.",0,NM,M,f12.55p,
+1371,"San Simon, Ariz.",0,AZ,M,f1.16p,
+1387,"Bowie, Ariz.",1,AZ,M,1.42p,6.44p
+1411,"Willcox, Ariz.",0,AZ,M,2.19p,f7.15p
+1421,"Cochise, Ariz.",0,AZ,M,f2.32p,
+1431,"Dragoon, Ariz.",0,AZ,M,f2.46p,
+1453,"Benson, Ariz.",1,AZ,M,3.25p,8.15p
+1462,"Mescal, Ariz.",0,AZ,M,,
+1482,"Vail, Ariz.",0,AZ,M,,
+1502,"Tucson, Ariz.",1,AZ,M,ar 4.40p,ar 9.25p

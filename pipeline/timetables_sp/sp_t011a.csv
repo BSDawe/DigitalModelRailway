@@ -1,0 +1,56 @@
+# Southern Pacific Table 11, El Paso to Chicago (January, 1948): the SP (El Paso & Southwestern) part, El Paso - Tucumcari, Mountain time; miles from El Paso.
+# Official Guide, May 1948, page 869 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p869_*.png). Eastbound.
+# Columns: No. 4 Golden State (streamliner, extra fare), No. 40 Imperial, "44-48" (Nos. 44 and 48 from Los Angeles combined at El Paso: entered as No. 48).
+# Signs: the box (No. 40 at Orogrande: stops to take revenue passengers for Kansas City or beyond, also to leave revenue passengers from Los Angeles or beyond): a flag stop.
+# Rock Island part (C.R.I.&P., Central time; NOT entered): No. 4 Tucumcari lve. 2.05 p.m., Dalhart 3.40 / 3.44, Liberal 5.30, Hutchinson 8.37, McPherson (e r), Herington 10.10,
+# Topeka 11.35, Kansas City arr. 12.55 a.m.; Kansas City (C.R.I.&P.) lve. 1.10 a.m., Davenport e7.50, Chicago arr. 11.30 a.m.; Kansas City (Mo. Pac.) *1.20 a.m., St. Louis 8.05;
+# Kansas City (C.R.I.&P.) *9.00 a.m., Des Moines 1.01 p.m., St. Paul 5.45, Minneapolis 6.15 p.m.
+# No. 40: Tucumcari lve. 8.55 p.m., Dalhart 10.35 / 10.40, Liberal 12.33, Hutchinson 3.44, McPherson (diamond), Herington 5.25, Topeka 7.00, Kansas City 8.25 a.m.; Kansas City lve.
+# 8.50 a.m., Davenport 3.40 p.m., Chicago 7.45 p.m.; Kansas City *9.00 a.m., Des Moines 1.01, St. Paul 5.45, Minneapolis 6.15 p.m.; Dalhart (C.&S.) lve. 12.21 a.m., Trinidad 3.13,
+# Pueblo 5.36, Colorado Springs 6.35, Denver 8.15 a.m.
+# No. 44-48: Tucumcari lve. 6.40 a.m., Dalhart 8.35 / 8.43, Texhoma 9.56, Liberal 11.30, Hutchinson 4.05 p.m., McPherson 4.47, Herington 6.20, Topeka 8.20, Kansas City 9.50 p.m.;
+# Kansas City lve. 10.20 p.m., Davenport 5.55 a.m., Chicago 10.30 a.m.; Kansas City (Mo. Pac.) *11.45 p.m., St. Louis 7.28 a.m.; Kansas City (Wabash) *11.55 p.m., St. Louis 7.30 a.m.;
+# Kansas City (C.R.I.&P.) *11.45 p.m., Des Moines 6.30, St. Paul 1.40, Minneapolis 2.30 p.m.; Dalhart (C.&S.) 11.40 a.m., Trinidad 3.29, Pueblo 6.20, Colorado Springs 7.45, Denver
+# 9.40 p.m.; Tucumcari (C.R.I.&P.) lve. 6.50 a.m., Amarillo 9.35, El Reno 4.20 p.m., Oklahoma City 5.13, Little Rock 3.40 a.m., Memphis 8.15 a.m.
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare; Rock Island from Tucumcari)."
+#train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago (Rock Island from Tucumcari)."
+#train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 44-48, El Paso - Tucumcari - Kansas City / Memphis (Rock Island from Tucumcari)."
+mile,station,principal,prov,tz,No4,No40,No48
+0,"El Paso (Union Station), Tex.",1,TX,M,lv *7.10a,lv *1.20p,lv *8.35p
+4,"Fort Bliss, Tex.",0,TX,M,,,
+12,"Pancho, Tex.",0,TX,M,,,
+21,"Newman, Tex.",0,TX,M,,,9.03p
+42,"Elwood, N. Mex.",0,NM,M,,,
+48,"Orogrande, N. Mex.",0,NM,M,,f2.19p,9.38p
+54,"Turquoise, N. Mex.",0,NM,M,,,
+60,"Paxton, N. Mex.",0,NM,M,,,
+75,"Valmont, N. Mex.",0,NM,M,,,
+87,"Alamogordo, N. Mex.",1,NM,M,,f2.57p,10.40p
+100,"Tularosa, N. Mex.",0,NM,M,,,11.10p
+107,"Temporal, N. Mex.",0,NM,M,,,
+115,"Three Rivers, N. Mex.",0,NM,M,,,f11.31p
+127,"Oscura, N. Mex.",0,NM,M,,,
+144,"Carrizozo, N. Mex.",1,NM,M,ar 9.38a / lv 9.43a,ar 4.05p / lv 4.12p,ar 12.10a / lv 12.30a
+151,"Robsart, N. Mex.",0,NM,M,,,
+166,"Ancho, N. Mex.",0,NM,M,,,f1.01a
+177,"Tecolote, N. Mex.",0,NM,M,,,
+186,"Gallinas, N. Mex.",0,NM,M,,,
+194,"Corona, N. Mex.",0,NM,M,,,1.42a
+202,"Torrance, N. Mex.",0,NM,M,,,
+213,"Duran, N. Mex.",0,NM,M,,,2.05a
+220,"Indiole, N. Mex.",0,NM,M,,,
+225,"Epris, N. Mex.",0,NM,M,,,
+229,"Vaughn, N. Mex.",1,NM,M,,,2.30a
+242,"Winkle, N. Mex.",0,NM,M,,,
+250,"Pastura, N. Mex.",0,NM,M,,,3.00a
+261,"Arabella, N. Mex.",0,NM,M,,,
+267,"Pintado, N. Mex.",0,NM,M,,,
+272,"Santa Rosa, N. Mex.",1,NM,M,,,3.40a
+281,"Los Tanos, N. Mex.",0,NM,M,,,
+289,"Cuervo, N. Mex.",0,NM,M,,,4.10a
+298,"Newkirk, N. Mex.",0,NM,M,,,4.23a
+304,"Simmons, N. Mex.",0,NM,M,,,
+310,"Montoya, N. Mex.",0,NM,M,,,4.41a
+319,"Palomas, N. Mex.",0,NM,M,,,
+325,"Hargis, N. Mex.",0,NM,M,,,
+331,"Tucumcari, N. Mex.",1,NM,M,ar 12.59p,ar 7.45p,ar 5.15a

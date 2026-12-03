@@ -1,0 +1,138 @@
+# Southern Pacific Table 10, Sunset Route EASTBOUND, El Paso - San Antonio - Houston - New Orleans (April 11, 1948). El Paso Mountain time, from Ysleta Central time, as printed.
+# Official Guide, May 1948, page 869 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p869_*.png). Eastbound.
+# Columns: No. 2 Sunset Limited, No. 6 Argonaut, No. 8 (San Antonio - Houston - New Orleans), No. 4 Acadian (Houston - New Orleans). No. 30 (San Antonio "*8.3-", "runs via Cuero,
+# see Tables 53 and 68"): not entered. Signs: the right-hand parenthesis (stops to discharge or receive revenue passengers), a, b, p and n with no time: not entered; the double
+# dagger (No. 2 at Valentine, Marathon, Sanderson, Del Rio: stops to discharge passengers from El Paso and beyond and to take for San Antonio and east), a, b, c, d (No. 2 Lafayette),
+# the black square (No. 4 at Sulphur, Welsh, Rayne, Jeanerette, Franklin, Gibson) entered as flag stops. The bullet ("Train does not stop; for information only": No. 2 and No. 6 at
+# High Bridge, all trains at West and East Bridge Junction): not entered. Galveston connections (x: daily bus service via Texas Bus Lines): not entered.
+# Readings to check: No. 6 Tesnus 4.39 (no sign); No. 8 Sugar Land 5.05, Missouri City double dagger 5.20.
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
+#train col=No6 num=6 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 6, Los Angeles - New Orleans."
+#train col=No8 num=8 dir=down days="daily" kind=passenger note="No. 8, San Antonio - Houston - New Orleans."
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Acadian" note="Acadian, No. 4, Houston - New Orleans."
+mile,station,principal,prov,tz,No2,No6,No8,No4
+1284,"El Paso (Union Station), Tex.",1,TX,M,lv *10.45a,lv *8.05p,,
+1297,"Ysleta, Tex.",0,TX,C,,f9.30p,,
+1306,"Clint, Tex.",0,TX,C,,f9.42p,,
+1313,"Fabens, Tex.",0,TX,C,,f9.52p,,
+1319,"Tornillo, Tex.",0,TX,C,,f9.59p,,
+1323,"Polvo, Tex.",0,TX,C,,,,
+1337,"Fort Hancock, Tex.",0,TX,C,,f10.24p,,
+1342,"McNary, Tex.",0,TX,C,,f10.30p,,
+1355,"Finlay, Tex.",0,TX,C,,f10.51p,,
+1360,"Small, Tex.",0,TX,C,,f11.00p,,
+1376,"Sierra Blanca, Tex.",1,TX,C,,11.38p,,
+1396,"Torbert, Tex.",0,TX,C,,,,
+1400,"Hot Wells, Tex.",0,TX,C,,f12.09a,,
+1414,"Fay, Tex.",0,TX,C,,,,
+1418,"Lobo, Tex.",0,TX,C,,f12.33a,,
+1445,"Valentine, Tex.",1,TX,C,ar f3.25p / lv f3.30p,ar 1.15a / lv 1.30a,,
+1481,"Marfa, Tex.",0,TX,C,4.16p,2.28a,,
+1494,"Paisano (Summit), Tex.",0,TX,C,,f2.50a,,
+1506,"Alpine, Tex.",1,TX,C,4.52p,3.15a,,
+1537,"Marathon, Tex.",0,TX,C,f5.33p,4.02a,,
+1553,"Haymond, Tex.",0,TX,C,,f4.27a,,
+1561,"Tesnus, Tex.",0,TX,C,,4.39a,,
+1572,"Rosenfeld, Tex.",0,TX,C,,,,
+1581,"Longfellow, Tex.",0,TX,C,,f5.12a,,
+1589,"Emerson, Tex.",0,TX,C,,,,
+1597,"Sanderson, Tex.",1,TX,C,ar f7.00p / lv f7.10p,ar 5.40a / lv 6.01a,,
+1619,"Dryden, Tex.",0,TX,C,,6.37a,,
+1629,"Shaw, Tex.",0,TX,C,,,,
+1639,"Malvado, Tex.",0,TX,C,,,,
+1651,"Pumpville, Tex.",0,TX,C,,f7.27a,,
+1667,"Langtry, Tex.",0,TX,C,,7.46a,,
+1679,"Shumla, Tex.",0,TX,C,,,,
+1683,"High Bridge (Pecos River), Tex.",0,TX,C,,,,
+1697,"Comstock, Tex.",0,TX,C,,8.37a,,
+1711,"Bullis, Tex.",0,TX,C,,,,
+1717,"Devil's River, Tex.",0,TX,C,,f9.08a,,
+1722,"McKees, Tex.",0,TX,C,,,,
+1731,"Del Rio, Tex.",1,TX,C,ar f10.10p / lv f10.20p,ar 9.35a / lv 9.55a,,
+1743,"Amanda, Tex.",0,TX,C,,,,
+1754,"Standart, Tex.",0,TX,C,,,,
+1758,"Pinto, Tex.",0,TX,C,,,,
+1768,"Spofford, Tex.",1,TX,C,,10.42a,,
+1776,"Anacacho, Tex.",0,TX,C,,,,
+1781,"Pavo, Tex.",0,TX,C,,,,
+1785,"Odlaw, Tex.",0,TX,C,,,,
+1790,"Cline, Tex.",0,TX,C,,f11.10a,,
+1796,"Obi, Tex.",0,TX,C,,,,
+1802,"Hacienda, Tex.",0,TX,C,,,,
+1809,"Uvalde, Tex.",1,TX,C,,11.41a,,
+1814,"Inge, Tex.",0,TX,C,,,,
+1820,"Knippa, Tex.",0,TX,C,,f11.58a,,
+1826,"Yucca, Tex.",0,TX,C,,,,
+1830,"Sabinal, Tex.",0,TX,C,,12.15p,,
+1838,"Seco, Tex.",0,TX,C,,,,
+1843,"D'Hanis, Tex.",0,TX,C,,f12.33p,,
+1851,"Hondo, Tex.",1,TX,C,,12.48p,,
+1861,"Dunlay, Tex.",0,TX,C,,,,
+1869,"Noonan, Tex.",0,TX,C,,,,
+1876,"Lacoste, Tex.",0,TX,C,,f1.26p,,
+1883,"Macdona, Tex.",0,TX,C,,,,
+1901,"San Antonio, Tex.",1,TX,C,ar 1.45a / lv *2.10a,ar 2.15p / lv *2.55p,lv *11.20p,
+1916,"Randolph Field, Tex.",0,TX,C,,3.23p,11.48p,
+1917,"Schertz, Tex.",0,TX,C,,,,
+1925,"Marion, Tex.",0,TX,C,,,12.09a,
+1936,"Seguin, Tex.",1,TX,C,,3.55p,12.36a,
+1945,"Kingsbury, Tex.",0,TX,C,,,f12.50a,
+1957,"Luling, Tex.",1,TX,C,,4.27p,1.10a,
+1966,"Harwood, Tex.",0,TX,C,,,f1.25a,
+1979,"Waelder, Tex.",0,TX,C,,5.02p,1.44a,
+1990,"Flatonia, Tex.",1,TX,C,,5.20p,2.04a,
+2003,"Schulenburg, Tex.",1,TX,C,,5.47p,2.28a,
+2011,"Weimar, Tex.",0,TX,C,,5.57p,2.38a,
+2016,"Borden, Tex.",0,TX,C,,,,
+2020,"Glidden, Tex.",0,TX,C,,,3.00a,
+2026,"Columbus, Tex.",1,TX,C,,6.21p,3.10a,
+2041,"Eagle Lake, Tex.",1,TX,C,,6.45p,3.38a,
+2058,"East Bernard, Tex.",0,TX,C,,,4.10a,
+2074,"Rosenberg, Tex.",1,TX,C,,7.32p,4.40a,
+2077,"Richmond, Tex.",0,TX,C,,,4.50a,
+2085,"Sugar Land, Tex.",0,TX,C,,,5.05a,
+2092,"Missouri City, Tex.",0,TX,C,,,f5.20a,
+2111,"Houston (Grand Central Station), Tex.",1,TX,C,ar 7.15a / lv *7.45a,ar 8.35p / lv *9.40p,ar 6.00a / lv *8.40a,lv *8.00p
+2132,"Crosby, Tex.",0,TX,C,,,f9.10a,
+2147,"Dayton, Tex.",0,TX,C,,,f9.28a,8.48p
+2153,"Liberty, Tex.",0,TX,C,,,9.40a,8.59p
+2165,"Devers, Tex.",0,TX,C,,,f9.55a,
+2175,"Nome, Tex.",0,TX,C,,,f10.07a,
+2195,"Beaumont, Tex.",1,TX,C,9.26a,11.36p,10.44a,10.03p
+2217,"Orange, Tex.",1,TX,C,,12.12a,11.19a,10.40p
+2232,"Vinton, La.",0,LA,C,,,11.49a,
+2245,"Sulphur, La.",0,LA,C,,,12.09p,f11.33p
+2255,"Lake Charles, La.",1,LA,C,10.46a,1.28a,12.34p,12.01a
+2267,"Iowa, La.",0,LA,C,,,,
+2278,"Welsh, La.",0,LA,C,,,1.05p,f12.32a
+2288,"Jennings, La.",1,LA,C,,2.24a,1.20p,12.49a
+2293,"Mermentau, La.",0,LA,C,,,,
+2299,"Midland, La.",0,LA,C,,,,
+2307,"Crowley, La.",1,LA,C,,2.52a,1.48p,1.22a
+2313,"Rayne, La.",0,LA,C,,,2.00p,f1.33a
+2329,"Lafayette, La.",1,LA,C,ar f12.20p / lv f12.25p,ar 3.25a / lv 3.35a,ar 2.28p / lv 2.38p,ar 2.00a / lv 2.10a
+2335,"Broussard, La.",0,LA,C,,,,
+2341,"Cade, La.",0,LA,C,,,,
+2346,"Segura, La.",0,LA,C,,,,
+2348,"New Iberia, La.",1,LA,C,,4.04a,3.10p,2.44a
+2353,"Olivier, La.",0,LA,C,,,,
+2359,"Jeanerette, La.",0,LA,C,,,3.29p,f3.01a
+2364,"Adeline, La.",0,LA,C,,,,
+2368,"Baldwin, La.",0,LA,C,,,,
+2372,"Franklin, La.",1,LA,C,,,3.52p,f3.22a
+2378,"Bayou Sale, La.",0,LA,C,,,,
+2387,"Patterson, La.",0,LA,C,,,,
+2392,"Berwick, La.",0,LA,C,,,4.28p,
+2393,"Morgan City, La.",1,LA,C,,,4.43p,4.06a
+2401,"Boeuf, La.",0,LA,C,,,,
+2406,"Gibson, La.",0,LA,C,,,f5.00p,f4.25a
+2409,"Donner, La.",0,LA,C,,,,
+2419,"Schriever, La.",1,LA,C,,5.54a,5.23p,4.50a
+2422,"Lafourche, La.",0,LA,C,,,,
+2434,"Raceland Junction, La.",1,LA,C,,,5.56p,5.22a
+2442,"Des Allemands, La.",0,LA,C,,,6.17p,
+2450,"Boutte, La.",0,LA,C,,,,
+2463,"West Bridge Junction, La.",0,LA,C,,,,
+2469,"East Bridge Junction, La.",0,LA,C,,,,
+2472,"Carrollton Avenue, La.",0,LA,C,4.03p,7.18a,7.14p,6.33a
+2474,"New Orleans (Union Station), La.",1,LA,C,ar 4.15p,ar 7.30a,ar 7.30p,ar 6.45a

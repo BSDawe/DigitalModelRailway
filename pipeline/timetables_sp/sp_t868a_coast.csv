@@ -1,0 +1,20 @@
+# Southern Pacific, San Francisco to Los Angeles via the Coast Line (March, 1948; California Daylight Saving time).
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# Buses (y) not entered: Santa Cruz / Watsonville - Watsonville Junction, Pacific Grove - Monterey - Del Monte - Salinas; No. 98 Salinas "y10.17" is the bus from Monterey.
+# Train names are not printed on this page.
+#train col=No98 num=98 dir=down days="daily" kind=passenger note="No. 98, San Francisco - Los Angeles (Coast Line)."
+#train col=No72 num=72 dir=down days="daily" kind=passenger note="No. 72, San Francisco - Los Angeles (Coast Line)."
+#train col=No96 num=96 dir=down days="daily" kind=passenger note="No. 96, San Francisco - Los Angeles (Coast Line)."
+#train col=No70 num=70 dir=down days="daily" kind=passenger note="No. 70, San Francisco - Los Angeles (Coast Line)."
+#train col=No76 num=76 dir=down days="daily" kind=passenger note="No. 76, San Francisco - Los Angeles (Coast Line)."
+mile,station,principal,prov,tz,No98,No72,No96,No70,No76
+0,"San Francisco (Third Street), Calif.",1,CA,D,lv *8.15a,lv *8.20a,lv *12.15p,lv *7.00p,lv *9.00p
+16,"Burlingame, Calif.",0,CA,D,,8.45a,,7.21p,9.23p
+30,"Palo Alto, Calif.",0,CA,D,,9.05a,,7.39p,9.42p
+47,"San Jose, Calif.",1,CA,D,9.12a,9.45a,1.08p,8.15p,10.12p
+97,"Watsonville Junction, Calif.",0,CA,D,,ar 11.00a / lv 11.15a,ar 2.04p / lv 2.05p,ar 9.28p / lv 9.35p,ar 11.17p / lv 11.25p
+114,"Salinas, Calif.",1,CA,D,10.35a,11.59a,2.30p,10.05p,11.55p
+248,"San Luis Obispo, Calif.",1,CA,D,1.20p,4.10p,5.14p,1.30a,3.11a
+367,"Santa Barbara, Calif.",1,CA,D,3.42p,8.25p,7.33p,5.10a,6.10a
+464,"Glendale, Calif.",1,CA,D,5.40p,11.38p,9.35p,7.38a,8.39a
+470,"Los Angeles, Calif.",1,CA,D,ar 6.00p,ar 12.01a,ar 9.55p,ar 8.00a,ar 9.00a

@@ -1,0 +1,26 @@
+# Southern Pacific (the former El Paso & Southwestern), eastbound Tucson - Fairbank - Bisbee Junction - Douglas - Columbus - El Paso (March, 1948; Mountain time).
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# Miles from San Francisco as printed (to Mastodon 1297); El Paso entered as 1311 (Mastodon - El Paso 14, from the westbound table; the page prints El Paso 1284, by Lordsburg).
+# Bisbee Junction - Bisbee buses not entered (Nos. 4, 40, 48, 44: Bisbee Junc. lve. 2.42 a.m., 7.58 a.m., 2.17 p.m., 2.17 p.m.; from Bisbee *2.12 a.m., *7.28 a.m., *1.40 p.m.).
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare)."
+#train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago."
+#train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 48 (via Douglas and Columbus)."
+#train col=No44 num=44 dir=down days="daily" kind=passenger note="No. 44 (via Douglas and Columbus)."
+mile,station,principal,prov,tz,No4,No40,No48,No44
+972,"Tucson, Ariz.",1,AZ,M,lv 12.28a,lv 5.40a,lv 11.10a,lv 11.30a
+987,"Esmond, Ariz.",0,AZ,M,,,,
+991,"Vail, Ariz.",0,AZ,M,,,,
+1001,"Pantano, Ariz.",0,AZ,M,,,,
+1012,"Mescal, Ariz.",0,AZ,M,,,f12.15p,
+1036,"Fairbank, Ariz.",0,AZ,M,,,12.49p,1.10p
+1046,"Lewis Springs, Ariz.",0,AZ,M,,,f1.07p,
+1057,"Hereford, Ariz.",0,AZ,M,,,1.25p,1.40p
+1069,"Naco, Ariz.",0,AZ,M,,,1.44p,f2.00p
+1073,"Bisbee Junction, Ariz.",0,AZ,M,f2.37a,f7.53a,1.55p,2.12p
+1095,"Douglas, Ariz.",1,AZ,M,ar 3.00a / lv 3.05a,ar 8.20a / lv 8.28a,ar 2.25p / lv 2.35p,ar 2.48p / lv 3.00p
+1109,"Cazador, Ariz.",0,AZ,M,,,,
+1147,"Rodeo, N. Mex.",0,NM,M,,,3.48p,4.13p
+1194,"Hachita, N. Mex.",0,NM,M,,,4.57p,f5.22p
+1238,"Columbus, N. Mex.",1,NM,M,,,5.50p,6.15p
+1297,"Mastodon, N. Mex.",0,NM,M,,,,
+1311,"El Paso (Union Station), Tex.",1,TX,M,ar 6.50a,ar 1.00p,ar 7.20p,ar 7.45p

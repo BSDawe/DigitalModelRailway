@@ -1,0 +1,22 @@
+# Southern Pacific (the former El Paso & Southwestern), westbound El Paso - Columbus - Douglas - Bisbee Junction - Tucson (January 4, 1948; Mountain time).
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Miles from El Paso as printed (339 to Tucson; 312 by Lordsburg). Bisbee Junction - Bisbee is a bus (not entered): Nos. 3 lve. 5.15 a.m. arr. Bisbee 5.35, 5 3.07 / 3.27 p.m.,
+# 39 10.52 / 11.12 p.m.; from Bisbee *4.45 a.m. (3), *1.40 p.m. (5), *2.42 p.m. (47), *10.22 p.m. (39) to Bisbee Junction. Mastodon - Rodeo: No. 3 and No. 39 print dashes.
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 3, Chicago - Los Angeles (streamliner, extra fare; via Columbus and Douglas)."
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 5, New Orleans - Los Angeles (via Columbus and Douglas)."
+#train col=No47 num=47 dir=down days="daily" kind=passenger note="No. 47, El Paso - Douglas - Tucson - Phoenix - Los Angeles (via Columbus and Douglas)."
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 39, Chicago - Los Angeles (via Columbus and Douglas)."
+mile,station,principal,prov,tz,No3,No5,No47,No39
+0,"El Paso (Union Station), Tex.",1,TX,M,lv *12.55a,lv *8.50a,lv *10.00a,lv *5.45p
+14,"Mastodon, N. Mex.",0,NM,M,,,,
+73,"Columbus, N. Mex.",1,NM,M,,10.25a,11.50a,
+117,"Hachita, N. Mex.",0,NM,M,,f11.25a,12.55p,
+165,"Rodeo, N. Mex.",0,NM,M,,12.35p,1.55p,
+202,"Cazador, Ariz.",0,AZ,M,,,,
+216,"Douglas, Ariz.",1,AZ,M,ar 4.40a / lv 4.45a,ar 1.40p / lv 1.55p,ar 3.00p / lv 3.15p,ar 10.10p / lv 10.17p
+238,"Bisbee Junction, Ariz.",0,AZ,M,f5.10a,2.42p,3.57p,f10.47p
+242,"Naco, Ariz.",0,AZ,M,,2.49p,4.05p,
+254,"Hereford, Ariz.",0,AZ,M,,3.07p,4.25p,
+265,"Lewis Springs, Ariz.",0,AZ,M,,,f4.38p,
+275,"Fairbank, Ariz.",0,AZ,M,,3.35p,4.55p,
+339,"Tucson, Ariz.",1,AZ,M,ar 7.00a,ar 4.55p,ar 6.15p,ar 12.45a

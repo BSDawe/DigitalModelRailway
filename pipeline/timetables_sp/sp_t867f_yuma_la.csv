@@ -1,0 +1,36 @@
+# Southern Pacific, westbound Yuma - Niland - Indio - Colton - Los Angeles (April, 1948; California Daylight Saving time, as printed).
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Signs entered as flag stops: a (No. 1 Niland, No. 3 Colton), d (No. 3 Indio), : (No. 3 Palm Springs), g (No. 3 Pomona), z (Nos. 5, 43, 1: stops to discharge / entrain, see
+# the page's notes). No. 43 at Banning and Beaumont "z" with the diamond sign, no time: not entered; No. 47 Cabazon "f -": not entered.
+# No. 39 runs Yuma - Mexicali - Calexico - El Centro - Niland (sp_t867g_imperial.csv).
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 3, Chicago - Los Angeles."
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 5, New Orleans - Los Angeles."
+#train col=No43 num=43 dir=down days="daily" kind=passenger note="No. 43, to Los Angeles."
+#train col=No47 num=47 dir=down days="daily" kind=passenger note="No. 47, to Los Angeles."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 1, New Orleans - Los Angeles."
+mile,station,principal,prov,tz,No3,No5,No43,No47,No1
+1753,"Yuma, Ariz.",1,AZ,D,lv *12.59p,lv *12.10a,lv *1.15a,lv *2.50a,lv *4.25a
+1769,"Ogilby, Calif.",0,CA,D,,,,,
+1818,"Niland, Calif.",1,CA,D,2.07p,2.00a,3.05a,4.40a,f5.42a
+1848,"Salton, Calif.",0,CA,D,,,,,
+1862,"Mecca, Calif.",0,CA,D,,f3.12a,f3.53a,f5.32a,
+1868,"Thermal, Calif.",0,CA,D,,f3.20a,f4.00a,f5.50a,
+1872,"Coachella, Calif.",0,CA,D,,f3.25a,,f5.58a,
+1875,"Indio, Calif.",1,CA,D,f3.02p,3.45a,4.20a,6.20a,6.54a
+1903,"Palm Springs, Calif.",1,CA,D,f3.36p,f4.35a,5.10a,7.10a,f7.32a
+1912,"Cabazon, Calif.",0,CA,D,,,,,
+1918,"Banning, Calif.",0,CA,D,,f5.10a,,7.45a,
+1924,"Beaumont, Calif.",0,CA,D,,f5.25a,,8.00a,8.07a
+1939,"Redlands, Calif.",1,CA,D,,f5.55a,f6.20a,,
+1943,"Loma Linda, Calif.",0,CA,D,,,,,
+1947,"Colton, Calif.",1,CA,D,f4.51p,6.20a,6.40a,9.10a,8.55a
+1951,"Bloomington, Calif.",0,CA,D,,,,,
+1962,"Guasti, Calif.",0,CA,D,,,,,
+1966,"Ontario, Calif.",0,CA,D,,f6.49a,f7.06a,9.38a,
+1972,"Pomona, Calif.",1,CA,D,f5.21p,6.59a,f7.16a,9.48a,f9.29a
+1985,"Puente, Calif.",0,CA,D,,,,,
+1988,"Bassett, Calif.",0,CA,D,,,,,
+1991,"El Monte, Calif.",0,CA,D,,f7.27a,f7.41a,f10.15a,
+1995,"San Gabriel, Calif.",0,CA,D,,,,,
+1998,"Alhambra, Calif.",1,CA,D,5.55p,7.40a,7.51a,10.25a,10.04a
+2004,"Los Angeles, Calif.",1,CA,D,ar 6.15p,ar 8.00a,ar 8.10a,ar 10.45a,ar 10.25a

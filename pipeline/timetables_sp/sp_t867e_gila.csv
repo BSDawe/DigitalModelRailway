@@ -1,0 +1,26 @@
+# Southern Pacific, westbound Tucson - Picacho - Maricopa - Gila - Wellton - Yuma, the main line (January 4, 1948; Mountain time): No. 5 only.
+# Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Picacho: No. 5 "i" (stops on flag for Gila line and Los Angeles passengers), no time; Toltec "b c", no time: not entered.
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 5 (by Maricopa and Gila)."
+mile,station,principal,prov,tz,No5
+1502,"Tucson, Ariz.",1,AZ,M,lv 5.20p
+1514,"Cortaro, Ariz.",0,AZ,M,
+1519,"Rillito, Ariz.",0,AZ,M,
+1524,"Marana, Ariz.",0,AZ,M,
+1528,"Naviska, Ariz.",0,AZ,M,
+1535,"Red Rock, Ariz.",0,AZ,M,
+1548,"Picacho, Ariz.",0,AZ,M,
+1553,"Eloy, Ariz.",0,AZ,M,6.25p
+1557,"Toltec, Ariz.",0,AZ,M,
+1567,"Casa Grande, Ariz.",1,AZ,M,6.50p
+1588,"Maricopa, Ariz.",1,AZ,M,7.22p
+1630,"Gila, Ariz.",0,AZ,M,8.40p
+1659,"Sentinel, Ariz.",0,AZ,M,9.22p
+1674,"Aztec, Ariz.",0,AZ,M,f9.40p
+1679,"Dateland, Ariz.",0,AZ,M,f9.49p
+1693,"Mohawk, Ariz.",0,AZ,M,f10.11p
+1702,"Colfred, Ariz.",0,AZ,M,
+1709,"Tacna, Ariz.",0,AZ,M,
+1715,"Wellton, Ariz.",0,AZ,M,f10.45p
+1739,"Blaisdell, Ariz.",0,AZ,M,
+1753,"Yuma, Ariz.",1,AZ,M,ar 11.40p

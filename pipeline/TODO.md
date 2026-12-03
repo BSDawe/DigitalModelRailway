@@ -9,6 +9,15 @@ Last updated 3 December 2026 (Version 307).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] SP Sunset and Golden State Routes (Brendan, 3 Dec 2026): Official Guide pages 866 - 869 TRANSCRIBED, NOT BUILT (track to follow from Brendan). Files (timetables_sp/):
+  sp_t007a (Table 7 westbound New Orleans - San Antonio - El Paso), sp_t008a (Table 8 Golden State westbound, SP part Tucumcari - El Paso; Rock Island rows in its head),
+  sp_t867a - k (page 867 westbound, by route: El Paso - Lordsburg - Tucson, El Paso - Douglas - Tucson, Bowie - Globe, Tucson - Phoenix - Yuma, Tucson - Gila - Yuma, Yuma - Los
+  Angeles, No. 39 by Mexicali and the Imperial Valley, the Inter-California / SD&AE trains, the Coast Line and San Joaquin Los Angeles - San Francisco), sp_t868a - j (the same
+  eastbound), sp_t010a (Table 10 eastbound El Paso - New Orleans), sp_t011a (Table 11 El Paso - Tucumcari; Rock Island rows in its head). Scans: private repo scans/og1948_sp/sp_p866 - 869.
+  Tables 12 and 16 do not exist; 13 and 14 are condensed Overland tables (not needed; Brendan). California times are California Daylight Saving time (Brendan: SP prints so).
+  New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central; tracks to follow.
+  Not entered: buses (Galveston, Bisbee, Monterey / Santa Cruz), the Eagle Pass branch (no times), No. 30 (via Cuero), the Oakland Lark section; signs as listed in each file's head.
+  Rock Island (Chicago / Memphis - Tucumcari) and the C&S (Denver - Dalhart) would need their own track and colours.
 - [ ] SP Sunset Route, Salton Sea (Brendan, 3 Dec 2026, for a future build): the Mississippi Rails SP trace lacks the Salton Sea reroute; his NTAD export (UP Yuma subdivision,
   21 pieces, about -116.13 to -115.51) is in the private repo, traces/msrails/SP_Salton_Sea_NTAD.txt (tab-separated, WKT). Use it in place of the KMZ line there when the Sunset Route comes in.
 - [ ] Western Pacific (V305, V306): Salt Lake City (Rio Grande depot) is Claude's approximate point; Winnemucca, Wells, Stockton and the rest by town points or printed mileage.

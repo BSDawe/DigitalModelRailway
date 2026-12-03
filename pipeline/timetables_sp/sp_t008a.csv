@@ -1,0 +1,55 @@
+# Southern Pacific Table 8, Golden State Route, Chicago to El Paso (January, 1948), Official Guide, May 1948, page 866 (Brendan's images, 3 Dec 2026). Entered: the SP
+# (El Paso & Southwestern) part, Tucumcari - El Paso, Mountain time; miles from Chicago as printed. Westbound only on this page.
+# Columns: No. 39 Imperial, No. 3 Golden State (streamliner, extra fare), No. 43 (no name printed).
+# Rock Island part (C.R.I.&P., Central time; NOT entered, connecting sections printed above the SP rows):
+#  No. 39: Chicago lve. *11.00 a.m., Davenport 2.53 p.m., Kansas City arr. 10.15 p.m.; Minneapolis *12.01 p.m., St. Paul 12.25, Des Moines 5.03, Kansas City 9.15 p.m.;
+#   St. Louis (Mo. Pac.) *4.00 p.m., Kansas City 9.00; St. Louis (Wabash) *4.00 p.m., Kansas City 9.00; Kansas City lve. *10.45 p.m., Topeka 12.10 a.m., Herington 2.15,
+#   McPherson (sign, no time), Hutchinson 3.44, Liberal 7.45, Dalhart arr. 10.00, lve. 10.05, Tucumcari arr. 11.50 a.m.; Denver (C.&S.) lve. *7.00 p.m., Colorado Springs
+#   9.05, Pueblo 10.20, Trinidad 1.40 a.m., Dalhart arr. 8.00, Dalhart (C.R.I.&P.) lve. 10.05, Tucumcari arr. 11.50 a.m.
+#  No. 3: Chicago lve. *10.15 p.m., Davenport o1.47 a.m., Kansas City arr. 8.25; Minneapolis *7.30 p.m., St. Paul 8.15, Des Moines 2.40 a.m., Kansas City 7.50;
+#   St. Louis (Mo. Pac.) *11.50 p.m., Kansas City 7.30; St. Louis (Wabash) *11.59 p.m., Kansas City 7.35; Kansas City lve. *8.40 a.m., Topeka 9.50, Herington 11.30,
+#   McPherson (p sign, no time), Hutchinson 12.50 p.m., Liberal 4.10, Dalhart arr. 5.57, lve. 6.01, Tucumcari arr. 7.45 p.m.
+#  No. 43: Chicago lve. *6.20 p.m., Davenport 10.40, Kansas City arr. 6.50 a.m.; Kansas City lve. *7.20 a.m., Topeka 8.50, Herington 11.10, McPherson 12.35 p.m.,
+#   Hutchinson 1.30, Liberal 6.45, Texhoma 8.10, Dalhart arr. 9.30, lve. 9.40, Tucumcari arr. 12.20 a.m.; Memphis (C.R.I.&P.) lve. *9.15 p.m., Little Rock 1.15 a.m.,
+#   Oklahoma City 12.12 p.m., El Reno 1.15, Amarillo 8.35, Tucumcari arr. 11.45 p.m.
+# Signs: f flag; Psi (No. 39 at Orogrande 4.25: "stops on flag to take revenue passengers for Los Angeles or beyond, also to discharge revenue passengers from Kansas City or
+# beyond"): entered as a flag stop.
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 39, Chicago - Los Angeles (Rock Island to Tucumcari; SP from Tucumcari, to El Paso on this table)."
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 3, Chicago - Los Angeles (streamliner, extra fare; Rock Island to Tucumcari)."
+#train col=No43 num=43 dir=down days="daily" kind=passenger note="No. 43, Chicago / Memphis - Tucumcari - El Paso (Rock Island to Tucumcari)."
+mile,station,principal,prov,tz,No39,No3,No43
+1128,"Tucumcari, N. Mex.",1,NM,M,lv *11.05a,lv *7.00p,lv *11.50p
+1133,"Hargis, N. Mex.",0,NM,M,,,
+1148,"Montoya, N. Mex.",0,NM,M,,,12.22a
+1154,"Simmons, N. Mex.",0,NM,M,,,
+1160,"Newkirk, N. Mex.",0,NM,M,,,12.42a
+1171,"Cuervo, N. Mex.",0,NM,M,,,12.55a
+1177,"Los Tanos, N. Mex.",0,NM,M,,,
+1180,"Hawks, N. Mex.",0,NM,M,,,
+1187,"Santa Rosa, N. Mex.",1,NM,M,,,1.25a
+1191,"Pintado, N. Mex.",0,NM,M,,,
+1196,"Arabella, N. Mex.",0,NM,M,,,
+1208,"Pastura, N. Mex.",0,NM,M,,,2.01a
+1216,"Winkle, N. Mex.",0,NM,M,,,
+1229,"Vaughn, N. Mex.",1,NM,M,,,2.45a
+1238,"Indiole, N. Mex.",0,NM,M,,,
+1245,"Duran, N. Mex.",0,NM,M,,,3.08a
+1256,"Torrance, N. Mex.",0,NM,M,,,
+1264,"Corona, N. Mex.",0,NM,M,,,3.38a
+1272,"Gallinas, N. Mex.",0,NM,M,,,
+1281,"Tecolote, N. Mex.",0,NM,M,,,
+1292,"Ancho, N. Mex.",0,NM,M,,,4.15a
+1315,"Carrizozo, N. Mex.",1,NM,M,ar 2.42p / lv 2.50p,ar 10.06p / lv 10.11p,ar 4.45a / lv 5.05a
+1331,"Oscura, N. Mex.",0,NM,M,,,
+1343,"Three Rivers, N. Mex.",0,NM,M,,,5.42a
+1352,"Temporal, N. Mex.",0,NM,M,,,
+1360,"Tularosa, N. Mex.",0,NM,M,,,6.08a
+1372,"Alamogordo, N. Mex.",1,NM,M,f3.47p,,6.35a
+1383,"Valmont, N. Mex.",0,NM,M,,,
+1398,"Paxton, N. Mex.",0,NM,M,,,
+1404,"Turquoise, N. Mex.",0,NM,M,,,
+1410,"Orogrande, N. Mex.",0,NM,M,f4.25p,,f7.20a
+1437,"Newman, Tex.",0,TX,M,,,f7.59a
+1446,"Pancho, Tex.",0,TX,M,,,
+1454,"Fort Bliss, Tex.",0,TX,M,,,
+1459,"El Paso (Union Station), Tex.",1,TX,M,ar 5.25p,ar 12.35a,ar 8.30a

@@ -1,0 +1,36 @@
+# Southern Pacific, eastbound Los Angeles - Colton - Indio - Niland - Yuma (California Daylight Saving time; miles from San Francisco).
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# Signs entered as flag stops: a, b, c, o, r, n (see the page's notes: stops on signal to receive passengers for Wellton / Phoenix / Tucumcari / El Paso / east of Wellton, etc.).
+# No. 44 at Beaumont and Banning "r" with the box sign, no time; No. 2 Niland arr. "- -", lve. o6.26: entered as a stop at 6.26. No. 40 runs by El Centro and Mexicali
+# (sp_t868d_imperial.csv).
+#train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare)."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
+#train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 48, Los Angeles - El Paso (via Phoenix and Douglas); "44-48" east of El Paso."
+#train col=No44 num=44 dir=down days="daily" kind=passenger note="No. 44, Los Angeles - El Paso (via Phoenix and Douglas); "44-48" east of El Paso."
+#train col=No6 num=6 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 6, Los Angeles - New Orleans."
+mile,station,principal,prov,tz,No4,No2,No48,No44,No6
+470,"Los Angeles, Calif.",1,CA,D,lv *1.30p,lv *1.45p,lv *7.00p,lv *9.10p,lv *9.30p
+476,"Alhambra, Calif.",1,CA,D,1.48p,2.05p,7.20p,9.31p,9.50p
+479,"San Gabriel, Calif.",0,CA,D,,,,,
+483,"El Monte, Calif.",0,CA,D,,,,f9.41p,f10.00p
+485,"Bassett, Calif.",0,CA,D,,,,,
+489,"Puente, Calif.",0,CA,D,,,,,
+502,"Pomona, Calif.",1,CA,D,f2.22p,f2.44p,8.03p,f10.13p,10.34p
+509,"Ontario, Calif.",0,CA,D,,,8.15p,f10.25p,f10.45p
+512,"Guasti, Calif.",0,CA,D,,,,,
+523,"Bloomington, Calif.",0,CA,D,,,,,
+527,"Colton, Calif.",1,CA,D,f2.51p,3.22p,8.50p,11.00p,11.18p
+531,"Loma Linda, Calif.",0,CA,D,,,,,
+534,"Redlands, Calif.",1,CA,D,,,f9.05p,f11.15p,f11.33p
+550,"Beaumont, Calif.",0,CA,D,,4.06p,9.43p,,f12.08a
+556,"Banning, Calif.",0,CA,D,,,9.55p,,f12.19a
+562,"Cabazon, Calif.",0,CA,D,,,10.05p,,
+571,"Palm Springs, Calif.",1,CA,D,f4.00p,f4.39p,10.25p,12.25a,f12.43a
+599,"Indio, Calif.",1,CA,D,f4.29p,5.20p,11.25p,1.10a,1.25a
+603,"Coachella, Calif.",0,CA,D,,,f11.40p,f1.17a,f1.33a
+606,"Thermal, Calif.",0,CA,D,,,f11.55p,f1.22a,f1.38a
+612,"Mecca, Calif.",0,CA,D,,,f12.05a,f1.29a,f1.46a
+626,"Salton, Calif.",0,CA,D,,,,,
+656,"Niland, Calif.",1,CA,D,5.22p,f6.26p,1.05a,2.23a,2.45a
+705,"Ogilby, Calif.",0,CA,D,,,f2.16a,,
+721,"Yuma, Ariz.",1,AZ,D,ar 6.34p,ar 7.45p,ar 2.50a,ar 3.45a,ar 4.10a

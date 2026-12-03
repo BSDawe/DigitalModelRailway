@@ -1,0 +1,26 @@
+# Southern Pacific, eastbound Yuma - Wellton - Gila - Maricopa - Picacho - Tucson, the main line (March, 1948; Mountain time): No. 6 Argonaut only.
+# Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# Toltec "t" with a check sign, no time: not entered.
+#train col=No6 num=6 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 6, Los Angeles - New Orleans."
+mile,station,principal,prov,tz,No6
+721,"Yuma, Ariz.",1,AZ,M,lv *4.30a
+735,"Blaisdell, Ariz.",0,AZ,M,
+758,"Wellton, Ariz.",0,AZ,M,f5.20a
+764,"Tacna, Ariz.",0,AZ,M,
+772,"Colfred, Ariz.",0,AZ,M,
+781,"Mohawk, Ariz.",0,AZ,M,f5.55a
+794,"Dateland, Ariz.",0,AZ,M,f6.20a
+800,"Aztec, Ariz.",0,AZ,M,f6.28a
+814,"Sentinel, Ariz.",0,AZ,M,6.50a
+844,"Gila, Ariz.",0,AZ,M,7.40a
+886,"Maricopa, Ariz.",1,AZ,M,8.50a
+907,"Casa Grande, Ariz.",1,AZ,M,9.30a
+917,"Toltec, Ariz.",0,AZ,M,
+921,"Eloy, Ariz.",0,AZ,M,10.00a
+926,"Picacho, Ariz.",0,AZ,M,
+940,"Red Rock, Ariz.",0,AZ,M,
+947,"Naviska, Ariz.",0,AZ,M,
+951,"Marana, Ariz.",0,AZ,M,
+955,"Rillito, Ariz.",0,AZ,M,
+961,"Cortaro, Ariz.",0,AZ,M,
+972,"Tucson, Ariz.",1,AZ,M,ar 11.00a
