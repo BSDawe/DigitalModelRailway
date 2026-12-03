@@ -1,0 +1,32 @@
+# Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
+# Southern Pacific (Texas & New Orleans), Houston - Hearne - Ennis - Dallas, "Double Daily Streamlined Service - Sunbeam and Hustler" (May 19, 1946), Official Guide, May 1948,
+# page 881 (table number not on the image). Column heads 1-17, 5-13, 3-15 / 16-4, 14-6, 18-2 (New Orleans and Galveston connections, not entered). The 1-45, 3-43, 42-4, 46-2
+# columns are the Austin trains of Table 74. Signs: Psi / dagger-like marks on the Hustler between Houston and Hempstead (no times), a (stops on flag), b (College Station for the
+# Sunbeam), # and box on The Owl: entered only where a time is printed.
+#train col=17 num=17 dir=down days="daily" kind=passenger name="The Owl" note="The Owl, No. 17, Houston - Dallas (Fort Worth section from Ennis)."
+#train col=13 num=13 dir=down days="daily" kind=passenger name="Sunbeam" note="Sunbeam, No. 13 (streamlined), Houston - Dallas."
+#train col=15 num=15 dir=down days="daily" kind=passenger name="Hustler" note="Hustler, No. 15 (streamlined), Houston - Dallas."
+#train col=16 num=16 dir=up days="daily" kind=passenger name="Hustler" note="Hustler, No. 16 (streamlined), Dallas - Houston."
+#train col=14 num=14 dir=up days="daily" kind=passenger name="Sunbeam" note="Sunbeam, No. 14 (streamlined), Dallas - Houston."
+#train col=18 num=18 dir=up days="daily" kind=passenger name="The Owl" note="The Owl, No. 18, Dallas - Houston (Fort Worth section to Ennis)."
+mile,station,principal,prov,tz,17,13,15,16,14,18
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *11.30p,lv *4.45p,lv *8.00a,ar 2.05p,ar 9.25p,ar 6.30a
+44,"Prairie View, Tex.",0,TX,C,f12.23a,,,,,f5.34a
+49,"Hempstead, Tex.",1,TX,C,12.35a,,8.53a,f1.08p,,
+70,"Navasota, Tex.",0,TX,C,1.08a,,9.17a,12.43p,,5.04a
+94,"College Station, Tex.",0,TX,C,1.46a,f6.12p,9.50a,12.10p,f7.54p,4.27a
+98,"Bryan, Tex.",1,TX,C,2.00a,,10.00a,11.56a,,4.15a
+119,"Hearne, Tex.",1,TX,C,ar 2.30a / lv 2.40a,,10.25a,11.30a,,ar 3.35a / lv 3.40a
+127,"Calvert, Tex.",0,TX,C,2.55a,,10.36a,11.16a,,3.21a
+141,"Bremond, Tex.",0,TX,C,3.30a,,11.00a,11.00a,,3.03a
+152,"Kosse, Tex.",0,TX,C,f3.46a,,f11.13a,f10.42a,,f2.38a
+160,"Thornton, Tex.",0,TX,C,3.57a,,f11.22a,f10.31a,,2.28a
+168,"Groesbeeck, Tex.",0,TX,C,4.12a,,11.35a,10.20a,,2.17a
+180,"Mexia, Tex.",1,TX,C,4.32a,,11.50a,10.03a,,1.57a
+187,"Wortham, Tex.",0,TX,C,f4.42a,,11.59a,9.52a,,f1.38a
+197,"Richland, Tex.",0,TX,C,,,f12.10p,f9.41a,,
+209,"Corsicana, Tex.",1,TX,C,5.20a,,12.28p,9.28a,,1.13a
+230,"Ennis, Tex.",1,TX,C,ar 5.45a / lv 6.00a,,ar 12.55p / lv 1.00p,ar 8.55a / lv 9.00a,,ar 12.20a / lv 12.35a
+237,"Palmer, Tex.",0,TX,C,,,f1.11p,f8.44a,,
+245,"Ferris, Tex.",0,TX,C,,,f1.21p,f8.35a,,
+264,"Dallas (Union Station), Tex.",1,TX,C,ar 6.55a,ar 9.10p,ar 1.50p,lv *8.10a,lv *5.00p,lv *11.30p

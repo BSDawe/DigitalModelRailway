@@ -1,0 +1,27 @@
+# Official Guide, May 1948, page 880 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p880_*.png). Central time.
+# Southern Pacific Table 53, Houston - Rosenberg - Victoria - Beeville - Skidmore - Sinton - Corpus Christi (April 4, 1948). Nos. 303 / 304, daily. Nos. 301 / 302 Houston - Victoria
+# are Table 68's trains (sp_t068). Miles Beeville - Corpus Christi printed from Beeville (0 - 56): entered 184 plus. Signs a, b, c (Missouri City, Sugar Land, Richmond) with no
+# times: not entered.
+#train col=303 num=303 dir=down days="daily" kind=passenger note="No. 303, Houston - Victoria - Corpus Christi."
+#train col=304 num=304 dir=up days="daily" kind=passenger note="No. 304, Corpus Christi - Victoria - Houston."
+mile,station,principal,prov,tz,303,304
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *9.40p,ar 6.55a
+37,"Rosenberg, Tex.",1,TX,C,10.38p,5.55a
+63,"Wharton, Tex.",1,TX,C,11.20p,5.07a
+77,"El Campo, Tex.",0,TX,C,11.43p,4.45a
+87,"Louise, Tex.",0,TX,C,11.57p,
+95,"Ganado, Tex.",0,TX,C,12.06a,4.18a
+104,"Edna, Tex.",0,TX,C,12.21a,4.04a
+123,"Foster Field, Tex.",0,TX,C,,f3.38a
+129,"Victoria, Tex.",1,TX,C,ar 12.55a / lv 1.00a,ar 3.20a / lv 3.30a
+145,"Fannin, Tex.",0,TX,C,1.20a,f2.58a
+154,"Goliad, Tex.",0,TX,C,1.31a,2.46a
+170,"Berclair, Tex.",0,TX,C,1.56a,2.19a
+184,"Beeville, Tex.",1,TX,C,ar 2.20a / lv 2.30a,ar 1.46a / lv 1.58a
+195,"Skidmore, Tex.",0,TX,C,ar 2.45a / lv 3.15a,ar 12.50a / lv 1.25a
+202,"Papalote, Tex.",0,TX,C,f3.28a,f12.37a
+208,"St. Paul, Tex.",0,TX,C,f3.37a,f12.27a
+213,"Sinton, Tex.",0,TX,C,3.47a,12.21a
+222,"Taft, Tex.",0,TX,C,4.04a,12.06a
+229,"Gregory, Tex.",0,TX,C,4.20a,11.51p
+240,"Corpus Christi, Tex.",1,TX,C,ar 5.00a,lv *11.30p

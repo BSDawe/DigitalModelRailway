@@ -1,0 +1,7 @@
+# Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
+# The Owl's Fort Worth sections, Ennis - Fort Worth (Union Depot), from the Houston - Dallas table (May 19, 1946).
+#train col=17F num=17 dir=down days="daily" kind=passenger name="The Owl" note="The Owl, No. 17, Fort Worth section from Ennis."
+#train col=18F num=18 dir=up days="daily" kind=passenger name="The Owl" note="The Owl, No. 18, Fort Worth section to Ennis."
+mile,station,principal,prov,tz,17F,18F
+230,"Ennis, Tex.",1,TX,C,lv 6.05a,ar 12.05a
+285,"Fort Worth (Union Depot), Tex.",1,TX,C,ar 8.00a,lv *10.15p

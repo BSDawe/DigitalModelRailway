@@ -70,8 +70,10 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 ## Pages 879 - 883 (Louisiana, Texas, Arizona and New Mexico branches)
 - Table 37 (New Iberia - Salt Mine): the rows below I. & V. Junction toward Eunice are cut off on the image.
 - Table 39: 405 daily, 406 daily except Sunday as read; Franklin - Baldwin 45 min.
-- Table 53 (San Antonio - Houston - Corpus Christi - McAllen - Brownsville) and the Houston - Dallas / Fort Worth table ("Sunbeam" / "Hustler", page 881): NOT YET TRANSCRIBED
-  (dense images; next).
+- Table 53 (sp_t053a San Antonio - Brownsville, sp_t053b Houston - Corpus Christi): trains reverse at McAllen (Edinburg twice). Nos. 301 / 302 left to Table 68.
+- Houston - Dallas / Fort Worth (page 881, "Sunbeam" and "Hustler", May 19, 1946): table number not on the image, filed as sp_t062a / b. The Owl splits at Ennis (Dallas and
+  Fort Worth sections). No. 13 Sunbeam Houston - College Station 94 mi in 87 min. Its Austin columns showed Table 74's a.m. / p.m. were read wrongly: Nos. 45 (night) and 43 (morning)
+  corrected.
 - Table 54: Seabrook - Texas City 14 mi in 12 min (my miles?).
 - Table 57: No. 309 Kenedy arr. 1.30 a.m., lve. 3.50 a.m. (from Nordheim 10.51 p.m.): reading doubtful. Column heads "313-310" / "309-314" read as one train each way.
 - Table 64: Hicks - Tanglewood 7 mi in 5 - 6 min (miles?).

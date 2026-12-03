@@ -1,24 +1,24 @@
 # Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
 # Southern Pacific Table 74, Houston - Hempstead - Brenham - Giddings - Elgin - Austin (May 19, 1946). Trains "1-45" / "7-45" / "3-43" (westbound) and "42-4" / "46-2" /
-# "46-8" (eastbound), connecting from New Orleans and Galveston (those rows not entered); entered from Houston as Nos. 45, 43 and 42, 46. Signs to check (small image).
+# "46-8" (eastbound), connecting from New Orleans and Galveston (those rows not entered); entered from Houston as Nos. 45, 43 and 42, 46. No. 45 is the night train (Houston 11.35 p.m.) and No. 43 the morning train (8.05 a.m.), as the Houston - Dallas table prints.
 #train col=45 num=45 dir=down days="daily" kind=passenger note="No. 45, Houston - Austin (from Nos. 1, 7)."
 #train col=43 num=43 dir=down days="daily" kind=passenger note="No. 43, Houston - Austin (from No. 3)."
 #train col=42 num=42 dir=up days="daily" kind=passenger note="No. 42, Austin - Houston (to No. 4)."
 #train col=46 num=46 dir=up days="daily" kind=passenger note="No. 46, Austin - Houston (to Nos. 2, 8)."
 mile,station,principal,prov,tz,45,43,42,46
-0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *11.35a,lv *8.05p,ar 6.45p,ar 5.15a
-51,"Hempstead, Tex.",1,TX,C,ar 1.05p / lv 1.20p,ar 9.30p / lv 9.36p,ar 5.06p / lv 5.25p,ar 3.45a / lv 3.45a
-62,"Chapel Hill, Tex.",0,TX,C,1.30p,9.49p,4.55p,3.22a
-73,"Brenham, Tex.",1,TX,C,1.52p,10.02p,4.50p,3.00a
-85,"Mill Creek, Tex.",0,TX,C,f2.10p,f10.17p,f4.38p,f2.42a
-90,"Burton, Tex.",0,TX,C,2.28p,10.22p,4.29p,2.28a
-95,"Carmine, Tex.",0,TX,C,2.45p,10.35p,4.18p,2.14a
-102,"Ledbetter, Tex.",0,TX,C,2.58p,10.48p,4.09p,2.00a
-108,"Giddings, Tex.",1,TX,C,ar 3.20p / lv 3.20p,ar 10.48p / lv 10.48p,ar 3.56p / lv 3.56p,ar 1.40a / lv 1.40a
-120,"Paige, Tex.",0,TX,C,3.42p,11.04p,3.39p,1.15a
-129,"McDade, Tex.",0,TX,C,4.01p,11.13p,3.24p,12.54a
-134,"Butler, Tex.",0,TX,C,f4.11p,f11.26p,f3.17p,f12.44a
-139,"Elgin, Tex.",1,TX,C,4.23p,11.35p,3.07p,12.33a
-146,"Littig, Tex.",0,TX,C,f4.35p,,f2.57p,f12.21a
-152,"Manor, Tex.",0,TX,C,4.45p,11.56p,2.47p,12.07a
-166,"Austin, Tex.",1,TX,C,ar 5.30p,ar 12.30a,lv *2.20p,lv *11.30p
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *11.35p,lv *8.05a,ar 6.45p,ar 5.15a
+51,"Hempstead, Tex.",1,TX,C,ar 1.05a / lv 1.20a,ar 9.30a / lv 9.36a,ar 5.06p / lv 5.25p,ar 3.45a / lv 3.45a
+62,"Chapel Hill, Tex.",0,TX,C,1.30a,9.49a,4.55p,3.22a
+73,"Brenham, Tex.",1,TX,C,1.52a,10.02a,4.50p,3.00a
+85,"Mill Creek, Tex.",0,TX,C,f2.10a,f10.17a,f4.38p,f2.42a
+90,"Burton, Tex.",0,TX,C,2.28a,10.22a,4.29p,2.28a
+95,"Carmine, Tex.",0,TX,C,2.45a,10.35a,4.18p,2.14a
+102,"Ledbetter, Tex.",0,TX,C,2.58a,10.48a,4.09p,2.00a
+108,"Giddings, Tex.",1,TX,C,ar 3.20a / lv 3.20a,ar 10.48a / lv 10.48a,ar 3.56p / lv 3.56p,ar 1.40a / lv 1.40a
+120,"Paige, Tex.",0,TX,C,3.42a,11.04a,3.39p,1.15a
+129,"McDade, Tex.",0,TX,C,4.01a,11.13a,3.24p,12.54a
+134,"Butler, Tex.",0,TX,C,f4.11a,f11.26a,f3.17p,f12.44a
+139,"Elgin, Tex.",1,TX,C,4.23a,11.35a,3.07p,12.33a
+146,"Littig, Tex.",0,TX,C,f4.35a,,f2.57p,f12.21a
+152,"Manor, Tex.",0,TX,C,4.45a,11.56a,2.47p,12.07a
+166,"Austin, Tex.",1,TX,C,ar 5.30a,ar 12.30p,lv *2.20p,lv *11.30p

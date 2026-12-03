@@ -1,0 +1,41 @@
+# Official Guide, May 1948, page 880 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p880_*.png). Central time.
+# Southern Pacific Table 53, San Antonio - Kenedy - Beeville - Skidmore - Alice - McAllen - Brownsville (April 4, 1948). Nos. 313 - 315 and 312 - 314, daily (one train each way;
+# 313 also carries the through cars for Houston by Yoakum, Table 57, from Kenedy). Trains reverse at McAllen (Edinburg is called at twice). Miles as printed.
+#train col=313 num=313 dir=down days="daily" kind=passenger note="No. 313 - 315, San Antonio - Beeville - Alice - McAllen - Brownsville."
+#train col=314 num=314 dir=up days="daily" kind=passenger note="No. 312 - 314, Brownsville - McAllen - Alice - Beeville - San Antonio."
+mile,station,principal,prov,tz,313,314
+0,"San Antonio, Tex.",1,TX,C,lv *10.15p,ar 6.00a
+11,"Southton, Tex.",0,TX,C,f10.36p,f5.25a
+17,"Elmendorf, Tex.",0,TX,C,f10.46p,f5.14a
+20,"Saspamco, Tex.",0,TX,C,10.52p,f5.10a
+32,"Floresville, Tex.",0,TX,C,11.12p,4.50a
+39,"Poth, Tex.",0,TX,C,11.24p,4.37a
+46,"Falls City, Tex.",0,TX,C,11.36p,4.24a
+49,"Hobson, Tex.",0,TX,C,f11.42p,f4.18a
+57,"Karnes City, Tex.",0,TX,C,11.57p,4.05a
+63,"Kenedy, Tex.",1,TX,C,ar 12.10a / lv 12.35a,ar 3.23a / lv 3.50a
+69,"Green, Tex.",0,TX,C,f12.44a,f3.14a
+79,"Pettus, Tex.",0,TX,C,12.59a,3.01a
+83,"Tuleta, Tex.",0,TX,C,f1.06a,f2.54a
+85,"Normanna, Tex.",0,TX,C,f1.11a,f2.49a
+95,"Beeville, Tex.",1,TX,C,ar 1.25a / lv 1.40a,ar 2.00a / lv 2.35a
+106,"Skidmore, Tex.",0,TX,C,ar 2.05a / lv 3.05a,ar 1.03a / lv 1.40a
+114,"Tynan, Tex.",0,TX,C,f3.15a,f12.53a
+120,"Mathis, Tex.",0,TX,C,3.24a,12.44a
+127,"Sandia, Tex.",0,TX,C,f3.34a,f12.33a
+133,"Orange Grove, Tex.",0,TX,C,f3.42a,f12.26a
+149,"Alice, Tex.",1,TX,C,4.20a,12.05a
+177,"Premont, Tex.",0,TX,C,4.58a,11.18p
+186,"Falfurrias, Tex.",1,TX,C,5.16a,11.00p
+232,"Linn, Tex.",0,TX,C,6.11a,10.05p
+250,"Edinburg, Tex.",1,TX,C,6.45a,9.35p
+258,"McAllen, Tex.",1,TX,C,ar 7.00a / lv 7.20a,ar 9.05p / lv 9.20p
+267,"Edinburg, Tex.",1,TX,C,7.35a,8.50p
+280,"La Blanca, Tex.",0,TX,C,f7.49a,f8.24p
+283,"Elsa, Tex.",0,TX,C,7.53a,8.20p
+285,"Edcouch, Tex.",0,TX,C,7.59a,8.14p
+294,"Santa Rosa, Tex.",0,TX,C,8.14a,7.59p
+304,"Harlingen, Tex.",1,TX,C,8.35a,7.40p
+313,"Lozano, Tex.",0,TX,C,f8.48a,f7.21p
+323,"Los Fresnos, Tex.",0,TX,C,9.02a,7.06p
+335,"Brownsville, Tex.",1,TX,C,ar 9.30a,lv *6.50p
