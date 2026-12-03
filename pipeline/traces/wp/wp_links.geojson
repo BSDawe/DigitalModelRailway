@@ -1,3 +1,1 @@
-{"type": "FeatureCollection", "features": [
-{"type": "Feature", "properties": {"name": "WP - SP connection, West Oakland", "est": true, "note": "Claude, 2 Dec 2026: the WP trains ran into the SP's Oakland Pier (Brendan); a straight estimate from the WP main line to the end of the Mississippi Rails SP mole line (283 m); drawn dashed"}, "geometry": {"type": "LineString", "coordinates": [[-122.2934719, 37.7981501], [-122.294424, 37.8005868]]}}
-]}
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "WP connection to the SP mole line, West Oakland", "est": false, "note": "Claude, 3 Dec 2026: a 0.2 km tie from the west end of Brendan's WP Oakland - Oakland Pier connecting track to the end of the Mississippi Rails SP mole line (trivially short, solid)"}, "geometry": {"type": "LineString", "coordinates": [[-122.2922071, 37.8000881], [-122.294424, 37.8005868]]}}]}

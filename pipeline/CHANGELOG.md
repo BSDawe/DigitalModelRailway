@@ -3888,3 +3888,13 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Stations: ids WP_...; Oakland (3rd & Washington) and Salt Lake City (Rio Grande depot) at Claude's approximate points; the rest by town points or printed mileage.
   921.6 mi traced eastbound, 926.5 westbound, 924 printed.
 - Colour guide rerun (tools/legend.py): Western Pacific listed.
+
+## Version 306 (3 Dec 2026)
+
+- Sacramento (Brendan, 3 Dec 2026): the SP station at his point (38 35 3.42 N, 121 30 1.88 W) on his station track (traces/sp/sp_sacramento.geojson, replacing the Mississippi
+  Rails points there); the WP station at his point (38 34 34.59 N, 121 28 50.36 W).
+- Oakland: Oakland Pier station at his point (37 48 31.76 N, 122 19 49.43 W) on his pier track (traces/sp/oakland_pier.geojson); the WP station at his point (37 47 50.06 N,
+  122 16 38.23 W); his WP Oakland - Oakland Pier connecting track (traces/wp/wp_oakland_pier_connection.geojson) with a 0.2 km solid tie to the SP mole line, in place of
+  V305's dashed estimate; his SP access to the pier from the north (traces/sp/oakland_pier_north.geojson) added to the SP track (not used by the Table 15 trains, which stop at
+  16th Street: question in TODO.md). Oakland Pier named with Oakland's stations (city Oakland zoomed out).
+- Logged for later: SP Oakland station and AT&SF Oakland station points; Oakland Pier to be a joint rail - ferry station.

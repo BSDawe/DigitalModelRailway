@@ -70,7 +70,15 @@ ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
 # westbound on the former SP, eastbound on the former Western Pacific; over Donner eastbound on the 1925 line, westbound through Summit Tunnel No. 1 (Brendan's trace).
 # Elsewhere Mississippi Rails' line, but across Great Salt Lake the Lucin Cutoff trestle (Brendan's trace) in place of the later causeway the KMZ follows.
 NTAD_W, NTAD_E = -121.2726, -113.8222   # the Mississippi Rails line is left out between these longitudes (NTAD has it: from its west end at Roseville to its east end near Lucin)
-CAUSEWAY = (-112.7617, -112.5229)        # the Mississippi Rails points between the ends of Brendan's trestle trace
+CAUSEWAY = (-112.7617, -112.5229)
+SAC_CUT = (-121.5049340, -121.4914470, 38.57, 38.60)     # Mississippi Rails points replaced by Brendan's Sacramento station track (traces/sp/sp_sacramento.geojson)
+PIER_W = -122.3205567                                    # ... and west of here at Oakland Pier by his pier track (traces/sp/oakland_pier.geojson)
+def _mr_cut(run):
+    """a Mississippi Rails run with the stretches Brendan's Sacramento and Oakland Pier tracks replace cut out, ended exactly at their ends"""
+    out = [run]
+    if any(SAC_CUT[0] < x < SAC_CUT[1] and SAC_CUT[2] < y < SAC_CUT[3] for x, y in run): out = [r for o in out for r in _clip(o, SAC_CUT[0], SAC_CUT[1])]
+    if any(x < PIER_W and 37.80 < y < 37.815 for x, y in run): out = [r for o in out for r in _clip(o, -180.0, PIER_W)]
+    return out        # the Mississippi Rails points between the ends of Brendan's trestle trace
 def _sp_graph(d):
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
@@ -78,9 +86,10 @@ def _sp_graph(d):
             run = []
             for p in f['geometry']['coordinates'] + [None]:
                 if p is not None and not (NTAD_W < p[0] < NTAD_E) and not (CAUSEWAY[0] < p[0] < CAUSEWAY[1] and 41.1 < p[1] < 41.3): run.append(p); continue
-                if len(run) > 1: add(ab_lines._xy(run), 1.0, 'b', 'sp')
+                if len(run) > 1:
+                    for r in _mr_cut(run): add(ab_lines._xy(r), 1.0, 'b', 'sp')
                 run = []
-        for fn in ('benicia_bridge.geojson', 'lucin_trestle.geojson'):
+        for fn in ('benicia_bridge.geojson', 'lucin_trestle.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_north.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', d): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
@@ -108,7 +117,8 @@ HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passeng
         ('norden', 'CA'): (-120.3577, 39.3173, 'Norden, at the summit where the 1925 line (eastbound) leaves the line through Summit Tunnel No. 1 (westbound) (Claude: the U.S. Cities point is 4 km west)', 300),
         ('alazon', 'NV'): (-115.0284896, 41.1335577, 'Alazon, the east end of the paired track, where the eastbound (former WP) track joins (NTAD)', 300),
         ('davis', 'CA'): (-121.737733, 38.543093, 'Davis, Southern Pacific station on the main line beside the depot at 2nd and H Streets, by the Woodland branch junction (Brendan, 2 Dec 2026; the depot is the Amtrak station today)'),
-        ('oakland pier', 'CA'): (-(122 + 19 / 60 + 33.6 / 3600), 37 + 48 / 60 + 36.0 / 3600, 'Oakland Pier, Southern Pacific (Brendan, 2 Dec 2026: 37 48 36.0 N, 122 19 33.6 W)'),
+        ('oakland pier', 'CA'): (-(122 + 19 / 60 + 49.43 / 3600), 37 + 48 / 60 + 31.76 / 3600, 'Oakland Pier station, Southern Pacific (Brendan, 3 Dec 2026: 37 48 31.76 N, 122 19 49.43 W)'),
+        ('sacramento', 'CA'): (-(121 + 30 / 60 + 1.88 / 3600), 38 + 35 / 60 + 3.42 / 3600, 'Sacramento, the SP station (Brendan, 3 Dec 2026: 38 35 3.42 N, 121 30 1.88 W)', 300),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
 SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('butte', 'MT'): 'BUTTE_UNION_MT', ('pendleton', 'OR'): 'UP_PENDLETON',
          ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
@@ -268,18 +278,22 @@ def _wp_graph(d):
             if p['dir'] in ('b', d) and all(PAIR_W - 0.0002 <= x <= PAIR_E + 0.008 for x, y in c): add(ab_lines._xy(c), 1.0, 'n', p['own'] if p['own'] != 'wp' else None)
         for fn in (('wp_carlin.geojson', 'wp_elko.geojson') if d == 'e' else ('sp_elko.geojson',)):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', None if d == 'e' else 'sp')
+        for f in T('sp', 'oakland_pier.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
+        for f in T('wp', 'wp_oakland_pier_connection.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', None)
         for f in T('wp', 'wp_links.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est' if f['properties'].get('est') else None)
         x0, x1, y0, y1 = OAK_BOX
         for f in T('sp', 'sp_overland.geojson'):           # Oakland: the SP to Oakland Pier
             run = []
             for p in f['geometry']['coordinates'] + [None]:
                 if p is not None and x0 < p[0] < x1 and y0 < p[1] < y1: run.append(p); continue
-                if len(run) > 1: add(ab_lines._xy(run), 1.0, 'b', 'sp')
+                if len(run) > 1:
+                    for r in _mr_cut(run): add(ab_lines._xy(r), 1.0, 'b', 'sp')
                 run = []
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:wpw'] = _wp_graph('w')
 ab_lines.EXT_GRAPH['sk:wpe'] = _wp_graph('e')
-WP_HAND = {('oakland 3rd washington', 'CA'): (-122.2766, 37.7966, 'Oakland, WP station at 3rd and Washington Streets (Claude, approximate)', 600),
+WP_HAND = {('oakland 3rd washington', 'CA'): (-(122 + 16 / 60 + 38.23 / 3600), 37 + 47 / 60 + 50.06 / 3600, 'Oakland, the WP station (Brendan, 3 Dec 2026: 37 47 50.06 N, 122 16 38.23 W)', 300),
+           ('sacramento', 'CA'): (-(121 + 28 / 60 + 50.36 / 3600), 38 + 34 / 60 + 34.59 / 3600, 'Sacramento, the WP station (Brendan, 3 Dec 2026: 38 34 34.59 N, 121 28 50.36 W)', 500),
            ('salt lake city', 'UT'): (-111.9048, 40.7618, 'Salt Lake City, the Rio Grande (D&RGW and WP) depot (Claude, approximate)', 1500)}
 WP_SP_WEST = {'comus', 'valmy', 'battle mountain', 'argenta', 'shoshone', 'golconda', 'beowawe', 'palisade', 'carlin', 'elko', 'halleck', 'deeth'}   # westbound on the SP: SP stations
 _wpk = lambda c: c.upper().replace(' ', '_')

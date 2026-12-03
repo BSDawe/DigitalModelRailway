@@ -84,7 +84,7 @@ NAMED = {
     'CN_SAINT_JOHN': ('Union Station', 'Saint John'),                 # CN and CPR (Brendan, 22 Nov 2026)
     'S00': ('Carrall Street', 'Vancouver'),
     # Union Pacific union stations (Brendan, 2 Dec 2026)
-    'PORTLAND_UNION_STATION': ('Union Station', 'Portland'), 'UP_OGDEN_UT': ('Union Station', 'Ogden'), 'UP_DENVER_CO': ('Union Station', 'Denver'), 'UP_LOS_ANGELES_CA': ('Union Station', 'Los Angeles'),
+    'PORTLAND_UNION_STATION': ('Union Station', 'Portland'), 'UP_OGDEN_UT': ('Union Station', 'Ogden'), 'UP_DENVER_CO': ('Union Station', 'Denver'), 'UP_LOS_ANGELES_CA': ('Union Station', 'Los Angeles'), 'SP_OAKLAND_PIER_CA': ('Oakland Pier', 'Oakland'),
 }
 BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall Street', 'Vancouver')}   # gid-less: the B.C. Electric     # B.C. Electric stations without ids on the page
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
