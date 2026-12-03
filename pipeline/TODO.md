@@ -9,6 +9,8 @@ Last updated 3 December 2026 (Version 307).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Southern Pacific of Mexico track (Brendan, 3 Dec 2026): KMZ in the private repo, traces/spm/FC_Sud-Pacifico_de_Mexico_20260802.kmz (356 placemarks: existing and
+  abandoned lines with construction / abandonment histories, incl. FC de Sonora, FC Cananea Rio Yaqui y Pacifico). For the spm_t* timetables (page 896); not built.
 - [ ] SP Sunset and Golden State Routes (Brendan, 3 Dec 2026): Official Guide pages 866 - 869 TRANSCRIBED, NOT BUILT (track to follow from Brendan). Files (timetables_sp/):
   sp_t007a (Table 7 westbound New Orleans - San Antonio - El Paso), sp_t008a (Table 8 Golden State westbound, SP part Tucumcari - El Paso; Rock Island rows in its head),
   sp_t867a - k (page 867 westbound, by route: El Paso - Lordsburg - Tucson, El Paso - Douglas - Tucson, Bowie - Globe, Tucson - Phoenix - Yuma, Tucson - Gila - Yuma, Yuma - Los

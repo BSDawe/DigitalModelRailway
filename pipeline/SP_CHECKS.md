@@ -99,8 +99,8 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 ## Page 886 (Tables 104, 106, 107, 108)
 - Table 104 (sp_t104): the "Via Newark" trains only (250, 74 Oakland Lark, 73 Oakland Lark, 255); replaces sp_t885c. No. 74 Agnew f9.35 p.m. read; Newark only for No. 250.
 - Table 106 (Watsonville Junction - Santa Cruz) and Table 108 (Los Angeles - Santa Cruz): buses from the Coast Line trains: not entered.
-- Table 107 (sp_t107): Los Gatos - Santa Cruz is a bus (line abandoned 1940?). Only No. 132 / No. 129 (Mon. - Fri.) entered; No. 170 and the 135 - 167 / 149 / 155 columns too small to
-  read: a clearer image wanted.
+- Table 107 (sp_t107, from Brendan's clearer image): Los Gatos - Santa Cruz is a bus (washed out about 1940; Brendan). Rail: No. 132 (Mon. - Fri.), No. 170 (Saturday), No. 129 (ex Sun);
+  the via-San Jose columns are bus connections.
 - Table 108's Santa Cruz - Davenport rows: bus? not entered.
 
 ## Page 887 (Table 110, Peninsula commute): NOT YET TRANSCRIBED (next).
