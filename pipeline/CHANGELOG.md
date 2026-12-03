@@ -3833,3 +3833,10 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 
 - Davis, Calif.: on the main line beside the SP depot (today's Amtrak station), by the Woodland branch junction (Brendan, 2 Dec 2026); the town point had put it on the Woodland branch,
   so the trains ran up the wye and back.
+
+## Version 300 (2 Dec 2026)
+
+- UP No. 104 showed 248 m.p.h. between Las Vegas and Caliente (Brendan, 2 Dec 2026). Not a time-zone error: the times are right (Las Vegas lve. 11.55 p.m., Caliente 2.35 a.m.,
+  both Pacific), but the two halves of Table 3 eastbound (up_t003d, up_t003b) had their miles on different scales, and the panel's speed reads the printed miles. Both files now count
+  miles from Los Angeles. The page also falls back to the traced track when two stations' printed miles disagree with it by more than half (segSpeed), which fixes the same fault on
+  older lines (Kettle Valley at Odlum and Nelson, CN Table 209 Munson, CP Table 92 Wetaskiwin, CP Table 143w, UP Umatilla - Wallula).

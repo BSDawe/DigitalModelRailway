@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 2 December 2026 (Version 299). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 December 2026 (Version 300). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -365,6 +365,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 300: train-panel speeds from the traced track where printed miles disagree (UP No. 104 Las Vegas - Caliente).
 - 299: Davis on the SP main line at the depot.
 - 298: SP Overland Route, Ogden - Oakland Pier, every station (SP Table 15); SP its own railway; joined to the UP trains at Ogden.
 - 297: UP stations at Salt Lake City (Brendan's approach), Butte (NP Union Depot), Wells (SP depot).
@@ -393,7 +394,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 274: Champion Union Depot (Milwaukee / DSS&A); Chaseburg, North Lake, Terre Haute on track.
 - 273: Milwaukee into Kansas City and Omaha Union Stations, through Milwaukee's train shed, Muscatine - Washington on Rock Island track (Brendan's pieces).
 - 272: Chicago Union Station at Brendan's point for the Burlington too; the Milwaukee approach in Milwaukee colours.
-- 271: Milwaukee Road into Chicago Union Station by the Healy junction and Western Avenue (Brendan).
 
 ## After each version
 
