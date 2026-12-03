@@ -1,0 +1,10 @@
+# Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
+# Southern Pacific Table 83, Spofford - Eagle Pass (April 4, 1948). Mixed 227 / 228, daily except Monday / daily as printed (pilcrow on 227, * on 228): 227 entered daily except Monday.
+#train col=227 num=227 dir=down days="Sun,Tue,Wed,Thu,Fri,Sat" kind=mixed note="Mixed No. 227, Spofford - Eagle Pass."
+#train col=228 num=228 dir=up days="daily" kind=mixed note="Mixed No. 228, Eagle Pass - Spofford."
+mile,station,principal,prov,tz,227,228
+0,"Spofford, Tex.",1,TX,C,lv 3.30a,ar 12.15p
+10,"Darling, Tex.",0,TX,C,f4.00a,f11.38a
+16,"Paloma, Tex.",0,TX,C,f4.10a,f11.20a
+21,"Olmos, Tex.",0,TX,C,f4.32a,f10.55a
+36,"Eagle Pass, Tex.",1,TX,C,ar 5.00a,lv *10.45a

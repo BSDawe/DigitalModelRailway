@@ -1,0 +1,8 @@
+# Southern Pacific Table 35, the Sacramento section of No. 51 (printed in No. 20's column: Los Angeles 8.25 a.m. - Sacramento 7.30 p.m.; bus to Davis for No. 20) (CDST).
+# Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
+# Los Angeles 8.25, Glendale 8.43, Bakersfield 1.16, Fresno 3.28, Merced 4.30, Stockton 6.10, Sacramento 7.30 p.m. No. 51 (sp_t867k) runs Los Angeles 8.25 - Bakersfield 1.16 -
+# Fresno 3.20 - San Francisco: entered Stockton - Sacramento only, as its Sacramento section (Fresno 3.28 here against 3.20: to check).
+#train col=S51 num=51 dir=down days="daily" kind=passenger note="Sacramento section of No. 51 (San Joaquin Valley Line); printed in No. 20's column."
+mile,station,principal,prov,tz,S51
+0,"Stockton, Calif.",1,CA,D,lv 6.10p
+49,"Sacramento, Calif.",1,CA,D,ar 7.30p

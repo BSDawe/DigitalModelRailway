@@ -1,0 +1,10 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Table 90, Tucson - Nogales. Nos. 378 / 379, daily except Sunday (dagger) as read.
+#train col=378 num=378 dir=down days="ex Sun" kind=passenger note="No. 378, Tucson - Nogales."
+#train col=379 num=379 dir=up days="ex Sun" kind=passenger note="No. 379, Nogales - Tucson."
+mile,station,principal,prov,tz,378,379
+0,"Tucson, Ariz.",1,AZ,M,lv 11.15a,ar 4.50p
+18,"Sahuarita, Ariz.",0,AZ,M,f11.53a,f4.13p
+37,"Amado, Ariz.",0,AZ,M,12.26p,3.40p
+50,"Otero, Ariz.",0,AZ,M,f12.50p,f3.16p
+66,"Nogales, Ariz.",1,AZ,M,ar 1.20p,lv 12.45p

@@ -1,0 +1,47 @@
+# Southern Pacific Table 35, No. 15 West Coast (15 - 245), Portland - Klamath Falls - Dunsmuir - Davis - Sacramento - Fresno - Los Angeles, southbound (April, 1948).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Times as sp_t035a (Klamath Falls lve. 8.55 a.m. CDST entered 7.55 PST). Sacramento - Los Angeles is No. 245 (the page's "15-245" column); "201-241" prints the same times
+# Sacramento - Los Angeles (one train). Miles Sacramento - Los Angeles printed from Davis 13 - 462: entered 652 - 1101. Siskiyou Line bus to Dunsmuir (Mt. Shasta 11.10 a.m.,
+# Dunsmuir 11.30 a.m.), "thence Train 15": not entered.
+#train col=15 num=15 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 15 (No. 245 from Sacramento), Portland - Sacramento - Los Angeles via the Cascade Line."
+mile,station,principal,prov,tz,15
+0,"Portland (Union Station), Ore.",1,OR,P,lv *9.50p
+16,"Oregon City, Ore.",1,OR,P,
+36,"Woodburn, Ore.",1,OR,P,
+53,"Salem, Ore.",1,OR,P,11.40p
+80,"Albany, Ore.",1,OR,P,12.25a
+124,"Eugene, Ore.",1,OR,P,ar 1.23a / lv 1.38a
+167,"Oakridge, Ore.",1,OR,P,3.02a
+211,"Cascade Summit, Ore.",0,OR,P,4.48a
+219,"Crescent Lake, Ore.",0,OR,P,5.05a
+244,"Chemult, Ore.",1,OR,P,5.48a
+291,"Chiloquin, Ore.",0,OR,P,6.50a
+318,"Klamath Falls, Ore.",1,OR,P,ar 7.35a / lv 7.55a
+340,"Dorris, Calif.",0,CA,D,9.25a
+353,"Mt. Hebron, Calif.",0,CA,D,9.40a
+365,"Bray, Calif.",0,CA,D,9.55a
+379,"Grass Lake, Calif.",0,CA,D,10.17a
+402,"Black Butte, Calif.",0,CA,D,10.57a
+410,"Mt. Shasta, Calif.",1,CA,D,11.13a
+425,"Dunsmuir, Calif.",1,CA,D,ar 11.55a / lv 12.10p
+432,"Castella, Calif.",0,CA,D,12.25p
+450,"Delta, Calif.",0,CA,D,1.15p
+482,"Redding, Calif.",1,CA,D,2.05p
+493,"Anderson, Calif.",0,CA,D,2.25p
+500,"Cottonwood, Calif.",0,CA,D,2.38p
+517,"Red Bluff, Calif.",1,CA,D,3.00p
+526,"Gerber, Calif.",1,CA,D,ar 3.25p / lv 3.40p
+528,"Tehama, Calif.",0,CA,D,3.44p
+536,"Corning, Calif.",1,CA,D,3.57p
+549,"Orland, Calif.",1,CA,D,4.20p
+565,"Willows, Calif.",1,CA,D,4.44p
+590,"Williams, Calif.",0,CA,D,5.15p
+630,"Woodland, Calif.",1,CA,D,6.03p
+639,"Davis, Calif.",1,CA,D,ar 6.20p / lv 6.25p
+652,"Sacramento, Calif.",1,CA,D,ar 6.45p / lv 7.45p
+701,"Stockton, Calif.",1,CA,D,9.12p
+768,"Merced, Calif.",1,CA,D,11.00p
+823,"Fresno, Calif.",1,CA,D,12.43a
+931,"Bakersfield, Calif.",1,CA,D,3.15a
+1095,"Glendale, Calif.",1,CA,D,8.28a
+1101,"Los Angeles, Calif.",1,CA,D,ar 8.45a

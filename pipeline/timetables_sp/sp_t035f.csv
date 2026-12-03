@@ -1,0 +1,22 @@
+# Southern Pacific Table 35, No. 201 ("Train 201, via Marysville"), Gerber - Tehama - Chico - Marysville - Roseville - Sacramento (April, 1948; California Daylight Saving time).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Miles: Gerber 526, Tehama 528 as printed; the Marysville line printed from Tehama (0 - 123): entered 528 - 651. Sacramento - Los Angeles is No. 241 (the "201-241" column), the
+# same times as No. 245 (sp_t035b): one train, not entered again.
+#train col=201 num=201 dir=down days="daily" kind=passenger note="No. 201, Gerber - Marysville - Sacramento (No. 241 / 245 on to Los Angeles)."
+mile,station,principal,prov,tz,201
+526,"Gerber, Calif.",1,CA,D,lv *2.45p
+528,"Tehama, Calif.",0,CA,D,2.50p
+530,"Los Molinos, Calif.",0,CA,D,f2.55p
+537,"Vina, Calif.",0,CA,D,f3.05p
+556,"Chico, Calif.",1,CA,D,3.41p
+562,"Durham, Calif.",0,CA,D,f3.52p
+568,"Nelson, Calif.",0,CA,D,f4.03p
+572,"Richvale, Calif.",0,CA,D,4.11p
+578,"Biggs, Calif.",0,CA,D,4.22p
+582,"Gridley, Calif.",0,CA,D,4.34p
+588,"Live Oak, Calif.",0,CA,D,4.44p
+599,"Marysville, Calif.",1,CA,D,5.16p
+612,"Wheatland, Calif.",0,CA,D,f5.34p
+623,"Lincoln, Calif.",0,CA,D,5.55p
+633,"Roseville, Calif.",1,CA,D,6.15p
+651,"Sacramento, Calif.",1,CA,D,ar 6.50p

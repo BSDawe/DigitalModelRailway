@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 879 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p879_*.png). Central time.
+# Southern Pacific Table 39, Franklin - Baldwin - Cypremort (January 5, 1947). Mixed 405 daily (*), 406 daily except Sunday (dagger) at Cypremort; entered as printed.
+# Miles: Franklin 0 then from Baldwin 0 as printed: entered Franklin -5 (Baldwin - Franklin 5 mi on Table 7).
+#train col=405 num=405 dir=down days="daily" kind=mixed note="Mixed No. 405, Franklin - Cypremort."
+#train col=406 num=406 dir=up days="ex Sun" kind=mixed note="Mixed No. 406, Cypremort - Franklin."
+mile,station,principal,prov,tz,405,406
+-4,"Franklin, La.",1,LA,C,lv 8.00a,ar 2.15p
+0,"Baldwin, La.",0,LA,C,f8.45a,f1.45p
+2,"F. & A. Junction, La.",0,LA,C,f8.55a,f1.28p
+4,"Caneland, La.",0,LA,C,f9.00a,f1.22p
+8,"Glencoe, La.",0,LA,C,f9.10a,f1.12p
+12,"Florence, La.",0,LA,C,f9.35a,f1.06p
+15,"Cypremort, La.",0,LA,C,ar 10.10a,lv 1.00p

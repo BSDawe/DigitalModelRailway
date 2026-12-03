@@ -1,0 +1,61 @@
+# Southern Pacific Table 35, Oakland Pier - Davis - Dunsmuir - Klamath Falls - Eugene (Cascade Line) - Portland, northbound (April, 1948).
+# Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
+# San Francisco - Klamath Falls California Daylight Saving time, Klamath Falls - Portland Pacific Standard time, as printed. Klamath Falls arrivals entered in PST (printed CDST:
+# No. 14 4.00 a.m., No. 12 4.25 a.m., No. 20 12.30 p.m.). Built from Oakland Pier; the ferry from San Francisco (Market St.) in the notes. Signs entered as flag stops: c, d, e, f,
+# g, q, u, colon (stops on flag to leave from Davis and west). No times / not entered: No. 20 Lamoine and Castle Crag v, Shasta Springs u-Psi, Westfir, Lowell, Halsey, Chemawa.
+# No. 14 Crockett 6.19 - Martinez 6.53 - Davis 7.28 p.m. as printed (6 mi in 34 min, then 44 mi in 35 min: to check). Sacramento - Davis bus connections not entered.
+# C: the morning train San Francisco 7.20 a.m. - Davis 9.30 - Sacramento 9.50 a.m. printed in the "224-202" and "224-16" columns (no number of its own): to Davis here, Sacramento in sp_t035n_sfsac.
+#train col=14 num=14 dir=down days="daily" kind=passenger name="Beaver" note="Beaver, No. 14 (economy type train), San Francisco - Portland via the Cascade Line (ferry from San Francisco 5.00 p.m.)."
+#train col=12 num=12 dir=down days="daily" kind=passenger name="Cascade" note="Cascade, No. 12 (all Pullman), San Francisco - Portland via the Cascade Line (ferry from San Francisco 6.00 p.m.)."
+#train col=20 num=20 dir=down days="daily" kind=passenger name="Klamath" note="Klamath, No. 20, San Francisco - Portland via the Cascade Line (ferry from San Francisco 9.00 p.m.)."
+mile,station,principal,prov,tz,14,12,20
+4,"Oakland Pier, Calif.",1,CA,D,lv 5.30p,lv 6.35p,lv 9.45p
+6,"Oakland (16th Street), Calif.",1,CA,D,5.39p,6.43p,9.55p
+9,"Berkeley, Calif.",1,CA,D,5.49p,6.51p,10.07p
+15,"Richmond, Calif.",1,CA,D,,f7.00p,10.21p
+29,"Crockett, Calif.",0,CA,D,6.19p,7.21p,10.47p
+35,"Martinez, Calif.",1,CA,D,6.53p,,11.02p
+53,"Suisun-Fairfield, Calif.",1,CA,D,,,11.25p
+71,"Dixon, Calif.",0,CA,D,,,f11.44p
+79,"Davis, Calif.",1,CA,D,ar 7.28p / lv 7.35p,ar 8.20p / lv 8.25p,ar 12.00a / lv 12.35a
+88,"Woodland, Calif.",1,CA,D,f7.49p,,12.52a
+117,"Arbuckle, Calif.",0,CA,D,,,f1.26a
+127,"Williams, Calif.",0,CA,D,,,1.41a
+136,"Maxwell, Calif.",0,CA,D,,,f1.53a
+152,"Willows, Calif.",1,CA,D,f8.50p,,2.23a
+168,"Orland, Calif.",1,CA,D,f9.08p,,3.02a
+182,"Corning, Calif.",1,CA,D,,,3.35a
+191,"Gerber, Calif.",1,CA,D,ar 9.40p / lv 9.50p,ar 10.20p / lv 10.30p,ar 4.15a / lv 4.30a
+201,"Red Bluff, Calif.",1,CA,D,f10.04p,,4.52a
+218,"Cottonwood, Calif.",0,CA,D,,,5.19a
+225,"Anderson, Calif.",0,CA,D,,,5.31a
+236,"Redding, Calif.",1,CA,D,f10.45p,f11.25p,6.10a
+267,"Delta, Calif.",0,CA,D,,,7.10a
+286,"Castella, Calif.",0,CA,D,,,f8.00a
+293,"Dunsmuir, Calif.",1,CA,D,ar 12.30a / lv 12.55a,ar 1.10a / lv 1.20a,ar 8.20a / lv 8.40a
+307,"Mt. Shasta, Calif.",1,CA,D,,,9.35a
+351,"Leaf, Calif.",0,CA,D,,,11.04a
+352,"Bray, Calif.",0,CA,D,,,f11.08a
+364,"Mt. Hebron, Calif.",0,CA,D,,,f11.26a
+367,"Macdoel, Calif.",0,CA,D,,,11.32a
+377,"Dorris, Calif.",0,CA,D,,,11.50a
+400,"Klamath Falls, Ore.",1,OR,P,ar 3.00a / lv 3.10a,ar 3.25a / lv 3.35a,ar 11.30a / lv 11.45a
+409,"Algoma, Ore.",0,OR,P,,,f12.01p
+416,"Modoc Point, Ore.",0,OR,P,,,f12.12p
+427,"Chiloquin, Ore.",0,OR,P,,,12.29p
+441,"Kirk, Ore.",0,OR,P,,,f12.53p
+459,"Mazama, Ore.",0,OR,P,,,f1.20p
+474,"Chemult, Ore.",1,OR,P,,f5.01a,1.38p
+499,"Crescent Lake, Ore.",0,OR,P,5.05a,5.30a,2.20p
+507,"Cascade Summit, Ore.",0,OR,P,,,f2.42p
+540,"McCredie Springs, Ore.",0,OR,P,,,f4.03p
+551,"Oakridge, Ore.",1,OR,P,,,4.29p
+590,"Springfield, Ore.",0,OR,P,,,f5.26p
+594,"Eugene, Ore.",1,OR,P,ar 7.55a / lv 8.05a,ar 8.15a / lv 8.25a,ar 5.35p / lv 5.50p
+607,"Junction City, Ore.",0,OR,P,,,f6.11p
+638,"Albany, Ore.",1,OR,P,8.56a,f9.16a,7.11p
+665,"Salem, Ore.",1,OR,P,9.28a,9.48a,7.57p
+682,"Woodburn, Ore.",1,OR,P,,,8.30p
+693,"Canby, Ore.",0,OR,P,,,f8.49p
+702,"Oregon City, Ore.",1,OR,P,,,9.05p
+718,"Portland (Union Station), Ore.",1,OR,P,ar 11.15a,ar 11.30a,ar 9.50p

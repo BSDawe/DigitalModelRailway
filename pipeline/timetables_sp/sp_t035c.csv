@@ -1,0 +1,39 @@
+# Southern Pacific Table 35, No. 329 Rogue River, Portland - Eugene - Roseburg - Grants Pass - Ashland (the Siskiyou Line), southbound (April, 1948; Pacific Standard time).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Miles Eugene - Ashland printed from Eugene (0 - 218): entered 124 - 342. Signs: the right-hand parenthesis with no time (Aurora, Hubbard, Gervais, Brooks, Jefferson, Tangent,
+# Shedd, Halsey, Harrisburg: stops on signal to receive pay passengers for Eugene or beyond), Chemawa bullet: not entered.
+#train col=329 num=329 dir=down days="daily" kind=passenger name="Rogue River" note="Rogue River, No. 329, Portland - Roseburg - Ashland (the Siskiyou Line)."
+mile,station,principal,prov,tz,329
+0,"Portland (Union Station), Ore.",1,OR,P,lv *7.00p
+11,"Clackamas, Ore.",0,OR,P,f7.31p
+16,"Oregon City, Ore.",1,OR,P,7.45p
+24,"Canby, Ore.",0,OR,P,8.05p
+36,"Woodburn, Ore.",1,OR,P,8.30p
+53,"Salem, Ore.",1,OR,P,9.10p
+60,"Turner, Ore.",0,OR,P,f9.25p
+67,"Marion, Ore.",0,OR,P,f9.35p
+80,"Albany, Ore.",1,OR,P,10.20p
+110,"Junction City, Ore.",0,OR,P,11.05p
+124,"Eugene, Ore.",1,OR,P,ar 11.27p / lv 11.50p
+130,"Goshen, Ore.",0,OR,P,f12.04a
+136,"Creswell, Ore.",0,OR,P,f12.13a
+145,"Cottage Grove, Ore.",1,OR,P,12.47a
+162,"Drain, Ore.",0,OR,P,1.35a
+168,"Yoncalla, Ore.",0,OR,P,f1.49a
+182,"Oakland, Ore.",0,OR,P,f2.23a
+185,"Sutherlin, Ore.",0,OR,P,f2.33a
+190,"Wilbur, Ore.",0,OR,P,f2.41a
+199,"Roseburg, Ore.",1,OR,P,3.15a
+209,"Dillard, Ore.",0,OR,P,3.40a
+221,"Myrtle Creek, Ore.",0,OR,P,4.05a
+227,"Riddle, Ore.",0,OR,P,4.18a
+250,"West Fork, Ore.",0,OR,P,f5.13a
+263,"Glendale, Ore.",0,OR,P,5.52a
+277,"Leland, Ore.",0,OR,P,6.23a
+289,"Merlin, Ore.",0,OR,P,6.50a
+297,"Grants Pass, Ore.",1,OR,P,7.20a
+306,"Rogue River, Ore.",0,OR,P,7.40a
+314,"Gold Hill, Ore.",0,OR,P,7.55a
+326,"Central Point, Ore.",0,OR,P,8.15a
+330,"Medford, Ore.",1,OR,P,8.40a
+342,"Ashland, Ore.",1,OR,P,ar 9.10a

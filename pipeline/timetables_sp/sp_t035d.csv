@@ -1,0 +1,8 @@
+# Southern Pacific Table 35, the Sacramento - Los Angeles train printed in No. 19's column (connection by bus from Davis), Sacramento - Stockton (April, 1948; CDST).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Sacramento lve. 8.35 a.m., Stockton 10.00, Merced 11.55, Fresno 1.08 p.m., Bakersfield 3.08, Glendale 7.33, Los Angeles 7.50 p.m.: from Fresno the times of No. 52 (San Joaquin
+# Valley Line, sp_t868b). Entered Sacramento - Stockton only, as the Sacramento section of No. 52 (where it joined, Stockton or Lathrop, to check).
+#train col=S52 num=52 dir=down days="daily" kind=passenger note="Sacramento section of No. 52 (San Joaquin Valley Line); printed in No. 19's column."
+mile,station,principal,prov,tz,S52
+0,"Sacramento, Calif.",1,CA,D,lv 8.35a
+49,"Stockton, Calif.",1,CA,D,ar 10.00a

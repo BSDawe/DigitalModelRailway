@@ -1,0 +1,12 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Table 91: Benson - Fairbank - Sonoita - Patagonia, mixed Nos. 944 / 943, Monday and Thursday (#). Column assignment of the up times read from the layout:
+# to check.
+#train col=944 num=944 dir=down days="Mon,Thu" kind=mixed note="Mixed No. 944, Benson - Fairbank - Patagonia."
+#train col=943 num=943 dir=up days="Mon,Thu" kind=mixed note="Mixed No. 943, Patagonia - Fairbank - Benson."
+mile,station,principal,prov,tz,944,943
+0,"Benson, Ariz.",1,AZ,M,lv 8.00a,ar 5.25p
+7,"Curtiss, Ariz.",0,AZ,M,8.45a,4.55p
+20,"Fairbank, Ariz.",0,AZ,M,ar 9.30a / lv 10.00a,ar 3.30p / lv 4.00p
+31,"Campstone, Ariz.",0,AZ,M,f10.40a,f2.50p
+51,"Sonoita, Ariz.",0,AZ,M,11.35a,1.46p
+64,"Patagonia, Ariz.",1,AZ,M,ar 12.30p,lv 1.01p

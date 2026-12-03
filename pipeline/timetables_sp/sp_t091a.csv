@@ -1,0 +1,10 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Tables 91 (Benson - Lewis Springs - Patagonia) and 92 (Tombstone - Fairbank): Benson - Fairbank - Tombstone, Nos. 940 / 941 (mixed), Wednesday and
+# Saturday (b). Tombstone at Table 92's 9 mi from Fairbank.
+#train col=940 num=940 dir=down days="Wed,Sat" kind=mixed note="Mixed No. 940, Benson - Fairbank - Tombstone."
+#train col=941 num=941 dir=up days="Wed,Sat" kind=mixed note="Mixed No. 941, Tombstone - Fairbank - Benson."
+mile,station,principal,prov,tz,940,941
+0,"Benson, Ariz.",1,AZ,M,lv 11.00a,ar 4.05p
+7,"Curtiss, Ariz.",0,AZ,M,11.45a,3.35p
+20,"Fairbank, Ariz.",0,AZ,M,ar 12.30p / lv 1.10p,ar 2.30p / lv 2.40p
+29,"Tombstone, Ariz.",1,AZ,M,ar 1.40p,lv 2.00p

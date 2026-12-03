@@ -1,0 +1,25 @@
+# Southern Pacific Table 35, No. 327, Grants Pass - Ashland - Black Butte - Dunsmuir (the Siskiyou Line), southbound (April, 1948).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Grants Pass - Ashland Pacific Standard time; Ashland lve. 5.55 p.m. CDST (entered 4.55 PST), then California Daylight Saving time. "Connects with No. 19" at Dunsmuir.
+# Miles from Eugene as printed (Grants Pass 173 - Black Butte 303); Mt. Shasta and Dunsmuir entered 311 and 326 (8 and 23 mi from Black Butte, the Klamath Falls line's miles).
+# The Siskiyou Line bus (Pacific Greyhound: Grants Pass 5.40 a.m. - Weed 10.50 a.m., printed in the No. 15 column): not entered.
+#train col=327 num=327 dir=down days="daily" kind=passenger note="No. 327, Grants Pass - Ashland - Black Butte - Dunsmuir (connects with No. 19 at Dunsmuir)."
+mile,station,principal,prov,tz,327
+173,"Grants Pass, Ore.",1,OR,P,lv *3.05p
+182,"Rogue River, Ore.",0,OR,P,f3.29p
+190,"Gold Hill, Ore.",0,OR,P,f3.39p
+202,"Central Point, Ore.",0,OR,P,4.00p
+206,"Medford, Ore.",1,OR,P,4.13p
+218,"Ashland, Ore.",1,OR,P,ar 4.40p / lv 4.55p
+235,"Siskiyou, Ore.",0,OR,D,6.46p
+245,"Hilt, Calif.",0,CA,D,7.18p
+254,"Hornbrook, Calif.",0,CA,D,7.44p
+261,"Ager, Calif.",0,CA,D,f8.01p
+272,"Montague, Calif.",0,CA,D,8.24p
+278,"Grenada, Calif.",0,CA,D,8.39p
+286,"Gazelle, Calif.",0,CA,D,8.55p
+294,"Edgewood, Calif.",0,CA,D,9.11p
+299,"Weed, Calif.",1,CA,D,9.22p
+303,"Black Butte, Calif.",0,CA,D,ar 9.40p / lv 9.45p
+311,"Mt. Shasta, Calif.",1,CA,D,10.00p
+326,"Dunsmuir, Calif.",1,CA,D,ar 10.45p

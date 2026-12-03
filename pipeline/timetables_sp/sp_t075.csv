@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
+# Southern Pacific Table 75, Fort Worth - Ennis (May 19, 1946). Motor trains 86 / 85 (the triangle sign), daily.
+#train col=86 num=86 dir=down days="daily" kind=passenger note="Motor train No. 86, Fort Worth - Ennis."
+#train col=85 num=85 dir=up days="daily" kind=passenger note="Motor train No. 85, Ennis - Fort Worth."
+mile,station,principal,prov,tz,86,85
+0,"Fort Worth, Tex.",1,TX,C,lv *10.15p,ar 8.00a
+19,"Mansfield, Tex.",0,TX,C,10.52p,7.14a
+23,"Britton, Tex.",0,TX,C,10.59p,f7.06a
+30,"Midlothian, Tex.",0,TX,C,11.12p,f6.54a
+42,"Waxahachie, Tex.",1,TX,C,11.33p,6.33a
+48,"Boyce, Tex.",0,TX,C,f11.45p,f6.19a
+53,"Garrett, Tex.",0,TX,C,f11.55p,f6.11a
+56,"Ennis, Tex.",1,TX,C,ar 12.05a,lv *6.05a

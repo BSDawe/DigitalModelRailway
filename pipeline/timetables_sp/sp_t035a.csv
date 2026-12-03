@@ -1,0 +1,61 @@
+# Southern Pacific Table 35, Portland - Eugene - Klamath Falls (Cascade Line) - Dunsmuir - Davis - Oakland Pier, southbound (April, 1948).
+# Official Guide, May 1948, page 877 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p877_*.png). SP Table 35 (Shasta Route), southbound, April 1948.
+# Portland - Klamath Falls Pacific Standard time; Klamath Falls - San Francisco California Daylight Saving time, as printed. Klamath Falls departures are entered in Pacific
+# Standard time (printed CDST: No. 19 7.50 p.m., No. 11 2.00 a.m., No. 13 2.20 a.m.). Built to Oakland Pier; the ferry to San Francisco (Market St.) in the notes.
+# Davis - Sacramento bus connections (black square) not entered. No. 19: at Davis its passengers for Los Angeles take the bus to Sacramento (7.00 a.m.) and the 8.35 a.m. train
+# (sp_t035d). Signs entered as flag stops: bullet (No. 19 Canby, Halsey), double dagger, e (No. 19 Black Butte), x (No. 11 Richmond). No. 19 Mazama g4.56 (stops on signal
+# Monday only) and Chemawa bullet, Shasta Springs r, with no times: not entered. McCredie Springs Psi (stops on signal Mon., Wed., Thu.): entered as a flag stop daily.
+#train col=19 num=19 dir=down days="daily" kind=passenger name="Klamath" note="Klamath, No. 19, Portland - San Francisco via the Cascade Line (ferry Oakland Pier 9.00 a.m., San Francisco 9.20 a.m.)."
+#train col=11 num=11 dir=down days="daily" kind=passenger name="Cascade" note="Cascade, No. 11 (all Pullman), Portland - San Francisco via the Cascade Line (ferry 12.00 noon, San Francisco 12.20 p.m.)."
+#train col=13 num=13 dir=down days="daily" kind=passenger name="Beaver" note="Beaver, No. 13 (economy type train), Portland - San Francisco via the Cascade Line (ferry 12.30 p.m., San Francisco 12.50 p.m.)."
+mile,station,principal,prov,tz,19,11,13
+0,"Portland (Union Station), Ore.",1,OR,P,lv *8.15a,lv *4.50p,lv *5.10p
+16,"Oregon City, Ore.",1,OR,P,f8.55a,,
+24,"Canby, Ore.",0,OR,P,f9.11a,,
+36,"Woodburn, Ore.",1,OR,P,9.30a,,
+53,"Salem, Ore.",1,OR,P,10.05a,6.20p,6.40p
+80,"Albany, Ore.",1,OR,P,10.50a,6.51p,7.11p
+97,"Halsey, Ore.",0,OR,P,f11.10a,,
+110,"Junction City, Ore.",0,OR,P,f11.30a,,
+124,"Eugene, Ore.",1,OR,P,ar 11.50a / lv 12.10p,ar 7.38p / lv 7.48p,ar 8.00p / lv 8.10p
+128,"Springfield, Ore.",0,OR,P,12.21p,,
+165,"Westfir, Ore.",0,OR,P,f1.28p,,
+167,"Oakridge, Ore.",1,OR,P,1.45p,,
+178,"McCredie Springs, Ore.",0,OR,P,f2.12p,,
+211,"Cascade Summit, Ore.",0,OR,P,f3.43p,,
+219,"Crescent Lake, Ore.",0,OR,P,4.00p,,
+244,"Chemult, Ore.",1,OR,P,4.39p,,
+277,"Kirk, Ore.",0,OR,P,f5.21p,,
+291,"Chiloquin, Ore.",0,OR,P,5.45p,,
+300,"Modoc Point, Ore.",0,OR,P,f6.00p,,
+308,"Algoma, Ore.",0,OR,P,f6.13p,,
+318,"Klamath Falls, Ore.",1,OR,P,ar 6.30p / lv 6.50p,ar 12.50a / lv 1.00a,ar 1.10a / lv 1.20a
+340,"Dorris, Calif.",0,CA,D,8.24p,,
+351,"Macdoel, Calif.",0,CA,D,f8.37p,,
+353,"Mt. Hebron, Calif.",0,CA,D,8.43p,,
+367,"Leaf, Calif.",0,CA,D,9.05p,,
+379,"Grass Lake, Calif.",0,CA,D,f9.30p,,
+402,"Black Butte, Calif.",0,CA,D,f10.18p,,
+410,"Mt. Shasta, Calif.",1,CA,D,10.40p,,
+425,"Dunsmuir, Calif.",1,CA,D,ar 11.25p / lv 11.50p,ar 5.00a / lv 5.10a,ar 5.15a / lv 5.25a
+482,"Redding, Calif.",1,CA,D,1.55a,f6.55a,f7.10a
+493,"Anderson, Calif.",0,CA,D,2.15a,,
+500,"Cottonwood, Calif.",0,CA,D,2.25a,,
+517,"Red Bluff, Calif.",1,CA,D,2.58a,,f7.50a
+526,"Gerber, Calif.",1,CA,D,ar 3.20a / lv 3.35a,ar 7.50a / lv 8.00a,ar 8.05a / lv 8.15a
+536,"Corning, Calif.",1,CA,D,3.55a,,
+549,"Orland, Calif.",1,CA,D,4.15a,,f8.42a
+565,"Willows, Calif.",1,CA,D,4.38a,,f9.02a
+582,"Maxwell, Calif.",0,CA,D,4.59a,,
+590,"Williams, Calif.",0,CA,D,5.13a,,
+601,"Arbuckle, Calif.",0,CA,D,f5.25a,,
+630,"Woodland, Calif.",1,CA,D,6.01a,,f10.04a
+639,"Davis, Calif.",1,CA,D,ar 6.15a / lv 6.30a,ar 9.55a / lv 10.00a,ar 10.20a / lv 10.25a
+647,"Dixon, Calif.",0,CA,D,f6.40a,,
+666,"Suisun-Fairfield, Calif.",1,CA,D,7.01a,,
+683,"Martinez, Calif.",1,CA,D,7.26a,,11.12a
+689,"Crockett, Calif.",0,CA,D,7.40a,,f11.24a
+703,"Richmond, Calif.",1,CA,D,8.06a,f11.16a,
+708,"Berkeley, Calif.",1,CA,D,8.21a,11.28a,11.56a
+712,"Oakland (16th Street), Calif.",1,CA,D,8.37a,11.42a,12.10p
+714,"Oakland Pier, Calif.",1,CA,D,ar 8.45a,ar 11.50a,ar 12.20p

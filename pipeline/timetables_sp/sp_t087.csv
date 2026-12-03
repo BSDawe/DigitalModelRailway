@@ -1,0 +1,17 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Table 87, Lordsburg - Clifton. Mixed 952 / 953, daily except Sunday.
+#train col=952 num=952 dir=down days="ex Sun" kind=mixed note="Mixed No. 952, Lordsburg - Clifton."
+#train col=953 num=953 dir=up days="ex Sun" kind=mixed note="Mixed No. 953, Clifton - Lordsburg."
+mile,station,principal,prov,tz,952,953
+0,"Lordsburg, N. Mex.",1,NM,M,lv 8.30a,ar 3.55p
+10,"Veitch, N. Mex.",0,NM,M,f8.55a,
+19,"Summit, N. Mex.",0,NM,M,f9.17a,f3.15p
+35,"Franklin, Ariz.",0,AZ,M,9.53a,2.41p
+38,"Duncan, Ariz.",0,AZ,M,10.06a,2.32p
+41,"Fox, Ariz.",0,AZ,M,f10.14a,f2.20p
+46,"Sheldon, Ariz.",0,AZ,M,f10.32a,f2.01p
+50,"York, Ariz.",0,AZ,M,f10.52a,f1.40p
+59,"Guthrie, Ariz.",0,AZ,M,f11.12a,f1.20p
+63,"South Siding, Ariz.",0,AZ,M,f11.28a,f1.05p
+68,"Smelter, Ariz.",0,AZ,M,f11.44a,f12.50p
+70,"Clifton, Ariz.",1,AZ,M,ar 12.05p,lv 12.40p

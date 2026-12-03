@@ -1,0 +1,19 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Table 85, Globe - Safford - Bowie (motor trains 381 / 382, daily). Miami - Globe rows: no times (not entered).
+#train col=381 num=381 dir=down days="daily" kind=passenger note="Motor train No. 381, Globe - Bowie."
+#train col=382 num=382 dir=up days="daily" kind=passenger note="Motor train No. 382, Bowie - Globe."
+mile,station,principal,prov,tz,381,382
+10,"Globe, Ariz.",1,AZ,M,lv *8.45a,ar 7.10p
+18,"Cutter, Ariz.",0,AZ,M,f9.06a,f6.47p
+31,"San Carlos, Ariz.",0,AZ,M,9.30a,6.20p
+55,"Calva, Ariz.",0,AZ,M,f10.19a,f5.31p
+62,"Bylas, Ariz.",0,AZ,M,f10.31a,f5.19p
+68,"Geronimo, Ariz.",0,AZ,M,f10.43a,f5.08p
+73,"Fort Thomas, Ariz.",0,AZ,M,10.53a,4.59p
+79,"Cork, Ariz.",0,AZ,M,f11.04a,f4.46p
+86,"Pima, Ariz.",0,AZ,M,11.18a,4.31p
+91,"Thatcher, Ariz.",0,AZ,M,11.28a,4.20p
+94,"Safford, Ariz.",1,AZ,M,11.40a,4.10p
+99,"Solomon, Ariz.",0,AZ,M,11.52a,3.57p
+114,"Tanque, Ariz.",0,AZ,M,f12.17p,f3.33p
+134,"Bowie, Ariz.",1,AZ,M,ar 1.00p,lv *3.00p

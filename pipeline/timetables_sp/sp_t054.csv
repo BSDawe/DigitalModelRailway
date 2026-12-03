@@ -1,0 +1,11 @@
+# Official Guide, May 1948, page 880 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p880_*.png). Central time.
+# Southern Pacific Table 54, Houston - Galveston (April 11, 1948). Nos. 171 / 172 daily. Signs: diamond (regular stop) at Texas City / Kemah entered as stops.
+#train col=171 num=171 dir=down days="daily" kind=passenger note="No. 171, Houston - Galveston."
+#train col=172 num=172 dir=up days="daily" kind=passenger note="No. 172, Galveston - Houston."
+mile,station,principal,prov,tz,171,172
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *7.55a,ar 7.30p
+7,"Harrisburg, Tex.",0,TX,C,8.08a,6.53p
+24,"La Porte, Tex.",0,TX,C,8.49a,6.31p
+31,"Seabrook, Tex.",0,TX,C,f8.59a,f6.21p
+45,"Texas City, Tex.",0,TX,C,9.11a,6.09p
+57,"Galveston (Union Station), Tex.",1,TX,C,ar 10.00a,lv 5.30p

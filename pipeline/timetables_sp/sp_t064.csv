@@ -1,0 +1,27 @@
+# Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
+# Southern Pacific Table 64, Waco - Yoakum (January 25, 1948). Nos. 51 / 52, daily.
+#train col=51 num=51 dir=down days="daily" kind=passenger note="No. 51, Waco - Giddings - Yoakum."
+#train col=52 num=52 dir=up days="daily" kind=passenger note="No. 52, Yoakum - Giddings - Waco."
+mile,station,principal,prov,tz,51,52
+0,"Waco (Union Station), Tex.",1,TX,C,lv *8.00a,ar 10.15p
+22,"Chilton, Tex.",0,TX,C,8.44a,9.26p
+28,"Lott, Tex.",0,TX,C,8.56a,9.13p
+33,"Travis, Tex.",0,TX,C,9.05a,9.02p
+38,"Rosebud, Tex.",0,TX,C,9.15a,8.53p
+45,"Burlington, Tex.",0,TX,C,9.23a,8.43p
+50,"Ben Arnold, Tex.",0,TX,C,9.30a,8.35p
+53,"Cameron, Tex.",1,TX,C,9.46a,8.18p
+68,"Rockdale, Tex.",1,TX,C,10.16a,7.43p
+76,"Hicks, Tex.",0,TX,C,f10.32a,f7.25p
+83,"Tanglewood, Tex.",0,TX,C,10.38a,7.20p
+88,"Lexington, Tex.",0,TX,C,10.50a,7.07p
+96,"Lincoln, Tex.",0,TX,C,11.09a,6.47p
+104,"Giddings, Tex.",1,TX,C,11.25a,6.30p
+112,"Northrup, Tex.",0,TX,C,f11.35a,f6.16p
+117,"Winchester, Tex.",0,TX,C,f11.45a,f6.05p
+122,"West Point, Tex.",0,TX,C,f11.55a,f5.56p
+130,"Mulldoon, Tex.",0,TX,C,f12.14p,f5.41p
+142,"Flatonia, Tex.",1,TX,C,12.40p,5.25p
+150,"Moulton, Tex.",0,TX,C,12.57p,4.50p
+160,"Shiner, Tex.",0,TX,C,1.14p,4.33p
+171,"Yoakum, Tex.",1,TX,C,ar 1.35p,lv *4.10p

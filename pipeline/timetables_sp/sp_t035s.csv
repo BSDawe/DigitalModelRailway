@@ -1,0 +1,45 @@
+# Southern Pacific Table 35, No. 330 Rogue River, Ashland - Grants Pass - Roseburg - Eugene - Portland (the Siskiyou Line), northbound (April, 1948; PST).
+# Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
+# Miles from Black Butte as printed (Ashland 85 - Eugene 303), then Eugene 594 - Portland 718 on the San Francisco miles: entered 303 + (x - 594).
+#train col=330 num=330 dir=down days="daily" kind=passenger name="Rogue River" note="Rogue River, No. 330, Ashland - Roseburg - Portland (the Siskiyou Line)."
+mile,station,principal,prov,tz,330
+85,"Ashland, Ore.",1,OR,P,lv *6.00p
+98,"Medford, Ore.",1,OR,P,6.40p
+102,"Central Point, Ore.",0,OR,P,6.47p
+113,"Gold Hill, Ore.",0,OR,P,7.07p
+121,"Rogue River, Ore.",0,OR,P,f7.18p
+130,"Grants Pass, Ore.",1,OR,P,7.43p
+139,"Merlin, Ore.",0,OR,P,f8.05p
+150,"Leland, Ore.",0,OR,P,f8.31p
+164,"Glendale, Ore.",0,OR,P,9.10p
+178,"West Fork, Ore.",0,OR,P,f9.41p
+200,"Riddle, Ore.",0,OR,P,10.31p
+206,"Myrtle Creek, Ore.",0,OR,P,10.47p
+218,"Dillard, Ore.",0,OR,P,f11.10p
+229,"Roseburg, Ore.",1,OR,P,11.46p
+237,"Wilbur, Ore.",0,OR,P,f12.06a
+242,"Sutherlin, Ore.",0,OR,P,f12.16a
+245,"Oakland, Ore.",0,OR,P,f12.24a
+260,"Yoncalla, Ore.",0,OR,P,f12.54a
+265,"Drain, Ore.",0,OR,P,f1.08a
+283,"Cottage Grove, Ore.",1,OR,P,1.56a
+292,"Creswell, Ore.",0,OR,P,f2.15a
+297,"Goshen, Ore.",0,OR,P,f2.24a
+303,"Eugene, Ore.",1,OR,P,ar 2.37a / lv 3.00a
+321,"Harrisburg, Ore.",0,OR,P,f3.32a
+329,"Halsey, Ore.",0,OR,P,f3.43a
+335,"Shedd, Ore.",0,OR,P,f3.50a
+340,"Tangent, Ore.",0,OR,P,f3.57a
+347,"Albany, Ore.",1,OR,P,4.20a
+355,"Jefferson, Ore.",0,OR,P,f4.37a
+360,"Marion, Ore.",0,OR,P,f4.45a
+366,"Turner, Ore.",0,OR,P,f4.53a
+374,"Salem, Ore.",1,OR,P,5.20a
+383,"Brooks, Ore.",0,OR,P,f5.38a
+388,"Gervais, Ore.",0,OR,P,f5.45a
+391,"Woodburn, Ore.",1,OR,P,5.58a
+394,"Hubbard, Ore.",0,OR,P,f6.03a
+402,"Canby, Ore.",0,OR,P,6.18a
+411,"Oregon City, Ore.",1,OR,P,6.37a
+416,"Clackamas, Ore.",0,OR,P,f6.48a
+427,"Portland (Union Station), Ore.",1,OR,P,ar 7.25a

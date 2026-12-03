@@ -1,0 +1,37 @@
+# Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
+# Southern Pacific Table 73, Houston - Lufkin - Nacogdoches - Shreveport (K.C.S. Depot) (April 11, 1948). Nos. 26 / 25 daily (the Galveston - Houston bus rows not entered;
+# the "172-28" / "27-171" columns, through from Galveston by Table 54, entered as Nos. 28 / 27 from Houston). Shreveport is the Kansas City Southern depot.
+#train col=28 num=28 dir=down days="daily" kind=passenger note="No. 28, Houston - Nacogdoches - Shreveport."
+#train col=26 num=26 dir=down days="daily" kind=passenger note="No. 26, Houston - Nacogdoches - Shreveport."
+#train col=25 num=25 dir=up days="daily" kind=passenger note="No. 25, Shreveport - Nacogdoches - Houston."
+#train col=27 num=27 dir=up days="daily" kind=passenger note="No. 27, Shreveport - Nacogdoches - Houston."
+mile,station,principal,prov,tz,28,26,25,27
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *11.00p,lv *9.00a,ar 4.10p,ar 7.00a
+24,"Humble, Tex.",0,TX,C,11.30p,9.29a,3.33p,6.22a
+32,"New Caney, Tex.",0,TX,C,f11.51p,9.50a,3.14p,f6.03a
+44,"Cleveland, Tex.",1,TX,C,12.15a,10.12a,2.52p,5.42a
+56,"Shepherd, Tex.",0,TX,C,12.39a,10.34a,2.29p,5.20a
+60,"Urbana, Tex.",0,TX,C,,f10.42a,f2.19p,
+64,"Goodrich, Tex.",0,TX,C,f12.53a,f10.48a,f2.13p,f5.05a
+72,"Livingston, Tex.",1,TX,C,1.10a,11.07a,2.00p,4.52a
+78,"New Willard, Tex.",0,TX,C,f1.20a,11.18a,1.44p,4.40a
+82,"Leggett, Tex.",0,TX,C,f1.25a,f11.23a,f1.38p,f4.33a
+88,"Moscow, Tex.",0,TX,C,f1.39a,11.35a,1.25p,4.21a
+94,"Corrigan, Tex.",0,TX,C,1.50a,11.47a,1.12p,4.08a
+101,"Diboll, Tex.",0,TX,C,2.15a,12.09p,12.48p,3.44a
+111,"Burke, Tex.",0,TX,C,f2.20a,f12.16p,f12.41p,f3.37a
+120,"Lufkin, Tex.",1,TX,C,ar 2.35a / lv 2.40a,ar 12.30p / lv 12.35p,ar 12.25p / lv 12.30p,ar 3.25a / lv 3.27a
+139,"Nacogdoches, Tex.",1,TX,C,ar 3.26a / lv 3.26a,ar 1.13p / lv 1.13p,ar 11.53a / lv 11.53a,ar 2.42a / lv 2.42a
+150,"Appleby, Tex.",0,TX,C,3.44a,f1.30p,f11.33a,2.17a
+159,"Garrison, Tex.",0,TX,C,4.06a,1.48p,11.16a,1.58a
+172,"Timpson, Tex.",1,TX,C,4.23a,2.03p,11.01a,1.40a
+177,"Tenaha, Tex.",0,TX,C,4.43a,2.21p,10.43a,1.20a
+183,"Paxton, Tex.",0,TX,C,,f2.28p,f10.33a,
+188,"Joaquin, Tex.",0,TX,C,5.00a,2.40p,10.22a,12.55a
+191,"Haslam, Tex.",0,TX,C,,f2.44p,f10.17a,f12.50a
+195,"Logansport, La.",0,LA,C,5.09a,2.49p,10.14a,12.48a
+201,"Longstreet, La.",0,LA,C,5.27a,3.05p,9.56a,12.30a
+207,"Keachie, La.",0,LA,C,5.38a,3.17p,9.46a,12.20a
+213,"Preston, La.",0,LA,C,,f3.25p,f9.36a,
+219,"Keithville, La.",0,LA,C,f5.56a,f3.35p,f9.26a,f11.59p
+232,"Shreveport (K.C.S. Depot), La.",1,LA,C,ar 6.30a,ar 4.10p,lv *9.00a,lv *11.30p

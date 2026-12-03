@@ -1,0 +1,19 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Table 93, Dawson - Roy - Tucumcari (the former EP&SW). Mixed 975 / 974, daily except Sunday.
+#train col=975 num=975 dir=down days="ex Sun" kind=mixed note="Mixed No. 975, Dawson - Tucumcari."
+#train col=974 num=974 dir=up days="ex Sun" kind=mixed note="Mixed No. 974, Tucumcari - Dawson."
+mile,station,principal,prov,tz,975,974
+0,"Dawson, N. Mex.",1,NM,M,lv 8.30a,ar 1.30p
+6,"Colfax, N. Mex.",0,NM,M,f8.50a,f1.10p
+19,"French, N. Mex.",0,NM,M,9.40a,12.30p
+30,"Taylor, N. Mex.",0,NM,M,f10.25a,f11.40a
+44,"Abbott, N. Mex.",0,NM,M,f11.10a,f11.05a
+53,"Mills, N. Mex.",0,NM,M,f12.01p,f10.30a
+64,"Roy, N. Mex.",1,NM,M,ar 12.25p / lv 1.00p,ar 9.30a / lv 10.05a
+74,"Solano, N. Mex.",0,NM,M,f1.23p,f9.05a
+82,"Mosquero, N. Mex.",0,NM,M,1.45p,8.45a
+86,"Cabeza, N. Mex.",0,NM,M,f2.05p,f8.25a
+92,"Medio, N. Mex.",0,NM,M,f2.35p,f8.05a
+98,"Campana, N. Mex.",0,NM,M,3.05p,7.40a
+119,"Canadian, N. Mex.",0,NM,M,f4.10p,f6.41a
+132,"Tucumcari, N. Mex.",1,NM,M,ar 5.00p,lv 6.10a

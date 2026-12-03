@@ -1,0 +1,12 @@
+# Official Guide, May 1948, page 883 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p883_*.png). Mountain time. Tables of January 4, 1948.
+# Southern Pacific Tables 91 and 99: Benson - Fairbank - Lewis Springs - Fort Huachuca, mixed Nos. 942 / 945, Tuesday and Friday (j). Table 99 numbers the return 943 (Table 91
+# prints 945 for Lewis Springs - Benson): entered as 945.
+#train col=942 num=942 dir=down days="Tue,Fri" kind=mixed note="Mixed No. 942, Benson - Lewis Springs - Fort Huachuca."
+#train col=945 num=945 dir=up days="Tue,Fri" kind=mixed note="Mixed No. 945 (943 on Table 99), Fort Huachuca - Lewis Springs - Benson."
+mile,station,principal,prov,tz,942,945
+0,"Benson, Ariz.",1,AZ,M,lv 11.00a,ar 5.25p
+7,"Curtiss, Ariz.",0,AZ,M,11.45a,4.55p
+20,"Fairbank, Ariz.",0,AZ,M,ar 12.30p / lv 12.40p,ar 3.53p / lv 4.00p
+30,"Lewis Springs, Ariz.",0,AZ,M,ar 1.00p / lv 1.10p,ar 3.15p / lv 3.30p
+40,"Garden Canyon, Ariz.",0,AZ,M,1.35p,f2.50p
+43,"Fort Huachuca, Ariz.",1,AZ,M,ar 1.50p,lv 2.40p

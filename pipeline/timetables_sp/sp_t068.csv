@@ -1,0 +1,23 @@
+# Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
+# Southern Pacific Table 68, Houston - Victoria - Cuero - San Antonio (December 14, 1947). Nos. 301 / 302 daily.
+#train col=301 num=301 dir=down days="daily" kind=passenger note="No. 301, Houston - Victoria - San Antonio."
+#train col=302 num=302 dir=up days="daily" kind=passenger note="No. 302, San Antonio - Victoria - Houston."
+mile,station,principal,prov,tz,301,302
+0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *7.20a,ar 4.20p
+17,"Missouri City, Tex.",0,TX,C,f7.53a,f3.40p
+24,"Sugar Land, Tex.",0,TX,C,8.03a,3.27p
+32,"Richmond, Tex.",0,TX,C,8.14a,3.15p
+37,"Rosenberg, Tex.",1,TX,C,8.23a,3.10p
+63,"Wharton, Tex.",1,TX,C,9.14a,2.25p
+129,"Victoria, Tex.",1,TX,C,ar 11.00a / lv 11.10a,ar 12.01p / lv 12.25p
+135,"Nursery, Tex.",0,TX,C,11.31a,f11.30a
+145,"Thomaston, Tex.",0,TX,C,f11.41a,f11.20a
+157,"Cuero, Tex.",1,TX,C,12.01p,10.57a
+171,"Westhoff, Tex.",0,TX,C,12.28p,10.33a
+185,"Smiley, Tex.",0,TX,C,12.50p,10.16a
+188,"Nixon, Tex.",0,TX,C,1.05p,10.05a
+197,"Pandora, Tex.",0,TX,C,f1.13p,f9.53a
+204,"Stockdale, Tex.",0,TX,C,1.26p,9.40a
+211,"Sutherland Springs, Tex.",0,TX,C,f1.36p,f9.28a
+217,"Lavernia, Tex.",0,TX,C,1.46p,9.15a
+243,"San Antonio, Tex.",1,TX,C,ar 2.40p,lv *8.30a

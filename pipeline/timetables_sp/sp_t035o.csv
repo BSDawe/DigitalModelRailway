@@ -1,0 +1,49 @@
+# Southern Pacific Table 35, No. 16 West Coast (224 - 16), Los Angeles - Fresno - Sacramento - Davis - Klamath Falls - Portland, northbound (April, 1948).
+# Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
+# Los Angeles - Sacramento is No. 224 ("224-16" and "224-202" columns, the same times). Miles: from Los Angeles to Davis (461) as printed, then the San Francisco miles plus 382.
+# Klamath Falls arr. 10.50 p.m. CDST entered 9.50 PST. Signs: o, q, p entered as flag stops; Cottonwood double dagger / Psi and Shasta Springs triangle, no times: not entered.
+# The Siskiyou Line bus connecting with No. 16 (Black Butte - Weed - Ashland - Grants Pass 11.04 p.m.; Dunsmuir 7.15 p.m. - Mt. Shasta 7.33 p.m.): not entered.
+#train col=16 num=16 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 16 (No. 224 to Sacramento), Los Angeles - Sacramento - Portland via the Cascade Line."
+mile,station,principal,prov,tz,16
+0,"Los Angeles, Calif.",1,CA,D,lv *7.30p
+6,"Glendale, Calif.",1,CA,D,7.53p
+170,"Bakersfield, Calif.",1,CA,D,1.15a
+277,"Fresno, Calif.",1,CA,D,4.00a
+332,"Merced, Calif.",1,CA,D,5.15a
+399,"Stockton, Calif.",1,CA,D,7.10a
+448,"Sacramento, Calif.",1,CA,D,ar 8.30a / lv 11.30a
+461,"Davis, Calif.",1,CA,D,ar 11.50a / lv 11.55a
+470,"Woodland, Calif.",1,CA,D,12.15p
+499,"Arbuckle, Calif.",0,CA,D,12.53p
+509,"Williams, Calif.",0,CA,D,1.08p
+534,"Willows, Calif.",1,CA,D,1.46p
+550,"Orland, Calif.",1,CA,D,2.10p
+564,"Corning, Calif.",1,CA,D,2.32p
+573,"Gerber, Calif.",1,CA,D,ar 2.55p / lv 3.25p
+583,"Red Bluff, Calif.",1,CA,D,3.50p
+607,"Anderson, Calif.",0,CA,D,4.27p
+618,"Redding, Calif.",1,CA,D,4.50p
+649,"Delta, Calif.",0,CA,D,f5.50p
+675,"Dunsmuir, Calif.",1,CA,D,ar 7.00p / lv 7.20p
+689,"Mt. Shasta, Calif.",1,CA,D,8.10p
+698,"Black Butte, Calif.",0,CA,D,f8.25p
+721,"Grass Lake, Calif.",0,CA,D,f9.12p
+733,"Leaf, Calif.",0,CA,D,9.36p
+749,"Macdoel, Calif.",0,CA,D,f9.58p
+759,"Dorris, Calif.",0,CA,D,10.11p
+782,"Klamath Falls, Ore.",1,OR,P,ar 9.50p / lv 10.05p
+791,"Algoma, Ore.",0,OR,P,f10.21p
+798,"Modoc Point, Ore.",0,OR,P,f10.31p
+809,"Chiloquin, Ore.",0,OR,P,10.45p
+823,"Kirk, Ore.",0,OR,P,f11.07p
+856,"Chemult, Ore.",1,OR,P,f12.05a
+881,"Crescent Lake, Ore.",0,OR,P,12.45a
+889,"Cascade Summit, Ore.",0,OR,P,f1.01a
+933,"Oakridge, Ore.",1,OR,P,2.37a
+976,"Eugene, Ore.",1,OR,P,ar 3.55a / lv 4.10a
+1020,"Albany, Ore.",1,OR,P,5.10a
+1047,"Salem, Ore.",1,OR,P,5.55a
+1064,"Woodburn, Ore.",1,OR,P,f6.19a
+1075,"Canby, Ore.",0,OR,P,f6.38a
+1084,"Oregon City, Ore.",1,OR,P,f6.55a
+1100,"Portland (Union Station), Ore.",1,OR,P,ar 7.40a

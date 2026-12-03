@@ -1,0 +1,15 @@
+# Official Guide, May 1948, page 879 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p879_*.png). Central time.
+# Southern Pacific Table 45, Lake Charles - De Ridder (January 5, 1947). Mixed 931 / 932, daily (*).
+#train col=931 num=931 dir=down days="daily" kind=mixed note="Mixed No. 931, Lake Charles - De Ridder."
+#train col=932 num=932 dir=up days="daily" kind=mixed note="Mixed No. 932, De Ridder - Lake Charles."
+mile,station,principal,prov,tz,931,932
+0,"Lake Charles, La.",1,LA,C,lv 6.00a,ar 12.01p
+3,"Bridge Junction, La.",0,LA,C,f6.13a,f11.42a
+5,"Ararat, La.",0,LA,C,f6.19a,f11.36a
+11,"Gillis, La.",0,LA,C,f6.31a,f11.24a
+15,"Gaytine, La.",0,LA,C,f6.41a,f11.14a
+20,"Fulton, La.",0,LA,C,6.52a,11.03a
+27,"Longville, La.",0,LA,C,7.10a,10.45a
+34,"Bannister, La.",0,LA,C,f7.28a,f10.27a
+42,"Bon Ami, La.",0,LA,C,f7.45a,f10.10a
+45,"De Ridder, La.",1,LA,C,ar 8.00a,lv 10.00a

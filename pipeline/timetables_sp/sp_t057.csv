@@ -1,0 +1,25 @@
+# Official Guide, May 1948, page 880 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p880_*.png). Central time.
+# Southern Pacific Table 57, San Antonio - Kenedy - Yoakum - Houston via Yoakum (April 4, 1948). "313-310" (westbound column read as eastbound San Antonio - Houston) and
+# "309-314" (Houston - San Antonio). Signs: black square (motor car between Kenedy and Houston). Entered as printed; readings to check (small image).
+#train col=310 num=310 dir=down days="daily" kind=passenger note="No. 313-310, San Antonio - Kenedy - Yoakum - Houston."
+#train col=309 num=309 dir=up days="daily" kind=passenger note="No. 309-314, Houston - Yoakum - Kenedy - San Antonio."
+mile,station,principal,prov,tz,310,309
+0,"San Antonio, Tex.",1,TX,C,lv *10.15p,ar 6.00a
+32,"Floresville, Tex.",0,TX,C,11.12p,4.50a
+40,"Falls City, Tex.",0,TX,C,11.36p,4.24a
+57,"Karnes City, Tex.",0,TX,C,11.57p,4.05a
+63,"Kenedy, Tex.",1,TX,C,ar 12.10a / lv 3.30a,ar 1.30a / lv 3.50a
+80,"Nordheim, Tex.",0,TX,C,4.10a,10.51p
+88,"Yorktown, Tex.",0,TX,C,4.35a,10.35p
+104,"Cuero, Tex.",1,TX,C,ar 5.15a / lv 5.28a,ar 9.38p / lv 10.00p
+113,"Edgar, Tex.",0,TX,C,f5.45a,f9.25p
+122,"Yoakum, Tex.",1,TX,C,ar 6.00a / lv 6.12a,ar 9.00p / lv 9.10p
+128,"Sweet Home, Tex.",0,TX,C,f6.25a,f8.47p
+140,"Hallettsville, Tex.",0,TX,C,6.39a,8.35p
+148,"Sublime, Tex.",0,TX,C,f6.49a,f8.15p
+156,"Sheridan, Tex.",0,TX,C,7.07a,8.02p
+163,"Rock Island, Tex.",0,TX,C,7.20a,7.49p
+170,"Eagle Lake, Tex.",1,TX,C,7.55a,7.20p
+180,"Chesterville, Tex.",0,TX,C,f8.08a,f7.04p
+195,"Wallis, Tex.",0,TX,C,8.21a,6.49p
+233,"Houston (Grand Central Station), Tex.",1,TX,C,ar 9.50a,lv *5.15p

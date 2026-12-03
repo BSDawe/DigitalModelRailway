@@ -51,3 +51,38 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Not entered: their trains (Nos. 26, 23; 26, 22, 24, 28, 21, 23, 27) are the Overland trains of Table 15. Truckee - Lake Tahoe is a bus.
 ### Table 30, Hazen - Fallon (sp_t030.csv)
 - Mixed Nos. 602 / 603, dated July 6, 1947, daily except Sunday.
+
+## Page 877 (Table 35, Shasta Route southbound, April 1948)
+- Split by route: sp_t035a (Nos. 19, 11, 13 Portland - Cascade Line - Oakland Pier), b (No. 15 / 245 West Coast to Los Angeles), c (No. 329 Rogue River Portland - Ashland), d (the
+  Sacramento - Stockton section printed in No. 19's column, read as No. 52's), e (No. 327 Grants Pass - Dunsmuir), f (No. 201 via Marysville), g (Sunday Sacramento - Oakland Pier).
+- Klamath Falls departures printed in CDST, entered in PST (an hour earlier): No. 19 7.50 p.m., No. 11 2.00 a.m., No. 13 2.20 a.m. printed.
+- No. 13 Willows 9.02 - Woodland 10.04 a.m. (65 mi in 62 min).
+- No. 19 at Davis: passengers for Los Angeles by bus to Sacramento (7.00), then the 8.35 a.m. train: is that train No. 52's Sacramento section (where did it join)?
+- Sunday Sacramento train: San Francisco 11.10 p.m. in the columns, the note says 10.50 p.m.
+- No. 327 Mt. Shasta / Dunsmuir miles entered by me (311, 326).
+
+## Page 878 (Table 35, northbound)
+- sp_t035m (Nos. 14, 12, 20), n (the 7.20 a.m. San Francisco - Sacramento train, no number), o (No. 224 / 16 West Coast), p (No. 202 via Marysville), q (Stockton - Sacramento in
+  No. 20's column, read as No. 51's section: Fresno 3.28 here, 3.20 on page 867), r (No. 328 Dunsmuir - Grants Pass), s (No. 330 Rogue River Ashland - Portland).
+- No. 14 Crockett 6.19 - Martinez 6.53 - Davis 7.28 p.m. (6 mi in 34 min, then 44 in 35).
+- Klamath Falls arrivals printed CDST, entered PST.
+
+## Pages 879 - 883 (Louisiana, Texas, Arizona and New Mexico branches)
+- Table 37 (New Iberia - Salt Mine): the rows below I. & V. Junction toward Eunice are cut off on the image.
+- Table 39: 405 daily, 406 daily except Sunday as read; Franklin - Baldwin 45 min.
+- Table 53 (San Antonio - Houston - Corpus Christi - McAllen - Brownsville) and the Houston - Dallas / Fort Worth table ("Sunbeam" / "Hustler", page 881): NOT YET TRANSCRIBED
+  (dense images; next).
+- Table 54: Seabrook - Texas City 14 mi in 12 min (my miles?).
+- Table 57: No. 309 Kenedy arr. 1.30 a.m., lve. 3.50 a.m. (from Nordheim 10.51 p.m.): reading doubtful. Column heads "313-310" / "309-314" read as one train each way.
+- Table 64: Hicks - Tanglewood 7 mi in 5 - 6 min (miles?).
+- Table 67: No. 216 read daily except Monday.
+- Table 69: Bremond - Reagan times of No. 65 read wrongly (time goes back): recheck; the bus columns not entered.
+- Table 73: Diboll - Burke 10 mi in 5 - 7 min and Logansport - Haslam 4 mi in 2 - 3 min: my mileages are suspect; the "172-28" / "27-171" Galveston rows not entered.
+- Table 74: No. 43 Ledbetter / Giddings both 10.48 p.m. (one misread); No. 42 Brenham - Chapel Hill 5 min. Dated May 19, 1946.
+- Table 75 (Fort Worth - Ennis motor trains): dated May 19, 1946.
+- Table 77: the Palestine - Rusk - Jacksonville rows have no times on the image.
+- Table 83: No. 227 daily except Monday (pilcrow), No. 228 daily; Eagle Pass - Olmos 15 mi in 10 min.
+- Table 87: No. 952 Smelter 11.44 - Clifton 12.05 (2 mi, 21 min).
+- Table 91 / 92 / 99: Benson - Fairbank trains split by destination (Tombstone 940 / 941 Wed. Sat.; Fort Huachuca 942 / 945 Tue. Fri.; Patagonia 944 / 943 Mon. Thu.). Table 99 calls
+  the Fort Huachuca return 943 (Table 91: 945); the up column assignment of Table 91 is my reading of the layout.
+- Table 93 (Dawson - Tucumcari): Tucumcari sign read as dagger.
