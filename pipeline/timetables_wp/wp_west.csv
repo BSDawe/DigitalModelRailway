@@ -1,0 +1,135 @@
+# Western Pacific, San Francisco - Oakland - Sacramento - Portola - Winnemucca - Salt Lake City (Official Guide page; table dated July 6, 1947; Brendan's images, 2 Dec 2026;
+# private repo scans/og_wp/). Pacific time throughout, Salt Lake City Mountain time ("Fox (P.T.)", "Salt Lake City (M.T.)"). San Francisco - Oakland Pier is the ferry.
+# Signs: * daily; f flag; b (No. 40 at Hayward, Pleasanton, Livermore: stops on flag to receive revenue passengers for Salt Lake City or east; no time, not entered);
+# triangle (No. 40: will stop at any station east of Portola to pick up revenue passengers for Salt Lake City or beyond; stops arranged in advance); boxed note (No. 39: will
+# stop at any station to discharge revenue passengers from Salt Lake City or beyond upon advice to train conductor). Portola - Reno Junction - Reno (Hawley, Hindoo, Chilcoot):
+# the Reno branch, freight service only, not entered beyond Reno Junction; Reno Junction has no times (Nos. 39 / 40 pass). "(Oakland Municipal Camp)" printed under Sierra, no times.
+# Weso - Alazon (paired track): the table prints two station columns: the eastbound (WP track) names Red House, Ellison, No. Battle Mountain, Kampos, Dunphy, and the westbound
+# (SP track) names Comus, Valmy, Battle Mountain, Argenta, Shoshone (same mileage rows). This file uses the westbound names.
+# Miles here are from Salt Lake City (928 less the printed miles from San Francisco).
+# Loyalton Branch: timetables_wp/wp_loyalton.csv.
+#train col=No39 num=39 dir=down days="daily" kind=passenger name="Exposition Flyer" note="Exposition Flyer, No. 39, Salt Lake City - San Francisco."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Feather River Express" note="Feather River Express, No. 1, Portola - San Francisco."
+mile,station,principal,prov,tz,No39,No1
+0,"Salt Lake City, Utah",1,UT,M,lv 8.30a,
+7,"Fox, Utah",0,UT,P,,
+15,"Garfield, Utah",0,UT,P,,
+20,"Lago, Utah",0,UT,P,,
+26,"Spray, Utah",0,UT,P,,
+31,"Burmester, Utah",0,UT,P,,
+35,"Ellerbeck, Utah",0,UT,P,,
+42,"Timpie, Utah",0,UT,P,,
+50,"Delle, Utah",0,UT,P,f8.37a,
+83,"Knolls, Utah",0,UT,P,,
+93,"Barro, Utah",0,UT,P,,
+103,"Arinosa, Utah",0,UT,P,,
+113,"Salduro, Utah",0,UT,P,,
+122,"Wendover, Utah",1,UT,P,ar 10.00a / lv 10.15a,
+129,"Ola, Nev.",0,NV,P,,
+139,"Pilot, Nev.",0,NV,P,,
+145,"Proctor, Nev.",0,NV,P,,
+156,"Silver Zone, Nev.",0,NV,P,,
+162,"Shafter, Nev.",1,NV,P,11.38a,
+167,"Luke, Nev.",0,NV,P,,
+175,"Hogan, Nev.",0,NV,P,,
+189,"Ventosa, Nev.",0,NV,P,,
+195,"Tobar, Nev.",0,NV,P,,
+200,"Ruby, Nev.",0,NV,P,,
+211,"Wells, Nev.",1,NV,P,f12.47p,
+214,"Alazon, Nev.",0,NV,P,,
+219,"Tulasco, Nev.",0,NV,P,,
+229,"Deeth, Nev.",0,NV,P,,
+240,"Halleck, Nev.",0,NV,P,,
+245,"Elburz, Nev.",0,NV,P,,
+263,"Elko, Nev.",1,NV,P,ar 1.45p / lv 1.55p,
+283,"Carlin, Nev.",0,NV,P,,
+293,"Palisade, Nev.",0,NV,P,,
+301,"Cluro, Nev.",0,NV,P,,
+309,"Beowawe, Nev.",0,NV,P,,
+318,"Shoshone, Nev.",0,NV,P,,
+327,"Argenta, Nev.",0,NV,P,,
+339,"Battle Mountain, Nev.",0,NV,P,,
+353,"Valmy, Nev.",0,NV,P,,
+366,"Comus, Nev.",0,NV,P,,
+379,"Golconda, Nev.",0,NV,P,,
+392,"Weso, Nev.",0,NV,P,,
+396,"Winnemucca, Nev.",1,NV,P,ar 4.35p / lv 4.50p,
+413,"Pronto, Nev.",0,NV,P,,
+431,"Jungo, Nev.",0,NV,P,f5.35p,
+453,"Sulphur, Nev.",0,NV,P,f6.08p,
+457,"Ronda, Nev.",0,NV,P,,
+490,"Gerlach, Nev.",1,NV,P,7.00p,
+504,"Bronte, Nev.",0,NV,P,,
+534,"Sand Pass, Nev.",0,NV,P,,
+544,"Flanigan, Nev.",0,NV,P,,
+550,"Calneva, Calif.",0,CA,P,,
+556,"Herlong, Calif.",1,CA,P,8.25p,
+565,"Doyle, Calif.",1,CA,P,8.50p,
+570,"Omira, Calif.",0,CA,P,,
+586,"Reno Junction, Calif.",1,CA,P,,
+588,"Chilcoot, Calif.",0,CA,P,,
+596,"Hindoo, Calif.",0,CA,P,,
+600,"Hawley, Calif.",0,CA,P,,
+607,"Portola, Calif.",1,CA,P,ar 10.00p / lv 10.15p,lv 7.00a
+609,"Mabie, Calif.",0,CA,P,,f7.05a
+614,"Clio, Calif.",0,CA,P,,f7.12a
+618,"Blairsden, Calif.",0,CA,P,,7.22a
+619,"Feather River Inn, Calif.",0,CA,P,,f
+622,"Two Rivers, Calif.",0,CA,P,,f7.30a
+625,"Cromberg, Calif.",0,CA,P,,f
+626,"Sloat, Calif.",0,CA,P,,f7.37a
+631,"Spring Garden, Calif.",0,CA,P,,7.47a
+636,"Massack, Calif.",0,CA,P,,f7.53a
+640,"Quincy Junction, Calif.",1,CA,P,,8.02a
+643,"Sierra, Calif.",0,CA,P,,f8.09a
+647,"Keddie, Calif.",1,CA,P,11.20p,8.20a
+650,"Paxton, Calif.",1,CA,P,,f8.28a
+654,"Twain, Calif.",0,CA,P,,f8.35a
+655,"Grays Flat, Calif.",0,CA,P,,f
+658,"Virgilia, Calif.",0,CA,P,,f8.43a
+663,"Rich Bar, Calif.",0,CA,P,,f8.55a
+666,"Howells, Calif.",0,CA,P,,f
+668,"Belden, Calif.",0,CA,P,,9.06a
+672,"Camp Rodgers, Calif.",0,CA,P,,f9.16a
+675,"Tobin, Calif.",0,CA,P,,f9.20a
+677,"Storrie, Calif.",0,CA,P,,f
+679,"Rock Creek, Calif.",0,CA,P,,f
+680,"Merlin, Calif.",0,CA,P,,f9.31a
+684,"Cresta, Calif.",0,CA,P,,f9.40a
+687,"Mayaro, Calif.",0,CA,P,,f
+689,"Pulga, Calif.",0,CA,P,,9.49a
+697,"Isaiah, Calif.",0,CA,P,,f
+699,"Blinzig, Calif.",0,CA,P,,f
+704,"Berry Creek, Calif.",0,CA,P,,f10.23a
+707,"Las Plumas, Calif.",0,CA,P,,f
+710,"Bloomer, Calif.",0,CA,P,,f10.36a
+715,"Bidwell, Calif.",0,CA,P,,f10.45a
+723,"Oroville, Calif.",1,CA,P,ar 2.00a / lv 2.15a,ar 11.00a / lv 11.10a
+729,"Palermo, Calif.",0,CA,P,,f11.20a
+735,"Craig, Calif.",0,CA,P,,f11.27a
+749,"Marysville, Calif.",1,CA,P,2.50a,11.45a
+755,"East Arboga, Calif.",0,CA,P,,f11.54a
+766,"Trowbridge, Calif.",0,CA,P,,f12.07p
+772,"Pleasant Grove, Calif.",0,CA,P,,f12.15p
+789,"Sacramento, Calif.",1,CA,P,3.45a,12.45p
+792,"South Sacramento, Calif.",0,CA,P,,f1.00p
+795,"Pollock, Calif.",0,CA,P,,f1.05p
+803,"Franklin, Calif.",0,CA,P,,f1.14p
+809,"Glannvale, Calif.",0,CA,P,,f1.20p
+814,"Thornton, Calif.",0,CA,P,,1.29p
+823,"Kingdon, Calif.",0,CA,P,,f1.41p
+834,"Stockton, Calif.",1,CA,P,ar 4.50a / lv 4.55a,ar 2.00p / lv 2.05p
+844,"Lathrop, Calif.",0,CA,P,,f2.19p
+854,"Lyoth, Calif.",0,CA,P,,f2.35p
+856,"Carbona, Calif.",0,CA,P,,f2.38p
+871,"Altamont, Calif.",0,CA,P,,f3.07p
+880,"Livermore, Calif.",0,CA,P,,3.21p
+887,"Pleasanton, Calif.",0,CA,P,,f3.33p
+892,"Sunol, Calif.",0,CA,P,,f3.41p
+898,"Niles, Calif.",1,CA,P,,3.52p
+908,"Hayward, Calif.",0,CA,P,,4.15p
+913,"San Leandro, Calif.",0,CA,P,,f4.30p
+918,"Fruitvale, Calif.",0,CA,P,,f4.44p
+921,"Oakland (3rd & Washington), Calif.",1,CA,P,7.50a,5.00p
+924,"Oakland Pier, Calif.",1,CA,P,ar 8.05a / lv 8.30a,ar 5.15p / lv 5.30p
+928,"San Francisco, Calif.",1,CA,P,ar 8.50a,ar 5.50p

@@ -9,6 +9,10 @@ Last updated 2 December 2026 (Version 304).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Western Pacific (Brendan, 2 Dec 2026): Official Guide page transcribed, NOT BUILT (go-ahead wanted): timetables_wp/wp_east.csv (Nos. 40 Exposition Flyer, 2 Feather River
+  Express), wp_west.csv (39, 1), wp_loyalton.csv (Portola - Loyalton, Mon. Wed. Fri.); scans in the private repo, scans/og_wp/. The table is dated July 6, 1947. Weso - Alazon:
+  the Guide prints WP names eastbound (Red House, Ellison, No. Battle Mountain, Kampos, Dunphy) and SP names westbound (Comus, Valmy, Battle Mountain, Argenta, Shoshone), so
+  WP trains run the paired track like the SP's, the other way round. Track: the WP KML (private repo); Oakland (3rd & Washington), Oakland Pier ferry to San Francisco.
 - [ ] SP directional running (V303, V304): the eastbound stops at WP depots (Golconda, Battle Mountain, Beowawe, Palisade, Carlin, Elko, Halleck, Deeth) are the nearest point of
   the WP track to the SP station, not the depots themselves. Battle Mountain (WP) comes out 7.6 km NE of the SP station: is that where the WP station was? His WP depot points welcome.
 - [ ] Harriman line in the Sierra (Brendan, 2 Dec 2026, future, unimportant now): the 1920s second-track relocations other than the Summit Tunnel No. 1 line are missing; eastbound
