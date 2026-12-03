@@ -120,3 +120,18 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 ## Page 889 (Tables 118, 119)
 - Table 118 (Yosemite via Merced and Fresno, October 19, 1947): the trains are the San Joaquin / Owl trains (and bus connections): not entered again.
 - Table 119 (sp_t119, The Owl 58 / 57 San Francisco - Los Banos - Fresno): No. 57 times read from a small image (Kerman - Mendota 16 mi in 15 min).
+
+## Pages 892 - 893 (Tables 135 - 143)
+- Table 135 (sp_t135a / b): the local trains only (246, 244, 248 east; 247, 229, 243, 223, 245, 241 west). The 7.20 a.m. San Francisco - Sacramento train is No. 224 (renumbered in
+  sp_t035n). The Sunday train I had read from Table 35 (sp_t035g) is Nos. 245 (Sunday) / 241 (ex Sun) here: sp_t035g removed.
+- Table 135 "15" column (San Francisco 5.00 p.m. - Sacramento 6.45 p.m.): conflicts with No. 15 West Coast (from Portland, Davis 6.20 p.m.): not entered; what is it?
+- No. 246 Oleum 2.44 - Selby 2.45 (2 mi). No. 223 Crockett / Richmond: no times read.
+- Tables 137, 139 (Napa / Calistoga / Santa Rosa): buses from Crockett: not entered. Table 143: bus.
+- Table 140: only Galt (6.43 p.m.) added to No. 53; it prints No. 59 Stockton 7.10 a.m. (page 888: 6.53) and No. 54 Lathrop 10.50 / Tracy 11.05 (page 888: joins No. 52 at Lathrop
+  10.20): the October 1947 table differs from March 1948.
+- Table 142: the San Joaquin trains again (and a Tracy - Stockton bus): not entered.
+
+## Page 894 (Tables 150, 153, 158)
+- Table 150 (sp_t150): Eugene - Coos Bay, Nos. 334 / 333 (Portland - Eugene by 329 / 330). Some intermediate miles are mine.
+- Table 153 (sp_t153): Timber - Tillamook mixed 687 / 688 ex Sun; no Portland - Timber train printed (connection?).
+- Table 158: Portland - Albany trains (8.15 a.m., 5.00 p.m.; 9.31 a.m., 7.15 p.m. from Albany) with a bus to Corvallis: read as Table 35 trains, not entered. Which numbers?

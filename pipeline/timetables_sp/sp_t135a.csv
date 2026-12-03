@@ -1,0 +1,25 @@
+# Official Guide, May 1948, page 892 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p892_*.png). SP Table 135, Local Service San Francisco - Crockett - Martinez -
+# Suisun - Davis - Sacramento (March, 1948), CDST. Entered: the local trains not in other files (the Overland, Shasta Route and San Joaquin trains are in sp_t015*, sp_t035*,
+# sp_t888*). Crockett - Vallejo buses not entered. c / o: daily except Sunday and holidays (entered ex Sun); square: Sunday and holidays (entered Sunday).
+# Eastbound (from San Francisco): Nos. 246, 244 (ex Sun), 248 (daily). No. 224 (7.20 a.m.) is sp_t035n.
+#train col=246 num=246 dir=down days="ex Sun" kind=passenger note="No. 246, Oakland Pier - Sacramento (local; ferry from San Francisco 1.30 p.m.)."
+#train col=244 num=244 dir=down days="ex Sun" kind=passenger note="No. 244, Oakland Pier - Sacramento (ferry from San Francisco 2.00 p.m.)."
+#train col=248 num=248 dir=down days="daily" kind=passenger note="No. 248, Oakland Pier - Sacramento (ferry from San Francisco 5.30 p.m.)."
+mile,station,principal,prov,tz,246,244,248
+4,"Oakland Pier, Calif.",1,CA,D,lv 2.00p,lv 2.25p,lv 5.57p
+6,"Oakland (16th Street), Calif.",1,CA,D,2.08p,2.33p,6.04p
+9,"Berkeley, Calif.",1,CA,D,2.18p,2.42p,6.13p
+15,"Richmond, Calif.",1,CA,D,2.29p,2.52p,
+23,"Pinole, Calif.",0,CA,D,2.41p,3.03p,
+25,"Rodeo, Calif.",0,CA,D,2.43p,,
+26,"Oleum, Calif.",0,CA,D,2.44p,,
+28,"Selby, Calif.",0,CA,D,2.45p,,
+29,"Crockett, Calif.",0,CA,D,2.54p,3.13p,6.40p
+31,"Port Costa, Calif.",0,CA,D,2.59p,f3.17p,
+35,"Martinez, Calif.",1,CA,D,3.10p,3.26p,6.50p
+52,"Suisun-Fairfield, Calif.",1,CA,D,3.44p,3.52p,7.10p
+55,"Tolenas, Calif.",0,CA,D,3.57p,,
+63,"Elmira, Calif.",0,CA,D,,f4.04p,
+71,"Dixon, Calif.",0,CA,D,4.15p,f4.15p,
+79,"Davis, Calif.",1,CA,D,4.38p,4.28p,7.40p
+92,"Sacramento, Calif.",1,CA,D,ar 5.00p,ar 4.50p,ar 8.00p

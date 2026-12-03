@@ -1,0 +1,22 @@
+# Official Guide, May 1948, page 894 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p894_*.png). Pacific Standard time. Tables of October 19, 1947.
+# Southern Pacific Table 153, Timber - Wheeler - Tillamook, mixed Nos. 687 / 688, daily except Sunday. Portland - Hillsboro - Timber rows have no times (no connecting train printed);
+# miles from Hillsboro as printed.
+#train col=687 num=687 dir=down days="ex Sun" kind=mixed note="Mixed No. 687, Timber - Tillamook."
+#train col=688 num=688 dir=up days="ex Sun" kind=mixed note="Mixed No. 688, Tillamook - Timber."
+mile,station,principal,prov,tz,687,688
+28,"Timber, Ore.",1,OR,P,lv 8.00a,ar 2.30p
+31,"Wedeburg, Ore.",0,OR,P,8.20a,2.15p
+35,"Cochran, Ore.",0,OR,P,9.00a,2.00p
+39,"Mayo, Ore.",0,OR,P,9.30a,12.55p
+41,"Belding, Ore.",0,OR,P,9.40a,12.45p
+46,"Enright, Ore.",0,OR,P,10.00a,12.30p
+48,"Belfort, Ore.",0,OR,P,10.10a,12.15p
+50,"Salmonberry, Ore.",0,OR,P,10.25a,12.05p
+53,"Wakefield, Ore.",0,OR,P,10.50a,11.50a
+60,"Batterson, Ore.",0,OR,P,11.30a,11.30a
+66,"Mohler (Nehalem), Ore.",0,OR,P,11.55a,11.00a
+68,"Wheeler, Ore.",1,OR,P,ar 12.05p / lv 12.20p,ar 10.30a / lv 10.45a
+76,"Barview, Ore.",0,OR,P,12.50p,10.05a
+78,"Garibaldi, Ore.",0,OR,P,1.05p,9.55a
+81,"Miami, Ore.",0,OR,P,1.15p,9.45a
+90,"Tillamook, Ore.",1,OR,P,ar 2.00p,lv 9.00a

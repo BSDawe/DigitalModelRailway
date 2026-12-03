@@ -1,0 +1,25 @@
+# Official Guide, May 1948, page 892 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p892_*.png). SP Table 135, Local Service San Francisco - Crockett - Martinez -
+# Suisun - Davis - Sacramento (March, 1948), CDST. Entered: the local trains not in other files (the Overland, Shasta Route and San Joaquin trains are in sp_t015*, sp_t035*,
+# sp_t888*). Crockett - Vallejo buses not entered. c / o: daily except Sunday and holidays (entered ex Sun); square: Sunday and holidays (entered Sunday).
+# Westbound (to San Francisco): Nos. 247, 223 (daily), 229, 243, 241 (ex Sun), 245 (Sunday). Nos. 245 / 241 replace sp_t035g (the Sunday train read from Table 35's columns).
+# No. 241 Teal "h" (Tue. and Sat. flag) and No. 229 Cygnus "b": not entered. No. 223 Crockett and Richmond: no times read.
+#train col=247 num=247 dir=up days="daily" kind=passenger note="No. 247, Sacramento - Oakland Pier (ferry to San Francisco, arr. 9.50 a.m.)."
+#train col=229 num=229 dir=up days="ex Sun" kind=passenger note="No. 229, Sacramento - Oakland Pier (local; ferry to San Francisco, arr. 5.20 p.m.)."
+#train col=243 num=243 dir=up days="ex Sun" kind=passenger note="No. 243, Sacramento - Oakland Pier (ferry to San Francisco, arr. 4.50 p.m.)."
+#train col=223 num=223 dir=up days="daily" kind=passenger note="No. 223, Sacramento - Oakland Pier (ferry to San Francisco, arr. 7.50 p.m.)."
+#train col=245 num=245 dir=up days="Sun" kind=passenger note="No. 245, Sundays, Sacramento - Oakland Pier (ferry to San Francisco, arr. 10.50 p.m.)."
+#train col=241 num=241 dir=up days="ex Sun" kind=passenger note="No. 241, Sacramento - Oakland Pier (ferry to San Francisco, arr. 11.10 p.m.)."
+mile,station,principal,prov,tz,247,229,243,223,245,241
+4,"Oakland Pier, Calif.",1,CA,D,ar 9.23a,ar 4.45p,ar 4.20p,ar 7.20p,ar 10.25p,ar 10.42p
+6,"Oakland (16th Street), Calif.",1,CA,D,9.16a,4.35p,4.12p,7.13p,10.17p,10.35p
+9,"Berkeley, Calif.",1,CA,D,9.05a,4.18p,4.01p,7.03p,10.05p,10.10p
+15,"Richmond, Calif.",1,CA,D,,4.03p,3.50p,,9.53p,10.05p
+23,"Pinole, Calif.",0,CA,D,,3.46p,,,,
+29,"Crockett, Calif.",0,CA,D,,3.36p,3.28p,,9.30p,9.40p
+31,"Port Costa, Calif.",0,CA,D,8.31a,3.27p,f3.23p,,9.23p,9.28p
+35,"Martinez, Calif.",1,CA,D,8.25a,3.21p,3.17p,6.23p,9.17p,9.22p
+52,"Suisun-Fairfield, Calif.",1,CA,D,8.04a,2.57p,2.56p,6.02p,8.55p,8.58p
+63,"Elmira, Calif.",0,CA,D,,2.41p,f2.44p,,,f8.44p
+71,"Dixon, Calif.",0,CA,D,,2.32p,f2.35p,,8.35p,8.36p
+79,"Davis, Calif.",1,CA,D,7.36a,2.20p,2.26p,5.35p,8.25p,8.26p
+92,"Sacramento, Calif.",1,CA,D,lv *7.20a,lv 2.00p,lv 2.10p,lv *5.20p,lv 8.00p,lv 8.00p

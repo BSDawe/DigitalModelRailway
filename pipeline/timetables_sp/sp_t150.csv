@@ -1,0 +1,32 @@
+# Official Guide, May 1948, page 894 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p894_*.png). Pacific Standard time. Tables of October 19, 1947.
+# Southern Pacific Table 150, Eugene - Coos Bay: Nos. 334 / 333 (the "329-334" / "333-330" columns: Portland - Eugene by Nos. 329 / 330, sp_t035c / s, with the Portland - Coos
+# Bay standard sleeper). Miles from Eugene as printed.
+#train col=334 num=334 dir=down days="daily" kind=passenger note="No. 334, Eugene - Coos Bay (from Portland on No. 329; standard sleeper Portland - Coos Bay)."
+#train col=333 num=333 dir=up days="daily" kind=passenger note="No. 333, Coos Bay - Eugene (on to Portland on No. 330)."
+mile,station,principal,prov,tz,334,333
+0,"Eugene, Ore.",1,OR,P,lv *1.00a,ar 12.30a
+13,"Veneta, Ore.",0,OR,P,1.20a,11.57p
+18,"Noti, Ore.",0,OR,P,1.30a,11.46p
+25,"Flagg, Ore.",0,OR,P,f1.45a,
+26,"Walton, Ore.",0,OR,P,1.55a,11.22p
+38,"Richardson, Ore.",0,OR,P,f2.17a,f11.02p
+47,"Nekoma, Ore.",0,OR,P,f2.40a,f10.44p
+48,"Swisshome, Ore.",0,OR,P,2.50a,10.36p
+51,"Sisulaw, Ore.",0,OR,P,,f10.32p
+53,"Rainrock, Ore.",0,OR,P,f2.58a,f10.28p
+58,"Mapleton, Ore.",0,OR,P,3.10a,10.19p
+66,"Wendson, Ore.",0,OR,P,,f9.56p
+68,"Cushman (Florence), Ore.",0,OR,P,3.47a,9.52p
+71,"Siboco, Ore.",0,OR,P,f4.00a,f9.44p
+78,"Siltcoos (Westlake), Ore.",0,OR,P,4.20a,9.25p
+84,"Booth, Ore.",0,OR,P,f4.35a,f9.17p
+86,"Kroll, Ore.",0,OR,P,f4.47a,f9.06p
+88,"Brenham, Ore.",0,OR,P,f4.55a,f9.00p
+90,"Gardiner, Ore.",0,OR,P,5.05a,8.52p
+93,"Reedsport, Ore.",1,OR,P,5.15a,8.45p
+98,"Tharp, Ore.",0,OR,P,f5.30a,f8.31p
+105,"Lakeside, Ore.",0,OR,P,5.55a,8.21p
+112,"Hauser, Ore.",0,OR,P,6.10a,8.07p
+116,"Cordes, Ore.",0,OR,P,f6.20a,f8.00p
+118,"North Bend, Ore.",1,OR,P,6.35a,7.50p
+122,"Coos Bay, Ore.",1,OR,P,ar 7.00a,lv *7.30p
