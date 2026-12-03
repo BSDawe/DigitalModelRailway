@@ -1,0 +1,28 @@
+# San Diego & Arizona Eastern Railway (SP subsidiary; the Tijuana & Tecate Railway through Mexico), Official Guide, May 1948, page 897 (March, 1948; CDST), with the Yuma - El Centro
+# part of the trains from SP pages 867 / 868 (Inter-California Ry. through Mexicali). Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*, sp_p868_*, sp_p897_*.
+# Miles from San Diego (SD&AE) to El Centro 148, then El Centro - Calexico 157, Mexicali 158, Algodones 208, Cantu 209, Yuma 218 (page 868). Tijuana (T&T) and Tecate are in
+# Mexico; San Ysidro and Campo the U.S. border stations. Connections: Santa Fe at San Diego and National City; SP at El Centro.
+# Westbound No. 363 Yuma - Mexicali - Calexico - El Centro - San Diego ("39 - 363": connects from No. 39 Imperial at Yuma; printed in the No. 5 / No. 1 columns on page 867); mixed
+# No. 451 Calexico - El Centro - San Diego.
+#train col=363 num=363 dir=down days="daily" kind=passenger note="No. 363, Yuma - Calexico - El Centro - Tijuana - San Diego (Inter-California, SD&AE); connects from No. 39 at Yuma."
+#train col=451 num=451 dir=down days="daily" kind=mixed note="Mixed No. 451, Calexico - El Centro - Tijuana - San Diego (SD&AE)."
+mile,station,principal,prov,tz,363,451
+218,"Yuma, Ariz.",1,AZ,D,lv *8.10a,
+209,"Cantu, B.C.",0,MX,D,8.34a,
+208,"Algodones, B.C.",0,MX,D,8.38a,
+158,"Mexicali, B.C.",1,MX,D,10.15a,
+157,"Calexico, Calif.",1,CA,D,ar 10.25a / lv 10.32a,lv *7.30a
+153,"Heber, Calif.",0,CA,D,,f7.37a
+148,"El Centro, Calif.",1,CA,D,ar 10.45a / lv 10.50a,ar 7.45a / lv 8.00a
+142,"Seeley, Calif.",0,CA,D,f11.03a,f8.20a
+123,"Coyote Wells, Calif.",0,CA,D,,
+102,"Carriso Gorge, Calif.",0,CA,D,,
+93,"Jacumba, Calif.",0,CA,D,12.56p,11.59a
+66,"Campo, Calif.",0,CA,D,1.59p,1.29p
+53,"Tecate, Mex.",1,BC,D,2.26p,2.20p
+17,"Tijuana, Mex.",1,BC,D,3.35p,4.07p
+16,"San Ysidro, Calif.",0,CA,D,3.40p,4.17p
+11,"Palm City, Calif.",0,CA,D,,
+7,"Chula Vista Junction, Calif.",0,CA,D,,f4.39p
+5,"National City (12th Street), Calif.",0,CA,D,,
+0,"San Diego, Calif.",1,CA,D,ar 4.15p,ar 4.55p

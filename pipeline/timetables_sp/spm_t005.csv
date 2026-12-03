@@ -1,0 +1,8 @@
+# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
+# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
+# Quila - Eldorado passenger (November 24, 1946), daily except Sunday.
+#train col=Out num= dir=down days="ex Sun" kind=passenger note="Quila - Eldorado."
+#train col=Back num= dir=up days="ex Sun" kind=passenger note="Eldorado - Quila."
+mile,station,principal,prov,tz,Out,Back
+0,"Quila, Sin.",0,SIN,M,lv 5.30p,ar 4.30p
+14,"Eldorado, Sin.",1,SIN,M,ar 6.30p,lv 3.30p

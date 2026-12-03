@@ -1,0 +1,43 @@
+# Northwestern Pacific Railroad (SP subsidiary), San Rafael - Santa Rosa - Willits - Eureka (September 1, 1947), Official Guide, May 1948 (Brendan's image, 3 Dec 2026; private repo
+# scans/og1948_sp/nwp_*.png). Pacific Standard time. San Francisco - San Rafael by Pacific Greyhound bus (lve. San Francisco 7.10 p.m., arr. 8.45 a.m.): not entered; the NWP ran only
+# San Rafael - Eureka (note). Sleeper, chair car; "Redwood Empire" motor coach Eureka - Grants Pass to the Shasta Route (not entered). Hamilton Field and Penn Grove "f -": not entered.
+#train col=No4 num=4 dir=down days="daily" kind=passenger note="No. 4, San Rafael - Eureka (Northwestern Pacific); bus from San Francisco 7.10 p.m."
+#train col=No3 num=3 dir=down days="daily" kind=passenger note="No. 3, Eureka - San Rafael (Northwestern Pacific); bus to San Francisco, arr. 8.45 a.m."
+mile,station,principal,prov,tz,No4,No3
+17,"San Rafael, Calif.",1,CA,P,lv *8.00p,ar 7.55a
+25,"Ignacio, Calif.",0,CA,P,f8.21p,f7.39a
+28,"Novato, Calif.",0,CA,P,8.33p,7.30a
+32,"Burdell, Calif.",0,CA,P,f8.40p,f7.26a
+39,"Petaluma, Calif.",1,CA,P,9.10p,7.12a
+46,"Cotati, Calif.",0,CA,P,f9.24p,f6.48a
+51,"Bellevue, Calif.",0,CA,P,f9.35p,f6.37a
+54,"Santa Rosa, Calif.",1,CA,P,9.50p,6.32a
+59,"Fulton, Calif.",0,CA,P,f10.00p,f6.13a
+62,"Windsor, Calif.",0,CA,P,f10.09p,6.02a
+68,"Healdsburg, Calif.",0,CA,P,10.24p,5.51a
+76,"Geyserville, Calif.",0,CA,P,f10.37p,5.37a
+85,"Cloverdale, Calif.",0,CA,P,10.52p,5.10a
+100,"Hopland, Calif.",0,CA,P,11.31p,4.25a
+114,"Ukiah, Calif.",1,CA,P,12.16a,3.51a
+131,"Ridge, Calif.",0,CA,P,f1.06a,2.48a
+140,"Willits, Calif.",1,CA,P,1.43a,2.20a
+144,"Outlet, Calif.",0,CA,P,f1.54a,f1.54a
+149,"Arnold, Calif.",0,CA,P,f2.07a,f1.40a
+153,"Longvale, Calif.",0,CA,P,f2.17a,f1.29a
+160,"Dos Rios, Calif.",0,CA,P,2.56a,f1.08a
+176,"Nashmead, Calif.",0,CA,P,f3.20a,f12.19a
+180,"Spyrock, Calif.",0,CA,P,f3.32a,f12.05a
+189,"Ramsey, Calif.",0,CA,P,f4.00a,f11.35p
+200,"Kekawaka, Calif.",0,CA,P,f4.36a,f11.00p
+209,"Alderpoint, Calif.",0,CA,P,5.01a,10.35p
+225,"Eel Rock, Calif.",0,CA,P,f5.45a,f9.45p
+232,"McCann, Calif.",0,CA,P,f6.03a,f9.20p
+237,"South Fork, Calif.",0,CA,P,6.19a,9.07p
+250,"Elinor, Calif.",0,CA,P,f6.52a,f8.32p
+256,"Scotia, Calif.",0,CA,P,7.08a,8.20p
+263,"Alton, Calif.",0,CA,P,f7.27a,f7.56p
+266,"Fortuna, Calif.",0,CA,P,7.35a,7.48p
+269,"Fernbridge, Calif.",0,CA,P,7.44a,7.40p
+271,"Loleta, Calif.",0,CA,P,f7.51a,7.33p
+277,"Beatrice, Calif.",0,CA,P,f7.59a,f7.24p
+284,"Eureka, Calif.",1,CA,P,ar 8.25a,lv *7.00p

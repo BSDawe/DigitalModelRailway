@@ -1,0 +1,28 @@
+# San Diego & Arizona Eastern Railway (SP subsidiary; the Tijuana & Tecate Railway through Mexico), Official Guide, May 1948, page 897 (March, 1948; CDST), with the Yuma - El Centro
+# part of the trains from SP pages 867 / 868 (Inter-California Ry. through Mexicali). Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*, sp_p868_*, sp_p897_*.
+# Miles from San Diego (SD&AE) to El Centro 148, then El Centro - Calexico 157, Mexicali 158, Algodones 208, Cantu 209, Yuma 218 (page 868). Tijuana (T&T) and Tecate are in
+# Mexico; San Ysidro and Campo the U.S. border stations. Connections: Santa Fe at San Diego and National City; SP at El Centro.
+# Eastbound No. 362 San Diego - El Centro - Calexico - Mexicali - Yuma ("362 - 40": connects with No. 40 Imperial at Yuma); mixed No. 452 San Diego - El Centro - Calexico.
+# No. 452 San Diego 7.30 a.m. with the double dagger (daily except Saturday?) and "time shown is for Eighth Street": entered daily (to check).
+#train col=362 num=362 dir=down days="daily" kind=passenger note="No. 362, San Diego - Tijuana - El Centro - Calexico - Yuma (SD&AE, Inter-California); connects with No. 40 at Yuma."
+#train col=452 num=452 dir=down days="daily" kind=mixed note="Mixed No. 452, San Diego - Tijuana - El Centro - Calexico (SD&AE)."
+mile,station,principal,prov,tz,362,452
+0,"San Diego, Calif.",1,CA,D,lv *3.00p,lv 7.30a
+5,"National City (12th Street), Calif.",0,CA,D,,
+7,"Chula Vista Junction, Calif.",0,CA,D,,f7.46a
+11,"Palm City, Calif.",0,CA,D,,f7.54a
+16,"San Ysidro, Calif.",0,CA,D,3.30p,8.04a
+17,"Tijuana, Mex.",1,BC,D,3.35p,8.42a
+53,"Tecate, Mex.",1,BC,D,4.50p,10.13a
+66,"Campo, Calif.",0,CA,D,5.17p,11.07a
+93,"Jacumba, Calif.",0,CA,D,6.12p,1.11p
+102,"Carriso Gorge, Calif.",0,CA,D,,
+123,"Coyote Wells, Calif.",0,CA,D,,3.04p
+142,"Seeley, Calif.",0,CA,D,f7.56p,f4.06p
+148,"El Centro, Calif.",1,CA,D,ar 8.09p / lv 8.10p,ar 4.30p / lv 4.45p
+153,"Heber, Calif.",0,CA,D,,f4.52p
+157,"Calexico, Calif.",1,CA,D,ar 8.28p / lv 8.35p,ar 5.00p
+158,"Mexicali, B.C.",1,MX,D,8.45p,
+208,"Algodones, B.C.",0,MX,D,10.10p,
+209,"Cantu, B.C.",0,MX,D,10.11p,
+218,"Yuma, Ariz.",1,AZ,D,ar 10.35p,

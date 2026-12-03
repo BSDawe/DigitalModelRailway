@@ -1,0 +1,9 @@
+# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
+# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
+# Cananea - Del Rio - Naco (December, 1946): south Mon. Wed. Fri., north Tue. Thu. Sat. Miles from Cananea.
+#train col=S2 num= dir=down days="Mon,Wed,Fri" kind=passenger note="Cananea - Del Rio - Naco."
+#train col=N2 num= dir=up days="Tue,Thu,Sat" kind=passenger note="Naco - Del Rio - Cananea."
+mile,station,principal,prov,tz,S2,N2
+0,"Cananea, Son.",1,SON,M,lv 2.25p,ar 9.50a
+14,"Del Rio, Son.",0,SON,M,3.00p,9.20a
+39,"Naco, Son.",1,SON,M,ar 4.45p,lv 7.40a

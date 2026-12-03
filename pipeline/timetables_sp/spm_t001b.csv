@@ -1,0 +1,42 @@
+# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
+# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
+# Guadalajara - Mazatlan - Empalme - Nogales, No. 9 north. Tequila and Tetitlan: no times read; Magdalena (Jal.) 1.58 / La Quemada 2.13 assignment to check.
+#train col=9 num=9 dir=up days="daily" kind=passenger note="No. 9, Guadalajara - Mazatlan - Nogales (Sud Pacifico de Mexico)."
+mile,station,principal,prov,tz,9
+0,"Nogales, Son.",1,SON,M,ar 11.40a
+43,"Imuris, Son.",0,SON,M,9.48a
+55,"Magdalena, Son.",1,SON,M,9.12a
+66,"Santa Ana, Son.",0,SON,M,8.46a
+93,"Benjamin Hill, Son.",0,SON,M,7.37a
+130,"Carbo, Son.",0,SON,M,6.05a
+151,"Pesqueira, Son.",0,SON,M,f5.18a
+176,"Hermosillo, Son.",1,SON,M,4.17a
+236,"Ortiz, Son.",0,SON,M,1.42a
+260,"Empalme, Son.",1,SON,M,ar 12.10a / lv 12.40a
+324,"Corral, Son.",0,SON,M,9.53p
+329,"Esperanza, Son.",0,SON,M,9.34p
+335,"Ciudad Obregon, Son.",1,SON,M,9.18p
+377,"Navojoa, Son.",1,SON,M,7.35p
+461,"San Blas, Sin.",1,SIN,M,ar 3.40p / lv 4.05p
+491,"Naranjo, Sin.",0,SIN,M,2.46p
+526,"Guamuchil, Sin.",0,SIN,M,12.53p
+566,"Retes, Sin.",0,SIN,M,f11.32a
+597,"Culiacan, Sin.",1,SIN,M,9.25a
+629,"Quila, Sin.",0,SIN,M,8.25a
+672,"La Cruz, Sin.",0,SIN,M,7.18a
+688,"Dimas, Sin.",0,SIN,M,6.36a
+734,"Mazatlan, Sin.",1,SIN,M,ar 4.10a / lv 4.55a
+748,"Presidio, Sin.",0,SIN,M,3.32a
+775,"Rosario, Sin.",0,SIN,M,2.27a
+788,"Escuinapa, Sin.",0,SIN,M,1.53a
+828,"Acaponeta, Nay.",1,NAY,M,12.15a
+870,"Ruiz, Nay.",0,NAY,M,ar 10.40p / lv 10.50p
+931,"Tepic, Nay.",1,NAY,M,ar 7.00p / lv 7.25p
+952,"Compostela, Nay.",0,NAY,M,5.59p
+997,"Ahuacatlan, Nay.",0,NAY,M,3.47p
+1003,"Ixtlan, Nay.",0,NAY,M,3.31p
+1017,"Barrancas, Jal.",0,JAL,M,f2.54p
+1035,"La Quemada, Jal.",0,JAL,M,2.13p
+1041,"Magdalena, Jal.",0,JAL,M,1.58p
+1079,"Empalme de Orendain, Jal.",0,JAL,M,12.10p
+1103,"Guadalajara, Jal.",1,JAL,C,lv *11.40a

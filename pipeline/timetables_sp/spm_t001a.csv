@@ -1,0 +1,46 @@
+# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
+# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
+# Nogales - Empalme - Mazatlan - Tepic - Guadalajara, No. 10 south (March 1948 north of Mazatlan; November 24, 1946 south of it). Through cars from Los Angeles (No. 70 to
+# Tucson / Nogales; "70 - 6" heading) and on to Mexico City by the National Railways No. 6 (Guadalajara *6.25 p.m. - Mexico City 8.25 a.m.): not entered.
+# Empalme - Guaymas shuttle (No. 10 Empalme 1.30 - Guaymas 1.50 a.m.; Guaymas 11.30 - Empalme 11.50 p.m.): not entered (to check).
+#train col=10 num=10 dir=down days="daily" kind=passenger note="No. 10, Nogales - Mazatlan - Guadalajara (Sud Pacifico de Mexico)."
+mile,station,principal,prov,tz,10
+0,"Nogales, Son.",1,SON,M,lv *2.00p
+43,"Imuris, Son.",0,SON,M,3.43p
+55,"Magdalena, Son.",1,SON,M,4.20p
+66,"Santa Ana, Son.",0,SON,M,4.49p
+93,"Benjamin Hill, Son.",0,SON,M,5.51p
+130,"Carbo, Son.",0,SON,M,7.25p
+151,"Pesqueira, Son.",0,SON,M,f8.09p
+176,"Hermosillo, Son.",1,SON,M,9.24p
+236,"Ortiz, Son.",0,SON,M,11.52p
+260,"Empalme, Son.",1,SON,M,ar 12.50a / lv 1.20a
+324,"Corral, Son.",0,SON,M,3.50a
+329,"Esperanza, Son.",0,SON,M,4.07a
+335,"Ciudad Obregon, Son.",1,SON,M,4.30a
+377,"Navojoa, Son.",1,SON,M,6.15a
+461,"San Blas, Sin.",1,SIN,M,ar 9.30a / lv 10.15a
+491,"Naranjo, Sin.",0,SIN,M,11.24a
+526,"Guamuchil, Sin.",0,SIN,M,12.53p
+566,"Retes, Sin.",0,SIN,M,f2.11p
+597,"Culiacan, Sin.",1,SIN,M,3.50p
+629,"Quila, Sin.",0,SIN,M,5.05p
+672,"La Cruz, Sin.",0,SIN,M,6.39p
+688,"Dimas, Sin.",0,SIN,M,7.21p
+734,"Mazatlan, Sin.",1,SIN,M,ar 9.10p / lv 10.00p
+748,"Presidio, Sin.",0,SIN,M,10.35p
+775,"Rosario, Sin.",0,SIN,M,11.39p
+788,"Escuinapa, Sin.",0,SIN,M,12.15a
+828,"Acaponeta, Nay.",1,NAY,M,1.49a
+870,"Ruiz, Nay.",0,NAY,M,ar 3.15a / lv 3.35a
+931,"Tepic, Nay.",1,NAY,M,ar 7.00a / lv 7.20a
+952,"Compostela, Nay.",0,NAY,M,8.09a
+983,"Tetitlan, Nay.",0,NAY,M,9.42a
+997,"Ahuacatlan, Nay.",0,NAY,M,10.13a
+1003,"Ixtlan, Nay.",0,NAY,M,10.31a
+1017,"Barrancas, Jal.",0,JAL,M,f11.13a
+1035,"La Quemada, Jal.",0,JAL,M,f12.04p
+1041,"Magdalena, Jal.",0,JAL,M,12.17p
+1057,"Tequila, Jal.",0,JAL,M,1.05p
+1079,"Empalme de Orendain, Jal.",0,JAL,M,2.05p
+1103,"Guadalajara, Jal.",1,JAL,C,ar 5.00p

@@ -135,3 +135,17 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Table 150 (sp_t150): Eugene - Coos Bay, Nos. 334 / 333 (Portland - Eugene by 329 / 330). Some intermediate miles are mine.
 - Table 153 (sp_t153): Timber - Tillamook mixed 687 / 688 ex Sun; no Portland - Timber train printed (connection?).
 - Table 158: Portland - Albany trains (8.15 a.m., 5.00 p.m.; 9.31 a.m., 7.15 p.m. from Albany) with a bus to Corvallis: read as Table 35 trains, not entered. Which numbers?
+
+## Page 896 (Southern Pacific of Mexico; files spm_t001a ... t005)
+- No. 10 / No. 9 Nogales - Mazatlan - Guadalajara (March 1948 north of Mazatlan, Nov. 1946 south). No. 9 Tequila / Tetitlan no times read; Magdalena (Jal.) 1.58 / La Quemada 2.13 order
+  to check. Empalme de Orendain (Mountain) - Guadalajara (Central): No. 10 2.05 - 5.00 p.m. as printed (1 h 55 min for 24 mi).
+- Empalme - Guaymas shuttle not entered (column reading unclear). National Railways Guadalajara - Mexico City Nos. 5 / 6 not entered. Through cars Los Angeles - Nogales ("70 - 6") not entered.
+- Branches: Nogales - Cananea and Cananea - Naco (Mon. Wed. Fri. / Tue. Thu. Sat.), Corral - La Dura mixed (Wed. / Fri.), Quila - Eldorado (ex Sun). Unnumbered.
+- Province codes for Mexico (SON, SIN, NAY, JAL; BC for Baja California) are mine.
+
+## Page 897 (San Diego & Arizona Eastern; Tijuana & Tecate)
+- sp_t868e (362, mixed 452) and sp_t867h (363, mixed 451) rewritten with the full SD&AE station list, Tijuana and Tecate. No. 452's sign at San Diego (double dagger?): entered daily.
+- No. 452 San Ysidro 8.04 - Tijuana 8.42 (customs?). Tijuana mileage (17) mine.
+
+## Northwestern Pacific (nwp_t001.csv, September 1, 1947)
+- Nos. 4 / 3 San Rafael - Eureka; San Francisco - San Rafael by bus (not entered). Some intermediate miles rounded from the printed decimals.
