@@ -84,7 +84,10 @@ def _sp_graph(d):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', d): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
+        if d == 'e':
+            for f in T('sp', 'wp_carlin.geojson') + T('sp', 'wp_elko.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'wp')
         if d == 'w':
+            for f in T('sp', 'sp_elko.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
             for f in T('sp', 'summit_tunnel_1.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'sp_links.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est' if f['properties'].get('est') else 'sp')
         for f in T('up', 'up_links.geojson'):        # Ogden
@@ -181,7 +184,7 @@ def gid(name):
     if (c, st) == ('council bluffs', 'IA'): return 'CNW_COUNCIL_BLUFFS_IA'       # the C&NW station (the Milwaukee's is MILW_COUNCIL_BLUFFS_IA)
     if (c, st) in SP_ST: return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
-PAIRED = {'deeth', 'halleck', 'elko', 'palisade', 'beowawe', 'battle mountain', 'golconda'}   # Weso - Alazon: eastbound trains on the WP track stop at the WP depot (Carlin: one track through the town in NTAD, the SP depot both ways)
+PAIRED = {'deeth', 'halleck', 'elko', 'carlin', 'palisade', 'beowawe', 'battle mountain', 'golconda'}   # Weso - Alazon: eastbound trains on the WP track stop at the WP depot (Carlin: Brendan's WP trace through the town)
 def place(name, gk='sk:upmw', east=False):
     n, st = split(name); c = canon(n)
     if east and st == 'NV' and c in PAIRED:          # the WP depot: the eastbound (WP) track nearest the SP station (the westbound line, built first)

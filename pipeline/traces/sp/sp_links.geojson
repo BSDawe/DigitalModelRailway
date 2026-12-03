@@ -1,3 +1,1 @@
-{"type": "FeatureCollection", "features": [
-{"type": "Feature", "properties": {"name": "Reno - Sparks (east of the Reno depot)", "est": true, "note": "Claude, 2 Dec 2026: a straight estimate across the gap in Brendan's NTAD export through Reno (the line there is the 2005 trench, on the 1948 alignment); drawn dashed"}, "geometry": {"type": "LineString", "coordinates": [[-119.8114724, 39.5289348], [-119.7943286, 39.5321662]]}}
-]}
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Reno - Sparks (east of the Reno depot)", "est": false, "note": "Across the gap in Brendan's NTAD export through Reno: the line is straight there (Brendan, 2 Dec 2026), drawn as track"}, "geometry": {"type": "LineString", "coordinates": [[-119.8114724, 39.5289348], [-119.7943286, 39.5321662]]}}]}

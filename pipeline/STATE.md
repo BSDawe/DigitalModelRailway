@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 2 December 2026 (Version 303). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 December 2026 (Version 304). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -365,6 +365,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
 - 302: UP trains north of Ogden on the UP line (Promontory line left out).
 - 301: "Lines only" button: track and city names only (cities ranked by terminating trains and railways).
@@ -372,7 +373,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 299: Davis on the SP main line at the depot.
 - 298: SP Overland Route, Ogden - Oakland Pier, every station (SP Table 15); SP its own railway; joined to the UP trains at Ogden.
 - 297: UP stations at Salt Lake City (Brendan's approach), Butte (NP Union Depot), Wells (SP depot).
-- 295: UP through trains on to Chicago over the C&NW (no stops across Iowa).
 - 294: UP San Francisco trains over the SP to Oakland Pier (SP in Black Widow charcoal); Brendan's LA Union Station access.
 - 293: UP No. 105's 24-hour stand at Huntington (a midnight zone change) fixed.
 - 292: Portland Union Station named (Portland Terminal Railroad, joint).

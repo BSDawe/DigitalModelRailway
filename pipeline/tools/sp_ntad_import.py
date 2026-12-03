@@ -9,14 +9,33 @@ import json, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBS = {'ROSEVILLE', 'NEVADA', 'ELKO', 'SHAFTER', 'LAKESIDE', 'WINNEMUCCA', 'ELKO TRACK 1', 'ELKO TRACK 2', 'SHAFTER TRACK 1', 'SHAFTER TRACK 2'}
 DONNER_NEW = {328707, 337941, 344850}
+CARLIN_SP = {329943, 330329, 330842, 337051, 337226, 337972, 343845}   # through Carlin, NTAD's plain ELKO pieces (the SP side): westbound only (Brendan, 2 Dec 2026)
+CARLIN_WP = {324817, 330764, 338391}      # TRACK 2 through Carlin: Brendan's WP trace instead (traces/sp/wp_carlin.geojson)
 WP_WINNEMUCCA = {326715, 332943, 335317, 335173, 340841}     # the WP west of the Weso crossover (ELKO 342476), through Winnemucca: SP trains used the SP depot there
+# Elko, consolidated after 1948 (Brendan, 2 Dec 2026): NTAD's tracks through the town are cut out between the ends of the 1948 lines, Brendan's SP trace
+# (traces/sp/sp_elko.geojson, westbound) and Mississippi Rails' "WP Elko original line" (traces/sp/wp_elko.geojson, eastbound)
+CUT = {'w': (-115.7889725, -115.7409553), 'e': (-115.7796573, -115.7423511)}
+def clip(l, a, b):
+    """the parts of l outside a < lon < b, ended exactly at a and b"""
+    runs, cur = [], []
+    for i, p in enumerate(l):
+        if i:
+            q = l[i - 1]
+            for x in (a, b):
+                if (q[0] - x) * (p[0] - x) < 0:
+                    t = (x - q[0]) / (p[0] - q[0]); m = [x, q[1] + t * (p[1] - q[1])]
+                    if a < q[0] < b: cur = [m]
+                    else: cur.append(m); runs.append(cur); cur = []
+        if not (a < p[0] < b): cur.append(p)
+    runs.append(cur)
+    return [r for r in runs if len(r) > 1]
 out = []
 for f in json.load(open(sys.argv[1]))['features']:
     p = f['properties']
-    if p['NET'] != 'M' or p['SUBDIV'] not in SUBS or p['FRAARCID'] in WP_WINNEMUCCA: continue
+    if p['NET'] != 'M' or p['SUBDIV'] not in SUBS or p['FRAARCID'] in WP_WINNEMUCCA | CARLIN_WP: continue
     sub = p['SUBDIV']
-    d, own = ('e', 'wp') if sub.endswith('TRACK 2') else ('w', 'sp') if sub.endswith('TRACK 1') else ('e', 'sp') if p['FRAARCID'] in DONNER_NEW else ('b', 'sp')
-    for l in f['geometry']['coordinates']:
+    d, own = ('e', 'wp') if sub.endswith('TRACK 2') else ('w', 'sp') if sub.endswith('TRACK 1') else ('e', 'sp') if p['FRAARCID'] in DONNER_NEW else ('w', 'sp') if p['FRAARCID'] in CARLIN_SP else ('b', 'sp')
+    for l in [r for l0 in f['geometry']['coordinates'] for r in (clip(l0, *CUT[d]) if sub.endswith(('TRACK 1', 'TRACK 2')) else [l0])]:
         out.append(dict(type='Feature', properties=dict(dir=d, own=own, sub=sub, arc=p['FRAARCID'], src='NTAD (U.S. DOT), North American Rail Network Lines'),
                         geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in l])))
 json.dump(dict(type='FeatureCollection', features=out), open(os.path.join(HERE, 'traces', 'sp', 'sp_ntad.geojson'), 'w'))

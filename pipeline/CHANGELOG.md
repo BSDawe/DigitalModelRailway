@@ -3865,3 +3865,12 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
   Across Great Salt Lake: Brendan's 1904 Lucin Cutoff trestle trace in place of the 1959 causeway. Reno: a dashed 1.5 km estimate over a gap in the NTAD export
   (traces/sp/sp_links.geojson). Station points: Golconda (the U.S. Cities point is 13 km off), Norden (at the summit junction), Alazon (east end of the paired track)
   by hand; Deeth by mileage. SP station ids at hand-placed points are SP_ ids now (Davis, Golconda, Norden). Westbound 777.6 mi traced, eastbound 772.3, printed 782.
+
+## Version 304 (2 Dec 2026)
+
+- Reno: the 1.5 km gap in the NTAD export east of the depot drawn as track, not dashed (Brendan: the line is straight there).
+- Carlin: eastbound trains on Brendan's Western Pacific trace through the town (traces/sp/wp_carlin.geojson; the WP was built on the old Central Pacific earthworks), in place of
+  NTAD's TRACK 2 there; NTAD's other Carlin tracks westbound only. Eastbound trains stop at a Carlin (WP) station.
+- Elko (consolidated after 1948, Brendan): NTAD's tracks through the town cut out; westbound on Brendan's SP trace (traces/sp/sp_elko.geojson), eastbound on Mississippi Rails'
+  "WP Elko original line" (traces/sp/wp_elko.geojson, from the private Western_Pacific_Tracks.kml).
+- To do (Brendan, future): the rest of the Harriman line in the Sierra beyond Summit Tunnel No. 1.
