@@ -18,7 +18,9 @@ Last updated 3 December 2026 (Version 307).
   Angeles, No. 39 by Mexicali and the Imperial Valley, the Inter-California / SD&AE trains, the Coast Line and San Joaquin Los Angeles - San Francisco), sp_t868a - j (the same
   eastbound), sp_t010a (Table 10 eastbound El Paso - New Orleans), sp_t011a (Table 11 El Paso - Tucumcari; Rock Island rows in its head). Scans: private repo scans/og1948_sp/sp_p866 - 869.
   Tables 12 and 16 do not exist; 13 and 14 are condensed Overland tables (not needed; Brendan). California times are California Daylight Saving time (Brendan: SP prints so).
-  New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central; tracks to follow.
+  New Orleans (Brendan): SP trains use New Orleans Union Station (union colours), by the New Orleans Public Belt (not a joint railway, drawn in union livery) and the Illinois Central.
+  Tracks received 3 Dec 2026: the NOPB KML (private repo traces/msrails/New_Orleans_Public_Belt_RR.kml) and Brendan's IC approach (traces/sp/new_orleans_ic_approach.geojson);
+  New Orleans Union Station (1948) is at the approach's east end (-90.0775867, 29.9458122).
   Not entered: buses (Galveston, Bisbee, Monterey / Santa Cruz), the Eagle Pass branch (no times), No. 30 (via Cuero), the Oakland Lark section; signs as listed in each file's head.
   Rock Island (Chicago / Memphis - Tucumcari) and the C&S (Denver - Dalhart) would need their own track and colours.
 - [ ] SP Sunset Route, Salton Sea (Brendan, 3 Dec 2026, for a future build): the Mississippi Rails SP trace lacks the Salton Sea reroute; his NTAD export (UP Yuma subdivision,
