@@ -2,13 +2,24 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 307).
+Last updated 3 December 2026 (Version 308).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
+  - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
+    Victoria - Corpus Christi), 64 (Waco - Giddings - Yoakum), 68 (Rosenberg - Victoria - Cuero - San Antonio), 69 (Bremond - Marlin - Waco), 73 (Houston - Shreveport, the HE&WT),
+    74 (Hempstead - Austin), 77 (Beaumont - Nacogdoches - Dallas), 87 (Lordsburg - Clifton), 91 (Benson - Fairbank - Tombstone / Fort Huachuca / Patagonia), 93 (Dawson - Tucumcari),
+    the Douglas line (El Paso - Columbus - Douglas - Fairbank - Benson, pages 867 / 868), the Imperial Valley mixed trains Calexico - El Centro - Niland (357 / 358: the
+    Inter-California piece traces 55 mi for 41 printed). Southern Pacific of Mexico waits for the MexList import.
+  - Built with dashed straight estimates (gaps in the KMZ): Tucson - Vail / Mescal (34 mi, the main line), New Orleans side Boutte - West Bridge Jct? (check), Houston - Crosby
+    (22 mi), Schulenburg - Weimar, Los Angeles - Alhambra (6.5 mi), Newark - San Jose (16 mi), Los Altos - Los Gatos (13 mi), Castroville - Monterey (14 mi), Seabrook - Texas City
+    (14 mi), NWP Geyserville - Cloverdale and Loleta - Eureka.
+  - Station points: most by the KMZ piece ends or U.S. Cities points (ZIP centroids) snapped to the track, or printed mileage; Fresno, Los Gatos, Lordsburg and San Francisco
+    (Third Street) are Claude's approximate points.
 - [ ] Liveries (Brendan, 3 Dec 2026): the Pacific Electric keeps its red (SP-owned, but famous for its colours); leave it for now.
 - [ ] Southern Pacific of Mexico track (Brendan, 3 Dec 2026; geometry to cite: MexList, by Lowell G. McManus, https://www.mexlist.com/maps.htm): KMZ in the private repo, traces/spm/FC_Sud-Pacifico_de_Mexico_20260802.kmz (356 placemarks: existing and
   abandoned lines with construction / abandonment histories, incl. FC de Sonora, FC Cananea Rio Yaqui y Pacifico). For the spm_t* timetables (page 896); not built.
@@ -383,6 +394,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 308 (3 Dec 2026)
+- The Southern Pacific system beyond the Overland Route (sp_build.py): 58 lines from the Official Guide pages 866 - 897 (Brendan's images and traces).
+
 ### Done in Version 307 (3 Dec 2026)
 - Oakland Pier: SP trains run smoothly 16th Street - north track - pier (the dogleg onto the Mississippi Rails track gone).
 

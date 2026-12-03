@@ -1,4 +1,5 @@
 # Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
+# Built from / to Oakland Pier: the Market Street ferry times are in the notes (San Francisco lve. 52 8.00 a.m., 56 10.00 a.m.; arr. 51 8.30 p.m., 55 7.20 p.m.).
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
 # Northbound Nos. 51 San Joaquin Daylight and 55 (Los Angeles - San Francisco). Miles from Los Angeles as printed. No. 51 Tehachapi 11.35 (the 51 - 53 column prints 11.25: to check);
 # Lathrop "does not stop" (black square). The Sacramento Daylight (53) leaves No. 51 at Lathrop (sp_t888d); the Stockton - Tracy buses (x) not entered.
@@ -54,5 +55,4 @@ mile,station,principal,prov,tz,51,55
 468,"Richmond, Calif.",1,CA,D,7.28p,6.06p
 474,"Berkeley, Calif.",1,CA,D,7.39p,6.20p
 477,"Oakland (16th Street), Calif.",1,CA,D,7.51p,6.35p
-479,"Oakland Pier, Calif.",1,CA,D,7.58p,6.45p
-483,"San Francisco (Market Street), Calif.",1,CA,D,ar 8.30p,ar 7.20p
+479,"Oakland Pier, Calif.",1,CA,D,ar 7.58p,ar 6.45p

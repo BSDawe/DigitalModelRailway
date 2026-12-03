@@ -1,0 +1,101 @@
+"""Southern Pacific system lines (Brendan, 3 Dec 2026): track and places for sp_build.py, on the machinery of ab_lines.py and the helpers of up_lines.py.
+Track (graph 'sk:spsys'): tools/sp_system_import.py (Mississippi Rails' whole SP KMZ, 1948 lines), the Overland pieces used by up_build (sp_overland, NTAD westbound and
+both-ways pieces, Summit Tunnel No. 1, Benicia bridge, Reno link), and Brendan's pieces: Sacramento station track, Oakland Pier tracks, the Dallas spur, the MKT Waxahachie -
+Dallas line (into Dallas Union Terminal), the IC approach to New Orleans Union Station, and the NTAD Salton Sea reroute. Track already on the map near the shared stations
+(Portland, Los Angeles, Oakland) is added at a small penalty (BOXES).
+Stations: ids SP_<name>_<state>; the shared terminals keep their existing ids (Los Angeles Union Passenger Terminal, Portland Union Station). Points: by hand (HAND), else a
+station already on the map with the same id, else the U.S. Cities town point snapped to the track (3.5 km), else by printed mileage."""
+import json, os, re
+import ab_lines, up_lines
+from up_lines import canon, _us, _map
+HERE = os.path.dirname(os.path.abspath(__file__))
+up_lines.STATES.update({'Tex.': 'TX', 'La.': 'LA', 'N. Mex.': 'NM', 'B.C.': 'BC', 'Mex.': 'BC', 'Son.': 'SON', 'Sin.': 'SIN', 'Nay.': 'NAY', 'Jal.': 'JAL'})
+up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lines.STATES) + r')$')
+split = up_lines.split
+ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='2C2D31', pfx='SP')
+dms = lambda d, m, s: d + m / 60 + s / 3600
+HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
+        ('dallas union station', 'TX'): (-dms(96, 48, 26.91), dms(32, 46, 33.84), 'Dallas Union Terminal (Union Terminal Co.; SP, T&P, MKT, Frisco, Santa Fe, Rock Island, Burlington, Cotton Belt) (Brendan, 3 Dec 2026)', 500),
+        ('new orleans union station', 'LA'): (-90.0775867, 29.9458122, 'New Orleans Union Station, at the end of the Illinois Central approach (Brendan, 3 Dec 2026)', 300),
+        ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
+        ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
+        ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
+        ('san francisco third street', 'CA'): (-122.3947, 37.7766, 'San Francisco, Third and Townsend Streets station (Claude, approximate)', 600)}
+ALIAS = {('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX')}
+SHARE = {('los angeles', 'CA'): 'UP_LOS_ANGELES_CA', ('portland union station', 'OR'): 'PORTLAND_UNION_STATION', ('ogden', 'UT'): 'UP_OGDEN_UT'}
+def key(name):
+    n, st = split(name); c = canon(n)
+    return ALIAS.get((c, st), (c, st))
+def gid(name):
+    c, st = key(name)
+    return SHARE.get((c, st)) or 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
+BOXES = [(-122.75, -122.60, 45.48, 45.56), (-118.26, -118.20, 34.03, 34.08), (-122.34, -122.26, 37.79, 37.83)]     # Portland, Los Angeles, Oakland
+def _map_pieces():
+    out = []
+    for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
+        if L['key'].startswith('spsys') or L.get('water') or L.get('ocean'): continue
+        c = [p[:2] for p in L['route']]
+        for x0, x1, y0, y1 in BOXES:
+            cur = []
+            for p in c:
+                if x0 < p[0] < x1 and y0 < p[1] < y1: cur.append(p)
+                elif cur:
+                    if len(cur) > 1: out.append(cur)
+                    cur = []
+            if len(cur) > 1: out.append(cur)
+    return out
+def _graph():
+    def feed(add):
+        T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
+        for f in T('sp', 'sp_system.geojson'):
+            for r in up_lines._mr_cut(f['geometry']['coordinates']): add(ab_lines._xy(r), 1.0, 'b', 'sp')
+        for f in T('sp', 'sp_overland.geojson'):
+            for r in up_lines._mr_cut(f['geometry']['coordinates']):
+                rr = [p for p in r if not (up_lines.NTAD_W < p[0] < up_lines.NTAD_E)]
+                if len(rr) > 1: add(ab_lines._xy(rr), 1.0, 'b', 'sp')
+        for f in T('sp', 'sp_ntad.geojson'):
+            if f['properties']['dir'] in ('b', 'w'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
+        for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
+                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'sp_links.geojson'):
+            for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
+        for f in T('sp', 'new_orleans_ic_approach.geojson') + T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
+        for f in T('up', 'la_union_access.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
+        for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
+    return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
+ab_lines.EXT_GRAPH['sk:spsys'] = _graph()
+NOTOWN = set()
+_ANCH = {}
+_SN = {'AZ', 'CA', 'NV', 'OR', 'NM', 'TX', 'LA', 'UT'}
+def anchors():
+    """piece ends named in the KMZ ("Tucson AZ to Sahuarita AZ"): the start and end points of each piece, by place name"""
+    if not _ANCH:
+        for f in json.load(open(os.path.join(HERE, 'traces', 'sp', 'sp_system.geojson')))['features']:
+            m = re.match(r'^(.+?) to (.+?)$', f['properties']['name'])
+            if not m: continue
+            c = f['geometry']['coordinates']
+            for part, pt in ((m.group(1), c[0]), (m.group(2), c[-1])):
+                w = part.split(); st = w[-1] if w and w[-1] in _SN else ''
+                nm = canon(' '.join(w[:-1]) if st else part)
+                nm = re.sub(r'\s+(jct|existing|new route|old route)$', '', nm)
+                _ANCH.setdefault((nm, st), pt); _ANCH.setdefault((nm, ''), pt)
+    return _ANCH
+def place(name):
+    c, st = key(name)
+    if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3])
+    m = _map().get(gid(name))
+    if m: return (m[0], m[1], 'map', 300)
+    if (c, st) in NOTOWN: return None
+    base = re.sub(r'\s+(union station|union depot|grand central station|kcs depot|sp station|third street|market street|16th street|first street|bus station|sp sta)$', '', c)
+    t = _us().get((base, st)) or _us().get((c, st))
+    if t:
+        G, nodes, tree = ab_lines.graph('sk:spsys'); d, i = tree.query(ab_lines.fwd(*t))
+        if d <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
+    a = anchors().get((base, st)) or anchors().get((base, ''))      # a named piece end, when the town point is not on the track (U.S. Cities points are ZIP centroids)
+    if a and (not t or ((a[0] - t[0]) ** 2 * 0.7 + (a[1] - t[1]) ** 2) ** 0.5 * 111 < 15): return (a[0], a[1], 'piece end', 1500)
+    return None
+ab_lines.EXT_PLACE['spsys'] = place
+_G2 = ab_lines.EXT_GID.get
+class _GS(type(ab_lines.EXT_GID)):
+    def get(self, k, d=None):
+        return gid(k[1]) if k[0] == 'spsys' else _G2(k, d)
+ab_lines.EXT_GID = _GS()

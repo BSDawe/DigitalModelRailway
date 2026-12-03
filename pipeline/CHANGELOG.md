@@ -3904,3 +3904,20 @@ A review of the whole project (Brendan: "have a peek through ... suggest improve
 - Oakland Pier (Brendan: trains should run smoothly from 16th Street): the SP trains already took his north access track after 16th Street, but stepped 25 m across onto the
   Mississippi Rails track at its end. A straight piece now carries the north track on to the start of his pier track (traces/sp/oakland_pier_link.geojson, beside the Mississippi
   Rails track, which is cut out west of -122.3103). The WP trains join it at its east end from the mole line.
+
+## Version 308 (3 Dec 2026)
+
+- The Southern Pacific system beyond the Overland Route (Brendan, 3 Dec 2026: "do start building"): new step sp_build.py (sp_lines.py), 58 lines from timetables_sp/ (Official
+  Guide, May 1948, pages 866 - 897): the Sunset Route New Orleans - Houston - San Antonio - El Paso - Tucson - Los Angeles (by Lordsburg; Phoenix and Gila lines), the Golden State
+  Route Tucumcari - El Paso, the Imperial (by Mexicali), the SD&AE San Diego - Tijuana - El Centro - Yuma, the Coast Line, the San Joaquin Valley Line, the Shasta Route (Cascade
+  and Siskiyou lines), Bay Area locals (Table 135, the Newark line, Los Gatos), Reno - Mina, Hazen - Fallon, Eugene - Coos Bay, Timber - Tillamook, Houston - Dallas / Fort Worth,
+  Houston - Galveston, San Antonio - Houston via Yoakum, Gonzales - Harwood, Spofford - Eagle Pass, Globe - Bowie, Tucson - Nogales, the Northwestern Pacific.
+- Track: tools/sp_system_import.py -> traces/sp/sp_system.geojson (the whole Mississippi Rails SP KMZ, 1948 lines), the Overland pieces, and Brendan's pieces: Dallas spur, MKT
+  Waxahachie - Dallas, the IC approach to New Orleans Union Station, NOPB (Huey P. Long Bridge; traces/sp/nopb.geojson from his KML), the NTAD Salton Sea reroute.
+- Stations: Houston Grand Central Station, Dallas Union Terminal, New Orleans Union Station at Brendan's points; Fresno, Los Gatos, Lordsburg, San Francisco (Third Street)
+  approximate (Claude); others by KMZ piece ends, U.S. Cities points snapped to the track, or printed mileage. Shared: Los Angeles Union Passenger Terminal, Portland Union Station,
+  Oakland Pier, Sacramento, Davis and the Overland stations.
+- Held for want of track: Tables 37, 39, 45, 53, 64, 68, 69, 73, 74, 77, 87, 91, 93, the Douglas line, the Imperial Valley mixed trains (TODO.md). Dashed estimates where the KMZ
+  has gaps (Tucson - Mescal, Houston - Crosby, Los Angeles - Alhambra, Newark - San Jose, and others: TODO.md).
+- Page: state tags La., Tex., N. Mex., Mex. hidden. Superseded transcriptions removed (the condensed Coast and San Joaquin rows of pages 867 / 868).
+- Readings to check: pipeline/SP_CHECKS.md (by page and table).
