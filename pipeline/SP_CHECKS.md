@@ -182,3 +182,6 @@ Each file's head lists everything left out and every sign read; only the doubtfu
   y8.50 a.m., y2.25 p.m., California Avenue 7.33 a.m., Hayward Park a7.56 a.m. to San Francisco): end times only, not entered. Enter as through trains with estimated stops?
 - Check Nos. 135, 149, 155 and 167 (Table 107's notes) against this table.
 - Split station points (two ids for one place): Glidden, Falls City (Texas). Points wanted.
+
+## Table 885d (V329)
+- Monterey - Pacific Grove: printed 1 mi (123 / 124), 2.3 mi of track between Brendan's points (he has been to the Monterey station). Brendan: sloppy rounding in the Guide; resolved, forced onto the track.
