@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 327). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 328). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -369,6 +369,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
 - 327: San Francisco Third and Townsend depot at Brendan's point.
 - 326: California views (California, San Francisco Bay, Los Angeles).
 - 325: the SP ferry San Francisco - Oakland Pier (31 sailings, the boats printed with the trains).
@@ -394,7 +395,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 282: borders to Panama; Mexican states; Nunavut and the N.W.T. as one (tiles' water kept).
 - 281: Brendan's new basemap water, south to Panama (tiles built on his computer).
 - 280: Milwaukee trains into the WI&M station at Bovill.
 - 279: NP track Butte - Silver Bow drawn again, beside the BA&P.

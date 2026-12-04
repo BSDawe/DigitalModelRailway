@@ -143,6 +143,7 @@ def _auto_chain(viz, gt):
             for y in starts.get(g, []):
                 if x['t'] is y['t'] or (x['num'] != y['num'] and not any(x['num'] == p and y['num'] == q and x['b']['name'].startswith(h) for p, q, h in NUM_JOINS)): continue
                 if x['L']['label'] != y['L']['label'] and not any({x['L']['label'], y['L']['label']} <= J for J in JOINT): continue
+                if x['L']['label'] != y['L']['label'] and {x['L']['label'], y['L']['label']} == {'Union Pacific', 'Southern Pacific'} and not x['b']['name'].startswith('Union Station, Ogden'): continue     # UP - SP only at Ogden (Brendan, 4 Dec 2026: UP No. 19 Spokane - Portland is not the Klamath)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400

@@ -4053,3 +4053,7 @@ SP system fixes from Brendan's review:
 ## Version 327 (4 Dec 2026)
 - San Francisco (Third Street): the SP depot at Third and Townsend at Brendan's point (37 46 42.23 N, 122 23 33.16 W); Claude's earlier point was on the later 4th and King
   station. The Peninsula commute now traces 46.9 mi, as printed.
+
+## Version 328 (4 Dec 2026)
+- UP No. 19 (Spokane - Portland) is no longer joined to SP No. 19, the Klamath, at Portland (Brendan): the automatic join of same-numbered pieces had linked them across the two
+  railways. UP - SP pieces now join only at Ogden (real_ends._auto_chain).
