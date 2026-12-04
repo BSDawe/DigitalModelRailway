@@ -163,3 +163,7 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Table 69 was misread at first (fixed from the scan). The other tables released in V311 (53a, 53b, 64, 68, 91a, 91b, 867b / 868i Douglas, 357 / 358) were transcribed in the same
   batch: worth a check against the scans.
 - Dashed: Edinburg - La Blanca (Table 53), Marlin - Waco (Table 69).
+
+## Sun-Tan Special (V312)
+- Santa Cruz (SP station) at the end of the Mississippi Rails line, the Casino by mileage: points wanted. The Guide's California time (Daylight Saving) assumed for the handbill.
+- The train reverses at Watsonville Junction (the junction there is drawn as an out-and-back).

@@ -1,0 +1,16 @@
+# Southern Pacific "Sun-Tan Special", San Francisco - San Jose - Watsonville Jct. - Santa Cruz Beach and back: SP handbill (Brendan, 3 Dec 2026; "every Sunday this summer Source: https://www.santacruztrains.com/2019/09/curiosities-sun-tan-special.html (Derek R. Whaley, Santa Cruz Trains).
+# and Monday, July 4 and Monday, Sept. 5 (Labor Day)", starting Sunday May 29: the 1949 season; the train ran from the summer of 1947, Brendan). Run Sundays and Mondays in the
+# model (Brendan, 3 Dec 2026). Times as printed (California, the Guide's Daylight Saving time assumed). Miles from Table 106 / the Coast Line; Santa Cruz Casino (the Boardwalk)
+# placed by mileage between Seabright and the SP station (Claude). Oakland passengers by Train No. 250 to San Jose (Oakland 1st and Broadway 7.39, Fruitvale 7.47, San Jose 8.50
+# a.m.; Table 104), returning to San Francisco: a connection, not entered.
+#train col=Go num= dir=down days="Sun,Mon" kind=passenger name="Sun-Tan Special" note="Sun-Tan Special, San Francisco - Santa Cruz Beach (excursion; Sundays, and holiday Mondays: run Sundays and Mondays here, Brendan). Source: SP handbill (1949 season), via Santa Cruz Trains, https://www.santacruztrains.com/2019/09/curiosities-sun-tan-special.html."
+#train col=Back num= dir=up days="Sun,Mon" kind=passenger name="Sun-Tan Special" note="Sun-Tan Special, Santa Cruz Beach - San Francisco (excursion; Sundays, and holiday Mondays: run Sundays and Mondays here, Brendan). Source: SP handbill (1949 season), via Santa Cruz Trains, https://www.santacruztrains.com/2019/09/curiosities-sun-tan-special.html."
+mile,station,principal,prov,tz,Go,Back
+0,"San Francisco (Third Street), Calif.",1,CA,D,lv 8.17a,ar 8.50p
+16,"Burlingame, Calif.",0,CA,D,8.39a,8.20p
+30,"Palo Alto, Calif.",1,CA,D,8.58a,7.59p
+47,"San Jose, Calif.",1,CA,D,lv 9.25a,ar 7.35p
+97,"Watsonville Junction, Calif.",1,CA,D,ar 10.30a,lv 6.25p
+112,"Capitola, Calif.",0,CA,D,ar 11.20a,lv 5.40p
+116,"Santa Cruz Casino, Calif.",1,CA,D,ar 11.30a,lv 5.30p
+117,"Santa Cruz, Calif.",1,CA,D,ar 11.40a,lv 5.20p

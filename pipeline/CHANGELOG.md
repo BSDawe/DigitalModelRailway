@@ -3958,3 +3958,12 @@ SP system fixes from Brendan's review:
 - Table 69 re-read from the scan: the first transcription had shifted rows, wrong miles and the wrong half of the day (No. 65 3.35 - 6.30 a.m., No. 66 9.00 - 11.50 p.m.).
   Reagan by printed mileage (its town point is off the line).
 - McAllen: the Table 53 trains run Edinburg - McAllen - Edinburg as printed (a real out-and-back, kept). Dashed: Edinburg - La Blanca (7.7 mi), Marlin - Waco (22.6 mi).
+
+## Version 312 (3 Dec 2026)
+- The Sun-Tan Special (Brendan): San Francisco (Third Street) 8.17 a.m. - Burlingame - Palo Alto - San Jose - Watsonville Jct. - Capitola - Santa Cruz Casino - Santa Cruz
+  11.40 a.m.; back 5.20 - 8.50 p.m. From the SP handbill (1949 season; via Santa Cruz Trains, Derek R. Whaley), run Sundays and Mondays in the model (Brendan). Santa Cruz at the
+  end of the Mississippi Rails line and the Casino by mileage (Claude, approximate). timetables_sp/sp_t106s_suntan.csv. Table 106's Watsonville Jct. - Santa Cruz service is
+  buses (not entered).
+- Watsonville Junction moved off a spur (onto the main line).
+- Oakland: the Alameda track also cut out of the Overland pieces; the Newark - Centerville branch added (dropped as narrow gauge by the import), joined to the Fremont -
+  Centerville piece. Fruitvale - Newark still dashed: the Niles way is 25.7 mi against 21 printed; the link Brendan has seen is wanted.

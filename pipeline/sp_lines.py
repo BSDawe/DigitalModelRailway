@@ -24,6 +24,7 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('chandler', 'AZ'): (-111.8414, 33.3030, 'Chandler (Claude, approximate: downtown, on the line)', 1500),
         ('fruitvale', 'CA'): (-dms(122, 13, 38.74), dms(37, 46, 29.33), 'Fruitvale (Brendan, 3 Dec 2026, approximate)', 1000),
         ('santa clara', 'CA'): (-dms(121, 56, 10.17), dms(37, 21, 11.62), 'Santa Clara (Brendan, 3 Dec 2026)', 500),
+        ('santa cruz', 'CA'): (-122.0276342, 36.9649234, 'Santa Cruz, SP station (Claude, approximate: the end of the Mississippi Rails Pajaro - Santa Cruz line)', 500),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
@@ -77,11 +78,11 @@ def _graph():
         for f in T('sp', 'sp_overland.geojson'):
             for r in up_lines._mr_cut(f['geometry']['coordinates']):
                 rr = [p for p in r if not (up_lines.NTAD_W < p[0] < up_lines.NTAD_E)]
-                if len(rr) > 1: add(ab_lines._xy(rr), 1.0, 'b', 'sp')
+                for r3 in (_colma_cut(rr) if len(rr) > 1 else []): add(ab_lines._xy(r3), 1.0, 'b', 'sp')
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', 'w'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
         for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
-                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson'):
+                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
