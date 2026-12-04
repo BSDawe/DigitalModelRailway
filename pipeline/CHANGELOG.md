@@ -3967,3 +3967,13 @@ SP system fixes from Brendan's review:
 - Watsonville Junction moved off a spur (onto the main line).
 - Oakland: the Alameda track also cut out of the Overland pieces; the Newark - Centerville branch added (dropped as narrow gauge by the import), joined to the Fremont -
   Centerville piece. Fruitvale - Newark still dashed: the Niles way is 25.7 mi against 21 printed; the link Brendan has seen is wanted.
+
+## Version 313 (3 Dec 2026)
+- The Southern Pacific of Mexico (Official Guide, May 1948, page 896): Nogales - Hermosillo - Empalme - Mazatlan - Tepic - Guadalajara (Nos. 9 / 10), Nogales - Del Rio - Cananea,
+  Cananea - Del Rio - Naco, the Corral - La Dura mixed (Tonichi branch) and Quila - Eldorado. Track: MexList, by Lowell G. McManus (tools/spm_import.py -> traces/spm/: the
+  existing main lines, pieces abandoned in 1948 or later or undated, the relocated older alignments the 1948 trains used, the Tonichi branch). Stations: MexList station
+  buildings (Cananea, Magdalena, San Blas, Guamuchil, Tepic, Compostela, Acaponeta, Ixtlan, Naco), town centres (geonamescache) snapped to the line within 6 km, Claude's
+  points for Corral, La Dura, Quila, Eldorado, Del Rio, Empalme de Orendain; the rest by printed mileage. Dashed: Empalme de Orendain - Guadalajara (no track on file; Guadalajara
+  at the city centre) and Quila - Eldorado (MexList's placeholder for the Oso branch). Mountain time to Orendain, Central at Guadalajara, as printed.
+- Oakland - Newark (Brendan: not by Niles): Fruitvale - the Fruitvale - Alameda cutoff - Lincoln Jct. - the bay-shore line through Alvarado to Newark (21.2 mi against 21
+  printed); a 0.75 km join at Lincoln Jct. is Claude's (the junction piece is not in the Mississippi Rails file). Newark on the line.

@@ -1,7 +1,7 @@
 """Southern Pacific system lines (Brendan, 3 Dec 2026): track and places for sp_build.py, on the machinery of ab_lines.py and the helpers of up_lines.py.
 Track (graph 'sk:spsys'): tools/sp_system_import.py (Mississippi Rails' whole SP KMZ, 1948 lines), the Overland pieces used by up_build (sp_overland, NTAD westbound and
 both-ways pieces, Summit Tunnel No. 1, Benicia bridge, Reno link), and Brendan's pieces: Sacramento station track, Oakland Pier tracks, the Dallas spur, the MKT Waxahachie -
-Dallas line (into Dallas Union Terminal), the IC approach to New Orleans Union Station, the Santa Fe approach to Fort Worth Union Station, and the NTAD Salton Sea reroute, the NTAD Bayshore Cutoff (the Colma line cut out), the San Jose downtown bypass and station track, the Castroville - Monterey
+Dallas line (into Dallas Union Terminal), the IC approach to New Orleans Union Station, the Santa Fe approach to Fort Worth Union Station, and the NTAD Salton Sea reroute, the Southern Pacific of Mexico (MexList, traces/spm), the NTAD Bayshore Cutoff (the Colma line cut out), the San Jose downtown bypass and station track, the Castroville - Monterey
 connection, the South Pacific Coast line Newark - San Jose - Los Gatos and the Los Altos line Monta Vista - Vasona (both Mississippi Rails pieces the import left out). Track already on the map near the shared stations
 (Portland, Los Angeles, Oakland) is added at a small penalty (BOXES).
 Stations: ids SP_<name>_<state>; the shared terminals keep their existing ids (Los Angeles Union Passenger Terminal, Portland Union Station). Points: by hand (HAND), else a
@@ -55,7 +55,7 @@ def _map_pieces():
     return out
 CUTS = [(-122.52, -122.405, 37.634, 37.772),    # the old San Francisco line by Colma: not through to San Francisco after 1942 (Brendan, 3 Dec 2026)
         (-116.1300, -115.5155, 33.24, 33.64),    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
-        (-122.335, -122.250, 37.735, 37.789), (-122.250, -122.236, 37.735, 37.775)]    # Alameda: not on the main line in 1948 (Brendan, 3 Dec 2026)    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
+        (-122.335, -122.250, 37.735, 37.789)]    # (the east tip stays: the Fruitvale - Alameda cutoff onto the bay-shore line to Newark, Brendan)    # Alameda: not on the main line in 1948 (Brendan, 3 Dec 2026)    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
 def _colma_cut(c):
     out, cur = [], []
     for p in c:
@@ -82,11 +82,13 @@ def _graph():
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', 'w'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
         for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
-                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson'):
+                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson', 'lincoln_jct_link.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
         for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
+        for f in T('spm', 'spm_mexlist.geojson'):                    # the Southern Pacific of Mexico (MexList, Lowell G. McManus; tools/spm_import.py)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't' if f['properties'].get('est') else 'b', 'est' if f['properties'].get('est') else 'sp')
         for f in T('up', 'la_union_access.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
@@ -113,8 +115,40 @@ def spur_fix():
         f = os.path.join(HERE, 'traces', 'sp', 'sp_spur_fix.json')
         _FIX.update(json.load(open(f)) if os.path.exists(f) else {'': 0})
     return _FIX
+MEX = {'SON': '26', 'SIN': '25', 'NAY': '18', 'JAL': '14'}
+_MX = {}
+def mex():
+    """Mexican towns (geonamescache, cities over 15,000) and the MexList station buildings, by (name, state)"""
+    if not _MX:
+        import geonamescache
+        for v in geonamescache.GeonamesCache().get_cities().values():
+            if v['countrycode'] != 'MX': continue
+            st = {b: a for a, b in MEX.items()}.get(v['admin1code'])
+            if not st: continue
+            n = canon(v['name']); n = re.sub(r'^(heroica|el) ', '', n); n = re.sub(r' (de kino|de hidalgo|del rio)$', '', n)
+            _MX.setdefault((n, st), (v['longitude'], v['latitude'], 'town'))
+        for n, pt in json.load(open(os.path.join(HERE, 'traces', 'spm', 'spm_stations.json'))).items():
+            c = canon(n); st = 'SON' if pt[1] > 26.3 else 'SIN' if pt[1] > 22.5 else 'NAY'
+            _MX[(c, st)] = (pt[0], pt[1], 'station')
+    return _MX
+MXHAND = {('corral', 'SON'): (-109.9685279, 27.6305526, 'Corral, at the Tonichi branch junction (MexList; Claude)'),
+          ('la dura', 'SON'): (-109.5725897, 28.3838022, 'La Dura, 78 mi along the MexList Tonichi branch from Corral (Claude, approximate)'),
+          ('quila', 'SIN'): (-107.1741013, 24.3885984, 'Quila, at the Oso (Eldorado) branch junction (MexList placeholder; Claude)'),
+          ('eldorado', 'SIN'): (-107.2725025, 24.305238, 'Eldorado, the end of the MexList Oso branch placeholder (approximate)'),
+          ('empalme de orendain', 'JAL'): (-103.6361124, 20.7342908, 'Empalme de Orendain, the end of the MexList line (on to Guadalajara: no track on file)'),
+          ('del rio', 'SON'): (-110.1755266, 31.0750021, 'Del Rio, the Nogales - Cananea - Naco junction (MexList)')}
 def place(name):
     c, st = key(name)
+    if (c, st) in MXHAND: h = MXHAND[(c, st)]; return (h[0], h[1], 'hand', 600)
+    f = spur_fix().get(gid(name))
+    if f: return (f[0], f[1], 'through line', 300)
+    if st in MEX:
+        t = mex().get((c, st))
+        if not t: return None
+        if t[2] == 'station': return (t[0], t[1], 'hand', 600)
+        G, nodes, tree = ab_lines.graph('sk:spsys'); d, i = tree.query(ab_lines.fwd(t[0], t[1]))
+        if d <= 6000: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)     # town centres (geonames), up to 6 km from the line
+        return (t[0], t[1], 'town', 500) if c == 'guadalajara' else None
     if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3])
     f = spur_fix().get(gid(name))
     if f: return (f[0], f[1], 'through line', 300)

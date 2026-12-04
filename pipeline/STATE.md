@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 312). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 313). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -367,6 +367,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 313: the Southern Pacific of Mexico (MexList track); Oakland - Newark by the Fruitvale cutoff and the bay-shore line.
 - 312: the Sun-Tan Special (San Francisco - Santa Cruz Beach, Sundays and Mondays); Watsonville Jct. off a spur.
 - 311: Oakland trains off Alameda; held SP lines released (Tables 53, 64, 68, 69, 91, Douglas line, 357 / 358); Golden State through; Table 69 re-read.
 - 310: SP fixes: stations off spurs (tools/sp_spur_fix.py), Bayshore Cutoff, Salton Sea reroute, San Jose, Monterey, Los Gatos lines; named stations by name at close zoom.
@@ -377,7 +378,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 298: SP Overland Route, Ogden - Oakland Pier, every station (SP Table 15); SP its own railway; joined to the UP trains at Ogden.
 - 297: UP stations at Salt Lake City (Brendan's approach), Butte (NP Union Depot), Wells (SP depot).
 - 290: the Pacific Electric rail lines, simulated from the Official Guide's Los Angeles departures (pe_build.py).
 - 289: the Panama Line, New York - Cristobal (Wednesdays; dates and times estimated).

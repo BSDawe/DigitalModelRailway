@@ -1,7 +1,7 @@
 """Southern Pacific system east and south of the Overland Route (Brendan, 3 Dec 2026): the Official Guide, May 1948, pages 866 - 897, transcribed in timetables_sp/
 (the Overland Route, Table 15, is built by up_build.py). Machinery: ab_lines.py with the track and places of sp_lines.py. Times are entered as printed, by the row's zone
 (Central, Mountain, Pacific, California Daylight Saving) and shown in Pacific Standard time.
-Not built here: the Southern Pacific of Mexico (spm_*.csv: no track yet); files listed in HOLD (track wanting; see TODO.md)."""
+The Southern Pacific of Mexico (spm_*.csv, page 896) on MexList track (V313). Not built here: files listed in HOLD (track wanting; see TODO.md)."""
 import glob, os, re, sys
 import sp_lines, ab_table, ab_lines
 from ab_lines import build, trace, report
@@ -11,8 +11,8 @@ SKIP = {'sp_t015a', 'sp_t015b'}                     # up_build.py
 # Released 3 Dec 2026 (V311), on the extra Mississippi Rails pieces: 053a, 053b, 064, 068, 069, 091a, 091b, the Douglas line, Nos. 357 / 358.
 # Held back for want of track (Brendan to trace or export from NTAD; TODO.md): mostly straight estimates, or an end station off the track.
 HOLD = {'sp_t037', 'sp_t039', 'sp_t045', 'sp_t073', 'sp_t074', 'sp_t077', 'sp_t087', 'sp_t091c', 'sp_t093'} | (set(os.environ.get('SP_HOLD', '').split(',')) - {''})
-FORCE = {}
-LABEL = {'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
+FORCE = {'spm_t003': (('Cananea, Son.', 'Del Rio, Son.'), ('Del Rio, Son.', 'Naco, Son.'))}     # Table 3 prints Cananea - Del Rio 14 mi; Table 2 9 mi (Nogales 78 / 87); MexList 15.27 km
+LABEL = {'spm': 'Southern Pacific of Mexico', 'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
 TNO = re.compile(r'sp_t0(07|10|37|39|45|53|54|57|62|64|67|68|69|73|74|75|77|83)')    # Texas & New Orleans (SP Lines in Texas and Louisiana)
 PAGE = lambda s: re.search(r'page (\d+)', s)
 _ST = r',\s*(' + '|'.join(re.escape(k) for k in sp_lines.up_lines.STATES) + r')$'
@@ -21,13 +21,13 @@ def spec(stem):
     fn = os.path.join('timetables_sp', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']
     head = open(os.path.join(HERE, fn)).read(); m = re.search(r'Table (\d+)', head); pg = PAGE(head)
     a, b = R[0]['station'], R[-1]['station']
-    short = ('NWP' if stem.startswith('nwp') else 'SP') + (' Table ' + m.group(1) if m and not stem.startswith('nwp') else '')
+    short = ('NWP' if stem.startswith('nwp') else 'SP de M' if stem.startswith('spm') else 'SP') + (' Table ' + m.group(1) if m and not stem.startswith('nwp') else '')
     label = LABEL.get(stem[:8]) or LABEL.get(stem[:3]) or ('Texas & New Orleans' if TNO.match(stem) else None)
     return dict(key='spsys' + stem.replace('sp_t', '').replace('_', ''), rail='spsys', graph='sk:spsys', legs=[dict(csv=fn)], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short,
                 label=label, long=f'{sh(a)} – {sh(b)}', src=f"{short} (Official Guide, May 1948{', page ' + pg.group(1) if pg else ''})", cols=None, shift=-3600, tzrows=True,
                 tznote=TZ, names={t['col']: t['name'] for t in tab['trains'] if t.get('name')}, notes={}, via=(), noplace=(), force=FORCE.get(stem, ()), drop=None, ends=True, realends=True)
 STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_sp', '*.csv')))
-SPECS = [spec(s) for s in STEMS if s not in SKIP and s not in HOLD and not s.startswith('spm_')]
+SPECS = [spec(s) for s in STEMS if s not in SKIP and s not in HOLD]
 if __name__ == '__main__':
     if os.environ.get('SP_DRY'):
         for s in SPECS:

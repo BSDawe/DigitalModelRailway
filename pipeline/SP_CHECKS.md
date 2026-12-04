@@ -167,3 +167,10 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 ## Sun-Tan Special (V312)
 - Santa Cruz (SP station) at the end of the Mississippi Rails line, the Casino by mileage: points wanted. The Guide's California time (Daylight Saving) assumed for the handbill.
 - The train reverses at Watsonville Junction (the junction there is drawn as an out-and-back).
+
+## Southern Pacific of Mexico (V313)
+- Empalme de Orendain - Guadalajara: no track on file (dashed); Guadalajara at the city centre: the SP de M station point wanted.
+- Quila - Eldorado: MexList has only a two-point placeholder (Ramal Oso); 8.8 mi straight against 14 printed.
+- Cananea - Del Rio: Table 3 prints 14 mi, Table 2 implies 9 (MexList 15.27 km = 9.5 mi); Del Rio - Naco 25 printed, 28.6 on the track. Forced onto the track.
+- Culiacan by printed mileage (its point did not fit); Hermosillo and Mazatlan moved off spurs to the main line.
+- Oakland - Newark: the 0.75 km join at Lincoln Jct. (Alameda) is Claude's.
