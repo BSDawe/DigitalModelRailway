@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 324). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 325). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -106,6 +106,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
 | `sp_build` | spsys* (Southern Pacific system beyond the Overland Route, 58 lines; T&NO, NWP, SD&AE labels) | up_build, wa_build | sp_build.py, sp_lines.py, timetables_sp/*.csv, traces/sp/sp_system.geojson (tools/sp_system_import.py), Brendan's pieces in traces/sp/, places/us/us_cities.csv |
 | `pe_build` | pe* (Pacific Electric, 14 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson |
+| `sf_ferry_build` | spf_w, spf_e (SP ferry San Francisco - Oakland Pier) | sp_build (Oakland Pier) | sf_ferry_build.py (sailings in the script, from the train tables' notes) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -368,6 +369,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 325: the SP ferry San Francisco - Oakland Pier (31 sailings, the boats printed with the trains).
 - 324: state tags hidden for Mexico and the Soo Line's "S.D.".
 - 323: Waco Union Station (Cotton Belt) at Brendan's point; Table 69 on track.
 - 322: Tables 77 and 93 built (no SP table held now); Dallas wyes; Tucumcari Union Station.
@@ -390,7 +392,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 285: Milwaukee trains into Des Moines Union Station on the Des Moines Union Railway (Brendan's KMZ and point).
 - 284: Labrador's boundaries drawn as international (Newfoundland not in Canada until 1949).
 - 283: Bermuda (Hamilton, No. 1 Dock) and Kodiak on the map: the Fort Amherst and the Denali sail there.
 - 282: borders to Panama; Mexican states; Nunavut and the N.W.T. as one (tiles' water kept).

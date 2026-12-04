@@ -1166,6 +1166,14 @@
         "timetables_sp/spm_t004.csv",
         "timetables_sp/spm_t005.csv"
       ]
+    },
+    {
+      "name": "sf_ferry_build",
+      "script": "sf_ferry_build.py",
+      "needs": [
+        "sp_build"
+      ],
+      "inputs": []
     }
   ]
 }

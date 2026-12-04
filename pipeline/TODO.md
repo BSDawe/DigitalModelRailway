@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 4 December 2026 (Version 324).
+Last updated 4 December 2026 (Version 325).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -48,7 +48,7 @@ Last updated 4 December 2026 (Version 324).
 - [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
-- [ ] Southern Pacific Overland Route: BUILT Ogden - Oakland Pier from SP Table 15 (V298). Still to do: the Oakland Pier - San Francisco (Market Street) ferry, a FERRY BOAT
+- [ ] Southern Pacific Overland Route: BUILT Ogden - Oakland Pier from SP Table 15 (V298). Done V325: the Oakland Pier - San Francisco (Market Street) ferry, a FERRY BOAT
   (passengers only, not a train ferry; Brendan, 2 Dec 2026), to the Union Ferry Depot (37 47 43.80 N, 122 23 35.99 W), times in the trip notes (e.g. lve. Oakland Pier 7.30 p.m.,
   San Francisco 7.50 p.m.); station points (many by printed mileage; Roseville - Lucin now on NTAD, V303); Truckee - Lake Tahoe is a Pacific Greyhound bus (not drawn).
 - [ ] UP stations for Brendan to check (V291; Salt Lake City, Butte and Wells answered in V297): St. Joseph, Mo.
@@ -392,6 +392,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 325 (4 Dec 2026)
+- The SP ferry San Francisco - Oakland Pier (Brendan).
+
 ### Done in Version 324 (4 Dec 2026)
 - State tags hidden for Son., Sin., Nay., Jal. and S.D. (Brendan).
 

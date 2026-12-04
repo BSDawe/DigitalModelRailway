@@ -4039,3 +4039,10 @@ SP system fixes from Brendan's review:
 ## Version 324 (4 Dec 2026)
 - State tags hidden on the page for the Mexican states (Son., Sin., Nay., Jal.) and South Dakota as the Soo Line prints it ("S.D."; Brendan). Found by listing every station whose
   trailing tag the rule missed: no others ("Niagara Falls, NY" keeps its tag on purpose, to tell it from Niagara Falls, Ont.).
+
+## Version 325 (4 Dec 2026)
+- The Southern Pacific ferry, San Francisco (Ferry Building) - Oakland Pier (Brendan: from the times printed with the individual Oakland Pier trains): 15 sailings to San
+  Francisco and 16 from it, each the boat printed with an SP, WP or UP train (named in the sailing's note); 20 minutes across as printed; SP times are California Daylight Saving
+  (shown an hour earlier), WP / UP times Pacific Standard. One estimated: the 8.30 a.m. boat for the Owl (No. 57: no ferry time printed). Sundays only / daily except Sunday where
+  every train it meets runs so. Boats unnamed; course straight past the south end of Yerba Buena Island (Claude). Oakland Pier is one station for the trains and the ferry. New step
+  sf_ferry_build.py (after sp_build); livery spf (SP charcoal).
