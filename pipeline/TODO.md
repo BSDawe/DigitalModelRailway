@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 318).
+Last updated 3 December 2026 (Version 319).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -15,7 +15,6 @@ Last updated 3 December 2026 (Version 318).
   2.26 (2.46), Culiacan 10.25 / 10.05 (9.25), Quila 8.56 (8.25), Acaponeta 12.22 (12.15), La Quemada f2.10 (2.13), Tetitlan 4.30 / 4.14; Empalme - Guaymas: six mixed trains
   each way daily (Empalme 1.30, 4.30, 7.20 a.m., 6.30, 8.50, 10.40 p.m.; Guaymas 2.20, 5.10, 8.05 a.m., 7.20, 9.30, 11.30 p.m.; 20 min); Corral - La Dura Wednesdays both ways
   (Corral 10.00 - La Dura 4.00; back 10.00 - 4.00; the Guide file has Friday back); Nogales 7.47 a.m. (Guide 7.40), Nogales arr. 4.44 p.m. (5.00). Adopt the public timetable?
-- [ ] SP Table 110 "Additional Trains": all are printed in full in the SP public timetable (Tables 164 / 165, 1948; Brendan's images, 3 Dec 2026): south 162, 161, 166, 168, 170, 128, 132, 136; north 163, 123, 129, 125, 167, 171. Enter from it (Brendan to confirm); also its extra stations (23rd St., Newcomb Ave., Paul Ave., Visitacion, Butler Road, Castro, College Park)?
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
     Victoria - Corpus Christi), 64 (Waco - Giddings - Yoakum), 68 (Rosenberg - Victoria - Cuero - San Antonio), 69 (Bremond - Marlin - Waco), 73 (Houston - Shreveport, the HE&WT),
@@ -398,6 +397,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 319 (3 Dec 2026)
+- Peninsula commute from the SP public timetable: all stations and trains (Brendan).
+
 ### Done in Version 318 (3 Dec 2026)
 - SP trains off the WP track in Oakland; El Costeño named; Sun-Tan note; Cananea - Del Rio miles.
 

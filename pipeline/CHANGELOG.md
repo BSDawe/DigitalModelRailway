@@ -4004,3 +4004,9 @@ SP system fixes from Brendan's review:
 - SP de Mexico: Nos. 9 / 10 named El Costeño (SP public timetable, 1948); Cananea - Del Rio is 9 mi (the 14 first entered was kilometres; the forcing of that stretch removed).
 - Source filed (Brendan, 3 Dec 2026): the SP public timetable of 1948, https://streamlinermemories.info/SP/SP48-1TT.pdf (it also carries the schedules of several small
   Mexican railways): differences from the Official Guide listed in TODO.md for a later pass.
+
+## Version 319 (3 Dec 2026)
+- The Peninsula commute re-entered from the SP public timetable, 1948 (Tables 164 / 165; Brendan's images): every station (23rd St., Newcomb Ave., Paul Ave., Visitacion,
+  Butler Road, Castro and College Park added) and every train, including those the Official Guide gives only as end times (Nos. 162, 161, 166, 168, 170, 128, 132, 136
+  south; 163, 123, 129, 125, 167, 171 north): 34 trains south, 32 north. Times agree with the Guide's Table 110 where both print them.
+- Source: SP public timetable 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf), images in the private repo scans/sp_public_1948/.
