@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 319). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 320). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -368,6 +368,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 320: six more held SP tables built (37, 45, 73, 74, 87, 91c).
 - 319: Peninsula commute from the SP public timetable (all stations and trains).
 - 318: SP off WP track in Oakland; El Costeño; Sun-Tan note; Cananea - Del Rio miles.
 - 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.

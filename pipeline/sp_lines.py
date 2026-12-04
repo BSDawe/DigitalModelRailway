@@ -25,11 +25,14 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('fruitvale', 'CA'): (-dms(122, 13, 38.74), dms(37, 46, 29.33), 'Fruitvale (Brendan, 3 Dec 2026, approximate)', 1000),
         ('santa clara', 'CA'): (-dms(121, 56, 10.17), dms(37, 21, 11.62), 'Santa Clara (Brendan, 3 Dec 2026)', 500),
         ('santa cruz', 'CA'): (-122.0276342, 36.9649234, 'Santa Cruz, SP station (Claude, approximate: the end of the Mississippi Rails Pajaro - Santa Cruz line)', 500),
+        ('austin', 'TX'): (-97.7156985, 30.2581954, 'Austin, the end of the Mississippi Rails Brenham - Austin line (Claude, approximate)', 1500),
+        ('salt mine', 'LA'): (-91.9109267, 29.8920962, 'Salt Mine (Avery Island), the end of the Mississippi Rails Salt Mine Branch (Claude, approximate)', 1500),
+        ('cypremort', 'LA'): (-91.8123081, 29.8053413, 'Cypremort, the end of the Mississippi Rails Cypremort Branch (Claude, approximate)', 1500),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
         ('san francisco third street', 'CA'): (-122.3947, 37.7766, 'San Francisco, Third and Townsend Streets station (Claude, approximate)', 600)}
-ALIAS = {('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX'),
+ALIAS = {('de ridder', 'LA'): ('deridder', 'LA'), ('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX'),
          ('fort worth', 'TX'): ('fort worth union station', 'TX'), ('fort worth union depot', 'TX'): ('fort worth union station', 'TX')}
 SHARE = {('los angeles', 'CA'): 'UP_LOS_ANGELES_CA', ('portland union station', 'OR'): 'PORTLAND_UNION_STATION', ('ogden', 'UT'): 'UP_OGDEN_UT'}
 def key(name):
@@ -93,13 +96,13 @@ def _graph():
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:spsys'] = _graph()
-NOTOWN = {('reagan', 'TX')}     # town point off the line (Table 69): by printed mileage
+NOTOWN = {('reagan', 'TX'), ('solano', 'NM'), ('palm springs', 'CA')}     # town point off the line (Table 69): by printed mileage
 _ANCH = {}
 _SN = {'AZ', 'CA', 'NV', 'OR', 'NM', 'TX', 'LA', 'UT'}
 def anchors():
     """piece ends named in the KMZ ("Tucson AZ to Sahuarita AZ"): the start and end points of each piece, by place name"""
     if not _ANCH:
-        for f in json.load(open(os.path.join(HERE, 'traces', 'sp', 'sp_system.geojson')))['features']:
+        for f in [g for fn in ('sp_system.geojson', 'sp_system_extra.geojson') for g in json.load(open(os.path.join(HERE, 'traces', 'sp', fn)))['features']]:
             m = re.match(r'^(.+?) to (.+?)$', f['properties']['name'])
             if not m: continue
             c = f['geometry']['coordinates']
@@ -160,8 +163,11 @@ def place(name):
     if t:
         G, nodes, tree = ab_lines.graph('sk:spsys'); d, i = tree.query(ab_lines.fwd(*t))
         if d <= 3500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
-    a = anchors().get((base, st)) or anchors().get((base, ''))      # a named piece end, when the town point is not on the track (U.S. Cities points are ZIP centroids)
+    a = anchors().get((base, st)) or (anchors().get((base, '')) if t else None)     # a state-less piece end only near the town point      # a named piece end, when the town point is not on the track (U.S. Cities points are ZIP centroids)
     if a and (not t or ((a[0] - t[0]) ** 2 * 0.7 + (a[1] - t[1]) ** 2) ** 0.5 * 111 < 15): return (a[0], a[1], 'piece end', 1500)
+    if t:                                                            # a town point a little farther off the track (ZIP centroids): the nearest track within 4.5 km
+        G, nodes, tree = ab_lines.graph('sk:spsys'); d, i = tree.query(ab_lines.fwd(*t))
+        if d <= 4500: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)
     return None
 ab_lines.EXT_PLACE['spsys'] = place
 _G2 = ab_lines.EXT_GID.get

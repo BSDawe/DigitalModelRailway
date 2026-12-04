@@ -4,7 +4,7 @@ every folder (California, Oregon, Nevada, Arizona, New Mexico, the Texas & New O
 Left out: structures, sidings and spurs, yards, Sanborn-map detail, the San Francisco 1900 detail and Port Los Angeles, narrow gauge, pieces named old route / abandoned,
 pieces whose description dates their abandonment before 1948 or their construction after 1948, and "abandoned" pieces without a date (except the Inter-California Mexicali -
 Algodones line, "abandoned route uncertain", which ran in 1948). The Promontory line is left out as in tools/sp_import.py.
-Second set (Brendan, 3 Dec 2026): pieces left out only for an undated abandonment, or for "yard" / "spur" in the name, go to sp_system_extra.geojson, which sp_lines.py
+Second set (Brendan, 3 Dec 2026): pieces left out only for an undated abandonment, or for "yard" / "spur" / 36" (built narrow gauge, widened later) in the name or note, go to sp_system_extra.geojson, which sp_lines.py
 adds at a small penalty (used where a timetable needs them: Wallis - Yoakum, Strang - Galveston, Englewood - Houston, Tucson - Vail, the Los Altos line).
 Usage: python3 tools/sp_system_import.py <Southern_Pacific.kmz>"""
 import json, os, re, sys, zipfile
@@ -37,8 +37,8 @@ def walk(e, path):
             if 'Promontory UT-Union Jct' in d or 'Union Jct-Ogden' in d or 'Sacramento-Promontory' in d: continue
             if SKIP.search(p + ' ' + nm + ' ' + d) or re.search(r'abandoned|old line|old route|old alignment', nm, re.I) or gone(nm, d):
                 dropped.append(nm)
-                rest = SKIP.pattern.replace('yard|', '').replace('|spur|', '|').replace('spur|', '')
-                if not re.search(rest, p + ' ' + nm + ' ' + d) and not re.search(r'old line|old route|old alignment', nm, re.I) and undated(nm, d):
+                rest = SKIP.pattern.replace('yard|', '').replace('|spur|', '|').replace('spur|', '').replace('36"|', '')     # built as 3-ft gauge, standard gauge later (Shreveport, Clifton)
+                if not re.search(rest, p + ' ' + nm + ' ' + d) and not re.search(r'old line|old route|old alignment', nm, re.I) and undated(nm, d):     # an undated 'abandoned' in the name too (the Cypremort Branch)
                     for ls in c.iter(K + 'LineString'):
                         pts = [tuple(map(float, x.split(',')[:2])) for x in ls.findtext(K + 'coordinates').split()]
                         if len(pts) > 1: extra.append(dict(type='Feature', properties=dict(own='sp', name=nm[:120], note=d[:200], folder=p, src='Mississippi Rails, Southern_Pacific.kmz'),

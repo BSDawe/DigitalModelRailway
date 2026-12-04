@@ -9,8 +9,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ' Shown in Pacific Standard time; the Guide prints each station in its own zone (Central, Mountain, Pacific, or California "Daylight Saving" time).'
 SKIP = {'sp_t015a', 'sp_t015b'}                     # up_build.py
 # Released 3 Dec 2026 (V311), on the extra Mississippi Rails pieces: 053a, 053b, 064, 068, 069, 091a, 091b, the Douglas line, Nos. 357 / 358.
+# Released 3 Dec 2026 (V320): 037, 045, 073, 074, 087, 091c (the 3-ft-gauge-built pieces, piece-end names from the extra set, De Ridder).
 # Held back for want of track (Brendan to trace or export from NTAD; TODO.md): mostly straight estimates, or an end station off the track.
-HOLD = {'sp_t037', 'sp_t039', 'sp_t045', 'sp_t073', 'sp_t074', 'sp_t077', 'sp_t087', 'sp_t091c', 'sp_t093'} | (set(os.environ.get('SP_HOLD', '').split(',')) - {''})
+HOLD = {'sp_t039', 'sp_t077', 'sp_t093'} | (set(os.environ.get('SP_HOLD', '').split(',')) - {''})
 FORCE = {}
 LABEL = {'spm': 'Southern Pacific of Mexico', 'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
 TNO = re.compile(r'sp_t0(07|10|37|39|45|53|54|57|62|64|67|68|69|73|74|75|77|83)')    # Texas & New Orleans (SP Lines in Texas and Louisiana)

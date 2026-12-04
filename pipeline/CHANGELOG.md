@@ -4010,3 +4010,9 @@ SP system fixes from Brendan's review:
   Butler Road, Castro and College Park added) and every train, including those the Official Guide gives only as end times (Nos. 162, 161, 166, 168, 170, 128, 132, 136
   south; 163, 123, 129, 125, 167, 171 north): 34 trains south, 32 north. Times agree with the Guide's Table 110 where both print them.
 - Source: SP public timetable 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf), images in the private repo scans/sp_public_1948/.
+
+## Version 320 (3 Dec 2026)
+- Six held SP tables built on track: 37 (New Iberia - Salt Mine), 45 (Lake Charles - De Ridder), 73 (Houston - Shreveport, K.C.S. depot), 74 (Houston - Austin), 87 (Lordsburg -
+  Clifton), 91c (Benson - Patagonia). The import's second set now also takes pieces built as 3-ft gauge and widened later (Shreveport, Clifton); piece-end names come from both
+  sets (Clifton); a town point up to 4.5 km off the track snaps to it (Patagonia); De Ridder = DeRidder; Austin, Salt Mine and Cypremort at the ends of their Mississippi Rails
+  lines (Claude, approximate). Still held: 39 (Baldwin - Cypremort dashed), 77 (Eustace - Crandall dashed, 35.5 mi), 93 (Solano - Tucumcari).
