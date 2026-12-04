@@ -4016,3 +4016,10 @@ SP system fixes from Brendan's review:
   Clifton), 91c (Benson - Patagonia). The import's second set now also takes pieces built as 3-ft gauge and widened later (Shreveport, Clifton); piece-end names come from both
   sets (Clifton); a town point up to 4.5 km off the track snaps to it (Patagonia); De Ridder = DeRidder; Austin, Salt Mine and Cypremort at the ends of their Mississippi Rails
   lines (Claude, approximate). Still held: 39 (Baldwin - Cypremort dashed), 77 (Eustace - Crandall dashed, 35.5 mi), 93 (Solano - Tucumcari).
+
+## Version 321 (3 Dec 2026)
+- The Southern Pacific of Mexico re-entered from the SP public timetable, 1948 (Brendan: "for Mexico, let's use the public time table"): El Costeño Nos. 9 / 10 with every
+  station (Agua Zarca, Llano, Morada, Roseta, Aguirre added; Compostela, not in it, dropped) and its times; Empalme - Guaymas six mixed trains each way daily; Nogales - Cananea -
+  Naco and Quila - Eldorado as mixed trains (Nogales 7.47 a.m., back 4.44 p.m.); Corral - La Dura both ways on Wednesdays. Empalme de Orendain: the Central-time departure
+  entered in Mountain time.
+- Table 39 (Franklin - Baldwin - Cypremort) built: Cypremort at Brendan's USGS place-name point.

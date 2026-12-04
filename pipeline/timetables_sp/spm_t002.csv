@@ -1,9 +1,9 @@
-# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
-# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
-# Nogales - Del Rio - Cananea - Naco (December, 1946). Passenger: Nogales - Cananea Mon. Wed. Fri. (a), back Tue. Thu. Sat. (b); Cananea - Naco a / b likewise.
-#train col=S1 num= dir=down days="Mon,Wed,Fri" kind=passenger note="Nogales - Del Rio - Cananea."
-#train col=N1 num= dir=up days="Tue,Thu,Sat" kind=passenger note="Cananea - Del Rio - Nogales."
+# Southern Pacific Railroad Company of Mexico, from the SP public timetable, 1948 (Brendan, 3 Dec 2026: "for Mexico, let's use the public time table"; private repo
+# scans/sp_public_1948/spdem_*.png; https://streamlinermemories.info/SP/SP48-1TT.pdf). Replaces the Official Guide page 896 reading. Mountain Standard time (Guadalajara Central).
+# Nogales - Del Rio - Cananea, mixed: Mon. Wed. Fri. out, Tue. Thu. Sat. back. Kilometres printed (Del Rio 125, Cananea 140): miles 78, 87.
+#train col=S1 num= dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed, Nogales - Del Rio - Cananea."
+#train col=N1 num= dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed, Cananea - Del Rio - Nogales."
 mile,station,principal,prov,tz,S1,N1
-0,"Nogales, Son.",1,SON,M,lv 7.40a,ar 5.00p
+0,"Nogales, Son.",1,SON,M,lv 7.47a,ar 4.44p
 78,"Del Rio, Son.",0,SON,M,12.50p,11.45a
 87,"Cananea, Son.",1,SON,M,ar 1.15p,lv 11.15a

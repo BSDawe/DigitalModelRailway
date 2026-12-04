@@ -27,7 +27,7 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('santa cruz', 'CA'): (-122.0276342, 36.9649234, 'Santa Cruz, SP station (Claude, approximate: the end of the Mississippi Rails Pajaro - Santa Cruz line)', 500),
         ('austin', 'TX'): (-97.7156985, 30.2581954, 'Austin, the end of the Mississippi Rails Brenham - Austin line (Claude, approximate)', 1500),
         ('salt mine', 'LA'): (-91.9109267, 29.8920962, 'Salt Mine (Avery Island), the end of the Mississippi Rails Salt Mine Branch (Claude, approximate)', 1500),
-        ('cypremort', 'LA'): (-91.8123081, 29.8053413, 'Cypremort, the end of the Mississippi Rails Cypremort Branch (Claude, approximate)', 1500),
+        ('cypremort', 'LA'): (-dms(91, 46, 22.77), dms(29, 46, 32.84), 'Cypremort, the place name on the USGS topographic map (Brendan, 3 Dec 2026)', 800),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),

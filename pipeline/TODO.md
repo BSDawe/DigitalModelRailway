@@ -2,19 +2,14 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 3 December 2026 (Version 320).
+Last updated 3 December 2026 (Version 321).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] SP public timetable, 1948 (Brendan, 3 Dec 2026): https://streamlinermemories.info/SP/SP48-1TT.pdf. For later: it includes the schedules of a number of small Mexican railways
-  (Brendan: note for the future). SP de Mexico differences from the Official Guide (page 896) seen on its El Costeño page: extra stations Agua Zarca, Llano, Morada, Roseta,
-  Aguirre; No. 10 Retes f2.17 (Guide f2.11), Culiacan arr. 3.30 / lve. 3.50, Hermosillo arr. 9.08, Navojoa arr. 6.05, Tetitlan arr. 9.17, Orendain lve. 3.20 Central; No. 9 Naranjo
-  2.26 (2.46), Culiacan 10.25 / 10.05 (9.25), Quila 8.56 (8.25), Acaponeta 12.22 (12.15), La Quemada f2.10 (2.13), Tetitlan 4.30 / 4.14; Empalme - Guaymas: six mixed trains
-  each way daily (Empalme 1.30, 4.30, 7.20 a.m., 6.30, 8.50, 10.40 p.m.; Guaymas 2.20, 5.10, 8.05 a.m., 7.20, 9.30, 11.30 p.m.; 20 min); Corral - La Dura Wednesdays both ways
-  (Corral 10.00 - La Dura 4.00; back 10.00 - 4.00; the Guide file has Friday back); Nogales 7.47 a.m. (Guide 7.40), Nogales arr. 4.44 p.m. (5.00). Adopt the public timetable?
+- [ ] SP public timetable, 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf; Brendan, 3 Dec 2026): it includes the schedules of a number of small Mexican railways: for a future build.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
     Victoria - Corpus Christi), 64 (Waco - Giddings - Yoakum), 68 (Rosenberg - Victoria - Cuero - San Antonio), 69 (Bremond - Marlin - Waco), 73 (Houston - Shreveport, the HE&WT),
@@ -397,6 +392,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 321 (3 Dec 2026)
+- SP de Mexico from the SP public timetable (Brendan); Table 39 built (Cypremort point). Still held: SP Tables 77, 93.
+
 ### Done in Version 320 (3 Dec 2026)
 - Held SP Tables 37, 45, 73, 74, 87, 91c built on track. Still held: 39, 77, 93.
 

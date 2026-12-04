@@ -1,8 +1,9 @@
-# Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
-# Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
-# Corral - La Dura mixed (December, 1946): Wednesday out (#), Friday back (d).
+# Southern Pacific Railroad Company of Mexico, from the SP public timetable, 1948 (Brendan, 3 Dec 2026: "for Mexico, let's use the public time table"; private repo
+# scans/sp_public_1948/spdem_*.png; https://streamlinermemories.info/SP/SP48-1TT.pdf). Replaces the Official Guide page 896 reading. Mountain Standard time (Guadalajara Central).
+# Corral - La Dura (the Tonichi branch), mixed, Wednesdays both ways (lve. Corral 10.00 a.m., arr. La Dura 4.00 p.m.; lve. La Dura 10.00 a.m., arr. Corral 4.00 p.m., as printed).
+# Miles: not printed here; 78 from the Official Guide.
 #train col=Out num= dir=down days="Wed" kind=mixed note="Mixed, Corral - La Dura."
-#train col=Back num= dir=up days="Fri" kind=mixed note="Mixed, La Dura - Corral."
+#train col=Back num= dir=up days="Wed" kind=mixed note="Mixed, La Dura - Corral."
 mile,station,principal,prov,tz,Out,Back
-0,"Corral, Son.",1,SON,M,lv 10.00a,ar 5.30p
-78,"La Dura, Son.",1,SON,M,ar 5.30p,lv 10.00a
+0,"Corral, Son.",1,SON,M,lv 10.00a,ar 4.00p
+78,"La Dura, Son.",1,SON,M,ar 4.00p,lv 10.00a
