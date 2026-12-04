@@ -1,0 +1,55 @@
+# Official Guide, May 1948, page 887 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p887_t110_*.png). California Daylight Saving time (as SP prints).
+# Southern Pacific Table 110, Coast Line local service San Francisco - San Mateo - Redwood City - Palo Alto - San Jose (April, 1948): the Peninsula commute.
+# Signs: * daily; dagger daily ex Sun; double dagger daily ex Sat; a daily ex Sat and Sun; k Sat only; y Sun and holidays (entered Sun); "Will not run holidays" ignored.
+# Conditional stops (z Sat only, o flag Sat, x flag Sun, n flag ex Sun, the square flag Sun and holidays, Psi flag Sat Sun holidays) entered as flag stops. Bay Meadows (mile 20): no trains.
+# Not entered: the "Additional Trains" footnote (end times only) and the Palo Alto Transit motor coach. Transcribed by Claude, 3 Dec 2026.
+# Northbound, San Jose - San Francisco.
+#train col=105 num=105 dir=up days="ex Sun" kind=passenger note="No. 105, Peninsula local (Table 110)."
+#train col=107 num=107 dir=up days="daily" kind=passenger note="No. 107, Peninsula local (Table 110)."
+#train col=109 num=109 dir=up days="ex Sun" kind=passenger note="No. 109, Peninsula local (Table 110)."
+#train col=111 num=111 dir=up days="ex Sun" kind=passenger note="No. 111, Peninsula local (Table 110)."
+#train col=113 num=113 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 113, Peninsula local (Table 110)."
+#train col=115 num=115 dir=up days="ex Sun" kind=passenger note="No. 115, Peninsula local (Table 110)."
+#train col=117 num=117 dir=up days="ex Sun" kind=passenger note="No. 117, Peninsula local (Table 110)."
+#train col=119 num=119 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 119, Peninsula local (Table 110)."
+#train col=121 num=121 dir=up days="ex Sun" kind=passenger note="No. 121, Peninsula local (Table 110)."
+#train col=127 num=127 dir=up days="ex Sun" kind=passenger note="No. 127, Peninsula local (Table 110)."
+#train col=131 num=131 dir=up days="ex Sun" kind=passenger note="No. 131, Peninsula local (Table 110)."
+#train col=165 num=165 dir=up days="Sun" kind=passenger note="No. 165, Peninsula local (Table 110)."
+#train col=133 num=133 dir=up days="ex Sun" kind=passenger note="No. 133, Peninsula local (Table 110)."
+#train col=135 num=135 dir=up days="ex Sun" kind=passenger note="No. 135, Peninsula local (Table 110)."
+#train col=137 num=137 dir=up days="ex Sun" kind=passenger note="No. 137, Peninsula local (Table 110)."
+#train col=139 num=139 dir=up days="ex Sun" kind=passenger note="No. 139, Peninsula local (Table 110)."
+#train col=169 num=169 dir=up days="Sun" kind=passenger note="No. 169, Peninsula local (Table 110)."
+#train col=141 num=141 dir=up days="ex Sun" kind=passenger note="No. 141, Peninsula local (Table 110)."
+#train col=143 num=143 dir=up days="daily" kind=passenger note="No. 143, Peninsula local (Table 110)."
+#train col=145 num=145 dir=up days="ex Sun" kind=passenger note="No. 145, Peninsula local (Table 110)."
+#train col=147 num=147 dir=up days="daily" kind=passenger note="No. 147, Peninsula local (Table 110)."
+#train col=149 num=149 dir=up days="daily" kind=passenger note="No. 149, Peninsula local (Table 110)."
+#train col=153 num=153 dir=up days="daily" kind=passenger note="No. 153, Peninsula local (Table 110)."
+#train col=151 num=151 dir=up days="ex Sun" kind=passenger note="No. 151, Peninsula local (Table 110)."
+#train col=155 num=155 dir=up days="daily" kind=passenger note="No. 155, Peninsula local (Table 110)."
+#train col=157 num=157 dir=up days="daily" kind=passenger note="No. 157, Peninsula local (Table 110)."
+mile,station,principal,prov,tz,105,107,109,111,113,115,117,119,121,127,131,165,133,135,137,139,169,141,143,145,147,149,153,151,155,157
+0,"San Francisco (Third Street), Calif.",1,CA,D,ar 6.15a,ar 6.40a,ar 7.15a,ar 7.30a,ar 7.35a,ar 7.43a,ar 7.50a,ar 8.00a,ar 8.05a,ar 8.13a,ar 8.40a,ar 8.50a,ar 8.50a,ar 9.30a,ar 9.55a,ar 11.20a,ar 12.35p,ar 1.25p,ar 3.00p,ar 4.00p,ar 5.20p,ar 6.45p,ar 7.35p,ar 8.45p,ar 10.40p,ar 11.45p
+5,"Bayshore, Calif.",0,CA,D,6.02a,6.28a,7.03a,7.15a,,,7.37a,7.46a,,,,f8.40a,,,,,f12.25p,f1.15p,2.49p,f3.50p,f5.07p,f6.35p,f7.25p,,f10.30p,11.36p
+9,"South San Francisco, Calif.",0,CA,D,5.56a,6.22a,6.57a,7.06a,,7.24a,,,7.50a,,,8.35a,8.35a,9.15a,,11.05a,12.19p,1.09p,2.43p,3.44p,5.01p,6.29p,7.21p,8.25p,10.22p,11.29p
+11,"San Bruno, Calif.",0,CA,D,5.53a,6.18a,6.53a,7.03a,,7.20a,,7.38a,f7.48a,,8.22a,8.31a,8.31a,9.11a,,11.01a,f12.16p,1.06p,2.39p,3.35p,4.57p,6.24p,7.17p,8.15p,10.18p,11.25p
+12,"Lomita Park, Calif.",0,CA,D,f5.48a,6.13a,6.47a,7.01a,7.10a,,,7.35a,f7.46a,,8.19a,f8.26a,8.26a,9.06a,,f10.57a,f12.12p,1.02p,,f3.25p,f4.53p,,,f7.58p,,f11.19p
+14,"Millbrae, Calif.",0,CA,D,5.46a,6.11a,6.45a,,,7.15a,f7.25a,7.33a,,,,f8.24a,8.24a,9.04a,,10.55a,f12.10p,1.00p,f2.34p,3.23p,f4.51p,6.19p,f7.12p,7.56p,f10.13p,11.17p
+15,"Broadway, Calif.",0,CA,D,5.44a,6.09a,6.43a,f7.00a,7.05a,,7.23a,,7.41a,f7.52a,8.12a,8.22a,8.22a,9.02a,9.34a,10.53a,12.08p,12.58p,2.32p,3.21p,4.49p,6.17p,7.10p,f7.54p,10.11p,11.15p
+16,"Burlingame, Calif.",0,CA,D,5.41a,6.06a,6.40a,f6.57a,7.01a,,7.19a,7.30a,,f7.50a,8.09a,8.18a,8.18a,8.59a,9.31a,10.50a,12.06p,12.55p,2.29p,3.18p,4.46p,6.13p,7.07p,7.49p,10.07p,11.11p
+18,"San Mateo, Calif.",1,CA,D,5.38a,6.02a,6.36a,6.54a,6.57a,7.09a,7.15a,,7.35a,,8.05a,8.14a,8.14a,8.55a,9.27a,10.46a,12.02p,12.51p,2.25p,3.11p,4.42p,6.08p,7.03p,7.44p,10.03p,11.07p
+19,"Hayward Park, Calif.",0,CA,D,,5.57a,6.31a,6.50a,,,f7.12a,7.23a,,,,,8.10a,,,f10.43a,,,,,f4.38p,,,,,f11.03p
+21,"Hillsdale, Calif.",0,CA,D,f5.32a,f5.55a,f6.29a,,,7.02a,,,7.28a,,7.58a,8.05a,,8.48a,,10.41a,f11.56a,f12.48p,2.19p,f2.56p,f4.36p,f6.02p,f6.57p,f7.32p,f9.57p,f11.01p
+22,"Belmont, Calif.",0,CA,D,5.30a,5.53a,6.27a,,6.51a,f7.01a,,,7.26a,7.44a,,,8.05a,8.46a,,10.39a,f11.54a,12.46p,2.17p,2.54p,4.34p,f6.00p,6.55p,7.30p,f9.55p,f10.59p
+23,"San Carlos, Calif.",0,CA,D,5.28a,5.51a,6.25a,6.45a,,6.59a,,7.16a,f7.24a,,7.55a,8.03a,8.03a,8.44a,9.19a,10.37a,f11.52a,12.42p,2.15p,2.52p,4.32p,5.58p,6.53p,7.28p,9.53p,10.57p
+25,"Redwood City, Calif.",1,CA,D,5.24a,5.47a,6.21a,6.41a,,6.55a,f7.06a,7.12a,f7.20a,,7.50a,7.58a,7.59a,8.40a,9.15a,10.33a,11.48a,12.38p,2.11p,2.48p,4.28p,5.54p,6.49p,7.26p,9.49p,10.53p
+28,"Atherton, Calif.",0,CA,D,f5.19a,f5.42a,f6.16a,,6.43a,f6.52a,,,7.16a,7.36a,7.44a,7.53a,7.53a,8.34a,,10.27a,f11.44a,12.33p,2.06p,,f4.22p,f5.48p,f6.45p,f7.16p,f9.43p,f10.48p
+29,"Menlo Park, Calif.",0,CA,D,5.17a,5.40a,6.14a,6.35a,,,7.01a,,,,7.42a,7.51a,7.51a,8.32a,,10.25a,f11.42a,12.31p,2.04p,2.30p,4.20p,5.46p,6.43p,7.14p,f9.41p,10.46p
+30,"Palo Alto, Calif.",1,CA,D,5.15a,5.37a,6.12a,6.33a,,,6.59a,7.05a,,7.32a,7.40a,7.49a,7.49a,8.30a,9.07a,10.23a,11.40a,12.29p,2.02p,2.28p,4.18p,5.44p,6.41p,7.12p,9.39p,10.44p
+32,"California Avenue, Calif.",0,CA,D,5.07a,5.33a,6.08a,,6.37a,f6.46a,,,7.07a,,7.35a,7.44a,7.44a,8.26a,9.03a,10.19a,f11.37a,12.25p,1.58p,2.18p,4.14p,5.39p,6.37p,f7.01p,9.34p,f10.39p
+36,"Mountain View, Calif.",0,CA,D,5.00a,5.27a,6.02a,f6.26a,6.30a,,6.50a,,7.04a,f7.20a,7.28a,7.39a,7.40a,8.20a,8.57a,10.12a,f11.31a,12.18p,1.51p,2.12p,4.07p,5.32p,6.31p,6.54p,9.27p,10.32p
+39,"Sunnyvale, Calif.",0,CA,D,f4.56a,5.22a,5.57a,6.22a,,,,6.53a,f7.01a,7.17a,,7.34a,7.35a,8.15a,,10.08a,f11.27a,12.13p,1.47p,2.03p,4.03p,5.27p,6.27p,6.43p,9.22p,10.27p
+45,"Santa Clara, Calif.",0,CA,D,,5.15a,5.50a,f6.15a,6.20a,,6.40a,,,f7.10a,7.18a,7.26a,7.28a,8.08a,,10.00a,f11.20a,12.06p,1.40p,1.56p,3.55p,5.20p,6.20p,6.35p,9.15p,10.20p
+47,"San Jose, Calif.",1,CA,D,lv 4.45a,lv 5.10a,lv 5.45a,lv 6.10a,lv 6.15a,lv 6.30a,lv 6.35a,lv 6.40a,lv 6.50a,lv 7.05a,lv 7.13a,lv 7.20a,lv 7.23a,lv 8.03a,lv 8.43a,lv 9.55a,lv 11.15a,lv 12.01p,lv 1.35p,lv 1.50p,lv 3.50p,lv 5.15p,lv 6.15p,lv 6.30p,lv 9.10p,lv 10.15p

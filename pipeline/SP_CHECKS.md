@@ -174,3 +174,11 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Cananea - Del Rio: Table 3 prints 14 mi, Table 2 implies 9 (MexList 15.27 km = 9.5 mi); Del Rio - Naco 25 printed, 28.6 on the track. Forced onto the track.
 - Culiacan by printed mileage (its point did not fit); Hermosillo and Mazatlan moved off spurs to the main line.
 - Oakland - Newark: the 0.75 km join at Lincoln Jct. (Alameda) is Claude's.
+
+## Page 887, Table 110 (V314)
+- Read from the image by Claude; worth a check. Printed oddities kept: No. 112 Redwood City 7.51 - Atherton f7.53; No. 158 Hayward Park f11.46 - Hillsdale f11.47;
+  No. 111 Broadway 7.00 - Lomita Park 7.01; No. 145 Lomita Park f3.25 - San Bruno 3.35; No. 151 Lomita Park f7.58 - San Bruno 8.15; No. 144's Psi flag stops on weekday rows.
+- The "Additional Trains" footnote (SF y10.30, y11.30 a.m., k12.18, k12.35, a4.50, a5.23 p.m. to San Jose; k1.00, a5.17 p.m. to California Avenue; San Jose y6.30, a6.55,
+  y8.50 a.m., y2.25 p.m., California Avenue 7.33 a.m., Hayward Park a7.56 a.m. to San Francisco): end times only, not entered. Enter as through trains with estimated stops?
+- Check Nos. 135, 149, 155 and 167 (Table 107's notes) against this table.
+- Split station points (two ids for one place): Glidden, Falls City (Texas). Points wanted.

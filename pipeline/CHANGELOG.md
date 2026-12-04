@@ -3977,3 +3977,9 @@ SP system fixes from Brendan's review:
   at the city centre) and Quila - Eldorado (MexList's placeholder for the Oso branch). Mountain time to Orendain, Central at Guadalajara, as printed.
 - Oakland - Newark (Brendan: not by Niles): Fruitvale - the Fruitvale - Alameda cutoff - Lincoln Jct. - the bay-shore line through Alvarado to Newark (21.2 mi against 21
   printed); a 0.75 km join at Lincoln Jct. is Claude's (the junction piece is not in the Mississippi Rails file). Newark on the line.
+
+## Version 314 (3 Dec 2026)
+- SP Table 110, the Peninsula commute (Official Guide, May 1948, page 887; April 1948): 26 trains each way San Francisco (Third Street) - San Jose, every station
+  (timetables_sp/sp_t110a.csv south, sp_t110b.csv north; transcribed by Claude from Brendan's images). Conditional stops (Saturday only, Sunday only, flag on Sundays and
+  holidays and the like) entered as flag stops; "y" trains (Sundays and holidays) run Sundays; "will not run holidays" ignored. Not entered: the "Additional Trains" footnote
+  (end times only: San Francisco - San Jose / California Avenue and back) and the Palo Alto Transit motor coach.
