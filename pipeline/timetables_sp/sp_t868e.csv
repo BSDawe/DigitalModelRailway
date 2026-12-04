@@ -1,5 +1,6 @@
 # San Diego & Arizona Eastern Railway (SP subsidiary; the Tijuana & Tecate Railway through Mexico), Official Guide, May 1948, page 897 (March, 1948; CDST), with the Yuma - El Centro
 # part of the trains from SP pages 867 / 868 (Inter-California Ry. through Mexicali). Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*, sp_p868_*, sp_p897_*.
+# Yuma - Calexico rows from the Inter-California Railway table (Official Guide, March 1948; Brendan, 4 Dec 2026): all its stations (V330).
 # Miles from San Diego (SD&AE) to El Centro 148, then El Centro - Calexico 157, Mexicali 158, Algodones 208, Cantu 209, Yuma 218 (page 868). Tijuana (T&T) and Tecate are in
 # Mexico; San Ysidro and Campo the U.S. border stations. Connections: Santa Fe at San Diego and National City; SP at El Centro.
 # Eastbound No. 362 San Diego - El Centro - Calexico - Mexicali - Yuma ("362 - 40": connects with No. 40 Imperial at Yuma); mixed No. 452 San Diego - El Centro - Calexico.
@@ -21,8 +22,13 @@ mile,station,principal,prov,tz,362,452
 142,"Seeley, Calif.",0,CA,D,f7.56p,f4.06p
 148,"El Centro, Calif.",1,CA,D,ar 8.09p / lv 8.10p,ar 4.30p / lv 4.45p
 153,"Heber, Calif.",0,CA,D,,f4.52p
-157,"Calexico, Calif.",1,CA,D,ar 8.28p / lv 8.35p,ar 5.00p
-158,"Mexicali, B.C.",1,MX,D,8.45p,
-208,"Algodones, B.C.",0,MX,D,10.10p,
-209,"Cantu, B.C.",0,MX,D,10.11p,
-218,"Yuma, Ariz.",1,AZ,D,ar 10.35p,
+157.0,"Calexico, Calif.",1,CA,D,ar 8.28p / lv 8.35p,
+157.6,"Mexicali, B.C.",1,MX,D,8.45p,
+161.5,"Packard, B.C.",0,MX,D,8.55p,
+175.3,"Cocopah, B.C.",0,MX,D,9.13p,
+179.7,"Hechicera, B.C.",0,MX,D,9.19p,
+193.8,"Paredones, B.C.",0,MX,D,9.42p,
+208.2,"Algodones, B.C.",0,MX,D,10.10p,
+208.3,"Cantu, Calif.",0,CA,D,10.11p,
+208.9,"Araz Junction, Calif.",0,CA,D,10.20p,
+218.0,"Yuma, Ariz.",1,AZ,D,ar 10.35p,

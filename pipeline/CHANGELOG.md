@@ -4061,3 +4061,11 @@ SP system fixes from Brendan's review:
 ## Version 329 (4 Dec 2026)
 - SP station points from Brendan's KMZ (traces/sp/sp_station_points_brendan_20261204.kmz): Gilroy, Salinas, Del Monte, Monterey, Pacific Grove (all within 60 m of the track).
   The Del Monte (Table 885d) traces 124.3 mi against 124 printed; Monterey - Pacific Grove forced onto the track (2.3 mi between his points; the Guide prints whole miles 123 / 124).
+
+## Version 330 (4 Dec 2026)
+- Inter-California Railway (SP subsidiary; Brendan's Official Guide image, March 1948): the Yuma - Calexico rows of the Imperial (Nos. 39 / 40) and the SD&AE trains (Nos. 362 /
+  363) now have every station: Araz Junction, Cantu (Calif.), Algodones, Paredones, Hechicera, Cocopah, Packard, Mexicali (all by printed mileage). Its own mixed trains added:
+  No. 358 Mexicali 9.25 a.m. - Algodones 12.01 p.m., No. 357 Algodones 1.25 - Mexicali 4.00 p.m., daily (timetables_sp/sp_tic01.csv, labelled Inter-California).
+- The Condon, Kinzua & Southern Railroad (Brendan: an independent short line): the motorcar Condon - Kinzua, 24 mi on the Mississippi Rails trace (24.2 traced). Out 7.00 a.m.
+  daily except Sunday; back 5.00 p.m. Saturdays, 5.30 p.m. Monday - Friday. New step cks_build.py; kind CK, pine green #5C7A3A (Claude's pick). Condon and Kinzua at the trace
+  ends; the UP Condon branch (the connection) is not on the map yet.

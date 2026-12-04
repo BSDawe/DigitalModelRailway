@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 329). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 330). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -107,6 +107,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `sp_build` | spsys* (Southern Pacific system beyond the Overland Route, 58 lines; T&NO, NWP, SD&AE labels) | up_build, wa_build | sp_build.py, sp_lines.py, timetables_sp/*.csv, traces/sp/sp_system.geojson (tools/sp_system_import.py), Brendan's pieces in traces/sp/, places/us/us_cities.csv |
 | `pe_build` | pe* (Pacific Electric, 14 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson |
 | `sf_ferry_build` | spf_w, spf_e (SP ferry San Francisco - Oakland Pier) | sp_build (Oakland Pier) | sf_ferry_build.py (sailings in the script, from the train tables' notes) |
+| `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -369,6 +370,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 330: Inter-California Railway (all stations, mixed trains); the Condon, Kinzua & Southern.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
 - 327: San Francisco Third and Townsend depot at Brendan's point.
@@ -396,7 +398,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 280: Milwaukee trains into the WI&M station at Bovill.
 - 279: NP track Butte - Silver Bow drawn again, beside the BA&P.
 - 278: BA&P onto the Milwaukee at Rocker (Brendan's point).
 - 277: BA&P and Milwaukee trains into the Milwaukee Butte depot (stub end; Brendan's trace).

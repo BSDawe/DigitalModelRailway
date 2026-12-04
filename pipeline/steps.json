@@ -809,6 +809,15 @@
       ]
     },
     {
+      "name": "cks_build",
+      "script": "cks_build.py",
+      "inputs": [
+        "ab_lines.py",
+        "timetables_cks/cks_t001.csv",
+        "traces/cks/cks.geojson"
+      ]
+    },
+    {
       "name": "milw_build",
       "script": "milw_build.py",
       "needs": [

@@ -1,5 +1,6 @@
 # Southern Pacific, No. 40 Imperial, Los Angeles - Niland - Brawley - El Centro - Calexico - Mexicali (Inter-California Ry.) - Yuma (California Daylight Saving time).
 # Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
+# Yuma - Calexico rows from the Inter-California Railway table (Official Guide, March 1948; Brendan, 4 Dec 2026): all its stations (V330).
 # Miles: from Los Angeles (470 from San Francisco) to Niland 186, then the Imperial Valley line (Niland 656 - El Centro 688 printed) and the El Centro - Yuma miles printed with
 # the SD&AE rows (148 - 218): entered as Los Angeles 0 - Yuma 288. Palm Springs "o" with double dagger and box signs, no time: not entered.
 #train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago."
@@ -18,8 +19,13 @@ mile,station,principal,prov,tz,No40
 214,"Imperial, Calif.",0,CA,D,
 218,"El Centro, Calif.",1,CA,D,9.04p
 223,"Heber, Calif.",0,CA,D,
-227,"Calexico, Calif.",1,CA,D,ar 9.20p / lv 9.22p
-228,"Mexicali, B.C.",1,MX,D,f9.26p
-278,"Algodones, B.C.",0,MX,D,f10.33p
-279,"Cantu, B.C.",0,MX,D,10.34p
-288,"Yuma, Ariz.",1,AZ,D,ar 10.55p
+227.0,"Calexico, Calif.",1,CA,D,ar 9.20p / lv 9.22p
+227.6,"Mexicali, B.C.",1,MX,D,f9.26p
+231.5,"Packard, B.C.",0,MX,D,9.33p
+245.3,"Cocopah, B.C.",0,MX,D,9.51p
+249.7,"Hechicera, B.C.",0,MX,D,9.56p
+263.8,"Paredones, B.C.",0,MX,D,10.14p
+278.2,"Algodones, B.C.",0,MX,D,f10.33p
+278.3,"Cantu, Calif.",0,CA,D,10.34p
+278.9,"Araz Junction, Calif.",0,CA,D,10.40p
+288.0,"Yuma, Ariz.",1,AZ,D,ar 10.55p
