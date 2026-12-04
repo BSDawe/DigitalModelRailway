@@ -1,6 +1,6 @@
 # Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
 # Southern Pacific Table 77, Beaumont - Rockland - Nacogdoches - Jacksonville - Dallas (April 11, 1948). Nos. 155 / 156 daily. The Palestine - Rusk - Jacksonville rows (no times
-# on the image) not entered; miles Jacksonville - Dallas printed from Nacogdoches by Jacksonville (171 - 291).
+# on the image) not entered; Jiba (mile 247, no times) not entered; Eustace - Frankston rows corrected from the scan 3 Dec 2026 (V322: miles and times had been misread); miles Jacksonville - Dallas printed from Nacogdoches by Jacksonville (171 - 291).
 #train col=155 num=155 dir=down days="daily" kind=passenger note="No. 155, Beaumont - Nacogdoches - Dallas."
 #train col=156 num=156 dir=up days="daily" kind=passenger note="No. 156, Dallas - Nacogdoches - Beaumont."
 mile,station,principal,prov,tz,155,156
@@ -24,17 +24,17 @@ mile,station,principal,prov,tz,155,156
 162,"Gallatin, Tex.",0,TX,C,2.50a,1.28a
 165,"Turney, Tex.",0,TX,C,3.00a,1.20a
 171,"Jacksonville, Tex.",1,TX,C,ar 3.20a / lv 3.35a,ar 12.55a / lv 1.10a
-181,"Cuney, Tex.",0,TX,C,f3.56a,f12.33a
-187,"Frankston, Tex.",0,TX,C,4.10a,12.20a
-193,"Poynor, Tex.",0,TX,C,4.25a,12.05a
-197,"La Rue, Tex.",0,TX,C,4.36a,f11.50p
+181,"Cuney, Tex.",0,TX,C,f3.56a,
+187,"Frankston, Tex.",0,TX,C,4.10a,12.15a
+193,"Poynor, Tex.",0,TX,C,4.25a,f12.02a
+199,"La Rue, Tex.",0,TX,C,4.40a,f11.50p
 205,"Baxter, Tex.",0,TX,C,f4.55a,f11.37p
 212,"Athens, Tex.",1,TX,C,5.15a,11.20p
-220,"Eustace, Tex.",0,TX,C,5.32a,11.05p
-225,"Mabank, Tex.",0,TX,C,5.55a,10.28p
+225,"Eustace, Tex.",0,TX,C,5.40a,10.45p
+231,"Mabank, Tex.",0,TX,C,5.55a,10.28p
 241,"Kemp, Tex.",0,TX,C,6.15a,10.05p
 252,"Kaufman, Tex.",1,TX,C,6.42a,9.40p
 263,"Crandall, Tex.",0,TX,C,7.17a,9.12p
-268,"Seagoville, Tex.",0,TX,C,f7.33a,f8.59p
+268,"Seagoville, Tex.",0,TX,C,f7.33a,f9.00p
 273,"Kleberg, Tex.",0,TX,C,f7.45a,f8.49p
 291,"Dallas (Union Depot), Tex.",1,TX,C,ar 8.45a,lv *8.00p

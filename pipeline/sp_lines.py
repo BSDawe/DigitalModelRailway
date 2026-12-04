@@ -28,6 +28,7 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('austin', 'TX'): (-97.7156985, 30.2581954, 'Austin, the end of the Mississippi Rails Brenham - Austin line (Claude, approximate)', 1500),
         ('salt mine', 'LA'): (-91.9109267, 29.8920962, 'Salt Mine (Avery Island), the end of the Mississippi Rails Salt Mine Branch (Claude, approximate)', 1500),
         ('cypremort', 'LA'): (-dms(91, 46, 22.77), dms(29, 46, 32.84), 'Cypremort, the place name on the USGS topographic map (Brendan, 3 Dec 2026)', 800),
+        ('tucumcari', 'NM'): (-dms(103, 43, 36.31), dms(35, 10, 49.88), 'Tucumcari Union Station, joint SP - Rock Island (Brendan, 3 Dec 2026)', 500),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
@@ -85,7 +86,7 @@ def _graph():
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', 'w'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
         for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
-                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson', 'san_leandro_link.geojson'):
+                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson', 'san_leandro_link.geojson', 'dallas_wyes.geojson', 'tucumcari_link.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
@@ -96,7 +97,7 @@ def _graph():
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:spsys'] = _graph()
-NOTOWN = {('reagan', 'TX'), ('solano', 'NM'), ('palm springs', 'CA')}     # town point off the line (Table 69): by printed mileage
+NOTOWN = {('reagan', 'TX'), ('palm springs', 'CA')}     # town point off the line (Table 69): by printed mileage
 _ANCH = {}
 _SN = {'AZ', 'CA', 'NV', 'OR', 'NM', 'TX', 'LA', 'UT'}
 def anchors():

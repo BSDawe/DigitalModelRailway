@@ -4023,3 +4023,10 @@ SP system fixes from Brendan's review:
   Naco and Quila - Eldorado as mixed trains (Nogales 7.47 a.m., back 4.44 p.m.); Corral - La Dura both ways on Wednesdays. Empalme de Orendain: the Central-time departure
   entered in Mountain time.
 - Table 39 (Franklin - Baldwin - Cypremort) built: Cypremort at Brendan's USGS place-name point.
+
+## Version 322 (3 Dec 2026)
+- The last held SP tables built:
+  - Table 77 (Beaumont - Jacksonville - Dallas): the transcription had misread the Frankston - Mabank rows (Eustace mile 225, not 220; La Rue 199; times at Frankston, Poynor, La
+    Rue, Eustace, Seagoville); corrected from the scan, it traces on track (294 / 291 mi). Brendan's two Dallas wye tracks added (traces/sp/dallas_wyes.geojson).
+  - Table 93 (Dawson - Tucumcari): Brendan's straight link joining the Dawson line to the El Paso - Tucumcari line (traces/sp/tucumcari_link.geojson); Tucumcari Union Station
+    (joint SP - Rock Island) at his point.
