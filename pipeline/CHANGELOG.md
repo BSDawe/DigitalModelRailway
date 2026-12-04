@@ -4046,3 +4046,6 @@ SP system fixes from Brendan's review:
   (shown an hour earlier), WP / UP times Pacific Standard. One estimated: the 8.30 a.m. boat for the Owl (No. 57: no ferry time printed). Sundays only / daily except Sunday where
   every train it meets runs so. Boats unnamed; course straight past the south end of Yerba Buena Island (Claude). Oakland Pier is one station for the trains and the ferry. New step
   sf_ferry_build.py (after sp_build); livery spf (SP charcoal).
+
+## Version 326 (4 Dec 2026)
+- Views (Brendan): a California group in the view menu: California (Sacramento - San Diego), San Francisco Bay, and Los Angeles (moved from under Utah). Pacific time.
