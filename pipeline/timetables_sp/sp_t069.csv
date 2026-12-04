@@ -1,13 +1,14 @@
 # Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
 # Southern Pacific Table 69, Bremond - Marlin - Waco (March, 1948). Bus "3-15" / "16-4" (daily, Houston connections) not entered; mixed "1-65" / "66-2" (daily except Sunday)
 # Bremond - Waco entered (Nos. 65 / 66).
+# Re-read from the scan 3 Dec 2026 (V311): the first transcription had shifted rows, wrong miles and the wrong half of the day. No. 65 a.m. (from No. 1), No. 66 p.m. (to No. 2).
 #train col=65 num=65 dir=down days="ex Sun" kind=mixed note="Mixed No. 65, Bremond - Waco (from No. 1)."
 #train col=66 num=66 dir=up days="ex Sun" kind=mixed note="Mixed No. 66, Waco - Bremond (to No. 2)."
 mile,station,principal,prov,tz,65,66
-0,"Bremond, Tex.",1,TX,C,lv 3.55p,ar 11.25a
-8,"Reagan, Tex.",0,TX,C,f3.35p,f11.05a
-18,"Marlin, Tex.",1,TX,C,4.05p,10.37a
-25,"Perry, Tex.",0,TX,C,f4.20p,f10.20a
-32,"Riesel, Tex.",0,TX,C,f4.40p,f9.56a
-37,"Harrison, Tex.",0,TX,C,f4.55p,f9.26a
-44,"Waco (Union Station), Tex.",1,TX,C,ar 5.15p,lv *9.00a
+0,"Bremond, Tex.",1,TX,C,lv *3.35a,ar 11.50p
+9,"Reagan, Tex.",0,TX,C,f3.55a,f11.25p
+18,"Marlin, Tex.",1,TX,C,4.35a,10.50p
+25,"Perry, Tex.",0,TX,C,f5.00a,f9.56p
+29,"Riesel, Tex.",0,TX,C,f5.15a,f9.44p
+35,"Harrison, Tex.",0,TX,C,f5.35a,f9.26p
+44,"Waco (Union Station), Tex.",1,TX,C,ar 6.30a,lv *9.00p

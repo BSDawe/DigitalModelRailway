@@ -3947,3 +3947,14 @@ SP system fixes from Brendan's review:
 - Tracy and Chandler: one station each (were two); points are Claude's (approximate, downtown on the line).
 - Named stations show their name at close zoom (Brendan, the general rule): a station printed "City (... Station / Terminal / Depot)" is "Grand Central Station" zoomed in,
   "Houston" zoomed out. This also settles the queued Pacific Electric terminals ("Main Street Station", "Subway Terminal"). Steamer landings are not changed (still queued).
+
+## Version 311 (3 Dec 2026)
+- Oakland: the SP Oakland - San Jose trains no longer run through Alameda (Brendan: not on the main line in 1948; the Alameda pieces are cut out in sp_lines.CUTS). Fruitvale at
+  Brendan's point (approximate), Santa Clara at his point. The track from the main line to the Newark line (not through Alameda) is not in the trace: Fruitvale - Newark is a
+  dashed estimate until it comes.
+- Held SP lines released, now on track with the extra Mississippi Rails pieces: Tables 53 (San Antonio - Brownsville, Houston - Corpus Christi), 64, 68, 69, 91 (Tombstone,
+  Fort Huachuca), the Douglas line (El Paso - Douglas - Tucson, both ways) and Nos. 357 / 358 (Calexico - Niland). The Golden State (Nos. 3 / 4) now runs through Tucumcari -
+  El Paso - Douglas - Tucson - Phoenix - Los Angeles as one train (it began at Tucson while the Douglas line was held). Still held: Tables 37, 39, 45, 73, 74, 77, 87, 91c, 93.
+- Table 69 re-read from the scan: the first transcription had shifted rows, wrong miles and the wrong half of the day (No. 65 3.35 - 6.30 a.m., No. 66 9.00 - 11.50 p.m.).
+  Reagan by printed mileage (its town point is off the line).
+- McAllen: the Table 53 trains run Edinburg - McAllen - Edinburg as printed (a real out-and-back, kept). Dashed: Edinburg - La Blanca (7.7 mi), Marlin - Waco (22.6 mi).

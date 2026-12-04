@@ -69,11 +69,6 @@
 38.2626943,
 "on the through line nearest the town point (moved off a 2.0 km spur, Claude)"
 ],
-"SP_SANTA_CLARA_CA": [
--121.9438538,
-37.3604592,
-"on the through line nearest the town point (moved off a 0.5 km spur, Claude)"
-],
 "SP_CUERO_TX": [
 -97.2977318,
 29.0954856,
@@ -88,5 +83,55 @@
 -121.7446825,
 36.752415,
 "on the through line nearest the town point (moved off a 0.7 km spur, Claude)"
+],
+"SP_ELMENDORF_TX": [
+-98.3776427,
+29.2865225,
+"on the through line nearest the town point (moved off a 4.4 km spur, Claude)"
+],
+"SP_WHARTON_TX": [
+-96.1003072,
+29.3272523,
+"on the through line nearest the town point (moved off a 1.9 km spur, Claude)"
+],
+"SP_VICTORIA_TX": [
+-96.995279,
+28.801306,
+"on the through line nearest the town point (moved off a 1.4 km spur, Claude)"
+],
+"SP_BEEVILLE_TX": [
+-97.745998,
+28.408263,
+"on the through line nearest the town point (moved off a 2.6 km spur, Claude)"
+],
+"SP_GREGORY_TX": [
+-97.2913339,
+27.9213783,
+"on the through line nearest the town point (moved off a 0.2 km spur, Claude)"
+],
+"SP_FLATONIA_TX": [
+-97.116044,
+29.686247,
+"on the through line nearest the town point (moved off a 0.3 km spur, Claude)"
+],
+"SP_FAIRBANK_AZ": [
+-110.180913,
+31.724499,
+"on the through line nearest the town point (moved off a 1.6 km spur, Claude)"
+],
+"SP_LEWIS_SPRINGS_AZ": [
+-110.1431429,
+31.5813028,
+"on the through line nearest the town point (moved off a 0.1 km spur, Claude)"
+],
+"SP_NACO_AZ": [
+-109.9466835,
+31.339861,
+"on the through line nearest the town point (moved off a 0.7 km spur, Claude)"
+],
+"SP_SKIDMORE_TX": [
+-97.678082,
+28.248742,
+"on the through line nearest the town point (moved off a 1.2 km spur, Claude)"
 ]
 }

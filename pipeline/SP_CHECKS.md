@@ -156,3 +156,10 @@ Each file's head lists everything left out and every sign read; only the doubtfu
 - Table 57 (San Antonio - Cuero - Yoakum - Houston): traces 252 mi against 233 printed; Cuero - Houston 146 / 129: the route east of Yoakum (Eagle Lake, Wallis) may take a wrong way.
 - Glidden, Tex.: two points (Tables 7 and 10 disagree with the track); a point wanted.
 - Pieces used from sp_system_extra.geojson (undated abandonment in the KMZ): check none was gone by 1948.
+
+## From Version 311 (3 Dec 2026)
+- Oakland - Newark: the connection from the main line (Fruitvale / Melrose / San Leandro) to the line through Alvarado to Newark is missing from the trace (the only link was through
+  Alameda); Fruitvale - Newark dashed meanwhile.
+- Table 69 was misread at first (fixed from the scan). The other tables released in V311 (53a, 53b, 64, 68, 91a, 91b, 867b / 868i Douglas, 357 / 358) were transcribed in the same
+  batch: worth a check against the scans.
+- Dashed: Edinburg - La Blanca (Table 53), Marlin - Waco (Table 69).

@@ -22,6 +22,8 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('san jose', 'CA'): (-dms(121, 54, 11.63), dms(37, 19, 45.91), 'San Jose, SP station on the downtown bypass (Brendan, 3 Dec 2026)', 500),
         ('tracy', 'CA'): (-121.4255, 37.7397, 'Tracy (Claude, approximate: downtown, on the line; the U.S. Cities point is a ZIP centroid)', 1500),
         ('chandler', 'AZ'): (-111.8414, 33.3030, 'Chandler (Claude, approximate: downtown, on the line)', 1500),
+        ('fruitvale', 'CA'): (-dms(122, 13, 38.74), dms(37, 46, 29.33), 'Fruitvale (Brendan, 3 Dec 2026, approximate)', 1000),
+        ('santa clara', 'CA'): (-dms(121, 56, 10.17), dms(37, 21, 11.62), 'Santa Clara (Brendan, 3 Dec 2026)', 500),
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
@@ -51,7 +53,8 @@ def _map_pieces():
             if len(cur) > 1: out.append(cur)
     return out
 CUTS = [(-122.52, -122.405, 37.634, 37.772),    # the old San Francisco line by Colma: not through to San Francisco after 1942 (Brendan, 3 Dec 2026)
-        (-116.1300, -115.5155, 33.24, 33.64)]    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
+        (-116.1300, -115.5155, 33.24, 33.64),    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
+        (-122.335, -122.250, 37.735, 37.789), (-122.250, -122.236, 37.735, 37.775)]    # Alameda: not on the main line in 1948 (Brendan, 3 Dec 2026)    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
 def _colma_cut(c):
     out, cur = [], []
     for p in c:
@@ -87,7 +90,7 @@ def _graph():
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:spsys'] = _graph()
-NOTOWN = set()
+NOTOWN = {('reagan', 'TX')}     # town point off the line (Table 69): by printed mileage
 _ANCH = {}
 _SN = {'AZ', 'CA', 'NV', 'OR', 'NM', 'TX', 'LA', 'UT'}
 def anchors():

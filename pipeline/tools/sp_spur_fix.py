@@ -6,7 +6,7 @@ Usage: python3 tools/sp_spur_fix.py [--write]"""
 import bisect, json, math, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(HERE, 'traces', 'sp', 'sp_spur_fix.json')
-KEEP = set()
+KEEP = {'SP_MCALLEN_TX'}     # trains really run out and back (Table 53: Edinburg - McAllen - Edinburg, as printed)
 def dist(p, q): return math.hypot((p[0] - q[0]) * 111320 * math.cos(math.radians(p[1])), (p[1] - q[1]) * 110540)
 def at(R, ch, c):
     i = min(max(bisect.bisect_left(ch, c), 1), len(R) - 1); a, b = R[i - 1], R[i]
