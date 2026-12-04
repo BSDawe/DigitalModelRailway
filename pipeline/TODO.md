@@ -9,6 +9,7 @@ Last updated 3 December 2026 (Version 314).
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] SP Table 110 "Additional Trains" footnote (end times only): Brendan will check an SP public timetable first (3 Dec 2026); then enter them, stops estimated.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
     Victoria - Corpus Christi), 64 (Waco - Giddings - Yoakum), 68 (Rosenberg - Victoria - Cuero - San Antonio), 69 (Bremond - Marlin - Waco), 73 (Houston - Shreveport, the HE&WT),

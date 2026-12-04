@@ -254,6 +254,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Footnote trains** (Brendan, 3 Dec 2026): "Additional trains" printed with end times only are generally entered, their stops estimated from the table's other trains.
 - **Named stations** (Brendan, 3 Dec 2026): a station printed "City (... Station / Terminal / Depot)" shows that name at close zoom and the city zoomed out (station_names.STN_NAME).
 - **Holidays are ignored** (Brendan, 25 Nov 2026), except where a table names the week's holiday itself (the South Shore Line: "Sunday schedules operated on ... July 5"; Brendan, 26 Nov 2026): "except holidays" / "will not run holidays" signs do not take trains off any day of the target week (Monday 5 July 1948 included).
 - **Colour guide** (Brendan, 23 Nov 2026): tools/legend.py rewrites it (a list that opens and closes, one swatch per railway, by trains per week, subsidiaries under parents);
