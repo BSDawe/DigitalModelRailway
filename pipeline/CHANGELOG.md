@@ -4086,3 +4086,6 @@ SP system fixes from Brendan's review:
   - Quincy Railroad (QU, rose red, Claude's pick): Quincy - Quincy Junction, two round trips daily; Quincy Junction is the WP station; Quincy at the downtown end of the (later abandoned) piece. 4.8 mi traced, 6 printed.
   - Tidewater Southern (a WP subsidiary, no longer an interurban; drawn as WP, labelled Tidewater Southern): mixed Nos. 102 / 101 Ortega - Escalon - Modesto (9th & D St.), daily except Sunday (the WP key, page 777). Ortega and 9th & D at Brendan's points; Escalon's mile (19.4) from the trace. Stockton - Ortega and the other branches freight only.
 - The colour guide now lists the six short lines.
+
+## Version 334 (4 Dec 2026)
+- Tidewater Southern: Escalon at mile 19.8 as printed (Brendan; was 19.4 from the trace).
