@@ -33,7 +33,7 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('fresno', 'CA'): (-119.792, 36.739, 'Fresno, SP station (Claude, approximate; the U.S. Cities point is a ZIP centroid 7 km off)', 2000),
         ('los gatos', 'CA'): (-121.979, 37.2266, 'Los Gatos (Claude, approximate)', 2000),
         ('lordsburg', 'NM'): (-108.709, 32.349, 'Lordsburg (Claude, approximate; the U.S. Cities point is 7 km off)', 2000),
-        ('san francisco third street', 'CA'): (-122.3947, 37.7766, 'San Francisco, Third and Townsend Streets station (Claude, approximate)', 600)}
+        ('san francisco third street', 'CA'): (-dms(122, 23, 33.16), dms(37, 46, 42.23), 'San Francisco, the Third and Townsend Streets depot (Brendan, 4 Dec 2026; the earlier point was the later 4th and King station)', 300)}
 ALIAS = {('de ridder', 'LA'): ('deridder', 'LA'), ('dallas union depot', 'TX'): ('dallas union station', 'TX'), ('dallas', 'TX'): ('dallas union station', 'TX'),
          ('fort worth', 'TX'): ('fort worth union station', 'TX'), ('fort worth union depot', 'TX'): ('fort worth union station', 'TX')}
 SHARE = {('los angeles', 'CA'): 'UP_LOS_ANGELES_CA', ('portland union station', 'OR'): 'PORTLAND_UNION_STATION', ('ogden', 'UT'): 'UP_OGDEN_UT'}

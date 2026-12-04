@@ -4049,3 +4049,7 @@ SP system fixes from Brendan's review:
 
 ## Version 326 (4 Dec 2026)
 - Views (Brendan): a California group in the view menu: California (Sacramento - San Diego), San Francisco Bay, and Los Angeles (moved from under Utah). Pacific time.
+
+## Version 327 (4 Dec 2026)
+- San Francisco (Third Street): the SP depot at Third and Townsend at Brendan's point (37 46 42.23 N, 122 23 33.16 W); Claude's earlier point was on the later 4th and King
+  station. The Peninsula commute now traces 46.9 mi, as printed.
