@@ -4035,3 +4035,7 @@ SP system fixes from Brendan's review:
 - Waco: Union Station at Brendan's point on the Cotton Belt (destroyed by the 1953 tornado), with the Cotton Belt Corsicana - Waco trace he sent (traces/sp/cotton_belt_waco.geojson,
   Mississippi Rails). Table 69 (Bremond - Marlin - Waco) now on track (44.9 / 44 mi): the dashed Marlin - Waco is gone. (The cause: Perry, Riesel and Harrison had taken their
   points from the previous build's dashed line.)
+
+## Version 324 (4 Dec 2026)
+- State tags hidden on the page for the Mexican states (Son., Sin., Nay., Jal.) and South Dakota as the Soo Line prints it ("S.D."; Brendan). Found by listing every station whose
+  trailing tag the rule missed: no others ("Niagara Falls, NY" keeps its tag on purpose, to tell it from Niagara Falls, Ont.).

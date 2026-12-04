@@ -336,7 +336,7 @@ function along(d, rk = 'main') {
 }
 const ST = DATA.stations.map((s, i) => { const p = along(s.chain); return { ...s, zname: s.zname || s.name, city: s.city || s.name, line: s.line === 'cp' ? 'cpl' : s.line, i, x: p.x, y: p.y, chains: { main: s.chain }, miles: {} }; });   // 'cp' in the base list is the Central Park Line; LINES uses 'cp' for Canadian Pacific
 const GID = {}; ST.forEach(s => GID[s.id] = s);
-const shortName = n => n.replace(/,\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|N\.\s?Mex|Mex)\.?$/, '');   // state / province tags kept in the data, not shown (Brendan, 18 Nov 2026)
+const shortName = n => n.replace(/,\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D)\.?$/, '');   // state / province tags kept in the data, not shown (Brendan, 18 Nov 2026)
 for (const L of LINES) L.idx = L.stations.map(b => {
   const key = b.shared || b.gid;
   if (key && GID[key]) {            // shared with another line, or a second call on this line (a spur run out and back)

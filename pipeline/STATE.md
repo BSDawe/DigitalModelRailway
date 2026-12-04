@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 323). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 324). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -326,7 +326,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Employee timetables**: S = stop, F = flag, L / A = leave / arrive; a plain time is a passing time, not a stop. (V168)
 - **One spelling for one place** on the page and in the feed (`names.py`); the timetable files keep the name as printed. (V176)
 - **Views set the clock**: choosing a view sets its time zone (`VIEW_TZ` in the page); local time is not the default otherwise. (V176)
-- **State and province tags** (", Vt.", ", Mich." ...) stay in the data and the feed but are not shown on the page (shortName in the template; Brendan, 18 Nov 2026). Michigan station ids carry _MICH (on_lines.register).
+- **State and province tags** (", Vt.", ", Mich." ...) stay in the data and the feed but are not shown on the page (shortName in the template and TAG in station_names.py, two copies of one list: add a new state to both; Brendan, 18 Nov 2026). Michigan station ids carry _MICH (on_lines.register).
 - **Springfield, Mass.**: every railway's trains call at Springfield Union Station (42.106238, -72.593270), on the New York Central (Boston & Albany) line: NYC (B&A), B&M (and the Central Vermont trains it hosts) and the New Haven. North - south through trains reverse there (Brendan, 18 Nov 2026).
 - **The Soo Line** and the **Duluth, South Shore & Atlantic** (CP subsidiaries) are drawn as CP with their own labels, Soo Line (like the Central Vermont and the GTW under CN; Brendan, 19 Nov 2026); its trains use the CP station at Sault Ste. Marie, Ont. The **B&O** is dark blue (#1D3461; Grand Central Station, Chicago, is B&O property). Short union / terminal railways (union depots, the C&WI) share one union-station colour, own 'union' (warm grey #8C8279; Brendan, 19 Nov 2026); a railway running through (the Milwaukee Road at St. Paul) keeps its own. Other railways' columns in a table (through-ticket arrangements) are not entered.
 - **U.S. traces are from Mississippi Rails** (Tony Howe and David Price) unless Brendan says otherwise (17 Nov 2026); credit them so.
@@ -368,6 +368,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 324: state tags hidden for Mexico and the Soo Line's "S.D.".
 - 323: Waco Union Station (Cotton Belt) at Brendan's point; Table 69 on track.
 - 322: Tables 77 and 93 built (no SP table held now); Dallas wyes; Tucumcari Union Station.
 - 321: SP de Mexico from the SP public timetable; Table 39 (Cypremort).
@@ -389,7 +390,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 286: Milwaukee Table 46 by Woodward (Granger - Madrid due north abandoned 1943); 33.9 mi traced / 34 printed.
 - 285: Milwaukee trains into Des Moines Union Station on the Des Moines Union Railway (Brendan's KMZ and point).
 - 284: Labrador's boundaries drawn as international (Newfoundland not in Canada until 1949).
 - 283: Bermuda (Hamilton, No. 1 Dock) and Kodiak on the map: the Fort Amherst and the Denali sail there.
