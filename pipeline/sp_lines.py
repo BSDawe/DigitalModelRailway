@@ -55,7 +55,7 @@ def _map_pieces():
     return out
 CUTS = [(-122.52, -122.405, 37.634, 37.772),    # the old San Francisco line by Colma: not through to San Francisco after 1942 (Brendan, 3 Dec 2026)
         (-116.1300, -115.5155, 33.24, 33.64),    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
-        (-122.335, -122.250, 37.735, 37.789)]    # (the east tip stays: the Fruitvale - Alameda cutoff onto the bay-shore line to Newark, Brendan)    # Alameda: not on the main line in 1948 (Brendan, 3 Dec 2026)    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
+        (-122.335, -122.250, 37.735, 37.789), (-122.250, -122.236, 37.735, 37.775)]    # Alameda: not on the main line in 1948 (Brendan); the Newark trains leave the main line at San Leandro (his link)    # Alameda: not on the main line in 1948 (Brendan, 3 Dec 2026)    # the original line along the Salton Sea: the trains take the NTAD reroute (Brendan, 3 Dec 2026)
 def _colma_cut(c):
     out, cur = [], []
     for p in c:
@@ -82,7 +82,7 @@ def _graph():
         for f in T('sp', 'sp_ntad.geojson'):
             if f['properties']['dir'] in ('b', 'w'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', f['properties']['own'])
         for fn in ('benicia_bridge.geojson', 'summit_tunnel_1.geojson', 'sp_sacramento.geojson', 'oakland_pier.geojson', 'oakland_pier_link.geojson', 'oakland_pier_north.geojson',
-                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson', 'lincoln_jct_link.geojson'):
+                   'dallas_spur.geojson', 'mkt_waxahachie_dallas.geojson', 'salton_sea_ntad.geojson', 'salton_sea_link.geojson', 'sp_links.geojson', 'san_jose_bypass.geojson', 'castroville_monterey.geojson', 'spc_newark_los_gatos.geojson', 'los_altos_vasona.geojson', 'monterey_branch.geojson', 'newark_centerville.geojson', 'san_leandro_link.geojson'):
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)

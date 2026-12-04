@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 315). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 316). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -368,6 +368,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 316: Oakland - Newark on Brendan's San Leandro link.
 - 315: SP de Mexico Empalme - Guaymas shuttle.
 - 314: SP Table 110, the Peninsula commute (26 trains each way).
 - 313: the Southern Pacific of Mexico (MexList track); Oakland - Newark by the Fruitvale cutoff and the bay-shore line.

@@ -3988,3 +3988,7 @@ SP system fixes from Brendan's review:
 - SP de Mexico: the Empalme - Guaymas shuttle printed with Nos. 9 / 10 (Empalme 1.30 - Guaymas 1.50 a.m.; Guaymas 11.30 - Empalme 11.50 p.m.), on the MexList track
   (6.5 mi; miles not printed). Brendan's rule: printed additional trains are entered. The other SP / WP "not entered" notes are stops with no times, buses, or other
   railways' connecting trains; the Table 110 footnote waits for Brendan's SP public timetable.
+
+## Version 316 (3 Dec 2026)
+- Oakland - Newark: the trains leave the main line at San Leandro for the bay-shore line on Brendan's link (traces/sp/san_leandro_link.geojson); Fruitvale - Newark 21.0 mi,
+  as printed. Alameda's east tip cut out again; Claude's Lincoln Jct. join (V313) removed.
