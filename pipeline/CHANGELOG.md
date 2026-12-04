@@ -4069,3 +4069,6 @@ SP system fixes from Brendan's review:
 - The Condon, Kinzua & Southern Railroad (Brendan: an independent short line): the motorcar Condon - Kinzua, 24 mi on the Mississippi Rails trace (24.2 traced). Out 7.00 a.m.
   daily except Sunday; back 5.00 p.m. Saturdays, 5.30 p.m. Monday - Friday. New step cks_build.py; kind CK, pine green #5C7A3A (Claude's pick). Condon and Kinzua at the trace
   ends; the UP Condon branch (the connection) is not on the map yet.
+
+## Version 331 (4 Dec 2026)
+- The Condon, Kinzua & Southern motorcar drawn as a motor train (Brendan); its badge reads CK&S.

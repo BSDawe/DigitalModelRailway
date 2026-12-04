@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 330). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 331). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -370,6 +370,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 331: CK&S motorcar as a motor train.
 - 330: Inter-California Railway (all stations, mixed trains); the Condon, Kinzua & Southern.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
@@ -398,7 +399,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 279: NP track Butte - Silver Bow drawn again, beside the BA&P.
 - 278: BA&P onto the Milwaukee at Rocker (Brendan's point).
 - 277: BA&P and Milwaukee trains into the Milwaukee Butte depot (stub end; Brendan's trace).
 - 276: Great Northern in Omaha Orange (#E8582A).

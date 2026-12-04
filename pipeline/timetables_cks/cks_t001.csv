@@ -1,9 +1,9 @@
 # Condon, Kinzua & Southern Railroad Co. (independent short line; Kinzua, Ore.), Official Guide, May 1948 (March, 1948; Pacific time; Brendan's image, 4 Dec 2026; private
 # repo scans/og1948_cks/). Motorcar. Condon: connection with the Union Pacific (its Arlington - Condon branch was freight only: UP Table 71, Brendan). 24 miles; no intermediate stops printed.
 # Signs: dagger daily except Sunday; k Saturday only; the box daily except Saturday and Sunday.
-#train col=Out num= dir=down days="ex Sun" kind=passenger note="Condon, Kinzua & Southern motorcar, Condon 7.00 a.m. - Kinzua 8.10 a.m., daily except Sunday (Official Guide, May 1948)."
-#train col=BackSat num= dir=up days="Sat" kind=passenger note="Condon, Kinzua & Southern motorcar, Kinzua 5.00 p.m. - Condon 6.15 p.m., Saturdays (Official Guide, May 1948)."
-#train col=Back num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Condon, Kinzua & Southern motorcar, Kinzua 5.30 p.m. - Condon 6.45 p.m., daily except Saturday and Sunday (Official Guide, May 1948)."
+#train col=Out num= dir=down days="ex Sun" kind=motor note="Condon, Kinzua & Southern motorcar, Condon 7.00 a.m. - Kinzua 8.10 a.m., daily except Sunday (Official Guide, May 1948)."
+#train col=BackSat num= dir=up days="Sat" kind=motor note="Condon, Kinzua & Southern motorcar, Kinzua 5.00 p.m. - Condon 6.15 p.m., Saturdays (Official Guide, May 1948)."
+#train col=Back num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor note="Condon, Kinzua & Southern motorcar, Kinzua 5.30 p.m. - Condon 6.45 p.m., daily except Saturday and Sunday (Official Guide, May 1948)."
 mile,station,principal,prov,tz,Out,BackSat,Back
 0,"Condon, Ore.",1,OR,P,lv 7.00a,ar 6.15p,ar 6.45p
 24,"Kinzua, Ore.",1,OR,P,ar 8.10a,lv 5.00p,lv 5.30p
