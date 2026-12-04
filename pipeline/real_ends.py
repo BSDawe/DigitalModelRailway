@@ -105,7 +105,8 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
 NUM_JOINS = {('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
-             ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)')}
+             ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
+             ('59', '16', 'Sacramento')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 JOINT = (CPF, {'Union Pacific', 'Southern Pacific'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}

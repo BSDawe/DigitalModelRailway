@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 316). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 317). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -368,6 +368,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.
 - 316: Oakland - Newark on Brendan's San Leandro link.
 - 315: SP de Mexico Empalme - Guaymas shuttle.
 - 314: SP Table 110, the Peninsula commute (26 trains each way).
@@ -382,7 +383,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 290: the Pacific Electric rail lines, simulated from the Official Guide's Los Angeles departures (pe_build.py).
 - 289: the Panama Line, New York - Cristobal (Wednesdays; dates and times estimated).
 - 288: the Panama Railroad, Colon - Panama (pan_build.py; February 1946 table).
 - 287: SP&S in Oregon: Portland - Astoria - Seaside (Table 2) and the Oregon Trunk Wishram - Bend (Table 3; over the UP South Junction - Metolius).

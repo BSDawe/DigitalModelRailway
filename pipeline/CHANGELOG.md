@@ -3992,3 +3992,8 @@ SP system fixes from Brendan's review:
 ## Version 316 (3 Dec 2026)
 - Oakland - Newark: the trains leave the main line at San Leandro for the bay-shore line on Brendan's link (traces/sp/san_leandro_link.geojson); Fruitvale - Newark 21.0 mi,
   as printed. Alameda's east tip cut out again; Claude's Lincoln Jct. join (V313) removed.
+
+## Version 317 (3 Dec 2026)
+- Train names from SP public timetables, 1948 (Brendan): Nos. 69 / 70 the Coaster, 77 / 78 the Del Monte; San Francisco - Sacramento: 224 and 223 the Senator, 248 / 247 the
+  El Dorado, 229 and 243 the Governor, 245 and 241 the Sierra (14 Beaver, 57 / 58 Owl already so named).
+- The West Coast northbound runs through: No. 59 Los Angeles - Sacramento (named West Coast) joined to No. 16 at Sacramento (real_ends.NUM_JOINS).

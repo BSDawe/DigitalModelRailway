@@ -1,6 +1,6 @@
 # Southern Pacific Table 35: the morning train San Francisco (7.20 a.m.) - Oakland Pier - Davis - Sacramento, printed in the "224-202" and "224-16" columns, connecting with
 # Nos. 202 and 16 (April, 1948; CDST). Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948. No train number printed.
-#train col=C num=224 dir=down days="daily" kind=passenger note="No. 224, Oakland Pier - Sacramento (ferry from San Francisco 7.20 a.m.), connecting with Nos. 202 and 16 (number from Table 135)."
+#train col=C num=224 dir=down days="daily" kind=passenger name="Senator" note="The Senator, No. 224, Oakland Pier - Sacramento (ferry from San Francisco 7.20 a.m.), connecting with Nos. 202 and 16 (number from Table 135). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 mile,station,principal,prov,tz,C
 4,"Oakland Pier, Calif.",1,CA,D,lv 7.47a
 6,"Oakland (16th Street), Calif.",1,CA,D,7.53a

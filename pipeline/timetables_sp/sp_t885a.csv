@@ -6,7 +6,7 @@
 #train col=98 num=98 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 98, San Francisco - Los Angeles (all seats reserved)."
 #train col=72 num=72 dir=down days="daily" kind=passenger note="No. 72, San Francisco - Los Angeles (Coast Line local)."
 #train col=96 num=96 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 96, San Francisco - Los Angeles (all seats reserved)."
-#train col=70 num=70 dir=down days="daily" kind=passenger note="No. 70, San Francisco - Los Angeles."
+#train col=70 num=70 dir=down days="daily" kind=passenger name="Coaster" note="The Coaster, No. 70, San Francisco - Los Angeles (name from the SP public timetable, 1948; Brendan)."
 #train col=76 num=76 dir=down days="daily" kind=passenger name="S.F. Lark" note="S.F. Lark, No. 76 (sleeping cars only), San Francisco - Los Angeles; the Oakland Lark (No. 74) joins at San Jose."
 mile,station,principal,prov,tz,98,72,96,70,76
 0,"San Francisco (Third Street), Calif.",1,CA,D,lv *8.15a,lv *8.20a,lv *12.15p,lv *7.00p,lv *9.00p

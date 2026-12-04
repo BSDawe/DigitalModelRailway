@@ -4,7 +4,7 @@
 # Eastbound (from San Francisco): Nos. 246, 244 (ex Sun), 248 (daily). No. 224 (7.20 a.m.) is sp_t035n.
 #train col=246 num=246 dir=down days="ex Sun" kind=passenger note="No. 246, Oakland Pier - Sacramento (local; ferry from San Francisco 1.30 p.m.)."
 #train col=244 num=244 dir=down days="ex Sun" kind=passenger note="No. 244, Oakland Pier - Sacramento (ferry from San Francisco 2.00 p.m.)."
-#train col=248 num=248 dir=down days="daily" kind=passenger note="No. 248, Oakland Pier - Sacramento (ferry from San Francisco 5.30 p.m.)."
+#train col=248 num=248 dir=down days="daily" kind=passenger name="El Dorado" note="The El Dorado, No. 248, Oakland Pier - Sacramento (ferry from San Francisco 5.30 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 mile,station,principal,prov,tz,246,244,248
 4,"Oakland Pier, Calif.",1,CA,D,lv 2.00p,lv 2.25p,lv 5.57p
 6,"Oakland (16th Street), Calif.",1,CA,D,2.08p,2.33p,6.04p

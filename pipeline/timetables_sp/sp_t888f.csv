@@ -3,7 +3,7 @@
 # The Owl, No. 57, Los Angeles - Bakersfield - Fresno (on by Los Banos, Table 119, sp_t119); and No. 59 (the 59 - 16 column), Los Angeles - Fresno - Stockton - Sacramento (No. 16
 # West Coast from Sacramento to Portland, sp_t035o). Signs entered as flag stops: v, p, f, the bullet (Kingsburg, Selma). No. 57 Burbank (#) and No. 59 Delano (Psi): no times.
 #train col=57 num=57 dir=down days="daily" kind=passenger name="Owl" note="The Owl, No. 57, Los Angeles - Fresno (on to San Francisco by Los Banos)."
-#train col=59 num=59 dir=down days="daily" kind=passenger note="No. 59, Los Angeles - Sacramento (No. 16 West Coast on to Portland)."
+#train col=59 num=59 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 59, Los Angeles - Sacramento (No. 16 on to Portland; Table 35 prints it 224 - 16)."
 mile,station,principal,prov,tz,57,59
 0,"Los Angeles, Calif.",1,CA,D,lv *5.50p,lv *7.30p
 6,"Glendale, Calif.",1,CA,D,6.10p,7.53p
