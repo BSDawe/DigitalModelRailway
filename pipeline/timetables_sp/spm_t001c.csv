@@ -1,0 +1,8 @@
+# Southern Pacific Railroad Company of Mexico, Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png). Mountain time.
+# The Empalme - Guaymas shuttle printed with Nos. 9 / 10 (spm_t001a / b): Empalme 1.30 - Guaymas 1.50 a.m. (from No. 10); Guaymas 11.30 - Empalme 11.50 p.m. (for No. 9).
+# Miles: about 6 (Claude, from the MexList track; not printed).
+#train col=S num= dir=down days="daily" kind=passenger note="Empalme - Guaymas, connecting from No. 10 (Sud Pacifico de Mexico)."
+#train col=N num= dir=up days="daily" kind=passenger note="Guaymas - Empalme, connecting with No. 9 (Sud Pacifico de Mexico)."
+mile,station,principal,prov,tz,S,N
+0,"Empalme, Son.",1,SON,M,lv 1.30a,ar 11.50p
+6,"Guaymas, Son.",1,SON,M,ar 1.50a,lv 11.30p

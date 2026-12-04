@@ -3983,3 +3983,8 @@ SP system fixes from Brendan's review:
   (timetables_sp/sp_t110a.csv south, sp_t110b.csv north; transcribed by Claude from Brendan's images). Conditional stops (Saturday only, Sunday only, flag on Sundays and
   holidays and the like) entered as flag stops; "y" trains (Sundays and holidays) run Sundays; "will not run holidays" ignored. Not entered: the "Additional Trains" footnote
   (end times only: San Francisco - San Jose / California Avenue and back) and the Palo Alto Transit motor coach.
+
+## Version 315 (3 Dec 2026)
+- SP de Mexico: the Empalme - Guaymas shuttle printed with Nos. 9 / 10 (Empalme 1.30 - Guaymas 1.50 a.m.; Guaymas 11.30 - Empalme 11.50 p.m.), on the MexList track
+  (6.5 mi; miles not printed). Brendan's rule: printed additional trains are entered. The other SP / WP "not entered" notes are stops with no times, buses, or other
+  railways' connecting trains; the Table 110 footnote waits for Brendan's SP public timetable.
