@@ -393,7 +393,7 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 
 ## Done and answered
 ### Done in Version 330 (4 Dec 2026)
-- Inter-California Railway stations and mixed trains; the Condon, Kinzua & Southern (Brendan). Open: the UP Condon branch (Arlington - Condon) for the CK&S connection.
+- Inter-California Railway stations and mixed trains; the Condon, Kinzua & Southern (Brendan). The UP Arlington - Condon branch was freight only in 1948 (UP Table 71; Brendan, 4 Dec 2026): nothing to add.
 
 ### Done in Version 329 (4 Dec 2026)
 - SP station points Gilroy, Salinas, Del Monte, Monterey, Pacific Grove (Brendan's KMZ).
