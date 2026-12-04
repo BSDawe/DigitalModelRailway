@@ -4030,3 +4030,8 @@ SP system fixes from Brendan's review:
     Rue, Eustace, Seagoville); corrected from the scan, it traces on track (294 / 291 mi). Brendan's two Dallas wye tracks added (traces/sp/dallas_wyes.geojson).
   - Table 93 (Dawson - Tucumcari): Brendan's straight link joining the Dawson line to the El Paso - Tucumcari line (traces/sp/tucumcari_link.geojson); Tucumcari Union Station
     (joint SP - Rock Island) at his point.
+
+## Version 323 (3 Dec 2026)
+- Waco: Union Station at Brendan's point on the Cotton Belt (destroyed by the 1953 tornado), with the Cotton Belt Corsicana - Waco trace he sent (traces/sp/cotton_belt_waco.geojson,
+  Mississippi Rails). Table 69 (Bremond - Marlin - Waco) now on track (44.9 / 44 mi): the dashed Marlin - Waco is gone. (The cause: Perry, Riesel and Harrison had taken their
+  points from the previous build's dashed line.)

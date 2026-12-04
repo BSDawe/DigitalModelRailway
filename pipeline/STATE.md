@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 3 December 2026 (Version 322). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 3 December 2026 (Version 323). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -368,6 +368,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 323: Waco Union Station (Cotton Belt) at Brendan's point; Table 69 on track.
 - 322: Tables 77 and 93 built (no SP table held now); Dallas wyes; Tucumcari Union Station.
 - 321: SP de Mexico from the SP public timetable; Table 39 (Cypremort).
 - 320: six more held SP tables built (37, 45, 73, 74, 87, 91c).
@@ -388,7 +389,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 287: SP&S in Oregon: Portland - Astoria - Seaside (Table 2) and the Oregon Trunk Wishram - Bend (Table 3; over the UP South Junction - Metolius).
 - 286: Milwaukee Table 46 by Woodward (Granger - Madrid due north abandoned 1943); 33.9 mi traced / 34 printed.
 - 285: Milwaukee trains into Des Moines Union Station on the Des Moines Union Railway (Brendan's KMZ and point).
 - 284: Labrador's boundaries drawn as international (Newfoundland not in Canada until 1949).
