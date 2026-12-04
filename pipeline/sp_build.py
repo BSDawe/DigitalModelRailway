@@ -12,7 +12,7 @@ SKIP = {'sp_t015a', 'sp_t015b'}                     # up_build.py
 # Released 3 Dec 2026 (V320): 037, 045, 073, 074, 087, 091c (the 3-ft-gauge-built pieces, piece-end names from the extra set, De Ridder).
 # Held back for want of track (Brendan to trace or export from NTAD; TODO.md): mostly straight estimates, or an end station off the track.
 HOLD = set() | (set(os.environ.get('SP_HOLD', '').split(',')) - {''})
-FORCE = {}
+FORCE = {'sp_t885d': (('Monterey, Calif.', 'Pacific Grove, Calif.'),)}     # printed whole miles 123 / 124; the track between Brendan's points is 2.3 mi
 LABEL = {'spm': 'Southern Pacific of Mexico', 'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
 TNO = re.compile(r'sp_t0(07|10|37|39|45|53|54|57|62|64|67|68|69|73|74|75|77|83)')    # Texas & New Orleans (SP Lines in Texas and Louisiana)
 PAGE = lambda s: re.search(r'page (\d+)', s)

@@ -4057,3 +4057,7 @@ SP system fixes from Brendan's review:
 ## Version 328 (4 Dec 2026)
 - UP No. 19 (Spokane - Portland) is no longer joined to SP No. 19, the Klamath, at Portland (Brendan): the automatic join of same-numbered pieces had linked them across the two
   railways. UP - SP pieces now join only at Ogden (real_ends._auto_chain).
+
+## Version 329 (4 Dec 2026)
+- SP station points from Brendan's KMZ (traces/sp/sp_station_points_brendan_20261204.kmz): Gilroy, Salinas, Del Monte, Monterey, Pacific Grove (all within 60 m of the track).
+  The Del Monte (Table 885d) traces 124.3 mi against 124 printed; Monterey - Pacific Grove forced onto the track (2.3 mi between his points; the Guide prints whole miles 123 / 124).
