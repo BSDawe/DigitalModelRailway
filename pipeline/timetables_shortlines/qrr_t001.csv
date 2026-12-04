@@ -1,0 +1,9 @@
+# Quincy Railroad Company (Quincy, Calif.), Official Guide, May 1948 (table dated April, 1948; Standard - Pacific time). Connections: Meadow Valley stage at Quincy; Western Pacific at Quincy Junction.
+# Signs: * daily; dagger daily except Sunday. Pacific time. Mississippi Rails track (traces/shortlines/); Official Guide images from Brendan, 4 Dec 2026 (private repo scans/og1948_shortlines/).
+#train col=No1 num=1 dir=down days="daily" kind=passenger note="Quincy Railroad No. 1, Quincy 7.30 a.m. - Quincy Junction 8.00 a.m., daily (Official Guide, May 1948)."
+#train col=No3 num=3 dir=down days="daily" kind=passenger note="Quincy Railroad No. 3, Quincy 7.45 p.m. - Quincy Junction 8.05 p.m., daily (Official Guide, May 1948)."
+#train col=No2 num=2 dir=up days="daily" kind=passenger note="Quincy Railroad No. 2, Quincy Junction 8.10 a.m. - Quincy 8.30 a.m., daily (Official Guide, May 1948)."
+#train col=No4 num=4 dir=up days="daily" kind=passenger note="Quincy Railroad No. 4, Quincy Junction 8.10 p.m. - Quincy 8.35 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,No1,No3,No2,No4
+0,"Quincy, Calif.",1,CA,P,lv 7.30a,lv 7.45p,ar 8.30a,ar 8.35p
+6,"Quincy Junction, Calif.",1,CA,P,ar 8.00a,ar 8.05p,lv 8.10a,lv 8.10p

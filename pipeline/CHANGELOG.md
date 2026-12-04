@@ -4080,3 +4080,9 @@ SP system fixes from Brendan's review:
   - Virginia & Truckee (VT): the mixed train Reno - Carson City - Minden, daily except Sunday; the auto-stage columns and the Virginia City table are not entered. Reno shares the SP station.
   - California Western (CA, badge CWR): Fort Bragg - Willits, Nos. 1 / 2 daily and Nos. 3 / 4 summer only (entered as daily with a note); a short piece of NWP track takes it into Willits depot.
 - SP Montague moved to the depot at the Yreka Western junction (was 3.7 km south), and Willits (NWP) to the depot (was 6 km north).
+
+## Version 333 (4 Dec 2026)
+- Two more short lines in shortlines_build.py (Brendan's Official Guide images and Mississippi Rails track):
+  - Quincy Railroad (QU, rose red, Claude's pick): Quincy - Quincy Junction, two round trips daily; Quincy Junction is the WP station; Quincy at the downtown end of the (later abandoned) piece. 4.8 mi traced, 6 printed.
+  - Tidewater Southern (a WP subsidiary, no longer an interurban; drawn as WP, labelled Tidewater Southern): mixed Nos. 102 / 101 Ortega - Escalon - Modesto (9th & D St.), daily except Sunday (the WP key, page 777). Ortega and 9th & D at Brendan's points; Escalon's mile (19.4) from the trace. Stockton - Ortega and the other branches freight only.
+- The colour guide now lists the six short lines.
