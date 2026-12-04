@@ -3,7 +3,7 @@
 # Nogales - Empalme - Mazatlan - Tepic - Guadalajara, No. 10 south (March 1948 north of Mazatlan; November 24, 1946 south of it). Through cars from Los Angeles (No. 70 to
 # Tucson / Nogales; "70 - 6" heading) and on to Mexico City by the National Railways No. 6 (Guadalajara *6.25 p.m. - Mexico City 8.25 a.m.): not entered.
 # Empalme - Guaymas shuttle (No. 10 Empalme 1.30 - Guaymas 1.50 a.m.; Guaymas 11.30 - Empalme 11.50 p.m.): entered in spm_t001c.csv (V315).
-#train col=10 num=10 dir=down days="daily" kind=passenger note="No. 10, Nogales - Mazatlan - Guadalajara (Sud Pacifico de Mexico)."
+#train col=10 num=10 dir=down days="daily" kind=passenger name="El Costeño" note="El Costeño (name from the SP public timetable, 1948), No. 10, Nogales - Mazatlan - Guadalajara (Sud Pacifico de Mexico)."
 mile,station,principal,prov,tz,10
 0,"Nogales, Son.",1,SON,M,lv *2.00p
 43,"Imuris, Son.",0,SON,M,3.43p

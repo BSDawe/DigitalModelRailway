@@ -1,7 +1,7 @@
 # Southern Pacific Railroad Company of Mexico (Sud Pacifico de Mexico), Official Guide, May 1948, page 896 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p896_*.png).
 # Mountain Standard time to Empalme de Orendain, Central time at Guadalajara, as printed. Miles as printed (kilometres also printed).
 # Guadalajara - Mazatlan - Empalme - Nogales, No. 9 north. Tequila and Tetitlan: no times read; Magdalena (Jal.) 1.58 / La Quemada 2.13 assignment to check.
-#train col=9 num=9 dir=up days="daily" kind=passenger note="No. 9, Guadalajara - Mazatlan - Nogales (Sud Pacifico de Mexico)."
+#train col=9 num=9 dir=up days="daily" kind=passenger name="El Costeño" note="El Costeño (name from the SP public timetable, 1948), No. 9, Guadalajara - Mazatlan - Nogales (Sud Pacifico de Mexico)."
 mile,station,principal,prov,tz,9
 0,"Nogales, Son.",1,SON,M,ar 11.40a
 43,"Imuris, Son.",0,SON,M,9.48a

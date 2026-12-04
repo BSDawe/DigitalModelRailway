@@ -3997,3 +3997,10 @@ SP system fixes from Brendan's review:
 - Train names from SP public timetables, 1948 (Brendan): Nos. 69 / 70 the Coaster, 77 / 78 the Del Monte; San Francisco - Sacramento: 224 and 223 the Senator, 248 / 247 the
   El Dorado, 229 and 243 the Governor, 245 and 241 the Sierra (14 Beaver, 57 / 58 Owl already so named).
 - The West Coast northbound runs through: No. 59 Los Angeles - Sacramento (named West Coast) joined to No. 16 at Sacramento (real_ends.NUM_JOINS).
+
+## Version 318 (3 Dec 2026)
+- Oakland: SP trains no longer run on Western Pacific track (the WP lines were among the map pieces added near Oakland Pier; left out of the SP graph now).
+- Sun-Tan Special note: "Sundays and holiday Mondays" (Brendan); still run Sundays and Mondays.
+- SP de Mexico: Nos. 9 / 10 named El Costeño (SP public timetable, 1948); Cananea - Del Rio is 9 mi (the 14 first entered was kilometres; the forcing of that stretch removed).
+- Source filed (Brendan, 3 Dec 2026): the SP public timetable of 1948, https://streamlinermemories.info/SP/SP48-1TT.pdf (it also carries the schedules of several small
+  Mexican railways): differences from the Official Guide listed in TODO.md for a later pass.

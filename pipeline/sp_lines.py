@@ -42,7 +42,7 @@ BOXES = [(-122.75, -122.60, 45.48, 45.56), (-118.26, -118.20, 34.03, 34.08), (-1
 def _map_pieces():
     out = []
     for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
-        if L['key'].startswith('spsys') or L.get('water') or L.get('ocean'): continue
+        if L['key'].startswith(('spsys', 'wpmw')) or L.get('water') or L.get('ocean'): continue     # not the Western Pacific's track (Brendan, 3 Dec 2026: SP trains were jumping onto it in Oakland)
         c = [p[:2] for p in L['route']]
         for x0, x1, y0, y1 in BOXES:
             cur = []
