@@ -30,6 +30,8 @@ HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 4
         ('cypremort', 'LA'): (-dms(91, 46, 22.77), dms(29, 46, 32.84), 'Cypremort, the place name on the USGS topographic map (Brendan, 3 Dec 2026)', 800),
         ('tucumcari', 'NM'): (-dms(103, 43, 36.31), dms(35, 10, 49.88), 'Tucumcari Union Station, joint SP - Rock Island (Brendan, 3 Dec 2026)', 500),
         ('waco union station', 'TX'): (-dms(97, 7, 44.78), dms(31, 33, 21.50), 'Waco Union Station, on the Cotton Belt (Brendan, 3 Dec 2026)', 500),
+        ('montague', 'CA'): (-122.5266009, 41.7281912, 'Montague, SP depot: the Yreka Western junction (Mississippi Rails; Brendan, 4 Dec 2026)', 400),
+        ('willits', 'CA'): (-123.3506, 39.4103, 'Willits depot, NWP (Claude, approximate; the old point was 6 km north)', 600),
         ('gilroy', 'CA'): (-121.5667266, 37.0044785, 'Gilroy, SP depot (Brendan, 4 Dec 2026; extant)', 400),
         ('del monte', 'CA'): (-121.8746838, 36.6003102, 'Del Monte (Brendan, 4 Dec 2026)', 400),
         ('pacific grove', 'CA'): (-121.9193346, 36.6258588, 'Pacific Grove (Brendan, 4 Dec 2026; 1947 USGS Monterey quadrangle)', 400),

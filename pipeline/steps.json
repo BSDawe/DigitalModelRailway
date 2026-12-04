@@ -818,6 +818,21 @@
       ]
     },
     {
+      "name": "shortlines_build",
+      "script": "shortlines_build.py",
+      "inputs": [
+        "ab_lines.py",
+        "timetables_shortlines/vs_t001.csv",
+        "timetables_shortlines/yw_t001.csv",
+        "timetables_shortlines/vt_t001.csv",
+        "timetables_shortlines/cwr_t001.csv",
+        "traces/shortlines/vs.geojson",
+        "traces/shortlines/yw.geojson",
+        "traces/shortlines/vt.geojson",
+        "traces/shortlines/cwr.geojson"
+      ]
+    },
+    {
       "name": "milw_build",
       "script": "milw_build.py",
       "needs": [

@@ -1,0 +1,9 @@
+# Yreka Western Railroad (Yreka, Calif.), Official Guide, May 1948 (table dated March, 1948; Pacific time). Montague: the SP depot (Brendan).
+# Signs: * daily; dagger daily except Sunday; f stops on flag. Pacific time. Mississippi Rails track (traces/shortlines/); Official Guide images from Brendan, 4 Dec 2026 (private repo scans/og1948_shortlines/).
+#train col=Up1 num= dir=down days="daily" kind=passenger note="Yreka Western, Yreka 2.55 a.m. - Montague 3.15 a.m., daily (Official Guide, May 1948)."
+#train col=Up2 num= dir=down days="daily" kind=passenger note="Yreka Western, Yreka 6.40 p.m. - Montague 7.00 p.m., daily (Official Guide, May 1948)."
+#train col=Dn1 num= dir=up days="daily" kind=passenger note="Yreka Western, Montague 3.30 a.m. - Yreka 3.50 a.m., daily (Official Guide, May 1948)."
+#train col=Dn2 num= dir=up days="daily" kind=passenger note="Yreka Western, Montague 7.25 p.m. - Yreka 7.45 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,Up1,Up2,Dn1,Dn2
+0,"Yreka, Calif.",1,CA,P,lv 2.55a,lv 6.40p,ar 3.50a,ar 7.45p
+6,"Montague, Calif.",1,CA,P,ar 3.15a,ar 7.00p,lv 3.30a,lv 7.25p

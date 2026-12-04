@@ -4072,3 +4072,11 @@ SP system fixes from Brendan's review:
 
 ## Version 331 (4 Dec 2026)
 - The Condon, Kinzua & Southern motorcar drawn as a motor train (Brendan); its badge reads CK&S.
+
+## Version 332 (4 Dec 2026)
+- Four short lines from the Official Guide, May 1948 (Brendan's images; track from Mississippi Rails), new step shortlines_build.py (colours Claude's picks):
+  - Valley & Siletz (VS): Independence - Valsetz, Ore., one round trip daily except Sunday.
+  - Yreka Western (YW): Yreka - Montague, Calif., two round trips daily, sharing the SP Montague station.
+  - Virginia & Truckee (VT): the mixed train Reno - Carson City - Minden, daily except Sunday; the auto-stage columns and the Virginia City table are not entered. Reno shares the SP station.
+  - California Western (CA, badge CWR): Fort Bragg - Willits, Nos. 1 / 2 daily and Nos. 3 / 4 summer only (entered as daily with a note); a short piece of NWP track takes it into Willits depot.
+- SP Montague moved to the depot at the Yreka Western junction (was 3.7 km south), and Willits (NWP) to the depot (was 6 km north).

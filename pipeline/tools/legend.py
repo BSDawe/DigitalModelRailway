@@ -17,7 +17,7 @@ const { chromium } = require('playwright');
     return cnt; });
   console.log(JSON.stringify(r)); await b.close(); })();
 """
-NAME = {'sp': 'Southern Pacific', 'spf': 'Southern Pacific ferry', 'wp': 'Western Pacific', 'cks': 'Condon, Kinzua & Southern', 'cn': 'Canadian National', 'cp': 'Canadian Pacific', 'bcer': 'B.C. Electric', 'gn': 'Great Northern', 'pge': 'Pacific Great Eastern', 'si': 'Spokane International',
+NAME = {'sp': 'Southern Pacific', 'spf': 'Southern Pacific ferry', 'wp': 'Western Pacific', 'cks': 'Condon, Kinzua & Southern', 'vs': 'Valley & Siletz', 'yw': 'Yreka Western', 'vt': 'Virginia & Truckee', 'cwr': 'California Western', 'cn': 'Canadian National', 'cp': 'Canadian Pacific', 'bcer': 'B.C. Electric', 'gn': 'Great Northern', 'pge': 'Pacific Great Eastern', 'si': 'Spokane International',
         'wpy': 'White Pass & Yukon', 'nar': 'Northern Alberta', 'np': 'Northern Pacific', 'sps': 'Spokane, Portland & Seattle', 'up': 'Union Pacific', 'milw': 'Milwaukee Road',
         'arr': 'Alaska Railroad', 'gwwd': 'Greater Winnipeg Water District', 'onr': 'Ontario Northland', 'acr': 'Algoma Central', 'nfr': 'Newfoundland Railway',
         'nyc': 'New York Central', 'dh': 'Delaware & Hudson', 'tem': 'Temiscouata', 'cgt': 'Canada & Gulf Terminal', 'rs': 'Roberval & Saguenay', 'aj': 'Alma & Jonquière',
