@@ -10,7 +10,7 @@ Last updated 4 December 2026 (Version 343).
 
 ## Waiting for Brendan
 - [ ] Key System transbay (bridge) trains (Brendan, 5 Dec 2026; DON'T BUILD YET): timetables effective January 25, 1948 (unchanged to August 1949) from the Western Railway Museum archives (Cambridge Lutece). PRIVATE: not to be distributed; scans in the private repo only (scans/key_1948/), credit when built (Brendan, 5 Dec 2026): the Western Railway Museum in sources.html AND in every Key System (and later WRM Pacific Electric) train note
-  ("timetable from the Western Railway Museum archives"); and a Special thanks section (none exists yet in sources.html or the page) naming Cambridge Lutece and the Western Railway Museum,
+  ("timetable from the Western Railway Museum archives"). Name and link as Brendan gives them (5 Dec 2026): Western Railway Museum, https://www.wrm.org, Suisun City, California; and a Special thanks section (none exists yet in sources.html or the page) naming Cambridge Lutece and the Western Railway Museum,
   and Interurban Era (https://interurbanera.com, https://bsky.app/profile/interurbanera.bsky.social), who made the introduction. Received: "A" Oakland - 12th Street, the Sunday & holiday page (key_A_1.jpg). Track: Brendan's 1927 Wikipedia trace (Key Pier era; needs the Bay Bridge and Transbay Terminal, and the A line beyond Lake Merritt to Havenscourt). Pacific Electric timetables from WRM to follow.
 - [ ] SP public timetable, 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf; Brendan, 3 Dec 2026): it includes the schedules of a number of small Mexican railways: for a future build.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
