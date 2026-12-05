@@ -4089,3 +4089,6 @@ SP system fixes from Brendan's review:
 
 ## Version 334 (4 Dec 2026)
 - Tidewater Southern: Escalon at mile 19.8 as printed (Brendan; was 19.4 from the trace).
+
+## Version 335 (4 Dec 2026)
+- Pacific Electric Pasadena - Oak Knoll Line (Brendan's Oak Knoll trace, 4 Dec 2026): Los Angeles - Huntington Drive - Oak Knoll - Pasadena, 13.7 mi, from the Official Guide page's leaving times (Union Station passing times, as the other Union Station lines), simulated as the other PE lines (running time 42 min, returns estimated). Its printed times repeat many of the Pasadena Short Line's: entered as printed.

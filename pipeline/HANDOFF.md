@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 334 is published (https://bsdawe.github.io/DigitalModelRailway/): 1106 lines, 8719 trips, 12837 stops, 98 agencies.
+- Version 335 is published (https://bsdawe.github.io/DigitalModelRailway/): 1107 lines, 8873 trips, 12837 stops, 98 agencies.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

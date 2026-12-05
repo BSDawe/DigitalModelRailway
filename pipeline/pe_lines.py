@@ -18,6 +18,8 @@ def _graph():
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
         for f in json.load(open(os.path.join(HERE, 'traces', 'pe', 'pe_msr.geojson')))['features']:
             if f['geometry']['type'] == 'LineString': add(ab_lines._xy(f['geometry']['coordinates']), 1.08, 'b', None)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'pe', 'pe_oak_knoll_brendan.geojson')))['features']:   # Brendan's Oak Knoll line (4 Dec 2026)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=40, tie_each=True)
 ab_lines.EXT_GRAPH['sk:pe'] = _graph()
 _PTS = {}
@@ -32,7 +34,8 @@ WHERE = {'Los Angeles (Main Street Station)': 'Pacific Electric Downtown Depot',
          'Huntington Beach': 'Huntington Beach', 'Newport Beach': 'Newport Beach', 'Balboa': 'Balboa', 'Ocean Park': 'Ocean Park Station',
          'Santa Monica': 'Santa Monica Station', 'Glendale': 'Glendale', 'Burbank': 'Burbank Station', 'West Hollywood': 'West Hollywood',
          'Beverly Hills': 'Beverly Hills Station', 'Wilmar': 'Wilmor', 'El Monte': 'El Monte', 'Baldwin Park': 'Baldwin Park', 'Palms': 'Palms',
-         'Hollywood': (-118.3267, 34.1018), 'Pasadena': (-118.1499, 34.1463), 'Sierra Madre': (-118.0482, 34.1643), 'Glendora': (-117.8616, 34.1360)}
+         'Hollywood': (-118.3267, 34.1018), 'Pasadena': (-118.1499, 34.1463), 'Sierra Madre': (-118.0482, 34.1643), 'Glendora': (-117.8616, 34.1360),
+         'Oak Knoll junction': (-118.1268475, 34.1118506)}                 # the south end of Brendan's Oak Knoll trace, on Huntington Drive
 def point(name):
     w = WHERE.get(name, 'city')
     if isinstance(w, tuple): return w, 700

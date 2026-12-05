@@ -10,10 +10,10 @@ SRC = 'Pacific Electric page, Official Guide (Brendan); simulated'
 LINES = [('lb', 'Long Beach Line', 'Long Beach'), ('sp', 'San Pedro Line', 'San Pedro'), ('cat', 'Catalina boat train', 'Wilmington'),
          ('sa', 'Santa Ana Line', 'Santa Ana'), ('nb', 'Newport - Balboa Line', 'Balboa'), ('vs', 'Venice Short Line', 'Santa Monica'),
          ('hb', 'Hollywood - Beverly Hills Line', 'Beverly Hills'), ('sf', 'San Fernando Valley Line', 'Van Nuys'), ('gb', 'Glendale - Burbank Line', 'Burbank'),
-         ('gbg', 'Glendale - Burbank Line (Glendale cars)', 'Glendale'), ('ps', 'Pasadena Short Line', 'Pasadena'), ('sm', 'Sierra Madre Line', 'Sierra Madre'),
+         ('gbg', 'Glendale - Burbank Line (Glendale cars)', 'Glendale'), ('ps', 'Pasadena Short Line', 'Pasadena'), ('ok', 'Pasadena - Oak Knoll Line', 'Pasadena'), ('sm', 'Sierra Madre Line', 'Sierra Madre'),
          ('mg', 'Monrovia - Glendora Line', 'Glendora'), ('em', 'El Monte - Baldwin Park Line', 'Baldwin Park')]
 SPECS = [dict(key='pe' + k, rail='pe', graph='sk:pe', legs=[dict(csv=f'timetables_pe/pe_{k}.csv')], dirs=['to ' + end, 'to Los Angeles'], short='PE ' + title,
-              long=title, src=SRC, cols=None, shift=-3600, tzrows=False, tznote=TZ, names={}, notes={}, via=(), noplace=(), force=(), ends=True, realends=True)
+              long=title, src=SRC, cols=None, shift=-3600, tzrows=False, tznote=TZ, names={}, notes={}, via=((('Los Angeles (Main Street Station)', 'Oak Knoll junction', 9.99),) if k == 'ok' else ()), noplace=(), force=(), ends=True, realends=True)
          for k, title, end in LINES]
 if __name__ == '__main__':
     if os.environ.get('PE_DRY'):

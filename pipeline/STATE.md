@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 334). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 335). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -105,7 +105,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
 | `sp_build` | spsys* (Southern Pacific system beyond the Overland Route, 58 lines; T&NO, NWP, SD&AE labels) | up_build, wa_build | sp_build.py, sp_lines.py, timetables_sp/*.csv, traces/sp/sp_system.geojson (tools/sp_system_import.py), Brendan's pieces in traces/sp/, places/us/us_cities.csv |
-| `pe_build` | pe* (Pacific Electric, 14 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson |
+| `pe_build` | pe* (Pacific Electric, 15 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson, pe_oak_knoll_brendan.geojson |
 | `sf_ferry_build` | spf_w, spf_e (SP ferry San Francisco - Oakland Pier) | sp_build (Oakland Pier) | sf_ferry_build.py (sailings in the script, from the train tables' notes) |
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern) | – | shortlines_build.py, timetables_shortlines/, traces/shortlines/ |
@@ -375,6 +375,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 332: four short lines (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western); SP Montague and Willits at their depots.
 - 333: Quincy Railroad; Tidewater Southern mixed train (WP subsidiary).
 - 334: Tidewater Southern Escalon at mile 19.8 as printed.
+- 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
 - 330: Inter-California Railway (all stations, mixed trains); the Condon, Kinzua & Southern.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
@@ -403,7 +404,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
 - 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
-- 275: BA&P track in copper verdigris (#3A9A87), apart from the Milwaukee orange.
 - 274: Champion Union Depot (Milwaukee / DSS&A); Chaseburg, North Lake, Terre Haute on track.
 
 ## After each version
