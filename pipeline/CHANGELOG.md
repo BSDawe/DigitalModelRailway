@@ -4119,3 +4119,6 @@ SP system fixes from Brendan's review:
 
 ## Version 342 (5 Dec 2026)
 - SP Table 104: No. 255 has no Santa Clara stop; the 5.20 p.m. there is No. 149's ("Via Redwood City" column), misread into No. 255.
+
+## Version 343 (5 Dec 2026)
+- SP Nos. 71 / 72 named the Coast Mail (Brendan). Times rechecked against the page 885 scans: as printed (incl. No. 71 Oceano 1.09 - Pismo 1.10 p.m.).

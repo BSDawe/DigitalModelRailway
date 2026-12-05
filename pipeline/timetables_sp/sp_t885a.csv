@@ -4,7 +4,7 @@
 # Robles for No. 70 entered as a stop). Bus connections (Salinas - Monterey, Peerless Stages Oakland - San Jose) not entered. No. 78 (to Pacific Grove) in sp_t885d; the Oakland
 # Lark (No. 74) Oakland Pier - San Jose in sp_t885c.
 #train col=98 num=98 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 98, San Francisco - Los Angeles (all seats reserved)."
-#train col=72 num=72 dir=down days="daily" kind=passenger note="No. 72, San Francisco - Los Angeles (Coast Line local)."
+#train col=72 num=72 dir=down days="daily" kind=passenger name="Coast Mail" note="Coast Mail, No. 72, San Francisco - Los Angeles (the Coast Line local; name: Brendan, 5 Dec 2026)."
 #train col=96 num=96 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 96, San Francisco - Los Angeles (all seats reserved)."
 #train col=70 num=70 dir=down days="daily" kind=passenger name="Coaster" note="The Coaster, No. 70, San Francisco - Los Angeles (name from the SP public timetable, 1948; Brendan)."
 #train col=76 num=76 dir=down days="daily" kind=passenger name="S.F. Lark" note="S.F. Lark, No. 76 (sleeping cars only), San Francisco - Los Angeles; the Oakland Lark (No. 74) joins at San Jose."

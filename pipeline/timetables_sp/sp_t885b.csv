@@ -2,7 +2,7 @@
 # Supersedes the condensed Coast Line rows of pages 867 / 868 (sp_t867j, sp_t868a: not to be built).
 # Northbound Los Angeles - Santa Barbara - San Luis Obispo - Salinas - San Jose - San Francisco. No. 71 Naples / Tangair "x" (stops to discharge from any station) entered as flag
 # stops; Oceano 1.09 - Pismo 1.10 as printed. The Oakland Lark (75 - 73) San Jose - Oakland Pier in sp_t885c; No. 77 (from Pacific Grove) in sp_t885d.
-#train col=71 num=71 dir=down days="daily" kind=passenger note="No. 71, Los Angeles - San Francisco (Coast Line local)."
+#train col=71 num=71 dir=down days="daily" kind=passenger name="Coast Mail" note="Coast Mail, No. 71, Los Angeles - San Francisco (the Coast Line local; name: Brendan, 5 Dec 2026)."
 #train col=99 num=99 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 99, Los Angeles - San Francisco (all seats reserved)."
 #train col=97 num=97 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 97, Los Angeles - San Francisco (all seats reserved)."
 #train col=69 num=69 dir=down days="daily" kind=passenger name="Coaster" note="The Coaster, No. 69, Los Angeles - San Francisco (name from the SP public timetable, 1948; Brendan)."
