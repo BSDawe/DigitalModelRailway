@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 338). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 339). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -372,6 +372,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 339: Matson pier at Pier 30/32 (Brendan).
 - 338: Eastern Steamship Lines S.S. Evangeline cruises, New York - Bermuda - Nassau.
 - 337: Norfolk & Washington steamer, Hudson River Day Line, Catalina steamer, Matson Lurline, Isle of Pines steamer (us_boats_build.py).
 - 336: PE Venice Short Line stops at Culver City and Palms.
@@ -405,7 +406,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 308: the Southern Pacific system beyond the Overland Route: 58 lines (Sunset, Golden State, Coast, San Joaquin, Shasta Routes, T&NO, NWP, SD&AE; sp_build.py).
 - 307: Oakland Pier approach smoothed (north track straight on to the pier track).
 - 306: Sacramento and Oakland stations and track (Brendan's points and traces); Oakland Pier with Oakland's stations.
-- 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 
 ## After each version
 

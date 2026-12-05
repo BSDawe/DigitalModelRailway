@@ -188,7 +188,7 @@ mkline('cisl', 'Wilmington – Avalon (Catalina Island Steamship Line)', ca_rout
        'Catalina Island Steamship Line, daily round trip, summer 1948. Hours estimated, on the Pacific (standard) clock.')
 
 # ---------------- Matson Lines, S.S. Lurline
-SFM = port('San Francisco (Matson pier)', -122.3935, 37.7935, 'Matson Lines pier, the Embarcadero, San Francisco (the point APPROXIMATE, Claude).')
+SFM = port('San Francisco (Pier 30/32)', -122.3861576803507, 37.78718226946745, 'Matson Lines, Pier 30/32, the Embarcadero, San Francisco (Brendan, 4 Dec 2026).')
 GG = (-122.70, 37.78); EDGE = (-130.70, 35.33)      # outside the Golden Gate; the edge of the map's water on the course for Honolulu (Claude, from the basemap)
 _r, _s = water_route([SFM, GG], 200)
 ma_route = chain([(p[0], p[1]) for p in _r] + open_sea([GG, EDGE])[1:])

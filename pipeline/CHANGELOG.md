@@ -4107,3 +4107,6 @@ SP system fixes from Brendan's review:
 
 ## Version 338 (4 Dec 2026)
 - Eastern Steamship Lines, S.S. Evangeline (Brendan, the ESL Official Guide page): 8-day cruises New York (Pier 18, N.R.) - Bermuda - Nassau - New York, 4.00 p.m. E.D.T. sailings. In the week: the end of the June 28 cruise (Nassau to New York, Tuesday July 6) and the July 7 sailing (Bermuda Friday 9 - Saturday 10, Nassau Monday 12). Port days and hours estimated (Claude, about 16 knots); course by hand (Bermuda as the Fort Amherst's, the Northeast Providence Channel into Nassau). In us_boats_build.py; ESL colours.
+
+## Version 339 (4 Dec 2026)
+- Matson Lurline at Pier 30/32, San Francisco (Brendan's point).
