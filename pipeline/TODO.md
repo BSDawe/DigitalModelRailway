@@ -20,8 +20,8 @@ Last updated 4 December 2026 (Version 343).
   Out of scope: Key streetcars, the Shipyard Railway (wartime).
   Traces received 5 Dec 2026 (private repo traces/key/): Wikipedia "Key System commuter trains, 1927" and "East Bay Electric Lines, 1927" (SP). Rule (Brendan, 5 Dec 2026): Key
   track preferred; SP track only where noted or where the timetable requires it. From the SP file: the F north of Dwight Way (SP Line 12: Shattuck, the Northbrae Tunnel, Solano Ave. to
-  The Alameda) and the A's Dutton Avenue piece to Havenscourt (part of SP Line 2). Bay Bridge and Transbay Terminal loop: Brendan's trace (traces/key/transbay_bridge_brendan.geojson, 5 Dec 2026; joins the Key mole line at -122.3087, 37.8244; trains enter the terminal from the south side; terminal point 37 47 20.67 N, 122 23 47.89 W). Still missing (Brendan tracking them down): the A from 1st Ave. (end of Key Line 3)
-  along East 14th St. to where it meets the SP line (the junction point to confirm); the C beyond 41st & Piedmont to Oakland Ave.
+  The Alameda) and the A's Dutton Avenue piece to Havenscourt (part of SP Line 2). Bay Bridge and Transbay Terminal loop: Brendan's trace (traces/key/transbay_bridge_brendan.geojson, 5 Dec 2026; joins the Key mole line at -122.3087, 37.8244; trains enter the terminal from the south side; terminal point 37 47 20.67 N, 122 23 47.89 W). A connector (1st Ave. along East 14th St. to the SP line) and C extension (to Oakland Ave.): Brendan's traces, traces/key/key_a_connector_brendan.geojson and
+  key_c_extension_brendan.geojson (5 Dec 2026). GEOMETRY COMPLETE for 1948: ready to build on Brendan's word.
 - [ ] SP public timetable, 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf; Brendan, 3 Dec 2026): it includes the schedules of a number of small Mexican railways: for a future build.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
