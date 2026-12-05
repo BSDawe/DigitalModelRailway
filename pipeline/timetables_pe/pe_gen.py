@@ -8,7 +8,8 @@ out; the Newport line's two rail trains, marked R). Transcribed below as printed
 - the Union Station lines ("time passing" Union Station) start at the Main Street Station 8 minutes earlier;
 - a time after midnight at the end of a list runs on the next morning (its days moved on a day).
 - Pasadena - Oak Knoll Line (Version 335): on Brendan's Oak Knoll trace (4 Dec 2026), by Huntington Drive; its printed times repeat many of the Pasadena Short Line's (entered
-  as printed); running time 42 minutes (the Short Line's speed, Claude). Catalina boat train: Los Angeles - Wilmington 8.50 a.m. daily, no return drawn.
+  as printed); running time 42 minutes (the Short Line's speed, Claude). Venice Short Line: Culver City (the KMZ's Culver City Depot, on its track) and Palms (Claude's
+  point on its track) added in Version 336. Catalina boat train: Los Angeles - Wilmington 8.50 a.m. daily, no return drawn.
 Run: python3 timetables_pe/pe_gen.py (writes timetables_pe/pe_*.csv; the miles from the track graph of pe_lines.py)."""
 import math, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
@@ -45,7 +46,7 @@ L = {
  'sf': ('San Fernando Valley Line', [SUB, 'Hollywood', 'Universal City', 'North Hollywood', 'Van Nuys'], 55, 0, [
    (MS6, '4.17a 5.10a 5.32a 6.02a 6.30a 7.02a 7.21a E20 1.41p 2.21p 2.41p 3.13p 3.39p 4.07p 4.37p 4.52p 5.07p 5.22p 5.37p 5.52p 6.08p 6.23p 7.01p 7.41p 8.21p 9.01p 9.41p 10.21p 11.03p 11.30p 12.16x 12.46x 1.21x'),
    (SUN, '4.17a 5.59a 7.01a 7.58a 9.02a E20 7.42p 8.21p 9.01p 9.41p 10.21p 11.03p 11.30p 12.16x 12.46x 1.21x')]),
- 'vs': ('Venice Short Line', [SUB, 'Venice', 'Ocean Park', 'Santa Monica'], 45, 0, [
+ 'vs': ('Venice Short Line', [SUB, 'Culver City', 'Palms', 'Venice', 'Ocean Park', 'Santa Monica'], 45, 0, [
    (MS6, 'c5.58a c6.19a c6.39a c6.58a c7.19a c7.34a c7.54a c8.14a c8.34a E20 c11.00p c11.30p 12.01x 12.30x 1.09x 2.14x'),
    (SUN, '6.00a E30 9.00a 9.20a E20 10.00p 10.30p 11.00p 11.29p 11.59p 12.29x 1.09x 2.14x')]),
  'lb': ('Long Beach Line', [MS, 'Watts', 'Compton', 'Long Beach'], 50, 0, [

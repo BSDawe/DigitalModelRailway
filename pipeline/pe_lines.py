@@ -33,7 +33,9 @@ WHERE = {'Los Angeles (Main Street Station)': 'Pacific Electric Downtown Depot',
          'Santa Ana': 'Santa Ana Depot', 'Belmont Shore': 'Belmont Park', 'Seal Beach': 'Seal Beach (Main St)', 'Sunset Beach': 'Sunset Beach',
          'Huntington Beach': 'Huntington Beach', 'Newport Beach': 'Newport Beach', 'Balboa': 'Balboa', 'Ocean Park': 'Ocean Park Station',
          'Santa Monica': 'Santa Monica Station', 'Glendale': 'Glendale', 'Burbank': 'Burbank Station', 'West Hollywood': 'West Hollywood',
-         'Beverly Hills': 'Beverly Hills Station', 'Wilmar': 'Wilmor', 'El Monte': 'El Monte', 'Baldwin Park': 'Baldwin Park', 'Palms': 'Palms',
+         'Beverly Hills': 'Beverly Hills Station', 'Wilmar': 'Wilmor', 'El Monte': 'El Monte', 'Baldwin Park': 'Baldwin Park', 'Culver City': 'Culver City Depot',
+         'Palms': (-118.4019349, 34.0215694),   # Venice Short Line stop: the point of its track nearest the KMZ's Palms (an Air Line station, 1.1 km north); Claude, approximate (V336)
+        
          'Hollywood': (-118.3267, 34.1018), 'Pasadena': (-118.1499, 34.1463), 'Sierra Madre': (-118.0482, 34.1643), 'Glendora': (-117.8616, 34.1360),
          'Oak Knoll junction': (-118.1268475, 34.1118506)}                 # the south end of Brendan's Oak Knoll trace, on Huntington Drive
 def point(name):

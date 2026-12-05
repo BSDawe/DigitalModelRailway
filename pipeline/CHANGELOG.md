@@ -4092,3 +4092,6 @@ SP system fixes from Brendan's review:
 
 ## Version 335 (4 Dec 2026)
 - Pacific Electric Pasadena - Oak Knoll Line (Brendan's Oak Knoll trace, 4 Dec 2026): Los Angeles - Huntington Drive - Oak Knoll - Pasadena, 13.7 mi, from the Official Guide page's leaving times (Union Station passing times, as the other Union Station lines), simulated as the other PE lines (running time 42 min, returns estimated). Its printed times repeat many of the Pasadena Short Line's: entered as printed.
+
+## Version 336 (4 Dec 2026)
+- PE Venice Short Line: Culver City and Palms added, as printed (Brendan). Culver City at the KMZ's Culver City Depot (filed under the Redondo Beach - Del Rey Line, but on the Venice Short Line track: V290 looked for a town point and missed it). Palms: the KMZ's Palms point is the Air Line station, 1.1 km north; the stop is at the nearest point of the Venice Short Line's track, in the part of Palms it passes through (Claude, approximate; a point from Brendan would replace it).
