@@ -210,6 +210,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] ESL livery colour: the placeholder is #7a2430 (now also the Evangeline). (V145)
 
 ## Work for Claude
+- [ ] S.S. Evangeline leaving Hamilton, Bermuda (Saturday, V338; Brendan, 4 Dec 2026): the track makes a strange figure 8. Cause (Claude): the outbound course retraces the hand-drawn way in (North Channel to the sea buoy off St. David's, north-east of the island) and then turns back south-west for Nassau, crossing its own path; wants a proper departure course toward Nassau (west or south of the island).
 - [ ] Duplicate-train audit (V296): same times between the same two stations on two lines. Pairs to look at (count of shared hops): skcp099a / skjcp123 68, skcp107a / b 48, skcn199a / skjcn27 36, skcn180 / skjcn71 23, onnfr002 / 003 24, skcp116f / skcp131 11, cp_143 / cp_143w 11, oncn061 / oncn082b 10, and smaller ones. Some are by design (B.C. Electric lulu / nwm, QRL, CA&E and North Shore branches sharing a trunk); check the rest.
  (Brendan, 29 Nov 2026): the Milwaukee ran over the Union Pacific (OWR&N) here by trackage rights into Spokane Union Station (Brendan
   believes; to confirm): draw that stretch as UP track (owner up), not Milwaukee.
