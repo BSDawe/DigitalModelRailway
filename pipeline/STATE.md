@@ -372,13 +372,13 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 331: CK&S motorcar as a motor train.
-- 332: four short lines (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western); SP Montague and Willits at their depots.
-- 333: Quincy Railroad; Tidewater Southern mixed train (WP subsidiary).
-- 334: Tidewater Southern Escalon at mile 19.8 as printed.
-- 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
-- 336: PE Venice Short Line stops at Culver City and Palms.
 - 337: Norfolk & Washington steamer, Hudson River Day Line, Catalina steamer, Matson Lurline, Isle of Pines steamer (us_boats_build.py).
+- 336: PE Venice Short Line stops at Culver City and Palms.
+- 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
+- 334: Tidewater Southern Escalon at mile 19.8 as printed.
+- 333: Quincy Railroad; Tidewater Southern mixed train (WP subsidiary).
+- 332: four short lines (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western); SP Montague and Willits at their depots.
+- 331: CK&S motorcar as a motor train.
 - 330: Inter-California Railway (all stations, mixed trains); the Condon, Kinzua & Southern.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
