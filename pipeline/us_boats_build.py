@@ -10,6 +10,9 @@
   She sails at 5 p.m. (Brendan, 4 Dec 2026). Drawn to and from the edge of the map's water (the ocean-liner rule); hours at sea at 20 knots (Claude).
 - Isle of Pines Steamship Co., Batabano - Nueva Gerona, passengers and freight (March, 1948): Batabano Mon., Wed., Fri. on arrival of the 7.50 p.m. train from Havana,
   Nueva Gerona Sun., Tue., Thu. 8.00 p.m. The Batabano hour and the crossing (8 1/2 hours) ESTIMATED (Claude).
+- Eastern Steamship Lines, S.S. Evangeline, 8-day cruises New York (Pier 18, North River) - Bermuda - Nassau - New York, sailing 4.00 p.m. E.D.T. June 18, 28, July 7,
+  16 ...: "a day and a night in Bermuda, a day and an evening in Nassau". In the week: the end of the June 28 cruise (Nassau to New York, Tuesday July 6) and the
+  July 7 sailing (Bermuda Friday 9 - Saturday 10, Nassau Monday 12). The port days and hours ESTIMATED (Claude, about 16 knots).
 Ports are Claude's approximate points unless noted. Water: the basemap tiles (Brendan's water), lanes by sea.py. Times on the Pacific clock."""
 import csv, json, math, os, re
 from shapely.geometry import MultiPolygon, Polygon
@@ -19,7 +22,7 @@ import sea
 from sea import Sea, SEA_VERSION
 HERE = os.path.dirname(os.path.abspath(__file__)); GT = os.path.join(HERE, 'gtfs'); ROOT = os.path.dirname(HERE)
 vd = json.load(open(os.path.join(HERE, 'viz_data.json')))
-BOXES = [(-74.10, -73.60, 40.60, 42.70),      # the Hudson
+BOXES = [(-74.10, -73.60, 40.40, 42.70),      # the Hudson and New York harbour
          (-77.10, -75.90, 36.70, 38.95),      # the Potomac and Chesapeake Bay
          (-118.60, -118.10, 33.30, 33.80),    # San Pedro Channel
          (-123.20, -122.30, 37.50, 37.95),    # San Francisco Bay and the Golden Gate
@@ -220,6 +223,33 @@ IP = [trip('IOP-S', '', 'Isle of Pines steamer', SVC['MoWeFr'], 0, [(0, None, '~
 mkline('iop', 'Batabano – Nueva Gerona (Isle of Pines Steamship Co.)', ip_route, ip_st, IP, ['to Nueva Gerona', 'to Batabano'],
        'Isle of Pines Steamship Co., Official Guide, May 1948 (Brendan); hours estimated', 'iop', 'IOP',
        'Isle of Pines Steamship Co., Batabano - Nueva Gerona, 1948. Times on the Pacific clock; the Batabano hour and the crossing estimated.')
+# ---------------- Eastern Steamship Lines, S.S. Evangeline cruises (Brendan, 4 Dec 2026: the Official Guide ESL page)
+NY18 = port('New York (Pier 18, North River)', -74.0135, 40.7115, 'Pier 18, North River, New York: Eastern Steamship Lines (the point APPROXIMATE, Claude).')
+BDA = dict(name='Hamilton, Bermuda (No. 1 Dock)', gid='PORT_HAMILTON_BERMUDA_NO_1_DOCK', lon=-64.78596181954445, lat=32.29186871618858, note='No. 1 Dock, Front Street, Hamilton, Bermuda (Brendan, 1 Dec 2026)')
+NAS = port('Nassau (Prince George Wharf)', -77.3430, 25.0795, 'Prince George Wharf, Nassau, Bahamas (the point APPROXIMATE, Claude).')
+BDA_WAY = [(-64.62, 32.48), (-64.62, 32.40), (-64.645, 32.395), (-64.72, 32.41), (-64.80, 32.40), (-64.85, 32.38), (-64.86, 32.33), (-64.83, 32.30), (-64.80, 32.29)]   # as lo_build.py (the Fort Amherst)
+NEP = [(-76.80, 25.75), (-77.10, 25.35), (-77.36, 25.095)]          # the Northeast Providence Channel into Nassau harbour (Claude)
+_r, _s = water_route([NY18, (-73.80, 40.45)], 200, 2000.0)
+_ny = [(p[0], p[1]) for p in _r]
+_pts = _ny + open_sea([_ny[-1], BDA_WAY[0]])[1:] + open_sea(BDA_WAY + [(BDA['lon'], BDA['lat'])], 0.005)[1:]
+_ib = len(_pts) - 1
+_pts += open_sea([(BDA['lon'], BDA['lat'])] + BDA_WAY[::-1], 0.005)[1:] + open_sea([BDA_WAY[0]] + NEP + [(NAS['lon'], NAS['lat'])])[1:]
+_in = len(_pts) - 1
+_pts += open_sea([(NAS['lon'], NAS['lat'])] + NEP[::-1] + [_ny[-1]])[1:] + _ny[::-1][1:]
+ev_route = chain(_pts)
+ev_st = [stn(NY18, ev_route, 0), stn(BDA, ev_route, _ib), stn(NAS, ev_route, _in), stn(NY18, ev_route, len(ev_route) - 1)]
+EVN = (' S.S. Evangeline, Eastern Steamship Lines, 8-day cruises New York - Bermuda - Nassau - New York (Official Guide, May 1948): sailings 4.00 p.m. E.D.T. June 18, 28,'
+       ' July 7, 16, 26 ...; "a day and a night in Bermuda, a day and an evening in Nassau". Port days and hours ESTIMATED (Claude, about 16 knots).')
+AST = DST                       # Bermuda: Atlantic standard time = Eastern daylight time
+EV = [dict(id='ESL-EVANGELINE-0628', num='Evangeline', name='Eastern Steamship Lines', d0=-2, svc=_dsvc(-2), dir=1, vessel='Evangeline',
+           stops=[[2, 24 * H - EST, 24 * H - EST, 0], [3, 3 * D + 12 * H - DST, 3 * D + 12 * H - DST, 0]],
+           note='S.S. Evangeline, the June 28 cruise: Nassau Saturday night July 3 (estimated) to New York Tuesday July 6 (estimated).' + EVN),
+      dict(id='ESL-EVANGELINE-0707', num='Evangeline', name='Eastern Steamship Lines', d0=2, svc=_dsvc(2), dir=0, vessel='Evangeline',
+           stops=[[0, 16 * H - DST, 16 * H - DST, 1], [1, 2 * D + 8 * H - AST, 3 * D + 12 * H - AST, 0], [2, 5 * D + 8 * H - EST, 5 * D + 8 * H - EST, 0]],
+           note='S.S. Evangeline, the July 7 cruise: New York Wednesday 4.00 p.m. E.D.T.; Bermuda Friday 9 - Saturday 10; Nassau Monday 12 (estimated).' + EVN)]
+mkline('esle', 'New York – Bermuda – Nassau cruises (Eastern Steamship Lines, Evangeline)', ev_route, ev_st, EV, ['to Bermuda and Nassau', 'to New York'],
+       'Eastern Steamship Lines, Official Guide, May 1948 (Brendan); sailing dates and New York hour as printed, the rest estimated', 'esl', 'ESL',
+       'Eastern Steamship Lines, S.S. Evangeline, New York - Bermuda - Nassau cruises, week of 5 July 1948. Times on the Pacific clock; all but the New York sailing hour estimated.')
 json.dump(CACHE, open(_CF, 'w'))
 
 keys = {L['key'] for L in LINES}
@@ -236,7 +266,7 @@ AG = {'NWSB': ('Norfolk and Washington, D.C. Steamboat Company', 'https://en.wik
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
       'MATSON': ('Matson Lines', 'https://en.wikipedia.org/wiki/Matson,_Inc.'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])

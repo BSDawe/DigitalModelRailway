@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 4 December 2026 (Version 337).
+Last updated 4 December 2026 (Version 338).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -207,7 +207,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 ## Housekeeping
 - [ ] Licence of the Wikipedia Canadian Government Railways map data (for the credits). (V143)
 - [ ] The raw GeoPackage, the CGN zips and the OSM exports belong in the private repo. Claude can push there (checked 18 Nov 2026: the earlier "read-only" note was wrong); they need sending to a session so they can be committed. (V143)
-- [ ] ESL livery colour: the placeholder is #7a2430. (V145)
+- [ ] ESL livery colour: the placeholder is #7a2430 (now also the Evangeline). (V145)
 
 ## Work for Claude
 - [ ] Duplicate-train audit (V296): same times between the same two stations on two lines. Pairs to look at (count of shared hops): skcp099a / skjcp123 68, skcp107a / b 48, skcn199a / skjcn27 36, skcn180 / skjcn71 23, onnfr002 / 003 24, skcp116f / skcp131 11, cp_143 / cp_143w 11, oncn061 / oncn082b 10, and smaller ones. Some are by design (B.C. Electric lulu / nwm, QRL, CA&E and North Shore branches sharing a trunk); check the rest.
@@ -392,6 +392,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 338 (4 Dec 2026)
+- S.S. Evangeline cruises (Eastern Steamship Lines; port days estimated).
+
 ### Done in Version 337 (4 Dec 2026)
 - Steamers built (us_boats_build.py): Norfolk & Washington (July dates Claude's reading: Washington even dates), Hudson River Day Line, Catalina (hours estimated), Matson Lurline, Isle of Pines (hours estimated). Open: port points (all Claude's); a Catalina 1948 schedule; which Day Line boat made which run; the Batabano departure hour.
 

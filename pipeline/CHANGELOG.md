@@ -4104,3 +4104,6 @@ SP system fixes from Brendan's review:
   - Matson Lines, S.S. Lurline: in from Honolulu (July 3) to San Francisco July 8, out July 9 at 5 p.m. (Brendan), to and from the edge of the map's water; 20 knots (Claude).
   - Isle of Pines Steamship Co., Batabano - Nueva Gerona; the Batabano hour and the crossing ESTIMATED. Nueva Gerona is up the Las Casas river, 3.6 km beyond the water layer (a straight last stretch).
 - Liveries: Claude's picks.
+
+## Version 338 (4 Dec 2026)
+- Eastern Steamship Lines, S.S. Evangeline (Brendan, the ESL Official Guide page): 8-day cruises New York (Pier 18, N.R.) - Bermuda - Nassau - New York, 4.00 p.m. E.D.T. sailings. In the week: the end of the June 28 cruise (Nassau to New York, Tuesday July 6) and the July 7 sailing (Bermuda Friday 9 - Saturday 10, Nassau Monday 12). Port days and hours estimated (Claude, about 16 knots); course by hand (Bermuda as the Fort Amherst's, the Northeast Providence Channel into Nassau). In us_boats_build.py; ESL colours.
