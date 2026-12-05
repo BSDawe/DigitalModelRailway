@@ -1,13 +1,26 @@
 # Official Guide, May 1948, page 886 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p886_*.png). California Daylight Saving time.
 # Southern Pacific Table 107, San Francisco - California Avenue - Los Altos - Los Gatos (March, 1948): the rail trains. Los Gatos - Santa Cruz is a bus (the line washed out about
 # 1940; Santa Cruz is served by rail via Watsonville; Brendan, 3 Dec 2026). Nos. 78, 72, 149, 155 and 135 - 167 run via San Jose with bus connections: not entered here.
+# Nos. 132, 170 and 129 are the same trains as in the Peninsula commute tables (SP public timetable Tables 164 / 165, Official Guide Table 110): their Peninsula stops
+# are entered here from those tables (sp_t110a / b) and the trains left out of the commute lines (Brendan, 4 Dec 2026: duplicated). Miles there from Table 110.
 # No. 132 x (daily except Saturday, Sunday and holidays): Mon. - Fri.; No. 170 k (Saturday only); No. 129 b (daily except Sunday and holidays): ex Sun.
 #train col=132 num=132 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 132, San Francisco - Los Altos - Los Gatos (bus on to Santa Cruz)."
 #train col=170 num=170 dir=down days="Sat" kind=passenger note="No. 170, Saturdays, San Francisco - Los Altos - Los Gatos."
 #train col=129 num=129 dir=up days="ex Sun" kind=passenger note="No. 129, Los Gatos - Los Altos - San Francisco."
 mile,station,principal,prov,tz,132,170,129
 0,"San Francisco (Third Street), Calif.",1,CA,D,lv 5.17p,lv 1.00p,ar 8.20a
-32,"California Avenue, Calif.",0,CA,D,6.03p,1.55p,7.33a
+9.3,"South San Francisco, Calif.",0,CA,D,,,f8.05a
+13.7,"Millbrae, Calif.",0,CA,D,,,7.59a
+15.2,"Broadway, Calif.",0,CA,D,,1.21p,
+16.3,"Burlingame, Calif.",1,CA,D,,1.24p,
+17.9,"San Mateo, Calif.",1,CA,D,,1.28p,f7.53a
+18.9,"Hayward Park, Calif.",0,CA,D,,,f7.51a
+23.2,"San Carlos, Calif.",0,CA,D,,,7.47a
+25.4,"Redwood City, Calif.",1,CA,D,,1.38p,7.43a
+27.8,"Atherton, Calif.",0,CA,D,,1.41p,
+28.9,"Menlo Park, Calif.",0,CA,D,,1.43p,f7.37a
+30.1,"Palo Alto, Calif.",1,CA,D,5.56p,1.48p,
+31.8,"California Avenue, Calif.",0,CA,D,ar 6.00p / lv 6.03p,ar 1.52p / lv 1.55p,7.33a
 36,"Los Altos, Calif.",0,CA,D,6.13p,2.05p,7.17a
 41,"Monta Vista, Calif.",0,CA,D,6.24p,2.16p,f7.04a
 45,"Congress Junction, Calif.",0,CA,D,6.32p,f2.24p,f6.55a

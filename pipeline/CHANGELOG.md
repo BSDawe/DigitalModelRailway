@@ -4113,3 +4113,6 @@ SP system fixes from Brendan's review:
 
 ## Version 340 (4 Dec 2026)
 - SP Table 53: Edinburg - La Blanca on the 1927 Edinburg - Rogers Lacy line (Mississippi Rails, already on file; Brendan): forced onto the track (printed 13 mi, the track about 8.5); was a dashed straight line. Open: Edinburg is drawn at two points (by mileage on the main line for the first call, the town point on the 1927 line for the second); a depot point would make it one.
+
+## Version 341 (4 Dec 2026)
+- SP Los Altos trains Nos. 132, 170 and 129 were drawn twice, once from the Peninsula commute tables and once from Table 107 (Brendan): now one train each, from Table 107 with their Peninsula stops from the commute tables (sp_t107.csv; sp_build EXCL).

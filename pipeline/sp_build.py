@@ -12,6 +12,7 @@ SKIP = {'sp_t015a', 'sp_t015b'}                     # up_build.py
 # Released 3 Dec 2026 (V320): 037, 045, 073, 074, 087, 091c (the 3-ft-gauge-built pieces, piece-end names from the extra set, De Ridder).
 # Held back for want of track (Brendan to trace or export from NTAD; TODO.md): mostly straight estimates, or an end station off the track.
 HOLD = set() | (set(os.environ.get('SP_HOLD', '').split(',')) - {''})
+EXCL = {'sp_t110a': {'132', '170'}, 'sp_t110b': {'129'}}   # the Los Altos trains, entered whole in sp_t107 (Brendan, 4 Dec 2026: duplicated)
 FORCE = {'sp_t885d': (('Monterey, Calif.', 'Pacific Grove, Calif.'),),
          'sp_t053a': (('Edinburg, Tex.', 'La Blanca, Tex.'),)}   # printed 13 mi; the 1927 Edinburg - Rogers Lacy line (Mississippi Rails, on file) is about 8.5 (Brendan, 4 Dec 2026)     # printed whole miles 123 / 124; the track between Brendan's points is 2.3 mi
 LABEL = {'sp_tic01': 'Inter-California', 'spm': 'Southern Pacific of Mexico', 'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
@@ -26,7 +27,7 @@ def spec(stem):
     short = ('NWP' if stem.startswith('nwp') else 'SP de M' if stem.startswith('spm') else 'SP') + (' Table ' + m.group(1) if m and not stem.startswith('nwp') else '')
     label = LABEL.get(stem[:8]) or LABEL.get(stem[:3]) or ('Texas & New Orleans' if TNO.match(stem) else None)
     return dict(key='spsys' + stem.replace('sp_t', '').replace('_', ''), rail='spsys', graph='sk:spsys', legs=[dict(csv=fn)], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short,
-                label=label, long=f'{sh(a)} – {sh(b)}', src=f"{short} (Official Guide, May 1948{', page ' + pg.group(1) if pg else ''})", cols=None, shift=-3600, tzrows=True,
+                label=label, long=f'{sh(a)} – {sh(b)}', src=f"{short} (Official Guide, May 1948{', page ' + pg.group(1) if pg else ''})", cols=[t['col'] for t in tab['trains'] if t['col'] not in EXCL[stem]] if stem in EXCL else None, shift=-3600, tzrows=True,
                 tznote=TZ, names={t['col']: t['name'] for t in tab['trains'] if t.get('name')}, notes={}, via=(), noplace=(), force=FORCE.get(stem, ()), drop=None, ends=True, realends=True)
 STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_sp', '*.csv')))
 SPECS = [spec(s) for s in STEMS if s not in SKIP and s not in HOLD]
