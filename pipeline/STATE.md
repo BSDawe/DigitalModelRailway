@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 341). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 342). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -372,6 +372,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 342: SP No. 255 Santa Clara misread removed.
 - 341: SP Nos. 132, 170, 129 no longer doubled (commute tables and Table 107).
 - 340: SP Edinburg - La Blanca on track (the 1927 line).
 - 339: Matson pier at Pier 30/32 (Brendan).
@@ -405,7 +406,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 311: Oakland trains off Alameda; held SP lines released (Tables 53, 64, 68, 69, 91, Douglas line, 357 / 358); Golden State through; Table 69 re-read.
 - 310: SP fixes: stations off spurs (tools/sp_spur_fix.py), Bayshore Cutoff, Salton Sea reroute, San Jose, Monterey, Los Gatos lines; named stations by name at close zoom.
 - 309: New Orleans approach in IC colours; Fort Worth Union Station with the Santa Fe approach in a new Santa Fe blue.
-- 308: the Southern Pacific system beyond the Overland Route: 58 lines (Sunset, Golden State, Coast, San Joaquin, Shasta Routes, T&NO, NWP, SD&AE; sp_build.py).
 
 ## After each version
 

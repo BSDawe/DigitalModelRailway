@@ -4116,3 +4116,6 @@ SP system fixes from Brendan's review:
 
 ## Version 341 (4 Dec 2026)
 - SP Los Altos trains Nos. 132, 170 and 129 were drawn twice, once from the Peninsula commute tables and once from Table 107 (Brendan): now one train each, from Table 107 with their Peninsula stops from the commute tables (sp_t107.csv; sp_build EXCL).
+
+## Version 342 (5 Dec 2026)
+- SP Table 104: No. 255 has no Santa Clara stop; the 5.20 p.m. there is No. 149's ("Via Redwood City" column), misread into No. 255.
