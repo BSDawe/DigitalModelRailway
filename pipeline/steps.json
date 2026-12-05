@@ -820,6 +820,10 @@
       ]
     },
     {
+      "name": "us_boats_build",
+      "script": "us_boats_build.py"
+    },
+    {
       "name": "shortlines_build",
       "script": "shortlines_build.py",
       "inputs": [

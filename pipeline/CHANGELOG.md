@@ -4095,3 +4095,12 @@ SP system fixes from Brendan's review:
 
 ## Version 336 (4 Dec 2026)
 - PE Venice Short Line: Culver City and Palms added, as printed (Brendan). Culver City at the KMZ's Culver City Depot (filed under the Redondo Beach - Del Rey Line, but on the Venice Short Line track: V290 looked for a town point and missed it). Palms: the KMZ's Palms point is the Air Line station, 1.1 km north; the stop is at the nearest point of the Venice Short Line's track, in the part of Palms it passes through (Claude, approximate; a point from Brendan would replace it).
+
+## Version 337 (4 Dec 2026)
+- New step us_boats_build.py: five steamer services from the Official Guide, May 1948 (Brendan's images), on the basemap water (lanes by sea.py, cache usb_legs.json). Ports are Claude's approximate points.
+  - Norfolk and Washington, D.C. Steamboat Co., steamer District of Columbia, Washington - Alexandria - Old Point Comfort - Norfolk on alternate days. July dates are Claude's reading: Washington on even dates (as June, by continuity), Norfolk on odd dates.
+  - Hudson River Day Line, New York (42nd and 125th St. piers) - Albany and - Poughkeepsie, the Sunday Indian Point and Newburgh trips; daylight time printed. Boats unnamed (which of the four makes which run is not printed).
+  - Catalina Island Steamship Line, Wilmington - Avalon, daily; hours ESTIMATED (none printed): Wilmington 10.00 a.m., Avalon 4.00 p.m. daylight time.
+  - Matson Lines, S.S. Lurline: in from Honolulu (July 3) to San Francisco July 8, out July 9 at 5 p.m. (Brendan), to and from the edge of the map's water; 20 knots (Claude).
+  - Isle of Pines Steamship Co., Batabano - Nueva Gerona; the Batabano hour and the crossing ESTIMATED. Nueva Gerona is up the Las Casas river, 3.6 km beyond the water layer (a straight last stretch).
+- Liveries: Claude's picks.
