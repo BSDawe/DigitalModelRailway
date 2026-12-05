@@ -18,6 +18,10 @@ Last updated 4 December 2026 (Version 343).
   December 1942 through the tunnel to Solano Ave. & The Alameda. The SP Berkeley Branch piece in traces/sp/sp_system.geojson (Shellmound - Berryman's, Vine St.) likely gives
   Dwight - Vine; still needed: Vine - the tunnel - Solano & The Alameda, and the Dutton Avenue piece. The H (Sacramento St.) ended July 1941: not in 1948 (the 1927 trace's Lines 12 / 14 unused).
   Out of scope: Key streetcars, the Shipyard Railway (wartime).
+  Traces received 5 Dec 2026 (private repo traces/key/): Wikipedia "Key System commuter trains, 1927" and "East Bay Electric Lines, 1927" (SP). Rule (Brendan, 5 Dec 2026): Key
+  track preferred; SP track only where noted or where the timetable requires it. From the SP file: the F north of Dwight Way (SP Line 12: Shattuck, the Northbrae Tunnel, Solano Ave. to
+  The Alameda) and the A's Dutton Avenue piece to Havenscourt (part of SP Line 2). Still missing: the Bay Bridge and the Transbay Terminal loop; the A from 1st Ave. (end of Key Line 3)
+  along East 14th St. to where it meets the SP line (the junction point to confirm); the C beyond 41st & Piedmont to Oakland Ave.
 - [ ] SP public timetable, 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf; Brendan, 3 Dec 2026): it includes the schedules of a number of small Mexican railways: for a future build.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
