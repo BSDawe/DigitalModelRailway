@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 336). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 4 December 2026 (Version 337). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -108,6 +108,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `pe_build` | pe* (Pacific Electric, 15 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson, pe_oak_knoll_brendan.geojson |
 | `sf_ferry_build` | spf_w, spf_e (SP ferry San Francisco - Oakland Pier) | sp_build (Oakland Pier) | sf_ferry_build.py (sailings in the script, from the train tables' notes) |
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
+| `us_boats_build` | nwsb, hrdl, cisl, matson, iop (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
 | `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern) | – | shortlines_build.py, timetables_shortlines/, traces/shortlines/ |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
@@ -377,6 +378,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 334: Tidewater Southern Escalon at mile 19.8 as printed.
 - 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
 - 336: PE Venice Short Line stops at Culver City and Palms.
+- 337: Norfolk & Washington steamer, Hudson River Day Line, Catalina steamer, Matson Lurline, Isle of Pines steamer (us_boats_build.py).
 - 330: Inter-California Railway (all stations, mixed trains); the Condon, Kinzua & Southern.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
@@ -404,7 +406,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 306: Sacramento and Oakland stations and track (Brendan's points and traces); Oakland Pier with Oakland's stations.
 - 305: the Western Pacific, Oakland Pier - Salt Lake City and the Loyalton Branch (WP orange; paired track as the SP's, the other way round).
 - 304: SP / WP through Elko and Carlin on the 1948 lines (Brendan's traces; WP Elko original line); Reno gap drawn as track.
-- 303: SP directional running: paired track Weso - Alazon (eastbound on the WP, orange), Donner (eastbound 1925 line, westbound Summit Tunnel No. 1); NTAD Roseville - Lucin; Lucin trestle.
 
 ## After each version
 
