@@ -300,13 +300,11 @@
 "KEY_32ND_ST": [
 -122.284668229539,
 37.82391428831836
-]
-},
-"dropped": {
+],
 "KEY_A_POPLAR_ST": [
--122.2847742773393,
-37.8227143352714
+-122.28919722222221,
+37.808991666666664
 ]
 },
-"dropped_why": "KEY_A_POPLAR_ST: pin next to 32nd St., out of the printed order (12th & Poplar, between 16th St. and Adeline St.); spaced by minutes instead (Claude, 5 Dec 2026)"
+"note": "KEY_A_POPLAR_ST: 12th & Poplar, Brendan 5 Dec 2026 (37 48 32.37 N, 122 17 21.11 W; his guess, within 100 m)"
 }

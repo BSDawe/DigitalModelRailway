@@ -4130,3 +4130,6 @@ SP system fixes from Brendan's review:
 
 ## Version 345 (5 Dec 2026)
 - Key System stops at Brendan's hand-placed points (his key_system_Revised.kmz; traces/key/key_brendan_points.json); the stops he did not move (1st Ave., Auditorium, Oak St., Berryman & Henry) re-spaced by the timetable's minutes between his points. Poplar St.: his pin sat beside 32nd St., out of the printed order (12th & Poplar, between 16th St. and Adeline St.), so it is spaced by minutes instead (to check). His reroutes (B to Underhill, E to Claremont, two short pieces on the E and the F) in traces/key/key_reroutes_brendan.geojson. A and B share one 32nd St. station. Key track densified to 20 m so stops sit on the pins.
+
+## Version 346 (5 Dec 2026)
+- Key A Poplar St. (12th & Poplar) at Brendan's point, 37 48 32.37 N, 122 17 21.11 W (his guess, within 100 m).
