@@ -8,7 +8,9 @@
 #   "Matanzas Central Ry."). At Havana - with lines diverging. Regular daily freight service between all points.
 # COJIMAR BRANCH: Casa Blanca 0 - Cojimar 7 km: No. 400 lve. Casa Blanca *6.10 a.m., arr. Cojimar 6.25 a.m., "and every hour until" No. 434 *11.10 p.m. - 11.25 p.m.;
 #   return (Cojimar 0 - Casa Blanca 5 mi) No. 401 lve. Cojimar *6.30 a.m., arr. Casa Blanca 6.45 a.m., and every hour until No. 435 *11.30 p.m. - 11.45 p.m.
-# UNSURE: Matanzas 2 printed *9.15 (a star on an arrival); the Bainoa row ("– –" in one left and one right column); "Jibacao" (main block) and "Jibacoa" (branch) as printed.
+# UNSURE: Matanzas 2 printed *9.15 (a star on an arrival); "Jibacao" (main block) and "Jibacoa" (branch) as printed.
+# Bainoa (read again 6 Dec 2026): "– –" = the Wednesday-only Central San Antonio trains (2 down; the second Pas. column up) pass without stopping. Nos. 8, 6, 4 / 1, 3, 7 turn at
+#   Caraballo; Bainoa's only timed train is No. 5 (*3.23 p.m. up); its down partner is the additional Hershey - Bainoa *2.50 p.m. (departure only; arrival to estimate, about 33 min).
 block,km,mi,station,8,6,511,509,4,2,507,1,Pas1,3,Pas2,5,7,518
 main,0,0,"Casa Blanca (Havana)",*5.30p,*2.55p,,,*9.30a,*6.55a,,9.15a,,11.50a,,5.15p,7.50p,
 main,25,15,Guanabo,6.07p,3.32p,,,10.07a,7.32a,,8.35a,,11.10a,,4.35p,7.10p,
