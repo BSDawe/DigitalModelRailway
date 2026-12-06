@@ -67,7 +67,9 @@ def finder(box, hand={}):
 # track
 _F = [f for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export.geojson')))['features']
       if f['properties'].get('railway') in ('rail', 'abandoned')]
+_B = json.load(open(os.path.join(HERE, 'traces', 'cuba', 'brendan_links.geojson')))['features']   # Brendan's traces (public): Cojimar branch, gap pieces
 def _feed(add):
+    for f in _B: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
     for f in _F: add(ab_lines._xy(f['geometry']['coordinates']), (1.0 if f['properties'].get('railway') == 'rail' else 1.05) * (1.3 if f['properties'].get('service') in ('yard', 'siding', 'crossover', 'alley') else 1.0), 'b', None)
 ab_lines.EXT_GRAPH['sk:cuba'] = lambda: ab_lines.make_graph(_feed, tie_end=60, tie_loose=30, tie_each=False)
 _G0 = ab_lines.EXT_GID.get
@@ -92,10 +94,10 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
               force=[('Havana (Central Station), Cuba', 'Guines, Cuba')]),          # "Via Guines Line"
          spec('urhm', 'URH', 'urh_t002m', (-81.4, -80.3, 22.0, 22.8), 'URH', 'Navajas – Aguada – Cienfuegos', ['to Cienfuegos', 'to Navajas'],
               force=[('Guareiras, Cuba', 'Aguada, Cuba'), ('Carreno, Cuba', 'Rodas, Cuba'), ('Rodas, Cuba', 'Palmira, Cuba'), ('Palmira, Cuba', 'Cienfuegos, Cuba')]),
-         spec('urhj', 'URH', 'urh_t002j', (-81.4, -81.0, 22.45, 22.8), 'URH', 'Navajas – Jaguey', ['to Jaguey', 'to Navajas'], force=[('Navajas, Cuba', 'Jaguey, Cuba')]),
+         spec('urhj', 'URH', 'urh_t002j', (-81.4, -81.0, 22.45, 22.8), 'URH', 'Navajas – Jaguey', ['to Jaguey', 'to Navajas'], hand={'Jaguey, Cuba': (-81.1385, 22.533)}),   # Jaguey Grande: the OSM track there (Claude, approximate; no station mapped). Torriente - Jaguey Grande (11.7 km) wanted: dashed meanwhile
          spec('urhk', 'URH', 'urh_t002k', (-81.3, -80.8, 22.6, 23.1), 'URH', 'Cardenas – Guareiras', ['to Guareiras', 'to Cardenas'], force=[('Cardenas, Cuba', 'Guareiras, Cuba')]),
          spec('urhe', 'URH', 'urh_t004', (-80.5, -79.4, 22.1, 22.9), 'URH', 'Cienfuegos – Santo Domingo – Sagua – Caibarien', ['to Caibarien', 'to Cienfuegos'],
-              cols=['25', '115', '3', '23', '27', '26', '116', '4', '28'], drop=['Placetas, Cuba']),   # Santo Domingo - Sagua: no OSM track (dashed); forcing it found a 45 mi detour     # 29 / 30 are in urhcs
+              cols=['25', '115', '3', '23', '27', '26', '116', '4', '28'], drop=['Placetas, Cuba']),   # Santo Domingo - Sagua: Brendan's pieces reach Sagua, but 4.2 km at the Santo Domingo end is still missing (dashed); forcing finds a 45 mi detour     # 29 / 30 are in urhcs
          spec('urhp', 'URH', 'urh_t004p', (-79.8, -79.4, 22.2, 22.5), 'URH', 'Camajuani – Placetas', ['to Placetas', 'to Camajuani'], force=[('Camajuani, Cuba', 'Placetas, Cuba')]),
          spec('urhb', 'URH', 'urh_t006b', (-82.5, -82.2, 22.6, 23.2), 'URH', 'Havana – Batabano', ['to Batabano', 'to Havana'], force=[('Havana (Central Station), Cuba', 'Batabano, Cuba')]),
          spec('urha', 'URH', 'urh_t006a', (-82.7, -82.3, 22.7, 23.2), 'URH', 'Havana – Alquizar (gas cars)', ['to Alquizar', 'to Havana']),   # "Via Guines Line": not by San Felipe
@@ -109,7 +111,8 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
               hand={'Jaruco, Cuba': (-82.0065413, 23.0420528)}),   # the Hershey station (OSM), north of the diamond with the URH; no connection used (Brendan, 6 Dec 2026)
          spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa', 'to Hershey'], cols=['d8', 'd6', 'd4', 'x1', 'u1', 'u3', 'u5', 'u7'], a='Hershey, Cuba', b='Bainoa, Cuba'),   # Central San Antonio (Wednesdays) not located
          spec('hcrs', 'HCR', 'hcr_t004', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Jibacoa – Sta. Cruz del Norte', ['to Sta. Cruz del Norte', 'to Jibacoa']),
-         spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca']),
+         spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca'],
+              hand={'Cojimar, Cuba': (-82.29787163152567, 23.16772638376112)}, force=[('Casa Blanca (Havana), Cuba', 'Cojimar, Cuba')]),   # the end of Brendan's Cojimar trace
          spec('gtr', 'GTR', 'gtr_t001', (-75.3, -75.0, 19.85, 20.2), 'Guantanamo RR', 'Guantanamo – Caimanera', ['to Caimanera', 'to Guantanamo']),
          spec('gwb', 'GW', 'gw_t002', (-75.25, -75.0, 19.9, 20.2), 'G&W', 'Guantanamo – Boqueron', ['to Boqueron', 'to Guantanamo'])]
 if __name__ == '__main__':

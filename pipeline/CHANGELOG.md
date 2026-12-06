@@ -4185,3 +4185,7 @@ SP system fixes from Brendan's review:
 
 ## Version 355 (6 Dec 2026)
 - Hershey Jaruco trains end at the Hershey's own Jaruco station (OSM station, north of the diamond with the United Railways; Brendan: no wye there, the connecting track probably not used), not at the URH station over the connecting track. Hershey - Jaruco now 8.4 mi traced, 7.5 printed.
+
+## Version 356 (6 Dec 2026)
+- Brendan's Cuban gap traces (traces/cuba/brendan_links.geojson, public; fed into the Cuban track graph): the Cojimar branch (Hershey Casa Blanca - Cojimar now on track, 4.1 mi traced; Cojimar at the trace end; the table's 7 km had been entered as miles, fixed), a Navajas - Jaguey piece and two Santo Domingo - Sagua pieces.
+- Still dashed, one piece missing each: Torriente - Jaguey Grande (about 11.7 km; the export's old line runs Navajas - Torriente) and the Santo Domingo end of the Sagua line (about 4.2 km, between 22.672 N 80.196 W and Brendan's piece at 22.706 N 80.1755 W). Jaguey now at the OSM track at Jaguey Grande (Claude, approximate; no station mapped), not the town point 6.6 km off the track.

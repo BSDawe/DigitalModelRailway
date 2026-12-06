@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 355). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 356). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -375,6 +375,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 356: Brendan's Cuban gap traces: Cojimar branch on track.
 - 355: Hershey Jaruco trains at the Hershey station north of the diamond.
 - 354: United Railways of Havana: Southern Line to Cardenas, Cienfuegos and Jaguey; Eastern Division; Batabano and Alquizar services.
 - 353: Hershey trains drawn as interurban cars.
