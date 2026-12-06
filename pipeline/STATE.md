@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 5 December 2026 (Version 344). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 5 December 2026 (Version 345). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -373,6 +373,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 345: Key System stops at Brendan's points, his reroutes, one 32nd St.
 - 344: Key System transbay trains A, B, C, E, F (WRM timetables; key_build.py).
 - 343: SP Nos. 71 / 72 the Coast Mail.
 - 342: SP No. 255 Santa Clara misread removed.
@@ -406,7 +407,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 314: SP Table 110, the Peninsula commute (26 trains each way).
 - 313: the Southern Pacific of Mexico (MexList track); Oakland - Newark by the Fruitvale cutoff and the bay-shore line.
 - 312: the Sun-Tan Special (San Francisco - Santa Cruz Beach, Sundays and Mondays); Watsonville Jct. off a spur.
-- 311: Oakland trains off Alameda; held SP lines released (Tables 53, 64, 68, 69, 91, Douglas line, 357 / 358); Golden State through; Table 69 re-read.
 
 ## After each version
 

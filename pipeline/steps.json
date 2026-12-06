@@ -864,7 +864,9 @@
         "timetables_key/key_e_in.csv",
         "timetables_key/key_e_out.csv",
         "timetables_key/key_f_in.csv",
-        "timetables_key/key_f_out.csv"
+        "timetables_key/key_f_out.csv",
+        "traces/key/key_brendan_points.json",
+        "traces/key/key_reroutes_brendan.geojson"
       ]
     },
     {

@@ -11,6 +11,8 @@ Run: python3 timetables_key/key_gen.py (writes timetables_key/key_<route>_<in|ou
 import json, math, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
 import ab_lines, key_lines
+from shapely.geometry import LineString, Point
+PINS = json.load(open(os.path.join(HERE, 'traces', 'key', 'key_brendan_points.json')))['points']   # Brendan's hand-placed stops (5 Dec 2026)
 from key_lines import LOOP, TERMINAL
 SF, YB, AB, F40 = 'San Francisco (Transbay Terminal)', 'Yerba Buena Island', 'Army Base', '40th & San Pablo'
 WK, SAT, SUN = '1111100', '0000010', '0000001'
@@ -179,6 +181,7 @@ def build_route(r):
     for way in ('in', 'out'):
         gk = 'sk:key_' + way
         pts = [(n, ll) for n, _, ll in COMMON] + [w if isinstance(w[0], str) else (None, w) for w in wps]
+        pts = [(n, tuple(PINS[key_lines.gid(r, n)]) if n and n != SF and key_lines.gid(r, n) in PINS and n == pts[-1][0] else ll) for n, ll in pts]   # a moved terminus ends the route
         nodes = []
         for n, ll in pts:
             nd, off = ab_lines.snap(gk, ab_lines._xy([ll])[0], 400)
@@ -192,7 +195,15 @@ def build_route(r):
         cum = [0.0]
         for u, v in zip(line, line[1:]): cum.append(cum[-1] + math.dist(u, v))
         mins = {s[0]: s[1] for s in stops}
-        A = sorted(((mins[n], cum[i]) for n, i in anc.items()), key=lambda x: x[0])
+        # fixed points: the terminal, the far end, and every stop Brendan placed by hand (projected onto the route); the rest spaced by minutes between them
+        LS = LineString(line); fixed = {SF: 0.0, stops[-1][0]: cum[-1]}
+        for st in stops:
+            g = key_lines.gid(r, st[0])
+            if g in PINS and st[0] != SF: fixed[st[0]] = LS.project(Point(ab_lines._xy([PINS[g]])[0]))
+        A = sorted(((mins[n], d) for n, d in fixed.items()), key=lambda x: x[0])
+        for (m0, d0), (m1, d1) in zip(A, A[1:]):
+            if d1 < d0: print('  !! order', r, way, m0, m1, round(d0), round(d1))
+        if os.environ.get('KEY_ANC') == r + way: print(sorted(fixed.items(), key=lambda x: x[1]))
         def dist_at(m):
             for (m0, d0), (m1, d1) in zip(A, A[1:]):
                 if m0 <= m <= m1: return d0 + (d1 - d0) * (m - m0) / (m1 - m0) if m1 > m0 else d0
@@ -206,7 +217,8 @@ def build_route(r):
         mine = [s for s in stops if len(s) < 3 or s[2] in (way, 'flag')]
         info = []
         for s in mine:
-            d = dist_at(s[1]); lon, lat = ab_lines.inv(*xy_at(d))
+            d = dist_at(s[1]); g = key_lines.gid(r, s[0])
+            lon, lat = PINS[g] if g in PINS else ab_lines.inv(*xy_at(d))
             info.append((s[0], s[1], d, len(s) > 2 and s[2] == 'flag'))
             places.setdefault(s[0], [round(lon, 6), round(lat, 6)])
         outp[way] = info

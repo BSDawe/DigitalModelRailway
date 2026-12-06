@@ -24,8 +24,15 @@ def _proj(p, a, b):
     dx, dy = b[0] - a[0], b[1] - a[1]; t = max(0.0, min(1.0, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy)))
     return (a[0] + t * dx, a[1] + t * dy)
 JOIN = _proj(LOOP[85], LOOP[39], LOOP[40])               # where the loop comes back onto the approach
+def _dense(xy, step=20.0):
+    out = [xy[0]]
+    for a, b in zip(xy, xy[1:]):
+        n = max(1, int(((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5 // step))
+        out += [(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n) for i in range(1, n + 1)]
+    return out
 def _graph(way):
-    def feed(add):
+    def feed(add0):
+        add = lambda xy, w, src, own: add0(_dense(xy), w, src, own)   # points every 20 m, so stops sit where Brendan put them
         if way == 'in': add(ab_lines._xy(LOOP[:53] + [TERMINAL]), 1.0, 'b', None)            # the approach, into the terminal from the south side
         else:
             add(ab_lines._xy(LOOP[:40] + [JOIN]), 1.0, 'b', None)
@@ -33,9 +40,10 @@ def _graph(way):
         for f in _tr('key_1927_wikipedia.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.3 if f['properties']['name'].startswith('SP') else 1.0, 'b', None)
         for fn in ('key_a_connector_brendan.geojson', 'key_c_extension_brendan.geojson'):
             for f in _tr(fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        for f in _tr('key_reroutes_brendan.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 0.8, 'b', None)   # his reroutes (5 Dec 2026), preferred
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=12, tie_each=True)
 for w in ('in', 'out'): ab_lines.EXT_GRAPH['sk:key_' + w] = _graph(w)
-SHARED = {'San Francisco (Transbay Terminal)': 'KEY_TRANSBAY_TERMINAL', 'Yerba Buena Island': 'KEY_YERBA_BUENA', 'Army Base': 'KEY_ARMY_BASE',
+SHARED = {'32nd St.': 'KEY_32ND_ST', 'San Francisco (Transbay Terminal)': 'KEY_TRANSBAY_TERMINAL', 'Yerba Buena Island': 'KEY_YERBA_BUENA', 'Army Base': 'KEY_ARMY_BASE',
           '40th & San Pablo': 'KEY_40TH_SAN_PABLO'}
 _PL = os.path.join(HERE, 'timetables_key', 'key_places.json')
 PLACES = json.load(open(_PL)) if os.path.exists(_PL) else {}
