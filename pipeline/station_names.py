@@ -94,7 +94,7 @@ BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
               'Dominion Atlantic': 'DAR', 'Saratoga & Encampment Valley': 'SE&V', 'Laramie, North Park & Western': 'LNP&W', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
 ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P', 'panrr': 'Panama RR',   # Brendan, 30 Nov 2026 (was Milwaukee)
-            'up': 'UP', 'sp': 'SP', 'wp': 'WP', 'cks': 'CK&S', 'qrr': 'Quincy RR', 'co': 'C&O', 'tcgb': 'TC&GB', 'mne': 'M&NE', 'mo': 'M&O', 'ssr': 'Stewartstown RR', 'tsr': 'Tidewater Southern', 'vs': 'V&S', 'yw': 'Yreka Western', 'vt': 'V&T', 'cwr': 'California Western', 'atsf': 'Santa Fe', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
+            'up': 'UP', 'sp': 'SP', 'wp': 'WP', 'cks': 'CK&S', 'qrr': 'Quincy RR', 'urh': 'URH', 'gw': 'G&W', 'co': 'C&O', 'tcgb': 'TC&GB', 'mne': 'M&NE', 'mo': 'M&O', 'ssr': 'Stewartstown RR', 'tsr': 'Tidewater Southern', 'vs': 'V&S', 'yw': 'Yreka Western', 'vt': 'V&T', 'cwr': 'California Western', 'atsf': 'Santa Fe', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
@@ -108,7 +108,7 @@ OWNER_NAME = {'KEY': 'Key System', 'WP': 'Western Pacific', 'CRI&P': 'Rock Islan
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',
               'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}
-TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|Alaska|D\.\s?C|N\.\s?Dak|S\.\s?Dak|Iowa|Mo|Utah|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|Tex|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D)\.?$')
+TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|Alaska|D\.\s?C|N\.\s?Dak|S\.\s?Dak|Iowa|Mo|Utah|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|Tex|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D|Cuba)\.?$')
 STREET = re.compile(r'\b(St\.|Street|Avenue|Ave\.|Road|Rd\.)$')
 import os as _os
 _KB = {}

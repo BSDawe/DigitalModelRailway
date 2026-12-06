@@ -1,0 +1,22 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: EASTERN DIVISION, Sagua - Cifuentes - Esperanza - Santa Clara, and CARRENO AND CIENFUEGOS (two small tables
+# on the page, both dated March, 1948). TRANSCRIBED, NOT BUILT. Cuban (Eastern Standard) time. Signs: * daily (every train starts with *).
+# Carreno and Cienfuegos: 21 and 22 repeat the Southern Line's Nos. 21 / 22 (urh_t002c prints 21 Carreno 6.43 - Rodas 7.31 - Palmira 8.28 - Cienfuegos 8.48 p.m.; here 6.44 /
+# 7.35 / Cienfuegos 8.48, 46 mi): two printings of one train, or the train by another route? 113 / 114 are their own trains.
+#train col=393 num=393 dir=down days="daily" kind=passenger note="United Railways of Havana No. 393, Sagua 4.30 p.m. - Santa Clara 6.22 p.m. (Official Guide, May 1948)."
+#train col=391 num=391 dir=down days="daily" kind=passenger note="United Railways of Havana No. 391, Sagua 1.00 p.m. - Santa Clara 2.40 p.m. (Official Guide, May 1948)."
+#train col=389 num=389 dir=down days="daily" kind=passenger note="United Railways of Havana No. 389, Sagua 7.25 a.m. - Santa Clara 9.15 a.m. (Official Guide, May 1948)."
+#train col=390 num=390 dir=up days="daily" kind=passenger note="United Railways of Havana No. 390, Santa Clara 7.20 a.m. - Sagua 9.00 a.m. (Official Guide, May 1948)."
+#train col=392 num=392 dir=up days="daily" kind=passenger note="United Railways of Havana No. 392, Santa Clara 10.07 a.m. - Sagua 11.47 a.m. (Official Guide, May 1948)."
+#train col=394 num=394 dir=up days="daily" kind=passenger note="United Railways of Havana No. 394, Santa Clara 4.20 p.m. - Sagua 5.59 p.m. (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21, Carreno 6.44 p.m. - Cienfuegos 8.48 p.m. (Official Guide, May 1948)."
+#train col=113 num=113 dir=down days="daily" kind=passenger note="United Railways of Havana No. 113, Carreno 7.05 a.m. - Cienfuegos 9.15 a.m. (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22, Cienfuegos 6.15 a.m. - Carreno 8.13 a.m. (Official Guide, May 1948)."
+#train col=114 num=114 dir=up days="daily" kind=passenger note="United Railways of Havana No. 114, Cienfuegos 4.00 p.m. - Carreno 5.58 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,393,391,389,390,392,394,21,113,22,114
+0,"Sagua, Cuba",1,CU,E,lv 4.30p,lv 1.00p,lv 7.25a,ar 9.00a,ar 11.47a,ar 5.59p,,,,
+12,"Cifuentes, Cuba",1,CU,E,5.06p,1.32p,8.02a,8.32a,11.19a,5.31p,,,,
+31,"Esperanza, Cuba",1,CU,E,6.03p,2.23p,8.56a,7.42a,10.32a,4.41p,,,,
+37,"Santa Clara, Cuba",1,CU,E,ar 6.22p,ar 2.40p,ar 9.15a,lv 7.20a,lv 10.07a,lv 4.20p,,,,
+0,"Carreno, Cuba",1,CU,E,,,,,,,lv 6.44p,lv 7.05a,ar 8.13a,ar 5.58p
+19,"Rodas, Cuba",1,CU,E,,,,,,,7.35p,7.57a,7.27a,5.12p
+46,"Cienfuegos, Cuba",1,CU,E,,,,,,,ar 8.48p,ar 9.15a,lv 6.15a,lv 4.00p

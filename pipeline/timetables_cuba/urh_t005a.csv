@@ -1,0 +1,17 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: EASTERN DIVISION, second block (Cienfuegos - Camarones - Cruces - Esperanza - Santa Clara, with
+# Cumanayagua and Matagua), as printed. TRANSCRIBED, NOT BUILT. Cuban (Eastern Standard) time. Signs: * daily; triangle: via Santo Domingo (23 and 24: no times printed
+# between Cruces and Esperanza; their Esperanza / Santa Clara times are Northern Line Nos. 3 / 4's). Rows: Cienfuegos 0; arr. Camarones lve. 16; ar. Cumanayagua lv. 32 (branch,
+# own block); lve. Cruces lve. 19; arr. Ranchuelo lve. 29; arr. Matagua lve. 52 (branch, own block); lve. Esperanza lve. 33; Santa Clara 42.
+# Branch connections (not in the columns' run): 29 arr. Cumanayagua 11.45 a.m., arr. Matagua 12.21 p.m.; 30 lve. Cumanayagua *1.50 p.m., lve. Matagua *1.55 p.m.
+# UNSURE: the miles (Cruces 19 after Camarones 16 and Cumanayagua 32; Esperanza 33 after Matagua 52) are as printed: the branches have their own mileage.
+#train col=23 num=23 dir=down days="daily" kind=passenger links="with 3 Santo Domingo - Santa Clara?" note="United Railways of Havana No. 23, Cienfuegos 11.45 a.m. - Santa Clara 2.58 p.m. via Santo Domingo (Official Guide, May 1948)."
+#train col=29 num=29 dir=down days="daily" kind=passenger note="United Railways of Havana No. 29, Cienfuegos 8.28 a.m. - Santa Clara 10.26 a.m. (Official Guide, May 1948)."
+#train col=24 num=24 dir=up days="daily" kind=passenger links="with 4 Santa Clara - Santo Domingo?" note="United Railways of Havana No. 24, Santa Clara 12.40 p.m. - Cienfuegos 3.53 p.m. via Santo Domingo (Official Guide, May 1948)."
+#train col=30 num=30 dir=up days="daily" kind=passenger note="United Railways of Havana No. 30, Santa Clara 3.45 p.m. - Cienfuegos 5.45 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,23,29,24,30
+0,"Cienfuegos, Cuba",1,CU,E,lv 11.45a,lv 8.28a,ar 3.53p,ar 5.45p
+16,"Camarones, Cuba",1,CU,E,12.23p,9.07a,3.12p,5.03p
+19,"Cruces, Cuba",1,CU,E,12.37p,9.16a,3.04p,4.55p
+29,"Ranchuelo, Cuba",1,CU,E,,9.44a,,4.24p
+33,"Esperanza, Cuba",1,CU,E,2.43p,10.06a,12.57p,4.05p
+42,"Santa Clara, Cuba",1,CU,E,ar 2.58p,ar 10.26a,lv 12.40p,lv 3.45p

@@ -1,0 +1,15 @@
+# Guantanamo & Western Railroad, Official Guide, May 1948, page 78: GUANTANAMO - BOQUERON (March, 1948). TRANSCRIBED, NOT BUILT. Kilometres. Signs: * daily; f stops on signal
+# ("f -": flag stop, no time). Boqueron (U.S. Naval Sta.).
+#train col=19 num=19 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 19, Guantanamo 4.30 p.m. - Boqueron 5.20 p.m., daily (Official Guide, May 1948)."
+#train col=17 num=17 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 17, Guantanamo 10.50 a.m. - Boqueron 11.40 a.m., daily (Official Guide, May 1948)."
+#train col=15 num=15 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 15, Guantanamo 5.40 a.m. - Boqueron 6.30 a.m., daily (Official Guide, May 1948)."
+#train col=16 num=16 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 16, Boqueron 7.00 a.m. - Guantanamo 7.50 a.m., daily (Official Guide, May 1948)."
+#train col=18 num=18 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 18, Boqueron 12.15 p.m. - Guantanamo 1.05 p.m., daily (Official Guide, May 1948)."
+#train col=20 num=20 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 20, Boqueron 5.40 p.m. - Guantanamo 6.30 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,19,17,15,16,18,20
+0,"Guantanamo, Cuba",1,CU,E,lv 4.30p,lv 10.50a,lv 5.40a,ar 7.50a,ar 1.05p,ar 6.30p
+8,"Cecilia, Cuba",0,CU,E,f,f,f,f,f,f
+9,"Arroyo Hondo, Cuba",0,CU,E,f,f,f,f,f,f
+15,"El Maquey, Cuba",0,CU,E,f,f,f,f,f,f
+21,"Glorieta, Cuba",0,CU,E,f,f,f,f,f,f
+31,"Boqueron (U.S. Naval Sta.), Cuba",1,CU,E,ar 5.20p,ar 11.40a,ar 6.30a,lv 7.00a,lv 12.15p,lv 5.40p

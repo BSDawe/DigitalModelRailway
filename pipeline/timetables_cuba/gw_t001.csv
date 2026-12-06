@@ -1,0 +1,32 @@
+# Guantanamo & Western Railroad (Boqueron, Cuba), Official Guide, May 1948, page 78: San Luis - Guantanamo (March, 1948). TRANSCRIBED, NOT BUILT.
+# Kilometres from Guantanamo ("Kilos"). Signs: trains marked * run daily; f stops on signal. Standard (Cuban = Eastern Standard) time, see page 76.
+# Express and baggage service operated by Wells Fargo & Company of Cuba. Jurisdiccion and Almeida both printed 42 km.
+# Connection rows printed in the columns (not entered): No. 9: Havana (U. Rys. of H.) *10.15 p.m., Santa Clara (Cuba R.R.) 6.15, Camaguey 11.45, arr. San Luis 6.15 [p.m.];
+#   No. 4: arr. San Luis 11.59 [a.m.] for Camaguey 6.25, Santa Clara 11.50, Havana 8.00 [a.m.] (= Cuba Railroad No. 1 / No. 2: links, to settle at the build).
+#train col=9 num=9 dir=down days="daily" kind=passenger links="from Cuba RR 1 at San Luis?" note="Guantanamo & Western No. 9, San Luis 7.00 p.m. - Guantanamo 9.55 p.m., daily (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 7, San Luis 4.05 p.m. - Guantanamo 7.00 p.m., daily (Official Guide, May 1948)."
+#train col=5 num=5 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 5, San Luis 12.30 p.m. - Guantanamo 3.45 p.m., daily (Official Guide, May 1948)."
+#train col=3 num=3 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 3, San Luis 10.30 a.m. - Guantanamo 1.30 p.m., daily (Official Guide, May 1948)."
+#train col=1 num=1 dir=down days="daily" kind=passenger note="Guantanamo & Western No. 1, San Luis 6.15 a.m. - Guantanamo 9.15 a.m., daily (Official Guide, May 1948)."
+#train col=2 num=2 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 2, Guantanamo 6.10 a.m. - San Luis 9.10 a.m., daily (Official Guide, May 1948)."
+#train col=4 num=4 dir=up days="daily" kind=passenger links="to Cuba RR 2 at San Luis?" note="Guantanamo & Western No. 4, Guantanamo 8.15 a.m. - San Luis 11.15 a.m., daily (Official Guide, May 1948)."
+#train col=6 num=6 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 6, Guantanamo 12.00 noon - San Luis 3.00 p.m., daily (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 8, Guantanamo 2.30 p.m. - San Luis 5.30 p.m., daily (Official Guide, May 1948)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="Guantanamo & Western No. 10, Guantanamo 5.30 p.m. - San Luis 8.30 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,7,5,3,1,2,4,6,8,10
+86,"San Luis, Cuba",1,CU,E,lv 7.00p,lv 4.05p,lv 12.30p,lv 10.30a,lv 6.15a,ar 9.10a,ar 11.15a,ar 3.00p,ar 5.30p,ar 8.30p
+70,"Jutinicu, Cuba",0,CU,E,7.30p,4.35p,1.00p,11.00a,6.45a,8.41a,10.46a,2.31p,5.01p,8.01p
+63,"San Benito, Cuba",0,CU,E,7.46p,4.51p,1.15p,11.15a,7.00a,8.28a,10.33a,2.18p,4.50p,7.49p
+59,"La Maya, Cuba",1,CU,E,7.56p,5.01p,1.26p,11.26a,7.11a,8.15a,10.20a,2.05p,4.35p,7.35p
+57,"Los Ramos, Cuba",0,CU,E,-,-,-,-,-,-,f,-,f,-
+52,"Sabanilla, Cuba",0,CU,E,8.07p,5.12p,1.37p,11.37a,7.22a,8.04a,10.09a,1.54p,4.24p,7.24p
+47,"Olimpo, Cuba",0,CU,E,8.17p,5.22p,1.49p,11.47a,7.32a,7.54a,9.59a,1.47p,4.14p,7.14p
+42,"Jurisdiccion, Cuba",0,CU,E,8.26p,5.31p,2.03p,11.58a,7.44a,7.45a,9.50a,1.35p,4.05p,7.05p
+42,"Almeida, Cuba",0,CU,E,8.31p,5.36p,2.08p,12.03p,7.49a,7.40a,9.45a,1.30p,4.00p,7.00p
+38,"Belona, Cuba",0,CU,E,8.37p,5.42p,2.14p,12.09p,7.55a,7.34a,9.39a,1.24p,3.54p,6.54p
+34,"Ermita, Cuba",0,CU,E,8.46p,5.51p,2.24p,12.18p,8.04a,7.27a,9.32a,1.17p,3.47p,6.47p
+29,"Manantial, Cuba",0,CU,E,8.57p,6.02p,2.38p,12.29p,8.15a,7.19a,9.24a,1.09p,3.39p,6.39p
+25,"Cuneira, Cuba",1,CU,E,9.09p,6.14p,2.58p,12.44p,8.29a,7.05a,9.10a,12.55p,3.25p,6.25p
+20,"Carrera Larga, Cuba",0,CU,E,9.22p,6.27p,3.11p,12.57p,8.41a,6.53a,8.58a,12.43p,3.13p,6.13p
+15,"Sempre, Cuba",1,CU,E,9.30p,6.35p,3.20p,1.05p,8.50a,6.40a,8.47a,12.30p,3.00p,6.00p
+0,"Guantanamo, Cuba",1,CU,E,ar 9.55p,ar 7.00p,ar 3.45p,ar 1.30p,ar 9.15a,lv 6.10a,lv 8.15a,lv 12.00p,lv 2.30p,lv 5.30p

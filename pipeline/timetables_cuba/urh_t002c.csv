@@ -1,0 +1,26 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: SOUTHERN LINE, third block (Navajas - Jaguey / Guareiras - Aguada - Carreno - Rodas - Palmira - Cienfuegos),
+# with Nos. 207 / 210 (Cardenas - Guareiras), as printed. TRANSCRIBED, NOT BUILT. Cuban (Eastern Standard) time. Signs: * daily.
+# 207: lve. Cardenas *7.30 a.m., arr. Guareiras 9.04 a.m. (no times between; route not printed). 210: lve. Guareiras *5.49 p.m., arr. Cardenas 7.15 p.m.
+# UNSURE (copied as printed): every row of this block is printed "arr." (down) / "lve." (up). Jaguey (114 mi) and Guareiras (120 mi) do not fit one line:
+#   No. 21 Guareiras 5.41 but Jaguey 6.00; No. 7 Guareiras 11.43, Jaguey 11.54; up 22 Jaguey *9.05 and Guareiras 9.18, 8 Jaguey *3.10 and Guareiras 3.40. Jaguey is probably on a
+#   branch (No. 9 runs Navajas - Jaguey only). Up stars (*) at Jaguey (10, 22, 8), Aguada (22 *8.24, 8 *2.50) and Cienfuegos (22 *6.15) mark trains starting there.
+#   No. 21 ends at Cienfuegos 8.48 p.m. by Palmira here; the Carreno and Cienfuegos table (Eastern Division page, urh_t005b) prints 21 Carreno 6.44 - Rodas 7.35 - Cienfuegos 8.48
+#   (46 mi) and 22 Cienfuegos 6.15 - Rodas 7.27 - Carreno 8.13: check whether one route or two.
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9 (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21 (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7 (Official Guide, May 1948)."
+#train col=207 num=207 dir=down days="daily" kind=passenger from="Cardenas" note="United Railways of Havana No. 207, Cardenas 7.30 a.m. - Guareiras 9.04 a.m. (Official Guide, May 1948)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10 (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22 (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8 (Official Guide, May 1948)."
+#train col=210 num=210 dir=up days="daily" kind=passenger to="Cardenas" note="United Railways of Havana No. 210, Guareiras 5.49 p.m. - Cardenas 7.15 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,21,7,207,10,22,8,210
+120,"Cardenas, Cuba",1,CU,E,,,,lv 7.30a,,,,ar 7.15p
+92,"Navajas, Cuba",1,CU,E,lv 8.45p,lv 4.38p,lv 10.37a,,ar 6.41a,ar 10.23a,ar 4.38p,
+114,"Jaguey, Cuba",1,CU,E,ar 10.03p,6.00p,11.54a,,lv 5.25a,lv 9.05a,lv 3.10p,
+120,"Guareiras, Cuba",1,CU,E,,5.41p,11.43a,ar 9.04a,,9.18a,3.40p,lv 5.49p
+126,"Aguada, Cuba",1,CU,E,,6.32p,ar 12.42p,,,lv 8.24a,lv 2.50p,
+143,"Carreno, Cuba",1,CU,E,,6.43p,,,,8.14a,,
+162,"Rodas, Cuba",1,CU,E,,7.31p,,,,7.27a,,
+181,"Palmira, Cuba",1,CU,E,,8.28p,,,,6.35a,,
+183,"Cienfuegos, Cuba",1,CU,E,,ar 8.48p,,,,lv 6.15a,,

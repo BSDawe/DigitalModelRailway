@@ -824,6 +824,22 @@
       "script": "us_boats_build.py"
     },
     {
+      "name": "cuba_build",
+      "script": "cuba_build.py",
+      "inputs": [
+        "ab_lines.py",
+        "timetables_cuba/urh_t001.csv",
+        "timetables_cuba/urh_t002a.csv",
+        "timetables_cuba/urh_t003.csv",
+        "timetables_cuba/urh_t005a.csv",
+        "timetables_cuba/urh_t005b.csv",
+        "timetables_cuba/gw_t001.csv",
+        "timetables_cuba/gw_t002.csv",
+        "traces/cuba/Cuba_OSM_Export.geojson",
+        "traces/cuba/Cuba_OSM_Export_Placenames.geojson"
+      ]
+    },
+    {
       "name": "shortlines_build",
       "script": "shortlines_build.py",
       "inputs": [

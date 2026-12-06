@@ -1,0 +1,16 @@
+# Consolidated Railroads of Cuba (The Cuba Railroad), Official Guide, May 1948, page 77: PONUPO, LA MAYA AND SANTIAGO DE CUBA (April, 1948). TRANSCRIBED, NOT BUILT.
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Signs: * daily. Cristo (558) and Santiago (574) are on the Santiago main line (crc_p77_raw.csv).
+# 113: Ponupo and Santiago cells print only "A M": La Maya *5.34 - Cristo 6.05 a.m. 114: Cristo *6.27 a.m. - La Maya 7.01 - Ponupo 7.06 (Santiago "A M").
+#train col=149 num=149 dir=down days="daily" kind=passenger note="Cuba Railroad No. 149, Ponupo 7.46 p.m. - Santiago de Cuba 9.05 p.m. (Official Guide, May 1948)."
+#train col=103 num=103 dir=down days="daily" kind=passenger note="Cuba Railroad No. 103, Ponupo 2.25 p.m. - Santiago de Cuba 3.55 p.m. (Official Guide, May 1948)."
+#train col=101 num=101 dir=down days="daily" kind=passenger note="Cuba Railroad No. 101, Ponupo 7.15 a.m. - Santiago de Cuba 8.25 a.m. (Official Guide, May 1948)."
+#train col=113 num=113 dir=down days="daily" kind=passenger note="Cuba Railroad No. 113, La Maya 5.34 a.m. - Cristo 6.05 a.m. (Official Guide, May 1948)."
+#train col=114 num=114 dir=up days="daily" kind=passenger note="Cuba Railroad No. 114, Cristo 6.27 a.m. - Ponupo 7.06 a.m. (Official Guide, May 1948)."
+#train col=102 num=102 dir=up days="daily" kind=passenger note="Cuba Railroad No. 102, Santiago de Cuba 12.54 p.m. - Ponupo 2.12 p.m. (Official Guide, May 1948)."
+#train col=104 num=104 dir=up days="daily" kind=passenger note="Cuba Railroad No. 104, Santiago de Cuba 6.12 p.m. - Ponupo 7.36 p.m. (Official Guide, May 1948)."
+#train col=148 num=148 dir=up days="daily" kind=passenger note="Cuba Railroad No. 148, Santiago de Cuba 10.00 p.m. - Ponupo 11.15 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,149,103,101,113,114,102,104,148
+573,"Ponupo, Cuba",1,CU,E,lv 7.46p,lv 2.25p,lv 7.15a,,ar 7.06a,ar 2.12p,ar 7.36p,ar 11.15p
+571,"La Maya, Cuba",1,CU,E,8.00p,2.51p,7.24a,lv 5.34a,7.01a,2.07p,7.30p,11.09p
+558,"Cristo, Cuba",1,CU,E,8.34p,3.26p,7.57a,ar 6.05a,lv 6.27a,1.26p,6.48p,10.33p
+574,"Santiago De Cuba, Cuba",1,CU,E,ar 9.05p,ar 3.55p,ar 8.25a,,,lv 12.54p,lv 6.12p,lv 10.00p

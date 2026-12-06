@@ -1,0 +1,32 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: EASTERN DIVISION, first block (Cienfuegos - Cruces - Santo Domingo - Sagua - Camajuani - Placetas; Remedios -
+# Caibarien), table dated March, 1948, as printed. TRANSCRIBED, NOT BUILT. Cuban (Eastern Standard) time. Signs: * daily. Trains 25, 26, 27 and 28 carry sleepers.
+# Rows: Cienfuegos 0, lve. Cruces lve. 19, Santo Domingo 37, arr. Sagua lve. 58 / lve. Sagua arr. 58, arr. Camajuani lve. 89, Placetas 103 (ARRIVE / LEAVE), then
+#   arr. Remedios lve. 103, Caibarien 108 (ARRIVE / LEAVE). Remedios is entered after Camajuani (the Caibarien line), Placetas after it as printed (another branch from Camajuani).
+# Starts and ends as printed: 25 Cienfuegos *11.10 p.m. - Santo Domingo 12.48 a.m.; 115 Cruces *3.15 p.m. - Camajuani 7.10 p.m.; 3 Santo Domingo *2.05 p.m. - Placetas 5.59 p.m.
+#   and Caibarien 5.51 p.m.; 23 Cienfuegos *11.45 a.m. - Santo Domingo 1.24 p.m. (then "via Santo Domingo" to Santa Clara, urh_t005a); 29 Cienfuegos *8.28 a.m. - Cruces 9.14 a.m.
+#   (then to Santa Clara, urh_t005a); 27 Santo Domingo *5.05 a.m. - Camajuani 7.42 a.m. - Caibarien 8.37 a.m., and Placetas 12.54 p.m. (P.M. as printed: a later connection?).
+#   Up: 26 Santo Domingo *5.05 a.m. - Cienfuegos 7.05 a.m.; 116 Camajuani *6.20 a.m. - Cruces 10.32 a.m.; 4 Placetas *9.40 a.m. and Caibarien *10.00 a.m. - Camajuani 10.56 a.m. -
+#   Cienfuegos 3.53 p.m.; 30 Cruces *4.55 p.m. - Cienfuegos 5.45 p.m. (from Santa Clara, urh_t005a); 28 Caibarien *9.10 p.m. - Santo Domingo 12.50 a.m.
+# Links (provisional): 27 = the Sagua / Caibarien times of Northern Line No. 1 (cars 1 at Santo Domingo?); 28 = No. 2's (cars 2?); 25 / 26 Cienfuegos sleepers with 2 / 1?;
+#   3 section of Northern Line 3 at Santo Domingo?; 4's Cienfuegos 3.53 = Northern Line No. 3's Cienfuegos arrival.
+# UNSURE: 4 at Santo Domingo 1.39 (one time, no arr./lve.); the column headings 4 and 3 here repeat the Northern Line numbers.
+#train col=25 num=25 dir=down days="daily" kind=passenger note="United Railways of Havana No. 25 (sleepers), Cienfuegos 11.10 p.m. - Santo Domingo 12.48 a.m. (Official Guide, May 1948)."
+#train col=115 num=115 dir=down days="daily" kind=passenger note="United Railways of Havana No. 115, Cruces 3.15 p.m. - Camajuani 7.10 p.m. (Official Guide, May 1948)."
+#train col=3 num=3 dir=down days="daily" kind=passenger links="section of 3 at Santo Domingo?" note="United Railways of Havana No. 3, Santo Domingo 2.05 p.m. - Placetas 5.59 p.m. / Caibarien 5.51 p.m. (Official Guide, May 1948)."
+#train col=23 num=23 dir=down days="daily" kind=passenger note="United Railways of Havana No. 23, Cienfuegos 11.45 a.m. - Santo Domingo 1.24 p.m. (Official Guide, May 1948)."
+#train col=29 num=29 dir=down days="daily" kind=passenger note="United Railways of Havana No. 29, Cienfuegos 8.28 a.m. - Cruces 9.14 a.m. (Official Guide, May 1948)."
+#train col=27 num=27 dir=down days="daily" kind=passenger links="cars 1 at Santo Domingo?" note="United Railways of Havana No. 27 (sleepers), Santo Domingo 5.05 a.m. - Caibarien 8.37 a.m. (Official Guide, May 1948)."
+#train col=26 num=26 dir=up days="daily" kind=passenger links="cars 1 at Santo Domingo?" note="United Railways of Havana No. 26 (sleepers), Santo Domingo 5.05 a.m. - Cienfuegos 7.05 a.m. (Official Guide, May 1948)."
+#train col=116 num=116 dir=up days="daily" kind=passenger note="United Railways of Havana No. 116, Camajuani 6.20 a.m. - Cruces 10.32 a.m. (Official Guide, May 1948)."
+#train col=4 num=4 dir=up days="daily" kind=passenger note="United Railways of Havana No. 4, Caibarien 10.00 a.m. / Placetas 9.40 a.m. - Cienfuegos 3.53 p.m. (Official Guide, May 1948)."
+#train col=30 num=30 dir=up days="daily" kind=passenger note="United Railways of Havana No. 30, Cruces 4.55 p.m. - Cienfuegos 5.45 p.m. (Official Guide, May 1948)."
+#train col=28 num=28 dir=up days="daily" kind=passenger links="cars 2 at Santo Domingo?" note="United Railways of Havana No. 28 (sleepers), Caibarien 9.10 p.m. - Santo Domingo 12.50 a.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,25,115,3,23,29,27,26,116,4,30,28
+0,"Cienfuegos, Cuba",1,CU,E,lv 11.10p,,,lv 11.45a,lv 8.28a,,ar 7.05a,,ar 3.53p,ar 5.45p,
+19,"Cruces, Cuba",1,CU,E,12.01a,lv 3.15p,,12.37p,ar 9.14a,,6.08a,ar 10.32a,3.04p,lv 4.55p,
+37,"Santo Domingo, Cuba",1,CU,E,ar 12.48a,4.09p,lv 2.05p,ar 1.24p,,lv 5.05a,lv 5.05a,9.21a,1.39p,,ar 12.50a
+58,"Sagua, Cuba",1,CU,E,,ar 4.58p / lv 5.18p,ar 2.54p / lv 3.04p,,,ar 5.54a / lv 5.59a,,ar 8.14a / lv 8.26a,ar 12.43p / lv 12.51p,,ar 11.55p / lv 12.03a
+89,"Camajuani, Cuba",1,CU,E,,ar 7.10p,4.55p,,,7.42a,,lv 6.20a,10.56a,,10.04p
+103,"Remedios, Cuba",1,CU,E,,,5.37p,,,8.24a,,,10.15a,,9.24p
+108,"Caibarien, Cuba",1,CU,E,,,ar 5.51p,,,ar 8.37a,,,lv 10.00a,,lv 9.10p
+103,"Placetas, Cuba",1,CU,E,,,ar 5.59p,,,ar 12.54p,,,lv 9.40a,,

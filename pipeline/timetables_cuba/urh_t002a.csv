@@ -1,0 +1,25 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: SOUTHERN LINE, first block (Havana - Guines - Union; table dated March, 1948). TRANSCRIBED, NOT BUILT.
+# Cuban (Eastern Standard) time. Signs: * daily; f flag stop. Every train daily.
+# All six trains are printed "Via Guines Line" between Havana and Guines: they do NOT run by Rincon - San Felipe (the rows below, 14 - 37 mi, have no times;
+# the mileage column is by that route). The Guines Line's own route and mileage are not printed: track wanted.
+# Continued in urh_t002b (Union - Alacranes - Navajas - Jovellanos - Cardenas) and urh_t002c (Navajas - Jaguey / Guareiras - Aguada - Cienfuegos).
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9, Havana 5.15 p.m. - Union 7.57 p.m., on to Cardenas 9.55 p.m. and Jaguey 10.03 p.m. (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21, Havana 1.15 p.m. - Union 3.51 p.m., on to Cardenas and Cienfuegos (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7, Havana 7.15 a.m. - Union 9.55 a.m., on to Cardenas and Aguada (Official Guide, May 1948)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10, Union 7.33 a.m. - Havana 10.21 a.m. (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22, Union 11.12 a.m. - Havana 2.13 p.m. (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8, Union 5.31 p.m. - Havana 8.21 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,21,7,10,22,8
+0,"Havana (Central Station), Cuba",1,CU,E,lv 5.15p,lv 1.15p,lv 7.15a,ar 10.21a,ar 2.13p,ar 8.21p
+14,"Rincon, Cuba",1,CU,E,,,,,,
+17,"Bejucal, Cuba",0,CU,E,,,,,,
+27,"San Felipe, Cuba",1,CU,E,,,,,,
+30,"Duran, Cuba",0,CU,E,,,,,,
+34,"Guara, Cuba",0,CU,E,,,,,,
+37,"Melena, Cuba",0,CU,E,,,,,,
+45,"Guines, Cuba",1,CU,E,ar 6.42p / lv 6.48p,ar 2.37p / lv 2.40p,ar 8.42a / lv 8.48a,ar 8.42a / lv 8.54a,ar 12.24p / lv 12.36p,ar 6.48p / lv 6.58p
+53,"San Nicolas, Cuba",0,CU,E,7.05p,2.57p,9.05a,8.26a,12.07p,6.29p
+59,"Vegas, Cuba",0,CU,E,7.20p,3.13p,9.19a,8.11a,11.51a,6.13p
+64,"Palos, Cuba",0,CU,E,7.30p,3.23p,9.28a,8.01a,11.41a,6.02p
+72,"Bermeja, Cuba",0,CU,E,7.46p,3.39p,9.44a,7.45a,11.24a,5.44p
+78,"Union, Cuba",1,CU,E,ar 7.57p,ar 3.51p,ar 9.55a,lv 7.33a,lv 11.12a,lv 5.31p

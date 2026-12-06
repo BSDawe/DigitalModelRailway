@@ -1,0 +1,45 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: WESTERN LINE (table dated March, 1948). TRANSCRIBED, NOT BUILT (no Cuban track yet).
+# Cuban (Eastern Standard) time. Signs: * daily; f flag stop ("f -": flag stop, no time). Every train daily. Havana printed on two lines ("Havana" / "Central Station"): the times are
+# on the Central Station line. 19 / 20: Pinar del Rio - Guane only.
+# Gas car service between Havana and Alquizar (not in the columns): leave Havana for Alquizar *9.35 a.m. and *8.30 p.m.; returning, leave Alquizar *5.55 a.m. and *12.22 p.m.
+#   (departure times only: running times to be estimated from the trains at the build).
+#train col=13 num=13 dir=down days="daily" kind=passenger note="United Railways of Havana No. 13, Havana 5.30 p.m. - Pinar del Rio 9.42 p.m. - Guane 11.18 p.m., daily (Official Guide, May 1948)."
+#train col=17 num=17 dir=down days="daily" kind=passenger note="United Railways of Havana No. 17, Havana 1.45 p.m. - Pinar del Rio 6.06 p.m. - Guane 7.48 p.m., daily (Official Guide, May 1948)."
+#train col=15 num=15 dir=down days="daily" kind=passenger note="United Railways of Havana No. 15, Havana 7.20 a.m. - Pinar del Rio 11.41 a.m. - Guane 1.23 p.m., daily (Official Guide, May 1948)."
+#train col=19 num=19 dir=down days="daily" kind=passenger note="United Railways of Havana No. 19, Pinar del Rio 7.15 a.m. - Guane 8.51 a.m., daily (Official Guide, May 1948)."
+#train col=14 num=14 dir=up days="daily" kind=passenger note="United Railways of Havana No. 14, Guane 4.50 a.m. - Pinar del Rio 6.22 a.m. - Havana 10.46 a.m., daily (Official Guide, May 1948)."
+#train col=16 num=16 dir=up days="daily" kind=passenger note="United Railways of Havana No. 16, Guane 11.00 a.m. - Pinar del Rio 12.37 p.m. - Havana 4.55 p.m., daily (Official Guide, May 1948)."
+#train col=18 num=18 dir=up days="daily" kind=passenger note="United Railways of Havana No. 18, Guane 2.50 p.m. - Pinar del Rio 4.21 p.m. - Havana 8.50 p.m., daily (Official Guide, May 1948)."
+#train col=20 num=20 dir=up days="daily" kind=passenger note="United Railways of Havana No. 20, Guane 8.15 p.m. - Pinar del Rio 9.47 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,13,17,15,19,14,16,18,20
+0,"Havana (Central Station), Cuba",1,CU,E,lv 5.30p,lv 1.45p,lv 7.20a,,ar 10.46a,ar 4.55p,ar 8.50p,
+3,"Luyano, Cuba",0,CU,E,5.40p,1.53p,7.28a,,10.36a,4.47p,8.42p,
+5,"Vibora, Cuba",0,CU,E,5.47p,2.00p,7.35a,,10.29a,4.40p,8.35p,
+11,"Mazorra, Cuba",0,CU,E,f6.01p,2.14p,7.51a,,10.15a,4.26p,8.20p,
+15,"Rincon, Cuba",1,CU,E,6.10p,2.23p,8.01a,,10.07a,4.18p,8.10p,
+20,"Salud, Cuba",0,CU,E,6.21p,2.34p,8.12a,,9.56a,4.06p,7.57p,
+25,"Gabriel, Cuba",0,CU,E,6.31p,2.45p,8.22a,,9.45a,3.55p,7.44p,
+29,"Guira de Melena, Cuba",0,CU,E,6.38p,2.52p,8.29a,,9.38a,3.48p,7.37p,
+33,"Alquizar, Cuba",0,CU,E,6.49p,3.03p,8.39a,,9.28a,3.38p,7.26p,
+38,"Dagame, Cuba",0,CU,E,f,f,f,,f,f,f,
+42,"Canas, Cuba",0,CU,E,7.06p,3.23p,8.56a,,9.10a,3.20p,7.08p,
+45,"Artemisa, Cuba",0,CU,E,7.15p,3.34p,9.09a,,9.03a,3.13p,6.59p,
+50,"Mangas, Cuba",0,CU,E,f,f,f,,f,f,f,
+53,"Oceguera, Cuba",0,CU,E,7.33p,3.53p,9.28a,,8.40a,2.51p,6.37p,
+58,"Candelaria, Cuba",0,CU,E,7.44p,4.05p,9.40a,,8.28a,2.40p,6.26p,
+64,"San Cristobal, Cuba",0,CU,E,7.55p,4.17p,9.52a,,8.16a,2.29p,6.15p,
+70,"Taco-Taco, Cuba",0,CU,E,8.07p,4.29p,10.04a,,8.04a,2.17p,6.03p,
+80,"Los Palacios, Cuba",0,CU,E,8.27p,4.51p,10.26a,,7.42a,1.56p,5.42p,
+84,"Paso Real, Cuba",0,CU,E,8.37p,5.01p,10.36a,,7.33a,1.47p,5.33p,
+91,"Herradura, Cuba",0,CU,E,8.52p,5.15p,10.50a,,7.18a,1.32p,5.18p,
+97,"Consolacion, Cuba",0,CU,E,9.07p,5.30p,11.05a,,7.03a,1.18p,5.02p,
+101,"Puerta de Golpe, Cuba",0,CU,E,9.21p,5.44p,11.19a,,6.49a,1.04p,4.48p,
+104,"Las Ovas, Cuba",0,CU,E,9.29p,5.52p,11.27a,,6.41a,12.56p,4.40p,
+111,"Pinar del Rio, Cuba",1,CU,E,ar 9.42p / lv 9.47p,ar 6.06p / lv 6.11p,ar 11.41a / lv 11.46a,lv 7.15a,ar 6.22a / lv 6.27a,ar 12.37p / lv 12.42p,ar 4.21p / lv 4.26p,ar 9.47p
+118,"Rio Feo, Cuba",0,CU,E,10.01p,6.27p,12.02p,7.31a,6.07a,12.22p,4.06p,9.32p
+122,"San Luis, Cuba",0,CU,E,10.09p,6.36p,12.11p,7.40a,5.59a,12.14p,3.58p,9.24p
+125,"San Juan, Cuba",1,CU,E,10.21p,6.50p,12.25p,7.53a,5.48a,12.01p,3.47p,9.13p
+131,"Galafre, Cuba",0,CU,E,f,f,f,f,f,f,f,f
+138,"Sabalo, Cuba",0,CU,E,10.52p,7.22p,12.57p,8.25a,5.16a,11.28a,3.16p,8.41p
+146,"Mendoza, Cuba",0,CU,E,11.11p,7.41p,1.16p,8.44a,4.59a,11.11a,2.59p,8.24p
+148,"Guane, Cuba",1,CU,E,ar 11.18p,ar 7.48p,ar 1.23p,ar 8.51a,lv 4.50a,lv 11.00a,lv 2.50p,lv 8.15p

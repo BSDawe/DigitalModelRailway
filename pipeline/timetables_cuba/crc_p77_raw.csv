@@ -1,0 +1,77 @@
+# Consolidated Railroads of Cuba: THE CUBA RAILROAD COMPANY (with Cuba Northern Rys. rows), Official Guide, May 1948, page 77, table dated April, 1948. RAW POSITIONAL
+# TRANSCRIPTION (copied, not interpreted), TRANSCRIBED, NOT BUILT. Kilometres from Santa Clara ("Klms. fr. S.C.") except Havana (288). Signs: * daily; f flag stop;
+# "‖" meals; "●" Saturday and Sunday only. Standard time (Cuban = U.S. Eastern Standard), see page 76.
+# Equipment: Trains 1 and 2 between Havana and Santiago De Cuba carry thru sleepers, buffet and dining cars, via Alto Cedro.
+# FORMAT: one row per printed row. Columns L1 - L6 are the six left-hand train columns (read down, LEAVE at the top), R1 - R6 the six right-hand ones (read up). The table is
+# printed in blocks (a heading in brackets, e.g. "(Trinidad Branch.)"); a column's train number is printed at the head of the table (L: 68, 3, 19, 21, 62, 1; R: 2, 18, 4, 65, 20, 67)
+# and again inside the column (written here as #49) where another train takes the column for the blocks below. A.M. / P.M. printed inside a column: written [AM] / [PM].
+# Times carry a / p where the column's A.M. / P.M. is clear; a bare time (no a / p) where it is not (to settle at the build). "-" not printed, empty: dots.
+# To interpret at the build (with Brendan): which columns are the same train from block to block, through trains vs connections (e.g. L6 = No. 1 Santa Clara - Santiago,
+# R1 = No. 2; the Trinidad, Sancti Spiritus, Nuevitas, Santa Cruz, Manzanillo and Antilla branch trains).
+block,km,station,L1,L2,L3,L4,L5,L6,R1,R2,R3,R4,R5,R6
+United Rys. of Havana,288,"lve. Havana arr.",,*8.10a,,,,*10.15p,8.00a,7.50p,7.50p,,,
+United Rys. of Havana,0,"arr. Santa Clara lve.",,2.58p,,,,5.50a,*12.10a,*12.40p,*12.40p,,,
+Cuba Northern Rys.,0,"lve. Santa Clara arr.",,[PM],,,,*6.35a,3.43p,[PM],,,,
+Cuba Northern Rys.,330,"arr. Puerto Tarafa lve.",,,,,,3.15p,*6.25,,,,,
+The Cuba R.R.,0,"lve. Santa Clara arr.",,*3.25p,*11.55a,*10.05a,,*6.15a,11.50p,10.25a,12.15p,,5.33p,
+The Cuba R.R.,36,"arr. Cumbre lve.",,4.10p,12.44p,10.54a,,6.57a,*11.08p,9.38a,11.31a,,4.46p,
+Trinidad Branch,36,"lve. Cumbre arr.",,#115 *4.50p,[PM] *12.50p,,,#23 *7.10a,#116 10.45,9.30a,[AM],,#22 4.00p,
+Trinidad Branch,122,"arr. Trinidad lve.",,7.20p,3.30p,,,9.40a,*8.20,7.08a,,,1.25p,
+Trinidad Branch,127,"arr. Casilda lve.",,[PM],3.50p,,,10.00a,[PM],*6.50a,,,*1.05p,
+main line,36,"lve. Cumbre arr.",,*4.15p,[PM],*11.00a,,*7.03a,11.05p,[AM],11.27a,,4.41p,
+main line,69,"lve. Cabaiguan lve.",,5.03p,,11.51a,,7.43a,10.29p,,10.47a,,4.00p,
+main line,74,"lve. Guayos lve.",,5.12p,,12.01p,,7.51a,10.21p,,10.39a,,3.52p,
+main line,86,"ar. Zaza Del Medio lv.",,5.27p,#64,12.18p,,8.06a,10.04p,#61,10.21a,,*3.35p,
+Sancti-Spiritus Br.,86,"lv. Zaza Del Medio ar.",*10.14p,*5.40p,*3.45p,*12.35p,*10.31a,*8.16a,9.40p,7.53a,10.05a,12.08p,3.15p,5.10p
+Sancti-Spiritus Br.,99,"arr. Sancti Spiritus lve.",10.44p,6.09p,4.14p,1.05p,11.00a,8.45a,9.10p,7.25a,*9.35a,11.38a,*2.45p,4.40p
+Sancti-Spiritus Br.,138,"ar. Tunas De Zaza lv.",[PM],7.20p,5.35p,2.20p,12.10p,9.55a,*8.00p,*6.15a,[AM],*10.25a,[PM],*3.25p
+main line,86,"lv. Zaza Del Medio ar.",,*5.34p,[PM],*12.28p,[PM],*8.14a,9.54p,[AM],10.15a,[AM],3.25p,[PM]
+main line,110,"lve. Jatibonico lve.",,6.15p,,1.07p,,8.50a,9.20p,,9.38a,,2.46p,
+main line,129,"lve. Majagua lve.",,6.39p,,1.31p,,9.10a,8.58p,,9.13a,,2.18p,
+main line,154,"ar. Ciego De Avila lv.",#49,7.10p,#37,2.06p,,9.37a,*8.30p,#42,*8.35a,#40,*1.42p,#48
+Cuba Northern Rys.,180,"lve. Jucaro arr.",*7.20p,*5.00p,*12.50p,*1.55p,#41 [AM],*7.20a,#36 [PM],6.25a,#44 [AM],2.56p,12.40p,6.30p
+Cuba Northern Rys.,154,"lv. Ciego De Avila lv.",8.47p,5.45p,1.40p,2.47p,*6.05a,9.52a,7.45p,5.45a,8.20a,2.16p,12.01p,5.50p
+Cuba Northern Rys.,189,"arr. Moron lve.",9.40p,6.40p,2.40p,3.40p,6.58a,10.45a,*6.50p,*4.15a,*7.25a,*1.10p,*11.05a,*4.40p
+main line,154,"lv. Ciego De Avila ar.",[PM],*7.18p,[PM],*2.16p,*5.30a,*9.43a,8.23p,[AM],8.25a,[PM],1.32p,5.25p
+main line,171,"lve. Baragua lve.",,7.40p,,2.39p,5.52a,10.03a,f8.05p,,8.05a,,1.11p,5.04p
+main line,207,"lve. Piedrecitas lve.",,8.32p,,3.28p,6.38a,10.46a,7.24p,,7.18a,,12.19p,4.17p
+main line,221,"lve. Florida lve.",,8.55p,,3.54p,7.03a,11.07a,*7.06p,,*6.58a,,*11.56a,*3.57p
+main line,263,"arr. Woodin lve.",,,,8.55,8.20,3.50,*5.00,,*5.30,,*9.05,
+main line,256,"arr. Camaguey lve.",#84,9.40p,#80,4.40p,7.55a,‖11.45a,*6.25,#129,*6.00,#165,*10.58,*3.00
+Santa Cruz Branch,256,"lve. Camaguey arr.",[PM] *4.05,#162 *9.15,[AM] *8.00,#166 *5.10,#128 *12.20,[PM] *12.35,#81 4.50,[PM] 2.50,#163 7.15,[AM] 11.25,#83 9.10,[PM] 9.10
+Santa Cruz Branch,291,"lve. Vertientes lve.",5.10,10.10,8.54,6.03,1.12,1.35,3.54,*1.55,*6.20,10.32,8.14,8.09
+Santa Cruz Branch,355,"ar. Litoral Sta. Cruz lv.",7.20,[PM],11.00,8.00,[PM],3.45,*1.45,[PM],[AM],*8.25,*6.10,*6.00
+Nuevitas Branch,256,"lve. Camaguey arr.",#159 *3.10,#97 *9.50,#87 *6.25,#85 *5.18,#109 *9.50,#89 *12.40,#88 5.48,#160 7.55,#110 2.53,#82 7.25,#86 10.50,#98 10.20
+Nuevitas Branch,290,"lve. Minas lve.",4.05,10.46,7.20,6.14,10.47,1.34,4.55,7.00,2.02,6.36,10.00,9.30
+Nuevitas Branch,305,"lve. Lugareno lve.",4.29,11.06,7.40,6.34,11.07,1.54,4.31,6.38,1.34,6.14,9.40,9.07
+Nuevitas Branch,329,"lve. Nuevitas lve.",5.05,11.45,8.17,7.15,11.46,2.35,3.52,5.58,1.00,5.40,9.07,8.32
+Nuevitas Branch,334,"arr. Pastelillo lve.",5.15,11.55,8.27,7.25,11.55,2.45,*3.35,*5.45,*12.45,*5.25,*8.52,*8.15
+main line,256,"lve. Camaguey arr.",*3.20,*5.45,*4.00,*5.00,[AM],*12.05,‖6.05,5.30,2.30,[AM],9.25,10.20
+main line,315,"arr. Marti lve.",4.47,7.04,5.13,6.25,,1.14,*4.54,4.15,*1.14,,*8.08,*8.59
+Bayamo Line,315,"lve. Marti arr.",[PM],[AM],*5.18,*6.33,#15,*1.35,[PM],4.10,#14 12.45,,8.03,[AM]
+Bayamo Line,353,"lve. Jobabo lve.",,,6.23,7.40,,2.34,,3.05,11.46,,7.05,
+Bayamo Line,445,"arr. Bayamo lve.",#106,#26,8.45,9.45,#92,4.50,#105,*12.35,*9.30,#17,*4.50,#27
+Manzanillo Branch,445,"lve. Bayamo arr.",[PM] *2.55,[PM] *12.45,#90 *9.15,#16 *10.00,[AM] *5.40,#96 *5.20,[PM] 4.25,#91 12.01,#93 9.00,[AM] 7.09,[PM] 8.30,[PM] 6.15
+Manzanillo Branch,496,"arr. Manzanillo lve.",4.15,2.05,10.30,11.15,6.55,6.35,*3.00,*10.45,*7.45,*5.50,*7.15,*4.50
+main line,445,"lve. Bayamo arr.",*6.40,*12.40,*9.10,[AM],*7.15,*5.06,2.40,8.50,[AM],5.05,12.10,9.32
+main line,523,"lve. Palma Soriano lve.",8.34,2.42,11.07,*5.13,9.19,6.52,12.50,6.50,12.03,3.10,10.07,7.34
+main line,542,"arr. San Luis lve.",9.06,3.17,11.40,5.45,9.52,7.30,*12.15,*6.11,*11.30,*2.33,9.24,*6.57
+Alto Cedro Line,315,"lve. Marti arr.",#107 *4.55,#5 *7.10,[AM],#117,[AM],[PM] *1.24,[PM] 4.52,,#6 12.56,#108 8.56,#118 [PM],
+Alto Cedro Line,376,"lve. Las Tunas lve.",6.30,8.38,,*5.10,,2.34,3.46,,11.35,7.33,9.55,
+Alto Cedro Line,449,"arr. Cacocum lve.",8.06,10.37,,6.50,78-‖,4.02,2.16,,9.26,*5.58,*8.20,
+Alto Cedro Line,467,"arr. Holguin lve.",8.45,11.25,,7.25,[AM],4.45,*1.30,,*8.40,*5.25,*7.40,[PM]
+Alto Cedro Line,467,"lve. Holguin arr.",*8.15,*10.10,,[AM],*6.15,*3.25,2.50,,9.50,9.10,[PM],6.55
+Alto Cedro Line,449,"lve. Cacocum arr.",*8.45,10.47,,,6.58,4.10,2.06,,9.16,8.15,,6.20
+Alto Cedro Line,495,"arr. Alto Cedro lve.",9.45,‖11.45,,,7.58,5.01,1.17,,8.17,7.12,,5.18
+Alto Cedro Line,545,"arr. Antilla lve.",,1.30,,,9.30,6.42,*11.40,,*6.40,*5.45,,
+Alto Cedro Line,545,"lve. Antilla arr.",,*10.15,,,*6.40,*3.35,2.47,,9.30,8.25,,
+Alto Cedro Line,495,"lve. Alto Cedro arr.",9.48,12.10,#17,,8.11,5.10,1.07,,8.05,7.02,,5.07
+Alto Cedro Line,518,"lve. Miranda lve.",10.23,12.50,[AM],#29,8.44,f5.41,f12.35,,7.31,6.29,,4.31
+Alto Cedro Line,542,"lve. San Luis lve.",11.07,1.40,*10.00,*5.48,9.27,*6.25,*11.59,*6.11,*6.48,*5.46,*9.24,*3.47
+Alto Cedro Line,628,"arr. Guantanamo lve.",,7.00,1.30,9.15,1.30,9.55,*8.15,,,*2.30,*6.10,*12.00
+Alto Cedro Line,558,"lve. Cristo lve.",11.35,2.05,10.25,6.25,9.51,6.46,f11.27,5.42,6.17,5.19,8.54,3.13
+Alto Cedro Line,574,"Santiago De Cuba",12.05a,2.35p,10.54a,6.55a,10.20a,7.10p,*11.00a,*5.10a,*5.45a,*4.50p,*8.25a,*2.40p
+# Bottom of the columns: L A.M., P.M., A.M., A.M., A.M., P.M.; R A.M., A.M., A.M., P.M., A.M., P.M.
+# UNSURE: "78-‖" in L5 at Cacocum (a train number with the meals sign?); L6 Woodin 3.50 and L4 Woodin 8.55 (Florida branch connections: compare crc_p77b_raw.csv);
+#   the Santa Cruz and Nuevitas blocks print no A.M. / P.M. for most columns; R2 = 18 and R3 = 4 both show Havana 7.50 / Santa Clara 12.40 in the first block.
+#   Guantanamo here (628 km) is reached by the Guantanamo & Western from San Luis (gw_t001.csv): the times match its trains.

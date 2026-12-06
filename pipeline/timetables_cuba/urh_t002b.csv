@@ -1,0 +1,17 @@
+# United Railways of Havana, Official Guide, May 1948, page 76: SOUTHERN LINE, second block (Alacranes - Navajas - Jovellanos - Cardenas), as printed. TRANSCRIBED, NOT BUILT.
+# Cuban (Eastern Standard) time. Signs: * daily. Rows printed: arr. Alacranes (82), arr. Navajas (92), ar. Jovellanos (100), arr. Cardenas (120).
+# UNSURE (copied as printed): the Alacranes times do not fit a through run Union - Alacranes - Navajas: No. 21 Union 3.51, Alacranes 4.25, Navajas 4.31 (10 mi in 6 min);
+#   the up trains start at Alacranes with * (10 *6.50 a.m., 22 *10.35 a.m., 8 *4.40 p.m.) at about the time they leave Navajas (10 6.50, 22 10.32, 8 4.46).
+#   Alacranes may be a branch from Union with its own connecting trips; to settle with track and the map. The up columns' Navajas times are departures (lve.).
+#   Up trains start at Cardenas (*). No. 7's Cardenas 12.09 [p.m.]. The Navajas - Jaguey / Guareiras block is urh_t002c (the trains divide at Navajas).
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9 (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21 (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7 (Official Guide, May 1948)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10 (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22 (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8 (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,21,7,10,22,8
+82,"Alacranes, Cuba",0,CU,E,ar 8.20p,ar 4.25p,ar 10.15a,lv 6.50a,lv 10.35a,lv 4.40p
+92,"Navajas, Cuba",1,CU,E,ar 8.35p,ar 4.31p,ar 10.32a,lv 6.50a,lv 10.32a,lv 4.46p
+100,"Jovellanos, Cuba",1,CU,E,9.15p,5.20p,11.06a,6.18a,9.53a,4.09p
+120,"Cardenas, Cuba",1,CU,E,ar 9.55p,ar 6.00p,ar 12.09p,lv 5.32a,lv 9.07a,lv 3.15p

@@ -2,13 +2,20 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 5 December 2026 (Version 349).
+Last updated 6 December 2026 (Version 350).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
+- [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company still to come). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
+  - Consolidated Railroads of Cuba (Cuba Railroad and Cuba Northern Rys.): raw positional transcriptions; read which column is which train block by block, decide through trains vs connections at Santa Clara (URH 1 / 2 / 3 / 4 with the Cuba R.R. and Cuba Northern columns; Brendan: compare the pages and decide), then build. Cuba Railroad colour needed (Claude's pick unless Brendan names one).
+  - URH Southern Line beyond Union (Alacranes; Navajas - Jovellanos - Cardenas; Navajas - Jaguey / Guareiras - Aguada - Cienfuegos; 207 / 210 Cardenas - Guareiras): the printed rows do not read as one line (Jaguey on a branch?); a look at the track should settle it.
+  - URH Eastern Division (Cienfuegos - Santo Domingo - Sagua - Camajuani - Placetas / Caibarien) and Nos. 23 / 24 (with 3 / 4 via Santo Domingo), and the through cars of 1 / 2 (27, 28, 25, 26: sleepers).
+  - Departure-only services: Havana - Batabano (steam trains and gas cars, six each way; meets the Isle of Pines steamer), Havana - Alquizar gas cars, the Guantanamo Railroad (Caimanera, Jamaica and Isabel): running times to estimate.
+  - Hershey Cuban Railway: an interurban; colour Hershey chocolate brown (Brendan, 5 Dec 2026).
+  - Points: Havana Central - the Western Line (3.3 mi dashed, no OSM track joining them); the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?); Cienfuegos and Carreno (Claude's points); stations by mileage.
 - [ ] U.S. railways of the Official Guide (May 1948), in the Guide's order (Brendan, 5 Dec 2026): done to the Bangor & Aroostook (not including it), except the Cuban railways. Next from Brendan: the Bangor & Aroostook onward.
 - [ ] Manistee & Northeastern (V348, V349): points wanted for Manistee (River St.) station, Kaleva (at the C&O crossing), Traverse City (the C&O station; at the trace ends) and Cedar City (all Claude's, approximate). Kaleva - Traverse City on the C&O since V349 (37.1 mi traced, 38 printed).
 - [ ] Mixed-train numbers (V348): ab_lines shows a numbered mixed train as "M" + number (the CN / CP Alberta style), so the TC&GB trains read No. M1 / M2 where the Guide prints No. 1 / 2. Keep, or show as printed?
@@ -398,6 +405,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 350 (6 Dec 2026)
+- Cuba first build: United Railways of Havana (six lines) and the Guantanamo & Western; all the Cuban pages transcribed.
+
 ### Done in Version 349 (5 Dec 2026)
 - M&NE Kaleva - Traverse City on the C&O (Mississippi Rails trace sent by Brendan); C&O track colour.
 

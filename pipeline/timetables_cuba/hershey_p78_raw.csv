@@ -1,0 +1,28 @@
+# Ferrocarril Cubano de Hershey (Hershey Cuban Railway), Official Guide, May 1948, page 78 (March, 1948). An electric interurban (Brendan, 5 Dec 2026: Hershey chocolate brown).
+# RAW POSITIONAL TRANSCRIPTION (format as crc_p77_raw.csv). Left columns (read down, LEAVE at top): 8, 6, 511, 509, 4, 2, 507; right (read up): 1, Pas., 3, Pas., 5, 7, 518.
+# "km" = Kilos printed on the left; "mi" = the second mileage column printed on the right ("M"). TRANSCRIBED, NOT BUILT.
+# Signs: * daily; ‡ daily, except Sat.; a Wednesday only; k Saturday only. Standard (Cuban = Eastern Standard) time, see page 76.
+# Additional trains: leave Hershey for Jaruco *1.45, *3.10, *7.00 a.m., k12.10 p.m.; for Sta. Cruz del Norte *3.10 a.m.; for Bainoa *2.50 p.m. Leaves Sta. Cruz del Norte for
+#   Hershey *1.56 a.m. Leave Jaruco for Hershey *2.25, *6.25, *7.25, k11.40 a.m., ‡12.30 p.m. (departures only).
+# Connections: launches for Casa Blanca leave Havana - Muelle de Caballeria frequently. At Bainoa and Robles - with United Rys. At Matanzas - with Matanzas Central Ry.(?, read
+#   "Matanzas Central Ry."). At Havana - with lines diverging. Regular daily freight service between all points.
+# COJIMAR BRANCH: Casa Blanca 0 - Cojimar 7 km: No. 400 lve. Casa Blanca *6.10 a.m., arr. Cojimar 6.25 a.m., "and every hour until" No. 434 *11.10 p.m. - 11.25 p.m.;
+#   return (Cojimar 0 - Casa Blanca 5 mi) No. 401 lve. Cojimar *6.30 a.m., arr. Casa Blanca 6.45 a.m., and every hour until No. 435 *11.30 p.m. - 11.45 p.m.
+# UNSURE: Matanzas 2 printed *9.15 (a star on an arrival); the Bainoa row ("– –" in one left and one right column); "Jibacao" (main block) and "Jibacoa" (branch) as printed.
+block,km,mi,station,8,6,511,509,4,2,507,1,Pas1,3,Pas2,5,7,518
+main,0,0,"Casa Blanca (Havana)",*5.30p,*2.55p,,,*9.30a,*6.55a,,9.15a,,11.50a,,5.15p,7.50p,
+main,25,15,Guanabo,6.07p,3.32p,,,10.07a,7.32a,,8.35a,,11.10a,,4.35p,7.10p,
+main,46,28,Hershey,6.40p,4.05p,,,10.40a,8.05a,,8.05a,,10.40a,,4.05p,6.40p,
+main,54,33,Jibacao,6.54p,4.19p,,,10.54a,8.19a,,7.48a,,10.23a,,3.48p,6.23p,
+main,63,39,Canasi,7.09p,4.34p,,,11.09a,8.34a,,7.34a,,10.09a,,3.34p,6.09p,
+main,67,41,San Juan,7.15p,4.40p,,,11.15a,8.40a,,7.28a,,10.03a,,3.28p,6.03p,
+main,90,56,Matanzas,7.50p,5.15p,[PM],[PM],11.50a,*9.15a,[AM],*6.55a,[AM],*9.30a,,*2.55p,*5.30p,[PM]
+Jaruco,0,0,"lve. Hershey arr.",*7.10p,*5.10p,*4.05p,‡1.10p,*11.10a,,*8.00a,,10.50a,8.50,[PM],2.00p,5.00p,6.50p
+Jaruco,6,4,S. Antonio Rio Blanco,7.22p,5.22p,4.17p,1.20p,11.22a,,8.10a,,10.37a,8.40,,1.50p,4.50p,6.37p
+Jaruco,12,8,"arr. Jaruco lve.",7.35p,5.35p,4.30p,1.30p,11.35a,,8.20a,,*10.25a,*8.30,,*1.40p,*4.40p,*6.25p
+Bainoa,0,0,"lve. Hershey arr.",*7.10p,*4.10p,[PM],[PM],*11.10a,a8.30a,[AM],6.50a,[AM],10.52a,12.10p,3.52p,6.50p,[PM]
+Bainoa,13,8,Caraballo,7.33p,4.28p,,,11.33a,8.50a,,6.30a,,10.30a,11.45a,3.33p,6.30p,
+Bainoa,18,11,"arr. Bainoa lve.",,,,,,– –,,,,,– –,*3.23p,,
+Bainoa,32,20,"ar. Central San Antonio lv.",,,,,,a9.40a,,,,,a11.00a,,,
+Sta. Cruz,0,0,Jibacoa,7.53p,4.47p,,,11.53a,*8.36a,,6.08a,,10.08a,,3.27p,6.08p,
+Sta. Cruz,7,4,Sta. Cruz del Norte,8.03p,4.57p,,,12.03p,*8.46a,,*5.56a,,*9.56a,,*3.15p,*5.56p,
