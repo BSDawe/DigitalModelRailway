@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 358). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 359). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -375,6 +375,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 359: Santo Domingo - Sagua on track (OSM ways sent by Brendan).
 - 358: Navajas, Union and Jovellanos at their OSM stations on the Havana - Cardenas line.
 - 357: IRCA Ocos branch on Brendan's trace.
 - 356: Brendan's Cuban gap traces: Cojimar branch on track.

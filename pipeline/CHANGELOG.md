@@ -4196,3 +4196,6 @@ SP system fixes from Brendan's review:
 ## Version 358 (6 Dec 2026)
 - Navajas at its OSM station (node/2834328923) on every line (Brendan): the Havana - Cardenas line had rejected it and placed Navajas by mileage about 4 km east, because Union's station did not fit the traced miles. Union de Reyes, Navajas and Jovellanos are now hand points on that line (OSM stations), routed through them; 107.8 mi traced, 106.0 (adjusted) printed.
 - Brendan's Torriente piece filed (brendan_links.geojson): the old line now reaches about 22.568 N 81.203 W; about 7.0 km to the Jaguey Grande track (22.537 N 81.144 W) still missing, so Navajas - Jaguey stays dashed.
+
+## Version 359 (6 Dec 2026)
+- Santo Domingo - Sagua on track (Brendan sent OSM ways 997577387, abandoned, and 613951977, disused, missing from his export; filed in brendan_links.geojson): the Eastern Division traces 114.5 mi against 108 printed, no dashed stretch. Only Navajas - Jaguey (about 7 km near Jaguey Grande) is still dashed in Cuba.
