@@ -9,6 +9,9 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # key -> [(name, desc, own, [[lon, lat], ...])]: ties onto another railway's track, drawn in its colour
 EXTRA = {'tcgb': [('Gila Bend junction to Gila (SP)', 'Southern Pacific main line from the junction to the SP station (Claude: along the SP line on file)', 'sp',
                    [[-112.7091694233609, 32.9473114488769], [-112.725702, 32.944401]])]}
+# key -> [(KML beside the KMZ, own, name, start point)]: another railway's line, cut from the start point (where it meets this one) to its end
+EXTRA_KML = {'mne': [('CO_Baldwin_Traverse_City.kml', 'co', 'C&O Kaleva to Traverse City (Mississippi Rails, Baldwin - Traverse City; sent by Brendan, 5 Dec 2026: the C&O link of the M&NE advertisement)',
+                      (-86.01197375637108, 44.375022122931256))]}         # the C&O / M&NE crossing at Kaleva
 def main(kmz, key, names):
     t = zipfile.ZipFile(kmz).read('doc.kml').decode('utf-8')
     feats = []
@@ -22,6 +25,12 @@ def main(kmz, key, names):
     if names: feats.sort(key=lambda f: next(i for i, n in enumerate(names) if f['properties']['name'].startswith(n)))
     for nm, ds, own, pts in EXTRA.get(key, []):
         feats.append(dict(type='Feature', properties=dict(name=nm, desc=ds, own=own), geometry=dict(type='LineString', coordinates=pts)))
+    from shapely.geometry import LineString, Point
+    for fn, own, nm, start in EXTRA_KML.get(key, []):
+        c = [tuple(map(float, p.split(',')[:2])) for p in re.search(r'<coordinates>(.*?)</coordinates>', open(os.path.join(os.path.dirname(kmz), fn)).read(), re.S).group(1).split()]
+        A = LineString(c); fa = A.project(Point(start)); i = next(k for k in range(len(c)) if A.project(Point(c[k])) > fa)
+        feats.append(dict(type='Feature', properties=dict(name=nm, desc='Mississippi Rails trace, cut at the junction', own=own),
+                          geometry=dict(type='LineString', coordinates=[list(start)] + [list(p) for p in c[i:]])))
     out = os.path.join(HERE, 'traces', 'shortlines', key + '.geojson')
     json.dump(dict(type='FeatureCollection', features=feats), open(out, 'w'), separators=(',', ':'))
     print(out, len(feats), 'pieces:', '; '.join(f['properties']['name'] for f in feats))

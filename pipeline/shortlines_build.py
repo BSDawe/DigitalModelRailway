@@ -28,6 +28,7 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
 TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
+# M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
 SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),     # the SP depot (Brendan); sp_lines HAND has the same point
           'Willits, Calif.': ('SP_WILLITS_CA', (-123.3506, 39.4103)),           # Willits depot (NWP; Claude, approximate); sp_lines HAND has the same point
           'Quincy Junction, Calif.': ('WP_QUINCY_JCT_CA', (-120.8898, 39.9597)),  # the WP station
@@ -52,7 +53,7 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
         'cwr': {'Fort Bragg, Calif.': _c('cwr', 0, 0), 'Alpine, Calif.': _c('cwr', 0, -1)},
         'tcgb': {'Ajo, Ariz.': _c('tcgb', 0, 0)},                                  # the trace end in Ajo (Claude: the depot, approximate)
         'mne': {'Manistee (River St.), Mich.': _c('mne', 0, 0),                    # the trace end (Claude, approximate: River Street station wanted)
-                'Kaleva, Mich.': (-86.01515901753449, 44.37385976055275),           # the track nearest the village (Claude, approximate)
+                'Kaleva, Mich.': (-86.01197375637108, 44.375022122931256),          # the C&O / M&NE crossing (Claude: the station there, approximate)
                 'Traverse City, Mich.': _c('mne', 0, -1),                          # the trace end (printed: the C&O station; Claude, approximate)
                 "Hatch's, Mich.": _c('mne', 1, 0), 'Northport, Mich.': _c('mne', 1, -1),
                 'Solon, Mich.': (-85.7622469108093, 44.80836507455414),             # the main line at the Provemont branch

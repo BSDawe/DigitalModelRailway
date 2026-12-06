@@ -4145,3 +4145,8 @@ SP system fixes from Brendan's review:
   - Stewartstown: New Freedom - Stewartstown, Pa., the mixed train only (the other trips and all of Stewartstown - Fawn Grove are motor buses). Eastern time. 7.1 mi traced, 8 printed.
 - New kinds TG, MN, MO, ST; colours Claude's picks (#B8692E copper, #2E6B5E, #A8324F, #4F6D2A). Feed agencies carry their own time zones. ab_lines.TZ_SHIFT gains 'E' (Eastern, -3 h) at run time in shortlines_build.py. New tool tools/shortlines_import.py (KMZ to traces/shortlines/<key>.geojson). KMZs and scans in the private repo.
 - Approximate points (Claude): Ajo, Manistee (River St.), Kaleva, Traverse City (the C&O station printed), Cedar City; the other intermediate stations by printed mileage.
+
+## Version 349 (5 Dec 2026)
+- Manistee & Northeastern Nos. 1 / 4 run Kaleva - Traverse City over the Chesapeake & Ohio (Mississippi Rails Baldwin - Traverse City trace, sent by Brendan; KML in the private repo, the Kaleva - Traverse City part in traces/shortlines/mne.geojson): 37.1 mi traced, 38 printed; the dashed estimate is gone. Kaleva moved to the C&O / M&NE crossing (approximate).
+- New track-only owner 'co', Chesapeake & Ohio, dark blue #1F3F8F (dark theme #8FA8E8; Claude's pick); in the colour guide (tools/legend.py TRACK_ONLY) and station panels (C&O).
+- All the short-line traces of Versions 348 - 349 are Mississippi Rails (Tony Howe and David Price), as Brendan confirmed.

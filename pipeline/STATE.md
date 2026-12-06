@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 5 December 2026 (Version 348). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 5 December 2026 (Version 349). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -373,6 +373,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 349: M&NE Kaleva - Traverse City on the C&O (Mississippi Rails trace); C&O track colour.
 - 348: four short lines: Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown.
 - 347: Sun-Tan Special panel reads "Sundays and Holiday Mondays".
 - 346: Key A Poplar St. at Brendan's point.
