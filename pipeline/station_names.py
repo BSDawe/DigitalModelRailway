@@ -92,9 +92,10 @@ NAMED = {
 BY_NAME = {'Davie Street': ('Davie Street', 'Vancouver'), 'Vancouver': ('Carrall Street', 'Vancouver')}   # gid-less: the B.C. Electric     # B.C. Electric stations without ids on the page
 # railway abbreviations, by the label of the line that owns the track (CPR subsidiaries keep their own) and then by track owner
 ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South Shore & Atlantic': 'DSS&A', 'Esquimalt & Nanaimo': 'E&N', 'Quebec Central': 'QC',
-              'Dominion Atlantic': 'DAR', 'Saratoga & Encampment Valley': 'SE&V', 'Laramie, North Park & Western': 'LNP&W', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN'}
+              'Dominion Atlantic': 'DAR', 'Saratoga & Encampment Valley': 'SE&V', 'Laramie, North Park & Western': 'LNP&W', 'Spokane International': 'SI', 'Central Vermont': 'CV', 'Grand Trunk Western': 'GTW', 'Canadian National': 'CN',
+              'Cuba Railroad': 'Cuba RR', 'Cuba Northern Railways': 'Cuba Northern', 'Guantanamo & Western': 'G&W'}
 ABBR_OWN = {'cssb': 'CSS&SB', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P', 'panrr': 'Panama RR',   # Brendan, 30 Nov 2026 (was Milwaukee)
-            'up': 'UP', 'sp': 'SP', 'wp': 'WP', 'cks': 'CK&S', 'qrr': 'Quincy RR', 'hcr': 'Hershey', 'gtr': 'Guantanamo RR', 'crr': 'Cuba RR', 'cnr': 'Cuba Northern', 'urh': 'URH', 'gw': 'G&W', 'co': 'C&O', 'tcgb': 'TC&GB', 'mne': 'M&NE', 'mo': 'M&O', 'ssr': 'Stewartstown RR', 'tsr': 'Tidewater Southern', 'vs': 'V&S', 'yw': 'Yreka Western', 'vt': 'V&T', 'cwr': 'California Western', 'atsf': 'Santa Fe', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
+            'up': 'UP', 'sp': 'SP', 'wp': 'WP', 'cks': 'CK&S', 'qrr': 'Quincy RR', 'hcr': 'Hershey', 'gtr': 'Guantanamo RR', 'crr': 'Cuba RR', 'urh': 'URH', 'gw': 'G&W', 'co': 'C&O', 'tcgb': 'TC&GB', 'mne': 'M&NE', 'mo': 'M&O', 'ssr': 'Stewartstown RR', 'tsr': 'Tidewater Southern', 'vs': 'V&S', 'yw': 'Yreka Western', 'vt': 'V&T', 'cwr': 'California Western', 'atsf': 'Santa Fe', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
             'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
@@ -107,7 +108,7 @@ OWNER_NAME = {'KEY': 'Key System', 'WP': 'Western Pacific', 'CRI&P': 'Rock Islan
               'B&M': 'Boston & Maine', 'New Haven': 'New York, New Haven & Hartford', 'PRR': 'Pennsylvania Railroad', 'B&O': 'Baltimore & Ohio', 'LV': 'Lehigh Valley',
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',
-              'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}
+              'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'Cuba RR': 'Cuba Railroad', 'Cuba Northern': 'Cuba Northern Railways', 'G&W': 'Guantanamo & Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}
 TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|Alaska|D\.\s?C|N\.\s?Dak|S\.\s?Dak|Iowa|Mo|Utah|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|Tex|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D|Cuba)\.?$')
 STREET = re.compile(r'\b(St\.|Street|Avenue|Ave\.|Road|Rd\.)$')
 import os as _os
@@ -170,7 +171,7 @@ def apply(viz, gt):
         if not owners[g]: return None
         o = owners[g].most_common(1)[0][0]
         lab = max((n, l) for (oo, l), n in labels[g].items() if oo == o)[1]
-        return ABBR_LABEL.get(lab) if o in ('cp', 'cn') and lab in ABBR_LABEL else ABBR_OWN.get(o, o.upper())
+        return ABBR_LABEL.get(lab) if o in ('cp', 'cn', 'crr') and lab in ABBR_LABEL else ABBR_OWN.get(o, o.upper())
     # places with more than one station: same base name within 25 km, different ids (steam railways only; landings and the B.C. Electric keep their names)
     km = lambda a, b: math.hypot((a[0] - b[0]) * 111.3 * math.cos(math.radians(a[1])), (a[1] - b[1]) * 111.0)
     water = {s.get('gid') for L in lines if L.get('water') or L.get('kind') in ('v', 'O') for s in L['stations']}

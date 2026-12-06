@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 362).
+Last updated 6 December 2026 (Version 363).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -10,7 +10,7 @@ Last updated 6 December 2026 (Version 362).
 
 ## Waiting for Brendan
 - [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company still to come). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
-  - Consolidated Railroads of Cuba (built V362; colours purple / orange-brown are Claude's picks): held for Brendan: the Nuevitas branch (no A.M. / P.M. printed), the Bayamo Line and the Bayamo - Palma Soriano - San Luis block (numbers don't follow the column rule), No. 108 and the Holguin / Antilla shuttles at Alto Cedro, Cunagua. Dashed: Ponupo - Cristo and Moron - San Fernando (no OSM track). A.M. assumed for Nos. 166, 83 and No. 39 beyond Moron. The through cars Havana - Santiago on URH 1 / 2 with Cuba RR 1 / 2 (notes only).
+  - Consolidated Railroads of Cuba (built V362; one livery for the Cuba RR, Cuba Northern and G&W since V363, purple, Claude's pick): held for Brendan: the Nuevitas branch (no A.M. / P.M. printed), the Bayamo Line and the Bayamo - Palma Soriano - San Luis block (numbers don't follow the column rule), No. 108 and the Holguin / Antilla shuttles at Alto Cedro, Cunagua. Dashed: Ponupo - Cristo and Moron - San Fernando (no OSM track). A.M. assumed for Nos. 166, 83 and No. 39 beyond Moron. The through cars Havana - Santiago on URH 1 / 2 with Cuba RR 1 / 2 (notes only).
   - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar): open: the Alacranes branch service (not entered); all on track since V360; Brendan's fuller OSM export in use since V361; Nos. 207 / 210 Cardenas - Guareiras route unknown (shortest track, 34.1 mi; 45 printed); the printed miles south of Navajas (adjusted in the build table); Aguada, Rodas, Palmira, Camajuani by mileage (Union, Navajas, Jovellanos at OSM stations since V358); the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
   - Hershey (built V351): Central San Antonio point wanted (the Wednesday trains, not drawn). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): an Isabel point (and Jamaica) for the Isabel train.
@@ -404,6 +404,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 363 (6 Dec 2026)
+- Cuba Railroad, Cuba Northern and Guantanamo & Western in the Consolidated livery, named by subsidiary (Brendan).
 ### Done in Version 362 (6 Dec 2026)
 - Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built.
 ### Done in Version 361 (6 Dec 2026)

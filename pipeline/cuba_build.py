@@ -33,10 +33,11 @@ AG = {'URH': ('United Railways of Havana', 'https://en.wikipedia.org/wiki/United
       'GTR': ('Guantanamo Railroad', 'https://en.wikipedia.org/wiki/Guant%C3%A1namo'),
       'CRR': ('The Cuba Railroad Company (Consolidated Railroads of Cuba)', 'https://en.wikipedia.org/wiki/Cuba_Railroad'),
       'CNR': ('Cuba Northern Railways (Consolidated Railroads of Cuba)', 'https://en.wikipedia.org/wiki/Consolidated_Railroads_of_Cuba')}
-KIND = {'URH': ('UH', 'United Railways of Havana', 'urh', '8E2B3A'), 'GW': ('GW', 'Guantanamo & Western', 'gw', '3E7A6E'),
+KIND = {'URH': ('UH', 'United Railways of Havana', 'urh', '8E2B3A'), 'GW': ('KC', 'Guantanamo & Western', 'crr', '6A3D9A'),   # a Consolidated subsidiary (Brendan, 6 Dec 2026)
+       
         'HCR': ('HC', 'Hershey Cuban Railway', 'hcr', '5C3317'),          # an interurban; Hershey chocolate brown (Brendan, 6 Dec 2026)
         'GTR': ('GT', 'Guantanamo Railroad', 'gtr', '456990'),
-        'CRR': ('KC', 'Cuba Railroad', 'crr', '6A3D9A'), 'CNR': ('KN', 'Cuba Northern Railways', 'cnr', 'C46A1B')}   # Claude's picks
+        'CRR': ('KC', 'Cuba Railroad', 'crr', '6A3D9A'), 'CNR': ('KC', 'Cuba Northern Railways', 'crr', '6A3D9A')}   # one livery for the Consolidated Railroads of Cuba, labels by subsidiary (Brendan, 6 Dec 2026; the purple is Claude's pick)
 norm = lambda s: re.sub(r'[^a-z ]', '', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).strip()
 RANK = {'city': 0, 'town': 1, 'village': 2, 'suburb': 3, 'hamlet': 4, 'locality': 5, 'neighbourhood': 6}
 PL = {}

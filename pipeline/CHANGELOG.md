@@ -4216,3 +4216,6 @@ SP system fixes from Brendan's review:
   - Dashed: Ponupo - Cristo (9.2 mi; no OSM track at Ponupo or into La Maya) and Moron - San Fernando (4.4 mi).
   - Held: Nuevitas branch (no A.M. / P.M.), the Bayamo Line and Bayamo - San Luis block (numbers don't follow the column rule), No. 108 and the Holguin / Antilla shuttles at Alto Cedro, Cunagua.
 - Route descriptions: specs with per-row time zones and their own time-zone note (Cuba, the short lines) said "Pacific time."; they now give their note (ab_lines.py).
+
+## Version 363 (6 Dec 2026)
+- Consolidated Railroads of Cuba drawn as one company (Brendan: subsidiaries share the parent's livery, trains and stations name the subsidiary): the Cuba Railroad, the Cuba Northern Railways and the Guantanamo & Western are all kind KC, track owner crr, purple #6A3D9A (Claude's pick); the G&W teal and the Cuba Northern orange are gone. "On the line" heading and colour guide: Consolidated Railroads of Cuba. Train panels give the subsidiary (line label); station panels "Cuba Northern Mile ...", "G&W Mile ...", "Cuba Northern Railways station" (LABEL_BADGE in the page; ABBR_LABEL / OWNER_NAME in station_names.py). GTFS agencies stay separate (CRR, CNR, GW).
