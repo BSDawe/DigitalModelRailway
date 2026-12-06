@@ -4202,3 +4202,7 @@ SP system fixes from Brendan's review:
 
 ## Version 360 (6 Dec 2026)
 - Navajas - Jaguey on track (Brendan's Torriente - Jaguey Grande piece): 20.9 mi traced, 22.0 printed. No dashed track left on the Cuban lines built so far. (cuba_build.py also now accepts disused, narrow-gauge and razed OSM ways, for Brendan's fuller re-export: his first export has none.)
+
+## Version 361 (6 Dec 2026)
+- Cuba: Brendan's fuller OSM track export (Cuba_Export_2.kml, private; 306 more ways than the first: 268 disused, 14 under construction, 11 narrow gauge, lifecycle-tagged), converted into traces/cuba/Cuba_OSM_Export.geojson. cuba_build.py takes rail, abandoned, disused, narrow gauge, razed, preserved, and ways with abandoned: / disused:railway=rail.
+- Only change on the map: Nos. 207 / 210 Cardenas - Guareiras (route not printed) now take the shortest track, 34.1 mi (was 39.3; 45 printed).

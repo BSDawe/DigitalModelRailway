@@ -5,7 +5,7 @@
 Not built yet (transcribed in timetables_cuba/, see its notes): the Southern Line beyond Union (urh_t002b, urh_t002c: the Alacranes / Jaguey rows do not read as one line),
 the Eastern Division block (urh_t004), Nos. 23 / 24, the Batabano and Alquizar footnote services, the Consolidated Railroads of Cuba (crc_*: raw positional transcriptions to
 interpret), the Hershey interurban (hershey_p78_raw.csv) and the Guantanamo Railroad (departures only).
-Track: Brendan's OSM export (traces/cuba/Cuba_OSM_Export.geojson, private; rail, abandoned, disused, narrow gauge and razed ways; yards, sidings and crossovers at a higher cost). Stations: the OSM place of that name
+Track: Brendan's OSM export (traces/cuba/Cuba_OSM_Export.geojson, private; since V361 his second, fuller export Cuba_Export_2.kml converted; rail, abandoned, disused, narrow gauge and razed ways; yards, sidings and crossovers at a higher cost). Stations: the OSM place of that name
 inside the line's box (towns before hamlets), else printed mileage; Havana Central Station at Brendan's point. Cuban time = U.S. Eastern Standard: shown three hours earlier.
 Colours are Claude's picks."""
 import csv, json, os, re, unicodedata
@@ -66,7 +66,8 @@ def finder(box, hand={}):
     return f
 # track
 _F = [f for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export.geojson')))['features']
-      if f['properties'].get('railway') in ('rail', 'abandoned', 'disused', 'narrow_gauge', 'razed')]
+      if f['properties'].get('railway') in ('rail', 'abandoned', 'disused', 'narrow_gauge', 'razed', 'preserved')
+      or (f['properties'].get('railway') is None and 'rail' in (f['properties'].get('abandoned:railway'), f['properties'].get('disused:railway')))]
 _B = json.load(open(os.path.join(HERE, 'traces', 'cuba', 'brendan_links.geojson')))['features']   # Brendan's traces (public): Cojimar branch, gap pieces
 def _feed(add):
     for f in _B: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
