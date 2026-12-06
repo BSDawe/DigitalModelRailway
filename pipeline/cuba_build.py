@@ -105,7 +105,8 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('gw', 'GW', 'gw_t001', (-75.95, -75.1, 20.05, 20.35), 'G&W', 'San Luis – Guantanamo', ['to Guantanamo', 'to San Luis'], force=[('San Luis, Cuba', 'Jutinicu, Cuba')]),
          spec('hcr', 'HCR', 'hcr_t001', (-82.4, -81.5, 22.95, 23.25), 'Hershey', 'Casa Blanca – Hershey – Matanzas', ['to Matanzas', 'to Casa Blanca'],
               hand={'Matanzas, Cuba': (-81.574, 23.052)}),   # the Hershey station, Matanzas (Versalles), OSM station
-         spec('hcrj', 'HCR', 'hcr_t002', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Hershey – Jaruco', ['to Jaruco', 'to Hershey']),
+         spec('hcrj', 'HCR', 'hcr_t002', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Hershey – Jaruco', ['to Jaruco', 'to Hershey'],
+              hand={'Jaruco, Cuba': (-82.0065413, 23.0420528)}),   # the Hershey station (OSM), north of the diamond with the URH; no connection used (Brendan, 6 Dec 2026)
          spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa', 'to Hershey'], cols=['d8', 'd6', 'd4', 'x1', 'u1', 'u3', 'u5', 'u7'], a='Hershey, Cuba', b='Bainoa, Cuba'),   # Central San Antonio (Wednesdays) not located
          spec('hcrs', 'HCR', 'hcr_t004', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Jibacoa – Sta. Cruz del Norte', ['to Sta. Cruz del Norte', 'to Jibacoa']),
          spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca']),

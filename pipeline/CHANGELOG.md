@@ -4182,3 +4182,6 @@ SP system fixes from Brendan's review:
   - Eastern Division (urh_t004): Cienfuegos - Cruces - Santo Domingo - Sagua - Camajuani - Remedios - Caibarien, Nos. 25 - 28, 3, 4, 23, 115, 116 (29 / 30 stay on the Cienfuegos - Santa Clara line); Camajuani - Placetas sections of 3 / 4 (urh_t004p). Santo Domingo - Sagua DASHED (no OSM track; forcing found a 45 mi detour). Sleeper and through-car links to Nos. 1 / 2 / 3 / 4 left in the notes.
   - Havana - Batabano (urh_t006b, six each way, arrivals estimated at 80 min; route the shortest track, 37.9 mi) and the Havana - Alquizar gas cars (urh_t006a, motor trains, calls and times from Nos. 15 / 14).
 - Still placed by mileage: Union and Navajas on the through line (their stations do not fit the traced miles), Aguada, Rodas, Palmira, Camajuani.
+
+## Version 355 (6 Dec 2026)
+- Hershey Jaruco trains end at the Hershey's own Jaruco station (OSM station, north of the diamond with the United Railways; Brendan: no wye there, the connecting track probably not used), not at the URH station over the connecting track. Hershey - Jaruco now 8.4 mi traced, 7.5 printed.
