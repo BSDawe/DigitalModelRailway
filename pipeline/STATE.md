@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 5 December 2026 (Version 347). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 5 December 2026 (Version 348). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -110,7 +110,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
-| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern) | – | shortlines_build.py, timetables_shortlines/, traces/shortlines/ |
+| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
@@ -373,6 +373,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 348: four short lines: Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown.
 - 347: Sun-Tan Special panel reads "Sundays and Holiday Mondays".
 - 346: Key A Poplar St. at Brendan's point.
 - 345: Key System stops at Brendan's points, his reroutes, one 32nd St.
@@ -406,7 +407,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.
 - 316: Oakland - Newark on Brendan's San Leandro link.
 - 315: SP de Mexico Empalme - Guaymas shuttle.
-- 314: SP Table 110, the Peninsula commute (26 trains each way).
 
 ## After each version
 

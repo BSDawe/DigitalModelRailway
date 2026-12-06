@@ -1,0 +1,12 @@
+# Tucson, Cornelia & Gila Bend Railroad (Douglas, Ariz.), Official Guide, May 1948 (table dated March, 1948; Mountain time). Connection: Southern Pacific Lines at Gila.
+# Signs: double dagger daily except Sunday, mixed train (both trains). Mountain time as printed (Arizona keeps Mountain Standard time). Mississippi Rails track (traces/shortlines/);
+# Official Guide image from Brendan, 5 Dec 2026 (private repo scans/og1948_shortlines/). Gila: the SP station (gid shared with the SP lines).
+#train col=No2 num=2 dir=down days="ex Sun" kind=mixed note="Tucson, Cornelia & Gila Bend mixed train No. 2, Ajo 4.50 a.m. - Gila 6.48 a.m., daily except Sunday (Official Guide, May 1948; Mountain time as printed)."
+#train col=No1 num=1 dir=up days="ex Sun" kind=mixed note="Tucson, Cornelia & Gila Bend mixed train No. 1, Gila 7.50 a.m. - Ajo 10.00 a.m., daily except Sunday (Official Guide, May 1948; Mountain time as printed)."
+mile,station,principal,prov,tz,No2,No1
+0,"Ajo, Ariz.",1,AZ,M,lv 4.50a,ar 10.00a
+5.8,"Childs, Ariz.",0,AZ,M,5.18a,9.39a
+12.8,"Rocky Point, Ariz.",0,AZ,M,5.35a,9.13a
+19.8,"Midway, Ariz.",0,AZ,M,5.52a,8.56a
+31.7,"Black Gap, Ariz.",0,AZ,M,6.19a,8.24a
+43.3,"Gila, Ariz.",1,AZ,M,ar 6.48a,lv 7.50a

@@ -1,0 +1,16 @@
+# Manistee & Northeastern Railway, Official Guide, May 1948: Northport Branch (table dated March, 1948; Eastern Standard time).
+# Signs: dagger daily except Sunday; f stops on signal or to leave passengers. Not entered: Rennies (freight service only). Eastern Standard time as printed.
+# Mississippi Rails track (traces/shortlines/); Official Guide image from Brendan, 5 Dec 2026 (private repo scans/og1948_shortlines/).
+#train col=No8 num=8 dir=down days="ex Sun" kind=passenger note="Manistee & Northeastern No. 8, Traverse City 1.45 p.m. - Northport 3.21 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+#train col=No9 num=9 dir=up days="ex Sun" kind=passenger note="Manistee & Northeastern No. 9, Northport 3.45 p.m. - Traverse City 5.20 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+mile,station,principal,prov,tz,No8,No9
+0,"Traverse City, Mich.",1,MI,E,lv 1.45p,ar 5.20p
+6,"Hatch's, Mich.",0,MI,E,2.05p,5.00p
+8,"Heimforth, Mich.",0,MI,E,f2.11p,f4.54p
+9,"Bingham, Mich.",0,MI,E,f2.17p,f4.48p
+12,"Keswick, Mich.",0,MI,E,f2.23p,f4.42p
+13,"Leelanau, Mich.",0,MI,E,f2.28p,f4.37p
+17,"Sutton's Bay, Mich.",1,MI,E,2.44p,4.26p
+20,"Manseau, Mich.",0,MI,E,f2.56p,f4.13p
+24,"Omena, Mich.",0,MI,E,3.05p,4.01p
+29,"Northport, Mich.",1,MI,E,ar 3.21p,lv 3.45p

@@ -4136,3 +4136,12 @@ SP system fixes from Brendan's review:
 
 ## Version 347 (5 Dec 2026)
 - Sun-Tan Special: the train panel reads "Sundays and Holiday Mondays" (Brendan); DAY_TEXT in the page template, by trip id (the trips still run every Sunday and Monday).
+
+## Version 348 (5 Dec 2026)
+- Four U.S. short lines from the Official Guide, May 1948 (Brendan's images and Mississippi Rails KMZs; with these, every railway before the Bangor & Aroostook in the Guide is done except the Cuban ones), added to shortlines_build.py:
+  - Tucson, Cornelia & Gila Bend: Ajo - Gila, Ariz., mixed trains Nos. 1 / 2, daily except Sunday (March 1948 table; Mountain time, shown an hour earlier). Gila is the SP station (gid SP_GILA_AZ); the 1.6 km from the junction to the station is drawn as SP track (tools/shortlines_import.py EXTRA). 45.1 mi traced, 43.3 printed.
+  - Manistee & Northeastern: main line Manistee (River St.) - Kaleva - Traverse City (Nos. 1 - 4), Northport Branch (Nos. 8 / 9), Cedar City Branch (Nos. 6 / 7, Tuesday, Thursday and Saturday). Eastern Standard time, shown three hours earlier. Freight-only stations (Filer City, Onekama, Rennies) and the Pere Marquette Depot (no train calls) left out. Kaleva - Traverse City is a DASHED straight estimate (32.9 mi straight, 38 printed): the Guide says the Chesapeake & Ohio was used between Kaleva and Traverse City, and the M&NE's own line on file is far longer; a C&O trace is wanted. Manistee - Kaleva 18.1 mi traced, 20 printed.
+  - Manchester & Oneida: Manchester - Oneida, Ia., three round trips daily except Sunday (January 18, 1948 table; Central time). Oneida is the Milwaukee Road station (gid MILW_ONEIDA_IA).
+  - Stewartstown: New Freedom - Stewartstown, Pa., the mixed train only (the other trips and all of Stewartstown - Fawn Grove are motor buses). Eastern time. 7.1 mi traced, 8 printed.
+- New kinds TG, MN, MO, ST; colours Claude's picks (#B8692E copper, #2E6B5E, #A8324F, #4F6D2A). Feed agencies carry their own time zones. ab_lines.TZ_SHIFT gains 'E' (Eastern, -3 h) at run time in shortlines_build.py. New tool tools/shortlines_import.py (KMZ to traces/shortlines/<key>.geojson). KMZs and scans in the private repo.
+- Approximate points (Claude): Ajo, Manistee (River St.), Kaleva, Traverse City (the C&O station printed), Cedar City; the other intermediate stations by printed mileage.

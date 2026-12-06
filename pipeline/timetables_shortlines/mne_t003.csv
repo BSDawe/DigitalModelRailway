@@ -1,0 +1,12 @@
+# Manistee & Northeastern Railway, Official Guide, May 1948: Cedar City Branch (table dated March, 1948; Eastern Standard time).
+# Signs: natural sign (Nos. 6 / 7) Tuesday, Thursday and Saturday; f stops on signal or to leave passengers. Not entered: Rennies (freight service only).
+# Eastern Standard time as printed. Mississippi Rails track (traces/shortlines/: Traverse City - Hatch's - Solon on the main line, Solon - Cedar City on the Provemont branch);
+# Official Guide image from Brendan, 5 Dec 2026 (private repo scans/og1948_shortlines/).
+#train col=No6 num=6 dir=down days="Tue,Thu,Sat" kind=passenger note="Manistee & Northeastern No. 6, Traverse City 10.30 a.m. - Cedar City 11.15 a.m., Tuesday, Thursday and Saturday (Official Guide, May 1948; Eastern Standard time as printed)."
+#train col=No7 num=7 dir=up days="Tue,Thu,Sat" kind=passenger note="Manistee & Northeastern No. 7, Cedar City 11.30 a.m. - Traverse City 12.15 p.m., Tuesday, Thursday and Saturday (Official Guide, May 1948; Eastern Standard time as printed)."
+mile,station,principal,prov,tz,No6,No7
+0,"Traverse City, Mich.",1,MI,E,lv 10.30a,ar 12.15p
+6,"Hatch's, Mich.",0,MI,E,10.50a,f11.56a
+9,"Fouch, Mich.",0,MI,E,f10.56a,f11.49a
+11,"Solon, Mich.",0,MI,E,11.05a,11.40a
+14,"Cedar City, Mich.",1,MI,E,ar 11.15a,lv 11.30a

@@ -1,0 +1,17 @@
+# Manistee & Northeastern Railway (Manistee, Mich.), Official Guide, May 1948: Main Line (table dated March, 1948; Eastern Standard time).
+# Signs: dagger daily except Sunday (every train); f stops on signal or to leave passengers; -- (Nos. 1 / 2 at Douglas and Onekama Junction, every train at the Pere Marquette
+# Depot): does not call. Not entered: Filer City and Onekama (freight service only); Pere Marquette Depot (no train calls). Traverse City: the Chesapeake & Ohio station, as printed.
+# Kaleva - Traverse City: 38 mi printed; the Guide's footnote: Chesapeake and Ohio used as intermediate link between Kaleva and Traverse City (drawn on the M&NE track on file).
+# Eastern Standard time as printed. Mississippi Rails track (traces/shortlines/); Official Guide image from Brendan, 5 Dec 2026 (private repo scans/og1948_shortlines/).
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Manistee & Northeastern No. 1, Manistee 10.40 a.m. - Kaleva 11.25 a.m. - Traverse City 1.01 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Manistee & Northeastern No. 3, Manistee 6.15 p.m. - Kaleva 7.05 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Manistee & Northeastern No. 2, Kaleva 12.15 p.m. - Manistee 12.57 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=passenger note="Manistee & Northeastern No. 4, Traverse City 6.38 p.m. - Kaleva 8.00 p.m. - Manistee 8.42 p.m., daily except Sunday (Official Guide, May 1948; Eastern Standard time as printed)."
+mile,station,principal,prov,tz,No1,No3,No2,No4
+0,"Manistee (River St.), Mich.",1,MI,E,lv 10.40a,lv 6.15p,ar 12.57p,ar 8.42p
+8,"Douglas, Mich.",0,MI,E,,f6.33p,,f8.25p
+10,"Onekama Junction, Mich.",0,MI,E,,f6.38p,,f8.22p
+12,"Norwalk, Mich.",0,MI,E,11.09a,6.45p,12.33p,8.18p
+15,"Chief Lake, Mich.",0,MI,E,11.15a,6.53p,12.25p,8.10p
+20,"Kaleva, Mich.",1,MI,E,11.25a,ar 7.05p,lv 12.15p,8.00p
+58,"Traverse City, Mich.",1,MI,E,ar 1.01p,,,lv 6.38p
