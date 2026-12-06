@@ -10,6 +10,8 @@ the page.
   reproduced here; the transcriptions in `pipeline/` are of the times only. (Sources of the other scans still to be recorded.)
 - Union Steamship Co. of B.C. Sailing Guide No. 138 (31 May 1948), via ferriesbc.proboards.com.
 - Gulf Islands Ferry Co. 1941 summer schedule (Brendan Dawe's copy).
+- Key System public timetables, 1948 (transbay A, B, C, E and F lines), from the archives of the **Western Railway Museum**, Suisun City,
+  California ([wrm.org](https://www.wrm.org)), sent by Cambridge Lutece. The scans are not reproduced; the times at stops between the timing points are estimated.
 - Some services are reconstructed from described frequencies or estimated; each says so in its notes on the map.
 
 ## Track
@@ -23,6 +25,8 @@ the page.
   ["Canadian Northern Railway"](https://en.wikipedia.org/wiki/Canadian_Northern_Railway) and
   ["Grand Trunk Pacific Railway"](https://en.wikipedia.org/wiki/Grand_Trunk_Pacific_Railway), CC BY-SA.
 - Abandoned and disused lines in Saskatchewan, Manitoba, the Maritimes and Newfoundland from **OpenStreetMap**, © OpenStreetMap contributors, ODbL.
+- Key System and Southern Pacific East Bay Electric lines from the 1927 maps in Wikipedia (CC BY-SA); the Key System's routing after 1941
+  as explained by **Alexander Rapp**.
 - Kettle Valley line: [kettlevalleyrailway.ca](https://www.kettlevalleyrailway.ca/map.html).
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 
@@ -32,3 +36,12 @@ the page.
 - Washington place names: Washington State Department of Ecology's copy of the U.S. Geological Survey GNIS.
 - Lakes, rivers and coast: **Statistics Canada** (Open Government Licence – Canada) and the Washington State Department of Ecology.
 - Province, state and international borders: **Natural Earth** 1:10m (public domain).
+
+## Thanks
+
+- **Alexander Rapp**, for details on the Iowa interurbans and for explaining the Key System's routing after 1941.
+- The **Western Railway Museum** (Suisun City, California; [wrm.org](https://www.wrm.org)), for the Key System timetables from its archives.
+- **Cambridge Lutece**, for obtaining and sending the Key System timetables.
+- **Interurban Era** ([interurbanera.com](https://interurbanera.com), [@interurbanera.bsky.social](https://bsky.app/profile/interurbanera.bsky.social)).
+- Ravenna ([@bromaeosaur.bsky.social](https://bsky.app/profile/bromaeosaur.bsky.social)), for the trace of the Texas Electric Railway.
+- Ben S ([@bensh3.bsky.social](https://bsky.app/profile/bensh3.bsky.social)), for pointing the way to the Liberty Bell Route geometry.

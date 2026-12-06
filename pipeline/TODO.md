@@ -2,26 +2,14 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 4 December 2026 (Version 343).
+Last updated 5 December 2026 (Version 344).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
 - [ ] CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct)
 
 ## Waiting for Brendan
-- [ ] Key System transbay (bridge) trains (Brendan, 5 Dec 2026; DON'T BUILD YET): timetables effective January 25, 1948 (unchanged to August 1949) from the Western Railway Museum archives (Cambridge Lutece). PRIVATE: not to be distributed; scans in the private repo only (scans/key_1948/), credit when built (Brendan, 5 Dec 2026): the Western Railway Museum in sources.html AND in every Key System (and later WRM Pacific Electric) train note
-  ("timetable from the Western Railway Museum archives"). Name and link as Brendan gives them (5 Dec 2026): Western Railway Museum, https://www.wrm.org, Suisun City, California; and add to the Thanks section of sources.html (from Brendan's draft doc, added 5 Dec 2026) Cambridge Lutece and the Western Railway Museum,
-  and Interurban Era (https://interurbanera.com, https://bsky.app/profile/interurbanera.bsky.social), who made the introduction. Received 5 Dec 2026: all five transbay lines, A (Oakland - 12th St.), B (Oakland - 22nd St.), C (Piedmont - 40th St.), E (Claremont - 55th St.), F (Berkeley - Shattuck Ave.), Monday - Friday, Saturday, Sundays & holidays (key_A1 ... key_F2.jpg; C1 and F1 weekday tables printed upside down). Track: Brendan's 1927 Wikipedia trace (Key Pier era; needs the Bay Bridge and Transbay Terminal, and the A line beyond Lake Merritt to Havenscourt). Pacific Electric timetables from WRM to follow.
-  Transbay Terminal (Brendan, 5 Dec 2026): Key trains loop through the terminal, in at one end and out the other (a balloon loop, not a stub reversal). Geometry still needed (5 Dec 2026): the Bay Bridge and terminal loop; A beyond Lake Merritt to Havenscourt; F north of Vine St. through the Northbrae tunnel to Solano & The Alameda (ex-SP / IER, not in the Mississippi Rails SP file); C beyond 41st & Piedmont to Oakland Ave.
-  Ex-IER track (Wikipedia, "Interurban Electric Railway", via Brendan 5 Dec 2026): the A was extended in April 1941 over the IER 7th Street - Dutton Avenue line from East 14th St. to
-  Havenscourt Blvd. (cut back in October 1950); the F was extended in August 1941 over the SP Shattuck Avenue line from about Dwight Way to the south end of the Northbrae Tunnel, and in
-  December 1942 through the tunnel to Solano Ave. & The Alameda. The SP Berkeley Branch piece in traces/sp/sp_system.geojson (Shellmound - Berryman's, Vine St.) likely gives
-  Dwight - Vine; still needed: Vine - the tunnel - Solano & The Alameda, and the Dutton Avenue piece. The H (Sacramento St.) ended July 1941: not in 1948 (the 1927 trace's Lines 12 / 14 unused).
-  Out of scope: Key streetcars, the Shipyard Railway (wartime).
-  Traces received 5 Dec 2026 (private repo traces/key/): Wikipedia "Key System commuter trains, 1927" and "East Bay Electric Lines, 1927" (SP). Rule (Brendan, 5 Dec 2026): Key
-  track preferred; SP track only where noted or where the timetable requires it. From the SP file: the F north of Dwight Way (SP Line 12: Shattuck, the Northbrae Tunnel, Solano Ave. to
-  The Alameda) and the A's Dutton Avenue piece to Havenscourt (part of SP Line 2). Bay Bridge and Transbay Terminal loop: Brendan's trace (traces/key/transbay_bridge_brendan.geojson, 5 Dec 2026; joins the Key mole line at -122.3087, 37.8244; trains enter the terminal from the south side; terminal point 37 47 20.67 N, 122 23 47.89 W). A connector (1st Ave. along East 14th St. to the SP line) and C extension (to Oakland Ave.): Brendan's traces, traces/key/key_a_connector_brendan.geojson and
-  key_c_extension_brendan.geojson (5 Dec 2026). GEOMETRY COMPLETE for 1948: ready to build on Brendan's word.
+- [x] Key System transbay trains: BUILT (V344), key_build.py: A, B, C, E, F, each two lines (to / from San Francisco: the terminal balloon loop). Timetables effective January 25, 1948 (Western Railway Museum archives, via Cambridge Lutece; PRIVATE scans in the private repo only, scans/key_1948/), generated by timetables_key/key_gen.py: timing points as printed, stops between estimated by the average minutes; stop positions approximate (by minutes between fixed points). Credits done: WRM in sources.html, CREDITS.md and every Key train note; Thanks: Alexander Rapp (post-1941 routing), WRM, Cambridge Lutece, Interurban Era. Track: Brendan's bridge / terminal loop, A connector, C extension; Wikipedia 1927 Key and SP East Bay maps (public extract traces/key/key_1927_wikipedia.geojson; the full KMLs private). Colour #CF3A1C (Claude's pick, kept apart from the WP orange). To check (Brendan): stop positions; the Yerba Buena Island stop (placed at the east portal) and Army Base (at the bridge junction).
 - [ ] SP public timetable, 1948 (https://streamlinermemories.info/SP/SP48-1TT.pdf; Brendan, 3 Dec 2026): it includes the schedules of a number of small Mexican railways: for a future build.
 - [ ] SP system (V308): BUILT 58 lines (sp_build.py). Track wanted (traces or NTAD exports) for:
   - HELD (not built, mostly no track): Tables 37 (New Iberia - Salt Mine), 39 (Franklin - Cypremort), 45 (Lake Charles - De Ridder), 53 (San Antonio - Brownsville; Houston -
@@ -407,6 +395,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 344 (5 Dec 2026)
+- Key System transbay trains A, B, C, E, F built from the WRM timetables; credits added (sources.html, CREDITS.md, train notes, Thanks).
+
 ### Done in Version 343 (5 Dec 2026)
 - SP Nos. 71 / 72 named the Coast Mail; times checked against the scan.
 

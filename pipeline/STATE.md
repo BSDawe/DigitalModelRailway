@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 4 December 2026 (Version 343). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 5 December 2026 (Version 344). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -108,6 +108,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `pe_build` | pe* (Pacific Electric, 15 lines, simulated) | – | pe_build.py, pe_lines.py, timetables_pe/pe_gen.py and pe_*.csv (generated), traces/pe/pe_wiki.geojson, pe_msr.geojson, pe_oak_knoll_brendan.geojson |
 | `sf_ferry_build` | spf_w, spf_e (SP ferry San Francisco - Oakland Pier) | sp_build (Oakland Pier) | sf_ferry_build.py (sailings in the script, from the train tables' notes) |
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
+| `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
 | `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern) | – | shortlines_build.py, timetables_shortlines/, traces/shortlines/ |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
@@ -372,6 +373,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 344: Key System transbay trains A, B, C, E, F (WRM timetables; key_build.py).
 - 343: SP Nos. 71 / 72 the Coast Mail.
 - 342: SP No. 255 Santa Clara misread removed.
 - 341: SP Nos. 132, 170, 129 no longer doubled (commute tables and Table 107).
@@ -405,7 +407,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 313: the Southern Pacific of Mexico (MexList track); Oakland - Newark by the Fruitvale cutoff and the bay-shore line.
 - 312: the Sun-Tan Special (San Francisco - Santa Cruz Beach, Sundays and Mondays); Watsonville Jct. off a spur.
 - 311: Oakland trains off Alameda; held SP lines released (Tables 53, 64, 68, 69, 91, Douglas line, 357 / 358); Golden State through; Table 69 re-read.
-- 310: SP fixes: stations off spurs (tools/sp_spur_fix.py), Bayshore Cutoff, Salton Sea reroute, San Jose, Monterey, Los Gatos lines; named stations by name at close zoom.
 
 ## After each version
 

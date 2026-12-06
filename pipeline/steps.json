@@ -843,6 +843,31 @@
       ]
     },
     {
+      "name": "key_build",
+      "script": "key_build.py",
+      "inputs": [
+        "ab_lines.py",
+        "ab_table.py",
+        "key_lines.py",
+        "timetables_key/key_gen.py",
+        "timetables_key/key_places.json",
+        "traces/key/transbay_bridge_brendan.geojson",
+        "traces/key/key_a_connector_brendan.geojson",
+        "traces/key/key_c_extension_brendan.geojson",
+        "traces/key/key_1927_wikipedia.geojson",
+        "timetables_key/key_a_in.csv",
+        "timetables_key/key_a_out.csv",
+        "timetables_key/key_b_in.csv",
+        "timetables_key/key_b_out.csv",
+        "timetables_key/key_c_in.csv",
+        "timetables_key/key_c_out.csv",
+        "timetables_key/key_e_in.csv",
+        "timetables_key/key_e_out.csv",
+        "timetables_key/key_f_in.csv",
+        "timetables_key/key_f_out.csv"
+      ]
+    },
+    {
       "name": "milw_build",
       "script": "milw_build.py",
       "needs": [

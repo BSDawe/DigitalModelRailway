@@ -4122,3 +4122,8 @@ SP system fixes from Brendan's review:
 
 ## Version 343 (5 Dec 2026)
 - SP Nos. 71 / 72 named the Coast Mail (Brendan). Times rechecked against the page 885 scans: as printed (incl. No. 71 Oceano 1.09 - Pismo 1.10 p.m.).
+
+## Version 344 (5 Dec 2026)
+- Key System transbay trains (Brendan): the Bridge Railway lines A (Havenscourt), B (Underhill), C (Oakland Ave.), E (Claremont) and F (Solano & The Alameda), Transbay Terminal - East Bay, weekday, Saturday and Sunday, from the public timetables effective January 25, 1948 in the Western Railway Museum archives (sent by Cambridge Lutece; scans private). New step key_build.py, helper key_lines.py, generator timetables_key/key_gen.py. Each route is two lines (into the terminal from the south side, out round the loop). Times at the timing points as printed; the stops between estimated from the average minutes; stop positions approximate. Daylight time printed, shown an hour earlier.
+- Track: Brendan's Bay Bridge railway and terminal loop, A connector and C extension; the Wikipedia 1927 Key System and SP East Bay Electric maps (public extract traces/key/key_1927_wikipedia.geojson): the A over the Dutton Ave. line to Havenscourt, the F over the SP Shattuck line through the Northbrae tunnel (the post-1941 routing as Alexander Rapp explained it).
+- New kind KY (Key System), colour #CF3A1C (Claude's pick). Credits: WRM in sources.html, CREDITS.md and every Key train note; Thanks: Alexander Rapp (also the post-1941 routing), the Western Railway Museum, Cambridge Lutece, Interurban Era. CREDITS.md gains a Thanks section.
