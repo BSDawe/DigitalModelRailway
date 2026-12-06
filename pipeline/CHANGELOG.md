@@ -4199,3 +4199,6 @@ SP system fixes from Brendan's review:
 
 ## Version 359 (6 Dec 2026)
 - Santo Domingo - Sagua on track (Brendan sent OSM ways 997577387, abandoned, and 613951977, disused, missing from his export; filed in brendan_links.geojson): the Eastern Division traces 114.5 mi against 108 printed, no dashed stretch. Only Navajas - Jaguey (about 7 km near Jaguey Grande) is still dashed in Cuba.
+
+## Version 360 (6 Dec 2026)
+- Navajas - Jaguey on track (Brendan's Torriente - Jaguey Grande piece): 20.9 mi traced, 22.0 printed. No dashed track left on the Cuban lines built so far. (cuba_build.py also now accepts disused, narrow-gauge and razed OSM ways, for Brendan's fuller re-export: his first export has none.)
