@@ -48,3 +48,4 @@ pipeline/traces/cuba/Cuba_OSM_Export_Placenames.geojson
 pipeline/scans/og1948_cuba/
 pipeline/traces/shortlines/*.kmz
 pipeline/traces/shortlines/*.kml
+pipeline/traces/cuba/Cuba_OSM_Stations.geojson

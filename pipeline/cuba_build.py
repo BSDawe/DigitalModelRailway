@@ -42,14 +42,23 @@ for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export_Placenames.geojson'))
     lo, la = f['geometry']['coordinates']
     PL.setdefault(norm(n), []).append((RANK[p['place']], lo, la))
 HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Havana Central Station (Brendan, 5 Dec 2026)
-        'Carreno, Cuba': (-80.8140797, 22.3521901),                       # the OSM point Carreño (isolated dwelling)
-        'Cienfuegos, Cuba': (-80.4419, 22.1466),
-        'Casa Blanca (Havana), Cuba': (-82.3454792, 23.1427403),
-        'Hershey, Cuba': (-81.9396, 23.1298)}                               # the main line by the mill town (today Camilo Cienfuegos), above the Jaruco junction (Claude)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
-def finder(box):
+        'Casa Blanca (Havana), Cuba': (-82.3448, 23.1424)}                  # OSM station Casablanca (Brendan's station export)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
+ALIAS = {'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
+         'miranda': 'mella miranda', 's antonio rio blanco': 'san antonio de rio blanco', 'cristo': 'el cristo', 'cecilia': 'santa cecilia', 'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
+# stations: Brendan's Overpass export of Cuban railway stations, current and former (6 Dec 2026): preferred to the place names
+_strip = lambda n: re.sub(r'\s+central$', '', re.sub(r'^(estacion( de)?( ferrocarriles?)?( de)?|apeadero( de)?|paradero( de)?|terminal( de)?)\s+', '', norm(n)))
+ST = {}
+for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Stations.geojson')))['features']:
+    p = f['properties']; lo, la = f['geometry']['coordinates'][:2]
+    for k in ('name', 'old_name', 'alt_name', 'official_name'):
+        if p.get(k): ST.setdefault(_strip(p[k]), []).append((lo, la))
+def finder(box, hand={}):
     def f(name):
+        if name in hand: return (*hand[name], 'hand', 400)
         if name in HAND: return (*HAND[name], 'hand', 400)
+        n = norm(name.split(',')[0].split(' (')[0].replace('-', ' ')); n = ALIAS.get(n, n)
+        s = [x for x in ST.get(n, []) if box[0] <= x[0] <= box[1] and box[2] <= x[1] <= box[3]]
+        if s: return (s[0][0], s[0][1], 'OSM station', 800)
         n = norm(name.split(',')[0].split(' (')[0].replace('-', ' ')); n = ALIAS.get(n, n)
         c = [x for x in PL.get(n, []) if box[0] <= x[1] <= box[1] and box[2] <= x[2] <= box[3]]
         if not c: return None
@@ -68,11 +77,11 @@ class _G(dict):
         if key[0] not in RAILS: return _G0(key, d)
         return RAILS[key[0]] + '_' + re.sub(r'[^A-Z0-9]+', '_', norm(key[1].split(',')[0].split(' (')[0]).upper()).strip('_') + '_CU'
 ab_lines.EXT_GID = _G()
-def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=None, force=()):
+def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=None, force=(), hand={}):
     rail = 'cu_' + key; RAILS[rail] = ag
     kind, label, own, col = KIND[ag]
     ab_lines.RAILS[rail] = dict(kind=kind, label=label, own=own, agency=ag, color=col, pfx=ag)
-    ab_lines.EXT_PLACE[rail] = finder(box)
+    ab_lines.EXT_PLACE[rail] = finder(box, hand)
     return dict(key=key, rail=rail, graph='sk:cuba', legs=[dict(csv=f'timetables_cuba/{csv_}.csv', **({'a': a, 'b': b} if a else {}))], dirs=dirs, **({'drop': drop} if drop else {}), short=short, long=long,
                 src=f'{AG[ag][0]} (Official Guide, May 1948)', cols=cols, shift=0, tzrows=True,
                 tznote=' Cuban time (U.S. Eastern Standard) as printed, shown three hours earlier on the Pacific clock.',
@@ -86,7 +95,8 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('urhcr', 'URH', 'urh_t005b', (-80.9, -80.3, 22.0, 22.45), 'URH', 'Carreno – Cienfuegos', ['to Cienfuegos', 'to Carreno'], cols=['21', '113', '22', '114'], a='Carreno, Cuba', b='Cienfuegos, Cuba', force=[('Rodas, Cuba', 'Cienfuegos, Cuba')]),
          spec('urhcs', 'URH', 'urh_t005a', (-80.6, -79.8, 22.0, 22.6), 'URH', 'Cienfuegos – Cruces – Santa Clara', ['to Santa Clara', 'to Cienfuegos'], cols=['29', '30'], force=[('Cienfuegos, Cuba', 'Cruces, Cuba')]),
          spec('gw', 'GW', 'gw_t001', (-75.95, -75.1, 20.05, 20.35), 'G&W', 'San Luis – Guantanamo', ['to Guantanamo', 'to San Luis'], force=[('San Luis, Cuba', 'Jutinicu, Cuba')]),
-         spec('hcr', 'HCR', 'hcr_t001', (-82.4, -81.5, 22.95, 23.25), 'Hershey', 'Casa Blanca – Hershey – Matanzas', ['to Matanzas', 'to Casa Blanca']),
+         spec('hcr', 'HCR', 'hcr_t001', (-82.4, -81.5, 22.95, 23.25), 'Hershey', 'Casa Blanca – Hershey – Matanzas', ['to Matanzas', 'to Casa Blanca'],
+              hand={'Matanzas, Cuba': (-81.574, 23.052)}),   # the Hershey station, Matanzas (Versalles), OSM station
          spec('hcrj', 'HCR', 'hcr_t002', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Hershey – Jaruco', ['to Jaruco', 'to Hershey']),
          spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa', 'to Hershey'], cols=['d8', 'd6', 'd4', 'x1', 'u1', 'u3', 'u5', 'u7'], a='Hershey, Cuba', b='Bainoa, Cuba'),   # Central San Antonio (Wednesdays) not located
          spec('hcrs', 'HCR', 'hcr_t004', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Jibacoa – Sta. Cruz del Norte', ['to Sta. Cruz del Norte', 'to Jibacoa']),

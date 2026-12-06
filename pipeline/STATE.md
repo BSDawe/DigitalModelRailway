@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 351). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 352). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -374,6 +374,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 352: Cuban stations at the OSM station points (Brendan's Overpass export); Western Line on track out of Havana Central.
 - 351: Hershey Cuban Railway (interurban, chocolate brown) and the Guantanamo Railroad (Caimanera).
 - 350: Cuba, first build: United Railways of Havana (main, Western, Southern to Union, Sagua, Cienfuegos lines) and the Guantanamo & Western.
 - 349: M&NE Kaleva - Traverse City on the C&O (Mississippi Rails trace); C&O track colour.
