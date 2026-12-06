@@ -4133,3 +4133,6 @@ SP system fixes from Brendan's review:
 
 ## Version 346 (5 Dec 2026)
 - Key A Poplar St. (12th & Poplar) at Brendan's point, 37 48 32.37 N, 122 17 21.11 W (his guess, within 100 m).
+
+## Version 347 (5 Dec 2026)
+- Sun-Tan Special: the train panel reads "Sundays and Holiday Mondays" (Brendan); DAY_TEXT in the page template, by trip id (the trips still run every Sunday and Monday).
