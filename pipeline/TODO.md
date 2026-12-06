@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 352).
+Last updated 6 December 2026 (Version 354).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -11,9 +11,7 @@ Last updated 6 December 2026 (Version 352).
 ## Waiting for Brendan
 - [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company still to come). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
   - Consolidated Railroads of Cuba (Cuba Railroad and Cuba Northern Rys.): raw positional transcriptions; read which column is which train block by block, decide through trains vs connections at Santa Clara (URH 1 / 2 / 3 / 4 with the Cuba R.R. and Cuba Northern columns; Brendan: compare the pages and decide), then build. Cuba Railroad colour needed (Claude's pick unless Brendan names one).
-  - URH Southern Line beyond Union (Alacranes; Navajas - Jovellanos - Cardenas; Navajas - Jaguey / Guareiras - Aguada - Cienfuegos; 207 / 210 Cardenas - Guareiras): the printed rows do not read as one line (Jaguey on a branch?); a look at the track should settle it.
-  - URH Eastern Division (Cienfuegos - Santo Domingo - Sagua - Camajuani - Placetas / Caibarien) and Nos. 23 / 24 (with 3 / 4 via Santo Domingo), and the through cars of 1 / 2 (27, 28, 25, 26: sleepers).
-  - Departure-only services: Havana - Batabano (steam trains and gas cars, six each way; meets the Isle of Pines steamer), Havana - Alquizar gas cars: running times to estimate (footnote-train rule).
+  - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar): open: the Alacranes branch service (not entered); track for Navajas - Jaguey and Santo Domingo - Sagua (dashed); the printed miles south of Navajas (adjusted in the build table); Union, Navajas, Aguada, Rodas, Palmira, Camajuani by mileage; the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
   - Hershey (built V351): Central San Antonio point wanted (the Wednesday trains, not drawn); a Cojimar branch trace (dashed meanwhile); Hershey station point (Claude's).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): an Isabel point (and Jamaica) for the Isabel train.
   - Points (stations from Brendan's Overpass export since V352): still by mileage Mazorra, San Juan, Mendoza, Esperanza (Sagua line), Cruces, Ranchuelo, La Maya, Almeida, Ermita, El Maquey; the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?).
@@ -406,6 +404,12 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 354 (6 Dec 2026)
+- URH Southern Line beyond Union, Eastern Division, Batabano and Alquizar services built.
+
+### Done in Version 353 (6 Dec 2026)
+- Hershey trains drawn as interurban cars.
+
 ### Done in Version 352 (6 Dec 2026)
 - Cuban stations at OSM station points (Brendan's Overpass export); the Havana Central - Western Line gap closed.
 

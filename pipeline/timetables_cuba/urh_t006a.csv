@@ -1,0 +1,17 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# Havana - Alquizar gas cars (Western Line footnote: departures only). Calls and times estimated from the Western Line trains Nos. 15 (down) and 14 (up).
+#train col=gd0 num= dir=down days="daily" kind=motor note="United Railways of Havana gas car, Havana 9.35a - Alquizar (Official Guide, May 1948: departure only; stops and times estimated from No. 15)."
+#train col=gd1 num= dir=down days="daily" kind=motor note="United Railways of Havana gas car, Havana 8.30p - Alquizar (Official Guide, May 1948: departure only; stops and times estimated from No. 15)."
+#train col=gu0 num= dir=up days="daily" kind=motor note="United Railways of Havana gas car, Alquizar 5.55a - Havana (Official Guide, May 1948: departure only; stops and times estimated from No. 14)."
+#train col=gu1 num= dir=up days="daily" kind=motor note="United Railways of Havana gas car, Alquizar 12.22p - Havana (Official Guide, May 1948: departure only; stops and times estimated from No. 14)."
+mile,station,principal,prov,tz,gd0,gd1,gu0,gu1
+0,"Havana (Central Station), Cuba",1,CU,E,lv 9.35a,lv 8.30p,ar 7.13a,ar 1.40p
+3,"Luyano, Cuba",0,CU,E,9.43a,8.38p,7.03a,1.30p
+5,"Vibora, Cuba",0,CU,E,9.50a,8.45p,6.56a,1.23p
+11,"Mazorra, Cuba",0,CU,E,10.06a,9.01p,6.42a,1.09p
+15,"Rincon, Cuba",1,CU,E,10.16a,9.11p,6.34a,1.01p
+20,"Salud, Cuba",0,CU,E,10.27a,9.22p,6.23a,12.50p
+25,"Gabriel, Cuba",0,CU,E,10.37a,9.32p,6.12a,12.39p
+29,"Guira de Melena, Cuba",0,CU,E,10.44a,9.39p,6.05a,12.32p
+33,"Alquizar, Cuba",0,CU,E,ar 10.54a,ar 9.49p,lv 5.55a,lv 12.22p

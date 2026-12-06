@@ -1,0 +1,23 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# MILES: printed less 14 from Guines on (the printed column is by San Felipe; the Guines Line traces 31 mi to Guines, not 45).
+# Southern Line Havana - Guines - Union - Navajas - Jovellanos - Cardenas, the through route of Nos. 7 - 10, 21, 22 ("Via Guines Line": no calls by San Felipe).
+# Read 6 Dec 2026 with the OSM stations: Alacranes lies about 3 mi south-west of Union, off the line to Navajas: its times are a connecting branch service, not
+# calls of these trains (not entered); the trains run Union - Navajas direct. At Navajas the trains divide / join: Cienfuegos and Jaguey sections in urh_t002m / urh_t002j.
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9, Havana 5.15 p.m. - Cardenas 9.55 p.m.; a section Navajas - Jaguey (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21, Havana 1.15 p.m. - Cardenas 6.00 p.m.; a section Navajas - Cienfuegos (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7, Havana 7.15 a.m. - Cardenas 12.09 p.m.; a section Navajas - Aguada (Official Guide, May 1948)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10, Cardenas 5.32 a.m. - Havana 10.21 a.m.; joined at Navajas by the Jaguey section (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22, Cardenas 9.07 a.m. - Havana 2.13 p.m.; joined at Navajas by the Cienfuegos section (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8, Cardenas 3.15 p.m. - Havana 8.21 p.m.; joined at Navajas by the Aguada and Jaguey sections (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,21,7,10,22,8
+0,"Havana (Central Station), Cuba",1,CU,E,lv 5.15p,lv 1.15p,lv 7.15a,ar 10.21a,ar 2.13p,ar 8.21p
+31,"Guines, Cuba",1,CU,E,ar 6.42p / lv 6.48p,ar 2.37p / lv 2.40p,ar 8.42a / lv 8.48a,ar 8.42a / lv 8.54a,ar 12.24p / lv 12.36p,ar 6.48p / lv 6.58p
+39,"San Nicolas, Cuba",0,CU,E,7.05p,2.57p,9.05a,8.26a,12.07p,6.29p
+45,"Vegas, Cuba",0,CU,E,7.20p,3.13p,9.19a,8.11a,11.51a,6.13p
+50,"Palos, Cuba",0,CU,E,7.30p,3.23p,9.28a,8.01a,11.41a,6.02p
+58,"Bermeja, Cuba",0,CU,E,7.46p,3.39p,9.44a,7.45a,11.24a,5.44p
+64,"Union, Cuba",1,CU,E,7.57p,3.51p,9.55a,7.33a,11.12a,5.31p
+78,"Navajas, Cuba",1,CU,E,ar 8.35p / lv 8.45p,ar 4.31p / lv 4.38p,ar 10.32a / lv 10.37a,ar 6.41a / lv 6.50a,ar 10.23a / lv 10.32a,ar 4.38p / lv 4.46p
+86,"Jovellanos, Cuba",1,CU,E,9.15p,5.20p,11.06a,6.18a,9.53a,4.09p
+106,"Cardenas, Cuba",1,CU,E,ar 9.55p,ar 6.00p,ar 12.09p,lv 5.32a,lv 9.07a,lv 3.15p

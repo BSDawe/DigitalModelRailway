@@ -43,7 +43,7 @@ for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export_Placenames.geojson'))
     PL.setdefault(norm(n), []).append((RANK[p['place']], lo, la))
 HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Havana Central Station (Brendan, 5 Dec 2026)
         'Casa Blanca (Havana), Cuba': (-82.3448, 23.1424)}                  # OSM station Casablanca (Brendan's station export)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
+ALIAS = {'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
          'miranda': 'mella miranda', 's antonio rio blanco': 'san antonio de rio blanco', 'cristo': 'el cristo', 'cecilia': 'santa cecilia', 'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
 # stations: Brendan's Overpass export of Cuban railway stations, current and former (6 Dec 2026): preferred to the place names
 _strip = lambda n: re.sub(r'\s+central$', '', re.sub(r'^(estacion( de)?( ferrocarriles?)?( de)?|apeadero( de)?|paradero( de)?|terminal( de)?)\s+', '', norm(n)))
@@ -88,11 +88,19 @@ def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=
                 names={}, notes={}, via=(), noplace=(), force=force, ends=True, realends=False)
 SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Havana – Matanzas – Santa Clara', ['to Santa Clara', 'to Havana']),
          spec('urhw', 'URH', 'urh_t003', (-84.3, -82.2, 22.0, 23.2), 'URH', 'Havana – Pinar del Rio – Guane', ['to Guane', 'to Havana']),
-         spec('urhs', 'URH', 'urh_t002a', (-82.5, -81.4, 22.6, 23.2), 'URH', 'Havana – Guines – Union', ['to Union', 'to Havana'],
-              drop=['Rincon, Cuba', 'Bejucal, Cuba', 'San Felipe, Cuba', 'Duran, Cuba', 'Guara, Cuba', 'Melena, Cuba'],
-              force=[('Havana (Central Station), Cuba', 'Guines, Cuba')]),   # "Via Guines Line": not by San Felipe
+         spec('urhs', 'URH', 'urh_t002s', (-82.5, -81.1, 22.6, 23.2), 'URH', 'Havana – Guines – Navajas – Cardenas', ['to Cardenas', 'to Havana'],
+              force=[('Havana (Central Station), Cuba', 'Guines, Cuba')]),          # "Via Guines Line"
+         spec('urhm', 'URH', 'urh_t002m', (-81.4, -80.3, 22.0, 22.8), 'URH', 'Navajas – Aguada – Cienfuegos', ['to Cienfuegos', 'to Navajas'],
+              force=[('Guareiras, Cuba', 'Aguada, Cuba'), ('Carreno, Cuba', 'Rodas, Cuba'), ('Rodas, Cuba', 'Palmira, Cuba'), ('Palmira, Cuba', 'Cienfuegos, Cuba')]),
+         spec('urhj', 'URH', 'urh_t002j', (-81.4, -81.0, 22.45, 22.8), 'URH', 'Navajas – Jaguey', ['to Jaguey', 'to Navajas'], force=[('Navajas, Cuba', 'Jaguey, Cuba')]),
+         spec('urhk', 'URH', 'urh_t002k', (-81.3, -80.8, 22.6, 23.1), 'URH', 'Cardenas – Guareiras', ['to Guareiras', 'to Cardenas'], force=[('Cardenas, Cuba', 'Guareiras, Cuba')]),
+         spec('urhe', 'URH', 'urh_t004', (-80.5, -79.4, 22.1, 22.9), 'URH', 'Cienfuegos – Santo Domingo – Sagua – Caibarien', ['to Caibarien', 'to Cienfuegos'],
+              cols=['25', '115', '3', '23', '27', '26', '116', '4', '28'], drop=['Placetas, Cuba']),   # Santo Domingo - Sagua: no OSM track (dashed); forcing it found a 45 mi detour     # 29 / 30 are in urhcs
+         spec('urhp', 'URH', 'urh_t004p', (-79.8, -79.4, 22.2, 22.5), 'URH', 'Camajuani – Placetas', ['to Placetas', 'to Camajuani'], force=[('Camajuani, Cuba', 'Placetas, Cuba')]),
+         spec('urhb', 'URH', 'urh_t006b', (-82.5, -82.2, 22.6, 23.2), 'URH', 'Havana – Batabano', ['to Batabano', 'to Havana'], force=[('Havana (Central Station), Cuba', 'Batabano, Cuba')]),
+         spec('urha', 'URH', 'urh_t006a', (-82.7, -82.3, 22.7, 23.2), 'URH', 'Havana – Alquizar (gas cars)', ['to Alquizar', 'to Havana']),   # "Via Guines Line": not by San Felipe
          spec('urhsc', 'URH', 'urh_t005b', (-80.2, -79.8, 22.3, 22.9), 'URH', 'Sagua – Santa Clara', ['to Santa Clara', 'to Sagua'], cols=['393', '391', '389', '390', '392', '394'], a='Sagua, Cuba', b='Santa Clara, Cuba'),
-         spec('urhcr', 'URH', 'urh_t005b', (-80.9, -80.3, 22.0, 22.45), 'URH', 'Carreno – Cienfuegos', ['to Cienfuegos', 'to Carreno'], cols=['21', '113', '22', '114'], a='Carreno, Cuba', b='Cienfuegos, Cuba', force=[('Rodas, Cuba', 'Cienfuegos, Cuba')]),
+         spec('urhcr', 'URH', 'urh_t005b', (-80.9, -80.3, 22.0, 22.45), 'URH', 'Carreno – Cienfuegos', ['to Cienfuegos', 'to Carreno'], cols=['113', '114'], a='Carreno, Cuba', b='Cienfuegos, Cuba', force=[('Rodas, Cuba', 'Cienfuegos, Cuba')]),   # 21 / 22: urh_t002m
          spec('urhcs', 'URH', 'urh_t005a', (-80.6, -79.8, 22.0, 22.6), 'URH', 'Cienfuegos – Cruces – Santa Clara', ['to Santa Clara', 'to Cienfuegos'], cols=['29', '30'], force=[('Cienfuegos, Cuba', 'Cruces, Cuba')]),
          spec('gw', 'GW', 'gw_t001', (-75.95, -75.1, 20.05, 20.35), 'G&W', 'San Luis – Guantanamo', ['to Guantanamo', 'to San Luis'], force=[('San Luis, Cuba', 'Jutinicu, Cuba')]),
          spec('hcr', 'HCR', 'hcr_t001', (-82.4, -81.5, 22.95, 23.25), 'Hershey', 'Casa Blanca – Hershey – Matanzas', ['to Matanzas', 'to Casa Blanca'],

@@ -1,0 +1,19 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# MILES adjusted to the ground (printed: Guareiras 120, Aguada 126, Carreno 143, Rodas 162, Palmira 181, Cienfuegos 183, which do not fit the stations or the
+# running times; the times do): Aguada 139, Carreno 142, Rodas 157, Palmira 170, Cienfuegos 178 (Claude, from the times and the track).
+# Southern Line, Navajas - Guareiras - Aguada - Carreno - Rodas - Palmira - Cienfuegos (miles from Havana as printed). The sections of Nos. 21 / 22 (to and from Cienfuegos),
+# 7 (to Aguada) and 8 (from Aguada). No. 22's Carreno 8.14 and Aguada *8.24: the two are about 3 mi apart on the ground (not the printed 17): read as one train, the star
+# a stray mark. Nos. 21 / 22 Carreno - Cienfuegos are also printed in the Carreno and Cienfuegos table (21 Rodas 7.35 there, 7.31 here): built from this table only.
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21 (Cienfuegos section), Navajas 4.38 p.m. - Cienfuegos 8.48 p.m. (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7 (Aguada section), Navajas 10.37 a.m. - Aguada 12.42 p.m. (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22 (Cienfuegos section), Cienfuegos 6.15 a.m. - Navajas 10.23 a.m. (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8 (Aguada section), Aguada 2.50 p.m. - Navajas 4.38 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,21,7,22,8
+92,"Navajas, Cuba",1,CU,E,lv 4.38p,lv 10.37a,ar 10.23a,ar 4.38p
+120,"Guareiras, Cuba",1,CU,E,5.41p,11.43a,9.18a,3.40p
+139,"Aguada, Cuba",1,CU,E,6.32p,ar 12.42p,8.24a,lv 2.50p
+142,"Carreno, Cuba",1,CU,E,6.43p,,8.14a,
+157,"Rodas, Cuba",1,CU,E,7.31p,,7.27a,
+170,"Palmira, Cuba",1,CU,E,8.28p,,6.35a,
+178,"Cienfuegos, Cuba",1,CU,E,ar 8.48p,,lv 6.15a,

@@ -1,0 +1,13 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# Southern Line, Navajas - Jaguey (Jaguey Grande; branch, 22 mi printed). No. 9's section runs to Jaguey; the Jaguey times printed in Nos. 21 and 7's columns are their sections
+# (Navajas departure as the Cienfuegos / Aguada sections'); the up sections of 10, 22 and 8 start at Jaguey (*).
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9 (Jaguey section), Navajas 8.45 p.m. - Jaguey 10.03 p.m. (Official Guide, May 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21 (Jaguey section), Navajas 4.38 p.m. - Jaguey 6.00 p.m. (Official Guide, May 1948; Navajas departure as the train's)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7 (Jaguey section), Navajas 10.37 a.m. - Jaguey 11.54 a.m. (Official Guide, May 1948; Navajas departure as the train's)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10 (Jaguey section), Jaguey 5.25 a.m. - Navajas 6.41 a.m. (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22 (Jaguey section), Jaguey 9.05 a.m. - Navajas 10.23 a.m. (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8 (Jaguey section), Jaguey 3.10 p.m. - Navajas 4.38 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,21,7,10,22,8
+92,"Navajas, Cuba",1,CU,E,lv 8.45p,lv 4.38p,lv 10.37a,ar 6.41a,ar 10.23a,ar 4.38p
+114,"Jaguey, Cuba",1,CU,E,ar 10.03p,ar 6.00p,ar 11.54a,lv 5.25a,lv 9.05a,lv 3.10p

@@ -4172,3 +4172,13 @@ SP system fixes from Brendan's review:
 
 ## Version 353 (6 Dec 2026)
 - Hershey trains drawn as interurban cars (Brendan): kind HC added to the page's hard-coded interurban-car list (renderTrain `inter`; V351 had added it only to INTER_KIND). A new interurban kind needs BOTH lists in page_template.html.
+
+## Version 354 (6 Dec 2026)
+- United Railways of Havana, more lines (Brendan: build 1 - 3 of Claude's list). Build tables made from the transcriptions, read with the OSM station points:
+  - Southern Line through to Cardenas (urh_t002s; replaces the Havana - Union line): Havana - Guines - Union - Navajas - Jovellanos - Cardenas, Nos. 7 - 10, 21, 22. Build miles = printed less 14 from Guines (the printed column is by San Felipe). Alacranes (3 mi south-west of Union, off the line) is a connecting branch: its times not entered.
+  - Navajas - Guareiras - Aguada - Carreno - Rodas - Palmira - Cienfuegos (urh_t002m): the Cienfuegos sections of 21 / 22, the Aguada sections of 7 / 8. The printed miles do not fit the ground (Aguada 6 mi past Guareiras; really about 19); build miles adjusted from the times and track. 21 / 22 taken off the Carreno - Cienfuegos line (113 / 114 stay there). No. 22's starred Aguada 8.24 read as the same train.
+  - Navajas - Jaguey (Jaguey Grande) sections of 9, 21, 7 / 10, 22, 8 (urh_t002j): DASHED straight (no OSM track found).
+  - Nos. 207 / 210 Cardenas - Guareiras (ends only; traced on the shortest track, by Perico).
+  - Eastern Division (urh_t004): Cienfuegos - Cruces - Santo Domingo - Sagua - Camajuani - Remedios - Caibarien, Nos. 25 - 28, 3, 4, 23, 115, 116 (29 / 30 stay on the Cienfuegos - Santa Clara line); Camajuani - Placetas sections of 3 / 4 (urh_t004p). Santo Domingo - Sagua DASHED (no OSM track; forcing found a 45 mi detour). Sleeper and through-car links to Nos. 1 / 2 / 3 / 4 left in the notes.
+  - Havana - Batabano (urh_t006b, six each way, arrivals estimated at 80 min; route the shortest track, 37.9 mi) and the Havana - Alquizar gas cars (urh_t006a, motor trains, calls and times from Nos. 15 / 14).
+- Still placed by mileage: Union and Navajas on the through line (their stations do not fit the traced miles), Aguada, Rodas, Palmira, Camajuani.

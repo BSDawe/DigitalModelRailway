@@ -1,0 +1,9 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# Eastern Division, Camajuani - Placetas (branch; Placetas 103 mi from Cienfuegos as printed, Camajuani 89). No. 3's Placetas section (Camajuani 4.55, Placetas 5.59 p.m.);
+# No. 4's (Placetas *9.40 a.m., joining at Camajuani 10.56 a.m.). No. 27's "Placetas 12.54 P.M." (hours after the train) is not entered.
+#train col=3 num=3 dir=down days="daily" kind=passenger note="United Railways of Havana No. 3 (Placetas section), Camajuani 4.55 p.m. - Placetas 5.59 p.m. (Official Guide, May 1948)."
+#train col=4 num=4 dir=up days="daily" kind=passenger note="United Railways of Havana No. 4 (Placetas section), Placetas 9.40 a.m. - Camajuani 10.56 a.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,3,4
+89,"Camajuani, Cuba",1,CU,E,lv 4.55p,ar 10.56a
+103,"Placetas, Cuba",1,CU,E,ar 5.59p,lv 9.40a

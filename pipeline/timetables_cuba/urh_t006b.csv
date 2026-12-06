@@ -1,0 +1,19 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
+# heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
+# Havana - Batabano, steam trains and gas cars (footnote: departures only). Route not printed: traced on the shortest track (by Rincon and San Felipe?); no
+# calls between entered. Arrivals estimated at 80 minutes (about the Western Line trains' speed), consistent with every return working.
+#train col=d0 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 7.20a - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=d1 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 9.35a - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=d2 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 12.30p - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=d3 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 3.35p - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=d4 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 5.10p - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=d5 num= dir=down days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Havana 7.50p - Batabano (Official Guide, May 1948: departure only; arrival estimated, 80 min). Meets the Isle of Pines steamer (Mon., Wed., Fri.)."
+#train col=u0 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 6.14a - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 9.10a - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=u2 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 12.20p - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=u3 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 2.35p - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=u4 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 5.40p - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+#train col=u5 num= dir=up days="daily" kind=passenger note="United Railways of Havana, steam train or gas car Batabano 7.10p - Havana (Official Guide, May 1948: departure only; arrival estimated, 80 min)."
+mile,station,principal,prov,tz,d0,d1,d2,d3,d4,d5,u0,u1,u2,u3,u4,u5
+0,"Havana (Central Station), Cuba",1,CU,E,lv 7.20a,lv 9.35a,lv 12.30p,lv 3.35p,lv 5.10p,lv 7.50p,ar 7.34a,ar 10.30a,ar 1.40p,ar 3.55p,ar 7.00p,ar 8.30p
+33,"Batabano, Cuba",1,CU,E,ar 8.40a,ar 10.55a,ar 1.50p,ar 4.55p,ar 6.30p,ar 9.10p,lv 6.14a,lv 9.10a,lv 12.20p,lv 2.35p,lv 5.40p,lv 7.10p
