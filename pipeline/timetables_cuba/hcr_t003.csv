@@ -1,0 +1,21 @@
+# Hershey Cuban Railway (Ferrocarril Cubano de Hershey), Official Guide, May 1948, page 78 (March, 1948): build table made from hershey_p78_raw.csv (see its notes). Kilometres.
+# Cuban (Eastern Standard) time. An electric interurban. Trips printed in a column whose number belongs to a train elsewhere on the page (a * start in another block) are
+# entered unnumbered, with the column named in the note. Additional trains (departures only) are entered with stops estimated from the table's other trains (Brendan, 3 Dec 2026).
+# Hershey - Caraballo - Bainoa - Central San Antonio. Signs: * daily; a Wednesday only. "– –" at Bainoa: the Wednesday trains pass without stopping. Most trains turn at
+# Caraballo; Bainoa's only timed train is No. 5 (*3.23 p.m., then on to Casa Blanca as No. 5: entered here to Hershey). Additional train Hershey - Bainoa *2.50 p.m. (departure
+# only; Caraballo and Bainoa times estimated from No. 5).
+#train col=d8 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 7.10 p.m. - Caraballo 7.33 p.m., daily (column of No. 8; Official Guide, May 1948)."
+#train col=d6 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 4.10 p.m. - Caraballo 4.28 p.m., daily (column of No. 6; Official Guide, May 1948)."
+#train col=d4 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 11.10 a.m. - Caraballo 11.33 a.m., daily (column of No. 4; Official Guide, May 1948)."
+#train col=d2 num= dir=down days="Wed" kind=passenger note="Hershey Cuban Railway, Hershey 8.30 a.m. - Central San Antonio 9.40 a.m., Wednesday only (column of No. 2; Official Guide, May 1948)."
+#train col=x1 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway additional train, Hershey 2.50 p.m. - Bainoa, daily (departure only; times estimated)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Caraballo 6.30 a.m. - Hershey 6.50 a.m., daily (column of No. 1; Official Guide, May 1948)."
+#train col=u3 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Caraballo 10.30 a.m. - Hershey 10.52 a.m., daily (column of No. 3; Official Guide, May 1948)."
+#train col=up2 num= dir=up days="Wed" kind=passenger note="Hershey Cuban Railway, Central San Antonio 11.00 a.m. - Hershey 12.10 p.m., Wednesday only (Pas. column; Official Guide, May 1948)."
+#train col=u5 num=5 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 5, Bainoa 3.23 p.m. - Hershey 3.52 p.m., on to Casa Blanca, daily (Official Guide, May 1948)."
+#train col=u7 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Caraballo 6.30 p.m. - Hershey 6.50 p.m., daily (column of No. 7; Official Guide, May 1948)."
+mile,station,principal,prov,tz,d8,d6,d4,d2,x1,u1,u3,up2,u5,u7
+0,"Hershey, Cuba",1,CU,E,lv 7.10p,lv 4.10p,lv 11.10a,lv 8.30a,lv 2.50p,ar 6.50a,ar 10.52a,ar 12.10p,ar 3.52p,ar 6.50p
+13,"Caraballo, Cuba",0,CU,E,ar 7.33p,ar 4.28p,ar 11.33a,8.50a,~3.09p,lv 6.30a,lv 10.30a,11.45a,3.33p,lv 6.30p
+18,"Bainoa, Cuba",1,CU,E,,,,,ar ~3.19p,,,,lv 3.23p,
+32,"Central San Antonio, Cuba",1,CU,E,,,,ar 9.40a,,,,lv 11.00a,,

@@ -1,0 +1,29 @@
+# Hershey Cuban Railway (Ferrocarril Cubano de Hershey), Official Guide, May 1948, page 78 (March, 1948): build table made from hershey_p78_raw.csv (see its notes). Kilometres.
+# Cuban (Eastern Standard) time. An electric interurban. Trips printed in a column whose number belongs to a train elsewhere on the page (a * start in another block) are
+# entered unnumbered, with the column named in the note. Additional trains (departures only) are entered with stops estimated from the table's other trains (Brendan, 3 Dec 2026).
+# Hershey - Jaruco. Signs: * daily; ‡ daily except Saturday; k Saturday only. Columns 8, 6, 4 (down) and 3, 5, 7, Pas. (up) start here (*): unnumbered.
+# Additional trains (departures only; 12 + 13 min as the table's trains): Hershey *1.45, *3.10, *7.00 a.m., k12.10 p.m.; Jaruco *2.25, *6.25, *7.25, k11.40 a.m., ‡12.30 p.m.
+#train col=d8 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 7.10 p.m. - Jaruco 7.35 p.m., daily (column of No. 8; Official Guide, May 1948)."
+#train col=d6 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 5.10 p.m. - Jaruco 5.35 p.m., daily (column of No. 6; Official Guide, May 1948)."
+#train col=511 num=511 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 511, Hershey 4.05 p.m. - Jaruco 4.30 p.m., daily (Official Guide, May 1948)."
+#train col=509 num=509 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="Hershey Cuban Railway No. 509, Hershey 1.10 p.m. - Jaruco 1.30 p.m., daily except Saturday (Official Guide, May 1948)."
+#train col=d4 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Hershey 11.10 a.m. - Jaruco 11.35 a.m., daily (column of No. 4; Official Guide, May 1948)."
+#train col=507 num=507 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 507, Hershey 8.00 a.m. - Jaruco 8.20 a.m., daily (Official Guide, May 1948)."
+#train col=x1 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway additional train, Hershey 1.45 a.m. - Jaruco, daily (Official Guide, May 1948: departure only; Jaruco time estimated)."
+#train col=x2 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway additional train, Hershey 3.10 a.m. - Jaruco, daily (departure only; times estimated)."
+#train col=x3 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway additional train, Hershey 7.00 a.m. - Jaruco, daily (departure only; times estimated)."
+#train col=x4 num= dir=down days="Sat" kind=passenger note="Hershey Cuban Railway additional train, Hershey 12.10 p.m. - Jaruco, Saturday only (departure only; times estimated)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Jaruco 10.25 a.m. - Hershey 10.50 a.m., daily (Pas. column; Official Guide, May 1948)."
+#train col=u3 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Jaruco 8.30 a.m. - Hershey 8.50 a.m., daily (column of No. 3; Official Guide, May 1948)."
+#train col=u5 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Jaruco 1.40 p.m. - Hershey 2.00 p.m., daily (column of No. 5; Official Guide, May 1948)."
+#train col=u7 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Jaruco 4.40 p.m. - Hershey 5.00 p.m., daily (column of No. 7; Official Guide, May 1948)."
+#train col=518 num=518 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 518, Jaruco 6.25 p.m. - Hershey 6.50 p.m., daily (Official Guide, May 1948)."
+#train col=y1 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway additional train, Jaruco 2.25 a.m. - Hershey, daily (departure only; times estimated)."
+#train col=y2 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway additional train, Jaruco 6.25 a.m. - Hershey, daily (departure only; times estimated)."
+#train col=y3 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway additional train, Jaruco 7.25 a.m. - Hershey, daily (departure only; times estimated)."
+#train col=y4 num= dir=up days="Sat" kind=passenger note="Hershey Cuban Railway additional train, Jaruco 11.40 a.m. - Hershey, Saturday only (departure only; times estimated)."
+#train col=y5 num= dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="Hershey Cuban Railway additional train, Jaruco 12.30 p.m. - Hershey, daily except Saturday (departure only; times estimated)."
+mile,station,principal,prov,tz,d8,d6,511,509,d4,507,x1,x2,x3,x4,u1,u3,u5,u7,518,y1,y2,y3,y4,y5
+0,"Hershey, Cuba",1,CU,E,lv 7.10p,lv 5.10p,lv 4.05p,lv 1.10p,lv 11.10a,lv 8.00a,lv 1.45a,lv 3.10a,lv 7.00a,lv 12.10p,ar 10.50a,ar 8.50a,ar 2.00p,ar 5.00p,ar 6.50p,ar 2.50a,ar 6.50a,ar 7.50a,ar 12.05p,ar 12.55p
+6,"S. Antonio Rio Blanco, Cuba",0,CU,E,7.22p,5.22p,4.17p,1.20p,11.22a,8.10a,~1.57a,~3.22a,~7.12a,~12.22p,10.37a,8.40a,1.50p,4.50p,6.37p,~2.37a,~6.37a,~7.37a,~11.52a,~12.42p
+12,"Jaruco, Cuba",1,CU,E,ar 7.35p,ar 5.35p,ar 4.30p,ar 1.30p,ar 11.35a,ar 8.20a,ar ~2.10a,ar ~3.35a,ar ~7.25a,ar ~12.35p,lv 10.25a,lv 8.30a,lv 1.40p,lv 4.40p,lv 6.25p,lv 2.25a,lv 6.25a,lv 7.25a,lv 11.40a,lv 12.30p

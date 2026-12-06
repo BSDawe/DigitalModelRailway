@@ -1,0 +1,19 @@
+# Hershey Cuban Railway (Ferrocarril Cubano de Hershey), Official Guide, May 1948, page 78 (March, 1948): build table made from hershey_p78_raw.csv (see its notes). Kilometres.
+# Cuban (Eastern Standard) time. An electric interurban. Trips printed in a column whose number belongs to a train elsewhere on the page (a * start in another block) are
+# entered unnumbered, with the column named in the note. Additional trains (departures only) are entered with stops estimated from the table's other trains (Brendan, 3 Dec 2026).
+# Jibacoa - Sta. Cruz del Norte (branch; "Jibacao" in the main block). Signs: * daily. The branch trains start with * (unnumbered, column named). The additional trains
+# Hershey - Sta. Cruz del Norte *3.10 a.m. and Sta. Cruz del Norte - Hershey *1.56 a.m. (departures only) run by the main line to Jibacoa: estimated from Nos. 8 and 1.
+#train col=d8 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Jibacoa 7.53 p.m. - Sta. Cruz del Norte 8.03 p.m., daily (column of No. 8; Official Guide, May 1948)."
+#train col=d6 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Jibacoa 4.47 p.m. - Sta. Cruz del Norte 4.57 p.m., daily (column of No. 6; Official Guide, May 1948)."
+#train col=d4 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Jibacoa 11.53 a.m. - Sta. Cruz del Norte 12.03 p.m., daily (column of No. 4; Official Guide, May 1948)."
+#train col=d2 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway, Jibacoa 8.36 a.m. - Sta. Cruz del Norte 8.46 a.m., daily (column of No. 2; Official Guide, May 1948)."
+#train col=x1 num= dir=down days="daily" kind=passenger note="Hershey Cuban Railway additional train, Hershey 3.10 a.m. - Sta. Cruz del Norte, daily (departure only; times estimated)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Sta. Cruz del Norte 5.56 a.m. - Jibacoa 6.08 a.m., daily (column of No. 1; Official Guide, May 1948)."
+#train col=u3 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Sta. Cruz del Norte 9.56 a.m. - Jibacoa 10.08 a.m., daily (column of No. 3; Official Guide, May 1948)."
+#train col=u5 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Sta. Cruz del Norte 3.15 p.m. - Jibacoa 3.27 p.m., daily (column of No. 5; Official Guide, May 1948)."
+#train col=u7 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway, Sta. Cruz del Norte 5.56 p.m. - Jibacoa 6.08 p.m., daily (column of No. 7; Official Guide, May 1948)."
+#train col=y1 num= dir=up days="daily" kind=passenger note="Hershey Cuban Railway additional train, Sta. Cruz del Norte 1.56 a.m. - Hershey, daily (departure only; times estimated)."
+mile,station,principal,prov,tz,d8,d6,d4,d2,x1,u1,u3,u5,u7,y1
+0,"Hershey, Cuba",1,CU,E,,,,,lv 3.10a,,,,,ar ~2.22a
+8,"Jibacoa, Cuba",1,CU,E,lv 7.53p,lv 4.47p,lv 11.53a,lv 8.36a,~3.24a,ar 6.08a,ar 10.08a,ar 3.27p,ar 6.08p,~2.08a
+15,"Sta. Cruz del Norte, Cuba",1,CU,E,ar 8.03p,ar 4.57p,ar 12.03p,ar 8.46a,ar ~3.34a,lv 5.56a,lv 9.56a,lv 3.15p,lv 5.56p,lv 1.56a

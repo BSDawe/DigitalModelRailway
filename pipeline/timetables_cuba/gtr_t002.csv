@@ -1,0 +1,7 @@
+# Guantanamo Railroad, Official Guide, May 1948, page 78: Guantanamo for Jamaica and Isabel (10 miles), departures only; Jamaica is not timed (passed or a stop:
+# not entered as a call); arrivals estimated at 35 min. Cuban (Eastern Standard) time.
+#train col=d1 num= dir=down days="daily" kind=passenger note="Guantanamo Railroad, Guantanamo 8.25 a.m. - Isabel (by Jamaica), daily (Official Guide, May 1948: departure only; arrival estimated)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="Guantanamo Railroad, Isabel 9.10 a.m. - Guantanamo (by Jamaica), daily (departure only; arrival estimated)."
+mile,station,principal,prov,tz,d1,u1
+0,"Guantanamo, Cuba",1,CU,E,lv 8.25a,ar ~9.45a
+10,"Isabel, Cuba",1,CU,E,ar ~9.00a,lv 9.10a

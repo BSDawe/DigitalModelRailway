@@ -1,0 +1,11 @@
+# Guantanamo Railroad (J. B. Gaylord, General Manager), Official Guide, May 1948, page 78 (March, 1948): build table from guantanamo_rr.txt. Running text, departures only:
+# arrivals estimated at 40 min for the 12.5 miles to Caimanera and 35 min for the 10 miles to Isabel (about the Guantanamo & Western's speed). Cuban (Eastern Standard) time.
+#train col=d1 num= dir=down days="daily" kind=passenger note="Guantanamo Railroad, Guantanamo 6.10 a.m. - Caimanera, daily (Official Guide, May 1948: departure only; arrival estimated)."
+#train col=d2 num= dir=down days="daily" kind=passenger note="Guantanamo Railroad, Guantanamo 10.30 a.m. - Caimanera, daily (departure only; arrival estimated)."
+#train col=d3 num= dir=down days="daily" kind=passenger note="Guantanamo Railroad, Guantanamo 4.00 p.m. - Caimanera, daily (departure only; arrival estimated)."
+#train col=u1 num= dir=up days="daily" kind=passenger note="Guantanamo Railroad, Caimanera 7.20 a.m. - Guantanamo, daily (departure only; arrival estimated)."
+#train col=u2 num= dir=up days="daily" kind=passenger note="Guantanamo Railroad, Caimanera 12.10 p.m. - Guantanamo, daily (departure only; arrival estimated)."
+#train col=u3 num= dir=up days="daily" kind=passenger note="Guantanamo Railroad, Caimanera 6.15 p.m. - Guantanamo, daily (departure only; arrival estimated)."
+mile,station,principal,prov,tz,d1,d2,d3,u1,u2,u3
+0,"Guantanamo, Cuba",1,CU,E,lv 6.10a,lv 10.30a,lv 4.00p,ar ~8.00a,ar ~12.50p,ar ~6.55p
+12.5,"Caimanera, Cuba",1,CU,E,ar ~6.50a,ar ~11.10a,ar ~4.40p,lv 7.20a,lv 12.10p,lv 6.15p

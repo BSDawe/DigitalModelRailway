@@ -1,0 +1,20 @@
+# Hershey Cuban Railway (Ferrocarril Cubano de Hershey), Official Guide, May 1948, page 78 (March, 1948): build table made from hershey_p78_raw.csv (see its notes). Kilometres.
+# Cuban (Eastern Standard) time. An electric interurban. Trips printed in a column whose number belongs to a train elsewhere on the page (a * start in another block) are
+# entered unnumbered, with the column named in the note. Additional trains (departures only) are entered with stops estimated from the table's other trains (Brendan, 3 Dec 2026).
+# Main line Casa Blanca (Havana) - Matanzas. No. 2's Matanzas arrival is printed with a star (a stray mark: all trains daily).
+#train col=8 num=8 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 8, Casa Blanca 5.30 p.m. - Matanzas 7.50 p.m., daily (Official Guide, May 1948)."
+#train col=6 num=6 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 6, Casa Blanca 2.55 p.m. - Matanzas 5.15 p.m., daily (Official Guide, May 1948)."
+#train col=4 num=4 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 4, Casa Blanca 9.30 a.m. - Matanzas 11.50 a.m., daily (Official Guide, May 1948)."
+#train col=2 num=2 dir=down days="daily" kind=passenger note="Hershey Cuban Railway No. 2, Casa Blanca 6.55 a.m. - Matanzas 9.15 a.m., daily (Official Guide, May 1948)."
+#train col=1 num=1 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 1, Matanzas 6.55 a.m. - Casa Blanca 9.15 a.m., daily (Official Guide, May 1948)."
+#train col=3 num=3 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 3, Matanzas 9.30 a.m. - Casa Blanca 11.50 a.m., daily (Official Guide, May 1948)."
+#train col=5 num=5 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 5, Matanzas 2.55 p.m. - Casa Blanca 5.15 p.m., daily (Official Guide, May 1948)."
+#train col=7 num=7 dir=up days="daily" kind=passenger note="Hershey Cuban Railway No. 7, Matanzas 5.30 p.m. - Casa Blanca 7.50 p.m., daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,8,6,4,2,1,3,5,7
+0,"Casa Blanca (Havana), Cuba",1,CU,E,lv 5.30p,lv 2.55p,lv 9.30a,lv 6.55a,ar 9.15a,ar 11.50a,ar 5.15p,ar 7.50p
+25,"Guanabo, Cuba",0,CU,E,6.07p,3.32p,10.07a,7.32a,8.35a,11.10a,4.35p,7.10p
+46,"Hershey, Cuba",1,CU,E,6.40p,4.05p,10.40a,8.05a,8.05a,10.40a,4.05p,6.40p
+54,"Jibacoa, Cuba",1,CU,E,6.54p,4.19p,10.54a,8.19a,7.48a,10.23a,3.48p,6.23p
+63,"Canasi, Cuba",0,CU,E,7.09p,4.34p,11.09a,8.34a,7.34a,10.09a,3.34p,6.09p
+67,"San Juan, Cuba",0,CU,E,7.15p,4.40p,11.15a,8.40a,7.28a,10.03a,3.28p,6.03p
+90,"Matanzas, Cuba",1,CU,E,ar 7.50p,ar 5.15p,ar 11.50a,ar 9.15a,lv 6.55a,lv 9.30a,lv 2.55p,lv 5.30p

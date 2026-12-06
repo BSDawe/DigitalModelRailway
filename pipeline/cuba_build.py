@@ -18,7 +18,7 @@ _P = '+proj=lcc +lat_1=20 +lat_2=23 +lon_0=-79 +lat_0=21.5 +datum=WGS84 +units=m
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800
-KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv'}         # tables printed in kilometres
+KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv'} | {f'timetables_cuba/hcr_t00{i}.csv' for i in range(1, 6)}         # tables printed in kilometres
 _load = ab_table.load
 def _load_km(fn):
     t = _load(fn)
@@ -27,8 +27,12 @@ def _load_km(fn):
     return t
 ab_table.load = _load_km; ab_lines.ab_table.load = _load_km
 AG = {'URH': ('United Railways of Havana', 'https://en.wikipedia.org/wiki/United_Railways_of_Havana_and_Regla_Warehouses'),
-      'GW': ('Guantanamo & Western Railroad', 'https://en.wikipedia.org/wiki/Guantanamo_and_Western_Railroad')}
-KIND = {'URH': ('UH', 'United Railways of Havana', 'urh', '8E2B3A'), 'GW': ('GW', 'Guantanamo & Western', 'gw', '3E7A6E')}
+      'GW': ('Guantanamo & Western Railroad', 'https://en.wikipedia.org/wiki/Guantanamo_and_Western_Railroad'),
+      'HCR': ('Hershey Cuban Railway', 'https://en.wikipedia.org/wiki/Hershey_Electric_Railway'),
+      'GTR': ('Guantanamo Railroad', 'https://en.wikipedia.org/wiki/Guant%C3%A1namo')}
+KIND = {'URH': ('UH', 'United Railways of Havana', 'urh', '8E2B3A'), 'GW': ('GW', 'Guantanamo & Western', 'gw', '3E7A6E'),
+        'HCR': ('HC', 'Hershey Cuban Railway', 'hcr', '5C3317'),          # an interurban; Hershey chocolate brown (Brendan, 6 Dec 2026)
+        'GTR': ('GT', 'Guantanamo Railroad', 'gtr', '456990')}
 norm = lambda s: re.sub(r'[^a-z ]', '', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).strip()
 RANK = {'city': 0, 'town': 1, 'village': 2, 'suburb': 3, 'hamlet': 4, 'locality': 5, 'neighbourhood': 6}
 PL = {}
@@ -39,8 +43,10 @@ for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export_Placenames.geojson'))
     PL.setdefault(norm(n), []).append((RANK[p['place']], lo, la))
 HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Havana Central Station (Brendan, 5 Dec 2026)
         'Carreno, Cuba': (-80.8140797, 22.3521901),                       # the OSM point Carreño (isolated dwelling)
-        'Cienfuegos, Cuba': (-80.4419, 22.1466)}                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas'}   # today's names
+        'Cienfuegos, Cuba': (-80.4419, 22.1466),
+        'Casa Blanca (Havana), Cuba': (-82.3454792, 23.1427403),
+        'Hershey, Cuba': (-81.9396, 23.1298)}                               # the main line by the mill town (today Camilo Cienfuegos), above the Jaruco junction (Claude)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
+ALIAS = {'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
 def finder(box):
     def f(name):
         if name in HAND: return (*HAND[name], 'hand', 400)
@@ -80,6 +86,12 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('urhcr', 'URH', 'urh_t005b', (-80.9, -80.3, 22.0, 22.45), 'URH', 'Carreno – Cienfuegos', ['to Cienfuegos', 'to Carreno'], cols=['21', '113', '22', '114'], a='Carreno, Cuba', b='Cienfuegos, Cuba', force=[('Rodas, Cuba', 'Cienfuegos, Cuba')]),
          spec('urhcs', 'URH', 'urh_t005a', (-80.6, -79.8, 22.0, 22.6), 'URH', 'Cienfuegos – Cruces – Santa Clara', ['to Santa Clara', 'to Cienfuegos'], cols=['29', '30'], force=[('Cienfuegos, Cuba', 'Cruces, Cuba')]),
          spec('gw', 'GW', 'gw_t001', (-75.95, -75.1, 20.05, 20.35), 'G&W', 'San Luis – Guantanamo', ['to Guantanamo', 'to San Luis'], force=[('San Luis, Cuba', 'Jutinicu, Cuba')]),
+         spec('hcr', 'HCR', 'hcr_t001', (-82.4, -81.5, 22.95, 23.25), 'Hershey', 'Casa Blanca – Hershey – Matanzas', ['to Matanzas', 'to Casa Blanca']),
+         spec('hcrj', 'HCR', 'hcr_t002', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Hershey – Jaruco', ['to Jaruco', 'to Hershey']),
+         spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa', 'to Hershey'], cols=['d8', 'd6', 'd4', 'x1', 'u1', 'u3', 'u5', 'u7'], a='Hershey, Cuba', b='Bainoa, Cuba'),   # Central San Antonio (Wednesdays) not located
+         spec('hcrs', 'HCR', 'hcr_t004', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Jibacoa – Sta. Cruz del Norte', ['to Sta. Cruz del Norte', 'to Jibacoa']),
+         spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca']),
+         spec('gtr', 'GTR', 'gtr_t001', (-75.3, -75.0, 19.85, 20.2), 'Guantanamo RR', 'Guantanamo – Caimanera', ['to Caimanera', 'to Guantanamo']),
          spec('gwb', 'GW', 'gw_t002', (-75.25, -75.0, 19.9, 20.2), 'G&W', 'Guantanamo – Boqueron', ['to Boqueron', 'to Guantanamo'])]
 if __name__ == '__main__':
     if os.environ.get('CU_DRY'):

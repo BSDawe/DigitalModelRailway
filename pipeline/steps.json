@@ -835,6 +835,12 @@
         "timetables_cuba/urh_t005b.csv",
         "timetables_cuba/gw_t001.csv",
         "timetables_cuba/gw_t002.csv",
+        "timetables_cuba/hcr_t001.csv",
+        "timetables_cuba/hcr_t002.csv",
+        "timetables_cuba/hcr_t003.csv",
+        "timetables_cuba/hcr_t004.csv",
+        "timetables_cuba/hcr_t005.csv",
+        "timetables_cuba/gtr_t001.csv",
         "traces/cuba/Cuba_OSM_Export.geojson",
         "traces/cuba/Cuba_OSM_Export_Placenames.geojson"
       ]
