@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 352). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 353). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -246,6 +246,7 @@ timetables). The federal sources are under open licences that ask for an attribu
 lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{owner, a, b}], trips [{id, num, name, svc, dir, stops
 [[stationIndex, arr, dep, timepoint]], note, vessel?}]`.
 
+- An interurban kind needs adding to INTER_KIND, INTER_OWN (its owner) AND the `inter` test in the train drawing (page_template.html; V353).
 - `kind`: c Central Park, b Burnaby Lake, l Lulu Island, n Marpole–New Westminster, g Great Northern, q CN, p CP (and S.I.), i interim, r PGE,
   y White Pass, a Northern Alberta, v steamers. A new railway needs: a colour token, `.badge.<kind>`, a legend swatch, and entries in
   `KIND_LABEL`, `KIND_BADGE`, `KIND_COLOR`, the colour list in `readColors`, the kind list in `renderList`, a panel line in `renderTrain`,
@@ -374,6 +375,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 353: Hershey trains drawn as interurban cars.
 - 352: Cuban stations at the OSM station points (Brendan's Overpass export); Western Line on track out of Havana Central.
 - 351: Hershey Cuban Railway (interurban, chocolate brown) and the Guantanamo Railroad (Caimanera).
 - 350: Cuba, first build: United Railways of Havana (main, Western, Southern to Union, Sagua, Cienfuegos lines) and the Guantanamo & Western.
