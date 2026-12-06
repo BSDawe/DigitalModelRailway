@@ -4192,3 +4192,7 @@ SP system fixes from Brendan's review:
 
 ## Version 357 (6 Dec 2026)
 - IRCA Ocos branch on Brendan's trace (Google Earth; in traces/irca/irca_links.geojson, src brendan): Ayutla - Ocos 12.7 mi traced, 13.0 printed (was a dashed straight estimate). Ocos at the trace end. San Felipe and San Antonio branches still dashed.
+
+## Version 358 (6 Dec 2026)
+- Navajas at its OSM station (node/2834328923) on every line (Brendan): the Havana - Cardenas line had rejected it and placed Navajas by mileage about 4 km east, because Union's station did not fit the traced miles. Union de Reyes, Navajas and Jovellanos are now hand points on that line (OSM stations), routed through them; 107.8 mi traced, 106.0 (adjusted) printed.
+- Brendan's Torriente piece filed (brendan_links.geojson): the old line now reaches about 22.568 N 81.203 W; about 7.0 km to the Jaguey Grande track (22.537 N 81.144 W) still missing, so Navajas - Jaguey stays dashed.

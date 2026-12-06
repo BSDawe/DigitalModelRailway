@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 357).
+Last updated 6 December 2026 (Version 358).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -11,7 +11,7 @@ Last updated 6 December 2026 (Version 357).
 ## Waiting for Brendan
 - [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company still to come). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
   - Consolidated Railroads of Cuba (Cuba Railroad and Cuba Northern Rys.): raw positional transcriptions; read which column is which train block by block, decide through trains vs connections at Santa Clara (URH 1 / 2 / 3 / 4 with the Cuba R.R. and Cuba Northern columns; Brendan: compare the pages and decide), then build. Cuba Railroad colour needed (Claude's pick unless Brendan names one).
-  - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar): open: the Alacranes branch service (not entered); track still missing (dashed): Torriente - Jaguey Grande (about 11.7 km) and the Santo Domingo end of the Sagua line (about 4.2 km, 22.672 N 80.196 W to 22.706 N 80.1755 W); the printed miles south of Navajas (adjusted in the build table); Union, Navajas, Aguada, Rodas, Palmira, Camajuani by mileage; the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
+  - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar): open: the Alacranes branch service (not entered); track still missing (dashed): the last of Navajas - Jaguey (about 7.0 km, 22.568 N 81.203 W to the Jaguey Grande track at 22.537 N 81.144 W) and the Santo Domingo end of the Sagua line (about 4.2 km, 22.672 N 80.196 W to 22.706 N 80.1755 W); the printed miles south of Navajas (adjusted in the build table); Aguada, Rodas, Palmira, Camajuani by mileage (Union, Navajas, Jovellanos at OSM stations since V358); the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
   - Hershey (built V351): Central San Antonio point wanted (the Wednesday trains, not drawn). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): an Isabel point (and Jamaica) for the Isabel train.
   - Points (stations from Brendan's Overpass export since V352): still by mileage Mazorra, San Juan, Mendoza, Esperanza (Sagua line), Cruces, Ranchuelo, La Maya, Almeida, Ermita, El Maquey; the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?).
@@ -404,6 +404,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 358 (6 Dec 2026)
+- Navajas at its OSM station on every line (Brendan); Torriente piece filed.
+
 ### Done in Version 357 (6 Dec 2026)
 - IRCA Ocos branch on Brendan's trace (12.7 mi traced, 13.0 printed). Still dashed: San Felipe, San Antonio.
 
