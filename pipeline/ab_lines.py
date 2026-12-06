@@ -480,7 +480,7 @@ def build(specs, log=print):
                                 mainline=True, owner=own, route=route, stations=st, dirLabels=spec['dirs'], segments=segments, trips=trips, src=spec['src']))
         rid = spec['key'].upper()
         G['routes'].append([rid, RI['agency'], spec['short'], spec['long'], 2, RI['color'], 'FFFFFF',
-                            spec['src'] + (('.' + spec['tznote']) if spec.get('tznote') and spec.get('shift', -3600) else '. Pacific time, an hour earlier than the Mountain time printed.' if spec.get('shift', -3600) else '. Pacific time.') + (' Part of the track is a straight-line estimate.' if est_segs else '')])
+                            spec['src'] + (('.' + spec['tznote']) if spec.get('tznote') and (spec.get('shift', -3600) or spec.get('tzrows')) else '. Pacific time, an hour earlier than the Mountain time printed.' if spec.get('shift', -3600) else '. Pacific time.') + (' Part of the track is a straight-line estimate.' if est_segs else '')])
         for s in st:
             if s['gid'] not in seen_stop: seen_stop.add(s['gid']); G['stops'].append([s['gid'], f"{s['name']} ({rid.split('_')[0]})", f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']])
         for sid, seq in ((rid + '_OUT', list(zip(pts, cum))), (rid + '_IN', [(q, acc - c) for q, c in zip(pts[::-1], cum[::-1])])):

@@ -1,0 +1,22 @@
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77, Cuba Northern Railways (April, 1948): BUILD TABLE made from crc_p77_raw.csv / crc_p77b_raw.csv (Jucaro - Moron Line, from both pages; the Cuba Railroad page adds 49, 37, 42, 40, 36, 44 and one unnumbered train (times at Jucaro, Ciego de Avila and Moron only)).
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
+# so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
+# its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+#train col=48 num=48 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 48, Moron 4.40 p.m. - Jucaro 6.30 p.m. (Official Guide, May 1948)."
+#train col=46 num=46 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 46, Moron 11.05 a.m. - Jucaro 12.40 p.m. (Official Guide, May 1948)."
+#train col=42 num=42 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 42, Moron 4.15 a.m. - Jucaro 6.25 a.m. (Cuba Railroad page) (Official Guide, May 1948)."
+#train col=40 num=40 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 40, Moron 1.10 p.m. - Jucaro 2.56 p.m. (Cuba Railroad page) (Official Guide, May 1948)."
+#train col=36 num=36 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 36, Moron 6.50 p.m. - Ciego de Avila 7.45 p.m. (Cuba Railroad page) (Official Guide, May 1948)."
+#train col=44 num=44 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 44, Moron 7.25 a.m. - Ciego de Avila 8.20 a.m. (Cuba Railroad page; the number as printed there) (Official Guide, May 1948)."
+#train col=41 num=41 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 41, Ciego de Avila 6.05 a.m. - Moron 6.58 a.m. (Official Guide, May 1948)."
+#train col=45 num=45 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 45, Jucaro 1.55 p.m. - Moron 3.40 p.m. (Official Guide, May 1948)."
+#train col=43 num=43 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 43, Jucaro 7.20 a.m. - Moron 10.45 a.m. (Official Guide, May 1948)."
+#train col=49 num=49 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 49, Jucaro 7.20 p.m. - Moron 9.40 p.m. (Cuba Railroad page) (Official Guide, May 1948)."
+#train col=37 num=37 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 37, Jucaro 12.50 p.m. - Moron 2.40 p.m. (Cuba Railroad page) (Official Guide, May 1948)."
+#train col=cj num= dir=up days="daily" kind=passenger note="Cuba Northern Railways, Jucaro 5.00 p.m. - Moron 6.40 p.m. (Cuba Railroad page, no number) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,48,46,42,40,36,44,41,45,43,49,37,cj
+162,"Moron, Cuba",1,CU,E,lv 4.40p,lv 11.05a,lv 4.15a,lv 1.10p,lv 6.50p,lv 7.25a,ar 6.58a,ar 3.40p,ar 10.45a,ar 9.40p,ar 2.40p,ar 6.40p
+176,"Pina, Cuba",0,CU,E,5.00p,11.24a,,,,,6.40a,3.22p,10.27a,,,
+184,"Ceballos, Cuba",0,CU,E,5.13p,11.37a,,,,,6.26a,3.08p,10.13a,,,
+197,"Ciego de Avila, Cuba",1,CU,E,5.50p,12.01p,5.45a,2.16p,ar 7.45p,ar 8.20a,lv 6.05a,2.47p,9.52a,8.47p,1.40p,5.45p
+223,"Jucaro, Cuba",1,CU,E,ar 6.30p,ar 12.40p,ar 6.25a,ar 2.56p,,,,lv 1.55p,lv 7.20a,lv 7.20p,lv 12.50p,lv 5.00p

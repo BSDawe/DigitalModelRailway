@@ -1,0 +1,25 @@
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77, Cuba Northern Railways (April, 1948): BUILD TABLE made from crc_p77_raw.csv / crc_p77b_raw.csv (Santa Clara - Moron - Woodin - Puerto Tarafa; through numbers as printed in each block (44 / 34, 48 / 32 joined as one train each: same column, times continuous); Cunagua not built).
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
+# so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
+# its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+#train col=39 num=39 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 39, Santa Clara 11.10 p.m. - Moron 3.32 a.m. - Puerto Tarafa 8.15 a.m. (Woodin times read as a.m.: Claude) (Official Guide, May 1948)."
+#train col=33 num=33 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 33, Santa Clara 3.10 p.m. - Moron 7.30 p.m. (Official Guide, May 1948)."
+#train col=47 num=47 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 47, Moron 7.40 p.m. - Sola 10.35 p.m. (Official Guide, May 1948)."
+#train col=31 num=31 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 31, Santa Clara 6.35 a.m. - Moron 10.40 a.m. - Puerto Tarafa 3.15 p.m. (Official Guide, May 1948)."
+#train col=34 num=34 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 34 (No. 44 from Sola), Sola 4.10 a.m. - Moron 7.05 a.m. - Santa Clara 11.40 a.m. (Official Guide, May 1948)."
+#train col=32 num=32 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 32 (No. 48 from Sola), Sola 12.50 p.m. - Moron 3.48 p.m. - Santa Clara 8.30 p.m. (Official Guide, May 1948)."
+#train col=38 num=38 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 38, Puerto Tarafa 6.25 a.m. - Moron 10.55 a.m. - Santa Clara 3.43 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,39,33,47,31,34,32,38
+0,"Santa Clara, Cuba",1,CU,E,lv 11.10p,lv 3.10p,,lv 6.35a,ar 11.40a,ar 8.30p,ar 3.43p
+51,"Zulueta del Sur, Cuba",0,CU,E,12.21a,4.17p,,7.38a,10.35a,7.20p,2.32p
+89,"Iguara, Cuba",1,CU,E,1.32a,5.26p,,8.44a,9.31a,6.12p,1.26p
+130,"Chambas, Cuba",1,CU,E,2.44a,6.43p,,9.56a,8.12a,4.53p,12.12p
+162,"Moron, Cuba",1,CU,E,ar 3.32a / lv 3.50a,ar 7.30p,lv 7.40p,ar 10.40a / lv 11.05a,ar 7.05a / lv 7.20a,ar 3.48p / lv 4.00p,ar 10.55a / lv 11.20a
+165,"Patria, Cuba",0,CU,E,3.55a,,7.45p,11.10a,7.00a,3.43p,10.50a
+203,"Velasco, Cuba",1,CU,E,4.48a,,8.42p,12.10p,6.05a,2.49p,9.50a
+226,"Woodin, Cuba",1,CU,E,ar 5.25a / lv 5.35a,,ar 9.15p / lv 9.19p,ar 12.44p / lv 12.55p,ar 5.25a / lv 5.28a,ar 2.12p / lv 2.14p,ar 9.00a / lv 9.10a
+244,"Jaronu, Cuba",0,CU,E,6.03a,,9.45p,1.19p,5.00a,1.46p,8.35a
+277,"Sola, Cuba",1,CU,E,6.55a,,ar 10.35p,2.01p,lv 4.10a,lv 12.50p,7.48a
+292,"Senado, Cuba",1,CU,E,7.18a,,,2.22p,,,7.25a
+304,"Lugareno, Cuba",0,CU,E,7.35a,,,2.40p,,,7.10a
+330,"Puerto Tarafa, Cuba",1,CU,E,ar 8.15a,,,ar 3.15p,,,lv 6.25a

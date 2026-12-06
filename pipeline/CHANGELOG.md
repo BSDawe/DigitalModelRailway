@@ -4206,3 +4206,13 @@ SP system fixes from Brendan's review:
 ## Version 361 (6 Dec 2026)
 - Cuba: Brendan's fuller OSM track export (Cuba_Export_2.kml, private; 306 more ways than the first: 268 disused, 14 under construction, 11 narrow gauge, lifecycle-tagged), converted into traces/cuba/Cuba_OSM_Export.geojson. cuba_build.py takes rail, abandoned, disused, narrow gauge, razed, preserved, and ways with abandoned: / disused:railway=rail.
 - Only change on the map: Nos. 207 / 210 Cardenas - Guareiras (route not printed) now take the shortest track, 34.1 mi (was 39.3; 45 printed).
+
+## Version 362 (6 Dec 2026)
+- Consolidated Railroads of Cuba built from page 77 (April 1948 tables), new agencies CRR (Cuba Railroad, kind KC, purple #6A3D9A) and CNR (Cuba Northern Railways, kind KN, orange-brown #C46A1B); colours are Claude's picks. Build tables timetables_cuba/crc_t001-005.csv and cnr_t001-004.csv (kilometres from Santa Clara); crc_t_ponupo.csv now built too.
+  - Cuba Railroad: main line Santa Clara - Camaguey - Alto Cedro - Santiago (Nos. 1 / 2 through; 3, 4, 20, 21 Santa Clara - Camaguey; 5, 6, 107 Camaguey - Santiago); Trinidad / Casilda (18 / 19 through from Santa Clara); Sancti Spiritus / Tunas de Zaza; Bayamo - Manzanillo; Camaguey - Santa Cruz del Sur; Ponupo - La Maya - Santiago.
+  - Cuba Northern: Santa Clara - Moron - Woodin - Puerto Tarafa (39, 31, 38 through; 34 / 44 and 32 / 48 each joined as one train); 33, 47; Moron - Ciego de Avila - Jucaro (both pages; 44 kept as printed on the Cuba Railroad page); Woodin - Florida; Moron - San Fernando (Sat and Sun).
+  - Reading: the * (daily) is printed at the first time of every block, so it does not start a train; a column keeps its train until a new number is printed; branch-block trips in a main-line train's column without their own number are entered as unnumbered connections. A.M. read for Nos. 166 and 83 (not printed) and for No. 39 beyond Moron.
+  - Places: Woodin at the Florida-branch junction at Esmeralda (OSM track); Puerto Tarafa at the OSM place Tarafa (Nuevitas); La Maya and Ponupo hand points. Santa Clara is one station for URH, Cuba RR and Cuba Northern; San Luis shared with the G&W; Ciego de Avila and Florida shared by the two Consolidated companies.
+  - Dashed: Ponupo - Cristo (9.2 mi; no OSM track at Ponupo or into La Maya) and Moron - San Fernando (4.4 mi).
+  - Held: Nuevitas branch (no A.M. / P.M.), the Bayamo Line and Bayamo - San Luis block (numbers don't follow the column rule), No. 108 and the Holguin / Antilla shuttles at Alto Cedro, Cunagua.
+- Route descriptions: specs with per-row time zones and their own time-zone note (Cuba, the short lines) said "Pacific time."; they now give their note (ab_lines.py).

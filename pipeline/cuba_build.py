@@ -18,7 +18,8 @@ _P = '+proj=lcc +lat_1=20 +lat_2=23 +lon_0=-79 +lat_0=21.5 +datum=WGS84 +units=m
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800
-KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv'} | {f'timetables_cuba/hcr_t00{i}.csv' for i in range(1, 6)}         # tables printed in kilometres
+KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv', 'timetables_cuba/crc_t_ponupo.csv'} | {f'timetables_cuba/hcr_t00{i}.csv' for i in range(1, 6)} \
+     | {f'timetables_cuba/crc_t00{i}.csv' for i in range(1, 6)} | {f'timetables_cuba/cnr_t00{i}.csv' for i in range(1, 5)}         # tables printed in kilometres
 _load = ab_table.load
 def _load_km(fn):
     t = _load(fn)
@@ -29,10 +30,13 @@ ab_table.load = _load_km; ab_lines.ab_table.load = _load_km
 AG = {'URH': ('United Railways of Havana', 'https://en.wikipedia.org/wiki/United_Railways_of_Havana_and_Regla_Warehouses'),
       'GW': ('Guantanamo & Western Railroad', 'https://en.wikipedia.org/wiki/Guantanamo_and_Western_Railroad'),
       'HCR': ('Hershey Cuban Railway', 'https://en.wikipedia.org/wiki/Hershey_Electric_Railway'),
-      'GTR': ('Guantanamo Railroad', 'https://en.wikipedia.org/wiki/Guant%C3%A1namo')}
+      'GTR': ('Guantanamo Railroad', 'https://en.wikipedia.org/wiki/Guant%C3%A1namo'),
+      'CRR': ('The Cuba Railroad Company (Consolidated Railroads of Cuba)', 'https://en.wikipedia.org/wiki/Cuba_Railroad'),
+      'CNR': ('Cuba Northern Railways (Consolidated Railroads of Cuba)', 'https://en.wikipedia.org/wiki/Consolidated_Railroads_of_Cuba')}
 KIND = {'URH': ('UH', 'United Railways of Havana', 'urh', '8E2B3A'), 'GW': ('GW', 'Guantanamo & Western', 'gw', '3E7A6E'),
         'HCR': ('HC', 'Hershey Cuban Railway', 'hcr', '5C3317'),          # an interurban; Hershey chocolate brown (Brendan, 6 Dec 2026)
-        'GTR': ('GT', 'Guantanamo Railroad', 'gtr', '456990')}
+        'GTR': ('GT', 'Guantanamo Railroad', 'gtr', '456990'),
+        'CRR': ('KC', 'Cuba Railroad', 'crr', '6A3D9A'), 'CNR': ('KN', 'Cuba Northern Railways', 'cnr', 'C46A1B')}   # Claude's picks
 norm = lambda s: re.sub(r'[^a-z ]', '', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).strip()
 RANK = {'city': 0, 'town': 1, 'village': 2, 'suburb': 3, 'hamlet': 4, 'locality': 5, 'neighbourhood': 6}
 PL = {}
@@ -42,8 +46,10 @@ for f in json.load(open(os.path.join(SRC, 'Cuba_OSM_Export_Placenames.geojson'))
     lo, la = f['geometry']['coordinates']
     PL.setdefault(norm(n), []).append((RANK[p['place']], lo, la))
 HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Havana Central Station (Brendan, 5 Dec 2026)
+        'Woodin, Cuba': (-78.11253, 21.84942),        # the junction of the Florida branch at Esmeralda (OSM track; Claude)
+        'Puerto Tarafa, Cuba': (-77.2458563, 21.5599627),   # OSM place Tarafa, at the port of Nuevitas (Claude)
         'Casa Blanca (Havana), Cuba': (-82.3448, 23.1424)}                  # OSM station Casablanca (Brendan's station export)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
+ALIAS = {'litoral sta cruz': 'santa cruz del sur', 'santiago de cuba': 'santiago de cuba', 'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
          'miranda': 'mella miranda', 's antonio rio blanco': 'san antonio de rio blanco', 'cristo': 'el cristo', 'cecilia': 'santa cecilia', 'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
 # stations: Brendan's Overpass export of Cuban railway stations, current and former (6 Dec 2026): preferred to the place names
 _strip = lambda n: re.sub(r'\s+central$', '', re.sub(r'^(estacion( de)?( ferrocarriles?)?( de)?|apeadero( de)?|paradero( de)?|terminal( de)?)\s+', '', norm(n)))
@@ -75,9 +81,13 @@ def _feed(add):
 ab_lines.EXT_GRAPH['sk:cuba'] = lambda: ab_lines.make_graph(_feed, tie_end=60, tie_loose=30, tie_each=False)
 _G0 = ab_lines.EXT_GID.get
 RAILS = {}
+SHARE = {'Santa Clara': 'URH_SANTA_CLARA_CU',                         # one station for the three railways (connections)
+         'San Luis': 'GW_SAN_LUIS_CU', 'Ciego de Avila': 'CRR_CIEGO_DE_AVILA_CU', 'Florida': 'CRR_FLORIDA_CU'}
 class _G(dict):
     def get(self, key, d=None):
         if key[0] not in RAILS: return _G0(key, d)
+        n = key[1].split(',')[0]
+        if RAILS[key[0]] in ('CRR', 'CNR') and n in SHARE: return SHARE[n][RAILS[key[0]]] if isinstance(SHARE[n], dict) else SHARE[n]
         return RAILS[key[0]] + '_' + re.sub(r'[^A-Z0-9]+', '_', norm(key[1].split(',')[0].split(' (')[0]).upper()).strip('_') + '_CU'
 ab_lines.EXT_GID = _G()
 def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=None, force=(), hand={}):
@@ -116,6 +126,17 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca'],
               hand={'Cojimar, Cuba': (-82.29787163152567, 23.16772638376112)}, force=[('Casa Blanca (Havana), Cuba', 'Cojimar, Cuba')]),   # the end of Brendan's Cojimar trace
          spec('gtr', 'GTR', 'gtr_t001', (-75.3, -75.0, 19.85, 20.2), 'Guantanamo RR', 'Guantanamo – Caimanera', ['to Caimanera', 'to Guantanamo']),
+         spec('crr', 'CRR', 'crc_t001', (-80.1, -75.6, 19.9, 22.7), 'Cuba RR', 'Santa Clara – Camaguey – Santiago de Cuba', ['to Santiago', 'to Santa Clara']),
+         spec('crrt', 'CRR', 'crc_t002', (-80.1, -79.7, 21.7, 22.5), 'Cuba RR', 'Santa Clara – Trinidad – Casilda', ['to Casilda', 'to Santa Clara']),
+         spec('crrs', 'CRR', 'crc_t003', (-79.6, -79.2, 21.6, 22.1), 'Cuba RR', 'Zaza del Medio – Sancti Spiritus – Tunas de Zaza', ['to Tunas de Zaza', 'to Zaza del Medio']),
+         spec('crrm', 'CRR', 'crc_t004', (-77.3, -76.5, 20.2, 20.5), 'Cuba RR', 'Bayamo – Manzanillo', ['to Manzanillo', 'to Bayamo']),
+         spec('crrc', 'CRR', 'crc_t005', (-78.2, -77.6, 20.6, 21.5), 'Cuba RR', 'Camaguey – Santa Cruz del Sur', ['to Santa Cruz', 'to Camaguey']),
+         spec('crrp', 'CRR', 'crc_t_ponupo', (-76.0, -75.5, 19.9, 20.3), 'Cuba RR', 'Ponupo – La Maya – Santiago de Cuba', ['to Santiago', 'to Ponupo'],
+              hand={'La Maya, Cuba': (-75.6427415, 20.1665682), 'Ponupo, Cuba': (-75.6288529, 20.1460148)}),
+         spec('cnrm', 'CNR', 'cnr_t001', (-80.1, -77.0, 21.3, 22.7), 'Cuba Northern', 'Santa Clara – Moron – Puerto Tarafa', ['to Puerto Tarafa', 'to Santa Clara']),
+         spec('cnrj', 'CNR', 'cnr_t002', (-79.0, -78.4, 21.5, 22.2), 'Cuba Northern', 'Moron – Ciego de Avila – Jucaro', ['to Jucaro', 'to Moron']),
+         spec('cnrf', 'CNR', 'cnr_t003', (-78.5, -78.0, 21.4, 21.9), 'Cuba Northern', 'Woodin – Florida', ['to Florida', 'to Woodin']),
+         spec('cnrs', 'CNR', 'cnr_t004', (-78.9, -78.4, 21.9, 22.3), 'Cuba Northern', 'Moron – San Fernando', ['to San Fernando', 'to Moron']),
          spec('gwb', 'GW', 'gw_t002', (-75.25, -75.0, 19.9, 20.2), 'G&W', 'Guantanamo – Boqueron', ['to Boqueron', 'to Guantanamo'])]
 if __name__ == '__main__':
     if os.environ.get('CU_DRY'):

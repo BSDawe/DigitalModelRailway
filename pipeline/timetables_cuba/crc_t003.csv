@@ -1,0 +1,20 @@
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77 (April, 1948): BUILD TABLE made from crc_p77_raw.csv / crc_p77b_raw.csv (Sancti-Spiritus Branch).
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
+# so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
+# its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+#train col=68 num=68 dir=down days="daily" kind=passenger note="Cuba Railroad No. 68, Zaza del Medio 10.14 p.m. - Sancti Spiritus 10.44 p.m. (Official Guide, May 1948)."
+#train col=c3 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Zaza del Medio 5.40 p.m. - Tunas de Zaza 7.20 p.m. (printed in No. 3's column: connection) (Official Guide, May 1948)."
+#train col=64 num=64 dir=down days="daily" kind=passenger note="Cuba Railroad No. 64, Zaza del Medio 3.45 p.m. - Tunas de Zaza 5.35 p.m. (Official Guide, May 1948)."
+#train col=c21 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Zaza del Medio 12.35 p.m. - Tunas de Zaza 2.20 p.m. (printed in No. 21's column: connection) (Official Guide, May 1948)."
+#train col=62 num=62 dir=down days="daily" kind=passenger note="Cuba Railroad No. 62, Zaza del Medio 10.31 a.m. - Tunas de Zaza 12.10 p.m. (Official Guide, May 1948)."
+#train col=c1 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Zaza del Medio 8.16 a.m. - Tunas de Zaza 9.55 a.m. (printed in No. 1's column: connection) (Official Guide, May 1948)."
+#train col=c2 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Tunas de Zaza 8.00 p.m. - Zaza del Medio 9.40 p.m. (printed in No. 2's column: connection) (Official Guide, May 1948)."
+#train col=61 num=61 dir=up days="daily" kind=passenger note="Cuba Railroad No. 61, Tunas de Zaza 6.15 a.m. - Zaza del Medio 7.53 a.m. (Official Guide, May 1948)."
+#train col=c4 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Sancti Spiritus 9.35 a.m. - Zaza del Medio 10.05 a.m. (printed in No. 4's column: connection) (Official Guide, May 1948)."
+#train col=65 num=65 dir=up days="daily" kind=passenger note="Cuba Railroad No. 65, Tunas de Zaza 10.25 a.m. - Zaza del Medio 12.08 p.m. (Official Guide, May 1948)."
+#train col=c20 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Sancti Spiritus 2.45 p.m. - Zaza del Medio 3.15 p.m. (printed in No. 20's column: connection) (Official Guide, May 1948)."
+#train col=67 num=67 dir=up days="daily" kind=passenger note="Cuba Railroad No. 67, Tunas de Zaza 3.25 p.m. - Zaza del Medio 5.10 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,68,c3,64,c21,62,c1,c2,61,c4,65,c20,67
+86,"Zaza del Medio, Cuba",1,CU,E,lv 10.14p,lv 5.40p,lv 3.45p,lv 12.35p,lv 10.31a,lv 8.16a,ar 9.40p,ar 7.53a,ar 10.05a,ar 12.08p,ar 3.15p,ar 5.10p
+99,"Sancti Spiritus, Cuba",1,CU,E,ar 10.44p,6.09p,4.14p,1.05p,11.00a,8.45a,9.10p,7.25a,lv 9.35a,11.38a,lv 2.45p,4.40p
+138,"Tunas de Zaza, Cuba",1,CU,E,,ar 7.20p,ar 5.35p,ar 2.20p,ar 12.10p,ar 9.55a,lv 8.00p,lv 6.15a,,lv 10.25a,,lv 3.25p
