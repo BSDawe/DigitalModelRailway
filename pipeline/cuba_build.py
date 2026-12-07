@@ -19,7 +19,7 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800
 KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv', 'timetables_cuba/crc_t_ponupo.csv'} | {f'timetables_cuba/hcr_t00{i}.csv' for i in range(1, 6)} \
-     | {f'timetables_cuba/crc_t00{i}.csv' for i in range(1, 6)} | {f'timetables_cuba/cnr_t00{i}.csv' for i in range(1, 5)}         # tables printed in kilometres
+     | {f'timetables_cuba/crc_t00{i}.csv' for i in range(1, 9) if i != 6} | {f'timetables_cuba/cnr_t00{i}.csv' for i in range(1, 5)}         # tables printed in kilometres
 _load = ab_table.load
 def _load_km(fn):
     t = _load(fn)
@@ -130,7 +130,11 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('crr', 'CRR', 'crc_t001', (-80.1, -75.6, 19.9, 22.7), 'Cuba RR', 'Santa Clara – Camaguey – Santiago de Cuba', ['to Santiago', 'to Santa Clara']),
          spec('crrt', 'CRR', 'crc_t002', (-80.1, -79.7, 21.7, 22.5), 'Cuba RR', 'Santa Clara – Trinidad – Casilda', ['to Casilda', 'to Santa Clara']),
          spec('crrs', 'CRR', 'crc_t003', (-79.6, -79.2, 21.6, 22.1), 'Cuba RR', 'Zaza del Medio – Sancti Spiritus – Tunas de Zaza', ['to Tunas de Zaza', 'to Zaza del Medio']),
-         spec('crrm', 'CRR', 'crc_t004', (-77.3, -76.5, 20.2, 20.5), 'Cuba RR', 'Bayamo – Manzanillo', ['to Manzanillo', 'to Bayamo']),
+         spec('crrm', 'CRR', 'crc_t004', (-78.0, -76.5, 20.2, 21.5), 'Cuba RR', 'Camaguey – Bayamo – Manzanillo', ['to Bayamo and Manzanillo', 'to Camaguey']),
+         spec('crrb', 'CRR', 'crc_t007', (-77.0, -75.7, 20.0, 20.5), 'Cuba RR', 'Bayamo – Palma Soriano – San Luis', ['to San Luis', 'to Bayamo']),
+         spec('crrn', 'CRR', 'crc_t008', (-78.0, -77.2, 21.3, 21.6), 'Cuba RR', 'Camaguey – Nuevitas – Pastelillo', ['to Nuevitas', 'to Camaguey'],
+              force=[('Nuevitas, Cuba', 'Pastelillo, Cuba')],
+              hand={'Lugareno, Cuba': (-77.4747928, 21.5124706), 'Pastelillo, Cuba': (-77.2224, 21.5397)}),   # Pastelillo: Claude's approximate point at the wharf tracks east of Nuevitas
          spec('crrc', 'CRR', 'crc_t005', (-78.2, -77.6, 20.6, 21.5), 'Cuba RR', 'Camaguey – Santa Cruz del Sur', ['to Santa Cruz', 'to Camaguey']),
          spec('crrp', 'CRR', 'crc_t_ponupo', (-76.0, -75.5, 19.9, 20.3), 'Cuba RR', 'Ponupo – La Maya – Santiago de Cuba', ['to Santiago', 'to Ponupo'],
               force=[('La Maya, Cuba', 'Cristo, Cuba')],

@@ -108,7 +108,7 @@ NUM_JOINS = {('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (Jam
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
-JOINT = (CPF, {'Union Pacific', 'Southern Pacific'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -144,6 +144,7 @@ def _auto_chain(viz, gt):
                 if x['t'] is y['t'] or (x['num'] != y['num'] and not any(x['num'] == p and y['num'] == q and x['b']['name'].startswith(h) for p, q, h in NUM_JOINS)): continue
                 if x['L']['label'] != y['L']['label'] and not any({x['L']['label'], y['L']['label']} <= J for J in JOINT): continue
                 if x['L']['label'] != y['L']['label'] and {x['L']['label'], y['L']['label']} == {'Union Pacific', 'Southern Pacific'} and not x['b']['name'].startswith('Union Station, Ogden'): continue     # UP - SP only at Ogden (Brendan, 4 Dec 2026: UP No. 19 Spokane - Portland is not the Klamath)
+                if {x['L']['label'], y['L']['label']} == {'United Railways of Havana', 'Cuba Railroad'} and not (x['num'] in ('1', '2') and x['b']['name'].startswith('Santa Clara')): continue   # Havana - Santiago de Cuba Nos. 1 / 2 only (Brendan, 6 Dec 2026)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400

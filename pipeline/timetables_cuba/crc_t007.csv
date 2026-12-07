@@ -1,0 +1,21 @@
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77 (April, 1948): BUILD TABLE (Bayamo - Palma Soriano - San Luis; the block prints no train numbers: each column an unnumbered train).
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
+# so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
+# its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+# A.M. / P.M. by the type (Brendan, 6 Dec 2026: light face A.M., bold P.M.), read from the scan (private repo scans/og1948_cuba/og1948_p77_cuba_railroad.png) by Claude.
+#train col=L1 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Bayamo 6.40p - Palma Soriano - San Luis 9.06p (no number printed) (Official Guide, May 1948)."
+#train col=L2 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Bayamo 12.40p - Palma Soriano - San Luis 3.17p (no number printed) (Official Guide, May 1948)."
+#train col=L3 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Bayamo 9.10a - Palma Soriano - San Luis 11.40a (no number printed) (Official Guide, May 1948)."
+#train col=L5 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Bayamo 7.15a - Palma Soriano - San Luis 9.52a (no number printed) (Official Guide, May 1948)."
+#train col=L6 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Bayamo 5.06p - Palma Soriano - San Luis 7.30p (no number printed) (Official Guide, May 1948)."
+#train col=L4 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Palma Soriano 5.13 a.m. - San Luis 5.45 a.m. (no number printed) (Official Guide, May 1948)."
+#train col=R1 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 12.15p - Palma Soriano - Bayamo 2.40p (no number printed) (Official Guide, May 1948)."
+#train col=R2 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 6.11a - Palma Soriano - Bayamo 8.50a (no number printed) (Official Guide, May 1948)."
+#train col=R4 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 2.33p - Palma Soriano - Bayamo 5.05p (no number printed) (Official Guide, May 1948)."
+#train col=R5 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 9.24a - Palma Soriano - Bayamo 12.10p (no number printed) (Official Guide, May 1948)."
+#train col=R6 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 6.57p - Palma Soriano - Bayamo 9.32p (no number printed) (Official Guide, May 1948)."
+#train col=R3 num= dir=up days="daily" kind=passenger note="Cuba Railroad, San Luis 11.30 p.m. - Palma Soriano 12.03 a.m. (no number printed) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,L1,L2,L3,L5,L6,L4,R1,R2,R4,R5,R6,R3
+445,"Bayamo, Cuba",1,CU,E,lv 6.40p,lv 12.40p,lv 9.10a,lv 7.15a,lv 5.06p,,ar 2.40p,ar 8.50a,ar 5.05p,ar 12.10p,ar 9.32p,
+523,"Palma Soriano, Cuba",1,CU,E,8.34p,2.42p,11.07a,9.19a,6.52p,lv 5.13a,12.50p,6.50a,3.10p,10.07a,7.34p,ar 12.03a
+542,"San Luis, Cuba",1,CU,E,ar 9.06p,ar 3.17p,ar 11.40a,ar 9.52a,ar 7.30p,ar 5.45a,lv 12.15p,lv 6.11a,lv 2.33p,lv 9.24a,lv 6.57p,lv 11.30p

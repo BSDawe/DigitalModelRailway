@@ -1,0 +1,23 @@
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77 (April, 1948): BUILD TABLE (Nuevitas Branch, Camaguey - Minas - Lugareno - Nuevitas - Pastelillo).
+# Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
+# so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
+# its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+# A.M. / P.M. by the type (Brendan, 6 Dec 2026: light face A.M., bold P.M.), read from the scan (private repo scans/og1948_cuba/og1948_p77_cuba_railroad.png) by Claude.
+#train col=159 num=159 dir=down days="daily" kind=passenger note="Cuba Railroad No. 159, Camaguey 3.10p - Nuevitas - Pastelillo 5.15p (Official Guide, May 1948)."
+#train col=97 num=97 dir=down days="daily" kind=passenger note="Cuba Railroad No. 97, Camaguey 9.50p - Nuevitas - Pastelillo 11.55p (Official Guide, May 1948)."
+#train col=87 num=87 dir=down days="daily" kind=passenger note="Cuba Railroad No. 87, Camaguey 6.25a - Nuevitas - Pastelillo 8.27a (Official Guide, May 1948)."
+#train col=85 num=85 dir=down days="daily" kind=passenger note="Cuba Railroad No. 85, Camaguey 5.18p - Nuevitas - Pastelillo 7.25p (Official Guide, May 1948)."
+#train col=109 num=109 dir=down days="daily" kind=passenger note="Cuba Railroad No. 109, Camaguey 9.50a - Nuevitas - Pastelillo 11.55a (Official Guide, May 1948)."
+#train col=89 num=89 dir=down days="daily" kind=passenger note="Cuba Railroad No. 89, Camaguey 12.40p - Nuevitas - Pastelillo 2.45p (Official Guide, May 1948)."
+#train col=88 num=88 dir=up days="daily" kind=passenger note="Cuba Railroad No. 88, Pastelillo 3.35p - Nuevitas - Camaguey 5.48p (Official Guide, May 1948)."
+#train col=160 num=160 dir=up days="daily" kind=passenger note="Cuba Railroad No. 160, Pastelillo 5.45p - Nuevitas - Camaguey 7.55p (Official Guide, May 1948)."
+#train col=110 num=110 dir=up days="daily" kind=passenger note="Cuba Railroad No. 110, Pastelillo 12.45p - Nuevitas - Camaguey 2.53p (Official Guide, May 1948)."
+#train col=82 num=82 dir=up days="daily" kind=passenger note="Cuba Railroad No. 82, Pastelillo 5.25a - Nuevitas - Camaguey 7.25a (Official Guide, May 1948)."
+#train col=86 num=86 dir=up days="daily" kind=passenger note="Cuba Railroad No. 86, Pastelillo 8.52a - Nuevitas - Camaguey 10.50a (Official Guide, May 1948)."
+#train col=98 num=98 dir=up days="daily" kind=passenger note="Cuba Railroad No. 98, Pastelillo 8.15p - Nuevitas - Camaguey 10.20p (Official Guide, May 1948)."
+mile,station,principal,prov,tz,159,97,87,85,109,89,88,160,110,82,86,98
+256,"Camaguey, Cuba",1,CU,E,lv 3.10p,lv 9.50p,lv 6.25a,lv 5.18p,lv 9.50a,lv 12.40p,ar 5.48p,ar 7.55p,ar 2.53p,ar 7.25a,ar 10.50a,ar 10.20p
+290,"Minas, Cuba",1,CU,E,4.05p,10.46p,7.20a,6.14p,10.47a,1.34p,4.55p,7.00p,2.02p,6.36a,10.00a,9.30p
+305,"Lugareno, Cuba",0,CU,E,4.29p,11.06p,7.40a,6.34p,11.07a,1.54p,4.31p,6.38p,1.34p,6.14a,9.40a,9.07p
+329,"Nuevitas, Cuba",1,CU,E,5.05p,11.45p,8.17a,7.15p,11.46a,2.35p,3.52p,5.58p,1.00p,5.40a,9.07a,8.32p
+334,"Pastelillo, Cuba",1,CU,E,ar 5.15p,ar 11.55p,ar 8.27a,ar 7.25p,ar 11.55a,ar 2.45p,lv 3.35p,lv 5.45p,lv 12.45p,lv 5.25a,lv 8.52a,lv 8.15p

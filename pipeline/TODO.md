@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 367).
+Last updated 6 December 2026 (Version 368).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -10,7 +10,7 @@ Last updated 6 December 2026 (Version 367).
 
 ## Waiting for Brendan
 - [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company: deferred, no track geometry available (Brendan, 6 Dec 2026)). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
-  - Consolidated Railroads of Cuba (built V362; one livery for the Cuba RR, Cuba Northern and G&W since V363, purple, Claude's pick): held for Brendan: the Nuevitas branch (no A.M. / P.M. printed), the Bayamo Line and the Bayamo - Palma Soriano - San Luis block (numbers don't follow the column rule), No. 108 and the Holguin / Antilla shuttles at Alto Cedro, Cunagua. Dashed: Moron - San Fernando (no OSM track); Ponupo - Cristo on Brendan's trace since V367 (La Maya - Cristo 10.0 mi traced, 8.1 printed). A.M. assumed for No. 83 (meets No. 20 at Camaguey); No. 166 P.M. and No. 39 by day since V365. REVIEW (Brendan, 6 Dec 2026: another agent to review the readings against crc_p77_raw.csv / crc_p77b_raw.csv). REVIEWED V365 (raw readings correct; build errors fixed: No. 39, Nos. 34 / 44 and 32 / 48, No. 166, the two Ciego - Camaguey trains, No. 5 at Cacocum). Still open: the Holguin sections of Nos. 1, 2, 5, 107 not drawn; (3) Alto Cedro - Antilla trips in the columns of Nos. 1, 2, 5: held, sections or connections?; (4) the Woodin row inside the Cuba R.R. main-line block at Florida (six times) not matched with the Cuba Northern Florida branch; (5) the Cuba RR and G&W both have Nos. 1 - 10 in one livery now (prefix G&W numbers on the map? asked). The through cars Havana - Santiago on URH 1 / 2 with Cuba RR 1 / 2 (notes only).
+  - Consolidated Railroads of Cuba (built V362; one livery for the Cuba RR, Cuba Northern and G&W since V363, purple, Claude's pick; reviewed V365; Nuevitas, Bayamo Line and Bayamo - San Luis built V368). Still held: the Alto Cedro Line locals (No. 108, No. 117 / 118, the Holguin sections of Nos. 1, 2, 5, 107, the Antilla trips) and Cunagua; the Woodin row in the Cuba RR main-line block at Florida (six times) not matched with the Cuba Northern Florida branch (Brendan's word on Woodin awaited); prefix G&W numbers on the map? (asked); the G&W La Maya (by mileage): the same station as the Cuba RR's? Pastelillo point is Claude's (wharf tracks east of Nuevitas). Nos. 1 / 2 run through Havana - Santiago (joined at Santa Clara, V368).
   - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar): open: the Alacranes branch service (not entered); all on track since V360; Brendan's fuller OSM export in use since V361; Nos. 207 / 210 Cardenas - Guareiras route unknown (shortest track, 34.1 mi; 45 printed); the printed miles south of Navajas (adjusted in the build table); Aguada, Rodas, Palmira, Camajuani by mileage (Union, Navajas, Jovellanos at OSM stations since V358); the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
   - Hershey (built V351): Central San Antonio point wanted (the Wednesday trains, not drawn). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): an Isabel point (and Jamaica) for the Isabel train.
@@ -404,6 +404,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 368 (6 Dec 2026)
+- Cuba RR Nuevitas Branch, Bayamo Line and Bayamo - San Luis built (light face A.M., bold P.M.: Brendan); No. 16 to P.M.; Havana - Santiago Nos. 1 / 2 one train; Moron - San Fernando on Brendan's piece.
 ### Done in Version 367 (6 Dec 2026)
 - La Maya - Cristo on track (Brendan's gap piece). Still open: the G&W La Maya (by mileage, 2 km north): same station as the Cuba RR's?
 ### Done in Version 366 (6 Dec 2026)

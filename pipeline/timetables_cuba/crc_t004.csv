@@ -1,19 +1,27 @@
-# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77 (April, 1948): BUILD TABLE made from crc_p77_raw.csv / crc_p77b_raw.csv (Manzanillo Branch; A.M. / P.M. by the column heads: L A.M. / P.M. as read; the unnumbered up train (column 5) read as p.m.).
+# Consolidated Railroads of Cuba, Official Guide, May 1948, page 77 (April, 1948): BUILD TABLE (Bayamo Line, Camaguey - Marti - Jobabo - Bayamo, and the Manzanillo Branch). Trains printed in one column from block to block with no new number are one train (Nos. 16, 91); a new number is a new train (93 / 14).
 # Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
 # so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
 # its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
-#train col=106 num=106 dir=down days="daily" kind=passenger note="Cuba Railroad No. 106, Bayamo 2.55p - Manzanillo 4.15p (Official Guide, May 1948)."
-#train col=26 num=26 dir=down days="daily" kind=passenger note="Cuba Railroad No. 26, Bayamo 12.45p - Manzanillo 2.05p (Official Guide, May 1948)."
-#train col=90 num=90 dir=down days="daily" kind=passenger note="Cuba Railroad No. 90, Bayamo 9.15a - Manzanillo 10.30a (Official Guide, May 1948)."
-#train col=16 num=16 dir=down days="daily" kind=passenger note="Cuba Railroad No. 16, Bayamo 10.00a - Manzanillo 11.15a (Official Guide, May 1948)."
-#train col=92 num=92 dir=down days="daily" kind=passenger note="Cuba Railroad No. 92, Bayamo 5.40a - Manzanillo 6.55a (Official Guide, May 1948)."
-#train col=96 num=96 dir=down days="daily" kind=passenger note="Cuba Railroad No. 96, Bayamo 5.20p - Manzanillo 6.35p (Official Guide, May 1948)."
-#train col=105 num=105 dir=up days="daily" kind=passenger note="Cuba Railroad No. 105, Manzanillo 3.00p - Bayamo 4.25p (Official Guide, May 1948)."
-#train col=91 num=91 dir=up days="daily" kind=passenger note="Cuba Railroad No. 91, Manzanillo 10.45a - Bayamo 12.01p (Official Guide, May 1948)."
-#train col=93 num=93 dir=up days="daily" kind=passenger note="Cuba Railroad No. 93, Manzanillo 7.45a - Bayamo 9.00a (Official Guide, May 1948)."
-#train col=17 num=17 dir=up days="daily" kind=passenger note="Cuba Railroad No. 17, Manzanillo 5.50a - Bayamo 7.09a (Official Guide, May 1948)."
-#train col=m5 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Manzanillo 7.15p - Bayamo 8.30p (Official Guide, May 1948)."
-#train col=27 num=27 dir=up days="daily" kind=passenger note="Cuba Railroad No. 27, Manzanillo 4.50p - Bayamo 6.15p (Official Guide, May 1948)."
-mile,station,principal,prov,tz,106,26,90,16,92,96,105,91,93,17,m5,27
-445,"Bayamo, Cuba",1,CU,E,lv 2.55p,lv 12.45p,lv 9.15a,lv 10.00a,lv 5.40a,lv 5.20p,ar 4.25p,ar 12.01p,ar 9.00a,ar 7.09a,ar 8.30p,ar 6.15p
-496,"Manzanillo, Cuba",1,CU,E,ar 4.15p,ar 2.05p,ar 10.30a,ar 11.15a,ar 6.55a,ar 6.35p,lv 3.00p,lv 10.45a,lv 7.45a,lv 5.50a,lv 7.15p,lv 4.50p
+# A.M. / P.M. by the type (Brendan, 6 Dec 2026: light face A.M., bold P.M.), read from the scan (private repo scans/og1948_cuba/og1948_p77_cuba_railroad.png) by Claude.
+#train col=cb3 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Camaguey 4.00 a.m. - Marti - Bayamo 8.45 a.m. (no number printed; connects at Bayamo with No. 90 to Manzanillo and the 9.10 a.m. to San Luis) (Official Guide, May 1948)."
+#train col=16 num=16 dir=down days="daily" kind=passenger note="Cuba Railroad No. 16, Camaguey 5.00 p.m. - Marti - Bayamo 9.45 / 10.00 p.m. - Manzanillo 11.15 p.m. (the number printed on the Manzanillo Branch; one column from Camaguey) (Official Guide, May 1948)."
+#train col=15 num=15 dir=down days="daily" kind=passenger note="Cuba Railroad No. 15, Marti 1.35 p.m. - Bayamo 4.50 p.m. (connects at Marti from No. 1) (Official Guide, May 1948)."
+#train col=106 num=106 dir=down days="daily" kind=passenger note="Cuba Railroad No. 106, Bayamo 2.55 p.m. - Manzanillo 4.15 p.m. (Official Guide, May 1948)."
+#train col=26 num=26 dir=down days="daily" kind=passenger note="Cuba Railroad No. 26, Bayamo 12.45 p.m. - Manzanillo 2.05 p.m. (Official Guide, May 1948)."
+#train col=90 num=90 dir=down days="daily" kind=passenger note="Cuba Railroad No. 90, Bayamo 9.15 a.m. - Manzanillo 10.30 a.m. (Official Guide, May 1948)."
+#train col=92 num=92 dir=down days="daily" kind=passenger note="Cuba Railroad No. 92, Bayamo 5.40 a.m. - Manzanillo 6.55 a.m. (Official Guide, May 1948)."
+#train col=96 num=96 dir=down days="daily" kind=passenger note="Cuba Railroad No. 96, Bayamo 5.20 p.m. - Manzanillo 6.35 p.m. (Official Guide, May 1948)."
+#train col=91 num=91 dir=up days="daily" kind=passenger note="Cuba Railroad No. 91, Manzanillo 10.45 a.m. - Bayamo 12.01 / 12.35 p.m. - Marti - Camaguey 5.30 p.m. (one column through; the number printed on the Manzanillo Branch) (Official Guide, May 1948)."
+#train col=14 num=14 dir=up days="daily" kind=passenger note="Cuba Railroad No. 14, Bayamo 9.30 a.m. - Marti 12.45 p.m. (connects at Marti with No. 6 to Camaguey) (Official Guide, May 1948)."
+#train col=cb5 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Bayamo 4.50 a.m. - Marti - Camaguey 9.25 a.m. (no number printed) (Official Guide, May 1948)."
+#train col=105 num=105 dir=up days="daily" kind=passenger note="Cuba Railroad No. 105, Manzanillo 3.00 p.m. - Bayamo 4.25 p.m. (Official Guide, May 1948)."
+#train col=93 num=93 dir=up days="daily" kind=passenger note="Cuba Railroad No. 93, Manzanillo 7.45 a.m. - Bayamo 9.00 a.m. (connects with No. 14 to Marti) (Official Guide, May 1948)."
+#train col=17 num=17 dir=up days="daily" kind=passenger note="Cuba Railroad No. 17, Manzanillo 5.50 a.m. - Bayamo 7.09 a.m. (Official Guide, May 1948)."
+#train col=m5 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Manzanillo 7.15 p.m. - Bayamo 8.30 p.m. (no number printed) (Official Guide, May 1948)."
+#train col=27 num=27 dir=up days="daily" kind=passenger note="Cuba Railroad No. 27, Manzanillo 4.50 p.m. - Bayamo 6.15 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,cb3,16,15,106,26,90,92,96,91,14,cb5,105,93,17,m5,27
+256,"Camaguey, Cuba",1,CU,E,lv 4.00a,lv 5.00p,,,,,,,ar 5.30p,,ar 9.25a,,,,,
+315,"Marti, Cuba",1,CU,E,ar 5.13a / lv 5.18a,ar 6.25p / lv 6.33p,lv 1.35p,,,,,,ar 4.10p / lv 4.15p,ar 12.45p,ar 8.03a / lv 8.08a,,,,,
+353,"Jobabo, Cuba",0,CU,E,6.23a,7.40p,2.34p,,,,,,3.05p,11.46a,7.05a,,,,,
+445,"Bayamo, Cuba",1,CU,E,ar 8.45a,ar 9.45p / lv 10.00p,ar 4.50p,lv 2.55p,lv 12.45p,lv 9.15a,lv 5.40a,lv 5.20p,ar 12.01p / lv 12.35p,lv 9.30a,lv 4.50a,ar 4.25p,ar 9.00a,ar 7.09a,ar 8.30p,ar 6.15p
+496,"Manzanillo, Cuba",1,CU,E,,ar 11.15p,,ar 4.15p,ar 2.05p,ar 10.30a,ar 6.55a,ar 6.35p,lv 10.45a,,,lv 3.00p,lv 7.45a,lv 5.50a,lv 7.15p,lv 4.50p

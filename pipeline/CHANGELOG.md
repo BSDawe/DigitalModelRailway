@@ -4236,3 +4236,15 @@ SP system fixes from Brendan's review:
 
 ## Version 367 (6 Dec 2026)
 - Cuba RR Ponupo branch all on track: Brendan's gap piece (20.1717 N 75.6757 W - 20.1691 N 75.6709 W) filed in brendan_links.geojson. La Maya - Cristo 10.0 mi traced against 8.1 printed (forced; the OSM line winds); Ponupo - Santiago 22.8 / 19.3. No dashed track left on the Consolidated lines but Moron - San Fernando.
+
+## Version 368 (6 Dec 2026)
+- Cuba Railroad, A.M. / P.M. by the type (Brendan: light face A.M., bold P.M.), read from the page 77 scan:
+  - Nuevitas Branch built (crc_t008, line crrn): Nos. 159, 97, 85, 89 (p.m.), 87, 109 (a.m.) down; 88, 160, 110, 98 (p.m.), 82, 86 (a.m.) up. Camaguey - Pastelillo 48.2 mi traced, 48.5 printed.
+    Lugareno at the Cuba RR station (OSM), apart from the Cuba Northern's Lugareno (Linea Norte); Pastelillo at Claude's approximate point at the wharf tracks east of Nuevitas.
+  - Bayamo Line built into crc_t004 (line crrm, now Camaguey - Marti - Bayamo - Manzanillo; Brendan: separate trains, strung together where they make sense): No. 16 one column
+    Camaguey 5.00 p.m. - Bayamo - Manzanillo 11.15 p.m. (was entered 10.00 a.m. Bayamo - Manzanillo: P.M. by the type); No. 91 Manzanillo 10.45 a.m. - Bayamo - Camaguey 5.30 p.m.;
+    No. 15 Marti - Bayamo (from No. 1), No. 14 Bayamo - Marti (to No. 6); unnumbered Camaguey 4.00 a.m. - Bayamo 8.45 a.m. and Bayamo 4.50 a.m. - Camaguey 9.25 a.m.
+  - Bayamo - Palma Soriano - San Luis built (crc_t007, line crrb): the block prints no numbers; 12 unnumbered trains (incl. Palma Soriano 5.13 a.m. - San Luis and San Luis 11.30 p.m. -
+    Palma Soriano). 60.9 mi traced, 60.3 printed.
+- URH and Cuba RR Nos. 1 / 2 joined at Santa Clara as one Havana - Santiago de Cuba train (Brendan: the timetable runs them between Havana and Santiago); real_ends.py JOINT, those numbers at Santa Clara only.
+- Cuba Northern Moron - San Fernando on track (Brendan's piece): 4.6 mi traced, 5.0 printed. No dashed track left on the Consolidated lines.

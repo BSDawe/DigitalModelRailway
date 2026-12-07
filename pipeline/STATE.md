@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 367). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 368). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -262,6 +262,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 ## Conventions Brendan has set
 
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
+- **Light and bold type** (Brendan, 6 Dec 2026): where a timetable prints no A.M. / P.M., light face is A.M. and bold P.M. (the Official Guide convention; the map's own boards use it too). Read the scan for it: raw transcriptions do not record the type.
 - **Footnote trains** (Brendan, 3 Dec 2026): "Additional trains" printed with end times only are generally entered, their stops estimated from the table's other trains.
 - **Named stations** (Brendan, 3 Dec 2026): a station printed "City (... Station / Terminal / Depot)" shows that name at close zoom and the city zoomed out (station_names.STN_NAME).
 - **Holidays are ignored** (Brendan, 25 Nov 2026), except where a table names the week's holiday itself (the South Shore Line: "Sunday schedules operated on ... July 5"; Brendan, 26 Nov 2026): "except holidays" / "will not run holidays" signs do not take trains off any day of the target week (Monday 5 July 1948 included).
@@ -376,6 +377,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 368: Cuba RR Nuevitas Branch, Bayamo Line, Bayamo - San Luis; Havana - Santiago Nos. 1 / 2 one train; Moron - San Fernando on track.
 - 367: Cuba RR La Maya - Cristo on track (Brendan's gap piece).
 - 366: Cuba RR Ponupo - La Maya on Brendan's trace; La Maya - Cristo still dashed (0.6 km gap).
 - 365: Cuba readings reviewed: Cuba Northern No. 39 by day, Nos. 44 / 48 numbered through, No. 166 p.m., two Ciego - Camaguey trains, No. 5 at Cacocum.
