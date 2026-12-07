@@ -2,9 +2,17 @@
 # Kilometres from Santa Clara. Cuban (Eastern Standard) time. Every train daily. Reading (Claude, 6 Dec 2026): the * (daily) is printed at the first time of every block,
 # so it does not start a new train; a column keeps its train until a new number is printed in it; where a branch block prints its own numbers, the main-line train takes
 # its column up again in the next main-line block. Trips in a train's column on a branch block without a number of their own are entered as unnumbered connections.
+# Additional locals Woodin - Florida (the Cuba Northern page's note: "additional local trains ... Woodin and Florida"), from the Woodin row of the Cuba Railroad table
+# (Woodin times as printed; light face A.M., bold P.M.). Brendan, 6 Dec 2026: the Florida end at the time printed on the Florida row in the same column. Done so for the two
+# trains to Florida (they meet Nos. 4 and 20 there). The two from Florida would take 4 3/4 and 5 hours that way: their Florida departures are instead estimated 1.45 before
+# the printed Woodin arrival (No. 58's running time); Santa Isabel times estimated (~). The column's other Woodin times are Nos. 58 and 55.
 #train col=58 num=58 dir=down days="daily" kind=passenger note="Cuba Northern Railways No. 58, Woodin 5.00 p.m. - Florida 6.45 p.m. (Official Guide, May 1948)."
 #train col=55 num=55 dir=up days="daily" kind=passenger note="Cuba Northern Railways No. 55, Florida 7.05 a.m. - Woodin 8.20 a.m. (Official Guide, May 1948)."
-mile,station,principal,prov,tz,58,55
-226,"Woodin, Cuba",1,CU,E,lv 5.00p,ar 8.20a
-241,"Santa Isabel, Cuba",0,CU,E,5.45p,7.50a
-268,"Florida, Cuba",1,CU,E,ar 6.45p,lv 7.05a
+#train col=w3 num= dir=down days="daily" kind=passenger note="Cuba Northern Railways local, Woodin 5.30 a.m. - Florida 6.58 a.m. (Woodin time printed in the Cuba Railroad table; Florida time No. 4's there) (Official Guide, May 1948)."
+#train col=w5 num= dir=down days="daily" kind=passenger note="Cuba Northern Railways local, Woodin 9.05 a.m. - Florida 11.56 a.m. (Woodin time printed in the Cuba Railroad table; Florida time No. 20's there) (Official Guide, May 1948)."
+#train col=w4 num= dir=up days="daily" kind=passenger note="Cuba Northern Railways local, Florida 7.10 p.m. - Woodin 8.55 p.m. (Woodin time printed in the Cuba Railroad table; Florida departure estimated) (Official Guide, May 1948)."
+#train col=w6 num= dir=up days="daily" kind=passenger note="Cuba Northern Railways local, Florida 2.05 p.m. - Woodin 3.50 p.m. (Woodin time printed in the Cuba Railroad table; Florida departure estimated) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,58,55,w3,w5,w4,w6
+226,"Woodin, Cuba",1,CU,E,lv 5.00p,ar 8.20a,lv 5.30a,lv 9.05a,ar 8.55p,ar 3.50p
+241,"Santa Isabel, Cuba",0,CU,E,5.45p,7.50a,~6.01a,~10.06a,~8.17p,~3.12p
+268,"Florida, Cuba",1,CU,E,ar 6.45p,lv 7.05a,ar 6.58a,ar 11.56a,~lv 7.10p,~lv 2.05p

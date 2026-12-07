@@ -4261,3 +4261,11 @@ SP system fixes from Brendan's review:
 - Hershey Wednesday trains Hershey - Central San Antonio at Brendan's point (22 54 25.81 N, 81 52 27.39 W).
 - Guantanamo Railroad Isabel train (gtr_t002, line gtr2): Isabel = Honduras today (Brendan), at the OSM station Honduras; Jamaica at the OSM station node/5301245956 (passed, not
   timed). Jamaica - Isabel no track in the export: dashed (1.6 mi straight).
+
+## Version 370 (6 Dec 2026)
+- Cuba Northern Woodin - Florida additional locals from the Woodin row of the Cuba Railroad table (cnr_t003): Woodin 5.30 a.m. - Florida 6.58 a.m. and Woodin 9.05 a.m. - Florida
+  11.56 a.m. (the Florida end at the time printed on the Florida row in the same column: Brendan); Florida 2.05 p.m. - Woodin 3.50 p.m. and Florida 7.10 p.m. - Woodin 8.55 p.m.
+  (Woodin arrivals printed; the Florida departures estimated 1.45 before, No. 58's running time, since the same-column Florida times, 11.07 a.m. and 3.54 p.m., would make
+  runs of 4 3/4 and 5 hours). The column's other Woodin times are Nos. 58 and 55 (built).
+- Guantanamo RR Isabel train on track Jamaica - Isabel (Honduras): the track was in the export; Jamaica's mile (6, Claude's: not printed) made the stretch fail the mileage check. Now
+  forced onto the track (8.5 mi traced, 10 printed). No dashed track left on the Guantanamo Railroad.

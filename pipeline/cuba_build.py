@@ -130,6 +130,7 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('urhal', 'URH', 'urh_t002al', (-81.7, -81.4, 22.65, 22.85), 'URH', 'Union – Alacranes', ['to Alacranes', 'to Union'],
               hand={'Union, Cuba': (-81.537, 22.798)}),
          spec('gtr2', 'GTR', 'gtr_t002', (-75.3, -75.0, 19.95, 20.3), 'Guantanamo RR', 'Guantanamo – Jamaica – Isabel', ['to Isabel', 'to Guantanamo'],
+              force=[('Guantanamo, Cuba', 'Jamaica, Cuba'), ('Jamaica, Cuba', 'Isabel, Cuba')],   # Jamaica's mile is Claude's (not printed): accept the track
               hand={'Isabel, Cuba': (-75.1278334, 20.2095771), 'Jamaica, Cuba': (-75.1437819, 20.191567)}),   # Isabel = Honduras today (Brendan): OSM station Honduras; Jamaica: OSM station node/5301245956 (Brendan)
          spec('gtr', 'GTR', 'gtr_t001', (-75.3, -75.0, 19.85, 20.2), 'Guantanamo RR', 'Guantanamo – Caimanera', ['to Caimanera', 'to Guantanamo']),
          spec('crr', 'CRR', 'crc_t001', (-80.1, -75.6, 19.9, 22.7), 'Cuba RR', 'Santa Clara – Camaguey – Santiago de Cuba', ['to Santiago', 'to Santa Clara']),
