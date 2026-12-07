@@ -4219,3 +4219,6 @@ SP system fixes from Brendan's review:
 
 ## Version 363 (6 Dec 2026)
 - Consolidated Railroads of Cuba drawn as one company (Brendan: subsidiaries share the parent's livery, trains and stations name the subsidiary): the Cuba Railroad, the Cuba Northern Railways and the Guantanamo & Western are all kind KC, track owner crr, purple #6A3D9A (Claude's pick); the G&W teal and the Cuba Northern orange are gone. "On the line" heading and colour guide: Consolidated Railroads of Cuba. Train panels give the subsidiary (line label); station panels "Cuba Northern Mile ...", "G&W Mile ...", "Cuba Northern Railways station" (LABEL_BADGE in the page; ABBR_LABEL / OWNER_NAME in station_names.py). GTFS agencies stay separate (CRR, CNR, GW).
+
+## Version 364 (6 Dec 2026)
+- Station panels name CP subsidiaries for themselves (Brendan): "DAR Mile 145", "E&N Mile 39.7", likewise Soo Line, DSS&A, QC, SI, GRR, LE&N (LABEL_BADGE in the page); was "CPR Mile". Page only.
