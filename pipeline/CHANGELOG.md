@@ -4269,3 +4269,7 @@ SP system fixes from Brendan's review:
   runs of 4 3/4 and 5 hours). The column's other Woodin times are Nos. 58 and 55 (built).
 - Guantanamo RR Isabel train on track Jamaica - Isabel (Honduras): the track was in the export; Jamaica's mile (6, Claude's: not printed) made the stretch fail the mileage check. Now
   forced onto the track (8.5 mi traced, 10 printed). No dashed track left on the Guantanamo Railroad.
+
+## Version 371 (6 Dec 2026)
+- URH Southern Line back on the direct line to Guines (Brendan, second reading: "Via Guines Line" is the direct route; the mileage column is printed by Rincon - San Felipe,
+  which no train in the table takes, hence the gap). Miles stay as printed (Guines 45 ... Cardenas 120): 107.8 mi traced, 120 printed. The V369 routing by Rincon reverted.

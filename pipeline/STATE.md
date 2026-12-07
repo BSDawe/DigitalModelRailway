@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 370). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 371). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -378,6 +378,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
 - 368: Cuba RR Nuevitas Branch, Bayamo Line, Bayamo - San Luis; Havana - Santiago Nos. 1 / 2 one train; Moron - San Fernando on track.

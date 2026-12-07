@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 370).
+Last updated 6 December 2026 (Version 371).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -11,7 +11,7 @@ Last updated 6 December 2026 (Version 370).
 ## Waiting for Brendan
 - [ ] Cuba (V350; Brendan, 5 Dec 2026: these are all the Cuban railways in the Official Guide listing passenger departures; a Puerto Rican company: deferred, no track geometry available (Brendan, 6 Dec 2026)). Built: United Railways of Havana (main line, Western, Southern to Union, Sagua - Santa Clara, Carreno - Cienfuegos, Cienfuegos - Santa Clara 29 / 30) and the Guantanamo & Western. Still to do (timetables_cuba/, notes in each file's head):
   - Consolidated Railroads of Cuba (built V362; one livery for the Cuba RR, Cuba Northern and G&W since V363, purple, Claude's pick; reviewed V365; Nuevitas, Bayamo Line and Bayamo - San Luis built V368). Still held: the Alto Cedro Line locals (No. 108, No. 117 / 118, the Holguin sections of Nos. 1, 2, 5, 107, the Antilla trips) and Cunagua; the Woodin row built as Woodin - Florida locals (V370; the two from Florida have estimated departures: Brendan to confirm); prefix G&W numbers on the map? (asked); the G&W La Maya (by mileage): the same station as the Cuba RR's? Pastelillo point is Claude's (wharf tracks east of Nuevitas). Nos. 1 / 2 run through Havana - Santiago (joined at Santa Clara, V368).
-  - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar; V369 miles as printed, the Guines trains by Rincon - San Felipe, the Alacranes sections): open: Union - Alacranes track (dashed, no OSM track); Aguada - Carreno 17 printed miles in 10 - 11 min (the printed column; Aguada and Palmira placed by printed mileage, their OSM stations not fitting); Rodas, Camajuani by mileage; the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
+  - URH (V354 built the Southern Line to Cardenas / Cienfuegos / Jaguey, the Eastern Division, Batabano and Alquizar; V369 miles as printed and the Alacranes sections; V371 the Guines trains on the direct line, the printed miles being by Rincon - San Felipe (no train that way in the table)): open: Union - Alacranes track (dashed, no OSM track); Aguada - Carreno 17 printed miles in 10 - 11 min (the printed column; Aguada and Palmira placed by printed mileage, their OSM stations not fitting); Rodas, Camajuani by mileage; the sleeper / through-car links of 1 / 2 / 3 / 4 with 23 - 28 (notes only).
   - Hershey (built V351): Central San Antonio at Brendan's point, Wednesday trains drawn (V369). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): the Isabel train built V369 (Isabel = Honduras, OSM stations), on track V370.
   - Points (stations from Brendan's Overpass export since V352): still by mileage Mazorra, San Juan, Mendoza, Esperanza (Sagua line), Cruces, Ranchuelo, La Maya, Almeida, Ermita, El Maquey; the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?).
@@ -404,6 +404,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 371 (6 Dec 2026)
+- URH Guines trains on the direct line again (Brendan). Question open: Havana - Guines local trains (none in the Official Guide table; a local timetable wanted?).
 ### Done in Version 370 (6 Dec 2026)
 - Woodin - Florida additional locals (Brendan: Florida end at the same column's Florida time; two estimated instead).
 ### Done in Version 369 (6 Dec 2026)

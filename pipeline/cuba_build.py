@@ -103,7 +103,7 @@ def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=
 SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Havana – Matanzas – Santa Clara', ['to Santa Clara', 'to Havana']),
          spec('urhw', 'URH', 'urh_t003', (-84.3, -82.2, 22.0, 23.2), 'URH', 'Havana – Pinar del Rio – Guane', ['to Guane', 'to Havana']),
          spec('urhs', 'URH', 'urh_t002s', (-82.5, -81.1, 22.6, 23.2), 'URH', 'Havana – Guines – Navajas – Cardenas', ['to Cardenas', 'to Havana'],
-              force=[('Bermeja, Cuba', 'Union, Cuba'), ('Union, Cuba', 'Navajas, Cuba'), ('Navajas, Cuba', 'Jovellanos, Cuba')],   # "Via Guines Line" = by Rincon and San Felipe (Brendan, 6 Dec 2026); through the Union and Navajas stations
+              force=[('Havana (Central Station), Cuba', 'Guines, Cuba'), ('Bermeja, Cuba', 'Union, Cuba'), ('Union, Cuba', 'Navajas, Cuba'), ('Navajas, Cuba', 'Jovellanos, Cuba')],   # "Via Guines Line" = the direct line (Brendan, 6 Dec 2026; the miles are printed by Rincon); through the Union and Navajas stations
               hand={'Union, Cuba': (-81.537, 22.798), 'Navajas, Cuba': (-81.3294813, 22.7286599), 'Jovellanos, Cuba': (-81.1765, 22.8094)}),   # OSM stations Union de Reyes and Navajas (node/2834328923; Brendan)
          spec('urhm', 'URH', 'urh_t002m', (-81.4, -80.3, 22.0, 22.8), 'URH', 'Navajas – Aguada – Cienfuegos', ['to Cienfuegos', 'to Navajas'],
               force=[('Guareiras, Cuba', 'Aguada, Cuba'), ('Carreno, Cuba', 'Rodas, Cuba'), ('Rodas, Cuba', 'Palmira, Cuba'), ('Palmira, Cuba', 'Cienfuegos, Cuba')]),

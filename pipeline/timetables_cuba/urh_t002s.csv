@@ -1,8 +1,8 @@
 # United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
 # heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
-# MILES as printed (Brendan, 6 Dec 2026: timetables and placement as printed, not as measured). The trains are printed "Via Guines Line": read (Brendan) as the
-# Havana - Rincon - Bejucal - San Felipe - Melena - Guines line itself, the route the mileage column is printed by: the trains pass those stations without calls (rows without times).
-# Southern Line Havana - Guines - Union - Navajas - Jovellanos - Cardenas, the through route of Nos. 7 - 10, 21, 22 ("Via Guines Line": by Rincon and San Felipe, no calls there).
+# MILES as printed (Brendan, 6 Dec 2026: timetables and placement as printed, not as measured). The trains are printed "Via Guines Line": the direct line to Guines (Brendan,
+# 6 Dec 2026, second reading); the mileage column is printed by Rincon - San Felipe, a route no train in the table takes, so Havana - Guines traces 31 mi against 45 printed.
+# Southern Line Havana - Guines - Union - Navajas - Jovellanos - Cardenas, the through route of Nos. 7 - 10, 21, 22 ("Via Guines Line": the direct line to Guines; the miles printed by Rincon).
 # Read 6 Dec 2026 with the OSM stations: Alacranes lies about 3 mi south-west of Union, off the line to Navajas: its times are a connecting branch service, not
 # calls of these trains (not entered); the trains run Union - Navajas direct. At Navajas the trains divide / join: Cienfuegos and Jaguey sections in urh_t002m / urh_t002j.
 #train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9, Havana 5.15 p.m. - Cardenas 9.55 p.m.; a section Navajas - Jaguey (Official Guide, May 1948)."
@@ -13,12 +13,6 @@
 #train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8, Cardenas 3.15 p.m. - Havana 8.21 p.m.; joined at Navajas by the Aguada and Jaguey sections (Official Guide, May 1948)."
 mile,station,principal,prov,tz,9,21,7,10,22,8
 0,"Havana (Central Station), Cuba",1,CU,E,lv 5.15p,lv 1.15p,lv 7.15a,ar 10.21a,ar 2.13p,ar 8.21p
-14,"Rincon, Cuba",0,CU,E,,,,,,,
-17,"Bejucal, Cuba",0,CU,E,,,,,,,
-27,"San Felipe, Cuba",0,CU,E,,,,,,,
-30,"Duran, Cuba",0,CU,E,,,,,,,
-34,"Guara, Cuba",0,CU,E,,,,,,,
-37,"Melena, Cuba",0,CU,E,,,,,,,
 45,"Guines, Cuba",1,CU,E,ar 6.42p / lv 6.48p,ar 2.37p / lv 2.40p,ar 8.42a / lv 8.48a,ar 8.42a / lv 8.54a,ar 12.24p / lv 12.36p,ar 6.48p / lv 6.58p
 53,"San Nicolas, Cuba",0,CU,E,7.05p,2.57p,9.05a,8.26a,12.07p,6.29p
 59,"Vegas, Cuba",0,CU,E,7.20p,3.13p,9.19a,8.11a,11.51a,6.13p
