@@ -33,6 +33,11 @@ for st, want in WANT.items():
             feats.append(dict(type='Feature', properties=dict(name=f'{nm} ({st.replace("_", " ")} map)', own=want[nm], src='Mississippi Rails state map (Tony Howe and David Price)'),
                               geometry=dict(type='LineString', coordinates=pts)))
     assert got == set(want), (st, set(want) - got)
+# St. Johnsbury: the MEC reaches Union Station over CP track by trackage rights from its junction (Brendan, 7 Dec 2026)
+for f in json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'newengland.geojson')))['features']:
+    if not f['properties']['name'].startswith('Canadian Pacific'): continue
+    run = [q for q in f['geometry']['coordinates'] if -72.04 <= q[0] <= -72.0 and 44.40 <= q[1] <= 44.43]
+    if len(run) > 1: feats.append(dict(type='Feature', properties=dict(name=f['properties']['name'] + ' (part, St. Johnsbury)', own='cp', src='traces/maritimes/newengland.geojson'), geometry=dict(type='LineString', coordinates=run)))
 out = os.path.join(HERE, 'traces', 'shortlines', 'mec.geojson')
 json.dump(dict(type='FeatureCollection', features=feats), open(out, 'w'))
 print(out, len(feats), 'pieces')

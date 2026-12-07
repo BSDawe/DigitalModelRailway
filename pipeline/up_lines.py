@@ -109,7 +109,15 @@ ab_lines.EXT_GRAPH['sk:spw'] = _sp_graph('w')
 ab_lines.EXT_GRAPH['sk:spe'] = _sp_graph('e')
 # ---------------------------------------------------------------- places
 dmsx = lambda d, m, s: d + m / 60 + s / 3600
-HAND = {('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passenger Terminal (Brendan, 2 Dec 2026)'),
+HAND = {
+        ('garfield', 'UT'): (-112.18828, 40.72876, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('warner', 'UT'): (-112.33703, 40.51079, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('stockton', 'UT'): (-112.3669, 40.44452, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('st. john', 'UT'): (-112.41176, 40.35125, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('faust', 'UT'): (-112.38317, 40.16607, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('lofgreen', 'UT'): (-112.2981, 40.0168, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
+        ('passenger line', 'UT'): (-111.9302087, 40.7494154, 'the Passenger line, Salt Lake City (Mississippi Rails piece): the through trains run south of the station onto it (Brendan, 7 Dec 2026)'),
+        ('los angeles', 'CA'): (-118.23525, 34.05515, 'Los Angeles Union Passenger Terminal (Brendan, 2 Dec 2026)'),
         ('ogden', 'UT'): (-111.979722, 41.220833, 'Ogden Union Station, UP and SP jointly (Brendan, 2 Dec 2026)'),
         ('salt lake city', 'UT'): (-dmsx(111, 54, 12.84), dmsx(40, 46, 9.73), 'Salt Lake City, Union Pacific station (Brendan, 2 Dec 2026: 40 46 9.73 N, 111 54 12.84 W)'),
         ('wells', 'NV'): (-dmsx(114, 57, 47.76), dmsx(41, 6, 43.72), 'Wells, the Southern Pacific depot (Brendan, 2 Dec 2026: 41 6 43.72 N, 114 57 47.76 W; the Central Pacific trace there is off, Brendan to correct)', 2500),

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 7 December 2026 (Version 379). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 7 December 2026 (Version 380). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,6 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
 - **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
@@ -384,6 +385,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 380: StJ&LC / MEC into St. Johnsbury over CP track; Bangor reverse move; UP Salt Lake City - Lynndyl by Tooele.
 - 379: MEC stations corrected (Yarmouth Junction, Northern Maine Junction, North Conway, the Bangor bridge); St. Johnsbury owned by the StJ&LC.
 - 378: the Maine Central (Tables 1 - 10, pages 91 - 94), with the B&M Boston runs and the Mountaineer; St. Johnsbury Union Station.
 - 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
@@ -395,7 +397,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
-- 365: Cuba readings reviewed: Cuba Northern No. 39 by day, Nos. 44 / 48 numbered through, No. 166 p.m., two Ciego - Camaguey trains, No. 5 at Cacocum.
 - 364: station panels name the CP subsidiaries (DAR Mile, E&N Mile ...).
 - 363: Cuba Railroad, Cuba Northern and Guantanamo & Western in one Consolidated livery, named by subsidiary.
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).

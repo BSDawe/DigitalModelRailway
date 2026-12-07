@@ -7,14 +7,14 @@ build's _c(key, piece, point) references stay put. Extra hand pieces (ties onto 
 import json, os, re, sys, zipfile
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # key -> [(name, desc, own, [[lon, lat], ...])]: ties onto another railway's track, drawn in its colour
-EXTRA = {'sjlc': [('tie, St. Johnsbury Union Station - the StJ&LC trace (Claude, 7 Dec 2026)', 'straight tie (drawn broken): the trace ends 0.8 km from Union Station', 'est', [[-72.01512843651041, 44.41714455524072], [-72.01787, 44.41062]])],
-         'bar': [('Northern Maine Junction connecting track (Brendan, 6 Dec 2026)', 'Brendan: the connecting track at Northern Maine Junction, Maine Central to the B&A', 'bar',
+EXTRA = {'bar': [('Northern Maine Junction connecting track (Brendan, 6 Dec 2026)', 'Brendan: the connecting track at Northern Maine Junction, Maine Central to the B&A', 'bar',
                    [[-68.85786709958252, 44.78963632957481], [-68.8587979514384, 44.78993474199606], [-68.85882044102317, 44.78993455742304], [-68.86168939057718, 44.7906183969537], [-68.86205189904082, 44.79076284724852], [-68.86236164995256, 44.79090710694999], [-68.86270762044543, 44.79113890335456], [-68.86286033604924, 44.79127877279459], [-68.86307095822336, 44.79148815514027], [-68.86323622524034, 44.79168192620187], [-68.86337384252505, 44.79188764172986], [-68.86347916200702, 44.79213732657779], [-68.86359564225614, 44.79243849659021], [-68.86357341915145, 44.79276488294105], [-68.86281081714272, 44.79627885766723], [-68.86257204581901, 44.79715628405961], [-68.86247008088326, 44.79746807160058], [-68.86220719565777, 44.79785284538833], [-68.8618215651729, 44.798274675763], [-68.86077766998598, 44.79929887849364]])],
          'tcgb': [('Gila Bend junction to Gila (SP)', 'Southern Pacific main line from the junction to the SP station (Claude: along the SP line on file)', 'sp',
                    [[-112.7091694233609, 32.9473114488769], [-112.725702, 32.944401]])]}
 # key -> [(KML beside the KMZ, own, name, start point)]: another railway's line, cut from the start point (where it meets this one) to its end
 # key -> [(geojson in the public tree, piece name prefix, own, box)]: another railway's track already on file, the part inside the box
-EXTRA_GJ = {'bar': [('traces/maritimes/mec.geojson', 'Maine Central: Waterville ME to Bangor ME', 'mec', (-68.88, -68.75, 44.77, 44.82))]}   # Bangor - Northern Maine Junction over the Maine Central
+EXTRA_GJ = {'sjlc': [('traces/maritimes/newengland.geojson', 'Canadian Pacific', 'cp', (-72.04, -72.0, 44.40, 44.43))],   # St. Johnsbury: the StJ&LC runs into Union Station over CP track by trackage rights from its junction (Brendan, 7 Dec 2026)
+            'bar': [('traces/maritimes/mec.geojson', 'Maine Central: Waterville ME to Bangor ME', 'mec', (-68.88, -68.75, 44.77, 44.82))]}   # Bangor - Northern Maine Junction over the Maine Central
 EXTRA_KML = {'mne': [('CO_Baldwin_Traverse_City.kml', 'co', 'C&O Kaleva to Traverse City (Mississippi Rails, Baldwin - Traverse City; sent by Brendan, 5 Dec 2026: the C&O link of the M&NE advertisement)',
                       (-86.01197375637108, 44.375022122931256))]}         # the C&O / M&NE crossing at Kaleva
 def main(kmz, key, names):

@@ -4333,3 +4333,11 @@ SP system fixes from Brendan's review:
   his connecting track (MEC and B&A one station there); North Conway two stations at his points (B&M station, the Mountaineer's "No. Conway"; MEC station, approximate); Bangor - Brewer over the
   Bangor - Bucksport piece (the Penobscot bridge) in place of Claude's straight tie; Dover at the Gull's point. Danville Junction stays one station (two depots, effectively one: Brendan).
 - St. Johnsbury: the station panel names the StJ&LC as owner (Brendan: StJ&LC-owned Union Station); it had taken the owner from the CP track under the station.
+
+## Version 380 (7 Dec 2026)
+- St. Johnsbury: the StJ&LC and MEC trains run into Union Station over the CP track from their junctions (trackage rights; Brendan): the CP pieces there added to their track sets; Claude's tie gone.
+- Bangor: the Calais trains run out east to the end of the Bucksport line's stub and reverse onto the Penobscot bridge (no wye towards the bridge: Brendan); a 'via' point in the mec_ca spec.
+- North Conway (MEC) at Brendan's point (forced from Portland and to Intervale; Intervale 0.8 mi traced against 2.1 printed); the Mountaineer's Dover at the Gull's point (forced; its miles are estimates).
+- Union Pacific south of Salt Lake City (Brendan): the Los Angeles trains (Table 3) run south of the station over the 'Passenger line' and the Leamington Cutoff by Tooele, not by Lehi Jct. -
+  Tintic: Garfield, Warner, Stockton, St. John, Faust and Lofgreen had taken wrong town points (Garfield near Midvale); now on the cutoff by printed miles (up_lines HAND, Claude).
+  up_build re-run: the V375 train names now show there (UP Nos. 19 / 20 "Spokane").

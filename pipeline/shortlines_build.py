@@ -89,6 +89,8 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Washington Junction, Me.': ('Brewer ME to Washington Jct', 0), 'Ayers Junction, Me.': ('Ayers Jct ME to Washington Jct', -1), 'Calais, Me.': ('Calais ME to Milltown', 0),
                 'Milltown, Me.': ('Calais ME to Milltown', -1), 'Intervale, N.H.': ('North Conway NH to Intervale NH', -1), 'Littleton, N.H.': ('Littleton NH to Groveton VT', 0),
                 'Lunenburg, Vt.': ('St. Johnsbury VT to Lunenburg VT', -1)}.items()},
+        # Bangor (Brendan, 7 Dec 2026): no wye from the station towards the Penobscot bridge: the Brewer trains run out east to the end of the Bucksport line's stub and reverse
+        'Bangor East (reversing point), Me.': (-68.75779, 44.80331),
         # North Conway (Brendan, 7 Dec 2026): the B&M station (the Mountaineer's "No. Conway") and the MEC station (approximate), two stations
         **{'No. Conway, N.H.': (-71.128931, 44.051878), 'North Conway, N.H.': (-71.124453, 44.054283)}},   # Mississippi Rails piece ends (Claude: the stations there, approximate)   # Mississippi Rails piece ends (Claude)
         'sjlc': {'St. Johnsbury, Vt.': _c('sjlc', 0, 0), 'Hardwick, Vt.': _c('sjlc', 1, -1), 'Morrisville, Vt.': _c('sjlc', 2, -1), 'Johnson, Vt.': _c('sjlc', 3, -1),
@@ -145,14 +147,14 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('bml', 'B&ML', 'Burnham Junction – Belfast', ['to Belfast', 'to Burnham Junction']),
          spec('mec', 'MEC', 'Boston – Portland – Brunswick – Augusta – Waterville – Bangor', ['to Bangor', 'to Portland and Boston'], csv_='t002'),
          spec('mec_bv', 'MEC', 'Bangor – Mattawamkeag – Vanceboro', ['to Vanceboro', 'to Bangor'], rail='mec', csv_='t002v'),
-         spec('mec_ca', 'MEC', 'Bangor – Ellsworth – Machias – Calais', ['to Calais', 'to Bangor'], rail='mec', csv_='t007'),
+         dict(spec('mec_ca', 'MEC', 'Bangor – Ellsworth – Machias – Calais', ['to Calais', 'to Bangor'], rail='mec', csv_='t007'), via=[('Bangor, Me.', 'Bangor East (reversing point), Me.', 0.4)]),
          spec('mec_lw', 'MEC', 'Boston – Portland – Lewiston – Waterville – Bangor', ['to Bangor', 'to Portland and Boston'], rail='mec', csv_='t004'),
          spec('mec_fa', 'MEC', 'Portland – Lewiston – Leeds Junction – Farmington', ['to Farmington', 'to Portland'], rail='mec', csv_='t001'),
          spec('mec_ru', 'MEC', 'Lewiston – Mechanic Falls – Canton – Rumford', ['to Rumford', 'to Lewiston'], rail='mec', csv_='t006'),
          spec('mec_lr', 'MEC', 'Livermore Falls – Canton – Rumford', ['to Rumford', 'to Livermore Falls'], rail='mec', csv_='t006b'),
          spec('mec_ro', 'MEC', 'Portland – Brunswick – Bath – Rockland', ['to Rockland', 'to Portland'], rail='mec', csv_='t005'),
-         spec('mec_md', 'MEC', 'Portland – Crawford Notch – St. Johnsbury', ['to St. Johnsbury', 'to Portland'], rail='mec', csv_='t010'),
-         spec('mec_mt', 'MEC', 'Boston – Conway – Crawford Notch – Littleton (the Mountaineer)', ['to Littleton', 'to Boston'], rail='mec', csv_='t008')]
+         dict(spec('mec_md', 'MEC', 'Portland – Crawford Notch – St. Johnsbury', ['to St. Johnsbury', 'to Portland'], rail='mec', csv_='t010'), force=[('Portland (Union Station), Me.', 'North Conway, N.H.'), ('North Conway, N.H.', 'Intervale, N.H.')]),   # North Conway at Brendan's point
+         dict(spec('mec_mt', 'MEC', 'Boston – Conway – Crawford Notch – Littleton (the Mountaineer)', ['to Littleton', 'to Boston'], rail='mec', csv_='t008'), force=[('Boston (North Station), Mass.', 'Dover, N.H.'), ('Dover, N.H.', 'No. Conway, N.H.')])]
 if __name__ == '__main__':
     if os.environ.get('SL_DRY'):
         for S in SPECS: rows, trains, pieces = trace(S); report(S, rows, pieces)

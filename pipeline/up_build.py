@@ -17,7 +17,8 @@ SKIP = {'up_t001e', 'up_t002b', 'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']
 JOIN = {'up_t003a': ['up_t003a', 'up_t003c'], 'up_t003d': ['up_t003d', 'up_t003b']}   # Table 3 is printed in two halves meeting at Leith (no times there): one line each way
-OVER = {'up_t029a': dict(force=[('Silver Bow, Mont.', 'Butte, Mont.')]),   # into the NP station at Butte (Brendan, 2 Dec 2026) by NP track: 4.8 mi, 7.0 printed
+OVER = {'up_t003a': dict(via=[('Salt Lake City, Utah', 'Passenger Line, Utah', 2.8)], force=[('Passenger Line, Utah', 'Garfield, Utah')]), 'up_t003d': dict(via=[('Buena Vista, Utah', 'Passenger Line, Utah', 2.2)], force=[('Garfield, Utah', 'Passenger Line, Utah')]),   # Brendan, 7 Dec 2026: south of the station over the Passenger line, then the Leamington Cutoff by Tooele
+        'up_t029a': dict(force=[('Silver Bow, Mont.', 'Butte, Mont.')]),   # into the NP station at Butte (Brendan, 2 Dec 2026) by NP track: 4.8 mi, 7.0 printed
         'up_t001x_cnw': dict(short='UP Table 1 (C&NW)', long='Chicago – Council Bluffs – Omaha (Chicago & North Western)'),
         'up_t002x_cnw': dict(short='UP Table 2 (C&NW)', long='Omaha – Council Bluffs – Chicago (Chicago & North Western)'),
         'up_t001e': dict(b='Oakland Pier, Calif.', short='UP Table 1 (SP)', long='Ogden – Reno – Sacramento – Oakland Pier (Southern Pacific)'),
