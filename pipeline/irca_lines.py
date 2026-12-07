@@ -1,7 +1,7 @@
 """International Railways of Central America (Brendan, 28 Nov 2026): track graph and station places for the ab_lines.py machinery. A helper, imported by irca_build.py
 (its own process: the projection is switched here, to a Lambert conic for Guatemala and El Salvador).
-Track: traces/irca/irca.geojson (tools/irca_import.py, OpenStreetMap ways from Brendan's GeoPackage). No track for the San Felipe branch (Brendan, 28 Nov 2026) or
-San Antonio: those are drawn as straight estimates. The Ocos branch: Brendan's trace (6 Dec 2026, in irca_links.geojson). Stations: Brendan's points (traces/irca/irca_stations.geojson), then Claude's town points (approximate), else by printed
+Track: traces/irca/irca.geojson (tools/irca_import.py, OpenStreetMap ways from Brendan's GeoPackage). No track for San Antonio: drawn as a straight estimate.
+The San Felipe branch: Brendan's trace (6 Dec 2026, in irca_links.geojson). The Ocos branch: Brendan's trace (6 Dec 2026, in irca_links.geojson). Stations: Brendan's points (traces/irca/irca_stations.geojson), then Claude's town points (approximate), else by printed
 mileage. Stop ids: IRCA_<NAME>_<GT|SV>."""
 import json, os, re, unicodedata
 from pyproj import Transformer
@@ -28,9 +28,9 @@ ab_lines.EXT_GRAPH['sk:irca'] = _graph()
 PTS = {}
 for f in json.load(open(os.path.join(HERE, 'traces', 'irca', 'irca_stations.geojson')))['features']:
     n = canon(f['properties']['name']); n = {'guatemala': 'guatemala city', 'sonsonante': 'sonsonate'}.get(n, n); PTS[n] = tuple(f['geometry']['coordinates'])
-TOWN = {'champerico': (-91.912, 14.293), 'san jose': (-90.822, 13.927), 'ocos': (-92.1892781, 14.5102446), 'san felipe': (-91.596, 14.620), 'san antonio': (-91.415, 14.540),
+TOWN = {'champerico': (-91.912, 14.293), 'san jose': (-90.822, 13.927), 'ocos': (-92.1892781, 14.5102446), 'san felipe': (-91.59033469459338, 14.62069801676801), 'san antonio': (-91.415, 14.540),
         'cutuco': (-87.8337214, 13.3342657)}     # Claude's town points (approximate); Cutuco: the trace's end beyond La Union (the pier)
-NOTRACK = {'san felipe', 'san antonio'}
+NOTRACK = {'san antonio'}   # San Felipe: at the end of Brendan's branch trace (6 Dec 2026)
 def gid(name):
     n, c = split(name); return 'IRCA_' + re.sub(r'\W+', '_', canon(n).upper()).strip('_') + ('_' + c if c else '')
 _MAPX = {}
@@ -41,7 +41,7 @@ def _map():
     return _MAPX
 def place(name):
     n, c = split(name); k = canon(n)
-    m = _map().get(gid(name))
+    m = None if k in ('san felipe',) else _map().get(gid(name))   # San Felipe moved to Brendan's trace end: not the last build's point
     if m: return (m[0], m[1], 'map', 300)
     if k in PTS: return (PTS[k][0], PTS[k][1], 'hand', 2500)
     if k in TOWN: return (TOWN[k][0], TOWN[k][1], 'hand', 300 if k in NOTRACK else 2500)

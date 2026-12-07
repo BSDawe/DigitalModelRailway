@@ -4273,3 +4273,7 @@ SP system fixes from Brendan's review:
 ## Version 371 (6 Dec 2026)
 - URH Southern Line back on the direct line to Guines (Brendan, second reading: "Via Guines Line" is the direct route; the mileage column is printed by Rincon - San Felipe,
   which no train in the table takes, hence the gap). Miles stay as printed (Guines 45 ... Cardenas 120): 107.8 mi traced, 120 printed. The V369 routing by Rincon reverted.
+
+## Version 372 (6 Dec 2026)
+- IRCA San Felipe branch on Brendan's trace (irca_links.geojson); San Felipe at the trace's end (was Claude's town point, and the build's own last position: irca_lines.place
+  no longer reuses it). Mulua - San Felipe 9.6 mi traced, 9.4 printed. Still dashed on the IRCA: San Antonio.
