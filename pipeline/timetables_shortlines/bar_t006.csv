@@ -1,0 +1,17 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 6, Derby - Dover-Foxcroft - Greenville (sign c: daily except Sunday, mixed train between Derby and Greenville). Miles as printed (Sangerville 62.7, Guilford 63.1). The Canadian Pacific rows Greenville - Megantic are another railway's (not entered).
+#train col=9 num=9 dir=down days="ex Sun" kind=mixed note="B&A No. 9, mixed train Derby 5.25 a.m. - Greenville 7.50 a.m. (Table 6 prints it from Bangor 3.25 a.m. with No. 1's run to Derby; connects at Greenville with the Canadian Pacific for Jackman and Megantic) (Official Guide, May 1948)."
+#train col=12 num=12 dir=up days="ex Sun" kind=mixed note="B&A No. 12, mixed train Greenville 8.35 a.m. - Derby 10.50 a.m. (Table 6 prints it on to Bangor 1.00 p.m. with No. 2 from Derby 11.51 a.m.) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,9,12
+42.0,"Derby, Me.",1,ME,E,lv 5.25a,ar 10.50a
+47.7,"South Sebec, Me.",0,ME,E,5.35a,10.35a
+52.4,"East Dover, Me.",0,ME,E,f5.43a,f10.23a
+55.4,"Dover-Foxcroft (Union Station), Me.",1,ME,E,6.00a,10.15a
+59.8,"Low's Bridge, Me.",0,ME,E,f6.08a,f9.55a
+62.7,"Sangerville, Me.",0,ME,E,6.13a,9.50a
+63.1,"Guilford, Me.",1,ME,E,6.25a,9.45a
+69.2,"Monson Junction, Me.",1,ME,E,6.50a,9.20a
+77.1,"Blanchard, Me.",0,ME,E,7.10a,9.05a
+83.8,"Shirley, Me.",0,ME,E,7.35a,8.50a
+90.7,"Greenville, Me.",1,ME,E,ar 7.50a,lv 8.35a

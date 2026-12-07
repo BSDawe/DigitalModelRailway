@@ -1,0 +1,18 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 4, Squa Pan - Mapleton - Washburn - Stockholm - Van Buren (mixed trains).
+#train col=85 num=85 dir=down days="ex Sun" kind=mixed note="B&A No. 85, mixed, Squa Pan 9.55 a.m. - Stockholm - Van Buren 1.50 p.m. (Official Guide, May 1948)."
+#train col=86 num=86 dir=up days="ex Sun" kind=mixed note="B&A No. 86, mixed, Van Buren 8.15 a.m. - Stockholm - Squa Pan 1.50 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,85,86
+0,"Squa Pan, Me.",1,ME,E,lv 9.55a,ar 1.50p
+9.7,"Walker, Me.",0,ME,E,f10.11a,f1.20p
+19.8,"Mapleton, Me.",1,ME,E,11.25a,1.00p
+21.3,"State Road, Me.",0,ME,E,f11.35a,f12.15p
+24.4,"Shaw, Me.",0,ME,E,f11.40a,f11.50a
+26.0,"Washburn, Me.",1,ME,E,12.00p,11.45a
+30.5,"Perham, Me.",0,ME,E,f12.15p,f10.50a
+33.6,"Spaulding, Me.",0,ME,E,f12.25p,f10.25a
+36.2,"Hanford, Me.",0,ME,E,f12.32p,f10.05a
+39.5,"Blackstone, Me.",0,ME,E,f12.40p,f9.55a
+47.7,"Stockholm, Me.",1,ME,E,1.15p,9.30a
+64.3,"Van Buren, Me.",1,ME,E,ar 1.50p,lv 8.15a

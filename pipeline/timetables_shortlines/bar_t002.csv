@@ -1,0 +1,17 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 1, Van Buren - Fort Kent (the mixed trains in the columns of Nos. 1 and 8).
+#train col=1 num=1 dir=down days="ex Sun" kind=mixed note="B&A No. 1, mixed train Van Buren 12.35 p.m. - Fort Kent 2.35 p.m. (printed in No. 1's column; the sign: mixed train between Van Buren and Fort Kent) (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="ex Sun" kind=mixed note="B&A No. 8, mixed train Fort Kent 6.00 a.m. - Van Buren 11.15 a.m. (printed in No. 8's column; mixed train between Van Buren and Fort Kent) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,1,8
+235.6,"Van Buren, Me.",1,ME,E,lv 12.35p,ar 11.15a
+238.5,"Keegan, Me.",0,ME,E,f12.40p,f11.08a
+243.3,"Parent, Me.",0,ME,E,f12.51p,f10.55a
+245.4,"Notre Dame, Me.",0,ME,E,f12.56p,f10.50a
+248.6,"Lille, Me.",0,ME,E,f1.03p,f10.41a
+251.2,"Grand Isle, Me.",0,ME,E,f1.10p,f10.35a
+255.5,"St. David, Me.",0,ME,E,f1.20p,f10.15a
+260.4,"Madawaska, Me.",1,ME,E,1.55p,9.45a
+268.2,"Frenchville, Me.",0,ME,E,f2.10p,f7.00a
+270.0,"Upper Frenchville, Me.",0,ME,E,f2.15p,f6.25a
+279.9,"Fort Kent, Me.",1,ME,E,ar 2.35p,lv 6.00a

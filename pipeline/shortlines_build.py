@@ -24,8 +24,9 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'tcgb': ('TG', 'Tucson, Cornelia & Gila Bend', 'TCGB', 'B8692E', 'Tucson, Cornelia & Gila Bend Railroad', 'https://en.wikipedia.org/wiki/Tucson,_Cornelia_and_Gila_Bend_Railroad', 'AZ'),
      'mne': ('MN', 'Manistee & Northeastern', 'MNE', '2E6B5E', 'Manistee & Northeastern Railway', 'https://en.wikipedia.org/wiki/Manistee_and_Northeastern_Railroad', 'MI'),
      'mo': ('MO', 'Manchester & Oneida', 'MO', 'A8324F', 'Manchester & Oneida Railway', 'https://en.wikipedia.org/wiki/Manchester_and_Oneida_Railway', 'IA'),
-     'ssr': ('ST', 'Stewartstown Railroad', 'SSR', '4F6D2A', 'Stewartstown Railroad', 'https://en.wikipedia.org/wiki/Stewartstown_Railroad', 'PA')}
-TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+     'ssr': ('ST', 'Stewartstown Railroad', 'SSR', '4F6D2A', 'Stewartstown Railroad', 'https://en.wikipedia.org/wiki/Stewartstown_Railroad', 'PA'),
+     'bar': ('AR', 'Bangor & Aroostook', 'BAR', '3A5FA0', 'Bangor & Aroostook Railroad', 'https://en.wikipedia.org/wiki/Bangor_and_Aroostook_Railroad', 'ME')}   # B&A blue: Claude's pick
+TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -34,7 +35,9 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Quincy Junction, Calif.': ('WP_QUINCY_JCT_CA', (-120.8898, 39.9597)),  # the WP station
           'Reno, Nev.': ('SP_RENO_NV', (-119.812208, 39.528795)),               # "at the R.R. station": the SP station
           'Gila, Ariz.': ('SP_GILA_AZ', (-112.725702, 32.944401)),              # the SP station (sp_build's point)
-          'Oneida, Iowa': ('MILW_ONEIDA_IA', (-91.35551, 42.546139))}          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
+          'Oneida, Iowa': ('MILW_ONEIDA_IA', (-91.35551, 42.546139)),
+          'Bangor, Me.': ('MEC_BANGOR_ME', (-68.76698, 44.79889)),            # Bangor Union Station (Maine Central): the B&A trains run in over the Maine Central
+          'Brownville Junction, Me.': ('CP_BROWNVILLE_JUNCTION', (-69.06012, 45.34972))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
 FE = {}
 for k, (kind, label, agency, col, *_ ) in R.items():
     ab_lines.RAILS[k] = dict(kind=kind, label=label, own='wp' if k == 'tsr' else k, agency=agency, color=col, pfx=agency)   # the Tidewater Southern: a WP subsidiary, drawn as WP (Brendan)
@@ -59,7 +62,14 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Solon, Mich.': (-85.7622469108093, 44.80836507455414),             # the main line at the Provemont branch
                 'Cedar City, Mich.': (-85.79294409809815, 44.84819920931114)},      # the Provemont branch nearest Cedar (Claude, approximate)
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
-        'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)}}
+        'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
+        'bar': {'Northern Maine Junction, Me.': _c('bar', 25, -1),                 # Brendan's connecting track, its B&A end
+                'Brownville, Me.': _c('bar', 5, -1), 'Houlton, Me.': _c('bar', 11, -1), 'Caribou, Me.': _c('bar', 12, -1), 'Limestone, Me.': _c('bar', 8, -1),
+                'Phair, Me.': _c('bar', 13, 0), 'Fort Fairfield, Me.': _c('bar', 13, -1), 'Oakfield, Me.': _c('bar', 14, 0), 'Van Buren, Me.': _c('bar', 15, -1),
+                'Fort Kent, Me.': _c('bar', 17, -1), 'St. Francis, Me.': _c('bar', 19, -1), 'Squa Pan, Me.': _c('bar', 20, 0), 'Stockholm, Me.': _c('bar', 20, -1),
+                'Milo, Me.': _c('bar', 5, 0), 'Derby, Me.': (-68.94425476381859, 45.22721818551952),   # Milo: the Brownville piece's start; Derby: 1.4 printed miles before it (Claude)
+                'Millinocket, Me.': _c('bar', 10, 0), 'East Millinocket, Me.': (-68.591217, 45.629169),   # 9.2 printed miles along the Medway line (Claude)
+                'Greenville, Me.': _c('bar', 4, -1)}}   # Mississippi Rails piece ends (Claude: the stations there, approximate)
 for k in R:
     ab_lines.EXT_PLACE[k] = (lambda k: lambda name: (SHARED[name][1][0], SHARED[name][1][1], 'the SP station' if SHARED[name][0].startswith('SP_') else 'the junction station', 400) if name in SHARED
                              else ((ENDS[k][name][0], ENDS[k][name][1], 'piece end', 300) if name in ENDS[k] else None))(k)
@@ -71,6 +81,7 @@ class _G(dict):
         return R[key[0]][2] + '_' + re.sub(r'[^A-Z0-9]+', '_', key[1].split(' (')[0].split(',')[0].upper()).strip('_') + '_' + R[key[0]][6]
 ab_lines.EXT_GID = _G()
 TZNOTE = {'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+          'bar': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'mne': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).', 'ssr': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).'}
 def spec(k, short, long, dirs, rail=None, csv_='t001'):
     rail = rail or k
@@ -88,7 +99,15 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('mne_np', 'M&NE', 'Traverse City – Northport', ['to Northport', 'to Traverse City'], rail='mne', csv_='t002'),
          spec('mne_cc', 'M&NE', 'Traverse City – Cedar City', ['to Cedar City', 'to Traverse City'], rail='mne', csv_='t003'),
          spec('mo', 'M&O', 'Manchester – Oneida', ['to Oneida', 'to Manchester']),
-         spec('ssr', 'Stewartstown RR', 'New Freedom – Stewartstown', ['to Stewartstown', 'to New Freedom'])]
+         spec('ssr', 'Stewartstown RR', 'New Freedom – Stewartstown', ['to Stewartstown', 'to New Freedom']),
+         spec('bar', 'B&A', 'Bangor – Houlton – Caribou – Van Buren', ['to Van Buren', 'to Bangor']),
+         spec('bar_fk', 'B&A', 'Van Buren – Fort Kent', ['to Fort Kent', 'to Van Buren'], rail='bar', csv_='t002'),
+         spec('bar_li', 'B&A', 'Caribou – Limestone', ['to Limestone', 'to Caribou'], rail='bar', csv_='t003'),
+         spec('bar_as', 'B&A', 'Oakfield – Ashland – Fort Kent – St. Francis', ['to Fort Kent and St. Francis', 'to Oakfield'], rail='bar', csv_='t004'),
+         spec('bar_sp', 'B&A', 'Squa Pan – Washburn – Van Buren', ['to Van Buren', 'to Squa Pan'], rail='bar', csv_='t005'),
+         spec('bar_gv', 'B&A', 'Derby – Dover-Foxcroft – Greenville', ['to Greenville', 'to Derby'], rail='bar', csv_='t006'),
+         spec('bar_ff', 'B&A', 'Phair – Fort Fairfield', ['to Fort Fairfield', 'to Phair'], rail='bar', csv_='t007'),
+         spec('bar_em', 'B&A', 'Millinocket – East Millinocket', ['to East Millinocket', 'to Millinocket'], rail='bar', csv_='t009')]
 if __name__ == '__main__':
     if os.environ.get('SL_DRY'):
         for S in SPECS: rows, trains, pieces = trace(S); report(S, rows, pieces)

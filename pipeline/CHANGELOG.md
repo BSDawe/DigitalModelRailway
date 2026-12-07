@@ -4277,3 +4277,15 @@ SP system fixes from Brendan's review:
 ## Version 372 (6 Dec 2026)
 - IRCA San Felipe branch on Brendan's trace (irca_links.geojson); San Felipe at the trace's end (was Claude's town point, and the build's own last position: irca_lines.place
   no longer reuses it). Mulua - San Felipe 9.6 mi traced, 9.4 printed. Still dashed on the IRCA: San Antonio.
+
+## Version 373 (6 Dec 2026)
+- The Bangor & Aroostook Railroad (shortlines_build.py, rail bar, kind AR, B&A blue #3A5FA0: Claude's pick), from the Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948;
+  Brendan's images) and the Mississippi Rails KMZ (Brendan), with Brendan's connecting track at Northern Maine Junction. Eastern time as printed; all trains daily except Sunday but No. 162.
+  - Table 1: Nos. 1 / 2 and 7 / 8 (Aroostook Flyer) Bangor - Northern Maine Junction (over the Maine Central, from Bangor Union Station) - Milo - Brownville - Millinocket - Houlton - Presque
+    Isle - Caribou - Van Buren; the mixed trains in the columns of Nos. 1 / 8 Van Buren - Fort Kent (joined to Nos. 1 / 8 at Van Buren) and Caribou - Limestone (sections), Nos. 91 / 92 Caribou -
+    Limestone. Brownville Junction (CP) passed without calls (freight service only). Northern Maine Junction times of Nos. 1 / 2 and Derby of No. 1 from Table 6. Buses not entered.
+  - Table 3: Nos. 21 / 22 Oakfield - Ashland - Fort Kent; Nos. 97 / 98 Fort Kent - St. Francis. Table 4: mixed Nos. 85 / 86 Squa Pan - Washburn - Stockholm - Van Buren. Table 6: mixed Nos. 9 / 12
+    Derby - Dover-Foxcroft - Greenville (Table 6 prints them from / to Bangor with Nos. 1 / 2; the CP rows Greenville - Megantic not entered). Table 7: No. 61 Phair - Fort Fairfield (no train
+    printed the other way). Table 9: mixed Nos. 161 - 164 Millinocket - East Millinocket.
+  - Stations: Bangor shares the Maine Central's Union Station; piece ends of the KMZ for the junctions and termini (Claude, approximate); Derby and East Millinocket by printed miles from them;
+    the rest by printed mileage. Houlton (B&A) kept apart from CP Houlton. No. 92 Goodrich 8.30 read from a blurred figure.

@@ -1,0 +1,51 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 1, main line Bangor - Northern Maine Junction (over the Maine Central) - Brownville - Houlton - Caribou - Van Buren. Brownville Junction: freight service only (no calls; the trains pass the CP junction). Rows Ashland / Fort Kent, Fort Fairfield, Patten (bus), Presque Isle - Fort Fairfield (bus) belong to other tables or buses.
+#train col=1 num=1 dir=down days="ex Sun" kind=passenger note="B&A No. 1, Bangor 3.25 a.m. - Van Buren 12.15 p.m.; at Oakfield No. 21 for Ashland and Fort Kent; at Phair No. 61 for Fort Fairfield; at Van Buren the mixed on to Fort Kent; at Caribou the mixed to Limestone. Northern Maine Junction arrival from Table 6 (No. 9), Derby arrival likewise (Official Guide, May 1948)."
+#train col=7 num=7 dir=down days="ex Sun" kind=passenger note="B&A No. 7 Aroostook Flyer, Bangor 4.05 p.m. - Van Buren 11.18 p.m. (connects at Northern Maine Junction with the Flying Yankee from Boston, due 4.20 p.m.) (Official Guide, May 1948)."
+#train col=2 num=2 dir=up days="ex Sun" kind=passenger note="B&A No. 2 Aroostook Flyer, Van Buren 5.55 a.m. - Bangor 1.00 p.m. (connects at Northern Maine Junction with the Kennebec Limited for Boston, 12.55 p.m.; at Derby from No. 12 from Greenville). Northern Maine Junction departure from Table 6 (Official Guide, May 1948)."
+#train col=8 num=8 dir=up days="ex Sun" kind=passenger note="B&A No. 8, Van Buren 1.50 p.m. - Bangor 9.30 p.m.; at Oakfield from No. 22 (Fort Kent and Ashland); at Caribou from the Limestone mixed; at Van Buren from the Fort Kent mixed (Official Guide, May 1948)."
+mile,station,principal,prov,tz,1,7,2,8
+0,"Bangor, Me.",1,ME,E,lv 3.25a,lv 4.05p,ar 1.00p,ar 9.30p
+5.7,"Northern Maine Junction, Me.",1,ME,E,ar 3.40a / lv 4.05a,4.25p,ar 12.45p / lv 12.50p,9.13p
+11.2,"North Bangor, Me.",0,ME,E,4.14a,,,
+14.5,"Glenburn, Me.",0,ME,E,4.19a,,,
+21.6,"Hudson, Me.",0,ME,E,f4.29a,,,f8.49p
+26.7,"Bradford, Me.",0,ME,E,f4.37a,,,f8.41p
+30.3,"South Lagrange, Me.",1,ME,E,f4.43a,,,f8.35p
+33.8,"Lagrange, Me.",0,ME,E,f4.50a,,,f8.29p
+42.0,"Derby, Me.",1,ME,E,ar 5.04a / lv 5.13a,,11.51a,f8.14p
+43.4,"Milo, Me.",1,ME,E,5.19a,5.21p,11.40a,8.09p
+47.9,"Brownville, Me.",1,ME,E,5.31a,5.31p,11.31a,7.58p
+51.9,"Brownville Junction, Me.",0,ME,E,,,,
+58.7,"Schoodic, Me.",0,ME,E,f5.50a,,,f7.40p
+62.5,"Packards, Me.",0,ME,E,f5.58a,,,f7.34p
+66.9,"West Seboois, Me.",1,ME,E,f6.07a,,,7.27p
+73.5,"Perkins, Me.",0,ME,E,f6.17a,,,f7.16p
+75.6,"Norcross, Me.",0,ME,E,f6.21a,,,f7.12p
+81.0,"Millinocket, Me.",1,ME,E,6.40a,6.26p,10.36a,7.00p
+89.9,"Grindstone, Me.",0,ME,E,f6.55a,,,f6.39p
+101.2,"Stacyville, Me.",0,ME,E,f7.15a,,,f6.20p
+105.0,"Sherman, Me.",1,ME,E,7.27a,7.09p,9.56a,6.14p
+110.3,"Crystal, Me.",0,ME,E,f7.36a,,,f6.00p
+116.1,"Island Falls, Me.",1,ME,E,7.48a,7.30p,9.36a,5.44p
+122.6,"Dyer Brook, Me.",0,ME,E,f8.00a,,,f5.33p
+124.9,"Oakfield, Me.",1,ME,E,8.12a,7.48p,9.20a,5.28p
+131.8,"Ludlow, Me.",0,ME,E,f8.26a,,,f5.06p
+135.9,"New Limerick, Me.",0,ME,E,f8.34a,,,4.59p
+142.2,"Houlton, Me.",1,ME,E,8.59a,8.21p,8.46a,4.49p
+150.4,"Littleton, Me.",0,ME,E,f9.11a,f8.33p,f8.29a,4.32p
+154.6,"Monticello, Me.",0,ME,E,9.19a,f8.40p,f8.22a,4.24p
+159.7,"Harvey, Me.",0,ME,E,f9.27a,,,f4.15p
+165.7,"Bridgewater, Me.",0,ME,E,9.39a,f8.59p,f8.04a,4.06p
+169.4,"Robinson, Me.",0,ME,E,9.47a,,,3.58p
+172.5,"Mars Hill, Me.",0,ME,E,9.57a,9.14p,7.51a,3.51p
+177.5,"Westfield, Me.",0,ME,E,10.06a,f9.22p,f7.42a,3.40p
+182.2,"Phair, Me.",1,ME,E,10.21a,9.32p,7.33a,3.31p
+187.9,"Presque Isle, Me.",1,ME,E,10.41a,9.52p,7.21a,3.19p
+196.3,"Maysville, Me.",0,ME,E,f10.55a,f10.06p,,f3.02p
+202.5,"Caribou, Me.",1,ME,E,11.15a,10.22p,6.54a,2.52p
+211.7,"New Sweden, Me.",0,ME,E,11.35a,f10.39p,6.37a,2.34p
+216.4,"Jemtland, Me.",0,ME,E,f11.41a,f10.46p,f6.27a,f2.24p
+219.0,"Stockholm, Me.",1,ME,E,11.48a,10.52p,6.23a,2.19p
+235.6,"Van Buren, Me.",1,ME,E,ar 12.15p,ar 11.18p,lv 5.55a,lv 1.50p

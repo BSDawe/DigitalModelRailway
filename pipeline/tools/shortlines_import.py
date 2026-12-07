@@ -7,9 +7,13 @@ build's _c(key, piece, point) references stay put. Extra hand pieces (ties onto 
 import json, os, re, sys, zipfile
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # key -> [(name, desc, own, [[lon, lat], ...])]: ties onto another railway's track, drawn in its colour
-EXTRA = {'tcgb': [('Gila Bend junction to Gila (SP)', 'Southern Pacific main line from the junction to the SP station (Claude: along the SP line on file)', 'sp',
+EXTRA = {'bar': [('Northern Maine Junction connecting track (Brendan, 6 Dec 2026)', 'Brendan: the connecting track at Northern Maine Junction, Maine Central to the B&A', 'bar',
+                   [[-68.85786709958252, 44.78963632957481], [-68.8587979514384, 44.78993474199606], [-68.85882044102317, 44.78993455742304], [-68.86168939057718, 44.7906183969537], [-68.86205189904082, 44.79076284724852], [-68.86236164995256, 44.79090710694999], [-68.86270762044543, 44.79113890335456], [-68.86286033604924, 44.79127877279459], [-68.86307095822336, 44.79148815514027], [-68.86323622524034, 44.79168192620187], [-68.86337384252505, 44.79188764172986], [-68.86347916200702, 44.79213732657779], [-68.86359564225614, 44.79243849659021], [-68.86357341915145, 44.79276488294105], [-68.86281081714272, 44.79627885766723], [-68.86257204581901, 44.79715628405961], [-68.86247008088326, 44.79746807160058], [-68.86220719565777, 44.79785284538833], [-68.8618215651729, 44.798274675763], [-68.86077766998598, 44.79929887849364]])],
+         'tcgb': [('Gila Bend junction to Gila (SP)', 'Southern Pacific main line from the junction to the SP station (Claude: along the SP line on file)', 'sp',
                    [[-112.7091694233609, 32.9473114488769], [-112.725702, 32.944401]])]}
 # key -> [(KML beside the KMZ, own, name, start point)]: another railway's line, cut from the start point (where it meets this one) to its end
+# key -> [(geojson in the public tree, piece name prefix, own, box)]: another railway's track already on file, the part inside the box
+EXTRA_GJ = {'bar': [('traces/maritimes/mec.geojson', 'Maine Central: Waterville ME to Bangor ME', 'mec', (-68.88, -68.75, 44.77, 44.82))]}   # Bangor - Northern Maine Junction over the Maine Central
 EXTRA_KML = {'mne': [('CO_Baldwin_Traverse_City.kml', 'co', 'C&O Kaleva to Traverse City (Mississippi Rails, Baldwin - Traverse City; sent by Brendan, 5 Dec 2026: the C&O link of the M&NE advertisement)',
                       (-86.01197375637108, 44.375022122931256))]}         # the C&O / M&NE crossing at Kaleva
 def main(kmz, key, names):
@@ -26,6 +30,11 @@ def main(kmz, key, names):
     for nm, ds, own, pts in EXTRA.get(key, []):
         feats.append(dict(type='Feature', properties=dict(name=nm, desc=ds, own=own), geometry=dict(type='LineString', coordinates=pts)))
     from shapely.geometry import LineString, Point
+    for fn, pre, own, (x0, x1, y0, y1) in EXTRA_GJ.get(key, []):
+        for f in json.load(open(os.path.join(HERE, fn)))['features']:
+            if not f['properties']['name'].startswith(pre): continue
+            run = [p for p in f['geometry']['coordinates'] if x0 <= p[0] <= x1 and y0 <= p[1] <= y1]
+            if len(run) > 1: feats.append(dict(type='Feature', properties=dict(name=f['properties']['name'] + ' (part)', desc=f['properties'].get('note', ''), own=own), geometry=dict(type='LineString', coordinates=run)))
     for fn, own, nm, start in EXTRA_KML.get(key, []):
         c = [tuple(map(float, p.split(',')[:2])) for p in re.search(r'<coordinates>(.*?)</coordinates>', open(os.path.join(os.path.dirname(kmz), fn)).read(), re.S).group(1).split()]
         A = LineString(c); fa = A.project(Point(start)); i = next(k for k in range(len(c)) if A.project(Point(c[k])) > fa)

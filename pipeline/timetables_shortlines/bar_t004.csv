@@ -1,0 +1,33 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 3, Oakfield - Ashland - Fort Kent - St. Francis.
+#train col=21 num=21 dir=down days="ex Sun" kind=passenger note="B&A No. 21, Oakfield 8.30 a.m. - Ashland - Fort Kent 11.36 a.m. (from No. 1) (Official Guide, May 1948)."
+#train col=97 num=97 dir=down days="ex Sun" kind=passenger note="B&A No. 97, Fort Kent 11.56 a.m. - St. Francis 12.30 p.m. (Official Guide, May 1948)."
+#train col=22 num=22 dir=up days="ex Sun" kind=passenger note="B&A No. 22, Fort Kent 1.50 p.m. - Ashland - Oakfield 5.00 p.m. (to No. 8) (Official Guide, May 1948)."
+#train col=98 num=98 dir=up days="ex Sun" kind=passenger note="B&A No. 98, St. Francis 12.55 p.m. - Fort Kent 1.30 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,21,97,22,98
+0,"Oakfield, Me.",1,ME,E,lv 8.30a,,ar 5.00p,
+2.3,"Smyrna Mills, Me.",0,ME,E,8.38a,,4.51p,
+5.6,"Dudley, Me.",0,ME,E,,,,
+12.0,"Weeksboro, Me.",0,ME,E,f8.54a,,f4.34p,
+15.7,"Howe Brook, Me.",0,ME,E,9.03a,,4.27p,
+19.3,"St. Croix, Me.",0,ME,E,f9.08a,,f4.21p,
+22.6,"Hawkins, Me.",0,ME,E,f9.14a,,f4.15p,
+25.2,"Griswold, Me.",0,ME,E,f9.20a,,f4.10p,
+32.9,"Masardis, Me.",0,ME,E,9.33a,,3.57p,
+37.2,"Squa Pan, Me.",1,ME,E,9.46a,,3.48p,
+43.3,"Ashland, Me.",1,ME,E,9.58a,,3.34p,
+44.6,"Sheridan, Me.",0,ME,E,10.03a,,3.28p,
+55.0,"Portage, Me.",0,ME,E,10.20a,,3.08p,
+63.6,"Nixon, Me.",0,ME,E,f10.33a,,f2.52p,
+68.0,"McNally, Me.",0,ME,E,f10.40a,,f2.44p,
+71.5,"Winterville, Me.",0,ME,E,10.46a,,2.38p,
+78.0,"Eagle Lake, Me.",0,ME,E,10.58a,,2.27p,
+82.7,"Wallagrass, Me.",0,ME,E,f11.08a,,f2.17p,
+86.6,"Soldier Pond, Me.",0,ME,E,11.17a,,2.08p,
+95.3,"Fort Kent, Me.",1,ME,E,ar 11.36a,lv 11.56a,lv 1.50p,ar 1.30p
+97.4,"Fort Kent Village, Me.",0,ME,E,,f12.04p,,f1.20p
+102.0,"Ledges, Me.",0,ME,E,,f12.12p,,f1.13p
+103.6,"Wheelock, Me.",0,ME,E,,f12.14p,,f1.11p
+107.6,"St. John, Me.",0,ME,E,,f12.22p,,f1.03p
+112.4,"St. Francis, Me.",1,ME,E,,ar f12.30p,,lv 12.55p

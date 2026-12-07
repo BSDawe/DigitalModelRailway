@@ -1,0 +1,12 @@
+# Bangor & Aroostook Railroad, Official Guide, May 1948, pages 89 - 90 (tables of April 26, 1948; Brendan's images, 6 Dec 2026; scans in the private repo, scans/og1948_bar/).
+# Eastern Standard time as printed. Signs: * daily; + daily except Sunday; f stops on signal; the a.m. / p.m. by the column heads. Bus columns not entered (buses are not trains).
+# Table 9, Millinocket - East Millinocket (mixed trains; Gilbert not timed).
+#train col=161 num=161 dir=down days="ex Sun" kind=mixed note="B&A No. 161, mixed, Millinocket 7.05 a.m. - East Millinocket 7.35 a.m. (Official Guide, May 1948)."
+#train col=163 num=163 dir=down days="ex Sun" kind=mixed note="B&A No. 163, mixed, Millinocket 10.45 a.m. - East Millinocket 11.15 a.m. (Official Guide, May 1948)."
+#train col=162 num=162 dir=up days="daily" kind=mixed note="B&A No. 162, mixed, East Millinocket 9.45 a.m. - Millinocket 10.15 a.m. (no day sign printed: daily) (Official Guide, May 1948)."
+#train col=164 num=164 dir=up days="ex Sun" kind=mixed note="B&A No. 164, mixed, East Millinocket 1.20 p.m. - Millinocket 1.50 p.m. (Official Guide, May 1948)."
+mile,station,principal,prov,tz,161,163,162,164
+0,"Millinocket, Me.",1,ME,E,lv 7.05a,lv 10.45a,ar 10.15a,ar 1.50p
+4.8,"Gilbert, Me.",0,ME,E,,,,
+7.5,"Dolby, Me.",0,ME,E,f7.28a,f11.08a,f9.50a,f1.25p
+9.2,"East Millinocket, Me.",1,ME,E,ar 7.35a,ar 11.15a,lv 9.45a,lv 1.20p
