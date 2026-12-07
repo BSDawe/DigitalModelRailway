@@ -49,7 +49,9 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Forest, Me.': ('MEC_FOREST_ME', (-67.725211, 45.57094)), 'Lambert Lake, Me.': ('MEC_LAMBERT_LAKE_ME', (-67.525439, 45.543776)),
           'Vanceboro, Me.': ('CP_VANCEBORO', (-67.428709, 45.563546)), 'Lewiston, Me.': ('MEC_LEWISTON_ME', (-70.2195, 44.1003)),   # on_build GULL_PLACES
           'Danville Junction, Me.': ('CN_DANVILLE_JUNCTION', (-70.267529, 44.023554)),   # where the Grand Trunk (CN) crosses: one station (Claude; to confirm)
-          'Northern Maine Junction, Me.': ('BAR_NORTHERN_MAINE_JUNCTION_ME', (-68.860778, 44.799299)),   # one station for the MEC and the B&A
+          'Northern Maine Junction, Me.': ('BAR_NORTHERN_MAINE_JUNCTION_ME', (-68.85786709958252, 44.78963632957481)),   # one station for the MEC and the B&A, where Brendan's connecting track meets the MEC (Brendan, 7 Dec 2026)
+          'Dover, N.H.': ('MEC_DOVER_N_H', (-70.86374, 43.20803)),   # the Gull's Dover (on_build)
+          'Yarmouth Junction, Me.': ('CN_YARMOUTH_JUNCTION', (-70.194349, 43.814418)),   # an official shared station, MEC and Grand Trunk (Brendan, 7 Dec 2026)
           'Burnham Junction, Me.': ('MEC_BURNHAM_JUNCTION_ME', (-69.42909, 44.69319)),   # joint MEC / B&ML station at the B&ML trace start (Brendan, 7 Dec 2026)
           'St. Johnsbury, Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072)),   # Union Station: CPR, MEC and StJ&LC, StJ&LC-owned (Brendan, 7 Dec 2026)
           'St. Johnsbury (Union Station), Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
@@ -80,13 +82,15 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
         'bml': {'Belfast, Me.': _c('bml', 0, -1)},
-        'mec': {k: _p(*v) for k, v in {'Farmington, Me.': ('Livermore Falls ME to Farmington ME', -1), 'Livermore Falls, Me.': ('Leeds Jct to Livermore Falls ME', -1),
+        'mec': {**{k: _p(*v) for k, v in {'Farmington, Me.': ('Livermore Falls ME to Farmington ME', -1), 'Livermore Falls, Me.': ('Leeds Jct to Livermore Falls ME', -1),
                 'Leeds Junction, Me.': ('Leeds Jct to Livermore Falls ME', 0), 'Mechanic Falls, Me.': ('Mechanic Falls ME to Buckfield', 0),
                 'Rumford Junction, Me.': ('Rumford Jct to Mechanic Falls ME', -1), 'Buckfield, Me.': ('Buckfield ME to Canton ME', 0), 'Canton, Me.': ('Canton ME to Chisholm ME', 0),
                 'Rumford, Me.': ('Canton ME to Rumford ME', -1), 'Bath, Me.': ('Brunswick to Bath ME', -1), 'Rockland, Me.': ('Bath ME to Rockland ME', -1),
                 'Washington Junction, Me.': ('Brewer ME to Washington Jct', 0), 'Ayers Junction, Me.': ('Ayers Jct ME to Washington Jct', -1), 'Calais, Me.': ('Calais ME to Milltown', 0),
                 'Milltown, Me.': ('Calais ME to Milltown', -1), 'Intervale, N.H.': ('North Conway NH to Intervale NH', -1), 'Littleton, N.H.': ('Littleton NH to Groveton VT', 0),
-                'Lunenburg, Vt.': ('St. Johnsbury VT to Lunenburg VT', -1)}.items()},   # Mississippi Rails piece ends (Claude: the stations there, approximate)   # Mississippi Rails piece ends (Claude)
+                'Lunenburg, Vt.': ('St. Johnsbury VT to Lunenburg VT', -1)}.items()},
+        # North Conway (Brendan, 7 Dec 2026): the B&M station (the Mountaineer's "No. Conway") and the MEC station (approximate), two stations
+        **{'No. Conway, N.H.': (-71.128931, 44.051878), 'North Conway, N.H.': (-71.124453, 44.054283)}},   # Mississippi Rails piece ends (Claude: the stations there, approximate)   # Mississippi Rails piece ends (Claude)
         'sjlc': {'St. Johnsbury, Vt.': _c('sjlc', 0, 0), 'Hardwick, Vt.': _c('sjlc', 1, -1), 'Morrisville, Vt.': _c('sjlc', 2, -1), 'Johnson, Vt.': _c('sjlc', 3, -1),
                  'Swanton, Vt.': (-73.143453, 44.919926)},   # Swanton: 39.7 printed miles along the Johnson - Maquam piece (Claude)   # Mississippi Rails piece ends (Claude)
         'bar': {'Northern Maine Junction, Me.': _c('bar', 25, -1),                 # Brendan's connecting track, its B&A end

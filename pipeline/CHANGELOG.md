@@ -4327,3 +4327,9 @@ SP system fixes from Brendan's review:
   (MEC / B&ML, Brendan); Danville Junction (MEC / CN Grand Trunk, Claude's reading); Northern Maine Junction one gid for MEC and B&A (the MEC trains place it by mileage, not at the B&A point).
 - The Gull (on_build): Lewiston 12.59 / 1.15 a.m. from Table 4. on_build re-run: the V375 train names now show (CN 64 / 65 The Green Mountain Flyer, MC 30 The Twilight Ltd.).
 - Track: Bangor - Brewer across the Penobscot a 0.8 km broken tie (Claude). Mountaineer miles estimated (the table prints none). Approximate points: most stations by printed mileage.
+
+## Version 379 (7 Dec 2026)
+- Brendan's corrections to the Maine Central: Yarmouth Junction one station with the Grand Trunk (CN_YARMOUTH_JUNCTION; an official shared station); Northern Maine Junction at the MEC end of
+  his connecting track (MEC and B&A one station there); North Conway two stations at his points (B&M station, the Mountaineer's "No. Conway"; MEC station, approximate); Bangor - Brewer over the
+  Bangor - Bucksport piece (the Penobscot bridge) in place of Claude's straight tie; Dover at the Gull's point. Danville Junction stays one station (two depots, effectively one: Brendan).
+- St. Johnsbury: the station panel names the StJ&LC as owner (Brendan: StJ&LC-owned Union Station); it had taken the owner from the CP track under the station.

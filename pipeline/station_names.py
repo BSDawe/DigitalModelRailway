@@ -136,7 +136,7 @@ def cpr(s):    # the Canadian Pacific's period abbreviation
     return re.sub(r'\bCP\b(?!_)', 'CPR', s)
 def tagless(n): return TAG.sub('', n)
 def base(n): return tagless(n).split(' (')[0].strip()
-OWNER_FIX = {'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
+OWNER_FIX = {'CP_ST_JOHNSBURY_VT': 'StJ&LC', 'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
              'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'PORTLAND_UNION_STATION': 'Union', 'SP_WELLS_NV': 'SP', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'IC', 'SP_FORT_WORTH_UNION_STATION_TX': 'Union', 'SP_TUCUMCARI_NM': 'Union', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
@@ -151,7 +151,8 @@ OWNER_DESC = {'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and 
               'WA_TACOMA_UNION_STATION': 'Northern Pacific station (Great Northern and Union Pacific tenants)',
               'CN_WASHINGTON_UNION_D_C': 'Washington Terminal Company station (Pennsylvania Railroad and Baltimore & Ohio, half each)',
               'CN_CHICAGO_DEARBORN_ILL': 'Chicago & Western Indiana station (a union terminal railroad)',
-              'CN_SAINT_JOHN': 'Canadian National station (the CPR a tenant)'}   # Illinois Central property, the Michigan Central by trackage rights (Brendan, 22 Nov 2026); its approach is a dashed estimate
+              'CN_SAINT_JOHN': 'Canadian National station (the CPR a tenant)',
+              'CP_ST_JOHNSBURY_VT': 'St. Johnsbury and Lake Champlain station (Union Station)'}   # Illinois Central property, the Michigan Central by trackage rights (Brendan, 22 Nov 2026); its approach is a dashed estimate
 def owner_at(L, chain):
     for s in L.get('segments', []):
         if s['a'] - 1 <= chain <= s['b'] + 1 and s.get('owner') not in (None, 'none'): return s['owner']

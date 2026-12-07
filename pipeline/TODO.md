@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 7 December 2026 (Version 378).
+Last updated 7 December 2026 (Version 379).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -15,7 +15,7 @@ Last updated 7 December 2026 (Version 378).
   - Hershey (built V351): Central San Antonio at Brendan's point, Wednesday trains drawn (V369). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): the Isabel train built V369 (Isabel = Honduras, OSM stations), on track V370.
   - Points (stations from Brendan's Overpass export since V352): still by mileage Mazorra, San Juan, Mendoza, Esperanza (Sagua line), Cruces, Ranchuelo, La Maya, Almeida, Ermita, El Maquey; the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?).
-- [ ] Maine Central (V378), to check: the Mountaineer's Littleton and Bethlehem row (entered as Littleton; miles estimated: the table prints none); North Conway: the Mountaineer's "No. Conway" (B&M) and the Mountain Division's North Conway kept as two stations: one station?; Danville Junction shared with the CN (Claude's reading); Northern Maine Junction: the MEC trains place it by mileage, away from the B&A point (one gid); St. Johnsbury panel names the CPR as owner (Brendan: StJ&LC-owned); the Bangor - Brewer (0.8 km) and St. Johnsbury - StJ&LC (0.8 km) ties are Claude's, broken; conflicts kept as printed: MEC Table 2 prints B&A No. 1 Presque Isle 10.30 / Caribou 11.04 (B&A's own table 10.41 / 11.15, used) and Houlton 8.50 in the Gull column (8.59 elsewhere); No. 214 Lewiston 8.32 / 8.37 (Table 4) against 8.30 (Tables 1 and 6); Mattawamkeag - Vanceboro CP trains printed in Table 2 not re-entered (CP Table 10). Colours: the Gull's MEC gold.
+- [ ] Maine Central (V378), to check: the Mountaineer's Littleton and Bethlehem row (entered as Littleton; miles estimated: the table prints none); the St. Johnsbury - StJ&LC tie (0.8 km, broken) is Claude's (Brendan: the track through the station may be the CPR's, the MEC and StJ&LC by trackage rights from their junctions: a trace would settle it); the Mountaineer's Dover - Boston printed 66 min (check_speeds flag, as printed); conflicts kept as printed: MEC Table 2 prints B&A No. 1 Presque Isle 10.30 / Caribou 11.04 (B&A's own table 10.41 / 11.15, used) and Houlton 8.50 in the Gull column (8.59 elsewhere); No. 214 Lewiston 8.32 / 8.37 (Table 4) against 8.30 (Tables 1 and 6); Mattawamkeag - Vanceboro CP trains printed in Table 2 not re-entered (CP Table 10). Colours: the Gull's MEC gold.
 - [ ] U.S. railways of the Official Guide (May 1948), in the Guide's order (Brendan, 5 Dec 2026): done through the Maine Central (V378). Next: the Arcade & Attica, page 95 (Brendan, 7 Dec 2026).
 - [ ] Bangor & Aroostook (V373): colour B&A blue #3A5FA0 (Claude's pick); station points: junctions and termini at Mississippi Rails piece ends, the rest by printed mileage (points welcome).
 - [ ] Manistee & Northeastern (V348, V349): points wanted for Manistee (River St.) station, Kaleva (at the C&O crossing), Traverse City (the C&O station; at the trace ends) and Cedar City (all Claude's, approximate). Kaleva - Traverse City on the C&O since V349 (37.1 mi traced, 38 printed).
@@ -406,6 +406,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 379 (7 Dec 2026)
+- MEC: Yarmouth Junction shared with the CN; Northern Maine Junction at the MEC end of the connecting track; North Conway B&M and MEC stations at Brendan's points; Bangor - Brewer by the Bucksport line bridge; St. Johnsbury owner StJ&LC. Danville Junction one station (Brendan).
 ### Done in Version 378 (7 Dec 2026)
 - Maine Central built (pages 91 - 94); Burnham Junction joint MEC / B&ML; St. Johnsbury Union Station (CPR, MEC, StJ&LC) at Brendan's point.
 ### Done in Version 377 (7 Dec 2026)

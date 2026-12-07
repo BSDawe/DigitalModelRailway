@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = '{http://www.opengis.net/kml/2.2}'
 WANT = {'Maine': {'Leeds Jct to Livermore Falls ME': 'mec', 'Livermore Falls ME to Farmington ME': 'mec', 'Rumford Jct to Mechanic Falls ME': 'mec',
                   'Mechanic Falls ME to Buckfield': 'mec', 'Buckfield ME to Canton ME': 'mec', 'Canton ME to Chisholm ME': 'mec', 'Chisholm ME to Livermore Falls ME': 'mec',
-                  'Canton ME to Rumford ME': 'mec', 'Brunswick to Bath ME': 'mec', 'Bath ME to Rockland ME': 'mec', 'Brewer ME to Washington Jct': 'mec',
+                  'Canton ME to Rumford ME': 'mec', 'Brunswick to Bath ME': 'mec', 'Bath ME to Rockland ME': 'mec', 'Brewer ME to Washington Jct': 'mec', 'Bangor to Bucksport ME': 'mec',
                   'Ayers Jct ME to Washington Jct': 'mec', 'Ayers Jct to St Croix Jct': 'mec', 'Baring ME to Milltown ME': 'mec', 'Calais ME to Milltown': 'mec',
                   'South Windham ME to ME/NH State Line': 'mec'},
         'New_Hampshire': {'Redstone NH to Crawford Notch NH': 'mec', 'Crawford Notch NY to Lunenburg': 'mec', 'Redstone NH to NH/ME State Line': 'mec', 'Union NH to Conway NH': 'bm', 'North Conway NH to Intervale NH': 'bm',
@@ -33,15 +33,6 @@ for st, want in WANT.items():
             feats.append(dict(type='Feature', properties=dict(name=f'{nm} ({st.replace("_", " ")} map)', own=want[nm], src='Mississippi Rails state map (Tony Howe and David Price)'),
                               geometry=dict(type='LineString', coordinates=pts)))
     assert got == set(want), (st, set(want) - got)
-# Bangor - Brewer (Claude, 7 Dec 2026): the Mississippi Rails Brewer piece ends on the east bank of the Penobscot, 0.9 km from the main line at Bangor station; a straight tie
-# across the river (the Maine Central bridge; alignment approximate)
-import math
-def km(a, b): return math.hypot((a[0] - b[0]) * 111.32 * math.cos(math.radians(a[1])), (a[1] - b[1]) * 110.57)
-br = [f for f in feats if f['properties']['name'].startswith('Brewer ME to Washington Jct')][0]['geometry']['coordinates'][-1]
-main = min((q for f in feats if f['properties']['src'].startswith('traces/maritimes') for q in f['geometry']['coordinates']), key=lambda q: km(q, br))
-feats.append(dict(type='Feature', properties=dict(name='tie, Bangor - Brewer across the Penobscot (Claude)', own='est', src='Claude: straight tie, approximate (drawn broken)'),
-                  geometry=dict(type='LineString', coordinates=[main, br])))
-print('Bangor - Brewer tie', round(km(main, br) * 1000), 'm')
 out = os.path.join(HERE, 'traces', 'shortlines', 'mec.geojson')
 json.dump(dict(type='FeatureCollection', features=feats), open(out, 'w'))
 print(out, len(feats), 'pieces')
