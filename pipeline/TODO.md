@@ -15,6 +15,7 @@ Last updated 7 December 2026 (Version 377).
   - Hershey (built V351): Central San Antonio at Brendan's point, Wednesday trains drawn (V369). Cojimar branch on Brendan's trace (V356).
   - Guantanamo Railroad (Caimanera built V351, arrivals estimated): the Isabel train built V369 (Isabel = Honduras, OSM stations), on track V370.
   - Points (stations from Brendan's Overpass export since V352): still by mileage Mazorra, San Juan, Mendoza, Esperanza (Sagua line), Cruces, Ranchuelo, La Maya, Almeida, Ermita, El Maquey; the "Guines Line" (31 mi traced against 45 printed by San Felipe: is the OSM route the 1948 one?).
+- [ ] Burnham Junction, Me. (Brendan, 7 Dec 2026): a joint station with the Maine Central; the B&ML point (its trace start, -69.42909, 44.69319) is good enough. At the MEC build, share one gid (SHARED in shortlines_build.py, e.g. MEC_BURNHAM_JUNCTION_ME) between the MEC and the B&ML.
 - [ ] U.S. railways of the Official Guide (May 1948), in the Guide's order (Brendan, 5 Dec 2026): done through the Bangor & Aroostook (V373). Next from Brendan: the railways after it.
 - [ ] Bangor & Aroostook (V373): colour B&A blue #3A5FA0 (Claude's pick); station points: junctions and termini at Mississippi Rails piece ends, the rest by printed mileage (points welcome).
 - [ ] Manistee & Northeastern (V348, V349): points wanted for Manistee (River St.) station, Kaleva (at the C&O crossing), Traverse City (the C&O station; at the trace ends) and Cedar City (all Claude's, approximate). Kaleva - Traverse City on the C&O since V349 (37.1 mi traced, 38 printed).
