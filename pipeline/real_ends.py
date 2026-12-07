@@ -122,7 +122,7 @@ def _cal(gt):
 def _nm(t):
     import re as _re
     n = (t.get('name') or '').strip()
-    return '' if n.lower() in GENERIC or n.lower().startswith('canadian ') else _re.sub(r'^the ', '', n, flags=_re.I).lower()
+    return '' if n.lower() in GENERIC or n.lower().startswith('canadian ') or n.lower().endswith(' mixed') else _re.sub(r'^the ', '', n, flags=_re.I).lower()
 
 def _auto_chain(viz, gt):
     import re as _re
@@ -208,4 +208,4 @@ def _spread(viz, extra):
         for QL, q in chain:
             if q['id'] in done: continue                                                         # the main train keeps its own ends
             done.add(q['id']); extra[q['id']] = (F, T); q['from'], q['to'] = F, T
-            if nm and not _nm(q): q['name'] = nm
+            if nm and not _nm(q) and not str(q.get('num', '')).startswith('M'): q['name'] = nm   # a mixed piece keeps its own (B&A: The Potatoland Special only to Van Buren; Brendan, 6 Dec 2026)

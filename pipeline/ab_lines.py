@@ -364,7 +364,7 @@ def trips_of(spec, rows, trains, stn_index, taken, log=print):
         tid = f"{pfx}-{num}" if tr['num'] else f"{pfx}-{spec['key'].split('_')[-1].upper()}-{col}"
         while tid in taken: tid += '-' + spec['key'].split('_')[-1].upper()
         taken.add(tid)
-        name = spec.get('names', {}).get(col, (spec['label'] + ' mixed' if spec.get('label') else 'Mixed') if mixed else 'Motor train' if tr['kind'] == 'motor' else '')
+        name = spec.get('names', {}).get(col, tr.get('name') or ((spec['label'] + ' mixed' if spec.get('label') else 'Mixed') if mixed else 'Motor train' if tr['kind'] == 'motor' else ''))   # a printed train name (#train name=) first
         ends = ((f" From {tr['from']}." if tr.get('from') else '') + (f" To {tr['to']}." if tr.get('to') else '')) if spec.get('ends', True) else ''
         note = (spec.get('notes', {}).get(col) or tr.get('note', '')).strip()
         note = (note + ('' if not note or note.endswith('.') else '.') + ends + (spec.get('tznote', ' Shown in Pacific time, an hour earlier than the Mountain time printed.') if spec.get('shift', -3600) else '')).strip()

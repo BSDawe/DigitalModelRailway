@@ -4294,3 +4294,9 @@ SP system fixes from Brendan's review:
 - B&A Fort Fairfield: two trains Fort Fairfield - Phair, numbers not printed, 6.00 a.m. and 2.00 p.m. (Table 1, columns of Nos. 2 and 8; Brendan: trains unless the table says otherwise),
   times after Fort Fairfield estimated from No. 61's. No. 92 Goodrich 8.30 a.m. confirmed (Brendan). Houlton: B&A and CP stations stay apart (Brendan: no track connection).
 - Rulings (Brendan, 6 Dec 2026): numbered mixed trains always show as "M" + number (the TC&GB M1 / M2 stay so).
+
+## Version 375 (6 Dec 2026)
+- Train names (Brendan, 6 Dec 2026: catch train names where listed): B&A Nos. 7 / 2 The Aroostook Flyer (printed); Nos. 1 / 8 The Potatoland Special (outside sources, Brendan), Bangor -
+  Van Buren only: the Van Buren - Fort Kent mixed pieces joined to them keep "Mixed".
+- ab_lines.py: a #train line's name= is now used as the train's name (it was dropped; the operator precedence put it only on mixed trains). real_ends._spread: a mixed piece (M number)
+  does not take the name of the train it is joined to. ab_table timetables with name= in other steps pick their names up when those steps are next run.
