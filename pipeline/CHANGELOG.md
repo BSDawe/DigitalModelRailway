@@ -4233,3 +4233,6 @@ SP system fixes from Brendan's review:
 
 ## Version 366 (6 Dec 2026)
 - Cuba RR Ponupo branch: Brendan's five pieces Cristo - La Maya - Ponupo (brendan_links.geojson). Ponupo at the end of his trace (the Ponupo mine), La Maya at the OSM station where his pieces meet; Ponupo - La Maya on track (1.2 mi). La Maya - Cristo still dashed (7.3 mi straight, 8.1 printed): about 0.6 km is missing between OSM track ends at 20.1717 N 75.6757 W and 20.1691 N 75.6709 W; force La Maya - Cristo set for when it comes.
+
+## Version 367 (6 Dec 2026)
+- Cuba RR Ponupo branch all on track: Brendan's gap piece (20.1717 N 75.6757 W - 20.1691 N 75.6709 W) filed in brendan_links.geojson. La Maya - Cristo 10.0 mi traced against 8.1 printed (forced; the OSM line winds); Ponupo - Santiago 22.8 / 19.3. No dashed track left on the Consolidated lines but Moron - San Fernando.
