@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 365). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 366). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -376,6 +376,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 366: Cuba RR Ponupo - La Maya on Brendan's trace; La Maya - Cristo still dashed (0.6 km gap).
 - 365: Cuba readings reviewed: Cuba Northern No. 39 by day, Nos. 44 / 48 numbered through, No. 166 p.m., two Ciego - Camaguey trains, No. 5 at Cacocum.
 - 364: station panels name the CP subsidiaries (DAR Mile, E&N Mile ...).
 - 363: Cuba Railroad, Cuba Northern and Guantanamo & Western in one Consolidated livery, named by subsidiary.

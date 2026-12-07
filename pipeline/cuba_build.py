@@ -133,7 +133,9 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('crrm', 'CRR', 'crc_t004', (-77.3, -76.5, 20.2, 20.5), 'Cuba RR', 'Bayamo – Manzanillo', ['to Manzanillo', 'to Bayamo']),
          spec('crrc', 'CRR', 'crc_t005', (-78.2, -77.6, 20.6, 21.5), 'Cuba RR', 'Camaguey – Santa Cruz del Sur', ['to Santa Cruz', 'to Camaguey']),
          spec('crrp', 'CRR', 'crc_t_ponupo', (-76.0, -75.5, 19.9, 20.3), 'Cuba RR', 'Ponupo – La Maya – Santiago de Cuba', ['to Santiago', 'to Ponupo'],
-              hand={'La Maya, Cuba': (-75.6427415, 20.1665682), 'Ponupo, Cuba': (-75.6288529, 20.1460148)}),
+              force=[('La Maya, Cuba', 'Cristo, Cuba')],
+              hand={'La Maya, Cuba': (-75.6475838, 20.1684214),   # OSM station La Maya, where Brendan's pieces meet
+                    'Ponupo, Cuba': (-75.62757048624137, 20.15643194565814)}),   # Ponupo at the end of Brendan's trace (the Ponupo mine)
          spec('cnrm', 'CNR', 'cnr_t001', (-80.1, -77.0, 21.3, 22.7), 'Cuba Northern', 'Santa Clara – Moron – Puerto Tarafa', ['to Puerto Tarafa', 'to Santa Clara']),
          spec('cnrj', 'CNR', 'cnr_t002', (-79.0, -78.4, 21.5, 22.2), 'Cuba Northern', 'Moron – Ciego de Avila – Jucaro', ['to Jucaro', 'to Moron']),
          spec('cnrf', 'CNR', 'cnr_t003', (-78.5, -78.0, 21.4, 21.9), 'Cuba Northern', 'Woodin – Florida', ['to Florida', 'to Woodin']),

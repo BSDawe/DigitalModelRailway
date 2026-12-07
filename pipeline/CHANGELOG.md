@@ -4230,3 +4230,6 @@ SP system fixes from Brendan's review:
   - Cuba RR No. 166 (Santa Cruz branch) P.M., not A.M.: no A.M. printed in the column after No. 21's Camaguey 4.40 p.m., so Camaguey 5.10 - Litoral Sta. Cruz 8.00 p.m.
   - Two unnumbered Cuba RR trains added: Ciego de Avila 5.30 a.m. - Camaguey 7.55 a.m. and Camaguey 3.00 p.m. - Ciego de Avila 5.25 p.m.
   - No. 5 at Cacocum: ar 10.37 / lv 10.47 a.m. (waits for its Holguin section; was 10.37 only).
+
+## Version 366 (6 Dec 2026)
+- Cuba RR Ponupo branch: Brendan's five pieces Cristo - La Maya - Ponupo (brendan_links.geojson). Ponupo at the end of his trace (the Ponupo mine), La Maya at the OSM station where his pieces meet; Ponupo - La Maya on track (1.2 mi). La Maya - Cristo still dashed (7.3 mi straight, 8.1 printed): about 0.6 km is missing between OSM track ends at 20.1717 N 75.6757 W and 20.1691 N 75.6709 W; force La Maya - Cristo set for when it comes.

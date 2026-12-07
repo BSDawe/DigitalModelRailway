@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to "Done and answered" with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 6 December 2026 (Version 365).
+Last updated 6 December 2026 (Version 366).
 
 ## Decisions for Brendan
 - [ ] Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in.
@@ -404,6 +404,8 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [x] Sydney & Louisburg: built (V163). Colour #5B3A8C is Claude's pick. Victoria Jct. - Glace Bay 9.9 mi traced / 11.0 printed (the trace may take a later route).
 
 ## Done and answered
+### Done in Version 366 (6 Dec 2026)
+- Ponupo - La Maya on Brendan's trace. Open: 0.6 km gap 20.1717 N 75.6757 W - 20.1691 N 75.6709 W (La Maya - Cristo dashed); G&W La Maya (by mileage, 2 km north of the OSM station): same station?
 ### Done in Version 365 (6 Dec 2026)
 - Cuba readings reviewed (Brendan): Cuba Northern No. 39 by day; Nos. 44 / 48 run through under their own numbers (34 and 32 separate); No. 166 p.m.; two Ciego de Avila - Camaguey trains; No. 5 waits at Cacocum.
 
