@@ -4222,3 +4222,11 @@ SP system fixes from Brendan's review:
 
 ## Version 364 (6 Dec 2026)
 - Station panels name CP subsidiaries for themselves (Brendan): "DAR Mile 145", "E&N Mile 39.7", likewise Soo Line, DSS&A, QC, GRR, LE&N, and the Spokane International ("SI Mile"; Brendan: the SI was independent of the CP in 1948) (LABEL_BADGE in the page); was "CPR Mile". Page only.
+
+## Version 365 (6 Dec 2026)
+- Consolidated Railroads of Cuba, review of the V362 readings against the page 77 scans (Brendan: readings off). The raw transcriptions (crc_p77_raw.csv, crc_p77b_raw.csv) check out against the scans; the build tables had these errors, now fixed:
+  - Cuba Northern No. 39 was 12 hours out: A.M. is printed at its Santa Clara 11.10 and P.M. at Woodin, so it runs Santa Clara 11.10 a.m. - Moron 3.32 p.m. - Puerto Tarafa 8.15 p.m. (was 11.10 p.m. - 8.15 a.m.).
+  - Nos. 34 / 44 and 32 / 48 were joined into two through trains at Moron. The numbers say otherwise: No. 44 (Sola 4.10 a.m. - Moron 7.05) goes on to Ciego de Avila (7.25 - 8.20 a.m.) and No. 48 (Sola 12.50 p.m. - Moron 3.48) to Ciego and Jucaro (4.40 - 6.30 p.m.); Nos. 34 (Moron 7.20 a.m. - Santa Clara 11.40) and 32 (Moron 4.00 p.m. - Santa Clara 8.30) are their own trains.
+  - Cuba RR No. 166 (Santa Cruz branch) P.M., not A.M.: no A.M. printed in the column after No. 21's Camaguey 4.40 p.m., so Camaguey 5.10 - Litoral Sta. Cruz 8.00 p.m.
+  - Two unnumbered Cuba RR trains added: Ciego de Avila 5.30 a.m. - Camaguey 7.55 a.m. and Camaguey 3.00 p.m. - Ciego de Avila 5.25 p.m.
+  - No. 5 at Cacocum: ar 10.37 / lv 10.47 a.m. (waits for its Holguin section; was 10.37 only).

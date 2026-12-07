@@ -5,7 +5,7 @@
 #train col=84 num=84 dir=down days="daily" kind=passenger note="Cuba Railroad No. 84, Camaguey 4.05 p.m. - Litoral Sta. Cruz 7.20 p.m. (Official Guide, May 1948)."
 #train col=162 num=162 dir=down days="daily" kind=passenger note="Cuba Railroad No. 162, Camaguey 9.15 p.m. - Vertientes 10.10 p.m. (Official Guide, May 1948)."
 #train col=80 num=80 dir=down days="daily" kind=passenger note="Cuba Railroad No. 80, Camaguey 8.00 a.m. - Litoral Sta. Cruz 11.00 a.m. (Official Guide, May 1948)."
-#train col=166 num=166 dir=down days="daily" kind=passenger note="Cuba Railroad No. 166, Camaguey 5.10 a.m. - Litoral Sta. Cruz 8.00 a.m. (A.M. not printed: Claude) (Official Guide, May 1948)."
+#train col=166 num=166 dir=down days="daily" kind=passenger note="Cuba Railroad No. 166, Camaguey 5.10 p.m. - Litoral Sta. Cruz 8.00 p.m. (no A.M. printed: P.M. as the column above; meets No. 21) (Official Guide, May 1948)."
 #train col=128 num=128 dir=down days="daily" kind=passenger note="Cuba Railroad No. 128, Camaguey 12.20 p.m. - Vertientes 1.12 p.m. (Official Guide, May 1948)."
 #train col=c1 num= dir=down days="daily" kind=passenger note="Cuba Railroad, Camaguey 12.35 p.m. - Litoral Sta. Cruz 3.45 p.m. (printed in No. 1's column: connection) (Official Guide, May 1948)."
 #train col=81 num=81 dir=up days="daily" kind=passenger note="Cuba Railroad No. 81, Litoral Sta. Cruz 1.45 p.m. - Camaguey 4.50 p.m. (Official Guide, May 1948)."
@@ -15,6 +15,6 @@
 #train col=83 num=83 dir=up days="daily" kind=passenger note="Cuba Railroad No. 83, Litoral Sta. Cruz 6.10 a.m. - Camaguey 9.10 a.m. (A.M. not printed: Claude) (Official Guide, May 1948)."
 #train col=c6 num= dir=up days="daily" kind=passenger note="Cuba Railroad, Litoral Sta. Cruz 6.00 p.m. - Camaguey 9.10 p.m. (column 6) (Official Guide, May 1948)."
 mile,station,principal,prov,tz,84,162,80,166,128,c1,81,129,163,165,83,c6
-256,"Camaguey, Cuba",1,CU,E,lv 4.05p,lv 9.15p,lv 8.00a,lv 5.10a,lv 12.20p,lv 12.35p,ar 4.50p,ar 2.50p,ar 7.15a,ar 11.25a,ar 9.10a,ar 9.10p
-291,"Vertientes, Cuba",1,CU,E,5.10p,ar 10.10p,8.54a,6.03a,ar 1.12p,1.35p,3.54p,lv 1.55p,lv 6.20a,10.32a,8.14a,8.09p
-355,"Litoral Sta. Cruz, Cuba",1,CU,E,ar 7.20p,,ar 11.00a,ar 8.00a,,ar 3.45p,lv 1.45p,,,lv 8.25a,lv 6.10a,lv 6.00p
+256,"Camaguey, Cuba",1,CU,E,lv 4.05p,lv 9.15p,lv 8.00a,lv 5.10p,lv 12.20p,lv 12.35p,ar 4.50p,ar 2.50p,ar 7.15a,ar 11.25a,ar 9.10a,ar 9.10p
+291,"Vertientes, Cuba",1,CU,E,5.10p,ar 10.10p,8.54a,6.03p,ar 1.12p,1.35p,3.54p,lv 1.55p,lv 6.20a,10.32a,8.14a,8.09p
+355,"Litoral Sta. Cruz, Cuba",1,CU,E,ar 7.20p,,ar 11.00a,ar 8.00p,,ar 3.45p,lv 1.45p,,,lv 8.25a,lv 6.10a,lv 6.00p

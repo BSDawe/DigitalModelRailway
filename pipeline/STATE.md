@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 364). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 365). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -376,6 +376,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 365: Cuba readings reviewed: Cuba Northern No. 39 by day, Nos. 44 / 48 numbered through, No. 166 p.m., two Ciego - Camaguey trains, No. 5 at Cacocum.
 - 364: station panels name the CP subsidiaries (DAR Mile, E&N Mile ...).
 - 363: Cuba Railroad, Cuba Northern and Guantanamo & Western in one Consolidated livery, named by subsidiary.
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).
@@ -425,7 +426,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 318: SP off WP track in Oakland; El Costeño; Sun-Tan note; Cananea - Del Rio miles.
 - 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.
 - 316: Oakland - Newark on Brendan's San Leandro link.
-- 315: SP de Mexico Empalme - Guaymas shuttle.
 
 ## After each version
 
