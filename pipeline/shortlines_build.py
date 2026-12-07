@@ -25,8 +25,10 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'mne': ('MN', 'Manistee & Northeastern', 'MNE', '2E6B5E', 'Manistee & Northeastern Railway', 'https://en.wikipedia.org/wiki/Manistee_and_Northeastern_Railroad', 'MI'),
      'mo': ('MO', 'Manchester & Oneida', 'MO', 'A8324F', 'Manchester & Oneida Railway', 'https://en.wikipedia.org/wiki/Manchester_and_Oneida_Railway', 'IA'),
      'ssr': ('ST', 'Stewartstown Railroad', 'SSR', '4F6D2A', 'Stewartstown Railroad', 'https://en.wikipedia.org/wiki/Stewartstown_Railroad', 'PA'),
-     'bar': ('AR', 'Bangor & Aroostook', 'BAR', '3A5FA0', 'Bangor & Aroostook Railroad', 'https://en.wikipedia.org/wiki/Bangor_and_Aroostook_Railroad', 'ME')}   # B&A blue: Claude's pick
-TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+     'bar': ('AR', 'Bangor & Aroostook', 'BAR', '3A5FA0', 'Bangor & Aroostook Railroad', 'https://en.wikipedia.org/wiki/Bangor_and_Aroostook_Railroad', 'ME'),   # B&A blue: Claude's pick
+     'sjlc': ('SJ', 'St. Johnsbury and Lake Champlain', 'SJLC', 'B8901C', 'St. Johnsbury and Lake Champlain Railroad', 'https://en.wikipedia.org/wiki/St._Johnsbury_and_Lake_Champlain_Railroad', 'VT'),   # a Boston & Maine subsidiary in 1948 (Brendan): drawn as B&M
+     'bml': ('BF', 'Belfast & Moosehead Lake', 'BML', 'A0522D', 'Belfast & Moosehead Lake Railroad Company', 'https://en.wikipedia.org/wiki/Belfast_and_Moosehead_Lake_Railroad', 'ME')}   # sienna: Claude's pick
+TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -40,7 +42,7 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Brownville Junction, Me.': ('CP_BROWNVILLE_JUNCTION', (-69.06012, 45.34972))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
 FE = {}
 for k, (kind, label, agency, col, *_ ) in R.items():
-    ab_lines.RAILS[k] = dict(kind=kind, label=label, own='wp' if k == 'tsr' else k, agency=agency, color=col, pfx=agency)   # the Tidewater Southern: a WP subsidiary, drawn as WP (Brendan)
+    ab_lines.RAILS[k] = dict(kind=kind, label=label, own={'tsr': 'wp', 'sjlc': 'bm'}.get(k, k), agency=agency, color=col, pfx=agency)   # the Tidewater Southern: a WP subsidiary, drawn as WP (Brendan); the St. J. & L.C. a B&M subsidiary, drawn as B&M (Brendan, 7 Dec 2026)
     FE[k] = json.load(open(os.path.join(HERE, 'traces', 'shortlines', k + '.geojson')))['features']
     def _feed(add, k=k):
         for f in FE[k]: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', f['properties'].get('own'))
@@ -63,6 +65,9 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Cedar City, Mich.': (-85.79294409809815, 44.84819920931114)},      # the Provemont branch nearest Cedar (Claude, approximate)
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
+        'bml': {'Burnham Junction, Me.': _c('bml', 0, 0), 'Belfast, Me.': _c('bml', 0, -1)},   # Mississippi Rails piece ends (Claude)
+        'sjlc': {'St. Johnsbury, Vt.': _c('sjlc', 0, 0), 'Hardwick, Vt.': _c('sjlc', 1, -1), 'Morrisville, Vt.': _c('sjlc', 2, -1), 'Johnson, Vt.': _c('sjlc', 3, -1),
+                 'Swanton, Vt.': (-73.143453, 44.919926)},   # Swanton: 39.7 printed miles along the Johnson - Maquam piece (Claude)   # Mississippi Rails piece ends (Claude)
         'bar': {'Northern Maine Junction, Me.': _c('bar', 25, -1),                 # Brendan's connecting track, its B&A end
                 'Brownville, Me.': _c('bar', 5, -1), 'Houlton, Me.': _c('bar', 11, -1), 'Caribou, Me.': _c('bar', 12, -1), 'Limestone, Me.': _c('bar', 8, -1),
                 'Phair, Me.': _c('bar', 13, 0), 'Fort Fairfield, Me.': _c('bar', 13, -1), 'Oakfield, Me.': _c('bar', 14, 0), 'Van Buren, Me.': _c('bar', 15, -1),
@@ -81,6 +86,8 @@ class _G(dict):
         return R[key[0]][2] + '_' + re.sub(r'[^A-Z0-9]+', '_', key[1].split(' (')[0].split(',')[0].upper()).strip('_') + '_' + R[key[0]][6]
 ab_lines.EXT_GID = _G()
 TZNOTE = {'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+          'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
+          'sjlc': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bar': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'mne': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).', 'ssr': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).'}
 def spec(k, short, long, dirs, rail=None, csv_='t001'):
@@ -107,7 +114,9 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('bar_sp', 'B&A', 'Squa Pan – Washburn – Van Buren', ['to Van Buren', 'to Squa Pan'], rail='bar', csv_='t005'),
          spec('bar_gv', 'B&A', 'Derby – Dover-Foxcroft – Greenville', ['to Greenville', 'to Derby'], rail='bar', csv_='t006'),
          spec('bar_ff', 'B&A', 'Phair – Fort Fairfield', ['to Fort Fairfield', 'to Phair'], rail='bar', csv_='t007'),
-         spec('bar_em', 'B&A', 'Millinocket – East Millinocket', ['to East Millinocket', 'to Millinocket'], rail='bar', csv_='t009')]
+         spec('bar_em', 'B&A', 'Millinocket – East Millinocket', ['to East Millinocket', 'to Millinocket'], rail='bar', csv_='t009'),
+         spec('sjlc', 'StJ&LC', 'St. Johnsbury – Cambridge Junction – Swanton', ['to Swanton', 'to St. Johnsbury']),
+         spec('bml', 'B&ML', 'Burnham Junction – Belfast', ['to Belfast', 'to Burnham Junction'])]
 if __name__ == '__main__':
     if os.environ.get('SL_DRY'):
         for S in SPECS: rows, trains, pieces = trace(S); report(S, rows, pieces)

@@ -1,0 +1,29 @@
+# St. Johnsbury and Lake Champlain Railroad, Official Guide, May 1948 (table of April 25, 1948; Brendan's image, 7 Dec 2026). Eastern time as printed; a.m. / p.m. by the column heads
+# and the type (light A.M., bold P.M.). Signs: * daily; + daily except Sunday; S (section) Sunday only; f stops on signal. Connections: St. Johnsbury with the Canadian Pacific and the Maine
+# Central; Sheldon Junction and Swanton with the Central Vermont. Printed as read: No. 74 Wolcott f1.30 and Hardwick 1.30 (6.3 mi in 0 min).
+#train col=77 num=77 dir=down days="Sun" kind=passenger note="St. Johnsbury and Lake Champlain No. 77, St. Johnsbury 5.45 a.m. - Swanton 11.25 a.m., Sunday only (Official Guide, May 1948)."
+#train col=75 num=75 dir=down days="ex Sun" kind=passenger note="St. Johnsbury and Lake Champlain No. 75, St. Johnsbury 2.00 p.m. - Swanton 7.50 p.m. (Official Guide, May 1948)."
+#train col=51 num=51 dir=down days="ex Sun" kind=passenger note="St. Johnsbury and Lake Champlain No. 51, St. Johnsbury 4.45 a.m. - Cambridge Junction 8.00 a.m. (Official Guide, May 1948)."
+#train col=52 num=52 dir=up days="ex Sun" kind=passenger note="St. Johnsbury and Lake Champlain No. 52, Cambridge Junction 8.40 a.m. - St. Johnsbury 11.55 a.m. (Official Guide, May 1948)."
+#train col=74 num=74 dir=up days="daily" kind=passenger note="St. Johnsbury and Lake Champlain No. 74, Swanton 10.00 a.m. - St. Johnsbury 3.35 p.m. (Wolcott and Hardwick both 1.30 p.m. as printed) (Official Guide, May 1948)."
+mile,station,principal,prov,tz,77,75,51,52,74
+0,"St. Johnsbury, Vt.",1,VT,E,lv 5.45a,lv 2.00p,lv 4.45a,ar 11.55a,ar 3.35p
+11.5,"Danville, Vt.",1,VT,E,6.30a,3.00p,5.25a,11.21a,3.00p
+14.9,"West Danville, Vt.",0,VT,E,f6.40a,f3.10p,5.34a,11.11a,f2.50p
+19.7,"Walden, Vt.",0,VT,E,f6.50a,3.23p,5.46a,10.58a,f2.40p
+27.8,"Greensboro, Vt.",1,VT,E,f7.20a,3.51p,6.18a,10.27a,2.00p
+31.0,"East Hardwick, Vt.",0,VT,E,f7.28a,3.59p,6.26a,10.15a,1.47p
+34.7,"Hardwick, Vt.",1,VT,E,7.40a,4.10p,6.40a,10.00a,1.30p
+41.0,"Wolcott, Vt.",0,VT,E,f7.55a,4.25p,6.54a,9.42a,f1.30p
+48.9,"Morrisville, Vt.",1,VT,E,8.35a,4.51p,7.23a,9.25a,12.45p
+51.6,"Hyde Park, Vt.",0,VT,E,f8.43a,5.01p,7.33a,9.08a,12.18p
+56.4,"Johnson, Vt.",1,VT,E,f8.55a,5.23p,7.45a,8.57a,12.07p
+64.3,"Cambridge Junction, Vt.",1,VT,E,9.25a,5.45p,ar 8.00a,lv 8.40a,11.50a
+74.2,"East Fairfield, Vt.",0,VT,E,f9.50a,6.10p,,,f11.16a
+78.4,"Fairfield, Vt.",0,VT,E,f10.00a,f6.35p,,,11.05a
+83.1,"Sheldon, Vt.",0,VT,E,f10.14a,f6.46p,,,f10.49a
+84.6,"Sheldon Junction, Vt.",1,VT,E,10.45a,7.00p,,,10.45a
+87.4,"East Highgate, Vt.",0,VT,E,f10.55a,f7.20p,,,f10.28a
+90.9,"Highgate, Vt.",0,VT,E,f11.05a,f7.30p,,,f10.18a
+94.7,"East Swanton, Vt.",0,VT,E,f11.15a,f7.40p,,,f10.08a
+96.1,"Swanton, Vt.",1,VT,E,ar 11.25a,ar 7.50p,,,lv 10.00a

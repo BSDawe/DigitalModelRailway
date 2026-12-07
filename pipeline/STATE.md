@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 376). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 7 December 2026 (Version 377). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,6 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
 - **Train names** (Brendan, 6 Dec 2026): catch train names wherever a timetable lists them (#train name="..."), and note them in the trip note as the other timetables do; a name from an outside source is noted as such. A name belongs to the train it is printed for, not to every connection or mixed piece joined to it.
 - **Mixed trains in a passenger train's column** (Brendan, 6 Dec 2026): a mixed run printed in a numbered train's column (e.g. B&A Van Buren - Fort Kent under No. 8) is a separate mixed train without a number, not part of the numbered train.
@@ -382,6 +383,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
 - 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
 - 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
 - 374: B&A Fort Fairfield - Phair trains.
@@ -390,7 +392,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
-- 368: Cuba RR Nuevitas Branch, Bayamo Line, Bayamo - San Luis; Havana - Santiago Nos. 1 / 2 one train; Moron - San Fernando on track.
 - 367: Cuba RR La Maya - Cristo on track (Brendan's gap piece).
 - 366: Cuba RR Ponupo - La Maya on Brendan's trace; La Maya - Cristo still dashed (0.6 km gap).
 - 365: Cuba readings reviewed: Cuba Northern No. 39 by day, Nos. 44 / 48 numbered through, No. 166 p.m., two Ciego - Camaguey trains, No. 5 at Cacocum.

@@ -4304,3 +4304,12 @@ SP system fixes from Brendan's review:
 ## Version 376 (6 Dec 2026)
 - B&A station panels said "B&A" / "Baltimore & Annapolis" (the abbreviation was already the Baltimore & Annapolis's): now "BAR Mile ..." and "Bangor & Aroostook station"; the badge "BAR".
 - B&A mixed trains printed in the columns of Nos. 1 and 8 (Van Buren - Fort Kent, Caribou - Limestone) are separate unnumbered mixed trains (Brendan), no longer joined to Nos. 1 / 8.
+
+## Version 377 (7 Dec 2026)
+- St. Johnsbury and Lake Champlain Railroad (Official Guide, table of April 25, 1948; Brendan's image): St. Johnsbury - Cambridge Junction - Swanton, Nos. 51, 52, 74, 75 (ex Sunday)
+  and 77 (Sunday). Named as the Guide prints it. A Boston & Maine subsidiary in 1948 (Brendan): drawn in B&M colour, trains and stations name the St. J. & L.C. ("StJ&LC").
+  Track: Brendan's Mississippi Rails KMZ (6 pieces; Victory - East Haven not used by any train). No. 75 leaves St. Johnsbury 2.00 p.m. (dagger sign, not 12.00).
+  No. 74 shows Wolcott and Hardwick both 1.30 as printed (check_speeds flag kept). Morrisville - Johnson track 6.8 mi, printed 7.5. Stations between the piece ends placed by printed mileage.
+- Belfast & Moosehead Lake Railroad Company (Official Guide, table of April 25, 1948; Brendan's image and KMZ): Burnham Junction - Belfast, 33.1 printed miles, 33.0 traced.
+  Nos. 6 / 5 daily except Sunday; mixed M2 / M1 daily except Sunday and Monday, M4 / M3 Monday only, M28 / M27 Sunday only. Eastern Standard time as printed.
+  Colour sienna #A0522D (Claude's pick). Burnham Junction at the trace's start (the Maine Central has no stop there on file). Intermediate stations by printed mileage.

@@ -1,0 +1,21 @@
+# Belfast & Moosehead Lake Railroad Company, Official Guide, May 1948 (table of April 25, 1948; Brendan's image, 7 Dec 2026). Eastern Standard time as printed.
+# Signs: + daily except Sunday; S Sunday only; f flag stop; black square Monday only; double dagger daily except Sunday and Monday; natural sign mixed train.
+# Connection at Burnham Junction with the Maine Central.
+#train col=28 num=28 dir=down days="Sun" kind=mixed note="Belfast & Moosehead Lake No. 28 (mixed), Burnham Junction 2.30p - Belfast 4.10p, Sunday only (Official Guide, May 1948)."
+#train col=6 num=6 dir=down days="ex Sun" kind=passenger note="Belfast & Moosehead Lake No. 6, Burnham Junction 2.00p - Belfast 3.15p, daily except Sunday (Official Guide, May 1948)."
+#train col=4 num=4 dir=down days="Mon" kind=mixed note="Belfast & Moosehead Lake No. 4 (mixed), Burnham Junction 7.40a - Belfast 9.20a, Monday only (Official Guide, May 1948)."
+#train col=2 num=2 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=mixed note="Belfast & Moosehead Lake No. 2 (mixed), Burnham Junction 7.35a - Belfast 9.35a, daily except Sunday and Monday (Official Guide, May 1948)."
+#train col=1 num=1 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=mixed note="Belfast & Moosehead Lake No. 1 (mixed), Belfast 4.30a - Burnham Junction 6.20a, daily except Sunday and Monday (Official Guide, May 1948)."
+#train col=3 num=3 dir=up days="Mon" kind=mixed note="Belfast & Moosehead Lake No. 3 (mixed), Belfast 5.30a - Burnham Junction 6.50a, Monday only (Official Guide, May 1948)."
+#train col=5 num=5 dir=up days="ex Sun" kind=passenger note="Belfast & Moosehead Lake No. 5, Belfast 11.30a - Burnham Junction 12.45p, daily except Sunday (Official Guide, May 1948)."
+#train col=27 num=27 dir=up days="Sun" kind=mixed note="Belfast & Moosehead Lake No. 27 (mixed), Belfast 11.30a - Burnham Junction 1.15p, Sunday only (Official Guide, May 1948)."
+mile,station,principal,prov,tz,28,6,4,2,1,3,5,27
+0,"Burnham Junction, Me.",1,ME,E,lv 2.30p,lv 2.00p,lv 7.40a,lv 7.35a,ar 6.20a,ar 6.50a,ar 12.45p,ar 1.15p
+3.63,"Winnecook, Me.",0,ME,E,f2.35p,f2.10p,f7.45a,f7.40a,f6.05a,f6.40a,f12.35p,f1.05p
+8.12,"Unity, Me.",1,ME,E,2.50p,2.20p,8.05a,8.15a,6.00a,6.35a,12.28p,1.00p
+11.67,"Thorndike, Me.",1,ME,E,3.05p,2.30p,8.20a,8.35a,5.40a,6.20a,12.13p,12.40p
+14.6,"Knox, Me.",0,ME,E,f3.15p,f2.37p,f8.30a,f8.45a,f5.25a,f6.10a,f12.07p,f12.25p
+20.8,"Brooks, Me.",1,ME,E,3.35p,2.46p,8.50a,9.05a,5.10a,5.55a,11.55a,12.10p
+25.92,"Waldo, Me.",0,ME,E,f3.50p,f3.00p,f9.00a,f9.20a,f4.44a,f5.45a,f11.45a,f11.50a
+30.91,"City Point, Me.",0,ME,E,f4.00p,f3.09p,f9.10a,f9.30a,f4.35a,f5.35a,f11.35a,f11.35a
+33.07,"Belfast, Me.",1,ME,E,ar 4.10p,ar 3.15p,ar 9.20a,ar 9.35a,lv 4.30a,lv 5.30a,lv 11.30a,lv 11.30a
