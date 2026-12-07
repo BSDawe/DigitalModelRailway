@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 373). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 374). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -262,6 +262,8 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 ## Conventions Brendan has set
 
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
+- **Mixed-train numbers** (Brendan, 6 Dec 2026): a numbered mixed train always shows as "M" + its number (No. M9).
+- **Times printed only in another table's column** (Brendan, 6 Dec 2026): treat them as trains unless the table says they are not (e.g. a bus); unknown numbers stay unnumbered.
 - **As printed** (Brendan, 6 Dec 2026): timetables, station placement (miles) and speeds as printed, not as measured; do not adjust printed miles to the ground. Where printed miles contradict a station point or give an impossible speed, keep the print and report it.
 - **Light and bold type** (Brendan, 6 Dec 2026): where a timetable prints no A.M. / P.M., light face is A.M. and bold P.M. (the Official Guide convention; the map's own boards use it too). Read the scan for it: raw transcriptions do not record the type.
 - **Footnote trains** (Brendan, 3 Dec 2026): "Additional trains" printed with end times only are generally entered, their stops estimated from the table's other trains.
@@ -378,6 +380,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 374: B&A Fort Fairfield - Phair trains.
 - 373: the Bangor & Aroostook (Official Guide pages 89 - 90).
 - 372: IRCA San Felipe branch on Brendan's trace.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).

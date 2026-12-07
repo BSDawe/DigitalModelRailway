@@ -3,7 +3,7 @@
 # Table 1, Caribou - Limestone (mixed trains).
 #train col=91 num=91 dir=down days="ex Sun" kind=mixed note="B&A No. 91, mixed, Caribou 6.30 a.m. - Limestone 7.25 a.m. (Official Guide, May 1948)."
 #train col=1 num=1 dir=down days="ex Sun" kind=mixed note="B&A No. 1 (Limestone section), mixed, Caribou 11.25 a.m. - Limestone 11.59 a.m. (printed in No. 1's column; the sign: daily except Sunday, mixed train between Caribou and Limestone) (Official Guide, May 1948)."
-#train col=92 num=92 dir=up days="ex Sun" kind=mixed note="B&A No. 92, mixed, Limestone 7.45 a.m. - Caribou 9.05 a.m. (Goodrich 8.30 read from a blurred figure) (Official Guide, May 1948)."
+#train col=92 num=92 dir=up days="ex Sun" kind=mixed note="B&A No. 92, mixed, Limestone 7.45 a.m. - Caribou 9.05 a.m. (Goodrich 8.30 a.m.: blurred on the scan, confirmed by Brendan) (Official Guide, May 1948)."
 #train col=8 num=8 dir=up days="ex Sun" kind=mixed note="B&A No. 8 (Limestone section), mixed, Limestone 1.00 p.m. - Caribou 1.35 p.m. (printed in No. 8's column; daily except Sunday, mixed) (Official Guide, May 1948)."
 mile,station,principal,prov,tz,91,1,92,8
 202.5,"Caribou, Me.",1,ME,E,lv 6.30a,lv 11.25a,ar 9.05a,ar 1.35p

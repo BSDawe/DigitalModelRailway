@@ -4289,3 +4289,8 @@ SP system fixes from Brendan's review:
     printed the other way). Table 9: mixed Nos. 161 - 164 Millinocket - East Millinocket.
   - Stations: Bangor shares the Maine Central's Union Station; piece ends of the KMZ for the junctions and termini (Claude, approximate); Derby and East Millinocket by printed miles from them;
     the rest by printed mileage. Houlton (B&A) kept apart from CP Houlton. No. 92 Goodrich 8.30 read from a blurred figure.
+
+## Version 374 (6 Dec 2026)
+- B&A Fort Fairfield: two trains Fort Fairfield - Phair, numbers not printed, 6.00 a.m. and 2.00 p.m. (Table 1, columns of Nos. 2 and 8; Brendan: trains unless the table says otherwise),
+  times after Fort Fairfield estimated from No. 61's. No. 92 Goodrich 8.30 a.m. confirmed (Brendan). Houlton: B&A and CP stations stay apart (Brendan: no track connection).
+- Rulings (Brendan, 6 Dec 2026): numbered mixed trains always show as "M" + number (the TC&GB M1 / M2 stay so).
