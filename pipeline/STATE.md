@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 368). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 369). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -262,6 +262,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 ## Conventions Brendan has set
 
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
+- **As printed** (Brendan, 6 Dec 2026): timetables, station placement (miles) and speeds as printed, not as measured; do not adjust printed miles to the ground. Where printed miles contradict a station point or give an impossible speed, keep the print and report it.
 - **Light and bold type** (Brendan, 6 Dec 2026): where a timetable prints no A.M. / P.M., light face is A.M. and bold P.M. (the Official Guide convention; the map's own boards use it too). Read the scan for it: raw transcriptions do not record the type.
 - **Footnote trains** (Brendan, 3 Dec 2026): "Additional trains" printed with end times only are generally entered, their stops estimated from the table's other trains.
 - **Named stations** (Brendan, 3 Dec 2026): a station printed "City (... Station / Terminal / Depot)" shows that name at close zoom and the city zoomed out (station_names.STN_NAME).
@@ -377,6 +378,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
 - 368: Cuba RR Nuevitas Branch, Bayamo Line, Bayamo - San Luis; Havana - Santiago Nos. 1 / 2 one train; Moron - San Fernando on track.
 - 367: Cuba RR La Maya - Cristo on track (Brendan's gap piece).
 - 366: Cuba RR Ponupo - La Maya on Brendan's trace; La Maya - Cristo still dashed (0.6 km gap).

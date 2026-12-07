@@ -4248,3 +4248,16 @@ SP system fixes from Brendan's review:
     Palma Soriano). 60.9 mi traced, 60.3 printed.
 - URH and Cuba RR Nos. 1 / 2 joined at Santa Clara as one Havana - Santiago de Cuba train (Brendan: the timetable runs them between Havana and Santiago); real_ends.py JOINT, those numbers at Santa Clara only.
 - Cuba Northern Moron - San Fernando on track (Brendan's piece): 4.6 mi traced, 5.0 printed. No dashed track left on the Consolidated lines.
+
+## Version 369 (6 Dec 2026)
+- As printed (Brendan, 6 Dec 2026: timetables, placement and speed as printed, not as measured):
+  - URH Southern Line: miles as printed (Guines 45 ... Cardenas 120; were less 14). "Via Guines Line" read as the Havana - Rincon - Bejucal - San Felipe - Melena - Guines line
+    itself (Brendan): the trains run by it without calls (123.0 mi traced, 120 printed). Was the shorter line by the east (31 mi to Guines).
+  - URH Navajas - Cienfuegos: miles as printed (Aguada 126, Carreno 143, Rodas 162, Palmira 181, Cienfuegos 183; were adjusted). Aguada and Palmira's OSM stations do not fit
+    the printed miles, so they are placed by mileage; Aguada - Carreno is now 17 printed miles in 10 - 11 minutes (check_speeds flags it).
+- URH Alacranes sections of Nos. 9, 21, 7 / 10, 22, 8, Union - Alacranes (urh_t002al, line urhal): Alacranes times as printed, Union times the main train's (estimated).
+  No track Union - Alacranes in the OSM export: dashed (2.9 mi straight, 4 printed).
+- URH Nos. 207 / 210 Cardenas - Guareiras: already by Jovellanos and Perico (34.1 mi traced); no mileage is printed for the run (the 45 in the build table was Claude's; now 34).
+- Hershey Wednesday trains Hershey - Central San Antonio at Brendan's point (22 54 25.81 N, 81 52 27.39 W).
+- Guantanamo Railroad Isabel train (gtr_t002, line gtr2): Isabel = Honduras today (Brendan), at the OSM station Honduras; Jamaica at the OSM station node/5301245956 (passed, not
+  timed). Jamaica - Isabel no track in the export: dashed (1.6 mi straight).

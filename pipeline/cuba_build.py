@@ -50,7 +50,7 @@ HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Ha
         'Woodin, Cuba': (-78.11253, 21.84942),        # the junction of the Florida branch at Esmeralda (OSM track; Claude)
         'Puerto Tarafa, Cuba': (-77.2458563, 21.5599627),   # OSM place Tarafa, at the port of Nuevitas (Claude)
         'Casa Blanca (Havana), Cuba': (-82.3448, 23.1424)}                  # OSM station Casablanca (Brendan's station export)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'litoral sta cruz': 'santa cruz del sur', 'santiago de cuba': 'santiago de cuba', 'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
+ALIAS = {'melena': 'melena del sur', 'litoral sta cruz': 'santa cruz del sur', 'santiago de cuba': 'santiago de cuba', 'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
          'miranda': 'mella miranda', 's antonio rio blanco': 'san antonio de rio blanco', 'cristo': 'el cristo', 'cecilia': 'santa cecilia', 'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
 # stations: Brendan's Overpass export of Cuban railway stations, current and former (6 Dec 2026): preferred to the place names
 _strip = lambda n: re.sub(r'\s+central$', '', re.sub(r'^(estacion( de)?( ferrocarriles?)?( de)?|apeadero( de)?|paradero( de)?|terminal( de)?)\s+', '', norm(n)))
@@ -103,7 +103,7 @@ def spec(key, ag, csv_, box, short, long, dirs, cols=None, a=None, b=None, drop=
 SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Havana – Matanzas – Santa Clara', ['to Santa Clara', 'to Havana']),
          spec('urhw', 'URH', 'urh_t003', (-84.3, -82.2, 22.0, 23.2), 'URH', 'Havana – Pinar del Rio – Guane', ['to Guane', 'to Havana']),
          spec('urhs', 'URH', 'urh_t002s', (-82.5, -81.1, 22.6, 23.2), 'URH', 'Havana – Guines – Navajas – Cardenas', ['to Cardenas', 'to Havana'],
-              force=[('Havana (Central Station), Cuba', 'Guines, Cuba'), ('Bermeja, Cuba', 'Union, Cuba'), ('Union, Cuba', 'Navajas, Cuba'), ('Navajas, Cuba', 'Jovellanos, Cuba')],   # "Via Guines Line"; through the Union and Navajas stations
+              force=[('Bermeja, Cuba', 'Union, Cuba'), ('Union, Cuba', 'Navajas, Cuba'), ('Navajas, Cuba', 'Jovellanos, Cuba')],   # "Via Guines Line" = by Rincon and San Felipe (Brendan, 6 Dec 2026); through the Union and Navajas stations
               hand={'Union, Cuba': (-81.537, 22.798), 'Navajas, Cuba': (-81.3294813, 22.7286599), 'Jovellanos, Cuba': (-81.1765, 22.8094)}),   # OSM stations Union de Reyes and Navajas (node/2834328923; Brendan)
          spec('urhm', 'URH', 'urh_t002m', (-81.4, -80.3, 22.0, 22.8), 'URH', 'Navajas – Aguada – Cienfuegos', ['to Cienfuegos', 'to Navajas'],
               force=[('Guareiras, Cuba', 'Aguada, Cuba'), ('Carreno, Cuba', 'Rodas, Cuba'), ('Rodas, Cuba', 'Palmira, Cuba'), ('Palmira, Cuba', 'Cienfuegos, Cuba')]),
@@ -122,10 +122,15 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
               hand={'Matanzas, Cuba': (-81.574, 23.052)}),   # the Hershey station, Matanzas (Versalles), OSM station
          spec('hcrj', 'HCR', 'hcr_t002', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Hershey – Jaruco', ['to Jaruco', 'to Hershey'],
               hand={'Jaruco, Cuba': (-82.0065413, 23.0420528)}),   # the Hershey station (OSM), north of the diamond with the URH; no connection used (Brendan, 6 Dec 2026)
-         spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa', 'to Hershey'], cols=['d8', 'd6', 'd4', 'x1', 'u1', 'u3', 'u5', 'u7'], a='Hershey, Cuba', b='Bainoa, Cuba'),   # Central San Antonio (Wednesdays) not located
+         spec('hcrb', 'HCR', 'hcr_t003', (-82.2, -81.7, 22.85, 23.2), 'Hershey', 'Hershey – Bainoa – Central San Antonio', ['to Bainoa and Central San Antonio', 'to Hershey'], a='Hershey, Cuba', b='Central San Antonio, Cuba',
+              hand={'Central San Antonio, Cuba': (-81.874275, 22.907169)}),   # Central San Antonio: Brendan's point (22 54 25.81 N, 81 52 27.39 W; renamed after the revolution)
          spec('hcrs', 'HCR', 'hcr_t004', (-82.2, -81.85, 22.95, 23.2), 'Hershey', 'Jibacoa – Sta. Cruz del Norte', ['to Sta. Cruz del Norte', 'to Jibacoa']),
          spec('hcrc', 'HCR', 'hcr_t005', (-82.4, -82.25, 23.1, 23.2), 'Hershey', 'Casa Blanca – Cojimar', ['to Cojimar', 'to Casa Blanca'],
               hand={'Cojimar, Cuba': (-82.29787163152567, 23.16772638376112)}, force=[('Casa Blanca (Havana), Cuba', 'Cojimar, Cuba')]),   # the end of Brendan's Cojimar trace
+         spec('urhal', 'URH', 'urh_t002al', (-81.7, -81.4, 22.65, 22.85), 'URH', 'Union – Alacranes', ['to Alacranes', 'to Union'],
+              hand={'Union, Cuba': (-81.537, 22.798)}),
+         spec('gtr2', 'GTR', 'gtr_t002', (-75.3, -75.0, 19.95, 20.3), 'Guantanamo RR', 'Guantanamo – Jamaica – Isabel', ['to Isabel', 'to Guantanamo'],
+              hand={'Isabel, Cuba': (-75.1278334, 20.2095771), 'Jamaica, Cuba': (-75.1437819, 20.191567)}),   # Isabel = Honduras today (Brendan): OSM station Honduras; Jamaica: OSM station node/5301245956 (Brendan)
          spec('gtr', 'GTR', 'gtr_t001', (-75.3, -75.0, 19.85, 20.2), 'Guantanamo RR', 'Guantanamo – Caimanera', ['to Caimanera', 'to Guantanamo']),
          spec('crr', 'CRR', 'crc_t001', (-80.1, -75.6, 19.9, 22.7), 'Cuba RR', 'Santa Clara – Camaguey – Santiago de Cuba', ['to Santiago', 'to Santa Clara']),
          spec('crrt', 'CRR', 'crc_t002', (-80.1, -79.7, 21.7, 22.5), 'Cuba RR', 'Santa Clara – Trinidad – Casilda', ['to Casilda', 'to Santa Clara']),

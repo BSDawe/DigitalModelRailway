@@ -1,0 +1,12 @@
+# United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE from urh_t002b. Southern Line, the Alacranes rows: Alacranes lies off the line
+# (OSM: south-west of Union), so its times are sections of Nos. 9, 21, 7 (down) and 10, 22, 8 (up) between Union and Alacranes (Claude's reading; Brendan, 6 Dec 2026: build it).
+# Times at Alacranes as printed; at Union the main train's printed time, the section's own not printed (marked ~, estimated). Miles as printed (Union 78, Alacranes 82).
+#train col=9 num=9 dir=down days="daily" kind=passenger note="United Railways of Havana No. 9 (Alacranes section), Union 7.57p - Alacranes 8.20p (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="United Railways of Havana No. 21 (Alacranes section), Union 3.51p - Alacranes 4.25p (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+#train col=7 num=7 dir=down days="daily" kind=passenger note="United Railways of Havana No. 7 (Alacranes section), Union 9.55a - Alacranes 10.15a (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+#train col=10 num=10 dir=up days="daily" kind=passenger note="United Railways of Havana No. 10 (Alacranes section), Alacranes 6.50a - Union 7.33a (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+#train col=22 num=22 dir=up days="daily" kind=passenger note="United Railways of Havana No. 22 (Alacranes section), Alacranes 10.35a - Union 11.12a (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+#train col=8 num=8 dir=up days="daily" kind=passenger note="United Railways of Havana No. 8 (Alacranes section), Alacranes 4.40p - Union 5.31p (Official Guide, May 1948; the Union time is the main train's, estimated for the section)."
+mile,station,principal,prov,tz,9,21,7,10,22,8
+78,"Union, Cuba",1,CU,E,~lv 7.57p,~lv 3.51p,~lv 9.55a,~ar 7.33a,~ar 11.12a,~ar 5.31p
+82,"Alacranes, Cuba",1,CU,E,ar 8.20p,ar 4.25p,ar 10.15a,lv 6.50a,lv 10.35a,lv 4.40p

@@ -1,8 +1,8 @@
 # United Railways of Havana, Official Guide, May 1948, page 76 (March, 1948): BUILD TABLE made from the transcriptions (urh_t002a / b / c, urh_t004, urh_t006); their
 # heads have the printed signs and doubts. Cuban (Eastern Standard) time. Every train daily (*).
-# Southern Line, Nos. 207 / 210 Cardenas - Guareiras (only the ends printed; both 120 mi from Havana). Route not printed: traced by Jovellanos and Perico (the shortest track).
+# Southern Line, Nos. 207 / 210 Cardenas - Guareiras (only the ends printed; both 120 mi from Havana; no mileage printed for the run: 34 mi, the traced line). Route not printed: traced by Jovellanos and Perico (the shortest track).
 #train col=207 num=207 dir=down days="daily" kind=passenger note="United Railways of Havana No. 207, Cardenas 7.30 a.m. - Guareiras 9.04 a.m. (Official Guide, May 1948; route not printed)."
 #train col=210 num=210 dir=up days="daily" kind=passenger note="United Railways of Havana No. 210, Guareiras 5.49 p.m. - Cardenas 7.15 p.m. (Official Guide, May 1948; route not printed)."
 mile,station,principal,prov,tz,207,210
 0,"Cardenas, Cuba",1,CU,E,lv 7.30a,ar 7.15p
-45,"Guareiras, Cuba",1,CU,E,ar 9.04a,lv 5.49p
+34,"Guareiras, Cuba",1,CU,E,ar 9.04a,lv 5.49p
