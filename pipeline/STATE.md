@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 7 December 2026 (Version 380). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 7 December 2026 (Version 381). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -385,6 +385,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 381: UP - SP through trains joined again at Ogden.
 - 380: StJ&LC / MEC into St. Johnsbury over CP track; Bangor reverse move; UP Salt Lake City - Lynndyl by Tooele.
 - 379: MEC stations corrected (Yarmouth Junction, Northern Maine Junction, North Conway, the Bangor bridge); St. Johnsbury owned by the StJ&LC.
 - 378: the Maine Central (Tables 1 - 10, pages 91 - 94), with the B&M Boston runs and the Mountaineer; St. Johnsbury Union Station.
@@ -397,7 +398,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
-- 364: station panels name the CP subsidiaries (DAR Mile, E&N Mile ...).
 - 363: Cuba Railroad, Cuba Northern and Guantanamo & Western in one Consolidated livery, named by subsidiary.
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).
 - 361: Brendan's fuller Cuban OSM export in use (disused and lifecycle-tagged ways).

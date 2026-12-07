@@ -4341,3 +4341,9 @@ SP system fixes from Brendan's review:
 - Union Pacific south of Salt Lake City (Brendan): the Los Angeles trains (Table 3) run south of the station over the 'Passenger line' and the Leamington Cutoff by Tooele, not by Lehi Jct. -
   Tintic: Garfield, Warner, Stockton, St. John, Faust and Lofgreen had taken wrong town points (Garfield near Midvale); now on the cutoff by printed miles (up_lines HAND, Claude).
   up_build re-run: the V375 train names now show there (UP Nos. 19 / 20 "Spokane").
+
+## Version 381 (7 Dec 2026)
+- UP - SP through trains at Ogden joined again (Brendan): Nos. 101 / 102 City of San Francisco, 27 / 28 San Francisco Overland, 23 / 24 Gold Coast, 22 Pacific. real_ends allowed the UP - SP join
+  only where the station name began "Union Station, Ogden", but at joining time the stop is still named "Ogden, Utah" (the display name comes later), so no join was made: the test is now
+  "Ogden" in the name. The handoff was already missing in V377 (compared by assembling V377's parts); every other join of V377 is still made (checked: no join lost; the special joins,
+  CN Hamilton number changes, SP 59 / 16 at Sacramento, Cuba 1 / 2 at Santa Clara, are in place).
