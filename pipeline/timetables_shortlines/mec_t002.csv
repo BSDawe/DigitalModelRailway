@@ -1,0 +1,54 @@
+# Maine Central Railroad, Table 2: Portland - Brunswick - Augusta - Waterville - Bangor (the Lower Road), Official Guide, May 1948, page 92 (table of April 25, 1948; Brendan's images, 7 Dec 2026; scans in the private repo, scans/og1948_mec/).
+# Miles from Portland as printed; Boston (North Station) entered at -114.7 (Boston - Portland 114.7 printed). The Gull (Nos. 23 / 8) is built in on_build (on_mec_t002n / s) and is not repeated here;
+# the via-Lewiston trains (Nos. 27, 15, 85, 16, 84) are in mec_t004.csv (Table 4 prints their stops); the Bangor & Aroostook rows are B&A trains (timetables_shortlines/bar_t001), and the Canadian Pacific
+# and CN rows connections: not entered. Bangor - Ellsworth rows: mec_t007.csv; Bangor - Vanceboro: mec_t002v.csv.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+# u (14, Freeport, Yarmouth Junction): the open-square sign, stops to discharge passengers from Richmond and east; q (12): the sign "stops only to leave passengers holding tickets from Gardiner and east".
+# Vassalboro (11 / 12): the sign "until June 11 stops Friday only": a regular stop in July.
+#train col=No21 num=21 dir=down days="daily" kind=passenger note="Maine Central No. 21, Boston 6.30 p.m. - Portland - Brunswick - Augusta - Waterville - Bangor 1.28 a.m., daily (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No25 num=25 dir=down days="Sun" kind=passenger note="Maine Central No. 25, Portland 9.00 p.m. - Bangor 12.25 a.m., Sundays June 20 through September 19 (through coaches from Boston 6.30 p.m.: the B&M run printed also for No. 21, drawn once, with No. 21: Brendan, 7 Dec 2026, trains at the same time are one train there) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No711 num=711 dir=down days="Sun" kind=passenger note="Maine Central No. 711, Boston 8.10 a.m. - Portland - Bangor 3.00 p.m., Sunday only (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No701 num=701 dir=down days="Sun" kind=passenger note="Maine Central No. 701, Portland 7.20 a.m. - Bangor 11.15 a.m., Sunday only (Brunswick arrival 8.02 from Table 5, where its Rockland connection is No. 775) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No721 num=721 dir=down days="Sun" kind=passenger note="Maine Central No. 721, Boston 12.05 a.m. - Portland - Bangor 7.15 a.m., Sunday only (z: no checked baggage Boston - Portland) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No19 num=19 dir=down days="ex Sun" kind=passenger name="The Pine Tree" note="Maine Central No. 19, The Pine Tree (named in the Guide), Boston 3.30 p.m. - Portland - Bangor 9.15 p.m., daily except Sunday; on Fridays on to Vanceboro (Table 2, Bangor - Vanceboro); the B&M run also carries No. 59 for Rockland (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No11 num=11 dir=down days="ex Sun" kind=passenger name="The Kennebec" note="Maine Central No. 11, The Kennebec (named in the Guide), Boston 8.45 a.m. - Portland - Bangor 2.25 p.m., daily except Sunday (heading "11-93": No. 93 goes on from Bangor to Vanceboro, No. 129 to Calais); the B&M run also carries No. 57 for Rockland (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Maine Central No. 1, Boston 1.30 a.m. - Portland - Bangor 11.10 a.m., daily except Sunday (Brunswick arrival 7.19 from Table 5, where No. 55 takes the Rockland passengers on); the B&M run also carries Nos. 5 and 162 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No14 num=14 dir=up days="ex Sun" kind=passenger name="The Pine Tree" note="Maine Central No. 14, The Pine Tree (named in the Guide), Bangor 6.10 a.m. - Portland - Boston 12.10 p.m., daily except Sunday (the B&M run Portland - Boston is printed also for Nos. 52 and 214: one train) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No14s num=14 dir=up days="Sun" kind=passenger note="Maine Central No. 14 (Sunday), Bangor 6.10 a.m. - Portland - Boston 1.15 p.m., Sunday only; Freeport and Yarmouth Junction: stops to discharge passengers from Richmond and east (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No12 num=12 dir=up days="ex Sun" kind=passenger name="The Kennebec" note="Maine Central No. 12, The Kennebec (named in the Guide), Bangor 12.40 p.m. - Portland - Boston 6.20 p.m., daily except Sunday (heading "92-12": No. 92 from Vanceboro arrives Bangor 12.00 noon; the B&M run is printed also for Nos. 54 and 20: one train) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No48 num=48 dir=up days="ex Sun" kind=passenger note="Maine Central No. 48, Bangor 1.05 p.m. - Portland 6.25 p.m., daily except Sunday (heading "56-48": No. 56 from Rockland meets it at Brunswick; on from Portland 7.15 p.m. with No. 16, Boston 9.15 p.m.) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No22 num=22 dir=up days="daily" kind=passenger name="The Penobscot" note="Maine Central No. 22, The Penobscot (named in the Guide), Bangor 10.00 p.m. - Portland - Boston 5.55 a.m., daily (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No702 num=702 dir=up days="Sun" kind=passenger note="Maine Central No. 702, Bangor 1.05 p.m. - Portland - Boston 7.30 p.m., Sunday only (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No1046 num=1046 dir=up days="Sun" kind=passenger note="Maine Central No. 1046, Bangor 3.40 p.m. - Portland - Boston 9.25 p.m., Sunday only (heading "776-1046": No. 776 from Rockland joins it at Brunswick; the B&M run also carries No. 722: one train) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No21,No25,No711,No701,No721,No19,No11,No1,No14,No14s,No12,No48,No22,No702,No1046
+-114.7,"Boston (North Station), Mass.",1,MA,E,lv 6.30p,,lv 8.10a,,lv 12.05a,lv 3.30p,lv 8.45a,lv 1.30a,ar 12.10p,ar 1.15p,ar 6.20p,,ar 5.55a,ar 7.30p,ar 9.25p
+0,"Portland (Union Station), Me.",1,ME,E,ar 8.55p / lv 9.20p,lv 9.00p,ar 11.00a / lv 11.15a,lv 7.20a,ar 2.30a / lv 2.45a,ar 5.32p / lv 5.45p,ar 10.45a / lv 11.00a,ar 5.32a / lv 6.20a,ar 9.55a / lv 10.10a,ar 9.55a / lv 10.20a,ar 4.05p / lv 4.20p,ar 6.25p,ar 2.00a / lv 2.50a,ar 5.15p / lv 5.30p,ar 7.05p / lv 7.25p
+1.6,"Woodfords, Me.",0,ME,E,,,,,,,,6.24a,,,,c6.18p,,c5.09p,
+2.6,"Deering Junction, Me.",1,ME,E,,,,,,,,,,,,,,,
+9.5,"Cumberland Center, Me.",0,ME,E,,,,,,,,6.44a,,,,,,,
+13.5,"Yarmouth Junction, Me.",1,ME,E,,,,f7.42a,,,,6.54a,u9.34a,u9.34a,q3.44p,f5.58p,,f4.51p,
+19.1,"Freeport, Me.",0,ME,E,9.48p,9.27p,11.43a,7.50a,,j6.13p,j11.25a,7.07a,u9.27a,9.27a,q3.37p,5.50p,,f4.43p,
+27.6,"Brunswick, Me.",1,ME,E,10.08p,9.42p,12.01p,ar 8.02a / lv 8.13a,3.45a,6.30p,11.40a,ar 7.19a / lv 7.30a,9.14a,9.14a,3.24p,5.25p,1.17a,4.30p,6.23p
+35.3,"Bowdoinham, Me.",0,ME,E,,,f12.11p,f8.24a,,,,7.42a,,,,4.58p,,f4.12p,
+43.1,"Richmond, Me.",0,ME,E,10.30p,10.03p,12.22p,8.35a,4.11a,6.53p,,7.54a,8.51a,8.51a,,4.48p,p12.52a,4.00p,
+50.3,"South Gardiner, Me.",0,ME,E,,,,,,,,8.05a,,,,f4.35p,,f3.47p,
+54.5,"Gardiner, Me.",0,ME,E,10.55p,10.20p,12.41p,9.00a,4.35a,7.10p,12.14p,8.17a,8.32a,8.32a,2.47p,4.27p,12.35a,3.40p,5.40p
+58.8,"Hallowell, Me.",0,ME,E,,,f12.48p,9.07a,f4.42a,,,8.25a,,f8.23a,,4.15p,,,
+60.9,"Augusta, Me.",1,ME,E,11.20p,10.33p,1.00p,9.14a,5.00a,7.25p,12.28p,8.38a,8.19a,8.19a,2.37p,4.10p,12.20a,3.26p,5.28p
+72.3,"Vassalboro, Me.",0,ME,E,,,f1.15p,f9.30a,,,12.43p,f8.55a,,,2.20p,f3.41p,,f3.06p,
+80.2,"Waterville, Me.",1,ME,E,ar 11.48p / lv 12.03a,ar 11.00p / lv 11.05p,ar 1.26p / lv 1.34p,ar 9.41a / lv 9.46a,ar 5.29a / lv 5.45a,ar 7.50p / lv 7.55p,ar 12.53p / lv 12.58p,ar 9.06a / lv 9.20a,ar 7.42a / lv 7.47a,ar 7.42a / lv 7.47a,ar 2.05p / lv 2.10p,ar 3.15p / lv 3.30p,ar 11.28p / lv 11.38p,ar 2.48p / lv 2.55p,ar 4.55p / lv 5.00p
+82.8,"Fairfield, Me.",0,ME,E,,,f1.39p,,f5.52a,,,9.28a,,f7.37a,,3.10p,,,
+88.5,"Clinton, Me.",0,ME,E,,,f1.47p,f9.59a,,,,9.40a,,f7.30a,,2.53p,,f2.35p,
+93.8,"Burnham Junction, Me.",1,ME,E,,,1.55p,f10.07a,,,1.19p,9.50a,7.22a,,1.47p,2.43p,,2.25p,
+100.9,"Pittsfield, Me.",1,ME,E,12.35a,11.34p,2.07p,10.19a,6.20a,8.24p,1.30p,10.04a,7.08a,7.08a,1.36p,2.20p,10.58p,2.05p,4.29p
+105.1,"Detroit, Me.",0,ME,E,,,,,,,,f10.11a,,,,,,,
+107.9,"Newport Junction, Me.",1,ME,E,12.50a,11.46p,2.19p,10.32a,6.35a,8.36p,1.45p,10.20a,6.53a,6.53a,1.24p,2.05p,10.44p,1.52p,4.18p
+110.6,"East Newport, Me.",0,ME,E,,,f2.25p,,,,,f10.27a,,,,f1.44p,,,
+116.3,"Etna, Me.",0,ME,E,,,,f10.45a,,,,f10.36a,,,,f1.36p,,,
+120.3,"Carmel, Me.",0,ME,E,,,f2.35p,,,,,f10.45a,,,,,,,
+124.7,"Hermon Pond, Me.",0,ME,E,,,,f10.58a,,,,f10.53a,,,,f1.23p,,,
+129.7,"Northern Maine Junction, Me.",1,ME,E,,,,,,,,,,,12.55p,,,,
+135.4,"Bangor, Me.",1,ME,E,ar 1.28a,ar 12.25a,ar 3.00p,ar 11.15a,ar 7.15a,ar 9.15p,ar 2.25p,ar 11.10a,lv 6.10a,lv 6.10a,lv 12.40p,lv 1.05p,lv 10.00p,lv 1.05p,lv 3.40p

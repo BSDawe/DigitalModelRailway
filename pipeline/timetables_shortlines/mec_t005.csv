@@ -1,0 +1,37 @@
+# Maine Central Railroad, Table 5: Portland - Brunswick - Bath and Rockland, Official Guide, May 1948, page 93 (table of April 25, 1948; Brendan's images, 7 Dec 2026). Miles from Portland as printed.
+# Not entered: the Brunswick - Lewiston buses, the Sunday Portland - Rockland bus. Nos. 1 and 701 (Portland - Brunswick) are in mec_t002.csv; the B&M rows are carried by the Table 2 trains.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No59 num=59 dir=down days="ex Sun" kind=passenger note="Maine Central No. 59, Portland 5.48 p.m. - Brunswick - Bath - Rockland 8.30 p.m., daily except Sunday (through coaches from Boston 3.30 p.m.: the B&M run printed also for No. 19, drawn once, with No. 19: Brendan, 7 Dec 2026, trains at the same time are one train there) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No57 num=57 dir=down days="ex Sun" kind=passenger note="Maine Central No. 57, Portland 11.04 a.m. - Brunswick - Bath - Rockland 1.45 p.m., daily except Sunday (from Boston 8.45 a.m. with No. 11) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No55 num=55 dir=down days="ex Sun" kind=passenger note="Maine Central No. 55, Brunswick 7.32 a.m. - Bath - Rockland 10.00 a.m., daily except Sunday (heading "1-55": No. 1 from Portland arrives Brunswick 7.19) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No775 num=775 dir=down days="Sun" kind=passenger note="Maine Central No. 775, Brunswick 8.15 a.m. - Bath - Rockland 10.05 a.m., Sunday only (heading "701-775": No. 701 from Portland arrives Brunswick 8.02) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No53 num=53 dir=down days="Tue,Thu,Sat" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 53, The Bar Harbor Express (named in the Guide), Portland 4.50 a.m. - Brunswick - Bath - Rockland 7.33 a.m., from Portland Saturday June 12, then Tuesdays, Thursdays and Saturdays June 19 through September 11 (through cars from New York; on Saturdays June 26 - September 4 the Down Easter is printed with the same times) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No52 num=52 dir=up days="ex Sun" kind=passenger note="Maine Central No. 52, Rockland 6.50 a.m. - Bath - Brunswick - Portland 9.50 a.m., daily except Sunday (through coaches on to Boston 12.10 p.m.: the B&M run printed also for No. 14, drawn once, with No. 14: Brendan, 7 Dec 2026, trains at the same time are one train there) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No54 num=54 dir=up days="ex Sun" kind=passenger note="Maine Central No. 54, Rockland 1.00 p.m. - Bath - Brunswick - Portland 3.55 p.m., daily except Sunday (through coaches on to Boston 6.20 p.m.: the B&M run printed also for No. 12, drawn once, with No. 12: Brendan, 7 Dec 2026, trains at the same time are one train there) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No56 num=56 dir=up days="ex Sun" kind=passenger note="Maine Central No. 56, Rockland 3.10 p.m. - Bath - Brunswick 5.05 p.m., daily except Sunday (heading "56-48": No. 48 goes on from Brunswick 5.25 p.m. to Portland) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No776 num=776 dir=up days="Sun" kind=passenger note="Maine Central No. 776, Rockland 4.20 p.m. - Bath - Brunswick 6.10 p.m., Sunday only (heading "776-1046": through coaches on to Boston in No. 1046 from Brunswick 6.23 p.m., drawn once with No. 1046) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No58 num=58 dir=up days="Sun,Tue,Thu" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 58, The Bar Harbor Express (named in the Guide), Rockland 5.30 p.m. - Bath - Brunswick - Portland 8.20 p.m., Sunday June 13, then Sundays, Tuesdays and Thursdays June 20 through September 9 (on to New York by Worcester: not drawn); on Sunday July 11 the Down Easter is printed with the same times (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No58d num=58 dir=up days="Mon" kind=passenger name="The Down Easter" note="Maine Central No. 58, The Down Easter (named in the Guide), Rockland 5.30 p.m. - Portland 8.20 p.m. (on to New York), June 27, July 5, Sundays July 11 through August 29 and Monday September 6: in the target week Monday July 5 (on Sunday July 11 with the Bar Harbor Express) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No59,No57,No55,No775,No53,No52,No54,No56,No776,No58,No58d
+-114.7,"Boston (North Station), Mass.",1,MA,E,,,,,,,,,,,
+0,"Portland (Union Station), Me.",1,ME,E,lv 5.48p,lv 11.04a,,,lv 4.50a,ar 9.50a,ar 3.55p,,,ar 8.20p,ar 8.20p
+1.6,"Woodfords, Me.",0,ME,E,,11.08a,,,,,c3.48p,,,,
+2.6,"Deering Junction, Me.",1,ME,E,,,,,,,,,,,
+9.5,"Cumberland Center, Me.",0,ME,E,,,,,,,,,,,
+13.5,"Yarmouth Junction, Me.",1,ME,E,6.11p,11.26a,,,,9.26a,3.30p,,,,
+19.1,"Freeport, Me.",0,ME,E,6.21p,11.35a,,,,9.16a,3.20p,,,,
+27.6,"Brunswick, Me.",1,ME,E,ar 6.34p / lv 6.39p,ar 11.47a / lv 11.52a,lv 7.32a,lv 8.15a,ar 5.29a / lv 5.35a,ar 8.55a / lv 9.00a,ar 3.00p / lv 3.05p,ar 5.05p,ar 6.10p,ar 7.32p / lv 7.37p,ar 7.32p / lv 7.37p
+36.3,"Bath, Me.",1,ME,E,6.57p,12.10p,7.59a,8.32a,5.56a,8.38a,2.43p,4.47p,5.54p,7.14p,7.14p
+37.1,"Woolwich, Me.",0,ME,E,,,8.02a,,,f8.32a,,,,,
+47.8,"Wiscasset, Me.",0,ME,E,7.21p,12.30p,8.36a,8.55a,6.19a,8.13a,2.20p,4.23p,5.31p,6.41p,6.41p
+54.8,"Newcastle, Me.",0,ME,E,7.34p,12.45p,8.52a,9.08a,6.34a,7.57a,2.02p,4.09p,5.18p,6.26p,6.26p
+56.7,"Damariscotta Mills, Me.",0,ME,E,f7.38p,,8.57a,f9.12a,,7.49a,,f4.03p,f5.13p,,
+59.4,"Nobleboro, Me.",0,ME,E,,,f9.02a,f9.17a,,f7.42a,,,f5.07p,,
+64.6,"Winslows Mills, Me.",0,ME,E,,f1.00p,9.11a,f9.26a,,7.33a,,f3.48p,f4.58p,,
+66.2,"Waldoboro, Me.",0,ME,E,f7.54p,1.06p,9.18a,9.30a,6.55a,7.29a,1.41p,3.45p,4.55p,6.05p,6.05p
+73.0,"Warren, Me.",0,ME,E,c8.07p,f1.22p,9.33a,f9.42a,,7.15a,1.25p,3.33p,f4.43p,,
+80.1,"Thomaston, Me.",0,ME,E,c8.20p,1.36p,9.50a,9.56a,7.25a,7.00a,1.10p,3.20p,4.30p,5.41p,5.41p
+84.3,"Rockland, Me.",1,ME,E,ar 8.30p,ar 1.45p,ar 10.00a,ar 10.05a,ar 7.33a,lv 6.50a,lv 1.00p,lv 3.10p,lv 4.20p,lv 5.30p,lv 5.30p

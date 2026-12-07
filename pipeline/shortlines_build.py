@@ -27,8 +27,9 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'ssr': ('ST', 'Stewartstown Railroad', 'SSR', '4F6D2A', 'Stewartstown Railroad', 'https://en.wikipedia.org/wiki/Stewartstown_Railroad', 'PA'),
      'bar': ('AR', 'Bangor & Aroostook', 'BAR', '3A5FA0', 'Bangor & Aroostook Railroad', 'https://en.wikipedia.org/wiki/Bangor_and_Aroostook_Railroad', 'ME'),   # B&A blue: Claude's pick
      'sjlc': ('SJ', 'St. Johnsbury and Lake Champlain', 'SJLC', 'B8901C', 'St. Johnsbury and Lake Champlain Railroad', 'https://en.wikipedia.org/wiki/St._Johnsbury_and_Lake_Champlain_Railroad', 'VT'),   # a Boston & Maine subsidiary in 1948 (Brendan): drawn as B&M
-     'bml': ('BF', 'Belfast & Moosehead Lake', 'BML', 'A0522D', 'Belfast & Moosehead Lake Railroad Company', 'https://en.wikipedia.org/wiki/Belfast_and_Moosehead_Lake_Railroad', 'ME')}   # sienna: Claude's pick
-TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+     'bml': ('BF', 'Belfast & Moosehead Lake', 'BML', 'A0522D', 'Belfast & Moosehead Lake Railroad Company', 'https://en.wikipedia.org/wiki/Belfast_and_Moosehead_Lake_Railroad', 'ME'),   # sienna: Claude's pick
+     'mec': ('A', 'Maine Central', 'MEC', 'B8901C', 'Maine Central Railroad', 'https://en.wikipedia.org/wiki/Maine_Central_Railroad', 'ME')}   # the Gull's kind and colour (on_build)
+TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -39,7 +40,19 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Gila, Ariz.': ('SP_GILA_AZ', (-112.725702, 32.944401)),              # the SP station (sp_build's point)
           'Oneida, Iowa': ('MILW_ONEIDA_IA', (-91.35551, 42.546139)),
           'Bangor, Me.': ('MEC_BANGOR_ME', (-68.76698, 44.79889)),            # Bangor Union Station (Maine Central): the B&A trains run in over the Maine Central
-          'Brownville Junction, Me.': ('CP_BROWNVILLE_JUNCTION', (-69.06012, 45.34972))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
+          'Brownville Junction, Me.': ('CP_BROWNVILLE_JUNCTION', (-69.06012, 45.34972)),
+          # Maine Central (7 Dec 2026): the stations the Gull (on_build) and the CP already have, at their points
+          'Boston (North Station), Mass.': ('CP_BOSTON_NORTH', (-71.061813, 42.365808)), 'Portland (Union Station), Me.': ('MEC_PORTLAND_UNION_ME', (-70.280786, 43.65258)),
+          'Waterville, Me.': ('MEC_WATERVILLE_ME', (-69.628862, 44.557722)), 'Brunswick, Me.': ('MEC_BRUNSWICK_ME', (-69.966251, 43.911501)),
+          'Oldtown, Me.': ('MEC_OLDTOWN_ME', (-68.643564, 44.932508)), 'Lincoln, Me.': ('MEC_LINCOLN_ME', (-68.505635, 45.36814)),
+          'Mattawamkeag, Me.': ('CP_MATTAWAMKEAG', (-68.351646, 45.515745)), 'Danforth, Me.': ('MEC_DANFORTH_ME', (-67.867415, 45.657112)),
+          'Forest, Me.': ('MEC_FOREST_ME', (-67.725211, 45.57094)), 'Lambert Lake, Me.': ('MEC_LAMBERT_LAKE_ME', (-67.525439, 45.543776)),
+          'Vanceboro, Me.': ('CP_VANCEBORO', (-67.428709, 45.563546)), 'Lewiston, Me.': ('MEC_LEWISTON_ME', (-70.2195, 44.1003)),   # on_build GULL_PLACES
+          'Danville Junction, Me.': ('CN_DANVILLE_JUNCTION', (-70.267529, 44.023554)),   # where the Grand Trunk (CN) crosses: one station (Claude; to confirm)
+          'Northern Maine Junction, Me.': ('BAR_NORTHERN_MAINE_JUNCTION_ME', (-68.860778, 44.799299)),   # one station for the MEC and the B&A
+          'Burnham Junction, Me.': ('MEC_BURNHAM_JUNCTION_ME', (-69.42909, 44.69319)),   # joint MEC / B&ML station at the B&ML trace start (Brendan, 7 Dec 2026)
+          'St. Johnsbury, Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072)),   # Union Station: CPR, MEC and StJ&LC, StJ&LC-owned (Brendan, 7 Dec 2026)
+          'St. Johnsbury (Union Station), Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
 FE = {}
 for k, (kind, label, agency, col, *_ ) in R.items():
     ab_lines.RAILS[k] = dict(kind=kind, label=label, own={'tsr': 'wp', 'sjlc': 'bm'}.get(k, k), agency=agency, color=col, pfx=agency)   # the Tidewater Southern: a WP subsidiary, drawn as WP (Brendan); the St. J. & L.C. a B&M subsidiary, drawn as B&M (Brendan, 7 Dec 2026)
@@ -48,6 +61,7 @@ for k, (kind, label, agency, col, *_ ) in R.items():
         for f in FE[k]: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', f['properties'].get('own'))
     ab_lines.EXT_GRAPH['sk:' + k] = (lambda f, te: lambda: ab_lines.make_graph(f, tie_end=te, tie_loose=60, tie_each=True))(_feed, TIE.get(k, 150))
 def _c(k, i, j): return FE[k][i]['geometry']['coordinates'][j]
+def _p(name, j, k='mec'): return [f for f in FE[k] if f['properties']['name'].startswith(name + ' (')][0]['geometry']['coordinates'][j]
 ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0, -1)},
         'yw': {'Yreka, Calif.': (-122.6300, 41.7315)},                            # Yreka depot (Claude, approximate; the track runs on south of town)
         'vt': {'Carson City, Nev.': _c('vt', 0, 0), 'Minden, Nev.': _c('vt', 4, -1)},
@@ -65,7 +79,14 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Cedar City, Mich.': (-85.79294409809815, 44.84819920931114)},      # the Provemont branch nearest Cedar (Claude, approximate)
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
-        'bml': {'Burnham Junction, Me.': _c('bml', 0, 0), 'Belfast, Me.': _c('bml', 0, -1)},   # Mississippi Rails piece ends (Claude)
+        'bml': {'Belfast, Me.': _c('bml', 0, -1)},
+        'mec': {k: _p(*v) for k, v in {'Farmington, Me.': ('Livermore Falls ME to Farmington ME', -1), 'Livermore Falls, Me.': ('Leeds Jct to Livermore Falls ME', -1),
+                'Leeds Junction, Me.': ('Leeds Jct to Livermore Falls ME', 0), 'Mechanic Falls, Me.': ('Mechanic Falls ME to Buckfield', 0),
+                'Rumford Junction, Me.': ('Rumford Jct to Mechanic Falls ME', -1), 'Buckfield, Me.': ('Buckfield ME to Canton ME', 0), 'Canton, Me.': ('Canton ME to Chisholm ME', 0),
+                'Rumford, Me.': ('Canton ME to Rumford ME', -1), 'Bath, Me.': ('Brunswick to Bath ME', -1), 'Rockland, Me.': ('Bath ME to Rockland ME', -1),
+                'Washington Junction, Me.': ('Brewer ME to Washington Jct', 0), 'Ayers Junction, Me.': ('Ayers Jct ME to Washington Jct', -1), 'Calais, Me.': ('Calais ME to Milltown', 0),
+                'Milltown, Me.': ('Calais ME to Milltown', -1), 'Intervale, N.H.': ('North Conway NH to Intervale NH', -1), 'Littleton, N.H.': ('Littleton NH to Groveton VT', 0),
+                'Lunenburg, Vt.': ('St. Johnsbury VT to Lunenburg VT', -1)}.items()},   # Mississippi Rails piece ends (Claude: the stations there, approximate)   # Mississippi Rails piece ends (Claude)
         'sjlc': {'St. Johnsbury, Vt.': _c('sjlc', 0, 0), 'Hardwick, Vt.': _c('sjlc', 1, -1), 'Morrisville, Vt.': _c('sjlc', 2, -1), 'Johnson, Vt.': _c('sjlc', 3, -1),
                  'Swanton, Vt.': (-73.143453, 44.919926)},   # Swanton: 39.7 printed miles along the Johnson - Maquam piece (Claude)   # Mississippi Rails piece ends (Claude)
         'bar': {'Northern Maine Junction, Me.': _c('bar', 25, -1),                 # Brendan's connecting track, its B&A end
@@ -86,6 +107,7 @@ class _G(dict):
         return R[key[0]][2] + '_' + re.sub(r'[^A-Z0-9]+', '_', key[1].split(' (')[0].split(',')[0].upper()).strip('_') + '_' + R[key[0]][6]
 ab_lines.EXT_GID = _G()
 TZNOTE = {'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+          'mec': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'sjlc': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bar': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
@@ -116,7 +138,17 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('bar_ff', 'B&A', 'Phair – Fort Fairfield', ['to Fort Fairfield', 'to Phair'], rail='bar', csv_='t007'),
          spec('bar_em', 'B&A', 'Millinocket – East Millinocket', ['to East Millinocket', 'to Millinocket'], rail='bar', csv_='t009'),
          spec('sjlc', 'StJ&LC', 'St. Johnsbury – Cambridge Junction – Swanton', ['to Swanton', 'to St. Johnsbury']),
-         spec('bml', 'B&ML', 'Burnham Junction – Belfast', ['to Belfast', 'to Burnham Junction'])]
+         spec('bml', 'B&ML', 'Burnham Junction – Belfast', ['to Belfast', 'to Burnham Junction']),
+         spec('mec', 'MEC', 'Boston – Portland – Brunswick – Augusta – Waterville – Bangor', ['to Bangor', 'to Portland and Boston'], csv_='t002'),
+         spec('mec_bv', 'MEC', 'Bangor – Mattawamkeag – Vanceboro', ['to Vanceboro', 'to Bangor'], rail='mec', csv_='t002v'),
+         spec('mec_ca', 'MEC', 'Bangor – Ellsworth – Machias – Calais', ['to Calais', 'to Bangor'], rail='mec', csv_='t007'),
+         spec('mec_lw', 'MEC', 'Boston – Portland – Lewiston – Waterville – Bangor', ['to Bangor', 'to Portland and Boston'], rail='mec', csv_='t004'),
+         spec('mec_fa', 'MEC', 'Portland – Lewiston – Leeds Junction – Farmington', ['to Farmington', 'to Portland'], rail='mec', csv_='t001'),
+         spec('mec_ru', 'MEC', 'Lewiston – Mechanic Falls – Canton – Rumford', ['to Rumford', 'to Lewiston'], rail='mec', csv_='t006'),
+         spec('mec_lr', 'MEC', 'Livermore Falls – Canton – Rumford', ['to Rumford', 'to Livermore Falls'], rail='mec', csv_='t006b'),
+         spec('mec_ro', 'MEC', 'Portland – Brunswick – Bath – Rockland', ['to Rockland', 'to Portland'], rail='mec', csv_='t005'),
+         spec('mec_md', 'MEC', 'Portland – Crawford Notch – St. Johnsbury', ['to St. Johnsbury', 'to Portland'], rail='mec', csv_='t010'),
+         spec('mec_mt', 'MEC', 'Boston – Conway – Crawford Notch – Littleton (the Mountaineer)', ['to Littleton', 'to Boston'], rail='mec', csv_='t008')]
 if __name__ == '__main__':
     if os.environ.get('SL_DRY'):
         for S in SPECS: rows, trains, pieces = trace(S); report(S, rows, pieces)

@@ -4313,3 +4313,17 @@ SP system fixes from Brendan's review:
 - Belfast & Moosehead Lake Railroad Company (Official Guide, table of April 25, 1948; Brendan's image and KMZ): Burnham Junction - Belfast, 33.1 printed miles, 33.0 traced.
   Nos. 6 / 5 daily except Sunday; mixed M2 / M1 daily except Sunday and Monday, M4 / M3 Monday only, M28 / M27 Sunday only. Eastern Standard time as printed.
   Colour sienna #A0522D (Claude's pick). Burnham Junction at the trace's start (the Maine Central has no stop there on file). Intermediate stations by printed mileage.
+
+## Version 378 (7 Dec 2026)
+- The Maine Central Railroad (Official Guide, May 1948, pages 91 - 94, tables of April 25, 1948; Brendan's images): Tables 1 (Portland - Farmington), 2 (Portland - Brunswick - Augusta -
+  Waterville - Bangor, Bangor - Vanceboro, Bangor - Ellsworth), 4 (via Lewiston), 5 (Brunswick - Bath - Rockland), 6 (Lewiston - Mechanic Falls - Rumford; Livermore Falls - Rumford),
+  7 (Bangor - Ellsworth - Machias - Calais), 8 (the Mountaineer, Boston - Littleton, B&M - MEC), 10 (the Mountain Division, Portland - Crawford Notch - St. Johnsbury). 10 lines, 58 trains,
+  in shortlines_build (timetables_shortlines/mec_t*.csv, written by Claude's transcription; traces/shortlines/mec.geojson by tools/mec_import.py). Tables 3, 9?, 11?, 12: buses (3, 12) not entered.
+- Rulings (Brendan, 7 Dec 2026): B&M and MEC trains run through (shared management): the Boston - Portland B&M runs drawn; trains printed at the same time are one train there
+  (a shared B&M run drawn once, for the train to the largest city: Nos. 1, 11, 12, 14, 16, 19, 21, 1046); two-number headings change at the junction (213 / 215 and 212 / 214 at Livermore
+  Falls; 7-205 and 226-20 meet at Rumford Junction; 11-93, 92-12 at Bangor; 1-55, 701-775, 56-48, 776-1046 at Brunswick). Names: the Kennebec, Pine Tree, Flying Yankee, Penobscot,
+  Bar Harbor Express, Down Easter, Mountaineer (printed). Connections and buses not drawn.
+- Joint stations: St. Johnsbury Union Station at Brendan's point for the CPR, MEC and StJ&LC (one gid; the StJ&LC reaches it by a 0.8 km broken tie from its trace); Burnham Junction
+  (MEC / B&ML, Brendan); Danville Junction (MEC / CN Grand Trunk, Claude's reading); Northern Maine Junction one gid for MEC and B&A (the MEC trains place it by mileage, not at the B&A point).
+- The Gull (on_build): Lewiston 12.59 / 1.15 a.m. from Table 4. on_build re-run: the V375 train names now show (CN 64 / 65 The Green Mountain Flyer, MC 30 The Twilight Ltd.).
+- Track: Bangor - Brewer across the Penobscot a 0.8 km broken tie (Claude). Mountaineer miles estimated (the table prints none). Approximate points: most stations by printed mileage.

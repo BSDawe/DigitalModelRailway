@@ -1,0 +1,25 @@
+# Maine Central Railroad, Table 8: Mountaineer, Boston - Littleton and Bethlehem, Official Guide, May 1948, page 94 (Brendan's images, 7 Dec 2026). Boston & Maine to Intervale,
+# Maine Central Intervale - Whitefield, Boston & Maine Whitefield - Littleton. The table prints no miles: ESTIMATED here (Boston - Dover 68.0 as in on_mec_t002n; Intervale - Whitefield from Table 10;
+# the rest rough, for placing only). "Littleton and Bethlehem" is one row: entered as Littleton (Bethlehem is a branch from Bethlehem Junction; to settle with Brendan).
+# e at Dover (No. 167): a sign not in the page's key; entered as a stop.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No166 num=166 dir=down days="ex Sun" kind=passenger name="The Mountaineer" note="Maine Central No. 166, The Mountaineer (named in the Guide; Boston & Maine - Maine Central, diesel-powered), Boston 11.15 a.m. - Dover - Conway - Intervale - Crawford Notch - Fabyan - Whitefield - Littleton and Bethlehem 4.10 p.m., daily except Sundays June 18 through October 12 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No766 num=766 dir=down days="Sun" kind=passenger name="The Mountaineer" note="Maine Central No. 766, The Mountaineer (named in the Guide; Boston & Maine - Maine Central), Boston 8.00 a.m. - Littleton and Bethlehem 12.55 p.m., Sundays June 20 through October 10 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No167 num=167 dir=up days="daily" kind=passenger name="The Mountaineer" note="Maine Central No. 167, The Mountaineer (named in the Guide; Boston & Maine - Maine Central), Littleton and Bethlehem 4.45 p.m. - Whitefield - Crawford Notch - Conway - Dover - Boston 9.40 p.m., daily June 18 through October 12 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No166,No766,No167
+0,"Boston (North Station), Mass.",1,MA,E,lv 11.15a,lv 8.00a,ar 9.40p
+68.0,"Dover, N.H.",1,NH,E,,,e8.34p
+90.0,"Sanbornville, N.H.",1,NH,E,1.06p,9.51a,7.51p
+108.0,"Mt. Whittier, N.H.",1,NH,E,1.46p,10.31a,7.14p
+121.0,"Conway, N.H.",1,NH,E,2.04p,10.49a,6.55p
+126.0,"No. Conway, N.H.",1,NH,E,2.15p,11.00a,6.46p
+127.0,"Intervale, N.H.",1,NH,E,2.20p,11.05a,6.41p
+130.3,"Glen (Jackson), N.H.",1,NH,E,2.26p,11.11a,6.36p
+136.1,"Bartlett, N.H.",0,NH,E,2.38p,11.23a,6.27p
+150.6,"Crawford Notch, N.H.",1,NH,E,3.13p,11.58a,5.50p
+154.7,"Fabyan-Bretton Woods, N.H.",1,NH,E,3.23p,12.08p,5.42p
+169.2,"Whitefield, N.H.",1,NH,E,3.49p,12.34p,5.16p
+180.0,"Littleton, N.H.",1,NH,E,ar 4.10p,ar 12.55p,lv 4.45p

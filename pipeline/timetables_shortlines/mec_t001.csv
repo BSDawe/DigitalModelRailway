@@ -1,0 +1,30 @@
+# Maine Central Railroad, Table 1: Portland - Farmington (page 91) with Table 4 (page 93) for the stops Portland - Leeds Junction (tables of April 25, 1948; Brendan's images, 7 Dec 2026).
+# Miles from Portland as printed (Table 1: Lewiston 35.5, Leeds Junction 46.1, Farmington 82.7; Table 4 for the stations between). Leeds Junction: Table 4 prints the arrival down (8.25, 8.47, 12.31),
+# Table 1 the departure (8.30, 8.52, 12.36).
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No7 num=7 dir=down days="ex Sun" kind=passenger note="Maine Central No. 7, Portland 6.45 a.m. - Lewiston - Leeds Junction - Livermore Falls - Farmington 10.05 a.m., daily except Sunday (from Boston 1.30 a.m. with No. 1; at Rumford Junction 7.42 it meets No. 205 for Rumford; a: a regular stop from June 18) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No707 num=707 dir=down days="Sun" kind=passenger note="Maine Central No. 707, Portland 7.10 a.m. - Lewiston - Leeds Junction - Farmington 10.30 a.m., Sunday only (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No213 num=213 dir=down days="ex Sun" kind=passenger note="Maine Central No. 213, Portland 11.09 a.m. - Lewiston - Leeds Junction - Livermore Falls 1.14 p.m., daily except Sunday (heading "213-215": No. 215 goes on from Livermore Falls 1.18 p.m. to Rumford, Table 6) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No214 num=214 dir=up days="ex Sun" kind=passenger note="Maine Central No. 214, Livermore Falls 7.28 a.m. - Leeds Junction - Lewiston - Portland 9.45 a.m., daily except Sunday (heading "212-214": No. 212 from Rumford arrives Livermore Falls 7.23; on from Portland 10.10 a.m. with No. 14, Boston 12.10 p.m.). Lewiston: Table 4 8.32 / 8.37 (used), Table 1 8.30, Table 6 8.30 with Auburn 8.39 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No24 num=24 dir=up days="ex Sun" kind=passenger note="Maine Central No. 24, Farmington 3.40 p.m. - Livermore Falls - Leeds Junction - Lewiston - Portland 6.50 p.m., daily except Sunday (on to Boston 7.15 p.m. with No. 16) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No722 num=722 dir=up days="Sun" kind=passenger note="Maine Central No. 722, Farmington 4.05 p.m. - Leeds Junction - Lewiston - Portland 7.00 p.m., Sunday only (on to Boston 7.25 p.m. with No. 1046) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No7,No707,No213,No214,No24,No722
+0,"Portland (Union Station), Me.",1,ME,E,lv 6.45a,lv 7.10a,lv 11.09a,ar 9.45a,ar 6.50p,ar 7.00p
+2.6,"Deering Junction, Me.",1,ME,E,,,,9.37a,,
+9.5,"Cumberland Center, Me.",0,ME,E,,b7.26a,,,,
+19.7,"Gray, Me.",0,ME,E,,f7.40a,f11.36a,f9.13a,,f6.29p
+24.3,"New Gloucester, Me.",0,ME,E,,,f11.44a,f9.05a,,
+29.2,"Danville Junction, Me.",1,ME,E,a7.29a,7.58a,11.54a,8.56a,a6.03p,6.15p
+31.4,"Rumford Junction, Me.",1,ME,E,7.42a,,,,,
+34.7,"Auburn, Me.",1,ME,E,,8.13a,12.08p,8.45a,,6.04p
+35.5,"Lewiston, Me.",1,ME,E,ar 7.49a / lv 8.02a,ar 8.15a / lv 8.30a,ar 12.10p / lv 12.15p,ar 8.32a / lv 8.37a,ar 5.35p / lv 5.50p,ar 5.55p / lv 6.00p
+43.0,"Greene, Me.",0,ME,E,8.19a,,f12.26p,f8.17a,,
+46.1,"Leeds Junction, Me.",1,ME,E,ar 8.25a / lv 8.30a,ar 8.47a / lv 8.52a,ar 12.31p / lv 12.36p,8.11a,5.15p,5.40p
+53.4,"Leeds Center, Me.",0,ME,E,,f9.06a,f12.49p,f7.53a,,f5.22p
+56.2,"North Leeds, Me.",0,ME,E,8.50a,f9.12a,12.55p,7.48a,,f5.16p
+66.2,"Livermore Falls, Me.",1,ME,E,9.15a,9.38a,ar 1.14p,lv 7.28a,4.35p,4.57p
+75.5,"Wilton, Me.",0,ME,E,9.37a,10.00a,,,4.15p,4.37p
+82.7,"Farmington, Me.",1,ME,E,ar 10.05a,ar 10.30a,,,lv 3.40p,lv 4.05p

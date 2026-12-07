@@ -1,0 +1,37 @@
+# Maine Central Railroad, Table 7: Portland, Bangor, Calais and Woodland, Official Guide, May 1948, page 94, with the Bangor - Ellsworth rows of Table 2 (page 92) (tables of April 25, 1948;
+# Brendan's images, 7 Dec 2026). Miles from Portland as printed. Not entered: the Dennysville - Pembroke - Perry - Eastport buses, the Ellsworth - Bar Harbor bus; Woodland is in the title but no train is printed for it.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No123 num=123 dir=down days="ex Sun" kind=passenger note="Maine Central No. 123, Bangor 5.00 a.m. - Ellsworth - Machias - Calais 10.25 a.m., daily except Sunday (from Boston and Portland with the Gull; Table 2 prints its Bangor - Ellsworth run in the columns of Nos. 27 and 23) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No129 num=129 dir=down days="ex Sun" kind=passenger note="Maine Central No. 129, Bangor 3.10 p.m. - Ellsworth - Machias - Calais 8.25 p.m., daily except Sunday (from Boston and Portland with the Kennebec, No. 11; Holden, Lucerne and Green Lake from Table 2) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No85e num=85 dir=down days="Tue,Thu,Sat" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 85, The Bar Harbor Express (named in the Guide), Bangor 7.35 a.m. - Ellsworth 8.35 a.m. (Bar Harbor by bus), Tuesdays, Thursdays and Saturdays June 19 through September 11 (from Portland 3.50 a.m. via Lewiston, mec_t004) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No122 num=122 dir=up days="ex Sun" kind=passenger note="Maine Central No. 122, Calais 6.55 a.m. - Machias - Ellsworth - Bangor 11.50 a.m., daily except Sunday (on to Portland and Boston with the Kennebec, No. 12; Green Lake, Lucerne and Holden from Table 2) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No116 num=116 dir=up days="ex Sun" kind=passenger note="Maine Central No. 116, Calais 3.50 p.m. - Machias - Ellsworth - Bangor 8.55 p.m., daily except Sunday (on to Portland and Boston with the Penobscot, No. 22) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No84e num=84 dir=up days="Sun,Tue,Thu" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 84, The Bar Harbor Express (named in the Guide), Ellsworth 4.00 p.m. (from Bar Harbor by bus 3.00 p.m.) - Bangor 5.00 p.m., Sundays, Tuesdays and Thursdays June 20 through September 9 (on via Lewiston, mec_t004) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No123,No129,No85e,No122,No116,No84e
+135.4,"Bangor, Me.",1,ME,E,lv 5.00a,lv 3.10p,lv d7.35a,ar 11.50a,ar 8.55p,ar 5.00p
+146.1,"Holden, Me.",0,ME,E,,3.36p,,11.24a,,
+149.3,"Lucerne in Maine, Me.",0,ME,E,f5.31a,f3.42p,,f11.17a,f8.21p,
+152.8,"Green Lake, Me.",0,ME,E,,f3.50p,,f11.09a,,
+164.6,"Ellsworth, Me.",1,ME,E,ar 6.00a / lv 6.20a,ar 4.12p / lv 4.25p,ar 8.35a,ar 10.33a / lv 10.47a,ar 7.37p / lv 7.51p,lv a4.00p
+167.0,"Washington Junction, Me.",0,ME,E,6.26a,4.31p,,10.28a,7.32p,
+176.3,"Franklin, Me.",0,ME,E,6.44a,4.49p,,10.10a,7.14p,
+183.7,"Tunk Lake, Me.",0,ME,E,,f5.04p,,f9.55a,,
+191.3,"Unionville, Me.",0,ME,E,f7.12a,f5.18p,,f9.41a,,
+195.7,"Cherryfield, Me.",0,ME,E,7.24a,5.31p,,9.32a,6.35p,
+201.5,"Harrington, Me.",0,ME,E,7.36a,5.44p,,9.18a,6.19p,
+208.4,"Columbia Falls, Me.",0,ME,E,7.53a,6.10p,,9.04a,6.05p,
+212.6,"Jonesboro, Me.",0,ME,E,,6.19p,,8.55a,5.54p,
+220.2,"Whitneyville, Me.",0,ME,E,,6.33p,,8.42a,5.41p,
+224.1,"Machias, Me.",1,ME,E,8.35a,6.46p,,8.33a,5.32p,
+226.5,"Machiasport, Me.",0,ME,E,f8.41a,6.52p,,8.26a,f5.25p,
+228.5,"East Machias, Me.",1,ME,E,8.49a,6.59p,,8.20a,5.19p,
+229.9,"Jacksonville, Me.",0,ME,E,f8.53a,f7.03p,,f8.15a,f5.15p,
+241.7,"Marion, Me.",0,ME,E,f9.16a,,,,f4.55p,
+246.0,"Dennysville, Me.",1,ME,E,ar 9.25a / lv 9.28a,ar 7.32p / lv 7.35p,,ar 7.43a / lv 7.45a,ar 4.43p / lv 4.46p,
+252.8,"Ayers Junction, Me.",1,ME,E,9.52a,7.51p,,7.30a,4.30p,
+255.8,"Charlotte, Me.",0,ME,E,f9.59a,,,,f4.16p,
+266.8,"Milltown, Me.",0,ME,E,10.18a,8.18p,,7.02a,3.57p,
+268.9,"Calais, Me.",1,ME,E,ar 10.25a,ar 8.25p,,lv 6.55a,lv 3.50p,

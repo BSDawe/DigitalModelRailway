@@ -1,0 +1,49 @@
+# Maine Central Railroad, Table 4: Portland, Waterville and Bangor, via Lewiston, Official Guide, May 1948, page 93, with Table 2 (page 92) for the via-Lewiston trains' times Waterville - Bangor
+# (tables of April 25, 1948; Brendan's images, 7 Dec 2026). Miles from Portland as printed in Table 4 (Bangor 138.9); Waterville - Bangor stations by Table 2's miles from Waterville.
+# Not entered: the Portland - Lewiston buses; the Gull (on_build; Table 4 prints its Lewiston times 12.59 / 1.15 a.m.). Portland - Leeds Junction trains (Nos. 707, 7, 213, 214, 24, 722): mec_t001.csv.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+# r (16, Danville Junction): the black-square sign, stops on signal for revenue passengers only.
+#train col=No27 num=27 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Penobscot" note="Maine Central No. 27, The Penobscot (named in the Guide), Boston 8.30 p.m. - Portland - Lewiston - Waterville - Bangor 2.40 a.m., daily except Saturday June 18 through September 24 (Waterville times from Table 2) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No15 num=15 dir=down days="ex Sun" kind=passenger name="The Flying Yankee" note="Maine Central No. 15, The Flying Yankee (named in the Guide), Boston 11.00 a.m. - Portland - Lewiston - Waterville - Bangor 4.35 p.m., daily except Sunday (Pittsfield, Newport Junction, Northern Maine Junction from Table 2; x at Danville Junction: stops only to leave passengers from Boston; d: from June 18 stops to discharge passengers from Portland or west; a: a regular stop from June 18) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No85 num=85 dir=down days="Tue,Thu,Sat" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 85, The Bar Harbor Express (named in the Guide), Portland 3.50 a.m. - Lewiston - Waterville - Bangor 7.20 a.m., from Portland Saturday June 12, then Tuesdays, Thursdays and Saturdays June 19 through September 11 (through cars from Washington, Philadelphia and New York, via Worcester: not drawn south of Portland; on to Ellsworth, mec_t007; h: stops to discharge passengers from Providence and beyond) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No5 num=5 dir=down days="ex Sun" kind=passenger note="Maine Central No. 5, Portland 6.05 a.m. - Lewiston - Waterville 9.00 a.m., daily except Sunday (connecting at Waterville with No. 1 for Bangor; from Boston 1.30 a.m. with No. 1). Saturdays June 26 through September 4 it is also printed as the Down Easter from New York, the same times (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No16 num=16 dir=up days="ex Sun" kind=passenger name="The Flying Yankee" note="Maine Central No. 16, The Flying Yankee (named in the Guide), Bangor 3.35 p.m. - Waterville - Lewiston - Portland - Boston 9.15 p.m., daily except Sunday (Newport Junction and Pittsfield from Table 2; i: from June 18 stops only to take passengers for Portland or beyond); the B&M run also carries Nos. 48, 24 and 163 (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No84 num=84 dir=up days="Sun,Tue,Thu" kind=passenger name="The Bar Harbor Express" note="Maine Central No. 84, The Bar Harbor Express (named in the Guide), Bangor 5.10 p.m. - Waterville - Portland 8.40 p.m., Sunday June 13, then Sundays, Tuesdays and Thursdays June 20 through September 9 (on to New York, Philadelphia and Washington by Worcester: not drawn); from Ellsworth, mec_t007. On Sunday July 11 the Down Easter is printed with it from Waterville (the same times). t: stops to discharge passengers (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No84d num=84 dir=up days="Mon" kind=passenger name="The Down Easter" note="Maine Central No. 84, The Down Easter (named in the Guide), Waterville 6.30 p.m. - Portland 8.40 p.m. (on to New York), June 27, July 5, Sundays July 11 through August 29 and Monday September 6: in the target week Monday July 5 (on Sunday July 11 with the Bar Harbor Express) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No20 num=20 dir=up days="ex Sun" kind=passenger note="Maine Central No. 20, Waterville 12.40 p.m. - Lewiston - Portland 4.00 p.m., daily except Sunday (heading "226-20": No. 226 from Rumford meets it at Rumford Junction; on to Boston 4.20 p.m. with No. 12) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No27,No15,No85,No5,No16,No84,No84d,No20
+-114.7,"Boston (North Station), Mass.",1,MA,E,lv 8.30p,lv 11.00a,,,ar 9.15p,,,
+0,"Portland (Union Station), Me.",1,ME,E,ar 10.45p / lv 11.00p,ar 1.00p / lv 1.05p,lv 3.50a,lv 6.05a,ar 7.05p / lv 7.15p,ar 8.40p,ar 8.40p,ar 4.00p
+2.6,"Deering Junction, Me.",1,ME,E,,,,b6.12a,,,,
+9.5,"Cumberland Center, Me.",0,ME,E,,,,,,,,3.41p
+19.7,"Gray, Me.",0,ME,E,,,,f6.37a,,,,3.25p
+24.3,"New Gloucester, Me.",0,ME,E,,,,6.45a,,,,3.17p
+29.2,"Danville Junction, Me.",1,ME,E,,x1.43p,,6.55a,r6.24p,,,3.07p
+31.4,"Rumford Junction, Me.",1,ME,E,,,,,,,,2.58p
+34.7,"Auburn, Me.",1,ME,E,,,,7.11a,,,,2.41p
+35.5,"Lewiston, Me.",1,ME,E,ar 11.50p / lv 12.08a,ar 1.53p / lv 1.55p,,ar 7.13a / lv 7.30a,ar 6.10p / lv 6.13p,,,ar 2.20p / lv 2.33p
+43.0,"Greene, Me.",0,ME,E,,,,,,,,
+46.1,"Leeds Junction, Me.",1,ME,E,,,,,,,,
+49.6,"Monmouth, Me.",0,ME,E,,,,7.53a,,,,1.46p
+55.1,"Winthrop, Me.",1,ME,E,,2.24p,h5.13a,8.06a,5.43p,t7.20p,y7.20p,1.34p
+58.3,"Maranacook, Me.",0,ME,E,,d2.29p,,f8.11a,i5.35p,,,f1.22p
+60.8,"Readfield, Me.",0,ME,E,,d2.33p,h5.22a,8.20a,i5.30p,t7.08p,y7.08p,1.18p
+68.7,"Belgrade, Me.",0,ME,E,,2.45p,h5.37a,8.32a,i5.18p,t6.55p,y6.55p,1.06p
+73.5,"North Belgrade, Me.",0,ME,E,,,,f8.39a,,,,f12.59p
+77.7,"Oakland, Me.",0,ME,E,,a2.58p,,8.50a,a5.05p,,,12.53p
+83.7,"Waterville, Me.",1,ME,E,ar 1.10a / lv 1.23a,ar 3.06p / lv 3.10p,ar 6.00a / lv 6.05a,ar 9.00a,ar 4.51p / lv 4.54p,ar 6.25p / lv 6.30p,lv 6.30p,lv 12.40p
+86.3,"Fairfield, Me.",0,ME,E,,,,,,,,
+92.0,"Clinton, Me.",0,ME,E,,,,,,,,
+97.3,"Burnham Junction, Me.",1,ME,E,,,,,,,,
+104.4,"Pittsfield, Me.",1,ME,E,,3.39p,,,4.24p,,,
+108.6,"Detroit, Me.",0,ME,E,,,,,,,,
+111.4,"Newport Junction, Me.",1,ME,E,,3.51p,,,4.13p,,,
+114.1,"East Newport, Me.",0,ME,E,,,,,,,,
+119.8,"Etna, Me.",0,ME,E,,,,,,,,
+123.8,"Carmel, Me.",0,ME,E,,,,,,,,
+128.2,"Hermon Pond, Me.",0,ME,E,,,,,,,,
+133.2,"Northern Maine Junction, Me.",1,ME,E,,4.20p,,,,,,
+138.9,"Bangor, Me.",1,ME,E,ar 2.40a,ar 4.35p,ar 7.20a,,lv 3.35p,lv 5.10p,,

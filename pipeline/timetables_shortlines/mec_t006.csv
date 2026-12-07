@@ -1,0 +1,25 @@
+# Maine Central Railroad, Table 6: Portland - Rumford (page 93; "PORTLADN" as printed), the Mechanic Falls line (table of April 25, 1948; Brendan's images, 7 Dec 2026).
+# Miles: printed from Rumford Junction (Poland 8.0 ... Rumford 52.7); entered from Lewiston, Rumford Junction 4.1 (Lewiston 35.5 - Rumford Junction 31.4 in Table 4) plus the printed miles.
+# The Livermore Falls line (Nos. 215, 212) is mec_t006b.csv.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No205 num=205 dir=down days="ex Sun" kind=passenger note="Maine Central No. 205, Lewiston 7.13 a.m. - Auburn - Rumford Junction - Mechanic Falls - Canton - Rumford 9.22 a.m., daily except Sunday (heading "7-205": at Rumford Junction 7.42 it meets No. 7 from Portland; n: until June 27 stops on signal) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No226 num=226 dir=up days="ex Sun" kind=passenger note="Maine Central No. 226, Rumford 1.00 p.m. - Canton - Mechanic Falls - Rumford Junction - Auburn - Lewiston 3.14 p.m., daily except Sunday (heading "226-20": at Rumford Junction 2.46 it meets No. 20 for Portland, 2.58) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No205,No226
+0,"Lewiston, Me.",1,ME,E,lv 7.13a,ar 3.14p
+0.8,"Auburn, Me.",1,ME,E,7.18a,3.11p
+4.1,"Rumford Junction, Me.",1,ME,E,7.42a,2.46p
+12.1,"Poland, Me.",0,ME,E,7.54a,2.33p
+15.7,"Mechanic Falls, Me.",1,ME,E,8.02a,2.26p
+20.2,"West Minot, Me.",0,ME,E,8.12a,2.15p
+24.3,"East Hebron, Me.",0,ME,E,f8.19a,f2.06p
+28.9,"Buckfield, Me.",0,ME,E,8.27a,1.59p
+33.6,"East Sumner, Me.",0,ME,E,8.35a,1.48p
+35.6,"Hartford, Me.",0,ME,E,n8.39a,n1.43p
+40.7,"Canton, Me.",1,ME,E,8.48a,1.35p
+42.4,"Gilbertville, Me.",1,ME,E,,f1.28p
+48.9,"Peru, Me.",0,ME,E,,f1.17p
+52.3,"Dixfield, Me.",0,ME,E,9.12a,1.10p
+56.8,"Rumford, Me.",1,ME,E,ar 9.22a,lv 1.00p

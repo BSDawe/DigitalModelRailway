@@ -1,0 +1,17 @@
+# Maine Central Railroad, Table 6: Portland - Rumford (page 93), the Livermore Falls - Rumford trains of the "213-215" and "212-214" columns ("via Leeds Junction").
+# Miles: Livermore Falls - Rileys 4.0 and Gilbertville 10.3 as printed; Canton 1.7 before Gilbertville (Canton 36.6, Gilbertville 38.3 in the Mechanic Falls rows) and Peru, Dixfield, Rumford
+# by the printed differences from Gilbertville (38.3, 44.8, 48.2, 52.7). The trains print times at Canton and both Gilbertville rows: they run Livermore Falls - Canton - Gilbertville - Rumford.
+# Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
+# as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
+# Boston - Portland: the Boston & Maine run printed at the head of the column (B&M and MEC trains run through; Brendan, 7 Dec 2026). Where several columns print the same
+# B&M run it is drawn once, with the train named in this file; the others start or end at Portland (their notes say so). New York - Portland rows (through cars by Worcester) not entered.
+#train col=No215 num=215 dir=down days="ex Sun" kind=passenger note="Maine Central No. 215, Livermore Falls 1.18 p.m. - Canton - Gilbertville - Rumford 2.24 p.m., daily except Sunday (heading "213-215": No. 213 from Portland arrives Livermore Falls 1.14 p.m.) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+#train col=No212 num=212 dir=up days="ex Sun" kind=passenger note="Maine Central No. 212, Rumford 6.20 a.m. - Gilbertville - Canton - Livermore Falls 7.23 a.m., daily except Sunday (heading "212-214": No. 214 goes on from Livermore Falls 7.28 a.m. to Portland) (Official Guide, May 1948 (Maine Central tables of April 25, 1948))."
+mile,station,principal,prov,tz,No215,No212
+0,"Livermore Falls, Me.",1,ME,E,lv 1.18p,ar 7.23a
+4.0,"Rileys, Me.",0,ME,E,f1.28p,f7.14a
+8.6,"Canton, Me.",1,ME,E,1.49p,6.55a
+10.3,"Gilbertville, Me.",1,ME,E,f1.54p,f6.48a
+16.8,"Peru, Me.",0,ME,E,,f6.37a
+20.2,"Dixfield, Me.",0,ME,E,2.15p,6.30a
+24.7,"Rumford, Me.",1,ME,E,ar 2.24p,lv 6.20a
