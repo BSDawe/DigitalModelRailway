@@ -4300,3 +4300,7 @@ SP system fixes from Brendan's review:
   Van Buren only: the Van Buren - Fort Kent mixed pieces joined to them keep "Mixed".
 - ab_lines.py: a #train line's name= is now used as the train's name (it was dropped; the operator precedence put it only on mixed trains). real_ends._spread: a mixed piece (M number)
   does not take the name of the train it is joined to. ab_table timetables with name= in other steps pick their names up when those steps are next run.
+
+## Version 376 (6 Dec 2026)
+- B&A station panels said "B&A" / "Baltimore & Annapolis" (the abbreviation was already the Baltimore & Annapolis's): now "BAR Mile ..." and "Bangor & Aroostook station"; the badge "BAR".
+- B&A mixed trains printed in the columns of Nos. 1 and 8 (Van Buren - Fort Kent, Caribou - Limestone) are separate unnumbered mixed trains (Brendan), no longer joined to Nos. 1 / 8.

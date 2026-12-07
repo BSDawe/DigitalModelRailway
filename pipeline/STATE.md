@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 6 December 2026 (Version 375). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 6 December 2026 (Version 376). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -263,6 +263,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
 - **Train names** (Brendan, 6 Dec 2026): catch train names wherever a timetable lists them (#train name="..."), and note them in the trip note as the other timetables do; a name from an outside source is noted as such. A name belongs to the train it is printed for, not to every connection or mixed piece joined to it.
+- **Mixed trains in a passenger train's column** (Brendan, 6 Dec 2026): a mixed run printed in a numbered train's column (e.g. B&A Van Buren - Fort Kent under No. 8) is a separate mixed train without a number, not part of the numbered train.
 - **Mixed-train numbers** (Brendan, 6 Dec 2026): a numbered mixed train always shows as "M" + its number (No. M9).
 - **Times printed only in another table's column** (Brendan, 6 Dec 2026): treat them as trains unless the table says they are not (e.g. a bus); unknown numbers stay unnumbered.
 - **As printed** (Brendan, 6 Dec 2026): timetables, station placement (miles) and speeds as printed, not as measured; do not adjust printed miles to the ground. Where printed miles contradict a station point or give an impossible speed, keep the print and report it.
@@ -381,6 +382,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
 - 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
 - 374: B&A Fort Fairfield - Phair trains.
 - 373: the Bangor & Aroostook (Official Guide pages 89 - 90).
