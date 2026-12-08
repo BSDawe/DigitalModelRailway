@@ -4347,3 +4347,6 @@ SP system fixes from Brendan's review:
   only where the station name began "Union Station, Ogden", but at joining time the stop is still named "Ogden, Utah" (the display name comes later), so no join was made: the test is now
   "Ogden" in the name. The handoff was already missing in V377 (compared by assembling V377's parts); every other join of V377 is still made (checked: no join lost; the special joins,
   CN Hamilton number changes, SP 59 / 16 at Sacramento, Cuba 1 / 2 at Santa Clara, are in place).
+
+## Sources (7 Dec 2026)
+- Added to sources.html, Additional works consulted (Brendan): the USGS Historical Topographic Map Collection on ScienceBase (historical quadrangles), https://www.sciencebase.gov/catalog/item/4f5543b2e4b018de15819c9d.
