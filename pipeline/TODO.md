@@ -78,6 +78,10 @@ Last updated 7 December 2026 (Version 381).
   "frequent" (not timed); no Bethlehem / Easton. Choice to make at build: the 1946 table (closer to 1948, through to 69th St. and Easton) or the 1950 (clearer, summer).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
+  Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,
+  passenger service resumed June 1946; Salt Lake City depot at 10th West and North Temple after 1934; electric from August 4, 1919, the last electric passenger train August 16, 1951
+  (the overview says 1952), later a gas-electric unit; summer excursions into the 1950s. No 1948 schedule or season dates on the page (the 1933 - 34 seasons ran Decoration Day to Labor Day):
+  a timetable is still wanted.
 - [ ] Chicago interurbans (Brendan, 25 Nov 2026: "I'm gonna do it"): the Chicago North Shore & Milwaukee and the Chicago Aurora & Elgin. Track: Mississippi Rails
   (Chicago_Interurbans_1948.kml, private repo traces/chicago/): CNS&M 263 mi of pieces (with some Milwaukee Road), CA&E 101 mi (main line, Aurora, Batavia, Elgin, Geneva,
   Hillside and Mount Carmel spurs), and the Chicago 'L' by its pre-1947 companies. Stations are unnamed polygons on the interurbans (centroid onto the track; names from the
