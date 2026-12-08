@@ -28,8 +28,9 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'bar': ('AR', 'Bangor & Aroostook', 'BAR', '3A5FA0', 'Bangor & Aroostook Railroad', 'https://en.wikipedia.org/wiki/Bangor_and_Aroostook_Railroad', 'ME'),   # B&A blue: Claude's pick
      'sjlc': ('SJ', 'St. Johnsbury and Lake Champlain', 'SJLC', 'B8901C', 'St. Johnsbury and Lake Champlain Railroad', 'https://en.wikipedia.org/wiki/St._Johnsbury_and_Lake_Champlain_Railroad', 'VT'),   # a Boston & Maine subsidiary in 1948 (Brendan): drawn as B&M
      'bml': ('BF', 'Belfast & Moosehead Lake', 'BML', 'A0522D', 'Belfast & Moosehead Lake Railroad Company', 'https://en.wikipedia.org/wiki/Belfast_and_Moosehead_Lake_Railroad', 'ME'),   # sienna: Claude's pick
+     'aa': ('AT', 'Arcade & Attica', 'AA', '2F8F83', 'Arcade & Attica Railroad Corporation', 'https://en.wikipedia.org/wiki/Arcade_and_Attica_Railroad', 'NY'),   # teal: Claude's pick
      'mec': ('A', 'Maine Central', 'MEC', 'B8901C', 'Maine Central Railroad', 'https://en.wikipedia.org/wiki/Maine_Central_Railroad', 'ME')}   # the Gull's kind and colour (on_build)
-TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -82,6 +83,7 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
         'bml': {'Belfast, Me.': _c('bml', 0, -1)},
+        'aa': {'Attica, N.Y.': _c('aa', 1, -1), 'Curriers, N.Y.': _c('aa', 0, -1), 'Arcade, N.Y.': _c('aa', 0, 0)},   # Mississippi Rails piece ends
         'mec': {**{k: _p(*v) for k, v in {'Farmington, Me.': ('Livermore Falls ME to Farmington ME', -1), 'Livermore Falls, Me.': ('Leeds Jct to Livermore Falls ME', -1),
                 'Leeds Junction, Me.': ('Leeds Jct to Livermore Falls ME', 0), 'Mechanic Falls, Me.': ('Mechanic Falls ME to Buckfield', 0),
                 'Rumford Junction, Me.': ('Rumford Jct to Mechanic Falls ME', -1), 'Buckfield, Me.': ('Buckfield ME to Canton ME', 0), 'Canton, Me.': ('Canton ME to Chisholm ME', 0),
@@ -113,6 +115,7 @@ class _G(dict):
         return R[key[0]][2] + '_' + re.sub(r'[^A-Z0-9]+', '_', key[1].split(' (')[0].split(',')[0].upper()).strip('_') + '_' + R[key[0]][6]
 ab_lines.EXT_GID = _G()
 TZNOTE = {'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+          'aa': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).',
           'mec': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'sjlc': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
@@ -145,6 +148,7 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('bar_em', 'B&A', 'Millinocket – East Millinocket', ['to East Millinocket', 'to Millinocket'], rail='bar', csv_='t009'),
          spec('sjlc', 'StJ&LC', 'St. Johnsbury – Cambridge Junction – Swanton', ['to Swanton', 'to St. Johnsbury']),
          spec('bml', 'B&ML', 'Burnham Junction – Belfast', ['to Belfast', 'to Burnham Junction']),
+         spec('aa', 'A&A', 'Attica – Arcade', ['to Arcade', 'to Attica']),
          spec('mec', 'MEC', 'Boston – Portland – Brunswick – Augusta – Waterville – Bangor', ['to Bangor', 'to Portland and Boston'], csv_='t002'),
          spec('mec_bv', 'MEC', 'Bangor – Mattawamkeag – Vanceboro', ['to Vanceboro', 'to Bangor'], rail='mec', csv_='t002v'),
          dict(spec('mec_ca', 'MEC', 'Bangor – Ellsworth – Machias – Calais', ['to Calais', 'to Bangor'], rail='mec', csv_='t007'), via=[('Bangor, Me.', 'Bangor East (reversing point), Me.', 0.4)]),

@@ -4350,3 +4350,8 @@ SP system fixes from Brendan's review:
 
 ## Sources (7 Dec 2026)
 - Added to sources.html, Additional works consulted (Brendan): the USGS Historical Topographic Map Collection on ScienceBase (historical quadrangles), https://www.sciencebase.gov/catalog/item/4f5543b2e4b018de15819c9d.
+
+## Version 382 (8 Dec 2026)
+- The Arcade & Attica Railroad (Official Guide, May 1948, page 95, table of April 25, 1948; Brendan's image and KMZ): Attica - Arcade, Nos. 2 / 1 daily except Sunday (26.2 mi traced, 26.29 printed).
+  Arcade Junction (28.36, the PRR connection) has no times: not entered. Colour teal #2F8F83 (Claude's pick). Intermediate stations by printed mileage.
+- Rulings recorded (Brendan, 8 Dec 2026): unnumbered connecting trains are shown without a number, the connection named in the note; CN Table 116 (Longlac): no through chains of that kind, item closed.

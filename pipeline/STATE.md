@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 7 December 2026 (Version 381). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 8 December 2026 (Version 382). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -110,7 +110,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
-| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), sjlc, bml, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Maine Central) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
+| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
 | `cuba_build` | urhn, urhw, urhs, urhm, urhj, urhk, urhe, urhp, urhb, urha, urhsc, urhcr, urhcs (United Railways of Havana), gw, gwb (Guantanamo & Western), hcr, hcrj, hcrb, hcrs, hcrc (Hershey Cuban Railway), gtr (Guantanamo Railroad) | – | cuba_build.py, timetables_cuba/ (also transcribed, unbuilt tables), traces/cuba/ (OSM, private) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
@@ -261,6 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
 - **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
@@ -385,6 +386,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 382: the Arcade & Attica.
 - 381: UP - SP through trains joined again at Ogden.
 - 380: StJ&LC / MEC into St. Johnsbury over CP track; Bangor reverse move; UP Salt Lake City - Lynndyl by Tooele.
 - 379: MEC stations corrected (Yarmouth Junction, Northern Maine Junction, North Conway, the Bangor bridge); St. Johnsbury owned by the StJ&LC.
@@ -398,7 +400,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
-- 363: Cuba Railroad, Cuba Northern and Guantanamo & Western in one Consolidated livery, named by subsidiary.
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).
 - 361: Brendan's fuller Cuban OSM export in use (disused and lifecycle-tagged ways).
 - 360: Navajas - Jaguey on track; no dashed track left in Cuba.

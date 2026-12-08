@@ -1,0 +1,16 @@
+# Arcade & Attica Railroad Corporation, Official Guide, May 1948, page 95 (table of April 25, 1948; Brendan's image and KMZ, 8 Dec 2026). Eastern time as printed.
+# Signs: + daily except Sunday; f flag stop. Arcade Junction (28.36 mi, the Pennsylvania R.R. connection) is printed without times: not entered. Connections at Attica with the Erie and the New York Central.
+#train col=2 num=2 dir=down days="ex Sun" kind=passenger note="Arcade & Attica No. 2, Attica 9.00 a.m. - Arcade 10.45 a.m., daily except Sunday (Official Guide, May 1948)."
+#train col=1 num=1 dir=up days="ex Sun" kind=passenger note="Arcade & Attica No. 1, Arcade 5.45 a.m. - Attica 7.30 a.m., daily except Sunday (Official Guide, May 1948)."
+mile,station,principal,prov,tz,2,1
+0,"Attica, N.Y.",1,NY,E,lv 9.00a,ar 7.30a
+3.26,"Sierks, N.Y.",0,NY,E,f9.10a,f7.03a
+5.65,"Earls, N.Y.",0,NY,E,f9.17a,f6.57a
+7.48,"Varysburg, N.Y.",0,NY,E,9.23a,6.52a
+9.59,"Johnsonburg, N.Y.",0,NY,E,9.32a,6.43a
+11.62,"Perrys, N.Y.",0,NY,E,9.44a,f6.33a
+13.22,"North Java, N.Y.",0,NY,E,9.49a,6.28a
+16.75,"Java Center, N.Y.",0,NY,E,10.04a,6.13a
+19.13,"Curriers, N.Y.",0,NY,E,10.12a,6.05a
+24.29,"Arcade Center, N.Y.",0,NY,E,f10.30a,f5.49a
+26.29,"Arcade, N.Y.",1,NY,E,ar 10.45a,lv 5.45a
