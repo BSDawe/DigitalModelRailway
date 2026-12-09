@@ -452,7 +452,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 1. Add a "## Version N" section at the END of CHANGELOG.md (what changed, why, whose instruction, what is estimated).
 2. In this file: the "Last updated" line, a line under "Recent versions" (drop the oldest when there are more than about eight), and any new
-   standing rule under "Conventions Brendan has set". Update HANDOFF.md line 7 (version and counts) and TODO.md.
+   standing rule under "Conventions Brendan has set". Update HANDOFF.md line 8 (version and counts) and TODO.md (open items; done items go to TODO_DONE.md, "### Done in Version N" at the top of its "Done and answered").
 3. Commit, push the branch and main, watch the deploy, mirror STATE.md, HANDOFF.md and TODO.md to the claude.ai project (CHANGELOG.md is not
    mirrored: it is long and only searched).
 

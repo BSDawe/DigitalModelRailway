@@ -4355,3 +4355,6 @@ SP system fixes from Brendan's review:
 - The Arcade & Attica Railroad (Official Guide, May 1948, page 95, table of April 25, 1948; Brendan's image and KMZ): Attica - Arcade, Nos. 2 / 1 daily except Sunday (26.2 mi traced, 26.29 printed).
   Arcade Junction (28.36, the PRR connection) has no times: not entered. Colour teal #2F8F83 (Claude's pick). Intermediate stations by printed mileage.
 - Rulings recorded (Brendan, 8 Dec 2026): unnumbered connecting trains are shown without a number, the connection named in the note; CN Table 116 (Longlac): no through chains of that kind, item closed.
+
+## Housekeeping (8 Dec 2026)
+- TODO.md tidied (Brendan): done, answered and closed items moved to TODO_DONE.md (archive, not mirrored); stale items closed (build-out order, the on_build split, the GN / Burlington, Chicago interurbans, SP Sunset and Overland items, the SP held-table list), the scaling item cut to region loading, leftovers of closed items kept as short open items (Key System stop checks, ocean-liner dates, Quebec Central 1 / 6).
