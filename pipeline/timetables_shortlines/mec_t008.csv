@@ -1,6 +1,6 @@
 # Maine Central Railroad, Table 8: Mountaineer, Boston - Littleton and Bethlehem, Official Guide, May 1948, page 94 (Brendan's images, 7 Dec 2026). Boston & Maine to Intervale,
 # Maine Central Intervale - Whitefield, Boston & Maine Whitefield - Littleton. The table prints no miles: ESTIMATED here (Boston - Dover 68.0 as in on_mec_t002n; Intervale - Whitefield from Table 10;
-# the rest rough, for placing only). "Littleton and Bethlehem" is one row: entered as Littleton (Bethlehem is a branch from Bethlehem Junction; to settle with Brendan).
+# the rest rough, for placing only). "Littleton and Bethlehem" is the station's name: it is in Littleton, the name a legacy of the closed Bethlehem branch (Brendan, 8 Dec 2026).
 # e at Dover (No. 167): a sign not in the page's key; entered as a stop.
 # Signs as printed: * daily; + daily except Sunday; double dagger daily except Saturday; section sign Sunday only; f stops on signal. Other letters before a time are kept
 # as printed (b stops to take, c to leave passengers; j, p, r, v, x, y and the like restrict who may board or alight: entered as stops). Eastern Standard time as printed.
@@ -22,4 +22,4 @@ mile,station,principal,prov,tz,No166,No766,No167
 150.6,"Crawford Notch, N.H.",1,NH,E,3.13p,11.58a,5.50p
 154.7,"Fabyan-Bretton Woods, N.H.",1,NH,E,3.23p,12.08p,5.42p
 169.2,"Whitefield, N.H.",1,NH,E,3.49p,12.34p,5.16p
-180.0,"Littleton, N.H.",1,NH,E,ar 4.10p,ar 12.55p,lv 4.45p
+180.0,"Littleton and Bethlehem, N.H.",1,NH,E,ar 4.10p,ar 12.55p,lv 4.45p

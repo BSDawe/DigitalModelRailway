@@ -89,7 +89,7 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Rumford Junction, Me.': ('Rumford Jct to Mechanic Falls ME', -1), 'Buckfield, Me.': ('Buckfield ME to Canton ME', 0), 'Canton, Me.': ('Canton ME to Chisholm ME', 0),
                 'Rumford, Me.': ('Canton ME to Rumford ME', -1), 'Bath, Me.': ('Brunswick to Bath ME', -1), 'Rockland, Me.': ('Bath ME to Rockland ME', -1),
                 'Washington Junction, Me.': ('Brewer ME to Washington Jct', 0), 'Ayers Junction, Me.': ('Ayers Jct ME to Washington Jct', -1), 'Calais, Me.': ('Calais ME to Milltown', 0),
-                'Milltown, Me.': ('Calais ME to Milltown', -1), 'Intervale, N.H.': ('North Conway NH to Intervale NH', -1), 'Littleton, N.H.': ('Littleton NH to Groveton VT', 0),
+                'Milltown, Me.': ('Calais ME to Milltown', -1), 'Intervale, N.H.': ('North Conway NH to Intervale NH', -1), 'Littleton and Bethlehem, N.H.': ('Littleton NH to Groveton VT', 0),
                 'Lunenburg, Vt.': ('St. Johnsbury VT to Lunenburg VT', -1)}.items()},
         # Bangor (Brendan, 7 Dec 2026): no wye from the station towards the Penobscot bridge: the Brewer trains run out east to the end of the Bucksport line's stub and reverse
         'Bangor East (reversing point), Me.': (-68.75779, 44.80331),
@@ -158,7 +158,7 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('mec_lr', 'MEC', 'Livermore Falls – Canton – Rumford', ['to Rumford', 'to Livermore Falls'], rail='mec', csv_='t006b'),
          spec('mec_ro', 'MEC', 'Portland – Brunswick – Bath – Rockland', ['to Rockland', 'to Portland'], rail='mec', csv_='t005'),
          dict(spec('mec_md', 'MEC', 'Portland – Crawford Notch – St. Johnsbury', ['to St. Johnsbury', 'to Portland'], rail='mec', csv_='t010'), force=[('Portland (Union Station), Me.', 'North Conway, N.H.'), ('North Conway, N.H.', 'Intervale, N.H.')]),   # North Conway at Brendan's point
-         dict(spec('mec_mt', 'MEC', 'Boston – Conway – Crawford Notch – Littleton (the Mountaineer)', ['to Littleton', 'to Boston'], rail='mec', csv_='t008'), force=[('Boston (North Station), Mass.', 'Dover, N.H.'), ('Dover, N.H.', 'No. Conway, N.H.')])]
+         dict(spec('mec_mt', 'MEC', 'Boston – Conway – Crawford Notch – Littleton and Bethlehem (the Mountaineer)', ['to Littleton and Bethlehem', 'to Boston'], rail='mec', csv_='t008'), force=[('Boston (North Station), Mass.', 'Dover, N.H.'), ('Dover, N.H.', 'No. Conway, N.H.')])]
 if __name__ == '__main__':
     if os.environ.get('SL_DRY'):
         for S in SPECS: rows, trains, pieces = trace(S); report(S, rows, pieces)
