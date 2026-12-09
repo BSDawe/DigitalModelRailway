@@ -78,7 +78,7 @@ Last updated 8 December 2026 (Version 382).
   ISSUED DECEMBER 1, 1945 (form 33-A; "Liberty Bell Route", in connection with the P&W; private repo scans/lvt_1945/, eBay listing photographs): southbound trips 1 - 62 (Local / Limited;
   Daily, Daily ex Sat Sun & Holiday, Sat Sun & Holiday; Easton - Allentown street-car sections; some trips "Bus, see note"; P&W Norristown - 69th St. times with d = Sat., Sun. and holidays only,
   x daily except Saturdays, s Sundays and holidays); the northbound side is only partly in the photographs (a cover-side strip, trips 26 - 31 and 57 - 62). (2) A track KMZ,
-  Liberty_Bell_High_Speed_Line.kmz (private repo traces/lvt/; source not stated: credit to settle with Brendan): the Liberty Bell High Speed Line, Allentown - Norristown (40.7 mi), the Allentown
+  Liberty_Bell_High_Speed_Line.kmz (private repo traces/lvt/; source: Mike Szilagyi's Google My Map "Liberty Bell High Speed Line", the same map as the KML already on file, https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him): the Liberty Bell High Speed Line, Allentown - Norristown (40.7 mi), the Allentown
   street trackage (0.9 mi), the Aineyville viaduct, and 50-odd point placemarks (stations: Summit Lawn, Quakertown, Perkasie, Sellersville, Telford, Hatfield, Lansdale ...; car barns, bridges).
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
