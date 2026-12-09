@@ -67,6 +67,10 @@ Last updated 8 December 2026 (Version 382).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] SCHEDULED (Brendan, 9 Dec 2026): in the first rebuild after Thursday 10 Dec 2026, 9 p.m. Pacific: lines used only by mixed trains drawn thinner (whole lines: every trip
+  mixed, by num "M..." / "Mixed" or a name with "mixed"): track 1.8 px instead of 3.2, the white dash 0.8 instead of 1.6; colours unchanged (Brendan: don't touch the colours). Page only
+  (page_template.html: L.mixedOnly in TRACK, r.mixed on the runs, two lineWidth changes in renderBase); sample shown 9 Dec 2026. Lines with any passenger train keep full weight
+  (a per-segment version was discussed, not asked for).
 - [ ] Boat landings the same way (Brendan, 2 Dec 2026, queued): in cities with both rail stations and steamer landings, a landing named "City (Pier)" shows only the pier at close zoom ("CPR Pier B-C" for the Vancouver CP pier, Brendan 2 Dec 2026; "Union Pier", "C.N. dock", "CPR Steamship Terminal", "Black Ball Terminal"), the city when zoomed out. station_names.py leaves landings alone now (water gids skipped): list the landings affected at the fix and check with Brendan.
 - [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] Region loading (scaling step 2, from the 26 Nov 2026 plan; step 1, the on_build part split, done V230): the page loads a region's lines when it is viewed, so start-up depends on the view, not the continent; with it, the list and station boards scoped to the view.
