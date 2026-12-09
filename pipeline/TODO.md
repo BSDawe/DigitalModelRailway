@@ -75,7 +75,7 @@ Last updated 8 December 2026 (Version 382).
   Norristown (P&W Lines) - Lansdale - Allentown (8th & Hamilton) only, weekdays (Mon. - Fri. and Saturday marks) and Sundays & holidays; P&W connections to 69th St.
   "frequent" (not timed); no Bethlehem / Easton. Choice to make at build: the 1946 table (closer to 1948, through to 69th St. and Easton) or the 1950 (clearer, summer).
   Also received 8 Dec 2026 (Brendan: "don't build yet, saving this for later"): (1) a third timetable, LVT Philadelphia Division, Easton - Bethlehem - Allentown - Norristown - 69th St.,
-  ISSUED DECEMBER 1, 1945 (form 33-A; "Liberty Bell Route", in connection with the P&W; private repo scans/lvt_1945/, eBay listing photographs): southbound trips 1 - 62 (Local / Limited;
+  ISSUED DECEMBER 1, 1945 (form 33-A; "Liberty Bell Route", in connection with the P&W; private repo scans/lvt_1945/; photographs from an eBay listing, https://www.ebay.com/itm/274826439956): southbound trips 1 - 62 (Local / Limited;
   Daily, Daily ex Sat Sun & Holiday, Sat Sun & Holiday; Easton - Allentown street-car sections; some trips "Bus, see note"; P&W Norristown - 69th St. times with d = Sat., Sun. and holidays only,
   x daily except Saturdays, s Sundays and holidays); the northbound side is only partly in the photographs (a cover-side strip, trips 26 - 31 and 57 - 62). (2) A track KMZ,
   Liberty_Bell_High_Speed_Line.kmz (private repo traces/lvt/; source: Mike Szilagyi's Google My Map "Liberty Bell High Speed Line", the same map as the KML already on file, https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him): the Liberty Bell High Speed Line, Allentown - Norristown (40.7 mi), the Allentown
