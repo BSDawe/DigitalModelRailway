@@ -74,6 +74,11 @@ Last updated 8 December 2026 (Version 382).
   Sat side trip to Ste. Anne de Beaupre (by land, not drawn), lv. Quebec 5.00 p.m.; Sun ar. Montreal 5.00 a.m. The target week fits it exactly (Mon 5 - Sun 11 July). To settle at build:
   the clock (CSL printed Daylight Saving in summer? check against the cssg entry); the Chicoutimi times (only "afternoon" / "according to tide": estimate); the Quebec arrival Monday (not printed:
   only "Ar. Quebec; Lv. Quebec 9.00 pm"); the ports already on the map (Montreal, Quebec, Murray Bay, Tadoussac, Chicoutimi? / Bagotville in cssg).
+  With it (Brendan, 10 Dec 2026): name the Bateaux Blancs on the daily Saguenay service (cssg, lo_build.py, now unnamed "Bateaux Blancs"). The Richelieu ran the weekly cruise
+  (sources: Maritime History of the Great Lakes, Telescope "The Richelieu Cruise": the Tadoussac and St. Lawrence ran the Quebec / Saguenay connections, the Richelieu an independent
+  week-long cruise; Scanner "Ship of the Month No. 51": the four were St. Lawrence, Tadoussac, Quebec (burned at Tadoussac 14 Aug 1950) and the older Richelieu). The daily service is a
+  three-day cycle (down Montreal 6.45 p.m. day 0 - Bagotville 9.15 p.m. day 1; up Bagotville 6.00 a.m. day 2 - Montreal 7.00 a.m. day 3; out again 6.45 p.m.), so exactly three ships:
+  St. Lawrence, Tadoussac and Quebec in a fixed rotation (which ship on which day is not known: Claude's assignment, say so in the notes), as dated trips (one per day, d0 codes).
 - [ ] Catalina steamer fixes (Brendan, 10 Dec 2026: "don't build yet"; us_boats_build.py, now one estimated round trip 10.00 a.m. / 4.00 p.m.): the Catalina Island Steamship Line
   time table and fares, July 3 - September 12, 1948 (private repo scans/us_boats/catalina_1948_timetable.png; from an eBay listing, https://www.ebay.com/itm/287738769598).
   All times DAYLIGHT SAVING (shift an hour earlier to standard). Daily: Wilmington (Catalina Terminal, foot of Avalon Blvd.) leave 9.30 and 10.00 a.m., arrive Avalon (Crescent Ave.)
