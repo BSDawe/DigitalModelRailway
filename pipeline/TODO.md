@@ -67,6 +67,14 @@ Last updated 8 December 2026 (Version 382).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Catalina steamer fixes (Brendan, 10 Dec 2026: "don't build yet"; us_boats_build.py, now one estimated round trip 10.00 a.m. / 4.00 p.m.): the Catalina Island Steamship Line
+  time table and fares, July 3 - September 12, 1948 (private repo scans/us_boats/catalina_1948_timetable.png; from an eBay listing, https://www.ebay.com/itm/287738769598).
+  All times DAYLIGHT SAVING (shift an hour earlier to standard). Daily: Wilmington (Catalina Terminal, foot of Avalon Blvd.) leave 9.30 and 10.00 a.m., arrive Avalon (Crescent Ave.)
+  11.40 a.m. and 12.15 p.m.; leave Avalon 4.30 and 5.00 p.m., arrive Wilmington 6.40 and 7.25 p.m.: two sailings each way (pair them 9.30 / 11.40 and 10.00 / 12.15; 4.30 / 6.40 and 5.00 / 7.25).
+  Additional sailings Monday July 5 and Sundays July 11 ... (in the target week: Monday July 5 and Sunday July 11): leave Wilmington 6.45 p.m., arrive Avalon 8.45 p.m.;
+  leave Avalon 9.15 p.m., arrive Wilmington 11.25 p.m. Boat trains: P.E. from Los Angeles (6th & Main) 8.20 / 8.50 a.m., back 8.00 / 8.45 p.m. (and 12.45 a.m. after the extra
+  sailing); from Long Beach (Pacific & Ocean) 8.50 / 9.05 a.m., back 7.15 / 7.55 p.m. (11.55 p.m.): check against the PE Catalina boat train (pe build). Two Harbors (the Isthmus,
+  14 miles from Avalon): stage and boat trips from Avalon, no times (not drawn). Source to credit in sources.html.
 - [ ] SCHEDULED (Brendan, 9 Dec 2026): in the first rebuild after Thursday 10 Dec 2026, 9 p.m. Pacific: lines used only by mixed trains drawn thinner (whole lines: every trip
   mixed, by num "M..." / "Mixed" or a name with "mixed"): track 1.8 px instead of 3.2, the white dash 0.8 instead of 1.6; colours unchanged (Brendan: don't touch the colours). Page only
   (page_template.html: L.mixedOnly in TRACK, r.mixed on the runs, two lineWidth changes in renderBase); sample shown 9 Dec 2026. Lines with any passenger train keep full weight
