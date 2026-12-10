@@ -79,6 +79,8 @@ Last updated 8 December 2026 (Version 382).
   week-long cruise; Scanner "Ship of the Month No. 51": the four were St. Lawrence, Tadoussac, Quebec (burned at Tadoussac 14 Aug 1950) and the older Richelieu). The daily service is a
   three-day cycle (down Montreal 6.45 p.m. day 0 - Bagotville 9.15 p.m. day 1; up Bagotville 6.00 a.m. day 2 - Montreal 7.00 a.m. day 3; out again 6.45 p.m.), so exactly three ships:
   St. Lawrence, Tadoussac and Quebec in a fixed rotation (which ship on which day is not known: Claude's assignment, say so in the notes), as dated trips (one per day, d0 codes).
+  Same approach as the CP Princesses (boats_build.py SHIP dict and its _jx / _kc caveat notes: a fixed pool, ships put in slots somewhat arbitrarily, the note saying the pair could
+  be the other way round). One difference: the CP slots repeat every day, so each slot is one ship; the Saguenay round is three days, so the ship changes with the date.
 - [ ] Catalina steamer fixes (Brendan, 10 Dec 2026: "don't build yet"; us_boats_build.py, now one estimated round trip 10.00 a.m. / 4.00 p.m.): the Catalina Island Steamship Line
   time table and fares, July 3 - September 12, 1948 (private repo scans/us_boats/catalina_1948_timetable.png; from an eBay listing, https://www.ebay.com/itm/287738769598).
   All times DAYLIGHT SAVING (shift an hour earlier to standard). Daily: Wilmington (Catalina Terminal, foot of Avalon Blvd.) leave 9.30 and 10.00 a.m., arrive Avalon (Crescent Ave.)
