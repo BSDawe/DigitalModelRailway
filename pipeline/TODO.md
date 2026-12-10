@@ -67,6 +67,13 @@ Last updated 8 December 2026 (Version 382).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] S.S. Richelieu cruise, Canada Steamship Lines (Brendan, 10 Dec 2026; a 1948 fold-out, private repo scans/csl_1948/richelieu_cruise_1948_program.png; from an eBay listing,
+  https://www.ebay.com/itm/960210247659). NOT BUILT (queued like the Catalina fixes). A weekly six-day cruise, its own ship (not one of the Bateaux Blancs, cssg): Day-by-Day Program:
+  Mon lv. Montreal 9.30 a.m.; ar. / lv. Quebec 9.00 p.m.; Tue cruise the lower St. Lawrence (morning), enter the Saguenay 1.00 p.m., ar. Chicoutimi afternoon (according to tide);
+  Wed lv. Chicoutimi (according to tide), circuit of Ha Ha Bay, ar. Tadoussac 6.00 p.m.; Thu lv. Tadoussac 1.00 p.m., ar. Murray Bay 6.00 p.m.; Fri lv. Murray Bay 11.45 a.m., ar. Quebec 5.00 p.m.;
+  Sat side trip to Ste. Anne de Beaupre (by land, not drawn), lv. Quebec 5.00 p.m.; Sun ar. Montreal 5.00 a.m. The target week fits it exactly (Mon 5 - Sun 11 July). To settle at build:
+  the clock (CSL printed Daylight Saving in summer? check against the cssg entry); the Chicoutimi times (only "afternoon" / "according to tide": estimate); the Quebec arrival Monday (not printed:
+  only "Ar. Quebec; Lv. Quebec 9.00 pm"); the ports already on the map (Montreal, Quebec, Murray Bay, Tadoussac, Chicoutimi? / Bagotville in cssg).
 - [ ] Catalina steamer fixes (Brendan, 10 Dec 2026: "don't build yet"; us_boats_build.py, now one estimated round trip 10.00 a.m. / 4.00 p.m.): the Catalina Island Steamship Line
   time table and fares, July 3 - September 12, 1948 (private repo scans/us_boats/catalina_1948_timetable.png; from an eBay listing, https://www.ebay.com/itm/287738769598).
   All times DAYLIGHT SAVING (shift an hour earlier to standard). Daily: Wilmington (Catalina Terminal, foot of Avalon Blvd.) leave 9.30 and 10.00 a.m., arrive Avalon (Crescent Ave.)
