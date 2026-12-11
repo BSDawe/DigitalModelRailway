@@ -1,0 +1,41 @@
+# New York Central (Big Four) Table 14, "Detroit and Toledo to Indianapolis and St. Louis" (read down as printed), Official Guide, April 25, 1948, page 196 (Brendan's scan, private repo
+# scans/og1948_mc/t14_p196_up.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Companion: on_nycfull_t014.csv.
+# Eastern time Detroit - Ansonia ("Ansonia (E.T.)", then "(Central time.)"): Union City - St. Louis Central (tz column).
+# Miles: NOT printed in this half. The mile column is taken from the down half of the same table (on_nycfull_t014.csv, cumulative from St. Louis), counted back from Detroit: an
+# entry only so the file reads in order.
+# Columns: "303-407" (A M at the head: Detroit 11.00 a.m., St. Louis 10.45 p.m.; P M at the foot); "307-41" (P M at the head: Detroit 10.30 p.m., St. Louis 11.30 a.m.; A M at the foot).
+# Where the numbers change is not printed (Indianapolis, by Tables 13 / 15).
+# Page 196 sign key (printed beside Table 13; the page's general key): * Daily. † Daily, except Sunday. ‡ daily, except Saturday. § Sunday only. a Stops on signal to discharge passengers from Mattoon and beyond. d Stops on signal to discharge revenue passengers from Bellefontaine and beyond and receive revenue passengers for Toledo and beyond. e Stops on signal to discharge revenue passengers from Cleveland or Cincinnati and beyond and to receive revenue passengers for St. Louis. f Stops on signal to receive or discharge passengers. g Stops on signal to discharge passengers from Buffalo and beyond. i Stops on signal to receive or discharge revenue passengers. k Saturday only. o Stops on signal Sunday only to receive or discharge revenue passengers. q Stops to receive revenue passengers for Cincinnati or Indianapolis and beyond. t Stops on signal to discharge revenue passengers from St. Louis and beyond and to receive revenue passengers for Indianapolis and beyond. u Stops on signal to receive revenue passengers for St. Louis. v Stops on signal Sunday only to receive revenue passengers. x Stops to discharge revenue passengers from Indianapolis and beyond or to receive revenue passengers for St. Louis. y Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. z Stops only to discharge passengers. ◆ This train does not carry baggage.
+# Table 14's own notes (printed beside its up half): ● Stops on signal to discharge revenue passengers from points east of Indianapolis. ♮ (hooked sign) Stops on signal to discharge passengers from Dayton and beyond and from De Graff and beyond and to receive passengers for Fostoria and beyond; on Sunday to receive or discharge revenue passengers. # Stops on signal to receive revenue passengers for Muncie or beyond. + Coupon stations. Car sign: Rail-Auto Service available at this point.
+# UNSURE: 307-41 Fostoria and Kenton sign read as # (Muncie or beyond); Winchester z3.50; 303-407 Forest g2.15, Pana x8.54. 307-41 Sidney 3.51 a.m. E.T., Union City 3.35 a.m. C.T. (the hour's change).
+#train col=No303 num=303 dir=down days=daily kind=passenger links="same 407 at Indianapolis?" note="Heading 303-407: No. 303 Detroit 11.00 a.m., No. 407 to St. Louis 10.45 p.m. (where the number changes is not printed)."
+#train col=No307 num=307 dir=down days=daily kind=passenger links="same 41 at Indianapolis?" note="Heading 307-41: No. 307 Detroit 10.30 p.m., No. 41 to St. Louis 11.30 a.m. (where the number changes is not printed)."
+mile,station,principal,prov,tz,No303,No307
+0,Detroit,1,MI,E,lv 11.00a[*],lv 10.30p[*]
+10.3,Wyandotte,0,MI,E,11.21a,10.51p
+34.0,Monroe (Kentucky Avenue),0,MI,E,11.49a,11.30p
+57.6,Toledo,1,OH,E,ar 12.25p / lv 12.33p,ar 12.15a / lv 12.35a
+93.1,Fostoria,0,OH,E,1.23p,1.35a[#]
+104.8,Berwick,0,OH,E,-,-
+111.8,Carey,0,OH,E,1.58p,-
+124.2,Forest,0,OH,E,2.15p[g],-
+136.2,Kenton,0,OH,E,2.30p,2.43a[#]
+148.5,Belle Centre,0,OH,E,-,-
+160.3,Bellefontaine,1,OH,E,ar 3.00p / lv 3.10p,ar 3.15a / lv 3.25a
+169.9,De Graff,0,OH,E,-,-
+172.9,Quincy,0,OH,E,-,-
+183.3,Sidney,1,OH,E,3.36p,3.51a
+193.0,Houston,0,OH,E,-,-
+201.0,Versailles,0,OH,E,-,-
+209.3,Ansonia,0,OH,E,-,-
+218.3,Union City,1,IN,C,3.13p,3.35a
+227.4,Winchester,0,IN,C,3.27p,3.50a[z]
+249.1,Muncie,1,IN,C,3.55p,4.25a
+266.9,Anderson,1,IN,C,4.23p,4.55a
+303.4,Indianapolis,1,IN,C,ar 5.15p / lv 5.30p,ar 6.20a / lv 6.45a
+342.4,Greencastle,0,IN,C,6.10p,-
+375.0,Terre Haute,1,IN,C,6.50p,8.00a
+394.1,Paris,0,IL,C,7.15p,-
+431.6,Mattoon,0,IL,C,8.15p,9.05a
+470.4,Pana,1,IL,C,8.54p[x],-
+555.6,St. Louis (Union Station),1,MO,C,ar 10.45p,ar 11.30a

@@ -1,0 +1,47 @@
+# New York Central (Big Four) Table 14, "St. Louis and Indianapolis to Toledo and Detroit" (read down), Official Guide, April 25, 1948, page 196 (Brendan's scan, private repo
+# scans/og1948_mc/t14_p196_down.png). FULL transcription, every column and row, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026) per TIMETABLE_READING.md. Companion: on_nycfull_t014r.csv (read up).
+# Central time St. Louis - Union City (C.T.); "(Eastern time.)" printed under Union City: Ansonia - Detroit Eastern (tz column).
+# Miles: printed from St. Louis to Indianapolis (252.2), then RESTART at 0 at Indianapolis lve. (Indianapolis - Detroit 303.4 as printed in mile_printed's note). The mile column here is
+# cumulative from St. Louis (252.2 + the printed figure: arithmetic only, so the file reads in order); the printed figure is in the station's row note below.
+# Columns: 304 (from Indianapolis); "38-304" (No. 38 St. Louis - Indianapolis, then No. 304's times from Bellefontaine: the two columns are identical from Bellefontaine lve. on);
+# "434-430-312", one heading over TWO sub-columns: St. Louis - Indianapolis printed once across both (No. 434), then 430a († Daily except Sunday, Indianapolis 6.15) and 430b (§ Sunday only,
+# Indianapolis 7.15), identical again from Bellefontaine lve. (No. 312); "446-312" (No. 446 to Bellefontaine, waits 8.40 - 11.50, then No. 312).
+# A M / P M: heads P M (38, 434, 446); "P M" printed in 304's column on the Indianapolis arr. line (304 leaves 9.50 p.m.); foot A M (304, 38), P M (434-430-312, 446-312).
+# Page 196 sign key (printed beside Table 13; the page's general key): * Daily. † Daily, except Sunday. ‡ daily, except Saturday. § Sunday only. a Stops on signal to discharge passengers from Mattoon and beyond. d Stops on signal to discharge revenue passengers from Bellefontaine and beyond and receive revenue passengers for Toledo and beyond. e Stops on signal to discharge revenue passengers from Cleveland or Cincinnati and beyond and to receive revenue passengers for St. Louis. f Stops on signal to receive or discharge passengers. g Stops on signal to discharge passengers from Buffalo and beyond. i Stops on signal to receive or discharge revenue passengers. k Saturday only. o Stops on signal Sunday only to receive or discharge revenue passengers. q Stops to receive revenue passengers for Cincinnati or Indianapolis and beyond. t Stops on signal to discharge revenue passengers from St. Louis and beyond and to receive revenue passengers for Indianapolis and beyond. u Stops on signal to receive revenue passengers for St. Louis. v Stops on signal Sunday only to receive revenue passengers. x Stops to discharge revenue passengers from Indianapolis and beyond or to receive revenue passengers for St. Louis. y Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. z Stops only to discharge passengers. ◆ This train does not carry baggage.
+# Table 14's own notes (printed beside its up half): ● Stops on signal to discharge revenue passengers from points east of Indianapolis. ♮ (hooked sign) Stops on signal to discharge passengers from Dayton and beyond and from De Graff and beyond and to receive passengers for Fostoria and beyond; on Sunday to receive or discharge revenue passengers. # Stops on signal to receive revenue passengers for Muncie or beyond. + Coupon stations. Car sign: Rail-Auto Service available at this point.
+# UNSURE: Belle Centre 12.05 (430a, 430b, 446): the sign is the hooked ♮ of Table 14's notes (drawn ‡-like). Indianapolis arr. 4.15 (446): a ● printed AFTER the time. 434 Indianapolis arr. *4.00 (the * is printed).
+# Monroe here is "Monroe (East Chester Street)"; the up table prints "Monroe (Kentucky Avenue)": two stations, kept as printed.
+#train col=No304 num=304 dir=down days=daily kind=passenger note="Indianapolis 9.50 p.m. - Detroit 7.30 a.m."
+#train col=No38 num=38 dir=down days=daily kind=passenger links="same 304 at Bellefontaine?" note="Heading 38-304: No. 38 St. Louis - Indianapolis (- Muncie), then No. 304's times from Bellefontaine lve. (the 304 column)."
+#train col=No434a num=434 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 430 at Indianapolis; same 312 at Bellefontaine?" note="Heading 434-430-312, the † (except Sunday) sub-column: No. 434 St. Louis - Indianapolis (printed once over both sub-columns), No. 430 Indianapolis †6.15 a.m., No. 312 from Bellefontaine."
+#train col=No434b num=434 dir=down days="Sun" kind=passenger links="same 430 at Indianapolis; same 312 at Bellefontaine?" note="Heading 434-430-312, the § (Sunday only) sub-column: Indianapolis §7.15 a.m.; St. Louis - Indianapolis printed once over both sub-columns (No. 434 runs daily: *)."
+#train col=No446 num=446 dir=down days=daily kind=passenger links="same 312 at Bellefontaine?" note="Heading 446-312: No. 446 St. Louis 11.32 p.m. - Bellefontaine 8.40 a.m., No. 312 from 11.50 a.m."
+mile,station,principal,prov,tz,No304,No38,No434a,No434b,No446
+0,St. Louis (Union Station),1,MO,C,,lv 6.00p[*],lv 9.00p[*],lv 9.00p[*],lv 11.32p[*]
+85.2,Pana,1,IL,C,,f7.30p,10.57p,10.57p,-
+124.0,Mattoon,0,IL,C,,8.17p,12.10a,12.10a,1.55a
+161.5,Paris,0,IL,C,,8.50p,1.30a,1.30a,-
+180.6,Terre Haute,1,IN,C,,9.17p,2.05a,2.05a,2.55a
+213.2,Greencastle,0,IN,C,,-,2.50a,2.50a,-
+252.2,Indianapolis,1,IN,C,lv 9.50p[*],ar 10.40p / lv 10.40p[*],ar 4.00a[*] / lv 6.15a[†],ar 4.00a[*] / lv 7.15a[§],ar 4.15a[●] / lv 4.35a
+288.7,Anderson,1,IN,C,10.40p,11.35p,7.15a,8.02a,5.25a
+306.5,Muncie,1,IN,C,11.12p,11.59p,7.47a,8.30a,5.55a
+328.2,Winchester,0,IN,C,11.36p,-,8.25a,8.55a,-
+337.3,Union City,1,IN,C,11.51p,-,8.40a,9.10a,6.28a
+346.3,Ansonia,0,OH,E,-,-,9.55a,-,-
+354.6,Versailles,0,OH,E,-,-,10.07a,10.30a,-
+362.6,Houston,0,OH,E,-,-,10.19a,-,-
+372.3,Sidney,1,OH,E,1.35a,-,10.38a,10.50a,8.10a
+382.7,Quincy,0,OH,E,-,-,10.54a,-,-
+385.7,De Graff,0,OH,E,-,-,11.01a,-,-
+395.3,Bellefontaine,1,OH,E,ar 2.10a / lv 2.45a,ar 2.20a / lv 2.45a,ar 11.20a / lv 11.50a,ar 11.20a / lv 11.50a,ar 8.40a / lv 11.50a
+407.1,Belle Centre,0,OH,E,-,-,12.05p[♮],12.05p[♮],12.05p[♮]
+419.4,Kenton,0,OH,E,3.16a[i],3.16a[i],12.17p,12.17p,12.17p
+431.4,Forest,0,OH,E,-,-,12.29p[d],12.29p[d],12.29p[d]
+443.8,Carey,0,OH,E,-,-,12.48p,12.48p,12.48p
+450.8,Berwick,0,OH,E,-,-,-,-,-
+462.5,Fostoria,0,OH,E,4.20a[d],4.20a[d],1.18p,1.18p,1.18p
+498.0,Toledo,1,OH,E,ar 5.25a / lv 6.00a,ar 5.25a / lv 6.00a,ar 2.20p / lv 2.30p,ar 2.20p / lv 2.30p,ar 2.20p / lv 2.30p
+521.6,Monroe (East Chester Street),0,MI,E,6.40a,6.40a,3.12p,3.12p,3.12p
+545.3,Wyandotte,0,MI,E,7.09a,7.09a,3.43p,3.43p,3.43p
+555.6,Detroit,1,MI,E,ar 7.30a,ar 7.30a,ar 4.05p[†],ar 4.05p[§],ar 4.05p
