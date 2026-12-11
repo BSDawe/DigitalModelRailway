@@ -1,0 +1,152 @@
+# New York Central Table 5, "Chicago (La Salle St. Station), Elkhart, Toledo and Cleveland to Buffalo" (Official Guide, April 25, 1948, page 184; Brendan's scans, private repo
+# scans/og1948_mc/t05_p184_a.png (top: Chicago - Sandusky) and t05_p184_b.png (bottom: Holland/Toledo - Buffalo, footnotes, sign key, "Additional Trains")). Lake Shore & Michigan
+# Southern line, eastbound. FULL transcription, every train column, every printed row, as printed. Its trains continue Buffalo - New York in Table 7 (on_nycfull_t007.csv). NOT BUILT.
+# Transcribed by Claude per TIMETABLE_READING.md. The two scans overlap Holland - Sandusky: read in both, they agree; each row entered once.
+# Miles: TABLE 5 PRINTS NO MILES COLUMN. The mile column is left EMPTY (nothing invented); ab_table.py needs numeric miles, so it cannot check this file as it stands.
+# Time zones: "(LaSalle St. Sta.) (C.T.)" on the Chicago line and "(Eastern time.)" printed on its own line under Butler. Times are as printed: tz=C (Central time) for the rows Chicago
+# (La Salle St. Sta.) to Butler inclusive; tz=E (Eastern time) for Edgerton to Buffalo. The "(Eastern time.)" line (dots in every column) is not given a row.
+# prov is not printed (filled from geography: IL, IN, OH, PA, NY), as in t007. principal = bold-face station names as printed.
+# Rows: Elkhart (arr. / lve.), Toledo (arr. / lve.) and Cleveland ("Cleveland arr." / "Cleveland (Un. Term.) lve.") are printed as two lines each: one row each, ar / lv. Where one of
+# the two lines prints "- -" and the other a time, the cell reads "ar - / lv <time>". "Buffalo (N.Y.C.T.?)" + "(Cent. Term.) ARR." are one row, Buffalo (Cent. Term.).
+# Columns, left to right as printed: 52, 32 (244 below), 608 (12 below), 46, 6, 76, 232 (284 below), 58, 16, 212, 66, 28, 68, 98, 2, 26, 24, 64, 10, 22, 218, 280 (272 below), 626, 90, 290,
+# 50; then two trains from the "Additional Trains" footnote (Missourian, 38). Where a column carries a second train below a double rule, the second train gets its own #train line
+# (number as printed part-way down the column; the place is in its note).
+# Cells: "- -" (train runs through, no stop) = "-"; dots (train not running on that part of the table) = empty; cells covered by a train name or note printed vertically in the column
+# = "-" where the column is otherwise dashes, empty where it is otherwise dots or blank. A M / P M markers and second-train numbers printed in a cell are not values (left empty).
+# Light face a.m., bold p.m., A M / P M at the head and foot of each column. Old-style figures: 1 looks like I, 2 is small.
+# Signs, as printed below the table: * Daily; † daily, except Sunday; ‡ daily, except Monday; § Sunday only; a stops on signal to receive passengers for points beyond Albany; c does not
+# stop Sunday; f stops on signal to discharge or receive passengers; h stops regularly, but only to receive passengers; i stops only to discharge passengers; n stops on signal to
+# receive passengers for Toledo and beyond; s stops Sunday only; y stops to discharge passengers from Chicago and Englewood and to receive passengers for beyond Albany; z stops on signal
+# to discharge passengers from beyond St. Louis; GG stops on signal at 12.20 a.m. to receive passengers for Columbus, also for points beyond Buffalo; MM stops daily, except Sunday and
+# holidays; T stops on signal to receive passengers for points beyond Buffalo; UU stops on signal to discharge passengers from beyond Youngstown; W stops on signal to discharge
+# passengers from Chicago; Y stops on signal to receive passengers for Albany and beyond. ■ Through cars for Pittsburgh arrive at Erie R.R. station at 5.35 p.m. ♮ Arrives at Erie R.R.
+# station. + Coupon stations. (auto) Rail-Auto Service available at this point (printed at Chicago, Cleveland, Erie, Buffalo).
+# Additional Trains (footnote, printed under the table): "Additional Trains—Leaves Toledo *1.00 a.m., arrives Cleveland ♮2.55 a.m. The Missourian. No. 38—Leaves Cleveland *5.00 a.m.,
+# Erie 6.38 a.m., Dunkirk 7.18 a.m., arrives Buffalo 8.05 a.m." Entered as two trains (NoMissourian, No38) with only the times printed; all other cells empty.
+# Notes printed in the table: "Runs via Old Road. See table No. 39." (52, Goshen - Holland); "Runs via Norwalk. See Table 40." (626, Millbury Junction - Amherst); "Will not run May 31,
+# July 5, September 6, November 25, December 25 or January 1." (in the 626 column, Indiana Harbor - Butler, above 626's start at Toledo); "Leaves Detroit *5.30 p.m." (76).
+# Through-car / car-service list not supplied with these scans: the links below are provisional, read from train numbers only (same number in Table 7).
+# UNSURE: (1) No. 280 Sandusky "2.30a?": the hour figure looks like an italic "a" as much as an old-style 2 (read in both scans; Toledo lv 1.10, Elyria 3.35 make 2.30 fit);
+# (2) No. 46 Ligonier "11.51a[h]?": blurred, read as h + 11 + 51 (light face; Goshen 11.35, Kendallville 12.08 bold); (3) No. 232 Wawaka "3.07p[i]": the sign is an italic i (could be s);
+# (4) No. 66 Toledo arr. line: nothing visible (no "- -", no time) in either scan; lve. h6.15; written "lv 6.15p[h]"; No. 66 Elkhart arr. prints a single faint dash (written "ar -");
+# (5) Chicago line "(C.T.)" could read "(O.T.)"; (6) the St. Louis sign in the key and at No. 212 Buffalo (z12.35) is an italic z here (Table 7 has the same footnote with a sign read ♮);
+# the "Arrives at Erie R.R. station" sign, also before the Missourian's Cleveland 2.55, is a natural-like sign, written ♮; (7) No. 280 / No. 626: the "Will not run May 31, July 5 ..."
+# note is printed in the 626 column (above Toledo, where 626 starts †1.45 a.m.), not in 280's; given to 626, but check; (8) the footnote's "The Missourian." stands between the
+# Toledo - Cleveland sentence and "No. 38—": which train carries the name is not certain (Table 7's No. 38 is The Missourian); (9) No. 290 Sandusky 5.31 (old-style 1 looks like x);
+# (10) looks odd but printed so: No. 232 Toledo ar 6.55 p.m. / lv 7.55 p.m. (60 min); No. 280 Toledo ar 12.35 / lv 1.10 a.m.; No. 626 Toledo †1.45 a.m. - Elyria 5.34 a.m. via Norwalk;
+# 76 starts at Toledo (*6.40 p.m.) and ends at Cleveland arr. 8.25 p.m. (P M on the lve. line, dots below); No. 58 Buffalo cell covered by the column's name (no time printed);
+# Nos. 66, 28, 68, 2, 26 print "- -" at Buffalo (no time), as Table 7 prints them "*" with no time; No. 26 prints "- -" at Elkhart and Toledo (no stop between Englewood and Buffalo);
+# No. 6 Bryan a3.25 p.m. (clear): Elkhart lv 1.15 p.m. Central to Bryan 3.25 p.m. Eastern is 70 minutes, fast but printed so; No. 22 prints only South Bend, Elkhart, Toledo and Buffalo; No. 12 and No. 212 (the two Southwestern Limited sections) both start at Cleveland. No miles, so no speed check.
+#train col=No52 num=52 dir=down days=daily kind=passenger note="Chicago - Buffalo. 'Runs via Old Road. See table No. 39.' printed in the column Goshen - Holland (dots): no times between Elkhart and Toledo."
+#train col=No32 num=32 dir=down days=daily kind=passenger note="Elkhart - Toledo (Elkhart arr. line prints A M; lve. *4.35 a.m.); ends at Toledo (A M on the Toledo lve. line, then a double rule). No. 244 uses the same column from Cleveland."
+#train col=No244 num=244 dir=down days=daily kind=passenger note="Cleveland - Buffalo, in the 32 column (number printed at Linndale, P M on the Cleveland arr. line)."
+#train col=No608 num=608 dir=down days=daily kind=passenger note="Chicago - Elkhart; ends at Elkhart (A M on the Elkhart lve. line, then a double rule). No. 12 uses the same column from Cleveland."
+#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited" note="'New York-Boston Section.' printed in the column. Cleveland - Buffalo, in the 608 column (number printed at Linndale, P M on the Cleveland arr. line)." links="same 12 at Buffalo (Table 7); has section 212?"
+#train col=No46 num=46 dir=down days=daily kind=passenger name="Interstate Express" note="Cleveland arr. 5.20 p.m. carries the box sign: 'Through cars for Pittsburgh arrive at Erie R.R. station at 5.35 p.m.'" links="same 46 at Buffalo (Table 7)"
+#train col=No6 num=6 dir=down days=daily kind=passenger name="Fifth Avenue Special" links="same 6 at Buffalo (Table 7)"
+#train col=No76 num=76 dir=down days=daily kind=passenger name="The Mercury" note="'The Mercury. All seats in Coaches and Parlor Cars reserved and assigned in advance. Leaves Detroit *5.30 p.m.' printed in the column above Toledo. Toledo (P M on the arr. line, lve. *6.40 p.m.) - Cleveland arr. 8.25 p.m. (P M on the lve. line, dots below)."
+#train col=No232 num=232 dir=down days=daily kind=passenger note="Chicago - Cleveland; ends at Cleveland (P M on the Cleveland lve. line, then a double rule). No. 284 uses the same column from Ashtabula."
+#train col=No284 num=284 dir=down days=daily kind=passenger note="Ashtabula - Buffalo, in the 232 column (number printed at Madison, P M at Geneva)."
+#train col=No58 num=58 dir=down days=daily kind=passenger name="Cleveland Limited" note="Does not carry baggage. Pullman Cars only. Cleveland - Buffalo; the Buffalo cell is covered by the printed name (no time)." links="same 58 at Buffalo (Table 7)"
+#train col=No16 num=16 dir=down days=daily kind=passenger name="Ohio State Limited" note="Cleveland - Buffalo." links="same 16 at Buffalo (Table 7)"
+#train col=No212 num=212 dir=down days=daily kind=passenger name="Southwestern Limited" note="'Texas-Oklahoma Section.' printed in the column; 'Does not carry baggage.' printed in the column above Cleveland. Cleveland - Buffalo." links="same 212 at Buffalo (Table 7); section of 12?"
+#train col=No66 num=66 dir=down days=daily kind=passenger name="Advance Commodore Vanderbilt" note="Pullman Cars only. Toledo arr. line blank as printed." links="same 66 at Buffalo (Table 7)"
+#train col=No28 num=28 dir=down days=daily kind=passenger name="New England States" note="Pullman Cars only." links="same 28 at Buffalo (Table 7)"
+#train col=No68 num=68 dir=down days=daily kind=passenger name="The Commodore Vanderbilt" note="Pullman Cars only." links="same 68 at Buffalo (Table 7)"
+#train col=No98 num=98 dir=down days=daily kind=passenger name="The Paul Revere" links="same 98 at Buffalo (Table 7)"
+#train col=No2 num=2 dir=down days=daily kind=passenger name="The Pacemaker" note="All-Coach Train. All seats reserved and assigned in advance. No extra charge." links="same 2 at Buffalo (Table 7)"
+#train col=No26 num=26 dir=down days=daily kind=passenger name="Twentieth Century Limited" note="Pullman Cars only. Special Service Charge." links="same 26 at Buffalo (Table 7)"
+#train col=No24 num=24 dir=down days=daily kind=passenger name="The Knickerbocker" note="Cleveland - Buffalo (P M on the Cleveland arr. line)." links="same 24 at Buffalo (Table 7)"
+#train col=No64 num=64 dir=down days=daily kind=passenger name="The Water Level" links="same 64 at Buffalo (Table 7)"
+#train col=No10 num=10 dir=down days=daily kind=passenger name="The Mohawk" links="same 10 at Buffalo (Table 7)"
+#train col=No22 num=22 dir=down days=daily kind=passenger name="Lake Shore Limited" links="same 22 at Buffalo (Table 7)"
+#train col=No218 num=218 dir=down days=daily kind=passenger note="'Does not carry baggage.' printed in the column above Cleveland. Cleveland (A M on the arr. line) - Buffalo." links="same 218 at Buffalo (Table 7)?"
+#train col=No280 num=280 dir=down days=daily kind=passenger note="Chicago - Cleveland; ends at Cleveland (A M on the Cleveland lve. line, then a double rule). No. 272 uses the same column from Painesville. The 'Will not run May 31, July 5, ...' note is printed in the NEXT column (626), not this one."
+#train col=No272 num=272 dir=down days=daily kind=passenger note="Painesville - Buffalo, in the 280 column (number printed at Willoughby, A M at Mentor)."
+#train col=No626 num=626 dir=down days="ex Sun" kind=passenger note="*** WILL NOT RUN JULY 5 (in the map's week) *** 'Will not run May 31, July 5, September 6, November 25, December 25 or January 1.' printed in this column (Indiana Harbor - Butler, above the train's start). Toledo (A M on the arr. line, lve. †1.45 a.m.) - Cleveland arr. 6.40 a.m. (A M on the lve. line, dots below). 'Runs via Norwalk. See Table 40.' printed in the column Millbury Junction - Amherst (dots): no times between Toledo and Elyria."
+#train col=No90 num=90 dir=down days=daily kind=passenger name="The Chicagoan" links="same 90 at Buffalo (Table 7)"
+#train col=No290 num=290 dir=down days=daily kind=passenger name="The Forest City"
+#train col=No50 num=50 dir=down days=daily kind=passenger name="Empire State Express" note="All seats in Coaches and Parlor Cars are assigned only upon purchase of tickets. Cleveland (A M on the arr. line) - Buffalo." links="same 50 at Buffalo (Table 7)"
+#train col=NoMissourian num="" dir=down days=daily kind=passenger name="The Missourian?" note="FROM THE 'ADDITIONAL TRAINS' FOOTNOTE, not a table column: 'Leaves Toledo *1.00 a.m., arrives Cleveland ♮2.55 a.m.' (♮ Arrives at Erie R.R. station). No number printed; 'The Missourian.' follows this sentence (see UNSURE 8)."
+#train col=No38 num=38 dir=down days=daily kind=passenger name="The Missourian?" note="FROM THE 'ADDITIONAL TRAINS' FOOTNOTE, not a table column: 'No. 38—Leaves Cleveland *5.00 a.m., Erie 6.38 a.m., Dunkirk 7.18 a.m., arrives Buffalo 8.05 a.m.' Times printed only; other stations not given (empty)." links="same 38 at Buffalo (Table 7)"
+mile,station,principal,prov,tz,No52,No32,No244,No608,No12,No46,No6,No76,No232,No284,No58,No16,No212,No66,No28,No68,No98,No2,No26,No24,No64,No10,No22,No218,No280,No272,No626,No90,No290,No50,NoMissourian,No38
+,Chicago (La Salle St. Sta.),1,IL,C,lv 1.00a[*],,,lv 8.40a[*],,lv 9.30a[*],lv 11.20a[*],,lv 11.35a[*],,,,,lv 1.30p[*],lv 2.30p[*],lv 3.00p[*],lv 3.05p[*],lv 3.30p[*],lv 4.00p[*],,lv 4.40p[*],lv 5.15p[*],lv 6.15p[*],,lv 7.00p[*],,,lv 11.00p[*],lv 11.10p[*],,,
+,Englewood,0,IL,C,-,,,8.54a,,9.44a[h],11.35a[h],,11.49a,,,,,1.44p[h],2.44p[h],3.14p[h],3.19p[h],3.44p[h],4.14p[h],,4.54p[h],5.29p,6.24p[h],,7.14p,,,11.14p[h],11.24p[h],,,
+,South Chicago,0,IL,C,-,,,-,,-,-,,f11.55a,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Whiting,0,IN,C,-,,,-,,-,-,,11.59a,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Indiana Harbor,0,IN,C,-,,,9.10a,,-,-,,12.05p,,,,,-,-,-,-,-,-,,-,-,-,,7.30p,,,-,-,,,
+,Gary,1,IN,C,1.38a,,,9.20a,,-,11.54a,,12.15p,,,,,2.03p[a],[Y],-,3.38p[n],4.03p[a],-,,5.13p[n],5.48p,-,,7.40p,,,-,-,,,
+,Chesterton,0,IN,C,-,,,9.35a,,-,-,,12.33p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Burdick,0,IN,C,-,,,-,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Otis,0,IN,C,-,,,f9.42a,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,La Porte,1,IN,C,2.15a,,,10.00a,,-,-,,12.55p,,,,,2.34p[a],-,-,[n][W],-,-,,5.47p,6.25p,-,,8.20p,,,-,12.10a,,,
+,Rolling Prairie,0,IN,C,-,,,f10.05a,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,New Carlisle,0,IN,C,-,,,f10.10a,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,South Bend,1,IN,C,2.55a,,,10.50a,,10.49a,12.45p,,1.35p,,,,,2.54p[a],[Y],-,4.29p,4.51p[y],-,,6.10p,6.55p,7.35p,,8.45p,,,[GG],12.35a,,,
+,Mishawaka,0,IN,C,3.05a,,,11.00a,,-,-,,1.45p,,,,,-,-,-,-,-,-,,-,7.05p,-,,8.55p,,,-,-,,,
+,Osceola,0,IN,C,-,,,11.05a[c],,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Elkhart,1,IN,C,ar 3.30a / lv 3.45a,lv 4.35a[*],,ar 11.20a,,ar 11.15a / lv 11.20a,ar 1.10p / lv 1.15p,,ar 2.10p / lv 2.20p,,,,,ar - / lv 3.18p[h],ar - / lv 4.13p[h],ar - / lv 4.40p[h],ar 4.53p / lv 4.53p,ar 5.13p[y] / lv 5.13p[y],-,,ar 6.35p / lv 6.40p,ar 7.35p / lv 7.40p,ar 8.00p / lv 8.00p,,ar 9.28p / lv 9.33p,,,ar 12.45a / lv 12.50a,ar 1.05a / lv 1.10a,,,
+,Goshen,0,IN,C,,5.00a,,,,11.35a,-,,2.37p,,,,,-,-,-,-,-,-,,-,8.00p,-,,-,,,-,-,,,
+,Millersburg,0,IN,C,,-,,,,-,-,,2.48p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Ligonier (Wawasee),0,IN,C,,5.25a,,,,11.51a[h]?,-,,2.59p,,,,,-,-,-,-,-,-,,-,8.20p,-,,-,,,-,-,,,
+,Wawaka,0,IN,C,,-,,,,-,-,,3.07p[i],,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Brimfield,0,IN,C,,-,,,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Kendallville,1,IN,C,,6.00a,,,,12.08p,-,,3.20p,,,,,-,-,-,-,-,-,,-,8.41p,-,,-,,,-,-,,,
+,Corunna,0,IN,C,,-,,,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Waterloo,1,IN,C,,6.25a,,,,12.23p,-,,3.39p,,,,,-,-,-,-,-,-,,[T],9.01p,[T],,f10.23p,,,-,-,,,
+,Butler,0,IN,C,,6.40a[c],,,,-,-,,3.50p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Edgerton,0,OH,E,,7.53a,,,,-,-,,5.00p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Melbern,0,OH,E,,-,,,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Bryan,1,OH,E,,8.15a,,,,1.50p,3.25p[a],,5.20p,,,,,-,-,-,-,-,-,,-,10.32p,-,,-,,,-,-,,,
+,Stryker,0,OH,E,,-,,,,-,-,,5.32p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Archbold,0,OH,E,,-,,,,-,-,,5.44p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Pettisville,0,OH,E,,-,,,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Wauseon,0,OH,E,,8.45a,,,,-,-,,5.58p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Delta,0,OH,E,,-,,,,-,-,,6.13p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Swanton,0,OH,E,,-,,,,-,-,,6.30p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Holland,0,OH,E,,-,,,,-,-,,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Toledo,1,OH,E,ar 9.30a / lv 9.45a,ar 9.20a,,,,ar 2.50p / lv 3.00p,ar 4.15p / lv 4.20p,lv 6.40p[*],ar 6.55p / lv 7.55p,,,,,lv 6.15p[h],ar - / lv 7.10p[h],ar - / lv 7.38p[h],ar 7.50p / lv 8.00p,ar 8.10p[y] / lv 8.10p[y],-,,ar 9.40p / lv 9.50p,ar 11.35p / lv 11.50p,ar 11.05p / lv 11.05p,,ar 12.35a / lv 1.10a,,lv 1.45a[†],ar 3.50a / lv 4.00a,ar 4.10a / lv 4.20a,,lv 1.00a[*],
+,Millbury Junction,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Martin,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Graytown,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Rocky Ridge,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Oak Harbor,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,La Carne,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Port Clinton,0,OH,E,10.27a,,,,,3.40p,-,-,8.35p,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,5.03a,,,
+,Gypsum,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Danbury,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Bay Bridge,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Venice,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Sandusky,1,OH,E,10.48a,,,,,3.58p,5.10p,-,8.59p,,,,,-,-,-,-,-,-,,10.40p,-,-,,2.30a?,,,-,5.31a,,,
+,Huron,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Vermilion,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Amherst,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,,-,-,,,
+,Elyria,1,OH,E,11.30a,,,,,4.34p,5.45p,-,9.47p,,,,,-,-,-,-,-,-,,11.13p,-,-,,3.35a,,5.34a,-,6.20a,,,
+,Shawville,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,5.47a,-,-,,,
+,Olmsted Falls,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,5.57a,-,-,,,
+,Berea,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,6.09a,-,-,,,
+,Linndale,1,OH,E,11.59a,,,,,5.02p,6.17p,8.07p,10.17p,,,,,-,-,-,9.32p,-,-,,11.37p,1.27a,-,,4.07a,,6.20a,5.37a,6.52a,,,
+,Cleveland (Un. Term.),1,OH,E,ar 12.18p / lv 12.30p,,lv 4.10p[*],,lv 8.20p[*],ar 5.20p[■] / lv 5.30p,ar 6.35p / lv 6.45p,ar 8.25p,ar 10.35p,,lv 8.00p[*],lv 9.12p[*],lv 9.30p[*],-,-,-,ar 9.50p / lv 10.05p,-,-,lv 11.20p[*],ar 11.55p / lv 12.20a,ar 1.45a / lv 2.10a,-,lv 2.25a[*],ar 4.30a,,ar 6.40a,ar 5.55a / lv 6.15a,ar 7.10a / lv 7.30a,lv 9.50a[*],ar 2.55a[♮],lv 5.00a[*]
+,East Cleveland,0,OH,E,12.39p,,4.19p,,-,5.39p,6.54p,,,,8.09p,9.21p,-,-,-,-,10.14p,-,-,-,-,2.19a,-,2.34a,,,,6.24a,7.39a,9.59a[h],,
+,Willoughby,0,OH,E,-,,4.48p[c],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,,,-,-,-,,
+,Mentor,0,OH,E,-,,4.53p[c],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,,,-,-,-,,
+,Painesville,1,OH,E,1.19p,,5.03p,,-,6.22p,7.38p,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,3.16a,,lv 12.45a[*],,-,8.20a,-,,
+,Perry,0,OH,E,-,,[MM],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Madison,0,OH,E,-,,[MM],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Geneva,0,OH,E,-,,5.25p,,-,6.45p,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,8.40a,-,,
+,Ashtabula,1,OH,E,1.50p,,5.47p,,-,7.00p,8.13p,,,lv 8.10p[*],-,-,-,-,-,-,-,-,-,-,-,-,-,3.57a,,1.50a,,-,8.58a,-,,
+,Conneaut,0,OH,E,2.07p,,6.05p,,-,-,-,,,8.24p,-,-,-,-,-,-,-,-,-,-,-,-,-,4.14a,,-,,-,9.16a,-,,
+,Springfield,0,PA,E,-,,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,North Girard,0,PA,E,[UU],,6.24p,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,9.36a,-,,
+,Fairview,0,PA,E,-,,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Erie,1,PA,E,2.50p,,7.00p,,-,7.45p,9.00p,,,8.55p,-,-,-,-,-,-,11.48p,-,-,-,2.00a,3.54a,-,5.10a,,2.40a,,8.01a,10.00a,11.35a,,6.38a
+,North East,0,PA,E,3.05p,,7.20p,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,10.15a,-,,
+,Ripley,0,NY,E,-,,7.33p[c],,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Westfield,1,NY,E,3.30p,,7.46p,,-,8.20p,9.30p,,,9.22p,-,-,-,-,-,-,-,-,-,-,-,-,-,5.43a,,3.10a,,8.30a,10.35a,12.03p,,
+,Brocton,0,NY,E,-,,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Dunkirk,1,NY,E,4.01p,,8.15p,,-,8.50p,9.50p,,,9.45p,-,-,-,-,-,-,-,-,-,-,-,-,-,6.08a,,3.35a,,-,10.56a,12.20p,,7.18a
+,Silver Creek,0,NY,E,[MM],,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,[MM],-,,
+,Angola,0,NY,E,[MM],,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Derby,0,NY,E,-,,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Bay View,0,NY,E,-,,-,,-,-,-,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,-,,-,-,-,,
+,Buffalo (Cent. Term.),1,NY,E,ar 5.15p,,ar 9.25p,,ar 11.15p,ar 9.45p,ar 10.40p,,,ar 10.35p,-,ar 12.12a,ar 12.35a[z],-,-,-,ar 1.15a,-,-,ar 2.15a,ar 3.30a,ar 5.20a,ar 4.00a,ar 7.15a,,ar 4.35a,,ar 9.35a,ar 11.59a,ar 1.10p,,ar 8.05a

@@ -44,6 +44,17 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] The natural sign means "daily except Saturday and Sunday" on page 2 (Nos. 191, 153) but the Harmon / beyond-Buffalo stop note on page 1 (No. 1); No. 151's check mark = "Saturday and Sunday only".
 - [ ] Differences from the earlier five-train file: No. 35 Niagara Falls arr. 9.56 a.m. (was missing); No. 47 Buffalo printed "- -".
 
+## Table 5 (Chicago - Toledo - Cleveland - Buffalo, eastbound; on_nycfull_t005.csv, 32 trains, 80 rows)
+
+- [ ] Table 5 prints no miles (ab_table.py cannot check speeds): miles from Table 10 when building.
+- [ ] "Will not run May 31, July 5, September 6, November 25, December 25 or January 1" is printed in the 626 column: read as No. 626 (not No. 280). Right?
+- [ ] Additional Trains footnote: "The Missourian." sits between the Toledo - Cleveland sentence and "No. 38": which train is The Missourian (the Toledo 1.00 a.m. - Cleveland 2.55 a.m. one, as entered)?
+- [ ] No. 66 Toledo: nothing printed on the arrive line.
+- [ ] No. 280 Sandusky 2.30 a.m.? (old-style 2 or italic a); No. 46 Ligonier 11.51 a.m. blurred; No. 232 Wawaka sign i or s; No. 290 Sandusky 5.31.
+- [ ] The "beyond St. Louis" sign is an italic z on this page (No. 212 at Buffalo 12.35); Table 7 has it as a natural-like sign.
+- [ ] As printed but odd: No. 232 waits an hour at Toledo (6.55 - 7.55 p.m.); No. 6 Elkhart 1.15 p.m. C.T. to Bryan 3.25 p.m. E.T. (70 min); No. 626 Toledo 1.45 a.m. - Elyria 5.34 a.m. "via Norwalk"; No. 58 Buffalo cell covered by its name; Nos. 66, 28, 68, 2, 26 "- -" at Buffalo; No. 26 "- -" at Elkhart and Toledo.
+- [ ] Second trains under double rules: 244 (from Cleveland, in 32), 12 (from Cleveland, in 608), 284 (from Ashtabula, in 232), 272 (from Painesville, in 280).
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
