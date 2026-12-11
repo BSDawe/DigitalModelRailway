@@ -1,0 +1,17 @@
+# New York Central Table 152, "Dresden, N.Y. - Penn Yan, N.Y." (Official Guide, April 25, 1948, page 227; Brendan's scan, private repo scans/og1948_mc/t152_p227.png). FULL
+# transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026) per TIMETABLE_READING.md. Eastern time (not printed on the table; the NYC section's time). Miles from Dresden.
+# No. 19 reads down (Dresden 10.00 a.m. - Penn Yan 10.30 a.m.), No. 20 reads up (Penn Yan 3.20 p.m. - Dresden 3.45 p.m.); both headed "Mixed."; A M / P M as printed ("A M" by 10.00 / 10.30,
+# "P M" by 3.45 / 3.20).
+# EXPLANATION OF SIGNS (printed under the table, this page's key): a Tuesday, Thursday and Saturday; if any of these days are legal holidays, service will be performed the preceding day.
+# f Flag stop. (No legal holiday falls on a Tuesday, Thursday or Saturday of the week 5 - 11 July 1948.)
+# UNSURE: none (the "»" marks down the columns are ditto marks for A M / P M).
+#train col=NoM19 num=M19 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed train No. 19, Tuesday, Thursday and Saturday (sign a)."
+#train col=NoM20 num=M20 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed train No. 20, Tuesday, Thursday and Saturday (sign a)."
+mile,station,principal,prov,tz,NoM19,NoM20
+0,Dresden,1,NY,E,lv 10.00a[a],ar 3.45p
+2.2,Cascade Mills,0,NY,E,f10.07a,f3.37p
+2.6,May's Mills,0,NY,E,f10.10a,f3.34p
+3.3,Seneca Mills,0,NY,E,f10.14a,f3.31p
+4.6,Milo Mills,0,NY,E,f10.17a,f3.27p
+5.2,Keuka Mills,0,NY,E,f10.21a,f3.23p
+6.1,Penn Yan,1,NY,E,ar 10.30a,lv 3.20p[a]
