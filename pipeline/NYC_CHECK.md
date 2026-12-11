@@ -47,3 +47,4 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
+- [ ] p. 197: Table 15 (Indianapolis - Cleveland, both directions), Table 16 (St. Louis - Cincinnati, both directions), Table 17 (Indianapolis - Springfield, motor train 222 / 223), and the page's EXPLANATION OF SIGNS (sideways strip). Scans og1948_mc/t15_p197.png, t16_p197.png, t17_p197.png, p197_signs.png. The strip also says: local service St. Louis - Indianapolis see Table 13; additional service Galion - Cleveland see Table 18.
