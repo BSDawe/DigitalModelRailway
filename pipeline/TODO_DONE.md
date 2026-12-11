@@ -620,3 +620,28 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
   mixed, by num "M..." / "Mixed" or a name with "mixed"): track 1.8 px instead of 3.2, the white dash 0.8 instead of 1.6; colours unchanged (Brendan: don't touch the colours). Page only
   (page_template.html: L.mixedOnly in TRACK, r.mixed on the runs, two lineWidth changes in renderBase); sample shown 9 Dec 2026. Lines with any passenger train keep full weight
   (a per-segment version was discussed, not asked for).
+
+### Done in Version 384 (10 Dec 2026)
+- [x] S.S. Richelieu cruise, Canada Steamship Lines (Brendan, 10 Dec 2026; a 1948 fold-out, private repo scans/csl_1948/richelieu_cruise_1948_program.png; from an eBay listing,
+  https://www.ebay.com/itm/960210247659). NOT BUILT (queued like the Catalina fixes). A weekly six-day cruise, its own ship (not one of the Bateaux Blancs, cssg): Day-by-Day Program:
+  Mon lv. Montreal 9.30 a.m.; ar. / lv. Quebec 9.00 p.m.; Tue cruise the lower St. Lawrence (morning), enter the Saguenay 1.00 p.m., ar. Chicoutimi afternoon (according to tide);
+  Wed lv. Chicoutimi (according to tide), circuit of Ha Ha Bay, ar. Tadoussac 6.00 p.m.; Thu lv. Tadoussac 1.00 p.m., ar. Murray Bay 6.00 p.m.; Fri lv. Murray Bay 11.45 a.m., ar. Quebec 5.00 p.m.;
+  Sat side trip to Ste. Anne de Beaupre (by land, not drawn), lv. Quebec 5.00 p.m.; Sun ar. Montreal 5.00 a.m. The target week fits it exactly (Mon 5 - Sun 11 July). To settle at build:
+  the clock (CSL printed Daylight Saving in summer? check against the cssg entry); the Chicoutimi times (only "afternoon" / "according to tide": estimate); the Quebec arrival Monday (not printed:
+  only "Ar. Quebec; Lv. Quebec 9.00 pm"); the ports already on the map (Montreal, Quebec, Murray Bay, Tadoussac, Chicoutimi? / Bagotville in cssg).
+  With it (Brendan, 10 Dec 2026): name the Bateaux Blancs on the daily Saguenay service (cssg, lo_build.py, now unnamed "Bateaux Blancs"). The Richelieu ran the weekly cruise
+  (sources: Maritime History of the Great Lakes, Telescope "The Richelieu Cruise": the Tadoussac and St. Lawrence ran the Quebec / Saguenay connections, the Richelieu an independent
+  week-long cruise; Scanner "Ship of the Month No. 51": the four were St. Lawrence, Tadoussac, Quebec (burned at Tadoussac 14 Aug 1950) and the older Richelieu). The daily service is a
+  three-day cycle (down Montreal 6.45 p.m. day 0 - Bagotville 9.15 p.m. day 1; up Bagotville 6.00 a.m. day 2 - Montreal 7.00 a.m. day 3; out again 6.45 p.m.), so exactly three ships:
+  St. Lawrence, Tadoussac and Quebec in a fixed rotation (which ship on which day is not known: Claude's assignment, say so in the notes), as dated trips (one per day, d0 codes).
+  Same approach as the CP Princesses (boats_build.py SHIP dict and its _jx / _kc caveat notes: a fixed pool, ships put in slots somewhat arbitrarily, the note saying the pair could
+  be the other way round). One difference: the CP slots repeat every day, so each slot is one ship; the Saguenay round is three days, so the ship changes with the date.
+- [x] Catalina steamer fixes (Brendan, 10 Dec 2026: "don't build yet"; us_boats_build.py, now one estimated round trip 10.00 a.m. / 4.00 p.m.): the Catalina Island Steamship Line
+  time table and fares, July 3 - September 12, 1948 (private repo scans/us_boats/catalina_1948_timetable.png; from an eBay listing, https://www.ebay.com/itm/287738769598).
+  All times DAYLIGHT SAVING (shift an hour earlier to standard). Daily: Wilmington (Catalina Terminal, foot of Avalon Blvd.) leave 9.30 and 10.00 a.m., arrive Avalon (Crescent Ave.)
+  11.40 a.m. and 12.15 p.m.; leave Avalon 4.30 and 5.00 p.m., arrive Wilmington 6.40 and 7.25 p.m.: two sailings each way (pair them 9.30 / 11.40 and 10.00 / 12.15; 4.30 / 6.40 and 5.00 / 7.25).
+  Additional sailings Monday July 5 and Sundays July 11 ... (in the target week: Monday July 5 and Sunday July 11): leave Wilmington 6.45 p.m., arrive Avalon 8.45 p.m.;
+  leave Avalon 9.15 p.m., arrive Wilmington 11.25 p.m. Boat trains: P.E. from Los Angeles (6th & Main) 8.20 / 8.50 a.m., back 8.00 / 8.45 p.m. (and 12.45 a.m. after the extra
+  sailing); from Long Beach (Pacific & Ocean) 8.50 / 9.05 a.m., back 7.15 / 7.55 p.m. (11.55 p.m.): check against the PE Catalina boat train (pe build). Two Harbors (the Isthmus,
+  14 miles from Avalon): stage and boat trips from Avalon, no times (not drawn). Source to credit in sources.html.
+  Built V384. Richelieu: Eastern Standard read; Chicoutimi times and the Monday Quebec arrival estimated; Chicoutimi wharf point approximate. Catalina: the P.E. boat trains not re-checked.

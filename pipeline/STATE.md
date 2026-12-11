@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 10 December 2026 (Version 383). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 10 December 2026 (Version 384). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -386,6 +386,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 384: Catalina steamer on its 1948 time table; S.S. Richelieu Saguenay cruise; the Bateaux Blancs named (St. Lawrence, Tadoussac, Quebec in rotation).
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.
 - 382: the Arcade & Attica.
 - 381: UP - SP through trains joined again at Ogden.
@@ -395,7 +396,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
 - 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
 - 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
-- 373: the Bangor & Aroostook (Official Guide pages 89 - 90).
 - 372: IRCA San Felipe branch on Brendan's trace.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.

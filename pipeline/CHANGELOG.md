@@ -4364,3 +4364,11 @@ SP system fixes from Brendan's review:
 - MEC Mountaineer terminus named Littleton and Bethlehem (the station is in Littleton; the name a legacy of the Bethlehem branch).
 - Cuba: Union - Alacranes track piece (Brendan's trace, 3.77 mi); CNR Table 3 Woodin - Florida trains: Florida 7.40 p.m. / 2.35 p.m., Santa Isabel ~8.25 / ~3.20 (estimated from No. 55's running time).
 - 1185 lines, 9964 trips, 13400 stops; check_gtfs 0 problems.
+
+## Version 384 (10 Dec 2026)
+- Catalina Island Steamship Line on its time table of July 3 - September 12, 1948 (Brendan): Wilmington 9.30 and 10.00 a.m., Avalon 4.30 and 5.00 p.m. daily, and an evening
+  round trip (6.45 p.m. / 9.15 p.m.) on Monday July 5 and Sunday July 11; Daylight Saving Time as printed. The two ships (Avalon, Catalina) not assigned to sailings.
+- S.S. Richelieu weekly Saguenay cruise (csrc, lo_build.py; CSL 1948 Day-by-Day Program, Brendan): Montreal Mon 9.30 a.m. - Quebec - Tadoussac - Chicoutimi - Ha Ha Bay -
+  Tadoussac - Murray Bay - Quebec - Montreal Sun 5.00 a.m., one leg a day. Eastern Standard read; Chicoutimi times (tide) and the Quebec arrival Monday estimated; Chicoutimi wharf approximate.
+- Bateaux Blancs named (Brendan): cssg as dated trips, one a day each way, St. Lawrence / Tadoussac / Quebec in a fixed three-day rotation (Claude's assignment, noted in each trip).
+- 1186 lines, 9988 trips, 13401 stops; check_gtfs 0 problems.

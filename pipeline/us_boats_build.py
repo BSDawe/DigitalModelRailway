@@ -4,8 +4,8 @@
   days: the June 30 sailing returns from Norfolk July 1 and is back at Washington July 2). Eastern time as printed.
 - Hudson River Day Line, New York - Albany and New York - Poughkeepsie, time-table May 22 - October 17, 1948, printed in daylight saving time. Steamers Hendrick Hudson,
   Alexander Hamilton, Robert Fulton, Peter Stuyvesant: which makes which run is not printed, so the boats are unnamed.
-- Catalina Island Steamship Line, Wilmington (Catalina Terminal) - Avalon, a daily round trip, "a comfortable two hour steamer voyage". The advertisement prints no
-  times: ESTIMATED (Claude) Wilmington 10.00 a.m. (after the Pacific Electric boat train, Los Angeles 8.50 a.m.), Avalon 4.00 p.m., California daylight time.
+- Catalina Island Steamship Line, Wilmington (Catalina Terminal) - Avalon: the line's time table of July 3 - September 12, 1948 (Brendan, 10 Dec 2026), two
+  round trips daily and an evening round trip on Monday July 5 and Sunday July 11; Daylight Saving Time as printed.
 - Matson Lines, S.S. Lurline, Hawaii passenger service: in the week, from Honolulu July 3 to San Francisco July 8, and from San Francisco July 9 to Honolulu (July 14).
   She sails at 5 p.m. (Brendan, 4 Dec 2026). Drawn to and from the edge of the map's water (the ocean-liner rule); hours at sea at 20 knots (Claude).
 - Isle of Pines Steamship Co., Batabano - Nueva Gerona, passengers and freight (March, 1948): Batabano Mon., Wed., Fri. on arrival of the 7.50 p.m. train from Havana,
@@ -179,13 +179,20 @@ mkline('hrdl', 'New York – Albany (Hudson River Day Line)', hr_route, hr_st, H
 WIL = port('Wilmington (Catalina Terminal)', -118.2630, 33.7655, 'Catalina Terminal, foot of Avalon Boulevard, Wilmington (the point APPROXIMATE, Claude); the Pacific Electric boat train from Los Angeles.')
 AVA = port('Avalon (Steamer Pier)', -118.3245, 33.3455, 'Steamer Pier, Avalon, Santa Catalina Island (the point APPROXIMATE, Claude).')
 ca_route, ca_st = water_route([WIL, AVA], 200)
-CAN = (' Catalina Island Steamship Line, daily round trip Wilmington - Avalon, about two hours (advertisement, Official Guide, May 1948); the S.S. Avalon and S.S. Catalina.'
-       ' The hours are not printed: ESTIMATED (Claude), Wilmington 10.00 a.m. after the Pacific Electric boat train, Avalon 4.00 p.m., California daylight time.')
-CA = [trip('CISL-S', '', 'Catalina steamer', SVC['daily'], 0, [(0, None, '~10.00a'), (1, '~12.00n', None)], PDT, 'Wilmington 10.00 a.m. to Avalon (estimated).' + CAN),
-      trip('CISL-N', '', 'Catalina steamer', SVC['daily'], 1, [(1, None, '~4.00p'), (0, '~6.00p', None)], PDT, 'Avalon 4.00 p.m. to Wilmington (estimated).' + CAN)]
+CAN = (' Catalina Island Steamship Line time table, July 3 - September 12, 1948 (Brendan; eBay listing 287738769598), Daylight Saving Time as printed:'
+       ' Wilmington (Catalina Terminal, foot of Avalon Blvd.) - Avalon (Crescent Ave.); the S.S. Avalon and S.S. Catalina (which ship on which sailing is not printed).'
+       ' Pacific Electric boat trains from Los Angeles (6th & Main) and Long Beach (Pacific & Ocean).')
+CA = [trip('CISL-S1', '', 'Catalina steamer', SVC['daily'], 0, [(0, None, '9.30a'), (1, '11.40a', None)], PDT, 'Wilmington 9.30 a.m. to Avalon 11.40 a.m., daily.' + CAN),
+      trip('CISL-S2', '', 'Catalina steamer', SVC['daily'], 0, [(0, None, '10.00a'), (1, '12.15p', None)], PDT, 'Wilmington 10.00 a.m. to Avalon 12.15 p.m., daily.' + CAN),
+      trip('CISL-N1', '', 'Catalina steamer', SVC['daily'], 1, [(1, None, '4.30p'), (0, '6.40p', None)], PDT, 'Avalon 4.30 p.m. to Wilmington 6.40 p.m., daily.' + CAN),
+      trip('CISL-N2', '', 'Catalina steamer', SVC['daily'], 1, [(1, None, '5.00p'), (0, '7.25p', None)], PDT, 'Avalon 5.00 p.m. to Wilmington 7.25 p.m., daily.' + CAN)]
+CA += [trip(f'CISL-SX{d0}', '', 'Catalina steamer', _dsvc(d0), 0, [(0, None, '6.45p'), (1, '8.45p', None)], PDT,
+            f'Additional sailing, {DAYS7[d0]} July {d0 + 5}: Wilmington 6.45 p.m. to Avalon 8.45 p.m.' + CAN, None, d0) for d0 in (0, 6)]
+CA += [trip(f'CISL-NX{d0}', '', 'Catalina steamer', _dsvc(d0), 1, [(1, None, '9.15p'), (0, '11.25p', None)], PDT,
+            f'Additional sailing, {DAYS7[d0]} July {d0 + 5}: Avalon 9.15 p.m. to Wilmington 11.25 p.m.' + CAN, None, d0) for d0 in (0, 6)]
 mkline('cisl', 'Wilmington – Avalon (Catalina Island Steamship Line)', ca_route, ca_st, CA, ['to Avalon', 'to Wilmington'],
-       'Catalina Island Steamship Line advertisement, Official Guide, May 1948 (Brendan); hours estimated', 'cisl', 'CISL',
-       'Catalina Island Steamship Line, daily round trip, summer 1948. Hours estimated, on the Pacific (standard) clock.')
+       'Catalina Island Steamship Line time table, July 3 - September 12, 1948 (Brendan); Daylight Saving Time as printed', 'cisl', 'CISL',
+       'Catalina Island Steamship Line, two round trips daily (an evening round trip on Monday July 5 and Sunday July 11), summer 1948.')
 
 # ---------------- Matson Lines, S.S. Lurline
 SFM = port('San Francisco (Pier 30/32)', -122.3861576803507, 37.78718226946745, 'Matson Lines, Pier 30/32, the Embarcadero, San Francisco (Brendan, 4 Dec 2026).')

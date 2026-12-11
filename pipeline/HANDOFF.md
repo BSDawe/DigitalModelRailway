@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 383 is published (https://bsdawe.github.io/DigitalModelRailway/): 1185 lines, 9964 trips, 13400 stops, 118 agencies.
+- Version 384 is published (https://bsdawe.github.io/DigitalModelRailway/): 1186 lines, 9988 trips, 13401 stops, 118 agencies.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 
@@ -56,7 +56,7 @@ search it, don't read it through.
 - Fleet (Brendan):
   - The C.S.L. rapids boat is the Rapids Prince.
   - Cayuga (Niagara run) and Kingston (lake steamer) are named from a 1949-season account.
-  - The four Saguenay boats are the Bateaux Blancs (the white fleet); the timetable needs three of them.
+  - The four Saguenay boats are the Bateaux Blancs (the white fleet): the daily service (cssg) is named in a rotation of St. Lawrence, Tadoussac and Quebec (Claude's assignment, V384); the Richelieu runs the weekly cruise (csrc).
 - A new livery needs: CSS vars in 3 places, `.badge.v.X`, a BOAT_COLOR entry, and an entry in the colors list.
 
 ## Maritimes (Version 143)
