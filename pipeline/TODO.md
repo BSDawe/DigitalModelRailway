@@ -334,3 +334,6 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 
 ## Done and answered
 - Moved to TODO_DONE.md (8 Dec 2026). Add each newly done or answered item at the top of that file's "Done and answered" list with its version and date.
+- [ ] Idea (Brendan, 10 Dec 2026): Los Angeles harbour ship movements from the San Pedro News Pilot "Ship Arrivals, Departures" (Marine Exchange), 9 July 1948
+  (https://cdnc.ucr.edu/?a=d&d=SPNP19480709.1.10; scan in private us_boats/). Arrivals Fri 9 / Sat 10 July, ships in port, sailing dates and next ports, like the ocean-liner
+  work. Other days' issues on CDNC could fill out the week. Not started.
