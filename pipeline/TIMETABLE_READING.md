@@ -52,6 +52,10 @@ or complete it.
 
    **Car-service lists.** Copy each entry as one line: `CARS <train number(s) and name as printed> | <car type> | <from> - <to> | <via / with trains
    as printed> | <days if printed>`, word for word, plus any footnotes. Don't merge or interpret entries.
+9a. **Signs belong to their page** (Brendan, 11 Dec 2026). The same sign can mean different things on different pages, and Brendan always sends each
+   page's "Explanation of Signs". Read every sign only from the key printed for that page (or the key that names the page, e.g. "Pages 188-189"); copy that
+   key into the file's header, one key per page if the table spans pages with different keys. Never borrow a meaning from another page or table; a sign not in
+   its page's key is marked unexplained in the doubts list.
 9. **Do not leave anything out.** Every station row, including rows where no train stops, and every train column, including ones that only run on
    part of the table. Connections printed in the table (e.g. "Quebec (via ferry)") are rows too.
 
