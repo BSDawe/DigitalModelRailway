@@ -1,0 +1,80 @@
+# New York Central (Big Four) Table 21, "Cincinnati to Indianapolis and Chicago" (left half), Official Guide, April 25, 1948, page 199 (Brendan's scan, private repo scans/og1948_mc/t21_p199.png).
+# FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Cincinnati - Elizabethtown Eastern ("Elizabethtown (E.T.)"), "(Central time.)" below it: Lawrenceburg Junction -
+# Chicago Central. Chicago = Central Station, Michigan Ave. & Roosevelt Road (the Illinois Central's station). Indianapolis prints arr. / lve. lines (one row). Companion: on_nycfull_t021r.csv.
+# A M / P M: heads A M 3, 415; Noon 419; P M 405, 443, 437. Foot (Chicago) P M 3, 415, 419, 405; A M 443, 437.
+# Names: 3 The James Whitcomb Riley ("All Seats Reserved. No Extra Charge."); 415 Chicago Special; 419 White City Special; 405 The Sycamore; 443 Chicago Night Express; 437 Royal Palm.
+# EXPLANATION OF SIGNS (page 199, its own key): * Daily; † daily, except Sunday; ¶ daily, except Monday. b Stops on signal to receive revenue passengers. f Stops on signal to receive or discharge
+# revenue passengers. h Stops to leave revenue passengers from points south of Kankakee. i Stops only to discharge passengers. j Stops on signal to leave revenue passengers from Indianapolis and
+# beyond. n Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on Sunday stops regularly. r Stops on signal
+# Sunday only to discharge revenue passengers. s Stops Sunday only. t Stops to receive revenue passengers for Kankakee or Chicago and beyond. u Stops on signal to discharge revenue passengers from
+# Cincinnati and receive revenue passengers for Chicago. x Stops on signal daily, except Sunday, to receive or discharge revenue passengers; regular stop Sunday. y Stops on signal daily, except Sunday,
+# to receive or discharge revenue passengers. z Stops regularly on week-days; on Sunday stops on signal. ♯ Stops on signal to leave revenue passengers from points south of Cincinnati. ♮ Stops on
+# signal to receive revenue passengers for Indianapolis and beyond. ● Stops on signal to take revenue passengers for points south of Kankakee. ■ Stops regularly, but only to receive passengers.
+# + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: 419 Lawrenceburg Junction sign (a double-cross, read ♯) 11.25 a.m. C.T. (= 12.25 E.T.); 415 Lebanon ♮10.52 (old-style 1); 415 Batesville s8.54 and 405 Batesville 3.13 are earlier
+# than the Cincinnati times because of the time change (as printed).
+#train col=No3 num=3 dir=down days=daily kind=passenger name="The James Whitcomb Riley" note="All Seats Reserved. No Extra Charge."
+#train col=No415 num=415 dir=down days=daily kind=passenger name="Chicago Special" links="415-423 to St. Louis, Table 16"
+#train col=No419 num=419 dir=down days=daily kind=passenger name="White City Special"
+#train col=No405 num=405 dir=down days=daily kind=passenger name="The Sycamore" links="405-407 to St. Louis, Table 16"
+#train col=No443 num=443 dir=down days=daily kind=passenger name="Chicago Night Express" links="443-431 to St. Louis, Table 16"
+#train col=No437 num=437 dir=down days=daily kind=passenger name="Royal Palm" links="437-427 to St. Louis, Table 16"
+mile,station,principal,prov,tz,No3,No415,No419,No405,No443,No437
+0,Cincinnati (Union Terminal),1,OH,E,lv 8.30a[*],lv 9.00a[*],lv 12.00n[*],lv 3.20p[*],lv 10.10p[*],lv 11.55p[*]
+9.9,Delhi,0,OH,E,-,-,-,-,-,-
+11.3,Fern Bank,0,OH,E,-,-,-,-,-,-
+12.4,Addyston,0,OH,E,-,-,-,-,-,-
+12.9,Sekitan,0,OH,E,-,-,-,-,-,-
+13.6,Griffith,0,OH,E,-,-,-,-,-,-
+14.6,North Bend,0,OH,E,-,-,-,-,-,-
+15.4,Cleves,0,OH,E,-,-,-,-,-,-
+17.0,Valley Junction,0,OH,E,-,-,-,-,-,-
+18.8,Elizabethtown,0,OH,E,-,-,-,-,-,-
+21.6,Lawrenceburg Junction,0,IN,C,-,-,11.25a[♯],-,9.41p[b],-
+27.2,Guilford,0,IN,C,-,-,-,-,-,-
+30.7,Bonnell,0,IN,C,-,-,-,-,-,-
+36.1,Weisburg,0,IN,C,-,-,-,-,-,-
+39.2,Sunman,0,IN,C,-,-,11.45a,-,-,-
+41.1,Spades,0,IN,C,-,-,-,-,-,-
+44.5,Morris,0,IN,C,-,-,-,-,-,-
+47.1,Batesville,0,IN,C,-,8.54a[s],11.58a,3.13p,10.20p,-
+53.3,New Point,0,IN,C,-,-,-,-,-,-
+57.9,McCoy,0,IN,C,-,-,-,-,-,-
+62.1,Greensburg,0,IN,C,-,9.13a,12.18p,3.32p,10.48p,12.30a
+67.1,Adams,0,IN,C,-,-,-,-,-,-
+72.0,St. Paul,0,IN,C,-,-,-,-,-,-
+74.6,Waldron,0,IN,C,-,-,-,-,-,-
+82.1,Shelbyville,0,IN,C,-,9.33a,12.38p,3.52p,11.14p,1.01a[♯]
+88.6,Fairland,0,IN,C,-,-,-,-,-,-
+95.9,Acton,0,IN,C,-,-,-,-,-,-
+103.0,Beech Grove,0,IN,C,-,-,-,-,-,-
+108.9,Indianapolis,1,IN,C,ar 9.15a / lv 9.25a,ar 10.10a / lv 10.20a,ar 1.20p / lv 1.30p,ar 4.30p / lv 4.40p,ar 12.05a / lv 12.20a,ar 1.45a / lv 1.55a
+119.7,Augusta,0,IN,C,-,-,-,-,-,-
+124.5,Zionsville,0,IN,C,-,-,-,-,-,-
+129.9,Whitestown,0,IN,C,-,-,-,-,-,-
+137.6,Lebanon,0,IN,C,-,10.52a[♮],2.01p,-,1.00a,-
+142.7,Hazelrigg,0,IN,C,-,-,-,-,-,-
+146.8,Thorntown,0,IN,C,-,-,2.12p[y],-,1.14a,-
+152.6,Colfax,0,IN,C,-,-,2.20p[z],-,-,-
+157.5,Clark's Hill,0,IN,C,-,-,2.27p[z],-,-,-
+161.0,Stockwell,0,IN,C,-,-,-,-,-,-
+165.2,North Crane,0,IN,C,-,-,-,-,-,-
+173.3,Lafayette,1,IN,C,10.27a,11.40a,2.55p,5.53p,2.05a,3.36a
+191.9,Templeton,0,IN,C,-,-,-,-,-,-
+196.0,Atkinson,0,IN,C,-,-,-,-,-,-
+198.2,Swanington,0,IN,C,-,-,-,-,-,-
+201.5,Fowler,0,IN,C,-,-,3.33p,-,2.50a,-
+208.2,Earl Park,0,IN,C,-,-,3.41p,-,3.03a,-
+210.5,Sheff,0,IN,C,-,-,-,-,-,-
+213.2,Raub,0,IN,C,-,-,-,-,-,-
+218.3,Sheldon,0,IL,C,-,-,3.54p,-,3.20a,4.43a[t]
+222.4,Iroquois,0,IL,C,-,-,3.58p,-,-,-
+226.6,Donovan,0,IL,C,-,-,f4.03p,-,-,-
+231.9,Beaverville,0,IL,C,-,-,4.09p[x],-,-,-
+237.6,St. Anne,0,IL,C,-,-,-,-,-,-
+243.8,Aroma Park,0,IL,C,-,-,-,-,-,-
+248.1,Kankakee,1,IL,C,11.45a[i],1.15p,4.40p,7.25p,4.15a,5.30a
+283.9,Harvey,0,IL,C,-,-,-,-,4.57a[h],-
+289.4,Kensington,0,IL,C,-,-,-,-,5.03a[h],-
+296.0,Woodlawn (63d Street),0,IL,C,12.45p[i],2.14p,5.46p,8.21p,5.13a,6.30a
+302.5,Chicago (Central Station),1,IL,C,ar 12.55p,ar 2.30p,ar 6.00p,ar 8.35p,ar 5.30a,ar 6.45a

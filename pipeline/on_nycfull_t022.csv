@@ -1,0 +1,34 @@
+# New York Central (Big Four) Table 22, "Indianapolis - Anderson - Wabash and Elkhart", Official Guide, April 25, 1948, page 199 (scan og1948_mc/t22_p199_signs.png). FULL transcription, as printed.
+# NOT BUILT. Transcribed by Claude (11 Dec 2026). Central time. Miles printed from Anderson (Indianapolis - Anderson printed as a separate leg without miles: -36.5 entered here, from Table 15's
+# Indianapolis - Anderson 36.5, ONLY to order the rows). Headings "418-140" (down) and "139-423" (up): 418 Indianapolis - Anderson, 140 Anderson - Elkhart; 139 Elkhart - Anderson, 423 Anderson - Indianapolis.
+# EXPLANATION OF SIGNS (page 199, its own key): * Daily; † daily, except Sunday; ¶ daily, except Monday. b Stops on signal to receive revenue passengers. f Stops on signal to receive or discharge
+# revenue passengers. h Stops to leave revenue passengers from points south of Kankakee. i Stops only to discharge passengers. j Stops on signal to leave revenue passengers from Indianapolis and
+# beyond. n Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on Sunday stops regularly. r Stops on signal
+# Sunday only to discharge revenue passengers. s Stops Sunday only. t Stops to receive revenue passengers for Kankakee or Chicago and beyond. u Stops on signal to discharge revenue passengers from
+# Cincinnati and receive revenue passengers for Chicago. x Stops on signal daily, except Sunday, to receive or discharge revenue passengers; regular stop Sunday. y Stops on signal daily, except Sunday,
+# to receive or discharge revenue passengers. z Stops regularly on week-days; on Sunday stops on signal. ♯ Stops on signal to leave revenue passengers from points south of Cincinnati. ♮ Stops on
+# signal to receive revenue passengers for Indianapolis and beyond. ● Stops on signal to take revenue passengers for points south of Kankakee. ■ Stops regularly, but only to receive passengers.
+# + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: none.
+#train col=No418 num=418 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 140 at Anderson" note="Heading 418-140: No. 418 Indianapolis - Anderson (Table 15), No. 140 Anderson - Elkhart (†6.30 p.m.)."
+#train col=No139 num=139 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 423 at Anderson" note="Heading 139-423: No. 139 Elkhart - Anderson, No. 423 Anderson - Indianapolis (Table 15)."
+mile,station,principal,prov,tz,No418,No139
+-36.5,Indianapolis,1,IN,C,lv 5.25p[†],ar 10.10a
+0,Anderson,1,IN,C,ar 6.12p / lv 6.30p[†],ar 9.05a / lv 9.10a
+11.9,Alexandria,0,IN,C,6.55p,8.39a
+17.3,Summitville,0,IN,C,7.03p,8.24a
+22.6,Fairmount,0,IN,C,7.11p,8.17a
+27.0,Jonesboro,0,IN,C,7.17p,8.11a
+32.7,Marion,0,IN,C,7.35p,7.59a
+41.8,La Fontaine,0,IN,C,7.48p,7.43a
+52.0,Wabash,1,IN,C,8.04p,7.30a
+59.3,Urbana,0,IN,C,8.15p,7.19a
+66.3,North Manchester,0,IN,C,8.29p,7.02a
+74.0,Silver Lake,0,IN,C,8.43p,6.44a
+77.9,Claypool,0,IN,C,8.51p,6.33a
+85.7,Warsaw (Winona Lake),0,IN,C,9.12p,6.22a
+92.4,Leesburg,0,IN,C,9.23p,6.11a
+97.9,Milford (Wawasee),0,IN,C,9.30p,6.02a
+104.0,New Paris,0,IN,C,9.40p,5.53a
+110.3,Goshen,0,IN,C,10.02p,5.38a
+120.2,Elkhart,1,IN,C,ar 10.20p,lv 5.25a[†]

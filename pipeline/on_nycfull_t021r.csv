@@ -1,0 +1,80 @@
+# New York Central (Big Four) Table 21, "Chicago to Indianapolis and Cincinnati" (right half), Official Guide, April 25, 1948, page 199 (scan og1948_mc/t21_p199.png). FULL transcription, as printed.
+# NOT BUILT. Transcribed by Claude (11 Dec 2026). Printed reading down from Chicago (dir=down here); this half prints no miles: the left half's (from Cincinnati) are used, so they run backwards.
+# Central time Chicago - Lawrenceburg Junction ("(C.T.)"), "(Eastern time.)" below it: Elizabethtown - Cincinnati Eastern.
+# A M / P M: heads A M 414, 416; P M 406, 4, 438, 410. Foot (Cincinnati) P M 416, 406, 4; A M 438, 410, 436. 414 ends Indianapolis 12.40 ("P M" on its lve. line); 436 starts Indianapolis *7.10 a.m.
+# Names: 414 Indianapolis Mail; 416 Cincinnati Special; 406 Carolina Special; 4 The James Whitcomb Riley (All Seats Reserved. No Extra Charge.); 438 Cincinnati Night Express; 410 Royal Palm.
+# EXPLANATION OF SIGNS (page 199, its own key): * Daily; † daily, except Sunday; ¶ daily, except Monday. b Stops on signal to receive revenue passengers. f Stops on signal to receive or discharge
+# revenue passengers. h Stops to leave revenue passengers from points south of Kankakee. i Stops only to discharge passengers. j Stops on signal to leave revenue passengers from Indianapolis and
+# beyond. n Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on Sunday stops regularly. r Stops on signal
+# Sunday only to discharge revenue passengers. s Stops Sunday only. t Stops to receive revenue passengers for Kankakee or Chicago and beyond. u Stops on signal to discharge revenue passengers from
+# Cincinnati and receive revenue passengers for Chicago. x Stops on signal daily, except Sunday, to receive or discharge revenue passengers; regular stop Sunday. y Stops on signal daily, except Sunday,
+# to receive or discharge revenue passengers. z Stops regularly on week-days; on Sunday stops on signal. ♯ Stops on signal to leave revenue passengers from points south of Cincinnati. ♮ Stops on
+# signal to receive revenue passengers for Indianapolis and beyond. ● Stops on signal to take revenue passengers for points south of Kankakee. ■ Stops regularly, but only to receive passengers.
+# + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: 416 Beaverville r11.01 (r = stops Sunday only to discharge); 406 Batesville n6.45. 4's ■ at Woodlawn and Kankakee.
+#train col=No414 num=414 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger name="Indianapolis Mail" note="Chicago - Indianapolis, all stops."
+#train col=No416 num=416 dir=down days=daily kind=passenger name="Cincinnati Special" links="12-416 from St. Louis, Table 16"
+#train col=No406 num=406 dir=down days=daily kind=passenger name="Carolina Special" links="24-406 from St. Louis, Table 16"
+#train col=No4 num=4 dir=down days=daily kind=passenger name="The James Whitcomb Riley" note="All Seats Reserved. No Extra Charge."
+#train col=No438 num=438 dir=down days=daily kind=passenger name="Cincinnati Night Express"
+#train col=No410 num=410 dir=down days=daily kind=passenger name="Royal Palm" links="446-410 / 434-410 from St. Louis, Table 16"
+#train col=No436 num=436 dir=down days=daily kind=passenger note="Indianapolis - Cincinnati, all stops."
+mile,station,principal,prov,tz,No414,No416,No406,No4,No438,No410,No436
+302.5,Chicago (Central Station),1,IL,C,lv 7.15a[†],lv 9.35a[*],lv 1.00p[*],lv 4.20p[*],lv 9.20p[*],lv 11.45p[*],
+296.0,Woodlawn (63d Street),0,IL,C,7.26a,9.45a,1.11p,4.30p[■],9.30p,11.56p,
+289.4,Kensington,0,IL,C,7.34a[●],-,-,-,9.39p[●],-,
+283.9,Harvey,0,IL,C,-,-,-,-,9.47p[●],-,
+248.1,Kankakee,1,IL,C,8.30a,10.42a,2.10p,5.25p[■],10.40p,1.05a,
+243.8,Aroma Park,0,IL,C,8.38a,-,-,-,-,-,
+237.6,St. Anne,0,IL,C,8.46a,-,-,-,-,-,
+231.9,Beaverville,0,IL,C,8.53a,11.01a[r],-,-,-,-,
+226.6,Donovan,0,IL,C,9.01a,-,-,-,-,-,
+222.4,Iroquois,0,IL,C,9.08a,-,-,-,-,-,
+218.3,Sheldon,0,IL,C,9.20a,-,-,-,11.15p,-,
+213.2,Raub,0,IN,C,9.27a,-,-,-,-,-,
+210.5,Sheff,0,IN,C,f9.30a,-,-,-,-,-,
+208.2,Earl Park,0,IN,C,9.35a,-,-,-,-,-,
+201.5,Fowler,0,IN,C,9.45a,-,-,-,11.37p,-,
+198.2,Swanington,0,IN,C,9.51a,-,-,-,-,-,
+196.0,Atkinson,0,IN,C,-,-,-,-,-,-,
+191.9,Templeton,0,IN,C,10.01a,-,-,-,-,-,
+173.3,Lafayette,1,IN,C,10.46a,12.20p,3.35p,6.40p,12.20a,2.40a,
+165.2,North Crane,0,IN,C,-,-,-,-,-,-,
+161.0,Stockwell,0,IN,C,11.02a,-,-,-,-,-,
+157.5,Clark's Hill,0,IN,C,11.08a,-,-,-,-,-,
+152.6,Colfax,0,IN,C,11.18a,-,-,-,-,-,
+146.8,Thorntown,0,IN,C,11.28a,-,-,-,1.01a,-,
+142.7,Hazelrigg,0,IN,C,f11.36a,-,-,-,-,-,
+137.6,Lebanon,0,IN,C,11.48a,-,4.17p,-,1.19a,-,
+129.9,Whitestown,0,IN,C,11.58a,-,-,-,-,-,
+124.5,Zionsville,0,IN,C,12.07p,-,-,-,-,-,
+119.7,Augusta,0,IN,C,12.17p,-,-,-,-,-,
+108.9,Indianapolis,1,IN,C,ar 12.40p,ar 1.35p / lv 1.45p,ar 5.05p / lv 5.20p,ar 7.50p / lv 8.00p,ar 2.15a / lv 2.30a,ar 4.10a / lv 4.20a,lv 7.10a[*]
+103.0,Beech Grove,0,IN,C,,-,-,-,-,-,-
+95.9,Acton,0,IN,C,,-,-,-,-,-,f7.30a
+88.6,Fairland,0,IN,C,,-,-,-,-,-,7.39a
+82.1,Shelbyville,0,IN,C,,2.20p,5.58p,-,3.13a,-,7.50a
+74.6,Waldron,0,IN,C,,-,-,-,-,-,f8.01a
+72.0,St. Paul,0,IN,C,,-,-,-,-,-,f8.05a
+67.1,Adams,0,IN,C,,-,-,-,-,-,f8.10a
+62.1,Greensburg,0,IN,C,,2.48p,6.26p,-,3.51a,5.26a,8.25a
+57.9,McCoy,0,IN,C,,-,-,-,-,-,-
+53.3,New Point,0,IN,C,,-,-,-,-,-,8.38a
+47.1,Batesville,0,IN,C,,3.08p,6.45p[n],-,4.16a,-,8.50a
+44.5,Morris,0,IN,C,,-,-,-,-,-,8.57a
+41.1,Spades,0,IN,C,,-,-,-,-,-,-
+39.2,Sunman,0,IN,C,,-,-,-,-,-,9.10a
+36.1,Weisburg,0,IN,C,,-,-,-,-,-,-
+30.7,Bonnell,0,IN,C,,-,-,-,-,-,-
+27.2,Guilford,0,IN,C,,-,-,-,-,-,9.28a
+21.6,Lawrenceburg Junction,0,IN,C,,3.37p,7.15p[j],-,4.50a[j],6.15a[j],9.40a
+18.8,Elizabethtown,0,OH,E,,-,-,-,-,-,-
+17.0,Valley Junction,0,OH,E,,-,-,-,-,-,-
+15.4,Cleves,0,OH,E,,-,-,-,-,-,10.48a
+14.6,North Bend,0,OH,E,,-,-,-,-,-,-
+13.6,Griffith,0,OH,E,,-,-,-,-,-,-
+12.9,Sekitan,0,OH,E,,-,-,-,-,-,-
+12.4,Addyston,0,OH,E,,-,-,-,-,-,-
+11.3,Fern Bank,0,OH,E,,-,-,-,-,-,-
+9.9,Delhi,0,OH,E,,-,-,-,-,-,-
+0,Cincinnati (Union Terminal),1,OH,E,,ar 5.10p,ar 9.05p,ar 10.50p,ar 6.30a,ar 7.50a,ar 11.25a
