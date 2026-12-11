@@ -1,0 +1,49 @@
+# New York Central (Big Four) Table 17, "Indianapolis and Springfield", Official Guide, April 25, 1948, page 197 (scan og1948_mc/t17_p197.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). No. 222 reads down, No. 223 up; both headed □ (key: Motor train between Indianapolis and Springfield). Central time Indianapolis - Crete, "(Eastern time.)"
+# printed above Glen Karn: Glen Karn - Springfield Eastern. A M / P M: 222 A M at the head, P M at the foot (12.05 Savona on); 223 P M at both ends.
+# EXPLANATION OF SIGNS (page 197's key) (page 197, printed sideways beside Table 17; the page's own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. b Stops on signal to discharge
+# revenue passengers from beyond Indianapolis. e Stops on signal to discharge revenue passengers from St. Louis and beyond. f Stops on signal to receive or discharge revenue passengers.
+# g Stops on signal to receive revenue passengers. i Stops only to discharge revenue passengers. j Stops on signal to discharge revenue passengers from Indianapolis and beyond. k Saturday only.
+# l The Indianapolis-St. Louis section stops on signal at Galion and Marion to discharge revenue passengers from Cleveland and beyond, also to receive revenue passengers for Indianapolis and beyond.
+# n Stops on signal to receive or discharge revenue passengers. o Stops on signal to discharge revenue passengers from Indianapolis and beyond and to receive revenue passengers for Cleveland or
+# Cincinnati and beyond. p Stops on signal to discharge revenue passengers from Cleveland and beyond and to receive revenue passengers for St. Louis. r Stops on signal Sunday only to receive revenue
+# passengers. s Stops Sunday only. t Stops on signal to discharge revenue passengers from St. Louis and beyond, and to receive revenue passengers for Indianapolis and beyond. u Stops on signal Sunday
+# only to receive or discharge revenue passengers. v Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on
+# Sunday stops regularly. y Stops on signal to receive revenue passengers for St. Louis. □ Motor train between Indianapolis and Springfield. ♯ Stops on signal to discharge revenue passengers from points
+# south of Cincinnati. ♮ Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. ■ This train does not carry baggage. ● Stops on signal to discharge revenue
+# passengers from points east of Indianapolis. √ Stops to discharge passengers from Mattoon and beyond. + Coupon stations. (Read from the sideways strip at low resolution: wording of the longer
+# entries to be checked against the scan; the letters are certain.) Also on the strip: "For Local Service between St. Louis and Indianapolis, see Table 13. For additional service between Galion and
+# Cleveland, see Table 18."
+# UNSURE: none beyond the time change (Crete 10.43 C.T. - Glen Karn 11.50 E.T.: 7 minutes).
+#train col=No222 num=222 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="Motor train (□), daily except Sunday."
+#train col=No223 num=223 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="Motor train (□), daily except Sunday."
+mile,station,principal,prov,tz,No222,No223
+0,Indianapolis,1,IN,C,lv 8.15a[†],ar 7.00p
+14.5,Mt. Comfort,0,IN,C,8.48a,f6.14p
+18.6,Mohawk,0,IN,C,f8.55a,f6.07p
+21.4,Maxwell,0,IN,C,f9.02a,f6.01p
+27.0,Willow Branch,0,IN,C,f9.08a,f5.53p
+31.2,Wilkinson,0,IN,C,9.15a,5.47p
+32.9,Shirley,1,IN,C,9.20a,5.43p
+36.0,Kennard,0,IN,C,9.27a,5.37p
+44.3,New Castle,1,IN,C,9.44a,5.20p
+49.5,Messick,0,IN,C,-,-
+52.5,Mooreland,0,IN,C,9.59a,5.10p
+56.6,Losantville,0,IN,C,10.07a,f5.02p
+60.1,Modoc,0,IN,C,10.14a,4.56p
+65.7,Carlos City,0,IN,C,10.24a,f4.47p
+70.5,Lynn,1,IN,C,10.34a,4.39p
+75.3,Crete,0,IN,C,f10.43a,f4.30p
+79.7,Glen Karn,0,OH,E,11.50a,5.23p
+84.2,Clark,0,OH,E,f,f
+88.1,Savona,1,OH,E,12.05p,5.09p
+93.9,Arcanum,1,OH,E,12.15p,4.59p
+97.4,Pitsburg,0,OH,E,12.21p,4.48p
+101.4,Laura,0,OH,E,12.28p,4.40p
+105.6,Ludlow Falls,1,OH,E,12.35p,4.32p
+108.9,Kessler,0,OH,E,f12.40p,f4.26p
+115.0,Troy,1,OH,E,12.50p,4.15p
+119.1,Grayson,0,OH,E,f,f
+124.6,Brown,0,OH,E,-,-
+126.5,New Carlisle,0,OH,E,1.10p,3.52p
+139.0,Springfield,1,OH,E,ar 1.45p,lv 3.30p[†]

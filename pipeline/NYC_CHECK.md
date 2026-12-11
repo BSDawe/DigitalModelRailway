@@ -143,10 +143,16 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   Fix queued: add them to on_thb_t056p.csv at the next rebuild (Brendan to confirm).
 - Not entered, as before: the Smithville - Dunnville rows (bus: "Dunnville - Bus Service" box), the Silverdale "Ψ" bus connection, the Niagara Falls connecting rows.
 
+## Tables 16 and 17 (Big Four St. Louis - Indianapolis - Cincinnati; Indianapolis - Springfield; on_nycfull_t016.csv, t017.csv; transcribed by Claude)
+
+- [ ] Table 16 headings are pairs (446-410, 434-410, 24-406, 12-416; up 415-423, 405-407, 443-431, 437-427): the number changes at Indianapolis. 446 and 434 both become No. 410 (joined at
+  Indianapolis). 24 and 12 run on to Cleveland as themselves (Tables 13 / 15), so 406 and 416 are the Cincinnati parts: through cars / a split at Indianapolis?
+- Speed and backward-time flags all come from the Central / Eastern change (as printed). Table 17: motor trains 222 / 223, weekdays.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
-- [ ] p. 197 (Table 15 DONE 11 Dec 2026): Table 15 (Indianapolis - Cleveland, both directions), Table 16 (St. Louis - Cincinnati, both directions), Table 17 (Indianapolis - Springfield, motor train 222 / 223), and the page's EXPLANATION OF SIGNS (sideways strip). Scans og1948_mc/t15_p197.png, t16_p197.png, t17_p197.png, p197_signs.png. The strip also says: local service St. Louis - Indianapolis see Table 13; additional service Galion - Cleveland see Table 18.
+- [x] p. 197 (Tables 15, 16, 17 DONE 11 Dec 2026): Table 15 (Indianapolis - Cleveland, both directions), Table 16 (St. Louis - Cincinnati, both directions), Table 17 (Indianapolis - Springfield, motor train 222 / 223), and the page's EXPLANATION OF SIGNS (sideways strip). Scans og1948_mc/t15_p197.png, t16_p197.png, t17_p197.png, p197_signs.png. The strip also says: local service St. Louis - Indianapolis see Table 13; additional service Galion - Cleveland see Table 18.
 - [ ] p. 198: Table 18 (Cincinnati - Columbus - Cleveland, both directions), Table 19 (Cincinnati - Springfield - Bellefontaine - Toledo - Detroit, both directions), and the page's EXPLANATION OF SIGNS. Scans og1948_mc/t18_p198_down.png, t18_p198_up.png, t19_p198.png, p198_signs.png.
 - [ ] p. 199: Table 21 (Cincinnati - Indianapolis - Chicago, both directions), Table 22 (Indianapolis - Anderson - Wabash - Elkhart, 418-140 / 139-423), and the page's EXPLANATION OF SIGNS. Scans og1948_mc/t21_p199.png, t22_p199_signs.png. (No Table 20 received: check whether there is one.)
 - [ ] p. 200: Royal Palm / Ponce de Leon through schedule (NYC - Southern - Seaboard / FEC, Chicago, Detroit, Buffalo - Cincinnati - Jacksonville - Miami / St. Petersburg). Scan og1948_mc/p200_royal_palm_ponce_de_leon.png. Brendan: probably superseded by the railways' own tables: NOT to transcribe now; keep as a check on the through running (the NYC parts agree with Tables 18, 19, 21?).
