@@ -1,0 +1,59 @@
+# Peoria & Eastern Railway (NYC subsidiary; Brendan, 11 Dec 2026: draw as NYC, label P&E), New York Central Table 24, "Peoria, Bloomington and Indianapolis", Official Guide, April 25, 1948, page 201
+# (Brendan's scan, private repo scans/og1948_mc/t24_p201.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Central time. 44 and 12 read down; 11 and 43 read up (dir=up).
+# A M / P M: heads P M 44, A M 12, P M 11, A M 43; foot A M 44, P M 12, A M 11 (Indianapolis †11.50), A M 43 (*12.15).
+# EXPLANATION OF SIGNS (page 201, its own key, printed sideways beside Table 26): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. f Stops on signal to receive or discharge
+# passengers. i Stops on signal to receive revenue passengers for Chicago or Indianapolis and beyond. k Saturday only. n Stops on signal to discharge revenue passengers from Harrisburg and beyond, and to
+# receive revenue passengers for Chicago or Indianapolis and beyond. p Stops on signal to receive revenue passengers for Danville and beyond. q Makes regular stop week-days; stops on signal Sunday to
+# receive passengers for Danville and beyond. r Stops on signal to discharge revenue passengers from Chicago or Indianapolis and beyond, and to receive revenue passengers for Harrisburg and beyond.
+# □ Stops on signal daily, except Sunday, to receive or discharge passengers. √ Regular stop daily, except Sunday. ‡ (double) Stops on signal to discharge passengers from Chicago. # Makes regular stop
+# daily, except Monday; stops on signal Monday only to receive for Danville and beyond. ■ Regular stop week-days; on Sunday stops on signal. ● Stops on signal to receive or discharge revenue
+# passengers only. + Coupon stations. (car) Rail-Auto Service available at this point. (Wording read from a sideways strip at low resolution: letters certain, long entries to be checked.)
+# UNSURE: the ● signs (12 at many small stations; 44 Tremont, Mackinaw, Lilly, Mahomet); 12 and 11 at Muncie print "●" with no time (written [●]).
+#train col=No44 num=44 dir=down days=daily kind=passenger note="Peoria & Eastern."
+#train col=No12 num=12 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Peoria & Eastern."
+#train col=No11 num=11 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Peoria & Eastern."
+#train col=No43 num=43 dir=up days=daily kind=passenger note="Peoria & Eastern."
+mile,station,principal,prov,tz,No44,No12,No11,No43
+0,Peoria (Union Station),1,IL,C,lv 8.00p[*],lv 7.05a[†],ar 5.55p,ar 7.05a
+9.0,Pekin,1,IL,C,8.30p,7.28a,5.30p,6.40a
+16.3,Leslie,0,IL,C,-,-,-,-
+18.0,Tremont,0,IL,C,8.47p[●],7.43a,5.10p,6.13a
+22.7,Menert,0,IL,C,-,-,-,-
+25.2,Mackinaw,1,IL,C,8.56p[●],7.53a,5.00p,-
+29.1,Lilly,0,IL,C,9.05p[●],8.03a[●],4.54p[●],-
+32.1,Woodruff,0,IL,C,-,-,-,-
+34.9,Danvers,0,IL,C,9.14p,8.13a,4.44p,-
+44.7,Alton Crossing,1,IL,C,9.44p,8.24a,4.34p,5.36a
+45.6,Bloomington,1,IL,C,9.54p,8.33a,4.27p,5.10a
+52.7,Gillum,0,IL,C,-,-,-,-
+54.4,Downs,0,IL,C,-,8.46a[●],4.03p,-
+58.5,Ford Woods,0,IL,C,-,-,-,-
+60.9,Le Roy,0,IL,C,10.18p,8.56a,3.55p,4.45a[●]
+65.1,Empire,0,IL,C,-,-,-,-
+70.0,Farmer City,1,IL,C,10.31p,9.06a,3.44p,4.32a
+73.0,Harris,0,IL,C,-,-,3.37p[●],-
+77.7,Mansfield,1,IL,C,10.42p,9.16a,3.32p,4.20a
+83.4,Mahomet,0,IL,C,10.50p[●],9.23a[●],3.24p,4.12a[●]
+88.0,Rising,0,IL,C,-,-,-,-
+93.2,Champaign,1,IL,C,11.22p,9.46a,3.10p,3.58a
+95.3,Urbana,1,IL,C,11.32p,9.54a,2.58p,3.35a
+100.6,Mayview,0,IL,C,-,10.04a[●],2.47p[●],-
+103.6,St. Joseph,0,IL,C,-,10.08a[●],2.43p[●],-
+108.8,Ogden,0,IL,C,f11.54p,10.17a[●],2.35p[●],f3.15a
+113.3,Fithian,0,IL,C,-,10.22a[●],2.28p[●],-
+114.5,Muncie,0,IL,C,-,[●],[●],-
+118.3,Oakwood,0,IL,C,-,10.30a[●],2.20p[●],-
+126.4,Danville,1,IL,C,12.35a,10.46a,2.08p,2.55a
+134.9,Foster,0,IN,C,-,-,-,-
+139.2,Covington,0,IN,C,12.59a,11.06a,1.36p,2.11a
+146.7,Veedersburg,1,IN,C,1.18a,11.23a,1.24p,1.56a
+152.1,Hillsborough,0,IN,C,-,11.33a,1.11p,-
+157.4,Waynetown,0,IN,C,-,11.41a,1.03p,1.40a[●]
+167.6,Crawfordsville,0,IN,C,2.15a,12.01p,12.50p,1.20a
+173.6,Linnsburg,0,IN,C,-,-,-,-
+178.6,New Ross,1,IN,C,-,-,12.32p[●],-
+183.7,Jamestown,0,IN,C,-,-,12.26p[●],-
+189.1,Lizton,0,IN,C,-,-,-,-
+193.5,Pittsboro,0,IN,C,-,-,-,-
+197.4,Brownsburg,0,IN,C,-,-,12.11p[●],-
+211.4,Indianapolis (Union Station),1,IN,C,ar 3.30a,ar 1.10p,lv 11.50a[†],lv 12.15a[*]

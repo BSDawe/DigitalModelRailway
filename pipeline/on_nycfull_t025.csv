@@ -1,0 +1,76 @@
+# New York Central (Big Four, CCC&StL; Brendan 11 Dec 2026: not P&E, it meets the P&E only at Danville) Table 25, "Cairo - Harrisburg - Danville and Chicago", Official Guide, April 25, 1948, page 201
+# (Brendan's scan, private repo scans/og1948_mc/t25_p201.png, printed sideways). FULL transcription of the passenger part, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Central time.
+# Left out: Cairo - Harrisburg (16 stations, "Freight Service only." both ways) and Evansville - Cynthiana - Johnson - Mt. Carmel ("Fht Service only."). Miles from Cairo as printed (down column);
+# the up column prints miles from Danville (0) / to Cairo.
+# Headings "462-63" (down; P M at Harrisburg, A M at Chicago) and "62-463" (up; P M at Chicago, A M at Harrisburg): 462 / 463 south of Danville, 63 / 62 north (number change at Danville, one train).
+# EXPLANATION OF SIGNS (page 201, its own key, printed sideways beside Table 26): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. f Stops on signal to receive or discharge
+# passengers. i Stops on signal to receive revenue passengers for Chicago or Indianapolis and beyond. k Saturday only. n Stops on signal to discharge revenue passengers from Harrisburg and beyond, and to
+# receive revenue passengers for Chicago or Indianapolis and beyond. p Stops on signal to receive revenue passengers for Danville and beyond. q Makes regular stop week-days; stops on signal Sunday to
+# receive passengers for Danville and beyond. r Stops on signal to discharge revenue passengers from Chicago or Indianapolis and beyond, and to receive revenue passengers for Harrisburg and beyond.
+# □ Stops on signal daily, except Sunday, to receive or discharge passengers. √ Regular stop daily, except Sunday. ‡ (double) Stops on signal to discharge passengers from Chicago. # Makes regular stop
+# daily, except Monday; stops on signal Monday only to receive for Danville and beyond. ■ Regular stop week-days; on Sunday stops on signal. ● Stops on signal to receive or discharge revenue
+# passengers only. + Coupon stations. (car) Rail-Auto Service available at this point. (Wording read from a sideways strip at low resolution: letters certain, long entries to be checked.)
+# UNSURE: 462 Texas City sign r or i (9.12); 62's double-dagger-like sign at Cook and Ade (written ‡‡: "Stops on signal to discharge passengers from Chicago"); many n / r flag signs as printed.
+#train col=No462 num=462 dir=down days=daily kind=passenger links="same 63 at Danville" note="Heading 462-63: No. 462 Harrisburg - Danville, No. 63 Danville - Chicago (La Salle St.)."
+#train col=No62 num=62 dir=up days=daily kind=passenger links="same 463 at Danville" note="Heading 62-463: No. 62 Chicago - Danville, No. 463 Danville - Harrisburg."
+mile,station,principal,prov,tz,No462,No62
+70.0,Harrisburg,1,IL,C,lv 8.50p[*],ar 8.25a
+77.5,Eldorado,1,IL,C,9.05p,7.45a
+82.7,Texas City,0,IL,C,9.12p[r],-
+90.6,Norris City,1,IL,C,9.25p,7.20a
+102.8,Carmi,1,IL,C,9.48p,7.02a
+110.0,Crossville,0,IL,C,9.56p,6.41a
+118.0,Grayville,1,IL,C,10.05p,6.30a
+122.9,Cowling,0,IL,C,10.17p[i],-
+127.8,Keensburg,0,IL,C,10.25p[i],6.15a
+134.9,Mt. Carmel,1,IL,C,ar 10.40p / lv 10.50p,ar 5.50a / lv 6.00a
+139.8,Patton,0,IL,C,10.57p[n],5.40a[r]
+143.5,Allendale,0,IL,C,f11.04p,5.35a
+149.0,St. Francisville,1,IL,C,f11.14p,5.28a
+154.1,Billet,0,IL,C,11.20p[n],5.20a[r]
+159.2,Lawrenceville,1,IL,C,11.28p,5.13a
+163.9,Pinkstaff,0,IL,C,11.34p[n],5.00a[r]
+166.9,Birds,0,IL,C,11.38p[n],4.56a
+171.4,Flat Rock,0,IL,C,f11.44p,4.49a
+175.4,Duncanville,0,IL,C,-[n],-[r]
+179.5,Robinson,1,IL,C,11.57p,4.34a
+184.1,Trimble,0,IL,C,12.02a[n],4.22a[r]
+188.0,Hutsonville,0,IL,C,12.07a[n],4.17a
+192.1,West York,0,IL,C,12.14a[n],4.06a[r]
+195.3,West Union,0,IL,C,f12.21a,4.01a
+202.2,Ernst,0,IL,C,12.30a[n],3.51a[r]
+207.7,Marshall,1,IL,C,12.42a,3.42a
+223.3,Paris,1,IL,C,ar 1.12a / lv 1.55a,ar 2.45a / lv 3.15a
+229.7,Wetzel,0,IL,C,2.07a[n],2.28a[r]
+230.8,Horace,0,IL,C,-[n],-[r]
+233.2,Edgar,0,IL,C,-[n],-[r]
+236.7,Chrisman,1,IL,C,2.18a[n],2.19a[r]
+243.4,Ridge Farm,1,IL,C,2.28a[n],2.09a[r]
+245.3,Vermilion Grove,0,IL,C,-[n],-[r]
+249.0,Georgetown,0,IL,C,2.39a[n],1.55a[r]
+253.6,Westville,0,IL,C,-[n],-[r]
+260.4,Danville,1,IL,C,ar 3.30a / lv 3.30a,ar 1.33a / lv 1.33a
+275.2,Sloan,0,IN,C,3.49a[√],-
+279.7,Stewart,0,IN,C,3.58a,-
+283.5,Tab,0,IN,C,4.05a,-
+289.4,Handy,1,IN,C,4.13a[□],-
+293.9,Dunn,0,IN,C,-,-
+297.7,Free,0,IN,C,-,-
+303.5,Sheff,1,IN,C,-,-
+308.0,Kentland,0,IN,C,5.00a,12.16a[#]
+314.8,Ade,0,IN,C,5.08a,12.07a[‡‡]
+320.2,Morocco,0,IN,C,5.25a[■],11.59p[q]
+331.2,Conrad,0,IN,C,-,-
+333.4,Lake Village,0,IN,C,5.42a,f11.42p
+336.9,Schneider,1,IN,C,5.50a[■],11.37p[q]
+341.6,Belshaw,0,IN,C,-,-
+343.9,North Hayden,0,IN,C,-,-
+350.0,Cook,0,IN,C,f6.07a,11.20p[‡‡]
+354.6,St. John,0,IN,C,-,-
+362.3,Highlands,1,IN,C,-,-
+365.5,Gibson,1,IN,C,6.28a[■],10.57p[q]
+369.5,Indiana Harbor,1,IN,C,6.42a,10.46p
+372.1,Whiting,0,IN,C,-,10.41p[p]
+377.1,South Chicago,0,IL,C,-,-
+382.2,Englewood,1,IL,C,7.10a,10.29p
+388.9,Chicago (La Salle St. Station),1,IL,C,ar 7.25a,lv 10.15p[*]
