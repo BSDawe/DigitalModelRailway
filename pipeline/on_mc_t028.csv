@@ -1,0 +1,38 @@
+# New York Central (Michigan Central) Table 28, "Chicago - Lansing - Saginaw - Bay City (Via Jackson)", Official Guide, April 25, 1948, page 202 (Brendan's scan, private repo
+# scans/og1948_mc/t28_p202.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Chicago - Jackson printed as a connecting leg (C.T. at Chicago, E.T. at Jackson; Jackson -
+# Bay City Eastern); its miles 209.4 (Chicago - Jackson) are entered as -209.4 ONLY to order the rows. Miles from Jackson as printed.
+# Heading 360 / 351 (down: No. 360 Chicago 8.05 p.m. - Jackson 1.30 a.m., No. 351 Jackson *2.00 a.m. - Bay City 6.00 a.m.: one through run, number changing at Jackson). Up: No. 352 Bay City *9.30 p.m. - Jackson
+# 12.55 a.m., then No. 345 († weekdays, Jackson 1.20 a.m. - Chicago 5.55 a.m.) or No. 347 (§ Sunday, Jackson 2.15 - Chicago 7.20 a.m.): 345 / 347 are the main-line trains (Table 6) the 352 connects with.
+# EXPLANATION OF SIGNS (page 202, its own key): * Daily; † daily, except Sunday. ‡ Daily, except Saturday. d Stops to leave revenue passengers from Belleville and beyond. f Stops on signal to receive or
+# discharge passengers. h Stops on signal to receive passengers only. n Stops to leave from Kingston and beyond. r Carries passengers in Pullman cars only. s Stops Sunday only. u Stops Sunday to take or
+# leave passengers; daily, except Sunday, to take for points beyond Toronto. x Stops on signal to take revenue passengers for Toronto and beyond. z Stops to take for Cornwall and west. ⊡ (boxed) Passengers
+# to or from Hot Springs ... limousine service (Table 31). ♯ Stops on signal to take for Montreal or beyond. + Coupon stations.
+# UNSURE: none. (A M at the heads of 351, 345, 347, 352 at Jackson; 352 P M at Bay City.)
+#train col=No360 num=360 dir=down days=daily kind=passenger links="same 351 at Jackson" note="No. 360 Chicago - Jackson, No. 351 Jackson - Bay City."
+#train col=No352 num=352 dir=up days=daily kind=passenger links="cars 345 / 347 at Jackson?" note="Bay City - Jackson; at Jackson No. 345 (weekdays) or 347 (Sunday) to Chicago."
+#train col=No345 num=345 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Jackson - Chicago as printed with Table 28 (Michigan Central main line, Table 6)."
+#train col=No347 num=347 dir=up days="Sun" kind=passenger note="Jackson - Chicago as printed with Table 28 (Michigan Central main line, Table 6)."
+mile,station,principal,prov,tz,No360,No352,No345,No347
+-209.4,Chicago (Central Station),1,IL,C,lv 8.05p[*],,ar 5.55a,ar 7.20a
+0,Jackson,1,MI,E,ar 1.30a / lv 2.00a[*],ar 12.55a,lv 1.20a[†],lv 2.15a[§]
+10.4,Rives Junc.,1,MI,E,-,-,,
+15.5,Leslie,0,MI,E,-,-,,
+20.6,Eden,0,MI,E,-,-,,
+25.0,Mason,0,MI,E,-,-,,
+30.3,Holt,0,MI,E,-,-,,
+36.9,Lansing,1,MI,E,3.10a,11.59p,,
+45.0,Bath,0,MI,E,-,-,,
+52.1,Laingsburg,0,MI,E,-,-,,
+58.5,Bennington,0,MI,E,-,-,,
+63.6,Owosso,1,MI,E,4.05a,11.10p,,
+70.2,Henderson,0,MI,E,-,-,,
+74.2,Oakley,0,MI,E,-,-,,
+78.1,Chesaning,0,MI,E,f4.30a,f10.48p,,
+82.9,Fergus,0,MI,E,-,-,,
+85.7,St. Charles,0,MI,E,f4.45a,f10.38p,,
+89.7,Garfield,0,MI,E,-,-,,
+95.0,Paines,1,MI,E,-,-,,
+101.5,Saginaw (Gen. Av.),1,MI,E,5.30a,10.10p,,
+105.1,Zilwaukee,0,MI,E,-,-,,
+112.6,Salzburg,0,MI,E,-,-,,
+115.3,Bay City,1,MI,E,ar 6.00a,lv 9.30p[*],,
