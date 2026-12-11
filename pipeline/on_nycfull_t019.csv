@@ -1,0 +1,51 @@
+# New York Central (Big Four) Table 19, "Cincinnati and Toledo - Detroit", Official Guide, April 25, 1948, page 198 (scan og1948_mc/t19_p198.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Cincinnati. 302 and 312 read down; 303 and 309 read up (dir=up). Springfield, Bellefontaine, Toledo print arr. / lve. lines (one row;
+# for the up trains the lower line is the arrival). Names: 302 Michigan Special; 312 Ponce De Leon; 303 Ponce De Leon; 309 Ohio Special. A M / P M: heads P M 302, A M 312, P M 303, A M 309; foot A M 302,
+# P M 312, A M 303 (Detroit *11.00), P M 309 (Detroit *11.40).
+# EXPLANATION OF SIGNS (page 198, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. b Stops on signal to discharge revenue passengers from
+# Cleveland and to receive revenue passengers for Cincinnati. c Stops on signal to receive or discharge revenue passengers only. d Stops on signal to discharge revenue passengers from Bellefontaine and
+# beyond and receive revenue passengers for Toledo and beyond. f Stops on signal to receive or discharge passengers. g Stops on signal to receive revenue passengers for Urbana and beyond. h Stops on
+# signal to receive revenue passengers for Cincinnati or Indianapolis and beyond. i Stops to discharge revenue passengers from Springfield and beyond. j Stops on signal to discharge passengers from
+# Columbus and beyond and to receive passengers for Cleveland. k Saturday only. n Stops on signal to discharge revenue passengers from Cleveland and beyond. r Stops on Sunday to receive or discharge
+# revenue passengers. t Stops to discharge passengers from Dayton and beyond and from DeGraff and beyond, and to receive passengers for Fostoria and beyond. z Stops on signal to discharge revenue
+# passengers from points south of Galion. ● Stops on signal to discharge revenue passengers from Toledo and beyond and to receive revenue passengers for Winton Place and beyond. ◆ This train does not
+# carry baggage. ♮ Stops on signal to receive passengers for Cleveland and beyond. ♯ Stops on signal to discharge revenue passengers from Cincinnati and to receive revenue passengers for Columbus or
+# beyond. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: 312 Belle Centre prints "r t" with no time (two signs, written [r][t]); 302 Fostoria i4.05; 309 Kenton c3.02 (old-style 2); 303 Forest h2.15.
+#train col=No302 num=302 dir=down days=daily kind=passenger name="Michigan Special" links="same 302 Table 18"
+#train col=No312 num=312 dir=down days=daily kind=passenger name="Ponce De Leon" links="same 312 Table 18"
+#train col=No303 num=303 dir=up days=daily kind=passenger name="Ponce De Leon" links="same 303 Table 18"
+#train col=No309 num=309 dir=up days=daily kind=passenger name="Ohio Special" links="same 309 Table 18"
+mile,station,principal,prov,tz,No302,No312,No303,No309
+0,Cincinnati (Union Terminal),1,OH,E,lv 11.30p[*],lv 9.00a[*],ar 5.45p,ar 6.50a
+4.7,Winton Place,0,OH,E,11.41p,9.11a,5.35p,6.34a
+10.1,Lockland,0,OH,E,-,-,-,-
+31.5,Middletown,1,OH,E,12.15a,9.45a,4.58p,5.52a
+36.9,Franklin,0,OH,E,-,-,-,-
+42.3,Miamisburg,0,OH,E,12.27a[g],-,-,5.36a[●]
+44.9,West Carrollton,0,OH,E,-,-,-,-
+52.3,Dayton,1,OH,E,12.48a,10.15a,4.30p,5.20a
+63.6,Osborn,0,OH,E,-,-,-,-
+77.4,Springfield,1,OH,E,ar 1.20a / lv 1.30a,ar 10.55a / lv 10.55a,ar 3.50p / lv 3.55p,ar 4.30a / lv 4.35a
+84.4,Glen Echo,0,OH,E,-,-,-,-
+86.0,Bowlusville,0,OH,E,-,-,-,-
+92.1,Urbana,0,OH,E,1.51a,11.13a,3.27p,4.08a
+98.2,Lippincotts,0,OH,E,-,-,-,-
+102.3,West Liberty,0,OH,E,-,-,-,-
+110.0,Bellefontaine,1,OH,E,ar 2.15a / lv 2.25a,ar 11.40a / lv 11.50a,ar 3.00p / lv 3.05p,ar 3.35a / lv 3.45a
+116.5,Huntsville,0,OH,E,-,-,-,-
+121.8,Belle Centre,0,OH,E,-,[r][t],-,-
+125.4,Yelverton,0,OH,E,-,-,-,-
+127.3,Silver Creek,0,OH,E,-,-,-,-
+134.1,Kenton,1,OH,E,-,12.17p,2.30p,3.02a[c]
+139.1,Grants,0,OH,E,-,-,-,-
+146.1,Forest,0,OH,E,-,12.29p[d],2.15p[h],-
+150.9,Wharton,0,OH,E,-,-,-,-
+158.5,Carey,0,OH,E,3.35a,12.48p,1.58p,2.36a
+162.9,Adrian,0,OH,E,-,-,-,-
+165.5,Berwick,0,OH,E,-,-,-,-
+177.2,Fostoria,0,OH,E,4.05a[i],1.18p,1.23p,2.12a[c]
+212.7,Toledo,1,OH,E,ar 5.00a / lv 5.20a,ar 2.20p / lv 2.30p,ar 12.25p / lv 12.33p,ar 1.15a / lv 1.25a
+236.3,Monroe,0,MI,E,6.00a,3.12p,11.49a,12.28a
+260.0,Wyandotte,0,MI,E,f6.35a,3.43p,11.21a,12.01a
+270.3,Detroit,1,MI,E,ar 7.00a,ar 4.05p,lv 11.00a[*],lv 11.40p[*]
