@@ -1,0 +1,66 @@
+# New York Central (Big Four) Table 13, "St. Louis, Terre Haute, Indianapolis and Cleveland" (READ UP, right half: Cleveland / Indianapolis to St. Louis), Official Guide, April 25, 1948,
+# page 196 (scan og1948_mc/t13_p196.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Companion: on_nycfull_t013.csv. Rows in the printed order
+# (St. Louis first); these trains read UP (dir=up): Cleveland, then Indianapolis, then up the page to St. Louis. Cleveland (Union Term.) departures E.T.; Indianapolis - St. Louis C.T.
+# A M / P M: at St. Louis (top) A M 427, 41, 431; P M 423, 111, 11, 407. At Indianapolis (foot "Cent. time" line) A M 427, 41, 423, 111, 11, 431; P M 401, 407. At Cleveland: P M 427, 407, 431;
+# A M 41, 423, 111 ("*A M" printed under 111), 11.
+# Names (vertical): 427 The Gateway; 41 The Knickerbocker; 423 St. Louis Express; 111 Southwestern Limited, Oklahoma-Texas Section; 11 Southwestern Limited, Indianapolis-St. Louis Section;
+# 401 Motor Train (Indianapolis - Terre Haute); 407 Cleveland-St. Louis Special; 431 St. Louis Special.
+# Page 196 sign key (printed beside Table 13; the page's general key): * Daily. † Daily, except Sunday. ‡ daily, except Saturday. § Sunday only. a Stops on signal to discharge passengers from Mattoon and beyond. d Stops on signal to discharge revenue passengers from Bellefontaine and beyond and receive revenue passengers for Toledo and beyond. e Stops on signal to discharge revenue passengers from Cleveland or Cincinnati and beyond and to receive revenue passengers for St. Louis. f Stops on signal to receive or discharge passengers. g Stops on signal to discharge passengers from Buffalo and beyond. i Stops on signal to receive or discharge revenue passengers. k Saturday only. o Stops on signal Sunday only to receive or discharge revenue passengers. q Stops to receive revenue passengers for Cincinnati or Indianapolis and beyond. t Stops on signal to discharge revenue passengers from St. Louis and beyond and to receive revenue passengers for Indianapolis and beyond. u Stops on signal to receive revenue passengers for St. Louis. v Stops on signal Sunday only to receive revenue passengers. x Stops to discharge revenue passengers from Indianapolis and beyond or to receive revenue passengers for St. Louis. y Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. z Stops only to discharge passengers. ◆ This train does not carry baggage.
+# UNSURE: 111 Cleveland "y6.37" with "*" under it on the A M line (y = for or from beyond St. Louis); 423 St. Mary of the Woods 11.51 with a ● sign (not in the page key: Table 14's ● note is
+# "discharge revenue passengers from points east of Indianapolis"; filled from that note, a gap-filler, rule 9a); 431 Windsor o4.09, Nokomis u5.00, Livingston i5.51.
+#train col=No427 num=427 dir=up days=daily kind=passenger name="The Gateway" links="same 427 Table 15"
+#train col=No41 num=41 dir=up days=daily kind=passenger name="The Knickerbocker" links="same 41 Table 15; same 307-41 Table 14?"
+#train col=No423 num=423 dir=up days=daily kind=passenger name="St. Louis Express" links="same 423 Table 15"
+#train col=No111 num=111 dir=up days=daily kind=passenger name="Southwestern Limited (Oklahoma-Texas Section)" links="section of 11?; same 111 Table 15 / 10"
+#train col=No11 num=11 dir=up days=daily kind=passenger name="Southwestern Limited (Indianapolis-St. Louis Section)" links="has section 111?; same 11 Table 15 / 10"
+#train col=No401 num=401 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="Motor Train, Indianapolis 2.40 p.m. - Terre Haute 4.35 p.m."
+#train col=No407 num=407 dir=up days=daily kind=passenger name="Cleveland-St. Louis Special" links="same 407 Table 15; same 303-407 Table 14?"
+#train col=No431 num=431 dir=up days=daily kind=passenger name="St. Louis Special" links="same 431 Table 15"
+mile,station,principal,prov,tz,No427,No41,No423,No111,No11,No401,No407,No431
+0,St. Louis (Union Station),1,MO,C,ar 7.25a,ar 11.30a,ar 4.32p,ar 3.55p,ar 4.25p,,ar 10.45p,ar 7.10a
+1.0,Washington Ave.,1,MO,C,7.14a,-,-,-,-,,-,6.59a
+3.5,East St. Louis,1,IL,C,,,,,,,,
+5.9,Venice,0,IL,C,,,,,,,,
+9.0,Granite City,0,IL,C,-,-,3.55p[a],-,-,,-,6.35a
+11.6,Nameoki,0,IL,C,-,-,-,-,-,,-,-
+14.1,Mitchell,0,IL,C,,,,,,,,
+37.4,Livingston,0,IL,C,-,-,-,-,-,,-,5.51a[i]
+58.0,Hillsboro,1,IL,C,-,-,2.45p,-,-,,-,5.24a
+62.9,Irving,0,IL,C,-,-,-,-,-,,-,-
+67.4,Witt,0,IL,C,-,-,-,-,-,,-,-
+72.2,Nokomis,0,IL,C,-,-,-,-,-,,-,5.00a[u]
+76.8,Ohlman,0,IL,C,-,-,-,-,-,,-,-
+80.8,Rosamond,0,IL,C,-,-,-,-,-,,-,-
+85.2,Pana,1,IL,C,-,-,2.08p,-,-,,8.54p[x],-
+91.6,Tower Hill,0,IL,C,-,-,-,-,-,,-,-
+100.9,Shelbyville,1,IL,C,5.15a[e],-,1.35p[f],-,-,,-,-
+105.2,Middlesworth,0,IL,C,-,-,-,-,-,,-,-
+111.8,Windsor,1,IL,C,-,-,-,-,-,,-,4.09a[o]
+117.4,Gays,0,IL,C,-,-,-,-,-,,-,-
+124.0,Mattoon,1,IL,C,4.50a,9.05a,1.15p,1.10p,1.50p,,8.15p,3.50a
+129.9,Loxa,0,IL,C,-,-,-,-,-,,-,-
+134.6,Charleston,1,IL,C,-,-,12.49p,-,-,,-,3.16a
+143.4,Ashmore,0,IL,C,-,-,-,-,-,,-,-
+147.8,Kansas,1,IL,C,-,-,-,-,-,,-,-
+152.9,Dudley,0,IL,C,-,-,-,-,-,,-,-
+156.6,Conlogue,0,IL,C,-,-,-,-,-,,-,-
+161.5,Paris,1,IL,C,-,-,12.14p,-,-,,7.15p,2.31a
+168.2,Vermilion,0,IL,C,-,-,-,-,-,,-,-
+172.3,Sandford,0,IN,C,-,-,-,-,-,,-,-
+176.5,St. Mary of the Woods,0,IN,C,-,-,11.51a[●],-,-,,-,-
+180.6,Terre Haute,1,IN,C,3.40a,8.00a,11.47a,11.55a,12.40p,ar 4.35p,6.50p,2.00a
+185.5,Markles,0,IN,C,-,-,-,-,-,-,-,-
+188.4,Burnett,0,IN,C,-,-,-,-,-,f4.16p,-,-
+192.0,Fontanet,0,IN,C,-,-,-,-,-,4.11p,-,-
+193.6,Coal Bluff,1,IN,C,-,-,-,-,-,4.06p,-,-
+196.6,Perth,0,IN,C,-,-,-,-,-,4.01p,-,-
+199.4,Carbon,0,IN,C,-,-,-,-,-,3.57p,-,-
+203.5,Lena,0,IN,C,-,-,-,-,-,f3.50p,-,-
+213.2,Greencastle,1,IN,C,-,7.27a[g],11.10a,-,-,3.38p,6.10p,1.15a
+219.6,Fillmore,0,IN,C,-,-,-,-,-,3.25p,-,-
+224.4,Reno,0,IN,C,-,-,-,-,-,f3.19p,-,-
+228.4,Hadley,0,IN,C,-,-,-,-,-,f3.13p,-,-
+232.9,Danville,0,IN,C,-,-,-,-,-,3.06p,-,-
+240.3,Avon,0,IN,C,-,-,-,-,-,f2.56p,-,-
+252.2,Indianapolis,1,IN,C,2.20a[*],6.45a[*],10.30a[*],10.35a[*],11.15a[*],lv 2.40p[†],5.30p[*],12.30a[*]
+535.6,Cleveland (Union Term.),1,OH,E,lv 9.50p[*],lv 2.20a[*],lv 3.30a[*],lv 6.37a[y][*],lv 6.50a[*],,lv 12.05p[*],lv 6.10p[*]

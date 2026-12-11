@@ -1,0 +1,65 @@
+# New York Central (Big Four) Table 13, "St. Louis, Terre Haute, Indianapolis and Cleveland" (read down, left half), Official Guide, April 25, 1948, page 196 (Brendan's scan, private repo
+# scans/og1948_mc/t13_p196.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026) per TIMETABLE_READING.md. Companion: on_nycfull_t013r.csv (read up, right half).
+# "For local time of trains between Indianapolis and Cleveland, see following page" (Table 15): the table prints only St. Louis - Indianapolis and the Cleveland (Union Term.) arrival
+# (miles 535.6, Eastern time); Indianapolis - Cleveland calls are in Table 15. Central time to Indianapolis (tz C), Cleveland E.T.
+# Washington Ave. prints no mileage: 1.0 entered ONLY so the file loads (estimate, not printed). East St. Louis, Venice, Mitchell print dots for every train (empty cells); other rows "- -" (written -).
+# Heads: P M over 446, 434, 38, 24; A M over 212, 12. Foot (Indianapolis): A M 402, 446, 434; P M 38, 24, 212, 12. Cleveland foot: A M 446, 38; P M 24, 212, 12. No. 434 and No. 402 print dots at Cleveland.
+# Names (vertical): 446 Cleveland and Cincinnati Special; 38 The Missourian; 24 The Knickerbocker; 212 Southwestern Limited, Texas-Oklahoma Section (◆ under 212: does not carry baggage);
+# 12 Southwestern Limited, New York-Boston Section; 402 Motor Train (Terre Haute - Indianapolis, A M at its head).
+# Page 196 sign key (printed beside Table 13; the page's general key): * Daily. † Daily, except Sunday. ‡ daily, except Saturday. § Sunday only. a Stops on signal to discharge passengers from Mattoon and beyond. d Stops on signal to discharge revenue passengers from Bellefontaine and beyond and receive revenue passengers for Toledo and beyond. e Stops on signal to discharge revenue passengers from Cleveland or Cincinnati and beyond and to receive revenue passengers for St. Louis. f Stops on signal to receive or discharge passengers. g Stops on signal to discharge passengers from Buffalo and beyond. i Stops on signal to receive or discharge revenue passengers. k Saturday only. o Stops on signal Sunday only to receive or discharge revenue passengers. q Stops to receive revenue passengers for Cincinnati or Indianapolis and beyond. t Stops on signal to discharge revenue passengers from St. Louis and beyond and to receive revenue passengers for Indianapolis and beyond. u Stops on signal to receive revenue passengers for St. Louis. v Stops on signal Sunday only to receive revenue passengers. x Stops to discharge revenue passengers from Indianapolis and beyond or to receive revenue passengers for St. Louis. y Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. z Stops only to discharge passengers. ◆ This train does not carry baggage.
+# UNSURE: 434 Windsor sign v (Sunday only to receive) or y; 212 signs y at Mattoon, Terre Haute, Indianapolis (y = for or from beyond St. Louis); 12 Paris and Greencastle t.
+#train col=No402 num=402 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="Motor Train, Terre Haute 7.45 a.m. - Indianapolis 9.40 a.m."
+#train col=No446 num=446 dir=down days=daily kind=passenger name="Cleveland and Cincinnati Special" links="same 446 Table 15" note="Indianapolis - Cleveland in Table 15; also No. 446-312 to Detroit in Table 14 (St. Louis - Indianapolis the same times)."
+#train col=No434 num=434 dir=down days=daily kind=passenger links="same 430 at Indianapolis (Table 14)" note="Ends Indianapolis 4.00 a.m. (dots at Cleveland); continues as No. 430 to Detroit (Table 14)."
+#train col=No38 num=38 dir=down days=daily kind=passenger name="The Missourian" links="same 38 Table 15" note="Indianapolis - Cleveland in Table 15."
+#train col=No24 num=24 dir=down days=daily kind=passenger name="The Knickerbocker" links="same 24 Table 15; same 24 Table 5 / 7?"
+#train col=No212 num=212 dir=down days=daily kind=passenger name="Southwestern Limited (Texas-Oklahoma Section)" links="section of 12?; same 212 Table 15 / 5 / 7" note="◆ does not carry baggage."
+#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited (New York-Boston Section)" links="has section 212?; same 12 Table 15 / 5 / 7"
+mile,station,principal,prov,tz,No402,No446,No434,No38,No24,No212,No12
+0,St. Louis (Union Station),1,MO,C,,lv 11.32p[*],lv 9.00p[*],lv 6.00p[*],lv 1.00p[*],lv 9.45a[*],lv 9.10a[*]
+1.0,Washington Ave.,1,MO,C,,-,-,-,-,-,-
+3.5,East St. Louis,1,IL,C,,,,,,,
+5.9,Venice,0,IL,C,,,,,,,
+9.0,Granite City,0,IL,C,,-,-,-,-,-,-
+11.6,Nameoki,0,IL,C,,-,-,-,-,-,-
+14.1,Mitchell,0,IL,C,,,,,,,
+37.4,Livingston,0,IL,C,,-,9.50p,-,-,-,-
+58.0,Hillsboro,1,IL,C,,-,10.16p,-,-,-,-
+62.9,Irving,0,IL,C,,-,-,-,-,-,-
+67.4,Witt,0,IL,C,,-,-,-,-,-,-
+72.2,Nokomis,0,IL,C,,-,10.33p,-,-,-,-
+76.8,Ohlman,0,IL,C,,-,-,-,-,-,-
+80.8,Rosamond,0,IL,C,,-,-,-,-,-,-
+85.2,Pana,1,IL,C,,-,10.57p,f7.30p,-,-,-
+91.6,Tower Hill,0,IL,C,,-,-,-,-,-,-
+100.9,Shelbyville,1,IL,C,,-,11.14p,-,-,-,-
+105.2,Middlesworth,0,IL,C,,-,-,-,-,-,-
+111.8,Windsor,1,IL,C,,-,11.28p[v],-,-,-,-
+117.4,Gays,0,IL,C,,-,-,-,-,-,-
+124.0,Mattoon,1,IL,C,,1.55a,12.10a,8.17p,3.03p,12.01p[y],11.20a
+129.9,Loxa,0,IL,C,,-,-,-,-,-,-
+134.6,Charleston,1,IL,C,,-,12.30a,-,-,-,-
+143.4,Ashmore,0,IL,C,,-,-,-,-,-,-
+147.8,Kansas,1,IL,C,,-,-,-,-,-,-
+152.9,Dudley,0,IL,C,,-,-,-,-,-,-
+156.6,Conlogue,0,IL,C,,-,-,-,-,-,-
+161.5,Paris,1,IL,C,,-,1.30a,8.50p,-,-,11.51a[t]
+168.2,Vermilion,0,IL,C,,-,-,-,-,-,-
+172.3,Sandford,0,IN,C,,-,-,-,-,-,-
+176.5,St. Mary of the Woods,0,IN,C,,-,-,-,-,-,-
+180.6,Terre Haute,1,IN,C,lv 7.45a[†],2.55a,2.05a,9.17p,3.56p,1.00p[y],12.17p
+185.5,Markles,0,IN,C,f,-,-,-,-,-,-
+188.4,Burnett,0,IN,C,f7.57a,-,-,-,-,-,-
+192.0,Fontanet,0,IN,C,8.02a,-,-,-,-,-,-
+193.6,Coal Bluff,1,IN,C,8.06a,-,-,-,-,-,-
+196.6,Perth,0,IN,C,8.10a,-,-,-,-,-,-
+199.4,Carbon,0,IN,C,8.15a,-,-,-,-,-,-
+203.5,Lena,0,IN,C,f8.21a,-,-,-,-,-,-
+213.2,Greencastle,1,IN,C,8.35a,-,2.50a,-,-,-,12.45p[t]
+219.6,Fillmore,0,IN,C,8.45a,-,-,-,-,-,-
+224.4,Reno,0,IN,C,f8.51a,-,-,-,-,-,-
+228.4,Hadley,0,IN,C,f8.57a,-,-,-,-,-,-
+232.9,Danville,0,IN,C,9.05a,-,-,-,-,-,-
+240.3,Avon,0,IN,C,f9.15a,-,-,-,-,-,-
+252.2,Indianapolis,1,IN,C,ar 9.40a,4.15a,ar 4.00a,10.40p,5.05p,2.20p[y],1.35p
+535.6,Cleveland (Union Term.),1,OH,E,,ar 11.45a,,ar 4.47a,ar 11.07p,ar 9.20p,ar 8.02p
