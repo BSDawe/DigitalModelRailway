@@ -119,6 +119,13 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] The page-197 sign key is a sideways strip at low resolution: the letters are certain, the long wordings to be checked (copied into the file headers).
 - [ ] Speed flags all explained by the Union City time change (as printed).
 
+## TH&B check (Brendan's Official Guide page, 11 Dec 2026; scan og1948_mc/thb_og1948_check.png)
+
+- [ ] Checked against on_thb_t056.csv, on_thb_t056p.csv (pool trains), on_thb_t056w.csv (Waterford), on_cpthb_t056.csv: every time agrees EXCEPT Buffalo (Terrace Station) for the
+  four southbound pool trains, which the Guide prints and the file leaves empty: 382 11.34 p.m., 380 9.03 p.m., 374 3.23 p.m., 372 11.43 a.m. (northbound 371 prints none, as in the file).
+  Fix queued: add them to on_thb_t056p.csv at the next rebuild (Brendan to confirm).
+- Not entered, as before: the Smithville - Dunnville rows (bus: "Dunnville - Bus Service" box), the Silverdale "Ψ" bus connection, the Niagara Falls connecting rows.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
