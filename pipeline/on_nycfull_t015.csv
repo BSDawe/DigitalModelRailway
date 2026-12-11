@@ -1,0 +1,78 @@
+# New York Central (Big Four) Table 15, "Indianapolis and Cleveland" (read down, left half), Official Guide, April 25, 1948, page 197 (Brendan's scan, private repo
+# scans/og1948_mc/t15_p197.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Companion: on_nycfull_t015r.csv (read up). Miles from St. Louis (Indianapolis 252.2).
+# Central time St. Louis - Union City; "(Eastern time.)" under Union City: Ansonia - Cleveland Eastern (tz). Bellefontaine and Galion print arr. / lve. lines (one row each).
+# Heads: St. Louis P M over 38, 24, 434, 446; ■A M over 212; A M over 12. Indianapolis (LEAVE line): P M 38, 304, 418, 24, 212, 12; A M 430, 434, 446. Foot (Cleveland): A M 38, 418, 446; P M 24, 212, 12.
+# Names (vertical): 38 The Missourian; 304 Toledo-Detroit Express; 24 The Knickerbocker; 212 Southwestern Limited, Texas-Oklahoma Section; 12 Southwestern Limited, New York-Boston Section;
+# 446 Cleveland and Cincinnati Special. 304 ends at Bellefontaine (its lve. line prints "A M": on to Toledo in Table 14). 430 (§) and 434 (†) end at Galion (P M printed below), cf. Table 14,
+# where the same Indianapolis departures run on from Bellefontaine to Detroit as No. 312 (a split at Bellefontaine?).
+# EXPLANATION OF SIGNS (page 197, printed sideways beside Table 17; the page's own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. b Stops on signal to discharge
+# revenue passengers from beyond Indianapolis. e Stops on signal to discharge revenue passengers from St. Louis and beyond. f Stops on signal to receive or discharge revenue passengers.
+# g Stops on signal to receive revenue passengers. i Stops only to discharge revenue passengers. j Stops on signal to discharge revenue passengers from Indianapolis and beyond. k Saturday only.
+# l The Indianapolis-St. Louis section stops on signal at Galion and Marion to discharge revenue passengers from Cleveland and beyond, also to receive revenue passengers for Indianapolis and beyond.
+# n Stops on signal to receive or discharge revenue passengers. o Stops on signal to discharge revenue passengers from Indianapolis and beyond and to receive revenue passengers for Cleveland or
+# Cincinnati and beyond. p Stops on signal to discharge revenue passengers from Cleveland and beyond and to receive revenue passengers for St. Louis. r Stops on signal Sunday only to receive revenue
+# passengers. s Stops Sunday only. t Stops on signal to discharge revenue passengers from St. Louis and beyond, and to receive revenue passengers for Indianapolis and beyond. u Stops on signal Sunday
+# only to receive or discharge revenue passengers. v Stops on signal week-days to leave revenue passengers from Indianapolis and beyond; and receive revenue passengers for Cincinnati and beyond; on
+# Sunday stops regularly. y Stops on signal to receive revenue passengers for St. Louis. □ Motor train between Indianapolis and Springfield. ♯ Stops on signal to discharge revenue passengers from points
+# south of Cincinnati. ♮ Stops on signal to receive or discharge revenue passengers for or from beyond St. Louis. ■ This train does not carry baggage. ● Stops on signal to discharge revenue
+# passengers from points east of Indianapolis. √ Stops to discharge passengers from Mattoon and beyond. + Coupon stations. (Read from the sideways strip at low resolution: wording of the longer
+# entries to be checked against the scan; the letters are certain.) Also on the strip: "For Local Service between St. Louis and Indianapolis, see Table 13. For additional service between Galion and
+# Cleveland, see Table 18."
+# UNSURE: 212's head mark ■ (= does not carry baggage on this page's key); 212 signs ♮ (Anderson, Muncie, Bellefontaine, Marion, Galion); 12 Galion e6.30, Linndale i7.47; 418 Galion: no arr. time,
+# lve. 11.25. 38 Bellefontaine 2.20 printed on both lines.
+#train col=No38 num=38 dir=down days=daily kind=passenger name="The Missourian" links="same 38 Table 13"
+#train col=No304 num=304 dir=down days=daily kind=passenger name="Toledo-Detroit Express" links="same 304 Table 14" note="Indianapolis - Bellefontaine here; on to Toledo / Detroit in Table 14."
+#train col=No418 num=418 dir=down days=daily kind=passenger note="Indianapolis 5.25 p.m. - Cleveland 1.15 a.m."
+#train col=No24 num=24 dir=down days=daily kind=passenger name="The Knickerbocker" links="same 24 Table 13"
+#train col=No212 num=212 dir=down days=daily kind=passenger name="Southwestern Limited (Texas-Oklahoma Section)" links="same 212 Table 13; section of 12?" note="■ at the head: does not carry baggage."
+#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited (New York-Boston Section)" links="same 12 Table 13; has section 212?"
+#train col=No430 num=430 dir=down days="Sun" kind=passenger links="section of / same 312 at Bellefontaine? (Table 14)" note="Indianapolis §7.15 a.m. - Galion 12.45 p.m. (Sunday)."
+#train col=No434 num=434 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 434 Table 13; 312 at Bellefontaine? (Table 14)" note="Heading 434; St. Louis *9.00 p.m. printed at the top; Indianapolis †6.15 a.m. - Galion 1.00 p.m. (weekdays)."
+#train col=No446 num=446 dir=down days=daily kind=passenger name="Cleveland and Cincinnati Special" links="same 446 Table 13"
+mile,station,principal,prov,tz,No38,No304,No418,No24,No212,No12,No430,No434,No446
+0,St. Louis (Union Station),1,MO,C,lv 6.00p[*],,,lv 1.00p[*],lv 9.45a[*],lv 9.10a[*],,lv 9.00p[*],lv 11.32p[*]
+252.2,Indianapolis,1,IN,C,10.40p[*],lv 9.50p[*],lv 5.25p[*],5.13p[*],2.30p[*],1.45p[*],lv 7.15a[§],lv 6.15a[†],4.35a[*]
+261.5,Lawrence,0,IN,C,-,-,-,-,-,-,-,-,-
+263.4,Ft. Benj. Harrison,1,IN,C,-,-,-,-,-,-,-,-,-
+266.3,Oaklandon,0,IN,C,-,-,-,-,-,-,-,-,-
+268.1,McCordsville,0,IN,C,-,-,-,-,-,-,-,-,-
+273.0,Fortville,0,IN,C,-,-,-,-,-,-,-,-,-
+280.6,Pendleton,0,IN,C,-,-,-,-,-,-,-,-,-
+288.7,Anderson,1,IN,C,11.35p,10.40p,6.12p,5.54p,3.15p[♮],2.27p,8.02a,7.15a,5.25a
+296.0,Daleville,0,IN,C,-,-,-,-,-,-,-,-,-
+300.7,Yorktown,0,IN,C,-,-,-,-,-,-,-,-,-
+306.5,Muncie,1,IN,C,11.59p,11.12p,6.43p,6.15p,3.42p[♮],2.49p,8.30a,7.47a,5.55a
+312.7,Selma,0,IN,C,-,-,-,-,-,-,-,7.57a,-
+316.2,Parker City,0,IN,C,-,-,-,-,-,-,-,8.04a,-
+320.2,Farmland,0,IN,C,-,-,-,-,-,-,-,8.11a,-
+328.2,Winchester,1,IN,C,-,11.36p,7.07p,-,-,-,8.55a,8.25a,-
+337.3,Union City,1,IN,C,-,11.51p,7.27p,-,-,-,9.10a,8.40a,6.28a
+346.3,Ansonia,1,OH,E,-,-,-,-,-,-,-,9.55a,-
+349.6,Dawn,0,OH,E,-,-,-,-,-,-,-,f10.00a,-
+354.6,Versailles,1,OH,E,-,-,-,-,-,-,10.30a,10.07a,-
+358.7,Russia,0,OH,E,-,-,-,-,-,-,-,f10.12a,-
+362.6,Houston,0,OH,E,-,-,-,-,-,-,-,10.19a,-
+372.3,Sidney,1,OH,E,-,1.35a,9.14p,-,-,4.47p,10.50a,10.38a,8.10a
+379.3,Pemberton,0,OH,E,-,-,-,-,-,-,-,10.45a,-
+382.7,Quincy,1,OH,E,-,-,-,-,-,-,-,10.54a,-
+385.7,DeGraff,0,OH,E,-,-,-,-,-,-,-,11.01a,-
+395.3,Bellefontaine,1,OH,E,ar 2.20a / lv 2.20a,ar 2.10a,ar 9.45p / lv 9.55p,ar 8.35p / lv 8.35p,ar 6.15p[♮] / lv -,ar 5.10p / lv 5.10p,ar 11.20a / lv 11.30a,ar 11.20a / lv 11.30a,ar 8.40a / lv 8.45a
+404.3,Rushsylvania,0,OH,E,-,,-,-,-,-,f11.42a,11.43a,-
+407.3,Big Springs,0,OH,E,-,,-,-,-,-,-,-,-
+410.8,Ridgeway,1,OH,E,-,,-,-,-,-,-,11.53a,-
+413.9,Mt. Victory,0,OH,E,-,,-,-,-,-,f11.55a,12.02p,-
+421.6,La Rue,0,OH,E,-,,-,-,-,-,12.02p,12.12p,-
+425.3,Agosta,0,OH,E,-,,-,-,-,-,-,f12.17p,-
+434.6,Marion,1,OH,E,-,,10.50p,-,7.13p[♮],6.05p,12.15p,12.32p,9.30a
+444.3,Caledonia,0,OH,E,-,,-,-,-,-,f12.24p,12.42p,-
+448.4,Martel,1,OH,E,-,,-,-,-,-,-,f12.48p,-
+456.2,Galion,1,OH,E,-,,ar - / lv 11.25p,-,ar 7.45p[♮],ar 6.30p[e],ar 12.45p,ar 1.00p[†],ar - / lv 10.05a
+460.4,Crestline,1,OH,E,-,,11.39p,-,-,-,,,-
+468.9,Shelby,1,OH,E,-,,11.54p,-,-,-,,,-
+481.1,Greenwich,0,OH,E,-,,-,-,-,-,,,-
+488.6,New London,0,OH,E,-,,-,-,-,-,,,-
+499.6,Wellington,1,OH,E,-,,-,-,-,-,,,-
+506.5,La Grange,0,OH,E,-,,-,-,-,-,,,-
+510.7,Grafton,1,OH,E,-,,-,-,-,-,,,-
+529.4,Linndale,0,OH,E,-,,12.57a,10.52p[f],-,7.47p[i],,,11.27a
+535.6,Cleveland (Union Terminal),1,OH,E,ar 4.47a,,ar 1.15a,ar 11.07p,ar 9.20p,ar 8.02p,,,ar 11.45a
