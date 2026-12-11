@@ -13,3 +13,33 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] Troy: the Troy times for Nos. 10, 90, 96, 168 are the "u" connecting trains (Troy - Albany), not the numbered trains.
 - [ ] Batavia (page 1): the times for 142, 10, 218, 40, X56 sit between the Batavia and South Byron lines; read as Batavia.
 - [ ] Table 7 prints no miles: taken from Table 9.
+
+## Table 9 (New York - Buffalo / Niagara Falls, westbound; on_nycfull_t009.csv, 57 trains)
+
+- [ ] No. 399: Syracuse lv. Sunday 1.20 p.m. (P M marked), then Lyons 12.47, Newark 1.01, Palmyra 1.12 p.m.: time runs backwards. 11.20 a.m. misprinted?
+- [ ] No. 133: Tribes Hill to Fonda 36 min, Fonda 7.40 a.m. to Palatine Bridge 18 min (as printed, checked closely).
+- [ ] Column headed 9 ends Albany 7.28 a.m.; a "9" below the 175 column leaves Syracuse 12.20 p.m. The same train?
+- [ ] No. 97 prints the same times as No. 63 from Albany to Buffalo: joins 63 at Albany?
+- [ ] No. 111 and No. 11 (both Southwestern Limited): 111 a section of 11? (As 212 / 12 in Table 7.)
+- [ ] No. 1: the Buffalo cell is covered by "No extra charge."
+- [ ] No. 159: "The DeWitt Clinton" is printed in its column above Albany, where 159 does not run (name for 159 or a train above it?).
+- [ ] Troy: No. 55 Troy 10.55 a.m. after Albany 10.15 (a connection); No. 145 Troy 12.55 before Albany 1.05 a.m.; No. 61 ends at Troy (dots at Albany); No. 27 "does not enter Albany Station", starts Schenectady.
+- [ ] No. 199: Rensselaer to Albany 0.6 mi in 10 min.
+- [ ] Small signs: No. 161 Manitou i or x; discharge-only "i" on outbound No. 107 Garrison 7.35 and No. 127 Tivoli 9.36 (as printed); an odd mark at No. 67 Poughkeepsie arr. (entered as "-"); two faint cells on No. 39 (Tribes Hill, East Syracuse) read as no stop.
+- [ ] The natural sign means "daily except Saturday and Sunday" on page 2 (Nos. 191, 153) but the Harmon / beyond-Buffalo stop note on page 1 (No. 1); No. 151's check mark = "Saturday and Sunday only".
+- [ ] Differences from the earlier five-train file: No. 35 Niagara Falls arr. 9.56 a.m. (was missing); No. 47 Buffalo printed "- -".
+
+## Table 9 (New York - Buffalo / Niagara Falls, westbound; on_nycfull_t009.csv, 57 trains)
+
+- [ ] No. 399: Syracuse lv. Sunday 1.20 p.m. (P M marked), then Lyons 12.47, Newark 1.01, Palmyra 1.12 p.m.: time runs backwards. 11.20 a.m. misprinted?
+- [ ] No. 133: Tribes Hill to Fonda 36 min, Fonda 7.40 a.m. to Palatine Bridge 18 min (as printed, checked closely).
+- [ ] Column headed 9 ends Albany 7.28 a.m.; a "9" below the 175 column leaves Syracuse 12.20 p.m. The same train?
+- [ ] No. 97 prints the same times as No. 63 from Albany to Buffalo: joins 63 at Albany?
+- [ ] No. 111 and No. 11 (both Southwestern Limited): 111 a section of 11? (As 212 / 12 in Table 7.)
+- [ ] No. 1: the Buffalo cell is covered by "No extra charge."
+- [ ] No. 159: "The DeWitt Clinton" is printed in its column above Albany, where 159 does not run (name for 159 or a train above it?).
+- [ ] Troy: No. 55 Troy 10.55 a.m. after Albany 10.15 (a connection); No. 145 Troy 12.55 before Albany 1.05 a.m.; No. 61 ends at Troy (dots at Albany); No. 27 "does not enter Albany Station", starts Schenectady.
+- [ ] No. 199: Rensselaer to Albany 0.6 mi in 10 min.
+- [ ] Small signs: No. 161 Manitou i or x; discharge-only "i" on outbound No. 107 Garrison 7.35 and No. 127 Tivoli 9.36 (as printed); an odd mark at No. 67 Poughkeepsie arr. (entered as "-"); two faint cells on No. 39 (Tribes Hill, East Syracuse) read as no stop.
+- [ ] The natural sign means "daily except Saturday and Sunday" on page 2 (Nos. 191, 153) but the Harmon / beyond-Buffalo stop note on page 1 (No. 1); No. 151's check mark = "Saturday and Sunday only".
+- [ ] Differences from the earlier five-train file: No. 35 Niagara Falls arr. 9.56 a.m. (was missing); No. 47 Buffalo printed "- -".
