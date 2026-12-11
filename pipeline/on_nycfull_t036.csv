@@ -1,0 +1,22 @@
+# New York Central Table 36, "Detroit - Alpena, via Bay City and Detroit & Mackinac Railway". Eastern time. NO MILES PRINTED: the miles here are rough guesses ONLY to order the rows. The Bay City - Alpena part is the D&M (Nos. 1 / 12), Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t36_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026).
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+#train col=No337 num=337 dir=down days=daily kind=passenger links="connects 1 (D&M) at Bay City" note="NYC Detroit - Bay City."
+#train col=No1 num=1 dir=down days=daily kind=passenger note="Detroit & Mackinac Railway No. 1, Bay City - Alpena (another railway: transcribed for the D&M; not an NYC train)."
+#train col=No12 num=12 dir=up days=daily kind=passenger note="Detroit & Mackinac Railway No. 12, Alpena - Bay City (another railway)."
+#train col=No338 num=338 dir=up days=daily kind=passenger links="from 12 (D&M) at Bay City" note="NYC Bay City - Detroit."
+mile,station,principal,prov,tz,No337,No1,No12,No338
+0,Detroit,1,MI,E,lv 11.00p[*],,,ar 6.50a
+1.5,Woodward Avenue,0,MI,E,11.09p,,,6.38a
+100,Saginaw (Gen. Ave.),1,MI,E,2.05a,,,3.48a
+110,Bay City,1,MI,E,ar 2.35a,lv 6.30a[*],ar 9.15p,lv 3.18a[*]
+124,Pinconning,1,MI,E,,7.10a,f8.20p,
+135,Omer,1,MI,E,,7.35a,8.00p,
+150,National City,1,MI,E,,8.03a,7.35p,
+162,East Tawas-Tawas City,1,MI,E,,8.25a,7.15p,
+178,Oscoda,1,MI,E,,8.48a,6.50p,
+190,Greenbush,1,MI,E,,9.08a,6.30p,
+196,Harrisville,1,MI,E,,9.20a,6.19p,
+225,Alpena,1,MI,E,,ar 10.15a,lv 5.30p[*],

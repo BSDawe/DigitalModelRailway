@@ -1,0 +1,31 @@
+# New York Central (LS&MS) Table 39, "Elkhart - Toledo, Via Old Road". Central time Elkhart - Bristol, "(Eastern time.)" below: White Pigeon - Toledo Eastern. Miles from Elkhart. UNSURE: 52 Bristol z3.58, 614 Palmyra z9.55 (z not in the page key), Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t39_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026).
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+#train col=No614 num=614 dir=down days=daily kind=passenger
+#train col=No52 num=52 dir=down days=daily kind=passenger links="same 52 Table 5 (Chicago - Buffalo, Runs via Old Road)"
+#train col=No607 num=607 dir=up days=daily kind=passenger
+#train col=No647 num=647 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No614,No52,No607,No647
+0,Elkhart,1,IN,C,lv 5.00p[*],lv 3.45a[*],ar 10.00a,ar 6.50p
+8.3,Bristol,0,IN,C,5.13p,3.58a[z],9.48a,6.28p
+18.8,White Pigeon,0,MI,E,6.28p,5.18a,10.35a,7.15p
+24.9,Klinger Lake,0,MI,E,f6.36p,-,f10.23a,f6.58p
+30.5,Sturgis,0,MI,E,6.50p,5.53a,10.15a,6.50p
+36.7,Burr Oak,0,MI,E,7.00p,6.03a,10.03a,6.30p
+43.5,Bronson,0,MI,E,7.13p,6.16a,9.53a,6.19p
+54.2,Coldwater,0,MI,E,7.40p,6.45a,9.35a,6.02p
+60.6,Quincy,0,MI,E,f7.52p,6.55a,9.22a,5.50p
+67.1,Allen,0,MI,E,8.00p,-,9.12a,5.39p
+72.2,Jonesville,0,MI,E,8.08p,7.10a,9.04a,5.31p
+76.7,Hillsdale,0,MI,E,8.30p,7.30a,8.55a,5.23p
+82.5,Osseo,0,MI,E,8.40p,7.39a,8.40a,5.08p
+86.3,Pittsford,0,MI,E,8.49p,7.48a,8.33a,5.01p
+92.6,Hudson,0,MI,E,9.10p,8.00a,8.23a,4.50p
+99.0,Clayton,0,MI,E,9.20p,f8.10a,8.10a,4.38p
+110.0,Adrian,0,MI,E,9.45p,8.36a,7.50a,4.23p
+114.2,Lenawee Junction,0,MI,E,-,-,-,4.10p
+116.0,Palmyra,0,MI,E,9.55p[z],-,7.34a,4.06p
+120.2,Blissfield,0,MI,E,10.05p,8.56a,7.28a,3.59p
+142.4,Toledo,1,OH,E,ar 10.45p,ar 9.30a,lv 6.50a[*],lv 3.20p[*]

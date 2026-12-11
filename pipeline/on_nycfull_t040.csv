@@ -1,0 +1,28 @@
+# New York Central (LS&MS) Table 40, "Toledo - Cleveland, Via Norwalk". Eastern time. Miles from Toledo, Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t40_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026).
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+#train col=No626 num=626 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 626 Table 5 (Runs via Norwalk)" note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
+#train col=No627 num=627 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
+mile,station,principal,prov,tz,No626,No627
+0,Toledo,1,OH,E,lv 1.45a[†],ar 8.40p
+7.5,Millbury Junction,0,OH,E,-,f8.22p
+12.4,Genoa,0,OH,E,2.07a,8.12p
+17.1,Elmore,0,OH,E,2.17a,8.03p
+22.4,Lindsey,0,OH,E,2.27a,7.55p
+29.5,Fremont,0,OH,E,3.00a,7.40p
+37.9,Clyde,0,OH,E,3.14a,7.05p
+45.3,Bellevue,0,OH,E,3.29a,6.50p
+52.8,Monroeville,0,OH,E,3.41a,6.30p
+57.3,Norwalk,0,OH,E,4.10a,6.15p
+63.9,Collins,0,OH,E,4.20a,5.55p
+68.6,Wakeman,0,OH,E,4.30a,5.46p
+73.8,Kipton,0,OH,E,4.40a,5.37p
+78.5,Oberlin,0,OH,E,5.08a,5.30p
+87.4,Elyria,0,OH,E,5.34a,5.12p
+91.9,Shawville,0,OH,E,5.47a,5.03p
+97.8,Olmsted Falls,0,OH,E,5.57a,4.55p
+100.6,Berea,0,OH,E,6.09a,4.50p
+106.6,Linndale,0,OH,E,6.20a,4.35p
+112.6,Cleveland,1,OH,E,ar 6.40a,lv 4.25p[†]

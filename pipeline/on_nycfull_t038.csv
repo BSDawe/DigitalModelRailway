@@ -1,0 +1,37 @@
+# New York Central (Toledo & Ohio Central / Kanawha & Michigan) Table 38, "Charleston - Hitop". Eastern time. Miles from Charleston, Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t38_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026).
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+#train col=No113 num=113 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No111 num=111 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No112 num=112 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No114 num=114 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,prov,tz,No113,No111,No112,No114
+0,Charleston,1,WV,E,lv 2.50p[†],lv 5.40a[†],ar 9.23a,ar 6.30p
+0.7,Bigley Avenue,0,WV,E,-,-,9.18a,6.25p
+3.5,Wilson,0,WV,E,f3.01p,f5.51a,f9.11a,f6.18p
+5.4,Mink Shoals,0,WV,E,f3.05p,f5.55a,f9.07a,f6.14p
+6.7,Creed,0,WV,E,f3.08p,f5.58a,f9.04a,f6.11p
+8.0,Clyde,0,WV,E,f3.12p,6.02a,f9.01a,6.08p
+8.4,Big Chimney,0,WV,E,f3.13p,f6.03a,f9.00a,f6.06p
+10.1,Sandy,0,WV,E,f3.17p,f6.07a,f8.55a,f6.02p
+10.9,North Pinch,0,WV,E,f3.19p,f6.09a,f8.53a,f6.00p
+12.5,Elkview,0,WV,E,3.23p,6.13a,8.49a,5.57p
+14.1,Blue Creek,1,WV,E,3.29p,6.19a,8.41a,5.52p
+15.3,Oil Siding,0,WV,E,f3.33p,f6.23a,f8.38a,f5.48p
+16.3,Three Mile,0,WV,E,f3.37p,f6.27a,f8.34a,f5.45p
+16.8,Victor,0,WV,E,3.39p,6.29a,8.32a,5.43p
+17.9,Shrader,0,WV,E,f3.43p,f6.33a,f8.28a,f5.39p
+19.2,Coco,0,WV,E,f3.47p,6.37a,f8.24a,5.35p
+20.1,Pentacre,0,WV,E,3.50p,6.40a,8.21a,5.32p
+22.5,Quick,0,WV,E,f3.57p,6.47a,f8.14a,5.26p
+23.2,Coalridge,0,WV,E,f4.01p,f6.49a,f8.12a,f5.24p
+25.8,Sanderson,0,WV,E,4.09p,6.57a,8.05a,5.17p
+27.5,Acup,0,WV,E,f4.14p,f7.02a,f8.00a,f5.12p
+28.9,Middle Fork,0,WV,E,4.20p,7.07a,7.56a,5.08p
+31.1,Kendalia,0,WV,E,f4.28p,7.15a,f7.50a,5.02p
+33.0,Wills Hollow,0,WV,E,f4.33p,f7.20a,f7.42a,f4.52p
+34.3,Blakeley,0,WV,E,4.38p,7.25a,7.38a,4.48p
+35.0,Amelia,0,WV,E,f4.40p,f7.27a,f7.35a,f4.45p
+35.3,Hitop,1,WV,E,ar 4.42p,ar 7.30a,lv 7.33a[†],lv 4.43p[†]

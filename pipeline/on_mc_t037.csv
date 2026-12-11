@@ -1,0 +1,24 @@
+# New York Central (Michigan Central) Table 37, "Grand Rapids - Detroit, via Jackson". Eastern time. Miles from Grand Rapids, Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t37_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026).
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+#train col=No328 num=328 dir=down days=daily kind=passenger links="same 308 at Jackson" note="Heading 328-308: No. 328 Grand Rapids - Jackson, No. 308 Jackson - Detroit."
+#train col=No17 num=17 dir=up days=daily kind=passenger links="same 325 at Jackson" note="Heading 17-325: No. 17 (The Wolverine, Table 9) Detroit - Jackson, No. 325 Jackson - Grand Rapids."
+mile,station,principal,prov,tz,No328,No17
+0,Grand Rapids,1,MI,E,lv 4.00p[*],ar 11.10a
+10.5,Dutton,0,MI,E,-,-
+15.2,Caledonia,0,MI,E,4.19p[h],-
+21.3,Middleville,0,MI,E,4.26p,10.30a
+32.5,Hastings,1,MI,E,4.41p,10.15a
+36.8,Quimby,0,MI,E,-,-
+44.7,Nashville,0,MI,E,4.57p,9.54a
+48.3,Vermontville,0,MI,E,5.08p[♮],9.48a[s]
+54.3,Chester,0,MI,E,-,-
+59.5,Charlotte,0,MI,E,5.30p,9.30a
+70.3,Eaton Rapids,0,MI,E,5.50p,9.09a
+77.0,Onondaga,0,MI,E,-,-
+94.5,Jackson,1,MI,E,ar 6.25p / lv 6.35p,ar 8.35a / lv 8.35a
+132.7,Ann Arbor,0,MI,E,7.13p,7.50a
+140.6,Ypsilanti,0,MI,E,7.25p,-
+168.6,Detroit,1,MI,E,ar 8.00p,lv 7.10a[*]
