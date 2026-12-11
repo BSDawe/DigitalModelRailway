@@ -43,3 +43,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] Small signs: No. 161 Manitou i or x; discharge-only "i" on outbound No. 107 Garrison 7.35 and No. 127 Tivoli 9.36 (as printed); an odd mark at No. 67 Poughkeepsie arr. (entered as "-"); two faint cells on No. 39 (Tribes Hill, East Syracuse) read as no stop.
 - [ ] The natural sign means "daily except Saturday and Sunday" on page 2 (Nos. 191, 153) but the Harmon / beyond-Buffalo stop note on page 1 (No. 1); No. 151's check mark = "Saturday and Sunday only".
 - [ ] Differences from the earlier five-train file: No. 35 Niagara Falls arr. 9.56 a.m. (was missing); No. 47 Buffalo printed "- -".
+
+## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
+
+- [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
