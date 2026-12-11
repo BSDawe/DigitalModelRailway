@@ -1,0 +1,33 @@
+# New York Central Table 35, "Detroit - Toledo - Cleveland", Official Guide, April 25, 1948, page 204 (Brendan's scan, private repo scans/og1948_mc/t35_p204.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Detroit. Each column is two printed trains: a Detroit - Toledo number and a Toledo - Cleveland number (or the reverse), as printed:
+# down 301 / 52, 303 (to Toledo only; "P M" below), 305 / 46, 761 / 76 (The Mercury, All seats reserved), 307 (to Toledo; "A M"), 311 / 280, 309 (to Toledo; "A M");
+# up 89 / 314, 302 ("A M": from Toledo only), 304 (likewise), 75 / 750 (The Mercury), 35 / 312, 73 / 306, 43 / 310. Monroe is "Kentucky Ave." down and "E. Chester St." up (two stations: kept as one row
+# here, the name as in the down half; the up times are East Chester St.). Entered under the FIRST number of each pair, the second in the note.
+# The Toledo - Cleveland numbers are Table 5 / 10 trains (52, 46, 76, 280; 89, 75, 35, 73, 43) and the Detroit - Toledo ones Tables 14 / 19 (303, 307, 309; 302, 304, 312, 306, 310): at the build they join.
+# EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
+# (car) Rail-Auto Service available at this point.
+# UNSURE: Monroe up is East Chester Street (Table 14 distinguishes the two). 761 / 76 and 75 / 750 run non-stop between Detroit and Toledo ("- -" at Wyandotte, Monroe) and skip Sandusky / Elyria.
+#train col=No301 num=301 dir=down days=daily kind=passenger links="same 52 at Toledo" note="301 Detroit - Toledo, 52 Toledo - Cleveland."
+#train col=No303 num=303 dir=down days=daily kind=passenger links="same 303 Table 19 (to Cincinnati)"
+#train col=No305 num=305 dir=down days=daily kind=passenger links="same 46 at Toledo" note="305 Detroit - Toledo, 46 Toledo - Cleveland."
+#train col=No761 num=761 dir=down days=daily kind=passenger name="The Mercury" links="same 76 at Toledo" note="761 Detroit - Toledo, 76 Toledo - Cleveland. All seats reserved."
+#train col=No307 num=307 dir=down days=daily kind=passenger links="same 307 Table 14 / 15"
+#train col=No311 num=311 dir=down days=daily kind=passenger links="same 280 at Toledo" note="311 Detroit - Toledo, 280 Toledo - Cleveland."
+#train col=No309 num=309 dir=down days=daily kind=passenger links="same 309 Table 19"
+#train col=No89 num=89 dir=up days=daily kind=passenger links="same 314 at Toledo" note="89 Cleveland - Toledo, 314 Toledo - Detroit."
+#train col=No302 num=302 dir=up days=daily kind=passenger links="same 302 Table 19 (from Cincinnati)"
+#train col=No304 num=304 dir=up days=daily kind=passenger links="same 304 Table 14"
+#train col=No75 num=75 dir=up days=daily kind=passenger name="The Mercury" links="same 750 at Toledo" note="75 Cleveland - Toledo, 750 Toledo - Detroit. All seats reserved."
+#train col=No35 num=35 dir=up days=daily kind=passenger links="same 312 at Toledo" note="35 Cleveland - Toledo, 312 Toledo - Detroit (Table 14 312 from Indianapolis)."
+#train col=No73 num=73 dir=up days=daily kind=passenger links="same 306 at Toledo" note="73 Cleveland - Toledo, 306 Toledo - Detroit."
+#train col=No43 num=43 dir=up days=daily kind=passenger links="same 310 at Toledo" note="43 Cleveland - Toledo, 310 Toledo - Detroit."
+mile,station,principal,prov,tz,No301,No303,No305,No761,No307,No311,No309,No89,No302,No304,No75,No35,No73,No43
+0,Detroit,1,MI,E,lv 8.00a[*],lv 11.00a[*],lv 1.10p[*],lv 5.30p[*],lv 10.30p[*],lv 10.50p[*],lv 11.40p[*],ar 5.10a,ar 7.00a,ar 7.30a,ar 10.00a,ar 4.05p,ar 8.00p,ar 9.50p
+10.3,Wyandotte,0,MI,E,8.21a,11.21a,1.31p,-,10.51p,11.15p,12.01a,4.44a,f6.35a,7.09a,-,3.43p,7.40p,9.29p
+34.0,Monroe,0,MI,E,8.58a,11.49a,1.59p,-,11.30p,11.45p,12.28a,4.09a,6.00a,6.40a,-,3.12p,7.10p,9.00p
+57.6,Toledo,1,OH,E,ar 9.35a / lv 9.45a[*],ar 12.25p,ar 2.40p / lv 3.00p[*],ar 6.36p / lv 6.40p[*],ar 12.15a,ar 12.30a / lv 1.10a[*],ar 1.15a,ar 2.00a / lv 3.20a[*],lv 5.20a[*],lv 6.00a[*],ar 8.44a / lv 8.50a[*],ar 1.25p / lv 2.30p[*],ar 6.15p / lv 6.30p[*],ar 7.47p / lv 8.20p[*]
+104.4,Sandusky,1,OH,E,10.48a,,3.58p,-,,2.30a,,12.55a,,,-,-,5.15p,6.47p
+139.1,Elyria,1,OH,E,11.30a,,4.34p,-,,3.35a,,12.12a,,,-,-,4.40p,6.10p
+158.1,Linndale,0,OH,E,11.59a,,5.02p,8.07p,,4.07a,,11.40p,,,7.10a,11.40a,4.10p,5.40p
+164.3,Cleveland (Union Term.),1,OH,E,ar 12.18p,,ar 5.20p,ar 8.25p,,ar 4.30a,,lv 11.30p[*],,,lv 7.00a[*],lv 11.30a[*],lv 4.00p[*],lv 5.30p[*]
