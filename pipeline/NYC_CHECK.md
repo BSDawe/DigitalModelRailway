@@ -55,6 +55,17 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] As printed but odd: No. 232 waits an hour at Toledo (6.55 - 7.55 p.m.); No. 6 Elkhart 1.15 p.m. C.T. to Bryan 3.25 p.m. E.T. (70 min); No. 626 Toledo 1.45 a.m. - Elyria 5.34 a.m. "via Norwalk"; No. 58 Buffalo cell covered by its name; Nos. 66, 28, 68, 2, 26 "- -" at Buffalo; No. 26 "- -" at Elkhart and Toledo.
 - [ ] Second trains under double rules: 244 (from Cleveland, in 32), 12 (from Cleveland, in 608), 284 (from Ashtabula, in 232), 272 (from Painesville, in 280).
 
+## Table 10 (Buffalo - Cleveland - Toledo - Chicago, westbound; on_nycfull_t010.csv, 31 trains, 80 rows, miles printed)
+
+- [ ] "Will not run May 31, July 5, September 6, November 25, December 25 or January 1" (no reference mark) is printed in column 21 below its Cleveland stop: read as No. 21 The North Star. Right? (Table 5's same note was read as No. 626.)
+- [ ] Additional Trains: as printed, Cleveland 3.35 a.m. - Toledo 5.22 a.m.; Cleveland 4.25 p.m. - Toledo 8.40 p.m. (the sign before 4.25 is not in the key: a damaged J or q?); Buffalo 2.00 a.m. - Cleveland 7.25 a.m.; Buffalo 1.50 a.m. - Ashtabula 3.55 a.m.
+- [ ] No. 111 (Southwestern Limited, Oklahoma-Texas Section) and No. 11 (Indianapolis-St. Louis Section): sections of one train? 111 prints "- -" at East Cleveland where 11 stops 6.03; both arrive Cleveland 6.20.
+- [ ] No. 111 Buffalo: a solid box before 3.20, read as the "beyond St. Louis" sign.
+- [ ] No. 5: South Bend 5.00 to La Porte 5.20, 80 mph (printed so).
+- [ ] Englewood: no "i" printed for Nos. 9, 251, 5 and 641 where other trains have one.
+- [ ] The last key sign printed like a sharp sign, entered as "Stops only to receive Pullman car passengers".
+- [ ] Second trains under double rules: 643 (Toledo - Elkhart, in the 57 column), 641 (Elkhart - Chicago, in the 41 column).
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
