@@ -80,22 +80,22 @@
 #train col=No136 num=136 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York, in the 46 column (number printed at Castleton-on-Hudson). 'Will not run May 31, July 5 or Sept. 6.' and diamond (This train does not carry baggage) printed in the column."
 #train col=No44 num=44 dir=down days=daily kind=passenger name="New York Special" links="same: No. 44, Table 6 (Buffalo ar 9.40 p.m.)"
 #train col=No6 num=6 dir=down days=daily kind=passenger name="Fifth Avenue Special"
-#train col=No66 num=66 dir=down days=daily kind=passenger name="Advance Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '*' with no time; Syracuse lve. printed '- -'."
-#train col=No58 num=58 dir=down days=daily kind=passenger name="Cleveland Limited" note="This train does not carry baggage. Pullman Cars only. Buffalo printed '*' with no time."
-#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited" note="'New York-Boston Section.' printed in the column. Buffalo printed '*' with no time; Syracuse lve. printed '- -'." links="has section 212?"
+#train col=No66 num=66 dir=down days=daily kind=passenger name="Advance Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo); Syracuse lve. printed '- -'."
+#train col=No58 num=58 dir=down days=daily kind=passenger name="Cleveland Limited" note="This train does not carry baggage. Pullman Cars only. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo)."
+#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited" note="'New York-Boston Section.' printed in the column. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo); Syracuse lve. printed '- -'." links="has section 212?"
 #train col=No82 num=82 dir=down days=daily kind=passenger name="The Genesee" note="Pullman Cars only."
 #train col=No48 num=48 dir=down days=daily kind=passenger name="The Detroiter" note="Pullman Cars only." links="same: No. 48, Table 6"
-#train col=No28 num=28 dir=down days=daily kind=passenger name="New England States" note="Pullman Cars only. Buffalo printed '*' with no time. Ends at Albany (A M on the Troy line; dots below)."
+#train col=No28 num=28 dir=down days=daily kind=passenger name="New England States" note="Pullman Cars only. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo). Ends at Albany (A M on the Troy line; dots below)."
 #train col=No16 num=16 dir=down days=daily kind=passenger name="Ohio State Limited" note="Syracuse lve. and Albany lve. printed '- -'."
-#train col=No68 num=68 dir=down days=daily kind=passenger name="The Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '*' with no time."
-#train col=No26 num=26 dir=down days=daily kind=passenger name="Twentieth Century Limited" note="Pullman Cars only. Special Service Charge. Buffalo printed '*' with no time."
-#train col=No2 num=2 dir=down days=daily kind=passenger name="The Pacemaker" note="All Coach Train. All seats reserved and assigned in advance. No extra charge. Buffalo printed '*' with no time."
+#train col=No68 num=68 dir=down days=daily kind=passenger name="The Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo)."
+#train col=No26 num=26 dir=down days=daily kind=passenger name="Twentieth Century Limited" note="Pullman Cars only. Special Service Charge. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo)."
+#train col=No2 num=2 dir=down days=daily kind=passenger name="The Pacemaker" note="All Coach Train. All seats reserved and assigned in advance. No extra charge. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo)."
 #train col=No212 num=212 dir=down days=daily kind=passenger name="Southwestern Limited" note="'Texas-Oklahoma Section.' and 'This train does not carry baggage.' printed in the column. Syracuse lve. and Albany lve. printed '- -'." links="section of 12?"
 #train col=No8 num=8 dir=down days=daily kind=passenger name="The Wolverine" links="same: No. 8, Table 6 (Chicago - Detroit - Ontario - Buffalo)"
 #train col=No98 num=98 dir=down days=daily kind=passenger name="The Paul Revere" note="Ends at Albany (A M on the Troy line; dots below)."
 mile,station,principal,prov,tz,No192,No166,No142,No194,No164,No174,No154,No24,No168,No64,No22,No162,No138,No10,No158,No146,No156,No38,No218,No160,No90,No40,No144,No198,No152,No96,No134,No178,No50,NoX56,No196,No56,No42,No52,No34,No36,No140,No62,No46,No136,No44,No6,No66,No58,No12,No82,No48,No28,No16,No68,No26,No2,No212,No8,No98
 461.0,Niagara Falls,1,NY,E,,,,,,,,,,,,,,,,,,lv 6.20a[†],lv 6.20a[†],,,,,,,,,,lv 12.01p[*],lv 12.01p[*],,,lv 2.56p[*],lv 2.56p[*],,,,,lv 8.12p[*],,lv 8.12p[*],lv 8.12p[*],,,,,,,lv 10.40p[*],,,,,,
-435.9,Buffalo (Cent. Term.),1,NY,E,,,lv 1.35a[*],,,,,lv 2.15a[*],,lv 3.50a[*],lv 4.05a[*],,,lv 5.35a[*],,,,lv 8.20a[*],lv 8.45a[*],,lv 9.50a[*],lv 9.55a[*],,,,lv 12.15p[*],,,lv 1.30p[*],lv 2.20p[*],,,lv 4.30p[*],lv 5.40p[*],lv 7.00p[*],,,,lv 10.03p[*],,lv 10.10p[*],lv 10.55p[*],lv [*] (no time printed),lv [*] (no time printed),lv [*] (no time printed),lv 11.15p[*],lv [*] (no time printed),lv [*] (no time printed),lv 12.20a[*],lv [*] (no time printed),lv [*] (no time printed),lv [*] (no time printed),lv 12.45a[*],lv 1.22a[*],lv 1.30a[*]
+435.9,Buffalo (Cent. Term.),1,NY,E,,,lv 1.35a[*],,,,,lv 2.15a[*],,lv 3.50a[*],lv 4.05a[*],,,lv 5.35a[*],,,,lv 8.20a[*],lv 8.45a[*],,lv 9.50a[*],lv 9.55a[*],,,,lv 12.15p[*],,,lv 1.30p[*],lv 2.20p[*],,,lv 4.30p[*],lv 5.40p[*],lv 7.00p[*],,,,lv 10.03p[*],,lv 10.10p[*],lv 10.55p[*],-[*],-[*],-[*],lv 11.15p[*],-[*],-[*],lv 12.20a[*],-[*],-[*],-[*],lv 12.45a[*],lv 1.22a[*],lv 1.30a[*]
 421.1,Wende,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
 418.1,Crittenden,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
 413.8,Corfu,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-

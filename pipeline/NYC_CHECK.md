@@ -7,7 +7,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] No. 158: Lyons 10.13, Clyde 11.15, Savannah 11.27 a.m. as printed: 62 min for 7.1 mi. 10.15 would be 2 min, so neither reading fits; a misprint somewhere.
 - [ ] No. 134: Palatine Bridge 6.09, Fonda 7.25 p.m. as printed: 76 min for 11.5 mi.
 - [ ] No. 212 (section of No. 12, Southwestern Limited?): its sign at Syracuse, Albany and Harmon looks like the "beyond St. Louis" footnote sign. Is 212 a section of 12?
-- [ ] Buffalo printed "*" with no time for Nos. 48, 66, 58, 12, 68, 26, 2, 28 (trains from beyond Buffalo with no Buffalo stop?). No. 28 shows only Albany 5.00 a.m.
+- [ ] Page 2 ("Continued"): Nos. 66, 58, 12, 48, 28, 68, 26, 2 print "* - -" at Buffalo (Cent. Term.): the daily sign, then no time. Read as passing Buffalo without a passenger stop (their first stop eastbound is Syracuse or Harmon; No. 28 New England States first shows at Albany 5.00 a.m., where it goes on to Boston: Table 8). Right?
 - [ ] No. 198: number printed at Utica, first time Albany Sunday only 4.35 p.m. (an Albany - New York train?).
 - [ ] No. 140: Poughkeepsie arrive 4.18 a.m., leave printed "- -". No. 36: "- -" at Albany.
 - [ ] Troy: the Troy times for Nos. 10, 90, 96, 168 are the "u" connecting trains (Troy - Albany), not the numbered trains.
