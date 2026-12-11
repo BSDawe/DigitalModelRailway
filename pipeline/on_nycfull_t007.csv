@@ -1,0 +1,179 @@
+# New York Central Table 7, Niagara Falls, Buffalo, Rochester, Syracuse, Utica and Albany to New York (Official Guide, April 25, 1948; Brendan's scans 22 Nov 2026, private repo
+# scans/og1948_mc/t07_p1_a-d.png (page 1) and t07_p2_a-b.png (page 2, "Continued")): FULL transcription, every train column, every printed row, as printed. Supersedes
+# on_nycfull_t007x.csv (the five Michigan Central trains 8, 40, 44, 48, 50 only). Michigan Central through-Canada trains: 8 The Wolverine, 40 North Shore Limited, 44 New York
+# Special, 48 The Detroiter, 50 Empire State Express (their Ontario runs: on_mc_t006.csv; Chicago / Detroit - Buffalo: on_nycfull_t006.csv). NOT BUILT. Eastern time, as printed.
+# Transcribed by Claude per TIMETABLE_READING.md.
+# Miles: Table 7 prints none; miles are Table 9's (miles from New York; scans t09_p1_a/b.png). Every Table 7 station is in Table 9 (Troy 148.4 is Table 9's "Troy arr." mileage).
+# Columns, left to right as printed: page 1: 192, 166, 142 (194 below), 164 (174 below), 154, 24, 168, 64, 22, 162, 138, 10, 158 (146 below), 156, 38, 218 (160 below), 90, 40,
+# 144, an unnumbered "...." column (carries 198), an unheaded column carrying the ferry note (152 below), 96, 134 (178 below), 50, X56 (196 below); page 2: 56, 42, 52, 34, 36, 140,
+# 62, 46 (136 below), 44, 6, 66, 58, 12, 82, 48, 28, 16, 68, 26, 2, 212, 8, 98, and a "...." column holding only the G / Y notes. Where a column carries a second train below a
+# double rule, the second train gets its own #train line (number as printed part-way down the column; the place is in its note).
+# Rows: Albany is printed as three lines, "Albany arr.", "Troy lve.", "Albany lve."; Albany is given one row (ar / lv, as t007x) and Troy its own row, put just ABOVE Albany so that
+# times read in order (Troy times are trains or connections leaving Troy; most Troy cells print only the bus sign). Rochester, Syracuse, Utica, Poughkeepsie arr./lve. are one row each.
+# The two top lines ("[LEAVE" and "Niagara Falls") are one row. Names: "Hudson (Catskill [ferry box])" and "Beacon (Newburgh [ferry box])" as printed are written Hudson and Beacon
+# (the box points to the ferry / bus note); "Gd. Cent. Term." / "Grand Central Term." + "New York [ARR." are one row, New York (Grand Central Terminal), as t007x.
+# principal = bold-face station names, plus Yonkers and 125th Street (kept as in t007x).
+# Cells: "- -" (train runs through, no stop) = "-"; dots (train not running on that part of the table) = empty; cells covered by a train name or note printed vertically in the
+# column = "-" where the column is otherwise dashes, empty where it is otherwise dots. A M / P M markers and second-train numbers printed in a cell are not values (left empty).
+# Light face a.m., bold p.m., A M / P M at the head and foot of each column; 12.xx after 11.xx p.m. written a.m.
+# Signs, page 1: * daily; † daily, except Sunday; § Sunday only; e stops regularly to discharge passengers, also to receive for Harmon and New York; f stops on signal to discharge or
+# receive passengers; i stops only to discharge passengers; s stops Sunday only; u by connecting train; N stops on signal to discharge passengers from points beyond Buffalo;
+# Ψ In addition to the train service shown, buses of the United Traction Co. run at frequent intervals between Albany and Troy (printed in the Troy cells: written [Ψ]);
+# (auto) Rail-Auto Service available at this point (Buffalo, Rochester, Syracuse, Schenectady, Albany, Troy, New York). In the "...." column on page 1: ◆ This train does not carry
+# baggage. ■ Stops Saturday only. + Coupon stations. In the unheaded column on page 1: [box] Ferry service is operated between Beacon and Newburgh throughout the year. Bus service is
+# operated between Hudson and Catskill, connecting at Catskill for certain Catskill Mountain points throughout the year.
+# Signs, page 2: * Daily; † daily, except Sunday; § Sunday only; f stops on signal to discharge or receive passengers; i stops only to discharge passengers; s stops Sunday only;
+# x stops on signal to discharge passengers from points beyond Buffalo; y stops daily, except Sunday. [box] Ferry service is operated between Beacon and Newburgh throughout the year.
+# Bus service is operated between Hudson and Catskill, connecting at Catskill for certain Catskill Mountain points throughout the year. ♮ Stops on signal to discharge passengers from
+# beyond St. Louis. Ψ In addition to the train service shown, buses of the United Traction Company run at frequent intervals between Albany and Troy. ◆ This train does not carry
+# baggage. In the last column: G Stops on signal to discharge passengers from Utica and beyond. Y Stops on signal to discharge passengers from Albany and beyond.
+# "For Pullman, Coach and Dining Car Service, see pages 168-176." (not supplied, so links below are provisional, read from the columns only).
+# Connections from Troy printed "u" (by connecting train): 168 (6.25 a.m.), 10 (11.25 a.m.), 90 (2.00 p.m.), 96 (4.55 p.m.); these Troy times are the connecting train's, not the
+# numbered train's (the Troy mileage then gives impossible speeds from Schenectady: ignore). 144 The Laurentian and 62 start at Troy (dots on the Albany lve. line).
+# 38 and 218 both leave Niagara Falls †6.20 a.m.; 50 and X56 both leave Niagara Falls *12.01 p.m.; 42 and 52 both leave Niagara Falls *2.56 p.m.; 46, 44 and 6 all leave Niagara Falls
+# *8.12 p.m. (one connection to Buffalo, as printed in each column). "Advance" trains (96 Advance Empire State Express, 66 Advance Commodore Vanderbilt) are separate columns.
+# UNSURE: No. 158 Clyde 11.15 a.m.? (Lyons 10.13, Savannah 11.27: 7.1 mi in 62 min; read twice at 4x, printed so); No. 134 Fonda 7.25 p.m.? (Palatine Bridge 6.09, Tribes Hill f7.35:
+# 11.5 mi in 76 min; printed so); No. 212 sign at Syracuse 3.30, Albany 6.22, Harmon 8.32 printed like a natural sign (♮), the same sign as the "beyond St. Louis" footnote;
+# Nos. 66, 12, 16 Syracuse arr. i1.30, i1.56, i2.50 a.m.: the first figure is an old-style 1 that looks like I, read as 1; No. 48 The Detroiter and Nos. 66, 58, 12, 68, 26, 2, 28:
+# Buffalo printed "*" with no time; page 1 Batavia: the times of 142, 10, 218, 40, X56 sit a little low, between the Batavia and South Byron lines, read as Batavia (as t007x; all
+# of these columns print "- -" at South Byron); No. 198: number printed at Utica in the "...." column, first time Albany §4.35 p.m.; No. 140 Poughkeepsie lve. printed "- -" (arr. 4.18);
+# No. 36 The Seneca prints "- -" at Albany; page 2 (a lower-resolution scan) read at 3-5x zoom, no figure there in doubt beyond those listed.
+#train col=No192 num=192 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York. Column heading 192; diamond (This train does not carry baggage) printed at Hyde Park."
+#train col=No166 num=166 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York. 'Will not run May 31, July 5 or September 6.' printed in the column; diamond (This train does not carry baggage) at Hyde Park."
+#train col=No142 num=142 dir=down days=daily kind=passenger note="Buffalo - Utica; ends at Utica (A M printed on the Utica lve. line, then a double rule). No. 194 uses the same column from Poughkeepsie."
+#train col=No194 num=194 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York, in the 142 column (number printed at Staatsburg; diamond, This train does not carry baggage, at Hyde Park)."
+#train col=No164 num=164 dir=down days="ex Sun" kind=passenger note="Utica - Albany; ends at Albany (A M on the Troy line, then a double rule). No. 174 uses the same column from Poughkeepsie."
+#train col=No174 num=174 dir=down days=daily kind=passenger note="Poughkeepsie - New York, in the 164 column (number printed at Staatsburg; diamond, This train does not carry baggage, at Hyde Park)."
+#train col=No154 num=154 dir=down days="ex Sun" kind=passenger note="Albany - New York."
+#train col=No24 num=24 dir=down days=daily kind=passenger name="The Knickerbocker"
+#train col=No168 num=168 dir=down days="ex Sun" kind=passenger note="'This train does not carry baggage.' printed in the column. Troy u6.25 (u by connecting train); Albany - New York."
+#train col=No64 num=64 dir=down days=daily kind=passenger name="The Water Level"
+#train col=No22 num=22 dir=down days=daily kind=passenger name="Lake Shore Limited"
+#train col=No162 num=162 dir=down days=daily kind=passenger note="Albany - New York."
+#train col=No138 num=138 dir=down days=daily kind=passenger name="Upstate Special" note="Syracuse - New York."
+#train col=No10 num=10 dir=down days=daily kind=passenger name="The Mohawk" note="Troy u11.25 (u by connecting train)."
+#train col=No158 num=158 dir=down days=daily kind=passenger note="Rochester - Syracuse; ends at Syracuse (P M on the Syracuse lve. line, then a double rule). No. 146 uses the same column from Albany."
+#train col=No146 num=146 dir=down days=daily kind=passenger note="Albany - New York, in the 158 column (number printed at Schenectady)."
+#train col=No156 num=156 dir=down days=daily kind=passenger note="Poughkeepsie - New York."
+#train col=No38 num=38 dir=down days=daily kind=passenger name="The Missourian" note="Niagara Falls departure daily except Sunday (†6.20 a.m.); Buffalo *8.20 a.m."
+#train col=No218 num=218 dir=down days=daily kind=passenger note="Niagara Falls departure daily except Sunday (†6.20 a.m.); Buffalo *8.45 a.m. Ends at Albany (P M on the Albany lve. line, then a double rule). No. 160 uses the same column from Poughkeepsie."
+#train col=No160 num=160 dir=down days=daily kind=passenger note="Poughkeepsie - New York, in the 218 column (number printed at Hyde Park)."
+#train col=No90 num=90 dir=down days=daily kind=passenger name="The Chicagoan" note="Troy u2.00 (u by connecting train)."
+#train col=No40 num=40 dir=down days=daily kind=passenger name="North Shore Limited" links="same: No. 40, Table 6"
+#train col=No144 num=144 dir=down days=daily kind=passenger name="The Laurentian" note="From Troy (*4.10 p.m.); dots on the Albany lve. line."
+#train col=No198 num=198 dir=down days="Sun" kind=passenger note="'Runs Sunday only.' and diamond (This train does not carry baggage) printed in the column; number printed at Utica (in the unnumbered '....' column), first time Albany §4.35 p.m."
+#train col=No152 num=152 dir=down days="ex Sun" kind=passenger note="Albany - New York, in the unheaded column that carries the ferry note (number printed at Schenectady)."
+#train col=No96 num=96 dir=down days=daily kind=passenger name="Advance Empire State Express" note="Troy u4.55 (u by connecting train)."
+#train col=No134 num=134 dir=down days="ex Sun" kind=passenger note="Syracuse - Albany; ends at Albany (P M on the Albany lve. line, then a double rule). No. 178 uses the same column from Poughkeepsie."
+#train col=No178 num=178 dir=down days="Sun" kind=passenger note="'Runs Sunday only.' printed in the column; Poughkeepsie - New York, in the 134 column (number printed at Schodack Landing)."
+#train col=No50 num=50 dir=down days=daily kind=passenger name="Empire State Express" note="Seats in Coaches and Parlor Cars are assigned only upon purchase of tickets." links="same: No. 50, Table 6 (Buffalo ar 1.06 p.m.)"
+#train col=NoX56 num=X56 dir=down days=daily kind=passenger note="Niagara Falls - Syracuse; ends at Syracuse (P M on the Syracuse lve. line, then a double rule). No. 196 uses the same column from Albany."
+#train col=No196 num=196 dir=down days=daily kind=passenger name="Hudson River Express" note="Albany - New York, in the X56 column (number printed at St. Johnsville)."
+#train col=No56 num=56 dir=down days=daily kind=passenger note="Syracuse - New York."
+#train col=No42 num=42 dir=down days=daily kind=passenger name="DeWitt Clinton" note="Ends at Albany (P M on the Troy line; dots below)."
+#train col=No52 num=52 dir=down days=daily kind=passenger
+#train col=No34 num=34 dir=down days=daily kind=passenger name="The Cayuga" note="Name printed in the column below Utica."
+#train col=No36 num=36 dir=down days=daily kind=passenger name="The Seneca" note="Rochester - New York; '- -' at Albany (arr. and lve.)."
+#train col=No140 num=140 dir=down days=daily kind=passenger name="The North Star" note="Utica - New York; Poughkeepsie lve. printed '- -'."
+#train col=No62 num=62 dir=down days=daily kind=passenger note="From Troy (*3.05 a.m.; A M printed on the Albany arr. line, dots on the Albany lve. line)."
+#train col=No46 num=46 dir=down days=daily kind=passenger name="Interstate Express" note="Ends at Albany (A M on the Troy line, then a double rule). No. 136 uses the same column from Poughkeepsie."
+#train col=No136 num=136 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York, in the 46 column (number printed at Castleton-on-Hudson). 'Will not run May 31, July 5 or Sept. 6.' and diamond (This train does not carry baggage) printed in the column."
+#train col=No44 num=44 dir=down days=daily kind=passenger name="New York Special" links="same: No. 44, Table 6 (Buffalo ar 9.40 p.m.)"
+#train col=No6 num=6 dir=down days=daily kind=passenger name="Fifth Avenue Special"
+#train col=No66 num=66 dir=down days=daily kind=passenger name="Advance Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '*' with no time; Syracuse lve. printed '- -'."
+#train col=No58 num=58 dir=down days=daily kind=passenger name="Cleveland Limited" note="This train does not carry baggage. Pullman Cars only. Buffalo printed '*' with no time."
+#train col=No12 num=12 dir=down days=daily kind=passenger name="Southwestern Limited" note="'New York-Boston Section.' printed in the column. Buffalo printed '*' with no time; Syracuse lve. printed '- -'." links="has section 212?"
+#train col=No82 num=82 dir=down days=daily kind=passenger name="The Genesee" note="Pullman Cars only."
+#train col=No48 num=48 dir=down days=daily kind=passenger name="The Detroiter" note="Pullman Cars only." links="same: No. 48, Table 6"
+#train col=No28 num=28 dir=down days=daily kind=passenger name="New England States" note="Pullman Cars only. Buffalo printed '*' with no time. Ends at Albany (A M on the Troy line; dots below)."
+#train col=No16 num=16 dir=down days=daily kind=passenger name="Ohio State Limited" note="Syracuse lve. and Albany lve. printed '- -'."
+#train col=No68 num=68 dir=down days=daily kind=passenger name="The Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '*' with no time."
+#train col=No26 num=26 dir=down days=daily kind=passenger name="Twentieth Century Limited" note="Pullman Cars only. Special Service Charge. Buffalo printed '*' with no time."
+#train col=No2 num=2 dir=down days=daily kind=passenger name="The Pacemaker" note="All Coach Train. All seats reserved and assigned in advance. No extra charge. Buffalo printed '*' with no time."
+#train col=No212 num=212 dir=down days=daily kind=passenger name="Southwestern Limited" note="'Texas-Oklahoma Section.' and 'This train does not carry baggage.' printed in the column. Syracuse lve. and Albany lve. printed '- -'." links="section of 12?"
+#train col=No8 num=8 dir=down days=daily kind=passenger name="The Wolverine" links="same: No. 8, Table 6 (Chicago - Detroit - Ontario - Buffalo)"
+#train col=No98 num=98 dir=down days=daily kind=passenger name="The Paul Revere" note="Ends at Albany (A M on the Troy line; dots below)."
+mile,station,principal,prov,tz,No192,No166,No142,No194,No164,No174,No154,No24,No168,No64,No22,No162,No138,No10,No158,No146,No156,No38,No218,No160,No90,No40,No144,No198,No152,No96,No134,No178,No50,NoX56,No196,No56,No42,No52,No34,No36,No140,No62,No46,No136,No44,No6,No66,No58,No12,No82,No48,No28,No16,No68,No26,No2,No212,No8,No98
+461.0,Niagara Falls,1,NY,E,,,,,,,,,,,,,,,,,,lv 6.20a[†],lv 6.20a[†],,,,,,,,,,lv 12.01p[*],lv 12.01p[*],,,lv 2.56p[*],lv 2.56p[*],,,,,lv 8.12p[*],,lv 8.12p[*],lv 8.12p[*],,,,,,,lv 10.40p[*],,,,,,
+435.9,Buffalo (Cent. Term.),1,NY,E,,,lv 1.35a[*],,,,,lv 2.15a[*],,lv 3.50a[*],lv 4.05a[*],,,lv 5.35a[*],,,,lv 8.20a[*],lv 8.45a[*],,lv 9.50a[*],lv 9.55a[*],,,,lv 12.15p[*],,,lv 1.30p[*],lv 2.20p[*],,,lv 4.30p[*],lv 5.40p[*],lv 7.00p[*],,,,lv 10.03p[*],,lv 10.10p[*],lv 10.55p[*],lv [*] (no time printed),lv [*] (no time printed),lv [*] (no time printed),lv 11.15p[*],lv [*] (no time printed),lv [*] (no time printed),lv 12.20a[*],lv [*] (no time printed),lv [*] (no time printed),lv [*] (no time printed),lv 12.45a[*],lv 1.22a[*],lv 1.30a[*]
+421.1,Wende,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+418.1,Crittenden,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+413.8,Corfu,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+402.4,Batavia,1,NY,E,,,2.15a,,,,,-,,-,-,,,6.18a,,,,-,9.24a,,-,10.36a,,,,-,,,-,2.58p,,,5.09p,6.20p,7.40p,,,,-,,10.52p,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+394.8,South Byron,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+388.0,Bergen,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+384.9,Churchville,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+380.6,Chili,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+376.9,Cold Water,0,NY,E,,,-,,,,,-,,-,-,,,-,,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+369.9,Rochester,1,NY,E,,,ar 2.50a / lv 3.30a,,,,,-,,ar 5.01a / lv 5.13a,-,,,ar 6.53a / lv 6.58a,lv 9.00a[*],,,ar 9.26a / lv 9.29a,ar 9.56a / lv 10.11a,,ar 10.56a / lv 10.59a,ar 11.09a / lv 11.14a,,,,ar 1.22p / lv 1.25p,,,ar 2.37p / lv 2.40p,ar 3.30p / lv 3.45p,,,ar 5.45p / lv 5.51p,ar 6.57p / lv 7.05p,ar 8.15p / lv 8.25p,lv 10.15p[*],,,ar 11.10p / lv 11.15p,,ar 11.28p / lv 11.33p,ar 11.59p / lv 11.59p,-,-,-,-,-,-,-,-,-,-,-,ar 2.26a / lv 2.26a,-
+362.5,East Rochester,0,NY,E,,,-,,,,,-,,-,-,,,-,9.14a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+360.1,Fairport,0,NY,E,,,-,,,,,-,,-,-,,,-,9.19a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+355.6,Wayneport,0,NY,E,,,-,,,,,-,,-,-,,,-,-,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+352.6,North Macedon,0,NY,E,,,-,,,,,-,,-,-,,,-,9.33a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+350.8,Walworth,0,NY,E,,,-,,,,,-,,-,-,,,-,9.38a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+347.5,Palmyra,0,NY,E,,,4.03a,,,,,-,,-,-,,,-,9.46a,,,-,-,,-,-,,,,-,,,-,4.14p,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+343.7,East Palmyra,0,NY,E,,,-,,,,,-,,-,-,,,-,9.52a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+340.1,Newark,1,NY,E,,,4.14a,,,,,-,,-,-,,,7.42a,10.01a,,,-,10.52a,,-,11.58a,,,,-,,,-,4.25p,,,6.31p,-,9.06p,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+334.6,Lyons,1,NY,E,,,-,,,,,-,,-,-,,,7.53a,10.13a,,,-,11.03a,,-,-,,,,-,,,-,4.34p,,,6.42p,7.51p,9.17p,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+327.5,Clyde,0,NY,E,,,-,,,,,-,,-,-,,,8.04a,11.15a?,,,-,-,,-,-,,,,-,,,-,4.44p,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+321.4,Savannah,0,NY,E,,,-,,,,,-,,-,-,,,-,11.27a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+317.8,Fox Ridge,0,NY,E,,,-,,,,,-,,-,-,,,-,-,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+314.4,North Port Byron,0,NY,E,,,-,,,,,-,,-,-,,,-,11.43a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+311.0,North Weedsport,0,NY,E,,,-,,,,,-,,-,-,,,-,11.52a,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+306.6,Jordan,0,NY,E,,,-,,,,,-,,-,-,,,-,12.05p,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+301.5,Memphis,0,NY,E,,,-,,,,,-,,-,-,,,-,12.13p,,,-,-,,-,-,,,,-,,,-,-,,,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+289.6,Syracuse,1,NY,E,,,ar 5.05a / lv 5.35a,,,,,ar 4.47a / lv 4.47a,,ar 6.37a / lv 6.45a,ar 6.33a / lv 6.38a,,lv 7.15a[*],ar 8.43a / lv 8.53a,ar 12.30p,,,ar 10.47a / lv 10.52a,ar 11.50a / lv 12.30p,,ar 12.20p / lv 12.25p,ar 12.51p / lv 12.56p,,,,ar 2.45p / lv 2.50p,lv 3.00p[†],,ar 4.00p / lv 4.05p,ar 5.20p,,lv 4.45p[*],ar 7.30p / lv 7.35p,ar 8.40p / lv 8.52p,ar 10.06p / lv 10.20p,ar 11.35p / lv 11.45p,,,ar 12.39a / lv 12.44a,,ar 1.00a / lv 1.05a,ar 1.21a / lv 1.26a,ar 1.30a[i],-,ar 1.56a[i],-,-,-,ar 2.50a[i],-,-,-,ar 3.30a[♮],ar 3.45a / lv 3.45a,ar 4.00a / lv 4.05a
+284.9,East Syracuse,0,NY,E,,,5.43a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,3.08p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+281.6,Minoa,0,NY,E,,,5.51a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,3.14p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+279.2,Kirkville,0,NY,E,,,5.58a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,3.19p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+268.8,Canastota,0,NY,E,,,6.15a,,,,,-,,-,-,,7.38a,-,,,,-,12.59p,,-,-,,,,-,3.36p,,-,,,-,8.03p,-,10.45p,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+266.5,Wampsville,0,NY,E,,,6.19a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,3.41p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+263.7,Oneida,1,NY,E,,,6.24a,,,,,-,,-,-,,7.47a,9.22a,,,,-,1.14p,,-,-,,,,-,3.48p,,-,,,5.12p,8.10p,9.21p,10.54p,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+259.2,Verona,0,NY,E,,,6.34a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,3.55p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+250.6,Rome,1,NY,E,,,6.49a,,,,,-,,7.23a,-,,8.03a,9.37a,,,,11.30a,1.32p,,-,1.34p,,,,3.29p,4.11p,,-,,,5.31p,8.26p,9.39p,11.12p,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+243.7,Oriskany,0,NY,E,,,7.00a,,,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,4.22p,,-,,,-,-,-,-,-,,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+236.8,Utica,1,NY,E,,,ar 7.10a,,lv 5.00a[†],,,ar 5.38a / lv 5.38a,,ar 7.39a / lv 7.42a,ar 7.24a / lv 7.25a,,ar 8.20a / lv 8.25a,ar 9.55a / lv 9.58a,,,,ar 11.47a / lv 11.48a,ar 1.49p / lv 2.15p,,ar 1.10p / lv 1.12p,ar 1.52p / lv 1.59p,,,,ar 3.46p / lv 3.46p,ar 4.32p / lv 5.00p,,ar 4.53p / lv 4.57p,,,ar 5.48p / lv 6.00p,ar 8.42p / lv 8.46p,ar 9.56p / lv 10.10p,ar 11.30p / lv 11.45p,ar 12.35a / lv 12.45a,lv 1.30a[*],,ar 1.35a / lv 1.42a,,ar 1.57a / lv 2.02a,ar 2.16a / lv 2.20a,-,-,-,-,-,-,-,-,-,-,-,-,-
+225.2,North Ilion (Ilion),0,NY,E,,,,,-,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,-,,-,,,-,-,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+222.8,Herkimer (Mohawk-Ilion),1,NY,E,,,,,5.27a,,,-,,-,-,,8.43a,-,,,,-,2.38p,,-,-,,,,-,5.23p,,-,,,-,9.05p,10.30p,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+215.7,Little Falls,1,NY,E,,,,,5.42a,,,-,,8.05a,-,,8.51a,10.18a,,,,-,2.51p,,-,-,,,,-,5.37p,,-,,,-,9.13p,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+206.0,St. Johnsville,0,NY,E,,,,,5.54a,,,-,,-,-,,9.02a,-,,,,-,3.05p,,-,-,,,,-,5.49p,,-,,,-,-,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+200.1,Fort Plain,0,NY,E,,,,,6.03a,,,-,,-,-,,9.10a,-,,,,-,3.17p,,-,-,,,,-,6.00p,,-,,,-,9.33p,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+197.0,Palatine Bridge (Canajoharie),0,NY,E,,,,,6.11a,,,-,,[N],-,,9.16a,-,,,,-,3.26p,,-,-,,,,-,6.09p,,-,,,6.41p,9.39p,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+190.8,Yosts,0,NY,E,,,,,-,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,-,,-,,,-,-,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+185.5,Fonda (Fultonville),1,NY,E,,,,,6.28a,,,-,,[N],-,,9.33a,10.47a,,,,-,3.48p,,-,-,,,,-,7.25p?,,-,,,7.00p,9.56p,11.13p,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+180.6,Tribes Hill,0,NY,E,,,,,-,,,-,,-,-,,-,-,,,,-,-,,-,-,,,,-,f7.35p,,-,,,-,-,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+175.0,Amsterdam,0,NY,E,,,,,6.49a,,,-,,-,-,,9.48a,-,,,,-,4.10p,,-,-,,,,-,8.00p,,-,,,7.15p,10.11p,-,-,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+159.1,Schenectady,1,NY,E,,,,,7.12a,,,6.45a,,9.05a,8.42a,,10.10a,11.19a,,,,1.03p,4.45p,,2.30p,3.18p,,,,5.10p,8.45p,,6.08p[e],,,7.33p,10.33p,11.48p,1.05a,-,-,,-,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,6.02a
+148.4,Troy,1,NY,E,,,,,,,[Ψ],[Ψ],lv 6.25a[u],[Ψ],[Ψ],[Ψ],[Ψ],lv 11.25a[u],,[Ψ],,[Ψ],[Ψ],,lv 2.00p[u],[Ψ],lv 4.10p[*],[Ψ],[Ψ],lv 4.55p[u],[Ψ],,[Ψ],,[Ψ],[Ψ],,[Ψ],[Ψ],,[Ψ],lv 3.05a[*],,,[Ψ],[Ψ],,,,,,,,,,,,[Ψ],
+142.2,Albany,1,NY,E,,,,,ar 7.40a,,lv 5.47a[†],ar 7.15a / lv 7.20a,lv 7.50a[†],ar 9.40a / lv 9.50a,ar 9.05a / lv 9.10a,lv 10.00a[*],ar 10.40a / lv 10.45a,ar 11.55a / lv 12.10p,,lv 1.00p[*],,ar 1.30p / lv 1.40p,ar 5.25p,,ar 2.59p / lv 3.10p,ar 3.55p / lv 4.10p,,lv 4.35p[§],lv 4.30p[†],ar 5.40p / lv 5.45p,ar 9.20p,,ar 6.42p / lv 6.50p,,lv 7.15p[*],ar 8.00p / lv 8.15p,ar 11.00p,ar 12.15a / lv 1.05a,ar 1.30a / lv 1.40a,-,ar 3.05a / lv 3.10a,,ar 3.25a,,ar 3.40a / lv 3.50a,ar 3.55a / lv 4.05a,-,-,-,-,-,ar 5.00a[x],ar 5.15a,-,-,-,ar 6.22a[♮],ar 6.15a / lv 6.20a,ar 6.30a
+141.6,Rensselaer,0,NY,E,,,,,,,-,-,-,-,-,-,-,-,,-,,-,,,-,-,-,-,-,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+133.6,Castleton-on-Hudson,0,NY,E,,,,,,,6.01a,-,8.01a[■],-,-,-,-,-,,-,,-,,,-,-,-,4.50p,4.43p,-,,,-,,-,8.28p,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+129.6,Schodack Landing,0,NY,E,,,,,,,-,-,-,-,-,-,-,-,,-,,-,,,-,-,-,4.57p,4.50p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+123.6,Stuyvesant,0,NY,E,,,,,,,6.14a,-,-,-,-,10.23a[s],-,-,,-,,-,,,-,-,-,5.06p,4.59p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+121.2,Newton Hook,0,NY,E,,,,,,,6.18a,-,-,-,-,-,-,-,,-,,-,,,-,-,-,5.11p,5.04p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+118.0,Stockport,0,NY,E,,,,,,,-,-,-,-,-,-,-,-,,-,,-,,,-,-,-,5.16p,5.09p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+113.7,Hudson,1,NY,E,,,,,,,6.35a,-,8.24a,-,-,10.37a,11.15a,12.42p,,1.32p,,-,,,-,4.45p,4.57p,5.23p,5.17p,6.27p,,,-,,7.48p,8.48p,,1.37a,2.19a,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,6.48a,
+105.4,North Germantown,0,NY,E,,,,,,,-,-,-,-,-,-,-,-,,-,,-,,,-,-,-,-,-,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+103.7,Germantown,0,NY,E,,,,,,,7.06a,-,-,-,-,10.52a,-,-,,1.49p,,-,,,-,-,-,5.35p,5.29p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+98.3,Tivoli,0,NY,E,,,,,,,7.13a,-,-,-,-,-,-,-,,1.56p,,-,,,-,-,-,5.43p,5.37p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+94.0,Barrytown,0,NY,E,,,,,,,7.20a,-,-,-,-,11.02a,-,-,,2.02p,,-,,,-,-,-,5.50p,5.44p,-,,,-,,-,9.11p,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+88.4,Rhinecliff,1,NY,E,,,,,,,7.29a,-,8.55a,-,-,11.10a,11.39a,-,,2.11p,,-,,,-,-,-,5.59p,5.53p,-,,,-,,8.14p,9.18p,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,7.14a,
+82.9,Staatsburg,0,NY,E,,,,,,,7.38a,-,-,-,-,11.19a,-,-,,-,,-,,,-,-,-,6.07p,6.02p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+78.5,Hyde Park,0,NY,E,,,,,,,7.46a,-,-,-,-,f11.27a,-,-,,-,,-,,,-,-,-,6.14p,6.08p,-,,,-,,-,-,,-,-,-,-,-,,,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+72.8,Poughkeepsie,1,NY,E,lv 5.02a[†],lv 5.30a[†],,lv 5.57a[†],,lv 6.35a[*],ar 7.54a / lv 8.19a,ar 8.30a / lv 8.30a,ar 9.16a / lv 9.16a,ar 11.00a / lv 11.00a,ar 10.19a / lv 10.19a,ar 11.44a / lv 11.44a,ar 11.58a / lv 11.58a,ar 1.21p / lv 1.21p,,ar 2.44p / lv 2.44p,lv 3.23p[*],-,,lv 4.20p[*],-,ar 5.24p / lv 5.24p,ar 5.36p / lv 5.36p,ar 6.24p / lv 6.24p,ar 6.16p / lv 6.37p,ar 7.09p / lv 7.09p,,lv 7.15p[§],-,,ar 8.34p / lv 8.34p,ar 9.37p / lv 9.37p,,ar 2.28a / lv 2.36a,ar 3.16a / lv 3.16a,-,ar 4.18a,-,,lv 4.46a[†],ar 4.56a / lv 4.56a,-,-,-,-,-,-,,-,-,-,-,-,ar 7.33a / lv 7.33a,
+67.5,Camelot,0,NY,E,-,-,,-,,-,-,-,-,-,-,-,-,-,,-,3.30p,-,,4.28p[i],-,-,-,-,-,-,,7.26p,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+64.4,New Hamburg,0,NY,E,5.17a,5.43a,,6.10a,,6.47a,8.31a,-,-,-,-,11.56a,-,-,,-,3.36p,-,,4.34p,-,-,-,-,6.49p,-,,7.34p,-,,-,9.49p,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+61.8,Chelsea,0,NY,E,5.23a,-,,6.16a,,6.52a,-,-,-,-,-,12.01p,-,-,,-,3.42p,-,,4.40p,-,-,-,-,6.54p,-,,7.40p,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+58.3,Beacon,1,NY,E,5.30a,5.51a,,6.23a,,6.58a,8.48a,-,9.35a,-,-,12.08p,12.15p,1.40p,,3.04p,3.49p,-,,4.49p,-,-,5.53p,6.45p,7.04p,7.26p,,7.47p,-,,8.53p,9.58p,,-,3.36a,-,4.36a,-,,5.05a,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+56.5,Dutchess,0,NY,E,-,-,,-,,-,-,-,-,-,-,-,-,-,,-,-,-,,4.54p,-,-,-,-,-,-,,-,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+51.8,Cold Spring,0,NY,E,5.42a,6.02a,,6.33a,,7.08a,8.58a,-,-,-,-,12.20p,-,-,,-,4.00p,-,,5.01p,-,-,-,6.56p,7.14p,-,,7.59p,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+49.1,Garrison,0,NY,E,5.48a,6.08a,,6.39a,,7.14a,9.04a,-,-,-,-,12.26p,-,-,,-,4.06p,-,,5.08p,-,-,-,7.02p,7.20p,-,,8.05p,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+45.4,Manitou,0,NY,E,5.55a,-,,6.47a,,7.21a,-,-,-,-,-,-,-,-,,-,4.14p,-,,5.15p,-,-,-,-,-,-,,8.13p,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+40.6,Peekskill,0,NY,E,6.07a,6.23a,,6.56a,,7.30a,9.21a,-,9.59a,11.37a,-,12.44p,-,-,,3.28p,4.23p,-,,5.25p,-,-,6.15p,7.17p,7.36p,-,,8.22p,-,,-,10.21p,,3.20a[y],4.00a,-,-,5.08a,,5.26a,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+32.7,Harmon,1,NY,E,6.20a,6.37a,,7.07a,,7.45a,9.35a,9.22a[i],10.12a,11.52a,11.17a[i],1.07p,12.50p[i],2.17p[i],,3.40p,4.45p,3.34p[i],,5.47p,5.07p[i],6.18p[i],6.31p,7.30p,8.02p,7.58p[i],,8.33p,8.48p[i],,9.24p[i],10.32p,,3.40a,4.12a,4.35a[i],5.06a[i],5.22a[i],,5.37a,5.42a[i],5.52a[i],6.07a[i],6.19a[i],6.31a[i],6.31a[i],6.48a[i],,7.18a[i],7.26a[i],7.32a[i],8.11a[i],8.32a[♮],8.22a[i],
+30.2,Ossining,0,NY,E,6.30a,-,,7.17a,,7.53a,-,-,-,-,-,1.17p,-,-,,-,4.54p,-,,5.56p,-,-,-,-,8.10p,-,,8.42p,-,,-,-,,3.52a,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+24.5,Tarrytown,0,NY,E,6.40a,-,,7.30a,,8.01a,-,-,-,-,-,1.28p,-,-,,-,5.02p,-,,6.05p,-,-,-,-,8.19p,-,,8.51p,-,,-,-,,4.05a,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+14.5,Yonkers,1,NY,E,-,-,,-,,8.17a,10.06a,-,-,-,-,1.45p,-,-,,-,5.16p,-,,6.30p,-,-,6.58p[i],7.58p[i],8.42p,-,,9.05p,-,,-,10.59p[i],,4.25a,[Y],-,[G],5.50a[i],,6.04a,[G],-,-,-,-,-,-,,-,-,-,-,-,-,
+5.0,The Bronx (138th St.),0,NY,E,-,-,,-,,8.33a,-,-,-,-,-,2.05p[i],-,-,,-,-,-,,6.54p[i],-,-,-,-,-,-,,-,-,,-,-,,-,-,-,-,-,,-,-,-,-,-,-,-,-,,-,-,-,-,-,-,
+4.2,125th Street,1,NY,E,7.11a[i],7.21a[i],,8.02a[i],,8.35a[i],10.26a[i],-,10.54a[i],-,-,2.07p[i],-,-,,4.25p[i],5.38p[i],-,,6.57p[i],-,7.02p[i],7.18p[i],8.12p[i],9.06p[i],8.43p[i],,9.24p,9.31p[i],,10.06p[i],11.16p[i],,4.48a[i],4.59a[i],-,-,-,,6.24a[i],6.28a[i],-,-,-,-,-,-,,-,-,-,-,-,-,
+0.0,New York (Grand Central Terminal),1,NY,E,ar 7.22a,ar 7.32a,,ar 8.13a,,ar 8.48a,ar 10.38a,ar 10.20a,ar 11.05a,ar 12.50p,ar 12.15p,ar 2.18p,ar 1.45p,ar 3.15p,,ar 4.37p,ar 5.50p,ar 4.30p,,ar 7.08p,ar 6.00p,ar 7.15p,ar 7.30p,ar 8.23p,ar 9.20p,ar 8.55p,,ar 9.35p,ar 9.45p,,ar 10.20p,ar 11.30p,,ar 5.00a,ar 5.10a,ar 5.30a,ar 6.00a,ar 6.20a,,ar 6.35a,ar 6.40a,ar 6.50a,ar 7.05a,ar 7.20a,ar 7.30a,ar 7.30a,ar 7.45a,,ar 8.15a,ar 8.25a,ar 8.30a,ar 9.05a,ar 9.30a,ar 9.20a,

@@ -292,7 +292,7 @@ Each runs to an International Boundary point (time estimated) or to the last Can
   (Aylmer probably a misprint). Its UNSURE list is in the file's head.
   Also transcribed, NOT BUILT (Brendan's scans of 22 Nov 2026): Table 11 (westbound, U.S. parts in full: on_nycfull_t011.csv; 20 columns incl. 341, 321, 323, 345 / 347, 315 Motor
   City Special, 31 Twilight Limited, 75 The Mercury, TH&B 371 / 375 / 379 / 383); and from NYC Tables 7 and 9 only the through-Canada trains (Brendan: "through-Canada trains only"):
-  on_nycfull_t007x.csv (8, 40, 44, 48, 50 Buffalo - New York) and on_nycfull_t009x.csv (17, 35 The Iroquois, 39, 47, 51 New York - Buffalo). No. 47 / 48 The Detroiter print no
+  on_nycfull_t007x.csv (8, 40, 44, 48, 50 Buffalo - New York; SUPERSEDED 11 Dec 2026 by the full Table 7, on_nycfull_t007.csv: 55 trains, 83 rows, UNSURE list in its head) and on_nycfull_t009x.csv (17, 35 The Iroquois, 39, 47, 51 New York - Buffalo). No. 47 / 48 The Detroiter print no
   Buffalo time (Detroit - New York via Ontario, Pullman only; neither is on the map yet).
   Chicago stations (Brendan, 22 Nov 2026): Central Station, Illinois Central property, MC trains by trackage rights over the IC: 41 52 05 N, 87 37 19 W (41.868056, -87.621944);
   IC colours brown and orange (a new railway colour; shades to pick). La Salle Street Station, joint NYC and Rock Island: 41 52 35.71 N, 87 37 56.06 W (41.876586, -87.632239).
