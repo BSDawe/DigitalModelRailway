@@ -347,24 +347,24 @@ M = [_sg_date(M[0], d, SG_POOL[d % 3]) for d in range(-1, 7)] + [_sg_date(M[1], 
 mkline('cssg', 'Montreal – Quebec – the Saguenay (Canada Steamship Lines)', sg_route, sg_st, M, ['to the Saguenay', 'to Montreal'],
        'Canada Steamship Lines, Sailing Schedules season 1948 (Brendan); Eastern Standard time as printed', 'csl')
 # S.S. Richelieu, the weekly Saguenay cruise (Brendan, 10 Dec 2026): Canada Steamship Lines 1948 fold-out "Day-by-Day Program" (eBay listing 960210247659).
-# Mon - Sun, the map's week exactly; drawn as one leg a day (the page carries a trip at most three days). Times as printed, read as Eastern Standard like the C.S.L.
-# sailing schedule; "according to tide" and "afternoon" times at Chicoutimi, and the Monday arrival at Quebec, are estimated (~).
+# Mon - Sun, the map's week exactly: out (Montreal - Chicoutimi, Mon - Tue) and back (Chicoutimi - Montreal, Wed - Sun) as two dated trips, lying at the wharves
+# between legs. Times as printed, read as Eastern Standard like the C.S.L. sailing schedule; "according to tide" and "afternoon" times at Chicoutimi, and the
+# Monday arrival at Quebec, are estimated (~). The way out passes Ha Ha Bay and Murray Bay without calling (only the way back calls there).
 CHI = port('Chicoutimi', -71.0590, 48.4290, 'Chicoutimi wharf, on the Saguenay (the point APPROXIMATE, Claude)')
-rc_route, rc_st = water_route([MTV, QFW, TAD, CHI, BAG, TAD, MUR, QFW, MTV], 120)
+rc_route, rc_st = water_route([MTV, QFW, MUR, TAD, BAG, CHI], 120)
 RCN = (' S.S. Richelieu, the Canada Steamship Lines weekly six-day Saguenay cruise (1948 Day-by-Day Program; Brendan). Montreal Monday 9.30 a.m. - Quebec - the lower'
        ' St. Lawrence - the Saguenay - Chicoutimi - Ha Ha Bay - Tadoussac - Murray Bay - Quebec (Saturday: side trip by land to Ste. Anne de Beaupre) - Montreal Sunday 5.00 a.m.')
-def _rt(tid, d0, calls, what):
+def _rt(tid, d0, d, calls, what):
     def t(x, k): return hm(x.lstrip('~')) - EST + k * 86400
     stops = [[i, t(a, ka), t(b, kb), 0 if a.startswith('~') or b.startswith('~') else 1] for i, (a, ka), (b, kb) in calls]
-    return dict(id=tid, d0=d0, num='Richelieu', name='C.S.L. steamer', svc=_dsv(d0), dir=0, vessel='Richelieu', stops=stops, note=what + RCN + CSLN_)
-M = [_rt('CSRC-1', 0, [(0, ('9.30a', 0), ('9.30a', 0)), (1, ('~8.30p', 0), ('9.00p', 0)), (2, ('1.00p', 1), ('1.00p', 1)), (3, ('~4.30p', 1), ('~4.30p', 1))],
-         'Monday July 5: Montreal 9.30 a.m., Quebec 9.00 p.m.; Tuesday: the lower St. Lawrence in the morning, into the Saguenay at Tadoussac 1.00 p.m. (no call printed), Chicoutimi in the afternoon (estimated).'),
-     _rt('CSRC-2', 2, [(3, ('~9.00a', 0), ('~9.00a', 0)), (4, ('~11.00a', 0), ('~11.00a', 0)), (5, ('6.00p', 0), ('6.00p', 0))],
-         'Wednesday July 7: Chicoutimi (leaving according to tide; estimated), the circuit of Ha Ha Bay (Bagotville, no call printed), Tadoussac 6.00 p.m.'),
-     _rt('CSRC-3', 3, [(5, ('1.00p', 0), ('1.00p', 0)), (6, ('6.00p', 0), ('6.00p', 0))], 'Thursday July 8: Tadoussac 1.00 p.m. to Murray Bay 6.00 p.m.'),
-     _rt('CSRC-4', 4, [(6, ('11.45a', 0), ('11.45a', 0)), (7, ('5.00p', 0), ('5.00p', 0))], 'Friday July 9: Murray Bay 11.45 a.m. to Quebec 5.00 p.m.'),
-     _rt('CSRC-5', 5, [(7, ('5.00p', 0), ('5.00p', 0)), (8, ('5.00a', 1), ('5.00a', 1))], 'Saturday July 10: Quebec 5.00 p.m. to Montreal Sunday 5.00 a.m.')]
-mkline('csrc', 'The Saguenay cruise, S.S. Richelieu (Canada Steamship Lines)', rc_route, rc_st, M, ['the Saguenay cruise', ''],
+    return dict(id=tid, d0=d0, num='Richelieu', name='C.S.L. steamer', svc=_dsv(d0), dir=d, vessel='Richelieu', stops=stops, note=what + RCN + CSLN_)
+M = [_rt('CSRC-OUT', 0, 0, [(0, ('9.30a', 0), ('9.30a', 0)), (1, ('~8.30p', 0), ('9.00p', 0)), (3, ('1.00p', 1), ('1.00p', 1)), (5, ('~4.30p', 1), ('~4.30p', 1))],
+         'Out: Montreal Monday July 5 9.30 a.m., Quebec 9.00 p.m.; Tuesday the lower St. Lawrence in the morning, into the Saguenay at Tadoussac 1.00 p.m. (no call printed), Chicoutimi in the afternoon (estimated).'),
+     _rt('CSRC-BACK', 2, 1, [(5, ('~9.00a', 0), ('~9.00a', 0)), (4, ('~11.00a', 0), ('~11.00a', 0)), (3, ('6.00p', 0), ('1.00p', 1)), (2, ('6.00p', 1), ('11.45a', 2)),
+                            (1, ('5.00p', 2), ('5.00p', 3)), (0, ('5.00a', 4), ('5.00a', 4))],
+         'Back: Chicoutimi Wednesday July 7 (according to tide; estimated), the circuit of Ha Ha Bay (Bagotville, no call printed), Tadoussac 6.00 p.m.; Thursday Tadoussac 1.00 p.m.,'
+         ' Murray Bay 6.00 p.m.; Friday Murray Bay 11.45 a.m., Quebec 5.00 p.m.; Saturday at Quebec (Ste. Anne de Beaupre by land), leaving 5.00 p.m.; Montreal Sunday 5.00 a.m.')]
+mkline('csrc', 'The Saguenay cruise, S.S. Richelieu (Canada Steamship Lines)', rc_route, rc_st, M, ['to the Saguenay', 'to Montreal'],
        'Canada Steamship Lines, Richelieu cruise Day-by-Day Program, 1948 (Brendan); Eastern Standard time as printed (read so)', 'csl')
 
 

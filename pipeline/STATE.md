@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 10 December 2026 (Version 384). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 10 December 2026 (Version 385). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -255,7 +255,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   track (through trains), so it is drawn once.
 - Stations with the same `gid` on different lines are one station. The same gid may appear twice on one line (out-and-back spurs).
 - `svc` must be one of the day lists in `SERVICES` in `page_template.html`; add new ones there and to `calendar.txt` in the step.
-- Times are seconds after midnight; past-midnight runs keep counting (the page carries trips over for up to three days).
+- Times are seconds after midnight; past-midnight runs keep counting (the page carries trips over: up to six days, dated sailings up to eight).
 - Stop timepoint 0 = estimated time, shown "est.".
 - Views (the menu bottom right) are boxes in `VIEWS` in `page_template.html`.
 
@@ -386,6 +386,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 385: Richelieu cruise as one out-and-back sailing (Mon - Tue out, Wed - Sun back).
 - 384: Catalina steamer on its 1948 time table; S.S. Richelieu Saguenay cruise; the Bateaux Blancs named (St. Lawrence, Tadoussac, Quebec in rotation).
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.
 - 382: the Arcade & Attica.
@@ -396,7 +397,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
 - 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
 - 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
-- 372: IRCA San Felipe branch on Brendan's trace.
 - 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 - 370: Cuba Northern Woodin - Florida additional locals; Guantanamo RR Jamaica - Isabel on track.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).

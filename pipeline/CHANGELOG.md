@@ -4372,3 +4372,8 @@ SP system fixes from Brendan's review:
   Tadoussac - Murray Bay - Quebec - Montreal Sun 5.00 a.m., one leg a day. Eastern Standard read; Chicoutimi times (tide) and the Quebec arrival Monday estimated; Chicoutimi wharf approximate.
 - Bateaux Blancs named (Brendan): cssg as dated trips, one a day each way, St. Lawrence / Tadoussac / Quebec in a fixed three-day rotation (Claude's assignment, noted in each trip).
 - 1186 lines, 9988 trips, 13401 stops; check_gtfs 0 problems.
+
+## Version 385 (10 Dec 2026)
+- Richelieu cruise (csrc) redrawn as out and back (Brendan): one line Montreal - Quebec - Murray Bay - Tadoussac - Ha Ha Bay - Chicoutimi; out Mon 5 - Tue 6 (no calls at
+  Murray Bay or Ha Ha Bay), back Wed 7 - Sun 11 as one dated sailing lying at Tadoussac, Murray Bay and Quebec between legs. The page carries dated sailings up to eight days
+  (STATE.md had said three: corrected).
