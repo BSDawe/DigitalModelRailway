@@ -66,6 +66,10 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] The last key sign printed like a sharp sign, entered as "Stops only to receive Pullman car passengers".
 - [ ] Second trains under double rules: 643 (Toledo - Elkhart, in the 57 column), 641 (Elkhart - Chicago, in the 41 column).
 
+## Rulings (Brendan)
+
+- Table 24 (Peoria - Bloomington - Indianapolis), and perhaps Table 25, are read as the Peoria & Eastern Railway, an NYC subsidiary (11 Dec 2026): drawn as NYC, labelled P&E (as the CP subsidiaries are labelled; on_build OVER label=). Brendan to confirm Table 25.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
@@ -73,3 +77,4 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] p. 198: Table 18 (Cincinnati - Columbus - Cleveland, both directions), Table 19 (Cincinnati - Springfield - Bellefontaine - Toledo - Detroit, both directions), and the page's EXPLANATION OF SIGNS. Scans og1948_mc/t18_p198_down.png, t18_p198_up.png, t19_p198.png, p198_signs.png.
 - [ ] p. 199: Table 21 (Cincinnati - Indianapolis - Chicago, both directions), Table 22 (Indianapolis - Anderson - Wabash - Elkhart, 418-140 / 139-423), and the page's EXPLANATION OF SIGNS. Scans og1948_mc/t21_p199.png, t22_p199_signs.png. (No Table 20 received: check whether there is one.)
 - [ ] p. 200: Royal Palm / Ponce de Leon through schedule (NYC - Southern - Seaboard / FEC, Chicago, Detroit, Buffalo - Cincinnati - Jacksonville - Miami / St. Petersburg). Scan og1948_mc/p200_royal_palm_ponce_de_leon.png. Brendan: probably superseded by the railways' own tables: NOT to transcribe now; keep as a check on the through running (the NYC parts agree with Tables 18, 19, 21?).
+- [ ] p. 201: Table 24 (Peoria - Bloomington - Champaign - Danville - Indianapolis, Peoria & Eastern; 44, 12 / 11, 43), Table 25 (Cairo - Harrisburg - Mt. Carmel - Danville - Chicago, and Evansville - Mt. Carmel; printed sideways; "Freight Service only" between Cairo and Harrisburg and between Evansville and Mt. Carmel), Table 26 (Chicago - Asheville - Goldsboro - Charleston through schedule via Cincinnati and the Southern: like p. 200, kept as a check, not transcribed), and the page's EXPLANATION OF SIGNS. Scans og1948_mc/t24_p201.png, t25_p201.png, t26_p201_signs.png.
