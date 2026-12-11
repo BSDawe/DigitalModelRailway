@@ -1,0 +1,37 @@
+# New York Central (Boston & Albany) Table 12a, "Additional Trains - Boston to Riverside - Via Main Line", Official Guide, April 25, 1948, page 194 (Brendan's scan, private repo
+# scans/og1948_mc/t12_p194_b.png, below Table 12). FULL transcription, every train column, every printed row, as printed. NOT BUILT. Eastern time, as printed. Transcribed by Claude per
+# TIMETABLE_READING.md. Companion: on_nycfull_t012.csv (Table 12).
+# Columns, left to right as printed: 153, 179, 183, 187, 189, 191, 193, 195, 113; the remaining columns of the table are empty (dots), with the boxed note "For trains Boston to Riverside, via
+# Highland Branch, see Table 92." (Table 92 not supplied). Below: "For Explanation of Signs, see following page" (page 195's key, which names Pages 194-195).
+# Miles: printed (Mls.). Trinity Place prints dots, no mileage: 1.1 is entered ONLY so the file loads (an estimate, NOT printed). University 3.1 is printed here (not a Table 12 row).
+# Heads: the line beside "[LEAVE" prints signs: ♮○ over 153, 179, 187, 191, 193, 195; ♮ over 189 (with P M); P M over 183 and 113. A M / P M at the foot ("[ARRIVE" line): 153 A M, the rest P M.
+# Coupon stations (+): Boston, Trinity Place, Newtonville. prov not printed: MA (as on_nycfull_t008.csv). principal = bold names (Boston, Riverside). "-" = "- -".
+# EXPLANATION OF SIGNS - Pages 194-195 (printed on page 195; it names both pages, so it is this table's own key, rule 9a): * Daily. † Daily, except Sunday. § Sunday only. h Stops regularly,
+# but only to receive passengers. k Saturday only. n Stops Friday only to receive passengers, except will not stop June 18 to September 24, inclusive. p Daily, except Saturday and Sunday.
+# q Stops daily, except Saturday, Sunday and holidays. s Stops Sunday only. v Stops daily, except Sunday. x Stops Saturday only. z Stops Friday and Saturday only to receive passengers, except
+# will not stop June 18 to September 25, inclusive. ♮ This train does not carry baggage. ○ Does not run May 31, June 17, July 5 or September 6. + Coupon stations.
+# *** MAP WEEK: WILL NOT RUN MONDAY JULY 5 (○ = Does not run May 31, June 17, July 5 or September 6): Nos. 153, 179, 187, 191, 193, 195. *** Nos. 183, 189, 113 print no ○ (they run July 5
+# if their days sign allows: 183 and 189 p = Daily except Saturday and Sunday; 113 † = Daily except Sunday).
+# No. 113 is also printed in Table 12 (page 195), same number, same times Boston - Riverside, running on to Framingham.
+# UNSURE: none beyond the Trinity Place mileage (not printed). All figures read at 2-3x zoom.
+#train col=No153 num=153 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head (does not carry baggage; does not run May 31, June 17, July 5 or September 6). p at Boston. A.M. train."
+#train col=No179 num=179 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head. p at Boston."
+#train col=No183 num=183 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="p at Boston; no ♮ or ○."
+#train col=No187 num=187 dir=down days="ex Sun" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head. † at Boston."
+#train col=No189 num=189 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="♮ at the head (no ○). p at Boston."
+#train col=No191 num=191 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head. p at Boston."
+#train col=No193 num=193 dir=down days="ex Sun" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head. † at Boston."
+#train col=No195 num=195 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 (in the map's week) *** ♮○ at the head. p at Boston."
+#train col=No113 num=113 dir=down days="ex Sun" kind=passenger note="† at Boston; no ♮ or ○. The same train as No. 113 in Table 12 (on_nycfull_t012.csv), which runs on to Framingham."
+mile,station,principal,prov,tz,No153,No179,No183,No187,No189,No191,No193,No195,No113
+0,Boston (South Station),1,MA,E,lv 6.08a[p],lv 2.05p[p],lv 3.20p[p],lv 3.45p[†],lv 4.00p[p],lv 4.25p[p],lv 4.28p[†],lv 4.45p[p],lv 5.12p[†]
+1.1,Trinity Place,0,MA,E,6.12a,2.09p,3.24p,3.49p,4.04p,4.29p,4.32p,4.49p,5.16p
+3.1,University,0,MA,E,-,-,3.29p,-,4.10p,-,4.38p,-,5.21p
+4.3,Allston,0,MA,E,6.19a,2.17p,3.32p,3.55p,4.13p,-,4.41p,-,5.24p
+5.1,Brighton,0,MA,E,-,-,3.34p,3.57p,-,-,4.44p,-,5.27p
+5.8,Faneuil,0,MA,E,6.23a,2.21p,3.37p,4.00p,4.17p,4.39p,4.47p,4.59p,5.30p
+7.1,Newton,0,MA,E,6.28a,2.24p,3.41p,4.03p,4.21p,4.43p,4.50p,5.03p,5.33p
+8.1,Newtonville,0,MA,E,6.32a,2.27p,3.45p,4.06p,4.24p,4.46p,4.53p,5.06p,5.36p
+9.2,West Newton,0,MA,E,6.36a,2.30p,3.48p,4.09p,4.27p,4.49p,4.57p,5.09p,5.39p
+10.3,Auburndale,0,MA,E,6.39a,2.33p,3.51p,4.13p,4.30p,4.52p,5.00p,5.12p,5.42p
+10.9,Riverside,1,MA,E,ar 6.42a,ar 2.35p,ar 3.54p,ar 4.15p,ar 4.33p,ar 4.55p,ar 5.02p,ar 5.15p,ar 5.45p

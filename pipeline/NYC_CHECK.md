@@ -80,6 +80,16 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] No. 96 Natick 3.40 - Wellesley 3.54 (14 min; 100 takes 6); No. 6 waits 8 min at Chatham and 7 at Westfield (printed so).
 - [ ] 8a No. 1164: "A M" at Riverside with no time; first time Auburndale 6.59.
 
+## Table 12 / 12a (B&A Boston - Albany, westbound; on_nycfull_t012.csv 43 trains, t012a 9 trains; miles printed)
+
+- [ ] July 5: will not run 67, 81, 103, 419, 107, 109; 12a: 153, 179, 187, 191, 193, 195. Runs only on the holiday dates (so on July 5): 921 ("May 31, July 5 and September 6 only") and 105 ("May 31, June 17, July 5 and September 6 only"). Will not run Sunday July 4: 5417. (Table 8's holiday-only trains 120 and 100 were entered days=daily as a placeholder, Table 12's as Monday: made consistent at the build, as dated July 5 trips.)
+- [ ] No. 49 Dalton: sign q "stops daily except Saturday, Sunday and holidays": does July 5 count as a holiday? (The project ignores holidays unless the table names the day: so it stops.)
+- [ ] Nos. 105 and 419 print identical times Boston - Framingham (two trains, or one printed twice for its two date patterns?).
+- [ ] No. 27 "Through train - does not enter Albany Station" (cells below Pittsfield covered by the note).
+- [ ] No. 575 Canaan: an unexplained sign before 11.25. No. 61 Wellesley 6.30 a.m. (6.20?; 12 min from Wellesley Hills). No. 3 Becket 7.32 (or 7.30). No. 11 Ashland printed "- 7".
+- [ ] Nos. 21 and 99: the Boston sign read as k (Saturday only), both print "Runs Saturday only".
+- [ ] Trinity Place: no mile printed (1.1 entered, estimated). Seven trains start at Pittsfield: 9, 1409, 3807, 2211, 5417, 7219, 921.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
