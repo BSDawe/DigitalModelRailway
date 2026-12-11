@@ -615,3 +615,8 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - North Sydney: the wye is scrapped and the main follows the OSM Sydney Subdivision, with trains using the ferry spur (8 Nov).
 - The NFR ferry is a Newfoundland Railway service, and the NFR terminates at 47.5807910, -59.1423107 (8 Nov).
 
+
+- [x] (Version 383) SCHEDULED (Brendan, 9 Dec 2026): in the first rebuild after Thursday 10 Dec 2026, 9 p.m. Pacific: lines used only by mixed trains drawn thinner (whole lines: every trip
+  mixed, by num "M..." / "Mixed" or a name with "mixed"): track 1.8 px instead of 3.2, the white dash 0.8 instead of 1.6; colours unchanged (Brendan: don't touch the colours). Page only
+  (page_template.html: L.mixedOnly in TRACK, r.mixed on the runs, two lineWidth changes in renderBase); sample shown 9 Dec 2026. Lines with any passenger train keep full weight
+  (a per-segment version was discussed, not asked for).

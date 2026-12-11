@@ -651,6 +651,7 @@ const CITIES = (() => {
 })();
 for (const s of ST) { const ks = Object.keys(s.chains || {}); s.inter = ks.length > 0 && ks.every(k => INTER_KIND.has(LINE_OF[k]?.kind)); }   // a station only interurbans use (not one shared with a steam railway)
 const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
+  const isMixed = t => /^M\d/.test(t.num || '') || /mixed/i.test(t.num || '') || /mixed/i.test(t.name || ''); L.mixedOnly = L.trips.length > 0 && L.trips.every(isMixed);   // a line only mixed trains use: drawn thinner (Brendan, 9 Dec 2026)
   const RR = ROUTES[L.key], runs = [];
   const ownerAt = d => { const s = (L.segments || []).find(s => d >= s.a && d <= s.b); return s ? s.owner + (s.est ? '~' : '') + (s.elec ? '^' : '') : L.owner; };   // ~: a straight-line estimate; ^: electrified (electrified.py)
   let cur = null;                                                 // each stretch between two points takes the owner at its middle (a long straight
@@ -666,6 +667,7 @@ const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
     }
   }
   for (const r of runs) { r.elec = r.owner.endsWith('^'); r.owner = r.owner.replace('^', ''); r.est = r.owner.endsWith('~'); r.owner = r.owner.replace('~', ''); r.pts = r.pts.filter(Boolean); if (r.owner !== 'none' && r.pts.length > 1) r.lods = pieces(r.pts); }
+  for (const r of runs) r.mixed = L.mixedOnly;
   return { L, runs };
 });
 
@@ -748,9 +750,9 @@ function renderBase() {
     if (!r.lods) continue;
     if (r.owner === 'water') { g.setLineDash([1 / k, 5 / k]); g.lineCap = 'round'; g.strokeStyle = colors['ink-soft']; g.lineWidth = 1.6 / k; strokePieces(g, r.lods, k, box); g.lineCap = 'butt'; continue; }   // a train ferry: the train crosses on a water line, no track (Windsor - Detroit, Brendan 31 Oct 2026)
     if (r.est) { g.setLineDash([7 / k, 7 / k]); g.strokeStyle = colors[r.owner]; g.lineWidth = 2.2 / k; strokePieces(g, r.lods, k, box); continue; }   // no track to follow: a straight line from station to station, drawn broken
-    g.setLineDash([]); g.strokeStyle = colors[r.owner]; g.lineWidth = (INTER_OWN.has(r.owner) && !r.elec ? 2.6 : 3.2) / k; strokePieces(g, r.lods, k, box);
+    g.setLineDash([]); g.strokeStyle = colors[r.owner]; g.lineWidth = (r.mixed ? 1.8 : INTER_OWN.has(r.owner) && !r.elec ? 2.6 : 3.2) / k; strokePieces(g, r.lods, k, box);
     if (INTER_OWN.has(r.owner) || r.elec) continue;                // electrified main line (Brendan, 29 Nov 2026): solid, main-line width, no white dashes                           // interurban track: a solid line, like the Chilliwack line
-    g.setLineDash([6 / k, 6 / k]); g.strokeStyle = colors.dash; g.lineWidth = 1.6 / k; strokePieces(g, r.lods, k, box);
+    g.setLineDash([6 / k, 6 / k]); g.strokeStyle = colors.dash; g.lineWidth = (r.mixed ? 0.8 : 1.6) / k; strokePieces(g, r.lods, k, box);
   }
   g.setLineDash([]); g.lineCap = 'round';
   g.restore();

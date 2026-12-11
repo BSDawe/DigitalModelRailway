@@ -4358,3 +4358,9 @@ SP system fixes from Brendan's review:
 
 ## Housekeeping (8 Dec 2026)
 - TODO.md tidied (Brendan): done, answered and closed items moved to TODO_DONE.md (archive, not mirrored); stale items closed (build-out order, the on_build split, the GN / Burlington, Chicago interurbans, SP Sunset and Overland items, the SP held-table list), the scaling item cut to region loading, leftovers of closed items kept as short open items (Key System stop checks, ocean-liner dates, Quebec Central 1 / 6).
+
+## Version 383 (10 Dec 2026)
+- Lines used only by mixed trains (every trip "M..." / "Mixed" or a name with "mixed") drawn thinner: track 1.8 px (was 3.2), white dash 0.8 (was 1.6); colours unchanged (Brendan, 9 Dec).
+- MEC Mountaineer terminus named Littleton and Bethlehem (the station is in Littleton; the name a legacy of the Bethlehem branch).
+- Cuba: Union - Alacranes track piece (Brendan's trace, 3.77 mi); CNR Table 3 Woodin - Florida trains: Florida 7.40 p.m. / 2.35 p.m., Santa Isabel ~8.25 / ~3.20 (estimated from No. 55's running time).
+- 1185 lines, 9964 trips, 13400 stops; check_gtfs 0 problems.
