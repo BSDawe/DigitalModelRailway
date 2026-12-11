@@ -333,3 +333,9 @@ Each runs to an International Boundary point (time estimated) or to the last Can
 - [ ] Idea (Brendan, 10 Dec 2026): Los Angeles harbour ship movements from the San Pedro News Pilot "Ship Arrivals, Departures" (Marine Exchange), 9 July 1948
   (https://cdnc.ucr.edu/?a=d&d=SPNP19480709.1.10; scan in private us_boats/). Arrivals Fri 9 / Sat 10 July, ships in port, sailing dates and next ports, like the ocean-liner
   work. Brendan added 1, 2, 3, 5, 6, 7 and 8 July (spnp_1948-07-*_ships.png). Next: work out which ships carried passengers. Not started.
+- [ ] Vancouver Sun, 5 July 1948, p. 10 ads (Brendan, 10 Dec 2026; ProQuest docview 2240287572; scans private bc_boats/vansun_1948-07-05_*). Checked against the map, not built:
+  Union Steamships day trips agree (Lady Alexandra Tue 9.00 / 6.15; Capilano Squamish 9.30, back 3.45 / ~7.00; Bowen Tue lv 5.00 p.m.). Differences: (1) Tue July 6 Sechelt:
+  Lady Cynthia direct and Lady Cecilia via Gibsons, both 9.30 a.m.; Lady Cecilia leaves Sechelt 4.30 p.m., Gibsons 5.00, Vancouver 7.15. The map has Lady Cecilia going north to
+  Stuart Island that Tuesday (bu6a) and no Lady Cynthia: a special that week, or Route 6 run by the Cynthia? (2) Wed July 7 special afternoon Bowen: Vancouver 2.00 p.m., back from
+  Bowen 6 and 9 p.m. (not on the map). Harbour Navigation Wigwam Inn excursions Tue-Thu July 6-8: Gore Ave. Dock 10 a.m. and 2 p.m., leave the Inn 3 and 6 p.m. ("two hours each
+  way"); the map's weekday pattern is one boat (Scenic) up 10.00 and 5.30, down 7.00 a.m. and 2.00 p.m. Specials for those three days, or the summer weekday pattern?
