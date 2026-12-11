@@ -1,0 +1,77 @@
+# New York Central (Toledo & Ohio Central / Ohio Central lines) Table 33, "Chicago, Detroit, Toledo, Columbus and Charleston", Official Guide, April 25, 1948, page 203 (Brendan's scan, private repo
+# scans/og1948_mc/t33_p203.png, printed sideways). The NYC trains only, Toledo - Columbus - Charleston, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Toledo.
+# Left out (Brendan, 11 Dec 2026, item 6, provisional): the columns "Runs via C. & O. Ry." (the C&O's own trains: 46, 36, 30 down; 47, 35, 37 up), and the connecting rows Chicago / Englewood /
+# Toledo (NYC Tables 5 / 10: 98, 46, 52, 90; 97, 35, 73, 5) and Detroit - Toledo (305, 301, 311; 312, 306, 314: Table 35).
+# Columns kept: down No. 8 (Toledo 3.05 p.m. - Columbus 6.25 p.m.; heading 46 / 305 / 8), No. 4 (Toledo 4.15 a.m. - Columbus 7.50 a.m.; heading 90 / 311 / 4), "No. 4" Columbus - Charleston
+# (the column headed 4 at the top, starting Columbus *3.45 p.m.: written No4b), No. 2 (Columbus †9.00 a.m. - Charleston 4.15 p.m.); up No. 7 (Columbus 10.05 a.m. - Toledo; heading 35 / 312 / 7),
+# No. 1 (Columbus 11.20 p.m. - Toledo; heading 5 / 314 / 1), No. 3 (Charleston †6.50 a.m. - Columbus 2.20 p.m.), No. 9 (Charleston *4.45 p.m. - Columbus 10.15 p.m.).
+# Kanauga is printed twice (arr. before Gallipolis, lve. after: the Gallipolis branch is run in and out): two rows here; the second's mile (274.2) is entered only so the file reads in order.
+# EXPLANATION OF SIGNS (page 203, its own key): * Daily. † Daily, except Sunday. a Stops on signal to receive or discharge revenue passengers for or from Columbus or beyond. c Stops on signal to receive
+# or discharge passengers for or from Columbus or Charleston. d Stops Saturday only. f Stops on signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops only to
+# discharge passengers. s Stops Sunday only. ♮ Does not run into Gallipolis. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: two columns are headed 4 (Toledo - Columbus a.m. and Columbus - Charleston p.m.): as printed. 4b and 9 print ♮ (do not run into Gallipolis) at Gallipolis; their Kanauga times are printed on both lines.
+# Leon prints sign pairs with no time ("a s" in 4b, "a d" in 9).
+#train col=No8 num=8 dir=down days=daily kind=passenger links="from 46 (Chicago) / 305 (Detroit) at Toledo?"
+#train col=No4 num=4 dir=down days=daily kind=passenger links="from 90 (Chicago) / 311 (Detroit) at Toledo?"
+#train col=No4b num=4 dir=down days=daily kind=passenger note="Column headed 4 at the top: Columbus 3.45 p.m. - Charleston 9.50 p.m. (does not run into Gallipolis)."
+#train col=No2 num=2 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No7 num=7 dir=up days=daily kind=passenger links="to 35 (Chicago) / 312 (Detroit) at Toledo?"
+#train col=No1 num=1 dir=up days=daily kind=passenger links="to 5 (Chicago) / 314 (Detroit) at Toledo?"
+#train col=No3 num=3 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No9 num=9 dir=up days=daily kind=passenger note="Does not run into Gallipolis."
+mile,station,principal,prov,tz,No8,No4,No4b,No2,No7,No1,No3,No9
+0,Toledo,1,OH,E,lv 3.05p[*],lv 4.15a[*],,,ar 1.25p,ar 2.55a,,
+10.1,Lime City,0,OH,E,-,-,,,-,-,,
+15.9,Dunbridge,0,OH,E,-,-,,,-,-,,
+18.1,Sugar Ridge,0,OH,E,-,-,,,-,-,,
+22.0,Bowling Green,0,OH,E,3.43p,4.59a,,,12.47p,2.14a,,
+25.3,Portage,0,OH,E,-,-,,,-,-,,
+31.3,Cygnet,0,OH,E,-,-,,,-,-,,
+40.2,Mortimer,1,OH,E,-,-,,,-,-,,
+45.4,Findlay,1,OH,E,4.17p,5.39a,,,12.13p,1.40a,,
+55.3,Arlington,1,OH,E,-,5.53a,,,-,-,,
+59.4,Williamstown,0,OH,E,-,-,,,-,-,,
+62.5,Dunkirk,1,OH,E,4.40p,-,,,11.47a,-,,
+73.5,Kenton,1,OH,E,4.57p,6.20a,,,11.33a,12.52a,,
+82.8,Ridgeway,1,OH,E,-,-,,,-,-,,
+91.0,West Mansfield,0,OH,E,5.20p,6.42a,,,11.09a,12.26a,,
+97.0,Raymonds,0,OH,E,-,-,,,-,-,,
+98.8,Peoria,1,OH,E,-,-,,,-,-,,
+105.5,Marysville,0,OH,E,5.43p,7.06a,,,10.51a,12.08a,,
+134.5,Columbus (Union Station),1,OH,E,ar 6.25p,ar 7.50a,lv 3.45p[*],lv 9.00a[†],lv 10.05a[*],lv 11.20p[*],ar 2.20p,ar 10.15p
+151.4,Brice,0,OH,E,,,-,9.32a,,,1.45p,-
+156.2,Pickerington,0,OH,E,,,-,9.39a,,,1.38p,-
+164.4,Basil,0,OH,E,,,-,9.50a,,,1.27p,-
+164.9,Baltimore,0,OH,E,,,-,9.53a,,,1.25p,-
+168.0,Thurston,1,OH,E,,,4.38p,10.00a,,,1.18p,9.24p
+170.7,Pleasantville,0,OH,E,,,-,10.05a,,,1.10p,-
+176.5,Rushville,0,OH,E,,,-,10.15a,,,1.00p,-
+181.0,Bremen,1,OH,E,,,5.00p,10.24a,,,12.50p,9.03p
+187.8,Junction City,1,OH,E,,,5.10p,10.37a,,,12.37p,8.51p
+192.4,New Lexington,1,OH,E,,,5.22p,10.45a,,,12.28p,8.42p
+199.2,Moxahala,0,OH,E,,,-,f10.58a,,,f12.14p,-
+203.4,Rendville,1,OH,E,,,-,f11.06a,,,f12.05p,-
+204.6,Corning,1,OH,E,,,ar 5.49p / lv 5.49p,ar 11.14a / lv 11.14a,,,ar 12.02p / lv 12.02p,ar 8.20p / lv 8.20p
+212.6,Glouster,0,OH,E,,,6.09p,11.30a,,,11.43a,8.05p
+215.0,Jacksonville,1,OH,E,,,6.13p[c],11.36a,,,11.36a,7.59p[c]
+221.4,Chauncey,0,OH,E,,,6.23p[c],11.50a,,,11.20a,7.51p[c]
+227.5,Athens,1,OH,E,,,ar 6.33p / lv 6.34p,ar 12.02p / lv 12.09p,,,ar 10.56a / lv 11.06a,ar 7.31p / lv 7.38p
+240.4,Albany,0,OH,E,,,7.12p[c],12.36p,,,10.27a,7.12p[c]
+252.0,Dexter,0,OH,E,,,7.34p[c],1.00p,,,10.04a,6.52p[c]
+259.3,Rutland,0,OH,E,,,-[c],1.15p,,,9.51a,6.41p[c]
+263.8,Hobson (Middleport-Pomeroy),1,OH,E,,,ar 7.53p / lv 7.53p,ar 1.27p / lv 1.27p,,,ar 9.42a / lv 9.42a,ar 6.34p / lv 6.34p
+274.1,Kanauga (arr.),1,OH,E,,,f8.12p,1.51p,,,9.21a,6.12p
+278.7,Gallipolis,1,OH,E,,,[♮],ar 1.59p / lv 2.04p,,,ar 9.12a / lv 9.14a,[♮]
+274.2,Kanauga (lve.),1,OH,E,,,f8.12p,2.22p,,,f8.58a,6.12p
+276.6,"Point Pleasant, W.Va.",1,WV,E,,,8.21p,2.32p,,,8.50a,6.06p
+288.3,Leon,0,WV,E,,,[a][s],2.50p,,,8.29a,[a][d]
+290.9,Arbuckle,0,WV,E,,,8.40p[a],2.55p,,,8.23a,-
+293.1,Buffalo,0,WV,E,,,8.49p[a],3.06p,,,8.10a,-
+307.4,Red House,0,WV,E,,,-[a],3.20p,,,7.51a,-
+311.8,Bancroft,0,WV,E,,,-,3.28p,,,7.38a,-
+315.0,Poca,0,WV,E,,,-,3.35p,,,7.32a,-
+319.1,Nitro,0,WV,E,,,9.18p,3.43p,,,7.24a,5.15p
+321.1,Sattes,0,WV,E,,,-,f3.46p,,,7.17a,-
+324.4,Institute,0,WV,E,,,-,-,,,-,-
+326.6,Dunbar,0,WV,E,,,9.31p,3.57p,,,7.05a,5.03p
+333.6,Charleston,1,WV,E,,,ar 9.50p,ar 4.15p,,,lv 6.50a[†],lv 4.45p[*]
