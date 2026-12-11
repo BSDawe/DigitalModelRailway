@@ -1,0 +1,39 @@
+# New York Central (Boston & Albany) Table 8a, Additional Trains - Riverside to Boston - Via Main Line (Official Guide, April 25, 1948, page 188, below Table 8; Brendan's scan,
+# private repo scans/og1948_mc/t08_p188_b.png): FULL transcription, every train column, every printed row, as printed. Eastward (reads down). Eastern time, as printed. NOT BUILT.
+# Transcribed by Claude per TIMETABLE_READING.md, in the conventions of on_nycfull_t007.csv. Table 8 (Albany - Boston): on_nycfull_t008.csv.
+# Miles: none printed; the mile column is left EMPTY (ab_table.py needs numbers: see the check note at the end of this header).
+# Columns, left to right as printed: 162, 1164, 2164, 1166, 168, 184, 194, then eleven empty "...." columns, some covered by the boxed note "For trains Riverside to Boston,
+# via Highland Branch, see Table 92." (not trains). 11 station lines; "Boston (South Station) +" is one row, the foot line "[ARRIVE" carries only the A M / P M marks.
+# principal = bold-face names (Riverside, Boston). prov not printed (all MA, my assignment). Station-name marks: + after Newtonville and Boston (+ Coupon stations).
+# Cells: "- -" = "-"; dots = empty; A M / P M markers and the column-head signs (♮ ○) are not values (left empty; in the note).
+# Light face a.m., bold p.m., A M / P M at the head and foot of each column.
+# SIGNS (EXPLANATION OF SIGNS, Pages 188-189, printed on page 189; the only key used): * Daily. † Daily, except Sunday. § Sunday only. i Stops only to discharge passengers.
+# k Saturday only. n Stops on signal to discharge passengers from Albany and beyond. p Daily, except Saturday and Sunday. s Stops Sunday only. t Stops daily, except Sunday.
+# x Stops Saturday only. y Stops Monday only, except will not stop June 21 to September 20, inclusive. U Stops Sunday only at 8 17 p.m. to discharge passengers, except will not
+# stop June 20 to September 19, inclusive. ○ Will not run May 31, June 17, July 5 or September 6. ♮ This train does not carry baggage. # Stops only May 31, July 5 and September 6.
+# + Coupon stations. (Signs used in Table 8a: † p ○ ♮ +.)
+# Other printed notes: "For trains Riverside to Boston, via Highland Branch, see Table 92." (boxed, in the empty columns); "For Explanation of Signs, see following page.";
+# "Rail-Auto Service available at this point." (car icon; no icon is printed in Table 8a itself).
+# JULY 5, 1948 (Monday, the map week): 162, 1164, 1166 and 168 (○) DO NOT RUN. 2164, 184, 194 are not affected.
+# Unexplained signs: none.
+# UNSURE: No. 1164 prints A M on the Riverside line and no time there (first time Auburndale †6.59): printed so. Nothing else in doubt (read at 6x).
+# Check: ab_table.py cannot read an empty mile column (float('')); it was run on a scratch copy with miles = row number, for time order only (speeds meaningless). Result (11 Dec 2026): no time-order errors in any column; every speed flag comes from the dummy miles.
+#train col=No162 num=162 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="'♮ ○' printed at the head of the column: ♮ This train does not carry baggage; ○ Will not run May 31, June 17, July 5 or September 6. DOES NOT RUN MONDAY JULY 5, 1948 (map week). Riverside p6.35 (p: Daily, except Saturday and Sunday)."
+#train col=No1164 num=1164 dir=down days="ex Sun" kind=passenger note="'♮ ○' printed at the head of the column: ♮ This train does not carry baggage; ○ Will not run May 31, June 17, July 5 or September 6. DOES NOT RUN MONDAY JULY 5, 1948 (map week). A M printed on the Riverside line (no time): first time Auburndale †6.59."
+#train col=No2164 num=2164 dir=down days="ex Sun" kind=passenger note="A M printed at the head of the column."
+#train col=No1166 num=1166 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="'♮ ○' printed at the head of the column: ♮ This train does not carry baggage; ○ Will not run May 31, June 17, July 5 or September 6. DOES NOT RUN MONDAY JULY 5, 1948 (map week). Riverside p7.11 (p: Daily, except Saturday and Sunday)."
+#train col=No168 num=168 dir=down days="ex Sun" kind=passenger note="'♮ ○' printed at the head of the column: ♮ This train does not carry baggage; ○ Will not run May 31, June 17, July 5 or September 6. DOES NOT RUN MONDAY JULY 5, 1948 (map week)."
+#train col=No184 num=184 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="P M at the head. Riverside p12.10 (p: Daily, except Saturday and Sunday)."
+#train col=No194 num=194 dir=down days="ex Sun" kind=passenger note="P M at the head."
+mile,station,principal,prov,tz,No162,No1164,No2164,No1166,No168,No184,No194
+,Riverside,1,MA,E,lv 6.35a[p],,lv 7.03a[†],lv 7.11a[p],lv 7.26a[†],lv 12.10p[p],lv 2.20p[†]
+,Auburndale,0,MA,E,6.37a,lv 6.59a[†],7.07a,7.14a,7.29a,12.13p,2.22p
+,West Newton,0,MA,E,6.40a,7.03a,7.10a,7.17a,7.32a,12.16p,2.25p
+,Newtonville,0,MA,E,6.45a,7.07a,7.14a,7.21a,7.35a,12.19p,2.29p
+,Newton,0,MA,E,6.49a,7.10a,7.17a,7.25a,7.38a,12.23p,2.33p
+,Faneuil,0,MA,E,6.52a,7.14a,7.20a,-,7.41a,12.26p,2.36p
+,Brighton,0,MA,E,6.55a,-,-,-,7.44a,-,-
+,Allston,0,MA,E,6.58a,-,7.24a,-,7.47a,12.31p,2.39p
+,University,0,MA,E,7.01a,-,7.27a,-,7.50a,-,-
+,Huntington Avenue,0,MA,E,7.07a,7.25a,7.33a,7.36a,7.55a,12.37p,2.45p
+,Boston (South Station),1,MA,E,ar 7.12a,ar 7.30a,ar 7.38a,ar 7.41a,ar 8.00a,ar 12.42p,ar 2.50p

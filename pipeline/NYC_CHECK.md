@@ -70,6 +70,16 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 
 - Table 24 (Peoria - Bloomington - Indianapolis), and perhaps Table 25, are read as the Peoria & Eastern Railway, an NYC subsidiary (11 Dec 2026): drawn as NYC, labelled P&E (as the CP subsidiaries are labelled; on_build OVER label=). Brendan to confirm Table 25.
 
+## Table 8 / 8a (B&A Albany - Boston, eastbound; on_nycfull_t008.csv 41 trains, t008a 7 trains)
+
+- [ ] No miles printed: miles from Table 12 (Boston - Albany) when building.
+- [ ] July 5: will not run 20, 66, 68, 74, 80, 88, 96, 408, 420 (No. 20's note leaves out June 17); 8a: 162, 1164, 1166, 168. Run only May 31, June 17, July 5, September 6: 120, 100 (no day sign printed, entered as running only July 5 in our week). No. 72 stops at Auburndale, West Newton, Newtonville, Newton, Faneuil, Allston only on those dates (#).
+- [ ] Three narrow unnumbered name columns given to the train to their right: New England States -> 28, The Paul Revere -> 98, The Water Level -> 64 (agrees with Table 7).
+- [ ] No. 18: Saturday-only sign at Albany and Chatham, Sunday-only at Pittsfield 12.16 and Springfield 1.55 a.m. (the Saturday-night train?).
+- [ ] No. 98: blurred sign at Worcester, Framingham, Newtonville read as n; arrive-only times with "- -" on the leave line at Pittsfield, Springfield, Worcester, Framingham (also 46 and 78 at Framingham; 28 "- -" both lines at Framingham).
+- [ ] No. 96 Natick 3.40 - Wellesley 3.54 (14 min; 100 takes 6); No. 6 waits 8 min at Chatham and 7 at Westfield (printed so).
+- [ ] 8a No. 1164: "A M" at Riverside with no time; first time Auburndale 6.59.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [ ] p. 196: Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.

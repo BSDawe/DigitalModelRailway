@@ -1,0 +1,142 @@
+# New York Central (Boston & Albany) Table 8, Albany, Pittsfield, Springfield and Worcester to Boston (Official Guide, April 25, 1948, pages 188 and 189 ("Continued"); Brendan's
+# scans, private repo scans/og1948_mc/t08_p188_a.png (Albany - Framingham) + t08_p188_b.png (Palmer - Boston, plus Table 8a) and t08_p189_a.png (Albany - Framingham) +
+# t08_p189_b.png (Worcester - Boston, plus the sign key)): FULL transcription, every train column, every printed row, as printed. Eastward (reads down). Eastern time, as printed.
+# NOT BUILT. Transcribed by Claude per TIMETABLE_READING.md, in the conventions of on_nycfull_t007.csv. Table 8a (Riverside - Boston additional trains): on_nycfull_t008a.csv.
+# Miles: Table 8 prints none; the mile column is left EMPTY (ab_table.py needs numbers: see the check note at the end of this header).
+# Columns, left to right as printed: page 188: 62, 66, 42, 68, 404, 72, 74, 120, 408, 20, 80, 76, 48, 46, [narrow unheaded name column: "New England States. Pullman Cars only."], 28,
+# 86, 88, 44, 6, [narrow unheaded name column: "The Paul Revere."], 98, 78, 94, and a "...." column holding only "Continued on following page." (not a train); page 189: 92, 550,
+# [narrow unheaded name column: "The Water Level."], 64, 4106, 508, 96, 100, 10, 106, 30, 110, 420, 90, 1314, 558, 514, 1516, 5918, 18, then five empty "...." columns.
+# No column on either page carries a second train below a double rule. The three name columns are not trains: each name is given to the column on its right (28, 98, 64).
+# Rows: page 188 and page 189 print the same 68 station lines. Arr./lve. pairs (Chatham, Pittsfield, Westfield, Springfield, Palmer, Worcester, Framingham) are one row each
+# ("ar .. / lv .."); where only one of the pair has a time the cell is "ar .." or "lv .." and the train's note says what the other line prints. "Boston +" / "(South Station.)
+# [ARR." is one row, Boston (South Station). principal = bold-face station names. prov is not printed: NY for Albany - Edwards Park, MA from State Line (my assignment).
+# Station-name marks, page 188 only (page 189 prints none): + after Albany, Chatham arr., Pittsfield arr., Westfield arr., Springfield arr., Palmer arr., Worcester arr.,
+# Framingham arr., Wellesley, Newtonville, Boston (+ Coupon stations); car icon after Albany, Springfield arr., Worcester arr., Boston ("Rail-Auto Service available at this point.",
+# printed at the foot of page 188).
+# Cells: "- -" = "-"; dots = empty; cells covered by a vertical name or note = "-" where the column is otherwise dashes, empty where it is otherwise dots. A M / P M markers and
+# signs printed alone above a train's first time (♮ heads) are not values (left empty; in the note). A sign printed beside "- -" with no time is written "-[#]", "-[U]".
+# Light face a.m., bold p.m., A M / P M at the head and foot of each column; 12.xx after 11.xx p.m. written a.m. (No. 18).
+# SIGNS (EXPLANATION OF SIGNS, Pages 188-189, printed on page 189; the only key used, for both pages and for Table 8a): * Daily. † Daily, except Sunday. § Sunday only.
+# i Stops only to discharge passengers. k Saturday only. n Stops on signal to discharge passengers from Albany and beyond. p Daily, except Saturday and Sunday. s Stops Sunday only.
+# t Stops daily, except Sunday. x Stops Saturday only. y Stops Monday only, except will not stop June 21 to September 20, inclusive. U Stops Sunday only at 8 17 p.m. to discharge
+# passengers, except will not stop June 20 to September 19, inclusive. ○ Will not run May 31, June 17, July 5 or September 6. ♮ This train does not carry baggage. # Stops only
+# May 31, July 5 and September 6. + Coupon stations. (Signs used in Table 8: * † § i k n p t x y U ♮ # +; s and ○ are not used in Table 8; ○ is used in Table 8a.)
+# Other printed notes: "For Pullman, Coach and Dining Car Service, see pages 168-176." (pages 188 and 189; not supplied, so no links are recorded). "For Explanation of Signs, see
+# following page." (page 188).
+# JULY 5, 1948 (Monday, the map week): Will NOT run: 20 ("May 31, July 5 or September 6"), 66, 68, 74, 80, 88, 96, 408, 420 ("May 31, June 17, July 5 or September 6").
+# Runs ONLY then (and May 31, June 17, Sept. 6): 120, 100. Stops ONLY then: 72 at Auburndale, West Newton, Newtonville, Newton, Faneuil, Allston (#). Not in July: 42 Wellesley y;
+# 558 Wellesley U.
+# Unexplained signs: none (every sign found on pages 188-189 is in the page 189 key, or is the car icon explained at the foot of page 188).
+# UNSURE: (1) No. 98 sign at Worcester arr. 10.17, Framingham arr. 10.46 and Newtonville 11.06 is blurred (looks like "ıı"); read as n, the sign printed clearly at its Pittsfield
+# 7.48 and Springfield 9.05; written [n?]. (2) No. 72 '#' at Newtonville and Newton printed heavy/doubled; read as #. (3) The page 188 scans are skewed: the right-hand columns print
+# about two-thirds of a row lower than the station names, so rows were assigned by counting cells from Albany, the A M markers and the arr. lines, and every column was checked
+# on the Palmer - Framingham overlap of t08_p188_a / _b (all agree) and on the Worcester - Framingham overlap of t08_p189_a / _b (all agree). (4) No. 96 Natick 3.40, Wellesley
+# 3.54 p.m. (14 min for one stop; No. 100 takes 6): read at 7x, printed so. (5) Arrival-only stops with the lve. line printed '- -' (as printed): 46 Framingham i8.32; 78 Framingham
+# i11.30; 98 Pittsfield n7.48, Springfield n9.05, Worcester 10.17, Framingham 10.46; No. 28 prints '- -' on both Framingham lines. (6) Nos. 120 and 100 print no day sign
+# (days=daily is a placeholder: they run only May 31, June 17, July 5, September 6). (7) No. 6 Chatham ar 6.04 / lv 6.12 a.m. (8 min) and Westfield ar 8.32 / lv 8.39: printed so.
+# (8) No. 18 changes sign from k (Albany, Chatham lve.) to § (Pittsfield arr. 12.16, Springfield arr. 1.55 a.m.): printed so. (9) The ♮ glyph on these pages is drawn like a natural
+# sign with a hook; all the column-head signs read as ♮ (44, 48, 68, 72, 74, 80, 94, 110, 120, 404, 408, 5918) have the same shape as the key's.
+# Check: ab_table.py cannot read an empty mile column (float('')); it was run on a scratch copy with miles = row number, for time order only (speeds meaningless). Result (11 Dec 2026): no time-order errors in any column; every speed flag comes from the dummy miles.
+#train col=No62 num=62 dir=down days="ex Sun" kind=passenger note="Framingham - Boston. A M printed on the Framingham arr. line."
+#train col=No66 num=66 dir=down days="ex Sun" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column above Worcester. Worcester - Boston (A M on the Worcester arr. line)."
+#train col=No42 num=42 dir=down days="daily" kind=passenger note="Albany - Boston. Wellesley y5.55 (y: Stops Monday only, except will not stop June 21 to September 20, inclusive: so NOT in the July map week); Newtonville i6.05."
+#train col=No68 num=68 dir=down days="ex Sun" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column, followed by ♮ (This train does not carry baggage) at the Ashland line. Framingham - Boston."
+#train col=No404 num=404 dir=down days="ex Sun" kind=passenger note="♮ (This train does not carry baggage) printed at the Ashland line. Framingham - Boston."
+#train col=No72 num=72 dir=down days="ex Sun" kind=passenger note="♮ (This train does not carry baggage) printed at the Jamesville line; Worcester - Boston. JULY 5: '#' (Stops only May 31, July 5 and September 6) printed beside the dashes at Auburndale, West Newton, Newtonville, Newton, Faneuil and Allston (written -[#]; no times printed): these stops are made ON MONDAY JULY 5, 1948 (map week), not on other days. Brighton plain '- -'."
+#train col=No74 num=74 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column, followed by ♮ (This train does not carry baggage). Framingham p6.56 (p: Daily, except Saturday and Sunday)."
+#train col=No120 num=120 dir=down days="daily" kind=passenger note="RUNS ONLY MONDAY JULY 5, 1948 in the map week. 'Runs only May 31, June 17, July 5 and September 6.' printed in the column, followed by ♮ (This train does not carry baggage). No day sign printed at Framingham (7.05): days=daily is a placeholder only; the train runs ONLY on the four dates."
+#train col=No408 num=408 dir=down days="ex Sun" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column, followed by ♮ (This train does not carry baggage). Framingham - Boston."
+#train col=No20 num=20 dir=down days="ex Sun" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, July 5 or September 6.' printed in the column above Springfield (note: no June 17 in this one). Springfield - Boston (A M on the Springfield arr. line)."
+#train col=No80 num=80 dir=down days="ex Sun" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column, followed by ♮ (This train does not carry baggage). Framingham - Boston."
+#train col=No76 num=76 dir=down days="Sun" kind=passenger note="'Runs Sunday only.' printed in the column. Worcester - Boston (A M on the Worcester arr. line)."
+#train col=No48 num=48 dir=down days="daily" kind=passenger note="♮ (This train does not carry baggage) printed at the West Springfield line (cell left empty); Springfield - Boston (A M on the Springfield arr. line)."
+#train col=No46 num=46 dir=down days="daily" kind=passenger note="Albany - Boston. Framingham arr. i8.32, Framingham lve. printed '- -'; Newtonville i8.52."
+#train col=No28 num=28 dir=down days="daily" kind=passenger name="New England States" note="'New England States. Pullman Cars only.' printed vertically in the narrow unheaded column between 46 and 28 (taken as 28's name; cf. Table 7 No. 28 New England States). Framingham arr. and lve. both '- -'; Newtonville i9.35."
+#train col=No86 num=86 dir=down days="ex Sun" kind=passenger note="Framingham - Boston (A M on the Framingham arr. line)."
+#train col=No88 num=88 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column. Framingham p10.10 (p: Daily, except Saturday and Sunday)."
+#train col=No44 num=44 dir=down days="ex Sun" kind=passenger note="♮ (This train does not carry baggage) printed before the A M at the head of the column. Albany - Boston."
+#train col=No6 num=6 dir=down days="ex Sun" kind=passenger note="Albany - Boston; A M at head, P M at foot (Huntington Avenue 12.15, Boston 12.20 p.m.)."
+#train col=No98 num=98 dir=down days="daily" kind=passenger name="The Paul Revere" note="'The Paul Revere.' printed vertically in the narrow unheaded column between 6 and 98 (taken as 98's name; cf. Table 7 No. 98 The Paul Revere). n (Stops on signal to discharge passengers from Albany and beyond) on Pittsfield arr. 7.48 and Springfield arr. 9.05, lve. lines '- -'; the same sign read (blurred) at Worcester arr. 10.17, Framingham arr. 10.46, Newtonville 11.06."
+#train col=No78 num=78 dir=down days="daily" kind=passenger note="Albany - Boston; Framingham arr. i11.30 (lve. '- -'), Newtonville i11.52; P M at foot."
+#train col=No94 num=94 dir=down days="Sun" kind=passenger note="'Runs Sunday only.' printed in the column, followed by ♮ (This train does not carry baggage). Worcester - Boston (A M on the Worcester arr. line); P M at foot."
+#train col=No92 num=92 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Page 189. Worcester p11.55 a.m. (p: Daily, except Saturday and Sunday; A M on the Worcester arr. line) - Boston 1.40 p.m."
+#train col=No550 num=550 dir=down days="daily" kind=passenger note="Page 189. Springfield *11.10 a.m. (A M on the Springfield arr. line) - Boston 1.30 p.m."
+#train col=No64 num=64 dir=down days="daily" kind=passenger name="The Water Level" note="Page 189. 'The Water Level.' printed vertically in the narrow unheaded column between 550 and 64 (taken as 64's name; cf. Table 7 No. 64 The Water Level). Albany *9.55 a.m. - Boston 2.45 p.m.; Newtonville i2.27."
+#train col=No4106 num=4106 dir=down days="Sun" kind=passenger note="Page 189. 'Runs Sunday only.' printed in the column below Pittsfield. Chatham §10.36 (A M on the Chatham arr. line) - Pittsfield arr. 11.21 a.m. (A M printed on the Pittsfield lve. line); dots below."
+#train col=No508 num=508 dir=down days="ex Sun" kind=passenger note="Page 189. Chatham †11.20 a.m. (A M on the Chatham arr. line) - Pittsfield arr. 12.05 p.m. (P M printed on the Pittsfield lve. line); dots below."
+#train col=No96 num=96 dir=down days="ex Sun" kind=passenger note="Page 189. DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column. Framingham †3.33 p.m. - Boston."
+#train col=No100 num=100 dir=down days="daily" kind=passenger note="Page 189. RUNS ONLY MONDAY JULY 5, 1948 in the map week. 'Runs only May 31, June 17, July 5 and September 6.' printed in the column. No day sign at Framingham (3.45): days=daily is a placeholder only; the train runs ONLY on the four dates."
+#train col=No10 num=10 dir=down days="daily" kind=passenger note="Page 189. Albany *12.01 p.m. - Boston. x (Stops Saturday only) at Brookview, Niverville, Chatham Center, East Chatham; t (Stops daily, except Sunday) at Middlefield; i at Newtonville."
+#train col=No106 num=106 dir=down days="ex Sun" kind=passenger note="Page 189. Worcester †4.30 p.m. (P M on the Worcester arr. line) - Boston."
+#train col=No30 num=30 dir=down days="ex Sun" kind=passenger note="Page 189. Springfield †3.15 p.m. (P M on the Springfield arr. line) - Boston."
+#train col=No110 num=110 dir=down days="Sun" kind=passenger note="Page 189. 'Runs Sunday only.' printed in the column, followed by ♮ (This train does not carry baggage). Worcester §5.25 p.m. (P M on the Worcester arr. line) - Boston."
+#train col=No420 num=420 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Page 189. DOES NOT RUN MONDAY JULY 5, 1948 (map week). 'Will not run May 31, June 17, July 5 or September 6.' printed in the column. Framingham p6.58 p.m. (P M on the Framingham arr. line) - Boston."
+#train col=No90 num=90 dir=down days="daily" kind=passenger note="Page 189. Albany *3.15 p.m. - Boston; Newtonville i8.05."
+#train col=No1314 num=1314 dir=down days="Sat" kind=passenger note="Page 189. 'Runs Saturday only.' printed in the column below Pittsfield. Chatham k4.04 p.m. (k: Saturday only; P M on the Chatham arr. line) - Pittsfield arr. 4.49 p.m. (P M on the lve. line); dots below."
+#train col=No558 num=558 dir=down days="daily" kind=passenger note="Page 189. Springfield *6.30 p.m. (P M on the Springfield arr. line) - Boston. Wellesley printed 'U - -' (U: Stops Sunday only at 8 17 p.m. to discharge passengers, except will not stop June 20 to September 19, inclusive: so NOT in the July map week); written -[U]."
+#train col=No514 num=514 dir=down days="daily" kind=passenger note="Page 189. Albany *4.30 p.m. - Boston 10.45 p.m."
+#train col=No1516 num=1516 dir=down days="ex Sun" kind=passenger note="Page 189. Chatham †6.45 p.m. (P M on the Chatham arr. line) - Pittsfield arr. 7.30 p.m. (P M on the lve. line); dots below."
+#train col=No5918 num=5918 dir=down days="Sun" kind=passenger note="Page 189. 'Runs Sunday only.' printed in the column below Pittsfield; ♮ (This train does not carry baggage) printed at the Chatham Center line. Chatham §10.20 p.m. (P M on the Chatham arr. line) - Pittsfield arr. 11.05 p.m. (P M on the lve. line); dots below."
+#train col=No18 num=18 dir=down days="Sat" kind=passenger note="Page 189. Albany k10.30 p.m. (k: Saturday only), Chatham lve. k11.18, Pittsfield arr. §12.16 (§ Sunday only: i.e. the Saturday-night train, after midnight), Springfield arr. §1.55 a.m. (A M printed on the Springfield lve. line); ends at Springfield, dots below."
+mile,station,principal,prov,tz,No62,No66,No42,No68,No404,No72,No74,No120,No408,No20,No80,No76,No48,No46,No28,No86,No88,No44,No6,No98,No78,No94,No92,No550,No64,No4106,No508,No96,No100,No10,No106,No30,No110,No420,No90,No1314,No558,No514,No1516,No5918,No18
+,Albany,1,NY,E,,,lv 1.00a[*],,,,,,,,,,,lv 3.45a[*],lv 5.10a[*],,,lv 4.10a[†],lv 5.20a[†],lv 6.40a[*],lv 6.50a[*],,,,lv 9.55a[*],,,,,lv 12.01p[*],,,,,lv 3.15p[*],,,lv 4.30p[*],,,lv 10.30p[k]
+,East Greenbush,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,-,-,-,,,,-,,,,,-,,,,,-,,,4.41p,,,-
+,Brookview,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,5.35a,-,-,,,,-,,,,,12.12p[x],,,,,-,,,4.47p,,,10.46p
+,Van Hoesen,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,5.40a,-,-,,,,-,,,,,-,,,,,-,,,4.52p,,,10.52p
+,Post Road Crossing,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,-,-,-,,,,-,,,,,-,,,,,-,,,-,,,-
+,Niverville,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,5.50a,-,-,,,,-,,,,,12.22p[x],,,,,-,,,5.03p,,,11.01p
+,Chatham Center,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,5.55a,-,-,,,,-,,,,,12.26p[x],,,,,-,,,5.08p,,,-
+,Chatham,1,NY,E,,,ar 1.34a / lv 1.37a,,,,,,,,,,,-,-,,,-,ar 6.04a / lv 6.12a,-,-,,,,-,lv 10.36a[§],lv 11.20a[†],,,ar 12.33p / lv 12.34p,,,,,ar 3.46p / lv 3.47p,lv 4.04p[k],,ar 5.18p / lv 5.19p,lv 6.45p[†],lv 10.20p[§],ar 11.16p / lv 11.18p[k]
+,East Chatham,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,6.23a,-,-,,,,-,10.46a,11.30a,,,12.44p[x],,,,,-,4.14p,,5.30p,6.55p,10.30p,-
+,Canaan,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,6.33a,-,-,,,,-,10.55a,11.39a,,,-,,,,,-,4.23p,,5.39p,7.04p,10.39p,-
+,Edwards Park,0,NY,E,,,-,,,,,,,,,,,-,-,,,-,-,-,-,,,,-,-,-,,,-,,,,,-,-,,5.44p,-,-,-
+,State Line,1,MA,E,,,-,,,,,,,,,,,-,-,,,-,6.42a,-,-,,,,-,11.03a,11.47a,,,-,,,,,-,4.31p,,5.48p,7.12p,-,-
+,Richmond Furnace,0,MA,E,,,-,,,,,,,,,,,-,-,,,-,-,-,-,,,,-,-,-,,,-,,,,,-,-,,-,-,-,-
+,Richmond,0,MA,E,,,-,,,,,,,,,,,-,-,,,-,6.49a,-,-,,,,-,11.08a,11.52a,,,-,,,,,-,4.36p,,5.55p,7.17p,-,-
+,Richmond Summit,0,MA,E,,,-,,,,,,,,,,,-,-,,,-,6.54a,-,-,,,,-,-,-,,,-,,,,,-,-,,-,-,-,-
+,Pittsfield,1,MA,E,,,ar 2.18a / lv 2.23a,,,,,,,,,,,ar 5.05a / lv 5.10a,ar 6.18a / lv 6.18a,,,ar 5.25a / lv 5.35a,ar 7.05a / lv 7.10a,ar 7.48a[n],ar 8.04a / lv 8.08a,,,,ar 11.03a / lv 11.07a,ar 11.21a,ar 12.05p,,,ar 1.11p / lv 1.15p,,,,,ar 4.25p / lv 4.29p,ar 4.49p,,ar 6.09p / lv 6.13p,ar 7.30p,ar 11.05p,ar 12.16a[§] / lv 12.23a
+,Dalton,0,MA,E,,,-,,,,,,,,,,,-,-,,,5.44a,7.22a,-,-,,,,-,,,,,-,,,,,-,,,6.25p,,,-
+,Hinsdale,0,MA,E,,,-,,,,,,,,,,,-,-,,,5.51a,7.31a,-,-,,,,-,,,,,-,,,,,-,,,6.31p,,,-
+,Washington,0,MA,E,,,-,,,,,,,,,,,-,-,,,5.56a,7.37a,-,-,,,,-,,,,,-,,,,,-,,,-,,,-
+,Becket,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.03a,7.43a,-,-,,,,-,,,,,-,,,,,-,,,-,,,-
+,Middlefield,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.10a,7.50a,-,-,,,,-,,,,,1.48p[t],,,,,-,,,-,,,-
+,Chester,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.20a,8.01a,-,-,,,,-,,,,,-,,,,,-,,,6.58p,,,-
+,Huntington,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.30a,8.11a,-,-,,,,-,,,,,-,,,,,-,,,7.07p,,,-
+,Russell,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.37a,8.19a,-,-,,,,-,,,,,-,,,,,-,,,7.14p,,,-
+,Woronoco,0,MA,E,,,-,,,,,,,,,,,-,-,,,6.43a,8.25a,-,-,,,,-,,,,,-,,,,,-,,,7.20p,,,-
+,Westfield,1,MA,E,,,-,,,,,,,,,,,ar 6.18a / lv 6.19a,-,,,ar 6.50a / lv 6.51a,ar 8.32a / lv 8.39a,-,ar 9.10a / lv 9.11a,,,,-,,,,,ar 2.18p / lv 2.20p,,,,,-,,,ar 7.26p / lv 7.28p,,,-
+,West Springfield,0,MA,E,,,-,,,,,,,,,,,-,-,,,-,8.50a,-,-,,,,-,,,,,-,,,,,-,,,-,,,-
+,Springfield,1,MA,E,,,ar 3.40a / lv 3.55a,,,,,,,lv 4.40a[†],,,lv 6.45a[*],ar 6.35a / lv 6.50a,ar 7.35a / lv 7.35a,,,ar 7.07a / lv 7.50a,ar 8.58a / lv 9.15a,ar 9.05a[n],ar 9.26a / lv 9.47a,,,lv 11.10a[*],ar 12.22p / lv 12.30p,,,,,ar 2.36p / lv 2.55p,,lv 3.15p[†],,,ar 5.47p / lv 6.02p,,lv 6.30p[*],ar 7.45p / lv 8.10p,,,ar 1.55a[§]
+,North Wilbraham,0,MA,E,,,-,,,,,,,4.56a,,,-,-,-,,,8.06a,-,-,-,,,-,-,,,,,-,,3.31p,,,-,,-,-,,,
+,Palmer,1,MA,E,,,-,,,,,,,ar 5.04a / lv 5.08a,,,ar 7.04a / lv 7.05a,-,-,,,ar 8.15a / lv 8.17a,ar 9.35a / lv 9.40a,-,-,,,ar 11.30a / lv 11.31a,-,,,,,ar 3.14p / lv 3.15p,,ar 3.40p / lv 3.43p,,,ar 6.22p / lv 6.23p,,-,ar 8.30p / lv 8.33p,,,
+,West Brimfield,0,MA,E,,,-,,,,,,,-,,,-,-,-,,,-,-,-,-,,,-,-,,,,,-,,-,,,-,,-,-,,,
+,West Warren,0,MA,E,,,-,,,,,,,5.22a,,,-,-,-,,,8.31a,9.55a,-,-,,,-,-,,,,,-,,3.59p,,,-,,-,-,,,
+,Warren,0,MA,E,,,-,,,,,,,5.28a,,,-,-,-,,,8.37a,10.01a,-,-,,,-,-,,,,,-,,4.03p,,,-,,-,8.48p,,,
+,West Brookfield,0,MA,E,,,-,,,,,,,5.34a,,,7.19a,-,-,,,8.44a,10.07a,-,-,,,-,-,,,,,-,,4.08p,,,-,,-,8.54p,,,
+,Brookfield,0,MA,E,,,-,,,,,,,5.39a,,,7.24a,-,-,,,8.49a,10.12a,-,-,,,-,-,,,,,-,,4.13p,,,-,,-,-,,,
+,East Brookfield,0,MA,E,,,-,,,,,,,5.46a,,,-,-,-,,,8.55a,10.18a,-,-,,,-,-,,,,,-,,4.17p,,,-,,-,-,,,
+,South Spencer,0,MA,E,,,-,,,,,,,5.52a,,,-,-,-,,,9.02a,10.24a,-,-,,,-,-,,,,,-,,4.23p,,,-,,-,-,,,
+,Charlton,0,MA,E,,,-,,,,,,,6.02a,,,-,-,-,,,9.11a,10.32a,-,-,,,-,-,,,,,-,,4.31p,,,-,,-,-,,,
+,Rochdale,0,MA,E,,,-,,,,,,,6.11a,,,-,-,-,,,9.24a,10.39a,-,-,,,-,-,,,,,-,,4.41p,,,-,,-,-,,,
+,Jamesville,0,MA,E,,,-,,,,,,,-,,,-,-,-,,,-,-,-,-,,,-,-,,,,,-,,-,,,-,,-,-,,,
+,Worcester,1,MA,E,,lv 4.45a[†],ar 5.03a / lv 5.13a,,,lv 5.55a[†],,,,ar 6.28a / lv 6.35a,,lv 7.10a[§],ar 7.57a / lv 8.00a,ar 8.02a / lv 8.06a,ar 8.47a / lv 8.47a,,,ar 9.41a / lv 9.51a,ar 10.50a / lv 11.07a,ar 10.17a[n?],ar 10.55a / lv 11.02a,lv 11.05a[§],lv 11.55a[p],ar 12.19p / lv 12.22p,ar 1.38p / lv 1.42p,,,,,ar 4.03p / lv 4.07p,lv 4.30p[†],ar 4.55p / lv 5.00p,lv 5.25p[§],,ar 7.11p / lv 7.15p,,ar 7.38p / lv 7.42p,ar 9.25p / lv 9.37p,,,
+,North Grafton,0,MA,E,,4.57a,-,,,6.08a,,,,6.47a,,7.21a,-,-,-,,,10.03a,11.16a,-,-,11.15a,12.07p,-,-,,,,,-,4.42p,5.12p,5.36p,,-,,-,-,,,
+,Westboro,0,MA,E,,5.06a,-,,,6.18a,,,,6.56a,,7.29a,-,-,-,,,10.12a,11.24a,-,-,11.23a,12.16p,-,-,,,,,-,4.53p,5.21p,5.45p,,-,,-,9.55p,,,
+,Southville,0,MA,E,,5.12a,-,,,6.24a,,,,7.04a,,7.34a,-,-,-,,,-,11.30a,-,-,-,12.22p,-,-,,,,,-,4.58p,5.26p,5.51p,,-,,-,-,,,
+,Cordaville,0,MA,E,,5.14a,-,,,6.27a,,,,7.07a,,7.36a,-,-,-,,,-,-,-,-,-,12.24p,-,-,,,,,-,5.01p,5.28p,5.53p,,-,,-,-,,,
+,Ashland,0,MA,E,,5.20a,-,,,6.32a,,,,7.13a,,7.41a,-,-,-,,,10.23a,11.36a,-,-,11.33a,12.30p,-,-,,,,,-,5.07p,5.35p,5.58p,,-,,-,-,,,
+,Framingham,1,MA,E,lv 4.30a[†],ar 5.25a / lv 5.26a,ar 5.41a / lv 5.46a,lv 5.48a[†],lv 6.31a[†],ar 6.37a / lv 6.38a,lv 6.56a[p],lv 7.05a,lv 7.16a[†],ar 7.18a / lv 7.21a,lv 7.30a[†],ar 7.46a / lv 7.51a,ar 8.26a / lv 8.27a,ar 8.32a[i],-,lv 8.40a[†],lv 10.10a[p],ar 10.29a / lv 10.31a,ar 11.41a / lv 11.46a,ar 10.46a[n?],ar 11.30a[i],ar 11.38a / lv 11.39a,ar 12.35p / lv 12.38p,ar 12.50p / lv 12.51p,ar 2.08p / lv 2.09p,,,lv 3.33p[†],lv 3.45p,ar 4.35p / lv 4.36p,ar 5.12p / lv 5.16p,ar 5.41p / lv 5.47p,ar 6.03p / lv 6.04p,lv 6.58p[p],ar 7.44p / lv 7.45p,,ar 8.08p / lv 8.09p,ar 10.08p / lv 10.10p,,,
+,Natick,0,MA,E,4.40a,5.34a,-,5.55a,6.37a,6.45a,7.03a,7.12a,-,-,7.38a,7.58a,-,-,-,8.47a,10.17a,-,-,-,-,11.46a,12.46p,-,-,,,3.40p,3.52p,-,5.25p,5.55p,6.11p,7.04p,-,,-,-,,,
+,Wellesley,0,MA,E,4.49a,5.41a,5.55a[y],6.01a,6.43a,6.52a,7.09a,7.18a,7.27a,-,7.45a,8.05a,-,-,-,8.53a,10.23a,-,-,-,-,11.52a,12.56p,-,-,,,3.54p,3.58p,-,5.33p,6.02p,6.18p,7.10p,-,,-[U],-,,,
+,Wellesley Hills,0,MA,E,4.55a,5.44a,-,6.04a,6.47a,6.55a,7.13a,7.21a,-,-,7.48a,8.08a,-,-,-,8.56a,10.26a,-,-,-,-,11.55a,1.00p,-,-,,,4.03p,4.01p,-,5.38p,6.07p,6.21p,7.14p,-,,-,-,,,
+,Wellesley Farms,0,MA,E,4.58a,5.47a,-,6.08a,6.50a,6.59a,7.16a,7.24a,-,-,7.51a,8.11a,-,-,-,9.00a,10.30a,-,-,-,-,11.58a,1.04p,-,-,,,4.07p,4.05p,-,5.42p,6.10p,6.24p,7.17p,-,,-,-,,,
+,Riverside,1,MA,E,5.02a,5.52a,-,6.12a,6.54a,7.04a,7.21a,7.28a,-,-,7.55a,8.15a,-,-,-,9.05a,10.35a,-,-,-,-,12.02p,1.08p,-,-,,,4.11p,4.10p,-,5.46p,6.14p,6.29p,7.22p,-,,-,-,,,
+,Auburndale,0,MA,E,5.05a,-,-,6.14a,-,-[#],-,7.31a,-,-,7.57a,8.18a,-,-,-,9.08a,10.38a,-,-,-,-,12.04p,1.11p,-,-,,,4.13p,4.12p,-,5.49p,6.17p,6.32p,-,-,,-,-,,,
+,West Newton,0,MA,E,5.08a,5.56a,-,6.17a,-,-[#],-,7.34a,-,-,8.00a,8.21a,-,-,-,9.11a,10.41a,-,-,-,-,12.07p,1.14p,-,-,,,4.16p,4.15p,-,5.53p,6.20p,6.35p,-,-,,-,-,,,
+,Newtonville,0,MA,E,5.11a,5.59a,6.05a[i],6.20a,-,-[#],-,7.37a,-,-,8.03a,8.24a,-,8.52a[i],9.35a[i],9.14a,10.44a,-,-,11.06a[n?],11.52a[i],12.10p,1.17p,1.10p,2.27p[i],,,4.19p,4.19p,4.55p[i],5.57p,6.23p,6.38p,-,8.05p[i],,8.26p,10.27p,,,
+,Newton,0,MA,E,5.19a,-,-,6.23a,-,-[#],-,7.41a,-,-,8.06a,8.29a,-,-,-,9.17a,10.50a,-,-,-,-,12.13p,1.21p,-,-,,,4.22p,4.22p,-,6.00p,6.26p,6.41p,-,-,,-,-,,,
+,Faneuil,0,MA,E,5.23a,-,-,6.26a,-,-[#],-,7.44a,-,-,8.09a,8.33a,-,-,-,9.20a,10.53a,-,-,-,-,12.17p,1.24p,-,-,,,4.25p,4.25p,-,6.03p,-,6.44p,-,-,,-,-,,,
+,Brighton,0,MA,E,5.26a,-,-,6.29a,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,,-,4.27p,-,-,-,-,-,-,,-,-,,,
+,Allston,0,MA,E,5.29a,-,-,6.32a,-,-[#],-,7.47a,-,-,8.13a,8.37a,-,-,-,9.25a,10.58a,-,-,-,-,12.20p,1.29p,-,-,,,4.31p,4.30p,-,6.08p,6.33p,6.50p,-,-,,-,-,,,
+,Huntington Avenue,0,MA,E,5.35a,6.10a,6.20a,6.40a,7.10a,7.20a,7.39a,7.55a,7.48a,7.51a,8.20a,8.43a,9.00a,9.05a,9.50a,9.32a,11.05a,11.00a,12.15p,11.20a,12.05p,12.25p,1.35p,1.25p,2.40p,,,4.38p,4.37p,5.10p,6.15p,6.39p,6.55p,7.36p,8.20p,,8.40p,10.40p,,,
+,Boston (South Station),1,MA,E,ar 5.40a,ar 6.15a,ar 6.25a,ar 6.45a,ar 7.15a,ar 7.25a,ar 7.44a,ar 8.00a,ar 7.53a,ar 7.56a,ar 8.25a,ar 8.48a,ar 9.05a,ar 9.10a,ar 9.55a,ar 9.37a,ar 11.10a,ar 11.05a,ar 12.20p,ar 11.25a,ar 12.10p,ar 12.30p,ar 1.40p,ar 1.30p,ar 2.45p,,,ar 4.43p,ar 4.42p,ar 5.15p,ar 6.20p,ar 6.44p,ar 7.00p,ar 7.41p,ar 8.25p,,ar 8.45p,ar 10.45p,,,
