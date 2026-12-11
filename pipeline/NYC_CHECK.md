@@ -149,6 +149,11 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   Indianapolis). 24 and 12 run on to Cleveland as themselves (Tables 13 / 15), so 406 and 416 are the Cincinnati parts: through cars / a split at Indianapolis?
 - Speed and backward-time flags all come from the Central / Eastern change (as printed). Table 17: motor trains 222 / 223, weekdays.
 
+## Table 18 (Big Four Cincinnati - Columbus - Cleveland, both directions; on_nycfull_t018.csv, t018r.csv; transcribed by Claude)
+
+- As printed: No. 447 Crestline 8.45 - Galion 9.35 a.m. (50 min for 4.2 mi: a wait before Galion?); No. 15 Ohio State Limited passes Cleveland (no time) and first stops Galion 4.30 a.m.
+- Names New York Special and Ohio State Limited sit in the 404 and 16 columns. 312 / 302 end at Springfield and 303 / 309 start there (Table 19, the Detroit trains).
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.

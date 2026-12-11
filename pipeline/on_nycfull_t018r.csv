@@ -1,0 +1,75 @@
+# New York Central (Big Four) Table 18, "Cleveland to Columbus and Cincinnati", Official Guide, April 25, 1948, page 198 (scan og1948_mc/t18_p198_up.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Printed reading down from Cleveland (dir=down here); miles are Table 18's from Cincinnati (this half prints none: taken from the down half, so they run backwards).
+# A M / P M: heads A M 417, 15 ("*A M", no Cleveland time), 447, 421; P M 433, 435, 445, 425. Foot (Cincinnati) A M 309, 417, 15, 425; P M 447, 421, 303, 433, 435.
+# 309 starts Springfield *4.35 a.m. (from Detroit / Toledo, Table 19); 303 starts Springfield *3.55 p.m. (Table 19); 445 ends Columbus 9.00 p.m. (P M on its lve. line).
+# No. 15 prints "* A M" at the head and nothing at Cleveland, dashes to Galion (ar 4.30 a.m.): read as passing Cleveland (as Table 7's through trains at Buffalo; Brendan, 11 Dec 2026).
+# Names: 309 Ohio Special; 417 Midnight Special; 15 Ohio State Limited; 421 Cincinnati Special; 303 Ponce De Leon; 433 Cleveland-Cincinnati Special; 435 Columbus-Cincinnati Special; 445 Capital City Special. ◆ over 425.
+# EXPLANATION OF SIGNS (page 198, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. b Stops on signal to discharge revenue passengers from
+# Cleveland and to receive revenue passengers for Cincinnati. c Stops on signal to receive or discharge revenue passengers only. d Stops on signal to discharge revenue passengers from Bellefontaine and
+# beyond and receive revenue passengers for Toledo and beyond. f Stops on signal to receive or discharge passengers. g Stops on signal to receive revenue passengers for Urbana and beyond. h Stops on
+# signal to receive revenue passengers for Cincinnati or Indianapolis and beyond. i Stops to discharge revenue passengers from Springfield and beyond. j Stops on signal to discharge passengers from
+# Columbus and beyond and to receive passengers for Cleveland. k Saturday only. n Stops on signal to discharge revenue passengers from Cleveland and beyond. r Stops on Sunday to receive or discharge
+# revenue passengers. t Stops to discharge passengers from Dayton and beyond and from DeGraff and beyond, and to receive passengers for Fostoria and beyond. z Stops on signal to discharge revenue
+# passengers from points south of Galion. ● Stops on signal to discharge revenue passengers from Toledo and beyond and to receive revenue passengers for Winton Place and beyond. ◆ This train does not
+# carry baggage. ♮ Stops on signal to receive passengers for Cleveland and beyond. ♯ Stops on signal to discharge revenue passengers from Cincinnati and to receive revenue passengers for Columbus or
+# beyond. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: 447's lone c signs (Georgesville, Kyles, Hughes, Elmwood Place) written [c]; 421 Osborn n12.44; 309 Miamisburg ●5.36.
+#train col=No309 num=309 dir=down days=daily kind=passenger name="Ohio Special" links="same 309 Table 19"
+#train col=No417 num=417 dir=down days=daily kind=passenger name="Midnight Special"
+#train col=No15 num=15 dir=down days=daily kind=passenger name="Ohio State Limited" links="same 15 Table 9? (from New York)" note="Passes Cleveland (no time printed); first stop Galion 4.30 a.m."
+#train col=No447 num=447 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="All stops."
+#train col=No421 num=421 dir=down days=daily kind=passenger name="Cincinnati Special"
+#train col=No303 num=303 dir=down days=daily kind=passenger name="Ponce De Leon" links="same 303 Table 19"
+#train col=No433 num=433 dir=down days=daily kind=passenger name="Cleveland-Cincinnati Special"
+#train col=No435 num=435 dir=down days=daily kind=passenger name="Columbus-Cincinnati Special"
+#train col=No445 num=445 dir=down days=daily kind=passenger name="Capital City Special" note="Cleveland - Columbus."
+#train col=No425 num=425 dir=down days=daily kind=passenger note="◆ does not carry baggage."
+mile,station,principal,prov,tz,No309,No417,No15,No447,No421,No303,No433,No435,No445,No425
+260.0,Cleveland (Union Terminal),1,OH,E,,lv 12.50a[*],[*],lv 6.00a[†],lv 8.05a[*],,lv 12.20p[*],lv 2.50p[*],lv 5.50p[*],lv 8.15p[*]
+253.8,Linndale,0,OH,E,,1.00a,-,6.10a,8.15a,,12.30p,3.00p,6.00p,8.25p
+247.5,Berea,0,OH,E,,-,-,6.25a,-,,-,-,-,-
+244.7,West View,0,OH,E,,-,-,f6.31a,-,,-,-,-,-
+242.4,Columbia,0,OH,E,,-,-,f6.36a,-,,-,-,-,-
+239.8,North Eaton,0,OH,E,,-,-,f6.41a,-,,-,-,-,-
+235.1,Grafton,0,OH,E,,-,-,6.49a,-,,-,-,-,-
+230.9,LaGrange,0,OH,E,,-,-,f6.59a,-,,-,-,-,-
+224.0,Wellington,0,OH,E,,-,-,7.11a,8.58a,,1.14p,3.40p,6.44p,9.08p
+218.4,Rochester,0,OH,E,,-,-,7.21a[c],-,,-,-,-,-
+213.0,New London,0,OH,E,,-,-,7.33a,-,,-,-,-,9.28p
+205.5,Greenwich,0,OH,E,,-,-,7.50a,-,,-,-,-,-
+199.3,Shiloh,0,OH,E,,-,-,8.02a,-,,-,-,-,-
+193.3,Shelby,0,OH,E,,2.10a[b],-,8.20a,9.31a,,1.46p,4.09p,7.17p,9.58p
+190.1,Vernon,0,OH,E,,-,-,f8.26a,-,,-,-,-,-
+184.8,Crestline,1,OH,E,,2.22a,-,8.45a,9.45a,,1.57p,4.19p,7.30p,10.28p
+180.6,Galion,1,OH,E,,ar 2.40a / lv 2.40a,ar 4.30a / lv -,ar 9.35a / lv 9.35a,ar 9.54a / lv 9.59a,,ar 2.05p / lv 2.10p,ar 4.25p / lv 4.30p,ar 7.35p / lv 7.40p,ar 10.45p / lv 10.55p
+174.8,St. James,0,OH,E,,-,-,9.48a,-,,-,-,-,-
+167.7,Edison (Mt. Gilead),0,OH,E,,-,-,10.00a,-,,-,-,7.55p,-
+163.1,Cardington,0,OH,E,,-,-,10.10a,-,,-,-,f8.00p,-
+156.0,Ashley,0,OH,E,,-,-,10.20a,-,,-,-,f8.08p,-
+152.1,Leonardsburg,0,OH,E,,-,-,10.42a[c],-,,-,-,-,-
+146.5,Delaware,1,OH,E,,-,-,10.50a,10.39a,,-,5.10p,8.20p,11.45p
+142.3,Pershing,0,OH,E,,-,-,11.00a[c],-,,-,-,-,-
+138.3,Lewis Center,0,OH,E,,-,-,11.08a,-,,-,-,-,-
+133.2,Flint,0,OH,E,,-,-,11.14a[c],-,,-,-,-,-
+130.5,Worthington,0,OH,E,,-,-,11.18a,-,,-,-,-,-
+122.4,Columbus,1,OH,E,,ar 3.45a / lv 4.00a,ar 5.38a / lv 5.48a,ar 11.30a / lv 12.15p,ar 11.10a / lv 11.20a,,ar 3.20p / lv 3.30p,ar 5.40p / lv 5.50p,ar 9.00p,ar 12.15a / lv 12.45a
+112.4,Galloway,0,OH,E,,-,-,f12.35p,-,,-,-,,-
+108.9,Georgesville,0,OH,E,,-,-,[c],-,,-,-,,-
+105.6,Lilly Chapel,0,OH,E,,-,-,f12.45p,-,,-,-,,-
+96.9,London,0,OH,E,,-,-,1.00p,-,,-,-,,1.23a
+88.1,Plattsburg,0,OH,E,,-,-,f1.11p,-,,-,-,,-
+77.4,Springfield,1,OH,E,lv 4.35a[*],ar 4.55a / lv 4.55a,ar 6.40a / lv 6.40a,ar 2.00p / lv 2.00p,ar 12.20p / lv 12.25p,lv 3.55p[*],ar 4.27p / lv 4.30p,ar 6.55p / lv 7.00p,,ar 1.47a / lv 2.20a
+63.6,Osborn,0,OH,E,-,-,-,2.25p,12.44p[n],-,-,-,,-
+52.3,Dayton,1,OH,E,5.20a,5.35a,7.15a,3.15p,1.00p,4.30p,5.05p,7.35p,,3.20a
+44.9,West Carrollton,0,OH,E,-,-,-,3.30p,-,-,-,-,,-
+42.3,Miamisburg,0,OH,E,5.36a[●],-,-,3.37p,-,-,-,-,,-
+36.9,Franklin,0,OH,E,-,-,-,3.47p,-,-,-,-,,-
+31.5,Middletown,1,OH,E,5.52a,6.05a,7.44a,4.15p,1.30p,4.58p,5.30p,8.03p,,4.05a
+24.7,Kyles,0,OH,E,-,-,-,[c],-,-,-,-,,-
+22.7,Hughes,0,OH,E,-,-,-,[c],-,-,-,-,,-
+20.4,Mauds,0,OH,E,-,-,-,4.32p,-,-,-,-,,-
+14.4,Sharonville,0,OH,E,-,-,-,4.38p,-,-,-,-,,-
+10.1,Lockland,0,OH,E,-,-,-,4.55p,-,-,-,-,,-
+7.0,Elmwood Place,0,OH,E,-,-,-,[c],-,-,-,-,,-
+4.7,Winton Place,0,OH,E,6.34a,6.47a,8.25a,5.10p,2.12p,5.35p,6.08p,8.43p,,f4.57a
+0,Cincinnati (Union Terminal),1,OH,E,ar 6.50a,ar 7.05a,ar 8.35a,ar 5.20p,ar 2.25p,ar 5.45p,ar 6.20p,ar 8.55p,,ar 5.15a

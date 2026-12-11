@@ -1,11 +1,75 @@
-# New York Central trains in CP Table 18, as printed but for Utica (left out: Brendan, 24 Oct 2026). Not built: no United States track yet. Canadian Pacific timetable, 1948, Table 18 (Montreal - New York). Eastern time.
-#train col=NYC1 num="" dir=down days=daily kind=passenger to="New York" note="Stops at Montreal West to take on passengers."
-#train col=NYC3 num="" dir=down days=daily kind=passenger to="New York"
-#train col=NYC2 num="" dir=up days="ex Sun" kind=passenger from="New York" note="Stops at Montreal West to let off passengers."
-#train col=NYC4 num="" dir=up days=daily kind=passenger from="New York" note="Stops at Montreal West to let off passengers."
-mile,station,principal,prov,tz,NYC1,NYC3,NYC2,NYC4
-0.0,Montreal (Windsor Station),1,QC,E,lv 5.25p,lv 7.25a,ar 8.55p,ar 10.45a
-2.0,Westmount,0,QC,E,5.31p,7.31a,8.47p,10.37a
-5.0,Montreal West,0,QC,E,e5.37p,7.37a,d8.40p,d10.30a
-327.0,"Albany, N.Y.",1,NY,E,3.05a,5.40p,10.15a,11.10p
-470.0,New York (Grand Central Terminal),1,NY,E,ar 6.00a,ar 8.55p,lv 7.10a,lv 8.05p
+# New York Central (Big Four) Table 18, "Cincinnati to Columbus and Cleveland", Official Guide, April 25, 1948, page 198 (Brendan's scan, private repo scans/og1948_mc/t18_p198_down.png). FULL
+# transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time ("(Union Term.) E.T."). Miles from Cincinnati. Springfield, Columbus and Galion print arr. / lve. lines (one row).
+# A M / P M: heads A M 312, 426, 448; P M 404, 16, 424, 428, 302, 442. Foot (Cleveland) A M 444, 424, 428, 442; P M 426, 448, 404, 16. 312 ends Springfield (A M on its lve. line: on to Toledo / Detroit,
+# Table 19); 302 likewise (Table 19); 444 starts at Columbus (*8.10 a.m., A M on its arr. line).
+# Names (vertical): 444 Cleveland Express; 312 Ponce De Leon; 426 Cleveland Special; 404 New York Special; 16 Ohio State Limited; 302 Michigan Special; 442 Midnight Special. ◆ over 428.
+# EXPLANATION OF SIGNS (page 198, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. b Stops on signal to discharge revenue passengers from
+# Cleveland and to receive revenue passengers for Cincinnati. c Stops on signal to receive or discharge revenue passengers only. d Stops on signal to discharge revenue passengers from Bellefontaine and
+# beyond and receive revenue passengers for Toledo and beyond. f Stops on signal to receive or discharge passengers. g Stops on signal to receive revenue passengers for Urbana and beyond. h Stops on
+# signal to receive revenue passengers for Cincinnati or Indianapolis and beyond. i Stops to discharge revenue passengers from Springfield and beyond. j Stops on signal to discharge passengers from
+# Columbus and beyond and to receive passengers for Cleveland. k Saturday only. n Stops on signal to discharge revenue passengers from Cleveland and beyond. r Stops on Sunday to receive or discharge
+# revenue passengers. t Stops to discharge passengers from Dayton and beyond and from DeGraff and beyond, and to receive passengers for Fostoria and beyond. z Stops on signal to discharge revenue
+# passengers from points south of Galion. ● Stops on signal to discharge revenue passengers from Toledo and beyond and to receive revenue passengers for Winton Place and beyond. ◆ This train does not
+# carry baggage. ♮ Stops on signal to receive passengers for Cleveland and beyond. ♯ Stops on signal to discharge revenue passengers from Cincinnati and to receive revenue passengers for Columbus or
+# beyond. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: the names New York Special and Ohio State Limited sit in the 404 and 16 columns respectively (16 is the Ohio State Limited in Table 7's numbering). 448's lone signs "c" with no time at
+# Elmwood Place, Hughes, Kyles, Georgesville, Flint, Pershing (written [c]). 444 Edison sign read as ♮; 426 Osborn ♯; 404 Franklin ♮.
+#train col=No444 num=444 dir=down days=daily kind=passenger name="Cleveland Express" note="Columbus 8.10 a.m. - Cleveland."
+#train col=No312 num=312 dir=down days=daily kind=passenger name="Ponce De Leon" links="same 312 Table 19 (Springfield - Detroit)" note="Cincinnati - Springfield here; on to Toledo and Detroit in Table 19 (from Jacksonville: the Ponce de Leon, p. 200)."
+#train col=No426 num=426 dir=down days=daily kind=passenger name="Cleveland Special"
+#train col=No448 num=448 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="All stops."
+#train col=No404 num=404 dir=down days=daily kind=passenger name="New York Special"
+#train col=No16 num=16 dir=down days=daily kind=passenger name="Ohio State Limited" links="same 16 Table 7? (on to New York)"
+#train col=No424 num=424 dir=down days=daily kind=passenger
+#train col=No428 num=428 dir=down days=daily kind=passenger note="◆ does not carry baggage."
+#train col=No302 num=302 dir=down days=daily kind=passenger name="Michigan Special" links="same 302 Table 19" note="Cincinnati - Springfield here; on to Detroit in Table 19."
+#train col=No442 num=442 dir=down days=daily kind=passenger name="Midnight Special"
+mile,station,principal,prov,tz,No444,No312,No426,No448,No404,No16,No424,No428,No302,No442
+0,Cincinnati (Union Terminal),1,OH,E,,lv 9.00a[*],lv 9.15a[*],lv 11.30a[†],lv 12.30p[*],lv 4.00p[*],lv 7.30p[*],lv 9.10p[*],lv 11.30p[*],lv 11.50p[*]
+4.7,Winton Place,0,OH,E,,9.11a,9.26a,11.41a,12.40p,4.10p,7.40p,9.21p,11.41p,12.01a
+7.0,Elmwood Place,0,OH,E,,-,-,[c],-,-,-,-,-,-
+10.1,Lockland,0,OH,E,,-,-,11.50a,-,-,-,-,-,-
+14.4,Sharonville,0,OH,E,,-,-,11.56a,-,-,-,-,-,-
+20.4,Mauds,0,OH,E,,-,-,12.06p[c],-,-,-,-,-,-
+22.7,Hughes,0,OH,E,,-,-,[c],-,-,-,-,-,-
+24.7,Kyles,0,OH,E,,-,-,[c],-,-,-,-,-,-
+31.5,Middletown,1,OH,E,,9.45a,10.00a,12.26p,1.10p,4.40p,8.15p,10.05p,12.15a,12.38a
+36.9,Franklin,0,OH,E,,-,-,12.35p,1.17p[♮],-,-,f10.10p,-,-
+42.3,Miamisburg,0,OH,E,,-,-,12.46p,-,-,-,-,[g],-
+44.9,West Carrollton,0,OH,E,,-,-,12.51p,-,-,-,-,-,-
+52.3,Dayton,1,OH,E,,10.15a,10.30a,1.20p,1.40p,5.03p,8.45p,10.45p,12.48a,1.20a
+63.6,Osborn,0,OH,E,,-,10.44a[♯],1.42p,-,-,-,-,-,-
+77.4,Springfield,1,OH,E,,ar 10.55a,ar 11.10a / lv 11.10a,ar 2.10p / lv 2.25p,ar 2.10p / lv 2.15p,ar 5.35p / lv 5.35p,ar 9.25p / lv 9.25p,ar 11.35p / lv 11.40p,ar 1.20a,ar 1.58a / lv 2.05a
+88.1,Plattsburg,0,OH,E,,,-,2.42p,-,-,-,-,,-
+96.9,London,0,OH,E,,,11.34a[c],2.56p,-,-,-,12.09a,,-
+105.6,Lilly Chapel,0,OH,E,,,-,3.08p,-,-,-,-,,-
+108.9,Georgesville,0,OH,E,,,-,[c],-,-,-,-,,-
+112.4,Galloway,0,OH,E,,,-,3.18p,-,-,-,-,,-
+122.4,Columbus,1,OH,E,lv 8.10a[*],,ar 12.05p / lv 12.15p,ar 3.45p / lv 4.15p,ar 3.05p / lv 3.15p,ar 6.20p / lv 6.30p,ar 10.15p / lv 10.30p,ar 12.40a / lv 1.15a,,ar 3.15a / lv 3.30a
+130.5,Worthington,0,OH,E,-,,-,4.29p,-,-,-,-,,-
+133.2,Flint,0,OH,E,-,,-,[c],-,-,-,-,,-
+138.3,Lewis Center,0,OH,E,-,,-,f4.39p,-,-,-,-,,-
+142.3,Pershing,0,OH,E,-,,-,[c],-,-,-,-,,-
+146.5,Delaware,1,OH,E,8.44a,,12.55p,5.10p,-,-,11.10p,1.50a,,-
+152.1,Leonardsburg,0,OH,E,-,,-,-,-,-,-,-,,-
+156.0,Ashley,0,OH,E,9.00a,,-,5.24p,-,-,-,-,,-
+163.1,Cardington,0,OH,E,9.10a,,-,5.34p,-,-,-,-,,-
+167.7,Edison (Mt. Gilead),0,OH,E,9.17a[♮],,1.20p,5.46p,-,-,-,2.18a,,-
+174.8,St. James,0,OH,E,-,,-,5.55p,-,-,-,-,,-
+180.6,Galion,1,OH,E,ar - / lv 9.35a,,ar 1.40p / lv 1.40p,ar 6.15p / lv 6.31p,ar - / lv 4.20p,ar - / lv 7.33p,ar - / lv 11.59p,ar 2.52a / lv 2.52a,,ar - / lv 4.50a
+184.8,Crestline,1,OH,E,9.45a,,1.50p,6.45p,4.31p,-,12.09a,3.20a,,-
+190.1,Vernon,0,OH,E,-,,-,f6.50p,-,-,-,-,,-
+193.3,Shelby,0,OH,E,10.00a,,2.00p,7.00p,4.45p,-,-,3.46a,,5.16a[z]
+199.3,Shiloh,0,OH,E,-,,-,7.15p,-,-,-,-,,-
+205.5,Greenwich,0,OH,E,10.14a,,-,7.23p,-,-,-,-,,-
+213.0,New London,0,OH,E,10.24a,,2.22p[j],7.35p,-,-,-,-,,-
+218.4,Rochester,0,OH,E,-,,-,f7.42p,-,-,-,-,,-
+224.0,Wellington,0,OH,E,10.36a,,2.37p,7.50p,5.13p,-,-,4.25a[z],,5.53a
+230.9,LaGrange,0,OH,E,-,,-,f8.00p,-,-,-,-,,-
+235.1,Grafton,0,OH,E,10.50a,,-,f8.07p,-,-,-,-,,-
+239.8,North Eaton,0,OH,E,-,,-,-,-,-,-,-,,-
+242.4,Columbia,0,OH,E,-,,-,-,-,-,-,-,,-
+244.7,West View,0,OH,E,-,,-,-,-,-,-,-,,-
+247.5,Berea,0,OH,E,-,,-,f8.25p,-,-,-,-,,-
+253.8,Linndale,0,OH,E,11.12a,,3.12p,8.32p,5.47p,8.42p,1.12a,5.02a,,6.37a
+260.0,Cleveland (Union Terminal),1,OH,E,ar 11.30a,,ar 3.30p,ar 8.50p,ar 6.05p,ar 8.57p,ar 1.30a,ar 5.20a,,ar 6.55a
