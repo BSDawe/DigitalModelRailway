@@ -66,17 +66,20 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] The last key sign printed like a sharp sign, entered as "Stops only to receive Pullman car passengers".
 - [ ] Second trains under double rules: 643 (Toledo - Elkhart, in the 57 column), 641 (Elkhart - Chicago, in the 41 column).
 
-## Decisions for Brendan (short list, 11 Dec 2026)
+## Decisions for Brendan (answered 11 Dec 2026)
 
-1. Sections: are 12 / 212 (and 11 / 111) the two sections of one Southwestern Limited, split / joined somewhere, or separate trains? Same question for Table 9's 97 (same times as 63 from Albany).
-2. Table 9's two "9" columns (one ends Albany 7.28 a.m., one leaves Syracuse 12.20 p.m.): one train or two?
-3. Big Four 430 / 434 vs 312: Table 14 runs the Indianapolis departures to Detroit as No. 312, Table 15 ends them at Galion. One train splitting at Bellefontaine?
-4. "Will not run July 5" notes with no reference mark: Table 5 read as No. 626, Table 10 as No. 21 The North Star. Right?
-5. Table 5 footnote: is The Missourian the Toledo 1.00 a.m. - Cleveland 2.55 a.m. train?
-6. Table 33 columns "Runs via C. & O. Ry." (Columbus - Charleston): draw them over the C&O, or leave those stretches out?
-7. Table 25: also Peoria & Eastern? (Its "freight service only" stretches left out.)
-8. TH&B: add the four Terrace Station times the Guide prints (382, 380, 374, 372)?
-9. Traces wanted before building: Lake Shore Buffalo - Elkhart (Indiana end on file), Boston & Albany and its branches (Highland, Milford, Newton Lower Falls, North Adams), the Big Four, P&LE, West Shore, Harlem north of White Plains, Dresden - Penn Yan, Michigan Central lines in Michigan, the Ohio Central (Table 33).
+1. 12 / 212 and 11 / 111: sections of one Southwestern Limited (New York-Boston and Texas-Oklahoma sections, as printed in the columns). 97 joins 63 at Albany: taken as yes with 2.
+2. Table 9's two "9" columns: one train.
+3. 430 / 434 / 312: read as a split / combine at Bellefontaine (Brendan not certain: provisional).
+4. "Will not run July 5": No. 626 (Table 5) and No. 21 (Table 10), confirmed by the columns.
+5. The Missourian is No. 38 (Cleveland 5.00 a.m. - Buffalo); the Toledo - Cleveland footnote train is unnamed. (on_nycfull_t005.csv changed.)
+6. Table 33 "Runs via C. & O. Ry.": the C&O's own trains on its Toledo - Columbus - Athens - Charleston line (Hocking Valley), printed for the connections: 46 (Toledo - Columbus - Charleston),
+   36 (Toledo - Columbus), 30 (Columbus - Athens), 47 (Charleston - Columbus - Toledo), 35 (Columbus - Toledo), 37 (Athens - Columbus). Left out of the NYC build (C&O trains, for a C&O build). Brendan to confirm.
+7. Table 25 (Cairo - Danville - Chicago): Big Four (CCC&StL), not P&E: the two meet only at Danville, Ill., and Brendan's KMZ files Cairo - Vincennes under CCC&StL.
+8. TH&B Terrace Station times: added to on_thb_t056p.csv (in the next rebuild).
+9. Traces: all on file now. NYC_Canada_Export (old): B&A and its branches (Highland, Milford, Newton Lower Falls, North Adams), Michigan Central in Michigan (Bay City, Saginaw, Mackinaw,
+   Lansing, Grand Rapids), RW&O / St. Lawrence Division, Dresden - Penn Yan. NYC_less_previously_Sent.kmz (new, 11 Dec 2026; private traces/nyc/): CCC&StL (Big Four), P&E, LS&MS,
+   West Shore, P&LE, Ulster & Delaware (Catskill Mountain), New York & Harlem, T&OC (Ohio Central), and others.
 
 ## Rulings (Brendan)
 
