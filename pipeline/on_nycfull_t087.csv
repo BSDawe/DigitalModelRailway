@@ -1,0 +1,86 @@
+# New York Central (Harlem Division) Table 87, "New York to Brewster, Pawling and Chatham", Official Guide, April 25, 1948, page 218 (scans og1948_mc/t87_p218_a.png, _b.png). FULL, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern time. Miles from New York. Two columns are headed 301 (one †, one §) and two 11 (one †, one §): written No301 / No301s, No11 / No11s.
+# Coach and dining car notes left out (Brendan). Companion: on_nycfull_t087r.csv (Table 87 southbound, page 219).
+# EXPLANATION OF SIGNS (page 218, its own key): † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. a Stops Friday only to receive or discharge passengers. f Stops on
+# signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. r Runs Friday and Saturday only. v Friday only.
+# x Stops only to receive or discharge passengers for or from White Plains and beyond. z Stops Saturday only. ⊙ Does not carry baggage on Saturday. ⊡ Shenorock is nine-tenths of a mile west of Lincolndale.
+# ♮ Daily, except Saturday and Sunday. ◆ Does not carry baggage. | Meals. + Coupon stations. (car) Rail-Auto Service available at this point. For additional service New York - White Plains see Table 89.
+#train col=No301 num=301 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No1 num=1 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No3 num=3 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No5 num=5 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No71 num=71 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No73 num=73 dir=down days="Sat" kind=passenger note="◆"
+#train col=No33 num=33 dir=down days="Sat" kind=passenger note="◆"
+#train col=No9 num=9 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="⊙ (no baggage on Saturday)."
+#train col=No13 num=13 dir=down days="Sat" kind=passenger
+#train col=No329 num=329 dir=down days="Sat" kind=passenger note="◆"
+#train col=No11 num=11 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No335 num=335 dir=down days="Sat" kind=passenger note="◆"
+#train col=No357 num=357 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No57 num=57 dir=down days="Fri" kind=passenger note="Friday only."
+#train col=No15 num=15 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No17 num=17 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No19 num=19 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆"
+#train col=No37 num=37 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No21 num=21 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No23 num=23 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No345 num=345 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No347 num=347 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No349 num=349 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No25 num=25 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ WILL NOT RUN JULY 5 (May 31, July 5, Sept. 6)."
+#train col=No63 num=63 dir=down days="Fri,Sat" kind=passenger note="◆ Runs Friday and Saturday only."
+#train col=No27 num=27 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No35 num=35 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No29 num=29 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No53 num=53 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No31 num=31 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆"
+#train col=No301s num=301 dir=down days="Sun" kind=passenger note="◆ (second column headed 301)."
+#train col=No41 num=41 dir=down days="Sun" kind=passenger
+#train col=No809 num=809 dir=down days="Sun" kind=passenger note="◆"
+#train col=No65 num=65 dir=down days="Sun" kind=passenger note="◆"
+#train col=No43 num=43 dir=down days="Sun" kind=passenger
+#train col=No39 num=39 dir=down days="Sun" kind=passenger note="◆"
+#train col=No817 num=817 dir=down days="Sun" kind=passenger note="◆"
+#train col=No11s num=11 dir=down days="Sun" kind=passenger note="◆ (second column headed 11)."
+#train col=No49 num=49 dir=down days="Sun" kind=passenger
+#train col=No59 num=59 dir=down days="Sun" kind=passenger note="◆"
+#train col=No47 num=47 dir=down days="Sun" kind=passenger note="◆"
+#train col=No51 num=51 dir=down days="Sun" kind=passenger note="◆"
+mile,station,principal,prov,tz,No301,No1,No3,No5,No71,No73,No33,No9,No13,No329,No11,No335,No357,No57,No15,No17,No19,No37,No21,No23,No345,No347,No349,No25,No63,No27,No35,No29,No53,No31,No301s,No41,No809,No65,No43,No39,No817,No11s,No49,No59,No47,No51
+0,New York (Grand Central Terminal),1,NY,E,lv 12.10a[†],lv 4.45a[†],lv 7.12a[†],lv 7.37a[†],lv 10.00a[†],lv 11.35a[k],lv 11.50a[k],lv 11.55a[†],lv 12.35p[k],lv 12.42p[k],lv 1.25p[†],lv 1.55p[k],lv 2.20p[♮],lv 2.37p[v],lv 3.02p[†],lv 3.20p[†],lv 3.50p[♮],lv 3.53p[♮],lv 4.03p[♮],lv 4.19p[†],lv 4.39p[♮],lv 4.41p[♮],lv 4.57p[†],lv 5.24p[†],lv 5.50p[r],lv 6.15p[†],lv 7.15p[†],lv 8.20p[†],lv 9.28p[†],lv 10.51p[†],lv 12.10a[§],lv 7.10a[§],lv 7.30a[§],lv 8.05a[§],lv 8.15a[§],lv 9.20a[§],lv 10.56a[§],lv 1.25p[§],lv 5.23p[§],lv 6.50p[§],lv 7.35p[§],lv 10.03p[§]
+5,New York (125th Street),0,NY,E,12.20a,4.55a[h],7.22a[h],7.47a[h],10.10a[h],11.45a[h],11.59a[h],12.05p[h],12.45p[h],12.52p[h],1.35p[h],2.05p[h],2.30p[h],2.47p[h],3.12p[h],3.30p[h],4.00p[h],4.03p[h],4.13p[h],4.29p[h],-,-,5.07p[h],5.34p[h],6.00p[h],6.25p[h],7.25p[h],8.30p[h],9.38p[h],11.01p,12.20a,7.20a[h],7.40a[h],8.15a[h],8.25a[h],9.30a[h],11.06a[h],1.35p[h],5.33p[h],7.00p[h],7.45p[h],10.13p[h]
+5.5,The Bronx (138th St.),0,NY,E,12.22a,4.57a[h],7.24a[h],-,-,-,-,-,-,-,-,-,-,-,-,3.32p[h],-,-,-,-,-,-,-,-,-,-,-,8.32p,9.40p,11.03p,12.22a,-,-,-,-,-,-,-,-,-,-,10.15p
+23,White Plains,1,NY,E,12.55a,5.25a,7.47a,8.12a,10.34a,12.09p,12.22p,12.29p,1.10p[h],1.18p,1.59p,2.29p,2.54p,3.11p[h],3.36p[h],3.54p,-,4.29p,4.43p,4.56p,-,5.22p,5.38p,5.59p,6.25p[h],6.50p,7.49p,8.54p,10.04p,11.26p,12.55a,7.44a,8.06a,8.40a[h],8.50a,9.55a,11.30a,1.59p,5.57p,7.23p[h],8.09p,10.38p
+26,Valhalla,0,NY,E,f1.07a,5.37a,7.59a,-,10.46a,-,-,12.42p,-,1.32p,2.12p,2.42p,3.06p,-,-,4.06p,-,-,4.55p,5.09p,-,5.34p,5.50p,6.13p,-,7.02p,8.02p,9.07p,10.17p,11.38p,f1.07a,-,8.18a,-,-,10.07a,11.43a,2.12p,6.10p,-,8.22p,10.51p
+29,Hawthorne,0,NY,E,1.13a,5.45a,8.07a,-,10.55a,-,-,12.49p,-,1.37p,2.21p,2.49p,3.11p,-,-,4.12p,-,-,5.00p,5.15p,-,5.39p,5.55p,6.20p,-,7.08p,8.07p,9.12p,10.22p,11.46p,1.13a,-,8.27a,-,-,10.16a,11.52a,2.21p,6.15p,-,8.27p,10.56p
+30,Thornwood,0,NY,E,1.16a,5.48a,8.10a,-,10.58a,-,-,12.52p,-,1.39p,2.25p,2.52p,3.14p,-,-,4.15p,-,-,5.03p,5.19p,-,5.42p,5.58p,6.23p,-,7.11p,8.10p,9.15p,10.25p,11.49p,1.16a,-,8.30a,-,-,10.19a,11.55a,2.25p,6.18p,-,8.30p,10.59p
+31,Pleasantville,0,NY,E,1.19a,5.53a,8.13a,8.33a,11.01a,-,12.42p,12.55p,-,1.42p,2.28p,2.55p,3.17p,-,-,4.18p,-,4.49p,5.06p,5.23p,5.35p,5.45p,6.02p,6.27p,-,7.14p,8.14p,9.19p,10.28p,11.52p,1.19a,-,8.33a,-,-,10.23a,11.59a,2.28p,6.21p,-,8.33p,11.02p
+33,Chappaqua,0,NY,E,1.23a,5.58a,8.17a,8.37a,11.05a,-,12.47p,12.59p,-,1.46p,2.32p,2.59p,3.21p,-,-,4.22p,-,4.54p,5.10p,5.28p,5.40p,5.50p,6.06p,6.31p,-,7.18p,8.18p,9.23p,10.32p,11.56p,1.23a,-,8.37a,-,-,10.28a,12.04p,2.32p,6.26p,-,8.37p,11.06p
+37,Mount Kisco,0,NY,E,1.29a,6.11a,8.24a,8.44a,11.12a,-,12.54p,1.05p,-,1.52p,2.39p,3.05p,3.28p,-,-,4.30p,4.50p,-,5.16p,5.35p,5.47p,ar 5.57p,6.13p,6.38p,-,7.25p,8.25p,9.30p,10.38p,12.02a,1.29a,8.11a,8.43a,-,-,10.35a,12.12p,2.39p,6.33p,-,8.44p,11.12p
+40,Bedford Hills,0,NY,E,f1.34a,6.18a,8.29a,8.49a,11.17a,-,12.59p,1.10p,-,1.57p,2.44p,3.10p,3.34p,-,-,4.35p,4.55p,-,5.21p,5.40p,5.52p,,6.19p,6.43p,-,7.30p,8.30p,9.35p,10.43p,12.07a,f1.34a,-,8.48a,-,-,10.40a,12.17p,2.44p,6.39p,-,8.49p,11.17p
+42,Katonah,0,NY,E,f1.38a,6.26a,8.34a,8.54a,11.22a,-,1.04p,1.15p,-,2.02p,2.49p,3.15p,3.39p,-,-,4.39p,5.00p,-,5.26p,5.45p,5.57p,,6.23p,6.47p,-,7.34p,8.34p,9.39p,10.47p,12.11a,f1.38a,-,8.53a,-,-,10.45a,12.23p,2.49p,6.44p,-,8.53p,11.21p
+44,Golden's Bridge,1,NY,E,1.44a,6.32a,8.39a,-,11.27a,-,ar 1.10p,1.20p,-,2.07p,2.54p,3.20p,3.44p,-,-,4.44p,-,ar 5.10p,5.32p,5.49p[z],6.02p,,6.29p,6.52p,-,7.39p,8.38p,9.43p,10.52p,12.16a,1.44a,-,ar 8.58a,-,9.22a[h],10.50a,ar 12.28p,2.54p,6.49p,-,8.58p,11.26p
+47,Purdy's,0,NY,E,1.49a,6.37a,8.44a,-,11.32a,-,,1.25p,-,2.12p,2.59p,3.25p,3.50p,-,-,4.49p,5.08p,,5.37p,5.53p,6.07p,,6.34p,6.57p,-,7.44p,8.44p,9.49p,10.57p,12.21a,1.49a,-,,-,9.27a,10.55a,,f2.59p,6.55p,-,9.04p,11.32p
+48,Croton Falls,0,NY,E,1.53a,6.41a,8.48a,-,11.36a,-,,1.29p,-,2.16p,3.03p,3.29p,3.55p,-,-,4.53p,5.12p,,5.41p,5.57p,6.11p,,6.38p,7.01p,-,7.48p,8.48p,9.53p,11.01p,12.25a,1.53a,-,,-,9.31a,10.59a,,3.03p,6.59p,-,9.08p,11.36p
+52,Brewster,1,NY,E,ar 2.00a,6.56a,8.57a,9.11a,11.44a,12.55p,,ar 1.36p,-,ar 2.23p,3.11p,ar 3.36p,ar 4.03p,-,-,5.01p,5.23p,,ar 5.48p,6.05p,ar 6.19p,,ar 6.45p,ar 7.09p,-,7.55p,ar 8.55p,ar 10.00p,ar 11.08p,12.32a,ar 2.00a,8.33a,,-,9.40a,ar 11.08a,,3.11p,7.10p,-,9.16p,ar 11.43p
+55,Dykeman's,0,NY,E,,7.04a,f9.04a,-,f11.52a,1.00p[x],,,1.54p,,f3.20p,,,3.59p,4.23p,5.06p,-,,,f6.11p,,,,,7.14p,f8.03p,,,,12.39a,,-,,-,9.45a,,,f3.20p,7.16p,8.10p,f9.26p,
+58,Towner's,0,NY,E,,7.10a,9.09a,-,11.57a,1.05p,,,-,,f3.25p,,,-,-,5.11p,f5.32p,,,f6.16p,,,,,-,f8.08p,,,,12.45a,,-,,-,9.50a,,,f3.25p,7.21p,-,f9.31p,
+61,Patterson,0,NY,E,,7.15a,9.14a,-,12.02p,1.10p,,,-,,3.30p,,,4.08p[x],-,5.15p,5.36p,,,6.20p,,,,,-,8.14p,,,,12.50a,,-,,-,9.55a,,,3.30p,7.26p,-,f9.37p,
+64,Pawling,0,NY,E,,7.21a,ar 9.22a,9.27a,12.09p,1.15p,,,-,,ar 3.40p,,,-,4.37p[a],ar 5.23p,5.41p,,,ar 6.28p,,,,,7.30p[i],ar 8.21p,,,,12.57a,,8.50a,,-,10.02a,,,ar 3.40p,7.32p,-,ar 9.45p,
+70,Wingdale,0,NY,E,,7.38a,,9.36a,12.19p,1.30p,,,2.10p,,,,,4.17p,4.42p,,6.04p,,,,,,,,7.36p,,,,,1.08a,,8.59a,,9.38a,10.12a,,,,7.43p,8.31p,,
+77,Dover Plains,0,NY,E,,7.52a,,f9.45a,ar 12.32p,1.41p,,,2.19p,,,,,4.27p,4.51p,,6.15p,,,,,,,,7.47p,,,,,ar 1.20a,,9.08a,,-,10.24a,,,,7.54p,-,,
+82,Wassaic,0,NY,E,,8.02a,,-,,f1.50p,,,2.28p,,,,,4.39p,4.59p,,6.24p,,,,,,,,7.56p,,,,,,,f9.16a,,9.58a,10.35a,,,,8.10p,8.50p,,
+85,Amenia,0,NY,E,,8.09a,,9.59a,,1.56p,,,-,,,,,-,5.11p,,6.29p,,,,,,,,8.06p,,,,,,,9.21a,,-,10.41a,,,,8.17p,-,,
+88,Sharon Station,0,NY,E,,8.18a,,-,,2.01p,,,2.42p,,,,,4.54p,5.18p,,f6.34p,,,,,,,,8.11p,,,,,,,-,,10.15a,f10.46a,,,,8.23p,9.05p,,
+89,Coleman's,0,NY,E,,8.22a,,-,,-,,,-,,,,,-,-,,f6.37p,,,,,,,,-,,,,,,,-,,-,10.50a[x],,,,8.26p[x],-,,
+93,Millerton,1,NY,E,,8.30a,,10.17a,,2.12p,,,-,,,,,-,-,,6.43p,,,,,,,,-,,,,,,,9.35a,,-,10.58a,,,,8.35p,-,,
+96,Mount Riga,0,NY,E,,f8.37a,,-,,-,,,2.59p,,,,,5.10p,5.38p,,6.50p[x],,,,,,,,8.26p,,,,,,,-,,10.30a,11.04a[x],,,,8.40p[x],9.20p,,
+100,Boston Corners,1,NY,E,,f8.43a,,-,,-,,,-,,,,,-,-,,f6.56p,,,,,,,,-,,,,,,,-,,-,f11.10a,,,,f8.46p,-,,
+105,Copake Falls,0,NY,E,,8.51a,,10.32a,,2.30p,,,-,,,,,-,-,,7.04p,,,,,,,,-,,,,,,,9.51a,,-,11.16a,,,,8.53p,-,,
+109,Hillsdale,0,NY,E,,8.57a,,10.38a,,2.37p,,,3.18p,,,,,5.26p,5.55p,,7.09p,,,,,,,,8.44p,,,,,,,9.57a,,10.46a,11.23a,,,,8.59p,-,,
+112,Craryville,0,NY,E,,9.03a,,f10.43a,,2.42p,,,3.25p,,,,,5.32p,6.02p,,f7.13p,,,,,,,,8.53p,,,,,,,10.02a,,10.53a,11.28a,,,,9.04p,9.42p,,
+116,Martindale,0,NY,E,,9.10a,,-,,-,,,ar 3.30p[x],,,,,ar 5.37p,6.08p[x],,f7.20p,,,,,,,,9.00p,,,,,,,-,,ar 10.58a,f11.35a,,,,f9.10p,ar 9.47p[x],,
+119,Philmont,0,NY,E,,9.17a,,f10.55a,,2.56p,,,-,,,,,-,-,,7.26p,,,,,,,,-,,,,,,,10.14a,,-,11.42a,,,,f9.16p,-,,
+125,Ghent,0,NY,E,,9.27a,,-,,-,,,-,,,,,-,ar 6.21p,,f7.34p,,,,,,,,ar 9.12p,,,,,,,-,,-,f11.51a,,,,f9.25p,-,,
+128,Chatham,1,NY,E,,ar 9.37a,,ar 11.15a,,ar 3.20p,,,-,,,,,-,-,,ar 7.50p,,,,,,,,-,,,,,,,ar 10.32a,,-,ar 12.03p,,,,ar 9.35p,-,,
