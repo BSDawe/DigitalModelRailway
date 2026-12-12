@@ -1317,6 +1317,39 @@
         "sp_build"
       ],
       "inputs": []
+    },
+    {
+      "name": "nyc_build",
+      "script": "nyc_build.py",
+      "needs": [
+        "on_build",
+        "cssb_build",
+        "it_build",
+        "milw_build"
+      ],
+      "inputs": [
+        "nyc_lines.py",
+        "traces/nyc/nyc_mw.geojson",
+        "traces/nyc/nyc_links.geojson",
+        "traces/nyc/cleveland_cut_tracks.geojson",
+        "traces/nyc/cincinnati_bo_access.geojson",
+        "traces/nyc/trra_stlouis.geojson",
+        "traces/nyc/boston_south_station_approach_brendan.geojson",
+        "traces/nyc/nyc_terminal_points_brendan.geojson",
+        "places/us/us_cities.csv"
+      ]
+    },
+    {
+      "name": "nyc_ferry_build",
+      "script": "nyc_ferry_build.py",
+      "needs": [
+        "nyc_build"
+      ],
+      "inputs": [
+        "on_nycfull_t079.csv",
+        "on_nycfull_t080.csv",
+        "on_nycfull_t080r.csv"
+      ]
     }
   ]
 }

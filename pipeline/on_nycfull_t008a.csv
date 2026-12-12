@@ -25,15 +25,16 @@
 #train col=No168 num=168 dir=down days="ex Sun" kind=passenger note="'♮ ○' printed at the head of the column: ♮ This train does not carry baggage; ○ Will not run May 31, June 17, July 5 or September 6. DOES NOT RUN MONDAY JULY 5, 1948 (map week)."
 #train col=No184 num=184 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="P M at the head. Riverside p12.10 (p: Daily, except Saturday and Sunday)."
 #train col=No194 num=194 dir=down days="ex Sun" kind=passenger note="P M at the head."
+# MILES (Claude, 11 Dec 2026, for the build): this table prints none; taken from on_nycfull_t012a.csv (reversed: counted from this table's first station); not found there, interpolated: Huntington Avenue.
 mile,station,principal,prov,tz,No162,No1164,No2164,No1166,No168,No184,No194
-,Riverside,1,MA,E,lv 6.35a[p],,lv 7.03a[†],lv 7.11a[p],lv 7.26a[†],lv 12.10p[p],lv 2.20p[†]
-,Auburndale,0,MA,E,6.37a,lv 6.59a[†],7.07a,7.14a,7.29a,12.13p,2.22p
-,West Newton,0,MA,E,6.40a,7.03a,7.10a,7.17a,7.32a,12.16p,2.25p
-,Newtonville,0,MA,E,6.45a,7.07a,7.14a,7.21a,7.35a,12.19p,2.29p
-,Newton,0,MA,E,6.49a,7.10a,7.17a,7.25a,7.38a,12.23p,2.33p
-,Faneuil,0,MA,E,6.52a,7.14a,7.20a,-,7.41a,12.26p,2.36p
-,Brighton,0,MA,E,6.55a,-,-,-,7.44a,-,-
-,Allston,0,MA,E,6.58a,-,7.24a,-,7.47a,12.31p,2.39p
-,University,0,MA,E,7.01a,-,7.27a,-,7.50a,-,-
-,Huntington Avenue,0,MA,E,7.07a,7.25a,7.33a,7.36a,7.55a,12.37p,2.45p
-,Boston (South Station),1,MA,E,ar 7.12a,ar 7.30a,ar 7.38a,ar 7.41a,ar 8.00a,ar 12.42p,ar 2.50p
+0,Riverside,1,MA,E,lv 6.35a[p],,lv 7.03a[†],lv 7.11a[p],lv 7.26a[†],lv 12.10p[p],lv 2.20p[†]
+0.6,Auburndale,0,MA,E,6.37a,lv 6.59a[†],7.07a,7.14a,7.29a,12.13p,2.22p
+1.7,West Newton,0,MA,E,6.40a,7.03a,7.10a,7.17a,7.32a,12.16p,2.25p
+2.8,Newtonville,0,MA,E,6.45a,7.07a,7.14a,7.21a,7.35a,12.19p,2.29p
+3.8,Newton,0,MA,E,6.49a,7.10a,7.17a,7.25a,7.38a,12.23p,2.33p
+5.1,Faneuil,0,MA,E,6.52a,7.14a,7.20a,-,7.41a,12.26p,2.36p
+5.8,Brighton,0,MA,E,6.55a,-,-,-,7.44a,-,-
+6.6,Allston,0,MA,E,6.58a,-,7.24a,-,7.47a,12.31p,2.39p
+7.8,University,0,MA,E,7.01a,-,7.27a,-,7.50a,-,-
+9.3,Huntington Avenue,0,MA,E,7.07a,7.25a,7.33a,7.36a,7.55a,12.37p,2.45p
+10.9,Boston (South Station),1,MA,E,ar 7.12a,ar 7.30a,ar 7.38a,ar 7.41a,ar 8.00a,ar 12.42p,ar 2.50p

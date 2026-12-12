@@ -6,7 +6,7 @@ segments are rewritten with 'elec': 1 on the electric parts (owners unchanged). 
 Limits (Brendan, 29 Nov 2026; Trains Magazine's list of electrifications as a check):
 - CN Montreal: Central Station - Mount Royal Tunnel - St. Eustache (the Deux Montagnes line), Central - Montreal Nord, Central - Turcot (yard; Claude's approximate point),
   Central - Bridge Street.
-- N.Y.C.: Grand Central - Harmon. New Haven: Grand Central - New Haven station (New Haven Union Station point, Claude's). Pennsylvania: the whole Hell Gate - Washington
+- N.Y.C.: Grand Central - Harmon; Grand Central - North White Plains (Harlem); Linndale - Collinwood (Cleveland Union Terminal) (Brendan, 11 Dec 2026). New Haven: Grand Central - New Haven station (New Haven Union Station point, Claude's). Pennsylvania: the whole Hell Gate - Washington
   main line on the map (with the New Haven's New Rochelle - Hell Gate - Penn Station route).
 - CN St. Clair Tunnel, Sarnia - Port Huron (4 route miles). Michigan Central Detroit River Tunnel, Detroit - Windsor (5 route miles; on to Windsor Towers 2 and 3:
   points wanted, the station meanwhile).
@@ -19,6 +19,7 @@ import math
 TOL = 30.0
 NEW_HAVEN = (-72.9267, 41.2977)        # New Haven Union Station (Claude's point)
 TURCOT = (-73.5925, 45.4718)           # CN Turcot yard (Claude's approximate point, 29 Nov 2026)
+COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the east end of the Cleveland electrification (Claude's approximate point, 11 Dec 2026)
 STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
     ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
     ('oncn064m', 'CN_MONTREAL_CENTRAL', 'CN_MONTREAL_NORD'),
@@ -35,6 +36,8 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('milwmw2', 'MILW_HARLOWTON_MT', None),                         # the Rocky Mountain Division, Harlowton - Avery (Table 2 to Missoula, Table 3 on)
     ('milwmw3', None, 'MILW_AVERY_ID'),
     ('cssb', 'IC_RANDOLPH_STREET', 'NYC_KENSINGTON_ILL'),
+    ('nycust089', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y', None),            # N.Y.C. Harlem Division: Grand Central - North White Plains (Brendan, 11 Dec 2026)
+    ('nycust005', 'NYC_LINNDALE_OHIO', COLLINWOOD),                   # N.Y.C. Cleveland Union Terminal electrification: Linndale - Collinwood (Brendan, 11 Dec 2026)
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}

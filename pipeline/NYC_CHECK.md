@@ -190,7 +190,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - Table 24: Peoria - Bloomington - Champaign - Danville - Indianapolis, Nos. 44 / 12 / 11 / 43. As printed: short waits Alton Crossing - Bloomington; 43 Urbana - Champaign 23 min.
 - Table 25: Harrisburg - Mt. Carmel - Paris - Danville - Chicago (La Salle St.), 462-63 / 62-463, freight-only stretches left out. The page-201 key is a sideways strip (long wordings to check).
 
-## Table 28 (Michigan Central Jackson - Lansing - Saginaw - Bay City; on_mc_t028.csv; transcribed by Claude)
+## Table 28 (Michigan Central Jackson - Lansing - Saginaw - Bay City; on_nycfull_mc028.csv; transcribed by Claude)
 
 - [ ] Up: Bay City No. 352 reaches Jackson 12.55 a.m., where Nos. 345 (weekdays) and 347 (Sunday) leave for Chicago; are 345 / 347 already in the Michigan Central main-line files (Table 6)? If so the Jackson - Chicago rows here are not entered again.
 
@@ -204,14 +204,14 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - Table 35 (Detroit - Toledo - Cleveland, on_nycfull_t035.csv): each column is a Detroit - Toledo number paired with a Toledo - Cleveland one (301/52, 305/46, 761/76 The Mercury, 311/280; 89/314, 75/750,
   35/312, 73/306, 43/310); joined at the build with Tables 5, 10, 14, 19.
 - [ ] Table 36 (Detroit - Bay City - Alpena, on_nycfull_t036.csv) prints NO miles (guesses entered only for order). Nos. 1 / 12 Bay City - Alpena are Detroit & Mackinac trains: build them with the D&M, or as connections here?
-- Table 37 (Grand Rapids - Jackson - Detroit, on_mc_t037.csv): 328-308 / 17-325 (number change at Jackson).
+- Table 37 (Grand Rapids - Jackson - Detroit, on_nycfull_mc037.csv): 328-308 / 17-325 (number change at Jackson).
 - Table 38 (Charleston - Hitop, on_nycfull_t038.csv): weekday locals 111, 113, 112, 114.
 - Table 39 (Elkhart - Toledo via Old Road, on_nycfull_t039.csv): 614, 52 (Table 5's 52), 607, 647. The z sign (52 Bristol, 614 Palmyra) is not in the page key.
 - Table 40 (Toledo - Cleveland via Norwalk, on_nycfull_t040.csv): 626 / 627, both "will not run July 5".
 
 ## Page 205: Tables 42, 45 (transcribed by Claude, 11 Dec 2026; not built)
 
-- Table 42 (Detroit - Bay City - Mackinaw City, on_mc_t042.csv): 337 / 338 (as in Table 36) run on to Mackinaw City; 333 / 334 Detroit - Bay City. The Arnold Transit, DSS&A and Soo Line connections are not entered (other railways: compare with what is built).
+- Table 42 (Detroit - Bay City - Mackinaw City, on_nycfull_mc042.csv): 337 / 338 (as in Table 36) run on to Mackinaw City; 333 / 334 Detroit - Bay City. The Arnold Transit, DSS&A and Soo Line connections are not entered (other railways: compare with what is built).
 - [ ] Table 45 (Buffalo - Ashtabula - Youngstown - Pittsburgh, on_nycfull_t045.csv): 283, 251, 279 / 282, 284, 272 print one number Buffalo to Pittsburgh: through trains over the Lake Shore, the Franklin branch and the P&LE? (P&LE Table 172 to compare.)
 
 ## Page 207 (checked 11 Dec 2026)

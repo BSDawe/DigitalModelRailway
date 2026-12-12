@@ -1,0 +1,104 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cincinnati: Big Four (Dayton line) to the B&O approach (filled, Brendan 11 Dec 2026)",
+    "own": "bo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.5055291,
+      39.1692709
+     ],
+     [
+      -84.5138634,
+      39.1655354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cincinnati: B&O approach to the Big Four (Indiana line) west of the terminal (filled)",
+    "own": "bo"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.5385113,
+      39.1096034
+     ],
+     [
+      -84.5465507,
+      39.1015329
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dayton: gap in the KMZ at the Union Station (Claude, estimated)",
+    "est": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.20172,
+      39.75247
+     ],
+     [
+      -84.19495,
+      39.75444
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Anderson, Ind.: gap in the KMZ (Claude, estimated)",
+    "est": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -85.67482,
+      40.10031
+     ],
+     [
+      -85.68475,
+      40.10115
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urbana, Ill.: gap in the KMZ (Claude)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -88.17736,
+      40.11379
+     ],
+     [
+      -88.17791,
+      40.11298
+     ]
+    ]
+   }
+  }
+ ]
+}
