@@ -92,7 +92,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
     other table's time or one estimated by miles (~, shown est.): 1, 67, 25, 111, 11, 57, 59 westbound; 66, 58, 12, 28, 68, 26, 2 eastbound (The Chicagoan, the Century,
     the Pacemaker, the Commodore Vanderbilt, the Cleveland Limited, the Southwestern Limited, the New England States). They were drawn ending at Harmon etc.
   - V387: Troy dropped from the Table 7 / 9 line (Brendan: No. 1 was drawn to Troy: every train was, the Troy row being between Rensselaer and Albany); Cleveland by the CUT
-    approach and Short Line; MC Air Line out (Table 28 by Kalamazoo); trackage rights in the owner's colour (IC Kensington - Kankakee etc.); no IT bridge at St. Louis (Brendan will tidy St. Louis).
+    approach and Short Line; MC Air Line out (Table 28 by Kalamazoo); trackage rights in the owner's colour (IC Kensington - Kankakee etc.); no IT bridge at St. Louis (Brendan will tidy St. Louis); V394: Relay - Eads Bridge - tunnel - 14th Street (Brendan).
   - Chicago La Salle Street: only the NYC's trains so far (37 trips); the Rock Island (and its suburban trains) and the Nickel Plate used it too and are not built.
   - V389 / V390: electric-zone trains drawn with the motor-train icon (EMUs; labels unchanged, Brendan): Table 89's 153 Harlem locals, 14 Hudson locals of Table 85.
   - [ ] Doubtful: the ~90 Hudson locals Grand Central - Croton-on-Hudson (Table 85): Croton is a mile beyond Harmon and the table prints 10 - 15 minute waits at Harmon (an engine change), so

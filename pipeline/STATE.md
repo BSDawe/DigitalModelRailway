@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 393). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 394). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -388,6 +388,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 394: South Bend Union Station (NYC, GTW tenant); NYC St. Louis trains over the Eads Bridge; de-dup matches row by row (Grand Central no longer doubled on Harlem trains; No. 362 once).
 - 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).
 - 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).

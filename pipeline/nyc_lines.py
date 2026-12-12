@@ -65,7 +65,8 @@ SHARE = {('new york (grand central terminal)', 'NY'): 'CN_NEW_YORK_GRAND_CENTRAL
          ('buffalo (central terminal)', 'NY'): 'NYC_BUFFALO_CENTRAL_TERMINAL_N_Y', ('buffalo (terrace station)', 'NY'): 'NYC_BUFFALO_TERRACE_STA_N_Y',
          ('chicago (central station)', 'IL'): 'NYC_CHICAGO_CENTRAL_ILL', ('chicago (la salle st station)', 'IL'): 'NYC_CHICAGO_LA_SALLE_STREET_ILL',
          ('detroit', 'MI'): 'NYC_DETROIT_MICH', ('springfield', 'MA'): 'CN_SPRINGFIELD_MASS', ('niagara falls', 'NY'): 'CN_NIAGARA_FALLS_N_Y',
-         ('suspension bridge', 'NY'): 'CN_SUSPENSION_BRIDGE_N_Y', ('jackson', 'MI'): 'NYC_JACKSON_MICH', ('harmon', 'NY'): 'NYC_HARMON_N_Y'}
+         ('suspension bridge', 'NY'): 'CN_SUSPENSION_BRIDGE_N_Y', ('jackson', 'MI'): 'NYC_JACKSON_MICH', ('harmon', 'NY'): 'NYC_HARMON_N_Y',
+         ('south bend', 'IN'): 'CN_SOUTH_BEND_IND'}   # South Bend Union Station: an NYC station the GTW uses (Brendan, 12 Dec 2026); the GTW builds it first
 _MAPX, _MAPN = {}, {}
 def _map():
     if not _MAPX:
@@ -201,6 +202,7 @@ def _cut_lakefront(name, c):
     p = CUTOFF[name]
     i = min(range(len(c)), key=lambda k: (c[k][0] - p[0]) ** 2 + (c[k][1] - p[1]) ** 2)
     return c[i:]                                                   # Collinwood ... the state line
+EADS = {'14th St to Eads Bridge', 'Eads Bridge to Relay'}   # filed with the TRRA's abandoned track, but the NYC's St. Louis trains used them: Relay, the Eads Bridge and the downtown tunnel to 14th Street (Brendan, 12 Dec 2026)
 def _graph():
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
@@ -213,7 +215,8 @@ def _graph():
         for f in T('nyc', 'cincinnati_bo_access.geojson'):        # Brendan: into Cincinnati Union Terminal over the B&O
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'bo')
         for f in T('nyc', 'trra_stlouis.geojson'):                # Brendan: the Terminal Railroad Association of St. Louis
-            if not f['properties'].get('abandoned'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
+            if f['properties']['name'] in EADS: add(ab_lines._xy(f['geometry']['coordinates']), 0.7, 'b', 'union')
+            elif not f['properties'].get('abandoned'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
         for f in T('nyc', 'boston_south_station_approach_brendan.geojson'):   # New Haven property
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'nh')
         p = os.path.join(HERE, 'traces', 'nyc', 'nyc_links.geojson')

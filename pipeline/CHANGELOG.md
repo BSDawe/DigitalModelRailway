@@ -4420,3 +4420,9 @@ SP system fixes from Brendan's review:
 
 ## Version 393 (12 Dec 2026)
 - Harbour ferries (water lines under 15 km: the West Shore ferries, the SF ferry, Arnold Transit, Pointe au Baril and others) keep the landing in their origin / destination (Brendan: the Cortlandt St. and West 42d St. ferries both read "New York" and looked like duplicates); longer sailings still name the place only.
+
+## Version 394 (12 Dec 2026)
+- South Bend: one station, Union Station (41°40'9.59"N 86°15'17.10"W, Brendan), a New York Central station used by the Grand Trunk Western. The GTW point moved there (on_build GTW_PLACES); the NYC shares its id (CN_SOUTH_BEND_IND) and station_names gives it to the NYC (OWNER_FIX).
+- St. Louis: the NYC (Big Four) trains run from Relay over the Eads Bridge and the downtown tunnel to 14th Street (Brendan); the TRRA pieces "Eads Bridge to Relay" and "14th St to Eads Bridge", filed as abandoned, are back in the NYC graph (nyc_lines EADS). Was over the bridge 1.7 km south.
+- The same train in two tables (nyc_build _plan) is matched row by row: the old key dropped the bracket, so New York (Grand Central) and New York (125th Street) were one place and Grand Central stayed doubled on the Harlem / Putnam trains (Brendan: two No. 362s). Tables 87, 87r, 91, 88, 7 and 9 now lose the doubled stretch.
+- A train printed only inside the electric zone in one table but carried beyond it by another (Nos. 301, 304, 306, 362 in Table 89) is no longer drawn as a motor train.

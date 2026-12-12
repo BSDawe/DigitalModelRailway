@@ -44,7 +44,7 @@ def emu_cols(stem, tab):
     zone = set(names[min(g, e):max(g, e) + 1]); out = {}
     for t in tab['trains']:
         st = [r['station'] for r in tab['rows'] if ab_table.cell(r.get(t['col'], ''))]
-        if st and all(n in zone for n in st): out[t['col']] = t
+        if st and all(n in zone for n in st) and (stem, t['col']) not in BEYOND: out[t['col']] = t
     return out
 _load = ab_table.load
 def _load_emu(fn):
@@ -56,6 +56,7 @@ def _load_emu(fn):
 # the same train printed in several tables over the same stretch (Brendan, 12 Dec 2026: three No. 12s and two No. 212s out of St. Louis): drawn once, from the table that times it
 # at the most stations there; the other tables keep only the station where the train goes on beyond the stretch (the join), or lose the train if it does not
 DEDUP = {}
+BEYOND = set()     # zone-only printings of a train that another table carries on beyond the zone (No. 362 Brewster - New York in Tables 87 and 89): not EMUs
 def _plan():
     import collections
     tabs = {s: _load(os.path.join(HERE, s + '.csv')) for s in STEMS}
@@ -67,21 +68,24 @@ def _plan():
             if t['col'] not in built: continue
             c = {i: ab_table.cell(r.get(t['col'], '')) for i, r in enumerate(tab['rows'])}
             c = {i: v for i, v in c.items() if v}
-            if len(c) >= 2: occ[t['num']].append((s, t['col'], {kk(tab['rows'][i]): (i, v) for i, v in c.items()}))
+            if len(c) >= 2: occ[t['num']].append((s, t['col'], [(i, kk(tab['rows'][i]), v) for i, v in c.items()]))
+    close = lambda u, w: min(min(abs(a - b) % 86400, 86400 - abs(a - b) % 86400) for a in u[:2] for b in w[:2]) <= 600
     for num, L in occ.items():
         for x in range(len(L)):
             for y in range(len(L)):
                 if x == y or L[x][0] == L[y][0]: continue
                 (sa, ca, A), (sb, cb, B) = L[x], L[y]
-                com = [k for k in A if k in B and min(min(abs(a - b) % 86400, 86400 - abs(a - b) % 86400) for a in A[k][1][:2] for b in B[k][1][:2]) <= 600]
-                if len(com) < 2: continue
-                ia = sorted(A[k][0] for k in com); ib = sorted(B[k][0] for k in com)
-                na = sum(ia[0] <= i <= ia[-1] for i, _ in A.values()); nb = sum(ib[0] <= i <= ib[-1] for i, _ in B.values())
+                # row by row: the bracket is dropped from the place, so New York (Grand Central) and New York (125th Street) share a key (the two No. 362s, Brendan 12 Dec 2026)
+                ia = sorted(i for i, k, v in A if any(k == k2 and close(v, v2) for _, k2, v2 in B))
+                ib = sorted(i for i, k, v in B if any(k == k2 and close(v, v2) for _, k2, v2 in A))
+                if len({k for i, k, v in A if i in ia}) < 2 or len(ib) < 2: continue
+                if (sb, cb) not in emu_cols(sb, tabs[sb]): BEYOND.add((sa, ca))
+                na = sum(ia[0] <= i <= ia[-1] for i, _, _ in A); nb = sum(ib[0] <= i <= ib[-1] for i, _, _ in B)
                 if (nb, sb) < (na, sa): continue            # B is the fuller timing (ties: the later file keeps): drop the stretch from A
                 lo, hi = ia[0], ia[-1]
-                before = any(i < lo for i, _ in A.values()); after = any(i > hi for i, _ in A.values())
+                before = any(i < lo for i, _, _ in A); after = any(i > hi for i, _, _ in A)
                 keep = ({lo} if before else set()) | ({hi} if after else set())
-                DEDUP.setdefault((sa, ca), set()).update(i for i, _ in A.values() if lo <= i <= hi and i not in keep)
+                DEDUP.setdefault((sa, ca), set()).update(i for i, _, _ in A if lo <= i <= hi and i not in keep)
 def _load_dd(fn):
     tab = _load_emu(fn); stem = os.path.basename(fn)[:-4]
     for (s, c), rows in DEDUP.items():
