@@ -67,6 +67,8 @@ Last updated 8 December 2026 (Version 382).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
+- [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
 - [ ] Boat landings the same way (Brendan, 2 Dec 2026, queued): in cities with both rail stations and steamer landings, a landing named "City (Pier)" shows only the pier at close zoom ("CPR Pier B-C" for the Vancouver CP pier, Brendan 2 Dec 2026; "Union Pier", "C.N. dock", "CPR Steamship Terminal", "Black Ball Terminal"), the city when zoomed out. station_names.py leaves landings alone now (water gids skipped): list the landings affected at the fix and check with Brendan.
 - [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] Region loading (scaling step 2, from the 26 Nov 2026 plan; step 1, the on_build part split, done V230): the page loads a region's lines when it is viewed, so start-up depends on the view, not the continent; with it, the list and station boards scoped to the view.
@@ -317,4 +319,3 @@ Each runs to an International Boundary point (time estimated) or to the last Can
   Stuart Island that Tuesday (bu6a) and no Lady Cynthia: a special that week, or Route 6 run by the Cynthia? (2) Wed July 7 special afternoon Bowen: Vancouver 2.00 p.m., back from
   Bowen 6 and 9 p.m. (not on the map). Harbour Navigation Wigwam Inn excursions Tue-Thu July 6-8: Gore Ave. Dock 10 a.m. and 2 p.m., leave the Inn 3 and 6 p.m. ("two hours each
   way"); the map's weekday pattern is one boat (Scenic) up 10.00 and 5.30, down 7.00 a.m. and 2.00 p.m. Specials for those three days, or the summer weekday pattern?
-- [ ] Milwaukee Road Chicago - Minneapolis (milwmw1, trains 101 / 104 among them) shows no track of its own between Brookfield and St. Paul: CP Table 108's Mountaineer (skjcp13, sk_build), from the North Western Terminal, is routed over the Milwaukee Road there and draws it in CP colour, so the Milwaukee line counts it as shared. Which route did the Mountaineer take Chicago - St. Paul in 1948 (C&NW? Soo Line?) (Brendan, 12 Dec 2026). Not a V386 change: the parts were already so.

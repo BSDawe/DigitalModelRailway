@@ -94,7 +94,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   - V387: Troy dropped from the Table 7 / 9 line (Brendan: No. 1 was drawn to Troy: every train was, the Troy row being between Rensselaer and Albany); Cleveland by the CUT
     approach and Short Line; MC Air Line out (Table 28 by Kalamazoo); trackage rights in the owner's colour (IC Kensington - Kankakee etc.); no IT bridge at St. Louis (Brendan will tidy St. Louis).
   - Chicago La Salle Street: only the NYC's trains so far (37 trips); the Rock Island (and its suburban trains) and the Nickel Plate used it too and are not built.
-  - V389: electric-zone trains drawn as EMUs: Table 89's 153 Harlem locals, 14 Hudson locals of Table 85.
+  - V389 / V390: electric-zone trains drawn with the motor-train icon (EMUs; labels unchanged, Brendan): Table 89's 153 Harlem locals, 14 Hudson locals of Table 85.
   - [ ] Doubtful: the ~90 Hudson locals Grand Central - Croton-on-Hudson (Table 85): Croton is a mile beyond Harmon and the table prints 10 - 15 minute waits at Harmon (an engine change), so
     they are drawn as locomotive-hauled. EMUs to Croton instead? Table 87's Harlem trains all run beyond White Plains (none in the zone).
   - V389: one train, one drawing: where the same number is printed in several tables over the same stretch (Big Four St. Louis - Indianapolis in Tables 13 / 14 / 15 / 16, etc.), the

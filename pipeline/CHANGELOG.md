@@ -4408,3 +4408,6 @@ SP system fixes from Brendan's review:
 - The same NYC train printed in several tables over the same stretch is drawn once (Brendan: three 12s and two 212s out of St. Louis): nyc_build._plan keeps the table timing it at
   the most stations and leaves the others the junction station only (81 train-table pairs, Big Four St. Louis - Indianapolis - Cleveland / Cincinnati / Detroit, the main line
   and Lake Shore, Harlem and Chatham, B&A branches).
+
+## Version 390 (12 Dec 2026)
+- The NYC electric-zone trains of V389 keep their labels as before (no "Electric train" name; Brendan: other electric trains exist, these are the only EMUs): drawn with the motor-train icon only.

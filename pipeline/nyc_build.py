@@ -51,7 +51,7 @@ def _load_emu(fn):
     tab = _load(fn); stem = os.path.basename(fn)[:-4]
     for c, t in emu_cols(stem, tab).items():
         t['kind'] = 'motor'
-        t['note'] = ((t.get('note') or '') + ' Runs only inside the electric zone: drawn as an electric multiple-unit train (Claude, by Brendan\'s rule, 12 Dec 2026).').strip()
+        t['note'] = ((t.get('note') or '') + ' Runs only inside the electric zone: an electric multiple-unit train, drawn as a motor train (Brendan, 12 Dec 2026).').strip()
     return tab
 # the same train printed in several tables over the same stretch (Brendan, 12 Dec 2026: three No. 12s and two No. 212s out of St. Louis): drawn once, from the table that times it
 # at the most stations there; the other tables keep only the station where the train goes on beyond the stretch (the join), or lose the train if it does not
@@ -105,7 +105,7 @@ def spec(stem):
     m = re.match(r'on_(?:nycfull_|pe_|ple_)(?:t|mc)0*(\d+)([a-z]*)', stem)
     short = o.get('short') or ('NYC Table ' + m.group(1) + m.group(2).replace('r', '').replace('a', 'a'))
     names = {t['col']: t['name'] for t in tab['trains'] if t.get('name')}
-    for c in emu_cols(stem, tab): names.setdefault(c, 'Electric train')
+    for c in emu_cols(stem, tab): names.setdefault(c, '')     # labelled as before (no name); only the motor-train drawing (Brendan, 12 Dec 2026)
     leg = dict(csv=fn, **{k: o[k] for k in ('a', 'b') if o.get(k)})
     rail = 'dm' if stem == 'on_nycfull_t036' else 'nycus'
     if rail == 'dm': leg['a'] = 'Bay City'; a = 'Bay City'
