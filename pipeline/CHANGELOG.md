@@ -4414,3 +4414,6 @@ SP system fixes from Brendan's review:
 
 ## Version 391 (12 Dec 2026)
 - Mixed-only lines (V383, drawn thin) no longer thin the track they share with passenger lines (Brendan: Woodstock - Zorra, CP Table 69a's mixed train on the Toronto - Detroit trains' track, was drawn as mixed): the page grids the passenger lines' track near the mixed-only lines and splits each mixed run where it lies on it (page_template.html, after TRACK).
+
+## Version 392 (12 Dec 2026)
+- West Shore ferries (Brendan: duplicates): sailings leaving at the same time are one sailing, on the union of its trains' days (they had been split by day pattern, and doubled where Tables 79 and 80 print the same train): 147 sailings -> 121.

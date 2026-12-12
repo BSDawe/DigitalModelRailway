@@ -50,14 +50,16 @@ for k in ('c', 'w'):
         st = [slip, wee] if d == 0 else [wee, slip]
         st = [dict(s, chain=(0.0 if i == 0 else r[-1][2]), mile=round((0.0 if i == 0 else r[-1][2]) / MI, 1), kml='', xy=[s['lon'], s['lat']]) for i, s in enumerate(st)]
         trips = []; seen = {}
-        for t0, t1, sv, train, fn in sorted(out[k + str(d)]):
-            if (t0, sv) in seen: seen[(t0, sv)]['with'].append(train); continue
-            seen[(t0, sv)] = dict(t0=t0, t1=t1, sv=sv, **{'with': [train]})
+        for t0, t1, sv, train, fn in sorted(out[k + str(d)]):     # one sailing per departure time, on every day any of its trains runs (Brendan, 12 Dec 2026: duplicates)
+            if t0 in seen:
+                x = seen[t0]; x['t1'] = min(x['t1'], t1); x['with'].append(train)
+                x['sv'] = 'W_' + ''.join('1' if a == '1' or b == '1' else '0' for a, b in zip(x['sv'][2:], sv[2:])); continue
+            seen[t0] = dict(t0=t0, t1=t1, sv=sv, **{'with': [train]})
         for x in seen.values():
             t0, t1 = x['t0'] - 10800, x['t1'] - 10800
             if t0 < 0: t0 += 86400; t1 += 86400
             note = (f"West Shore ferry, {st[0]['name']} - {st[1]['name']}: leaves {hm(x['t0'])}, arrives {hm(x['t1'])} (Eastern standard time; "
-                    f"{'the slip time printed' if d == 0 else 'the slip arrival printed'}, the other end estimated), with {', '.join(x['with'])}. Shown in Pacific time.")
+                    f"{'the slip time printed' if d == 0 else 'the slip arrival printed'}, the other end estimated), with {', '.join(dict.fromkeys(x['with']))}. Shown in Pacific time.")
             trips.append(dict(id=f"NYCF-{k.upper()}{d}-{x['t0'] // 3600:02d}{x['t0'] % 3600 // 60:02d}-{x['sv'][2:]}", num='', name='West Shore ferry', svc=x['sv'], dir=0,
                               stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
         key = f'nycf_{k}{d}'
