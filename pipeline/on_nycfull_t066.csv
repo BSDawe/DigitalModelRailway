@@ -1,0 +1,16 @@
+# New York Central (St. Lawrence Division) Table 66, "De Kalb Junction - Ogdensburg", Official Guide, April 25, 1948, page 210 (scan og1948_mc/t66_p210.png). FULL, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern Standard time. Every column headed ● (Motor car) and † (daily except Sunday).
+# EXPLANATION OF SIGNS (page 210, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. d Stops on signal to leave passengers from Watertown and
+# points beyond. f Stops on signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops to discharge passengers only. k Saturday only. s Stops Sunday only.
+# ■ Via Rome and Richland. ◆ Does not carry baggage. ♯ Via Syracuse. ● Motor car. ♮ Monday only. + Coupon stations.
+#train col=No91 num=91 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+#train col=No93 num=93 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+#train col=No97 num=97 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+#train col=No90 num=90 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+#train col=No92 num=92 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+#train col=No96 num=96 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=motor note="● Motor car."
+mile,station,principal,prov,tz,No91,No93,No97,No90,No92,No96
+0,DeKalb Junction,1,NY,E,lv 8.30a[†],lv 2.25p[†],lv 4.05p[†],ar 8.00a,ar 1.45p,ar 3.55p
+7,Rensselaer Falls,0,NY,E,8.46a,2.38p,4.18p,7.47a,1.27p,3.42p
+12,Heuvelton,0,NY,E,8.59a,2.47p,4.27p,7.38a,1.18p,3.33p
+19,Ogdensburg,1,NY,E,ar 9.15a,ar 3.05p,ar 4.45p,lv 7.25a[†],lv 1.05p[†],lv 3.20p[†]

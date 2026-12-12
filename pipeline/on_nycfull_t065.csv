@@ -1,0 +1,45 @@
+# New York Central (St. Lawrence Division) Table 65, "Utica, Carthage, Philadelphia and Ogdensburg", Official Guide, April 25, 1948, page 210 (Brendan's scan, private repo scans/og1948_mc/t65_p210.png).
+# FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern Standard time. Miles from Utica. Carthage and Philadelphia print arr. / lve. lines (one row).
+# Note A (printed): Alexandria Bay (7 miles from Redwood) may be reached by bus and taxi service. Passengers will be met upon notice to ticket agent at Redwood.
+# No. 80 "Operates via Watertown" between Philadelphia (9.15 p.m.) and Carthage (10.50 p.m.): entered with those two times only (the Watertown leg is Tables 69 / 70).
+# EXPLANATION OF SIGNS (page 210, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. d Stops on signal to leave passengers from Watertown and
+# points beyond. f Stops on signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops to discharge passengers only. k Saturday only. s Stops Sunday only.
+# ■ Via Rome and Richland. ◆ Does not carry baggage. ♯ Via Syracuse. ● Motor car. ♮ Monday only. + Coupon stations.
+# UNSURE: No. 11 (§, Utica 12.15 - Remsen 12.51 p.m.) is the Sunday Adirondack train to Lake Clear / Malone (on_nyc_t018.csv / t019, built): check, don't double it. 40 "Does not carry baggage" (printed in its column).
+#train col=No59 num=59 dir=down days=daily kind=passenger
+#train col=No67 num=67 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No11 num=11 dir=down days="Sun" kind=passenger links="same 11 on_nyc_t018 (Adirondack, to Malone / Montreal)?"
+#train col=No75 num=75 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No41 num=41 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="from 41 (Table 67 / 69)?"
+#train col=No57 num=57 dir=down days="Sun" kind=passenger
+#train col=No58 num=58 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No56 num=56 dir=up days="Sun" kind=passenger
+#train col=No40 num=40 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Does not carry baggage."
+#train col=No72 num=72 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No80 num=80 dir=up days=daily kind=passenger note="Operates via Watertown (Philadelphia - Watertown - Carthage)."
+mile,station,principal,prov,tz,No59,No67,No11,No75,No41,No57,No58,No56,No40,No72,No80
+0,Utica,1,NY,E,lv 4.00a[*],lv 8.45a[†],lv 12.15p[§],lv 12.25p[†],,lv 3.35p[§],ar 9.30a,ar 10.55a,,ar 5.35p,ar 1.00a
+6,Marcy,0,NY,E,-,8.54a,f12.24p,f12.34p,,f3.46p,f9.20a,f10.46a,,f5.23p,-[d]
+11,Stittville,0,NY,E,-,9.01a,f12.30p,12.41p,,3.53p,9.14a,10.40a,,5.17p,-[d]
+13,Holland Patent,0,NY,E,-,9.07a,f12.32p,12.46p,,f3.59p,9.07a,10.36a,,5.13p,-[d]
+17,Barneveld,0,NY,E,-,9.17a,f12.38p,12.58p,,f4.07p,9.00a,10.29a,,5.07p,-[d]
+18,Trenton Falls,0,NY,E,-,-,-,f1.02p,,-,f8.56a,-,,-,-[d]
+22,Remsen,1,NY,E,4.43a,9.33a,ar 12.51p,1.15p,,4.20p,8.50a,10.18a,,4.57p,12.20a
+29,Alder Creek,0,NY,E,-,9.47a,,1.29p,,f4.30p,8.40a,f10.07a,,4.46p,-[d]
+35,Boonville,0,NY,E,5.06a,10.00a,,1.45p,,4.41p,8.29a,9.57a,,4.35p,12.01a
+43,Port Leyden,0,NY,E,-,10.14a,,1.58p,,4.54p,8.17a,9.45a,,4.22p,-[d]
+45,Lyons Falls,0,NY,E,5.26a,10.20a,,2.04p,,5.01p,8.12a,9.40a,,4.15p,11.42p
+52,Glenfield,0,NY,E,f5.36a,10.30a,,2.14p,,f5.13p,8.02a,9.30a,,4.02p,-[d]
+59,Lowville,0,NY,E,5.52a,10.49a,,2.36p,,5.29p,7.49a,9.18a,,3.50p,11.19p
+66,Castorland,0,NY,E,-,11.00a,,2.47p,,f5.40p,7.38a,9.07a,,3.30p,f11.04p
+71,Deer River,0,NY,E,-,11.07a,,2.54p,,f5.48p,f7.31a,9.00a,,3.22p,-[d]
+75,Carthage,1,NY,E,ar 6.13a / lv 6.28a,ar 11.18a,,ar 3.02p,,ar 5.58p,lv 7.25a[†],lv 8.53a[§],,lv 3.15p[†],lv 10.50p
+88,Philadelphia,1,NY,E,ar 7.02a / lv 7.02a,,,,lv 5.30p[†],,,,ar 12.15p,,ar 9.15p
+93,Rivergate,1,NY,E,-,,,,f5.40p,,,,f12.03p,,-
+96,Theresa,0,NY,E,7.19a,,,,5.45p,,,,11.59a,,9.01p
+102,Redwood,0,NY,E,7.35a,,,,5.56p,,,,11.45a,,8.51p
+109,Oakvale,0,NY,E,-,,,,-,,,,-,,-
+113,Hammond,0,NY,E,7.57a,,,,6.16p,,,,11.00a,,8.32p
+119,Brier Hill,0,NY,E,8.08a,,,,6.25p,,,,10.27a,,8.23p
+124,Morristown,1,NY,E,8.20a,,,,6.35p,,,,10.15a,,8.14p
+135,Ogdensburg,1,NY,E,ar 8.45a,,,,ar 7.00p,,,,lv 9.45a[†],,lv 7.55p[*]

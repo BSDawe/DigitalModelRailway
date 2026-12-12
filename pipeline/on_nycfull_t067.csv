@@ -1,0 +1,16 @@
+# New York Central (St. Lawrence Division) Table 67, "Philadelphia - Clayton", Official Guide, April 25, 1948, page 210 (scan og1948_mc/t67_p210.png). FULL, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern Standard time. Miles from Philadelphia.
+# EXPLANATION OF SIGNS (page 210, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. d Stops on signal to leave passengers from Watertown and
+# points beyond. f Stops on signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops to discharge passengers only. k Saturday only. s Stops Sunday only.
+# ■ Via Rome and Richland. ◆ Does not carry baggage. ♯ Via Syracuse. ● Motor car. ♮ Monday only. + Coupon stations.
+#train col=No49 num=49 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No45 num=45 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No46 num=46 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No50 num=50 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,prov,tz,No49,No45,No46,No50
+0,Philadelphia,1,NY,E,lv 1.20p[†],lv 7.20a[†],ar 10.30a,ar 4.30p
+6,Rivergate,1,NY,E,f1.30p,f7.30a,f10.20a,f4.17p
+10,Stroughs,0,NY,E,-,-,-,-
+12,Orleans Corners,0,NY,E,-,-,-,-
+15,LaFargeville,0,NY,E,2.00p,7.44a,9.50a,3.50p
+22,Clayton,1,NY,E,ar 2.15p,ar 8.00a,lv 9.30a[†],lv 3.30p[†]
