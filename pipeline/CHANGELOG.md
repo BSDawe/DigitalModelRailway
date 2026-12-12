@@ -4377,3 +4377,14 @@ SP system fixes from Brendan's review:
 - Richelieu cruise (csrc) redrawn as out and back (Brendan): one line Montreal - Quebec - Murray Bay - Tadoussac - Ha Ha Bay - Chicoutimi; out Mon 5 - Tue 6 (no calls at
   Murray Bay or Ha Ha Bay), back Wed 7 - Sun 11 as one dated sailing lying at Tadoussac, Murray Bay and Quebec between legs. The page carries dated sailings up to eight days
   (STATE.md had said three: corrected).
+
+## Version 386 (12 Dec 2026)
+- The New York Central system in the United States (Brendan's NYC build-out, 11 Dec 2026): nyc_build.py / nyc_lines.py build the transcribed Official Guide tables
+  (on_nycfull_*, on_pe_t024, on_ple_t172/173; Tables 5 - 152): 62 lines, Lake Shore, main line, Boston & Albany, Big Four, Michigan Central in Michigan, Ohio Central,
+  St. Lawrence Division, West Shore, Harlem, Hudson and Putnam locals, P&E, P&LE, and the D&M Bay City - Alpena (NYC grey for now). Track from tools/nyc_import.py (both NYC
+  KMZs) and Brendan's terminal tracks (Cleveland Union Terminal Co. and east access, B&O into Cincinnati Union Terminal, TRRA St. Louis, Boston South Station approach);
+  terminals by Brendan's points (Cleveland, Cincinnati, Columbus, Indianapolis, St. Louis, Boston South Station). Not built again: trains already on the map via Ontario,
+  Table 53, Table 65's No. 11; Table 60 waits for Brendan. Straight estimates and open items: NYC_CHECK.md ("The NYC build").
+- nyc_ferry_build.py: the West Shore ferries Cortlandt St. / West 42d St. - Weehawken as boats (Brendan), sailings from the printed slip times, crossings estimated.
+- electrified.py: Grand Central - North White Plains and Linndale - Collinwood (Brendan). TH&B: the Buffalo (Terrace Station) times of the pool trains (Brendan's check).
+- on_mc_t028/037/042 renamed on_nycfull_mc028/037/042 (kept out of on_build's glob).

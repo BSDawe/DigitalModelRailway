@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 10 December 2026 (Version 385). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 386). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -386,6 +386,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 386: the New York Central system in the United States (nyc_build: 62 lines from the full Official Guide tables, Big Four, MC, B&A, P&E, P&LE; West Shore ferries as boats; Harlem and Cleveland electric zones; TH&B Terrace Station times).
 - 385: Richelieu cruise as one out-and-back sailing (Mon - Tue out, Wed - Sun back).
 - 384: Catalina steamer on its 1948 time table; S.S. Richelieu Saguenay cruise; the Bateaux Blancs named (St. Lawrence, Tadoussac, Quebec in rotation).
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.

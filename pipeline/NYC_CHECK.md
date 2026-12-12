@@ -66,6 +66,23 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - [ ] The last key sign printed like a sharp sign, entered as "Stops only to receive Pullman car passengers".
 - [ ] Second trains under double rules: 643 (Toledo - Elkhart, in the 57 column), 641 (Elkhart - Chicago, in the 41 column).
 
+## The NYC build (nyc_build.py, nyc_lines.py, nyc_ferry_build.py; Claude, 12 Dec 2026)
+
+- 62 lines (one per table or table half) and four ferry lines (Cortlandt St. / West 42d St. - Weehawken, both ways: boats, Brendan's ruling). Track: tools/nyc_import.py
+  (both NYC KMZs, 4,600 pieces; the Herkimer old alignment kept: the main line in 1948), Brendan's terminal tracks, and the track already on the map (shared, not redrawn).
+- Not built: Tables 6 / 11 and the through trains 8, 17, 35, 39, 40, 44, 47, 48, 50, 51 of Tables 7 / 9 (on the map already via Ontario); Table 53; Table 65's No. 11;
+  Table 36's NYC 337 / 338 (Table 42's). Table 45 Ashtabula - Youngstown only; Table 90 from Sedgwick Ave. (the Hudson connecting rows left out).
+- [ ] Table 60 (Lake Clear Jct. - Lake Placid shuttles 101 - 112) NOT built: the Lake Placid connections already drawn (on_nyc_t019.csv, V211: C2 / C4 / C5 / C11, from the
+  Adirondack table) run at other times (e.g. 109 Lake Clear 9.45 vs C4 9.27). Replace the V211 connections with Table 60's trains?
+- [ ] Straight estimates (track not in the KMZs): Fostoria - Toledo (Big Four, Tables 14 / 19, 33 mi), Toledo - Dunbridge (Ohio Central, 13 mi), Richville - Saginaw (MC,
+  10 mi), Peoria - Pekin (P&E over the P&PU?, 8 mi), Mahomet - Champaign (P&E, 10 mi), Mount Marion - Saugerties (West Shore, 3 mi), and the D&M Bay City - Alpena
+  (no D&M track: straight lines between the towns). Short gaps closed by Claude (dashed): Dayton Union Station (0.6 km), Anderson, Ind. (0.9 km); solid: Urbana (0.1 km),
+  Cincinnati B&O approach ends (0.8 and 1.1 km, Brendan's "gap filled").
+- [ ] The D&M is drawn in NYC grey for now: a colour of its own wanted.
+- Points by Claude (approximate): the Cortlandt St. and West 42d St. ferry slips, Sedgwick Ave., the P&LE station at Pittsburgh, Collinwood (east end of the Cleveland
+  electrification). Ferry crossing times estimated (10 min from 42d St., 15 from Cortlandt St.; the slip times are printed).
+- Electric (electrified.py): Grand Central - North White Plains (Harlem), Linndale - Collinwood (Cleveland), as well as Grand Central - Harmon.
+
 ## Decisions for Brendan (answered 11 Dec 2026)
 
 1. 12 / 212 and 11 / 111: sections of one Southwestern Limited (New York-Boston and Texas-Oklahoma sections, as printed in the columns). 97 joins 63 at Albany: taken as yes with 2.
