@@ -87,6 +87,22 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   (39°6'35.97"N 84°32'17.86"W) joint, seven railways (union colour); Boston South Station (42°21'7.25"N 71°3'18.55"W) and its final approach (traces/nyc/boston_south_station_approach_brendan.geojson)
   New Haven property; St. Louis Union Station (38°37'44.67"N 90°12'27.89"W) a 15-railway consortium (union); Indianapolis Union Station (39°45'44.94"N 86°9'34.73"W) NYC and PRR jointly (union).
 
+- Brendan's answers (11 Dec 2026, evening):
+  - No. 443 (Friday July 2) and No. 442 (Monday July 5): as entered. Holiday-only stops stay no-stop cells: Monday July 5 is not a holiday except where a table names it.
+  - Table 80 / 79 New York rows (Cortlandt St., West 42d St.): connecting passenger ferries to Weehawken, NOT train ferries: drawn as boats, the trains start / end at Weehawken.
+  - Table 36: the D&M Nos. 1 / 12 Bay City - Alpena are built as the D&M (connections with the NYC at Bay City).
+  - Table 58: No. 49 runs on to Buffalo (drawn by the Niagara branch Niagara Falls - North Tonawanda).
+  - Table 65 No. 11: identical to No. 11 in on_nyc_t018.csv (Utica 12.15 - Remsen 12.51, Sunday): not built again.
+  - Table 70 No. 801: it fits No. 80 exactly (Table 69: No. 80 Philadelphia 9.18 - Watertown 9.50 p.m.; 801 Watertown 10.10 - Carthage 10.45; Table 65: No. 80 leaves Carthage 10.50): read as No. 80's leg via Watertown under its own number. Table 65's No. 80 is split at Carthage / Philadelphia so it is not drawn straight across.
+  - Table 79: No. 502's Sunday (§) sub-column runs on Monday July 5.
+  - Table 45: Pittsburgh is a connection (P&LE Table 172 trains); Buffalo - Erie - Ashtabula are Tables 5 / 10: Table 45 is built Ashtabula - Youngstown only, joined by number at Ashtabula.
+  - Table 87 No. 10: the ♮ "Monday only" reading is right.
+  - Table 89 No. 426: the White Plains (North Sta.) cell is signs (♮, w), no time.
+  - Table 85: w = stops July 5 only (No. 106 as entered); No. 208's lower cells read from Brendan's crop (High Bridge w, Morris Heights no stop: fixed).
+- Terminals and access track (Brendan, 11 Dec 2026): Columbus Union Station, joint NYC / PRR (union), 39 58 16.87 N, 83 00 2.07 W (in nyc_terminal_points_brendan.geojson).
+  Cincinnati Union Terminal reached over B&O track (traces/nyc/cincinnati_bo_access.geojson; short straight gap filled). St. Louis: the Terminal Railroad Association of St. Louis
+  (Brendan's two KMZs, private traces/nyc/; public traces/nyc/trra_stlouis.geojson, abandoned pieces flagged) and his Union Station / NYC bridge-side access trace.
+
 - Cleveland track (Brendan, 11 Dec 2026; private traces/nyc/cleveland_cut_tracks_brendan.geojson): the Cleveland Union Terminals Co. terminal tracks (west end towards Linndale, through the terminal) and the NYC access from the east parallel to the NKP (towards Collinwood), which was missing. The two lines meet within about 3 m. Both lie in the Collinwood - Linndale electric zone.
 
 - NYC electrified zones in 1948 (Brendan, 11 Dec 2026), for electrified.py at the build: Grand Central - North White Plains (Harlem), Grand Central - Harmon (Hudson), and Collinwood - Linndale (Cleveland Union Terminal).

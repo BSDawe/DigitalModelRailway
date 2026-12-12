@@ -10,15 +10,15 @@
 # EXPLANATION OF SIGNS (page 212, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. a Daily by connecting train. e Passenger must hold reserved seat. f Stops on signal
 # to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. n Connection for Ottawa made at Montreal West. u By connecting
 # train. x Friday only. ■ Saturday and Sunday only. ⊡ Ferry service is operated between Newburgh and Beacon throughout the year. + Coupon stations. STANDARD - Eastern time.
-# UNSURE: which 502 sub-column runs on Monday July 5 (entered: the k one, as a Saturday-type day); the 509 / 528 sub-columns are † (weekdays) and § (Sunday), the rest daily.
+# Brendan (11 Dec 2026): on Monday July 5 the Sunday (§) sub-column of 502 runs. (Was UNSURE.); the 509 / 528 sub-columns are † (weekdays) and § (Sunday), the rest daily.
 #train col=No537 num=537 dir=down days="Fri" kind=passenger note="First trip June 18. Last trip September 3. Friday only."
 #train col=No501 num=501 dir=down days="Mon,Sat,Sun" kind=passenger note="First trip June 19, last September 4. WILL NOT RUN SUNDAY JULY 4, BUT WILL RUN MONDAY JULY 5 (and September 6). Saturday and Sunday (■)."
 #train col=No509w num=509 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York - Kingston weekday sub-column; Kingston - Oneonta daily."
 #train col=No509s num=509 dir=down days="Sun" kind=passenger note="New York - Kingston Sunday sub-column."
 #train col=No528w num=528 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
 #train col=No528s num=528 dir=up days="Sun" kind=passenger
-#train col=No502k num=502 dir=up days="Mon,Sat" kind=passenger note="First trip June 19, last September 4. Will not run July 4, but will run JULY 5 and September 6. Saturday sub-column (k), also Monday July 5."
-#train col=No502s num=502 dir=up days="Sun" kind=passenger note="First trip June 19, last September 4. WILL NOT RUN SUNDAY JULY 4. Sunday sub-column (§): Sunday July 11 only."
+#train col=No502k num=502 dir=up days="Sat" kind=passenger note="First trip June 19, last September 4. Will not run July 4, but will run JULY 5 and September 6. Saturday sub-column (k)."
+#train col=No502s num=502 dir=up days="Mon,Sun" kind=passenger note="First trip June 19, last September 4. WILL NOT RUN SUNDAY JULY 4. Sunday sub-column (§): Sunday July 11, and Monday July 5 (Brendan, 11 Dec 2026)."
 #train col=No538 num=538 dir=up days="Sun" kind=passenger note="First trip June 20, last August 29 (also September 6). Sunday only: July 4 and July 11."
 mile,station,principal,prov,tz,No537,No501,No509w,No509s,No528w,No528s,No502k,No502s,No538
 -3,New York (Cortlandt Street),1,NY,E,lv 4.45p[x],lv 6.50a[k],,,,,,,

@@ -80,6 +80,22 @@
      39.762483
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Columbus Union Station",
+    "owner": "union",
+    "note": "Columbus Union Station: joint NYC (Big Four) and PRR station (union colour)",
+    "source": "Brendan, 11 Dec 2026: 39 58 16.87 N, 83 00 2.07 W"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.000575,
+     39.971353
+    ]
+   }
   }
  ]
 }

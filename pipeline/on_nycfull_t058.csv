@@ -7,7 +7,7 @@
 # h Stops regularly, but only to receive passengers. i Stops on signal only to discharge passengers. k Saturday only. s Stops Sunday only. y Makes regular stop Sunday, also stops on signal daily to
 # discharge sleeping car passengers. z Stops on signal Sunday only to receive and discharge passengers. ● Stops Saturday only. ◆ Does not carry baggage. | Meals or refreshments. + Coupon stations.
 # STANDARD - Eastern time. (car) Rail-Auto Service available at this point.
-# UNSURE: which line No. 49 takes Niagara Falls - North Tonawanda (the Niagara branch, Table 53, or back by Lockport): the times fit the Niagara branch (25 min); the printed lower-block miles are the Lockport line's.
+# Brendan (11 Dec 2026): No. 49 runs on to Buffalo; drawn by the Niagara branch (the times fit it), Beach Ridge and Wurlitzer rows dropped. Was UNSURE: which line No. 49 takes Niagara Falls - North Tonawanda (the Niagara branch, Table 53, or back by Lockport): the times fit the Niagara branch (25 min); the printed lower-block miles are the Lockport line's.
 #train col=No49 num=49 dir=down days=daily kind=passenger links="from 51 at Rochester" note="Rochester - Lockport - Suspension Bridge - Niagara Falls - Buffalo."
 #train col=No42 num=42 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="to 38 at Rochester" note="Suspension Bridge - Rochester."
 mile,station,principal,prov,tz,No49,No42
@@ -27,9 +27,7 @@ mile,station,principal,prov,tz,No49,No42
 56.6,Lockport,1,NY,E,7.00p,5.28a
 67.3,Sanborn,0,NY,E,7.14p,4.54a
 75.7,Suspension Bridge,1,NY,E,7.30p,lv 4.40a[†]
-77.5,Niagara Falls,1,NY,E,ar 8.12p / lv -,
-78.0,Beach Ridge,0,NY,E,,
-78.1,Wurlitzer,0,NY,E,,
+77.5,Niagara Falls,1,NY,E,8.12p,
 79.0,North Tonawanda,0,NY,E,8.37p,
 80.0,Tonawanda,1,NY,E,8.48p,
 81.0,Black Rock,1,NY,E,-,
