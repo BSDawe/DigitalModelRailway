@@ -672,6 +672,36 @@ const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
   for (const r of runs) r.mixed = L.mixedOnly;
   return { L, runs };
 });
+// a mixed-only line's track that a passenger line also runs over is drawn full width (Brendan, 12 Dec 2026: Woodstock - Zorra, CP Table 69a's mixed train on the
+// track of the Toronto - Detroit trains, was drawn thin): the passenger lines' points are put in a grid, and a mixed run is split where both ends of a step are on it
+(() => {
+  const ref = TRACK.find(T => T.runs.some(r => r.pts.length > 2)); if (!ref) return;
+  const rp = ref.runs.find(r => r.pts.length > 2).pts, u = Math.hypot(rp[1].x - rp[0].x, rp[1].y - rp[0].y) / Math.max(1, Math.abs(rp[1].d - rp[0].d));
+  const C = 120 * (u || 1), key = (x, y) => Math.floor(x / C) + ',' + Math.floor(y / C), G = new Set();
+  const CC = 20000 * (u || 1), ck = (x, y) => Math.floor(x / CC) + ',' + Math.floor(y / CC), W = new Set();     // coarse cells the mixed-only lines pass through
+  for (const T of TRACK) if (T.L.mixedOnly) for (const r of T.runs) for (const p of r.pts) for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) W.add((Math.floor(p.x / CC) + a) + ',' + (Math.floor(p.y / CC) + b));
+  if (!W.size) return;
+  for (const T of TRACK) if (!T.L.mixedOnly) for (const r of T.runs) for (let i = 0; i < r.pts.length; i++) {
+    const p = r.pts[i], q = r.pts[i + 1]; if (!W.has(ck(p.x, p.y)) && !(q && W.has(ck(q.x, q.y)))) continue; G.add(key(p.x, p.y));
+    if (q) { const n = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y) / C); for (let k = 1; k < n; k++) G.add(key(p.x + (q.x - p.x) * k / n, p.y + (q.y - p.y) * k / n)); }
+  }
+  const near = (x, y) => { const i = Math.floor(x / C), j = Math.floor(y / C); for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) if (G.has((i + a) + ',' + (j + b))) return true; return false; };
+  for (const T of TRACK) {
+    if (!T.L.mixedOnly) continue;
+    const out = [];
+    for (const r of T.runs) {
+      if (!r.lods) { out.push(r); continue; }
+      let cur = null;
+      for (let i = 1; i < r.pts.length; i++) {
+        const p = r.pts[i - 1], q = r.pts[i], m = !(near(p.x, p.y) && near(q.x, q.y) && near((p.x + q.x) / 2, (p.y + q.y) / 2));
+        if (!cur || cur.mixed !== m) { cur = { ...r, mixed: m, pts: [p] }; out.push(cur); }
+        cur.pts.push(q);
+      }
+    }
+    for (const r of out) if (r.owner !== 'none' && r.pts.length > 1 && r.lods) r.lods = pieces(r.pts);
+    T.runs = out;
+  }
+})();
 
 const ctlEl = document.querySelector('.controls');
 function resize() {

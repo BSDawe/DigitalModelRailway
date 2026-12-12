@@ -4411,3 +4411,6 @@ SP system fixes from Brendan's review:
 
 ## Version 390 (12 Dec 2026)
 - The NYC electric-zone trains of V389 keep their labels as before (no "Electric train" name; Brendan: other electric trains exist, these are the only EMUs): drawn with the motor-train icon only.
+
+## Version 391 (12 Dec 2026)
+- Mixed-only lines (V383, drawn thin) no longer thin the track they share with passenger lines (Brendan: Woodstock - Zorra, CP Table 69a's mixed train on the Toronto - Detroit trains' track, was drawn as mixed): the page grids the passenger lines' track near the mixed-only lines and splits each mixed run where it lies on it (page_template.html, after TRACK).
