@@ -74,8 +74,9 @@
 #train col=AddCle425 num="" dir=down days="ex Sun" kind=passenger note="From the Additional Trains footnote: Leave Cleveland [sign?]†4 25 p.m., arrive Toledo 8 40 p.m. Printed times only; no number; sign before † not in the key."
 #train col=AddBuf200 num="" dir=down days=daily kind=passenger note="From the Additional Trains footnote: Leaves Buffalo *2 00 a.m., arrives Cleveland 7 25 a.m. Printed times only; no number."
 #train col=AddBuf150 num="" dir=down days=daily kind=passenger note="From the Additional Trains footnote: Leaves Buffalo *1 50 a.m., arrives Ashtabula 3 55 a.m. Printed times only; no number."
+# BUFFALO (Claude, 12 Dec 2026; Brendan: the long-distance trains run through, stopping only at the engine change points): a train printed on both sides of Buffalo with no time there gets the other table's Buffalo time, or (~) one estimated by miles between its printed times either side: 1 ~11.00p, 67 ~11.24p, 25 ~11.52p, 111 3.20a, 11 3.20a, 57 ~4.10a, 59 7.00a
 mile,station,principal,prov,tz,No27,No67,No25,No97,No63,No19,No111,No11,No57,No643,No75,No257,No21,No59,No35,No251,No73,No43,No51,No283,No9,No89,No5,No41,No641,No1,No65,AddCle335,AddCle425,AddBuf200,AddBuf150
-0.0,Buffalo (Cent. Term.),1,NY,E,lv 12.10a[*],lv [*] (no time printed),lv [*] (no time printed),lv 1.33a[*],lv 1.33a[*],lv 2.45a[*],lv 3.20a[■],lv 3.20a[*],lv [*] (no time printed),,,,lv 5.10a[*],lv 7.00a[‡],lv 8.05a[*],lv 8.10a[*],,lv 1.14p[*],lv 4.15p[*],lv 4.30p[*],,,lv 8.25p[*],lv 10.55p[*],,lv [*] (no time printed),lv 11.20p[*],,,lv 2.00a[*],lv 1.50a[*]
+0.0,Buffalo (Cent. Term.),1,NY,E,lv 12.10a[*],~11.24p,~11.52p,lv 1.33a[*],lv 1.33a[*],lv 2.45a[*],lv 3.20a[■],lv 3.20a[*],~4.10a,,,,lv 5.10a[*],lv 7.00a[‡],lv 8.05a[*],lv 8.10a[*],,lv 1.14p[*],lv 4.15p[*],lv 4.30p[*],,,lv 8.25p[*],lv 10.55p[*],,~11.00p,lv 11.20p[*],,,lv 2.00a[*],lv 1.50a[*]
 8.8,Bay View,0,NY,E,-,-,-,-,-,-,-,-,-,,,,-,-,-,-,,-,-,-,,,-,-,,-,-,,,,
 18.0,Derby,0,NY,E,-,-,-,-,-,-,-,-,-,,,,-,-,-,-,,-,-,-,,,-,-,,-,-,,,,
 22.1,Angola,0,NY,E,-,-,-,-,-,-,-,-,-,,,,-,-,-,-,,-,-,-,,,-,-,,-,-,,,,

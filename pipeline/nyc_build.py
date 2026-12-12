@@ -16,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ' Shown in Pacific time: three hours earlier than the Eastern standard time printed, two hours earlier than Central time.'
 SRC = 'Official Guide, April 25, 1948'
 THROUGH = {'8', '17', '35', '39', '40', '44', '47', '48', '50', '51'}       # on the map already (on_mc_t006.csv, through Ontario)
+DUPS = {'on_nycfull_t009': {'61', '143', '145'}, 'on_nycfull_t007': {'144', '62'}}   # the Montreal trains' New York - Troy runs, already drawn by the D&H (9, 34, 35, 10) and the Rutland (51) (Brendan, 12 Dec 2026)
 SKIPF = {'on_nycfull_t006', 'on_nycfull_t011', 'on_nycfull_t007x', 'on_nycfull_t009x', 'on_nycfull_t060'}
 FIRST = ['on_nycfull_t005', 'on_nycfull_t010', 'on_nycfull_t007', 'on_nycfull_t009', 'on_nycfull_t012', 'on_nycfull_t008', 'on_nycfull_t013', 'on_nycfull_t013r',
          'on_nycfull_t015', 'on_nycfull_t015r', 'on_nycfull_t018', 'on_nycfull_t018r', 'on_nycfull_t016', 'on_nycfull_t021', 'on_nycfull_t021r', 'on_nycfull_t014', 'on_nycfull_t014r',
@@ -37,6 +38,7 @@ def cols_of(stem, tab):
     for t in tab['trains']:
         if t.get('skip'): continue
         if stem in ('on_nycfull_t007', 'on_nycfull_t009') and t['num'] in THROUGH: continue
+        if t['num'] in DUPS.get(stem, ()): continue
         if stem == 'on_nycfull_t036' and t['num'] not in ('1', '12'): continue
         out.append(t['col'])
     return out

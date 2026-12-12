@@ -83,6 +83,16 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   electrification). Ferry crossing times estimated (10 min from 42d St., 15 from Cortlandt St.; the slip times are printed).
 - Electric (electrified.py): Grand Central - North White Plains (Harlem), Linndale - Collinwood (Cleveland), as well as Grand Central - Harmon.
 
+- Brendan, 12 Dec 2026 (after V386):
+  - The Montreal trains' New York - Troy runs in Tables 7 / 9 duplicate the D&H and Rutland lines already drawn: NYC 61 Montreal Limited (= D&H 9), 143 / 144 The Laurentian (= D&H 35 / 34),
+    145 Mount Royal (= Rutland 51), 62 (Troy 3.05 a.m. - New York 6.20, = D&H 10) left out of the NYC build.
+  - [ ] Still doubled on the map (on_build): three trains reach Grand Central at 6.20 a.m. from Troy (D&H 8, D&H 10 Montreal Limited, Rutland 52 Mount Royal), and two at 7.30 p.m.
+    (D&H 34 The Laurentian, Rutland 64 Green Mountain): one train south of Troy in the NYC tables (62; 144). To consolidate in on_build: which keeps the run?
+  - Long-distance trains run through between the engine change points: where Tables 7 / 9 and 5 / 10 print a train on both sides of Buffalo but no time there, Buffalo now has the
+    other table's time or one estimated by miles (~, shown est.): 1, 67, 25, 111, 11, 57, 59 westbound; 66, 58, 12, 28, 68, 26, 2 eastbound (The Chicagoan, the Century,
+    the Pacemaker, the Commodore Vanderbilt, the Cleveland Limited, the Southwestern Limited, the New England States). They were drawn ending at Harmon etc.
+  - No. 4 (Brewster - New York) is as printed: the Harlem Division numbers its own trains from 2 up (2, 4, 6, 8 Brewster / Pawling; 10 Millerton; 14 Chatham).
+
 ## Decisions for Brendan (answered 11 Dec 2026)
 
 1. 12 / 212 and 11 / 111: sections of one Southwestern Limited (New York-Boston and Texas-Oklahoma sections, as printed in the columns). 97 joins 63 at Albany: taken as yes with 2.
