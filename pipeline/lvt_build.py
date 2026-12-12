@@ -122,10 +122,10 @@ for main_fn, ext_fn, south in (('lvt_south.txt', 'lvt_south_easton.txt', True), 
         svc = DAYS[tr['days']]
         frm, to = NAMES[rows_[0][0]], NAMES[rows_[-1][0]]
         local = len(main) < 16
-        note = (f"Trip {num}: {ST[frm][1]} {ampm(tt[0][1])} to {ST[to][1]} {ampm(tt[-1][1])} (Eastern Standard time, as printed); {DAYTXT[tr['days']]}. "
+        note = (f"Trip {re.sub(r'[bs]$', '', num)}: {ST[frm][1]} {ampm(tt[0][1])} to {ST[to][1]} {ampm(tt[-1][1])} (Eastern Standard time, as printed); {DAYTXT[tr['days']]}. "
                 + ('Through from Easton by the Easton - Bethlehem - Allentown line (track not on file: dashed). ' if ext else '')
                 + 'Lehigh Valley Transit timetable of December 15, 1946. Shown in Pacific time.')
-        trips.append(dict(id=f"LVT-{'S' if south else 'N'}{num}", num=num, name='Liberty Bell Route' + (' (local)' if local else ''), svc='W_' + svc, dir=0 if south else 1,
+        trips.append(dict(id=f"LVT-{'S' if south else 'N'}{num}", num=re.sub(r'[bs]$', '', num), name='Liberty Bell Route' + (' (local)' if local else ''), svc='W_' + svc, dir=0 if south else 1,
                           stops=rows_, motor=True, note=note))
 stations = []
 for nm in NAMES:

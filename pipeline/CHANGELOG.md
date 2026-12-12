@@ -4440,3 +4440,7 @@ SP system fixes from Brendan's review:
   run through under the same trip numbers (Brendan: an interurban; dashed straight estimates, no track on file; Easton and Bethlehem points approximate). Left out: the P&W Norristown - 69th St.
   rows (Brendan: end at Norristown), the Chestnut Hill row, the bus trips. Track and most stations: Mike Szilagyi's map (credited); Center Valley, Coopersburg, Souderton by town point,
   Center Square approximate. Monday July 5 a weekday.
+
+## Version 397 (12 Dec 2026)
+- Liberty Bell Route: northbound No. 3's x note ("Sundays 15 minutes earlier") is now modelled (Brendan: the map is a whole week): No. 3 Mon. - Sat. as printed (Center Valley 6.54, Summit Lawn 7.22,
+  Allentown 7.39 a.m.), and a Sunday trip (Summit Lawn 7.07, Allentown 7.24; Center Valley unmarked, 6.54).

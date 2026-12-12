@@ -2,12 +2,13 @@
 # same rules as lvt_south.txt (no P&W rows, no Chestnut Hill row, no "Bus, see note" trips). Days as there. AM / PM for the first time; NT = after midnight (P.M. column, 12.19 a.m.).
 # The through cars keep one pattern (daily from Norristown at :45, Sat. / Sun. at :19, the same running times): those rows were read in full and are written here by the pattern
 # where every printed time agrees. As printed: No. 6 Sellersville 7.02 - Perkasie 7.29 (27 min); No. 3's Summit Lawn and Allentown times carry x "Sundays 15 minutes earlier"
-# (entered as the weekday times); No. 36 is a bus Norristown - Lansdale, rail Lansdale - Perkasie (entered from Lansdale); No. 42: a blank column. No. 38 (Daily) and No. 40 (Daily)
+# (entered as two trips: 3 Mon. - Sat. as printed, 3s Sunday 15 minutes earlier at those two stations; Brendan, 12 Dec 2026); No. 36 is a bus Norristown - Lansdale, rail Lansdale - Perkasie (entered from Lansdale); No. 42: a blank column. No. 38 (Daily) and No. 40 (Daily)
 # run to the Sat. / Sun. pattern from Norristown 4.19 / 5.19.
 STATIONS = Norristown; Washington Square; Center Square; West Point; Wales Jct.; Lansdale; Hatfield; Souderton; Telford; Sellersville; Perkasie; Quakertown; Coopersburg; Center Valley; Summit Lawn; Allentown (L.V.T. Co.)
 1 | W | | AM | - - - - - - - - - - - - - 5.22 5.31 5.45
 2 | W | | AM | - - - - - - - 5.00 5.07 5.14 5.18 5.38 5.55 6.00 6.09 6.25
-3 | D | | AM | - - - - - - - - - - - - - 6.54 7.22 7.39
+3 | W | | AM | - - - - - - - - - - - - - 6.54 7.22 7.39
+3s | U | | AM | - - - - - - - - - - - - - 6.54 7.07 7.24
 4 | W | | AM | - - - - - 5.42 5.55 6.03 6.09 6.16 6.28 6.52 7.10 7.22 7.34 7.50
 5 | D | | AM | - - - - - - - - - - - - - 7.54 8.06 8.25
 6 | W | | AM | 5.47 6.08 6.12 6.18 6.21 6.29 6.42 6.50 6.55 7.02 7.29 7.52 8.07 8.12 8.22 8.39
