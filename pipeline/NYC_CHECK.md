@@ -242,6 +242,12 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - 16 down, 14 up trains; buses (Ellwood City, New Castle Washington St.) left out. As printed: No. 35 Coraopolis 4.48 - Glenwillard 4.51 p.m. (4.1 mi in 3 min). The through trains (17, 85, 43, 23, 79; 88, 16, 24, 26, 86)
   continue Table 45's Pittsburgh runs: join at the build.
 
+## Tables 90 and 92 (transcribed by Claude, 11 Dec 2026; not built)
+
+- Table 90 (Putnam Division, both directions): the New York - High Bridge rows are Hudson Division connecting trains (they meet the Putnam trains at High Bridge, which run to / from Sedgwick Ave.),
+  kept in the file as printed; at the build they become unnumbered connections. Nos. 105 / 102 (last trip June 12) not in the week. No. 100's Brewster - Mahopac times are train No. 502 (key y).
+- Table 92 (Highland Branch, Boston - Riverside, both directions): 35 trains, many ♯ "will not run July 5".
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.

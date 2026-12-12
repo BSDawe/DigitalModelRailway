@@ -1,0 +1,85 @@
+# New York Central (Putnam Division) Table 90, "New York, Yorktown Heights, Lake Mahopac - Brewster - Via High Bridge", Official Guide, April 25, 1948, page 222 (scans og1948_mc/t90_p222_north.png,
+# t90_p222_south.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern Standard time. Miles from Sedgwick Ave.; the New York - 125th St. - The Bronx - High Bridge rows are the
+# Hudson Division CONNECTING trains (key b, n, z, ●, p, ○), given ordering figures only: at the build they are unnumbered connections (Brendan's rule), the Putnam trains proper run Sedgwick Ave. - High Bridge -.
+# Not entered (outside the week): No. 105 (Last trip June 12, first trip September 13) and No. 102 (the same). Not entered here: 533 and 537 (Lake Mahopac - Brewster: Table 88's trains, same times).
+# EXPLANATION OF SIGNS (page 222, its own key): * Daily; † daily, except Sunday; ‡ daily, except Saturday; ¶ daily, except Monday; § Sunday only; b Hudson Division connection does not carry baggage;
+# e connecting train No. 545 leaves Lake Mahopac 6.26 p.m. daily, except Saturday and holidays - on Saturday only leaves Lake Mahopac 6.51 p.m.; f stops on signal to receive or discharge passengers;
+# h stops regularly, but only to receive passengers; i stops on signal to discharge passengers only; k Saturday only; n daily, except Sunday - on Saturday Hudson Division connection leaves Grand Central
+# Terminal 5.12 p.m.; p passengers for Putnam Division make connection at Morris Heights; w stops only May 31, July 5 and September 6; z on holidays Hudson Division connection operates eleven minutes
+# later; y train No. 100 originates at Lake Mahopac - time shown is train No. 502, arriving at Lake Mahopac 5.11 a.m.; ○ passengers for Hudson Division make connection at University Heights;
+# ⊡ No baggage handled at Sedgwick Avenue; ♮ Daily, except Saturday and Sunday; ◆ Does not carry baggage; ● On Saturday Hudson Division connection leaves Grand Central 2 minutes earlier;
+# ■ Will not run May 31, July 5 or September 6; + Coupon stations. (Read from a low-resolution strip: letters certain, wording to check.)
+#train col=No101 num=101 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="p (connection at Morris Heights)."
+#train col=No141 num=141 dir=down days="Sat" kind=passenger
+#train col=No129 num=129 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="b."
+#train col=No111 num=111 dir=down days="Sat" kind=passenger note="b. (Lake Mahopac 2.24 p.m., P M at Mahopac: ends Lake Mahopac.)"
+#train col=No151 num=151 dir=down days="Sat" kind=passenger note="b."
+#train col=No119 num=119 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. Ends Lake Mahopac."
+#train col=No155 num=155 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No153 num=153 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="b ◆. First trip June 14. Last trip September 11. Mahopac - Brewster (e) is connecting train No. 545 (Table 88)."
+#train col=No157 num=157 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No159 num=159 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No107 num=107 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆."
+#train col=No135 num=135 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆."
+#train col=No137 num=137 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆."
+#train col=No121 num=121 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆."
+#train col=No183 num=183 dir=down days="Sun" kind=passenger
+#train col=No129s num=129 dir=down days="Sun" kind=passenger note="◆. (Second column headed 129.)"
+#train col=No193 num=193 dir=down days="Sun" kind=passenger note="◆."
+#train col=No197 num=197 dir=down days="Sun" kind=passenger note="◆."
+#train col=No150 num=150 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No120 num=120 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆."
+#train col=No152 num=152 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No100 num=100 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆. First trip June 14. Last trip September 11. Originates at Lake Mahopac 5.12 a.m.; the Brewster - Mahopac times (y) are train No. 502, arriving Lake Mahopac 5.11 a.m."
+#train col=No122 num=122 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No154 num=154 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="○ ◆ (passengers for Hudson Division make connection at University Heights)."
+#train col=No104 num=104 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No630 num=630 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆. Brewster - Lake Mahopac only."
+#train col=No124 num=124 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ WILL NOT RUN JULY 5. ◆."
+#train col=No128 num=128 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="b."
+#train col=No132 num=132 dir=up days="Sat" kind=passenger note="b."
+#train col=No134 num=134 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="b."
+#train col=No108 num=108 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="b."
+#train col=No170 num=170 dir=up days="Sun" kind=passenger note="◆."
+#train col=No190 num=190 dir=up days="Sun" kind=passenger note="◆."
+#train col=No194 num=194 dir=up days="Sun" kind=passenger note="◆."
+#train col=No196 num=196 dir=up days="Sun" kind=passenger
+mile,station,principal,prov,tz,No101,No141,No129,No111,No151,No119,No155,No153,No157,No159,No107,No135,No137,No121,No183,No129s,No193,No197,No150,No120,No152,No100,No122,No154,No104,No630,No124,No128,No132,No134,No108,No170,No190,No194,No196
+-11,New York (Grand Central Terminal),1,NY,E,lv 6.24a[†],lv 11.35a[k],lv 12.04p[♮],lv 12.23p[k],lv 2.04p[k],lv 3.34p[†],lv 4.03p[♮],lv 4.19p[●],lv 4.35p[♮],lv 4.54p[♮],lv 5.27p[n],lv 6.13p[♮],lv 9.05p[†],lv 10.43p[†],lv 7.32a[§],lv 12.04p[§],lv 4.30p[§],lv 9.57p[§],ar 5.54a,ar 6.33a,ar 7.00a,ar 7.14a[z],ar 7.40a,ar 7.50a,ar 8.10a,,ar 8.22a,ar 10.12a[b],ar 4.44p[b],ar 4.44p[b],ar 7.42p[b],ar 9.04a,ar 4.44p,ar 6.22p,ar 9.16p
+-7,New York (125th Street),0,NY,E,6.34a[h],11.45a[h],12.14p,12.33p[h],2.14p,3.44p[h],4.13p,4.29p[●],4.45p[h],5.04p,5.37p[n],6.23p,9.15p,10.53p,7.42a,12.14p,4.40p[h],10.07p[b],5.43a,6.22a,6.49a,7.03a[i][z],7.29a[i],7.39a[i],7.59a,,8.11a[i],10.00a[b],4.33p[i],4.33p[i],7.30p[b],8.53a,4.33p[i],6.11p,9.04p
+-6,The Bronx (138th St.),0,NY,E,6.36a[h],11.47a[h],12.16p,12.35p[h],2.16p,3.46p[h],-,4.31p[●],-,5.06p,5.39p[n],6.25p,9.17p,-,7.44a,12.16p,4.42p[h],10.09p[b],5.40a,6.20a[i],6.47a,-,-,-,7.57a,,-,-,4.31p[i],4.31p[i],7.28p[b],-,4.31p[i],6.09p,9.02p
+-1,High Bridge (Hudson Division),1,NY,E,-,11.51a,12.20p,12.39p,2.20p,3.51p,4.21p,4.36p[●],4.51p,5.11p,5.44p[n],6.29p,9.22p,10.59p,7.49a,12.20p,4.47p,10.13p,5.35a,6.15a,6.42a,6.55a[z],7.22a,-,7.52a,,8.04a,9.53a[b],4.22p[b],4.22p[b],7.22p[b],8.46a,4.22p,6.02p,8.57p
+0,Sedgwick Ave.,1,NY,E,6.39a[†],11.48a[k],12.15p[♮],12.37p[k],2.19p[k],3.48p[†],4.18p[♮],4.33p[†],4.49p[♮],5.06p[♮],5.43p[†],6.26p[♮],9.18p[†],10.55p[†],7.54a[§],12.15p[§],4.42p[§],10.10p[§],5.28a,6.16a,6.41a,6.57a,7.22a,7.32a,7.50a,,8.04a,9.56a,4.04p,4.11p,6.38p,8.47a,4.18p,5.57p,8.47p
+1,High Bridge,1,NY,E,6.44a,11.54a,12.21p,12.42p,2.24p,3.53p,4.23p,4.38p,4.55p,5.11p,5.48p,6.31p,9.23p,11.01p,8.00a,12.21p,4.48p,10.16p,5.25a,6.13a,6.38a,6.53a,7.19a,-[w],7.47a,,8.01a,9.51a,4.01p,4.08p,6.35p,8.43a,4.13p,5.53p,8.43p
+2,Morris Heights,0,NY,E,6.46a,-,-,-,-,3.55p,-,4.41p,-,-,-,-,-,11.03p,-,-,-,-,5.23a,-,6.35a,-[w],-,7.27a,-,,-,-,-,-,-,-,-,-,-
+3,University Heights,0,NY,E,-,-,-,-,-,3.57p,-,-,-,-,-,-,-,-,-,-,-,-,-,-,6.33a,-[w],-,7.25a,-,,7.58a,-,3.59p,4.06p,-,-,-,-,-
+5,Van Cortlandt,0,NY,E,6.53a,12.02p,12.28p,12.49p,2.31p,4.01p,4.29p,4.44p,5.01p,5.18p,5.55p,6.38p,9.30p,11.08p,8.07a,12.28p,4.55p,10.23p,5.18a,6.07a,6.29a,6.47a,7.12a,7.21a,7.41a,,-,9.44a,3.55p,4.02p,6.27p,8.36a,4.07p,5.47p,8.36p
+7,Lincoln,0,NY,E,f6.58a,12.07p,12.33p,12.54p,2.36p,4.06p,4.34p,4.50p,5.06p,5.23p,6.00p,6.42p,9.35p,f11.13p,f8.12a,12.33p,5.00p,10.28p,5.14a,6.03a,6.23a,6.41a,7.07a,-[w],7.37a,,-,9.40a,f3.50p,f3.58p,f6.23p,f8.32a,f4.02p,f5.42p,f8.30p
+8,Dunwoodie,0,NY,E,7.03a,12.10p,12.37p,12.58p,2.40p,4.10p,4.38p,4.54p,5.11p,5.26p,6.05p,6.46p,9.39p,11.17p,8.16a,12.37p,5.04p,10.32p,5.10a,6.00a,6.20a,6.38a,7.03a,-[w],7.34a,,7.49a,9.37a,3.46p,3.55p,f6.20p,8.29a,3.58p,5.38p,8.27p
+10,Bryn Mawr Park,0,NY,E,7.06a,12.13p,12.40p,1.01p,2.43p,4.13p,4.42p,4.57p,5.15p,5.30p,6.08p,6.50p,9.42p,11.20p,8.19a,12.40p,5.07p,10.35p,5.07a,5.56a,6.18a,6.35a,6.59a,-[w],7.31a,,7.46a,9.33a,3.41p,3.52p,6.17p,8.26a,3.55p,5.35p,8.24p
+11,Nepperhan,0,NY,E,7.10a,12.16p,12.43p,1.04p,2.46p,4.16p,4.45p,5.00p,5.18p,5.33p,6.12p,6.53p,9.45p,11.23p,8.22a,12.43p,5.10p,10.38p,5.04a,5.53a,6.15a,6.31a,6.54a,-[w],7.28a,,-,9.30a,3.38p,3.49p,6.12p,8.22a,3.51p,5.32p,8.20p
+11.5,Gray Oaks,0,NY,E,f7.12a,12.18p,f12.45p,1.06p,2.48p,4.18p,4.48p,5.02p,5.20p,5.35p,6.14p,6.55p,9.47p,11.25p,f8.24a,f12.45p,5.12p,f10.40p,5.01a,5.51a,6.13a,6.28a,6.51a,-[w],7.26a,,7.42a,f9.28a,f3.36p,f3.47p,f6.08p,f8.19a,f3.48p,f5.29p,f8.17p
+12,Nepera Park,0,NY,E,7.14a,12.20p,f12.47p,1.08p,2.50p,4.20p,4.50p,5.04p,5.22p,5.37p,6.16p,6.57p,9.49p,f11.27p,8.26a,f12.47p,5.14p,10.42p,4.59a,5.49a,6.11a,6.26a,6.49a,-[w],7.24a,,-,9.26a,f3.34p,f3.45p,f6.07p,8.17a,3.45p,5.27p,8.15p
+13,Mount Hope,0,NY,E,7.21a,12.23p,12.50p,1.11p,2.52p,4.23p,4.54p,5.08p,5.26p,5.40p,6.19p,7.00p,9.52p,11.30p,8.29a,12.50p,5.17p,10.45p,4.56a,5.46a,6.07a,6.22a,6.45a,-[w],7.21a,,-,9.23a,3.31p,3.42p,f6.05p,8.14a,3.41p,5.24p,8.12p
+14,Chauncey,0,NY,E,7.26a,f12.25p,12.53p,f1.14p,2.55p,-,-,-[w],f5.28p,f5.43p,-,f7.03p,f9.55p,f11.33p,f8.32a,12.53p,5.20p,10.48p,f4.54a,f5.44a,f6.04a,-[w],f6.43a,-[w],f7.18a,,-,9.21a,3.28p,3.39p,6.03p,8.12a,f3.39p,f5.22p,8.10p
+15,Ardsley,0,NY,E,7.34a,12.27p,12.55p,1.16p,2.57p,4.28p,4.58p,5.12p,5.31p,5.45p,6.24p,7.05p,9.57p,11.35p,8.34a,12.55p,5.23p,10.50p,4.51a,5.41a,6.01a,6.16a,6.41a,7.01a,7.16a,,7.34a,9.18a,3.25p,3.36p,6.01p,8.10a,3.37p,5.20p,8.07p
+16,Woodlands,0,NY,E,f7.37a,f12.30p,f12.57p,f1.18p,f2.59p,-,-,f5.14p,f5.34p,f5.47p,-,f7.07p,f9.59p,f11.37p,f8.36a,f12.57p,f5.26p,f10.52p,f4.48a,-,f5.58a,-[w],f6.38a,-[w],f7.14a,,-,f9.15a,f3.23p,f3.33p,f5.59p,f8.08a,f3.35p,f5.16p,f8.05p
+17,Worthington,0,NY,E,f7.39a,f12.33p,f1.00p,f1.21p,f3.01p,-,-,f5.17p,f5.37p,f5.50p,f6.29p,f7.10p,f10.02p,f11.40p,f8.39a,f1.00p,f5.29p,f10.55p,f4.46a,5.36a,5.55a,-[w],f6.36a,-[w],f7.11a,,-,f9.13a,f3.20p,f3.31p,f5.57p,f8.06a,f3.33p,f5.13p,f8.02p
+18,Elmsford,0,NY,E,7.42a,12.36p,1.03p,1.24p,3.04p,4.35p,5.04p,5.21p,5.41p,5.55p,6.32p,7.13p,10.05p,11.44p,8.42a,1.03p,5.32p,10.58p,4.43a,5.33a,5.51a,6.10a,6.32a,6.55a,7.08a,,7.28a,9.10a,3.17p,3.29p,5.55p,8.03a,3.30p,5.10p,7.59p
+21,East View,0,NY,E,7.47a,12.43p,1.10p,1.31p,3.11p,4.40p,f5.09p,f5.26p,f5.48p,-,f6.38p,-,f10.11p,f11.50p,8.49a,1.10p,5.37p,11.05p,4.37a,f5.28a,f5.46a,f6.05a,f6.27a,-[w],7.03a,,-,9.05a,3.11p,3.24p,5.48p,7.58a,3.25p,5.04p,7.54p
+24,Graham,0,NY,E,f7.54a,f12.50p,f1.17p,f1.38p,f3.18p,-,f5.16p,f5.33p,-,f6.11p,-,-,f10.18p,f11.57p,f8.56a,f1.17p,f5.44p,f11.12p,f4.30a,f5.21a,f5.39a,f5.58a,f6.20a,-[w],f6.56a,,-,f8.58a,-,-,-,f7.51a,f3.18p,f4.57p,f7.47p
+26,Briarcliff Manor,0,NY,E,7.58a,12.53p,1.20p,1.41p,3.22p,4.51p,5.20p,5.37p,f6.01p,6.16p,6.49p,7.28p,f10.21p,12.01a,9.00a,1.20p,5.48p,11.15p,4.27a,5.17a,5.36a,5.54a,6.17a,6.39a,6.52a,,7.09a,8.54a,3.01p,3.13p,5.37p,7.48a,3.15p,4.53p,7.43p
+29,Millwood,0,NY,E,8.04a,12.59p,1.27p,1.48p,3.29p,4.58p,5.27p,f5.44p,f6.08p,f6.25p,f6.55p,f7.35p,f10.27p,12.07a,9.07a,1.27p,5.55p,11.21p,4.20a,5.10a,f5.30a,5.47a,f6.10a,6.32a,f6.46a,,7.03a,8.47a,2.54p,3.06p,5.27p,7.41a,3.08p,4.46p,7.36p
+31,Kitchawan,0,NY,E,8.09a,1.04p,1.32p,1.53p,f3.34p,5.03p,f5.32p,f5.49p,f6.13p,f6.29p,f7.00p,f7.40p,f10.32p,f12.12a,f9.12a,1.32p,6.00p,f11.26p,f4.15a,f5.06a,f5.25a,f5.42a,f6.05a,6.28a,f6.42a,,f6.59a,f8.43a,f2.50p,f3.02p,5.22p,f7.37a,3.04p,f4.41p,f7.32p
+32,Croton Lake,0,NY,E,f8.12a,f1.06p,f1.35p,f1.56p,f3.37p,f5.06p,f5.35p,f5.52p,f6.16p,f6.31p,f7.02p,f7.42p,f10.34p,f12.15a,f9.15a,f1.35p,6.03p,f11.28p,f4.12a,f5.04a,f5.23a,f5.39a,f6.02a,6.25a,-,,f6.57a,f8.41a,f2.48p,f2.59p,f5.20p,f7.35a,f3.02p,f4.38p,f7.30p
+34,Croton Heights,0,NY,E,f8.16a,f1.10p,f1.39p,f2.00p,f3.40p,f5.09p,f5.38p,f5.55p,f6.19p,f6.34p,f7.05p,f7.45p,f10.37p,f12.19a,f9.19a,f1.39p,f6.06p,f11.31p,f4.09a,f5.01a,f5.20a,f5.36a,f5.59a,6.22a,f6.36a,,f6.54a,f8.38a,f2.45p,f2.57p,f5.17p,f7.32a,f2.59p,f4.34p,f7.27p
+36,Yorktown Heights,1,NY,E,8.21a,ar 1.15p,ar 1.43p,2.04p,ar 3.45p,5.13p,ar 5.42p,5.59p,ar 6.23p,ar 6.39p,ar 7.09p,ar 7.49p,ar 10.41p,ar 12.23a,9.25a,ar 1.43p,ar 6.10p,ar 11.35p,lv 4.05a[†],lv 4.57a[†],lv 5.16a[†],5.32a,lv 5.55a[†],lv 6.19a[†],lv 6.32a[†],,6.51a,lv 8.34a[†],lv 2.41p[k],lv 2.53p[♮],5.13p,lv 7.29a[§],lv 2.55p[§],lv 4.30p[§],7.23p
+37,Amawalk,0,NY,E,8.24a,,,2.08p,,f5.18p,,f6.02p,,,,,,,f9.28a,,,,,,,f5.29a,,,,,6.48a,,,,5.09p,,,,f7.20p
+39,Granite Springs,0,NY,E,8.28a,,,f2.13p,,5.22p,,f6.07p,,,,,,,f9.32a,,,,,,,5.24a,,,,,6.43a,,,,5.04p,,,,7.15p
+41,Baldwin Place,1,NY,E,8.33a,,,2.18p,,f5.27p,,f6.12p,,,,,,,f9.37a,,,,,,,5.19a,,,,,6.39a,,,,5.00p,,,,f7.10p
+43,Lake Mahopac,1,NY,E,8.48a,,,ar 2.24p,,ar 5.33p,,6.21p,,,,,,,9.50a,,,,,,,5.12a,,,,ar 6.26a,lv 6.32a[†],,,,4.51p,,,,7.00p
+44,Mahopac,1,NY,E,8.52a,,,,,,,6.28p[e],,,,,,,f9.52a,,,,,,,f5.09a[y],,,,f6.21a,,,,,4.49p,,,,f6.52p
+46,Crafts,0,NY,E,f9.00a,,,,,,,6.32p[e],,,,,,,f9.56a,,,,,,,f5.05a[y],,,,-,,,,,f4.45p,,,,f6.47p
+48,Carmel,1,NY,E,9.12a,,,,,,,6.37p[e],,,,,,,10.01a,,,,,,,5.00a[y],,,,6.09a,,,,,4.39p,,,,6.41p
+51,Tilly Foster,0,NY,E,9.19a,,,,,,,f6.42p[e],,,,,,,f10.06a,,,,,,,f4.55a[y],,,,f6.01a,,,,,4.34p,,,,f6.35p
+53,Brewster,1,NY,E,ar 9.35a,,,,,,,ar 6.51p[e],,,,,,,ar 10.15a,,,,,,,lv 4.47a[y],,,,lv 5.53a[†],,,,,lv 4.25p[†],,,,lv 6.25p[§]
