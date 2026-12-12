@@ -56,6 +56,7 @@ HAND = {('cleveland (union terminal)', 'OH'): (*_TP['Cleveland Union Terminal'],
         ('boston (south station)', 'MA'): (*_TP['Boston South Station'], 'Boston South Station, Boston Terminal Co. (Brendan, 11 Dec 2026)', 600),
         ('pittsburgh', 'PA'): (-80.0026, 40.4331, 'Pittsburgh, the P&LE station at Smithfield and Carson Streets (Claude, approximate)', 600),
         ('pittsburgh (p&le)', 'PA'): (-80.0026, 40.4331, 'Pittsburgh, the P&LE station at Smithfield and Carson Streets (Claude, approximate)', 600),
+        ('peoria (union station)', 'IL'): (-89.5925, 40.6880, 'Peoria Union Station (Peoria & Pekin Union), by the river at the foot of State Street (Claude, approximate)', 1500),
         ('sedgwick ave', 'NY'): (-73.9290, 40.8372, 'Sedgwick Avenue, the Putnam Division terminal by the Harlem River (Claude, approximate)', 800),
         ('new york (foot cortlandt st)', 'NY'): (-74.0135, 40.7105, 'the Cortlandt St. ferry slip, Manhattan (Claude, approximate)', 300),
         ('new york (foot west 42d st)', 'NY'): (-74.0035, 40.7615, 'the West 42d St. ferry slip, Manhattan (Claude, approximate)', 300)}
@@ -168,7 +169,7 @@ class _G(dict):
 ab_lines.EXT_GID = _G()
 # ---------------------------------------------------------------- track
 BOX = (-92.0, -69.0, 36.0, 46.5)
-MAPOWN = {'nyc', 'dh', 'rut', 'nh', 'bm', 'prr', 'lv', 'union', 'it', 'cssb', 'thb'}     # the railways whose track on the map the NYC lines may share
+MAPOWN = {'nyc', 'dh', 'rut', 'nh', 'bm', 'prr', 'lv', 'union', 'thb'}   # not the interurbans (the IT's McKinley Bridge, the South Shore: Brendan, 12 Dec 2026)     # the railways whose track on the map the NYC lines may share
 def _map_pieces():
     out = []
     for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
@@ -182,11 +183,31 @@ def _map_pieces():
                 cur = []
         if len(cur) > 1: out.append(cur)
     return out
+# Cleveland (Brendan, 12 Dec 2026): the passenger trains run into the Union Terminal on his traces (west from Linndale, east by the access beside the Nickel Plate and
+# the Cleveland Short Line to Collinwood), not along the old Lake Shore lakefront east of downtown: that end of the LS&MS piece is cut off at Collinwood, and the
+# Big Four's "Cleveland abandoned" piece (Union Terminal north to the lakefront) is left out
+CUTOFF = {'Cleveland OH to OH/PA State Line': (-81.58015, 41.56089)}
+# trackage rights (Brendan's rule, 7 Dec 2026: drawn in the owner's colour): the owner named in the KMZ piece's description (Brendan, 12 Dec 2026: Kensington - Kankakee is IC)
+RIGHTS = [(r'Illinois Central', 'ic'), (r'Pennsylvania|PRR', 'prr'), (r'B&OSW|B&O|Buffalo Rochester', 'bo'), (r'Delaware & Hudson', 'dh'), (r'Hocking Valley', 'co')]
+def _rights(note):
+    if not re.search(r'trackage rights', note or '', re.I): return None
+    for pat, own in RIGHTS:
+        if re.search(pat, note.split('rights', 1)[1] if 'rights' in note else note): return own
+    return None                                          # (the Lake Erie & Western, Nickel Plate by 1948: no colour on the map yet)
+AIRLINE = {'Jackson MI to Three Rivers MI', 'Niles cutoff'}   # the Michigan Central's Air Line (Niles - Three Rivers - Jackson): out of passenger service in 1948 (Brendan, 12 Dec 2026); trains take the main line by Kalamazoo
+def _cut_lakefront(name, c):
+    if name == 'Cleveland abandoned' or name in AIRLINE: return None
+    if name not in CUTOFF: return c
+    p = CUTOFF[name]
+    i = min(range(len(c)), key=lambda k: (c[k][0] - p[0]) ** 2 + (c[k][1] - p[1]) ** 2)
+    return c[i:]                                                   # Collinwood ... the state line
 def _graph():
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
         for f in T('nyc', 'nyc_mw.geojson'):
-            add(ab_lines._xy(f['geometry']['coordinates']), 1.1 if f['properties'].get('ab') else 1.0, 'b', None)
+            c = _cut_lakefront(f['properties']['name'], f['geometry']['coordinates'])
+            if c is None: continue
+            add(ab_lines._xy(c), 1.1 if f['properties'].get('ab') else 1.0, 'b', _rights(f['properties']['note']))
         for f in T('nyc', 'cleveland_cut_tracks.geojson'):        # Brendan: the Cleveland Union Terminals Co. tracks and the NYC access from the east (an NYC station)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
         for f in T('nyc', 'cincinnati_bo_access.geojson'):        # Brendan: into Cincinnati Union Terminal over the B&O

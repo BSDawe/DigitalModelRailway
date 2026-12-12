@@ -25,13 +25,14 @@ NAMES = {'on_nycfull_t005': 'Chicago – Toledo – Cleveland – Buffalo (Lake 
          'on_nycfull_t007': 'Niagara Falls / Buffalo – Albany – New York', 'on_nycfull_t009': 'New York – Albany – Buffalo / Niagara Falls',
          'on_nycfull_t008': 'Albany – Springfield – Boston (Boston & Albany)', 'on_nycfull_t012': 'Boston – Springfield – Albany (Boston & Albany)',
          'on_nycfull_t080': 'Weehawken – West Point – Newburgh – Kingston – Albany (West Shore)', 'on_nycfull_t080r': 'Albany – Kingston – Newburgh – Weehawken (West Shore)'}
-OVER = {'on_nycfull_t090': dict(a='Sedgwick Ave.', long='Sedgwick Ave. – Yorktown Heights – Brewster (Putnam Division)'),
+OVER = {'on_nycfull_t007': dict(drop=['Troy']), 'on_nycfull_t009': dict(drop=['Troy']),   # Troy: the "u" connecting trains (and the D&H / Rutland Montreal trains, drawn by those lines): the main-line trains do not go there (Brendan, 12 Dec 2026)
+        'on_nycfull_t090': dict(a='Sedgwick Ave.', long='Sedgwick Ave. – Yorktown Heights – Brewster (Putnam Division)'),
         'on_nycfull_t058': dict(force=[('Niagara Falls', 'North Tonawanda'), ('Tonawanda', 'Buffalo (Terrace Station)')]),
         'on_nycfull_t045': dict(a='Ashtabula', b='Youngstown', long='Ashtabula – Youngstown (Franklin Division)'),
         'on_nycfull_t079': dict(a='Weehawken'), 'on_nycfull_t080': dict(a='Weehawken'), 'on_nycfull_t080r': dict(a='Weehawken'),
         'on_pe_t024': dict(label='Peoria & Eastern', short='P&E Table 24'),
         'on_ple_t172': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 172'), 'on_ple_t173': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 173'),
-        'on_nycfull_mc028': dict(label='New York Central (Michigan Central)', short='NYC Table 28'), 'on_nycfull_mc037': dict(label='New York Central (Michigan Central)', short='NYC Table 37'),
+        'on_nycfull_mc028': dict(label='New York Central (Michigan Central)', short='NYC Table 28', via=[('Chicago (Central Station)', 'Kalamazoo, Mich.', 141.5)]),   # Brendan: by the main line, not the Air Line 'on_nycfull_mc037': dict(label='New York Central (Michigan Central)', short='NYC Table 37'),
         'on_nycfull_mc042': dict(label='New York Central (Michigan Central)', short='NYC Table 42')}
 def cols_of(stem, tab):
     out = []

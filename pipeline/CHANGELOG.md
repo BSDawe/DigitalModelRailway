@@ -4388,3 +4388,11 @@ SP system fixes from Brendan's review:
 - nyc_ferry_build.py: the West Shore ferries Cortlandt St. / West 42d St. - Weehawken as boats (Brendan), sailings from the printed slip times, crossings estimated.
 - electrified.py: Grand Central - North White Plains and Linndale - Collinwood (Brendan). TH&B: the Buffalo (Terrace Station) times of the pool trains (Brendan's check).
 - on_mc_t028/037/042 renamed on_nycfull_mc028/037/042 (kept out of on_build's glob).
+
+## Version 387 (12 Dec 2026)
+- NYC fixes from Brendan's look at V386: the long-distance trains (Chicagoan, Century, Pacemaker, Commodore Vanderbilt, Cleveland Limited, Southwestern Limited, New England States)
+  get a Buffalo time (printed in the other table, or estimated by miles: "est.") so they run through instead of ending at Harmon / Toledo; the Montreal trains' New York - Troy runs
+  (61, 62, 143, 144, 145) left out (D&H / Rutland already drawn); Troy dropped from the Table 7 / 9 line (main-line trains were drawn up to Troy and back; Troy cells were connections);
+  Cleveland trains by Brendan's CUT approach and the Short Line to Collinwood (the LS&MS lakefront and the Big Four's abandoned piece out of the graph); the MC Air Line
+  (Niles - Three Rivers - Jackson) out of service: Table 28 by Kalamazoo; trackage rights drawn in the owner's colour from the KMZ descriptions (IC Kensington - Kankakee, PRR,
+  B&O, D&H, C&O); the interurban track (IT McKinley Bridge, South Shore) no longer shared; Peoria Union Station at a hand point.
