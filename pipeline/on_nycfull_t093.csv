@@ -1,0 +1,20 @@
+# New York Central (Boston & Albany) Table 93, "Boston - Milford", Official Guide, April 25, 1948, page 223 (scan og1948_mc/t93_p223.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026).
+# Eastern time. Miles from Framingham (Boston - Framingham over the main line, Tables 8 / 12: -21.4 for order). UNSURE: No. 401 Boston †2.40 a.m. (A M printed) - Framingham 3.22, waiting to 4.51: as printed.
+# EXPLANATION OF SIGNS (page 223, its own key): * Daily. † Daily, except Sunday. § Sunday only. a Daily, except Saturday and Sunday. f Will stop on signal to receive or discharge passengers. h Stops
+# regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. ♮ Does not carry baggage. ♯ Will not run May 31, June 17, July 5 or September 6. + Coupon stations.
+#train col=No419 num=419 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No413 num=413 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="a Daily except Saturday and Sunday."
+#train col=No401 num=401 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5. Boston 2.40 a.m. as printed (A M)."
+#train col=No404 num=404 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No408 num=408 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5."
+#train col=No420 num=420 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5."
+mile,station,principal,prov,tz,No419,No413,No401,No404,No408,No420
+-21.4,Boston,1,MA,E,lv 4.15p[†],lv 3.35p[a],lv 2.40a[†],ar 7.15a,ar 7.53a,ar 7.41p
+0,Framingham,1,MA,E,ar 5.10p / lv 5.47p,ar 4.19p / lv 4.41p,ar 3.22a / lv 4.51a,ar 6.27a / lv 6.31a,ar 7.15a / lv 7.16a,ar 6.48p / lv 6.58p
+2.6,Whitneys,0,MA,E,5.54p,4.48p,f5.03a,6.21a,7.09a,-
+4.2,East Holliston,0,MA,E,5.58p,4.52p,5.05a,6.17a,7.05a,6.38p
+5.4,Holliston,0,MA,E,6.01p,4.55p,5.16a,6.14a,7.02a,6.35p
+7.1,Metcalfs,0,MA,E,6.05p,4.59p,5.21a,6.09a,6.57a,-
+9.3,Braggville,0,MA,E,6.10p,5.04p,5.26a,6.05a,6.52a,-
+10.2,Rocky Hill,0,MA,E,f6.13p,5.07p,f5.29a,f6.02a,f6.49a,-
+12.0,Milford,1,MA,E,ar 6.17p,ar 5.11p,ar 5.35a,lv 5.58a[†],lv 6.45a[†],lv 6.20p[†]

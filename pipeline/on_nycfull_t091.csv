@@ -1,0 +1,32 @@
+# New York Central Table 91, "New York, Pittsfield, Adams and North Adams, via Chatham", Official Guide, April 25, 1948, page 223 (scan og1948_mc/t91_p223.png). FULL, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern Standard time. Harlem Division trains (Table 87) running on over the B&A Chatham - Pittsfield and the North Adams branch. Miles printed only Pittsfield (0) -
+# North Adams (20.9); the rest are ORDERING figures (Harlem miles from Table 87 to Chatham, then rough). At the build these trains are the Table 87 trains of the same number (join, don't double).
+# EXPLANATION OF SIGNS (page 223, its own key): * Daily. † Daily, except Sunday. § Sunday only. a Daily, except Saturday and Sunday. f Will stop on signal to receive or discharge passengers. h Stops
+# regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. ♮ Does not carry baggage. ♯ Will not run May 31, June 17, July 5 or September 6. + Coupon stations.
+#train col=No59 num=59 dir=down days="Sun" kind=passenger
+#train col=NoPas num="" dir=down days="Fri" kind=passenger note="Column headed Pas.: RUNS MAY 28, JULY 2 AND SEPTEMBER 3 ONLY (none in the target week: July 2 is the Friday before; days set to Fri only so the file loads): NOT TO BE DRAWN."
+#train col=No15 num=15 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No13 num=13 dir=down days="Sat" kind=passenger
+#train col=No5 num=5 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No41 num=41 dir=down days="Sun" kind=passenger
+#train col=No38 num=38 dir=up days="Sun" kind=passenger
+#train col=No14 num=14 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No22 num=22 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No54 num=54 dir=up days="Sun" kind=passenger note="Will not run May 31, July 5 or September 6 (Sunday: July 4 and 11 in the week)."
+#train col=No72 num=72 dir=up days="Sun" kind=passenger
+#train col=NoD num="" dir=up days="Mon" kind=passenger note="Column D: RUNS MAY 31, JULY 5 AND SEPTEMBER 6 ONLY (Monday July 5). Unnumbered."
+mile,station,principal,prov,tz,No59,NoPas,No15,No13,No5,No41,No38,No14,No22,No54,No72,NoD
+0,New York (Grand Central Terminal),1,NY,E,lv 6.50p[§],lv 5.50p,lv 3.02p[†],lv 12.35p[k],lv 7.37a[†],lv 7.10a[§],ar 10.00a,ar 10.30a,ar 7.15p,ar 8.15p,ar 10.06p,ar 10.17p
+4.2,New York (125th St. Station),0,NY,E,7.00p[h],6.00p[h],3.12p[h],12.45p[h],7.47a[h],7.20a[h],9.49a[i],10.19a[i],7.04p[i],8.04p[i],9.55p[i],10.02p[i]
+23,White Plains,1,NY,E,7.23p[h],6.25p[h],3.36p[h],1.10p[h],8.12a,7.44a,9.26a,9.56a,6.41p,7.41p,9.31p,9.38p[i]
+52,Brewster,1,NY,E,8.10p,7.14p,4.23p,1.54p,9.11a,8.33a,8.43a,9.13a,5.58p,6.59p,-,-
+64,Pawling,1,NY,E,8.31p,7.36p,4.42p,2.10p,9.27a,8.50a,8.25a,8.47a,5.41p,6.42p,8.31p,8.38p
+128,Chatham,1,NY,E,ar 10.15p / lv 10.20p,ar 9.30p / lv 9.35p,ar 6.39p / lv 6.45p,ar 4.00p / lv 4.04p,ar 11.15a / lv 11.20a,ar 10.32a / lv 10.36a,ar 6.55a / lv 6.58a,ar 6.41a / lv 6.55a,ar 3.55p / lv 4.00p,ar 4.55p / lv 5.05p,ar 6.55p / lv 7.00p,ar 6.55p / lv 7.00p
+131,East Chatham,0,NY,E,10.30p,-,6.55p,4.14p,11.30a,10.46a,6.45a,6.32a,3.46p,4.44p,6.44p,6.44p
+137,Canaan,0,NY,E,10.39p,9.50p,7.04p,4.23p,11.39a,10.55a,6.37a,6.25a,3.39p,4.37p,6.37p,6.37p
+142,State Line,1,MA,E,-,9.58p,7.12p,4.31p,11.47a,11.03a,-,-,3.32p,4.29p,6.30p,6.30p
+146,Richmond,0,MA,E,-,-,7.17p,4.36p,11.52a,11.08a,-,6.13a,3.26p,-,6.24p,6.24p
+152,Pittsfield,1,MA,E,11.05p,ar 10.15p,7.30p,4.49p,12.05p,11.21a,6.10a,6.00a,3.13p,4.10p,6.10p,6.10p
+162.6,Cheshire,0,MA,E,11.37p,,7.59p,5.18p,12.34p,11.51a,5.42a,5.32a,2.46p,3.40p,5.42p,5.42p
+167.5,Adams,0,MA,E,11.52p,,8.10p,5.29p,12.45p,12.01p,5.32a,5.22a,2.36p,3.29p,5.32p,5.32p
+172.9,North Adams,1,MA,E,ar 12.05a,,ar 8.20p,ar 5.39p,ar 12.55p,ar 12.11p,lv 5.20a[§],lv 5.10a[†],lv 2.25p[†],lv 3.15p[§],lv 5.20p[§],lv 5.20p

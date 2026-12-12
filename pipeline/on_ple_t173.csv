@@ -1,0 +1,42 @@
+# Pittsburgh & Lake Erie Railroad (NYC subsidiary: drawn as NYC, labelled P&LE; Brendan 11 Dec 2026) Table 173, "Between Pittsburgh, McKeesport, Monessen and Brownsville", Official Guide, April 25,
+# 1948, page 230 (scan og1948_mc/ple_t173_p230.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Pittsburgh.
+# EXPLANATION OF REFERENCE MARKS, Pages 229-230 (the P&LE's own key): * Daily. † Daily, except Sunday. § Sunday only. c Stops on signal to discharge revenue passengers from points beyond Youngstown, O.
+# f Stops on signal to receive or discharge passengers. h Stops on signal to receive passengers to Ashtabula and beyond. j Stops daily, except Sunday. k Saturday only. t Stops on signal to receive passengers
+# to New Castle and beyond. z Sunday only arrives 3.25 p.m. ▲ Bus service between New Castle and New Castle (Washington Street) ... ■ No baggage carried. ‡ Daily, except Saturday and Sunday. + Coupon stations.
+#train col=No54 num=54 dir=down days="Sun" kind=passenger
+#train col=No52 num=52 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No51 num=51 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No53 num=53 dir=up days="Sun" kind=passenger
+mile,station,principal,prov,tz,No54,No52,No51,No53
+0,Pittsburgh,1,PA,E,lv 9.30p[§],lv 4.20p[†],ar 7.10a,ar 7.10a
+1.6,Twenty-second Street,0,PA,E,-,4.23p,7.05a,-
+5.3,Hays,0,PA,E,-,-,-,-
+6.0,West Homestead,0,PA,E,-,-,-,-
+6.9,Homestead,0,PA,E,9.42p,4.33p,6.54a,6.57a
+9.1,Rankin,0,PA,E,f9.46p,f4.37p,6.48a,-
+9.8,Braddock,1,PA,E,9.48p,4.39p,6.46a,6.50a
+10.9,Bessemer,0,PA,E,-,-,-,-
+13.8,Riverton,0,PA,E,-,-,f6.39a,-
+15.0,McKeesport,1,PA,E,10.00p,4.53p,6.36a,6.40a
+17.6,Glassport,0,PA,E,10.06p,4.59p,6.28a,6.32a
+20.0,Belle Bridge,0,PA,E,-,-,-,-
+21.7,Wylie,0,PA,E,f10.11p,f5.05p,f6.18a,-
+22.4,Elizabeth,0,PA,E,10.15p,5.09p,6.15a,6.25a
+24.2,Lock No. 3,0,PA,E,f10.19p,5.13p,6.10a,-
+26.7,Bunola,0,PA,E,f10.23p,5.18p,6.06a,f6.18a
+28.2,Wallace,0,PA,E,-,-,-,-
+31.2,Monongahela,0,PA,E,10.30p,5.26p,5.59a,f6.13a
+32.2,Manown,0,PA,E,-,-,-,-
+32.9,Gallatin,0,PA,E,f10.34p,5.29p,5.55a,-
+33.8,Milesville,0,PA,E,f10.37p,5.32p,5.52a,-
+35.5,Webster (Donora),0,PA,E,f10.42p,5.36p,5.48a,f6.06a
+38.8,Monessen,0,PA,E,10.47p,5.43p,5.42a,6.01a
+41.8,Gibsonton,0,PA,E,-,-,-,-
+42.4,Belle Vernon,1,PA,E,10.53p,5.49p,5.34a,f5.54a
+44.0,Tremont,0,PA,E,-,-,-,-
+45.2,Fayette City,0,PA,E,10.58p,5.55p,5.27a,f5.48a
+47.7,East Roscoe,0,PA,E,-,-,-,-
+49.4,Newell,0,PA,E,11.12p,6.09p,5.18a,5.42a
+51.4,East California,0,PA,E,-,-,-,-
+53.9,Brownsville Junction,0,PA,E,-,-,-,-
+54.9,Brownsville,1,PA,E,ar 11.30p,ar 6.28p,lv 5.05a[†],lv 5.30a[§]

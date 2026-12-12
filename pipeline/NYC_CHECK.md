@@ -231,6 +231,12 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - Table 86 (Albany - Troy locals): 711, 705 / 700, 722, 724, 706, 766.
 - Table 88 (Lake Mahopac Branch, both directions): trains New York - Golden's Bridge - Lake Mahopac (- Brewster); summer trips; several "will not run July 5"; column B runs only May 31 / July 5 / Sept 6.
 
+## Tables 91, 93, 94 (p. 223) and P&LE 173 (p. 230) (transcribed by Claude, 11 Dec 2026; not built)
+
+- Table 91 (New York - Chatham - Pittsfield - North Adams): Harlem trains running through; join with Table 87 at the build. Column "Pas." runs only May 28 / July 2 / Sept 3 (not in the week: not drawn); column D runs July 5.
+- Table 93 (Boston - Framingham - Milford), Table 94 (Boston - Riverside - Newton Lower Falls): most trains ♯ "will not run July 5". [ ] No. 401 Boston 2.40 a.m. (A M printed) - Milford 5.35 a.m.: as printed.
+- P&LE Table 173 (Pittsburgh - McKeesport - Monessen - Brownsville): 52 / 54 down, 51 / 53 up.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.

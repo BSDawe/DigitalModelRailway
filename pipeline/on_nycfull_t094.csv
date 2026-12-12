@@ -1,0 +1,12 @@
+# New York Central (Boston & Albany) Table 94, "Boston - Newton Lower Falls", Official Guide, April 25, 1948, page 223 (scan og1948_mc/t94_p223.png). FULL, as printed. NOT BUILT. Transcribed by Claude
+# (11 Dec 2026). Eastern time. Miles from Riverside (Boston - Riverside over the main line: -11.0 for order only).
+# EXPLANATION OF SIGNS (page 223, its own key): * Daily. † Daily, except Sunday. § Sunday only. a Daily, except Saturday and Sunday. f Will stop on signal to receive or discharge passengers. h Stops
+# regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. ♮ Does not carry baggage. ♯ Will not run May 31, June 17, July 5 or September 6. + Coupon stations.
+#train col=No025 num=025 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5; a daily except Saturday and Sunday."
+#train col=No021 num=021 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5; a."
+#train col=No06 num=06 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5."
+#train col=No08 num=08 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5."
+mile,station,principal,prov,tz,No025,No021,No06,No08
+-11.0,Boston,1,MA,E,lv 5.00p[a],lv 4.15p[a],ar 6.45a,ar 7.25a
+0,Riverside,1,MA,E,5.23p[a],4.46p[a],6.09a,7.00a
+1.2,Newton Lower Falls,1,MA,E,ar 5.28p,ar 4.51p,lv 6.02a[†],lv 6.53a[†]
