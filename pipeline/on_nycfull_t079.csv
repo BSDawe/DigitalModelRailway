@@ -1,0 +1,56 @@
+# New York Central (West Shore and Catskill Mountain Branch, the former Ulster & Delaware) Table 79, "New York - Catskill Mountain Branch", Official Guide, April 25, 1948, page 212 (Brendan's scan,
+# private repo scans/og1948_mc/t79_p212.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles printed from Weehawken (0) to Kingston (89), then from Kingston (0)
+# to Oneonta (104): entered cumulatively (89 + the printed figure); New York (Cortlandt Street / West 42d Street, the ferry terminals) print none: -3 / -2 for order only. Phoenicia prints arr. / lve. lines.
+# Two-part columns: 509 († and § sub-columns New York - Kingston, one train Kingston - Oneonta), 528 and 502 († / k and § sub-columns Kingston - New York): each sub-column entered as its own train.
+# SUMMER DATES (all in the target week, printed vertically in the columns):
+#  537 "First trip June 18. Last trip September 3." (x Friday only: runs Friday July 9).
+#  501 and 502 "First trip June 19. Last trip September 4. Will not run July 4, but will run July 5 and September 6." (■ Saturday and Sunday; in the week: MONDAY JULY 5, SATURDAY JULY 10, SUNDAY JULY 11;
+#   NOT Sunday July 4). The 502 k / § sub-columns: k (Saturday) also Monday July 5 by this note.
+#  538 "First trip June 20. Last trip August 29. Will also run September 6." (§ Sunday: July 4 and July 11).
+# EXPLANATION OF SIGNS (page 212, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. § Sunday only. a Daily by connecting train. e Passenger must hold reserved seat. f Stops on signal
+# to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. n Connection for Ottawa made at Montreal West. u By connecting
+# train. x Friday only. ■ Saturday and Sunday only. ⊡ Ferry service is operated between Newburgh and Beacon throughout the year. + Coupon stations. STANDARD - Eastern time.
+# UNSURE: which 502 sub-column runs on Monday July 5 (entered: the k one, as a Saturday-type day); the 509 / 528 sub-columns are † (weekdays) and § (Sunday), the rest daily.
+#train col=No537 num=537 dir=down days="Fri" kind=passenger note="First trip June 18. Last trip September 3. Friday only."
+#train col=No501 num=501 dir=down days="Mon,Sat,Sun" kind=passenger note="First trip June 19, last September 4. WILL NOT RUN SUNDAY JULY 4, BUT WILL RUN MONDAY JULY 5 (and September 6). Saturday and Sunday (■)."
+#train col=No509w num=509 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York - Kingston weekday sub-column; Kingston - Oneonta daily."
+#train col=No509s num=509 dir=down days="Sun" kind=passenger note="New York - Kingston Sunday sub-column."
+#train col=No528w num=528 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No528s num=528 dir=up days="Sun" kind=passenger
+#train col=No502k num=502 dir=up days="Mon,Sat" kind=passenger note="First trip June 19, last September 4. Will not run July 4, but will run JULY 5 and September 6. Saturday sub-column (k), also Monday July 5."
+#train col=No502s num=502 dir=up days="Sun" kind=passenger note="First trip June 19, last September 4. WILL NOT RUN SUNDAY JULY 4. Sunday sub-column (§): Sunday July 11 only."
+#train col=No538 num=538 dir=up days="Sun" kind=passenger note="First trip June 20, last August 29 (also September 6). Sunday only: July 4 and July 11."
+mile,station,principal,prov,tz,No537,No501,No509w,No509s,No528w,No528s,No502k,No502s,No538
+-3,New York (Cortlandt Street),1,NY,E,lv 4.45p[x],lv 6.50a[k],,,,,,,
+-2,New York (West 42d Street),1,NY,E,5.03p,7.15a[■],lv 1.45a[†],lv 2.15a[§],6.38p,6.40p,6.38p,6.40p,10.28p
+0,Weehawken,1,NY,E,5.14p,7.29a,1.59a,2.34a,6.26p,6.25p,6.26p,6.25p,10.15p
+53,Cornwall,0,NY,E,6.41p,8.55a,3.34a,4.34a,5.00p,4.55p,5.00p,4.55p,8.55p
+57,Newburgh,1,NY,E,6.50p,9.05a,3.50a,4.49a,4.50p,4.45p,4.50p,4.45p,8.45p
+73,Highland,0,NY,E,-,9.34a,4.18a,5.19a,4.25p,4.26p,4.25p,4.26p,-
+89,Kingston,1,NY,E,ar 7.30p / lv 7.40p[x],ar 10.05a / lv 10.30a[■],ar 4.50a / lv 7.35a[*],ar 5.50a / lv 7.35a[*],ar 3.20p / lv 4.04p[†],ar 3.20p / lv 4.05p[§],ar 3.45p[■] / lv 4.04p[k],ar 3.45p[■] / lv 4.05p[§],ar 7.50p / lv 8.00p[§]
+95,Stony Hollow,0,NY,E,-,-,f7.52a,f7.52a,f3.05p,f3.05p,f3.33p,f3.33p,-
+97,West Hurley,0,NY,E,f8.00p,f10.50a,8.00a,8.00a,3.00p,3.00p,3.28p,3.28p,7.30p
+103,Ashokan,0,NY,E,f8.09p,f10.59a,8.10a,8.10a,2.51p,2.51p,3.19p,3.19p,7.20p
+109,Cold Brook,0,NY,E,f8.17p,f11.08a,f8.19a,f8.19a,f2.42p,f2.42p,f3.10p,f3.10p,f7.11p
+111,Mt. Pleasant,0,NY,E,f8.23p,f11.14a,f8.25a,f8.25a,f2.36p,f2.36p,f3.04p,f3.04p,f7.05p
+114,Phoenicia,1,NY,E,ar 8.30p / lv 8.30p,ar 11.24a / lv 11.24a,ar 8.35a / lv 8.35a,ar 8.35a / lv 8.35a,ar 2.30p / lv 2.30p,ar 2.30p / lv 2.30p,ar 2.59p / lv 2.59p,ar 2.59p / lv 2.59p,ar 7.00p / lv 7.00p
+119,Shandaken,0,NY,E,8.40p,11.33a,8.45a,8.45a,2.15p,2.15p,2.47p,2.47p,6.45p
+123,Big Indian,0,NY,E,8.50p,11.42a,8.55a,8.55a,2.07p,2.07p,2.38p,2.38p,6.35p
+126,Pine Hill,0,NY,E,9.00p,11.51a,f9.10a,f9.10a,2.00p,2.00p,2.29p,2.29p,6.25p
+128,Grand Hotel Station,0,NY,E,9.10p,11.59a,9.20a,9.20a,1.55p,1.55p,2.24p,2.24p,6.20p
+131,Fleischmann's,0,NY,E,9.20p,12.06p,9.27a,9.27a,1.40p,1.40p,2.14p,2.14p,6.10p
+135,Arkville,1,NY,E,9.30p,12.15p,9.47a,9.47a,1.30p,1.30p,2.05p,2.05p,6.00p
+138,Kelly's Corners,0,NY,E,f9.35p,f12.20p,f9.53a,f9.53a,f1.12p,f1.12p,f1.54p,f1.54p,f5.48p
+140,Halcottville,0,NY,E,f9.40p,12.25p,f9.58a,f9.58a,1.08p,1.08p,f1.49p,f1.49p,f5.43p
+146,Roxbury,0,NY,E,f9.50p,12.35p,10.07a,10.07a,1.00p,1.00p,1.40p,1.40p,5.33p
+152,Grand Gorge,0,NY,E,f10.00p,12.45p,10.52a,10.52a,12.45p,12.45p,1.30p,1.30p,5.23p
+157,South Gilboa,0,NY,E,f10.08p,f12.55p,f11.02a,f11.02a,f12.28p,f12.28p,f1.21p,f1.21p,f5.13p
+160,Stamford,1,NY,E,ar 10.15p,ar 1.05p,11.32a,11.32a,12.20p,12.20p,lv 1.15p[■],lv 1.15p[■],lv 5.05p[§]
+164,Hobart,0,NY,E,,,11.55a,11.55a,11.55a,11.55a,,,
+168,South Kortright,0,NY,E,,,12.05p,12.05p,11.43a,11.43a,,,
+173,Bloomville,0,NY,E,,,12.20p,12.20p,11.33a,11.33a,,,
+178,Kortright Station,0,NY,E,,,f12.35p,f12.35p,f11.20a,f11.20a,,,
+184,East Meredith,0,NY,E,,,12.45p,12.45p,11.07a,11.07a,,,
+186,Davenport Center,0,NY,E,,,12.55p,12.55p,11.02a,11.02a,,,
+189,West Davenport,0,NY,E,,,f1.00p,f1.00p,f10.53a,f10.53a,,,
+193,Oneonta,1,NY,E,,,ar 1.10p,ar 1.10p,lv 10.45a[*],lv 10.45a[*],,,
