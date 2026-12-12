@@ -28,6 +28,7 @@ the page.
 - Key System and Southern Pacific East Bay Electric lines from the 1927 maps in Wikipedia (CC BY-SA); the Key System's routing after 1941
   as explained by **Alexander Rapp**.
 - Kettle Valley line: [kettlevalleyrailway.ca](https://www.kettlevalleyrailway.ca/map.html).
+- Liberty Bell Route (Lehigh Valley Transit): **Mike Szilagyi**'s map "Liberty Bell High Speed Line" ([Google My Maps](https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc)).
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 
 ## Places and water

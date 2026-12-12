@@ -4433,3 +4433,10 @@ SP system fixes from Brendan's review:
 - Oneida: Brendan's 1948 line through the city spliced in place of the 1966 bypass (tools/period_fixes.py, into nyc_mw.geojson and maritimes/mc.geojson, so the Ontario through trains too); Oneida station on it (approximate point).
 - Herkimer: the old alignment dropped (the 1943 southern line was the main line in 1948).
 - One station each: Herkimer (Mohawk-Ilion) = Herkimer, Fonda (Fultonville) = Fonda (both NYC, 0.7 / 0.5 km apart), Poughkeepsie (NYC and the Rutland id, 0.1 km).
+
+## Version 396 (12 Dec 2026)
+- New: the Liberty Bell Route, Lehigh Valley Transit (lvt_build.py, kind LB, livery lvt: dark red with a cream band, Claude's pick). Times: the LVT timetable of December 15, 1946
+  (Brendan's choice of the three; transcribed by Claude in timetables_lvt/: 62 southbound, 61 northbound trips, rail only). Easton - Bethlehem - Allentown - Norristown: the Easton rows
+  run through under the same trip numbers (Brendan: an interurban; dashed straight estimates, no track on file; Easton and Bethlehem points approximate). Left out: the P&W Norristown - 69th St.
+  rows (Brendan: end at Norristown), the Chestnut Hill row, the bus trips. Track and most stations: Mike Szilagyi's map (credited); Center Valley, Coopersburg, Souderton by town point,
+  Center Square approximate. Monday July 5 a weekday.

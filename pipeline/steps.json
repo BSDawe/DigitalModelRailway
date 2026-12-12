@@ -1350,6 +1350,17 @@
         "on_nycfull_t080.csv",
         "on_nycfull_t080r.csv"
       ]
+    },
+    {
+      "name": "lvt_build",
+      "script": "lvt_build.py",
+      "inputs": [
+        "traces/lvt/Liberty_Bell_High_Speed_Line.kml",
+        "timetables_lvt/lvt_south.txt",
+        "timetables_lvt/lvt_north.txt",
+        "timetables_lvt/lvt_south_easton.txt",
+        "timetables_lvt/lvt_north_easton.txt"
+      ]
     }
   ]
 }

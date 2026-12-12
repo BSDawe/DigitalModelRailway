@@ -1,0 +1,19 @@
+# LVT 1946 northbound, the Easton rows (Allentown, 8th St. lv. - Bethlehem, Broad & New - Easton, Center Square ar.), in the same trip columns. Dashed for now (Brendan).
+STATIONS = Allentown; Bethlehem; Easton
+2 | AM | 7.10 7.40 8.20
+4 | AM | 8.10 8.40 9.20
+6 | AM | 9.10 9.40 10.20
+11 | AM | 10.10 10.40 11.20
+15 | AM | 11.10 11.40 12.20
+18 | PM | 12.10 12.40 1.20
+21 | PM | 1.10 1.40 2.20
+24 | PM | 2.10 2.40 3.20
+27 | PM | 3.10 3.40 4.20
+30 | PM | 4.10 4.40 5.20
+33 | PM | 5.10 5.40 6.20
+37 | PM | 6.10 6.40 7.20
+39 | PM | 7.10 7.40 8.20
+43 | PM | 8.10 8.40 9.20
+47 | PM | 9.10 9.40 10.20
+50 | PM | 10.10 10.40 11.20
+53 | PM | 11.10 11.40 12.20

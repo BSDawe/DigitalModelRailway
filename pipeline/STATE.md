@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 395). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 396). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -391,6 +391,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).
 - 395: St. Louis one path (Union Station - tunnel - Eads Bridge - Brendan's trace to the NYC); West Shore avoided upstate; Oneida 1948 line; Herkimer southern line; Herkimer / Fonda / Poughkeepsie merged.
 - 394: South Bend Union Station (NYC, GTW tenant); NYC St. Louis trains over the Eads Bridge; de-dup matches row by row (Grand Central no longer doubled on Harlem trains; No. 362 once).
 - 393: harbour ferries (lines under 15 km) name the landing in their from / to.
