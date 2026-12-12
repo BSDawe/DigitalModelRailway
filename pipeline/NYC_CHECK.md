@@ -87,6 +87,8 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
   (39°6'35.97"N 84°32'17.86"W) joint, seven railways (union colour); Boston South Station (42°21'7.25"N 71°3'18.55"W) and its final approach (traces/nyc/boston_south_station_approach_brendan.geojson)
   New Haven property; St. Louis Union Station (38°37'44.67"N 90°12'27.89"W) a 15-railway consortium (union); Indianapolis Union Station (39°45'44.94"N 86°9'34.73"W) NYC and PRR jointly (union).
 
+- Cleveland track (Brendan, 11 Dec 2026; private traces/nyc/cleveland_cut_tracks_brendan.geojson): the Cleveland Union Terminals Co. terminal tracks (west end towards Linndale, through the terminal) and the NYC access from the east parallel to the NKP (towards Collinwood), which was missing. The two lines meet within about 3 m. Both lie in the Collinwood - Linndale electric zone.
+
 - NYC electrified zones in 1948 (Brendan, 11 Dec 2026), for electrified.py at the build: Grand Central - North White Plains (Harlem), Grand Central - Harmon (Hudson), and Collinwood - Linndale (Cleveland Union Terminal).
 
 - As printed by default (11 Dec 2026): oddities stay as printed; where another table in the Guide gives a better reading of the same train, use that one (and say so in the note). Only the items in "Decisions for Brendan" below need him.
