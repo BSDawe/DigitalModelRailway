@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 392). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 393). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,7 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
-- **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names.
+- **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names. Boats: the place ("Nanaimo to Vancouver"), but a harbour ferry (a line under 15 km: West Shore, SF ferry, Arnold Transit ...) names the landing ("Weehawken to New York (Cortlandt Street ferry)"; Brendan, 12 Dec 2026).
 
 - **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
@@ -388,6 +388,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).
 - 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).
 - 390: the NYC electric-zone trains keep their labels (no "Electric train"); only drawn as motor trains.

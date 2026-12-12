@@ -4417,3 +4417,6 @@ SP system fixes from Brendan's review:
 
 ## Version 392 (12 Dec 2026)
 - West Shore ferries (Brendan: duplicates): sailings leaving at the same time are one sailing, on the union of its trains' days (they had been split by day pattern, and doubled where Tables 79 and 80 print the same train): 147 sailings -> 121.
+
+## Version 393 (12 Dec 2026)
+- Harbour ferries (water lines under 15 km: the West Shore ferries, the SF ferry, Arnold Transit, Pointe au Baril and others) keep the landing in their origin / destination (Brendan: the Cortlandt St. and West 42d St. ferries both read "New York" and looked like duplicates); longer sailings still name the place only.
