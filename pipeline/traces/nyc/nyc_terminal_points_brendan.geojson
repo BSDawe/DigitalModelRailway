@@ -1,0 +1,85 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cleveland Union Terminal",
+    "owner": "nyc",
+    "note": "Cleveland Union Terminal Co., controlled by the NYC: an NYC station (Nickel Plate minority share; other railways tenants)",
+    "source": "Brendan, 11 Dec 2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.694106,
+     41.497575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cincinnati Union Terminal",
+    "owner": "union",
+    "note": "Cincinnati Union Terminal Co.: joint, seven railways",
+    "source": "Brendan, 11 Dec 2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.538294,
+     39.109992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boston South Station",
+    "owner": "nh",
+    "note": "Boston Terminal Co.: New Haven property (NYC minority owner)",
+    "source": "Brendan, 11 Dec 2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.055153,
+     42.352014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "St. Louis Union Station",
+    "owner": "union",
+    "note": "Terminal Railroad Association: consortium of 15 railways",
+    "source": "Brendan, 11 Dec 2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.207747,
+     38.629075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Indianapolis Union Station",
+    "owner": "union",
+    "note": "Indianapolis Union Railway: NYC and PRR jointly",
+    "source": "Brendan, 11 Dec 2026"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.159647,
+     39.762483
+    ]
+   }
+  }
+ ]
+}
