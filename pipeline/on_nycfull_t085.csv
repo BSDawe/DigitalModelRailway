@@ -1,0 +1,97 @@
+# New York Central (Hudson Division) Table 85, "Local trains between New York and Peekskill" (northbound), Official Guide, April 25, 1948, page 216 (scans og1948_mc/t85_p216_a.png, _b, _c). FULL, as printed.
+# NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern Standard time. Miles from New York as printed (University Heights and Mt. St. Vincent 9.5 / 13.5 entered between equal printed miles for order).
+# 61 trains. Companion: on_nycfull_t085r.csv (southbound, page 217). For additional service see Table 9 (the main-line trains: not doubled at the build).
+# EXPLANATION OF SIGNS (page 216, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. a Stops only May 31, July 5 and September 6. f Stops on signal
+# to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops to discharge passengers only. k Saturday only. z Saturday and Sunday only. ⊡ Baggage cannot be handled and
+# should, therefore, be forwarded to most convenient station, north or south. ♮ Stops on signal only to discharge passengers from New York. ■ Daily, except Saturday and Sunday. ) No baggage service Sunday.
+# ◆ Does not carry baggage. ● Stops Saturday only. ♯ Will not run May 31, July 5 or September 6. + Coupon stations.
+#train col=No199 num=199 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No9 num=9 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No175 num=175 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No205 num=205 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No107 num=107 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No147 num=147 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No207 num=207 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6)."
+#train col=No271 num=271 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No209 num=209 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No211 num=211 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No125 num=125 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No103 num=103 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No105 num=105 dir=down days="Sat" kind=passenger
+#train col=No219 num=219 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No221 num=221 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No213 num=213 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No121 num=121 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No173 num=173 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No223 num=223 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No225 num=225 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No161 num=161 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No101 num=101 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No109 num=109 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No231 num=231 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No233 num=233 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No195 num=195 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No277 num=277 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No235 num=235 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No237 num=237 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No279 num=279 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆ does not carry baggage."
+#train col=No151 num=151 dir=down days="Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No241 num=241 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No149 num=149 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No113 num=113 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No281 num=281 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No111 num=111 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆ does not carry baggage."
+#train col=No239 num=239 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6). ◆ does not carry baggage."
+#train col=No283 num=283 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆ does not carry baggage."
+#train col=No115 num=115 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆ does not carry baggage."
+#train col=No119 num=119 dir=down days="Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No243 num=243 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="WILL NOT RUN JULY 5 (May 31, Sept. 6)."
+#train col=No285 num=285 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="◆ does not carry baggage."
+#train col=No171 num=171 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No245 num=245 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No247 num=247 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No127 num=127 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No287 num=287 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No249 num=249 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆ does not carry baggage."
+#train col=No251 num=251 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No253 num=253 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No255 num=255 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No291 num=291 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No259 num=259 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No179 num=179 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=No701 num=701 dir=down days="Sun" kind=passenger
+#train col=No703 num=703 dir=down days="Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No193 num=193 dir=down days="Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No705 num=705 dir=down days="Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No709 num=709 dir=down days="Sun" kind=passenger
+#train col=No711 num=711 dir=down days="Sun" kind=passenger note="◆ does not carry baggage."
+#train col=No715 num=715 dir=down days="Sun" kind=passenger note="◆ does not carry baggage."
+mile,station,principal,prov,tz,No199,No9,No175,No205,No107,No147,No207,No271,No209,No211,No125,No103,No105,No219,No221,No213,No121,No173,No223,No225,No161,No101,No109,No231,No233,No195,No277,No235,No237,No279,No151,No241,No149,No113,No281,No111,No239,No283,No115,No119,No243,No285,No171,No245,No247,No127,No287,No249,No251,No253,No255,No291,No259,No179,No701,No703,No193,No705,No709,No711,No715
+0,New York (Grand Central Terminal),1,NY,E,lv 1.30a,lv 3.40a,lv 5.15a,lv 5.46a,lv 6.10a,lv 6.24a,lv 6.47a,lv 7.17a,lv 7.32a,lv 8.32a,lv 9.25a,lv 10.52a,lv 11.19a,lv 11.35a,lv 12.04p,lv 12.12p,lv 12.23p,lv 12.46p,lv 12.55p,lv 2.04p,lv 2.31p,lv 2.49p,lv 3.17p,lv 3.34p,lv 4.03p,lv 4.06p,lv 4.11p,lv 4.17p,lv 4.17p,lv 4.19p,lv 4.30p,lv 4.30p,lv 4.33p,lv 4.35p,lv 4.35p,lv 4.38p,lv 4.52p,lv 4.54p,lv 5.07p,lv 5.12p,lv 5.15p,lv 5.27p,lv 5.35p,lv 5.40p,lv 6.13p,lv 6.40p,lv 7.23p,lv 7.36p,lv 8.14p,lv 9.05p,lv 9.57p,lv 10.32p,lv 10.43p,lv 11.42p,lv 5.10a,lv 8.25a,lv 9.25a,lv 9.40a,lv 10.40a,lv 4.30p,lv 7.20p
+4,New York (125th Street),0,NY,E,1.40a[h],3.50a[h],5.25a,5.56a,6.20a[h],6.34a[h],6.57a,7.27a,7.42a,8.42a,9.35a[h],11.02a,11.29a[h],11.45a[h],12.14p,12.22p[h],12.33p[h],12.56p[h],1.05p,2.14p,2.42p[h],2.59p,3.27p,3.44p[h],4.13p,4.16p[h],4.21p[h],4.27p[h],4.27p,4.29p,4.40p[h],4.40p[h],4.43p[h],4.45p,4.45p[h],-,5.02p[h],5.04p,5.17p[h],5.22p[h],5.25p[h],5.37p,5.45p[h],5.50p[h],6.23p,6.50p[h],7.33p,7.46p,8.24p,9.15p,10.07p[h],10.42p,10.53p,11.52p,5.20a,8.35a,9.35a[h],9.50a[h],10.50a,4.40p[h],7.30p
+5,The Bronx (138th St.),0,NY,E,-,-,5.27a,5.58a,-,6.36a[h],6.59a,7.30a,7.44a,8.44a,9.37a[h],11.04a,11.31a[h],11.47a[h],12.16p,-,12.35p[h],-,1.07p,2.16p,-,3.01p,3.29p,3.46p[h],-,-,-,-,4.29p,4.31p,-,-,-,-,-,-,-,5.06p,-,5.24p[h],-,5.39p,5.47p[h],-,6.25p,6.52p[h],7.35p,-,8.26p,9.17p,10.09p[h],10.44p,-,11.54p,5.22a,8.37a,-,9.52a[h],10.52a[h],4.42p[h],7.32p
+8,High Bridge,0,NY,E,-,-,-,6.02a,-,-[a],7.03a,7.35a,7.49a,8.49a,-,11.09a,-,11.51a,12.20p,-,12.39p,-,1.11p,2.20p,-,-,3.34p,3.51p,4.21p,-,-,-,4.34p,4.36p,-,-,-,4.51p,4.51p,-,-,5.11p,5.24p,5.29p,-,5.44p,-,5.56p,6.29p,-,7.39p,-,8.30p,9.22p,10.13p,10.48p,10.59p,-,5.26a,8.42a,-,9.56a,10.56a,4.47p,7.36p
+9,Morris Heights,0,NY,E,-,-,5.33a,6.04a,-,6.41a,7.05a,7.37a,7.50a,8.51a,-,11.11a,-,11.53a,12.22p,-,12.41p,-,1.13p,2.22p,-,-,3.36p,3.53p,-,-,-,-,4.36p,4.38p,-,-,-,-,-,-,-,5.13p,-,-,-,5.46p,-,5.58p,6.31p,-,7.41p,-,8.31p,9.24p,10.15p,10.50p,-,-,5.28a,8.44a,-,9.58a,10.58a,4.49p,7.38p
+9.5,University Heights,0,NY,E,-,-,5.35a,6.06a,-,-[a],7.07a,7.38a,7.51a,8.52a,-,11.13a,-,11.54a,12.23p,-,12.42p,-,1.14p,2.24p,-,-,3.38p,3.55p,-,-,-,-,4.38p,4.41p,-,-,-,-,4.55p,-,-,5.15p,-,5.32p,-,5.48p,-,6.00p,6.33p,-,7.42p,-,8.33p,9.26p,10.16p,10.52p,-,-,5.30a,8.45a,-,9.59a,10.59a,4.51p,7.39p
+10,Marble Hill,0,NY,E,1.51a,4.00a,5.37a,6.08a,-,6.45a,7.10a,7.41a,7.53a,8.54a,-,11.15a,-,11.56a,12.25p,-,12.44p,-,1.16p,2.27p,-,-,3.40p,3.58p,-,-,-,4.38p,4.40p,4.43p,-,-,-,4.55p,5.00p,-,-,5.18p,-,5.34p,-,5.50p,-,6.03p,6.35p,-,7.44p,-,8.35p,9.28p,10.18p,10.55p,-,12.02a,5.32a,8.47a,-,10.01a,11.01a,4.52p,7.41p
+11,Spuyten Duyvil,0,NY,E,-,-,-,6.10a,-,-[a],7.12a,7.43a,7.55a,8.57a,-,11.18a,-,11.58a,12.27p,-,12.46p,-,1.18p,2.29p,-,-,3.43p,4.00p,-,-,-,-,4.43p,4.46p,-,-,-,-,5.05p,-,-,5.22p,-,5.36p,5.36p,5.53p,-,6.05p,6.38p,-,7.47p,-,8.38p,9.31p,10.20p,10.58p,-,12.04a,5.34a,8.49a,-,10.03a,11.03a,4.56p,7.44p
+13,Riverdale,0,NY,E,-,-,-,6.13a,-,-[a],7.15a,7.46a,7.58a,9.00a,-,11.21a,-,12.01p,12.30p,-,12.49p,-,1.21p,2.32p,-,3.13p,3.46p,4.03p,-,-,4.34p,-,4.45p,4.49p,-,-,-,5.00p,5.08p,-,-,5.25p,-,5.39p,5.39p,5.56p,-,6.08p,6.41p,-,7.49p,-,8.41p,9.34p,10.23p,11.01p,-,12.07a,5.37a,8.52a,-,10.06a,11.07a,4.59p,7.47p
+13.5,Mt. St. Vincent,0,NY,E,-,-,-,-,-,-[a],7.17a,7.50a,8.00a,9.02a,-,11.23a,-,12.02p,12.32p,-,12.51p,-,1.22p,2.34p,-,3.14p,3.48p,4.05p,-,-,-,-,4.47p,4.51p,-,-,-,-,-,-,-,5.27p,-,-,5.41p[i],5.58p,-,6.10p,6.43p,-,7.51p,-,8.42p,9.35p[i],10.24p[i],11.02p,-,12.08a[i],-,8.54a,-,10.07a,11.08a,5.00p,7.48p
+14,Ludlow,0,NY,E,1.58a,-,5.44a,6.15a,-,6.52a,7.19a,7.52a,8.01a,9.03a,-,11.24a,11.45a,12.04p,12.33p,12.37p,12.53p,-,1.24p,2.36p,-,3.16p,3.50p,4.08p,-,-,4.38p,4.45p,4.49p,4.53p,-,-,-,5.02p,5.12p,-,5.19p,5.29p,-,5.42p,5.43p,6.00p,-,6.12p,6.45p,-,7.52p,-,8.43p,9.36p,10.25p,11.04p,-,12.09a,5.39a,8.55a,-,10.08a,11.10a,5.02p,7.49p
+15,Yonkers,1,NY,E,2.10a,4.08a,5.48a,6.19a,6.38a,6.55a,7.22a,7.55a,8.04a,9.05a,9.53a,11.28a,11.47a,12.07p,12.35p,12.41p,12.56p,1.12p,1.27p,2.39p,2.58p,3.19p,3.52p,4.11p,4.34p,-[a],4.41p,4.49p,4.51p,4.56p,-,-,-,5.04p,5.16p,-[a],5.23p,5.32p,-[a],5.44p,5.47p,6.02p,6.02p,6.15p,6.50p,7.09p,7.57p,8.03p,8.47p,9.40p,10.30p,11.07p,11.10p,12.15a,5.45a,8.57a,9.53a,10.10a,11.13a,5.05p,7.54p
+16,Glenwood,0,NY,E,2.13a[♮],-,5.51a,6.22a,-,6.58a,7.25a,ar 8.00a,8.07a,9.08a,-,11.30a,11.49a,12.10p,12.38p,12.43p,12.59p,-,1.30p,2.41p,-,3.21p,3.54p,4.14p,-,-,ar 4.44p,4.51p,4.54p,ar 4.59p,-,-,-,5.06p,ar 5.19p,-[a],5.26p,ar 5.35p,-[a],5.47p,5.49p,ar 6.06p,-,6.17p,6.53p,-,ar 8.01p,8.05p,8.49p,9.42p,10.32p,ar 11.09p,11.12p,12.18a,5.48a,9.00a,-,10.13a,11.15a,5.08p,7.56p
+18,Greystone,0,NY,E,-,-,5.54a,6.24a,-,7.01a,7.28a,,8.09a,9.10a,-,11.32a,11.51a,12.12p,12.40p,12.45p,1.01p,-,1.32p,2.44p,-,3.23p,3.57p,4.17p,-,-,,4.55p,4.57p,,-,-,-,5.08p,,-[a],5.29p,,-[a],5.49p,5.52p,,-,6.19p,6.56p,-,,8.07p,8.52p,9.45p,10.34p[i],,11.15p,12.20a,5.50a,9.02a,-,10.15a,11.17a,5.10p,7.58p
+19,Hastings-on-Hudson,0,NY,E,2.20a[♮],4.13a,5.57a,6.27a,-,7.04a,7.31a,,8.12a,9.13a,9.59a,11.35a,11.54a,12.15p,12.43p,12.48p,1.04p,-,1.35p,2.47p,-,3.26p,4.00p,4.20p,4.41p,-[a],,4.58p,5.01p,,-,-,-,5.11p,,5.10p,5.33p,,5.43p,5.52p,5.56p,,-,6.23p,6.59p,-,,8.09p,8.54p,9.47p,10.36p,,11.18p,12.23a,5.53a,9.05a,-,10.18a,11.20a,5.13p,8.00p
+20,Dobb's Ferry,0,NY,E,2.22a[♮],4.15a,6.00a,6.30a,-,7.07a,7.34a,,8.15a,9.16a,-,11.38a,11.57a,12.17p,12.46p,12.51p,1.06p,-,1.37p,2.49p,-,3.28p,4.03p,4.23p,4.44p,-[a],,5.02p,5.04p,,-,-,-,5.14p,,5.13p,5.36p,,5.46p,5.54p,5.59p,,-,6.25p,7.02p,-,,8.12p,8.57p,9.50p,10.39p,,11.21p,12.25a,5.56a,9.08a,-,10.20a,11.23a,5.16p,8.03p
+21,Ardsley-on-Hudson,0,NY,E,2.24a[♮],-,6.03a,6.33a,-,-[a],7.37a,,8.17a,9.18a,10.04a,11.40a,11.59a,12.19p,12.49p,12.53p,1.09p,1.20p[●],1.39p,2.52p,-,3.30p,4.05p,4.26p,4.47p,-[a],,5.05p,5.06p,,-,-,-,5.16p,,5.16p,5.38p,,5.49p,5.57p,6.01p,,-,6.27p,7.04p,-,,8.14p,8.59p,9.52p,10.41p,,11.23p,12.27a,5.59a,9.10a,-,10.23a,11.25a,5.19p,8.05p
+22,Irvington,0,NY,E,2.26a[♮],4.19a,6.05a,6.35a,-,7.11a,7.39a,,8.19a,9.20a,10.07a,11.43a,12.01p,12.22p,12.52p,12.56p,1.11p,-,1.42p,2.55p,-,3.33p,4.07p,4.28p,4.49p,-[a],,5.08p,5.10p,,-,-,-,5.19p,,5.18p,5.41p,,5.51p,5.59p,6.04p,,-,6.30p,7.07p,-,,8.17p,9.02p,9.55p,10.43p,,11.24p,12.30a,6.01a,9.12a,-,10.26a,11.27a,5.22p,8.08p
+25,Tarrytown,1,NY,E,2.38a,4.23a,6.10a,6.39a,-,7.16a,7.44a,,8.24a,9.25a,10.12a,11.48a,12.06p,12.28p,12.57p,1.02p,1.16p,1.28p,1.47p,3.00p,3.12p,3.38p,4.12p,4.33p,4.54p,-[a],,5.13p,5.15p,,-,5.09p,-,5.22p,,5.23p,5.46p,,5.56p,6.03p,6.08p,,6.15p,6.34p,7.11p,-,,8.22p,9.07p,10.00p,10.48p,,11.28p,12.35a,6.07a,9.17a,-,10.31a,11.32a,5.26p,8.13p
+26,Philipse Manor,0,NY,E,2.43a,-,6.13a,6.43a,-,-[a],7.47a,,8.27a,9.27a,-,11.51a,12.09p,12.31p,1.00p,1.05p,1.18p,1.31p[●],1.50p,3.02p,-,3.41p,4.14p,4.36p,4.57p,-[a],,5.16p,5.18p,,-,5.12p,-,5.25p,,5.26p,5.49p,,5.58p,6.06p,6.11p,,-,6.36p,7.14p,-,,8.25p,9.10p,10.03p,10.51p,,11.31p,12.38a,6.11a,9.19a,-,10.34a,11.35a,5.29p,8.16p
+29,Scarborough,0,NY,E,-,-,6.18a,6.47a,-,7.23a,7.52a,,8.31a,9.31a,10.19a,11.55a,12.13p,12.35p,1.05p,1.09p,1.23p,1.36p,1.54p,3.07p,-,3.43p,4.19p,4.41p,5.02p,-[a],,5.22p,5.23p,,-,5.17p,-,5.29p,,5.31p,5.54p,,6.03p,6.10p,6.15p,,-,6.41p,7.18p,-,,8.29p,9.14p,10.08p,10.55p,,11.35p,12.42a,6.15a,9.23a,-,10.38a,11.40a,5.33p,8.20p
+31,Ossining,0,NY,E,3.00a,4.31a,6.21a,6.53a,-,7.26a,7.56a,,8.35a,9.36a,10.24a,12.01p,12.18p,12.39p,1.08p,1.13p,1.27p,1.42p,1.58p,3.10p,3.21p,3.49p,4.22p,4.45p,5.06p,4.53p,,5.26p,5.26p,,5.15p,5.21p,5.19p,5.33p,,5.34p,5.57p,,6.06p,6.15p,6.18p,,6.24p,6.44p,7.22p,-,,8.33p,9.18p,10.14p,10.59p,,11.40p,12.47a,6.20a,9.27a,-,10.42a,11.45a,5.37p,8.24p
+33,Harmon,1,NY,E,3.05a,4.36a,6.26a,6.58a,7.01a,7.30a,8.00a,,8.42a,9.41a,10.28a,12.06p,12.24p,12.44p,1.12p,1.17p,1.31p,1.46p,2.02p,3.14p,3.26p,3.53p,4.26p,4.49p,5.11p,4.57p,,5.30p,5.32p,,5.19p,5.26p,5.23p,5.38p,,5.39p,6.02p,,6.11p,6.19p,6.23p,,6.28p,6.49p,7.27p,7.32p,,8.38p,9.24p,10.20p,11.04p,,11.45p,12.52a,6.25a,9.31a,10.16a,10.47a,11.50a,5.41p,8.29p
+34,Croton-on-Hudson,1,NY,E,3.20a,4.50a,6.36a,ar 7.04a,-,7.39a,ar 8.06a,,ar 8.51a,ar 9.47a,10.40a,12.17p,12.35p,ar 12.50p,ar 1.18p,ar 1.23p,ar 1.37p,1.57p,ar 2.09p,ar 3.20p,3.35p,ar 4.00p,ar 4.32p,ar 4.54p,ar 5.16p,5.07p,,ar 5.37p,ar 5.39p,,5.29p,ar 5.31p,5.32p,ar 5.42p,,5.47p,ar 6.08p,,ar 6.16p,ar 6.25p,ar 6.28p,,-,ar 6.54p,ar 7.32p,-,,ar 8.45p,9.37p,ar 10.27p,11.13p,,ar 11.51p,1.02a,ar 6.33a,ar 9.37a,10.31a,ar 10.53a,ar 11.57a,ar 5.46p,ar 8.37p
+36,Oscawana,0,NY,E,-,-,6.42a,,-,7.44a,,,,,10.45a,12.22p,12.40p,,,,,2.02p,,,3.39p,,,,,-,,,,,5.34p,,5.37p,,,5.52p,,,,,,,6.42p,,-,-,,,9.42p,,11.18p,,,1.07a,,,10.34a,,,,
+37,Crugers,0,NY,E,-,-,6.46a,,7.17a,7.47a,,,,,10.48a,12.25p,12.43p,,,,,2.05p,,,3.42p,,,,,-,,,,,5.37p,,5.39p,,,5.55p,,,,,,,6.45p,,,-,,,9.45p,,11.21p,,,1.10a,,,10.38a,,,,
+39,Montrose,0,NY,E,3.27a[i],-,6.50a,,-,7.50a,,,,,10.52a,12.30p,12.48p,,,,,2.09p,,,3.46p,,,,,-,,,,,5.42p,,5.44p,,,6.00p,,,,,,,6.50p,,,7.51p[i],,,9.48p,,11.24p,,,1.13a,,,ar 10.44a,,,,
+41,Peekskill,1,NY,E,ar 3.40a,ar 5.01a,ar 7.00a,,ar 7.24a,ar 7.57a,,,,,ar 10.59a,ar 12.37p,ar 12.54p,,,,,ar 2.15p,,,ar 3.53p,,,,,ar 5.17p,,,,,ar 5.48p,,ar 5.50p,,,ar 6.08p,,,,,,,ar 6.56p,,,ar 7.56p,,,ar 9.55p,,ar 11.31p,,,ar 1.22a,,,,,,,
