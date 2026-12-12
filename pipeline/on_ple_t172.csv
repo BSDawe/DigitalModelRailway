@@ -1,0 +1,67 @@
+# Pittsburgh & Lake Erie Railroad (NYC subsidiary: drawn as NYC, labelled P&LE) Table 172, "Pittsburgh to Youngstown" / "Youngstown to Pittsburgh", Official Guide, April 25, 1948, page 229 (scans
+# og1948_mc/ple_t172_p229_down.png, _up.png). FULL, as printed, BUSES LEFT OUT (Ellwood City and New Castle (Washington Street) rows: "Bus"). NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time.
+# Miles from Pittsburgh (down half; the up half prints miles from Youngstown). Wampum and New Castle print arr. / lve. lines (one row). Many locals end / start at College (Beaver Falls).
+# The down column 7 (Pittsburgh *10.15 p.m.) is at the right edge of the scan. The key is "Pages 229-230" (printed on page 230).
+# EXPLANATION OF REFERENCE MARKS, Pages 229-230 (the P&LE's own key): * Daily. † Daily, except Sunday. § Sunday only. c Stops on signal to discharge revenue passengers from points beyond Youngstown, O.
+# f Stops on signal to receive or discharge passengers. h Stops on signal to receive passengers to Ashtabula and beyond. j Stops daily, except Sunday. k Saturday only. t Stops on signal to receive passengers
+# to New Castle and beyond. z Sunday only arrives 3.25 p.m. ▲ Bus service between New Castle and New Castle (Washington Street) ... ■ No baggage carried. ‡ Daily, except Saturday and Sunday. + Coupon stations.
+#train col=No87 num=87 dir=down days=daily kind=passenger
+#train col=No27 num=27 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No17 num=17 dir=down days=daily kind=passenger
+#train col=No5 num=5 dir=down days=daily kind=passenger
+#train col=No39 num=39 dir=down days="Sat" kind=passenger note="■ No baggage carried."
+#train col=No85 num=85 dir=down days=daily kind=passenger
+#train col=No43 num=43 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No19 num=19 dir=down days="Sun" kind=passenger note="■ No baggage carried."
+#train col=No15 num=15 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No47 num=47 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="■ No baggage carried."
+#train col=No35 num=35 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ No baggage carried."
+#train col=No33 num=33 dir=down days=daily kind=passenger
+#train col=No11 num=11 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ No baggage carried."
+#train col=No23 num=23 dir=down days=daily kind=passenger
+#train col=No79 num=79 dir=down days=daily kind=passenger
+#train col=No7 num=7 dir=down days=daily kind=passenger
+#train col=No4 num=4 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ No baggage carried."
+#train col=No8 num=8 dir=up days=daily kind=passenger note="■ No baggage carried."
+#train col=No88 num=88 dir=up days=daily kind=passenger
+#train col=No46 num=46 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ No baggage carried."
+#train col=No38 num=38 dir=up days=daily kind=passenger
+#train col=No36 num=36 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="■ No baggage carried."
+#train col=No16 num=16 dir=up days=daily kind=passenger
+#train col=No24 num=24 dir=up days=daily kind=passenger
+#train col=No10 num=10 dir=up days=daily kind=passenger
+#train col=No12 num=12 dir=up days=daily kind=passenger note="■ No baggage carried."
+#train col=No26 num=26 dir=up days=daily kind=passenger
+#train col=No30 num=30 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No86 num=86 dir=up days=daily kind=passenger
+#train col=No34 num=34 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No87,No27,No17,No5,No39,No85,No43,No19,No15,No47,No35,No33,No11,No23,No79,No7,No4,No8,No88,No46,No38,No36,No16,No24,No10,No12,No26,No30,No86,No34
+0,Pittsburgh,1,PA,E,lv 12.40a[*],lv 5.45a[†],lv 7.25a[*],lv 10.30a[*],lv 11.20a[k],lv 12.15p[*],lv 2.50p[†],lv 2.55p[§],lv 3.25p[†],lv 4.25p[‡],lv 4.30p[†],lv 5.00p[*],lv 5.05p[†],lv 6.00p[*],lv 9.00p[*],lv 10.15p[*],ar 5.50a,ar 6.45a,ar 6.50a,ar 7.10a,ar 7.15a,ar 7.30a,ar 8.40a,ar 10.15a,ar 2.15p,ar 2.50p,ar 4.10p,ar 5.05p,ar 9.05p,ar 10.40p
+3.5,McKee's Rocks,0,PA,E,-,5.55a,-,-,11.26a,-,2.57p,3.01p,3.31p,-,4.35p,-,-,-,-,-,5.43a,6.36a,-,-,-,7.23a,8.30a,-,-,2.41p,-,4.51p,-,-
+8.9,Groveton,1,PA,E,-,6.04a,-,-,-,-,-,-,3.39p,-,f4.43p,-,-,-,-,-,f5.34a,f6.28a,-,-,-,7.16a,f8.22a,-,-,-,-,4.40p,-,-
+10.0,Montour Junction,1,PA,E,-,6.06a,-,-,-,-,-,-,3.41p,-,4.45p,-,-,-,-,-,5.31a,6.25a,-,-,-,7.13a,8.19a,-,-,-,-,-,-,-
+10.6,Coraopolis,1,PA,E,-,6.12a,7.40a,10.44a,11.35a,12.29p,3.07p,3.09p,3.44p,-,4.48p,5.13p[h],5.19p,6.15p,9.14p,10.29p,5.28a,6.22a,6.33a[c],6.54a,6.58a[c],7.10a,8.16a,9.56a,1.57p,2.31p,3.52p,4.37p,8.48p,10.23p
+11.7,Kendall,0,PA,E,-,f6.15a,-,-,-,-,-,-,f3.47p,-,-,-,-,-,-,-,f5.25a,f6.18a,-,-,-,-,-,-,-,-,-,-,-,-
+12.7,Stoop's Ferry,0,PA,E,-,f6.17a,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,f6.16a,-,-,-,-,-,-,-,-,-,-,-,-
+14.7,Glenwillard,0,PA,E,-,6.21a,-,-,-,-,-,-,3.52p,-,f4.51p,-,-,-,-,-,5.21a,f6.13a,-,-,-,-,-,-,-,-,-,-,-,-
+15.3,Anderson Road,0,PA,E,-,f6.24a,-,-,-,-,-,-,f3.54p,-,4.54p,-,-,-,-,-,-,f6.11a,-,-,-,-,-,-,-,-,-,-,-,-
+16.2,South Heights,0,PA,E,-,6.27a,-,-,-,-,-,-,3.56p,-,f4.55p,-,-,-,-,-,f5.18a,f6.09a,-,-,-,-,-,-,-,-,-,-,-,-
+18.1,West Economy,0,PA,E,-,6.32a,-,-,-,-,3.18p,3.18p,f3.58p,-,f4.57p,-,-,-,-,-,f5.16a,6.07a,-,-,-,-,-,-,-,2.21p,-,-,-,-
+19.1,Aliquippa,0,PA,E,-,6.40a,7.51a,10.55a,11.45a,12.39p,3.25p,3.24p,4.04p,4.48p,5.03p,-,5.28p,6.25p,9.23p,10.40p,5.13a,6.04a,6.22a[c],6.43a,6.46a[c],6.59a,8.05a,9.44a,1.46p,2.18p,3.42p,4.22p,8.37p,10.12p
+20.3,West Aliquippa,0,PA,E,-,6.45a,-,-,-,-,3.28p,3.27p,4.07p,-,5.06p,-,-,-,-,-,5.10a,6.01a,-,-,-,6.56a,8.02a,-,-,2.15p,-,f4.16p,-,-
+23.4,Colona,0,PA,E,-,f6.48a,-,-,-,-,3.33p,3.32p,-,-,-,-,-,-,-,-,f5.05a,f5.56a,-,-,-,6.52a,-,-,-,2.10p,-,-,-,-
+24.5,Monaca,1,PA,E,-,6.54a,-,-,11.51a,-,3.39p,3.35p,4.15p,4.54p,5.12p,-,5.35p,-,-,-,5.03a,5.54a,-,6.37a,-,6.49a,7.57a,-,-,2.08p,-,4.09p,-,-
+25.8,Beaver (Rochester),1,PA,E,-,7.01a,7.59a,11.03a,11.54a,12.48p,3.43p,3.38p,4.18p,4.57p,5.15p,5.30p[h],5.39p,6.35p,9.31p,10.52p,4.59a,5.50a,6.12a[c],6.34a,6.37a[c],6.46a,7.54a,9.34a,1.37p,2.04p,3.33p,4.03p,8.28p,10.03p
+27.9,Fallston,1,PA,E,-,7.06a,-,-,11.59a,-,3.48p,3.43p,4.23p,5.03p,f5.19p,-,-,-,-,-,f4.54a,5.44a,-,6.29a,-,6.41a,-,-,-,1.59p,-,3.58p,-,-
+29.2,B. Falls (New Brighton),1,PA,E,-,7.10a,8.05a,11.09a,12.02p,12.54p,3.52p,3.47p,4.27p,5.07p,5.23p,5.35p[t],5.45p,6.42p,9.36p,10.58p,4.51a,5.41a,6.06a[c],6.26a,6.30a[c],6.38a,7.49a,9.27a,1.31p,1.56p,3.27p,3.55p,8.22p,9.57p
+29.9,Beaver Falls (11th St.),1,PA,E,-,7.17a,-,-,12.05p,-,3.55p,3.50p,4.30p,5.10p,5.26p,-,5.48p,-,-,-,4.48a,5.38a,-,6.23a,-,6.35a,-,-,-,1.53p,-,3.48p,-,-
+31.2,College,0,PA,E,-,ar 7.25a,-,-,ar 12.10p,-,3.59p,ar 3.55p,ar 4.35p,ar 5.15p,ar 5.30p,-,ar 5.55p,-,-,-,lv 4.45a[†],lv 5.35a[*],-,lv 6.20a[†],-,lv 6.32a[†],-,-,-,lv 1.50p[*],-,3.43p,-,-
+40.8,Wampum,1,PA,E,-,,ar 8.20a / lv 8.20a,ar 11.23a / lv 11.23a,,ar 1.08p / lv 1.08p,ar 4.13p / lv 4.13p,,,,,ar 5.48p / lv 5.48p,,ar 6.56p / lv 6.56p,ar 9.50p / lv 9.50p,ar 11.14p / lv 11.14p,,,ar 5.52a / lv 5.52a,,ar 6.13a / lv 6.13a,,ar 7.36a / lv 7.36a,ar 9.12a / lv 9.12a,ar 1.17p / lv 1.17p,,ar 3.12p / lv 3.12p,ar 3.32p / lv 3.32p,ar 8.06p / lv 8.06p,ar 9.43p / lv 9.43p
+42.2,Newport,0,PA,E,-,,-,-,,-,-,,,,,-,,-,-,-,,,-,,-,,-,-,-,,-,-,-,-
+44.6,West Pittsburgh,0,PA,E,-,,-,-,,-,-,,,,,-,,-,-,-,,,-,,-,,[f],-,-,,-,f3.28p,-,-
+47.3,New Castle,1,PA,E,-,,ar 8.31a / lv 8.31a,ar 11.36a / lv 11.36a,,ar 1.18p / lv 1.18p,ar 4.25p / lv 4.25p,,,,,ar 5.59p / lv 5.59p,,ar 7.06p / lv 7.06p,ar 9.59p / lv 9.59p,ar 11.32p / lv 11.32p,,,ar 5.43a / lv 5.43a,,ar 6.04a / lv 6.04a,,ar 7.26a / lv 7.26a,ar 9.05a / lv 9.05a,ar 1.09p / lv 1.09p,,ar 3.05p / lv 3.05p,ar 3.24p / lv 3.24p,ar 7.59p / lv 7.59p,ar 9.36p / lv 9.36p
+51.9,Edenburg,0,PA,E,-,,-,-,,-,-,,,,,-,,-,-,-,,,-,,-,,-,-,-,,-,-,-,-
+57.2,Lowellville,1,OH,E,-,,-,-,,-,-,,,,,-,,-,-,-,,,-,,-,,-,-,-,,-,-,-,-
+60.3,Struthers,0,OH,E,-,,-,-,,-,-,,,,,-,,-,-,-,,,-,,-,,-,-,-,,-,-,-,-
+64.2,New York Central Sta.,1,OH,E,-,,-,ar 11.59a,,-,-,,,,,ar 6.25p,,-,-,ar 12.10a,,,-,,lv 5.35a[*],,-,-,lv 12.45p[*],,-,-,-,lv 9.10p[*]
+64.9,Youngstown,1,OH,E,ar 1.55a,,ar 9.01a,,,ar 1.50p,ar 5.00p,,,,,,,ar 7.40p,ar 10.30p,,,,lv 5.15a[*],,,,lv 7.00a[*],lv 8.40a[*],,,lv 2.40p[*],lv 3.00p[†],lv 7.35p[*],
