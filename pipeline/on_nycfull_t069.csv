@@ -1,0 +1,61 @@
+# New York Central (St. Lawrence Division) Table 69, "Syracuse, Richland, Watertown, Philadelphia and Massena", Official Guide, April 25, 1948, page 211 (Brendan's scan, private repo
+# scans/og1948_mc/t69_p211.png). FULL transcription, as printed (buses excluded: none in this table). NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern Standard time. Miles from Syracuse.
+# Richland, Watertown, Philadelphia and DeKalb Junction print arr. / lve. lines (one row). Down 55, 17, 7, 1, 9, 71, 19, 717, 719, 715; up 10, 16, 70, 46, 8, 18 (†), 80, 708, 18 (§, written No18s).
+# 70 and 46 "Does not carry baggage" (printed in their columns). Sunday 717 / 719 / 715 / 708 / 18s.
+# EXPLANATION OF SIGNS (page 211, its own key): * Daily. † Daily, except Sunday. § Sunday only. c Sunday and holidays only. f Stops on signal to receive or discharge passengers. i Stops only to discharge
+# passengers. k Saturday only. s Daily, except Sunday and holidays. | Meals or refreshments. + Coupon stations. (car) Rail-Auto Service available at this point. Holidays: ignored per the standing rule.
+# UNSURE: 715's small signs at Central Square, Parish and Adams read as z (not in this page's key: perhaps the s / c signs); 719's upper column is cut at the scan's join (its times from Watertown on
+# read from both halves). 55 from Table 61's 55 (Utica - Richland); 71 likewise.
+#train col=No55 num=55 dir=down days=daily kind=passenger links="same 55 Table 61"
+#train col=No17 num=17 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No7 num=7 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1 num=1 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No9 num=9 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No71 num=71 dir=down days=daily kind=passenger links="same 71 Table 61"
+#train col=No19 num=19 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No717 num=717 dir=down days="Sun" kind=passenger
+#train col=No719 num=719 dir=down days="Sun" kind=passenger
+#train col=No715 num=715 dir=down days="Sun" kind=passenger
+#train col=No10 num=10 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No16 num=16 dir=up days=daily kind=passenger
+#train col=No70 num=70 dir=up days=daily kind=passenger note="Does not carry baggage."
+#train col=No46 num=46 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Does not carry baggage."
+#train col=No8 num=8 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No18 num=18 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No80 num=80 dir=up days=daily kind=passenger
+#train col=No708 num=708 dir=up days="Sun" kind=passenger
+#train col=No18s num=18 dir=up days="Sun" kind=passenger
+mile,station,principal,prov,tz,No55,No17,No7,No1,No9,No71,No19,No717,No719,No715,No10,No16,No70,No46,No8,No18,No80,No708,No18s
+0,Syracuse,1,NY,E,,,lv 7.00a[†],,lv 1.50p[†],,,,,lv 8.15p[§],ar 11.50a,,,,ar 8.30p,,,ar 7.40p,
+5,Liverpool,0,NY,E,,,7.19a,,-,,,,,-,-,,,,f8.11p,,,7.20p[i],
+8,Woodard,1,NY,E,,,f7.24a,,-,,,,,-,-,,,,f8.06p,,,f7.16p,
+11,Clay,0,NY,E,,,7.30a,,-,,,,,-,-,,,,f8.00p,,,f7.11p,
+15,Brewerton,0,NY,E,,,7.37a,,2.22p,,,,,f8.45p,11.18a,,,,7.52p,,,7.06p,
+18,Central Square,1,NY,E,,,7.42a,,2.27p,,,,,8.49p[z],11.12a,,,,7.46p,,,7.00p,
+21,Mallory,0,NY,E,,,7.48a,,-,,,,,-,-,,,,f7.40p,,,f6.54p,
+24,Morse,0,NY,E,,,f7.52a,,-,,,,,-,-,,,,f7.36p,,,f6.50p,
+27,Parish,0,NY,E,,,7.58a,,2.41p,,,,,9.01p[z],10.59a,,,,7.32p,,,6.46p,
+31,Maple View,0,NY,E,,,8.05a,,2.48p,,,,,f9.08p,-,,,,7.25p,,,f6.39p,
+33,Fernwood,0,NY,E,,,8.11a,,f2.53p,,,,,-,-,,,,f7.19p,,,f6.34p,
+38,Pulaski,0,NY,E,,,8.21a,,3.01p,,,,,f9.20p,10.42a,,,,7.13p,,,6.28p,
+42,Richland,1,NY,E,lv 5.32a[*],,ar 8.31a / lv 8.31a,,ar 3.11p / lv 3.11p,lv 8.04p[*],,,,ar f9.28p / lv f9.28p,ar 10.33a / lv 10.33a,,ar 1.55p,,ar 7.05p / lv 7.05p,,,ar 6.20p / lv 6.20p,
+48,Lacona,0,NY,E,-,,8.40a,,3.19p,f8.11p,,,,f9.35p,10.24a,,f1.45p,,6.50p,,,6.07p,
+52,Mannsville,0,NY,E,-,,8.48a,,f3.26p,f8.19p,,,,-,-,,-,,6.39p,,,f5.59p,
+54,Pierrepont Manor,0,NY,E,-,,8.52a,,f3.29p,f8.23p,,,,f9.44p,f10.13a,,-,,6.35p,,,5.56p,
+60,Adams,0,NY,E,6.01a,,9.05a,,3.37p,f8.32p,,,,9.53p[z],10.06a,,-,,6.25p,,,5.48p,
+63,Adams Center,0,NY,E,6.08a,,9.13a,,f3.44p,f8.39p,,,,f9.59p,f9.57a,,-,,6.12p,,,5.40p,
+73,Watertown,1,NY,E,ar 6.25a,lv 6.40a[†],ar 9.38a,lv 12.30p[†],ar 4.05p / lv 4.40p,ar 9.00p,lv 9.55p[†],lv 6.40a[§],lv 7.15p[§],ar 10.20p / lv 10.30p,ar 9.36a / lv 9.40a,ar 12.25p,lv 1.00p[*],ar 1.40p,ar 5.38p / lv 5.55p,ar 9.34p,ar 9.50p,ar 5.15p / lv 5.20p,ar 9.34p
+78,Calcium,0,NY,E,,6.53a,,12.43p,f4.52p,,f10.10p,-,f7.28p,-,-,-,,-,f5.24p,-,-,f5.01p,-
+83,Evans Mills,0,NY,E,,7.03a,,12.53p,5.02p,,10.20p,f7.00a,7.37p,-,9.17a,11.50a,,f1.15p,5.13p,9.10p,9.29p[i],4.53p,9.10p
+90,Philadelphia,1,NY,E,,ar 7.14a / lv 7.14a,,ar 1.08p / lv 1.08p,ar 5.13p / lv 5.20p,,ar 10.30p / lv 10.35p,ar 7.11a / lv 7.11a,ar 7.48p / lv 7.48p,ar 11.02p / lv 11.02p,ar 9.06a / lv 9.06a,lv 11.35a[*],,lv 1.00p[†],ar 4.57p / lv 5.07p,ar 8.59p / lv 8.59p,lv 9.18p[*],ar 4.42p / lv 4.42p,ar 8.59p / lv 8.59p
+96,Antwerp,0,NY,E,,7.23a,,1.19p,5.31p,,10.50p,7.21a,f7.59p,f11.11p,8.56a,,,,4.48p,8.49p,,4.31p,8.49p
+102,Keenes,0,NY,E,,7.32a,,1.28p,f5.39p,,f11.00p,-,f8.07p,-,f8.45a,,,,f4.37p,f8.39p,,f4.22p,f8.39p
+108,Gouverneur,1,NY,E,,7.51a,,1.45p,5.55p,,11.15p,7.39a,8.29p,f11.28p,8.35a,,,,4.27p,8.29p,,4.12p,8.29p
+116,Richville,0,NY,E,,8.00a,,1.56p,f6.06p,,f11.30p,-,8.40p,-,f8.22a,,,,4.16p,8.13p,,f4.01p,8.13p
+123,DeKalb Junction,1,NY,E,,ar 8.10a / lv 8.16a,,ar 2.05p / lv 2.18p,ar 6.21p / lv 6.21p,,ar 11.45p / lv 11.50p,ar 7.59a / lv 7.59a,ar 8.55p / lv 8.55p,ar f11.47p / lv f11.47p,ar 8.09a / lv 8.11a,,,,ar 4.06p / lv 4.06p,ar 8.02p / lv 8.02p,,ar 3.52p / lv 3.52p,ar 8.02p / lv 8.02p
+127,Pyrites,0,NY,E,,-,,-,-,,-,-,-,-,-,,,,-,f7.56p,,-,f7.56p
+132,Canton,0,NY,E,,8.38a,,2.38p,6.34p,,12.10a,8.12a,9.13p,f11.58p,7.57a,,,,3.45p,7.48p,,3.38p,7.48p
+137,Eben,0,NY,E,,f8.48a,,f2.48p,-,,f12.20a,-,f9.23p,-,-,,,,f3.33p,f7.38p,,f3.28p,f7.38p
+142,Potsdam,0,NY,E,,9.05a,,3.24p,7.00p,,12.30a,8.32a,9.38p,f12.20a,7.41a,,,,3.24p,7.30p,,3.21p,7.30p
+148,Norwood,1,NY,E,,9.23a,,3.50p,7.20p,,12.45a,8.45a,9.50p,f12.35a,7.30a,,,,3.10p,7.20p,,3.10p,7.20p
+161,Massena,1,NY,E,,ar 9.45a,,ar 4.15p,ar 7.40p,,ar 1.20a,ar 9.10a,ar 10.10p,ar 12.55a,lv 7.10a[†],,,,lv 2.50p[†],lv 7.00p[†],,lv 2.50p[§],lv 7.00p[§]

@@ -1,0 +1,17 @@
+# New York Central Table 70, "Watertown - Carthage", Official Guide, April 25, 1948, page 211 (scan og1948_mc/t70_p211.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026).
+# Eastern Standard time. Miles from Watertown.
+# EXPLANATION OF SIGNS (page 211, its own key): * Daily. † Daily, except Sunday. § Sunday only. c Sunday and holidays only. f Stops on signal to receive or discharge passengers. i Stops only to discharge
+# passengers. k Saturday only. s Daily, except Sunday and holidays. | Meals or refreshments. + Coupon stations. (car) Rail-Auto Service available at this point. Holidays: ignored per the standing rule.
+#train col=No581 num=581 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No721 num=721 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No801 num=801 dir=down days=daily kind=passenger links="same 80 (Tables 65 / 69: Philadelphia - Watertown 9.50 p.m., Carthage 10.50 p.m. - Utica)?" note="Carthage f10.45 p.m. (f printed at the arrival)."
+#train col=No561 num=561 dir=down days="Sun" kind=passenger
+#train col=No672 num=672 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No752 num=752 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No572 num=572 dir=up days="Sun" kind=passenger
+mile,station,principal,prov,tz,No581,No721,No801,No561,No672,No752,No572
+0,Watertown,1,NY,E,lv 6.45a[†],lv 2.30p[†],lv 10.10p[*],lv 8.15a[§],ar 12.05p,ar 3.50p,ar 6.40p
+7,Black River,0,NY,E,7.00a,2.45p,f10.25p,8.30a,11.46a,3.35p,f6.23p
+9,Felt's Mills,0,NY,E,7.05a,2.50p,f10.29p,8.35a,f11.39a,f3.30p,f6.18p
+11,Great Bend,0,NY,E,7.10a,2.55p,f10.34p,8.40a,11.35a,3.25p,6.13p
+18,Carthage,1,NY,E,ar 7.20a,ar 3.05p,ar f10.45p,ar 8.50a,lv 11.23a[†],lv 3.12p[†],lv 6.00p[§]
