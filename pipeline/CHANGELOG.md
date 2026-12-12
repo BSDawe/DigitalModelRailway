@@ -4400,3 +4400,11 @@ SP system fixes from Brendan's review:
 ## Version 388 (12 Dec 2026)
 - Origins and destinations always the city (Brendan: the boards mixed "Chicago", "Grand Central, New York" and "Union Station"): endName uses the station's city zoomed in as well
   as out, and the ends beyond the map (real_ends) drop their bracketed station ("Chicago (La Salle St. Sta.)" -> "Chicago"). Street-named interurban stops keep their names.
+
+## Version 389 (12 Dec 2026)
+- NYC trains that run only inside the 1948 electric zone (Grand Central - Harmon, Grand Central - North White Plains) drawn as electric multiple-unit trains (motor style, named
+  "Electric train"): all 153 Harlem locals of Table 89 and 14 Hudson locals of Table 85 (Brendan's rule). The Hudson locals to Croton-on-Hudson (one mile past Harmon, with the
+  printed 10 - 15 minute waits at Harmon: an engine change) stay locomotive-hauled: flagged for Brendan.
+- The same NYC train printed in several tables over the same stretch is drawn once (Brendan: three 12s and two 212s out of St. Louis): nyc_build._plan keeps the table timing it at
+  the most stations and leaves the others the junction station only (81 train-table pairs, Big Four St. Louis - Indianapolis - Cleveland / Cincinnati / Detroit, the main line
+  and Lake Shore, Harlem and Chatham, B&A branches).

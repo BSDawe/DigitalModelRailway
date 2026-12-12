@@ -34,6 +34,61 @@ OVER = {'on_nycfull_t007': dict(drop=['Troy']), 'on_nycfull_t009': dict(drop=['T
         'on_ple_t172': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 172'), 'on_ple_t173': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 173'),
         'on_nycfull_mc028': dict(label='New York Central (Michigan Central)', short='NYC Table 28', via=[('Chicago (Central Station)', 'Kalamazoo, Mich.', 141.5)]),   # Brendan: by the main line, not the Air Line 'on_nycfull_mc037': dict(label='New York Central (Michigan Central)', short='NYC Table 37'),
         'on_nycfull_mc042': dict(label='New York Central (Michigan Central)', short='NYC Table 42')}
+ZONE = {'on_nycfull_t085': 'Harmon', 'on_nycfull_t085r': 'Harmon', 'on_nycfull_t007': 'Harmon', 'on_nycfull_t009': 'Harmon',
+        'on_nycfull_t087': 'White Plains', 'on_nycfull_t087r': 'White Plains', 'on_nycfull_t089': 'White Plains (North Sta.)', 'on_nycfull_t089r': 'White Plains (North Sta.)'}
+def emu_cols(stem, tab):
+    """trains that run only inside the 1948 electric zone (Grand Central - Harmon, Grand Central - North White Plains): electric multiple-unit trains (Brendan, 12 Dec 2026)"""
+    if stem not in ZONE: return {}
+    names = [r['station'] for r in tab['rows']]
+    g = next(i for i, n in enumerate(names) if 'Grand Central' in n); e = names.index(ZONE[stem])
+    zone = set(names[min(g, e):max(g, e) + 1]); out = {}
+    for t in tab['trains']:
+        st = [r['station'] for r in tab['rows'] if ab_table.cell(r.get(t['col'], ''))]
+        if st and all(n in zone for n in st): out[t['col']] = t
+    return out
+_load = ab_table.load
+def _load_emu(fn):
+    tab = _load(fn); stem = os.path.basename(fn)[:-4]
+    for c, t in emu_cols(stem, tab).items():
+        t['kind'] = 'motor'
+        t['note'] = ((t.get('note') or '') + ' Runs only inside the electric zone: drawn as an electric multiple-unit train (Claude, by Brendan\'s rule, 12 Dec 2026).').strip()
+    return tab
+# the same train printed in several tables over the same stretch (Brendan, 12 Dec 2026: three No. 12s and two No. 212s out of St. Louis): drawn once, from the table that times it
+# at the most stations there; the other tables keep only the station where the train goes on beyond the stretch (the join), or lose the train if it does not
+DEDUP = {}
+def _plan():
+    import collections
+    tabs = {s: _load(os.path.join(HERE, s + '.csv')) for s in STEMS}
+    kk = lambda r: (nyc_lines.canon(re.sub(r'\s*\(.*?\)', '', r['station'])), r.get('prov') or '')
+    occ = collections.defaultdict(list)
+    for s, tab in tabs.items():
+        built = set(cols_of(s, tab))
+        for t in tab['trains']:
+            if t['col'] not in built: continue
+            c = {i: ab_table.cell(r.get(t['col'], '')) for i, r in enumerate(tab['rows'])}
+            c = {i: v for i, v in c.items() if v}
+            if len(c) >= 2: occ[t['num']].append((s, t['col'], {kk(tab['rows'][i]): (i, v) for i, v in c.items()}))
+    for num, L in occ.items():
+        for x in range(len(L)):
+            for y in range(len(L)):
+                if x == y or L[x][0] == L[y][0]: continue
+                (sa, ca, A), (sb, cb, B) = L[x], L[y]
+                com = [k for k in A if k in B and min(min(abs(a - b) % 86400, 86400 - abs(a - b) % 86400) for a in A[k][1][:2] for b in B[k][1][:2]) <= 600]
+                if len(com) < 2: continue
+                ia = sorted(A[k][0] for k in com); ib = sorted(B[k][0] for k in com)
+                na = sum(ia[0] <= i <= ia[-1] for i, _ in A.values()); nb = sum(ib[0] <= i <= ib[-1] for i, _ in B.values())
+                if (nb, sb) < (na, sa): continue            # B is the fuller timing (ties: the later file keeps): drop the stretch from A
+                lo, hi = ia[0], ia[-1]
+                before = any(i < lo for i, _ in A.values()); after = any(i > hi for i, _ in A.values())
+                keep = ({lo} if before else set()) | ({hi} if after else set())
+                DEDUP.setdefault((sa, ca), set()).update(i for i, _ in A.values() if lo <= i <= hi and i not in keep)
+def _load_dd(fn):
+    tab = _load_emu(fn); stem = os.path.basename(fn)[:-4]
+    for (s, c), rows in DEDUP.items():
+        if s == stem:
+            for i in rows: tab['rows'][i][c] = ''
+    return tab
+ab_table.load = _load_dd
 def cols_of(stem, tab):
     out = []
     for t in tab['trains']:
@@ -50,6 +105,7 @@ def spec(stem):
     m = re.match(r'on_(?:nycfull_|pe_|ple_)(?:t|mc)0*(\d+)([a-z]*)', stem)
     short = o.get('short') or ('NYC Table ' + m.group(1) + m.group(2).replace('r', '').replace('a', 'a'))
     names = {t['col']: t['name'] for t in tab['trains'] if t.get('name')}
+    for c in emu_cols(stem, tab): names.setdefault(c, 'Electric train')
     leg = dict(csv=fn, **{k: o[k] for k in ('a', 'b') if o.get(k)})
     rail = 'dm' if stem == 'on_nycfull_t036' else 'nycus'
     if rail == 'dm': leg['a'] = 'Bay City'; a = 'Bay City'
@@ -61,7 +117,9 @@ def spec(stem):
                 via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), drop=o.get('drop'), ends=True, realends=True, prov={**{r['station']: r.get('prov') or '' for r in R}, **{r['station'].replace('Junc.', 'Junction').replace('So. ', 'South '): r.get('prov') or '' for r in R}})
 FILES = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'on_nycfull_*.csv')) + glob.glob(os.path.join(HERE, 'on_pe_t*.csv')) + glob.glob(os.path.join(HERE, 'on_ple_t*.csv')))
 STEMS = [s for s in FIRST if s in FILES] + [s for s in FILES if s not in FIRST and s not in SKIPF]
-def specs(): return [spec(s) for s in STEMS]
+def specs():
+    if not DEDUP: _plan()
+    return [spec(s) for s in STEMS]
 def use(s):
     nyc_lines.PROV.clear(); nyc_lines.PROV.update(s['prov']); nyc_lines._MAPX.clear()
 if __name__ == '__main__':
