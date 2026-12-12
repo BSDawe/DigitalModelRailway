@@ -1,0 +1,19 @@
+# New York Central Table 86, "Albany and Troy", Official Guide, April 25, 1948, page 217 (scan og1948_mc/t86_p217.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time.
+# UNSURE: 711's z (stops Saturday only) at Madison Street and Adams Street.
+# EXPLANATION OF SIGNS (page 217, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# i Stops to discharge passengers only. k Saturday only. s Stops Sunday only. w Stops only on May 31, July 5 and September 6. z Stops Saturday only. ⊙ Will not run May 31, July 5 or September 6.
+# ■ Daily, except Saturday and Sunday. ⊡ Baggage cannot be handled ... forwarded to most convenient station. ◆ Does not carry baggage. ) No baggage service on Sunday. + Coupon stations.
+#train col=No711 num=711 dir=down days=daily kind=passenger
+#train col=No705 num=705 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No700 num=700 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No722 num=722 dir=up days=daily kind=passenger
+#train col=No724 num=724 dir=up days=daily kind=passenger
+#train col=No706 num=706 dir=up days=daily kind=passenger
+#train col=No766 num=766 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No711,No705,No700,No722,No724,No706,No766
+0,Albany,1,NY,E,lv 10.30a[*],lv 5.45a[†],ar 6.43a,ar 11.45a,ar 2.20p,ar 5.20p,ar 9.10p
+0.6,Rensselaer,0,NY,E,-,5.50a,-,-,-,5.15p,-
+5.3,Iron Works,0,NY,E,-,5.57a,-,-,-,5.03p,-
+6.3,Madison Street,0,NY,E,10.40a[z],6.00a,-,-,-,5.00p,-
+6.6,Adams Street,0,NY,E,10.43a[z],6.02a,-,-,-,4.58p,-
+7.3,Troy,1,NY,E,ar 10.55a,ar 6.06a,lv 6.25a[†],lv 11.25a[*],lv 2.00p[*],lv 4.55p[*],lv 8.50p[*]

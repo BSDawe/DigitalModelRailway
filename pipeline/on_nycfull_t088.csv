@@ -1,0 +1,40 @@
+# New York Central (Harlem Division) Table 88, "Lake Mahopac Branch", Official Guide, April 25, 1948, pages 218 (down) and 219 (up) (scans og1948_mc/t88_p218.png, t88_p219.png). FULL, as printed.
+# NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from New York (Golden's Bridge 44, on the Harlem line, Table 87). Trains run New York - Golden's Bridge over the Harlem (the New York time
+# printed; the Harlem stops are in Table 87) and up the branch. Summer first / last trips (June 14 - September 11) all cover the target week.
+# UNSURE: 533 and 537 Tilly Foster sign (z = stops Saturday only?); 557's day sign (read ‡). Brewster for 533 prints only "P M".
+# EXPLANATION OF SIGNS (page 218, its own key): † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. a Stops Friday only to receive or discharge passengers. f Stops on
+# signal to receive or discharge passengers. h Stops regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. r Runs Friday and Saturday only. v Friday only.
+# x Stops only to receive or discharge passengers for or from White Plains and beyond. z Stops Saturday only. ⊙ Does not carry baggage on Saturday. ⊡ Shenorock is nine-tenths of a mile west of Lincolndale.
+# ♮ Daily, except Saturday and Sunday. ◆ Does not carry baggage. | Meals. + Coupon stations.
+# EXPLANATION OF SIGNS (page 219, the up half's own key): † Daily, except Sunday. § Sunday only. f Stops on signal to receive or discharge passengers. i Stops only to discharge passengers. w Stops only
+# on May 31, July 5 and September 6. x Stops only to receive passengers for White Plains and beyond. z Stops Saturday only. ♮ Runs Monday only. ⊡ Shenorock ... ◆ Does not carry baggage. | Meals.
+#train col=No503 num=503 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="First trip June 14. Last trip September 11."
+#train col=No571 num=571 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="First trip June 14. Last trip September 11."
+#train col=No533 num=533 dir=down days="Sat" kind=passenger note="◆. Saturday only. Ends Tilly Foster (Brewster prints P M only)."
+#train col=No535 num=535 dir=down days="Sat" kind=passenger note="First trip June 19. Last trip September 11. Saturday only."
+#train col=No557 num=557 dir=down days="Tue,Wed,Thu,Fri,Sun" kind=passenger note="◆. Last trip Sept. 10. *** WILL NOT RUN JULY 5 *** (or Sept. 6). Daily except Saturday (sign read ‡)."
+#train col=No537 num=537 dir=down days="Tue,Wed,Thu,Fri,Sun" kind=passenger note="◆. First trip June 14. *** WILL NOT RUN JULY 5 *** (May 31, Sept. 6)."
+#train col=No523 num=523 dir=down days="Sat" kind=passenger note="◆. Saturday only."
+#train col=No545 num=545 dir=down days="Tue,Wed,Thu,Fri,Sun" kind=passenger note="◆. First trip June 14. Last trip September 10. *** WILL NOT RUN JULY 5 *** (or Sept. 6)."
+#train col=No549 num=549 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆. First trip June 14. Last trip September 11. *** WILL NOT RUN JULY 5 *** (or Sept. 6). Lake Mahopac †6.51; Mahopac - Brewster k (Saturday only)."
+#train col=No509 num=509 dir=down days="Sun" kind=passenger note="◆."
+#train col=No517 num=517 dir=down days="Sun" kind=passenger note="◆."
+#train col=No506 num=506 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆. First trip June 14. Last trip September 11."
+#train col=No508 num=508 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆. First trip June 14. Last trip September 11. *** WILL NOT RUN JULY 5 *** (or Sept. 6)."
+#train col=No530 num=530 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="◆. *** WILL NOT RUN JULY 5 *** (May 31, Sept. 6)."
+#train col=No516 num=516 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="First trip June 14. Last trip September 11. *** WILL NOT RUN JULY 5 *** (or Sept. 6)."
+#train col=No534 num=534 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="First trip June 14. Last trip September 11."
+#train col=No524 num=524 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="First trip June 14. Last trip September 11."
+#train col=NoB num="" dir=up days="Mon" kind=passenger note="◆. Column B: RUNS MAY 31, JULY 5 AND SEPTEMBER 6 ONLY (in the week: Monday July 5). Unnumbered."
+#train col=No518 num=518 dir=up days="Sun" kind=passenger note="◆."
+#train col=No536 num=536 dir=up days="Sun" kind=passenger note="◆."
+mile,station,principal,prov,tz,No503,No571,No533,No535,No557,No537,No523,No545,No549,No509,No517,No506,No508,No530,No516,No534,No524,NoB,No518,No536
+0,New York (Grand Central Terminal),1,NY,E,lv 7.12a[†],lv 10.00a[†],lv 11.50a[k],lv 1.55p[k],lv 2.20p[‡?],lv 3.53p[‡],lv 4.19p[k],lv 4.39p[‡],lv 4.57p[†],lv 7.30a[§],lv 10.56a[§],ar 7.14a,ar 7.53a,ar 8.15a,ar 9.08a,ar 12.46p,ar 6.50p,ar 9.07p,ar 4.27p,ar 9.10p
+44,Golden's Bridge,1,NY,E,8.50a,11.31a,1.16p,3.22p,3.47p,5.15p,5.53p,6.06p,6.31p,9.03a,12.38p,5.34a,6.19a,6.45a,7.38a,11.13a,5.01p,7.38p,2.46p,7.37p
+48,Lincolndale,0,NY,E,8.59a,11.40a,1.25p,3.31p,3.56p,5.24p,6.02p,6.14p,6.40p,9.12a,12.48p,5.25a,6.11a,6.36a,7.29a,11.04a,4.51p,7.28p,2.37p,7.28p
+52,Lake Mahopac,1,NY,E,ar 9.10a,ar 11.51a,1.38p,ar 3.42p,ar 4.08p,5.40p,ar 6.13p,6.26p,6.51p[†],ar 9.25a,ar 1.03p,lv 5.16a[†],lv 6.01a[†],6.26a,lv 7.19a[†],lv 10.54a[†],lv 4.37p[†],lv 7.18p,lv 2.26p[§],lv 7.18p[§]
+53,Mahopac,1,NY,E,,,f1.40p,,,5.42p,,f6.28p,6.53p[k],,,,,f6.21a,,,,,,
+55,Crafts,0,NY,E,,,1.46p,,,f5.48p,,f6.32p,f6.57p,,,,,-,,,,,,
+57,Carmel,0,NY,E,,,1.52p,,,5.54p,,6.37p,7.02p,,,,,6.09a,,,,,,
+60,Tilly Foster,0,NY,E,,,ar 1.58p[z?],,,ar 6.00p[z?],,f6.42p,f7.07p,,,,,f6.01a,,,,,,
+62,Brewster,1,NY,E,,,,,,,,ar 6.51p,ar 7.16p[k],,,,,lv 5.53a[†],,,,,,

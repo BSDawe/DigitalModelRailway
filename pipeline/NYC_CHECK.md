@@ -224,6 +224,13 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - Table 69 (Syracuse - Richland - Watertown - Philadelphia - Massena): 19 trains; 55 and 71 continue Table 61's Utica - Richland runs to Watertown.
 - Table 70 (Watertown - Carthage): 581, 721, 801, 561 / 672, 752, 572. No. 801 (Watertown 10.10 - Carthage 10.45 p.m.) reads as No. 80's "via Watertown" leg (Table 65): one train, renumbered?
 
+## Tables 79, 86, 88 (transcribed by Claude, 11 Dec 2026; not built)
+
+- Table 79 (New York - Weehawken - Kingston - Catskill Mountain Branch - Oneonta): 537 (Friday), 501 / 502 (weekends; "will not run July 4, but will run July 5"), 538 (Sundays), 509 / 528 daily. Split
+  sub-columns (509, 528, 502: weekday / Saturday and Sunday New York - Kingston legs) entered as separate trains. [ ] Which 502 sub-column runs Monday July 5 (entered: the Saturday one)?
+- Table 86 (Albany - Troy locals): 711, 705 / 700, 722, 724, 706, 766.
+- Table 88 (Lake Mahopac Branch, both directions): trains New York - Golden's Bridge - Lake Mahopac (- Brewster); summer trips; several "will not run July 5"; column B runs only May 31 / July 5 / Sept 6.
+
 ## Pages received, to transcribe (Claude, one at a time, no more workers: Brendan 11 Dec 2026)
 
 - [x] p. 196 (Tables 13 and 14 DONE 11 Dec 2026): Table 13 (St. Louis - Terre Haute - Indianapolis - Cleveland, both directions; "local trains Indianapolis - Cleveland, see following page") and Table 14 (St. Louis / Indianapolis - Toledo - Detroit, both directions). Scans og1948_mc/t13_p196.png, t14_p196_down.png, t14_p196_up.png.
