@@ -1,0 +1,53 @@
+# New York Central (Boston & Albany) Table 92, "Boston to Riverside - Via Highland Branch" and "Riverside to Boston", Official Guide, April 25, 1948, page 223 (scans og1948_mc/t92_p223_out.png,
+# t92_p223_in.png). FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Boston (outbound); inbound trains call at Huntington Avenue (printed 10.90 from Riverside,
+# entered at 1.35 from Boston) instead of Trinity Place. ♮ (no baggage) heads most columns.
+# EXPLANATION OF SIGNS (page 223, its own key): * Daily. † Daily, except Sunday. § Sunday only. a Daily, except Saturday and Sunday. f Will stop on signal to receive or discharge passengers. h Stops
+# regularly, but only to receive passengers. i Stops only to discharge passengers. k Saturday only. ♮ Does not carry baggage. ♯ Will not run May 31, June 17, July 5 or September 6. + Coupon stations.
+#train col=No257 num=257 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No259 num=259 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No277 num=277 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No283 num=283 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No285 num=285 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No291 num=291 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No293 num=293 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No295 num=295 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No299 num=299 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No301 num=301 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No303 num=303 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No305 num=305 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No309 num=309 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No315 num=315 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No321 num=321 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No327 num=327 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No261 num=261 dir=down days="Sun" kind=passenger
+#train col=No287 num=287 dir=down days="Sun" kind=passenger
+#train col=No258 num=258 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No262 num=262 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No264 num=264 dir=up days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6). Starts Woodland (Riverside prints A M only)."
+#train col=No268 num=268 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No270 num=270 dir=up days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No272 num=272 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No274 num=274 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No276 num=276 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No286 num=286 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No296 num=296 dir=up days="Tue,Wed,Thu,Fri" kind=passenger note="♯ WILL NOT RUN JULY 5 (May 31, June 17, Sept. 6)."
+#train col=No300 num=300 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No320 num=320 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=No284 num=284 dir=up days="Sun" kind=passenger
+#train col=No308 num=308 dir=up days="Sun" kind=passenger
+mile,station,principal,prov,tz,No257,No259,No277,No283,No285,No291,No293,No295,No299,No301,No303,No305,No309,No315,No321,No327,No261,No287,No258,No262,No264,No268,No270,No272,No274,No276,No286,No296,No300,No320,No284,No308
+0,Boston (South Station),1,MA,E,lv 6.11a[a],lv 7.10a[†],lv 10.35a[a],lv 12.10p[†],lv 1.20p[†],lv 3.05p[a],lv 3.30p[†],lv 3.55p[a],lv 4.18p[a],lv 4.21p[a],lv 4.36p[a],lv 4.40p[†],lv 5.05p[a],lv 6.20p[†],lv 8.50p[a],lv 10.55p[†],lv 9.25a[§],lv 3.45p[§],ar 5.55a,ar 6.56a,ar 7.18a,ar 7.35a,ar 7.50a,ar 8.05a,ar 8.50a,ar 9.50a,ar 11.51a,ar 3.45p,ar 5.12p,ar 10.15p,ar 11.10a,ar 6.30p
+1.25,Trinity Place,0,MA,E,6.15a,7.14a,10.39a,12.14p,1.24p,3.09p,3.34p,3.59p,4.22p,4.25p,4.40p,4.44p,5.09p,6.24p,8.54p,10.59p,9.29a,3.49p,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+1.35,Huntington Avenue,0,MA,E,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,5.50a,6.51a,7.13a,7.30a,7.45a,8.00a,8.45a,9.45a,11.46a,3.40p,5.07p,10.10p,11.05a,6.25p
+3.16,Longwood,0,MA,E,6.20a,7.21a,10.44a,12.19p,1.29p,3.14p,3.39p,4.05p,-,4.31p,-,4.50p,5.15p,6.29p,8.59p,11.04p,9.34a,3.54p,5.45a,6.44a,-,7.23a,7.40a,7.54a,8.41a,9.41a,11.42a,3.36p,5.02p,10.06p,11.01a,6.21p
+3.89,Brookline,0,MA,E,6.22a,7.23a,10.48a,12.21p,1.32p,3.16p,3.41p,4.07p,-,4.34p,-,4.53p,5.17p,6.31p,9.01p,11.06p,9.36a,3.56p,5.43a,6.41a,-,7.21a,7.37a,7.52a,8.39a,9.39a,11.40a,3.34p,5.00p,10.04p,10.59a,6.19p
+4.43,Brookline Hills,0,MA,E,6.24a,7.26a,10.50a,12.23p,1.34p,3.18p,3.43p,4.09p,-,4.37p,-,4.55p,5.19p,6.33p,9.03p,11.08p,9.38a,3.58p,5.41a,6.39a,-,7.18a,-,7.50a,8.37a,9.37a,11.38a,3.31p,4.58p,10.02p,10.57a,6.17p
+5.2,Beaconsfield,0,MA,E,6.26a,7.29a,10.52a,12.26p,1.36p,3.21p,3.46p,4.12p,-,4.40p,-,4.58p,5.22p,6.35p,9.05p,11.10p,9.40a,4.01p,5.39a,6.37a,-,7.15a,-,7.48a,8.35a,9.35a,11.36a,3.29p,-,10.00p,10.55a,6.15p
+5.62,Reservoir,0,MA,E,6.28a,7.32a,10.54a,12.28p,1.38p,3.23p,3.48p,4.14p,-,4.42p,-,5.00p,5.24p,6.37p,9.07p,11.12p,9.42a,4.03p,5.37a,6.35a,-,7.12a,-,7.46a,8.33a,9.33a,11.34a,3.27p,4.54p,9.58p,10.53a,6.13p
+6.65,Chestnut Hill,0,MA,E,6.32a,7.36a,10.57a,12.31p,1.42p,3.26p,3.51p,4.18p,4.33p,4.45p,4.52p,5.03p,5.28p,6.40p,9.10p,11.15p,9.46a,4.06p,5.34a,6.32a,7.02a,7.09a,7.31a,7.43a,8.30a,9.30a,11.31a,3.24p,4.50p,9.55p,10.50a,6.10p
+8.11,Newton Centre,0,MA,E,6.40a,7.41a,11.03a,12.34p,1.50p,3.30p,3.55p,4.22p,4.37p,4.48p,4.56p,5.06p,5.32p,6.43p,9.13p,11.18p,9.55a,4.09p,5.31a,6.29a,6.58a,7.05a,7.27a,7.39a,8.27a,9.27a,11.28a,3.21p,4.46p,9.51p,10.47a,6.07p
+8.94,Newton Highlands,0,MA,E,6.44a,7.44a,11.06a,12.37p,1.54p,3.33p,3.58p,4.25p,4.40p,4.51p,4.59p,5.09p,5.35p,6.46p,9.16p,11.21p,9.58a,4.12p,5.28a,6.26a,6.55a,7.02a,7.23a,7.36a,8.25a,9.24a,11.25a,3.19p,4.37p,9.49p,10.44a,6.04p
+9.7,Eliot,0,MA,E,6.47a,7.46a,11.08a,12.39p,1.56p,3.35p,4.00p,4.27p,4.43p,4.54p,5.01p,5.11p,5.38p,6.48p,9.18p,11.23p,10.00a,4.14p,5.26a,6.24a,6.52a,6.59a,7.20a,7.34a,8.22a,9.22a,11.22a,3.17p,4.34p,9.47p,10.42a,6.02p
+10.54,Waban,0,MA,E,6.50a,7.48a,11.11a,12.41p,1.58p,3.37p,4.02p,4.29p,4.46p,4.57p,5.03p,5.13p,5.40p,6.50p,9.20p,11.25p,10.02a,4.16p,5.24a,6.22a,6.49a,6.56a,7.17a,7.31a,8.20a,9.20a,11.20a,3.14p,4.31p,9.45p,10.40a,6.00p
+11.56,Woodland,0,MA,E,6.53a,7.50a,11.14a,12.43p,2.01p,3.40p,4.05p,4.32p,4.49p,5.00p,5.05p,5.16p,5.43p,6.53p,9.23p,11.28p,10.05a,4.18p,5.22a,6.20a,lv 6.45a[a],6.53a,7.12a,7.28a,8.17a,9.17a,11.17a,3.12p,4.28p,9.42p,10.37a,5.57p
+12.25,Riverside,1,MA,E,ar 6.55a,ar 7.51a,ar 11.17a,ar 12.45p,ar 2.03p,ar 3.42p,ar 4.07p,ar 4.34p,ar 4.52p,ar 5.03p,ar 5.07p,ar 5.19p,ar 5.45p,ar 6.55p,ar 9.25p,ar 11.30p,ar 10.07a,ar 4.20p,lv 5.20a[†],lv 6.18a[†],,lv 6.50a[†],lv 7.10a[a],lv 7.25a[†],lv 8.15a[†],lv 9.15a[a],lv 11.15a[†],lv 3.10p[a],lv 4.26p[a],lv 9.40p[a],lv 10.35a[§],lv 5.55p[§]
