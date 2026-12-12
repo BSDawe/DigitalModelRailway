@@ -59,6 +59,8 @@ HAND = {('cleveland (union terminal)', 'OH'): (*_TP['Cleveland Union Terminal'],
         ('peoria (union station)', 'IL'): (-89.5925, 40.6880, 'Peoria Union Station (Peoria & Pekin Union), by the river at the foot of State Street (Claude, approximate)', 1500),
         ('sedgwick ave', 'NY'): (-73.9290, 40.8372, 'Sedgwick Avenue, the Putnam Division terminal by the Harlem River (Claude, approximate)', 800),
         ('new york (foot cortlandt st)', 'NY'): (-74.0135, 40.7105, 'the Cortlandt St. ferry slip, Manhattan (Claude, approximate)', 300),
+        ('oneida', 'NY'): (-75.65797, 43.09337, 'Oneida, on the 1948 line through the city (Brendan; the point by Claude, approximate)', 300),
+        ('palmyra', 'NY'): (-77.22014, 43.06891, 'Palmyra, on the main line (the town point is by the West Shore; Brendan, 12 Dec 2026)', 300),
         ('new york (foot west 42d st)', 'NY'): (-74.0035, 40.7615, 'the West 42d St. ferry slip, Manhattan (Claude, approximate)', 300)}
 SHARE = {('new york (grand central terminal)', 'NY'): 'CN_NEW_YORK_GRAND_CENTRAL_N_Y', ('new york (125th street)', 'NY'): 'DH_NEW_YORK_125TH_STREET_N_Y',
          ('albany (union station)', 'NY'): 'DH_ALBANY_N_Y', ('troy', 'NY'): 'DH_TROY_N_Y', ('utica', 'NY'): 'NYC_UTICA_N_Y',
@@ -66,7 +68,8 @@ SHARE = {('new york (grand central terminal)', 'NY'): 'CN_NEW_YORK_GRAND_CENTRAL
          ('chicago (central station)', 'IL'): 'NYC_CHICAGO_CENTRAL_ILL', ('chicago (la salle st station)', 'IL'): 'NYC_CHICAGO_LA_SALLE_STREET_ILL',
          ('detroit', 'MI'): 'NYC_DETROIT_MICH', ('springfield', 'MA'): 'CN_SPRINGFIELD_MASS', ('niagara falls', 'NY'): 'CN_NIAGARA_FALLS_N_Y',
          ('suspension bridge', 'NY'): 'CN_SUSPENSION_BRIDGE_N_Y', ('jackson', 'MI'): 'NYC_JACKSON_MICH', ('harmon', 'NY'): 'NYC_HARMON_N_Y',
-         ('south bend', 'IN'): 'CN_SOUTH_BEND_IND'}   # South Bend Union Station: an NYC station the GTW uses (Brendan, 12 Dec 2026); the GTW builds it first
+         ('south bend', 'IN'): 'CN_SOUTH_BEND_IND',
+         ('herkimer (mohawk-ilion)', 'NY'): 'NYC_HERKIMER_N_Y', ('fonda (fultonville)', 'NY'): 'NYC_FONDA_N_Y', ('poughkeepsie', 'NY'): 'RUT_POUGHKEEPSIE_N_Y'}   # South Bend Union Station: an NYC station the GTW uses (Brendan, 12 Dec 2026); the GTW builds it first
 _MAPX, _MAPN = {}, {}
 def _map():
     if not _MAPX:
@@ -202,21 +205,34 @@ def _cut_lakefront(name, c):
     p = CUTOFF[name]
     i = min(range(len(c)), key=lambda k: (c[k][0] - p[0]) ** 2 + (c[k][1] - p[1]) ** 2)
     return c[i:]                                                   # Collinwood ... the state line
-EADS = {'14th St to Eads Bridge', 'Eads Bridge to Relay'}   # filed with the TRRA's abandoned track, but the NYC's St. Louis trains used them: Relay, the Eads Bridge and the downtown tunnel to 14th Street (Brendan, 12 Dec 2026)
+WS_PENALTY = 3.0
+WS_SYRACUSE = (-76.20, -76.08)       # the 1936 Syracuse grade separation: the main line on the West Shore's alignment through the city
+_WS_NAMES = {f['properties']['name'] for f in json.load(open(os.path.join(HERE, 'traces', 'nyc', 'nyc_mw.geojson')))['features'] if f['properties']['folder'] == 'New York Central/West Shore RR/NY'}
+def _ws_runs(c):
+    out, cur, ins = [], [c[0]], WS_SYRACUSE[0] <= c[0][0] <= WS_SYRACUSE[1]
+    for p in c[1:]:
+        i = WS_SYRACUSE[0] <= p[0] <= WS_SYRACUSE[1]
+        cur.append(p)
+        if i != ins: out.append((cur, ins)); cur, ins = [p], i
+    if len(cur) > 1: out.append((cur, ins))
+    return out
 def _graph():
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
-        for f in T('nyc', 'nyc_mw.geojson'):
+        for f in T('nyc', 'nyc_mw.geojson'):     # (Oneida: Brendan's 1948 line spliced in by tools/period_fixes.py)
             c = _cut_lakefront(f['properties']['name'], f['geometry']['coordinates'])
             if c is None: continue
-            add(ab_lines._xy(c), 1.1 if f['properties'].get('ab') else 1.0, 'b', _rights(f['properties']['note']))
+            w = 1.1 if f['properties'].get('ab') else 1.0
+            if f['properties']['name'] in _WS_NAMES:              # the West Shore upstate: passenger trains keep off it except the 1936 Syracuse line and its own stations (Brendan, 12 Dec 2026)
+                for run, inside in _ws_runs(c): add(ab_lines._xy(run), w if inside else w * WS_PENALTY, 'b', _rights(f['properties']['note']))
+                continue
+            add(ab_lines._xy(c), w, 'b', _rights(f['properties']['note']))
         for f in T('nyc', 'cleveland_cut_tracks.geojson'):        # Brendan: the Cleveland Union Terminals Co. tracks and the NYC access from the east (an NYC station)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
         for f in T('nyc', 'cincinnati_bo_access.geojson'):        # Brendan: into Cincinnati Union Terminal over the B&O
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'bo')
-        for f in T('nyc', 'trra_stlouis.geojson'):                # Brendan: the Terminal Railroad Association of St. Louis
-            if f['properties']['name'] in EADS: add(ab_lines._xy(f['geometry']['coordinates']), 0.7, 'b', 'union')
-            elif not f['properties'].get('abandoned'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
+        for f in T('nyc', 'stlouis_nyc_route.geojson'):           # Brendan: the one St. Louis route (Union Station - 14th St. - tunnel - Eads Bridge - Relay - the end of the NYC track); the rest of the TRRA web is left out so every table takes it
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
         for f in T('nyc', 'boston_south_station_approach_brendan.geojson'):   # New Haven property
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'nh')
         p = os.path.join(HERE, 'traces', 'nyc', 'nyc_links.geojson')

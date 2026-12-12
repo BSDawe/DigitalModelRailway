@@ -4426,3 +4426,10 @@ SP system fixes from Brendan's review:
 - St. Louis: the NYC (Big Four) trains run from Relay over the Eads Bridge and the downtown tunnel to 14th Street (Brendan); the TRRA pieces "Eads Bridge to Relay" and "14th St to Eads Bridge", filed as abandoned, are back in the NYC graph (nyc_lines EADS). Was over the bridge 1.7 km south.
 - The same train in two tables (nyc_build _plan) is matched row by row: the old key dropped the bracket, so New York (Grand Central) and New York (125th Street) were one place and Grand Central stayed doubled on the Harlem / Putnam trains (Brendan: two No. 362s). Tables 87, 87r, 91, 88, 7 and 9 now lose the doubled stretch.
 - A train printed only inside the electric zone in one table but carried beyond it by another (Nos. 301, 304, 306, 362 in Table 89) is no longer drawn as a motor train.
+
+## Version 395 (12 Dec 2026)
+- St. Louis: one path for every NYC table, built as traces/nyc/stlouis_nyc_route.geojson: Union Station (Brendan's access trace), the TRRA McArthur Bridge - Union Station piece to 14th St., the downtown tunnel and Eads Bridge (TRRA pieces), and Brendan's trace (12 Dec) from the bridge to the end of the NYC track (38°38'19.86"N 90°9'46.85"W); the rest of the TRRA web is out of the NYC graph (it let each table pick its own way, some north up TRRA track to Venice). Brendan's KML in the private repo.
+- West Shore upstate: weighted x3 outside the Syracuse line (Brendan's rule). Palmyra was placed on the West Shore (150 m off the main line, pulling Tables 7 / 9 onto the West Shore Palmyra - Fairport): now on the main line. The West Shore tables (79, 80) unchanged.
+- Oneida: Brendan's 1948 line through the city spliced in place of the 1966 bypass (tools/period_fixes.py, into nyc_mw.geojson and maritimes/mc.geojson, so the Ontario through trains too); Oneida station on it (approximate point).
+- Herkimer: the old alignment dropped (the 1943 southern line was the main line in 1948).
+- One station each: Herkimer (Mohawk-Ilion) = Herkimer, Fonda (Fultonville) = Fonda (both NYC, 0.7 / 0.5 km apart), Poughkeepsie (NYC and the Rutland id, 0.1 km).

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 394). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 395). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,6 +261,8 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- Upstate New York: passenger trains keep off the West Shore except the 1936 Syracuse line (the main line on the West Shore alignment) and to serve West Shore stations; nyc_lines weights the West Shore x3 outside Syracuse (Brendan, 12 Dec 2026). Most West Shore running is Syracuse or south of Albany.
+- Period alignments missing from Mississippi Rails go in tools/period_fixes.py (spliced into nyc_mw.geojson and mc.geojson, and by both importers): Oneida's 1948 line (the KMZ has the 1966 bypass). Herkimer: the 1943 southern line is the 1948 main line.
 - Mississippi Rails "abandoned" (piece names, the TRRA "abandoned" folders) means abandoned at some point before about 2017, not before 1948: keep such pieces, with a small weight penalty (nyc_import ab=1, weight 1.1), unless a year before 1948 is given (Brendan, 12 Dec 2026).
 - **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names. Boats: the place ("Nanaimo to Vancouver"), but a harbour ferry (a line under 15 km: West Shore, SF ferry, Arnold Transit ...) names the landing ("Weehawken to New York (Cortlandt Street ferry)"; Brendan, 12 Dec 2026).
 
@@ -389,6 +391,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 395: St. Louis one path (Union Station - tunnel - Eads Bridge - Brendan's trace to the NYC); West Shore avoided upstate; Oneida 1948 line; Herkimer southern line; Herkimer / Fonda / Poughkeepsie merged.
 - 394: South Bend Union Station (NYC, GTW tenant); NYC St. Louis trains over the Eads Bridge; de-dup matches row by row (Grand Central no longer doubled on Harlem trains; No. 362 once).
 - 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).

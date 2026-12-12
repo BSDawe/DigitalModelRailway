@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = '{http://www.opengis.net/kml/2.2}'
 DROPNAME = re.compile(r'old route|old alignment|old line', re.I)
-KEEP = {'Herkimer Old Alignment'}     # the 1833 line through Herkimer: the main line in 1948 (the KMZ's newer piece leaves a gap there)
+KEEP = set()     # (was 'Herkimer Old Alignment': Brendan, 12 Dec 2026, the 1943 southern line through Herkimer is the 1948 main line)
 def gone(d):
     for m in re.finditer(r'(abandon\w*|removed)[^;]*?(1[89]\d\d)', d, re.I):
         if int(m.group(2)) < 1948: return True
@@ -32,5 +32,7 @@ for fn in sys.argv[1:]:
                                           geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in pts])))
     walk(root, [])
 out = os.path.join(HERE, 'traces', 'nyc', 'nyc_mw.geojson')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import period_fixes      # Brendan's period track in place of later alignments (Oneida)
+for f in feats: f['geometry']['coordinates'] = period_fixes.splice(f['properties']['name'], f['geometry']['coordinates'])
 json.dump(dict(type='FeatureCollection', features=feats), open(out, 'w'))
 print(len(feats), 'pieces ->', out, '; left out', len(dropped), ':', '; '.join(dropped[:60]))

@@ -89,5 +89,7 @@ feats.append(F(TB['name'] + ' (Brendan)', [tuple(q) for q in TB['coords']], TB['
 IB = json.load(open(os.path.join(HERE, 'traces', 'lv', 'brendan_international_bridge.json')))
 for pc in IB['pieces']:
     feats.append(F(f"Michigan Central: {pc['name']} (Brendan)", [tuple(q) for q in pc['coords']], IB['source'], group='brendan'))
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import period_fixes      # Brendan's period track in place of later alignments (Oneida)
+for f in feats: f['geometry']['coordinates'] = period_fixes.splice(f['properties']['name'], f['geometry']['coordinates'])
 json.dump(dict(type='FeatureCollection', features=feats), open(os.path.join(HERE, 'traces', 'maritimes', 'mc.geojson'), 'w'))
 print(len(feats), 'pieces')
