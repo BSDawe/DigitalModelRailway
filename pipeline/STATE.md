@@ -261,6 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- Mississippi Rails "abandoned" (piece names, the TRRA "abandoned" folders) means abandoned at some point before about 2017, not before 1948: keep such pieces, with a small weight penalty (nyc_import ab=1, weight 1.1), unless a year before 1948 is given (Brendan, 12 Dec 2026).
 - **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names. Boats: the place ("Nanaimo to Vancouver"), but a harbour ferry (a line under 15 km: West Shore, SF ferry, Arnold Transit ...) names the landing ("Weehawken to New York (Cortlandt Street ferry)"; Brendan, 12 Dec 2026).
 
 - **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
