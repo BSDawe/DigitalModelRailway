@@ -4396,3 +4396,7 @@ SP system fixes from Brendan's review:
   Cleveland trains by Brendan's CUT approach and the Short Line to Collinwood (the LS&MS lakefront and the Big Four's abandoned piece out of the graph); the MC Air Line
   (Niles - Three Rivers - Jackson) out of service: Table 28 by Kalamazoo; trackage rights drawn in the owner's colour from the KMZ descriptions (IC Kensington - Kankakee, PRR,
   B&O, D&H, C&O); the interurban track (IT McKinley Bridge, South Shore) no longer shared; Peoria Union Station at a hand point.
+
+## Version 388 (12 Dec 2026)
+- Origins and destinations always the city (Brendan: the boards mixed "Chicago", "Grand Central, New York" and "Union Station"): endName uses the station's city zoomed in as well
+  as out, and the ends beyond the map (real_ends) drop their bracketed station ("Chicago (La Salle St. Sta.)" -> "Chicago"). Street-named interurban stops keep their names.

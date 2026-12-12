@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 387). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 12 December 2026 (Version 388). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,6 +261,8 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names.
+
 - **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
@@ -386,6 +388,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 388: train origins and destinations always shown as the city (Brendan).
 - 387: NYC fixes (Brendan): limiteds run through Buffalo, Montreal-train duplicates out, Cleveland by the Union Terminal approach, MC main line not the Air Line, IC trackage rights Kensington - Kankakee, no Troy detour, no IT bridge at St. Louis.
 - 386: the New York Central system in the United States (nyc_build: 62 lines from the full Official Guide tables, Big Four, MC, B&A, P&E, P&LE; West Shore ferries as boats; Harlem and Cleveland electric zones; TH&B Terrace Station times).
 - 385: Richelieu cruise as one out-and-back sailing (Mon - Tue out, Wed - Sun back).

@@ -402,8 +402,10 @@ function buildTrip(t) {
 }
 // where a train really starts and ends: beyond the map for trains that run off it (real_ends.py), else its first and last stop here
 let ZIN = false;   // zoomed in (set when the base is drawn): train ends read as cities zoomed out, stations zoomed in (Brendan, 22 Nov 2026)
-const endName = s => ZIN ? (s.zname || s.name) : (s.city || s.name);
-const fromName = t => t.realFrom || plain(t, endName(t.origin)), toName = t => t.realTo || plain(t, endName(t.dest));
+// a train's origin and destination are always the city, never the station (Brendan, 12 Dec 2026: "Union Station" alone says nothing; replaces the zoomed-in station names of 22 Nov)
+const endName = s => s.city || s.name;
+const cityOf = n => shortName(n.replace(/\s*\([^)]*\)/g, '').replace(/\s+,/g, ',').trim());   // ends beyond the map, as printed: "Chicago (La Salle St. Sta.)" -> "Chicago"
+const fromName = t => t.realFrom ? cityOf(t.realFrom) : plain(t, endName(t.origin)), toName = t => t.realTo ? cityOf(t.realTo) : plain(t, endName(t.dest));
 const TRIPS = DATA.trips.map(buildTrip);
 for (const [svc, byDir] of Object.entries(DATA.cp.deps)) for (const [dir, deps] of Object.entries(byDir)) {
   const pat = DATA.cp.pattern[dir];
@@ -1013,7 +1015,7 @@ function renderList(states, T) {
   head.innerHTML = `<h2>On the line</h2><span class="eyebrow">${states.length} moving</span>`;
   let h = '';
   const row = ({ t, st }) => `<button class="trow" data-train="${t.id}"><span class="badge ${t.kind}${t.livery ? ' ' + t.livery : ''}">${esc(t.name)}</span>
-      <span class="dest">${t.mainline ? esc(t.label) + ' to ' + esc(toName(t)) : 'To ' + esc(t.dest.name)}</span>
+      <span class="dest">${t.mainline ? esc(t.label) + ' to ' + esc(toName(t)) : 'To ' + esc(toName(t))}</span>
       <span class="status">${statusLine(t, st, T)}</span></button>`;
   let nd = '';                                                     // next departures first (Brendan, 27 Oct 2026)
   const upcoming = activeTrips(S.day).filter(t => !t.local && t.start > T).sort((a, b) => a.start - b.start).slice(0, 4);
