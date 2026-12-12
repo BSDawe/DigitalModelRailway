@@ -1,0 +1,36 @@
+# New York Central Table 45, "Buffalo - Ashtabula - Youngstown - Pittsburgh", Official Guide, April 25, 1948, page 205 (Brendan's scan, private repo scans/og1948_mc/t45_p205.png). FULL transcription,
+# as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles printed Ashtabula (0) - Youngstown (62.8) only. The Buffalo / Erie rows (above, over the Lake Shore: Tables 5 / 10) and the
+# Pittsburgh row (below, over the P&LE: Table 172) carry no miles: -61.0, -27.0 and 127.0 are entered ONLY to order the rows. Each column is printed as one train number (283, 251, 279 down; 282, 284, 272 up),
+# with separate lve. / arr. at Ashtabula and Youngstown: through running Buffalo - Pittsburgh with the number unchanged (cf. Tables 5 / 10: 284 and 272 in Table 5, 283, 251, 279 in Table 10).
+# Heads: P M 283, A M 251, A M 279 (Buffalo); Ashtabula P M 283, A M 251, 279. Foot (Pittsburgh) P M 283, 251, A M 279; up heads (Pittsburgh) A M 282, P M 284, 272.
+# EXPLANATION OF SIGNS (page 205, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. a Stops on signal to leave passengers from Bay City and
+# beyond. b Stops on signal to receive passengers for Detroit and beyond. e Stops on signal to take passengers for Bay City and beyond. f Stops on signal to receive or discharge passengers. h Stops on signal
+# to discharge passengers from Saginaw and beyond and receive passengers for Detroit. n Stops regularly on week-days; on Sunday stops on signal. t Stops daily, except Sunday. z Monday, Wednesday and Friday.
+# ♮ Stops on signal to leave passengers from Detroit and beyond. ♯ Tuesday, Thursday and Saturday. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: the 279 / 272 Pittsburgh times (7.15 a.m., 10.15 p.m.): P&LE Table 172 has its own numbers for these runs (check at the build).
+#train col=No283 num=283 dir=down days=daily kind=passenger links="same 283 Table 10; P&LE Table 172 Youngstown - Pittsburgh"
+#train col=No251 num=251 dir=down days=daily kind=passenger links="same 251 Table 10; P&LE Table 172"
+#train col=No279 num=279 dir=down days=daily kind=passenger links="P&LE Table 172"
+#train col=No282 num=282 dir=up days=daily kind=passenger links="P&LE Table 172"
+#train col=No284 num=284 dir=up days=daily kind=passenger links="same 284 Table 5; P&LE Table 172"
+#train col=No272 num=272 dir=up days=daily kind=passenger links="same 272 Table 5; P&LE Table 172"
+mile,station,principal,prov,tz,No283,No251,No279,No282,No284,No272
+-61.0,Buffalo (Cent. Term.),1,NY,E,lv 4.30p[*],lv 8.10a[*],lv 1.50a[*],ar 5.15p,ar 10.35p,ar 4.35a
+-27.0,Erie,1,PA,E,6.25p,9.56a,3.16a,2.50p,8.55p,2.40a
+0,Ashtabula,1,OH,E,lv 7.40p[*],lv 11.00a[*],lv 4.00a[*],ar 1.30p,ar 8.05p,ar 1.35a
+4.5,Carson,0,OH,E,-,-,-,-,-,-
+10.9,Jefferson,0,OH,E,-,11.19a,-,1.10p,7.42p,-
+16.8,Dorset,0,OH,E,-,f11.28a,-,-,f7.31p,-
+20.7,Leon,0,OH,E,-,-,-,-,-,-
+24.5,Andover,1,OH,E,8.18p,11.38a,4.40a,12.54p,7.22p,12.58a
+29.9,Williamsfield,0,OH,E,-,11.48a,-,-,f7.14p,-
+32.6,Stanhope,0,OH,E,-,f11.52a,-,-,-,-
+37.1,Kinsman,0,OH,E,-,11.59a,-,-,f7.05p,-
+42.7,Latimer,0,OH,E,-,f12.06p,-,-,-,-
+46.0,Fowler,0,OH,E,-,f12.11p,-,-,f6.54p,-
+48.8,Tyrrell,0,OH,E,-,-,-,-,-,-
+51.8,Brookfield,0,OH,E,-,f12.19p,-,-,f6.45p,-
+55.1,Coalburg,0,OH,E,-,-,-,-,-,-
+56.9,Doughton,0,OH,E,-,-,-,-,-,-
+62.8,Youngstown,1,OH,E,9.05p,12.40p,5.30a,lv 12.05p[*],lv 6.28p[*],lv 12.10a[*]
+127.0,Pittsburgh (P&LE),1,PA,E,ar 10.40p,ar 2.15p,ar 7.15a,lv 10.30a[*],lv 5.00p[*],lv 10.15p[*]

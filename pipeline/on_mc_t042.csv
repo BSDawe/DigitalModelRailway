@@ -1,0 +1,55 @@
+# New York Central (Michigan Central) Table 42, "Detroit - Saginaw - Bay City - Mackinaw City - Sault Ste. Marie and Connections", Official Guide, April 25, 1948, page 205 (Brendan's scan, private repo
+# scans/og1948_mc/t42_p205.png). The NYC part, Detroit - Bay City - Mackinaw City, transcribed in full as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Detroit to Bay City
+# (119.6), then restarting at Bay City (0 - 182.3 to Mackinaw City); entered cumulatively (119.6 + the printed figure) so the file reads in order.
+# NOT entered (other railways, kept as a check): the Arnold Transit Co. Mackinaw City - Mackinac Island boat (no times printed), the D.S.S.&A. No. 1 / No. 2 Mackinaw City - St. Ignace - Trout Lake and
+# Marquette - Duluth / Calumet, and the Soo Line (M.St.P.&S.S.M.) No. 8 / 7 Trout Lake - Sault Ste. Marie: compare with the DSS&A / Soo Line already built.
+# 337 (Detroit *11.00 p.m. - Bay City 2.35 a.m. - Mackinaw City *8.10 a.m.) and 338 (Mackinaw City *9.30 p.m. - Bay City 3.18 a.m. - Detroit 6.50 a.m.) are the same 337 / 338 as Table 36 (there to Bay City only).
+# 333 Detroit 8.15 a.m. - Bay City 11.50 a.m.; 334 Bay City *1.15 p.m. - Detroit 4.25 p.m. (the 333 / 334 columns end at Bay City: "A M" printed on 333's Bay City lve. line, dots below).
+# EXPLANATION OF SIGNS (page 205, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. a Stops on signal to leave passengers from Bay City and
+# beyond. b Stops on signal to receive passengers for Detroit and beyond. e Stops on signal to take passengers for Bay City and beyond. f Stops on signal to receive or discharge passengers. h Stops on signal
+# to discharge passengers from Saginaw and beyond and receive passengers for Detroit. n Stops regularly on week-days; on Sunday stops on signal. t Stops daily, except Sunday. z Monday, Wednesday and Friday.
+# ♮ Stops on signal to leave passengers from Detroit and beyond. ♯ Tuesday, Thursday and Saturday. + Coupon stations. (car) Rail-Auto Service available at this point.
+# UNSURE: the ♮ sign at 337 Columbiaville, Millington and Long Point (drawn like a hooked sign); 337's "a" signs at St. Helen, Frederic, Otsego Lake, Oak Grove.
+#train col=No337 num=337 dir=down days=daily kind=passenger links="same 337 Table 36"
+#train col=No333 num=333 dir=down days=daily kind=passenger
+#train col=No338 num=338 dir=up days=daily kind=passenger links="same 338 Table 36"
+#train col=No334 num=334 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No337,No333,No338,No334
+0,Detroit,1,MI,E,lv 11.00p[*],lv 8.15a[*],ar 6.50a,ar 4.25p
+4.3,Woodward Ave.,0,MI,E,11.09p,8.25a,6.38a,4.15p
+15.6,Warren,0,MI,E,-,f8.49a,6.16a[h],-
+22.4,Utica,0,MI,E,-,8.57a[n],6.06a[h],-
+29.5,Rochester,0,MI,E,-,9.08a,5.56a,3.34p
+38.9,Lake Orion,0,MI,E,-,9.21a,5.42a[h],f3.22p
+42.2,Oxford,0,MI,E,12.08a,9.30a,5.36a,3.17p
+50.6,Metamora,0,MI,E,-,-,-,-
+58.9,Lapeer,0,MI,E,12.35a,9.55a,5.07a,2.52p
+67.6,Columbiaville,0,MI,E,12.48a[♮],10.10a,4.53a[h],f2.41p
+72.2,Otter Lake,0,MI,E,-,10.18a,4.46a[h],-
+78.2,Millington,0,MI,E,1.04a[♮],10.26a,4.36a[h],2.26p
+84.8,Vassar,0,MI,E,1.18a,10.39a,4.25a,2.16p
+91.2,Richville,0,MI,E,-,-,-,-
+105.8,Saginaw (Gen. Ave.),1,MI,E,2.05a,11.21a,3.48a,1.40p
+116.9,Salzburg,0,MI,E,-,-,-,-
+119.6,Bay City,1,MI,E,ar 2.35a / lv 2.50a,ar 11.50a,ar 3.03a / lv 3.18a,lv 1.15p[*]
+130.4,Linwood,0,MI,E,-,,-,
+138.5,Pinconning,0,MI,E,3.24a,,2.10a,
+147.3,Standish,0,MI,E,3.37a,,f1.55a,
+152.0,Sterling,0,MI,E,-,,-,
+160.3,Alger,0,MI,E,-,,-,
+172.3,West Branch,0,MI,E,4.15a,,1.15a,
+184.1,St. Helen,0,MI,E,4.35a[a],,-,
+196.7,Roscommon,0,MI,E,4.55a,,12.39a,
+212.0,Grayling,1,MI,E,ar 5.20a / lv 5.26a,,ar 12.07a / lv 12.13a,
+220.6,Frederic,0,MI,E,5.38a[a],,11.54p[e],
+231.3,Otsego Lake,0,MI,E,5.55a[a],,11.39p[e],
+234.7,Oak Grove,0,MI,E,6.02a[a],,-,
+238.8,Gaylord,1,MI,E,6.09a,,11.30p,
+247.3,Vanderbilt,0,MI,E,6.23a,,11.10p,
+257.9,Wolverine,0,MI,E,6.40a,,10.50p,
+268.0,Indian River,0,MI,E,7.00a,,10.30p,
+273.5,Topinabee,0,MI,E,7.10a,,10.20p,
+277.1,Long Point,0,MI,E,7.17a[♮],,10.16p[b],
+280.0,Mullet Lake,0,MI,E,7.23a,,10.10p,
+285.9,Cheboygan,0,MI,E,7.40a,,10.00p,
+301.9,Mackinaw City,1,MI,E,ar 8.10a,,lv 9.30p[*],
