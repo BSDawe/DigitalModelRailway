@@ -1,0 +1,42 @@
+# New York Central Table 57, "New York to Rochester, via Syracuse and Auburn Road", Official Guide, April 25, 1948, page 209 (Brendan's scan, private repo scans/og1948_mc/t57_p209.png). The Auburn
+# Road trains (Syracuse - Auburn - Geneva - Canandaigua - Rochester), FULL, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Syracuse (the Auburn Road numbering).
+# Auburn, Geneva and Canandaigua print arr. / lve. lines; Auburn (Monroe St.) is a second Auburn station (26.8). Down trains read down (11, 5, 7, 3); up trains (4, 8, 12, 18) read up (dir=up).
+# The table's top rows are main-line connections New York - Albany - Syracuse (Tables 7 / 9), not entered: 5 (New York *9.00 a.m. - Syracuse 4.40 p.m.) for 11; 163-43 (New York †12.05 a.m. - Syracuse
+# 9.20 a.m.) for 5; 81 (New York k / ‡ 11.10 p.m.) for 7 and 3; up 4 to 90 (Syracuse 12.25 p.m. - New York 6.00 p.m.), 8 to 38 (10.52 a.m. - 4.30 p.m.), 12 to 42-52 (7.35 p.m. - 5.00 a.m.), 18 to 44 (1.05 a.m. - 6.40 a.m.).
+# EXPLANATION OF SIGNS (page 209, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops regularly, but only to receive passengers. i Stops on signal only to discharge passengers. k Saturday only. s Stops Sunday only. y Makes regular stop Sunday, also stops on signal daily to
+# discharge sleeping car passengers. z Stops on signal Sunday only to receive and discharge passengers. ● Stops Saturday only. ◆ Does not carry baggage. | Meals or refreshments. + Coupon stations.
+# STANDARD - Eastern time. (car) Rail-Auto Service available at this point.
+# UNSURE: No. 5 ends at Geneva 12.45 p.m. ("P M" below, dots to Rochester); No. 12 starts at Geneva †4.20 p.m. ("P M" below its Geneva arr. line). No. 18 Martisco s11.20, Sennett ●11.02.
+#train col=No11 num=11 dir=down days=daily kind=passenger
+#train col=No5 num=5 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Syracuse - Geneva."
+#train col=No7 num=7 dir=down days="Sun" kind=passenger
+#train col=No3 num=3 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No4 num=4 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No8 num=8 dir=up days="Sun" kind=passenger
+#train col=No12 num=12 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Geneva - Syracuse."
+#train col=No18 num=18 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No11,No5,No7,No3,No4,No8,No12,No18
+0,Syracuse,1,NY,E,lv 5.00p[*],lv 10.25a[†],lv 6.02a[§],lv 5.10a[†],ar 11.05a,ar 10.28a,ar 6.45p,ar 11.55p
+3.8,Solvay,0,NY,E,-,-,-,-,-,-,-,-
+8.6,Camillus,0,NY,E,5.17p,10.46a,f6.20a,5.29a,10.46a,f10.11a,6.25p,-
+10.8,Martisco,0,NY,E,5.23p,10.57a,f6.25a,5.35a,10.39a,f10.05a,6.15p,11.20p[s]
+17.5,Skaneateles Jn.,1,NY,E,5.35p,11.15a,6.37a,5.48a,10.27a,9.54a,6.00p,11.09p
+20.8,Sennett,0,NY,E,f5.45p,11.21a,f6.42a,f5.54a,f10.17a,f9.48a,5.45p,11.02p[●]
+26.1,Auburn,1,NY,E,ar 5.53p / lv 6.08p,ar 11.29a / lv 11.45a,ar 6.51a / lv 6.57a,ar 6.03a / lv 6.13a,ar 10.09a / lv 10.09a,ar 9.40a / lv 9.40a,ar 5.36p / lv 5.36p,ar 10.54p / lv 10.54p
+26.8,Auburn (Monroe St.),1,NY,E,6.13p,11.50a,7.01a,6.20a,9.57a,9.32a,-,10.35p
+36.9,Cayuga,1,NY,E,6.28p,12.04p,7.16a,6.37a,9.44a,9.16a,4.56p,10.21p
+41.6,Seneca Falls,0,NY,E,6.45p,12.23p,7.26a,6.54a,9.35a,9.07a,4.48p,10.12p
+44.9,Waterloo,0,NY,E,6.55p,12.33p,7.33a,7.03a,9.24a,8.59a,4.33p,10.00p
+51.5,Geneva,1,NY,E,ar 7.06p / lv 7.20p,ar 12.45p,ar 7.43a / lv 7.49a,ar 7.13a / lv 7.28a,ar 9.02a / lv 9.13a,ar 8.39a / lv 8.48a,lv 4.20p[†],ar 9.40p / lv 9.50p
+56.3,Oaks Corners,0,NY,E,7.28p,,7.57a,7.36a,8.54a,8.31a,,f9.32p
+59.4,Phelps,0,NY,E,7.35p,,8.02a,7.43a,8.48a,8.25a,,9.27p
+63.7,Clifton Springs,0,NY,E,7.46p,,8.14a,7.53a,8.38a,8.14a,,9.17p
+68.2,Shortsville,0,NY,E,7.54p,,8.22a,8.02a,8.29a,8.04a,,9.09p
+70.9,Chapin,0,NY,E,f8.00p,,f8.28a,f8.08a,8.22a,f7.58a,,f9.01p
+74.0,Canandaigua,1,NY,E,ar 8.06p / lv 8.33p,,ar 8.34a / lv 8.46a,ar 8.14a / lv 8.35a,ar 7.41a / lv 8.15a,ar 7.40a / lv 7.52a,,ar 8.32p / lv 8.55p
+84.0,Victor,0,NY,E,f8.48p,,f9.01a,8.52a,7.24a,f7.23a,,8.15p
+87.8,Fisher's,0,NY,E,f8.55p,,f9.07a,f8.59a,7.17a,f7.16a,,f8.08p
+94.5,Pittsford,0,NY,E,9.06p,,f9.17a,9.11a,7.07a,f7.06a,,7.58p
+99.5,Brighton,0,NY,E,f9.15p,,f9.25a,9.21a,6.58a,-,,7.48p
+102.3,Rochester,1,NY,E,ar 9.25p,,ar 9.36a,ar 9.35a,lv 6.50a[†],lv 6.50a[§],,lv 7.40p[*]

@@ -1,0 +1,17 @@
+# New York Central Table 62, "New York - Syracuse - Oswego", Official Guide, April 25, 1948, page 209 (scan og1948_mc/t62_p209.png). The Syracuse - Oswego part transcribed, as printed (the New York -
+# Syracuse rows are the main-line trains 135 / 36, in the notes). NOT BUILT. Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Syracuse. The table prints only "* Daily" as its key; the page
+# key follows. Oswego (O. & W. Sta.) and (W. First St.) both 37: 37.1 entered for order.
+# EXPLANATION OF SIGNS (page 209, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops regularly, but only to receive passengers. i Stops on signal only to discharge passengers. k Saturday only. s Stops Sunday only. y Makes regular stop Sunday, also stops on signal daily to
+# discharge sleeping car passengers. z Stops on signal Sunday only to receive and discharge passengers. ● Stops Saturday only. ◆ Does not carry baggage. | Meals or refreshments. + Coupon stations.
+# STANDARD - Eastern time. (car) Rail-Auto Service available at this point.
+#train col=No337 num=337 dir=down days=daily kind=passenger links="from 135 at Syracuse" note="Heading 135-337: No. 135 New York *11.40 p.m. - Albany 2.34 - Syracuse 5.15 a.m. (main line), No. 337 Syracuse - Oswego."
+#train col=No336 num=336 dir=up days=daily kind=passenger links="to 36 at Syracuse" note="Heading 336-36: No. 336 Oswego - Syracuse, No. 36 Syracuse 11.45 p.m. - New York 5.30 a.m."
+mile,station,principal,prov,tz,No337,No336
+0,Syracuse,1,NY,E,lv 6.30a[*],ar 10.40p
+8,Woodard,0,NY,E,f6.53a,f10.14p
+14,Three River Point,0,NY,E,f7.03a,f10.03p
+16,Phoenix,0,NY,E,7.09a,10.00p
+25,Fulton (O. & W. Sta.),1,NY,E,7.30a,9.43p
+37,Oswego (O. & W. Sta.),1,NY,E,-,-
+37.1,Oswego (W. First St.),1,NY,E,ar 8.05a,lv 9.00p[*]

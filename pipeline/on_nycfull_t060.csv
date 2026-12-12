@@ -1,0 +1,24 @@
+# New York Central Table 60, "Lake Clear Junction - Saranac Lake - Lake Placid", Official Guide, April 25, 1948, page 209 (scan og1948_mc/t60_p209.png). FULL transcription, as printed. NOT BUILT.
+# Transcribed by Claude (11 Dec 2026). Eastern time. Miles from Lake Clear Junction. CHECK against on_nyc_t019.csv (Adirondack Division, built: its connecting runs C2 ... C5u and Nos. 14 / 15 cover
+# this line): at the build use the trains this table has that t019 lacks, and compare times.
+# EXPLANATION OF SIGNS (page 209, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops regularly, but only to receive passengers. i Stops on signal only to discharge passengers. k Saturday only. s Stops Sunday only. y Makes regular stop Sunday, also stops on signal daily to
+# discharge sleeping car passengers. z Stops on signal Sunday only to receive and discharge passengers. ● Stops Saturday only. ◆ Does not carry baggage. | Meals or refreshments. + Coupon stations.
+# STANDARD - Eastern time. (car) Rail-Auto Service available at this point.
+#train col=No15 num=15 dir=down days=daily kind=passenger
+#train col=No101 num=101 dir=down days=daily kind=passenger
+#train col=No103 num=103 dir=down days=daily kind=passenger
+#train col=No111 num=111 dir=down days="Sun" kind=passenger
+#train col=No107 num=107 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No109 num=109 dir=down days=daily kind=passenger
+#train col=No102 num=102 dir=up days=daily kind=passenger
+#train col=No104 num=104 dir=up days=daily kind=passenger
+#train col=No112 num=112 dir=up days="Sun" kind=passenger
+#train col=No108 num=108 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No14 num=14 dir=up days=daily kind=passenger
+#train col=No110 num=110 dir=up days=daily kind=passenger
+mile,station,principal,prov,tz,No15,No101,No103,No111,No107,No109,No102,No104,No112,No108,No14,No110
+0,Lake Clear Junction,1,NY,E,lv 5.34a[*],lv 6.50a[*],lv 11.40a[*],lv 4.20p[§],lv 4.51p[†],lv 9.45p[*],ar 6.30a,ar 11.18a,ar 4.00p,ar 4.25p,ar 9.05p,ar 9.29p
+7,Saranac Lake,1,NY,E,ar 5.49a / lv 5.59a,ar 7.05a / lv 7.15a,ar 11.55a,ar 4.35p / lv 4.45p,ar 5.06p / lv 5.16p,ar 10.00p,lv 6.15a[*],ar 10.53a / lv 11.03a,lv 3.45p[§],lv 4.10p[†],ar 8.40p / lv 8.50p,ar 9.09p / lv 9.14p
+11,Ray Brook,0,NY,E,6.08a,7.24a,,4.54p,5.25p,,,10.44a,,,8.29p,9.00p
+16,Lake Placid,1,NY,E,ar 6.35a,ar 7.50a,,ar 5.05p,ar 5.35p,,,lv 10.35a[*],,,lv 8.20p[*],lv 8.50p[*]

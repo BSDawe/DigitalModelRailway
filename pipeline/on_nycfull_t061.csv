@@ -1,0 +1,27 @@
+# New York Central Table 61, "Utica - Oswego, via Richland", Official Guide, April 25, 1948, page 209 (scan og1948_mc/t61_p209.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude
+# (11 Dec 2026). Eastern time. Miles from Utica. All three trains run Utica - Richland only (Richland - Oswego prints dots: no passenger train). Oswego (O. & W.) and Oswego both 86: 86.1 entered for order.
+# EXPLANATION OF SIGNS (page 209, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
+# h Stops regularly, but only to receive passengers. i Stops on signal only to discharge passengers. k Saturday only. s Stops Sunday only. y Makes regular stop Sunday, also stops on signal daily to
+# discharge sleeping car passengers. z Stops on signal Sunday only to receive and discharge passengers. ● Stops Saturday only. ◆ Does not carry baggage. | Meals or refreshments. + Coupon stations.
+# STANDARD - Eastern time. (car) Rail-Auto Service available at this point.
+#train col=No55 num=55 dir=down days=daily kind=passenger links="same 55 Table 69 (Richland - Watertown)?"
+#train col=No71 num=71 dir=down days=daily kind=passenger links="same 71 Table 69?"
+#train col=No70 num=70 dir=up days=daily kind=passenger note="◆ does not carry baggage."
+mile,station,principal,prov,tz,No55,No71,No70
+0,Utica,1,NY,E,lv 4.10a[*],lv 6.40p[*],ar 4.00p
+14,Rome,1,NY,E,-,7.00p,3.40p
+27,Blossvale,0,NY,E,-,f7.17p,f3.15p
+29,McConnellsville,0,NY,E,-,f7.21p,f3.07p
+34,Camden,1,NY,E,4.59a[y],7.28p,2.59p
+39,Westdale,0,NY,E,-,f7.35p,f2.45p
+44,Williamstown,0,NY,E,-,7.43p,f2.35p
+47,Kasoag,0,NY,E,-,f7.49p,-
+53,Altmar,0,NY,E,-,f7.56p,f2.15p
+57,Richland,1,NY,E,ar 5.30a,ar 8.02p,lv 2.05p[*]
+61,Pulaski,0,NY,E,,,
+70,Mexico,0,NY,E,,,
+75,New Haven,0,NY,E,,,
+76,Pleasant Point,0,NY,E,,,
+78,Lycoming,0,NY,E,,,
+86,Oswego (O. & W.),1,NY,E,,,
+86.1,Oswego,1,NY,E,,,
