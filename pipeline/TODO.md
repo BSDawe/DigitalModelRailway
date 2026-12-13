@@ -67,6 +67,7 @@ Last updated 13 December 2026 (Version 398).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Cleveland Union Terminal (Brendan, 13 Dec 2026: "next time we fix something", no ask needed): the station shows as "Cleveland (Un. Term.)" (gid NYC_CLEVELAND_UNION_TERMINAL_OHIO, 9 lines; the first table to place it prints the abbreviation). Name it in full, "Cleveland (Union Terminal)"; ride along with the next nyc_build run.
 - [x] (V395: superseded, the NYC uses one St. Louis path and no other TRRA track) TRRA St. Louis (nyc_lines _graph): the "abandoned" folders are left out entirely, except the two Eads pieces (V394). Per Brendan's rule (12 Dec 2026, abandoned = before about 2017) feed them in at weight 1.1 like the NYC pieces. Small change, but it may move St. Louis routes: rebuild nyc_build and check the Eads route still holds. Ask first (Brendan is tidying St. Louis himself).
 - [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
 - [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
