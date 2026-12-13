@@ -759,7 +759,8 @@
       "script": "fddm_build.py",
       "inputs": [
         "traces/fddm/fddm.geojson",
-        "timetables_fddm/fddm_t001.csv"
+        "timetables_fddm/fddm_t001.csv",
+        "traces/fddm/des_moines_approach_1933.geojson"
       ]
     },
     {

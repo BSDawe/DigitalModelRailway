@@ -1,7 +1,7 @@
 """Fort Dodge, Des Moines & Southern, Fort Dodge - Boone - Des Moines (Brendan, 28 Nov 2026): Official Guide, May 1948 (table of March 1947), timetables_fddm/fddm_t001.csv; an electric interurban
 (owner 'fddm', drawn as interurban track), dark green with a cream band (Claude's pick; Brendan: interurban colours are unimportant). Track: Mississippi Rails'
 Fort_Dodge_Des_Moines__Southern_RR.kmz (traces/fddm/fddm.geojson; the Midvale - Newton and Goddard - Colfax pieces, abandoned 1912, left out). Fort Dodge at the 1948 downtown terminal
-(Brendan's point from CERA Bulletin 114); Des Moines at the post-1933 terminal (the Des Moines Western freight house, Brendan's point, 13 Dec 2026); Shady Oak and Roberts at Brendan's points; other
+(Brendan's point from CERA Bulletin 114); Des Moines at the post-1933 terminal (the Des Moines Western freight house, Brendan's point, 13 Dec 2026), reached by his trace after Alexander Rapp (CERA Bulletin 114); Shady Oak and Roberts at Brendan's points; other
 stations by printed mileage. Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -13,8 +13,12 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.RAILS['fddm'] = dict(kind='FD', label='Fort Dodge, Des Moines & Southern', own='fddm', agency='FDDM', color='3E6B48', pfx='FDDM')
 F = json.load(open(os.path.join(HERE, 'traces', 'fddm', 'fddm.geojson')))['features']
+APPROACH = json.load(open(os.path.join(HERE, 'traces', 'fddm', 'des_moines_approach_1933.geojson')))['features'][0]['geometry']['coordinates']
 def _feed(add):
-    for f in F: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+    for f in F:
+        if f['properties']['name'] == 'Des Moines terminal approach': continue   # the 28 Nov 2026 piece, replaced by the 1933 approach below
+        add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+    add(ab_lines._xy(APPROACH), 1.0, 'b', None)     # into the post-1933 terminal (Brendan, 13 Dec 2026, after Alexander Rapp from CERA Bulletin 114, "Iowa Trolleys", 1975)
 ab_lines.EXT_GRAPH['sk:fddm'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
 ENDS = {'des moines': _g['Des Moines terminal approach'][-1]}   # Brendan's piece into Des Moines (28 Nov 2026)

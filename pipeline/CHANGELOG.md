@@ -4459,3 +4459,8 @@ SP system fixes from Brendan's review:
 ## Version 400 (13 Dec 2026)
 - Fort Dodge, Des Moines & Southern: the Des Moines terminal at the post-1933 station, the Des Moines Western Railway freight house (Brendan: 41 35 15.5 N, 93 36 28.2 W; fddm_build HAND).
   The line now ends there (it had run on 1.3 km to the end of the approach piece, Claude's stand-in for East 7th and Court Ave.).
+
+## Version 401 (13 Dec 2026)
+- FDDM&S: the Des Moines approach to the post-1933 terminal on Brendan's trace (traces/fddm/des_moines_approach_1933.geojson; built by Brendan, referencing Alexander Rapp from
+  CERA Bulletin 114, "Iowa Trolleys", 1975), 2.2 km from the Midvale line's end; it replaces his 28 Nov 2026 approach piece (which ran north of it and on 1.3 km west). The V400 build had
+  reached the terminal by an 800 m straight hop from that piece.

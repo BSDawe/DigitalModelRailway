@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 13 December 2026 (Version 400). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 13 December 2026 (Version 401). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -391,6 +391,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 401: FDDM&S Des Moines approach on Brendan's trace (after Alexander Rapp, CERA Bulletin 114).
 - 400: FDDM&S Des Moines terminal at the post-1933 station (the Des Moines Western freight house, Brendan's point).
 - 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
