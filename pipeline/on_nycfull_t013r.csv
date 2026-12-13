@@ -1,6 +1,6 @@
 # New York Central (Big Four) Table 13, "St. Louis, Terre Haute, Indianapolis and Cleveland" (READ UP, right half: Cleveland / Indianapolis to St. Louis), Official Guide, April 25, 1948,
 # page 196 (scan og1948_mc/t13_p196.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026). Companion: on_nycfull_t013.csv. Rows in the printed order
-# (St. Louis first); these trains read UP (dir=up): Cleveland, then Indianapolis, then up the page to St. Louis. Cleveland (Union Term.) departures E.T.; Indianapolis - St. Louis C.T.
+# (St. Louis first); these trains read UP (dir=up): Cleveland, then Indianapolis, then up the page to St. Louis. Cleveland (Union Terminal) departures E.T.; Indianapolis - St. Louis C.T.
 # A M / P M: at St. Louis (top) A M 427, 41, 431; P M 423, 111, 11, 407. At Indianapolis (foot "Cent. time" line) A M 427, 41, 423, 111, 11, 431; P M 401, 407. At Cleveland: P M 427, 407, 431;
 # A M 41, 423, 111 ("*A M" printed under 111), 11.
 # Names (vertical): 427 The Gateway; 41 The Knickerbocker; 423 St. Louis Express; 111 Southwestern Limited, Oklahoma-Texas Section; 11 Southwestern Limited, Indianapolis-St. Louis Section;
@@ -63,4 +63,4 @@ mile,station,principal,prov,tz,No427,No41,No423,No111,No11,No401,No407,No431
 232.9,Danville,0,IN,C,-,-,-,-,-,3.06p,-,-
 240.3,Avon,0,IN,C,-,-,-,-,-,f2.56p,-,-
 252.2,Indianapolis,1,IN,C,2.20a[*],6.45a[*],10.30a[*],10.35a[*],11.15a[*],lv 2.40p[†],5.30p[*],12.30a[*]
-535.6,Cleveland (Union Term.),1,OH,E,lv 9.50p[*],lv 2.20a[*],lv 3.30a[*],lv 6.37a[y][*],lv 6.50a[*],,lv 12.05p[*],lv 6.10p[*]
+535.6,Cleveland (Union Terminal),1,OH,E,lv 9.50p[*],lv 2.20a[*],lv 3.30a[*],lv 6.37a[y][*],lv 6.50a[*],,lv 12.05p[*],lv 6.10p[*]

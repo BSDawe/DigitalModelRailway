@@ -6,7 +6,7 @@
 # Time zones: "(LaSalle St. Sta.) (C.T.)" on the Chicago line and "(Eastern time.)" printed on its own line under Butler. Times are as printed: tz=C (Central time) for the rows Chicago
 # (La Salle St. Sta.) to Butler inclusive; tz=E (Eastern time) for Edgerton to Buffalo. The "(Eastern time.)" line (dots in every column) is not given a row.
 # prov is not printed (filled from geography: IL, IN, OH, PA, NY), as in t007. principal = bold-face station names as printed.
-# Rows: Elkhart (arr. / lve.), Toledo (arr. / lve.) and Cleveland ("Cleveland arr." / "Cleveland (Un. Term.) lve.") are printed as two lines each: one row each, ar / lv. Where one of
+# Rows: Elkhart (arr. / lve.), Toledo (arr. / lve.) and Cleveland ("Cleveland arr." / "Cleveland (Union Terminal) lve.") are printed as two lines each: one row each, ar / lv. Where one of
 # the two lines prints "- -" and the other a time, the cell reads "ar - / lv <time>". "Buffalo (N.Y.C.T.?)" + "(Cent. Term.) ARR." are one row, Buffalo (Cent. Term.).
 # Columns, left to right as printed: 52, 32 (244 below), 608 (12 below), 46, 6, 76, 232 (284 below), 58, 16, 212, 66, 28, 68, 98, 2, 26, 24, 64, 10, 22, 218, 280 (272 below), 626, 90, 290,
 # 50; then two trains from the "Additional Trains" footnote (Missourian, 38). Where a column carries a second train below a double rule, the second train gets its own #train line
@@ -128,7 +128,7 @@ mile,station,principal,prov,tz,No52,No32,No244,No608,No12,No46,No6,No76,No232,No
 325.4,Olmsted Falls,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,5.57a,-,-,,,
 328.1,Berea,0,OH,E,-,,,,,-,-,-,-,,,,,-,-,-,-,-,-,,-,-,-,,-,,6.09a,-,-,,,
 334,Linndale,1,OH,E,11.59a,,,,,5.02p,6.17p,8.07p,10.17p,,,,,-,-,-,9.32p,-,-,,11.37p,1.27a,-,,4.07a,,6.20a,5.37a,6.52a,,,
-340.2,Cleveland (Un. Term.),1,OH,E,ar 12.18p / lv 12.30p,,lv 4.10p[*],,lv 8.20p[*],ar 5.20p[■] / lv 5.30p,ar 6.35p / lv 6.45p,ar 8.25p,ar 10.35p,,lv 8.00p[*],lv 9.12p[*],lv 9.30p[*],-,-,-,ar 9.50p / lv 10.05p,-,-,lv 11.20p[*],ar 11.55p / lv 12.20a,ar 1.45a / lv 2.10a,-,lv 2.25a[*],ar 4.30a,,ar 6.40a,ar 5.55a / lv 6.15a,ar 7.10a / lv 7.30a,lv 9.50a[*],ar 2.55a[♮],lv 5.00a[*]
+340.2,Cleveland (Union Terminal),1,OH,E,ar 12.18p / lv 12.30p,,lv 4.10p[*],,lv 8.20p[*],ar 5.20p[■] / lv 5.30p,ar 6.35p / lv 6.45p,ar 8.25p,ar 10.35p,,lv 8.00p[*],lv 9.12p[*],lv 9.30p[*],-,-,-,ar 9.50p / lv 10.05p,-,-,lv 11.20p[*],ar 11.55p / lv 12.20a,ar 1.45a / lv 2.10a,-,lv 2.25a[*],ar 4.30a,,ar 6.40a,ar 5.55a / lv 6.15a,ar 7.10a / lv 7.30a,lv 9.50a[*],ar 2.55a[♮],lv 5.00a[*]
 347.2,East Cleveland,0,OH,E,12.39p,,4.19p,,-,5.39p,6.54p,,,,8.09p,9.21p,-,-,-,-,10.14p,-,-,-,-,2.19a,-,2.34a,,,,6.24a,7.39a,9.59a[h],,
 360.8,Willoughby,0,OH,E,-,,4.48p[c],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,,,-,-,-,,
 365.2,Mentor,0,OH,E,-,,4.53p[c],,-,-,-,,,,-,-,-,-,-,-,-,-,-,-,-,-,-,-,,,,-,-,-,,

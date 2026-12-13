@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 13 December 2026 (Version 403). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 13 December 2026 (Version 404). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -261,6 +261,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- Cleveland (Brendan, 13 Dec 2026): NYC trains through Cleveland without a scheduled stop bypass the Union Terminal and run straight through on the Lake Shore lakefront (not electrified); trains stopping there use the terminal (electrified Linndale - Collinwood). nyc_build splits such tables into two lines (key ...x, graph sk:nycus_lf). The Union Terminal tracks are drawn in joint livery.
 - Upstate New York: passenger trains keep off the West Shore except the 1936 Syracuse line (the main line on the West Shore alignment) and to serve West Shore stations; nyc_lines weights the West Shore x3 outside Syracuse (Brendan, 12 Dec 2026). Most West Shore running is Syracuse or south of Albany.
 - Period alignments missing from Mississippi Rails go in tools/period_fixes.py (spliced into nyc_mw.geojson and mc.geojson, and by both importers): Oneida's 1948 line (the KMZ has the 1966 bypass). Herkimer: the 1943 southern line is the 1948 main line.
 - Mississippi Rails "abandoned" (piece names, the TRRA "abandoned" folders) means abandoned at some point before about 2017, not before 1948: keep such pieces, with a small weight penalty (nyc_import ab=1, weight 1.1), unless a year before 1948 is given (Brendan, 12 Dec 2026).
@@ -391,6 +392,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 404: Cleveland: trains through without a stop bypass the Union Terminal on the lakefront (not electric); terminal tracks in joint livery; "Union Terminal, Cleveland" in full.
 - 403: Toledo south approach (Brendan's trace): the Big Four Fostoria - Toledo and Ohio Central Toledo - Dunbridge no longer straight estimates.
 - 402: Crandic terminals: Cedar Rapids at the end of Brendan's approach trace (via Alexander Rapp), Iowa City at his point.
 - 401: FDDM&S Des Moines approach on Brendan's trace (after Alexander Rapp, CERA Bulletin 114).

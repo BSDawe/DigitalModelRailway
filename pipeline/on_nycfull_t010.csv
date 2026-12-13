@@ -11,7 +11,7 @@
 # Columns, left to right as printed: 27, 67, 25, 97 (diamond), 63 (diamond), 19, 111, 11, 57 (diamond) (643 below), 75, 257, 21, 59, 35, 251, 73, 43, 51, 283, 9, 89, 5, 41 (641 below),
 # 1, 65 (diamond). The diamond under the number is the "This train does not carry baggage" sign. Where a column carries a second train below a double rule, it has its own #train line.
 # Then four trains from the "Additional Trains" line (printed times only): AddCle335, AddCle425, AddBuf200, AddBuf150.
-# Rows: Cleveland (printed "Cleveland + Un. Ter. arr." and "Cleveland Ter. lve.", both 185.1; written Cleveland (Un. Term.) to match Table 5), Toledo (arr./lve., 291.7) and Elkhart (arr./lve., 424.7) are one row each, ar / lv.
+# Rows: Cleveland (printed "Cleveland + Un. Ter. arr." and "Cleveland Ter. lve.", both 185.1; written Cleveland (Union Terminal) to match Table 5), Toledo (arr./lve., 291.7) and Elkhart (arr./lve., 424.7) are one row each, ar / lv.
 # Chicago: "Chicago (C. T.) +" and "(La Salle St.) ARR." are one row, written Chicago (La Salle St. Sta.) to match Table 5 (on_nycfull_t005.csv); the times are on the Chicago line, A M / P M on the La Salle St. line.
 # Buffalo: "Buffalo + lve.", with "(Cent. Term.) (E.T.)" on the line above, written Buffalo (Cent. Term.). "Ligonier(Wawasee)" written Ligonier (Wawasee).
 # principal = bold-face station names. "+" after the name (Coupon stations): Buffalo, Angola, Dunkirk, Westfield, Erie, Ashtabula, Geneva, Painesville, Cleveland, Berea, Elyria,
@@ -99,7 +99,7 @@ mile,station,principal,prov,tz,No27,No67,No25,No97,No63,No19,No111,No11,No57,No6
 160.1,Mentor,0,OH,E,-,-,-,-,-,-,-,-,-,,,,-,-,-,-,,-,-,-,,,-,-,,-,-,,,,
 164.5,Willoughby,0,OH,E,-,-,-,-,-,-,-,-,-,,,,-,-,-,-,,-,-,-,,,-,-,,-,-,,,,
 178.1,East Cleveland,0,OH,E,-,-,-,-,-,-,-,6.03a,7.30a[i],,,,8.40a[i],-,11.05a,11.55a,,4.55p,7.20p[i],8.35p,,,12.10a,-,,-,-,,,,
-185.1,Cleveland (Un. Term.),1,OH,E,-,-,-,-,-,ar 6.05a / lv 6.20a,ar 6.20a,ar 6.20a,ar 7.45a,,lv 7.00a[*],lv 8.10a[●],ar 8.55a,-,ar 11.20a / lv 11.30a,ar 12.10p / lv 12.30p,[J] / lv 4.00p[*],ar 5.10p / lv 5.30p,ar 7.40p,ar 8.50p,lv 10.35p[*],lv 11.30p[*],ar 12.25a / lv 12.55a,ar 2.05a,,-,-,lv 3.35a[H][*],lv 4.25p[¤?][†],ar 7.25a,
+185.1,Cleveland (Union Terminal),1,OH,E,-,-,-,-,-,ar 6.05a / lv 6.20a,ar 6.20a,ar 6.20a,ar 7.45a,,lv 7.00a[*],lv 8.10a[●],ar 8.55a,-,ar 11.20a / lv 11.30a,ar 12.10p / lv 12.30p,[J] / lv 4.00p[*],ar 5.10p / lv 5.30p,ar 7.40p,ar 8.50p,lv 10.35p[*],lv 11.30p[*],ar 12.25a / lv 12.55a,ar 2.05a,,-,-,lv 3.35a[H][*],lv 4.25p[¤?][†],ar 7.25a,
 191.3,Linndale,1,OH,E,-,-,-,-,-,6.30a,,,,,7.10a,8.20a[●],,-,11.40a,12.40p,4.10p,5.40p,,,10.45p,11.40p,1.05a,,,-,-,,,,
 197.2,Berea,0,OH,E,-,-,-,-,-,-,,,,,-,-,,-,-,-,-,-,,,-,-,-,,,-,-,,,,
 199.9,Olmsted Falls,0,OH,E,-,-,-,-,-,-,,,,,-,-,,-,-,-,-,-,,,11.06p[i],-,-,,,-,-,,,,

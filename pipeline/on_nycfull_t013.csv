@@ -1,6 +1,6 @@
 # New York Central (Big Four) Table 13, "St. Louis, Terre Haute, Indianapolis and Cleveland" (read down, left half), Official Guide, April 25, 1948, page 196 (Brendan's scan, private repo
 # scans/og1948_mc/t13_p196.png). FULL transcription, as printed. NOT BUILT. Transcribed by Claude (11 Dec 2026) per TIMETABLE_READING.md. Companion: on_nycfull_t013r.csv (read up, right half).
-# "For local time of trains between Indianapolis and Cleveland, see following page" (Table 15): the table prints only St. Louis - Indianapolis and the Cleveland (Union Term.) arrival
+# "For local time of trains between Indianapolis and Cleveland, see following page" (Table 15): the table prints only St. Louis - Indianapolis and the Cleveland (Union Terminal) arrival
 # (miles 535.6, Eastern time); Indianapolis - Cleveland calls are in Table 15. Central time to Indianapolis (tz C), Cleveland E.T.
 # Washington Ave. prints no mileage: 1.0 entered ONLY so the file loads (estimate, not printed). East St. Louis, Venice, Mitchell print dots for every train (empty cells); other rows "- -" (written -).
 # Heads: P M over 446, 434, 38, 24; A M over 212, 12. Foot (Indianapolis): A M 402, 446, 434; P M 38, 24, 212, 12. Cleveland foot: A M 446, 38; P M 24, 212, 12. No. 434 and No. 402 print dots at Cleveland.
@@ -62,4 +62,4 @@ mile,station,principal,prov,tz,No402,No446,No434,No38,No24,No212,No12
 232.9,Danville,0,IN,C,9.05a,-,-,-,-,-,-
 240.3,Avon,0,IN,C,f9.15a,-,-,-,-,-,-
 252.2,Indianapolis,1,IN,C,ar 9.40a,4.15a,ar 4.00a,10.40p,5.05p,2.20p[y],1.35p
-535.6,Cleveland (Union Term.),1,OH,E,,ar 11.45a,,ar 4.47a,ar 11.07p,ar 9.20p,ar 8.02p
+535.6,Cleveland (Union Terminal),1,OH,E,,ar 11.45a,,ar 4.47a,ar 11.07p,ar 9.20p,ar 8.02p

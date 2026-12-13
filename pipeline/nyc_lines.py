@@ -199,9 +199,9 @@ def _rights(note):
         if re.search(pat, note.split('rights', 1)[1] if 'rights' in note else note): return own
     return None                                          # (the Lake Erie & Western, Nickel Plate by 1948: no colour on the map yet)
 AIRLINE = {'Jackson MI to Three Rivers MI', 'Niles cutoff'}   # the Michigan Central's Air Line (Niles - Three Rivers - Jackson): out of passenger service in 1948 (Brendan, 12 Dec 2026); trains take the main line by Kalamazoo
-def _cut_lakefront(name, c):
+def _cut_lakefront(name, c, lakefront=False):
     if name == 'Cleveland abandoned' or name in AIRLINE: return None
-    if name not in CUTOFF: return c
+    if name not in CUTOFF or lakefront: return c
     p = CUTOFF[name]
     i = min(range(len(c)), key=lambda k: (c[k][0] - p[0]) ** 2 + (c[k][1] - p[1]) ** 2)
     return c[i:]                                                   # Collinwood ... the state line
@@ -216,19 +216,19 @@ def _ws_runs(c):
         if i != ins: out.append((cur, ins)); cur, ins = [p], i
     if len(cur) > 1: out.append((cur, ins))
     return out
-def _graph():
+def _graph(lakefront=False):
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
         for f in T('nyc', 'nyc_mw.geojson'):     # (Oneida: Brendan's 1948 line spliced in by tools/period_fixes.py)
-            c = _cut_lakefront(f['properties']['name'], f['geometry']['coordinates'])
+            c = _cut_lakefront(f['properties']['name'], f['geometry']['coordinates'], lakefront)
             if c is None: continue
             w = 1.1 if f['properties'].get('ab') else 1.0
             if f['properties']['name'] in _WS_NAMES:              # the West Shore upstate: passenger trains keep off it except the 1936 Syracuse line and its own stations (Brendan, 12 Dec 2026)
                 for run, inside in _ws_runs(c): add(ab_lines._xy(run), w if inside else w * WS_PENALTY, 'b', _rights(f['properties']['note']))
                 continue
             add(ab_lines._xy(c), w, 'b', _rights(f['properties']['note']))
-        for f in T('nyc', 'cleveland_cut_tracks.geojson'):        # Brendan: the Cleveland Union Terminals Co. tracks and the NYC access from the east (an NYC station)
-            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
+        for f in T('nyc', 'cleveland_cut_tracks.geojson'):        # Brendan: the Cleveland Union Terminals Co. tracks (joint livery: Brendan, 13 Dec 2026) and the NYC access from the east
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union' if f['properties']['name'] == 'CUT co Terminal Tracks' else None)
         for f in T('nyc', 'cincinnati_bo_access.geojson'):        # Brendan: into Cincinnati Union Terminal over the B&O
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'bo')
         for f in T('nyc', 'stlouis_nyc_route.geojson'):           # Brendan: the one St. Louis route (Union Station - 14th St. - tunnel - Eads Bridge - Relay - the end of the NYC track); the rest of the TRRA web is left out so every table takes it
@@ -244,3 +244,6 @@ def _graph():
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:nycus'] = _graph()
+# Trains through Cleveland without a stop (Brendan, 13 Dec 2026): in 1948 they bypass the Union Terminal and run straight through on the Lake Shore along the lakefront,
+# so their lines get the graph with the lakefront kept (the stopping trains' graph has only the terminal route)
+ab_lines.EXT_GRAPH['sk:nycus_lf'] = _graph(lakefront=True)

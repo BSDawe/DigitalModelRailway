@@ -4475,3 +4475,11 @@ SP system fixes from Brendan's review:
 - Toledo from the south (Brendan): his trace of the gap missing from Mississippi Rails (traces/nyc/toledo_south_brendan.geojson; the Toledo - Millbury piece to Stanley, 2.1 km, own nyc).
   The straight estimates are gone: Big Four Fostoria - Toledo (Tables 14 / 19; now 34.4 mi traced, 35.5 printed) and Ohio Central Toledo - Dunbridge (Table 33; Toledo - Bowling Green
   19.9 traced, 22.0 printed).
+
+## Version 404 (13 Dec 2026)
+- Cleveland (Brendan): NYC trains passing Cleveland without a scheduled stop bypass the Union Terminal and run straight through on the Lake Shore lakefront (as in 1948). nyc_build
+  splits Tables 5 and 10 into two lines each: the stopping trains (nycust005 / 010, through the terminal, electrified Linndale - Collinwood) and the 14 through limiteds
+  (nycust005x / 010x: 22, 26, 28, 2, 68, 66 eastbound; 25, 27, 1, 67, 65, 59, 63, 97 westbound) on a graph that keeps the lakefront (nyc_lines sk:nycus_lf; the V387 cut-off
+  applies to the terminal graph only). The lakefront lines are not electrified (Brendan). Brendan's note: the V387 problem was the missing terminal track, not the lakefront.
+- The Cleveland Union Terminals Co. tracks (Brendan's trace) drawn in joint (union) livery (Brendan); the NYC access from the east stays NYC.
+- Cleveland Union Terminal named in full (queued fix, Brendan): the tables' "Un. Term." / "Union Term." rows now "Cleveland (Union Terminal)"; shown as "Union Terminal, Cleveland".

@@ -102,7 +102,17 @@ def cols_of(stem, tab):
         if stem == 'on_nycfull_t036' and t['num'] not in ('1', '12'): continue
         out.append(t['col'])
     return out
-def spec(stem):
+CLE = 'Cleveland (Union Terminal)'
+def nonstop_cols(stem, tab):
+    """columns of trains that pass Cleveland Union Terminal without a stop (times on both sides, none there): the lakefront trains (Brendan, 13 Dec 2026)"""
+    R = tab['rows']; ci = [i for i, r in enumerate(R) if r['station'] == CLE]
+    if not ci: return []
+    ci = ci[0]; out = []
+    for c in cols_of(stem, tab):
+        has = lambda i: any(x is not None for x in (ab_table.cell(R[i].get(c, '')) or ()))
+        if not has(ci) and any(has(i) for i in range(ci)) and any(has(i) for i in range(ci + 1, len(R))): out.append(c)
+    return out
+def spec(stem, part=None):
     o = OVER.get(stem, {}); fn = stem + '.csv'; tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']
     nm = [r['station'] for r in R]
     a = o.get('a') or R[0]['station']; b = o.get('b') or R[-1]['station']
@@ -114,16 +124,24 @@ def spec(stem):
     rail = 'dm' if stem == 'on_nycfull_t036' else 'nycus'
     if rail == 'dm': leg['a'] = 'Bay City'; a = 'Bay City'
     key = ('dm' if rail == 'dm' else 'nycus') + stem.split('_')[-1]
+    ns = nonstop_cols(stem, tab); cols = [c for c in cols_of(stem, tab) if (c in ns) == (part == 'lf')]
+    graph, drop, lng = 'sk:nycus', o.get('drop'), None
+    if part == 'lf': key, graph, drop = key + 'x', 'sk:nycus_lf', list(o.get('drop') or []) + [CLE]
     sh = lambda s: re.sub(r'\s*\(.*?\)', '', s)
-    return dict(key=key, rail=rail, graph='sk:nycus', legs=[leg], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short if rail != 'dm' else 'D&M (NYC Table 36)', label=o.get('label') or ('Detroit & Mackinac' if rail == 'dm' else None),
-                long=o.get('long') or NAMES.get(stem) or f'{sh(a)} – {sh(b)}', src=(f"{short} ({SRC})" if rail != 'dm' else f"Detroit & Mackinac, in NYC Table 36 ({SRC})"),
-                cols=cols_of(stem, tab), shift=-10800, tzrows=True, tznote=TZ, names=names, notes={},
-                via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), drop=o.get('drop'), ends=True, realends=True, prov={**{r['station']: r.get('prov') or '' for r in R}, **{r['station'].replace('Junc.', 'Junction').replace('So. ', 'South '): r.get('prov') or '' for r in R}})
+    return dict(key=key, rail=rail, graph=graph, legs=[leg], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short if rail != 'dm' else 'D&M (NYC Table 36)', label=o.get('label') or ('Detroit & Mackinac' if rail == 'dm' else None),
+                long=(o.get('long') or NAMES.get(stem) or f'{sh(a)} – {sh(b)}') + (' (through Cleveland without stopping: the lakefront)' if part == 'lf' else ''), src=(f"{short} ({SRC})" if rail != 'dm' else f"Detroit & Mackinac, in NYC Table 36 ({SRC})"),
+                cols=cols, shift=-10800, tzrows=True, tznote=TZ, names=names, notes={},
+                via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), drop=drop, ends=True, realends=True, prov={**{r['station']: r.get('prov') or '' for r in R}, **{r['station'].replace('Junc.', 'Junction').replace('So. ', 'South '): r.get('prov') or '' for r in R}})
 FILES = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'on_nycfull_*.csv')) + glob.glob(os.path.join(HERE, 'on_pe_t*.csv')) + glob.glob(os.path.join(HERE, 'on_ple_t*.csv')))
 STEMS = [s for s in FIRST if s in FILES] + [s for s in FILES if s not in FIRST and s not in SKIPF]
 def specs():
     if not DEDUP: _plan()
-    return [spec(s) for s in STEMS]
+    out = []
+    for s in STEMS:
+        out.append(spec(s))
+        tab = ab_table.load(os.path.join(HERE, s + '.csv'))
+        if nonstop_cols(s, tab): out.append(spec(s, 'lf'))
+    return out
 def use(s):
     nyc_lines.PROV.clear(); nyc_lines.PROV.update(s['prov']); nyc_lines._MAPX.clear()
 if __name__ == '__main__':

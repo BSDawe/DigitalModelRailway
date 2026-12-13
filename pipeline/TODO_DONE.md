@@ -4,6 +4,8 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 
 ## Closed 13 Dec 2026 (Brendan: done; checked by Claude)
 
+- [x] Cleveland Union Terminal named in full (queued 13 Dec 2026): done V404, "Union Terminal, Cleveland".
+
 - [x] The Valleyfield timetables (23 Oct): done in V93 (30 Oct 2026): CN Table 60a's Coteau - Soulanges - Valleyfield motor trains built (on_cn_t060a); Table 75's Valleyfield sections (on_cn_t075v) deleted as the same service.
 - [x] Ottawa Union Station (24 Oct): one stop since 24 Oct (OTTAWA_UNION). Checked 13 Dec 2026: every CN line ends at Ottawa Union (so its trains back out); the one line through it, CP Table 4 (oncp004), runs straight through, which Brendan allowed for CP.
 
