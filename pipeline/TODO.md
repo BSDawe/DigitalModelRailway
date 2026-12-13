@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to TODO_DONE.md ("Done and answered") with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 8 December 2026 (Version 382).
+Last updated 13 December 2026 (Version 398).
 
 ## Decisions for Brendan
 - (none open)
@@ -161,7 +161,6 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
   needed in a session to read them (the web fetch gets the text only). It includes an April 1951 timetable: a possible stand-in for 1948 (as the August 1950 Guide
   was for Arnold Transit), if the Suburban Division is in it.
 - [ ] Quebec Railway, Light & Power; the Stratford table (No. 10); the remaining steamship points and waterways; the rest of the Official Guide pages.
-- [ ] The Valleyfield timetables (then recheck CN Table 75's Valleyfield sections, on_cn_t075v). (23 Oct)
 - [ ] CN Peebles - Handsworth (sk_cn_t162, Saskatchewan): the intermediate stops (the table prints only the ends). (4 Nov)
 - [ ] Brendan's list of "janky" junction uses in the Ontario / Quebec routings (known: at Montreal West the Windsor trains for Park Avenue run a few hundred metres south onto the wrong leg). (23 Oct)
 
@@ -186,7 +185,6 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Check the Montreal suburban trains against the CN Montreal employee timetable of June 20, 1948 (https://www.traingeek.ca/files/19480620-ett-montreal-16.pdf). (7 Nov)
 - [ ] "Expansion joints": trains pausing mid-run where nothing is printed, at joins between track pieces; find and make them run through. (25 Oct)
 - [ ] Pembroke Junction: CN Nos. 1 / 2 (not calling at Pembroke) should run straight through on the through tracks (on_cn_t075b). (23 Oct)
-- [ ] Ottawa Union Station: CN trains back out; CP trains may run through or back out by their table. Check the CN routes in and out. (24 Oct)
 - [ ] CP Table 51 (Glen Tay - Havelock - Peterboro - Toronto), Table 56 (Toronto - Hamilton), Detroit - Chicago (U.S.): check what is still unbuilt. (25 Oct)
 - Interurban train icon: moved to IDEAS.md (27 Nov 2026).
 
