@@ -1,0 +1,41 @@
+# LVT 1946 northbound, the P&W rows (Phila., 69th St. Terminal lv. - Bryn Mawr - Villa Nova - Norristown ar.), in the same trip columns; through over the P&W (Brendan).
+# Day marks as in lvt_south_pw.txt. "Patrons on Trips No. 9, 11, 38, 40, 59 and 61 may use P&W local trains from 69th Street to Norristown" (No. 9 has no P&W times; 11, 38, 40
+# are d, 59 and 61 s). No. 6's times carry a p not found in the visible key (entered as running on No. 6's days); No. 11's carry d and NOTE. Running times 0 / +8 / +11 / +20
+# (daily cars) or +19 (Sat. / Sun. cars), read in full.
+STATIONS = 69th Street; Bryn Mawr; Villa Nova; Norristown
+6 |  | AM | 5.18 5.27 5.30 5.41
+11 | d | AM | 7.20 7.28 7.31 7.40
+12 |  | AM | 8.00 8.08 8.11 8.19
+15 |  | AM | 8.20 8.28 8.31 8.40
+16 |  | AM | 9.00 9.08 9.11 9.19
+18 |  | AM | 9.20 9.28 9.31 9.40
+19 |  | AM | 10.00 10.08 10.11 10.19
+21 |  | AM | 10.20 10.28 10.31 10.40
+22 |  | AM | 11.00 11.08 11.11 11.19
+24 |  | AM | 11.20 11.28 11.31 11.40
+25 |  | PM | 12.00 12.08 12.11 12.19
+27 |  | PM | 12.20 12.28 12.31 12.40
+28 |  | PM | 1.00 1.08 1.11 1.19
+30 |  | PM | 1.20 1.28 1.31 1.40
+31 |  | PM | 2.00 2.08 2.11 2.19
+33 |  | PM | 2.20 2.28 2.31 2.40
+34 |  | PM | 3.00 3.08 3.11 3.19
+37 |  | PM | 3.20 3.28 3.31 3.40
+38 | d | PM | 4.00 4.08 4.11 4.19
+39 |  | PM | 4.20 4.28 4.31 4.40
+40 | d | PM | 5.00 5.08 5.11 5.19
+43 |  | PM | 5.20 5.28 5.31 5.40
+45 |  | PM | 6.00 6.08 6.11 6.19
+47 |  | PM | 6.20 6.28 6.31 6.40
+48 |  | PM | 7.00 7.08 7.11 7.19
+50 |  | PM | 7.20 7.28 7.31 7.40
+51 |  | PM | 8.00 8.08 8.11 8.19
+53 |  | PM | 8.20 8.28 8.31 8.40
+54 |  | PM | 9.00 9.08 9.11 9.19
+56 |  | PM | 9.20 9.28 9.31 9.40
+57 |  | PM | 10.00 10.08 10.11 10.19
+58 |  | PM | 10.20 10.28 10.31 10.40
+59 | s | PM | 11.00 11.08 11.11 11.19
+60 |  | PM | 11.20 11.28 11.31 11.40
+61 | s | NT | 12.00 12.08 12.11 12.19
+62 |  | NT | 12.20 12.28 12.31 12.40

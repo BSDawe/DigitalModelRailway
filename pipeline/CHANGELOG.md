@@ -4444,3 +4444,10 @@ SP system fixes from Brendan's review:
 ## Version 397 (12 Dec 2026)
 - Liberty Bell Route: northbound No. 3's x note ("Sundays 15 minutes earlier") is now modelled (Brendan: the map is a whole week): No. 3 Mon. - Sat. as printed (Center Valley 6.54, Summit Lawn 7.22,
   Allentown 7.39 a.m.), and a Sunday trip (Summit Lawn 7.07, Allentown 7.24; Center Valley unmarked, 6.54).
+
+## Version 398 (12 Dec 2026)
+- Liberty Bell Route extended over the Philadelphia & Western, Norristown - Villa Nova - Bryn Mawr - 69th Street Terminal (Brendan: the LVT ran through, per mdasilva.bsky.social and
+  bensh3.bsky.social; track: SEPTA's Route M geometry, not realigned since; credited). Times: the P&W rows of the 1946 table (timetables_lvt/lvt_south_pw.txt, lvt_north_pw.txt), with their
+  day marks: d Sat. / Sun. (Nos. 7, 9, 38 south; 11, 38, 40 north), x except Saturday (54 south), s Sunday (56 south; 59, 61 north); No. 39 south leaves Norristown 6.12 p.m. Mon. - Fri.
+  (printed in a note; the rest of that leg estimated). On the other days those cars end at Norristown. The P&W stretch is drawn in a P&W colour (navy, Claude's pick); Villa Nova and
+  Bryn Mawr at their town points (approximate); northbound No. 6's p mark not found in the key.

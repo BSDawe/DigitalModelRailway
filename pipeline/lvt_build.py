@@ -1,8 +1,10 @@
 """Lehigh Valley Transit, Philadelphia Division: the Liberty Bell Route, Easton - Bethlehem - Allentown - Lansdale - Norristown (Brendan, 12 Dec 2026).
 Sources:
+- P&W Norristown - 69th St. (Brendan, 12 Dec 2026): the cars ran through over the Philadelphia & Western (mdasilva.bsky.social, bensh3.bsky.social); track SEPTA's Route M
+  geometry (traces/lvt/pw_norristown_69th.geojson; no substantial realignment since); P&W times from the same 1946 table (timetables_lvt/lvt_*_pw.txt), drawn in the P&W's colour.
 - Times: LVT timetable ISSUED DECEMBER 15, 1946 (form 33-A; private repo scans/lvt_1946/; photographs from an eBay listing), transcribed in timetables_lvt/ (Brendan chose the
   1946 table over the 1945 and 1950 ones). Eastern Standard time as printed; shown on the Pacific clock (three hours earlier). Monday 5 July is a weekday (the standing rule).
-  Left out (Brendan): the P&W rows Norristown - 69th St. (the line ends at Norristown), the Chestnut Hill row (italic connecting times), the "Bus, see note" trips.
+  Left out (Brendan): the Chestnut Hill row (italic connecting times), the "Bus, see note" trips.
 - Track: Mike Szilagyi's Google My Map "Liberty Bell High Speed Line" (traces/lvt/Liberty_Bell_High_Speed_Line.kml; https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc),
   Allentown - Norristown and the Allentown street trackage to the 8th Street ticket office. Easton - Bethlehem - Allentown: no track on file, straight dashed estimates (Brendan:
   "Easton - Bethlehem is an interurban, dashed lines for now"); the Easton and Bethlehem points are Claude's (approximate).
@@ -33,7 +35,9 @@ OFFICE = point('Allentown Ticket Office and Waiting Room')
 EASTON, BETHLEHEM = (-75.2102, 40.6912), (-75.3779, 40.6228)   # Easton, Center Square; Bethlehem, Broad & New Streets (Claude, approximate)
 def dense(a, b, step=400):
     n = max(1, int(m(a, b) // step)); return [(a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n) for k in range(n)]
-pts = dense(EASTON, BETHLEHEM) + dense(BETHLEHEM, OFFICE) + [OFFICE] + STREET[::-1][1:] + MAIN[::-1][1:]
+PW = json.load(open(os.path.join(HERE, 'traces', 'lvt', 'pw_norristown_69th.geojson')))['features'][0]['geometry']['coordinates']   # 69th St. -> Norristown
+PW = [tuple(c[:2]) for c in PW][::-1]
+pts = dense(EASTON, BETHLEHEM) + dense(BETHLEHEM, OFFICE) + [OFFICE] + STREET[::-1][1:] + MAIN[::-1][1:] + PW[1:]
 route, d = [], 0.0
 for k, p in enumerate(pts):
     if k: d += m(pts[k - 1], p)
@@ -73,7 +77,10 @@ ST = {
  'West Point': ('LVT_WEST_POINT_PA', 'West Point', point('West Point'), False, SZ),
  'Center Square': ('LVT_CENTER_SQUARE_PA', 'Center Square', (-75.300, 40.160), False, 'Lehigh Valley Transit station (approximate, Claude)'),
  'Washington Square': ('LVT_WASHINGTON_SQUARE_PA', 'Washington Square', point('Electrical Substation at Washington Square'), False, SZ + ' (the substation)'),
- 'Norristown': ('LVT_NORRISTOWN_PA', 'Norristown', point('Norristown Station'), True, SZ + '; P&W connection for 69th Street'),
+ 'Norristown': ('LVT_NORRISTOWN_PA', 'Norristown', point('Norristown Station'), True, SZ + '; through cars run on over the P&W to 69th Street'),
+ 'Villa Nova': ('PW_VILLANOVA_PA', 'Villa Nova', (-75.345866, 40.039875), False, 'Philadelphia & Western station; placed at the town (approximate)'),
+ 'Bryn Mawr': ('PW_BRYN_MAWR_PA', 'Bryn Mawr', (-75.329487, 40.023618), False, 'Philadelphia & Western station; placed at the town (approximate)'),
+ '69th Street': ('PW_69TH_STREET_PA', 'Philadelphia (69th Street Terminal)', PW[-1], True, 'Philadelphia & Western 69th Street Terminal, Upper Darby (the end of the SEPTA trace)'),
 }
 CH = {}
 for nm, v in ST.items():
@@ -91,11 +98,20 @@ def read(fn):
         if len(x) == 5: rows[x[0]] = dict(num=x[0], days=x[1], ap=x[3], times=x[4].split())
         else: rows[x[0]] = dict(num=x[0], ap=x[1], times=x[2].split())
     return head, rows
+def read_pw(fn):
+    head, rows = None, {}
+    for ln in open(os.path.join(TT, fn)):
+        if ln.startswith('#') or not ln.strip(): continue
+        if ln.startswith('STATIONS'): head = [x.strip() for x in ln.split('=', 1)[1].split(';')]; continue
+        n, x, ap, t = [y.strip() for y in ln.split('|')]
+        rows.setdefault(n, []).append(dict(days=x, ap=ap, times=t.split()))
+    return head, rows
+PWDAYS = {'': None, 'd': '0000011', 'x': '1111101', 's': '0000001', 'f': '1111100'}
 def secs(seq, ap):
     """[(name, 'h.mm')] in running order -> [(name, seconds)], times rolling forward"""
     out, prev = [], None
     for nm, x in seq:
-        h, mm = map(int, x.split('.')); t = (h % 12) * 3600 + mm * 60
+        h, mm = map(int, x.lstrip('~').split('.')); t = (h % 12) * 3600 + mm * 60
         if prev is None: t += {'AM': 0, 'PM': 12, 'NT': 24}[ap] * 3600
         else:
             while t < prev: t += 12 * 3600
@@ -106,36 +122,50 @@ DAYTXT = {'D': 'daily', 'W': 'daily except Sunday', 'X': 'Monday to Friday', 'S'
 SHIFT = -3 * 3600
 def ampm(s): h, mm = divmod(s // 60, 60); h %= 24; return f"{(h - 1) % 12 + 1}.{mm:02d} {'a.m.' if h < 12 else 'p.m.'}"
 trips = []
-for main_fn, ext_fn, south in (('lvt_south.txt', 'lvt_south_easton.txt', True), ('lvt_north.txt', 'lvt_north_easton.txt', False)):
-    head, rows = read(main_fn); ehead, erows = read(ext_fn)
+for main_fn, ext_fn, pw_fn, south in (('lvt_south.txt', 'lvt_south_easton.txt', 'lvt_south_pw.txt', True), ('lvt_north.txt', 'lvt_north_easton.txt', 'lvt_north_pw.txt', False)):
+    head, rows = read(main_fn); ehead, erows = read(ext_fn); phead, prows = read_pw(pw_fn)
     for num, tr in rows.items():
+        base = DAYS[tr['days']]
         main = [(head[i], x) for i, x in enumerate(tr['times']) if x != '-']
         ext = [(ehead[i], x) for i, x in enumerate(erows[num]['times'])] if num in erows else []
-        if south: seq, ap = ext + main, (erows[num]['ap'] if ext else tr['ap'])
-        else: seq, ap = main + ext, tr['ap']
-        tt = secs(seq, ap); rows_, merged = [], {}
-        for nm, t in tt:                                   # Allentown twice (8th St. ar. / L.V.T. Co. lv.): one stop with arrival and departure
-            k = IDX[nm]
-            if k in merged: rows_[merged[k]][2] = t + SHIFT
-            else: merged[k] = len(rows_); rows_.append([k, t + SHIFT, t + SHIFT, 1])
-        assert all(x[2] <= y[1] for x, y in zip(rows_, rows_[1:])), (num, rows_)
-        svc = DAYS[tr['days']]
-        frm, to = NAMES[rows_[0][0]], NAMES[rows_[-1][0]]
-        local = len(main) < 16
-        note = (f"Trip {re.sub(r'[bs]$', '', num)}: {ST[frm][1]} {ampm(tt[0][1])} to {ST[to][1]} {ampm(tt[-1][1])} (Eastern Standard time, as printed); {DAYTXT[tr['days']]}. "
-                + ('Through from Easton by the Easton - Bethlehem - Allentown line (track not on file: dashed). ' if ext else '')
-                + 'Lehigh Valley Transit timetable of December 15, 1946. Shown in Pacific time.')
-        trips.append(dict(id=f"LVT-{'S' if south else 'N'}{num}", num=re.sub(r'[bs]$', '', num), name='Liberty Bell Route' + (' (local)' if local else ''), svc='W_' + svc, dir=0 if south else 1,
-                          stops=rows_, motor=True, note=note))
+        variants, rest = [], base                                   # the P&W leg by its own days: one trip per day pattern
+        for pw in prows.get(num, []):
+            mask = PWDAYS[pw['days']] or base
+            on = ''.join('1' if b == '1' and c == '1' else '0' for b, c in zip(base, mask))
+            if '1' in on: variants.append((on, [(phead[i], x) for i, x in enumerate(pw['times'])], pw))
+            rest = ''.join('1' if b == '1' and c == '0' else '0' for b, c in zip(rest, mask))
+        if '1' in rest: variants.append((rest, [], None))
+        for vi, (svc, pwl, pw) in enumerate(variants):
+            if south: seq, ap = ext + main + pwl, (erows[num]['ap'] if ext else tr['ap'])
+            else: seq, ap = pwl + main + ext, (pw['ap'] if pwl else tr['ap'])
+            tt = secs(seq, ap); rows_, merged = [], {}
+            est = {nm for nm, x in seq if x.startswith('~')}
+            for nm, t in tt:                               # Allentown (8th St. ar. / L.V.T. Co. lv.) and Norristown (P&W / LVT): one stop with arrival and departure
+                k = IDX[nm]
+                if k in merged: rows_[merged[k]][2] = t + SHIFT
+                else: merged[k] = len(rows_); rows_.append([k, t + SHIFT, t + SHIFT, 0 if nm in est else 1])
+            assert all(x[2] <= y[1] for x, y in zip(rows_, rows_[1:])), (num, rows_)
+            frm, to = NAMES[rows_[0][0]], NAMES[rows_[-1][0]]
+            local = len(main) < 16
+            dn = re.sub(r'[bs]$', '', num)
+            daytxt = {v: k for k, v in DAYS.items()}.get(svc)
+            note = (f"Trip {dn}: {ST[frm][1]} {ampm(tt[0][1])} to {ST[to][1]} {ampm(tt[-1][1])} (Eastern Standard time, as printed); "
+                    + (DAYTXT[daytxt] if daytxt else 'on these days only') + '. '
+                    + ('Through from Easton by the Easton - Bethlehem - Allentown line (track not on file: dashed). ' if ext else '')
+                    + ('Through over the Philadelphia & Western between Norristown and 69th Street. ' if pwl else ('Philadelphia & Western local trains connect at Norristown. ' if prows.get(num) else ''))
+                    + ('Mondays to Fridays it leaves Norristown at 6.12 p.m. for 69th Street (the other P&W times estimated). ' if pw and pw['days'] == 'f' else '')
+                    + 'Lehigh Valley Transit timetable of December 15, 1946. Shown in Pacific time.')
+            trips.append(dict(id=f"LVT-{'S' if south else 'N'}{num}" + (f'v{vi}' if len(variants) > 1 else ''), num=dn, name='Liberty Bell Route' + (' (local)' if local else ''),
+                              svc='W_' + svc, dir=0 if south else 1, stops=rows_, motor=True, note=note))
 stations = []
 for nm in NAMES:
     gid, disp, p, pr, note = ST[nm]; ch = CH[nm]; q = at(ch)
     stations.append(dict(name=disp, chain=round(ch, 1), lon=round(q[0], 6), lat=round(q[1], 6), mile=round(ch / MI, 2), principal=pr, gid=gid, note=note))
 SRC = ("Lehigh Valley Transit, Liberty Bell Route: LVT timetable of December 15, 1946 (via Brendan); track: Mike Szilagyi's map \"Liberty Bell High Speed Line\"; "
-       "Easton - Allentown estimated (dashed)")
-LINE = dict(key='lvt', kind='LB', label='Easton – Allentown – Lansdale – Norristown (Liberty Bell Route)', mainline=True, owner='lvt', livery='lvt', src=SRC,
-            route=[[p[0], p[1], p[2]] for p in route], stations=stations, dirLabels=['to Norristown', 'to Allentown and Easton'],
-            segments=[dict(owner='lvt', a=0.0, b=round(OFFICE_CH, 1), est=1)], trips=trips)
+       "Easton - Allentown estimated (dashed); P&W Norristown - 69th St.: SEPTA's Norristown High Speed Line geometry (via Brendan; unchanged since, mdasilva.bsky.social and bensh3.bsky.social)")
+LINE = dict(key='lvt', kind='LB', label='Easton – Allentown – Norristown – 69th Street (Liberty Bell Route)', mainline=True, owner='lvt', livery='lvt', src=SRC,
+            route=[[p[0], p[1], p[2]] for p in route], stations=stations, dirLabels=['to Norristown and 69th Street', 'to Allentown and Easton'],
+            segments=[dict(owner='lvt', a=0.0, b=round(OFFICE_CH, 1), est=1), dict(owner='pw', a=round(CH['Norristown'], 1), b=round(TOT, 1))], trips=trips)
 print(f'lvt: {TOT / MI:.2f} mi ({OFFICE_CH / MI:.2f} estimated Easton - Allentown), {len(stations)} stations, {len(trips)} trips')
 if os.environ.get('LVT_DRY'):
     for s in stations: print(f"   {s['mile']:6.2f} {s['name']}")

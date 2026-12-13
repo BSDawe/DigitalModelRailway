@@ -28,6 +28,7 @@ the page.
 - Key System and Southern Pacific East Bay Electric lines from the 1927 maps in Wikipedia (CC BY-SA); the Key System's routing after 1941
   as explained by **Alexander Rapp**.
 - Kettle Valley line: [kettlevalleyrailway.ca](https://www.kettlevalleyrailway.ca/map.html).
+- Philadelphia & Western (Norristown – 69th Street): SEPTA's Norristown High Speed Line geometry.
 - Liberty Bell Route (Lehigh Valley Transit): **Mike Szilagyi**'s map "Liberty Bell High Speed Line" ([Google My Maps](https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc)).
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 
@@ -45,4 +46,4 @@ the page.
 - **Cambridge Lutece**, for obtaining and sending the Key System timetables.
 - **Interurban Era** ([interurbanera.com](https://interurbanera.com), [@interurbanera.bsky.social](https://bsky.app/profile/interurbanera.bsky.social)).
 - Ravenna ([@bromaeosaur.bsky.social](https://bsky.app/profile/bromaeosaur.bsky.social)), for the trace of the Texas Electric Railway.
-- Ben S ([@bensh3.bsky.social](https://bsky.app/profile/bensh3.bsky.social)), for pointing the way to the Liberty Bell Route geometry.
+- Ben S ([@bensh3.bsky.social](https://bsky.app/profile/bensh3.bsky.social)), for pointing the way to the Liberty Bell Route geometry, and with mdasilva ([@mdasilva.bsky.social](https://bsky.app/profile/mdasilva.bsky.social)) for confirming that the Liberty Bell cars ran through over the Philadelphia & Western to 69th Street, on a line not realigned since.

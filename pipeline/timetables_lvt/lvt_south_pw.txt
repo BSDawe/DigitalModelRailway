@@ -1,0 +1,45 @@
+# LVT 1946 southbound, the P&W rows (Norristown lv. - Villa Nova - Bryn Mawr - Phila., 69th St. Terminal ar.), in the same trip columns: the cars ran through over the
+# Philadelphia & Western (Brendan, 12 Dec 2026, from mdasilva.bsky.social and bensh3.bsky.social). Second field: the days of the P&W leg where they differ from the trip's:
+# d "Saturday, Sunday and Holidays only", x "Daily except Saturdays", s "Sundays and Holidays only", f Monday - Friday; blank = the trip's own days.
+# Notes printed: "Trips Nos. 7 and 9 will operate daily to Norristown - Saturdays, Sundays and Holidays, to 69th Street"; "Weekdays thru Friday Trip No. 39 leaves Norristown at
+# 6:12 P.M. for 69th Street" (Mon. - Fri. leg: 6.12 printed, the rest estimated ~ at the usual running times); "Patrons on Trips No. 7, 9, 38, 54 and 56 may use P&W local trains
+# between Norristown and 69th St." (the days those trips stop at Norristown). No. 1's P&W times are headed "Local" (entered as No. 1 running through).
+# Times run 0 / +10 / +13 / +20 min on every through car; the rows were read in full and agree.
+STATIONS = Norristown; Villa Nova; Bryn Mawr; 69th Street
+1 |  | AM | 5.45 5.56 6.00 6.10
+7 | d | AM | 8.00 8.10 8.13 8.20
+9 | d | AM | 8.35 8.45 8.48 8.55
+10 |  | AM | 9.00 9.10 9.13 9.20
+12 |  | AM | 9.35 9.45 9.48 9.55
+13 |  | AM | 10.00 10.10 10.13 10.20
+15 |  | AM | 10.35 10.45 10.48 10.55
+16 |  | AM | 11.00 11.10 11.13 11.20
+18 |  | AM | 11.35 11.45 11.48 11.55
+19 |  | PM | 12.00 12.10 12.13 12.20
+21 |  | PM | 12.35 12.45 12.48 12.55
+22 |  | PM | 1.00 1.10 1.13 1.20
+24 |  | PM | 1.35 1.45 1.48 1.55
+25 |  | PM | 2.00 2.10 2.13 2.20
+27 |  | PM | 2.35 2.45 2.48 2.55
+28 |  | PM | 3.00 3.10 3.13 3.20
+30 |  | PM | 3.35 3.45 3.48 3.55
+31 |  | PM | 4.00 4.10 4.13 4.20
+33 |  | PM | 4.35 4.45 4.48 4.55
+35 |  | PM | 5.00 5.10 5.13 5.20
+38 | d | PM | 5.37 5.47 5.50 5.58
+39 | d | PM | 6.00 6.10 6.13 6.20
+41 |  | PM | 6.35 6.45 6.48 6.55
+42 |  | PM | 7.00 7.10 7.13 7.20
+44 |  | PM | 7.35 7.45 7.48 7.55
+45 |  | PM | 8.00 8.10 8.13 8.20
+47 |  | PM | 8.35 8.45 8.48 8.55
+48 |  | PM | 9.00 9.10 9.13 9.20
+50 |  | PM | 9.35 9.45 9.48 9.55
+51 |  | PM | 10.00 10.10 10.13 10.20
+53 |  | PM | 10.35 10.45 10.48 10.55
+54 | x | PM | 11.00 11.10 11.13 11.20
+56 | s | PM | 11.35 11.45 11.48 11.55
+57 |  | NT | 12.00 12.10 12.13 12.20
+59 |  | NT | 12.35 12.45 12.48 12.55
+60 |  | NT | 1.00 1.10 1.13 1.20
+39 | f | PM | 6.12 ~6.22 ~6.25 ~6.32
