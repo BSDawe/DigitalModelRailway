@@ -4470,3 +4470,8 @@ SP system fixes from Brendan's review:
   - Cedar Rapids: his approach trace (traces/crandic/cedar_rapids_approach_brendan.geojson; from information via Alexander Rapp), the station at its end; the Mississippi Rails
     "Cedar Rapids abandoned" piece (route approximate) kept only up to where the trace leaves it. Was his 29 Nov point, 0.3 km away.
   - Iowa City: at his point, 41 39 27.47 N, 91 32 21.11 W (was his 29 Nov estimate, 0.75 km south-east; the line no longer runs on past the station).
+
+## Version 403 (13 Dec 2026)
+- Toledo from the south (Brendan): his trace of the gap missing from Mississippi Rails (traces/nyc/toledo_south_brendan.geojson; the Toledo - Millbury piece to Stanley, 2.1 km, own nyc).
+  The straight estimates are gone: Big Four Fostoria - Toledo (Tables 14 / 19; now 34.4 mi traced, 35.5 printed) and Ohio Central Toledo - Dunbridge (Table 33; Toledo - Bowling Green
+  19.9 traced, 22.0 printed).

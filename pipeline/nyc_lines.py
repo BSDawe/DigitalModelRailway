@@ -233,6 +233,8 @@ def _graph():
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'bo')
         for f in T('nyc', 'stlouis_nyc_route.geojson'):           # Brendan: the one St. Louis route (Union Station - 14th St. - tunnel - Eads Bridge - Relay - the end of the NYC track); the rest of the TRRA web is left out so every table takes it
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
+        for f in T('nyc', 'toledo_south_brendan.geojson'):     # Brendan (13 Dec 2026): the gap south of Toledo missing from Mississippi Rails (Toledo - Millbury piece to Stanley)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'nyc')
         for f in T('nyc', 'boston_south_station_approach_brendan.geojson'):   # New Haven property
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'nh')
         p = os.path.join(HERE, 'traces', 'nyc', 'nyc_links.geojson')

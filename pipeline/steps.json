@@ -1338,7 +1338,8 @@
         "traces/nyc/stlouis_nyc_route.geojson",
         "traces/nyc/boston_south_station_approach_brendan.geojson",
         "traces/nyc/nyc_terminal_points_brendan.geojson",
-        "places/us/us_cities.csv"
+        "places/us/us_cities.csv",
+        "traces/nyc/toledo_south_brendan.geojson"
       ]
     },
     {
