@@ -4464,3 +4464,9 @@ SP system fixes from Brendan's review:
 - FDDM&S: the Des Moines approach to the post-1933 terminal on Brendan's trace (traces/fddm/des_moines_approach_1933.geojson; built by Brendan, referencing Alexander Rapp from
   CERA Bulletin 114, "Iowa Trolleys", 1975), 2.2 km from the Midvale line's end; it replaces his 28 Nov 2026 approach piece (which ran north of it and on 1.3 km west). The V400 build had
   reached the terminal by an 800 m straight hop from that piece.
+
+## Version 402 (13 Dec 2026)
+- Cedar Rapids & Iowa City (Crandic) terminals (Brendan):
+  - Cedar Rapids: his approach trace (traces/crandic/cedar_rapids_approach_brendan.geojson; from information via Alexander Rapp), the station at its end; the Mississippi Rails
+    "Cedar Rapids abandoned" piece (route approximate) kept only up to where the trace leaves it. Was his 29 Nov point, 0.3 km away.
+  - Iowa City: at his point, 41 39 27.47 N, 91 32 21.11 W (was his 29 Nov estimate, 0.75 km south-east; the line no longer runs on past the station).

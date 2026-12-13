@@ -782,7 +782,8 @@
       "script": "crandic_build.py",
       "inputs": [
         "timetables_crandic/cr_t001.csv",
-        "traces/crandic/crandic.geojson"
+        "traces/crandic/crandic.geojson",
+        "traces/crandic/cedar_rapids_approach_brendan.geojson"
       ]
     },
     {
