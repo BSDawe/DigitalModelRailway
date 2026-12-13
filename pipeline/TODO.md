@@ -36,7 +36,7 @@ Last updated 13 December 2026 (Version 398).
   trains still share the westbound line outside Donner summit (NTAD has the present line only).
 - [ ] Central Pacific trace (Mississippi Rails) is poor in places, e.g. at Wells (Brendan, 2 Dec 2026: he will correct it).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
-- [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." The FDDM&S Des Moines terminal and the Crandic Cedar Rapids and Iowa City terminals: his points or traces to come.
+- [ ] Brendan (2 Dec 2026, for his own list): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong." FDDM&S Des Moines: DONE V400 (his point, the post-1933 terminal). Still to come: the Crandic Cedar Rapids and Iowa City terminals (his points or traces).
 - [ ] UP stations for Brendan to check (V291; Salt Lake City, Butte and Wells answered in V297): St. Joseph, Mo.
   (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Kansas City Union Station approach (dashed estimate).
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.

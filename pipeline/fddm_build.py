@@ -1,7 +1,7 @@
 """Fort Dodge, Des Moines & Southern, Fort Dodge - Boone - Des Moines (Brendan, 28 Nov 2026): Official Guide, May 1948 (table of March 1947), timetables_fddm/fddm_t001.csv; an electric interurban
 (owner 'fddm', drawn as interurban track), dark green with a cream band (Claude's pick; Brendan: interurban colours are unimportant). Track: Mississippi Rails'
 Fort_Dodge_Des_Moines__Southern_RR.kmz (traces/fddm/fddm.geojson; the Midvale - Newton and Goddard - Colfax pieces, abandoned 1912, left out). Fort Dodge at the 1948 downtown terminal
-(Brendan's point from CERA Bulletin 114); Des Moines at the end of Brendan's piece (approximate for East 7th and Court Ave.); Shady Oak and Roberts at Brendan's points; other
+(Brendan's point from CERA Bulletin 114); Des Moines at the post-1933 terminal (the Des Moines Western freight house, Brendan's point, 13 Dec 2026); Shady Oak and Roberts at Brendan's points; other
 stations by printed mileage. Central time, shown on the Pacific clock."""
 import csv, json, os
 from pyproj import Transformer
@@ -20,7 +20,8 @@ _g = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
 ENDS = {'des moines': _g['Des Moines terminal approach'][-1]}   # Brendan's piece into Des Moines (28 Nov 2026)
 HAND = {'fort dodge': (-94.179642, 42.505222),   # the 1948 downtown terminal (Brendan, 30 Nov 2026, from CERA Bulletin 114, "Iowa Trolleys", 1975), over the KMZ's "Fort Dodge
         #   Existing" and "abandoned" pieces; the KMZ's own end (south-east of town) is 2.6 km off
-        'shady oak': (-94.157822, 42.461989), 'roberts': (-94.174139, 42.426908)}   # Brendan's points (30 Nov 2026)
+        'shady oak': (-94.157822, 42.461989), 'roberts': (-94.174139, 42.426908),   # Brendan's points (30 Nov 2026)
+        'des moines': (-93.607833, 41.587639)}   # the Des Moines terminal after 1933, the Des Moines Western Railway freight house (Brendan, 13 Dec 2026: 41 35 15.5 N, 93 36 28.2 W)
 def place(name):
     k = name.split(',')[0].lower()
     if k in HAND: return (HAND[k][0], HAND[k][1], 'hand', 300)

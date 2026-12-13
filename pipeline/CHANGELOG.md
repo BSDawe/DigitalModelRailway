@@ -4455,3 +4455,7 @@ SP system fixes from Brendan's review:
 ## Version 399 (13 Dec 2026)
 - Liberty Bell Route: Easton - Bethlehem - Allentown (8th St.) on Brendan's reconstruction of the missing LVT track (traces/lvt/easton_allentown_brendan.geojson; KML in the private repo):
   16.7 mi, drawn solid (was a dashed straight estimate, 15.3 mi). Easton at the end of his trace (Brendan); Bethlehem (Broad & New, Claude's approximate point) 59 m off it, placed on it.
+
+## Version 400 (13 Dec 2026)
+- Fort Dodge, Des Moines & Southern: the Des Moines terminal at the post-1933 station, the Des Moines Western Railway freight house (Brendan: 41 35 15.5 N, 93 36 28.2 W; fddm_build HAND).
+  The line now ends there (it had run on 1.3 km to the end of the approach piece, Claude's stand-in for East 7th and Court Ave.).
