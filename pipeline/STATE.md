@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 12 December 2026 (Version 398). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 13 December 2026 (Version 399). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -391,6 +391,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 - 397: LVT No. 3 northbound split: Mon. - Sat. as printed, Sunday 15 min earlier at Summit Lawn and Allentown (the x note).
 - 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).

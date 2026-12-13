@@ -4451,3 +4451,7 @@ SP system fixes from Brendan's review:
   day marks: d Sat. / Sun. (Nos. 7, 9, 38 south; 11, 38, 40 north), x except Saturday (54 south), s Sunday (56 south; 59, 61 north); No. 39 south leaves Norristown 6.12 p.m. Mon. - Fri.
   (printed in a note; the rest of that leg estimated). On the other days those cars end at Norristown. The P&W stretch is drawn in a P&W colour (navy, Claude's pick); Villa Nova and
   Bryn Mawr at their town points (approximate); northbound No. 6's p mark not found in the key.
+
+## Version 399 (13 Dec 2026)
+- Liberty Bell Route: Easton - Bethlehem - Allentown (8th St.) on Brendan's reconstruction of the missing LVT track (traces/lvt/easton_allentown_brendan.geojson; KML in the private repo):
+  16.7 mi, drawn solid (was a dashed straight estimate, 15.3 mi). Easton at the end of his trace (Brendan); Bethlehem (Broad & New, Claude's approximate point) 59 m off it, placed on it.
