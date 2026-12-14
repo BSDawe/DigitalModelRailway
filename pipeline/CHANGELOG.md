@@ -4506,3 +4506,17 @@ SP system fixes from Brendan's review:
   departures are printed: the other times estimated (Montreal - East End 15 min as the interurban, Montreal South 25, East End - Mackayville 10). The 1951 folder runs Mackayville
   every 20 min all day; the 1948 Guide's 20 / 40 min may mean fewer in 1948 (not modelled). Track: Brendan's M&SC KMZ (routes over its lines; the Montreal South and Mackayville
   loops joined at 51 / 55 m); Montreal - East End - Elizabeth Street shared with the interurban (drawn once); Montreal and East End stations shared with it.
+
+## Version 408 (14 Dec 2026)
+- New: the Detroit & Mackinac Railway (Brendan's image and KMZ), an independent railway in its own colour (burnt orange #C0472B, Claude's pick), in shortlines_build (lines dm, dm_rc):
+  - Main Line Bay City - Alpena - Posen - Cheboygan (table dated February 1, 1948): Nos. 1 / 12 Bay City - Alpena daily; mixed Nos. M41 / M42 Alpena - Cheboygan daily except Sunday
+    (No. 42 has no printed sign: entered like No. 41); M42 waits at Posen 12.15 - 3.05 p.m. as printed.
+  - Rogers City Branch: mixed Nos. M51 / M52 Posen - Rogers City, daily except Sunday (worked during No. 42's wait at Posen).
+  - Track: Mississippi Rails D&M KMZ (the 1948 main line, including the Bay City - Michie piece marked abandoned: abandoned after 1948, Brendan), plus Brendan's NYC connecting track into
+    the Bay City NYC station (drawn in NYC colour). 196.2 mi traced against 196.5 printed; the branch 13.5 against 14.8 (the trace ends short of Rogers City).
+  - Stations: Bay City, the NYC station (the D&M used it); Cheboygan, a joint NYC - D&M station at the end of the D&M trace (Brendan), the NYC's Cheboygan moved there too; Pinconning, the
+    D&M's own station at Brendan's point. National City, Black River, La Rocque, Onaway, Rogers City at piece ends, Posen 1.2 printed miles before Rogers City Junc.; the rest by printed mileage.
+    Not entered (no times): Foss, North Bay City, Alpena Junc., Rogers City Junc., Calcite; No. 52 at Orchard (flag, no time).
+  - Replaces the D&M Nos. 1 / 12 drawn from NYC Table 36 (dmt036, dashed in NYC grey); Table 36 is no longer built.
+- NYC Pinconning at Brendan's point (the NYC station; separate from the D&M's).
+- Colour guide: the Liberty Bell Route and the P&W swatches named in tools/legend.py (a rerun would have dropped them).

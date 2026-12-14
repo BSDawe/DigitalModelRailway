@@ -66,6 +66,12 @@ Last updated 13 December 2026 (Version 398).
 
 
 
+- [ ] Detroit & Mackinac (built V408): No. 42's days (no sign printed; entered daily except Sunday like No. 41); Rogers City station point (the Mississippi Rails trace ends 13.5 mi from
+  Posen against 14.8 printed: a trace to the depot wanted); Alpena and the other intermediate stations by printed mileage (points welcome); colour #C0472B is Claude's pick.
+- [ ] NYC Bay City (seen 14 Dec 2026 building the D&M): one station (NYC_BAY_CITY_MICH) drawn at two places: Tables 28 and the D&M at the Munger piece end (-83.8877, 43.6048, where
+  Brendan's D&M connection ends), Table 42 (Detroit - Mackinaw City) about 3 km south-west on the Owosso - Gaylord line (-83.908, 43.580). Where was the 1948 station, and how did
+  the Mackinaw City trains reach it?
+
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
   different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:

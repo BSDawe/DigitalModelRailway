@@ -20,7 +20,6 @@ ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800          # Eastern standard time printed: three hours earlier on the Pacific clock
 ab_lines.TZ_SHIFT['C'] = -7200
 ab_lines.RAILS['nycus'] = dict(kind='t', label='New York Central', own='nyc', agency='NYC', color='3D3D3D', pfx='NYC')
-ab_lines.RAILS['dm'] = dict(kind='t', label='Detroit & Mackinac', own='nyc', agency='DM', color='3D3D3D', pfx='DM')    # drawn in NYC grey for now: its own colour for Brendan to pick
 SUF = {'NY': 'N_Y', 'MI': 'MICH', 'IL': 'ILL', 'IN': 'IND', 'OH': 'OHIO', 'PA': 'PA', 'MA': 'MASS', 'MO': 'MO', 'WV': 'W_VA', 'KY': 'KY', 'NJ': 'N_J', 'VT': 'VT', 'CT': 'CONN', 'ON': 'ONT'}
 PROV = {}                                # name -> state, for the line being built (nyc_build.py)
 def canon(n):
@@ -48,7 +47,9 @@ def _terms():
         out[f['properties']['name']] = tuple(f['geometry']['coordinates'])
     return out
 _TP = _terms()
-HAND = {('cleveland (union terminal)', 'OH'): (*_TP['Cleveland Union Terminal'], 'Cleveland Union Terminal (Brendan, 11 Dec 2026): an NYC station', 600),
+HAND = {('pinconning', 'MI'): (-83.962178, 43.855664, 'Pinconning, the NYC station (Brendan, 14 Dec 2026; the D&M had its own)', 600),
+        ('cheboygan', 'MI'): (-84.48542021046163, 45.63996613808672, 'Cheboygan, the joint NYC - Detroit & Mackinac station at the end of the D&M trace (Brendan, 14 Dec 2026)', 600),
+        ('cleveland (union terminal)', 'OH'): (*_TP['Cleveland Union Terminal'], 'Cleveland Union Terminal (Brendan, 11 Dec 2026): an NYC station', 600),
         ('cincinnati (union terminal)', 'OH'): (*_TP['Cincinnati Union Terminal'], 'Cincinnati Union Terminal, joint (Brendan, 11 Dec 2026)', 600),
         ('columbus (union station)', 'OH'): (*_TP['Columbus Union Station'], 'Columbus Union Station, joint NYC and PRR (Brendan, 11 Dec 2026)', 600),
         ('indianapolis (union station)', 'IN'): (*_TP['Indianapolis Union Station'], 'Indianapolis Union Station, NYC and PRR jointly (Brendan, 11 Dec 2026)', 600),
@@ -161,7 +162,6 @@ def dm_place(name):
     if p: return p
     t = _us().get(key(name))
     return (t[0], t[1], 'town', 5000) if t else None      # no D&M track on file: the town's point (a straight estimate to it)
-ab_lines.EXT_PLACE['dm'] = dm_place
 _G0 = ab_lines.EXT_GID.get
 class _G(dict):
     def get(self, k, d=None):

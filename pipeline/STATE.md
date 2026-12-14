@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 14 December 2026 (Version 407). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 14 December 2026 (Version 408). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -110,7 +110,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
-| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
+| `shortlines_build` | vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central), dm, dm_rc (Detroit & Mackinac) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
 | `cuba_build` | urhn, urhw, urhs, urhm, urhj, urhk, urhe, urhp, urhb, urha, urhsc, urhcr, urhcs (United Railways of Havana), gw, gwb (Guantanamo & Western), hcr, hcrj, hcrb, hcrs, hcrc (Hershey Cuban Railway), gtr (Guantanamo Railroad) | – | cuba_build.py, timetables_cuba/ (also transcribed, unbuilt tables), traces/cuba/ (OSM, private) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
@@ -392,6 +392,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 - 407: M&SC Suburban Division (Montreal - St. Lambert - Montreal South; Greenfield Park - Mackayville; the Mackayville shuttle) from the 1948 Guide line and the April 1951 folder (msc_suburban_build).
 - 406: Cartierville trains unnumbered ("Train"); spur credited to Paul Delamere's file.
 - 405: CN Cartierville short trains (Alexander Rapp's 1950 list as a 1948 stand-in; all stops, motor trains, Mon. - Sat.) on the Delamere spur, electrified (cartierville_build).

@@ -1,0 +1,38 @@
+# Detroit & Mackinac Railway, Main Line: Bay City and Cheboygan; table dated February 1, 1948 (Official Guide page; Brendan's image, 14 Dec 2026; private repo scans/og1948_dm/).
+# Signs: * daily; dagger daily except Sunday; f flag stop to receive or discharge passengers. "Will not run holidays": ignored (Brendan's rule). Eastern Standard time as printed.
+# Nos. 1 / 12 Bay City - Alpena; mixed Nos. 41 / 42 Alpena - Posen - Cheboygan. Posen: No. 42 waits 12.15 - 3.05 p.m. as printed (the Rogers City branch mixed Nos. 51 / 52 run
+# Posen - Rogers City 12.30 - 2.50 p.m. meanwhile: dm_t002.csv). No. 42's column shows no sign at Cheboygan: entered daily except Sunday like No. 41 (Claude; to check).
+# Not entered: Foss (1.9), North Bay City (3.0), Alpena Junc. (124.8), Rogers City Junc. (144.7): no times (dashes) for any train. The NYC rows (207 Detroit 11.00 p.m. / 202 Detroit
+# 6.50 a.m.) are the connecting NYC trains, already on the map. Bay City: the NYC station (the D&M used it; Brendan); Cheboygan: joint NYC - D&M station (Brendan, 14 Dec 2026).
+#train col=No1 num=1 dir=down days="daily" kind=passenger links="connects at Alpena with mixed No. 41 to Cheboygan" note="Detroit & Mackinac No. 1, Bay City 6.30 a.m. - Alpena 10.15 a.m., daily (table dated February 1, 1948; Eastern Standard time as printed)."
+#train col=No41 num=41 dir=down days="ex Sun" kind=mixed links="connects at Alpena from No. 1" note="Detroit & Mackinac No. 41, mixed, Alpena 10.30 a.m. - Posen - Cheboygan 2.45 p.m., daily except Sunday (table dated February 1, 1948; Eastern Standard time as printed)."
+#train col=No42 num=42 dir=up days="ex Sun" kind=mixed links="at Posen the branch mixed Nos. 51 / 52 run to Rogers City and back during its wait; connects at Alpena with No. 12" note="Detroit & Mackinac No. 42, mixed, Cheboygan 9.30 a.m. - Posen (waits 12.15 - 3.05 p.m.) - Alpena 4.00 p.m.; no day sign printed, entered daily except Sunday like No. 41 (table dated February 1, 1948; Eastern Standard time as printed)."
+#train col=No12 num=12 dir=up days="daily" kind=passenger links="connects at Alpena from mixed No. 42" note="Detroit & Mackinac No. 12, Alpena 5.30 p.m. - Bay City 9.15 p.m., daily (table dated February 1, 1948; Eastern Standard time as printed)."
+mile,station,principal,prov,tz,No1,No41,No42,No12
+0,"Bay City, Mich.",1,MI,E,lv 6.30a,,,ar 9.15p
+19.9,"Pinconning, Mich.",1,MI,E,7.10a,,,f8.20p
+29.4,"Pine River, Mich.",0,MI,E,,,,f8.07p
+34.2,"Omer, Mich.",1,MI,E,7.35a,,,8.00p
+39.3,"Twining, Mich.",0,MI,E,7.44a,,,7.50p
+41.5,"Turner, Mich.",0,MI,E,7.48a,,,7.46p
+48.6,"National City, Mich.",1,MI,E,8.03a,,,7.35p
+50.5,"McIvor, Mich.",0,MI,E,8.07a,,,
+60.2,"East Tawas-Tawas City, Mich.",1,MI,E,8.25a,,,7.15p
+74.2,"Oscoda, Mich.",1,MI,E,8.48a,,,6.50p
+86.3,"Greenbush, Mich.",0,MI,E,9.08a,,,6.30p
+91.8,"Harrisville, Mich.",1,MI,E,9.20a,,,6.19p
+102.7,"Black River, Mich.",0,MI,E,9.38a,,,f6.00p
+112.5,"Ossineke, Mich.",0,MI,E,9.53a,,,5.47p
+124.0,"Alpena, Mich.",1,MI,E,ar 10.15a,lv 10.30a,ar 4.00p,lv 5.30p
+133.2,"Cathro, Mich.",0,MI,E,,11.03a,3.32p,
+135.5,"Bolton, Mich.",0,MI,E,,11.10a,3.25p,
+140.4,"Polaski, Mich.",0,MI,E,,f11.21a,f3.14p,
+143.5,"Posen, Mich.",1,MI,E,,ar 11.30a / lv 11.45a,ar 12.15p / lv 3.05p,
+148.5,"Metz, Mich.",0,MI,E,,12.10p,11.46a,
+152.6,"La Rocque, Mich.",0,MI,E,,12.21p,11.30a,
+158.6,"Big Cut, Mich.",0,MI,E,,f12.37p,f11.17a,
+161.6,"Millersburg, Mich.",0,MI,E,,12.47p,11.10a,
+170.4,"Onaway, Mich.",1,MI,E,,1.25p,10.50a,
+174.3,"Tower, Mich.",0,MI,E,,1.35p,10.20a,
+188.4,"Aloha (Mullet Lake), Mich.",0,MI,E,,f2.15p,f9.50a,
+196.5,"Cheboygan, Mich.",1,MI,E,,ar 2.45p,lv 9.30a,

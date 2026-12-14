@@ -6,7 +6,9 @@ Added 5 Dec 2026 (Brendan's images and KMZs, the first U.S. railways of the Offi
 shares the SP station; Mountain time), Manistee & Northeastern (Manistee - Kaleva - Traverse City and the Northport and Cedar City branches, Mich.; Eastern time), Manchester &
 Oneida (Manchester - Oneida, Ia.; Oneida shares the Milwaukee Road station; Central time), Stewartstown (New Freedom - Stewartstown, Pa., the mixed train only; Eastern time).
 Times are entered as printed (tz column) and moved to the Pacific clock. Track pieces with an 'own' property (tools/shortlines_import.py EXTRA) are another railway's track.
-Colours are Claude's picks."""
+Colours are Claude's picks.
+Added 14 Dec 2026 (Brendan's image and KMZ): the Detroit & Mackinac (Bay City - Alpena - Cheboygan, the Rogers City branch; independent, using the NYC stations at Bay City and Cheboygan;
+Eastern time); it replaces the D&M Nos. 1 / 12 drawn from NYC Table 36 by nyc_build."""
 import csv, json, os, re
 from pyproj import Transformer
 import ab_lines
@@ -29,8 +31,9 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'sjlc': ('SJ', 'St. Johnsbury and Lake Champlain', 'SJLC', 'B8901C', 'St. Johnsbury and Lake Champlain Railroad', 'https://en.wikipedia.org/wiki/St._Johnsbury_and_Lake_Champlain_Railroad', 'VT'),   # a Boston & Maine subsidiary in 1948 (Brendan): drawn as B&M
      'bml': ('BF', 'Belfast & Moosehead Lake', 'BML', 'A0522D', 'Belfast & Moosehead Lake Railroad Company', 'https://en.wikipedia.org/wiki/Belfast_and_Moosehead_Lake_Railroad', 'ME'),   # sienna: Claude's pick
      'aa': ('AT', 'Arcade & Attica', 'AA', '2F8F83', 'Arcade & Attica Railroad Corporation', 'https://en.wikipedia.org/wiki/Arcade_and_Attica_Railroad', 'NY'),   # teal: Claude's pick
+     'dm': ('DK', 'Detroit & Mackinac', 'DM', 'C0472B', 'Detroit & Mackinac Railway', 'https://en.wikipedia.org/wiki/Detroit_and_Mackinac_Railway', 'MI'),   # burnt orange: Claude's pick
      'mec': ('A', 'Maine Central', 'MEC', 'B8901C', 'Maine Central Railroad', 'https://en.wikipedia.org/wiki/Maine_Central_Railroad', 'ME')}   # the Gull's kind and colour (on_build)
-TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+TZ = {'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'dm': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -55,6 +58,8 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Yarmouth Junction, Me.': ('CN_YARMOUTH_JUNCTION', (-70.194349, 43.814418)),   # an official shared station, MEC and Grand Trunk (Brendan, 7 Dec 2026)
           'Burnham Junction, Me.': ('MEC_BURNHAM_JUNCTION_ME', (-69.42909, 44.69319)),   # joint MEC / B&ML station at the B&ML trace start (Brendan, 7 Dec 2026)
           'St. Johnsbury, Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072)),   # Union Station: CPR, MEC and StJ&LC, StJ&LC-owned (Brendan, 7 Dec 2026)
+          # Detroit & Mackinac (Brendan, 14 Dec 2026): Bay City, the NYC station (the D&M used it; reached over Brendan's NYC connecting track); Cheboygan, a joint NYC - D&M station at the end of the D&M trace
+          'Bay City, Mich.': ('NYC_BAY_CITY_MICH', (-83.88774, 43.604802)), 'Cheboygan, Mich.': ('NYC_CHEBOYGAN_MICH', (-84.48542021046163, 45.63996613808672)),
           'St. Johnsbury (Union Station), Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
 FE = {}
 for k, (kind, label, agency, col, *_ ) in R.items():
@@ -81,6 +86,10 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                 'Solon, Mich.': (-85.7622469108093, 44.80836507455414),             # the main line at the Provemont branch
                 'Cedar City, Mich.': (-85.79294409809815, 44.84819920931114)},      # the Provemont branch nearest Cedar (Claude, approximate)
         'mo': {'Manchester, Iowa': _c('mo', 0, 0)},
+        'dm': {'Pinconning, Mich.': (-83.952631, 43.853192),   # the D&M's own station (Brendan, 14 Dec 2026; the NYC's is separate)
+               'National City, Mich.': _c('dm', 2, -1), 'Black River, Mich.': _c('dm', 6, -1), 'La Rocque, Mich.': _c('dm', 8, -1), 'Onaway, Mich.': _c('dm', 9, -1),
+               'Rogers City, Mich.': _c('dm', 11, -1),
+               'Posen, Mich.': (-83.703699, 45.264548)},   # 1.2 printed miles before Rogers City Junc. (the branch's start) on the main line (Claude)   # Mississippi Rails piece ends (Claude: the stations there, approximate); the rest by printed mileage
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
         'bml': {'Belfast, Me.': _c('bml', 0, -1)},
         'aa': {'Attica, N.Y.': _c('aa', 1, -1), 'Curriers, N.Y.': _c('aa', 0, -1), 'Arcade, N.Y.': _c('aa', 0, 0)},   # Mississippi Rails piece ends
@@ -120,6 +129,7 @@ TZNOTE = {'tcgb': ' Mountain time as printed (shown an hour earlier, on the Paci
           'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'sjlc': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bar': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
+          'dm': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'mne': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).', 'ssr': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).'}
 def spec(k, short, long, dirs, rail=None, csv_='t001'):
     rail = rail or k
@@ -136,6 +146,8 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          spec('mne', 'M&NE', 'Manistee – Kaleva – Traverse City', ['to Traverse City', 'to Manistee']),
          spec('mne_np', 'M&NE', 'Traverse City – Northport', ['to Northport', 'to Traverse City'], rail='mne', csv_='t002'),
          spec('mne_cc', 'M&NE', 'Traverse City – Cedar City', ['to Cedar City', 'to Traverse City'], rail='mne', csv_='t003'),
+         dict(spec('dm', 'D&M', 'Bay City – Alpena – Posen – Cheboygan', ['to Alpena and Cheboygan', 'to Alpena and Bay City']), src='Detroit & Mackinac Railway, Main Line (Official Guide page, table dated February 1, 1948)'),
+         dict(spec('dm_rc', 'D&M', 'Posen – Rogers City (Rogers City Branch)', ['to Rogers City', 'to Posen'], rail='dm', csv_='t002'), src='Detroit & Mackinac Railway, Rogers City Branch (Official Guide page, table dated February 1, 1948)'),
          spec('mo', 'M&O', 'Manchester – Oneida', ['to Oneida', 'to Manchester']),
          spec('ssr', 'Stewartstown RR', 'New Freedom – Stewartstown', ['to Stewartstown', 'to New Freedom']),
          spec('bar', 'B&A', 'Bangor – Houlton – Caribou – Van Buren', ['to Van Buren', 'to Bangor']),

@@ -1,0 +1,9 @@
+# Detroit & Mackinac Railway, Rogers City Branch; table dated February 1, 1948 (Official Guide page; Brendan's image, 14 Dec 2026; private repo scans/og1948_dm/).
+# Signs: dagger daily except Sunday; f flag stop. Eastern Standard time as printed. Miles from Posen (the branch leaves the main line at Rogers City Junc., 1.2 mi north).
+# Not entered: Calcite (12.0; dashes both ways); No. 52 at Orchard (printed "f" with no time). Rogers City: the end of the Mississippi Rails trace (13.6 mi traced from Posen, 14.8 printed).
+#train col=No51 num=51 dir=down days="ex Sun" kind=mixed links="during No. 42's wait at Posen" note="Detroit & Mackinac No. 51, mixed, Posen 12.30 p.m. - Rogers City 1.15 p.m., daily except Sunday (table dated February 1, 1948; Eastern Standard time as printed)."
+#train col=No52 num=52 dir=up days="ex Sun" kind=mixed links="back to Posen for No. 42" note="Detroit & Mackinac No. 52, mixed, Rogers City 2.00 p.m. - Posen 2.50 p.m. (Orchard: flag stop, no time printed), daily except Sunday (table dated February 1, 1948; Eastern Standard time as printed)."
+mile,station,principal,prov,tz,No51,No52
+0,"Posen, Mich.",1,MI,E,lv 12.30p,ar 2.50p
+3.0,"Orchard, Mich.",0,MI,E,f12.40p,
+14.8,"Rogers City, Mich.",1,MI,E,ar 1.15p,lv 2.00p

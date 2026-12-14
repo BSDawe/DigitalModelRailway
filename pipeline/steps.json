@@ -923,7 +923,10 @@
         "traces/shortlines/tcgb.geojson",
         "traces/shortlines/mne.geojson",
         "traces/shortlines/mo.geojson",
-        "traces/shortlines/ssr.geojson"
+        "traces/shortlines/ssr.geojson",
+        "timetables_shortlines/dm_t001.csv",
+        "timetables_shortlines/dm_t002.csv",
+        "traces/shortlines/dm.geojson"
       ]
     },
     {

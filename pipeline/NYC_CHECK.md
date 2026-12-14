@@ -125,7 +125,7 @@ A running list (started 11 Dec 2026). Each item is kept as printed in the transc
 - Brendan's answers (11 Dec 2026, evening):
   - No. 443 (Friday July 2) and No. 442 (Monday July 5): as entered. Holiday-only stops stay no-stop cells: Monday July 5 is not a holiday except where a table names it.
   - Table 80 / 79 New York rows (Cortlandt St., West 42d St.): connecting passenger ferries to Weehawken, NOT train ferries: drawn as boats, the trains start / end at Weehawken.
-  - Table 36: the D&M Nos. 1 / 12 Bay City - Alpena are built as the D&M (connections with the NYC at Bay City).
+  - Table 36: not built since V408 (the D&M is built from its own table in shortlines_build).
   - Table 58: No. 49 runs on to Buffalo (drawn by the Niagara branch Niagara Falls - North Tonawanda).
   - Table 65 No. 11: identical to No. 11 in on_nyc_t018.csv (Utica 12.15 - Remsen 12.51, Sunday): not built again.
   - Table 70 No. 801: it fits No. 80 exactly (Table 69: No. 80 Philadelphia 9.18 - Watertown 9.50 p.m.; 801 Watertown 10.10 - Carthage 10.45; Table 65: No. 80 leaves Carthage 10.50): read as No. 80's leg via Watertown under its own number. Table 65's No. 80 is split at Carthage / Philadelphia so it is not drawn straight across.

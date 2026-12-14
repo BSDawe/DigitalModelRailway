@@ -5,7 +5,7 @@ junction stations on the map; a file whose end stations are not placed yet is tr
 Not built here (already on the map, on_build.py): the Michigan Central Chicago - Detroit - Ontario - Buffalo trains and the through trains to New York (Tables 6 / 11;
 in Tables 7 / 9 the trains 8, 17, 35, 39, 40, 44, 47, 48, 50, 51 are those: left out), Table 53 (Buffalo - Niagara Falls), the Adirondack Division and its Lake Placid
 connections (on_nyc_t018 / t019; Table 60 waits for Brendan: its shuttles and the connections drawn in V211 differ), Table 65's No. 11 (the same as on_nyc_t018's).
-Table 36: only the Detroit & Mackinac Nos. 1 / 12 Bay City - Alpena (Brendan: built as the D&M; the NYC 337 / 338 are Table 42's).
+Table 36: not built (it held only the Detroit & Mackinac Nos. 1 / 12, now built from the D&M's own table in shortlines_build; the NYC 337 / 338 are Table 42's; 14 Dec 2026).
 Table 45 is built Ashtabula - Youngstown only (Brendan: Pittsburgh is a connection, the P&LE's trains; Buffalo - Ashtabula is Tables 5 / 10).
 Tables 79 / 80: the trains from Weehawken; the Cortlandt St. and West 42d St. rows are the connecting ferries (nyc_ferry_build.py, boats; Brendan 11 Dec 2026).
 Times as printed (Eastern standard or Central time, by the table's tz column), shown on the Pacific clock."""
@@ -17,7 +17,7 @@ TZ = ' Shown in Pacific time: three hours earlier than the Eastern standard time
 SRC = 'Official Guide, April 25, 1948'
 THROUGH = {'8', '17', '35', '39', '40', '44', '47', '48', '50', '51'}       # on the map already (on_mc_t006.csv, through Ontario)
 DUPS = {'on_nycfull_t009': {'61', '143', '145'}, 'on_nycfull_t007': {'144', '62'}}   # the Montreal trains' New York - Troy runs, already drawn by the D&H (9, 34, 35, 10) and the Rutland (51) (Brendan, 12 Dec 2026)
-SKIPF = {'on_nycfull_t006', 'on_nycfull_t011', 'on_nycfull_t007x', 'on_nycfull_t009x', 'on_nycfull_t060'}
+SKIPF = {'on_nycfull_t036', 'on_nycfull_t006', 'on_nycfull_t011', 'on_nycfull_t007x', 'on_nycfull_t009x', 'on_nycfull_t060'}
 FIRST = ['on_nycfull_t005', 'on_nycfull_t010', 'on_nycfull_t007', 'on_nycfull_t009', 'on_nycfull_t012', 'on_nycfull_t008', 'on_nycfull_t013', 'on_nycfull_t013r',
          'on_nycfull_t015', 'on_nycfull_t015r', 'on_nycfull_t018', 'on_nycfull_t018r', 'on_nycfull_t016', 'on_nycfull_t021', 'on_nycfull_t021r', 'on_nycfull_t014', 'on_nycfull_t014r',
          'on_nycfull_t019', 'on_nycfull_t035', 'on_nycfull_mc042', 'on_nycfull_t080', 'on_nycfull_t080r', 'on_nycfull_t085', 'on_nycfull_t085r', 'on_nycfull_t087', 'on_nycfull_t087r']
@@ -155,9 +155,9 @@ if __name__ == '__main__':
     else:
         import json, csv
         vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
-        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith(('nycus', 'dm0'))]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
+        vd['lines'] = [L for L in vd['lines'] if not L['key'].startswith(('nycus', 'dm0', 'dmt'))]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
         ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
-        for ag, nm, url in (('NYC', 'New York Central Railroad', 'https://en.wikipedia.org/wiki/New_York_Central_Railroad'), ('DM', 'Detroit & Mackinac Railway', 'https://en.wikipedia.org/wiki/Detroit_and_Mackinac_Railway')):
+        for ag, nm, url in (('NYC', 'New York Central Railroad', 'https://en.wikipedia.org/wiki/New_York_Central_Railroad'),):
             if not any(r[0] == ag for r in rows):
                 with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow([ag, nm, url, 'America/Vancouver', 'en', ''])
         todo = list(SPECS)
