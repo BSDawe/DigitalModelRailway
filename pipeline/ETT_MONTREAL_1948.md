@@ -1,6 +1,7 @@
 # CN Montreal District employee timetable No. 16 (20 June 1948) compared with the model
 
 Source: CN Central Region, Montreal District Time Table No. 16, effective 12.01 a.m. Sunday 20 June 1948 (Brendan, 12 Nov 2026; scan, 39 pages).
+Online: https://www.traingeek.ca/wp/rail-documentation/cn-docs/timetables/19480620-employee-timetable-16/ (TrainGeek page; Brendan, 13 Dec 2026); the PDF: https://www.traingeek.ca/files/19480620-ett-montreal-16.pdf.
 Compared with the model's CN files, which come from the Official Guide of 25 April 1948. Passenger and mixed trains only (freight left out).
 Lines in the United States (Lewiston, Norway and Berlin subdivisions; Island Pond - Norton; Massena - Helena) were not compared.
 
