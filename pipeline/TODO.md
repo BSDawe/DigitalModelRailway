@@ -231,6 +231,13 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
   minutes between Monklands and Val Royal (7 - 9 min against 4 for the other locals), where the spur leaves; a detour would mean reversing in the spur (a wye or loop at
   Cartierville?). Look for confirmation in the same sources.
 - Rule (Brendan, 15 Nov 2026): ships go by SCHEDULED times where there is one. Only the Newfoundland Railway boats are the exception: no schedule, so drawn from the ACTUAL reported positions in the Daily News (nfld/steamship_movements.md), interpolated between reports; mark them as shown from reports, not a timetable.
+- [ ] Montreal Tramways suburban / radial routes with long private right of way (Brendan, 13 Dec 2026; from a Gemini summary, so every claim below is UNVERIFIED until a
+  real source confirms it): four of five said still running in 1948 (Bout-de-l'Ile already buses): Cartierville (Route 17; Snowdon Loop - Cartierville - Belmont Park,
+  cut back to Garland Terminus May 1949), Lachine (Route 91; private right of way to Broadway and 44th Avenue; western end cut 1954, line closed June 1957), Sault-au-Recollet
+  and Montreal-Nord (Route 24; parts to August 1959), Mountain line (Route 11, summer only, over Mount Royal, with Route 93 Remembrance). Links Gemini gave (not checked):
+  newdavesrailpix.com (91 Lachine west end), communitystories.ca (the 24 Millen - Sault line), a Reddit thread on the 1948 system, Pinterest and Facebook posts.
+  Needed: track (Paul Delamere's Canadian Electric Railway Mapping Project may cover Montreal Tramways), a 1948 source for each route's service (timetable or headways),
+  and a ruling on scope (streetcars are out of scope so far; these would come in as interurbans, like the Montreal & Southern Counties).
 - [ ] Rail: North Yonge Railways (TTC, Toronto - Richmond Hill; Brendan) (Wabash and Pere Marquette: no passenger service in Canada in 1948; Brendan). Streetcars out of scope so far.
 - [ ] Investigate (Brendan, 16 Nov 2026), Quebec marine services in 1948:
   - Tadoussac - Baie-Sainte-Catherine ferry across the Saguenay mouth: N.M. Jacques-Cartier (1938 - 1958; 12 vehicles, 88 passengers). Need a 1948
