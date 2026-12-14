@@ -4488,5 +4488,9 @@ SP system fixes from Brendan's review:
 - New: CN Cartierville short trains, Montreal (cartierville_build.py, line cncart): ten each way, Central Station - Mount Royal - Vertu - Monklands - Val Royal - Cartierville, all stops
   (Brendan), motor trains (the line is electrified: electrified.py), Monday - Saturday (the list gives no days; Claude's reading). Source: Alexander Rapp's list of a 1950 CN Montreal
   suburban timetable (credited), a stand-in for 1948; listed time kept (Central dep. outbound, Mount Royal inbound), the rest estimated at the 1948 all-stop locals' running times, plus 3 min to Cartierville.
-  Track: the CN Table 77 line to just west of Val Royal (reused), then Brendan's trace of the Cartierville station spur (1.3 km); Cartierville station at its end.
+  Track: the CN Table 77 line to just west of Val Royal (reused), then the Cartierville station spur from Paul Delamere's map file (1.3 km; sent by Brendan); Cartierville station at its end.
 - Left as they are (Brendan): the St. Eustache trains the 1950 list marks "via Cartierville" (unconfirmed; see TODO).
+
+## Version 406 (13 Dec 2026)
+- Cartierville short trains: unnumbered as the project's other unnumbered trains (num "Train": the panel shows "Train", the map label no number); V405 showed the internal ids (CNCART-O1 ...).
+- The Cartierville spur credited to Paul Delamere's map file (Brendan: not his trace), in the build, the station note, the source line and the credits.

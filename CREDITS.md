@@ -18,7 +18,7 @@ the page.
 
 - **National Railway Network (NRWN)**, Natural Resources Canada, under the Open Government Licence – Canada.
 - **North American Rail Network / NTAD**, U.S. Bureau of Transportation Statistics (White Pass in Alaska, Alaska Railroad).
-- **Canadian Electric Railway Mapping Project** and the **Ontario Railway Map Collection**, Paul Delamere (B.C. Electric routes, the Lakehead).
+- **Canadian Electric Railway Mapping Project** and the **Ontario Railway Map Collection**, Paul Delamere (B.C. Electric routes, the Lakehead, the CN Cartierville spur in Montreal).
 - Railway KMLs by **Tony Howe and David Price, Mississippi Rails** (Washington, Oregon and the Midwest: Great Northern, Northern
   Pacific, Soo Line, Chicago & North Western and others).
 - Canadian Northern and Grand Trunk Pacific track sets from the maps in the Wikipedia articles

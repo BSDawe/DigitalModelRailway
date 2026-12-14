@@ -6,8 +6,8 @@ show no Cartierville trains, as they start the line at Val Royal). Brendan's rul
 Days: the list gives none; it has the Saturday-only No. 399 and none of the Sunday-only trains, so read as Monday - Saturday (Claude).
 Times: outbound, the Central departure is the listed time; inbound, the Mount Royal time is the listed time. The other stops are estimated (shown est.) at the running times
 of the 1948 all-stop locals (No. 355 out: Central - Mount Royal 10, - Vertu 5, - Monklands 3, - Val Royal 4 min), plus 3 min Val Royal - Cartierville (Claude).
-Track: CN Central - Val Royal as drawn by the CN Table 77 line (oncn077; reused, not redrawn), then Brendan's trace of the Cartierville station spur
-(traces/cn_montreal/cartierville_spur_brendan.geojson), leaving the main line just west of Val Royal. Cartierville station at the spur's end."""
+Track: CN Central - Val Royal as drawn by the CN Table 77 line (oncn077; reused, not redrawn), then the Cartierville station spur from Paul Delamere's map file (sent by Brendan, 13 Dec 2026;
+traces/cn_montreal/cartierville_spur_brendan.geojson), leaving the main line just west of Val Royal. Cartierville station at the spur's end."""
 import csv, json, math, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 GT = os.path.join(HERE, 'gtfs')
@@ -32,7 +32,7 @@ byg = {s['gid']: s for s in BASE['stations']}
 stations = [dict(byg[g]) for g in ORDER]
 assert all(s['chain'] <= JCH for s in stations)
 CART = dict(name='Cartierville', chain=round(TOT, 1), lon=round(SPUR[-1][0], 6), lat=round(SPUR[-1][1], 6), mile=round(TOT / 1609.34, 2), principal=False,
-            gid='CN_CARTIERVILLE_QUE', note="Canadian National, Cartierville station (at the end of Brendan's spur trace); the short trains from Central Station")
+            gid='CN_CARTIERVILLE_QUE', note="Canadian National, Cartierville station (at the end of the spur in Paul Delamere's map file); the short trains from Central Station")
 stations.append(CART)
 OUT = [0, 10, 15, 18, 22, 25]           # minutes from Central: Central, Mount Royal, Vertu, Monklands, Val Royal, Cartierville
 INB = [0, 3, 7, 10, 13, 23]             # minutes from Cartierville: Cartierville, Val Royal, Monklands, Vertu, Mount Royal, Central
@@ -45,7 +45,7 @@ trips = []
 for n, x in enumerate(OUT_T, 1):
     h, mm = map(int, x.split(':')); t0 = (h * 60 + mm) * 60
     stops = [[i, t0 + o * 60 + SHIFT, t0 + o * 60 + SHIFT, 1 if i == 0 else 0] for i, o in enumerate(OUT)]
-    trips.append(dict(id=f'CNCART-O{n}', num='', name='', svc=SVC, dir=0, stops=stops, motor=1,
+    trips.append(dict(id=f'CNCART-O{n}', num='Train', name='', svc=SVC, dir=0, stops=stops, motor=1,
                       note=(f"Cartierville short train: Central Station {hm(t0)} (as listed) to Cartierville {hm(t0 + OUT[-1] * 60)} (estimated), all stops, Monday to Saturday. "
                             "From Alexander Rapp's list of a 1950 CN Montreal suburban timetable, used for 1948; times other than the listed one estimated. Motor train. "
                             "Shown in Pacific time: three hours earlier than the Eastern time.")))
@@ -53,12 +53,12 @@ for n, x in enumerate(IN_T, 1):
     h, mm = map(int, x.split(':')); tm = (h * 60 + mm) * 60; t0 = tm - INB[4] * 60
     seq = [5, 4, 3, 2, 1, 0]
     stops = [[seq[j], t0 + o * 60 + SHIFT, t0 + o * 60 + SHIFT, 1 if j == 4 else 0] for j, o in enumerate(INB)]
-    trips.append(dict(id=f'CNCART-I{n}', num='', name='', svc=SVC, dir=1, stops=stops, motor=1,
+    trips.append(dict(id=f'CNCART-I{n}', num='Train', name='', svc=SVC, dir=1, stops=stops, motor=1,
                       note=(f"Cartierville short train: Cartierville {hm(t0)} (estimated), Mount Royal {hm(tm)} (as listed), Central Station {hm(t0 + INB[-1] * 60)} (estimated), "
                             "all stops, Monday to Saturday. From Alexander Rapp's list of a 1950 CN Montreal suburban timetable, used for 1948. Motor train. "
                             "Shown in Pacific time: three hours earlier than the Eastern time.")))
 SRC = ("CN Cartierville short trains: Alexander Rapp's list of a 1950 CN Montreal suburban timetable (stand-in for 1948; days and intermediate times estimated); "
-       "Cartierville spur: Brendan's trace")
+       "Cartierville spur: Paul Delamere's map file")
 LINE = dict(key='cncart', kind=BASE['kind'], label='Canadian National', mainline=True, owner='cn', src=SRC, long='Montreal (Central Station) – Cartierville',
             route=route, stations=stations, dirLabels=['to Cartierville', 'to Montreal (Central Station)'],
             segments=[dict(owner='none', a=0.0, b=round(JCH, 1)), dict(owner='cn', a=round(JCH, 1), b=round(TOT, 1))], trips=trips)
