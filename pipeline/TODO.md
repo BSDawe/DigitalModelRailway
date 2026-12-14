@@ -67,6 +67,14 @@ Last updated 13 December 2026 (Version 398).
 
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
+  different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
+  - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;
+    the Grand Rapids part should start at Jackson (as No. 325) or run as No. 17's section without a second Detroit - Jackson drawing.
+  - Arrival from Toledo 7.30 a.m.: Table 14's No. 38-304 (nycust014) and Table 35's No. 304 (nycust035): one train.
+  - Arrival from Toledo 4.05 p.m.: Table 14's Nos. 434 and 446 (combined as No. 312 at Bellefontaine), Table 19's No. 312 (nycust019) and Table 35's No. 35 (nycust035): one train
+    drawn four times. Which number it carries into Detroit (312 or 35) to settle with the tables.
+  Likely more of the same elsewhere on the NYC (tables joined by number changes): check with the duplicate-train audit (Work for Claude).
 - [x] (V395: superseded, the NYC uses one St. Louis path and no other TRRA track) TRRA St. Louis (nyc_lines _graph): the "abandoned" folders are left out entirely, except the two Eads pieces (V394). Per Brendan's rule (12 Dec 2026, abandoned = before about 2017) feed them in at weight 1.1 like the NYC pieces. Small change, but it may move St. Louis routes: rebuild nyc_build and check the Eads route still holds. Ask first (Brendan is tidying St. Louis himself).
 - [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
 - [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
