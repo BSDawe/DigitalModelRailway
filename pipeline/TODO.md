@@ -223,12 +223,13 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
   international boundary; joining them to NYC trains into Buffalo waits for the NYC tables.
 - [ ] NYC Montreal - Malone: Brendan says the Delamere file has the NYC stations as far as Athelstan (Glen Elm); only Athelstan uses its Delamere point. The others are placed by
   the collection or by printed mileage; check them against the Delamere placemarks if he wants (some are unnamed there).
-- [ ] CN Cartierville branch (Montreal): TRACK RECEIVED 13 Dec 2026 (Brendan's trace of the Cartierville station spur, 1.1 km off the Deux-Montagnes line near Val Royal: traces/cn_montreal/cartierville_spur_brendan.geojson; not built yet). WAITING: Brendan will send the 1950 Central Station list, to use its Cartierville trains as a stand-in for 1948 (like the 1950 Arnold Transit times). Earlier: not in the Delamere Quebec file, so not in the model (Brendan, 16 Nov 2026). A 1950 Central Station departure
-  list (Brendan's notes) has ten Cartierville short trains each way and St. Eustache trains "via Cartierville"; the April 1948 Official Guide does not show
-  them, and the June 1948 Montreal District employee timetable proves nothing: it begins the tunnel lines at Val Royal and Gohier (Central - Mount
-  Royal - Val Royal was presumably in a Montreal Terminals timetable), so trains running only Central - Cartierville would not appear in it. Need: a trace of the branch (e.g. OSM abandoned railway) and a 1948
-  source for any service (employee timetable page for that subdivision, or a 1948 suburban folder). Also check No. 365 (17:00): the 1950 list
-  marks it "via Cartierville". The 1950 list otherwise matches the model's weekday trains at Central (inbound times are at Mount Royal, ~10 min earlier).
+- [ ] CN Cartierville (Montreal): the short trains BUILT V405 from Alexander Rapp's 1950 list (stand-in for 1948; days Mon. - Sat. and intermediate times estimated). The hunt
+  for timetables goes on (Brendan, 13 Dec 2026): a 1948 (or late-1940s) CN Montreal suburban folder or Montreal Terminals employee timetable (the June 1948 Montreal District
+  ETT starts the tunnel line at Val Royal). Rapp: the 1950 timetable was on Flickr (www.flickr.com/photos/10368...), since gone; wartime service reportedly 70+ trains each way.
+  UNCONFIRMED, not built (Brendan: weird, original not seen): the 1950 list marks St. Eustache trains "via Cartierville" (out 9.30, 17.00, 17.35, 19.25, 21.00, 23.00; in
+  5.25, 6.20, 11.10, 18.40, 19.15, 21.05, 22.35 at Mount Royal). The 1948 Official Guide times of the matching trains (357, 365, 367, 369, 371, 373) carry 3 - 5 spare
+  minutes between Monklands and Val Royal (7 - 9 min against 4 for the other locals), where the spur leaves; a detour would mean reversing in the spur (a wye or loop at
+  Cartierville?). Look for confirmation in the same sources.
 - Rule (Brendan, 15 Nov 2026): ships go by SCHEDULED times where there is one. Only the Newfoundland Railway boats are the exception: no schedule, so drawn from the ACTUAL reported positions in the Daily News (nfld/steamship_movements.md), interpolated between reports; mark them as shown from reports, not a timetable.
 - [ ] Rail: North Yonge Railways (TTC, Toronto - Richmond Hill; Brendan) (Wabash and Pere Marquette: no passenger service in Canada in 1948; Brendan). Streetcars out of scope so far.
 - [ ] Investigate (Brendan, 16 Nov 2026), Quebec marine services in 1948:

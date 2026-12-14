@@ -1368,6 +1368,16 @@
         "timetables_lvt/lvt_north_pw.txt",
         "traces/lvt/easton_allentown_brendan.geojson"
       ]
+    },
+    {
+      "name": "cartierville_build",
+      "script": "cartierville_build.py",
+      "needs": [
+        "on_build"
+      ],
+      "inputs": [
+        "traces/cn_montreal/cartierville_spur_brendan.geojson"
+      ]
     }
   ]
 }

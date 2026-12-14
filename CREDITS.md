@@ -29,6 +29,7 @@ the page.
   as explained by **Alexander Rapp**.
 - Kettle Valley line: [kettlevalleyrailway.ca](https://www.kettlevalleyrailway.ca/map.html).
 - Philadelphia & Western (Norristown – 69th Street): SEPTA's Norristown High Speed Line geometry.
+- CN Cartierville short trains (Montreal) and the Fort Dodge, Des Moines & Southern and Crandic terminal approaches: **Alexander Rapp** (his list of a 1950 CN Montreal suburban timetable; his reading of CERA Bulletin 114, "Iowa Trolleys", 1975).
 - Liberty Bell Route (Lehigh Valley Transit): **Mike Szilagyi**'s map "Liberty Bell High Speed Line" ([Google My Maps](https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc)).
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 

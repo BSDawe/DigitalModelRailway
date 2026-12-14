@@ -23,6 +23,7 @@ COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the 
 STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
     ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
     ('oncn064m', 'CN_MONTREAL_CENTRAL', 'CN_MONTREAL_NORD'),
+    ('cncart', 'CN_MONTREAL_CENTRAL', 'CN_CARTIERVILLE_QUE'),                 # the Cartierville spur (Brendan, 13 Dec 2026: electrified)
     ('oncn075a', 'CN_MONTREAL_CENTRAL', TURCOT),
     ('oncn001', 'CN_BRIDGE_STREET', 'CN_MONTREAL_CENTRAL'),
     ('onmc006', 'NYC_HARMON_N_Y', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y'),

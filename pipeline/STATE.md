@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 13 December 2026 (Version 404). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 13 December 2026 (Version 405). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -392,6 +392,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 405: CN Cartierville short trains (Alexander Rapp's 1950 list as a 1948 stand-in; all stops, motor trains, Mon. - Sat.) on Brendan's spur, electrified (cartierville_build).
 - 404: Cleveland: trains through without a stop bypass the Union Terminal on the lakefront (not electric); terminal tracks in joint livery; "Union Terminal, Cleveland" in full.
 - 403: Toledo south approach (Brendan's trace): the Big Four Fostoria - Toledo and Ohio Central Toledo - Dunbridge no longer straight estimates.
 - 402: Crandic terminals: Cedar Rapids at the end of Brendan's approach trace (via Alexander Rapp), Iowa City at his point.

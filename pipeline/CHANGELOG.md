@@ -4483,3 +4483,10 @@ SP system fixes from Brendan's review:
   applies to the terminal graph only). The lakefront lines are not electrified (Brendan). Brendan's note: the V387 problem was the missing terminal track, not the lakefront.
 - The Cleveland Union Terminals Co. tracks (Brendan's trace) drawn in joint (union) livery (Brendan); the NYC access from the east stays NYC.
 - Cleveland Union Terminal named in full (queued fix, Brendan): the tables' "Un. Term." / "Union Term." rows now "Cleveland (Union Terminal)"; shown as "Union Terminal, Cleveland".
+
+## Version 405 (13 Dec 2026)
+- New: CN Cartierville short trains, Montreal (cartierville_build.py, line cncart): ten each way, Central Station - Mount Royal - Vertu - Monklands - Val Royal - Cartierville, all stops
+  (Brendan), motor trains (the line is electrified: electrified.py), Monday - Saturday (the list gives no days; Claude's reading). Source: Alexander Rapp's list of a 1950 CN Montreal
+  suburban timetable (credited), a stand-in for 1948; listed time kept (Central dep. outbound, Mount Royal inbound), the rest estimated at the 1948 all-stop locals' running times, plus 3 min to Cartierville.
+  Track: the CN Table 77 line to just west of Val Royal (reused), then Brendan's trace of the Cartierville station spur (1.3 km); Cartierville station at its end.
+- Left as they are (Brendan): the St. Eustache trains the 1950 list marks "via Cartierville" (unconfirmed; see TODO).
