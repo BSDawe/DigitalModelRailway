@@ -163,11 +163,8 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Camp Borden (CN 122 / 126).
 
 ### Timetables and points
-- [ ] Source to follow up (Brendan, 23 Nov 2026): the Montreal & Southern Counties public timetables on Rolly Martin Country (D. J. Gagnon, Feb. 2022; the address says
-  "nyc-m", but Brendan: it is the M&SC file): https://rollymartincountry.blogspot.com/2022/02/nyc-m-public-timetables-1924-1951.html. For the Suburban Division (only a
-  frequency line in the Official Guide: 20 min Montreal - St. Lambert - Montreal South; 20 / 40 min Greenfield Park and Mackayville). The timetables are images: the scans are
-  needed in a session to read them (the web fetch gets the text only). It includes an April 1951 timetable: a possible stand-in for 1948 (as the August 1950 Guide
-  was for Arnold Transit), if the Suburban Division is in it.
+- [ ] M&SC Suburban Division (BUILT V407 from the 1948 Guide line and the April 1951 folder, Rolly Martin Country / D. J. Gagnon): open: the 1948 Guide's "twenty and forty
+  minute service to Greenfield Park and Mackayville" against the 1951 folder's 20 min to Mackayville all day (built as 1951); intermediate times estimated; a 1948 folder would firm it up.
 - [ ] Quebec Railway, Light & Power; the Stratford table (No. 10); the remaining steamship points and waterways; the rest of the Official Guide pages.
 - [ ] CN Peebles - Handsworth (sk_cn_t162, Saskatchewan): the intermediate stops (the table prints only the ends). (4 Nov)
 - [ ] Brendan's list of "janky" junction uses in the Ontario / Quebec routings (known: at Montreal West the Windsor trains for Park Avenue run a few hundred metres south onto the wrong leg). (23 Oct)

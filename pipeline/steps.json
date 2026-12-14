@@ -1378,6 +1378,16 @@
       "inputs": [
         "traces/cn_montreal/cartierville_spur_brendan.geojson"
       ]
+    },
+    {
+      "name": "msc_suburban_build",
+      "script": "msc_suburban_build.py",
+      "needs": [
+        "on_build"
+      ],
+      "inputs": [
+        "traces/quebec/msc.kmz"
+      ]
     }
   ]
 }

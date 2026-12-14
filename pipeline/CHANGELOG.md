@@ -4494,3 +4494,15 @@ SP system fixes from Brendan's review:
 ## Version 406 (13 Dec 2026)
 - Cartierville short trains: unnumbered as the project's other unnumbered trains (num "Train": the panel shows "Train", the map label no number); V405 showed the internal ids (CNCART-O1 ...).
 - The Cartierville spur credited to Paul Delamere's map file (Brendan: not his trace), in the build, the station note, the source line and the credits.
+
+## Version 407 (14 Dec 2026)
+- New: Montreal & Southern Counties Suburban Division (msc_suburban_build.py; Brendan): three lines, streetcars shown as "Car", all stops, kind M (M&SC interurban style):
+  - Montreal (McGill & Youville) - West End - East End - St. Lambert - Elm Street - Montreal South: every 20 min, 4.57 a.m. - 12.30 a.m. daily except Sunday, a Sunday list (236 trips).
+  - Montreal - East End - Ranelagh - Greenfield Park - Cote Noire Road - Mackayville: through cars in the rush hours; off-peak an East End - Mackayville shuttle meeting the Montreal
+    South car at East End (the folder's "will transfer at East End" hours); weekday, Saturday and Sunday lists (347 trips).
+  - Mackayville (Cote Noire Road) - Mackayville (Elizabeth Street): the weekday and Saturday shuttle as printed (64 trips).
+  Sources: the May 1948 Official Guide's line under the interurban table (20-minute service; "twenty and forty minute service to Greenfield Park and Mackayville"), with the
+  departures, hours and turns from the M&SC public timetable of April 1951 (Rolly Martin Country, D. J. Gagnon; credited) as a stand-in for 1948 (Brendan). Only end-point
+  departures are printed: the other times estimated (Montreal - East End 15 min as the interurban, Montreal South 25, East End - Mackayville 10). The 1951 folder runs Mackayville
+  every 20 min all day; the 1948 Guide's 20 / 40 min may mean fewer in 1948 (not modelled). Track: Brendan's M&SC KMZ (routes over its lines; the Montreal South and Mackayville
+  loops joined at 51 / 55 m); Montreal - East End - Elizabeth Street shared with the interurban (drawn once); Montreal and East End stations shared with it.
