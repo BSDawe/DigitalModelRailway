@@ -4520,3 +4520,15 @@ SP system fixes from Brendan's review:
   - Replaces the D&M Nos. 1 / 12 drawn from NYC Table 36 (dmt036, dashed in NYC grey); Table 36 is no longer built.
 - NYC Pinconning at Brendan's point (the NYC station; separate from the D&M's).
 - Colour guide: the Liberty Bell Route and the P&W swatches named in tools/legend.py (a rerun would have dropped them).
+
+## Version 409 (14 Dec 2026)
+- New: the National Railroad of Honduras (Ferrocarril Nacional de Honduras), Puerto Cortes - San Pedro - Potrerillos (fnh_build.py, line fnh, kind HN), from its Official Guide
+  notice dated April 1948 (Brendan's image). Colour #58C0DB, the railway's present livery (Brendan's swatch). A Honduras view (Central time).
+  - Trains (unnumbered, "Train"): daily Puerto Cortes 6.40 a.m. out, back Potrerillos 12.15 p.m. through San Pedro (1.35 / 1.50) to Puerto Cortes 4.20 p.m.; Mon., Wed., Fri. 5.30 a.m.
+    out, back 3.00 p.m. to San Pedro 7.00; Tue., Thu., Sat. 6.45 a.m. out, back 4.30 p.m. to San Pedro 7.45; San Pedro 4.30 a.m. - Puerto Cortes 9.00 a.m. daily except Sunday
+    (read as the a / b trains' run on next morning).
+  - Estimated (Claude): all intermediate times and the outbound arrivals (the daily train from its own return times; the a / b trains from the 4.30 a.m. run and their own return
+    times); "Pimienta Puente" read as one station.
+  - Track: Brendan's Overpass export of OpenStreetMap (Ferrocarril Nacional; private traces/honduras/), his Puerto Cortes station approach, Potrerillos station track and three gap
+    fills; routed into traces/honduras/fnh_route.geojson, 59.5 mi against 59 printed. Stations: Puerto Cortes and Potrerillos at Brendan's points, San Pedro at the OSM station,
+    Baracoa Empalme at the Tela-line junction, Choloma / Chamelecon / Villanueva at Claude's approximate town points, the rest spaced evenly (points wanted).

@@ -66,6 +66,9 @@ Last updated 13 December 2026 (Version 398).
 
 
 
+- [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,
+  Chamelecon, Buffalo, Villanueva, Pimienta Puente (Claude's approximate or evenly spaced); is "Pimienta Puente" one station?; the a / b trains' outbound times and the reading
+  that they lie over at San Pedro and run on at 4.30 a.m. are Claude's. The Tela Railroad and Standard Fruit lines (Tela, La Ceiba) are in the same export, not built.
 - [ ] Detroit & Mackinac (built V408): No. 42's days (no sign printed; entered daily except Sunday like No. 41); Rogers City station point (the Mississippi Rails trace ends 13.5 mi from
   Posen against 14.8 printed: a trace to the depot wanted); Alpena and the other intermediate stations by printed mileage (points welcome); colour #C0472B is Claude's pick.
 - [ ] NYC Bay City (seen 14 Dec 2026 building the D&M): one station (NYC_BAY_CITY_MICH) drawn at two places: Tables 28 and the D&M at the Munger piece end (-83.8877, 43.6048, where

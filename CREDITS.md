@@ -25,6 +25,7 @@ the page.
   ["Canadian Northern Railway"](https://en.wikipedia.org/wiki/Canadian_Northern_Railway) and
   ["Grand Trunk Pacific Railway"](https://en.wikipedia.org/wiki/Grand_Trunk_Pacific_Railway), CC BY-SA.
 - Abandoned and disused lines in Saskatchewan, Manitoba, the Maritimes and Newfoundland from **OpenStreetMap**, © OpenStreetMap contributors, ODbL.
+- The National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) from **OpenStreetMap** (the Ferrocarril Nacional ways), © OpenStreetMap contributors, ODbL.
 - Key System and Southern Pacific East Bay Electric lines from the 1927 maps in Wikipedia (CC BY-SA); the Key System's routing after 1941
   as explained by **Alexander Rapp**.
 - Kettle Valley line: [kettlevalleyrailway.ca](https://www.kettlevalleyrailway.ca/map.html).

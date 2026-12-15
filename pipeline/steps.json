@@ -1391,6 +1391,13 @@
       "inputs": [
         "traces/quebec/msc.kmz"
       ]
+    },
+    {
+      "name": "fnh_build",
+      "script": "fnh_build.py",
+      "inputs": [
+        "traces/honduras/fnh_route.geojson"
+      ]
     }
   ]
 }
