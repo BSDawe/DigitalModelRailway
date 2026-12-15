@@ -66,6 +66,8 @@ Last updated 13 December 2026 (Version 398).
 
 
 
+- [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of the Ogdensburg Journal notice, 14 Aug 1948; the page itself not read here): the Ogdensburg departures
+  (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?); Eastern Standard or daylight time in the notice?
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,
   Chamelecon, Buffalo, Villanueva, Pimienta Puente (Claude's approximate or evenly spaced); is "Pimienta Puente" one station?; the a / b trains' outbound times and the reading
   that they lie over at San Pedro and run on at 4.30 a.m. are Claude's. The Tela Railroad and Standard Fruit lines (Tela, La Ceiba) are in the same export, not built.
@@ -195,7 +197,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
 - [ ] CP Table 8 south of the border (Newport - Wells River - Boston / New York); Table 25 (Montreal - Maine coast; Table 26, the Barre & Chelsea, done in Version 189); the Quebec - Levis ferry (QC Nos. 2 / 5); the Beebe Jct. - Rock Island bus. (25 Oct; U.S. stage) CP Table 10 east of Boundary and the N.B. tables: built (V159).
-- [ ] The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.). (3 Nov)
+- [ ] The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.). (3 Nov) (The Prescott & Ogdensburg Ferry Co.'s passenger / road ferry: built V410.)
 - [ ] Check the Montreal suburban trains against the CN Montreal employee timetable of June 20, 1948 (https://www.traingeek.ca/files/19480620-ett-montreal-16.pdf; TrainGeek page https://www.traingeek.ca/wp/rail-documentation/cn-docs/timetables/19480620-employee-timetable-16/). (7 Nov)
 - [ ] "Expansion joints" (25 Oct): trains pausing mid-run where nothing is printed, at joins between track pieces. Brendan, 13 Dec 2026: fixed in effect (the trains run through, sort of); what is left is to make it CONSISTENT, the way the UP - SP handoff at Ogden is done (real_ends: a train in two pieces joined as one through train, shown end to end). Audit wanted: every place a train is split across pieces or lines without a printed stop, and every same-number meeting that real_ends does not join (or joins only by a special rule), so they all work the same way.
 - [ ] Pembroke Junction: CN Nos. 1 / 2 (not calling at Pembroke) should run straight through on the through tracks (on_cn_t075b). (23 Oct)

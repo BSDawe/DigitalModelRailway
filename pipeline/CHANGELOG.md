@@ -4532,3 +4532,9 @@ SP system fixes from Brendan's review:
   - Track: Brendan's Overpass export of OpenStreetMap (Ferrocarril Nacional; private traces/honduras/), his Puerto Cortes station approach, Potrerillos station track and three gap
     fills; routed into traces/honduras/fnh_route.geojson, 59.5 mi against 59 printed. Stations: Puerto Cortes and Potrerillos at Brendan's points, San Pedro at the OSM station,
     Baracoa Empalme at the Tela-line junction, Choloma / Chamelecon / Villanueva at Claude's approximate town points, the rest spaced evenly (points wanted).
+
+## Version 410 (14 Dec 2026)
+- New: the Prescott & Ogdensburg Ferry Co. Ltd., Prescott, Ont. - Ogdensburg, N.Y. (pofc_build.py, lines pofc_s / pofc_n, livery pofc #2B5F75, Claude's pick), from
+  Brendan's summary of the company's notice in the Ogdensburg Journal, 14 August 1948 (Brendan's request: an exception to the "no road ferries" rule). Landings at Brendan's points; straight course, 15 minutes across.
+  - Prescott every 30 minutes 5.45 a.m. - 11.15 p.m. and a last boat 12.30 a.m. (Ogdensburg 12.45); Ogdensburg 6.00 a.m. - 11.30 p.m. every 30 minutes (estimated: the boat
+    turning round on arrival). Daily. Entered as Eastern Standard time. Boat unnamed.

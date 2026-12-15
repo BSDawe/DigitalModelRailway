@@ -1398,6 +1398,11 @@
       "inputs": [
         "traces/honduras/fnh_route.geojson"
       ]
+    },
+    {
+      "name": "pofc_build",
+      "script": "pofc_build.py",
+      "inputs": []
     }
   ]
 }
