@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 14 December 2026 (Version 410). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 14 December 2026 (Version 411). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -394,7 +394,8 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 410: the Prescott & Ogdensburg ferry (half-hourly, Ogdensburg Journal notice of 14 Aug 1948; pofc_build).
+- 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
+- 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 - 407: M&SC Suburban Division (Montreal - St. Lambert - Montreal South; Greenfield Park - Mackayville; the Mackayville shuttle) from the 1948 Guide line and the April 1951 folder (msc_suburban_build).

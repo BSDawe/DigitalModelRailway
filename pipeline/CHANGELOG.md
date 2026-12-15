@@ -4538,3 +4538,7 @@ SP system fixes from Brendan's review:
   Brendan's summary of the company's notice in the Ogdensburg Journal, 14 August 1948 (Brendan's request: an exception to the "no road ferries" rule). Landings at Brendan's points; straight course, 15 minutes across.
   - Prescott every 30 minutes 5.45 a.m. - 11.15 p.m. and a last boat 12.30 a.m. (Ogdensburg 12.45); Ogdensburg 6.00 a.m. - 11.30 p.m. every 30 minutes (estimated: the boat
     turning round on arrival). Daily. Entered as Eastern Standard time. Boat unnamed.
+
+## Version 411 (14 Dec 2026)
+- Prescott & Ogdensburg ferry: times read as Eastern Daylight Saving time (Brendan: likely, the source being an August 14 issue), shown four hours earlier on the Pacific clock
+  (was three). Source described correctly: a column in the Ogdensburg Journal marking the company's 100 years of service, with service details (not a notice or timetable).

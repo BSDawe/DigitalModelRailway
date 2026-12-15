@@ -66,8 +66,8 @@ Last updated 13 December 2026 (Version 398).
 
 
 
-- [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of the Ogdensburg Journal notice, 14 Aug 1948; the page itself not read here): the Ogdensburg departures
-  (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?); Eastern Standard or daylight time in the notice?
+- [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
+  (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,
   Chamelecon, Buffalo, Villanueva, Pimienta Puente (Claude's approximate or evenly spaced); is "Pimienta Puente" one station?; the a / b trains' outbound times and the reading
   that they lie over at San Pedro and run on at 4.30 a.m. are Claude's. The Tela Railroad and Standard Fruit lines (Tela, La Ceiba) are in the same export, not built.
