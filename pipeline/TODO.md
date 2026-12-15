@@ -197,7 +197,6 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
 - [ ] CP Table 8 south of the border (Newport - Wells River - Boston / New York); Table 25 (Montreal - Maine coast; Table 26, the Barre & Chelsea, done in Version 189); the Quebec - Levis ferry (QC Nos. 2 / 5); the Beebe Jct. - Rock Island bus. (25 Oct; U.S. stage) CP Table 10 east of Boundary and the N.B. tables: built (V159).
-- [ ] The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.). (3 Nov) (The Prescott & Ogdensburg Ferry Co.'s passenger / road ferry: built V410.)
 - [ ] Check the Montreal suburban trains against the CN Montreal employee timetable of June 20, 1948 (https://www.traingeek.ca/files/19480620-ett-montreal-16.pdf; TrainGeek page https://www.traingeek.ca/wp/rail-documentation/cn-docs/timetables/19480620-employee-timetable-16/). (7 Nov)
 - [ ] "Expansion joints" (25 Oct): trains pausing mid-run where nothing is printed, at joins between track pieces. Brendan, 13 Dec 2026: fixed in effect (the trains run through, sort of); what is left is to make it CONSISTENT, the way the UP - SP handoff at Ogden is done (real_ends: a train in two pieces joined as one through train, shown end to end). Audit wanted: every place a train is split across pieces or lines without a printed stop, and every same-number meeting that real_ends does not join (or joins only by a special rule), so they all work the same way.
 - [ ] Pembroke Junction: CN Nos. 1 / 2 (not calling at Pembroke) should run straight through on the through tracks (on_cn_t075b). (23 Oct)
@@ -286,6 +285,9 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
       Rimouski to Forestville Mon., Wed., Thu., Sat.; Jean Brillant two-day cruises on her Mon. and Thu. sailings, one-day Wed. to Baie-Comeau), 1954 (Sept-Îles arrivals: Jean
       Brillant Tue., Fri.; Matane Wed., Sat.) and 1958 (Matane 10 a.m. Mon., Sat. to Baie-Comeau, Franquelin, Godbout, Baie-Trinité; Tue., Thu. also Pentecôte, Shelter Bay, Sept-Îles).
   The map has only Canada Steamship Lines' Montreal - Quebec - Saguenay (cssg) in this area.
+- [ ] Lake George Steamboat Company (vessels Ticonderoga and Mohican) and the Lake Champlain Transportation Company (Brendan, 14 Dec 2026: to add). Wanted: 1948 sailing
+  schedules (season, days, landings and times; Official Guide pages, D&H connections, or newspaper notices), and landing points. Check (Claude): the Ticonderoga is usually
+  given as a Lake Champlain Transportation Co. steamer; which fleet ran her in 1948?
 - [ ] Water (Owen Sound Transportation Co. done in Version 183, estimated: a 1948 schedule would firm it up; Ontario Northland's Chief Commanda on Lake Nipissing done in Version 185, highly speculative: the regular 1948 days and hours wanted); Pelee Island and Wolfe Island ferries; Northumberland Ferries (Wood Islands - Caribou); Grand Manan ferry; Clarke Steamship (Gaspe, North Shore). Lake Winnipeg (Keenora) is in; the northern river boats were no longer scheduled common carriers after 1947 (Brendan).
 
 ## Cross-border trains cut at the border (stage 4; list of 11 Nov 2026)
