@@ -94,6 +94,9 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] State tags (Brendan, 15 Dec 2026: with the next fix; NOT "ask first"): the Cotton Belt shows ", Ark." and ", Tenn." on the page (the standing rule: tags stay in the data,
+  hidden on the page). Add Ark and Tenn to BOTH lists, shortName in page_template.html and TAG in station_names.py, and bring the two lists into line (the page list has Md,
+  Guat, Salv that TAG lacks; TAG has D.C. and Alaska ordering differences). Page and assembly only (no step rebuild).
 - [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
   different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
   - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;
