@@ -76,7 +76,7 @@ Last updated 13 December 2026 (Version 398).
   - Texarkana: Union Station, 33 25 12 N, 94 02 33 W (HAND point).
   - Shreveport: Union Station (Cotton Belt, SP / T&NO, KCS, L&A, Illinois Central), reached over the Illinois Central (Brendan's trace, private
     traces/ssw/ic_monroe_shreveport_brendan.kml, Monroe - Shreveport, own ic): the Cotton Belt's Shreveport Branch meets it (8 m) and the SP's station point
-    (SP_SHREVEPORT_KCS_DEPOT_LA, printed "K.C.S. Depot" in the SP table) lies on it (28 m): share that gid. Ask Brendan whether to show it as Shreveport Union Station.
+    (SP_SHREVEPORT_KCS_DEPOT_LA, printed "K.C.S. Depot" in the SP table) lies on it (28 m): share that gid, and show it as Union Station, Shreveport (Brendan, 15 Dec 2026: a union station; rename the SP's "K.C.S. Depot" display name too).
   - Hodge: right as built (the trains end there; cab service to Fort Worth).
   - Still to confirm: Lufkin, Corsicana, Athens (Cotton Belt stations kept apart from the SP / T&NO ones), Pine Bluff Shops, Hornersville. Missouri Pacific colour #3A78C2
     (Claude's pick). Rock Island red (#A31F34) now close to the SP's.
