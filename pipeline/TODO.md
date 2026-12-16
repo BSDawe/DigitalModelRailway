@@ -92,6 +92,13 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Nacozari Railroad Co. (Ferrocarril de Nacozari, SP subsidiary in Mexico; Brendan, 15 Dec 2026; queued with the SPdeM items, NOT built). Source: Official Guide notice,
+  March 1948 (private scans/og1948_spm/nacozari_og1948_03.png), Mountain time: Nacozari - Agua Prieta, 78 miles. Mixed trains only (the motor buses left out, sign double
+  dagger): leave Nacozari 8.00 a.m. Mon. and Thu. (sign a), arrive Agua Prieta 12.59 p.m.; leave Agua Prieta 1.00 p.m. Tue. and Fri. (sign d), arrive Nacozari 5.55 p.m.
+  Unnumbered ("Mixed"); intermediate stops not printed (estimated, or end points only: Brendan to say). Track: private traces/spm/FC_de_Nacozari.kmz (MexList: active and
+  inactive pieces Agua Prieta - Nacozari; leave out the "DELETE PIECE" one; a "line change details unknown" piece near Hidalgo), station buildings at Agua Prieta, Fronteras,
+  Esqueda, Nacozari (first, as for the SPdeM); the 1951 Horario No. 32 points (FC_de_Nacozari_txt_horario.kmz: 15, km 0 Agua Prieta to 123.2 Nacozari = 76.6 mi) for the rest.
+  Drawn as SP (own sp), labelled Nacozari Railroad. Agua Prieta faces Douglas, Ariz. (the SP Douglas line is on the map).
 - [ ] Nogales, Ariz., SP station (Brendan, 15 Dec 2026; queued with the SPdeM items): 31 19 59.07 N, 110 56 31.23 W (31.333075, -110.942008): a HAND point in sp_lines
   (('nogales', 'AZ')). Both Nogales stations, Arizona and Sonora, were close to the border (the 1960 file's NOGALES 0 is at -110.94224, 31.33276, 30 m away: the Sonora one?
   check which name the tables print on each side).
