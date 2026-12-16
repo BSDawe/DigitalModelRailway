@@ -92,6 +92,10 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] SP of Mexico into Guadalajara (Brendan, 15 Dec 2026; queued): trace received, private traces/spm/ndem_orendain_guadalajara.kml ("FC del Pacifico", Guadalajara - Empalme
+  Orendain, 36 km; its notes cite Garma Franco 1988 and Signor & Kirchner 1987), from the end of the MexList line (MXHAND 'empalme de orendain') to the NdeM Guadalajara station
+  (its end, -103.3523, 20.6559). NdeM track used by the SPdeM: own ndem, a new colour, Mexican-flag green (#006847). Add it to the sk:spsys graph (sp_lines), Guadalajara at
+  the trace end, and run the SPdeM trains on to Guadalajara where the tables print it; rerun sp_build (about 7 min).
 - [ ] Cotton Belt into Memphis Union Station (Memphis Union Station Co.; Brendan, 15 Dec 2026: "don't build yet"). Trace RECEIVED: private
   traces/ssw/memphis_union_station_access_brendan.kml, the Memphis joint railway access from Union Station (its start, -90.05560, 35.13245: the station point) west across the
   river to West Memphis (its end, -90.10510, 35.14675, beside the end of his Rock Island trace). At the build: import it in tools/ssw_import.py (owner union, joint track),
