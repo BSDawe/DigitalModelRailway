@@ -74,8 +74,7 @@ Last updated 13 December 2026 (Version 398).
   - HELD, Table 6 Caraway Junc. - Rivervale (Nos. 991 / 992, TTS, worked by No. 294): no track or point for Rivervale on file (a trace or point wanted).
   - Table 6 read as one train set alternating days (MWF No. 293 Malden - Trumann with the Caruthersville trip 292 / 291; TTS No. 294 Trumann - Malden with 296 / 295 and the
     Rivervale trip): Claude's reading of the signs (only the first time in each column carries one).
-  - St. Louis: Union Station - tunnel - Eads Bridge - Relay (the NYC route), then the TRRA Relay - M&O Jct. - Cotton Belt Wye - Valley Junction (Claude, from the TRRA pieces;
-    a reversal into Wiggins No. 5 yard cut out). 7.4 mi traced against 4.3 printed (no Eads route is under about 5): Brendan to check the East St. Louis routing.
+  - St. Louis: built V412 over the Eads Bridge (7.4 mi traced, 4.3 printed); Brendan, 15 Dec 2026: it should be the MacArthur Bridge (queued under Fixes queued).
   - Memphis: point approximate (Union Station?) and the river crossing from the end of the Rock Island trace (West Memphis) dashed: the station and the bridge (Harahan?) wanted.
     Rock Island track is drawn in its own red (#A31F34), now close to the SP's.
   - Stations to confirm: Texarkana (the KMZ piece junction; Union Station?), Shreveport (the Shreveport Branch end; the SP uses the K.C.S. depot: the same?), Lufkin, Corsicana,
@@ -94,6 +93,10 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Cotton Belt into St. Louis by the MacArthur Bridge, not the Eads Bridge (Brendan, 15 Dec 2026: "queue this up for the next revision"; he had said Eads). Rebuild
+  traces/ssw/stlouis_eads_approach.geojson in tools/ssw_import.py (rename it): Union Station - the TRRA west approach - MacArthur Bridge - "Alton & Southern Yard to McArthur
+  Bridge" (traces/nyc/trra_stlouis.geojson, its east end at -90.1465, 38.5976, beside Valley Junction) - Valley Junction; check the traced miles against the 4.3 printed (the
+  Eads route came to 7.4) and drop the ssw_t001 FORCE if it fits; rerun ssw_build. Update the V412 notes (ssw_build docstring, CHANGELOG, the TODO Cotton Belt item, sources).
 - [ ] State tags (Brendan, 15 Dec 2026: with the next fix; NOT "ask first"): the Cotton Belt shows ", Ark." and ", Tenn." on the page (the standing rule: tags stay in the data,
   hidden on the page). Add Ark and Tenn to BOTH lists, shortName in page_template.html and TAG in station_names.py, and bring the two lists into line (the page list has Md,
   Guat, Salv that TAG lacks; TAG has D.C. and Alaska ordering differences). Page and assembly only (no step rebuild).
