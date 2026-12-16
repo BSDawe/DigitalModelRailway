@@ -92,6 +92,11 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] SP of Mexico station points (Brendan, 15 Dec 2026; queued with the SPdeM items): private traces/spm/FC_del_Pacifico_txt_horario.kmz, from the MexList file: 264 station
+  points of the FC del Pacifico timetables Horario No. 4 of 17 Dec 1960 (Division de Sonora: Nogales, Hermosillo, Empalme, Naco, Del Rio, Huatabampo districts; Division de
+  Sinaloa: ... San Blas), named "NAME km" (e.g. "HERMOSILLO 276"). Later than 1948 (after the sale to the NdeM) but the stations likely at the SPdeM points (Brendan). Use them
+  as the SPdeM station points in sp_lines (place(): ahead of the geonames town points; only 11 MexList station buildings on file now), matched by name with the km dropped,
+  snapped to the track; list the 1948 stations they do not match (renamed or closed by 1960) and check the km against the printed miles.
 - [ ] SP of Mexico Quila - Eldorado branch (Brendan, 15 Dec 2026; queued with the Guadalajara item): trace received, private traces/spm/spm_quila_eldorado.kml (about 22 km,
   from Eldorado, -107.371, 24.315, to the main line near Quila, -107.212, 24.440). It replaces the MexList placeholder (sp_lines MXHAND 'quila' / 'eldorado', the 'Oso
   branch placeholder' 6 km off): Eldorado at the trace start, Quila where the trace meets the main line (check); own sp.
