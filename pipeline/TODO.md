@@ -92,6 +92,9 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] SP of Mexico Quila - Eldorado branch (Brendan, 15 Dec 2026; queued with the Guadalajara item): trace received, private traces/spm/spm_quila_eldorado.kml (about 22 km,
+  from Eldorado, -107.371, 24.315, to the main line near Quila, -107.212, 24.440). It replaces the MexList placeholder (sp_lines MXHAND 'quila' / 'eldorado', the 'Oso
+  branch placeholder' 6 km off): Eldorado at the trace start, Quila where the trace meets the main line (check); own sp.
 - [ ] SP of Mexico into Guadalajara (Brendan, 15 Dec 2026; queued): trace received, private traces/spm/ndem_orendain_guadalajara.kml ("FC del Pacifico", Guadalajara - Empalme
   Orendain, 36 km; its notes cite Garma Franco 1988 and Signor & Kirchner 1987), from the end of the MexList line (MXHAND 'empalme de orendain') to the NdeM Guadalajara station
   (its end, -103.3523, 20.6559). NdeM track used by the SPdeM: own ndem, a new colour, Mexican-flag green (#006847). Add it to the sk:spsys graph (sp_lines), Guadalajara at
