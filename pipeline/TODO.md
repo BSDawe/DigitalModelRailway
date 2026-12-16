@@ -92,6 +92,11 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] El Paso through trains (Brendan, 15 Dec 2026: "shouldn't the Argonaut run through El Paso?"; queued). They do run over the El Paso track, but in two pieces each, not
+  joined at Union Station, El Paso (a hub: real_ends joins there only by ruling): No. 5 Argonaut (spsys007a New Orleans - El Paso | spsys867bdouglas El Paso - Tucson),
+  No. 6 Argonaut (spsys868jlordsburg Tucson - El Paso | spsys010a El Paso - New Orleans), and the same for No. 1 / No. 2 Sunset Limited (spsys007a | spsys867alordsburg;
+  spsys868jlordsburg | spsys010a). Add them to real_ends HUB_JOINS (Los Angeles - New Orleans through trains), check other numbers meeting at El Paso, reassemble (no step
+  rebuild). Part of the expansion-joint consistency audit.
 - [ ] Nacozari Railroad Co. (Ferrocarril de Nacozari, SP subsidiary in Mexico; Brendan, 15 Dec 2026; queued with the SPdeM items, NOT built). Source: Official Guide notice,
   March 1948 (private scans/og1948_spm/nacozari_og1948_03.png), Mountain time: Nacozari - Agua Prieta, 78 miles. Mixed trains only (the motor buses left out, sign double
   dagger): leave Nacozari 8.00 a.m. Mon. and Thu. (sign a), arrive Agua Prieta 12.59 p.m.; leave Agua Prieta 1.00 p.m. Tue. and Fri. (sign d), arrive Nacozari 5.55 p.m.
