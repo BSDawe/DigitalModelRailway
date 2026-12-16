@@ -78,6 +78,10 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] SP colour (Brendan, 15 Dec 2026: "let's make the switch for SP and affiliate lines next time we update"; NOT "ask first": do it with the next update): the Southern Pacific
+  and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the SP ferry badge; all owner sp, livery spf) in the Pacific Electric red: --sp #B22234 light,
+  #E8707A dark (the --pe values), in the three CSS blocks. Also the GTFS route colours written as 2C2D31 (sf_ferry_build.py and any SP step that writes it: grep) to B22234,
+  and the colour guide (tools/legend.py rerun). PE keeps its own entry; the two now share a colour.
 - [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
   different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
   - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;
