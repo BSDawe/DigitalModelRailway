@@ -92,6 +92,9 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Nogales, Ariz., SP station (Brendan, 15 Dec 2026; queued with the SPdeM items): 31 19 59.07 N, 110 56 31.23 W (31.333075, -110.942008): a HAND point in sp_lines
+  (('nogales', 'AZ')). Both Nogales stations, Arizona and Sonora, were close to the border (the 1960 file's NOGALES 0 is at -110.94224, 31.33276, 30 m away: the Sonora one?
+  check which name the tables print on each side).
 - [ ] SP of Mexico station points (Brendan, 15 Dec 2026; queued with the SPdeM items): private traces/spm/FC_del_Pacifico_txt_horario.kmz, from the MexList file: 264 station
   points of the FC del Pacifico timetables Horario No. 4 of 17 Dec 1960 (Division de Sonora: Nogales, Hermosillo, Empalme, Naco, Del Rio, Huatabampo districts; Division de
   Sinaloa: ... San Blas), named "NAME km" (e.g. "HERMOSILLO 276"). Later than 1948 (after the sale to the NdeM) but the stations likely at the SPdeM points (Brendan). Use them
