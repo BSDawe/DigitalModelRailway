@@ -93,9 +93,10 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- [ ] Cotton Belt into Memphis Union Station (Memphis Union Station Co.; Brendan, 15 Dec 2026: "don't build yet"): over the Memphis joint railway trace he is sending (not
-  received yet: the message came without the file). Replace the dashed river-crossing link (ssw_build LINKS) with it, the station at Union Station (union livery for the joint
-  track?); confirm the station point.
+- [ ] Cotton Belt into Memphis Union Station (Memphis Union Station Co.; Brendan, 15 Dec 2026: "don't build yet"). Trace RECEIVED: private
+  traces/ssw/memphis_union_station_access_brendan.kml, the Memphis joint railway access from Union Station (its start, -90.05560, 35.13245: the station point) west across the
+  river to West Memphis (its end, -90.10510, 35.14675, beside the end of his Rock Island trace). At the build: import it in tools/ssw_import.py (owner union, joint track),
+  move HAND Memphis to the trace start, drop the dashed Memphis link in ssw_build LINKS, rerun ssw_build.
 - [ ] Cotton Belt into St. Louis by the MacArthur Bridge, not the Eads Bridge (Brendan, 15 Dec 2026: "queue this up for the next revision"; he had said Eads). Rebuild
   traces/ssw/stlouis_eads_approach.geojson in tools/ssw_import.py (rename it): Union Station - the TRRA west approach - MacArthur Bridge - "Alton & Southern Yard to McArthur
   Bridge" (traces/nyc/trra_stlouis.geojson, its east end at -90.1465, 38.5976, beside Valley Junction) - Valley Junction; check the traced miles against the 4.3 printed (the
