@@ -1,0 +1,28 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 6, Malden, Deering, Caruthersville, Hornersville, Leachville and Trumann (June, 1946): the main line Malden - Deering - Hornersville - Hancock - Caraway - Trumann.
+# Reading (Claude): one train set alternating days. Mon., Wed., Fri. (sign a): No. 293 Malden - Deering, the Caruthersville trip (292 / 291, ssw_t006c), No. 293 on to Hornersville,
+# Hancock, Caraway and Trumann. Tue., Thu., Sat. (double dagger): No. 294 Trumann - Caraway, the Rivervale trip (991 / 992, ssw_t006r), No. 294 Hancock - Hornersville - Deering, the
+# Caruthersville trip (296 / 295), No. 294 Deering - Malden. Only the first time in each column carries a sign. No. 293 is entered in two parts (before and after the
+# Caruthersville trip), No. 294 in three.
+#train col=No293a num=293 dir=down days="Mon,Wed,Fri" kind=mixed links="then 292 to Caruthersville" note="Mixed No. 293, Malden - Deering (then the Caruthersville trip, Nos. 292 / 291)."
+#train col=No293b num=293 dir=down days="Mon,Wed,Fri" kind=mixed links="after 291 from Caruthersville" note="Mixed No. 293, Deering - Hornersville - Hancock - Caraway - Trumann (after the Caruthersville trip)."
+#train col=No294a num=294 dir=up days="Tue,Thu,Sat" kind=mixed links="then 991 to Rivervale" note="Mixed No. 294, Trumann - Caraway (then the Rivervale trip, Nos. 991 / 992)."
+#train col=No294b num=294 dir=up days="Tue,Thu,Sat" kind=mixed links="after 992; then 296 to Caruthersville" note="Mixed No. 294, Hancock - Hornersville - Deering (then the Caruthersville trip, Nos. 296 / 295)."
+#train col=No294c num=294 dir=up days="Tue,Thu,Sat" kind=mixed links="after 295" note="Mixed No. 294, Deering - Malden."
+mile,station,principal,prov,tz,No293a,No293b,No294a,No294b,No294c
+192.6,"Malden, Mo.",1,MO,C,lv 6.30a,,,,ar 4.25p
+201.5,"Gideon, Mo.",0,MO,C,f7.05a,,,,f3.50p
+207.8,"Peach Orchard, Mo.",0,MO,C,f7.30a,,,,f3.20p
+214.8,"Bragg City, Mo.",0,MO,C,f7.55a,,,,f2.50p
+217.4,"Bakersville, Mo.",0,MO,C,f8.10a,,,,f2.40p
+221.7,"Deering, Mo.",1,MO,C,ar 8.35a,lv 11.00a,,ar 11.55a,lv 2.20p
+229.4,"Rives, Mo.",0,MO,C,,f11.40a,,f11.15a,
+236.5,"Hornersville, Mo.",1,MO,C,,12.25p,,10.40a,
+248.0,"Leachville, Ark.",1,AR,C,,1.00p,,10.00a,
+251.4,"Carmi, Ark.",0,AR,C,,f1.10p,,f9.35a,
+257.6,"Hancock, Ark.",1,AR,C,,f1.28p,,lv f9.15a,
+260.8,"Caraway, Ark.",1,AR,C,,lv 1.45p,ar 7.50a,,
+270.2,"Lunsford, Ark.",0,AR,C,,f2.20p,f7.20a,,
+276.1,"Trumann, Ark.",1,AR,C,,ar 2.45p,lv 7.00a,,

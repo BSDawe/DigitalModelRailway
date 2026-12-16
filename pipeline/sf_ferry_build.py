@@ -75,7 +75,7 @@ for c, d in ((DAILY, '1111111'), (EXSUN, '1111110'), (SUN, '0000001')):
 gseen = have('stops.txt')
 for L in NEW:
     st = L['stations']
-    app('routes.txt', [['SPF_' + L['key'].upper(), 'SP', L['label'], 'SP ferry', 4, '2C2D31', 'FFFFFF',
+    app('routes.txt', [['SPF_' + L['key'].upper(), 'SP', L['label'], 'SP ferry', 4, 'B22234', 'FFFFFF',
                         'Southern Pacific ferry San Francisco - Oakland Pier: the sailings printed with the Oakland Pier trains. Course drawn straight (Claude). Times on the Pacific clock.']])
     new = [[s['gid'], s['name'], f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
     app('stops.txt', new); gseen |= {r[0] for r in new}

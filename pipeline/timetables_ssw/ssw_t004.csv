@@ -1,0 +1,30 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 4, Tyler, Jacksonville and Lufkin (December 21, 1947). Motor trains. Not entered (no times): McCrossin (724.9).
+#train col=No401 num=401 dir=down days="daily" kind=motor note="Motor train No. 401, Tyler - Jacksonville - Lufkin."
+#train col=No402 num=402 dir=up days="daily" kind=motor note="Motor train No. 402, Lufkin - Jacksonville - Tyler."
+mile,station,principal,prov,tz,No401,No402
+680.8,"Tyler, Tex.",1,TX,C,lv 9.50a,ar 5.50p
+687.5,"Elkton, Tex.",0,TX,C,f10.09a,f5.32p
+691.1,"Gresham, Tex.",0,TX,C,f10.15a,f5.26p
+693.3,"Flint, Tex.",0,TX,C,10.20a,5.21p
+698.2,"Bullard, Tex.",0,TX,C,10.30a,5.12p
+703.7,"Mt. Selman, Tex.",0,TX,C,10.41a,5.01p
+707.7,"Pomona, Tex.",0,TX,C,f10.51a,f4.53p
+711.6,"Jacksonville, Tex.",1,TX,C,11.09a,4.44p
+715.4,"Craft, Tex.",0,TX,C,f11.18a,f4.31p
+719.8,"Dialville, Tex.",0,TX,C,11.27a,4.22p
+727.1,"Rusk, Tex.",1,TX,C,11.44a,4.06p
+731.5,"Broughton, Tex.",0,TX,C,f11.54a,f3.56p
+736.1,"Redlawn, Tex.",0,TX,C,f12.01p,3.43p
+739.2,"Alto, Tex.",0,TX,C,12.10p,3.35p
+743.0,"Morrill, Tex.",0,TX,C,f12.18p,f3.27p
+744.0,"Brunswick, Tex.",0,TX,C,f12.21p,f3.24p
+749.0,"Wildhurst, Tex.",0,TX,C,f12.30p,3.15p
+749.7,"Forest, Tex.",0,TX,C,12.33p,3.12p
+754.3,"Wells, Tex.",0,TX,C,12.42p,3.02p
+759.3,"Pollok, Tex.",0,TX,C,12.52p,2.52p
+765.3,"Clawson, Tex.",0,TX,C,f1.03p,f2.41p
+769.2,"Keltys, Tex.",0,TX,C,1.13p,2.33p
+771.1,"Lufkin, Tex.",1,TX,C,ar 1.20p,lv 2.25p

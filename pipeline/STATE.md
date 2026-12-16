@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 14 December 2026 (Version 411). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 15 December 2026 (Version 412). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -102,6 +102,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `wcfn_build` | wcfn_cr, wcfn_wv, wcfn_cf (Waterloo, Cedar Falls & Northern) | – | wcfn_build.py, timetables_wcfn/*.csv, traces/wcfn/wcfn.geojson |
 | `ccw_build` | ccw (Charles City Western) | – | ccw_build.py, timetables_ccw/ccw_t001.csv, traces/ccw/ccw.geojson |
 | `milw_build` | milwmw* (Milwaukee Road east of Washington, 82 lines) | gnmw_build, npmw_build, wa_build, sk_build, on_build (the shared stations) | milw_build.py, milw_lines.py, timetables_milw/*.csv, traces/milw/*.geojson, places/us/us_cities.csv |
+| `ssw_build` | sswt001 ... sswt012 (Cotton Belt, SP subsidiary) | nyc_build, sp_build (shared stations) | ssw_build.py, timetables_ssw/*.csv, traces/ssw/*.geojson (tools/ssw_import.py) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -263,6 +264,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- SP colour (Brendan, 15 Dec 2026): the Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the Cotton Belt) are drawn in the Pacific Electric red (#B22234), the same as the PE.
 - Cleveland (Brendan, 13 Dec 2026): NYC trains through Cleveland without a scheduled stop bypass the Union Terminal and run straight through on the Lake Shore lakefront (not electrified); trains stopping there use the terminal (electrified Linndale - Collinwood). nyc_build splits such tables into two lines (key ...x, graph sk:nycus_lf). The Union Terminal tracks are drawn in joint livery.
 - Upstate New York: passenger trains keep off the West Shore except the 1936 Syracuse line (the main line on the West Shore alignment) and to serve West Shore stations; nyc_lines weights the West Shore x3 outside Syracuse (Brendan, 12 Dec 2026). Most West Shore running is Syracuse or south of Albany.
 - Period alignments missing from Mississippi Rails go in tools/period_fixes.py (spliced into nyc_mw.geojson and mc.geojson, and by both importers): Oneida's 1948 line (the KMZ has the 1966 bypass). Herkimer: the 1943 southern line is the 1948 main line.
@@ -394,6 +396,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
 - 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).

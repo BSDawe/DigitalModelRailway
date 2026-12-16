@@ -1,0 +1,21 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 9, Waco, North Camp Hood and Gatesville (December 21, 1947). As printed: No. 616 Atco f11.05 - Ritchie f11.35 a.m. (1.4 mi in 30 min).
+#train col=No615 num=615 dir=down days="daily" kind=mixed note="Mixed No. 615, Waco - McGregor - Gatesville."
+#train col=No616 num=616 dir=up days="daily" kind=mixed note="Mixed No. 616, Gatesville - McGregor - Waco."
+mile,station,principal,prov,tz,No615,No616
+810.6,"Waco (Union Station), Tex.",1,TX,C,lv 5.00a,ar 12.01p
+818.7,"Ritchie, Tex.",0,TX,C,f5.25a,f11.35a
+820.1,"Atco, Tex.",0,TX,C,f5.28a,f11.05a
+822.3,"South Bosque, Tex.",0,TX,C,f5.34a,f10.57a
+823.9,"Naler, Tex.",0,TX,C,f5.39a,f10.52a
+830.4,"McGregor, Tex.",1,TX,C,6.25a,10.35a
+836.7,"Oglesby, Tex.",0,TX,C,6.45a,9.56a
+838.8,"Lime City, Tex.",0,TX,C,f6.51a,f9.49a
+840.7,"Cavitt, Tex.",0,TX,C,f6.56a,f9.44a
+843.6,"Bendale, Tex.",0,TX,C,f7.02a,f9.37a
+845.5,"Leon Junction, Tex.",0,TX,C,f7.10a,f9.31a
+848.5,"Mound, Tex.",0,TX,C,f7.17a,f9.25a
+851.4,"North Camp Hood, Tex.",0,TX,C,f7.22a,f9.20a
+857.1,"Gatesville, Tex.",1,TX,C,ar 7.40a,lv 9.00a

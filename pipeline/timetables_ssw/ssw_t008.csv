@@ -1,0 +1,14 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 8, Addison and Fort Worth (December 21, 1947). The mixed trains end at Hodge (Yellow Cab service between Hodge and all railway stations in Fort Worth; Fort Worth
+# 770.0 printed without times: not entered). Miles from St. Louis.
+#train col=No23 num=23 dir=down days="ex Sun" kind=mixed note="Mixed No. 23, Addison - Grapevine - Hodge (Fort Worth: Yellow Cab to the railway stations)."
+#train col=No24 num=24 dir=up days="ex Sun" kind=mixed note="Mixed No. 24, Hodge - Grapevine - Addison."
+mile,station,principal,prov,tz,No23,No24
+733.2,"Addison, Tex.",1,TX,C,lv 12.40a,ar 10.45p
+738.0,"Carrollton, Tex.",1,TX,C,12.55a,10.35p
+743.8,"Coppell, Tex.",0,TX,C,f1.10a,f10.20p
+748.2,"Grapevine, Tex.",1,TX,C,1.28a,10.10p
+757.1,"Smithfield, Tex.",0,TX,C,f1.50a,f9.50p
+765.0,"Hodge, Tex.",1,TX,C,ar 2.05a,lv 9.30p

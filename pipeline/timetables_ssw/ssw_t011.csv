@@ -1,0 +1,16 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 11, Stuttgart, De Witt and Gillett (June 2, 1946).
+#train col=No463 num=463 dir=down days="Tue,Thu,Sat" kind=mixed note="Mixed No. 463, Stuttgart - De Witt - Gillett."
+#train col=No464 num=464 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 464, Gillett - De Witt - Stuttgart."
+mile,station,principal,prov,tz,No463,No464
+368.1,"Stuttgart, Ark.",1,AR,C,lv 8.15a,ar 1.40p
+377.0,"Holdridge, Ark.",0,AR,C,f8.45a,f1.10p
+379.7,"Almyra, Ark.",0,AR,C,f8.55a,f1.01p
+382.0,"Kittlers, Ark.",0,AR,C,f9.05a,f12.50p
+384.6,"Olena, Ark.",0,AR,C,f9.15a,f12.40p
+387.2,"Burks, Ark.",0,AR,C,f9.25a,f12.30p
+391.1,"De Witt, Ark.",1,AR,C,9.50a,12.05p
+396.5,"Mayview, Ark.",0,AR,C,f10.10a,f11.40a
+402.9,"Gillett, Ark.",1,AR,C,ar 10.45a,lv 11.05a

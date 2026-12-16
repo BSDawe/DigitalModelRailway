@@ -15,7 +15,7 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform
 ab_lines._T, ab_lines._I = _T, _I
 ab_lines.RAILS['upmw'] = dict(kind='u', label='Union Pacific', own='up', agency='UP', color='C9A227', pfx='UP')
-ab_lines.RAILS['spmw'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='2C2D31', pfx='SP')     # Black Widow charcoal (Brendan, 2 Dec 2026)
+ab_lines.RAILS['spmw'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='B22234', pfx='SP')     # the Pacific Electric red (Brendan, 15 Dec 2026; was Black Widow charcoal, 2 Dec 2026)
 ab_lines.RAILS['spme'] = dict(ab_lines.RAILS['spmw'])      # the eastbound SP line: its own track (paired track, Donner) and its own stations on the WP track
 ab_lines.TZ_SHIFT['D'] = -3600      # California Daylight Saving time, as the SP prints it from Sparks west (Table 15): shown in Pacific Standard time
 STATES = {'Ill.': 'IL', 'Nebr.': 'NE', 'Neb.': 'NE', 'Kan.': 'KS', 'Kans.': 'KS', 'Mo.': 'MO', 'Iowa': 'IA', 'Colo.': 'CO', 'Wyo.': 'WY', 'Utah': 'UT', 'Idaho': 'ID', 'Mont.': 'MT',

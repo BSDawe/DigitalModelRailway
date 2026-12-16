@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 up_lines.STATES.update({'Tex.': 'TX', 'La.': 'LA', 'N. Mex.': 'NM', 'B.C.': 'BC', 'Mex.': 'BC', 'Son.': 'SON', 'Sin.': 'SIN', 'Nay.': 'NAY', 'Jal.': 'JAL'})
 up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lines.STATES) + r')$')
 split = up_lines.split
-ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='2C2D31', pfx='SP')
+ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='B22234', pfx='SP')
 dms = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
         ('dallas union station', 'TX'): (-dms(96, 48, 26.91), dms(32, 46, 33.84), 'Dallas Union Terminal (Union Terminal Co.; SP, T&P, MKT, Frisco, Santa Fe, Rock Island, Burlington, Cotton Belt) (Brendan, 3 Dec 2026)', 500),

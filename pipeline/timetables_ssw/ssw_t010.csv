@@ -1,0 +1,15 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 10, Commerce, Wolfe City and Sherman (December 21, 1947).
+#train col=No217 num=217 dir=down days="ex Sun" kind=mixed note="Mixed No. 217, Commerce - Wolfe City - Sherman."
+#train col=No218 num=218 dir=up days="ex Sun" kind=mixed note="Mixed No. 218, Sherman - Wolfe City - Commerce."
+mile,station,principal,prov,tz,No217,No218
+671.8,"Commerce, Tex.",1,TX,C,lv 2.01a,ar 9.50p
+677.4,"Fairlie, Tex.",0,TX,C,f2.21a,f9.30p
+684.8,"Wolfe City, Tex.",1,TX,C,3.10a,9.05p
+692.2,"Bailey, Tex.",0,TX,C,f3.45a,f8.25p
+699.0,"Randolph, Tex.",0,TX,C,f4.10a,f8.05p
+707.3,"Whitewright, Tex.",1,TX,C,4.50a,7.35p
+712.9,"Tom Bean, Tex.",0,TX,C,5.10a,7.07p
+724.1,"Sherman, Tex.",1,TX,C,ar 6.00a,lv 6.30p

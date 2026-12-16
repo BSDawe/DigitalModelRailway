@@ -1,0 +1,40 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 3, Mount Pleasant, Tyler, Corsicana and Waco (December 21, 1947). Tyler: meal stop. Connections at Mt. Pleasant with Nos. 1 / 2 and 5 / 6 (Table 1). Waco: Union Station (on the Cotton Belt; Brendan).
+#train col=No105 num=105 dir=down days="daily" kind=passenger note="No. 105, Mt. Pleasant - Tyler - Corsicana."
+#train col=No101 num=101 dir=down days="daily" kind=passenger note="No. 101, Mt. Pleasant - Tyler - Corsicana - Waco."
+#train col=No106 num=106 dir=up days="daily" kind=passenger note="No. 106, Corsicana - Tyler - Mt. Pleasant."
+#train col=No102 num=102 dir=up days="daily" kind=passenger note="No. 102, Waco - Corsicana - Tyler - Mt. Pleasant."
+mile,station,principal,prov,tz,No105,No101,No106,No102
+614.4,"Mt. Pleasant, Tex.",1,TX,C,lv 7.25p,lv 7.35a,ar 10.50a,ar 8.35p
+621.2,"Harvard, Tex.",0,TX,C,f7.37p,f7.47a,f10.35a,f8.22p
+626.0,"Pittsburg, Tex.",1,TX,C,7.49p,7.59a,10.26a,8.13p
+631.8,"Pine, Tex.",0,TX,C,f8.01p,f8.08a,f10.14a,f8.01p
+636.3,"Smith, Tex.",0,TX,C,f8.09p,f8.14a,f10.07a,f7.53p
+639.2,"Bettie, Tex.",0,TX,C,f8.13p,f8.18a,f10.02a,f7.48p
+644.7,"Gilmer, Tex.",1,TX,C,8.22p,8.27a,9.51a,7.37p
+651.5,"Pritchett, Tex.",0,TX,C,f8.37p,8.41a,f9.35a,7.21p
+659.3,"Big Sandy, Tex.",1,TX,C,8.51p,8.55a,9.22a,7.07p
+667.4,"Winona, Tex.",0,TX,C,9.02p,9.07a,9.07a,6.52p
+671.1,"Owentown, Tex.",0,TX,C,f9.07p,f9.13a,f9.01a,f6.46p
+680.8,"Tyler, Tex.",1,TX,C,ar 9.35p / lv 10.00p,ar 9.40a / lv 10.00a,ar 8.20a / lv 8.40a,ar 6.05p / lv 6.25p
+692.8,"Chandler, Tex.",0,TX,C,10.22p,10.21a,7.58a,5.41p
+701.1,"Brownsboro, Tex.",0,TX,C,10.36p,10.33a,7.45a,5.28p
+704.9,"Opelika, Tex.",0,TX,C,f10.41p,f10.38a,f7.38a,f5.21p
+709.5,"Murchison, Tex.",0,TX,C,10.49p,10.46a,7.31a,5.15p
+718.1,"Athens, Tex.",1,TX,C,11.10p,11.06a,7.10a,4.55p
+728.0,"Malakoff, Tex.",0,TX,C,11.26p,11.20a,6.50a,4.39p
+733.0,"Trinidad, Tex.",0,TX,C,11.35p,11.27a,6.40a,4.30p
+741.5,"Kerens, Tex.",0,TX,C,11.51p,11.41a,6.25a,4.15p
+747.4,"Powell, Tex.",0,TX,C,f12.01a,11.50a,f6.15a,4.04p
+755.6,"Corsicana, Tex.",1,TX,C,ar 12.20a,12.10p,lv 6.00a,3.50p
+763.0,"Corbet, Tex.",0,TX,C,,f12.25p,,f3.29p
+766.2,"Jester, Tex.",0,TX,C,,f12.30p,,f3.24p
+769.2,"Purdon, Tex.",0,TX,C,,12.36p,,3.19p
+776.5,"Dawson, Tex.",0,TX,C,,12.51p,,3.05p
+782.5,"Hubbard, Tex.",1,TX,C,,1.03p,,2.54p
+790.4,"Mt. Calm, Tex.",0,TX,C,,1.19p,,2.40p
+799.3,"Axtell, Tex.",0,TX,C,,f1.34p,,f2.25p
+808.8,"East Waco, Tex.",0,TX,C,,f1.51p,,f2.09p
+810.6,"Waco (Union Station), Tex.",1,TX,C,,ar 2.00p,,lv 2.00p

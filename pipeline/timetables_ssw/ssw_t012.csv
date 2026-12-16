@@ -1,0 +1,22 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 12, Pine Bluff Shops, England and North Little Rock Yard (June 2, 1946). Headed "50-567" and "568-51": two trains each (Brendan's rule for paired numbers),
+# the number changing at Altheimer. Pine Bluff Shops: no mile printed (390.2 Altheimer + 11.7 to Pine Bluff on the main line; entered 401.0, estimated).
+#train col=No50 num=50 dir=down days="ex Sun" kind=mixed links="continues as 567 at Altheimer" note="Mixed No. 50, Pine Bluff Shops - Altheimer (on as No. 567)."
+#train col=No567 num=567 dir=down days="ex Sun" kind=mixed links="from 50 at Altheimer" note="Mixed No. 567, Altheimer - England - North Little Rock Yard (from Pine Bluff Shops as No. 50)."
+#train col=No568 num=568 dir=up days="ex Sun" kind=mixed links="continues as 51 at Altheimer" note="Mixed No. 568, North Little Rock Yard - England - Altheimer (on as No. 51)."
+#train col=No51 num=51 dir=up days="ex Sun" kind=mixed links="from 568 at Altheimer" note="Mixed No. 51, Altheimer - Pine Bluff Shops (from North Little Rock as No. 568)."
+mile,station,principal,prov,tz,No50,No567,No568,No51
+401.0,"Pine Bluff Shops, Ark.",0,AR,C,lv 11.00a,,,ar 10.10a
+390.2,"Altheimer, Ark.",1,AR,C,ar 12.10p,lv 12.10p,ar 9.30a,lv 9.30a
+393.9,"Ellison, Ark.",0,AR,C,,f12.19p,f9.16a,
+397.9,"Sherrill, Ark.",0,AR,C,,f12.31p,f9.05a,
+401.3,"Tucker, Ark.",0,AR,C,,f12.42p,f8.51a,
+403.1,"Ferda, Ark.",0,AR,C,,f12.48p,f8.45a,
+409.1,"England, Ark.",1,AR,C,,1.10p,8.30a,
+413.7,"Keo, Ark.",0,AR,C,,f1.23p,f7.50a,
+419.3,"Toltec, Ark.",0,AR,C,,f1.36p,f7.38a,
+421.9,"Scott, Ark.",0,AR,C,,f1.46p,f7.28a,
+430.1,"Rose City, Ark.",0,AR,C,,f2.10p,f7.05a,
+431.6,"North Little Rock Yard, Ark.",1,AR,C,,ar 2.15p,lv 7.00a,

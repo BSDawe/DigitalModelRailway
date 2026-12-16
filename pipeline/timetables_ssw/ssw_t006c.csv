@@ -1,0 +1,12 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 6, the Deering - Braggadocio - Caruthersville rows (June, 1946): 292 / 291 Mon., Wed., Fri.; 296 / 295 Tue., Thu., Sat. (see ssw_t006.csv).
+#train col=No292 num=292 dir=down days="Mon,Wed,Fri" kind=mixed links="from 293 at Deering" note="Mixed No. 292, Deering - Caruthersville."
+#train col=No291 num=291 dir=up days="Mon,Wed,Fri" kind=mixed links="then 293 at Deering" note="Mixed No. 291, Caruthersville - Deering."
+#train col=No296 num=296 dir=down days="Tue,Thu,Sat" kind=mixed links="from 294 at Deering" note="Mixed No. 296, Deering - Caruthersville."
+#train col=No295 num=295 dir=up days="Tue,Thu,Sat" kind=mixed links="then 294 at Deering" note="Mixed No. 295, Caruthersville - Deering."
+mile,station,principal,prov,tz,No292,No291,No296,No295
+221.7,"Deering, Mo.",1,MO,C,lv 8.35a,ar 11.00a,lv 11.55a,ar 2.20p
+224.7,"Braggadocio, Mo.",0,MO,C,f8.50a,f10.45a,f12.10p,f2.05p
+234.1,"Caruthersville, Mo.",1,MO,C,ar 9.30a,lv 10.15a,ar 12.50p,lv 1.35p

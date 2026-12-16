@@ -1,0 +1,93 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 1, between St. Louis, Memphis, Southeast Missouri, Arkansas, Louisiana and Texas (December 21, 1947): the St. Louis - Brinkley - Texarkana - Dallas line.
+# Nos. 1 / 2 Lone Star run Memphis - Dallas (Memphis - Brinkley in ssw_t001m.csv); Nos. 5 / 6 Morning Star St. Louis - Dallas, with a Memphis section joining / leaving at Brinkley
+# (ssw_t001m.csv). The Lewisville - Shreveport times printed in the No. 1 / 2 columns are Table 2's Nos. 201 / 202 (ssw_t002.csv): not entered here.
+# As printed: No. 5 Rob Roy f11.58 a.m. - Pine Bluff 12.50 p.m. (7.5 mi in 52 min). Not entered (no times): Shumaker. Miles from St. Louis.
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="Morning Star" links="Memphis section joins at Brinkley (ssw_t001m)" note="Morning Star, No. 5, St. Louis - Texarkana - Dallas; a Memphis section joins at Brinkley."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Lone Star" from="Memphis" links="through cars Lewisville - Shreveport as No. 201 (Table 2)" note="Lone Star, No. 1, Memphis - Texarkana - Dallas."
+#train col=No6 num=6 dir=up days="daily" kind=passenger name="Morning Star" links="Memphis section leaves at Brinkley (ssw_t001m)" note="Morning Star, No. 6, Dallas - Texarkana - St. Louis; a Memphis section leaves at Brinkley."
+#train col=No2 num=2 dir=up days="daily" kind=passenger name="Lone Star" to="Memphis" links="through cars from Shreveport as No. 202 (Table 2)" note="Lone Star, No. 2, Dallas - Texarkana - Memphis."
+mile,station,principal,prov,tz,No5,No1,No6,No2
+0,"St. Louis (Union Station), Mo.",1,MO,C,lv 10.32p,,ar 7.28a,
+4.3,"Valley Junction, Ill.",0,IL,C,10.47p,,7.11a,
+65.8,"Chester, Ill.",1,IL,C,12.24a,,5.15a,
+85.4,"Gorham, Ill.",0,IL,C,12.56a,,4.33a,
+125.4,"Thebes, Ill.",0,IL,C,f1.55a,,f3.25a,
+128.2,"Illmo, Mo.",1,MO,C,2.12a,,3.15a,
+141.0,"Delta, Mo.",1,MO,C,2.34a,,2.34a,
+154.6,"Bell City, Mo.",0,MO,C,f2.59a,,f2.01a,
+162.6,"Avert, Mo.",0,MO,C,f3.13a,,f1.46a,
+168.8,"Idalia, Mo.",0,MO,C,f3.23a,,f1.33a,
+175.8,"Dexter, Mo.",1,MO,C,3.39a,,1.18a,
+184.4,"Bernie, Mo.",0,MO,C,3.51a,,12.59a,
+192.6,"Malden, Mo.",1,MO,C,4.10a,,12.42a,
+200.1,"Campbell, Mo.",1,MO,C,4.27a,,12.22a,
+204.6,"St. Francis, Ark.",0,AR,C,f4.36a,,f12.10a,
+210.3,"Piggott, Ark.",1,AR,C,4.43a,,12.02a,
+213.5,"Greenway, Ark.",0,AR,C,f4.53a,,f11.54p,
+220.3,"Rector, Ark.",0,AR,C,5.08a,,11.42p,
+227.6,"Marmaduke, Ark.",0,AR,C,5.23a,,11.32p,
+238.3,"Paragould, Ark.",1,AR,C,5.50a,,11.14p,
+250.4,"Brookland, Ark.",0,AR,C,f6.12a,,f10.50p,
+259.6,"Jonesboro, Ark.",1,AR,C,ar 6.35a / lv 6.55a,,ar 10.10p / lv 10.35p,
+268.2,"Gibson, Ark.",0,AR,C,f7.07a,,f9.56p,
+272.1,"Otwell, Ark.",0,AR,C,f7.15a,,f9.50p,
+280.2,"Weiner, Ark.",0,AR,C,7.30a,,9.37p,
+284.3,"Waldenburg, Ark.",0,AR,C,f7.38a,,f9.28p,
+289.9,"Fisher, Ark.",0,AR,C,7.50a,,9.19p,
+296.3,"Hickory Ridge, Ark.",0,AR,C,8.04a,,9.08p,
+302.2,"Tilton, Ark.",0,AR,C,f8.15a,,f8.59p,
+307.4,"Fair Oaks, Ark.",1,AR,C,8.27a,,8.51p,
+321.7,"Hunter, Ark.",0,AR,C,8.52a,,8.29p,
+326.8,"Zent, Ark.",0,AR,C,f9.02a,,f8.20p,
+329.1,"Fargo, Ark.",0,AR,C,f9.08a,,f8.16p,
+333.7,"Brinkley, Ark.",1,AR,C,ar 9.30a / lv 10.10a,lv 10.50p,ar 7.43p / lv 8.05p,ar 4.50a
+341.8,"Keevil, Ark.",0,AR,C,f10.20a,,,
+348.8,"Clarendon, Ark.",1,AR,C,10.29a,11.09p,7.14p,4.26a
+355.3,"Roe, Ark.",0,AR,C,f10.49a,,f6.53p,
+361.0,"Ulm, Ark.",0,AR,C,f10.56a,,f6.44p,
+368.1,"Stuttgart, Ark.",1,AR,C,11.12a,11.50p,6.27p,3.49a
+379.0,"Humphrey, Ark.",0,AR,C,f11.29a,,f6.11p,
+385.7,"Wabbaseka, Ark.",0,AR,C,f11.41a,,f6.00p,
+390.2,"Altheimer, Ark.",1,AR,C,f11.50a,,f5.53p,
+394.4,"Rob Roy, Ark.",0,AR,C,f11.58a,,,
+401.9,"Pine Bluff, Ark.",1,AR,C,12.50p,12.55a,5.15p,2.54a
+423.9,"Rison, Ark.",0,AR,C,1.24p,f1.30a,4.32p,f2.15a
+433.9,"Kingsland, Ark.",0,AR,C,1.37p,f1.42a,f4.18p,
+441.5,"Fordyce, Ark.",1,AR,C,1.48p,1.53a,4.06p,1.53a
+447.1,"Thornton, Ark.",0,AR,C,f1.56p,,,
+455.3,"Bearden, Ark.",0,AR,C,2.08p,,3.45p,f1.32a
+471.6,"Camden, Ark.",1,AR,C,2.41p,2.48a,3.18p,1.05a
+491.9,"Stephens, Ark.",0,AR,C,3.11p,f3.20a,2.46p,f12.33a
+502.0,"McNeil, Ark.",1,AR,C,3.29p,3.38a,2.31p,12.19a
+507.2,"Waldo, Ark.",0,AR,C,3.40p,f3.47a,2.21p,f12.09a
+519.2,"Stamps, Ark.",1,AR,C,3.59p,f4.06a,2.03p,11.52p
+523.6,"Lewisville, Ark.",1,AR,C,4.10p,4.25a,1.55p,11.44p
+553.6,"Texarkana, Tex.",1,TX,C,ar 5.10p / lv 5.35p,ar 5.25a / lv 5.50a,ar 12.40p / lv 1.01p,ar 10.30p / lv 10.45p
+566.6,"Redwater, Tex.",0,TX,C,f5.54p,f6.08a,f12.19p,f10.09p
+572.1,"Maud, Tex.",0,TX,C,f6.02p,f6.16a,f12.11p,f10.01p
+585.4,"Bassetts, Tex.",0,TX,C,f6.19p,,,
+596.3,"Naples, Tex.",1,TX,C,6.37p,6.51a,11.38a,9.28p
+600.6,"Omaha, Tex.",0,TX,C,6.45p,6.59a,11.29a,9.19p
+614.4,"Mt. Pleasant, Tex.",1,TX,C,ar 7.05p / lv 7.15p,ar 7.20a / lv 7.30a,ar 11.00a / lv 11.10a,ar 8.45p / lv 9.00p
+623.3,"Winfield, Tex.",0,TX,C,f7.35p,f7.52a,f10.41a,f8.26p
+630.1,"Mt. Vernon, Tex.",0,TX,C,7.46p,8.03a,10.32a,8.17p
+636.5,"Saltillo, Tex.",0,TX,C,f7.54p,f8.12a,f10.23a,
+641.3,"Weaver, Tex.",0,TX,C,f8.01p,f8.18a,f10.17a,
+652.6,"Sulphur Springs, Tex.",1,TX,C,8.20p,8.37a,10.00a,7.40p
+662.7,"Ridgeway, Tex.",0,TX,C,f8.33p,f8.51a,f9.47a,
+671.8,"Commerce, Tex.",1,TX,C,8.47p,9.05a,9.35a,7.14p
+686.2,"Greenville, Tex.",1,TX,C,9.10p,9.31a,9.12a,6.52p
+694.5,"Clinton, Tex.",0,TX,C,f9.25p,f9.48a,f8.53a,f6.31p
+699.7,"Josephine, Tex.",0,TX,C,f9.33p,9.56a,f8.46a,6.23p
+703.8,"Nevada, Tex.",0,TX,C,f9.39p,10.03a,f8.40a,6.16p
+707.4,"Lavon, Tex.",0,TX,C,f9.44p,f10.08a,,f6.09p
+714.6,"Wylie, Tex.",1,TX,C,f9.57p,10.23a,,5.54p
+719.0,"Murphy, Tex.",0,TX,C,,f10.29a,,f5.46p
+724.4,"Plano, Tex.",1,TX,C,10.13p,10.38a,8.06a,5.39p
+729.3,"Renner, Tex.",0,TX,C,,f10.45a,,f5.30p
+733.2,"Addison, Tex.",1,TX,C,f10.25p,f10.51a,,5.25p
+740.7,"University Station, Tex.",0,TX,C,f10.37p,f11.04a,7.41a,5.12p
+746.1,"Dallas (Union Station), Tex.",1,TX,C,ar 10.50p,ar 11.20a,lv 7.30a,lv 5.00p

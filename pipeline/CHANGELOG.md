@@ -4542,3 +4542,18 @@ SP system fixes from Brendan's review:
 ## Version 411 (14 Dec 2026)
 - Prescott & Ogdensburg ferry: times read as Eastern Daylight Saving time (Brendan: likely, the source being an August 14 issue), shown four hours earlier on the Pacific clock
   (was three). Source described correctly: a column in the Ogdensburg Journal marking the company's 100 years of service, with service details (not a notice or timetable).
+
+## Version 412 (15 Dec 2026)
+- New: the Cotton Belt Route (St. Louis Southwestern Railway, SP subsidiary), from Official Guide pages 906 - 907 (Brendan's images): ssw_build.py, timetables_ssw/, drawn as SP,
+  labelled Cotton Belt (13 lines, 45 trains):
+  - Table 1: Nos. 5 / 6 Morning Star St. Louis - Brinkley - Texarkana - Dallas with Memphis sections (unnumbered) joining / leaving at Brinkley; Nos. 1 / 2 Lone Star Memphis -
+    Dallas. Table 2: Nos. 201 / 202 Lewisville - Shreveport. Table 3: Mt. Pleasant - Tyler - Corsicana - Waco (105 / 101 / 106 / 102). Table 4: motor trains 401 / 402 Tyler -
+    Lufkin. Table 6: Malden - Deering - Hornersville - Trumann and the Caruthersville trips (read as one train set alternating days). Tables 7 - 12: the mixed branch trains
+    (Paragould - Blytheville, Addison - Hodge, Waco - Gatesville, Commerce - Sherman, Stuttgart - Gillett, Pine Bluff Shops - North Little Rock Yard; paired numbers as two trains).
+  - Held: Table 5 (day signs to rule on) and Table 6's Rivervale trips (no Rivervale point or track).
+  - Track: Brendan's St. Louis Southwestern KMZ (private traces/ssw/; tools/ssw_import.py), Thebes - Valley Junction on Missouri Pacific track (trackage rights: own mp, a new
+    colour #3A78C2, Claude's pick); Brinkley - Memphis on Brendan's Rock Island trace (own rock); St. Louis by Union Station - Eads Bridge - Relay (the NYC route) and the TRRA to
+    Valley Junction (Brendan: the Eads Bridge over TRRA tracks; 7.4 mi traced, 4.3 printed). Dashed: Memphis (the river crossing) and the last 2.4 km into Dallas Union Terminal.
+  - Shared stations: St. Louis Union Station (the NYC's), Dallas Union Terminal and Waco Union Station (the SP's).
+- The Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the SP ferry, now the Cotton Belt) in the Pacific Electric red, #B22234 (dark
+  #E8707A) (Brendan, 15 Dec 2026; was Black Widow charcoal); the GTFS route colours too (up_build, sp_build, sf_ferry_build rebuilt).

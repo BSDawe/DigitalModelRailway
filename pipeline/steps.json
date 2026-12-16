@@ -1403,6 +1403,36 @@
       "name": "pofc_build",
       "script": "pofc_build.py",
       "inputs": []
+    },
+    {
+      "name": "ssw_build",
+      "script": "ssw_build.py",
+      "needs": [
+        "nyc_build",
+        "sp_build"
+      ],
+      "inputs": [
+        "ab_lines.py",
+        "ab_table.py",
+        "up_lines.py",
+        "places/us/us_cities.csv",
+        "timetables_ssw/ssw_t001.csv",
+        "timetables_ssw/ssw_t001m.csv",
+        "timetables_ssw/ssw_t002.csv",
+        "timetables_ssw/ssw_t003.csv",
+        "timetables_ssw/ssw_t004.csv",
+        "timetables_ssw/ssw_t006.csv",
+        "timetables_ssw/ssw_t006c.csv",
+        "timetables_ssw/ssw_t007.csv",
+        "timetables_ssw/ssw_t008.csv",
+        "timetables_ssw/ssw_t009.csv",
+        "timetables_ssw/ssw_t010.csv",
+        "timetables_ssw/ssw_t011.csv",
+        "timetables_ssw/ssw_t012.csv",
+        "traces/ssw/ssw.geojson",
+        "traces/ssw/ri_little_rock_memphis_brendan.geojson",
+        "traces/ssw/stlouis_eads_approach.geojson"
+      ]
     }
   ]
 }

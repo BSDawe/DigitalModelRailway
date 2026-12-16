@@ -1,0 +1,19 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 2, Lewisville, Plain Dealing and Shreveport (June 2, 1946). Nos. 201 / 202 carry the Lone Star's Shreveport cars (also printed in Table 1's No. 1 / 2 columns). Miles from St. Louis.
+#train col=No201 num=201 dir=down days="daily" kind=passenger links="through cars from No. 1 Lone Star at Lewisville" note="No. 201, Lewisville - Shreveport, with the Lone Star's Shreveport cars."
+#train col=No202 num=202 dir=up days="daily" kind=passenger links="through cars to No. 2 Lone Star at Lewisville" note="No. 202, Shreveport - Lewisville, with the Lone Star's Shreveport cars."
+mile,station,principal,prov,tz,No201,No202
+523.6,"Lewisville, Ark.",1,AR,C,lv 4.30a,ar 11.15p
+528.7,"Kress City, Ark.",0,AR,C,f4.42a,f10.58p
+536.5,"Canfield, Ark.",0,AR,C,f4.54a,f10.46p
+542.5,"Bradley, Ark.",0,AR,C,5.05a,10.37p
+548.1,"Arkana, Ark.",0,AR,C,f5.14a,f10.27p
+553.3,"Bolinger, La.",0,LA,C,f5.22a,f10.19p
+556.2,"Plain Dealing, La.",1,LA,C,5.29a,10.14p
+564.4,"Hughes, La.",0,LA,C,f5.42a,f10.00p
+565.8,"Alden Bridge, La.",0,LA,C,f5.45a,f9.57p
+571.0,"Benton, La.",0,LA,C,f5.57a,f9.48p
+577.8,"Vanceville, La.",0,LA,C,f6.07a,f9.37p
+586.9,"Shreveport, La.",1,LA,C,ar 6.35a,lv 9.10p

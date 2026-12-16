@@ -1,0 +1,16 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 7, Paragould, Hornersville and Blytheville (April, 1948).
+#train col=No389 num=389 dir=down days="ex Sun" kind=mixed note="Mixed No. 389, Paragould - Hornersville - Blytheville."
+#train col=No390 num=390 dir=up days="ex Sun" kind=mixed note="Mixed No. 390, Blytheville - Hornersville - Paragould."
+mile,station,principal,prov,tz,No389,No390
+238.3,"Paragould, Ark.",1,AR,C,lv 7.00a,ar 1.45p
+244.9,"Bard, Ark.",0,AR,C,f7.20a,1.22p
+250.1,"Cardwell, Mo.",0,MO,C,7.40a,1.02p
+252.2,"Arbyrd, Mo.",1,MO,C,7.50a,12.50p
+256.2,"Hollywood, Mo.",0,MO,C,f8.00a,12.40p
+260.4,"Hornersville, Mo.",1,MO,C,8.30a,12.30p
+271.2,"Gosnell, Ark.",0,AR,C,f9.05a,11.25a
+272.2,"Stringer, Ark.",0,AR,C,f9.09a,11.21a
+276.1,"Blytheville, Ark.",1,AR,C,ar 9.30a,lv 11.00a

@@ -1,0 +1,9 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; paragraph daily except Monday; section Sunday only; a Monday, Wednesday and Friday; double dagger Tuesday,
+# Thursday and Saturday; f flag stop; || meal stop. Standard (Central) time.
+# Table 6, the Caraway Junc. - Rivervale rows (June, 1946): Nos. 991 / 992, Tue., Thu., Sat. (worked by No. 294; see ssw_t006.csv).
+#train col=No991 num=991 dir=down days="Tue,Thu,Sat" kind=mixed links="from 294 at Caraway" note="Mixed No. 991, Caraway Junc. - Rivervale."
+#train col=No992 num=992 dir=up days="Tue,Thu,Sat" kind=mixed links="then 294" note="Mixed No. 992, Rivervale - Caraway Junc."
+mile,station,principal,prov,tz,No991,No992
+260.9,"Caraway Junction, Ark.",0,AR,C,lv 7.50a,ar 9.00a
+266.8,"Rivervale, Ark.",1,AR,C,ar 8.25a,lv 8.25a
