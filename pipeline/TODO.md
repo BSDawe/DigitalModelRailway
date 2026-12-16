@@ -66,21 +66,20 @@ Last updated 13 December 2026 (Version 398).
 
 
 
-- [ ] Cotton Belt (St. Louis Southwestern; built V412 from Official Guide pages 906 - 907; SP subsidiary, drawn as SP, labelled Cotton Belt):
-  - HELD, Table 5 (Malden - Lilbourn - New Madrid / Wyatt; transcription to do: timetables_ssw/): the day signs do not fit one train. As printed: No. 160 Malden a7.00 (MWF) -
-    Lilbourn 8.40; Lilbourn a9.10 - New Madrid 9.40; Lilbourn 9.05 (no sign) - Wyatt 11.20. No. 159 Wyatt double-dagger 7.00 (TTS) - Lilbourn 9.05; New Madrid 10.00 (sign
-    unclear, a or double dagger) - Lilbourn 10.20; Lilbourn 10.40 (no sign) - Malden 11.55. Claude's best reading: MWF Malden - Lilbourn - New Madrid and back (reading New Madrid
-    10.00 as a); TTS Wyatt - Lilbourn and back. Brendan to rule.
-  - HELD, Table 6 Caraway Junc. - Rivervale (Nos. 991 / 992, TTS, worked by No. 294): no track or point for Rivervale on file (a trace or point wanted).
-  - Table 6 read as one train set alternating days (MWF No. 293 Malden - Trumann with the Caruthersville trip 292 / 291; TTS No. 294 Trumann - Malden with 296 / 295 and the
-    Rivervale trip): Claude's reading of the signs (only the first time in each column carries one).
-  - St. Louis: built V412 over the Eads Bridge (7.4 mi traced, 4.3 printed); Brendan, 15 Dec 2026: it should be the MacArthur Bridge (queued under Fixes queued).
-  - Memphis: point approximate (Union Station?) and the river crossing from the end of the Rock Island trace (West Memphis) dashed: the station and the bridge (Harahan?) wanted.
-    Rock Island track is drawn in its own red (#A31F34), now close to the SP's.
-  - Stations to confirm: Texarkana (the KMZ piece junction; Union Station?), Shreveport (the Shreveport Branch end; the SP uses the K.C.S. depot: the same?), Lufkin, Corsicana,
-    Athens (Cotton Belt stations kept apart from the SP / T&NO ones of the same names), Hodge (5 printed miles short of Fort Worth), Pine Bluff Shops (at the Pine Bluff piece end),
-    Hornersville (one station for Tables 6 and 7, placed by mileage on Table 6's line). Dallas: Union Terminal, the last 2.4 km dashed (no track on file).
-  - Missouri Pacific colour #3A78C2 (Thebes - Valley Junction trackage rights) is Claude's pick.
+- [ ] Cotton Belt (St. Louis Southwestern; built V412 from Official Guide pages 906 - 907; SP subsidiary, drawn as SP, labelled Cotton Belt). Brendan's answers of 15 Dec 2026,
+  QUEUED for the next revision (with the Memphis, Dallas and St. Louis items under Fixes queued):
+  - Table 5: transcribed (timetables_ssw/ssw_t005.csv, ssw_t005n.csv), still in ssw_build HOLD: take it out at the build. Brendan: Lilbourn - New Madrid is a separate train.
+    Read so: No. 160 Malden - Lilbourn - Wyatt (MWF) and No. 159 Wyatt - Lilbourn - Malden (TTS), one set out one day and back the next; the New Madrid trips unnumbered
+    mixed, MWF both ways (the return's sign read as a; it could be the double dagger).
+  - Rivervale: trace received (private traces/ssw/rivervale_branch_brendan.kml, Caraway Junction - Rivervale, about 5.8 mi, 5.9 printed; its start 160 m from the Caraway piece
+    end). Import it, Caraway Junction and Rivervale at its ends, take ssw_t006r out of HOLD.
+  - Texarkana: Union Station, 33 25 12 N, 94 02 33 W (HAND point).
+  - Shreveport: Union Station (Cotton Belt, SP / T&NO, KCS, L&A, Illinois Central), reached over the Illinois Central (Brendan's trace, private
+    traces/ssw/ic_monroe_shreveport_brendan.kml, Monroe - Shreveport, own ic): the Cotton Belt's Shreveport Branch meets it (8 m) and the SP's station point
+    (SP_SHREVEPORT_KCS_DEPOT_LA, printed "K.C.S. Depot" in the SP table) lies on it (28 m): share that gid. Ask Brendan whether to show it as Shreveport Union Station.
+  - Hodge: right as built (the trains end there; cab service to Fort Worth).
+  - Still to confirm: Lufkin, Corsicana, Athens (Cotton Belt stations kept apart from the SP / T&NO ones), Pine Bluff Shops, Hornersville. Missouri Pacific colour #3A78C2
+    (Claude's pick). Rock Island red (#A31F34) now close to the SP's.
 - [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
   (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,

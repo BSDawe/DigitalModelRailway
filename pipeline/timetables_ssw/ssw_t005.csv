@@ -1,0 +1,23 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; a Monday, Wednesday and Friday; double dagger Tuesday, Thursday and Saturday; f flag stop.
+# Standard (Central) time.
+# Table 5, Malden, Parma, Lilbourn, New Madrid, East Prairie and Wyatt (April, 1948): Malden - Lilbourn - Wyatt. Reading (Brendan, 15 Dec 2026: the Lilbourn - New Madrid
+# trip is a separate train, ssw_t005n.csv): No. 160 Malden (sign a: Mon., Wed., Fri.) - Lilbourn 8.40 a.m., on 9.05 to Wyatt; No. 159 Wyatt (double dagger: Tue., Thu., Sat.)
+# 7.00 a.m. - Lilbourn 9.05, on 10.40 to Malden 11.55: one train set out one day, back the next (as Table 6).
+#train col=No160 num=160 dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed No. 160, Malden - Parma - Lilbourn - East Prairie - Wyatt."
+#train col=No159 num=159 dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed No. 159, Wyatt - East Prairie - Lilbourn - Parma - Malden."
+mile,station,principal,prov,tz,No160,No159
+192.6,"Malden, Mo.",1,MO,C,lv 7.00a,ar 11.55a
+195.9,"Broadwater, Mo.",0,MO,C,f7.15a,f11.45a
+199.8,"Lorwood, Mo.",0,MO,C,f7.32a,f11.33a
+202.1,"Parma, Mo.",1,MO,C,f7.42a,11.25a
+205.4,"Como, Mo.",0,MO,C,f7.57a,f11.07a
+208.6,"Catron, Mo.",0,MO,C,f8.12a,f10.57a
+213.9,"Lilbourn, Mo.",1,MO,C,ar 8.40a / lv 9.05a,ar 9.05a / lv 10.40a
+219.1,"Ristine, Mo.",0,MO,C,f9.27a,f8.46a
+221.0,"La Forge, Mo.",0,MO,C,f9.35a,f8.40a
+223.0,"Farrenburg, Mo.",0,MO,C,f9.44a,f8.33a
+225.5,"Henderson Mound, Mo.",0,MO,C,f9.53a,f8.25a
+232.0,"East Prairie, Mo.",1,MO,C,f10.23a,8.05a
+236.4,"Anniston, Mo.",0,MO,C,f10.43a,f7.30a
+244.6,"Wyatt, Mo.",1,MO,C,ar 11.20a,lv 7.00a

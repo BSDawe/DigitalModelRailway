@@ -1,0 +1,10 @@
+# Official Guide, May 1948, pages 906 - 907: St. Louis Southwestern Railway (Cotton Belt Route; Southern Pacific subsidiary) (Brendan's images, 15 Dec 2026; private repo
+# scans/og1948_ssw/). Signs: * daily; dagger daily except Sunday; a Monday, Wednesday and Friday; double dagger Tuesday, Thursday and Saturday; f flag stop.
+# Standard (Central) time.
+# Table 5, the Lilbourn - New Madrid rows (April, 1948), printed in the No. 160 / 159 columns: a separate train (Brendan, 15 Dec 2026), shown unnumbered. Out Lilbourn
+# a9.10 a.m. (Mon., Wed., Fri.); back New Madrid 10.00 a.m. with a sign read here as a (Mon., Wed., Fri.; it could be the double dagger), Lilbourn 10.20.
+#train col=NMo num="" dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed train Lilbourn - New Madrid (printed in No. 160's column; a separate train)."
+#train col=NMi num="" dir=up days="Mon,Wed,Fri" kind=mixed note="Mixed train New Madrid - Lilbourn (printed in No. 159's column; a separate train; day sign uncertain)."
+mile,station,principal,prov,tz,NMo,NMi
+213.9,"Lilbourn, Mo.",1,MO,C,lv 9.10a,ar 10.20a
+218.8,"New Madrid, Mo.",1,MO,C,ar 9.40a,lv 10.00a
