@@ -4574,3 +4574,11 @@ SP system fixes from Brendan's review:
 - Through trains across the SP family's labels (real_ends JOINT: SP, T&NO, SP of Mexico, SD&AE, NWP, Inter-California, Cotton Belt, Nacozari): the Sunset Limited and the
   Argonaut (Nos. 1, 2, 5, 6) now run through El Paso.
 - State tags: Ark. and Tenn. hidden; the page and station_names lists made the same (Md., D.C., Guat., Salv.).
+
+## Version 414 (16 December 2026): the Hagerstown & Frederick (Potomac Edison), Frederick - Thurmont
+
+- New step hf_build (Brendan, 16 Dec 2026): The Potomac Edison Company, formerly the Hagerstown and Frederick Railway, Frederick - Montevue (Camp Detrick) - Yellow Springs -
+  Lewistown - Catoctin - Thurmont, from the Official Guide, May 1948 (table dated March, 1948; timetables_hf/hf_t001.csv). 14 unnumbered trips: 7 each way (daily, daily except
+  Sunday, Sunday only 9.10 p.m. / 10.40 p.m., Saturday only 10.20 p.m. / 7.05 p.m.). Eastern Standard Time. An electric interurban (kind HF, owner hf), labelled Hagerstown &
+  Frederick; colour #2E7D32 (dark #81C784), Claude's pick. Track and all six station points from Brendan's Potomac_Edison.kmz (traces/hf/hf.geojson): 17.9 mi traced, 17.6
+  printed. Frederick and Thurmont stand alone (no PRR, B&O or Western Maryland on the map yet).

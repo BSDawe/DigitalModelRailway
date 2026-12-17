@@ -1433,6 +1433,14 @@
         "traces/ssw/ri_little_rock_memphis_brendan.geojson",
         "traces/ssw/stlouis_eads_approach.geojson"
       ]
+    },
+    {
+      "name": "hf_build",
+      "script": "hf_build.py",
+      "inputs": [
+        "timetables_hf/hf_t001.csv",
+        "traces/hf/hf.geojson"
+      ]
     }
   ]
 }

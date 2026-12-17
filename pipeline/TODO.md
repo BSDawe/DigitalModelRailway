@@ -76,6 +76,8 @@ Last updated 13 December 2026 (Version 398).
   km 1372, sits 29 mi from Acaponeta and 12.4 from Ruiz against 31 and 11 printed); Mazatlan, Guaymas and Magdalena, Jal. as before (no 1960 point by those names); Corral, La Dura, Del Rio,
   Eldorado and Guadalajara by hand. Nacozari Railroad: the 1951 points (Kilometro 47 left out), miles scaled to the printed 78, intermediate times Claude's estimate; the motor
   buses left out. NdeM green #006847 (dark #5CC79A: Claude's pick). Nogales, Ariz. (SP) and Nogales, Son. (the 1960 point) are 30 m apart: two stations, as asked.
+- [ ] Hagerstown & Frederick (Potomac Edison; built V414, Frederick - Thurmont): colour #2E7D32 is Claude's pick; Frederick - Montevue traces 2.9 mi against 2.3 printed
+  (the Frederick terminal point, or Montevue's); Frederick and Thurmont stand alone until the PRR / B&O and the Western Maryland come in. The Hagerstown lines are not in the Guide table.
 - [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
   (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,

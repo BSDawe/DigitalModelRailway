@@ -1,0 +1,25 @@
+# The Potomac Edison Company (formerly the Hagerstown and Frederick Railway), Frederick - Thurmont (Official Guide, May 1948; table dated March, 1948; Brendan's image,
+# 16 Dec 2026; private repo scans/og1948_hf/). EASTERN STANDARD TIME. Miles as printed from Frederick. No train numbers printed: entered unnumbered ("Train").
+# Signs: * daily; dagger daily except Sunday; section sign Sunday only; k Saturday only. Connections: at Frederick with the Pennsylvania and the B&O; at Thurmont with all
+# Western Maryland trains. An electric interurban. Montevue printed "Montevue (Camp Detrick)".
+#train col=N0655 num=Train dir=down days="ex Sun" kind=passenger note="Frederick 6.55a to Thurmont 7.52a, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=N0920 num=Train dir=down days="ex Sun" kind=passenger note="Frederick 9.20a to Thurmont 10.17a, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=N1230 num=Train dir=down days="daily" kind=passenger note="Frederick 12.30p to Thurmont 1.24p, daily (Potomac Edison; Official Guide, May 1948)."
+#train col=N0415 num=Train dir=down days="ex Sun" kind=passenger note="Frederick 4.15p to Thurmont 5.16p, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=N0610 num=Train dir=down days="daily" kind=passenger note="Frederick 6.10p to Thurmont 7.04p, daily (Potomac Edison; Official Guide, May 1948)."
+#train col=N0910 num=Train dir=down days="Sun" kind=passenger note="Frederick 9.10p to Thurmont 10.04p, Sunday only (Potomac Edison; Official Guide, May 1948)."
+#train col=N1020 num=Train dir=down days="Sat" kind=passenger note="Frederick 10.20p to Thurmont 11.17p, Saturday only (Potomac Edison; Official Guide, May 1948)."
+#train col=S0550 num=Train dir=up days="ex Sun" kind=passenger note="Thurmont 5.50a to Frederick 6.42a, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=S0755 num=Train dir=up days="daily" kind=passenger note="Thurmont 7.55a to Frederick 8.50a, daily (Potomac Edison; Official Guide, May 1948)."
+#train col=S1100 num=Train dir=up days="ex Sun" kind=passenger note="Thurmont 11.00a to Frederick 11.54a, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=S0135 num=Train dir=up days="ex Sun" kind=passenger note="Thurmont 1.35p to Frederick 2.25p, daily except Sunday (Potomac Edison; Official Guide, May 1948)."
+#train col=S0520 num=Train dir=up days="daily" kind=passenger note="Thurmont 5.20p to Frederick 6.10p, daily (Potomac Edison; Official Guide, May 1948)."
+#train col=S0705 num=Train dir=up days="Sat" kind=passenger note="Thurmont 7.05p to Frederick 8.00p, Saturday only (Potomac Edison; Official Guide, May 1948)."
+#train col=S1040 num=Train dir=up days="Sun" kind=passenger note="Thurmont 10.40p to Frederick 11.30p, Sunday only (Potomac Edison; Official Guide, May 1948)."
+mile,station,principal,prov,tz,N0655,N0920,N1230,N0415,N0610,N0910,N1020,S0550,S0755,S1100,S0135,S0520,S0705,S1040
+0,"Frederick, Md.",1,MD,E,lv 6.55a,lv 9.20a,lv 12.30p,lv 4.15p,lv 6.10p,lv 9.10p,lv 10.20p,ar 6.42a,ar 8.50a,ar 11.54a,ar 2.25p,ar 6.10p,ar 8.00p,ar 11.30p
+2.3,"Montevue, Md.",0,MD,E,7.13a,9.34a,12.44p,4.30p,6.23p,9.23p,10.35p,6.30a,8.35a,11.41a,2.13p,5.57p,7.45p,11.16p
+5.3,"Yellow Springs, Md.",0,MD,E,7.21a,9.42a,12.54p,4.40p,6.31p,9.31p,10.45p,6.22a,8.27a,11.34a,2.06p,5.50p,7.37p,11.09p
+10.0,"Lewistown, Md.",0,MD,E,7.33a,9.57a,1.06p,4.54p,6.42p,9.42p,10.56p,6.10a,8.13a,11.22a,1.54p,5.38p,7.25p,10.58p
+14.0,"Catoctin, Md.",0,MD,E,7.43a,10.07a,1.16p,5.06p,6.54p,9.54p,11.06p,5.59a,8.03a,11.10a,1.44p,5.29p,7.15p,10.49p
+17.6,"Thurmont, Md.",1,MD,E,ar 7.52a,ar 10.17a,ar 1.24p,ar 5.16p,ar 7.04p,ar 10.04p,ar 11.17p,lv 5.50a,lv 7.55a,lv 11.00a,lv 1.35p,lv 5.20p,lv 7.05p,lv 10.40p
