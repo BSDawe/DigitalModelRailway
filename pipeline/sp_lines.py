@@ -15,7 +15,9 @@ up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lin
 split = up_lines.split
 ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='B22234', pfx='SP')
 dms = lambda d, m, s: d + m / 60 + s / 3600
-HAND = {('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
+HAND = {('nogales', 'AZ'): (-dms(110, 56, 31.23), dms(31, 19, 59.07), 'Nogales, Ariz., the SP station near the border (Brendan, 15 Dec 2026)', 300),
+        ('shreveport union station', 'LA'): (-93.755141, 32.497117, 'Shreveport Union Station (Cotton Belt, SP (T&NO), KCS, L&A, IC; Brendan, 15 Dec 2026), by the IC track', 300),
+        ('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
         ('dallas union station', 'TX'): (-dms(96, 48, 26.91), dms(32, 46, 33.84), 'Dallas Union Terminal (Union Terminal Co.; SP, T&P, MKT, Frisco, Santa Fe, Rock Island, Burlington, Cotton Belt) (Brendan, 3 Dec 2026)', 500),
         ('new orleans union station', 'LA'): (-90.0775867, 29.9458122, 'New Orleans Union Station, at the end of the Illinois Central approach (Brendan, 3 Dec 2026)', 300),
         ('fort worth union station', 'TX'): (-dms(97, 19, 26.82), dms(32, 44, 57.37), 'Fort Worth Union Station: Santa Fe and SP jointly, also Rock Island and Frisco (Brendan, 3 Dec 2026)', 500),
@@ -100,7 +102,9 @@ def _graph():
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
         for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for f in T('spm', 'spm_mexlist.geojson'):                    # the Southern Pacific of Mexico (MexList, Lowell G. McManus; tools/spm_import.py)
-            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't' if f['properties'].get('est') else 'b', 'est' if f['properties'].get('est') else 'sp')
+            if not f['properties'].get('est'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')     # (the Oso branch placeholder: replaced by Brendan's Quila - Eldorado trace)
+        for fn, own in (('quila_eldorado.geojson', 'sp'), ('ndem_guadalajara.geojson', 'ndem'), ('nacozari.geojson', 'sp')):   # tools/spm_extra_import.py (Brendan, 15 Dec 2026)
+            for f in T('spm', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', own)
         for f in T('up', 'la_union_access.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
@@ -139,15 +143,26 @@ def mex():
             if not st: continue
             n = canon(v['name']); n = re.sub(r'^(heroica|el) ', '', n); n = re.sub(r' (de kino|de hidalgo|del rio)$', '', n)
             _MX.setdefault((n, st), (v['longitude'], v['latitude'], 'town'))
-        for n, pt in json.load(open(os.path.join(HERE, 'traces', 'spm', 'spm_stations.json'))).items():
-            c = canon(n); st = 'SON' if pt[1] > 26.3 else 'SIN' if pt[1] > 22.5 else 'NAY'
-            _MX[(c, st)] = (pt[0], pt[1], 'station')
+        import unicodedata
+        ac = lambda n: canon(unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode())
+        mxst = lambda pt: 'SON' if pt[1] > 26.3 else 'SIN' if pt[1] > 22.6 else 'JAL' if pt[0] > -104.3 else 'NAY'
+        # the FC del Pacifico timetable points (c. 1960, MexList: tools/spm_extra_import.py) and the Nacozari Railroad's (1951), over the town points
+        alias = {'cuidad obregon': 'ciudad obregon', 'emp orendain': 'empalme de orendain', 'emp dist del rio': 'del rio'}
+        for fn in ('fcp_points.json', 'nacozari_points.json'):
+            for n, pt in json.load(open(os.path.join(HERE, 'traces', 'spm', fn))).items():
+                c = ac(n); c = alias.get(c, c)
+                if c in ('morada',): continue      # 1960 km 1372: 29 mi from Acaponeta and 12.4 to Ruiz; printed 31 and 11 in 1948: by its mileage, as before
+                if (c, mxst(pt)) not in _MX or _MX[(c, mxst(pt))][2] == 'town': _MX[(c, mxst(pt))] = (pt[0], pt[1], 'point')
+        # the MexList station buildings come first (Brendan, 15 Dec 2026), and the Nacozari Railroad's station outlines
+        for fn in ('spm_stations.json', 'nacozari_buildings.json'):
+            for n, pt in json.load(open(os.path.join(HERE, 'traces', 'spm', fn))).items():
+                c = ac(n); st = 'SON' if pt[1] > 26.3 else 'SIN' if pt[1] > 22.5 else 'NAY'
+                _MX[(c, st)] = (pt[0], pt[1], 'station')
     return _MX
 MXHAND = {('corral', 'SON'): (-109.9685279, 27.6305526, 'Corral, at the Tonichi branch junction (MexList; Claude)'),
           ('la dura', 'SON'): (-109.5725897, 28.3838022, 'La Dura, 78 mi along the MexList Tonichi branch from Corral (Claude, approximate)'),
-          ('quila', 'SIN'): (-107.1741013, 24.3885984, 'Quila, at the Oso (Eldorado) branch junction (MexList placeholder; Claude)'),
-          ('eldorado', 'SIN'): (-107.2725025, 24.305238, 'Eldorado, the end of the MexList Oso branch placeholder (approximate)'),
-          ('empalme de orendain', 'JAL'): (-103.6361124, 20.7342908, 'Empalme de Orendain, the end of the MexList line (on to Guadalajara: no track on file)'),
+          ('eldorado', 'SIN'): (-107.3712008, 24.3153471, 'Eldorado, the end of Brendan\'s Quila - Eldorado trace'),
+          ('guadalajara', 'JAL'): (-103.3523223, 20.6558969, 'Guadalajara, the Nacionales de Mexico station: the end of Brendan\'s NdeM trace from Empalme de Orendain'),
           ('del rio', 'SON'): (-110.1755266, 31.0750021, 'Del Rio, the Nogales - Cananea - Naco junction (MexList)')}
 def place(name):
     c, st = key(name)
@@ -157,10 +172,10 @@ def place(name):
     if st in MEX:
         t = mex().get((c, st))
         if not t: return None
-        if t[2] == 'station': return (t[0], t[1], 'hand', 600)
+        if t[2] in ('station', 'point'): return (t[0], t[1], 'hand', 600)
         G, nodes, tree = ab_lines.graph('sk:spsys'); d, i = tree.query(ab_lines.fwd(t[0], t[1]))
         if d <= 6000: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'town', 200)     # town centres (geonames), up to 6 km from the line
-        return (t[0], t[1], 'town', 500) if c == 'guadalajara' else None
+        return None
     if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3])
     f = spur_fix().get(gid(name))
     if f: return (f[0], f[1], 'through line', 300)

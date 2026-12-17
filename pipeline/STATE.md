@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 15 December 2026 (Version 412). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 16 December 2026 (Version 413). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -396,6 +396,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 413: the queued fixes: Cotton Belt Memphis, Dallas, MacArthur Bridge, Table 5, Rivervale, Texarkana and Shreveport Union Stations; SP of Mexico to Guadalajara over the NdeM (green), Quila - Eldorado, 1960 station points; the Nacozari Railroad; El Paso through trains; Ark. / Tenn. tags.
 - 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
 - 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
@@ -403,10 +404,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 - 407: M&SC Suburban Division (Montreal - St. Lambert - Montreal South; Greenfield Park - Mackayville; the Mackayville shuttle) from the 1948 Guide line and the April 1951 folder (msc_suburban_build).
 - 406: Cartierville trains unnumbered ("Train"); spur credited to Paul Delamere's file.
-- 405: CN Cartierville short trains (Alexander Rapp's 1950 list as a 1948 stand-in; all stops, motor trains, Mon. - Sat.) on the Delamere spur, electrified (cartierville_build).
-- 404: Cleveland: trains through without a stop bypass the Union Terminal on the lakefront (not electric); terminal tracks in joint livery; "Union Terminal, Cleveland" in full.
-- 403: Toledo south approach (Brendan's trace): the Big Four Fostoria - Toledo and Ohio Central Toledo - Dunbridge no longer straight estimates.
-- 402: Crandic terminals: Cedar Rapids at the end of Brendan's approach trace (via Alexander Rapp), Iowa City at his point.
 - 401: FDDM&S Des Moines approach on Brendan's trace (after Alexander Rapp, CERA Bulletin 114).
 - 400: FDDM&S Des Moines terminal at the post-1933 station (the Des Moines Western freight house, Brendan's point).
 - 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.

@@ -108,7 +108,9 @@ NUM_JOINS = {('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (Jam
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
-JOINT = (CPF, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
+# the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
+JOINT = (CPF, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF)   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):

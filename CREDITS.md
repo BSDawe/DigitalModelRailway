@@ -33,6 +33,7 @@ the page.
 - CN Cartierville short trains (Montreal) and the Fort Dodge, Des Moines & Southern and Crandic terminal approaches: **Alexander Rapp** (his list of a 1950 CN Montreal suburban timetable; his reading of CERA Bulletin 114, "Iowa Trolleys", 1975).
 - Montreal & Southern Counties Suburban Division: the April 1951 M&SC public timetable posted by **D. J. Gagnon** on Rolly Martin Country ([post](https://rollymartincountry.blogspot.com/2022/02/nyc-m-public-timetables-1924-1951.html)).
 - Liberty Bell Route (Lehigh Valley Transit): **Mike Szilagyi**'s map "Liberty Bell High Speed Line" ([Google My Maps](https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc)).
+- Southern Pacific of Mexico and Nacozari Railroad: track, station buildings and timetable points (FC del Pacifico 1960, Nacozari 1951) from **MexList**, by Lowell G. McManus ([maps](https://www.mexlist.com/maps.htm)).
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 
 ## Places and water

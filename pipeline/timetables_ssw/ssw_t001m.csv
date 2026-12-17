@@ -8,6 +8,6 @@
 #train col=No6m num=Train dir=up days="daily" kind=passenger links="Memphis section of No. 6 Morning Star, leaves it at Brinkley" note="Memphis section of No. 6 Morning Star, Brinkley - Memphis (from No. 6 from Dallas and Texarkana)."
 #train col=No2 num=2 dir=up days="daily" kind=passenger name="Lone Star" from="Dallas" note="Lone Star, No. 2, Dallas - Texarkana - Brinkley - Memphis."
 mile,station,principal,prov,tz,No1,No5m,No6m,No2
-0,"Memphis, Tenn.",1,TN,C,lv 9.10p,lv 8.25a,ar 9.50p,ar 6.45a
+0,"Memphis (Union Station), Tenn.",1,TN,C,lv 9.10p,lv 8.25a,ar 9.50p,ar 6.45a
 44.8,"Forrest City, Ark.",1,AR,C,10.11p,f9.21a,f8.32p,f5.32a
 69.0,"Brinkley, Ark.",1,AR,C,ar 10.45p,ar 9.55a,lv 7.58p,lv 4.53a

@@ -4557,3 +4557,20 @@ SP system fixes from Brendan's review:
   - Shared stations: St. Louis Union Station (the NYC's), Dallas Union Terminal and Waco Union Station (the SP's).
 - The Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the SP ferry, now the Cotton Belt) in the Pacific Electric red, #B22234 (dark
   #E8707A) (Brendan, 15 Dec 2026; was Black Widow charcoal); the GTFS route colours too (up_build, sp_build, sf_ferry_build rebuilt).
+
+## Version 413 (16 December 2026): the queued fixes
+
+- Cotton Belt (ssw_build): Memphis Union Station over Brendan's Memphis Union Station Co. trace (own union), replacing the dashed river crossing; Dallas Union Terminal over
+  his access trace (own sp), replacing the dashed 2.4 km; St. Louis by the MacArthur Bridge (Brendan), not the Eads Bridge: Union Station - TRRA - MacArthur Bridge - Alton &
+  Southern yard, then 0.5 mi dashed to Valley Junction (4.8 mi, 4.3 printed; no longer forced). Table 5 built (Nos. 159 / 160 Malden - Lilbourn - Wyatt; the Lilbourn - New
+  Madrid mixed as a separate train); the Rivervale branch on Brendan's trace (Nos. 991 / 992); Texarkana Union Station (Brendan's point); Shreveport Union Station, reached
+  over Brendan's Illinois Central Monroe - Shreveport trace (own ic), shared with the SP (T&NO) Table 73, whose "K.C.S. Depot" now reads Union Station. tools/ssw_import.py
+  writes traces/ssw/stlouis_approach.geojson and ssw_brendan.geojson.
+- SP of Mexico (sp_lines, sp_build): on to Guadalajara over Brendan's Nacionales de Mexico trace from Empalme de Orendain (own ndem, a new colour, Mexican-flag green #006847);
+  the Quila - Eldorado branch on Brendan's trace (the MexList placeholder dropped); station points from the 1960 FC del Pacifico timetable points (32 stations), the MexList
+  station buildings first (8); Morada by its printed mileage. Nogales, Ariz. at Brendan's point, apart from Nogales, Son. tools/spm_extra_import.py.
+- Nacozari Railroad (spm_t006, drawn as SP, labelled Nacozari Railroad): the unnumbered mixed trains of the March 1948 notice, Nacozari - Agua Prieta Mon / Thu, back Tue / Fri,
+  all stops at the 1951 timetable points, intermediate times estimated; on the MexList track (77.4 mi traced, 78 printed).
+- Through trains across the SP family's labels (real_ends JOINT: SP, T&NO, SP of Mexico, SD&AE, NWP, Inter-California, Cotton Belt, Nacozari): the Sunset Limited and the
+  Argonaut (Nos. 1, 2, 5, 6) now run through El Paso.
+- State tags: Ark. and Tenn. hidden; the page and station_names lists made the same (Md., D.C., Guat., Salv.).

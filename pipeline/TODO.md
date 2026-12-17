@@ -67,19 +67,15 @@ Last updated 13 December 2026 (Version 398).
 
 
 - [ ] Cotton Belt (St. Louis Southwestern; built V412 from Official Guide pages 906 - 907; SP subsidiary, drawn as SP, labelled Cotton Belt). Brendan's answers of 15 Dec 2026,
-  QUEUED for the next revision (with the Memphis, Dallas and St. Louis items under Fixes queued):
-  - Table 5: transcribed (timetables_ssw/ssw_t005.csv, ssw_t005n.csv), still in ssw_build HOLD: take it out at the build. Brendan: Lilbourn - New Madrid is a separate train.
-    Read so: No. 160 Malden - Lilbourn - Wyatt (MWF) and No. 159 Wyatt - Lilbourn - Malden (TTS), one set out one day and back the next; the New Madrid trips unnumbered
-    mixed, MWF both ways (the return's sign read as a; it could be the double dagger).
-  - Rivervale: trace received (private traces/ssw/rivervale_branch_brendan.kml, Caraway Junction - Rivervale, about 5.8 mi, 5.9 printed; its start 160 m from the Caraway piece
-    end). Import it, Caraway Junction and Rivervale at its ends, take ssw_t006r out of HOLD.
-  - Texarkana: Union Station, 33 25 12 N, 94 02 33 W (HAND point).
-  - Shreveport: Union Station (Cotton Belt, SP / T&NO, KCS, L&A, Illinois Central), reached over the Illinois Central (Brendan's trace, private
-    traces/ssw/ic_monroe_shreveport_brendan.kml, Monroe - Shreveport, own ic): the Cotton Belt's Shreveport Branch meets it (8 m) and the SP's station point
-    (SP_SHREVEPORT_KCS_DEPOT_LA, printed "K.C.S. Depot" in the SP table) lies on it (28 m): share that gid, and show it as Union Station, Shreveport (Brendan, 15 Dec 2026: a union station; rename the SP's "K.C.S. Depot" display name too).
-  - Hodge: right as built (the trains end there; cab service to Fort Worth).
+  Done V413: Table 5 (Nos. 159 / 160 and the New Madrid mixed), Rivervale, Texarkana and Shreveport Union Stations, Memphis and Dallas access, the MacArthur Bridge.
   - Still to confirm: Lufkin, Corsicana, Athens (Cotton Belt stations kept apart from the SP / T&NO ones), Pine Bluff Shops, Hornersville. Missouri Pacific colour #3A78C2
-    (Claude's pick). Rock Island red (#A31F34) now close to the SP's.
+    (Claude's pick). Rock Island red (#A31F34) now close to the SP's. Dallas Union Terminal access drawn as Cotton Belt track (own sp): or Union Terminal (joint)?
+    Lewisville - Texarkana Union Station traces 27.8 mi against 30.0 printed. St. Louis: Union Station - MacArthur Bridge - Alton & Southern yard 4.3 mi of TRRA track,
+    then 0.5 mi dashed to Valley Junction (no track on file between the A&S yard end and the Missouri Pacific): 4.8 mi in all, 4.3 printed.
+- [ ] SP of Mexico and the Nacozari Railroad (built V413): the 1960 FC del Pacifico points place 32 of the 1948 stations, the MexList buildings 8; Morada by its printed mileage (the 1960 point,
+  km 1372, sits 29 mi from Acaponeta and 12.4 from Ruiz against 31 and 11 printed); Mazatlan, Guaymas and Magdalena, Jal. as before (no 1960 point by those names); Corral, La Dura, Del Rio,
+  Eldorado and Guadalajara by hand. Nacozari Railroad: the 1951 points (Kilometro 47 left out), miles scaled to the printed 78, intermediate times Claude's estimate; the motor
+  buses left out. NdeM green #006847 (dark #5CC79A: Claude's pick). Nogales, Ariz. (SP) and Nogales, Son. (the 1960 point) are 30 m apart: two stations, as asked.
 - [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
   (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,
@@ -92,50 +88,6 @@ Last updated 13 December 2026 (Version 398).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- [ ] El Paso through trains (Brendan, 15 Dec 2026: "shouldn't the Argonaut run through El Paso?"; queued). They run over the El Paso track but in two pieces each, not
-  joined at Union Station, El Paso: No. 5 Argonaut (spsys007a New Orleans - El Paso | spsys867bdouglas El Paso - Tucson), No. 6 (spsys868jlordsburg | spsys010a), and the
-  Sunset Limited Nos. 1 / 2 the same way. Cause (Claude, checked): not the hub rule (real_ends HUBS is Montreal only, the CN re-used numbers, as Brendan says it should be)
-  but the railway labels: Tables 7 / 10 are labelled Texas & New Orleans, Tables 867 / 868 Southern Pacific, and real_ends joins different labels only for the pairs in
-  JOINT. Fix: add {'Southern Pacific', 'Texas & New Orleans'} to JOINT (both SP; El Paso and wherever else T&NO and SP pieces meet), list the new joins, reassemble (no
-  step rebuild). Consider the other SP labels at the same time (NWP, SD&AE, SP of Mexico, the Cotton Belt).
-- [ ] Nacozari Railroad Co. (Ferrocarril de Nacozari, SP subsidiary in Mexico; Brendan, 15 Dec 2026; queued with the SPdeM items, NOT built). Source: Official Guide notice,
-  March 1948 (private scans/og1948_spm/nacozari_og1948_03.png), Mountain time: Nacozari - Agua Prieta, 78 miles. Mixed trains only (the motor buses left out, sign double
-  dagger): leave Nacozari 8.00 a.m. Mon. and Thu. (sign a), arrive Agua Prieta 12.59 p.m.; leave Agua Prieta 1.00 p.m. Tue. and Fri. (sign d), arrive Nacozari 5.55 p.m.
-  Unnumbered ("Mixed"); all stops (Brendan, 15 Dec 2026), the intermediate times estimated by distance (shown est.). Track: private traces/spm/FC_de_Nacozari.kmz (MexList: active and
-  inactive pieces Agua Prieta - Nacozari; leave out the "DELETE PIECE" one; a "line change details unknown" piece near Hidalgo), station buildings at Agua Prieta, Fronteras,
-  Esqueda, Nacozari (first, as for the SPdeM); the 1951 Horario No. 32 points (FC_de_Nacozari_txt_horario.kmz: 15, km 0 Agua Prieta to 123.2 Nacozari = 76.6 mi) for the rest.
-  Drawn as SP (own sp), labelled Nacozari Railroad. Agua Prieta faces Douglas, Ariz. (the SP Douglas line is on the map).
-- [ ] Nogales, Ariz., SP station (Brendan, 15 Dec 2026; queued with the SPdeM items): 31 19 59.07 N, 110 56 31.23 W (31.333075, -110.942008): a HAND point in sp_lines
-  (('nogales', 'AZ')). Both Nogales stations, Arizona and Sonora, were close to the border (the 1960 file's NOGALES 0 is at -110.94224, 31.33276, 30 m away: the Sonora one?
-  check which name the tables print on each side).
-- [ ] SP of Mexico station points (Brendan, 15 Dec 2026; queued with the SPdeM items): private traces/spm/FC_del_Pacifico_txt_horario.kmz, from the MexList file: 264 station
-  points of the FC del Pacifico timetables Horario No. 4 of 17 Dec 1960 (Division de Sonora: Nogales, Hermosillo, Empalme, Naco, Del Rio, Huatabampo districts; Division de
-  Sinaloa: ... San Blas), named "NAME km" (e.g. "HERMOSILLO 276"). Later than 1948 (after the sale to the NdeM) but the stations likely at the SPdeM points (Brendan). Use them
-  as the SPdeM station points in sp_lines (place(): ahead of the geonames town points), matched by name with the km dropped, but the 11 MexList station buildings already on file
-  (spm_stations.json) come first where they make sense: Brendan, 15 Dec 2026, they are more accurate to the SPdeM's state. The 1960 file also holds wyes, junctions, control
-  points and other railway places: match only the timetable stations, not every point;
-  snapped to the track; list the 1948 stations they do not match (renamed or closed by 1960) and check the km against the printed miles.
-- [ ] SP of Mexico Quila - Eldorado branch (Brendan, 15 Dec 2026; queued with the Guadalajara item): trace received, private traces/spm/spm_quila_eldorado.kml (about 22 km,
-  from Eldorado, -107.371, 24.315, to the main line near Quila, -107.212, 24.440). It replaces the MexList placeholder (sp_lines MXHAND 'quila' / 'eldorado', the 'Oso
-  branch placeholder' 6 km off): Eldorado at the trace start, Quila where the trace meets the main line (check); own sp.
-- [ ] SP of Mexico into Guadalajara (Brendan, 15 Dec 2026; queued): trace received, private traces/spm/ndem_orendain_guadalajara.kml ("FC del Pacifico", Guadalajara - Empalme
-  Orendain, 36 km; its notes cite Garma Franco 1988 and Signor & Kirchner 1987), from the end of the MexList line (MXHAND 'empalme de orendain') to the NdeM Guadalajara station
-  (its end, -103.3523, 20.6559). NdeM track used by the SPdeM: own ndem, a new colour, Mexican-flag green (#006847). Add it to the sk:spsys graph (sp_lines), Guadalajara at
-  the trace end, and run the SPdeM trains on to Guadalajara where the tables print it; rerun sp_build (about 7 min).
-- [ ] Cotton Belt into Memphis Union Station (Memphis Union Station Co.; Brendan, 15 Dec 2026: "don't build yet"). Trace RECEIVED: private
-  traces/ssw/memphis_union_station_access_brendan.kml, the Memphis joint railway access from Union Station (its start, -90.05560, 35.13245: the station point) west across the
-  river to West Memphis (its end, -90.10510, 35.14675, beside the end of his Rock Island trace). At the build: import it in tools/ssw_import.py (owner union, joint track),
-  move HAND Memphis to the trace start, drop the dashed Memphis link in ssw_build LINKS, rerun ssw_build.
-- [ ] Cotton Belt into Dallas Union Terminal (Brendan, 15 Dec 2026, "queue"): trace RECEIVED, private traces/ssw/dallas_union_terminal_access_brendan.kml (2.6 km, from the end
-  of the Mississippi Rails Dallas - Addison piece to Union Terminal, ending 16 m from the SP_DALLAS_UNION_STATION_TX point). At the build: import it in tools/ssw_import.py,
-  drop the dashed Dallas link in ssw_build LINKS (Dallas then all solid), rerun ssw_build. Owner: sp unless Brendan says it was Union Terminal Co. track (union).
-- [ ] Cotton Belt into St. Louis by the MacArthur Bridge, not the Eads Bridge (Brendan, 15 Dec 2026: "queue this up for the next revision"; he had said Eads). Rebuild
-  traces/ssw/stlouis_eads_approach.geojson in tools/ssw_import.py (rename it): Union Station - the TRRA west approach - MacArthur Bridge - "Alton & Southern Yard to McArthur
-  Bridge" (traces/nyc/trra_stlouis.geojson, its east end at -90.1465, 38.5976, beside Valley Junction) - Valley Junction; check the traced miles against the 4.3 printed (the
-  Eads route came to 7.4) and drop the ssw_t001 FORCE if it fits; rerun ssw_build. Update the V412 notes (ssw_build docstring, CHANGELOG, the TODO Cotton Belt item, sources).
-- [ ] State tags (Brendan, 15 Dec 2026: with the next fix; NOT "ask first"): the Cotton Belt shows ", Ark." and ", Tenn." on the page (the standing rule: tags stay in the data,
-  hidden on the page). Add Ark and Tenn to BOTH lists, shortName in page_template.html and TAG in station_names.py, and bring the two lists into line (the page list has Md,
-  Guat, Salv that TAG lacks; TAG has D.C. and Alaska ordering differences). Page and assembly only (no step rebuild).
 - [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
   different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
   - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;

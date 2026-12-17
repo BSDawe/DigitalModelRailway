@@ -2,14 +2,13 @@
 timetables_ssw/. Drawn as SP (owner sp, the SP colour), labelled Cotton Belt, like the T&NO. Machinery: ab_lines.py (as sp_build.py), with its own track graph 'sk:ssw':
   traces/ssw/ssw.geojson (tools/ssw_import.py from Brendan's St_Louis_Southwestern.kmz; Thebes - Valley Junction is Missouri Pacific track, SSW trackage rights: own mp);
   traces/ssw/ri_little_rock_memphis_brendan.geojson (Rock Island, Brinkley - Memphis trackage rights: own rock; Brendan's trace);
-  traces/ssw/stlouis_eads_approach.geojson (Union Station - Eads Bridge - Relay, the NYC's route, already drawn; Relay - Valley Junction over the TRRA: Brendan, "Cotton Belt
-  trains to St. Louis use the Eads bridge over Terminal Railroad Association tracks");
+  traces/ssw/stlouis_approach.geojson (Union Station - MacArthur Bridge - Alton & Southern yard over the TRRA, Brendan 15 Dec 2026; 0.5 mi dashed on to Valley Junction);
+  traces/ssw/ssw_brendan.geojson (Brendan's Memphis Union Station Co. access, Dallas Union Terminal access, Rivervale branch, and the Illinois Central Monroe - Shreveport);
   and track already on the map near Dallas Union Terminal and Waco Union Station (small penalty).
 Stations: SSW_<name>_<state>; shared with stations on the map: St. Louis Union Station (the NYC's), Dallas Union Terminal and Waco Union Station (the SP's). Points: by hand
 (HAND), else a station already on the map, else a named piece end of the KMZ ("Texarkana to Pine Bluff"), else the U.S. Cities town point snapped to the track (3.5 km),
 else by printed mileage. Central time as printed, shown two hours earlier (Pacific).
-Held: Table 5 (Malden - Lilbourn - New Madrid / Wyatt): its day signs do not fit together; Table 6's Caraway Junc. - Rivervale trips: no track or point for Rivervale
-(TODO.md: Brendan). Dashed estimates: Memphis (the river crossing from the end of the Rock Island trace), Dallas (2.4 km into Union Terminal)."""
+Shared too: Shreveport Union Station (the SP's Table 73 station). Texarkana Union Station and Memphis Union Station by Brendan's points. Nothing held (V413)."""
 import json, os, re
 import ab_lines, up_lines
 from ab_lines import build, trace, report
@@ -20,12 +19,15 @@ up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lin
 split = up_lines.split
 ab_lines.RAILS['ssw'] = dict(kind='SP', label='Cotton Belt', own='sp', agency='SSW', color='B22234', pfx='SSW')
 SHARE = {('st louis union station', 'MO'): 'NYC_ST_LOUIS_UNION_STATION_MO', ('dallas union station', 'TX'): 'SP_DALLAS_UNION_STATION_TX',
-         ('waco union station', 'TX'): 'SP_WACO_UNION_STATION_TX'}
+         ('waco union station', 'TX'): 'SP_WACO_UNION_STATION_TX',
+         ('shreveport union station', 'LA'): 'SP_SHREVEPORT_UNION_STATION_LA'}   # Brendan: Shreveport Union Station (Cotton Belt, SP (T&NO), KCS, L&A, IC), reached over the IC
 HAND = {('valley jct', 'IL'): (-90.15564, 38.59733, 'Valley Junction, where the Cotton Belt (over the Missouri Pacific from Thebes) meets the TRRA (Mississippi Rails / TRRA piece ends)', 300),
-        ('memphis', 'TN'): (-90.0530, 35.1340, 'Memphis (Claude, approximate: Union Station, Calhoun Street; station and the river crossing to be confirmed)', 2500),
-        ('hodge', 'TX'): (-97.313013, 32.81134, 'Hodge, 5 printed miles short of Fort Worth on the Mississippi Rails Commerce - Fort Worth line (Claude, approximate)', 800),
+        ('memphis union station', 'TN'): (-90.05559690, 35.13245285, 'Memphis Union Station, the end of Brendan\'s Memphis Union Station Co. access trace', 300),
+        ('hodge', 'TX'): (-97.313013, 32.81134, 'Hodge, 5 printed miles short of Fort Worth on the Mississippi Rails Commerce - Fort Worth line (Claude, approximate; Brendan: cab service on to Fort Worth)', 800),
         ('north little rock yard', 'AR'): (-92.2506359, 34.7636700, 'North Little Rock Yard, the end of the Altheimer - Little Rock line (Mississippi Rails piece end)', 600),
-        ('shreveport', 'LA'): (-93.7440566, 32.5127014, 'Shreveport, the end of the Mississippi Rails Shreveport Branch (Claude, approximate: which station the Cotton Belt used to be confirmed)', 600)}
+        ('texarkana union station', 'TX'): (-94.0425, 33.42, 'Texarkana Union Station (Brendan, 33 25 12 N 94 2 33 W)', 600),
+        ('caraway jct', 'AR'): (-90.31948, 35.75635, 'Caraway Junction, the start of Brendan\'s Rivervale branch trace', 300),
+        ('rivervale', 'AR'): (-90.34085, 35.6749, 'Rivervale, the end of Brendan\'s Rivervale branch trace', 300)}
 NOTOWN = set()
 def key(name):
     n, st = split(name); return canon(n), st
@@ -56,7 +58,8 @@ def _graph():
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
         for f in T('ssw', 'ssw.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', f['properties']['own'])
         for f in T('ssw', 'ri_little_rock_memphis_brendan.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'rock')
-        for f in T('ssw', 'stlouis_eads_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
+        for f in T('ssw', 'stlouis_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
+        for f in T('ssw', 'ssw_brendan.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
         for pts, own in LINKS: add(ab_lines._xy(pts), 1.0, 't', own)
         for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:       # track already drawn at Dallas and Waco
             if L.get('water') or L.get('ocean') or L['key'].startswith(('ssw', 'ter')): continue
@@ -69,8 +72,7 @@ def _graph():
                         if len(cur) > 1: add(ab_lines._xy(cur), 1.05, 't', 'none')
                         cur = []
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
-LINKS = [([[-90.10397130682141, 35.14648329623215], [-90.0530, 35.1340]], 'est'),      # Memphis: the end of Brendan's Rock Island trace (West Memphis) to the station: the river crossing (dashed estimate)
-         ([[-96.81506238094056, 32.797398342975], [-96.80849, 32.77604]], 'est'),      # Dallas: the end of the Mississippi Rails Dallas - Addison piece to Union Terminal (dashed estimate)
+LINKS = [([[-90.10510, 35.14675], [-90.10397130682141, 35.14648329623215]], 'union'),     # Memphis: Brendan's Union Station access trace end to the end of his Rock Island trace (~105 m)
          ([[-90.3174459150857, 35.7589176989132], [-90.31830684425461, 35.757384085498]], 'sp')]   # Caraway: the BL&AS piece end to the Lunsford - Caraway piece (190 m)
 ab_lines.EXT_GRAPH['sk:ssw'] = _graph()
 def place(name):
@@ -95,8 +97,8 @@ class _GS(type(ab_lines.EXT_GID)):
 ab_lines.EXT_GID = _GS(ab_lines.EXT_GID)
 TZ = ' Shown in Pacific Standard time, two hours earlier than the Central time printed.'
 LABEL = 'Cotton Belt'
-FORCE = {'ssw_t001': (('St. Louis (Union Station), Mo.', 'Valley Junction, Ill.'),)}   # over the Eads Bridge and the TRRA: 7.4 mi traced, 4.3 printed
-HOLD = {'ssw_t005', 'ssw_t006r'}     # Table 5: day signs to rule on; Rivervale: no track or point on file (TODO.md)
+FORCE = {}   # the MacArthur Bridge approach traces 4.8 mi, 4.3 printed: no longer forced
+HOLD = set()
 def spec(stem):
     import ab_table
     fn = os.path.join('timetables_ssw', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']
