@@ -2,7 +2,7 @@
 
 One list for the Digital Model Railway: questions for Brendan, material he is to supply, and work for Claude. It merges OPEN_QUESTIONS.md with the TO DO lists that were kept in STATE.md (the last of them: "TO DO (1 November 2026)"), as Brendan asked on 9 Nov 2026.
 Ideas not yet planned are in IDEAS.md. Claude adds items as they come up. When one is answered or done, it moves to TODO_DONE.md ("Done and answered") with the date. Each open item says what the build does in the meantime. Version tags (V143) say when an item was raised.
-Last updated 13 December 2026 (Version 398).
+Last updated 17 December 2026 (Version 414; interurban list added).
 
 ## Decisions for Brendan
 - (none open)
@@ -57,12 +57,6 @@ Last updated 13 December 2026 (Version 398).
   x daily except Saturdays, s Sundays and holidays); the northbound side is only partly in the photographs (a cover-side strip, trips 26 - 31 and 57 - 62). (2) A track KMZ,
   Liberty_Bell_High_Speed_Line.kmz (private repo traces/lvt/; source: Mike Szilagyi's Google My Map "Liberty Bell High Speed Line", the same map as the KML already on file, https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc; credit him): the Liberty Bell High Speed Line, Allentown - Norristown (40.7 mi), the Allentown
   street trackage (0.9 mi), the Aineyville viaduct, and 50-odd point placemarks (stations: Summit Lawn, Quakertown, Perkasie, Sellersville, Telford, Hatfield, Lansdale ...; car barns, bridges).
-- [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
-  its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
-  Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,
-  passenger service resumed June 1946; Salt Lake City depot at 10th West and North Temple after 1934; electric from August 4, 1919, the last electric passenger train August 16, 1951
-  (the overview says 1952), later a gas-electric unit; summer excursions into the 1950s. No 1948 schedule or season dates on the page (the 1933 - 34 seasons ran Decoration Day to Labor Day):
-  a timetable is still wanted.
 
 
 
@@ -115,6 +109,53 @@ Last updated 13 December 2026 (Version 398).
   Barbados, St. Vincent, Grenada, Port of Spain, Georgetown; also calls Dominica, Montserrat, Martinique and Guadeloupe as cargo offers. No dates: like the other ocean sailings
   (draw to the edge of the water file), a dated July 1948 sailing is needed (Montreal Gazette / Halifax shipping columns, with the Lady boats).
 - [ ] Seattle - Portland pool: the GN / NP / UP split of the trains is from the August 1952 Official Guide (V209); confirm for 1948 (Official Guide car-service lists).
+
+## Interurbans (Brendan's scope list, 17 Dec 2026)
+Brendan's list of the interurbans still running in 1948, with the year each closed. "To add" = in scope, to build when material is in hand; "Check" = whether it ran in
+1948 or whether it is in scope is still open. Streetcar and city lines stay out unless Brendan rules a line in.
+Drawn: B.C. Electric (Fraser Valley, Central Park, Steveston; Victoria - Saanich closed in the 1920s, out), Grand River, Lake Erie & Northern, London & Port Stanley,
+Niagara, St. Catharines & Toronto (interurban routes only: Niagara Falls city lines ended 1947, St. Catharines city lines May 1948), Montreal & Southern Counties, Quebec Railway,
+Light & Power (Montmorency), Hershey (Cuba), Lehigh Valley Transit, Hagerstown & Frederick (Frederick - Thurmont, to 20 Feb 1954; the Hagerstown lines ended 1947), Baltimore &
+Annapolis, North Shore Line, CA&E, South Shore Line, Illinois Terminal, FDDM&S, WCF&N, Crandic, DM&CI, Charles City Western, Texas Electric, Bamberger, Portland Traction,
+Pacific Electric, Key System (transbay).
+### To add
+- [ ] Philadelphia Suburban Transportation (Red Arrow): the Norristown line (still runs) and the West Chester line (to about 1954).
+- [ ] Lackawanna & Wyoming Valley (the Laurel Line), Scranton - Wilkes-Barre (to about 1952).
+- [ ] West Penn Railways (to about 1952).
+- [ ] Pittsburgh Railways: the Washington and Charleroi lines (to about 1953; arguably suburban).
+- [ ] Milwaukee Electric: the Hales Corners and Waukesha lines (to 1951; Brendan: "pain in the neck").
+- [ ] Shaker Heights Rapid Transit (still runs; suburban / rapid transit: scope call).
+- [ ] Sand Springs Railway, Oklahoma (to about 1955; suburban: scope call).
+- [ ] Denver & Intermountain, the Golden line (to 1950).
+- [ ] Hudson & Manhattan (still runs as PATH): in the Official Guide, so it counts (Brendan).
+- [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
+  its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
+  Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,
+  passenger service resumed June 1946; Salt Lake City depot at 10th West and North Temple after 1934; electric from August 4, 1919, the last electric passenger train August 16, 1951
+  (the overview says 1952), later a gas-electric unit; summer excursions into the 1950s. No 1948 schedule or season dates on the page (the 1933 - 34 seasons ran Decoration Day to Labor Day):
+  a timetable is still wanted.
+### Check (did it run in 1948; in scope?)
+- [ ] North Yonge Railways, Toronto - Richmond Hill (TTC; to 1948): still running at the end of 1948? (Wabash and Pere Marquette: no passenger service in Canada in 1948; Brendan.)
+- [ ] Sudbury - Copper Cliff Suburban (to about 1950): suburban, scope call.
+- [ ] Montreal Tramways suburban / radial routes with long private right of way (Brendan, 13 Dec 2026; from a Gemini summary, so every claim below is UNVERIFIED until a
+  real source confirms it): four of five said still running in 1948 (Bout-de-l'Ile already buses): Cartierville (Route 17; Snowdon Loop - Cartierville - Belmont Park,
+  cut back to Garland Terminus May 1949), Lachine (Route 91; private right of way to Broadway and 44th Avenue; western end cut 1954, line closed June 1957), Sault-au-Recollet
+  and Montreal-Nord (Route 24; parts to August 1959), Mountain line (Route 11, summer only, over Mount Royal, with Route 93 Remembrance). Links Gemini gave (not checked):
+  newdavesrailpix.com (91 Lachine west end), communitystories.ca (the 24 Millen - Sault line), a Reddit thread on the 1948 system, Pinterest and Facebook posts.
+  Needed: track (Paul Delamere's Canadian Electric Railway Mapping Project may cover Montreal Tramways), a 1948 source for each route's service (timetable or headways),
+  and a ruling on scope (streetcars are out of scope so far; these would come in as interurbans, like the Montreal & Southern Counties).
+- [ ] Mexico City - Xochimilco (survives as light rail) and Mexico City - Tlalpan (to the 1970s - 80s; with Xochimilco the last lines left after 1979): the 1948 service.
+- [ ] Mexico City - Tacuba, San Angel, Guadalupe (La Villa), Tacubaya: which still ran in 1948. Mexico is the least verified part of the list.
+- [ ] Ferrocarril Electrico de Lerdo a Torreon (Durango / Coahuila): streetcars dropped about 1940; Torreon - Lerdo to 1953?
+- [ ] Tampico - Playa Miramar (to 1974; long private right of way).
+- [ ] Kingston, Jamaica: Constant Spring and Rockfort Gardens lines (closed between May and August 1948: running in the target week?).
+- [ ] Port of Spain, Trinidad (1941 - 1950?).
+- [ ] Piedmont & Northern, N.C. / S.C. (passenger end 1951 or 1954: check).
+- [ ] Youngstown & Suburban, Ohio (about 1948 - 49: check the month).
+- [ ] Arkansas Valley Interurban, Kansas (about 1948: check the month).
+- [ ] Houston North Shore, Texas (discontinued 1948: check the month).
+- [ ] San Francisco Municipal Railway: the San Mateo line (No. 40, to 1949) and the tunnel lines (still run): debatable.
+
 
 ## CP Maritimes (started 10 Nov 2026)
 - [ ] DAR readings (V154): No. 33 (Windsor - Kentville, from No. 4) and No. 4 (Truro - Windsor) have no sign: entered daily except Sunday. No. 3 (34-3) entered Saturday only like No. 34. Boat days at Evangeline Wharf: No. 98 Tue., Thu., Sat. (the Boston boat in); No. 95 Tue., Thu. (the boat out; no No. 95 on Sundays); No. 99 leaving Halifax Mon., Wed., Fri. (Brendan: to the wharf on boat days only). Wharf times estimated.
@@ -265,14 +306,6 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
   minutes between Monklands and Val Royal (7 - 9 min against 4 for the other locals), where the spur leaves; a detour would mean reversing in the spur (a wye or loop at
   Cartierville?). Look for confirmation in the same sources.
 - Rule (Brendan, 15 Nov 2026): ships go by SCHEDULED times where there is one. Only the Newfoundland Railway boats are the exception: no schedule, so drawn from the ACTUAL reported positions in the Daily News (nfld/steamship_movements.md), interpolated between reports; mark them as shown from reports, not a timetable.
-- [ ] Montreal Tramways suburban / radial routes with long private right of way (Brendan, 13 Dec 2026; from a Gemini summary, so every claim below is UNVERIFIED until a
-  real source confirms it): four of five said still running in 1948 (Bout-de-l'Ile already buses): Cartierville (Route 17; Snowdon Loop - Cartierville - Belmont Park,
-  cut back to Garland Terminus May 1949), Lachine (Route 91; private right of way to Broadway and 44th Avenue; western end cut 1954, line closed June 1957), Sault-au-Recollet
-  and Montreal-Nord (Route 24; parts to August 1959), Mountain line (Route 11, summer only, over Mount Royal, with Route 93 Remembrance). Links Gemini gave (not checked):
-  newdavesrailpix.com (91 Lachine west end), communitystories.ca (the 24 Millen - Sault line), a Reddit thread on the 1948 system, Pinterest and Facebook posts.
-  Needed: track (Paul Delamere's Canadian Electric Railway Mapping Project may cover Montreal Tramways), a 1948 source for each route's service (timetable or headways),
-  and a ruling on scope (streetcars are out of scope so far; these would come in as interurbans, like the Montreal & Southern Counties).
-- [ ] Rail: North Yonge Railways (TTC, Toronto - Richmond Hill; Brendan) (Wabash and Pere Marquette: no passenger service in Canada in 1948; Brendan). Streetcars out of scope so far.
 - [ ] Investigate (Brendan, 16 Nov 2026), Quebec marine services in 1948:
   - Tadoussac - Baie-Sainte-Catherine ferry across the Saguenay mouth: N.M. Jacques-Cartier (1938 - 1958; 12 vehicles, 88 passengers). Need a 1948
     schedule or frequency (sources Brendan found: Societe des traversiers du Quebec post; https://www.tidesoftadoussac.com/ferries).
