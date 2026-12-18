@@ -89,6 +89,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] IC electric suburban service (Brendan, 17 Dec 2026, to do): the Illinois Central's Chicago electric suburban trains (Randolph Street / Central Station - South Chicago,
+  Blue Island, Matteson; electrified 1926) are absent. Wanted: a 1948 timetable (IC suburban folder or Official Guide page) and a ruling on drawing (interurban-style EMUs, like
+  the NYC electric zone). The lakefront track is partly on the map already (South Shore and MC trains over it).
+- [ ] Chicago Central Station tracks (Brendan, 17 Dec 2026, to fix): the IC / MC / Big Four approach and station tracks at Central Station need correcting (look at the IC KMZ pieces
+  there against the NYC Chicago trace; check which lines draw them and their owner).
 - [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
   legend NAME 'hf', the GTFS agency name, the V414 notes); (2) a new colour: the green #2E7D32 makes it look like a Baltimore & Annapolis affiliate (pick one well apart from the
   B&A and the other eastern railways; page CSS vars in 3 places). hf_build rerun, legend, assemble.
