@@ -1,0 +1,165 @@
+# Illinois Central, Official Guide, May 1948, pages 653 - 654 (Brendan's images, 17 Dec 2026; private repo scans/og1948_ic/): Table 1, Chicago, Cairo, Memphis and New Orleans (April 25, 1948).
+# Central Standard Time. Miles from Chicago. Signs: * daily; dagger daily except Sunday; f flag stop; a stops only to discharge; the other letters (b, d, e, h, j, l, n, o, q, r, t, v, w, x, z)
+# are conditional stops (receive / discharge for given points): kept as printed before the time. Square (regular stop Sunday and holidays, flag other days) and psi (discharge only)
+# are dropped from the cells. North Cairo: connecting motor service to Cairo (not entered). The St. Louis row (through cars and sections joining at Carbondale) and the Louisville
+# row (Table 28, joining at Fulton) are not entered here: see Tables 4, 10 and 28. Doubts: No. 10 Effingham read a2.15 (smudged). No. 26 Kinmundy 8.12 - Farina 8.35 and Watson 9.04 -
+# Effingham 9.53 as printed (long dwells?). No. 16 Du Quoin 4.48 a.m. (Table 1) vs 4.52 (Table 10): the train runs Carbondale - St. Louis by Du Quoin, entered from Table 10.
+# City of Miami (Nos. 52 / 53): dates operated in the equipment pages, not on file.
+#train col=No9 num=9 dir=down days="daily" kind=passenger name="The Seminole" links="on to Birmingham and Jacksonville (Table 4)" note="The Seminole, No. 9, Chicago - Fulton - Birmingham (Table 4) - Jacksonville."
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="The Louisiane" links="St. Louis cars from No. 15 at Carbondale; Louisville cars (Table 28) at Fulton" note="The Louisiane, No. 3, Chicago - Memphis - New Orleans."
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Chickasaw" links="from St. Louis 10.45 p.m. (Table 4)" note="The Chickasaw, No. 15, St. Louis - Carbondale - Memphis (St. Louis - Carbondale in Table 4)."
+#train col=No29 num=29 dir=down days="daily" kind=passenger name="The Illini" note="The Illini, No. 29, Chicago - Carbondale. Onarga: sign w (discharge from Chicago), no time printed."
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="The Panama Limited" links="St. Louis section from 6.45 p.m. joins at Carbondale (Table 4)" note="The Panama Limited, No. 5, Chicago - New Orleans: diesel-electric streamlined, all Pullman. Mattoon and Effingham: signs j / w, no time printed."
+#train col=No31 num=31 dir=down days="ex Sun" kind=passenger note="No. 31, Chicago - Champaign, daily except Sunday."
+#train col=No53 num=53 dir=down days="daily" kind=passenger name="City of Miami" links="on to Birmingham and Miami (Table 4)" note="City of Miami, No. 53, Chicago - Birmingham (Table 4) - Miami: streamliner. Days: for dates operated see the equipment pages (not on file)."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="The City of New Orleans" links="St. Louis section from 9.32 a.m. joins at Carbondale (Table 4); Louisville section (Table 28) at Fulton" note="The City of New Orleans, No. 1, Chicago - New Orleans: streamlined, all coach."
+#train col=No25 num=25 dir=down days="daily" kind=passenger name="Southern Express" note="Southern Express, No. 25, Chicago - Memphis - New Orleans (all stations)."
+#train col=No27 num=27 dir=down days="daily" kind=passenger name="Miss Lou" note="Miss Lou, No. 27, Jackson - New Orleans: diesel-electric streamlined, air-conditioned."
+#train col=No16 num=16 dir=up days="daily" kind=passenger name="The Chickasaw" links="on to St. Louis by Du Quoin (Table 10)" note="The Chickasaw, No. 16, Memphis - Carbondale - St. Louis (Carbondale - St. Louis by Du Quoin, Table 10)."
+#train col=No6 num=6 dir=up days="daily" kind=passenger name="The Panama Limited" links="St. Louis section leaves at Carbondale (arr. St. Louis 7.15 a.m., Table 4)" note="The Panama Limited, No. 6, New Orleans - Chicago: all Pullman. Effingham: signs o / dot, no time printed."
+#train col=No30 num=30 dir=up days="daily" kind=passenger name="The Illini" note="The Illini, No. 30, Carbondale - Chicago."
+#train col=No26 num=26 dir=up days="daily" kind=passenger name="Northern Express" note="Northern Express, No. 26, New Orleans - Memphis - Chicago (all stations)."
+#train col=No22 num=22 dir=up days="daily" kind=passenger note="No. 22, New Orleans - Jackson - Memphis (all stations)."
+#train col=No28 num=28 dir=up days="daily" kind=passenger name="Miss Lou" note="Miss Lou, No. 28, New Orleans - Jackson: diesel-electric streamlined, air-conditioned."
+#train col=No2 num=2 dir=up days="daily" kind=passenger name="The City of New Orleans" links="St. Louis section leaves at Carbondale (arr. 9.55 p.m., Table 4); Louisville section (Table 28) at Fulton" note="The City of New Orleans, No. 2, New Orleans - Chicago: streamlined, all coach."
+#train col=No4 num=4 dir=up days="daily" kind=passenger name="The Louisiane" links="St. Louis cars leave at Carbondale (arr. 7.15 a.m.); Louisville cars (Table 28) at Fulton" note="The Louisiane, No. 4, Memphis - Chicago. Bardwell, Clinton: signs o / crescent, no times printed."
+#train col=No10 num=10 dir=up days="daily" kind=passenger name="The Seminole" links="from Jacksonville and Birmingham (Table 4)" note="The Seminole, No. 10, Jacksonville - Birmingham (Table 4) - Fulton - Chicago. Rantoul: sign q, no time printed."
+#train col=No52 num=52 dir=up days="daily" kind=passenger name="City of Miami" links="from Miami and Birmingham (Table 4)" note="City of Miami, No. 52, Miami - Birmingham (Table 4) - Chicago: streamliner. Days: for dates operated see the equipment pages (not on file)."
+#train col=No32 num=32 dir=up days="ex Sun" kind=passenger note="No. 32, Champaign - Chicago, daily except Sunday."
+mile,station,principal,prov,tz,No9,No3,No15,No29,No5,No31,No53,No1,No25,No27,No16,No6,No30,No26,No22,No28,No2,No4,No10,No52,No32
+0,"Chicago (Central Station), Ill.",1,IL,C,lv 10.10p,lv 7.05p,,lv 5.20p,lv 5.00p,lv 8.25a,lv 8.10a,lv 8.00a,lv 12.20a,,,ar 9.30a,ar 8.10p,ar 4.30a,,,ar 11.55p,ar 8.50a,ar 7.15a,ar 10.55p,ar 5.05p
+6.5,"Chicago (63rd Street), Ill.",1,IL,C,10.23p,7.20p,,5.32p,5.10p,8.36a,8.21a,8.10a,12.30a,,,9.18a,7.56p,a4.13a,,,11.43p,8.37a,7.02a,10.42p,4.50p
+13.1,"Kensington, Ill.",1,IL,C,,,,,,8.46a,,,,,,,,a4.02a,,,,,,,4.39p
+18.6,"Harvey, Ill.",0,IL,C,,,,z5.51p,,9.01a,,,,,,,7.38p,,,,,,,,4.28p
+22.1,"Homewood, Ill.",0,IL,C,,,,,,9.07a,,,,,,,,,,,,,,,4.23p
+26.8,"Matteson, Ill.",1,IL,C,,,,,,9.15a,,,,,,,,f3.42a,,,,,,,4.17p
+32.7,"Monee, Ill.",0,IL,C,,,,,,9.26a,,,,,,,,,,,,,,,4.04p
+39.0,"Peotone, Ill.",0,IL,C,,,,,,9.34a,,,,,,,,,,,,,,,3.54p
+45.3,"Manteno, Ill.",0,IL,C,,,,,,9.42a,,,,,,,,a3.09a,,,,,,,3.44p
+52.8,"Bradley, Ill.",0,IL,C,,,,,,9.52a,,,,,,,,,,,,,,,3.32p
+54.4,"Kankakee, Ill.",1,IL,C,11.15p,8.10p,,6.30p,j5.50p,10.05a,x9.05a,8.50a,1.32a,,,o8.25a,6.50p,2.55a,,,10.55p,7.25a,5.50a,9.54p,3.25p
+62.9,"Chebanse, Ill.",0,IL,C,,,,,,10.16a,,,,,,,,,,,,,,,3.04p
+67.7,"Clifton, Ill.",0,IL,C,,,,,,10.22a,,,,,,,,,,,,,,,2.57p
+71.6,"Ashkum, Ill.",0,IL,C,,,,,,10.28a,,,,,,,,,,,,,,,2.50p
+75.9,"Danforth, Ill.",0,IL,C,,,,,,10.34a,,,,,,,,,,,,,,,2.44p
+79.7,"Gilman, Ill.",1,IL,C,,,,7.05p,,10.45a,,,2.16a,,,,6.15p,2.12a,,,,,n5.04a,,2.37p
+83.3,"Onarga, Ill.",0,IL,C,,,,,,10.52a,,,,,,,,2.02a,,,,6.38a,,,2.28p
+86.2,"Del Rey, Ill.",0,IL,C,,,,,,f10.56a,,,,,,,,,,,,,,,2.20p
+91.6,"Buckley, Ill.",0,IL,C,,,,,,11.03a,,,,,,,,,,,,,,,2.13p
+97.3,"Loda, Ill.",0,IL,C,,,,,,11.10a,,,,,,,,,,,,,,,2.05p
+101.4,"Paxton, Ill.",1,IL,C,,,,7.33p,,11.17a,,,2.45a,,,,5.48p,1.41a,,,,6.18a,n4.36a,,1.59p
+106.8,"Ludlow, Ill.",0,IL,C,,,,,,11.27a,,,,,,,,,,,,,,,1.51p
+112.3,"Rantoul, Ill.",1,IL,C,12.16a,,,7.49p,,11.40a,,,3.08a,,,,5.32p,1.26a,,,,,,,1.44p
+117.3,"Thomasboro, Ill.",0,IL,C,,,,,,11.46a,,,,,,,,,,,,,,,1.37p
+126.4,"Champaign, Ill.",1,IL,C,ar 12.35a / lv 12.40a,ar 9.30p / lv 9.48p,,ar 8.10p / lv 8.22p,ar 6.45p / lv 6.48p,ar 12.05p,ar 10.07a / lv 10.12a,ar 9.45a / lv 9.50a,ar 3.40a / lv 4.00a,,,ar 7.18a / lv 7.23a,ar 4.55p / lv 5.10p,ar 12.35a / lv 1.05a,,,ar 9.52p / lv 9.57p,ar 5.38a / lv 5.50a,ar 3.55a / lv 4.05a,ar 8.39p / lv 8.44p,lv 1.25p
+135.7,"Tolono, Ill.",1,IL,C,,,,,,,,,4.22a,,,,4.27p,12.18a,,,,,,,
+140.4,"Pesotum, Ill.",0,IL,C,,,,,,,,,,,,,,,,,,,,,
+148.4,"Tuscola, Ill.",1,IL,C,,,,f8.48p,,,,,4.45a,,,,4.07p,11.43p,,,,,3.22a,,
+156.4,"Arcola, Ill.",1,IL,C,,,,f8.58p,,,,,4.55a,,,,3.53p,11.26p,,,,5.00a,,,
+162.1,"Humboldt, Ill.",0,IL,C,,,,,,,,,,,,,,11.16p,,,,,,,
+170.9,"Mattoon, Ill.",1,IL,C,1.29a,10.40p,,9.26p,,,x10.48a,10.26a,5.30a,,,6.36a,3.35p,10.59p,,,9.13p,4.45a,2.55a,d7.51p,
+182.9,"Neoga, Ill.",0,IL,C,,,,f9.38p,,,,,f5.45a,,,,3.12p,10.11p,,,,,,,
+189.7,"Sigel, Ill.",0,IL,C,,,,,,,,,f5.53a,,,,,10.03p,,,,,,,
+197.8,"Effingham, Ill.",1,IL,C,2.03a,11.30p,,10.18p,,,x11.09a,10.49a,6.25a,,,,2.55p,9.53p,,,8.49p,4.13a,a2.15a?,d7.25p,
+204.3,"Watson, Ill.",0,IL,C,,,,,,,,,f6.40a,,,,,9.04p,,,,,,,
+210.1,"Mason, Ill.",0,IL,C,,,,,,,,,f6.52a,,,,,8.58p,,,,,,,
+213.2,"Edgewood, Ill.",1,IL,C,,,,,,,,,f7.02a,,,,,8.52p,,,,,,,
+217.1,"Laclede, Ill.",0,IL,C,,,,,,,,,f7.10a,,,,,8.41p,,,,,,,
+221.7,"Farina, Ill.",0,IL,C,,,,,,,,,f7.19a,,,,f2.12p,8.35p,,,,,,,
+227.5,"Kinmundy, Ill.",0,IL,C,,,,f10.54p,,,,,f7.30a,,,,f2.06p,8.12p,,,,,,,
+232.2,"Alma, Ill.",0,IL,C,,,,,,,,,f7.40a,,,,,8.04p,,,,,,,
+242.8,"Odin, Ill.",1,IL,C,,,,,,,,,8.05a,,,,,7.50p,,,,,,,
+250.9,"Centralia, Ill.",1,IL,C,ar 3.15a / lv 3.20a,ar 12.40a / lv 12.45a,,ar 11.30p / lv 11.40p,ar 8.42p / lv 8.45p,,ar 12.02p / lv 12.05p,ar 11.36a / lv 11.39a,ar 8.20a / lv 8.32a,,,ar 5.15a / lv 5.20a,ar 1.30p / lv 1.40p,ar 7.20p / lv 7.35p,,,ar 7.57p / lv 8.02p,ar 3.00a / lv 3.10a,ar 1.00a / lv 1.05a,ar 6.32p / lv 6.35p,
+257.3,"Irvington, Ill.",0,IL,C,,,,,,,,,8.42a,,,,,6.58p,,,,,,,
+261.4,"Richview, Ill.",0,IL,C,,,,,,,,,8.50a,,,,,6.48p,,,,,,,
+264.8,"Ashley, Ill.",1,IL,C,,,,12.08a,,,,,9.04a,,,,1.06p,6.40p,,,,,,,
+272.3,"Bois, Ill.",0,IL,C,,,,,,,,,9.15a,,,,,6.20p,,,,,,,
+278.3,"Tamaroa, Ill.",1,IL,C,,,,,,,,,9.29a,,,,,6.04p,,,,,,,
+287.0,"Du Quoin, Ill.",1,IL,C,,1.24a,,12.42a,,,,12.09p,9.47a,,,,12.38p,5.40p,,,7.25p,o2.16a,12.02a,,
+291.7,"Dowell, Ill.",0,IL,C,,,,,,,,,9.55a,,,,,5.22p,,,,,,,
+294.0,"Elkville, Ill.",0,IL,C,,,,,,,,,10.00a,,,,,5.17p,,,,,,,
+300.5,"DeSoto, Ill.",0,IL,C,,,,,,,,,10.11a,,,,,5.05p,,,,,,,
+306.7,"Carbondale, Ill.",1,IL,C,ar 4.30a / lv 4.45a,ar 2.00a / lv 2.10a,lv 1.50a,ar 1.10a,ar 9.32p / lv 9.41p,,ar 12.56p / lv 12.59p,ar 12.26p / lv 12.36p,ar 10.35a / lv 11.00a,,ar 4.03a,ar 4.15a / lv 4.25a,lv 12.10p,ar 4.20p / lv 4.50p,,,ar 6.58p / lv 7.08p,ar 1.34a / lv 1.49a,ar 11.18p / lv 11.33p,ar 5.33p / lv 5.36p,
+314.8,"Makanda, Ill.",0,IL,C,,,,,,,,,f11.13a,,,,,4.05p,,,,,,,
+321.9,"Cobden, Ill.",0,IL,C,,,,,,,,,11.26a,,,,,3.50p,,,,,,,
+327.3,"Anna, Ill.",1,IL,C,f5.15a,,,,,,,1.06p,11.38a,,e3.32a,,,3.38p,,,6.29p,,f10.43p,,
+331.8,"Balcom, Ill.",0,IL,C,,,,,,,,,,,,,,f3.23p,,,,,,,
+336.5,"Dongola, Ill.",0,IL,C,,,,,,,,,11.54a,,,,,3.15p,,,,,,,
+343.2,"Ullin, Ill.",0,IL,C,,,,,,,,,12.06p,,,,,2.58p,,,,,,,
+347.6,"Pulaski, Ill.",0,IL,C,,,,,,,,,,,,,,2.48p,,,,,,,
+351.6,"Villa Ridge, Ill.",0,IL,C,,,,,,,,,,,,,,2.40p,,,,,,,
+354.8,"Mounds, Ill.",1,IL,C,,,,,,,,,12.28p,,,,,2.30p,,,,,,,
+360.2,"North Cairo, Ill.",1,IL,C,ar 6.01a / lv 6.10a,ar 3.30a / lv 3.40a,ar 3.00a / lv 3.13a,,ar 10.52p / lv 10.55p,,ar 2.12p / lv 2.15p,ar 1.43p / lv 1.46p,ar 12.40p / lv 12.50p,,ar 2.49a / lv 2.55a,ar 3.10a / lv 3.13a,,ar 2.10p / lv 2.20p,,,ar 5.52p / lv 5.55p,ar 12.14a / lv 12.20a,ar 9.54p / lv 9.59p,ar 4.22p / lv 4.25p,
+368.9,"Wickliffe, Ky.",0,KY,C,6.28a,,,,,,,,1.09p,,,,,1.47p,,,,,h9.36p,,
+377.1,"Bardwell, Ky.",0,KY,C,,,,,,,,,1.20p,,,,,1.30p,,,,,,,
+382.9,"Arlington, Ky.",0,KY,C,,,,,,,,,1.30p,,,,,1.17p,,,,,,,
+391.2,"Clinton, Ky.",0,KY,C,,,,,,,,,1.41p,,,,,1.01p,,,,,,,
+398.9,"Crutchfield, Ky.",0,KY,C,,,,,,,,,,,,,,12.47p,,,,,,,
+405.0,"Fulton, Ky.",1,KY,C,ar 7.16a,ar 4.50a / lv 5.10a,ar 4.18a / lv 4.30a,,ar 11.50p / lv 11.59p,,ar 3.09p,ar 2.40p / lv 2.50p,ar 2.05p / lv 2.20p,,ar 1.30a / lv 1.45a,ar 2.05a / lv 2.15a,,ar 12.10p / lv 12.35p,,,ar 4.48p / lv 4.58p,ar 11.00p / lv 11.15p,lv 8.50p,lv 3.25p,
+414.0,"Gibbs, Tenn.",1,TN,C,,,,,,,,,2.38p,,,,,11.50a,,,,,,,
+418.5,"Rives, Tenn.",1,TN,C,,,,,,,,,2.44p,,,,,11.40a,,,,,,,
+423.7,"Polk, Tenn.",0,TN,C,,,,,,,,,,,,,,f11.30a,,,,,,,
+429.2,"Obion, Tenn.",0,TN,C,,,,,,,,,2.56p,,,,,11.23a,,,,,,,
+433.0,"Trimble, Tenn.",0,TN,C,,,,,,,,,f3.01p,,,,,11.13a,,,,,,,
+440.6,"Newbern, Tenn.",0,TN,C,,,,,,,,,3.11p,,,,,10.59a,,,,,,,
+449.3,"Dyersburg, Tenn.",1,TN,C,,6.05a,a5.19a,,12.43a,,,3.34p,3.26p,,t12.35a,1.16a,,10.40a,,,4.04p,10.05p,,,
+453.5,"Fowlkes, Tenn.",0,TN,C,,,,,,,,,,,,,,10.18a,,,,,,,
+460.1,"Halls, Tenn.",0,TN,C,,,,,,,,,3.45p,,,,,10.09a,,,,,,,
+462.8,"Gates, Tenn.",0,TN,C,,,,,,,,,3.50p,,,,,9.59a,,,,,,,
+466.6,"Curve, Tenn.",0,TN,C,,,,,,,,,,,,,,f9.53a,,,,,,,
+472.8,"Ripley, Tenn.",0,TN,C,,l6.35a,,,,,,,4.03p,,,,,9.43a,,,,x9.27p,,,
+478.9,"Henning, Tenn.",0,TN,C,,,,,,,,,4.13p,,,,,9.28a,,,,,,,
+487.5,"Covington, Tenn.",0,TN,C,,7.00a,,,,,,,4.30p,,,,,9.10a,,,,9.02p,,,
+495.3,"Brighton, Tenn.",0,TN,C,,,,,,,,,4.40p,,,,,8.45a,,,,,,,
+499.4,"Atoka, Tenn.",0,TN,C,,,,,,,,,4.46p,,,,,8.39a,,,,,,,
+502.4,"Tipton, Tenn.",0,TN,C,,,,,,,,,f4.50p,,,,,8.33a,,,,,,,
+505.7,"Kerrville, Tenn.",0,TN,C,,,,,,,,,f4.55p,,,,,8.28a,,,,,,,
+509.2,"Millington, Tenn.",0,TN,C,,l7.30a,,,,,,,5.00p,,,,,8.22a,,,,x8.31p,,,
+515.9,"Woodstock, Tenn.",0,TN,C,,,,,,,,,,,,,,f8.05a,,,,,,,
+527.4,"Memphis (Central Station), Tenn.",1,TN,C,,ar 8.00a / lv 8.40a,ar 7.05a,,ar 2.12a / lv 2.22a,,,ar 4.57p / lv 5.07p,ar 5.40p / lv 10.15p,,lv 11.00p,ar 11.35p / lv 11.45p,,ar 6.35a / lv 7.40a,ar 9.05a,,ar 2.28p / lv 2.38p,lv 8.00p,,,
+549.0,"Hernando, Miss.",0,MS,C,,,,,,,,,f11.03p,,,,,,8.13a,,,,,,
+558.4,"Coldwater, Miss.",0,MS,C,,,,,,,,,f11.15p,,,,,,7.52a,,,,,,
+564.2,"Senatobia, Miss.",0,MS,C,,n9.32a,,,,,,,f11.23p,,,,,,7.40a,,,,,,
+571.6,"Como, Miss.",0,MS,C,,,,,,,,,f11.34p,,,,,,7.23a,,,,,,
+577.1,"Sardis, Miss.",0,MS,C,,9.50a,,,,,,,f11.44p,,,,,5.19a,7.13a,,,,,,
+586.3,"Batesville, Miss.",0,MS,C,,n10.04a,,,,,,6.09p,f11.58p,,,,,4.59a,6.53a,,1.27p,,,,
+593.9,"Pope, Miss.",0,MS,C,,,,,,,,,f12.08a,,,,,,6.33a,,,,,,
+605.9,"Oakland, Miss.",0,MS,C,,n10.31a,,,,,,,f12.25a,,,,,,6.10a,,,,,,
+626.6,"Grenada, Miss.",1,MS,C,,ar 10.58a / lv 11.12a,,,ar 4.04a / lv 4.07a,,,ar 6.48p / lv 6.51p,ar 12.53a / lv 1.20a,,,ar 9.46p / lv 9.49p,,ar 3.45a / lv 4.04a,ar 5.01a / lv 5.31a,,ar 12.46p / lv 12.49p,,,,
+638.5,"Duckhill, Miss.",0,MS,C,,,,,,,,,,,,,,,4.47a,,,,,,
+649.5,"Winona, Miss.",1,MS,C,,11.47a,,,b4.31a,,,7.14p,2.04a,,,9.25p,,3.15a,4.15a,,12.27p,,,,
+660.1,"Vaiden, Miss.",0,MS,C,,b12.01p,,,,,,,,,,,,,f3.52a,,,,,,
+670.1,"West, Miss.",0,MS,C,,,,,,,,,,,,,,,f3.40a,,,,,,
+679.6,"Durant, Miss.",1,MS,C,,ar 12.50p / lv 12.50p,,,,,,ar 7.42p / lv 7.42p,ar 2.51a / lv 3.15a,,,,,ar 2.35a / lv 2.35a,ar 2.50a / lv 3.20a,,ar 12.01p / lv 12.01p,,,,
+687.5,"Goodman, Miss.",0,MS,C,,,,,,,,,,,,,,,2.40a,,,,,,
+694.5,"Pickens, Miss.",0,MS,C,,b1.07p,,,,,,,,,,,,,2.30a,,,,,,
+701.2,"Vaughan, Miss.",0,MS,C,,,,,,,,,,,,,,,f2.20a,,,,,,
+714.8,"Canton, Miss.",1,MS,C,,ar 1.35p / lv 1.40p,,,ar 5.35a / lv 5.38a,,,ar 8.15p / lv 8.21p,ar 4.05a / lv 4.10a,,,ar 8.21p / lv 8.26p,,ar 1.40a / lv 1.45a,ar 1.55a / lv 2.00a,,ar 11.26a / lv 11.29a,,,,
+726.0,"Madison, Miss.",0,MS,C,,,,,,,,,,,,,,f1.26a,,,,,,,
+738.1,"Jackson, Miss.",1,MS,C,,ar 2.15p / lv 2.35p,,,ar 6.00a / lv 6.10a,,,ar 8.44p / lv 8.48p,ar 4.40a / lv 5.30a,lv 6.20a,,ar 7.52p / lv 8.02p,,ar 12.40a / lv 1.10a,ar 11.05p / lv 1.20a,ar 10.20p,ar 10.52a / lv 10.58a,,,,
+762.5,"Crystal Springs, Miss.",0,MS,C,,3.05p,,,,,,,6.10a,6.44a,,,,12.06a,10.30p,9.50p,,,,,
+771.6,"Hazlehurst, Miss.",0,MS,C,,3.19p,,,,,,o9.15p,6.41a,6.55a,,,,11.52p,10.05p,9.35p,d10.24a,,,,
+783.3,"Wesson, Miss.",0,MS,C,,,,,,,,,6.55a,7.08a,,,,v11.37p,9.40p,9.19p,,,,,
+792.1,"Brookhaven, Miss.",1,MS,C,,3.50p,,,o7.00a,,,9.35p,7.20a,7.20a,,d7.07p,,11.27p,9.25p,9.05p,10.07a,,,,
+802.2,"Bogue Chitto, Miss.",0,MS,C,,,,,,,,,f7.45a,,,,,,f8.52p,,,,,,
+813.0,"Summit, Miss.",0,MS,C,,,,,,,,,8.15a,7.40a,,,,,8.25p,8.39p,,,,,
+815.9,"McComb, Miss.",1,MS,C,,ar 4.20p / lv 4.30p,,,ar 7.20a / lv 7.23a,,,ar 9.55p / lv 9.58p,ar 8.20a / lv 8.50a,ar 7.45a / lv 7.50a,,ar 6.44p / lv 6.46p,,ar 10.50p / lv 10.55p,ar 7.50p / lv 8.15p,ar 8.30p / lv 8.35p,ar 9.44a / lv 9.46a,,,,
+819.8,"Fernwood, Miss.",1,MS,C,,,,,,,,,9.00a,,,,,,7.40p,,,,,,
+823.1,"Magnolia, Miss.",0,MS,C,,,,,,,,,9.10a,7.59a,,,,v10.39p,7.30p,8.20p,,,,,
+829.0,"Chatawa, Miss.",0,MS,C,,j4.50p,,,,,,,9.20a,,,,,,f7.15p,,,,,,
+832.9,"Osyka, Miss.",0,MS,C,,,,,,,,,9.30a,8.12a,,,,,7.05p,8.09p,,,,,
+838.0,"Kentwood, La.",1,LA,C,,j4.59p,,,,,,,9.40a,8.20a,,,,,6.55p,8.02p,,,,,
+842.4,"Tangipahoa, La.",0,LA,C,,,,,,,,,9.50a,,,,,,6.45p,,,,,,
+845.9,"Fluker, La.",0,LA,C,,,,,,,,,10.00a,,,,,,f6.25p,,,,,,
+849.8,"Roseland, La.",0,LA,C,,,,,,,,,10.10a,,,,,,6.14p,,,,,,
+852.5,"Amite, La.",0,LA,C,,r5.23p,,,,,,,10.20a,8.38a,,,,10.09p,6.01p,7.43p,,,,,
+858.8,"Independence, La.",0,LA,C,,j5.31p,,,,,,,10.30a,8.47a,,,,,5.52p,7.34p,,,,,
+863.0,"Tickfaw, La.",0,LA,C,,,,,,,,,10.35a,,,,,,f5.45p,,,,,,
+865.1,"Natalbany, La.",0,LA,C,,,,,,,,,f10.40a,,,,,,f5.40p,,,,,,
+867.9,"Hammond, La.",1,LA,C,,5.50p,,,8.12a,,,10.44p,11.05a,9.01a,,5.57p,,9.46p,5.30p,7.23p,8.57a,,,,
+872.7,"Ponchatoula, La.",0,LA,C,,5.59p,,,,,,,11.15a,9.10a,,,,,5.15p,7.15p,,,,,
+883.3,"Manchac, La.",0,LA,C,,,,,,,,,f11.25a,,,,,,f4.56p,,,,,,
+901.8,"LaBranch, La.",0,LA,C,,j6.32p,,,,,,,f11.53a,,,,,,f4.33p,,,,,,
+910.7,"Kenner, La.",1,LA,C,,,,,,,,,12.03p,,,,,,4.21p,,,,,,
+918.8,"Carrollton Avenue, La.",0,LA,C,,7.00p,,,9.11a,,,11.41p,12.18p,10.11a,,5.06p,,8.37p,4.07p,6.27p,8.06a,,,,
+921.2,"New Orleans, La.",1,LA,C,,ar 7.15p,,,ar 9.30a,,,ar 11.55p,ar 12.30p,ar 10.20a,,lv 5.00p,,lv 8.30p,lv 4.00p,lv 6.20p,lv 8.00a,,,,
