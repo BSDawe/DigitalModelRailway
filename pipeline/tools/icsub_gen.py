@@ -103,7 +103,10 @@ def main():
                                          f'IC Electric Suburban Schedules No. 379 (Sept. 26, 1948), page {int(page[4:])}.'] if x)
             trains[line].append(dict(col=f'{page[:1]}{num}' + ('b' if note_extra else ''), num=n, dir=dirn, days=DAYS[days], start=mer, stops=stops, note=note))
         if e: mk('sc', ab + list(zip(E, e.split())), num)
-        elif f and not d: mk('bi', ab + list(zip(C, blk(c, 11))) + list(zip(F[1:], f.split()[1:])), num)
+        elif f and not d:
+            cc = blk(c, 11); ft = f.split()
+            if ft[0] != cc[-1]: cc = cc[:-1] + [(cc[-1] + '/' + ft[0]) if dirn == 'down' else (ft[0] + '/' + cc[-1])]   # waits at Kensington
+            mk('bi', ab + list(zip(C, cc)) + list(zip(F[1:], ft[1:])), num)
         else: mk('main', ab + list(zip(C, blk(c, 11))) + list(zip(D, blk(d, 13))), num)
         if f and d:
             ft = f.split(); mk('bi', [('Kensington, Ill.', ft[0])] + list(zip(F[1:], ft[1:])), '', f'Blue Island section of No. {num}, dividing at Kensington.')
@@ -111,10 +114,13 @@ def main():
 def tag(tokens, mer):
     out, prev = [], None
     for tok in tokens:
-        m = re.match(r'^([a-z]?)(\d+)\.(\d+)$', tok); assert m, tok
-        v = int(m.group(2)) % 12 * 60 + int(m.group(3))
-        if prev is not None and v < prev: mer = 'p' if mer == 'a' else 'a'
-        prev = v; out.append(f"{m.group(1)}{m.group(2)}.{m.group(3)}{mer}")
+        parts = []
+        for piece in tok.split('/'):
+            m = re.match(r'^([a-z]?)(\d+)\.(\d+)$', piece); assert m, tok
+            v = int(m.group(2)) % 12 * 60 + int(m.group(3))
+            if prev is not None and v < prev: mer = 'p' if mer == 'a' else 'a'
+            prev = v; parts.append(f"{m.group(1)}{m.group(2)}.{m.group(3)}{mer}")
+        out.append(parts[0] if len(parts) == 1 else f'ar {parts[0]} / lv {parts[1]}')
     return out
 FILES = {'main': ('ic_s01main', 'Randolph Street - Kensington - Harvey - Matteson - Richton'), 'sc': ('ic_s02sc', 'Randolph Street - 67th Street - South Chicago'),
          'bi': ('ic_s03bi', 'Randolph Street - Kensington - Blue Island')}
@@ -133,7 +139,7 @@ def write(P, lines, trains):
         for t in TR:
             tt = tag([x for _, x in t['stops']], t['start'])
             for j, ((s, _), x) in enumerate(zip(t['stops'], tt)):
-                cells[t['col']][idx[s]] = ('lv ' if j == 0 else 'ar ' if j == len(tt) - 1 else '') + x
+                cells[t['col']][idx[s]] = x if x.startswith('ar ') else ('lv ' if j == 0 else 'ar ' if j == len(tt) - 1 else '') + x
         PR = {'Chicago (Randolph Street), Ill.', 'Chicago (Central Station), Ill.', 'Chicago (53rd Street, Hyde Park), Ill.', 'Chicago (63rd Street), Ill.', 'Chicago (67th Street), Ill.', 'Kensington, Ill.',
               'Harvey, Ill.', 'Homewood, Ill.', 'Matteson, Ill.', 'Richton, Ill.', 'Chicago (91st Street, South Chicago), Ill.', 'Blue Island, Ill.'}
         for i, s in enumerate(st): out.append(f'{mi[i]},"{s}",{int(s in PR)},IL,C,' + ','.join(cells[t["col"]][i] for t in TR))
