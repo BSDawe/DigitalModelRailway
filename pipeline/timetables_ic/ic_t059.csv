@@ -1,0 +1,74 @@
+# Illinois Central (Alabama & Vicksburg; Vicksburg, Shreveport & Pacific), Official Guide, May 1948, page 662 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/):
+# Table 59, Meridian, Vicksburg and Shreveport (April 25, 1948). Central Standard Time. Miles from Meridian. Signs: * daily; f flag stop (f without times, not entered: Whitfield,
+# Bovina, Delta Point on No. 204; Whitfield on Nos. 203 / 205). Shreveport printed "(Union Depot.)": Shreveport Union Station. The four trains are the Southern Railway's through
+# trains to and from Shreveport (Queen & Crescent Route), run over the IC lines west of Meridian.
+#train col=No203 num=203 dir=down days="daily" kind=passenger name="Texas Limited" links="through from the Southern Railway at Meridian" note="Texas Limited, No. 203, Meridian - Jackson - Vicksburg - Monroe - Shreveport (Alabama & Vicksburg; Vicksburg, Shreveport & Pacific)."
+#train col=No205 num=205 dir=down days="daily" kind=passenger name="Southwestern Limited" links="through from the Southern Railway at Meridian" note="Southwestern Limited, No. 205, Meridian - Jackson - Vicksburg - Monroe - Shreveport."
+#train col=No204 num=204 dir=up days="daily" kind=passenger name="Atlanta Limited" links="through to the Southern Railway at Meridian" note="Atlanta Limited, No. 204, Shreveport - Monroe - Vicksburg - Jackson - Meridian."
+#train col=No226 num=226 dir=up days="daily" kind=passenger name="Northeastern Limited" links="through to the Southern Railway at Meridian" note="Northeastern Limited, No. 226, Shreveport - Monroe - Vicksburg - Jackson - Meridian."
+mile,station,principal,prov,tz,No203,No205,No204,No226
+0,"Meridian, Miss.",1,MS,C,lv 11.30p,lv 2.40a,ar 5.45p,ar 2.00a
+6.8,"Lost Gap, Miss.",0,MS,C,,,,
+12.6,"Meehan, Miss.",0,MS,C,,,f5.10p,
+17.1,"Chunky, Miss.",0,MS,C,f11.59p,,f5.00p,
+22.8,"Hickory, Miss.",0,MS,C,f12.07a,,f4.52p,
+30.9,"Newton, Miss.",1,MS,C,12.25a,3.35a,4.34p,1.00a
+35.1,"Lawrence, Miss.",0,MS,C,,,f4.28p,
+40.9,"Lake, Miss.",0,MS,C,12.37a,f3.50a,f4.20p,
+49.6,"Forest, Miss.",1,MS,C,12.54a,4.10a,4.05p,12.35a
+60.5,"Morton, Miss.",1,MS,C,1.17a,4.30a,3.48p,12.15a
+65.0,"Clarksburg, Miss.",0,MS,C,,,,
+69.2,"Pelahatchie, Miss.",0,MS,C,1.32a,4.45a,3.30p,11.58p
+73.0,"Gulde, Miss.",0,MS,C,,,,
+75.8,"Rankin, Miss.",0,MS,C,,,,
+81.1,"Brandon, Miss.",1,MS,C,1.52a,,3.11p,
+85.5,"Greenfield, Miss.",0,MS,C,,,,
+87.0,"Whitfield, Miss.",0,MS,C,,,,
+90.7,"Pearson, Miss.",0,MS,C,,,f2.56p,
+96.1,"Jackson, Miss.",1,MS,C,ar 2.25a / lv 3.10a,ar 5.30a / lv 6.15a,ar 2.00p / lv 2.45p,ar 11.00p / lv 11.20p
+105.4,"Clinton, Miss.",0,MS,C,3.23a,6.34a,1.37p,10.35p
+113.4,"Bolton, Miss.",0,MS,C,3.36a,6.48a,1.23p,10.21p
+117.5,"Champion Hill, Miss.",0,MS,C,,,,
+122.3,"Edwards, Miss.",1,MS,C,3.48a,7.03a,1.12p,10.10p
+126.4,"Smiths, Miss.",0,MS,C,,,,
+130.4,"Bovina, Miss.",0,MS,C,,,,
+132.6,"Newmans, Miss.",0,MS,C,,,,
+139.7,"Vicksburg (Cherry Street), Miss.",1,MS,C,ar 4.20a / lv 4.45a,ar 7.35a / lv 8.05a,ar 12.30p / lv 12.45p,ar 9.20p / lv 9.40p
+143.9,"Delta Point, La.",0,LA,C,,,,
+149.8,"Mound, La.",0,LA,C,f5.11a,f8.33a,f11.59a,
+156.3,"Barnes, La.",0,LA,C,,,,
+160.7,"Tallulah, La.",1,LA,C,5.23a,8.44a,11.45a,8.35p
+167.3,"Quebec, La.",0,LA,C,,,,
+171.3,"Tendal, La.",0,LA,C,,,,
+173.8,"Waverly, La.",0,LA,C,,,f11.23a,
+178.8,"Delhi, La.",1,LA,C,5.55a,9.18a,11.15a,8.01p
+183.8,"Dunns, La.",0,LA,C,,,f11.08a,
+186.5,"Holly Ridge, La.",0,LA,C,f6.05a,f9.30a,f11.03a,
+190.7,"Bee Bayou, La.",0,LA,C,,,,
+194.1,"Rayville, La.",1,LA,C,6.20a,9.45a,10.52a,7.40p
+197.2,"Girard, La.",0,LA,C,,,,
+201.6,"Crew Lake, La.",0,LA,C,,,,
+207.8,"Mill Haven, La.",0,LA,C,,,,
+215.4,"Monroe, La.",1,LA,C,ar 7.00a / lv 7.20a,ar 10.20a / lv 10.40a,ar 10.00a / lv 10.15a,ar 6.50p / lv 7.05p
+215.7,"West Monroe, La.",0,LA,C,7.25a,10.45a,9.49a,6.44p
+223.3,"Cheniere, La.",0,LA,C,,,,
+229.6,"Calhoun, La.",0,LA,C,f7.45a,f11.05a,f9.30a,
+235.2,"Tremont, La.",0,LA,C,7.52a,11.12a,f9.20a,6.19p
+238.8,"Choudrant, La.",0,LA,C,f7.57a,f11.17a,f9.15a,
+246.3,"Ruston, La.",1,LA,C,ar 8.10a / lv 8.10a,ar 11.30a / lv 11.30a,ar 9.05a / lv 9.05a,ar 6.05p / lv 6.05p
+250.6,"Grambling, La.",0,LA,C,f8.16a,,f8.46a,
+255.0,"Simsboro, La.",0,LA,C,f8.22a,f11.43a,f8.40a,
+262.8,"Arcadia, La.",1,LA,C,8.35a,11.55a,8.27a,5.35p
+266.9,"Fords, La.",0,LA,C,,,,
+270.6,"Gibsland, La.",1,LA,C,8.45a,12.10p,8.12a,5.25p
+274.6,"Nelson, La.",0,LA,C,,,f8.05a,
+281.9,"Dubberly, La.",0,LA,C,f8.59a,f12.25p,f7.56a,
+284.8,"Sibley, La.",1,LA,C,9.05a,12.33p,7.46a,5.06p
+287.4,"Dauchite, La.",0,LA,C,,,,
+291.9,"Doyline, La.",0,LA,C,9.15a,12.43p,7.38a,4.58p
+294.9,"Wadley, La.",0,LA,C,,,,
+297.2,"Haughton, La.",0,LA,C,f9.22a,f12.52p,f7.30a,
+302.6,"Bodcau, La.",0,LA,C,,,,
+307.1,"Fosters, La.",0,LA,C,,,,
+311.0,"Bossier City, La.",0,LA,C,9.40a,1.12p,7.10a,4.30p
+312.4,"Shreveport (Union Station), La.",1,LA,C,ar 10.00a,ar 1.30p,lv 7.00a,lv 4.20p
