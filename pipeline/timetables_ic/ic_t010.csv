@@ -1,0 +1,13 @@
+# Illinois Central, Official Guide, May 1948, page 656 (Brendan's images, 17 Dec 2026; private repo scans/og1948_ic/): Table 10, St. Louis and Carbondale via Du Quoin (April 25, 1948).
+# Central Standard Time. Miles from St. Louis. East St. Louis and Belleville times from Tables 4 and 19 (No. 205: 7.03, 7.29; No. 16: 6.47, 6.14). St. Louis - Pinckneyville is the
+# Table 4 line (64.4 mi); Pinckneyville - Du Quoin - Carbondale the Du Quoin branch. Table 1 prints No. 16 Du Quoin 4.48 (this table 4.52, used).
+#train col=No205 num=205 dir=down days="daily" kind=passenger links="St. Louis section of the Panama Limited (No. 5), joining it at Carbondale (Table 19: 205-5)" note="No. 205, St. Louis - Du Quoin - Carbondale: the St. Louis section of the Panama Limited."
+#train col=No16 num=16 dir=up days="daily" kind=passenger name="The Chickasaw" links="from Memphis (Table 1); the Panama Limited (No. 6) St. Louis cars (Table 19: 6-16)" note="The Chickasaw, No. 16, Memphis - Carbondale - Du Quoin - St. Louis."
+mile,station,principal,prov,tz,No205,No16
+0,"St. Louis (Union Station), Mo.",1,MO,C,lv 6.45p,ar 7.15a
+3.2,"East St. Louis (Relay Depot), Ill.",1,IL,C,7.03p,6.47a
+17.7,"Belleville, Ill.",1,IL,C,7.29p,6.14a
+64.4,"Pinckneyville, Ill.",1,IL,C,ar 8.35p / lv 8.35p,ar 5.06a / lv 5.10a
+68.1,"Denny, Ill.",0,IL,C,,
+74.2,"Du Quoin, Ill.",1,IL,C,8.51p,4.52a
+93.9,"Carbondale, Ill.",1,IL,C,ar 9.15p,lv 4.27a

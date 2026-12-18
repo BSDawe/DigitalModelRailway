@@ -1,0 +1,24 @@
+# Illinois Central, Official Guide, May 1948, page 655 (Brendan's images, 17 Dec 2026; private repo scans/og1948_ic/): Table 4, Chicago - St. Louis, Birmingham, Savannah and Florida
+# (April 25, 1948): the St. Louis - Carbondale part, by Belleville, Pinckneyville and Murphysboro; the intermediate stations and No. 202 from Table 19 (page 657). Central Standard Time.
+# Signs: * daily; f flag stop; y (Belleville, No. 15): conditional stop.
+# No. 16 (Carbondale 4.27 a.m. - St. Louis 7.15 a.m.) runs by Du Quoin (sign at Murphysboro): entered from Table 10 (ic_t010.csv), with its Belleville 6.14 and East St. Louis 6.47
+# from this table. St. Louis: Union Station; East St. Louis: the Relay Depot (R.D.).
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Chickasaw" links="on to Memphis (Table 1, Carbondale 1.50 a.m.)" note="The Chickasaw, No. 15, St. Louis - Carbondale - Memphis (Carbondale - Memphis in Table 1)."
+#train col=No201 num=201 dir=down days="daily" kind=passenger links="St. Louis section of the City of New Orleans (No. 1) and the City of Miami (No. 53), joined at Carbondale (Table 19: 201-1, 201-53)" note="No. 201, St. Louis - Carbondale: the St. Louis section of the City of New Orleans and the City of Miami."
+#train col=No226 num=226 dir=up days="daily" kind=passenger links="St. Louis section from the City of Miami (No. 52) and No. 26 at Carbondale (Table 19: 52-226, 26-226)" note="No. 226, Carbondale - St. Louis: the St. Louis section of the City of Miami."
+#train col=No202 num=202 dir=up days="daily" kind=passenger links="St. Louis section of the City of New Orleans (No. 2), leaving it at Carbondale (Table 19: 2-202)" note="No. 202, Carbondale - St. Louis: the St. Louis section of the City of New Orleans."
+mile,station,principal,prov,tz,No15,No201,No226,No202
+0,"St. Louis (Union Station), Mo.",1,MO,C,lv 10.45p,lv 9.32a,ar 8.40p,ar 9.55p
+3.2,"East St. Louis (Relay Depot), Ill.",1,IL,C,11.03p,9.50a,8.22p,9.35p
+17.7,"Belleville, Ill.",1,IL,C,y11.28p,10.18a,7.48p,8.57p
+21.0,"Freeburg, Ill.",0,IL,C,,10.29a,7.33p,
+31.9,"New Athens, Ill.",0,IL,C,,10.39a,7.23p,
+36.2,"Lenzburg, Ill.",0,IL,C,,10.45a,f7.16p,
+40.8,"Marissa, Ill.",0,IL,C,,10.52a,7.10p,
+45.2,"Tilden, Ill.",0,IL,C,,10.57a,f7.02p,
+50.0,"Coulterville, Ill.",1,IL,C,,11.06a,6.56p,
+53.8,"Swanwick, Ill.",0,IL,C,,,,
+64.4,"Pinckneyville, Ill.",1,IL,C,,11.26a,6.34p,8.01p
+76.9,"Vergennes, Ill.",0,IL,C,,11.42a,6.14p,
+87.4,"Murphysboro, Ill.",1,IL,C,1.05a,12.01p,5.58p,7.32p
+95.4,"Carbondale, Ill.",1,IL,C,ar 1.25a,ar 12.15p,lv 5.40p,lv 7.15p

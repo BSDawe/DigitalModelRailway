@@ -1,0 +1,30 @@
+# Illinois Central, Official Guide, May 1948, page 655: Table 4 (April 25, 1948), the Illinois Central between Fulton, Ky. and Birmingham, Ala. (Fulton - Jackson, Tenn. - Corinth -
+# Jasper - Birmingham). Central Standard Time. Chicago - Fulton: Table 1 (the trains are joined there by number). Signs: * daily; v, p: conditional stops; square (Tishomingo,
+# Vina, Hodges, Hackleburg on No. 9; Milan, Jackson, Corinth, Haleyville, Jasper on Nos. 52 / 53: stop when space is available for Birmingham and beyond): dropped from the cells.
+# Beyond Birmingham (not entered, other railways): Central of Georgia to Columbus and Albany / Savannah, Atlantic Coast Line to Jacksonville (and Tampa, St. Petersburg, Sarasota,
+# Fort Myers), Florida East Coast to Miami. No. 9 Birmingham 4.10 p.m. - Jacksonville 7.20 a.m.; No. 53 Birmingham 9.57 p.m. - Miami (Table 4). No. 52 Hackleburg - Hodges - Vina
+# - Red Bay etc. not timed (express).
+#train col=No9 num=9 dir=down days="daily" kind=passenger name="The Seminole" links="from Chicago (Table 1) and St. Louis; on to Jacksonville over the Central of Georgia and Atlantic Coast Line" note="The Seminole, No. 9, Chicago - Fulton - Birmingham, on to Jacksonville (Central of Georgia, Atlantic Coast Line)."
+#train col=No53 num=53 dir=down days="daily" kind=passenger name="City of Miami" links="from Chicago (Table 1); on to Miami over the Central of Georgia, Atlantic Coast Line and Florida East Coast" note="City of Miami, No. 53, Chicago - Birmingham, on to Miami: streamliner. Days: for dates operated see the equipment pages (not on file)."
+#train col=No10 num=10 dir=up days="daily" kind=passenger name="The Seminole" links="from Jacksonville (Atlantic Coast Line, Central of Georgia); on to Chicago (Table 1)" note="The Seminole, No. 10, Jacksonville - Birmingham - Fulton - Chicago."
+#train col=No52 num=52 dir=up days="daily" kind=passenger name="City of Miami" links="from Miami (FEC, ACL, Central of Georgia); on to Chicago (Table 1)" note="City of Miami, No. 52, Miami - Birmingham - Chicago: streamliner. Days: see the equipment pages (not on file)."
+mile,station,principal,prov,tz,No9,No53,No10,No52
+405.0,"Fulton, Ky.",1,KY,C,lv 7.28a,lv 3.09p,ar 8.25p,ar 3.25p
+416.6,"Martin, Tenn.",1,TN,C,7.47a,,8.10p,
+424.6,"Sharon, Tenn.",0,TN,C,,,,
+430.5,"Greenfield, Tenn.",0,TN,C,v8.04a,,p7.49p,
+436.0,"Bradford, Tenn.",0,TN,C,,,,
+447.5,"Milan, Tenn.",1,TN,C,8.30a,3.51p,7.22p,2.38p
+456.1,"Medina, Tenn.",0,TN,C,,,,
+469.6,"Jackson, Tenn.",1,TN,C,9.17a,4.25p,6.55p,2.12p
+528.2,"Corinth, Miss.",1,MS,C,10.48a,5.36p,5.05p,1.04p
+555.4,"Tishomingo, Miss.",0,MS,C,11.24a,,4.15p,
+560.8,"Dennis, Miss.",0,MS,C,,,,
+564.4,"Belmont, Miss.",0,MS,C,11.38a,,4.04p,
+570.5,"Red Bay, Ala.",0,AL,C,11.50a,,3.53p,
+577.3,"Vina, Ala.",0,AL,C,11.59a,,3.40p,
+586.6,"Hodges, Ala.",0,AL,C,12.22p,,3.29p,
+593.9,"Hackleburg, Ala.",0,AL,C,12.36p,,3.21p,
+607.1,"Haleyville, Ala.",1,AL,C,1.05p,7.07p,3.02p,11.43a
+648.0,"Jasper, Ala.",1,AL,C,2.45p,8.35p,1.32p,10.23a
+689.9,"Birmingham, Ala.",1,AL,C,ar 4.10p,ar 9.57p,lv 12.01p,lv 8.58a
