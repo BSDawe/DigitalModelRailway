@@ -89,6 +89,15 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] Chicago fixes (Brendan, 18 Dec 2026, queued):
+  - NYC trains into and out of Central Station (Big Four, Michigan Central) on the steam / diesel line (the Michigan Central's straight track), not the electric suburban line.
+  - South Chicago trains: from / to shown as "South Chicago", not "Chicago" (cityOf strips the bracket: "Chicago (91st Street, South Chicago)" -> "Chicago"; IC suburban ends,
+    and any other South Chicago terminal).
+  - Departure boards: the IC electric trains read "Illinois Central Electric to ..." in place of "Motor train" (icsub trips' name; check the panel and the list too).
+- [ ] Geismar and Ethel, La. (Brendan, 18 Dec 2026: to double-check): IC Table 40 (ict040). Now: Ethel at -91.1059, 30.8095, drawn principal; Geismar at -90.9772, 30.2052,
+  minor. Check their positions, how they were placed and whether they should be minor or principal stations.
+- [ ] State tags (Brendan, 18 Dec 2026): Ky., Ala. and Miss. are not in the hidden-tag lists (page_template.html shortName and station_names.py TAG: add to both), so
+  Kentucky, Alabama and Mississippi stations show their state on the page. Check the other new states (La., Tex., Ark., Tenn. are in) at the same time.
 - [ ] IC electric suburban, to confirm (V417): (1) Monday 5 July 1948: the folder runs Sunday schedules on the Fourth of July (a Sunday in 1948); the South Shore took Monday 5 July
   as the holiday (Brendan, 26 Nov 2026), the IC suburban runs its weekday schedule for now. (2) The electric line is drawn 50 m east of the steam line from just south of Central
   Station to Richton (Claude's drawing choice; the real right of way had the electric tracks beside the steam tracks, a few metres apart). (3) Times read as printed where odd: No. 590
