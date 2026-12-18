@@ -93,7 +93,8 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   Blue Island, Matteson; electrified 1926) are absent. Wanted: a 1948 timetable (IC suburban folder or Official Guide page) and a ruling on drawing (interurban-style EMUs, like
   the NYC electric zone). The lakefront track is partly on the map already (South Shore and MC trains over it).
   Reference saved (Brendan, 18 Dec 2026): https://www.chicagorailfan.com/tt3ic.html, the IC commuter timetable of 1939 (about 31 scanned pages; the days' schedules combined;
-  South Chicago branch every ten minutes all day). A 1939 stand-in unless a 1948 source turns up; the images can't be fetched from here, so they would need sending.
+  South Chicago branch every ten minutes all day). The suburban tables are not in the Official Guide (Brendan: common for suburban services), so the 1939 folder is the likely source (a
+  stand-in, like the 1951 M&SC folder) unless a 1948 IC suburban folder turns up; the images can't be fetched from here, so they would need sending.
 - [ ] Chicago Central Station tracks (Brendan, 17 Dec 2026, to fix): the IC / MC / Big Four approach and station tracks at Central Station need correcting (look at the IC KMZ pieces
   there against the NYC Chicago trace; check which lines draw them and their owner).
 - [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
