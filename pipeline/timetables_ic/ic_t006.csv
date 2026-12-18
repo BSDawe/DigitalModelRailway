@@ -1,0 +1,19 @@
+# Illinois Central, Official Guide, May 1948, page 656: Table 6, Chicago and Sioux Falls (April 25, 1948): the Cherokee - Sioux Falls branch, mixed trains Nos. 741 / 742 (dot sign),
+# daily except Sunday. Central Standard Time. Miles from Chicago (by Table 5). The Chicago - Cherokee rows (No. 12 Cherokee 8.20 p.m. - Chicago 8.30 a.m.; Chicago 8.30 - Cherokee 8.20)
+# are Table 5 trains: not entered here.
+#train col=M741 num=741 dir=down days="ex Sun" kind=mixed note="Mixed train No. 741, Cherokee - Sioux Falls, daily except Sunday."
+#train col=M742 num=742 dir=up days="ex Sun" kind=mixed note="Mixed train No. 742, Sioux Falls - Cherokee, daily except Sunday."
+mile,station,principal,prov,tz,M741,M742
+450.4,"Cherokee, Iowa",1,IA,C,lv 7.45a,ar 5.00p
+458.7,"Larrabee, Iowa",0,IA,C,8.10a,4.25p
+464.6,"Calumet, Iowa",0,IA,C,8.23a,4.00p
+470.2,"Gaza, Iowa",0,IA,C,8.35a,3.40p
+475.6,"Primghar, Iowa",1,IA,C,8.47a,3.20p
+481.9,"Archer, Iowa",0,IA,C,8.59a,2.50p
+489.1,"Sheldon, Iowa",1,IA,C,9.16a,2.30p
+495.2,"Matlock, Iowa",0,IA,C,9.30a,1.55p
+503.1,"George, Iowa",0,IA,C,9.48a,1.30p
+513.9,"Rock Rapids, Iowa",1,IA,C,10.10a,12.40p
+527.0,"Hills, Minn.",1,MN,C,10.35a,11.30a
+537.6,"Rowena, S.Dak.",0,SD,C,10.59a,10.59a
+547.1,"Sioux Falls, S.Dak.",1,SD,C,ar 11.30a,lv 10.30a

@@ -1,0 +1,90 @@
+# Illinois Central, Official Guide, May 1948, page 656 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/): Table 5, Chicago and Sioux City (April 25, 1948).
+# Central Standard Time. Miles from Chicago. Signs: * daily; f flag stop; t, v, y, z: conditional stops (kept before the time); No. 16 at Hines: a sign read as natural (kept as a
+# plain time). Rockford (9th St.) at mile 83.5: no train times. Waddams Grove printed "Waddam's Grove". Nos. 13 / 14 carry no checked baggage. Through cars to Sioux Falls: Table 6.
+#train col=No11 num=11 dir=down days="daily" kind=passenger name="The Hawkeye" note="The Hawkeye, No. 11, Chicago - Dubuque - Waterloo - Sioux City."
+#train col=No13 num=13 dir=down days="daily" kind=passenger name="Land O' Corn" note="Land O' Corn, No. 13, Chicago - Waterloo (no checked baggage)."
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Iowan" note="The Iowan, No. 15, Chicago - Sioux City."
+#train col=No14 num=14 dir=up days="daily" kind=passenger name="Land O' Corn" note="Land O' Corn, No. 14, Waterloo - Chicago (no checked baggage)."
+#train col=No16 num=16 dir=up days="daily" kind=passenger name="The Iowan" note="The Iowan, No. 16, Sioux City - Chicago."
+#train col=No12 num=12 dir=up days="daily" kind=passenger name="The Hawkeye" note="The Hawkeye, No. 12, Sioux City - Waterloo - Dubuque - Chicago."
+mile,station,principal,prov,tz,No11,No13,No15,No14,No16,No12
+0,"Chicago (Central Station), Ill.",1,IL,C,lv 11.00p,lv 5.30p,lv 8.05a,ar 12.15p,ar 9.30p,ar 8.30a
+7.6,"Hawthorne, Ill.",0,IL,C,,,,,,
+9.6,"Berwyn, Ill.",0,IL,C,,,,,,
+12.5,"Hines, Ill.",1,IL,C,,f5.54p,f8.32a,,8.54p,f8.01a
+16.0,"Hillside, Ill.",0,IL,C,,,,,,
+17.9,"Elmhurst, Ill.",0,IL,C,,,,,,
+28.1,"Cloverdale, Ill.",0,IL,C,,,,,,
+33.7,"Munger, Ill.",0,IL,C,,,,,,
+37.6,"Coleman, Ill.",0,IL,C,,,,,8.21p,
+42.9,"Bowes, Ill.",0,IL,C,,,,,,
+45.4,"Plato Center, Ill.",0,IL,C,,,,,,
+51.7,"Burlington, Ill.",0,IL,C,,,,,,
+57.6,"Charter Grove, Ill.",0,IL,C,,,,,,
+60.0,"Genoa, Ill.",1,IL,C,,t6.36p,9.30a,10.56a,7.57p,
+65.8,"Colvin Park, Ill.",0,IL,C,,,,,,
+72.3,"Irene, Ill.",0,IL,C,,,,,,
+77.7,"Perryville, Ill.",0,IL,C,,,,,,
+83.5,"Rockford (9th St.), Ill.",0,IL,C,,,,,,
+85.2,"Rockford, Ill.",1,IL,C,ar 12.35a / lv 12.50a,ar 7.00p / lv 7.00p,ar 10.05a / lv 10.20a,ar 10.30a / lv 10.30a,ar 7.02p / lv 7.22p,ar 6.30a / lv 6.40a
+93.0,"Alworth, Ill.",0,IL,C,,,,,,
+98.8,"Seward, Ill.",0,IL,C,,,,,,
+104.7,"Evarts, Ill.",0,IL,C,,,,,,
+113.0,"Freeport, Ill.",1,IL,C,ar 1.15a / lv 1.30a,ar 7.30p / lv 7.33p,ar 11.10a / lv 11.25a,ar 9.55a / lv 9.58a,ar 6.15p / lv 6.25p,ar 5.40a / lv 5.55a
+120.9,"Eleroy, Ill.",0,IL,C,,,,,,
+125.5,"Lena, Ill.",0,IL,C,,,11.46a,,5.57p,z5.22a
+129.5,"Waddams Grove, Ill.",0,IL,C,,,,,,
+137.1,"Warren, Ill.",1,IL,C,2.03a,f7.58p,12.05p,,5.42p,z5.09a
+143.0,"Apple River, Ill.",0,IL,C,,,12.14p,,f5.35p,f5.02a
+151.2,"Scales Mound, Ill.",0,IL,C,,,12.26p,,f5.24p,f4.52a
+164.0,"Galena, Ill.",1,IL,C,2.43a,8.31p,12.55p,8.58a,5.00p,4.29a
+180.2,"East Dubuque, Ill.",0,IL,C,,,1.23p,,,
+181.8,"Dubuque, Iowa",1,IA,C,ar 3.11a / lv 3.21a,ar 9.00p / lv 9.00p,ar 1.33p / lv 1.45p,ar 8.34a / lv 8.34a,ar 4.22p / lv 4.28p,ar 3.48a / lv 3.58a
+191.4,"Julien, Iowa",0,IA,C,,,,,,
+196.4,"Peosta, Iowa",0,IA,C,,,,,,
+200.7,"Epworth, Iowa",0,IA,C,,,,,,
+204.6,"Farley, Iowa",1,IA,C,,,2.36p,,,
+211.0,"Dyersville, Iowa",1,IA,C,4.06a,f9.41p,2.47p,f7.55a,3.33p,3.03a
+218.7,"Earlville, Iowa",0,IA,C,,,,,,
+222.5,"Delaware, Iowa",1,IA,C,,,,,,
+228.6,"Manchester, Iowa",1,IA,C,4.26a,9.59p,3.26p,7.36a,3.02p,2.35a
+235.5,"Masonville, Iowa",0,IA,C,,,,,,
+242.7,"Winthrop, Iowa",0,IA,C,,,,,,
+251.1,"Independence, Iowa",1,IA,C,4.54a,10.23p,4.09p,7.12a,2.35p,2.04a
+259.8,"Jesup, Iowa",0,IA,C,,,4.29p,,,
+274.9,"Waterloo, Iowa",1,IA,C,ar 5.25a / lv 5.40a,ar 10.55p,ar 5.10p / lv 5.25p,lv 6.45a,ar 2.00p / lv 2.05p,ar 1.10a / lv 1.25a
+282.0,"Cedar Falls, Iowa",1,IA,C,5.57a,,5.40p,,1.40p,12.46a
+292.1,"New Hartford, Iowa",0,IA,C,,,6.00p,,1.24p,
+302.7,"Parkersburg, Iowa",1,IA,C,6.23a,,6.13p,,1.13p,12.20a
+305.6,"Aplington, Iowa",0,IA,C,,,6.19p,,1.06p,
+309.5,"Austinville, Iowa",0,IA,C,,,6.23p,,f1.01p,
+314.9,"Ackley, Iowa",1,IA,C,6.41a,,6.35p,,12.55p,12.02a
+325.7,"Iowa Falls, Iowa",1,IA,C,7.02a,,6.55p,,12.38p,11.45p
+332.1,"Alden, Iowa",0,IA,C,,,f7.04p,,12.29p,
+340.7,"Williams, Iowa",0,IA,C,,,7.14p,,12.20p,
+345.7,"Blairsburg, Iowa",0,IA,C,,,7.20p,,12.12p,
+354.9,"Webster City, Iowa",1,IA,C,7.43a,,7.38p,,11.55a,11.00p
+363.7,"Duncombe, Iowa",0,IA,C,,,7.50p,,11.43a,
+374.6,"Fort Dodge, Iowa",1,IA,C,ar 8.10a / lv 8.30a,,ar 8.15p / lv 8.30p,,ar 11.10a / lv 11.25a,ar 10.20p / lv 10.35p
+380.5,"Tara, Iowa",1,IA,C,,,,,,
+384.3,"Barnum, Iowa",0,IA,C,,,,,10.45a,
+393.1,"Manson, Iowa",1,IA,C,9.10a,,8.58p,,10.34a,9.46p
+400.9,"Pomeroy, Iowa",0,IA,C,9.24a,,9.08p,,10.20a,
+409.4,"Fonda, Iowa",1,IA,C,9.38a,,9.22p,,10.10a,9.22p
+417.6,"Newell, Iowa",0,IA,C,10.00a,,9.32p,,10.00a,f9.10p
+422.5,"Sulphur Springs, Iowa",0,IA,C,,,,,f9.47a,
+428.0,"Storm Lake, Iowa",1,IA,C,10.18a,,9.53p,,9.40a,8.55p
+433.7,"Alta, Iowa",0,IA,C,10.28a,,,,9.26a,
+441.1,"Aurelia, Iowa",1,IA,C,10.38a,,,,9.14a,
+450.4,"Cherokee, Iowa",1,IA,C,11.00a,,10.35p,,9.00a,8.20p
+456.9,"Meriden, Iowa",0,IA,C,,,,,8.42a,
+461.1,"Cleghorn, Iowa",0,IA,C,,,,,8.35a,
+465.6,"Marcus, Iowa",0,IA,C,11.27a,,,,8.29a,v7.51p
+474.1,"Remsen, Iowa",0,IA,C,11.37a,,,,8.18a,
+478.5,"Oyens, Iowa",0,IA,C,,,,,f8.10a,
+484.4,"Le Mars, Iowa",1,IA,C,11.55a,,11.20p,,8.00a,7.26p
+491.3,"Merrill, Iowa",1,IA,C,,,,,f7.50a,
+498.1,"Hinton, Iowa",0,IA,C,,,,,f7.42a,
+501.8,"James, Iowa",0,IA,C,,,,,,
+505.2,"Leeds, Iowa",0,IA,C,,,,,,
+509.6,"Sioux City, Iowa",1,IA,C,ar 12.45p,,ar 11.55p,,lv 7.20a,lv 6.45p
