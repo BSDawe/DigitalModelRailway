@@ -1,0 +1,34 @@
+# Illinois Central (Yazoo & Mississippi Valley), Official Guide, May 1948, page 660 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 43, Lake Cormorant, Tutwiler
+# and Greenwood (April 25, 1948). Central Standard Time. Miles from Memphis (Memphis - Lake Cormorant the Table 40 line). Signs: * daily; f flag stop (Lost Lake, Askew: f without
+# times, not entered). Minter City: no mileage, no times (not entered).
+#train col=No33 num=33 dir=down days="daily" kind=passenger note="No. 33, Memphis - Lake Cormorant - Tutwiler - Greenwood (Yazoo & Mississippi Valley)."
+#train col=No32 num=32 dir=up days="daily" kind=passenger note="No. 32, Greenwood - Tutwiler - Lake Cormorant - Memphis (Yazoo & Mississippi Valley)."
+mile,station,principal,prov,tz,No33,No32
+0,"Memphis (Central Station), Tenn.",1,TN,C,lv 5.15p,ar 11.45a
+20.4,"Lake Cormorant, Miss.",1,MS,C,5.56p,11.05a
+22.6,"Marienette, Miss.",0,MS,C,,
+25.8,"Banks, Miss.",0,MS,C,f6.04p,f10.53a
+28.8,"Lost Lake, Miss.",0,MS,C,,
+34.5,"Prichard, Miss.",0,MS,C,6.19p,10.37a
+36.6,"Dooley, Miss.",0,MS,C,,
+39.5,"Savage, Miss.",0,MS,C,6.27p,10.27a
+44.1,"Sarah, Miss.",0,MS,C,f6.36p,f10.19a
+45.8,"Askew, Miss.",0,MS,C,,
+48.8,"Crenshaw, Miss.",0,MS,C,6.45p,10.10a
+54.2,"Sledge, Miss.",0,MS,C,6.54p,10.00a
+60.4,"Darling, Miss.",0,MS,C,f7.05p,9.49a
+67.5,"Marks, Miss.",0,MS,C,7.16p,9.35a
+71.3,"Lambert, Miss.",1,MS,C,7.25p,9.22a
+81.0,"Vance, Miss.",0,MS,C,f7.51p,f8.55a
+87.3,"Tutwiler, Miss.",1,MS,C,8.16p,8.40a
+92.2,"Sumner, Miss.",0,MS,C,f8.24p,f8.26a
+94.6,"Webb, Miss.",0,MS,C,f8.29p,f8.20a
+100.9,"Swan Lake, Miss.",1,MS,C,8.42p,8.08a
+104.6,"Glendora, Miss.",0,MS,C,f8.51p,f8.01a
+107.3,"Black Bayou Junction, Miss.",0,MS,C,f8.56p,f7.55a
+112.5,"Philipp, Miss.",1,MS,C,f9.04p,7.46a
+117.0,"Ruby, Miss.",0,MS,C,f9.10p,f7.37a
+120.3,"Money, Miss.",0,MS,C,f9.15p,f7.31a
+124.9,"Craigside, Miss.",0,MS,C,f9.21p,f7.23a
+129.2,"Grenada Junction, Miss.",1,MS,C,,
+130.4,"Greenwood, Miss.",1,MS,C,ar 9.30p,lv 7.05a
