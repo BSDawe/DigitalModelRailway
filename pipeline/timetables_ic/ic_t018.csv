@@ -1,0 +1,60 @@
+# Illinois Central, Official Guide, May 1948, page 657 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 18, Chicago, Springfield and St. Louis (April 25, 1948).
+# Central Standard Time. Miles from Chicago (Chicago - Kankakee the main line, then the Gilman - Springfield - St. Louis line). Signs: * daily; n arrives and departs from the 5th and
+# Madison Sts. station (Springfield; entered as the station name); a, b, g, r and dot: conditional stops (kept before the time). Not entered: the Clinton - Decatur rows (e: Illinois
+# Terminal Electric connections: No. 21 Decatur 11.45, No. 19 4.25, No. 22 from Decatur 10.30, No. 20 5.15) and column 1 (the City of New Orleans, Table 1, with its Decatur
+# connection via Champaign and the Illinois Terminal, Decatur 1.48 p.m.).
+#train col=No17 num=17 dir=down days="daily" kind=passenger name="The Night Diamond" note="The Night Diamond, No. 17, Chicago - Springfield - St. Louis."
+#train col=No21 num=21 dir=down days="daily" kind=passenger name="The Green Diamond" note="The Green Diamond, No. 21, Chicago - Springfield - St. Louis: streamliner. Litchfield: dot sign (flag for or from Chicago)."
+#train col=No19 num=19 dir=down days="daily" kind=passenger name="The Daylight" note="The Daylight, No. 19, Chicago - Springfield - St. Louis."
+#train col=No18 num=18 dir=up days="daily" kind=passenger name="The Night Diamond" note="The Night Diamond, No. 18, St. Louis - Springfield - Chicago."
+#train col=No22 num=22 dir=up days="daily" kind=passenger name="The Green Diamond" note="The Green Diamond, No. 22, St. Louis - Springfield - Chicago: streamliner."
+#train col=No20 num=20 dir=up days="daily" kind=passenger name="The Daylight" note="The Daylight, No. 20, St. Louis - Springfield - Chicago."
+mile,station,principal,prov,tz,No17,No21,No19,No18,No22,No20
+0,"Chicago (Central Station), Ill.",1,IL,C,lv 11.50p,lv 5.15p,lv 11.00a,ar 7.00a,ar 2.10p,ar 10.10p
+6.5,"Chicago (63rd Street), Ill.",1,IL,C,12.04a,5.25p,11.10a,6.47a,1.55p,9.55p
+13.1,"Kensington, Ill.",1,IL,C,,,,r6.36a,,
+18.6,"Harvey, Ill.",0,IL,C,,,,,,
+54.4,"Kankakee, Ill.",1,IL,C,1.00a,6.05p,11.50a,5.40a,1.08p,9.08p
+79.6,"Gilman, Ill.",1,IL,C,1.30a,,,g5.07a,,
+85.0,"Ridgeville, Ill.",0,IL,C,,,,,,
+88.7,"Thawville, Ill.",0,IL,C,a1.41a,,,b4.55a,,
+94.2,"Roberts, Ill.",0,IL,C,a1.48a,,,b4.49a,,
+98.8,"Melvin, Ill.",0,IL,C,a1.54a,,,b4.44a,,
+104.6,"Guthrie, Ill.",0,IL,C,,,,,,
+108.5,"Gibson City, Ill.",1,IL,C,2.11a,a6.48p,g12.35p,4.30a,12.16p,8.16p
+114.2,"Harpster, Ill.",0,IL,C,,,,,,
+120.3,"Belleflower, Ill.",0,IL,C,,,,,,
+121.8,"Lauretta, Ill.",0,IL,C,,,,,,
+124.2,"Kumler, Ill.",0,IL,C,,,,,,
+125.9,"Weedman, Ill.",0,IL,C,,,,,,
+129.1,"Farmer City, Ill.",1,IL,C,2.43a,a7.06p,,4.07a,,b7.59p
+133.5,"Parnell, Ill.",0,IL,C,,,,,,
+135.1,"Fullerton, Ill.",0,IL,C,,,,,,
+137.7,"DeWitt, Ill.",0,IL,C,,,,,,
+142.2,"Birkbeck, Ill.",0,IL,C,,,,,,
+147.1,"Clinton, Ill.",1,IL,C,ar 3.10a / lv 3.18a,ar 7.28p / lv 7.30p,ar 1.13p / lv 1.15p,ar 3.35a / lv 3.43a,ar 11.42a / lv 11.44a,ar 7.42p / lv 7.44p
+155.2,"Kenney, Ill.",0,IL,C,,,,,,
+161.3,"Chestnut, Ill.",0,IL,C,,,,,,
+167.6,"Mt. Pulaski, Ill.",1,IL,C,3.44a,7.49p,,3.04a,,
+171.7,"Lake Fork, Ill.",0,IL,C,,,,,,
+175.4,"Cornland, Ill.",0,IL,C,,,,,,
+178.3,"Buffalo Hart, Ill.",0,IL,C,,,,,,
+182.8,"Barclay, Ill.",0,IL,C,,,,,,
+191.8,"Springfield (5th and Madison Streets), Ill.",1,IL,C,ar 4.25a / lv 4.25a,ar 8.20p / lv 8.20p,ar 2.00p / lv 2.00p,ar 2.25a / lv 2.25a,ar 11.00a / lv 11.00a,ar 6.55p / lv 6.55p
+199.7,"Toronto, Ill.",0,IL,C,,,,,,
+205.9,"Glenarm, Ill.",0,IL,C,,,,,,
+208.5,"Cimic, Ill.",0,IL,C,,,,,,
+210.0,"Divernon, Ill.",0,IL,C,a4.57a,,,b1.48a,,
+215.4,"Thomasville, Ill.",0,IL,C,,,,,,
+218.7,"Farmersville, Ill.",0,IL,C,,,,,,
+223.1,"Waggoner, Ill.",0,IL,C,,,,,,
+237.0,"Litchfield, Ill.",1,IL,C,g5.27a,9.06p,g2.47p,b1.20a,b10.13a,g6.13p
+245.1,"Mt. Olive, Ill.",1,IL,C,,,,,,
+250.8,"Binney, Ill.",0,IL,C,,,,,,
+257.9,"Alhambra, Ill.",1,IL,C,,,,,,
+265.1,"Marine, Ill.",0,IL,C,,,,,,
+273.7,"Mont, Ill.",0,IL,C,,,,,,
+277.2,"Glen Carbon, Ill.",0,IL,C,,,,,,
+287.5,"Madison, Ill.",1,IL,C,,,,,,
+290.8,"East St. Louis (Relay Depot), Ill.",1,IL,C,6.50a,10.07p,3.52p,12.05a,9.15a,5.15p
+294.2,"St. Louis (Union Station), Mo.",1,MO,C,ar 7.15a,ar 10.25p,ar 4.10p,lv 11.50p,lv 9.00a,lv 5.00p
