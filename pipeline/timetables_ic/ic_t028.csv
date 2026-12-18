@@ -1,0 +1,54 @@
+# Illinois Central, Official Guide, May 1948, page 658 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/): Table 28, Louisville, Memphis and New Orleans
+# (April 25, 1948): the Louisville - Paducah - Fulton line. Central Standard Time. Miles from Louisville. Signs: * daily; f flag stop; h stops on signal to receive for Louisville
+# (No. 102, Eddyville); No. 103's Eddyville sign unclear (kept as a plain time). Mile 208.9 printed "Calvert (Cumberland Riv.) (Tennessee Riv.) (Kentucky Dam)": entered as Kentucky Dam.
+# Not entered: the B&O (Nos. 63 / 54) and L&N (No. 2) Cincinnati - Louisville connections (other railways); the Fulton - Memphis - New Orleans rows (Nos. 3 / 4, 1 / 2, 25 / 26:
+# Table 1; this table adds Moffatt, mile 288.0 from Louisville, and Lucy, 378.9, with no times but f for Nos. 25 / 26).
+#train col=No103 num=103 dir=down days="daily" kind=passenger name="Irvin S. Cobb" links="Louisville - Memphis - New Orleans cars go on from Fulton in No. 3, the Louisiane (Table 1)" note="Irvin S. Cobb, No. 103, Louisville - Paducah - Fulton; cars on to Memphis and New Orleans in No. 3."
+#train col=No101 num=101 dir=down days="daily" kind=passenger name="The City of New Orleans" links="the Louisville section of the City of New Orleans, joining No. 1 at Fulton (Table 1)" note="The City of New Orleans (Louisville section), No. 101, Louisville - Fulton; on to New Orleans in No. 1."
+#train col=No102 num=102 dir=up days="daily" kind=passenger name="The City of New Orleans" links="the Louisville section of the City of New Orleans, leaving No. 2 at Fulton (Table 1)" note="The City of New Orleans (Louisville section), No. 102, Fulton - Louisville; from New Orleans in No. 2."
+#train col=No104 num=104 dir=up days="daily" kind=passenger name="Irvin S. Cobb" links="cars from Memphis in No. 4, the Louisiane, at Fulton (Table 1)" note="Irvin S. Cobb, No. 104, Fulton - Paducah - Louisville; cars from Memphis in No. 4."
+mile,station,principal,prov,tz,No103,No101,No102,No104
+0,"Louisville, Ky.",1,KY,C,lv 9.10p,lv 8.00a,ar 11.55p,ar 7.30a
+21.6,"West Point, Ky.",0,KY,C,,,,
+27.4,"Muldraugh, Ky.",0,KY,C,,,,
+29.1,"Tip Top, Ky.",0,KY,C,,,,
+31.3,"Fort Knox, Ky.",1,KY,C,10.05p,8.51a,11.05p,6.30a
+34.3,"Red Hill, Ky.",0,KY,C,,,,
+37.5,"Vine Grove, Ky.",0,KY,C,,,,
+41.9,"Riney, Ky.",0,KY,C,,,,
+47.8,"Cecilia, Ky.",1,KY,C,10.29p,9.11a,10.29p,6.01a
+56.0,"East View, Ky.",0,KY,C,,,,
+62.9,"Big Clifty, Ky.",0,KY,C,,,,
+68.3,"Clarkson, Ky.",0,KY,C,,,,
+72.5,"Leitchfield, Ky.",1,KY,C,11.13p,9.45a,9.53p,5.21a
+79.1,"Millwood, Ky.",0,KY,C,,,,
+84.8,"Caneyville, Ky.",0,KY,C,,,,
+88.9,"Spring Lick, Ky.",0,KY,C,,,,
+97.3,"Horse Branch, Ky.",1,KY,C,,,,
+101.2,"Rosine, Ky.",0,KY,C,,,,
+104.6,"Horton, Ky.",0,KY,C,,,,
+109.6,"Beaver Dam, Ky.",1,KY,C,12.08a,10.33a,9.05p,4.25a
+112.8,"McHenry, Ky.",0,KY,C,,,,
+118.6,"Rockport, Ky.",1,KY,C,,,,
+122.3,"Nelson, Ky.",0,KY,C,,,,
+127.7,"Central City, Ky.",1,KY,C,12.48a,11.06a,8.38p,3.59a
+131.1,"Mercer, Ky.",0,KY,C,,,,
+134.9,"Greenville, Ky.",1,KY,C,1.05a,11.18a,8.22p,3.34a
+140.2,"Graham, Ky.",0,KY,C,,,,
+145.2,"Bakersport, Ky.",0,KY,C,,,,
+148.1,"White Plains, Ky.",0,KY,C,,,,
+152.2,"Nortonville, Ky.",1,KY,C,1.28a,11.36a,8.01p,3.13a
+158.4,"St. Charles, Ky.",0,KY,C,,,,
+166.6,"Dawson Springs, Ky.",1,KY,C,2.01a,12.00p,7.34p,2.45a
+181.2,"Princeton, Ky.",1,KY,C,2.30a,12.22p,7.17p,2.20a
+186.7,"Dulaney, Ky.",0,KY,C,,,,
+193.2,"Eddyville, Ky.",1,KY,C,2.45a,12.36p,h6.58p,f1.57a
+193.7,"Kuttawa, Ky.",1,KY,C,2.47a,,6.55p,1.53a
+208.9,"Kentucky Dam, Ky.",0,KY,C,,f12.58p,f6.35p,
+225.4,"Paducah, Ky.",1,KY,C,ar 3.35a / lv 3.50a,ar 1.18p / lv 1.30p,ar 6.05p / lv 6.15p,ar 12.55a / lv 1.07a
+243.2,"Hickory, Ky.",0,KY,C,,,,
+248.7,"Mayfield, Ky.",1,KY,C,4.17a,1.55p,5.39p,12.29a
+254.4,"Pryors, Ky.",0,KY,C,,,,
+257.8,"Wingo, Ky.",0,KY,C,,,,
+264.7,"Water Valley, Ky.",1,KY,C,,,,
+271.2,"Fulton, Ky.",1,KY,C,ar 4.55a,ar 2.30p,lv 5.07p,lv 11.55p
