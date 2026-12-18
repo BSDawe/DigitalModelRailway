@@ -2,16 +2,16 @@
 # Central Standard Time. Miles from Chicago. Signs: * daily; dagger daily except Sunday; f flag stop; a stops only to discharge; the other letters (b, d, e, h, j, l, n, o, q, r, t, v, w, x, z)
 # are conditional stops (receive / discharge for given points): kept as printed before the time. Square (regular stop Sunday and holidays, flag other days) and psi (discharge only)
 # are dropped from the cells. North Cairo: connecting motor service to Cairo (not entered). The St. Louis row (through cars and sections joining at Carbondale) and the Louisville
-# row (Table 28, joining at Fulton) are not entered here: see Tables 4, 10 and 28. Doubts: No. 10 Effingham read a2.15 (smudged). No. 26 Kinmundy 8.12 - Farina 8.35 and Watson 9.04 -
+# row (Table 28, joining at Fulton) are not entered here: see Tables 4, 10 and 28. No. 26 Kinmundy 8.12 - Farina 8.35 and Watson 9.04 -
 # Effingham 9.53 as printed (long dwells?). No. 16 Du Quoin 4.48 a.m. (Table 1) vs 4.52 (Table 10): the train runs Carbondale - St. Louis by Du Quoin, entered from Table 10.
-# City of Miami (Nos. 52 / 53): dates operated in the equipment pages, not on file.
+# City of Miami (Nos. 52 / 53): every third day, dates from the equipment pages (see the train notes). No. 10 Effingham a2.15 confirmed (Brendan).
 #train col=No9 num=9 dir=down days="daily" kind=passenger name="The Seminole" links="on to Birmingham and Jacksonville (Table 4)" note="The Seminole, No. 9, Chicago - Fulton - Birmingham (Table 4) - Jacksonville."
 #train col=No3 num=3 dir=down days="daily" kind=passenger name="The Louisiane" links="St. Louis cars from No. 15 at Carbondale; Louisville cars (Table 28) at Fulton" note="The Louisiane, No. 3, Chicago - Memphis - New Orleans."
 #train col=No15 num=15 dir=down days="daily" kind=passenger name="The Chickasaw" links="from St. Louis 10.45 p.m. (Table 4)" note="The Chickasaw, No. 15, St. Louis - Carbondale - Memphis (St. Louis - Carbondale in Table 4)."
 #train col=No29 num=29 dir=down days="daily" kind=passenger name="The Illini" note="The Illini, No. 29, Chicago - Carbondale. Onarga: sign w (discharge from Chicago), no time printed."
 #train col=No5 num=5 dir=down days="daily" kind=passenger name="The Panama Limited" links="St. Louis section from 6.45 p.m. joins at Carbondale (Table 4)" note="The Panama Limited, No. 5, Chicago - New Orleans: diesel-electric streamlined, all Pullman. Mattoon and Effingham: signs j / w, no time printed."
 #train col=No31 num=31 dir=down days="ex Sun" kind=passenger note="No. 31, Chicago - Champaign, daily except Sunday."
-#train col=No53 num=53 dir=down days="daily" kind=passenger name="City of Miami" links="on to Birmingham and Miami (Table 4)" note="City of Miami, No. 53, Chicago - Birmingham (Table 4) - Miami: streamliner. Days: for dates operated see the equipment pages (not on file)."
+#train col=No53 num=53 dir=down days="Tue,Fri" kind=passenger name="City of Miami" links="on to Birmingham and Miami (Table 4)" note="City of Miami, No. 53, Chicago - Birmingham (Table 4) - Miami: streamliner. Every third day: from Chicago May 1, 4, ... July 3, 6, 9, 12 (in the target week Tue. July 6, Fri. July 9; equipment-page images from Brendan, 17 Dec 2026)."
 #train col=No1 num=1 dir=down days="daily" kind=passenger name="The City of New Orleans" links="St. Louis section from 9.32 a.m. joins at Carbondale (Table 4); Louisville section (Table 28) at Fulton" note="The City of New Orleans, No. 1, Chicago - New Orleans: streamlined, all coach."
 #train col=No25 num=25 dir=down days="daily" kind=passenger name="Southern Express" note="Southern Express, No. 25, Chicago - Memphis - New Orleans (all stations)."
 #train col=No27 num=27 dir=down days="daily" kind=passenger name="Miss Lou" note="Miss Lou, No. 27, Jackson - New Orleans: diesel-electric streamlined, air-conditioned."
@@ -24,7 +24,7 @@
 #train col=No2 num=2 dir=up days="daily" kind=passenger name="The City of New Orleans" links="St. Louis section leaves at Carbondale (arr. 9.55 p.m., Table 4); Louisville section (Table 28) at Fulton" note="The City of New Orleans, No. 2, New Orleans - Chicago: streamlined, all coach."
 #train col=No4 num=4 dir=up days="daily" kind=passenger name="The Louisiane" links="St. Louis cars leave at Carbondale (arr. 7.15 a.m.); Louisville cars (Table 28) at Fulton" note="The Louisiane, No. 4, Memphis - Chicago. Bardwell, Clinton: signs o / crescent, no times printed."
 #train col=No10 num=10 dir=up days="daily" kind=passenger name="The Seminole" links="from Jacksonville and Birmingham (Table 4)" note="The Seminole, No. 10, Jacksonville - Birmingham (Table 4) - Fulton - Chicago. Rantoul: sign q, no time printed."
-#train col=No52 num=52 dir=up days="daily" kind=passenger name="City of Miami" links="from Miami and Birmingham (Table 4)" note="City of Miami, No. 52, Miami - Birmingham (Table 4) - Chicago: streamliner. Days: for dates operated see the equipment pages (not on file)."
+#train col=No52 num=52 dir=up days="Mon,Thu,Sun" kind=passenger name="City of Miami" links="from Miami and Birmingham (Table 4)" note="City of Miami, No. 52, Miami - Birmingham (Table 4) - Chicago: streamliner. Every third day: from Chicago May 1, 4, ... July 3, 6, 9, 12 (in the target week Tue. July 6, Fri. July 9; equipment-page images from Brendan, 17 Dec 2026)."
 #train col=No32 num=32 dir=up days="ex Sun" kind=passenger note="No. 32, Champaign - Chicago, daily except Sunday."
 mile,station,principal,prov,tz,No9,No3,No15,No29,No5,No31,No53,No1,No25,No27,No16,No6,No30,No26,No22,No28,No2,No4,No10,No52,No32
 0,"Chicago (Central Station), Ill.",1,IL,C,lv 10.10p,lv 7.05p,,lv 5.20p,lv 5.00p,lv 8.25a,lv 8.10a,lv 8.00a,lv 12.20a,,,ar 9.30a,ar 8.10p,ar 4.30a,,,ar 11.55p,ar 8.50a,ar 7.15a,ar 10.55p,ar 5.05p
@@ -60,7 +60,7 @@ mile,station,principal,prov,tz,No9,No3,No15,No29,No5,No31,No53,No1,No25,No27,No1
 170.9,"Mattoon, Ill.",1,IL,C,1.29a,10.40p,,9.26p,,,x10.48a,10.26a,5.30a,,,6.36a,3.35p,10.59p,,,9.13p,4.45a,2.55a,d7.51p,
 182.9,"Neoga, Ill.",0,IL,C,,,,f9.38p,,,,,f5.45a,,,,3.12p,10.11p,,,,,,,
 189.7,"Sigel, Ill.",0,IL,C,,,,,,,,,f5.53a,,,,,10.03p,,,,,,,
-197.8,"Effingham, Ill.",1,IL,C,2.03a,11.30p,,10.18p,,,x11.09a,10.49a,6.25a,,,,2.55p,9.53p,,,8.49p,4.13a,a2.15a?,d7.25p,
+197.8,"Effingham, Ill.",1,IL,C,2.03a,11.30p,,10.18p,,,x11.09a,10.49a,6.25a,,,,2.55p,9.53p,,,8.49p,4.13a,a2.15a,d7.25p,
 204.3,"Watson, Ill.",0,IL,C,,,,,,,,,f6.40a,,,,,9.04p,,,,,,,
 210.1,"Mason, Ill.",0,IL,C,,,,,,,,,f6.52a,,,,,8.58p,,,,,,,
 213.2,"Edgewood, Ill.",1,IL,C,,,,,,,,,f7.02a,,,,,8.52p,,,,,,,
