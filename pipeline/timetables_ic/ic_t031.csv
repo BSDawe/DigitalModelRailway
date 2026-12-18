@@ -1,0 +1,44 @@
+# Illinois Central, Official Guide, May 1948, page 659 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 31, Evansville, Henderson and Hopkinsville (April 25, 1948).
+# Central Standard Time. Miles from Evansville; Evansville - Henderson freight service only (not entered). All mixed trains, daily except Sunday. Signs: dagger daily except Sunday;
+# f flag stop. Cerulean printed "(For Cerulean Springs)".
+#train col=M241 num=241 dir=down days="ex Sun" kind=mixed note="Mixed train No. 241, Henderson - Princeton, daily except Sunday."
+#train col=M243 num=243 dir=down days="ex Sun" kind=mixed note="Mixed train No. 243, Princeton - Hopkinsville, daily except Sunday."
+#train col=M242 num=242 dir=up days="ex Sun" kind=mixed note="Mixed train No. 242, Princeton - Henderson, daily except Sunday."
+#train col=M244 num=244 dir=up days="ex Sun" kind=mixed note="Mixed train No. 244, Hopkinsville - Princeton, daily except Sunday."
+mile,station,principal,prov,tz,M241,M243,M242,M244
+12.4,"Henderson, Ky.",1,KY,C,lv 6.30a,,ar 11.30a,
+14.0,"Weaverton, Ky.",0,KY,C,,,,
+16.4,"West Henderson, Ky.",0,KY,C,,,,
+18.8,"Wilson, Ky.",0,KY,C,f6.50a,,f11.05a,
+22.4,"Corydon, Ky.",0,KY,C,f7.00a,,f10.55a,
+25.9,"Jonesburg, Ky.",0,KY,C,,,,
+29.8,"Waverly, Ky.",0,KY,C,f7.15a,,f10.40a,
+31.4,"St. Vincent, Ky.",0,KY,C,f7.18a,,f10.35a,
+32.7,"Flournoy, Ky.",0,KY,C,f7.20a,,f10.30a,
+35.6,"Morganfield, Ky.",1,KY,C,7.30a,,10.05a,
+40.7,"Harding, Ky.",0,KY,C,,,,
+42.4,"Grove Center, Ky.",0,KY,C,f8.20a,,f9.55a,
+45.2,"Henshaw, Ky.",0,KY,C,f8.30a,,f9.45a,
+50.2,"DeKoven, Ky.",1,KY,C,f8.40a,,f9.30a,
+55.7,"Sturgis, Ky.",1,KY,C,9.10a,,9.10a,
+59.8,"Sullivan, Ky.",0,KY,C,f9.40a,,f8.55a,
+63.4,"Blackford, Ky.",1,KY,C,9.55a,,8.35a,
+66.0,"Nunns, Ky.",0,KY,C,,,,
+70.2,"Repton, Ky.",0,KY,C,f10.15a,,f8.15a,
+75.5,"Marion, Ky.",1,KY,C,10.30a,,7.50a,
+80.0,"Crayne, Ky.",0,KY,C,f10.55a,,f7.35a,
+83.1,"Mexico, Ky.",0,KY,C,f11.05a,,f7.25a,
+87.4,"Fredonia, Ky.",0,KY,C,f11.15a,,f7.10a,
+89.4,"Bakers, Ky.",0,KY,C,,,,
+91.7,"Charline, Ky.",0,KY,C,,,,
+93.5,"Crider, Ky.",0,KY,C,f11.30a,,f6.50a,
+95.7,"White Sulphur, Ky.",0,KY,C,,,,
+100.4,"Princeton, Ky.",1,KY,C,ar 11.45a,lv 10.00a,lv 6.30a,ar 2.40p
+105.4,"McGowan, Ky.",0,KY,C,,,,
+107.8,"Otter Pond, Ky.",0,KY,C,,f10.25a,,f2.15p
+111.4,"Cobb, Ky.",0,KY,C,,f10.40a,,f2.05p
+114.3,"Nicholson, Ky.",0,KY,C,,,,
+115.9,"Cerulean, Ky.",0,KY,C,,f10.50a,,f1.55p
+122.5,"Gracey, Ky.",1,KY,C,,11.10a,,1.40p
+126.4,"Greens, Ky.",0,KY,C,,,,
+132.1,"Hopkinsville, Ky.",1,KY,C,,ar 11.40a,,lv 1.05p
