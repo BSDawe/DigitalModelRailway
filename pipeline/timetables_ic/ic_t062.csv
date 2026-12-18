@@ -1,0 +1,40 @@
+# Illinois Central (Gulf & Ship Island), Official Guide, May 1948, page 662 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 62, Jackson and Gulfport (dated
+# August 3, 1947). Central Standard Time. Miles from Jackson. Signs: * daily; f flag stop (Piney Woods: f without time, not entered). Not entered: the IC connecting motor (bus)
+# service Gulfport - Biloxi and Gulfport - Pass Christian; "additional Jackson - Gulfport service, see Table 56" (Table 56 not on file).
+#train col=No105 num=105 dir=down days="daily" kind=passenger note="No. 105, Jackson - Hattiesburg - Gulfport (Gulf & Ship Island)."
+#train col=No106 num=106 dir=up days="daily" kind=passenger note="No. 106, Gulfport - Hattiesburg - Jackson (Gulf & Ship Island)."
+mile,station,principal,prov,tz,No105,No106
+0,"Jackson, Miss.",1,MS,C,lv 7.30a,ar 7.15p
+5.8,"Lakeland, Miss.",0,MS,C,,
+10.9,"Florence, Miss.",0,MS,C,f7.49a,f6.47p
+17.6,"Star, Miss.",0,MS,C,f7.58a,f6.37p
+21.4,"Piney Woods, Miss.",0,MS,C,,
+24.0,"Braxton, Miss.",0,MS,C,f8.12a,f6.22p
+29.2,"D'Lo, Miss.",0,MS,C,f8.18a,f6.13p
+31.8,"Mendenhall, Miss.",1,MS,C,8.30a,6.06p
+34.6,"Weathersby, Miss.",0,MS,C,,
+39.0,"Sanatorium, Miss.",0,MS,C,f8.44a,f5.53p
+42.2,"Magee, Miss.",1,MS,C,8.56a,5.47p
+48.9,"Saratoga, Miss.",1,MS,C,f9.05a,f5.35p
+51.9,"Mt. Olive, Miss.",1,MS,C,9.15a,5.30p
+61.9,"Collins, Miss.",1,MS,C,9.32a,5.13p
+68.8,"Seminary, Miss.",1,MS,C,9.45a,5.00p
+72.7,"Pickering, Miss.",0,MS,C,,
+75.9,"Sanford, Miss.",0,MS,C,f9.55a,f4.50p
+79.1,"Lux, Miss.",0,MS,C,,
+82.0,"Maybank, Miss.",0,MS,C,,
+90.1,"Hattiesburg, Miss.",1,MS,C,10.24a,4.30p
+100.5,"Camp Shelby, Miss.",0,MS,C,f10.39a,f4.05p
+102.5,"McLaurin, Miss.",0,MS,C,f10.42a,f4.02p
+110.6,"Brooklyn, Miss.",0,MS,C,f10.55a,f3.51p
+116.3,"Maxie, Miss.",1,MS,C,f11.05a,f3.41p
+122.4,"Bond, Miss.",0,MS,C,f11.15a,
+125.5,"Wiggins, Miss.",1,MS,C,11.20a,3.24p
+131.0,"Perkinston, Miss.",0,MS,C,f11.30a,f3.13p
+132.4,"Ten Mile, Miss.",0,MS,C,,
+136.3,"McHenry, Miss.",0,MS,C,f11.40a,f3.06p
+139.2,"Howison, Miss.",0,MS,C,,
+141.4,"Saucier, Miss.",0,MS,C,f11.49a,f2.59p
+142.7,"Hovey, Miss.",0,MS,C,,
+151.2,"Lyman, Miss.",0,MS,C,f12.02p,f2.46p
+160.3,"Gulfport, Miss.",1,MS,C,ar 12.20p,lv 2.30p
