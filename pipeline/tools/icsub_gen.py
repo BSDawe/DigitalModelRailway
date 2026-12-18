@@ -76,7 +76,7 @@ def points():
     P[CHI('91st Street, South Chicago')] = segs['sc'][0][-1]       # the South Chicago end of the branch trace
     return {k: [round(v[0], 6), round(v[1], 6)] if v else None for k, v in P.items()}
 def km(a, b): return math.hypot((a[0] - b[0]) * 0.745, a[1] - b[1]) * 111.2
-DAYS = {'daily': 'daily', 'ex Sun': 'ex Sun', 'Sun': 'Sun', 'Sat': 'Sat', 'exSS': 'Mon,Tue,Wed,Thu,Fri'}
+DAYS = {'daily': 'daily', 'ex Sun': 'ex Sun', 'Sun': 'Sun', 'Sat': 'Sat', 'exSS': 'Mon,Tue,Wed,Thu,Fri', 'exSat': 'Mon,Tue,Wed,Thu,Fri,Sun'}
 def main():
     sys.path.insert(0, os.path.join(HERE, 'tools'))
     P = points(); json.dump(P, open(os.path.join(HERE, 'traces', 'ic', 'icsub_points.json'), 'w'), indent=0)
