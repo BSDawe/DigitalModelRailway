@@ -1,0 +1,83 @@
+# Illinois Central (Yazoo & Mississippi Valley), Official Guide, May 1948, page 660 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/): Table 40, Memphis and
+# New Orleans (April 25, 1948). Central Standard Time. Miles from Memphis; Greenville (150.9) is a branch from Leland (139.9): Nos. 15 / 12 go in and out from Leland (Leland twice),
+# Arcola 149.9 by the main line. Signs: * daily; f flag stop. Not entered: Harriston - Natchez (mile 300.1; "See Note diamond", the note not on the image); New Sarpy (f, no mile);
+# the Gulf Coast Lines (Missouri Pacific) Nos. 34, 35, 37, 38 over the Y&MV Baton Rouge - New Orleans: in ic_t040gcl.csv, held for the Gulf Coast Lines.
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Planter" note="The Planter, No. 15, Memphis - Clarksdale - Greenville - Vicksburg - Baton Rouge - New Orleans (Yazoo & Mississippi Valley); in and out of Greenville from Leland."
+#train col=No23 num=23 dir=down days="daily" kind=passenger note="No. 23, Memphis - Clarksdale - Greenville (Yazoo & Mississippi Valley)."
+#train col=No12 num=12 dir=up days="daily" kind=passenger name="The Planter" note="The Planter, No. 12, New Orleans - Baton Rouge - Vicksburg - Greenville - Clarksdale - Memphis (Yazoo & Mississippi Valley)."
+#train col=No24 num=24 dir=up days="daily" kind=passenger note="No. 24, Greenville - Clarksdale - Memphis (Yazoo & Mississippi Valley)."
+mile,station,principal,prov,tz,No15,No23,No12,No24
+0,"Memphis (Central Station), Tenn.",1,TN,C,lv 11.00p,lv 8.25a,ar 10.35p,ar 6.00p
+20.4,"Lake Cormorant, Miss.",1,MS,C,11.39p,9.05a,9.55p,5.19p
+24.9,"Penton, Miss.",0,MS,C,,f9.12a,,
+28.9,"Robinsonville, Miss.",0,MS,C,,9.19a,,
+34.4,"Hollywood, Miss.",0,MS,C,,f9.27a,,
+38.8,"Tunica, Miss.",1,MS,C,12.09a,9.36a,9.27p,4.55p
+42.3,"Evansville, Miss.",0,MS,C,,f9.41a,,
+45.3,"Clayton, Miss.",0,MS,C,,9.46a,,f4.46p
+51.4,"Dundee, Miss.",0,MS,C,,9.56a,,f4.37p
+56.4,"Lula, Miss.",1,MS,C,12.38a,10.05a,8.57p,4.31p
+63.7,"Coahoma, Miss.",1,MS,C,12.53a,10.17a,8.46p,4.20p
+76.7,"Clarksdale, Miss.",1,MS,C,1.27a,10.50a,8.20p,3.57p
+84.6,"Bobo, Miss.",0,MS,C,,f11.01a,,
+88.5,"Alligator, Miss.",0,MS,C,f1.45a,11.08a,f7.51p,3.33p
+92.0,"Duncan, Miss.",0,MS,C,f1.52a,11.13a,f7.45p,3.27p
+98.8,"Shelby, Miss.",0,MS,C,2.04a,11.25a,7.35p,3.17p
+104.6,"Mound Bayou, Miss.",0,MS,C,f2.14a,11.35a,f7.23p,3.07p
+107.3,"Merigold, Miss.",0,MS,C,f2.20a,11.42a,f7.17p,3.02p
+113.9,"Cleveland, Miss.",1,MS,C,2.45a,11.59a,7.07p,2.52p
+116.7,"Boyle, Miss.",1,MS,C,,12.03p,,2.42p
+124.5,"Shaw, Miss.",0,MS,C,3.05a,12.17p,6.43p,2.30p
+138.1,"Elizabeth, Miss.",1,MS,C,3.26a,12.37p,6.18p,2.10p
+139.9,"Leland, Miss.",1,MS,C,ar 3.29a / lv 3.48a,ar 12.40p / lv 12.44p,ar 6.10p / lv 6.15p,ar 2.04p / lv 2.07p
+150.9,"Greenville, Miss.",1,MS,C,ar 4.25a / lv 4.45a,ar 1.15p,ar 5.25p / lv 5.45p,lv 1.40p
+139.9,"Leland, Miss.",1,MS,C,ar 5.10a / lv 5.13a,,ar 4.44p / lv 4.48p,
+149.9,"Arcola, Miss.",0,MS,C,f5.27a,,f4.30p,
+157.7,"Hollandale, Miss.",0,MS,C,5.38a,,4.20p,
+161.6,"Percy, Miss.",1,MS,C,,,,
+171.6,"Anguilla, Miss.",0,MS,C,5.58a,,3.58p,
+177.3,"Rolling Fork, Miss.",1,MS,C,6.12a,,3.46p,
+185.0,"Cary, Miss.",0,MS,C,f6.23a,,f3.30p,
+189.1,"Blanton, Miss.",0,MS,C,,,,
+193.4,"Smedes, Miss.",0,MS,C,,,,
+198.7,"Valley Park, Miss.",1,MS,C,,,,
+210.5,"Redwood, Miss.",0,MS,C,,,,
+221.5,"Vicksburg (Levee Street), Miss.",0,MS,C,7.15a,,2.28p,
+223.4,"Vicksburg (Cherry Street), Miss.",1,MS,C,ar 7.30a / lv 8.20a,,ar 1.55p / lv 2.15p,
+241.1,"Allen, Miss.",0,MS,C,,,,
+252.7,"Port Gibson, Miss.",0,MS,C,9.10a,,1.00p,
+260.4,"Russum, Miss.",0,MS,C,,,,
+265.2,"Lorman, Miss.",0,MS,C,f9.26a,,f12.40p,
+272.3,"Harriston, Miss.",1,MS,C,ar 9.58a / lv 9.58a,,ar 12.30p / lv 12.30p,
+279.2,"McNair, Miss.",0,MS,C,,,,
+283.9,"Hamburg, Miss.",0,MS,C,,,,
+289.3,"Roxie, Miss.",0,MS,C,10.26a,,11.48a,
+298.9,"Knoxville, Miss.",0,MS,C,,,,
+306.6,"Crosby, Miss.",0,MS,C,10.50a,,11.22a,
+314.9,"Gloster, Miss.",0,MS,C,11.10a,,11.10a,
+323.5,"Centreville, Miss.",0,MS,C,11.30a,,10.46a,
+332.8,"Norwood, La.",0,LA,C,11.42a,,10.35a,
+336.3,"Wilson, La.",0,LA,C,f11.48a,,f10.26a,
+342.4,"McManus, La.",0,LA,C,11.59a,,10.18a,
+345.4,"Ethel, La.",1,LA,C,f12.05p,,f10.10a,
+350.4,"Slaughter, La.",1,LA,C,12.18p,,10.00a,
+355.3,"Zachary, La.",0,LA,C,12.25p,,9.50a,
+359.2,"Baker, La.",0,LA,C,12.33p,,9.43a,
+363.9,"Scotland, La.",0,LA,C,12.42p,,9.36a,
+366.6,"North Baton Rouge, La.",0,LA,C,f12.55p,,f9.30a,
+369.2,"Baton Rouge, La.",1,LA,C,ar 1.15p / lv 1.40p,,ar 9.00a / lv 9.15a,
+383.6,"St. Gabriel, La.",0,LA,C,f2.03p,,8.34a,
+389.6,"Geismar, La.",0,LA,C,2.15p,,8.25a,
+397.1,"Burnside, La.",1,LA,C,2.25p,,8.15a,
+408.2,"Convent, La.",0,LA,C,2.48p,,7.59a,
+416.2,"Lutcher, La.",0,LA,C,3.10p,,7.47a,
+417.0,"Gramercy, La.",0,LA,C,3.15p,,7.45a,
+421.2,"Garyville, La.",0,LA,C,3.27p,,7.37a,
+424.5,"Reserve, La.",0,LA,C,3.38p,,7.30a,
+429.2,"La Place, La.",0,LA,C,3.45p,,7.24a,
+436.3,"Good Hope, La.",0,LA,C,4.00p,,7.12a,
+440.3,"Destrehan, La.",0,LA,C,4.07p,,7.06a,
+443.0,"St. Rose, La.",0,LA,C,4.12p,,7.01a,
+448.1,"Kenner, La.",1,LA,C,4.32p,,6.53a,
+456.1,"Carrollton Avenue, La.",0,LA,C,4.49p,,6.37a,
+458.6,"New Orleans, La.",1,LA,C,ar 5.05p,,lv 6.30a,
