@@ -95,7 +95,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   Reference saved (Brendan, 18 Dec 2026): https://www.chicagorailfan.com/tt3ic.html, the IC commuter timetable of 1939 (about 31 scanned pages; the days' schedules combined;
   South Chicago branch every ten minutes all day). The suburban tables are not in the Official Guide (Brendan: common for suburban services), so the 1939 folder is the likely source (a
   stand-in, like the 1951 M&SC folder) unless a 1948 IC suburban folder turns up; the images can't be fetched from here, so they would need sending.
-  RECEIVED (Brendan, 18 Dec 2026; private repo scans/ic_suburban_1948_09/): IC Electric Suburban Schedules No. 379, in effect September 26, 1948 ("between all stations Randolph St.,
+  RECEIVED (Brendan, 18 Dec 2026; photographs courtesy of eBay user Eriewestend: credit them; private repo scans/ic_suburban_1948_09/): IC Electric Suburban Schedules No. 379, in effect September 26, 1948 ("between all stations Randolph St.,
   Matteson - Richton, South Chicago and Blue Island"): cover, fares page (fares of September 1, 1948), SOUTHBOUND pages 2 - 9 only (trains from about 12.01 a.m. to 3.09 a.m. ... the
   pages photographed run 12 a.m. - 3 a.m. and 5.40 a.m. - 12.55 p.m. and 1.33 - 3.09 p.m.; the rest of the southbound pages, about 10 - 16, and the NORTHBOUND pages 17 - 31 are
   not in the photographs). Branches: main line to Matteson / Richton (Kensington, Harvey, Homewood, Flossmoor, Olympia Fields, 211th St.), South Chicago (Stony Island - 91st St.),
