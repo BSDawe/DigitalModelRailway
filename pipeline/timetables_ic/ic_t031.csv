@@ -1,12 +1,12 @@
 # Illinois Central, Official Guide, May 1948, page 659 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 31, Evansville, Henderson and Hopkinsville (April 25, 1948).
 # Central Standard Time. Miles from Evansville; Evansville - Henderson freight service only (not entered). All mixed trains, daily except Sunday. Signs: dagger daily except Sunday;
-# f flag stop. Cerulean printed "(For Cerulean Springs)".
+# f flag stop. Cerulean printed "(For Cerulean Springs)". Henderson: Union Station, shared with the L&N (Brendan, 17 Dec 2026).
 #train col=M241 num=241 dir=down days="ex Sun" kind=mixed note="Mixed train No. 241, Henderson - Princeton, daily except Sunday."
 #train col=M243 num=243 dir=down days="ex Sun" kind=mixed note="Mixed train No. 243, Princeton - Hopkinsville, daily except Sunday."
 #train col=M242 num=242 dir=up days="ex Sun" kind=mixed note="Mixed train No. 242, Princeton - Henderson, daily except Sunday."
 #train col=M244 num=244 dir=up days="ex Sun" kind=mixed note="Mixed train No. 244, Hopkinsville - Princeton, daily except Sunday."
 mile,station,principal,prov,tz,M241,M243,M242,M244
-12.4,"Henderson, Ky.",1,KY,C,lv 6.30a,,ar 11.30a,
+12.4,"Henderson (Union Station), Ky.",1,KY,C,lv 6.30a,,ar 11.30a,
 14.0,"Weaverton, Ky.",0,KY,C,,,,
 16.4,"West Henderson, Ky.",0,KY,C,,,,
 18.8,"Wilson, Ky.",0,KY,C,f6.50a,,f11.05a,

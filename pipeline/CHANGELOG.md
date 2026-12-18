@@ -4601,3 +4601,7 @@ SP system fixes from Brendan's review:
   Central Station apart from Union Station. Not built: the Gulf Coast Lines trains over the IC (ic_t040gcl.csv, held); Table 21 (Champaign - Decatur is the Illinois Terminal).
 - Cotton Belt: the St. Louis approach now uses the TRRA "East Approach to Valley Jct", in the TRRA file all along (Brendan): Union Station - Valley Junction 4.2 mi, all on
   track (no dashed piece).
+
+## Version 416 (17 December 2026): Henderson, Ky.
+
+- Henderson Union Station (shared with the L&N) at Brendan's point; his track piece there (shared with the L&N, drawn as IC) replaces the dashed 480 m link (traces/ic/ic_brendan.geojson).

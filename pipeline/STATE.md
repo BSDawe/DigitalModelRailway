@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 17 December 2026 (Version 415). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 17 December 2026 (Version 416). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -399,6 +399,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 416: Henderson, Ky.: Union Station and Brendan's track piece (shared with the L&N).
 - 415: the Illinois Central (ic_build, 14 tables); Cotton Belt St. Louis approach by the TRRA East Approach to Valley Jct.
 - 414: the Hagerstown & Frederick (Potomac Edison) interurban, Frederick - Thurmont (hf_build).
 - 413: the queued fixes: Cotton Belt Memphis, Dallas, MacArthur Bridge, Table 5, Rivervale, Texarkana and Shreveport Union Stations; SP of Mexico to Guadalajara over the NdeM (green), Quila - Eldorado, 1960 station points; the Nacozari Railroad; El Paso through trains; Ark. / Tenn. tags.

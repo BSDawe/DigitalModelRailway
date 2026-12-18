@@ -25,6 +25,7 @@ RELAY = (-90.1644, 38.6276); RELAYPT = tuple(min(_R, key=lambda p: ((p[0] - RELA
 DEP = json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_depots.json')))
 HAND = {('memphis central station', 'TN'): (-90.059458, 35.132376, 'Memphis Central Station (Mississippi Rails depot outline)', 300),
         ('east st louis relay depot', 'IL'): RELAYPT + ( 'East St. Louis, the Relay Depot at the east end of the Eads Bridge (NYC St. Louis route)', 400),
+        ('henderson union station', 'KY'): (-87.577306, 37.836878, 'Henderson Union Station, shared with the L&N (Brendan, 17 Dec 2026)', 300),
         ('valley junction', 'IL'): (-90.15564, 38.59733, 'Valley Junction (TRRA / Alton & Southern / IC)', 300),
         ('vicksburg cherry street', 'MS'): tuple(DEP['cherry street'][0]['pt']) + ('Vicksburg, the Cherry Street station (A&V; Mississippi Rails depot outline)', 300),
         ('vicksburg levee street', 'MS'): tuple(DEP['vicksburg levee st'][0]['pt']) + ('Vicksburg, the Levee Street station (Y&MV; Mississippi Rails depot outline)', 300)}
@@ -73,8 +74,7 @@ def _graph():
         for pts, own in LINKS: add(ab_lines._xy(pts), 1.0, 't', own)
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 LINKS = [([[-87.27342453828913, 33.82682511220248], [-87.27466292181896, 33.828143890214236]], 'ic'),     # Jasper: the Birmingham - Jasper piece to the Haleyville line (187 m)
-         ([[-86.83484955543953, 33.534156686889816], [-86.82348231413133, 33.517805711923785]], 'est'),   # Birmingham: the Jasper line end to the terminal tracks (2.1 km, no track on file: dashed)
-         ([[-87.5767022, 37.833917], [-87.5780369, 37.838216]], 'est')]      # Henderson: between the two "Henderson existing" pieces (480 m, no track on file: dashed)   # Birmingham: the Jasper line end to the terminal tracks (2.1 km, no track on file: dashed)
+         ([[-86.83484955543953, 33.534156686889816], [-86.82348231413133, 33.517805711923785]], 'est')]   # Birmingham: the Jasper line end to the terminal tracks (2.1 km, no track on file: dashed). Henderson: Brendan's piece (shared with the L&N), traces/ic/ic_brendan.geojson
 ab_lines.EXT_GRAPH['sk:ic'] = _graph()
 def place(name):
     c, st = key(name)

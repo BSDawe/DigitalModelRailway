@@ -75,7 +75,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Illinois Central (built V415, 14 tables, pages 653 - 662): open: (1) Tables 4 / 10 print East St. Louis (R.D.) for the St. Louis - Carbondale trains, which run by the MacArthur
   Bridge (Brendan): the stop placed by its mileage on that route; was it a stop at all? (2) Page 661 not on file: Table 43a's Nos. 13 / 14 (Leland - Greenville) run on from another Y&MV
   table; Table 62 points to Table 56 (more Jackson - Gulfport trains); Table 40's Natchez service. (3) Dashed: Birmingham terminal (2.1 km between the Jasper line and the terminal
-  tracks), Henderson (480 m). (4) L&M colour #5D6B85 is Claude's pick. (5) Gulf Coast Lines Nos. 34 / 35 / 37 / 38 over the IC held (ic_t040gcl.csv). (6) Readings to check:
+  tracks). (4) L&M colour #5D6B85 is Claude's pick. (5) Gulf Coast Lines Nos. 34 / 35 / 37 / 38 over the IC held (ic_t040gcl.csv). (6) Readings to check:
   No. 26 Kinmundy 8.12 - Farina 8.35 and Watson 9.04 - Effingham 9.53 as printed; Table 28 mile 208.9 entered as Kentucky Dam.
 - [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
   (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
