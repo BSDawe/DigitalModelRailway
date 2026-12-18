@@ -95,12 +95,13 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   Reference saved (Brendan, 18 Dec 2026): https://www.chicagorailfan.com/tt3ic.html, the IC commuter timetable of 1939 (about 31 scanned pages; the days' schedules combined;
   South Chicago branch every ten minutes all day). The suburban tables are not in the Official Guide (Brendan: common for suburban services), so the 1939 folder is the likely source (a
   stand-in, like the 1951 M&SC folder) unless a 1948 IC suburban folder turns up; the images can't be fetched from here, so they would need sending.
-  RECEIVED (Brendan, 18 Dec 2026; photographs courtesy of eBay user Eriewestend: credit them; private repo scans/ic_suburban_1948_09/): IC Electric Suburban Schedules No. 379, in effect September 26, 1948 ("between all stations Randolph St.,
-  Matteson - Richton, South Chicago and Blue Island"): cover, fares page (fares of September 1, 1948), SOUTHBOUND pages 2 - 9 only (trains from about 12.01 a.m. to 3.09 a.m. ... the
-  pages photographed run 12 a.m. - 3 a.m. and 5.40 a.m. - 12.55 p.m. and 1.33 - 3.09 p.m.; the rest of the southbound pages, about 10 - 16, and the NORTHBOUND pages 17 - 31 are
-  not in the photographs). Branches: main line to Matteson / Richton (Kensington, Harvey, Homewood, Flossmoor, Olympia Fields, 211th St.), South Chicago (Stony Island - 91st St.),
-  Blue Island (Kensington - State St. - West Pullman - Burr Oak - Blue Island). Signs A / B (signal stops Roosevelt Rd. - 53rd St.), f, h (Sunday only); Sunday schedules on major
-  holidays. Two months after the target week: a near-1948 source (better than the 1939 folder). Not built: wants the missing pages.
+  RECEIVED COMPLETE (Brendan, 18 Dec 2026; photographs courtesy of eBay user Eriewestend: credit them; private repo scans/ic_suburban_1948_09/): IC Electric Suburban
+  Schedules No. 379, in effect September 26, 1948, all of it: southbound pages 3 - 16, northbound 17 - 31, fares (page 2), general information (31), the Chicago Heights bus
+  (South Suburban Safeway Lines, 211th St.: not entered, a bus), workingmen's tickets list, and the Illinois Central Electric Service Map (6-48: station positions). Lines: Randolph St.
+  - Central Station - 53rd / 63rd / 67th - Kensington - Harvey - Matteson - Richton; South Chicago branch (Stony Island - 91st St.); Blue Island branch (Kensington - State St. -
+  Blue Island). Several hundred trains a day (numbered 1xx - 8xx, 2xxx; Daily / Ex. Sun. / Sun. only / Sat. only / Ex. Sat. & Sun.); signs A, B (signal stops Roosevelt Rd. -
+  53rd St.), f, h (Sunday only), y (Saturday only). Two months after the target week: used as the 1948 source. Not built yet: a big transcription (ask before starting; plan:
+  one direction and page pair at a time, as for the Guide tables).
 - [ ] Chicago Central Station tracks (Brendan, 17 Dec 2026, to fix): the IC / MC / Big Four approach and station tracks at Central Station need correcting (look at the IC KMZ pieces
   there against the NYC Chicago trace; check which lines draw them and their owner).
 - [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
