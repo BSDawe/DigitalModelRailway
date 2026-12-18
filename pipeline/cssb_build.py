@@ -5,7 +5,7 @@ Sources:
   (26 Nov 2026): on this line Monday 5 July is a Sunday (trains marked daily except Sunday, or except Sunday and holidays, do not run that day).
 - Track: tools/cssb_extract.py -> traces/chicago/cssb_route.json: the CSS&SB from the KMZ Brendan sent (mapped by Doug Spurling) with the 1948 East Chicago street line and the line
   into downtown South Bend; Kensington - Randolph Street over the Illinois Central (Brendan: like the Michigan Central's trains, but through past Central Station to the IC's
-  downtown commuter terminals), drawn as IC track.
+  downtown commuter terminals), drawn as IC track: the electric suburban track beside the steam line (traces/ic/ic_electric.geojson, Brendan 18 Dec 2026).
 - Stations: the IC stations shared with the Michigan Central (Central Station, Woodlawn, Kensington); the others by printed mileage along the line (approximate).
 Livery: orange and maroon (Claude's pick; to confirm)."""
 import csv, json, math, os, re
@@ -14,6 +14,12 @@ GT = os.path.join(HERE, 'gtfs')
 TT = os.path.join(HERE, 'timetables_cssb')
 RJ = json.load(open(os.path.join(HERE, 'traces', 'chicago', 'cssb_route.json')))
 C0 = math.cos(math.radians(41.7)); MI = 1609.34
+# Kensington - Randolph Street: the Illinois Central electric suburban track (tools/icsub_track.py -> traces/ic/ic_electric.geojson, Brendan 18 Dec 2026), drawn beside the
+# steam line from just south of Central Station; the South Shore line's own points from Kensington east
+_EL = next(f['geometry']['coordinates'] for f in json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_electric.geojson')))['features'] if f['properties']['name'] == 'main')
+_K = [p for p in RJ['route'] if p[2]][-1]
+_KI = min(range(len(_EL)), key=lambda i: (_EL[i][0] - _K[0]) ** 2 * 0.56 + (_EL[i][1] - _K[1]) ** 2)
+RJ['route'] = [[p[0], p[1], 1] for p in _EL[:_KI + 1]] + [p for p in RJ['route'] if not p[2]]
 def m(a, b): return math.hypot((a[0] - b[0]) * 111320 * C0, (a[1] - b[1]) * 110570)
 route, d = [], 0.0
 for k, p in enumerate(RJ['route']):

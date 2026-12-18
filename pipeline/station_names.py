@@ -191,6 +191,8 @@ def apply(viz, gt):
         elif g.startswith('NAME:') and n in BY_NAME: z, c = BY_NAME[n]
         elif g in water: z, c = n0, base(n0)
         elif STN_NAME.search(INNER(n0)) and not g.startswith('NAME:'): z, c = INNER(n0), base(n0)     # a named station: its name at close zoom (Brendan, 3 Dec 2026: "Grand Central Station", the general rule)
+        elif g.startswith('ICS_') and INNER(n0):                         # the IC electric suburban stations in Chicago: "Chicago (39th Street, Oakland)" -> "39th Street (Oakland)", as the folder prints them
+            i = INNER(n0); z = (lambda a, b: f'{a} ({b})')(*i.split(', ', 1)) if ', ' in i else i; c = base(n0)
         elif g in multi:
             b = base(n0); inner = re.search(r'\((.*)\)', tagless(n0))
             if inner and STREET.search(inner.group(1)): z = re.sub(r'\bSt\.$', 'Street', re.sub(r'\bAve\.$', 'Avenue', inner.group(1)))

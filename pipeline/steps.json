@@ -567,7 +567,8 @@
       "inputs": [
         "traces/chicago/cssb_route.json",
         "timetables_cssb/cssb_east.txt",
-        "timetables_cssb/cssb_west.txt"
+        "timetables_cssb/cssb_west.txt",
+        "traces/ic/ic_electric.geojson"
       ]
     },
     {
@@ -1469,7 +1470,26 @@
         "ssw_build"
       ],
       "input_globs": [
-        "timetables_ic/*.csv"
+        "timetables_ic/ic_t*.csv"
+      ]
+    },
+    {
+      "name": "icsub_build",
+      "script": "icsub_build.py",
+      "needs": [
+        "ic_build",
+        "cssb_build"
+      ],
+      "inputs": [
+        "traces/ic/ic_electric.geojson",
+        "traces/ic/icsub_points.json",
+        "electrified.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "up_lines.py"
+      ],
+      "input_globs": [
+        "timetables_ic/ic_s*.csv"
       ]
     }
   ]

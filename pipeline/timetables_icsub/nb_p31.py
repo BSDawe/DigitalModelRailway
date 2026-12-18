@@ -1,4 +1,4 @@
-# NORTHBOUND page 31 (last). Nos. 366 and 872 stop at 23rd St. as printed. No. 658 makes no stop at Calumet or 130th St.
+# NORTHBOUND page 31 (last). Nos. 366 and 872 stop at 23rd St. as printed. No. 658 makes no stop at Calumet or 130th St. No. 658: Olympia Fields 11.59 as printed (one minute from 211th St.).
 T = [
 ('366', 'daily', 'A', 'p', '', '', '11.07 11.08 11.10 11.12 11.14 11.16 11.18 11.20', '', '', '11.23 11.24 11.25 11.27 11.29', '11.31 11.32 - - - - 11.36 - 11.39 11.41 11.43'),
 ('872', 'daily', '', 'p', 'Matteson & Blue Island Special', '11.04 11.05 11.06 11.08 11.10 11.12 11.14 11.17', '', '10.51 10.55 10.56 10.58 11.00 11.03 f11.04 11.06 11.10 11.12 11.14 11.16 f11.17', '11.20 11.21 11.23 11.24 11.26 11.27 11.28 11.30 11.31 11.33 11.35', '11.37 11.38 - - -', '- - - - - - 11.45 - 11.48 11.50 11.52'),

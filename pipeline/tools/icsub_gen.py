@@ -73,6 +73,7 @@ def points():
     for n, (ew, ns) in GRIDEW.items():
         which = 'sc' if n in E else 'bi'; P[n] = snap_lon(LON0 + ew / 800 * MI_LON, LATG(ns), which) or snap_pt(grid(ew, ns), which)
     P['Blue Island, Ill.'] = segs['bi'][0][0]                      # the Blue Island end of the branch trace
+    P['Kensington, Ill.'] = (-87.612394, 41.683606); P['Harvey, Ill.'] = (-87.646192, 41.603685)   # the stations already on the map (Michigan Central / IC)
     P[CHI('91st Street, South Chicago')] = segs['sc'][0][-1]       # the South Chicago end of the branch trace
     return {k: [round(v[0], 6), round(v[1], 6)] if v else None for k, v in P.items()}
 def km(a, b): return math.hypot((a[0] - b[0]) * 0.745, a[1] - b[1]) * 111.2

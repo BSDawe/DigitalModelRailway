@@ -14,7 +14,8 @@ Limits (Brendan, 29 Nov 2026; Trains Magazine's list of electrifications as a ch
 - Illinois Central suburban zone where the South Shore runs: Kensington - Randolph Street.
 - B.C. Electric over the New Westminster bridge: the CN / GN track the Chilliwack line shares there, between the BCER junction points.
 - B&O into Camden Station, Baltimore: the track the Baltimore & Annapolis interurban uses (Brendan, 1 Dec 2026; the Howard Street Tunnel to come with the B&O main line).
-- Butte, Anaconda & Pacific: all its own track (owner bap; not the NP's Butte - Silver Bow track)."""
+- Butte, Anaconda & Pacific: all its own track (owner bap; not the NP's Butte - Silver Bow track).
+- Illinois Central electric suburban lines (icsub_build): the whole of each line, drawn on its own track beside the steam line (LINES)."""
 import math
 TOL = 30.0
 NEW_HAVEN = (-72.9267, 41.2977)        # New Haven Union Station (Claude's point)
@@ -42,6 +43,7 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}
+LINES = {'icsub01main', 'icsub02sc', 'icsub03bi'}   # lines electric throughout, without marking other railways' track near them: the IC electric suburban service (Brendan, 18 Dec 2026)
 NEVER = {'np', 'cp'}       # railways with no electrification in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster)
 MIN_RUN = 300.0            # metres: shorter electric runs (crossings, a touch at a junction) are dropped
 BCER_BOX = (-122.92, -122.87, 49.19, 49.23)   # the New Westminster bridge: main-line track within TOL of the BCER Chilliwack route here
@@ -99,14 +101,15 @@ def apply(viz):
                     for k in range(i, j + 1): el[k] = False
         cuts = sorted({c for s in segs for c in (s['a'], s['b'])} | {q[2] for q in R})
         elec_iv = [(R[i][2], R[i + 1][2]) for i in range(len(R) - 1) if el[i] and el[i + 1]]
-        if not elec_iv and not any(owner_est((R[i][2] + R[i + 1][2]) / 2)[0] in OWNERS for i in range(len(R) - 1)): continue
+        allel = L['key'] in LINES
+        if not elec_iv and not any(owner_est((R[i][2] + R[i + 1][2]) / 2)[0] in OWNERS for i in range(len(R) - 1)) and not allel: continue
         ev = set(); j = 0
         out = []
         for c0, c1 in zip(cuts, cuts[1:]):
             if c1 <= c0: continue
             mid = (c0 + c1) / 2; o, est = owner_est(mid)
             while j < len(elec_iv) and elec_iv[j][1] < mid: j += 1
-            e = (j < len(elec_iv) and elec_iv[j][0] <= mid <= elec_iv[j][1]) or o in OWNERS
+            e = (j < len(elec_iv) and elec_iv[j][0] <= mid <= elec_iv[j][1]) or o in OWNERS or allel
             if est or o in NEVER: e = False
             if o == L.get('owner') and not est and not e: continue
             seg = dict(owner=o, a=c0, b=c1)

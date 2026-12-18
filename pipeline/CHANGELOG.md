@@ -4605,3 +4605,18 @@ SP system fixes from Brendan's review:
 ## Version 416 (17 December 2026): Henderson, Ky.
 
 - Henderson Union Station (shared with the L&N) at Brendan's point; his track piece there (shared with the L&N, drawn as IC) replaces the dashed 480 m link (traces/ic/ic_brendan.geojson).
+
+## Version 417 (18 December 2026): the Illinois Central electric suburban service; Central Station cleaned up
+
+- IC Electric Suburban Schedules No. 379, in effect September 26, 1948 (the whole folder photographed, courtesy of eBay user Eriewestend; private repo
+  scans/ic_suburban_1948_09/): transcribed page by page (timetables_icsub/sb_p03 - sb_p16, nb_p17 - nb_p31) and turned into three tables by tools/icsub_gen.py:
+  Randolph St. - Kensington - Harvey - Matteson - Richton (216 trains), Randolph St. - 67th St. - South Chicago (225), Randolph St. - Kensington - Blue Island (109). Trains
+  that divide at Kensington give an unnumbered Blue Island section; where a Matteson & Blue Island Special repeats an Express's Blue Island column it is entered once.
+  Electric multiple units (motor trains). Daily / Ex. Sun. / Sun. / Ex. Sat. & Sun. as printed; the h (Sunday only) and y (Saturday only) stops run every day the train runs.
+- Track (icsub_build, Brendan: "IC electric is essentially a parallel electric railway next to a steam/diesel line"): its own line, tools/icsub_track.py ->
+  traces/ic/ic_electric.geojson, drawn solid (electrified) in the IC brown, 50 m east of the steam line from just south of Central Station to Richton, with the South Chicago and
+  Blue Island branches. The South Shore runs on it into Randolph Street. electrified.py: the IC suburban lines are electric throughout without marking other track.
+- Central Station: the IC's steam / diesel trains run in on the Michigan Central's straight track (owner none: already drawn), and the KMZ's station and yard tracks there
+  are left out of the IC graph, so the extra spurs are gone; the steam line is drawn as a main line (dashed), no longer as electrified where it ran under the South Shore.
+- Stations: Randolph St., Van Buren St., Roosevelt Rd. (Central Station), 53rd St., 63rd St., Kensington and Harvey shared; the others at Chicago street-grid points on the
+  electric line, named as the folder prints them ("39th Street (Oakland)").

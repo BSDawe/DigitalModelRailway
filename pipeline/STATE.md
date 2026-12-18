@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 17 December 2026 (Version 416). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 417). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -105,6 +105,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ssw_build` | sswt001 ... sswt012 (Cotton Belt, SP subsidiary) | nyc_build, sp_build (shared stations) | ssw_build.py, timetables_ssw/*.csv, traces/ssw/*.geojson (tools/ssw_import.py) |
 | `hf_build` | hf (Hagerstown & Frederick / Potomac Edison, Frederick - Thurmont) | – | hf_build.py, timetables_hf/hf_t001.csv, traces/hf/hf.geojson |
 | `ic_build` | ict001 ... ict062 (Illinois Central, 14 tables) | nyc_build, sp_build, ssw_build (shared stations, St. Louis approach) | ic_build.py, timetables_ic/*.csv, traces/ic/ (tools/ic_import.py), traces/ssw/stlouis_approach.geojson, traces/nyc/trra_stlouis.geojson |
+| `icsub_build` | icsub01main, icsub02sc, icsub03bi (IC electric suburban) | ic_build, cssb_build | icsub_build.py, timetables_ic/ic_s*.csv (tools/icsub_gen.py from timetables_icsub/), traces/ic/ic_electric.geojson (tools/icsub_track.py), traces/ic/icsub_points.json |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -399,6 +400,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 417: the Illinois Central electric suburban service (icsub_build, three lines, 550 trains, its own track beside the steam line); Central Station cleaned up.
 - 416: Henderson, Ky.: Union Station and Brendan's track piece (shared with the L&N).
 - 415: the Illinois Central (ic_build, 14 tables); Cotton Belt St. Louis approach by the TRRA East Approach to Valley Jct.
 - 414: the Hagerstown & Frederick (Potomac Edison) interurban, Frederick - Thurmont (hf_build).
@@ -409,7 +411,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 - 401: FDDM&S Des Moines approach on Brendan's trace (after Alexander Rapp, CERA Bulletin 114).
-- 400: FDDM&S Des Moines terminal at the post-1933 station (the Des Moines Western freight house, Brendan's point).
 - 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 - 397: LVT No. 3 northbound split: Mon. - Sat. as printed, Sunday 15 min earlier at Summit Lawn and Allentown (the x note).

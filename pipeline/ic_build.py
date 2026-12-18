@@ -57,7 +57,10 @@ km = lambda a, b: ((a[0] - b[0]) ** 2 * 0.72 + (a[1] - b[1]) ** 2) ** 0.5 * 111.
 def _graph():
     def feed(add):
         for f in json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic.geojson')))['features']:
-            add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'ic')
+            c = f['geometry']['coordinates']
+            if f['properties']['w'] > 1.1 and any(CS_BOX[0] < p[0] < CS_BOX[1] and CS_BOX[2] < p[1] < CS_BOX[3] for p in c): continue   # Central Station's yard tracks
+            add(ab_lines._xy(c), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'ic')
+        add(ab_lines._xy(_mc_in()), 0.9, 't', 'none')       # the Michigan Central's line Central Station - Kensington (already drawn: the steam / diesel track)
         R = json.load(open(os.path.join(HERE, 'traces', 'nyc', 'stlouis_nyc_route.geojson')))['features'][0]['geometry']['coordinates']
         i = min(range(len(R)), key=lambda k: km(R[k], RELAY))
         add(ab_lines._xy(R[:i + 1]), 1.0, 't', 'none')
@@ -73,6 +76,15 @@ def _graph():
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
         for pts, own in LINKS: add(ab_lines._xy(pts), 1.0, 't', own)
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
+# Central Station (Brendan, 18 Dec 2026): the steam / diesel trains run in on one straight track, the Michigan Central's, and the electric suburban service has its own
+# (icsub_build); the KMZ's station and yard tracks here (sidings) are left out, so the trains no longer wander through them.
+CS_BOX = (-87.6265, -87.6140, 41.8555, 41.8700)
+def _mc_in():
+    for L in json.load(open(os.path.join(HERE, 'viz_data.json')))['lines']:
+        if L['key'] == 'onmc006':
+            k = next(s['chain'] for s in L['stations'] if s['gid'] == 'NYC_KENSINGTON_ILL')
+            return [p[:2] for p in L['route'] if p[2] <= k + 1]
+    raise SystemExit('ic_build: the Michigan Central line onmc006 is not on the map')
 LINKS = [([[-87.27342453828913, 33.82682511220248], [-87.27466292181896, 33.828143890214236]], 'ic'),     # Jasper: the Birmingham - Jasper piece to the Haleyville line (187 m)
          ([[-86.83484955543953, 33.534156686889816], [-86.82348231413133, 33.517805711923785]], 'est')]   # Birmingham: the Jasper line end to the terminal tracks (2.1 km, no track on file: dashed). Henderson: Brendan's piece (shared with the L&N), traces/ic/ic_brendan.geojson
 ab_lines.EXT_GRAPH['sk:ic'] = _graph()
@@ -120,7 +132,7 @@ def spec(stem):
                 label='Illinois Central', long=f'{sh(a)} – {sh(b)}', src=f"Illinois Central Table {m.group(1)} (Official Guide, May 1948, page {PAGES.get(stem[4:7], '653 - 662')})", cols=None,
                 shift=-7200, tzrows=True, tznote=TZ, names={t['col']: t['name'] for t in tab['trains'] if t.get('name')}, notes={}, via=(), noplace=(), force=FORCE.get(stem, ()),
                 drop=None, ends=True, realends=True) | EXTRA.get(stem, {})
-STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_ic', '*.csv')))
+STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_ic', 'ic_t*.csv')))   # ic_s*: the electric suburban service (icsub_build)
 SPECS = [spec(s) for s in STEMS if s not in HOLD]
 if __name__ == '__main__':
     if os.environ.get('IC_DRY'):
