@@ -72,6 +72,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   buses left out. NdeM green #006847 (dark #5CC79A: Claude's pick). Nogales, Ariz. (SP) and Nogales, Son. (the 1960 point) are 30 m apart: two stations, as asked.
 - [ ] Potomac Edison (Hagerstown & Frederick; built V414, Frederick - Thurmont): name and colour queued under Fixes queued; Frederick - Montevue traces 2.9 mi against 2.3 printed
   (the Frederick terminal point, or Montevue's); Frederick and Thurmont stand alone until the PRR / B&O and the Western Maryland come in. The Hagerstown lines are not in the Guide table.
+- [ ] Illinois Central (built V415, 14 tables, pages 653 - 662): open: (1) Tables 4 / 10 print East St. Louis (R.D.) for the St. Louis - Carbondale trains, which run by the MacArthur
+  Bridge (Brendan): the stop placed by its mileage on that route; was it a stop at all? (2) Page 661 not on file: Table 43a's Nos. 13 / 14 (Leland - Greenville) run on from another Y&MV
+  table; Table 62 points to Table 56 (more Jackson - Gulfport trains); Table 40's Natchez service. (3) Dashed: Birmingham terminal (2.1 km between the Jasper line and the terminal
+  tracks), Henderson (480 m). (4) L&M colour #5D6B85 is Claude's pick. (5) Gulf Coast Lines Nos. 34 / 35 / 37 / 38 over the IC held (ic_t040gcl.csv). (6) Readings to check:
+  No. 26 Kinmundy 8.12 - Farina 8.35 and Watson 9.04 - Effingham 9.53 as printed; Table 28 mile 208.9 entered as Kentucky Dam.
 - [ ] Prescott & Ogdensburg Ferry (built V410 from Brendan's summary of an Ogdensburg Journal column, 14 Aug 1948, on the company's centenary; the page itself not read here; daylight time since V411): the Ogdensburg departures
   (estimated on the :00 / :30, the boat turning round); Prescott half-hourly to 11.15 p.m. then 12.30 a.m. (is there an 11.45?).
 - [ ] National Railroad of Honduras (built V409): station points wanted for La Laguna, Chameleconcito, Baracoa Empalme, Rio Blanquito, Rio Bijao, Choloma, Rio Blanco,
@@ -87,10 +92,6 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
   legend NAME 'hf', the GTFS agency name, the V414 notes); (2) a new colour: the green #2E7D32 makes it look like a Baltimore & Annapolis affiliate (pick one well apart from the
   B&A and the other eastern railways; page CSS vars in 3 places). hf_build rerun, legend, assemble.
-- [ ] Cotton Belt into St. Louis (Brendan, 16 Dec 2026; queued, "don't go hunting now"): a Terminal Railroad track runs directly from Valley Junction to the MacArthur Bridge
-  in the file. Look for it (traces/nyc/trra_stlouis.geojson, the Mississippi Rails TRRA / Alton & Southern pieces) and route the Cotton Belt over it, replacing the V413 path
-  (MacArthur Bridge - Alton & Southern yard, then 0.5 mi dashed to Valley Junction). Rebuild traces/ssw/stlouis_approach.geojson in tools/ssw_import.py, check against 4.3
-  printed, rerun ssw_build.
 - [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
   different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
   - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;

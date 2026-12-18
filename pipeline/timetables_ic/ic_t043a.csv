@@ -1,7 +1,7 @@
-# Illinois Central (Y&MV), Official Guide, May 1948, page 660: Table 43a, Leland and Greenville (April 25, 1948). Central Standard Time. Only Nos. 13 / 14 entered here: Nos. 23, 15,
+# Illinois Central (former Y&MV lines), Official Guide, May 1948, page 660: Table 43a, Leland and Greenville (April 25, 1948). Central Standard Time. Only Nos. 13 / 14 entered here: Nos. 23, 15,
 # 24 and 12 are Table 40 trains (same times). Nos. 13 / 14 probably run on from another Y&MV table (page 661, not on file): to be joined when it comes.
-#train col=No13 num=13 dir=down days="daily" kind=passenger note="No. 13, Leland - Greenville (Yazoo & Mississippi Valley)."
-#train col=No14 num=14 dir=up days="daily" kind=passenger note="No. 14, Greenville - Leland (Yazoo & Mississippi Valley)."
+#train col=No13 num=13 dir=down days="daily" kind=passenger note="No. 13, Leland - Greenville."
+#train col=No14 num=14 dir=up days="daily" kind=passenger note="No. 14, Greenville - Leland."
 mile,station,principal,prov,tz,No13,No14
 0,"Leland, Miss.",1,MS,C,lv 4.48p,ar 5.10a
 7,"Metcalfe, Miss.",0,MS,C,,

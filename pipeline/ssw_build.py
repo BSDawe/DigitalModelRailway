@@ -2,7 +2,7 @@
 timetables_ssw/. Drawn as SP (owner sp, the SP colour), labelled Cotton Belt, like the T&NO. Machinery: ab_lines.py (as sp_build.py), with its own track graph 'sk:ssw':
   traces/ssw/ssw.geojson (tools/ssw_import.py from Brendan's St_Louis_Southwestern.kmz; Thebes - Valley Junction is Missouri Pacific track, SSW trackage rights: own mp);
   traces/ssw/ri_little_rock_memphis_brendan.geojson (Rock Island, Brinkley - Memphis trackage rights: own rock; Brendan's trace);
-  traces/ssw/stlouis_approach.geojson (Union Station - MacArthur Bridge - Alton & Southern yard over the TRRA, Brendan 15 Dec 2026; 0.5 mi dashed on to Valley Junction);
+  traces/ssw/stlouis_approach.geojson (Union Station - MacArthur Bridge - TRRA East Approach - Valley Junction, Brendan 15 and 17 Dec 2026);
   traces/ssw/ssw_brendan.geojson (Brendan's Memphis Union Station Co. access, Dallas Union Terminal access, Rivervale branch, and the Illinois Central Monroe - Shreveport);
   and track already on the map near Dallas Union Terminal and Waco Union Station (small penalty).
 Stations: SSW_<name>_<state>; shared with stations on the map: St. Louis Union Station (the NYC's), Dallas Union Terminal and Waco Union Station (the SP's). Points: by hand

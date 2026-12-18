@@ -1,0 +1,2017 @@
+{
+"cherry street": [
+{
+"name": "A&V Cherry Street Station",
+"pt": [
+-90.8783976,
+32.3433271
+],
+"union": false,
+"passenger": false
+}
+],
+"chunky": [
+{
+"name": "Chunky Depot",
+"pt": [
+-88.9280325,
+32.3253619
+],
+"union": false,
+"passenger": false
+}
+],
+"graham": [
+{
+"name": "Graham Depot",
+"pt": [
+-88.8510262,
+32.3413672
+],
+"union": false,
+"passenger": false
+}
+],
+"meehan": [
+{
+"name": "Meehan Depot",
+"pt": [
+-88.8645234,
+32.3213787
+],
+"union": false,
+"passenger": false
+}
+],
+"point": [
+{
+"name": "Point Depot",
+"pt": [
+-88.8903605,
+32.3114343
+],
+"union": false,
+"passenger": false
+}
+],
+"hickory": [
+{
+"name": "Hickory passenger depot",
+"pt": [
+-89.0245472,
+32.3139231
+],
+"union": false,
+"passenger": true
+}
+],
+"urbo": [
+{
+"name": "Urbo depot",
+"pt": [
+-89.086158,
+32.3194791
+],
+"union": false,
+"passenger": false
+}
+],
+"newton": [
+{
+"name": "Alabama & Vicksburg Ry Newton Depot",
+"pt": [
+-89.1624101,
+32.3203415
+],
+"union": false,
+"passenger": false
+}
+],
+"lawrence": [
+{
+"name": "Lawrence depot",
+"pt": [
+-89.2339319,
+32.3250874
+],
+"union": false,
+"passenger": false
+}
+],
+"lake": [
+{
+"name": "Lake passenger depot",
+"pt": [
+-89.3278277,
+32.3431668
+],
+"union": false,
+"passenger": true
+}
+],
+"forest": [
+{
+"name": "Alabama & Vicksburg Ry Forest Depot",
+"pt": [
+-89.4740984,
+32.3612422
+],
+"union": false,
+"passenger": false
+}
+],
+"raworth": [
+{
+"name": "Raworth depot",
+"pt": [
+-89.5647259,
+32.363586
+],
+"union": false,
+"passenger": false
+}
+],
+"morton": [
+{
+"name": "Morton depot",
+"pt": [
+-89.6579084,
+32.3531599
+],
+"union": false,
+"passenger": false
+}
+],
+"clarksburg": [
+{
+"name": "Clarksburg depot",
+"pt": [
+-89.7301897,
+32.3293834
+],
+"union": false,
+"passenger": false
+}
+],
+"pelahatchie": [
+{
+"name": "Pelahatchie depot",
+"pt": [
+-89.7995355,
+32.3120957
+],
+"union": false,
+"passenger": false
+}
+],
+"brandon": [
+{
+"name": "Brandon depot",
+"pt": [
+-89.9952299,
+32.2859884
+],
+"union": false,
+"passenger": false
+}
+],
+"greenfield": [
+{
+"name": "Greenfield depot",
+"pt": [
+-90.0526763,
+32.2498786
+],
+"union": false,
+"passenger": false
+}
+],
+"pearson": [
+{
+"name": "Pearson depot",
+"pt": [
+-90.13263,
+32.2475716
+],
+"union": false,
+"passenger": false
+}
+],
+"clinton": [
+{
+"name": "Clinton depot",
+"pt": [
+-90.3305166,
+32.3429505
+],
+"union": false,
+"passenger": false
+}
+],
+"bolton": [
+{
+"name": "Bolton depot",
+"pt": [
+-90.4575771,
+32.3479941
+],
+"union": false,
+"passenger": false
+}
+],
+"edwards": [
+{
+"name": "Edwards depot",
+"pt": [
+-90.6053568,
+32.3303709
+],
+"union": false,
+"passenger": false
+}
+],
+"bovina": [
+{
+"name": "Bovina depot",
+"pt": [
+-90.7346841,
+32.3519547
+],
+"union": false,
+"passenger": false
+}
+],
+"jackson": [
+{
+"name": "Jackson Union Station",
+"pt": [
+-90.1910185,
+32.3010794
+],
+"union": true,
+"passenger": false
+},
+{
+"name": "Jackson Union Station",
+"pt": [
+-90.1910185,
+32.3010794
+],
+"union": true,
+"passenger": false
+}
+],
+"landon": [
+{
+"name": "Landon Depot",
+"pt": [
+-89.0983302,
+30.4376877
+],
+"union": false,
+"passenger": false
+}
+],
+"nugent": [
+{
+"name": "Nugent Depot",
+"pt": [
+-89.10378,
+30.4728058
+],
+"union": false,
+"passenger": false
+}
+],
+"lyman": [
+{
+"name": "Lyman Depot",
+"pt": [
+-89.1110171,
+30.4990601
+],
+"union": false,
+"passenger": false
+}
+],
+"wortham": [
+{
+"name": "Wortham Depot",
+"pt": [
+-89.1318343,
+30.5554651
+],
+"union": false,
+"passenger": false
+}
+],
+"hovey": [
+{
+"name": "Hovey Depot",
+"pt": [
+-89.1351836,
+30.6173491
+],
+"union": false,
+"passenger": false
+}
+],
+"saucier": [
+{
+"name": "Saucier Depot",
+"pt": [
+-89.1370993,
+30.6352573
+],
+"union": false,
+"passenger": false
+}
+],
+"howison": [
+{
+"name": "Howison Depot",
+"pt": [
+-89.137192,
+30.6663908
+],
+"union": false,
+"passenger": false
+}
+],
+"perkinston": [
+{
+"name": "Perkinston Depot",
+"pt": [
+-89.1387158,
+30.7815911
+],
+"union": false,
+"passenger": false
+}
+],
+"inda": [
+{
+"name": "Inda Depot?",
+"pt": [
+-89.1305007,
+30.8115721
+],
+"union": false,
+"passenger": false
+}
+],
+"bond": [
+{
+"name": "Bond Depot",
+"pt": [
+-89.1659962,
+30.8947886
+],
+"union": false,
+"passenger": false
+}
+],
+"maxie": [
+{
+"name": "Maxie Depot",
+"pt": [
+-89.1941002,
+30.9768862
+],
+"union": false,
+"passenger": false
+}
+],
+"brooklyn": [
+{
+"name": "Brooklyn Depot",
+"pt": [
+-89.1888509,
+31.0563692
+],
+"union": false,
+"passenger": false
+}
+],
+"palmer": [
+{
+"name": "Palmer Depot",
+"pt": [
+-89.2659289,
+31.2779767
+],
+"union": false,
+"passenger": false
+}
+],
+"lux": [
+{
+"name": "Lux Depot",
+"pt": [
+-89.4003262,
+31.444971
+],
+"union": false,
+"passenger": false
+}
+],
+"sanford": [
+{
+"name": "Sanford Depot",
+"pt": [
+-89.4237552,
+31.4851336
+],
+"union": false,
+"passenger": false
+}
+],
+"pickering": [
+{
+"name": "Pickering Depot",
+"pt": [
+-89.4558049,
+31.5203599
+],
+"union": false,
+"passenger": false
+}
+],
+"seminary (old)": [
+{
+"name": "Seminary Depot (Old)",
+"pt": [
+-89.4972738,
+31.5623108
+],
+"union": false,
+"passenger": false
+}
+],
+"gandsi": [
+{
+"name": "Gandsi Depot",
+"pt": [
+-89.501342,
+31.5704068
+],
+"union": false,
+"passenger": false
+}
+],
+"kola": [
+{
+"name": "Kola Depot?",
+"pt": [
+-89.527693,
+31.6256011
+],
+"union": false,
+"passenger": false
+}
+],
+"collins": [
+{
+"name": "Collins Passenger Depot",
+"pt": [
+-89.554363,
+31.64625
+],
+"union": false,
+"passenger": true
+}
+],
+"ora": [
+{
+"name": "Ora Depot",
+"pt": [
+-89.5711141,
+31.6579897
+],
+"union": false,
+"passenger": false
+}
+],
+"mish": [
+{
+"name": "Mish Depot",
+"pt": [
+-89.6179716,
+31.7138993
+],
+"union": false,
+"passenger": false
+}
+],
+"arbo": [
+{
+"name": "Arbo Depot",
+"pt": [
+-89.6290402,
+31.7269854
+],
+"union": false,
+"passenger": false
+}
+],
+"mt olive": [
+{
+"name": "Mt Olive Depot",
+"pt": [
+-89.6535345,
+31.7612733
+],
+"union": false,
+"passenger": false
+}
+],
+"saratoga": [
+{
+"name": "Saratoga Depot",
+"pt": [
+-89.6773332,
+31.7978588
+],
+"union": false,
+"passenger": false
+}
+],
+"coat": [
+{
+"name": "Coat Depot",
+"pt": [
+-89.7014662,
+31.8423234
+],
+"union": false,
+"passenger": false
+}
+],
+"magee": [
+{
+"name": "Magee Depot",
+"pt": [
+-89.7326346,
+31.872281
+],
+"union": false,
+"passenger": false
+}
+],
+"sanatorium": [
+{
+"name": "Sanatorium Depot",
+"pt": [
+-89.7775958,
+31.8940135
+],
+"union": false,
+"passenger": false
+}
+],
+"weathersby": [
+{
+"name": "Weathersby Depot",
+"pt": [
+-89.8330527,
+31.9374228
+],
+"union": false,
+"passenger": false
+}
+],
+"mendenhall": [
+{
+"name": "Mendenhall Depot",
+"pt": [
+-89.8699818,
+31.9602328
+],
+"union": false,
+"passenger": false
+}
+],
+"d'lo": [
+{
+"name": "D'Lo Depot",
+"pt": [
+-89.9021601,
+31.9824696
+],
+"union": false,
+"passenger": false
+}
+],
+"braxton": [
+{
+"name": "Braxton Depot",
+"pt": [
+-89.9734729,
+32.0236224
+],
+"union": false,
+"passenger": false
+}
+],
+"star": [
+{
+"name": "Star Depot",
+"pt": [
+-90.0448913,
+32.0917512
+],
+"union": false,
+"passenger": false
+}
+],
+"florence": [
+{
+"name": "Florence Depot",
+"pt": [
+-90.1276804,
+32.1555718
+],
+"union": false,
+"passenger": false
+}
+],
+"plain": [
+{
+"name": "Plain Depot",
+"pt": [
+-90.1623456,
+32.2206701
+],
+"union": false,
+"passenger": false
+}
+],
+"low": [
+{
+"name": "Low Depot",
+"pt": [
+-89.6265838,
+31.8495151
+],
+"union": false,
+"passenger": false
+}
+],
+"abel": [
+{
+"name": "Abel depot",
+"pt": [
+-89.5777304,
+31.8514538
+],
+"union": false,
+"passenger": false
+}
+],
+"mize": [
+{
+"name": "Mize Depot",
+"pt": [
+-89.5536446,
+31.8671381
+],
+"union": false,
+"passenger": false
+}
+],
+"taylorsville": [
+{
+"name": "Taylorsville Depot",
+"pt": [
+-89.4285298,
+31.8292338
+],
+"union": false,
+"passenger": false
+}
+],
+"summerland": [
+{
+"name": "Summerland Depot",
+"pt": [
+-89.3602049,
+31.7997741
+],
+"union": false,
+"passenger": false
+}
+],
+"gitano": [
+{
+"name": "Gitano Depot",
+"pt": [
+-89.326127,
+31.7719738
+],
+"union": false,
+"passenger": false
+}
+],
+"soso": [
+{
+"name": "Soso Depot",
+"pt": [
+-89.2748648,
+31.7566318
+],
+"union": false,
+"passenger": false
+}
+],
+"laurel": [
+{
+"name": "Laurel Depot",
+"pt": [
+-89.1313384,
+31.6919575
+],
+"union": false,
+"passenger": false
+}
+],
+"lumberton": [
+{
+"name": "Lumberton Depot",
+"pt": [
+-89.4539146,
+31.0054052
+],
+"union": false,
+"passenger": false
+}
+],
+"carnes": [
+{
+"name": "Carnes Depot",
+"pt": [
+-89.2584976,
+30.9952778
+],
+"union": false,
+"passenger": false
+}
+],
+"young": [
+{
+"name": "Young depot",
+"pt": [
+-89.3565627,
+30.9999746
+],
+"union": false,
+"passenger": false
+}
+],
+"fanning": [
+{
+"name": "Fanning Depot",
+"pt": [
+-89.5491177,
+31.0621742
+],
+"union": false,
+"passenger": false
+}
+],
+"baxterville": [
+{
+"name": "Baxterville Depot",
+"pt": [
+-89.5960187,
+31.0882309
+],
+"union": false,
+"passenger": false
+}
+],
+"pinebur": [
+{
+"name": "Pinebur Depot",
+"pt": [
+-89.6998218,
+31.1345959
+],
+"union": false,
+"passenger": false
+}
+],
+"nason": [
+{
+"name": "Nason Depot",
+"pt": [
+-89.7185986,
+31.1366227
+],
+"union": false,
+"passenger": false
+}
+],
+"hub": [
+{
+"name": "Hub Depot",
+"pt": [
+-89.7494626,
+31.1465023
+],
+"union": false,
+"passenger": false
+}
+],
+"columbia": [
+{
+"name": "Columbia Passenger Depot",
+"pt": [
+-89.8375924,
+31.2518252
+],
+"union": false,
+"passenger": true
+}
+],
+"expose": [
+{
+"name": "Expose Depot",
+"pt": [
+-89.8638634,
+31.3227059
+],
+"union": false,
+"passenger": false
+}
+],
+"goss": [
+{
+"name": "Goss Depot",
+"pt": [
+-89.8904446,
+31.3559769
+],
+"union": false,
+"passenger": false
+}
+],
+"hathorn": [
+{
+"name": "Hathorn Depot",
+"pt": [
+-89.9204227,
+31.389884
+],
+"union": false,
+"passenger": false
+}
+],
+"oakvale": [
+{
+"name": "Oakvale Depot",
+"pt": [
+-89.9652953,
+31.4388512
+],
+"union": false,
+"passenger": false
+}
+],
+"arm": [
+{
+"name": "Arm Depot",
+"pt": [
+-90.018133,
+31.5027753
+],
+"union": false,
+"passenger": false
+}
+],
+"campbell": [
+{
+"name": "Campbell Depot",
+"pt": [
+-90.0024768,
+31.5454998
+],
+"union": false,
+"passenger": false
+}
+],
+"silver creek": [
+{
+"name": "Silver Creek Depot",
+"pt": [
+-89.9978303,
+31.6020528
+],
+"union": false,
+"passenger": false
+}
+],
+"grange": [
+{
+"name": "Grange Depot",
+"pt": [
+-89.9920989,
+31.6829467
+],
+"union": false,
+"passenger": false
+}
+],
+"new hebron": [
+{
+"name": "New Hebron Depot",
+"pt": [
+-89.9769168,
+31.7307903
+],
+"union": false,
+"passenger": false
+}
+],
+"shivers": [
+{
+"name": "Shivers Depot",
+"pt": [
+-89.9847245,
+31.7963716
+],
+"union": false,
+"passenger": false
+}
+],
+"bush": [
+{
+"name": "Bush Depot",
+"pt": [
+-89.9851163,
+31.8606198
+],
+"union": false,
+"passenger": false
+}
+],
+"pinola": [
+{
+"name": "Pinola Depot",
+"pt": [
+-89.9629733,
+31.8796542
+],
+"union": false,
+"passenger": false
+}
+],
+"merit": [
+{
+"name": "Merit Depot",
+"pt": [
+-89.9084514,
+31.927651
+],
+"union": false,
+"passenger": false
+}
+],
+"wiggins": [
+{
+"name": "Wiggins Depot",
+"pt": [
+-89.1379466,
+30.8582549
+],
+"union": false,
+"passenger": false
+}
+],
+"raymond": [
+{
+"name": "Yazoo & Mississippi Valley RR Raymond Depot",
+"pt": [
+-90.4218371,
+32.2587233
+],
+"union": false,
+"passenger": false
+}
+],
+"webb": [
+{
+"name": "Yazoo & Mississippi Valley RR Webb Depot",
+"pt": [
+-90.3445298,
+33.9465479
+],
+"union": false,
+"passenger": false
+}
+],
+"vicksburg levee st": [
+{
+"name": "Yazoo & Mississippi Valley RR Vicksburg Levee St Station",
+"pt": [
+-90.8827414,
+32.3525363
+],
+"union": false,
+"passenger": false
+}
+],
+"port gibson": [
+{
+"name": "Yazoo & Mississippi Valley RR Port Gibson Depot",
+"pt": [
+-90.9876657,
+31.9554525
+],
+"union": false,
+"passenger": false
+}
+],
+"fayette": [
+{
+"name": "Yazoo & Mississippi Valley RR Fayette Depot",
+"pt": [
+-91.0587473,
+31.7083212
+],
+"union": false,
+"passenger": false
+}
+],
+"natchez": [
+{
+"name": "Yazoo & Mississippi Valley RR Natchez Passenger Depot",
+"pt": [
+-91.4053558,
+31.5632752
+],
+"union": false,
+"passenger": true
+}
+],
+"crosby": [
+{
+"name": "Yazoo & Mississippi Valley RR Crosby depot",
+"pt": [
+-91.1472914,
+31.2610905
+],
+"union": false,
+"passenger": false
+}
+],
+"hollandale": [
+{
+"name": "Yazoo & Mississippi Valley RR Hollandale Depot",
+"pt": [
+-90.855395,
+33.1675601
+],
+"union": false,
+"passenger": false
+}
+],
+"moorhead": [
+{
+"name": "Yazoo & Mississippi Valley RR Moorhead Depot",
+"pt": [
+-90.5068732,
+33.4504278
+],
+"union": false,
+"passenger": false
+}
+],
+"greenwood": [
+{
+"name": "Yazoo & Mississippi Valley RR Greenwood Passenger Depot",
+"pt": [
+-90.1763628,
+33.5170618
+],
+"union": false,
+"passenger": true
+}
+],
+"marks": [
+{
+"name": "Yazoo & Mississippi Valley RR Marks Depot",
+"pt": [
+-90.2725658,
+34.257008
+],
+"union": false,
+"passenger": false
+}
+],
+"clarksdale": [
+{
+"name": "Yazoo & Mississippi Valley RR Clarksdale Passenger Depot",
+"pt": [
+-90.5710892,
+34.2011265
+],
+"union": false,
+"passenger": true
+}
+],
+"cleveland": [
+{
+"name": "Yazoo & Mississippi Valley RR Cleveland Depot",
+"pt": [
+-90.7222509,
+33.7436036
+],
+"union": false,
+"passenger": false
+}
+],
+"shelby": [
+{
+"name": "Yazoo & Mississippi Valley RR Shelby Depot",
+"pt": [
+-90.7683308,
+33.9507137
+],
+"union": false,
+"passenger": false
+}
+],
+"avon": [
+{
+"name": "Yazoo & Mississippi Valley RR Avon Depot",
+"pt": [
+-91.0478943,
+33.2298348
+],
+"union": false,
+"passenger": false
+}
+],
+"greenville": [
+{
+"name": "Yazoo & Mississippi Valley RR Greenville Passenger Depot",
+"pt": [
+-91.0553688,
+33.4088211
+],
+"union": false,
+"passenger": true
+}
+],
+"flora": [
+{
+"name": "Yazoo & Mississippi Valley RR Flora Depot",
+"pt": [
+-90.3094924,
+32.5434565
+],
+"union": false,
+"passenger": false
+}
+],
+"dundee": [
+{
+"name": "Yazoo & Mississippi Valley RR Dundee depot",
+"pt": [
+-90.2731875,
+34.840645
+],
+"union": false,
+"passenger": false
+}
+],
+"ruleville": [
+{
+"name": "Yazoo & Mississippi Valley RR Ruleville Depot",
+"pt": [
+-90.552562,
+33.7272855
+],
+"union": false,
+"passenger": false
+}
+],
+"savage": [
+{
+"name": "Yazoo & Mississippi Valley RR Savage Depot",
+"pt": [
+-90.224964,
+34.6338215
+],
+"union": false,
+"passenger": false
+}
+],
+"dubard": [
+{
+"name": "Yazoo & Mississippi Valley RR Dubard Depot",
+"pt": [
+-89.9181227,
+33.7768598
+],
+"union": false,
+"passenger": false
+}
+],
+"clarksdale old": [
+{
+"name": "Y&MV Clarksdale Old Passenger Depot",
+"pt": [
+-90.5721424,
+34.2005871
+],
+"union": false,
+"passenger": true
+}
+],
+"newbern tn": [
+{
+"name": "IC Newbern TN Depot",
+"pt": [
+-89.2624524,
+36.1125184
+],
+"union": false,
+"passenger": false
+}
+],
+"millington tn": [
+{
+"name": "IC Millington TN Depot",
+"pt": [
+-89.8924085,
+35.3421242
+],
+"union": false,
+"passenger": false
+}
+],
+"central": [
+{
+"name": "Central Station",
+"pt": [
+-90.059458,
+35.132376
+],
+"union": false,
+"passenger": false
+}
+],
+"magnolia": [
+{
+"name": "Magnolia Depot",
+"pt": [
+-90.4578927,
+31.1441967
+],
+"union": false,
+"passenger": false
+},
+{
+"name": "Magnolia Depot",
+"pt": [
+-90.4578735,
+31.1442823
+],
+"union": false,
+"passenger": false
+}
+],
+"mccomb": [
+{
+"name": "McComb Passenger Depot",
+"pt": [
+-90.4512303,
+31.2445427
+],
+"union": false,
+"passenger": true
+},
+{
+"name": "McComb Passenger Depot",
+"pt": [
+-90.4512303,
+31.2445427
+],
+"union": false,
+"passenger": true
+}
+],
+"brookhaven": [
+{
+"name": "Brookhaven Passenger Depot",
+"pt": [
+-90.4429816,
+31.5790585
+],
+"union": false,
+"passenger": true
+},
+{
+"name": "Brookhaven passenger depot",
+"pt": [
+-90.442981,
+31.5790707
+],
+"union": false,
+"passenger": true
+}
+],
+"hazlehurst": [
+{
+"name": "Hazlehurst Passenger Depot",
+"pt": [
+-90.3944344,
+31.8611117
+],
+"union": false,
+"passenger": true
+}
+],
+"terry": [
+{
+"name": "Terry depot",
+"pt": [
+-90.2932583,
+32.0951401
+],
+"union": false,
+"passenger": false
+},
+{
+"name": "Terry depot",
+"pt": [
+-90.2936225,
+32.0947509
+],
+"union": false,
+"passenger": false
+}
+],
+"canton": [
+{
+"name": "Canton passenger depot",
+"pt": [
+-90.0404793,
+32.6120367
+],
+"union": false,
+"passenger": true
+}
+],
+"durant combination": [
+{
+"name": "Durant combination depot",
+"pt": [
+-89.8531033,
+33.073889
+],
+"union": false,
+"passenger": false
+}
+],
+"pickens at west": [
+{
+"name": "Pickens depot at West",
+"pt": [
+-89.77755,
+33.1957517
+],
+"union": false,
+"passenger": false
+}
+],
+"winona combination": [
+{
+"name": "Winona combination depot",
+"pt": [
+-89.7274428,
+33.4822479
+],
+"union": false,
+"passenger": false
+}
+],
+"duck hill current location": [
+{
+"name": "Duck Hill depot current location",
+"pt": [
+-89.7126148,
+33.633529
+],
+"union": false,
+"passenger": false
+}
+],
+"grenada": [
+{
+"name": "Grenada depot",
+"pt": [
+-89.7977269,
+33.7829165
+],
+"union": false,
+"passenger": false
+}
+],
+"ackerman": [
+{
+"name": "Ackerman depot",
+"pt": [
+-89.1720907,
+33.3100056
+],
+"union": false,
+"passenger": false
+}
+],
+"starkville": [
+{
+"name": "Starkville passenger depot",
+"pt": [
+-88.8130615,
+33.4616638
+],
+"union": false,
+"passenger": true
+}
+],
+"west point ic": [
+{
+"name": "West Point IC depot",
+"pt": [
+-88.6533118,
+33.6062316
+],
+"union": false,
+"passenger": false
+}
+],
+"aberdeen ic": [
+{
+"name": "Aberdeen IC Depot",
+"pt": [
+-88.5393556,
+33.8233721
+],
+"union": false,
+"passenger": false
+}
+],
+"belmont": [
+{
+"name": "Belmont depot",
+"pt": [
+-88.2159128,
+34.5144809
+],
+"union": false,
+"passenger": false
+}
+],
+"water valley": [
+{
+"name": "Water Valley depot",
+"pt": [
+-89.631499,
+34.1515194
+],
+"union": false,
+"passenger": false
+}
+],
+"oxford": [
+{
+"name": "Oxford depot",
+"pt": [
+-89.5279538,
+34.3677105
+],
+"union": false,
+"passenger": false
+}
+],
+"holly springs": [
+{
+"name": "Illinois Central RR Holly Springs Passenger Depot",
+"pt": [
+-89.4336782,
+34.767778
+],
+"union": false,
+"passenger": true
+}
+],
+"seminary": [
+{
+"name": "Illinois Central RR Seminary Depot",
+"pt": [
+-89.4973013,
+31.5623685
+],
+"union": false,
+"passenger": false
+}
+],
+"bogue chitto": [
+{
+"name": "Illinois Central RR Bogue Chitto Depot",
+"pt": [
+-90.481559,
+31.4239498
+],
+"union": false,
+"passenger": false
+},
+{
+"name": "Bogue Chitto Depot",
+"pt": [
+-90.4493141,
+31.4359485
+],
+"union": false,
+"passenger": false
+}
+],
+"sardis": [
+{
+"name": "Illinois Central RR Sardis Depot",
+"pt": [
+-89.9175994,
+34.4353881
+],
+"union": false,
+"passenger": false
+},
+{
+"name": "Sardis Depot",
+"pt": [
+-89.9176545,
+34.4354927
+],
+"union": false,
+"passenger": false
+}
+],
+"south mccomb": [
+{
+"name": "South McComb Depot",
+"pt": [
+-90.4499214,
+31.2321803
+],
+"union": false,
+"passenger": false
+}
+],
+"fernwood": [
+{
+"name": "Fernwood Depot",
+"pt": [
+-90.4456267,
+31.1876499
+],
+"union": false,
+"passenger": false
+}
+],
+"chatawa": [
+{
+"name": "Chatawa Depot",
+"pt": [
+-90.4720562,
+31.0596666
+],
+"union": false,
+"passenger": false
+}
+],
+"osyka": [
+{
+"name": "Osyka Depot",
+"pt": [
+-90.4696708,
+31.0045631
+],
+"union": false,
+"passenger": false
+}
+],
+"summit": [
+{
+"name": "Summit depot",
+"pt": [
+-90.4667988,
+31.2840377
+],
+"union": false,
+"passenger": false
+}
+],
+"johnston": [
+{
+"name": "Johnston depot",
+"pt": [
+-90.453784,
+31.3465922
+],
+"union": false,
+"passenger": false
+}
+],
+"norfield": [
+{
+"name": "Norfield Depot",
+"pt": [
+-90.4589575,
+31.4012666
+],
+"union": false,
+"passenger": false
+}
+],
+"montgomery": [
+{
+"name": "Montgomery Depot",
+"pt": [
+-90.4196718,
+31.6415851
+],
+"union": false,
+"passenger": false
+}
+],
+"wesson": [
+{
+"name": "Wesson depot",
+"pt": [
+-90.3964543,
+31.7008396
+],
+"union": false,
+"passenger": false
+}
+],
+"beauregard": [
+{
+"name": "Beauregard depot",
+"pt": [
+-90.3858469,
+31.7212419
+],
+"union": false,
+"passenger": false
+}
+],
+"martinsville": [
+{
+"name": "Martinsville depot",
+"pt": [
+-90.4075294,
+31.7912463
+],
+"union": false,
+"passenger": false
+}
+],
+"gallman": [
+{
+"name": "Gallman depot",
+"pt": [
+-90.3890027,
+31.9313787
+],
+"union": false,
+"passenger": false
+}
+],
+"crystal springs": [
+{
+"name": "Crystal Springs passenger depot",
+"pt": [
+-90.3584819,
+31.986848
+],
+"union": false,
+"passenger": true
+}
+],
+"byram": [
+{
+"name": "Byram Depot",
+"pt": [
+-90.2442273,
+32.179633
+],
+"union": false,
+"passenger": false
+}
+],
+"pickens": [
+{
+"name": "Pickens Depot",
+"pt": [
+-89.9720132,
+32.8837037
+],
+"union": false,
+"passenger": false
+}
+],
+"vaiden": [
+{
+"name": "Vaiden Depot",
+"pt": [
+-89.7407652,
+33.3316291
+],
+"union": false,
+"passenger": false
+}
+],
+"grenada retired": [
+{
+"name": "Grenada Depot Retired",
+"pt": [
+-89.7977997,
+33.7824884
+],
+"union": false,
+"passenger": false
+}
+],
+"coffeeville": [
+{
+"name": "Coffeeville Depot",
+"pt": [
+-89.6721897,
+33.973808
+],
+"union": false,
+"passenger": false
+}
+],
+"way": [
+{
+"name": "Way Depot",
+"pt": [
+-90.0353458,
+32.7436323
+],
+"union": false,
+"passenger": false
+}
+],
+"vaughan": [
+{
+"name": "Vaughan Depot",
+"pt": [
+-90.0411981,
+32.8077993
+],
+"union": false,
+"passenger": false
+}
+],
+"goodman": [
+{
+"name": "Goodman Depot",
+"pt": [
+-89.9064587,
+32.9687232
+],
+"union": false,
+"passenger": false
+}
+],
+"west": [
+{
+"name": "West Depot",
+"pt": [
+-89.7776039,
+33.1963621
+],
+"union": false,
+"passenger": false
+}
+],
+"horn lake": [
+{
+"name": "Horn Lake Depot",
+"pt": [
+-90.0283225,
+34.9628767
+],
+"union": false,
+"passenger": false
+}
+],
+"nesbit": [
+{
+"name": "Nesbit Depot",
+"pt": [
+-90.0086638,
+34.8815602
+],
+"union": false,
+"passenger": false
+}
+],
+"hernando": [
+{
+"name": "Hernando Depot",
+"pt": [
+-89.9848351,
+34.8237521
+],
+"union": false,
+"passenger": false
+}
+],
+"love": [
+{
+"name": "Love Depot",
+"pt": [
+-89.9710812,
+34.7527389
+],
+"union": false,
+"passenger": false
+}
+],
+"coldwater": [
+{
+"name": "Coldwater Depot",
+"pt": [
+-89.9707839,
+34.7026278
+],
+"union": false,
+"passenger": false
+}
+],
+"senatobia": [
+{
+"name": "Senatobia Depot",
+"pt": [
+-89.9641384,
+34.6190315
+],
+"union": false,
+"passenger": false
+}
+],
+"como": [
+{
+"name": "Como Depot",
+"pt": [
+-89.9411789,
+34.5133715
+],
+"union": false,
+"passenger": false
+}
+],
+"tallahatchie": [
+{
+"name": "Tallahatchie Depot",
+"pt": [
+-89.9233696,
+34.3746764
+],
+"union": false,
+"passenger": false
+}
+],
+"batesville": [
+{
+"name": "Batesville Depot",
+"pt": [
+-89.9523677,
+34.3165718
+],
+"union": false,
+"passenger": false
+}
+],
+"courtland": [
+{
+"name": "Courtland Depot",
+"pt": [
+-89.9425562,
+34.2409348
+],
+"union": false,
+"passenger": false
+}
+],
+"pope": [
+{
+"name": "Pope Depot",
+"pt": [
+-89.947285,
+34.214913
+],
+"union": false,
+"passenger": false
+}
+],
+"enid": [
+{
+"name": "Enid Depot",
+"pt": [
+-89.9399642,
+34.117081
+],
+"union": false,
+"passenger": false
+}
+],
+"oakland": [
+{
+"name": "Oakland Depot",
+"pt": [
+-89.9154381,
+34.0552944
+],
+"union": false,
+"passenger": false
+}
+],
+"tillatoba": [
+{
+"name": "Tillatoba Depot",
+"pt": [
+-89.8961323,
+33.9847022
+],
+"union": false,
+"passenger": false
+}
+],
+"scobey": [
+{
+"name": "Scobey Depot",
+"pt": [
+-89.8644978,
+33.9413668
+],
+"union": false,
+"passenger": false
+}
+],
+"hardy": [
+{
+"name": "Hardy Depot",
+"pt": [
+-89.8301619,
+33.8822775
+],
+"union": false,
+"passenger": false
+}
+],
+"hammond": [
+{
+"name": "Illinois Central Hammond Passenger Depot",
+"pt": [
+-90.4621575,
+30.507195
+],
+"union": false,
+"passenger": true
+},
+{
+"name": "Illinois Central Hammond Passenger Depot",
+"pt": [
+-90.4620861,
+30.5069622
+],
+"union": false,
+"passenger": true
+},
+{
+"name": "Illinois Central Hammond Passenger Depot",
+"pt": [
+-90.4620101,
+30.5067037
+],
+"union": false,
+"passenger": true
+},
+{
+"name": "Illinois Central Hammond Passenger Depot",
+"pt": [
+-90.4620812,
+30.5069397
+],
+"union": false,
+"passenger": true
+}
+]
+}

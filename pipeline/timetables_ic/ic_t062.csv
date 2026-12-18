@@ -1,8 +1,8 @@
-# Illinois Central (Gulf & Ship Island), Official Guide, May 1948, page 662 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 62, Jackson and Gulfport (dated
+# Illinois Central, Official Guide, May 1948, page 662 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 62, Jackson and Gulfport (dated
 # August 3, 1947). Central Standard Time. Miles from Jackson. Signs: * daily; f flag stop (Piney Woods: f without time, not entered). Not entered: the IC connecting motor (bus)
 # service Gulfport - Biloxi and Gulfport - Pass Christian; "additional Jackson - Gulfport service, see Table 56" (Table 56 not on file).
-#train col=No105 num=105 dir=down days="daily" kind=passenger note="No. 105, Jackson - Hattiesburg - Gulfport (Gulf & Ship Island)."
-#train col=No106 num=106 dir=up days="daily" kind=passenger note="No. 106, Gulfport - Hattiesburg - Jackson (Gulf & Ship Island)."
+#train col=No105 num=105 dir=down days="daily" kind=passenger note="No. 105, Jackson - Hattiesburg - Gulfport."
+#train col=No106 num=106 dir=up days="daily" kind=passenger note="No. 106, Gulfport - Hattiesburg - Jackson."
 mile,station,principal,prov,tz,No105,No106
 0,"Jackson, Miss.",1,MS,C,lv 7.30a,ar 7.15p
 5.8,"Lakeland, Miss.",0,MS,C,,

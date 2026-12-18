@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 16 December 2026 (Version 414). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 17 December 2026 (Version 415). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -104,6 +104,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `milw_build` | milwmw* (Milwaukee Road east of Washington, 82 lines) | gnmw_build, npmw_build, wa_build, sk_build, on_build (the shared stations) | milw_build.py, milw_lines.py, timetables_milw/*.csv, traces/milw/*.geojson, places/us/us_cities.csv |
 | `ssw_build` | sswt001 ... sswt012 (Cotton Belt, SP subsidiary) | nyc_build, sp_build (shared stations) | ssw_build.py, timetables_ssw/*.csv, traces/ssw/*.geojson (tools/ssw_import.py) |
 | `hf_build` | hf (Hagerstown & Frederick / Potomac Edison, Frederick - Thurmont) | – | hf_build.py, timetables_hf/hf_t001.csv, traces/hf/hf.geojson |
+| `ic_build` | ict001 ... ict062 (Illinois Central, 14 tables) | nyc_build, sp_build, ssw_build (shared stations, St. Louis approach) | ic_build.py, timetables_ic/*.csv, traces/ic/ (tools/ic_import.py), traces/ssw/stlouis_approach.geojson, traces/nyc/trra_stlouis.geojson |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -265,6 +266,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- Subsidiaries (Brendan, 17 Dec 2026): treat a railway as a subsidiary (own label) only where the timetable names it; otherwise the parent's name (the IC's Y&MV, G&SI, A&V, VS&P lines are all Illinois Central).
 - SP colour (Brendan, 15 Dec 2026): the Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the Cotton Belt) are drawn in the Pacific Electric red (#B22234), the same as the PE.
 - Cleveland (Brendan, 13 Dec 2026): NYC trains through Cleveland without a scheduled stop bypass the Union Terminal and run straight through on the Lake Shore lakefront (not electrified); trains stopping there use the terminal (electrified Linndale - Collinwood). nyc_build splits such tables into two lines (key ...x, graph sk:nycus_lf). The Union Terminal tracks are drawn in joint livery.
 - Upstate New York: passenger trains keep off the West Shore except the 1936 Syracuse line (the main line on the West Shore alignment) and to serve West Shore stations; nyc_lines weights the West Shore x3 outside Syracuse (Brendan, 12 Dec 2026). Most West Shore running is Syracuse or south of Albany.
@@ -397,6 +399,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 415: the Illinois Central (ic_build, 14 tables); Cotton Belt St. Louis approach by the TRRA East Approach to Valley Jct.
 - 414: the Hagerstown & Frederick (Potomac Edison) interurban, Frederick - Thurmont (hf_build).
 - 413: the queued fixes: Cotton Belt Memphis, Dallas, MacArthur Bridge, Table 5, Rivervale, Texarkana and Shreveport Union Stations; SP of Mexico to Guadalajara over the NdeM (green), Quila - Eldorado, 1960 station points; the Nacozari Railroad; El Paso through trains; Ark. / Tenn. tags.
 - 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
@@ -404,7 +407,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
-- 407: M&SC Suburban Division (Montreal - St. Lambert - Montreal South; Greenfield Park - Mackayville; the Mackayville shuttle) from the 1948 Guide line and the April 1951 folder (msc_suburban_build).
 - 401: FDDM&S Des Moines approach on Brendan's trace (after Alexander Rapp, CERA Bulletin 114).
 - 400: FDDM&S Des Moines terminal at the post-1933 station (the Des Moines Western freight house, Brendan's point).
 - 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.

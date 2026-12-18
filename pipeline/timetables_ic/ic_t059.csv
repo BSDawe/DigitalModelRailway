@@ -1,8 +1,8 @@
-# Illinois Central (Alabama & Vicksburg; Vicksburg, Shreveport & Pacific), Official Guide, May 1948, page 662 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/):
+# Illinois Central, Official Guide, May 1948, page 662 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/):
 # Table 59, Meridian, Vicksburg and Shreveport (April 25, 1948). Central Standard Time. Miles from Meridian. Signs: * daily; f flag stop (f without times, not entered: Whitfield,
 # Bovina, Delta Point on No. 204; Whitfield on Nos. 203 / 205). Shreveport printed "(Union Depot.)": Shreveport Union Station. The four trains are the Southern Railway's through
 # trains to and from Shreveport (Queen & Crescent Route), run over the IC lines west of Meridian.
-#train col=No203 num=203 dir=down days="daily" kind=passenger name="Texas Limited" links="through from the Southern Railway at Meridian" note="Texas Limited, No. 203, Meridian - Jackson - Vicksburg - Monroe - Shreveport (Alabama & Vicksburg; Vicksburg, Shreveport & Pacific)."
+#train col=No203 num=203 dir=down days="daily" kind=passenger name="Texas Limited" links="through from the Southern Railway at Meridian" note="Texas Limited, No. 203, Meridian - Jackson - Vicksburg - Monroe - Shreveport."
 #train col=No205 num=205 dir=down days="daily" kind=passenger name="Southwestern Limited" links="through from the Southern Railway at Meridian" note="Southwestern Limited, No. 205, Meridian - Jackson - Vicksburg - Monroe - Shreveport."
 #train col=No204 num=204 dir=up days="daily" kind=passenger name="Atlanta Limited" links="through to the Southern Railway at Meridian" note="Atlanta Limited, No. 204, Shreveport - Monroe - Vicksburg - Jackson - Meridian."
 #train col=No226 num=226 dir=up days="daily" kind=passenger name="Northeastern Limited" links="through to the Southern Railway at Meridian" note="Northeastern Limited, No. 226, Shreveport - Monroe - Vicksburg - Jackson - Meridian."

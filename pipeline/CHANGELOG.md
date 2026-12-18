@@ -4582,3 +4582,22 @@ SP system fixes from Brendan's review:
   Sunday, Sunday only 9.10 p.m. / 10.40 p.m., Saturday only 10.20 p.m. / 7.05 p.m.). Eastern Standard Time. An electric interurban (kind HF, owner hf), labelled Hagerstown &
   Frederick; colour #2E7D32 (dark #81C784), Claude's pick. Track and all six station points from Brendan's Potomac_Edison.kmz (traces/hf/hf.geojson): 17.9 mi traced, 17.6
   printed. Frederick and Thurmont stand alone (no PRR, B&O or Western Maryland on the map yet).
+
+## Version 415 (17 December 2026): the Illinois Central
+
+- New step ic_build (Brendan, 17 Dec 2026): the Illinois Central from the Official Guide, May 1948, pages 653 - 662 (private repo scans/og1948_ic/), 14 tables in timetables_ic/
+  (transcribed by Claude, one table at a time): Table 1 Chicago - Memphis - New Orleans (22 trains: Panama Limited, City of New Orleans, Louisiane, Seminole, City of Miami, Illini,
+  Chickasaw, Southern / Northern Express, Miss Lou), Table 4 St. Louis - Carbondale by Murphysboro and Fulton - Birmingham (Seminole, City of Miami), Table 5 Chicago - Sioux City
+  (Hawkeye, Iowan, Land O' Corn), Table 6 Cherokee - Sioux Falls (mixed), Table 10 St. Louis - Du Quoin - Carbondale, Table 18 Chicago - Springfield - St. Louis (Green Diamond,
+  Daylight, Night Diamond), Table 28 Louisville - Fulton (Irvin S. Cobb), Table 31 Henderson - Hopkinsville (mixed), Table 40 Memphis - Greenville - Vicksburg - Baton Rouge -
+  New Orleans (the Planter), Tables 43 / 43a, Table 59 Meridian - Vicksburg - Shreveport (the Southern's through trains), Table 62 Jackson - Gulfport. All labelled Illinois
+  Central: the Y&MV and G&SI were merged in 1945 - 46 and no table names a subsidiary (Brendan: a subsidiary only where the timetable names it). IC brown (#6B3E26), already the
+  IC track colour; the IC now a railway in the colour guide. City of Miami every third day from the equipment pages (Nos. 53 Tue. / Fri., 52 Mon. / Thu. / Sun. in the week).
+- Track: the Mississippi Rails Illinois Central KMZ (tools/ic_import.py: 7,356 pieces; sidings weighted; pieces built after 1948 or abandoned before it left out), plus the NYC
+  St. Louis route (Eads Bridge), the TRRA, Brendan's Litchfield & Madison trackage-rights piece at Madison (new owner lm, colour Claude's pick) and the IC approach to New Orleans.
+  St. Louis - Carbondale trains run Union Station - MacArthur Bridge - Valley Junction (Brendan); the printed East St. Louis (R.D.) stop placed by its mileage. Chicago - St.
+  Louis trains run Madison - L&M - TRRA - Relay Depot - Eads Bridge (Brendan). Dashed: Birmingham terminal (2.1 km), Henderson (480 m).
+- Stations shared: Chicago Central Station, Woodlawn (63rd Street), Kensington, Harvey, Kankakee, St. Louis Union Station, New Orleans and Shreveport Union Stations; Memphis
+  Central Station apart from Union Station. Not built: the Gulf Coast Lines trains over the IC (ic_t040gcl.csv, held); Table 21 (Champaign - Decatur is the Illinois Terminal).
+- Cotton Belt: the St. Louis approach now uses the TRRA "East Approach to Valley Jct", in the TRRA file all along (Brendan): Union Station - Valley Junction 4.2 mi, all on
+  track (no dashed piece).

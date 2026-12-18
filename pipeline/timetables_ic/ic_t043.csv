@@ -1,8 +1,8 @@
-# Illinois Central (Yazoo & Mississippi Valley), Official Guide, May 1948, page 660 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 43, Lake Cormorant, Tutwiler
+# Illinois Central, Official Guide, May 1948, page 660 (Brendan's image, 17 Dec 2026; private repo scans/og1948_ic/): Table 43, Lake Cormorant, Tutwiler
 # and Greenwood (April 25, 1948). Central Standard Time. Miles from Memphis (Memphis - Lake Cormorant the Table 40 line). Signs: * daily; f flag stop (Lost Lake, Askew: f without
 # times, not entered). Minter City: no mileage, no times (not entered).
-#train col=No33 num=33 dir=down days="daily" kind=passenger note="No. 33, Memphis - Lake Cormorant - Tutwiler - Greenwood (Yazoo & Mississippi Valley)."
-#train col=No32 num=32 dir=up days="daily" kind=passenger note="No. 32, Greenwood - Tutwiler - Lake Cormorant - Memphis (Yazoo & Mississippi Valley)."
+#train col=No33 num=33 dir=down days="daily" kind=passenger note="No. 33, Memphis - Lake Cormorant - Tutwiler - Greenwood."
+#train col=No32 num=32 dir=up days="daily" kind=passenger note="No. 32, Greenwood - Tutwiler - Lake Cormorant - Memphis."
 mile,station,principal,prov,tz,No33,No32
 0,"Memphis (Central Station), Tenn.",1,TN,C,lv 5.15p,ar 11.45a
 20.4,"Lake Cormorant, Miss.",1,MS,C,5.56p,11.05a

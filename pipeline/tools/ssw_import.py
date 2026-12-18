@@ -4,7 +4,7 @@ Reads the private traces/ssw/St_Louis_Southwestern.kmz (Mississippi Rails style 
 Little Rock - Memphis trace (rock_island_little_rock_memphis_brendan.kml), and writes:
   traces/ssw/ssw.geojson: every KMZ piece (own sp; the Thebes Bridge and Thebes - St. Louis pieces own mp: SSW trackage rights on the Missouri Pacific);
   traces/ssw/ri_little_rock_memphis_brendan.geojson (own rock: Rock Island, SSW trackage rights Brinkley - Memphis);
-  traces/ssw/stlouis_approach.geojson: Union Station - MacArthur Bridge - Alton & Southern yard over the TRRA, then a dashed 0.8 km to Valley Junction (see below);
+  traces/ssw/stlouis_approach.geojson: Union Station - MacArthur Bridge - TRRA East Approach - Valley Junction (see below);
   traces/ssw/ssw_brendan.geojson: Brendan's Memphis Union Station access, Dallas Union Terminal access, Rivervale branch, and the Illinois Central Monroe - Shreveport."""
 import json, math, os, re, sys, zipfile, html
 import networkx as nx
@@ -34,21 +34,21 @@ json.dump({'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'proper
           'src': 'Brendan (Google Earth): Rock Island track, Cotton Belt trackage rights Brinkley - Memphis'}, 'geometry': {'type': 'LineString', 'coordinates': c}}]},
           open(os.path.join(OUT, 'ri_little_rock_memphis_brendan.geojson'), 'w'))
 # St. Louis approach by the MacArthur Bridge (Brendan, 15 Dec 2026; he had first said the Eads Bridge): Union Station - his station access (the NYC route's first piece) -
-# the TRRA "McArthur Bridge to Union Station to Rankin Ave" piece east to the bridge - "Alton & Southern Yard to McArthur Bridge" - then the 0.8 km from the A&S yard end to
-# Valley Junction (no track on file: dashed estimate). Where it runs on the NYC's St. Louis route (already drawn) it is own none, else own union (TRRA).
+# the TRRA "McArthur Bridge to Union Station to Rankin Ave" piece east to the bridge - part of "Alton & Southern Yard to McArthur Bridge" - the TRRA "East Approach to Valley Jct"
+# (in the file all along; Brendan, 17 Dec 2026) - 94 m to Valley Junction. Where it runs on the NYC's St. Louis route (already drawn) it is own none, else own union (TRRA).
 R = json.load(open(os.path.join(HERE, 'traces', 'nyc', 'stlouis_nyc_route.geojson')))['features'][0]['geometry']['coordinates']
 TR = {f['properties']['name']: f['geometry']['coordinates'] for f in json.load(open(os.path.join(HERE, 'traces', 'nyc', 'trra_stlouis.geojson')))['features'] if f['geometry']['type'] == 'LineString'}
 G = nx.Graph()
 def add(c):
     for a, b in zip(c, c[1:]): G.add_edge(tuple(a), tuple(b), w=m(a, b))
-add(R[:60]); add(TR['McArthur Bridge to Union Station to Rankin Ave']); add(TR['Alton & Southern Yard to McArthur Bridge'])
+add(R[:60]); add(TR['McArthur Bridge to Union Station to Rankin Ave']); add(TR['Alton & Southern Yard to McArthur Bridge']); add(TR['East Approach to Valley Jct'])
 nodes = list(G.nodes)
 for e in [n for n in nodes if G.degree(n) == 1] + nodes[:0]:
     for q in nodes:
-        if q != e and m(e, q) < 60 and not G.has_edge(e, q): G.add_edge(e, q, w=m(e, q) + 5)
+        if q != e and m(e, q) < 120 and not G.has_edge(e, q): G.add_edge(e, q, w=m(e, q) + 5)
 near = lambda p: min(nodes, key=lambda q: m(p, q))
 VALLEY = (-90.15564172170319, 38.597332899725)
-p = [list(x) for x in nx.shortest_path(G, near(R[0]), near(TR['Alton & Southern Yard to McArthur Bridge'][0]), weight='w')]
+p = [list(x) for x in nx.shortest_path(G, near(R[0]), near(TR['East Approach to Valley Jct'][0]), weight='w')]   # by the TRRA East Approach to Valley Jct (Brendan, 17 Dec 2026)
 nyc = R[:400]
 onnyc = lambda q: min(m(q, r) for r in nyc) < 15
 feats, cur, own = [], [], None
@@ -60,11 +60,11 @@ for q in p:
 feats.append((own, cur))
 km = lambda c: sum(m(x, y) for x, y in zip(c, c[1:])) / 1000
 tot = km(p) + m(p[-1], VALLEY) / 1000
-print(f'St. Louis approach (MacArthur Bridge): {km(p):.2f} km to the A&S yard end + {m(p[-1], VALLEY) / 1000:.2f} km dashed to Valley Junction = {tot / 1.609:.2f} mi (4.3 printed); '
+print(f'St. Louis approach (MacArthur Bridge): {km(p):.2f} km to the East Approach end + {m(p[-1], VALLEY) / 1000:.2f} km to Valley Junction = {tot / 1.609:.2f} mi (4.3 printed); '
       + ', '.join(f'{o} {km(c):.2f} km' for o, c in feats))
 json.dump({'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'properties': {'name': f'St. Louis Union Station - MacArthur Bridge - Alton & Southern yard ({o})', 'own': o},
-    'geometry': {'type': 'LineString', 'coordinates': c}} for o, c in feats] + [{'type': 'Feature', 'properties': {'name': 'A&S yard end - Valley Junction (no track on file: dashed estimate)',
-    'own': 'est'}, 'geometry': {'type': 'LineString', 'coordinates': [p[-1], list(VALLEY)]}}]}, open(os.path.join(OUT, 'stlouis_approach.geojson'), 'w'))
+    'geometry': {'type': 'LineString', 'coordinates': c}} for o, c in feats] + [{'type': 'Feature', 'properties': {'name': 'East Approach end - Valley Junction (94 m)',
+    'own': 'union'}, 'geometry': {'type': 'LineString', 'coordinates': [p[-1], list(VALLEY)]}}]}, open(os.path.join(OUT, 'stlouis_approach.geojson'), 'w'))
 if os.path.exists(os.path.join(OUT, 'stlouis_eads_approach.geojson')): os.remove(os.path.join(OUT, 'stlouis_eads_approach.geojson'))
 # Brendan's other traces (15 Dec 2026)
 EXTRA = [('memphis_union_station_access_brendan.kml', 'Memphis Union Station access over the river (Memphis Union Station Co.; Brendan)', 'union'),

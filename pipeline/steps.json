@@ -1431,7 +1431,11 @@
         "timetables_ssw/ssw_t012.csv",
         "traces/ssw/ssw.geojson",
         "traces/ssw/ri_little_rock_memphis_brendan.geojson",
-        "traces/ssw/stlouis_eads_approach.geojson"
+        "traces/ssw/stlouis_approach.geojson",
+        "traces/ssw/ssw_brendan.geojson"
+      ],
+      "input_globs": [
+        "timetables_ssw/*.csv"
       ]
     },
     {
@@ -1440,6 +1444,32 @@
       "inputs": [
         "timetables_hf/hf_t001.csv",
         "traces/hf/hf.geojson"
+      ]
+    },
+    {
+      "name": "ic_build",
+      "script": "ic_build.py",
+      "inputs": [
+        "traces/ic/ic.geojson",
+        "traces/ic/ic_depots.json",
+        "traces/ic/ic_brendan.geojson",
+        "traces/ssw/stlouis_approach.geojson",
+        "traces/ssw/ssw_brendan.geojson",
+        "traces/sp/new_orleans_ic_approach.geojson",
+        "traces/nyc/trra_stlouis.geojson",
+        "traces/nyc/stlouis_nyc_route.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "up_lines.py",
+        "places/us/us_cities.csv"
+      ],
+      "needs": [
+        "nyc_build",
+        "sp_build",
+        "ssw_build"
+      ],
+      "input_globs": [
+        "timetables_ic/*.csv"
       ]
     }
   ]

@@ -1,11 +1,11 @@
-# Illinois Central (Yazoo & Mississippi Valley), Official Guide, May 1948, page 660 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/): Table 40, Memphis and
+# Illinois Central, Official Guide, May 1948, page 660 (Brendan's image, sideways, 17 Dec 2026; private repo scans/og1948_ic/): Table 40, Memphis and
 # New Orleans (April 25, 1948). Central Standard Time. Miles from Memphis; Greenville (150.9) is a branch from Leland (139.9): Nos. 15 / 12 go in and out from Leland (Leland twice),
 # Arcola 149.9 by the main line. Signs: * daily; f flag stop. Not entered: Harriston - Natchez (mile 300.1; "See Note diamond", the note not on the image); New Sarpy (f, no mile);
 # the Gulf Coast Lines (Missouri Pacific) Nos. 34, 35, 37, 38 over the Y&MV Baton Rouge - New Orleans: in ic_t040gcl.csv, held for the Gulf Coast Lines.
-#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Planter" note="The Planter, No. 15, Memphis - Clarksdale - Greenville - Vicksburg - Baton Rouge - New Orleans (Yazoo & Mississippi Valley); in and out of Greenville from Leland."
-#train col=No23 num=23 dir=down days="daily" kind=passenger note="No. 23, Memphis - Clarksdale - Greenville (Yazoo & Mississippi Valley)."
-#train col=No12 num=12 dir=up days="daily" kind=passenger name="The Planter" note="The Planter, No. 12, New Orleans - Baton Rouge - Vicksburg - Greenville - Clarksdale - Memphis (Yazoo & Mississippi Valley)."
-#train col=No24 num=24 dir=up days="daily" kind=passenger note="No. 24, Greenville - Clarksdale - Memphis (Yazoo & Mississippi Valley)."
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Planter" note="The Planter, No. 15, Memphis - Clarksdale - Greenville - Vicksburg - Baton Rouge - New Orleans; in and out of Greenville from Leland."
+#train col=No23 num=23 dir=down days="daily" kind=passenger note="No. 23, Memphis - Clarksdale - Greenville."
+#train col=No12 num=12 dir=up days="daily" kind=passenger name="The Planter" note="The Planter, No. 12, New Orleans - Baton Rouge - Vicksburg - Greenville - Clarksdale - Memphis."
+#train col=No24 num=24 dir=up days="daily" kind=passenger note="No. 24, Greenville - Clarksdale - Memphis."
 mile,station,principal,prov,tz,No15,No23,No12,No24
 0,"Memphis (Central Station), Tenn.",1,TN,C,lv 11.00p,lv 8.25a,ar 10.35p,ar 6.00p
 20.4,"Lake Cormorant, Miss.",1,MS,C,11.39p,9.05a,9.55p,5.19p
