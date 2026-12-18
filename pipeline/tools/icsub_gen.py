@@ -101,7 +101,9 @@ def main():
             note = ' '.join(x for x in [typ + '.' if typ else '', 'Sign A: also stops on signal daily at unscheduled stations between Roosevelt Rd. and 53rd St.' if sign == 'A' else
                                          'Sign B: also stops on signal Sundays at unscheduled stations between Roosevelt Rd. and 53rd St.' if sign == 'B' else '', note_extra,
                                          f'IC Electric Suburban Schedules No. 379 (Sept. 26, 1948), page {int(page[4:])}.'] if x)
-            trains[line].append(dict(col=f'{page[:1]}{num}' + ('b' if note_extra else ''), num=n, dir=dirn, days=DAYS[days], start=mer, stops=stops, note=note))
+            col = f'{page[:1]}{num}' + ('b' if note_extra else '')
+            while any(t_['col'] == col for t_ in trains[line]): col += {'Sun': 's', 'Sat': 'a'}.get(days, 'x')   # the same number on other days
+            trains[line].append(dict(col=col, num=n, dir=dirn, days=DAYS[days], start=mer, stops=stops, note=note))
         if e: mk('sc', ab + list(zip(E, e.split())), num)
         elif f and not d:
             cc = blk(c, 11); ft = f.split()
