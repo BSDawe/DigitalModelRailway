@@ -94,7 +94,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   (IC_EAST_ST_LOUIS_RELAY_DEPOT_IL) drawn in two places: Table 18 (Chicago - St. Louis by the Eads Bridge) at -90.16504, 38.62888 (snapped to the NYC route, about 110 m off
   Brendan's point; ic_build RELAY = -90.1644, 38.6276 is about 40 m off), and Tables 4 / 10 (St. Louis - Carbondale, "East St. Louis (R.D.)") placed by mileage on the MacArthur
   Bridge - Valley Junction route at -90.16524, 38.60961, about 2 km south, under the Relay Depot's name. Fix: the Relay Depot at Brendan's point for Table 18 (and any other
-  railway's trains there); Tables 4 / 10: settle what R.D. means and where those trains stopped (a separate station on the MacArthur route, or no stop), not the Relay Depot.
+  railway's trains there). Relay Depot is a union station (Brendan): union-station owner and colour (own 'union'), shared by every railway calling there.
+  Tables 4 / 10 (Brendan, 18 Dec 2026): R.D. = the Relay Depot. The St. Louis - Carbondale trains (MacArthur Bridge side) also ran to the Relay Depot (presumably over IC
+  track from Valley Junction), where TRRA power and crews took over for Union Station, as for the Eads Bridge trains: an awkward move (a reversal at the Relay Depot). Fix:
+  their East St. Louis (R.D.) stop at the Relay Depot itself (one station with Table 18), routed Valley Junction - Relay Depot (reverse) - Union Station; check the track
+  between Valley Junction and the Relay Depot and which bridge the TRRA used onward (Eads or MacArthur; Claude's reading of "same as Eads bridge trains": the Eads Bridge).
 - [ ] Chicago fixes (Brendan, 18 Dec 2026, queued):
   - NYC trains into and out of Central Station (Big Four, Michigan Central) on the steam / diesel line (the Michigan Central's straight track), not the electric suburban line.
   - South Chicago trains: from / to shown as "South Chicago", not "Chicago" (cityOf strips the bracket: "Chicago (91st Street, South Chicago)" -> "Chicago"; IC suburban ends,
