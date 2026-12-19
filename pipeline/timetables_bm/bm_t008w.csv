@@ -1,0 +1,86 @@
+# Boston & Maine Table 8, Boston to Portland, via Dover (the Western Route), Official Guide, May 1948, page 102 (April 25, 1948; Brendan's image, 18 Dec 2026; private
+# repo scans/og1948_bm/). EASTERN STANDARD TIME. Miles as printed. Signs: * daily; dagger daily except Sunday; double dagger daily except Saturday; section Sunday only;
+# a daily except Saturday and Sunday; k Saturday only; c stops to leave from Worcester and south; d stops to discharge from Worcester and south beginning June 18; e flag stop
+# until June 13, regular stop until Sept. 12; h flag stop until June 17, regular stop until Sept. 12; o (read as e); x, z stops to leave from Boston; f on signal; natural sign
+# stops Saturday only, also the holidays (entered); square: will not run May 31, June 17, July 5, Sept. 6, Oct. 12; check: will not run May 31, July 5, Sept. 6; sharp: no
+# checked baggage. Through trains to the Maine Central (Kennebec 11, Flying Yankee 15, Pine Tree 19, Penobscot 27, the Gull 23, and Nos. 25, 1001) also appear in the MEC
+# tables already on the map. Additional trains printed with the Boston time only (Reading Highlands 11.45 a.m. Sun., 3.55 Sun., 5.05 ex Sun., 5.17 Sun., 5.20 Mon. - Fri.,
+# 8.55 p.m. Sun.): arrivals estimated (Claude).
+#train col=101 num=101 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=81 num=81 dir=down days="ex Sun" kind=passenger name="State of Maine" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). From New York by Worcester (Table 30)."
+#train col=83 num=83 dir=down days="Sun" kind=passenger name="State of Maine" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). From New York by Worcester (Table 30)."
+#train col=2907 num=2907 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=105 num=105 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=107 num=107 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=109 num=109 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=11 num=11 dir=down days="ex Sun" kind=passenger name="Kennebec" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=113 num=113 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=115 num=115 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=117 num=117 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=15 num=15 dir=down days="ex Sun" kind=passenger name="Flying Yankee" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=191 num=191 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=119 num=119 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=123 num=123 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=125 num=125 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). No checked baggage."
+#train col=131 num=131 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=133 num=133 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=139 num=139 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=141 num=141 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=143 num=143 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=19 num=19 dir=down days="ex Sun" kind=passenger name="Pine Tree" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=145 num=145 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=147 num=147 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=149 num=149 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=151 num=151 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=153 num=153 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=155 num=155 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). No checked baggage."
+#train col=157 num=157 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=159 num=159 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Not on May 31, July 5, Sept. 6. No checked baggage."
+#train col=161 num=161 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=167 num=167 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=25 num=25 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=169 num=169 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). No checked baggage."
+#train col=171 num=171 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=27 num=27 dir=down days="Sun,Mon,Tue,Wed,Thu,Fri" kind=passenger name="Penobscot" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Daily except Saturday; first trip June 18."
+#train col=175 num=175 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=23 num=23 dir=down days="daily" kind=passenger name="Gull" note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Daily June 19 to Sept. 4."
+#train col=177 num=177 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=183 num=183 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1001 num=1001 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). No checked baggage."
+#train col=1013 num=1013 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1005 num=1005 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1007 num=1007 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1043 num=1043 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1019 num=1019 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1023 num=1023 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1027 num=1027 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1029 num=1029 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1035 num=1035 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=1039 num=1039 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948)."
+#train col=A1145 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 11.45 a.m. for Reading Highlands, Sunday only (arrival estimated)."
+#train col=A0355 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 3.55 p.m. for Reading Highlands, Sunday only (arrival estimated)."
+#train col=A0505 num=Train dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 5.05 p.m. for Reading Highlands (arrival estimated). Workingmen's train; no checked baggage."
+#train col=A0517 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 5.17 p.m. for Reading Highlands, Sunday only (arrival estimated)."
+#train col=A0520 num=Train dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 5.20 p.m. for Reading Highlands, daily except Saturday and Sunday (arrival estimated)."
+#train col=A0855 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 8, April 25, 1948). Additional train: Boston 8.55 p.m. for Reading Highlands, Sunday only (arrival estimated)."
+mile,station,principal,prov,tz,101,81,83,2907,105,107,109,11,113,115,117,15,191,119,123,125,131,133,139,141,143,19,145,147,149,151,153,155,157,159,161,167,25,169,171,27,175,23,177,183,1001,1013,1005,1007,1043,1019,1023,1027,1029,1035,1039,A1145,A0355,A0505,A0517,A0520,A0855
+0,"Boston, Mass.",1,MA,E,lv 1.30a,,,lv 5.30a,lv 6.45a,lv 7.30a,lv 8.04a,lv 8.45a,lv 9.15a,lv 9.55a,lv 10.40a,lv 11.00a,lv 11.26a,lv 11.30a,lv 12.15p,lv 12.25p,lv 12.40p,lv 1.30p,lv 2.28p,lv 2.55p,lv 3.00p,lv 3.30p,lv 3.32p,lv 3.55p,lv 3.58p,lv 4.14p,lv 4.16p,lv 4.17p,lv 4.32p,lv 4.35p,lv 4.55p,lv 5.55p,lv 6.30p,lv 6.50p,lv 7.40p,lv 8.30p,lv 8.40p,lv 9.30p,lv 9.55p,lv 10.55p,lv 12.05a,lv 6.55a,lv 8.10a,lv 9.30a,lv 1.00p,lv 2.30p,lv 4.10p,lv 5.10p,lv 6.55p,lv 7.45p,lv 10.30p,lv 11.45a,lv 3.55p,lv 5.05p,lv 5.17p,lv 5.20p,lv 8.55p
+4.7,"Malden, Mass.",0,MA,E,,,,5.41a,6.59a,,8.16a,,9.25a,10.05a,10.50a,,,11.40a,,12.34p,12.56p,1.39p,2.39p,,3.13p,,3.43p,,x4.07p,,,4.31p,,,,6.10p,,6.59p,7.50p,,8.50p,,10.05p,11.05p,,7.06a,,9.42a,1.09p,2.40p,,,7.05p,7.55p,10.41p,,,,,,
+6.7,"Melrose, Mass.",0,MA,E,,,,5.47a,7.06a,,8.21a,,9.30a,10.10a,10.55a,,11.41a,,,,1.06p,,2.45p,,3.21p,,3.49p,,x4.11p,,4.32p,4.38p,,,,6.17p,,7.05p,7.56p,,8.58p,,10.11p,11.13p,,7.12a,,9.49a,1.14p,2.45p,,,7.11p,8.02p,10.46p,,,,,,
+9.9,"Wakefield, Mass.",0,MA,E,1.50a,,,6.04a,7.15a,,8.33a,,9.39a,10.20a,11.06a,,11.49a,11.53a,,12.45p,1.19p,1.51p,2.55p,,3.33p,,3.58p,,4.22p,,4.44p,4.48p,4.56p,4.59p,,6.25p,,7.15p,8.06p,,9.10p,,10.21p,11.23p,,7.23a,,9.57a,1.23p,2.54p,,,7.21p,8.11p,10.58p,,,,,,
+12.0,"Reading, Mass.",1,MA,E,1.56a,,,6.16a,7.19a,,8.37a,,9.43a,10.25a,11.10a,,11.54a,11.58a,,12.50p,1.24p,1.57p,2.59p,,3.37p,,4.03p,,4.27p,,4.49p,4.53p,5.01p,5.05p,5.14p,6.30p,,7.19p,8.11p,,9.15p,,10.26p,11.28p,,7.29a,8.30a,10.02a,1.27p,2.59p,4.31p,,7.25p,8.17p,11.03p,,,,,,
+12.5,"Reading Highlands, Mass.",0,MA,E,,,,,,,ar 8.40a,,,,ar 11.13a,,ar 11.57a,,,,ar 1.26p,,,,ar 3.40p,,,,ar 4.30p,,ar 4.52p,ar 4.57p,,ar 5.08p,,,,,,,,,,,,,,,,,,,,,,ar 12.15p,ar 4.25p,ar 5.35p,ar 5.47p,ar 5.50p,ar 9.25p
+22.7,"Andover, Mass.",0,MA,E,2.16a,,,6.38a,7.38a,,,,9.59a,10.46a,,,,12.14p,,1.09p,,2.13p,3.17p,3.25p,,,4.20p,,,4.45p,,,5.19p,,5.33p,6.47p,,7.34p,8.28p,,9.32p,,10.42p,11.44p,,7.46a,,10.18a,1.43p,3.14p,4.47p,,7.42p,8.35p,11.21p,,,,,,
+26.0,"Lawrence, Mass.",1,MA,E,2.31a,lv 3.46a,lv 4.40a,6.54a,ar 7.47a,8.07a,,,10.10a,ar 10.54a,,,,12.25p,12.53p,ar 1.18p,,2.22p,ar 3.26p,3.33p,,,ar 4.27p,4.33p,,4.54p,,,ar 5.26p,,5.43p,6.57p,7.04p,ar 7.42p,8.35p,,9.42p,,10.50p,11.58p,,7.56a,8.47a,10.26a,ar 1.52p,3.21p,4.55p,5.43p,7.53p,8.43p,11.30p,,,,,,
+32.9,"Haverhill, Mass.",1,MA,E,2.53a,3.58a,4.55a,7.20a,,8.22a,,,ar 10.20a,,,,,12.40p,1.06p,,,ar 2.35p,,3.52p,,,,4.47p,,5.10p,,,,,ar 5.56p,ar 7.09p,7.16p,,ar 8.47p,,ar 9.53p,,ar 11.01p,ar 12.10a,,8.13a,8.59a,ar 10.39a,,ar 3.34p,5.16p,5.55p,ar 8.04p,ar 8.55p,ar 11.43p,,,,,,
+40.8,"Newton Junction, N.H.",0,NH,E,,,,7.35a,,,,,,,,,,12.52p,,,,,,4.26p,,,,,,5.32p,,,,,,,,,,,,,,,,8.27a,,,,,5.32p,,,,,,,,,,
+50.4,"Exeter, N.H.",1,NH,E,3.20a,c4.19a,c5.18a,7.57a,,8.42a,,,,,,,,1.08p,1.28p,,,,,4.44p,,,,5.13p,,5.49p,,,,,,,7.35p,,,,,z10.34p,,,,8.43a,9.19a,,,,5.48p,6.16p,,,,,,,,,
+55.4,"Rockingham, N.H.",1,NH,E,,,,8.12a,,,,,,,,,,,,,,,,5.01p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+61.7,"Durham, N.H.",0,NH,E,,,,8.28a,,8.57a,,,,,,,,1.27p,,,,,,5.18p,,,,5.26p,,e6.07p,,,,,,,7.46p,,,,,,,,,9.13a,,,,,6.08p,,,,,,,,,,
+67.1,"Dover, N.H.",1,NH,E,4.05a,4.43a,5.40a,ar 8.40a,,9.13a,,,,,,,,ar 1.40p,1.55p,,,,,ar 5.28p,,,,5.50p,,ar 6.15p,,,,,,,7.56p,,,,,10.55p,,,,ar 9.22a,9.39a,,,,ar 6.19p,6.40p,,,,,,,,,
+77.4,"North Berwick, Me.",1,ME,E,4.25a,,,,,9.28a,,,,,,,,,2.09p,,,,,,,,,6.07p,,,,,,,,,,,,,,,,,,,9.58a,,,,,6.58p,,,,,,,,,
+84.9,"Wells Beach, Me.",0,ME,E,f4.35a,e5.05a,5.59a,,,h9.38a,,,,,,,,,h2.19p,,,,,,,,,6.17p,,,,,,,,,,,,,,,,,,,e10.09a,,,,,f7.08p,,,,,,,,,
+90.0,"Kennebunk, Me.",1,ME,E,4.44a,5.14a,6.05a,,,9.46a,,,,,,,,,2.26p,,,,,,,,,6.25p,,,,,,,,,,,,,,,,,,,10.17a,,,,,7.15p,,,,,,,,,
+99.1,"Biddeford, Me.",0,ME,E,5.03a,5.26a,6.18a,,,10.02a,,,,,,,,,2.41p,,,,,,,5.09p,,6.40p,,,,,,,,,,,,,,,,,,,10.30a,,,,,7.30p,,,,,,,,,
+103.7,"Old Orchard Beach, Me.",0,ME,E,5.14a,d5.33a,c6.25a,,,10.12a,,,,,,,,,2.50p,,,,,,,,,6.50p,,,,,,,,,z8.37p,,,,,,,,,,10.41a,,,,,7.41p,,,,,,,,,
+114.7,"Portland, Me.",1,ME,E,ar 5.32a,ar 5.50a,ar 6.45a,,,ar 10.30a,,ar 10.45a,,,,ar 1.00p,,,ar 3.10p,,,,,,,ar 5.32p,,ar 7.10p,,,,,,,,,ar 8.55p,,,ar 10.45p,,ar 11.50p,,,ar 2.30a,,ar 11.00a,,,,,ar 8.00p,,,,,,,,,
