@@ -1,0 +1,50 @@
+# Boston & Maine Table 12, Boston - Hamilton and Wenham local trains (by Chelsea, Lynn, Salem), Official Guide, May 1948, page 103 (April 25, 1948; Brendan's image,
+# 18 Dec 2026; private repo scans/og1948_bm/). EASTERN STANDARD TIME. Signs: * daily; dagger daily except Sunday; section Sunday only; natural (sharp-like) sign stops / runs
+# daily except Saturday and Sunday; k Saturday only; x stops Saturday and the holidays (entered); r stops only on the holidays (left out); triangle will not run May 31,
+# June 17, July 5, Sept. 6, Oct. 12; square no checked baggage. The Danvers trains (24xx) are in bm_t014 (their Boston - Salem times from this table).
+# Additional trains printed with the Boston time only (Swampscott k11.35 a.m., Salem Sun. 8.45 a.m., Beverly 5.55 p.m.): arrivals estimated (Claude).
+#train col=2501 num=2501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2509 num=2509 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2203 num=2203 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2515 num=2515 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=213 num=213 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2205 num=2205 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2517 num=2517 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2519 num=2519 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2521 num=2521 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2525 num=2525 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2527 num=2527 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2529 num=2529 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2217 num=2217 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2531 num=2531 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=239 num=239 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2219 num=2219 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=2537 num=2537 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=245 num=245 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=2221 num=2221 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2539 num=2539 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). No checked baggage."
+#train col=2223 num=2223 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2541 num=2541 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2545 num=2545 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2547 num=2547 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2549 num=2549 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2555 num=2555 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2557 num=2557 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2559 num=2559 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2561 num=2561 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2563 num=2563 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2565 num=2565 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2567 num=2567 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2569 num=2569 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=2023 num=2023 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948)."
+#train col=A1135 num=Train dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Additional train: Boston 11.35 a.m. for Swampscott, Saturday only (arrival estimated). No checked baggage."
+#train col=A0845 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Additional train: Boston 8.45 a.m. for Salem, Sunday only (arrival estimated)."
+#train col=A0555 num=Train dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 12, April 25, 1948). Additional train: Boston 5.55 p.m. for Beverly, daily except Saturday and Sunday (arrival estimated). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+mile,station,principal,prov,tz,2501,2509,2203,2515,213,2205,2517,2519,2521,2525,2527,2529,2217,2531,239,2219,2537,245,2221,2539,2223,2541,2545,2547,2549,2555,2557,2559,2561,2563,2565,2567,2569,2023,A1135,A0845,A0555
+0,"Boston, Mass.",1,MA,E,lv 4.35a,lv 7.19a,lv 8.15a,lv 8.45a,lv 9.45a,lv 10.20a,lv 10.45a,lv 11.25a,lv 12.15p,lv 12.45p,lv 1.45p,lv 2.45p,lv 2.55p,lv 3.30p,lv 3.32p,lv 4.00p,lv 4.03p,lv 4.05p,lv 4.22p,lv 4.33p,lv 4.54p,lv 5.25p,lv 6.55p,lv 8.45p,lv 10.55p,lv 7.00a,lv 9.25a,lv 11.30a,lv 1.45p,lv 2.45p,lv 3.45p,lv 4.45p,lv 7.10p,lv 8.00p,lv 11.35a,lv 8.45a,lv 5.55p
+4.6,"Chelsea, Mass.",1,MA,E,4.47a,7.33a,,,,,10.55a,,,,,,,,,,,4.18p,,,,,,,,,,,,,,,,,,,
+11.6,"Lynn, Mass.",1,MA,E,5.14a,7.49a,8.35a,9.08a,10.06a,10.40a,11.07a,11.43a,,1.11p,2.05p,3.05p,3.15p,,3.51p,4.20p,4.25p,ar 4.33p,4.42p,x4.50p,5.12p,5.44p,7.16p,9.09p,11.15p,7.27a,9.45a,11.51a,2.03p,3.03p,4.07p,5.06p,7.33p,8.18p,,,
+12.8,"Swampscott, Mass.",1,MA,E,5.17a,7.52a,ar 8.38a,9.12a,10.09a,ar 10.44a,11.10a,,,1.14p,2.08p,3.08p,ar 3.20p,,3.54p,ar 4.24p,,,ar 4.46p,x4.52p,ar 5.17p,5.47p,7.19p,9.12p,11.18p,7.31a,9.48a,11.53a,2.06p,3.06p,,5.09p,7.35p,8.21p,ar 11.59a,,
+16.3,"Salem, Mass.",1,MA,E,5.32a,8.01a,,9.21a,10.17a,,11.21a,11.52a,,1.26p,2.19p,3.16p,,3.54p,4.01p,,4.37p,,,4.58p,,5.55p,7.28p,9.22p,11.26p,7.43a,9.56a,12.01p,2.12p,3.13p,4.16p,5.17p,7.46p,8.28p,,ar 9.17a,
+18.3,"Beverly, Mass.",1,MA,E,ar 5.41a,ar 8.08a,,ar 9.30a,ar 10.23a,,ar 11.28a,ar 11.57a,ar 12.43p,ar 1.31p,ar 2.24p,ar 3.22p,,ar 3.59p,4.07p,,ar 4.43p,,,ar 5.04p,,ar 6.01p,ar 7.34p,ar 9.27p,ar 11.31p,ar 7.49a,ar 10.02a,ar 12.07p,ar 2.18p,ar 3.18p,ar 4.22p,ar 5.22p,ar 7.51p,ar 8.33p,,,ar 6.34p
+22.7,"Hamilton and Wenham, Mass.",1,MA,E,,,,,,,,,,,,,,,ar 4.18p,,,,,,,,,,,,,,,,,,,,,,

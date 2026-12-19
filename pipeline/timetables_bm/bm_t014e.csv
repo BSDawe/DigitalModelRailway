@@ -1,0 +1,17 @@
+# Boston & Maine Table 14, Boston, Salem and Danvers, Official Guide, May 1948, page 103 (April 25, 1948; Brendan's image, 18 Dec 2026; private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Boston - Salem times (Chelsea, Lynn, Swampscott) from Table 12, where these trains are printed too. Signs as Table 12; c change trains at Salem
+# (Nos. 2403, 2400, 2418: entered Salem - Danvers only); o stops to receive passengers. Both directions in one file: outbound Boston - Danvers, inbound Danvers - Boston.
+#train col=2400 num=2400 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Tables 12 and 14, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. Passengers for Boston change at Salem."
+#train col=2404 num=2404 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Tables 12 and 14, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2406 num=2406 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Tables 12 and 14, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=2418 num=2418 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Tables 12 and 14, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. Passengers for Boston change at Salem."
+#train col=2420 num=2420 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Tables 12 and 14, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+mile,station,principal,prov,tz,2400,2404,2406,2418,2420
+21.4,"Danvers, Mass.",1,MA,E,lv 4.52a,lv 6.03a,lv 6.33a,lv 4.38p,lv 5.30p
+20.2,"Danversport, Mass.",1,MA,E,4.55a,6.06a,6.36a,o4.41p,f5.33p
+18.3,"Peabody, Mass.",1,MA,E,5.02a,6.14a,6.45a,4.53p,5.41p
+16.3,"Salem, Mass.",1,MA,E,ar 5.11a,6.22a,6.53a,ar 5.00p,6.29p
+12.8,"Swampscott, Mass.",1,MA,E,,6.28a,7.00a,,6.36p
+11.6,"Lynn, Mass.",1,MA,E,,6.33a,7.05a,,6.50p
+4.6,"Chelsea, Mass.",1,MA,E,,6.46a,7.18a,,6.59p
+0,"Boston, Mass.",1,MA,E,,ar 7.00a,ar 7.33a,,ar 7.17p
