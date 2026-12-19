@@ -4751,3 +4751,12 @@ SP system fixes from Brendan's review:
   entered Swampscott - Marblehead only, joined by number, with the Guide's days.
 - Stoneham Nos. 3404 / 3408: Stoneham - Winchester from 1949 Table 67, on from Winchester by the Guide's Table 7 (its Winchester Highlands start dropped: the trace's branch
   joins at Winchester).
+
+## Version 433 (19 December 2026): the Guide's B&M additional trains filled in from the 1949 timetable
+
+- Western Route additional trains to Reading Highlands (Boston 11.45 a.m., 3.55, 5.17, 8.55 p.m. Sundays; 5.05 workingmen's, 5.20 Mon. - Fri.): the 1949 timetable has
+  trains with the same Boston departures (Nos. 1009, 1021, 1025, 1037, 163, 165); their numbers and times between used in place of Claude's estimates.
+- Lowell line additional trains Boston 4.30 and 5.00 p.m. "for Winchester Highlands" are the Stoneham trains (1949 Nos. 3413 / 3417, built in V431): the duplicates
+  taken out of Table 7, the Stoneham trains given the Guide's days.
+- Checked without a match (estimates kept): the Eastern Route additional trains (Boston noon Sat., 8.45 p.m. Sun.; Portsmouth 7.20 a.m., 2.10 p.m., 1.50 p.m. Sun.);
+  Reading Highlands 12.31 p.m. Sun. (1949: 12.33).

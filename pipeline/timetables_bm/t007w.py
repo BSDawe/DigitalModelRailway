@@ -1,4 +1,5 @@
-HEAD = ['# Boston & Maine Table 7, Boston to Concord, N.H., week-day schedules (New Hampshire Division, by Lowell), Official Guide, May 1948, page 101 (April 25, 1948; Brendan\'s',
+HEAD = ['# Version 433: the additional trains Boston 4.30 and 5.00 p.m. "for Winchester Highlands" are the Stoneham trains (1949 Nos. 3413 / 3417, Boston - Winchester - Stoneham): in n067.',
+        '# Boston & Maine Table 7, Boston to Concord, N.H., week-day schedules (New Hampshire Division, by Lowell), Official Guide, May 1948, page 101 (April 25, 1948; Brendan\'s',
         '# image, 18 Dec 2026; private repo scans/og1948_bm/). EASTERN STANDARD TIME. Miles as printed (Winchester Highlands 9.0 is on the main line; Woburn Highlands, Woburn and',
         '# North Woburn on the Woburn loop). Signs: dagger daily except Sunday; d daily except Saturday and Sunday; k Saturday only; f on signal; z stops to leave passengers;',
         '# square: will not run May 31, June 17, July 5, Sept. 6, Oct. 12; moon: will not run May 31, July 5, Sept. 6; diamond: also runs May 31, June 17, July 5, Sept. 6, Oct. 12;',
@@ -56,8 +57,6 @@ T = [
 ('3347', '3347', 'ex Sun', 'p', 'passenger', '', SRC, C(0, '10.50 11.02 11.06 11.08 11.13 11.15 z11.21 - 11.26 - 11.34 11.42')),
 ('A1215', 'Train', 'Sat', 'p', 'passenger', '', SRC + ' Additional train: Boston 12.15 p.m. for Winchester Highlands, Saturday only (arrival estimated). No checked baggage.', C(0, '12.15 - - - - - - 12.30')),
 ('A0405', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 4.05 p.m. for Woburn (arrival estimated).' + NX, C(0, '4.05 - - - - 4.26')),
-('A0430', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 4.30 p.m. for Winchester Highlands (arrival estimated).' + NX, C(0, '4.30 - - - - - - 4.45')),
-('A0500', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 5.00 p.m. for Winchester Highlands, daily except Saturday and Sunday (arrival estimated).' + NX, C(0, '5.00 - - - - - - 5.15')),
 ]
 
 # Winchester Highlands (main line) printed after the Woburn loop rows: moved before them so the miles run in order

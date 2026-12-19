@@ -111,7 +111,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
     Checked 19 Dec 2026 (V432): Lowell line (1949 Table 52 against Guide Table 7): the Guide carries every 1949 train but Nos. 3331, 3316 and 3338 (and Table 67's
     Stoneham trains, now built): not added, as they may be new in 1949 (ask Brendan). Eastern Route (1949 Table 32 against Guide Tables 11 / 12): the Guide's additional
     trains (Boston 12.00 noon Sat., 8.45 p.m. Sun.; Portsmouth 7.20 a.m., 2.10 p.m., 1.50 p.m. Sun.) have no 1949 train with the same end times (e.g. 1949 No. 217 Boston
-    11.30 - Portsmouth 1.17): estimates kept. Not yet compared: Western Route (1949 Table 11 suburban, Reading Highlands extras), Fitchburg (1949 Tables 71 / 72),
+    11.30 - Portsmouth 1.17): estimates kept. V433: Western Route Reading Highlands extras matched (1949 Nos. 1009, 1021, 1025, 1037, 163, 165); Lowell 4.30 / 5.00 extras = Stoneham trains. Not yet compared: Western Route suburban (1949 Table 31) for missing trains, Fitchburg (1949 Tables 71 / 72),
     Gloucester (47), Danvers via Salem (37), Manchester - Lawrence (40).
   - B&M public timetable, April 24, 1949 (from Wikipedia / Wikimedia Commons: credit so; private repo scans/bm_1949_04/, 20-page PDF, no text layer): its own table numbers.
     For the lines the Guide does not print (the Guide's Tables 39 - 51 list): 1949 Tables 14 Amesbury, 15 Portsmouth - York Beach, 33 North Berwick - Sanford, 36 Portsmouth -
