@@ -34,5 +34,5 @@ T = [
 ('2013', '2013', 'Sun', 'p', 'passenger', '', SRC, C(0, '12.45 1.03 1.06 1.13 1.18 1.27 1.35 1.50 2.04 f2.08 2.21')),
 ('2027', '2027', 'Sun', 'p', 'passenger', '', SRC, C(0, '5.45 6.03 6.06 6.13 6.19 f6.26 6.33 6.43 - - 7.10')),
 ('A1200', 'Train', 'Sat', 'p', 'passenger', '', SRC + ' Additional train: Boston 12.00 noon - Portsmouth 1.37 p.m., Saturday only. No checked baggage.', C(0, '12.00 - - - - - - - - - 1.37')),
-('A0845', 'Train', 'Sun', 'p', 'passenger', '', SRC + ' Additional train: Boston 8.45 - Portsmouth 10.19 p.m., Sunday only.', C(0, '8.45 - - - - - - - - - 10.19')),
+('A0845', '2025', 'Sun', 'p', 'passenger', '', SRC + ' Additional train: Boston 8.45 - Portsmouth 10.19 p.m., Sunday only.'+' Times between and the number from the B&M April 1949 timetable (No. 2025, the same end times).', C(0, '8.45 9.03 - 9.13 9.20 9.29 9.36 9.52 10.05 f10.08 10.19')),
 ]

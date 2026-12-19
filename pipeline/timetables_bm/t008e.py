@@ -78,5 +78,5 @@ T = [
 ('1046', '1046', 'Sun', 'p', 'passenger', 'Flying Yankee', SRC, C(0, '7.25 - - - - - 8.14 - - - - - - - - - - - - 9.25')),
 ('1050', '1050', 'Sun,Mon', 'p', 'passenger', '', SRC + ' Sundays June 20 - Sept. 19; also July 5 and Sept. 6.' + NB, PB('8.45', '10.45')),
 ('1048', '1048', 'Sun', 'p', 'passenger', '', SRC, H('9.15 9.29 9.38 - 9.58 10.03 10.12 10.19 10.28')),
-('A1231', 'Train', 'Sun', 'p', 'passenger', '', SRC + ' Additional train: Reading Highlands 12.31 p.m. for Boston, Sunday only (arrival estimated).', RH('12.31 - - - - 1.01')),
+('A1231', '1020', 'Sun', 'p', 'passenger', '', SRC + ' Additional train: Reading Highlands 12.31 p.m. for Boston, Sunday only; number and running times from the B&M April 1949 timetable (No. 1020, Reading Highlands 12.33 - Boston 1.08 p.m.), taken back two minutes.', RH('12.31 12.34 12.38 12.48 12.55 1.06')),
 ]

@@ -50,6 +50,6 @@ t('2567', 'Sun', 'p', '4.45 - 5.06 5.09 5.17 5.22'),
 t('2569', 'Sun', 'p', '7.10 - 7.33 7.35 7.46 7.51'),
 t('2023', 'Sun', 'p', '8.00 - 8.18 8.21 8.28 8.33'),
 ('A1135', 'Train', 'Sat', 'a', 'passenger', '', SRC + ' Additional train: Boston 11.35 a.m. for Swampscott, Saturday only (arrival estimated).' + NB, C(0, '11.35 - - 11.59')),
-('A0845', 'Train', 'Sun', 'a', 'passenger', '', SRC + ' Additional train: Boston 8.45 a.m. for Salem, Sunday only (arrival estimated).', C(0, '8.45 - - - 9.17')),
+('A0845', '2007', 'Sun', 'a', 'passenger', '', SRC + ' Additional train: Boston 8.45 a.m. for Salem, Sunday only.'+' Times and the number from the B&M April 1949 timetable (No. 2007, the same Boston departure).', C(0, '8.45 - 9.05 9.08 9.15')),
 ('A0555', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 5.55 p.m. for Beverly, daily except Saturday and Sunday (arrival estimated).' + NX, C(0, '5.55 - - - - 6.34')),
 ]

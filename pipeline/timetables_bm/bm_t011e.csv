@@ -19,7 +19,7 @@
 #train col=2018 num=2018 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
 #train col=2022 num=2022 dir=down days="Sun,Mon" kind=passenger name="Beach Special" note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Sundays June 20 - Sept. 12; also July 5 and Sept. 6."
 #train col=2024 num=2024 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
-#train col=A0720 num=Train dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Portsmouth 7.20 - Boston 8.57 a.m."
+#train col=A0720 num=224 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Portsmouth 7.20 - Boston 8.57 a.m. Times between and the number from the B&M April 1949 timetable (No. 224, the same end times)."
 #train col=A0210 num=Train dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Portsmouth 2.10 - Boston 3.45 p.m."
 #train col=A0150 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Portsmouth 1.50 - Boston 3.23 p.m., Sunday only."
 mile,station,principal,prov,tz,22,206,208,214,218,226,236,234,246,250,256,2000,2006,2018,2022,2024,A0720,A0210,A0150
@@ -30,13 +30,13 @@ mile,station,principal,prov,tz,22,206,208,214,218,226,236,234,246,250,256,2000,2
 82.0,"Wells Beach, Me.",0,ME,E,,,,,,,,,,f5.26p,,,,,,,,,
 74.2,"North Berwick, Me.",1,ME,E,,,,,,,,,,5.46p,,,,,,,,,
 56.9,"Portsmouth, N.H.",1,NH,E,4.13a,lv 3.40a,lv 4.47a,lv 5.18a,lv 6.28a,lv 9.10a,lv 12.15p,2.05p,lv 4.07p,6.17p,9.02p,lv 7.00a,lv 10.00a,lv 3.50p,7.06p,lv 7.55p,lv 7.20a,lv 2.10p,lv 1.50p
-48.7,"North Hampton, N.H.",0,NH,E,,,,5.30a,6.41a,9.22a,f12.26p,,4.20p,,,f7.12a,,f4.02p,,o8.07p,,,
-46.5,"Hampton, N.H.",0,NH,E,,o3.55a,5.02a,5.36a,6.46a,9.29a,12.32p,,4.26p,6.34p,,7.17a,10.16a,4.11p,7.25p,8.12p,,,
-37.3,"Newburyport, Mass.",1,MA,E,4.46a,4.10a,5.18a,5.57a,7.02a,9.44a,12.50p,2.28p,4.42p,6.53p,,7.30a,10.31a,4.26p,,8.28p,,,
-27.8,"Ipswich, Mass.",0,MA,E,,4.26a,5.34a,6.14a,7.16a,10.00a,1.05p,,4.58p,7.09p,,7.46a,10.46a,4.42p,,8.39p,,,
-22.7,"Hamilton and Wenham, Mass.",0,MA,E,,4.35a,5.43a,6.22a,7.23a,10.08a,1.12p,,5.05p,7.16p,,7.53a,10.54a,4.49p,,8.46p,,,
-18.3,"Beverly, Mass.",1,MA,E,,4.45a,5.56a,6.35a,,10.17a,1.21p,,5.15p,7.25p,,8.02a,11.04a,5.00p,,8.56p,,,
-16.3,"Salem, Mass.",1,MA,E,5.17a,4.51a,6.03a,6.43a,7.35a,10.24a,1.26p,,5.22p,7.32p,,8.07a,11.10a,5.06p,8.06p,9.02p,,,
+48.7,"North Hampton, N.H.",0,NH,E,,,,5.30a,6.41a,9.22a,f12.26p,,4.20p,,,f7.12a,,f4.02p,,o8.07p,7.31a,,
+46.5,"Hampton, N.H.",0,NH,E,,o3.55a,5.02a,5.36a,6.46a,9.29a,12.32p,,4.26p,6.34p,,7.17a,10.16a,4.11p,7.25p,8.12p,7.36a,,
+37.3,"Newburyport, Mass.",1,MA,E,4.46a,4.10a,5.18a,5.57a,7.02a,9.44a,12.50p,2.28p,4.42p,6.53p,,7.30a,10.31a,4.26p,,8.28p,7.55a,,
+27.8,"Ipswich, Mass.",0,MA,E,,4.26a,5.34a,6.14a,7.16a,10.00a,1.05p,,4.58p,7.09p,,7.46a,10.46a,4.42p,,8.39p,8.10a,,
+22.7,"Hamilton and Wenham, Mass.",0,MA,E,,4.35a,5.43a,6.22a,7.23a,10.08a,1.12p,,5.05p,7.16p,,7.53a,10.54a,4.49p,,8.46p,8.18a,,
+18.3,"Beverly, Mass.",1,MA,E,,4.45a,5.56a,6.35a,,10.17a,1.21p,,5.15p,7.25p,,8.02a,11.04a,5.00p,,8.56p,8.26a,,
+16.3,"Salem, Mass.",1,MA,E,5.17a,4.51a,6.03a,6.43a,7.35a,10.24a,1.26p,,5.22p,7.32p,,8.07a,11.10a,5.06p,8.06p,9.02p,8.31a,,
 12.8,"Swampscott, Mass.",1,MA,E,,4.58a,6.10a,,,p10.30a,,,5.28p,,,8.13a,,5.12p,,9.07p,,,
-11.6,"Lynn, Mass.",1,MA,E,5.31a,5.03a,6.15a,6.53a,,10.35a,1.36p,,5.33p,7.44p,,8.17a,11.19a,5.17p,8.17p,9.12p,,,
+11.6,"Lynn, Mass.",1,MA,E,5.31a,5.03a,6.15a,6.53a,,10.35a,1.36p,,5.33p,7.44p,,8.17a,11.19a,5.17p,8.17p,9.12p,8.40a,,
 0,"Boston, Mass.",1,MA,E,ar 5.55a,ar 5.21a,ar 6.41a,ar 7.11a,ar 8.00a,ar 10.52a,ar 1.55p,ar 3.15p,ar 5.52p,ar 8.02p,ar 10.40p,ar 8.34a,ar 11.36a,ar 5.35p,ar 8.35p,ar 9.30p,ar 8.57a,ar 3.45p,ar 3.23p

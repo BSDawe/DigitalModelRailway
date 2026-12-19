@@ -111,8 +111,10 @@ Last updated 17 December 2026 (Version 414; interurban list added).
     Checked 19 Dec 2026 (V432): Lowell line (1949 Table 52 against Guide Table 7): the Guide carries every 1949 train; Nos. 3331, 3316, 3338 are the Guide's Woburn
     additional trains (V434). Eastern Route (1949 Table 32 against Guide Tables 11 / 12): the Guide's additional
     trains (Boston 12.00 noon Sat., 8.45 p.m. Sun.; Portsmouth 7.20 a.m., 2.10 p.m., 1.50 p.m. Sun.) have no 1949 train with the same end times (e.g. 1949 No. 217 Boston
-    11.30 - Portsmouth 1.17): estimates kept. V433: Western Route Reading Highlands extras matched (1949 Nos. 1009, 1021, 1025, 1037, 163, 165); Lowell 4.30 / 5.00 extras = Stoneham trains. Not yet compared: Western Route suburban (1949 Table 31) for missing trains, Fitchburg (1949 Tables 71 / 72),
-    Gloucester (47), Danvers via Salem (37), Manchester - Lawrence (40).
+    11.30 - Portsmouth 1.17): estimates kept. V433: Western Route Reading Highlands extras matched (1949 Nos. 1009, 1021, 1025, 1037, 163, 165); Lowell 4.30 / 5.00 extras = Stoneham trains. V435: comparison finished. Eastern extras after all matched by number on the Sunday / Portsmouth pages
+    (Portsmouth 7.20 = No. 224, Boston 8.45 p.m. Sun. = No. 2025, Boston 8.45 a.m. Sun. to Salem = No. 2007); Reading Highlands 12.31 Sun. = No. 1020.
+    Fitchburg (71), Gloucester (47), Danvers (37), Manchester - Lawrence (40) and Western Route (31): every 1949 train is in the Guide.
+    Left out: 1949 Sunday No. 1011 (Boston 12.15 - Lawrence 12.50 p.m.), no 1948 counterpart (probably new in 1949). Eastern 2.10 / 1.50 Sun. / 12.00 Sat. extras: estimates kept.
   - B&M public timetable, April 24, 1949 (from Wikipedia / Wikimedia Commons: credit so; private repo scans/bm_1949_04/, 20-page PDF, no text layer): its own table numbers.
     For the lines the Guide does not print (the Guide's Tables 39 - 51 list): 1949 Tables 14 Amesbury, 15 Portsmouth - York Beach, 33 North Berwick - Sanford, 36 Portsmouth -
     Dover, 37 Boston - Danvers via Salem, 38 Boston - Danvers - Topsfield via Wakefield Jct., 39 Marblehead, 41 Saugus, 44 Wolfeboro, 46 Portsmouth - Dover - Concord, 47

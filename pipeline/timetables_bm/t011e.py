@@ -31,7 +31,7 @@ T = [
 ('2018', '2018', 'Sun', 'p', 'passenger', '', SRC, P('3.50 f4.02 4.11 4.26 4.42 4.49 5.00 5.06 5.12 5.17 5.35')),
 ('2022', '2022', 'Sun,Mon', 'p', 'passenger', 'Beach Special', SRC + ' Sundays June 20 - Sept. 12; also July 5 and Sept. 6.', C(0, '5.35 5.56 6.05 6.19 - - 7.06 - 7.25 - - - - 8.06 - 8.17 8.35')),
 ('2024', '2024', 'Sun', 'p', 'passenger', '', SRC, P('7.55 o8.07 8.12 8.28 8.39 8.46 8.56 9.02 9.07 9.12 9.30')),
-('A0720', 'Train', 'ex Sun', 'a', 'passenger', '', SRC + ' Additional train: Portsmouth 7.20 - Boston 8.57 a.m.', P('7.20 - - - - - - - - - 8.57')),
+('A0720', '224', 'ex Sun', 'a', 'passenger', '', SRC + ' Additional train: Portsmouth 7.20 - Boston 8.57 a.m.'+' Times between and the number from the B&M April 1949 timetable (No. 224, the same end times).', P('7.20 7.31 7.36 7.55 8.10 8.18 8.26 8.31 - 8.40 8.57')),
 ('A0210', 'Train', 'ex Sun', 'p', 'passenger', '', SRC + ' Additional train: Portsmouth 2.10 - Boston 3.45 p.m.', P('2.10 - - - - - - - - - 3.45')),
 ('A0150', 'Train', 'Sun', 'p', 'passenger', '', SRC + ' Additional train: Portsmouth 1.50 - Boston 3.23 p.m., Sunday only.', P('1.50 - - - - - - - - - 3.23')),
 ]

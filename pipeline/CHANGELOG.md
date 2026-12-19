@@ -4767,3 +4767,7 @@ SP system fixes from Brendan's review:
   works them out (the table's ends, a list of towns, and stations the Guide's own bold type marks in Tables 6 - 17); the rest are minor stations.
 - The 1949 Lowell-line trains Nos. 3331, 3316 and 3338 are the Guide's Woburn-loop additional trains (Boston 4.05 p.m. to Woburn; Woburn 7.53 a.m. and 5.00 p.m. to Boston):
   not extra service. They now carry those numbers and the 1949 times between (Winchester, Wedgemere, West Medford, Woburn Highlands) in place of Claude's estimates.
+
+## Version 435
+
+- 1949 numbers and running times for four more Guide 'additional trains': Sunday Reading Highlands–Boston (1020), weekday Portsmouth–Boston 7.20 a.m. (224), Sunday Boston–Portsmouth 8.45 p.m. (2025) and Sunday Boston–Salem 8.45 a.m. (2007). The 1949 suburban comparison is finished: Fitchburg, Danvers, Gloucester, Manchester–Lawrence, Lowell and the Eastern and Western Routes now hold every 1949 train that the May 1948 Guide implies; only Sunday No. 1011 (Boston 12.15 – Lawrence 12.50) has no 1948 counterpart and is left out as probably new in 1949.

@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 434 is published (https://bsdawe.github.io/DigitalModelRailway/): 1371 lines, 13397 trips, 15332 stops.
+- Version 435 is published (https://bsdawe.github.io/DigitalModelRailway/): 1949 numbers and running times for four more Guide 'additional trains': Sunday Reading Highlands–Boston (1020), weekday Portsmouth–Boston 7.20 a.m. (224), Sunday Boston–Portsmouth 8.45 p.m. (2025) and Sunday Boston–Salem 8.45 a.m. (2007). The 1949 suburban comparison is finished: Fitchburg, Danvers, Gloucester, Manchester–Lawrence, Lowell and the Eastern and Western Routes now hold every 1949 train that the May 1948 Guide implies; only Sunday No. 1011 (Boston 12.15 – Lawrence 12.50) has no 1948 counterpart and is left out as probably new in 1949.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 
