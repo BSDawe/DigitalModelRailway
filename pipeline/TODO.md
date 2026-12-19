@@ -89,6 +89,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   the Mackinaw City trains reach it?
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] East St. Louis Relay Depot (Brendan, 18 Dec 2026): about 38 37 40.64 N, 90 09 50.88 W (38.627956, -90.164133), from the map in
+  https://towns-and-nature.blogspot.com/2021/03/east-st-louis-il-railroad-terminal.html (the post does not place or describe it further). Now one station
+  (IC_EAST_ST_LOUIS_RELAY_DEPOT_IL) drawn in two places: Table 18 (Chicago - St. Louis by the Eads Bridge) at -90.16504, 38.62888 (snapped to the NYC route, about 110 m off
+  Brendan's point; ic_build RELAY = -90.1644, 38.6276 is about 40 m off), and Tables 4 / 10 (St. Louis - Carbondale, "East St. Louis (R.D.)") placed by mileage on the MacArthur
+  Bridge - Valley Junction route at -90.16524, 38.60961, about 2 km south, under the Relay Depot's name. Fix: the Relay Depot at Brendan's point for Table 18 (and any other
+  railway's trains there); Tables 4 / 10: settle what R.D. means and where those trains stopped (a separate station on the MacArthur route, or no stop), not the Relay Depot.
 - [ ] Chicago fixes (Brendan, 18 Dec 2026, queued):
   - NYC trains into and out of Central Station (Big Four, Michigan Central) on the steam / diesel line (the Michigan Central's straight track), not the electric suburban line.
   - South Chicago trains: from / to shown as "South Chicago", not "Chicago" (cityOf strips the bracket: "Chicago (91st Street, South Chicago)" -> "Chicago"; IC suburban ends,
