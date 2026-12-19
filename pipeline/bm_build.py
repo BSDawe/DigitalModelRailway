@@ -83,7 +83,10 @@ LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 't
          ('t011w', 'Boston – Salem – Portsmouth – Portland', 'to Portland'), ('t011e', 'Portland – Portsmouth – Salem – Boston', 'to Boston'),
          ('t012w', 'Boston – Lynn – Salem – Beverly', 'outbound'), ('t012e', 'Beverly – Salem – Lynn – Boston', 'to Boston'),
          ('t014', 'Boston – Salem – Danvers', 'to Danvers'), ('t014e', 'Danvers – Salem – Boston', 'to Boston'),
-         ('t017w', 'Springfield – Northampton – Greenfield', 'to Greenfield'), ('t017e', 'Greenfield – Northampton – Springfield', 'to Springfield')]
+         ('t017w', 'Springfield – Northampton – Greenfield', 'to Greenfield'), ('t017e', 'Greenfield – Northampton – Springfield', 'to Springfield'),
+         ('t036', 'Boston – Beverly – Gloucester – Rockport', 'to Rockport'), ('t036e', 'Rockport – Gloucester – Beverly – Boston', 'to Boston'),
+         ('t037', 'Lawrence – Derry – Manchester', 'to Manchester'), ('t037e', 'Manchester – Derry – Lawrence – Boston', 'to Lawrence'),
+         ('t038', 'Concord – Manchester – Rockingham – Portsmouth', 'to Portsmouth'), ('t038e', 'Portsmouth – Rockingham – Manchester – Concord', 'to Concord')]
 def _cols(stem):
     cols = [l.split()[1][4:] for l in open(os.path.join(HERE, 'timetables_bm', 'bm_' + stem + '.csv')) if l.startswith('#train')]
     return [c for c in cols if not any(c == s for s in SKIP.get(stem, ()))] if stem in SKIP else None

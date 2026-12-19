@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 425). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 426). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -286,7 +286,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
 - **Joint trains** (Brendan, 18 Dec 2026; the general approach): handed off like UP - SP at Ogden: each railway's piece over its own track in its own colour, joined at
   the handoff station so the train shows its whole timetable and route. handoffs.py (assembly) cuts the foreign piece and joins it (HANDOFF table).
-- **Boston & Maine, 1948** (Brendan, 18 Dec 2026): no trains on the Eastern Route north of North Berwick (Eastern Route trains join the Western Route there).
+- **Boston & Maine, 1948** (Brendan, 18 Dec 2026): the B&M's April 1949 public timetable only fills gaps the May 1948 Guide leaves (not imported whole); no trains on the Eastern Route north of North Berwick (Eastern Route trains join the Western Route there).
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
 - **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 426: B&M Guide Tables 36 (Gloucester), 37 (Manchester - Lawrence), 38 (Portsmouth Branch).
 - 425: joint trains handed off (handoffs.py): B&M with the MEC at Portland, with the CV / CP at Concord (Brendan's general approach).
 - 424: North Adams Union Station (B&M, NYC tenant; Brendan).
 - 423: Boston North Station approaches on Brendan's trace for all railways (terminal_track.py at assembly).
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 325: the SP ferry San Francisco - Oakland Pier (31 sailings, the boats printed with the trains).
 - 324: state tags hidden for Mexico and the Soo Line's "S.D.".
 - 323: Waco Union Station (Cotton Belt) at Brendan's point; Table 69 on track.
-- 322: Tables 77 and 93 built (no SP table held now); Dallas wyes; Tucumcari Union Station.
 
 ## After each version
 

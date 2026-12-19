@@ -1,0 +1,14 @@
+# Boston & Maine Table 37, Manchester and Lawrence Branch, Manchester - Boston, Official Guide, May 1948, page 107 (April 25, 1948; Brendan's image).
+# EASTERN STANDARD TIME. Rail trains only; signs as the outbound file. No. 1502 starts at Derry; No. 1500 runs Manchester - Methuen without stops printed.
+# Boston arrivals marked □ (change at Lawrence) are other trains: Nos. 1500 and 1556 entered to Lawrence; No. 1502 (no □) runs through to Boston.
+#train col=1500 num=1500 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 37, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. On to Boston 6.59 a.m., changing at Lawrence."
+#train col=1502 num=1502 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 37, April 25, 1948)."
+#train col=1556 num=1556 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 37, April 25, 1948). On to Boston 8.50 p.m., changing at Lawrence."
+mile,station,principal,prov,tz,1500,1502,1556
+0,"Manchester, N.H.",1,NH,E,lv 5.40a,,lv 6.55p
+11.2,"Derry, N.H.",1,NH,E,,lv 6.10a,7.17p
+18.4,"Canobie Lake, N.H.",1,NH,E,,6.24a,7.32p
+20.2,"Salem, N.H.",1,NH,E,,6.29a,7.37p
+24.7,"Methuen, Mass.",1,MA,E,6.05a,6.37a,7.47p
+27.2,"Lawrence, Mass.",1,MA,E,ar 6.13a,6.45a,ar 7.55p
+53.2,"Boston, Mass.",1,MA,E,,ar 7.40a,

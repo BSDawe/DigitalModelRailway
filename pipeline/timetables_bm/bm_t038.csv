@@ -1,0 +1,15 @@
+# Boston & Maine Table 38, Portsmouth Branch (Concord - Manchester - Portsmouth), Official Guide, May 1948, page 107 (April 25, 1948; Brendan's image).
+# EASTERN STANDARD TIME. Signs: † ex Sun. Miles from Manchester as printed (Concord - Manchester 17.7 from Table 7). No. 3600's Concord time (5.10 a.m., 82 min
+# to Manchester) and No. 3605's (Concord 9.30 p.m., 3 1/2 hours after Manchester) read as connections: those trains are entered from / to Manchester.
+# Both directions: outbound Concord - Portsmouth, inbound (file t038e).
+#train col=3600 num=3600 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 38, April 25, 1948). Connection from Concord 5.10 a.m."
+#train col=3604 num=3604 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 38, April 25, 1948)."
+mile,station,principal,prov,tz,3600,3604
+0,"Concord, N.H.",1,NH,E,,lv 2.55p
+17.7,"Manchester, N.H.",1,NH,E,lv 6.32a,3.28p
+29.0,"Candia, N.H.",1,NH,E,7.00a,3.55p
+35.2,"Raymond, N.H.",1,NH,E,7.14a,4.09p
+40.9,"Epping, N.H.",1,NH,E,7.27a,4.22p
+48.2,"Rockingham, N.H.",1,NH,E,ar 7.42a / lv 8.15a,ar 4.36p / lv 5.02p
+54.2,"Greenland, N.H.",1,NH,E,8.30a,5.17p
+58.1,"Portsmouth, N.H.",1,NH,E,ar 8.43a,ar 5.30p

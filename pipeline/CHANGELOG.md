@@ -4682,3 +4682,12 @@ SP system fixes from Brendan's review:
   721 / 1001, 1 / 101, Sunday 14 / 10, 702 / 1042; CP 211 / 5, 212 / 20, 210 / 302, 209 / 325; the rest by the same number.
 - bm_build: the trains it left out (SKIP) are now built (24 more trips); ab_lines.IGNORE_DRAWN lets it draw its own track where the cut-back lines used to.
 - Not yet: the Mountaineer (mec_mt) still runs over the B&M in MEC colour (to do).
+
+## Version 426 (18 December 2026): B&M Guide Tables 36, 37, 38
+
+- Gloucester Branch (Table 36: Boston - Beverly - Gloucester - Rockport, 50 trains), Manchester and Lawrence Branch (Table 37: rail trains only, the buses left out;
+  trains marked "change at Lawrence" entered Lawrence - Manchester), Portsmouth Branch (Table 38: Concord - Manchester - Rockingham - Portsmouth). All on track.
+  Readings in the files' heads (No. 1500 non-stop Manchester - Methuen; No. 1502 from Derry; Concord times of Nos. 3600 / 3605 read as connections).
+- Brendan (18 Dec 2026): the 1949 public timetable is used only to fill gaps the May 1948 Guide leaves (not imported whole). Table 33 (the Conway branch and the
+  Mountaineer) is left for the Mountaineer to-do.
+- handoffs.py: the partner must run from the far end (No. 211 had matched a Portsmouth Branch train at Concord).

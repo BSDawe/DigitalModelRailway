@@ -50,6 +50,7 @@ def apply(viz, gt=None):
                     if not u.get('stops'): continue
                     e = u['stops'][-1] if want_end else u['stops'][0]
                     if ms[e[0]]['gid'] != hg: continue
+                    if not any(ms[x[0]]['gid'] == fg for x in u['stops']): continue   # the other piece runs from (to) the far end
                     if not (_days(u['svc']) & _days(t['svc'])): continue
                     ut = e[1] if want_end else e[2]
                     gap = (tm - ut) % 86400 if want_end else (ut - tm) % 86400

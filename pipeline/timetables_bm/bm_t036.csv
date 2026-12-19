@@ -1,0 +1,36 @@
+# Boston & Maine Table 36, Gloucester Branch, Official Guide, May 1948, page 107 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/p107_t36_gloucester.png).
+# EASTERN STANDARD TIME. Boston - Beverly via Salem (18.3 mi; the stations between are in Table 12). Signs: † ex Sun; § Sun only; a daily ex Sat and Sun; k Sat only;
+# h will not run May 31, June 17, July 5, Sept. 6, Oct. 12 (names the week's holiday: not Monday); f flag stop. No. 2535 does not call at Beverly.
+#train col=2501 num=2501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2505 num=2505 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2509 num=2509 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2515 num=2515 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2517 num=2517 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2519 num=2519 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2521 num=2521 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2525 num=2525 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2527 num=2527 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2529 num=2529 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2531 num=2531 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2535 num=2535 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2537 num=2537 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2539 num=2539 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2541 num=2541 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2545 num=2545 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2547 num=2547 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2549 num=2549 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2555 num=2555 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2557 num=2557 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2559 num=2559 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2561 num=2561 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2563 num=2563 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2565 num=2565 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2567 num=2567 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2569 num=2569 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+mile,station,principal,prov,tz,2501,2505,2509,2515,2517,2519,2521,2525,2527,2529,2531,2535,2537,2539,2541,2545,2547,2549,2555,2557,2559,2561,2563,2565,2567,2569
+0,"Boston, Mass.",1,MA,E,lv 4.35a,lv 5.55a,lv 7.19a,lv 8.45a,lv 10.45a,lv 11.25a,lv 12.15p,lv 12.45p,lv 1.45p,lv 2.45p,lv 3.30p,lv 3.58p,lv 4.03p,lv 4.33p,lv 5.25p,lv 6.55p,lv 8.45p,lv 10.55p,lv 7.00a,lv 9.25a,lv 11.30a,lv 1.45p,lv 2.45p,lv 3.45p,lv 4.45p,lv 7.10p
+18.3,"Beverly, Mass.",1,MA,E,5.41a,6.49a,8.08a,9.30a,11.28a,11.57a,12.43p,1.31p,2.24p,3.22p,3.59p,,4.43p,5.04p,6.01p,7.34p,9.27p,11.31p,7.49a,10.02a,12.07p,2.18p,3.18p,4.22p,5.22p,7.51p
+22.9,"Beverly Farms, Mass.",1,MA,E,5.52a,7.01a,8.18a,9.39a,11.37a,12.09p,12.51p,1.41p,2.32p,3.30p,4.10p,4.33p,4.54p,5.15p,6.12p,7.44p,9.37p,11.42p,8.00a,10.11a,12.17p,2.26p,3.28p,4.30p,f5.32p,8.01p
+25.3,"Manchester, Mass.",1,MA,E,5.58a,7.09a,8.27a,9.44a,11.44a,12.17p,12.57p,1.47p,2.37p,3.34p,4.15p,4.39p,4.59p,5.21p,6.17p,7.49p,9.43p,11.47p,8.05a,10.15a,12.22p,2.31p,3.32p,4.35p,5.37p,8.06p
+31.6,"Gloucester, Mass.",1,MA,E,6.21a,7.25a,8.40a,9.59a,11.59a,12.31p,1.10p,2.02p,2.50p,3.45p,4.30p,4.51p,5.12p,5.34p,6.29p,7.59p,9.56p,11.59p,8.22a,10.28a,12.35p,2.41p,3.42p,4.47p,5.48p,8.17p
+35.3,"Rockport, Mass.",1,MA,E,ar 6.29a,ar 7.33a,ar 8.48a,ar 10.07a,ar 12.07p,ar 12.39p,ar 1.18p,ar 2.10p,ar 2.58p,ar 3.53p,ar 4.38p,ar 4.59p,ar 5.20p,ar 5.42p,ar 6.37p,ar 8.07p,ar 10.06p,ar 12.07a,ar 8.30a,ar 10.36a,ar 12.43p,ar 2.49p,ar 3.50p,ar 4.55p,ar 5.54p,ar 8.24p

@@ -1,0 +1,34 @@
+# Boston & Maine Table 36, Gloucester Branch, Rockport - Boston, Official Guide, May 1948, page 107 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs as the outbound file; e stops to discharge. No. 2508 does not call at Beverly. No. 2506: h (and read ex Sun, the dagger unclear);
+# No. 2514 Gloucester read 8.11 (blurred). No. 2528 is printed in both the weekday (ex Sun) and Sunday sections: entered once, daily.
+#train col=2500 num=2500 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2504 num=2504 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2506 num=2506 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2508 num=2508 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2510 num=2510 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2514 num=2514 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=2516 num=2516 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2520 num=2520 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2526 num=2526 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2528 num=2528 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2534 num=2534 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2536 num=2536 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2538 num=2538 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2544 num=2544 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2546 num=2546 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2550 num=2550 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2556 num=2556 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2558 num=2558 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2560 num=2560 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2564 num=2564 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2562 num=2562 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2566 num=2566 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2568 num=2568 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+#train col=2570 num=2570 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 36, April 25, 1948)."
+mile,station,principal,prov,tz,2500,2504,2506,2508,2510,2514,2516,2520,2526,2528,2534,2536,2538,2544,2546,2550,2556,2558,2560,2564,2562,2566,2568,2570
+0,"Rockport, Mass.",1,MA,E,lv 4.51a,lv 6.04a,lv 6.31a,lv 6.54a,lv 7.11a,lv 8.03a,lv 9.06a,lv 11.26a,lv 12.13p,lv 1.38p,lv 2.58p,lv 3.53p,lv 5.22p,lv 7.23p,lv 9.18p,lv 5.42a,lv 9.00a,lv 11.05a,lv 11.55a,lv 3.13p,lv 4.20p,lv 5.20p,lv 6.42p,lv 8.50p
+3.7,"Gloucester, Mass.",1,MA,E,4.59a,6.13a,6.39a,7.01a,7.19a,8.11a,9.15a,11.34a,12.24p,1.47p,3.05p,4.06p,5.32p,7.35p,9.26p,5.51a,9.08a,11.13a,12.03p,3.21p,4.28p,5.29p,6.50p,8.58p
+10.0,"Manchester, Mass.",1,MA,E,5.10a,6.25a,6.50a,7.11a,7.30a,8.21a,9.26a,11.46a,12.38p,1.59p,3.13p,4.19p,5.45p,7.47p,9.36p,6.02a,9.19a,11.22a,12.15p,3.31p,4.38p,5.42p,7.01p,9.09p
+12.4,"Beverly Farms, Mass.",1,MA,E,5.15a,6.31a,6.56a,7.17a,7.36a,8.26a,9.31a,11.50a,12.44p,2.04p,3.18p,4.24p,5.51p,7.52p,9.41p,6.07a,9.23a,11.26a,12.20p,3.36p,4.43p,5.48p,7.07p,e9.14p
+17.0,"Beverly, Mass.",1,MA,E,5.27a,6.44a,7.11a,,7.48a,8.35a,9.44a,12.00p,12.54p,2.13p,3.30p,4.40p,6.03p,8.01p,9.51p,6.17a,9.35a,11.36a,12.30p,3.48p,4.52p,6.00p,7.15p,9.26p
+35.3,"Boston, Mass.",1,MA,E,ar 6.09a,ar 7.19a,ar 7.43a,ar 7.56a,ar 8.23a,ar 9.06a,ar 10.18a,ar 12.36p,ar 1.30p,ar 2.50p,ar 4.07p,ar 5.27p,ar 6.40p,ar 8.36p,ar 10.24p,ar 6.55a,ar 10.05a,ar 12.09p,ar 1.05p,ar 4.21p,ar 5.23p,ar 6.36p,ar 7.52p,ar 10.02p
