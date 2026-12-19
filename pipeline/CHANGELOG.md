@@ -4743,3 +4743,11 @@ SP system fixes from Brendan's review:
 - Buses by 1949, not entered: Amesbury (34), Portsmouth - York Beach (35), Portsmouth - Dover (36), North Berwick - Sanford (33), Lakeport / Alton Bay - Laconia (53),
   Ayer - Nashua (65), Nashua - Milford - Peterboro - Keene (55), Hoosac Tunnel - Wilmington (78). The Suncook Valley Railroad (54) is a separate company: not entered.
 - Wakefield Jct.: Claude's 370 m join from the Danvers branch trace to the Western Route. Sources page: the B&M entry.
+
+## Version 432 (19 December 2026): B&M trains drawn twice taken out
+
+- Gloucester trains (Table 36) that are also in Table 12 start / end at Beverly, joined by number to Table 12's Boston - Beverly runs (the Boston - Beverly run was drawn twice).
+- Swampscott Branch (1949 Table 49): the trains the Guide's Table 12 carries to Swampscott (Nos. 2203, 2205, 2217, 2219, 2221, 2223 / 2204, 2206, 2208, 2210, 2214, 2220)
+  entered Swampscott - Marblehead only, joined by number, with the Guide's days.
+- Stoneham Nos. 3404 / 3408: Stoneham - Winchester from 1949 Table 67, on from Winchester by the Guide's Table 7 (its Winchester Highlands start dropped: the trace's branch
+  joins at Winchester).

@@ -56,7 +56,8 @@ HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
 HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
           'North Adams, Mass.': (-73.113728, 42.697061),
           'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785), 'Rochester, N.H.': (-70.9757, 43.3043),
-          'Wakefield Junction, Mass.': (-71.0721225, 42.4981176), 'South Acton, Mass.': (-71.4580, 42.4605)}   # the trace's Wakefield Jct. end; South Acton Claude's   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
+          'Wakefield Junction, Mass.': (-71.0721225, 42.4981176), 'South Acton, Mass.': (-71.4580, 42.4605),
+          'Winchester Highlands, Mass.': (-71.146341, 42.469482)}   # the trace's Wakefield Jct. end; South Acton Claude's   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)

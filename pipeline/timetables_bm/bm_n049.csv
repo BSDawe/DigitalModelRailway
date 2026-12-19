@@ -1,22 +1,23 @@
+# Nos. 2203, 2205, 2217, 2219, 2221, 2223 are in the May 1948 Guide's Table 12 to Swampscott: entered here from Swampscott only (joined by number) (Version 432).
 # Boston & Maine public timetable, April 24, 1949, Table 49, Swampscott Branch (weekdays; no Sunday service) (Wikimedia Commons; private repo scans/bm_1949_04/).
 # The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
 # Signs: ‡ except Saturdays (Mon - Fri); k Saturdays only; x change trains at Lynn (those trains entered from / to Lynn).
 #train col=2201 num=2201 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). From Boston 4.35 a.m., changing at Lynn."
-#train col=2203 num=2203 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2203 num=2203 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
 #train col=2205 num=2205 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
 #train col=2207 num=2207 dir=down days="Sat" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
 #train col=2217 num=2217 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
-#train col=2219 num=2219 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2219 num=2219 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
 #train col=2221 num=2221 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
-#train col=2223 num=2223 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2223 num=2223 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
 #train col=2225 num=2225 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). From Boston 6.55 p.m., changing at Lynn."
 #train col=2227 num=2227 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). From Boston 8.45 p.m., changing at Lynn."
 #train col=2229 num=2229 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). From Boston 10.55 p.m., changing at Lynn."
 mile,station,principal,prov,tz,2201,2203,2205,2207,2217,2219,2221,2223,2225,2227,2229
-0,"Boston, Mass.",1,MA,E,,lv 8.15a,lv 10.20a,lv 11.35a,lv 2.55p,lv 4.00p,lv 4.22p,lv 4.54p,,,
-11.6,"Lynn, Mass.",1,MA,E,lv 5.09a,8.35a,10.40a,11.55a,3.15p,4.20p,4.42p,5.12p,lv 7.18p,lv 9.11p,lv 11.17p
-12.3,"East Lynn, Mass.",1,MA,E,,,,,,,,5.14p,,,
-12.8,"Swampscott, Mass.",1,MA,E,5.12a,8.38a,10.44a,11.59a,3.20p,4.24p,4.46p,5.17p,7.21p,9.15p,11.21p
+0,"Boston, Mass.",1,MA,E,,,,lv 11.35a,,,,,,,
+11.6,"Lynn, Mass.",1,MA,E,lv 5.09a,,,11.55a,,,,,lv 7.18p,lv 9.11p,lv 11.17p
+12.3,"East Lynn, Mass.",1,MA,E,,,,,,,,,,,
+12.8,"Swampscott, Mass.",1,MA,E,5.12a,lv 8.38a,lv 10.44a,11.59a,lv 3.20p,lv 4.24p,lv 4.46p,lv 5.17p,7.21p,9.15p,11.21p
 14.3,"Phillips Beach, Mass.",1,MA,E,5.16a,8.42a,10.48a,12.03p,3.24p,4.28p,4.51p,5.21p,7.25p,9.19p,11.25p
 14.8,"Beach Bluff, Mass.",1,MA,E,5.18a,8.44a,10.50a,12.05p,3.26p,4.31p,4.54p,5.24p,7.27p,9.21p,11.27p
 15.3,"Clifton, Mass.",1,MA,E,5.20a,8.46a,10.52a,12.07p,3.28p,4.34p,4.56p,5.26p,7.29p,9.23p,11.29p
