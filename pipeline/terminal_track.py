@@ -1,0 +1,98 @@
+"""Terminal approaches drawn on one hand-traced track (applied at assembly, after track_fixes; 18 December 2026).
+
+Every line that starts or ends at one of these terminals has its route between the terminal and the point where it passes the end of one of the
+trace's approach tracks replaced by the path over the trace, so all railways share one drawing of the approach. Chains along the rest of the route
+are shifted (stations and owner segments with them); stations inside the replaced stretch are mapped along it in proportion. The GTFS shapes keep
+the steps' own geometry.
+
+Boston North Station: Brendan's trace (traces/bm/boston_north_brendan.geojson, 18 Dec 2026).
+"""
+import json, math, os
+import networkx as nx
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TERMINALS = {'CP_BOSTON_NORTH': os.path.join(HERE, 'traces', 'bm', 'boston_north_brendan.geojson')}
+TERM = {'CP_BOSTON_NORTH': (-71.0623418, 42.3658329)}   # North Station: the station end of Brendan's trace
+REACH = 6000.0      # metres of route from the terminal searched for the approach end
+NEAR = 80.0         # the route passes an approach end within this distance
+
+def _m(a, b):
+    k = math.cos(math.radians((a[1] + b[1]) / 2))
+    return math.hypot((a[0] - b[0]) * 111320 * k, (a[1] - b[1]) * 110540)
+
+def _net(path):
+    lines = [[tuple(p) for p in f['geometry']['coordinates']] for f in json.load(open(path))['features']]
+    # T-junctions: a line end that falls on another line's interior becomes a vertex there
+    for i, L in enumerate(lines):
+        for e in (L[0], L[-1]):
+            for j, M in enumerate(lines):
+                if i == j or min(_m(e, M[0]), _m(e, M[-1])) < 15: continue
+                best = None
+                for k in range(len(M) - 1):
+                    a, b = M[k], M[k + 1]; dx, dy = b[0] - a[0], b[1] - a[1]
+                    t = max(0, min(1, ((e[0] - a[0]) * dx + (e[1] - a[1]) * dy) / ((dx * dx + dy * dy) or 1)))
+                    q = (a[0] + t * dx, a[1] + t * dy); d = _m(e, q)
+                    if best is None or d < best[0]: best = (d, k, q)
+                if best and best[0] < 25:
+                    M.insert(best[1] + 1, e)
+    G = nx.Graph()
+    for L in lines:
+        for a, b in zip(L, L[1:]): G.add_edge(a, b, w=_m(a, b))
+    nodes = list(G.nodes)
+    for a in nodes:                                  # ends that meet within a few metres
+        for b in nodes:
+            if a < b and _m(a, b) < 15 and not G.has_edge(a, b): G.add_edge(a, b, w=_m(a, b))
+    ends = [n for n in G.nodes if G.degree(n) == 1]
+    return G, ends
+
+def apply(viz):
+    done = []
+    for gid, path in TERMINALS.items():
+        G, ends = _net(path)
+        for L in viz.get('lines', []):
+            st = L.get('stations') or []; r = L.get('route') or []
+            hits = [s for s in st if s.get('gid') == gid]
+            if len(r) < 3: continue
+            term = TERM[gid]                         # the station at the trace's terminal end, for every line (a route may reach it without the station: through track)
+            for at_start in (True, False):
+                if at_start and _m(r[0], term) > 300: continue
+                if not at_start and _m(r[-1], term) > 300: continue
+                R = r if at_start else [[p[0], p[1], r[-1][2] - p[2]] for p in reversed(r)]
+                # the approach end the route passes farthest out (within REACH of the terminal)
+                pick = None
+                for i in range(len(R) - 1):
+                    if R[i][2] - R[0][2] > REACH: break
+                    a, b = R[i], R[i + 1]
+                    for e in ends:
+                        if _m(e, term) < 300: continue
+                        k = math.cos(math.radians(e[1])); dx, dy = (b[0] - a[0]) * k, b[1] - a[1]
+                        t = max(0.0, min(1.0, (((e[0] - a[0]) * k) * dx + (e[1] - a[1]) * dy) / ((dx * dx + dy * dy) or 1)))
+                        q = (a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]))
+                        if _m(q, e) < NEAR: pick = (i, e, q, a[2] + t * (b[2] - a[2]))
+                if not pick: continue
+                i, e, q, cq = pick
+                R = R[:i + 1] + [[q[0], q[1], cq]] + R[i + 1:]; i += 1
+                t0 = term
+                way = nx.shortest_path(G, t0, e, weight='w')
+                new = list(way) + [tuple(R[i][:2])]
+                ch = [R[0][2]]
+                for a, b in zip(new, new[1:]): ch.append(ch[-1] + _m(a, b))
+                c0, c1, n1 = R[0][2], R[i][2], ch[-1]
+                newR = [[p[0], p[1], round(c, 1)] for p, c in zip(new[:-1], ch[:-1])] + [[p[0], p[1], round(p[2] - c1 + n1, 1)] for p in R[i:]]
+                def mp(c):                          # old chain (in R's direction) -> new
+                    if c <= c0: return c
+                    if c <= c1: return c0 + (c - c0) * (n1 - c0) / ((c1 - c0) or 1)
+                    return c - c1 + n1
+                if at_start:
+                    f = mp; L['route'] = newR
+                else:
+                    tot, ntot = r[-1][2], newR[-1][2]
+                    f = lambda c, tot=tot, ntot=ntot: ntot - mp(tot - c)
+                    L['route'] = [[p[0], p[1], round(ntot - p[2], 1)] for p in reversed(newR)]
+                for s in st:
+                    if 'chain' in s: s['chain'] = round(f(s['chain']), 1)
+                for sg in L.get('segments', []):
+                    a, b = f(sg['a']), f(sg['b']); sg['a'], sg['b'] = round(min(a, b), 1), round(max(a, b), 1)
+                for s in hits: s['lon'], s['lat'] = term
+                done.append(L['key'])
+    return done

@@ -4657,3 +4657,10 @@ SP system fixes from Brendan's review:
 - Brendan: no trains used the Eastern Route north of North Berwick in 1948. That stretch of the trace (Mississippi Rails "Portland, ME to ME/NH State Line") is left out
   of bm_build's track, so the Table 11 trains join the Western Route at North Berwick for Portland (Table 8 now traces 114.7 mi, as printed; Table 11 114.9 against 111.8).
   No other railway's line used it.
+
+## Version 423 (18 December 2026): Boston North Station on Brendan's track
+
+- Brendan's trace of the North Station approaches (boston_north.gpkg: the station throat, the Western / Eastern Route line north, the Fitchburg line west, the Lowell line
+  north-west and the Eastern Route branch north-east; traces/bm/boston_north_brendan.geojson). New assembly pass terminal_track.py (after track_fixes): every line that starts or
+  ends at North Station (B&M, Maine Central, CP, Central Vermont: 23 lines) has its route from the station out to the end of the approach it uses replaced by the path over the
+  trace, the rest of its chains shifted. North Station's point is the station end of the trace. The GTFS shapes keep the steps' own geometry.
