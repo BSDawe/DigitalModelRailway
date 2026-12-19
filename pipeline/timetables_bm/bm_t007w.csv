@@ -1,0 +1,64 @@
+# Boston & Maine Table 7, Boston to Concord, N.H., week-day schedules (New Hampshire Division, by Lowell), Official Guide, May 1948, page 101 (April 25, 1948; Brendan's
+# image, 18 Dec 2026; private repo scans/og1948_bm/). EASTERN STANDARD TIME. Miles as printed (Winchester Highlands 9.0 is on the main line; Woburn Highlands, Woburn and
+# North Woburn on the Woburn loop). Signs: dagger daily except Sunday; d daily except Saturday and Sunday; k Saturday only; f on signal; z stops to leave passengers;
+# square: will not run May 31, June 17, July 5, Sept. 6, Oct. 12; moon: will not run May 31, July 5, Sept. 6; diamond: also runs May 31, June 17, July 5, Sept. 6, Oct. 12;
+# triangle: no checked baggage (not a day sign in this table); g stops on those holidays only: left out (No. 303 at Woburn); a: by connecting motor coach (No. 315 Nashua -
+# Manchester - Concord: not entered, a bus). No. 3 "Winnipesaukee" runs July 5 and Sept. 6 only: entered for Monday 5 July. Additional trains printed with the Boston time
+# only (Winchester Highlands k12.15, 4.30, d5.00 p.m.; Woburn 4.05 p.m.): arrivals estimated from the table's other trains (Claude).
+#train col=1 num=1 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=303 num=303 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3303 num=3303 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=305 num=305 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3307 num=3307 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=3 num=3 dir=down days="Mon" kind=passenger name="Winnipesaukee" note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Runs July 5 and Sept. 6 only."
+#train col=5 num=5 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3309 num=3309 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3311 num=3311 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=311 num=311 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=307 num=307 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3315 num=3315 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=3317 num=3317 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). No checked baggage."
+#train col=3319 num=3319 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=309 num=309 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3321 num=3321 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=3323 num=3323 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3325 num=3325 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=3327 num=3327 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=313 num=313 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3329 num=3329 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, July 5, Sept. 6."
+#train col=315 num=315 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage. Manchester and Concord by connecting motor coach (not drawn)."
+#train col=3333 num=3333 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, July 5, Sept. 6. No checked baggage."
+#train col=319 num=319 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=321 num=321 dir=down days="Mon,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Saturday only, also May 31, June 17, July 5, Sept. 6, Oct. 12. No checked baggage."
+#train col=3335 num=3335 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). No checked baggage."
+#train col=3337 num=3337 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=323 num=323 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3339 num=3339 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3341 num=3341 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=325 num=325 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3351 num=3351 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3343 num=3343 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). No checked baggage."
+#train col=3345 num=3345 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=329 num=329 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3347 num=3347 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=A1215 num=Train dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Additional train: Boston 12.15 p.m. for Winchester Highlands, Saturday only (arrival estimated). No checked baggage."
+#train col=A0405 num=Train dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Additional train: Boston 4.05 p.m. for Woburn (arrival estimated). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=A0430 num=Train dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Additional train: Boston 4.30 p.m. for Winchester Highlands (arrival estimated). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+#train col=A0500 num=Train dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Additional train: Boston 5.00 p.m. for Winchester Highlands, daily except Saturday and Sunday (arrival estimated). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
+mile,station,principal,prov,tz,1,303,3303,305,3307,3,5,3309,3311,311,307,3315,3317,3319,309,3321,3323,3325,3327,313,3329,315,3333,319,321,3335,3337,323,3339,3341,325,3351,3343,3345,329,3347,A1215,A0405,A0430,A0500
+0,"Boston, Mass.",1,MA,E,lv 1.50a,lv 5.00a,lv 5.40a,lv 6.33a,lv 7.11a,lv 7.50a,lv 8.00a,lv 9.00a,lv 10.00a,lv 11.25a,lv 11.30a,lv 11.40a,lv 12.05p,lv 12.40p,lv 1.00p,lv 1.31p,lv 2.05p,lv 2.50p,lv 3.18p,lv 3.30p,lv 3.45p,lv 4.14p,lv 4.17p,lv 4.40p,lv 4.40p,lv 4.50p,lv 5.15p,lv 5.35p,lv 6.00p,lv 6.50p,lv 7.45p,lv 7.50p,lv 8.50p,lv 9.50p,lv 10.30p,lv 10.50p,lv 12.15p,lv 4.05p,lv 4.30p,lv 5.00p
+5.5,"West Medford, Mass.",0,MA,E,,5.13a,5.54a,6.45a,7.23a,,,9.11a,10.11a,,,11.52a,,12.51p,,1.42p,2.17p,3.03p,3.29p,,3.57p,,4.31p,,,5.01p,5.26p,,6.14p,7.01p,,8.01p,9.01p,10.02p,,11.02p,,,,
+7.3,"Wedgemere, Mass.",0,MA,E,,,,,,,,9.15a,,,,11.56a,,12.55p,,1.47p,,3.06p,3.33p,,4.01p,,4.36p,,,5.05p,5.30p,,6.18p,,,8.05p,9.05p,10.06p,,11.06p,,,,
+7.8,"Winchester, Mass.",1,MA,E,,5.21a,5.59a,6.52a,7.29a,,,9.17a,10.16a,,,11.58a,12.19p,12.57p,1.13p,1.49p,2.22p,3.09p,3.36p,,4.04p,,4.39p,4.57p,4.56p,5.07p,5.32p,5.48p,6.20p,7.06p,,8.08p,9.08p,10.08p,,11.08p,,,,
+9.5,"Woburn Highlands, Mass.",0,MA,E,,,6.04a,,7.33a,,,,,,,12.03p,12.24p,1.02p,,1.54p,,3.14p,3.41p,,4.10p,,4.46p,,,5.13p,5.38p,,6.26p,,,8.13p,9.13p,10.13p,,11.13p,,,,
+10.0,"Woburn, Mass.",1,MA,E,,,6.08a,7.01a,ar 7.35a,,,9.22a,10.22a,,,12.06p,12.26p,1.04p,,1.57p,2.29p,3.17p,3.44p,,4.13p,,4.50p,,,5.17p,5.41p,,6.29p,7.11p,,8.16p,9.16p,10.15p,,11.15p,,ar 4.26p,,
+12.2,"North Woburn, Mass.",0,MA,E,,,6.12a,,,,,,10.27a,,,12.11p,,1.10p,,2.02p,,3.24p,3.50p,,4.19p,,4.57p,,,5.24p,5.48p,,6.35p,,,8.22p,9.22p,10.21p,,z11.21p,,,,
+9.0,"Winchester Highlands, Mass.",0,MA,E,,,,,,,,,,,,,,,z1.15p,,,,,,,,,,,,,5.51p,,,,,,,,,ar 12.30p,,ar 4.45p,ar 5.15p
+15.2,"Wilmington, Mass.",1,MA,E,,5.35a,ar 6.18a,7.14a,,,,9.31a,10.33a,,,ar 12.17p,12.37p,ar 1.16p,1.27p,ar 2.09p,2.39p,ar 3.30p,3.57p,,ar 4.25p,,ar 5.04p,5.11p,5.07p,ar 5.30p,ar 5.54p,6.02p,ar 6.42p,7.22p,,ar 8.28p,9.28p,10.26p,,11.26p,,,,
+16.6,"Silver Lake, Mass.",0,MA,E,,,,,,,,,,,,,f12.41p,,1.30p,,,,4.01p,,,,,5.15p,5.11p,,,6.06p,,,,,z9.31p,,,,,,,
+21.8,"North Billerica, Mass.",0,MA,E,,5.49a,,7.26a,,,,,10.43a,,,,12.50p,,1.40p,,,,4.10p,,,,,5.23p,5.19p,,,6.14p,,7.32p,,,9.39p,,,11.34p,,,,
+25.6,"Lowell, Mass.",1,MA,E,2.45a,6.07a,,7.38a,,8.23a,8.33a,ar 9.45a,ar 10.50a,ar 11.57a,12.04p,,ar 12.57p,,ar 1.47p,,ar 2.55p,,ar 4.20p,4.03p,,4.47p,,ar 5.32p,5.27p,,,ar 6.22p,,ar 7.39p,8.20p,,ar 9.46p,ar 10.41p,11.03p,ar 11.42p,,,,
+32.1,"Tyngsboro, Mass.",0,MA,E,,6.21a,,,,,,,,,,,,,,,,,,,,4.58p,,,,,,,,,,,,,,,,,,
+39.0,"Nashua (Union Station), N.H.",1,NH,E,3.15a,6.44a,,8.02a,,8.42a,8.52a,,,,12.24p,,,,,,,,,4.23p,,ar 5.07p,,,ar 5.45p,,,,,,8.40p,,,,11.22p,,,,,
+55.7,"Manchester, N.H.",1,NH,E,3.45a,7.14a,,8.30a,,9.05a,9.15a,,,,12.47p,,,,,,,,,4.45p,,,,,,,,,,,9.05p,,,,11.45p,,,,,
+73.3,"Concord, N.H.",1,NH,E,ar 4.10a,ar 7.40a,,ar 8.55a,,ar 9.30a,ar 9.40a,,,,ar 1.10p,,,,,,,,,ar 5.10p,,,,,,,,,,,ar 9.30p,,,,ar 12.10a,,,,,

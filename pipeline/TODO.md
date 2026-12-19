@@ -95,6 +95,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far. (8) Macon - Atlanta trains (separate since V419) unnumbered: their C. of Ga. numbers wanted.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):
+  39 Boston - Medford (5.1 mi); 40 Boston - Maynard (27.3); 41 Boston - Bedford (14.8); 42 Nashua - Milford (11.8), Peterboro (39.5) and Keene (56.8); 43 Boston - Gleasondale
+  (25.4), Hudson (27.7), (Marlboro 31.1, freight only) to Lancaster (39.4); 44 Boston - Stoneham (12.1); 45 Boston - Danvers (18.5) and Topsfield (24.1); 46 Boston - Salem (16.3)
+  and Marblehead (19.8); 47 Boston - Saugus (9.6) and Lynn (13.5); 48 Portsmouth - Dover (11.0); 49 Newburyport - Amesbury (5.9); 50 Portsmouth - York Harbor and York Beach
+  (11.0); 51 Rochester - Laconia (37.7). Wanted: their timetables (private repo scans/og1948_bm/p107_t39_51_index.png).
 - [ ] East St. Louis Relay Depot (Brendan, 18 Dec 2026): about 38 37 40.64 N, 90 09 50.88 W (38.627956, -90.164133), from the map in
   https://towns-and-nature.blogspot.com/2021/03/east-st-louis-il-railroad-terminal.html (the post does not place or describe it further). Now one station
   (IC_EAST_ST_LOUIS_RELAY_DEPOT_IL) drawn in two places: Table 18 (Chicago - St. Louis by the Eads Bridge) at -90.16504, 38.62888 (snapped to the NYC route, about 110 m off

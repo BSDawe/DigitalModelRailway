@@ -1,0 +1,36 @@
+# Boston & Maine Table 7, Concord, N.H., to Boston, SUNDAY schedules, Official Guide, May 1948, page 101 (April 25, 1948; Brendan's image, 18 Dec 2026; private repo
+# scans/og1948_bm/). EASTERN STANDARD TIME. Signs as the southbound table; c on signal Monday only, x stops to receive passengers Friday only, y Saturday and holidays
+# only: entered as stops. g (holidays only): left out (No. 326 at Woburn). 34xx trains start at Winchester Highlands. No. 4 "Winnipesaukee" runs July 5 and Sept. 6 only:
+# entered for Monday 5 July. Additional trains printed with the Woburn time only (d7.53 a.m., 5.00 p.m.): Boston arrivals estimated (Claude).
+#train col=302 num=302 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3358 num=3358 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3360 num=3360 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). No checked baggage."
+#train col=3006 num=3006 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3322 num=3322 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3364 num=3364 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3366 num=3366 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3368 num=3368 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3372 num=3372 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=332 num=332 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3374 num=3374 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). No checked baggage."
+#train col=20 num=20 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=3376 num=3376 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948)."
+#train col=4 num=4 dir=down days="Sun" kind=passenger name="Winnipesaukee" note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Sundays June 20 - Sept. 5."
+#train col=26 num=26 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 7, April 25, 1948). Woburn 9.12 printed between the Woburn and Woburn Highlands rows: read as Woburn."
+mile,station,principal,prov,tz,302,3358,3360,3006,3322,3364,3366,3368,3372,332,3374,20,3376,4,26
+73.3,"Concord, N.H.",1,NH,E,lv 5.10a,,,lv 8.45a,,,lv 12.40p,,,lv 4.00p,,lv 4.50p,,lv 7.00p,lv 7.35p
+55.7,"Manchester, N.H.",1,NH,E,5.41a,,,9.08a,,,1.03p,,,4.27p,,5.16p,,7.24p,8.01p
+39.0,"Nashua (Union Station), N.H.",1,NH,E,6.05a,,lv 7.55a,9.29a,,,1.25p,,,4.53p,,5.38p,,7.45p,8.25p
+32.1,"Tyngsboro, Mass.",0,MA,E,,,,,,,b1.33p,,,,,,,,
+25.6,"Lowell, Mass.",1,MA,E,6.28a,lv 7.00a,8.15a,9.49a,lv 10.30a,lv 11.55a,1.44p,lv 3.47p,,5.15p,lv 5.45p,6.00p,lv 7.35p,8.05p,8.47p
+21.8,"North Billerica, Mass.",0,MA,E,,,8.21a,,10.37a,,1.51p,,,,,,7.41p,,
+16.6,"Silver Lake, Mass.",0,MA,E,,,f8.27a,,,,,,,,,,7.48p,,
+15.2,"Wilmington, Mass.",1,MA,E,,7.14a,8.30a,,10.46a,12.09p,2.00p,4.01p,lv 5.03p,,5.59p,,7.51p,,
+9.0,"Winchester Highlands, Mass.",0,MA,E,,,,,,,,,,,,,,,
+12.2,"North Woburn, Mass.",0,MA,E,,7.19a,8.35a,,10.51a,12.14p,,4.06p,5.09p,,6.04p,,7.56p,,
+10.0,"Woburn, Mass.",1,MA,E,,7.25a,8.41a,,10.56a,12.20p,2.10p,4.12p,5.13p,,6.08p,,8.02p,,9.12p
+9.5,"Woburn Highlands, Mass.",0,MA,E,,,,,,12.22p,,,5.15p,,,,,,
+7.8,"Winchester, Mass.",1,MA,E,,7.31a,8.46a,10.10a,11.01a,12.27p,2.16p,4.19p,5.20p,,6.14p,,8.09p,,9.20p
+7.3,"Wedgemere, Mass.",0,MA,E,,7.33a,,,,12.29p,,4.21p,,,,,8.11p,,
+5.5,"West Medford, Mass.",0,MA,E,,7.37a,8.51a,,11.06a,12.33p,,4.25p,5.26p,,6.19p,,8.15p,,
+0,"Boston, Mass.",1,MA,E,ar 7.05a,ar 7.47a,ar 9.02a,ar 10.25a,ar 11.17a,ar 12.44p,ar 2.30p,ar 4.36p,ar 5.38p,ar 5.50p,ar 6.30p,ar 6.35p,ar 8.26p,ar 8.40p,ar 9.35p
