@@ -1,0 +1,17 @@
+# Boston & Maine Table 23, Claremont Branch, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Concord - Claremont Junction (the Boston legs are Table 7 trains: Boston times noted). Bus columns left out. Signs: † ex Sun; § Sun only; f flag; e stops
+# to take passengers; z daily until June 20, then ex Sun (No. 3808). Newbury is printed Newbury (Lake Sunapee). No. 3858: first trip June 27.
+#train col=3802 num=3802 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 23, April 25, 1948). On to Boston, 10.15 a.m."
+#train col=3808 num=3808 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 23, April 25, 1948). On to Boston, 6.35 p.m."
+#train col=3858 num=3858 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 23, April 25, 1948). On to Boston, 6.35 p.m. First trip June 27."
+mile,station,principal,prov,tz,3802,3808,3858
+0.0,"Claremont Junction, N.H.",1,NH,E,lv 6.00a,lv 2.20p,lv 2.33p
+1.9,"Claremont, N.H.",1,NH,E,6.06a,2.26p,2.39p
+13.6,"Newport, N.H.",1,NH,E,6.33a,2.53p,3.06p
+16.6,"Sunapee, N.H.",1,NH,E,6.43a,3.03p,3.16p
+20.3,"Edgemont, N.H.",1,NH,E,f6.51a,f3.10p,f3.23p
+22.9,"Newbury, N.H.",1,NH,E,6.57a,3.17p,3.31p
+29.3,"Bradford, N.H.",1,NH,E,7.10a,3.30p,3.44p
+37.9,"Warner, N.H.",1,NH,E,7.28a,3.48p,4.02p
+44.7,"Contoocook, N.H.",1,NH,E,7.42a,4.02p,4.17p
+56.7,"Concord, N.H.",1,NH,E,ar 8.05a,ar 4.25p,ar 4.40p

@@ -1,0 +1,12 @@
+# Boston & Maine Table 26, Bennington Branch, Official Guide, May 1948, page 106 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. The Rutland's New York - Montreal trains over the B&M, Troy - North Bennington (the New York Central to Troy, the Rutland beyond: handed off).
+# Signs: * daily; f flag; ♆ flag (Eagle Bridge, No. 5600). Table 6 prints No. 5606 on Sundays at Eagle Bridge 11.43 (Table 26: 11.52 daily): Table 26 used.
+#train col=5606 num=5606 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 26, April 25, 1948). From New York 7.10 a.m. (NYC to Troy); on to Rutland and Montreal by the Rutland."
+#train col=5600 num=5600 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 26, April 25, 1948). From New York 9.45 p.m. (NYC to Troy); on to Rutland and Montreal by the Rutland."
+mile,station,principal,prov,tz,5606,5600
+148.4,"Troy, N.Y.",1,NY,E,lv 11.10a,lv 1.05a
+171.2,"Eagle Bridge, N.Y.",1,NY,E,11.52a,f1.38a
+173.8,"Hoosick Junction, N.Y.",1,NY,E,,
+174.7,"North Hoosick, N.Y.",1,NY,E,f11.59a,
+178.8,"White Creek, N.Y.",1,NY,E,,
+180.7,"North Bennington, Vt.",1,VT,E,ar 12.11p,ar 1.58a

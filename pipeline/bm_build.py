@@ -23,11 +23,12 @@ def _slice(key, a, b):
     i, j = (min(range(len(r)), key=lambda k: (r[k][0] - q[0]) ** 2 + (r[k][1] - q[1]) ** 2) for q in (a, b))
     return r[min(i, j):max(i, j) + 1]
 _TA = next(L for L in V['lines'] if L['key'] == 'nycust086')['route']           # Troy - Albany (NYC; the D&H line does not reach Albany Union Station's point)
-_TR = next(L for L in V['lines'] if L['key'] == 'onrut001')['route']
 import build as _build
-_CV = _build.load_part('on_build')['lines_set']['oncn051n']['route']           # the CV Ambassador line (New York - White River Jct.; from on_build's part, uncut), for the CV's Connecticut River track           # Troy Union Station - the B&M (the Rutland's route)
+_ONP = _build.load_part('on_build')['lines_set']                   # on_build's lines as built (before the assembly handoffs cut them)
+_TR = _ONP['onrut001']['route']
+_CV = _ONP['oncn051n']['route']           # the CV Ambassador line (New York - White River Jct.; from on_build's part, uncut), for the CV's Connecticut River track           # Troy Union Station - the B&M (the Rutland's route)
 MAP = {}
-for L in V['lines']:
+for L in list(_ONP.values()) + V['lines']:
     if L['key'].startswith('bm_'): continue
     for s in L['stations']: MAP.setdefault(s['gid'], (s['lon'], s['lat']))
 SHARE = {'Boston, Mass.': 'CP_BOSTON_NORTH', 'Lowell, Mass.': 'CP_LOWELL_MASS', 'Nashua (Union Station), N.H.': 'CP_NASHUA_N_H', 'Manchester, N.H.': 'CP_MANCHESTER_N_H',
@@ -36,7 +37,8 @@ SHARE = {'Boston, Mass.': 'CP_BOSTON_NORTH', 'Lowell, Mass.': 'CP_LOWELL_MASS', 
          'Springfield, Mass.': 'CN_SPRINGFIELD_MASS', 'Woodsville, N.H.': 'CP_WOODSVILLE_N_H', 'Plymouth, N.H.': 'CP_PLYMOUTH_N_H',
          'Littleton and Bethlehem, N.H.': 'MEC_LITTLETON_AND_BETHLEHEM_ME', 'Whitefield, N.H.': 'MEC_WHITEFIELD_ME', 'Fabyan-Bretton Woods, N.H.': 'MEC_FABYAN_BRETTON_WOODS_ME',
          'White River Jct., Vt.': 'CP_WHITE_RIVER_JUNCTION_VT', 'Wells River, Vt.': 'CP_WELLS_RIVER_VT',
-         'Brattleboro, Vt.': 'CN_BRATTLEBORO_VT', 'Bellows Falls, Vt.': 'CN_BELLOWS_FALLS_VT', 'Windsor, Vt.': 'CN_WINDSOR_VT', 'East Northfield, Mass.': 'CN_EAST_NORTHFIELD_MASS'}
+         'Brattleboro, Vt.': 'CN_BRATTLEBORO_VT', 'Bellows Falls, Vt.': 'CN_BELLOWS_FALLS_VT', 'Windsor, Vt.': 'CN_WINDSOR_VT', 'East Northfield, Mass.': 'CN_EAST_NORTHFIELD_MASS',
+         'Worcester, Mass.': 'NYC_WORCESTER_MASS', 'North Bennington, Vt.': 'RUT_NORTH_BENNINGTON_VT'}
 ST = {'Mass.': 'MA', 'N.H.': 'NH', 'Me.': 'ME', 'N.Y.': 'NY', 'Vt.': 'VT'}
 CITY = {}
 for r in csv.DictReader(open(os.path.join(HERE, 'places', 'us', 'us_cities.csv'))):
@@ -47,10 +49,11 @@ def _snap(q):
 def _split(name):
     m = re.match(r'(.*?)(?: \((.*)\))?, (Mass\.|N\.H\.|Me\.|N\.Y\.|Vt\.)$', name); return (m.group(1), ST[m.group(3)]) if m else (name, '')
 NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Johnsonville', 'Beverly', 'Cambridge', 'Littleton', 'Shirley', 'Holyoke', 'Northampton', 'Whately',
-        'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica', 'Ashland', 'Rumney', 'Sugar Hill', 'Jefferson', 'Randolph', 'Warren', 'Canaan', 'Bradford', 'Charlestown'}   # town points far from (or ambiguous between) lines: by printed mileage
+        'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica', 'Ashland', 'Rumney', 'Sugar Hill', 'Jefferson', 'Randolph', 'Warren', 'Canaan', 'Bradford', 'Charlestown', 'Ashuelot', 'Warner', 'Newbury', 'Hinsdale'}   # town points far from (or ambiguous between) lines: by printed mileage
 HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
 HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
-          'North Adams, Mass.': (-73.113728, 42.697061)}   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
+          'North Adams, Mass.': (-73.113728, 42.697061),
+          'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785)}   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)
@@ -77,6 +80,8 @@ def _feed(add):
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
     # the Central Vermont's own track on the Connecticut River line (White River Jct. - Windsor, Brattleboro - East Northfield), from its Ambassador line: B&M trains
     # run over it; drawn in the CV's colour since the CV lines are cut back at assembly (handoffs.py)
+    # the Rutland's New York route between Troy and North Bennington: B&M track (Table 26), the Hoosick Jct. - North Bennington branch missing from the trace
+    add(ab_lines._xy([q[:2] for q in _TR if 239000 <= q[2] <= 292800]), 1.0, 'b', 'bm')
     for a, b in ((210.6, 22624.7), (101263.4, 118283.9)):
         pts = [q[:2] for q in _CV if a - 1 <= q[2] <= b + 1]
         if len(pts) > 1: add(ab_lines._xy(pts), 1.0, 'b', 'cn')
@@ -103,7 +108,13 @@ LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 't
          ('t019g', 'Woodsville – Whitefield – Lancaster', 'to Lancaster'), ('t019ge', 'Lancaster – Whitefield – Woodsville', 'to Woodsville'),
          ('t022', 'Concord – Franklin – Lebanon – White River Jct.', 'to White River Jct.'), ('t022e', 'White River Jct. – Lebanon – Franklin – Concord', 'to Concord'),
          ('t016', 'Springfield – Brattleboro – Bellows Falls – White River Jct.', 'to White River Jct.'), ('t016e', 'White River Jct. – Bellows Falls – Brattleboro – Springfield', 'to Springfield'),
-         ('t016b', 'White River Jct. – Wells River – Woodsville', 'to Woodsville'), ('t016be', 'Woodsville – Wells River – White River Jct.', 'to White River Jct.')]
+         ('t016b', 'White River Jct. – Wells River – Woodsville', 'to Woodsville'), ('t016be', 'Woodsville – Wells River – White River Jct.', 'to White River Jct.'),
+         ('t020', 'East Northfield – Hinsdale – Keene', 'to Keene'), ('t020e', 'Keene – Hinsdale – East Northfield', 'to East Northfield'),
+         ('t023', 'Concord – Newport – Claremont Junction', 'to Claremont Junction'), ('t023e', 'Claremont Junction – Newport – Concord', 'to Concord'),
+         ('t026', 'Troy – Eagle Bridge – North Bennington', 'to North Bennington'), ('t026e', 'North Bennington – Eagle Bridge – Troy', 'to Troy'),
+         ('t027', 'Worcester – Gardner – Winchendon – Peterboro', 'to Peterboro'), ('t027e', 'Peterboro – Winchendon – Gardner – Worcester', 'to Worcester'),
+         ('t028', 'Boston – Fitchburg – Keene – Bellows Falls – White River Jct.', 'to White River Jct.'), ('t028e', 'White River Jct. – Bellows Falls – Keene – Fitchburg – Boston', 'to Boston'),
+         ('t030', 'Worcester – Ayer – Lowell – Lawrence', 'to Lowell'), ('t030e', 'Lawrence – Lowell – Ayer – Worcester', 'to Worcester')]
 def _cols(stem):
     cols = [l.split()[1][4:] for l in open(os.path.join(HERE, 'timetables_bm', 'bm_' + stem + '.csv')) if l.startswith('#train')]
     return [c for c in cols if not any(c == s for s in SKIP.get(stem, ()))] if stem in SKIP else None

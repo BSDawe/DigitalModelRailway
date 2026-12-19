@@ -4713,3 +4713,14 @@ SP system fixes from Brendan's review:
 - Table 22 numbers Nos. 313, 310, 320 run on past Concord under the same numbers, so Table 19's 313-413, 402-310, 404-320 are sections (no longer joined).
 - Readings: the 6.20 a.m. White River Jct. - Woodsville train has no number printed (unnumbered); No. 727 Valley Express (Fridays June 25 - Sept. 3) first printed at
   East Northfield; No. 75 / 70 North Wind at East Northfield; No. 76 leaves White River Jct. after midnight (Mon and Tue).
+
+## Version 429 (19 December 2026): B&M Guide Tables 20, 23, 26, 27, 28, 30
+
+- Ashuelot Branch (20: East Northfield - Keene), Claremont Branch (23: Concord - Newport - Claremont Junction), Bennington Branch (26: Troy - North Bennington, the Rutland's
+  New York trains), Worcester - Peterboro (27), Cheshire Branch (28: Fitchburg - Keene - Bellows Falls - White River Jct., The Cheshire streamliner), Nashua - Worcester
+  (30: rail trains only: the State of Maine Nos. 81 / 83 / 88 Worcester - Lowell - Lawrence, joined to Table 8, and motor coaches 3318 / 3327). All on track. Table 21
+  (Pemigewasset Valley) is buses only and Table 25 (Maine Central connections) repeats trains already drawn: not entered.
+- The Rutland's New York trains (51 / 65 / 52 / 64) split at Troy and North Bennington (handoffs.MID), the B&M (Nos. 5600 / 5606 / 5603 / 5609) between; Table 6's partial
+  Nos. 5606 / 5609 moved to Table 26. Troy - North Bennington track from the Rutland's line (the trace lacks the Hoosick Jct. - North Bennington branch).
+- bm_build reads on_build's lines from its part (before the assembly cuts) for shared stations and borrowed track. Claude's approximate points: Claremont Junction,
+  Peterboro; by printed mileage: Ashuelot, Hinsdale, Warner, Newbury.

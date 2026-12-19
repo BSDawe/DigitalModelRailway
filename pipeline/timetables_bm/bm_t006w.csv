@@ -1,3 +1,4 @@
+# Nos. 5606 / 5609 (Troy - Eagle Bridge - North Bennington, the Rutland's New York trains) moved to Table 26 (t026*.py), Version 429.
 # Boston & Maine Table 6, Boston to Troy, N.Y. (Fitchburg Division), Official Guide, May 1948, page 100 (table dated April 25, 1948; Brendan's image, 18 Dec 2026;
 # private repo scans/og1948_bm/). EASTERN STANDARD TIME. Miles as printed. Troy - Albany over the New York Central (Troy (N.Y.C.R.R.) lv.).
 # Signs: * daily; dagger daily except Sunday; section Sunday only; c daily except Saturday and Sunday; k Saturday only; d stops only to take passengers; e stops to leave
@@ -10,7 +11,6 @@
 #train col=501 num=501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=503 num=503 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
 #train col=55 num=55 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Ends at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 724 (NYC Table 86)."
-#train col=5609 num=5609 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). At Troy with No. 57; Troy - Albany by New York Central No. 706 (NYC Table 86)."
 #train col=5503 num=5503 dir=down days="daily" kind=passenger name="Green Mountain" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train for Bellows Falls (on by the Cheshire line beyond this table)."
 #train col=57 num=57 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Ends at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 706 (NYC Table 86)."
 #train col=507 num=507 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
@@ -36,33 +36,33 @@
 #train col=5005 num=5005 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=5557 num=5557 dir=down days="Sun" kind=passenger name="Mount Royal" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train for Bellows Falls (on by the Cheshire line beyond this table)."
 #train col=97 num=97 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). No checked baggage west of Ayer."
-mile,station,principal,prov,tz,51,5501,501,503,55,5609,5503,57,507,509,511,505,59,513,5509,515,517,5205,61,5511,519,63,523,5551,65,67,5003,95,5005,5557,97
-0,"Boston, Mass.",1,MA,E,lv 1.15a,,lv 5.25a,lv 7.03a,lv 7.30a,,lv 8.00a,lv 10.15a,lv 11.20a,lv 12.00p,lv 12.27p,lv 2.00p,lv 3.00p,lv 3.20p,lv 4.10p,lv 4.14p,lv 4.22p,lv 4.35p,lv 5.05p,lv 6.45p,lv 8.45p,lv 10.15p,lv 10.45p,,,lv 7.10a,lv 12.30p,lv 5.20p,lv 5.50p,lv 7.05p,lv 10.30p
-3.4,"Cambridge, Mass.",0,MA,E,,,5.33a,7.11a,7.38a,,8.08a,10.23a,11.28a,,12.35p,2.08p,3.07p,3.28p,d4.18p,,4.30p,d4.43p,5.13p,6.53p,8.53p,,10.53p,,,7.18a,12.38p,5.28p,5.58p,7.13p,10.38p
-7.4,"Waverley, Mass.",0,MA,E,,,5.39a,7.18a,,,,,11.36a,12.13p,12.43p,,,3.37p,,,4.40p,,,,,,11.02p,,,,,,,,
-9.9,"Waltham, Mass.",1,MA,E,1.33a,,5.48a,7.23a,7.48a,,8.19a,10.36a,11.41a,12.19p,12.48p,2.19p,,3.43p,,,4.48p,4.53p,5.22p,7.02p,9.03p,,11.07p,,,7.33a,12.48p,5.38p,6.08p,7.23p,10.48p
-16.7,"Lincoln, Mass.",0,MA,E,,,6.05a,7.45a,,,,10.49a,11.55a,12.35p,1.04p,2.28p,,3.57p,,4.38p,,5.09p,5.33p,,9.20p,,11.26p,,,e7.42a,1.00p,,6.23p,,11.03p
-20.1,"Concord, Mass.",0,MA,E,1.48a,,6.16a,7.53a,8.02a,,,10.56a,12.00p,12.41p,1.10p,2.36p,,4.07p,,4.44p,5.10p,5.14p,5.40p,7.15p,9.26p,10.43p,11.32p,,,7.48a,1.06p,5.52p,6.29p,7.37p,11.08p
-21.9,"West Concord, Mass.",1,MA,E,1.53a,,6.21a,7.57a,,,,11.02a,12.04p,12.45p,1.14p,,,4.12p,,4.48p,,5.18p,,,9.30p,,11.36p,,,f7.52a,1.10p,,6.32p,,e11.11p
-25.1,"South Acton, Mass.",1,MA,E,2.00a,,6.27a,ar 8.03a,,,8.38a,11.09a,ar 12.10p,ar 12.51p,1.19p,e2.43p,,4.18p,,4.54p,ar 5.18p,ar 5.24p,5.47p,,9.35p,,11.41p,,,7.58a,1.16p,6.00p,6.37p,,11.16p
-26.8,"West Acton, Mass.",0,MA,E,,,6.31a,,,,,11.13a,,,1.23p,,,4.21p,,4.57p,,,5.51p,,g9.39p,,e11.44p,,,f8.02a,1.20p,,f6.41p,,e11.20p
-31.5,"Littleton, Mass.",0,MA,E,z2.09a,,6.39a,,,,,11.21a,,,1.31p,,,4.30p,,5.06p,,,5.57p,,g9.46p,,e11.51p,,,e8.09a,1.27p,,f6.48p,,e11.27p
-36.1,"Ayer, Mass.",1,MA,E,2.23a,,7.00a,,8.20a,,8.53a,11.33a,,,1.39p,2.58p,,4.43p,4.57p,5.14p,,,6.08p,7.40p,9.54p,11.15p,11.58p,,,8.23a,1.35p,6.15p,6.55p,7.58p,11.36p
-39.4,"Shirley, Mass.",0,MA,E,,,7.09a,,,,,11.40a,,,1.45p,e3.04p,,4.49p,e5.02p,,,,g6.13p,,,,e12.04a,,,e8.29a,1.41p,,f7.01p,,
-45.3,"North Leominster, Mass.",0,MA,E,2.43a,,7.25a,,,,9.06a,11.52a,,,1.54p,f3.13p,,5.02p,,5.30p,,,6.21p,,,,12.13a,,,8.39a,1.50p,,f7.11p,,e11.53p
-49.6,"Fitchburg, Mass.",1,MA,E,2.56a,lv 3.25a,ar 7.35a,,8.40a,,9.17a,12.04p,,,ar 2.01p,ar 3.20p,4.00p,ar 5.10p,ar 5.15p,ar 5.38p,,,6.40p,ar 7.58p,ar 10.12p,11.34p,ar 12.23a,lv 4.05a,,8.53a,ar 2.00p,6.34p,ar 7.19p,ar 8.16p,12.07a
-59.9,"South Ashburnham, Mass.",0,MA,E,,ar 3.44a,,,,,ar f9.36a,12.21p,,,,,,,,,,,6.59p,,,,,ar 4.23a,,,,e6.52p,,,
-64.7,"Gardner, Mass.",1,MA,E,3.27a,,,,9.07a,,,12.36p,,,,,4.25p,,,,,,7.16p,,,12.03a,,,,9.22a,,7.02p,,,12.31a
-70.5,"Baldwinville, Mass.",1,MA,E,3.34a,,,,9.15a,,,12.45p,,,,,,,,,,,7.25p,,,,,,,f9.30a,,7.09p,,,
-81.9,"Athol, Mass.",1,MA,E,3.55a,,,,9.36a,,,1.08p,,,,,4.48p,,,,,,7.54p,,,e12.27a,,,,9.48a,,7.30p,,,e12.56a
-86.3,"Orange, Mass.",0,MA,E,4.04a,,,,9.43a,,,1.15p,,,,,4.54p,,,,,,8.03p,,,g12.34a,,,,9.55a,,7.38p,,,g1.03a
-97.3,"Millers Falls, Mass.",1,MA,E,4.21a,,,,9.58a,,,1.32p,,,,,,,,,,,8.20p,,,,,,,f10.10a,,7.54p,,,
-105.6,"Greenfield, Mass.",1,MA,E,ar 4.39a / lv 5.05a,,,,ar 10.10a / lv 10.28a,,,ar 1.47p / lv 2.05p,,,,,ar 5.20p / lv 5.28p,,,,,,ar 8.35p,,,ar 1.02a / lv 1.50a,,,lv 5.50a,ar 10.23a / lv 10.35a,,ar 8.08p,,,ar 1.30a / lv 1.35a
-118.6,"Shelburne Falls, Mass.",0,MA,E,5.24a,,,,10.48a,,,2.25p,,,,,5.48p,,,,,,,,,,,,6.10a,10.54a,,,,,e1.54a
-142.4,"North Adams, Mass.",1,MA,E,6.20a,,,,11.36a,,,3.13p,,,,,6.30p,,,,,,,,,3.10a,,,7.00a,11.40a,,,,,2.34a
-147.0,"Williamstown, Mass.",0,MA,E,6.31a,,,,11.45a,,,3.23p,,,,,6.38p,,,,,,,,,e3.17a,,,7.09a,11.48a,,,,,e2.46a
-163.4,"Hoosick Falls, N.Y.",0,NY,E,6.59a,,,,12.06p,,,3.52p,,,,,6.59p,,,,,,,,,,,,7.36a,12.09p,,,,,
-167.6,"Eagle Bridge, N.Y.",1,NY,E,7.07a,,,,f12.12p,lv 3.26p,,4.05p,,,,,,,,,,,,,,,,,7.43a,e12.15p,,,,,
-174.1,"Johnsonville, N.Y.",1,NY,E,7.18a,,,,f12.21p,,,4.17p,,,,,,,,,,,,,,,,,,f12.25p,,,,,
-190.4,"Troy, N.Y.",1,NY,E,ar 7.50a,,,,ar 12.50p,ar 4.00p,,ar 4.45p,,,,,ar 7.35p / lv 7.50p,,,,,,,,,ar 4.45a,,,ar 8.20a,ar 12.50p,,,,,ar 4.10a
-196.6,"Albany, N.Y.",1,NY,E,,,,,,,,,,,,,ar 8.15p,,,,,,,,,,,,,,,,,,
+mile,station,principal,prov,tz,51,5501,501,503,55,5503,57,507,509,511,505,59,513,5509,515,517,5205,61,5511,519,63,523,5551,65,67,5003,95,5005,5557,97
+0,"Boston, Mass.",1,MA,E,lv 1.15a,,lv 5.25a,lv 7.03a,lv 7.30a,lv 8.00a,lv 10.15a,lv 11.20a,lv 12.00p,lv 12.27p,lv 2.00p,lv 3.00p,lv 3.20p,lv 4.10p,lv 4.14p,lv 4.22p,lv 4.35p,lv 5.05p,lv 6.45p,lv 8.45p,lv 10.15p,lv 10.45p,,,lv 7.10a,lv 12.30p,lv 5.20p,lv 5.50p,lv 7.05p,lv 10.30p
+3.4,"Cambridge, Mass.",0,MA,E,,,5.33a,7.11a,7.38a,8.08a,10.23a,11.28a,,12.35p,2.08p,3.07p,3.28p,d4.18p,,4.30p,d4.43p,5.13p,6.53p,8.53p,,10.53p,,,7.18a,12.38p,5.28p,5.58p,7.13p,10.38p
+7.4,"Waverley, Mass.",0,MA,E,,,5.39a,7.18a,,,,11.36a,12.13p,12.43p,,,3.37p,,,4.40p,,,,,,11.02p,,,,,,,,
+9.9,"Waltham, Mass.",1,MA,E,1.33a,,5.48a,7.23a,7.48a,8.19a,10.36a,11.41a,12.19p,12.48p,2.19p,,3.43p,,,4.48p,4.53p,5.22p,7.02p,9.03p,,11.07p,,,7.33a,12.48p,5.38p,6.08p,7.23p,10.48p
+16.7,"Lincoln, Mass.",0,MA,E,,,6.05a,7.45a,,,10.49a,11.55a,12.35p,1.04p,2.28p,,3.57p,,4.38p,,5.09p,5.33p,,9.20p,,11.26p,,,e7.42a,1.00p,,6.23p,,11.03p
+20.1,"Concord, Mass.",0,MA,E,1.48a,,6.16a,7.53a,8.02a,,10.56a,12.00p,12.41p,1.10p,2.36p,,4.07p,,4.44p,5.10p,5.14p,5.40p,7.15p,9.26p,10.43p,11.32p,,,7.48a,1.06p,5.52p,6.29p,7.37p,11.08p
+21.9,"West Concord, Mass.",1,MA,E,1.53a,,6.21a,7.57a,,,11.02a,12.04p,12.45p,1.14p,,,4.12p,,4.48p,,5.18p,,,9.30p,,11.36p,,,f7.52a,1.10p,,6.32p,,e11.11p
+25.1,"South Acton, Mass.",1,MA,E,2.00a,,6.27a,ar 8.03a,,8.38a,11.09a,ar 12.10p,ar 12.51p,1.19p,e2.43p,,4.18p,,4.54p,ar 5.18p,ar 5.24p,5.47p,,9.35p,,11.41p,,,7.58a,1.16p,6.00p,6.37p,,11.16p
+26.8,"West Acton, Mass.",0,MA,E,,,6.31a,,,,11.13a,,,1.23p,,,4.21p,,4.57p,,,5.51p,,g9.39p,,e11.44p,,,f8.02a,1.20p,,f6.41p,,e11.20p
+31.5,"Littleton, Mass.",0,MA,E,z2.09a,,6.39a,,,,11.21a,,,1.31p,,,4.30p,,5.06p,,,5.57p,,g9.46p,,e11.51p,,,e8.09a,1.27p,,f6.48p,,e11.27p
+36.1,"Ayer, Mass.",1,MA,E,2.23a,,7.00a,,8.20a,8.53a,11.33a,,,1.39p,2.58p,,4.43p,4.57p,5.14p,,,6.08p,7.40p,9.54p,11.15p,11.58p,,,8.23a,1.35p,6.15p,6.55p,7.58p,11.36p
+39.4,"Shirley, Mass.",0,MA,E,,,7.09a,,,,11.40a,,,1.45p,e3.04p,,4.49p,e5.02p,,,,g6.13p,,,,e12.04a,,,e8.29a,1.41p,,f7.01p,,
+45.3,"North Leominster, Mass.",0,MA,E,2.43a,,7.25a,,,9.06a,11.52a,,,1.54p,f3.13p,,5.02p,,5.30p,,,6.21p,,,,12.13a,,,8.39a,1.50p,,f7.11p,,e11.53p
+49.6,"Fitchburg, Mass.",1,MA,E,2.56a,lv 3.25a,ar 7.35a,,8.40a,9.17a,12.04p,,,ar 2.01p,ar 3.20p,4.00p,ar 5.10p,ar 5.15p,ar 5.38p,,,6.40p,ar 7.58p,ar 10.12p,11.34p,ar 12.23a,lv 4.05a,,8.53a,ar 2.00p,6.34p,ar 7.19p,ar 8.16p,12.07a
+59.9,"South Ashburnham, Mass.",0,MA,E,,ar 3.44a,,,,ar f9.36a,12.21p,,,,,,,,,,,6.59p,,,,,ar 4.23a,,,,e6.52p,,,
+64.7,"Gardner, Mass.",1,MA,E,3.27a,,,,9.07a,,12.36p,,,,,4.25p,,,,,,7.16p,,,12.03a,,,,9.22a,,7.02p,,,12.31a
+70.5,"Baldwinville, Mass.",1,MA,E,3.34a,,,,9.15a,,12.45p,,,,,,,,,,,7.25p,,,,,,,f9.30a,,7.09p,,,
+81.9,"Athol, Mass.",1,MA,E,3.55a,,,,9.36a,,1.08p,,,,,4.48p,,,,,,7.54p,,,e12.27a,,,,9.48a,,7.30p,,,e12.56a
+86.3,"Orange, Mass.",0,MA,E,4.04a,,,,9.43a,,1.15p,,,,,4.54p,,,,,,8.03p,,,g12.34a,,,,9.55a,,7.38p,,,g1.03a
+97.3,"Millers Falls, Mass.",1,MA,E,4.21a,,,,9.58a,,1.32p,,,,,,,,,,,8.20p,,,,,,,f10.10a,,7.54p,,,
+105.6,"Greenfield, Mass.",1,MA,E,ar 4.39a / lv 5.05a,,,,ar 10.10a / lv 10.28a,,ar 1.47p / lv 2.05p,,,,,ar 5.20p / lv 5.28p,,,,,,ar 8.35p,,,ar 1.02a / lv 1.50a,,,lv 5.50a,ar 10.23a / lv 10.35a,,ar 8.08p,,,ar 1.30a / lv 1.35a
+118.6,"Shelburne Falls, Mass.",0,MA,E,5.24a,,,,10.48a,,2.25p,,,,,5.48p,,,,,,,,,,,,6.10a,10.54a,,,,,e1.54a
+142.4,"North Adams, Mass.",1,MA,E,6.20a,,,,11.36a,,3.13p,,,,,6.30p,,,,,,,,,3.10a,,,7.00a,11.40a,,,,,2.34a
+147.0,"Williamstown, Mass.",0,MA,E,6.31a,,,,11.45a,,3.23p,,,,,6.38p,,,,,,,,,e3.17a,,,7.09a,11.48a,,,,,e2.46a
+163.4,"Hoosick Falls, N.Y.",0,NY,E,6.59a,,,,12.06p,,3.52p,,,,,6.59p,,,,,,,,,,,,7.36a,12.09p,,,,,
+167.6,"Eagle Bridge, N.Y.",1,NY,E,7.07a,,,,f12.12p,,4.05p,,,,,,,,,,,,,,,,,7.43a,e12.15p,,,,,
+174.1,"Johnsonville, N.Y.",1,NY,E,7.18a,,,,f12.21p,,4.17p,,,,,,,,,,,,,,,,,,f12.25p,,,,,
+190.4,"Troy, N.Y.",1,NY,E,ar 7.50a,,,,ar 12.50p,,ar 4.45p,,,,,ar 7.35p / lv 7.50p,,,,,,,,,ar 4.45a,,,ar 8.20a,ar 12.50p,,,,,ar 4.10a
+196.6,"Albany, N.Y.",1,NY,E,,,,,,,,,,,,ar 8.15p,,,,,,,,,,,,,,,,,,

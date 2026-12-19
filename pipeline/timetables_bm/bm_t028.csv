@@ -1,0 +1,24 @@
+# Boston & Maine Table 28, Cheshire Branch, Boston - Bellows Falls - White River Junction, Official Guide, May 1948, page 106 (April 25, 1948; Brendan's image).
+# EASTERN STANDARD TIME. Trains whose Boston - Fitchburg / South Ashburnham legs are in Table 6 start here where Table 6 leaves them (Fitchburg or South Ashburnham);
+# the others carry Boston and Fitchburg only (the stations between in Table 6). Nos. 5505 / 5506 / 5555 The Cheshire (streamlined, seats reserved, buffet). Bus left out.
+# Signs: * daily; † ex Sun; § Sun only; f flag; c, e, p, r, v stop signs (stops); No. 5505 (r) read ex Sun (No. 5555 is the Sunday Cheshire).
+#train col=5557 num=5557 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5511 num=5511 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5555 num=5555 dir=down days="Sun" kind=passenger name="The Cheshire" note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5509 num=5509 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5505 num=5505 dir=down days="ex Sun" kind=passenger name="The Cheshire" note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5507 num=5507 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5503 num=5503 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5551 num=5551 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+#train col=5501 num=5501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 28, April 25, 1948)."
+mile,station,principal,prov,tz,5557,5511,5555,5509,5505,5507,5503,5551,5501
+0,"Boston, Mass.",1,MA,E,,,lv 5.15p,,lv 3.10p,lv 2.00p,,,
+49.6,"Fitchburg, Mass.",1,MA,E,lv 8.20p,lv 8.05p,6.11p,lv 5.20p,4.06p,3.25p,,,
+59.9,"South Ashburnham, Mass.",1,MA,E,,,,,,3.44p,lv f9.36a,lv 4.23p,lv 3.44a
+67.9,"Winchendon, Mass.",1,MA,E,8.50p,8.40p,6.35p,5.52p,4.34p,3.58p,9.50a,4.45p,4.10a
+76.3,"Fitzwilliam, N.H.",1,NH,E,9.02p,8.52p,,f6.05p,,4.11p,10.03a,4.59p,4.24a
+81.6,"Troy, N.H.",1,NH,E,f9.11p,9.01p,,f6.14p,,4.28p,10.12a,5.08p,4.33a
+91.3,"Keene, N.H.",1,NH,E,9.30p,9.25p,7.08p,6.38p,5.06p,4.50p,10.32a,5.30p,4.57a
+109.8,"Walpole, N.H.",1,NH,E,,,,,,5.36p,11.02a,6.03p,5.30a
+113.8,"Bellows Falls, Vt.",1,VT,E,ar 10.10p / lv 10.33p,ar 10.05p / lv 10.27p,ar 7.40p / lv 7.40p,ar 7.15p,ar 5.37p / lv 5.37p,ar 5.45p / lv 6.00p,ar 11.10a / lv 11.48a,ar 6.12p,ar 5.38a / lv 6.12a
+153.0,"White River Jct., Vt.",1,VT,E,ar 11.45p,ar 11.40p,ar 8.40p,,ar 6.35p,ar 7.25p,ar 1.05p,,ar 7.20a

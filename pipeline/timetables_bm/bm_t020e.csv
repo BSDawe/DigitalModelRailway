@@ -1,0 +1,13 @@
+# Boston & Maine Table 20, Ashuelot Branch, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs: † ex Sun; § Sun only; f flag. No. 7302 is printed in both the weekday and Sunday columns: entered once, daily. No. 7305 Westport read f5.25.
+#train col=7300 num=7300 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 20, April 25, 1948)."
+#train col=7302 num=7302 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 20, April 25, 1948)."
+#train col=7350 num=7350 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 20, April 25, 1948)."
+mile,station,principal,prov,tz,7300,7302,7350
+0.0,"Keene, N.H.",1,NH,E,lv 8.40a,lv 2.45p,lv 7.40p
+5.5,"West Swanzey, N.H.",1,NH,E,8.52a,2.59p,f7.52p
+8.1,"Westport, N.H.",1,NH,E,f8.57a,f3.05p,f7.57p
+13.5,"Winchester, N.H.",1,NH,E,9.07a,3.16p,8.07p
+15.7,"Ashuelot, N.H.",1,NH,E,9.12a,3.22p,f8.12p
+19.2,"Hinsdale, N.H.",1,NH,E,9.20a,3.30p,8.20p
+24.0,"East Northfield, Mass.",1,MA,E,ar 9.34a,ar 3.44p,ar 8.34p

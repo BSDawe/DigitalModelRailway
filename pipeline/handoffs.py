@@ -26,7 +26,8 @@ HANDOFF = {
 
 # A railway's track in the middle of a through train: the foreign line is split in two at the two handoff stations (the part between dropped), each half
 # joined to the B&M train between. key -> (station id A, station id B, the railway between).
-MID = {'oncn051v': ('CN_SPRINGFIELD_MASS', 'CP_WHITE_RIVER_JUNCTION_VT', 'Boston & Maine')}   # the Montrealer / Washingtonian: B&M Springfield - White River Jct. (Table 16)
+MID = {'oncn051v': ('CN_SPRINGFIELD_MASS', 'CP_WHITE_RIVER_JUNCTION_VT', 'Boston & Maine'),
+       'onrut001': ('DH_TROY_N_Y', 'RUT_NORTH_BENNINGTON_VT', 'Boston & Maine')}   # the Rutland's New York trains: B&M Troy - North Bennington (Table 26)   # the Montrealer / Washingtonian: B&M Springfield - White River Jct. (Table 16)
 
 def _split_mid(viz, gt):
     import copy

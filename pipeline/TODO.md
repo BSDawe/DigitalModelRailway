@@ -97,7 +97,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
-    14, 16, 17, 19, 22, 36, 37, 38. Still to transcribe: 20, 21, 23, 25 - 28, 30; 33 (Conway branch: with the Mountaineer to-do).
+    14, 16, 17, 19, 20, 22, 23, 26, 27, 28, 30, 36, 37, 38 (21 buses only, 25 repeats). Still to do: 33 (Conway branch: with the Mountaineer to-do).
   - First build in Version 420 (bm_build, 16 lines, all on track): the trains of those tables not already drawn by other builds (the SKIP lists in bm_build.py).
   - Track: Brendan's Mississippi Rails Boston__Maine.kmz (private repo traces/bm/), imported by tools/bm_import.py. Claude's joins in bm_build: Hoosick Falls (the two
     trace pieces) and the trace's Troy end to Troy Union Station (330 m); Troy - Albany over the NYC's route (owner none). Claude's station points: Salem, Peabody, Wakefield
