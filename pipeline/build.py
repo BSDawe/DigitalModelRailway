@@ -204,7 +204,7 @@ def finish(state):
     import station_names                                               # names by zoom (city / station), owners, CPR (22 November 2026)
     print('  station_names:', station_names.apply(viz, gt), 'stations renamed')
     import track_fixes; print('  track fixes:', track_fixes.apply(viz), 'lines trimmed')
-    import terminal_track; print('  terminal track:', len(terminal_track.apply(viz)), 'lines on the hand-traced terminal approaches')   # Boston North Station (18 Dec 2026)
+    import terminal_track; print('  terminal track:', len(terminal_track.apply(viz)), 'lines on the hand-traced terminal approaches;', len(terminal_track.extend(viz)), 'carried on to a union station')   # Boston North Station (18 Dec 2026)
     import electrified                                                 # electrified main-line track: solid at main-line width (29 November 2026)
     _el = electrified.apply(viz); print(f'  electrified: {_el[0]} lines', ('; missing lines ' + str(_el[1])) if _el[1] else '')
     RECOLOUR = {',D98A1C,': ',E8582A,', ',E07B1A,': ',E8582A,', ',B87333,': ',3A9A87,'}   # feed colours changed after the steps ran: GN Omaha Orange, BA&P verdigris (Brendan, 30 Nov 2026)

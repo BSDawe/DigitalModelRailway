@@ -44,7 +44,8 @@ def _split(name):
 NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Johnsonville', 'Beverly', 'Cambridge', 'Littleton', 'Shirley', 'Holyoke', 'Northampton', 'Whately',
         'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica'}   # town points far from (or ambiguous between) lines: by printed mileage
 HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
-HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020)}     # Salem station (Claude's approximate point, moved onto the track)
+HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
+          'North Adams, Mass.': (-73.113728, 42.697061)}   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)

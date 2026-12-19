@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 423). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 424). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -125,7 +125,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
 
 Assembly passes that change routes: track_fixes.py (trims), terminal_track.py (Version 423: hand-traced terminal approaches shared by every line using the
-terminal; TERMINALS / TERM name the trace and the station end; Boston North Station so far).
+terminal; TERMINALS / TERM name the trace and the station end; Boston North Station so far; EXTEND carries a line's route on to a union station a few hundred metres
+away: NYC Table 91 into North Adams). terminal_track must not import networkx (the deploy has none).
 
 Rules that keep this working:
 
@@ -407,6 +408,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 424: North Adams Union Station (B&M, NYC tenant; Brendan).
 - 423: Boston North Station approaches on Brendan's trace for all railways (terminal_track.py at assembly).
 - 422: no B&M trains on the Eastern Route north of North Berwick (Brendan).
 - 421: B&M Troy - Albany legs are the NYC's connecting trains (Brendan); only No. 59 runs through to Albany.
@@ -492,7 +494,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 323: Waco Union Station (Cotton Belt) at Brendan's point; Table 69 on track.
 - 322: Tables 77 and 93 built (no SP table held now); Dallas wyes; Tucumcari Union Station.
 - 321: SP de Mexico from the SP public timetable; Table 39 (Cypremort).
-- 320: six more held SP tables built (37, 45, 73, 74, 87, 91c).
 
 ## After each version
 

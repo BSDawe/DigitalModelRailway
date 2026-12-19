@@ -109,3 +109,32 @@ def apply(viz):
                 for s in hits: s['lon'], s['lat'] = term
                 done.append(L['key'])
     return done
+
+# A line ending a short way from a union station it shares: its route carried on to the station (a straight piece, the last few hundred metres).
+EXTEND = {'nycust091': 'BM_NORTH_ADAMS_MA'}    # NYC Table 91 into North Adams Union Station (B&M; Brendan, 18 Dec 2026)
+
+def extend(viz):
+    done = []
+    for L in viz.get('lines', []):
+        gid = EXTEND.get(L['key'])
+        if not gid: continue
+        r = L['route']; st = [s for s in L['stations'] if s.get('gid') == gid]
+        if not st: continue
+        own = [s for M in viz['lines'] if M is not L for s in M['stations'] if s.get('gid') == gid]
+        if not own: continue
+        p = (own[0]['lon'], own[0]['lat'])            # the owning railway's point for the station
+        for at_end in (True, False):
+            q = r[-1] if at_end else r[0]
+            d = _m(q, p)
+            if not (5 < d < 400): continue
+            if at_end:
+                r.append([p[0], p[1], round(r[-1][2] + d, 1)])
+                for s in st: s['chain'] = r[-1][2]; s['lon'], s['lat'] = p
+            else:
+                for x in r: x[2] = round(x[2] + d, 1)
+                for s in L['stations']: s['chain'] = round(s['chain'] + d, 1)
+                for sg in L.get('segments', []): sg['a'] = round(sg['a'] + d, 1); sg['b'] = round(sg['b'] + d, 1)
+                r.insert(0, [p[0], p[1], 0.0])
+                for s in st: s['chain'] = 0.0; s['lon'], s['lat'] = p
+            done.append(L['key']); break
+    return done

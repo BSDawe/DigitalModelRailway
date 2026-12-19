@@ -4664,3 +4664,9 @@ SP system fixes from Brendan's review:
   north-west and the Eastern Route branch north-east; traces/bm/boston_north_brendan.geojson). New assembly pass terminal_track.py (after track_fixes): every line that starts or
   ends at North Station (B&M, Maine Central, CP, Central Vermont: 23 lines) has its route from the station out to the end of the approach it uses replaced by the path over the
   trace, the rest of its chains shifted. North Station's point is the station end of the trace. The GTFS shapes keep the steps' own geometry.
+
+## Version 424 (18 December 2026): North Adams Union Station
+
+- North Adams, Mass. (Brendan): one union station, B&M owner, New York Central (B&A North Adams branch, Table 91) a tenant, at Brendan's point 42 41 49.42 N, 73 06 49.42 W
+  (moved onto the B&M track, 17 m). merge_stations joins BM_NORTH_ADAMS_MA and NYC_NORTH_ADAMS_MASS; terminal_track.extend carries the NYC line on from its old end to the
+  station (a straight 220 m, drawn solid). Version 423's deploy also fixed: terminal_track no longer needs networkx (the deploy lacks it).
