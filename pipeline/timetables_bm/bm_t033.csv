@@ -1,0 +1,25 @@
+# Boston & Maine Table 33, Boston and Wolfeboro - Intervale - Whitefield - Littleton and Bethlehem (the Conway Branch), Official Guide, May 1948, page 107 (April 25, 1948).
+# EASTERN STANDARD TIME. Boston - Dover legs are Table 8 trains (147, 123, 107 / 168, 1044, 2914): the branch trains are entered from / to Dover and joined by number.
+# The Mountaineer (B&M Nos. 2909 weekdays June 18 - Oct. 12, 2951 Sundays June 20 - Oct. 10, 2924 back) runs Boston - Intervale on the B&M (no times printed Boston -
+# Sanbornville: "see note"), handed off to the Maine Central at Intervale (MEC Nos. 166 / 766 / 167). Signs: † ex Sun; § Sun only; k Sat only; f flag; c stop.
+#train col=2951 num=2951 dir=down days="Sun" kind=passenger name="The Mountaineer" note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948). On to Littleton by the Maine Central (MEC No. 766). Runs June 20 - Oct. 10."
+#train col=2909 num=2909 dir=down days="ex Sun" kind=passenger name="The Mountaineer" note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948). On to Littleton by the Maine Central (MEC No. 166). Runs June 18 - Oct. 12."
+#train col=2917 num=2917 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948). From Boston 3.55 p.m. by No. 147 (Table 8)."
+#train col=2915 num=2915 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948). From Boston 12.15 p.m. by No. 123 (Table 8)."
+#train col=2907 num=2907 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948). From Boston 7.30 a.m. by No. 107 (Table 8)."
+mile,station,principal,prov,tz,2951,2909,2917,2915,2907
+0,"Boston, Mass.",1,MA,E,lv 8.00a,lv 11.15a,,,
+67.1,"Dover, N.H.",1,NH,E,,,lv 5.45p,lv 2.05p,lv 9.20a
+72.5,"Somersworth, N.H.",1,NH,E,,,5.57p,2.16p,9.32a
+79.1,"Rochester, N.H.",1,NH,E,,,ar 6.12p / lv 6.12p,ar 2.31p / lv 2.31p,ar 9.48a / lv 9.48a
+84.1,"Hayes, N.H.",1,NH,E,,,6.20p,f2.39p,9.56a
+87.0,"Milton, N.H.",1,NH,E,,,6.28p,2.47p,10.01a
+92.6,"Union, N.H.",1,NH,E,,,6.37p,3.02p,10.10a
+97.0,"Sanbornville, N.H.",1,NH,E,ar 9.51a / lv 9.51a,ar 1.06p / lv 1.06p,ar 6.47p / lv 6.47p,ar 3.11p / lv 3.11p,ar 10.21a / lv 10.21a
+110.4,"Ossipee, N.H.",1,NH,E,,,7.09p,3.33p,10.44a
+115.3,"Mountainview, N.H.",1,NH,E,,,7.22p,3.41p,10.52a
+120.9,"Mt. Whittier, N.H.",1,NH,E,10.31a,1.46p,7.34p,3.52p,11.04a
+125.7,"Madison, N.H.",1,NH,E,,,7.43p,4.00p,11.13a
+132.7,"Conway, N.H.",1,NH,E,10.49a,2.04p,7.54p,4.11p,11.25a
+138.0,"North Conway, N.H.",1,NH,E,11.00a,2.15p,8.04p,4.21p,11.35a
+139.6,"Intervale, N.H.",1,NH,E,ar 11.05a,ar 2.20p,ar 8.09p,ar 4.25p,ar 11.39a

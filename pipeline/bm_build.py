@@ -38,7 +38,9 @@ SHARE = {'Boston, Mass.': 'CP_BOSTON_NORTH', 'Lowell, Mass.': 'CP_LOWELL_MASS', 
          'Littleton and Bethlehem, N.H.': 'MEC_LITTLETON_AND_BETHLEHEM_ME', 'Whitefield, N.H.': 'MEC_WHITEFIELD_ME', 'Fabyan-Bretton Woods, N.H.': 'MEC_FABYAN_BRETTON_WOODS_ME',
          'White River Jct., Vt.': 'CP_WHITE_RIVER_JUNCTION_VT', 'Wells River, Vt.': 'CP_WELLS_RIVER_VT',
          'Brattleboro, Vt.': 'CN_BRATTLEBORO_VT', 'Bellows Falls, Vt.': 'CN_BELLOWS_FALLS_VT', 'Windsor, Vt.': 'CN_WINDSOR_VT', 'East Northfield, Mass.': 'CN_EAST_NORTHFIELD_MASS',
-         'Worcester, Mass.': 'NYC_WORCESTER_MASS', 'North Bennington, Vt.': 'RUT_NORTH_BENNINGTON_VT'}
+         'Worcester, Mass.': 'NYC_WORCESTER_MASS', 'North Bennington, Vt.': 'RUT_NORTH_BENNINGTON_VT',
+         'Sanbornville, N.H.': 'MEC_SANBORNVILLE_ME', 'Conway, N.H.': 'MEC_CONWAY_ME', 'North Conway, N.H.': 'MEC_NO_CONWAY_ME',
+         'Intervale, N.H.': 'MEC_INTERVALE_ME'}
 ST = {'Mass.': 'MA', 'N.H.': 'NH', 'Me.': 'ME', 'N.Y.': 'NY', 'Vt.': 'VT'}
 CITY = {}
 for r in csv.DictReader(open(os.path.join(HERE, 'places', 'us', 'us_cities.csv'))):
@@ -49,11 +51,11 @@ def _snap(q):
 def _split(name):
     m = re.match(r'(.*?)(?: \((.*)\))?, (Mass\.|N\.H\.|Me\.|N\.Y\.|Vt\.)$', name); return (m.group(1), ST[m.group(3)]) if m else (name, '')
 NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Johnsonville', 'Beverly', 'Cambridge', 'Littleton', 'Shirley', 'Holyoke', 'Northampton', 'Whately',
-        'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica', 'Ashland', 'Rumney', 'Sugar Hill', 'Jefferson', 'Randolph', 'Warren', 'Canaan', 'Bradford', 'Charlestown', 'Ashuelot', 'Warner', 'Newbury', 'Hinsdale'}   # town points far from (or ambiguous between) lines: by printed mileage
+        'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica', 'Ashland', 'Rumney', 'Sugar Hill', 'Jefferson', 'Randolph', 'Warren', 'Canaan', 'Bradford', 'Charlestown', 'Ashuelot', 'Warner', 'Newbury', 'Hinsdale', 'Somersworth', 'Milton', 'Mt. Whittier', 'Union', 'Ossipee'}   # town points far from (or ambiguous between) lines: by printed mileage
 HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
 HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
           'North Adams, Mass.': (-73.113728, 42.697061),
-          'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785)}   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
+          'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785), 'Rochester, N.H.': (-70.9757, 43.3043)}   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)
@@ -114,7 +116,9 @@ LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 't
          ('t026', 'Troy – Eagle Bridge – North Bennington', 'to North Bennington'), ('t026e', 'North Bennington – Eagle Bridge – Troy', 'to Troy'),
          ('t027', 'Worcester – Gardner – Winchendon – Peterboro', 'to Peterboro'), ('t027e', 'Peterboro – Winchendon – Gardner – Worcester', 'to Worcester'),
          ('t028', 'Boston – Fitchburg – Keene – Bellows Falls – White River Jct.', 'to White River Jct.'), ('t028e', 'White River Jct. – Bellows Falls – Keene – Fitchburg – Boston', 'to Boston'),
-         ('t030', 'Worcester – Ayer – Lowell – Lawrence', 'to Lowell'), ('t030e', 'Lawrence – Lowell – Ayer – Worcester', 'to Worcester')]
+         ('t030', 'Worcester – Ayer – Lowell – Lawrence', 'to Lowell'), ('t030e', 'Lawrence – Lowell – Ayer – Worcester', 'to Worcester'),
+         ('t033', 'Boston – Dover – Rochester – Sanbornville – Conway – Intervale', 'to Intervale'), ('t033e', 'Intervale – Conway – Sanbornville – Rochester – Dover – Boston', 'to Boston'),
+         ('t033w', 'Rochester – Sanbornville – Wolfeboro', 'to Wolfeboro'), ('t033we', 'Wolfeboro – Sanbornville', 'to Sanbornville')]
 def _cols(stem):
     cols = [l.split()[1][4:] for l in open(os.path.join(HERE, 'timetables_bm', 'bm_' + stem + '.csv')) if l.startswith('#train')]
     return [c for c in cols if not any(c == s for s in SKIP.get(stem, ()))] if stem in SKIP else None

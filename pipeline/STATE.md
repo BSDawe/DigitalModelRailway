@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 429). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 430). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 430: B&M Guide Table 33 (Conway Branch); the Mountaineer handed off at Intervale. All the Guide's B&M tables are in.
 - 429: B&M Guide Tables 20, 23, 26, 27, 28, 30; the Rutland's New York trains handed off at Troy and North Bennington.
 - 428: B&M Guide Tables 22 and 16; Ambassador, Red Wing, Montrealer handed off (handoffs.MID for a middle stretch).
 - 427: B&M Guide Table 19 (Concord - Woodsville - Whitefield - Berlin / Fabyan); the Alouette handed off at Woodsville.
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 329: Gilroy, Salinas, Del Monte, Monterey, Pacific Grove at Brendan's points.
 - 328: UP No. 19 no longer joined to the Klamath at Portland (UP - SP joins only at Ogden).
 - 327: San Francisco Third and Townsend depot at Brendan's point.
-- 326: California views (California, San Francisco Bay, Los Angeles).
 
 ## After each version
 

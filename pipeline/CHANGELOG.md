@@ -4724,3 +4724,11 @@ SP system fixes from Brendan's review:
   Nos. 5606 / 5609 moved to Table 26. Troy - North Bennington track from the Rutland's line (the trace lacks the Hoosick Jct. - North Bennington branch).
 - bm_build reads on_build's lines from its part (before the assembly cuts) for shared stations and borrowed track. Claude's approximate points: Claremont Junction,
   Peterboro; by printed mileage: Ashuelot, Hinsdale, Warner, Newbury.
+
+## Version 430 (19 December 2026): B&M Guide Table 33 (Conway Branch); the Mountaineer handed off
+
+- Table 33: Dover - Rochester - Sanbornville - Conway - Intervale (Nos. 2917, 2915, 2907 / 2914, 2918, 2956, the Table 8 trains from Boston connecting at Dover) and the
+  Wolfeboro mixed trains (Rochester - Sanbornville - Wolfeboro, unnumbered). All on track.
+- The Mountaineer (Brendan's to-do): B&M Nos. 2909 (weekdays) / 2951 (Sundays) / 2924 run Boston - Dover - Conway - Intervale in B&M colour and hand off to the Maine Central
+  at Intervale (MEC Nos. 166 / 766 / 167 to Littleton and Bethlehem). The B&M prints no times Boston - Sanbornville ("see note"): drawn through.
+- By printed mileage: Somersworth, Milton, Union, Ossipee, Mt. Whittier (the MEC point did not fit); Rochester at Claude's point.

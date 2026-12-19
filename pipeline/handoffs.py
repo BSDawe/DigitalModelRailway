@@ -15,6 +15,7 @@ HANDOFF = {
     # Maine Central through trains Boston - Portland - Bangor / Saint John: B&M to Portland
     'mec': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'), 'mec_lw': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'),
     'mec_ro': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'),
+    'mec_mt': ('MEC_INTERVALE_ME', B_BOSTON, 'Boston & Maine'),   # the Mountaineer: B&M Boston - Dover - Conway - Intervale (Table 33), the MEC beyond
     'onmec002n': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'), 'onmec002s': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'),
     # Montreal - Boston (CV Ambassador, CP Alouette and Red Wing): B&M Concord - Boston (Table 7) for now; the B&M north of Concord when its tables come in
     'oncn051a': ('CP_WHITE_RIVER_JUNCTION_VT', B_BOSTON, 'Boston & Maine', False),   # the Ambassador: B&M Concord - White River Jct. (Table 22)

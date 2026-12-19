@@ -1,0 +1,10 @@
+# Boston & Maine Table 33, the Wolfeboro mixed trains (Rochester - Sanbornville - Wolfeboro), Official Guide, May 1948, page 107 (April 25, 1948). EASTERN STANDARD TIME.
+# The mixed trains print no number: entered unnumbered. Signs: † ex Sun.
+#train col=Mixed num=Mixed dir=down days="ex Sun" kind=mixed note="Boston & Maine; Official Guide, May 1948 (Table 33, April 25, 1948)."
+mile,station,principal,prov,tz,Mixed
+79.1,"Rochester, N.H.",1,NH,E,lv 6.00a
+84.1,"Hayes, N.H.",1,NH,E,6.15a
+87.0,"Milton, N.H.",1,NH,E,6.30a
+92.6,"Union, N.H.",1,NH,E,6.50a
+97.0,"Sanbornville, N.H.",1,NH,E,ar 7.05a / lv 7.40a
+109.0,"Wolfeboro, N.H.",1,NH,E,ar 8.15a
