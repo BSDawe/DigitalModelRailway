@@ -4630,3 +4630,8 @@ SP system fixes from Brendan's review:
   Brendan's two Central of Georgia KMZs (tools/cofg_import.py). Nos. 4 and 1 run through Panama City - Atlanta (joined at Dothan, real_ends JOINT). Dashed: Dothan, the A&StAB
   station to the C. of Ga. line (0.8 km); Atlanta, East Point to Terminal Station (8.5 km, no trace). Atlanta Terminal Station at Claude's approximate point. Miles not printed:
   from the trace. Colour #6B2FA0 (Claude's pick).
+
+## Version 419 (18 December 2026): Macon - Atlanta a separate train
+
+- Central of Georgia (Brendan): Macon - Atlanta is a separate train, the through Pullman changing trains at Macon. Nos. 4 / 1 now run Panama City - Dothan - Albany - Macon;
+  Macon 4.05 a.m. - Atlanta 7.00 a.m. and Atlanta 10.45 p.m. - Macon 2.00 a.m. are unnumbered C. of Ga. trains (numbers not in the table), the Pullman named in their notes.

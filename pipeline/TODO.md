@@ -92,7 +92,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   link between is dashed: where did the C. of Ga. trains reach the A&StAB station (the table: "Dothan (A. & St. A. B. Sta.)"; printed "(Q.T.)", read as C.T.)? (2) Atlanta:
   East Point - Terminal Station dashed (8.5 km; a trace wanted) and Terminal Station at Claude's point (-84.3946, 33.7495). (3) Albany and Macon at the track nearest the
   town points (Union Station / Terminal Station points welcome). (4) Youngstown by printed mileage (town point 4 km off the line). (5) Colours: A&StAB #12586E, C. of Ga.
-  #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far.
+  #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far. (8) Macon - Atlanta trains (separate since V419) unnumbered: their C. of Ga. numbers wanted.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] East St. Louis Relay Depot (Brendan, 18 Dec 2026): about 38 37 40.64 N, 90 09 50.88 W (38.627956, -90.164133), from the map in

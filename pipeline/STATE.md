@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 418). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 419). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -402,6 +402,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 419: Macon - Atlanta a separate (unnumbered) Central of Georgia train.
 - 418: the Atlanta & St. Andrews Bay (Panama City - Dothan) and its through Pullman to Atlanta over the Central of Georgia (asab_build, cofg_build).
 - 417: the Illinois Central electric suburban service (icsub_build, three lines, 550 trains, its own track beside the steam line); Central Station cleaned up.
 - 416: Henderson, Ky.: Union Station and Brendan's track piece (shared with the L&N).
@@ -413,7 +414,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
-- 399: LVT Easton - Bethlehem - Allentown on Brendan's reconstructed track (solid; was dashed), Easton at its end.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 - 397: LVT No. 3 northbound split: Mon. - Sat. as printed, Sunday 15 min earlier at Summit Lawn and Allentown (the x note).
 - 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).
