@@ -6,9 +6,9 @@
 #train col=7301 num=7301 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 20, April 25, 1948)."
 mile,station,principal,prov,tz,7353,7351,7305,7301
 0,"East Northfield, Mass.",1,MA,E,lv 4.37p,lv 8.45a,lv 4.52p,lv 10.49a
-4.8,"Hinsdale, N.H.",1,NH,E,f4.48p,f8.56a,5.04p,11.00a
-8.3,"Ashuelot, N.H.",1,NH,E,f4.56p,f9.04a,5.12p,11.08a
+4.8,"Hinsdale, N.H.",0,NH,E,f4.48p,f8.56a,5.04p,11.00a
+8.3,"Ashuelot, N.H.",0,NH,E,f4.56p,f9.04a,5.12p,11.08a
 10.5,"Winchester, N.H.",1,NH,E,f5.02p,f9.10a,5.18p,11.14a
-15.9,"Westport, N.H.",1,NH,E,f5.12p,f9.20a,f5.25p,f11.25a
-18.5,"West Swanzey, N.H.",1,NH,E,f5.18p,f9.26a,5.34p,11.31a
+15.9,"Westport, N.H.",0,NH,E,f5.12p,f9.20a,f5.25p,f11.25a
+18.5,"West Swanzey, N.H.",0,NH,E,f5.18p,f9.26a,5.34p,11.31a
 24.0,"Keene, N.H.",1,NH,E,ar 5.30p,ar 9.40a,ar 5.46p,ar 11.45a

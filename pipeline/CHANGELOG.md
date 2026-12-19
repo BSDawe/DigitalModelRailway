@@ -4760,3 +4760,10 @@ SP system fixes from Brendan's review:
   taken out of Table 7, the Stoneham trains given the Guide's days.
 - Checked without a match (estimates kept): the Eastern Route additional trains (Boston noon Sat., 8.45 p.m. Sun.; Portsmouth 7.20 a.m., 2.10 p.m., 1.50 p.m. Sun.);
   Reading Highlands 12.31 p.m. Sun. (1949: 12.33).
+
+## Version 434 (19 December 2026): B&M local stations minor; the Woburn extras
+
+- Brendan: the local stops were all shown as major. Claude's B&M transcriptions from Table 16 on and the 1949 tables had marked every station principal; tools/bm_gen.py now
+  works them out (the table's ends, a list of towns, and stations the Guide's own bold type marks in Tables 6 - 17); the rest are minor stations.
+- The 1949 Lowell-line trains Nos. 3331, 3316 and 3338 are the Guide's Woburn-loop additional trains (Boston 4.05 p.m. to Woburn; Woburn 7.53 a.m. and 5.00 p.m. to Boston):
+  not extra service. They now carry those numbers and the 1949 times between (Winchester, Wedgemere, West Medford, Woburn Highlands) in place of Claude's estimates.

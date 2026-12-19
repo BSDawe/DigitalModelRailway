@@ -8,8 +8,8 @@ mile,station,principal,prov,tz,3600,3604
 0,"Concord, N.H.",1,NH,E,,lv 2.55p
 17.7,"Manchester, N.H.",1,NH,E,lv 6.32a,3.28p
 29.0,"Candia, N.H.",1,NH,E,7.00a,3.55p
-35.2,"Raymond, N.H.",1,NH,E,7.14a,4.09p
+35.2,"Raymond, N.H.",0,NH,E,7.14a,4.09p
 40.9,"Epping, N.H.",1,NH,E,7.27a,4.22p
 48.2,"Rockingham, N.H.",1,NH,E,ar 7.42a / lv 8.15a,ar 4.36p / lv 5.02p
-54.2,"Greenland, N.H.",1,NH,E,8.30a,5.17p
+54.2,"Greenland, N.H.",0,NH,E,8.30a,5.17p
 58.1,"Portsmouth, N.H.",1,NH,E,ar 8.43a,ar 5.30p

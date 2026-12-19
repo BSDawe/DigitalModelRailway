@@ -6,12 +6,12 @@
 #train col=3803 num=3803 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 23, April 25, 1948). From Boston 6.33 a.m."
 mile,station,principal,prov,tz,3859,3807,3803
 73.3,"Concord, N.H.",1,NH,E,lv 6.50p,lv 5.20p,lv 9.15a
-85.3,"Contoocook, N.H.",1,NH,E,7.12p,5.45p,9.40a
+85.3,"Contoocook, N.H.",0,NH,E,7.12p,5.45p,9.40a
 92.1,"Warner, N.H.",1,NH,E,7.25p,5.58p,9.53a
 100.7,"Bradford, N.H.",1,NH,E,7.42p,6.15p,10.12a
-107.1,"Newbury, N.H.",1,NH,E,7.57p,6.31p,10.26a
-109.7,"Edgemont, N.H.",1,NH,E,e8.02p,f6.36p,f10.31a
-113.4,"Sunapee, N.H.",1,NH,E,f8.10p,6.45p,10.40a
+107.1,"Newbury, N.H.",0,NH,E,7.57p,6.31p,10.26a
+109.7,"Edgemont, N.H.",0,NH,E,e8.02p,f6.36p,f10.31a
+113.4,"Sunapee, N.H.",0,NH,E,f8.10p,6.45p,10.40a
 116.4,"Newport, N.H.",1,NH,E,8.20p,6.55p,10.51a
 128.1,"Claremont, N.H.",1,NH,E,8.44p,7.25p,11.17a
 130.0,"Claremont Junction, N.H.",1,NH,E,ar 8.50p,ar 7.33p,ar 11.22a

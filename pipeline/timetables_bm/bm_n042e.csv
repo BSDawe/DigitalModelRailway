@@ -3,7 +3,7 @@
 #train col=1104 num=1104 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 42); standing in for 1948 (no schedule in the May 1948 Guide)."
 mile,station,principal,prov,tz,1104
 0.0,"Medford, Mass.",1,MA,E,lv 6.31a
-0.5,"Park Street, Mass.",1,MA,E,6.33a
-0.9,"Glenwood, Mass.",1,MA,E,6.35a
-1.9,"Wellington, Mass.",1,MA,E,6.39a
+0.5,"Park Street, Mass.",0,MA,E,6.33a
+0.9,"Glenwood, Mass.",0,MA,E,6.35a
+1.9,"Wellington, Mass.",0,MA,E,6.39a
 5.1,"Boston, Mass.",1,MA,E,ar 6.47a

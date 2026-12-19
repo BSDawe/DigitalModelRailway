@@ -6,9 +6,29 @@ import importlib.util, os, sys, glob
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def mins(t):
     h, m = t.split('.'); return (int(h) % 12) * 60 + int(m)
+# Where a module marks every row principal (Claude's transcriptions from Table 16 on and the 1949 tables), the principal stations are worked out (Brendan,
+# 19 Dec 2026: the local stops were all shown as major): the table's ends, the towns below, and stations a Guide transcription (t006 - t017) marks principal.
+MAJOR = {'Boston', 'Concord', 'Laconia', 'Lakeport', 'Tilton', 'Plymouth', 'Woodsville', 'Littleton and Bethlehem', 'Whitefield', 'Fabyan-Bretton Woods',
+         'Springfield', 'Holyoke', 'Northampton', 'Greenfield', 'East Northfield', 'Brattleboro', 'Bellows Falls', 'Claremont Junction', 'Claremont', 'Windsor',
+         'White River Jct.', 'Wells River', 'Keene', 'Fitchburg', 'Winchendon', 'Gardner', 'Worcester', 'Peterboro', 'Lowell', 'Lawrence', 'Manchester', 'Portsmouth',
+         'Rockingham', 'Dover', 'Rochester', 'Sanbornville', 'Wolfeboro', 'Conway', 'North Conway', 'Intervale', 'Gloucester', 'Rockport', 'Beverly', 'Salem', 'Lynn',
+         'Swampscott', 'Marblehead', 'Danvers', 'Topsfield', 'Lexington', 'Bedford', 'Stoneham', 'Medford', 'Waltham North', 'Hudson', 'Clinton', 'Lancaster', 'Maynard',
+         'North Bennington', 'Franklin', 'Lebanon', 'Newport', 'Ayer', 'Saugus', 'Winchester', 'Wakefield Junction', 'Derry', 'Lisbon', 'Gorham', 'Lancaster',
+         'Bradford', 'Warner', 'Candia', 'Epping'}
+_BOLD = set()
+def _bold():
+    import csv
+    for f in glob.glob(os.path.join(HERE, 'timetables_bm', 'bm_t0[01]*.csv')):
+        if os.path.basename(f)[3:7] not in ('t006', 't007', 't008', 't011', 't012', 't014', 't017'): continue
+        R = list(csv.reader(l for l in open(f) if not l.startswith('#')))
+        i = R[0].index('principal'); _BOLD.update(r[1] for r in R[1:] if r[i] == '1')
 def gen(path):
     spec = importlib.util.spec_from_file_location('t', path); M = importlib.util.module_from_spec(spec); spec.loader.exec_module(M)
     rows = M.ROWS; names = []
+    if all(r[2] for r in rows) and len(rows) > 3 and os.path.basename(path)[:4] not in ('t006', 't007', 't008', 't011', 't012', 't014', 't017'):
+        if not _BOLD: _bold()
+        ends = {rows[0][1], rows[-1][1]}
+        rows = [(r[0], r[1], 1 if (r[1] in ends or r[1].split(',')[0] in MAJOR or r[1] in ('Troy, N.Y.', 'Berlin, N.H.') or r[1] in _BOLD) else 0, r[3]) for r in rows]
     for r in rows:
         if not names or names[-1][1] != r[1]: names.append(list(r))
     out = {n[1]: {} for n in names}

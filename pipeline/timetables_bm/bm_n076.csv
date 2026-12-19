@@ -9,22 +9,22 @@
 #train col=3159 num=3159 dir=down days="Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 76); standing in for 1948 (no schedule in the May 1948 Guide)."
 mile,station,principal,prov,tz,3105,3107,3109,3111,3117,3159
 0,"Boston, Mass.",1,MA,E,lv 12.16p,lv 12.55p,lv 3.52p,lv 4.17p,lv 4.50p,lv 8.30p
-3.4,"Cambridge, Mass.",1,MA,E,12.24p,1.03p,4.00p,,4.58p,8.38p
-6.4,"Belmont, Mass.",1,MA,E,,,4.06p,4.30p,5.04p,
-7.4,"Waverley, Mass.",1,MA,E,,f1.13p,,4.34p,5.07p,
-8.3,"Clematis Brook, Mass.",1,MA,E,,f1.15p,,4.37p,e5.09p,
+3.4,"Cambridge, Mass.",0,MA,E,12.24p,1.03p,4.00p,,4.58p,8.38p
+6.4,"Belmont, Mass.",0,MA,E,,,4.06p,4.30p,5.04p,
+7.4,"Waverley, Mass.",0,MA,E,,f1.13p,,4.34p,5.07p,
+8.3,"Clematis Brook, Mass.",0,MA,E,,f1.15p,,4.37p,e5.09p,
 9.8,"Waltham North, Mass.",1,MA,E,12.34p,1.18p,4.12p,4.40p,5.12p,8.48p
-10.4,"Waltham Highlands, Mass.",1,MA,E,12.36p,1.20p,4.15p,4.43p,5.15p,8.51p
-12.9,"Weston, Mass.",1,MA,E,12.42p,1.26p,4.21p,4.50p,5.20p,8.57p
-13.7,"Cherry Brook, Mass.",1,MA,E,,f1.28p,,f4.53p,e5.22p,
-15.2,"Tower Hill, Mass.",1,MA,E,,,,e4.56p,e5.25p,
-16.5,"Wayland, Mass.",1,MA,E,12.49p,1.34p,4.27p,4.59p,5.28p,9.05p
-18.6,"East Sudbury, Mass.",1,MA,E,,f1.37p,,f5.02p,e5.32p,
-19.7,"South Sudbury, Mass.",1,MA,E,12.54p,1.40p,4.33p,5.05p,5.35p,9.11p
-23.8,"Ordway, Mass.",1,MA,E,f1.01p,f1.47p,e4.40p,f5.12p,f5.42p,e9.18p
-25.4,"Gleasondale, Mass.",1,MA,E,f1.03p,f1.49p,e4.43p,f5.15p,e5.45p,
+10.4,"Waltham Highlands, Mass.",0,MA,E,12.36p,1.20p,4.15p,4.43p,5.15p,8.51p
+12.9,"Weston, Mass.",0,MA,E,12.42p,1.26p,4.21p,4.50p,5.20p,8.57p
+13.7,"Cherry Brook, Mass.",0,MA,E,,f1.28p,,f4.53p,e5.22p,
+15.2,"Tower Hill, Mass.",0,MA,E,,,,e4.56p,e5.25p,
+16.5,"Wayland, Mass.",0,MA,E,12.49p,1.34p,4.27p,4.59p,5.28p,9.05p
+18.6,"East Sudbury, Mass.",0,MA,E,,f1.37p,,f5.02p,e5.32p,
+19.7,"South Sudbury, Mass.",0,MA,E,12.54p,1.40p,4.33p,5.05p,5.35p,9.11p
+23.8,"Ordway, Mass.",0,MA,E,f1.01p,f1.47p,e4.40p,f5.12p,f5.42p,e9.18p
+25.4,"Gleasondale, Mass.",0,MA,E,f1.03p,f1.49p,e4.43p,f5.15p,e5.45p,
 27.7,"Hudson, Mass.",1,MA,E,1.08p,1.56p,4.52p,5.26p,5.50p,9.26p
-31.4,"Berlin, Mass.",1,MA,E,e1.15p,f2.04p,4.59p,,e5.58p,e9.33p
+31.4,"Berlin, Mass.",0,MA,E,e1.15p,f2.04p,4.59p,,e5.58p,e9.33p
 37.0,"Clinton, Mass.",1,MA,E,ar 1.30p,2.22p,5.13p,ar 5.50p,ar 6.14p,ar 9.48p
-38.3,"Thayer, Mass.",1,MA,E,,e2.25p,5.16p,,,
+38.3,"Thayer, Mass.",0,MA,E,,e2.25p,5.16p,,,
 39.4,"Lancaster, Mass.",1,MA,E,,ar 2.28p,ar 5.19p,,,

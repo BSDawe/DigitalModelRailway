@@ -8,13 +8,13 @@
 #train col=1310 num=1310 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 38); standing in for 1948 (no schedule in the May 1948 Guide)."
 mile,station,principal,prov,tz,1300,1304,1306,1308,1310
 0.0,"Topsfield, Mass.",1,MA,E,,,,lv 6.33a,
-4.0,"Putnamville, Mass.",1,MA,E,,,,6.42a,
+4.0,"Putnamville, Mass.",0,MA,E,,,,6.42a,
 5.6,"Danvers, Mass.",1,MA,E,lv 5.45a,,,6.49a,
-6.1,"Tapleyville, Mass.",1,MA,E,5.49a,,,6.53a,
-6.6,"Collins Street, Mass.",1,MA,E,5.51a,,,6.55a,
-8.7,"West Peabody, Mass.",1,MA,E,5.56a,,,6.59a,
-11.6,"Lynnfield Center, Mass.",1,MA,E,6.02a,,,7.05a,
-13.2,"Lowell Street, Mass.",1,MA,E,6.06a,,,7.09a,
-14.2,"Wakefield Center, Mass.",1,MA,E,6.09a,lv 6.40a,lv 7.01a,7.12a,lv 5.23p
+6.1,"Tapleyville, Mass.",0,MA,E,5.49a,,,6.53a,
+6.6,"Collins Street, Mass.",0,MA,E,5.51a,,,6.55a,
+8.7,"West Peabody, Mass.",0,MA,E,5.56a,,,6.59a,
+11.6,"Lynnfield Center, Mass.",0,MA,E,6.02a,,,7.05a,
+13.2,"Lowell Street, Mass.",0,MA,E,6.06a,,,7.09a,
+14.2,"Wakefield Center, Mass.",0,MA,E,6.09a,lv 6.40a,lv 7.01a,7.12a,lv 5.23p
 14.7,"Wakefield Junction, Mass.",1,MA,E,6.11a,6.43a,7.06a,7.18a,5.26p
 24.1,"Boston, Mass.",1,MA,E,ar 6.43a,ar 7.09a,ar 7.33a,ar 7.36a,ar 6.03p

@@ -7,8 +7,8 @@
 #train col=1557 num=1557 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 37, April 25, 1948). From Boston 4.10 p.m., changing at Lawrence."
 mile,station,principal,prov,tz,1511,1557
 26.0,"Lawrence, Mass.",1,MA,E,lv 5.00p,lv 5.00p
-28.5,"Methuen, Mass.",1,MA,E,5.10p,5.09p
+28.5,"Methuen, Mass.",0,MA,E,5.10p,5.09p
 33.0,"Salem, N.H.",1,NH,E,5.18p,5.18p
-34.8,"Canobie Lake, N.H.",1,NH,E,5.23p,5.23p
+34.8,"Canobie Lake, N.H.",0,NH,E,5.23p,5.23p
 42.0,"Derry, N.H.",1,NH,E,5.40p,5.39p
 53.2,"Manchester, N.H.",1,NH,E,ar 6.00p,ar 6.00p

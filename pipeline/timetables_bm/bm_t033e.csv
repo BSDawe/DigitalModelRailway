@@ -10,15 +10,15 @@ mile,station,principal,prov,tz,2924,2914,2918,2956
 0.0,"Intervale, N.H.",1,NH,E,lv 6.41p,lv 5.50a,lv 1.05p,lv 4.35p
 1.6,"North Conway, N.H.",1,NH,E,6.46p,5.55a,1.12p,4.46p
 6.9,"Conway, N.H.",1,NH,E,6.55p,6.05a,1.26p,4.55p
-13.9,"Madison, N.H.",1,NH,E,,6.14a,1.36p,5.06p
-18.7,"Mt. Whittier, N.H.",1,NH,E,7.14p,6.23a,1.46p,5.14p
-24.3,"Mountainview, N.H.",1,NH,E,,6.33a,2.00p,5.24p
-29.2,"Ossipee, N.H.",1,NH,E,,6.41a,2.08p,5.32p
+13.9,"Madison, N.H.",0,NH,E,,6.14a,1.36p,5.06p
+18.7,"Mt. Whittier, N.H.",0,NH,E,7.14p,6.23a,1.46p,5.14p
+24.3,"Mountainview, N.H.",0,NH,E,,6.33a,2.00p,5.24p
+29.2,"Ossipee, N.H.",0,NH,E,,6.41a,2.08p,5.32p
 42.6,"Sanbornville, N.H.",1,NH,E,ar 7.51p / lv 7.51p,ar 7.05a / lv 7.05a,ar 2.32p / lv 2.32p,ar 5.55p / lv 5.55p
-47.0,"Union, N.H.",1,NH,E,,7.13a,2.41p,6.03p
-52.6,"Milton, N.H.",1,NH,E,,7.22a,2.50p,6.11p
-55.5,"Hayes, N.H.",1,NH,E,,7.27a,2.57p,
+47.0,"Union, N.H.",0,NH,E,,7.13a,2.41p,6.03p
+52.6,"Milton, N.H.",0,NH,E,,7.22a,2.50p,6.11p
+55.5,"Hayes, N.H.",0,NH,E,,7.27a,2.57p,
 60.5,"Rochester, N.H.",1,NH,E,,ar 7.38a / lv 7.38a,ar 3.10p / lv 3.10p,ar 6.26p / lv 6.26p
-67.1,"Somersworth, N.H.",1,NH,E,,7.48a,3.23p,6.41p
+67.1,"Somersworth, N.H.",0,NH,E,,7.48a,3.23p,6.41p
 72.5,"Dover, N.H.",1,NH,E,c8.34p,ar 8.00a,ar 3.34p,ar 6.53p
 139.6,"Boston, Mass.",1,MA,E,ar 9.40p,,,

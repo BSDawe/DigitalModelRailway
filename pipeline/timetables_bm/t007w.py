@@ -56,7 +56,7 @@ T = [
 ('329', '329', 'ex Sun', 'p', 'passenger', '', SRC, W.format('10.30', '11.03', '11.22', '11.45', '12.10')),
 ('3347', '3347', 'ex Sun', 'p', 'passenger', '', SRC, C(0, '10.50 11.02 11.06 11.08 11.13 11.15 z11.21 - 11.26 - 11.34 11.42')),
 ('A1215', 'Train', 'Sat', 'p', 'passenger', '', SRC + ' Additional train: Boston 12.15 p.m. for Winchester Highlands, Saturday only (arrival estimated). No checked baggage.', C(0, '12.15 - - - - - - 12.30')),
-('A0405', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 4.05 p.m. for Woburn (arrival estimated).' + NX, C(0, '4.05 - - - - 4.26')),
+('A0405', '3331', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 4.05 p.m. for Woburn (times between from the B&M April 1949 timetable, No. 3331, the same Boston departure).' + NX, C(0, '4.05 4.16 4.20 4.22 4.28 4.31')),
 ]
 
 # Winchester Highlands (main line) printed after the Woburn loop rows: moved before them so the miles run in order

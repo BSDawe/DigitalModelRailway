@@ -16,9 +16,9 @@ mile,station,principal,prov,tz,732,78,712,72,744,70,728,7060,76
 0.0,"White River Jct., Vt.",1,VT,E,lv 12.45a,lv 3.00a,lv 7.20a,lv 11.15a,lv 1.53p,lv 3.20p,lv 6.10p,lv 6.45p,lv 12.20a
 14.1,"Windsor, Vt.",1,VT,E,,3.23a,7.45a,11.41a,2.25p,,6.47p,7.10p,
 22.0,"Claremont Junction, N.H.",1,NH,E,,3.40a,8.00a,11.55a,2.37p,3.56p,7.01p,7.23p,
-32.1,"Charlestown, N.H.",1,NH,E,,p3.54a,8.18a,12.11p,2.49p,,7.14p,7.38p,
+32.1,"Charlestown, N.H.",0,NH,E,,p3.54a,8.18a,12.11p,2.49p,,7.14p,7.38p,
 39.2,"Bellows Falls, Vt.",1,VT,E,ar 1.42a / lv 1.42a,ar 4.06a / lv 4.18a,ar 8.29a / lv 8.35a,ar 12.22p / lv 12.30p,ar 3.00p / lv 3.05p,ar 4.23p / lv 4.23p,ar 7.25p / lv 7.38p,ar 7.48p / lv 7.53p,
-53.9,"Putney, Vt.",1,VT,E,,,9.02a,12.52p,d3.24p,,f7.57p,,
+53.9,"Putney, Vt.",0,VT,E,,,9.02a,12.52p,d3.24p,,f7.57p,,
 62.9,"Brattleboro, Vt.",1,VT,E,ar 2.15a / lv 2.20a,ar 4.52a / lv 4.58a,ar 9.16a / lv 9.23a,ar 1.05p / lv 1.10p,ar 3.37p / lv 3.42p,ar 4.57p / lv 5.03p,ar 8.10p / lv 8.25p,ar 8.27p / lv 8.32p,ar 1.55a
 73.5,"East Northfield, Mass.",1,MA,E,,p5.14a,9.50a,1.28p,3.57p,ar k5.18p,8.43p,8.47p,
 87.1,"Greenfield, Mass.",1,MA,E,,5.45a,10.30a,2.05p,4.22p,,9.30p,9.10p,

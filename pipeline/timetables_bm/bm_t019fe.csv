@@ -8,7 +8,7 @@ mile,station,principal,prov,tz,70,76
 0.0,"Fabyan-Bretton Woods, N.H.",1,NH,E,lv 12.20p,lv 8.30p
 14.5,"Whitefield, N.H.",1,NH,E,ar 12.50p / lv 12.50p,ar 8.57p / lv 9.05p
 25.8,"Littleton and Bethlehem, N.H.",1,NH,E,1.10p,9.32p
-34.3,"Sugar Hill, N.H.",1,NH,E,1.25p,9.48p
+34.3,"Sugar Hill, N.H.",0,NH,E,1.25p,9.48p
 36.3,"Lisbon, N.H.",1,NH,E,,
-41.8,"Bath, N.H.",1,NH,E,,
+41.8,"Bath, N.H.",0,NH,E,,
 46.3,"Woodsville, N.H.",1,NH,E,ar 1.45p,ar 10.13p

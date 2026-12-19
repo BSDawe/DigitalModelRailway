@@ -7,12 +7,12 @@
 mile,station,principal,prov,tz,1311,1315,1317
 0,"Boston, Mass.",1,MA,E,lv 4.01p,lv 4.28p,lv 4.38p
 9.4,"Wakefield Junction, Mass.",1,MA,E,4.23p,4.49p,5.05p
-9.9,"Wakefield Center, Mass.",1,MA,E,4.29p,4.52p,ar 5.09p
-10.9,"Lowell Street, Mass.",1,MA,E,4.32p,4.55p,
-12.5,"Lynnfield Center, Mass.",1,MA,E,4.36p,4.59p,
-15.4,"West Peabody, Mass.",1,MA,E,4.43p,5.07p,
-17.5,"Collins Street, Mass.",1,MA,E,4.48p,5.12p,
-18.0,"Tapleyville, Mass.",1,MA,E,4.50p,5.14p,
+9.9,"Wakefield Center, Mass.",0,MA,E,4.29p,4.52p,ar 5.09p
+10.9,"Lowell Street, Mass.",0,MA,E,4.32p,4.55p,
+12.5,"Lynnfield Center, Mass.",0,MA,E,4.36p,4.59p,
+15.4,"West Peabody, Mass.",0,MA,E,4.43p,5.07p,
+17.5,"Collins Street, Mass.",0,MA,E,4.48p,5.12p,
+18.0,"Tapleyville, Mass.",0,MA,E,4.50p,5.14p,
 18.5,"Danvers, Mass.",1,MA,E,ar 4.56p,5.20p,
-20.1,"Putnamville, Mass.",1,MA,E,,5.26p,
+20.1,"Putnamville, Mass.",0,MA,E,,5.26p,
 24.1,"Topsfield, Mass.",1,MA,E,,ar 5.34p,

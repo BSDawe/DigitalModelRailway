@@ -55,8 +55,8 @@ T = [
 ('4', '4', 'Mon', 'p', 'passenger', 'Winnipesaukee', SRC + ' Runs July 5 and Sept. 6 only.', E.format('7.00', '7.24', '7.45', '8.05', '8.40')),
 ('24', '24', 'ex Sun', 'p', 'passenger', '', SRC, C(0, '7.20 7.53 8.18 - 8.52 - - - - - - - 9.15 - - 9.30')),
 ('3346', '3346', 'ex Sun', 'p', 'passenger', '', SRC, C(7, '9.11 - - 9.23 9.25 9.29 - 9.35 9.47')),
-('A0753', 'Train', D, 'a', 'passenger', '', SRC + ' Additional train: Woburn 7.53 a.m. for Boston, daily except Saturday and Sunday (arrival estimated).' + NX, C(10, '7.53 - - - - 8.18')),
-('A0500', 'Train', X, 'p', 'passenger', '', SRC + ' Additional train: Woburn 5.00 p.m. for Boston (arrival estimated).' + NX + NB, C(10, '5.00 - - - - 5.25')),
+('A0753', '3316', D, 'a', 'passenger', '', SRC + ' Additional train: Woburn 7.53 a.m. for Boston, daily except Saturday and Sunday (times on from the B&M April 1949 timetable, No. 3316, the same Woburn departure).' + NX, C(10, '7.53 7.55 8.00 8.02 8.06 8.17')),
+('A0500', '3338', X, 'p', 'passenger', '', SRC + ' Additional train: Woburn 5.00 p.m. for Boston (times on from the B&M April 1949 timetable, No. 3338, the same Woburn departure).' + NX + NB, C(10, '5.00 5.02 5.07 5.09 5.13 5.24')),
 ]
 
 # Winchester Highlands (main line) printed before the Woburn loop rows: moved after them so the miles run in order

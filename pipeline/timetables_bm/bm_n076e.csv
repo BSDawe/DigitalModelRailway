@@ -8,22 +8,22 @@
 #train col=3160 num=3160 dir=down days="Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 76); standing in for 1948 (no schedule in the May 1948 Guide)."
 mile,station,principal,prov,tz,3100,3104,3106,3112,3160
 0.0,"Lancaster, Mass.",1,MA,E,,,lv 6.50a,,
-1.1,"Thayer, Mass.",1,MA,E,,,6.53a,,
+1.1,"Thayer, Mass.",0,MA,E,,,6.53a,,
 2.4,"Clinton, Mass.",1,MA,E,lv 5.18a,lv 6.10a,6.56a,lv 8.43a,lv 6.11p
-8.0,"Berlin, Mass.",1,MA,E,f5.29a,6.23a,,f8.54a,f6.28p
+8.0,"Berlin, Mass.",0,MA,E,f5.29a,6.23a,,f8.54a,f6.28p
 11.7,"Hudson, Mass.",1,MA,E,5.36a,6.31a,7.18a,9.02a,6.36p
-14.0,"Gleasondale, Mass.",1,MA,E,f5.40a,f6.35a,,f9.05a,f6.41p
-15.6,"Ordway, Mass.",1,MA,E,f5.43a,f6.38a,,f9.08a,f6.44p
-19.7,"South Sudbury, Mass.",1,MA,E,5.49a,6.45a,7.30a,9.16a,6.50p
-20.8,"East Sudbury, Mass.",1,MA,E,f5.52a,f6.48a,,,f6.53p
-22.9,"Wayland, Mass.",1,MA,E,5.56a,6.52a,7.35a,9.21a,6.57p
-24.2,"Tower Hill, Mass.",1,MA,E,,f6.55a,7.38a,,
-25.7,"Cherry Brook, Mass.",1,MA,E,,f6.58a,,f9.27a,
-26.5,"Weston, Mass.",1,MA,E,6.03a,7.01a,7.43a,9.29a,7.04p
-29.0,"Waltham Highlands, Mass.",1,MA,E,6.07a,7.06a,7.48a,9.33a,7.08p
+14.0,"Gleasondale, Mass.",0,MA,E,f5.40a,f6.35a,,f9.05a,f6.41p
+15.6,"Ordway, Mass.",0,MA,E,f5.43a,f6.38a,,f9.08a,f6.44p
+19.7,"South Sudbury, Mass.",0,MA,E,5.49a,6.45a,7.30a,9.16a,6.50p
+20.8,"East Sudbury, Mass.",0,MA,E,f5.52a,f6.48a,,,f6.53p
+22.9,"Wayland, Mass.",0,MA,E,5.56a,6.52a,7.35a,9.21a,6.57p
+24.2,"Tower Hill, Mass.",0,MA,E,,f6.55a,7.38a,,
+25.7,"Cherry Brook, Mass.",0,MA,E,,f6.58a,,f9.27a,
+26.5,"Weston, Mass.",0,MA,E,6.03a,7.01a,7.43a,9.29a,7.04p
+29.0,"Waltham Highlands, Mass.",0,MA,E,6.07a,7.06a,7.48a,9.33a,7.08p
 29.6,"Waltham North, Mass.",1,MA,E,6.09a,7.08a,7.50a,9.35a,7.10p
-31.1,"Clematis Brook, Mass.",1,MA,E,v6.12a,7.11a,,,
-32.0,"Waverley, Mass.",1,MA,E,6.14a,,,f9.40a,7.15p
-33.0,"Belmont, Mass.",1,MA,E,,7.15a,7.56a,,
-36.0,"Cambridge, Mass.",1,MA,E,6.21a,7.22a,8.02a,9.47a,7.22p
+31.1,"Clematis Brook, Mass.",0,MA,E,v6.12a,7.11a,,,
+32.0,"Waverley, Mass.",0,MA,E,6.14a,,,f9.40a,7.15p
+33.0,"Belmont, Mass.",0,MA,E,,7.15a,7.56a,,
+36.0,"Cambridge, Mass.",0,MA,E,6.21a,7.22a,8.02a,9.47a,7.22p
 39.4,"Boston, Mass.",1,MA,E,ar 6.29a,ar 7.30a,ar 8.10a,ar 9.55a,ar 7.30p

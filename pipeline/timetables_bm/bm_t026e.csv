@@ -5,8 +5,8 @@
 #train col=5609 num=5609 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 26, April 25, 1948). From Montreal 8.55 a.m. by the Rutland; on to New York (NYC from Troy)."
 mile,station,principal,prov,tz,5603,5609
 0.0,"North Bennington, Vt.",1,VT,E,lv 2.05a,lv 3.10p
-1.9,"White Creek, N.Y.",1,NY,E,,
-6.0,"North Hoosick, N.Y.",1,NY,E,,f3.20p
-6.9,"Hoosick Junction, N.Y.",1,NY,E,,
+1.9,"White Creek, N.Y.",0,NY,E,,
+6.0,"North Hoosick, N.Y.",0,NY,E,,f3.20p
+6.9,"Hoosick Junction, N.Y.",0,NY,E,,
 9.5,"Eagle Bridge, N.Y.",1,NY,E,,3.26p
 32.3,"Troy, N.Y.",1,NY,E,ar 2.55a,ar 4.00p

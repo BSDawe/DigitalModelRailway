@@ -4,9 +4,9 @@
 #train col=6051 num=6051 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948)."
 mile,station,principal,prov,tz,6051
 166.9,"Woodsville, N.H.",1,NH,E,lv 12.40p
-171.4,"Bath, N.H.",1,NH,E,
+171.4,"Bath, N.H.",0,NH,E,
 176.9,"Lisbon, N.H.",1,NH,E,1.01p
-178.9,"Sugar Hill, N.H.",1,NH,E,f1.06p
+178.9,"Sugar Hill, N.H.",0,NH,E,f1.06p
 187.4,"Littleton and Bethlehem, N.H.",1,NH,E,1.28p
 198.7,"Whitefield, N.H.",1,NH,E,1.50p
 213.3,"Lancaster, N.H.",1,NH,E,ar 2.25p

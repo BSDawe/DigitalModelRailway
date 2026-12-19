@@ -10,14 +10,14 @@
 #train col=Train num=Train dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
 mile,station,principal,prov,tz,325,7055,71,75,777,Train
 123.2,"White River Jct., Vt.",1,VT,E,lv 12.30a,lv 7.15p,lv 4.00a,lv 2.45p,lv 3.20p,lv 6.20a
-127.3,"Norwich-Hanover, Vt.",1,VT,E,,f7.24p,,,3.29p,6.30a
-132.7,"Kendall, Vt.",1,VT,E,,,,,3.36p,f6.37a
-137.3,"Thetford, Vt.",1,VT,E,,f7.38p,,,3.43p,6.44a
-139.5,"Northboro, Vt.",1,VT,E,,f7.43p,,,f3.48p,6.49a
-141.8,"Ely, Vt.",1,VT,E,,,,,3.53p,6.54a
-144.6,"Fairlee, Vt.",1,VT,E,,f7.55p,,3.20p,4.00p,7.03a
+127.3,"Norwich-Hanover, Vt.",0,VT,E,,f7.24p,,,3.29p,6.30a
+132.7,"Kendall, Vt.",0,VT,E,,,,,3.36p,f6.37a
+137.3,"Thetford, Vt.",0,VT,E,,f7.38p,,,3.43p,6.44a
+139.5,"Northboro, Vt.",0,VT,E,,f7.43p,,,f3.48p,6.49a
+141.8,"Ely, Vt.",0,VT,E,,,,,3.53p,6.54a
+144.6,"Fairlee, Vt.",0,VT,E,,f7.55p,,3.20p,4.00p,7.03a
 151.5,"Bradford, Vt.",1,VT,E,f1.12a,f8.07p,,,4.17p,7.21a
-155.4,"Conicut, Vt.",1,VT,E,,,,,f4.23p,f7.27a
-158.4,"Newbury, Vt.",1,VT,E,,f8.19p,,3.36p,x4.29p,7.34a
+155.4,"Conicut, Vt.",0,VT,E,,,,,f4.23p,f7.27a
+158.4,"Newbury, Vt.",0,VT,E,,f8.19p,,3.36p,x4.29p,7.34a
 163.6,"Wells River, Vt.",1,VT,E,ar 1.40a,,,,,
 163.9,"Woodsville, N.H.",1,NH,E,,ar 8.30p,ar 5.10a,ar 3.50p,ar 4.40p,ar 7.45a

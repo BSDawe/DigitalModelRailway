@@ -9,11 +9,11 @@
 mile,station,principal,prov,tz,302,310,320,332,3008
 0.0,"White River Jct., Vt.",1,VT,E,lv 3.00a,lv 6.05a,lv 11.05a,lv 1.50p,lv 5.25p
 4.6,"Lebanon, N.H.",1,NH,E,3.20a,6.21a,11.20a,2.05p,5.37p
-11.2,"Enfield, N.H.",1,NH,E,,6.34a,11.32a,2.19p,5.48p
-18.0,"Canaan, N.H.",1,NH,E,3.47a,6.47a,11.44a,2.42p,6.00p
-31.2,"Danbury, N.H.",1,NH,E,,7.08a,12.03p,,6.22p
-38.6,"Potter Place, N.H.",1,NH,E,4.16a,7.23a,12.17p,3.10p,6.35p
-40.4,"Andover, N.H.",1,NH,E,,7.28a,12.21p,,
+11.2,"Enfield, N.H.",0,NH,E,,6.34a,11.32a,2.19p,5.48p
+18.0,"Canaan, N.H.",0,NH,E,3.47a,6.47a,11.44a,2.42p,6.00p
+31.2,"Danbury, N.H.",0,NH,E,,7.08a,12.03p,,6.22p
+38.6,"Potter Place, N.H.",0,NH,E,4.16a,7.23a,12.17p,3.10p,6.35p
+40.4,"Andover, N.H.",0,NH,E,,7.28a,12.21p,,
 50.9,"Franklin, N.H.",1,NH,E,4.35a,7.46a,12.40p,3.30p,6.55p
-63.0,"Penacook, N.H.",1,NH,E,,8.04a,,,
+63.0,"Penacook, N.H.",0,NH,E,,8.04a,,,
 69.6,"Concord, N.H.",1,NH,E,ar 5.00a,ar 8.15a,ar 1.05p,ar 3.53p,ar 7.20p

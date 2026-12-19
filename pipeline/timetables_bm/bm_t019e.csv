@@ -10,15 +10,15 @@
 #train col=4 num=4 dir=down days="Mon,Sun" kind=passenger name="Winnipesaukee" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). Runs Sundays June 20 - Sept. 5, also July 5 and Sept. 6."
 mile,station,principal,prov,tz,402,404,20,4308,26,4
 0.0,"Woodsville, N.H.",1,NH,E,lv 5.10a,,lv 1.55p,lv 4.10p,lv 4.35p,
-11.3,"Pike, N.H.",1,NH,E,5.33a,,,4.33p,,
-18.2,"Glencliff, N.H.",1,NH,E,5.48a,,,4.48p,,
-23.0,"Warren, N.H.",1,NH,E,5.58a,,d2.35p,4.58p,e5.17p,
-26.7,"Wentworth, N.H.",1,NH,E,6.06a,,,f5.05p,e5.23p,
-34.6,"Rumney, N.H.",1,NH,E,6.20a,,,5.22p,5.36p,
+11.3,"Pike, N.H.",0,NH,E,5.33a,,,4.33p,,
+18.2,"Glencliff, N.H.",0,NH,E,5.48a,,,4.48p,,
+23.0,"Warren, N.H.",0,NH,E,5.58a,,d2.35p,4.58p,e5.17p,
+26.7,"Wentworth, N.H.",0,NH,E,6.06a,,,f5.05p,e5.23p,
+34.6,"Rumney, N.H.",0,NH,E,6.20a,,,5.22p,5.36p,
 42.3,"Plymouth, N.H.",1,NH,E,ar 6.40a / lv 6.45a,lv 11.30a,ar 3.05p / lv 3.10p,ar 5.35p / lv 5.40p,ar 5.49p / lv 6.00p,lv 5.30p
-47.8,"Ashland, N.H.",1,NH,E,6.55a,11.40a,3.20p,5.50p,6.10p,5.40p
-55.9,"Meredith, N.H.",1,NH,E,7.09a,11.54a,3.35p,6.05p,6.25p,5.53p
-59.8,"Weirs, N.H.",1,NH,E,7.17a,12.01p,b3.42p,y6.13p,6.32p,6.01p
+47.8,"Ashland, N.H.",0,NH,E,6.55a,11.40a,3.20p,5.50p,6.10p,5.40p
+55.9,"Meredith, N.H.",0,NH,E,7.09a,11.54a,3.35p,6.05p,6.25p,5.53p
+59.8,"Weirs, N.H.",0,NH,E,7.17a,12.01p,b3.42p,y6.13p,6.32p,6.01p
 64.6,"Lakeport, N.H.",1,NH,E,7.25a,12.08p,,,,
 66.0,"Laconia, N.H.",1,NH,E,7.30a,12.14p,3.55p,6.26p,6.43p,6.12p
 75.2,"Tilton, N.H.",1,NH,E,7.49a,12.30p,4.12p,6.41p,6.57p,6.26p

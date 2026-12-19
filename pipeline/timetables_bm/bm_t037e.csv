@@ -7,8 +7,8 @@
 mile,station,principal,prov,tz,1500,1502,1556
 0,"Manchester, N.H.",1,NH,E,lv 5.40a,,lv 6.55p
 11.2,"Derry, N.H.",1,NH,E,,lv 6.10a,7.17p
-18.4,"Canobie Lake, N.H.",1,NH,E,,6.24a,7.32p
+18.4,"Canobie Lake, N.H.",0,NH,E,,6.24a,7.32p
 20.2,"Salem, N.H.",1,NH,E,,6.29a,7.37p
-24.7,"Methuen, Mass.",1,MA,E,6.05a,6.37a,7.47p
+24.7,"Methuen, Mass.",0,MA,E,6.05a,6.37a,7.47p
 27.2,"Lawrence, Mass.",1,MA,E,ar 6.13a,6.45a,ar 7.55p
 53.2,"Boston, Mass.",1,MA,E,,ar 7.40a,

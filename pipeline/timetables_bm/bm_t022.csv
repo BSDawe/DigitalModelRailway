@@ -9,12 +9,12 @@
 #train col=305 num=305 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 22, April 25, 1948). From Boston 8.00 a.m. with No. 5 (Table 7)."
 mile,station,principal,prov,tz,3005,325,313,307,305
 73.3,"Concord, N.H.",1,NH,E,lv 9.50a,lv 9.45p,lv 5.17p,lv 1.20p,lv 10.00a
-79.9,"Penacook, N.H.",1,NH,E,,,5.26p,,v10.09a
+79.9,"Penacook, N.H.",0,NH,E,,,5.26p,,v10.09a
 92.0,"Franklin, N.H.",1,NH,E,10.15a,10.13p,5.47p,1.45p,10.34a
-102.5,"Andover, N.H.",1,NH,E,,,y6.04p,,f10.52a
-104.3,"Potter Place, N.H.",1,NH,E,10.35a,,6.09p,w2.04p,11.01a
-111.7,"Danbury, N.H.",1,NH,E,,,y6.22p,,f11.14a
-124.9,"Canaan, N.H.",1,NH,E,11.00a,q11.08p,6.43p,,11.37a
-131.7,"Enfield, N.H.",1,NH,E,,,6.55p,,11.56a
+102.5,"Andover, N.H.",0,NH,E,,,y6.04p,,f10.52a
+104.3,"Potter Place, N.H.",0,NH,E,10.35a,,6.09p,w2.04p,11.01a
+111.7,"Danbury, N.H.",0,NH,E,,,y6.22p,,f11.14a
+124.9,"Canaan, N.H.",0,NH,E,11.00a,q11.08p,6.43p,,11.37a
+131.7,"Enfield, N.H.",0,NH,E,,,6.55p,,11.56a
 138.3,"Lebanon, N.H.",1,NH,E,11.19a,11.28p,7.07p,x2.49p,12.10p
 142.9,"White River Jct., Vt.",1,VT,E,ar 11.30a,ar 11.45p,ar 7.20p,ar 3.05p,ar 12.25p

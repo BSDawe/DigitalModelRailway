@@ -6,19 +6,19 @@
 #train col=2112 num=2112 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 41); standing in for 1948 (no schedule in the May 1948 Guide)."
 mile,station,principal,prov,tz,2106,2110,2112
 0.0,"Lynn, Mass.",1,MA,E,lv 5.47a,lv 6.21a,lv 6.58a
-1.7,"Lynn Common, Mass.",1,MA,E,5.52a,6.25a,7.02a
-2.3,"Raddin, Mass.",1,MA,E,5.54a,6.27a,7.04a
-2.9,"East Saugus, Mass.",1,MA,E,5.56a,6.29a,7.06a
+1.7,"Lynn Common, Mass.",0,MA,E,5.52a,6.25a,7.02a
+2.3,"Raddin, Mass.",0,MA,E,5.54a,6.27a,7.04a
+2.9,"East Saugus, Mass.",0,MA,E,5.56a,6.29a,7.06a
 3.9,"Saugus, Mass.",1,MA,E,5.59a,6.31a,7.09a
-4.6,"Pleasant Hill, Mass.",1,MA,E,6.01a,6.34a,7.12a
-5.1,"Cliftondale, Mass.",1,MA,E,6.03a,6.36a,7.14a
-5.6,"Franklin Park, Mass.",1,MA,E,6.05a,6.38a,7.16a
-6.4,"Linden, Mass.",1,MA,E,6.08a,6.41a,7.18a
-7.2,"Broadway, Mass.",1,MA,E,6.10a,6.43a,7.20a
-7.5,"Maplewood, Mass.",1,MA,E,6.12a,6.45a,7.22a
-8.1,"Faulkner, Mass.",1,MA,E,6.14a,6.47a,7.24a
-8.6,"Malden East, Mass.",1,MA,E,6.16a,6.49a,7.26a
-9.4,"Bell Rock, Mass.",1,MA,E,6.18a,6.51a,7.28a
-9.8,"West Everett, Mass.",1,MA,E,6.20a,6.53a,7.30a
-10.3,"West Street, Mass.",1,MA,E,6.22a,6.55a,7.33a
+4.6,"Pleasant Hill, Mass.",0,MA,E,6.01a,6.34a,7.12a
+5.1,"Cliftondale, Mass.",0,MA,E,6.03a,6.36a,7.14a
+5.6,"Franklin Park, Mass.",0,MA,E,6.05a,6.38a,7.16a
+6.4,"Linden, Mass.",0,MA,E,6.08a,6.41a,7.18a
+7.2,"Broadway, Mass.",0,MA,E,6.10a,6.43a,7.20a
+7.5,"Maplewood, Mass.",0,MA,E,6.12a,6.45a,7.22a
+8.1,"Faulkner, Mass.",0,MA,E,6.14a,6.47a,7.24a
+8.6,"Malden East, Mass.",0,MA,E,6.16a,6.49a,7.26a
+9.4,"Bell Rock, Mass.",0,MA,E,6.18a,6.51a,7.28a
+9.8,"West Everett, Mass.",0,MA,E,6.20a,6.53a,7.30a
+10.3,"West Street, Mass.",0,MA,E,6.22a,6.55a,7.33a
 13.5,"Boston, Mass.",1,MA,E,ar 6.29a,ar 7.04a,ar 7.40a

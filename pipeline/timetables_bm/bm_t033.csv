@@ -10,16 +10,16 @@
 mile,station,principal,prov,tz,2951,2909,2917,2915,2907
 0,"Boston, Mass.",1,MA,E,lv 8.00a,lv 11.15a,,,
 67.1,"Dover, N.H.",1,NH,E,,,lv 5.45p,lv 2.05p,lv 9.20a
-72.5,"Somersworth, N.H.",1,NH,E,,,5.57p,2.16p,9.32a
+72.5,"Somersworth, N.H.",0,NH,E,,,5.57p,2.16p,9.32a
 79.1,"Rochester, N.H.",1,NH,E,,,ar 6.12p / lv 6.12p,ar 2.31p / lv 2.31p,ar 9.48a / lv 9.48a
-84.1,"Hayes, N.H.",1,NH,E,,,6.20p,f2.39p,9.56a
-87.0,"Milton, N.H.",1,NH,E,,,6.28p,2.47p,10.01a
-92.6,"Union, N.H.",1,NH,E,,,6.37p,3.02p,10.10a
+84.1,"Hayes, N.H.",0,NH,E,,,6.20p,f2.39p,9.56a
+87.0,"Milton, N.H.",0,NH,E,,,6.28p,2.47p,10.01a
+92.6,"Union, N.H.",0,NH,E,,,6.37p,3.02p,10.10a
 97.0,"Sanbornville, N.H.",1,NH,E,ar 9.51a / lv 9.51a,ar 1.06p / lv 1.06p,ar 6.47p / lv 6.47p,ar 3.11p / lv 3.11p,ar 10.21a / lv 10.21a
-110.4,"Ossipee, N.H.",1,NH,E,,,7.09p,3.33p,10.44a
-115.3,"Mountainview, N.H.",1,NH,E,,,7.22p,3.41p,10.52a
-120.9,"Mt. Whittier, N.H.",1,NH,E,10.31a,1.46p,7.34p,3.52p,11.04a
-125.7,"Madison, N.H.",1,NH,E,,,7.43p,4.00p,11.13a
+110.4,"Ossipee, N.H.",0,NH,E,,,7.09p,3.33p,10.44a
+115.3,"Mountainview, N.H.",0,NH,E,,,7.22p,3.41p,10.52a
+120.9,"Mt. Whittier, N.H.",0,NH,E,10.31a,1.46p,7.34p,3.52p,11.04a
+125.7,"Madison, N.H.",0,NH,E,,,7.43p,4.00p,11.13a
 132.7,"Conway, N.H.",1,NH,E,10.49a,2.04p,7.54p,4.11p,11.25a
 138.0,"North Conway, N.H.",1,NH,E,11.00a,2.15p,8.04p,4.21p,11.35a
 139.6,"Intervale, N.H.",1,NH,E,ar 11.05a,ar 2.20p,ar 8.09p,ar 4.25p,ar 11.39a

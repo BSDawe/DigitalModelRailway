@@ -4,10 +4,10 @@
 #train col=3605 num=3605 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 38, April 25, 1948). Connection on to Concord, 9.30 p.m."
 mile,station,principal,prov,tz,3601,3605
 0,"Portsmouth, N.H.",1,NH,E,lv 7.10a,lv 4.12p
-3.9,"Greenland, N.H.",1,NH,E,7.20a,4.22p
+3.9,"Greenland, N.H.",0,NH,E,7.20a,4.22p
 9.9,"Rockingham, N.H.",1,NH,E,ar 7.34a / lv 8.15a,ar 4.33p / lv 5.01p
 17.2,"Epping, N.H.",1,NH,E,8.28a,5.15p
-22.9,"Raymond, N.H.",1,NH,E,8.40a,5.26p
+22.9,"Raymond, N.H.",0,NH,E,8.40a,5.26p
 29.1,"Candia, N.H.",1,NH,E,8.54a,f5.38p
 40.4,"Manchester, N.H.",1,NH,E,9.19a,ar 6.02p
 58.1,"Concord, N.H.",1,NH,E,ar 9.50a,

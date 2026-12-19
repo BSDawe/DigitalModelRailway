@@ -13,11 +13,11 @@
 mile,station,principal,prov,tz,5502,5502s,5504,5506,5550,5508,5512,5510
 0.0,"White River Jct., Vt.",1,VT,E,,lv 3.00a,lv 3.00a,lv 6.00a,,lv 11.15a,lv 1.50p,lv 1.50p
 39.2,"Bellows Falls, Vt.",1,VT,E,lv 3.50a,ar 4.06a / lv 4.20a,ar 4.06a / lv 5.55a,ar 6.54a / lv 7.00a,lv 8.40a,ar 12.22p / lv 12.35p,ar 2.57p / lv 3.05p,ar 2.57p / lv 3.05p
-43.2,"Walpole, N.H.",1,NH,E,,,6.02a,,8.47a,f12.43p,,3.12p
+43.2,"Walpole, N.H.",0,NH,E,,,6.02a,,8.47a,f12.43p,,3.12p
 61.7,"Keene, N.H.",1,NH,E,4.31a,5.02a,6.38a,7.31a,9.18a,1.17p,3.44p,3.46p
-71.4,"Troy, N.H.",1,NH,E,f4.50a,f5.31a,6.55a,,f9.35a,1.36p,f4.01p,4.05p
-76.7,"Fitzwilliam, N.H.",1,NH,E,5.00a,f5.41a,7.05a,,9.44a,1.46p,f4.11p,4.15p
+71.4,"Troy, N.H.",0,NH,E,f4.50a,f5.31a,6.55a,,f9.35a,1.36p,f4.01p,4.05p
+76.7,"Fitzwilliam, N.H.",0,NH,E,5.00a,f5.41a,7.05a,,9.44a,1.46p,f4.11p,4.15p
 85.1,"Winchendon, Mass.",1,MA,E,5.14a,5.55a,7.23a,8.03a,10.05a,2.02p,4.25p,4.31p
-93.1,"South Ashburnham, Mass.",1,MA,E,f5.27a,,ar 7.35a,,ar 10.15a,ar 2.15p,,
+93.1,"South Ashburnham, Mass.",0,MA,E,f5.27a,,ar 7.35a,,ar 10.15a,ar 2.15p,,
 103.4,"Fitchburg, Mass.",1,MA,E,5.42a,ar 6.22a,,8.27a,,,ar 4.51p,ar 4.55p
 153.0,"Boston, Mass.",1,MA,E,ar 7.45a,,,ar 9.25a,,,,

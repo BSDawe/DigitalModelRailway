@@ -4,10 +4,10 @@
 #train col=8111 num=8111 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 27, April 25, 1948)."
 mile,station,principal,prov,tz,8159,8111
 0,"Worcester, Mass.",1,MA,E,lv 8.20a,lv 8.00a
-15.9,"Princeton, Mass.",1,MA,E,f8.56a,8.38a
-20.0,"Hubbardston, Mass.",1,MA,E,9.05a,8.48a
+15.9,"Princeton, Mass.",0,MA,E,f8.56a,8.38a
+20.0,"Hubbardston, Mass.",0,MA,E,9.05a,8.48a
 26.2,"Gardner, Mass.",1,MA,E,ar 9.17a / lv 9.21a,ar 9.00a / lv 9.15a
-27.2,"Heywood, Mass.",1,MA,E,9.24a,9.18a
+27.2,"Heywood, Mass.",0,MA,E,9.24a,9.18a
 36.0,"Winchendon, Mass.",1,MA,E,ar 9.45a / lv 9.53a,ar 9.39a / lv 9.53a
-45.4,"East Jaffrey, N.H.",1,NH,E,10.18a,10.20a
+45.4,"East Jaffrey, N.H.",0,NH,E,10.18a,10.20a
 51.9,"Peterboro, N.H.",1,NH,E,ar 10.35a,ar 10.38a

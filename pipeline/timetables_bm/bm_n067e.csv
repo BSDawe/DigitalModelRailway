@@ -6,8 +6,8 @@
 #train col=3408 num=3408 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 67); standing in for 1948 (no schedule in the May 1948 Guide). On to Boston from Winchester (Guide Table 7)."
 mile,station,principal,prov,tz,3404,3408
 0,"Stoneham, Mass.",1,MA,E,lv 6.17a,lv 6.47a
-0.3,"Pleasant Street, Mass.",1,MA,E,f6.20a,f6.49a
-0.7,"Farm Hill, Mass.",1,MA,E,6.22a,6.51a
-1.1,"Lindenwood, Mass.",1,MA,E,6.24a,6.53a
-2.2,"Grape Street, Mass.",1,MA,E,6.26a,6.56a
+0.3,"Pleasant Street, Mass.",0,MA,E,f6.20a,f6.49a
+0.7,"Farm Hill, Mass.",0,MA,E,6.22a,6.51a
+1.1,"Lindenwood, Mass.",0,MA,E,6.24a,6.53a
+2.2,"Grape Street, Mass.",0,MA,E,6.26a,6.56a
 4.3,"Winchester, Mass.",1,MA,E,ar 6.33a,ar 7.04a
