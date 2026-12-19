@@ -95,6 +95,20 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far. (8) Macon - Atlanta trains (separate since V419) unnumbered: their C. of Ga. numbers wanted.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
+  - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
+    14, 17. Still to transcribe: 16 (Connecticut River: overlaps the CV / NH trains on the map), 19 - 23, 25 - 28, 30, 33, 36 - 38.
+  - Track: Brendan's Mississippi Rails Boston__Maine.kmz (private repo traces/bm/; folders B&M, Connecticut River, Fitchburg, Concord & Montreal, Boston & Lowell, Eastern,
+    Boston area): covers the Fitchburg line, the Eastern Route, the Woburn loop, Danvers, Marblehead, Gloucester, the branches. Import not written yet.
+  - B&M public timetable, April 24, 1949 (from Wikipedia / Wikimedia Commons: credit so; private repo scans/bm_1949_04/, 20-page PDF, no text layer): its own table numbers.
+    For the lines the Guide does not print (the Guide's Tables 39 - 51 list): 1949 Tables 14 Amesbury, 15 Portsmouth - York Beach, 33 North Berwick - Sanford, 36 Portsmouth -
+    Dover, 37 Boston - Danvers via Salem, 38 Boston - Danvers - Topsfield via Wakefield Jct., 39 Marblehead, 41 Saugus, 44 Wolfeboro, 46 Portsmouth - Dover - Concord, 47
+    Medford, 49 Swampscott, 51 Lakeport, 54 Suncook Valley, 60 - 62, 65 Ayer - Nashua, 66 Lexington, 67 Stoneham, 76 Boston - Lancaster, 77 South Acton - Maynard, 78 Hoosac
+    Tunnel - Wilmington, 83 Boston and Waltham (page sheet: /tmp only; render pages with pdftoppm -r 150).
+  - Overlaps to settle before building: MEC through trains (Kennebec 11/12, Flying Yankee 15/16, Pine Tree 19/14, Penobscot 27/22, Gull 23/8, Nos. 21, 25 ...) already drawn
+    Boston - Portland by the MEC build; CV Ambassador 307 / 332 and CP 209 - 214 Montreal - Boston via Concord and Lowell; the Mountaineer (mec_mt). Plan: B&M tables give the
+    Boston legs with stops, joined to the MEC / CV / CP pieces (real_ends JOINT); show Brendan the list first.
+  - Readings: T6 No. 54 Millers Falls f10.23 - Orange 10.29 (11 mi in 6 min) as printed; T11 No. 21 North Berwick a7.57 - Wells n8.04; T14 No. 2420 Peabody 5.41 - Salem 6.29.
 - [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):
   39 Boston - Medford (5.1 mi); 40 Boston - Maynard (27.3); 41 Boston - Bedford (14.8); 42 Nashua - Milford (11.8), Peterboro (39.5) and Keene (56.8); 43 Boston - Gleasondale
   (25.4), Hudson (27.7), (Marlboro 31.1, freight only) to Lancaster (39.4); 44 Boston - Stoneham (12.1); 45 Boston - Danvers (18.5) and Topsfield (24.1); 46 Boston - Salem (16.3)
