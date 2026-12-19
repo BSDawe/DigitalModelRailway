@@ -59,3 +59,8 @@ T = [
 ('A0430', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 4.30 p.m. for Winchester Highlands (arrival estimated).' + NX, C(0, '4.30 - - - - - - 4.45')),
 ('A0500', 'Train', D, 'p', 'passenger', '', SRC + ' Additional train: Boston 5.00 p.m. for Winchester Highlands, daily except Saturday and Sunday (arrival estimated).' + NX, C(0, '5.00 - - - - - - 5.15')),
 ]
+
+# Winchester Highlands (main line) printed after the Woburn loop rows: moved before them so the miles run in order
+_O = [0, 1, 2, 3, 7, 4, 5, 6] + list(range(8, len(_N)))
+ROWS = [ROWS[i] for i in _O]
+T = [t[:7] + (' '.join(t[7].split()[i] for i in _O),) for t in T]

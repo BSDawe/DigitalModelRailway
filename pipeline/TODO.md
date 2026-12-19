@@ -98,8 +98,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
     14, 17. Still to transcribe: 16 (Connecticut River: overlaps the CV / NH trains on the map), 19 - 23, 25 - 28, 30, 33, 36 - 38.
-  - Track: Brendan's Mississippi Rails Boston__Maine.kmz (private repo traces/bm/; folders B&M, Connecticut River, Fitchburg, Concord & Montreal, Boston & Lowell, Eastern,
-    Boston area): covers the Fitchburg line, the Eastern Route, the Woburn loop, Danvers, Marblehead, Gloucester, the branches. Import not written yet.
+  - First build in Version 420 (bm_build, 16 lines, all on track): the trains of those tables not already drawn by other builds (the SKIP lists in bm_build.py).
+  - Track: Brendan's Mississippi Rails Boston__Maine.kmz (private repo traces/bm/), imported by tools/bm_import.py. Claude's joins in bm_build: Hoosick Falls (the two
+    trace pieces) and the trace's Troy end to Troy Union Station (330 m); Troy - Albany over the NYC's route (owner none). Claude's station points: Salem, Peabody, Wakefield
+    (Wakefield otherwise snapped to the Danvers branch). Check: Danversport by mileage (where was it?); Troy - Albany drawn over the NYC (east side, Maiden Lane bridge)
+    though the B&M may have run the D&H west side (the D&H trace does not reach the Albany Union Station point).
   - B&M public timetable, April 24, 1949 (from Wikipedia / Wikimedia Commons: credit so; private repo scans/bm_1949_04/, 20-page PDF, no text layer): its own table numbers.
     For the lines the Guide does not print (the Guide's Tables 39 - 51 list): 1949 Tables 14 Amesbury, 15 Portsmouth - York Beach, 33 North Berwick - Sanford, 36 Portsmouth -
     Dover, 37 Boston - Danvers via Salem, 38 Boston - Danvers - Topsfield via Wakefield Jct., 39 Marblehead, 41 Saugus, 44 Wolfeboro, 46 Portsmouth - Dover - Concord, 47

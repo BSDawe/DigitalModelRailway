@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 419). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 420). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -108,6 +108,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `icsub_build` | icsub01main, icsub02sc, icsub03bi (IC electric suburban) | ic_build, cssb_build | icsub_build.py, timetables_ic/ic_s*.csv (tools/icsub_gen.py from timetables_icsub/), traces/ic/ic_electric.geojson (tools/icsub_track.py), traces/ic/icsub_points.json |
 | `asab_build` | asab (Atlanta & St. Andrews Bay, Panama City - Dothan) | – | asab_build.py, timetables_asab/asab_t001.csv, traces/asab/asab.geojson (tools/asab_import.py) |
 | `cofg_build` | cofg (Central of Georgia, Dothan - Atlanta: the through Pullman) | asab_build (Dothan) | cofg_build.py, timetables_cofg/cofg_t001.csv, traces/cofg/cofg.geojson (tools/cofg_import.py) |
+| `bm_build` | bm (Boston & Maine: Guide Tables 6, 7, 8, 11, 12, 14, 17) | on_build (shared stations, Troy - Albany track) | bm_build.py, timetables_bm/bm_t*.csv (tools/bm_gen.py from timetables_bm/t*.py), traces/bm/bm.geojson (tools/bm_import.py) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -402,6 +403,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 420: the Boston & Maine, first build (bm_build, 16 lines from Guide Tables 6, 7, 8, 11, 12, 14, 17; Brendan's KMZ track).
 - 419: Macon - Atlanta a separate (unnumbered) Central of Georgia train.
 - 418: the Atlanta & St. Andrews Bay (Panama City - Dothan) and its through Pullman to Atlanta over the Central of Georgia (asab_build, cofg_build).
 - 417: the Illinois Central electric suburban service (icsub_build, three lines, 550 trains, its own track beside the steam line); Central Station cleaned up.
@@ -487,7 +489,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 319: Peninsula commute from the SP public timetable (all stations and trains).
 - 318: SP off WP track in Oakland; El Costeño; Sun-Tan note; Cananea - Del Rio miles.
 - 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.
-- 316: Oakland - Newark on Brendan's San Leandro link.
 
 ## After each version
 

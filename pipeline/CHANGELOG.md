@@ -4635,3 +4635,13 @@ SP system fixes from Brendan's review:
 
 - Central of Georgia (Brendan): Macon - Atlanta is a separate train, the through Pullman changing trains at Macon. Nos. 4 / 1 now run Panama City - Dothan - Albany - Macon;
   Macon 4.05 a.m. - Atlanta 7.00 a.m. and Atlanta 10.45 p.m. - Macon 2.00 a.m. are unnumbered C. of Ga. trains (numbers not in the table), the Pullman named in their notes.
+
+## Version 420 (18 December 2026): Boston & Maine, first build
+
+- Boston & Maine (bm_build, 16 lines, 407 trips; kind BX, badge B&M): Official Guide May 1948 Tables 6 (Fitchburg route, Boston - Troy - Albany), 7 (Boston - Lowell -
+  Nashua - Concord, weekday and Sunday), 8 (Western Route to Portland), 11 (Eastern Route), 12 (Boston - Salem - Beverly), 14 (Boston - Salem - Danvers), 17 (Springfield -
+  Greenfield), transcribed from Brendan's page images (tools/bm_gen.py). Trains already drawn by other builds (MEC through trains, the Ambassador, CP Montreal trains) left out
+  for now; how to join them is to be settled with Brendan.
+- Track: Brendan's Mississippi Rails Boston & Maine KMZ (tools/bm_import.py; pieces completed after 1948 or abandoned before it left out). Claude's joins at Hoosick Falls and
+  Troy; Troy - Albany over the NYC's route. Station points: the stations shared with other railways at those railways' points; others at U.S. Cities points moved onto the
+  track, Salem, Peabody and Wakefield at Claude's points, the rest by printed mileage. Table 7's Winchester Highlands row moved so the miles run in order.

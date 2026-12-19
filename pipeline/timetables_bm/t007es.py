@@ -33,3 +33,8 @@ T = [
 ('4', '4', 'Sun', 'p', 'passenger', 'Winnipesaukee', SRC + ' Sundays June 20 - Sept. 5.', E.format('7.00', '7.24', '7.45', '8.05', '8.40')),
 ('26', '26', 'Sun', 'p', 'passenger', '', SRC + ' Woburn 9.12 printed between the Woburn and Woburn Highlands rows: read as Woburn.', C(0, '7.35 8.01 8.25 - 8.47 - - - - - 9.12 - 9.20 - - 9.35')),
 ]
+
+# Winchester Highlands (main line) printed before the Woburn loop rows: moved after them so the miles run in order
+_O = list(range(0, 8)) + [9, 10, 11, 8] + list(range(12, len(_N)))
+ROWS = [ROWS[i] for i in _O]
+T = [t[:7] + (' '.join(t[7].split()[i] for i in _O),) for t in T]

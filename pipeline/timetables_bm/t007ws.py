@@ -33,3 +33,8 @@ T = [
 ('329', '329', 'Sun', 'p', 'passenger', '', SRC, W.format('10.30', '11.03', '11.22', '11.45', '12.10')),
 ('3347', '3347', 'Sun', 'p', 'passenger', '', SRC, C(0, '10.50 11.02 11.06 11.08 11.13 11.15 z11.21 - 11.26 - 11.34 11.42')),
 ]
+
+# Winchester Highlands (main line) printed after the Woburn loop rows: moved before them so the miles run in order
+_O = [0, 1, 2, 3, 7, 4, 5, 6] + list(range(8, len(_N)))
+ROWS = [ROWS[i] for i in _O]
+T = [t[:7] + (' '.join(t[7].split()[i] for i in _O),) for t in T]

@@ -1515,6 +1515,22 @@
         "ab_lines.py",
         "ab_table.py"
       ]
+    },
+    {
+      "name": "bm_build",
+      "script": "bm_build.py",
+      "needs": [
+        "on_build"
+      ],
+      "inputs": [
+        "traces/bm/bm.geojson",
+        "places/us/us_cities.csv",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_bm/bm_t*.csv"
+      ]
     }
   ]
 }

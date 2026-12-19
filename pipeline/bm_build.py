@@ -1,0 +1,103 @@
+"""Boston & Maine (Brendan, 18 Dec 2026): Official Guide, May 1948, pages 100 - 107 (tables dated April 25, 1948; private repo scans/og1948_bm/), transcribed in
+timetables_bm/ (tools/bm_gen.py writes the CSVs). Track: Brendan's Mississippi Rails Boston__Maine.kmz (tools/bm_import.py -> traces/bm/bm.geojson, own bm), plus the New
+York Central's Troy - Albany line already on the map (owner none) for the Troy - Albany legs of Table 6.
+Stations: shared with the lines on the map where they are the same station (North Station, Lowell, Nashua, Manchester, Concord, Haverhill, Lawrence, Exeter, Dover, Portland
+Union Station, Troy and Albany Union Stations, Springfield); the rest at U.S. Cities points moved onto the track (within 2.5 km), otherwise by printed mileage.
+Trains also drawn by other builds are left out here for now (SKIP: Maine Central through trains Boston - Portland, the CV Ambassador, the Gull): to be joined later.
+Eastern Standard Time, shown on the Pacific clock (three hours earlier)."""
+import csv, json, math, os, re
+from pyproj import Transformer
+import ab_lines
+from ab_lines import build, trace, report
+HERE = os.path.dirname(os.path.abspath(__file__))
+_P = '+proj=lcc +lat_1=42 +lat_2=44 +lon_0=-71.5 +lat_0=43 +datum=WGS84 +units=m +no_defs'
+_T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
+ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
+ab_lines.TZ_SHIFT['E'] = -10800
+ab_lines.RAILS['bm'] = dict(kind='BX', label='Boston & Maine', own='bm', agency='BM', color='1F4E9C', pfx='BM')
+G = json.load(open(os.path.join(HERE, 'traces', 'bm', 'bm.geojson')))
+ALLP = [tuple(p) for f in G['features'] for p in f['geometry']['coordinates']]
+V = json.load(open(os.path.join(HERE, 'viz_data.json')))
+def _slice(key, a, b):
+    r = next(L for L in V['lines'] if L['key'] == key)['route']
+    i, j = (min(range(len(r)), key=lambda k: (r[k][0] - q[0]) ** 2 + (r[k][1] - q[1]) ** 2) for q in (a, b))
+    return r[min(i, j):max(i, j) + 1]
+_TA = next(L for L in V['lines'] if L['key'] == 'nycust086')['route']           # Troy - Albany (NYC; the D&H line does not reach Albany Union Station's point)
+_TR = next(L for L in V['lines'] if L['key'] == 'onrut001')['route']           # Troy Union Station - the B&M (the Rutland's route)
+MAP = {}
+for L in V['lines']:
+    if L['key'].startswith('bm_'): continue
+    for s in L['stations']: MAP.setdefault(s['gid'], (s['lon'], s['lat']))
+SHARE = {'Boston, Mass.': 'CP_BOSTON_NORTH', 'Lowell, Mass.': 'CP_LOWELL_MASS', 'Nashua (Union Station), N.H.': 'CP_NASHUA_N_H', 'Manchester, N.H.': 'CP_MANCHESTER_N_H',
+         'Concord, N.H.': 'CP_CONCORD_N_H', 'Haverhill, Mass.': 'MEC_HAVERHILL_MASS', 'Lawrence, Mass.': 'MEC_LAWRENCE_MASS', 'Exeter, N.H.': 'MEC_EXETER_N_H',
+         'Dover, N.H.': 'MEC_DOVER_N_H', 'Portland, Me.': 'MEC_PORTLAND_UNION_ME', 'Troy, N.Y.': 'DH_TROY_N_Y', 'Albany, N.Y.': 'DH_ALBANY_N_Y',
+         'Springfield, Mass.': 'CN_SPRINGFIELD_MASS'}
+ST = {'Mass.': 'MA', 'N.H.': 'NH', 'Me.': 'ME', 'N.Y.': 'NY', 'Vt.': 'VT'}
+CITY = {}
+for r in csv.DictReader(open(os.path.join(HERE, 'places', 'us', 'us_cities.csv'))):
+    if r['STATE_CODE'] in ST.values(): CITY[(r['CITY'].lower(), r['STATE_CODE'])] = (float(r['LONGITUDE']), float(r['LATITUDE']))
+def _snap(q):
+    kx = math.cos(math.radians(q[1])); p = min(ALLP, key=lambda a: ((a[0] - q[0]) * kx) ** 2 + (a[1] - q[1]) ** 2)
+    return p, math.hypot((p[0] - q[0]) * kx * 111320, (p[1] - q[1]) * 110540)
+def _split(name):
+    m = re.match(r'(.*?)(?: \((.*)\))?, (Mass\.|N\.H\.|Me\.|N\.Y\.|Vt\.)$', name); return (m.group(1), ST[m.group(3)]) if m else (name, '')
+NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Johnsonville', 'Beverly', 'Cambridge', 'Littleton', 'Shirley', 'Holyoke', 'Northampton', 'Whately',
+        'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica'}   # town points far from (or ambiguous between) lines: by printed mileage
+HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
+HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020)}     # Salem station (Claude's approximate point, moved onto the track)
+def place(name):
+    if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
+    if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)
+    if name in SHARE and SHARE[name] in MAP: q = MAP[SHARE[name]]; return (q[0], q[1], 'hand', 400)
+    n, st = _split(name); q = CITY.get((n.lower(), st))
+    if not q or n in NOPT: return None
+    p, d = _snap(q)
+    return (p[0], p[1], 'hand', 400) if d < 2500 else None
+ab_lines.EXT_PLACE['bm'] = place
+_G0 = ab_lines.EXT_GID.get
+class _G(dict):
+    def get(self, k, d=None):
+        if k[0] != 'bm': return _G0(k, d)
+        if k[1] in SHARE: return SHARE[k[1]]
+        n, st = _split(k[1]); return 'BM_' + re.sub(r'\W+', '_', n.upper()).strip('_') + '_' + st
+ab_lines.EXT_GID = _G()
+def _feed(add):
+    add(ab_lines._xy([[-73.3542371, 42.902962], [-73.3542296, 42.9029401]]), 1.0, 'b', 'bm')   # the two Hoosick Falls pieces of the trace meet here
+    add(ab_lines._xy([[-73.6882412, 42.7343877], [-73.68649, 42.731684]]), 1.0, 'b', 'bm')     # the trace's Troy end to Troy Union Station (Claude's join, about 330 m)
+    for f in G['features']: add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'bm')
+    add(ab_lines._xy([p[:2] for p in _TA]), 1.0, 'b', 'none')
+    add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
+ab_lines.EXT_GRAPH['sk:bm'] = lambda: ab_lines.make_graph(_feed, tie_end=300, tie_loose=150, tie_each=True)
+SKIP = {'t007w': {'3', '307'}, 't007ws': {'3', '307'}, 't007e': {'4', '332'}, 't007es': {'4', '332'},
+        't008w': {'11', '15', '19', '23', '25', '27', '1001'}, 't008e': {'8', '12', '14', '16', '1042', '1046', '1050'},
+        't011w': {'21'}, 't011e': {'22'}}
+FORCE = (('Troy, N.Y.', 'Albany, N.Y.'),  ('Melrose, Mass.', 'Reading, Mass.'), ('Durham, N.H.', 'Dover, N.H.'), ('Hamilton and Wenham, Mass.', 'Ipswich, Mass.'),
+         ('North Hampton, N.H.', 'Portsmouth, N.H.'), ('Salem, Mass.', 'Danvers, Mass.'))
+LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 'to Troy'), ('t006e', 'Albany – Troy – Greenfield – Fitchburg – Boston', 'to Boston'),
+         ('t007w', 'Boston – Lowell – Nashua – Concord', 'to Concord'), ('t007e', 'Concord – Nashua – Lowell – Boston', 'to Boston'),
+         ('t007ws', 'Boston – Lowell – Concord (Sundays)', 'to Concord'), ('t007es', 'Concord – Lowell – Boston (Sundays)', 'to Boston'),
+         ('t008w', 'Boston – Haverhill – Dover – Portland', 'to Portland'), ('t008e', 'Portland – Dover – Haverhill – Boston', 'to Boston'),
+         ('t011w', 'Boston – Salem – Portsmouth – Portland', 'to Portland'), ('t011e', 'Portland – Portsmouth – Salem – Boston', 'to Boston'),
+         ('t012w', 'Boston – Lynn – Salem – Beverly', 'outbound'), ('t012e', 'Beverly – Salem – Lynn – Boston', 'to Boston'),
+         ('t014', 'Boston – Salem – Danvers', 'to Danvers'), ('t014e', 'Danvers – Salem – Boston', 'to Boston'),
+         ('t017w', 'Springfield – Northampton – Greenfield', 'to Greenfield'), ('t017e', 'Greenfield – Northampton – Springfield', 'to Springfield')]
+def _cols(stem):
+    cols = [l.split()[1][4:] for l in open(os.path.join(HERE, 'timetables_bm', 'bm_' + stem + '.csv')) if l.startswith('#train')]
+    return [c for c in cols if not any(c == s for s in SKIP.get(stem, ()))] if stem in SKIP else None
+SRC = 'Boston & Maine, Official Guide, May 1948 (tables dated April 25, 1948)'
+SPECS = [dict(key='bm_' + stem, rail='bm', graph='sk:bm', legs=[dict(csv=os.path.join('timetables_bm', 'bm_' + stem + '.csv'))], dirs=[d, d], short='B&M', label='Boston & Maine',
+              long=lg, src=SRC, cols=_cols(stem), shift=-10800, tzrows=True, tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.',
+              names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True) for stem, lg, d in LINES]
+if __name__ == '__main__':
+    if os.environ.get('BM_DRY'):
+        for s in SPECS:
+            if os.environ['BM_DRY'] in ('1', s['key']):
+                try: rows, trains, pieces = trace(s); report(s, rows, pieces)
+                except SystemExit as e: print(' ', s['key'], e)
+    else:
+        vp = os.path.join(HERE, 'viz_data.json')
+        V['lines'] = [L for L in V['lines'] if not L['key'].startswith('bm_')]; open(vp, 'w').write(json.dumps(V, separators=(',', ':')))
+        build(SPECS)
+        ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
+        if not any(r[0] == 'BM' for r in rows):
+            with open(ap, 'a', newline='') as fh: csv.writer(fh).writerow(['BM', 'Boston and Maine Railroad', 'https://en.wikipedia.org/wiki/Boston_and_Maine_Railroad', 'America/Vancouver', 'en', ''])
