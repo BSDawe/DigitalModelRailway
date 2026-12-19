@@ -4651,3 +4651,9 @@ SP system fixes from Brendan's review:
 - B&M Table 6 (Brendan): the Troy - Albany times printed under Nos. 54, 55, 57, 58 and 67 are those of the New York Central's Troy - Albany trains (NYC Table 86 Nos. 705,
   724, 706, 711, 724), so those B&M trains now start or end at Troy Union Station, the connection named in their notes. No. 59 (the Minute Man, Troy 7.50 - Albany 8.15 p.m.),
   with no matching NYC train, runs through to Albany. No. 58's Troy departure read as 12.00 noon.
+
+## Version 422 (18 December 2026): no B&M trains on the Eastern Route north of North Berwick
+
+- Brendan: no trains used the Eastern Route north of North Berwick in 1948. That stretch of the trace (Mississippi Rails "Portland, ME to ME/NH State Line") is left out
+  of bm_build's track, so the Table 11 trains join the Western Route at North Berwick for Portland (Table 8 now traces 114.7 mi, as printed; Table 11 114.9 against 111.8).
+  No other railway's line used it.

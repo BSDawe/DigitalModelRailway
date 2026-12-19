@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 421). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 422). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -280,6 +280,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 - **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
+- **Boston & Maine, 1948** (Brendan, 18 Dec 2026): no trains on the Eastern Route north of North Berwick (Eastern Route trains join the Western Route there).
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
 - **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
@@ -403,6 +404,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 422: no B&M trains on the Eastern Route north of North Berwick (Brendan).
 - 421: B&M Troy - Albany legs are the NYC's connecting trains (Brendan); only No. 59 runs through to Albany.
 - 420: the Boston & Maine, first build (bm_build, 16 lines from Guide Tables 6, 7, 8, 11, 12, 14, 17; Brendan's KMZ track).
 - 419: Macon - Atlanta a separate (unnumbered) Central of Georgia train.
@@ -488,7 +490,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 321: SP de Mexico from the SP public timetable; Table 39 (Cypremort).
 - 320: six more held SP tables built (37, 45, 73, 74, 87, 91c).
 - 319: Peninsula commute from the SP public timetable (all stations and trains).
-- 318: SP off WP track in Oakland; El Costeño; Sun-Tan note; Cananea - Del Rio miles.
 
 ## After each version
 
