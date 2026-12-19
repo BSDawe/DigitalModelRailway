@@ -1,0 +1,7 @@
+# Boston & Maine public timetable, April 24, 1949, Table 77, South Acton - Maynard (weekdays) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+# No. 5205 from Boston and No. 5202 to Boston: their Boston - South Acton legs are Guide Table 6 trains (joined by number).
+#train col=5202 num=5202 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 77); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,5202
+0,"Maynard, Mass.",1,MA,E,lv 6.32a
+2.2,"South Acton, Mass.",1,MA,E,ar 6.42a

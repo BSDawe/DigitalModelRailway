@@ -55,7 +55,8 @@ NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Joh
 HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
 HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
           'North Adams, Mass.': (-73.113728, 42.697061),
-          'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785), 'Rochester, N.H.': (-70.9757, 43.3043)}   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
+          'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785), 'Rochester, N.H.': (-70.9757, 43.3043),
+          'Wakefield Junction, Mass.': (-71.0721225, 42.4981176), 'South Acton, Mass.': (-71.4580, 42.4605)}   # the trace's Wakefield Jct. end; South Acton Claude's   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in HAND: n, st = HAND[name], 'MA'; p, d = _snap(CITY[(n, st)]); return (p[0], p[1], 'hand', 400)
@@ -82,6 +83,7 @@ def _feed(add):
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
     # the Central Vermont's own track on the Connecticut River line (White River Jct. - Windsor, Brattleboro - East Northfield), from its Ambassador line: B&M trains
     # run over it; drawn in the CV's colour since the CV lines are cut back at assembly (handoffs.py)
+    add(ab_lines._xy([[-71.068764, 42.500305], [-71.0721225, 42.4981176]]), 1.0, 'b', 'bm')   # Wakefield Jct.: the Danvers branch trace's end to the Western Route (370 m, Claude's)
     # the Rutland's New York route between Troy and North Bennington: B&M track (Table 26), the Hoosick Jct. - North Bennington branch missing from the trace
     add(ab_lines._xy([q[:2] for q in _TR if 239000 <= q[2] <= 292800]), 1.0, 'b', 'bm')
     for a, b in ((210.6, 22624.7), (101263.4, 118283.9)):
@@ -118,13 +120,24 @@ LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 't
          ('t028', 'Boston – Fitchburg – Keene – Bellows Falls – White River Jct.', 'to White River Jct.'), ('t028e', 'White River Jct. – Bellows Falls – Keene – Fitchburg – Boston', 'to Boston'),
          ('t030', 'Worcester – Ayer – Lowell – Lawrence', 'to Lowell'), ('t030e', 'Lawrence – Lowell – Ayer – Worcester', 'to Worcester'),
          ('t033', 'Boston – Dover – Rochester – Sanbornville – Conway – Intervale', 'to Intervale'), ('t033e', 'Intervale – Conway – Sanbornville – Rochester – Dover – Boston', 'to Boston'),
-         ('t033w', 'Rochester – Sanbornville – Wolfeboro', 'to Wolfeboro'), ('t033we', 'Wolfeboro – Sanbornville', 'to Sanbornville')]
+         ('t033w', 'Rochester – Sanbornville – Wolfeboro', 'to Wolfeboro'), ('t033we', 'Wolfeboro – Sanbornville', 'to Sanbornville'),
+         # the B&M's April 1949 public timetable, for lines the May 1948 Guide prints no schedule for (Brendan, 18 Dec 2026)
+         ('n038', 'Boston – Wakefield Jct. – Danvers – Topsfield', 'to Topsfield'), ('n038e', 'Topsfield – Danvers – Wakefield Jct. – Boston', 'to Boston'),
+         ('n039e', 'Marblehead – Salem – Boston', 'to Boston'),
+         ('n041', 'Boston – Saugus – Lynn', 'to Lynn'), ('n041e', 'Lynn – Saugus – Boston', 'to Boston'),
+         ('n042', 'Boston – Medford', 'to Medford'), ('n042e', 'Medford – Boston', 'to Boston'),
+         ('n049', 'Boston – Lynn – Swampscott – Marblehead', 'to Marblehead'), ('n049e', 'Marblehead – Swampscott – Lynn – Boston', 'to Boston'),
+         ('n066', 'Boston – Arlington – Lexington – Bedford', 'to Bedford'), ('n066e', 'Bedford – Lexington – Arlington – Boston', 'to Boston'),
+         ('n067', 'Boston – Winchester – Stoneham', 'to Stoneham'), ('n067e', 'Stoneham – Winchester – Boston', 'to Boston'),
+         ('n076', 'Boston – Waltham – Hudson – Clinton – Lancaster', 'to Lancaster'), ('n076e', 'Lancaster – Clinton – Hudson – Waltham – Boston', 'to Boston'),
+         ('n077', 'South Acton – Maynard', 'to Maynard'), ('n077e', 'Maynard – South Acton', 'to South Acton')]
 def _cols(stem):
     cols = [l.split()[1][4:] for l in open(os.path.join(HERE, 'timetables_bm', 'bm_' + stem + '.csv')) if l.startswith('#train')]
     return [c for c in cols if not any(c == s for s in SKIP.get(stem, ()))] if stem in SKIP else None
 SRC = 'Boston & Maine, Official Guide, May 1948 (tables dated April 25, 1948)'
+SRC49 = 'Boston & Maine public timetable, April 24, 1949 (Wikimedia Commons), standing in for 1948 where the May 1948 Official Guide prints no schedule'
 SPECS = [dict(key='bm_' + stem, rail='bm', graph='sk:bm', legs=[dict(csv=os.path.join('timetables_bm', 'bm_' + stem + '.csv'))], dirs=[d, d], short='B&M', label='Boston & Maine',
-              long=lg, src=SRC, cols=_cols(stem), shift=-10800, tzrows=True, tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.',
+              long=lg, src=(SRC49 if stem.startswith('n') else SRC), cols=_cols(stem), shift=-10800, tzrows=True, tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.',
               names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True) for stem, lg, d in LINES]
 if __name__ == '__main__':
     if os.environ.get('BM_DRY'):

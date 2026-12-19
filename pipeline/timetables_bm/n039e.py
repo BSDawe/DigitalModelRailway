@@ -1,0 +1,11 @@
+HEAD = ['# Boston & Maine public timetable, April 24, 1949, Table 39, Marblehead Branch (Monday through Friday) (Wikimedia Commons; private repo scans/bm_1949_04/).',
+        '# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.']
+ROWS = [(0, 'Marblehead, Mass.', 1, 'MA'),
+        (3.5, 'Salem, Mass.', 1, 'MA'),
+        (19.8, 'Boston, Mass.', 1, 'MA')]
+DIR = 'down'
+SRC = 'Boston & Maine public timetable, April 24, 1949 (Table 39); standing in for 1948 (no schedule in the May 1948 Guide).'
+def t(col, num, days, mer, cells, note='', name=''): return (col, num, days, mer, 'passenger', name, SRC + note, cells)
+T = [
+t('2306', '2306', 'Mon,Tue,Wed,Thu,Fri', 'p', '5.25 5.38 6.40'),
+]

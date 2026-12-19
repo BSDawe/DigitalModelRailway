@@ -1,0 +1,22 @@
+# Boston & Maine public timetable, April 24, 1949, Table 66, Lexington Branch (weekdays; no Sunday service) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+# Signs: ‡ except Saturdays; k Saturdays only; f flag. No. 3203 Arlington Heights printed f6.27 (as printed).
+#train col=3223 num=3223 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3217 num=3217 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3215 num=3215 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="Paul Revere" note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3211 num=3211 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3207 num=3207 dir=down days="Sat" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3203 num=3203 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 66); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,3223,3217,3215,3211,3207,3203
+0,"Boston, Mass.",1,MA,E,lv 5.24p,lv 4.43p,lv 4.20p,lv 3.31p,lv 12.32p,lv 5.57a
+3.4,"Cambridge, Mass.",1,MA,E,5.32p,4.51p,,3.39p,,
+5.5,"Lake Street, Mass.",1,MA,E,5.38p,4.57p,4.33p,3.45p,12.45p,6.09a
+6.3,"Arlington, Mass.",1,MA,E,5.41p,5.00p,4.37p,3.48p,12.48p,6.11a
+7.2,"Brattle, Mass.",1,MA,E,5.43p,5.03p,4.40p,3.50p,12.51p,
+8.1,"Arlington Heights, Mass.",1,MA,E,5.46p,5.06p,4.45p,3.53p,12.55p,f6.27a
+9.0,"East Lexington, Mass.",1,MA,E,5.49p,5.09p,4.47p,3.56p,12.58p,
+9.7,"Pierces Bridge, Mass.",1,MA,E,5.51p,5.11p,4.49p,3.58p,1.00p,
+10.1,"Munroe, Mass.",1,MA,E,5.53p,5.14p,4.51p,4.00p,1.02p,
+11.1,"Lexington, Mass.",1,MA,E,5.57p,5.17p,4.55p,4.05p,1.06p,6.35a
+12.3,"North Lexington, Mass.",1,MA,E,6.01p,5.21p,5.00p,4.10p,1.10p,6.41a
+14.8,"Bedford, Mass.",1,MA,E,ar 6.06p,ar 5.26p,ar 5.05p,ar 4.14p,ar 1.15p,ar 6.45a

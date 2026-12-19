@@ -1,0 +1,23 @@
+# Boston & Maine public timetable, April 24, 1949, Table 41, Saugus Branch (Monday through Friday) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+# Malden is printed Malden (E.).
+#train col=2109 num=2109 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 41); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2113 num=2113 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 41); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,2109,2113
+0,"Boston, Mass.",1,MA,E,lv 4.12p,lv 4.38p
+3.2,"West Street, Mass.",1,MA,E,,4.45p
+3.7,"West Everett, Mass.",1,MA,E,4.21p,4.46p
+4.1,"Bell Rock, Mass.",1,MA,E,4.23p,4.48p
+4.9,"Malden East, Mass.",1,MA,E,4.26p,4.51p
+5.4,"Faulkner, Mass.",1,MA,E,4.28p,4.53p
+6.0,"Maplewood, Mass.",1,MA,E,4.30p,4.56p
+6.3,"Broadway, Mass.",1,MA,E,4.32p,4.58p
+7.1,"Linden, Mass.",1,MA,E,4.35p,5.01p
+7.9,"Franklin Park, Mass.",1,MA,E,4.38p,5.03p
+8.4,"Cliftondale, Mass.",1,MA,E,4.40p,5.06p
+8.9,"Pleasant Hill, Mass.",1,MA,E,4.42p,5.08p
+9.6,"Saugus, Mass.",1,MA,E,4.45p,5.11p
+10.6,"East Saugus, Mass.",1,MA,E,4.48p,5.14p
+11.2,"Raddin, Mass.",1,MA,E,4.51p,5.16p
+11.8,"Lynn Common, Mass.",1,MA,E,4.54p,5.19p
+13.5,"Lynn, Mass.",1,MA,E,ar 5.03p,ar 5.25p

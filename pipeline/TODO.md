@@ -116,7 +116,8 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   - Joint trains (V425, handoffs.py): MEC handed off at Portland, CV / CP at Concord. To do: (1) the Mountaineer: done V430 (B&M to Intervale, MEC beyond); (2) done V427 / V428 (Alouette at Woodsville, Red Wing at Wells River, Ambassador at White River Jct. and Springfield, Montrealer split); the B&M tables for Concord - White River Jct. -
     Wells River are in; (3) other joint trains elsewhere to bring to this approach as they come up (Brendan's general rule).
   - Readings: T6 No. 54 Millers Falls f10.23 - Orange 10.29 (11 mi in 6 min) as printed; T11 No. 21 North Berwick a7.57 - Wells n8.04; T14 No. 2420 Peabody 5.41 - Salem 6.29.
-- [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):
+- [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do; V431: built from the 1949 timetable where still rail (Medford, Maynard, Bedford, Lancaster, Stoneham, Danvers -
+  Topsfield, Marblehead, Saugus); buses by 1949: Nashua - Milford - Keene, Portsmouth - Dover, Amesbury, York Beach, Rochester - Laconia (left out)): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):
   39 Boston - Medford (5.1 mi); 40 Boston - Maynard (27.3); 41 Boston - Bedford (14.8); 42 Nashua - Milford (11.8), Peterboro (39.5) and Keene (56.8); 43 Boston - Gleasondale
   (25.4), Hudson (27.7), (Marlboro 31.1, freight only) to Lancaster (39.4); 44 Boston - Stoneham (12.1); 45 Boston - Danvers (18.5) and Topsfield (24.1); 46 Boston - Salem (16.3)
   and Marblehead (19.8); 47 Boston - Saugus (9.6) and Lynn (13.5); 48 Portsmouth - Dover (11.0); 49 Newburyport - Amesbury (5.9); 50 Portsmouth - York Harbor and York Beach

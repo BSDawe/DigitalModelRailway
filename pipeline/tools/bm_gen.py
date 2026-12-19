@@ -39,4 +39,4 @@ def gen(path):
     fn = os.path.join(HERE, 'timetables_bm', 'bm_' + os.path.basename(path)[:-3] + '.csv')
     open(fn, 'w').write('\n'.join(lines) + '\n'); return fn
 if __name__ == '__main__':
-    for p in sorted(glob.glob(os.path.join(HERE, 'timetables_bm', 't*.py'))): print(gen(p))
+    for p in sorted(glob.glob(os.path.join(HERE, 'timetables_bm', 't*.py')) + glob.glob(os.path.join(HERE, 'timetables_bm', 'n*.py'))): print(gen(p))

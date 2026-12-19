@@ -1,0 +1,10 @@
+# Boston & Maine public timetable, April 24, 1949, Table 42, Medford Branch (Monday through Friday) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+#train col=1105 num=1105 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 42); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=1115 num=1115 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 42); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,1105,1115
+0,"Boston, Mass.",1,MA,E,lv 6.05a,lv 4.23p
+3.2,"Wellington, Mass.",1,MA,E,,4.30p
+4.2,"Glenwood, Mass.",1,MA,E,,4.34p
+4.6,"Park Street, Mass.",1,MA,E,,4.37p
+5.1,"Medford, Mass.",1,MA,E,ar 6.19a,ar 4.39p

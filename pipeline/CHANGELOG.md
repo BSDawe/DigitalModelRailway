@@ -4732,3 +4732,14 @@ SP system fixes from Brendan's review:
 - The Mountaineer (Brendan's to-do): B&M Nos. 2909 (weekdays) / 2951 (Sundays) / 2924 run Boston - Dover - Conway - Intervale in B&M colour and hand off to the Maine Central
   at Intervale (MEC Nos. 166 / 766 / 167 to Littleton and Bethlehem). The B&M prints no times Boston - Sanbornville ("see note"): drawn through.
 - By printed mileage: Somersworth, Milton, Union, Ossipee, Mt. Whittier (the MEC point did not fit); Rochester at Claude's point.
+
+## Version 431 (19 December 2026): B&M branches from the April 1949 public timetable
+
+- Brendan (18 Dec 2026): the B&M's April 24, 1949 public timetable (Wikimedia Commons) fills only what the May 1948 Guide leaves out. The Guide's Tables 39 - 51 list
+  branches without schedules. Built from 1949 Tables 38 (Boston - Wakefield Jct. - Danvers - Topsfield), 39 (Marblehead - Salem - Boston), 41 (Saugus Branch), 42 (Medford
+  Branch), 49 (Swampscott Branch to Marblehead), 66 (Lexington Branch to Bedford, the Paul Revere and the Patriot), 67 (Stoneham Branch), 76 (Boston - Waltham - Hudson -
+  Clinton - Lancaster) and 77 (South Acton - Maynard, joined to Table 6's Nos. 5205 / 5202). All on track. Trains carry the 1949 source in their notes; the 1949 holiday signs
+  (which name July 4) ignored.
+- Buses by 1949, not entered: Amesbury (34), Portsmouth - York Beach (35), Portsmouth - Dover (36), North Berwick - Sanford (33), Lakeport / Alton Bay - Laconia (53),
+  Ayer - Nashua (65), Nashua - Milford - Peterboro - Keene (55), Hoosac Tunnel - Wilmington (78). The Suncook Valley Railroad (54) is a separate company: not entered.
+- Wakefield Jct.: Claude's 370 m join from the Danvers branch trace to the Western Route. Sources page: the B&M entry.

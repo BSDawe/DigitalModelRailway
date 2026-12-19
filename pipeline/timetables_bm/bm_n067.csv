@@ -1,0 +1,12 @@
+# Boston & Maine public timetable, April 24, 1949, Table 67, Stoneham Branch (Monday through Friday) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+#train col=3417 num=3417 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 67); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=3413 num=3413 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 67); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,3417,3413
+0,"Boston, Mass.",1,MA,E,lv 5.00p,lv 4.30p
+7.8,"Winchester, Mass.",1,MA,E,5.21p,4.50p
+9.9,"Grape Street, Mass.",1,MA,E,5.27p,4.56p
+11.0,"Lindenwood, Mass.",1,MA,E,5.32p,5.01p
+11.4,"Farm Hill, Mass.",1,MA,E,5.34p,5.03p
+11.8,"Pleasant Street, Mass.",1,MA,E,5.36p,5.05p
+12.1,"Stoneham, Mass.",1,MA,E,ar 5.38p,ar 5.08p

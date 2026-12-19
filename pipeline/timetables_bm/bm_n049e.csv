@@ -1,0 +1,23 @@
+# Boston & Maine public timetable, April 24, 1949, Table 49, Swampscott Branch (weekdays; no Sunday service) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+# Signs: ‡ except Saturdays (Mon - Fri); k Saturdays only; x change trains at Lynn (those trains entered from / to Lynn).
+#train col=2200 num=2200 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). On to Boston 6.41 a.m., changing at Lynn."
+#train col=2204 num=2204 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2206 num=2206 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2208 num=2208 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2210 num=2210 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2214 num=2214 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2220 num=2220 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide)."
+#train col=2222 num=2222 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). On to Boston 6.40 p.m., changing at Lynn."
+#train col=2226 num=2226 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). On to Boston 8.31 p.m., changing at Lynn."
+#train col=2228 num=2228 dir=down days="ex Sun" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 49); standing in for 1948 (no schedule in the May 1948 Guide). On to Boston 10.24 p.m., changing at Lynn."
+mile,station,principal,prov,tz,2200,2204,2206,2208,2210,2214,2220,2222,2226,2228
+0.0,"Marblehead, Mass.",1,MA,E,lv 5.50a,lv 6.25a,lv 6.57a,lv 7.28a,lv 9.10a,lv 11.39a,lv 3.53p,lv 5.54p,lv 7.53p,lv 9.43p
+0.8,"Devereux, Mass.",1,MA,E,5.53a,6.28a,7.00a,7.31a,9.13a,11.42a,3.56p,5.57p,7.56p,9.46p
+1.9,"Clifton, Mass.",1,MA,E,5.56a,6.32a,7.04a,7.34a,9.16a,11.45a,3.59p,6.00p,7.59p,9.49p
+2.4,"Beach Bluff, Mass.",1,MA,E,5.58a,6.35a,7.07a,7.37a,9.18a,11.47a,4.01p,6.02p,8.01p,9.51p
+2.9,"Phillips Beach, Mass.",1,MA,E,6.00a,6.38a,7.09a,7.39a,9.20a,11.49a,4.03p,6.05p,8.03p,9.53p
+4.4,"Swampscott, Mass.",1,MA,E,6.04a,6.45a,7.15a,,9.24a,11.53a,4.07p,6.08p,8.07p,9.57p
+4.9,"East Lynn, Mass.",1,MA,E,6.06a,,,,,,,,,
+5.6,"Lynn, Mass.",1,MA,E,ar 6.09a,6.49a,7.20a,7.47a,9.29a,11.57a,4.11p,ar 6.12p,ar 8.10p,ar 10.00p
+17.2,"Boston, Mass.",1,MA,E,,ar 7.08a,ar 7.38a,ar 8.04a,ar 9.49a,ar 12.14p,ar 4.36p,,,

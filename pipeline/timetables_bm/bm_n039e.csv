@@ -1,0 +1,7 @@
+# Boston & Maine public timetable, April 24, 1949, Table 39, Marblehead Branch (Monday through Friday) (Wikimedia Commons; private repo scans/bm_1949_04/).
+# The 1949 timetable stands in for 1948 (Brendan: used only where the May 1948 Guide prints no schedule). EASTERN STANDARD TIME. Holiday signs (the 1949 list names July 4) ignored.
+#train col=2306 num=2306 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine public timetable, April 24, 1949 (Table 39); standing in for 1948 (no schedule in the May 1948 Guide)."
+mile,station,principal,prov,tz,2306
+0,"Marblehead, Mass.",1,MA,E,lv 5.25p
+3.5,"Salem, Mass.",1,MA,E,5.38p
+19.8,"Boston, Mass.",1,MA,E,ar 6.40p
