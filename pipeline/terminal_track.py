@@ -7,8 +7,7 @@ the steps' own geometry.
 
 Boston North Station: Brendan's trace (traces/bm/boston_north_brendan.geojson, 18 Dec 2026).
 """
-import json, math, os
-import networkx as nx
+import heapq, json, math, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TERMINALS = {'CP_BOSTON_NORTH': os.path.join(HERE, 'traces', 'bm', 'boston_north_brendan.geojson')}
@@ -35,15 +34,29 @@ def _net(path):
                     if best is None or d < best[0]: best = (d, k, q)
                 if best and best[0] < 25:
                     M.insert(best[1] + 1, e)
-    G = nx.Graph()
+    G = {}                                           # plain adjacency (the deploy has no networkx)
+    def add(a, b):
+        if a != b: G.setdefault(a, {})[b] = _m(a, b); G.setdefault(b, {})[a] = _m(a, b)
     for L in lines:
-        for a, b in zip(L, L[1:]): G.add_edge(a, b, w=_m(a, b))
-    nodes = list(G.nodes)
+        for a, b in zip(L, L[1:]): add(a, b)
+    nodes = list(G)
     for a in nodes:                                  # ends that meet within a few metres
         for b in nodes:
-            if a < b and _m(a, b) < 15 and not G.has_edge(a, b): G.add_edge(a, b, w=_m(a, b))
-    ends = [n for n in G.nodes if G.degree(n) == 1]
+            if a < b and _m(a, b) < 15 and b not in G[a]: add(a, b)
+    ends = [n for n in G if len(G[n]) == 1]
     return G, ends
+
+def _path(G, a, b):
+    d, prev, q = {a: 0.0}, {}, [(0.0, a)]
+    while q:
+        c, u = heapq.heappop(q)
+        if u == b: break
+        if c > d[u]: continue
+        for v, w in G[u].items():
+            if c + w < d.get(v, 1e18): d[v] = c + w; prev[v] = u; heapq.heappush(q, (c + w, v))
+    out = [b]
+    while out[-1] != a: out.append(prev[out[-1]])
+    return out[::-1]
 
 def apply(viz):
     done = []
@@ -73,7 +86,7 @@ def apply(viz):
                 i, e, q, cq = pick
                 R = R[:i + 1] + [[q[0], q[1], cq]] + R[i + 1:]; i += 1
                 t0 = term
-                way = nx.shortest_path(G, t0, e, weight='w')
+                way = _path(G, t0, e)
                 new = list(way) + [tuple(R[i][:2])]
                 ch = [R[0][2]]
                 for a, b in zip(new, new[1:]): ch.append(ch[-1] + _m(a, b))
