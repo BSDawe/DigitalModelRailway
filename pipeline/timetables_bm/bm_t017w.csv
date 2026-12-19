@@ -1,0 +1,31 @@
+# Boston & Maine Table 17, additional service between Springfield, Northampton and Greenfield (Connecticut River line), Official Guide, May 1948, page 104 (April 25,
+# 1948; Brendan's image, 18 Dec 2026; private repo scans/og1948_bm/). EASTERN STANDARD TIME. Signs: * daily; dagger daily except Sunday; section Sunday only; k Saturday
+# only; f on signal; sharp stops to leave passengers; r regular stop week-days, on signal Sundays (entered).
+#train col=705 num=705 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=707 num=707 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=709 num=709 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=711 num=711 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=715 num=715 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=719 num=719 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=721 num=721 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=723 num=723 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=725 num=725 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=729 num=729 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7053 num=7053 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7057 num=7057 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7065 num=7065 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7067 num=7067 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7063 num=7063 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7061 num=7061 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+mile,station,principal,prov,tz,705,707,709,711,715,719,721,723,725,729,7053,7057,7065,7067,7063,7061
+0,"Springfield, Mass.",1,MA,E,lv 6.00a,lv 7.00a,lv 9.21a,lv 11.20a,lv 12.55p,lv 4.10p,lv 4.45p,lv 5.35p,lv 8.25p,lv 10.45p,lv 7.45a,lv 10.00a,lv 12.55p,lv 4.53p,lv 6.30p,lv 9.45p
+2.0,"Brightwood, Mass.",0,MA,E,6.04a,7.04a,,11.24a,,4.14p,,r5.39p,,,,,,,,
+3.4,"Chicopee, Mass.",1,MA,E,6.08a,7.09a,,11.28a,f1.02p,4.18p,,r5.43p,,,,,,,,
+6.9,"Willimansett, Mass.",0,MA,E,6.15a,7.15a,,11.33a,,4.23p,,r5.49p,,10.56p,,,,,,
+7.9,"Holyoke, Mass.",1,MA,E,6.23a,7.21a,9.34a,11.38a,1.10p,4.29p,5.00p,5.53p,8.38p,11.01p,8.02a,10.13a,1.13p,5.10p,6.45p,9.58p
+14.7,"Mount Tom, Mass.",0,MA,E,f6.34a,,,,,4.40p,,r6.04p,,,,,,,,
+17.1,"Northampton, Mass.",1,MA,E,ar 6.38a / lv 6.41a,ar 7.34a,ar 9.46a,ar 11.55a,ar 1.25p / lv 1.25p,ar 4.47p / lv 4.47p,ar 5.15p,ar 6.08p,ar 8.53p,ar 11.17p,ar 8.20a / lv 8.30a,ar 10.25a,ar 1.28p / lv 1.28p,ar 5.25p,ar 7.00p / lv 7.00p,ar 10.12p / lv 10.12p
+23.8,"North Hatfield, Mass.",0,MA,E,,,,,f1.36p,f4.57p,,,,,,,,,,
+26.2,"Whately, Mass.",0,MA,E,,,,,,5.01p,,,,,,,,,,
+28.4,"South Deerfield, Mass.",1,MA,E,6.57a,,,,1.43p,5.05p,,,,,f8.46a,,f1.43p,,7.15p,10.27p
+36.1,"Greenfield, Mass.",1,MA,E,ar 7.10a,,,,ar 1.55p,ar 5.18p,,,,,ar 8.58a,,ar 1.55p,,ar 7.35p,ar 10.38p

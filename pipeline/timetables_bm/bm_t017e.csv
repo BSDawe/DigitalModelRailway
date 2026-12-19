@@ -1,0 +1,33 @@
+# Boston & Maine Table 17, additional service Greenfield - Northampton - Springfield, Official Guide, May 1948, page 104 (April 25, 1948; Brendan's image, 18 Dec 2026).
+# EASTERN STANDARD TIME. Signs as the outbound table.
+#train col=704 num=704 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=706 num=706 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=78 num=78 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=710 num=710 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=720 num=720 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=714 num=714 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=716 num=716 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=718 num=718 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=724 num=724 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=726 num=726 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=730 num=730 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=708 num=708 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7064 num=7064 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7050 num=7050 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7066 num=7066 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7068 num=7068 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7054 num=7054 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7058 num=7058 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+#train col=7056 num=7056 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 17, April 25, 1948)."
+mile,station,principal,prov,tz,704,706,78,710,720,714,716,718,724,726,730,708,7064,7050,7066,7068,7054,7058,7056
+36.1,"Greenfield, Mass.",1,MA,E,,,lv 5.45a,lv 6.45a,lv 8.00a,,,,lv 3.10p,,,,,lv 10.35a,,lv 3.10p,lv 4.15p,,lv 8.25p
+28.4,"South Deerfield, Mass.",1,MA,E,,,5.58a,6.56a,8.23a,,,,3.32p,,,,,10.57a,,f3.32p,,,8.37p
+26.2,"Whately, Mass.",0,MA,E,,,f6.02a,,f8.26a,,,,,,,,,,,,,,
+23.8,"North Hatfield, Mass.",0,MA,E,,,6.06a,,,,,,f3.39p,,,,,,,,,,
+17.1,"Northampton, Mass.",1,MA,E,lv 4.50a,lv 5.55a,ar 6.17a / lv 6.23a,ar 7.10a / lv 7.10a,ar 8.42a / lv 8.42a,lv 10.05a,lv 12.00p,lv 12.50p,ar 3.50p / lv 3.50p,lv 5.45p,lv 9.23p,lv 5.40a,lv 8.55a,ar 11.13a / lv 11.13a,lv 12.10p,ar 3.47p / lv 3.47p,ar 4.43p / lv 4.43p,lv 6.55p,ar 8.52p / lv 8.52p
+14.7,"Mount Tom, Mass.",0,MA,E,f4.53a,,6.27a,,,,f12.04p,,3.54p,,,,,,,,,,
+7.9,"Holyoke, Mass.",1,MA,E,5.06a,6.11a,6.39a,7.25a,8.55a,10.17a,12.15p,1.05p,4.06p,6.02p,9.43p,5.54a,9.07a,11.26a,12.23p,4.02p,4.58p,7.09p,9.06p
+6.9,"Willimansett, Mass.",0,MA,E,f5.09a,6.14a,6.41a,,,,f12.18p,,4.09p,,,5.57a,,,,,,f7.11p,
+3.4,"Chicopee, Mass.",1,MA,E,5.14a,6.19a,,,,,12.25p,,4.14p,,,6.01a,,,,,,f7.17p,
+2.0,"Brightwood, Mass.",0,MA,E,5.19a,6.22a,,7.34a,,,f12.29p,,4.18p,,,6.04a,,,,,,f7.20p,
+0,"Springfield, Mass.",1,MA,E,ar 5.27a,ar 6.30a,ar 7.00a,ar 7.40a,ar 9.08a,ar 10.30a,ar 12.35p,ar 1.20p,ar 4.25p,ar 6.25p,ar 9.58p,ar 6.10a,ar 9.24a,ar 11.40a,ar 12.40p,ar 4.17p,ar 5.15p,ar 7.25p,ar 9.25p
