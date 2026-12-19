@@ -4620,3 +4620,13 @@ SP system fixes from Brendan's review:
   are left out of the IC graph, so the extra spurs are gone; the steam line is drawn as a main line (dashed), no longer as electrified where it ran under the South Shore.
 - Stations: Randolph St., Van Buren St., Roosevelt Rd. (Central Station), 53rd St., 63rd St., Kensington and Harvey shared; the others at Chicago street-grid points on the
   electric line, named as the folder prints them ("39th Street (Oakland)").
+
+## Version 418 (18 December 2026): the Atlanta & St. Andrews Bay, and its through Pullman to Atlanta over the Central of Georgia
+
+- Atlanta & St. Andrews Bay Railway (asab_build), Panama City - Cottondale - Dothan: Official Guide, May 1948 (table dated January 4, 1948; Brendan's image), Nos. 4 and 1
+  daily, Central Time. Track: Brendan's Mississippi Rails KMZ and his own trace into Dothan (tools/asab_import.py). Panama City and Dothan at the trace ends; Alford,
+  Cottondale, Campbellton at U.S. Cities points moved onto the track; Youngstown by printed mileage (its town point is about 4 km off the line). Colour #12586E (Claude's pick).
+- Central of Georgia (cofg_build), Dothan - Albany - Macon - Atlanta: the through Pullman's run from the same table (Albany, Macon and Atlanta printed only; Eastern Time), on
+  Brendan's two Central of Georgia KMZs (tools/cofg_import.py). Nos. 4 and 1 run through Panama City - Atlanta (joined at Dothan, real_ends JOINT). Dashed: Dothan, the A&StAB
+  station to the C. of Ga. line (0.8 km); Atlanta, East Point to Terminal Station (8.5 km, no trace). Atlanta Terminal Station at Claude's approximate point. Miles not printed:
+  from the trace. Colour #6B2FA0 (Claude's pick).

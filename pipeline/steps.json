@@ -1491,6 +1491,30 @@
       "input_globs": [
         "timetables_ic/ic_s*.csv"
       ]
+    },
+    {
+      "name": "asab_build",
+      "script": "asab_build.py",
+      "inputs": [
+        "timetables_asab/asab_t001.csv",
+        "traces/asab/asab.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ]
+    },
+    {
+      "name": "cofg_build",
+      "script": "cofg_build.py",
+      "needs": [
+        "asab_build"
+      ],
+      "inputs": [
+        "timetables_cofg/cofg_t001.csv",
+        "traces/cofg/cofg.geojson",
+        "traces/asab/asab.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ]
     }
   ]
 }

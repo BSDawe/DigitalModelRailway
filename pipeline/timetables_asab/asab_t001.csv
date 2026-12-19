@@ -1,0 +1,13 @@
+# Atlanta & St. Andrews Bay Railway (the Bay Line), Panama City - Dothan (Official Guide, May 1948; table dated January 4, 1948; Brendan's image, 18 Dec 2026; private repo
+# scans/og1948_asab/). CENTRAL TIME (C.T.). Miles as printed from Panama City. * daily. Nos. 4 and 1 carry the through Pullman Panama City - Atlanta (diesel between Panama City
+# and Albany), on from Dothan over the Central of Georgia (Dothan - Albany - Macon - Atlanta): timetables_cofg/cofg_t001.csv (cofg_build).
+# Connections: Cottondale with the Louisville & Nashville; Dothan with the Atlantic Coast Line and the Central of Georgia.
+#train col=N4 num=4 dir=down days="daily" kind=passenger note="Panama City 5.20p to Dothan 7.20p, daily; through Pullman Panama City - Atlanta (on by the Central of Georgia to Albany, Macon and Atlanta, arriving 7.00 a.m.). Atlanta & St. Andrews Bay; Official Guide, May 1948 (table of January 4, 1948)."
+#train col=S1 num=1 dir=up days="daily" kind=passenger note="Dothan 8.50a to Panama City 10.55a, daily; through Pullman Atlanta - Panama City (from Atlanta 10.45 p.m. by the Central of Georgia). Atlanta & St. Andrews Bay; Official Guide, May 1948 (table of January 4, 1948)."
+mile,station,principal,prov,tz,N4,S1
+0,"Panama City, Fla.",1,FL,C,lv 5.20p,ar 10.55a
+20,"Youngstown, Fla.",0,FL,C,5.48p,10.20a
+44,"Alford, Fla.",0,FL,C,6.19p,9.47a
+51,"Cottondale, Fla.",1,FL,C,ar 6.33p / lv 6.33p,ar 9.37a / lv 9.37a
+62,"Campbellton, Fla.",0,FL,C,6.49p,9.17a
+81,"Dothan, Ala.",1,AL,C,ar 7.20p,lv 8.50a

@@ -1,0 +1,12 @@
+# Central of Georgia, Dothan - Albany - Macon - Atlanta: the Panama City - Atlanta through Pullman's run beyond the Atlanta & St. Andrews Bay, from the A&StAB table in the
+# Official Guide, May 1948 (dated January 4, 1948; Brendan's image, 18 Dec 2026; private repo scans/og1948_asab/), which prints Dothan (A. & St. A. B. Sta.), Albany, Macon and
+# Atlanta only (the C. of Ga. tables would add the stops between). Dothan Central Time, the rest Eastern Time (E.T.), as printed. * daily. Dothan printed "(Q.T.)": read as C.T.
+# Miles not printed: from the trace (Mississippi Rails C. of Ga.). Diesel between Panama City and Albany. Trains numbered 4 and 1 as in the table (the C. of Ga.'s own numbers
+# for these trains not checked).
+#train col=N4 num=4 dir=down days="daily" kind=passenger note="Through Pullman Panama City - Atlanta (Atlanta & St. Andrews Bay No. 4 to Dothan), by the Central of Georgia Dothan 7.25p - Albany - Macon - Atlanta 7.00a. Official Guide, May 1948 (A&StAB table of January 4, 1948)."
+#train col=S1 num=1 dir=up days="daily" kind=passenger note="Through Pullman Atlanta - Panama City, by the Central of Georgia Atlanta 10.45p - Macon - Albany - Dothan 8.40a, then Atlanta & St. Andrews Bay No. 1. Official Guide, May 1948 (A&StAB table of January 4, 1948)."
+mile,station,principal,prov,tz,N4,S1
+0,"Dothan, Ala.",1,AL,C,lv 7.25p,ar 8.40a
+82,"Albany, Ga.",1,GA,E,ar 10.55p,lv 7.00a
+188,"Macon, Ga.",1,GA,E,ar 2.15a / lv 4.05a,ar 2.00a / lv 2.30a
+292,"Atlanta, Ga.",1,GA,E,ar 7.00a,lv 10.45p

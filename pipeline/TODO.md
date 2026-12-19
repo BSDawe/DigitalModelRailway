@@ -88,6 +88,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   Brendan's D&M connection ends), Table 42 (Detroit - Mackinaw City) about 3 km south-west on the Owosso - Gaylord line (-83.908, 43.580). Where was the 1948 station, and how did
   the Mackinaw City trains reach it?
 
+- [ ] Atlanta & St. Andrews Bay and Central of Georgia (built V418): (1) Dothan: the C. of Ga. line passes about 0.8 km from the A&StAB station (Brendan's trace end); the
+  link between is dashed: where did the C. of Ga. trains reach the A&StAB station (the table: "Dothan (A. & St. A. B. Sta.)"; printed "(Q.T.)", read as C.T.)? (2) Atlanta:
+  East Point - Terminal Station dashed (8.5 km; a trace wanted) and Terminal Station at Claude's point (-84.3946, 33.7495). (3) Albany and Macon at the track nearest the
+  town points (Union Station / Terminal Station points welcome). (4) Youngstown by printed mileage (town point 4 km off the line). (5) Colours: A&StAB #12586E, C. of Ga.
+  #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far.
+
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] East St. Louis Relay Depot (Brendan, 18 Dec 2026): about 38 37 40.64 N, 90 09 50.88 W (38.627956, -90.164133), from the map in
   https://towns-and-nature.blogspot.com/2021/03/east-st-louis-il-railroad-terminal.html (the post does not place or describe it further). Now one station
@@ -108,7 +114,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Stub stations at Geismar and Ethel, La. (Brendan, 18 Dec 2026: to double-check; not now): IC Table 40 (ict040). Check whether the lines to them run out to a stub
   end (a branch terminal reached by a spur, or the train backing out) and whether the track and the station points are right. Now: Ethel -91.1059, 30.8095; Geismar -90.9772, 30.2052.
 - [ ] State tags (Brendan, 18 Dec 2026): Ky., Ala. and Miss. are not in the hidden-tag lists (page_template.html shortName and station_names.py TAG: add to both), so
-  Kentucky, Alabama and Mississippi stations show their state on the page. Check the other new states (La., Tex., Ark., Tenn. are in) at the same time.
+  Kentucky, Alabama and Mississippi stations show their state on the page (also Fla. and Ga., V418). Check the other new states (La., Tex., Ark., Tenn. are in) at the same time.
 - [ ] IC electric suburban, to confirm (V417): (1) Monday 5 July 1948: the folder runs Sunday schedules on the Fourth of July (a Sunday in 1948); the South Shore took Monday 5 July
   as the holiday (Brendan, 26 Nov 2026), the IC suburban runs its weekday schedule for now. (2) The electric line is drawn 50 m east of the steam line from just south of Central
   Station to Richton (Claude's drawing choice; the real right of way had the electric tracks beside the steam tracks, a few metres apart). (3) Times read as printed where odd: No. 590
