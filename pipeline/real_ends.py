@@ -106,7 +106,7 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
 NUM_JOINS = {('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
-             ('59', '16', 'Sacramento')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
+             ('59', '16', 'Sacramento'), ('313', '413', 'Concord, N.H.'), ('1', '4301', 'Concord, N.H.'), ('402', '310', 'Concord, N.H.'), ('404', '320', 'Concord, N.H.'), ('4308', '24', 'Concord, N.H.'), ('6056', '26', 'Woodsville')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)

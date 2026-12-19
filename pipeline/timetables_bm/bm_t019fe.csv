@@ -1,0 +1,14 @@
+# Boston & Maine Table 19, Boston, Concord, Whitefield, Berlin and Groveton, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs: * daily; † ex Sun; § Sun only; g daily ex Sat and Sun; d, e, y stops to leave / take passengers; f flag; h stops Friday and Saturday. Buses (■) left out.
+# Fabyan / Bretton Woods - Whitefield - Woodsville: No. 70 North Wind (to New York; Mon - Fri and Sundays: g and § columns), No. 76 Night White Mountains
+# Express (Sundays July 11 - Aug. 29, also July 5 and Sept. 6).
+#train col=70 num=70 dir=down days="Sun,Mon,Tue,Wed,Thu,Fri" kind=passenger name="North Wind" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948)."
+#train col=76 num=76 dir=down days="Sun,Mon" kind=passenger name="Night White Mountains Express" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948)."
+mile,station,principal,prov,tz,70,76
+0.0,"Fabyan-Bretton Woods, N.H.",1,NH,E,lv 12.20p,lv 8.30p
+14.5,"Whitefield, N.H.",1,NH,E,ar 12.50p / lv 12.50p,ar 8.57p / lv 9.05p
+25.8,"Littleton and Bethlehem, N.H.",1,NH,E,1.10p,9.32p
+34.3,"Sugar Hill, N.H.",1,NH,E,1.25p,9.48p
+36.3,"Lisbon, N.H.",1,NH,E,,
+41.8,"Bath, N.H.",1,NH,E,,
+46.3,"Woodsville, N.H.",1,NH,E,ar 1.45p,ar 10.13p

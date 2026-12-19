@@ -1,0 +1,16 @@
+# Boston & Maine Table 19, Boston, Concord, Whitefield, Berlin and Groveton, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs: * daily; † ex Sun; § Sun only; g daily ex Sat and Sun; d, e, y stops to leave / take passengers; f flag; h stops Friday and Saturday. Buses (■) left out.
+# Berlin - Whitefield - Littleton - Woodsville. No. 72 on to White River Jct. (arr. 10.50 a.m.) and Boston (Table 22); No. 4308 on from Woodsville (t019e).
+#train col=72 num=72 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). On to White River Jct. and Boston (Table 22)."
+#train col=4308 num=4308 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). On to Concord and Boston."
+mile,station,principal,prov,tz,72,4308
+0.0,"Berlin, N.H.",1,NH,E,lv 7.10a,lv 1.40p
+5.6,"Gorham, N.H.",1,NH,E,7.20a,1.50p
+10.1,"Randolph, N.H.",1,NH,E,7.31a,f2.01p
+21.0,"Jefferson, N.H.",1,NH,E,7.52a,2.22p
+28.6,"Whitefield, N.H.",1,NH,E,ar 8.08a / lv 8.15a,ar 2.38p / lv 2.45p
+39.9,"Littleton and Bethlehem, N.H.",1,NH,E,8.40a,3.10p
+48.4,"Sugar Hill, N.H.",1,NH,E,8.55a,3.25p
+50.4,"Lisbon, N.H.",1,NH,E,9.00a,3.30p
+55.9,"Bath, N.H.",1,NH,E,9.10a,3.40p
+60.4,"Woodsville, N.H.",1,NH,E,ar 9.20a,ar 3.50p

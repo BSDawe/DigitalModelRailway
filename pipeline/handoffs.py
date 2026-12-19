@@ -17,7 +17,7 @@ HANDOFF = {
     'mec_ro': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'),
     'onmec002n': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'), 'onmec002s': ('MEC_PORTLAND_UNION_ME', B_BOSTON, 'Boston & Maine'),
     # Montreal - Boston (CV Ambassador, CP Alouette and Red Wing): B&M Concord - Boston (Table 7) for now; the B&M north of Concord when its tables come in
-    'oncn051a': ('CP_CONCORD_N_H', B_BOSTON, 'Boston & Maine'), 'oncp024': ('CP_CONCORD_N_H', B_BOSTON, 'Boston & Maine'),
+    'oncn051a': ('CP_CONCORD_N_H', B_BOSTON, 'Boston & Maine'), 'oncp024': ('CP_WOODSVILLE_N_H', B_BOSTON, 'Boston & Maine', False),   # the Alouette: B&M Concord - Plymouth - Woodsville (Table 19)
     'oncp024r': ('CP_CONCORD_N_H', B_BOSTON, 'Boston & Maine'),
 }
 
@@ -32,7 +32,7 @@ def apply(viz, gt=None):
     for L in lines:
         h = HANDOFF.get(L['key'])
         if not h: continue
-        hg, fg, other = h; st = L['stations']
+        hg, fg, other = h[:3]; far = h[3] if len(h) > 3 else True; st = L['stations']
         for t in L.get('trips', []):
             s = t['stops']; gids = [st[x[0]]['gid'] for x in s]
             if hg not in gids or fg not in gids: continue
@@ -50,7 +50,7 @@ def apply(viz, gt=None):
                     if not u.get('stops'): continue
                     e = u['stops'][-1] if want_end else u['stops'][0]
                     if ms[e[0]]['gid'] != hg: continue
-                    if not any(ms[x[0]]['gid'] == fg for x in u['stops']): continue   # the other piece runs from (to) the far end
+                    if far and not any(ms[x[0]]['gid'] == fg for x in u['stops']): continue   # the other piece runs from (to) the far end
                     if not (_days(u['svc']) & _days(t['svc'])): continue
                     ut = e[1] if want_end else e[2]
                     gap = (tm - ut) % 86400 if want_end else (ut - tm) % 86400

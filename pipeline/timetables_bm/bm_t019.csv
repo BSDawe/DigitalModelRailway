@@ -1,0 +1,27 @@
+# Boston & Maine Table 19, Boston, Concord, Whitefield, Berlin and Groveton, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs: * daily; † ex Sun; § Sun only; g daily ex Sat and Sun; d, e, y stops to leave / take passengers; f flag; h stops Friday and Saturday. Buses (■) left out.
+# Concord - Plymouth - Woodsville. Nos. 3, 413, 49, 77, 4301 continue Table 7 trains (3, 313, 325, 307, 1) from Concord; No. 5 (the Alouette) goes on to Montreal
+# as CP No. 211 (handed off at Woodsville). No. 3 Winnipesaukee: Sundays June 20 - Sept. 5, also July 5. The Red Wing (No. 325) runs via White River Jct. (Table 22).
+#train col=3 num=3 dir=down days="Mon" kind=passenger name="Winnipesaukee" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). Runs Sundays June 20 - Sept. 5, also July 5 and Sept. 6."
+#train col=3s num=3 dir=down days="Sun" kind=passenger name="Winnipesaukee" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). Runs Sundays June 20 - Sept. 5, also July 5 and Sept. 6."
+#train col=5 num=5 dir=down days="daily" kind=passenger name="The Alouette" note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). On to Montreal as CP No. 211 (the Alouette); from Boston 8.00 a.m. (Table 7)."
+#train col=4001 num=4001 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948)."
+#train col=49 num=49 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). From Boston 7.45 p.m. by No. 325 (Table 7). No checked baggage."
+#train col=413 num=413 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). From Boston 3.30 p.m. by No. 313 (Table 7)."
+#train col=77 num=77 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). From Boston 11.30 a.m. with the Ambassador, No. 307 (Table 7)."
+#train col=4301 num=4301 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948). From Boston 1.50 a.m. by No. 1 (Table 7)."
+mile,station,principal,prov,tz,3,3s,5,4001,49,413,77,4301
+73.3,"Concord, N.H.",1,NH,E,lv 9.35a,lv 9.35a,lv 9.55a,lv 3.30a,lv 9.50p,lv 5.25p,lv 1.30p,lv 4.20a
+91.7,"Tilton, N.H.",1,NH,E,10.02a,10.02a,10.22a,4.00a,10.21p,5.53p,1.58p,4.49a
+100.9,"Laconia, N.H.",1,NH,E,10.18a,10.18a,10.41a,4.19a,10.38p,6.11p,2.16p,5.14a
+102.3,"Lakeport, N.H.",1,NH,E,,,,4.24a,,6.14p,2.19p,5.17a
+107.1,"Weirs, N.H.",1,NH,E,10.27a,10.27a,10.51a,4.31a,h10.49p,y6.30p,2.27p,5.25a
+111.0,"Meredith, N.H.",1,NH,E,10.35a,10.35a,11.00a,4.40a,y10.57p,6.38p,2.35p,5.35a
+119.1,"Ashland, N.H.",1,NH,E,10.47a,10.47a,11.12a,4.56a,y11.12p,6.50p,2.47p,5.49a
+124.6,"Plymouth, N.H.",1,NH,E,ar 10.55a,ar 10.55a,ar 11.20a / lv 11.25a,ar 5.03a / lv 5.08a,ar 11.20p / lv 11.25p,ar 7.00p,ar 2.55p / lv 3.05p,ar 5.57a / lv 6.10a
+132.3,"Rumney, N.H.",1,NH,E,,,,5.23a,,,3.20p,6.25a
+140.2,"Wentworth, N.H.",1,NH,E,,,,5.37a,,,3.34p,6.39a
+143.9,"Warren, N.H.",1,NH,E,,,d11.56a,5.45a,,,3.42p,6.47a
+148.7,"Glencliff, N.H.",1,NH,E,,,,f5.55a,,,3.52p,6.58a
+155.6,"Pike, N.H.",1,NH,E,,,,f6.08a,,,4.03p,7.12a
+166.9,"Woodsville, N.H.",1,NH,E,,,ar 12.35p,ar 6.30a,ar 12.50a,,ar 4.30p,ar 7.35a

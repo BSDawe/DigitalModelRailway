@@ -1,0 +1,12 @@
+# Boston & Maine Table 19, Boston, Concord, Whitefield, Berlin and Groveton, Official Guide, May 1948, page 105 (April 25, 1948; Brendan's image, private repo scans/og1948_bm/).
+# EASTERN STANDARD TIME. Signs: * daily; † ex Sun; § Sun only; g daily ex Sat and Sun; d, e, y stops to leave / take passengers; f flag; h stops Friday and Saturday. Buses (■) left out.
+# Woodsville - Whitefield - Lancaster, Sunday No. 6051 (with the Alouette at Woodsville). Lancaster mile as printed (by Whitefield).
+#train col=6051 num=6051 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 19, April 25, 1948)."
+mile,station,principal,prov,tz,6051
+166.9,"Woodsville, N.H.",1,NH,E,lv 12.40p
+171.4,"Bath, N.H.",1,NH,E,
+176.9,"Lisbon, N.H.",1,NH,E,1.01p
+178.9,"Sugar Hill, N.H.",1,NH,E,f1.06p
+187.4,"Littleton and Bethlehem, N.H.",1,NH,E,1.28p
+198.7,"Whitefield, N.H.",1,NH,E,1.50p
+213.3,"Lancaster, N.H.",1,NH,E,ar 2.25p

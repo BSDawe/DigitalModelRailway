@@ -4691,3 +4691,12 @@ SP system fixes from Brendan's review:
 - Brendan (18 Dec 2026): the 1949 public timetable is used only to fill gaps the May 1948 Guide leaves (not imported whole). Table 33 (the Conway branch and the
   Mountaineer) is left for the Mountaineer to-do.
 - handoffs.py: the partner must run from the far end (No. 211 had matched a Portsmouth Branch train at Concord).
+
+## Version 427 (19 December 2026): B&M Guide Table 19 (Concord - Plymouth - Woodsville - Whitefield - Berlin)
+
+- Table 19 in eight files: Concord - Plymouth - Woodsville, Woodsville - Littleton - Whitefield - Berlin, Woodsville - Whitefield - Fabyan (the New York trains No. 71 Night
+  White Mountains Express, No. 75 / 70 North Wind, No. 76), Sunday Woodsville - Lancaster (Nos. 6051 / 6056). Buses (■) left out. All on track; Ashland, Rumney, Warren,
+  Sugar Hill, Jefferson, Randolph by printed mileage (town points off the line); Whitefield - Fabyan forced (traced 18.9 mi by Wing Road, printed 14.5).
+- The Alouette (CP 211 / 212) now hands off at Woodsville (B&M Nos. 5 / 20 Concord - Woodsville); Table 19's renumbered trains joined at Concord (313-413, 1-4301,
+  402-310, 404-320, 4308-24) and Woodsville (6056-26) in real_ends NUM_JOINS. Shared stations: Woodsville, Plymouth (the CP's), Littleton and Bethlehem, Whitefield, Fabyan
+  (the MEC's).
