@@ -1,0 +1,22 @@
+# Boston & Maine Table 16, Connecticut River Line, Official Guide, May 1948, page 104 (April 25, 1948; Brendan's images, private repo scans/og1948_bm/p104_t16_*).
+# EASTERN STANDARD TIME. B&M track only (the New Haven / Pennsylvania legs to New York and Washington and the CV legs north of White River Jct. are other railways' trains). Signs: * daily; † ex Sun; § Sun only; f flag; d, k, p, x, y, z, g, #, ♆ stop signs (stops).
+# Woodsville - Wells River - White River Jct. No. 302 the New Englander from Wells River (from Montreal as CP No. 210). No. 76: Sundays July 11 - Aug. 29, also July 5.
+#train col=302 num=302 dir=down days="daily" kind=passenger name="New Englander" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948). From Montreal as CP No. 210 (the Red Wing)."
+#train col=72 num=72 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=70 num=70 dir=down days="Sun,Mon,Tue,Wed,Thu,Fri" kind=passenger name="North Wind" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=728 num=728 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=7060 num=7060 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=76 num=76 dir=down days="Sun,Mon" kind=passenger name="Night White Mountains Express" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+mile,station,principal,prov,tz,302,72,70,728,7060,76
+0.0,"Woodsville, N.H.",1,NH,E,,lv 9.30a,lv 1.50p,lv 4.15p,lv 5.10p,lv 10.20p
+0.3,"Wells River, Vt.",1,VT,E,lv 1.20a,,,,,
+5.5,"Newbury, Vt.",1,VT,E,,y9.40a,,4.30p,f5.20p,
+8.5,"Conicut, Vt.",1,VT,E,,g9.45a,k2.04p,g4.35p,g5.25p,10.35p
+12.4,"Bradford, Vt.",1,VT,E,f1.37a,9.53a,,4.43p,5.32p,
+19.3,"Fairlee, Vt.",1,VT,E,,10.05a,2.20p,5.00p,5.45p,10.53p
+22.1,"Ely, Vt.",1,VT,E,,f10.11a,,5.06p,f5.51p,
+24.4,"Northboro, Vt.",1,VT,E,,f10.15a,,5.11p,f5.56p,
+26.6,"Thetford, Vt.",1,VT,E,,10.21a,,5.16p,f6.01p,
+31.2,"Kendall, Vt.",1,VT,E,,f10.29a,,k5.24p,,
+36.6,"Norwich-Hanover, Vt.",1,VT,E,,10.39a,,5.34p,6.19p,
+40.7,"White River Jct., Vt.",1,VT,E,ar 2.20a,ar 10.50a,ar 3.05p,ar 5.45p,ar 6.30p,ar 11.35p

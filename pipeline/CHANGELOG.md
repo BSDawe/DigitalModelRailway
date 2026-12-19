@@ -4700,3 +4700,16 @@ SP system fixes from Brendan's review:
 - The Alouette (CP 211 / 212) now hands off at Woodsville (B&M Nos. 5 / 20 Concord - Woodsville); Table 19's renumbered trains joined at Concord (313-413, 1-4301,
   402-310, 404-320, 4308-24) and Woodsville (6056-26) in real_ends NUM_JOINS. Shared stations: Woodsville, Plymouth (the CP's), Littleton and Bethlehem, Whitefield, Fabyan
   (the MEC's).
+
+## Version 428 (19 December 2026): B&M Guide Tables 22 and 16; the Ambassador, Red Wing and Montrealer handed off
+
+- Table 22 (Concord - Franklin - Lebanon - White River Jct.) and Table 16 (Connecticut River line: Springfield - Brattleboro - Bellows Falls - White River Jct. -
+  Wells River - Woodsville), B&M track only (New Haven / Pennsylvania legs and the CV north of White River Jct. are other railways'). All on track; the CV's own track
+  on the line (White River Jct. - Windsor, Brattleboro - East Northfield) drawn in CV colour from its Ambassador line.
+- Handoffs (Brendan's joint-train approach): the Ambassador hands off to the CV at White River Jct. (B&M No. 307 / 332 Concord - White River Jct.); its New York section
+  (CV 77 / 74) at Springfield (B&M Nos. 777 / 744 Springfield - White River Jct., the summer numbers); the Red Wing (B&M New Englander, Nos. 325 / 302) to Wells River,
+  where the CP takes over (CP 209 / 210); the Montrealer / Washingtonian (CV 21 / 20) split at Springfield and White River Jct., the B&M (Nos. 733 / 732) between.
+  handoffs.MID: a through line split in two at the B&M's ends (the feed keeps one trip with the B&M stops dropped).
+- Table 22 numbers Nos. 313, 310, 320 run on past Concord under the same numbers, so Table 19's 313-413, 402-310, 404-320 are sections (no longer joined).
+- Readings: the 6.20 a.m. White River Jct. - Woodsville train has no number printed (unnumbered); No. 727 Valley Express (Fridays June 25 - Sept. 3) first printed at
+  East Northfield; No. 75 / 70 North Wind at East Northfield; No. 76 leaves White River Jct. after midnight (Mon and Tue).

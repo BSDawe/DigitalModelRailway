@@ -1,0 +1,28 @@
+# Boston & Maine Table 16, Connecticut River Line, Official Guide, May 1948, page 104 (April 25, 1948; Brendan's images, private repo scans/og1948_bm/p104_t16_*).
+# EASTERN STANDARD TIME. B&M track only (the New Haven / Pennsylvania legs to New York and Washington and the CV legs north of White River Jct. are other railways' trains). Signs: * daily; † ex Sun; § Sun only; f flag; d, k, p, x, y, z, g, #, ♆ stop signs (stops).
+# White River Jct. - Springfield. No. 732: the Washingtonian (from Montreal by the CV). No. 78: the Red Wing's Springfield cars (from Wells River). No. 744: the Ambassador's
+# New York section (June 21 - Sept. 10; No. 74 otherwise). No. 70 North Wind, last printed at East Northfield; No. 76 Night White Mountains Express (Sundays July 11 -
+# Aug. 29, also July 5: here leaving White River Jct. after midnight, Mon and Tue), last printed at Brattleboro.
+#train col=732 num=732 dir=down days="daily" kind=passenger name="The Washingtonian" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948). The Washingtonian: from Montreal by the Central Vermont, on to New York and Washington."
+#train col=78 num=78 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948). The Red Wing's Springfield cars."
+#train col=712 num=712 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=72 num=72 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=744 num=744 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948). The Ambassador's New York section (runs June 21 - Sept. 10)."
+#train col=70 num=70 dir=down days="Sun,Mon,Tue,Wed,Thu,Fri" kind=passenger name="North Wind" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=728 num=728 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=7060 num=7060 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=76 num=76 dir=down days="Mon,Tue" kind=passenger name="Night White Mountains Express" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+mile,station,principal,prov,tz,732,78,712,72,744,70,728,7060,76
+0.0,"White River Jct., Vt.",1,VT,E,lv 12.45a,lv 3.00a,lv 7.20a,lv 11.15a,lv 1.53p,lv 3.20p,lv 6.10p,lv 6.45p,lv 12.20a
+14.1,"Windsor, Vt.",1,VT,E,,3.23a,7.45a,11.41a,2.25p,,6.47p,7.10p,
+22.0,"Claremont Junction, N.H.",1,NH,E,,3.40a,8.00a,11.55a,2.37p,3.56p,7.01p,7.23p,
+32.1,"Charlestown, N.H.",1,NH,E,,p3.54a,8.18a,12.11p,2.49p,,7.14p,7.38p,
+39.2,"Bellows Falls, Vt.",1,VT,E,ar 1.42a / lv 1.42a,ar 4.06a / lv 4.18a,ar 8.29a / lv 8.35a,ar 12.22p / lv 12.30p,ar 3.00p / lv 3.05p,ar 4.23p / lv 4.23p,ar 7.25p / lv 7.38p,ar 7.48p / lv 7.53p,
+53.9,"Putney, Vt.",1,VT,E,,,9.02a,12.52p,d3.24p,,f7.57p,,
+62.9,"Brattleboro, Vt.",1,VT,E,ar 2.15a / lv 2.20a,ar 4.52a / lv 4.58a,ar 9.16a / lv 9.23a,ar 1.05p / lv 1.10p,ar 3.37p / lv 3.42p,ar 4.57p / lv 5.03p,ar 8.10p / lv 8.25p,ar 8.27p / lv 8.32p,ar 1.55a
+73.5,"East Northfield, Mass.",1,MA,E,,p5.14a,9.50a,1.28p,3.57p,ar k5.18p,8.43p,8.47p,
+87.1,"Greenfield, Mass.",1,MA,E,,5.45a,10.30a,2.05p,4.22p,,9.30p,9.10p,
+94.8,"South Deerfield, Mass.",1,MA,E,,z5.58a,10.42a,,,,,9.22p,
+106.1,"Northampton, Mass.",1,MA,E,,6.23a,10.58a,2.33p,4.50p,,9.59p,9.40p,
+115.3,"Holyoke, Mass.",1,MA,E,,6.39a,11.12a,2.50p,5.05p,,10.14p,9.55p,
+123.2,"Springfield, Mass.",1,MA,E,ar 3.45a,ar 7.00a,ar 11.30a,ar 3.10p,ar 5.23p,,ar 10.30p,ar 10.15p,

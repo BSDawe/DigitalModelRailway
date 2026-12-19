@@ -1,0 +1,23 @@
+# Boston & Maine Table 16, Connecticut River Line, Official Guide, May 1948, page 104 (April 25, 1948; Brendan's images, private repo scans/og1948_bm/p104_t16_*).
+# EASTERN STANDARD TIME. B&M track only (the New Haven / Pennsylvania legs to New York and Washington and the CV legs north of White River Jct. are other railways' trains). Signs: * daily; † ex Sun; § Sun only; f flag; d, k, p, x, y, z, g, #, ♆ stop signs (stops).
+# White River Jct. - Wells River - Woodsville. No. 325 the New Englander (the Red Wing's B&M name): on to Montreal as CP No. 209 from Wells River. The 6.20 a.m. train
+# (no number printed in its column) is entered unnumbered. Kendall is printed Kendall (Pompanoosuc).
+#train col=325 num=325 dir=down days="daily" kind=passenger name="New Englander" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948). On to Montreal as CP No. 209 (the Red Wing)."
+#train col=7055 num=7055 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=71 num=71 dir=down days="Sat" kind=passenger name="Night White Mountains Express" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=75 num=75 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger name="North Wind" note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=777 num=777 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+#train col=Train num=Train dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 16, April 25, 1948)."
+mile,station,principal,prov,tz,325,7055,71,75,777,Train
+123.2,"White River Jct., Vt.",1,VT,E,lv 12.30a,lv 7.15p,lv 4.00a,lv 2.45p,lv 3.20p,lv 6.20a
+127.3,"Norwich-Hanover, Vt.",1,VT,E,,f7.24p,,,3.29p,6.30a
+132.7,"Kendall, Vt.",1,VT,E,,,,,3.36p,f6.37a
+137.3,"Thetford, Vt.",1,VT,E,,f7.38p,,,3.43p,6.44a
+139.5,"Northboro, Vt.",1,VT,E,,f7.43p,,,f3.48p,6.49a
+141.8,"Ely, Vt.",1,VT,E,,,,,3.53p,6.54a
+144.6,"Fairlee, Vt.",1,VT,E,,f7.55p,,3.20p,4.00p,7.03a
+151.5,"Bradford, Vt.",1,VT,E,f1.12a,f8.07p,,,4.17p,7.21a
+155.4,"Conicut, Vt.",1,VT,E,,,,,f4.23p,f7.27a
+158.4,"Newbury, Vt.",1,VT,E,,f8.19p,,3.36p,x4.29p,7.34a
+163.6,"Wells River, Vt.",1,VT,E,ar 1.40a,,,,,
+163.9,"Woodsville, N.H.",1,NH,E,,ar 8.30p,ar 5.10a,ar 3.50p,ar 4.40p,ar 7.45a

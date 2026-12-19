@@ -97,7 +97,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
-    14, 17, 19, 36, 37, 38. Still to transcribe: 16 (Connecticut River: overlaps the CV / NH trains on the map), 20 - 23, 25 - 28, 30; 33 (Conway branch: with the Mountaineer to-do).
+    14, 16, 17, 19, 22, 36, 37, 38. Still to transcribe: 20, 21, 23, 25 - 28, 30; 33 (Conway branch: with the Mountaineer to-do).
   - First build in Version 420 (bm_build, 16 lines, all on track): the trains of those tables not already drawn by other builds (the SKIP lists in bm_build.py).
   - Track: Brendan's Mississippi Rails Boston__Maine.kmz (private repo traces/bm/), imported by tools/bm_import.py. Claude's joins in bm_build: Hoosick Falls (the two
     trace pieces) and the trace's Troy end to Troy Union Station (330 m); Troy - Albany over the NYC's route (owner none). Claude's station points: Salem, Peabody, Wakefield
@@ -114,7 +114,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
     Medford, 49 Swampscott, 51 Lakeport, 54 Suncook Valley, 60 - 62, 65 Ayer - Nashua, 66 Lexington, 67 Stoneham, 76 Boston - Lancaster, 77 South Acton - Maynard, 78 Hoosac
     Tunnel - Wilmington, 83 Boston and Waltham (page sheet: /tmp only; render pages with pdftoppm -r 150).
   - Joint trains (V425, handoffs.py): MEC handed off at Portland, CV / CP at Concord. To do: (1) the Mountaineer (mec_mt, Brendan: to fix): B&M Boston - Dover (and on to
-    Intervale / the MEC?) handed off to the MEC; (2) the Alouette hands off at Woodsville since V427; move the CV / Red Wing handoffs north (White River Jct. / Wells River) when the B&M tables for Concord - White River Jct. -
+    Intervale / the MEC?) handed off to the MEC; (2) done V427 / V428 (Alouette at Woodsville, Red Wing at Wells River, Ambassador at White River Jct. and Springfield, Montrealer split); the B&M tables for Concord - White River Jct. -
     Wells River are in; (3) other joint trains elsewhere to bring to this approach as they come up (Brendan's general rule).
   - Readings: T6 No. 54 Millers Falls f10.23 - Orange 10.29 (11 mi in 6 min) as printed; T11 No. 21 North Berwick a7.57 - Wells n8.04; T14 No. 2420 Peabody 5.41 - Salem 6.29.
 - [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):

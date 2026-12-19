@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 427). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 428). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 428: B&M Guide Tables 22 and 16; Ambassador, Red Wing, Montrealer handed off (handoffs.MID for a middle stretch).
 - 427: B&M Guide Table 19 (Concord - Woodsville - Whitefield - Berlin / Fabyan); the Alouette handed off at Woodsville.
 - 426: B&M Guide Tables 36 (Gloucester), 37 (Manchester - Lawrence), 38 (Portsmouth Branch).
 - 425: joint trains handed off (handoffs.py): B&M with the MEC at Portland, with the CV / CP at Concord (Brendan's general approach).
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 327: San Francisco Third and Townsend depot at Brendan's point.
 - 326: California views (California, San Francisco Bay, Los Angeles).
 - 325: the SP ferry San Francisco - Oakland Pier (31 sailings, the boats printed with the trains).
-- 324: state tags hidden for Mexico and the Soo Line's "S.D.".
 
 ## After each version
 
