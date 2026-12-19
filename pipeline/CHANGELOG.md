@@ -4645,3 +4645,9 @@ SP system fixes from Brendan's review:
 - Track: Brendan's Mississippi Rails Boston & Maine KMZ (tools/bm_import.py; pieces completed after 1948 or abandoned before it left out). Claude's joins at Hoosick Falls and
   Troy; Troy - Albany over the NYC's route. Station points: the stations shared with other railways at those railways' points; others at U.S. Cities points moved onto the
   track, Salem, Peabody and Wakefield at Claude's points, the rest by printed mileage. Table 7's Winchester Highlands row moved so the miles run in order.
+
+## Version 421 (18 December 2026): B&M Troy - Albany connections
+
+- B&M Table 6 (Brendan): the Troy - Albany times printed under Nos. 54, 55, 57, 58 and 67 are those of the New York Central's Troy - Albany trains (NYC Table 86 Nos. 705,
+  724, 706, 711, 724), so those B&M trains now start or end at Troy Union Station, the connection named in their notes. No. 59 (the Minute Man, Troy 7.50 - Albany 8.15 p.m.),
+  with no matching NYC train, runs through to Albany. No. 58's Troy departure read as 12.00 noon.

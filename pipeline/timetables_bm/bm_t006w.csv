@@ -9,10 +9,10 @@
 #train col=5501 num=5501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train for Bellows Falls (on by the Cheshire line beyond this table)."
 #train col=501 num=501 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=503 num=503 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
-#train col=55 num=55 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
-#train col=5609 num=5609 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Joins No. 57 at Troy for Albany."
+#train col=55 num=55 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Ends at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 724 (NYC Table 86)."
+#train col=5609 num=5609 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). At Troy with No. 57; Troy - Albany by New York Central No. 706 (NYC Table 86)."
 #train col=5503 num=5503 dir=down days="daily" kind=passenger name="Green Mountain" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train for Bellows Falls (on by the Cheshire line beyond this table)."
-#train col=57 num=57 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
+#train col=57 num=57 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Ends at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 706 (NYC Table 86)."
 #train col=507 num=507 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
 #train col=509 num=509 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). No checked baggage."
 #train col=511 num=511 dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
@@ -30,7 +30,7 @@
 #train col=523 num=523 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=5551 num=5551 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train for Bellows Falls (on by the Cheshire line beyond this table)."
 #train col=65 num=65 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
-#train col=67 num=67 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
+#train col=67 num=67 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Ends at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 724 (NYC Table 86)."
 #train col=5003 num=5003 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=95 num=95 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=5005 num=5005 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
@@ -64,5 +64,5 @@ mile,station,principal,prov,tz,51,5501,501,503,55,5609,5503,57,507,509,511,505,5
 163.4,"Hoosick Falls, N.Y.",0,NY,E,6.59a,,,,12.06p,,,3.52p,,,,,6.59p,,,,,,,,,,,,7.36a,12.09p,,,,,
 167.6,"Eagle Bridge, N.Y.",1,NY,E,7.07a,,,,f12.12p,lv 3.26p,,4.05p,,,,,,,,,,,,,,,,,7.43a,e12.15p,,,,,
 174.1,"Johnsonville, N.Y.",1,NY,E,7.18a,,,,f12.21p,,,4.17p,,,,,,,,,,,,,,,,,,f12.25p,,,,,
-190.4,"Troy, N.Y.",1,NY,E,ar 7.50a,,,,ar 12.50p / lv 2.00p,ar 4.00p,,ar 4.45p / lv 4.55p,,,,,ar 7.35p / lv 7.50p,,,,,,,,,ar 4.45a,,,ar 8.20a,ar 12.50p / lv 2.00p,,,,,ar 4.10a
-196.6,"Albany, N.Y.",1,NY,E,,,,,ar 2.20p,,,ar 5.20p,,,,,ar 8.15p,,,,,,,,,,,,,ar 2.20p,,,,,
+190.4,"Troy, N.Y.",1,NY,E,ar 7.50a,,,,ar 12.50p,ar 4.00p,,ar 4.45p,,,,,ar 7.35p / lv 7.50p,,,,,,,,,ar 4.45a,,,ar 8.20a,ar 12.50p,,,,,ar 4.10a
+196.6,"Albany, N.Y.",1,NY,E,,,,,,,,,,,,,ar 8.15p,,,,,,,,,,,,,,,,,,

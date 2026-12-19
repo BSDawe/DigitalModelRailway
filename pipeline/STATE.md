@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 18 December 2026 (Version 420). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 18 December 2026 (Version 421). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -403,6 +403,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 421: B&M Troy - Albany legs are the NYC's connecting trains (Brendan); only No. 59 runs through to Albany.
 - 420: the Boston & Maine, first build (bm_build, 16 lines from Guide Tables 6, 7, 8, 11, 12, 14, 17; Brendan's KMZ track).
 - 419: Macon - Atlanta a separate (unnumbered) Central of Georgia train.
 - 418: the Atlanta & St. Andrews Bay (Panama City - Dothan) and its through Pullman to Atlanta over the Central of Georgia (asab_build, cofg_build).
@@ -488,7 +489,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 320: six more held SP tables built (37, 45, 73, 74, 87, 91c).
 - 319: Peninsula commute from the SP public timetable (all stations and trains).
 - 318: SP off WP track in Oakland; El Costeño; Sun-Tan note; Cananea - Del Rio miles.
-- 317: SP train names (Coaster, Del Monte, Senator, El Dorado, Governor, Sierra); West Coast No. 59 - 16 through.
 
 ## After each version
 

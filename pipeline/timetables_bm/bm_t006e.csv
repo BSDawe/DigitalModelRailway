@@ -11,12 +11,12 @@
 #train col=5504 num=5504 dir=down days="ex Sun" kind=passenger name="Mount Royal" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train from Bellows Falls (by the Cheshire line, beyond this table)."
 #train col=52 num=52 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=512 num=512 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
-#train col=54 num=54 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
+#train col=54 num=54 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Starts at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 705 (NYC Table 86)."
 #train col=520 num=520 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=522 num=522 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
 #train col=5508 num=5508 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train from Bellows Falls (by the Cheshire line, beyond this table)."
-#train col=5606 num=5606 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). On from Eagle Bridge toward Bennington (another table); Albany - Troy with No. 58."
-#train col=58 num=58 dir=down days="daily" kind=passenger name="Minute Man" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
+#train col=5606 num=5606 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). On from Eagle Bridge toward Bennington (another table); Albany - Troy by New York Central No. 711 (NYC Table 86)."
+#train col=58 num=58 dir=down days="daily" kind=passenger name="Minute Man" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Starts at Troy (Union Station); the Albany times in the table are the connecting New York Central train, No. 711 (NYC Table 86)."
 #train col=5510 num=5510 dir=down days="ex Sun" kind=passenger name="Green Mountain" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train from Bellows Falls (by the Cheshire line, beyond this table)."
 #train col=524 num=524 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Not on May 31, June 17, July 5, Sept. 6, Oct. 12."
 #train col=526 num=526 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
@@ -27,14 +27,14 @@
 #train col=5550 num=5550 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train from Bellows Falls (by the Cheshire line, beyond this table)."
 #train col=64 num=64 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=5006 num=5006 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
-#train col=5606s num=5606 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). On from Eagle Bridge toward Bennington (another table); Albany - Troy with No. 58."
+#train col=5606s num=5606 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). On from Eagle Bridge toward Bennington (another table); Albany - Troy by New York Central No. 711 (NYC Table 86)."
 #train col=5008 num=5008 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=5512 num=5512 dir=down days="Sun" kind=passenger name="Green Mountain" note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948). Train from Bellows Falls (by the Cheshire line, beyond this table)."
 #train col=68 num=68 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 #train col=66 num=66 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 6, April 25, 1948)."
 mile,station,principal,prov,tz,502,506,5202,510,508,5504,52,512,54,520,522,5508,5606,58,5510,524,526,60,62,5502,5004,5550,64,5006,5606s,5008,5512,68,66
-196.6,"Albany, N.Y.",1,NY,E,,,,,,,,,lv 5.45a,,,,,lv 10.30a,,,,,,,,,,,,,,,
-190.4,"Troy, N.Y.",1,NY,E,,,,,,,lv 4.40a,,ar 6.06a / lv 6.50a,,,,lv 11.10a,ar 10.55a / lv 12.00p,,,,lv 1.20p,lv 4.10p,,,,lv 6.30a,,lv 11.10a,,,lv 1.50p,lv 4.10p
+196.6,"Albany, N.Y.",1,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+190.4,"Troy, N.Y.",1,NY,E,,,,,,,lv 4.40a,,lv 6.50a,,,,lv 11.10a,lv 12.00p,,,,lv 1.20p,lv 4.10p,,,,lv 6.30a,,lv 11.10a,,,lv 1.50p,lv 4.10p
 174.1,"Johnsonville, N.Y.",1,NY,E,,,,,,,,,7.22a,,,,,,,,,1.48p,4.40p,,,,,,,,,,4.34p
 167.6,"Eagle Bridge, N.Y.",1,NY,E,,,,,,,,,7.34a,,,,ar 11.52a,,,,,2.09p,4.52p,,,,,,ar 11.43a,,,f2.23p,4.55p
 163.4,"Hoosick Falls, N.Y.",0,NY,E,,,,,,,5.20a,,7.43a,,,,,12.38p,,,,2.19p,5.01p,,,,7.10a,,,,,2.30p,5.05p
