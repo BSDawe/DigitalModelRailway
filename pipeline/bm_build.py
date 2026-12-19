@@ -3,7 +3,7 @@ timetables_bm/ (tools/bm_gen.py writes the CSVs). Track: Brendan's Mississippi R
 York Central's Troy - Albany line already on the map (owner none) for the Troy - Albany legs of Table 6.
 Stations: shared with the lines on the map where they are the same station (North Station, Lowell, Nashua, Manchester, Concord, Haverhill, Lawrence, Exeter, Dover, Portland
 Union Station, Troy and Albany Union Stations, Springfield); the rest at U.S. Cities points moved onto the track (within 2.5 km), otherwise by printed mileage.
-Trains also drawn by other builds are left out here for now (SKIP: Maine Central through trains Boston - Portland, the CV Ambassador, the Gull): to be joined later.
+The Maine Central, Central Vermont and CP through trains run as B&M trains here and are handed off at Portland and Concord (handoffs.py at assembly).
 Eastern Standard Time, shown on the Pacific clock (three hours earlier)."""
 import csv, json, math, os, re
 from pyproj import Transformer
@@ -71,9 +71,9 @@ def _feed(add):
     add(ab_lines._xy([p[:2] for p in _TA]), 1.0, 'b', 'none')
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
 ab_lines.EXT_GRAPH['sk:bm'] = lambda: ab_lines.make_graph(_feed, tie_end=300, tie_loose=150, tie_each=True)
-SKIP = {'t007w': {'3', '307'}, 't007ws': {'3', '307'}, 't007e': {'4', '332'}, 't007es': {'4', '332'},
-        't008w': {'11', '15', '19', '23', '25', '27', '1001'}, 't008e': {'8', '12', '14', '16', '1042', '1046', '1050'},
-        't011w': {'21'}, 't011e': {'22'}}
+import handoffs
+ab_lines.IGNORE_DRAWN |= set(handoffs.HANDOFF)   # the MEC / CV / CP lines are cut back to Portland and Concord at assembly: the B&M draws its own track
+SKIP = {}   # since Version 425 the Boston legs of the MEC / CV / CP through trains are B&M trains, handed off at Portland and Concord (handoffs.py; Brendan, 18 Dec 2026)
 FORCE = (('Troy, N.Y.', 'Albany, N.Y.'),  ('Melrose, Mass.', 'Reading, Mass.'), ('Durham, N.H.', 'Dover, N.H.'), ('Hamilton and Wenham, Mass.', 'Ipswich, Mass.'),
          ('North Hampton, N.H.', 'Portsmouth, N.H.'), ('Salem, Mass.', 'Danvers, Mass.'))
 LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 'to Troy'), ('t006e', 'Albany – Troy – Greenfield – Fitchburg – Boston', 'to Boston'),

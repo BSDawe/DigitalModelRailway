@@ -108,9 +108,9 @@ Last updated 17 December 2026 (Version 414; interurban list added).
     Dover, 37 Boston - Danvers via Salem, 38 Boston - Danvers - Topsfield via Wakefield Jct., 39 Marblehead, 41 Saugus, 44 Wolfeboro, 46 Portsmouth - Dover - Concord, 47
     Medford, 49 Swampscott, 51 Lakeport, 54 Suncook Valley, 60 - 62, 65 Ayer - Nashua, 66 Lexington, 67 Stoneham, 76 Boston - Lancaster, 77 South Acton - Maynard, 78 Hoosac
     Tunnel - Wilmington, 83 Boston and Waltham (page sheet: /tmp only; render pages with pdftoppm -r 150).
-  - Overlaps to settle before building: MEC through trains (Kennebec 11/12, Flying Yankee 15/16, Pine Tree 19/14, Penobscot 27/22, Gull 23/8, Nos. 21, 25 ...) already drawn
-    Boston - Portland by the MEC build; CV Ambassador 307 / 332 and CP 209 - 214 Montreal - Boston via Concord and Lowell; the Mountaineer (mec_mt). Plan: B&M tables give the
-    Boston legs with stops, joined to the MEC / CV / CP pieces (real_ends JOINT); show Brendan the list first.
+  - Joint trains (V425, handoffs.py): MEC handed off at Portland, CV / CP at Concord. To do: (1) the Mountaineer (mec_mt, Brendan: to fix): B&M Boston - Dover (and on to
+    Intervale / the MEC?) handed off to the MEC; (2) move the CV / CP handoff north (White River Jct. / Wells River) when the B&M tables for Concord - White River Jct. -
+    Wells River are in; (3) other joint trains elsewhere to bring to this approach as they come up (Brendan's general rule).
   - Readings: T6 No. 54 Millers Falls f10.23 - Orange 10.29 (11 mi in 6 min) as printed; T11 No. 21 North Berwick a7.57 - Wells n8.04; T14 No. 2420 Peabody 5.41 - Salem 6.29.
 - [ ] B&M Tables 39 - 51 (Brendan, 18 Dec 2026: to do): the Guide's B&M pages list them by name and mileage only (schedules elsewhere: the B&M suburban folders?):
   39 Boston - Medford (5.1 mi); 40 Boston - Maynard (27.3); 41 Boston - Bedford (14.8); 42 Nashua - Milford (11.8), Peterboro (39.5) and Keene (56.8); 43 Boston - Gleasondale

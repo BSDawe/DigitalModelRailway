@@ -1526,7 +1526,8 @@
         "traces/bm/bm.geojson",
         "places/us/us_cities.csv",
         "ab_lines.py",
-        "ab_table.py"
+        "ab_table.py",
+        "handoffs.py"
       ],
       "input_globs": [
         "timetables_bm/bm_t*.csv"

@@ -4670,3 +4670,15 @@ SP system fixes from Brendan's review:
 - North Adams, Mass. (Brendan): one union station, B&M owner, New York Central (B&A North Adams branch, Table 91) a tenant, at Brendan's point 42 41 49.42 N, 73 06 49.42 W
   (moved onto the B&M track, 17 m). merge_stations joins BM_NORTH_ADAMS_MA and NYC_NORTH_ADAMS_MASS; terminal_track.extend carries the NYC line on from its old end to the
   station (a straight 220 m, drawn solid). Version 423's deploy also fixed: terminal_track no longer needs networkx (the deploy lacks it).
+
+## Version 425 (18 December 2026): joint trains handed off (B&M with the MEC, CV and CP)
+
+- Brendan's general approach to joint trains (18 Dec 2026): like the UP - SP handoff at Ogden, each railway draws a through train over its own track in its own colour,
+  and at the handoff the train passes to the next railway; clicking it shows the whole timetable and lights the whole route. New assembly pass handoffs.py (before
+  real_ends): the foreign piece is cut at the handoff station (page and feed), its unused stations and track beyond dropped, and joined (next / prev) to the train that
+  meets it there (same time at the handoff, else the same number within an hour, else the nearest; days must agree).
+- Applied: Maine Central through trains (mec, mec_lw, mec_ro, onmec002n / s) handed off from the B&M at Portland Union Station; the Montreal trains (CV Ambassador
+  307 / 332, CP Alouette 211 / 212 and Red Wing 209 / 210) at Concord for now (the B&M north of Concord comes with its tables). 23 joins: MEC 21 / B&M 25, 711 / 1005,
+  721 / 1001, 1 / 101, Sunday 14 / 10, 702 / 1042; CP 211 / 5, 212 / 20, 210 / 302, 209 / 325; the rest by the same number.
+- bm_build: the trains it left out (SKIP) are now built (24 more trips); ab_lines.IGNORE_DRAWN lets it draw its own track where the cut-back lines used to.
+- Not yet: the Mountaineer (mec_mt) still runs over the B&M in MEC colour (to do).

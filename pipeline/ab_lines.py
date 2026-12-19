@@ -51,6 +51,7 @@ HAND = {('cp', 'edmonton'): (-113.5090, 53.5395),           # the CP station, 10
 BITS = {'cp': {0, 1, 2, 10, 11, 12, 13, 14, 15, 16, 17, 18, 22, 23, 24, 25, 26, 27, 28},
         'cn': {2, 3, 4, 5, 6, 7, 8, 9, 19, 20, 21, 23, 29, 30}}
 # the CPR's running rights over the CN, Kneehill - Drumheller - Rosedale (1927): CN track in this box is in the CP graph too
+IGNORE_DRAWN = set()   # line keys whose track does not count as already drawn (set by a step: handoffs.py's cut-back lines)
 CP_OVER_CN = (-112.80, -112.60, 51.39, 51.50)
 BIT_OWNER = {2: 'cp'}                                          # a trace in another railway's graph that is that railway's track (drawn in its colour)
 # the CN into its downtown Red Deer station over CP track (after 1941; Brendan): CP track in this box is in the CN graph too
@@ -385,6 +386,7 @@ def build(specs, log=print):
             if s['owner'] != 'none' and not s.get('est') and s['a'] <= c <= s['b']: return s['owner']
         return L_owner
     for L in vd['lines']:
+        if L['key'] in IGNORE_DRAWN: continue                     # lines cut back at assembly (handoffs.py): their track here is not drawn by them
         if L.get('mainline') and not L.get('water'):
             xy = _xy([p[:2] for p in L['route']]); segs = L.get('segments', []); none = [(s['a'], s['b']) for s in segs if s['owner'] == 'none']
             run, ro = [], None
