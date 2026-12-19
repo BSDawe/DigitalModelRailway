@@ -1,0 +1,44 @@
+# Boston & Maine Table 11, Portland Division, Boston and Portland via Portsmouth (the Eastern Route), Boston to Portland, Official Guide, May 1948, page 103 (April 25,
+# 1948; Brendan's image, 18 Dec 2026; private repo scans/og1948_bm/). EASTERN STANDARD TIME. Miles as printed (North Berwick 74.2 by Portsmouth). Signs: * daily; dagger
+# daily except Sunday; section Sunday only; double dagger daily except Saturday and Sunday; psi will not run May 31, July 5 or Sept. 6; square no checked baggage; a stops to
+# leave passengers; f on signal; j stops to discharge June 18 - Sept. 12; n stops to discharge Fridays and Saturdays June 18 - Sept. 11; o stops to receive passengers;
+# q, t flag / regular stops (entered); r stops only on the holidays (left out); y stops to discharge from Salem and west; z flag until June 17, then regular.
+# The Dover rows (arr. / lve. Dover, the Portsmouth - Dover connections by train (Table 48, not printed here) or by bus, triangle) are not entered. Joint columns ("235-147",
+# "217-123", "207-107", "2003-1005") are a train to Portsmouth and a Table 8 train from Dover: only the Portsmouth train is entered here. Additional trains (Boston k12.00 noon
+# and Sun. 8.45 p.m., arriving Portsmouth 1.37 and 10.19 p.m.) entered with the two times printed.
+#train col=207 num=207 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Passengers for Dover and beyond by connection at Portsmouth (Table 8 train from Dover)."
+#train col=209 num=209 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=217 num=217 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Passengers for Dover and beyond by connection at Portsmouth (Table 8 train from Dover)."
+#train col=235 num=235 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Passengers for Dover and beyond by connection at Portsmouth (Table 8 train from Dover)."
+#train col=233 num=233 dir=down days="ex Sun" kind=passenger name="Beach Comber" note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). First trip June 18, last trip Sept. 25."
+#train col=241 num=241 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=247 num=247 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Daily except Saturday and Sunday; not on May 31, July 5, Sept. 6."
+#train col=251 num=251 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=21 num=21 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=259 num=259 dir=down days="ex Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=269 num=269 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=265 num=265 dir=down days="daily" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=2003 num=2003 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Passengers for Dover and beyond by connection at Portsmouth (Table 8 train from Dover)."
+#train col=2005 num=2005 dir=down days="Sun,Mon" kind=passenger name="Beach Special" note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Sundays June 20 - Sept. 12; also July 5 and Sept. 6."
+#train col=2013 num=2013 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=2027 num=2027 dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948)."
+#train col=A1200 num=Train dir=down days="Sat" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Boston 12.00 noon - Portsmouth 1.37 p.m., Saturday only. No checked baggage."
+#train col=A0845 num=Train dir=down days="Sun" kind=passenger note="Boston & Maine; Official Guide, May 1948 (Table 11, April 25, 1948). Additional train: Boston 8.45 - Portsmouth 10.19 p.m., Sunday only."
+mile,station,principal,prov,tz,207,209,217,235,233,241,247,251,21,259,269,265,2003,2005,2013,2027,A1200,A0845
+0,"Boston, Mass.",1,MA,E,lv 6.20a,lv 8.00a,lv 11.30a,lv 2.30p,lv 3.50p,lv 3.55p,lv 4.36p,lv 5.01p,lv 6.00p,lv 7.45p,lv 9.45p,lv 10.45p,lv 7.20a,lv 8.00a,lv 12.45p,lv 5.45p,lv 12.00p,lv 8.45p
+11.6,"Lynn, Mass.",1,MA,E,6.49a,8.20a,11.48a,2.48p,,,4.59p,5.19p,6.20p,8.07p,10.03p,,7.40a,8.18a,1.03p,6.03p,,
+12.8,"Swampscott, Mass.",1,MA,E,,,z11.51a,,,,5.04p,,,8.10p,10.06p,,,,1.06p,6.06p,,
+16.3,"Salem, Mass.",1,MA,E,6.59a,8.31a,11.58a,2.57p,,,5.10p,5.27p,6.29p,8.20p,10.13p,o11.08p,7.50a,8.27a,1.13p,6.13p,,
+18.3,"Beverly, Mass.",1,MA,E,7.08a,8.37a,12.04p,3.02p,,,5.16p,5.32p,6.34p,8.25p,10.18p,,7.56a,,1.18p,6.19p,,
+22.7,"Hamilton and Wenham, Mass.",0,MA,E,7.17a,8.44a,12.15p,3.10p,,4.29p,5.26p,5.41p,6.41p,8.33p,10.28p,,8.03a,,1.27p,f6.26p,,
+27.8,"Ipswich, Mass.",0,MA,E,7.28a,8.54a,12.27p,3.18p,,4.37p,5.35p,5.49p,6.47p,8.40p,10.35p,11.23p,8.13a,,1.35p,6.33p,,
+37.3,"Newburyport, Mass.",1,MA,E,7.51a,9.11a,12.47p,3.34p,,4.53p,5.51p,6.06p,7.01p,8.55p,11.00p,11.34p,8.31a,,1.50p,6.43p,,
+46.5,"Hampton, N.H.",0,NH,E,8.11a,9.24a,1.01p,3.51p,4.51p,5.06p,6.04p,6.19p,7.14p,9.13p,11.13p,y11.45p,8.46a,9.05a,2.04p,,,
+48.7,"North Hampton, N.H.",0,NH,E,8.17a,f9.31a,1.06p,f3.55p,,5.10p,,f6.31p,,,,,,,f2.08p,,,
+56.9,"Portsmouth, N.H.",1,NH,E,ar 8.28a,ar 9.43a,ar 1.17p,ar 4.08p,5.08p,ar 5.21p,ar 6.20p,ar 6.42p,7.33p,ar 9.30p,ar 11.28p,12.02a,ar 9.03a,9.20a,ar 2.21p,ar 7.10p,ar 1.37p,ar 10.19p
+74.2,"North Berwick, Me.",1,ME,E,,,,,,,,,a7.57p,,,a12.25a,,a9.44a,,,,
+82.0,"Wells Beach, Me.",0,ME,E,,,,,5.40p,,,,n8.04p,,,,,,,,,
+87.1,"Kennebunk, Me.",1,ME,E,,,,,5.48p,,,,,,,j12.39a,,9.59a,,,,
+96.2,"Biddeford, Me.",0,ME,E,,,,,6.00p,,,,8.20p,,,12.50a,,10.11a,,,,
+100.8,"Old Orchard Beach, Me.",0,ME,E,,,,,6.11p,,,,f8.30p,,,q12.57a,,10.20a,,,,
+111.8,"Portland, Me.",1,ME,E,,,,,ar 6.30p,,,,ar 8.50p,,,ar 1.15a,,ar 10.35a,,,,
