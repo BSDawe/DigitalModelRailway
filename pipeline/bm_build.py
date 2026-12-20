@@ -74,14 +74,17 @@ class _G(dict):
         if k[1] in SHARE: return SHARE[k[1]]
         n, st = _split(k[1]); return 'BM_' + re.sub(r'\W+', '_', n.upper()).strip('_') + '_' + st
 ab_lines.EXT_GID = _G()
-def _feed(add):
+_FIDN = []   # feature name by add() call (the graph's fid order)
+def _feed(add0):
+    def add(pts, w, src, own, name=''):
+        _FIDN.append(name); add0(pts, w, src, own)
     add(ab_lines._xy([[-73.3542371, 42.902962], [-73.3542296, 42.9029401]]), 1.0, 'b', 'bm')   # the two Hoosick Falls pieces of the trace meet here
     add(ab_lines._xy([[-73.6882412, 42.7343877], [-73.68649, 42.731684]]), 1.0, 'b', 'bm')     # the trace's Troy end to Troy Union Station (Claude's join, about 330 m)
     for f in G['features']:
         if f['properties']['name'] == 'Portland, ME to ME/NH State Line': continue
         if f['properties']['name'] == 'Andover & Wilmington RR': continue   # the main line's old alignment at Andover, abandoned 1848 (Brendan, 19 Dec 2026)
         if f['properties']['name'] == 'Lowell MA to Lawrence MA': continue   # the Lowell & Lawrence, abandoned before 1944 (Brendan, 19 Dec 2026)
-        add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'bm')
+        add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'bm', f['properties']['name'])
     add(ab_lines._xy([p[:2] for p in _TA]), 1.0, 'b', 'none')
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
     # the Central Vermont's own track on the Connecticut River line (White River Jct. - Windsor, Brattleboro - East Northfield), from its Ambassador line: B&M trains
@@ -92,7 +95,24 @@ def _feed(add):
     for a, b in ((210.6, 22624.7), (101263.4, 118283.9)):
         pts = [q[:2] for q in _CV if a - 1 <= q[2] <= b + 1]
         if len(pts) > 1: add(ab_lines._xy(pts), 1.0, 'b', 'cn')
-ab_lines.EXT_GRAPH['sk:bm'] = lambda: ab_lines.make_graph(_feed, tie_end=300, tie_loose=150, tie_each=True)
+# crossings that are not junctions: the ties the graph makes between lines within 150 m are taken out around these points (lon, lat, radius m)
+FLYOVER = [(-71.277264, 42.375578, 250, 'Boston to Fitchburg MA', 'North Cambridge Jct to Jefferson MA')]   # Waltham: the Central Massachusetts over the Fitchburg (Brendan, 20 Dec 2026)
+def _bm_graph():
+    _FIDN.clear()
+    G, nodes, tree = ab_lines.make_graph(_feed, tie_end=300, tie_loose=150, tie_each=True)
+    import math, numpy as np
+    from scipy.spatial import cKDTree
+    def names(n): return {_FIDN[a['fid'] - 1] for _, _, a in G.edges(n, data=True) if a.get('src') != 'join' and a.get('fid')}
+    for lon, lat, r, na, nb in FLYOVER:
+        c = ab_lines._xy([[lon, lat]])[0]; cut = []
+        for u, v, a in G.edges(data=True):
+            if a.get('src') != 'join' or min(math.dist(u, c), math.dist(v, c)) > r: continue
+            nu, nv = names(u), names(v)
+            if (na in nu and nb in nv) or (nb in nu and na in nv): cut.append((u, v))
+        G.remove_edges_from(cut); print('flyover', na, '/', nb, len(cut), 'ties cut')
+    nodes = list(G.nodes)
+    return (G, nodes, cKDTree(np.array(nodes)))
+ab_lines.EXT_GRAPH['sk:bm'] = _bm_graph
 import handoffs
 ab_lines.IGNORE_DRAWN |= set(handoffs.HANDOFF) | set(handoffs.MID)   # the MEC / CV / CP lines are cut back to Portland and Concord at assembly: the B&M draws its own track
 SKIP = {}   # since Version 425 the Boston legs of the MEC / CV / CP through trains are B&M trains, handed off at Portland and Concord (handoffs.py; Brendan, 18 Dec 2026)

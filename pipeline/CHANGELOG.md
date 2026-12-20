@@ -4779,3 +4779,7 @@ SP system fixes from Brendan's review:
 ## Version 437
 
 - The Lowell & Lawrence (Lowell - Lawrence direct) taken out of the B&M track: gone by 1944 (Brendan, from a 1944 USGS topo). The State of Maine (Table 30, Nos. 81 / 83 / 3318) now runs Lowell - Lowell Jct. - Western Route - Lawrence, 14.6 mi; Lawrence's mile (Claude's estimate, the table prints none) moved to 58.8 to match.
+
+## Version 438
+
+- Waltham: the Central Massachusetts crosses the Fitchburg main line on a flyover, not a wye (Brendan, 20 Dec 2026). bm_build FLYOVER cuts the graph's ties between the two lines there. The Fitchburg trains (Tables 6, 28) had been running along the Central Mass from the wye east of Waltham and switching back at the crossing; they now stay on the Fitchburg, and Waltham (Fitchburg) is on its own line downtown, no longer beside Waltham North.
