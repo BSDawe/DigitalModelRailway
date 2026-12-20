@@ -4775,3 +4775,7 @@ SP system fixes from Brendan's review:
 ## Version 436
 
 - The B&M main line's old alignment at Andover (the Andover & Wilmington RR line, abandoned 1848) taken out of the track; the Boston - Dover - Intervale trains (Table 33), which had taken it, now run on the 1848 line (138.7 mi traced against 139.6 printed). Brendan, 19 Dec 2026.
+
+## Version 437
+
+- The Lowell & Lawrence (Lowell - Lawrence direct) taken out of the B&M track: gone by 1944 (Brendan, from a 1944 USGS topo). The State of Maine (Table 30, Nos. 81 / 83 / 3318) now runs Lowell - Lowell Jct. - Western Route - Lawrence, 14.6 mi; Lawrence's mile (Claude's estimate, the table prints none) moved to 58.8 to match.

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 436). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 437). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 437: the Lowell & Lawrence out of the B&M track (gone by 1944, Brendan); the State of Maine by Lowell Jct.
 - 436: the B&M's 1848-abandoned Andover alignment out of the track (Brendan); Table 33 on the 1848 main line.
 - 435: B&M additional trains 1020/224/2025/2007 from the 1949 timetable; 1949 comparison finished.
 - 434: B&M local stations minor (bm_gen works out the principal stations); the Woburn extras from the 1949 timetable.
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 336: PE Venice Short Line stops at Culver City and Palms.
 - 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
 - 334: Tidewater Southern Escalon at mile 19.8 as printed.
-- 333: Quincy Railroad; Tidewater Southern mixed train (WP subsidiary).
 
 ## After each version
 

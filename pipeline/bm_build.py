@@ -79,7 +79,8 @@ def _feed(add):
     add(ab_lines._xy([[-73.6882412, 42.7343877], [-73.68649, 42.731684]]), 1.0, 'b', 'bm')     # the trace's Troy end to Troy Union Station (Claude's join, about 330 m)
     for f in G['features']:
         if f['properties']['name'] == 'Portland, ME to ME/NH State Line': continue
-        if f['properties']['name'] == 'Andover & Wilmington RR': continue   # the main line's old alignment at Andover, abandoned 1848 (Brendan, 19 Dec 2026)   # the Eastern Route north of North Berwick: no trains on it in 1948 (Brendan, 18 Dec 2026)
+        if f['properties']['name'] == 'Andover & Wilmington RR': continue   # the main line's old alignment at Andover, abandoned 1848 (Brendan, 19 Dec 2026)
+        if f['properties']['name'] == 'Lowell MA to Lawrence MA': continue   # the Lowell & Lawrence, abandoned before 1944 (Brendan, 19 Dec 2026)
         add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'bm')
     add(ab_lines._xy([p[:2] for p in _TA]), 1.0, 'b', 'none')
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
@@ -95,7 +96,7 @@ ab_lines.EXT_GRAPH['sk:bm'] = lambda: ab_lines.make_graph(_feed, tie_end=300, ti
 import handoffs
 ab_lines.IGNORE_DRAWN |= set(handoffs.HANDOFF) | set(handoffs.MID)   # the MEC / CV / CP lines are cut back to Portland and Concord at assembly: the B&M draws its own track
 SKIP = {}   # since Version 425 the Boston legs of the MEC / CV / CP through trains are B&M trains, handed off at Portland and Concord (handoffs.py; Brendan, 18 Dec 2026)
-FORCE = (('Whitefield, N.H.', 'Fabyan-Bretton Woods, N.H.'), ('Troy, N.Y.', 'Albany, N.Y.'),  ('Melrose, Mass.', 'Reading, Mass.'), ('Durham, N.H.', 'Dover, N.H.'), ('Hamilton and Wenham, Mass.', 'Ipswich, Mass.'),
+FORCE = (('Whitefield, N.H.', 'Fabyan-Bretton Woods, N.H.'), ('Lowell, Mass.', 'Lawrence, Mass.'), ('Troy, N.Y.', 'Albany, N.Y.'),  ('Melrose, Mass.', 'Reading, Mass.'), ('Durham, N.H.', 'Dover, N.H.'), ('Hamilton and Wenham, Mass.', 'Ipswich, Mass.'),
          ('North Hampton, N.H.', 'Portsmouth, N.H.'), ('Salem, Mass.', 'Danvers, Mass.'))
 LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 'to Troy'), ('t006e', 'Albany – Troy – Greenfield – Fitchburg – Boston', 'to Boston'),
          ('t007w', 'Boston – Lowell – Nashua – Concord', 'to Concord'), ('t007e', 'Concord – Nashua – Lowell – Boston', 'to Boston'),

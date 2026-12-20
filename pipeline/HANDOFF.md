@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 436 is published (https://bsdawe.github.io/DigitalModelRailway/): The B&M main line's old alignment at Andover (the Andover & Wilmington RR line, abandoned 1848) taken out of the track; the Boston - Dover - Intervale trains (Table 33), which had taken it, now run on the 1848 line (138.7 mi traced against 139.6 printed). Brendan, 19 Dec 2026.
+- Version 437 is published (https://bsdawe.github.io/DigitalModelRailway/): The Lowell & Lawrence (Lowell - Lawrence direct) taken out of the B&M track: gone by 1944 (Brendan, from a 1944 USGS topo). The State of Maine (Table 30, Nos. 81 / 83 / 3318) now runs Lowell - Lowell Jct. - Western Route - Lawrence, 14.6 mi; Lawrence's mile (Claude's estimate, the table prints none) moved to 58.8 to match.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 
