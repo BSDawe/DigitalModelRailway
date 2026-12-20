@@ -1,0 +1,15 @@
+# Lake Superior & Ishpeming Railroad, Big Bay Branch, Marquette - Big Bay; table dated March, 1948 (Official Guide page; Brendan's image, 20 Dec 2026).
+# Central time as printed. Signs: a Tuesday, Thursday and Saturday; f stops on signal; + coupon stations. No. 12 West Yard a12.37 p.m. (main table) not drawn: no track on file.
+# East Branch (Munising - Stillman - Doty - Cusino) printed with no trains: not entered.
+#train col=No11 num=11 dir=down days="Tue,Thu,Sat" kind=passenger links="No. 11 from Lawson (lsi_t002)" note="Lake Superior & Ishpeming No. 11, Marquette 8.55 a.m. - Big Bay 10.40 a.m., Tuesday, Thursday and Saturday (table dated March, 1948; Central time as printed)."
+#train col=No12 num=12 dir=up days="Tue,Thu,Sat" kind=passenger note="Lake Superior & Ishpeming No. 12, Big Bay 11.10 a.m. - Marquette 12.50 p.m., Tuesday, Thursday and Saturday (table dated March, 1948; Central time as printed)."
+mile,station,principal,prov,tz,No11,No12
+0,"Marquette, Mich.",1,MI,C,lv 8.55a,ar 12.50p
+5,"Sugar Loaf, Mich.",0,MI,C,f9.27a,f12.09p
+9,"Della, Mich.",0,MI,C,f9.38a,f11.59a
+13,"Buckroe, Mich.",0,MI,C,f9.48a,f11.50a
+15,"Granot, Mich.",0,MI,C,f9.56a,f11.43a
+16,"Birch, Mich.",0,MI,C,f10.01a,f11.40a
+21,"Antlers, Mich.",0,MI,C,f10.15a,f11.26a
+23,"Homeier, Mich.",0,MI,C,f10.19a,f11.22a
+27,"Big Bay, Mich.",1,MI,C,ar 10.40a,lv 11.10a

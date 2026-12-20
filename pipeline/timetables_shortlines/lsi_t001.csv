@@ -1,0 +1,20 @@
+# Lake Superior & Ishpeming Railroad, Munising - Lawson - Princeton; table dated March, 1948 (Official Guide page; Brendan's image, 20 Dec 2026; private repo scans/og1948_shortlines/lsi_1948_03.png).
+# Central time as printed. Signs: dagger daily except Sunday (every train here); f stops on signal; + coupon stations. Bold (principal): Munising, Munising Junc., Stillman, Chatham, Eben, Lawson, Little Lake, Princeton.
+# Not entered: Merriam (5), Munising Junc. (6; DSS&A connection), Vail (10), Dixon (14): dashes for both trains. Little Lake: C&NW connection; Eben: Soo Line connection (the Soo's Eben Junction station, shared).
+# No. 2 waits at Little Lake 4.55 - 6.15 a.m. as printed; Stillman 8.20 - Munising 9.00 a.m. (9 mi in 40 min) as printed.
+# Track: Lake Superior & Ishpeming KML (Mississippi Rails; Brendan, 20 Dec 2026), the Munising, Marquette & Southeastern lines (LS&I from 1924).
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Lake Superior & Ishpeming No. 3, Munising 3.30 p.m. - Lawson 5.35 / 5.50 p.m. - Little Lake 6.40 p.m. - Princeton 7.10 p.m., daily except Sunday (table dated March, 1948; Central time as printed)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Lake Superior & Ishpeming No. 2, Princeton 4.35 a.m. - Little Lake 4.55 / 6.15 a.m. - Lawson 6.50 / 7.05 a.m. - Munising 9.00 a.m., daily except Sunday (table dated March, 1948; Central time as printed)."
+mile,station,principal,prov,tz,No3,No2
+0,"Munising, Mich.",1,MI,C,lv 3.30p,ar 9.00a
+9,"Stillman, Mich.",1,MI,C,f4.02p,f8.20a
+16,"Slapneck, Mich.",0,MI,C,f4.28p,f7.48a
+18,"Chatham, Mich.",1,MI,C,4.42p,7.42a
+20,"Eben, Mich.",1,MI,C,f4.59p,f7.32a
+23,"Rumely, Mich.",0,MI,C,f5.12p,f7.22a
+25,"Dorsey, Mich.",0,MI,C,f5.21p,f7.14a
+28,"Lawson, Mich.",1,MI,C,ar 5.35p / lv 5.50p,ar 6.50a / lv 7.05a
+32,"Carlshend, Mich.",0,MI,C,f6.05p,f6.30a
+38,"Little Lake, Mich.",1,MI,C,ar 6.40p / lv 6.40p,ar 4.55a / lv 6.15a
+43,"Gwinn, Mich.",0,MI,C,f7.01p,f4.40a
+45,"Princeton, Mich.",1,MI,C,ar 7.10p,lv 4.35a

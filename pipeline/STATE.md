@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 438). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 439). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 439: the Lake Superior & Ishpeming (Munising - Princeton, Lawson - Marquette, Big Bay Branch; shortlines_build).
 - 438: Waltham flyover (Central Mass over the Fitchburg; Brendan): Fitchburg trains on their own line, Waltham at Brendan's point; bm_build FLYOVER for crossings that are not junctions.
 - 437: the Lowell & Lawrence out of the B&M track (gone by 1944, Brendan); the State of Maine by Lowell Jct.
 - 436: the B&M's 1848-abandoned Andover alignment out of the track (Brendan); Table 33 on the 1848 main line.
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 338: Eastern Steamship Lines S.S. Evangeline cruises, New York - Bermuda - Nassau.
 - 337: Norfolk & Washington steamer, Hudson River Day Line, Catalina steamer, Matson Lurline, Isle of Pines steamer (us_boats_build.py).
 - 336: PE Venice Short Line stops at Culver City and Palms.
-- 335: PE Pasadena - Oak Knoll Line (Brendan's trace).
 
 ## After each version
 

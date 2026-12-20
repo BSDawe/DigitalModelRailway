@@ -927,7 +927,11 @@
         "traces/shortlines/ssr.geojson",
         "timetables_shortlines/dm_t001.csv",
         "timetables_shortlines/dm_t002.csv",
-        "traces/shortlines/dm.geojson"
+        "traces/shortlines/dm.geojson",
+        "timetables_shortlines/lsi_t001.csv",
+        "timetables_shortlines/lsi_t002.csv",
+        "timetables_shortlines/lsi_t003.csv",
+        "traces/shortlines/lsi.geojson"
       ]
     },
     {

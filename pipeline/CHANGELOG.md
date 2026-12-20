@@ -4783,3 +4783,7 @@ SP system fixes from Brendan's review:
 ## Version 438
 
 - Waltham: the Central Massachusetts crosses the Fitchburg main line on a flyover, not a wye (Brendan, 20 Dec 2026). bm_build FLYOVER cuts the graph's ties between the two lines there. The Fitchburg trains (Tables 6, 28) had been running along the Central Mass from the wye east of Waltham and switching back at the crossing; they now stay on the Fitchburg, and Waltham (Fitchburg) is on its own line downtown, no longer beside Waltham North. Waltham (Fitchburg) at Brendan's point (42 22 27.93 N, 71 14 05.45 W).
+
+## Version 439
+
+- The Lake Superior & Ishpeming (shortlines_build: lsi, lsi_mq, lsi_bb): Munising - Lawson - Little Lake - Princeton (Nos. 2 / 3), Lawson - Marquette (Nos. 10 / 11), the Big Bay Branch (Nos. 11 / 12, Tue., Thu., Sat.), from the Official Guide page dated March, 1948 (Brendan's image) and his Mississippi Rails KML; Central time. Eben shares the Soo's Eben Junction station. Iron-ore brown #7A5C1E is Claude's pick. Not drawn: West Yard (No. 11 9.08 a.m., No. 10 5.05 a.m., Big Bay No. 12 12.37 p.m.; no LS&I Marquette - West Yard track on file); dash-only stations Merriam, Munising Junc., Vail, Dixon; the East Branch (no trains). Marquette (LS&I) at the trace's Marquette end (approximate), separate from the DSS&A's Marquette.

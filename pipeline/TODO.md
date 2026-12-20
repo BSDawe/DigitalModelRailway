@@ -94,6 +94,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   town points (Union Station / Terminal Station points welcome). (4) Youngstown by printed mileage (town point 4 km off the line). (5) Colours: A&StAB #12586E, C. of Ga.
   #6B2FA0, Claude's picks. (6) Fla. and Ga. join Ky. / Ala. / Miss. in the state-tag item below. (7) C. of Ga. stops between Dothan and Atlanta: only the through-car table so far. (8) Macon - Atlanta trains (separate since V419) unnumbered: their C. of Ga. numbers wanted.
 
+- [ ] Lake Superior & Ishpeming (built V439): (1) West Yard: No. 11 runs on to West Yard 9.08 a.m., No. 10 starts there 5.05 a.m., and the Big Bay No. 12 passes it 12.37 p.m.
+  (Tue., Thu., Sat.): not drawn, no LS&I Marquette - West Yard track on file; does the Big Bay train run by West Yard? (2) Marquette (LS&I) station point: at the trace end where
+  the Lawson and Big Bay lines meet (Claude, approximate), kept apart from the DSS&A's Marquette (the table: connection with the DSS&A): the LS&I depot? (3) Lawson at the wye
+  (approximate); intermediate stations by printed mileage. (4) Colour #7A5C1E (iron-ore brown) is Claude's pick.
+
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,

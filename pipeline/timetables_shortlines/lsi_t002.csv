@@ -1,0 +1,15 @@
+# Lake Superior & Ishpeming Railroad, Lawson - Marquette; table dated March, 1948 (Official Guide page; Brendan's image, 20 Dec 2026). Miles from Munising, as printed.
+# Central time as printed. Signs: dagger daily except Sunday; f stops on signal. Marquette: DSS&A connection.
+# Not entered: West Yard (55; No. 11 9.08 a.m., No. 10 lv 5.05 a.m.; Big Bay No. 12 a12.37 p.m.), Forestville, Eagle Mills, Negaunee, Ishpeming, Barnes (no times): no LS&I track
+# Marquette - West Yard - Ishpeming on file. No. 11 runs on from Marquette to Big Bay on Tue., Thu., Sat. (lsi_t003).
+#train col=No11 num=11 dir=down days="ex Sun" kind=passenger links="on to Big Bay as No. 11 Tue., Thu., Sat. (lsi_t003)" note="Lake Superior & Ishpeming No. 11, Lawson 7.15 a.m. - Marquette 8.40 a.m., daily except Sunday (West Yard 9.08 a.m. printed: not drawn); table dated March, 1948; Central time as printed."
+#train col=No10 num=10 dir=up days="ex Sun" kind=passenger note="Lake Superior & Ishpeming No. 10, (West Yard 5.05 a.m., not drawn) Marquette 5.25 a.m. - Lawson 6.50 a.m., daily except Sunday (table dated March, 1948; Central time as printed)."
+mile,station,principal,prov,tz,No11,No10
+28,"Lawson, Mich.",1,MI,C,lv 7.15a,ar 6.50a
+30,"Dukes, Mich.",0,MI,C,f7.22a,f6.37a
+31,"Selma, Mich.",0,MI,C,f7.27a,f6.30a
+34,"Skandia, Mich.",0,MI,C,f7.38a,f6.18a
+38,"Yalmer, Mich.",0,MI,C,f7.48a,f6.06a
+42,"Mangum, Mich.",0,MI,C,f8.03a,f5.51a
+48,"Harvey, Mich.",0,MI,C,f8.20a,f5.37a
+52,"Marquette, Mich.",1,MI,C,ar 8.40a,lv 5.25a
