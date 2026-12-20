@@ -99,8 +99,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   the Lawson and Big Bay lines meet (Claude, approximate), kept apart from the DSS&A's Marquette (the table: connection with the DSS&A): the LS&I depot? (3) Lawson at the wye
   (approximate); intermediate stations by printed mileage. (4) Colour #7A5C1E (iron-ore brown) is Claude's pick.
 
-- [ ] Duluth, Missabe & Iron Range (built V440): (1) Hibbing: the GN track from the DM&IR into the 1948 station (Brendan's point) wanted; a 1.7 mi dashed link meanwhile
-  (Iron Junction - Hibbing 20.2 mi against 18 printed). (2) Station points by Mississippi Rails piece ends (Claude, approximate): Two Harbors, Tower, Tower Junction, Allen Junction,
+- [ ] Duluth, Missabe & Iron Range (built V440): (1) Hibbing: done (GN track from gn_mw.geojson into the 1948 station). (2) Station points by Mississippi Rails piece ends (Claude, approximate): Two Harbors, Tower, Tower Junction, Allen Junction,
   Alborn, Coleraine, Eveleth, Winton; Virginia on the DM&IR track nearest the DW&P station (kept apart from it: one station?). (3) Tower - Winton 26.0 mi traced against 22
   printed (forced). (4) Readings: No. 6 Winton 1.23 - Ely 2.00 p.m.; No. 14 Rainy Junction f1.09 - Largo 1.30 p.m. (6 mph). (5) Through cars: Coleraine (Nos. 3 / 4) and Virginia
   (Nos. 11 / 14) cars run with Nos. 1 / 2: drawn as separate trains, the links in the notes.
