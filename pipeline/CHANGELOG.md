@@ -4771,3 +4771,7 @@ SP system fixes from Brendan's review:
 ## Version 435
 
 - 1949 numbers and running times for four more Guide 'additional trains': Sunday Reading Highlands–Boston (1020), weekday Portsmouth–Boston 7.20 a.m. (224), Sunday Boston–Portsmouth 8.45 p.m. (2025) and Sunday Boston–Salem 8.45 a.m. (2007). The 1949 suburban comparison is finished: Fitchburg, Danvers, Gloucester, Manchester–Lawrence, Lowell and the Eastern and Western Routes now hold every 1949 train that the May 1948 Guide implies; only Sunday No. 1011 (Boston 12.15 – Lawrence 12.50) has no 1948 counterpart and is left out as probably new in 1949.
+
+## Version 436
+
+- The B&M main line's old alignment at Andover (the Andover & Wilmington RR line, abandoned 1848) taken out of the track; the Boston - Dover - Intervale trains (Table 33), which had taken it, now run on the 1848 line (138.7 mi traced against 139.6 printed). Brendan, 19 Dec 2026.

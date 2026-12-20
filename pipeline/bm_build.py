@@ -78,7 +78,8 @@ def _feed(add):
     add(ab_lines._xy([[-73.3542371, 42.902962], [-73.3542296, 42.9029401]]), 1.0, 'b', 'bm')   # the two Hoosick Falls pieces of the trace meet here
     add(ab_lines._xy([[-73.6882412, 42.7343877], [-73.68649, 42.731684]]), 1.0, 'b', 'bm')     # the trace's Troy end to Troy Union Station (Claude's join, about 330 m)
     for f in G['features']:
-        if f['properties']['name'] == 'Portland, ME to ME/NH State Line': continue   # the Eastern Route north of North Berwick: no trains on it in 1948 (Brendan, 18 Dec 2026)
+        if f['properties']['name'] == 'Portland, ME to ME/NH State Line': continue
+        if f['properties']['name'] == 'Andover & Wilmington RR': continue   # the main line's old alignment at Andover, abandoned 1848 (Brendan, 19 Dec 2026)   # the Eastern Route north of North Berwick: no trains on it in 1948 (Brendan, 18 Dec 2026)
         add(ab_lines._xy(f['geometry']['coordinates']), f['properties']['w'], 'b' if f['properties']['w'] <= 1.1 else 't', 'bm')
     add(ab_lines._xy([p[:2] for p in _TA]), 1.0, 'b', 'none')
     add(ab_lines._xy([p[:2] for p in _TR if p[2] < 30000]), 1.0, 'b', 'none')
