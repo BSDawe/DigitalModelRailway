@@ -1,0 +1,32 @@
+# Duluth, Missabe & Iron Range Railway; table dated November 30, 1947 (Official Guide page; Brendan's images, 20 Dec 2026; private repo scans/og1948_shortlines/dmir_*).
+# Central time as printed. Signs: * daily; dagger ex Sun; section Sun only; f flag stop; + coupon stations. Track: Mississippi Rails DM&IR KMZ (Brendan, 20 Dec 2026).
+# Duluth and Hibbing. Hibbing: the Great Northern station, shared (Brendan, 20 Dec 2026). No. 1 carries the Coleraine cars to Alborn (No. 3 on) and the Virginia cars to Iron Junction (No. 11 on);
+# No. 2 takes them back (No. 4 at Alborn, No. 14 at Iron Junction).
+#train col=No1 num=1 dir=down days="daily" kind=passenger links="Coleraine cars on as No. 3 at Alborn; Virginia cars on as No. 11 at Iron Junction" note="Duluth, Missabe & Iron Range No. 1, Duluth (Union Depot) 8.20 a.m. - Hibbing 11.38 a.m., daily (table dated November 30, 1947; Central time as printed)."
+#train col=No2 num=2 dir=up days="daily" kind=passenger links="takes on No. 14's Virginia cars at Iron Junction and No. 4's Coleraine cars at Alborn" note="Duluth, Missabe & Iron Range No. 2, Hibbing 1.15 p.m. - Duluth (Union Depot) 4.10 p.m., daily (table dated November 30, 1947; Central time as printed)."
+mile,station,principal,prov,tz,No1,No2
+0,"Duluth (Union Depot), Minn.",1,MN,C,lv 8.20a,ar 4.10p
+2,"Missabe Junction, Minn.",0,MN,C,8.26a,4.03p
+4,"57th Ave. W., Duluth, Minn.",0,MN,C,8.32a,3.56p
+9,"Proctor, Minn.",1,MN,C,8.47a,3.45p
+11,"Adolph, Minn.",0,MN,C,8.54a,3.36p
+16,"Munger, Minn.",0,MN,C,f9.00a,f3.31p
+20,"Saginaw, Minn.",0,MN,C,9.10a,3.22p
+23,"Grand Lake, Minn.",0,MN,C,9.13a,3.18p
+28,"Burnett, Minn.",0,MN,C,9.18a,3.11p
+31,"Culver, Minn.",0,MN,C,9.23a,3.06p
+34,"Alborn, Minn.",1,MN,C,9.42a,3.00p
+39,"Birch, Minn.",0,MN,C,f9.49a,f2.45p
+43,"Payne, Minn.",0,MN,C,9.57a,f2.39p
+47,"Kelsey, Minn.",0,MN,C,10.02a,2.33p
+51,"Sax, Minn.",0,MN,C,f10.09a,f2.27p
+55,"Fens, Minn.",0,MN,C,f10.16a,f2.21p
+58,"Zim, Minn.",0,MN,C,10.21a,2.17p
+62,"Forbes, Minn.",0,MN,C,10.28a,2.11p
+66,"Iron Junction, Minn.",1,MN,C,10.46a,2.06p
+68,"Wolf, Minn.",1,MN,C,10.52a,1.53p
+71,"Macon, Minn.",0,MN,C,f10.56a,f1.47p
+75,"Sherwood, Minn.",1,MN,C,f11.03a,f1.41p
+79,"Wilpen, Minn.",1,MN,C,11.17a,1.31p
+82,"Mitchell, Minn.",0,MN,C,11.30a,1.23p
+84,"Hibbing, Minn.",1,MN,C,ar 11.38a,lv 1.15p

@@ -1,0 +1,15 @@
+# Duluth, Missabe & Iron Range Railway; table dated November 30, 1947 (Official Guide page; Brendan's images, 20 Dec 2026; private repo scans/og1948_shortlines/dmir_*).
+# Central time as printed. Signs: * daily; dagger ex Sun; section Sun only; f flag stop; + coupon stations. Track: Mississippi Rails DM&IR KMZ (Brendan, 20 Dec 2026).
+# Eveleth - Virginia Branch: column "1-11" is No. 1 to Iron Junction (dmir_t001) and No. 11 on; "14-2" is No. 14 to Iron Junction and No. 2 on. No. 12 ends at Iron Junction 10.21 a.m.
+# (it meets No. 1 there and goes back as No. 11). Ramshaw: f without times for Nos. 11 / 14. No. 14 Virginia 1.05 - Rainy Junction f1.09 - Largo 1.30 p.m. (2 mi in 21 min) as printed.
+#train col=No11 num=11 dir=down days="daily" kind=passenger links="Virginia cars from No. 1 at Iron Junction" note="Duluth, Missabe & Iron Range No. 11, Iron Junction 10.46 a.m. - Eveleth - Virginia 11.22 a.m., daily (with No. 1's Virginia cars; table dated November 30, 1947; Central time as printed)."
+#train col=No12 num=12 dir=up days="daily" kind=passenger links="back as No. 11 from Iron Junction" note="Duluth, Missabe & Iron Range No. 12, Virginia 9.45 a.m. - Eveleth - Iron Junction 10.21 a.m., daily (table dated November 30, 1947; Central time as printed)."
+#train col=No14 num=14 dir=up days="daily" kind=passenger links="Virginia cars to No. 2 at Iron Junction" note="Duluth, Missabe & Iron Range No. 14, Virginia 1.05 p.m. - Eveleth - Iron Junction 1.56 p.m., daily (its cars on to Duluth in No. 2; table dated November 30, 1947; Central time as printed)."
+mile,station,principal,prov,tz,No11,No12,No14
+66,"Iron Junction, Minn.",1,MN,C,lv 10.46a,ar 10.21a,ar 1.56p
+67,"Ramshaw, Minn.",0,MN,C,,f10.17a,
+68,"Spruce, Minn.",0,MN,C,f10.50a,f10.15a,f1.50p
+71,"Eveleth, Minn.",1,MN,C,11.00a,10.08a,1.41p
+74,"Largo, Minn.",0,MN,C,11.12a,9.52a,1.30p
+76,"Rainy Junction, Minn.",0,MN,C,f11.15a,f9.49a,f1.09p
+78,"Virginia, Minn.",1,MN,C,ar 11.22a,lv 9.45a,lv 1.05p

@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 439 is published (https://bsdawe.github.io/DigitalModelRailway/): The Lake Superior & Ishpeming (shortlines_build: lsi, lsi_mq, lsi_bb): Munising - Lawson - Little Lake - Princeton (Nos. 2 / 3), Lawson - Marquette (Nos. 10 / 11), the Big Bay Branch (Nos. 11 / 12, Tue., Thu., Sat.), from the Official Guide page dated March, 1948 (Brendan's image) and his Mississippi Rails KML; Central time. Eben shares the Soo's Eben Junction station. Iron-ore brown #7A5C1E is Claude's pick.
+- Version 440 is published (https://bsdawe.github.io/DigitalModelRailway/): The Duluth, Missabe & Iron Range (shortlines_build: dmir, dmir_vr, dmir_co, dmir_ev): Duluth - Proctor - Iron Junction - Hibbing (Nos. 1 / 2), Duluth - Two Harbors - Allen Junction - Tower - Ely - Winton (Nos. 5 / 6), the Coleraine Branch (Nos. 3 / 4, Alborn - Coleraine, Calumet - Coleraine over the GN) and Iron Junction - Eveleth - Virginia (Nos. 11 / 12 / 14), from the Official Guide tables dated November 30, 1947 (Brendan's images) and his Mississippi Rails KMZ; Central time; iron grey #5A6068 (Brendan's suggestion). Duluth Union Depot shared; its approach drawn as NP track (Brendan: trackage rights; track_fixes OWN_FIX also recolours the CN line's stretch). Hibbing: a GN station (GN_HIBBING_MN) at Brendan's 1948 point, reached by a 1.7 mi dashed link (GN track wanted). Iron Junction at Brendan's point.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

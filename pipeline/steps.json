@@ -931,7 +931,12 @@
         "timetables_shortlines/lsi_t001.csv",
         "timetables_shortlines/lsi_t002.csv",
         "timetables_shortlines/lsi_t003.csv",
-        "traces/shortlines/lsi.geojson"
+        "traces/shortlines/lsi.geojson",
+        "timetables_shortlines/dmir_t001.csv",
+        "timetables_shortlines/dmir_t002.csv",
+        "timetables_shortlines/dmir_t003.csv",
+        "timetables_shortlines/dmir_t004.csv",
+        "traces/shortlines/dmir.geojson"
       ]
     },
     {

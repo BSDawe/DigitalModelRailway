@@ -5,8 +5,24 @@
   New Westminster stop leaves the line.
 - Butte - Silver Bow (Brendan, 27 and 30 Nov 2026): the NP's track is drawn as well as the BA&P's. The traces are one line there (Rocker - Silver Bow), so the NP is
   drawn 40 m to the north of the BA&P, tapering in and out over 300 m; the NP's own track Butte - Rocker (no longer drawn by the BA&P, which runs into the Milwaukee
-  depot since V277) is drawn as NP."""
+  depot since V277) is drawn as NP.
+- Duluth Union Depot (Brendan, 20 Dec 2026): the depot is reached over Northern Pacific track (trackage rights where necessary): the CN (DW&P) line's approach from the
+  Missabe line junction (where the DM&IR trace starts) into the depot is drawn as NP (OWN_FIX: a segment put first, so it wins on the page)."""
 TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: lines whose route is cut at that station (the part with smaller chain dropped)
+
+OWN_FIX = [('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np')]   # line key, from point, to station gid, owner
+
+def own_fix(viz):
+    from shapely.geometry import LineString, Point
+    n = 0
+    for key, pt, gid, own in OWN_FIX:
+        for L in viz['lines']:
+            if L['key'] != key: continue
+            st = next((s for s in L['stations'] if s['gid'] == gid), None)
+            if not st: continue
+            R = L['route']; ls = LineString([q[:2] for q in R]); f = ls.project(Point(*pt)) / ls.length * R[-1][2]
+            a, b = sorted((f, st['chain'])); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
+    return n
 
 def apply(viz):
     n = 0
@@ -21,7 +37,7 @@ def apply(viz):
                 i = len(R) - len(keep); a, b = R[i - 1], R[i]; t = (c - a[2]) / (b[2] - a[2])
                 keep.insert(0, [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), c] + list(a[3:]))
             L['route'] = keep; n += 1
-    return n + trim_bl(viz) + np_butte(viz)
+    return n + trim_bl(viz) + np_butte(viz) + own_fix(viz)
 
 def trim_bl(viz):
     B = viz.get('bl')

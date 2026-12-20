@@ -1,0 +1,45 @@
+# Duluth, Missabe & Iron Range Railway; table dated November 30, 1947 (Official Guide page; Brendan's images, 20 Dec 2026; private repo scans/og1948_shortlines/dmir_*).
+# Central time as printed. Signs: * daily; dagger ex Sun; section Sun only; f flag stop; + coupon stations. Track: Mississippi Rails DM&IR KMZ (Brendan, 20 Dec 2026).
+# Duluth, Mesaba and Vermilion Range. Tower: the trains run into Tower (98) from Tower Junction (96) and back out to Eagles Nest (miles go on from Tower).
+# No. 6 Winton 1.23 - Ely 2.00 p.m. (4 mi in 37 min) as printed.
+#train col=No5 num=5 dir=down days="daily" kind=passenger note="Duluth, Missabe & Iron Range No. 5, Duluth (Union Depot) 9.00 a.m. - Two Harbors - Allen Junction - Tower - Ely - Winton 1.22 p.m., daily (table dated November 30, 1947; Central time as printed)."
+#train col=No6 num=6 dir=up days="daily" kind=passenger note="Duluth, Missabe & Iron Range No. 6, Winton 1.23 p.m. - Ely - Tower - Allen Junction - Two Harbors - Duluth (Union Depot) 5.45 p.m., daily (table dated November 30, 1947; Central time as printed)."
+mile,station,principal,prov,tz,No5,No6
+0,"Duluth (Union Depot), Minn.",1,MN,C,lv 9.00a,ar 5.45p
+2,"Endion, Minn.",0,MN,C,9.06a,5.39p
+5,"Lakeside, Minn.",0,MN,C,9.15a,5.30p
+6,"Lester Park, Minn.",0,MN,C,f9.18a,f5.26p
+9,"Lakewood, Minn.",0,MN,C,f9.25a,f5.19p
+12,"Clifton, Minn.",0,MN,C,f9.30a,f5.15p
+13,"French River, Minn.",0,MN,C,f9.32a,f5.13p
+16,"Palmers, Minn.",0,MN,C,f9.37a,f5.08p
+19,"Knife River, Minn.",0,MN,C,9.42a,5.03p
+22,"Larsmont, Minn.",0,MN,C,f9.47a,f4.58p
+27,"Two Harbors, Minn.",1,MN,C,10.00a,4.45p
+30,"Waldo, Minn.",1,MN,C,f10.15a,f4.35p
+32,"Stewart, Minn.",0,MN,C,f10.20a,f4.32p
+35,"York, Minn.",0,MN,C,f10.25a,f4.28p
+37,"Alger, Minn.",0,MN,C,f10.29a,f4.23p
+39,"Lauren, Minn.",0,MN,C,f10.34a,f4.20p
+41,"Highland, Minn.",0,MN,C,10.42a,4.16p
+44,"Wales, Minn.",1,MN,C,10.47a,4.11p
+49,"Rollins, Minn.",0,MN,C,f10.55a,f4.05p
+51,"Brimson, Minn.",0,MN,C,11.00a,4.00p
+54,"Breda, Minn.",0,MN,C,f11.05a,f3.55p
+56,"Hornby, Minn.",0,MN,C,f11.08a,f3.52p
+58,"Fairbanks, Minn.",0,MN,C,11.12a,3.48p
+61,"Reno, Minn.",0,MN,C,f11.17a,f3.43p
+67,"Skibo, Minn.",0,MN,C,f11.25a,f3.35p
+72,"Allen Junction, Minn.",1,MN,C,ar 11.33a / lv 11.43a,3.27p
+77,"Mesaba, Minn.",1,MN,C,11.50a,3.20p
+80,"Hinsdale, Minn.",0,MN,C,f11.54a,f3.15p
+84,"Embarrass, Minn.",0,MN,C,12.01p,3.08p
+90,"Athens, Minn.",0,MN,C,f12.10p,f2.59p
+91,"Wahlsten, Minn.",0,MN,C,f12.12p,f2.57p
+96,"Tower Junction, Minn.",1,MN,C,12.21p,2.48p
+98,"Tower, Minn.",1,MN,C,12.26p,2.43p
+104,"Eagles Nest, Minn.",0,MN,C,f12.44p,f2.24p
+107,"Robinson, Minn.",0,MN,C,f12.51p,f2.17p
+114,"Burntside, Minn.",0,MN,C,f1.03p,f2.05p
+116,"Ely, Minn.",1,MN,C,1.10p,2.00p
+120,"Winton, Minn.",1,MN,C,ar 1.22p,lv 1.23p
