@@ -126,7 +126,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 
 Assembly passes that change routes: track_fixes.py (trims), terminal_track.py (Version 423: hand-traced terminal approaches shared by every line using the
 terminal; TERMINALS / TERM name the trace and the station end; Boston North Station so far; EXTEND carries a line's route on to a union station a few hundred metres
-away: NYC Table 91 into North Adams). terminal_track must not import networkx (the deploy has none).
+away: NYC Table 91 into North Adams). terminal_track must not import networkx, nor track_fixes shapely (the deploy has neither; V440 failed on it). track_fixes.OWN_FIX recolours a stretch of a line (Duluth Union Depot approach as NP).
 
 Rules that keep this working:
 
