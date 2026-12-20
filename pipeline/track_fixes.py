@@ -13,15 +13,20 @@ TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: line
 OWN_FIX = [('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np')]   # line key, from point, to station gid, owner
 
 def own_fix(viz):
-    from shapely.geometry import LineString, Point
+    import math
     n = 0
     for key, pt, gid, own in OWN_FIX:
         for L in viz['lines']:
             if L['key'] != key: continue
             st = next((s for s in L['stations'] if s['gid'] == gid), None)
             if not st: continue
-            R = L['route']; ls = LineString([q[:2] for q in R]); f = ls.project(Point(*pt)) / ls.length * R[-1][2]
-            a, b = sorted((f, st['chain'])); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
+            k = math.cos(math.radians(pt[1])); best = None                  # the route's chain nearest the point (no shapely on the deploy machine)
+            for a, b in zip(L['route'], L['route'][1:]):
+                dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L2 = dx * dx + dy * dy
+                t = 0.0 if not L2 else max(0.0, min(1.0, ((pt[0] - a[0]) * k * dx + (pt[1] - a[1]) * dy) / L2))
+                d = ((a[0] + t * (b[0] - a[0]) - pt[0]) * k) ** 2 + (a[1] + t * (b[1] - a[1]) - pt[1]) ** 2
+                if best is None or d < best[0]: best = (d, a[2] + t * (b[2] - a[2]))
+            a, b = sorted((best[1], st['chain'])); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
     return n
 
 def apply(viz):
