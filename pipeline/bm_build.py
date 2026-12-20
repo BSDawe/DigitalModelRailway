@@ -54,7 +54,7 @@ NOPT = {'Malden', 'Wilmington', 'Waltham', 'Hoosick Falls', 'Eagle Bridge', 'Joh
         'Williamstown', 'Kennebunk', 'Old Orchard Beach', 'North Berwick', 'Hampton', 'North Billerica', 'Ashland', 'Rumney', 'Sugar Hill', 'Jefferson', 'Randolph', 'Warren', 'Canaan', 'Bradford', 'Charlestown', 'Ashuelot', 'Warner', 'Newbury', 'Hinsdale', 'Somersworth', 'Milton', 'Mt. Whittier', 'Union', 'Ossipee'}   # town points far from (or ambiguous between) lines: by printed mileage
 HAND = {'Hamilton and Wenham, Mass.': 'hamilton'}
 HANDPT = {'Salem, Mass.': (-70.8962, 42.5244), 'Peabody, Mass.': (-70.9285, 42.5265), 'Wakefield, Mass.': (-71.0756, 42.5020),
-          'North Adams, Mass.': (-73.113728, 42.697061),
+          'North Adams, Mass.': (-73.113728, 42.697061), 'Waltham, Mass.': (-71.234847, 42.374425),
           'Claremont Junction, N.H.': (-72.3790, 43.3770), 'Peterboro, N.H.': (-71.9530, 42.8785), 'Rochester, N.H.': (-70.9757, 43.3043),
           'Wakefield Junction, Mass.': (-71.0721225, 42.4981176), 'South Acton, Mass.': (-71.4580, 42.4605),
           'Winchester Highlands, Mass.': (-71.146341, 42.469482)}   # the trace's Wakefield Jct. end; South Acton Claude's   # Claude's approximate points (moved onto the track)   # North Adams Union Station, B&M owner, NYC tenant (Brendan, 18 Dec 2026)     # Salem station (Claude's approximate point, moved onto the track)

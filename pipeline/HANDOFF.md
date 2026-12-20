@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 438 is published (https://bsdawe.github.io/DigitalModelRailway/): Waltham: the Central Massachusetts crosses the Fitchburg main line on a flyover, not a wye (Brendan, 20 Dec 2026). bm_build FLYOVER cuts the graph's ties between the two lines there. The Fitchburg trains (Tables 6, 28) had been running along the Central Mass from the wye east of Waltham and switching back at the crossing; they now stay on the Fitchburg, and Waltham (Fitchburg) is on its own line downtown, no longer beside Waltham North.
+- Version 438 is published (https://bsdawe.github.io/DigitalModelRailway/): Waltham: the Central Massachusetts crosses the Fitchburg main line on a flyover, not a wye (Brendan, 20 Dec 2026). bm_build FLYOVER cuts the graph's ties between the two lines there. The Fitchburg trains (Tables 6, 28) had been running along the Central Mass from the wye east of Waltham and switching back at the crossing; they now stay on the Fitchburg, and Waltham (Fitchburg) is on its own line downtown, no longer beside Waltham North; Waltham at Brendan's point (42 22 27.93 N, 71 14 05.45 W).
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

@@ -410,7 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 438: Waltham flyover (Central Mass over the Fitchburg; Brendan): Fitchburg trains on their own line; bm_build FLYOVER for crossings that are not junctions.
+- 438: Waltham flyover (Central Mass over the Fitchburg; Brendan): Fitchburg trains on their own line, Waltham at Brendan's point; bm_build FLYOVER for crossings that are not junctions.
 - 437: the Lowell & Lawrence out of the B&M track (gone by 1944, Brendan); the State of Maine by Lowell Jct.
 - 436: the B&M's 1848-abandoned Andover alignment out of the track (Brendan); Table 33 on the 1848 main line.
 - 435: B&M additional trains 1020/224/2025/2007 from the 1949 timetable; 1949 comparison finished.
