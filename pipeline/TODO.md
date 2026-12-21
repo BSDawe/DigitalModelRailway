@@ -109,6 +109,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## Lehigh Valley (V444)
+- Brendan to check (his note, 21 Dec 2026; don't fix yet): the routing at Towanda (Towanda - Sayre 17.9 mi on track, 16.2 printed) and the main-line stations that may be on spurs, Tunkhannock (Pittston - Tunkhannock 24.9 / 23.0) and Slatington (Allentown - Slatington 17.6 / 16.2, Slatington - Lehighton 10.8 / 9.6).
 - Flemington connections (Table 1 notes) left out (connections are not drawn).
 - Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Rochester (Court St.), Van Etten; Lansing and Etna by printed mileage. Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
 - Forced traces longer than printed: Newark Penn - Hillside 3.9 mi on track by the Hunter connection (printed 2.7; Hillside at Brendan's point, so the print looks short), Romulus - Geneva 11.5 (9.5), Van Etten - Spencer, East Ithaca - Freeville.
