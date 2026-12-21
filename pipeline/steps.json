@@ -1547,6 +1547,25 @@
       "input_globs": [
         "timetables_bm/bm_t*.csv"
       ]
+    },
+    {
+      "name": "lv_build",
+      "script": "lv_build.py",
+      "needs": [
+        "on_build"
+      ],
+      "inputs": [
+        "traces/maritimes/lv.geojson",
+        "traces/maritimes/nec.geojson",
+        "traces/lv/brendan_hunter_connection.json",
+        "places/us/us_cities.csv",
+        "ab_lines.py",
+        "ab_table.py",
+        "handoffs.py"
+      ],
+      "input_globs": [
+        "timetables_lv/lv_t*.csv"
+      ]
     }
   ]
 }

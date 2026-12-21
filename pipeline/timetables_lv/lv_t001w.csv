@@ -1,0 +1,62 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 1, Through and Local Trains, Main Line, westward: New York (Pennsylvania Station) - Newark - Easton - Bethlehem - Wilkes-Barre - Sayre - Ithaca - Geneva - Buffalo.
+# New York - Newark over the Pennsylvania R.R. (Newark not given a mileage: 10.0 is Claude's). No. 31 ends at Lehighton; No. 127 (a number printed mid-column) runs Sayre - Geneva.
+# Rochester: the Rochester sections run Rochester Junction - Rochester (lv_t001r*). No. 7 The Maple Leaf (not via Ithaca) in lv_t001wm.
+#train col=25 num=25 dir=down days="ex Sun" kind=passenger name="The Asa Packer" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948)."
+#train col=21 num=21 dir=down days="Sun" kind=passenger name="The Asa Packer" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948)."
+#train col=9 num=9 dir=down days="daily" kind=passenger name="The Black Diamond" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). The Rochester section: Rochester Junction 7.10 - Rochester 7.36 p.m."
+#train col=31 num=31 dir=down days="Sat" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Ends at Lehighton (on to Mauch Chunk by the Hazleton Branch trains)."
+#train col=127 num=127 dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948)."
+#train col=23 num=23 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Will not run Saturday, Sunday or May 31, July 5 or September 6."
+#train col=29 num=29 dir=down days="ex Sun" kind=passenger name="The John Wilkes" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948)."
+#train col=39 num=39 dir=down days="Sun" kind=passenger name="The John Wilkes" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948)."
+#train col=19 num=19 dir=down days="Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Runs Sundays only, except May 30, July 4 and September 5."
+#train col=15 num=15 dir=down days="Sun" kind=passenger name="The Star" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Sunday nights (Monday mornings west of Lehighton). The Rochester section: Rochester Junction 7.16 - Rochester 7.45 a.m."
+#train col=11 num=11 dir=down days="ex Sun" kind=passenger name="The Star" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). The Rochester section: Rochester Junction 8.17 - Rochester 8.46 a.m."
+mile,station,principal,prov,tz,25,21,9,31,127,23,29,39,19,15,11
+0,"New York (Pennsylvania Station), N.Y.",1,NY,E,lv 6.50a,lv 7.50a,lv 9.55a,lv 12.15p,,lv 3.10p,lv 4.31p,lv 5.20p,lv 9.10p,lv 9.25p,lv 10.45p
+10.0,"Newark (Pennsylvania Station), N.J.",1,NJ,E,n7.05a,n8.05a,n10.10a,n12.30p,,n3.24p,n4.48p,n5.35p,n9.25p,n9.40p,n11.00p
+12.7,"Hillside, N.J.",0,NJ,E,,,,g12.45p,,,,,,,
+19.4,"Clark, N.J.",0,NJ,E,,,,,,,,,,,
+26.5,"South Plainfield, N.J.",1,NJ,E,7.34a,8.35a,10.39a,1.02p,,3.52p,5.18p,6.05p,i9.55p,i10.10p,
+36.4,"Manville, N.J.",0,NJ,E,y7.47a,,,,,,,,,,
+51.0,"Flemington Junction, N.J.",1,NJ,E,8.05a,9.01a,11.06a,1.29p,,4.19p,5.46p,6.32p,,,
+77.0,"Easton, Pa.",1,PA,E,8.42a,9.35a,11.40a,2.05p,,4.50p,6.21p,7.07p,10.56p,11.12p,12.28a
+88.6,"Bethlehem, Pa.",1,PA,E,ar 8.58a / lv 9.07a,ar 9.51a / lv 9.56a,ar 11.56a / lv 12.05p,ar 2.21p / lv 2.26p,,ar 5.06p / lv 5.09p,ar 6.37p / lv 6.42p,ar 7.23p / lv 7.28p,ar 11.12p / lv 11.17p,ar 11.28p / lv x11.37p,ar 12.44a / lv 12.55a
+93.3,"Allentown, Pa.",1,PA,E,9.30a,10.07a,12.17p,2.36p,,5.18p,6.53p,7.39p,11.28p,11.51p,1.13a
+109.5,"Slatington, Pa.",1,PA,E,9.52a,10.28a,,r2.57p,,5.42p,7.14p,8.00p,,,
+119.1,"Lehighton, Pa.",1,PA,E,ar 10.06a / lv 10.16a,ar 10.41a / lv 10.46a,ar 12.48p / lv 12.53p,ar 3.10p,,ar 5.55p,ar 7.28p / lv 7.34p,ar 8.13p / lv 8.18p,ar 11.59p,ar 12.23a / lv 12.28a,ar 1.45a / lv 1.50a
+122.7,"Mauch Chunk, Pa.",1,PA,E,10.25a,10.54a,1.01p,,,,7.42p,8.26p,,12.37a,
+145.7,"White Haven, Pa.",1,PA,E,11.03a,r11.31a,,,,,g8.19p,g9.03p,,,
+176.0,"Wilkes-Barre, Pa.",1,PA,E,ar 11.56a / lv 12.07p,ar 12.26p / lv 12.26p,ar 2.28p / lv 2.34p,,,,ar 9.11p / lv 9.18p,ar 9.55p / lv 9.58p,,ar 2.09a / lv 2.19a,ar 3.28a / lv 3.38a
+184.0,"Pittston, Pa.",1,PA,E,ar 12.22p,ar 12.41p,2.49p,,,,ar 9.33p,ar 10.13p,,2.37a,
+207.0,"Tunkhannock, Pa.",1,PA,E,,,3.16p,,,,,,,3.08a,
+254.8,"Towanda, Pa.",1,PA,E,,,4.12p,,,,,,,4.06a,5.14a
+271.0,"Sayre, Pa.",1,PA,E,,,4.38p,,lv 2.20p,,,,,4.33a,5.44a
+286.6,"Van Etten, N.Y.",0,NY,E,,,,,2.47p,,,,,,
+289.1,"Spencer, N.Y.",0,NY,E,,,,,2.53p,,,,,,
+301.4,"Newfield, N.Y.",0,NY,E,,,,,3.12p,,,,,,
+307.1,"Ithaca, N.Y.",1,NY,E,,,5.30p,,3.26p,,,,,q5.25a,q6.38a
+313.7,"Willow Creek, N.Y.",0,NY,E,,,,,f3.38p,,,,,,
+315.8,"Taughannock Falls, N.Y.",0,NY,E,,,,,f3.42p,,,,,,
+317.9,"Trumansburg, N.Y.",0,NY,E,,,,,3.48p,,,,,,
+324.1,"Interlaken, N.Y.",0,NY,E,,,,,3.59p,,,,,,
+327.4,"Sheldrake Springs, N.Y.",0,NY,E,,,,,f4.04p,,,,,,
+330.6,"Hayts Corners, N.Y.",0,NY,E,,,,,4.10p,,,,,,
+335.0,"Romulus, N.Y.",0,NY,E,,,,,4.16p,,,,,,
+339.7,"MacDougall, N.Y.",0,NY,E,,,,,4.27p,,,,,,
+344.5,"Geneva, N.Y.",1,NY,E,,,6.26p,,ar 4.40p,,,,,6.23a,7.30a
+354.4,"Clifton Springs, N.Y.",0,NY,E,,,6.39p,,,,,,,r6.37a,a7.43a
+359.7,"Manchester, N.Y.",0,NY,E,,,,,,,,,,6.47a,
+379.5,"Rochester Junction, N.Y.",1,NY,E,,,7.10p,,,,,,,7.16a,8.17a
+392.9,"Caledonia, N.Y.",0,NY,E,,,,,,,,,,r7.32a,
+410.5,"Batavia, N.Y.",1,NY,E,,,g7.44p,,,,,,,r7.54a,
+437.7,"Depew, N.Y.",0,NY,E,,,,,,,,,,,
+447.6,"Buffalo, N.Y.",1,NY,E,,,ar 8.25p,,,,,,,ar x8.35a,ar 9.30a
+461.7,"Niagara Falls, N.Y.",1,NY,E,,,,,,,,,,,
+463.5,"Suspension Bridge, N.Y.",1,NY,E,,,,,,,,,,,

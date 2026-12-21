@@ -1,0 +1,26 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 3, Auburn and Ithaca Branch, Ithaca - Auburn (eastward page). Triangle: non-agency stations.
+#train col=301 num=301 dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 3, April 25, 1948)."
+mile,station,principal,prov,tz,301
+0,"Ithaca, N.Y.",1,NY,E,lv 6.45a
+3.6,"McKinney's, N.Y.",0,NY,E,f6.55a
+6.9,"Portland Point, N.Y.",0,NY,E,7.01a
+8.0,"Ludlowville, N.Y.",0,NY,E,7.05a
+12.2,"Lansing, N.Y.",0,NY,E,f7.13a
+14.5,"Lake Ridge, N.Y.",0,NY,E,f7.18a
+18.9,"Kings Ferry, N.Y.",0,NY,E,7.27a
+23.2,"Willets, N.Y.",0,NY,E,
+26.2,"Aurora, N.Y.",1,NY,E,7.43a
+28.8,"Levanna, N.Y.",0,NY,E,7.48a
+31.4,"Farley's, N.Y.",0,NY,E,
+32.9,"Union Springs, N.Y.",1,NY,E,7.57a
+35.2,"Cayuga Junction, N.Y.",0,NY,E,f8.03a
+36.2,"Cross Roads, N.Y.",0,NY,E,
+38.3,"Oakwood, N.Y.",0,NY,E,f8.14a
+39.9,"Half Acre, N.Y.",0,NY,E,f8.17a
+42.8,"Auburn, N.Y.",1,NY,E,ar 8.25a

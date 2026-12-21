@@ -1,0 +1,16 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 1: the Rochester sections of the main-line trains, Rochester Junction - Rochester (Rochester 392.7 mi, Rochester Junction 379.5: 13.2 mi).
+# Unnumbered (Brendan, 8 Dec 2026: a section without a number of its own is shown without one; the train it runs with is named in the note).
+#train col=R9 num=Train dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Rochester section of No. 9, The Black Diamond (from New York)."
+#train col=R15 num=Train dir=down days="Mon" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Rochester section of No. 15, The Star (from New York Sunday night)."
+#train col=R11 num=Train dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Rochester section of No. 11, The Star (from New York)."
+#train col=R10 num=Train dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Rochester section of No. 10, The Black Diamond (from Buffalo)."
+#train col=R4 num=Train dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Rochester section of No. 4 (from Buffalo)."
+mile,station,principal,prov,tz,R9,R15,R11,R10,R4
+0,"Rochester Junction, N.Y.",1,NY,E,lv 7.10p,lv 7.16a,lv 8.17a,lv 10.31a,lv 8.52p
+13.2,"Rochester, N.Y.",1,NY,E,ar 7.36p,ar 7.45a,ar 8.46a,ar 11.11a,ar 9.26p

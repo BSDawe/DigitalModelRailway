@@ -1,0 +1,23 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 2, Hazleton Branch, Lehighton - Mauch Chunk - Weatherly - Ashmore - Hazleton. Stockton (24.0): f, no times. No. 219: Mondays only (from No. 15 at Lehighton).
+#train col=219 num=219 dir=down days="Mon" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=211 num=211 dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=225 num=225 dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=221 num=221 dir=down days="Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=209 num=209 dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=231 num=231 dir=down days="Sat" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=229 num=229 dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=239 num=239 dir=down days="Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+#train col=207 num=207 dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
+mile,station,principal,prov,tz,219,211,225,221,209,231,229,239,207
+0,"Lehighton, Pa.",1,PA,E,lv 12.33a,lv 5.10a,lv 10.30a,lv 10.50a,lv 1.00p,lv 3.15p,lv 7.37p,lv 8.20p,lv 9.30p
+3.6,"Mauch Chunk, Pa.",1,PA,E,12.41a,5.22a,10.40a,10.58a,1.08p,3.23p,7.45p,8.28p,9.38p
+16.9,"Weatherly, Pa.",1,PA,E,1.04a,5.51a,11.06a,11.23a,1.36p,3.47p,8.09p,8.52p,10.03p
+22.0,"Ashmore, Pa.",0,PA,E,1.16a,6.08a,11.21a,11.35a,1.54p,4.02p,8.24p,9.07p,10.15p
+24.0,"Stockton, Pa.",0,PA,E,,,,,,,,,
+26.4,"Hazleton, Pa.",1,PA,E,ar 1.30a,ar 6.22a,ar 11.35a,ar 11.49a,ar 2.08p,ar 4.16p,ar 8.38p,ar 9.21p,ar 10.29p

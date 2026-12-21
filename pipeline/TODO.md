@@ -108,6 +108,14 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
+## Lehigh Valley (V444)
+- The Maple Leaf and the Buffalo trains between Buffalo and Niagara Falls: traced Buffalo - Niagara Jct. line - Tonawanda - Niagara Falls (33 mi against 14.1 printed Buffalo - Niagara Falls; the printed figure looks like Depew - Niagara Falls less Depew - Buffalo). How did the Maple Leaf reach the L.V. Buffalo terminal, and did it back out? Ask Brendan.
+- Flemington connections (Table 1 notes) left out (connections are not drawn).
+- Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Rochester (Court St.), Van Etten; Lansing and Etna by printed mileage. Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
+- Forced traces longer than printed: Newark Penn - Hillside 4.4 mi (printed 2.7; Hillside's point is the town centre), Romulus - Geneva 11.5 (9.5), Van Etten - Spencer, East Ithaca - Freeville.
+- The Rochester sections and the L.V. Rochester station drawn close to the NYC station; check the Court St. point.
+- Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
+
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,

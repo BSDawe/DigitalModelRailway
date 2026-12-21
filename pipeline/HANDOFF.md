@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 443 is published (https://bsdawe.github.io/DigitalModelRailway/): LS&I No. 11 (Brendan, 20 Dec 2026): split by days, Tue., Thu., Sat. joined to the Big Bay No. 11 (which now stands at Marquette 8.40 - 8.55 a.m.) and Mon., Wed., Fri. ending at Marquette (it had shown its route on to Big Bay on days the Big Bay train does not run). Page: V442's pulled-back consist taken out (Brendan was not sure of it); instead a train starts at its first arrival (a wait at its first station is shown; 81 trips have one) and cars that would run off the end of the line are drawn at the end, so a train standing at its terminal shows there.
+- Version 444 is published (https://bsdawe.github.io/DigitalModelRailway/): the Lehigh Valley (lv_build, Guide Tables 1, 2, 3, 5): New York Penn - Newark Penn on the PRR, Brendan's Hunter connection (PRR) to the L.V., the main line to Buffalo via Ithaca, the Maple Leaf Nos. 7 / 8 (not via Ithaca) to Suspension Bridge joined to CN Nos. 90 / 93, Rochester sections, Hazleton, Auburn & Ithaca, Cortland (mixed) branches. All 12 lines on track; open points in TODO.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

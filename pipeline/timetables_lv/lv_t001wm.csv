@@ -1,0 +1,39 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 1 westward: No. 7 The Maple Leaf ("does not run via Ithaca": the main line Sayre - Geneva), New York - Buffalo - Niagara Falls - Suspension Bridge;
+# on to Hamilton and Toronto by the CN (handed off at Suspension Bridge, handoffs.py). Buffalo 4.42 a.m. via Depew (the diamond sign).
+#train col=7 num=7 dir=down days="daily" kind=passenger name="The Maple Leaf" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). On to Hamilton, Toronto (7.55 a.m.) and Chicago by the CN."
+mile,station,principal,prov,tz,7
+0,"New York (Pennsylvania Station), N.Y.",1,NY,E,lv 6.20p
+10.0,"Newark (Pennsylvania Station), N.J.",1,NJ,E,n6.36p
+12.7,"Hillside, N.J.",0,NJ,E,
+19.4,"Clark, N.J.",0,NJ,E,
+26.5,"South Plainfield, N.J.",1,NJ,E,7.06p
+36.4,"Manville, N.J.",0,NJ,E,
+51.0,"Flemington Junction, N.J.",1,NJ,E,e7.33p
+77.0,"Easton, Pa.",1,PA,E,8.09p
+88.6,"Bethlehem, Pa.",1,PA,E,ar 8.25p / lv 8.39p
+93.3,"Allentown, Pa.",1,PA,E,8.51p
+109.5,"Slatington, Pa.",1,PA,E,
+119.1,"Lehighton, Pa.",1,PA,E,ar 9.22p / lv 9.27p
+122.7,"Mauch Chunk, Pa.",1,PA,E,9.37p
+145.7,"White Haven, Pa.",1,PA,E,
+176.0,"Wilkes-Barre, Pa.",1,PA,E,ar 11.06p / lv 11.18p
+184.0,"Pittston, Pa.",1,PA,E,11.34p
+207.0,"Tunkhannock, Pa.",1,PA,E,j12.01a
+254.8,"Towanda, Pa.",1,PA,E,12.56a
+271.0,"Sayre, Pa.",1,PA,E,1.23a
+344.5,"Geneva, N.Y.",1,NY,E,2.49a
+354.4,"Clifton Springs, N.Y.",0,NY,E,
+359.7,"Manchester, N.Y.",0,NY,E,
+379.5,"Rochester Junction, N.Y.",1,NY,E,
+392.9,"Caledonia, N.Y.",0,NY,E,
+410.5,"Batavia, N.Y.",1,NY,E,
+437.7,"Depew, N.Y.",0,NY,E,4.22a
+447.6,"Buffalo, N.Y.",1,NY,E,4.42a
+461.7,"Niagara Falls, N.Y.",1,NY,E,5.11a
+463.5,"Suspension Bridge, N.Y.",1,NY,E,ar 5.18a

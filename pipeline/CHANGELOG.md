@@ -4804,3 +4804,10 @@ SP system fixes from Brendan's review:
 ## Version 443
 
 - LS&I No. 11 (Brendan, 20 Dec 2026): split by days, Tue., Thu., Sat. joined to the Big Bay No. 11 (which now stands at Marquette 8.40 - 8.55 a.m.) and Mon., Wed., Fri. ending at Marquette (it had shown its route on to Big Bay on days the Big Bay train does not run). Page: V442's pulled-back consist taken out (Brendan was not sure of it); instead a train starts at its first arrival (a wait at its first station is shown; 81 trips have one) and cars that would run off the end of the line are drawn at the end, so a train standing at its terminal shows there.
+
+## Version 444
+
+- The Lehigh Valley Railroad (new step lv_build; kind LH, LV red): Official Guide Tables 1, 2, 3 and 5 (April 25, 1948; Brendan's images), transcribed in timetables_lv/ (tools/lv_gen.py).
+  - Main line westward and eastward (Nos. 25, 21, 9, 31, 127, 23, 29, 39, 19, 15, 11 / 10, 4, 128, 28, 24, 26, 20, 32), New York (Pennsylvania Station) - Newark - Bethlehem - Wilkes-Barre - Sayre - Ithaca - Geneva - Buffalo; the Maple Leaf Nos. 7 / 8 (not via Ithaca) to Niagara Falls and Suspension Bridge, handed off to CN Nos. 90 / 93 at Suspension Bridge (handoffs.py); the Rochester sections (unnumbered); Hazleton Branch; Auburn & Ithaca Branch Nos. 301 / 302; Cortland Branch mixed Nos. 322 - 325.
+  - Track: Mississippi Rails Lehigh Valley (Brendan's KMZ, traces/maritimes/lv.geojson), the PRR Northeast Corridor Penn Station - Newark (nec.geojson), and Brendan's Lehigh Valley Connection at Hunter (PRR track, Brendan 21 Dec 2026); Suspension Bridge - Buffalo on the CN Maple Leaf's route.
+  - Shared stations: Pennsylvania Station New York, Buffalo L.V., Depew, Niagara Falls, Suspension Bridge; Newark Penn a new PRR station.

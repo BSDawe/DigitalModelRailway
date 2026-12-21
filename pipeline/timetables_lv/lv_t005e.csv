@@ -1,0 +1,25 @@
+# Lehigh Valley Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 21 Dec 2026; private repo scans/og1948_lv/).
+# EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
+# check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
+# May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
+# No. 53 and No. 52 (last trips May 28 / 29).
+# Table 5, Cortland Branch, Canastota - Cortland - Freeville - East Ithaca: combination freight and passenger service (mixed).
+#train col=322 num=322 dir=down days="ex Sun" kind=mixed note="Lehigh Valley; Official Guide, May 1948 (Table 5, April 25, 1948)."
+#train col=324 num=324 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=mixed note="Lehigh Valley; Official Guide, May 1948 (Table 5, April 25, 1948)."
+mile,station,principal,prov,tz,322,324
+0.0,"Canastota, N.Y.",1,NY,E,,lv 2.50p
+7.7,"Blakeslee, N.Y.",0,NY,E,,f3.15p
+14.5,"Cazenovia, N.Y.",1,NY,E,,f3.55p
+19.1,"Delphi Falls, N.Y.",0,NY,E,,f4.06p
+20.2,"New Woodstock, N.Y.",0,NY,E,,f4.15p
+23.8,"Sheds Corners, N.Y.",0,NY,E,,f4.25p
+28.4,"DeRuyter, N.Y.",0,NY,E,,f4.35p
+32.0,"Cuyler, N.Y.",0,NY,E,,f4.45p
+36.8,"Truxton, N.Y.",0,NY,E,,f4.55p
+41.8,"East Homer, N.Y.",0,NY,E,,f5.05p
+48.7,"Cortland, N.Y.",1,NY,E,lv 11.30a,ar 5.25p
+55.2,"McLean, N.Y.",0,NY,E,f11.45a,
+59.1,"Freeville, N.Y.",1,NY,E,12.05p,
+62.0,"Etna, N.Y.",0,NY,E,f12.15p,
+68.1,"East Ithaca, N.Y.",1,NY,E,ar 12.30p,
