@@ -23,8 +23,6 @@ HANDOFF = {
     'oncp024r': ('CP_WELLS_RIVER_VT', B_BOSTON, 'Boston & Maine', False),   # the Red Wing (B&M New Englander): B&M Concord - White River Jct. - Wells River (Tables 22, 16)
     # the Ambassador's New York section (CV Nos. 77 / 74 New York - White River Jct.): B&M Springfield - White River Jct. (Table 16, Nos. 777 / 744)
     'oncn051n': ('CN_SPRINGFIELD_MASS', 'CP_WHITE_RIVER_JUNCTION_VT', 'Boston & Maine', False),
-    # the Maple Leaf (CN Nos. 90 / 93 Toronto - Buffalo, L.V. Nos. 7 / 8 Suspension Bridge - New York): L.V. Suspension Bridge - Buffalo (Table 1)
-    'oncn079n': ('CN_SUSPENSION_BRIDGE_N_Y', 'CN_BUFFALO_LEHIGH_VALLEY_N_Y', 'Lehigh Valley'),
 }
 
 # A railway's track in the middle of a through train: the foreign line is split in two at the two handoff stations (the part between dropped), each half

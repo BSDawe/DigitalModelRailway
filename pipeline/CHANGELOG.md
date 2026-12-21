@@ -4815,3 +4815,9 @@ SP system fixes from Brendan's review:
 ## Version 445
 
 - Allentown, Pa. (Lehigh Valley) at Brendan's station point, 40.6040 N, 75.4643 W (21 Dec 2026; moved about 45 m onto it).
+
+## Version 446
+
+- The Lehigh Valley's Maple Leaf (Nos. 7 / 8) runs New York - Depew - Buffalo. Through passengers change at Depew to the CN Maple Leaf, as the CN train was drawn before (Brendan, 21 Dec 2026). The Niagara Falls and Suspension Bridge times printed in the No. 7 / 8 columns of Table 1 (5.11 / 5.18 a.m., 9.00 / 9.10 p.m.) are the CN train's times and match it, so they are left out of the L.V. trains. The V444 handoff is removed, and the CN line runs to Buffalo L.V. again. The empty Niagara Falls / Suspension Bridge rows are dropped from Table 1 westward.
+- Hillside, N.J. is placed on the main line at Brendan's point (40.696711 N, 74.217000 W).
+- An unnamed Mississippi Rails spur at Clark - Garwood (40.6338 N, 74.3129 W) is taken out of the L.V. track. Brendan spotted that the trains were taking it. Hillside - Clark and Clark - South Plainfield now match the printed miles.

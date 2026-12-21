@@ -6,7 +6,8 @@ Brendan's Hunter connector (the Lehigh Valley Connection at Newark, traces/lv/br
 route Suspension Bridge - Niagara Falls - Buffalo (on_build), with the owners it is drawn in.
 Stations: shared with the lines on the map where they are the same station (Pennsylvania Station, New York; Buffalo L.V. station; Depew; Niagara Falls; Suspension Bridge);
 Newark (Pennsylvania Station) a PRR station at its point (PRR_NEWARK_N_J); the rest at U.S. Cities points moved onto the track (within 2.5 km), otherwise by printed mileage.
-The Maple Leaf (Nos. 7 / 8) runs as an L.V. train New York - Suspension Bridge and is handed off to the CN there (handoffs.py, the CN line cut back to Suspension Bridge).
+The Maple Leaf (Nos. 7 / 8) runs New York - Depew - Buffalo; through passengers change at Depew to the CN Maple Leaf (Buffalo L.V. - Depew - Suspension Bridge,
+on_build), whose Niagara Falls and Suspension Bridge times Table 1 prints in the No. 7 / 8 columns (Brendan, 21 Dec 2026: the Depew exchange is a change of trains).
 Eastern Standard Time, shown on the Pacific clock (three hours earlier)."""
 import csv, json, math, os, re
 from pyproj import Transformer
@@ -21,6 +22,9 @@ ab_lines.RAILS['lv'] = dict(kind='LH', label='Lehigh Valley', own='lv', agency='
 LVG = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'lv.geojson')))
 NEC = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))
 HUNTER = json.load(open(os.path.join(HERE, 'traces', 'lv', 'brendan_hunter_connection.json')))
+def _skip(f):   # an unnamed spur at Clark - Garwood (40.6338 N, 74.3129 W) that the trains were taking (Brendan, 21 Dec 2026): left out
+    c = f['geometry']['coordinates'][0]; return abs(c[0] + 74.3122) < 2e-4 and abs(c[1] - 40.6360) < 2e-4
+LVG['features'] = [f for f in LVG['features'] if not _skip(f)]
 PRR = [f for f in NEC['features'] if f['properties']['own'] == 'prr' and any(-74.35 < c[0] < -73.95 and 40.55 < c[1] < 40.80 for c in f['geometry']['coordinates'])]
 ALLP = [tuple(p[:2]) for f in LVG['features'] + PRR if f['properties'].get('status', 'ok') == 'ok' and f['properties']['own'] in ('lv', 'prr') for p in f['geometry']['coordinates']]
 import build as _build
@@ -47,7 +51,7 @@ HANDPT = {'Newark (Pennsylvania Station), N.J.': (-74.1644, 40.7347),   # Newark
           'Wilkes-Barre, Pa.': (-75.8852, 41.2396), 'Ithaca, N.Y.': (-76.5100, 42.4400), 'East Ithaca, N.Y.': (-76.4736, 42.4430),
           'Rochester Junction, N.Y.': (-77.59383, 42.98352), 'Rochester, N.Y.': (-77.6088, 43.1490),
           'Van Etten, N.Y.': (-76.55363, 42.19616),
-          'Allentown, Pa.': (-75.4643, 40.6040)}   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
+          'Allentown, Pa.': (-75.4643, 40.6040), 'Hillside, N.J.': (-74.217000, 40.696711)}   # Allentown, Hillside: Brendan's points (21 Dec 2026)   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in SHARE and SHARE[name] in MAP: q = MAP[SHARE[name]]; return (q[0], q[1], 'hand', 400)
@@ -92,8 +96,8 @@ FORCE = (('Sayre, Pa.', 'Geneva, N.Y.'), ('Newark (Pennsylvania Station), N.J.',
          ('Buffalo, N.Y.', 'Depew, N.Y.'))
 LINES = [('t001w', 'New York – Bethlehem – Wilkes-Barre – Ithaca – Geneva – Buffalo', 'to Buffalo'),
          ('t001e', 'Buffalo – Geneva – Ithaca – Wilkes-Barre – Bethlehem – New York', 'to New York'),
-         ('t001wm', 'New York – Bethlehem – Wilkes-Barre – Geneva – Buffalo – Niagara Falls (The Maple Leaf)', 'to Niagara Falls'),
-         ('t001em', 'Niagara Falls – Buffalo – Geneva – Wilkes-Barre – Bethlehem – New York (The Maple Leaf)', 'to New York'),
+         ('t001wm', 'New York – Bethlehem – Wilkes-Barre – Geneva – Buffalo (The Maple Leaf)', 'to Buffalo'),
+         ('t001em', 'Buffalo – Geneva – Wilkes-Barre – Bethlehem – New York (The Maple Leaf)', 'to New York'),
          ('t001r', 'Rochester Junction – Rochester', 'to Rochester'), ('t001re', 'Rochester – Rochester Junction', 'to Rochester Junction'),
          ('t002', 'Lehighton – Mauch Chunk – Hazleton (Hazleton Branch)', 'to Hazleton'), ('t002e', 'Hazleton – Mauch Chunk – Lehighton (Hazleton Branch)', 'to Lehighton'),
          ('t003', 'Ithaca – Auburn (Auburn and Ithaca Branch)', 'to Auburn'), ('t003e', 'Auburn – Ithaca (Auburn and Ithaca Branch)', 'to Ithaca'),

@@ -4,36 +4,34 @@
 # May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
 # Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
 # No. 53 and No. 52 (last trips May 28 / 29).
-# Table 1 eastward: No. 8 The Maple Leaf (Toronto 6.30 p.m. by the CN; handed off at Suspension Bridge), Suspension Bridge - Niagara Falls - Buffalo - Geneva - Sayre
-# (not via Ithaca) - Wilkes-Barre - Bethlehem - New York (Pennsylvania Station). Miles: Claude's (westward miles, Suspension Bridge 0).
-#train col=8 num=8 dir=down days="daily" kind=passenger name="The Maple Leaf" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). From Chicago and Toronto (6.30 p.m.) by the CN."
+# Table 1 eastward: No. 8 The Maple Leaf (Toronto 6.30 p.m. by the CN, changing at Depew; Brendan, 21 Dec 2026), Buffalo - Geneva - Sayre
+# (not via Ithaca) - Wilkes-Barre - Bethlehem - New York (Pennsylvania Station). Miles: Claude's (westward miles, Buffalo 0).
+#train col=8 num=8 dir=down days="daily" kind=passenger name="The Maple Leaf" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). From Chicago and Toronto (6.30 p.m.) by the CN Maple Leaf, changing at Depew (Suspension Bridge 9.00, Niagara Falls, N.Y. 9.10 p.m., printed in this column, are the CN train)."
 mile,station,principal,prov,tz,8
-0.0,"Suspension Bridge, N.Y.",1,NY,E,lv 9.00p
-1.8,"Niagara Falls, N.Y.",1,NY,E,9.10p
-15.9,"Buffalo, N.Y.",1,NY,E,9.40p
-25.8,"Depew, N.Y.",0,NY,E,10.03p
-53.0,"Batavia, N.Y.",1,NY,E,
-70.6,"Caledonia, N.Y.",0,NY,E,
-84.0,"Rochester Junction, N.Y.",1,NY,E,
-103.8,"Manchester, N.Y.",0,NY,E,
-109.1,"Clifton Springs, N.Y.",0,NY,E,
-119.0,"Geneva, N.Y.",1,NY,E,11.44p
-192.5,"Sayre, Pa.",1,PA,E,1.14a
-208.7,"Towanda, Pa.",1,PA,E,
-256.5,"Tunkhannock, Pa.",1,PA,E,
-279.5,"Pittston, Pa.",1,PA,E,
-287.5,"Wilkes-Barre, Pa.",1,PA,E,ar 3.07a / lv 3.13a
-317.8,"White Haven, Pa.",1,PA,E,
-340.8,"Mauch Chunk, Pa.",1,PA,E,4.45a
-344.4,"Lehighton, Pa.",1,PA,E,ar 4.52a / lv 4.59a
-354.0,"Slatington, Pa.",1,PA,E,
-370.2,"Allentown, Pa.",1,PA,E,5.35a
-374.9,"Bethlehem, Pa.",1,PA,E,ar 5.43a / lv 5.53a
-386.5,"Easton, Pa.",1,PA,E,6.13a
-412.5,"Flemington Junction, N.J.",1,NJ,E,6.47a
-427.1,"Manville, N.J.",0,NJ,E,
-437.0,"South Plainfield, N.J.",1,NJ,E,7.15a
-444.1,"Clark, N.J.",0,NJ,E,
-450.8,"Hillside, N.J.",0,NJ,E,
-453.5,"Newark (Pennsylvania Station), N.J.",1,NJ,E,h7.44a
-463.5,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 8.00a
+0.0,"Buffalo, N.Y.",1,NY,E,lv 9.40p
+9.9,"Depew, N.Y.",0,NY,E,10.03p
+37.1,"Batavia, N.Y.",1,NY,E,
+54.7,"Caledonia, N.Y.",0,NY,E,
+68.1,"Rochester Junction, N.Y.",1,NY,E,
+87.9,"Manchester, N.Y.",0,NY,E,
+93.2,"Clifton Springs, N.Y.",0,NY,E,
+103.1,"Geneva, N.Y.",1,NY,E,11.44p
+176.6,"Sayre, Pa.",1,PA,E,1.14a
+192.8,"Towanda, Pa.",1,PA,E,
+240.6,"Tunkhannock, Pa.",1,PA,E,
+263.6,"Pittston, Pa.",1,PA,E,
+271.6,"Wilkes-Barre, Pa.",1,PA,E,ar 3.07a / lv 3.13a
+301.9,"White Haven, Pa.",1,PA,E,
+324.9,"Mauch Chunk, Pa.",1,PA,E,4.45a
+328.5,"Lehighton, Pa.",1,PA,E,ar 4.52a / lv 4.59a
+338.1,"Slatington, Pa.",1,PA,E,
+354.3,"Allentown, Pa.",1,PA,E,5.35a
+359.0,"Bethlehem, Pa.",1,PA,E,ar 5.43a / lv 5.53a
+370.6,"Easton, Pa.",1,PA,E,6.13a
+396.6,"Flemington Junction, N.J.",1,NJ,E,6.47a
+411.2,"Manville, N.J.",0,NJ,E,
+421.1,"South Plainfield, N.J.",1,NJ,E,7.15a
+428.2,"Clark, N.J.",0,NJ,E,
+434.9,"Hillside, N.J.",0,NJ,E,
+437.6,"Newark (Pennsylvania Station), N.J.",1,NJ,E,h7.44a
+447.6,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 8.00a

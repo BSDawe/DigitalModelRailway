@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 445 is published (https://bsdawe.github.io/DigitalModelRailway/): Allentown L.V. station at Brendan's point (21 Dec 2026). Version 444: the Lehigh Valley (lv_build, Guide Tables 1, 2, 3, 5): New York Penn - Newark Penn on the PRR, Brendan's Hunter connection (PRR) to the L.V., the main line to Buffalo via Ithaca, the Maple Leaf Nos. 7 / 8 (not via Ithaca) to Suspension Bridge joined to CN Nos. 90 / 93, Rochester sections, Hazleton, Auburn & Ithaca, Cortland (mixed) branches. All 12 lines on track; open points in TODO.
+- Version 446 is published (https://bsdawe.github.io/DigitalModelRailway/): the L.V. Maple Leaf Nos. 7 / 8 run New York - Depew - Buffalo, Depew a change of trains for the CN Maple Leaf (Brendan, 21 Dec 2026; no handoff; the CN line runs to Buffalo L.V. again); Hillside at Brendan's point; the unnamed spur at Clark out of the L.V. track. Version 445: Allentown L.V. station at Brendan's point (21 Dec 2026). Version 444: the Lehigh Valley (lv_build, Guide Tables 1, 2, 3, 5): New York Penn - Newark Penn on the PRR, Brendan's Hunter connection (PRR) to the L.V., the main line to Buffalo via Ithaca, the Maple Leaf Nos. 7 / 8 (not via Ithaca) to Suspension Bridge joined to CN Nos. 90 / 93, Rochester sections, Hazleton, Auburn & Ithaca, Cortland (mixed) branches. All 12 lines on track; open points in TODO.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

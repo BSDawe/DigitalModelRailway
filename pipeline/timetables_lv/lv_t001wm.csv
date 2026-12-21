@@ -4,9 +4,9 @@
 # May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
 # Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
 # No. 53 and No. 52 (last trips May 28 / 29).
-# Table 1 westward: No. 7 The Maple Leaf ("does not run via Ithaca": the main line Sayre - Geneva), New York - Buffalo - Niagara Falls - Suspension Bridge;
-# on to Hamilton and Toronto by the CN (handed off at Suspension Bridge, handoffs.py). Buffalo 4.42 a.m. via Depew (the diamond sign).
-#train col=7 num=7 dir=down days="daily" kind=passenger name="The Maple Leaf" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). On to Hamilton, Toronto (7.55 a.m.) and Chicago by the CN."
+# Table 1 westward: No. 7 The Maple Leaf ("does not run via Ithaca": the main line Sayre - Geneva), New York - Depew - Buffalo;
+# through passengers change at Depew to the CN Maple Leaf (Brendan, 21 Dec 2026): the Niagara Falls 5.11 and Suspension Bridge 5.18 rows are the CN train's times, left to on_build.
+#train col=7 num=7 dir=down days="daily" kind=passenger name="The Maple Leaf" note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Through passengers change at Depew to the CN Maple Leaf for Hamilton, Toronto (7.55 a.m.) and Chicago (Niagara Falls, N.Y. 5.11, Suspension Bridge 5.18 a.m., printed in this column, are the CN train)."
 mile,station,principal,prov,tz,7
 0,"New York (Pennsylvania Station), N.Y.",1,NY,E,lv 6.20p
 10.0,"Newark (Pennsylvania Station), N.J.",1,NJ,E,n6.36p
@@ -34,6 +34,4 @@ mile,station,principal,prov,tz,7
 392.9,"Caledonia, N.Y.",0,NY,E,
 410.5,"Batavia, N.Y.",1,NY,E,
 437.7,"Depew, N.Y.",0,NY,E,4.22a
-447.6,"Buffalo, N.Y.",1,NY,E,4.42a
-461.7,"Niagara Falls, N.Y.",1,NY,E,5.11a
-463.5,"Suspension Bridge, N.Y.",1,NY,E,ar 5.18a
+447.6,"Buffalo, N.Y.",1,NY,E,ar 4.42a
