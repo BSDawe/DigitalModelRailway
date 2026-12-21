@@ -4811,3 +4811,7 @@ SP system fixes from Brendan's review:
   - Main line westward and eastward (Nos. 25, 21, 9, 31, 127, 23, 29, 39, 19, 15, 11 / 10, 4, 128, 28, 24, 26, 20, 32), New York (Pennsylvania Station) - Newark - Bethlehem - Wilkes-Barre - Sayre - Ithaca - Geneva - Buffalo; the Maple Leaf Nos. 7 / 8 (not via Ithaca) to Niagara Falls and Suspension Bridge, handed off to CN Nos. 90 / 93 at Suspension Bridge (handoffs.py); the Rochester sections (unnumbered); Hazleton Branch; Auburn & Ithaca Branch Nos. 301 / 302; Cortland Branch mixed Nos. 322 - 325.
   - Track: Mississippi Rails Lehigh Valley (Brendan's KMZ, traces/maritimes/lv.geojson), the PRR Northeast Corridor Penn Station - Newark (nec.geojson), and Brendan's Lehigh Valley Connection at Hunter (PRR track, Brendan 21 Dec 2026); Suspension Bridge - Buffalo on the CN Maple Leaf's route.
   - Shared stations: Pennsylvania Station New York, Buffalo L.V., Depew, Niagara Falls, Suspension Bridge; Newark Penn a new PRR station.
+
+## Version 445
+
+- Allentown, Pa. (Lehigh Valley) at Brendan's station point, 40.6040 N, 75.4643 W (21 Dec 2026; moved about 45 m onto it).

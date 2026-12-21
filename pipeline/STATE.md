@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 444). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 445). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -411,6 +411,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 445: Allentown L.V. station at Brendan's point.
 - 444: the Lehigh Valley (lv_build: main line New York Penn - Newark - Hunter connection - Bethlehem - Wilkes-Barre - Ithaca - Buffalo, the Maple Leaf to Suspension Bridge handed to the CN, Rochester, Hazleton, Auburn & Ithaca, Cortland branches).
 - 443: LS&I No. 11 split by days (Big Bay Tue., Thu., Sat.); trains start at their first arrival; cars at a terminal drawn at the line's end (V442's change undone).
 - 442: trains standing at a terminal drawn on the line (were invisible at the end of their line).
@@ -496,7 +497,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 344: Key System transbay trains A, B, C, E, F (WRM timetables; key_build.py).
 - 343: SP Nos. 71 / 72 the Coast Mail.
 - 342: SP No. 255 Santa Clara misread removed.
-- 341: SP Nos. 132, 170, 129 no longer doubled (commute tables and Table 107).
 
 ## After each version
 

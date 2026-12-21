@@ -46,7 +46,8 @@ HANDPT = {'Newark (Pennsylvania Station), N.J.': (-74.1644, 40.7347),   # Newark
           'Flemington Junction, N.J.': (-74.83949, 40.53173), 'Easton, Pa.': (-75.20603, 40.68721), 'Mauch Chunk, Pa.': (-75.7340, 40.8665),
           'Wilkes-Barre, Pa.': (-75.8852, 41.2396), 'Ithaca, N.Y.': (-76.5100, 42.4400), 'East Ithaca, N.Y.': (-76.4736, 42.4430),
           'Rochester Junction, N.Y.': (-77.59383, 42.98352), 'Rochester, N.Y.': (-77.6088, 43.1490),
-          'Van Etten, N.Y.': (-76.55363, 42.19616)}   # on the main line (the village point is nearer the Elmira branch)
+          'Van Etten, N.Y.': (-76.55363, 42.19616),
+          'Allentown, Pa.': (-75.4643, 40.6040)}   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in SHARE and SHARE[name] in MAP: q = MAP[SHARE[name]]; return (q[0], q[1], 'hand', 400)
