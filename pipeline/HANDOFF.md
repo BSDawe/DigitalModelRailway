@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 441 is published (https://bsdawe.github.io/DigitalModelRailway/): Three New York short lines (shortlines_build): the Fonda, Johnstown & Gloversville steam train Gloversville - Broadalbin (one round trip, daily except Sunday; the rest of the FJ&G table is motor coaches, Brendan), the Grasse River (Childwold - Conifer, Nos. 2, 5, 6, 7, 8; table of April 25, 1948; Childwold shared with the NYC) and the Norwood & St. Lawrence (Norwood - Waddington, Nos. 2 - 8; table of April, 1948; Norwood shared with the Rutland), from Brendan's Official Guide images and Mississippi Rails KMLs (the FJ&G electric lines left out). Colours teal, forest green, plum: Claude's picks.
+- Version 442 is published (https://bsdawe.github.io/DigitalModelRailway/): Trains at the end of their line are drawn standing at the terminal: the consist is pulled back onto the line (there was no track behind the locomotive for the cars, so a train starting or ending at a terminal showed only its number until a few hundred metres out). Brendan, 20 Dec 2026: LS&I No. 11 vanished at Marquette.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

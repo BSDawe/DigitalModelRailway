@@ -971,8 +971,11 @@ function drawConsist(t, st) {
   const col = colors[t.livery || KIND_COLOR[t.kind]];             // a line may carry its own livery (the Spokane International)
   const selected = S.sel?.kind === 'train' && S.sel.id === t.id;
   const mixed = /mixed/i.test(t.label || '');
+  // at the end of its line (a terminal) there is no track behind the train for its cars: the consist is pulled back onto the line so the train shows standing there
+  // (Brendan, 20 Dec 2026: LS&I No. 11 vanished at Marquette)
+  const span = (n + 1) * seg, d0 = back < 0 ? Math.min(Math.max(st.d, span), RR.len) : Math.max(Math.min(st.d, RR.len - span), 0);
   for (let i = n; i >= 0; i--) {
-    const c = st.d + back * (i + 0.5) * seg;
+    const c = d0 + back * (i + 0.5) * seg;
     if (c < 0 || c > RR.len) continue;
     const p = along(c, t.rk), [x, y] = toScreen(p.x, p.y);
     const ca = Math.cos(p.ang), sa = Math.sin(p.ang); ctx.setTransform(DPR * ca, DPR * sa, -DPR * sa, DPR * ca, DPR * x, DPR * y);   // cheaper than save / translate / rotate / restore (25 Nov 2026)

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 441). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 442). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 442: trains standing at a terminal drawn on the line (were invisible at the end of their line).
 - 441: FJ&G Gloversville - Broadalbin steam train, the Grasse River, the Norwood & St. Lawrence.
 - 440: the Duluth, Missabe & Iron Range (Hibbing, Ely - Winton, Coleraine, Eveleth - Virginia); Duluth Union Depot approach drawn as NP.
 - 439: the Lake Superior & Ishpeming (Munising - Princeton, Lawson - Marquette, Big Bay Branch; shortlines_build).
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 341: SP Nos. 132, 170, 129 no longer doubled (commute tables and Table 107).
 - 340: SP Edinburg - La Blanca on track (the 1927 line).
 - 339: Matson pier at Pier 30/32 (Brendan).
-- 338: Eastern Steamship Lines S.S. Evangeline cruises, New York - Bermuda - Nassau.
 
 ## After each version
 
