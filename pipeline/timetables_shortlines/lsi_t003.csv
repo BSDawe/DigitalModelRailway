@@ -1,10 +1,11 @@
 # Lake Superior & Ishpeming Railroad, Big Bay Branch, Marquette - Big Bay; table dated March, 1948 (Official Guide page; Brendan's image, 20 Dec 2026).
 # Central time as printed. Signs: a Tuesday, Thursday and Saturday; f stops on signal; + coupon stations. No. 12 West Yard a12.37 p.m. (main table) not drawn: no track on file.
+# No. 11: arrival at Marquette 8.40 a.m. from lsi_t002 (the same train from Lawson), so it stands at Marquette until 8.55 (Claude; Brendan, 20 Dec 2026: it vanished there).
 # East Branch (Munising - Stillman - Doty - Cusino) printed with no trains: not entered.
 #train col=No11 num=11 dir=down days="Tue,Thu,Sat" kind=passenger links="No. 11 from Lawson (lsi_t002)" note="Lake Superior & Ishpeming No. 11, Marquette 8.55 a.m. - Big Bay 10.40 a.m., Tuesday, Thursday and Saturday (table dated March, 1948; Central time as printed)."
 #train col=No12 num=12 dir=up days="Tue,Thu,Sat" kind=passenger note="Lake Superior & Ishpeming No. 12, Big Bay 11.10 a.m. - Marquette 12.50 p.m., Tuesday, Thursday and Saturday (table dated March, 1948; Central time as printed)."
 mile,station,principal,prov,tz,No11,No12
-0,"Marquette, Mich.",1,MI,C,lv 8.55a,ar 12.50p
+0,"Marquette, Mich.",1,MI,C,ar 8.40a / lv 8.55a,ar 12.50p
 5,"Sugar Loaf, Mich.",0,MI,C,f9.27a,f12.09p
 9,"Della, Mich.",0,MI,C,f9.38a,f11.59a
 13,"Buckroe, Mich.",0,MI,C,f9.48a,f11.50a

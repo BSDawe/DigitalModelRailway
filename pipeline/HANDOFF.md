@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 350 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 442 is published (https://bsdawe.github.io/DigitalModelRailway/): Trains at the end of their line are drawn standing at the terminal: the consist is pulled back onto the line (there was no track behind the locomotive for the cars, so a train starting or ending at a terminal showed only its number until a few hundred metres out). Brendan, 20 Dec 2026: LS&I No. 11 vanished at Marquette.
+- Version 443 is published (https://bsdawe.github.io/DigitalModelRailway/): LS&I No. 11 (Brendan, 20 Dec 2026): split by days, Tue., Thu., Sat. joined to the Big Bay No. 11 (which now stands at Marquette 8.40 - 8.55 a.m.) and Mon., Wed., Fri. ending at Marquette (it had shown its route on to Big Bay on days the Big Bay train does not run). Page: V442's pulled-back consist taken out (Brendan was not sure of it); instead a train starts at its first arrival (a wait at its first station is shown; 81 trips have one) and cars that would run off the end of the line are drawn at the end, so a train standing at its terminal shows there.
 - check_gtfs reports no problems (the Minneapolis one was fixed in V178 from the 1948 C&NW timetable).
 - A leftover branch, `wip-cdgb`, is on GitHub (the proxy refused to delete it). It is merged; Brendan can delete it.
 

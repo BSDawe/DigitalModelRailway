@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 442). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 443). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -410,6 +410,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 443: LS&I No. 11 split by days (Big Bay Tue., Thu., Sat.); trains start at their first arrival; cars at a terminal drawn at the line's end (V442's change undone).
 - 442: trains standing at a terminal drawn on the line (were invisible at the end of their line).
 - 441: FJ&G Gloversville - Broadalbin steam train, the Grasse River, the Norwood & St. Lawrence.
 - 440: the Duluth, Missabe & Iron Range (Hibbing, Ely - Winton, Coleraine, Eveleth - Virginia); Duluth Union Depot approach drawn as NP.
@@ -495,7 +496,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 342: SP No. 255 Santa Clara misread removed.
 - 341: SP Nos. 132, 170, 129 no longer doubled (commute tables and Table 107).
 - 340: SP Edinburg - La Blanca on track (the 1927 line).
-- 339: Matson pier at Pier 30/32 (Brendan).
 
 ## After each version
 

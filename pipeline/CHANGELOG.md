@@ -4800,3 +4800,7 @@ SP system fixes from Brendan's review:
 ## Version 442
 
 - Trains at the end of their line are drawn standing at the terminal: the consist is pulled back onto the line (there was no track behind the locomotive for the cars, so a train starting or ending at a terminal showed only its number until a few hundred metres out). Brendan, 20 Dec 2026: LS&I No. 11 vanished at Marquette. Every railway.
+
+## Version 443
+
+- LS&I No. 11 (Brendan, 20 Dec 2026): split by days, Tue., Thu., Sat. joined to the Big Bay No. 11 (which now stands at Marquette 8.40 - 8.55 a.m.) and Mon., Wed., Fri. ending at Marquette (it had shown its route on to Big Bay on days the Big Bay train does not run). Page: V442's pulled-back consist taken out (Brendan was not sure of it); instead a train starts at its first arrival (a wait at its first station is shown; 81 trips have one) and cars that would run off the end of the line are drawn at the end, so a train standing at its terminal shows there.
