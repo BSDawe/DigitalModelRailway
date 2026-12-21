@@ -103,6 +103,8 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   Alborn, Coleraine, Eveleth, Winton; Virginia on the DM&IR track nearest the DW&P station (kept apart from it: one station?). (3) Tower - Winton 26.0 mi traced against 22
   printed (forced). (4) Readings: No. 6 Winton 1.23 - Ely 2.00 p.m.; No. 14 Rainy Junction f1.09 - Largo 1.30 p.m. (6 mph). (5) Through cars: Coleraine (Nos. 3 / 4) and Virginia
   (Nos. 11 / 14) cars run with Nos. 1 / 2: drawn as separate trains, the links in the notes.
+- [ ] New York short lines (built V441): N&StL No. 8 Norfolk 12.10 - Norwood 2.30 p.m. (4 mi in 2 h 20 min) as printed; station points at trace ends or by mileage (Gloversville,
+  Broadalbin, Waddington, Conifer: Claude's); FJ&G time zone (Eastern) not printed. Colours (FJ&G teal, Grasse River green, N&StL plum) are Claude's picks.
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,

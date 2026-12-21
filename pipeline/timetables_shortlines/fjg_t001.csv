@@ -1,0 +1,10 @@
+# Fonda, Johnstown & Gloversville Railroad, Between Gloversville and Broadalbin (Official Guide note; Brendan's image, 20 Dec 2026; private repo scans/og1948_shortlines/fjg_broadalbin.png).
+# "Leave Gloversville (square, dagger) 7 30, (dagger) 11 55 a.m., (dagger) 4 45 p.m. Returning, leave Broadalbin (square, dagger) 8 30 a.m., (dagger) 12 50, (dagger) 5 20 p.m. Running time 30 minutes."
+# Signs: dagger daily except Sunday; square steam train. Only the 7.30 and 8.30 a.m. runs carry the steam-train sign: entered as the one train each way; the others
+# (11.55 a.m., 4.45 p.m.; 12.50, 5.20 p.m.) read as buses (Claude) and left out. No intermediate stops printed. Miles: Claude's, along the track (Gloversville - Broadalbin Jct 3.6, branch 6.2).
+# Time zone not printed: Eastern (Claude). Track: Brendan's Mississippi Rails KML, steam lines only (the Electric lines folder left out, Brendan).
+#train col=G num=Train dir=down days="ex Sun" kind=passenger note="Fonda, Johnstown & Gloversville steam train, Gloversville 7.30 - Broadalbin 8.00 a.m., daily except Sunday (Official Guide note: running time 30 minutes; Eastern time)."
+#train col=B num=Train dir=up days="ex Sun" kind=passenger note="Fonda, Johnstown & Gloversville steam train, Broadalbin 8.30 - Gloversville 9.00 a.m., daily except Sunday (Official Guide note: running time 30 minutes; Eastern time)."
+mile,station,principal,prov,tz,G,B
+0,"Gloversville, N.Y.",1,NY,E,lv 7.30a,ar 9.00a
+9.8,"Broadalbin, N.Y.",1,NY,E,ar 8.00a,lv 8.30a

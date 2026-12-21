@@ -936,7 +936,13 @@
         "timetables_shortlines/dmir_t002.csv",
         "timetables_shortlines/dmir_t003.csv",
         "timetables_shortlines/dmir_t004.csv",
-        "traces/shortlines/dmir.geojson"
+        "traces/shortlines/dmir.geojson",
+        "timetables_shortlines/fjg_t001.csv",
+        "traces/shortlines/fjg.geojson",
+        "timetables_shortlines/grsr_t001.csv",
+        "traces/shortlines/grsr.geojson",
+        "timetables_shortlines/nstl_t001.csv",
+        "traces/shortlines/nstl.geojson"
       ]
     },
     {

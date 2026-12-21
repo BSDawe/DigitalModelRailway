@@ -10,7 +10,8 @@ Colours are Claude's picks.
 Added 14 Dec 2026 (Brendan's image and KMZ): the Detroit & Mackinac (Bay City - Alpena - Cheboygan, the Rogers City branch; independent, using the NYC stations at Bay City and Cheboygan;
 Eastern time); it replaces the D&M Nos. 1 / 12 drawn from NYC Table 36 by nyc_build.
 Added 20 Dec 2026 (Brendan's image and KML): the Lake Superior & Ishpeming (Munising - Lawson - Princeton, Lawson - Marquette, the Big Bay Branch; Central time),
-and the Duluth, Missabe & Iron Range (Duluth - Hibbing, Duluth - Two Harbors - Ely - Winton, the Coleraine and Eveleth - Virginia branches; Central time)."""
+and the Duluth, Missabe & Iron Range (Duluth - Hibbing, Duluth - Two Harbors - Ely - Winton, the Coleraine and Eveleth - Virginia branches; Central time),
+the Fonda, Johnstown & Gloversville steam train Gloversville - Broadalbin, the Grasse River (Childwold - Conifer) and the Norwood & St. Lawrence (Norwood - Waddington)."""
 import csv, json, os, re
 from pyproj import Transformer
 import ab_lines
@@ -36,8 +37,11 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'dm': ('DK', 'Detroit & Mackinac', 'DM', 'C0472B', 'Detroit & Mackinac Railway', 'https://en.wikipedia.org/wiki/Detroit_and_Mackinac_Railway', 'MI'),   # burnt orange: Claude's pick
      'lsi': ('LS', 'Lake Superior & Ishpeming', 'LSI', '7A5C1E', 'Lake Superior & Ishpeming Railroad', 'https://en.wikipedia.org/wiki/Lake_Superior_and_Ishpeming_Railroad', 'MI'),   # iron-ore brown: Claude's pick
      'dmir': ('DI', 'Duluth, Missabe & Iron Range', 'DMIR', '5A6068', 'Duluth, Missabe & Iron Range Railway', 'https://en.wikipedia.org/wiki/Duluth,_Missabe_and_Iron_Range_Railway', 'MN'),   # iron grey (Brendan's suggestion, 20 Dec 2026)
+     'fjg': ('FJ', 'Fonda, Johnstown & Gloversville', 'FJG', '2E6E6A', 'Fonda, Johnstown & Gloversville Railroad', 'https://en.wikipedia.org/wiki/Fonda,_Johnstown_and_Gloversville_Railroad', 'NY'),   # teal: Claude's pick
+     'grsr': ('GV', 'Grasse River', 'GRSR', '4F7A4A', 'Grasse River Railroad Corporation', 'https://en.wikipedia.org/wiki/Grasse_River_Railroad', 'NY'),   # forest green: Claude's pick
+     'nstl': ('NS', 'Norwood & St. Lawrence', 'NSTL', '8A4F7D', 'Norwood & St. Lawrence Railroad Company', 'https://en.wikipedia.org/wiki/Norwood_and_St._Lawrence_Railroad', 'NY'),   # plum: Claude's pick
      'mec': ('A', 'Maine Central', 'MEC', 'B8901C', 'Maine Central Railroad', 'https://en.wikipedia.org/wiki/Maine_Central_Railroad', 'ME')}   # the Gull's kind and colour (on_build)
-TZ = {'lsi': 'America/Chicago', 'dmir': 'America/Chicago', 'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'dm': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+TZ = {'nstl': 'America/New_York', 'grsr': 'America/New_York', 'fjg': 'America/New_York', 'lsi': 'America/Chicago', 'dmir': 'America/Chicago', 'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'dm': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
@@ -67,6 +71,8 @@ SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),   
           'Eben, Mich.': ('CP_EBEN_JUNCTION_MICH', (-86.974, 46.3545)),   # LS&I: where the Soo Line crosses ("with Minneapolis, St. Paul & Sault Ste. Marie"): the Soo's Eben Junction station (Claude)
           'Duluth (Union Depot), Minn.': ('CN_DULUTH', (-92.1059, 46.7808)),   # Duluth Union Depot (the DW&P, GN, NP, Soo station)
           'Hibbing, Minn.': ('GN_HIBBING_MN', (-92.937847, 47.429447)),   # a Great Northern station, shared; the 1948 station at Brendan's point (Brendan, 20 Dec 2026). GN Mesabi trains: buses in 1948
+          'Childwold, N.Y.': ('NYC_CHILDWOLD_N_Y', (-74.595079, 44.216548)),   # the NYC Adirondack Division station (Grasse River connection)
+          'Norwood, N.Y.': ('RUT_NORWOOD_N_Y', (-74.984621, 44.75249)),   # the Rutland station (N&StL: connections with the NYC and the Rutland)
           'St. Johnsbury (Union Station), Vt.': ('CP_ST_JOHNSBURY_VT', (-72.01512843651041, 44.41714455524072))}   # the CP junction (B&A: freight service only, no calls)          # the Milwaukee Road station (milw_build's point); the CGW crossed there too
 FE = {}
 for k, (kind, label, agency, col, *_ ) in R.items():
@@ -103,6 +109,9 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
         'dmir': {'Two Harbors, Minn.': _c('dmir', 4, 0), 'Winton, Minn.': _c('dmir', 5, -1), 'Tower, Minn.': _c('dmir', 6, 0), 'Tower Junction, Minn.': _c('dmir', 3, -1),
                  'Allen Junction, Minn.': _c('dmir', 8, 0), 'Alborn, Minn.': _c('dmir', 65, 0), 'Coleraine, Minn.': _c('dmir', 67, 0), 'Eveleth, Minn.': _c('dmir', 93, -1),
                  'Virginia, Minn.': (-92.56226, 47.51592)},   # Mississippi Rails piece ends (Claude: the stations there, approximate); Virginia near the DW&P station (Claude)
+        'fjg': {'Gloversville, N.Y.': _c('fjg', 0, -1), 'Broadalbin, N.Y.': _c('fjg', 2, -1)},   # Mississippi Rails piece ends (Claude, approximate)
+        'grsr': {'Conifer, N.Y.': (-74.631630, 44.217007)},   # 2.0 printed miles along the trace (Claude)
+        'nstl': {'Waddington, N.Y.': _c('nstl', 2, -1)},   # the trace end (Claude, approximate)
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
         'bml': {'Belfast, Me.': _c('bml', 0, -1)},
         'aa': {'Attica, N.Y.': _c('aa', 1, -1), 'Curriers, N.Y.': _c('aa', 0, -1), 'Arcade, N.Y.': _c('aa', 0, 0)},   # Mississippi Rails piece ends
@@ -139,7 +148,7 @@ ab_lines.EXT_GID = _G()
 DMIR_PTS = {'Tower, Minn.': tuple(_c('dmir', 6, 0)), 'Tower Junction, Minn.': tuple(_c('dmir', 3, -1)), 'Iron Junction, Minn.': (-92.603456, 47.418153),   # Brendan's approximate point (20 Dec 2026)
            
             'Hibbing, Minn.': (-92.937847, 47.429447), 'Virginia, Minn.': (-92.555945, 47.518695)}   # Virginia: the DM&IR track nearest the DW&P station (Claude, approximate)   # Mississippi Rails piece ends at the junctions (Claude, approximate); Hibbing: the 1948 station (Brendan, 20 Dec 2026)
-TZNOTE = {'dmir': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'lsi': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+TZNOTE = {'nstl': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'grsr': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'fjg': ' Eastern time (shown three hours earlier, on the Pacific clock).', 'dmir': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'lsi': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
           'aa': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).',
           'mec': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
@@ -171,6 +180,9 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          dict(spec('dmir_vr', 'DM&IR', 'Duluth – Two Harbors – Tower – Ely – Winton', ['to Ely and Winton', 'to Duluth'], rail='dmir', csv_='t002'), places=DMIR_PTS, force=[('Tower, Minn.', 'Winton, Minn.')], src='Duluth, Missabe & Iron Range Railway (Official Guide page, table dated November 30, 1947)'),
          dict(spec('dmir_co', 'DM&IR', 'Alborn – Coleraine (Coleraine Branch)', ['to Coleraine', 'to Alborn'], rail='dmir', csv_='t003'), src='Duluth, Missabe & Iron Range Railway (Official Guide page, table dated November 30, 1947)'),
          dict(spec('dmir_ev', 'DM&IR', 'Iron Junction – Eveleth – Virginia', ['to Virginia', 'to Iron Junction'], rail='dmir', csv_='t004'), places=DMIR_PTS, src='Duluth, Missabe & Iron Range Railway (Official Guide page, table dated November 30, 1947)'),
+         dict(spec('fjg', 'FJ&G', 'Gloversville – Broadalbin', ['to Broadalbin', 'to Gloversville']), src='Fonda, Johnstown & Gloversville Railroad (Official Guide note, Between Gloversville and Broadalbin)'),
+         dict(spec('grsr', 'GRR', 'Childwold – Conifer', ['to Conifer', 'to Childwold']), src='Grasse River Railroad Corporation (Official Guide page, table dated April 25, 1948)'),
+         dict(spec('nstl', 'N&StL', 'Norwood – Norfolk – Waddington', ['to Waddington', 'to Norwood']), src='Norwood & St. Lawrence Railroad Company (Official Guide page, table dated April, 1948)'),
          spec('mo', 'M&O', 'Manchester – Oneida', ['to Oneida', 'to Manchester']),
          spec('ssr', 'Stewartstown RR', 'New Freedom – Stewartstown', ['to Stewartstown', 'to New Freedom']),
          spec('bar', 'B&A', 'Bangor – Houlton – Caribou – Van Buren', ['to Van Buren', 'to Bangor']),

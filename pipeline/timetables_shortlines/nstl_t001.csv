@@ -1,0 +1,16 @@
+# Norwood & St. Lawrence Railroad Company, Norwood - Norfolk - Raymondville - Chase Mills - Waddington; table dated April, 1948 (Official Guide page; Brendan's image, 20 Dec 2026;
+# private repo scans/og1948_shortlines/nstl_1948_04.png). Eastern time as printed. Sign: dagger daily except Sunday (every train).
+# No. 4 ends at Norfolk 11.55 a.m.; No. 8 Norfolk 12.10 - Norwood 2.30 p.m. (4 mi in 2 h 20 min) as printed. Norwood: the Rutland station, shared (connections with the NYC and the Rutland).
+# Track: Brendan's Mississippi Rails KML (Norwood - Norfolk - Raymondville, Raymondville - Waddington).
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 3, Norwood 9.45 - Waddington 10.50 a.m., daily except Sunday (table dated April, 1948; Eastern time)."
+#train col=No5 num=5 dir=down days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 5, Norwood 3.25 - Waddington 4.25 p.m., daily except Sunday (table dated April, 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 2, Waddington 6.20 - Norwood 7.15 a.m., daily except Sunday (table dated April, 1948; Eastern time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 4, Waddington 11.15 - Norfolk 11.55 a.m., daily except Sunday (table dated April, 1948; Eastern time)."
+#train col=No8 num=8 dir=up days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 8, Norfolk 12.10 - Norwood 2.30 p.m., daily except Sunday (as printed; table dated April, 1948; Eastern time)."
+#train col=No6 num=6 dir=up days="ex Sun" kind=passenger note="Norwood & St. Lawrence No. 6, Waddington 4.30 - Norwood 5.30 p.m., daily except Sunday (table dated April, 1948; Eastern time)."
+mile,station,principal,prov,tz,No3,No5,No2,No4,No8,No6
+0,"Norwood, N.Y.",1,NY,E,lv 9.45a,lv 3.25p,ar 7.15a,,ar 2.30p,ar 5.30p
+4,"Norfolk, N.Y.",0,NY,E,10.00a,3.40p,7.00a,ar 11.55a,lv 12.10p,5.10p
+7,"Raymondville, N.Y.",0,NY,E,10.10a,3.50p,6.55a,11.45a,,5.00p
+12,"Chase Mills, N.Y.",0,NY,E,10.25a,4.05p,6.35a,11.30a,,4.45p
+18,"Waddington, N.Y.",1,NY,E,ar 10.50a,ar 4.25p,lv 6.20a,lv 11.15a,,lv 4.30p

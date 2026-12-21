@@ -1,0 +1,12 @@
+# Grasse River Railroad Corporation, Childwold - Conifer - West Yard; table dated April 25, 1948 (Official Guide page; Brendan's image, 20 Dec 2026; private repo scans/og1948_shortlines/grr_1948_04.png).
+# Eastern time as printed. Sign: dagger daily except Sunday. West Yard (3.0): no times in any column (Nos. 2, 6, 8 end at Conifer; Nos. 5, 7 start there): not entered.
+# No. 2 (Childwold 5.50 a.m.) has no return working printed. Childwold: the NYC Adirondack Division station, shared (connection with the Adirondack Div., N.Y.C.R.R.).
+# Conifer: 2.0 mi along the trace (Claude). Track: Brendan's Mississippi Rails KML (Childwold - Cranberry Lake, cut at West Yard).
+#train col=No2 num=2 dir=down days="ex Sun" kind=passenger note="Grasse River No. 2, Childwold 5.50 - Conifer 6.00 a.m., daily except Sunday (table dated April 25, 1948; Eastern time)."
+#train col=No6 num=6 dir=down days="ex Sun" kind=passenger note="Grasse River No. 6, Childwold 12.20 - Conifer 12.30 p.m., daily except Sunday (table dated April 25, 1948; Eastern time)."
+#train col=No8 num=8 dir=down days="ex Sun" kind=passenger note="Grasse River No. 8, Childwold 3.25 - Conifer 3.35 p.m., daily except Sunday (table dated April 25, 1948; Eastern time)."
+#train col=No5 num=5 dir=up days="ex Sun" kind=passenger note="Grasse River No. 5, Conifer 12.00 noon - Childwold 12.10 p.m., daily except Sunday (table dated April 25, 1948; Eastern time)."
+#train col=No7 num=7 dir=up days="ex Sun" kind=passenger note="Grasse River No. 7, Conifer 3.05 - Childwold 3.15 p.m., daily except Sunday (table dated April 25, 1948; Eastern time)."
+mile,station,principal,prov,tz,No2,No6,No8,No5,No7
+0,"Childwold, N.Y.",1,NY,E,lv 5.50a,lv 12.20p,lv 3.25p,ar 12.10p,ar 3.15p
+2.0,"Conifer, N.Y.",1,NY,E,ar 6.00a,ar 12.30p,ar 3.35p,lv 12.00p,lv 3.05p
