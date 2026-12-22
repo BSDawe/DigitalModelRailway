@@ -110,6 +110,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## New Haven (V454 - V456; the train tables are done)
 - [ ] Massachusetts Steamship Lines (V457, msl_build): the eleven summer sailings printed in Table 38, on the days their trains run. Wanted: the line's summer 1948 timetable (other days and sailings, the New Bedford leg, which ship ran what) and better landing points.
+- [ ] Missing suburban trains? (Brendan, 21 Dec 2026.) Checked: the Fairmount (Midland) line lost its passenger trains in 1944; the weekday trains in and out of each branch terminal nearly balance, so no large gap shows. Compare with, when Brendan has them: the New Haven's April 1949 folder (North Easton, Dedham, Fall River, New Bedford, Providence - Worcester) and the Boston & Albany 1948 timetable, both on Wikimedia Commons (category "Timetables uploaded by User:Pi.1415926535"; not reachable from here), and the New Haven's "Suburban Trains" folder of April 28, 1948.
 - [ ] Oddities in the print, Brendan to confirm:
   - No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Sundays only in Table 9: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389.
   - Table 16's first morning train from Waterbury: 6.07 at Beacon Falls, 6.09 at Seymour (3.5 miles): Beacon Falls entered as 6.02, estimated. Table 4's ':' sign has no explanation: plain times.
