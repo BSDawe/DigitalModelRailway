@@ -127,6 +127,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
+## REMIND BRENDAN after the next system is built (he asked, 22 Dec 2026)
+- [ ] TP&W: bridge track Hamilton - Keokuk and a point for the Keokuk station.
+- [ ] GB&W: track from the bridge into Winona and a point for its station there.
+- [ ] GB&W: was the Green Bay station at the end of the trace, on the west bank?
+- [ ] Were these shared stations: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee Road)?
+
 ## Toledo, Peoria & Western; Green Bay & Western (V470)
 - [ ] Wanted: the Keokuk bridge track (Hamilton - Keokuk) and Keokuk station point; the last mile in Winona and the GB&W's station there (both dashed, points approximate, Claude); Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
 - The TP&W table is dated September 1942 ("passenger service connections uncertain"): entered because the May 1948 Guide still prints it. The colours are Claude's picks.
