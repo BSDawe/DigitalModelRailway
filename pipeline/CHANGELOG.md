@@ -4918,3 +4918,10 @@ SP system fixes from Brendan's review:
 ## Version 459
 
 - Faster start-up (Brendan, 22 Dec 2026: the page must still load at full size; step 1 of 2). Two places in page_template.html compared everything with everything: the meets (each held train against every train) and the "Lines only" cities (each station against every city). Both now look up by station or by name. The results are the same (checked: every trip's meets, all cities, stations and track runs). Ready in 3.0 s instead of 12.6 on the test machine, 11 s instead of 60 with a phone's processor simulated.
+
+## Version 460
+
+- Track detail by view (Brendan, 22 Dec 2026; step 2 of 2 for loading at full size). New coarse.py, used by make_site.py: each main line and steamer lane starts with a simplified route (about a sixth of the points; no point of the line more than 120 m out at the same mileage, so trains too), and its full route sits in site/data/route/<line>.<hash>.json, fetched when the line is in view and the map is zoomed in past DETAIL_K (0.004 px per metre: before the difference could show). Beyond 700,000 points the lines longest out of view go back to the simplified route. All trains, stations and boards are still loaded at the start.
+  - Stations stand exactly where they did (the route points either side of each are kept). The thin stretches of mixed-only lines are worked out in coarse.py, as they need the full routes. The single-file page keeps the full track.
+  - Checked against Version 458 in the browser: 15,789 stations unmoved, owner and thin lengths the same on every line, eight zoomed-in pictures identical pixel for pixel. A few preset views (Cuba, Panama, Utah, Illinois) are framed up to 12 % differently.
+  - First download 3.9 MB compressed (was 8.9); ready in 1.7 s on the test machine (12.6 before Version 459), 4 s with a phone's processor simulated (60). With the data tripled: 3.3 s and 11 s.

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 459). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 460). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -48,8 +48,11 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   change to the water files or to the projection (`PROJ` in build_tiles.py must match `P` in the template)**, and commit `basemap/tiles/`.
   The page (`TILES`, `tilesFor`, `loadTile` in the template) draws the tiles the view needs, a loaded parent standing in until a tile
   arrives. Borders: dashed, ink-soft at 45 %. The single-file page draws its inline water and no borders.
-- Not done yet (stage 2, when the data outgrows loading everything at start): fetch line data by viewport. The page computes station
-  positions and the boards from every line at start-up, so this needs the stations and trips split from the route geometry.
+- Track detail by view (V460; coarse.py): the step files carry a simplified route for each main line and lane (never more than 120 m out at the same mileage; the points either
+  side of each station kept, so stations are exact); the full route is site/data/route/<line>.<hash>.json, fetched by needDetail when the line is in view and k >= DETAIL_K. Trips,
+  stations and boards are all loaded at the start. Anything new in the page that reads ROUTES must work with either route, and must be redone in setRoute if it caches points.
+  Loading trips and stations by region is the next stage if it is ever needed: with the data tripled (V460) the page is ready in 3.3 s, 11 s on a simulated phone.
+- Start-up work must not compare every train or station with every other (V459): index by station or name first.
 
 ## Build
 
@@ -417,6 +420,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 460: track detail by view: a simplified track at the start, a line's full track fetched when zoomed in on it (coarse.py).
 - 459: start-up about four times faster (meets and cities looked up instead of compared all with all).
 - 458: the Narragansett Pier Railroad and the Suncook Valley Railroad (shortlines_build).
 - 457: the Martha's Vineyard and Nantucket steamers (msl_build), from the summer sailings in the New Haven's Table 38.
@@ -502,7 +506,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 359: Santo Domingo - Sagua on track (OSM ways sent by Brendan).
 - 358: Navajas, Union and Jovellanos at their OSM stations on the Havana - Cardenas line.
 - 357: IRCA Ocos branch on Brendan's trace.
-- 356: Brendan's Cuban gap traces: Cojimar branch on track.
 
 ## After each version
 

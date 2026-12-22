@@ -324,7 +324,7 @@ const P = LCC;
 const mkRoute = arr => { const pts = arr.map(([lon, lat, d]) => { const [x, y] = P(lon, lat); return { x, y, d }; }); return { pts, len: pts[pts.length - 1].d }; };
 const LINES = [{ key: 'bl', kind: 'b', label: 'Burnaby Lake Line', ...DATA.bl }, ...(DATA.lines || [])];
 const ROUTES = { main: mkRoute(DATA.route) };
-for (const L of LINES) ROUTES[L.key] = mkRoute(L.route);
+for (const L of LINES) { ROUTES[L.key] = mkRoute(L.route); if (L.key !== 'bl') L.route = null; }      // (the points are kept once)
 const R = ROUTES.main.pts;
 function along(d, rk = 'main') {
   const RR = ROUTES[rk], R = RR.pts;
@@ -409,7 +409,7 @@ const cityOf = n => shortName(n.replace(/\s*\([^)]*\)/g, '').replace(/\s+,/g, ',
 // boats name the landing ("Victoria (CPR Steamship Terminal)"), and plain() cuts it to the place except on harbour ferries (Brendan, 12 Dec 2026: the two West Shore ferries both read "to New York")
 const endOf = (t, s) => t.kind === 'v' ? shortName(s.name) : endName(s);
 const fromName = t => t.realFrom ? cityOf(t.realFrom) : plain(t, endOf(t, t.origin)), toName = t => t.realTo ? cityOf(t.realTo) : plain(t, endOf(t, t.dest));
-HARBOUR = new Set(LINES.filter(L => L.water && L.route && L.route.length && L.route[L.route.length - 1][2] < 15000).map(L => L.key));
+HARBOUR = new Set(LINES.filter(L => L.water && ROUTES[L.key].len < 15000).map(L => L.key));
 const TRIPS = DATA.trips.map(buildTrip);
 for (const [svc, byDir] of Object.entries(DATA.cp.deps)) for (const [dir, deps] of Object.entries(byDir)) {
   const pat = DATA.cp.pattern[dir];
@@ -634,7 +634,7 @@ function strokePieces(g, lods, k, box) {                          // box: the wo
   for (const c of lods[lodFor(k)]) if (c.x1 >= box[0] && c.x0 <= box[2] && c.y1 >= box[1] && c.y0 <= box[3]) { g.lineDashOffset = c.d; g.stroke(c.p); }
   g.lineDashOffset = 0;
 }
-const LANES = LINES.filter(L => L.water).map(L => pieces(ROUTES[L.key].pts));     // steamer lanes
+const LANES = LINES.filter(L => L.water).map(L => ({ L, lods: pieces(ROUTES[L.key].pts) }));     // steamer lanes
 // main line track: split each route into owner runs
 const RAPID_OWN = new Set(['cta']);   // rapid-transit track ('L'): its own class, drawn like interurban track (Brendan, 25 Nov 2026); no on / off control
 const INTER_KIND = new Set(['CW', 'WC', 'DC', 'HF', 'CI', 'IT', 'FD', 'BM', 'PE', 'KY', 'P', 'E', 'M', 'N', 'Q', 'X', 'Y', 'Z', 'F', 'H', 'I', 'LB', 'HC']), INTER_OWN = new Set(['pe', 'key', 'lps', 'grr', 'len', 'msc', 'nst', 'qrl', 'ter', 'ptc', 'bna', 'cnsm', 'cta', 'cae', 'cssb', 'lvt', 'pw', 'bam', 'fddm', 'it', 'crandic', 'dmci', 'hf', 'wcfn', 'ccw', 'hcr']);   // electric interurbans outside B.C.: solid track, circle stations (Brendan, 29 Oct 2026)
@@ -656,29 +656,30 @@ const CITIES = (() => {
   return by.map(c => ({ name: c.name, x: c.x / c.n, y: c.y / c.n, score: [...c.per.values()].reduce((a, v) => a + Math.min(14, v), 0) + 10 * Math.max(0, c.rails.size - 1) })).filter(c => c.score > 0).sort((a, b) => b.score - a.score);
 })();
 for (const s of ST) { const ks = Object.keys(s.chains || {}); s.inter = ks.length > 0 && ks.every(k => INTER_KIND.has(LINE_OF[k]?.kind)); }   // a station only interurbans use (not one shared with a steam railway)
-const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
+const trackRuns = L => {
   const isMixed = t => /^M\d/.test(t.num || '') || /mixed/i.test(t.num || '') || /mixed/i.test(t.name || ''); L.mixedOnly = L.trips.length > 0 && L.trips.every(isMixed);   // a line only mixed trains use: drawn thinner (Brendan, 9 Dec 2026)
   const RR = ROUTES[L.key], runs = [];
   const ownerAt = d => { const s = (L.segments || []).find(s => d >= s.a && d <= s.b); return s ? s.owner + (s.est ? '~' : '') + (s.elec ? '^' : '') : L.owner; };   // ~: a straight-line estimate; ^: electrified (electrified.py)
   let cur = null;                                                 // each stretch between two points takes the owner at its middle (a long straight
-  const cuts = [...new Set((L.segments || []).flatMap(s => [s.a, s.b]))].sort((a, b) => a - b);
+  const mx = L.mx, thin = d => mx ? mx.some(m => d >= m[0] && d <= m[1]) : L.mixedOnly;       // mx: the stretches drawn thin, worked out by coarse.py for the hosted site
+  const cuts = [...new Set((L.segments || []).flatMap(s => [s.a, s.b]).concat(mx ? mx.flat() : []))].sort((a, b) => a - b);
   for (let i = 1; i < RR.pts.length; i++) {                       // stretch of track has no points between its ends)
     const P0 = RR.pts[i - 1], Q0 = RR.pts[i], sub = [P0];          // a long straight stretch is cut where a segment begins or ends (30 Oct 2026:
     for (const c of cuts) if (c > P0.d && c < Q0.d) { const f = (c - P0.d) / (Q0.d - P0.d); sub.push({ ...P0, x: P0.x + (Q0.x - P0.x) * f, y: P0.y + (Q0.y - P0.y) * f, d: c }); }   // the tunnel line by Vertu went undrawn)
     sub.push(Q0);
     for (let j = 1; j < sub.length; j++) {
-      const p = sub[j - 1], q = sub[j], o = ownerAt((p.d + q.d) / 2);
-      if (!cur || cur.owner !== o) { cur = { owner: o, pts: [p] }; runs.push(cur); }
+      const p = sub[j - 1], q = sub[j], o = ownerAt((p.d + q.d) / 2), m = thin((p.d + q.d) / 2);
+      if (!cur || cur.owner !== o || cur.mixed !== m) { cur = { owner: o, mixed: m, pts: [p] }; runs.push(cur); }
       cur.pts.push(q);
     }
   }
   for (const r of runs) { r.elec = r.owner.endsWith('^'); r.owner = r.owner.replace('^', ''); r.est = r.owner.endsWith('~'); r.owner = r.owner.replace('~', ''); r.pts = r.pts.filter(Boolean); if (r.owner !== 'none' && r.pts.length > 1) r.lods = pieces(r.pts); }
-  for (const r of runs) r.mixed = L.mixedOnly;
   return { L, runs };
-});
+};
+const TRACK = LINES.filter(L => L.mainline && !L.water).map(trackRuns);
 // a mixed-only line's track that a passenger line also runs over is drawn full width (Brendan, 12 Dec 2026: Woodstock - Zorra, CP Table 69a's mixed train on the
 // track of the Toronto - Detroit trains, was drawn thin): the passenger lines' points are put in a grid, and a mixed run is split where both ends of a step are on it
-(() => {
+if (!window.__UNPACK) (() => {
   const ref = TRACK.find(T => T.runs.some(r => r.pts.length > 2)); if (!ref) return;
   const rp = ref.runs.find(r => r.pts.length > 2).pts, u = Math.hypot(rp[1].x - rp[0].x, rp[1].y - rp[0].y) / Math.max(1, Math.abs(rp[1].d - rp[0].d));
   const C = 120 * (u || 1), key = (x, y) => Math.floor(x / C) + ',' + Math.floor(y / C), G = new Set();
@@ -707,6 +708,35 @@ const TRACK = LINES.filter(L => L.mainline && !L.water).map(L => {
   }
 })();
 
+// ---- track detail by view (the hosted site; coarse.py, 22 Dec 2026). A line starts with a simplified route (never more than 120 m out at any mileage); its full route is fetched
+// when the line is in the view and the map is zoomed in far enough for the difference to show. Beyond DETAIL_MAX points the lines longest out of view go back to the simplified one.
+const DETAIL_K = 0.004, DETAIL_MAX = 700000, DETAIL = new Map(); let detailTimer = 0, detailPts = 0;
+for (const L of LINES) if (L.detail) {
+  const R0 = ROUTES[L.key], bb = [];
+  for (let i = 0; i < R0.pts.length - 1; i += 20) { let x0 = 1e18, y0 = 1e18, x1 = -1e18, y1 = -1e18; for (const q of R0.pts.slice(i, i + 21)) { if (q.x < x0) x0 = q.x; if (q.x > x1) x1 = q.x; if (q.y < y0) y0 = q.y; if (q.y > y1) y1 = q.y; } bb.push([x0 - 130, y0 - 130, x1 + 130, y1 + 130]); }
+  DETAIL.set(L.key, { L, coarse: R0, bb, state: 0, seen: 0 });
+}
+const LANE_OF = new Map(LANES.map(q => [q.L.key, q])), TRACK_OF = new Map(TRACK.map(T => [T.L.key, T]));
+function setRoute(D, R1) {
+  ROUTES[D.L.key] = R1;
+  const lane = LANE_OF.get(D.L.key), tr = TRACK_OF.get(D.L.key); if (lane) lane.lods = pieces(R1.pts); if (tr) tr.runs = trackRuns(D.L).runs;
+  routeSel = null; clearTimeout(detailTimer); detailTimer = setTimeout(() => baseRev++, 60);
+}
+function needDetail(box, k) {                                     // called each time the base picture is drawn
+  if (k < DETAIL_K || !DETAIL.size) return;
+  const now = performance.now();
+  for (const D of DETAIL.values()) {
+    if (!D.bb.some(b => b[2] >= box[0] && b[0] <= box[2] && b[3] >= box[1] && b[1] <= box[3])) continue;
+    D.seen = now; if (D.state) continue;
+    D.state = 1;
+    fetch('data/route/' + D.L.detail).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(p => {
+      const R1 = mkRoute(window.__UNPACK(p)); D.state = 2; D.n = R1.pts.length; detailPts += D.n; setRoute(D, R1);
+      if (detailPts > DETAIL_MAX) for (const q of [...DETAIL.values()].filter(q => q.state === 2 && q.seen < now - 1000).sort((a, b) => a.seen - b.seen)) {
+        if (detailPts <= DETAIL_MAX * 0.7) break; q.state = 0; detailPts -= q.n; setRoute(q, q.coarse); }
+    }).catch(() => { setTimeout(() => { if (D.state === 1) D.state = 0; }, 15000); });      // tried again later
+  }
+}
+
 const ctlEl = document.querySelector('.controls');
 function resize() {
   document.querySelector('.app').style.setProperty('--ctl', ctlEl.offsetHeight + 'px');   // the control bar's height: the panel sits above it on a phone
@@ -725,11 +755,15 @@ const VIEWS = { honduras: [-88.40, -87.50, 15.02, 15.95], cuba: [-84.6, -74.0, 1
 // the clock's zone for each view (Brendan, 16 Nov 2026): choosing a view sets the time zone; the whole map leaves it as it is
 const VIEW_TZ = { honduras: 2, cuba: 3, havana: 3, cal: 0, sfbay: 0, ccw: 2, wcfn: 2, crandic: 2, illinois: 2, iowa: 2, utah: 1, la: 0, centam: 2, panama: 3, chicagoland: 2, bna: 3, texas: 2, pdx: 0, lm: 0, island: 0, sound: 0, canyon: 0, pge: 0, okanagan: 0, kv: 0, thompson: 0, north: 0, coast: 0, gulf: 0, wpy: 0, alaska: -2, puget: 0, inland: 0, columbia: 0, rockies: 1, trench: 1, calgary: 1, edmonton: 1, peace: 1, sask: 1, regina: 1, manitoba: 2, lakehead: 2, midwest: 2, milw: 1, up: 1, plains: 2, chicago: 2, lakes: 3, nont: 3, sont: 3, toronto: 3, ontario: 3, montreal: 3, quebec: 3, gaspe: 3, maritimes: 4, nfld: 5.5, atlantic: 4 };
 function fit(v = 'lm') {
-  let all = Object.values(ROUTES).flatMap(r => r.pts);
-  const b = VIEWS[v];
+  const b = VIEWS[v]; let all = b ? [] : Object.values(ROUTES).flatMap(r => r.pts);
   if (b) { const c = [P(b[0], b[2]), P(b[1], b[2]), P(b[0], b[3]), P(b[1], b[3])];   // all four corners: far east of the central meridian the box turns (19 Oct)
     const x0 = Math.min(...c.map(q => q[0])), x1 = Math.max(...c.map(q => q[0])), y0 = Math.min(...c.map(q => q[1])), y1 = Math.max(...c.map(q => q[1]));
-    all = all.filter(q => q.x > x0 && q.x < x1 && q.y > y0 && q.y < y1);
+    const step = Math.max(200, (x1 - x0) / 400);                 // a simplified route has few points: long steps are filled in, so the view is the same as with the full track
+    for (const [rk, r] of Object.entries(ROUTES)) for (let i = 0, p = null, fill = DETAIL.has(rk) && !LINE_OF[rk].water; i < r.pts.length; p = r.pts[i++]) { const q = r.pts[i];
+      if (q.x > x0 && q.x < x1 && q.y > y0 && q.y < y1) all.push(q);
+      if (p && fill && Math.max(p.x, q.x) > x0 && Math.min(p.x, q.x) < x1 && Math.max(p.y, q.y) > y0 && Math.min(p.y, q.y) < y1) {
+        const n = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y) / step);
+        for (let j = 1; j < n; j++) { const x = p.x + (q.x - p.x) * j / n, y = p.y + (q.y - p.y) * j / n; if (x > x0 && x < x1 && y > y0 && y < y1) all.push({ x, y }); } } }
     if (b[4] === 'q') {                                         // a box far from the central meridian turns: keep the points inside the turned box (SW, SE, NE, NW), not those in its bounding rectangle (Great Lakes, 3 Nov 2026)
       const poly = [c[0], c[1], c[3], c[2]];
       const inside = q => { let sg = 0; for (let i = 0; i < 4; i++) { const a = poly[i], d = poly[(i + 1) % 4], cr = (d[0] - a[0]) * (q.y - a[1]) - (d[1] - a[1]) * (q.x - a[0]); if (cr !== 0) { if (sg && (cr > 0) !== (sg > 0)) return false; sg = cr; } } return true; };
@@ -762,6 +796,7 @@ function renderBase() {
   const g = baseCv.getContext('2d'); g.setTransform(DPR, 0, 0, DPR, 0, 0);
   g.fillStyle = colors.paper; g.fillRect(0, 0, w, h);
   const box = [view.cx - w / 2 / k, view.cy - h / 2 / k, view.cx + w / 2 / k, view.cy + h / 2 / k];
+  needDetail(box, k);
   g.save();
   g.translate(w / 2, h / 2); g.scale(k, k); g.translate(-view.cx, -view.cy);
   g.fillStyle = colors.water;
@@ -778,7 +813,7 @@ function renderBase() {
   g.strokeStyle = colors.context; g.lineWidth = 1 / k; g.stroke(PATH_STREET);
   g.lineWidth = 1.6 / k; g.stroke(PATH_INTER);
   g.strokeStyle = colors.siding; g.lineWidth = 1.1 / k; g.stroke(PATH_SIDING);
-  g.setLineDash([1 / k, 5 / k]); g.strokeStyle = colors['ink-soft']; g.lineWidth = 1.6 / k; for (const L of LANES) strokePieces(g, L, k, box); g.setLineDash([]);   // steamer lanes: dotted
+  g.setLineDash([1 / k, 5 / k]); g.strokeStyle = colors['ink-soft']; g.lineWidth = 1.6 / k; for (const q of LANES) strokePieces(g, q.lods, k, box); g.setLineDash([]);   // steamer lanes: dotted
   g.strokeStyle = colors.bcer; g.lineWidth = 2.6 / k; PATH_LINES.forEach(p => g.stroke(p)); g.stroke(PATH_ROUTE);   // B.C. Electric: one interurban style, BCER red (Brendan, 29 Oct 2026; the old style: archive/bcer_simulator)
   // main line railways: owner-coloured line with a half-width white dash on top
   g.lineCap = 'butt';

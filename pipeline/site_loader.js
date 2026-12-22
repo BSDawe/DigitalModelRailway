@@ -25,8 +25,9 @@
     }
     const by = Object.fromEntries(got), core = by.core, water = by.water || [], lines = {};
     core.route = unpack(core.route); if (core.bl) core.bl.route = unpack(core.bl.route);
-    for (const [name, j] of got) if (name !== 'core' && name !== 'water') for (const L of j.lines) { L.route = unpack(L.route); lines[L.key] = L; }
+    for (const [name, j] of got) if (name !== 'core' && name !== 'water') for (const L of j.lines) { L.detail = L.route.f; L.route = unpack(L.route); lines[L.key] = L; }
     core.lines = man.order.map(k => lines[k]).filter(Boolean);
+    window.__UNPACK = p => unpack({ p });
     window.__DATA = core; window.__WATER = water;
     const s = document.createElement('script'); s.src = man.app;
     s.onload = () => note.remove(); s.onerror = () => { note.textContent = 'The map failed to load.'; };
