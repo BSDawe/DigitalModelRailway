@@ -117,7 +117,9 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- LV station points (Brendan, 21 Dec 2026; hold): Slatington 40.7524 N, 75.6048 W; Tunkhannock 41.536667 N, 75.949921 W (HANDPT in lv_build.py). Towanda routing still to check (Brendan).
+- LV fixes (Brendan, 21 Dec 2026; hold; tested in a dry run: main line 451.6 mi traced against 447.6 printed, was 458.8; Allentown - Slatington, Slatington - Lehighton, Pittston - Tunkhannock, Towanda - Sayre now match the print):
+  - station points (HANDPT in lv_build.py): Slatington 40.7524 N, 75.6048 W; Tunkhannock 41.536667 N, 75.949921 W; Towanda 41.783400 N, 76.442208 W (on the main line near North Towanda, not the town);
+  - leave out four importer-made ties in lv.geojson: 296 (North Towanda - Towanda spur to the main line, 492 m: it is not in the file), 308, 399, 400 (Harveys Lake / Mineral Springs / Miners Mill branches): Wilkes-Barre trains take "Wilkes-Barre existing" (13.8 km) to Pittston, not the tracks veering north out of the station.
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
     14, 16, 17, 19, 20, 22, 23, 26, 27, 28, 30, 36, 37, 38 (21 buses only, 25 repeats). 33 done V430: all the Guide's B&M tables are in.
