@@ -108,6 +108,15 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
+## New Haven (V454; Brendan is sending the Guide pages from 118 on)
+- [ ] Wanted from Brendan: the Mississippi Rails KMZ (no New Haven track on file east of New London, nor any branch); Table 1 (New York - Boston expresses) and the other tables before Table 9 (he says some of the 'condensed' ones may be regular tables); pages from 128 on.
+- [ ] Received, not transcribed, waiting for track: p. 122 Tables 12 (Danbury, Pittsfield), 14 (New Canaan); p. 123 Tables 15 (Waterbury - New Britain - Hartford), 16 (Winsted; mostly buses); p. 124 Table 19 (New Haven - New London - Providence); p. 125 Tables 23 (Boston - Providence), 24 (New Bedford, Fall River), 25 (Dedham); p. 126 Tables 27 (North Easton), 28 (Needham, West Medway), 31 (Boston - Hartford by Willimantic), 32 (Providence - Worcester); p. 127 Tables 35 (Greenbush), 37 (Plymouth, West Hanover), 42 (Braintree). Table 20 (Norwich) is a bus.
+- [ ] The Boston trains are held: their New York - New Haven times are ready in tools/nh_gen.py (BOSTON). New Haven - New London is on track already.
+- [ ] The Danbury / Pittsfield and Waterbury / Winsted trains are shown only between New York and South Norwalk or Bridgeport until their branches come in (NOTE in nh_gen.py).
+- [ ] Oddities in the print, Brendan to confirm: No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Table 9 has 72, Sundays only, at New York and New Haven: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389.
+- Footnote ("additional") trains print only a leaving time and the places served: other times are estimated from the locals. Station points are Claude's, at stations still in the same places; the small ones by printed miles.
+- In the feed, the Montrealer / Washingtonian also run as the New Haven's Nos. 168 / 169 between New York and Springfield (one train on the page).
+
 ## New York, Susquehanna & Western (V450)
 - The Erie's green (#2a7f62) and the Susquehanna's amber are Claude's picks. The Chambers Street slip's point is approximate (Claude). The Erie trace on file runs Rutherford Jct. - Pavonia (traces/erie/), ready for the Erie's own trains.
 - [ ] No. 934 (Sundays; holidays): the additional table prints Paterson City 9.00 between Riverside 8.58 and Paterson (Broadway) 9.03, too quick for a run in and out. Read as No. 934 direct, with a separate car from Paterson City joining it at Broadway (unnumbered on Sunday; No. 844 on Monday 5 July, whose times from Broadway are the same as No. 934's). Brendan to confirm.

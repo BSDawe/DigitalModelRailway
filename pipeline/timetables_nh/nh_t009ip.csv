@@ -1,0 +1,9 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 9 and 10 (April 25, 1948), pages 118 - 121. Springfield - New Haven - Pennsylvania Station. Written by tools/nh_gen.py (signs and notes there).
+#train col=169 num=169 dir=down days="daily" kind=passenger name="The Washingtonian" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9 and 10, April 25, 1948)."
+mile,station,principal,prov,tz,169
+0.0,"Springfield, Mass.",1,MA,E,lv 3.59a
+25.4,"Hartford, Conn.",1,CT,E,ar 4.31a / lv 4.34a
+43.4,"Meriden, Conn.",1,CT,E,4.58a
+62.0,"New Haven, Conn.",1,CT,E,ar 5.23a / lv 5.35a
+78.7,"Bridgeport, Conn.",1,CT,E,5.57a
+134.3,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 7.10a

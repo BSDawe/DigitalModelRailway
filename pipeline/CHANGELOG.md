@@ -4868,3 +4868,13 @@ SP system fixes from Brendan's review:
 
 - Boats are headed by the ship's name wherever it is on file (Brendan, 21 Dec 2026): Milwaukee Clipper, Put-in-Bay, the Clarke and Lower St. Lawrence ships, and the river ferries Cite des Trois-Rivieres and Laviolette. "Steamer" stays the default for unnamed boats of non-railway companies and for railways' long-distance boats.
 - Boats entered from railway-style tables without a number were headed "Train"; now the ship's name or "Steamer".
+
+## Version 454
+
+- The New York, New Haven & Hartford, first part (Brendan, 21 Dec 2026; new step nh_build; kind NN, the burnt orange its track already had): Official Guide Tables 9, 10 and 11 (April 25, 1948), transcribed in tools/nh_gen.py.
+  - New York (Grand Central and Pennsylvania Station) - Stamford - New Haven - Hartford - Springfield, and the New York - Stamford locals with their footnote trains. The three tables print the same trains with different stops: merged, each train drawn once.
+  - July 5 is named in the tables: Monday runs the holiday service.
+  - All on track: Grand Central - Springfield 134.2 mi, 134.3 printed. Electrified New York - New Haven.
+  - The Ambassador (Nos. 66 / 59), the Montrealer (168) and the Washingtonian (169) are the New Haven's own trains between New York and Springfield, joined to the B&M, CV and PRR pieces (handoffs._new_haven).
+  - Nos. 384, 52 and 48 become 64, 62 and 58 at New Haven (one train).
+  - Held for track: the Boston trains and the branches.

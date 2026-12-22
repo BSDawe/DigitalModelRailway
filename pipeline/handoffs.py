@@ -72,13 +72,45 @@ def _days(svc):
     m = re.match(r'^W_([01]{7})$', svc or '')
     return {i for i, c in enumerate(m.group(1)) if c == '1'} if m else set(range(7))
 
+NHV, PENN = 'New York, New Haven & Hartford', 'CN_NEW_YORK_PENNSYLVANIA_N_Y'
+
+def _new_haven(viz, gt, report):
+    """The Central Vermont's New York trains between Springfield and New York are the New Haven's own (nh_build; Brendan, 21 Dec 2026). The Ambassador's piece (oncn051n) goes: Nos. 66 / 59
+    join the B&M trains at Springfield. The Montrealer / Washingtonian (oncn051v) keep Pennsylvania Station - Washington: Nos. 168 / 169 between. In the feed the Ambassador's piece is dropped;
+    the Montrealer stays one trip there, its New York - Springfield part also running as the New Haven's."""
+    T = {t['id']: (t, L) for L in viz['lines'] for t in L.get('trips', [])}
+    if 'NH-66' not in T: return
+    L = next((L for L in viz['lines'] if L['key'] == 'oncn051n'), None)
+    if L:
+        for t in L['trips']:
+            for k, back in (('next', 'prev'), ('prev', 'next')):
+                p = T.get(t.get(k), (None,))[0]
+                if p is None: continue
+                n = T['NH-66' if k == 'next' else 'NH-59'][0]; n[k] = p['id']; p[back] = n['id']; n.setdefault('name', 'The Ambassador'); report.append(f"{n['num']}/{p['num']}")
+        viz['lines'].remove(L); gone = {t['id'] for t in L['trips']}
+        if gt:
+            for f, col in (('trips.txt', 2), ('stop_times.txt', 0), ('shapes.txt', 0)):
+                if f in gt: gt[f] = [r for r in gt[f] if r.split(',')[col].strip() not in gone]
+    L = next((L for L in viz['lines'] if L['key'] == 'oncn051v'), None)
+    if L:
+        old = {t['id']: (t.get('next'), t.get('prev')) for t in L['trips']}
+        _pass(viz, None, {'oncn051v': (PENN, 'CN_SPRINGFIELD_MASS', NHV)}, report)
+        for t in L['trips']:
+            nx, pv = old[t['id']]
+            if t.get('prev', '').startswith('NH-') and pv: n = T[t['prev']][0]; n['prev'] = pv; T[pv][0]['next'] = n['id']
+            if t.get('next', '').startswith('NH-') and nx: n = T[t['next']][0]; n['next'] = nx; T[nx][0]['prev'] = n['id']
+
 def apply(viz, gt=None):
-    _split_mid(viz, gt)
+    _split_mid(viz, gt); report = []
+    _pass(viz, gt, HANDOFF, report); _new_haven(viz, gt, report)
+    return report
+
+def _pass(viz, gt, table, report):
     lines = viz['lines']; byl = {}
     for L in lines: byl.setdefault(L.get('label'), []).append(L)
-    cut, report = {}, []
+    cut = {}
     for L in lines:
-        h = HANDOFF.get(L['key'])
+        h = table.get(L['key'])
         if not h: continue
         hg, fg, other = h[:3]; far = h[3] if len(h) > 3 else True; st = L['stations']
         for t in L.get('trips', []):

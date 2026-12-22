@@ -1,0 +1,11 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 9 and 10 (April 25, 1948), pages 118 - 121. Pennsylvania Station - New Haven - Springfield. Written by tools/nh_gen.py (signs and notes there).
+#train col=178 num=178 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9 and 10, April 25, 1948). Connects at New Haven with No. 410 for Hartford and Springfield."
+#train col=168 num=168 dir=down days="daily" kind=passenger name="The Montrealer" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9 and 10, April 25, 1948)."
+mile,station,principal,prov,tz,178,168
+0.0,"New York (Pennsylvania Station), N.Y.",1,NY,E,lv 12.30a,lv 7.45p
+33.1,"Stamford, Conn.",1,CT,E,,8.36p
+55.6,"Bridgeport, Conn.",1,CT,E,ar 1.49a / lv 1.59a,9.07p
+72.3,"New Haven, Conn.",1,CT,E,ar 2.20a,ar 9.27p / lv 9.37p
+90.9,"Meriden, Conn.",1,CT,E,,10.08p
+108.9,"Hartford, Conn.",1,CT,E,,ar 10.31p / lv 10.38p
+134.3,"Springfield, Mass.",1,MA,E,,ar 11.23p

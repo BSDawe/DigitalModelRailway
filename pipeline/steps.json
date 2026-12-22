@@ -1594,6 +1594,23 @@
         "tools/nysw_gen.py"
       ],
       "input_globs": []
+    },
+    {
+      "name": "nh_build",
+      "script": "nh_build.py",
+      "needs": [
+        "nyc_build",
+        "bm_build"
+      ],
+      "inputs": [
+        "traces/maritimes/nec.geojson",
+        "traces/nh/springfield_link.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_nh/nh_t*.csv"
+      ]
     }
   ]
 }

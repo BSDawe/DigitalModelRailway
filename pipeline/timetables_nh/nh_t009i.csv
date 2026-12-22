@@ -1,0 +1,91 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 9, 10 and 11 (April 25, 1948), pages 118 - 121. Springfield - New Haven - Grand Central Terminal. Written by tools/nh_gen.py (signs and notes there).
+#train col=55 num=55 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=361 num=361 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=361x num=361 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=365 num=365 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=391 num=391 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=367 num=367 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=367x num=367 dir=down days="Mon,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=369 num=369 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=369x num=369 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=67 num=67 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Bankers" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=67x num=67 dir=down days="Mon" kind=passenger name="The Bankers" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=375 num=375 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=371 num=371 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=373 num=373 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=403 num=403 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948). Connects at New Haven with No. 69 for New York."
+#train col=69 num=69 dir=down days="ex Sun" kind=passenger name="The Nathan Hale" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=65 num=65 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=381 num=381 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=71 num=71 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=91 num=91 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=73 num=73 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=75 num=75 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=47 num=47 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=77 num=77 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=51 num=51 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=377 num=377 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=87 num=87 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=53 num=53 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=379 num=379 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=79 num=79 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=83 num=83 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=83x num=83 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=85 num=85 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=93 num=93 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=93x num=93 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=383 num=383 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=Train num=Train dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=81 num=81 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=57 num=57 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=59 num=59 dir=down days="daily" kind=passenger name="The Ambassador" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=385 num=385 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=89 num=89 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=155 num=155 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948). A Waterbury train (Tables 15, 16): only its New York - Bridgeport part is shown until the Naugatuck line comes in."
+#train col=Trainx num=Train dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=387 num=387 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=97 num=97 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=49 num=49 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=389 num=389 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948). Its column in Table 11 is headed 97."
+#train col=99 num=99 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+#train col=101 num=101 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)."
+mile,station,principal,prov,tz,55,361,361x,365,391,367,367x,369,369x,67,67x,375,371,373,403,69,65,381,71,91,73,75,47,77,51,377,87,53,379,79,83,83x,85,93,93x,383,Train,81,57,59,385,89,155,Trainx,387,97,49,389,99,101
+0.0,"Springfield, Mass.",1,MA,E,lv 1.15a,,,,,,,,,lv 5.30a,lv 5.30a,,,,lv 6.18a,lv 6.40a,lv 6.15a,,lv 7.12a,lv 7.37a,lv 8.25a,lv 9.30a,lv 10.40a,lv 10.40a,lv 11.55a,,lv 12.45p,lv 1.40p,,lv 2.35p,lv 3.10p,,lv 3.32p,lv 4.25p,lv 4.25p,,,lv 4.30p,lv 5.35p,lv 5.45p,,lv 6.40p,,,,lv 7.55p,lv 8.25p,,lv 10.59p,lv 11.00p
+8.0,"Thompsonville, Conn.",0,CT,E,,,,,,,,,,,,,,,6.31a,,6.29a,,7.25a,7.51a,,9.44a,,10.54a,,,12.57p,,,,,,3.46p,4.38p,4.38p,,,4.43p,,,,,,,,8.09p,8.39p,,,
+13.4,"Windsor Locks, Conn.",0,CT,E,,,,,,,,,,,,,,,6.39a,,6.39a,,7.33a,,,9.54a,,11.03a,,,1.05p,,,,3.30p,,,4.47p,4.47p,,,4.52p,,,,7.00p,,,,8.19p,8.48p,,,
+19.1,"Windsor, Conn.",0,CT,E,,,,,,,,,,,,,,,6.48a,,,,7.42a,,,,,,,,,,,,,,,,4.55p,,,5.01p,,,,,,,,,,,,
+25.4,"Hartford, Conn.",1,CT,E,ar 1.47a / lv 2.12a,,,,,,,,,6.03a,6.03a,,,,7.00a,7.12a,ar 6.56a / lv 7.00a,,ar 7.52a / lv 8.00a,8.15a,ar 8.56a / lv 9.00a,ar 10.09a / lv 10.13a,11.22a,ar 11.20a / lv 11.25a,ar 12.27p / lv 12.30p,,ar 1.20p / lv 1.23p,ar 2.12p / lv 2.15p,,3.07p,ar 3.46p / lv 3.50p,,ar 4.08p / lv 4.13p,ar 5.03p / lv 5.05p,ar 5.03p / lv 5.05p,,,ar 5.10p / lv 5.13p,ar 6.07p / lv 6.12p,ar 6.17p / lv 6.22p,,ar 7.15p / lv 7.18p,,,,ar 8.35p / lv 8.50p,9.07p,,ar 11.31p / lv 11.51p,ar 11.34p / lv 11.43p
+36.1,"Berlin, Conn.",1,CT,E,2.28a,,,,,,,,,6.17a,6.17a,,,,7.13a,,7.15a,,8.15a,8.29a,9.14a,10.27a,,11.40a,12.44p,,1.37p,2.29p,,3.21p,4.04p,,4.27p,5.19p,5.19p,,,5.27p,,6.39p,,7.32p,,,,9.06p,9.21p,,12.07a,11.58p
+43.4,"Meriden, Conn.",1,CT,E,2.54a,,,,,,,,,6.28a,6.28a,,,,7.23a,,7.27a,,8.29a,8.40a,9.26a,10.39a,,11.53a,12.57p,,1.48p,2.42p,,3.31p,4.14p,,4.38p,5.31p,5.31p,,,5.40p,6.35p,6.54p,,7.43p,,,,9.26p,9.31p,,12.38a,12.12a
+49.4,"Wallingford, Conn.",0,CT,E,,,,,,,,,,6.37a,6.37a,,,,7.32a,,7.37a,,8.41a,8.50a,,,,12.05p,1.07p,,1.58p,,,,4.26p,,4.49p,5.42p,5.42p,,,6.00p,,,,7.54p,,,,9.37p,9.42p,,12.51a,12.22a
+54.7,"North Haven, Conn.",0,CT,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4.35p,,,,,,,,,,,,,,,,,,,
+62.0,"New Haven, Conn.",1,CT,E,ar 3.20a / lv 3.43a,lv 4.33a,lv 4.33a,lv 5.23a,lv 5.25a,lv 5.50a,lv 5.50a,lv 6.25a,lv 6.25a,ar 6.55a / lv 7.00a,ar 6.55a / lv 7.00a,lv 6.50a,lv 7.03a,lv 7.35a,ar 7.50a,ar 7.55a / lv 8.00a,ar 7.55a / lv 8.00a,lv 8.05a,ar 9.00a / lv 9.11a,ar 9.08a / lv 9.15a,ar 9.52a / lv 9.57a,ar 11.05a / lv 11.10a,ar ~12.15p / lv 12.20p,ar 12.23p / lv 12.30p,ar 1.25p / lv 1.30p,lv 2.00p,ar 2.15p / lv 2.20p,ar 3.10p / lv 3.20p,lv 3.40p,ar 3.57p / lv 4.05p,ar 4.47p / lv 4.55p,lv 4.55p,ar 5.07p / lv 5.17p,ar 6.00p / lv 6.05p,ar 6.00p / lv 6.05p,lv 6.10p,lv 6.20p,ar 6.18p / lv 6.25p,ar 7.00p / lv 7.05p,ar 7.20p / lv 7.25p,lv 7.30p,ar 8.13p / lv 8.18p,,,lv 9.00p,ar 9.55p / lv 10.05p,ar 10.00p / lv 10.08p,lv 10.15p,ar 1.10a / lv 1.35a,ar 12.40a / lv 12.50a
+71.0,"Milford, Conn.",0,CT,E,4.00a,4.49a,4.49a,5.38a,5.38a,6.02a,6.02a,6.38a,6.38a,,,7.05a,7.15a,,,,,8.17a,,,,11.22a,,,,2.13p,,,4.03p,,5.07p,5.07p,,,,6.22p,6.32p,,,,7.43p,,,,9.12p,,10.20p,,,
+75.2,"Stratford, Conn.",0,CT,E,,4.56a,4.56a,5.45a,5.45a,6.09a,6.09a,,,,,,,,,,,,,,,,,,,2.19p,,,4.09p,,5.14p,5.14p,,,,,,,,,,,,,,,,,,
+78.7,"Bridgeport, Conn.",1,CT,E,ar 4.08a / lv 4.22a,ar 5.01a / lv 5.05a,ar 5.01a / lv 5.05a,5.51a,5.51a,6.15a,6.15a,6.50a,6.50a,,7.17a,ar 7.14a / lv 7.18a,ar 7.25a / lv 7.28a,7.58a,,,8.20a,8.28a,9.31a,9.35a,10.18a,11.33a,12.41p,12.53p,1.50p,2.26p,2.40p,ar 3.40p / lv 3.44p,ar 4.14p / lv 4.30p,4.26p,5.21p,5.21p,ar 5.38p / lv 5.43p,6.25p,6.25p,6.35p,6.43p,6.45p,,ar 7.44p / lv 7.49p,7.55p,8.38p,lv 9.08p,lv 9.13p,9.25p,10.25p,10.33p,ar 10.34p / lv 10.49p,ar 1.54a / lv 2.11a,ar 1.10a / lv 1.20a
+83.7,"Fairfield, Conn.",0,CT,E,,5.17a,5.17a,6.00a,6.00a,6.22a,6.22a,6.57a,6.57a,,,7.28a,7.36a,,,,,8.35a,,,,11.41a,,,1.58p,2.34p,,,4.46p,,5.30p,5.30p,,,,6.44p,6.52p,,,,8.04p,,,,,,,,,
+85.4,"Southport, Conn.",0,CT,E,,5.21a,5.21a,,,6.25a,6.25a,7.01a,7.01a,,,7.32a,7.40a,8.07a,,,,,,,10.27a,,,,,2.37p,,,4.52p,,,,,,,6.48p,6.56p,,,,8.08p,,,,,,,,,
+87.1,"Green's Farms, Conn.",0,CT,E,,5.26a,5.26a,,,6.29a,6.29a,7.05a,7.05a,,,,7.44a,,,,,,,,,,,,,2.40p,,,4.58p,,,,,,,,,,,,,,,,,,,,,
+90.1,"Westport and Saugatuck, Conn.",0,CT,E,,5.35a,5.35a,6.09a,6.09a,6.35a,6.35a,7.11a,7.11a,,,7.40a,7.50a,8.13a,,,,8.43a,9.45a,9.49a,10.33a,11.51a,12.55p,1.07p,,2.45p,,3.55p,5.09p,,5.40p,5.40p,,,,6.54p,7.02p,,,,8.15p,,,,9.39p,,10.47p,11.03p,,
+92.2,"East Norwalk, Conn.",0,CT,E,,5.39a,5.39a,6.12a,6.12a,6.38a,6.38a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+93.3,"Norwalk and South Norwalk, Conn.",1,CT,E,4.50a,5.46a,5.46a,6.17a,6.17a,6.42a,6.42a,7.17a,7.17a,,,7.45a,7.56a,8.18a,,,8.38a,8.49a,9.52a,9.56a,10.39a,11.58a,1.03p,1.19p,2.12p,2.50p,2.57p,4.03p,5.25p,4.44p,5.47p,5.47p,6.04p,,,7.00p,7.08p,7.02p,,8.08p,8.21p,8.55p,,,9.45p,,10.55p,11.20p,2.48a,1.42a
+95.1,"Rowayton, Conn.",0,CT,E,,5.50a,5.50a,,,,6.46a,,,,,,,,,,,,,,,,,,,,,,5.31p,,,,,,,,,,,,,,,,,,,,,
+96.6,"Darien, Conn.",0,CT,E,,5.54a,5.54a,6.25a,6.23a,6.49a,6.49a,,,,,7.50a,8.03a,8.25a,,,,8.54a,,,10.44a,12.03p,,,,2.55p,,,5.37p,,5.52p,5.52p,,,,7.05p,7.13p,,,,8.26p,,,,9.50p,,,,,
+97.8,"Noroton Heights, Conn.",0,CT,E,,5.57a,5.57a,,,,6.52a,,,,,,,,,,,,,,,,,,,,,,5.44p,,,,,,,,,,,,,,,,,,,,,
+99.1,"Glenbrook, Conn.",0,CT,E,,6.00a,6.00a,,,,6.55a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+101.2,"Stamford, Conn.",1,CT,E,4.59a,6.05a,6.05a,,6.30a,,7.00a,,7.27a,,,7.57a,8.10a,8.31a,,,8.48a,9.01a,10.02a,10.07a,10.53a,12.11p,1.13p,1.34p,2.22p,3.02p,3.07p,4.13p,ar 5.49p,4.55p,6.00p,6.00p,6.14p,,,7.11p,7.20p,7.12p,,8.19p,8.32p,9.05p,,,9.57p,10.52p,11.05p,ar 11.29p / lv 11.39p,2.56a,1.52a
+103.0,"Old Greenwich, Conn.",0,CT,E,,,,,6.33a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+104.0,"Riverside, Conn.",0,CT,E,,,,,6.36a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+104.7,"Cos Cob, Conn.",0,CT,E,,,,,6.38a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+106.2,"Greenwich, Conn.",0,CT,E,,6.13a,6.13a,,6.42a,,,,,,,,8.18a,,,,,9.09a,,,,,,,,3.10p,,,,,6.07p,6.07p,,,,7.19p,,,,,8.41p,,,,,,,11.50p,,
+108.6,"Port Chester, N.Y.",0,NY,E,,6.17a,,,6.46a,,,,,,,,8.24a,,,,,9.14a,,,,,,,,3.17p,,,,,6.13p,6.13p,,,,7.24p,,,,,8.46p,,,,,,,11.55p,,
+110.2,"Rye, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.20p,,,,,,,,,,,,,,,,,,,,,,,,
+112.1,"Harrison, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.23p,,,,,,,,,,,,,,,,,,,,,,,,
+113.8,"Mamaroneck, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.27p,,,,,,,,,,,,,,,,,,,,,,,,
+115.6,"Larchmont, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.31p,,,,,,,,,,,,,,,,,,,,,,12.05a,,
+117.7,"New Rochelle, N.Y.",1,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.35p,,,,,,,,,,,,,,,8.59p,,,,,,,12.20a,,
+119.1,"Pelham, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.38p,,,,,,,,,,,,,,,,,,,,,,,,
+119.8,"Columbus Avenue, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.40p,,,,,,,,,,,,,,,,,,,,,,,,
+120.5,"Mount Vernon, N.Y.",0,NY,E,,,,,,,,,,,,,,,,,,,,,,,,,,3.44p,,,,,,,,,,,,,,,,,,,,,,12.25a,,
+130.1,"New York (125th Street), N.Y.",1,NY,E,5.44a,6.44a,6.44a,7.09a,7.15a,7.33a,7.33a,8.03a,8.03a,,,8.34a,8.54a,9.09a,,9.15a,9.25a,9.42a,10.39a,10.44a,11.31a,12.49p,1.50p,2.09p,3.00p,3.59p,3.44p,4.49p,,5.32p,6.40p,6.40p,6.50p,7.25p,7.25p,7.54p,7.57p,7.49p,,8.57p,9.16p,9.44p,10.12p,10.17p,10.37p,11.29p,11.42p,12.40a,3.45a,2.43a
+134.3,"New York (Grand Central Terminal), N.Y.",1,NY,E,ar 5.55a,ar 6.55a,ar 6.55a,ar 7.20a,ar 7.26a,ar 7.44a,ar 7.44a,ar 8.14a,ar 8.14a,ar 8.25a,ar 8.25a,ar 8.45a,ar 9.04a,ar 9.20a,,ar 9.25a,ar 9.35a,ar 9.53a,ar 10.50a,ar 10.55a,ar 11.42a,ar 1.00p,ar 2.00p,ar 2.20p,ar 3.10p,ar 4.10p,ar 3.55p,ar 5.00p,,ar 5.42p,ar 6.50p,ar 6.50p,ar 7.00p,ar 7.35p,ar 7.35p,ar 8.05p,ar 8.08p,ar 8.00p,ar 8.30p,ar 9.08p,ar 9.27p,ar 9.55p,ar 10.22p,ar 10.27p,ar 10.48p,ar 11.40p,ar 11.52p,ar 12.50a,ar 3.55a,ar 2.55a
