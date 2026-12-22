@@ -1620,6 +1620,36 @@
       "input_globs": []
     },
     {
+      "name": "tpw_build",
+      "script": "tpw_build.py",
+      "needs": [
+        "nyc_build"
+      ],
+      "inputs": [
+        "traces/tpw/tpw.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_tpw/tpw_*.csv"
+      ]
+    },
+    {
+      "name": "gbw_build",
+      "script": "gbw_build.py",
+      "needs": [
+        "on_build"
+      ],
+      "inputs": [
+        "traces/gbw/gbw.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_gbw/gbw_*.csv"
+      ]
+    },
+    {
       "name": "nysw_build",
       "script": "nysw_build.py",
       "needs": [

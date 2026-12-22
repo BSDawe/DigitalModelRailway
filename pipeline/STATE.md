@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 469). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 470). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -118,6 +118,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `nyow_build` | nyow_m (Weehawken - Middletown - Walton), nyow_d (Walton - Delhi): New York, Ontario & Western | nyc_build (the West Shore, Weehawken and Cornwall) | nyow_build.py, timetables_nyow/*.csv and traces/nyow/points.json (tools/nyow_gen.py), traces/nyow/nyow.geojson (tools/nyow_import.py) |
 | `dlw_build` | dlw_t001* (Hoboken - Buffalo by Morristown / Boonton, old road, Interstate Express), dlw_t008*, dlw_t010*, dlw_t011*, suburban dlw_t003*, t004*, t006*, t017*: Delaware, Lackawanna & Western | nyc_build (Utica) | dlw_build.py, timetables_dlw/*.csv (tools/dlw_gen.py, tools/dlw_sub_gen.py), traces/dlw/dlw.geojson (tools/dlw_import.py) |
 | `dlw_ferry_build` | dlwf_b0/b1, dlwf_c0/c1 (DL&W ferries Barclay Street and Christopher Street - Hoboken) | dlw_build | dlw_ferry_build.py (times in the script) |
+| `tpw_build` | tpw_e, tpw_w, tpw_x (Toledo, Peoria & Western) | nyc_build (Peoria Union Station) | tpw_build.py, timetables_tpw/*.csv (tools/tpw_gbw_gen.py), traces/tpw/tpw.geojson |
+| `gbw_build` | gbw_e, gbw_w (Green Bay & Western) | on_build (Black Creek, Amherst Junction) | gbw_build.py, timetables_gbw/*.csv (tools/tpw_gbw_gen.py), traces/gbw/gbw.geojson |
 | `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
 | `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
 | `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script) |
@@ -432,6 +434,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 470: the Toledo, Peoria & Western (tpw_build) and the Green Bay & Western (gbw_build), mixed trains.
 - 469: Lackawanna points: Northumberland (PRR station), Washington, N.J., the Barclay and Christopher Street slips.
 - 468: NYS&W Paterson City - Susquehanna Transfer trains (800 numbers) drawn as motor trains. DL&W into Sunbury on Pennsylvania track (Brendan's trace).
 - 467: the Lackawanna suburban service (Boonton line, Sussex Branch, Montclair, Morristown, Gladstone; 367 electric motor trains) and the Hoboken ferries; Hoboken Terminal at Brendan's point.
@@ -517,7 +520,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 378: the Maine Central (Tables 1 - 10, pages 91 - 94), with the B&M Boston runs and the Mountaineer; St. Johnsbury Union Station.
 - 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
 - 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
-- 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
 
 ## After each version
 

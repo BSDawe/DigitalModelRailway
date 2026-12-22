@@ -1,0 +1,32 @@
+# Toledo, Peoria & Western, Official Guide, May 1948 (table dated September 1942). Written by tools/tpw_gbw_gen.py (notes and signs there).
+# Peoria - La Harpe - Keokuk
+#train col=M123 num=123 dir=down days="daily" kind=mixed
+#train col=M122 num=122 dir=up days="daily" kind=mixed
+#train col=M120 num=120 dir=up days="daily" kind=mixed
+mile,station,principal,prov,tz,M123,M122,M120
+111.1,"Peoria, Ill.",1,IL,C,9.40p,9.30a,
+118.6,"Hollis, Ill.",0,IL,C,10.07p[f],8.50a[f],
+122.5,"Mapleton, Ill.",0,IL,C,10.13p[f],8.43a[f],
+127.1,"Glasford, Ill.",0,IL,C,10.26p[f],8.36a[f],
+133.6,"Breeds, Ill.",0,IL,C,10.35p[f],8.23a[f],
+136.8,"Rawalts, Ill.",0,IL,C,10.46p[f],8.17a[f],
+139.5,"Canton, Ill.",1,IL,C,10.53p[f],8.10a[f],
+144.1,"Civer, Ill.",0,IL,C,11.00p[f],8.02a[f],
+149.2,"Cuba, Ill.",1,IL,C,11.11p[f],7.54a[f],
+154.5,"Smithfield, Ill.",0,IL,C,11.19p[f],7.45a[f],
+157.8,"Seville, Ill.",0,IL,C,11.24p[f],7.34a[f],
+161.2,"Marietta, Ill.",0,IL,C,11.31p[f],7.29a[f],
+165.5,"New Philadelphia, Ill.",0,IL,C,11.40p[f],7.22a[f],
+170.9,"Bushnell, Ill.",1,IL,C,11.50p[f],7.10a[f],
+175.4,"Scottsburg, Ill.",0,IL,C,11.57p[f],7.02a[f],
+179.6,"Good Hope, Ill.",0,IL,C,12.04a[f],6.55a[f],
+183.4,"Sciota, Ill.",0,IL,C,12.10a[f],6.49a[f],
+189.4,"Blandinsville, Ill.",0,IL,C,12.19a[f],6.40a[f],
+195.5,"La Harpe, Ill.",1,IL,C,12.30a,6.30a,8.20p
+200.1,"La Crosse, Ill.",0,IL,C,12.37a[f],,8.01p[f]
+205.1,"Burnside, Ill.",0,IL,C,12.45a[f],,7.55p[f]
+209.5,"Ferris, Ill.",1,IL,C,12.52a[f],,7.46p[f]
+211.5,"McCall, Ill.",0,IL,C,12.55a[f],,7.42p[f]
+216.0,"Elvaston, Ill.",1,IL,C,1.02a[f],,7.35p[f]
+222.6,"Hamilton, Ill.",1,IL,C,1.15a[f],,7.20p[f]
+223.9,"Keokuk, Iowa",1,IL,C,1.30a,,7.05p

@@ -1,0 +1,27 @@
+# Toledo, Peoria & Western, Official Guide, May 1948 (table dated September 1942). Written by tools/tpw_gbw_gen.py (notes and signs there).
+# Effner - Peoria Yard
+#train col=M25 num=25 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed
+#train col=M24 num=24 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed
+mile,station,principal,prov,tz,M25,M24
+0,"Effner, Ill.",1,IL,C,8.25p,1.10a
+2.1,"Sheldon, Ill.",1,IL,C,8.31p[f],1.05a[f]
+4.1,"Webster, Ill.",0,IL,C,8.36p[f],12.55a[f]
+11.1,"Watseka, Ill.",1,IL,C,9.01p[f],12.30a[f]
+17.4,"Crescent City, Ill.",0,IL,C,9.15p[f],12.15a[f]
+24.6,"Gilman, Ill.",1,IL,C,9.35p[f],11.55p[f]
+29.5,"La Hogue, Ill.",0,IL,C,9.45p[f],11.45p[f]
+35.0,"Piper City, Ill.",0,IL,C,9.55p[f],11.35p[f]
+40.3,"Chatsworth, Ill.",1,IL,C,10.10p[f],11.20p[f]
+46.2,"Forrest, Ill.",1,IL,C,11.00p[f],11.00p[f]
+51.8,"Fairbury, Ill.",1,IL,C,11.24p[f],10.40p[f]
+57.9,"Weston, Ill.",0,IL,C,11.40p[f],10.30p[f]
+62.8,"Chenoa, Ill.",1,IL,C,11.52p[f],10.20p[f]
+67.2,"Meadows, Ill.",0,IL,C,12.02a[f],10.08p[f]
+71.2,"Gridley, Ill.",0,IL,C,12.12a[f],10.00p[f]
+78.3,"El Paso, Ill.",1,IL,C,12.29a[f],9.30p[f]
+84.8,"Secor, Ill.",0,IL,C,12.43a[f],9.10p[f]
+92.0,"Eureka, Ill.",1,IL,C,1.00a[f],8.55p[f]
+94.0,"Cruger, Ill.",0,IL,C,1.03a[f],8.30p[f]
+99.5,"Washington, Ill.",1,IL,C,1.11a[f],8.20p[f]
+105.8,"Farmdale, Ill.",1,IL,C,1.26a[f],8.05p[f]
+108.0,"Peoria Yard, Ill.",1,IL,C,1.30a,8.00p

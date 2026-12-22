@@ -1,0 +1,7 @@
+# Toledo, Peoria & Western, Official Guide, May 1948 (table dated September 1942). Written by tools/tpw_gbw_gen.py (notes and signs there).
+# Hamilton - Warsaw
+#train col=M101 num=101 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=M102 num=102 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,prov,tz,M101,M102
+0,"Hamilton, Ill.",1,IL,C,4.00p,4.45p
+5.0,"Warsaw, Ill.",1,IL,C,4.15p,4.30p

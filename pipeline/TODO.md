@@ -127,6 +127,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
+## Toledo, Peoria & Western; Green Bay & Western (V470)
+- [ ] Wanted: the Keokuk bridge track (Hamilton - Keokuk) and Keokuk station point; the last mile in Winona and the GB&W's station there (both dashed, points approximate, Claude); Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
+- The TP&W table is dated September 1942 ("passenger service connections uncertain"): entered because the May 1948 Guide still prints it. The colours are Claude's picks.
+- Separate stations assumed where other railways cross: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee). Shared: Peoria Union Station, Black Creek and Amherst Junction (Soo).
+
 ## Delaware, Lackawanna & Western (V466)
 - Suburban tables (V467): additional trains estimated from the locals; two that leave Hoboken at the same minute run one on the other (4.15, 5.15 p.m.). Printed oddities are listed at the head of tools/dlw_sub_gen.py (No. 651 Brick Church 7.59 read 7.49; No. 685 Short Hills - Chatham estimated; No. 504 East Orange left out).
 - Table 6 prints an unnumbered 6.07 a.m. from Netcong to Dover that Table 3 does not have: entered, Dover time estimated.

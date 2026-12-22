@@ -4991,3 +4991,10 @@ The Lackawanna runs into Sunbury by trackage rights over the Pennsylvania: Brend
 
 Lackawanna station points (Brendan, 22 December 2026): Northumberland is the Pennsylvania's station, at the end of the DL&W trace (the DL&W comes in facing west, so its Sunbury trains reverse there); Washington, N.J. at the diamond (40 45 30 N, 74 58 06 W);
 ferry slips at Barclay Street, Pier 15 (40 42 53.17 N, 74 01 02.12 W) and Christopher Street, Pier 44 (40 43 59.06 N, 74 00 50.34 W). The D.&H. and DL&W stations at Binghamton and Scranton are separate (confirmed).
+
+## Version 470
+
+Two railways of mixed trains (Brendan, 22 December 2026: Guide pages and Mississippi Rails KMZs; tools/tpw_gbw_gen.py). The Toledo, Peoria & Western (tpw_build; table dated September 1942, still in the May 1948 Guide): Effner - Peoria
+Yard (Nos. 24, 25, not on Saturday nights), Peoria - La Harpe - Keokuk (120, 122, 123), Hamilton - Warsaw (101, 102); 107.7 mi traced against 108.0 printed, 112.3 against 112.8; Peoria - Hollis over the Peoria & Pekin Union (union colour).
+The Green Bay & Western (gbw_build; August 17, 1947): Green Bay - Wisconsin Rapids (7, 8), Wisconsin Rapids - Winona (5, 6), daily except Sunday; 96.0 against 95.5 and 117.9 against 118.4. Freight-only branches not drawn.
+Dashed for want of track: Hamilton - Keokuk (the Mississippi bridge, 1.1 mi) and the last mile into Winona.

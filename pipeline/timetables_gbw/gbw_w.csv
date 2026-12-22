@@ -1,0 +1,22 @@
+# Green Bay & Western, Official Guide, May 1948 (table dated August 17, 1947). Written by tools/tpw_gbw_gen.py (notes and signs there).
+# Wisconsin Rapids - Winona
+#train col=M5 num=5 dir=down days="ex Sun" kind=mixed
+#train col=M6 num=6 dir=up days="ex Sun" kind=mixed
+mile,station,principal,prov,tz,M5,M6
+95.5,"Wisconsin Rapids, Wis.",1,WI,C,8.30a,10.01p
+110.2,"Dexterville, Wis.",0,WI,C,8.54a,9.38p
+121.0,"City Point, Wis.",0,WI,C,9.12a,9.27p
+130.0,"Pray, Wis.",0,WI,C,9.26a,9.14p
+141.8,"Hatfield, Wis.",0,WI,C,9.45a,8.53p
+148.1,"Merrillan, Wis.",1,WI,C,10.10a,8.40p
+151.9,"Alma Center, Wis.",0,WI,C,10.25a,8.15p
+157.9,"Hixton, Wis.",0,WI,C,10.50a,7.56p
+164.9,"Taylor, Wis.",0,WI,C,11.22a,7.35p
+170.8,"Blair, Wis.",0,WI,C,11.50a,7.16p
+177.7,"Whitehall, Wis.",0,WI,C,12.40p,6.50p
+183.7,"Independence, Wis.",0,WI,C,12.58p,6.05p
+192.2,"Arcadia, Wis.",0,WI,C,1.30p,5.35p
+198.6,"Paso, Wis.",0,WI,C,1.47p,5.05p
+204.6,"Dodge, Wis.",0,WI,C,2.05p,4.45p
+211.9,"East Winona, Wis.",1,WI,C,2.20p,4.15p
+213.9,"Winona, Minn.",1,WI,C,2.30p,4.01p

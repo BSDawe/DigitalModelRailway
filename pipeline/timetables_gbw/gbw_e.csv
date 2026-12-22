@@ -1,0 +1,20 @@
+# Green Bay & Western, Official Guide, May 1948 (table dated August 17, 1947). Written by tools/tpw_gbw_gen.py (notes and signs there).
+# Green Bay - Wisconsin Rapids
+#train col=M7 num=7 dir=down days="ex Sun" kind=mixed
+#train col=M8 num=8 dir=up days="ex Sun" kind=mixed
+mile,station,principal,prov,tz,M7,M8
+0,"Green Bay, Wis.",1,WI,C,6.30a,5.01p
+0.7,"Norwood, Wis.",1,WI,C,7.01a,4.40p
+3.0,"Howard, Wis.",0,WI,C,7.07a,4.28p
+10.2,"Oneida, Wis.",0,WI,C,7.27a,4.08p
+17.0,"Seymour, Wis.",0,WI,C,8.01a,3.30p
+23.5,"Black Creek, Wis.",1,WI,C,8.20a,2.52p
+30.6,"Shiocton, Wis.",0,WI,C,8.41a,2.26p
+39.3,"New London, Wis.",1,WI,C,9.26a,2.01p
+50.2,"Manawa, Wis.",0,WI,C,10.01a,1.25p
+55.3,"Ogdensburg, Wis.",0,WI,C,10.20a,1.05p
+61.0,"Scandinavia, Wis.",1,WI,C,ar 10.35a / lv 12.01p,ar 11.45a / lv 12.50p
+69.8,"Amherst Junction, Wis.",1,WI,C,12.30p,11.25a
+76.4,"Arnott, Wis.",0,WI,C,12.42p,11.12a
+81.4,"Plover, Wis.",1,WI,C,ar 12.52p / lv 1.45p,ar 8.25a / lv 11.01a
+95.5,"Wisconsin Rapids, Wis.",1,WI,C,2.20p,8.01a
