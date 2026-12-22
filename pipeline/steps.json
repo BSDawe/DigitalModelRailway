@@ -1577,7 +1577,8 @@
       "inputs": [
         "traces/nysw/nysw.geojson",
         "ab_lines.py",
-        "ab_table.py"
+        "ab_table.py",
+        "traces/erie/erie_jersey_city.geojson"
       ],
       "input_globs": [
         "timetables_nysw/nysw_*.csv"

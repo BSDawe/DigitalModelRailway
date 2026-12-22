@@ -4852,3 +4852,9 @@ SP system fixes from Brendan's review:
   - Eastern Daylight Saving time as printed, shown four hours earlier. The table names July 5 as a holiday, so Monday runs the holiday service.
   - Track: Mississippi Rails (Brendan's KMZ). Croxton - Jersey City, over the Erie, is a straight dashed estimate. Printed miles fit the track to about 0.1 mile, so most stations are placed by them. Susquehanna Transfer is at Brendan's point (40.776306 N, 74.041889 W). Ridgefield Park is shared with the West Shore.
   - The Chambers Street ferry sailings printed with the trains are drawn as boats, like the West Shore's; the Times Square motor coaches are not drawn.
+
+## Version 451
+
+- The Erie Railroad into Jersey City on Brendan's traces (21 Dec 2026; traces/erie/erie_jersey_city.geojson: Rutherford Jct. - Jersey City and Jersey City track 1), in the Erie's own colour (green, Claude's pick), replacing the dashed estimate. The Susquehanna's line meets it by the "Marion abandoned" piece and a 150 m tie. Butler - Pavonia now measures 36.9 mi, as printed.
+- The terminal is called Pavonia Terminal at every zoom and as a destination: the Jersey terminals take their customary names, not the timetable names (Brendan).
+- The Chambers Street boats are headed "Erie ferry", in the Erie's colour (they had the Southern Pacific ferry's).

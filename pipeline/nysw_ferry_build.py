@@ -28,14 +28,16 @@ for d, T in ((0, TO), (1, FROM)):
     by = {}
     for num, days, h in T:                      # one sailing per time, on every day any of its trains runs
         x = by.setdefault(sec(h), [[], '0' * 7]); x[0].append(num); x[1] = ''.join(max(a, b) for a, b in zip(x[1], svc(days)[2:]))
+    for x in st:
+        if x['gid'] == JC['gid']: x['name'] = 'Pavonia Terminal'
     trips = []
     for t, (nums, wk) in sorted(by.items()):
         t0, t1 = (t, t + CROSS) if d == 0 else (t - CROSS, t)
         note = (f"Erie Railroad ferry, {st[0]['name']} - {st[1]['name']}: leaves {hm(t0)}, arrives {hm(t1)} (Eastern Daylight Saving time; the Chambers Street time printed, the other end "
                 f"estimated), with New York, Susquehanna & Western No. {', '.join(nums)}. Shown in Pacific (standard) time, four hours earlier.")
         t0 -= 14400; t1 -= 14400
-        trips.append(dict(id=f"ERIEF-{d}-{t // 3600:02d}{t % 3600 // 60:02d}-{wk}", num='', name='Erie ferry', svc='W_' + wk, dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
-    NEW.append(dict(key=f'erief_{d}', kind='v', label=f"{st[0]['name']} – {st[1]['name']} (Erie ferry)", mainline=True, water=True, livery='spf', owner='erie', route=r, stations=st,
+        trips.append(dict(id=f"ERIEF-{d}-{t // 3600:02d}{t % 3600 // 60:02d}-{wk}", num='Erie ferry', name='Erie ferry', svc='W_' + wk, dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
+    NEW.append(dict(key=f'erief_{d}', kind='v', label=f"{st[0]['name']} – {st[1]['name']} (Erie ferry)", mainline=True, water=True, livery='erief', owner='erie', route=r, stations=st,
                     dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips, src="Erie Railroad ferry: the sailings printed with the New York, Susquehanna & Western's trains (Official Guide, April 25, 1948)"))
     print(f"erief_{d}: {n / MI:.1f} mi, {len(trips)} sailings")
 vd['lines'] = [x for x in vd['lines'] if not x['key'].startswith('erief_')] + NEW

@@ -109,7 +109,8 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## New York, Susquehanna & Western (V450)
-- [ ] Wanted: the Erie Railroad's track Croxton - Jersey City (Pavonia Terminal); drawn as a straight dashed estimate (2.3 mi). The terminal's and the Chambers Street slip's points are approximate (Claude).
+- The Erie's green (#2a7f62) and the Susquehanna's amber are Claude's picks. The Chambers Street slip's point is approximate (Claude). The Erie trace on file runs Rutherford Jct. - Pavonia (traces/erie/), ready for the Erie's own trains.
+- [ ] The West Shore ferries still show as "Steamer" in the Southern Pacific ferry colour (livery spf): give them the NYC's, as done for the Erie ferry? (ask Brendan)
 - [ ] No. 934 (Sundays; holidays): the additional table prints Paterson City 9.00 between Riverside 8.58 and Paterson (Broadway) 9.03, too quick for a run in and out. Read as No. 934 direct, with a separate car from Paterson City joining it at Broadway (unnumbered on Sunday; No. 844 on Monday 5 July, whose times from Broadway are the same as No. 934's). Brendan to confirm.
 - Trains calling at Paterson City on their way (Nos. 829, 843, 851, 931, 957; 834, 914, 924) run in and out of the branch, by Broadway both ways.
 - Stops with a sign but no time are left out. The Chambers Street ferries are only the sailings printed with these trains; the Erie's tables will add the rest.

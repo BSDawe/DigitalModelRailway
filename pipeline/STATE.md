@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 450). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 451). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -110,7 +110,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cofg_build` | cofg (Central of Georgia, Dothan - Atlanta: the through Pullman) | asab_build (Dothan) | cofg_build.py, timetables_cofg/cofg_t001.csv, traces/cofg/cofg.geojson (tools/cofg_import.py) |
 | `bm_build` | bm (Boston & Maine: Guide Tables 6, 7, 8, 11, 12, 14, 17) | on_build (shared stations, Troy - Albany track) | bm_build.py, timetables_bm/bm_t*.csv (tools/bm_gen.py from timetables_bm/t*.py), traces/bm/bm.geojson (tools/bm_import.py) |
 | `lv_build` | lv_t001w/e, lv_t001wm/em (the Maple Leaf, New York - Buffalo; change at Depew for the CN), lv_t001r/re, lv_t001f/fe (Flemington Branch, CSVs written directly), lv_t002/e, lv_t003/e, lv_t005/e (Lehigh Valley: Guide Tables 1, 2, 3, 5, April 25, 1948) | on_build (shared stations, the CN Maple Leaf route Suspension Bridge - Buffalo) | lv_build.py, timetables_lv/lv_t*.csv (tools/lv_gen.py from timetables_lv/t*.py), traces/maritimes/lv.geojson, nec.geojson (PRR into Penn Station), traces/lv/brendan_hunter_connection.json (own prr), traces/lv/brendan_rochester_court_st.json |
-| `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py) |
+| `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
 | `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
@@ -277,6 +277,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Jersey terminals** (Brendan, 21 Dec 2026): the New Jersey terminals on the Hudson go by their customary names, not the timetables' "Jersey City" etc.: Pavonia Terminal (Erie), Exchange Place (PRR), Communipaw (CNJ) ..., on the map and as origin / destination (station_names.NAMED).
 - Subsidiaries (Brendan, 17 Dec 2026): treat a railway as a subsidiary (own label) only where the timetable names it; otherwise the parent's name (the IC's Y&MV, G&SI, A&V, VS&P lines are all Illinois Central).
 - SP colour (Brendan, 15 Dec 2026): the Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the Cotton Belt) are drawn in the Pacific Electric red (#B22234), the same as the PE.
 - Cleveland (Brendan, 13 Dec 2026): NYC trains through Cleveland without a scheduled stop bypass the Union Terminal and run straight through on the Lake Shore lakefront (not electrified); trains stopping there use the terminal (electrified Linndale - Collinwood). nyc_build splits such tables into two lines (key ...x, graph sk:nycus_lf). The Union Terminal tracks are drawn in joint livery.
@@ -413,6 +414,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 451: the Erie into Pavonia Terminal on Brendan's traces (NYS&W trains, own colour); Pavonia by its customary name; the Chambers Street boats as Erie ferries.
 - 450: the New York, Susquehanna & Western (nysw_build, 6 lines) and its Chambers Street ferries (nysw_ferry_build); holiday service on Monday 5 July.
 - 449: state tags hidden for N.J., Miss., Ky., Ala., Fla., Ga., W.Va., NY, ON (and the other states / provinces ahead of need); assembly checks for unhidden tags.
 - 448: LV Flemington Branch (Table 1's Flemington rows as unnumbered trains; no bus sign, Brendan).
@@ -498,7 +500,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 350: Cuba, first build: United Railways of Havana (main, Western, Southern to Union, Sagua, Cienfuegos lines) and the Guantanamo & Western.
 - 349: M&NE Kaleva - Traverse City on the C&O (Mississippi Rails trace); C&O track colour.
 - 348: four short lines: Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown.
-- 347: Sun-Tan Special panel reads "Sundays and Holiday Mondays".
 
 ## After each version
 
