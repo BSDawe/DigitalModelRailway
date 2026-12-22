@@ -123,6 +123,10 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - In the feed, the Montrealer / Washingtonian also run as the New Haven's Nos. 168 / 169 between New York and Springfield (one train on the page).
 
 
+## New York, Ontario & Western (V465)
+- The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
+- Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
+
 ## Narragansett Pier and Suncook Valley (V458)
 - Colours (sea blue, purple) are Claude's picks; the small stations stand by printed mileage, the ends at the trace ends (points welcome).
 - [ ] Suncook Valley, Concord - Suncook: drawn as Boston & Maine track; Wikipedia has the Suncook Valley leasing it from 1936. Brendan to say if it should be the Suncook Valley's colour.

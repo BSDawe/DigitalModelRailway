@@ -35,6 +35,12 @@ for fn in ('on_nycfull_t079.csv', 'on_nycfull_t080.csv', 'on_nycfull_t080r.csv')
                 t1 = c[0]; t0 = max(wee[0] + 300, t1 - SLIPS[k][3])
                 if t0 >= t1 - 300: t0 = t1 - 300
                 out[k + '1'].append((t0, t1, svc(tr['days']), name, fn))
+# the New York, Ontario & Western's trains, Table 1 (April 25, 1948; Brendan's image, 22 Dec 2026): (slip, time at the slip, time at Weehawken, days, train)
+_t = lambda h, m: h * 3600 + m * 60
+for k, d, ts, tw, days, n in (('c', 0, _t(6, 50), _t(7, 25), 'ex Sun', 11), ('w', 0, _t(7, 15), _t(7, 25), 'ex Sun', 11), ('w', 0, _t(6, 55), _t(7, 10), 'Sun', 37),
+                              ('w', 1, _t(20, 20), _t(20, 4), 'Sun', 12), ('w', 1, _t(21, 38), _t(21, 20), 'ex Sun', 6)):
+    a, b = (ts, min(ts + SLIPS[k][3], tw - 240)) if d == 0 else (max(tw + 300, ts - SLIPS[k][3]), ts)
+    out[k + str(d)].append((a, max(b, a + 300), svc(days), f'New York, Ontario & Western No. {n}', 'nyow'))
 NEW = []
 for k in ('c', 'w'):
     nm, pt, g, _, lane = SLIPS[k]

@@ -1,0 +1,12 @@
+# New York, Ontario & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/nyow_gen.py (notes and signs there).
+# Table 2, Walton and Delhi
+#train col=No801 num=801 dir=down days="ex Sun" kind=passenger note="No baggage car service."
+#train col=No802 num=802 dir=up days="ex Sun" kind=passenger note="No baggage car service."
+mile,station,principal,prov,tz,No801,No802
+0,"Walton, N.Y.",1,NY,E,9.15a,12.02p
+1,"Walton (Bridge St.), N.Y.",0,NY,E,9.18a,11.57a
+4,"Colchester, N.Y.",0,NY,E,9.28a[f],11.47a[f]
+9,"Hamden, N.Y.",0,NY,E,9.40a,11.35a
+11,"DeLancey, N.Y.",0,NY,E,9.55a,11.20a
+14,"Frasers, N.Y.",0,NY,E,10.08a[f],11.10a[f]
+17,"Delhi, N.Y.",1,NY,E,10.18a,11.00a

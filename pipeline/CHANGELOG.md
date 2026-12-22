@@ -4957,3 +4957,10 @@ Buffalo times that were ours, not the Guide's, no longer shown (Brendan, 22 Dece
 The Detroiter, 47 / 48) had an estimated time there, added in V387 to join their two pieces. passing.py marks it as a passing point: the trains run as before, but Buffalo is not in their timetable, not on their route
 as a stop, and they are not on Buffalo's departure board; "Next" names the next real stop. In the feed no boarding or alighting is allowed there.
 Nos. 12 and 82 checked against the scans (TODO).
+
+## Version 465
+
+The New York, Ontario & Western (Brendan, 22 December 2026: his image of the Guide page and Mississippi Rails KMZ). New step nyow_build, two lines: Table 1, Weehawken - Middletown - Summitville - Liberty - Cadosia -
+Walton (Nos. 11 and 6 daily except Sunday, 37 and 12 Sundays), and Table 2, Walton - Delhi (801, 802, daily except Sunday). North of Walton and Tables 3 - 8 are freight only: not drawn; Monticello is by taxi. Weehawken -
+Cornwall over the New York Central's West Shore by trackage rights. 179.1 mi traced, 179 printed; 16.7 against 17 on the branch. Stations at the O&W Railway Historical Society's mileposts. The connecting ferry sailings
+join the N.Y.C.'s (nyc_ferry_build: three new, two on more days).
