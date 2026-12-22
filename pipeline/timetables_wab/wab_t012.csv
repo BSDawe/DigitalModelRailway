@@ -1,0 +1,86 @@
+# Wabash, Official Guide, May 1948, Table 12 (April 25, 1948), page 250, with Table 11. Written by tools/wab_gen.py (notes and signs there).
+#train col=2 num=2 dir=down days="daily" kind=passenger
+#train col=4 num=4 dir=down days="daily" kind=passenger
+#train col=8 num=8 dir=down days="daily" kind=passenger
+#train col=44 num=44 dir=down days="daily" kind=passenger
+#train col=1 num=1 dir=up days="daily" kind=passenger
+#train col=3 num=3 dir=up days="daily" kind=passenger
+#train col=201 num=201 dir=up days="daily" kind=passenger
+#train col=7 num=7 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,2,4,8,44,1,3,201,7
+0,"St. Louis, Mo.",1,MO,C,6.15p,9.15a,,,7.00p,8.15a,,
+5.6,"Delmar Boulevard, Mo.",0,MO,C,6.30p,9.29a,,,6.34p,7.51a,,
+8.3,"Granite City, Ill.",1,IL,C,6.56p[f],9.54a[f],,,6.08p[f],7.23a[f],,
+11.3,"Nameoki, Ill.",0,IL,C,-,-,,,-,-,,
+13.8,"Mitchell, Ill.",0,IL,C,-,-,,,-,-,,
+21.8,"Edwardsville, Ill.",0,IL,C,7.14p,10.10a,,,5.51p[f],7.05a[f],,
+32.6,"Worden, Ill.",0,IL,C,-,-,,,-,-,,
+38.5,"Staunton, Ill.",0,IL,C,-,10.27a[f],,,5.29p[f],6.45a[f],,
+44.2,"Mt. Olive, Ill.",0,IL,C,-,-,,,5.22p[f],6.38a[f],,
+52.3,"Litchfield, Ill.",1,IL,C,7.53p,10.44a,,,5.12p,6.27a,,
+63.3,"Raymond, Ill.",0,IL,C,-,-,,,-,-,,
+66.6,"Harvel, Ill.",0,IL,C,-,-,,,-,-,,
+72.6,"Morrisonville, Ill.",0,IL,C,-,-,,,-,-,,
+76.4,"Palmer, Ill.",0,IL,C,-,-,,,-,-,,
+84.8,"Taylorville, Ill.",1,IL,C,8.30p,11.19a,,,4.33p,5.42a[f],,
+93.5,"Stonington, Ill.",0,IL,C,-,-,,,-,-,,
+99,"Blue Mound, Ill.",0,IL,C,-,-,,,-,-,,
+104.9,"Boody, Ill.",0,IL,C,-,-,,,-,-,,
+113.2,"Decatur, Ill.",1,IL,C,ar 9.05p / lv 9.20p,ar 11.52a / lv 11.57a,,,ar 3.52p / lv 3.57p,ar 4.55a / lv 5.05a,,
+114.3,"East Decatur, Ill.",0,IL,C,-,-,,,-,-,,
+118.2,"Oakley, Ill.",0,IL,C,-,-,,,-,-,,
+125.1,"Cerro Gordo, Ill.",0,IL,C,-,-,,,-,-,,
+133.4,"Bement, Ill.",1,IL,C,-,-,,,3.26p[f],-,,
+140.2,"Ivesdale, Ill.",0,IL,C,-,-,,,3.15p[f],-,,
+146.3,"Sadorus, Ill.",0,IL,C,-,-,,,3.06p[f],-,,
+150.8,"Tolono, Ill.",1,IL,C,10.11p,12.47p,,,2.58p,4.03a,,
+156.6,"Philo, Ill.",0,IL,C,-,-,,,2.48p[f],-,,
+161.2,"Sidney, Ill.",0,IL,C,-,-,,,2.40p[f],-,,
+167.3,"Homer, Ill.",0,IL,C,-,1.09p[f],,,2.30p[f],-,,
+174.1,"Fairmount, Ill.",0,IL,C,-,-,,,2.20p[f],-,,
+181,"Catlin, Ill.",0,IL,C,-,-,,,2.10p[f],-,,
+184.9,"Tilton, Ill.",0,IL,C,-,-,,,-,-,,
+187.1,"Danville, Ill.",1,IL,C,11.10p,1.45p,,,1.50p,3.05a,,
+194.5,"State Line, Ind.",0,IN,C,-,-,,,-,-,,
+199.9,"Marshfield, Ind.",0,IN,C,-,-,,,-,-,,
+203.8,"West Lebanon, Ind.",0,IN,C,-,-,,,-,-,,
+209,"Williamsport, Ind.",0,IN,C,-,2.14p,,,1.13p,-,,
+211.9,"Attica, Ind.",1,IN,C,11.45p[f],2.21p,,,1.07p,-,,
+216.5,"Riverside, Ind.",0,IN,C,-,-,,,-,-,,
+223.4,"West Point, Ind.",0,IN,C,-,-,,,-,-,,
+233.3,"Lafayette, Ind.",1,IN,C,12.21a,2.55p,,,12.43p,1.33a,,
+241.3,"Buck Creek, Ind.",0,IN,C,-,-,,,-,-,,
+244.9,"Colburn, Ind.",0,IN,C,-,-,,,-,-,,
+250.1,"Delphi, Ind.",1,IN,C,-,3.20p,,,12.17p,-,,
+256.6,"Rockfield, Ind.",0,IN,C,-,-,,,-,-,,
+260.9,"Burrows, Ind.",0,IN,C,-,-,,,-,-,,
+270.3,"Logansport, Ind.",1,IN,C,1.32a,3.49p,,,11.52a,12.19a,,
+279.5,"New Waverly, Ind.",0,IN,C,-,-,,,-,-,,
+286.2,"Peru, Ind.",1,IN,C,ar 2.00a / lv 2.10a,ar 4.12p / lv 4.20p,,,ar 11.20a / lv 11.28a,ar 11.30p / lv 11.40p,,
+294.5,"Rich Valley, Ind.",0,IN,C,-,-,,,-,-,,
+299.9,"Wabash, Ind.",1,IN,C,2.37a,4.44p,,,11.03a,11.10p,,
+305.5,"Lagro, Ind.",0,IN,C,-,-,,,-,-,,
+312.5,"Andrews, Ind.",0,IN,C,-,5.03p,,,-,-,,
+318.3,"Huntington, Ind.",1,IN,C,3.10a,5.20p,,,10.40a,10.45p,,
+327.1,"Roanoke, Ind.",0,IN,C,-,-,,,-,-,,
+342.3,"Fort Wayne, Ind.",1,IN,C,ar 3.52a / lv 4.14a,ar 6.02p / lv 6.36p,11.41a,2.30a,ar 9.50a / lv 10.05a,ar 9.40p / lv 10.02p,1.55a,6.38p
+348.5,"New Haven, Ind.",0,IN,C,-,-,-,-,-,-,-,-
+373.9,"Butler, Ind.",0,IN,C,-,-,-,3.14a[f],-,-,-,-
+391.9,"Montpelier, Ohio",1,OH,E,ar 6.17a / lv 6.20a,-,ar 1.28p / lv 1.29p,ar 4.40a / lv 4.45a,ar 9.54a / lv 9.55a,ar 9.47p / lv 9.48p,ar 1.55a / lv 1.56a,-
+399,"Kunkle, Ohio",0,OH,E,-,-,-,-,-,-,-,-
+402.7,"Alvordton, Ohio",0,OH,E,-,-,-,5.01a[f],-,-,-,-
+408.8,"Munson, Ohio",0,OH,E,-,-,-,-,-,-,-,-
+415.2,"North Morenci, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+418.6,"Seneca, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+422.8,"Sand Creek, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+429.6,"Adrian, Mich.",1,MI,E,7.04a,9.03p,2.08p,5.45a,9.14a,9.12p,1.12a,6.07p
+436.4,"Holloway, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+441.5,"Britton, Mich.",0,MI,E,-,-,-,6.05a[f],-,-,-,-
+446.2,"Cone, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+451.1,"Milan, Mich.",1,MI,E,7.29a[f],-,-,6.20a[f],-,8.50p[f],12.45a[f],-
+456.9,"Whittaker, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+460.2,"Willis, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+464.6,"Belleville, Mich.",0,MI,E,-,-,-,6.45a[f],-,-,-,-
+469.4,"Romulus, Mich.",0,MI,E,-,-,-,7.00a[f],-,-,-,-
+481.8,"Oakwood, Mich.",0,MI,E,-,-,-,-,-,-,-,-
+488.8,"Detroit, Mich.",1,MI,E,8.30a,10.25p,3.25p,7.35a,8.05a,8.00p,11.59p,5.00p

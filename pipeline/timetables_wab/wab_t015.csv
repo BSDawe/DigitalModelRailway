@@ -1,0 +1,56 @@
+# Wabash, Official Guide, May 1948, Table 15 (April 25, 1948), page 251. Written by tools/wab_gen.py (notes and signs there).
+#train col=17 num=17 dir=down days="daily" kind=passenger
+#train col=9 num=9 dir=down days="daily" kind=passenger name="City of St. Louis"
+#train col=3 num=3 dir=down days="daily" kind=passenger name="City of Kansas City"
+#train col=23 num=23 dir=down days="ex Sun" kind=passenger
+#train col=10 num=10 dir=up days="daily" kind=passenger name="City of St. Louis"
+#train col=22 num=22 dir=up days="ex Sun" kind=passenger
+#train col=12 num=12 dir=up days="daily" kind=passenger name="City of Kansas City"
+#train col=18 num=18 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,17,9,3,23,10,22,12,18
+0,"St. Louis, Mo.",1,MO,C,11.59p,4.00p,9.10a,7.20a,1.00p,8.25p,10.20p,7.30a
+5.6,"Delmar Boulevard, Mo.",0,MO,C,12.14a,4.13p,9.23a,7.33a,12.36p,8.04p,9.55p,7.06a
+12.1,"Ferguson, Mo.",0,MO,C,-,-,-,7.45a,-,7.52p,-,6.52a[f]
+16.2,"Robertson, Mo.",0,MO,C,-,-,-,7.52a,-,-,-,6.46a[f]
+22.8,"St. Charles, Mo.",1,MO,C,12.40a[f],-,9.45a[f],8.06a,12.16p[f],7.34p,9.32p[f],6.32a
+30.9,"St. Peter's, Mo.",0,MO,C,-,-,-,8.17a,-,-,-,-
+35.4,"O'Fallon, Mo.",0,MO,C,-,-,-,8.26a,-,-,-,6.14a[f]
+41.1,"Gilmore, Mo.",0,MO,C,-,-,-,8.35a,-,-,-,-
+43.6,"Wentzville, Mo.",0,MO,C,-,-,-,8.41a,-,-,-,6.03a[f]
+49.4,"Foristell, Mo.",0,MO,C,-,-,-,8.50a,-,-,-,-
+52.9,"Wright City, Mo.",0,MO,C,-,-,-,8.57a,-,-,-,5.51a[f]
+59,"Truesdale-Warrenton, Mo.",0,MO,C,1.19a[f],-,-,9.09a,-,6.54p,-,5.43a[f]
+64.7,"Pendleton, Mo.",0,MO,C,-,-,-,9.18a,-,-,-,-
+69.2,"Jonesburg, Mo.",0,MO,C,-,-,-,9.25a,-,-,-,-
+73.8,"High Hill, Mo.",0,MO,C,-,-,-,9.35a,-,-,-,5.22a[f]
+77.8,"New Florence, Mo.",0,MO,C,-,-,-,9.44a,-,-,-,5.17a[f]
+83.3,"Montgomery, Mo.",0,MO,C,-,-,-,9.54a,-,6.27p,-,5.09a[f]
+90.9,"Wellsville, Mo.",0,MO,C,1.52a[f],-,-,10.06a,-,6.18p,-,4.57a[f]
+95.6,"Martinsburg, Mo.",0,MO,C,-,-,-,10.14a,-,6.11p[f],-,4.50a[f]
+102.3,"Benton City, Mo.",0,MO,C,-,-,-,10.23a,-,-,-,-
+109.1,"Mexico, Mo.",1,MO,C,2.21a,5.53p,11.01a,10.38a,11.01a,5.53p,8.12p,4.31a
+114.7,"Thompson, Mo.",0,MO,C,-,-,-,-,-,-,-,-
+123.2,"Centralia, Mo.",1,MO,C,2.45a,6.09p,11.18a,11.03a,10.43a,5.20p,7.55p,4.01a
+131,"Sturgeon, Mo.",0,MO,C,-,-,-,11.15a,-,4.59p,-,-
+135.8,"Clark, Mo.",0,MO,C,-,-,-,11.31a,-,4.53p,-,-
+141.3,"Renick, Mo.",0,MO,C,-,-,-,11.43a,-,-,-,-
+147.1,"Moberly, Mo.",1,MO,C,ar 3.20a / lv 3.35a,ar 6.32p / lv 6.35p,ar 11.45a / lv 11.48a,11.50a,ar 10.17a / lv 10.20a,4.40p,ar 7.22p / lv 7.27p,ar 3.05a / lv 3.20a
+153.9,"Huntsville, Mo.",0,MO,C,3.45a[f],-,-,,-,,-,-
+160.6,"Clifton Hill, Mo.",0,MO,C,3.55a[f],-,-,,-,,-,-
+168.1,"Salisbury, Mo.",1,MO,C,4.04a,-,12.12p[f],,-,,6.58p,2.32a
+175.1,"Keytesville, Mo.",0,MO,C,4.18a[f],-,-,,-,,-,-
+179,"Dalton, Mo.",0,MO,C,4.24a[f],-,-,,-,,-,-
+186.1,"Brunswick, Mo.",1,MO,C,4.40a,-,12.30p[f],,-,,6.36p[f],2.05a
+192.9,"De Witt, Mo.",0,MO,C,-,-,-,,-,,-,-
+196.3,"Miami, Mo.",0,MO,C,-,-,-,,-,,-,-
+202.8,"Wakenda, Mo.",0,MO,C,-,-,-,,-,,-,-
+209.8,"Carrollton, Mo.",1,MO,C,5.18a,-,12.58p,,-,,6.09p,1.31a
+219.8,"Norborne, Mo.",0,MO,C,5.33a[f],-,-,,-,,-,1.16a[f]
+228.4,"Hardin, Mo.",0,MO,C,5.43a[f],-,-,,-,,-,1.06a[f]
+234.5,"Henrietta, Mo.",1,MO,C,5.56a,-,1.24p[f],,-,,5.42p[f],12.56a
+240.1,"Camden, Mo.",0,MO,C,-,-,-,,-,,-,-
+245.7,"Orrick, Mo.",0,MO,C,6.19a[f],-,-,,-,,-,12.42a[f]
+255.6,"Missouri City, Mo.",0,MO,C,6.33a[f],-,-,,-,,-,12.29a[f]
+261.1,"South Liberty, Mo.",0,MO,C,-,-,-,,-,,-,-
+272.3,"North Kansas City, Mo.",0,MO,C,-,-,-,,-,,-,-
+278.1,"Kansas City, Mo.",1,MO,C,7.35a,9.00p,2.30p,,8.00a,,4.50p,11.55p

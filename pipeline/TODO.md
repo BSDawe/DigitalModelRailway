@@ -128,8 +128,10 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
 ## Wabash and Ann Arbor (started 22 Dec 2026)
-- [ ] Table 11 (St. Louis - Decatur - Chicago, p. 249) transcribed: tools/wab_gen.py, timetables_wab/wab_t011.csv. Not built: wanted the Mississippi Rails KMZ, the other Wabash pages (Table 12 Decatur - Detroit takes Nos. 1 - 4), and the Ann Arbor's page and KMZ.
-- [ ] Ask Brendan: the columns headed "Fht." (70, 71, 74, 75, 76, 99): enter as mixed trains or leave out? Transcribed in wab_gen.py, switched off (FREIGHT).
+- [ ] Pages 249 - 253 transcribed (tools/wab_gen.py, timetables_wab/): Tables 11 - 18, 20 - 23 (19 is a bus). Not built: wanted the Mississippi Rails KMZ, Table 24 (Sidney - Champaign) and any later pages, and the Ann Arbor's page and KMZ.
+- [ ] Ask Brendan: the "Fht." / "Freight" columns (some 26, on Tables 11, 12, 14, 15, 17, 20 and all of 21, 23 and Moulton - Ottumwa): enter as mixed trains or leave out? Transcribed, switched off (FREIGHT). Table 22 is headed "Mixed." and is in.
+- Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, waiting for the Pennsylvania. Nos. 9 / 10 the City of St. Louis run through with the Union Pacific at Kansas City: hand off there. No. 11 / 14 through train to Omaha, the Des Moines part from Moberly.
+- Delmar station in St. Louis is the Wabash's alone (Brendan, 22 Dec 2026).
 - Shared stations: St. Louis Union Station, Chicago Dearborn Station (on the map); Forrest (TP&W), Gibson City and Litchfield (IC), Englewood: to settle at the build. Livery: the Lehigh Valley's red.
 
 ## REMIND BRENDAN after the next system is built (he asked, 22 Dec 2026)

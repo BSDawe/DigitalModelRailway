@@ -1,0 +1,64 @@
+# Wabash, Official Guide, May 1948, Table 18 (April 25, 1948), page 252, with Table 15. Written by tools/wab_gen.py (notes and signs there).
+#train col=11 num=11 dir=down days="daily" kind=passenger
+#train col=14 num=14 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,11,14
+0,"St. Louis, Mo.",1,MO,C,7.50p,7.55a
+5.6,"Delmar Boulevard, Mo.",0,MO,C,8.04p,7.29a
+12.1,"Ferguson, Mo.",0,MO,C,-,7.18a[f]
+16.2,"Robertson, Mo.",0,MO,C,-,7.14a[f]
+22.8,"St. Charles, Mo.",1,MO,C,8.33p,7.03a
+30.9,"St. Peter's, Mo.",0,MO,C,-,-
+35.4,"O'Fallon, Mo.",0,MO,C,-,6.49a[f]
+41.1,"Gilmore, Mo.",0,MO,C,-,-
+43.6,"Wentzville, Mo.",0,MO,C,-,6.40a[f]
+49.4,"Foristell, Mo.",0,MO,C,-,-
+52.9,"Wright City, Mo.",0,MO,C,-,6.30a[f]
+59,"Truesdale-Warrenton, Mo.",0,MO,C,-,6.23a[f]
+64.7,"Pendleton, Mo.",0,MO,C,-,-
+69.2,"Jonesburg, Mo.",0,MO,C,-,-
+73.8,"High Hill, Mo.",0,MO,C,-,6.07a[f]
+77.8,"New Florence, Mo.",0,MO,C,-,6.03a[f]
+83.3,"Montgomery, Mo.",0,MO,C,9.38p[f],5.57a[f]
+90.9,"Wellsville, Mo.",0,MO,C,-,5.49a[f]
+95.6,"Martinsburg, Mo.",0,MO,C,-,5.43a[f]
+102.3,"Benton City, Mo.",0,MO,C,-,-
+109.1,"Mexico, Mo.",1,MO,C,10.06p,5.28a
+114.7,"Thompson, Mo.",0,MO,C,-,-
+123.2,"Centralia, Mo.",1,MO,C,10.30p,5.08a
+131,"Sturgeon, Mo.",0,MO,C,-,4.58a[f]
+135.8,"Clark, Mo.",0,MO,C,-,4.53a[f]
+141.3,"Renick, Mo.",0,MO,C,-,4.48a[f]
+147.1,"Moberly, Mo.",1,MO,C,ar 11.10p / lv 11.15p,ar 4.35a / lv 4.40a
+153.9,"Huntsville, Mo.",0,MO,C,-,4.22a[f]
+160.6,"Clifton Hill, Mo.",0,MO,C,-,-
+168.1,"Salisbury, Mo.",1,MO,C,-,4.05a[f]
+175.1,"Keytesville, Mo.",0,MO,C,-,3.57a[f]
+179,"Dalton, Mo.",0,MO,C,-,-
+186.1,"Brunswick, Mo.",1,MO,C,ar 12.03a / lv 12.06a,ar 3.42a / lv 3.45a
+194.1,"Triplett, Mo.",0,MO,C,12.19a[f],3.27a[f]
+205.5,"Sumner, Mo.",0,MO,C,12.34a[f],3.10a[f]
+225,"Chillicothe, Mo.",1,MO,C,1.09a,2.39a
+233.8,"Sampsel, Mo.",0,MO,C,1.24a[f],2.19a[f]
+238.1,"Lock Springs, Mo.",0,MO,C,1.30a[f],2.12a[f]
+250.2,"Gallatin, Mo.",1,MO,C,1.50a,1.50a
+256.9,"Jameson, Mo.",0,MO,C,2.02a[f],1.35a[f]
+266.4,"Pattonsburg, Mo.",0,MO,C,2.23a,1.20a
+273.5,"McFall, Mo.",0,MO,C,2.35a[f],1.04a[f]
+282.5,"Evona, Mo.",0,MO,C,2.50a[f],12.47a[f]
+285.9,"Darlington, Mo.",0,MO,C,3.00a[f],12.39a[f]
+294.3,"Stanberry, Mo.",1,MO,C,ar 3.17a / lv 3.26a,ar 12.21a / lv 12.26a
+302.8,"Clyde, Mo.",0,MO,C,3.41a[f],12.04a[f]
+304.1,"Conception, Mo.",0,MO,C,3.53a,12.01a
+318.1,"Maryville, Mo.",1,MO,C,4.21a,11.30p
+331.3,"Burlington Junction, Mo.",0,MO,C,4.46a,11.04p
+337.4,"Elmo, Mo.",0,MO,C,5.04a[f],10.53p[f]
+344.7,"Blanchard, Iowa",0,IA,C,5.19a[f],10.40p[f]
+350.1,"Coin, Iowa",0,IA,C,5.29a,10.30p[f]
+362.6,"Shenandoah, Iowa",1,IA,C,5.56a,10.07p
+371.5,"Imogene, Iowa",0,IA,C,6.16a[f],9.40p[f]
+378.3,"Strahan, Iowa",0,IA,C,6.30a[f],-
+385.1,"Malvern, Iowa",0,IA,C,6.44a,9.18p
+393.1,"Silver City, Iowa",0,IA,C,6.59a[f],9.06p[f]
+397.4,"Mineola, Iowa",0,IA,C,7.12a[f],-
+410.8,"Council Bluffs, Iowa",1,IA,C,8.01a,8.35p
+413.6,"Omaha, Neb.",1,NE,C,8.20a,8.20p

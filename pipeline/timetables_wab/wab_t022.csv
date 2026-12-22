@@ -1,0 +1,23 @@
+# Wabash, Official Guide, May 1948, Table 22 (September 28, 1947), page 253. Written by tools/wab_gen.py (notes and signs there).
+#train col=52 num=52 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=51 num=51 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,prov,tz,52,51
+0,"Gary, Ind.",1,IN,C,6.00a,2.30p
+11.1,"Crocker, Ind.",0,IN,C,6.23a,1.47p
+24.4,"Westville, Ind.",0,IN,C,6.54a,1.15p
+34.2,"Kingsbury, Ind.",0,IN,C,7.18a[f],12.52p[f]
+48.6,"North Liberty, Ind.",0,IN,C,7.50a,12.13p
+56.7,"Lakeville, Ind.",0,IN,C,8.10a,11.44a
+62.4,"Wyatt, Ind.",0,IN,C,8.33a,11.28a
+70.3,"Wakarusa, Ind.",0,IN,C,8.51a,11.09a
+74.9,"Foraker, Ind.",0,IN,C,9.03a,10.50a
+80.1,"New Paris, Ind.",0,IN,C,9.14a,10.30a
+83.5,"Benton, Ind.",0,IN,C,9.26a,9.59a
+95.5,"Topeka, Ind.",0,IN,C,9.50a,9.10a
+104.8,"Wolcottville, Ind.",0,IN,C,10.16a,8.35a
+109.7,"South Milford, Ind.",0,IN,C,10.31a[f],8.16a
+115.1,"Helmer, Ind.",0,IN,C,10.43a,8.05a
+120.1,"Ashley-Hudson, Ind.",0,IN,C,10.56a,7.55a
+128.3,"Hamilton, Ind.",0,IN,C,11.16a,7.35a
+136.2,"Edon, Ohio",0,OH,E,12.46p,8.20a
+144.5,"Montpelier, Ohio",1,OH,E,1.45p,8.00a

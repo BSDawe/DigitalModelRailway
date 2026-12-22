@@ -1,0 +1,29 @@
+# Wabash, Official Guide, May 1948, Table 17 (April 25, 1948), page 252. Written by tools/wab_gen.py (notes and signs there).
+#train col=11 num=11 dir=down days="daily" kind=passenger
+#train col=14 num=14 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,11,14
+147.1,"Moberly, Mo.",1,MO,C,11.20p,4.00a
+154.4,"Cairo, Mo.",0,MO,C,11.32p[f],3.40a[f]
+159.8,"Jacksonville, Mo.",1,MO,C,11.41p[f],3.30a[f]
+162.9,"Excello, Mo.",0,MO,C,11.48p[f],3.25a[f]
+170.4,"Macon, Mo.",1,MO,C,12.00a,3.12a
+182.2,"Atlanta, Mo.",0,MO,C,12.17a[f],2.48a[f]
+190.9,"La Plata, Mo.",1,MO,C,12.33a,2.35a
+205.1,"Kirksville, Mo.",1,MO,C,1.00a,2.05a
+215.7,"Green Top, Mo.",0,MO,C,1.25a[f],1.44a[f]
+220,"Queen City, Mo.",0,MO,C,1.38a,1.38a
+229,"Glenwood, Mo.",0,MO,C,1.50a,1.26a[f]
+235.3,"Coatesville, Mo.",0,MO,C,2.05a[f],1.14a[f]
+243.1,"Moulton, Iowa",1,IA,C,ar 2.20a / lv 2.23a,ar 12.59a / lv 1.01a
+251.6,"Udell, Iowa",0,IA,C,2.34a[f],12.48a[f]
+260.3,"Moravia, Iowa",0,IA,C,2.46a[f],-
+271.3,"Albia, Iowa",1,IA,C,3.10a,12.15a
+281.7,"Lovilia, Iowa",0,IA,C,3.42a[f],11.35p[f]
+284,"Hamilton, Iowa",0,IA,C,3.47a[f],-
+286.6,"Bussey, Iowa",0,IA,C,3.52a[f],11.27p[f]
+291.9,"Tracy, Iowa",0,IA,C,4.05a[f],11.20p[f]
+295.5,"Harvey, Iowa",0,IA,C,4.12a[f],11.10p[f]
+308.4,"Cordova, Iowa",0,IA,C,4.38a[f],10.53p[f]
+317.6,"Percy, Iowa",0,IA,C,4.58a[f],10.38p[f]
+324,"Runnells, Iowa",0,IA,C,5.12a,10.28p[f]
+339.9,"Des Moines, Iowa",1,IA,C,6.00a,10.00p

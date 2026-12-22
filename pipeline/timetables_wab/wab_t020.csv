@@ -1,0 +1,31 @@
+# Wabash, Official Guide, May 1948, Table 20 (April 25, 1948), page 253. Written by tools/wab_gen.py (notes and signs there).
+#train col=3 num=3 dir=down days="daily" kind=motor
+#train col=2 num=2 dir=up days="daily" kind=motor
+mile,station,principal,prov,tz,3,2
+375.6,"Decatur, Ill.",1,IL,C,5.15a,8.20p
+382.8,"Harristown, Ill.",0,IL,C,5.28a[f],8.04p[f]
+387.2,"Niantic, Ill.",0,IL,C,5.35a[f],7.54p[f]
+391.1,"Illiopolis, Ill.",0,IL,C,5.44a,7.47p
+396.8,"Lanesville, Ill.",0,IL,C,5.54a[f],7.37p[f]
+400,"Buffalo, Ill.",0,IL,C,6.00a[f],7.32p[f]
+402.9,"Dawson, Ill.",0,IL,C,6.07a[f],7.26p[f]
+414.7,"Springfield, Ill.",1,IL,C,6.33a,7.02p
+423,"Curran, Ill.",0,IL,C,6.53a[f],6.39p[f]
+427.3,"Bates, Ill.",0,IL,C,7.01a[f],6.31p[f]
+430.6,"New Berlin, Ill.",0,IL,C,7.07a,6.25p
+437.4,"Alexander, Ill.",0,IL,C,7.22a,6.14p
+443,"Arnold, Ill.",0,IL,C,7.32a[f],6.06p[f]
+447.9,"Jacksonville, Ill.",1,IL,C,7.48a,5.56p
+457.9,"Chapin, Ill.",0,IL,C,8.09a,5.34p
+465.4,"Bluffs, Ill.",1,IL,C,8.27a,5.16p
+469.3,"Naples, Ill.",0,IL,C,8.34a[f],5.07p[f]
+473.8,"Valley City, Ill.",0,IL,C,8.44a[f],4.57p[f]
+478.7,"Griggsville, Ill.",0,IL,C,9.10a,4.48p
+482.1,"Maysville, Ill.",0,IL,C,9.17a[f],4.38p[f]
+484.7,"New Salem, Ill.",0,IL,C,9.24a[f],4.33p[f]
+488.6,"Baylis, Ill.",0,IL,C,9.34a,4.27p
+496.4,"Barry, Ill.",0,IL,C,9.48a,4.08p
+502.9,"Kinderhook, Ill.",0,IL,C,10.02a,3.52p
+505.7,"Hulls, Ill.",0,IL,C,10.09a,3.46p
+514.1,"East Hannibal, Ill.",0,IL,C,10.23a[f],3.32p[f]
+515.7,"Hannibal, Mo.",1,MO,C,10.35a,3.27p

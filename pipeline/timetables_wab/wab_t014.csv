@@ -1,0 +1,21 @@
+# Wabash, Official Guide, May 1948, Table 14 (September 28, 1947), page 250. Written by tools/wab_gen.py (notes and signs there).
+#train col=12 num=12 dir=down days="daily" kind=passenger
+#train col=13 num=13 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,12,13
+342,"Fort Wayne, Ind.",1,IN,C,4.20a,9.30p
+348,"New Haven, Ind.",0,IN,C,4.32a[f],-
+354,"Gar Creek, Ind.",0,IN,C,-,-
+358,"Woodburn, Ind.",0,IN,C,4.48a,-
+365,"Antwerp, Ohio",0,OH,E,5.59a,9.51p
+373,"Cecil, Ohio",0,OH,E,6.12a,9.38p
+386,"Defiance, Ohio",1,OH,E,6.38a,9.15p
+391,"Jewell, Ohio",0,OH,E,6.48a[f],-
+395,"Okolona, Ohio",0,OH,E,6.56a[f],-
+401,"Napoleon, Ohio",1,OH,E,7.07a,8.46p
+408,"Liberty Center, Ohio",0,OH,E,7.19a,8.35p
+411,"Colton, Ohio",0,OH,E,7.25a[f],-
+416,"Neapolis, Ohio",0,OH,E,7.32a[f],8.23p[f]
+420,"White House, Ohio",0,OH,E,7.40a,8.16p[f]
+428,"Maumee, Ohio",0,OH,E,7.56a,8.02p[f]
+436,"Toledo Yard, Ohio",0,OH,E,-,-
+437,"Toledo, Ohio",1,OH,E,8.20a,7.45p

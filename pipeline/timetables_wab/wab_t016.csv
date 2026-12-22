@@ -1,0 +1,18 @@
+# Wabash, Official Guide, May 1948, Table 16 (April 25, 1948), page 251. Written by tools/wab_gen.py (notes and signs there).
+#train col=39 num=39 dir=down days="daily" kind=mixed
+#train col=37 num=37 dir=down days="daily" kind=passenger
+#train col=35 num=35 dir=down days="daily" kind=passenger
+#train col=33 num=33 dir=down days="daily" kind=passenger
+#train col=31 num=31 dir=down days="daily" kind=mixed
+#train col=30 num=30 dir=up days="daily" kind=mixed
+#train col=32 num=32 dir=up days="daily" kind=passenger
+#train col=34 num=34 dir=up days="daily" kind=mixed
+#train col=36 num=36 dir=up days="daily" kind=passenger
+#train col=38 num=38 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,39,37,35,33,31,30,32,34,36,38
+0,"Centralia, Mo.",1,MO,C,10.50p,8.00p,6.10p,11.20a,4.10a,3.45a,10.35a,5.00p,7.50p,10.10p
+8.7,"Hallsville, Mo.",0,MO,C,11.09p[f],8.17p[f],6.27p[f],11.37a,4.31a[f],3.17a[f],10.13a[f],4.39p[f],7.30p[f],9.49p[f]
+13.9,"Browns, Mo.",0,MO,C,11.20p[f],8.26p[f],6.36p[f],11.46a[f],4.42a[f],3.05a[f],10.02a[f],4.28p[f],7.21p[f],9.38p[f]
+15.4,"Stephens, Mo.",0,MO,C,11.24p[f],-,-,11.49a[f],4.46a[f],-,9.58a[f],-,-,9.34p[f]
+16.7,"Switzler, Mo.",0,MO,C,-,-,-,11.52a[f],-,-,9.55a[f],-,-,9.30p[f]
+21.7,"Columbia, Mo.",1,MO,C,11.40p,8.45p,6.55p,12.05p,5.10a,2.45a,9.45a,4.10p,7.05p,9.20p
