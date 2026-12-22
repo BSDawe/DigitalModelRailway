@@ -1,0 +1,60 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 1 westward, by Boonton and the cut-off
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Owl" note="Diesel-powered."
+#train col=No21 num=21 dir=down days="Sat,Sun" kind=passenger name="Mountain Special" note="Saturday and Sunday only: first trips July 3 and July 11. Dining car and coaches."
+#train col=No9 num=9 dir=down days="Sat" kind=passenger note="Saturday only."
+mile,station,principal,prov,tz,No15,No21,No9
+1.0,"Hoboken, N.J.",1,NY,E,12.25a,9.15a,9.25p
+8.5,"Kingsland, N.J.",0,NY,E,-,-,-
+11.6,"Passaic, N.J.",1,NY,E,-,-,-
+16.1,"Paterson, N.J.",1,NY,E,-,-,-
+30.2,"Boonton, N.J.",0,NY,E,-,-,-
+36.6,"Rockaway, N.J.",1,NY,E,-,-,-
+39.1,"Dover, N.J.",1,NY,E,-,-,-
+58.6,"Greendell, N.J.",0,NY,E,-,-,-
+61.7,"Johnsonburg, N.J.",0,NY,E,-,-,-
+65.8,"Blairstown, N.J.",0,NY,E,-,10.34a,-
+78.2,"Delaware Water Gap, Pa.",1,NY,E,-,10.49a,-
+82.6,"East Stroudsburg, Pa.",1,NY,E,2.17a,11.00a,11.20p
+90.2,"Henryville, Pa.",0,NY,E,-,-,-
+95.6,"Cresco, Pa.",0,NY,E,-,11.25a,-
+101.3,"Mount Pocono, Pa.",0,NY,E,-,11.37a,-
+103.6,"Pocono Summit, Pa.",0,NY,E,-,11.42a,-
+108.6,"Tobyhanna, Pa.",0,NY,E,-,-,-
+113.9,"Gouldsboro, Pa.",0,NY,E,-,-,-
+121.5,"Moscow, Pa.",0,NY,E,-,-,-
+134.1,"Scranton, Pa.",1,NY,E,ar 3.47a / lv 4.00a,12.20p,12.42a
+141.5,"Clark's Summit, Pa.",0,NY,E,-,,
+145.0,"Dalton, Pa.",0,NY,E,-,,
+153.1,"Nicholson, Pa.",0,NY,E,-,,
+158.6,"Foster, Pa.",0,NY,E,-,,
+162.9,"Kingsley, Pa.",0,NY,E,-,,
+166.4,"Alford, Pa.",1,NY,E,-,,
+172.6,"New Milford, Pa.",0,NY,E,4.56a,,
+178.5,"Hallstead, Pa.",0,NY,E,5.05a,,
+192.7,"Binghamton, N.Y.",1,NY,E,ar 5.25a / lv 6.05a,,
+195.4,"Johnson City, N.Y.",0,NY,E,6.11a,,
+200.7,"Vestal (Endicott), N.Y.",0,NY,E,6.24a,,
+206.6,"Apalachin, N.Y.",0,NY,E,6.30a[f],,
+213.4,"Owego, N.Y.",1,NY,E,6.48a,,
+221.7,"Nichols, N.Y.",0,NY,E,7.02a,,
+232.0,"Waverly, N.Y.",0,NY,E,7.20a,,
+249.7,"Elmira, N.Y.",1,NY,E,7.55a,,
+267.7,"Corning, N.Y.",1,NY,E,8.32a,,
+276.7,"Campbell, N.Y.",0,NY,E,8.43a[l],,
+281.2,"Savona, N.Y.",1,NY,E,-,,
+286.6,"Bath, N.Y.",1,NY,E,9.01a,,
+294.2,"Avoca, N.Y.",1,NY,E,9.12a,,
+302.0,"Cohocton, N.Y.",0,NY,E,9.26a,,
+306.4,"Atlanta, N.Y.",0,NY,E,9.34a,,
+312.3,"Wayland, N.Y.",1,NY,E,9.45a,,
+319.5,"Dansville, N.Y.",1,NY,E,9.59a,,
+326.8,"Groveland, N.Y.",0,NY,E,-,,
+333.7,"Mount Morris, N.Y.",1,NY,E,10.23a,,
+336.8,"Leicester, N.Y.",0,NY,E,-,,
+340.3,"Greigsville, N.Y.",0,NY,E,10.35a,,
+351.1,"B. & O. Junction, N.Y.",1,NY,E,10.50a[c],,
+355.0,"East Bethany, N.Y.",0,NY,E,10.55a[f],,
+384.2,"Lancaster, N.Y.",0,NY,E,-,,
+390.7,"East Buffalo, N.Y.",0,NY,E,-,,
+396.2,"Buffalo, N.Y.",1,NY,E,11.50a,,

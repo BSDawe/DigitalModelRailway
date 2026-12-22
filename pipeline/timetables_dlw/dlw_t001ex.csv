@@ -1,0 +1,14 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Tables 1 and 9, Interstate Express eastward
+#train col=No1306 num=1306 dir=down days="daily" kind=passenger name="Interstate Express" note="Syracuse - Philadelphia (Reading Terminal 6.45 a.m.) cars, by the Central of New Jersey (Wilkes-Barre 1.54 a.m.) and the Reading. The Scranton time is estimated."
+mile,station,principal,prov,tz,No1306
+134.1,"Binghamton, N.Y.",1,NY,E,11.20p
+148.3,"Hallstead, Pa.",0,NY,E,-
+154.2,"New Milford, Pa.",0,NY,E,-
+160.4,"Alford, Pa.",1,NY,E,-
+163.9,"Kingsley, Pa.",0,NY,E,-
+168.2,"Foster, Pa.",0,NY,E,-
+173.7,"Nicholson, Pa.",0,NY,E,-
+181.8,"Dalton, Pa.",0,NY,E,-
+185.3,"Clark's Summit, Pa.",0,NY,E,-
+192.7,"Scranton, Pa.",1,NY,E,~12.36a

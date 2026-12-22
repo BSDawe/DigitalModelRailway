@@ -4964,3 +4964,11 @@ The New York, Ontario & Western (Brendan, 22 December 2026: his image of the Gui
 Walton (Nos. 11 and 6 daily except Sunday, 37 and 12 Sundays), and Table 2, Walton - Delhi (801, 802, daily except Sunday). North of Walton and Tables 3 - 8 are freight only: not drawn; Monticello is by taxi. Weehawken -
 Cornwall over the New York Central's West Shore by trackage rights. 179.1 mi traced, 179 printed; 16.7 against 17 on the branch. Stations at the O&W Railway Historical Society's mileposts. The connecting ferry sailings
 join the N.Y.C.'s (nyc_ferry_build: three new, two on more days).
+
+## Version 466
+
+The Delaware, Lackawanna & Western, main line and branches (Brendan, 22 December 2026: his images of Guide pages 146 - 151 and Mississippi Rails KMZ). New step dlw_build, 14 lines: Table 1, Hoboken - Scranton -
+Binghamton - Buffalo by Morristown and by Boonton, the old road Dover - Washington - Portland (mixed No. 47; 585 / 586 Delaware - East Stroudsburg), the Interstate Express Scranton - Binghamton; Tables 8 and 9, Binghamton -
+Syracuse - Oswego; Table 10, Binghamton - Utica; Table 11, Scranton - Northumberland - Sunbury. Buffalo is the Lackawanna Depot the lake steamers use, at Brendan's point; Utica the Union Station. Traced miles against printed: Hoboken -
+Scranton - Buffalo within 1 per cent, Scranton - Sunbury 82.3 / 82.3. Trains whose stops differ by day are entered once for each (Nos. 5, 7, 8, 1906); Monday 5 July as the signs say. Hoboken - Morristown - Dover is
+drawn as electrified. Northumberland - Sunbury (1.7 mi, Pennsylvania track) is dashed. The suburban tables (3, 4, 6, 16, 17) follow.

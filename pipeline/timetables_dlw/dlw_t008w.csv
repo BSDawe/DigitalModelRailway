@@ -1,0 +1,26 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 8, Binghamton - Syracuse - Oswego
+#train col=No1903 num=1903 dir=down days="daily" kind=passenger note="Buffet-lounge car. Also stopped to leave passengers at Chenango Forks, Lisle, Killawog, Messengerville, Blodgett Mills and Apulia (no times printed)."
+#train col=No1915 num=1915 dir=down days="daily" kind=passenger note="Buffet-lounge car. Sleeping car from Philadelphia. Also stopped to leave passengers at Chenango Forks, Lisle, Killawog, Messengerville and Blodgett Mills (no times printed)."
+mile,station,principal,prov,tz,No1903,No1915
+192.7,"Binghamton, N.Y.",1,NY,E,2.30p,7.00a
+197.8,"Chenango Bridge, N.Y.",0,NY,E,-,-
+203.7,"Chenango Forks, N.Y.",0,NY,E,-,-
+213.1,"Whitney Point, N.Y.",0,NY,E,2.58p,7.31a
+215.3,"Lisle, N.Y.",0,NY,E,-,-
+218.9,"Killawog, N.Y.",0,NY,E,-,-
+221.9,"Marathon, N.Y.",0,NY,E,3.11p,7.45a
+225.8,"Messengerville, N.Y.",0,NY,E,-,-
+232.1,"Blodgett Mills, N.Y.",0,NY,E,-,-
+235.7,"Cortland, N.Y.",1,NY,E,3.35p,8.10a
+238.3,"Homer, N.Y.",0,NY,E,3.40p,8.16a
+250.0,"Tully, N.Y.",0,NY,E,3.56p,8.32a
+252.2,"Apulia, N.Y.",0,NY,E,-,8.37a
+265.4,"Jamesville, N.Y.",0,NY,E,4.17p[e],8.58a
+272.1,"Syracuse, N.Y.",1,NY,E,ar 4.35p / lv 4.50p,9.15a
+284.1,"Baldwinsville, N.Y.",0,NY,E,5.15p,
+288.7,"Lamson, N.Y.",0,NY,E,5.23p[f],
+291.3,"South Granby, N.Y.",0,NY,E,5.28p[f],
+296.0,"Fulton, N.Y.",0,NY,E,5.39p,
+302.5,"Minetto, N.Y.",0,NY,E,5.55p,
+307.1,"Oswego, N.Y.",1,NY,E,6.10p,

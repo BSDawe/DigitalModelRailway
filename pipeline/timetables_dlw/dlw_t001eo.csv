@@ -1,0 +1,8 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 1 eastward, the old road
+#train col=No586 num=586 dir=down days="Mon,Sun" kind=passenger note="Sundays and holidays. To Philadelphia (Trenton 5.50 p.m., Broad Street 6.49) over the Pennsylvania."
+mile,station,principal,prov,tz,No586
+80.2,"East Stroudsburg, Pa.",1,NY,E,3.30p
+84.6,"Delaware Water Gap, Pa.",1,NY,E,3.38p
+90.0,"Portland, Pa.",1,NY,E,3.46p
+93.4,"Delaware, N.J.",0,NY,E,3.50p[f]

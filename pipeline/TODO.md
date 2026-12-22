@@ -127,6 +127,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
+## Delaware, Lackawanna & Western (V466)
+- [ ] Suburban tables 3, 4, 6, 16, 17 (scans in the private repo, scans/og1948_dlw): trains wholly inside the electric district are motor trains (Brendan); July 5 runs the Sunday service; ferries Barclay Street and Christopher Street - Hoboken.
+- [ ] Wanted: Pennsylvania track Northumberland - Sunbury (dashed). Nos. 585 / 586 run only over the DL&W part (Delaware - East Stroudsburg) until the Pennsylvania's Philadelphia line is in.
+- Entered other than printed: No. 15 at B. & O. Junction 10.59 read as 10.50 (between 10.35 and 10.55). Nos. 1301 / 1306: Scranton times estimated. The Table 12 bus is left out. The D&H and DL&W stations at Binghamton and Scranton are separate.
+- The colour is Claude's pick. Small stations are placed by printed miles (points welcome).
+
 ## Narragansett Pier and Suncook Valley (V458)
 - Colours (sea blue, purple) are Claude's picks; the small stations stand by printed mileage, the ends at the trace ends (points welcome).
 - [ ] Suncook Valley, Concord - Suncook: drawn as Boston & Maine track; Wikipedia has the Suncook Valley leasing it from 1936. Brendan to say if it should be the Suncook Valley's colour.

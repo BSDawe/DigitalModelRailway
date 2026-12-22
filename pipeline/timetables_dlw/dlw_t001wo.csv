@@ -1,0 +1,31 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 1 westward, the old road by Washington
+#train col=No47 num=47 dir=down days="daily" kind=mixed note="Mixed train."
+#train col=No585 num=585 dir=down days="Sun" kind=passenger note="From Philadelphia (Broad Street 8.05 a.m., Trenton 8.46) over the Pennsylvania."
+mile,station,principal,prov,tz,No47,No585
+39.1,"Dover, N.J.",1,NY,E,6.41a,
+49.0,"Netcong, N.J.",1,NY,E,-,
+57.8,"Hackettstown, N.J.",0,NY,E,7.22a[f],
+67.6,"Washington, N.J.",1,NY,E,7.42a[f],
+72.0,"Oxford Furnace, N.J.",0,NY,E,7.53a[f],
+80.2,"Delaware, N.J.",0,NY,E,8.11a[f],10.44a[f]
+83.6,"Portland, Pa.",1,NY,E,8.30a[f],10.48a
+89.0,"Delaware Water Gap, Pa.",1,NY,E,8.39a[f],10.56a
+93.4,"East Stroudsburg, Pa.",1,NY,E,9.02a,11.05a
+101.0,"Henryville, Pa.",0,NY,E,-,
+106.4,"Cresco, Pa.",0,NY,E,9.29a[f],
+112.1,"Mount Pocono, Pa.",0,NY,E,9.44a[f],
+114.4,"Pocono Summit, Pa.",0,NY,E,9.51a[f],
+119.4,"Tobyhanna, Pa.",0,NY,E,10.00a[f],
+124.7,"Gouldsboro, Pa.",0,NY,E,10.10a[f],
+132.3,"Moscow, Pa.",0,NY,E,10.22a[f],
+144.9,"Scranton, Pa.",1,NY,E,ar 10.47a / lv 11.02a,
+152.3,"Clark's Summit, Pa.",0,NY,E,11.27a[f],
+155.8,"Dalton, Pa.",0,NY,E,11.34a[f],
+163.9,"Nicholson, Pa.",0,NY,E,11.52a[f],
+169.4,"Foster, Pa.",0,NY,E,12.01p[f],
+173.7,"Kingsley, Pa.",0,NY,E,12.09p[f],
+177.2,"Alford, Pa.",1,NY,E,-,
+183.4,"New Milford, Pa.",0,NY,E,12.32p[f],
+189.3,"Hallstead, Pa.",0,NY,E,12.42p[f],
+203.5,"Binghamton, N.Y.",1,NY,E,1.27p,

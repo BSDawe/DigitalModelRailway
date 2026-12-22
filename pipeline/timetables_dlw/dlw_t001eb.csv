@@ -1,0 +1,58 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 1 eastward, by the cut-off and Boonton
+#train col=No10 num=10 dir=down days="daily" kind=passenger name="New York Mail" note="Diesel-powered."
+mile,station,principal,prov,tz,No10
+1.0,"Buffalo, N.Y.",1,NY,E,5.00p
+6.5,"East Buffalo, N.Y.",0,NY,E,-
+13.0,"Lancaster, N.Y.",0,NY,E,5.18p[f]
+42.2,"East Bethany, N.Y.",0,NY,E,5.44p[f]
+46.1,"B. & O. Junction, N.Y.",1,NY,E,5.50p
+56.9,"Greigsville, N.Y.",0,NY,E,-
+60.4,"Leicester, N.Y.",0,NY,E,-
+63.5,"Mount Morris, N.Y.",1,NY,E,6.15p
+70.4,"Groveland, N.Y.",0,NY,E,6.25p
+77.7,"Dansville, N.Y.",1,NY,E,6.45p
+84.9,"Wayland, N.Y.",1,NY,E,7.02p
+90.8,"Atlanta, N.Y.",0,NY,E,7.09p
+95.2,"Cohocton, N.Y.",0,NY,E,7.18p
+103.0,"Avoca, N.Y.",1,NY,E,7.29p
+110.6,"Bath, N.Y.",1,NY,E,7.49p
+116.0,"Savona, N.Y.",1,NY,E,-
+120.5,"Campbell, N.Y.",0,NY,E,-
+129.5,"Corning, N.Y.",1,NY,E,8.15p
+147.5,"Elmira, N.Y.",1,NY,E,8.55p
+165.2,"Waverly, N.Y.",0,NY,E,9.18p
+175.5,"Nichols, N.Y.",0,NY,E,9.30p
+183.8,"Owego, N.Y.",1,NY,E,9.45p
+190.6,"Apalachin, N.Y.",0,NY,E,-
+196.5,"Vestal (Endicott), N.Y.",0,NY,E,10.08p
+201.8,"Johnson City, N.Y.",0,NY,E,-
+204.5,"Binghamton, N.Y.",1,NY,E,ar 10.23p / lv 10.59p
+218.7,"Hallstead, Pa.",0,NY,E,-
+224.6,"New Milford, Pa.",0,NY,E,-
+230.8,"Alford, Pa.",1,NY,E,-
+234.3,"Kingsley, Pa.",0,NY,E,-
+238.6,"Foster, Pa.",0,NY,E,-
+244.1,"Nicholson, Pa.",0,NY,E,-
+252.2,"Dalton, Pa.",0,NY,E,-
+255.7,"Clark's Summit, Pa.",0,NY,E,-
+263.1,"Scranton, Pa.",1,NY,E,ar 12.15a / lv 12.30a
+275.7,"Moscow, Pa.",0,NY,E,-
+283.3,"Gouldsboro, Pa.",0,NY,E,-
+288.6,"Tobyhanna, Pa.",0,NY,E,-
+293.6,"Pocono Summit, Pa.",0,NY,E,-
+295.9,"Mount Pocono, Pa.",0,NY,E,-
+301.6,"Cresco, Pa.",0,NY,E,-
+307.0,"Henryville, Pa.",0,NY,E,-
+314.6,"East Stroudsburg, Pa.",1,NY,E,2.25a
+319.0,"Delaware Water Gap, Pa.",1,NY,E,-
+331.4,"Blairstown, N.J.",0,NY,E,-
+335.5,"Johnsonburg, N.J.",0,NY,E,-
+338.6,"Greendell, N.J.",0,NY,E,-
+358.1,"Dover, N.J.",1,NY,E,3.25a
+360.6,"Rockaway, N.J.",1,NY,E,-
+367.0,"Boonton, N.J.",0,NY,E,-
+381.1,"Paterson, N.J.",1,NY,E,3.58a
+385.6,"Passaic, N.J.",1,NY,E,-
+388.7,"Kingsland, N.J.",0,NY,E,-
+396.2,"Hoboken, N.J.",1,NY,E,4.30a

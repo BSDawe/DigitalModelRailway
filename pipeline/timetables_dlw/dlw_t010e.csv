@@ -1,0 +1,27 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 10, Utica - Binghamton
+#train col=No1806 num=1806 dir=down days="daily" kind=passenger
+#train col=No1816 num=1816 dir=down days="daily" kind=passenger
+mile,station,principal,prov,tz,No1806,No1816
+192.7,"Utica, N.Y.",1,NY,E,9.25a,4.40p
+196.8,"New Hartford, N.Y.",0,NY,E,9.40a,4.55p
+200.5,"Chadwicks, N.Y.",0,NY,E,9.47a[f],5.02p
+202.0,"Sauquoit, N.Y.",0,NY,E,9.50a[f],5.06p
+204.0,"Clayville, N.Y.",0,NY,E,9.54a[f],5.11p
+206.3,"Richfield Junction, N.Y.",1,NY,E,10.01a,5.21p
+209.9,"Paris, N.Y.",0,NY,E,10.08a[f],5.30p[f]
+214.2,"Waterville, N.Y.",0,NY,E,10.15a,5.38p
+219.8,"North Brookfield, N.Y.",0,NY,E,10.26a,5.48p
+223.7,"Hubbardsville, N.Y.",0,NY,E,10.32a,5.54p
+227.9,"Poolville, N.Y.",0,NY,E,10.39a,6.01p
+230.4,"Earlville, N.Y.",1,NY,E,10.44a,6.06p
+235.5,"Sherburne, N.Y.",0,NY,E,10.54a,6.15p
+240.9,"Galena, N.Y.",0,NY,E,11.02a[f],6.24p[f]
+246.6,"Norwich, N.Y.",1,NY,E,11.12a,6.36p
+254.8,"Oxford, N.Y.",0,NY,E,11.24a,6.49p
+259.4,"Coventry, N.Y.",0,NY,E,-,6.56p[f]
+262.9,"Brisben, N.Y.",0,NY,E,-,-
+268.8,"Greene, N.Y.",0,NY,E,11.47a,7.13p
+276.8,"Chenango Forks, N.Y.",0,NY,E,12.00p,7.25p
+282.7,"Chenango Bridge, N.Y.",0,NY,E,12.07p,7.35p
+287.8,"Binghamton, N.Y.",1,NY,E,12.20p,7.50p

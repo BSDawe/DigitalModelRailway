@@ -1,0 +1,22 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 11, Scranton - Northumberland - Sunbury
+#train col=No1705 num=1705 dir=down days="daily" kind=passenger note="Sleeping car to Pittsburgh by the Pennsylvania No. 37 (Harrisburg 10.50 p.m.)."
+mile,station,principal,prov,tz,No1705
+134.1,"Scranton, Pa.",1,NY,E,5.40p
+137.7,"Taylor, Pa.",0,NY,E,5.48p
+141.0,"Old Forge, Pa.",0,NY,E,5.53p
+142.0,"Duryea, Pa.",0,NY,E,5.55p[f]
+145.0,"West Pittston, Pa.",0,NY,E,6.04p
+147.0,"Wyoming, Pa.",0,NY,E,6.08p
+150.6,"Luzerne, Pa.",0,NY,E,6.14p
+151.7,"Kingston, Pa.",1,NY,E,6.30p
+154.9,"Plymouth, Pa.",0,NY,E,6.37p
+158.4,"West Nanticoke, Pa.",0,NY,E,6.44p
+161.9,"Hunlock Creek, Pa.",0,NY,E,6.50p[f]
+167.5,"Shickshinny, Pa.",1,NY,E,6.58p
+178.4,"Berwick, Pa.",1,NY,E,7.35p
+191.0,"Bloomsburg, Pa.",1,NY,E,8.02p
+194.3,"Catawissa, Pa.",0,NY,E,8.12p
+202.7,"Danville, Pa.",1,NY,E,8.26p
+214.5,"Northumberland, Pa.",1,NY,E,8.59p
+216.4,"Sunbury, Pa.",1,NY,E,9.10p

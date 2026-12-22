@@ -1,0 +1,63 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 1 eastward, by the cut-off and Morristown
+#train col=No26 num=26 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="Merchants Express" note="Daily, except Sunday and holidays."
+#train col=No2 num=2 dir=down days="daily" kind=passenger name="Pocono Express" note="Diesel-powered. Sleeping car from Detroit."
+#train col=No22 num=22 dir=down days="Sat,Sun" kind=passenger name="Mountain Special" note="Saturday and Sunday only: first trip July 3, not July 4. Dining car and coaches."
+#train col=No6 num=6 dir=down days="daily" kind=passenger name="Lackawanna Limited" note="Diesel-powered."
+#train col=No24 num=24 dir=down days="Mon,Sun" kind=passenger name="The Twilight" note="Sundays; Monday July 5 instead of Sunday July 4."
+#train col=No8 num=8 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="The New Yorker" note="Diesel-powered."
+#train col=No8s num=8 dir=down days="Sat,Sun" kind=passenger name="The New Yorker" note="Diesel-powered. Cresco: Sunday and Monday mornings only, on notice."
+mile,station,principal,prov,tz,No26,No2,No22,No6,No24,No8,No8s
+1.0,"Buffalo, N.Y.",1,NY,E,,3.20a,,8.45a,,10.00p,10.00p
+6.5,"East Buffalo, N.Y.",0,NY,E,,-,,-,,-,-
+13.0,"Lancaster, N.Y.",0,NY,E,,-,,-,,-,-
+42.2,"East Bethany, N.Y.",0,NY,E,,-,,-,,-,-
+46.1,"B. & O. Junction, N.Y.",1,NY,E,,-,,-,,-,-
+56.9,"Greigsville, N.Y.",0,NY,E,,-,,-,,-,-
+60.4,"Leicester, N.Y.",0,NY,E,,-,,-,,-,-
+63.5,"Mount Morris, N.Y.",1,NY,E,,4.28a,,9.48a,,11.03p[f],11.03p[f]
+70.4,"Groveland, N.Y.",0,NY,E,,-,,-,,-,-
+77.7,"Dansville, N.Y.",1,NY,E,,4.49a,,10.06a,,11.20p[f],11.20p[f]
+84.9,"Wayland, N.Y.",1,NY,E,,-,,-,,-,-
+90.8,"Atlanta, N.Y.",0,NY,E,,-,,-,,-,-
+95.2,"Cohocton, N.Y.",0,NY,E,,-,,-,,-,-
+103.0,"Avoca, N.Y.",1,NY,E,,-,,-,,-,-
+110.6,"Bath, N.Y.",1,NY,E,,5.36a,,10.41a,,11.56p,11.56p
+116.0,"Savona, N.Y.",1,NY,E,,-,,-,,-,-
+120.5,"Campbell, N.Y.",0,NY,E,,-,,-,,-,-
+129.5,"Corning, N.Y.",1,NY,E,,6.01a,,11.03a,,12.15a,12.15a
+147.5,"Elmira, N.Y.",1,NY,E,,6.30a,,11.27a,,12.38a,12.38a
+165.2,"Waverly, N.Y.",0,NY,E,,6.50a,,11.47a,,12.58a,12.58a
+175.5,"Nichols, N.Y.",0,NY,E,,7.02a,,-,,-,-
+183.8,"Owego, N.Y.",1,NY,E,,7.21a,,12.10p,,-,-
+190.6,"Apalachin, N.Y.",0,NY,E,,7.32a,,-,,-,-
+196.5,"Vestal (Endicott), N.Y.",0,NY,E,,7.43a,,12.26p,,-,-
+201.8,"Johnson City, N.Y.",0,NY,E,,-,,-,,-,-
+204.5,"Binghamton, N.Y.",1,NY,E,,ar 7.56a / lv 8.06a,,ar 12.36p / lv 12.48p,,ar 1.38a / lv 1.45a,ar 1.38a / lv 1.45a
+218.7,"Hallstead, Pa.",0,NY,E,,8.21a,,-,,-,-
+224.6,"New Milford, Pa.",0,NY,E,,8.32a,,-,,-,-
+230.8,"Alford, Pa.",1,NY,E,,-,,-,,-,-
+234.3,"Kingsley, Pa.",0,NY,E,,-,,-,,-,-
+238.6,"Foster, Pa.",0,NY,E,,-,,-,,-,-
+244.1,"Nicholson, Pa.",0,NY,E,,-,,-,,-,-
+252.2,"Dalton, Pa.",0,NY,E,,-,,-,,-,-
+255.7,"Clark's Summit, Pa.",0,NY,E,,9.05a,,-,,-,-
+263.1,"Scranton, Pa.",1,NY,E,6.15a,ar 9.18a / lv 9.28a,1.30p,ar 1.50p / lv 2.00p,6.20p,ar 2.52a / lv 3.02a,ar 2.52a / lv 3.02a
+275.7,"Moscow, Pa.",0,NY,E,6.37a[o],9.51a,-,-,-,-,-
+283.3,"Gouldsboro, Pa.",0,NY,E,6.49a[o],10.05a,-,-,6.57p,-,-
+288.6,"Tobyhanna, Pa.",0,NY,E,6.56a,10.13a,-,-,7.05p,-,-
+293.6,"Pocono Summit, Pa.",0,NY,E,7.05a,10.21a,2.17p,2.44p[q],7.12p,-,-
+295.9,"Mount Pocono, Pa.",0,NY,E,7.10a,10.27a,2.23p,-,7.17p,-,-
+301.6,"Cresco, Pa.",0,NY,E,7.21a,10.39a,2.34p,2.56p,7.27p,-,4.01a[f]
+307.0,"Henryville, Pa.",0,NY,E,7.29a,-,-,-,7.36p[f],-,-
+314.6,"East Stroudsburg, Pa.",1,NY,E,7.42a,11.05a,3.04p,3.19p,7.53p,4.20a,4.20a
+319.0,"Delaware Water Gap, Pa.",1,NY,E,-,11.12a,3.12p,-,8.03p,-,-
+331.4,"Blairstown, N.J.",0,NY,E,8.04a[f],11.28a,3.27p,3.43p[f],8.20p,4.45a,4.45a
+335.5,"Johnsonburg, N.J.",0,NY,E,8.11a[f],-,-,-,8.26p[f],-,-
+338.6,"Greendell, N.J.",0,NY,E,-,-,-,-,-,-,-
+358.1,"Dover, N.J.",1,NY,E,8.37a,11.58a[a],4.00p[a],4.14p[a],8.56p[a],5.19a[a],5.19a[a]
+366.4,"Morristown, N.J.",1,NY,E,-,12.12p[u],-,-,-,-,-
+376.1,"Summit, N.J.",1,NY,E,-,12.25p[u],4.30p[a],4.39p[a],9.22p[a],5.50a[a],5.50a[a]
+385.6,"Brick Church, N.J.",0,NY,E,-,12.38p[a],4.43p[a],4.52p[a],9.34p[a],6.07a[a],6.07a[a]
+388.4,"Newark, N.J.",1,NY,E,9.20a[a],12.46p[a],4.51p[a],5.01p[a],9.40p[a],6.16a[a],6.16a[a]
+396.2,"Hoboken, N.J.",1,NY,E,9.35a,1.00p,5.05p,5.15p,9.55p,6.30a,6.30a

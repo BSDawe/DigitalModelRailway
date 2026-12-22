@@ -1,0 +1,27 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_gen.py (notes and signs there).
+# Table 8, Oswego - Syracuse - Binghamton
+#train col=No1906 num=1906 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="Buffet-lounge car."
+#train col=No1906s num=1906 dir=down days="Sun" kind=passenger note="Buffet-lounge car."
+#train col=No1910 num=1910 dir=down days="daily" kind=passenger note="Buffet-lounge car. Sleeping car to Philadelphia."
+mile,station,principal,prov,tz,No1906,No1906s,No1910
+192.7,"Oswego, N.Y.",1,NY,E,8.55a,8.55a,
+197.3,"Minetto, N.Y.",0,NY,E,9.05a,9.05a,
+203.8,"Fulton, N.Y.",0,NY,E,9.20a,9.20a,
+208.5,"South Granby, N.Y.",0,NY,E,9.28a[f],9.28a[f],
+211.1,"Lamson, N.Y.",0,NY,E,9.34a,9.34a,
+215.7,"Baldwinsville, N.Y.",0,NY,E,9.42a,9.42a,
+227.7,"Syracuse, N.Y.",1,NY,E,ar 10.05a / lv 10.20a,ar 10.05a / lv 10.20a,8.20p
+234.4,"Jamesville, N.Y.",0,NY,E,-,10.34a[f],8.34p[h]
+247.6,"Apulia, N.Y.",0,NY,E,-,-,8.55p[f]
+249.8,"Tully, N.Y.",0,NY,E,10.59a,10.59a,8.59p[f]
+261.5,"Homer, N.Y.",0,NY,E,11.14a,11.14a,9.15p[f]
+264.1,"Cortland, N.Y.",1,NY,E,11.23a,11.23a,9.25p
+267.7,"Blodgett Mills, N.Y.",0,NY,E,-,-,9.31p[h]
+274.0,"Messengerville, N.Y.",0,NY,E,-,-,9.38p[h]
+277.9,"Marathon, N.Y.",0,NY,E,11.42a,11.42a,9.44p
+280.9,"Killawog, N.Y.",0,NY,E,-,-,9.48p[h]
+284.5,"Lisle, N.Y.",0,NY,E,-,-,9.52p[h]
+286.7,"Whitney Point, N.Y.",0,NY,E,11.56a,11.56a,9.55p[h]
+296.1,"Chenango Forks, N.Y.",0,NY,E,-,-,10.06p[h]
+302.0,"Chenango Bridge, N.Y.",0,NY,E,-,-,10.13p[h]
+307.1,"Binghamton, N.Y.",1,NY,E,12.25p,12.25p,10.30p
