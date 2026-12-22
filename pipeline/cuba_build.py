@@ -19,7 +19,7 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800
 KM = {'timetables_cuba/gw_t001.csv', 'timetables_cuba/gw_t002.csv', 'timetables_cuba/crc_t_ponupo.csv'} | {f'timetables_cuba/hcr_t00{i}.csv' for i in range(1, 6)} \
-     | {f'timetables_cuba/crc_t00{i}.csv' for i in range(1, 9) if i != 6} | {f'timetables_cuba/cnr_t00{i}.csv' for i in range(1, 5)}         # tables printed in kilometres
+     | {f'timetables_cuba/crc_t{i:03d}.csv' for i in range(1, 12) if i != 6} | {f'timetables_cuba/cnr_t00{i}.csv' for i in range(1, 6)}         # tables printed in kilometres
 _load = ab_table.load
 def _load_km(fn):
     t = _load(fn)
@@ -50,7 +50,7 @@ HAND = {'Havana (Central Station), Cuba': (-82.355286, 23.129673),          # Ha
         'Woodin, Cuba': (-78.11253, 21.84942),        # the junction of the Florida branch at Esmeralda (OSM track; Claude)
         'Puerto Tarafa, Cuba': (-77.2458563, 21.5599627),   # OSM place Tarafa, at the port of Nuevitas (Claude)
         'Casa Blanca (Havana), Cuba': (-82.3448, 23.1424)}                  # OSM station Casablanca (Brendan's station export)          # the west end of the OSM Hershey line (Casablanca terminal; Claude, approximate)                          # the station yard on the Cienfuegos - Santa Clara line (Claude, approximate)
-ALIAS = {'melena': 'melena del sur', 'litoral sta cruz': 'santa cruz del sur', 'santiago de cuba': 'santiago de cuba', 'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
+ALIAS = {'cunagua': 'bolivia', 'melena': 'melena del sur', 'litoral sta cruz': 'santa cruz del sur', 'santiago de cuba': 'santiago de cuba', 'jaguey': 'jaguey grande', 'gabriel': 'el gabriel', 'san nicolas': 'san nicolas de bari', 'aguada': 'aguada de pasajeros', 'zulueta del sur': 'zulueta sur',
          'miranda': 'mella miranda', 's antonio rio blanco': 'san antonio de rio blanco', 'cristo': 'el cristo', 'cecilia': 'santa cecilia', 'union': 'union de reyes', 'sagua': 'sagua la grande', 'consolacion': 'consolacion del sur', 'salud': 'la salud', 'canas': 'las canas', 'mangas': 'paradero de mangas', 'sta cruz del norte': 'santa cruz del norte'}   # today's names
 # stations: Brendan's Overpass export of Cuban railway stations, current and former (6 Dec 2026): preferred to the place names
 _strip = lambda n: re.sub(r'\s+central$', '', re.sub(r'^(estacion( de)?( ferrocarriles?)?( de)?|apeadero( de)?|paradero( de)?|terminal( de)?)\s+', '', norm(n)))
@@ -146,6 +146,10 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
               force=[('La Maya, Cuba', 'Cristo, Cuba')],
               hand={'La Maya, Cuba': (-75.6475838, 20.1684214),   # OSM station La Maya, where Brendan's pieces meet
                     'Ponupo, Cuba': (-75.62757048624137, 20.15643194565814)}),   # Ponupo at the end of Brendan's trace (the Ponupo mine)
+         spec('crrh', 'CRR', 'crc_t009', (-78.0, -76.0, 20.6, 21.5), 'Cuba RR', 'Camaguey – Cacocum – Holguin', ['to Holguin', 'to Camaguey']),
+         spec('crrl', 'CRR', 'crc_t010', (-76.5, -75.6, 19.9, 21.0), 'Cuba RR', 'Holguin – Alto Cedro – San Luis – Santiago de Cuba', ['to Santiago', 'to Holguin']),
+         spec('crra', 'CRR', 'crc_t011', (-76.1, -75.6, 20.4, 20.9), 'Cuba RR', 'Alto Cedro – Antilla', ['to Antilla', 'to Alto Cedro'], force=[('Alto Cedro, Cuba', 'Antilla, Cuba')]),
+         spec('cnrc', 'CNR', 'cnr_t005', (-78.5, -78.2, 21.8, 22.2), 'Cuba Northern', 'Velasco – Cunagua', ['to Cunagua', 'to Velasco'], force=[('Velasco, Cuba', 'Cunagua, Cuba')]),
          spec('cnrm', 'CNR', 'cnr_t001', (-80.1, -77.0, 21.3, 22.7), 'Cuba Northern', 'Santa Clara – Moron – Puerto Tarafa', ['to Puerto Tarafa', 'to Santa Clara']),
          spec('cnrj', 'CNR', 'cnr_t002', (-79.0, -78.4, 21.5, 22.2), 'Cuba Northern', 'Moron – Ciego de Avila – Jucaro', ['to Jucaro', 'to Moron']),
          spec('cnrf', 'CNR', 'cnr_t003', (-78.5, -78.0, 21.4, 21.9), 'Cuba Northern', 'Woodin – Florida', ['to Florida', 'to Woodin']),

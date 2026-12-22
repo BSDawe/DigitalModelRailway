@@ -1,0 +1,7 @@
+# Union Pacific, Table 4 (Official Guide, May 1948, page 837; scans/og1948_up/up_p837_1 - _3.png): the National Parks Special, summer only (first trip from Chicago June 19, from Denver June 21), eastbound.
+# The column "16-2": No. 16 Denver 5.05 p.m. - La Salle 5.58 / 6.00 - North Platte 10.10 p.m., then No. 2 (on the map) North Platte 11.40 p.m. (Central time) - Omaha 4.35 a.m. - Chicago 2.35 p.m. MOUNTAIN TIME.
+#train col=No16 num=16 dir=down days="daily" kind=passenger name="National Parks Special" from="Denver" links="on to Omaha and Chicago in No. 2" note="National Parks Special, No. 16-2 (summer only): Denver 5.05 p.m. to North Platte, then in No. 2 to Omaha and Chicago."
+mile,station,principal,prov,tz,No16
+0,"Denver, Colo.",1,CO,M,lv 5.05p
+47,"La Salle, Colo.",1,CO,M,ar 5.58p / lv 6.00p
+279,"North Platte, Nebr.",1,NE,M,ar 10.10p

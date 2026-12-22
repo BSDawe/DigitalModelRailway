@@ -1,0 +1,8 @@
+# Soo Line, Table 6 (Official Guide, May 1948, page 1049; table dated May 18, 1947; scans/og1948_soo/p1049_t006.png): the St. Croix Falls section, Dresser - St. Croix Falls. CENTRAL TIME.
+# Printed between Dresser and Centuria with the daily-except-Sunday dagger: down "arr. St. Croix Falls 3.12", up "lve. St. Croix Falls 3.15". The page's signs do not call it a bus (Brendan, 22 Dec 2026).
+# One unnumbered train out and back, connecting with Nos. 62 and 63 at Dresser. The Dresser times are not printed: estimated (~; Claude), 17 minutes for 3.9 miles.
+#train col=a num= dir=down days="ex Sun" kind=passenger note="Soo Line, daily except Sunday: Dresser to St. Croix Falls 3.12 p.m., from No. 62 (Table 6, May 18, 1947). The time at Dresser is estimated."
+#train col=b num= dir=up days="ex Sun" kind=passenger note="Soo Line, daily except Sunday: St. Croix Falls 3.15 p.m. to Dresser, for No. 63 (Table 6, May 18, 1947). The time at Dresser is estimated."
+mile,station,principal,prov,tz,a,b
+55.0,"Dresser, Wis.",1,WI,C,lv ~2.55p,ar ~3.32p
+58.9,"St. Croix Falls, Wis.",1,WI,C,ar 3.12p,lv 3.15p

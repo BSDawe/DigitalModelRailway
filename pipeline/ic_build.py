@@ -117,11 +117,11 @@ ab_lines.EXT_GID = _GS(ab_lines.EXT_GID)
 TZ = ' Shown in Pacific Standard time, two hours earlier than the Central time printed.'
 PAGES = {'001': '653 - 654', '004': '655', '005': '656', '006': '656', '010': '656', '018': '657', '028': '658', '031': '659', '040': '660', '043': '660', '059': '662', '062': '662'}
 FORCE = {'ic_t040': (('Roxie, Miss.', 'Centreville, Miss.'),)}   # the Gloster line traces 37.9 weighted mi (abandoned-piece penalty) against 34.2 printed
-HOLD = {'ic_t040gcl'}
+HOLD = set()   # the Gulf Coast Lines trains (ic_t040gcl) are built since V461, ahead of the Gulf Coast Lines themselves
 # St. Louis - Carbondale trains go by the MacArthur Bridge to Valley Junction and onto the IC (Brendan, 17 Dec 2026); the printed East St. Louis (Relay Depot) stop, at the Eads
 # Bridge, is not on that route: placed by its printed mileage. Chicago - St. Louis trains (Table 18) go Madison - Litchfield & Madison - TRRA - Relay Depot - Eads Bridge.
 SLVIA = dict(via=(('East St. Louis (Relay Depot), Ill.', 'Valley Junction, Ill.', 1.3),), noplace=('East St. Louis (Relay Depot), Ill.',))
-EXTRA = {'ic_t004s': SLVIA, 'ic_t010': SLVIA}
+EXTRA = {'ic_t040gcl': dict(label='Gulf Coast Lines', long='Baton Rouge – New Orleans (Gulf Coast Lines over the Illinois Central)', short='IC Table 40 (Gulf Coast Lines)'), 'ic_t004s': SLVIA, 'ic_t010': SLVIA}
 def spec(stem):
     import ab_table
     fn = os.path.join('timetables_ic', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']

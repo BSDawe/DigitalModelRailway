@@ -4925,3 +4925,13 @@ SP system fixes from Brendan's review:
   - Stations stand exactly where they did (the route points either side of each are kept). The thin stretches of mixed-only lines are worked out in coarse.py, as they need the full routes. The single-file page keeps the full track.
   - Checked against Version 458 in the browser: 15,789 stations unmoved, owner and thin lengths the same on every line, eight zoomed-in pictures identical pixel for pixel. A few preset views (Cuba, Panama, Utah, Illinois) are framed up to 12 % differently.
   - First download 3.9 MB compressed (was 8.9); ready in 1.7 s on the test machine (12.6 before Version 459), 4 s with a phone's processor simulated (60). With the data tripled: 3.3 s and 11 s.
+
+## Version 461
+
+- Trains left out earlier and now added, after Brendan asked for other skipped branches like Flemington (22 Dec 2026):
+  - Soo Line: Dresser - St. Croix Falls (on_soo_t006f.csv, line onsoo006f), Table 6: one unnumbered train out and back, daily except Sunday, St. Croix Falls ar 3.12 / lv 3.15 p.m.; the Dresser times estimated (2.55, 3.32). On track (the branch was already in the Soo file).
+  - Union Pacific: the National Parks Special (up_t004w / up_t004e, lines upmw4w / upmw4e): No. 15 North Platte 1.40 a.m. - Denver 7.45 a.m. (after No. 1 from Chicago; the times between estimated from No. 53's) and No. 16 Denver 5.05 p.m. - North Platte 10.10 p.m. (for No. 2).
+  - Consolidated Railroads of Cuba (tools/cuba_conn_gen.py): Brendan's ruling of 8 Dec 2026 (unnumbered connecting trains) was filed for the next cuba_build and missed. Built: Camaguey - Cacocum - Holguin (crrh: Nos. 117, 118, the morning No. 108, ten Holguin connections), Holguin - Alto Cedro - Santiago (crrl: No. 78, the evening No. 108, the afternoon train, four San Luis - Santiago locals that had also been missed), Alto Cedro - Antilla (crra, twelve connections), Velasco - Cunagua (cnrc, four). Light figures A.M., bold P.M. Junction times not printed are estimated. Cunagua traces 20.1 mi against 13.0 printed (the branch leaves the main line west of Velasco in OSM).
+  - Gulf Coast Lines Nos. 34, 35, 37, 38 Baton Rouge - New Orleans over the Illinois Central (ict040gcl), held by Claude since V415: built on IC track in IC colour.
+- Scans reread for skipped branches (all the UP pages from 843 on, the Milwaukee Road tables and the NYC tables but the main-line, Harlem and Hudson commuter ones): nothing else missing; the unnumbered columns left out are buses by the pages' signs. No other line changed.
+- New tools: coverage.py (timetable files against the map), find_doubles.py (one train drawn twice: 473 pairs before handoffs).

@@ -64,7 +64,7 @@ GTW_PLACES = {'Detroit (Brush Street)': (-83.039757, 42.3285107), 'Milwaukee Jun
 SOO_PLACES = {'Menasha, Wis.': (-88.444683, 44.20615), 'Forest Park, Ill.': (-87.802566, 41.872959), 'Chicago (Grand Central Station), Ill.': (-87.634160, 41.874014), 'Owen, Wis.': (-90.563721, 44.950595), 'Duluth, Minn.': (-92.105929, 46.78084),
               'Spencer, Wis.': (-90.297082, 44.756712), 'Ashland, Wis.': (-90.886616, 46.586678), 'Chelsea, Wis.': (-90.306208, 45.296645),
               'Rib Lake, Wis.': (-90.203198, 45.318217), 'Mellen, Wis.': (-90.660857, 46.324936), 'Bessemer, Mich.': (-90.036345, 46.475012),
-              'Rhinelander, Wis.': (-89.416814, 45.640402), 'Gladstone, Mich.': (-87.032524, 45.844768), 'Dresser, Wis.': (-92.63117, 45.354904),
+              'Rhinelander, Wis.': (-89.416814, 45.640402), 'Gladstone, Mich.': (-87.032524, 45.844768), 'Dresser, Wis.': (-92.63117, 45.354904), 'St. Croix Falls, Wis.': (-92.639983, 45.410056),
               'Ladysmith, Wis.': (-91.104433, 45.46323), 'Argonne, Wis.': (-88.878192, 45.657936), 'Neenah, Wis.': (-88.467555, 44.187818),
               'Hankinson, N.D.': (-96.898352, 46.071315), 'Bismarck, N.D.': (-100.756155, 46.805575), 'Drake, N.D.': (-100.356396, 47.91715),
               'Sanish, N.D.': (-102.534504, 47.985114), 'Max, N.D.': (-101.299183, 47.818344), 'Prairie Junction, N.D.': (-101.896253, 47.990818),

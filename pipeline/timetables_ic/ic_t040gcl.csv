@@ -1,10 +1,10 @@
 # Gulf Coast Lines (Missouri Pacific) trains over the Illinois Central (Y&MV) between Baton Rouge and New Orleans, printed in IC Table 40 (Official Guide, May 1948, page 660).
-# HELD: not built until the Gulf Coast Lines come in (trackage rights: draw on IC track, IC colour). Signs: * daily; f flag stop; triangle (stops to receive for Opelousas and beyond)
+# Built V461 (Brendan, 22 Dec 2026): trackage rights, drawn on IC track in IC colour until the Gulf Coast Lines themselves come in; the trains run on to and from Houston, not drawn yet. Signs: * daily; f flag stop; triangle (stops to receive for Opelousas and beyond)
 # and crescent (discharge from Opelousas and beyond) mark the other Y&MV stations, untimed: not entered. No. 38 Reserve: psi (discharge from New Orleans).
-#train col=No35 num=35 dir=down days="daily" kind=passenger note="Gulf Coast Lines No. 35, (Houston -) Baton Rouge - New Orleans over the Y&MV."
-#train col=No37 num=37 dir=down days="daily" kind=passenger note="Gulf Coast Lines No. 37, (Houston -) Baton Rouge - New Orleans over the Y&MV."
-#train col=No34 num=34 dir=up days="daily" kind=passenger note="Gulf Coast Lines No. 34, New Orleans - Baton Rouge (- Houston) over the Y&MV."
-#train col=No38 num=38 dir=up days="daily" kind=passenger note="Gulf Coast Lines No. 38, New Orleans - Baton Rouge (- Houston) over the Y&MV."
+#train col=No35 num=35 dir=down days="daily" kind=passenger note="Gulf Coast Lines No. 35, from Houston: Baton Rouge - New Orleans over the Y&MV."
+#train col=No37 num=37 dir=down days="daily" kind=passenger note="Gulf Coast Lines No. 37, from Houston: Baton Rouge - New Orleans over the Y&MV."
+#train col=No34 num=34 dir=up days="daily" kind=passenger note="Gulf Coast Lines No. 34, New Orleans - Baton Rouge, for Houston over the Y&MV."
+#train col=No38 num=38 dir=up days="daily" kind=passenger note="Gulf Coast Lines No. 38, New Orleans - Baton Rouge, for Houston over the Y&MV."
 mile,station,principal,prov,tz,No35,No37,No34,No38
 369.2,"Baton Rouge, La.",1,LA,C,ar 5.00a / lv 5.10a,ar 4.45p / lv 4.55p,ar 10.20a / lv 10.30a,ar 11.55p / lv 12.05a
 416.2,"Lutcher, La.",0,LA,C,f6.08a,f5.55p,f9.15a,f10.51p

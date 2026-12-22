@@ -1,0 +1,12 @@
+# Union Pacific, Table 4 (Official Guide, May 1948, page 837; scans/og1948_up/up_p837_1 - _3.png): the National Parks Special, summer only (first trip from Chicago June 19, from Denver June 21), westbound.
+# The column "1-53" prints it with No. 53's times (Denver 9.00 a.m.); the note: "During Summer season, National Parks Special No. 16-2 eastbound and No. 1-15 westbound will be in service only during
+# Summer season beginning June 19 from Chicago. No. 15 will arrive Denver 7.45 a.m." So in July: No. 1 Chicago - North Platte (on the map), then No. 15 to Denver, arriving 7.45 a.m.
+# North Platte lve. 1.40 a.m. as printed in the column; the times between are estimated (~; Claude), No. 53's scaled to the 7.45 arrival. MOUNTAIN TIME. Miles from Omaha.
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="National Parks Special" to="Denver" links="from Chicago and Omaha in No. 1" note="National Parks Special, No. 1-15 (summer only): from Chicago in No. 1 to North Platte, then No. 15 to Denver, arriving 7.45 a.m. The times between are estimated."
+mile,station,principal,prov,tz,No15
+281,"North Platte, Nebr.",1,NE,M,lv 1.40a
+363,"Julesburg, Colo.",1,CO,M,~3.12a
+420,"Sterling, Colo.",1,CO,M,~4.34a
+461,"Fort Morgan, Colo.",1,CO,M,~5.25a
+513,"La Salle, Colo.",1,CO,M,~6.24a
+560,"Denver, Colo.",1,CO,M,ar 7.45a
