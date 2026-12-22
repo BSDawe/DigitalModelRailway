@@ -4986,3 +4986,8 @@ Hoboken Terminal at Brendan's point (40 44 05.57 N, 74 01 39.24 W).
 The New York, Susquehanna & Western's 800-number trains, Paterson City - Susquehanna Transfer (with the few that go on to Hawthorne and North Hawthorne or run short to Hackensack), are drawn as motor trains (Brendan, 22 December 2026). The Butler and
 Pavonia Terminal trains (900 numbers) are unchanged.
 The Lackawanna runs into Sunbury by trackage rights over the Pennsylvania: Brendan's trace (Sunbury - Whetham, traces/prr/), drawn as Pennsylvania track in place of the dashed line from Northumberland.
+
+## Version 469
+
+Lackawanna station points (Brendan, 22 December 2026): Northumberland is the Pennsylvania's station, at the end of the DL&W trace (the DL&W comes in facing west, so its Sunbury trains reverse there); Washington, N.J. at the diamond (40 45 30 N, 74 58 06 W);
+ferry slips at Barclay Street, Pier 15 (40 42 53.17 N, 74 01 02.12 W) and Christopher Street, Pier 44 (40 43 59.06 N, 74 00 50.34 W). The D.&H. and DL&W stations at Binghamton and Scranton are separate (confirmed).

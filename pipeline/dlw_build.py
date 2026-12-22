@@ -15,8 +15,8 @@ G = json.load(open(os.path.join(HERE, 'traces', 'dlw', 'dlw.geojson')))['feature
 PT = {'Hoboken': (-74.027567, 40.734881), 'Newark': (-74.17190, 40.74750), 'Brick Church': (-74.21900, 40.76560), 'Summit': (-74.35770, 40.71670), 'Morristown': (-74.47420, 40.79750), 'Dover': (-74.55560, 40.88350),
       'Boonton': (-74.40770, 40.90360), 'Netcong': (-74.70760, 40.89790), 'Hackettstown': (-74.83470, 40.85190), 'Delaware': (-75.057929, 40.882120), 'Portland': (-75.09400, 40.92100), 'East Stroudsburg': (-75.18050, 40.99900),
       'Scranton': (-75.65770, 41.40820), 'Binghamton': (-75.91080, 42.10320), 'Elmira': (-76.80300, 42.09400), 'Buffalo': (-78.877172, 42.873842), 'Syracuse': (-76.15400, 43.04650), 'Oswego': (-76.51500, 43.45400),
-      'Montclair': (-74.213947, 40.812330), 'Roseville Avenue': (-74.19083, 40.75461), 'Gladstone': (-74.666802, 40.720595), 'Denville': (-74.48340, 40.88379), 'Washington': (-74.97930, 40.75840), 'Newton': (-74.74800, 41.05400), 'Branchville': (-74.748699, 41.147430),
-      'Utica': (-75.223268, 43.104864), 'Kingston': (-75.89600, 41.26400), 'Northumberland': (-76.79600, 40.89000), 'Sunbury': (-76.79480, 40.86220)}
+      'Montclair': (-74.213947, 40.812330), 'Roseville Avenue': (-74.19083, 40.75461), 'Gladstone': (-74.666802, 40.720595), 'Denville': (-74.48340, 40.88379), 'Washington': (-74.968333, 40.758333), 'Newton': (-74.74800, 41.05400), 'Branchville': (-74.748699, 41.147430),
+      'Utica': (-75.223268, 43.104864), 'Kingston': (-75.89600, 41.26400), 'Northumberland': (-76.796800, 40.887220), 'Sunbury': (-76.79480, 40.86220)}
 GID = {'Buffalo': 'PORT_BUFFALO_LACKAWANNA_DEPOT', 'Utica': 'NYC_UTICA_N_Y'}
 base = lambda n: re.sub(r', (N\.J\.|Pa\.|N\.Y\.)$', '', n)
 ab_lines.EXT_PLACE['dlw'] = lambda name, own=None: (*PT[base(name)], 'hand', 1500) if base(name) in PT else None

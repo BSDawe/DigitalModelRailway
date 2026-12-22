@@ -1,6 +1,6 @@
 """The Lackawanna's Hudson ferries, Hoboken - Barclay Street and Christopher Street, New York (DL&W Ferry): the boats printed with the trains (Tables 3, 4, 6, 17; Official Guide, tables dated April 25,
 1948; page 151 for the weekday afternoon boats from New York), drawn as little boats like the N.Y.C.'s and the Erie's. To Hoboken: leaves New York at the printed time; from Hoboken: reaches New York at the
-printed time. Crossing 12 minutes from Barclay Street, 9 from Christopher Street (Claude). Only the boats printed: others ran between them. Course straight, slips approximate (Claude). Eastern standard time as printed.
+printed time. Crossing 12 minutes from Barclay Street, 9 from Christopher Street (Claude). Only the boats printed: others ran between them. Course straight, slips at Brendan's points (Barclay Street Pier 15, Christopher Street Pier 44). Eastern standard time as printed.
 Days as in tools/dlw_sub_gen.py: July 5 runs the Sunday service. Run after dlw_build."""
 import csv, json, math, os, sys
 import ab_table
@@ -25,7 +25,7 @@ S 7.25 8.25 9.25 10.25 11.25 12.25 13.40 13.55 15.25 16.25 17.25 17.25 18.10 18.
 CF = """M 0.55 2.25; A 1.25; X 5.40 6.28 6.52 7.02 7.10 7.25 7.55 8.05 8.10 8.20 8.40 9.00 9.17 9.25 9.45 9.58 10.10 10.28 10.35 11.00 11.10 11.25 11.45 12.10 12.32 12.40 13.34 13.40 13.55 14.12 14.30 14.45 15.16 15.34 15.40 16.32 16.40 17.02 17.46
 17.58 18.10 18.58 19.34 19.46 19.58 20.34 20.45 21.10 21.34 22.18 22.40 23.02 23.25 23.55 24.25; T 7.10 7.17 7.32 7.40 7.47 7.55 8.20 8.27 9.10 18.46; K 7.25 7.45
 S 7.34 8.46 9.34 10.22 10.46 11.34 12.28 13.42 13.55 15.28 16.16 16.28 17.16 17.28 18.06 18.16 19.28 19.42 20.40 21.28 22.40 23.25"""
-SL = {'b': ('New York (Barclay Street ferry)', (-74.0140, 40.7148), 'PORT_NEW_YORK_BARCLAY_ST_DLW', 'Barclay Street', 720), 'c': ('New York (Christopher Street ferry)', (-74.0113, 40.7328), 'PORT_NEW_YORK_CHRISTOPHER_ST_DLW', 'Christopher Street', 540)}
+SL = {'b': ('New York (Barclay Street ferry)', (-74.017256, 40.714769), 'PORT_NEW_YORK_BARCLAY_ST_DLW', 'Barclay Street', 720), 'c': ('New York (Christopher Street ferry)', (-74.013983, 40.733072), 'PORT_NEW_YORK_CHRISTOPHER_ST_DLW', 'Christopher Street', 540)}
 sec = lambda h: int(h.split('.')[0]) * 3600 + int(h.split('.')[1]) * 60
 svc = lambda days: 'W_' + ''.join(map(str, ab_table.weekdays(days)))
 def hm(x): x %= 86400; return f"{(x // 3600 - 1) % 12 + 1}.{x % 3600 // 60:02d} {'a.m.' if x % 86400 < 43200 else 'p.m.'}"
@@ -33,7 +33,7 @@ NEW = []
 for sl, d, T in (('b', 0, BT), ('b', 1, BF), ('c', 0, CT), ('c', 1, CF)):
     SLIP = SL[sl]; CROSS = SLIP[4]
     pts = [SLIP[1], (JC['lon'], JC['lat'])][::1 if d == 0 else -1]; n = math.dist(fwd(*pts[0]), fwd(*pts[1])); r = [[*pts[0], 0.0], [*pts[1], round(n, 1)]]
-    slip = dict(name=SLIP[0], lon=SLIP[1][0], lat=SLIP[1][1], principal=True, gid=SLIP[2], note='Delaware, Lackawanna & Western ferry slip, foot of ' + SLIP[3] + ', Manhattan (Claude, approximate)')
+    slip = dict(name=SLIP[0], lon=SLIP[1][0], lat=SLIP[1][1], principal=True, gid=SLIP[2], note='Delaware, Lackawanna & Western ferry slip, foot of ' + SLIP[3] + ', Manhattan (Brendan)')
     jc = {x: JC[x] for x in ('name', 'lon', 'lat', 'principal', 'gid', 'note') if x in JC}
     jc['name'] = 'Hoboken'
     st = [dict(s, chain=(0.0 if i == 0 else r[-1][2]), mile=round((0.0 if i == 0 else n) / MI, 1), kml='', xy=[s['lon'], s['lat']]) for i, s in enumerate([slip, jc][::1 if d == 0 else -1])]

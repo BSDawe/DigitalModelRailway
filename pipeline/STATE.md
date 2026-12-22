@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 468). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 469). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -432,6 +432,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 469: Lackawanna points: Northumberland (PRR station), Washington, N.J., the Barclay and Christopher Street slips.
 - 468: NYS&W Paterson City - Susquehanna Transfer trains (800 numbers) drawn as motor trains. DL&W into Sunbury on Pennsylvania track (Brendan's trace).
 - 467: the Lackawanna suburban service (Boonton line, Sussex Branch, Montclair, Morristown, Gladstone; 367 electric motor trains) and the Hoboken ferries; Hoboken Terminal at Brendan's point.
 - 466: the Delaware, Lackawanna & Western main line and branches (dlw_build): Hoboken - Buffalo, Binghamton - Oswego and Utica, Scranton - Sunbury. Suburban tables next.
@@ -517,7 +518,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 377: the St. Johnsbury and Lake Champlain (B&M subsidiary, B&M colour) and the Belfast & Moosehead Lake.
 - 376: B&A labelled BAR (not the Baltimore & Annapolis); its column mixed trains separate.
 - 375: B&A train names (The Aroostook Flyer, The Potatoland Special); #train name= honoured by ab_lines.
-- 371: URH Guines trains back on the direct line (miles as printed, by Rincon).
 
 ## After each version
 
