@@ -4863,3 +4863,8 @@ SP system fixes from Brendan's review:
 
 - Ferries run by railway companies are named for the railway (Brendan, 21 Dec 2026): "NYC Ferry" (West Shore, Cortlandt Street and West 42d Street), "SP Ferry" (Oakland Pier - San Francisco), "Erie Ferry" and "GTW Ferry" (Muskegon - Milwaukee car ferries) in the panel, the lists and the landings' boards, in place of "Steamer".
 - The West Shore ferries are in the New York Central's colour; they had the Southern Pacific ferry's.
+
+## Version 453
+
+- Boats are headed by the ship's name wherever it is on file (Brendan, 21 Dec 2026): Milwaukee Clipper, Put-in-Bay, the Clarke and Lower St. Lawrence ships, and the river ferries Cite des Trois-Rivieres and Laviolette. "Steamer" stays the default for unnamed boats of non-railway companies and for railways' long-distance boats.
+- Boats entered from railway-style tables without a number were headed "Train"; now the ship's name or "Steamer".

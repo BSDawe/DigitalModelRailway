@@ -108,9 +108,6 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
-## Boats headed "Steamer"
-- [ ] Ships whose names are on file but whose panel is still headed "Steamer" (the name is in the trip's vessel, not its num): Milwaukee Clipper, Put-in-Bay, Clarke and Lower St. Lawrence ships. Unnamed non-railway boats too: C. & B. Line, Arnold Transit, Hudson River Day Line, Catalina, Isle of Pines, Prescott & Ogdensburg ferry. Ask Brendan.
-
 ## New York, Susquehanna & Western (V450)
 - The Erie's green (#2a7f62) and the Susquehanna's amber are Claude's picks. The Chambers Street slip's point is approximate (Claude). The Erie trace on file runs Rutherford Jct. - Pavonia (traces/erie/), ready for the Erie's own trains.
 - [ ] No. 934 (Sundays; holidays): the additional table prints Paterson City 9.00 between Riverside 8.58 and Paterson (Broadway) 9.03, too quick for a run in and out. Read as No. 934 direct, with a separate car from Paterson City joining it at Broadway (unnumbered on Sunday; No. 844 on Monday 5 July, whose times from Broadway are the same as No. 934's). Brendan to confirm.

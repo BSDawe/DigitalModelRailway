@@ -377,7 +377,7 @@ function buildTrip(t) {
   const mainline = !!t.mainline;
   const local = !mainline && (rk !== 'main' || t.svc.startsWith('CP'));
   const kind = t.kind || (local ? 'c' : t.svc === 'DAILY' ? (t.dir === 0 ? 'e' : 'w') : 's');
-  const name = t.water ? (t.num || 'Steamer') : mainline ? (/^[A-Z]\.[A-Z]\./.test(t.num || '') ? t.num : /^(Mixed|Train|Car)$/.test(t.num || '') ? t.num : `No. ${t.num || t.id}`) : local ? `Car ${hm(t.stops[0][2]).txt}` : t.svc === 'DAILY' ? `No. ${t.id}` : (t.svc === 'FRI' ? 'Fri. Market' : 'Sat. Special');
+  const name = t.water ? ((t.num !== 'Train' && t.num) || t.vessel || 'Steamer') : mainline ? (/^[A-Z]\.[A-Z]\./.test(t.num || '') ? t.num : /^(Mixed|Train|Car)$/.test(t.num || '') ? t.num : `No. ${t.num || t.id}`) : local ? `Car ${hm(t.stops[0][2]).txt}` : t.svc === 'DAILY' ? `No. ${t.id}` : (t.svc === 'FRI' ? 'Fri. Market' : 'Sat. Special');
   const short = t.water ? (t.vessel || '') : mainline ? (t.num === 'Mixed' ? 'M' : (t.num === 'Train' || t.num === 'Car') ? '' : t.num || t.id) : local ? '' : t.svc === 'DAILY' ? t.id : (t.svc === 'FRI' ? 'F' : 'S');
   const ev = [];
   const st = local ? t.stops.filter(r => r[3] === 1) : t.stops; // local cars pass flag stops without stopping
