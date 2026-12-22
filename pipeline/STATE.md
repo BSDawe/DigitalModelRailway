@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 19 December 2026 (Version 447). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 19 December 2026 (Version 448). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -109,7 +109,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `asab_build` | asab (Atlanta & St. Andrews Bay, Panama City - Dothan) | – | asab_build.py, timetables_asab/asab_t001.csv, traces/asab/asab.geojson (tools/asab_import.py) |
 | `cofg_build` | cofg (Central of Georgia, Dothan - Atlanta: the through Pullman) | asab_build (Dothan) | cofg_build.py, timetables_cofg/cofg_t001.csv, traces/cofg/cofg.geojson (tools/cofg_import.py) |
 | `bm_build` | bm (Boston & Maine: Guide Tables 6, 7, 8, 11, 12, 14, 17) | on_build (shared stations, Troy - Albany track) | bm_build.py, timetables_bm/bm_t*.csv (tools/bm_gen.py from timetables_bm/t*.py), traces/bm/bm.geojson (tools/bm_import.py) |
-| `lv_build` | lv_t001w/e, lv_t001wm/em (the Maple Leaf, New York - Buffalo; change at Depew for the CN), lv_t001r/re, lv_t002/e, lv_t003/e, lv_t005/e (Lehigh Valley: Guide Tables 1, 2, 3, 5, April 25, 1948) | on_build (shared stations, the CN Maple Leaf route Suspension Bridge - Buffalo) | lv_build.py, timetables_lv/lv_t*.csv (tools/lv_gen.py from timetables_lv/t*.py), traces/maritimes/lv.geojson, nec.geojson (PRR into Penn Station), traces/lv/brendan_hunter_connection.json (own prr), traces/lv/brendan_rochester_court_st.json |
+| `lv_build` | lv_t001w/e, lv_t001wm/em (the Maple Leaf, New York - Buffalo; change at Depew for the CN), lv_t001r/re, lv_t001f/fe (Flemington Branch, CSVs written directly), lv_t002/e, lv_t003/e, lv_t005/e (Lehigh Valley: Guide Tables 1, 2, 3, 5, April 25, 1948) | on_build (shared stations, the CN Maple Leaf route Suspension Bridge - Buffalo) | lv_build.py, timetables_lv/lv_t*.csv (tools/lv_gen.py from timetables_lv/t*.py), traces/maritimes/lv.geojson, nec.geojson (PRR into Penn Station), traces/lv/brendan_hunter_connection.json (own prr), traces/lv/brendan_rochester_court_st.json |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -411,6 +411,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 448: LV Flemington Branch (Table 1's Flemington rows as unnumbered trains; no bus sign, Brendan).
 - 447: LV station points (Slatington, Tunkhannock, Towanda, Rochester Court St.), Spencer by mileage, Wilkes-Barre - Pittston on the main line (Brendan).
 - 446: LV Maple Leaf ends at Buffalo, Depew a change of trains to the CN (no handoff); Hillside at Brendan's point; the Clark spur out of the LV track.
 - 445: Allentown L.V. station at Brendan's point.
@@ -496,7 +497,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 347: Sun-Tan Special panel reads "Sundays and Holiday Mondays".
 - 346: Key A Poplar St. at Brendan's point.
 - 345: Key System stops at Brendan's points, his reroutes, one 32nd St.
-- 344: Key System transbay trains A, B, C, E, F (WRM timetables; key_build.py).
 
 ## After each version
 

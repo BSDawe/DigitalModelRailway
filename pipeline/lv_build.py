@@ -56,7 +56,8 @@ HANDPT = {'Newark (Pennsylvania Station), N.J.': (-74.1644, 40.7347),   # Newark
           'Rochester Junction, N.Y.': (-77.59383, 42.98352), 'Rochester, N.Y.': (-77.608231, 43.153447),
           'Van Etten, N.Y.': (-76.55363, 42.19616),
           'Allentown, Pa.': (-75.4643, 40.6040), 'Hillside, N.J.': (-74.217000, 40.696711),
-          'Towanda, Pa.': (-76.442208, 41.783400), 'Slatington, Pa.': (-75.6048, 40.7524), 'Tunkhannock, Pa.': (-75.949921, 41.536667)}   # Brendan's points (21 Dec 2026); Rochester Court Street too   # Allentown, Hillside: Brendan's points (21 Dec 2026)   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
+          'Towanda, Pa.': (-76.442208, 41.783400), 'Slatington, Pa.': (-75.6048, 40.7524), 'Tunkhannock, Pa.': (-75.949921, 41.536667),
+          'Flemington, N.J.': (-74.8611, 40.5142)}   # the end of the Flemington Branch (Claude)   # Brendan's points (21 Dec 2026); Rochester Court Street too   # Allentown, Hillside: Brendan's points (21 Dec 2026)   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in SHARE and SHARE[name] in MAP: q = MAP[SHARE[name]]; return (q[0], q[1], 'hand', 400)
@@ -107,6 +108,7 @@ LINES = [('t001w', 'New York – Bethlehem – Wilkes-Barre – Ithaca – Genev
          ('t001r', 'Rochester Junction – Rochester', 'to Rochester'), ('t001re', 'Rochester – Rochester Junction', 'to Rochester Junction'),
          ('t002', 'Lehighton – Mauch Chunk – Hazleton (Hazleton Branch)', 'to Hazleton'), ('t002e', 'Hazleton – Mauch Chunk – Lehighton (Hazleton Branch)', 'to Lehighton'),
          ('t003', 'Ithaca – Auburn (Auburn and Ithaca Branch)', 'to Auburn'), ('t003e', 'Auburn – Ithaca (Auburn and Ithaca Branch)', 'to Ithaca'),
+         ('t001f', 'Flemington – Flemington Junction (Flemington Branch)', 'to Flemington Junction'), ('t001fe', 'Flemington Junction – Flemington (Flemington Branch)', 'to Flemington'),
          ('t005', 'East Ithaca – Cortland – Canastota (Cortland Branch)', 'to Canastota'), ('t005e', 'Canastota – Cortland – East Ithaca (Cortland Branch)', 'to East Ithaca')]
 SRC = 'Lehigh Valley, Official Guide, May 1948 (tables dated April 25, 1948)'
 SPECS = [dict(key='lv_' + stem, rail='lv', graph='sk:lv', legs=[dict(csv=os.path.join('timetables_lv', 'lv_' + stem + '.csv'))], dirs=[d, d], short='LV', label='Lehigh Valley',

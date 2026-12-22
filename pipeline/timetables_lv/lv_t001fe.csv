@@ -1,0 +1,19 @@
+# Lehigh Valley, Official Guide, May 1948, Table 1 (April 25, 1948; Brendan's images, private repo scans/og1948_lv/): the Flemington Junction - Flemington rows (mile 52.7),
+# printed in the main-line train columns (westward "Arr. / Lve. Flemington" under Nos. 25, 21, 9, 31, 23, 29, 39, 7; eastward under Nos. 24, 28, 26, 20, 4, 8). No sign
+# marks them as buses (Brendan, 21 Dec 2026): entered as unnumbered L.V. trains on the Flemington Branch, one out-and-back per printed pair (the same pair appears in
+# both tables: 9.55 / 10.12, 4.06 / 4.26, 6.12 / 6.40). Times at Flemington Junction (~) are estimated: 7 minutes for the 1.7 miles, meeting the main-line trains.
+# Days: dagger ex Sun; section Sun; * daily; k Sat; z Tue. - Sat. this week (eastward z; westward prints the 4.06 with another sign). Westward No. 29 prints 5.35 / 5.53
+# (ex Sun), eastward No. 4 5.33 / 5.50 (z): read as one run, 5.35 / 5.53 ex Sun (Claude).
+#train col=F1 num=Train dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with Nos. 25 and 24 at Flemington Junction; Junction time estimated."
+#train col=F2 num=Train dir=down days="Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 21 at Flemington Junction; Junction time estimated."
+#train col=F3 num=Train dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 28 at Flemington Junction; Junction time estimated."
+#train col=F4 num=Train dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 9 at Flemington Junction; Junction time estimated."
+#train col=F5 num=Train dir=down days="Sat" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 31 at Flemington Junction; Junction time estimated."
+#train col=F6 num=Train dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with Nos. 23 and 26 at Flemington Junction; Junction time estimated."
+#train col=F7 num=Train dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with Nos. 29 and 4 at Flemington Junction; Junction time estimated."
+#train col=F8 num=Train dir=down days="Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with Nos. 20 and 39 at Flemington Junction; Junction time estimated."
+#train col=F9 num=Train dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 8 at Flemington Junction; Junction time estimated."
+#train col=F10 num=Train dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 1, April 25, 1948). Flemington Branch, connecting with No. 7 at Flemington Junction; Junction time estimated."
+mile,station,principal,prov,tz,F1,F2,F3,F4,F5,F6,F7,F8,F9,F10
+0,"Flemington Junction, N.J.",1,NJ,E,lv ~8.05a,lv ~9.01a,lv ~10.05a,lv ~11.06a,lv ~1.29p,lv ~4.19p,lv ~5.46p,lv ~6.32p,lv ~6.47p,lv ~7.33p
+1.7,"Flemington, N.J.",1,NJ,E,ar 8.12a,ar 9.08a,ar 10.12a,ar 11.13a,ar 1.36p,ar 4.26p,ar 5.53p,ar 6.40p,ar 6.54p,ar 7.40p

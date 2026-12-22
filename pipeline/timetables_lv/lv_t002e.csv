@@ -2,8 +2,8 @@
 # EASTERN STANDARD TIME. Signs: * daily; dagger ex Sun; section Sun only; k Sat only; i Sun only (except July 4); x Mon only; paragraph daily except Mon;
 # check-mark daily except Sat, Sun and May 31, July 5, Sept. 6 (Tue. - Fri. this week); z daily except Sun and May 31, July 5, Sept. 6 (Tue. - Sat.); Psi runs Sun and
 # May 31, July 5, Sept. 6 (Sun., Mon.); f flag; n, h, g, r, y, p, c, d, b, e, j, l, m, q stop conditions (stops). Not entered: the H&M rapid transit (Hudson Terminal,
-# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington), the Flemington Junction - Flemington connections,
-# No. 53 and No. 52 (last trips May 28 / 29).
+# Exchange Place, Journal Square), Reading and B&O connections (Philadelphia, Wilmington, Baltimore, Washington),
+# No. 53 and No. 52 (last trips May 28 / 29). The Flemington rows: lv_t001f, lv_t001fe.
 # Table 2, Hazleton Branch, Hazleton - Ashmore - Weatherly - Mauch Chunk - Lehighton. No. 210: on Sundays and July 5 through coaches to Philadelphia and New York.
 #train col=208 num=208 dir=down days="ex Sun" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."
 #train col=228 num=228 dir=down days="daily" kind=passenger note="Lehigh Valley; Official Guide, May 1948 (Table 2, April 25, 1948)."

@@ -4829,3 +4829,11 @@ SP system fixes from Brendan's review:
   - Spencer is placed by printed mileage.
   - Four ties made by tools/mar_import_lv.py are left out (lv_build _DROP). The North Towanda tie (not in the file) is one. The other three were between the branches north of Wilkes-Barre; without them, Wilkes-Barre trains run to Pittston on "Wilkes-Barre existing".
   - The main line now traces 451.6 mi against 447.6 printed (was 458.8). Still longer than printed: Newark Penn - Hillside (the print looks short), and Interlaken - Romulus - Geneva (the print is shorter than the straight line).
+
+## Version 448
+
+- Lehigh Valley Flemington Branch (Brendan, 21 Dec 2026: the explanation of signs marks nothing there as a bus). Table 1's "Arr. / Lve. Flemington" rows (mile 52.7) are entered as unnumbered L.V. trains between Flemington Junction and Flemington: ten out-and-back runs, each meeting the main-line trains in its column (lv_t001f, lv_t001fe, written by hand).
+  - The Junction times are estimated (7 minutes for the 1.7 miles).
+  - Pairs printed in both tables are entered once.
+  - Westward 5.35 / 5.53 and eastward 5.33 / 5.50 are read as one run.
+  - Flemington station is at the end of the branch.

@@ -110,7 +110,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## Lehigh Valley (V444)
 - Interlaken - Romulus - Geneva: 23.4 mi on track, 20.4 printed. Brendan checked Geneva (close); the print is shorter than the straight line Interlaken - Geneva (about 22 mi), so the printed miles look wrong there: keep as printed.
-- Flemington connections (Table 1 notes) left out (connections are not drawn).
+- Flemington Branch (V448): Junction times estimated (7 min); westward No. 29's 5.35 / 5.53 (ex Sun) and eastward No. 4's 5.33 / 5.50 (Tue. - Sat.) read as one run, 5.35 / 5.53 ex Sun; the westward 4.06 sign unclear (z used, Tue. - Sat.).
 - Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Van Etten; Lansing, Etna and Spencer by printed mileage (Brendan's points since: Allentown, Hillside, Slatington, Tunkhannock, Towanda, Rochester Court St.). Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
 - Forced traces longer than printed: Newark Penn - Hillside 3.9 mi on track by the Hunter connection (printed 2.7; Hillside at Brendan's point, so the print looks short), Romulus - Geneva 11.5 (9.5), Van Etten - Spencer, East Ithaca - Freeville.
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
