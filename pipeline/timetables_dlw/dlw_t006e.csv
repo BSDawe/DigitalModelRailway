@@ -1,0 +1,114 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Table 6 eastward
+#train col=No614 num=614 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No616 num=616 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No618 num=618 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No620 num=620 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No622 num=622 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=PS756a num= dir=down days="Mon,Sun" kind=motor
+#train col=PS856a num= dir=down days="Mon,Sun" kind=motor
+#train col=PS1206p num= dir=down days="Mon,Sun" kind=motor
+#train col=PS156p num= dir=down days="Mon,Sun" kind=motor
+#train col=PS256p num= dir=down days="Mon,Sun" kind=motor
+#train col=No638 num=638 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No640 num=640 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No642 num=642 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=PS558p num= dir=down days="Mon,Sun" kind=motor
+#train col=PS658p num= dir=down days="Mon,Sun" kind=motor
+#train col=PS858p num= dir=down days="Mon,Sun" kind=motor
+#train col=PS958p num= dir=down days="Mon,Sun" kind=motor
+#train col=No600 num=600 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No502 num=502 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No602 num=602 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No602k num=602 dir=down days="Sat" kind=motor
+#train col=No504 num=504 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No604 num=604 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No506 num=506 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No606 num=606 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No508 num=508 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No608 num=608 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No608k num=608 dir=down days="Sat" kind=motor
+#train col=No510 num=510 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No610 num=610 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No612 num=612 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No512 num=512 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No624 num=624 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No626 num=626 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No626k num=626 dir=down days="Sat" kind=motor
+#train col=No630 num=630 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No630k num=630 dir=down days="Sat" kind=motor
+#train col=No632 num=632 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No634 num=634 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No636 num=636 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No644 num=644 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No646 num=646 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=U115 num= dir=down days="Mon,Sun" kind=motor
+#train col=U116 num= dir=down days="Mon,Sun" kind=motor
+#train col=U117 num= dir=down days="Mon,Sun" kind=motor
+#train col=U118 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U119 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U120 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U121 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U122 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U123 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U124 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U125 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U126 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U127 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U128 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U129 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U130 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U131 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U132 num= dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U133 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U134 num= dir=down days="Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U135 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U136 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U137 num= dir=down days="Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U138 num= dir=down days="Tue,Wed,Thu,Fri" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U139 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U140 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U141 num= dir=down days="Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U142 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U143 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U144 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U145 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U146 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U147 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U148 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U149 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U150 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U151 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U152 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U153 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U154 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U155 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U156 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U157 num= dir=down days="Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U158 num= dir=down days="Sat" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U159 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U160 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U161 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U162 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains."
+mile,station,principal,prov,tz,No614,No616,No618,No620,No622,PS756a,PS856a,PS1206p,PS156p,PS256p,No638,No640,No642,PS558p,PS658p,PS858p,PS958p,No600,No502,No602,No602k,No504,No604,No506,No606,No508,No608,No608k,No510,No610,No612,No512,No624,No626,No626k,No630,No630k,No632,No634,No636,No644,No646,U115,U116,U117,U118,U119,U120,U121,U122,U123,U124,U125,U126,U127,U128,U129,U130,U131,U132,U133,U134,U135,U136,U137,U138,U139,U140,U141,U142,U143,U144,U145,U146,U147,U148,U149,U150,U151,U152,U153,U154,U155,U156,U157,U158,U159,U160,U161,U162
+1.0,"Dover, N.J.",1,NY,E,8.56a,9.56a,10.56a,12.06p,12.56p,7.56a,8.56a,12.06p,1.56p,2.56p,6.58p,7.58p,8.58p,5.58p,6.58p,8.58p,9.58p,4.06a,,5.22a,5.22a,,6.00a,,6.27a,,6.46a,6.46a,,7.18a,7.57a,,2.00p,3.04p,3.04p,3.35p,3.35p,4.25p,5.23p,5.56p,10.00p,10.58p,3.51p,4.38p,7.58p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4.57a,5.51a,5.54a,6.24a,6.56a,9.56a,10.56a,12.56p
+2.8,"Denville, N.J.",0,NY,E,9.02a,10.02a,11.02a,12.12p,1.02p,8.02a,9.02a,12.12p,2.02p,3.02p,7.04p,8.04p,9.04p,6.04p,7.04p,9.04p,10.04p,4.12a,,5.28a,5.28a,,6.06a,,6.33a,,6.52a,6.52a,,7.24a,8.03a,,2.07p,3.10p,3.10p,3.41p,3.41p,4.31p,5.29p,6.02p,10.06p,11.04p,3.57p,4.44p,8.04p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,~5.03a,~5.57a,~6.00a,~6.30a,~7.02a,~10.02a,~11.02a,~1.02p
+7.1,"Morris Plains, N.J.",0,NY,E,9.10a,10.10a,11.10a,12.20p,1.10p,8.10a,9.10a,12.20p,2.10p,3.10p,7.11p,8.11p,9.11p,6.11p,7.11p,9.11p,10.11p,4.19a,,5.35a,5.35a,,6.14a,,6.41a,,6.59a,6.59a,7.17a,7.32a,8.11a,,2.13p,3.18p,3.18p,3.48p,3.48p,4.38p,5.36p,6.10p,10.13p,11.11p,4.05p,4.51p,8.11p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.18a,2.26a,11.40p,~5.11a,~6.05a,~6.08a,~6.38a,~7.10a,~10.10a,~11.10a,~1.10p
+9.3,"Morristown, N.J.",1,NY,E,9.14a,10.14a,11.14a,12.24p,1.14p,8.14a,9.14a,12.24p,2.14p,3.14p,7.15p,8.15p,9.15p,6.15p,7.15p,9.15p,10.15p,4.23a,5.09a,5.39a,5.39a,6.02a,6.18a,6.35a,6.45a,6.50a,7.03a,7.03a,7.21a,7.36a,8.15a,8.44a,2.19p,3.22p,3.22p,3.52p,3.52p,4.42p,5.40p,6.14p,10.17p,11.15p,4.10p,4.55p,8.15p,,,,,,,,,,,,,,,,,,,,,,,,,,9.44a,10.44a,11.44a,12.44p,1.44p,2.44p,5.14p,6.45p,7.45p,~2.22a,~2.30a,~11.44p,~5.15a,~6.09a,~6.12a,~6.42a,~7.14a,~10.14a,~11.14a,~1.14p
+11.4,"Convent, N.J.",0,NY,E,9.17a,10.17a,11.17a,12.27p,1.17p,8.17a,9.17a,12.27p,2.17p,3.17p,7.18p,8.18p,9.18p,6.18p,7.18p,9.18p,10.18p,4.26a,5.12a[f],5.42a,5.42a,6.05a[f],6.21a,6.38a,-,6.53a,7.06a,7.06a,7.24a,7.39a,8.18a,8.47a,2.22p,3.25p,3.25p,3.55p,3.55p,4.45p,5.43p,6.17p,10.20p[f],11.18p[f],4.12p,4.58p,8.18p,,,,,,,,,,,,,,,,,,,,,,,,,,~9.47a,~10.47a,~11.47a,~12.47p,~1.47p,~2.47p,~5.17p,~6.48p,~7.48p,~2.25a,~2.33a,~11.47p,~5.18a,~6.12a,~6.15a,~6.45a,~7.17a,~10.17a,~11.17a,~1.17p
+13.6,"Madison, N.J.",0,NY,E,9.20a,10.20a,11.20a,12.30p,1.20p,8.20a,9.20a,12.30p,2.20p,3.20p,7.21p,8.21p,9.21p,6.21p,7.21p,9.21p,10.21p,4.30a,5.15a,5.45a,5.45a,6.09a,6.25a,6.42a,6.51a,6.57a,7.10a,7.10a,7.28a,7.43a,8.21a,8.50a,2.26p,3.29p,3.29p,3.59p,3.59p,4.48p,5.46p,6.20p,10.23p,11.21p,4.15p,5.01p,8.21p,,,,,,,,,,,,,,,,,,,,,,,,,,~9.50a,~10.50a,~11.50a,~12.50p,~1.50p,~2.50p,~5.20p,~6.51p,~7.51p,~2.28a,~2.36a,~11.50p,~5.21a,~6.15a,~6.18a,~6.48a,~7.20a,~10.20a,~11.20a,~1.20p
+15.6,"Chatham, N.J.",0,NY,E,9.24a,10.24a,11.24a,12.34p,1.24p,8.24a,9.24a,12.34p,2.24p,3.24p,7.25p,8.25p,9.25p,6.25p,7.25p,9.25p,10.25p,4.34a,5.19a,5.49a,5.49a,6.13a,6.29a,6.46a,-,7.01a,7.14a,7.14a,-,7.47a,8.25a,8.54a,2.30p,3.33p,3.33p,4.02p,4.02p,4.52p,5.50p,6.24p,10.26p,11.25p,4.19p,5.05p,8.25p,,,,,,,,,,,,,,,,,,,,,,,,,,~9.54a,~10.54a,~11.54a,~12.54p,~1.54p,~2.54p,~5.24p,~6.55p,~7.55p,~2.32a,~2.40a,~11.54p,~5.25a,~6.19a,~6.22a,~6.52a,~7.24a,~10.24a,~11.24a,~1.24p
+19.0,"Summit, N.J.",1,NY,E,9.30a,10.30a,11.30a,12.40p,1.30p,8.30a,9.30a,12.40p,2.30p,3.30p,7.31p,8.31p,9.31p,6.31p,7.31p,9.31p,10.31p,4.40a,5.25a,5.58a,5.58a,6.19a,-,6.52a,-,7.07a,7.20a,7.20a,7.36a,7.53a,8.30a,9.00a,2.36p,3.41p,3.41p,4.08p,4.08p,4.58p,5.56p,6.30p,10.32p,11.31p,4.25p,5.11p,8.31p,,,,,,,,,,,,,,,12.50a,6.36a,6.40a,7.01a,7.15a,7.21a,7.25a,8.00a,8.31a,7.01p,9.01p,~10.00a,~11.00a,~12.00p,~1.00p,~2.00p,~3.00p,~5.30p,~7.01p,~8.01p,~2.38a,~2.46a,~12.00a,~5.31a,~6.25a,~6.28a,~6.58a,~7.30a,~10.30a,~11.30a,~1.30p
+21.3,"Short Hills, N.J.",0,NY,E,9.34a,10.34a,11.34a,12.44p,1.34p,8.34a,9.34a,12.44p,2.34p,3.34p,7.35p,8.35p,9.35p,6.35p,7.35p,9.35p,10.35p,4.44a,5.29a,6.02a,6.02a,6.23a,-,6.56a,-,-,-,-,-,7.57a,-,9.04a,2.40p,3.45p,3.45p,4.15p,4.15p,5.02p,6.00p,6.34p,10.36p,11.35p,4.29p,5.15p,8.35p,,,,,,,,,,,,,,,~12.54a,~6.40a,~6.44a,~7.05a,~7.19a,~7.25a,~7.29a,~8.04a,~8.35a,~7.05p,~9.05p,~10.04a,~11.04a,~12.04p,~1.04p,~2.04p,~3.04p,~5.34p,~7.05p,~8.05p,~2.42a,~2.50a,~12.04a,~5.35a,~6.29a,~6.32a,~7.02a,~7.34a,~10.34a,~11.34a,~1.34p
+22.3,"Millburn, N.J.",0,NY,E,9.36a,10.36a,11.36a,12.46p,1.36p,8.36a,9.36a,12.46p,2.36p,3.36p,7.37p,8.37p,9.37p,6.37p,7.37p,9.37p,10.37p,4.46a,5.31a,6.04a,6.04a,6.25a,-,-,7.05a,-,-,-,-,-,-,9.06a,2.42p,3.47p,3.47p,4.18p,4.18p,5.04p,6.02p,6.36p,10.38p,11.37p,4.31p,5.17p,8.37p,,,,,,,,,,,,,6.45a,7.45a,~12.56a,~6.42a,~6.46a,~7.07a,~7.21a,~7.27a,~7.31a,~8.06a,~8.37a,~7.07p,~9.07p,~10.06a,~11.06a,~12.06p,~1.06p,~2.06p,~3.06p,~5.36p,~7.07p,~8.07p,~2.44a,~2.52a,~12.06a,~5.37a,~6.31a,~6.34a,~7.04a,~7.36a,~10.36a,~11.36a,~1.36p
+23.9,"Maplewood, N.J.",0,NY,E,9.39a,10.39a,11.39a,12.49p,1.39p,8.39a,9.39a,12.49p,2.39p,3.39p,7.40p,8.40p,9.40p,6.40p,7.40p,9.40p,10.40p,4.49a,5.34a,6.07a,6.07a,6.28a,-,-,-,7.15a,-,7.28a,-,-,-,9.09a,2.45p,3.50p,3.50p,4.21p,4.21p,5.07p,6.05p,6.39p,10.41p,11.40p,4.34p,5.20p,8.40p,,,,,,,,,,,,6.59a,~6.48a,~7.48a,~12.59a,~6.45a,~6.49a,~7.10a,~7.24a,~7.30a,~7.34a,~8.09a,~8.40a,~7.10p,~9.10p,~10.09a,~11.09a,~12.09p,~1.09p,~2.09p,~3.09p,~5.39p,~7.10p,~8.10p,~2.47a,~2.55a,~12.09a,~5.40a,~6.34a,~6.37a,~7.07a,~7.39a,~10.39a,~11.39a,~1.39p
+25.2,"South Orange, N.J.",1,NY,E,9.42a,10.42a,11.42a,12.52p,1.42p,8.42a,9.42a,12.52p,2.42p,3.42p,7.43p,8.43p,9.43p,6.43p,7.43p,9.43p,10.43p,4.52a,5.36a,6.09a,6.09a,6.31a,-,-,-,-,-,-,-,-,-,9.12a,2.48p,3.52p,3.52p,4.24p,4.24p,5.10p,6.08p,6.42p,10.44p,11.43p,4.37p,5.23p,8.43p,,,5.10a,6.15a,6.41a,6.47a,7.22a,7.29a,3.58p,4.29p,5.14p,~7.02a,~6.51a,~7.51a,~1.02a,~6.48a,~6.52a,~7.13a,~7.27a,~7.33a,~7.37a,~8.12a,~8.43a,~7.13p,~9.13p,~10.12a,~11.12a,~12.12p,~1.12p,~2.12p,~3.12p,~5.42p,~7.13p,~8.13p,~2.50a,~2.58a,~12.12a,~5.43a,~6.37a,~6.40a,~7.10a,~7.42a,~10.42a,~11.42a,~1.42p
+26.0,"Mountain Station, N.J.",0,NY,E,9.44a,10.44a,11.44a,12.54p,1.44p,8.44a,9.44a,12.54p,2.44p,3.44p,7.45p,8.45p,9.45p,6.45p,7.45p,9.45p,10.45p,4.54a,5.38a,-,6.11a,-,-,-,-,-,-,-,-,-,-,9.14a,2.50p,-,3.53p,-,4.25p,-,6.10p,6.44p,10.46p,11.45p,4.39p,5.25p,8.45p,,,~5.12a,~6.17a,~6.43a,~6.49a,~7.24a,~7.31a,~4.00p,~4.31p,~5.16p,~7.04a,~6.53a,~7.53a,~1.04a,~6.50a,~6.54a,~7.15a,~7.29a,~7.35a,~7.39a,~8.14a,~8.45a,~7.15p,~9.15p,~10.14a,~11.14a,~12.14p,~1.14p,~2.14p,~3.14p,~5.44p,~7.15p,~8.15p,~2.52a,~3.00a,~12.14a,~5.45a,~6.39a,~6.42a,~7.12a,~7.44a,~10.44a,~11.44a,~1.44p
+26.9,"Highland Avenue, N.J.",0,NY,E,9.46a,10.46a,11.46a,12.56p,1.46p,8.46a,9.46a,12.56p,2.46p,3.46p,7.47p,8.47p,9.47p,6.47p,7.47p,9.47p,10.47p,4.56a,5.40a,-,6.12a,6.34a,-,-,-,-,-,-,-,-,-,9.16a,2.52p,-,3.54p,4.27p,4.27p,-,6.12p,6.46p,10.48p,11.47p,4.41p,5.27p,8.47p,,,~5.14a,~6.19a,~6.45a,~6.51a,~7.26a,~7.33a,~4.02p,~4.33p,~5.18p,~7.06a,~6.55a,~7.55a,~1.06a,~6.52a,~6.56a,~7.17a,~7.31a,~7.37a,~7.41a,~8.16a,~8.47a,~7.17p,~9.17p,~10.16a,~11.16a,~12.16p,~1.16p,~2.16p,~3.16p,~5.46p,~7.17p,~8.17p,~2.54a,~3.02a,~12.16a,~5.47a,~6.41a,~6.44a,~7.14a,~7.46a,~10.46a,~11.46a,~1.46p
+27.6,"Orange, N.J.",1,NY,E,9.48a,10.48a,11.48a,12.58p,1.48p,8.48a,9.48a,12.58p,2.48p,3.48p,7.49p,8.49p,9.49p,6.49p,7.49p,9.49p,10.49p,4.58a,5.42a,6.13a,6.13a,-,-,-,-,-,-,-,-,-,-,9.18a,2.55p,3.56p,3.56p,-,4.28p,-,6.14p,6.48p,10.50p,11.49p,4.43p,5.29p,8.49p,6.42a,7.10a,~5.16a,~6.21a,~6.47a,~6.53a,~7.28a,~7.35a,~4.04p,~4.35p,~5.20p,~7.08a,~6.57a,~7.57a,~1.08a,~6.54a,~6.58a,~7.19a,~7.33a,~7.39a,~7.43a,~8.18a,~8.49a,~7.19p,~9.19p,~10.18a,~11.18a,~12.18p,~1.18p,~2.18p,~3.18p,~5.48p,~7.19p,~8.19p,~2.56a,~3.04a,~12.18a,~5.49a,~6.43a,~6.46a,~7.16a,~7.48a,~10.48a,~11.48a,~1.48p
+28.5,"Brick Church, N.J.",0,NY,E,9.50a,10.50a,11.50a,1.00p,1.50p,8.50a,9.50a,1.00p,2.50p,3.50p,7.51p,8.51p,9.51p,6.51p,7.51p,9.51p,10.51p,5.00a,5.44a,6.15a,6.15a,-,-,-,-,-,-,-,-,-,-,9.20a,2.57p,3.58p,3.58p,-,4.29p,-,6.16p,6.50p,10.52p,11.51p,4.45p,5.31p,8.51p,~6.44a,~7.12a,~5.18a,~6.23a,~6.49a,~6.55a,~7.30a,~7.37a,~4.06p,~4.37p,~5.22p,~7.10a,~6.59a,~7.59a,~1.10a,~6.56a,~7.00a,~7.21a,~7.35a,~7.41a,~7.45a,~8.20a,~8.51a,~7.21p,~9.21p,~10.20a,~11.20a,~12.20p,~1.20p,~2.20p,~3.20p,~5.50p,~7.21p,~8.21p,~2.58a,~3.06a,~12.20a,~5.51a,~6.45a,~6.48a,~7.18a,~7.50a,~10.50a,~11.50a,~1.50p
+29.1,"East Orange, N.J.",0,NY,E,9.52a,10.52a,11.52a,1.02p,1.52p,8.52a,9.52a,1.02p,2.52p,3.52p,7.53p,8.53p,9.53p,6.53p,7.53p,9.53p,10.53p,5.02a,5.46a,6.17a,6.17a,-,-,-,-,-,-,-,-,-,-,9.22a,3.00p,-,3.59p,-,4.30p,-,6.18p,6.52p,10.54p,11.53p,4.47p,5.33p,8.53p,~6.46a,~7.14a,~5.20a,~6.25a,~6.51a,~6.57a,~7.32a,~7.39a,~4.08p,~4.39p,~5.24p,~7.12a,~7.01a,~8.01a,~1.12a,~6.58a,~7.02a,~7.23a,~7.37a,~7.43a,~7.47a,~8.22a,~8.53a,~7.23p,~9.23p,~10.22a,~11.22a,~12.22p,~1.22p,~2.22p,~3.22p,~5.52p,~7.23p,~8.23p,~3.00a,~3.08a,~12.22a,~5.53a,~6.47a,~6.50a,~7.20a,~7.52a,~10.52a,~11.52a,~1.52p
+29.5,"Grove Street, N.J.",0,NY,E,9.53a,10.53a,11.53a,1.03p,1.53p,8.53a,9.53a,1.03p,2.53p,3.53p,7.54p,8.54p,9.54p,6.54p,7.54p,9.54p,10.54p,5.03a,5.48a,6.19a,6.19a,-,-,-,-,-,-,-,-,-,-,9.23a,3.01p,-,4.00p,-,4.31p,-,6.20p,6.53p,10.55p,11.54p,4.48p,5.34p,8.54p,~6.47a,~7.15a,~5.21a,~6.26a,~6.52a,~6.58a,~7.33a,~7.40a,~4.09p,~4.40p,~5.25p,~7.13a,~7.02a,~8.02a,~1.13a,~6.59a,~7.03a,~7.24a,~7.38a,~7.44a,~7.48a,~8.23a,~8.54a,~7.24p,~9.24p,~10.23a,~11.23a,~12.23p,~1.23p,~2.23p,~3.23p,~5.53p,~7.24p,~8.24p,~3.01a,~3.09a,~12.23a,~5.54a,~6.48a,~6.51a,~7.21a,~7.53a,~10.53a,~11.53a,~1.53p
+30.1,"Roseville Avenue, N.J.",0,NY,E,9.55a,10.55a,11.55a,1.05p,1.55p,8.55a,9.55a,1.05p,2.55p,3.55p,7.56p,8.56p,9.56p,6.56p,7.56p,9.56p,10.56p,5.05a,-,6.21a,6.21a,-,-,-,-,-,-,-,-,-,-,9.25a,3.03p,-,4.01p,-,4.32p,-,6.22p,6.55p,10.57p,11.56p,4.50p,5.36p,8.56p,~6.49a,~7.17a,~5.23a,~6.28a,~6.54a,~7.00a,~7.35a,~7.42a,~4.11p,~4.42p,~5.27p,~7.15a,~7.04a,~8.04a,~1.15a,~7.01a,~7.05a,~7.26a,~7.40a,~7.46a,~7.50a,~8.25a,~8.56a,~7.26p,~9.26p,~10.25a,~11.25a,~12.25p,~1.25p,~2.25p,~3.25p,~5.55p,~7.26p,~8.26p,~3.03a,~3.11a,~12.25a,~5.56a,~6.50a,~6.53a,~7.23a,~7.55a,~10.55a,~11.55a,~1.55p
+31.3,"Newark, N.J.",1,NY,E,9.58a,10.58a,11.58a,1.08p,1.58p,8.58a,9.58a,1.08p,2.58p,3.58p,7.59p,8.59p,9.59p,6.59p,7.59p,9.59p,10.59p,5.08a,5.51a,6.24a,6.24a,6.41a,6.50a,7.10a,7.17a,7.26a,7.39a,7.39a,-,8.10a,8.47a,9.28a,3.06p,4.03p,4.03p,4.34p,4.34p,5.19p,6.25p,6.58p,11.00p,11.59p,4.53p,5.39p,9.00p,~6.52a,~7.20a,~5.26a,~6.31a,~6.57a,~7.03a,~7.38a,~7.45a,~4.14p,~4.45p,~5.30p,~7.18a,~7.07a,~8.07a,~1.18a,~7.04a,~7.08a,~7.29a,~7.43a,~7.49a,~7.53a,~8.28a,~8.59a,~7.29p,~9.29p,~10.28a,~11.28a,~12.28p,~1.28p,~2.28p,~3.28p,~5.58p,~7.29p,~8.29p,~3.06a,~3.14a,~12.28a,~5.59a,~6.53a,~6.56a,~7.26a,~7.58a,~10.58a,~11.58a,~1.58p
+39.1,"Hoboken, N.J.",1,NY,E,10.11a,11.11a,12.11p,1.21p,2.11p,9.11a,10.11a,1.21p,3.11p,4.11p,8.11p,9.11p,10.11p,7.11p,8.11p,10.11p,11.11p,5.21a,6.05a,6.37a,6.37a,6.55a,7.04a,7.24a,7.30a,7.38a,7.52a,7.52a,8.03a,8.23a,9.01a,9.41a,3.20p,4.16p,4.16p,4.48p,4.48p,5.31p,6.38p,7.11p,11.12p,12.11a,5.06p,5.52p,9.12p,~7.05a,~7.33a,~5.39a,~6.44a,~7.10a,~7.16a,~7.51a,~7.58a,~4.27p,~4.58p,~5.43p,~7.31a,~7.20a,~8.20a,~1.31a,~7.17a,~7.21a,~7.42a,~7.56a,~8.02a,~8.06a,~8.41a,~9.12a,~7.42p,~9.42p,~10.41a,~11.41a,~12.41p,~1.41p,~2.41p,~3.41p,~6.11p,~7.42p,~8.42p,~3.19a,~3.27a,~12.41a,~6.12a,~7.06a,~7.09a,~7.39a,~8.11a,~11.11a,~12.11p,~2.11p

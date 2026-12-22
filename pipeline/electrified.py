@@ -33,7 +33,8 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('nh_t012o', 'NH_NORWALK_AND_SOUTH_NORWALK_CONN', 'NH_DANBURY_CONN'),      # the New Haven's Danbury and New Canaan branches (Claude, 21 Dec 2026)
     ('nh_t014o', 'NH_STAMFORD_CONN', 'NH_NEW_CANAAN_CONN'),
     ('oncn051v', 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'CN_WASHINGTON_UNION_D_C'),
-    ('dlw_t001wm', None, 'DLW_DOVER_N_J'),                            # D.L.&W. suburban electrification: Hoboken - Dover by Morristown (Brendan, 22 Dec 2026; the Montclair and Gladstone branches with their tables)
+    ('dlw_t001wm', None, 'DLW_DOVER_N_J'),                            # D.L.&W. suburban electrification: Hoboken - Dover by Morristown (Brendan, 22 Dec 2026), Montclair and Gladstone
+    ('dlw_t004w', None, None), ('dlw_t017w', None, None),
     ('oncn090s', 'CN_SARNIA', 'CN_PORT_HURON_TUNNEL_MICH'),
     ('onmc006', 'NYC_DETROIT_MICH', 'NYC_WINDSOR'),
     ('gn_main', 'GN_SKYKOMISH', 'GN_WENATCHEE'),

@@ -1,0 +1,33 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Tables 6 and 16 westward, Hoboken - Morristown - Branchville
+#train col=No1009 num=1009 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1105 num=1105 dir=down days="Mon,Sun" kind=passenger
+mile,station,principal,prov,tz,No1009,No1105
+1.0,"Hoboken, N.J.",1,NY,E,3.05a,3.30a
+8.8,"Newark, N.J.",1,NY,E,3.29a,3.44a
+10.0,"Roseville Avenue, N.J.",0,NY,E,3.34a,3.49a
+10.6,"Grove Street, N.J.",0,NY,E,-,-
+11.0,"East Orange, N.J.",0,NY,E,3.42a,3.53a
+11.6,"Brick Church, N.J.",0,NY,E,-,-
+12.5,"Orange, N.J.",1,NY,E,3.51a,3.58a
+13.2,"Highland Avenue, N.J.",0,NY,E,-,-
+14.1,"Mountain Station, N.J.",0,NY,E,-,-
+14.9,"South Orange, N.J.",1,NY,E,3.58a,4.03a
+16.2,"Maplewood, N.J.",0,NY,E,4.04a,4.07a
+17.8,"Millburn, N.J.",0,NY,E,-,-
+18.8,"Short Hills, N.J.",0,NY,E,-,-
+21.1,"Summit, N.J.",1,NY,E,4.21a,4.16a
+24.5,"Chatham, N.J.",0,NY,E,4.27a,4.22a
+26.5,"Madison, N.J.",0,NY,E,4.33a,4.27a
+28.7,"Convent, N.J.",0,NY,E,-,-
+30.8,"Morristown, N.J.",1,NY,E,4.48a,4.35a
+33.0,"Morris Plains, N.J.",0,NY,E,4.54a,4.40a
+37.3,"Denville, N.J.",0,NY,E,5.03a,4.48a
+39.1,"Dover, N.J.",1,NY,E,5.18a,4.56a
+41.1,"Wharton, N.J.",0,NY,E,5.24a,5.01a
+46.4,"Lake Hopatcong, N.J.",0,NY,E,5.34a,5.09a
+49.0,"Netcong, N.J.",1,NY,E,5.51a,5.26a
+56.2,"Andover, N.J.",0,NY,E,6.17a,5.39a
+61.1,"Newton, N.J.",1,NY,E,6.39a,5.51a
+65.7,"Lafayette, N.J.",0,NY,E,6.48a[f],6.00a[f]
+70.5,"Branchville, N.J.",1,NY,E,7.13a,6.34a

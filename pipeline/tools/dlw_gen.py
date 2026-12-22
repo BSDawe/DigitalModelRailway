@@ -91,7 +91,7 @@ def write(fn, title, rows, trains, rev=False, src=SRC):
     seen = [r for r in rows if any(r[0] in t['d'] for t in trains)]; i0, i1 = rows.index(seen[0]), rows.index(seen[-1]); R = rows[i0:i1 + 1]
     for t in trains: assert not set(t['d']) - {r[0] for r in R}, (t['num'], set(t['d']) - {r[0] for r in R})
     if rev: top = R[-1][1] + R[0][1]; R = [(n, round(top - m, 1), b) for n, m, b in R[::-1]]
-    O = [f'# {src} Written by tools/{os.path.basename(__file__) if fn.startswith("dlw_t0") else "dlw_sub_gen.py"} (notes and signs there).', '# ' + title]
+    O = [f'# {src} Written by tools/{os.path.basename(__file__) if __name__ == "__main__" else "dlw_sub_gen.py"} (notes and signs there).', '# ' + title]
     for t in trains: O.append(f'#train col={t["col"]} num={t["num"]} dir=down days="{t["days"]}" kind={t["kind"]}' + (f' name="{t["name"]}"' if t['name'] else '') + (f' note="{t["note"].strip()}"' if t['note'] else ''))
     O.append('mile,station,principal,prov,tz,' + ','.join(t['col'] for t in trains))
     for n, m, b in R: O.append(','.join([str(m), f'"{n}, {state(n)}"', str(b), 'NY', 'E'] + [cell(t['d'][n]) if n in t['d'] else ('-' if on(t, n, R) else '') for t in trains]))

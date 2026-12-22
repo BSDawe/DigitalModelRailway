@@ -1610,6 +1610,15 @@
       ]
     },
     {
+      "name": "dlw_ferry_build",
+      "script": "dlw_ferry_build.py",
+      "needs": [
+        "dlw_build"
+      ],
+      "inputs": [],
+      "input_globs": []
+    },
+    {
       "name": "nysw_build",
       "script": "nysw_build.py",
       "needs": [

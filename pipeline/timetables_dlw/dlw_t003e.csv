@@ -1,0 +1,44 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Table 3 eastward
+#train col=No1006 num=1006 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1008 num=1008 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1010 num=1010 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1012 num=1012 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=No1012k num=1012 dir=down days="Sat" kind=passenger
+#train col=No1014 num=1014 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=No1016 num=1016 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=No1018 num=1018 dir=down days="Sat" kind=passenger
+#train col=U12 num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1026 num=1026 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1030 num=1030 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1036 num=1036 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1044 num=1044 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1054 num=1054 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1056 num=1056 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1062 num=1062 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1104 num=1104 dir=down days="Mon,Sun" kind=passenger
+#train col=No1106 num=1106 dir=down days="Mon,Sun" kind=passenger
+#train col=No1112 num=1112 dir=down days="Mon,Sun" kind=passenger
+#train col=No1116 num=1116 dir=down days="Mon,Sun" kind=passenger
+#train col=No1118 num=1118 dir=down days="Mon,Sun" kind=passenger
+#train col=No1124 num=1124 dir=down days="Mon,Sun" kind=passenger
+#train col=No1126 num=1126 dir=down days="Mon,Sun" kind=passenger
+#train col=U13 num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U14 num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Additional train: only its first time is printed; the others are estimated from the local trains."
+#train col=U15 num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Additional train: only its first time is printed; the others are estimated from the local trains."
+mile,station,principal,prov,tz,No1006,No1008,No1010,No1012,No1012k,No1014,No1016,No1018,U12,No1026,No1030,No1036,No1044,No1054,No1056,No1062,No1104,No1106,No1112,No1116,No1118,No1124,No1126,U13,U14,U15
+1.0,"Washington, N.J.",1,NY,E,,,,,,,5.25a,5.25a,,,10.00a,,,3.25p,,9.40p,,7.50a,,,,3.40p,,,,
+10.8,"Hackettstown, N.J.",0,NY,E,,,,,,,5.44a,5.44a,,,10.17a,,,3.44p,,9.54p,,8.07a,,,,3.56p,,,,
+19.6,"Netcong, N.J.",1,NY,E,,,,,,,6.00a,6.00a,6.07a,,10.33a,,,4.02p,,10.08p,,8.24a,,,,4.14p,5.50p,,,
+22.2,"Lake Hopatcong, N.J.",0,NY,E,,,,,,,6.09a,6.09a,6.17a,,10.40a,,,4.08p,,10.13p,,8.30a,,,,4.20p,5.57p,,,
+27.5,"Wharton, N.J.",0,NY,E,,,,,,,6.16a[f],-,6.27a[f],,10.47a,,,4.15p,,-,,-,,,,4.29p[f],-,,,
+29.5,"Dover, N.J.",1,NY,E,4.35a,,5.30a,5.47a,5.47a,5.55a,6.22a,6.22a,~6.33a,8.00a,10.53a,12.35p,2.50p,4.22p,6.10p,10.25p,5.47a,8.45a,10.53a,12.30p,2.40p,4.35p,6.10p,,,
+32.0,"Rockaway, N.J.",0,NY,E,4.41a,,5.38a,5.53a,5.53a,6.03a,-,-,,-,-,12.41p,2.57p,-,-,-,5.53a,8.51a,10.59a,-,2.46p,4.42p,-,,,
+33.7,"Denville, N.J.",0,NY,E,4.51a,,5.49a,6.03a,6.03a,6.16a,-,-,,8.07a,-,12.51p,3.07p,4.29p,6.17p,10.32p,6.03a,9.01a,11.09a,12.36p,2.56p,4.51p,6.17p,,,
+36.4,"Mountain Lakes, N.J.",0,NY,E,4.56a,,5.54a,6.08a,6.08a,6.21a,6.33a,6.33a,,8.12a,11.03a,12.56p,3.11p,4.33p,6.22p,10.36p[f],6.08a,9.06a,11.13a,12.41p,3.01p,4.56p,6.23p,,,
+38.4,"Boonton, N.J.",1,NY,E,5.00a,,5.57a,6.12a,6.12a,6.25a,6.37a,6.37a,,8.16a,11.07a,1.03p,3.21p,4.39p,6.26p,10.40p,6.12a,9.10a,11.17a,12.45p,3.05p,5.01p,6.28p,,,
+52.5,"Paterson, N.J.",1,NY,E,5.27a,6.06a,6.22a,6.39a,6.39a,-,6.56a,7.01a,,8.39a,11.29a,1.28p,3.47p,5.03p,6.48p,11.04p,6.39a,9.33a,11.39a,1.09p,3.30p,5.29p,6.53p,4.51a,,
+57.0,"Passaic, N.J.",1,NY,E,5.37a,6.16a,6.31a,-,6.47a,6.58a,-,7.08a,,8.47a,11.36a,1.37p,3.58p,5.11p,6.56p,11.12p,6.47a,9.41a,11.48a,1.17p,3.38p,5.36p,7.01p,~5.01a,7.09a,5.38p
+59.4,"Lyndhurst, N.J.",0,NY,E,5.43a,6.22a,6.37a,6.53a,6.53a,-,-,7.12a,,8.53a,11.41a,1.44p,4.05p,5.18p,7.02p,11.17p,6.53a,9.47a,11.54a,1.23p,3.44p,5.42p,7.07p,~5.07a,~7.15a,~5.44p
+60.1,"Kingsland, N.J.",0,NY,E,5.46a,6.25a,6.40a,6.55a,6.55a,-,-,7.14a,,8.55a,-,1.47p,4.09p,5.22p,7.05p,11.19p,6.55a,9.49a,11.57a,1.26p,3.47p,5.44p,7.10p,~5.10a,~7.18a,~5.47p
+67.6,"Hoboken, N.J.",1,NY,E,6.04a,6.41a,6.56a,7.11a,7.11a,7.19a,7.22a,7.30a,,9.12a,11.57a,2.10p,4.27p,5.42p,7.22p,11.38p,7.11a,10.05a,12.11p,1.41p,4.03p,6.03p,7.25p,~5.26a,~7.34a,~6.03p

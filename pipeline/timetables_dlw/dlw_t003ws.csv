@@ -1,0 +1,30 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Tables 3 and 16 westward, Hoboken - Boonton - Branchville
+#train col=No1029 num=1029 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1037 num=1037 dir=down days="Sat" kind=passenger
+#train col=No1047 num=1047 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=No1063 num=1063 dir=down days="Sat" kind=passenger
+#train col=No1113 num=1113 dir=down days="Mon,Sun" kind=passenger
+#train col=No1061 num=1061 dir=down days="Tue,Wed,Thu" kind=passenger note="From Hoboken with No. 1053 (Hoboken 4.30 p.m.)."
+#train col=No1061f num=1061 dir=down days="Fri" kind=passenger note="From Hoboken with No. 1053 (Hoboken 4.30 p.m.)."
+#train col=No1109 num=1109 dir=down days="Mon,Sun" kind=passenger note="From Hoboken with No. 1107 (Hoboken 7.50 a.m.)."
+#train col=No1125 num=1125 dir=down days="Mon,Sun" kind=passenger note="From Hoboken with No. 1117 (Hoboken 5.00 p.m.)."
+#train col=U11 num= dir=down days="Mon,Sun" kind=passenger
+mile,station,principal,prov,tz,No1029,No1037,No1047,No1063,No1113,No1061,No1061f,No1109,No1125,U11
+1.0,"Hoboken, N.J.",1,NY,E,11.00a,1.30p,4.00p,4.30p,12.00p,,,,,
+8.5,"Kingsland, N.J.",0,NY,E,11.14a,1.45p,-,4.47p,12.15p,,,,,
+9.2,"Lyndhurst, N.J.",0,NY,E,11.16a,1.47p,-,4.50p,12.18p,,,,,
+11.6,"Passaic, N.J.",1,NY,E,11.22a,1.53p,-,4.59p,12.25p,,,,,
+16.1,"Paterson, N.J.",1,NY,E,11.33a,2.02p,-,5.10p,12.34p,,,,,
+30.2,"Boonton, N.J.",1,NY,E,12.00p,2.29p,4.48p,5.39p,12.58p,,,,,
+32.2,"Mountain Lakes, N.J.",0,NY,E,12.05p,2.33p,4.53p,5.44p,1.02p,,,,,
+34.9,"Denville, N.J.",0,NY,E,12.12p,2.40p,-,5.50p,1.09p,,,,,
+36.6,"Rockaway, N.J.",0,NY,E,12.20p,-,-,-,1.17p,,,,,
+39.1,"Dover, N.J.",1,NY,E,12.29p,2.47p,5.06p,5.57p,1.24p,,,,,
+41.1,"Wharton, N.J.",0,NY,E,12.33p,-,-,-,-,,,,,
+46.4,"Lake Hopatcong, N.J.",0,NY,E,12.45p,3.00p,5.18p,6.10p,1.39p,,,,,
+49.0,"Netcong, N.J.",1,NY,E,12.55p,3.10p,5.26p,6.20p,1.47p,5.53p,5.53p,9.50a,6.53p,
+56.2,"Andover, N.J.",0,NY,E,1.10p,3.23p,5.40p,6.35p,2.06p,6.06p,6.06p,10.05a,7.10p,
+61.1,"Newton, N.J.",1,NY,E,1.26p,3.33p,5.50p,6.46p,2.19p,6.17p,6.17p,10.15a,7.20p,4.00p
+65.7,"Lafayette, N.J.",0,NY,E,1.35p,3.44p,,,,,6.27p,10.25a[f],,4.11p[f]
+70.5,"Branchville, N.J.",1,NY,E,2.05p,3.57p,,,,,6.40p,10.37a,,4.22p

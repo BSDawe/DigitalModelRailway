@@ -1,0 +1,75 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Table 4 westward, Montclair Branch
+#train col=No105 num=105 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=motor
+#train col=No107 num=107 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No109 num=109 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No111 num=111 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No113 num=113 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No115 num=115 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No117 num=117 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No119 num=119 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No121 num=121 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No123 num=123 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No125 num=125 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No127 num=127 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No129 num=129 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No131 num=131 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No133 num=133 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No135 num=135 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No139 num=139 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No143 num=143 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No145 num=145 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No147 num=147 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No149 num=149 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No151 num=151 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No153 num=153 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No155 num=155 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No157 num=157 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No159 num=159 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No163 num=163 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No165 num=165 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No167 num=167 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No169 num=169 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No171 num=171 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No173 num=173 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No175 num=175 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No177 num=177 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No179 num=179 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No181 num=181 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No183 num=183 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No185 num=185 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No187 num=187 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No189 num=189 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No191 num=191 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No193 num=193 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No195 num=195 dir=down days="daily" kind=motor
+#train col=No715 num=715 dir=down days="Mon,Sun" kind=motor
+#train col=No717 num=717 dir=down days="Mon,Sun" kind=motor
+#train col=No729 num=729 dir=down days="Mon,Sun" kind=motor
+#train col=No731 num=731 dir=down days="Mon,Sun" kind=motor
+#train col=No733 num=733 dir=down days="Mon,Sun" kind=motor
+#train col=No735 num=735 dir=down days="Mon,Sun" kind=motor
+#train col=No737 num=737 dir=down days="Mon,Sun" kind=motor
+#train col=No739 num=739 dir=down days="Mon,Sun" kind=motor
+#train col=No741 num=741 dir=down days="Mon,Sun" kind=motor
+#train col=U16 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 6.00a."
+#train col=U17 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 7.00a."
+#train col=U18 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 8.15a."
+#train col=U19 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 9.15a."
+#train col=U20 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 10.15a."
+#train col=U21 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 11.15a."
+#train col=U22 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 2.15p."
+#train col=U23 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 3.15p."
+#train col=U24 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 4.15p."
+#train col=U25 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 5.15p."
+#train col=U26 num= dir=down days="Mon,Sun" kind=motor note="Additional train: only its first time is printed; the others are estimated from the local trains. Leaves New York (Barclay Street ferry) 5.45p."
+mile,station,principal,prov,tz,No105,No107,No109,No111,No113,No115,No117,No119,No121,No123,No125,No127,No129,No131,No133,No135,No139,No143,No145,No147,No149,No151,No153,No155,No157,No159,No163,No165,No167,No169,No171,No173,No175,No177,No179,No181,No183,No185,No187,No189,No191,No193,No195,No715,No717,No729,No731,No733,No735,No737,No739,No741,U16,U17,U18,U19,U20,U21,U22,U23,U24,U25,U26
+1.0,"Hoboken, N.J.",1,NY,E,12.50a,5.17a,5.50a,6.15a,6.48a,7.10a,7.35a,8.15a,8.45a,9.15a,9.45a,10.15a,10.45a,11.15a,11.45a,12.15p,12.45p,1.15p,1.45p,2.15p,3.03p,3.37p,4.03p,4.15p,4.30p,4.37p,4.45p,5.00p,5.05p,5.23p,5.45p,6.17p,6.45p,7.15p,7.50p,8.15p,8.45p,9.15p,9.45p,10.15p,10.45p,11.15p,11.45p,12.30p,1.30p,6.30p,7.00p,7.30p,8.00p,8.30p,9.30p,10.30p,~6.15a,~7.15a,~8.30a,~9.30a,~10.30a,~11.30a,~2.30p,~3.30p,~4.30p,~5.30p,~6.00p
+8.1,"Harrison, N.J.",0,NY,E,-,5.27a,6.01a,6.27a,7.00a,7.21a,7.46a,-,-,-,-,-,10.56a,-,11.56a[f],-,12.56p,-,1.56p[f],2.26p[f],3.15p,3.48p,4.15p,4.26p,-,-,4.57p,-,-,-,5.57p,-,-,7.26p[f],-,8.27p[f],-,9.26p[f],-,-,-,11.26p,-,12.41p[f],-,-,-,-,-,8.42p,-,-,-,-,-,-,-,-,-,-,-,-,-
+8.8,"Newark, N.J.",1,NY,E,1.03a,5.37a,6.05a,6.29a,7.05a,7.23a,7.48a,8.28a,8.58a,9.28a,9.58a,10.28a,10.58a,11.28a,11.58a,12.28p,12.58p,1.28p,1.58p,2.28p,3.17p,3.50p,4.17p,4.28p,-,-,4.59p,-,5.18p,-,5.59p,6.30p,6.58p,7.28p,8.03p,8.29p,8.58p,9.28p,9.58p,10.32p,10.58p,11.28p,11.58p,12.43p,1.43p,6.43p,7.14p,7.44p,8.14p,8.44p,9.43p,10.43p,~6.28a,~7.28a,~8.43a,~9.43a,~10.43a,~11.43a,~2.43p,~3.43p,~4.43p,~5.43p,~6.13p
+10.0,"Roseville Avenue, N.J.",0,NY,E,1.06a,5.41a,6.08a,6.32a,7.08a,7.26a,7.51a,8.31a,9.01a,9.31a,10.01a,10.31a,11.01a,11.31a,12.01p,12.31p,1.01p,1.31p,2.01p,2.31p,3.20p,-,4.20p,4.31p,-,4.52p,5.02p,-,5.21p,-,6.02p,6.33p,7.01p,7.31p,8.06p,8.32p,9.01p,9.31p,10.01p,10.35p,11.01p,11.31p,12.01a,12.46p,1.46p,6.46p,7.17p,7.47p,8.17p,8.47p,9.46p,10.46p,~6.31a,~7.31a,~8.46a,~9.46a,~10.46a,~11.46a,~2.46p,~3.46p,~4.46p,~5.46p,~6.16p
+10.7,"Ampere, N.J.",0,NY,E,1.08a,5.43a,6.10a,6.34a,7.10a,7.28a,7.53a,8.33a,9.03a,9.33a,10.03a,10.33a,11.03a,11.33a,12.03p,12.33p,1.03p,1.33p,2.03p,2.33p,3.22p,3.54p,4.22p,4.34p,-,4.55p,5.04p,-,5.23p,5.40p,6.04p,6.35p,7.03p,7.33p,8.08p,8.35p,9.03p,9.33p,10.03p,10.37p,11.03p,11.33p,12.03a,12.48p,1.48p,6.48p,7.19p,7.49p,8.19p,8.49p,9.48p,10.48p,~6.33a,~7.33a,~8.48a,~9.48a,~10.48a,~11.48a,~2.48p,~3.48p,~4.48p,~5.48p,~6.18p
+11.9,"Watsessing Avenue, N.J.",0,NY,E,1.10a,5.45a,6.12a,6.36a,7.12a,7.30a,7.55a,8.35a,9.05a,9.35a,10.05a,10.35a,11.05a,11.35a,12.05p,12.35p,1.05p,1.35p,2.05p,2.35p,3.24p,3.56p,4.24p,4.37p,-,4.58p,5.06p,-,5.25p,5.42p,6.06p,6.37p,7.05p,7.35p,8.10p,8.37p,9.05p,9.35p,10.05p,10.39p,11.05p,11.35p,12.05a,12.50p,1.50p,6.50p,7.21p,7.51p,8.21p,8.51p,9.50p,10.50p,~6.35a,~7.35a,~8.50a,~9.50a,~10.50a,~11.50a,~2.50p,~3.50p,~4.50p,~5.50p,~6.20p
+12.6,"Bloomfield, N.J.",0,NY,E,1.12a,5.53a,6.15a,6.38a,7.14a,7.32a,7.57a,8.37a,9.07a,9.37a,10.07a,10.37a,11.07a,11.37a,12.07p,12.37p,1.07p,1.37p,2.07p,2.37p,3.26p,3.58p,4.26p,4.39p,-,5.00p,5.09p,-,5.28p,5.44p,6.08p,6.39p,7.07p,7.37p,8.12p,8.39p,9.07p,9.37p,10.07p,10.43p,11.07p,11.37p,12.07a,12.52p,1.52p,6.52p,7.23p,7.53p,8.23p,8.53p,9.52p,10.52p,~6.37a,~7.37a,~8.52a,~9.52a,~10.52a,~11.52a,~2.52p,~3.52p,~4.52p,~5.52p,~6.22p
+13.2,"Glen Ridge, N.J.",0,NY,E,1.14a,5.56a[f],6.18a,6.40a,7.16a,7.34a[f],7.59a,8.39a,9.09a,9.39a,10.09a,10.39a,11.09a,11.39a,12.09p,12.39p,1.09p,1.39p,2.09p,2.39p,3.28p,4.00p,4.28p,4.41p,4.49p,5.02p,5.11p,5.19p,5.30p,5.46p,6.10p,6.41p,7.09p,7.39p,8.14p,8.41p,9.09p,9.39p,10.09p,10.45p,11.09p,11.39p,12.09a,12.54p,1.54p,6.54p,7.25p,7.55p,8.25p,8.55p,9.54p,10.54p,~6.39a,~7.39a,~8.54a,~9.54a,~10.54a,~11.54a,~2.54p,~3.54p,~4.54p,~5.54p,~6.24p
+14.1,"Montclair, N.J.",1,NY,E,1.17a,6.00a,6.21a,6.43a,7.19a,7.37a,8.02a,8.42a,9.12a,9.42a,10.12a,10.42a,11.12a,11.42a,12.12p,12.42p,1.12p,1.42p,2.12p,2.42p,3.31p,4.03p,4.31p,4.44p,4.52p,5.05p,5.14p,5.22p,5.33p,5.49p,6.13p,6.43p,7.12p,7.42p,8.17p,8.44p,9.12p,9.42p,10.12p,10.48p,11.12p,11.42p,12.12a,12.57p,1.57p,6.57p,7.27p,7.57p,8.27p,8.57p,9.57p,10.57p,~6.42a,~7.42a,~8.57a,~9.57a,~10.57a,~11.57a,~2.57p,~3.57p,~4.57p,~5.57p,~6.27p

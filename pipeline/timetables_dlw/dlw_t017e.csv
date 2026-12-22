@@ -1,0 +1,44 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Table 17 eastward
+#train col=No404 num=404 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No480 num=480 dir=down days="Sat" kind=motor
+#train col=No406 num=406 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No482 num=482 dir=down days="Sat" kind=motor
+#train col=No408 num=408 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No410 num=410 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No410k num=410 dir=down days="Sat" kind=motor
+#train col=No426 num=426 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No428 num=428 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=No430 num=430 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No432 num=432 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=No810 num=810 dir=down days="Mon,Sun" kind=motor
+#train col=No400 num=400 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No402 num=402 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No412 num=412 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No414 num=414 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No416 num=416 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No420 num=420 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No422 num=422 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No424 num=424 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No434 num=434 dir=down days="Sat" kind=motor note="To Hoboken by the Morristown train."
+#train col=No804 num=804 dir=down days="Mon,Sun" kind=motor note="To Hoboken by the Morristown train."
+#train col=No806 num=806 dir=down days="Mon,Sun" kind=motor note="To Hoboken by the Morristown train."
+#train col=No808 num=808 dir=down days="Mon,Sun" kind=motor note="To Hoboken by the Morristown train."
+#train col=No812 num=812 dir=down days="Mon,Sun" kind=motor note="To Hoboken by the Morristown train."
+mile,station,principal,prov,tz,No404,No480,No406,No482,No408,No410,No410k,No426,No428,No430,No432,No810,No400,No402,No412,No414,No416,No420,No422,No424,No434,No804,No806,No808,No812
+1.0,"Gladstone, N.J.",1,NY,E,5.46a,5.46a,6.04a,6.17a,6.27a,6.55a,6.55a,3.48p,5.48p,7.15p,9.18p,3.43p,3.57a,5.16a,7.43a,9.18a,10.48a,12.18p,1.48p,2.57p,10.48p,6.48a,9.48a,11.48a,7.44p
+2.0,"Peapack, N.J.",0,NY,E,5.48a,5.48a,6.06a,6.19a,6.29a,6.57a,6.57a,3.50p,5.50p,7.17p,9.20p,3.45p,3.59a[f],5.18a,7.45a,9.20a,10.50a,12.20p,1.50p,2.59p,10.50p[f],6.50a,9.50a,11.50a,7.46p
+4.3,"Far Hills-Bedminster, N.J.",0,NY,E,5.52a,5.52a,6.10a,6.23a,6.33a,7.02a,7.02a,3.54p,5.58p,7.24p,9.24p,3.49p,4.02a,5.22a,7.49a,9.24a,10.54a,12.23p,1.54p,3.03p,10.54p,6.54a,9.54a,11.54a,7.50p
+5.8,"Mine Brook, N.J.",0,NY,E,5.55a[f],5.55a[f],6.13a[f],6.27a[f],6.37a[f],-,-,3.57p[f],6.02p[f],7.27p[f],9.27p[f],3.52p[f],4.05a[f],5.25a[f],7.52a[f],9.27a[f],10.57a[f],12.26p[f],1.57p[f],3.06p[f],10.57p[f],6.57a[f],9.57a[f],11.57a[f],7.53p[f]
+8.5,"Bernardsville, N.J.",1,NY,E,5.59a,5.59a,6.18a,6.31a,6.41a,7.11a,7.11a,4.03p,6.07p,7.31p,9.31p,3.56p,4.10a,5.29a,7.56a,9.31a,11.01a,12.30p,2.01p,3.10p,11.01p,7.01a,10.01a,12.01p,7.57p
+9.7,"Basking Ridge, N.J.",0,NY,E,6.01a,6.01a,6.20a,6.34a,6.44a,7.13a,7.13a,4.07p,6.14p,7.33p,9.33p,3.58p,4.12a,5.31a,7.58a,9.33a,11.03a,12.34p,2.03p,3.12p,11.03p,7.03a,10.03a,12.03p,7.59p
+11.5,"Lyons, N.J.",0,NY,E,6.04a,6.04a,6.23a,6.37a,6.47a,-,-,4.13p,6.17p,7.36p,9.36p,4.01p,4.15a[f],5.34a,8.01a,9.36a,11.06a,12.37p,2.06p,3.15p,11.06p,7.06a,10.06a,12.06p,8.02p
+13.2,"Millington, N.J.",0,NY,E,6.07a,6.07a,6.26a,6.41a,6.51a,7.19a,7.19a,4.18p,6.20p,7.39p,9.39p,4.04p,4.18a[f],5.37a,8.04a,9.39a,11.09a,12.39p,2.09p,3.18p,11.09p,7.09a,10.09a,12.09p,8.05p
+14.8,"Stirling, N.J.",0,NY,E,6.10a,6.10a,6.29a,6.44a,6.54a,-,-,4.26p,6.23p,7.42p,9.42p,4.07p,4.21a[f],5.40a,8.07a,9.42a,11.12a,12.42p,2.12p,3.21p,11.12p,7.12a,10.12a,12.12p,8.08p
+16.2,"Gillette, N.J.",0,NY,E,6.12a,6.12a,6.31a,6.46a,6.56a,-,-,4.29p,6.25p,7.45p,9.45p,4.10p,4.23a[f],5.42a,8.10a,9.45a,11.15a,12.45p,2.15p,3.23p,11.15p[f],7.15a,10.15a,12.15p,8.11p
+17.5,"Berkeley Heights, N.J.",0,NY,E,6.15a,6.15a,6.34a,6.48a,7.00a,-,-,4.32p,6.28p,7.48p,9.48p,4.13p,4.26a[f],5.45a,8.13a,9.48a,11.18a,12.48p,2.18p,3.26p,11.18p,7.18a,10.18a,12.18p,8.14p
+19.9,"Murray Hill, N.J.",0,NY,E,6.19a,6.19a,6.38a,6.53a,7.04a,-,-,4.36p,6.32p,7.52p,9.52p,4.17p,4.29a[f],5.49a,8.17a,9.52a,11.22a,12.52p,2.22p,3.30p,11.22p,7.22a,10.22a,12.22p,8.18p
+21.5,"New Providence, N.J.",0,NY,E,6.22a,6.22a,6.41a,6.56a,7.07a,-,-,4.39p,6.35p,7.55p,9.55p,4.20p,4.32a[f],5.52a,8.20a,9.55a,11.25a,12.55p,2.25p,3.33p,11.25p[f],7.25a,10.25a,12.25p,8.21p
+23.2,"Summit, N.J.",1,NY,E,6.27a,6.30a,6.46a,7.02a,7.12a,-,7.34a,4.42p,7.01p,8.01p,10.01p,4.23p,4.40a,5.58a,8.30a,10.00a,11.30a,1.00p,2.36p,3.41p,11.31p,7.30a,10.30a,12.40p,8.31p
+35.5,"Newark, N.J.",1,NY,E,6.46a,6.58a,7.03a,7.29a,7.28a,7.50a,7.50a,5.12p,7.29p,8.29p,10.29p,4.47p,,,,,,,,,,,,,
+43.3,"Hoboken, N.J.",1,NY,E,7.00a,7.11a,7.17a,7.42a,7.41a,8.02a,8.02a,5.26p,7.41p,8.41p,10.41p,4.59p,,,,,,,,,,,,,

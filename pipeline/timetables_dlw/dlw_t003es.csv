@@ -1,0 +1,27 @@
+# Delaware, Lackawanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/dlw_sub_gen.py (notes and signs there).
+# Tables 16 and 3 eastward, Branchville - Boonton - Hoboken
+#train col=No1024 num=1024 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1028 num=1028 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=No1128 num=1128 dir=down days="Mon,Sun" kind=passenger
+#train col=No1022 num=1022 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="To Hoboken with No. 1016 (Saturday No. 1018)."
+#train col=No1050 num=1050 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="To Hoboken with No. 1054."
+#train col=No1108 num=1108 dir=down days="Mon,Sun" kind=passenger note="To Hoboken with No. 1106."
+#train col=No1120 num=1120 dir=down days="Mon,Sun" kind=passenger note="To Hoboken with No. 1124."
+mile,station,principal,prov,tz,No1024,No1028,No1128,No1022,No1050,No1108,No1120
+1.0,"Branchville, N.J.",1,NY,E,,7.43a,7.25p,,3.05p,7.30a,3.05p
+5.8,"Lafayette, N.J.",0,NY,E,,7.55a,7.37p,,3.17p,7.44a,3.29p
+10.4,"Newton, N.J.",1,NY,E,5.55a,8.04a,7.48p,5.26a,3.33p,7.57a,3.41p
+15.3,"Andover, N.J.",0,NY,E,6.04a,8.14a,7.59p,5.35a,3.43p,8.08a,3.53p
+22.5,"Netcong, N.J.",1,NY,E,6.21a,8.28a,8.14p,5.51a,4.00p,8.21a,4.12p
+25.1,"Lake Hopatcong, N.J.",0,NY,E,6.31a,8.40a,8.28p,,,,
+30.4,"Wharton, N.J.",0,NY,E,-,8.48a,-,,,,
+32.4,"Dover, N.J.",1,NY,E,6.43a,8.53a,9.00p,,,,
+34.9,"Rockaway, N.J.",0,NY,E,-,9.00a,-,,,,
+36.6,"Denville, N.J.",0,NY,E,-,9.10a,9.06p,,,,
+39.3,"Mountain Lakes, N.J.",0,NY,E,6.55a,9.15a,9.11p,,,,
+41.3,"Boonton, N.J.",1,NY,E,7.01a,9.20a,9.16p,,,,
+55.4,"Paterson, N.J.",1,NY,E,7.23a,9.44a,9.41p,,,,
+59.9,"Passaic, N.J.",1,NY,E,7.30a,9.52a,9.51p,,,,
+62.3,"Lyndhurst, N.J.",0,NY,E,7.34a,9.58a,9.57p,,,,
+63.0,"Kingsland, N.J.",0,NY,E,-,10.00a,10.00p,,,,
+70.5,"Hoboken, N.J.",1,NY,E,7.52a,10.18a,10.17p,,,,

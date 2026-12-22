@@ -4972,3 +4972,11 @@ Binghamton - Buffalo by Morristown and by Boonton, the old road Dover - Washingt
 Syracuse - Oswego; Table 10, Binghamton - Utica; Table 11, Scranton - Northumberland - Sunbury. Buffalo is the Lackawanna Depot the lake steamers use, at Brendan's point; Utica the Union Station. Traced miles against printed: Hoboken -
 Scranton - Buffalo within 1 per cent, Scranton - Sunbury 82.3 / 82.3. Trains whose stops differ by day are entered once for each (Nos. 5, 7, 8, 1906); Monday 5 July as the signs say. Hoboken - Morristown - Dover is
 drawn as electrified. Northumberland - Sunbury (1.7 mi, Pennsylvania track) is dashed. The suburban tables (3, 4, 6, 16, 17) follow.
+
+## Version 467
+
+The Lackawanna's suburban service (Brendan, 22 December 2026; Guide Tables 3, 4, 6, 16, 17; tools/dlw_sub_gen.py, whose notes list every choice): 441 trains in 11 more lines of dlw_build. Boonton line to Dover, Netcong and
+Washington; the Sussex Branch to Branchville; Montclair; Morristown and Dover; Gladstone. The 367 trains inside the electric district are motor trains (Brendan); Montclair and Gladstone branches drawn electrified. Monday 5 July runs the
+Sunday schedule (the table's note). A train printed in two tables is entered once: beyond Dover Table 6 repeats Table 3's trains; Gladstone trains with a Morristown train's times start or end at Summit. The "additional trains" of the
+footnotes have only their first time printed: the rest is estimated from the locals, and they carry no number. New step dlw_ferry_build: the DL&W ferries Hoboken - Barclay Street and Christopher Street, 370 sailings (those printed).
+Hoboken Terminal at Brendan's point (40 44 05.57 N, 74 01 39.24 W).
