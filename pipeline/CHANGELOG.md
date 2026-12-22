@@ -4837,3 +4837,10 @@ SP system fixes from Brendan's review:
   - Pairs printed in both tables are entered once.
   - Westward 5.35 / 5.53 and eastward 5.33 / 5.50 are read as one run.
   - Flemington station is at the end of the branch.
+
+## Version 449
+
+- State and province tags (Brendan, 21 Dec 2026: the standing rule had been missed for new states).
+  - ", N.J.", ", Miss.", ", Ky.", ", Ala.", ", Fla.", ", Ga.", ", W.Va.", ", NY" and ", ON" were showing on the page (595 station names).
+  - Added to station_names.TAG and the page's shortName, together with the remaining U.S. states, provinces and territories and the postal codes in use (Del., Va., N.C., S.C., Okla., P.E.I., Nfld., N.W.T., Y.T., NJ, PA, QC, BC), so later railways are covered.
+  - build.py now checks at every assembly: "state tags: N not hidden", with "!!" naming any tag not on the list, or a difference between the two copies.

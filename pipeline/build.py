@@ -222,6 +222,13 @@ def finish(state):
     if site.returncode: sys.exit('make_site failed:\n' + site.stderr[-800:])
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools')); import check_speeds   # standing check (16 November 2026)
     _h = check_speeds.hops(viz)
+    # standing check (Brendan, 21 Dec 2026): every state / province tag must be on the hidden list, and the page's list must be the same as station_names.TAG
+    import station_names as _sn
+    _pg = re.search(r"const shortName = n => n.replace\(/,\\s\*\((.*?)\)", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'page_template.html')).read())
+    _same = bool(_pg) and _pg.group(1) == _sn.TAG.pattern.split('(', 1)[1].split(')\\.?$')[0]
+    _tags = sorted({re.search(r',\s*(\S.*)$', s['name']).group(1) for L in viz['lines'] for s in L['stations']
+                    if re.search(r',\s*([A-Z][A-Za-z]{0,4}\.(\s?[A-Z][a-z]{0,3}\.)*|[A-Z]{2})$', s['name']) and not _sn.TAG.search(s['name'])})
+    print(f"  state tags: {len(_tags)} not hidden" + (f" !! {', '.join(_tags)} (add to station_names.TAG and shortName in page_template.html)" if _tags else '') + ('' if _same else ' !! page shortName list differs from station_names.TAG'))
     print(f"  check_speeds: {len(_h)} impossible hops" + ''.join(f"\n    !! {e['line']} {e['a']} - {e['b']}: {e['miles']} mi in {sorted(e['mins'])} min ({', '.join(sorted(e['trains'])[:4])})" for e in _h))
     n = {fn: len(l) - 1 for fn, l in gt.items()}
     print(f"assembled: {len(viz.get('lines', []))} lines on the page; GTFS {n.get('routes.txt')} routes, {n.get('trips.txt')} trips, {n.get('stops.txt')} stops; {out.stdout.strip()}; {site.stdout.strip()}")

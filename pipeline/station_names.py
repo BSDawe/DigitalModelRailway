@@ -109,7 +109,7 @@ OWNER_NAME = {'N&StL': 'Norwood & St. Lawrence', 'FJ&G': 'Fonda, Johnstown & Glo
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',
               'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'Cuba RR': 'Cuba Railroad', 'Cuba Northern': 'Cuba Northern Railways', 'G&W': 'Guantanamo & Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}
-TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|D\.\s?C|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D|Cuba|Ark|Tenn)\.?$')
+TAG = re.compile(r',\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|D\.\s?C|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|N\.\s?Mex|Mex|Son|Sin|Nay|Jal|S\.\s?D|Cuba|Ark|Tenn|N\.\s?J|Del|Va|W\.\s?Va|N\.\s?C|S\.\s?C|Ga|Fla|Ala|Miss|Ky|Okla|P\.\s?E\.\s?I|Nfld|N\.\s?W\.\s?T|Y\.\s?T|NY|ON|NJ|PA|QC|BC)\.?$')
 STREET = re.compile(r'\b(St\.|Street|Avenue|Ave\.|Road|Rd\.)$')
 import os as _os
 _KB = {}
