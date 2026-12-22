@@ -108,6 +108,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
+## New York, Susquehanna & Western (V450)
+- [ ] Wanted: the Erie Railroad's track Croxton - Jersey City (Pavonia Terminal); drawn as a straight dashed estimate (2.3 mi). The terminal's and the Chambers Street slip's points are approximate (Claude).
+- [ ] No. 934 (Sundays; holidays): the additional table prints Paterson City 9.00 between Riverside 8.58 and Paterson (Broadway) 9.03, too quick for a run in and out. Read as No. 934 direct, with a separate car from Paterson City joining it at Broadway (unnumbered on Sunday; No. 844 on Monday 5 July, whose times from Broadway are the same as No. 934's). Brendan to confirm.
+- Trains calling at Paterson City on their way (Nos. 829, 843, 851, 931, 957; 834, 914, 924) run in and out of the branch, by Broadway both ways.
+- Stops with a sign but no time are left out. The Chambers Street ferries are only the sailings printed with these trains; the Erie's tables will add the rest.
+
 ## Speed check: 28 impossible hops (Brendan, 21 Dec 2026: on the list; not started)
 From tools/check_speeds.py, V449 (straight-line miles between consecutive calls against the minutes between them; re-run for the current list). For each, check the time against the scan
 and the two station points. Likely kinds: a misread digit; a misplaced station; a fast train with a rounded time (SP commute, NYC suburban). Start with the ones at 0 minutes or going backwards.

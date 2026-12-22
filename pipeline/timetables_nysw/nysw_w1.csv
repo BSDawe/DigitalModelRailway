@@ -1,0 +1,43 @@
+# New York, Susquehanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/nysw_gen.py (notes and signs there).
+# Jersey City - Butler, direct trains
+#train col=907 num=907 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948)."
+#train col=915 num=915 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948)."
+#train col=951 num=951 dir=down days="Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=953 num=953 dir=down days="Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=919 num=919 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=923 num=923 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=927 num=927 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=929 num=929 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=933 num=933 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=909 num=909 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948)."
+#train col=937 num=937 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+mile,station,principal,prov,tz,907,915,951,953,919,923,927,929,933,909,937
+0.0,"Jersey City, N.J.",1,NJ,E,lv 6.38a,lv 11.55a,lv 12.50p,lv 1.35p,lv 4.50p,lv 5.30p,lv 5.35p,lv 6.05p,lv 10.00p,lv 9.30a,lv 10.30p
+4.9,"Susquehanna Transfer, N.J.",1,NJ,E,,,1.00p,1.45p,5.00p,5.40p,5.45p,6.15p,10.10p,,10.40p
+5.1,"North Bergen, N.J.",0,NJ,E,,f12.05p,,,,,,,,,
+7.5,"Babbitt, N.J.",0,NJ,E,f6.51a,12.08p,f1.05p,,f5.04p,,5.49p,,,,
+10.1,"Little Ferry, N.J.",0,NJ,E,6.56a,12.13p,1.09p,,5.10p,,5.52p,,10.18p,9.48a,10.48p
+10.8,"Ridgefield Park, N.J.",0,NJ,E,6.59a,12.15p,1.12p,,5.12p,,5.54p,6.25p,10.20p,f9.50a,10.50p
+12.2,"Bogota, N.J.",0,NJ,E,,12.18p,1.15p,,5.15p,,5.58p,6.28p,10.22p,f9.53a,10.52p
+12.9,"Hackensack, N.J.",1,NJ,E,7.04a,12.21p,1.18p,1.56p,5.21p,,6.00p,6.32p,10.24p,9.57a,10.55p
+13.6,"Prospect Avenue, N.J.",0,NJ,E,,f12.29p,1.26p,1.58p,5.23p,,6.02p,6.34p,,,
+14.4,"Maywood, N.J.",0,NJ,E,7.18a,12.31p,1.28p,2.00p,5.26p,5.55p,6.05p,6.36p,10.28p,f10.00a,10.59p
+15.1,"Rochelle Park, N.J.",0,NJ,E,7.22a,12.33p,1.30p,2.03p,5.28p,,6.07p,6.38p,10.30p,f10.02a,11.01p
+16.4,"Passaic Junction, N.J.",0,NJ,E,7.25a,f12.36p,1.33p,,5.30p,,6.10p,6.41p,f10.32p,,f11.04p
+17.7,"East Paterson, N.J.",0,NJ,E,7.28a,12.38p,1.35p,2.08p,5.33p,,6.13p,6.44p,10.35p,,11.07p
+18.3,"Vreeland Avenue, N.J.",0,NJ,E,7.31a,12.41p,1.39p,2.10p,5.35p,,6.15p,6.46p,10.37p,,11.09p
+19.5,"Paterson (Broadway), N.J.",1,NJ,E,7.35a,12.44p,1.43p,2.13p,5.38p,6.05p,6.18p,6.50p,10.40p,10.09a,11.12p
+20.9,"Riverside, N.J.",0,NJ,E,f7.43a,f12.48p,1.47p,,5.41p,,6.21p,6.54p,10.43p,,11.15p
+21.8,"Hawthorne, N.J.",0,NJ,E,7.46a,12.52p,1.50p,2.18p,5.44p,6.12p,6.23p,6.57p,10.45p,10.14a,11.17p
+22.4,"North Hawthorne, N.J.",1,NJ,E,7.58a,12.55p,1.52p,2.20p,5.47p,6.15p,ar 6.25p,7.01p,10.47p,10.16a,11.19p
+24.2,"Midland Park, N.J.",0,NJ,E,8.05a,12.59p,1.57p,2.24p,5.51p,6.20p,,7.06p,10.51p,10.19a,11.22p
+25.4,"Wortendyke, N.J.",0,NJ,E,8.11a,1.04p,2.00p,2.28p,5.55p,6.25p,,7.10p,10.55p,10.22a,11.25p
+26.9,"Wyckoff, N.J.",0,NJ,E,8.18a,1.08p,2.03p,2.31p,5.59p,6.30p,,7.14p,10.58p,10.25a,11.28p
+28.6,"Campgaw, N.J.",0,NJ,E,8.23a,1.12p,2.06p,2.34p,6.03p,6.35p,,7.18p,11.02p,10.28a,11.31p
+29.7,"Crystal Lake, N.J.",0,NJ,E,f8.26a,f1.15p,f2.09p,2.36p,f6.05p,6.38p,,f7.21p,,f10.30a,
+31.0,"Oakland, N.J.",0,NJ,E,8.30a,1.19p,2.12p,2.39p,6.09p,6.41p,,7.25p,11.07p,10.32a,11.36p
+32.0,"West Oakland, N.J.",0,NJ,E,f8.31a,f1.21p,f2.13p,f2.40p,f6.12p,f6.44p,,f7.27p,f11.10p,f10.33a,f11.37p
+34.0,"Pompton Lakes, N.J.",0,NJ,E,8.40a,1.27p,2.19p,2.46p,6.17p,6.50p,,7.32p,11.15p,10.40a,11.42p
+34.5,"Pompton Junction, N.J.",0,NJ,E,,,,,,,,,,,
+35.7,"Bloomingdale, N.J.",0,NJ,E,,,,,,,,,,,
+36.9,"Butler, N.J.",1,NJ,E,ar 8.48a,ar 1.33p,ar 2.25p,ar 2.51p,ar 6.25p,ar 6.58p,,ar 7.40p,ar 11.21p,ar 10.46a,ar 11.48p

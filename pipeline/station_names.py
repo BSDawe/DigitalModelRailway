@@ -22,6 +22,7 @@ def INNER(n):
     m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
+    'ERIE_JERSEY_CITY_N_J': ('Pavonia Terminal', 'Jersey City'),   # the Erie's terminal, NYS&W tenant (Brendan, 21 Dec 2026)
     # North Shore Line (25 Nov 2026)
     'CNSM_ROOSEVELT': ('Roosevelt Road', 'Chicago'),
     'CNSM_ADAMS_WABASH': ('Adams & Wabash', 'Chicago'),
@@ -96,7 +97,7 @@ ABBR_LABEL = {'Canadian Pacific': 'CPR', 'Soo Line': 'Soo Line', 'Duluth, South 
               'Cuba Railroad': 'Cuba RR', 'Cuba Northern Railways': 'Cuba Northern', 'Guantanamo & Western': 'G&W', 'St. Johnsbury and Lake Champlain': 'StJ&LC'}
 ABBR_OWN = {'lm': 'L&M', 'ndem': 'NdeM', 'cssb': 'CSS&SB', 'lvt': 'LVT', 'pw': 'P&W', 'ptc': 'PTC', 'ter': 'TER', 'bna': 'B&A', 'cae': 'CA&E', 'cnsm': 'North Shore Line', 'cta': 'CTA', 'ic': 'IC', 'cp': 'CPR', 'cn': 'CN', 'gn': 'GN', 'np': 'NP', 'milw': 'CMSt.P&P', 'rock': 'CRI&P', 'mp': 'MP', 'cgw': 'CGW', 'wim': 'WI&M', 'bap': 'BA&P', 'panrr': 'Panama RR', 'fnh': 'FNH',   # Brendan, 30 Nov 2026 (was Milwaukee)
             'up': 'UP', 'sp': 'SP', 'wp': 'WP', 'cks': 'CK&S', 'qrr': 'Quincy RR', 'hcr': 'Hershey', 'gtr': 'Guantanamo RR', 'crr': 'Cuba RR', 'bar': 'BAR', 'bml': 'B&ML', 'aa': 'A&A', 'dm': 'D&M', 'lsi': 'LS&I', 'dmir': 'DM&IR', 'fjg': 'FJ&G', 'grsr': 'Grasse River', 'nstl': 'N&StL', 'asab': 'A&StAB', 'cofg': 'C of Ga', 'urh': 'URH', 'gw': 'G&W', 'co': 'C&O', 'tcgb': 'TC&GB', 'mne': 'M&NE', 'mo': 'M&O', 'ssr': 'Stewartstown RR', 'tsr': 'Tidewater Southern', 'vs': 'V&S', 'yw': 'Yreka Western', 'vt': 'V&T', 'cwr': 'California Western', 'atsf': 'Santa Fe', 'sps': 'SP&S', 'cprr': 'Camas Prairie', 'nyc': 'NYC', 'dh': 'D&H', 'rut': 'Rutland', 'bm': 'B&M',
-            'nh': 'New Haven', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
+            'nh': 'New Haven', 'nysw': 'NYS&W', 'prr': 'PRR', 'bo': 'B&O', 'lv': 'LV', 'thb': 'TH&B', 'onr': 'ONR', 'nar': 'NAR', 'pge': 'PGE', 'msc': 'M&SC', 'grr': 'GRR', 'len': 'L&N',
             'lps': 'L&PS', 'nst': 'NS&T', 'qrl': 'QRL&P', 'tem': 'Temiscouata', 'si': 'SI', 'acr': 'ACR', 'snl': 'S&L', 'cnw': 'C&NW', 'wpy': 'WP&Y', 'arr': 'Alaska RR',
             'mec': 'MEC', 'cwi': 'C&WI', 'nfr': 'Nfld. Ry.', 'aj': 'Algoma Jct.', 'cgt': 'CGT', 'crc': 'CR&C', 'mcrp': 'MCR&P', 'rs': 'Roberval & Saguenay', 'tir': 'TIR',
             'gwwd': 'GWWD', 'bc': 'B&C', 'union': 'Union', 'bcer': 'BCER'}
@@ -105,7 +106,7 @@ OWNER_NAME = {'N&StL': 'Norwood & St. Lawrence', 'FJ&G': 'Fonda, Johnstown & Glo
               'L&N': 'Lake Erie & Northern', 'BCER': 'B.C. Electric', 'WP&Y': 'White Pass & Yukon', 'SI': 'Spokane International', 'ACR': 'Algoma Central',
               'IC': 'Illinois Central', 'MEC': 'Maine Central', 'CPR': 'Canadian Pacific Railway', 'CN': 'Canadian National', 'GN': 'Great Northern', 'NP': 'Northern Pacific', 'Milwaukee': 'Milwaukee Road', 'CMSt.P&P': 'Milwaukee Road', 'WI&M': 'Washington, Idaho & Montana', 'Panama RR': 'Panama Railroad', 'BA&P': 'Butte, Anaconda & Pacific',
               'UP': 'Union Pacific', 'SP': 'Southern Pacific', 'SP&S': 'Spokane, Portland & Seattle', 'NYC': 'New York Central', 'D&H': 'Delaware & Hudson', 'Rutland': 'Rutland Railroad',
-              'B&M': 'Boston & Maine', 'New Haven': 'New York, New Haven & Hartford', 'PRR': 'Pennsylvania Railroad', 'B&O': 'Baltimore & Ohio', 'LV': 'Lehigh Valley',
+              'B&M': 'Boston & Maine', 'New Haven': 'New York, New Haven & Hartford', 'PRR': 'Pennsylvania Railroad', 'B&O': 'Baltimore & Ohio', 'LV': 'Lehigh Valley', 'NYS&W': 'New York, Susquehanna & Western',
               'TH&B': 'Toronto, Hamilton & Buffalo', 'ONR': 'Ontario Northland', 'NAR': 'Northern Alberta Railways', 'PGE': 'Pacific Great Eastern', 'Union': 'a joint terminal company',
               'Soo Line': 'Soo Line', 'DSS&A': 'Duluth, South Shore & Atlantic', 'E&N': 'Esquimalt & Nanaimo', 'QC': 'Quebec Central', 'DAR': 'Dominion Atlantic',
               'CV': 'Central Vermont', 'GTW': 'Grand Trunk Western', 'Cuba RR': 'Cuba Railroad', 'Cuba Northern': 'Cuba Northern Railways', 'G&W': 'Guantanamo & Western', 'C&NW': 'Chicago & North Western', 'C&WI': 'Chicago & Western Indiana'}

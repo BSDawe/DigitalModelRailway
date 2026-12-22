@@ -1,0 +1,40 @@
+# New York, Susquehanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/nysw_gen.py (notes and signs there).
+# Westward trains that run in and out of Paterson City (Straight St.)
+#train col=957 num=957 dir=down days="Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=931 num=931 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=829 num=829 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Does not run west of Paterson on Saturdays and holidays. Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=843 num=843 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=843S num=843 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=851 num=851 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=851S num=851 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+mile,station,principal,prov,tz,957,931,829,843,843S,851,851S
+0.0,"Jersey City, N.J.",1,NJ,E,lv 5.50p,lv 6.50p,,,,,
+4.9,"Susquehanna Transfer, N.J.",1,NJ,E,6.00p,7.00p,lv 3.30p,lv 8.30p,lv 8.30p,lv 12.45a,lv 12.45a
+5.1,"North Bergen, N.J.",0,NJ,E,,,,,,,
+7.5,"Babbitt, N.J.",0,NJ,E,6.04p,f7.04p,,,,,
+10.1,"Little Ferry, N.J.",0,NJ,E,6.07p,7.08p,,,,,
+10.8,"Ridgefield Park, N.J.",0,NJ,E,6.09p,7.10p,,,,,
+12.2,"Bogota, N.J.",0,NJ,E,6.12p,7.12p,,,,,
+12.9,"Hackensack, N.J.",1,NJ,E,6.14p,7.14p,3.40p,8.40p,8.40p,12.55a,12.55a
+13.6,"Prospect Avenue, N.J.",0,NJ,E,f6.16p,7.16p,,,,,
+14.4,"Maywood, N.J.",0,NJ,E,6.19p,7.18p,,8.42p,8.42p,12.57a,12.57a
+15.1,"Rochelle Park, N.J.",0,NJ,E,6.22p,7.20p,f3.44p,8.44p,8.44p,12.59a,12.59a
+16.4,"Passaic Junction, N.J.",0,NJ,E,6.25p,f7.22p,,,,,
+17.7,"East Paterson, N.J.",0,NJ,E,6.28p,7.24p,3.48p,,,1.03a,1.03a
+18.3,"Vreeland Avenue, N.J.",0,NJ,E,6.30p,7.26p,3.50p,8.50p,8.50p,1.05a,1.05a
+19.5,"Paterson (Broadway), N.J.",1,NJ,E,6.33p,7.29p,3.54p,8.53p,8.53p,1.08a,1.08a
+20.3,"Paterson City (Straight St.), N.J.",1,NJ,E,6.36p,7.32p,3.57p,8.56p,8.56p,1.11a,1.11a
+20.9,"Riverside, N.J.",0,NJ,E,6.45p,7.46p,,9.10p,9.10p,,
+21.8,"Hawthorne, N.J.",0,NJ,E,6.47p,7.48p,ar 4.17p,ar 9.12p,ar 9.12p,,
+22.4,"North Hawthorne, N.J.",1,NJ,E,ar 6.49p,7.50p,,,,ar 1.25a,ar 1.25a
+24.2,"Midland Park, N.J.",0,NJ,E,,7.53p,,,,,
+25.4,"Wortendyke, N.J.",0,NJ,E,,7.56p,,,,,
+26.9,"Wyckoff, N.J.",0,NJ,E,,7.59p,,,,,
+28.6,"Campgaw, N.J.",0,NJ,E,,8.02p,,,,,
+29.7,"Crystal Lake, N.J.",0,NJ,E,,,,,,,
+31.0,"Oakland, N.J.",0,NJ,E,,8.09p,,,,,
+32.0,"West Oakland, N.J.",0,NJ,E,,f8.10p,,,,,
+34.0,"Pompton Lakes, N.J.",0,NJ,E,,8.14p,,,,,
+34.5,"Pompton Junction, N.J.",0,NJ,E,,,,,,,
+35.7,"Bloomingdale, N.J.",0,NJ,E,,,,,,,
+36.9,"Butler, N.J.",1,NJ,E,,ar 8.21p,,,,,

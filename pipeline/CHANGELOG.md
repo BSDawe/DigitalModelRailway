@@ -4844,3 +4844,11 @@ SP system fixes from Brendan's review:
   - ", N.J.", ", Miss.", ", Ky.", ", Ala.", ", Fla.", ", Ga.", ", W.Va.", ", NY" and ", ON" were showing on the page (665 name entries, counted line by line).
   - Added to station_names.TAG and the page's shortName, together with the remaining U.S. states, provinces and territories and the postal codes in use (Del., Va., N.C., S.C., Okla., P.E.I., Nfld., N.W.T., Y.T., NJ, PA, QC, BC), so later railways are covered.
   - build.py now checks at every assembly: "state tags: N not hidden", with "!!" naming any tag not on the list, or a difference between the two copies.
+
+## Version 450
+
+- The New York, Susquehanna & Western Railroad (Brendan, 21 Dec 2026; new steps nysw_build and nysw_ferry_build; kind SQ, amber): Official Guide tables dated April 25, 1948, transcribed in tools/nysw_gen.py.
+  - Butler and North Hawthorne - Jersey City (the Erie's Pavonia Terminal, Brendan), and the additional service Paterson City (Straight St.) - Susquehanna Transfer. Six lines, 109 trips (weekday, Saturday, Sunday and holiday patterns).
+  - Eastern Daylight Saving time as printed, shown four hours earlier. The table names July 5 as a holiday, so Monday runs the holiday service.
+  - Track: Mississippi Rails (Brendan's KMZ). Croxton - Jersey City, over the Erie, is a straight dashed estimate. Printed miles fit the track to about 0.1 mile, so most stations are placed by them. Susquehanna Transfer is at Brendan's point (40.776306 N, 74.041889 W). Ridgefield Park is shared with the West Shore.
+  - The Chambers Street ferry sailings printed with the trains are drawn as boats, like the West Shore's; the Times Square motor coaches are not drawn.

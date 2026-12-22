@@ -1,0 +1,36 @@
+# New York, Susquehanna & Western, Official Guide, May 1948 (tables dated April 25, 1948). Written by tools/nysw_gen.py (notes and signs there).
+# Eastward trains that run in and out of Paterson City (Straight St.)
+#train col=924 num=924 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=914 num=914 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=834 num=834 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+mile,station,principal,prov,tz,924,914,834
+0.0,"Butler, N.J.",1,NJ,E,lv 3.12p,lv 6.16a,
+1.2,"Bloomingdale, N.J.",0,NJ,E,,,
+2.4,"Pompton Junction, N.J.",0,NJ,E,,,
+2.9,"Pompton Lakes, N.J.",0,NJ,E,3.20p,6.21a,
+4.9,"West Oakland, N.J.",0,NJ,E,,f6.25a,
+5.9,"Oakland, N.J.",0,NJ,E,3.25p,6.26a,
+7.2,"Crystal Lake, N.J.",0,NJ,E,,f6.29a,
+8.3,"Campgaw, N.J.",0,NJ,E,3.29p,6.32a,
+10.0,"Wyckoff, N.J.",0,NJ,E,3.33p,6.35a,
+11.5,"Wortendyke, N.J.",0,NJ,E,3.36p,6.38a,
+12.7,"Midland Park, N.J.",0,NJ,E,3.39p,6.41a,
+14.5,"North Hawthorne, N.J.",1,NJ,E,3.43p,6.45a,lv 5.15p
+15.1,"Hawthorne, N.J.",0,NJ,E,3.47p,6.47a,5.17p
+16.0,"Riverside, N.J.",0,NJ,E,f3.49p,6.49a,5.18p
+16.6,"Paterson City (Straight St.), N.J.",1,NJ,E,4.00p,7.00a,5.30p
+17.4,"Paterson (Broadway), N.J.",1,NJ,E,4.03p,7.03a,5.33p
+18.6,"Vreeland Avenue, N.J.",0,NJ,E,4.06p,7.06a,5.36p
+19.2,"East Paterson, N.J.",0,NJ,E,4.08p,7.08a,5.38p
+20.5,"Passaic Junction, N.J.",0,NJ,E,f4.09p,f7.11a,
+21.8,"Rochelle Park, N.J.",0,NJ,E,4.13p,7.14a,
+22.5,"Maywood, N.J.",0,NJ,E,4.16p,7.16a,f5.42p
+23.3,"Prospect Avenue, N.J.",0,NJ,E,,f7.18a,
+24.0,"Hackensack, N.J.",1,NJ,E,4.22p,7.20a,5.45p
+24.7,"Bogota, N.J.",0,NJ,E,,f7.22a,
+26.1,"Ridgefield Park, N.J.",0,NJ,E,f4.25p,f7.24a,
+26.8,"Little Ferry, N.J.",0,NJ,E,4.27p,7.26a,
+29.4,"Babbitt, N.J.",0,NJ,E,f4.31p,f7.29a,
+31.8,"North Bergen, N.J.",0,NJ,E,,,
+32.0,"Susquehanna Transfer, N.J.",1,NJ,E,4.35p,7.33a,ar 5.55p
+36.9,"Jersey City, N.J.",1,NJ,E,ar 4.44p,ar 7.43a,
