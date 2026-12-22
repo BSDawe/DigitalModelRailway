@@ -127,6 +127,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
+## Wabash and Ann Arbor (started 22 Dec 2026)
+- [ ] Table 11 (St. Louis - Decatur - Chicago, p. 249) transcribed: tools/wab_gen.py, timetables_wab/wab_t011.csv. Not built: wanted the Mississippi Rails KMZ, the other Wabash pages (Table 12 Decatur - Detroit takes Nos. 1 - 4), and the Ann Arbor's page and KMZ.
+- [ ] Ask Brendan: the columns headed "Fht." (70, 71, 74, 75, 76, 99): enter as mixed trains or leave out? Transcribed in wab_gen.py, switched off (FREIGHT).
+- Shared stations: St. Louis Union Station, Chicago Dearborn Station (on the map); Forrest (TP&W), Gibson City and Litchfield (IC), Englewood: to settle at the build. Livery: the Lehigh Valley's red.
+
 ## REMIND BRENDAN after the next system is built (he asked, 22 Dec 2026)
 - [ ] TP&W: bridge track Hamilton - Keokuk and a point for the Keokuk station.
 - [ ] GB&W: track from the bridge into Winona and a point for its station there.

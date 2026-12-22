@@ -1,0 +1,77 @@
+# Wabash, Official Guide, May 1948, Table 11 (April 25, 1948), page 249. Written by tools/wab_gen.py (notes and signs there).
+#train col=12 num=12 dir=down days="ex Sun" kind=passenger
+#train col=18 num=18 dir=down days="daily" kind=passenger
+#train col=2 num=2 dir=down days="daily" kind=passenger
+#train col=24 num=24 dir=down days="daily" kind=passenger name="Blue Bird"
+#train col=10 num=10 dir=down days="daily" kind=passenger name="Banner Blue"
+#train col=4 num=4 dir=down days="daily" kind=passenger
+#train col=11 num=11 dir=up days="daily" kind=passenger name="Banner Blue"
+#train col=21 num=21 dir=up days="daily" kind=passenger name="Blue Bird"
+#train col=13 num=13 dir=up days="ex Sun" kind=passenger
+#train col=17 num=17 dir=up days="daily" kind=passenger
+#train col=3 num=3 dir=up days="daily" kind=passenger
+#train col=1 num=1 dir=up days="daily" kind=passenger
+mile,station,principal,prov,tz,12,18,2,24,10,4,11,21,13,17,3,1
+0,"St. Louis, Mo.",1,MO,C,,11.30p,6.15p,4.45p,12.00p,9.15a,4.55p,10.00p,,7.15a,8.15a,7.00p
+5.6,"Delmar Boulevard, Mo.",0,MO,C,,11.46p,6.30p,4.58p,12.13p,9.29a,4.37p,9.42p,,6.51a,7.51a,6.34p
+8.3,"Granite City, Ill.",1,IL,C,,12.14a[f],6.56p[f],5.22p[f],12.37p[f],9.54a[f],4.10p[f],9.16p[f],,6.23a[f],7.23a[f],6.08p[f]
+11.3,"Nameoki, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+13.8,"Mitchell, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+21.8,"Edwardsville, Ill.",0,IL,C,,12.32a[f],7.14p,-,12.50p[f],10.10a,3.56p[f],-,,6.02a,7.05a[f],5.51p[f]
+32.6,"Worden, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+38.5,"Staunton, Ill.",0,IL,C,,-,-,-,-,10.27a[f],-,-,,5.33a[f],6.45a[f],5.29p[f]
+44.2,"Mt. Olive, Ill.",0,IL,C,,-,-,-,-,-,-,-,,5.22a[f],6.38a[f],5.22p[f]
+52.3,"Litchfield, Ill.",1,IL,C,,1.15a,7.53p,6.04p[f],1.19p[f],10.44a,3.25p[f],8.34p[f],,5.11a,6.27a,5.12p
+63.3,"Raymond, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+66.6,"Harvel, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+72.6,"Morrisonville, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+76.4,"Palmer, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+84.8,"Taylorville, Ill.",1,IL,C,,1.59a,8.30p,6.33p[f],1.49p[f],11.19a,2.55p[f],8.05p[f],,4.25a,5.42a[f],4.33p
+93.5,"Stonington, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+99,"Blue Mound, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+104.9,"Boody, Ill.",0,IL,C,,-,-,-,-,-,-,-,,-,-,-
+113.2,"Decatur, Ill.",1,IL,C,12.45a,ar 2.35a / lv 2.45a,9.05p,ar 7.02p / lv 7.05p,ar 2.17p / lv 2.22p,11.52a,ar 2.22p / lv 2.27p,ar 7.34p / lv 7.37p,8.50p,ar 3.35a / lv 3.45a,5.05a,3.57p
+114.3,"East Decatur, Ill.",0,IL,C,-,-,,-,-,,-,-,-,-,,
+121,"Oakley, Ill.",0,IL,C,-,-,,-,-,,-,-,-,-,,
+125.1,"Cerro Gordo, Ill.",0,IL,C,12.59a[f],-,,-,-,,-,-,8.36p[f],-,,
+133.4,"Bement, Ill.",1,IL,C,1.10a,-,,-,-,,-,-,8.27p,-,,
+140.7,"Monticello, Ill.",1,IL,C,1.25a,3.22a[f],,-,2.53p[f],,1.49p[f],-,8.17p,2.44a,,
+146.4,"Lodge, Ill.",0,IL,C,1.33a[f],-,,-,-,,-,-,8.09p[f],-,,
+149.6,"Galesville, Ill.",0,IL,C,1.38a[f],-,,-,-,,-,-,8.05p[f],-,,
+154.5,"Mansfield, Ill.",0,IL,C,1.48a,-,,-,-,,-,-,8.00p[f],-,,
+158.4,"Blue Ridge, Ill.",0,IL,C,1.54a[f],-,,-,-,,-,-,7.56p[f],-,,
+160.6,"Osman, Ill.",0,IL,C,1.57a[f],-,,-,-,,-,-,7.53p[f],-,,
+162.3,"Lotus, Ill.",0,IL,C,2.00a[f],-,,-,-,,-,-,7.42p[f],-,,
+165.5,"Foosland, Ill.",0,IL,C,2.06a[f],-,,-,-,,-,-,7.38p[f],-,,
+173.6,"Gibson City, Ill.",1,IL,C,2.24a,4.05a[f],,-,-,,-,-,7.18p,1.49a,,
+181.7,"Sibley, Ill.",0,IL,C,2.36a[f],-,,-,-,,-,-,7.07p[f],-,,
+186.3,"Strawn, Ill.",0,IL,C,2.44a[f],-,,-,-,,-,-,7.00p[f],-,,
+193.3,"Forrest, Ill.",1,IL,C,ar 2.56a / lv 3.06a,ar 4.32a / lv 4.36a,,-,3.50p,,12.57p,-,ar 6.46p / lv 6.49p,ar 1.15a / lv 1.22a,,
+198.3,"Wing, Ill.",0,IL,C,3.17a[f],-,,-,-,,-,-,6.41p[f],-,,
+203.3,"Saunemin, Ill.",0,IL,C,3.28a[f],-,,-,-,,-,-,6.36p[f],-,,
+209.1,"Emington, Ill.",0,IL,C,3.39a[f],-,,-,-,,-,-,6.30p[f],-,,
+213.5,"Campus, Ill.",0,IL,C,3.49a[f],-,,-,-,,-,-,6.26p[f],-,,
+219.7,"Reddick, Ill.",0,IL,C,4.00a[f],-,,-,-,,-,-,6.20p[f],-,,
+225.9,"Essex, Ill.",0,IL,C,4.11a[f],-,,-,-,,-,-,6.14p[f],-,,
+231.5,"Custer Park, Ill.",0,IL,C,4.22a[f],-,,-,-,,-,-,6.08p[f],-,,
+232.8,"Ritchie, Ill.",0,IL,C,4.26a[f],-,,-,-,,-,-,6.06p[f],-,,
+238.7,"Symerton, Ill.",0,IL,C,4.37a[f],-,,-,-,,-,-,6.00p[f],-,,
+246.1,"Manhattan, Ill.",0,IL,C,4.59a,-,,-,-,,-,-,5.52p[f],-,,
+251.1,"Brisbane, Ill.",0,IL,C,5.09a[f],-,,-,-,,-,-,5.46p[f],-,,
+252.1,"Steele, Ill.",0,IL,C,5.11a[f],-,,-,-,,-,-,-,-,,
+255.6,"Marley, Ill.",0,IL,C,5.19a[f],-,,-,-,,-,-,5.41p[f],-,,
+262.5,"Orland Park, Ill.",0,IL,C,5.55a,6.18a[f],,-,-,,-,-,5.32p,-,,
+264.5,"Southmoor, Ill.",0,IL,C,-,-,,-,-,,-,-,-,-,,
+265.8,"Palos Park, Ill.",0,IL,C,6.01a,-,,-,-,,-,-,5.26p,-,,
+267.9,"Worth, Ill.",0,IL,C,6.05a,-,,-,-,,-,-,5.22p,-,,
+269.3,"Chicago Ridge, Ill.",0,IL,C,6.08a,-,,-,-,,-,-,5.19p,-,,
+270.9,"Oak Lawn, Ill.",0,IL,C,6.16a,-,,-,-,,-,-,5.16p,-,,
+273.5,"Ashburn, Ill.",0,IL,C,6.22a,-,,-,-,,-,-,5.12p,-,,
+274.9,"Landers, Ill.",0,IL,C,6.25a,-,,-,-,,-,-,5.08p,-,,
+275.6,"Western Avenue, Ill.",0,IL,C,6.27a,-,,-,-,,-,-,5.06p,-,,
+276.6,"Ashland Avenue, Ill.",0,IL,C,6.30a,-,,-,-,,-,-,5.03p,-,,
+277.1,"Racine Avenue, Ill.",0,IL,C,6.32a,-,,-,-,,-,-,4.59p,-,,
+277.6,"Halsted Street, Ill.",0,IL,C,6.35a,-,,-,-,,-,-,4.57p,-,,
+279.1,"Englewood (63d St.), Ill.",1,IL,C,6.39a,6.54a,,9.55p,5.25p,,11.29a,4.49p[f],4.54p,11.29p,,
+281.1,"Forty-seventh Street, Ill.",0,IL,C,6.44a,6.59a[f],,-,-,,-,-,4.49p,-,,
+285.7,"Chicago, Ill.",1,IL,C,6.57a,7.10a,,10.10p,5.40p,,11.15a,4.35p,4.40p,11.15p,,
