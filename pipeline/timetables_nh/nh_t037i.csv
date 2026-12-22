@@ -1,0 +1,29 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 37 and 42 (April 25, 1948). Boston - Whitman - Plymouth (return). Written by tools/nh_gen2.py (signs and notes there).
+#train col=702 num=702 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=704 num=704 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=706 num=706 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=730 num=730 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=708 num=708 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=710 num=710 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=724 num=724 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=712 num=712 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=734 num=734 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=714 num=714 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=720 num=720 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=728 num=728 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=718 num=718 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=726 num=726 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=722 num=722 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+mile,station,principal,prov,tz,702,704,706,730,708,710,724,712,734,714,720,728,718,726,722
+0.0,"Plymouth, Mass.",1,MA,E,,lv 6.02a,lv 6.35a,lv 7.30a,,,lv 10.15a,,,,lv 2.32p,lv 3.00p,lv 6.30p,lv 7.00p,
+2.0,"Cordage, Mass.",0,MA,E,,6.07a,6.40a,7.34a,,,10.19a,,,,2.37p,3.04p,6.45p,7.05p,
+4.1,"Kingston, Mass.",0,MA,E,,6.11a,6.44a,7.38a,,,10.23a,,,,2.41p,3.08p,6.50p,7.09p,
+10.3,"Monponsett, Mass.",0,MA,E,,6.20a,6.53a,7.48a,,,10.33a,,,,2.50p,3.18p,7.00p,7.18p,
+12.8,"South Hanson, Mass.",0,MA,E,,6.25a,6.58a,7.53a,,,10.38a,,,,2.55p,3.23p,7.07p,7.23p,
+16.3,"Whitman, Mass.",0,MA,E,lv 5.37a,6.33a,7.06a,7.59a,lv 8.25a,lv 10.25a,10.44a,lv 12.19p,lv 2.10p,lv 2.16p,3.01p,3.29p,7.17p,7.29p,lv 8.10p
+18.2,"Abington, Mass.",0,MA,E,5.42a,6.38a,7.10a,8.03a,8.28a,10.28a,10.48a,12.22p,2.14p,2.19p,3.05p,3.33p,7.22p,7.33p,8.15p
+19.6,"North Abington, Mass.",1,MA,E,5.47a,6.42a,7.14a,8.06a,8.32a,10.32a,10.51a,12.26p,2.17p,2.23p,3.08p,3.36p,7.36p,7.36p,8.19p
+22.5,"South Weymouth, Mass.",0,MA,E,5.52a,6.48a,7.20a,8.11a,8.37a,10.37a,10.56a,12.31p,2.22p,2.28p,3.14p,3.41p,7.41p,7.41p,8.24p
+26.0,"South Braintree, Mass.",0,MA,E,5.59a,6.55a,7.26a,,8.44a,10.44a,,12.38p,2.29p,2.35p,3.21p,,,,8.31p
+27.3,"Braintree, Mass.",1,MA,E,6.03a,,,8.20a,ar 8.47a,ar 10.47a,11.05a,ar 12.41p,2.32p,ar 2.38p,3.25p,3.50p,7.53p,7.49p,ar 8.35p
+37.4,"Boston (South Station), Mass.",1,MA,E,ar 6.27a,ar 7.17a,ar 7.48a,ar 8.45a,,,ar 11.25a,,ar 2.50p,,ar 3.45p,ar 4.10p,ar 8.23p,ar 8.10p,

@@ -1,0 +1,40 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 42 (April 25, 1948). Boston - Quincy - Braintree. Written by tools/nh_gen2.py (signs and notes there).
+#train col=601 num=601 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=603 num=603 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=651 num=651 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=607 num=607 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=609 num=609 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=611 num=611 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=605 num=605 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=615 num=615 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=617 num=617 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=619 num=619 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=621 num=621 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Train num=Train dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=625 num=625 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=627 num=627 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Trainx num=Train dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=629 num=629 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=631 num=631 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=689 num=689 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=633 num=633 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Trainxx num=Train dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Trainxxx num=Train dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=637 num=637 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=639 num=639 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=661 num=661 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=643 num=643 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Trainxxxx num=Train dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=Trainxxxxx num=Train dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=647 num=647 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=649 num=649 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=693 num=693 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+#train col=693x num=693 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 42, April 25, 1948)."
+mile,station,principal,prov,tz,601,603,651,607,609,611,605,615,617,619,621,Train,625,627,Trainx,629,631,689,633,Trainxx,Trainxxx,637,639,661,643,Trainxxxx,Trainxxxxx,647,649,693,693x
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 4.25a,lv 5.05a,lv 5.25a,lv 6.05a,lv 6.30a,lv 7.00a,lv 7.35a,lv 8.12a,lv 9.15a,lv 10.15a,lv 11.15a,lv 11.50a,lv 12.15p,lv 1.15p,lv 1.15p,lv 2.15p,lv 3.15p,lv 3.38p,lv 3.56p,lv 4.26p,lv 4.45p,lv 4.38p,lv 5.15p,lv 6.15p,lv 7.20p,lv 8.00p,lv 9.30p,lv 9.42p,lv 11.00p,lv 4.23p,lv 4.23p
+5.3,"Atlantic, Mass.",0,MA,E,~4.38a,~5.15a,~5.38a,~6.19a,~6.43a,~7.13a,~7.48a,~8.26a,~9.28a,~10.27a,~11.28a,~12.03p,~12.27p,~1.27p,~1.28p,~2.27p,~3.29p,~3.51p,~4.11p,~4.39p,~4.58p,~4.53p,~5.27p,~6.27p,~7.33p,~8.13p,~9.43p,~9.54p,~11.13p,,
+5.9,"Norfolk Downs, Mass.",0,MA,E,~4.39a,~5.16a,~5.39a,~6.20a,~6.44a,~7.14a,~7.49a,~8.27a,~9.29a,~10.28a,~11.29a,~12.04p,~12.28p,~1.28p,~1.29p,~2.28p,~3.30p,~3.53p,~4.13p,~4.40p,~4.59p,~4.54p,~5.28p,~6.28p,~7.34p,~8.14p,~9.44p,~9.55p,~11.15p,,
+6.6,"Wollaston, Mass.",0,MA,E,~4.41a,~5.17a,~5.41a,~6.22a,~6.46a,~7.16a,~7.51a,~8.29a,~9.31a,~10.30a,~11.31a,~12.06p,~12.30p,~1.30p,~1.31p,~2.30p,~3.32p,~3.54p,~4.15p,~4.42p,~5.01p,~4.56p,~5.30p,~6.30p,~7.36p,~8.16p,~9.46p,~9.57p,~11.16p,,
+8.0,"Quincy, Mass.",1,MA,E,4.44a,5.20a,5.44a,6.26a,6.49a,7.19a,7.54a,8.33a,9.34a,10.33a,11.34a,~12.09p,12.33p,1.33p,~1.34p,2.33p,3.36p,3.58p,4.19p,~4.45p,~5.04p,5.00p,5.33p,6.33p,7.39p,~8.19p,~9.49p,10.00p,11.20p,4.40p,
+8.9,"Quincy Adams, Mass.",0,MA,E,~4.47a,~5.23a,~5.47a,~6.29a,~6.54a,~7.23a,~7.57a,~8.37a,~9.37a,~10.38a,~11.37a,~12.12p,~12.38p,~1.38p,~1.37p,~2.37p,~3.39p,~4.01p,~4.22p,~4.48p,~5.07p,~5.03p,~5.39p,~6.39p,~7.42p,~8.22p,~9.52p,~10.06p,~11.23p,,
+10.1,"Braintree, Mass.",1,MA,E,ar 4.50a,ar 5.26a,ar 5.50a,ar 6.32a,ar 7.00a,ar 7.29a,ar 8.00a,ar 8.42a,ar 9.40a,ar 10.45a,ar 11.40a,ar ~12.15p,ar 12.45p,ar 1.45p,ar ~1.40p,ar 2.43p,ar 3.43p,ar 4.05p,ar 4.26p,ar ~4.51p,ar ~5.10p,ar 5.08p,ar 5.47p,ar 6.46p,ar 7.45p,ar ~8.25p,ar ~9.55p,ar 10.15p,ar 11.26p,ar 4.46p,ar 4.46p

@@ -1,0 +1,7 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 24 (April 25, 1948). Taunton - Fall River. Written by tools/nh_gen2.py (signs and notes there).
+#train col=889 num=889 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 24, April 25, 1948)."
+#train col=897 num=897 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 24, April 25, 1948)."
+#train col=895 num=895 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 24, April 25, 1948)."
+mile,station,principal,prov,tz,889,897,895
+0.0,"Taunton, Mass.",1,MA,E,lv 6.40a,lv 12.35p,lv 5.13p
+16.9,"Fall River, Mass.",1,MA,E,ar 7.08a,ar 1.02p,ar 5.40p

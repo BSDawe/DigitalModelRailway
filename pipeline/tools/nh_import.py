@@ -31,6 +31,14 @@ for n, o, q in (('Worcester Union Station', 'nyc', [[-71.79972715, 42.25876393],
                 ('Pittsfield Union Station', 'nyc', [[-73.2622609, 42.4479783], [-73.255866, 42.450629], [-73.254238, 42.451219], [-73.252984, 42.451582], [-73.251924, 42.451797], [-73.247589, 42.452408]]), ('New Britain', 'nh', 'NB'),
                 ('Willimantic', 'nh', [[-72.21786, 41.71238], [-72.21277, 41.71119]])): F.append(dict(type='Feature', properties=dict(name=n + ' link (Claude)', own=o), geometry=dict(type='LineString', coordinates=q)))
 e = {f['properties']['name']: f['geometry']['coordinates'] for f in F}
+# Providence: the 1980s relocated line is cut where Brendan's old Union Station right-of-way runs (traces/nh/providence_union_station_brendan.geojson)
+for f in F:
+    q = f['geometry']['coordinates']; n = f['properties']['name']
+    if n == 'CT/RI State Line to Providence RI':
+        k = next((i for i, c in enumerate(q) if c[0] > -71.42380 and c[1] > 41.82), None)
+        if k: del q[k:]
+    elif n in ('Providence RI to Pawtucket RI', 'Providence RI to Boston Switch RI'):
+        assert q[0][1] < q[-1][1]; del q[:next(i for i, c in enumerate(q) if c[1] > 41.83080)]
 for f in F:
     if f['geometry']['coordinates'] == 'NB': f['geometry']['coordinates'] = min(([a, b] for a in (e['Bristol CT to New Britain CT'][0], e['Bristol CT to New Britain CT'][-1]) for b in (e['Newington Jct to New Britain CT'][0], e['Newington Jct to New Britain CT'][-1])), key=lambda q: abs(q[0][0] - q[1][0]) + abs(q[0][1] - q[1][1]))
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price), New York New Haven & Hartford KMZ', features=F), open(sys.argv[2], 'w'), separators=(',', ':'))

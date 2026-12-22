@@ -1,0 +1,33 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 40, 41 and 42 (April 25, 1948). Boston - Middleboro - Hyannis. Written by tools/nh_gen2.py (signs and notes there).
+#train col=741 num=741 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=781 num=781 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=743 num=743 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=745 num=745 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=763 num=763 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=791 num=791 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=773 num=773 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=769 num=769 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=777 num=777 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=779 num=779 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+mile,station,principal,prov,tz,741,781,743,745,763,791,773,769,777,779
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 4.48a,lv 12.30p,lv 4.33p,,lv 7.25a,,lv 12.55p,lv 2.48p,lv 3.53p,lv 6.30p
+8.0,"Quincy, Mass.",1,MA,E,,12.50p,,,,,,,,
+10.1,"Braintree, Mass.",1,MA,E,5.12a,12.57p,,lv 5.15p,v7.43a,,,,,
+11.4,"South Braintree, Mass.",0,MA,E,5.15a,1.00p,4.59p,,,,,,,
+12.9,"Braintree Highlands, Mass.",0,MA,E,5.19a,1.05p,5.04p,5.21p,,,,,,
+15.0,"Holbrook, Mass.",0,MA,E,5.23a,1.09p,5.08p,5.25p,,,,,4.19p,
+16.8,"Avon, Mass.",0,MA,E,5.32a,1.13p,5.12p,5.29p,,,,,,
+18.5,"Montello, Mass.",0,MA,E,5.39a,1.16p,5.16p,5.33p,,,,,,
+20.0,"Brockton, Mass.",1,MA,E,5.49a,1.21p,5.20p,5.37p,ar 7.57a / lv 7.59a,,1.29p,3.23p,4.32p,7.03p
+21.6,"Campello, Mass.",0,MA,E,ar 5.55a,ar 1.25p,ar 5.23p,5.41p,,,,,,
+26.9,"Bridgewater, Mass.",0,MA,E,,,,5.51p,8.10a,,1.40p,3.33p,4.43p,7.15p
+30.5,"South Bridgewater, Mass.",0,MA,E,,,,f5.57p,u8.17a,,1.47p,,,
+34.6,"Middleboro, Mass.",1,MA,E,,,,ar 6.06p,ar 8.25a / lv 8.30a,,ar 1.54p / lv 1.57p,3.44p,ar 4.53p / lv 4.56p,ar 7.25p / lv 7.30p
+49.3,"Wareham, Mass.",0,MA,E,,,,,8.50a,,2.17p,4.03p,5.16p,7.50p
+51.3,"Onset, Mass.",0,MA,E,,,,,8.55a,,2.22p,4.08p,5.21p,7.55p
+54.6,"Buzzards Bay, Mass.",1,MA,E,,,,,ar 9.02a / lv 9.09a,lv 9.08a,ar 2.27p / lv 2.32p,ar 4.13p / lv 4.18p,ar 5.27p / lv 5.33p,ar 8.05p / lv 8.09p
+62.0,"Sandwich, Mass.",0,MA,E,,,,,9.22a,9.22a,2.45p,4.36p,5.48p,8.24p
+69.7,"West Barnstable, Mass.",0,MA,E,,,,,9.34a,9.34a,2.57p,4.48p,5.59p,8.35p
+73.3,"Barnstable, Mass.",0,MA,E,,,,,9.45a,9.41a,3.03p,4.53p,6.05p,8.41p
+75.8,"Yarmouth, Mass.",0,MA,E,,,,,9.52a,9.48a,3.09p,4.58p,6.10p,8.46p
+79.2,"Hyannis, Mass.",1,MA,E,,,,,ar 10.05a,ar 10.05a,ar 3.17p,ar 5.05p,ar 6.20p,ar 8.55p

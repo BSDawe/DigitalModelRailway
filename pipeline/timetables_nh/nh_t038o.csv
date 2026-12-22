@@ -1,0 +1,13 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 38 (April 25, 1948). New York - Providence - Taunton (Cape Codders). Written by tools/nh_gen2.py (signs and notes there).
+#train col=110 num=110 dir=down days="Fri" kind=passenger name="Night Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=108 num=108 dir=down days="Fri" kind=passenger name="Neptune" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=104 num=104 dir=down days="ex Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=106 num=106 dir=down days="Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+mile,station,principal,prov,tz,110,108,104,106
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,lv 11.40p,lv 3.35p,lv 9.35a,lv 8.20a
+4.2,"New York (125th Street), N.Y.",1,NY,E,,,e9.45a,e8.30a
+33.1,"Stamford, Conn.",1,CT,E,,,e10.22a,e9.07a
+72.3,"New Haven, Conn.",1,CT,E,e1.38a,e5.12p,e11.14a,e10.00a
+123.1,"New London, Conn.",1,CT,E,,,e12.12p,e10.56a
+185.3,"Providence, R.I.",1,RI,E,,e7.16p,e1.23p,e12.09p
+207.8,"Taunton, Mass.",1,MA,E,ar 4.54a,ar 7.50p,ar 1.59p,ar 12.46p

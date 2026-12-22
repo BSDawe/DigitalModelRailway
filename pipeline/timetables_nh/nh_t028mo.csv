@@ -1,0 +1,15 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 28 (April 25, 1948). Needham Junction - West Medway. Written by tools/nh_gen2.py (signs and notes there).
+#train col=983 num=983 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=987 num=987 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=989 num=989 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=993 num=993 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+mile,station,principal,prov,tz,983,987,989,993
+0.0,"Needham Junction, Mass.",1,MA,E,lv 7.00a,lv 1.01p,lv 3.53p,lv 5.09p
+1.8,"Charles River, Mass.",0,MA,E,f7.04a,1.05p,3.57p,5.13p
+3.2,"Dover, Mass.",0,MA,E,f7.08a,1.09p,4.01p,5.17p
+6.1,"Farm Street, Mass.",0,MA,E,f7.14a,1.15p,4.07p,5.23p
+7.3,"Medfield Junction, Mass.",0,MA,E,f7.18a,1.19p,4.11p,5.27p
+9.5,"Clicquot, Mass.",0,MA,E,f7.23a,1.24p,4.16p,5.32p
+10.0,"Millis, Mass.",0,MA,E,f7.26a,1.27p,4.19p,5.35p
+12.6,"Medway, Mass.",0,MA,E,f7.31a,1.32p,4.24p,5.40p
+14.0,"West Medway, Mass.",1,MA,E,ar 7.34a,ar 1.35p,ar 4.27p,ar 5.43p

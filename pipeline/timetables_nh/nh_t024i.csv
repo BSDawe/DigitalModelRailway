@@ -1,0 +1,17 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 23 and 24 (April 25, 1948). Boston - Taunton - New Bedford (return). Written by tools/nh_gen2.py (signs and notes there).
+#train col=804 num=804 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=806 num=806 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=812 num=812 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=822 num=822 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=814 num=814 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=818 num=818 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=816 num=816 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=820 num=820 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+mile,station,principal,prov,tz,804,806,812,822,814,818,816,820
+0.0,"New Bedford, Mass.",1,MA,E,lv 5.50a,lv 7.15a,lv 10.45a,lv 11.05a,lv 2.30p,lv 6.55p,lv 7.10p,lv 9.00p
+20.2,"Taunton, Mass.",1,MA,E,ar 6.20a / lv 6.23a,7.41a,11.13a,11.33a,ar 2.59p / lv 3.02p,ar 7.22p / lv 7.34p,7.37p,9.27p
+31.1,"Mansfield, Mass.",1,MA,E,6.40a,7.57a,11.29a,11.49a,ar 3.19p / lv 3.20p,ar 7.50p / lv 8.05p,7.53p,9.44p
+37.9,"Sharon, Mass.",0,MA,E,6.51a,8.07a,11.38a,11.58a,3.30p,8.18p,8.01p,9.53p
+41.1,"Canton Junction, Mass.",0,MA,E,6.57a,8.13a,11.43a,12.03p,3.38p,ar 8.23p / lv 8.28p,8.06p,9.58p
+54.9,"Boston (Back Bay Station), Mass.",1,MA,E,7.15a,8.30a,12.00p,12.20p,3.55p,8.50p,8.25p,10.15p
+56.0,"Boston (South Station), Mass.",1,MA,E,ar 7.20a,ar 8.35a,ar 12.05p,ar 12.25p,ar 4.00p,ar 8.55p,ar 8.30p,ar 10.20p

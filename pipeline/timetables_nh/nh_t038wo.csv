@@ -1,0 +1,8 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 38 (April 25, 1948). Buzzards Bay - Woods Hole (Cape Codders). Written by tools/nh_gen2.py (signs and notes there).
+#train col=833 num=833 dir=down days="Sat" kind=passenger name="Night Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=845 num=845 dir=down days="Fri" kind=passenger name="Neptune" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=837 num=837 dir=down days="ex Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=841 num=841 dir=down days="Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+mile,station,principal,prov,tz,833,845,837,841
+0.0,"Buzzards Bay, Mass.",1,MA,E,lv 5.50a,lv 8.40p,lv 2.48p,lv 1.35p
+17.4,"Woods Hole, Mass.",1,MA,E,ar 7.05a,ar 9.20p,ar 3.40p,ar 2.25p

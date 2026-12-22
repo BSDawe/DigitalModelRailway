@@ -1,0 +1,23 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 28 (April 25, 1948). Boston - Needham Heights. Written by tools/nh_gen2.py (signs and notes there).
+#train col=929 num=929 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=949 num=949 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=957 num=957 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=927 num=927 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=937 num=937 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=931 num=931 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=951 num=951 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=939 num=939 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=941 num=941 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=955 num=955 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+#train col=959 num=959 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 28, April 25, 1948)."
+mile,station,principal,prov,tz,929,949,957,927,937,931,951,939,941,955,959
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 7.39a,lv 11.20a,lv 12.20p,lv 2.20p,lv 3.20p,lv 3.45p,lv 4.11p,lv 4.30p,lv 4.55p,lv 8.40p,lv 10.57p
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,7.43a,11.24a,12.24p,2.25p,3.24p,3.49p,4.16p,4.35p,4.59p,8.44p,11.02p
+6.4,"Roslindale, Mass.",0,MA,E,7.52a,11.35a,12.36p,2.34p,3.35p,4.00p,4.29p,4.47p,5.10p,8.55p,11.12p
+7.2,"Bellevue, Mass.",0,MA,E,7.55a,11.37a,12.40p,2.36p,3.37p,4.03p,4.34p,4.51p,5.13p,8.57p,11.14p
+7.7,"Highland, Mass.",0,MA,E,7.57a,11.39a,12.43p,2.38p,3.39p,4.05p,4.37p,4.54p,5.16p,8.59p,11.16p
+8.1,"West Roxbury, Mass.",0,MA,E,7.59a,11.41a,12.47p,2.40p,3.41p,4.07p,4.40p,4.57p,5.18p,9.01p,11.18p
+10.9,"Bird's Hill, Mass.",0,MA,E,8.05a,11.47a,12.54p,2.46p,3.47p,4.13p,4.48p,5.04p,5.24p,9.07p,11.24p
+12.0,"Needham Junction, Mass.",1,MA,E,8.09a,11.50a,12.58p,2.49p,3.50p,4.16p,4.51p,5.07p,5.27p,9.10p,11.27p
+12.7,"Needham, Mass.",0,MA,E,8.12a,11.53a,1.03p,2.52p,3.53p,4.19p,4.54p,5.10p,5.30p,9.16p,11.33p
+13.6,"Needham Heights, Mass.",1,MA,E,ar 8.15a,ar 11.56a,ar 1.06p,ar 2.55p,ar 3.56p,ar 4.22p,ar 4.57p,ar 5.13p,ar 5.33p,ar 9.20p,ar 11.37p

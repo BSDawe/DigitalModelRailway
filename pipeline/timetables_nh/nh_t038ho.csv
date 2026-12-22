@@ -1,0 +1,10 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 38 (April 25, 1948). Taunton - Hyannis (Cape Codders). Written by tools/nh_gen2.py (signs and notes there).
+#train col=831 num=831 dir=down days="Sat" kind=passenger name="Night Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=843 num=843 dir=down days="Fri" kind=passenger name="Neptune" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=835 num=835 dir=down days="ex Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+#train col=839 num=839 dir=down days="Sun" kind=passenger name="Day Cape Codder" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 38, April 25, 1948)."
+mile,station,principal,prov,tz,831,843,835,839
+0.0,"Taunton, Mass.",1,MA,E,lv 4.54a,lv 7.50p,lv 1.59p,lv 12.46p
+30.1,"Buzzards Bay, Mass.",1,MA,E,5.50a,8.40p,2.48p,1.35p
+51.3,"Yarmouth, Mass.",0,MA,E,e6.38a,9.22p,3.30p,2.17p
+54.7,"Hyannis, Mass.",1,MA,E,ar 6.45a,ar 9.30p,ar 3.40p,ar 2.25p

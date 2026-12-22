@@ -1,0 +1,21 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 23 and 24 (April 25, 1948). Boston - Taunton - New Bedford. Written by tools/nh_gen2.py (signs and notes there).
+#train col=803 num=803 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=805 num=805 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=807 num=807 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=809 num=809 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=811 num=811 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=813 num=813 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=815 num=815 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=815x num=815 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+#train col=821 num=821 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 23 and 24, April 25, 1948)."
+mile,station,principal,prov,tz,803,805,807,809,811,813,815,815x,821
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 5.10a,lv 7.45a,lv 8.30a,lv 11.30a,lv 1.40p,lv 4.08p,lv 4.40p,lv 4.40p,lv 5.15p
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,5.15a,7.50a,8.34a,11.35a,1.45p,4.13p,4.45p,4.45p,5.20p
+9.6,"Readville, Mass.",0,MA,E,,p8.02a,,,,,4.59p,,
+14.9,"Canton Junction, Mass.",0,MA,E,ar 5.33a / lv 5.39a,8.09a,8.52a,11.51a,2.03p,4.32p,5.06p,5.06p,5.37p
+18.1,"Sharon, Mass.",0,MA,E,5.46a,8.15a,8.58a,11.57a,2.08p,,5.14p,5.14p,5.43p
+22.6,"East Foxboro, Mass.",0,MA,E,,,,,,,5.22p,5.22p,
+24.9,"Mansfield, Mass.",1,MA,E,ar 5.55a / lv 5.57a,ar 8.24a / lv 8.27a,9.07a,ar 12.07p / lv 12.08p,2.18p,y4.45p,5.27p,5.27p,5.52p
+35.8,"Taunton, Mass.",1,MA,E,ar 6.15a / lv 6.19a,ar 8.44a / lv 8.47a,9.23a,ar 12.25p / lv 12.28p,2.35p,ar 5.02p / lv 5.05p,ar 5.43p / lv 5.45p,ar 5.43p / lv 5.45p,6.08p
+56.0,"New Bedford, Mass.",1,MA,E,6.50a,ar 9.15a,ar 9.50a,ar 12.55p,ar 3.03p,ar 5.32p,ar 6.12p,ar 6.12p,ar 6.35p
+56.8,"New Bedford Wharf, Mass.",0,MA,E,ar 7.10a,,,,,,,,

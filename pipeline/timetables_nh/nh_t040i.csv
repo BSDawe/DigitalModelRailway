@@ -1,0 +1,33 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 40, 41 and 42 (April 25, 1948). Boston - Middleboro - Hyannis (return). Written by tools/nh_gen2.py (signs and notes there).
+#train col=740 num=740 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=742 num=742 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=760 num=760 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=762 num=762 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=770 num=770 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=764 num=764 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=Train num=Train dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=784 num=784 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=774 num=774 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=766 num=766 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+#train col=798 num=798 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 42, April 25, 1948)."
+mile,station,principal,prov,tz,740,742,760,762,770,764,Train,784,774,766,798
+0.0,"Hyannis, Mass.",1,MA,E,,,lv 5.32a,lv 6.05a,lv 9.40a,lv 11.10a,,lv 4.00p,,lv 4.25p,lv 7.10p
+3.4,"Yarmouth, Mass.",0,MA,E,,,5.39a,6.12a,9.52a,11.18a,,4.08p,,4.33p,7.18p
+5.9,"Barnstable, Mass.",0,MA,E,,,5.45a,6.18a,9.57a,11.23a,,4.13p,,4.39p,7.23p
+9.5,"West Barnstable, Mass.",0,MA,E,,,5.51a,6.25a,10.02a,11.30a,,4.18p,,4.48p,7.30p
+17.2,"Sandwich, Mass.",0,MA,E,,,6.01a,6.37a,10.14a,11.42a,,4.29p,,4.59p,7.40p
+24.6,"Buzzards Bay, Mass.",1,MA,E,,,ar 6.14a / lv 6.17a,ar 6.51a / lv 7.00a,ar 10.27a / lv 10.35a,ar 11.55a / lv 12.00p,lv 4.25p,ar 4.42p / lv 4.45p,,ar 5.16p / lv 5.27p,ar 7.53p / lv 8.00p
+27.9,"Onset, Mass.",0,MA,E,,,6.22a,7.05a,10.41a,12.06p,4.32p,4.51p,,5.32p,8.06p
+29.9,"Wareham, Mass.",0,MA,E,,,6.27a,7.10a,10.46a,12.11p,4.38p,4.57p,,5.45p,8.12p
+44.6,"Middleboro, Mass.",1,MA,E,lv 5.27a,,ar 6.46a / lv 6.48a,ar 7.28a / lv 7.31a,ar 11.05a / lv 11.08a,ar 12.30p / lv 12.32p,ar 4.57p / lv 5.01p,ar 5.16p / lv 5.19p,,ar 6.04p / lv 6.08p,ar 8.31p / lv 8.34p
+48.7,"South Bridgewater, Mass.",0,MA,E,f5.34a,,6.54a,,,,,,,,
+52.3,"Bridgewater, Mass.",0,MA,E,5.41a,,7.00a,7.41a,11.19a,12.42p,5.12p,5.29p,,6.19p,8.45p
+57.6,"Campello, Mass.",0,MA,E,5.51a,lv 6.22a,7.09a,,,,,,,,
+59.2,"Brockton, Mass.",1,MA,E,5.56a,6.27a,7.15a,7.52a,11.30a,12.53p,5.23p,5.39p,lv 6.03p,6.31p,8.56p
+60.7,"Montello, Mass.",0,MA,E,6.00a,6.31a,7.19a,,,,,,,,
+62.4,"Avon, Mass.",0,MA,E,6.04a,6.35a,,,,,,,6.10p,,
+64.2,"Holbrook, Mass.",0,MA,E,6.08a,6.39a,7.25a,,,,,,6.15p,,
+66.3,"Braintree Highlands, Mass.",0,MA,E,6.13a,6.44a,,,,,,,,,
+67.8,"South Braintree, Mass.",0,MA,E,6.17a,6.48a,,,,,,,6.24p,,
+69.1,"Braintree, Mass.",1,MA,E,6.20a,6.53a,,,,,,,6.28p,w6.46p,
+79.2,"Boston (South Station), Mass.",1,MA,E,ar 6.45a,ar 7.14a,ar 7.51a,ar 8.25a,ar 12.01p,ar 1.24p,ar 5.55p,ar 6.12p,ar 6.58p,ar 7.05p,ar 9.28p

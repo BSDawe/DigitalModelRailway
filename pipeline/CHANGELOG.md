@@ -4890,3 +4890,13 @@ SP system fixes from Brendan's review:
 - Track: Brendan's Mississippi Rails KMZ (tools/nh_import.py, traces/nh/nh.geojson). All on track: New York - Boston 228.8 mi, 229.0 printed; Danbury - Pittsfield, Winsted, Hartford and Willimantic lines within a mile. Short links by Claude at Stonington, Worcester, Willimantic, Pittsfield and New Britain. Broad Street Station, Philadelphia: a dashed straight line from 30th Street (no track on file).
 - Electrified: the Danbury and New Canaan branches.
 - Bus columns are not drawn; the trains they connect with between Bridgeport and Waterbury are (numbers not printed).
+
+## Version 456
+
+- The New Haven, third part (Brendan, 21 Dec 2026): the Massachusetts branches and Cape Cod, Official Guide Tables 24, 25, 27, 28, 35, 37, 38, 40, 41, 42 and 45, transcribed in tools/nh_gen4.py. The passenger service in the Guide's tables is now all on the map, except the buses and the island steamers.
+  - Boston to New Bedford and Fall River, Dedham, North Easton, Needham Heights, West Medway, Greenbush, Plymouth, West Hanover, Braintree, Middleboro, Hyannis and Woods Hole. The same trains recur across the tables: each merged and drawn once.
+  - New York - Cape Cod (Table 38): the Day Cape Codder, the Night Cape Codder and the Neptune, renumbered at Taunton and joined there; the Woods Hole sections run from Buzzards Bay.
+  - Monday runs the July 5 holiday service, as the signs give it.
+- Providence: the old Union Station right-of-way on Brendan's trace, with the station at his point; the relocated line of the 1980s is out.
+- Estimated: Atlantic, Norfolk Downs, Wollaston and Quincy Adams (Table 42 names them without times); the Quincy and far-end times of its additional trains; three misprints (No. 721 at Kingston and Cordage, No. 780 at Monument Beach).
+- 58 New Haven lines, all on track except the Philadelphia Broad Street approach.

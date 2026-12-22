@@ -3,35 +3,37 @@
 #train col=131x num=131 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
 #train col=133 num=133 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
 #train col=917 num=917 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
-#train col=921 num=921 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=921 num=921 dir=down days="Mon,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=921x num=921 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
 #train col=925 num=925 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
 #train col=137 num=137 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
 #train col=135 num=135 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
-mile,station,principal,prov,tz,131,131x,133,917,921,925,137,135
-0.0,"Boston (South Station), Mass.",1,MA,E,lv 7.42a,lv 7.42a,lv 8.15a,lv 12.24p,lv 3.10p,lv 4.35p,lv 5.05p,lv 5.45p
-1.1,"Boston (Back Bay Station), Mass.",1,MA,E,7.46a,7.46a,8.19a,12.28p,3.14p,4.39p,5.10p,5.49p
-9.6,"Readville, Mass.",0,MA,E,,,,12.42p,3.30p,,,
-11.0,"Endicott, Mass.",0,MA,E,,,,12.46p,3.34p,4.57p,5.24p,
-12.7,"Islington, Mass.",0,MA,E,,,,12.50p,3.37p,5.01p,5.28p,
-14.4,"Norwood, Mass.",0,MA,E,,,,12.54p,3.41p,5.06p,,
-15.0,"Norwood Central, Mass.",0,MA,E,8.04a,8.04a,8.38a,12.56p,3.43p,5.08p,5.32p,6.09p
-17.8,"Plimptonville, Mass.",0,MA,E,,,,1.03p,,5.14p,,
-19.3,"Walpole, Mass.",0,MA,E,8.16a,8.16a,f8.44a,1.07p,3.51p,5.18p,5.46p,f6.17p
-23.1,"Norfolk, Mass.",0,MA,E,8.26a,8.26a,f8.50a,1.13p,3.57p,5.24p,5.56p,
-27.6,"Franklin, Mass.",1,MA,E,8.32a,8.32a,8.57a,1.20p,4.04p,5.31p,6.02p,6.29p
-36.6,"Blackstone, Mass.",0,MA,E,8.48a,8.48a,9.09a,ar 1.33p,ar 4.20p,ar 5.42p,6.19p,6.41p
-46.3,"East Douglas, Mass.",0,MA,E,9.13a,9.13a,f9.22a,,,,6.33p,f6.54p
-56.2,"Thompson, Conn.",0,CT,E,,,,,,,f6.47p,
-61.4,"Putnam, Conn.",1,CT,E,9.40a,9.40a,9.42a,,,,6.56p,7.15p
-66.1,"Pomfret, Conn.",0,CT,E,9.54a,9.54a,9.53a,,,,7.12p,7.29p
-85.9,"Willimantic, Conn.",1,CT,E,10.23a,10.23a,10.21a,,,,7.40p,7.58p
-94.9,"Andover, Conn.",0,CT,E,10.37a,10.37a,,,,,,
-108.7,"Manchester, Conn.",0,CT,E,10.59a,10.59a,10.56a,,,,8.18p,8.34p
-117.5,"Hartford, Conn.",1,CT,E,ar 11.15a / lv 11.25a,ar 11.15a / lv 11.25a,ar 11.12a,,,,ar 8.39p,ar 8.50p
-122.3,"Newington, Conn.",0,CT,E,,11.33a,,,,,,
-126.5,"New Britain, Conn.",1,CT,E,11.43a,11.43a,,,,,,
-131.2,"Plainville, Conn.",0,CT,E,11.54a,11.54a,,,,,,
-132.9,"Forestville, Conn.",0,CT,E,11.59a,11.59a,,,,,,
-135.3,"Bristol, Conn.",0,CT,E,12.09p,12.09p,,,,,,
-139.7,"Terryville, Conn.",0,CT,E,12.16p,12.16p,,,,,,
-148.5,"Waterbury, Conn.",1,CT,E,ar 12.30p,ar 12.30p,,,,,,
+mile,station,principal,prov,tz,131,131x,133,917,921,921x,925,137,135
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 7.42a,lv 7.42a,lv 8.15a,lv 12.24p,lv 3.10p,lv 3.10p,lv 4.35p,lv 5.05p,lv 5.45p
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,7.46a,7.46a,8.19a,12.28p,3.14p,3.14p,4.39p,5.10p,5.49p
+8.4,"Hyde Park, Mass.",0,MA,E,,,,,,3.24p,4.50p,,
+9.6,"Readville, Mass.",0,MA,E,,,,12.42p,3.30p,3.30p,,,
+11.0,"Endicott, Mass.",0,MA,E,,,,12.46p,3.34p,3.34p,4.57p,5.24p,
+12.7,"Islington, Mass.",0,MA,E,,,,12.50p,3.37p,3.37p,5.01p,5.28p,
+14.4,"Norwood, Mass.",0,MA,E,,,,12.54p,3.41p,3.41p,5.06p,,
+15.0,"Norwood Central, Mass.",0,MA,E,8.04a,8.04a,8.38a,12.56p,3.43p,3.43p,5.08p,5.32p,6.09p
+17.8,"Plimptonville, Mass.",0,MA,E,,,,1.03p,,,5.14p,,
+19.3,"Walpole, Mass.",0,MA,E,8.16a,8.16a,f8.44a,1.07p,3.51p,3.51p,5.18p,5.46p,f6.17p
+23.1,"Norfolk, Mass.",0,MA,E,8.26a,8.26a,f8.50a,1.13p,3.57p,3.57p,5.24p,5.56p,
+27.6,"Franklin, Mass.",1,MA,E,8.32a,8.32a,8.57a,1.20p,4.04p,4.04p,5.31p,6.02p,6.29p
+36.6,"Blackstone, Mass.",0,MA,E,8.48a,8.48a,9.09a,ar 1.33p,ar 4.20p,ar 4.20p,ar 5.42p,6.19p,6.41p
+46.3,"East Douglas, Mass.",0,MA,E,9.13a,9.13a,f9.22a,,,,,6.33p,f6.54p
+56.2,"Thompson, Conn.",0,CT,E,,,,,,,,f6.47p,
+61.4,"Putnam, Conn.",1,CT,E,9.40a,9.40a,9.42a,,,,,6.56p,7.15p
+66.1,"Pomfret, Conn.",0,CT,E,9.54a,9.54a,9.53a,,,,,7.12p,7.29p
+85.9,"Willimantic, Conn.",1,CT,E,10.23a,10.23a,10.21a,,,,,7.40p,7.58p
+94.9,"Andover, Conn.",0,CT,E,10.37a,10.37a,,,,,,,
+108.7,"Manchester, Conn.",0,CT,E,10.59a,10.59a,10.56a,,,,,8.18p,8.34p
+117.5,"Hartford, Conn.",1,CT,E,ar 11.15a / lv 11.25a,ar 11.15a / lv 11.25a,ar 11.12a,,,,,ar 8.39p,ar 8.50p
+122.3,"Newington, Conn.",0,CT,E,,11.33a,,,,,,,
+126.5,"New Britain, Conn.",1,CT,E,11.43a,11.43a,,,,,,,
+131.2,"Plainville, Conn.",0,CT,E,11.54a,11.54a,,,,,,,
+132.9,"Forestville, Conn.",0,CT,E,11.59a,11.59a,,,,,,,
+135.3,"Bristol, Conn.",0,CT,E,12.09p,12.09p,,,,,,,
+139.7,"Terryville, Conn.",0,CT,E,12.16p,12.16p,,,,,,,
+148.5,"Waterbury, Conn.",1,CT,E,ar 12.30p,ar 12.30p,,,,,,,

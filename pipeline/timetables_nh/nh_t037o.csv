@@ -1,0 +1,31 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 37 and 42 (April 25, 1948). Boston - Whitman - Plymouth. Written by tools/nh_gen2.py (signs and notes there).
+#train col=701 num=701 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=721 num=721 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=705 num=705 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=707 num=707 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=733 num=733 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=727 num=727 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=737 num=737 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=709 num=709 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=751 num=751 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=711 num=711 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=713 num=713 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=715 num=715 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=715x num=715 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=717 num=717 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=729 num=729 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=723 num=723 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+#train col=753 num=753 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 37 and 42, April 25, 1948)."
+mile,station,principal,prov,tz,701,721,705,707,733,727,737,709,751,711,713,715,715x,717,729,723,753
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 4.45a,lv 8.30a,,,lv 11.35a,lv 12.15p,lv 12.22p,,,,lv 3.35p,lv 4.17p,lv 4.17p,lv 5.00p,lv 5.15p,,
+10.1,"Braintree, Mass.",1,MA,E,5.02a,8.53a,lv 9.54a,lv 11.52a,11.53a,12.35p,,lv 1.50p,lv 3.45p,lv 3.46p,,,4.36p,,5.35p,lv 6.50p,lv 9.10p
+11.4,"South Braintree, Mass.",0,MA,E,,8.58a,9.57a,11.55a,11.58a,,12.43p,1.53p,3.48p,3.49p,3.57p,4.41p,4.41p,5.28p,,6.54p,9.13p
+14.9,"South Weymouth, Mass.",0,MA,E,5.11a,9.05a,10.04a,12.02p,12.04p,12.44p,12.50p,2.00p,3.54p,3.56p,4.05p,4.51p,4.51p,5.37p,5.44p,7.01p,9.19p
+17.8,"North Abington, Mass.",1,MA,E,5.17a,9.11a,10.09a,12.07p,12.09p,12.49p,12.55p,2.05p,3.59p,ar 4.00p,4.10p,4.58p,4.58p,5.43p,5.49p,7.06p,9.25p
+19.2,"Abington, Mass.",0,MA,E,5.23a,9.16a,10.12a,12.10p,12.13p,12.52p,12.58p,2.08p,4.03p,,4.14p,5.03p,5.03p,5.46p,5.52p,7.10p,9.28p
+21.1,"Whitman, Mass.",0,MA,E,5.28a,9.22a,ar 10.16a,ar 12.14p,ar 12.20p,12.56p,1.02p,ar 2.12p,ar 4.07p,,4.20p,5.11p,5.11p,ar 5.52p,5.56p,ar 7.15p,ar 9.32p
+24.6,"South Hanson, Mass.",0,MA,E,5.35a,9.28a,,,,1.02p,1.10p,,,,4.28p,5.18p,5.18p,,6.02p,,
+27.1,"Monponsett, Mass.",0,MA,E,5.41a,9.33a,,,,1.07p,1.16p,,,,4.34p,5.24p,5.24p,,6.07p,,
+33.3,"Kingston, Mass.",0,MA,E,5.52a,~9.47a,,,,1.17p,1.26p,,,,4.44p,5.36p,5.36p,,6.17p,,
+35.4,"Cordage, Mass.",0,MA,E,5.56a,~9.52a,,,,1.21p,1.30p,,,,4.49p,5.41p,5.41p,,6.21p,,
+37.4,"Plymouth, Mass.",1,MA,E,ar 6.00a,ar 9.59a,,,,ar 1.25p,ar 1.34p,,,,ar 4.54p,ar 5.46p,ar 5.46p,,ar 6.25p,,

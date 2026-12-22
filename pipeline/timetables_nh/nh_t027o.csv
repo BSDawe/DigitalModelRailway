@@ -1,0 +1,17 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 27 (April 25, 1948). Canton Junction - North Easton. Written by tools/nh_gen2.py (signs and notes there).
+#train col=851 num=851 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=853 num=853 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=855 num=855 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=857 num=857 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=879 num=879 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=859 num=859 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=861 num=861 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=863 num=863 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=883 num=883 dir=down days="Mon,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=865 num=865 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+#train col=867 num=867 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 27, April 25, 1948)."
+mile,station,principal,prov,tz,851,853,855,857,879,859,861,863,883,865,867
+0.0,"Canton Junction, Mass.",0,MA,E,lv 5.53a,lv 8.18a,lv 10.55a,lv 11.55a,lv 12.55p,lv 2.49p,lv 3.58p,lv 4.35p,lv 4.45p,lv 5.18p,lv 5.54p
+0.6,"Canton, Mass.",0,MA,E,5.56a,8.20a,10.57a,11.57a,12.57p,2.51p,4.00p,4.38p,4.47p,5.21p,5.56p
+4.0,"Stoughton, Mass.",0,MA,E,6.03a,8.26a,11.03a,12.03p,1.03p,2.57p,4.06p,4.43p,4.53p,5.26p,6.02p
+7.8,"North Easton, Mass.",1,MA,E,ar 6.10a,ar 8.33a,ar 11.10a,ar 12.10p,ar 1.10p,ar 3.04p,ar 4.13p,ar 4.50p,ar 5.00p,ar 5.34p,ar 6.09p

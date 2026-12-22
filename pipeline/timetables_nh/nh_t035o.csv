@@ -1,0 +1,30 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 35 and 42 (April 25, 1948). Boston - Braintree - Greenbush. Written by tools/nh_gen2.py (signs and notes there).
+#train col=645 num=645 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=665 num=665 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=667 num=667 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=681 num=681 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=641 num=641 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=669 num=669 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=683 num=683 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=671 num=671 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=673 num=673 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=675 num=675 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=691 num=691 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=677 num=677 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=695 num=695 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=697 num=697 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=663 num=663 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+#train col=699 num=699 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 35 and 42, April 25, 1948)."
+mile,station,principal,prov,tz,645,665,667,681,641,669,683,671,673,675,691,677,695,697,663,699
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 8.15a,,,lv 11.30a,lv 12.00p,,lv 12.28p,,lv 3.32p,lv 4.13p,lv 4.20p,lv 4.50p,lv 5.00p,lv 6.15p,lv 8.40p,lv 9.00p
+10.1,"Braintree, Mass.",1,MA,E,8.37a,lv 8.55a,lv 10.53a,,12.22p,lv 12.48p,,lv 2.46p,,,4.41p,5.12p,5.20p,6.46p,9.12p,9.22p
+11.3,"East Braintree, Mass.",0,MA,E,,8.58a,10.56a,11.53a,,12.50p,12.48p,2.49p,3.54p,,4.45p,5.15p,,6.49p,9.14p,
+11.9,"Weymouth, Mass.",0,MA,E,8.42a,9.00a,10.58a,11.57a,12.27p,12.53p,12.51p,2.51p,3.57p,,4.48p,5.19p,5.26p,6.53p,9.17p,9.26p
+13.3,"Weymouth Heights, Mass.",0,MA,E,,9.03a,11.01a,12.00p,,12.56p,12.54p,2.54p,4.00p,,4.52p,5.22p,,6.57p,9.20p,
+14.3,"East Weymouth, Mass.",0,MA,E,8.48a,9.06a,11.04a,12.03p,12.33p,12.59p,12.57p,2.57p,4.05p,,4.57p,5.26p,5.33p,7.00p,9.23p,9.33p
+17.2,"Hingham, Mass.",0,MA,E,8.55a,9.11a,11.09a,12.08p,12.39p,1.04p,1.02p,3.02p,4.11p,4.46p,5.02p,5.33p,5.41p,7.06p,9.29p,9.41p
+21.7,"Cohasset, Mass.",1,MA,E,9.03a,ar 9.19a,ar 11.17a,12.15p,12.47p,ar 1.12p,1.10p,ar 3.10p,4.19p,4.55p,5.14p,5.41p,5.47p,7.15p,9.36p,9.47p
+23.5,"North Scituate, Mass.",0,MA,E,9.05a,,,12.20p,12.51p,,1.15p,,4.23p,4.59p,5.18p,5.45p,5.50p,7.19p,9.41p,9.50p
+24.8,"Egypt, Mass.",0,MA,E,9.08a,,,12.23p,12.54p,,1.18p,,4.27p,5.02p,5.21p,5.48p,5.53p,7.23p,9.45p,9.53p
+26.6,"Scituate, Mass.",0,MA,E,9.12a,,,12.27p,12.57p,,1.22p,,4.31p,5.07p,5.26p,5.52p,5.57p,7.27p,9.49p,9.57p
+27.8,"Greenbush, Mass.",1,MA,E,ar 9.15a,,,ar 12.30p,ar 1.00p,,ar 1.25p,,ar 4.34p,ar 5.10p,ar 5.29p,ar 5.55p,ar 6.00p,ar 7.30p,ar 9.52p,ar 10.00p

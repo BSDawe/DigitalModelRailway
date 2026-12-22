@@ -1,0 +1,23 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 40, 41 and 45 (April 25, 1948). Boston - Buzzards Bay - Woods Hole. Written by tools/nh_gen2.py (signs and notes there).
+#train col=765 num=765 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=793 num=793 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=795 num=795 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=799 num=799 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=797 num=797 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=789 num=789 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+mile,station,principal,prov,tz,765,793,795,799,797,789
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 7.35a,,,,,
+10.1,"Braintree, Mass.",1,MA,E,v7.53a,,,,,
+20.0,"Brockton, Mass.",1,MA,E,8.07a,,,,,
+26.9,"Bridgewater, Mass.",0,MA,E,8.17a,,,,,
+34.6,"Middleboro, Mass.",1,MA,E,ar 8.28a / lv 8.31a,,,,,
+49.3,"Wareham, Mass.",0,MA,E,8.50a,,,,,
+51.3,"Onset, Mass.",0,MA,E,8.55a,,,,,
+54.6,"Buzzards Bay, Mass.",1,MA,E,ar 9.02a / lv 9.11a,lv 9.11a,lv 2.35p,lv 4.21p,lv 5.36p,lv 8.12p
+56.4,"Monument Beach, Mass.",0,MA,E,9.14a,9.14a,2.38p,4.24p,5.41p,8.16p
+58.2,"Pocasset, Mass.",0,MA,E,9.17a,9.17a,2.41p,4.28p,5.46p,8.19p
+60.1,"Cataumet, Mass.",0,MA,E,9.20a,9.21a,2.44p,4.32p,5.50p,8.21p
+61.3,"North Falmouth, Mass.",0,MA,E,9.23a,9.24a,2.47p,4.35p,5.53p,8.24p
+64.6,"West Falmouth, Mass.",0,MA,E,9.30a,9.31a,2.54p,4.42p,6.00p,8.31p
+68.4,"Falmouth, Mass.",0,MA,E,9.37a,9.40a,3.02p,4.51p,6.07p,8.39p
+72.0,"Woods Hole, Mass.",1,MA,E,ar 9.48a,ar 9.48a,ar 3.10p,ar 5.00p,ar 6.15p,ar 8.47p

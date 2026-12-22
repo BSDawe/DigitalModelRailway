@@ -1,0 +1,14 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 25 (April 25, 1948). Boston - Dedham. Written by tools/nh_gen2.py (signs and notes there).
+#train col=969 num=969 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 25, April 25, 1948)."
+#train col=973 num=973 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 25, April 25, 1948)."
+#train col=977 num=977 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 25, April 25, 1948)."
+#train col=995 num=995 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 25, April 25, 1948)."
+mile,station,principal,prov,tz,969,973,977,995
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 12.40p,lv 2.35p,lv 4.21p,
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,12.44p,2.39p,4.26p,
+6.3,"Mount Hope, Mass.",0,MA,E,,,4.35p,
+8.4,"Hyde Park, Mass.",0,MA,E,12.56p,2.51p,4.39p,
+9.6,"Readville, Mass.",0,MA,E,1.00p,2.55p,4.43p,lv 5.05p
+10.9,"East Dedham, Mass.",0,MA,E,1.03p,2.58p,4.46p,5.08p
+11.3,"Stone Haven, Mass.",0,MA,E,1.05p,3.00p,4.48p,5.11p
+11.7,"Dedham, Mass.",1,MA,E,ar 1.08p,ar 3.03p,ar 4.51p,ar 5.14p

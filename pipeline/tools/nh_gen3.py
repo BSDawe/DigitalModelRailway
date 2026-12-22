@@ -1,4 +1,4 @@
-"""New Haven, third part: the Connecticut branches and Boston - Willimantic - Hartford (Official Guide, May 1948, Tables 12, 14, 15, 16 and 31; April 25, 1948; Brendan's images, private repo
+"""New Haven, third part: the Connecticut branches and Boston - Willimantic - Hartford (Official Guide, May 1948, Tables 12, 14, 15, 16, 25 and 31; April 25, 1948; Brendan's images, private repo
 scans/og1948_nh/), transcribed here (Claude). Same notation as nh_gen2.py. Signs read: Monday 5 July runs the holiday service; No. 147 omits its 'n' stops (made only on May 30, July 4 and Sept. 5);
 Nos. 147, 149, N3 and N51 also run July 5; bus columns are left out, but the trains they connect with between Bridgeport and Waterbury (sign c, number not printed) are drawn as 'Train'."""
 from nh_gen2 import write, stn, ST, D, X, S, K, MS, TF, TS, MF, XK, KH, SS
@@ -72,12 +72,12 @@ B15I = '''421 X a HAR 5.10 ELM f5.17 NWG f5.21 NBR 5.32 PLV 5.44 FOR 5.49 BSL 6.
 B31 = '''131 X a SST 7.42 BBY 7.46 NWC 8.04 WLP 8.16 NFK 8.26 FRK 8.32 BLK 8.48 EDO 9.13 PUT 9.40 POM 9.54 WIL2 10.23 AND 10.37 MCH 10.59 HAR 11.15/11.25 NWG@K 11.33 NBR 11.43 PLV 11.54 FOR 11.59 BSL 12.09 TER 12.16 WBY 12.30
 133 S a SST 8.15 BBY 8.19 NWC 8.38 WLP f8.44 NFK f8.50 FRK 8.57 BLK 9.09 EDO f9.22 PUT 9.42 POM 9.53 WIL2 10.21 MCH 10.56 HAR 11.12
 917 K p SST 12.24 BBY 12.28 RDV 12.42 END 12.46 ISL 12.50 NWD 12.54 NWC 12.56 PLT 1.03 WLP 1.07 NFK 1.13 FRK 1.20 BLK 1.33
-921 X p SST 3.10 BBY 3.14 RDV 3.30 END 3.34 ISL 3.37 NWD 3.41 NWC 3.43 WLP 3.51 NFK 3.57 FRK 4.04 BLK 4.20
-925 MF p SST 4.35 BBY 4.39 END 4.57 ISL 5.01 NWD 5.06 NWC 5.08 PLT 5.14 WLP 5.18 NFK 5.24 FRK 5.31 BLK 5.42
+921 X p SST 3.10 BBY 3.14 HYD@TF 3.24 RDV 3.30 END 3.34 ISL 3.37 NWD 3.41 NWC 3.43 WLP 3.51 NFK 3.57 FRK 4.04 BLK 4.20
+925 MF p SST 4.35 BBY 4.39 HYD 4.50 END 4.57 ISL 5.01 NWD 5.06 NWC 5.08 PLT 5.14 WLP 5.18 NFK 5.24 FRK 5.31 BLK 5.42
 137 X p SST 5.05 BBY 5.10 END 5.24 ISL 5.28 NWC 5.32 WLP 5.46 NFK 5.56 FRK 6.02 BLK 6.19 EDO 6.33 THP f6.47 PUT 6.56 POM 7.12 WIL2 7.40 MCH 8.18 HAR 8.39
 135 S p SST 5.45 BBY 5.49 NWC 6.09 WLP f6.17 FRK 6.29 BLK 6.41 EDO f6.54 PUT 7.15 POM 7.29 WIL2 7.58 MCH 8.34 HAR 8.50'''
-B31I = '''916 TS a BLK 5.35 FRK 5.47 NFK 5.53 WLP 5.59 NWC 6.06 NWD 6.08 ISL 6.12 END 6.15 RDV 6.19 BBY 6.35 SST 6.40
-920 X a BLK 6.20 FRK 6.34 NFK 6.40 WLP 6.47 PLT 6.50 NWC 6.57 NWD 7.00 ISL 7.04 END 7.08 RDV@Mon 7.12 BBY 7.25 SST 7.30
+B31I = '''916 TS a BLK 5.35 FRK 5.47 NFK 5.53 WLP 5.59 NWC 6.06 NWD 6.08 ISL 6.12 END 6.15 RDV 6.19 HYD 6.24 BBY 6.35 SST 6.40
+920 X a BLK 6.20 FRK 6.34 NFK 6.40 WLP 6.47 PLT 6.50 NWC 6.57 NWD 7.00 ISL 7.04 END 7.08 RDV@Mon 7.12 HYD 7.14 BBY 7.25 SST 7.30
 130 X a HAR 7.15 MCH 7.30 AND 7.53 WIL2 8.10 POM 8.40 PUT 8.52 THP f8.59 EDO 9.16 BLK 9.30 FRK 9.43 NFK 9.50 WLP 9.56 NWC 10.03 BBY 10.22 SST 10.27
 132 S a HAR 8.15 MCH 8.30 WIL2 9.07 POM 9.34 PUT 9.46 EDO f10.05 BLK 10.17 FRK 10.29 WLP f10.40 NWC 10.47 BBY 11.04 SST 11.09
 136 X p WBY 3.53 TER 4.07 BSL 4.13 FOR 4.24 PLV 4.32 NBR 4.43 NWG f4.52 ELM 4.56 HAR 5.01/5.18 MCH 5.33 AND 5.56 WIL2 6.14 POM 6.41 PUT 6.56 EDO 7.17 BLK 7.31 FRK 7.43 WLP 7.55 NWC 8.04 BBY 8.25 SST 8.30
@@ -90,9 +90,9 @@ def parse(txt):
     return o
 O12 = 'NY 125 NRO PCH GWH COS RIV OGR STA SNO WLS SWI WIT CND GEO BRV RED BET DAN BRK NMI GAY WDR KNT COB WCO FAV CNN ASF SHE GRB HOU STB LEX LEN PIT'.split(); O14 = 'NY 125 OGR STA SPD NCA'.split()
 NAUG = 'NY 125 BRI STR DER ANS SEY BEA NAU WBY'.split(); O16 = NAUG + 'THM TOR WSD'.split(); HF = 'TER BSL FOR PLV NBR NWG ELM HAR'.split()
-O31 = 'SST BBY RDV END ISL NWD NWC PLT WLP NFK FRK BLK EDO THP PUT POM WIL2 AND MCH HAR'.split() + HF[::-1][1:] + ['WBY']
+O31 = 'SST BBY HYD RDV END ISL NWD NWC PLT WLP NFK FRK BLK EDO THP PUT POM WIL2 AND MCH HAR'.split() + HF[::-1][1:] + ['WBY']
 M15 = {'HAR': 118.5}
-M31 = dict(SST=0, BBY=1.1, RDV=9.6, BLK=36.6, HAR=117.5, **{c: round(117.5 + 118.5 - ST[c][0], 1) for c in HF[:-1] + ['WBY']})
+M31 = dict(SST=0, BBY=1.1, HYD=8.4, RDV=9.6, BLK=36.6, HAR=117.5, **{c: round(117.5 + 118.5 - ST[c][0], 1) for c in HF[:-1] + ['WBY']})
 if __name__ == '__main__':
     R = lambda x: x[::-1]
     write('nh_t012o', 'New York - Danbury - Pittsfield', parse(B12), O12, '10 and 12'); write('nh_t012i', 'Pittsfield - Danbury - New York', parse(B12I), R(O12), '10 and 12')

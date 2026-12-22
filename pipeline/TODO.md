@@ -108,10 +108,14 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
-## New Haven (V454, V455)
-- [ ] To transcribe (scans in the private repo, scans/og1948_nh/; track on file): Tables 24 (New Bedford, Fall River), 25 (Dedham), 27 (North Easton), 28 (Needham, West Medway), 35 (Greenbush), 37 (Plymouth, West Hanover), 38 (New York - Cape Cod), 40 (Hyannis), 41 (Middleboro), 42 (Braintree), 45 (Woods Hole). The same trains recur across them: merge and draw each once. Tables 20 and 44 are buses.
-- [ ] Island steamers (Woods Hole - Nantucket): Table 45's boat times are mostly spring, the Mass. Steamship page is April 16 - May 21 only; Table 38 has the summer connections. Brendan to choose: wait for a summer timetable, or draw Table 38's.
-- [ ] Oddities in the print, Brendan to confirm: No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Sundays only in Table 9: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389. Table 16's first morning train from Waterbury is printed 6.07 at Beacon Falls, 6.09 at Seymour (3.5 miles): Beacon Falls entered as 6.02, estimated. Table 4's ':' sign has no explanation on the page: plain times.
+## New Haven (V454 - V456; the train tables are done)
+- [ ] Island steamers (Woods Hole - Martha's Vineyard - Nantucket): Table 45's boat times are mostly spring, the Mass. Steamship page is April 16 - May 21 only; Table 38 has the summer connections. Brendan to choose: wait for a summer timetable, or draw Table 38's.
+- [ ] Oddities in the print, Brendan to confirm:
+  - No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Sundays only in Table 9: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389.
+  - Table 16's first morning train from Waterbury: 6.07 at Beacon Falls, 6.09 at Seymour (3.5 miles): Beacon Falls entered as 6.02, estimated. Table 4's ':' sign has no explanation: plain times.
+  - No. 721: Kingston 9.37 and Cordage 9.42 entered ten minutes later (estimated). No. 780: Monument Beach 10.35 entered as 10.25 (estimated).
+  - The evening Brockton - Boston train is 744 in Table 37, 774 in Table 41: 774. The sign for "not Saturdays in summer" is at No. 760 in Table 40, No. 762 in Table 41: No. 760.
+  - Table 38's triple numbers (as 110-831-833): taken as New York - Taunton, Taunton - Hyannis, Buzzards Bay - Woods Hole.
 - [ ] Broad Street Station, Philadelphia: the approach from 30th Street is a dashed straight line; track wanted (or with the Pennsylvania).
 - When the Pennsylvania comes in: hand its part of Table 4's trains over (handoffs.py), as with the Montrealer.
 - Table numbers 3 and 8 do not exist (Brendan); 5 and 6 not seen.

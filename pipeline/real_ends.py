@@ -105,7 +105,8 @@ NO_JOINS = {('NH-348', 'NH-348-T012O'), ('NH-351-T012I', 'NH-351')}      # one n
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('384', '64', 'New Haven'), ('52', '62', 'New Haven'), ('48', '58', 'New Haven'), ('124', '81', 'Worcester'), ('126', '83', 'Worcester'), ('88', '125', 'Worcester'),     # (and the State of Maine, New Haven / B&M at Worcester) one train renumbered at New Haven (N.Y.N.H.&H. Table 9: 384-64, 52-62, 48-58)
+NUM_JOINS = {('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835', 'Taunton'), ('106', '839', 'Taunton'), ('846', '113', 'Taunton'), ('832', '105', 'Taunton'), ('836', '107', 'Taunton'), ('840', '109', 'Taunton'), ('842', '111', 'Taunton'),     # the Cape Codders and the Neptune (Table 38)
+             ('384', '64', 'New Haven'), ('52', '62', 'New Haven'), ('48', '58', 'New Haven'), ('124', '81', 'Worcester'), ('126', '83', 'Worcester'), ('88', '125', 'Worcester'),     # (and the State of Maine, New Haven / B&M at Worcester) one train renumbered at New Haven (N.Y.N.H.&H. Table 9: 384-64, 52-62, 48-58)
              ('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento'), ('1', '4301', 'Concord, N.H.'), ('4308', '24', 'Concord, N.H.'), ('6056', '26', 'Woodsville')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)

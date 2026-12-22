@@ -1,0 +1,22 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 40, 41 and 45 (April 25, 1948). Boston - Buzzards Bay - Woods Hole (return). Written by tools/nh_gen2.py (signs and notes there).
+#train col=782 num=782 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=790 num=790 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=780 num=780 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=792 num=792 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=794 num=794 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+#train col=786 num=786 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 40, 41 and 45, April 25, 1948)."
+mile,station,principal,prov,tz,782,790,780,792,794,786
+0.0,"Woods Hole, Mass.",1,MA,E,lv 4.45p,lv 6.20a,lv 9.50a,lv 11.15a,lv 4.40p,lv 7.12p
+3.6,"Falmouth, Mass.",0,MA,E,4.53p,6.28a,9.58a,11.23a,4.51p,7.20p
+7.4,"West Falmouth, Mass.",0,MA,E,5.00p,6.35a,10.06a,11.30a,4.58p,7.28p
+10.7,"North Falmouth, Mass.",0,MA,E,5.07p,6.42a,10.14a,11.37a,5.05p,7.35p
+11.9,"Cataumet, Mass.",0,MA,E,5.11p,6.45a,10.18a,11.41a,5.09p,7.39p
+13.8,"Pocasset, Mass.",0,MA,E,5.14p,6.48a,10.21a,11.44a,5.12p,7.43p
+15.6,"Monument Beach, Mass.",0,MA,E,5.17p,6.52a,~10.25a,11.48a,5.15p,7.46p
+17.4,"Buzzards Bay, Mass.",1,MA,E,ar 5.20p / lv 5.23p,ar 6.55a,ar 10.30a,ar 11.52a,ar 5.19p,ar 7.50p
+20.7,"Onset, Mass.",0,MA,E,5.29p,,,,,
+22.7,"Wareham, Mass.",0,MA,E,5.35p,,,,,
+37.4,"Middleboro, Mass.",1,MA,E,ar 5.54p / lv 5.56p,,,,,
+45.1,"Bridgewater, Mass.",0,MA,E,6.06p,,,,,
+52.0,"Brockton, Mass.",1,MA,E,6.16p,,,,,
+72.0,"Boston (South Station), Mass.",1,MA,E,ar 6.45p,,,,,
