@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 461). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 462). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -52,6 +52,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   side of each station kept, so stations are exact); the full route is site/data/route/<line>.<hash>.json, fetched by needDetail when the line is in view and k >= DETAIL_K. Trips,
   stations and boards are all loaded at the start. Anything new in the page that reads ROUTES must work with either route, and must be redone in setRoute if it caches points.
   Loading trips and stations by region is the next stage if it is ever needed: with the data tripled (V460) the page is ready in 3.3 s, 11 s on a simulated phone.
+- Before a step is rebuilt, search TODO.md for work filed for that step's next run and do it (the Cuban connections ruled on 8 Dec 2026 were missed until V461). A printed section with no bus sign is a train: enter it.
 - Start-up work must not compare every train or station with every other (V459): index by station or name first.
 
 ## Build
@@ -420,6 +421,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 462: CN Lunenburg, Midland and Camp Borden connecting trains unnumbered (Brendan's 8 Dec ruling).
 - 461: Soo St. Croix Falls branch, UP National Parks Special, Cuba Holguin / Antilla / Cunagua connections and Alto Cedro locals, Gulf Coast Lines over the IC; UP, Milwaukee and NYC scans rechecked for skipped branches.
 - 460: track detail by view: a simplified track at the start, a line's full track fetched when zoomed in on it (coarse.py).
 - 459: start-up about four times faster (meets and cities looked up instead of compared all with all).
@@ -505,7 +507,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 361: Brendan's fuller Cuban OSM export in use (disused and lifecycle-tagged ways).
 - 360: Navajas - Jaguey on track; no dashed track left in Cuba.
 - 359: Santo Domingo - Sagua on track (OSM ways sent by Brendan).
-- 358: Navajas, Union and Jovellanos at their OSM stations on the Havana - Cardenas line.
 
 ## After each version
 

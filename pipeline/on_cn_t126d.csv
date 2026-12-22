@@ -1,8 +1,8 @@
 # Canadian National, Table 126: Allandale - Barrie - Orillia - Midland. Source: Official Guide, April 25, 1948, CN Tables 122 and 126 (Brendan, 26 Oct 2026; private scans/og1948_on/cn122a, cn122b, cn122_signs, cn126a-c), and Table 113a (31 Oct 2026, page 1129). EASTERN TIME.
 # Miles as printed (from Toronto by Allandale); Orillia - Midland stations from Table 113a. Nos. 41 and 44 (Orillia - Midland) and 38 (Sundays) moved to on_cn_t113a.csv as motor trains 603, 604 and No. 106 (31 Oct 2026).
 # No. 148 (Midland 5.50 p.m. Sundays; will not run June 27 to September 5) not entered.
-#train col=No45D num=45 dir=down days="ex Sun" kind=passenger note="Midland section of No. 45: Allandale 8.12 p.m. to Midland 10.05 p.m."
-#train col=No42D num=42 dir=up days="ex Sun" kind=passenger note="Midland section of No. 42 (printed p, see on_cn_t126m.csv; Table 113a: daily except Sunday and Monday, also Mondays June 28 to September 6): Midland 6.15 a.m. to Allandale 7.59 a.m., there joining the train from Meaford."
+#train col=No45D num= dir=down days="ex Sun" kind=passenger note="Midland connection with No. 45: Allandale 8.12 p.m. to Midland 10.05 p.m."
+#train col=No42D num= dir=up days="ex Sun" kind=passenger note="Midland connection with No. 42 (printed p, see on_cn_t126m.csv; Table 113a: daily except Sunday and Monday, also Mondays June 28 to September 6): Midland 6.15 a.m. to Allandale 7.59 a.m., there joining the train from Meaford."
 mile,station,principal,prov,tz,No45D,No42D
 63.0,Allandale,1,ON,E,lv 8.12p,ar 7.59a
 64.1,Barrie,1,ON,E,8.17p,7.56a

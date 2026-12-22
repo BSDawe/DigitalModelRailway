@@ -4935,3 +4935,7 @@ SP system fixes from Brendan's review:
   - Gulf Coast Lines Nos. 34, 35, 37, 38 Baton Rouge - New Orleans over the Illinois Central (ict040gcl), held by Claude since V415: built on IC track in IC colour.
 - Scans reread for skipped branches (all the UP pages from 843 on, the Milwaukee Road tables and the NYC tables but the main-line, Harlem and Hudson commuter ones): nothing else missing; the unnumbered columns left out are buses by the pages' signs. No other line changed.
 - New tools: coverage.py (timetable files against the map), find_doubles.py (one train drawn twice: 473 pairs before handoffs).
+
+## Version 462
+
+- Unnumbered connecting trains (Brendan's ruling of 8 Dec 2026, filed for the next on_build run and not applied in Version 461): the eight Lunenburg runs (CN Table 9), the two Midland runs (Table 126) and the Camp Borden run (Table 137) no longer carry the number of the train they meet; the connection is in the note. The Ontario Northland Cochrane sections and Soo Line No. 5 have numbers of their own and keep them. Still to do when those steps are rebuilt: TODO, Work for Claude.
