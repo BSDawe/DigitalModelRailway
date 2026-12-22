@@ -113,7 +113,7 @@ for key, way in (('gtwf_w', 'w'), ('gtwf_e', 'e')):
     trips = []
     for h, m, txt in DEP[way]:
         t0 = h * 3600 + m * 60 + SHIFT[way]; t1 = t0 + 6 * 3600 + 1800
-        trips.append(dict(id=f'GTWF-{way.upper()}-{h:02d}{m:02d}', num='', name='Car ferry', svc='W_1111111', dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=NOTE[way].format(txt)))
+        trips.append(dict(id=f'GTWF-{way.upper()}-{h:02d}{m:02d}', num='GTW Ferry', name='GTW Ferry', svc='W_1111111', dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=NOTE[way].format(txt)))
     for s in st: s.pop('key')
     NEW.append(dict(key=key, kind='v', label='Muskegon – Milwaukee car ferry (Grand Trunk Western)' if way == 'w' else 'Milwaukee – Muskegon car ferry (Grand Trunk Western)', mainline=True, water=True,
                     livery='cnss', src=SRC, owner='cn', route=route, stations=st, dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips))

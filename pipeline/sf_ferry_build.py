@@ -58,7 +58,7 @@ for key, label, sched, back in (('spf_w', 'Oakland Pier – San Francisco (SP fe
         zone = 'California Daylight Saving time as the SP prints it' if tz == 'D' else 'Pacific Standard time as printed'
         note = (f"Southern Pacific ferry, {label.split(' (')[0]}: leaves {txt(a)}, arrives {txt(b)} ({zone}), with {'; '.join(same)}. "
                 f"{'Sundays only' if svc == SUN else 'Daily except Sunday' if svc == EXSUN else 'Daily'}. Shown in Pacific Standard time.")
-        trips.append(dict(id=f'SPF-{key[4:].upper()}-{ta // 3600:02d}{ta % 3600 // 60:02d}', num='', name='SP ferry', svc=svc, dir=0,
+        trips.append(dict(id=f'SPF-{key[4:].upper()}-{ta // 3600:02d}{ta % 3600 // 60:02d}', num='SP Ferry', name='SP Ferry', svc=svc, dir=0,
                           stops=[[0, ta, ta, 1], [1, tb, tb, 1]], vessel='', note=note))
     NEW.append(dict(key=key, kind='v', label=label, mainline=True, water=True, livery='spf', src=SRC, owner='sp', route=r, stations=st,
                     dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips))

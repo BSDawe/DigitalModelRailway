@@ -60,10 +60,10 @@ for k in ('c', 'w'):
             if t0 < 0: t0 += 86400; t1 += 86400
             note = (f"West Shore ferry, {st[0]['name']} - {st[1]['name']}: leaves {hm(x['t0'])}, arrives {hm(x['t1'])} (Eastern standard time; "
                     f"{'the slip time printed' if d == 0 else 'the slip arrival printed'}, the other end estimated), with {', '.join(dict.fromkeys(x['with']))}. Shown in Pacific time.")
-            trips.append(dict(id=f"NYCF-{k.upper()}{d}-{x['t0'] // 3600:02d}{x['t0'] % 3600 // 60:02d}-{x['sv'][2:]}", num='', name='West Shore ferry', svc=x['sv'], dir=0,
+            trips.append(dict(id=f"NYCF-{k.upper()}{d}-{x['t0'] // 3600:02d}{x['t0'] % 3600 // 60:02d}-{x['sv'][2:]}", num='NYC Ferry', name='NYC Ferry', svc=x['sv'], dir=0,
                               stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
         key = f'nycf_{k}{d}'
-        NEW.append(dict(key=key, kind='v', label=f"{st[0]['name']} – {st[1]['name']} (NYC ferry)", mainline=True, water=True, livery='spf', owner='nyc', route=r, stations=st,
+        NEW.append(dict(key=key, kind='v', label=f"{st[0]['name']} – {st[1]['name']} (NYC ferry)", mainline=True, water=True, livery='nycf', owner='nyc', route=r, stations=st,
                         dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips,
                         src='New York Central (West Shore) ferry: the sailings printed with the West Shore trains (Official Guide, April 25, 1948, NYC Tables 79 and 80)'))
         print(f"{key}: {r[-1][2] / MI:.1f} mi, {len(trips)} sailings")

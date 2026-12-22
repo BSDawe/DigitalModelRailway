@@ -4858,3 +4858,8 @@ SP system fixes from Brendan's review:
 - The Erie Railroad into Jersey City on Brendan's traces (21 Dec 2026; traces/erie/erie_jersey_city.geojson: Rutherford Jct. - Jersey City and Jersey City track 1), in the Erie's own colour (green, Claude's pick), replacing the dashed estimate. The Susquehanna's line meets it by the "Marion abandoned" piece and a 150 m tie. Butler - Pavonia now measures 36.9 mi, as printed.
 - The terminal is called Pavonia Terminal at every zoom and as a destination: the Jersey terminals take their customary names, not the timetable names (Brendan).
 - The Chambers Street boats are headed "Erie ferry", in the Erie's colour (they had the Southern Pacific ferry's).
+
+## Version 452
+
+- Ferries run by railway companies are named for the railway (Brendan, 21 Dec 2026): "NYC Ferry" (West Shore, Cortlandt Street and West 42d Street), "SP Ferry" (Oakland Pier - San Francisco), "Erie Ferry" and "GTW Ferry" (Muskegon - Milwaukee car ferries) in the panel, the lists and the landings' boards, in place of "Steamer".
+- The West Shore ferries are in the New York Central's colour; they had the Southern Pacific ferry's.
