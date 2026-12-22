@@ -407,7 +407,7 @@ the occasional base redraw.
     python3 tools/shots.py '[{"name":"x","T":37800,"view":"sound","sel":"359"}]'    # screenshot to tools/out/x.png; look at one or two, not all
 
 After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
-    python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly; 3 known, see TODO.md); check_gtfs: 0 problems since V178
+    python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly; 28 at V449, listed in TODO.md "Speed check"); check_gtfs: 0 problems since V178
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 

@@ -108,6 +108,40 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
+## Speed check: 28 impossible hops (Brendan, 21 Dec 2026: on the list; not started)
+From tools/check_speeds.py, V449 (straight-line miles between consecutive calls against the minutes between them; re-run for the current list). For each, check the time against the scan
+and the two station points. Likely kinds: a misread digit; a misplaced station; a fast train with a rounded time (SP commute, NYC suburban). Start with the ones at 0 minutes or going backwards.
+- [ ] Zero or negative minutes: 
+  - gnmwt033a Rawson, N. Dak. - Alexander, N. Dak.: 5.0 mi apart (timetable 5.0) in [0] min; trains 287
+  - sjlc Wolcott, Vt. - Hardwick, Vt.: 5.8 mi apart (timetable 6.3) in [0] min; trains 74
+  - milwmw2 Bowman, N. Dak. - Reeder, N. Dak.: 22.6 mi apart (timetable 23.0) in [0] min; trains 18
+  - upmw8a Lillis, Kan. - Sullivan, Kan.: 4.3 mi apart (timetable 5.0) in [0] min; trains M187
+  - spsys074 Ledbetter, Tex. - Giddings, Tex.: 5.9 mi apart (timetable 6.0) in [0] min; trains 43
+  - nycust009 Syracuse, N.Y. - Lyons, N.Y.: 42.7 mi apart (timetable 45.0) in [-33] min; trains 399
+- [ ] The rest: 
+  - oncp019 Wickham - Tourvilles: 5.9 mi apart (timetable 5.4) in [4] min; trains M253
+  - onmc006 Kalamazoo, Mich. - Galesburg, Mich.: 8.6 mi apart (timetable 8.8) in [5] min; trains 346
+  - onmc006 Ypsilanti, Mich. - Wayne, Mich.: 11.7 mi apart (timetable 11.9) in [5] min; trains 346
+  - onmc006 Marshall, Mich. - Ceresco, Mich.: 4.9 mi apart (timetable 5.3) in [3] min; trains 341
+  - oncn001 Luceville - Mont Joli: 8.2 mi apart (timetable 8.2) in [5] min; trains 32
+  - onmc006b St. Thomas (NYC) - Aylmer (NYC): 10.7 mi apart (timetable 10.7) in [5] min; trains 364
+  - cssb Dune Acres (Mineral Springs) - Wilson: 4.8 mi apart (timetable 5.0) in [3] min; trains 32, 44
+  - urhm Aguada, Cuba - Carreno, Cuba: 15.7 mi apart (timetable 17.0) in [10, 11] min; trains 21, 22
+  - milwmw16 Libertyville, Ill. - Rondout (CMSt.P&P): 3.1 mi apart (timetable 4.0) in [1] min; trains 156
+  - milwmw27 Indian Springs, Ind. - Blankenship, Ind.: 3.6 mi apart (timetable 4.0) in [2] min; trains 1
+  - spsys073 Diboll, Tex. - Burke, Tex.: 9.1 mi apart (timetable 10.0) in [5] min; trains 28
+  - spsys073 Logansport, La. - Haslam, Tex.: 3.8 mi apart (timetable 4.0) in [2] min; trains 27
+  - spsys074 Brenham, Tex. - Chapel Hill, Tex.: 9.9 mi apart (timetable 11.0) in [5] min; trains 42
+  - spsys110a Bayshore, Calif. - Butler Road, Calif.: 3.2 mi apart (timetable 3.4) in [1] min; trains 144, 148
+  - spsys110a California Avenue, Calif. - Castro, Calif.: 3.6 mi apart (timetable 3.0) in [2] min; trains 144, 148
+  - spsys110b Sunnyvale, Calif. - Castro, Calif.: 3.6 mi apart (timetable 4.0) in [2] min; trains 119
+  - spsys110b Castro, Calif. - California Avenue, Calif.: 3.6 mi apart (timetable 3.0) in [1] min; trains 121
+  - spsys110b San Carlos, Calif. - Hillsdale, Calif.: 3.5 mi apart (timetable 2.9) in [2] min; trains 165
+  - spsys119 Newman, Calif. - Gustine, Calif.: 7.8 mi apart (timetable 7.0) in [5] min; trains 57, 58
+  - nycust005 La Porte - Rolling Prairie: 7.6 mi apart (timetable 7.0) in [5] min; trains 608
+  - nycust085 Philipse Manor - Scarborough: 3.0 mi apart (timetable 3.0) in [2] min; trains 101
+  - bm_t006e Millers Falls, Mass. - Orange, Mass.: 9.6 mi apart (timetable 11.0) in [6] min; trains 54
+
 ## Lehigh Valley (V444)
 - Interlaken - Romulus - Geneva: 23.4 mi on track, 20.4 printed. Brendan checked Geneva (close); the print is shorter than the straight line Interlaken - Geneva (about 22 mi), so the printed miles look wrong there: keep as printed.
 - Flemington Branch (V448): Junction times estimated (7 min); westward No. 29's 5.35 / 5.53 (ex Sun) and eastward No. 4's 5.33 / 5.50 (Tue. - Sat.) read as one run, 5.35 / 5.53 ex Sun; the westward 4.06 sign unclear (z used, Tue. - Sat.).
