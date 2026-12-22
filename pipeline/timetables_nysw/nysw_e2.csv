@@ -2,7 +2,7 @@
 # Eastward trains that run in and out of Paterson City (Straight St.)
 #train col=924 num=924 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
 #train col=914 num=914 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=834 num=834 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=834 num=834 dir=down days="Tue,Wed,Thu,Fri" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
 mile,station,principal,prov,tz,924,914,834
 0.0,"Butler, N.J.",1,NJ,E,lv 3.12p,lv 6.16a,
 1.2,"Bloomingdale, N.J.",0,NJ,E,,,

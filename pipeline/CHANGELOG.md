@@ -4980,3 +4980,9 @@ Washington; the Sussex Branch to Branchville; Montclair; Morristown and Dover; G
 Sunday schedule (the table's note). A train printed in two tables is entered once: beyond Dover Table 6 repeats Table 3's trains; Gladstone trains with a Morristown train's times start or end at Summit. The "additional trains" of the
 footnotes have only their first time printed: the rest is estimated from the locals, and they carry no number. New step dlw_ferry_build: the DL&W ferries Hoboken - Barclay Street and Christopher Street, 370 sailings (those printed).
 Hoboken Terminal at Brendan's point (40 44 05.57 N, 74 01 39.24 W).
+
+## Version 468
+
+The New York, Susquehanna & Western's 800-number trains, Paterson City - Susquehanna Transfer (with the few that go on to Hawthorne and North Hawthorne or run short to Hackensack), are drawn as motor trains (Brendan, 22 December 2026). The Butler and
+Pavonia Terminal trains (900 numbers) are unchanged.
+The Lackawanna runs into Sunbury by trackage rights over the Pennsylvania: Brendan's trace (Sunbury - Whetham, traces/prr/), drawn as Pennsylvania track in place of the dashed line from Northumberland.

@@ -38,9 +38,11 @@ LINES = [('w1', 'Pavonia Terminal – Hackensack – Paterson – Butler', 'to B
 A = lambda x: x + ', N.J.'
 FORCE = tuple((A(a), A(b)) for p in (('Jersey City', 'Susquehanna Transfer'), ('Paterson (Broadway)', 'Paterson City (Straight St.)'), ('Paterson City (Straight St.)', 'Riverside'),
               ('Paterson City (Straight St.)', 'Hawthorne'), ('Susquehanna Transfer', 'North Bergen')) for a, b in (p, p[::-1]))
+def _unnamed(k):   # the motor trains keep no name (not "Motor train")
+    return {t['col']: '' for t in ab_lines.ab_table.load(os.path.join(HERE, 'timetables_nysw', f'nysw_{k}.csv'))['trains'] if t['kind'] == 'motor'}
 SPECS = [dict(key='nysw_' + k, rail='nysw', graph='sk:nysw', legs=[dict(csv=os.path.join('timetables_nysw', f'nysw_{k}.csv'))], dirs=[d, d], short='NYS&W', label='New York, Susquehanna & Western',
               long=lg, src='New York, Susquehanna & Western, Official Guide, May 1948 (tables dated April 25, 1948)', cols=None, shift=-14400, tzrows=True,
-              tznote=' Eastern Daylight Saving time printed; shown in Pacific (standard) time, four hours earlier.', names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True)
+              tznote=' Eastern Daylight Saving time printed; shown in Pacific (standard) time, four hours earlier.', names=_unnamed(k), notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True)
          for k, lg, d in LINES]
 if __name__ == '__main__':
     if os.environ.get('NYSW_DRY'):

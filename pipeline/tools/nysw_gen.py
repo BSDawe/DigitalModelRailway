@@ -102,7 +102,8 @@ def write(name, title, groups):
             last = v; st.append((s, f + t[len(f):] + cur))
         for i, (s, t) in enumerate(st): out[s][num] = ('lv ' if i == 0 else 'ar ' if i == len(st) - 1 else '') + t
         n = 'Train' if num == '934C' else num.rstrip('SH')
-        L.append(f'#train col={num} num={n} dir=down days="{days}" kind=passenger note="{SRC}{NOTE.get(num, "")}{COACH if "Susquehanna Transfer" in dict(st) else ""}"')
+        # the 800 numbers, Paterson City - Susquehanna Transfer (a few on to Hawthorne), are motor trains (Brendan, 22 Dec 2026)
+        L.append(f'#train col={num} num={n} dir=down days="{days}" kind={"motor" if str(n).startswith("8") or str(n) == "Train" else "passenger"} note="{SRC}{NOTE.get(num, "")}{COACH if "Susquehanna Transfer" in dict(st) else ""}"')
     L.append(','.join(['mile', 'station', 'principal', 'prov', 'tz'] + [t[0] for t in T])); m0 = MILE[rows[0]]
     for s in rows: L.append(','.join([f'{abs(MILE[s] - m0):.1f}', f'"{s}, N.J."', str(int(s in MAJOR)), 'NJ', 'E'] + [out[s].get(t[0], '') for t in T]))
     open(os.path.join(OUT, name + '.csv'), 'w').write('\n'.join(L) + '\n')

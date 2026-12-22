@@ -1,5 +1,5 @@
 """Delaware, Lackawanna & Western (Brendan, 22 Dec 2026): Official Guide, pages 146 - 151 (tables dated April 25, 1948), transcribed in tools/dlw_gen.py (main line, Oswego, Utica and Bloomsburg lines) and
-tools/dlw_sub_gen.py (the suburban tables). Track: Brendan's Mississippi Rails KMZ (tools/dlw_import.py). The Jersey terminal is Hoboken (Brendan); Buffalo is the Lackawanna terminal the lake steamers call at
+tools/dlw_sub_gen.py (the suburban tables). Track: Brendan's Mississippi Rails KMZ (tools/dlw_import.py); into Sunbury over the Pennsylvania by trackage rights (Brendan). The Jersey terminal is Hoboken (Brendan); Buffalo is the Lackawanna terminal the lake steamers call at
 (Brendan). Stations: the points in PT, the rest by printed miles between them. Eastern standard time, on the Pacific clock."""
 import csv, glob, json, os, re, sys
 from pyproj import Transformer
@@ -11,7 +11,7 @@ _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800
 ab_lines.RAILS['dlw'] = dict(kind='DL', label='Delaware, Lackawanna & Western', own='dlw', agency='DLW', color='8B1E54', pfx='DLW')
-G = json.load(open(os.path.join(HERE, 'traces', 'dlw', 'dlw.geojson')))['features']
+G = json.load(open(os.path.join(HERE, 'traces', 'dlw', 'dlw.geojson')))['features'] + json.load(open(os.path.join(HERE, 'traces', 'prr', 'sunbury_whetham.geojson')))['features']   # Northumberland - Sunbury: trackage rights over the Pennsylvania (Brendan)
 PT = {'Hoboken': (-74.027567, 40.734881), 'Newark': (-74.17190, 40.74750), 'Brick Church': (-74.21900, 40.76560), 'Summit': (-74.35770, 40.71670), 'Morristown': (-74.47420, 40.79750), 'Dover': (-74.55560, 40.88350),
       'Boonton': (-74.40770, 40.90360), 'Netcong': (-74.70760, 40.89790), 'Hackettstown': (-74.83470, 40.85190), 'Delaware': (-75.057929, 40.882120), 'Portland': (-75.09400, 40.92100), 'East Stroudsburg': (-75.18050, 40.99900),
       'Scranton': (-75.65770, 41.40820), 'Binghamton': (-75.91080, 42.10320), 'Elmira': (-76.80300, 42.09400), 'Buffalo': (-78.877172, 42.873842), 'Syracuse': (-76.15400, 43.04650), 'Oswego': (-76.51500, 43.45400),

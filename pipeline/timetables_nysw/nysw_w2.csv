@@ -2,11 +2,11 @@
 # Westward trains that run in and out of Paterson City (Straight St.)
 #train col=957 num=957 dir=down days="Sat" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
 #train col=931 num=931 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=829 num=829 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Does not run west of Paterson on Saturdays and holidays. Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=843 num=843 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=843S num=843 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=851 num=851 dir=down days="ex Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
-#train col=851S num=851 dir=down days="Sun" kind=passenger note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=829 num=829 dir=down days="Tue,Wed,Thu,Fri" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Does not run west of Paterson on Saturdays and holidays. Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=843 num=843 dir=down days="ex Sun" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=843S num=843 dir=down days="Sun" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=851 num=851 dir=down days="ex Sun" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
+#train col=851S num=851 dir=down days="Sun" kind=motor note="New York, Susquehanna & Western; Official Guide, May 1948 (tables dated April 25, 1948). Motor coach connection, Susquehanna Transfer - Times Square."
 mile,station,principal,prov,tz,957,931,829,843,843S,851,851S
 0.0,"Jersey City, N.J.",1,NJ,E,lv 5.50p,lv 6.50p,,,,,
 4.9,"Susquehanna Transfer, N.J.",1,NJ,E,6.00p,7.00p,lv 3.30p,lv 8.30p,lv 8.30p,lv 12.45a,lv 12.45a

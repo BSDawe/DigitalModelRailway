@@ -131,7 +131,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Suburban tables (V467): additional trains estimated from the locals; two that leave Hoboken at the same minute run one on the other (4.15, 5.15 p.m.). Printed oddities are listed at the head of tools/dlw_sub_gen.py (No. 651 Brick Church 7.59 read 7.49; No. 685 Short Hills - Chatham estimated; No. 504 East Orange left out).
 - Table 6 prints an unnumbered 6.07 a.m. from Netcong to Dover that Table 3 does not have: entered, Dover time estimated.
 - Only the ferries printed with trains are drawn; slips at Barclay and Christopher Streets approximate (points welcome). Washington, N.J. station approximate. The Sussex Branch joins the old Waterloo line at a sharp corner in the trace.
-- [ ] Wanted: Pennsylvania track Northumberland - Sunbury (dashed). Nos. 585 / 586 run only over the DL&W part (Delaware - East Stroudsburg) until the Pennsylvania's Philadelphia line is in.
+- Nos. 585 / 586 run only over the DL&W part (Delaware - East Stroudsburg) until the Pennsylvania's Philadelphia line is in.
 - Entered other than printed: No. 15 at B. & O. Junction 10.59 read as 10.50 (between 10.35 and 10.55). Nos. 1301 / 1306: Scranton times estimated. The Table 12 bus is left out. The D&H and DL&W stations at Binghamton and Scranton are separate.
 - The colour is Claude's pick. Small stations are placed by printed miles (points welcome).
 
