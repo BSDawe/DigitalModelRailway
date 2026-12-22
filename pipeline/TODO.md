@@ -109,7 +109,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## New Haven (V454 - V456; the train tables are done)
-- [ ] Island steamers (Woods Hole - Martha's Vineyard - Nantucket): Table 45's boat times are mostly spring, the Mass. Steamship page is April 16 - May 21 only; Table 38 has the summer connections. Brendan to choose: wait for a summer timetable, or draw Table 38's.
+- [ ] Massachusetts Steamship Lines (V457, msl_build): the eleven summer sailings printed in Table 38, on the days their trains run. Wanted: the line's summer 1948 timetable (other days and sailings, the New Bedford leg, which ship ran what) and better landing points.
 - [ ] Oddities in the print, Brendan to confirm:
   - No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Sundays only in Table 9: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389.
   - Table 16's first morning train from Waterbury: 6.07 at Beacon Falls, 6.09 at Seymour (3.5 miles): Beacon Falls entered as 6.02, estimated. Table 4's ':' sign has no explanation: plain times.

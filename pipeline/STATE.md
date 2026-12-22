@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 21 December 2026 (Version 456). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 21 December 2026 (Version 457). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -112,6 +112,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `lv_build` | lv_t001w/e, lv_t001wm/em (the Maple Leaf, New York - Buffalo; change at Depew for the CN), lv_t001r/re, lv_t001f/fe (Flemington Branch, CSVs written directly), lv_t002/e, lv_t003/e, lv_t005/e (Lehigh Valley: Guide Tables 1, 2, 3, 5, April 25, 1948) | on_build (shared stations, the CN Maple Leaf route Suspension Bridge - Buffalo) | lv_build.py, timetables_lv/lv_t*.csv (tools/lv_gen.py from timetables_lv/t*.py), traces/maritimes/lv.geojson, nec.geojson (PRR into Penn Station), traces/lv/brendan_hunter_connection.json (own prr), traces/lv/brendan_rochester_court_st.json |
 | `nh_build` | nh_t* : the New Haven by Guide table number: t009 (Springfield), t011 (Stamford locals), t001 / t019 (Shore Line), t004 (Washington, Philadelphia), t007 (State of Maine), t012 - t016 (Connecticut branches), t024 - t028, t031, t032, t035, t037, t040 - t045 (Boston side), t038 (Cape Codders) | nyc_build, bm_build (shared stations, joins) | nh_build.py, timetables_nh/*.csv (tools/nh_gen.py, nh_gen2.py - nh_gen4.py), traces/maritimes/nec.geojson, traces/nh/nh.geojson (tools/nh_import.py from the KMZ), springfield_link, broad_street, providence_union_station_brendan |
 | `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
+| `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
 | `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
@@ -416,6 +417,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 457: the Martha's Vineyard and Nantucket steamers (msl_build), from the summer sailings in the New Haven's Table 38.
 - 456: the New Haven, third part (Tables 24, 25, 27, 28, 35, 37, 38, 40 - 42, 45): the Massachusetts branches and Cape Cod; Providence's old Union Station line on Brendan's trace.
 - 455: the New Haven, second part (Tables 1, 4, 7, 12, 14 - 16, 19, 23, 31, 32): New York - Boston, through trains to Philadelphia and Washington, the State of Maine joined to the B&M, and the Connecticut branches, on Brendan's KMZ.
 - 454: the New York, New Haven & Hartford, first part (nh_build, Tables 9, 10, 11): New York - New Haven - Springfield and the Stamford locals; the Ambassador, Montrealer and Washingtonian joined through it.
@@ -501,7 +503,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 356: Brendan's Cuban gap traces: Cojimar branch on track.
 - 355: Hershey Jaruco trains at the Hershey station north of the diamond.
 - 354: United Railways of Havana: Southern Line to Cardenas, Cienfuegos and Jaguey; Eastern Division; Batabano and Alquizar services.
-- 353: Hershey trains drawn as interurban cars.
 
 ## After each version
 

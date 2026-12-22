@@ -4900,3 +4900,10 @@ SP system fixes from Brendan's review:
 - Providence: the old Union Station right-of-way on Brendan's trace, with the station at his point; the relocated line of the 1980s is out.
 - Estimated: Atlantic, Norfolk Downs, Wollaston and Quincy Adams (Table 42 names them without times); the Quincy and far-end times of its additional trains; three misprints (No. 721 at Kingston and Cordage, No. 780 at Monument Beach).
 - 58 New Haven lines, all on track except the Philadelphia Broad Street approach.
+
+## Version 457
+
+- The Martha's Vineyard and Nantucket steamers (Brendan, 21 Dec 2026: "with the schedule info we have"; new step msl_build, Massachusetts Steamship Lines): Woods Hole - Oak Bluffs - Nantucket and Woods Hole - Vineyard Haven.
+  - The eleven sailings printed in the New Haven's Table 38 (Official Guide, May 1948), the only summer times on file; Eastern Standard Time. Each is drawn on the days its connecting train runs (Claude's reading; it may have run on others).
+  - The line's own Guide page (April 16 - May 21) and Table 45's May and June boat times are not used. No New Bedford leg.
+  - The ships are not named in the tables: "Steamer". Landing points, lanes and the slate-blue livery are Claude's.

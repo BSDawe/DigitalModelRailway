@@ -1585,6 +1585,10 @@
       ]
     },
     {
+      "name": "msl_build",
+      "script": "msl_build.py"
+    },
+    {
       "name": "nysw_ferry_build",
       "script": "nysw_ferry_build.py",
       "needs": [
