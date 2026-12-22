@@ -102,6 +102,8 @@ def apply(state, part):
                 else: keep.append(ln)
             cur = keep
         gt[fn] = cur + d['added']
+        h = next((x for x in d['added'] if x.startswith('stop_id,stop_name')), None) if fn == 'stops.txt' and d['removed'] else None      # a part that rewrote the whole file (nysw_build): the header stays first
+        if h and gt[fn][0] != h: gt[fn].remove(h); gt[fn].insert(0, h)
     return viz, gt
 
 # A large part (over SHARD_BYTES) is kept as a folder, parts/<step>/: index.json (everything but the lines and the added GTFS rows) and one file per group

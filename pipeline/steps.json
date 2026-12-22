@@ -942,7 +942,11 @@
         "timetables_shortlines/grsr_t001.csv",
         "traces/shortlines/grsr.geojson",
         "timetables_shortlines/nstl_t001.csv",
-        "traces/shortlines/nstl.geojson"
+        "traces/shortlines/nstl.geojson",
+        "timetables_shortlines/npr_t001.csv",
+        "traces/shortlines/npr.geojson",
+        "timetables_shortlines/sv_t001.csv",
+        "traces/shortlines/sv.geojson"
       ]
     },
     {

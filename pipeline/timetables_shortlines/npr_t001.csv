@@ -1,0 +1,22 @@
+# Narragansett Pier Railroad, Kingston - Narragansett Pier, April 25, 1948 (Official Guide, May 1948; Brendan's image, 21 Dec 2026; private repo scans/og1948_shortlines_ne/narragansett_pier.png).
+# Eastern time as printed. Train numbers not printed. Connects with the New Haven at Kingston. No holiday sign: Monday 5 July as an ordinary Monday.
+#train col=D1 num=Train dir=down days="ex Sun" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D2 num=Train dir=down days="ex Sun" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D3 num=Train dir=down days="daily" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D4 num=Train dir=down days="Sat" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D5 num=Train dir=down days="daily" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D6 num=Train dir=down days="daily" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=D7 num=Train dir=down days="daily" kind=passenger note="Narragansett Pier Railroad, Kingston - Narragansett Pier (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U1 num=Train dir=up days="ex Sun" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U2 num=Train dir=up days="ex Sun" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U3 num=Train dir=up days="daily" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U4 num=Train dir=up days="Sat" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U5 num=Train dir=up days="ex Sun" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U6 num=Train dir=up days="daily" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+#train col=U7 num=Train dir=up days="daily" kind=passenger note="Narragansett Pier Railroad, Narragansett Pier - Kingston (Official Guide, May 1948; table dated April 25, 1948; Eastern time)."
+mile,station,principal,prov,tz,D1,D2,D3,D4,D5,D6,D7,U1,U2,U3,U4,U5,U6,U7
+0,"Kingston, R.I.",1,RI,E,lv 7.25a,lv 9.34a,lv 11.27a,lv 12.31p,lv 2.32p,lv 4.33p,lv 6.30p,ar 6.48a,ar 9.08a,ar 11.18a,ar 12.23p,ar 2.08p,ar 4.18p,ar 6.08p
+3.39,"Gould's, R.I.",0,RI,E,7.34a,9.43a,11.36a,12.40p,2.41p,4.42p,6.39p,6.39a,8.59a,11.09a,12.14p,1.59p,4.09p,5.59p
+4.78,"Peace Dale, R.I.",0,RI,E,7.38a,9.47a,11.40a,12.44p,2.45p,4.46p,6.43p,6.35a,8.55a,11.05a,12.10p,1.55p,4.05p,5.55p
+5.58,"Wakefield, R.I.",0,RI,E,7.41a,9.50a,11.45a,12.47p,2.48p,4.49p,6.46p,6.32a,8.52a,11.02a,12.07p,1.52p,4.02p,5.52p
+8.03,"Narragansett Pier, R.I.",1,RI,E,ar 7.48a,ar 9.57a,ar 11.50a,ar 12.54p,ar 2.55p,ar 4.56p,ar 6.53p,lv 6.25a,lv 8.45a,lv 10.55a,lv 12.00p,lv 1.45p,lv 3.55p,lv 5.45p

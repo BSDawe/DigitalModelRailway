@@ -122,6 +122,11 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Table numbers 3 and 8 do not exist (Brendan); 5 and 6 not seen.
 - In the feed, the Montrealer / Washingtonian also run as the New Haven's Nos. 168 / 169 between New York and Springfield (one train on the page).
 
+
+## Narragansett Pier and Suncook Valley (V458)
+- Colours (sea blue, purple) are Claude's picks; the small stations stand by printed mileage, the ends at the trace ends (points welcome).
+- [ ] Suncook Valley, Concord - Suncook: drawn as Boston & Maine track; Wikipedia has the Suncook Valley leasing it from 1936. Brendan to say if it should be the Suncook Valley's colour.
+
 ## New York, Susquehanna & Western (V450)
 - The Erie's green (#2a7f62) and the Susquehanna's amber are Claude's picks. The Chambers Street slip's point is approximate (Claude). The Erie trace on file runs Rutherford Jct. - Pavonia (traces/erie/), ready for the Erie's own trains.
 - [ ] No. 934 (Sundays; holidays): the additional table prints Paterson City 9.00 between Riverside 8.58 and Paterson (Broadway) 9.03, too quick for a run in and out. Read as No. 934 direct, with a separate car from Paterson City joining it at Broadway (unnumbered on Sunday; No. 844 on Monday 5 July, whose times from Broadway are the same as No. 934's). Brendan to confirm.

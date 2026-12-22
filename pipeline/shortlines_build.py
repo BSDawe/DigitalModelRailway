@@ -11,7 +11,8 @@ Added 14 Dec 2026 (Brendan's image and KMZ): the Detroit & Mackinac (Bay City - 
 Eastern time); it replaces the D&M Nos. 1 / 12 drawn from NYC Table 36 by nyc_build.
 Added 20 Dec 2026 (Brendan's image and KML): the Lake Superior & Ishpeming (Munising - Lawson - Princeton, Lawson - Marquette, the Big Bay Branch; Central time),
 and the Duluth, Missabe & Iron Range (Duluth - Hibbing, Duluth - Two Harbors - Ely - Winton, the Coleraine and Eveleth - Virginia branches; Central time),
-the Fonda, Johnstown & Gloversville steam train Gloversville - Broadalbin, the Grasse River (Childwold - Conifer) and the Norwood & St. Lawrence (Norwood - Waddington)."""
+the Fonda, Johnstown & Gloversville steam train Gloversville - Broadalbin, the Grasse River (Childwold - Conifer) and the Norwood & St. Lawrence (Norwood - Waddington).
+Added 21 Dec 2026 (Brendan's images and KMZ): the Narragansett Pier (Kingston - Narragansett Pier, R.I.) and the Suncook Valley (Concord - Pittsfield, N.H.; over the B&M to Suncook)."""
 import csv, json, os, re
 from pyproj import Transformer
 import ab_lines
@@ -40,12 +41,15 @@ R = {'vs': ('VS', 'Valley & Siletz', 'VS', '8A4B6E', 'Valley & Siletz Railroad',
      'fjg': ('FJ', 'Fonda, Johnstown & Gloversville', 'FJG', '2E6E6A', 'Fonda, Johnstown & Gloversville Railroad', 'https://en.wikipedia.org/wiki/Fonda,_Johnstown_and_Gloversville_Railroad', 'NY'),   # teal: Claude's pick
      'grsr': ('GV', 'Grasse River', 'GRSR', '4F7A4A', 'Grasse River Railroad Corporation', 'https://en.wikipedia.org/wiki/Grasse_River_Railroad', 'NY'),   # forest green: Claude's pick
      'nstl': ('NS', 'Norwood & St. Lawrence', 'NSTL', '8A4F7D', 'Norwood & St. Lawrence Railroad Company', 'https://en.wikipedia.org/wiki/Norwood_and_St._Lawrence_Railroad', 'NY'),   # plum: Claude's pick
+     'npr': ('NA', 'Narragansett Pier', 'NPR', '2F7FA3', 'Narragansett Pier Railroad', 'https://en.wikipedia.org/wiki/Narragansett_Pier_Railroad', 'RI'),   # sea blue: Claude's pick
+     'sv': ('SU', 'Suncook Valley', 'SV', '6A4C93', 'Suncook Valley Railroad', 'https://en.wikipedia.org/wiki/Suncook_Valley_Railroad', 'NH'),   # purple: Claude's pick; independent of the B&M since 1924 (Brendan)
      'mec': ('A', 'Maine Central', 'MEC', 'B8901C', 'Maine Central Railroad', 'https://en.wikipedia.org/wiki/Maine_Central_Railroad', 'ME')}   # the Gull's kind and colour (on_build)
-TZ = {'nstl': 'America/New_York', 'grsr': 'America/New_York', 'fjg': 'America/New_York', 'lsi': 'America/Chicago', 'dmir': 'America/Chicago', 'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'dm': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
+TZ = {'npr': 'America/New_York', 'sv': 'America/New_York', 'nstl': 'America/New_York', 'grsr': 'America/New_York', 'fjg': 'America/New_York', 'lsi': 'America/Chicago', 'dmir': 'America/Chicago', 'tcgb': 'America/Phoenix', 'mne': 'America/Detroit', 'dm': 'America/Detroit', 'mo': 'America/Chicago', 'ssr': 'America/New_York', 'bar': 'America/New_York', 'sjlc': 'America/New_York', 'bml': 'America/New_York', 'mec': 'America/New_York', 'aa': 'America/New_York'}    # feed agency time zones (the rest Pacific)
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
-SHARED = {'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),     # the SP depot (Brendan); sp_lines HAND has the same point
+SHARED = {'Kingston, R.I.': ('NH_KINGSTON_R_I', (-71.560486, 41.484304)), 'Concord, N.H.': ('CP_CONCORD_N_H', (-71.536384, 43.210558)),      # the New Haven's and the Boston & Maine's stations
+          'Montague, Calif.': ('SP_MONTAGUE_CA', (-122.5266009, 41.7281912)),     # the SP depot (Brendan); sp_lines HAND has the same point
           'Willits, Calif.': ('SP_WILLITS_CA', (-123.3506, 39.4103)),           # Willits depot (NWP; Claude, approximate); sp_lines HAND has the same point
           'Quincy Junction, Calif.': ('WP_QUINCY_JCT_CA', (-120.8898, 39.9597)),  # the WP station
           'Reno, Nev.': ('SP_RENO_NV', (-119.812208, 39.528795)),               # "at the R.R. station": the SP station
@@ -111,6 +115,7 @@ ENDS = {'vs': {'Independence, Ore.': _c('vs', 0, 0), 'Valsetz, Ore.': _c('vs', 0
                  'Virginia, Minn.': (-92.56226, 47.51592)},   # Mississippi Rails piece ends (Claude: the stations there, approximate); Virginia near the DW&P station (Claude)
         'fjg': {'Gloversville, N.Y.': _c('fjg', 0, -1), 'Broadalbin, N.Y.': _c('fjg', 2, -1)},   # Mississippi Rails piece ends (Claude, approximate)
         'grsr': {'Conifer, N.Y.': (-74.631630, 44.217007)},   # 2.0 printed miles along the trace (Claude)
+        'npr': {'Narragansett Pier, R.I.': _c('npr', 0, -1)}, 'sv': {'Pittsfield, N.H.': _c('sv', 2, -1), 'Suncook, N.H.': _c('sv', 2, 0)},   # the trace ends (Claude, approximate)
         'nstl': {'Waddington, N.Y.': _c('nstl', 2, -1)},   # the trace end (Claude, approximate)
         'ssr': {'New Freedom, Pa.': _c('ssr', 0, 0), 'Stewartstown, Pa.': _c('ssr', 0, -1)},
         'bml': {'Belfast, Me.': _c('bml', 0, -1)},
@@ -148,7 +153,7 @@ ab_lines.EXT_GID = _G()
 DMIR_PTS = {'Tower, Minn.': tuple(_c('dmir', 6, 0)), 'Tower Junction, Minn.': tuple(_c('dmir', 3, -1)), 'Iron Junction, Minn.': (-92.603456, 47.418153),   # Brendan's approximate point (20 Dec 2026)
            
             'Hibbing, Minn.': (-92.937847, 47.429447), 'Virginia, Minn.': (-92.555945, 47.518695)}   # Virginia: the DM&IR track nearest the DW&P station (Claude, approximate)   # Mississippi Rails piece ends at the junctions (Claude, approximate); Hibbing: the 1948 station (Brendan, 20 Dec 2026)
-TZNOTE = {'nstl': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'grsr': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'fjg': ' Eastern time (shown three hours earlier, on the Pacific clock).', 'dmir': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'lsi': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
+TZNOTE = {'npr': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'sv': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'nstl': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'grsr': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).', 'fjg': ' Eastern time (shown three hours earlier, on the Pacific clock).', 'dmir': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'lsi': ' Central time as printed (shown two hours earlier, on the Pacific clock).', 'tcgb': ' Mountain time as printed (shown an hour earlier, on the Pacific clock).', 'mo': ' Central time as printed (shown two hours earlier, on the Pacific clock).',
           'aa': ' Eastern time as printed (shown three hours earlier, on the Pacific clock).',
           'mec': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
           'bml': ' Eastern Standard time as printed (shown three hours earlier, on the Pacific clock).',
@@ -183,6 +188,8 @@ SPECS = [spec('vs', 'V&S', 'Independence – Valsetz', ['to Valsetz', 'to Indepe
          dict(spec('fjg', 'FJ&G', 'Gloversville – Broadalbin', ['to Broadalbin', 'to Gloversville']), src='Fonda, Johnstown & Gloversville Railroad (Official Guide note, Between Gloversville and Broadalbin)'),
          dict(spec('grsr', 'GRR', 'Childwold – Conifer', ['to Conifer', 'to Childwold']), src='Grasse River Railroad Corporation (Official Guide page, table dated April 25, 1948)'),
          dict(spec('nstl', 'N&StL', 'Norwood – Norfolk – Waddington', ['to Waddington', 'to Norwood']), src='Norwood & St. Lawrence Railroad Company (Official Guide page, table dated April, 1948)'),
+         dict(spec('npr', 'NPier', 'Kingston – Narragansett Pier', ['to Narragansett Pier', 'to Kingston']), src='Narragansett Pier Railroad (Official Guide, May 1948, table dated April 25, 1948)'),
+         dict(spec('sv', 'Suncook Valley', 'Concord – Suncook – Pittsfield', ['to Pittsfield', 'to Concord']), src='Suncook Valley Railroad (Official Guide, May 1948; stops from the B&M timetable of April 1949)'),
          spec('mo', 'M&O', 'Manchester – Oneida', ['to Oneida', 'to Manchester']),
          spec('ssr', 'Stewartstown RR', 'New Freedom – Stewartstown', ['to Stewartstown', 'to New Freedom']),
          spec('bar', 'B&A', 'Bangor – Houlton – Caribou – Van Buren', ['to Van Buren', 'to Bangor']),

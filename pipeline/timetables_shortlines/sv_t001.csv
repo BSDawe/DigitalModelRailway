@@ -1,0 +1,17 @@
+# Suncook Valley Railroad, Concord - Pittsfield (Official Guide, May 1948, note dated April 26, 1948; Brendan's image, 21 Dec 2026; private repo scans/og1948_shortlines_ne/suncook_valley.png).
+# The Guide prints only the end times; the train numbers, stops and mixed trains (Nos. 1, 4) are from Table 54 of the Boston & Maine's timetable of April 24, 1949, whose end times are the same.
+# Eastern time as printed; daily except Sunday. The bus on to Barnstead and Center Barnstead is not drawn. Concord - Suncook runs over the Boston & Maine.
+#train col=No1 num=1 dir=down days="ex Sun" kind=mixed note="Suncook Valley No. 1, Concord 7.50 - Pittsfield 9.42 a.m., daily except Sunday (Official Guide, May 1948; stops and number from the B&M timetable of April 1949, Table 54, the same end times; Eastern time)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Suncook Valley No. 3, Concord 2.30 - Pittsfield 3.52 p.m., daily except Sunday (Official Guide, May 1948; stops and number from the B&M timetable of April 1949, Table 54, the same end times; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Suncook Valley No. 2, Pittsfield 6.00 - Concord 7.22 a.m., daily except Sunday (Official Guide, May 1948; stops and number from the B&M timetable of April 1949, Table 54, the same end times; Eastern time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=mixed note="Suncook Valley No. 4, Pittsfield 12.21 - Concord 2.20 p.m., daily except Sunday (Official Guide, May 1948; stops and number from the B&M timetable of April 1949, Table 54, the same end times; Eastern time)."
+mile,station,principal,prov,tz,No1,No3,No2,No4
+0,"Concord, N.H.",1,NH,E,lv 7.50a,lv 2.30p,ar 7.22a,ar 2.20p
+6.9,"Suncook, N.H.",1,NH,E,ar 8.20a / lv 8.45a,ar 2.53p / lv 2.58p,ar 6.56a / lv 7.02a,ar 1.15p / lv 2.00p
+8.7,"Blodgett, N.H.",0,NH,E,8.51a,3.04p,6.50a,1.10p
+12.4,"Allenstown, N.H.",0,NH,E,f9.02a,f3.15p,6.40a,f1.03p
+15.6,"Short Falls, N.H.",0,NH,E,9.12a,3.26p,6.28a,12.53p
+17.9,"Epsom, N.H.",0,NH,E,9.20a,3.32p,6.22a,12.43p
+20.1,"Chichester, N.H.",0,NH,E,9.26a,3.38p,6.16a,12.37p
+22.0,"Webster's Mills, N.H.",0,NH,E,f9.32a,f3.45p,f6.08a,f12.31p
+24.9,"Pittsfield, N.H.",1,NH,E,ar 9.42a,ar 3.52p,lv 6.00a,lv 12.21p

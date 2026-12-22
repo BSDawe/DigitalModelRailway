@@ -4907,3 +4907,10 @@ SP system fixes from Brendan's review:
   - The eleven sailings printed in the New Haven's Table 38 (Official Guide, May 1948), the only summer times on file; Eastern Standard Time. Each is drawn on the days its connecting train runs (Claude's reading; it may have run on others).
   - The line's own Guide page (April 16 - May 21) and Table 45's May and June boat times are not used. No New Bedford leg.
   - The ships are not named in the tables: "Steamer". Landing points, lanes and the slate-blue livery are Claude's.
+
+## Version 458
+
+- Two New England short lines (Brendan, 21 Dec 2026; shortlines_build, Official Guide, May 1948):
+  - The Narragansett Pier Railroad, Kingston - Narragansett Pier, R.I. (new kind NA, sea blue): seven trains each way printed, unnumbered. Brendan's Mississippi Rails KMZ, 8.2 mi traced, 8.0 printed. Kingston shared with the New Haven.
+  - The Suncook Valley Railroad, Concord - Suncook - Pittsfield, N.H. (new kind SU, purple): independent of the Boston & Maine since 1924 (Brendan); track from his B&M KMZ, the B&M's as far as Suncook. The Guide prints the end times only; the stops, the numbers 1 - 4 and the mixed trains (Nos. 1 and 4) are from Table 54 of the B&M timetable of April 1949, whose end times are the same. The run south of Suncook and back is the line's switchback at Allenstown. The bus on to Barnstead is not drawn.
+- build.py: a part that rewrites the whole stops file (nysw_build) keeps the header row first (the first assembly failed on it).
