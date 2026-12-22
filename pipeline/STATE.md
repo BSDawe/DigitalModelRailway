@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 463). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 464). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -424,8 +424,12 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - A line that is cut or dropped may be the one that draws track other lines share: doubles.py hands it on; tools/check_undrawn.py must print 0.0 km.
 - Holidays named in a table (July 5) go in the column's days, not only in its note.
 
+- A train that runs through a place without stopping gets no time there on the page (Brendan, 22 Dec 2026). Where two pieces meet at such a place (the N.Y.C. limiteds at Buffalo) our estimated time is a passing point:
+  timepoint 2, set by passing.py; add the station to AT there. The page skips such stops (passes()).
+
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 464: estimated Buffalo times removed from the N.Y.C. trains that ran through without stopping (passing.py).
 - 463: trains drawn twice taken out (doubles.py): 74 removed, 92 cut back; July 5 days in the N.Y.C. tables.
 - 462: CN Lunenburg, Midland and Camp Borden connecting trains unnumbered (Brendan's 8 Dec ruling).
 - 461: Soo St. Croix Falls branch, UP National Parks Special, Cuba Holguin / Antilla / Cunagua connections and Alto Cedro locals, Gulf Coast Lines over the IC; UP, Milwaukee and NYC scans rechecked for skipped branches.
@@ -511,7 +515,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 369: URH miles as printed, Guines trains by Rincon - San Felipe; Alacranes sections; Hershey Central San Antonio; Guantanamo RR Isabel (Honduras).
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).
 - 361: Brendan's fuller Cuban OSM export in use (disused and lifecycle-tagged ways).
-- 360: Navajas - Jaguey on track; no dashed track left in Cuba.
 
 ## After each version
 

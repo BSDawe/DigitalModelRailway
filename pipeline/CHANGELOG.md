@@ -4950,3 +4950,10 @@ Rutland Montreal trains share one N.Y.C. train below Troy (Table 7, Nos. 62 and 
 CN, CV, CP, IC, B&M, Cuba, Guatemala. Track drawn by a line that was cut is handed to another line on it.
 Days corrected in the N.Y.C. tables: 34 trains that the table says do not run July 5 no longer run that Monday, and Nos. 100 and 120 run only then; Nos. 537, 545 and 557 do not run on Sunday; trains that ran only on May 28, July 2 and September 3 are out.
 New tools: find_shadows.py (trains side by side minute by minute), check_undrawn.py.
+
+## Version 464
+
+Buffalo times that were ours, not the Guide's, no longer shown (Brendan, 22 December 2026). The New York Central's limiteds that ran through Buffalo without stopping (Nos. 1, 2, 25, 26, 28, 57, 58, 66, 67, 68, and
+The Detroiter, 47 / 48) had an estimated time there, added in V387 to join their two pieces. passing.py marks it as a passing point: the trains run as before, but Buffalo is not in their timetable, not on their route
+as a stop, and they are not on Buffalo's departure board; "Next" names the next real stop. In the feed no boarding or alighting is allowed there.
+Nos. 12 and 82 checked against the scans (TODO).

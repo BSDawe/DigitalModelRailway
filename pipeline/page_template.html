@@ -924,7 +924,7 @@ function selRoute1(t) {
     if (e.d1 < e.d0) pts.reverse();
     legs.push({ e, pts, k: 0 });
   }
-  return { legs, stops: t.stops.map(r => r[0]) };
+  return { legs, stops: t.stops.filter(r => !passes(r)).map(r => r[0]) };
 }
 function strokeRun(pts, from, to, cut) {          // pts in travel order; from/to: the part of the leg to draw, by distance from its start (cut: d value at the split)
   ctx.beginPath(); let px = null, py = null, first = true;
@@ -1055,6 +1055,12 @@ function segSpeed(t, st) {
   if (!(mi > 0) || dt <= 0) return null;
   return Math.round(mi / (dt / 3600));
 }
+const passes = r => r[3] === 2;    // a place the train runs through without stopping (passing.py; the New York Central's limiteds at Buffalo): not shown as a stop (Brendan, 22 Dec 2026)
+function nextCall(t, st) {         // the next place it stops, in its next piece if need be
+  let r = nextStop(t, st); if (!r || !passes(r)) return r;
+  r = t.stops.slice(t.stops.indexOf(r) + 1).find(q => !passes(q)); if (r) return r;
+  const n = t.next && TRIPS.find(x => x.id === t.next); return (n && n.stops.find(q => !passes(q))) || null;
+}
 function nextStop(t, st) {
   if (!st.moving) return null;
   if (!t.local) return (st.e?.k != null && t.stops[st.e.k]) || t.stops.find(r => r[0] === st.to);
@@ -1067,7 +1073,7 @@ function statusLine(t, st, T) {
     if (st.e?.hold && st.e.t1 - st.e.t0 >= 120) { const nxt = (st.e?.k != null && !t.local && t.stops[st.e.k]) || t.stops.find(r => r[0] === st.at); return `<span class="chip">${t.mainline ? 'Standing' : 'Held'}</span>At ${esc(s.name)} until ${tspan(nxt ? nxt[2] : st.e.t1)}`; }
     return `At ${esc(s.name)}`;
   }
-  const next = nextStop(t, st);
+  const next = nextCall(t, st);
   return next ? `Next ${esc(ST[next[0]].name)} ${tspan(next[1])}` : `Arriving ${esc(t.dest.name)}`;
 }
 let listAt = 0;
@@ -1086,7 +1092,7 @@ function renderList(states, T) {
       <span class="dest">${t.mainline ? esc(t.label) + ' to ' + esc(toName(t)) : 'To ' + esc(toName(t))}</span>
       <span class="status">${statusLine(t, st, T)}</span></button>`;
   let nd = '';                                                     // next departures first (Brendan, 27 Oct 2026)
-  const upcoming = activeTrips(S.day).filter(t => !t.local && t.start > T).sort((a, b) => a.start - b.start).slice(0, 4);
+  const upcoming = activeTrips(S.day).filter(t => !t.local && t.start > T && !passes(t.stops[0])).sort((a, b) => a.start - b.start).slice(0, 4);
   nd += `<div class="section-label">Next departures</div>`;
   if (!upcoming.length) nd += `<div class="empty">No more departures today.</div>`;
   for (const t of upcoming) nd += `<button class="trow" data-train="${t.id}"><span class="badge ${t.kind}${t.livery ? ' ' + t.livery : ''}">${esc(t.name)}</span>
@@ -1126,6 +1132,8 @@ function renderTrain(t, st, T) {
   for (let p = base(t.prev); p && before.length < 4; p = base(p.prev)) before.unshift(p);
   for (let n = base(t.next); n && after.length < 4; n = base(n.next)) after.push(n);
   const o0 = before[0] || t, o1 = after[after.length - 1] || t;
+  if (!st && T < t.start && passes(t.stops[0])) state = `Leaves ${esc(o0.origin.name)} at ${tspan(o0.start)}`;
+  if (!st && T >= t.start && passes(t.stops[t.stops.length - 1])) state = `Arrives ${esc(o1.dest.name)} at ${tspan(o1.end)}`;
   const onMap = (t.realFrom || t.realTo) ? `<br><span style="font-size:12px">On this map: ${esc(plain(o0, o0.origin.name))} – ${esc(plain(o1, o1.dest.name))}</span>` : '';
   let h = `<div class="meta"><b>${esc(fromName(t))} to ${esc(toName(t))}</b> · ${t.d0 !== undefined ? 'Sails ' + WEEKDATE(t.d0) : days}${t.carry ? ' · left ' + CARRY[t.carry] : ''}${t.label ? ' · ' + esc(t.label) : ''}${onMap}<br>${state}</div>`;
   h += `<table class="tt"><tbody>`;
@@ -1136,15 +1144,16 @@ function renderTrain(t, st, T) {
   const fm = (p, s) => (Math.floor((off.get(p) + pm(p, s)) * 10 + 1e-6) / 10).toFixed(1);
   const chained = before.length || after.length;
   const linkRow = (r, past, p) => { const s = ST[r[0]]; return `<tr class="${past ? 'past ' : ''}clickable" data-station="${s.i}"><td class="mile">${p.mainline ? fm(p, s) : ''}</td><td class="name">${esc(s.name)}${r[3] === 0 ? ' <span style="color:var(--muted);font-size:11px">(est.)</span>' : ''}</td><td class="t">${tspan(r[1])}</td><td class="m"></td></tr>`; };
-  for (const p of before) p.stops.slice(0, -1).forEach(r => { h += linkRow(r, true, p); });       // the pieces before this one (already run)
+  for (const p of before) p.stops.slice(0, -1).filter(r => !passes(r)).forEach(r => { h += linkRow(r, true, p); });       // the pieces before this one (already run)
   t.stops.forEach((r, k) => {
+    if (passes(r)) return;
     const s = ST[r[0]];
     const cls = [k < curIdx ? 'past' : '', k === curIdx && st ? 'now' : '', 'clickable'].join(' ');
     const lm = x => x.miles?.[t.rk] ?? x.mile;
     const mile = t.mainline ? (Math.floor(Math.abs(lm(s) - lm(t.origin)) * 10 + 1e-6) / 10).toFixed(1) : t.local ? (Math.abs(s.chains[t.rk] - t.origin.chains[t.rk]) / 1609.344).toFixed(1) : t.dir === 0 ? s.mile : +(76.3 - s.mile).toFixed(1);
     h += `<tr class="${cls}" data-station="${s.i}"><td class="mile">${chained && t.mainline ? fm(t, s) : !t.water && !t.mainline && s.mile < 1 && t.dir === 0 ? 0 : mile}</td><td class="name">${esc(s.name)}${r[3] === 0 ? ' <span style="color:var(--muted);font-size:11px">(est.)</span>' : ''}</td><td class="t">${tspan(r[1])}</td><td class="m">${t.meets?.has(s.i) ? 'M' : ''}</td></tr>`;
   });
-  for (const n of after) n.stops.slice(1).forEach(r => { h += linkRow(r, false, n); });            // and after it
+  for (const n of after) n.stops.slice(1).filter(r => !passes(r)).forEach(r => { h += linkRow(r, false, n); });            // and after it
   h += `</tbody></table>`;
   if (t.kind === 'p' || t.kind === 'q') h += `<div class="meta">${t.src && t.kind === 'q' ? esc(t.src) : t.kind === 'p' ? 'Canadian Pacific timetable, 1948' : 'Canadian National timetable, 1949'}. ${esc(t.note || '')}${t.stops.some(r => r[3] === 0) ? ' Times marked est. are estimated where the train enters or leaves the map.' : ''}</div>`;
   if (t.kind === 'a') h += `<div class="meta">${esc(t.src || 'Northern Alberta Railways')}. ${esc(t.note || '')}</div>`;
@@ -1169,7 +1178,7 @@ function renderStation(s, T) {
   // a departure board (Brendan, 4 October): Departures, then Arrivals, each in time order. A train calling here is on both; one that starts here
   // only on Departures, one that ends here only on Arrivals. Where it is going (or coming from) is its real end, beyond the map if it runs off it.
   const calls = [];
-  for (const t of activeTrips(S.day)) t.stops.forEach((r, k) => { if (r[0] === s.i) calls.push({ t, r, k }); });
+  for (const t of activeTrips(S.day)) t.stops.forEach((r, k) => { if (r[0] === s.i && !passes(r)) calls.push({ t, r, k }); });
   for (const [title, arr] of [['Departures', false], ['Arrivals', true]]) {
     const all = calls.filter(({ t, k }) => arr ? k > 0 : k < t.stops.length - 1).map(x => ({ ...x, at: arr ? x.r[1] : x.r[2] }))
       .filter(x => x.at >= 3 * 3600 && x.at < 27 * 3600).sort((a, b) => a.at - b.at);   // the calls of this day (3 a.m. to 3 a.m.): a train two days on the road is listed once
