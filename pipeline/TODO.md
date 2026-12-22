@@ -110,19 +110,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
 ## Lehigh Valley (V444)
 - Interlaken - Romulus - Geneva: 23.4 mi on track, 20.4 printed. Brendan checked Geneva (close); the print is shorter than the straight line Interlaken - Geneva (about 22 mi), so the printed miles look wrong there: keep as printed.
-- Brendan to check (his note, 21 Dec 2026; don't fix yet): the routing at Towanda (Towanda - Sayre 17.9 mi on track, 16.2 printed) and the main-line stations that may be on spurs, Tunkhannock (Pittston - Tunkhannock 24.9 / 23.0) and Slatington (Allentown - Slatington 17.6 / 16.2, Slatington - Lehighton 10.8 / 9.6).
 - Flemington connections (Table 1 notes) left out (connections are not drawn).
-- Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Rochester (Court St.), Van Etten; Lansing and Etna by printed mileage. Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
+- Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Van Etten; Lansing, Etna and Spencer by printed mileage (Brendan's points since: Allentown, Hillside, Slatington, Tunkhannock, Towanda, Rochester Court St.). Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
 - Forced traces longer than printed: Newark Penn - Hillside 3.9 mi on track by the Hunter connection (printed 2.7; Hillside at Brendan's point, so the print looks short), Romulus - Geneva 11.5 (9.5), Van Etten - Spencer, East Ithaca - Freeville.
-- The Rochester sections and the L.V. Rochester station drawn close to the NYC station; check the Court St. point.
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
-- LV fixes (Brendan, 21 Dec 2026; hold; tested in a dry run: main line 451.6 mi traced against 447.6 printed, was 458.8; Allentown - Slatington, Slatington - Lehighton, Pittston - Tunkhannock, Towanda - Sayre now match the print):
-  - station points (HANDPT in lv_build.py): Slatington 40.7524 N, 75.6048 W; Tunkhannock 41.536667 N, 75.949921 W; Towanda 41.783400 N, 76.442208 W (on the main line near North Towanda, not the town);
-  - Spencer by printed mileage (Brendan: add 'Spencer' to NOPT; its town point put it 2.7 mi too far north);
-  - Rochester: Court Street station at Brendan's point 43.153447 N, 77.608231 W, with his approach trace traces/lv/brendan_rochester_court_st.json (own lv; add to _feed and steps.json inputs);
-  - leave out four importer-made ties in lv.geojson: 296 (North Towanda - Towanda spur to the main line, 492 m: it is not in the file), 308, 399, 400 (Harveys Lake / Mineral Springs / Miners Mill branches): Wilkes-Barre trains take "Wilkes-Barre existing" (13.8 km) to Pittston, not the tracks veering north out of the station.
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
     14, 16, 17, 19, 20, 22, 23, 26, 27, 28, 30, 36, 37, 38 (21 buses only, 25 repeats). 33 done V430: all the Guide's B&M tables are in.

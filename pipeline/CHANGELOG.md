@@ -4821,3 +4821,11 @@ SP system fixes from Brendan's review:
 - The Lehigh Valley's Maple Leaf (Nos. 7 / 8) runs New York - Depew - Buffalo. Through passengers change at Depew to the CN Maple Leaf, as the CN train was drawn before (Brendan, 21 Dec 2026). The Niagara Falls and Suspension Bridge times printed in the No. 7 / 8 columns of Table 1 (5.11 / 5.18 a.m., 9.00 / 9.10 p.m.) are the CN train's times and match it, so they are left out of the L.V. trains. The V444 handoff is removed, and the CN line runs to Buffalo L.V. again. The empty Niagara Falls / Suspension Bridge rows are dropped from Table 1 westward.
 - Hillside, N.J. is placed on the main line at Brendan's point (40.696711 N, 74.217000 W).
 - An unnamed Mississippi Rails spur at Clark - Garwood (40.6338 N, 74.3129 W) is taken out of the L.V. track. Brendan spotted that the trains were taking it. Hillside - Clark and Clark - South Plainfield now match the printed miles.
+
+## Version 447
+
+- Lehigh Valley fixes (Brendan, 21 Dec 2026):
+  - Brendan's station points: Slatington (40.7524 N, 75.6048 W), Tunkhannock (41.536667 N, 75.949921 W), Towanda (41.783400 N, 76.442208 W, on the main line by North Towanda, no longer on the spur into the town), and Rochester Court Street (43.153447 N, 77.608231 W). Court Street comes with his approach trace (traces/lv/brendan_rochester_court_st.json).
+  - Spencer is placed by printed mileage.
+  - Four ties made by tools/mar_import_lv.py are left out (lv_build _DROP). The North Towanda tie (not in the file) is one. The other three were between the branches north of Wilkes-Barre; without them, Wilkes-Barre trains run to Pittston on "Wilkes-Barre existing".
+  - The main line now traces 451.6 mi against 447.6 printed (was 458.8). Still longer than printed: Newark Penn - Hillside (the print looks short), and Interlaken - Romulus - Geneva (the print is shorter than the straight line).

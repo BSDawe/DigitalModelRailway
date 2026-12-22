@@ -21,12 +21,16 @@ ab_lines.TZ_SHIFT['E'] = -10800
 ab_lines.RAILS['lv'] = dict(kind='LH', label='Lehigh Valley', own='lv', agency='LV', color='A3262A', pfx='LV')
 LVG = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'lv.geojson')))
 NEC = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))
+ROCH = json.load(open(os.path.join(HERE, 'traces', 'lv', 'brendan_rochester_court_st.json')))   # Brendan: into Court Street station
 HUNTER = json.load(open(os.path.join(HERE, 'traces', 'lv', 'brendan_hunter_connection.json')))
 def _skip(f):   # an unnamed spur at Clark - Garwood (40.6338 N, 74.3129 W) that the trains were taking (Brendan, 21 Dec 2026): left out
     c = f['geometry']['coordinates'][0]; return abs(c[0] + 74.3122) < 2e-4 and abs(c[1] - 40.6360) < 2e-4
-LVG['features'] = [f for f in LVG['features'] if not _skip(f)]
+# four ties tools/mar_import_lv.py made that are not in the file (Brendan, 21 Dec 2026): 296 North Towanda spur - main line; 308, 399, 400 between the branches
+# north of Wilkes-Barre (the trains take "Wilkes-Barre existing" to Pittston)
+_DROP = {296, 308, 399, 400}
+LVG['features'] = [f for i, f in enumerate(LVG['features']) if not _skip(f) and i not in _DROP]
 PRR = [f for f in NEC['features'] if f['properties']['own'] == 'prr' and any(-74.35 < c[0] < -73.95 and 40.55 < c[1] < 40.80 for c in f['geometry']['coordinates'])]
-ALLP = [tuple(p[:2]) for f in LVG['features'] + PRR if f['properties'].get('status', 'ok') == 'ok' and f['properties']['own'] in ('lv', 'prr') for p in f['geometry']['coordinates']]
+ALLP = [tuple(p[:2]) for f in LVG['features'] + PRR + ROCH['features'] if f['properties'].get('status', 'ok') == 'ok' and f['properties']['own'] in ('lv', 'prr') for p in f['geometry']['coordinates']]
 import build as _build
 _ONP = _build.load_part('on_build')['lines_set']
 _ML = _ONP['oncn079n']           # the CN Maple Leaf line as built (uncut): Suspension Bridge - Niagara Falls - Depew - Buffalo
@@ -44,14 +48,15 @@ def _snap(q):
     return p, math.hypot((p[0] - q[0]) * kx * 111320, (p[1] - q[1]) * 110540)
 def _split(name):
     m = re.match(r'(.*?)(?: \((.*)\))?, (N\.Y\.|N\.J\.|Pa\.)$', name); return (m.group(1), ST[m.group(3)]) if m else (name, '')
-NOPT = {'Lansing', 'Etna'}   # the town points are off the stations (Lansing station at mile 12.2, Etna 2.9 mi before Freeville): by printed mileage
+NOPT = {'Lansing', 'Etna', 'Spencer'}   # the town points are off the stations (Lansing station at mile 12.2, Etna 2.9 mi before Freeville): by printed mileage
 HANDPT = {'Newark (Pennsylvania Station), N.J.': (-74.1644, 40.7347),   # Newark Penn Station
           # Claude's points on the L.V. track (no U.S. Cities point, or the city point nearer another line): junctions where the branch meets the main line, terminals
           'Flemington Junction, N.J.': (-74.83949, 40.53173), 'Easton, Pa.': (-75.20603, 40.68721), 'Mauch Chunk, Pa.': (-75.7340, 40.8665),
           'Wilkes-Barre, Pa.': (-75.8852, 41.2396), 'Ithaca, N.Y.': (-76.5100, 42.4400), 'East Ithaca, N.Y.': (-76.4736, 42.4430),
-          'Rochester Junction, N.Y.': (-77.59383, 42.98352), 'Rochester, N.Y.': (-77.6088, 43.1490),
+          'Rochester Junction, N.Y.': (-77.59383, 42.98352), 'Rochester, N.Y.': (-77.608231, 43.153447),
           'Van Etten, N.Y.': (-76.55363, 42.19616),
-          'Allentown, Pa.': (-75.4643, 40.6040), 'Hillside, N.J.': (-74.217000, 40.696711)}   # Allentown, Hillside: Brendan's points (21 Dec 2026)   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
+          'Allentown, Pa.': (-75.4643, 40.6040), 'Hillside, N.J.': (-74.217000, 40.696711),
+          'Towanda, Pa.': (-76.442208, 41.783400), 'Slatington, Pa.': (-75.6048, 40.7524), 'Tunkhannock, Pa.': (-75.949921, 41.536667)}   # Brendan's points (21 Dec 2026); Rochester Court Street too   # Allentown, Hillside: Brendan's points (21 Dec 2026)   # Allentown L.V. station (Brendan, 21 Dec 2026)   # on the main line (the village point is nearer the Elmira branch)
 def place(name):
     if name in HANDPT: p, d = _snap(HANDPT[name]); return (p[0], p[1], 'hand', 400)
     if name in SHARE and SHARE[name] in MAP: q = MAP[SHARE[name]]; return (q[0], q[1], 'hand', 400)
@@ -73,6 +78,7 @@ def _feed(add):
         if p.get('status', 'ok') != 'ok': continue
         add(ab_lines._xy([c[:2] for c in f['geometry']['coordinates']]), p.get('cost', 1.0), 'b', p['own'] if not p.get('est') else 'est')
     for f in PRR: add(ab_lines._xy([c[:2] for c in f['geometry']['coordinates']]), f['properties'].get('cost', 1.0), 'b', 'prr')
+    for f in ROCH['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'lv')
     for f in HUNTER['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'prr')   # the Lehigh Valley Connection at Hunter (Brendan: PRR track)
     # the Maple Leaf's route Suspension Bridge - Niagara Falls - Buffalo, with its owners (the CN line is cut back to Suspension Bridge at assembly)
     R = _ML['route']; segs = _ML.get('segments', [])

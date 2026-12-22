@@ -1561,7 +1561,8 @@
         "places/us/us_cities.csv",
         "ab_lines.py",
         "ab_table.py",
-        "handoffs.py"
+        "handoffs.py",
+        "traces/lv/brendan_rochester_court_st.json"
       ],
       "input_globs": [
         "timetables_lv/lv_t*.csv"
