@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 462). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 463). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -419,8 +419,14 @@ the occasional base redraw.
 After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
     python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly; 28 at V449, listed in TODO.md "Speed check"); check_gtfs: 0 problems since V178
 
+- One train printed in two tables is drawn once (doubles.py, V463; Brendan, 22 Dec 2026). A shared number is no evidence: the C.N. and the N.Y.C. used the same number for unrelated trains in different parts of their
+  systems. Two columns are one train only when their printed times match at the stations they share. After building or rebuilding a railway run tools/find_doubles.py and tools/find_shadows.py and add rules for new pairs.
+- A line that is cut or dropped may be the one that draws track other lines share: doubles.py hands it on; tools/check_undrawn.py must print 0.0 km.
+- Holidays named in a table (July 5) go in the column's days, not only in its note.
+
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 463: trains drawn twice taken out (doubles.py): 74 removed, 92 cut back; July 5 days in the N.Y.C. tables.
 - 462: CN Lunenburg, Midland and Camp Borden connecting trains unnumbered (Brendan's 8 Dec ruling).
 - 461: Soo St. Croix Falls branch, UP National Parks Special, Cuba Holguin / Antilla / Cunagua connections and Alto Cedro locals, Gulf Coast Lines over the IC; UP, Milwaukee and NYC scans rechecked for skipped branches.
 - 460: track detail by view: a simplified track at the start, a line's full track fetched when zoomed in on it (coarse.py).
@@ -506,7 +512,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 362: Consolidated Railroads of Cuba: Cuba Railroad and Cuba Northern built (Nuevitas, Bayamo Line, Alto Cedro locals, Cunagua held).
 - 361: Brendan's fuller Cuban OSM export in use (disused and lifecycle-tagged ways).
 - 360: Navajas - Jaguey on track; no dashed track left in Cuba.
-- 359: Santo Domingo - Sagua on track (OSM ways sent by Brendan).
 
 ## After each version
 

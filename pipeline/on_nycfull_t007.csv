@@ -39,7 +39,7 @@
 # of these columns print "- -" at South Byron); No. 198: number printed at Utica in the "...." column, first time Albany §4.35 p.m.; No. 140 Poughkeepsie lve. printed "- -" (arr. 4.18);
 # No. 36 The Seneca prints "- -" at Albany; page 2 (a lower-resolution scan) read at 3-5x zoom, no figure there in doubt beyond those listed.
 #train col=No192 num=192 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York. Column heading 192; diamond (This train does not carry baggage) printed at Hyde Park."
-#train col=No166 num=166 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York. 'Will not run May 31, July 5 or September 6.' printed in the column; diamond (This train does not carry baggage) at Hyde Park."
+#train col=No166 num=166 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Poughkeepsie - New York. 'Will not run May 31, July 5 or September 6.' printed in the column; diamond (This train does not carry baggage) at Hyde Park."
 #train col=No142 num=142 dir=down days=daily kind=passenger note="Buffalo - Utica; ends at Utica (A M printed on the Utica lve. line, then a double rule). No. 194 uses the same column from Poughkeepsie."
 #train col=No194 num=194 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York, in the 142 column (number printed at Staatsburg; diamond, This train does not carry baggage, at Hyde Park)."
 #train col=No164 num=164 dir=down days="ex Sun" kind=passenger note="Utica - Albany; ends at Albany (A M on the Troy line, then a double rule). No. 174 uses the same column from Poughkeepsie."
@@ -77,7 +77,7 @@
 #train col=No140 num=140 dir=down days=daily kind=passenger name="The North Star" note="Utica - New York; Poughkeepsie lve. printed '- -'."
 #train col=No62 num=62 dir=down days=daily kind=passenger note="From Troy (*3.05 a.m.; A M printed on the Albany arr. line, dots on the Albany lve. line)."
 #train col=No46 num=46 dir=down days=daily kind=passenger name="Interstate Express" note="Ends at Albany (A M on the Troy line, then a double rule). No. 136 uses the same column from Poughkeepsie."
-#train col=No136 num=136 dir=down days="ex Sun" kind=passenger note="Poughkeepsie - New York, in the 46 column (number printed at Castleton-on-Hudson). 'Will not run May 31, July 5 or Sept. 6.' and diamond (This train does not carry baggage) printed in the column."
+#train col=No136 num=136 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Poughkeepsie - New York, in the 46 column (number printed at Castleton-on-Hudson). 'Will not run May 31, July 5 or Sept. 6.' and diamond (This train does not carry baggage) printed in the column."
 #train col=No44 num=44 dir=down days=daily kind=passenger name="New York Special" links="same: No. 44, Table 6 (Buffalo ar 9.40 p.m.)"
 #train col=No6 num=6 dir=down days=daily kind=passenger name="Fifth Avenue Special"
 #train col=No66 num=66 dir=down days=daily kind=passenger name="Advance Commodore Vanderbilt" note="Pullman Cars only. Buffalo printed '* - -' (daily sign, no stop: passes Buffalo); Syracuse lve. printed '- -'."

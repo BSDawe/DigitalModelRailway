@@ -4939,3 +4939,14 @@ SP system fixes from Brendan's review:
 ## Version 462
 
 - Unnumbered connecting trains (Brendan's ruling of 8 Dec 2026, filed for the next on_build run and not applied in Version 461): the eight Lunenburg runs (CN Table 9), the two Midland runs (Table 126) and the Camp Borden run (Table 137) no longer carry the number of the train they meet; the connection is in the note. The Ontario Northland Cochrane sections and Soo Line No. 5 have numbers of their own and keep them. Still to do when those steps are rebuilt: TODO, Work for Claude.
+
+## Version 463
+
+Trains drawn twice (Brendan, 22 December 2026). The Guide repeats a train's times in every table that uses it, under other numbers too; the map drew each printing. New pass doubles.py (after real_ends):
+74 trains taken out and 92 cut back to the part they ran by themselves; 245 stops printed only in the second table given to the train that is kept; the note of each says which train it ran with. Matched by
+printed times, never by number. New York Central: the Paul Revere with the Water Level from Albany, 111 / 11, the Detroit - Toledo - Cleveland and Indianapolis - Cincinnati / St. Louis sections, the Niagara Falls
+connections (Table 53 trains, repeated in 17 main-line columns), Catskill Mountain trains from Kingston, Lake Mahopac trains from Golden's Bridge, the Pittsfield - Chatham repeats, No. 52 by the Old Road. The D&H and
+Rutland Montreal trains share one N.Y.C. train below Troy (Table 7, Nos. 62 and 144); No. 7 starts at Albany and Rutland No. 65 at Troy. Also UP (Salt Lake City - Pocatello and branches), SP, GN, NP, Milwaukee / DSS&A,
+CN, CV, CP, IC, B&M, Cuba, Guatemala. Track drawn by a line that was cut is handed to another line on it.
+Days corrected in the N.Y.C. tables: 34 trains that the table says do not run July 5 no longer run that Monday, and Nos. 100 and 120 run only then; Nos. 537, 545 and 557 do not run on Sunday; trains that ran only on May 28, July 2 and September 3 are out.
+New tools: find_shadows.py (trains side by side minute by minute), check_undrawn.py.

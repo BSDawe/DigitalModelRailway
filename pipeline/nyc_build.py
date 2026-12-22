@@ -55,6 +55,8 @@ def _load_emu(fn):
     return tab
 # the same train printed in several tables over the same stretch (Brendan, 12 Dec 2026: three No. 12s and two No. 212s out of St. Louis): drawn once, from the table that times it
 # at the most stations there; the other tables keep only the station where the train goes on beyond the stretch (the join), or lose the train if it does not
+NOTRUN = {('on_nycfull_t091', 'NoPas'), ('on_nycfull_t080', 'No443'),      # run only on dates outside the map's week (May 28, July 2, Sept. 3)
+          ('on_nycfull_t010', 'AddCle425')}                                 # Table 10's footnote for No. 627 (Table 40)
 DEDUP = {}
 BEYOND = set()     # zone-only printings of a train that another table carries on beyond the zone (No. 362 Brewster - New York in Tables 87 and 89): not EMUs
 def _plan():
@@ -99,6 +101,7 @@ def cols_of(stem, tab):
         if t.get('skip'): continue
         if stem in ('on_nycfull_t007', 'on_nycfull_t009') and t['num'] in THROUGH: continue
         if t['num'] in DUPS.get(stem, ()): continue
+        if (stem, t['col']) in NOTRUN: continue
         if stem == 'on_nycfull_t036' and t['num'] not in ('1', '12'): continue
         out.append(t['col'])
     return out

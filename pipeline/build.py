@@ -201,6 +201,7 @@ def finish(state):
     import handoffs; print('  handoffs (theirs/ours):', ' '.join(handoffs.apply(viz, gt)))   # joint trains handed off at the railway boundary (Brendan, 18 Dec 2026)
     import real_ends                                                   # where trains that run off the map really start and end
     miss = real_ends.apply(viz, gt)
+    import doubles; doubles.apply(viz, gt)                             # one train printed in two tables is drawn once (Brendan, 22 December 2026)
     if 'calendar.txt' in gt:                                           # a service added by two steps (W_ day lists) is written once
         seen = set(); gt['calendar.txt'] = [l for l in gt['calendar.txt'] if not (l.split(',')[0] in seen or seen.add(l.split(',')[0]))]
     if miss: print('  real_ends: no such trips', miss)

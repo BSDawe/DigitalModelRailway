@@ -3,8 +3,8 @@
 # EXPLANATION OF SIGNS (page 204, its own key): * Daily. † Daily, except Sunday. ‡ Daily, except Saturday. ¶ Daily, except Monday. § Sunday only. f Stops on signal to receive or discharge passengers.
 # h Stops on signal to receive or discharge passengers for or from Detroit and beyond. i Stops only to discharge passengers. s Stops daily, except Sunday. ♮ Stops daily, except Monday. + Coupon stations.
 # (car) Rail-Auto Service available at this point.
-#train col=No626 num=626 dir=down days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 626 Table 5 (Runs via Norwalk)" note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
-#train col=No627 num=627 dir=up days="Mon,Tue,Wed,Thu,Fri,Sat" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
+#train col=No626 num=626 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger links="same 626 Table 5 (Runs via Norwalk)" note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
+#train col=No627 num=627 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="*** WILL NOT RUN MONDAY JULY 5 *** (printed: Will not run May 31, July 5, September 6, November 25, December 25 or January 1)."
 mile,station,principal,prov,tz,No626,No627
 0,Toledo,1,OH,E,lv 1.45a[†],ar 8.40p
 7.5,Millbury Junction,0,OH,E,-,f8.22p

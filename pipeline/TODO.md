@@ -236,14 +236,8 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
 - [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
   legend NAME 'hf', the GTFS agency name, the V414 notes); (2) a new colour: the green #2E7D32 makes it look like a Baltimore & Annapolis affiliate (pick one well apart from the
   B&A and the other eastern railways; page CSS vars in 3 places). hf_build rerun, legend, assemble.
-- [ ] Detroit duplicates (found 14 Dec 2026 counting Michigan Central Station's Wednesday trains): the same train drawn more than once, from tables that print it under
-  different numbers (the NYC de-duplication matches by number, so it misses them). Keep one drawing each, joined to the rest by number:
-  - No. 17's Grand Rapids section (nycusmc037, Table 37's 17-325) is drawn leaving Detroit 7.10 a.m. beside No. 17 The Wolverine (onmc006b): one train out of Detroit;
-    the Grand Rapids part should start at Jackson (as No. 325) or run as No. 17's section without a second Detroit - Jackson drawing.
-  - Arrival from Toledo 7.30 a.m.: Table 14's No. 38-304 (nycust014) and Table 35's No. 304 (nycust035): one train.
-  - Arrival from Toledo 4.05 p.m.: Table 14's Nos. 434 and 446 (combined as No. 312 at Bellefontaine), Table 19's No. 312 (nycust019) and Table 35's No. 35 (nycust035): one train
-    drawn four times. Which number it carries into Detroit (312 or 35) to settle with the tables.
-  Likely more of the same elsewhere on the NYC (tables joined by number changes): check with the duplicate-train audit (Work for Claude). V461: python3 tools/find_doubles.py lists them (473 pairs before handoffs; the longest on the NYC, UP Salt Lake City - Pocatello, and the West Shore / Catskill trains).
+- [ ] Trains drawn twice (V463, doubles.py): two pairs left for Brendan to rule on: (1) No. 82 The Genesee and No. 12 Southwestern Limited, Buffalo - New York, the same times at every
+  station they share; (2) Detroit - Chicago Nos. 315 / 316 Motor City Special (daily) and 347 / 348 (Saturday only, all stops), the same times at both ends and between.
 - [x] (V395: superseded, the NYC uses one St. Louis path and no other TRRA track) TRRA St. Louis (nyc_lines _graph): the "abandoned" folders are left out entirely, except the two Eads pieces (V394). Per Brendan's rule (12 Dec 2026, abandoned = before about 2017) feed them in at weight 1.1 like the NYC pieces. Small change, but it may move St. Louis routes: rebuild nyc_build and check the Eads route still holds. Ask first (Brendan is tidying St. Louis himself).
 - [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
 - [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
@@ -395,9 +389,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Printed train names (V375): the on_build and up_build ones now show (V378, V380); WCF&N street cars named "Street Car" (leave as printed: Brendan, 6 Dec 2026) appear when wcfn_build next runs. No rebuild for it alone.
 - [ ] Station departure boards (Brendan, 4 Dec 2026, future fix): name each train's destination (and origin) by its city, not its station; "to Union Station" says nothing. Use the city part of the name (station_names.py already splits city and station for the zoom rule).
 - [ ] S.S. Evangeline leaving Hamilton, Bermuda (Saturday, V338; Brendan, 4 Dec 2026): the track makes a strange figure 8. Cause (Claude): the outbound course retraces the hand-drawn way in (North Channel to the sea buoy off St. David's, north-east of the island) and then turns back south-west for Nassau, crossing its own path; wants a proper departure course toward Nassau (west or south of the island).
-- [ ] Duplicate-train audit (V296): same times between the same two stations on two lines. Pairs to look at (count of shared hops): skcp099a / skjcp123 68, skcp107a / b 48, skcn199a / skjcn27 36, skcn180 / skjcn71 23, onnfr002 / 003 24, skcp116f / skcp131 11, cp_143 / cp_143w 11, oncn061 / oncn082b 10, and smaller ones. Some are by design (B.C. Electric lulu / nwm, QRL, CA&E and North Shore branches sharing a trunk); check the rest.
- (Brendan, 29 Nov 2026): the Milwaukee ran over the Union Pacific (OWR&N) here by trackage rights into Spokane Union Station (Brendan
-  believes; to confirm): draw that stretch as UP track (owner up), not Milwaukee.
+- [x] (V463: done, doubles.py; tools/find_doubles.py and tools/find_shadows.py list what is left, all interurbans, suburban lines and trains side by side) Duplicate-train audit (V296).
 - [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
