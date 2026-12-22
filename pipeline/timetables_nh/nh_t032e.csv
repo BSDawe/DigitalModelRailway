@@ -1,0 +1,21 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 32 (April 25, 1948). Providence - Worcester. Written by tools/nh_gen2.py (signs and notes there).
+#train col=576 num=576 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 32, April 25, 1948)."
+mile,station,principal,prov,tz,576
+0.0,"Providence, R.I.",1,RI,E,lv 3.40p
+4.5,"Pawtucket and Central Falls, R.I.",0,RI,E,3.49p
+5.9,"Valley Falls, R.I.",0,RI,E,3.53p
+8.6,"Berkeley, R.I.",0,RI,E,f3.58p
+9.2,"Ashton, R.I.",0,RI,E,4.01p
+10.7,"Albion, R.I.",0,RI,E,4.04p
+12.2,"Manville, R.I.",0,RI,E,4.07p
+15.8,"Woonsocket, R.I.",1,RI,E,ar 4.12p / lv 4.32p
+17.5,"Blackstone, Mass.",0,MA,E,4.36p
+19.7,"Millville, Mass.",0,MA,E,4.41p
+24.3,"Uxbridge, Mass.",0,MA,E,4.50p
+26.3,"Whitins, Mass.",0,MA,E,5.04p
+30.6,"Northbridge, Mass.",0,MA,E,f5.13p
+32.6,"Farnumsville, Mass.",0,MA,E,f5.18p
+34.0,"Saundersville, Mass.",0,MA,E,5.21p
+34.7,"Wilkinsonville, Mass.",0,MA,E,5.23p
+37.3,"Millbury, Mass.",0,MA,E,5.30p
+43.2,"Worcester, Mass.",1,MA,E,ar 5.42p

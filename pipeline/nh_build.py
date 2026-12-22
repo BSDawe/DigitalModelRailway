@@ -16,15 +16,29 @@ ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._
 ab_lines.TZ_SHIFT['E'] = -10800
 ab_lines.RAILS['nh'] = dict(kind='NN', label='New York, New Haven & Hartford', own='nh', agency='NH', color='B5651D', pfx='NH')
 G = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))
-FE = [f for f in G['features'] if f['properties'].get('status', 'ok') == 'ok' and any(-74.0 < c[0] < -72.4 and 40.7 < c[1] < 42.15 for c in f['geometry']['coordinates'])]
-FE += json.load(open(os.path.join(HERE, 'traces', 'nh', 'springfield_link.geojson')))['features']
+FE = [f for f in G['features'] if f['properties'].get('status', 'ok') == 'ok' and any(-77.1 < c[0] < -71.8 and 38.8 < c[1] < 42.15 for c in f['geometry']['coordinates'])]
+for p in (('nh', 'springfield_link'), ('nh', 'nh'), ('nh', 'broad_street'), ('nyc', 'boston_south_station_approach_brendan')): FE += json.load(open(os.path.join(HERE, 'traces', p[0], p[1] + '.geojson')))['features']
 PT = {'New York (Grand Central Terminal), N.Y.': (-73.97725, 40.7527), 'New York (Pennsylvania Station), N.Y.': (-73.99362, 40.75034), 'New York (125th Street), N.Y.': (-73.938876, 40.805348),
       'Springfield, Mass.': (-72.593118, 42.106276), 'Mount Vernon, N.Y.': (-73.8325, 40.9122), 'New Rochelle, N.Y.': (-73.7843, 40.9115), 'Mamaroneck, N.Y.': (-73.7361, 40.9542), 'Rye, N.Y.': (-73.6823, 40.9859),
       'Port Chester, N.Y.': (-73.6647, 41.0009), 'Greenwich, Conn.': (-73.6249, 41.0212), 'Stamford, Conn.': (-73.5422, 41.0469), 'Darien, Conn.': (-73.4729, 41.0768), 'Norwalk and South Norwalk, Conn.': (-73.4218, 41.0957),
       'Westport and Saugatuck, Conn.': (-73.3714, 41.1189), 'Bridgeport, Conn.': (-73.1871, 41.1784), 'Stratford, Conn.': (-73.1315, 41.1942), 'Milford, Conn.': (-73.0577, 41.2231), 'New Haven, Conn.': (-72.9267, 41.2977),
       'Wallingford, Conn.': (-72.8253, 41.4567), 'Meriden, Conn.': (-72.8010, 41.5389), 'Berlin, Conn.': (-72.7655, 41.6353), 'Hartford, Conn.': (-72.6815, 41.7688), 'Windsor, Conn.': (-72.6423, 41.8521)}
+PT.update({'Washington (Union Station), D.C.': (-77.006271, 38.897568), 'Baltimore (Pennsylvania Station), Md.': (-76.6157, 39.3075), 'Wilmington, Del.': (-75.5511, 39.7367), 'Philadelphia (Broad Street Station), Pa.': (-75.1652, 39.9535),
+      'Philadelphia (30th Street Station), Pa.': (-75.1820, 39.9557), 'North Philadelphia, Pa.': (-75.1547, 39.9970), 'Trenton, N.J.': (-74.7550, 40.2187), 'Newark (Pennsylvania Station), N.J.': (-74.164207, 40.73448),
+      'Branford, Conn.': (-72.8173, 41.2745), 'Guilford, Conn.': (-72.6735, 41.2756), 'Madison, Conn.': (-72.5993, 41.2836), 'Clinton, Conn.': (-72.5283, 41.2795), 'Old Saybrook, Conn.': (-72.3769, 41.3004), 'New London, Conn.': (-72.0931, 41.3542),
+      'Mystic, Conn.': (-71.9631, 41.3509), 'Westerly, R.I.': (-71.8305, 41.3814), 'Kingston, R.I.': (-71.5607, 41.4840), 'Wickford Junction, R.I.': (-71.4911, 41.5813), 'Providence, R.I.': (-71.4125, 41.8272), 'Pawtucket and Central Falls, R.I.': (-71.3920, 41.8782),
+      'Attleboro, Mass.': (-71.2846, 41.9406), 'Mansfield, Mass.': (-71.2199, 42.0325), 'Sharon, Mass.': (-71.1842, 42.1246), 'Canton Junction, Mass.': (-71.1536, 42.1633), 'Readville, Mass.': (-71.1332, 42.2381), 'Hyde Park, Mass.': (-71.1253, 42.2550),
+      'Boston (Back Bay Station), Mass.': (-71.0757, 42.3473), 'Boston (South Station), Mass.': (-71.054746, 42.351465), 'Worcester, Mass.': (-71.793147, 42.261393), 'Woonsocket, R.I.': (-71.5139, 42.0003)})
+PT.update({'Wilton, Conn.': (-73.4327, 41.1953), 'Cannondale, Conn.': (-73.4268, 41.2168), 'Branchville, Conn.': (-73.4410, 41.2660), 'Redding, Conn.': (-73.4348, 41.3257), 'Bethel, Conn.': (-73.4131, 41.3712), 'Danbury, Conn.': (-73.4498, 41.3966),
+      'New Milford, Conn.': (-73.4120, 41.5772), 'Kent, Conn.': (-73.4795, 41.7245), 'Cornwall Bridge, Conn.': (-73.3722, 41.8202), 'West Cornwall, Conn.': (-73.3635, 41.8716), 'Falls Village, Conn.': (-73.3625, 41.9571), 'Canaan, Conn.': (-73.3290, 42.0263),
+      'Great Barrington, Mass.': (-73.3653, 42.1949), 'Housatonic, Mass.': (-73.3663, 42.2590), 'Stockbridge, Mass.': (-73.3131, 42.2796), 'Lee, Mass.': (-73.2533, 42.3090), 'Lenox, Mass.': (-73.2461, 42.3498), 'Pittsfield, Mass.': (-73.247589, 42.452408),
+      'Springdale, Conn.': (-73.5178, 41.0876), 'New Canaan, Conn.': (-73.4957, 41.1463), 'Derby-Shelton, Conn.': (-73.0838, 41.3195), 'Ansonia, Conn.': (-73.0799, 41.3441), 'Seymour, Conn.': (-73.0725, 41.3952), 'Beacon Falls, Conn.': (-73.0635, 41.4418),
+      'Naugatuck, Conn.': (-73.0526, 41.4941), 'Waterbury, Conn.': (-73.0470, 41.5549), 'Torrington, Conn.': (-73.1200, 41.8007), 'Winsted, Conn.': (-73.0641, 41.9181), 'Bristol, Conn.': (-72.9465, 41.6727),
+      'New Britain, Conn.': (-72.7826, 41.6680), 'Manchester, Conn.': (-72.5245, 41.7956), 'Willimantic, Conn.': (-72.2160, 41.7120), 'Putnam, Conn.': (-71.9083, 41.9162), 'Endicott, Mass.': (-71.1588, 42.2333),
+      'Islington, Mass.': (-71.1838, 42.2210), 'Norwood Central, Mass.': (-71.1997, 42.1888), 'Walpole, Mass.': (-71.2579, 42.1451), 'Norfolk, Mass.': (-71.3253, 42.1189), 'Franklin, Mass.': (-71.3961, 42.0832)})
 GID = {'New York (Grand Central Terminal), N.Y.': 'CN_NEW_YORK_GRAND_CENTRAL_N_Y', 'New York (Pennsylvania Station), N.Y.': 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'New York (125th Street), N.Y.': 'DH_NEW_YORK_125TH_STREET_N_Y',
-       'Springfield, Mass.': 'CN_SPRINGFIELD_MASS'}
+       'Springfield, Mass.': 'CN_SPRINGFIELD_MASS', 'Washington (Union Station), D.C.': 'CN_WASHINGTON_UNION_D_C', 'Newark (Pennsylvania Station), N.J.': 'PRR_NEWARK_N_J', 'Boston (South Station), Mass.': 'NYC_BOSTON_SOUTH_STATION_MASS',
+       'Worcester, Mass.': 'NYC_WORCESTER_MASS', 'Pittsfield, Mass.': 'NYC_PITTSFIELD_MASS'}
 ab_lines.EXT_PLACE['nh'] = lambda name, own=None: (*PT[name], 'hand', 600) if name in PT else None
 _G0 = ab_lines.EXT_GID.get
 class _G(dict):
@@ -38,7 +52,18 @@ GC, PS = 'New York (Grand Central Terminal), N.Y.', 'New York (Pennsylvania Stat
 FORCE = tuple(x for a, b in ((GC, 'New York (125th Street), N.Y.'), ('New York (125th Street), N.Y.', 'Mount Vernon, N.Y.'), (PS, 'New Rochelle, N.Y.'), (PS, 'Stamford, Conn.')) for x in ((a, b), (b, a)))
 LINES = [('t009o', 'New York (Grand Central) – New Haven – Hartford – Springfield', 'to Springfield'), ('t009i', 'Springfield – Hartford – New Haven – New York (Grand Central)', 'to New York'),
          ('t009op', 'New York (Pennsylvania Station) – New Haven – Springfield', 'to Springfield'), ('t009ip', 'Springfield – New Haven – New York (Pennsylvania Station)', 'to New York'),
-         ('t011o', 'New York (Grand Central) – Port Chester – Stamford – Norwalk', 'to Stamford'), ('t011i', 'Norwalk – Stamford – Port Chester – New York (Grand Central)', 'to New York')]
+         ('t011o', 'New York (Grand Central) – Port Chester – Stamford – Norwalk', 'to Stamford'), ('t011i', 'Norwalk – Stamford – Port Chester – New York (Grand Central)', 'to New York'),
+         ('t001e', 'New York (Grand Central) – New Haven – Providence – Boston', 'to Boston'), ('t001w', 'Boston – Providence – New Haven – New York (Grand Central)', 'to New York'),
+         ('t004e', 'Washington – New York (Pennsylvania Station) – Boston', 'to Boston'), ('t004w', 'Boston – New York (Pennsylvania Station) – Washington', 'to Washington'),
+         ('t004ep', 'Philadelphia (Broad Street) – New York – Boston', 'to Boston'), ('t004wp', 'Boston – New York – Philadelphia (Broad Street)', 'to Philadelphia'),
+         ('t007e', 'New York (Grand Central) – Providence – Worcester', 'to Worcester'), ('t007w', 'Worcester – Providence – New York (Grand Central)', 'to New York'),
+         ('t019e', 'New Haven – New London – Providence – Boston', 'to Boston'), ('t019w', 'Boston – Providence – New London – New Haven', 'to New Haven'),
+         ('t032e', 'Providence – Woonsocket – Worcester', 'to Worcester'), ('t032w', 'Worcester – Woonsocket – Providence', 'to Providence'),
+         ('t012o', 'New York (Grand Central) – Danbury – Pittsfield', 'to Pittsfield'), ('t012i', 'Pittsfield – Danbury – New York (Grand Central)', 'to New York'),
+         ('t014o', 'Stamford – New Canaan', 'to New Canaan'), ('t014i', 'New Canaan – Stamford', 'to Stamford'), ('t016o', 'Bridgeport – Waterbury – Winsted', 'to Winsted'), ('t016i', 'Winsted – Waterbury – Bridgeport', 'to Bridgeport'),
+         ('t015o', 'Bridgeport – Waterbury – New Britain – Hartford', 'to Hartford'), ('t015i', 'Hartford – New Britain – Waterbury – Bridgeport', 'to Bridgeport'),
+         ('t031w', 'Boston – Willimantic – Hartford – Waterbury', 'to Hartford'), ('t031e', 'Waterbury – Hartford – Willimantic – Boston', 'to Boston')]
+if os.environ.get('NH_ONLY'): LINES = [x for x in LINES if re.match(os.environ['NH_ONLY'], x[0])]
 SPECS = [dict(key='nh_' + k, rail='nh', graph='sk:nh', legs=[dict(csv=os.path.join('timetables_nh', f'nh_{k}.csv'))], dirs=[d, d], short='NH', label='New York, New Haven & Hartford', long=lg,
               src='New York, New Haven & Hartford, Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)', cols=None, shift=-10800, tzrows=True,
               tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.', names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True) for k, lg, d in LINES]

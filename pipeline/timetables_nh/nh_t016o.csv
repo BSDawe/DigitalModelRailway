@@ -1,0 +1,26 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 15 and 16 (April 25, 1948). Bridgeport - Waterbury - Winsted. Written by tools/nh_gen2.py (signs and notes there).
+#train col=440 num=440 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=442 num=442 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=450 num=450 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=452 num=452 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Train num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainx num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=458 num=458 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=448 num=448 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=158 num=158 dir=down days="ex Sun" kind=passenger name="The Naugatuck" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=454 num=454 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainxx num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+mile,station,principal,prov,tz,440,442,450,452,Train,Trainx,458,448,158,454,Trainxx
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,,,,,,,,,lv 3.23p,,
+4.2,"New York (125th Street), N.Y.",1,NY,E,,,,,,,,,3.33p,,
+55.6,"Bridgeport, Conn.",1,CT,E,lv 1.45a,lv 2.55a,lv 8.20a,,lv 9.33a,lv 11.00a,lv 2.45p,lv 4.33p,ar 4.34p / lv 4.41p,,lv 8.21p
+59.1,"Stratford, Conn.",0,CT,E,,,8.26a,,,,,,,,
+69.5,"Derby-Shelton, Conn.",0,CT,E,2.07a,3.16a,8.43a,,9.53a,11.21a,3.06p,4.54p,5.03p,,8.42p
+71.1,"Ansonia, Conn.",0,CT,E,2.17a,3.22a,8.47a,,9.59a,11.25a,3.10p,4.58p,5.07p,,8.46p
+75.0,"Seymour, Conn.",0,CT,E,2.25a,3.35a,8.54a,,10.07a,11.32a,3.17p,5.05p,5.14p,,8.53p
+78.5,"Beacon Falls, Conn.",0,CT,E,,3.41a,,,,,,,,,
+82.5,"Naugatuck, Conn.",0,CT,E,2.37a,3.47a,9.07a,,10.18a,11.45a,3.30p,5.18p,5.27p,,9.06p
+87.5,"Waterbury, Conn.",1,CT,E,ar 2.46a / lv 3.03a,ar 4.01a / lv 4.17a,ar 9.17a,lv 9.42a,ar 10.33a,ar 11.55a,ar 3.40p,ar 5.28p / lv 5.33p,ar 5.37p / lv 5.42p,lv 9.00p,ar 9.16p
+95.4,"Thomaston, Conn.",0,CT,E,3.20a,4.34a,,9.57a,,,,5.48p,5.57p,9.15p,
+107.1,"Torrington, Conn.",0,CT,E,3.40a,5.01a,,10.17a,,,,6.08p,6.17p,9.35p,
+116.4,"Winsted, Conn.",1,CT,E,ar 4.03a,ar 5.18a,,ar 10.40a,,,,ar 6.24p,ar 6.33p,ar 9.50p,

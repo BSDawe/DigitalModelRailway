@@ -1,0 +1,37 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 15 and 31 (April 25, 1948). Waterbury - Hartford - Willimantic - Boston. Written by tools/nh_gen2.py (signs and notes there).
+#train col=916 num=916 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=920 num=920 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=920x num=920 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=130 num=130 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=132 num=132 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=136 num=136 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+#train col=134 num=134 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 31, April 25, 1948)."
+mile,station,principal,prov,tz,916,920,920x,130,132,136,134
+0.0,"Waterbury, Conn.",1,CT,E,,,,,,lv 3.53p,
+8.8,"Terryville, Conn.",0,CT,E,,,,,,4.07p,
+13.2,"Bristol, Conn.",0,CT,E,,,,,,4.13p,
+15.6,"Forestville, Conn.",0,CT,E,,,,,,4.24p,
+17.3,"Plainville, Conn.",0,CT,E,,,,,,4.32p,
+22.0,"New Britain, Conn.",1,CT,E,,,,,,4.43p,
+26.2,"Newington, Conn.",0,CT,E,,,,,,f4.52p,
+27.4,"Elmwood, Conn.",0,CT,E,,,,,,4.56p,
+31.0,"Hartford, Conn.",1,CT,E,,,,lv 7.15a,lv 8.15a,ar 5.01p / lv 5.18p,lv 5.50p
+39.8,"Manchester, Conn.",0,CT,E,,,,7.30a,8.30a,5.33p,6.05p
+53.6,"Andover, Conn.",0,CT,E,,,,7.53a,,5.56p,
+62.6,"Willimantic, Conn.",1,CT,E,,,,8.10a,9.07a,6.14p,6.42p
+82.4,"Pomfret, Conn.",0,CT,E,,,,8.40a,9.34a,6.41p,7.09p
+87.1,"Putnam, Conn.",1,CT,E,,,,8.52a,9.46a,6.56p,7.23p
+92.3,"Thompson, Conn.",0,CT,E,,,,f8.59a,,,
+102.2,"East Douglas, Mass.",0,MA,E,,,,9.16a,f10.05a,7.17p,f7.42p
+111.9,"Blackstone, Mass.",0,MA,E,lv 5.35a,lv 6.20a,lv 6.20a,9.30a,10.17a,7.31p,7.56p
+120.9,"Franklin, Mass.",1,MA,E,5.47a,6.34a,6.34a,9.43a,10.29a,7.43p,8.08p
+125.4,"Norfolk, Mass.",0,MA,E,5.53a,6.40a,6.40a,9.50a,,,f8.15p
+129.2,"Walpole, Mass.",0,MA,E,5.59a,6.47a,6.47a,9.56a,f10.40a,7.55p,f8.22p
+130.7,"Plimptonville, Mass.",0,MA,E,,6.50a,6.50a,,,,
+133.5,"Norwood Central, Mass.",0,MA,E,6.06a,6.57a,6.57a,10.03a,10.47a,8.04p,8.29p
+134.1,"Norwood, Mass.",0,MA,E,6.08a,7.00a,7.00a,,,,
+135.8,"Islington, Mass.",0,MA,E,6.12a,7.04a,7.04a,,,,
+137.5,"Endicott, Mass.",0,MA,E,6.15a,7.08a,7.08a,,,,
+138.9,"Readville, Mass.",0,MA,E,6.19a,7.12a,,,,,
+147.4,"Boston (Back Bay Station), Mass.",1,MA,E,6.35a,7.25a,7.25a,10.22a,11.04a,8.25p,8.48p
+148.5,"Boston (South Station), Mass.",1,MA,E,ar 6.40a,ar 7.30a,ar 7.30a,ar 10.27a,ar 11.09a,ar 8.30p,ar 8.53p

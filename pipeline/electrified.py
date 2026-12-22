@@ -30,6 +30,8 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('onmc006', 'NYC_HARMON_N_Y', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y'),
     ('nh_t009o', NEW_HAVEN, 'CN_NEW_YORK_GRAND_CENTRAL_N_Y'),
     ('nh_t009op', NEW_HAVEN, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'),
+    ('nh_t012o', 'NH_NORWALK_AND_SOUTH_NORWALK_CONN', 'NH_DANBURY_CONN'),      # the New Haven's Danbury and New Canaan branches (Claude, 21 Dec 2026)
+    ('nh_t014o', 'NH_STAMFORD_CONN', 'NH_NEW_CANAAN_CONN'),
     ('oncn051v', 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'CN_WASHINGTON_UNION_D_C'),
     ('oncn090s', 'CN_SARNIA', 'CN_PORT_HURON_TUNNEL_MICH'),
     ('onmc006', 'NYC_DETROIT_MICH', 'NYC_WINDSOR'),

@@ -1,0 +1,14 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 1, 7, 10 and 32 (April 25, 1948). State of Maine: New York - Providence - Worcester. Written by tools/nh_gen2.py (signs and notes there).
+#train col=124 num=124 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="State of Maine" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 7, 10 and 32, April 25, 1948)."
+#train col=126 num=126 dir=down days="Sat" kind=passenger name="State of Maine" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 7, 10 and 32, April 25, 1948)."
+mile,station,principal,prov,tz,124,126
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,lv 8.00p,lv 9.00p
+4.2,"New York (125th Street), N.Y.",1,NY,E,8.10p,9.10p
+33.1,"Stamford, Conn.",1,CT,E,8.49p,9.48p
+41.0,"Norwalk and South Norwalk, Conn.",1,CT,E,9.04p,9.58p
+55.6,"Bridgeport, Conn.",1,CT,E,9.25p,10.19p
+72.3,"New Haven, Conn.",1,CT,E,ar 9.45p / lv 9.55p,ar 10.40p / lv 10.50p
+105.3,"Old Saybrook, Conn.",1,CT,E,10.35p,11.29p
+123.1,"New London, Conn.",1,CT,E,ar 10.59p / lv 11.04p,ar 11.52p / lv 12.00a
+185.3,"Providence, R.I.",1,RI,E,ar 12.20a / lv 12.25a,ar 1.10a / lv 1.20a
+228.5,"Worcester, Mass.",1,MA,E,ar 1.35a,ar 2.30a

@@ -1,0 +1,22 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 1, 4, 10, 19 and 23 (April 25, 1948). Philadelphia (Broad Street) - New York (Pennsylvania Station) - Boston. Written by tools/nh_gen2.py (signs and notes there).
+#train col=186 num=186 dir=down days="daily" kind=passenger name="The Quaker" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=182 num=182 dir=down days="daily" kind=passenger name="The William Penn" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=188 num=188 dir=down days="daily" kind=passenger name="The Pilgrim" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+mile,station,principal,prov,tz,186,182,188
+0.0,"Philadelphia (Broad Street Station), Pa.",1,PA,E,lv 11.25p,lv 7.05a,lv 8.05a
+0.9,"Philadelphia (30th Street Station), Pa.",1,PA,E,11.33p,7.09a,8.09a
+6.4,"North Philadelphia, Pa.",1,PA,E,11.44p,7.17a,8.17a
+34.4,"Trenton, N.J.",1,NJ,E,12.12a,7.43a,8.43a
+82.4,"Newark (Pennsylvania Station), N.J.",1,NJ,E,12.57a,8.30a,9.29a
+91.4,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 1.15a / lv 1.30a,ar 8.45a / lv 9.00a,ar 9.45a / lv 10.00a
+124.5,"Stamford, Conn.",1,CT,E,,9.47a,10.48a
+132.4,"Norwalk and South Norwalk, Conn.",1,CT,E,,9.57a,
+147.0,"Bridgeport, Conn.",1,CT,E,ar 2.40a / lv 2.43a,ar 10.14a / lv 10.20a,11.14a
+163.7,"New Haven, Conn.",1,CT,E,ar 3.06a / lv 3.15a,ar 10.40a / lv 10.45a,ar 11.34a / lv 11.40a
+196.7,"Old Saybrook, Conn.",1,CT,E,,,12.17p
+214.5,"New London, Conn.",1,CT,E,ar 4.12a / lv 4.18a,ar 11.42a / lv 11.45a,ar 12.39p / lv 12.42p
+232.9,"Westerly, R.I.",1,RI,E,4.43a,12.09p,1.07p
+249.7,"Kingston, R.I.",1,RI,E,5.02a,,1.25p
+276.7,"Providence, R.I.",1,RI,E,ar 5.32a / lv 5.43a,ar 12.57p / lv 1.02p,ar 1.57p / lv 2.02p
+319.3,"Boston (Back Bay Station), Mass.",1,MA,E,6.40a,1.50p,2.50p
+320.4,"Boston (South Station), Mass.",1,MA,E,ar 6.45a,ar 1.55p,ar 2.55p

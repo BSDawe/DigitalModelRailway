@@ -1,0 +1,24 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 15 (April 25, 1948). Hartford - New Britain - Waterbury - Bridgeport. Written by tools/nh_gen2.py (signs and notes there).
+#train col=421 num=421 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=151 num=151 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=157 num=157 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=463 num=463 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=155 num=155 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+mile,station,principal,prov,tz,421,151,157,463,155
+0.0,"Hartford, Conn.",1,CT,E,lv 5.10a,lv 5.55a,lv 2.32p,lv 4.23p,lv 7.02p
+3.6,"Elmwood, Conn.",0,CT,E,f5.17a,,,4.30p,
+4.8,"Newington, Conn.",0,CT,E,f5.21a,,,4.35p,
+9.0,"New Britain, Conn.",1,CT,E,5.32a,6.12a,2.47p,4.46p,7.17p
+13.7,"Plainville, Conn.",0,CT,E,5.44a,6.20a,2.57p,4.55p,7.25p
+15.4,"Forestville, Conn.",0,CT,E,5.49a,6.24a,3.02p,5.01p,7.30p
+17.8,"Bristol, Conn.",0,CT,E,6.12a,6.30a,3.12p,5.10p,7.34p
+22.2,"Terryville, Conn.",0,CT,E,6.22a,,,5.19p,
+31.0,"Waterbury, Conn.",1,CT,E,ar 6.36a,ar 6.52a / lv 7.02a,ar 3.34p / lv 3.49p,ar 5.33p,ar 7.55p / lv 8.05p
+36.0,"Naugatuck, Conn.",0,CT,E,,7.11a,4.03p,,8.15p
+43.5,"Seymour, Conn.",0,CT,E,,7.22a,4.15p,,8.27p
+47.4,"Ansonia, Conn.",0,CT,E,,7.29a,4.21p,,8.35p
+49.0,"Derby-Shelton, Conn.",0,CT,E,,7.33a,4.24p,,8.40p
+59.4,"Stratford, Conn.",0,CT,E,,,4.40p,,
+62.9,"Bridgeport, Conn.",1,CT,E,,ar 7.52a / lv 8.00a,ar 4.45p,,ar 8.59p / lv 9.08p
+114.3,"New York (125th Street), N.Y.",1,NY,E,,9.02a,,,10.12p
+118.5,"New York (Grand Central Terminal), N.Y.",1,NY,E,,ar 9.12a,,,ar 10.22p

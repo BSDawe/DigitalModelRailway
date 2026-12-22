@@ -1,0 +1,46 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 10 and 12 (April 25, 1948). Pittsfield - Danbury - New York. Written by tools/nh_gen2.py (signs and notes there).
+#train col=349 num=349 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=349x num=349 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=351 num=351 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=353 num=353 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=139 num=139 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=141 num=141 dir=down days="ex Sun" kind=passenger name="The Berkshire" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=143 num=143 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=145 num=145 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=147 num=147 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=149 num=149 dir=down days="Mon,Sun" kind=passenger name="The Housatonic" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+mile,station,principal,prov,tz,349,349x,351,353,139,141,143,145,147,149
+0.0,"Pittsfield, Mass.",1,MA,E,,,,,lv 5.55a,lv 6.05a,lv 12.45p,lv 2.30p,lv 4.30p,lv 6.30p
+7.5,"Lenox, Mass.",0,MA,E,,,,,6.06a,6.16a,12.58p,2.41p,4.41p,6.41p
+10.8,"Lee, Mass.",0,MA,E,,,,,6.13a,6.24a,1.06p,2.48p,4.48p,6.48p
+16.7,"Stockbridge, Mass.",0,MA,E,,,,,6.23a,6.36a,1.16p,2.58p,4.58p,6.58p
+20.9,"Housatonic, Mass.",0,MA,E,,,,,6.32a,6.44a,1.24p,3.07p,,
+25.6,"Great Barrington, Mass.",0,MA,E,,,,,6.40a,6.54a,1.34p,3.16p,5.15p,7.15p
+31.5,"Sheffield, Mass.",0,MA,E,,,,,6.49a,7.03a,1.43p,3.25p,5.24p,7.23p
+35.2,"Ashley Falls, Mass.",0,MA,E,,,,,,,f1.49p,,,
+37.7,"Canaan, Conn.",1,CT,E,,,,,6.59a,7.17a,1.57p,3.37p,5.36p,7.35p
+43.4,"Falls Village, Conn.",0,CT,E,,,,,,7.27a,2.07p,f3.45p,,
+49.5,"West Cornwall, Conn.",0,CT,E,,,,,,7.38a,2.18p,3.56p,5.54p,7.53p
+53.6,"Cornwall Bridge, Conn.",0,CT,E,,,,,,f7.45a,2.25p,f4.03p,,
+62.2,"Kent, Conn.",0,CT,E,,,,,7.33a,7.57a,2.38p,4.16p,6.13p,8.12p
+65.8,"Woodrow (South Kent), Conn.",0,CT,E,,,,,7.40a,f8.03a,f2.43p,4.23p,,
+68.1,"Gaylordsville, Conn.",0,CT,E,,,,,,8.09a,2.48p,4.30p,,
+75.0,"New Milford, Conn.",0,CT,E,,,,,7.54a,8.20a,2.59p,4.41p,6.31p,8.30p
+81.7,"Brookfield, Conn.",0,CT,E,,,,,,8.30a,f3.09p,4.51p,,
+89.2,"Danbury, Conn.",1,CT,E,lv 5.25a,lv 5.25a,lv 5.50a,lv 6.14a,8.21a,8.48a,3.26p,5.09p,6.58p,8.57p
+92.1,"Bethel, Conn.",0,CT,E,5.31a,5.31a,5.56a,6.20a,8.27a,8.54a,3.32p,5.15p,7.04p,
+95.4,"Redding, Conn.",0,CT,E,5.37a,5.37a,6.02a,6.26a,,,,,,
+100.0,"Branchville, Conn.",0,CT,E,5.45a,5.45a,6.10a,6.34a,,9.09a,3.46p,5.29p,7.18p,
+100.9,"Georgetown, Conn.",0,CT,E,5.47a,5.47a,6.12a,6.36a,,,,,,
+103.9,"Cannondale, Conn.",0,CT,E,5.52a,5.52a,6.17a,f6.40a,,,,,,
+105.4,"Wilton, Conn.",0,CT,E,5.57a,5.57a,6.22a,6.44a,,9.18a,3.57p,5.38p,7.26p,
+111.2,"Wall Street, Conn.",0,CT,E,,,,6.55a,,,,,,
+113.0,"Norwalk and South Norwalk, Conn.",1,CT,E,ar 6.11a,ar 6.11a / lv 6.13a,ar 6.39a,7.01a,9.06a,9.35a,4.12p,5.53p,g7.40p,
+120.9,"Stamford, Conn.",1,CT,E,,6.30a,,7.18a,9.17a,9.49a,4.24p,6.04p,g7.50p,
+122.7,"Old Greenwich, Conn.",0,CT,E,,~6.33a,,,,,,,,
+123.7,"Riverside, Conn.",0,CT,E,,~6.36a,,,,,,,,
+124.4,"Cos Cob, Conn.",0,CT,E,,~6.38a,,,,,,,,
+125.9,"Greenwich, Conn.",0,CT,E,,~6.42a,,,,,,,,
+128.3,"Port Chester, N.Y.",0,NY,E,,~6.46a,,,,,,,,
+149.8,"New York (125th Street), N.Y.",1,NY,E,,7.15a,,8.00a,9.54a,10.27a,5.01p,6.42p,8.28p,10.21p
+154.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,,ar 7.26a,,ar 8.12a,ar 10.05a,ar 10.38a,ar 5.12p,ar 6.53p,ar 8.38p,ar 10.32p

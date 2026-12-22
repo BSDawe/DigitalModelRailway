@@ -238,13 +238,14 @@ IN11 += [('Train', d, a, _run(t, *P)) for t, d, a, P in (('6.54', TF, 'a', _FN),
          ('5.17', D, 'p', _FP), ('6.17', D, 'p', _FP), ('8.17', D, 'p', _FP), ('7.18', TF, 'a', _FR), ('6.10', 'Mon', 'a', _FS), ('6.34', 'Mon', 'a', _FS))]
 IN11 += [('349', 'Mon', 'a', 'SNO 6.13 STA 6.30 OGR ~6.33 RIV ~6.36 COS ~6.38 GWH ~6.42 PCH ~6.46 125 7.15 NY 7.26'), ('Train', TF, 'a', 'SNO 6.21 NY 7.40'), ('353', TF, 'a', 'SNO 7.01 STA 7.18 125 8.00 NY 8.12'), ('139', S, 'a', 'SNO 9.06 STA 9.17 125 9.54 NY 10.05'),
          ('141', X, 'a', 'SNO 9.35 STA 9.49 125 10.27 NY 10.38'), ('143', X, 'p', 'SNO 4.12 STA 4.24 125 5.01 NY 5.12'), ('145', S, 'p', 'SNO 5.53 STA 6.04 125 6.42 NY 6.53'), ('147', S, 'p', 'SNO g7.40 STA g7.50 125 8.28 NY 8.38'), ('Train', TF, 'p', 'SNO 6.18 NY 7.40'), ('153', X, 'a', 'BRI 7.55 125 8.51 NY 9.00'), ('151', S, 'a', 'BRI 8.00 125 9.02 NY 9.12')]
-_PB, _NB = ' A Pittsfield / Danbury train (Table 12): only its New York - South Norwalk part is shown until the Danbury line comes in.', ' A Waterbury train (Tables 15, 16): only its New York - Bridgeport part is shown until the Naugatuck line comes in.'
 NAMES11 = {'141': 'The Berkshire', '144': 'The Berkshire', '146': 'The Housatonic', '153': 'The Naugatuck'}
-NOTE = {**{n: _PB for n in '138 139 140 141 142 143 144 145 146 147 148 348 349 351 353 356'.split()}, **{n: _NB for n in '151 152 153 154 155 158'.split()},
-        '178': ' Connects at New Haven with No. 410 for Hartford and Springfield.', '403': ' Connects at New Haven with No. 69 for New York.'}
+NOTE = {'178': ' Connects at New Haven with No. 410 for Hartford and Springfield.', '403': ' Connects at New Haven with No. 69 for New York.'}
 ORDER = 'NY 125 MTV COL PEL NRO LAR MAM HRS RYE PCH GWH COS RIV OGR STA GLE NOR DAR ROW SNO ENO WES GRE SOU FAI BRI STR MIL NEW NHV WAL MER BER HAR WIN WLO THO SPR'.split()
 FOOT = ' From the footnotes to Tables 10 and 11 (additional trains): only its leaving time and the stations named are printed; times marked estimated are from the other local trains.'
+# trains drawn whole from their branch tables (nh_gen3.py): Tables 12, 14, 15, 16
+BRANCH = set('138 139 140 141 142 143 144 145 146 147 148 149 356 349 353 331 332 151 152 153 154 155 158'.split())
 def write(fname, title, T, term, inbound=False, table='9 and 10', local=False):
+    T = [t for t in T if t[0] not in BRANCH]
     order = [s for s in ORDER if not (term == 'PENN' and s in ('125', 'MTV', 'COL', 'PEL'))]
     if inbound: order = order[::-1]
     pos = {s: i for i, s in enumerate(order)}

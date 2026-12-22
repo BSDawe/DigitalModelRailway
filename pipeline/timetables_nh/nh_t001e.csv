@@ -1,0 +1,48 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 1, 10, 19 and 23 (April 25, 1948). New York (Grand Central) - Boston, Shore Line. Written by tools/nh_gen2.py (signs and notes there).
+#train col=32 num=32 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=8 num=8 dir=down days="ex Sun" kind=passenger name="The Murray Hill" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=8x num=8 dir=down days="Sun" kind=passenger name="The Murray Hill" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=12 num=12 dir=down days="daily" kind=passenger name="The Bay State" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=22 num=22 dir=down days="daily" kind=passenger name="Yankee Clipper" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=20 num=20 dir=down days="daily" kind=passenger name="The Puritan" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=42 num=42 dir=down days="Sun" kind=passenger name="The Shoreliner" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=30 num=30 dir=down days="Mon,Fri,Sun" kind=passenger name="Advance Gilt Edge" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=28 num=28 dir=down days="Mon,Tue,Wed,Sat,Sun" kind=passenger name="The Gilt Edge" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=28x num=28 dir=down days="Thu" kind=passenger name="The Gilt Edge" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=28xx num=28 dir=down days="Fri" kind=passenger name="The Gilt Edge" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=46 num=46 dir=down days="daily" kind=passenger name="The Commander" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=2 num=2 dir=down days="Sat" kind=passenger name="The Owl" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=4 num=4 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Narragansett" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=24 num=24 dir=down days="Mon,Tue,Wed,Thu,Sat" kind=passenger name="The Shoreliner" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=40 num=40 dir=down days="Fri" kind=passenger name="The Shoreliner" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=6 num=6 dir=down days="ex Sun" kind=passenger name="The Roger Williams" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=10 num=10 dir=down days="Sun" kind=passenger name="The Mayflower" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=14 num=14 dir=down days="daily" kind=passenger name="The Bostonian" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=26 num=26 dir=down days="Tue,Wed,Thu,Fri" kind=passenger name="Merchants Limited" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=36 num=36 dir=down days="Sun" kind=passenger name="The Hub" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948)."
+#train col=2x num=2 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Owl" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 10, 19 and 23, April 25, 1948). Sleeping cars only."
+mile,station,principal,prov,tz,32,8,8x,12,22,20,42,30,28,28x,28xx,46,2,4,24,40,6,10,14,26,36,2x
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,lv 12.10a,lv 7.00a,lv 7.00a,lv 9.00a,lv 12.00p,lv 2.00p,lv 3.00p,lv 4.55p,lv 5.00p,lv 5.00p,lv 5.00p,lv 7.00p,lv 11.30p,lv 11.45p,lv 3.00p,lv 3.00p,lv 6.00a,lv 8.00a,lv 11.00a,lv 4.00p,lv 4.05p,lv 11.30p
+4.2,"New York (125th Street), N.Y.",1,NY,E,,7.10a,7.10a,9.10a,,2.10p,3.10p,,5.10p,5.10p,5.10p,7.10p,,,3.10p,3.10p,6.10a,8.10a,11.10a,,4.14p,
+33.1,"Stamford, Conn.",1,CT,E,,7.49a,7.49a,,,,h3.47p,,t5.47p,t5.47p,t5.47p,h7.48p,,,,,6.49a,,,,,
+41.0,"Norwalk and South Norwalk, Conn.",1,CT,E,1.07a,,,,,,,,,,,,,12.53a,,,,,,,,
+55.6,"Bridgeport, Conn.",1,CT,E,1.28a,8.16a,8.16a,10.10a,,3.10p,4.15p,6.09p,6.14p,6.14p,6.14p,i8.16p,,ar 1.11a / lv 1.22a,,,7.16a,,,,,
+72.3,"New Haven, Conn.",1,CT,E,ar 1.52a / lv 2.07a,ar 8.35a / lv 8.40a,ar 8.35a / lv 8.40a,ar 10.30a / lv 10.35a,ar 1.25p / lv 1.30p,ar 3.30p / lv 3.35p,ar 4.35p / lv 4.40p,ar 6.30p / lv 6.35p,ar 6.35p / lv 6.40p,ar 6.35p / lv 6.40p,ar 6.35p / lv 6.40p,ar 8.35p / lv 8.40p,ar 1.15a / lv 1.25a,ar 1.43a / lv 2.00a,ar 4.25p / lv 4.30p,ar 4.25p / lv 4.30p,7.40a,9.30a,12.30p,5.28p,5.35p,
+89.1,"Guilford, Conn.",0,CT,E,,,,,,,,,,,,,,,,4.54p,,,,,,
+93.2,"Madison, Conn.",0,CT,E,,,,,,,,,,,7.05p,,,,4.58p,5.01p,,9.58a,,,,
+96.9,"Clinton, Conn.",0,CT,E,,9.08a,,,,,,,,,,,,,,5.07p,,,,,,
+105.3,"Old Saybrook, Conn.",1,CT,E,2.44a,9.21a,9.21a,,,,5.17p,,7.17p,7.17p,7.17p,,,,5.10p,5.19p,,10.11a,1.07p,,,
+116.1,"East Lyme and Niantic, Conn.",0,CT,E,,,,,,,,,,7.29p,7.29p,,,,,5.35p,,,,,,
+123.1,"New London, Conn.",1,CT,E,3.08a,ar 9.44a / lv 9.49a,ar 9.44a / lv 9.49a,ar 11.32a / lv 11.35a,ar 2.26p / lv 2.28p,ar 4.31p / lv 4.34p,ar 5.38p / lv 5.43p,ar 7.31p / lv 7.34p,ar 7.40p / lv 7.44p,ar 7.40p / lv 7.44p,ar 7.40p / lv 7.44p,9.37p,2.36a,ar 3.00a / lv 3.15a,ar 5.33p / lv 5.38p,ar 5.46p / lv 5.49p,8.38a,ar 10.33a / lv 10.36a,ar 1.29p / lv 1.32p,,6.34p,
+132.6,"Mystic, Conn.",0,CT,E,,f10.05a,f10.05a,,,,,,,,,,,,,6.04p,,f10.50a,,,,
+136.0,"Stonington, Conn.",0,CT,E,,,,,,,,,,,,,,,,6.10p,,,,,,
+141.5,"Westerly, R.I.",1,RI,E,3.48a,10.16a,10.16a,12.00p,,4.59p,6.09p,,8.08p,8.08p,8.08p,,,,6.03p,6.20p,,11.03a,1.57p,,,
+158.3,"Kingston, R.I.",1,RI,E,,10.38a,10.38a,,,,6.30p,,8.26p,8.26p,8.26p,,,,6.22p,6.39p,9.17a,11.22a,2.16p,,,
+185.3,"Providence, R.I.",1,RI,E,ar 4.55a / lv 5.05a,ar 11.09a / lv 11.14a,ar 11.09a / lv 11.14a,ar 12.47p / lv 12.52p,ar 3.32p / lv 3.37p,ar 5.48p / lv 5.52p,ar 7.01p / lv 7.06p,ar 8.47p / lv 8.52p,ar 8.56p / lv 9.08p,ar 8.56p / lv 9.08p,ar 8.56p / lv 9.08p,ar 10.47p / lv 10.52p,ar 4.03a / lv 4.08a,ar 4.35a / lv 4.48a,ar 6.52p / lv 6.57p,ar 7.09p / lv 7.12p,ar 9.45a / lv 9.47a,ar 11.52a / lv 11.55a,ar 2.47p / lv 2.52p,ar 7.23p / lv 7.27p,ar 7.44p / lv 7.49p,
+189.8,"Pawtucket and Central Falls, R.I.",0,RI,E,5.17a,,,,,,,,,,,,,,,,,,,,,
+197.2,"Attleboro, Mass.",0,MA,E,5.32a,,,,,,,,,,,,,,,,,,,,,
+204.2,"Mansfield, Mass.",1,MA,E,5.43a,,,,,,,,,,,,,,,,,,,,,
+210.9,"Sharon, Mass.",0,MA,E,5.55a,,,,,,,,,,,,,,,,,,,,,
+214.1,"Canton Junction, Mass.",0,MA,E,6.00a,,,,,,,,,,,,,,,,,,,,,
+227.9,"Boston (Back Bay Station), Mass.",1,MA,E,6.22a,12.05p,12.05p,1.40p,4.25p,6.40p,7.55p,9.40p,10.00p,10.00p,10.00p,11.40p,5.10a,5.45a,7.45p,8.00p,10.35a,12.43p,3.40p,8.15p,8.40p,5.10a
+229.0,"Boston (South Station), Mass.",1,MA,E,ar 6.27a,ar 12.10p,ar 12.10p,ar 1.45p,ar 4.30p,ar 6.45p,ar 8.00p,ar 9.45p,ar 10.05p,ar 10.05p,ar 10.05p,ar 11.45p,ar 5.15a,ar 5.50a,ar 7.50p,ar 8.05p,ar 10.40a,ar 12.48p,ar 3.45p,ar 8.20p,ar 8.45p,ar 5.15a

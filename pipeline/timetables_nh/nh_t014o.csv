@@ -1,0 +1,33 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 14 (April 25, 1948). Stamford - New Canaan. Written by tools/nh_gen2.py (signs and notes there).
+#train col=332 num=332 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N2 num=N2 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N8 num=N8 dir=down days="Sat,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N10 num=N10 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N12 num=N12 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N14 num=N14 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N16 num=N16 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N18 num=N18 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N20 num=N20 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N22 num=N22 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N32 num=N32 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N24 num=N24 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N26 num=N26 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N28 num=N28 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N30 num=N30 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=332x num=332 dir=down days="Sat,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N34 num=N34 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N36 num=N36 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N38 num=N38 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N40 num=N40 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N42 num=N42 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N44 num=N44 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N46 num=N46 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N48 num=N48 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+#train col=N50 num=N50 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 14, April 25, 1948)."
+mile,station,principal,prov,tz,332,N2,N8,N10,N12,N14,N16,N18,N20,N22,N32,N24,N26,N28,N30,332x,N34,N36,N38,N40,N42,N44,N46,N48,N50
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,lv 4.08p,,,,,,,,,,,,,,,,,,,,,,,,
+4.2,"New York (125th Street), N.Y.",1,NY,E,4.18p,,,,,,,,,,,,,,,,,,,,,,,,
+31.3,"Old Greenwich, Conn.",0,CT,E,4.54p,,,,,,,,,,,,,,,,,,,,,,,,
+33.1,"Stamford, Conn.",1,CT,E,4.59p,lv 5.05a,lv 6.11a,lv 6.57a,lv 7.05a,lv 8.09a,lv 9.02a,lv 10.20a,lv 11.15a,lv 12.41p,lv 1.10p,lv 1.23p,lv 2.12p,lv 3.26p,lv 4.20p,lv 4.59p,lv 5.27p,lv 5.53p,lv 5.57p,lv 6.56p,lv 8.00p,lv 8.52p,lv 9.55p,lv 10.54p,lv 11.30p
+36.7,"Springdale, Conn.",0,CT,E,5.06p,5.11a,6.17a,7.04a,7.10a,8.15a,9.08a,10.26a,11.21a,12.47p,1.16p,1.29p,2.18p,3.32p,4.26p,5.06p,5.33p,5.59p,6.03p,7.02p,8.06p,8.58p,10.01p,11.00p,11.36p
+41.0,"New Canaan, Conn.",1,CT,E,ar 5.18p,ar 5.22a,ar 6.27a,ar 7.16a,ar 7.21a,ar 8.25a,ar 9.18a,ar 10.36a,ar 11.31a,ar 12.57p,ar 1.26p,ar 1.39p,ar 2.28p,ar 3.42p,ar 4.36p,ar 5.18p,ar 5.43p,ar 6.09p,ar 6.13p,ar 7.12p,ar 8.16p,ar 9.08p,ar 10.11p,ar 11.10p,ar 11.46p

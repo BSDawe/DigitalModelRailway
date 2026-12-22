@@ -1,0 +1,53 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 19, 23 and 25 (April 25, 1948). Boston - Providence - New London - New Haven locals. Written by tools/nh_gen2.py (signs and notes there).
+#train col=401 num=401 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948). Connects at New Haven with No. 67 for New York."
+#train col=525 num=525 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=521 num=521 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=523 num=523 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=523x num=523 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=527 num=527 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=529 num=529 dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=529x num=529 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=529xx num=529 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=537 num=537 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=551 num=551 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=563 num=563 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=515 num=515 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=565 num=565 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=555 num=555 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=517 num=517 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=567 num=567 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=533 num=533 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=559 num=559 dir=down days="daily" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=535 num=535 dir=down days="Mon,Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+#train col=539 num=539 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 19, 23 and 25, April 25, 1948)."
+mile,station,principal,prov,tz,401,525,521,523,523x,527,529,529x,529xx,537,551,563,515,565,555,517,567,533,559,535,539
+0.0,"Boston (South Station), Mass.",1,MA,E,,,,lv 2.25p,lv 2.25p,lv 3.28p,lv 4.18p,lv 4.18p,lv 4.18p,lv 8.15p,lv 6.05a,lv 9.40a,lv 10.30a,lv 11.25a,lv 12.30p,lv 12.30p,lv 3.40p,lv 5.20p,lv 6.30p,lv 9.00p,lv 10.40p
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,,,,2.29p,2.29p,3.32p,4.23p,4.23p,4.23p,8.20p,6.09a,9.44a,10.34a,11.29a,12.34p,12.34p,3.44p,5.24p,6.34p,9.04p,10.44p
+8.4,"Hyde Park, Mass.",0,MA,E,,,,,,3.43p,,,4.31p,8.30p,,,,,,,,,,,
+9.6,"Readville, Mass.",0,MA,E,,,,,2.40p,3.47p,,,4.35p,,,,,,,,,,,,
+14.9,"Canton Junction, Mass.",0,MA,E,,,,2.46p,2.46p,3.55p,4.41p,,4.41p,8.42p,6.27a,10.02a,10.51a,,12.52p,12.52p,4.02p,5.42p,6.52p,9.21p,11.02p
+18.1,"Sharon, Mass.",0,MA,E,,,,2.52p,2.52p,4.01p,4.46p,4.46p,4.46p,8.51p,6.32a,10.08a,10.57a,,12.58p,12.57p,4.08p,5.48p,6.57p,9.27p,11.07p
+22.5,"East Foxboro, Mass.",0,MA,E,,,,,,4.09p,,,,,,,,,,1.05p,,,,,f11.15p
+24.8,"Mansfield, Mass.",1,MA,E,,,,3.03p,3.03p,4.14p,4.56p,4.56p,4.56p,9.22p,6.41a,10.18a,11.09a,,1.08p,1.09p,4.18p,5.58p,7.06p,9.37p,11.19p
+31.8,"Attleboro, Mass.",0,MA,E,,,,3.14p,3.14p,4.25p,5.06p,5.06p,5.06p,9.49p,6.51a,10.28a,11.20a,12.04p,1.18p,1.20p,4.28p,6.22p,7.16p,9.48p,11.29p
+39.2,"Pawtucket and Central Falls, R.I.",0,RI,E,,,,3.24p,3.24p,4.35p,5.16p,5.16p,5.16p,10.14p,7.02a,10.38a,11.36a,12.14p,1.28p,1.30p,4.38p,6.41p,7.26p,9.57p,11.39p
+43.7,"Providence, R.I.",1,RI,E,,lv 1.10p,lv 4.30p,ar 3.37p,ar 3.37p,ar 4.47p,ar 5.25p,ar 5.25p,ar 5.25p,ar 10.23p,ar 7.12a,ar 10.47a,ar 11.45a,ar 12.23p,ar 1.37p,ar 1.40p,ar 4.47p,ar 6.50p,ar 7.35p,ar 10.06p,ar 11.47p
+57.0,"East Greenwich, R.I.",0,RI,E,,1.27p,4.48p,,,,,,,,,,,,,,,,,,
+63.1,"Wickford Junction, R.I.",0,RI,E,,1.36p,4.58p,,,,,,,,,,,,,,,,,,
+70.7,"Kingston, R.I.",1,RI,E,,1.48p,5.13p,,,,,,,,,,,,,,,,,,
+75.0,"Kenyons, R.I.",0,RI,E,,1.53p,5.40p,,,,,,,,,,,,,,,,,,
+75.7,"Shannock, R.I.",0,RI,E,,1.56p,5.43p,,,,,,,,,,,,,,,,,,
+87.5,"Westerly, R.I.",1,RI,E,,2.17p,6.06p,,,,,,,,,,,,,,,,,,
+93.0,"Stonington, Conn.",0,CT,E,,2.25p,6.15p,,,,,,,,,,,,,,,,,,
+96.4,"Mystic, Conn.",0,CT,E,,2.32p,6.21p,,,,,,,,,,,,,,,,,,
+105.9,"New London, Conn.",1,CT,E,lv 5.15a,ar 2.50p,ar 6.54p,,,,,,,,,,,,,,,,,,
+112.9,"East Lyme and Niantic, Conn.",0,CT,E,5.25a,,,,,,,,,,,,,,,,,,,,
+123.7,"Old Saybrook, Conn.",1,CT,E,5.40a,,,,,,,,,,,,,,,,,,,,
+132.1,"Clinton, Conn.",0,CT,E,5.53a,,,,,,,,,,,,,,,,,,,,
+135.8,"Madison, Conn.",0,CT,E,6.01a,,,,,,,,,,,,,,,,,,,,
+139.9,"Guilford, Conn.",0,CT,E,6.11a,,,,,,,,,,,,,,,,,,,,
+142.7,"Leete's Island, Conn.",0,CT,E,6.15a,,,,,,,,,,,,,,,,,,,,
+144.2,"Stony Creek, Conn.",0,CT,E,6.18a,,,,,,,,,,,,,,,,,,,,
+145.3,"Pine Orchard, Conn.",0,CT,E,6.21a,,,,,,,,,,,,,,,,,,,,
+147.6,"Branford, Conn.",0,CT,E,6.30a,,,,,,,,,,,,,,,,,,,,
+156.7,"New Haven, Conn.",1,CT,E,ar 6.45a,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,25 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 1, 4, 10, 19 and 23 (April 25, 1948). Boston - New York (Pennsylvania Station) - Washington. Written by tools/nh_gen2.py (signs and notes there).
+#train col=175 num=175 dir=down days="daily" kind=passenger name="The Colonial" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=177 num=177 dir=down days="daily" kind=passenger name="The Senator" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=171 num=171 dir=down days="daily" kind=passenger name="The Patriot" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=179 num=179 dir=down days="ex Sun" kind=passenger name="Hell Gate Express" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=197 num=197 dir=down days="Sun" kind=passenger name="Hell Gate Express" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+#train col=173 num=173 dir=down days="daily" kind=passenger name="The Federal" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 1, 4, 10, 19 and 23, April 25, 1948)."
+mile,station,principal,prov,tz,175,177,171,179,197,173
+0.0,"Boston (South Station), Mass.",1,MA,E,lv 8.00a,lv 11.00a,lv 2.00p,lv 8.00p,lv 8.00p,lv 10.00p
+1.1,"Boston (Back Bay Station), Mass.",1,MA,E,8.05a,11.05a,2.05p,8.05p,8.05p,10.05p
+43.7,"Providence, R.I.",1,RI,E,ar 8.55a / lv 9.00a,ar 11.55a / lv 12.00p,ar 2.52p / lv 2.56p,ar 8.55p / lv 9.05p,ar 8.58p / lv 9.13p,ar 11.00p / lv 11.05p
+70.7,"Kingston, R.I.",1,RI,E,9.32a,12.29p,3.25p,9.35p,9.43p,
+87.5,"Westerly, R.I.",1,RI,E,9.53a,12.51p,3.46p,9.55p,10.03p,
+105.9,"New London, Conn.",1,CT,E,ar 10.19a / lv 10.23a,ar 1.15p / lv 1.20p,ar 4.09p / lv 4.11p,ar 10.20p / lv 10.33p,ar 10.27p / lv 10.34p,
+123.7,"Old Saybrook, Conn.",1,CT,E,10.46a,1.43p,,10.56p,10.57p,
+156.7,"New Haven, Conn.",1,CT,E,ar 11.24a / lv 11.30a,ar 2.23p / lv 2.28p,ar 5.07p / lv 5.12p,ar 11.34p / lv 11.50p,ar 11.35p / lv 11.50p,ar 1.10a / lv 1.20a
+173.4,"Bridgeport, Conn.",1,CT,E,11.52a,2.50p,5.32p,ar 12.08a / lv 12.22a,ar 12.08a / lv 12.15a,
+195.9,"Stamford, Conn.",1,CT,E,12.21p,3.20p,,12.47a,12.45a,
+229.0,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 1.10p / lv 1.30p,ar 4.12p / lv 4.30p,ar 6.43p / lv 6.55p,ar 1.50a,ar 1.40a,2.53a
+238.0,"Newark (Pennsylvania Station), N.J.",1,NJ,E,1.45p,4.44p,7.10p,,,
+314.0,"North Philadelphia, Pa.",1,PA,E,2.58p,6.01p,8.24p,,,
+319.5,"Philadelphia (30th Street Station), Pa.",1,PA,E,3.09p,6.11p,8.34p,,,g4.43a
+345.6,"Wilmington, Del.",1,DE,E,3.39p,6.40p,9.03p,,,g5.12a
+413.9,"Baltimore (Pennsylvania Station), Md.",1,MD,E,4.45p,7.42p,10.04p,,,g6.25a
+454.0,"Washington (Union Station), D.C.",1,DC,E,ar 5.30p,ar 8.25p,ar 10.45p,,,ar 7.15a

@@ -108,15 +108,13 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] Through trains joined by number with a wait at the join station (Brendan, 20 Dec 2026, LS&I No. 11): the train vanishes between the first piece's arrival and the
   next piece's departure unless the second piece carries the arrival time at its first station (done for LS&I No. 11; V443 makes the page show such a wait). Others to
   check: DM&IR No. 12 / No. 11 at Iron Junction (10.21 / 10.46 a.m.), and joins elsewhere (real_ends) where the pieces' times leave a gap.
-## New Haven (V454; Brendan is sending the Guide pages from 118 on)
-- [ ] Wanted from Brendan: the Mississippi Rails KMZ (no New Haven track on file east of New London, nor any branch); Tables 3 - 6 and 8 if the Guide prints them (not seen; before p. 118), and any New Haven tables after page 129.
-- [ ] Received, not transcribed, waiting for track: p. 122 Tables 12 (Danbury, Pittsfield), 14 (New Canaan); p. 123 Tables 15 (Waterbury - New Britain - Hartford), 16 (Winsted; mostly buses); p. 124 Table 19 (New Haven - New London - Providence); p. 125 Tables 23 (Boston - Providence), 24 (New Bedford, Fall River), 25 (Dedham); p. 126 Tables 27 (North Easton), 28 (Needham, West Medway), 31 (Boston - Hartford by Willimantic), 32 (Providence - Worcester); p. 127 Tables 35 (Greenbush), 37 (Plymouth, West Hanover), 42 (Braintree); p. 128 Tables 38 (New York - Cape Cod: the Cape Codders and the Neptune, with the Woods Hole - Martha's Vineyard - Nantucket steamer), 40 (Boston - Hyannis; the Provincetown leg is a bus); p. 129 Tables 41 (Boston - Middleboro), 45 (Boston - Woods Hole). Table 44 is the bus Providence - Cape Cod, not drawn. Table 20 (Norwich) is a bus.
-- [ ] The Nantucket steamers (Massachusetts Steamship Lines, New Bedford): p. 130 received, but its schedule is April 16 - May 21 only (Daylight Saving time), so not for the July week. Table 45's boat times are mostly spring too. Table 38 prints the summer sailings that meet the New York trains (Woods Hole - Oak Bluffs - Vineyard Haven - Nantucket). Wanted: the line's summer 1948 timetable; else draw Table 38's sailings only (ask Brendan).
-- [ ] Tables 1 (New York - Boston, Shore Line), 2 (New York - Boston by Springfield and by Willimantic) and 7 (State of Maine) received 21 Dec 2026. Trains in Table 1 not in Tables 9 / 10: Nos. 6 Roger Williams, 10 Mayflower, 14 Bostonian, 23 Yankee Clipper, 26 / 27 Merchants Limited (not July 5), 31 Sundown (Mon July 5, not Sun July 4), 35 Cabana (Mon July 5), 36 The Hub, 41 Seashore (Tue July 6 this week), 2 / 3 the all-sleeping-car Owl, 400 / 401 / 402 New Haven - New London. Table numbers never seen: 3 - 6, 8, 13, 17, 18, 21, 22, 26, 29, 30, 33, 34, 36, 39, 43; no table on file refers to any of them.
-- [ ] The Boston trains are held: their New York - New Haven times are ready in tools/nh_gen.py (BOSTON). New Haven - New London is on track already.
-- [ ] The Danbury / Pittsfield and Waterbury / Winsted trains are shown only between New York and South Norwalk or Bridgeport until their branches come in (NOTE in nh_gen.py).
-- [ ] Oddities in the print, Brendan to confirm: No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Table 9 has 72, Sundays only, at New York and New Haven: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389.
-- Footnote ("additional") trains print only a leaving time and the places served: other times are estimated from the locals. Station points are Claude's, at stations still in the same places; the small ones by printed miles.
+## New Haven (V454, V455)
+- [ ] To transcribe (scans in the private repo, scans/og1948_nh/; track on file): Tables 24 (New Bedford, Fall River), 25 (Dedham), 27 (North Easton), 28 (Needham, West Medway), 35 (Greenbush), 37 (Plymouth, West Hanover), 38 (New York - Cape Cod), 40 (Hyannis), 41 (Middleboro), 42 (Braintree), 45 (Woods Hole). The same trains recur across them: merge and draw each once. Tables 20 and 44 are buses.
+- [ ] Island steamers (Woods Hole - Nantucket): Table 45's boat times are mostly spring, the Mass. Steamship page is April 16 - May 21 only; Table 38 has the summer connections. Brendan to choose: wait for a summer timetable, or draw Table 38's.
+- [ ] Oddities in the print, Brendan to confirm: No. 72 (12.20 p.m.) is headed 721 and starred daily in Table 10, but Sundays only in Table 9: run on Sundays. Table 11's column 97 (Stamford 11.39 p.m.) has No. 389's times: entered as 389. Table 16's first morning train from Waterbury is printed 6.07 at Beacon Falls, 6.09 at Seymour (3.5 miles): Beacon Falls entered as 6.02, estimated. Table 4's ':' sign has no explanation on the page: plain times.
+- [ ] Broad Street Station, Philadelphia: the approach from 30th Street is a dashed straight line; track wanted (or with the Pennsylvania).
+- When the Pennsylvania comes in: hand its part of Table 4's trains over (handoffs.py), as with the Montrealer.
+- Table numbers 3 and 8 do not exist (Brendan); 5 and 6 not seen.
 - In the feed, the Montrealer / Washingtonian also run as the New Haven's Nos. 168 / 169 between New York and Springfield (one train on the page).
 
 ## New York, Susquehanna & Western (V450)
@@ -362,7 +360,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 
 ## Material wanted from Brendan
 ### Traces
-- [ ] Springfield, Mass.: the wye track at the Connecticut River line / B&A junction is missing from the Mississippi Rails trace; needed before the New Haven trains (north - south through trains reverse at Union Station). (V189, Brendan 18 Nov 2026)
+- [x] (V454: springfield_link; the trains reverse at Union Station) Springfield, Mass.: the wye track at the Connecticut River line / B&A junction is missing from the Mississippi Rails trace; needed before the New Haven trains (north - south through trains reverse at Union Station). (V189, Brendan 18 Nov 2026)
 - [ ] Newfoundland Railway: trace end to Port-aux-Basques. (V145)
 - [ ] Stellarton - Westville (Table 29): the Pictou trains run over the former Acadia Coal Co. and Nova Scotia Coal Co. lines (CN since V149). If CN's 1948 route went another way, a trace is wanted. (V146)
 - [ ] Borden - Cape Tormentine car ferry: the course across the strait is a straight estimate between the pier ends. (V146)

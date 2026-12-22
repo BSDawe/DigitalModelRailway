@@ -1,0 +1,44 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 10 and 12 (April 25, 1948). New York - Danbury - Pittsfield. Written by tools/nh_gen2.py (signs and notes there).
+#train col=140 num=140 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=138 num=138 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=142 num=142 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=144 num=144 dir=down days="ex Sun" kind=passenger name="The Berkshire" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=356 num=356 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=344 num=344 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=146 num=146 dir=down days="Fri" kind=passenger name="The Housatonic" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=348 num=348 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=358 num=358 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+#train col=148 num=148 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 10 and 12, April 25, 1948)."
+mile,station,principal,prov,tz,140,138,142,144,356,344,146,348,358,148
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,lv 7.08a,lv 7.15a,lv 11.45a,lv 2.45p,lv 3.47p,,lv 4.27p,,,lv 7.25p
+4.2,"New York (125th Street), N.Y.",1,NY,E,7.18a,7.25a,11.55a,2.55p,3.57p,,4.37p,,,7.35p
+16.6,"New Rochelle, N.Y.",1,NY,E,7.39a,,,,,,,,,
+25.7,"Port Chester, N.Y.",0,NY,E,7.50a,,,,4.27p,,,,,
+28.1,"Greenwich, Conn.",0,CT,E,,,,,4.32p,,,,,
+33.1,"Stamford, Conn.",1,CT,E,8.01a,8.03a,h12.34p,,4.42p,,,,,
+41.0,"Norwalk and South Norwalk, Conn.",1,CT,E,ar 8.09a / lv 8.17a,ar 8.11a / lv 8.16a,h12.45p,h3.42p,4.55p,lv 5.15p,h5.22p,lv 5.38p,lv 6.08p,8.22p
+42.8,"Wall Street, Conn.",0,CT,E,,,,,5.01p,,,,,
+48.6,"Wilton, Conn.",0,CT,E,8.33a,8.32a,1.01p,3.57p,5.12p,5.30p,,5.55p,6.23p,
+50.1,"Cannondale, Conn.",0,CT,E,,,,,f5.16p,5.35p,,6.00p,g6.28p,
+53.1,"Georgetown, Conn.",0,CT,E,,,,,5.21p,5.40p,,6.05p,6.33p,
+54.0,"Branchville, Conn.",0,CT,E,8.43a,8.41a,1.11p,4.08p,5.23p,5.43p,,6.07p,6.35p,
+58.6,"Redding, Conn.",0,CT,E,,,,,5.31p,5.50p,,6.16p,g6.43p,
+61.9,"Bethel, Conn.",0,CT,E,8.58a,8.56a,1.25p,4.23p,5.37p,5.56p,,6.22p,6.49p,9.04p
+64.8,"Danbury, Conn.",1,CT,E,9.11a,9.07a,1.37p,4.35p,ar 5.43p,ar 6.03p,6.10p,ar 6.29p,ar 6.55p,9.17p
+72.3,"Brookfield, Conn.",0,CT,E,f9.23a,9.19a,,f4.46p,,,,,,
+79.0,"New Milford, Conn.",0,CT,E,9.34a,9.31a,1.58p,4.56p,,,6.31p,,,9.38p
+85.9,"Gaylordsville, Conn.",0,CT,E,9.44a,,,5.06p,,,,,,
+88.2,"Woodrow (South Kent), Conn.",0,CT,E,f9.48a,9.43a,,f5.10p,,,,,,9.51p
+91.8,"Kent, Conn.",0,CT,E,9.55a,9.50a,2.17p,5.18p,,,6.49p,,,9.58p
+100.4,"Cornwall Bridge, Conn.",0,CT,E,f10.08a,10.03a,f2.30p,f5.31p,,,,,,
+104.5,"West Cornwall, Conn.",0,CT,E,10.16a,10.10a,2.37p,5.39p,,,7.07p,,,
+110.6,"Falls Village, Conn.",0,CT,E,f10.27a,10.22a,,5.51p,,,,,,
+116.3,"Canaan, Conn.",1,CT,E,10.44a,10.34a,3.01p,6.05p,,,7.27p,,,10.31p
+118.8,"Ashley Falls, Mass.",0,MA,E,f10.50a,,,,,,,,,
+122.5,"Sheffield, Mass.",0,MA,E,10.56a,10.45a,3.11p,6.16p,,,7.37p,,,10.42p
+128.4,"Great Barrington, Mass.",0,MA,E,11.06a,10.55a,3.21p,6.25p,,,7.47p,,,10.52p
+133.1,"Housatonic, Mass.",0,MA,E,11.14a,11.04a,,6.33p,,,,,,11.00p
+137.3,"Stockbridge, Mass.",0,MA,E,11.22a,11.12a,3.37p,6.41p,,,8.03p,,,11.08p
+143.2,"Lee, Mass.",0,MA,E,11.31a,11.21a,3.46p,6.50p,,,8.13p,,,11.17p
+146.5,"Lenox, Mass.",0,MA,E,11.40a,11.28a,3.53p,7.01p,,,g8.20p,,,11.24p
+154.0,"Pittsfield, Mass.",1,MA,E,ar 11.52a,ar 11.40a,ar 4.05p,ar 7.13p,,,ar 8.31p,,,ar 11.35p

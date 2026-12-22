@@ -1,0 +1,28 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 15 and 16 (April 25, 1948). Winsted - Waterbury - Bridgeport. Written by tools/nh_gen2.py (signs and notes there).
+#train col=Train num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=153 num=153 dir=down days="ex Sun" kind=passenger name="The Naugatuck" note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=451 num=451 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainx num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainxx num=Train dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainxxx num=Train dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=445 num=445 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=159 num=159 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=469 num=469 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=455 num=455 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=Trainxxxx num=Train dir=down days="Mon" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=467 num=467 dir=down days="Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+#train col=465 num=465 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15 and 16, April 25, 1948)."
+mile,station,principal,prov,tz,Train,153,451,Trainx,Trainxx,Trainxxx,445,159,469,455,Trainxxxx,467,465
+0.0,"Winsted, Conn.",1,CT,E,,lv 6.00a,lv 6.00a,,,,,lv 4.25p,,lv 7.05p,,lv 7.27p,lv 7.42p
+9.3,"Torrington, Conn.",0,CT,E,,6.18a,6.15a,,,,,4.41p,,7.20p,,7.46p,8.07p
+21.0,"Thomaston, Conn.",0,CT,E,,6.38a,6.35a,,,,,5.01p,,7.40p,,8.06p,8.33p
+28.9,"Waterbury, Conn.",1,CT,E,lv 5.47a,ar 6.53a / lv 7.00a,ar 6.50a,lv 8.31a,lv 9.35a,lv 10.35a,lv 12.45p,ar 5.16p / lv 5.19p,lv 5.43p,ar 7.55p,lv 8.05p,ar 8.21p / lv 8.32p,ar 8.48p / lv 8.59p
+33.9,"Naugatuck, Conn.",0,CT,E,5.56a,7.09a,,8.40a,9.44a,10.44a,12.54p,5.28p,5.52p,,8.15p,8.46p,9.14p
+37.9,"Beacon Falls, Conn.",0,CT,E,~f6.02a,,,,,,,,,,8.21p,8.53p,9.24p
+41.4,"Seymour, Conn.",0,CT,E,6.09a,7.20a,,8.51a,9.55a,10.55a,1.05p,5.40p,6.03p,,8.30p,8.59p,9.33p
+45.3,"Ansonia, Conn.",0,CT,E,6.17a,7.27a,,8.58a,10.02a,11.02a,1.12p,5.49p,6.13p,,8.40p,9.06p,9.45p
+46.9,"Derby-Shelton, Conn.",0,CT,E,6.21a,7.31a,,9.02a,10.06a,11.06a,1.16p,5.54p,6.17p,,8.45p,9.14p,10.00p
+57.3,"Stratford, Conn.",0,CT,E,6.38a,,,,,,,,6.32p,,,,
+60.8,"Bridgeport, Conn.",1,CT,E,ar 6.45a,ar 7.50a / lv 7.55a,,ar 9.21a,ar 10.25a,ar 11.25a,ar 1.35p,ar 6.14p,ar 6.38p,,ar 9.04p,ar 9.35p,ar 10.20p
+112.2,"New York (125th Street), N.Y.",1,NY,E,,8.51a,,,,,,,,,,,
+116.4,"New York (Grand Central Terminal), N.Y.",1,NY,E,,ar 9.00a,,,,,,,,,,,

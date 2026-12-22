@@ -4878,3 +4878,15 @@ SP system fixes from Brendan's review:
   - The Ambassador (Nos. 66 / 59), the Montrealer (168) and the Washingtonian (169) are the New Haven's own trains between New York and Springfield, joined to the B&M, CV and PRR pieces (handoffs._new_haven).
   - Nos. 384, 52 and 48 become 64, 62 and 58 at New Haven (one train).
   - Held for track: the Boston trains and the branches.
+
+## Version 455
+
+- The New Haven, second part (Brendan, 21 Dec 2026): Official Guide Tables 1, 4, 7, 12, 14, 15, 16, 19, 23, 31 and 32, transcribed in tools/nh_gen2.py and tools/nh_gen3.py.
+  - New York - New London - Providence - Boston (Shore Line), with the New Haven - New London and Providence - Boston locals. Each train merged from every table that prints it.
+  - Through trains on the Pennsylvania (Table 4): the Colonial, Senator, Patriot and Federal to and from Washington; the Quaker, Pilgrim and William Penn to and from Philadelphia (Broad Street). The Federal's No. 172 leaves Washington the evening before.
+  - The State of Maine (Nos. 124, 126, 125) to Worcester, joined there to the B&M's Nos. 81, 83 and 88: one train New York - Portland.
+  - Branches: Danbury and Pittsfield; New Canaan; Waterbury, Winsted and New Britain - Hartford; Providence - Worcester; Boston - Blackstone - Willimantic - Hartford - Waterbury.
+  - The Springfield - Boston trains of Table 2 are the New York Central's, already on the map.
+- Track: Brendan's Mississippi Rails KMZ (tools/nh_import.py, traces/nh/nh.geojson). All on track: New York - Boston 228.8 mi, 229.0 printed; Danbury - Pittsfield, Winsted, Hartford and Willimantic lines within a mile. Short links by Claude at Stonington, Worcester, Willimantic, Pittsfield and New Britain. Broad Street Station, Philadelphia: a dashed straight line from 30th Street (no track on file).
+- Electrified: the Danbury and New Canaan branches.
+- Bus columns are not drawn; the trains they connect with between Bridgeport and Waterbury are (numbers not printed).

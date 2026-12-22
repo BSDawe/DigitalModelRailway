@@ -1,0 +1,26 @@
+# New York, New Haven & Hartford, Official Guide, May 1948, Tables 15 (April 25, 1948). Bridgeport - Waterbury - New Britain - Hartford. Written by tools/nh_gen2.py (signs and notes there).
+#train col=444 num=444 dir=down days="ex Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=446 num=446 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=152 num=152 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=472 num=472 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=474 num=474 dir=down days="Mon,Sat" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+#train col=154 num=154 dir=down days="Sun" kind=passenger note="New York, New Haven & Hartford; Official Guide, May 1948 (Tables 15, April 25, 1948)."
+mile,station,principal,prov,tz,444,446,152,472,474,154
+0.0,"New York (Grand Central Terminal), N.Y.",1,NY,E,,,lv 7.10a,,,lv 6.35p
+4.2,"New York (125th Street), N.Y.",1,NY,E,,,7.20a,,,6.45p
+55.6,"Bridgeport, Conn.",1,CT,E,,,ar 8.21a / lv 8.28a,lv 6.38p,lv 6.45p,ar 7.44p / lv 7.51p
+59.1,"Stratford, Conn.",0,CT,E,,,,6.42p,6.49p,
+69.5,"Derby-Shelton, Conn.",0,CT,E,,,8.47a,6.59p,7.06p,8.12p
+71.1,"Ansonia, Conn.",0,CT,E,,,8.53a,7.03p,7.10p,8.16p
+75.0,"Seymour, Conn.",0,CT,E,,,9.06a,7.10p,7.17p,8.24p
+78.5,"Beacon Falls, Conn.",0,CT,E,,,9.12a,,,
+82.5,"Naugatuck, Conn.",0,CT,E,,,9.18a,7.23p,7.30p,8.38p
+87.5,"Waterbury, Conn.",1,CT,E,lv 5.50a,lv 6.55a,ar 9.32a / lv 9.42a,ar 7.33p / lv 7.43p,ar 7.40p / lv 7.50p,ar 8.48p / lv 8.55p
+96.3,"Terryville, Conn.",0,CT,E,6.05a,7.10a,,7.57p,8.04p,
+100.7,"Bristol, Conn.",0,CT,E,6.12a,7.17a,10.01a,8.06p,8.13p,9.14p
+103.1,"Forestville, Conn.",0,CT,E,6.18a,7.21a,10.05a,8.12p,8.19p,9.18p
+104.8,"Plainville, Conn.",0,CT,E,6.23a,7.26a,10.09a,8.18p,8.25p,9.23p
+109.5,"New Britain, Conn.",1,CT,E,6.32a,7.35a,10.19a,8.33p,8.40p,9.31p
+113.7,"Newington, Conn.",0,CT,E,6.40a,7.42a,,,,
+114.9,"Elmwood, Conn.",0,CT,E,6.43a,,,,,
+118.5,"Hartford, Conn.",1,CT,E,ar 6.50a,ar 7.50a,ar 10.34a,ar 8.48p,ar 8.55p,ar 9.47p
