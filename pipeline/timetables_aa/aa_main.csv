@@ -1,0 +1,59 @@
+# Ann Arbor, Official Guide, May 1948 (table dated June 24, 1945). Written by tools/aa_gen.py (notes there).
+#train col=51 num=51 dir=down days="ex Sun" kind=passenger
+#train col=52 num=52 dir=up days="ex Sun" kind=passenger
+mile,station,principal,prov,tz,51,52
+0.0,"Toledo, Ohio",1,OH,E,7.55a,5.05p
+9.3,"Temperance, Mich.",0,MI,E,8.16a,4.36p
+11.5,"Samaria, Mich.",0,MI,E,8.19a[f],4.32p[f]
+16.7,"Lulu, Mich.",0,MI,E,8.27a[f],4.24p[f]
+18.6,"Federman, Mich.",0,MI,E,-,-
+22.8,"Dundee, Mich.",1,MI,E,8.37a,4.15p
+26.8,"Azalia, Mich.",0,MI,E,8.44a[f],4.07p[f]
+30.9,"Milan, Mich.",1,MI,E,8.51a,4.01p
+36.5,"Urania, Mich.",0,MI,E,9.06a[f],3.51p[f]
+40.4,"Pittsfield, Mich.",0,MI,E,9.11a[f],3.46p[f]
+45.2,"Ann Arbor, Mich.",1,MI,E,9.35a,3.35p
+56.9,"Whitmore Lake, Mich.",0,MI,E,9.53a,3.07p
+59.4,"Hamburg, Mich.",0,MI,E,9.58a[f],3.01p[f]
+61.8,"Lakeland, Mich.",0,MI,E,10.05a[f],2.56p[f]
+66.9,"Chilson, Mich.",0,MI,E,-,-
+73.9,"Howell, Mich.",1,MI,E,10.25a,2.36p
+80.2,"Oak Grove, Mich.",0,MI,E,10.40a[f],2.24p[f]
+84.5,"Cohoctah, Mich.",0,MI,E,10.48a[f],2.17p[f]
+88.9,"Byron, Mich.",0,MI,E,10.55a,2.10p
+95.5,"Durand, Mich.",1,MI,E,11.25a,2.00p
+98.7,"Vernon, Mich.",0,MI,E,11.31a[f],1.41p[f]
+104.0,"Corunna, Mich.",0,MI,E,11.39a[f],1.33p[f]
+107.1,"Owosso, Mich.",1,MI,E,11.47a,1.16p
+107.7,"Owosso Junction, Mich.",0,MI,E,-,-
+115.7,"Carland, Mich.",0,MI,E,12.19p[f],1.02p[f]
+120.2,"Elsie, Mich.",0,MI,E,12.27p,12.53p
+123.7,"Bannister, Mich.",0,MI,E,12.33p[f],12.47p[f]
+128.3,"Ashley, Mich.",1,MI,E,12.40p,12.40p
+133.7,"North Star, Mich.",0,MI,E,12.49p[f],12.30p[f]
+138.3,"Ithaca, Mich.",1,MI,E,12.55p,12.23p
+145.2,"Alma, Mich.",1,MI,E,1.18p,12.06p
+149.8,"Forest Hill, Mich.",0,MI,E,1.26p[f],11.54a[f]
+156.1,"Shepherd, Mich.",0,MI,E,1.38p,11.45a
+163.7,"Mt. Pleasant, Mich.",1,MI,E,2.02p,11.23a
+170.4,"Rosebush, Mich.",0,MI,E,2.13p,11.11a
+178.8,"Clare, Mich.",1,MI,E,2.30p,10.49a
+183.6,"Farwell, Mich.",0,MI,E,2.39p,10.42a
+194.2,"Lake George, Mich.",0,MI,E,2.55p[f],10.28a[f]
+200.7,"Temple, Mich.",0,MI,E,3.05p[f],10.17a[f]
+208.6,"Marion, Mich.",0,MI,E,3.20p,10.03a
+216.4,"McBain, Mich.",0,MI,E,3.32p,9.52a
+220.4,"Lucas, Mich.",0,MI,E,3.38p[f],9.43a[f]
+227.0,"Cadillac, Mich.",1,MI,E,3.57p,9.34a
+235.0,"Millersville, Mich.",0,MI,E,4.15p[f],9.11a[f]
+237.8,"Boon, Mich.",0,MI,E,4.19p,9.07a
+244.0,"Harrietta, Mich.",0,MI,E,4.33p,8.55a
+249.1,"Yuma, Mich.",0,MI,E,4.41p[f],8.45a[f]
+254.1,"Mesick, Mich.",0,MI,E,4.51p,8.37a
+261.5,"Harlan, Mich.",0,MI,E,5.05p[f],8.23a[f]
+267.5,"Copemish, Mich.",0,MI,E,5.15p,8.14a
+270.3,"Thompsonville, Mich.",1,MI,E,5.27p,8.08a
+282.8,"Beulah, Mich.",0,MI,E,5.51p,7.43a
+292.3,"Frankfort, Mich.",1,MI,E,6.15p,7.25a
+296.3,"Elberta, Mich.",0,MI,E,6.31p,7.03a
+297.4,"Boat Landing, Mich.",1,MI,E,6.35p,7.00a

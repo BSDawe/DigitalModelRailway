@@ -128,7 +128,8 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
 ## Wabash and Ann Arbor (started 22 Dec 2026)
-- [ ] Pages 249 - 253 transcribed (tools/wab_gen.py, timetables_wab/): Tables 11 - 18, 20 - 23 (19 is a bus). Not built: wanted the Mississippi Rails KMZ, Table 24 (Sidney - Champaign) and any later pages, and the Ann Arbor's page and KMZ.
+- [ ] Pages 249 - 253 transcribed (tools/wab_gen.py, timetables_wab/): Tables 11 - 18, 20 - 23 (19 is a bus). Not built: wanted the Mississippi Rails KMZ, Table 24 (Sidney - Champaign) and any later pages, and the Ann Arbor's KMZ.
+- [ ] Ann Arbor: Nos. 51 / 52 transcribed (tools/aa_gen.py, timetables_aa/; table dated June 24, 1945, still in the May 1948 Guide), with the Lake Michigan steamship schedule (BOATS there: Frankfort - Kewaunee, Manitowoc, Manistique, Menominee / Marinette). Not built: track wanted. Frankfort is on a spur: set JX. Ships' names wanted.
 - [ ] Ask Brendan: the "Fht." / "Freight" columns (some 26, on Tables 11, 12, 14, 15, 17, 20 and all of 21, 23 and Moulton - Ottumwa): enter as mixed trains or leave out? Transcribed, switched off (FREIGHT). Table 22 is headed "Mixed." and is in.
 - Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, waiting for the Pennsylvania. Nos. 9 / 10 the City of St. Louis run through with the Union Pacific at Kansas City: hand off there. No. 11 / 14 through train to Omaha, the Des Moines part from Moberly.
 - Delmar station in St. Louis is the Wabash's alone (Brendan, 22 Dec 2026).
