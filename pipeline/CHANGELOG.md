@@ -4914,3 +4914,7 @@ SP system fixes from Brendan's review:
   - The Narragansett Pier Railroad, Kingston - Narragansett Pier, R.I. (new kind NA, sea blue): seven trains each way printed, unnumbered. Brendan's Mississippi Rails KMZ, 8.2 mi traced, 8.0 printed. Kingston shared with the New Haven.
   - The Suncook Valley Railroad, Concord - Suncook - Pittsfield, N.H. (new kind SU, purple): independent of the Boston & Maine since 1924 (Brendan); track from his B&M KMZ, the B&M's as far as Suncook. The Guide prints the end times only; the stops, the numbers 1 - 4 and the mixed trains (Nos. 1 and 4) are from Table 54 of the B&M timetable of April 1949, whose end times are the same. The run south of Suncook and back is the line's switchback at Allenstown. The bus on to Barnstead is not drawn.
 - build.py: a part that rewrites the whole stops file (nysw_build) keeps the header row first (the first assembly failed on it).
+
+## Version 459
+
+- Faster start-up (Brendan, 22 Dec 2026: the page must still load at full size; step 1 of 2). Two places in page_template.html compared everything with everything: the meets (each held train against every train) and the "Lines only" cities (each station against every city). Both now look up by station or by name. The results are the same (checked: every trip's meets, all cities, stations and track runs). Ready in 3.0 s instead of 12.6 on the test machine, 11 s instead of 60 with a phone's processor simulated.

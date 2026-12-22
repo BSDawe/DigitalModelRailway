@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 21 December 2026 (Version 458). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 459). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -417,6 +417,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 459: start-up about four times faster (meets and cities looked up instead of compared all with all).
 - 458: the Narragansett Pier Railroad and the Suncook Valley Railroad (shortlines_build).
 - 457: the Martha's Vineyard and Nantucket steamers (msl_build), from the summer sailings in the New Haven's Table 38.
 - 456: the New Haven, third part (Tables 24, 25, 27, 28, 35, 37, 38, 40 - 42, 45): the Massachusetts branches and Cape Cod; Providence's old Union Station line on Brendan's trace.
@@ -502,7 +503,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 358: Navajas, Union and Jovellanos at their OSM stations on the Havana - Cardenas line.
 - 357: IRCA Ocos branch on Brendan's trace.
 - 356: Brendan's Cuban gap traces: Cojimar branch on track.
-- 355: Hershey Jaruco trains at the Hershey station north of the diamond.
 
 ## After each version
 

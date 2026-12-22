@@ -435,17 +435,17 @@ for (const L of LINES) for (const bt of L.trips || []) TRIPS.push(buildTrip({ id
   ST.forEach((s, i) => { if (nb[i].size !== 2) s.hub = true; }); }
 const NW_CHAIN = ST.find(s => s.name === 'New Westminster').chains.main;
 
-// meets: a held train waits while an opposing train reaches that station
+// (each station's calling trains listed once: comparing every train with every other took most of the start-up; 22 Dec 2026)
+const AT = new Map();
+for (const o of TRIPS) { if (o.local) continue; const seen = new Set(); for (const r of o.stops) if (!seen.has(r[0])) { seen.add(r[0]); let q = AT.get(r[0]); if (!q) AT.set(r[0], q = []); q.push([o, r]); } }
 for (const t of TRIPS) for (const e of t.ev) {
   if (e.type !== 'dwell' || !e.hold || t.local) continue;
-  for (const o of TRIPS) {
-    if (o.dir === t.dir || o.local) continue;
+  for (const [o, row] of AT.get(e.s) || []) {
+    if (o.dir === t.dir) continue;
     if (o.svc !== 'DAILY' && t.svc !== 'DAILY' && o.svc !== t.svc) continue;
-    const row = o.stops.find(r => r[0] === e.s);
-    if (row && row[1] >= e.t0 - 60 && row[1] <= e.t1 + 60) { e.meet = o; (t.meets ||= new Set()).add(e.s); (o.meets ||= new Set()).add(e.s); }
+    if (row[1] >= e.t0 - 60 && row[1] <= e.t1 + 60) { e.meet = o; (t.meets ||= new Set()).add(e.s); (o.meets ||= new Set()).add(e.s); }
   }
 }
-
 function ease(e, t) {
   const run = e.t1 - e.t0, dist = e.d1 - e.d0;
   if (run <= 0) return e.d1;
@@ -641,8 +641,8 @@ const INTER_KIND = new Set(['CW', 'WC', 'DC', 'HF', 'CI', 'IT', 'FD', 'BM', 'PE'
 // "Lines only" (Brendan, 2 Dec 2026): the track, lanes, water and borders, and city names (no markers) ranked by the trains that really start or end there in the week
 // (through trains joined), interurbans and B.C. Electric cars not counted, with ten for each railway past the first that serves the city.
 const CITIES = (() => {
-  const by = [];
-  const grp = s => { let c = by.find(c => c.name === s.city && Math.hypot(c.x / c.n - s.x, c.y / c.n - s.y) < 40000); if (!c) by.push(c = { name: s.city, x: 0, y: 0, n: 0, sts: new Set(), per: new Map(), rails: new Set() });
+  const by = [], BN = new Map();
+  const grp = s => { let l = BN.get(s.city); if (!l) BN.set(s.city, l = []); let c = l.find(c => Math.hypot(c.x / c.n - s.x, c.y / c.n - s.y) < 40000); if (!c) { by.push(c = { name: s.city, x: 0, y: 0, n: 0, sts: new Set(), per: new Map(), rails: new Set() }); l.push(c); }
                      if (!c.sts.has(s.i)) { c.sts.add(s.i); c.x += s.x; c.y += s.y; c.n++; } return c; };
   const CI = new Map(); for (const s of ST) CI.set(s.i, grp(s));
   const days = svc => Object.keys(DAYI).filter(d => runsOn(svc, d)).length;
