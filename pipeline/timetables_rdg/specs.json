@@ -1,0 +1,2367 @@
+{
+"lines": [
+{
+"key": "rdg_001",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Newberry"
+],
+"src": [
+"008",
+"013"
+],
+"n": 19
+},
+{
+"key": "rdg_002",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Bethlehem"
+],
+"src": [
+"006",
+"007"
+],
+"n": 97
+},
+{
+"key": "rdg_003",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Pottsville"
+],
+"src": [
+"008",
+"013"
+],
+"n": 28
+},
+{
+"key": "rdg_004",
+"road": "rdg",
+"ends": [
+"Allentown",
+"Harrisburg"
+],
+"src": [
+"009"
+],
+"n": 13
+},
+{
+"key": "rdg_005",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Doylestown"
+],
+"src": [
+"006"
+],
+"n": 37
+},
+{
+"key": "rdg_006",
+"road": "rdg",
+"ends": [
+"Lebanon",
+"Lykens"
+],
+"src": [
+"011"
+],
+"n": 2
+},
+{
+"key": "rdg_007",
+"road": "rdg",
+"ends": [
+"Coatesville",
+"Reading"
+],
+"src": [
+"017"
+],
+"n": 2
+},
+{
+"key": "rdg_008",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Allentown"
+],
+"src": [
+"008",
+"019"
+],
+"n": 4
+},
+{
+"key": "rdg_009",
+"road": "rdg",
+"ends": [
+"Pottsville",
+"Shamokin"
+],
+"src": [
+"013",
+"13p"
+],
+"n": 2
+},
+{
+"key": "rdg_010",
+"road": "rdg",
+"ends": [
+"Reading",
+"Slatington"
+],
+"src": [
+"018"
+],
+"n": 2
+},
+{
+"key": "rdg_011",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Norristown (Elm Street)"
+],
+"src": [
+"002"
+],
+"n": 67
+},
+{
+"key": "rdg_012",
+"road": "rdg",
+"ends": [
+"Reading",
+"Lancaster"
+],
+"src": [
+"010"
+],
+"n": 2
+},
+{
+"key": "rdg_013",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Chestnut Hill"
+],
+"src": [
+"003"
+],
+"n": 78
+},
+{
+"key": "rdg_014",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Communipaw"
+],
+"src": [
+"001"
+],
+"n": 77
+},
+{
+"key": "rdg_015",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Newtown"
+],
+"src": [
+"005"
+],
+"n": 13
+},
+{
+"key": "rdg_016",
+"road": "rdg",
+"ends": [
+"Trenton",
+"Communipaw"
+],
+"src": [
+"01t"
+],
+"n": 9
+},
+{
+"key": "rdg_017",
+"road": "rdg",
+"ends": [
+"Glenside",
+"New Hope"
+],
+"src": [
+"004",
+"04h"
+],
+"n": 20
+},
+{
+"key": "rdg_018",
+"road": "rdg",
+"ends": [
+"Philadelphia (Reading Terminal)",
+"Hatboro"
+],
+"src": [
+"004"
+],
+"n": 55
+},
+{
+"key": "rdg_019",
+"road": "rdg",
+"ends": [
+"Frankford",
+"Philadelphia (Reading Terminal)"
+],
+"src": [
+"005",
+"021"
+],
+"n": 1
+},
+{
+"key": "rbo_001",
+"road": "bo",
+"ends": [
+"Communipaw",
+"Philadelphia (24th and Chestnut Streets)"
+],
+"src": [
+"01b"
+],
+"n": 16
+}
+],
+"stations": {
+"RDG_PHILADELPHIA_READING_TERMINAL_PA": {
+"name": "Philadelphia (Reading Terminal), Pa.",
+"p": [
+-75.1592,
+39.952579
+]
+},
+"RDG_NORTH_BROAD_STREET_PA": {
+"name": "North Broad Street, Pa.",
+"p": [
+-75.153944,
+39.992241
+]
+},
+"RDG_NORRISTOWN_DEKALB_STREET_PA": {
+"name": "Norristown (DeKalb Street), Pa.",
+"p": [
+-75.344644,
+40.112914
+]
+},
+"RDG_ABRAMS_PA": {
+"name": "Abrams, Pa.",
+"p": [
+-75.379408,
+40.115046
+]
+},
+"RDG_PORT_KENNEDY_PA": {
+"name": "Port Kennedy, Pa.",
+"p": [
+-75.422202,
+40.106529
+]
+},
+"RDG_VALLEY_FORGE_PA": {
+"name": "Valley Forge, Pa.",
+"p": [
+-75.462835,
+40.102465
+]
+},
+"RDG_PERKIOMEN_JUNCTION_PA": {
+"name": "Perkiomen Junction, Pa.",
+"p": [
+-75.471516,
+40.116509
+]
+},
+"RDG_PHOENIXVILLE_PA": {
+"name": "Phoenixville, Pa.",
+"p": [
+-75.516512,
+40.134624
+]
+},
+"RDG_ROYERSFORD_PA": {
+"name": "Royersford, Pa.",
+"p": [
+-75.541058,
+40.180284
+]
+},
+"RDG_LINFIELD_PA": {
+"name": "Linfield, Pa.",
+"p": [
+-75.563213,
+40.210641
+]
+},
+"RDG_SANATOGA_PA": {
+"name": "Sanatoga, Pa.",
+"p": [
+-75.594434,
+40.233984
+]
+},
+"RDG_POTTSTOWN_PA": {
+"name": "Pottstown, Pa.",
+"p": [
+-75.652307,
+40.244913
+]
+},
+"RDG_STOWE_PA": {
+"name": "Stowe, Pa.",
+"p": [
+-75.685032,
+40.244736
+]
+},
+"RDG_DOUGLASSVILLE_PA": {
+"name": "Douglassville, Pa.",
+"p": [
+-75.732121,
+40.258492
+]
+},
+"RDG_MONOCACY_PA": {
+"name": "Monocacy, Pa.",
+"p": [
+-75.77796,
+40.265112
+]
+},
+"RDG_BIRDSBORO_PA": {
+"name": "Birdsboro, Pa.",
+"p": [
+-75.807329,
+40.262869
+]
+},
+"RDG_LORANE_PA": {
+"name": "Lorane, Pa.",
+"p": [
+-75.847485,
+40.284122
+]
+},
+"RDG_NEVERSINK_PA": {
+"name": "Neversink, Pa.",
+"p": [
+-75.882636,
+40.299573
+]
+},
+"RDG_READING_FRANKLIN_STREET_PA": {
+"name": "Reading (Franklin Street), Pa.",
+"p": [
+-75.923709,
+40.330922
+]
+},
+"RDG_READING_PA": {
+"name": "Reading, Pa.",
+"p": [
+-75.923463,
+40.344918
+]
+},
+"RDG_TUCKERTON_PA": {
+"name": "Tuckerton, Pa.",
+"p": [
+-75.943287,
+40.403546
+]
+},
+"RDG_RICKENBACH_PA": {
+"name": "Rickenbach, Pa.",
+"p": [
+-75.957763,
+40.425971
+]
+},
+"RDG_LEESPORT_PA": {
+"name": "Leesport, Pa.",
+"p": [
+-75.969227,
+40.443674
+]
+},
+"RDG_DAUBERVILLE_PA": {
+"name": "Dauberville, Pa.",
+"p": [
+-75.979844,
+40.457459
+]
+},
+"RDG_MOHRSVILLE_PA": {
+"name": "Mohrsville, Pa.",
+"p": [
+-75.973988,
+40.473879
+]
+},
+"RDG_SHOEMAKERSVILLE_PA": {
+"name": "Shoemakersville, Pa.",
+"p": [
+-75.974774,
+40.495189
+]
+},
+"RDG_BERNE_PA": {
+"name": "Berne, Pa.",
+"p": [
+-75.999325,
+40.522484
+]
+},
+"RDG_HAMBURG_PA": {
+"name": "Hamburg, Pa.",
+"p": [
+-75.993651,
+40.552506
+]
+},
+"RDG_PORT_CLINTON_PA": {
+"name": "Port Clinton, Pa.",
+"p": [
+-76.025681,
+40.577239
+]
+},
+"RDG_STONY_CREEK_PA": {
+"name": "Stony Creek, Pa.",
+"p": [
+-76.061403,
+40.582072
+]
+},
+"RDG_AUBURN_PA": {
+"name": "Auburn, Pa.",
+"p": [
+-76.093556,
+40.597073
+]
+},
+"RDG_LANDINGVILLE_PA": {
+"name": "Landingville, Pa.",
+"p": [
+-76.121522,
+40.621556
+]
+},
+"RDG_SCHUYLKILL_HAVEN_PA": {
+"name": "Schuylkill Haven, Pa.",
+"p": [
+-76.16806,
+40.626141
+]
+},
+"RDG_CRESSONA_PA": {
+"name": "Cressona, Pa.",
+"p": [
+-76.182788,
+40.634554
+]
+},
+"RDG_POTTSVILLE_PA": {
+"name": "Pottsville, Pa.",
+"p": [
+-76.192559,
+40.683774
+]
+},
+"RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA": {
+"name": "Philadelphia (24th and Chestnut Streets), Pa.",
+"p": [
+-75.180536,
+39.951719
+]
+},
+"RDG_WAYNE_JUNCTION_PA": {
+"name": "Wayne Junction, Pa.",
+"p": [
+-75.159128,
+40.023075
+]
+},
+"RDG_PLAINFIELD_NJ": {
+"name": "Plainfield, N.J.",
+"p": [
+-74.4204,
+40.6184
+]
+},
+"RDG_ELIZABETH_NJ": {
+"name": "Elizabeth, N.J.",
+"p": [
+-74.215599,
+40.6669
+]
+},
+"CNJ_COMMUNIPAW_NJ": {
+"name": "Communipaw, N.J.",
+"p": [
+-74.0354,
+40.7071
+]
+},
+"RDG_JENKINTOWN_WYNCOTE_PA": {
+"name": "Jenkintown (Wyncote), Pa.",
+"p": [
+-75.136998,
+40.091487
+]
+},
+"RDG_BETHAYRES_PA": {
+"name": "Bethayres, Pa.",
+"p": [
+-75.069141,
+40.116351
+]
+},
+"RDG_SOMERTON_PA": {
+"name": "Somerton, Pa.",
+"p": [
+-75.013104,
+40.130263
+]
+},
+"RDG_LANGHORNE_PENNDEL_PA": {
+"name": "Langhorne (Penndel), Pa.",
+"p": [
+-74.912395,
+40.160882
+]
+},
+"RDG_WEST_TRENTON_NJ": {
+"name": "West Trenton, N.J.",
+"p": [
+-74.815104,
+40.257957
+]
+},
+"RDG_PENNINGTON_NJ": {
+"name": "Pennington, N.J.",
+"p": [
+-74.795432,
+40.329702
+]
+},
+"RDG_HOPEWELL_NJ": {
+"name": "Hopewell, N.J.",
+"p": [
+-74.770075,
+40.388276
+]
+},
+"RDG_SKILLMAN_NJ": {
+"name": "Skillman, N.J.",
+"p": [
+-74.719946,
+40.41331
+]
+},
+"RDG_BELLE_MEAD_NJ": {
+"name": "Belle Mead, N.J.",
+"p": [
+-74.668488,
+40.461256
+]
+},
+"RDG_BOUND_BROOK_NJ": {
+"name": "Bound Brook, N.J.",
+"p": [
+-74.537289,
+40.558657
+]
+},
+"RDG_TRENTON_NJ": {
+"name": "Trenton, N.J.",
+"p": [
+-74.767678,
+40.226225
+]
+},
+"RDG_SPRING_GARDEN_STREET_PA": {
+"name": "Spring Garden Street, Pa.",
+"p": [
+-75.15292,
+39.962559
+]
+},
+"RDG_COLUMBIA_AVENUE_PA": {
+"name": "Columbia Avenue, Pa.",
+"p": [
+-75.150055,
+39.977011
+]
+},
+"RDG_TWENTY_SECOND_STREET_PA": {
+"name": "Twenty-second Street, Pa.",
+"p": [
+-75.164915,
+40.003689
+]
+},
+"RDG_EAST_FALLS_PA": {
+"name": "East Falls, Pa.",
+"p": [
+-75.193083,
+40.011719
+]
+},
+"RDG_WISSAHICKON_PA": {
+"name": "Wissahickon, Pa.",
+"p": [
+-75.209425,
+40.016344
+]
+},
+"RDG_MANAYUNK_PA": {
+"name": "Manayunk, Pa.",
+"p": [
+-75.226926,
+40.027492
+]
+},
+"RDG_SHAWMONT_PA": {
+"name": "Shawmont, Pa.",
+"p": [
+-75.250885,
+40.04478
+]
+},
+"RDG_MIQUON_PA": {
+"name": "Miquon, Pa.",
+"p": [
+-75.266415,
+40.05858
+]
+},
+"RDG_SPRING_MILL_PA": {
+"name": "Spring Mill, Pa.",
+"p": [
+-75.287132,
+40.074132
+]
+},
+"RDG_CONSHOHOCKEN_PA": {
+"name": "Conshohocken, Pa.",
+"p": [
+-75.309037,
+40.072289
+]
+},
+"RDG_IVY_ROCK_PA": {
+"name": "Ivy Rock, Pa.",
+"p": [
+-75.320463,
+40.091211
+]
+},
+"RDG_MOGEES_PA": {
+"name": "Mogees, Pa.",
+"p": [
+-75.323162,
+40.102532
+]
+},
+"RDG_NORRISTOWN_MAIN_STREET_PA": {
+"name": "Norristown (Main Street), Pa.",
+"p": [
+-75.348396,
+40.117333
+]
+},
+"RDG_NORRISTOWN_MARSHALL_STREET_PA": {
+"name": "Norristown (Marshall Street), Pa.",
+"p": [
+-75.347323,
+40.118539
+]
+},
+"RDG_NORRISTOWN_ELM_STREET_PA": {
+"name": "Norristown (Elm Street), Pa.",
+"p": [
+-75.345214,
+40.120881
+]
+},
+"RDG_TIOGA_PA": {
+"name": "Tioga, Pa.",
+"p": [
+-75.161287,
+40.007427
+]
+},
+"RDG_NICETOWN_PA": {
+"name": "Nicetown, Pa.",
+"p": [
+-75.161903,
+40.01208
+]
+},
+"RDG_FISHERS_PA": {
+"name": "Fishers, Pa.",
+"p": [
+-75.15708,
+40.031164
+]
+},
+"RDG_WISTER_PA": {
+"name": "Wister, Pa.",
+"p": [
+-75.160986,
+40.036164
+]
+},
+"RDG_GERMANTOWN_PA": {
+"name": "Germantown, Pa.",
+"p": [
+-75.171971,
+40.037973
+]
+},
+"RDG_WASHINGTON_LANE_PA": {
+"name": "Washington Lane, Pa.",
+"p": [
+-75.171731,
+40.051349
+]
+},
+"RDG_STENTON_PA": {
+"name": "Stenton, Pa.",
+"p": [
+-75.1793,
+40.060754
+]
+},
+"RDG_SEDGWICK_PA": {
+"name": "Sedgwick, Pa.",
+"p": [
+-75.184672,
+40.062671
+]
+},
+"RDG_MT_AIRY_PA": {
+"name": "Mt. Airy, Pa.",
+"p": [
+-75.190934,
+40.065199
+]
+},
+"RDG_WYNDMOOR_PA": {
+"name": "Wyndmoor, Pa.",
+"p": [
+-75.196042,
+40.072812
+]
+},
+"RDG_GRAVERS_PA": {
+"name": "Gravers, Pa.",
+"p": [
+-75.201373,
+40.077101
+]
+},
+"RDG_CHESTNUT_HILL_PA": {
+"name": "Chestnut Hill, Pa.",
+"p": [
+-75.208035,
+40.081148
+]
+},
+"RDG_GLENSIDE_PA": {
+"name": "Glenside, Pa.",
+"p": [
+-75.153152,
+40.101202
+]
+},
+"RDG_ARDSLEY_PA": {
+"name": "Ardsley, Pa.",
+"p": [
+-75.153442,
+40.113527
+]
+},
+"RDG_ROSLYN_PA": {
+"name": "Roslyn, Pa.",
+"p": [
+-75.134245,
+40.120838
+]
+},
+"RDG_WILLOW_GROVE_PA": {
+"name": "Willow Grove, Pa.",
+"p": [
+-75.114069,
+40.144205
+]
+},
+"RDG_HATBORO_PA": {
+"name": "Hatboro, Pa.",
+"p": [
+-75.10252,
+40.176457
+]
+},
+"RDG_IVYLAND_PA": {
+"name": "Ivyland, Pa.",
+"p": [
+-75.07133,
+40.213052
+]
+},
+"RDG_TRAYMORE_PA": {
+"name": "Traymore, Pa.",
+"p": [
+-75.064361,
+40.231298
+]
+},
+"RDG_GRENOBLE_PA": {
+"name": "Grenoble, Pa.",
+"p": [
+-75.044874,
+40.242338
+]
+},
+"RDG_RUSHLAND_PA": {
+"name": "Rushland, Pa.",
+"p": [
+-75.028422,
+40.259499
+]
+},
+"RDG_WYCOMBE_PA": {
+"name": "Wycombe, Pa.",
+"p": [
+-75.02016,
+40.283499
+]
+},
+"RDG_BUCKINGHAM_PA": {
+"name": "Buckingham, Pa.",
+"p": [
+-75.052448,
+40.311833
+]
+},
+"RDG_BYCOT_PA": {
+"name": "Bycot, Pa.",
+"p": [
+-75.030304,
+40.329618
+]
+},
+"RDG_LAHASKA_PA": {
+"name": "Lahaska, Pa.",
+"p": [
+-75.01151,
+40.339489
+]
+},
+"RDG_NEW_HOPE_PA": {
+"name": "New Hope, Pa.",
+"p": [
+-74.954723,
+40.368634
+]
+},
+"RDG_OLNEY_PA": {
+"name": "Olney, Pa.",
+"p": [
+-75.122017,
+40.03369
+]
+},
+"RDG_LAWNDALE_PA": {
+"name": "Lawndale, Pa.",
+"p": [
+-75.101632,
+40.052266
+]
+},
+"RDG_CHELTENHAM_PA": {
+"name": "Cheltenham, Pa.",
+"p": [
+-75.09247,
+40.058256
+]
+},
+"RDG_FOX_CHASE_PA": {
+"name": "Fox Chase, Pa.",
+"p": [
+-75.083413,
+40.07663
+]
+},
+"RDG_HUNTINGDON_VALLEY_PA": {
+"name": "Huntingdon Valley, Pa.",
+"p": [
+-75.072799,
+40.121603
+]
+},
+"RDG_BRYN_ATHYN_PA": {
+"name": "Bryn Athyn, Pa.",
+"p": [
+-75.070965,
+40.130995
+]
+},
+"RDG_WOODMONT_PA": {
+"name": "Woodmont, Pa.",
+"p": [
+-75.071932,
+40.158035
+]
+},
+"RDG_SOUTHAMPTON_PA": {
+"name": "Southampton, Pa.",
+"p": [
+-75.043276,
+40.172252
+]
+},
+"RDG_CHURCHVILLE_PA": {
+"name": "Churchville, Pa.",
+"p": [
+-75.01248,
+40.185196
+]
+},
+"RDG_HOLLAND_PA": {
+"name": "Holland, Pa.",
+"p": [
+-74.983818,
+40.193922
+]
+},
+"RDG_GEORGE_SCHOOL_PA": {
+"name": "George School, Pa.",
+"p": [
+-74.938337,
+40.213057
+]
+},
+"RDG_NEWTOWN_PA": {
+"name": "Newtown, Pa.",
+"p": [
+-74.93035,
+40.227306
+]
+},
+"RDG_LOGAN_PA": {
+"name": "Logan, Pa.",
+"p": [
+-75.147171,
+40.029839
+]
+},
+"RDG_TABOR_PA": {
+"name": "Tabor, Pa.",
+"p": [
+-75.13632,
+40.036703
+]
+},
+"RDG_FERN_ROCK_PA": {
+"name": "Fern Rock, Pa.",
+"p": [
+-75.134741,
+40.04543
+]
+},
+"RDG_OAK_LANE_PA": {
+"name": "Oak Lane, Pa.",
+"p": [
+-75.129179,
+40.059334
+]
+},
+"RDG_ELKINS_PARK_PA": {
+"name": "Elkins Park, Pa.",
+"p": [
+-75.127459,
+40.070493
+]
+},
+"RDG_NORTH_HILLS_PA": {
+"name": "North Hills, Pa.",
+"p": [
+-75.168746,
+40.111631
+]
+},
+"RDG_ORELAND_PA": {
+"name": "Oreland, Pa.",
+"p": [
+-75.183495,
+40.118074
+]
+},
+"RDG_FELLWICK_PA": {
+"name": "Fellwick, Pa.",
+"p": [
+-75.198641,
+40.124325
+]
+},
+"RDG_FORT_WASHINGTON_PA": {
+"name": "Fort Washington, Pa.",
+"p": [
+-75.212323,
+40.135766
+]
+},
+"RDG_AMBLER_PA": {
+"name": "Ambler, Pa.",
+"p": [
+-75.224798,
+40.153542
+]
+},
+"RDG_PENLLYN_PA": {
+"name": "Penllyn, Pa.",
+"p": [
+-75.243801,
+40.169597
+]
+},
+"RDG_GWYNEDD_VALLEY_PA": {
+"name": "Gwynedd Valley, Pa.",
+"p": [
+-75.256599,
+40.184492
+]
+},
+"RDG_NORTH_WALES_PA": {
+"name": "North Wales, Pa.",
+"p": [
+-75.277324,
+40.214658
+]
+},
+"RDG_PENNBROOK_PA": {
+"name": "Pennbrook, Pa.",
+"p": [
+-75.281918,
+40.230926
+]
+},
+"RDG_LANSDALE_PA": {
+"name": "Lansdale, Pa.",
+"p": [
+-75.2848,
+40.243556
+]
+},
+"RDG_FORTUNA_PA": {
+"name": "Fortuna, Pa.",
+"p": [
+-75.266323,
+40.259484
+]
+},
+"RDG_COLMAR_PA": {
+"name": "Colmar, Pa.",
+"p": [
+-75.254239,
+40.268366
+]
+},
+"RDG_CHALFONT_PA": {
+"name": "Chalfont, Pa.",
+"p": [
+-75.209302,
+40.287719
+]
+},
+"RDG_NEW_BRITAIN_PA": {
+"name": "New Britain, Pa.",
+"p": [
+-75.180684,
+40.297168
+]
+},
+"RDG_FARM_SCHOOL_PA": {
+"name": "Farm School, Pa.",
+"p": [
+-75.15742,
+40.295561
+]
+},
+"RDG_DOYLESTOWN_PA": {
+"name": "Doylestown, Pa.",
+"p": [
+-75.130476,
+40.306406
+]
+},
+"RDG_ORVILLA_PA": {
+"name": "Orvilla, Pa.",
+"p": [
+-75.292378,
+40.267932
+]
+},
+"RDG_HATFIELD_PA": {
+"name": "Hatfield, Pa.",
+"p": [
+-75.296485,
+40.28248
+]
+},
+"RDG_SOUDERTON_PA": {
+"name": "Souderton, Pa.",
+"p": [
+-75.321993,
+40.310579
+]
+},
+"RDG_TELFORD_PA": {
+"name": "Telford, Pa.",
+"p": [
+-75.327952,
+40.326628
+]
+},
+"RDG_SELLERSVILLE_PA": {
+"name": "Sellersville, Pa.",
+"p": [
+-75.31213,
+40.361931
+]
+},
+"RDG_PERKASIE_PA": {
+"name": "Perkasie, Pa.",
+"p": [
+-75.293852,
+40.377322
+]
+},
+"RDG_ROCKHILL_PA": {
+"name": "Rockhill, Pa.",
+"p": [
+-75.305428,
+40.405668
+]
+},
+"RDG_QUAKERTOWN_PA": {
+"name": "Quakertown, Pa.",
+"p": [
+-75.337287,
+40.444359
+]
+},
+"RDG_SHELLY_PA": {
+"name": "Shelly, Pa.",
+"p": [
+-75.37419,
+40.484477
+]
+},
+"RDG_COOPERSBURG_PA": {
+"name": "Coopersburg, Pa.",
+"p": [
+-75.380906,
+40.510605
+]
+},
+"RDG_CENTRE_VALLEY_PA": {
+"name": "Centre Valley, Pa.",
+"p": [
+-75.389662,
+40.532173
+]
+},
+"RDG_BINGEN_PA": {
+"name": "Bingen, Pa.",
+"p": [
+-75.354813,
+40.559962
+]
+},
+"RDG_HELLERTOWN_PA": {
+"name": "Hellertown, Pa.",
+"p": [
+-75.343955,
+40.583752
+]
+},
+"LV_BETHLEHEM_PA": {
+"name": "Bethlehem, Pa.",
+"p": [
+-75.383772,
+40.613592
+]
+},
+"RDG_ALLENTOWN_PA": {
+"name": "Allentown, Pa.",
+"p": [
+-75.459025,
+40.598508
+]
+},
+"RDG_EMMAUS_PA": {
+"name": "Emmaus, Pa.",
+"p": [
+-75.498446,
+40.531164
+]
+},
+"RDG_MACUNGIE_PA": {
+"name": "Macungie, Pa.",
+"p": [
+-75.559291,
+40.516546
+]
+},
+"RDG_ALBURTIS_PA": {
+"name": "Alburtis, Pa.",
+"p": [
+-75.606881,
+40.511275
+]
+},
+"RDG_SHAMROCK_PA": {
+"name": "Shamrock, Pa.",
+"p": [
+-75.650511,
+40.502602
+]
+},
+"RDG_MERTZTOWN_PA": {
+"name": "Mertztown, Pa.",
+"p": [
+-75.667631,
+40.506943
+]
+},
+"RDG_HANCOCK_PA": {
+"name": "Hancock, Pa.",
+"p": [
+-75.682069,
+40.50568
+]
+},
+"RDG_TOPTON_PA": {
+"name": "Topton, Pa.",
+"p": [
+-75.700989,
+40.504049
+]
+},
+"RDG_BOWERS_PA": {
+"name": "Bowers, Pa.",
+"p": [
+-75.741913,
+40.487926
+]
+},
+"RDG_LYONS_PA": {
+"name": "Lyons, Pa.",
+"p": [
+-75.759841,
+40.481244
+]
+},
+"RDG_FLEETWOOD_PA": {
+"name": "Fleetwood, Pa.",
+"p": [
+-75.819664,
+40.451778
+]
+},
+"RDG_BLANDON_PA": {
+"name": "Blandon, Pa.",
+"p": [
+-75.882565,
+40.439484
+]
+},
+"RDG_TEMPLE_PA": {
+"name": "Temple, Pa.",
+"p": [
+-75.918385,
+40.412101
+]
+},
+"RDG_WYOMISSING_PA": {
+"name": "Wyomissing, Pa.",
+"p": [
+-75.956003,
+40.338806
+]
+},
+"RDG_SINKING_SPRING_PA": {
+"name": "Sinking Spring, Pa.",
+"p": [
+-76.026813,
+40.32214
+]
+},
+"RDG_WERNERSVILLE_PA": {
+"name": "Wernersville, Pa.",
+"p": [
+-76.079789,
+40.328719
+]
+},
+"RDG_SOUTH_MOUNTAIN_PA": {
+"name": "South Mountain, Pa.",
+"p": [
+-76.101984,
+40.3324
+]
+},
+"RDG_ROBESONIA_PA": {
+"name": "Robesonia, Pa.",
+"p": [
+-76.136799,
+40.349588
+]
+},
+"RDG_WOMELSDORF_PA": {
+"name": "Womelsdorf, Pa.",
+"p": [
+-76.179756,
+40.354465
+]
+},
+"RDG_SHERIDAN_PA": {
+"name": "Sheridan, Pa.",
+"p": [
+-76.22532,
+40.358175
+]
+},
+"RDG_RICHLAND_PA": {
+"name": "Richland, Pa.",
+"p": [
+-76.257988,
+40.359141
+]
+},
+"RDG_MYERSTOWN_PA": {
+"name": "Myerstown, Pa.",
+"p": [
+-76.304605,
+40.364827
+]
+},
+"RDG_AVON_PA": {
+"name": "Avon, Pa.",
+"p": [
+-76.386022,
+40.34717
+]
+},
+"RDG_LEBANON_PA": {
+"name": "Lebanon, Pa.",
+"p": [
+-76.424059,
+40.343355
+]
+},
+"RDG_CLEONA_PA": {
+"name": "Cleona, Pa.",
+"p": [
+-76.476577,
+40.339596
+]
+},
+"RDG_ANNVILLE_PA": {
+"name": "Annville, Pa.",
+"p": [
+-76.514084,
+40.333469
+]
+},
+"RDG_PALMYRA_PA": {
+"name": "Palmyra, Pa.",
+"p": [
+-76.600197,
+40.312243
+]
+},
+"RDG_HERSHEY_PA": {
+"name": "Hershey, Pa.",
+"p": [
+-76.651645,
+40.286456
+]
+},
+"RDG_SWATARA_PA": {
+"name": "Swatara, Pa.",
+"p": [
+-76.665724,
+40.279673
+]
+},
+"RDG_HUMMELSTOWN_PA": {
+"name": "Hummelstown, Pa.",
+"p": [
+-76.711857,
+40.266978
+]
+},
+"RDG_RUTHERFORD_PA": {
+"name": "Rutherford, Pa.",
+"p": [
+-76.780346,
+40.263495
+]
+},
+"RDG_HARRISBURG_PA": {
+"name": "Harrisburg, Pa.",
+"p": [
+-76.877402,
+40.262695
+]
+},
+"RDG_MONTELLO_PA": {
+"name": "Montello, Pa.",
+"p": [
+-76.039195,
+40.313178
+]
+},
+"RDG_FRITZTOWN_PA": {
+"name": "Fritztown, Pa.",
+"p": [
+-76.06331,
+40.297308
+]
+},
+"RDG_VINEMONT_PA": {
+"name": "Vinemont, Pa.",
+"p": [
+-76.078627,
+40.278987
+]
+},
+"RDG_REINHOLDS_PA": {
+"name": "Reinholds, Pa.",
+"p": [
+-76.116433,
+40.267387
+]
+},
+"RDG_DENVER_PA": {
+"name": "Denver, Pa.",
+"p": [
+-76.135601,
+40.231916
+]
+},
+"RDG_STEVENS_PA": {
+"name": "Stevens, Pa.",
+"p": [
+-76.153324,
+40.215251
+]
+},
+"RDG_EPHRATA_PA": {
+"name": "Ephrata, Pa.",
+"p": [
+-76.175772,
+40.179547
+]
+},
+"RDG_AKRON_PA": {
+"name": "Akron, Pa.",
+"p": [
+-76.208647,
+40.163438
+]
+},
+"RDG_MILLWAY_PA": {
+"name": "Millway, Pa.",
+"p": [
+-76.234058,
+40.160139
+]
+},
+"RDG_ROTHSVILLE_PA": {
+"name": "Rothsville, Pa.",
+"p": [
+-76.258235,
+40.159556
+]
+},
+"RDG_LITITZ_PA": {
+"name": "Lititz, Pa.",
+"p": [
+-76.305895,
+40.158509
+]
+},
+"RDG_MANHEIM_PA": {
+"name": "Manheim, Pa.",
+"p": [
+-76.390299,
+40.15914
+]
+},
+"RDG_LANCASTER_JUNCTION_PA": {
+"name": "Lancaster Junction, Pa.",
+"p": [
+-76.402372,
+40.131823
+]
+},
+"RDG_EAST_PETERSBURG_PA": {
+"name": "East Petersburg, Pa.",
+"p": [
+-76.363436,
+40.10245
+]
+},
+"RDG_SHREINERS_PA": {
+"name": "Shreiners, Pa.",
+"p": [
+-76.352742,
+40.080796
+]
+},
+"RDG_LANCASTER_PA": {
+"name": "Lancaster, Pa.",
+"p": [
+-76.315835,
+40.056087
+]
+},
+"RDG_WESTMONT_PA": {
+"name": "Westmont, Pa.",
+"p": [
+-76.477401,
+40.366953
+]
+},
+"RDG_HEILMAN_DALE_PA": {
+"name": "Heilman Dale, Pa.",
+"p": [
+-76.480105,
+40.390786
+]
+},
+"RDG_BUNKER_HILL_PA": {
+"name": "Bunker Hill, Pa.",
+"p": [
+-76.492608,
+40.419927
+]
+},
+"RDG_JONESTOWN_PA": {
+"name": "Jonestown, Pa.",
+"p": [
+-76.499745,
+40.442896
+]
+},
+"RDG_INDIANTOWN_GAP_PA": {
+"name": "Indiantown Gap, Pa.",
+"p": [
+-76.521044,
+40.475416
+]
+},
+"RDG_INWOOD_PA": {
+"name": "Inwood, Pa.",
+"p": [
+-76.530338,
+40.491504
+]
+},
+"RDG_GREEN_POINT_PA": {
+"name": "Green Point, Pa.",
+"p": [
+-76.525967,
+40.502962
+]
+},
+"RDG_MURRAY_PA": {
+"name": "Murray, Pa.",
+"p": [
+-76.509954,
+40.504329
+]
+},
+"RDG_SUEDBURG_PA": {
+"name": "Suedburg, Pa.",
+"p": [
+-76.4534,
+40.527885
+]
+},
+"RDG_IRVING_PA": {
+"name": "Irving, Pa.",
+"p": [
+-76.431326,
+40.531442
+]
+},
+"RDG_EXMOOR_PA": {
+"name": "Exmoor, Pa.",
+"p": [
+-76.410789,
+40.532574
+]
+},
+"RDG_PINE_GROVE_PA": {
+"name": "Pine Grove, Pa.",
+"p": [
+-76.382794,
+40.546862
+]
+},
+"RDG_NORTH_PINE_GROVE_PA": {
+"name": "North Pine Grove, Pa.",
+"p": [
+-76.404694,
+40.574401
+]
+},
+"RDG_LORBERRY_JUNCTION_PA": {
+"name": "Lorberry Junction, Pa.",
+"p": [
+-76.410573,
+40.589125
+]
+},
+"RDG_TREMONT_PA": {
+"name": "Tremont, Pa.",
+"p": [
+-76.388613,
+40.627304
+]
+},
+"RDG_DONALDSON_PA": {
+"name": "Donaldson, Pa.",
+"p": [
+-76.401133,
+40.636202
+]
+},
+"RDG_WEST_END_PA": {
+"name": "West End, Pa.",
+"p": [
+-76.430177,
+40.63153
+]
+},
+"RDG_GOOD_SPRING_PA": {
+"name": "Good Spring, Pa.",
+"p": [
+-76.486029,
+40.623477
+]
+},
+"RDG_KEFFERS_PA": {
+"name": "Keffers, Pa.",
+"p": [
+-76.470214,
+40.612985
+]
+},
+"RDG_EAST_BROOKSIDE_PA": {
+"name": "East Brookside, Pa.",
+"p": [
+-76.525734,
+40.60121
+]
+},
+"RDG_WILLIAMS_VALLEY_JUNCTION_PA": {
+"name": "Williams Valley Junction, Pa.",
+"p": [
+-76.549783,
+40.597524
+]
+},
+"RDG_REINER_PA": {
+"name": "Reiner, Pa.",
+"p": [
+-76.532491,
+40.597075
+]
+},
+"RDG_TOWER_CITY_PA": {
+"name": "Tower City, Pa.",
+"p": [
+-76.558292,
+40.589956
+]
+},
+"RDG_GREEN_FIELDS_PA": {
+"name": "Green Fields, Pa.",
+"p": [
+-76.610122,
+40.580006
+]
+},
+"RDG_WILLIAMSTOWN_PA": {
+"name": "Williamstown, Pa.",
+"p": [
+-76.620748,
+40.578456
+]
+},
+"RDG_DAYTON_PA": {
+"name": "Dayton, Pa.",
+"p": [
+-76.6458,
+40.57339
+]
+},
+"RDG_LYKENS_PA": {
+"name": "Lykens, Pa.",
+"p": [
+-76.695084,
+40.56808
+]
+},
+"RDG_DREHERSVILLE_PA": {
+"name": "Drehersville, Pa.",
+"p": [
+-76.016276,
+40.636059
+]
+},
+"RDG_NEW_RINGGOLD_PA": {
+"name": "New Ringgold, Pa.",
+"p": [
+-75.99916,
+40.685803
+]
+},
+"RDG_REYNOLDS_PA": {
+"name": "Reynolds, Pa.",
+"p": [
+-75.971553,
+40.740331
+]
+},
+"RDG_TAMAQUA_PA": {
+"name": "Tamaqua, Pa.",
+"p": [
+-75.969879,
+40.797473
+]
+},
+"RDG_BARNESVILLE_PA": {
+"name": "Barnesville, Pa.",
+"p": [
+-76.029865,
+40.814973
+]
+},
+"RDG_EAST_MAHANOY_JUNCTION_PA": {
+"name": "East Mahanoy Junction, Pa.",
+"p": [
+-76.042312,
+40.812091
+]
+},
+"RDG_BUCK_MOUNTAIN_PA": {
+"name": "Buck Mountain, Pa.",
+"p": [
+-76.101139,
+40.821476
+]
+},
+"RDG_MAHANOY_CITY_PA": {
+"name": "Mahanoy City, Pa.",
+"p": [
+-76.143228,
+40.813157
+]
+},
+"RDG_GILBERTON_PA": {
+"name": "Gilberton, Pa.",
+"p": [
+-76.214179,
+40.798607
+]
+},
+"RDG_MAIZEVILLE_PA": {
+"name": "Maizeville, Pa.",
+"p": [
+-76.231527,
+40.796201
+]
+},
+"RDG_MAHANOY_PLANE_PA": {
+"name": "Mahanoy Plane, Pa.",
+"p": [
+-76.245985,
+40.792137
+]
+},
+"RDG_GIRARDVILLE_PA": {
+"name": "Girardville, Pa.",
+"p": [
+-76.289678,
+40.79002
+]
+},
+"RDG_ASHLAND_PA": {
+"name": "Ashland, Pa.",
+"p": [
+-76.339676,
+40.777608
+]
+},
+"RDG_GORDON_PA": {
+"name": "Gordon, Pa.",
+"p": [
+-76.344121,
+40.752443
+]
+},
+"RDG_LOCUST_DALE_PA": {
+"name": "Locust Dale, Pa.",
+"p": [
+-76.378748,
+40.776827
+]
+},
+"RDG_LOCUST_SUMMIT_PA": {
+"name": "Locust Summit, Pa.",
+"p": [
+-76.411844,
+40.772168
+]
+},
+"RDG_LOCUST_GAP_PA": {
+"name": "Locust Gap, Pa.",
+"p": [
+-76.441323,
+40.771979
+]
+},
+"RDG_MT_CARMEL_JUNCTION_PA": {
+"name": "Mt. Carmel Junction, Pa.",
+"p": [
+-76.45268,
+40.780885
+]
+},
+"RDG_EXCELSIOR_PA": {
+"name": "Excelsior, Pa.",
+"p": [
+-76.511659,
+40.776145
+]
+},
+"RDG_SHAMOKIN_PA": {
+"name": "Shamokin, Pa.",
+"p": [
+-76.560061,
+40.789231
+]
+},
+"RDG_PAXINOS_PA": {
+"name": "Paxinos, Pa.",
+"p": [
+-76.588931,
+40.84935
+]
+},
+"RDG_SNYDERTOWN_PA": {
+"name": "Snydertown, Pa.",
+"p": [
+-76.673234,
+40.872707
+]
+},
+"RDG_SUNBURY_PA": {
+"name": "Sunbury, Pa.",
+"p": [
+-76.794942,
+40.859046
+]
+},
+"RDG_WINFIELD_PA": {
+"name": "Winfield, Pa.",
+"p": [
+-76.854555,
+40.913104
+]
+},
+"RDG_LEWISBURG_PA": {
+"name": "Lewisburg, Pa.",
+"p": [
+-76.886224,
+40.961787
+]
+},
+"RDG_WEST_MILTON_PA": {
+"name": "West Milton, Pa.",
+"p": [
+-76.866853,
+41.018017
+]
+},
+"RDG_NEW_COLUMBIA_PA": {
+"name": "New Columbia, Pa.",
+"p": [
+-76.86491,
+41.03837
+]
+},
+"RDG_ALLENWOOD_PA": {
+"name": "Allenwood, Pa.",
+"p": [
+-76.894709,
+41.109149
+]
+},
+"RDG_MONTGOMERY_PA": {
+"name": "Montgomery, Pa.",
+"p": [
+-76.872691,
+41.170934
+]
+},
+"RDG_MUNCY_PA": {
+"name": "Muncy, Pa.",
+"p": [
+-76.798167,
+41.202374
+]
+},
+"RDG_MONTOURSVILLE_PA": {
+"name": "Montoursville, Pa.",
+"p": [
+-76.928558,
+41.247756
+]
+},
+"RDG_WILLIAMSPORT_PA": {
+"name": "Williamsport, Pa.",
+"p": [
+-77.001433,
+41.237362
+]
+},
+"RDG_NEWBERRY_PA": {
+"name": "Newberry, Pa.",
+"p": [
+-77.052829,
+41.233575
+]
+},
+"RDG_NEW_PHILADELPHIA_PA": {
+"name": "New Philadelphia, Pa.",
+"p": [
+-76.112227,
+40.722083
+]
+},
+"RDG_COATESVILLE_PA": {
+"name": "Coatesville, Pa.",
+"p": [
+-75.821732,
+39.994863
+]
+},
+"RDG_VALLEY_PA": {
+"name": "Valley, Pa.",
+"p": [
+-75.825198,
+40.003483
+]
+},
+"RDG_SIOUSCA_PA": {
+"name": "Siousca, Pa.",
+"p": [
+-75.839513,
+40.012842
+]
+},
+"RDG_WAGONTOWN_PA": {
+"name": "Wagontown, Pa.",
+"p": [
+-75.846845,
+40.022734
+]
+},
+"RDG_CEDAR_KNOLL_PA": {
+"name": "Cedar Knoll, Pa.",
+"p": [
+-75.82885,
+40.035756
+]
+},
+"RDG_BRANDAMORE_PA": {
+"name": "Brandamore, Pa.",
+"p": [
+-75.822607,
+40.054517
+]
+},
+"RDG_ICEDALE_PA": {
+"name": "Icedale, Pa.",
+"p": [
+-75.829974,
+40.067475
+]
+},
+"RDG_BIRDELL_PA": {
+"name": "Birdell, Pa.",
+"p": [
+-75.861288,
+40.073052
+]
+},
+"RDG_ROCKLYN_PA": {
+"name": "Rocklyn, Pa.",
+"p": [
+-75.870857,
+40.081154
+]
+},
+"RDG_SUPLEE_PA": {
+"name": "Suplee, Pa.",
+"p": [
+-75.877905,
+40.101093
+]
+},
+"RDG_FONTAINE_PA": {
+"name": "Fontaine, Pa.",
+"p": [
+-75.860302,
+40.119438
+]
+},
+"RDG_ISABELLA_PA": {
+"name": "Isabella, Pa.",
+"p": [
+-75.836485,
+40.12119
+]
+},
+"RDG_CONESTOGA_PA": {
+"name": "Conestoga, Pa.",
+"p": [
+-75.834855,
+40.142668
+]
+},
+"RDG_ELVERSON_PA": {
+"name": "Elverson, Pa.",
+"p": [
+-75.829218,
+40.157895
+]
+},
+"RDG_KENNEYS_PA": {
+"name": "Kenneys, Pa.",
+"p": [
+-75.852818,
+40.166288
+]
+},
+"RDG_JOANNA_PA": {
+"name": "Joanna, Pa.",
+"p": [
+-75.862291,
+40.174427
+]
+},
+"RDG_JOANNA_HEIGHTS_PA": {
+"name": "Joanna Heights, Pa.",
+"p": [
+-75.854476,
+40.186133
+]
+},
+"RDG_COLD_RUN_PA": {
+"name": "Cold Run, Pa.",
+"p": [
+-75.831922,
+40.197472
+]
+},
+"RDG_GEIGERTOWN_PA": {
+"name": "Geigertown, Pa.",
+"p": [
+-75.830938,
+40.218772
+]
+},
+"RDG_WHITE_BEAR_PA": {
+"name": "White Bear, Pa.",
+"p": [
+-75.851284,
+40.226569
+]
+},
+"RDG_MUHLENBERG_PA": {
+"name": "Muhlenberg, Pa.",
+"p": [
+-75.931229,
+40.386654
+]
+},
+"RDG_LAURELDALE_PA": {
+"name": "Laureldale, Pa.",
+"p": [
+-75.929557,
+40.407995
+]
+},
+"RDG_BERKLEY_PA": {
+"name": "Berkley, Pa.",
+"p": [
+-75.92952,
+40.433242
+]
+},
+"RDG_MAIDEN_CREEK_PA": {
+"name": "Maiden Creek, Pa.",
+"p": [
+-75.908443,
+40.453914
+]
+},
+"RDG_EVANSVILLE_PA": {
+"name": "Evansville, Pa.",
+"p": [
+-75.896345,
+40.478812
+]
+},
+"RDG_MOSELEM_PA": {
+"name": "Moselem, Pa.",
+"p": [
+-75.88513,
+40.501036
+]
+},
+"RDG_VIRGINVILLE_PA": {
+"name": "Virginville, Pa.",
+"p": [
+-75.874284,
+40.524772
+]
+},
+"RDG_LENHARTSVILLE_PA": {
+"name": "Lenhartsville, Pa.",
+"p": [
+-75.883034,
+40.573395
+]
+},
+"RDG_GREENAWALD_PA": {
+"name": "Greenawald, Pa.",
+"p": [
+-75.872422,
+40.602804
+]
+},
+"RDG_ALBANY_PA": {
+"name": "Albany, Pa.",
+"p": [
+-75.866416,
+40.61661
+]
+},
+"RDG_KEMPTON_PA": {
+"name": "Kempton, Pa.",
+"p": [
+-75.853329,
+40.624711
+]
+},
+"RDG_TREXLER_PA": {
+"name": "Trexler, Pa.",
+"p": [
+-75.853561,
+40.634888
+]
+},
+"RDG_WANAMAKER_PA": {
+"name": "Wanamaker, Pa.",
+"p": [
+-75.846089,
+40.659426
+]
+},
+"RDG_LYNNPORT_PA": {
+"name": "Lynnport, Pa.",
+"p": [
+-75.805705,
+40.6741
+]
+},
+"RDG_TRIPOLI_PA": {
+"name": "Tripoli, Pa.",
+"p": [
+-75.754988,
+40.683766
+]
+},
+"RDG_LOCHLAND_PA": {
+"name": "Lochland, Pa.",
+"p": [
+-75.737864,
+40.695527
+]
+},
+"RDG_GERMANSVILLE_PA": {
+"name": "Germansville, Pa.",
+"p": [
+-75.711516,
+40.699517
+]
+},
+"RDG_SLATINGTON_PA": {
+"name": "Slatington, Pa.",
+"p": [
+-75.604101,
+40.751371
+]
+},
+"RDG_COLLEGEVILLE_PA": {
+"name": "Collegeville, Pa.",
+"p": [
+-75.451485,
+40.185933
+]
+},
+"RDG_RAHNS_PA": {
+"name": "Rahns, Pa.",
+"p": [
+-75.45253,
+40.208676
+]
+},
+"RDG_GRATERFORD_PA": {
+"name": "Graterford, Pa.",
+"p": [
+-75.454118,
+40.225494
+]
+},
+"RDG_SCHWENKSVILLE_PA": {
+"name": "Schwenksville, Pa.",
+"p": [
+-75.463332,
+40.256964
+]
+},
+"RDG_ZIEGLERSVILLE_PA": {
+"name": "Zieglersville, Pa.",
+"p": [
+-75.466506,
+40.267907
+]
+},
+"RDG_SALFORD_PA": {
+"name": "Salford, Pa.",
+"p": [
+-75.454076,
+40.294627
+]
+},
+"RDG_PERKIOMENVILLE_PA": {
+"name": "Perkiomenville, Pa.",
+"p": [
+-75.476691,
+40.326293
+]
+},
+"RDG_GREEN_LANE_PA": {
+"name": "Green Lane, Pa.",
+"p": [
+-75.472755,
+40.340367
+]
+},
+"RDG_PENNSBURG_PA": {
+"name": "Pennsburg, Pa.",
+"p": [
+-75.499367,
+40.396323
+]
+},
+"RDG_EAST_GREENVILLE_PA": {
+"name": "East Greenville, Pa.",
+"p": [
+-75.505854,
+40.403485
+]
+},
+"RDG_HOSENSACK_PA": {
+"name": "Hosensack, Pa.",
+"p": [
+-75.512513,
+40.457393
+]
+},
+"RDG_FRANKFORD_PA": {
+"name": "Frankford, Pa.",
+"p": [
+-75.089045,
+40.013854
+]
+},
+"RDG_SUMMERDALE_SEARS_PA": {
+"name": "Summerdale (Sears), Pa.",
+"p": [
+-75.091805,
+40.021947
+]
+},
+"RDG_CRESCENTVILLE_PA": {
+"name": "Crescentville, Pa.",
+"p": [
+-75.104131,
+40.037764
+]
+},
+"RDG_READING_PA~U": {
+"name": "Reading, Pa.",
+"p": [
+-75.923352,
+40.345217
+]
+},
+"RDG_EMMAUS_PA~U": {
+"name": "Emmaus, Pa.",
+"p": [
+-75.493965,
+40.527863
+]
+}
+}
+}

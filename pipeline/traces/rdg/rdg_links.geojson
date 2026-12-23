@@ -1,0 +1,4 @@
+{"type":"FeatureCollection","source":"Claude's joins, 23 Dec 2026","features":[
+{"type":"Feature","properties":{"name":"Bound Brook - Jersey City (Central R.R. of N.J.: estimate, track wanted)","own":"cnj","est":true},"geometry":{"type":"LineString","coordinates":[[-74.5330,40.5600],[-74.4204,40.6184],[-74.2156,40.6669],[-74.1860,40.6480],[-74.1160,40.6610],[-74.0800,40.6990],[-74.0354,40.7071]]}},
+{"type":"Feature","properties":{"name":"Shamokin join","own":"rdg"},"geometry":{"type":"LineString","coordinates":[[-76.5630,40.7910],[-76.5660,40.7950]]}}
+]}

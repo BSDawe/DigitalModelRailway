@@ -1,0 +1,23 @@
+# Reading Railroad, Official Guide, May 1948: line 10 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=801 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=810 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Reading, Pa.|RDG_READING_PA",1,E,6.48a,4.15p
+3.1,"Muhlenberg, Pa.|RDG_MUHLENBERG_PA",0,E,6.54a,f4.07p
+4.6,"Laureldale, Pa.|RDG_LAURELDALE_PA",0,E,f6.57a,f4.03p
+6.5,"Berkley, Pa.|RDG_BERKLEY_PA",0,E,f7.01a,f3.59p
+8.4,"Maiden Creek, Pa.|RDG_MAIDEN_CREEK_PA",0,E,7.05a,3.55p
+10.4,"Evansville, Pa.|RDG_EVANSVILLE_PA",0,E,7.09a,3.50p
+12.1,"Moselem, Pa.|RDG_MOSELEM_PA",0,E,f7.13a,f3.46p
+13.9,"Virginville, Pa.|RDG_VIRGINVILLE_PA",0,E,7.17a,3.42p
+17.7,"Lenhartsville, Pa.|RDG_LENHARTSVILLE_PA",0,E,7.26a,3.33p
+20.6,"Greenawald, Pa.|RDG_GREENAWALD_PA",0,E,f7.32a,f3.27p
+21.7,"Albany, Pa.|RDG_ALBANY_PA",0,E,f7.35a,f3.24p
+22.8,"Kempton, Pa.|RDG_KEMPTON_PA",0,E,7.40a,3.21p
+23.5,"Trexler, Pa.|RDG_TREXLER_PA",0,E,f7.42a,f3.19p
+25.4,"Wanamaker, Pa.|RDG_WANAMAKER_PA",0,E,7.47a,3.15p
+27.9,"Lynnport, Pa.|RDG_LYNNPORT_PA",0,E,7.54a,3.09p
+30.9,"Tripoli, Pa.|RDG_TRIPOLI_PA",0,E,8.02a,3.01p
+32.8,"Lochland, Pa.|RDG_LOCHLAND_PA",0,E,f8.08a,f2.56p
+34.3,"Germansville, Pa.|RDG_GERMANSVILLE_PA",0,E,8.14a,2.52p
+41.9,"Slatington, Pa.|RDG_SLATINGTON_PA",1,E,8.45a,2.30p

@@ -1801,6 +1801,27 @@
       "input_globs": [
         "timetables_prr/lirr_*.csv"
       ]
+    },
+    {
+      "name": "rdg_build",
+      "script": "rdg_build.py",
+      "needs": [
+        "lv_build",
+        "prr_build"
+      ],
+      "inputs": [
+        "timetables_rdg/specs.json",
+        "traces/rdg/rdg.geojson",
+        "traces/rdg/rdg_links.geojson",
+        "traces/rdg/brendan_bo_philadelphia.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "rdg_track.py"
+      ],
+      "input_globs": [
+        "timetables_rdg/r*.csv"
+      ]
     }
   ]
 }

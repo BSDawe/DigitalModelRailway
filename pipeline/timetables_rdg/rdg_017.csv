@@ -1,0 +1,36 @@
+# Reading Railroad, Official Guide, May 1948: line 17 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=287 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=289 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=291 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=293 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=2285 dir=down days="Mon,Sun" kind=passenger
+#train col=c5 num=2295 dir=down days="Mon,Sun" kind=passenger
+#train col=X500ax num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=X700ax num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=282 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=284 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=288 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=290 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c12 num=292 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c13 num=294 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c14 num=2284 dir=up days="Mon,Sun" kind=passenger
+#train col=c15 num=2292 dir=up days="Mon,Sun" kind=passenger
+#train col=c16 num=283 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=W1115px num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c18 num=274 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c19 num=286 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,X500ax,X700ax,c8,c9,c10,c11,c12,c13,c14,c15,c16,W1115px,c18,c19
+0.0,"Glenside, Pa.|RDG_GLENSIDE_PA",1,E,,,,,,,,,,,,,,,,,6.16a,~11.39p,~5.03a,
+1.1,"Ardsley, Pa.|RDG_ARDSLEY_PA",0,E,,,,,,,,,,,,,,,,,6.18a,~11.42p,5.00a,
+2.3,"Roslyn, Pa.|RDG_ROSLYN_PA",0,E,,,,,,,,,,,,,,,,,6.21a,~11.45p,4.57a,
+4.3,"Willow Grove, Pa.|RDG_WILLOW_GROVE_PA",0,E,,,,,,,,,,,,,,,,,6.26a,~11.50p,4.52a,
+6.7,"Hatboro, Pa.|RDG_HATBORO_PA",1,E,9.05a,1.00p,3.57p,5.35p,9.38a,7.38p,5.00a,7.00a,4.45a,6.30a,8.45a,11.48a,3.47p,5.30p,8.21a,6.20p,ar 6.31a / lv 6.35a,~11.55p,4.47a,6.54a
+9.7,"Ivyland, Pa.|RDG_IVYLAND_PA",0,E,9.12a,1.07p,4.04p,5.42p,9.45a,7.45p,~5.07a,~7.07a,4.38a,6.22a,8.37a,11.40a,3.39p,5.22p,8.13a,6.12p,6.43a,,,6.47a
+11.1,"Traymore, Pa.|RDG_TRAYMORE_PA",0,E,9.16a,1.11p,4.07p,5.46p,9.49a,7.49p,~5.11a,~7.11a,4.35a,6.18a,8.33a,11.36a,3.35p,5.18p,8.09a,6.08p,,,,
+12.4,"Grenoble, Pa.|RDG_GRENOBLE_PA",0,E,f9.19a,f1.14p,f4.10p,f5.49p,f9.52a,f7.52p,~5.14a,~7.14a,f4.32a,f6.15a,f8.30a,f11.33a,f3.32p,f5.15p,f8.06a,f6.05p,,,,
+14.0,"Rushland, Pa.|RDG_RUSHLAND_PA",0,E,9.23a,1.18p,4.14p,5.53p,9.56a,7.56p,~5.18a,~7.18a,4.29a,6.12a,8.27a,11.30a,3.29p,5.12p,8.03a,6.02p,,,,
+15.9,"Wycombe, Pa.|RDG_WYCOMBE_PA",0,E,9.28a,1.23p,4.18p,5.58p,10.01a,8.01p,~5.23a,~7.23a,4.26a,6.08a,8.23a,11.26a,3.25p,5.08p,7.59a,5.58p,,,,
+18.6,"Buckingham, Pa.|RDG_BUCKINGHAM_PA",0,E,9.34a,1.29p,4.24p,6.04p,10.07a,8.07p,~5.29a,~7.29a,4.20a,6.02a,8.17a,11.20a,3.19p,5.02p,7.53a,5.52p,,,,
+20.4,"Bycot, Pa.|RDG_BYCOT_PA",0,E,9.38a,1.33p,4.28p,6.08p,10.11a,8.11p,~5.33a,~7.33a,4.17a,5.58a,8.13a,11.16a,3.15p,4.58p,7.49a,5.48p,,,,
+21.6,"Lahaska, Pa.|RDG_LAHASKA_PA",0,E,9.41a,1.36p,4.31p,6.11p,10.14a,8.14p,~5.36a,~7.36a,4.14a,5.55a,8.10a,11.13a,3.12p,4.55p,7.46a,5.45p,,,,
+25.7,"New Hope, Pa.|RDG_NEW_HOPE_PA",1,E,9.50a,1.45p,4.40p,6.20p,10.23a,8.23p,~5.45a,~7.45a,4.05a,5.45a,8.00a,11.03a,3.02p,4.45p,7.36a,5.35p,,,,

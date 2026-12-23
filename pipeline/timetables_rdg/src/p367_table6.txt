@@ -74,7 +74,7 @@
 33.6 | Spring Garden Street | 5.30 . 6.11 6.30 - 7.29 - - 8.29 - - - - - - - 12.05 - - - 2.05 2.29 - - - - - 5.05 - - . - - - - -
 34.4 | Philadelphia (Reading Terminal) | 5.33 . 6.14 6.33 7.06 7.32 7.47 8.05 8.32 9.08 9.31 10.09 10.31 11.08 11.31 11.31 12.08 12.31 1.06 1.30 2.08 2.32 3.05 3.30 3.38 4.08 4.30 5.08 5.30 6.50 . 7.08 8.08 9.35 10.31 11.45
 @table 6ns Philadelphia - Lansdale - Doylestown, Sundays and holidays
-@cols 2405 2471 2413 2417 2493 2421 2425 2475 2433 2439 2495 2443 2497 2445 2485 2499 L3.25ps L5.25ps L9.30ps
+@cols 2405 2471 2413 2417 2493 2421 2425 2475 2433 2439 2495 2443 2497 2445 2485 2499 L325psx L525psx L930psx
 @days Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun
 @start 7.25a 8.25a 9.25a 10.25a 11.18a 11.28a 12.25p 1.25p 2.25p 4.25p 5.25p 6.25p 7.18p 7.25p 8.25p 8.45p 3.25p 5.25p 9.30p
 @section A E
@@ -109,7 +109,7 @@
 32.7 | Farm School | . f9.27 . . 11.37 . . f2.27 . . 5.42 . 7.35 . f9.27 9.02 . . .
 34.4 | Doylestown | . 9.30 . . 11.40 . . 2.30 . . 5.45 . 7.38 . 9.30 9.05 . . .
 @table 6ss Doylestown - Lansdale - Philadelphia, Sundays and holidays
-@cols 2470 2478 2410 2492 2418 2482 2426 2370 2434 2438 2494 2442 2446 2496 2450 2498 2456 S6.45as S9.45as S7.45ps
+@cols 2470 2478 2410 2492 2418 2482 2426 2370 2434 2438 2494 2442 2446 2496 2450 2498 2456 S645asx S945asx S745psx
 @days Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun
 @start 5.27a 7.27a 8.45a 10.20a 10.45a 11.25a 12.48p 1.44p 2.45p 3.45p 4.20p 4.45p 5.45p 6.40p 7.00p 8.20p 8.45p 6.45a 9.45a 7.45p
 @section A E

@@ -422,7 +422,7 @@ def build(specs, log=print):
                     j = k
                     while j + 1 < len(p['owns']) and p['owns'][j + 1] == o: j += 1
                     if raw[j + 1] - raw[k] > 150:
-                        if o == 'est': segs.append(dict(owner=own, a=round(a0 + raw[k] * f, 1), b=round(a0 + raw[j + 1] * f, 1), est=1))   # an estimated link in the track bank: drawn broken (Brendan, 9 Nov 2026)
+                        if o == 'est' or o.startswith('est:'): segs.append(dict(owner=o[4:] or own, a=round(a0 + raw[k] * f, 1), b=round(a0 + raw[j + 1] * f, 1), est=1))   # an estimated link in the track bank: drawn broken (Brendan, 9 Nov 2026)
                         else: other.append(dict(owner=o, a=round(a0 + raw[k] * f, 1), b=round(a0 + raw[j + 1] * f, 1)))
                     k = j + 1
         def chain(d):

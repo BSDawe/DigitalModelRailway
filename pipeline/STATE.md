@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 483). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 484). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -129,6 +129,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `prr_build` | prr_001 - (the Pennsylvania), prsl_001 - (the Seashore Lines): a line's number is kept in timetables_prr/keys.json; its tables are in the line's src and timetables_prr/specs.json | nh_build, wab_build, lv_build, dlw_build | timetables_prr/prr_*.csv, prsl_*.csv, specs.json, written by `python3 -W ignore tools/prr_places.py` (stations along the track; bases and points in timetables_prr/lines.json) and then `python3 -W ignore tools/prr_lines.py` (trains put together, lines) from timetables_prr/src and timetables_prsl/src; track: prr_track.py |
 | `prr_ferry_build` | prrf_0, prrf_1: the Camden ferry | prr_build | timetables_prr/ferry.json |
 | `lirr_build.py` | The Long Island Rail Road (V478): CSVs and specs_lirr.json from tools/lirr_lines.py (timetables_lirr/src); DAYLIGHT time printed, shift -14400; links the Rockaway loop trains. After prr_build |
+| `rdg_build` | rdg_001 - (the Reading), rbo_001 (the B. & O.'s trains Philadelphia, 24th and Chestnut - Communipaw) | lv_build, prr_build | timetables_rdg/r*.csv, specs.json, written by `python3 -W ignore tools/rdg_lines.py` from timetables_rdg/src (stations: timetables_rdg/lines.json); it runs tools/prr_places.py and prr_lines.py with RAIL_SYS=rdg: the way to do another railway with many divisions; track: rdg_track.py, traces/rdg/ (tools/rdg_import.py) |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
@@ -374,6 +375,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
 - **Freight trains** in a passenger table ("Fht.", "Freight" columns) are left out unless a sign or note shows at least minimal passenger carriage, as in the caboose (Brendan, 22 Dec 2026).
+- **Sidings folders** in the Mississippi Rails files can hold the tracks into a downtown station (Reading Terminal; Brendan, 23 Dec 2026): look there when a line stops short of its terminal.
 - **Railways side by side** are both drawn (Brendan, 22 Dec 2026): `parallel.py`, an assembly pass, draws again what the builders hid as shared track, and the page moves the line and its trains up to 3 px aside (`par`).
 - **The Newfoundland Railway** runs on the CN summer folder of May 1949 with the days and trains of the July 1948 notices; trains known only from
   the notices are estimated from the timetables (tools/nfr_1949.py). (V179)
@@ -444,6 +446,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 484: the Reading (rdg_build, 20 lines, 544 trains) and the B. & O.'s trains into Philadelphia.
 - 483: Englewood Union Station, Chicago, at Brendan's point.
 - 482: the Huntingdon & Broad Top Mountain; the Brilliant Cut-off's west leg, Oil City and Apollo trains by East Liberty.
 - 481: junction stations moved off the branches (Frankford Junction and eight others); expresses no longer dip to 30th Street.
@@ -529,7 +532,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).
 - 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).
 - 390: the NYC electric-zone trains keep their labels (no "Electric train"); only drawn as motor trains.
-- 389: NYC electric-zone trains as EMUs; the same train in several NYC tables drawn once (St. Louis 12 / 212).
 
 ## After each version
 

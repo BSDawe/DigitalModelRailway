@@ -13,7 +13,7 @@ def dset(s):
     if s == 'exSun': return frozenset(range(6))
     if s.startswith('ex'): return frozenset(range(7)) - {DAYS.index(x) for x in re.findall('[A-Z][a-z][a-z]', s)}
     return frozenset(DAYS.index(x) for x in s.split(','))
-T = PP.tables(); ED = PP.ED; PL = json.load(open(os.path.join(H, 'timetables_prr', 'places.json')))
+T = PP.tables(); ED = PP.ED; PL = json.load(open(os.path.join(H, 'timetables_' + PP.SYS, 'places.json')))
 SKIPSTN = {('022', 'Jersey City (Exchange Place)')}
 # the southern railways' trains New York - Washington (Table 20): by the Richmond station they use (Main Street the Seaboard, Broad Street the Coast Line); no Richmond time: the Southern. Brendan's rule: they bear that railway's colour
 ROAD = {n: r for r, v in (('sal', '127 197 113 114 196 2d176'), ('acl', '195 105 133 104 194 106 110 122'), ('sou', '149 157 139 118 148')) for n in v.split()}
@@ -29,7 +29,7 @@ T = {k: t for k, t in T.items() if not (k[0] == 'l' and k not in base_of)} | {k:
 base_of['t013e'] = ['013']
 FILL = {'t013w': None, 't013e': None, 't019s': {'161'}, 't019n': {'108', 'Adv.118'}}
 NOFILL = {'33-47', '35-51', '37-51', '16-604', '207-19', '46-186'}      # printed as another column of the table, or another train beyond the junction
-ONLY = {k: set(ED[b]['only']) for k, b in (('t013w', '013'), ('t013e', '013'))}
+ONLY = {k: set(ED[b]['only']) for k, b in (('t013w', '013'), ('t013e', '013')) if PP.SYS == 'prr'}
 AUX = [k for k in T if k not in base_of and k[0] != 'l']
 # ------------------------------------------------ stations: a name in one place is one station
 pos = collections.defaultdict(list)
@@ -40,7 +40,9 @@ STN = {}                                                          # (base, name)
 INFO = {}
 AB = {'PA': 'Pa.', 'NJ': 'N.J.', 'NY': 'N.Y.', 'DE': 'Del.', 'MD': 'Md.', 'VA': 'Va.', 'WV': 'W. Va.', 'DC': 'D.C.', 'OH': 'Ohio', 'IN': 'Ind.', 'IL': 'Ill.', 'MI': 'Mich.', 'KY': 'Ky.', 'MO': 'Mo.'}
 ALLC = [(p[0], p[1], p[2]) for v in CITY.values() for p in v if p[2] in AB]
-def state(p): return min(ALLC, key=lambda c: (c[0] - p[0]) ** 2 * .59 + (c[1] - p[1]) ** 2)[2]
+def state(p):
+    if PP.SYS == 'rdg': return 'NJ' if p[0] > -74.83 else 'PA'    # the Delaware
+    return min(ALLC, key=lambda c: (c[0] - p[0]) ** 2 * .59 + (c[1] - p[1]) ** 2)[2]
 HANDST = {'New York (Penna. Station)': 'NY', 'Louisville (10th and Broadway)': 'KY', 'St. Louis': 'MO', 'Camden': 'NJ', 'Broadway (Camden)': 'NJ', 'Trenton': 'NJ', 'Phillipsburg': 'NJ', 'East St. Louis': 'IL', 'Norwood (Cincinnati)': 'OH', 'Winton Place (Cincinnati)': 'OH'}
 HANDST.update({n: 'PA' for n in ('Frankford', 'Frankford Junction', 'Bridesburg', 'Tacony', 'Holmesburg Junction', 'Torresdale', 'Cornwells Heights', 'Bristol', 'Morrisville', 'Andalusia', 'Eddington', 'Croydon', 'Edgely', 'Tullytown', 'Wissinoming', 'North Penn', 'North Philadelphia', 'Philadelphia (30th St.)', 'Philadelphia (Broad St.)', 'Philadelphia (Broad St. Suburban Station)')})
 GID = {'Delaware': 'DLW_DELAWARE_N_J', 'New York (Penna. Station)': 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'Newark': 'PRR_NEWARK_N_J', 'Trenton': 'NH_TRENTON_N_J', 'North Philadelphia': 'NH_NORTH_PHILADELPHIA_PA', 'Philadelphia (30th St.)': 'NH_PHILADELPHIA_30TH_STREET_STATION_PA', 'Philadelphia (Broad St.)': 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA',
@@ -50,6 +52,7 @@ GID = {'Delaware': 'DLW_DELAWARE_N_J', 'New York (Penna. Station)': 'CN_NEW_YORK
 NAMEFIX = {'Newark': 'Newark (Pennsylvania Station)', 'New York (Penna. Station)': 'New York (Pennsylvania Station)', 'Philadelphia (Broad St.)': 'Philadelphia (Broad Street Station)', 'Philadelphia (30th St.)': 'Philadelphia (30th Street Station)', 'Philadelphia (Broad St. Suburban Station)': 'Philadelphia (Suburban Station)',
            'Baltimore (Penna. Station)': 'Baltimore (Pennsylvania Station)', 'Pittsburgh (Penna. Station)': 'Pittsburgh (Pennsylvania Station)', 'Cleveland (Penna. Station)': 'Cleveland (Pennsylvania Station)', 'Newark (Delaware)': 'Newark', 'Newark, O. (Granville)': 'Newark (Granville)', 'Dennison, O. (Uhrichsville)': 'Dennison (Uhrichsville)', 'Trenton (Clinton St.)': 'Trenton',
            'Camden': 'Camden (Federal Street)', 'Washington, Pa. (Main Street)': 'Washington (Main Street)', 'Washington, Pa. (Chestnut Street)': 'Washington (Chestnut Street)', 'Milesburg (to Bellefonte)': 'Milesburg', 'East St. Louis': 'East St. Louis (Relay Depot)'}
+if PP.SYS == 'rdg': GID, NAMEFIX = {'Bethlehem': 'LV_BETHLEHEM_PA', 'Jersey City': 'CNJ_COMMUNIPAW_NJ'}, {'Jersey City': 'Communipaw'}
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
     here = next(((p, a) for p, a, x in pos.get(n, []) if x == b), None)
@@ -63,13 +66,13 @@ def station(b, n):
     else:
         best = max(((len(PL[x]), p) for p, a, x in pos.get(n, []) if km(p, here[0]) < 6), default=(0, None))[1]
         if best: here = (best, True)
-    st = HANDST.get(n) if n in HANDST and not (n == 'Frankford' and here[0][1] < 39) and not (n == 'Trenton' and km(here[0], PT['Trenton']) > 6) else None
+    st = HANDST.get(n) if PP.SYS == 'prr' and n in HANDST and not (n == 'Frankford' and here[0][1] < 39) and not (n == 'Trenton' and km(here[0], PT['Trenton']) > 6) else None
     st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
     elif n in GID and (near_pt or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
-    else: s = ('LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
+    else: s = ('RDG_' if PP.SYS == 'rdg' else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
     if s in INFO and km(INFO[s]['p'], here[0]) > 6: s += '_2'
     if s not in INFO: INFO[s] = dict(raw=n, name=nm + ', ' + AB[st], p=tuple(round(x, 6) for x in inv(*node)), node=node)
@@ -105,7 +108,7 @@ for k, t in T.items():
             else:
                 s = station(b, n)
                 if s is None:
-                    if isinstance(c, tuple) and k not in ('t020s', 't020n', 't024n', 't024s') and 'Wharf' not in n and num not in ('912', '913') and num[:2] != '10': print('no place', k, num, n)
+                    if isinstance(c, tuple) and 'Liberty Street' not in n and k not in ('t020s', 't020n', 't024n', 't024s') and 'Wharf' not in n and num not in ('912', '913') and num[:2] != '10': print('no place', k, num, n)
                     continue
                 if c == '-' and (n in ED[b].get('drop', ()) or (b, n) in SKIPSTN): continue
             if (k, num, n) in FIX and isinstance(c, tuple): c = (c[0], c[1] + FIX[k, num, n], c[2] + FIX[k, num, n])
@@ -120,7 +123,7 @@ for k, t in T.items():
         C.append(dict(t=k, b=b, col=num, num=num, days=dset(t['days'][i]), calls=calls, aux=aux, name=t['names'].get(num, '')))
 # ------------------------------------------------ the same number meeting at a station: one train
 by = collections.defaultdict(list)
-for c in C: by[(c['num'] + '|' + c['t'] if c['t'] in UNLINK else c['num'].split('-')[0]) if not c['aux'] else c['num'].split('-')[0]].append(c)
+for c in C: by[(c['num'] + '|' + c['t'] if c['t'] in UNLINK else c['num'] if PP.SYS != 'prr' else c['num'].split('-')[0]) if not c['aux'] else c['num'].split('-')[0]].append(c)
 def meet(x, y):
     """shift in minutes (whole days) that puts y on x's clock, if they meet"""
     A = {}
@@ -392,7 +395,7 @@ def write(L, d='timetables_prr', pfx='prr'):
         mile = [0.0]
         for a, b in zip(used_rows, used_rows[1:]):
             t = l['c'][b] - l['c'][a]; p = PM.get((st[a], st[b])); mile.append(mile[-1] + (p if p is not None and abs(p - t) < max(2.5, .15 * t) else t))
-        head = [f"# Pennsylvania Railroad, Official Guide, May 1948: line {k} of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
+        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d[-3:]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
         for col, r, dr, un in cols:
             dd = 'daily' if len(r['days']) == 7 else 'ex Sun' if r['days'] == set(range(6)) else ','.join(DAYS[x] for x in sorted(r['days']))
             nm = r['name'].replace('"', "'"); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "passenger"}' + (f' name="{nm}"' if nm else ''))

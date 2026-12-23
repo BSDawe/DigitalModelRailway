@@ -1,0 +1,28 @@
+# Reading Railroad, Official Guide, May 1948: line 7 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=701 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=710 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Coatesville, Pa.|RDG_COATESVILLE_PA",1,E,5.03a,6.05p
+0.9,"Valley, Pa.|RDG_VALLEY_PA",0,E,f5.06a,f6.02p
+2.2,"Siousca, Pa.|RDG_SIOUSCA_PA",0,E,f5.09a,f5.59p
+3.3,"Wagontown, Pa.|RDG_WAGONTOWN_PA",0,E,5.12a,5.56p
+5.0,"Cedar Knoll, Pa.|RDG_CEDAR_KNOLL_PA",0,E,f5.16a,f5.52p
+6.7,"Brandamore, Pa.|RDG_BRANDAMORE_PA",0,E,5.20a,5.48p
+7.8,"Icedale, Pa.|RDG_ICEDALE_PA",0,E,f5.23a,f5.45p
+9.6,"Birdell, Pa.|RDG_BIRDELL_PA",0,E,f5.27a,f5.41p
+10.4,"Rocklyn, Pa.|RDG_ROCKLYN_PA",0,E,f5.29a,f5.39p
+11.9,"Suplee, Pa.|RDG_SUPLEE_PA",0,E,5.32a,5.35p
+13.7,"Fontaine, Pa.|RDG_FONTAINE_PA",0,E,f5.36a,f5.31p
+15.2,"Isabella, Pa.|RDG_ISABELLA_PA",0,E,f5.39a,f5.27p
+17.1,"Conestoga, Pa.|RDG_CONESTOGA_PA",0,E,f5.43a,f5.23p
+18.5,"Elverson, Pa.|RDG_ELVERSON_PA",1,E,5.46a,5.20p
+19.9,"Kenneys, Pa.|RDG_KENNEYS_PA",0,E,f5.50a,f5.16p
+20.7,"Joanna, Pa.|RDG_JOANNA_PA",0,E,5.52a,5.14p
+21.7,"Joanna Heights, Pa.|RDG_JOANNA_HEIGHTS_PA",0,E,f5.54a,f5.11p
+23.2,"Cold Run, Pa.|RDG_COLD_RUN_PA",0,E,f5.57a,f5.07p
+24.9,"Geigertown, Pa.|RDG_GEIGERTOWN_PA",0,E,6.01a,5.03p
+26.3,"White Bear, Pa.|RDG_WHITE_BEAR_PA",0,E,f6.04a,f4.59p
+30.2,"Birdsboro, Pa.|RDG_BIRDSBORO_PA",1,E,6.17a,4.50p
+33.0,"Lorane, Pa.|RDG_LORANE_PA",0,E,6.25a,4.38p
+38.8,"Reading (Franklin Street), Pa.|RDG_READING_FRANKLIN_STREET_PA",1,E,6.37a,4.28p
+39.5,"Reading, Pa.|RDG_READING_PA",1,E,6.40a,4.25p

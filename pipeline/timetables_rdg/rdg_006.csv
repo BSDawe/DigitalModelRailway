@@ -1,0 +1,31 @@
+# Reading Railroad, Official Guide, May 1948: line 6 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=393 dir=down days="Sat" kind=passenger
+#train col=c1 num=396 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Lebanon, Pa.|RDG_LEBANON_PA",1,E,8.35a,4.22p
+2.3,"Westmont, Pa.|RDG_WESTMONT_PA",0,E,f8.41a,
+3.8,"Heilman Dale, Pa.|RDG_HEILMAN_DALE_PA",0,E,f8.46a,f4.01p
+5.7,"Bunker Hill, Pa.|RDG_BUNKER_HILL_PA",0,E,f8.51a,f3.57p
+7.2,"Jonestown, Pa.|RDG_JONESTOWN_PA",0,E,9.10a,3.54p
+10.5,"Indiantown Gap, Pa.|RDG_INDIANTOWN_GAP_PA",0,E,9.20a,3.45p
+12.5,"Inwood, Pa.|RDG_INWOOD_PA",0,E,f9.26a,f3.40p
+13.6,"Green Point, Pa.|RDG_GREEN_POINT_PA",0,E,f9.34a,f3.31p
+14.6,"Murray, Pa.|RDG_MURRAY_PA",0,E,f9.40a,f3.28p
+18.8,"Suedburg, Pa.|RDG_SUEDBURG_PA",0,E,9.55a,3.18p
+20.2,"Irving, Pa.|RDG_IRVING_PA",0,E,f10.05a,f3.13p
+21.5,"Exmoor, Pa.|RDG_EXMOOR_PA",0,E,f10.10a,f3.08p
+23.8,"Pine Grove, Pa.|RDG_PINE_GROVE_PA",1,E,10.30a,2.58p
+25.7,"North Pine Grove, Pa.|RDG_NORTH_PINE_GROVE_PA",0,E,f10.34a,f2.43p
+26.6,"Lorberry Junction, Pa.|RDG_LORBERRY_JUNCTION_PA",0,E,10.38a,f2.39p
+30.7,"Tremont, Pa.|RDG_TREMONT_PA",1,E,10.59a,2.21p
+31.7,"Donaldson, Pa.|RDG_DONALDSON_PA",0,E,f11.03a,f2.17p
+33.2,"West End, Pa.|RDG_WEST_END_PA",0,E,f11.09a,f2.13p
+36.1,"Good Spring, Pa.|RDG_GOOD_SPRING_PA",0,E,11.29a,2.05p
+37.8,"Keffers, Pa.|RDG_KEFFERS_PA",0,E,11.37a,1.58p
+41.2,"East Brookside, Pa.|RDG_EAST_BROOKSIDE_PA",0,E,,1.48p
+42.6,"Williams Valley Junction, Pa.|RDG_WILLIAMS_VALLEY_JUNCTION_PA",0,E,11.50a,1.44p
+44.2,"Reiner, Pa.|RDG_REINER_PA",0,E,11.56a,1.32p
+45.7,"Tower City, Pa.|RDG_TOWER_CITY_PA",1,E,12.06p,1.25p
+48.6,"Green Fields, Pa.|RDG_GREEN_FIELDS_PA",0,E,f12.12p,f1.13p
+49.2,"Williamstown, Pa.|RDG_WILLIAMSTOWN_PA",1,E,12.19p,1.11p
+53.8,"Lykens, Pa.|RDG_LYKENS_PA",1,E,12.30p,1.00p

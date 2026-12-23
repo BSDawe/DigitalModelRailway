@@ -1,0 +1,22 @@
+# Reading Railroad, Official Guide, May 1948: line 12 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=M903 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=M902 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Reading, Pa.|RDG_READING_PA",1,E,7.00a,12.25p
+5.7,"Sinking Spring, Pa.|RDG_SINKING_SPRING_PA",0,E,7.20a,12.10p
+6.6,"Montello, Pa.|RDG_MONTELLO_PA",0,E,f7.25a,f12.00p
+8.4,"Fritztown, Pa.|RDG_FRITZTOWN_PA",0,E,f7.30a,f11.51a
+10.1,"Vinemont, Pa.|RDG_VINEMONT_PA",0,E,f7.36a,11.45a
+12.4,"Reinholds, Pa.|RDG_REINHOLDS_PA",0,E,7.45a,11.40a
+15.1,"Denver, Pa.|RDG_DENVER_PA",0,E,7.55a,11.30a
+16.6,"Stevens, Pa.|RDG_STEVENS_PA",0,E,8.00a,11.20a
+19.4,"Ephrata, Pa.|RDG_EPHRATA_PA",1,E,8.35a,11.10a
+21.5,"Akron, Pa.|RDG_AKRON_PA",0,E,8.40a,10.50a
+23.0,"Millway, Pa.|RDG_MILLWAY_PA",0,E,8.45a,10.45a
+24.4,"Rothsville, Pa.|RDG_ROTHSVILLE_PA",0,E,f8.50a,f10.40a
+27.0,"Lititz, Pa.|RDG_LITITZ_PA",1,E,9.30a,10.35a
+31.7,"Manheim, Pa.|RDG_MANHEIM_PA",1,E,10.10a,10.10a
+34.1,"Lancaster Junction, Pa.|RDG_LANCASTER_JUNCTION_PA",1,E,f10.30a,f9.55a
+37.3,"East Petersburg, Pa.|RDG_EAST_PETERSBURG_PA",0,E,10.40a,9.40a
+39.0,"Shreiners, Pa.|RDG_SHREINERS_PA",0,E,f10.45a,f9.30a
+41.9,"Lancaster, Pa.|RDG_LANCASTER_PA",1,E,10.55a,9.20a

@@ -2,22 +2,22 @@
 # Week-day trains do not run on holidays, Sunday trains do ('Independence Day ... or days celebrated as such'): Monday July 5 has the Sunday trains.
 # The table prints each train under two numbers, changing at Hatboro (225 / 287 ...): the electric trains Philadelphia - Hatboro and the steam trains Hatboro - New Hope, entered apart.
 # 283 is printed from Philadelphia with 403's times to Jenkintown, 274 on to Philadelphia with 466's from Glenside: they connect there (Table 6), so 283 is entered from Glenside and 274 to it (its time ~).
-# Additional trains: only the leaving times are printed; the rest (~) from 235 / 2227 out and 240 / 2232 in, 289 beyond Hatboro (Claude's estimate); no numbers, named by the leaving time (s: Sundays and holidays). The Hatboro - Ivyland bus (4.57 p.m.) is left out.
+# Additional trains: only the leaving times are printed; the rest (~) from 235 / 2227 out and 240 / 2232 in, 289 beyond Hatboro (Claude's estimate); no numbers, named by the leaving time (s: Sundays and holidays). 4.35 a.m., 7.05 a.m., 3.40 p.m. (except Saturday) and 11.15 p.m. are the leaving times of 357, 313, 552 and 487: read as a change at Jenkintown / Glenside, and entered from there. The Hatboro - Ivyland bus (4.57 p.m.) is left out.
 @table 4n Philadelphia - Hatboro
-@cols 283 225 229 233 235 237 239 243 245 2227 2239 2251 2255 W4.35a W7.05a W9.15a W11.15a W3.40p W5.13p W6.15p W7.15p W8.15p W9.15p W10.15p W11.15p W6.50as W10.50as W12.50ps W4.50ps
-@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun Mon,Sun
-@start 6.16a 8.10a 10.15a 12.15p 1.15p 2.15p 3.15p 4.13p 4.45p 8.50a 2.50p 6.50p 8.50p 4.35a 7.05a 9.15a 11.15a 3.40p 5.13p 6.15p 7.15p 8.15p 9.15p 10.15p 11.15p 6.50a 10.50a 12.50p 4.50p
+@cols 283 225 229 233 235 237 239 243 245 2227 2239 2251 2255 W435ax W705ax W340px W1115px W915ax W1115ax W513px W615px W715px W815px W915px W1015px W650asx W1050asx W1250psx W450psx
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun Mon,Sun
+@start 6.16a 8.10a 10.15a 12.15p 1.15p 2.15p 3.15p 4.13p 4.45p 8.50a 2.50p 6.50p 8.50p 5.08a 7.26a 4.01p 11.39p 9.15a 11.15a 5.13p 6.15p 7.15p 8.15p 9.15p 10.15p 6.50a 10.50a 12.50p 4.50p
 @section A E
-0.0 | Philadelphia (Reading Terminal) | . 8.10 10.15 12.15 1.15 2.15 3.15 4.13 4.45 8.50 2.50 6.50 8.50 4.35 7.05 9.15 11.15 3.40 5.13 6.15 7.15 8.15 9.15 10.15 11.15 6.50 10.50 12.50 4.50
-5.1 | Wayne Junction | . 8.20 10.25 12.25 1.25 2.25 3.25 4.24 4.57 9.03 3.02 7.03 9.00 ~4.45 ~7.15 ~9.25 ~11.25 ~3.50 ~5.23 ~6.25 ~7.25 ~8.25 ~9.25 ~10.25 ~11.25 ~7.03 ~11.03 ~1.03 ~5.03
-10.8 | Jenkintown (Wyncote) | . 8.31 10.36 12.36 1.36 2.37 3.36 - 5.08 9.16 3.15 7.16 9.13 ~4.56 ~7.26 ~9.36 ~11.36 ~4.01 ~5.34 ~6.36 ~7.36 ~8.36 ~9.36 ~10.36 ~11.36 ~7.16 ~11.16 ~1.16 ~5.16
-11.9 | Glenside | 6.16 8.33 10.38 12.38 1.38 2.39 3.38 4.36 5.10 9.18 3.17 7.18 9.15 ~4.58 ~7.28 ~9.38 ~11.38 ~4.03 ~5.36 ~6.38 ~7.38 ~8.38 ~9.38 ~10.38 ~11.38 ~7.18 ~11.18 ~1.18 ~5.18
-13.0 | Ardsley | 6.18 8.36 10.41 12.41 1.41 2.42 3.41 4.39 5.13 9.21 3.20 7.21 9.18 ~5.01 ~7.31 ~9.41 ~11.41 ~4.06 ~5.39 ~6.41 ~7.41 ~8.41 ~9.41 ~10.41 ~11.41 ~7.21 ~11.21 ~1.21 ~5.21
-14.2 | Roslyn | 6.21 8.39 10.44 12.44 1.44 2.45 3.44 4.42 5.16 9.24 3.23 7.24 9.21 ~5.04 ~7.34 ~9.44 ~11.44 ~4.09 ~5.42 ~6.44 ~7.44 ~8.44 ~9.44 ~10.44 ~11.44 ~7.24 ~11.24 ~1.24 ~5.24
-16.2 | Willow Grove | 6.26 8.44 10.49 12.49 1.49 2.50 3.49 4.47 5.21 9.29 3.28 7.29 9.26 ~5.09 ~7.39 ~9.49 ~11.49 ~4.14 ~5.47 ~6.49 ~7.49 ~8.49 ~9.49 ~10.49 ~11.49 ~7.29 ~11.29 ~1.29 ~5.29
-18.6 | Hatboro | 6.31 8.49 10.54 12.54 1.54 2.55 3.54 4.52 5.26 9.34 3.33 7.34 9.31 ~5.14 ~7.44 ~9.54 ~11.54 ~4.19 ~5.52 ~6.54 ~7.54 ~8.54 ~9.54 ~10.54 ~11.54 ~7.34 ~11.34 ~1.34 ~5.34
+0.0 | Philadelphia (Reading Terminal) | . 8.10 10.15 12.15 1.15 2.15 3.15 4.13 4.45 8.50 2.50 6.50 8.50 . . . . 9.15 11.15 5.13 6.15 7.15 8.15 9.15 10.15 6.50 10.50 12.50 4.50
+5.1 | Wayne Junction | . 8.20 10.25 12.25 1.25 2.25 3.25 4.24 4.57 9.03 3.02 7.03 9.00 . . . . ~9.25 ~11.25 ~5.23 ~6.25 ~7.25 ~8.25 ~9.25 ~10.25 ~7.03 ~11.03 ~1.03 ~5.03
+10.8 | Jenkintown (Wyncote) | . 8.31 10.36 12.36 1.36 2.37 3.36 - 5.08 9.16 3.15 7.16 9.13 ~5.08 ~7.26 ~4.01 . ~9.36 ~11.36 ~5.34 ~6.36 ~7.36 ~8.36 ~9.36 ~10.36 ~7.16 ~11.16 ~1.16 ~5.16
+11.9 | Glenside | 6.16 8.33 10.38 12.38 1.38 2.39 3.38 4.36 5.10 9.18 3.17 7.18 9.15 ~5.10 ~7.28 ~4.03 ~11.39 ~9.38 ~11.38 ~5.36 ~6.38 ~7.38 ~8.38 ~9.38 ~10.38 ~7.18 ~11.18 ~1.18 ~5.18
+13.0 | Ardsley | 6.18 8.36 10.41 12.41 1.41 2.42 3.41 4.39 5.13 9.21 3.20 7.21 9.18 ~5.13 ~7.31 ~4.06 ~11.42 ~9.41 ~11.41 ~5.39 ~6.41 ~7.41 ~8.41 ~9.41 ~10.41 ~7.21 ~11.21 ~1.21 ~5.21
+14.2 | Roslyn | 6.21 8.39 10.44 12.44 1.44 2.45 3.44 4.42 5.16 9.24 3.23 7.24 9.21 ~5.16 ~7.34 ~4.09 ~11.45 ~9.44 ~11.44 ~5.42 ~6.44 ~7.44 ~8.44 ~9.44 ~10.44 ~7.24 ~11.24 ~1.24 ~5.24
+16.2 | Willow Grove | 6.26 8.44 10.49 12.49 1.49 2.50 3.49 4.47 5.21 9.29 3.28 7.29 9.26 ~5.21 ~7.39 ~4.14 ~11.50 ~9.49 ~11.49 ~5.47 ~6.49 ~7.49 ~8.49 ~9.49 ~10.49 ~7.29 ~11.29 ~1.29 ~5.29
+18.6 | Hatboro | 6.31 8.49 10.54 12.54 1.54 2.55 3.54 4.52 5.26 9.34 3.33 7.34 9.31 ~5.26 ~7.44 ~4.19 ~11.55 ~9.54 ~11.54 ~5.52 ~6.54 ~7.54 ~8.54 ~9.54 ~10.54 ~7.34 ~11.34 ~1.34 ~5.34
 @table 4nh Hatboro - New Hope
-@cols 283 287 289 291 293 2285 2295 X5.00a X7.00a
+@cols 283 287 289 291 293 2285 2295 X500ax X700ax
 @days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat
 @start 6.35a 9.05a 1.00p 3.57p 5.35p 9.38a 7.38p 5.00a 7.00a
 @section A E
@@ -47,7 +47,7 @@
 16.0 | Ivyland | 4.38 6.22 6.47 8.37 11.40 3.39 5.22 8.13 6.12
 19.0 | Hatboro | 4.45 6.30 6.54 8.45 11.48 3.47 5.30 8.21 6.20
 @table 4s Hatboro - Philadelphia
-@cols 274 226 228 234 240 246 248 250 252 254 2232 2254 T5.30a T5.55a T7.15a T8.00a T10.00a T11.00a T12.59p T2.00p T8.00p T10.04p T11.01p T5.22as T10.34as T12.24ps T2.24ps T4.24ps T8.24ps
+@cols 274 226 228 234 240 246 248 250 252 254 2232 2254 T530ax T555ax T715ax T800ax T1000ax T1100ax T1259px T200px T800px T1004px T1101px T522asx T1034asx T1224psx T224psx T424psx T824psx
 @days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun
 @start 4.47a 6.34a 6.56a 8.59a 12.00p 3.00p 4.01p 4.32p 4.56p 6.09p 8.24a 6.24p 5.30a 5.55a 7.15a 8.00a 10.00a 11.00a 12.59p 2.00p 8.00p 10.04p 11.01p 5.22a 10.34a 12.24p 2.24p 4.24p 8.24p
 @section A E

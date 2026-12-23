@@ -1,0 +1,29 @@
+# Reading Railroad, Official Guide, May 1948: line 15 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=832 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=2836 dir=down days="Mon,Sun" kind=passenger
+#train col=c2 num=1838 dir=down days="Sat" kind=passenger
+#train col=c3 num=844 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=846 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=1846 dir=down days="Sat" kind=passenger
+#train col=c6 num=848 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=833 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=835 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=837 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=841 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=2851 dir=up days="Mon,Sun" kind=passenger
+#train col=c12 num=898 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Philadelphia (Reading Terminal), Pa.|RDG_PHILADELPHIA_READING_TERMINAL_PA",1,E,7.15a,8.54a,11.26a,3.22p,4.22p,4.22p,4.46p,6.35a,7.04a,7.27a,9.55a,7.07p,4.00p
+5.1,"Wayne Junction, Pa.|RDG_WAYNE_JUNCTION_PA",1,E,7.28a,9.07a,11.40a,3.34p,4.34p,4.34p,4.59p,6.19a,6.52a,7.14a,9.42a,6.53p,4.17p
+7.3,"Olney, Pa.|RDG_OLNEY_PA",0,E,7.33a,9.12a,11.46a,3.39p,4.39p,4.39p,5.05p,6.13a,6.47a,7.09a,9.37a,6.48p,4.22p
+9.0,"Lawndale, Pa.|RDG_LAWNDALE_PA",0,E,7.37a,9.16a,11.51a,3.43p,4.42p,4.42p,5.09p,6.09a,6.43a,7.05a,9.33a,6.44p,4.26p
+9.7,"Cheltenham, Pa.|RDG_CHELTENHAM_PA",0,E,7.41a,9.18a,11.53a,3.45p,4.44p,4.44p,5.11p,6.07a,6.41a,7.03a,9.31a,6.42p,4.29p
+11.1,"Fox Chase, Pa.|RDG_FOX_CHASE_PA",1,E,7.47a,9.23a,11.58a,3.50p,4.50p,4.49p,5.16p,6.02a,6.36a,6.59a,9.26a,6.37p,
+14.4,"Huntingdon Valley, Pa.|RDG_HUNTINGDON_VALLEY_PA",0,E,f7.57a,f9.32a,f12.07p,f3.59p,4.56p,f4.58p,f5.25p,f5.53a,6.27a,6.53a,f9.17a,f6.28p,
+15.1,"Bryn Athyn, Pa.|RDG_BRYN_ATHYN_PA",0,E,8.00a,9.34a,12.09p,4.01p,4.58p,5.00p,5.27p,5.51a,6.25a,6.51a,9.15a,6.26p,
+17.1,"Woodmont, Pa.|RDG_WOODMONT_PA",0,E,8.06a,9.39a,12.14p,4.06p,,5.05p,5.32p,5.46a,6.20a,,9.10a,6.21p,
+18.9,"Southampton, Pa.|RDG_SOUTHAMPTON_PA",0,E,8.11a,9.43a,12.18p,4.10p,5.06p,5.09p,5.36p,5.42a,6.16a,6.44a,9.06a,6.17p,
+20.8,"Churchville, Pa.|RDG_CHURCHVILLE_PA",0,E,8.15a,9.47a,12.22p,4.14p,5.10p,5.13p,5.40p,5.38a,6.12a,6.40a,9.02a,6.13p,
+22.4,"Holland, Pa.|RDG_HOLLAND_PA",0,E,f8.18a,f9.50a,f12.25p,4.17p,5.13p,f5.16p,5.43p,f5.35a,6.09a,,f8.59a,f6.10p,
+25.2,"George School, Pa.|RDG_GEORGE_SCHOOL_PA",0,E,8.26a,9.56a,12.31p,4.23p,5.18p,5.22p,5.49p,5.29a,6.03a,6.33a,8.53a,6.04p,
+26.3,"Newtown, Pa.|RDG_NEWTOWN_PA",1,E,8.32a,9.59a,12.34p,4.26p,5.21p,5.25p,5.52p,5.26a,6.00a,6.30a,8.50a,6.01p,

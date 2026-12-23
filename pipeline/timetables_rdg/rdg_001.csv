@@ -1,0 +1,79 @@
+# Reading Railroad, Official Guide, May 1948: line 1 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=91 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=12 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=6 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=6 dir=up days="Sat" kind=passenger
+#train col=c4 num=2006 dir=up days="Sun" kind=passenger
+#train col=c5 num=2006 dir=up days="Mon" kind=passenger
+#train col=c6 num=2012 dir=up days="Sun" kind=passenger
+#train col=c7 num=95 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=2091 dir=down days="Sun" kind=passenger
+#train col=c9 num=2097 dir=down days="Mon,Sun" kind=passenger
+#train col=c10 num=97 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=23 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c12 num=35 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c13 num=37 dir=down days="daily" kind=passenger
+#train col=c14 num=24 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c15 num=90 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c16 num=32 dir=up days="Tue,Wed,Thu,Fri,Sun" kind=passenger
+#train col=c17 num=31 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c18 num=92 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18
+0.0,"Philadelphia (Reading Terminal), Pa.|RDG_PHILADELPHIA_READING_TERMINAL_PA",1,E,6.00a,9.19p,1.00p,1.00p,12.56p,12.56p,9.20p,3.15p,,,,7.30a,4.43p,9.00p,5.34a,7.25a,5.26p,3.41p,
+2.9,"North Broad Street, Pa.|RDG_NORTH_BROAD_STREET_PA",0,E,6.07a,9.10p,12.52p,12.52p,12.48p,12.48p,9.11p,3.22p,,,,7.38a,4.50p,9.07p,5.26a,7.17a,5.17p,3.47p,
+17.2,"Norristown (DeKalb Street), Pa.|RDG_NORRISTOWN_DEKALB_STREET_PA",1,E,6.33a,8.47p,12.29p,12.29p,12.26p,12.26p,8.49p,3.45p,,,,8.00a,5.14p,9.30p,5.04a,6.56a,4.53p,4.24p,
+21.5,"Port Kennedy, Pa.|RDG_PORT_KENNEDY_PA",0,E,,,,,,,,,,,,,,9.37p,,,4.38p,,
+23.7,"Valley Forge, Pa.|RDG_VALLEY_FORGE_PA",0,E,,,,,,,,,,,,,,9.41p,f4.53a,,4.32p,,
+24.9,"Perkiomen Junction, Pa.|RDG_PERKIOMEN_JUNCTION_PA",1,E,,,,,,,,,,,,,,,,,4.28p,,
+27.7,"Phoenixville, Pa.|RDG_PHOENIXVILLE_PA",1,E,6.48a,8.29p,12.13p,12.13p,12.10p,12.10p,8.33p,3.58p,,,,8.15a,5.28p,9.49p,4.46a,6.40a,4.23p,4.38p,
+32.0,"Royersford, Pa.|RDG_ROYERSFORD_PA",1,E,6.55a,8.21p,12.05p,12.05p,12.03p,12.03p,8.25p,4.05p,,,,8.22a,5.35p,9.56p,4.38a,6.32a,4.12p,,
+34.4,"Linfield, Pa.|RDG_LINFIELD_PA",0,E,6.59a,,,,,,,4.09p,,,,,5.39p,10.01p,4.33a,6.28a,4.05p,,
+40.5,"Pottstown, Pa.|RDG_POTTSTOWN_PA",1,E,7.08a,8.08p,11.52a,11.52a,11.51a,11.51a,8.12p,4.21p,,,,8.33a,5.48p,10.11p,4.25a,6.20a,3.55p,,
+42.2,"Stowe, Pa.|RDG_STOWE_PA",0,E,,,,,,,,,,,,,5.51p,,,,3.47p,,
+44.7,"Douglassville, Pa.|RDG_DOUGLASSVILLE_PA",0,E,,,,,,,,,,,,,5.55p,,,,3.42p,,
+47.1,"Monocacy, Pa.|RDG_MONOCACY_PA",0,E,,,,,,,,,,,,,5.59p,,,,3.38p,,
+49.5,"Birdsboro, Pa.|RDG_BIRDSBORO_PA",1,E,7.20a,,11.39a,11.39a,11.39a,11.39a,7.58p,4.34p,,,,8.45a,6.03p,10.24p,4.14a,6.08a,3.34p,,
+52.3,"Lorane, Pa.|RDG_LORANE_PA",0,E,,,,,,,,,,,,,,,,,3.29p,,
+54.4,"Neversink, Pa.|RDG_NEVERSINK_PA",0,E,,,,,,,,,,,,,,,,,3.24p,,
+58.1,"Reading (Franklin Street), Pa.|RDG_READING_FRANKLIN_STREET_PA",1,E,7.34a,7.45p,11.28a,11.28a,11.28a,11.28a,7.46p,4.49p,,,,9.00a,6.17p,10.37p,4.03a,5.56a,3.18p,,
+58.8,"Reading, Pa.|RDG_READING_PA",1,E,ar 7.37a / lv 7.47a,ar 7.35p / lv 7.42p,ar 11.17a / lv 11.25a,ar 11.17a / lv 11.25a,ar 11.17a / lv 11.25a,ar 11.17a / lv 11.25a,ar 7.38p / lv 7.43p,ar 4.52p / lv 5.10p,,,,9.03a,6.20p,10.40p,4.00a,5.53a,3.15p,,
+66.3,"Leesport, Pa.|RDG_LEESPORT_PA",0,E,,,,11.05a,11.05a,11.05a,7.27p,5.21p,,,,,,,,,,,
+67.4,"Dauberville, Pa.|RDG_DAUBERVILLE_PA",0,E,,,,,,,,5.25p,,,,,,,,,,,
+68.6,"Mohrsville, Pa.|RDG_MOHRSVILLE_PA",0,E,,,,,,,,5.28p,,,,,,,,,,,
+70.2,"Shoemakersville, Pa.|RDG_SHOEMAKERSVILLE_PA",0,E,,,,,,,,5.32p,,,,,,,,,,,
+72.8,"Berne, Pa.|RDG_BERNE_PA",0,E,,,,,,,,5.37p,,,,,,,,,,,
+75.3,"Hamburg, Pa.|RDG_HAMBURG_PA",1,E,8.10a,7.10p,10.51a,10.51a,10.51a,10.51a,7.12p,5.42p,,,,,,,,,,,
+78.3,"Port Clinton, Pa.|RDG_PORT_CLINTON_PA",1,E,ar 8.15a / lv 8.17a,ar 6.50p / lv 7.04p,10.37a,10.37a,10.37a,10.37a,6.57p,5.49p,8.08a,6.04p,6.10p,,,,,,,,7.52a
+83.3,"Drehersville, Pa.|RDG_DREHERSVILLE_PA",0,E,,,,,f10.29a,f10.29a,,,,,,,,,,,,,
+88.0,"New Ringgold, Pa.|RDG_NEW_RINGGOLD_PA",0,E,8.33a,6.35p,10.22a,10.22a,10.22a,10.22a,6.42p,,8.26a,,,,,,,,,,
+93.2,"Reynolds, Pa.|RDG_REYNOLDS_PA",0,E,8.42a,f6.25p,10.13a,10.13a,10.13a,10.13a,,,,,,,,,,,,,
+98.4,"Tamaqua, Pa.|RDG_TAMAQUA_PA",1,E,ar 8.52a / lv 8.57a,ar 6.08p / lv 6.15p,ar 10.00a / lv 10.03a,ar 10.00a / lv 10.03a,ar 10.00a / lv 10.03a,ar 10.00a / lv 10.03a,ar 6.22p / lv 6.25p,,ar 8.44a / lv 8.47a,ar 6.36p / lv 6.39p,ar 6.42p / lv 6.45p,,,,,,,,7.20a
+103.0,"Barnesville, Pa.|RDG_BARNESVILLE_PA",0,E,,,9.50a,9.50a,,9.50a,,,,,,,,,,,,,
+103.7,"East Mahanoy Junction, Pa.|RDG_EAST_MAHANOY_JUNCTION_PA",0,E,9.09a,f5.57p,9.49a,9.49a,9.49a,9.49a,f6.11p,,f8.59a,,,,,,,,,,
+107.0,"Buck Mountain, Pa.|RDG_BUCK_MOUNTAIN_PA",0,E,9.18a,,,,,,,,,,,,,,,,,,
+109.2,"Mahanoy City, Pa.|RDG_MAHANOY_CITY_PA",1,E,9.27a,5.44p,9.37a,9.37a,9.37a,9.37a,5.59p,,9.13a,7.04p,7.10p,,,,,,,,
+113.0,"Gilberton, Pa.|RDG_GILBERTON_PA",0,E,9.36a,,9.26a,9.26a,9.26a,9.26a,,,,,,,,,,,,,
+113.9,"Maizeville, Pa.|RDG_MAIZEVILLE_PA",0,E,9.39a,5.32p,9.24a,9.24a,9.24a,9.24a,5.48p,,9.22a,7.13p,7.19p,,,,,,,,
+114.7,"Mahanoy Plane, Pa.|RDG_MAHANOY_PLANE_PA",0,E,9.45a,5.29p,9.20a,9.20a,9.20a,9.20a,5.44p,,9.26a,7.17p,7.23p,,,,,,,,
+116.8,"Girardville, Pa.|RDG_GIRARDVILLE_PA",0,E,9.50a,5.22p,9.14a,9.14a,9.14a,9.14a,5.38p,,9.31a,7.22p,7.28p,,,,,,,,
+119.5,"Ashland, Pa.|RDG_ASHLAND_PA",1,E,9.58a,5.16p,9.08a,9.08a,9.08a,9.08a,5.33p,,9.36a,7.27p,7.33p,,,,,,,,
+121.9,"Gordon, Pa.|RDG_GORDON_PA",0,E,10.03a,5.10p,9.02a,9.02a,9.02a,9.02a,5.27p,,9.41a,7.32p,7.38p,,,,,,,,
+125.9,"Locust Dale, Pa.|RDG_LOCUST_DALE_PA",0,E,,5.01p,,,,,,,,,,,,,,,,,
+127.7,"Locust Summit, Pa.|RDG_LOCUST_SUMMIT_PA",0,E,f10.18a,f4.57p,f8.49a,f8.49a,f8.49a,f8.49a,,,,f7.47p,f7.53p,,,,,,,,
+129.3,"Locust Gap, Pa.|RDG_LOCUST_GAP_PA",0,E,10.22a,4.54p,f8.45a,f8.45a,f8.45a,f8.45a,,,,f7.49p,f7.55p,,,,,,,,
+130.4,"Mt. Carmel Junction, Pa.|RDG_MT_CARMEL_JUNCTION_PA",1,E,10.28a,4.51p,8.41a,8.41a,8.41a,8.41a,5.10p,,10.02a,7.52p,7.58p,,,,,,,,
+134.2,"Excelsior, Pa.|RDG_EXCELSIOR_PA",0,E,f10.35a,,,,f8.34a,f8.34a,,,,,,,,,,,,,
+138.2,"Shamokin, Pa.|RDG_SHAMOKIN_PA",1,E,ar 10.45a / lv 10.55a,ar 4.20p / lv 4.33p,8.25a,8.25a,8.25a,8.25a,4.55p,,10.15a,8.07p,8.13p,,,,,,,,
+143.6,"Paxinos, Pa.|RDG_PAXINOS_PA",0,E,11.04a,,,,,,,,,,,,,,,,,,
+149.7,"Snydertown, Pa.|RDG_SNYDERTOWN_PA",0,E,11.15a,4.03p,,,,,,,,,,,,,,,,,
+156.5,"Sunbury, Pa.|RDG_SUNBURY_PA",1,E,11.30a,3.48p,,,,,,,,,,,,,,,,,
+162.1,"Winfield, Pa.|RDG_WINFIELD_PA",0,E,11.39a,f3.38p,,,,,,,,,,,,,,,,,
+165.9,"Lewisburg, Pa.|RDG_LEWISBURG_PA",1,E,11.46a,3.31p,,,,,,,,,,,,,,,,,
+170.2,"West Milton, Pa.|RDG_WEST_MILTON_PA",1,E,11.55a,3.20p,,,,,,,,,,,,,,,,,
+171.6,"New Columbia, Pa.|RDG_NEW_COLUMBIA_PA",0,E,11.58a,,,,,,,,,,,,,,,,,,
+176.9,"Allenwood, Pa.|RDG_ALLENWOOD_PA",0,E,12.08p,3.07p,,,,,,,,,,,,,,,,,
+181.5,"Montgomery, Pa.|RDG_MONTGOMERY_PA",0,E,12.17p,2.58p,,,,,,,,,,,,,,,,,
+186.4,"Muncy, Pa.|RDG_MUNCY_PA",1,E,12.29p,2.49p,,,,,,,,,,,,,,,,,
+194.7,"Montoursville, Pa.|RDG_MONTOURSVILLE_PA",0,E,12.47p,2.34p,,,,,,,,,,,,,,,,,
+198.8,"Williamsport, Pa.|RDG_WILLIAMSPORT_PA",1,E,12.54p,2.24p,,,,,,,,,,,,,,,,,
+201.5,"Newberry, Pa.|RDG_NEWBERRY_PA",1,E,1.07p,2.08p,,,,,,,,,,,,,,,,,

@@ -1,0 +1,16 @@
+# Reading Railroad, Official Guide, May 1948: line 9 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2109 dir=down days="Mon,Sun" kind=passenger
+#train col=c1 num=114 dir=up days="Tue" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pottsville, Pa.|RDG_POTTSVILLE_PA",1,E,8.50p,3.50a
+5.9,"New Philadelphia, Pa.|RDG_NEW_PHILADELPHIA_PA",0,E,9.02p,
+15.9,"Tamaqua, Pa.|RDG_TAMAQUA_PA",1,E,ar 9.20p / lv 9.28p,ar 3.05a / lv 3.15a
+26.7,"Mahanoy City, Pa.|RDG_MAHANOY_CITY_PA",1,E,9.52p,2.41a
+32.2,"Mahanoy Plane, Pa.|RDG_MAHANOY_PLANE_PA",0,E,10.04p,2.25a
+34.3,"Girardville, Pa.|RDG_GIRARDVILLE_PA",0,E,10.10p,2.19a
+37.0,"Ashland, Pa.|RDG_ASHLAND_PA",1,E,10.15p,2.14a
+39.4,"Gordon, Pa.|RDG_GORDON_PA",0,E,10.20p,2.08a
+45.2,"Locust Summit, Pa.|RDG_LOCUST_SUMMIT_PA",0,E,f10.34p,
+46.8,"Locust Gap, Pa.|RDG_LOCUST_GAP_PA",0,E,10.37p,
+47.9,"Mt. Carmel Junction, Pa.|RDG_MT_CARMEL_JUNCTION_PA",1,E,10.40p,1.50a
+55.7,"Shamokin, Pa.|RDG_SHAMOKIN_PA",1,E,10.55p,1.35a

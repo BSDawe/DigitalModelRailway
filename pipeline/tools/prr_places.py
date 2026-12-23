@@ -2,7 +2,10 @@
 print and the track disagree). Writes timetables_prr/places.json: {base: [[station key, printed name, mile, metres along]], ...} and the points. Used by tools/prr_lines.py. Run: python3 -W ignore tools/prr_places.py [-v]"""
 import csv, glob, json, math, os, re, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [H, os.path.join(H, 'tools')]
-import networkx as nx, prr_track
+import networkx as nx
+SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': tools/rdg_lines.py runs this for the Reading
+if SYS == 'rdg': import rdg_track as prr_track
+else: import prr_track
 from prr_check import load
 from shapely.geometry import LineString
 MI = 1609.344
@@ -22,9 +25,15 @@ CITY = {}
 for r in csv.DictReader(open(os.path.join(H, 'places', 'us', 'us_cities.csv'))): CITY.setdefault(r['CITY'].lower(), []).append((float(r['LONGITUDE']), float(r['LATITUDE']), r['STATE_CODE']))
 def bare(n): return re.sub(r'\s*\(.*?\)', '', re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?(?= |$)', '', n)).replace('Mt.', 'Mount').strip()
 strip = lambda s: re.sub(r' (lv|ar)$', '', s)
-ED = json.load(open(os.path.join(H, 'timetables_prr', 'lines.json')))     # bases: {base: {tables:[...], states, pt:{name:[lon,lat]}, drop:[names]}}
+ED = json.load(open(os.path.join(H, 'timetables_' + SYS, 'lines.json')))
+if SYS != 'prr': PT = {k: tuple(v) for k, v in ED.pop('_pt').items()}
+#     # bases: {base: {tables:[...], states, pt:{name:[lon,lat]}, drop:[names]}}
 def tables():
     T = {}
+    if SYS != 'prr':
+        for f in sorted(glob.glob(os.path.join(H, 'timetables_' + SYS, 'src', '*.txt'))):
+            for t in load(f): T[t['key']] = t
+        return T
     for f in sorted(glob.glob(os.path.join(H, 'timetables_prr', 'src', '*.txt'))):
         for t in load(f): T[t['key']] = t
     for f in sorted(glob.glob(os.path.join(H, 'timetables_prsl', 'src', 'p35[2-6]*.txt'))):         # the Pennsylvania-Reading Seashore Lines
@@ -140,4 +149,4 @@ if __name__ == '__main__':
         try: OUT[b], log = lay(b, T)
         except SystemExit as e: print(e); continue
         print('\n'.join(log))
-    if not only: json.dump(OUT, open(os.path.join(H, 'timetables_prr', 'places.json'), 'w'), separators=(',', ':'), ensure_ascii=False)
+    if not only: json.dump(OUT, open(os.path.join(H, 'timetables_' + SYS, 'places.json'), 'w'), separators=(',', ':'), ensure_ascii=False)

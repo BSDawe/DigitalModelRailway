@@ -1,0 +1,419 @@
+{
+"_pt": {
+"Philadelphia (Reading Terminal)": [
+-75.1592,
+39.9527
+],
+"Philadelphia (24th and Chestnut Streets)": [
+-75.1803,
+39.952
+],
+"North Broad Street": [
+-75.1544,
+39.9923
+],
+"Wayne Junction": [
+-75.158,
+40.0224
+],
+"Jenkintown (Wyncote)": [
+-75.1345,
+40.0927
+],
+"Glenside": [
+-75.1533,
+40.1013
+],
+"Lansdale": [
+-75.2799,
+40.2429
+],
+"Doylestown": [
+-75.13,
+40.306
+],
+"Hatboro": [
+-75.1027,
+40.1763
+],
+"New Hope": [
+-74.955,
+40.369
+],
+"Newtown": [
+-74.93,
+40.227
+],
+"Fox Chase": [
+-75.0829,
+40.0764
+],
+"Olney": [
+-75.122,
+40.034
+],
+"Norristown (DeKalb Street)": [
+-75.3446,
+40.1129
+],
+"Norristown (Elm Street)": [
+-75.345,
+40.1207
+],
+"Chestnut Hill": [
+-75.208,
+40.081
+],
+"Perkiomen Junction": [
+-75.4715,
+40.1165
+],
+"Phoenixville": [
+-75.516,
+40.1345
+],
+"Pottstown": [
+-75.652,
+40.245
+],
+"Birdsboro": [
+-75.805,
+40.265
+],
+"Reading (Franklin Street)": [
+-75.9235,
+40.331
+],
+"Reading": [
+-75.9237,
+40.345
+],
+"Port Clinton": [
+-76.026,
+40.577
+],
+"Auburn": [
+-76.093,
+40.596
+],
+"Pottsville": [
+-76.1935,
+40.6835
+],
+"Tamaqua": [
+-75.97,
+40.797
+],
+"East Mahanoy Junction": [
+-76.042,
+40.812
+],
+"Mahanoy Plane": [
+-76.246,
+40.792
+],
+"Ashland": [
+-76.345,
+40.779
+],
+"Gordon": [
+-76.344,
+40.752
+],
+"Shamokin": [
+-76.56,
+40.7905
+],
+"Sunbury": [
+-76.795,
+40.858
+],
+"West Milton": [
+-76.867,
+41.018
+],
+"Williamsport": [
+-77.001,
+41.237
+],
+"Newberry": [
+-77.053,
+41.234
+],
+"Allentown": [
+-75.459,
+40.5985
+],
+"Topton": [
+-75.701,
+40.503
+],
+"Lebanon": [
+-76.424,
+40.344
+],
+"Harrisburg": [
+-76.877,
+40.263
+],
+"Sinking Spring": [
+-76.027,
+40.322
+],
+"Lancaster Junction": [
+-76.402,
+40.132
+],
+"Lancaster": [
+-76.316,
+40.056
+],
+"Lititz": [
+-76.306,
+40.157
+],
+"Pine Grove": [
+-76.385,
+40.547
+],
+"Lorberry Junction": [
+-76.411,
+40.589
+],
+"Tremont": [
+-76.389,
+40.627
+],
+"Good Spring": [
+-76.486,
+40.623
+],
+"Williams Valley Junction": [
+-76.55,
+40.598
+],
+"Lykens": [
+-76.695,
+40.568
+],
+"Coatesville": [
+-75.822,
+39.995
+],
+"Elverson": [
+-75.832,
+40.157
+],
+"Slatington": [
+-75.604,
+40.751
+],
+"Pennsburg": [
+-75.499,
+40.396
+],
+"Bethlehem": [
+-75.3831,
+40.6143
+],
+"Quakertown": [
+-75.347,
+40.44
+],
+"West Trenton": [
+-74.816,
+40.258
+],
+"Trenton": [
+-74.768,
+40.226
+],
+"Bound Brook": [
+-74.5383,
+40.5605
+],
+"Plainfield": [
+-74.4204,
+40.6184
+],
+"Elizabeth": [
+-74.2156,
+40.6669
+],
+"Jersey City": [
+-74.0354,
+40.7071
+],
+"Frankford": [
+-75.089,
+40.014
+]
+},
+"001": {
+"tables": [
+"1e",
+"1es",
+"1w",
+"1ws"
+],
+"drop": [
+"New York (Liberty Street)",
+"Philadelphia (24th and Chestnut Streets)"
+],
+"states": "PA NJ"
+},
+"01b": {
+"tables": [
+"1be",
+"1bw"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "PA NJ"
+},
+"01t": {
+"tables": [
+"1eb",
+"1wb"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "PA NJ"
+},
+"002": {
+"tables": [
+"2w",
+"2e"
+],
+"states": "PA"
+},
+"003": {
+"tables": [
+"3n",
+"3s"
+],
+"states": "PA"
+},
+"004": {
+"tables": [
+"4n",
+"4s"
+],
+"states": "PA"
+},
+"04h": {
+"tables": [
+"4nh",
+"4sh"
+],
+"states": "PA"
+},
+"005": {
+"tables": [
+"5n",
+"5s"
+],
+"states": "PA"
+},
+"006": {
+"tables": [
+"6n",
+"6s",
+"6ns",
+"6ss"
+],
+"states": "PA"
+},
+"007": {
+"tables": [
+"7n",
+"7s"
+],
+"states": "PA"
+},
+"008": {
+"tables": [
+"8w",
+"8e"
+],
+"states": "PA"
+},
+"009": {
+"tables": [
+"9w",
+"9e"
+],
+"states": "PA",
+"pt": {
+"Reading": [
+-75.9262,
+40.3457
+]
+},
+"nocity": 1
+},
+"010": {
+"tables": [
+"10s",
+"10n"
+],
+"states": "PA"
+},
+"011": {
+"tables": [
+"11n",
+"11s"
+],
+"states": "PA",
+"pt": {
+"Lebanon": [
+-76.446,
+40.342
+]
+}
+},
+"013": {
+"tables": [
+"13w",
+"13e"
+],
+"states": "PA"
+},
+"13p": {
+"tables": [
+"13pw",
+"13pe"
+],
+"states": "PA"
+},
+"017": {
+"tables": [
+"17n",
+"17s"
+],
+"states": "PA"
+},
+"018": {
+"tables": [
+"18n",
+"18s"
+],
+"states": "PA"
+},
+"019": {
+"tables": [
+"19n",
+"19s"
+],
+"states": "PA",
+"nocity": 1
+},
+"021": {
+"tables": [
+"21s"
+],
+"states": "PA"
+}
+}

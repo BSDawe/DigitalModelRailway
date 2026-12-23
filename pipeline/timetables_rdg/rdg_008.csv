@@ -1,0 +1,25 @@
+# Reading Railroad, Official Guide, May 1948: line 8 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2041 dir=down days="Mon,Sun" kind=passenger
+#train col=c1 num=49 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=40 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=2048 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Philadelphia (Reading Terminal), Pa.|RDG_PHILADELPHIA_READING_TERMINAL_PA",1,E,8.10a,4.28p,7.13a,8.45p
+2.9,"North Broad Street, Pa.|RDG_NORTH_BROAD_STREET_PA",0,E,8.17a,4.35p,7.03a,8.37p
+17.2,"Norristown (DeKalb Street), Pa.|RDG_NORRISTOWN_DEKALB_STREET_PA",1,E,8.54a,5.04p,6.36a,8.00p
+21.5,"Port Kennedy, Pa.|RDG_PORT_KENNEDY_PA",0,E,,5.11p,,
+23.7,"Valley Forge, Pa.|RDG_VALLEY_FORGE_PA",0,E,9.04a,5.15p,6.25a,7.49p
+24.9,"Perkiomen Junction, Pa.|RDG_PERKIOMEN_JUNCTION_PA",1,E,ar 9.07a / lv 9.08a,5.18p,6.22a,7.45p
+30.9,"Collegeville, Pa.|RDG_COLLEGEVILLE_PA",1,E,9.21a,5.31p,6.01a,7.31p
+32.5,"Rahns, Pa.|RDG_RAHNS_PA",0,E,9.24a,5.35p,5.49a,7.26p
+33.7,"Graterford, Pa.|RDG_GRATERFORD_PA",0,E,9.27a,5.38p,5.46a,7.23p
+36.0,"Schwenksville, Pa.|RDG_SCHWENKSVILLE_PA",0,E,9.31a,5.43p,5.41a,7.18p
+36.8,"Zieglersville, Pa.|RDG_ZIEGLERSVILLE_PA",0,E,9.34a,5.45p,5.37a,7.14p
+39.0,"Salford, Pa.|RDG_SALFORD_PA",0,E,9.40a,5.53p,5.32a,7.07p
+41.9,"Perkiomenville, Pa.|RDG_PERKIOMENVILLE_PA",0,E,9.46a,6.01p,5.24a,6.59p
+43.1,"Green Lane, Pa.|RDG_GREEN_LANE_PA",0,E,9.52a,6.05p,5.21a,6.55p
+48.0,"Pennsburg, Pa.|RDG_PENNSBURG_PA",1,E,10.04a,6.17p,5.10a,6.44p
+48.6,"East Greenville, Pa.|RDG_EAST_GREENVILLE_PA",1,E,10.06a,6.20p,5.06a,6.40p
+53.7,"Hosensack, Pa.|RDG_HOSENSACK_PA",0,E,f10.18a,f6.32p,f4.56a,f6.30p
+61.7,"Emmaus, Pa.|RDG_EMMAUS_PA~U",0,E,10.34a,6.51p,4.37a,6.13p
+67.4,"Allentown, Pa.|RDG_ALLENTOWN_PA",1,E,10.46a,7.06p,4.25a,6.00p

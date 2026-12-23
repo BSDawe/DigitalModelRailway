@@ -5084,3 +5084,9 @@ Three pieces of track at Pittsburgh from Brendan (Mississippi Rails, Pennsylvani
 ## Version 483
 
 Englewood Union Station, Chicago, at Brendan's point (41 46 46.92 N, 87 37 36.84 W; 23 Dec 2026), where the New York Central and the Pennsylvania meet; each railway's trains stop on their own track beside it. It had stood about 300 m to the north-west (Pennsylvania) and 370 m north (New York Central). South Chicago (both railways) and the Pennsylvania's Whiting and Indiana Harbor, placed by printed miles, moved a little with it. The Wabash's own 63d Street station is unchanged. No. 710 stays on Monday 5 July (Brendan).
+
+## Version 484
+
+The Reading (Brendan's images of pages 357 - 371 and his KMZ, 22 - 23 Dec 2026): 544 trains on 20 lines, 301 stations, all of Tables 1 - 19 and 21; green #3a8a2e. New York - Philadelphia by West Trenton, Philadelphia - Reading - Pottsville, Shamokin - Williamsport, Allentown - Harrisburg, Bethlehem, Newtown, New Hope, Lancaster, Coatesville, Slatington, the Perkiomen Branch, Lebanon - Lykens (Saturdays) and the electric suburban lines (356 motor trains). The B. & O.'s sixteen trains Communipaw - Wayne Junction - 24th and Chestnut Streets, in the B. & O.'s blue, by the Cheltenham cut-off and Brendan's trace.
+Monday July 5 has the Sunday and holiday trains (the Guide names Independence Day 'or days celebrated as such').
+Bound Brook - Communipaw, the Central R.R. of N.J., is a dashed estimate until its track comes. Notes on what is estimated: TODO, The Reading. The Pottstown - Barto mixed trains do not run in the week.

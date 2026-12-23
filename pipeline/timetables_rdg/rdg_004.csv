@@ -1,0 +1,48 @@
+# Reading Railroad, Official Guide, May 1948: line 4 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=193 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=193 dir=down days="Mon,Sun" kind=passenger
+#train col=c3 num=195 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=199 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=199 dir=down days="Mon" kind=passenger
+#train col=c6 num=199 dir=down days="Sun" kind=passenger
+#train col=c7 num=190 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=192 dir=up days="daily" kind=passenger
+#train col=c9 num=194 dir=up days="daily" kind=passenger
+#train col=c10 num=112 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=2191 dir=down days="Mon,Sun" kind=passenger
+#train col=c12 num=2112 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Allentown, Pa.|RDG_ALLENTOWN_PA",1,E,4.15a,10.26a,10.26a,3.30p,6.40p,6.40p,6.40p,7.15a,9.15a,6.04p,7.31p,,
+5.7,"Emmaus, Pa.|RDG_EMMAUS_PA",0,E,4.26a,,,3.41p,,,,6.58a,,,7.15p,,
+9.2,"Macungie, Pa.|RDG_MACUNGIE_PA",0,E,4.31a,,,3.47p,,,,6.50a,,,7.07p,,
+11.8,"Alburtis, Pa.|RDG_ALBURTIS_PA",0,E,4.36a,,,3.52p,,,,6.45a,,,7.01p,,
+14.3,"Shamrock, Pa.|RDG_SHAMROCK_PA",0,E,f4.40a,,,3.56p,,,,6.40a,,,f6.57p,,
+15.3,"Mertztown, Pa.|RDG_MERTZTOWN_PA",0,E,4.43a,,,3.59p,,,,6.37a,,,6.55p,,
+16.1,"Hancock, Pa.|RDG_HANCOCK_PA",0,E,f4.45a,,,f4.01p,,,,6.34a,,,,,
+17.1,"Topton, Pa.|RDG_TOPTON_PA",1,E,4.48a,10.53a,10.53a,4.05p,,,,6.32a,,5.39p,6.51p,,
+19.7,"Bowers, Pa.|RDG_BOWERS_PA",0,E,4.53a,,,4.09p,,,,6.27a,,,f6.46p,,
+20.7,"Lyons, Pa.|RDG_LYONS_PA",0,E,4.56a,,,4.12p,,,,6.24a,,,6.44p,,
+24.5,"Fleetwood, Pa.|RDG_FLEETWOOD_PA",0,E,5.02a,,,4.19p,,,,6.17a,,5.28p,6.37p,,
+28.0,"Blandon, Pa.|RDG_BLANDON_PA",0,E,5.09a,,,4.24p,,,,6.11a,,,6.31p,,
+30.9,"Temple, Pa.|RDG_TEMPLE_PA",0,E,5.14a,,,4.31p,,,,6.05a,,,6.26p,,
+35.8,"Reading, Pa.|RDG_READING_PA~U",1,E,ar 5.25a / lv 5.40a,ar 11.16a / lv 11.26a,ar 11.16a / lv 11.26a,ar 4.42p / lv 5.07p,ar 7.28p / lv 7.49p,ar 7.28p / lv 7.49p,ar 7.28p / lv 7.49p,ar 5.30a / lv 5.56a,ar 8.21a / lv 8.31a,ar 5.07p / lv 5.12p,ar 6.03p / lv 6.18p,7.45a,7.18p
+37.6,"Wyomissing, Pa.|RDG_WYOMISSING_PA",0,E,,,,f5.10p,,,,5.25a,,,f5.58p,f7.50a,f7.12p
+41.5,"Sinking Spring, Pa.|RDG_SINKING_SPRING_PA",0,E,5.50a,,,5.17p,,,,5.17a,,,5.52p,7.55a,7.04p
+44.4,"Wernersville, Pa.|RDG_WERNERSVILLE_PA",0,E,5.55a,11.38a,11.38a,5.22p,8.02p,8.02p,8.02p,5.10a,8.08a,4.53p,5.47p,8.01a,6.59p
+45.6,"South Mountain, Pa.|RDG_SOUTH_MOUNTAIN_PA",0,E,f5.58a,,,,,,,f5.06a,,,,f8.04a,
+47.8,"Robesonia, Pa.|RDG_ROBESONIA_PA",0,E,6.02a,,,5.28p,,,,5.00a,,,5.41p,8.08a,6.52p
+50.2,"Womelsdorf, Pa.|RDG_WOMELSDORF_PA",0,E,6.07a,,,5.33p,,,8.10p,4.54a,,,5.35p,8.12a,6.46p
+52.6,"Sheridan, Pa.|RDG_SHERIDAN_PA",0,E,6.12a,,,5.38p,,,,4.48a,,,5.31p,8.16a,6.41p
+54.4,"Richland, Pa.|RDG_RICHLAND_PA",0,E,6.17a,,11.51a,5.43p,,8.15p,8.15p,4.42a,,,5.25p,8.21a,6.37p
+56.9,"Myerstown, Pa.|RDG_MYERSTOWN_PA",0,E,6.23a,11.54a,11.54a,5.48p,8.19p,8.19p,8.19p,4.36a,7.50a,,5.20p,8.25a,6.32p
+61.5,"Avon, Pa.|RDG_AVON_PA",0,E,,,,,,,,4.27a,,,,f8.32a,
+63.5,"Lebanon, Pa.|RDG_LEBANON_PA",1,E,6.39a,12.05p,12.05p,6.05p,8.31p,8.31p,8.31p,4.22a,7.41a,4.26p,5.09p,8.39a,6.21p
+66.3,"Cleona, Pa.|RDG_CLEONA_PA",0,E,,,,,,,,f4.08a,,,,,
+68.3,"Annville, Pa.|RDG_ANNVILLE_PA",0,E,6.48a,,,6.14p,8.38p,8.38p,8.38p,4.05a,,,4.55p,8.47a,6.11p
+73.1,"Palmyra, Pa.|RDG_PALMYRA_PA",0,E,6.57a,,,6.22p,8.45p,8.45p,8.45p,3.57a,,,4.47p,8.54a,6.04p
+76.5,"Hershey, Pa.|RDG_HERSHEY_PA",1,E,7.03a,12.24p,12.24p,6.29p,8.50p,8.50p,8.50p,3.50a,7.23a,4.08p,4.41p,8.59a,5.58p
+77.4,"Swatara, Pa.|RDG_SWATARA_PA",0,E,,,,,,,,,,,,f9.01a,
+80.0,"Hummelstown, Pa.|RDG_HUMMELSTOWN_PA",0,E,7.12a,,,6.35p,,,,3.42a,,,4.33p,9.05a,5.52p
+83.7,"Rutherford, Pa.|RDG_RUTHERFORD_PA",0,E,,,,,,,,3.35a,,,4.26p,,5.45p
+89.2,"Harrisburg, Pa.|RDG_HARRISBURG_PA",1,E,7.35a,12.45p,12.45p,6.57p,9.14p,9.14p,9.14p,3.25a,7.05a,3.50p,4.15p,9.20a,5.35p

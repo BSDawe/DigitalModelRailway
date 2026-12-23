@@ -1,0 +1,68 @@
+# Reading Railroad, Official Guide, May 1948: line 5 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=469 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c1 num=471 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c2 num=473 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c3 num=475 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c4 num=479 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c5 num=481 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c6 num=483 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c7 num=485 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c8 num=487 dir=down days="daily" kind=motor
+#train col=c9 num=466 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c10 num=472 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c11 num=474 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c12 num=476 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c13 num=478 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c14 num=480 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c15 num=482 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c16 num=484 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c17 num=488 dir=up days="daily" kind=motor
+#train col=c18 num=2471 dir=down days="Mon,Sun" kind=motor
+#train col=c19 num=2475 dir=down days="Mon,Sun" kind=motor
+#train col=c20 num=2485 dir=down days="Mon,Sun" kind=motor
+#train col=c21 num=2470 dir=up days="Mon,Sun" kind=motor
+#train col=c22 num=2478 dir=up days="Mon,Sun" kind=motor
+#train col=c23 num=2482 dir=up days="Mon,Sun" kind=motor
+#train col=c24 num=493 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c25 num=1495 dir=down days="Sat" kind=motor
+#train col=c26 num=499 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c27 num=490 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c28 num=498 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c29 num=2493 dir=down days="Mon,Sun" kind=motor
+#train col=c30 num=2495 dir=down days="Mon,Sun" kind=motor
+#train col=c31 num=2497 dir=down days="Mon,Sun" kind=motor
+#train col=c32 num=2499 dir=down days="Mon,Sun" kind=motor
+#train col=c33 num=2492 dir=up days="Mon,Sun" kind=motor
+#train col=c34 num=2494 dir=up days="Mon,Sun" kind=motor
+#train col=c35 num=2496 dir=up days="Mon,Sun" kind=motor
+#train col=c36 num=2498 dir=up days="Mon,Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36
+0.0,"Philadelphia (Reading Terminal), Pa.|RDG_PHILADELPHIA_READING_TERMINAL_PA",1,E,6.50a,8.50a,12.25p,1.50p,4.10p,4.25p,5.20p,8.25p,11.15p,5.33a,7.06a,7.32a,7.47a,8.32a,9.31a,12.31p,4.30p,11.45p,8.25a,1.25p,8.25p,6.36a,8.35a,12.33p,,,,,,,,,,,,,
+0.8,"Spring Garden Street, Pa.|RDG_SPRING_GARDEN_STREET_PA",0,E,,,,,,4.27p,,,,5.30a,,7.29a,,8.29a,,,,,,,,,,,,,,,,,,,,,,,
+1.8,"Columbia Avenue, Pa.|RDG_COLUMBIA_AVENUE_PA",0,E,,8.54a,,,4.15p,4.30p,,,,5.27a,,7.26a,,8.26a,,,,,,,,,,,,,,,,,,,,,,,
+2.9,"North Broad Street, Pa.|RDG_NORTH_BROAD_STREET_PA",0,E,6.55a,8.56a,12.30p,1.56p,4.18p,4.33p,5.26p,8.30p,11.20p,5.25a,6.59a,7.24a,7.41a,8.24a,9.25a,12.25p,4.24p,11.39p,8.30a,1.30p,8.30p,6.30a,8.29a,12.27p,,,,,,,,,,,,,
+4.0,"Tioga, Pa.|RDG_TIOGA_PA",0,E,6.57a,8.59a,,1.59p,,,,,,,,,,,,,,11.37p,,,,,,,,,,,,,,,,,,,
+5.1,"Wayne Junction, Pa.|RDG_WAYNE_JUNCTION_PA",1,E,7.01a,9.02a,12.35p,2.02p,4.22p,4.37p,5.30p,8.35p,11.25p,5.20a,6.55a,7.20a,7.37a,8.20a,9.21a,12.21p,4.20p,11.34p,8.35a,1.35p,8.35p,6.25a,8.25a,12.23p,,,,,,,,,,,,,
+5.9,"Logan, Pa.|RDG_LOGAN_PA",0,E,7.03a,9.04a,,2.04p,,,,,,,,,,,,,,11.32p,8.37a,1.37p,8.37p,6.23a,8.23a,12.21p,,,,,,,,,,,,,
+6.7,"Tabor, Pa.|RDG_TABOR_PA",0,E,7.05a,9.06a,,2.06p,,,,,,,,,,,,,,11.30p,8.39a,1.39p,8.39p,6.21a,8.21a,12.19p,,,,,,,,,,,,,
+7.3,"Fern Rock, Pa.|RDG_FERN_ROCK_PA",0,E,7.07a,9.08a,,2.08p,,,,,,,,,,,,,,11.28p,8.41a,1.41p,8.41p,6.19a,8.19a,12.17p,,,,,,,,,,,,,
+8.4,"Oak Lane, Pa.|RDG_OAK_LANE_PA",0,E,7.09a,9.10a,,2.10p,,,,,11.30p,,,,,,,,,11.26p,8.43a,1.43p,8.43p,6.17a,8.17a,12.15p,,,,,,,,,,,,,
+9.2,"Elkins Park, Pa.|RDG_ELKINS_PARK_PA",0,E,7.11a,9.12a,,2.12p,,,5.37p,8.41p,,5.14a,,7.13a,,,,,,11.24p,8.45a,1.45p,8.45p,6.15a,8.15a,12.13p,,,,,,,,,,,,,
+10.8,"Jenkintown (Wyncote), Pa.|RDG_JENKINTOWN_WYNCOTE_PA",1,E,7.14a,9.15a,12.44p,2.15p,4.31p,,5.40p,8.44p,11.35p,5.11a,6.46a,7.10a,,8.11a,9.12a,12.12p,4.11p,11.21p,8.48a,1.48p,8.48p,6.12a,8.12a,12.10p,,,,,,,,,,,,,
+11.9,"Glenside, Pa.|RDG_GLENSIDE_PA",0,E,7.16a,9.17a,12.46p,2.17p,4.34p,4.47p,5.43p,8.46p,11.38p,5.08a,6.43a,,7.26a,8.09a,9.09a,12.09p,4.09p,11.18p,8.50a,1.50p,8.50p,6.09a,8.09a,12.07p,,,,,,,,,,,,,
+13.0,"North Hills, Pa.|RDG_NORTH_HILLS_PA",0,E,7.18a,9.19a,12.48p,2.19p,4.36p,4.49p,5.45p,8.48p,11.40p,5.06a,6.40a,7.06a,7.24a,8.07a,9.07a,12.07p,4.07p,11.16p,8.52a,1.52p,8.52p,6.07a,8.07a,12.05p,,,,,,,,,,,,,
+13.9,"Oreland, Pa.|RDG_ORELAND_PA",0,E,7.20a,9.21a,12.50p,2.21p,4.37p,4.51p,5.47p,8.50p,11.42p,5.04a,6.37a,7.03a,7.22a,8.05a,9.05a,12.05p,4.05p,11.14p,8.54a,1.54p,8.54p,6.05a,8.05a,12.03p,,,,,,,,,,,,,
+14.8,"Fellwick, Pa.|RDG_FELLWICK_PA",0,E,f7.22a,f9.22a,f12.52p,f2.23p,,4.53p,f5.49p,f8.52p,f11.44p,f5.02a,6.34a,,,f8.03a,f9.03a,f12.03p,f4.03p,f11.12p,f8.56a,f1.56p,f8.56p,f6.03a,f8.03a,f12.01p,,,,,,,,,,,,,
+15.9,"Fort Washington, Pa.|RDG_FORT_WASHINGTON_PA",0,E,7.23a,9.24a,12.54p,2.25p,4.41p,4.55p,5.51p,8.54p,11.46p,5.00a,6.32a,7.00a,7.19a,8.01a,9.01a,12.01p,4.01p,11.10p,8.58a,1.58p,8.58p,6.01a,8.01a,11.59a,,,,,,,,,,,,,
+17.3,"Ambler, Pa.|RDG_AMBLER_PA",1,E,7.25a,9.26a,12.56p,2.27p,4.43p,4.58p,5.53p,8.57p,11.49p,4.57a,6.29a,6.57a,7.16a,7.58a,8.58a,11.58a,3.58p,11.07p,9.00a,2.00p,9.00p,5.58a,7.58a,11.56a,,,,,,,,,,,,,
+18.8,"Penllyn, Pa.|RDG_PENLLYN_PA",0,E,7.28a,9.29a,12.59p,2.30p,4.46p,5.01p,5.56p,9.00p,11.52p,4.55a,6.27a,6.55a,7.14a,7.56a,8.56a,11.56a,3.56p,11.05p,9.03a,2.03p,9.03p,5.56a,7.56a,11.54a,,,,,,,,,,,,,
+20.0,"Gwynedd Valley, Pa.|RDG_GWYNEDD_VALLEY_PA",0,E,7.30a,9.31a,1.01p,2.32p,4.48p,5.03p,5.58p,9.02p,11.54p,4.53a,6.25a,6.53a,7.12a,7.54a,8.54a,11.54a,3.54p,11.03p,9.05a,2.05p,9.05p,5.54a,7.54a,11.52a,,,,,,,,,,,,,
+22.4,"North Wales, Pa.|RDG_NORTH_WALES_PA",1,E,7.34a,9.35a,1.05p,2.36p,4.52p,5.07p,6.02p,9.07p,11.58p,4.49a,6.21a,6.49a,7.08a,7.50a,8.50a,11.50a,3.50p,10.59p,9.09a,2.09p,9.09p,5.50a,7.50a,11.48a,,,,,,,,,,,,,
+23.5,"Pennbrook, Pa.|RDG_PENNBROOK_PA",0,E,f7.36a,f9.37a,,f2.38p,,,,f9.09p,f12.00a,f4.46a,,f6.46a,,,,,3.48p,f10.57p,,,,f5.48a,f7.48a,f11.46a,,,,,,,,,,,,,
+24.4,"Lansdale, Pa.|RDG_LANSDALE_PA",1,E,ar 7.38a / lv 7.49a,9.39a,1.09p,2.40p,ar 4.56p / lv 5.01p,ar 5.11p / lv 5.16p,6.06p,9.12p,ar 12.03a / lv 12.05a,4.44a,ar 6.12a / lv 6.16a,ar 6.39a / lv 6.43a,ar 6.59a / lv 7.03a,7.45a,8.45a,11.45a,ar 3.40p / lv 3.45p,10.54p,9.13a,2.13p,9.13p,5.45a,7.45a,11.43a,6.15a,12.20p,4.28p,5.05a,6.05p,11.18a,5.25p,7.18p,8.45p,10.40a,4.40p,7.00p,8.40p
+25.9,"Fortuna, Pa.|RDG_FORTUNA_PA",0,E,f7.52a,f9.42a,f1.12p,f2.44p,5.04p,5.19p,f6.09p,f9.15p,f12.08a,4.40a,6.08a,6.36a,6.56a,f7.41a,f8.41a,f11.41a,3.36p,f10.50p,f9.16a,f2.16p,f9.16p,f5.41a,f7.41a,f11.39a,f6.19a,f12.23p,f4.31p,f5.02a,f6.02p,11.21a,5.28p,7.21p,8.48p,10.35a,4.35p,6.55p,8.35p
+26.8,"Colmar, Pa.|RDG_COLMAR_PA",0,E,7.54a,9.44a,1.14p,2.46p,5.06p,5.21p,6.11p,9.17p,12.11a,4.38a,6.06a,6.34a,6.54a,7.39a,8.39a,11.39a,3.34p,10.48p,9.18a,2.18p,9.18p,5.39a,7.39a,11.37a,6.21a,12.25p,4.33p,5.00a,6.00p,11.24a,5.31p,7.24p,8.51p,10.33a,4.33p,6.53p,8.33p
+29.7,"Chalfont, Pa.|RDG_CHALFONT_PA",0,E,7.58a,9.48a,1.18p,2.51p,5.10p,5.25p,6.15p,9.22p,12.15a,4.34a,6.02a,6.30a,6.50a,7.35a,8.35a,11.35a,3.30p,10.44p,9.22a,2.22p,9.22p,5.35a,7.35a,11.33a,6.25a,12.29p,4.38p,4.56a,5.55p,11.28a,5.35p,7.28p,8.55p,10.29a,4.29p,6.49p,8.29p
+31.4,"New Britain, Pa.|RDG_NEW_BRITAIN_PA",0,E,8.01a,9.51a,1.22p,2.54p,5.13p,5.28p,6.18p,9.25p,12.18a,4.31a,5.59a,6.25a,6.47a,7.32a,8.32a,11.32a,3.27p,10.41p,9.25a,2.25p,9.25p,5.32a,7.32a,11.30a,6.30a,12.32p,4.41p,4.53a,5.50p,11.34a,5.39p,7.32p,8.59p,10.25a,4.25p,6.45p,8.25p
+32.7,"Farm School, Pa.|RDG_FARM_SCHOOL_PA",0,E,f8.03a,f9.53a,f1.25p,f2.56p,5.15p,f5.30p,f6.20p,f9.27p,f12.20a,f4.29a,5.57a,f6.23a,f6.45a,f7.30a,f8.30a,f11.30a,f3.25p,f10.39p,f9.27a,f2.27p,f9.27p,f5.30a,f7.30a,f11.28a,f6.32a,f12.34p,f4.43p,f4.51a,f5.48p,11.37a,5.42p,7.35p,9.02p,10.23a,4.23p,6.43p,8.23p
+34.4,"Doylestown, Pa.|RDG_DOYLESTOWN_PA",1,E,8.06a,9.56a,1.29p,3.00p,5.18p,5.33p,6.23p,9.30p,12.23a,4.26a,5.54a,6.20a,6.42a,7.27a,8.27a,11.27a,3.22p,10.36p,9.30a,2.30p,9.30p,5.27a,7.27a,11.25a,6.35a,12.37p,4.46p,4.48a,5.45p,11.40a,5.45p,7.38p,9.05p,10.20a,4.20p,6.40p,8.20p
