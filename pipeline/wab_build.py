@@ -50,7 +50,7 @@ def place(rail, name):
     if name in P: return (*P[name], 'hand', 900)
     n, s = name.rsplit(', ', 1); c = CITY.get((n.replace('Mt.', 'Mount'), AB[s]))
     if (rail, name) in BIG and c and min(l.distance(Point(_T.transform(*c))) for l in _TK[rail]) < 1100: return (*c, 'hand', 1200)
-PP = {'Fort Wayne, Ind.': None, 'Warsaw, Ind.': (-85.8530, 41.2385), 'Plymouth, Ind.': (-86.3097, 41.3436), 'Valparaiso, Ind.': (-87.0611, 41.4731), 'Gary, Ind.': (-87.3366, 41.58109), 'Englewood (63d Street), Ill.': (-87.628146, 41.782933), 'Chicago, Ill.': (-87.638975, 41.878747)}
+PP = {'Fort Wayne, Ind.': None, 'Warsaw, Ind.': (-85.8530, 41.2385), 'Plymouth, Ind.': (-86.3097, 41.3436), 'Valparaiso, Ind.': (-87.0611, 41.4731), 'Gary, Ind.': (-87.3366, 41.58109), 'Englewood (63d Street), Ill.': (-87.6269, 41.7797), 'Chicago, Ill.': (-87.638975, 41.878747)}
 PP['Fort Wayne, Ind.'] = (-85.136296, 41.071333)
 GP = {'Fort Wayne, Ind.': 'WAB_FORT_WAYNE_IN', 'Englewood (63d Street), Ill.': 'NYC_ENGLEWOOD_ILL', 'Chicago, Ill.': 'GN_CHICAGO_IL'}
 ab_lines.EXT_PLACE['prr'] = lambda name, own=None: (*PP[name], 'hand', 900)

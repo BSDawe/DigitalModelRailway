@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 482). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 483). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -444,6 +444,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 483: Englewood Union Station, Chicago, at Brendan's point.
 - 482: the Huntingdon & Broad Top Mountain; the Brilliant Cut-off's west leg, Oil City and Apollo trains by East Liberty.
 - 481: junction stations moved off the branches (Frankford Junction and eight others); expresses no longer dip to 30th Street.
 - 480: the Pennsylvania corrected: expresses from New York, 30th Street's two levels, main-line routing, Buffalo Central Terminal, Millville electric.
@@ -529,7 +530,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).
 - 390: the NYC electric-zone trains keep their labels (no "Electric train"); only drawn as motor trains.
 - 389: NYC electric-zone trains as EMUs; the same train in several NYC tables drawn once (St. Louis 12 / 212).
-- 388: train origins and destinations always shown as the city (Brendan).
 
 ## After each version
 

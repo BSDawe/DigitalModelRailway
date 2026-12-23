@@ -5080,3 +5080,7 @@ Left as real reversals, the printed miles agreeing with the station: Logansport,
 
 The Huntingdon & Broad Top Mountain Railroad (Brendan's track and Official Guide table of April 25, 1948): Huntingdon - Saxton - Mt. Dallas, eight trains with every stop, steel blue (Claude's pick). Nos. 2, 22, 3 and 23 go through to and from Bedford as the Pennsylvania's 776, 780, 777 and 779, joined at Mt. Dallas; the straight estimate is gone.
 Three pieces of track at Pittsburgh from Brendan (Mississippi Rails, Pennsylvania state file): the west leg of the Brilliant Cut-off at East Liberty and its curves to the Allegheny Valley line and to the Aspinwall side. The Oil City and Apollo trains (Tables 135 and 141) now run by the main line through Shadyside, Roup and East Liberty and over the cut-off, no longer along the river.
+
+## Version 483
+
+Englewood Union Station, Chicago, at Brendan's point (41 46 46.92 N, 87 37 36.84 W; 23 Dec 2026), where the New York Central and the Pennsylvania meet; each railway's trains stop on their own track beside it. It had stood about 300 m to the north-west (Pennsylvania) and 370 m north (New York Central). South Chicago (both railways) and the Pennsylvania's Whiting and Indiana Harbor, placed by printed miles, moved a little with it. The Wabash's own 63d Street station is unchanged. No. 710 stays on Monday 5 July (Brendan).
