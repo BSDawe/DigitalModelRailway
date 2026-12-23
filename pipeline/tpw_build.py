@@ -1,6 +1,6 @@
 """Toledo, Peoria & Western (Brendan, 22 Dec 2026): Official Guide, May 1948 (table dated September 1942), transcribed in tools/tpw_gbw_gen.py (timetables_tpw/*.csv): Effner - Peoria Yard, Peoria - La Harpe - Keokuk,
-Hamilton - Warsaw; all mixed trains. Track: Brendan's Mississippi Rails KMZ (traces/tpw/tpw.geojson); Peoria - Hollis over the Peoria & Pekin Union by trackage rights (a terminal railway: own union); Hamilton - Keokuk, over the Mississippi bridge,
-is not in the file: dashed. Stations: PT, the rest by printed miles. Central standard time, on the Pacific clock."""
+Hamilton - Warsaw; all mixed trains. Track: Brendan's Mississippi Rails KMZ (traces/tpw/tpw.geojson); Peoria - Hollis over the Peoria & Pekin Union by trackage rights (a terminal railway: own union); Hamilton - Keokuk, over the Mississippi
+bridge, from the Wabash KMZ (Meredosia - Keokuk). Stations: PT, the rest by printed miles. Central standard time, on the Pacific clock."""
 import csv, json, os, re
 from pyproj import Transformer
 import ab_lines
@@ -13,7 +13,7 @@ ab_lines.TZ_SHIFT['C'] = -7200
 ab_lines.RAILS['tpw'] = dict(kind='TW', label='Toledo, Peoria & Western', own='tpw', agency='TPW', color='2A6F97', pfx='TPW')
 F = [(f['geometry']['coordinates'], f['properties']['own']) for f in json.load(open(os.path.join(HERE, 'traces', 'tpw', 'tpw.geojson')))['features']]
 PT = {'Effner': (-87.5281, 40.7703), 'Gilman': (-87.9971, 40.7666), 'Chenoa': (-88.72185, 40.7446), 'El Paso': (-89.0120, 40.7389), 'Peoria Yard': (-89.54297, 40.669983), 'Peoria': (-89.5949, 40.6851), 'Bushnell': (-90.5060, 40.5539),
-      'La Harpe': (-90.9690, 40.5786), 'Ferris': (-91.17028, 40.46889), 'Hamilton': (-91.3562, 40.3882), 'Warsaw': (-91.4440, 40.3590), 'Keokuk': (-91.3765, 40.3920)}   # Keokuk Union Depot approximate (Claude)
+      'La Harpe': (-90.9690, 40.5786), 'Ferris': (-91.17028, 40.46889), 'Hamilton': (-91.3562, 40.3882), 'Warsaw': (-91.4440, 40.3590), 'Keokuk': (-91.378655, 40.391888)}   # Keokuk: the end of the trace
 GID = {'Peoria': 'NYC_PEORIA_UNION_STATION_ILL'}
 base = lambda n: re.sub(r', (Ill\.|Iowa)$', '', n)
 ab_lines.EXT_PLACE['tpw'] = lambda name, own=None: (*PT[base(name)], 'hand', 900) if base(name) in PT else None

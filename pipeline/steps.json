@@ -1650,6 +1650,40 @@
       ]
     },
     {
+      "name": "wab_build",
+      "script": "wab_build.py",
+      "needs": [
+        "nyc_build",
+        "milw_build",
+        "up_build",
+        "on_build",
+        "tpw_build"
+      ],
+      "inputs": [
+        "traces/wab/wab.geojson",
+        "traces/wab/brendan_chicago_approach.geojson",
+        "traces/wab/cwi_main.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_wab/wab_*.csv",
+        "timetables_aa/*.csv"
+      ]
+    },
+    {
+      "name": "ann_ferry_build",
+      "script": "ann_ferry_build.py",
+      "needs": [
+        "wab_build"
+      ],
+      "inputs": [
+        "tools/aa_gen.py",
+        "annf_legs.json"
+      ],
+      "input_globs": []
+    },
+    {
       "name": "nysw_build",
       "script": "nysw_build.py",
       "needs": [

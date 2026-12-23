@@ -101,7 +101,8 @@ def apply(viz, gt):
 # names that do not differ (no name matches any), not a turnaround (back to where the first came from), and one partner only on each side.
 HUBS = ('Montreal',)   # Brendan, 11 Nov 2026: Toronto - Montreal the only same-number places; then the Toronto candidates "are all Toronto through trains".
 # Montreal stays held: CN 16 Montreal - Portland, Me. is a different train from No. 16 The Maple Leaf (Detroit - Toronto - Montreal).
-NO_JOINS = {('NH-348', 'NH-348-T012O'), ('NH-351-T012I', 'NH-351')}      # one number, two trains: Table 12 prints New York - Norwalk 'by connecting train' (Claude, 21 Dec 2026)
+NO_JOINS = {('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis: Detroit's No. 3 and the City of Kansas City, the Banner Blue and the Omaha train: one number, two trains (Claude, 22 Dec 2026)
+            ('NH-348', 'NH-348-T012O'), ('NH-351-T012I', 'NH-351')}      # one number, two trains: Table 12 prints New York - Norwalk 'by connecting train' (Claude, 21 Dec 2026)
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
@@ -113,7 +114,7 @@ NUM_JOINS = {('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835'
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -150,6 +151,7 @@ def _auto_chain(viz, gt):
                 if x['L']['label'] != y['L']['label'] and not any({x['L']['label'], y['L']['label']} <= J for J in JOINT): continue
                 if x['L']['label'] != y['L']['label'] and {x['L']['label'], y['L']['label']} == {'Union Pacific', 'Southern Pacific'} and 'Ogden' not in x['b']['name']: continue     # UP - SP only at Ogden (Brendan, 4 Dec 2026: UP No. 19 Spokane - Portland is not the Klamath)
                 if {x['L']['label'], y['L']['label']} == {'United Railways of Havana', 'Cuba Railroad'} and not (x['num'] in ('1', '2') and x['b']['name'].startswith('Santa Clara')): continue   # Havana - Santiago de Cuba Nos. 1 / 2 only (Brendan, 6 Dec 2026)
+                if {x['L']['label'], y['L']['label']} == {'Wabash', 'Union Pacific'} and not (x['num'] in ('9', '10') and 'Kansas City' in x['b']['name']): continue       # the City of St. Louis runs through
                 if {x['L']['label'], y['L']['label']} == {'New York, New Haven & Hartford', 'Boston & Maine'} and x['num'] == y['num']: continue       # only the State of Maine's pairs (NUM_JOINS)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround

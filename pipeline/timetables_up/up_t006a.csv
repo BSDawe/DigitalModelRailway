@@ -12,8 +12,8 @@
 #train col=No69 num=69 dir=down days="daily" kind=passenger note="No. 69."
 #train col=No369 num=369 dir=down days="daily" kind=mixed note="No. 369."
 #train col=No37 num=37 dir=down days="daily" kind=passenger name="Pony Express" note="Pony Express, No. 37."
-#train col=No9 num=9 dir=down days="daily" kind=passenger note="No. 9."
-#train col=No39 num=39 dir=down days="daily" kind=passenger name="City of St. Louis" note="City of St. Louis, No. 39."
+#train col=No9 num=9 dir=down days="daily" kind=passenger name="City of St. Louis" note="City of St. Louis, No. 9."
+#train col=No39 num=39 dir=down days="daily" kind=passenger note="No. 39."
 #train col=No531 num=531 dir=down days="ex Sun" kind=motor note="No. 531."
 mile,station,principal,prov,tz,No537,No69,No369,No37,No9,No39,No531
 0,"Kansas City, Mo.",1,MO,C,lv 8.00a,lv 10.00a,,lv 11.30p,lv 9.30p,lv 6.30p,

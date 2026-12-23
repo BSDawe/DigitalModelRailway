@@ -127,22 +127,22 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
-## Wabash and Ann Arbor (started 22 Dec 2026)
-- [ ] Pages 249 - 253 transcribed (tools/wab_gen.py, timetables_wab/): Tables 11 - 18, 20 - 23 (19 is a bus). Not built: wanted the Mississippi Rails KMZ, Table 24 (Sidney - Champaign) and any later pages, and the Ann Arbor's KMZ.
-- [ ] Ann Arbor: Nos. 51 / 52 transcribed (tools/aa_gen.py, timetables_aa/; table dated June 24, 1945, still in the May 1948 Guide), with the Lake Michigan steamship schedule (BOATS there: Frankfort - Kewaunee, Manitowoc, Manistique, Menominee / Marinette). Not built: track wanted. Frankfort is on a spur: set JX. Ships' names wanted.
-- [ ] Ask Brendan: the "Fht." / "Freight" columns (some 26, on Tables 11, 12, 14, 15, 17, 20 and all of 21, 23 and Moulton - Ottumwa): enter as mixed trains or leave out? Transcribed, switched off (FREIGHT). Table 22 is headed "Mixed." and is in.
-- Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, waiting for the Pennsylvania. Nos. 9 / 10 the City of St. Louis run through with the Union Pacific at Kansas City: hand off there. No. 11 / 14 through train to Omaha, the Des Moines part from Moberly.
-- Delmar station in St. Louis is the Wabash's alone (Brendan, 22 Dec 2026).
-- Shared stations: St. Louis Union Station, Chicago Dearborn Station (on the map); Forrest (TP&W), Gibson City and Litchfield (IC), Englewood: to settle at the build. Livery: the Lehigh Valley's red.
+## Wabash and Ann Arbor (V471)
+- [ ] Brendan to rule: the "Fht." / "Freight" columns (26 runs; the only trains Bluffs - Keokuk, Forrest - Streator and Moulton - Ottumwa): mixed trains or left out? To switch on: FREIGHT in tools/wab_gen.py, and add t017o, t021, t023 to T in wab_build.py.
+- [ ] Dashed, track wanted: West Detroit - Fort Street Union Depot; Birmingham - North Kansas City - Hannibal Bridge; the last half mile into Toledo Union Station.
+- [ ] Wanted: Table 24 (Sidney - Champaign), cut off on the page 253 image. Ships' names and landing points for the Ann Arbor ferries (approximate).
+- Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, for when the Pennsylvania is in. The B&OCT trace (traces/wab/brendan_boct_eastern_approach.geojson) is not used by any 1948 passenger train on file.
+- Delmar station in St. Louis is the Wabash's alone (Brendan). Separate stations assumed where other railways cross (Litchfield, Gibson City, Adrian, Ann Arbor, Owosso, Ashley ...); shared: Forrest, Milan, Durand.
+- Next U.P. rebuild: the head comments of up_t006a / b say No. 39 is the City of St. Louis: it is No. 9 (corrected in the train lines).
 
-## REMIND BRENDAN after the next system is built (he asked, 22 Dec 2026)
-- [ ] TP&W: bridge track Hamilton - Keokuk and a point for the Keokuk station.
+## REMINDED of 22 Dec 2026 (asked after V470, given with V471)
+- [x] TP&W bridge Hamilton - Keokuk and the Keokuk station: from the Wabash KMZ (V471).
 - [ ] GB&W: track from the bridge into Winona and a point for its station there.
 - [ ] GB&W: was the Green Bay station at the end of the trace, on the west bank?
 - [ ] Were these shared stations: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee Road)?
 
 ## Toledo, Peoria & Western; Green Bay & Western (V470)
-- [ ] Wanted: the Keokuk bridge track (Hamilton - Keokuk) and Keokuk station point; the last mile in Winona and the GB&W's station there (both dashed, points approximate, Claude); Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
+- [ ] Wanted: the last mile in Winona and the GB&W's station there (dashed, point approximate, Claude); Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
 - The TP&W table is dated September 1942 ("passenger service connections uncertain"): entered because the May 1948 Guide still prints it. The colours are Claude's picks.
 - Separate stations assumed where other railways cross: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee). Shared: Peoria Union Station, Black Creek and Amherst Junction (Soo).
 

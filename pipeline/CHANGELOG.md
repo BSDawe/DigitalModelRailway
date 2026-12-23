@@ -4998,3 +4998,12 @@ Two railways of mixed trains (Brendan, 22 December 2026: Guide pages and Mississ
 Yard (Nos. 24, 25, not on Saturday nights), Peoria - La Harpe - Keokuk (120, 122, 123), Hamilton - Warsaw (101, 102); 107.7 mi traced against 108.0 printed, 112.3 against 112.8; Peoria - Hollis over the Peoria & Pekin Union (union colour).
 The Green Bay & Western (gbw_build; August 17, 1947): Green Bay - Wisconsin Rapids (7, 8), Wisconsin Rapids - Winona (5, 6), daily except Sunday; 96.0 against 95.5 and 117.9 against 118.4. Freight-only branches not drawn.
 Dashed for want of track: Hamilton - Keokuk (the Mississippi bridge, 1.1 mi) and the last mile into Winona.
+
+## Version 471
+
+The Wabash and its subsidiary the Ann Arbor, in the Lehigh Valley's red (Brendan, 22 December 2026: Guide pages 249 - 253 and the Ann Arbor's page, Mississippi Rails KMZs; tools/wab_gen.py, aa_gen.py, wab_build). Wabash: St. Louis - Decatur -
+Chicago, Detroit and Toledo; St. Louis - Kansas City, Omaha and Des Moines; Columbia; Decatur - Hannibal (motor trains); Gary - Montpelier (mixed). Ann Arbor: Toledo - Frankfort (table still dated June 24, 1945). The columns headed "Fht." are
+transcribed but not drawn until Brendan rules. Chicago: Brendan's trace to the C&WI at 76th Street, then the C&WI main from his GTW export; his B&O Chicago Terminal trace (Clarke Junction - State Line) is filed, no passenger train in these tables
+uses it. St. Louis: by Delmar, Wellston and the Merchants Bridge. No. 11 / 14: the through train is the Omaha one, the Des Moines part runs from Moberly. New step ann_ferry_build: the Ann Arbor's Lake Michigan car ferries (Kewaunee, Manitowoc,
+Manistique, Menominee), arrivals estimated from the printed running times. The City of St. Louis runs through between St. Louis and Denver (Wabash - Union Pacific at Kansas City); the U.P. had the name on No. 39, it belongs to No. 9 (page 841 scan).
+The T.P. & W.'s Hamilton - Keokuk bridge is now on track, from the Wabash KMZ.
