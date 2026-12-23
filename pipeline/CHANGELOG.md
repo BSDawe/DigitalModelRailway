@@ -5090,3 +5090,7 @@ Englewood Union Station, Chicago, at Brendan's point (41 46 46.92 N, 87 37 36.84
 The Reading (Brendan's images of pages 357 - 371 and his KMZ, 22 - 23 Dec 2026): 544 trains on 20 lines, 301 stations, all of Tables 1 - 19 and 21; green #3a8a2e. New York - Philadelphia by West Trenton, Philadelphia - Reading - Pottsville, Shamokin - Williamsport, Allentown - Harrisburg, Bethlehem, Newtown, New Hope, Lancaster, Coatesville, Slatington, the Perkiomen Branch, Lebanon - Lykens (Saturdays) and the electric suburban lines (356 motor trains). The B. & O.'s sixteen trains Communipaw - Wayne Junction - 24th and Chestnut Streets, in the B. & O.'s blue, by the Cheltenham cut-off and Brendan's trace.
 Monday July 5 has the Sunday and holiday trains (the Guide names Independence Day 'or days celebrated as such').
 Bound Brook - Communipaw, the Central R.R. of N.J., is a dashed estimate until its track comes. Notes on what is estimated: TODO, The Reading. The Pottstown - Barto mixed trains do not run in the week.
+
+## Version 485
+
+The Central R.R. of New Jersey's track (Brendan's Mississippi Rails KMZ, 23 Dec 2026; 114 pieces with the Lehigh & Susquehanna, traces/cnj/) replaces the straight estimate Bound Brook - Communipaw: the Reading's and the B. & O.'s New York trains run on it, 90.2 miles Reading Terminal - Communipaw against 90.3 printed. The rest of the system waits for its Guide pages.

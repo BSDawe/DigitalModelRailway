@@ -1,6 +1,6 @@
 """The Reading (Brendan, 23 Dec 2026), Official Guide, May 1948, pages 357 - 371 (April 25, 1948; his images, private repo scans/og1948_rdg/), transcribed in timetables_rdg/src and laid on lines by
 tools/rdg_lines.py (timetables_rdg/rdg_*.csv, rbo_*.csv, specs.json). Green (Brendan, 22 Dec 2026). The Baltimore & Ohio's trains to and from 24th and Chestnut Streets, Philadelphia, are in the B. & O.'s colour.
-Bound Brook - Communipaw is the Central R.R. of N.J.: a straight estimate until its track comes. Track: rdg_track.py. Stations by themselves but for Bethlehem (the Lehigh Valley's)."""
+Bound Brook - Communipaw is the Central R.R. of N.J.'s track. Track: rdg_track.py. Stations by themselves but for Bethlehem (the Lehigh Valley's)."""
 import csv, json, os, re
 import ab_lines, prr_build as P, rdg_track
 from ab_lines import build, trace, report
@@ -24,6 +24,13 @@ if __name__ == '__main__':
     else:
         vp = os.path.join(HERE, 'viz_data.json'); V = json.load(open(vp)); V['lines'] = [L for L in V['lines'] if not re.match(r'(rdg|rbo)_\d', L['key'])]
         open(vp, 'w').write(json.dumps(V, separators=(',', ':'))); build(LS); P.clean()
+        V = json.load(open(vp))                                   # a joint between two of the Jersey Central's pieces is its track too
+        for L in V['lines']:
+            if re.match(r'(rdg|rbo)_\d', L['key']):
+                c = sorted((x for x in L['segments'] if x['owner'] == 'cnj'), key=lambda x: x['a'])
+                for x, y in zip(c, c[1:]):
+                    if 0 < y['a'] - x['b'] < 200: x['b'] = y['a']
+        open(vp, 'w').write(json.dumps(V, separators=(',', ':')))
         ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
         with open(ap, 'a', newline='') as fh:
             for r, (_k, _l, a, _c, nm, u) in R.items():

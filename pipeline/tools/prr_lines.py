@@ -52,7 +52,7 @@ GID = {'Delaware': 'DLW_DELAWARE_N_J', 'New York (Penna. Station)': 'CN_NEW_YORK
 NAMEFIX = {'Newark': 'Newark (Pennsylvania Station)', 'New York (Penna. Station)': 'New York (Pennsylvania Station)', 'Philadelphia (Broad St.)': 'Philadelphia (Broad Street Station)', 'Philadelphia (30th St.)': 'Philadelphia (30th Street Station)', 'Philadelphia (Broad St. Suburban Station)': 'Philadelphia (Suburban Station)',
            'Baltimore (Penna. Station)': 'Baltimore (Pennsylvania Station)', 'Pittsburgh (Penna. Station)': 'Pittsburgh (Pennsylvania Station)', 'Cleveland (Penna. Station)': 'Cleveland (Pennsylvania Station)', 'Newark (Delaware)': 'Newark', 'Newark, O. (Granville)': 'Newark (Granville)', 'Dennison, O. (Uhrichsville)': 'Dennison (Uhrichsville)', 'Trenton (Clinton St.)': 'Trenton',
            'Camden': 'Camden (Federal Street)', 'Washington, Pa. (Main Street)': 'Washington (Main Street)', 'Washington, Pa. (Chestnut Street)': 'Washington (Chestnut Street)', 'Milesburg (to Bellefonte)': 'Milesburg', 'East St. Louis': 'East St. Louis (Relay Depot)'}
-if PP.SYS == 'rdg': GID, NAMEFIX = {'Bethlehem': 'LV_BETHLEHEM_PA', 'Jersey City': 'CNJ_COMMUNIPAW_NJ'}, {'Jersey City': 'Communipaw'}
+if PP.SYS == 'rdg': GID, NAMEFIX = {'Bethlehem': 'LV_BETHLEHEM_PA', 'Jersey City': 'CNJ_COMMUNIPAW_NJ', **{x: 'CNJ_' + x.upper().replace(' ', '_') + '_NJ' for x in ('Elizabeth', 'Plainfield', 'Bound Brook')}}, {'Jersey City': 'Communipaw'}
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
     here = next(((p, a) for p, a, x in pos.get(n, []) if x == b), None)

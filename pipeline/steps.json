@@ -1817,7 +1817,8 @@
         "ab_lines.py",
         "ab_table.py",
         "prr_track.py",
-        "rdg_track.py"
+        "rdg_track.py",
+        "traces/cnj/cnj.geojson"
       ],
       "input_globs": [
         "timetables_rdg/r*.csv"

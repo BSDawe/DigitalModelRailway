@@ -168,7 +168,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 
 ## The Reading (V484, rdg_build)
 - [x] Pages 357 - 371 (Tables 1 - 21), every train in timetables_rdg/src; track from Brendan's KMZ, with the Reading Terminal tracks from its sidings folder; the B. & O. into 24th and Chestnut Streets on Brendan's trace.
-- [ ] With the Central R.R. of New Jersey: its track Bound Brook - Communipaw (a dashed straight estimate now; blue #2456b8 is Claude's pick); the Liberty Street ferry (its times are in Tables 1e / 1w, first and last rows); the through trains New York - Allentown - Harrisburg (Table 9: 193, 195, 199, 190, 192, 194) end at Allentown until then.
+- [ ] With the Central R.R. of New Jersey: track received 23 Dec 2026 (the whole system with the Lehigh & Susquehanna to Scranton: traces/cnj/cnj.geojson, tools/cnj_import.py; Bound Brook - Communipaw in use since V485); its Guide pages are wanted; blue #2456b8 is Claude's pick; the Liberty Street ferry (its times are in Tables 1e / 1w, first and last rows); the through trains New York - Allentown - Harrisburg (Table 9: 193, 195, 199, 190, 192, 194) end at Allentown until then.
 - [ ] With the Baltimore & Ohio: Philadelphia (24th and Chestnut) - Washington; Brendan's trace goes on to Eastwick. 24th and Chestnut and most other station points are Claude's (points welcome).
 - [ ] With the Lackawanna: 301 / 306 carry the Philadelphia - Binghamton - Syracuse sleeper and a Scranton coach (Bethlehem - Portland by the Lehigh & New England?): how did they run beyond Bethlehem?
 - The Pottstown - Barto mixed trains (Table 20) run Mondays only and not on holidays: Monday July 5 is one, so they do not run in the week.

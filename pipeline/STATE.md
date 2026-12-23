@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 484). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 485). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -446,6 +446,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 485: the Reading's and B. & O.'s New York trains on the Jersey Central's track (traces/cnj/).
 - 484: the Reading (rdg_build, 20 lines, 544 trains) and the B. & O.'s trains into Philadelphia.
 - 483: Englewood Union Station, Chicago, at Brendan's point.
 - 482: the Huntingdon & Broad Top Mountain; the Brilliant Cut-off's west leg, Oil City and Apollo trains by East Liberty.
@@ -531,7 +532,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).
 - 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).
-- 390: the NYC electric-zone trains keep their labels (no "Electric train"); only drawn as motor trains.
 
 ## After each version
 
