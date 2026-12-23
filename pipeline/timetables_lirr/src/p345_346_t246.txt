@@ -1,0 +1,265 @@
+# Long Island Rail Road (owned by the Pennsylvania), Official Guide, May 1948, pages 345 and 346 (Brendan's image, 22 Dec 2026): Table 246 (Montauk Division), outward, and inward as far as No. 101 (the rest: page 347).
+# PRINTED IN DAYLIGHT SAVING TIME: one hour later than Eastern Standard Time. The build takes an hour off.
+# "Holidays" are only February 23 and May 31: Monday July 5 has the weekday service.
+# Each train's column is in parts: New York (Pennsylvania Station) - Jamaica, Brooklyn (Flatbush Avenue) - Jamaica, and the line beyond. Passengers of one of the two changed at Jamaica: which part is the through train is not printed.
+# May 3, 1948. Trains "via Central Branch" run Jamaica - Mineola - Hicksville - Bethpage - Babylon. 36 prints dashes between Jamaica and Babylon on the Montauk line.
+# 8 The Hampton Express, 12 The Shinnecock Express, 20 The Cannon Ball, 24 The South Shore Express. 88s: No. 88-62, Saturdays (88-48 Mon. - Fri.). Two numbers (as 80-52): the train changes number at Babylon (electric to steam).
+# 46 stops at Mineola 12.16, Hicksville 12.25 and Bethpage 12.31 a.m. on Mondays only (46m). 196 connects with 46 at Babylon, 4156 with 42; 196 leaves New York 11.09 on Sundays and stops at Woodside 11.19, Forest Hills 11.25, Kew Gardens 11.27 and Valley Stream 11.45 Sundays only.
+# Signs: a (31) on Saturday 5 minutes later Jamaica - Brooklyn; c to receive; n Fridays only; s (z in print) Saturdays only for 24, Sundays for 196; f on signal.
+# Additional trains, ends only: for Patchogue, Sundays New York 11.17 a.m., 4.01, 6.14 p.m. / Brooklyn 11.22, 3.57, 6.06. For Babylon: New York Sundays 3.45, 4.49, 6.19, 7.50, 9.07, 9.51, 10.30 a.m., 12.08, 12.57, 3.03, 4.51 p.m., Mon. - Fri. 5.28, 5.41, ex Sun 5.43, Mon. - Fri. 6.13, 6.27, Sat. 6.39, Mon. - Fri. 6.44, Sun. 8.07, daily 9.03, Sun. 9.30, ex Sun 10.28, Sun. 10.30 p.m.;
+#   Brooklyn Sundays 3.48, 4.50, 6.20, 7.52, 9.01, 9.47, 10.22 a.m., 12.07, 12.56, 3.02, 4.52 p.m., Mon. - Fri. 5.30, ex Sun 5.42, Mon. - Fri. 6.23, Sat. 6.42, Mon. - Fri. 6.42, Sun. 8.07, daily 8.58, Sun. 9.28, 10.19, ex Sun 10.29 p.m.
+@table l246on 246 Montauk Division: New York - Jamaica
+@cols 80 82 4 86 88 88s 90 94 96 98 102 106 110 120 124 122 130 134 140 142 36 148 150 152 156 4156 170 172 182 184 192 196 198 4082 4182
+@days daily daily exSun exSun Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri Sat Sat exSun Sat exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun daily daily Sun Sun
+@start 12.41a 1.46a 2.45a 3.45a 5.18a 5.18a 6.41a 8.02a 8.26a 9.03a 10.03a 11.03a 12.03p 12.49p 12.58p 1.01p 1.35p 2.03p 2.37p 3.03p 3.57p 4.14p 4.36p 4.49p 5.07p 5.07p 6.05p 6.05p 7.16p 8.03p 10.03p 11.15p 11.54p 1.47p 7.17p
+@section A E
+0.0 | New York (Penna. Station) | 12.41 1.46 2.45 3.45 5.18 5.18 6.41 8.02 8.26 9.03 10.03 11.03 12.03 12.49 12.58 1.01 1.35 2.03 2.37 3.03 3.57 4.14 4.36 4.49 5.07 5.07 6.05 6.05 7.16 8.03 10.03 11.15 11.54 1.47 7.17
+5.1 | Woodside | - - - 3.56 5.30 5.30 6.51 8.12 8.36 - - - - - - - - - - - - - 4.46 - - - - - 7.26 - - - 12.04 - 7.27
+8.7 | Forest Hills | - - - 4.02 5.36 5.36 6.57 8.18 8.42 - - - - - - - - - - - - - - - - - - - - - - - - - -
+9.7 | Kew Gardens | - - - 4.04 5.38 5.38 6.59 8.20 8.45 - - - - - - - - - - - - - - - - - - - - - - - - - -
+11.3 | Jamaica | 12.58 2.04 3.03 4.07 5.42 5.42 7.02 8.23 8.48 9.21 10.20 11.20 12.20 1.06 1.15 1.18 1.52 2.20 2.55 3.20 4.15 4.31 4.56 5.07 5.25 5.25 6.22 6.22 7.36 8.20 10.20 11.30 12.13 2.04 7.36
+
+@table l246ob 246 Montauk Division: Brooklyn - Jamaica
+@cols 80 82 4 86 88 88s 90 94 96 98 102 106 110 120 124 122 130 134 140 142 36 148 150 152 156 4156 158 170 172 182 184 192 196 198 4082 4182
+@days daily daily exSun exSun Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri Sat Sat exSun Sat exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun daily daily Sun Sun
+@start 12.38a 1.38a 2.39a 3.48a 5.21a 5.21a 6.41a 8.01a 8.26a 9.01a 9.58a 10.58a 11.58a 12.35p 12.55p 12.56p 1.31p 1.58p 2.32p 2.58p 3.47p 4.03p 4.30p 4.45p 5.02p 5.02p 5.11p 5.58p 5.58p 7.09p 7.58p 9.58p 11.12p 11.41p 1.46p 7.13p
+@section A E
+0.0 | Brooklyn (Flatbush Avenue) | 12.38 1.38 2.39 3.48 5.21 5.21 6.41 8.01 8.26 9.01 9.58 10.58 11.58 12.35 12.55 12.56 1.31 1.58 2.32 2.58 3.47 4.03 4.30 4.45 5.02 5.02 5.11 5.58 5.58 7.09 7.58 9.58 11.12 11.41 1.46 7.13
+1.6 | Brooklyn (Nostrand Avenue) | 12.43 1.43 2.44 3.53 5.26 5.26 6.46 8.06 8.31 9.06 10.03 11.03 12.03 12.40 1.00 1.01 1.36 2.03 2.37 3.03 3.52 4.08 4.35 4.50 5.07 5.07 5.16 6.03 6.03 7.14 8.03 10.03 11.17 11.46 1.51 7.18
+4.0 | East New York | 12.48 1.48 2.49 3.58 5.31 5.31 6.51 8.11 8.36 9.11 10.08 11.08 12.08 12.45 1.05 1.06 1.41 2.08 2.42 3.08 3.57 4.13 4.40 4.55 5.12 5.12 5.21 6.08 6.08 7.19 8.08 10.08 11.22 11.51 1.56 7.23
+7.2 | Woodhaven | 12.54 1.54 2.55 4.04 5.37 5.37 6.57 8.17 8.42 9.17 10.14 11.14 12.14 - 1.10 1.12 1.47 2.14 - 3.14 - - - - 5.19 5.19 . 6.14 6.14 7.25 8.14 10.14 11.28 11.56 - 7.29
+9.3 | Jamaica | 12.58 1.58 2.59 4.08 5.41 5.41 7.01 8.21 8.47 9.21 10.18 11.18 12.18 12.54 1.14 1.16 1.51 2.18 2.51 3.18 4.07 4.22 4.49 5.04 5.24 5.24 . 6.18 6.18 7.29 8.18 10.18 11.32 12.00 2.05 7.33
+
+@table l246om 246 Montauk Division: Jamaica - Babylon - Montauk
+@cols 80 82 4 86 88 88s 90 94 96 98 102 106 110 120 124 122 130 134 140 142 36 148 150 152 156 4156 158 170 172 182 184 192 196 198 4082 4182
+@days daily daily exSun exSun Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri Sat Sat exSun Sat exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat exSun exSun exSun daily daily Sun Sun
+@start 1.02a 2.06a 3.15a 4.11a 5.52a 5.52a 7.08a 8.26a 8.51a 9.24a 10.22a 11.24a 12.22p 1.08p 1.17p 1.21p 1.54p 2.22p 2.56p 3.22p 4.18p 4.33p 4.58p 5.09p 5.27p 5.27p 5.36p 6.25p 6.24p 7.38p 8.22p 10.22p 11.34p 12.15a 2.08p 7.38p
+@section A E
+11.3 | Jamaica | 1.02 2.06 3.15 4.11 5.52 5.52 7.08 8.26 8.51 9.24 10.22 11.24 12.22 1.08 1.17 1.21 1.54 2.22 2.56 3.22 4.18 4.33 4.58 5.09 5.27 5.27 . 6.25 6.24 7.38 8.22 10.22 11.34 12.15 2.08 7.38
+14.0 | St. Albans | 1.06 2.11 - 4.16 5.57 5.57 7.13 8.31 8.56 - - - - 1.12 - 1.26 - - 3.01 3.27 - - - - 5.32 5.32 5.36 - 6.29 7.43 8.27 - 11.38 12.19 2.13 -
+15.3 | Springfield Gardens | 1.09 2.14 - 4.19 6.00 6.00 7.16 8.34 8.59 - - - - - - 1.29 - - 3.04 3.30 - - - - - 5.36 - - 6.32 7.46 8.30 - 11.41 - 2.16 -
+17.7 | Valley Stream | - - - 4.23 - - - - - - - - - - - - - - - - - - - - - - - - - - - - s11.45 - - -
+19.5 | Lynbrook | 1.16 - - 4.27 6.07 6.07 7.24 8.41 9.06 - - - - - - 1.37 - - 3.11 3.37 - - 5.11 - - 5.44 - - 6.40 7.54 8.38 - 11.50 12.29 2.23 7.50
+20.9 | Rockville Centre | 1.19 2.24 - 4.33 6.11 6.11 7.28 8.45 9.10 9.39 10.37 11.40 12.37 1.24 1.32 1.41 2.11 2.37 3.15 3.41 - 4.48 5.15 5.25 5.44 5.49 5.48 6.40 6.44 7.58 8.42 10.36 11.54 12.33 2.26 7.54
+22.9 | Baldwin | 1.23 2.27 - 4.37 6.15 6.15 7.32 8.49 9.14 9.42 10.40 11.43 12.40 1.27 1.35 1.44 2.14 2.40 3.18 3.45 - 4.52 5.20 5.29 5.48 5.53 5.52 - 6.47 8.02 8.46 10.40 11.58 12.37 2.29 7.58
+24.1 | Freeport | 1.26 2.30 - 4.44 6.19 6.19 7.36 8.52 9.17 9.46 10.43 11.49 12.43 1.30 1.38 1.47 2.17 2.43 3.21 3.48 - 4.55 5.24 5.33 5.52 5.56 5.55 6.46 6.50 8.05 8.51 10.43 12.02 12.41 2.32 8.01
+25.9 | Merrick | 1.29 2.33 - 4.50 6.22 6.22 7.39 8.55 9.20 9.49 10.46 11.52 12.46 1.33 1.41 1.50 2.20 2.46 3.24 3.51 - 4.58 5.28 5.37 5.55 5.59 5.58 - 6.53 8.08 8.54 10.46 12.05 12.44 2.35 8.04
+27.2 | Bellmore | 1.32 2.36 - 4.54 6.25 6.25 7.42 8.58 9.23 9.52 10.49 11.55 12.49 1.36 1.44 1.53 2.23 2.49 3.27 3.54 - 5.01 5.31 5.40 5.58 6.02 6.01 - 6.56 8.12 8.57 10.49 12.08 12.47 2.38 8.07
+28.2 | Wantagh | 1.35 2.38 - 4.57 6.28 6.28 7.44 9.01 9.26 9.54 10.51 11.58 12.51 1.39 1.46 1.55 2.25 2.52 3.29 3.56 - 5.03 5.34 5.42 - 6.05 6.03 - 6.58 8.14 9.00 10.52 12.11 12.50 2.40 8.09
+29.4 | Seaford | 1.37 2.40 - 4.59 6.31 6.31 7.46 9.04 9.29 9.56 10.53 12.01 12.53 1.41 1.48 1.57 2.27 2.55 3.31 3.59 - 5.05 5.36 5.44 - 6.07 6.05 - 7.00 8.16 9.03 10.55 12.13 12.53 2.43 8.11
+30.3 | Massapequa | 1.40 2.43 - 5.02 6.34 6.34 7.49 9.07 9.32 9.59 10.56 12.04 12.56 1.44 1.51 2.00 2.30 2.58 3.34 4.02 - 5.08 5.39 - 6.04 6.10 6.08 - 7.03 8.19 9.06 10.58 12.16 12.56 2.46 8.14
+31.1 | Massapequa Park | 1.42 2.45 - 5.04 6.36 6.36 7.52 9.09 9.34 - - 12.06 - 1.46 - - 2.32 3.00 - 4.05 - - 5.41 - 6.06 6.12 - - - 8.21 9.08 11.00 12.18 12.58 2.48 8.16
+32.9 | Amityville | 1.45 2.48 - 5.07 6.40 6.40 7.55 9.12 9.37 10.04 11.01 12.09 1.01 1.49 1.56 2.05 2.35 3.03 3.39 4.08 - 5.13 5.44 5.49 6.09 6.15 6.13 6.58 7.08 8.24 9.11 11.03 12.21 1.01 2.51 8.19
+34.0 | Copiague | 1.48 2.50 - 5.10 6.43 6.43 7.58 9.15 9.40 10.06 11.03 12.11 1.03 1.51 1.58 2.07 2.37 3.06 3.41 4.11 - 5.15 5.46 - - 6.17 6.15 - 7.10 8.26 9.13 11.06 12.23 1.03 2.53 8.21
+35.5 | Lindenhurst | 1.51 2.53 - 5.13 6.46 6.46 8.01 9.18 9.43 10.09 11.06 12.14 1.06 1.54 2.01 2.10 2.40 3.09 3.44 4.15 - 5.18 5.50 5.54 - 6.20 6.18 - 7.13 8.29 9.16 11.09 12.26 1.06 2.56 8.24
+38.2 | Babylon ar | 1.55 2.57 - 5.25 6.51 6.51 8.05 9.22 9.47 10.14 11.10 12.20 1.10 1.58 2.05 2.14 2.44 3.13 3.48 4.19 4.53 5.22 5.54 5.58 6.17 6.24 6.22 7.06 7.17 8.33 9.20 11.13 12.30 1.10 3.00 8.28
+38.2 | Babylon lv | 1.57 . - . 7.04 7.04 8.07 . . 10.17 . 12.27 . 2.00 2.07 . . 3.20 . . 4.53 . . . . . . 7.08 7.19 8.35 9.22 11.15 . . 3.02 8.30
+42.3 | Bay Shore | 2.05 . 4.00 . 7.13 7.13 8.15 . . 10.25 . 12.35 . 2.08 2.15 . . 3.30 . . 5.01 . . . . . . 7.16 7.27 8.43 9.30 11.23 . . 3.10 8.38
+44.8 | Islip | 2.10 . 4.16 . 7.18 7.28 8.20 . . 10.30 . 12.40 . 2.13 2.20 . . 3.36 . . 5.06 . . . . . . 7.21 7.31 8.48 9.35 11.28 . . 3.15 8.43
+46.9 | Great River | 2.14 . - . 7.23 7.33 8.24 . . 10.34 . 12.45 . 2.17 2.24 . . 3.40 . . 5.10 . . . . . . 7.25 7.35 8.52 9.39 11.32 . . 3.19 8.47
+49.0 | Oakdale | 2.18 . - . 7.28 7.40 8.28 . . 10.38 . 12.50 . 2.21 2.28 . . 3.44 . . 5.14 . . . . . . 7.29 7.39 8.56 9.43 11.36 . . 3.23 8.51
+51.5 | Sayville | 2.22 . 4.30 . 7.33 7.54 8.33 . . 10.43 . 12.55 . 2.25 2.32 . . 3.50 . . 5.19 . . . . . . 7.33 7.43 9.00 9.47 11.40 . . 3.27 8.55
+53.2 | Bayport | 2.26 . - . 7.37 7.58 8.37 . . 10.47 . 12.59 . 2.29 2.36 . . 3.54 . . 5.23 . . . . . . 7.37 7.47 9.04 9.51 11.44 . . 3.31 8.59
+54.2 | Blue Point | 2.29 . - . 7.40 8.01 8.40 . . 10.50 . 1.02 . 2.32 2.39 . . 3.57 . . 5.26 . . . . . . 7.40 7.50 9.07 9.54 11.47 . . 3.34 9.02
+55.6 | Patchogue | 2.32 . 4.45 . 7.43 8.04 8.43 . . 10.53 . 1.05 . 2.35 2.42 . . 4.00 . . 5.30 . . . . . . 7.43 7.53 9.10 9.57 11.50 . . 3.37 9.05
+59.4 | Bellport | . . 4.55 . . . . . . . . . . . . . . . . . 5.37 . . . . . . . . . . . . . . .
+61.3 | Brookhaven | . . 5.01 . . . . . . . . . . . . . . . . . 5.42 . . . . . . . . . . . . . . .
+65.3 | Mastic | . . 5.07 . . . . . . . . . . . . . . . . . 5.47 . . . . . . . . . . . . . . .
+68.0 | Center Moriches | . . 5.12 . . . . . . . . . . . . . . . . . 5.52 . . . . . . . . . . . . . . .
+69.4 | East Moriches | . . 5.17 . . . . . . . . . . . . . . . . . 5.56 . . . . . . . . . . . . . . .
+71.5 | Eastport | . . 5.45 . . . . . . . . . . . . . . . . . 6.00 . . . . . . . . . . . . . . .
+73.1 | Speonk | . . 5.50 . . . . . . . . . . . . . . . . . 6.04 . . . . . . . . . . . . . . .
+75.9 | Westhampton | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+78.7 | Quogue | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+83.7 | Hampton Bays | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+90.9 | Southampton | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+93.2 | Watermill | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+96.1 | Bridgehampton | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+102.6 | East Hampton | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+105.9 | Amagansett | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+117.4 | Montauk | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+@table l246cn 246 Montauk Division: New York - Jamaica
+@cols 8 32 12 34 20 24 66 68 42 38 46 4002 4006 4014 4022 4058
+@days exSun Sat Sat Sat Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri daily Sun Sun Sun Sun Sun
+@start 8.31a 12.19p 12.55p 1.35p 3.50p 4.30p 4.47p 5.13p 5.23p 5.37p 11.36p 8.05a 8.35a 9.47a 4.51p 9.19p
+@section A E
+0.0 | New York (Penna. Station) | 8.31 12.19 12.55 1.35 3.50 4.30 4.47 5.13 5.23 5.37 11.36 8.05 8.35 9.47 4.51 9.19
+5.1 | Woodside | - - - - - - - 5.23 5.32 - 11.50 - - - 5.01 -
+8.7 | Forest Hills | - - - - - - - 5.30 - - 11.56 - - - 5.07 -
+9.7 | Kew Gardens | - - - - - - - 5.32 - - 11.58 - - - 5.09 -
+11.3 | Jamaica | 8.51 12.37 1.12 1.52 4.07 4.47 5.04 5.36 5.41 5.54 12.01 8.23 8.52 10.04 5.12 9.38
+
+@table l246cb 246 Montauk Division: Brooklyn - Jamaica
+@cols 8 32 12 34 20 24 66 68 42 38 46 4002 4006 4014 4022 4058
+@days exSun Sat Sat Sat Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri daily Sun Sun Sun Sun Sun
+@start 8.26a 12.17p 12.50p 1.31p 3.47p 4.30p 4.45p 5.15p 5.23p 5.39p 11.41p 7.52a 8.29a 9.47a 4.52p 9.18p
+@section A E
+0.0 | Brooklyn (Flatbush Avenue) | 8.26 12.17 12.50 1.31 3.47 4.30 4.45 5.15 5.23 5.39 11.41 7.52 8.29 9.47 4.52 9.18
+1.6 | Brooklyn (Nostrand Avenue) | 8.31 12.22 12.55 1.36 3.52 4.35 4.50 5.20 5.28 5.44 11.46 7.57 8.34 9.52 4.57 9.23
+4.0 | East New York | 8.36 12.27 1.00 1.41 3.57 4.40 4.55 5.25 5.33 5.49 11.51 8.02 8.39 9.57 5.02 9.28
+7.2 | Woodhaven | 8.42 - - 1.47 - - - - 5.39 5.55 11.56 8.08 - - 5.08 9.34
+9.3 | Jamaica | 8.47 12.36 1.09 1.51 4.07 4.49 5.04 5.34 5.44 5.59 12.00 8.12 8.49 10.07 5.13 9.38
+
+@table l246cc 246 Montauk Division: Jamaica - Babylon - Montauk by the Central Branch
+@cols 8 32 12 34 20 24 66 68 42 38 46 46m 4002 4006 4014 4022 4058
+@days exSun Sat Sat Sat Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri daily Mon Sun Sun Sun Sun Sun
+@start 8.54a 12.40p 1.16p 1.54p 4.11p 4.51p 5.08p 5.38p 5.46p 6.02p 12.04a 12.04a 8.25a 8.57a 10.09a 5.15p 9.41p
+@section A E
+11.3 | Jamaica | 8.54 12.40 1.16 1.54 4.11 4.51 5.08 5.38 5.46 6.02 12.04 12.04 8.25 8.57 10.09 5.15 9.41
+20.5 | Mineola | - - - - - - c5.21 - - - - 12.16 - - - - -
+26.8 | Hicksville | - - - - - - - - 6.07 - - 12.25 - - - - 10.02
+29.9 | Bethpage | - - - - - - - - - - - 12.31 - - - - -
+38.2 | Babylon | - 1.18 - 2.29 - - 5.46 - 6.27 6.37 12.47 12.47 - 9.34 10.47 - 10.22
+42.3 | Bay Shore | 9.39 1.26 - 2.37 - s5.30 5.54 6.19 6.35 6.48 12.55 . 9.08 9.44 10.55 5.57 10.30
+44.8 | Islip | - 1.31 - 2.42 - s5.33 5.59 6.24 6.40 6.54 1.00 . - 9.49 11.00 6.02 10.35
+46.9 | Great River | - 1.35 - 2.46 - - 6.03 6.28 6.44 6.59 1.04 . - 9.53 - 6.06 10.39
+49.0 | Oakdale | - 1.39 - 2.50 - - 6.07 6.32 6.48 7.04 1.08 . - 9.57 11.06 6.10 10.43
+51.5 | Sayville | - 1.44 - 2.55 - 5.40 6.12 6.37 6.53 7.09 1.12 . - 10.02 11.11 6.15 10.47
+53.2 | Bayport | - 1.48 - 2.59 - - 6.16 6.41 6.57 7.13 1.16 . - 10.06 11.15 6.19 10.51
+54.2 | Blue Point | - 1.52 - 3.03 - - 6.20 6.45 7.01 7.17 1.19 . - 10.09 - 6.23 10.54
+55.6 | Patchogue | 9.58 1.56 - 3.07 - 5.48 6.25 6.49 7.06 7.22 1.23 . 9.27 10.15 11.22 6.28 10.57
+59.4 | Bellport | 10.07 . - 3.14 - 5.55 . . 7.13 7.29 1.30 . 9.34 10.22 11.29 6.35 .
+61.3 | Brookhaven | 10.15 . - 3.19 - f5.58 . . 7.18 7.34 1.35 . - 10.27 f11.32 6.40 .
+65.3 | Mastic | 10.23 . - 3.24 - 6.03 . . 7.23 7.39 1.40 . 9.43 10.34 11.38 6.45 .
+68.0 | Center Moriches | 10.28 . 2.21 3.29 - 6.08 . . 7.28 7.44 1.45 . 9.48 10.39 11.43 6.50 .
+69.4 | East Moriches | 10.32 . - 3.33 - 6.11 . . 7.32 7.48 1.49 . 9.52 10.43 11.47 6.54 .
+71.5 | Eastport | 10.36 . - 3.37 n5.22 6.15 . . 7.36 7.52 1.53 . 9.56 10.47 11.51 6.58 .
+73.1 | Speonk | 10.42 . 2.32 3.41 5.30 6.22 . . 7.40 7.57 1.57 . 10.02 10.53 11.57 7.04 .
+75.9 | Westhampton | 10.50 . 2.38 . 5.36 6.28 . . . . . . 10.08 10.59 12.05 7.10 .
+78.7 | Quogue | 10.56 . 2.43 . 5.41 6.36 . . . . . . 10.13 11.04 12.12 7.23 .
+83.7 | Hampton Bays | 11.07 . 2.51 . 5.50 6.44 . . . . . . 10.21 11.12 12.20 7.30 .
+90.9 | Southampton | 11.26 . 3.03 . 6.03 6.56 . . . . . . 10.33 11.24 12.32 7.42 .
+93.2 | Watermill | 11.31 . - . - - . . . . . . - f11.29 - - .
+96.1 | Bridgehampton | 11.38 . 3.18 . 6.12 7.05 . . . . . . 10.43 11.36 12.42 7.50 .
+102.6 | East Hampton | 11.48 . 3.28 . 6.22 7.14 . . . . . . 10.53 11.46 12.50 8.15 .
+105.9 | Amagansett | 11.55 . 3.35 . 6.29 7.22 . . . . . . 11.00 11.53 12.57 8.23 .
+117.4 | Montauk | 12.12 . 3.51 . 6.45 7.38 . . . . . . 11.16 12.09 1.13 8.39 .
+
+@table l246im 246 Montauk Division: Montauk - Babylon - Jamaica
+@cols 183 75 77 79 41 43 89 91 93 95 97 101
+@days daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri
+@start 1.18a 3.29a 5.02a 5.33a 5.13a 5.42a 6.29a 6.43a 6.41a 6.46a 6.51a 6.56a
+@section A E
+0.0 | Montauk | . . . . . . . . . . . .
+11.5 | Amagansett | . . . . . . . . . . . .
+14.8 | East Hampton | . . . . . . . . . . . .
+21.3 | Bridgehampton | . . . . . . . . . . . .
+24.2 | Watermill | . . . . . . . . . . . .
+26.5 | Southampton | . . . . . . . . . . . .
+33.7 | Hampton Bays | . . . . . . . . . . . .
+38.7 | Quogue | . . . . . . . . . . . .
+41.5 | Westhampton | . . . . . . . . . . . .
+44.3 | Speonk | . . . . . . . . . . . .
+45.9 | Eastport | . . . . . . . . . . . .
+48.0 | East Moriches | . . . . . . . . . . . .
+49.4 | Center Moriches | . . . . . . . . . . . .
+52.1 | Mastic | . . . . . . . . . . . .
+56.1 | Brookhaven | . . . . . . . . . . . .
+58.0 | Bellport | . . . . . . . . . . . .
+61.8 | Patchogue | . . . . 5.13 5.42 . . . . . .
+63.2 | Blue Point | . . . . 5.16 5.45 . . . . . .
+64.2 | Bayport | . . . . 5.19 5.48 . . . . . .
+65.9 | Sayville | . . . . 5.23 5.52 . . . . . .
+68.4 | Oakdale | . . . . 5.27 5.56 . . . . . .
+70.5 | Great River | . . . . 5.31 6.00 . . . . . .
+72.6 | Islip | . . . . 5.36 6.05 . . . . . .
+75.1 | Bay Shore | . . . . 5.41 6.10 . . . . . .
+0.0 | Babylon ar | . . . . 5.49 6.18 . . . . . .
+0.0 | Babylon lv | 1.18 3.29 5.02 5.33 5.51 6.20 6.29 6.43 6.41 6.46 6.51 6.56
+2.7 | Lindenhurst | 1.22 3.33 5.06 5.37 5.55 6.24 6.34 - 6.46 6.51 6.56 7.01
+4.2 | Copiague | 1.24 3.35 5.08 5.39 5.57 6.26 6.36 - 6.49 6.54 6.59 -
+5.3 | Amityville | 1.27 3.38 5.11 5.42 6.00 6.29 6.39 - 6.52 6.57 7.02 7.05
+7.1 | Massapequa Park | 1.30 - 5.13 - 6.02 6.32 6.42 6.53 6.54 - - -
+7.9 | Massapequa | 1.32 3.43 5.15 5.47 6.05 6.34 6.44 6.55 6.57 - - 7.10
+8.8 | Seaford | 1.34 3.45 5.17 5.49 6.07 6.36 6.46 6.57 6.59 - - 7.12
+10.0 | Wantagh | 1.37 3.48 5.20 5.52 6.10 6.39 6.49 7.00 7.02 - 7.10 7.15
+11.0 | Bellmore | 1.39 3.50 5.22 5.55 6.13 6.42 6.52 - 7.05 7.07 7.13 7.18
+12.3 | Merrick | 1.42 3.53 5.25 5.58 6.16 6.45 6.55 7.04 7.08 - - 7.21
+14.1 | Freeport | 1.45 3.56 5.28 6.01 6.19 6.48 6.58 - 7.11 7.11 7.18 7.25
+15.3 | Baldwin | 1.48 3.59 5.31 6.04 6.22 6.51 7.01 7.10 7.14 7.14 - -
+17.3 | Rockville Centre | 1.51 4.02 5.34 6.07 6.25 6.54 7.04 7.13 7.18 7.18 7.23 7.31
+18.7 | Lynbrook | - - 5.37 - 6.28 - - - 7.22 7.22 - -
+20.5 | Valley Stream | - - - - - - - - - . - -
+22.9 | Springfield Gardens | 2.01 4.12 5.46 6.18 - - 7.15 7.24 - . - 7.41
+24.2 | St. Albans | 2.04 4.15 5.49 6.21 - - 7.19 - 7.33 . 7.36 7.45
+26.9 | Jamaica | 2.09 4.20 5.54 6.26 6.41 7.09 7.25 7.33 7.38 . . 7.51
+
+@table l246ib 246 Montauk Division: Jamaica - Brooklyn
+@cols 183 75 77 79 41 43 89 91 93 95 101
+@days daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri
+@start 2.13a 4.25a 5.56a 6.28a 6.43a 7.11a 7.27a 7.35a 7.40a 7.49a 7.53a
+@section A E
+0.0 | Jamaica | 2.13 4.25 5.56 6.28 6.43 7.11 7.27 7.35 7.40 . 7.53
+2.1 | Woodhaven | 2.17 4.29 6.00 6.32 6.47 - 7.32 7.40 - . -
+5.3 | East New York | 2.23 4.35 6.06 6.38 6.53 7.21 7.38 7.46 7.52 7.49 8.05
+7.7 | Brooklyn (Nostrand Avenue) | 2.28 4.40 6.11 6.43 6.58 7.26 7.43 7.51 7.57 7.54 8.10
+9.3 | Brooklyn (Flatbush Avenue) | 2.32 4.44 6.15 6.47 7.04 7.32 7.49 7.57 8.03 8.00 8.16
+
+@table l246in 246 Montauk Division: Jamaica - New York
+@cols 183 75 77 79 41 43 89 91 93 97 101
+@days daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri
+@start 2.13a 4.25a 5.56a 6.28a 6.43a 7.11a 7.26a 7.35a 7.40a 7.43a 7.54a
+@section A E
+0.0 | Jamaica | 2.13 4.25 5.56 6.28 6.43 7.11 7.26 7.35 7.40 . 7.54
+1.6 | Kew Gardens | 2.16 4.28 5.59 6.31 6.46 - - - 7.43 7.43 7.57
+2.6 | Forest Hills | 2.18 4.30 6.01 6.33 6.48 - - - - - -
+6.2 | Woodside | 2.24 4.36 6.07 6.39 6.54 - - - - - -
+11.3 | New York (Penna. Station) | 2.33 4.45 6.16 6.48 7.05 7.29 7.46 7.56 8.02 8.02 8.14
+
+@table l246jc 246 Montauk Division: Montauk - Babylon - Jamaica by the Central Branch
+@cols 31
+@days exSun
+@start 5.35a
+@section A E
+0.0 | Montauk | .
+11.5 | Amagansett | .
+14.8 | East Hampton | .
+21.3 | Bridgehampton | .
+24.2 | Watermill | .
+26.5 | Southampton | .
+33.7 | Hampton Bays | .
+38.7 | Quogue | .
+41.5 | Westhampton | .
+44.3 | Speonk | 5.35
+45.9 | Eastport | 5.39
+48.0 | East Moriches | 5.44
+49.4 | Center Moriches | 5.48
+52.1 | Mastic | 5.53
+56.1 | Brookhaven | 6.01
+58.0 | Bellport | 6.06
+61.8 | Patchogue | 6.14
+63.2 | Blue Point | 6.18
+64.2 | Bayport | 6.22
+65.9 | Sayville | 6.27
+68.4 | Oakdale | 6.32
+70.5 | Great River | 6.36
+72.6 | Islip | 6.41
+75.1 | Bay Shore | 6.47
+79.2 | Babylon | -
+87.5 | Bethpage | -
+90.6 | Hicksville | -
+96.9 | Mineola | -
+106.1 | Jamaica | 7.33
+
+@table l246jb 246 Montauk Division: Jamaica - Brooklyn
+@cols 31
+@days exSun
+@start 7.35a
+@section A E
+0.0 | Jamaica | 7.35
+2.1 | Woodhaven | 7.40
+5.3 | East New York | 7.46
+7.7 | Brooklyn (Nostrand Avenue) | 7.51
+9.3 | Brooklyn (Flatbush Avenue) | 7.57
+
+@table l246jn 246 Montauk Division: Jamaica - New York
+@cols 31
+@days exSun
+@start 7.38a
+@section A E
+0.0 | Jamaica | 7.38
+1.6 | Kew Gardens | -
+2.6 | Forest Hills | -
+6.2 | Woodside | -
+11.3 | New York (Penna. Station) | 7.57

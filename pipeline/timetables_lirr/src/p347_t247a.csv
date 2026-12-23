@@ -1,0 +1,15 @@
+# Long Island Rail Road, Official Guide, May 1948, page 347 (Brendan's image, 22 Dec 2026): Table 247a, West Hempstead Branch (Valley Stream, Westwood, Malverne, Lake View, Hempstead Gardens, West Hempstead). DAYLIGHT SAVING TIME (take an hour off). Only leaving times are printed. days: w week-days, y Mon. - Fri., k Saturday, s Sunday.
+# x: 6.44 p.m. from New York leaves 5 minutes earlier on Saturday.
+from,days,to,times
+New York,w,WH,12.41a 6.19a 6.51a 7.52a 9.03a 9.56a 10.58a 3.27p 4.20p 4.44p 5.32p x6.44p 7.23p 7.56p 8.56p 9.58p 10.55p 11.36p
+New York,y,WH,11.58a 12.55p 1.58p 5.07p 6.01p
+New York,k,WH,12.25p 1.20p 2.30p
+New York,s,WH,12.41a 4.49a 6.19a 9.14a 11.17a 1.08p 4.51p 6.14p 7.17p 9.30p 11.36p
+Brooklyn,w,WH,12.38a 6.20a 6.53a 7.52a 9.01a 9.58a 10.58a 3.25p 4.18p 4.40p 5.26p 6.42p 7.23p 7.58p 8.58p 9.58p 10.59p 11.41p
+Brooklyn,y,WH,11.58a 12.55p 1.58p 5.08p 5.58p
+Brooklyn,k,WH,12.24p 1.22p 2.32p
+Brooklyn,s,WH,12.38a 4.50a 6.20a 9.14a 11.22a 1.10p 4.52p 6.06p 7.13p 9.28p 11.41p
+West Hempstead,w,NY and Brooklyn,12.04a 6.17a 6.39a 7.13a 7.47a 8.16a 8.50a 10.12a 11.19a 4.29p 5.31p 6.58p 8.12p 9.12p 10.12p 11.14p
+West Hempstead,y,NY and Brooklyn,12.12p 1.12p 2.12p 3.10p 7.34p
+West Hempstead,k,NY and Brooklyn,12.09p 1.39p 2.43p 3.39p
+West Hempstead,s,NY and Brooklyn,6.44a 8.25a 10.52a 12.54p 3.01p 5.54p 7.15p 8.40p 10.42p

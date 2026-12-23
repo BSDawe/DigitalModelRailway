@@ -1,0 +1,14 @@
+# Long Island Rail Road, Official Guide, May 1948, pages 345 and 346 (Brendan's images, 22 Dec 2026): Table 247, North Side Division, New York - Port Washington. DAYLIGHT SAVING TIME (take an hour off). Only leaving times are printed: no arrivals.
+# Miles: Woodside 5.1, Elmhurst 6.6, Corona 7.4, United Nations 8.7, Flushing (Main Street) 9.5, Murray Hill 10.3, Broadway 11.0, Auburndale 11.7, Bayside 12.6, Douglaston 13.9, Little Neck 14.5, Great Neck 15.7, Manhasset 17.2, Plandome 18.3, Port Washington 19.9.
+# days: w week-days, y Mon. - Fri., k Saturday, s Sunday. GN = to or from Great Neck only.
+from,days,to,times
+New York,w,PW,12.12a 12.45a 1.42a 3.12a 5.45a 7.47a 8.37a 9.12a 9.42a 10.12a 10.42a 11.12a 11.42a 12.12p 12.42p 1.12p 1.42p 2.12p 2.42p 3.12p 3.42p 6.42p 7.12p 7.42p 8.12p 8.42p 9.12p 9.42p 10.12p 10.42p 11.12p 11.42p
+New York,y,PW,6.48a 4.28p 4.55p 5.11p 5.19p 5.25p 5.37p 5.39p 5.55p 6.21p
+New York,k,PW,6.59a 4.12p 4.42p 5.12p 5.42p 6.12p
+New York,y,GN,7.18a 8.07a 4.09p 4.32p 5.59p 6.03p
+New York,s,PW,12.12a 12.45a 1.42a 3.12a 6.45a 8.12a 9.12a 10.12a 11.12a 11.42a 12.12p 12.42p 1.12p 1.42p 2.12p 2.42p 3.12p 3.42p 4.12p 4.42p 5.12p 5.42p 6.12p 6.42p 7.12p 7.42p 8.12p 8.42p 9.12p 9.42p 10.12p 10.42p 11.12p 11.42p
+Port Washington,w,NY,12.02a 1.10a 2.02a 4.25a 5.00a 6.00a 6.30a 6.59a 8.12a 9.32a 10.02a 10.32a 11.02a 11.32a 12.02p 12.32p 1.02p 1.32p 2.02p 2.32p 3.02p 3.32p 4.02p 7.32p 8.02p 8.32p 9.02p 9.32p 10.02p 10.32p 11.02p 11.32p
+Port Washington,y,NY,7.14a 7.37a 7.57a 8.04a 8.39a 9.00a 4.35p 5.17p 6.40p
+Port Washington,k,NY,7.26a 7.50a 8.36a 9.02a 4.32p 5.32p 6.02p 6.32p
+Great Neck,y,NY,7.35a 7.52a 8.00a 8.30a 8.54a 9.14a 5.55p 6.40p 7.10p
+Port Washington,s,NY,12.02a 1.10a 2.02a 6.00a 6.59a 8.02a 9.02a 10.02a 11.02a 11.32a 12.02p 12.32p 1.02p 1.32p 2.02p 2.32p 3.02p 3.32p 4.02p 4.32p 5.02p 5.32p 6.02p 6.32p 7.02p 7.32p 8.02p 8.32p 9.02p 9.32p 10.02p 10.32p 11.02p 11.32p
