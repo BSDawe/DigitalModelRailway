@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=815 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=814 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=810 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=811 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=812 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=813 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Newfield, N.J.|PRR_NEWFIELD_NJ",1,E,5.25p,4.51p,6.12a,6.25a,,
+2.9,"Forest Grove, N.J.|PRR_FOREST_GROVE_NJ",0,E,f5.31p,f4.45p,f6.06a,f6.31a,,
+4.5,"Minotola, N.J.|PRR_MINOTOLA_NJ",0,E,f5.37p,4.39p,6.00a,f6.35a,,
+5.7,"Buena, N.J.|PRR_BUENA_NJ",0,E,f5.40p,f4.36p,f5.57a,f6.38a,,
+9.1,"Richland, N.J.|PRR_RICHLAND_NJ",0,E,f5.47p,4.29p,5.50a,f6.45a,,
+10.9,"Mizpah, N.J.|PRR_MIZPAH_NJ",0,E,f5.51p,f4.25p,f5.46a,f6.49a,,
+17.2,"May's Landing, N.J.|PRR_MAYS_LANDING_NJ",0,E,6.04p,4.12p,5.33a,7.02a,8.35a,11.25a
+20.8,"Reega, N.J.|PRR_REEGA_NJ",0,E,f6.12p,f4.04p,f5.25a,f7.10a,f8.26a,f11.33a
+23.5,"McKee City, N.J.|PRR_MCKEE_CITY_NJ",0,E,f6.17p,f3.59p,f5.20a,7.16a,f8.20a,f11.39a
+25.3,"Cardiff, N.J.|PRR_CARDIFF_NJ",0,E,f6.21p,f3.55p,f5.16a,f7.20a,f8.16a,f11.43a
+27.4,"Mount Calvary, N.J.|PRR_MOUNT_CALVARY_NJ",0,E,f6.25p,f3.51p,f5.12a,f7.24a,f8.11a,
+28.9,"Pleasantville, N.J.|PRR_PLEASANTVILLE_NJ",0,E,6.33p,3.47p,5.08a,7.33a,8.07a,11.53a
+34.0,"Atlantic City, N.J.|PRR_ATLANTIC_CITY_NJ",1,E,6.45p,3.35p,4.55a,7.45a,7.55a,12.05p

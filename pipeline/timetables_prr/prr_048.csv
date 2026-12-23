@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=805 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=822 dir=up days="Sat" kind=passenger
+#train col=c2 num=812 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=835 dir=down days="Mon,Sun" kind=passenger
+#train col=c4 num=832 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Red Bank, N.J.|PRR_RED_BANK_NJ",1,E,5.47a,2.30p,6.10p,,
+6.0,"Long Branch, N.J.|PRR_LONG_BRANCH_NJ",1,E,6.01a,2.21p,5.58p,6.40p,9.35a
+10.2,"Allenhurst, N.J.|PRR_ALLENHURST_NJ",0,E,6.07a,2.14p,5.51p,,
+11.0,"North Asbury Park, N.J.|PRR_NORTH_ASBURY_PARK_NJ",0,E,6.10a,2.10p,5.46p,,
+11.7,"Asbury Park and Ocean Grove, N.J.|PRR_ASBURY_PARK_AND_OCEAN_GROVE_NJ",1,E,6.13a,2.08p,5.43p,6.50p,9.26a
+12.6,"Bradley Beach, N.J.|PRR_BRADLEY_BEACH_NJ",0,E,6.16a,2.04p,5.40p,6.54p,9.22a
+13.5,"Avon-by-the-Sea (Neptune City), N.J.|PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ",0,E,6.18a,,,,9.19a
+14.3,"Belmar, N.J.|PRR_BELMAR_NJ",0,E,6.21a,1.59p,5.36p,7.00p,9.16a
+16.4,"Spring Lake - Spring Lake Heights, N.J.|PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ",0,E,6.25a,1.55p,5.32p,7.05p,9.12a
+17.8,"Sea Girt, N.J.|PRR_SEA_GIRT_NJ",1,E,6.28a,1.52p,5.29p,7.09p,9.09a
+18.4,"Manasquan (P.R.R.), N.J.|PRR_MANASQUAN_P_R_R_NJ",0,E,6.30a,1.49p,5.27p,7.11p,f9.07a
+21.3,"Allenwood, N.J.|PRR_ALLENWOOD_NJ",0,E,f6.34a,f1.44p,f5.22p,,
+26.3,"Farmingdale, N.J.|PRR_FARMINGDALE_NJ",0,E,6.41a,f1.38p,5.16p,f7.21p,f8.57a
+33.8,"Freehold, N.J.|PRR_FREEHOLD_NJ",1,E,6.56a,1.26p,5.06p,7.33p,8.45a
+38.5,"Englishtown, N.J.|PRR_ENGLISHTOWN_NJ",0,E,7.05a,1.18p,4.56p,,
+45.3,"Jamesburg, N.J.|PRR_JAMESBURG_NJ",1,E,7.17a,1.07p,4.46p,7.52p,8.27a
+50.9,"Monmouth Junction, N.J.|PRR_MONMOUTH_JUNCTION_NJ",0,E,7.26a,12.58p,4.37p,,
+55.4,"Plainsboro, N.J.|PRR_PLAINSBORO_NJ",0,E,7.32a,,,,
+56.9,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,7.35a,12.51p,4.30p,8.09p,8.12a
+66.6,"Trenton, N.J.|NH_TRENTON_N_J",1,E,7.46a,12.40p,4.18p,8.20p,8.00a

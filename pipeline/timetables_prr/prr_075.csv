@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 75 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=498 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=499 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Crisfield, Md.|PRR_CRISFIELD_MD",1,E,4.30p,1.50p
+0.6,"Pine Street (Crisfield), Md.|PRR_PINE_STREET_CRISFIELD_MD",0,E,4.35p,1.20p
+6.5,"Marion, Md.|PRR_MARION_MD",1,E,5.07p,12.45p
+10.0,"Kingston, Md.|PRR_KINGSTON_MD",0,E,5.20p,12.20p
+13.7,"Westover, Md.|PRR_WESTOVER_MD",0,E,5.35p,12.05p
+19.2,"Princess Anne, Md.|PRR_PRINCESS_ANNE_MD",1,E,6.10p,11.34a
+32.3,"Salisbury, Md.|PRR_SALISBURY_MD",1,E,6.35p,
+38.2,"Delmar, Md.|PRR_DELMAR_MD",1,E,6.50p,

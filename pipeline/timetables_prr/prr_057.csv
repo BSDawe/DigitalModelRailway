@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=520 dir=down days="Tue,Wed,Thu,Fri" kind=passenger name="The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)"
+#train col=c1 num=523 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=521 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=529 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=528 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=527 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=526 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=522 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.30a,8.15a,7.30a,4.45p,4.25p,4.10p,1.30p,5.55a
+3.2,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,5.38a,8.07a,7.22a,4.37p,4.33p,4.02p,1.38p,6.03a
+4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,5.43a,8.03a,7.18a,4.33p,4.38p,3.58p,1.42p,6.07a
+5.6,"Homewood, Pa.|PRR_HOMEWOOD_PA",0,E,5.46a,8.00a,7.15a,4.30p,4.41p,3.54p,1.45p,6.10a
+6.6,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,5.49a,7.57a,7.12a,4.27p,4.45p,3.51p,1.48p,6.13a
+7.3,"Edgewood, Pa.|PRR_EDGEWOOD_PA",0,E,5.51a,7.55a,7.09a,4.25p,4.47p,3.48p,1.50p,6.15a
+8.1,"Swissvale, Pa.|PRR_SWISSVALE_PA",0,E,5.54a,7.52a,7.06a,4.22p,4.49p,3.45p,1.52p,6.18a
+9.0,"Hawkins (Rankin), Pa.|PRR_HAWKINS_RANKIN_PA",0,E,5.56a,7.49a,7.03a,,4.52p,3.43p,1.55p,6.21a
+9.6,"Copeland, Pa.|PRR_COPELAND_PA",0,E,5.58a,7.47a,7.01a,4.19p,4.54p,3.41p,1.57p,6.24a
+10.1,"Braddock, Pa.|PRR_BRADDOCK_PA",0,E,6.01a,7.45a,6.59a,4.17p,4.56p,3.39p,1.59p,6.27a
+10.9,"Bessemer, Pa.|PRR_BESSEMER_PA",0,E,6.03a,,,4.15p,4.58p,3.37p,2.01p,6.30a
+12.2,"East Pittsburgh, Pa.|PRR_EAST_PITTSBURGH_PA",0,E,6.07a,7.40a,6.54a,4.12p,5.01p,3.31p,2.04p,6.34a
+12.7,"Turtle Creek, Pa.|PRR_TURTLE_CREEK_PA",0,E,6.09a,,6.52a,4.04p,5.03p,3.28p,,6.36a
+13.8,"Wilmerding, Pa.|PRR_WILMERDING_PA",0,E,6.13a,7.36a,6.50a,4.01p,5.06p,3.26p,2.09p,6.38a
+15.4,"Pitcairn, Pa.|PRR_PITCAIRN_PA",0,E,6.16a,7.32a,6.46a,3.57p,5.10p,3.23p,2.13p,6.42a
+17.0,"Trafford, Pa.|PRR_TRAFFORD_PA",0,E,6.20a,7.29a,6.43a,3.53p,5.13p,3.20p,2.17p,6.46a
+17.4,"North Trafford, Pa.|PRR_NORTH_TRAFFORD_PA",1,E,6.22a,7.26a,6.40a,3.50p,5.16p,3.18p,2.20p,6.48a

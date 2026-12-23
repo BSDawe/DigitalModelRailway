@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2500 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2507 dir=up days="Sat" kind=passenger
+#train col=c2 num=2509 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=815 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=814 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Trenton, N.J.|NH_TRENTON_N_J",1,E,4.25a,1.37p,6.35p,7.24p,2.00p
+9.7,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,,,,7.13p,2.12p
+15.7,"Monmouth Junction, N.J.|PRR_MONMOUTH_JUNCTION_NJ",0,E,,,,7.04p,2.20p
+21.3,"Jamesburg, N.J.|PRR_JAMESBURG_NJ",1,E,5.15a,1.10p,6.08p,6.55p,2.29p
+23.1,"Helmetta, N.J.|PRR_HELMETTA_NJ",0,E,5.19a,1.00p,5.36p,,
+24.4,"Outcalt, N.J.|PRR_OUTCALT_NJ",0,E,f5.21a,f12.57p,f5.32p,,
+25.3,"Spotswood, N.J.|PRR_SPOTSWOOD_NJ",0,E,5.24a,12.55p,5.30p,,
+26.6,"East Spotswood, N.J.|PRR_EAST_SPOTSWOOD_NJ",0,E,f5.26a,f12.53p,f5.27p,,
+27.5,"Old Bridge, N.J.|PRR_OLD_BRIDGE_NJ",0,E,5.31a,12.51p,5.25p,,
+36.7,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,5.49a,12.38p,5.10p,,
+40.2,"Woodbridge, N.J.|PRR_WOODBRIDGE_NJ",0,E,5.56a,12.31p,5.03p,,
+41.0,"Edgar, N.J.|PRR_EDGAR_NJ",0,E,5.58a,f12.28p,,,
+41.7,"Avenel, N.J.|PRR_AVENEL_NJ",0,E,6.01a,12.26p,f4.59p,,
+43.9,"Rahway, N.J.|PRR_RAHWAY_NJ",1,E,6.07a,12.22p,4.55p,,
+44.5,"North Rahway, N.J.|PRR_NORTH_RAHWAY_NJ",0,E,6.09a,,,,
+46.0,"Linden, N.J.|PRR_LINDEN_NJ",0,E,6.12a,12.18p,4.51p,,
+48.6,"South Elizabeth, N.J.|PRR_SOUTH_ELIZABETH_NJ",0,E,6.16a,,,,
+49.2,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,6.19a,12.13p,4.45p,,
+50.3,"North Elizabeth, N.J.|PRR_NORTH_ELIZABETH_NJ",0,E,6.22a,12.10p,4.42p,,
+53.7,"Newark (South Street), N.J.|PRR_NEWARK_SOUTH_STREET_NJ",0,E,6.26a,12.06p,,,
+54.7,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,6.29a,12.04p,4.36p,,
+64.7,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,6.45a,11.50a,4.20p,,

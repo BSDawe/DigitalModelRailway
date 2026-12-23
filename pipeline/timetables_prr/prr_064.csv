@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 64 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=645 dir=down days="daily" kind=passenger
+#train col=c1 num=639 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=638 dir=up days="daily" kind=passenger
+#train col=c3 num=644 dir=up days="ex Sun" kind=passenger
+#train col=c4 num=643 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=637 dir=down days="Sat" kind=passenger
+#train col=c6 num=640 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,11.45p,5.45a,3.50a,7.30p,4.14p,12.05p,6.35a
+8.0,"Mechanicsburg, Pa.|PRR_MECHANICSBURG_PA",0,E,11.59p,6.12a,3.31a,7.08p,4.31p,12.21p,6.19a
+11.8,"New Kingston, Pa.|PRR_NEW_KINGSTON_PA",0,E,,6.22a,,6.52p,f4.39p,f12.29p,f6.12a
+18.3,"Carlisle, Pa.|PRR_CARLISLE_PA",1,E,12.15a,6.48a,3.13a,6.40p,4.53p,12.43p,6.01a
+23.6,"Greason, Pa.|PRR_GREASON_PA",0,E,,6.59a,,6.20p,5.04p,12.54p,f5.50a
+30.0,"Newville, Pa.|PRR_NEWVILLE_PA",0,E,12.32a,7.10a,,6.07p,5.14p,1.04p,5.39a
+34.0,"Oakville, Pa.|PRR_OAKVILLE_PA",0,E,,7.15a,,6.00p,5.20p,1.10p,f5.34a
+40.6,"Shippensburg, Pa.|PRR_SHIPPENSBURG_PA",0,E,12.49a,7.30a,2.40a,5.47p,5.35p,1.25p,5.24a
+47.1,"Scotland, Pa.|PRR_SCOTLAND_PA",0,E,,7.42a,,5.33p,5.48p,1.38p,f5.13a
+51.6,"Chambersburg, Pa.|PRR_CHAMBERSBURG_PA",1,E,1.05a,7.50a,2.14a,5.09p,5.55p,1.45p,5.05a
+57.5,"Marion, Pa.|PRR_MARION_PA",1,E,,8.18a,,4.59p,,,
+62.5,"Greencastle (Waynesboro), Pa.|PRR_GREENCASTLE_WAYNESBORO_PA",0,E,f1.34a,8.40a,2.01a,4.51p,,,
+69.6,"Maugansville, Md.|PRR_MAUGANSVILLE_MD",0,E,,8.53a,,4.37p,,,
+73.3,"Hagerstown, Md.|PRR_HAGERSTOWN_MD",1,E,1.55a,9.15a,1.45a,4.30p,,,

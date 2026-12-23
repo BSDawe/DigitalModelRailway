@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=941 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=942 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=921 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=924 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Apollo, Pa.|PRR_APOLLO_PA",1,E,5.10a,6.37p,,
+1.4,"West Apollo, Pa.|PRR_WEST_APOLLO_PA",0,E,,f6.30p,,
+4.1,"Vandergrift, Pa.|PRR_VANDERGRIFT_PA",0,E,5.22a,6.23p,,
+8.1,"Hyde Park, Pa.|PRR_HYDE_PARK_PA",0,E,5.28a,f6.15p,,
+9.4,"Leechburg, Pa.|PRR_LEECHBURG_PA",0,E,5.32a,6.11p,,
+12.0,"Bagdad, Pa.|PRR_BAGDAD_PA",0,E,f5.39a,f6.05p,,
+14.5,"Kiskiminetas Junction, Pa.|PRR_KISKIMINETAS_JUNCTION_PA",0,E,5.45a,5.59p,6.24a,4.05p
+15.8,"Freeport, Pa.|PRR_FREEPORT_PA",1,E,5.48a,5.53p,6.26a,4.02p
+20.6,"Natrona, Pa.|PRR_NATRONA_PA",0,E,5.56a,5.45p,6.34a,3.50p
+21.5,"Brackenridge, Pa.|PRR_BRACKENRIDGE_PA",0,E,5.59a,5.42p,6.37a,3.46p
+22.6,"Tarentum, Pa.|PRR_TARENTUM_PA",0,E,6.02a,5.38p,6.40a,3.42p
+23.3,"West Tarentum, Pa.|PRR_WEST_TARENTUM_PA",0,E,f6.04a,5.34p,6.42a,f3.37p
+24.2,"Creighton, Pa.|PRR_CREIGHTON_PA",0,E,f6.06a,5.32p,6.45a,3.34p
+24.8,"Glassmere, Pa.|PRR_GLASSMERE_PA",0,E,f6.08a,,f6.47a,3.31p
+25.8,"West New Kensington, Pa.|PRR_WEST_NEW_KENSINGTON_PA",0,E,f6.11a,,f6.50a,3.28p
+27.4,"Springdale, Pa.|PRR_SPRINGDALE_PA",0,E,6.15a,5.26p,6.53a,3.25p
+28.2,"Colfax, Pa.|PRR_COLFAX_PA",0,E,6.18a,f5.23p,6.56a,f3.22p
+29.5,"Cheswick, Pa.|PRR_CHESWICK_PA",0,E,6.21a,5.21p,6.59a,3.20p
+31.5,"Harmarville, Pa.|PRR_HARMARVILLE_PA",0,E,f6.25a,f5.16p,f7.03a,f3.14p
+34.0,"Glenover, Pa.|PRR_GLENOVER_PA",0,E,,5.12p,f7.07a,
+34.9,"Blawnox, Pa.|PRR_BLAWNOX_PA",0,E,6.32a,5.10p,7.10a,3.08p
+37.0,"Aspinwall, Pa.|PRR_ASPINWALL_PA",0,E,6.38a,5.06p,7.17a,3.03p
+40.1,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,6.50a,4.57p,7.26a,2.53p
+41.0,"Roup, Pa.|PRR_ROUP_PA",0,E,6.52a,4.55p,7.28a,2.50p
+41.5,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,6.54a,4.53p,7.30a,2.48p
+44.7,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,7.02a,4.45p,7.38a,2.40p

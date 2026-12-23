@@ -1,0 +1,46 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1073 dir=down days="daily" kind=passenger
+#train col=c1 num=1075 dir=down days="Sat" kind=passenger
+#train col=c2 num=1077 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=1079 dir=down days="Fri" kind=passenger
+#train col=c4 num=1070 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=1072 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=1078 dir=up days="Mon,Sun" kind=passenger
+#train col=c7 num=1080 dir=up days="Mon,Sun" kind=passenger
+#train col=c8 num=2552 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=2554 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=2560 dir=up days="Sat" kind=passenger
+#train col=c11 num=2568 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c12 num=2582 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c13 num=2557 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c14 num=2559 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c15 num=2577 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c16 num=2570 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c17 num=2561 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c18 num=2569 dir=down days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,9.15a,12.10p,2.05p,5.40p,11.10a,4.55p,6.55p,9.10p,,,,,,,,,,,
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,9.30a,12.25p,2.20p,5.55p,10.54a,4.40p,6.40p,8.53p,,,,,,,,,,,
+15.5,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,9.38a,,,,10.46a,4.32p,,,,,,,,,,,,,
+32.7,"New Brunswick, N.J.|PRR_NEW_BRUNSWICK_NJ",1,E,9.54a,12.48p,2.43p,,10.28a,,,,,,,,,,,,,,
+48.4,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,,1.03p,3.00p,,,3.56p,,,,,,,,,,,,,
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,ar 10.19a / lv 10.24a,ar 1.14p / lv 1.19p,ar 3.10p / lv 3.16p,ar 6.41p / lv 6.46p,ar 9.56a / lv 10.02a,ar 3.38p / lv 3.44p,ar 5.42p / lv 5.50p,ar 8.02p / lv 8.08p,6.20a,7.35a,1.33p,5.31p,10.42p,4.37a,5.30a,4.18p,6.12p,6.00a,11.20a
+58.8,"Trenton (Broad St.), N.J.|PRR_TRENTON_BROAD_ST_NJ",0,E,,,,,,,,,6.18a,7.33a,f1.31p,f5.29p,,,f5.32a,4.20p,,6.02a,11.22a
+59.5,"Trenton (Lalor St.), N.J.|PRR_TRENTON_LALOR_ST_NJ",0,E,,,,,,,,,f6.16a,,,,,,,f4.22p,,f6.04a,
+64.2,"Bordentown, N.J.|PRR_BORDENTOWN_NJ",0,E,,,,,,,,,6.08a,7.24a,1.22p,5.19p,10.32p,4.46a,5.40a,4.31p,6.02p,6.13a,11.30a
+65.2,"Fieldsboro, N.J.|PRR_FIELDSBORO_NJ",0,E,,,,,,,,,,,f1.19p,f5.15p,,f4.48a,,,,,
+68.0,"Roebling, N.J.|PRR_ROEBLING_NJ",0,E,,,,,,,,,5.57a,7.16a,1.15p,5.11p,10.26p,4.52a,5.46a,4.39p,5.54p,6.19a,11.36a
+68.9,"Florence, N.J.|PRR_FLORENCE_NJ",0,E,,,,,,,,,f5.54a,f7.13a,,5.08p,f10.24p,f4.54a,,f4.41p,5.52p,f6.21a,f11.38a
+72.9,"East Burlington, N.J.|PRR_EAST_BURLINGTON_NJ",0,E,,,,,,,,,5.48a,7.07a,1.09p,,,,,,,,
+73.4,"Burlington, N.J.|PRR_BURLINGTON_NJ",1,E,10.46a,1.41p,3.38p,7.08p,9.33a,3.16p,5.18p,7.39p,5.45a,7.04a,1.06p,4.59p,10.15p,5.02a,5.57a,4.54p,5.40p,6.31a,11.47a
+75.7,"Edgewater Park, N.J.|PRR_EDGEWATER_PARK_NJ",0,E,,,,,,,,,5.38a,6.57a,f1.02p,4.55p,f10.11p,f5.06a,f6.01a,f4.58p,5.36p,6.35a,
+76.6,"Beverly, N.J.|PRR_BEVERLY_NJ",0,E,,,,,,,,,5.36a,6.55a,1.00p,4.52p,10.09p,5.08a,6.04a,5.00p,5.34p,6.38a,11.52a
+77.6,"Perkins, N.J.|PRR_PERKINS_NJ",0,E,,,,,,,,,,,,f4.48p,f10.06p,,f6.06a,,f5.31p,,
+78.9,"Delanco, N.J.|PRR_DELANCO_NJ",0,E,,,,,,,,,5.31a,6.48a,12.56p,4.46p,10.04p,5.15a,6.09a,5.04p,5.29p,6.42a,f11.56a
+79.5,"Riverside, N.J.|PRR_RIVERSIDE_NJ",0,E,,,,,,,,,5.28a,6.45a,12.54p,4.43p,10.02p,5.18a,6.11a,5.12p,5.26p,6.47a,11.59a
+83.0,"Riverton, N.J.|PRR_RIVERTON_NJ",0,E,,,,,,,,,5.22a,6.37a,12.48p,4.37p,9.56p,5.24a,6.16a,5.17p,5.18p,6.53a,12.04p
+83.6,"Palmyra, N.J.|PRR_PALMYRA_NJ",0,E,,,,,,,,,5.20a,6.34a,12.46p,4.34p,9.54p,5.27a,6.18a,5.21p,5.15p,6.56a,12.07p
+86.3,"Delair, N.J.|PRR_DELAIR_NJ",0,E,,,,,,,,,f5.14a,f6.29a,12.40p,4.29p,f9.50p,5.33a,6.24a,f5.26p,5.08p,f7.01a,
+88.9,"Pavonia, N.J.|PRR_PAVONIA_NJ",0,E,,,,,,,,,5.10a,f6.25a,f12.36p,f4.25p,f9.46p,5.38a,6.28a,f5.30p,,,f12.14p
+90.6,"Broadway (Camden), N.J.|PRR_BROADWAY_CAMDEN_NJ",0,E,,,,,,,,,5.06a,6.21a,12.31p,4.21p,9.41p,5.43a,6.33a,5.35p,5.01p,7.09a,12.19p
+91.2,"Camden (Federal Street), N.J.|PRR_CAMDEN_FEDERAL_STREET_NJ",1,E,,,,,,,,,5.03a,6.18a,12.28p,4.18p,9.38p,5.46a,6.36a,5.38p,4.58p,7.12a,12.22p

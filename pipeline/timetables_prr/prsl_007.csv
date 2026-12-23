@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=828 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=827 dir=up days="Sat" kind=passenger
+#train col=c2 num=829 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=831 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Penns Grove, N.J.|PRR_PENNS_GROVE_NJ",1,E,5.25a,2.05p,5.02p,6.10p
+0.7,"Friendship, N.J.|PRR_FRIENDSHIP_NJ",0,E,f5.30a,f2.00p,f4.56p,f6.05p
+2.0,"Perkintown, N.J.|PRR_PERKINTOWN_NJ",0,E,f5.32a,f1.57p,f4.53p,f6.02p
+3.0,"Oldman, N.J.|PRR_OLDMAN_NJ",0,E,f5.34a,,f4.51p,f6.00p
+4.1,"Pedricktown, N.J.|PRR_PEDRICKTOWN_NJ",0,E,5.36a,f1.53p,f4.49p,f5.58p
+4.9,"Jumbo, N.J.|PRR_JUMBO_NJ",0,E,f5.38a,f1.50p,f4.46p,f5.56p
+5.7,"Centre Square, N.J.|PRR_CENTRE_SQUARE_NJ",0,E,f5.41a,f1.48p,f4.44p,f5.54p
+7.2,"Prospect, N.J.|PRR_PROSPECT_NJ",0,E,f5.43a,,f4.41p,f5.51p
+8.1,"Bridgeport, N.J.|PRR_BRIDGEPORT_NJ",0,E,5.45a,f1.43p,f4.39p,f5.48p
+10.5,"Repaupo, N.J.|PRR_REPAUPO_NJ",0,E,f5.51a,f1.38p,f4.34p,f5.43p
+12.0,"Gibbstown, N.J.|PRR_GIBBSTOWN_NJ",0,E,5.54a,f1.35p,f4.31p,f5.40p
+14.8,"Paulsboro, N.J.|PRR_PAULSBORO_NJ",0,E,5.59a,1.29p,4.25p,5.34p
+17.5,"Thoroughfare, N.J.|PRR_THOROUGHFARE_NJ",0,E,f6.04a,f1.23p,f4.19p,f5.28p
+19.4,"West End, N.J.|PRR_WEST_END_NJ",0,E,f6.07a,f1.20p,f4.16p,f5.25p
+20.3,"Woodbury, N.J.|PRR_WOODBURY_NJ",1,E,6.11a,1.18p,4.14p,5.23p

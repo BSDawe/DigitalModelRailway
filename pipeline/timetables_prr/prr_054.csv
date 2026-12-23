@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 54 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=586 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=589 dir=up days="Sun" kind=passenger
+#train col=c2 num=587 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=588 dir=down days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Bellefonte, Pa.|PRR_BELLEFONTE_PA",1,E,10.00a,9.15a,9.25a,10.10a
+3.6,"Pleasant Gap, Pa.|PRR_PLEASANT_GAP_PA",0,E,f10.11a,f9.03a,f9.09a,f10.21a
+5.3,"Rockview, Pa.|PRR_ROCKVIEW_PA",0,E,f10.17a,f8.59a,f9.04a,f10.25a
+9.2,"Lemont (State College), Pa.|PRR_LEMONT_STATE_COLLEGE_PA",0,E,10.25a,8.51a,8.56a,10.36a
+18.2,"Centre Hall, Pa.|PRR_CENTRE_HALL_PA",0,E,10.45a,8.28a,8.23a,f10.55a
+24.1,"Rising Springs, Pa.|PRR_RISING_SPRINGS_PA",0,E,11.15a,8.14a,8.09a,f11.20a
+30.9,"Coburn, Pa.|PRR_COBURN_PA",0,E,11.55a,7.59a,7.54a,f11.35a
+33.6,"Ingleby, Pa.|PRR_INGLEBY_PA",0,E,f12.01p,f7.52a,f7.48a,f11.41a
+42.7,"Weiker, Pa.|PRR_WEIKER_PA",0,E,f12.21p,f7.29a,f7.25a,f12.01p
+43.9,"Pardee, Pa.|PRR_PARDEE_PA",0,E,f12.24p,f7.26a,f7.21a,f12.05p
+47.9,"Glen Iron, Pa.|PRR_GLEN_IRON_PA",0,E,f12.34p,f7.19a,7.15a,f12.12p
+51.3,"Millmont, Pa.|PRR_MILLMONT_PA",0,E,f12.44p,f7.12a,7.07a,f12.20p
+52.2,"Swengel, Pa.|PRR_SWENGEL_PA",0,E,f12.47p,f7.10a,f7.04a,f12.23p
+56.7,"Mifflinburg, Pa.|PRR_MIFFLINBURG_PA",0,E,12.57p,7.01a,6.55a,f12.33p
+60.5,"Vicksburg, Pa.|PRR_VICKSBURG_PA",0,E,f1.05p,,f6.47a,f12.42p
+66.0,"Lewisburg, Pa.|PRR_LEWISBURG_PA",1,E,1.20p,6.42a,6.32a,12.55p
+67.6,"Montandon, Pa.|PRR_MONTANDON_PA",1,E,1.25p,6.35a,f6.22a,1.00p
+74.6,"Northumberland, Pa.|DLW_NORTHUMBERLAND_PA",0,E,f1.33p,f6.25a,f6.11a,f1.08p
+76.6,"Sunbury, Pa.|DLW_SUNBURY_PA",1,E,1.40p,6.20a,6.05a,1.13p

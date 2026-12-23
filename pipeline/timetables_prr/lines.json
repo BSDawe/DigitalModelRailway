@@ -1,0 +1,3050 @@
+{
+"022": {
+"tables": [
+"t022s",
+"t022n"
+],
+"states": "NY NJ PA",
+"drop": [
+"Philadelphia (Broad St. Suburban Station)",
+"Jersey City (Exchange Place)"
+]
+},
+"022j": {
+"tables": [
+"t022s",
+"t022n"
+],
+"states": "NY NJ PA",
+"drop": [
+"Philadelphia (Broad St. Suburban Station)",
+"New York (Penna. Station)"
+]
+},
+"023": {
+"tables": [
+"t023n",
+"t023s"
+],
+"states": "NJ PA"
+},
+"024": {
+"tables": [
+"t024n",
+"t024s"
+],
+"states": "NJ PA",
+"drop": [
+"Delaware",
+"Portland",
+"Water Gap",
+"Stroudsburg",
+"Cresco",
+"Pocono Summit",
+"Scranton"
+],
+"pt": {
+"Manunka Chunk": [
+-75.0465,
+40.857
+]
+}
+},
+"026m": {
+"tables": [
+"t026mo",
+"t026mi"
+],
+"states": "NY NJ",
+"drop": [
+"Jersey City (Exchange Place)"
+]
+},
+"026p": {
+"tables": [
+"t026po",
+"t026pi"
+],
+"states": "NY NJ",
+"drop": [
+"Jersey City (Exchange Place)"
+]
+},
+"032": {
+"tables": [
+"t032e",
+"t032w"
+],
+"states": "NJ PA",
+"pt": {
+"Barnegat Pier": [
+-74.115,
+39.926
+]
+},
+"drop": [
+"Philadelphia (Market Street Wharf)"
+]
+},
+"034": {
+"tables": [
+"t034s",
+"t034n"
+],
+"states": "NY NJ",
+"drop": [
+"Jersey City (Exchange Place)"
+]
+},
+"038": {
+"tables": [
+"t038s",
+"t038n"
+],
+"states": "NY NJ",
+"drop": [
+"Jersey City (Exchange Place)"
+]
+},
+"039": {
+"tables": [
+"t039e",
+"t039w"
+],
+"states": "NJ"
+},
+"039a": {
+"tables": [
+"t039a",
+"t039b"
+],
+"states": "NJ"
+},
+"069": {
+"tables": [
+"t069o",
+"t069i"
+],
+"states": "PA"
+},
+"071": {
+"tables": [
+"t071o",
+"t071i"
+],
+"states": "PA",
+"toward": {
+"White Marsh": [
+-75.23,
+40.13
+]
+}
+},
+"072": {
+"tables": [
+"t072s",
+"t072n"
+],
+"states": "MD",
+"pt": {
+"Pope's Creek": [
+-76.99227,
+38.39905
+]
+}
+},
+"073": {
+"tables": [
+"t073s",
+"t073n"
+],
+"states": "PA DE MD DC"
+},
+"075": {
+"tables": [
+"t075s",
+"t075n"
+],
+"states": "PA DE",
+"drop": [
+"Philadelphia (Broad St. Suburban Station)"
+]
+},
+"076": {
+"tables": [
+"t076s",
+"t076n"
+],
+"states": "MD DC"
+},
+"077": {
+"tables": [
+"t077o",
+"t077i"
+],
+"states": "PA",
+"drop": [
+"Philadelphia (Broad St.)"
+]
+},
+"078": {
+"tables": [
+"t078s",
+"t078n"
+],
+"states": "DE MD VA"
+},
+"080": {
+"tables": [
+"t080o",
+"t080i"
+],
+"states": "MD"
+},
+"081": {
+"tables": [
+"t081o",
+"t081i"
+],
+"states": "DE MD",
+"pt": {
+"Franklin City": [
+-75.38224,
+38.00634
+]
+}
+},
+"083": {
+"tables": [
+"t083o",
+"t083i"
+],
+"states": "DE MD"
+},
+"084": {
+"tables": [
+"t084o",
+"t084i"
+],
+"states": "DE MD"
+},
+"085": {
+"tables": [
+"t085o",
+"t085i"
+],
+"states": "DE MD"
+},
+"090": {
+"tables": [
+"t090n",
+"t090s"
+],
+"states": "MD PA DC",
+"drop": [
+"Baltimore (Calvert Station)"
+]
+},
+"093": {
+"tables": [
+"t093w",
+"t093e"
+],
+"states": "PA",
+"drop": [
+"North Philadelphia"
+]
+},
+"094": {
+"tables": [
+"t094w",
+"t094e"
+],
+"states": "PA",
+"drop": [
+"Philadelphia (Broad St.)"
+]
+},
+"095": {
+"tables": [
+"t095w",
+"t095e"
+],
+"states": "PA",
+"drop": [
+"Philadelphia (Broad St. Suburban Station)"
+],
+"toward": {
+"Haws Avenue (Norristown)": [
+-75.42,
+40.13
+]
+}
+},
+"100": {
+"tables": [
+"t100w",
+"t100e"
+],
+"states": "PA MD"
+},
+"100b": {
+"tables": [
+"t100b",
+"t100c"
+],
+"states": "MD WV VA"
+},
+"102": {
+"tables": [
+"t102w",
+"t102e"
+],
+"states": "PA"
+},
+"102f": {
+"tables": [
+"t102f",
+"t102g"
+],
+"states": "PA MD"
+},
+"103": {
+"tables": [
+"t103w",
+"t103e"
+],
+"states": "PA"
+},
+"107": {
+"tables": [
+"t107o",
+"t107i"
+],
+"states": "PA",
+"pt": {
+"Bedford": [
+-78.5,
+40.019
+],
+"Mt. Dallas": [
+-78.38206,
+40.00634
+]
+}
+},
+"108": {
+"tables": [
+"t108w",
+"t108e"
+],
+"states": "PA",
+"pt": {
+"Wilkes-Barre": [
+-75.90488,
+41.23448
+]
+}
+},
+"109": {
+"tables": [
+"t109w",
+"t109e"
+],
+"states": "PA"
+},
+"111": {
+"tables": [
+"t111e",
+"t111w"
+],
+"states": "PA",
+"pt": {
+"Milesburg": [
+-77.785,
+40.943
+],
+"Bellefonte": [
+-77.778,
+40.912
+]
+}
+},
+"115": {
+"tables": [
+"t115s",
+"t115n"
+],
+"states": "PA",
+"nocity": 1
+},
+"116": {
+"tables": [
+"t116e",
+"t116w"
+],
+"states": "PA",
+"pt": {
+"Trafford": [
+-79.759,
+40.385
+]
+},
+"toward": {
+"North Trafford": [
+-79.7,
+40.41
+]
+}
+},
+"133": {
+"tables": [
+"t133w",
+"t133e"
+],
+"states": "PA"
+},
+"135": {
+"tables": [
+"t135n",
+"t135s"
+],
+"states": "PA",
+"nopt": [
+"Red Bank"
+],
+"drop": [
+"Phillipston",
+"East Brady"
+]
+},
+"141": {
+"tables": [
+"t141n",
+"t141s"
+],
+"states": "PA"
+},
+"151": {
+"tables": [
+"t151w",
+"t151e"
+],
+"states": "PA"
+},
+"151x": {
+"tables": [
+"t151x",
+"t151y"
+],
+"states": "PA"
+},
+"155": {
+"tables": [
+"t155w",
+"t155e"
+],
+"states": "PA NY"
+},
+"157": {
+"tables": [
+"t157s",
+"t157n"
+],
+"states": "NY PA"
+},
+"160": {
+"tables": [
+"t160n",
+"t160s"
+],
+"states": "NY PA"
+},
+"170": {
+"tables": [
+"t170w",
+"t170e",
+"t170x",
+"t170y",
+"t170z"
+],
+"states": "PA OH IN IL",
+"nopt": [
+"Gary"
+],
+"pt": {
+"Broadway (Gary)": [
+-87.3366,
+41.58109
+]
+}
+},
+"173": {
+"tables": [
+"t173w",
+"t173e",
+"t173r"
+],
+"states": "PA WV OH IN IL MO",
+"pt": {
+"Terre Haute": [
+-87.4075,
+39.4735
+]
+}
+},
+"174": {
+"tables": [
+"t174w",
+"t174e"
+],
+"states": "OH IN"
+},
+"176": {
+"tables": [
+"t176w",
+"t176e"
+],
+"states": "PA",
+"toward": {
+"Morado": [
+-80.33,
+40.8
+]
+},
+"pt": {
+"Beaver Falls": [
+-80.32549,
+40.753275
+]
+}
+},
+"177": {
+"tables": [
+"t177w",
+"t177e"
+],
+"states": "PA"
+},
+"178": {
+"tables": [
+"t178n",
+"t178s"
+],
+"states": "OH"
+},
+"179": {
+"tables": [
+"t179n",
+"t179s"
+],
+"states": "PA OH",
+"pt": {
+"Youngstown": [
+-80.65,
+41.096
+]
+}
+},
+"179a": {
+"tables": [
+"t179a",
+"t179b"
+],
+"states": "PA OH",
+"pt": {
+"Akron": [
+-81.5117,
+41.0823
+]
+}
+},
+"179x": {
+"tables": [
+"t179x",
+"t179y"
+],
+"states": "PA OH",
+"pt": {
+"Youngstown": [
+-80.65,
+41.096
+],
+"Niles": [
+-80.765,
+41.183
+]
+}
+},
+"180": {
+"tables": [
+"t180w",
+"t180e"
+],
+"states": "PA"
+},
+"181": {
+"tables": [
+"t181n",
+"t181s"
+],
+"states": "OH MI"
+},
+"182": {
+"tables": [
+"t182s",
+"t182n"
+],
+"states": "OH",
+"pt": {
+"Akron": [
+-81.5117,
+41.0823
+]
+}
+},
+"184": {
+"tables": [
+"t184s",
+"t184n"
+],
+"states": "OH",
+"nopt": [
+"Sunbury"
+],
+"pt": {
+"Akron": [
+-81.5117,
+41.0823
+]
+}
+},
+"185": {
+"tables": [
+"t185s",
+"t185n"
+],
+"states": "OH",
+"pt": {
+"Cincinnati (Union Terminal)": [
+-84.5385,
+39.1096
+]
+}
+},
+"186": {
+"tables": [
+"t186w",
+"t186e"
+],
+"states": "PA WV"
+},
+"192": {
+"tables": [
+"t192n",
+"t192s"
+],
+"states": "IN MI"
+},
+"192h": {
+"tables": [
+"t192h",
+"t192i"
+],
+"states": "MI",
+"pt": {
+"Harbor Springs": [
+-84.98265,
+45.43028
+]
+}
+},
+"192v": {
+"tables": [
+"t192v",
+"t192w"
+],
+"states": "MI"
+},
+"193": {
+"tables": [
+"t193w",
+"t193e"
+],
+"states": "IN IL",
+"pt": {
+"Terre Haute": [
+-87.4075,
+39.4735
+],
+"Decatur, Ill.": [
+-88.947,
+39.844
+]
+}
+},
+"194": {
+"tables": [
+"t194w",
+"t194e"
+],
+"states": "MI"
+},
+"200": {
+"tables": [
+"t200w",
+"t200e"
+],
+"states": "OH IN IL",
+"pt": {
+"Logansport": [
+-86.368,
+40.756
+]
+}
+},
+"201": {
+"tables": [
+"t201w",
+"t201e"
+],
+"states": "OH IN IL",
+"pt": {
+"Logansport": [
+-86.368,
+40.756
+],
+"Marion": [
+-85.66,
+40.555
+],
+"Ridgeville": [
+-85.029,
+40.289
+]
+}
+},
+"206": {
+"tables": [
+"t206s",
+"t206n"
+],
+"states": "IL IN OH",
+"pt": {
+"Cincinnati (Union Terminal)": [
+-84.5385,
+39.1096
+],
+"Logansport": [
+-86.368,
+40.756
+]
+}
+},
+"207": {
+"tables": [
+"t207s",
+"t207n"
+],
+"states": "IL IN KY",
+"pt": {
+"Logansport": [
+-86.368,
+40.756
+]
+}
+},
+"135b": {
+"tables": [
+"t135n"
+],
+"states": "PA",
+"drop": [],
+"only": [
+"Red Bank",
+"Phillipston",
+"East Brady"
+],
+"nopt": [
+"Red Bank"
+],
+"toward": {
+"Red Bank": [
+-79.522,
+40.815
+]
+}
+},
+"033": {
+"tables": [
+"t033e",
+"t033w"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Philadelphia (Broad St.)",
+"Philadelphia (30th St.)",
+"North Philadelphia",
+"Frankford Junction",
+"Atlantic City",
+"Haddonfield"
+]
+},
+"033d": {
+"tables": [
+"t033e",
+"t033w"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Camden",
+"Broadway (Camden)",
+"Pavonia",
+"Atlantic City",
+"Haddonfield",
+"Delair"
+]
+},
+"020": {
+"tables": [
+"t020s",
+"t020n"
+],
+"states": "NY NJ PA DE MD DC",
+"drop": [
+"Washington (R.F.&P.)",
+"Alexandria",
+"Fredericksburg",
+"Richmond (Main Street, S.A.L.)",
+"Richmond (Broad Street, R.F.&P.)",
+"Philadelphia (Broad St.)"
+]
+},
+"p2b": {
+"tables": [
+"s2a",
+"s2d",
+"s2e"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Philadelphia (Broad St.)",
+"Philadelphia (30th St.)",
+"North Philadelphia",
+"Frankford Junction"
+],
+"pt": {
+"Atlantic City": [
+-74.442,
+39.363
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Winslow Junction": [
+-74.8423,
+39.6589
+]
+}
+},
+"p2a": {
+"tables": [
+"s2a",
+"s2d",
+"s2e"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Camden",
+"Broadway (Camden)",
+"Collingswood",
+"Cuthbert",
+"Westmont",
+"West Haddonfield"
+],
+"pt": {
+"Atlantic City": [
+-74.442,
+39.363
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Winslow Junction": [
+-74.8423,
+39.6589
+]
+}
+},
+"p4": {
+"tables": [
+"s4a",
+"s4b",
+"s2c",
+"s2f"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)"
+],
+"pt": {
+"Atlantic City": [
+-74.442,
+39.363
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Winslow Junction": [
+-74.8423,
+39.6589
+],
+"Clementon": [
+-74.983,
+39.811
+]
+}
+},
+"p3b": {
+"tables": [
+"s3a",
+"s3f",
+"s3g"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Philadelphia (Broad St.)",
+"Philadelphia (30th St.)",
+"North Philadelphia",
+"Frankford Junction"
+],
+"pt": {
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+},
+"toward": {
+"Wildwood Crest": [
+-74.834,
+38.972
+]
+}
+},
+"p3a": {
+"tables": [
+"s3a",
+"s3f",
+"s3g"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Camden",
+"Broadway (Camden)"
+],
+"pt": {
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+},
+"toward": {
+"Wildwood Crest": [
+-74.834,
+38.972
+]
+}
+},
+"p3o": {
+"tables": [
+"s3b",
+"s3h"
+],
+"states": "NJ PA",
+"pt": {
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+},
+"toward": {
+"Ocean City (Gardens)": [
+-74.56,
+39.29
+]
+}
+},
+"p3q": {
+"tables": [
+"s3c",
+"s3i"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)",
+"Philadelphia (Broad St.)",
+"Philadelphia (30th St.)",
+"North Philadelphia",
+"Frankford Junction"
+],
+"pt": {
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+},
+"toward": {
+"Ocean City (Gardens)": [
+-74.56,
+39.29
+]
+}
+},
+"p3c": {
+"tables": [
+"s3d",
+"s3e",
+"s3j"
+],
+"states": "NJ PA",
+"pt": {
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+},
+"toward": {
+"Wildwood Junction": [
+-74.824,
+39.083
+]
+}
+},
+"p5": {
+"tables": [
+"s5a",
+"s5b"
+],
+"states": "NJ PA",
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+],
+"Penns Grove": [
+-75.468,
+39.7295
+]
+}
+},
+"p7": {
+"tables": [
+"s7a",
+"s7b"
+],
+"states": "NJ PA",
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+],
+"Salem": [
+-75.46,
+39.57
+]
+}
+},
+"p6": {
+"tables": [
+"s6a",
+"s6b"
+],
+"states": "NJ PA",
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+],
+"Bridgeton": [
+-75.234,
+39.427
+]
+}
+},
+"p8": {
+"tables": [
+"s8a",
+"s8b"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)"
+],
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+],
+"Tuckahoe": [
+-74.7612,
+39.2929
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Wildwood": [
+-74.8163,
+38.9902
+],
+"Cape May": [
+-74.9223,
+38.9349
+]
+}
+},
+"p9": {
+"tables": [
+"s9a",
+"s9b"
+],
+"states": "NJ PA",
+"drop": [
+"Philadelphia (Market Street Wharf)"
+],
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+]
+}
+},
+"p10": {
+"tables": [
+"s10a",
+"s10b"
+],
+"states": "NJ PA",
+"pt": {
+"Woodbury": [
+-75.1528,
+39.8382
+],
+"Glassboro": [
+-75.112,
+39.702
+],
+"Millville": [
+-75.039,
+39.402
+],
+"Newfield": [
+-75.026,
+39.547
+],
+"Atlantic City": [
+-74.442,
+39.363
+],
+"Haddonfield": [
+-75.0375,
+39.8975
+],
+"Winslow Junction": [
+-74.8423,
+39.6589
+]
+}
+},
+"096": {
+"tables": [
+"t096w",
+"t096e"
+],
+"states": "PA",
+"pt": {
+"Reading (Front and Penn Streets)": [
+-75.936,
+40.3355
+],
+"Norristown (Bridgeport)": [
+-75.345,
+40.111
+]
+}
+},
+"lny": {
+"tables": [
+"l246on",
+"l246in"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lbk": {
+"tables": [
+"l246ob",
+"l246ib"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lmn": {
+"tables": [
+"l243om",
+"l243im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"loy": {
+"tables": [
+"l244om",
+"l244im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lpj": {
+"tables": [
+"l245om",
+"l245im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lmt": {
+"tables": [
+"l246om",
+"l246im",
+"l246km"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"nopt": [
+"Seaford"
+]
+},
+"lcb": {
+"tables": [
+"l246cc",
+"l246jc",
+"l246lc"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"nopt": [
+"Seaford"
+]
+},
+"lhe": {
+"tables": [
+"l248om",
+"l248im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"llb": {
+"tables": [
+"l254om",
+"l254im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lfr": {
+"tables": [
+"l252om",
+"l252im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+}
+},
+"lrk": {
+"tables": [
+"l253om",
+"l253im"
+],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"toward": {
+"Woodhaven": [
+-73.875,
+40.7
+]
+}
+},
+"lpw": {
+"tables": [],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"rows": [
+[
+"New York (Penna. Station)",
+0
+],
+[
+"Woodside",
+5.1
+],
+[
+"Elmhurst",
+6.6
+],
+[
+"Corona",
+7.4
+],
+[
+"United Nations",
+8.7
+],
+[
+"Flushing (Main Street)",
+9.5
+],
+[
+"Murray Hill",
+10.3
+],
+[
+"Broadway",
+11.0
+],
+[
+"Auburndale",
+11.7
+],
+[
+"Bayside",
+12.6
+],
+[
+"Douglaston",
+13.9
+],
+[
+"Little Neck",
+14.5
+],
+[
+"Great Neck",
+15.7
+],
+[
+"Manhasset",
+17.2
+],
+[
+"Plandome",
+18.3
+],
+[
+"Port Washington",
+19.9
+]
+]
+},
+"lwh": {
+"tables": [],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"rows": [
+[
+"Jamaica",
+11.3
+],
+[
+"Valley Stream",
+17.7
+],
+[
+"Westwood",
+18.6
+],
+[
+"Malverne",
+19.4
+],
+[
+"Lake View",
+20.3
+],
+[
+"Hempstead Gardens",
+21.1
+],
+[
+"West Hempstead",
+22.3
+]
+]
+},
+"lrp": {
+"tables": [],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"rows": [
+[
+"New York (Penna. Station)",
+0
+],
+[
+"Woodside",
+5.1
+],
+[
+"Woodhaven",
+10.5
+],
+[
+"Ozone Park",
+10.8
+],
+[
+"Holland",
+17.2
+],
+[
+"Playland",
+18.0
+],
+[
+"Seaside",
+18.6
+],
+[
+"Rockaway Park",
+19.2
+]
+]
+},
+"lrb": {
+"tables": [],
+"states": "NY",
+"pt": {
+"Brooklyn (Flatbush Avenue)": [
+-73.977,
+40.6845
+],
+"Jamaica": [
+-73.8086,
+40.6994
+],
+"Woodside": [
+-73.9031,
+40.7456
+],
+"Valley Stream": [
+-73.7047,
+40.6613
+],
+"Babylon": [
+-73.3243,
+40.7005
+],
+"Hicksville": [
+-73.5284,
+40.7669
+],
+"Mineola": [
+-73.6406,
+40.7401
+],
+"Montauk": [
+-71.9527,
+41.048
+],
+"Greenport": [
+-72.3619,
+41.0998
+],
+"Port Jefferson": [
+-73.0535,
+40.9346
+],
+"Oyster Bay": [
+-73.534,
+40.875
+],
+"Hempstead": [
+-73.6254,
+40.713
+],
+"Long Beach": [
+-73.665,
+40.5903
+],
+"Far Rockaway": [
+-73.7553,
+40.6092
+],
+"Port Washington": [
+-73.6871,
+40.829
+],
+"West Hempstead": [
+-73.6417,
+40.7019
+],
+"Rockaway Park": [
+-73.8362,
+40.5804
+],
+"Floral Park": [
+-73.7063,
+40.7247
+],
+"Garden City": [
+-73.6404,
+40.7232
+],
+"Lynbrook": [
+-73.6722,
+40.6567
+],
+"Patchogue": [
+-73.0156,
+40.7619
+],
+"Riverhead": [
+-72.6675,
+40.9197
+],
+"Ronkonkoma": [
+-73.106,
+40.808
+],
+"Huntington": [
+-73.4101,
+40.8527
+]
+},
+"rows": [
+[
+"Brooklyn (Flatbush Avenue)",
+0
+],
+[
+"Brooklyn (Nostrand Avenue)",
+1.6
+],
+[
+"East New York",
+4
+],
+[
+"Woodhaven",
+7.2
+],
+[
+"Ozone Park",
+7.5
+],
+[
+"Holland",
+13.9
+],
+[
+"Playland",
+14.7
+],
+[
+"Seaside",
+15.3
+],
+[
+"Rockaway Park",
+15.9
+]
+]
+}
+}

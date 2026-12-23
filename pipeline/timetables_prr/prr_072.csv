@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 72 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=105 dir=down days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
+#train col=c1 num=106 dir=up days="daily" kind=passenger name="to No. 72, The Juniata"
+#train col=c2 num=122 dir=up days="daily" kind=passenger name="Down Easter"
+#train col=c3 num=195 dir=down days="daily" kind=passenger
+#train col=c4 num=133 dir=down days="daily" kind=passenger
+#train col=c5 num=104 dir=up days="daily" kind=passenger
+#train col=c6 num=194 dir=up days="daily" kind=passenger
+#train col=c7 num=110 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,2.35p,2.30p,11.30a,1.20p,2.50p,10.55a,12.35p,6.20a
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,2.49p,2.13p,11.14a,1.35p,3.05p,10.37a,12.18p,6.01a
+15.5,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,,,11.05a,,,,,
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,3.38p,1.23p,10.27a,2.23p,3.54p,9.48a,11.33a,5.09a
+85.9,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,4.09p,12.55p,10.01a,2.51p,4.22p,9.21a,11.05a,4.40a
+90.5,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,ar 4.19p / lv 4.22p,12.45p,ar 9.48a / lv 9.51a,3.02p,4.32p,ar 9.07a / lv 9.11a,10.55a,ar 4.22a / lv 4.30a
+116.3,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,4.51p,12.13p,9.16a,3.33p,5.07p,8.29a,10.24a,3.45a
+184.7,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,6.02p,11.12a,8.15a,4.40p,6.08p,7.27a,9.22a,ar 2.28a / lv 2.38a
+224.8,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,6.45p,10.30a,7.30a,5.20p,6.50p,6.45a,8.40a,1.45a

@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 70 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=647 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=648 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Hagerstown, Md.|PRR_HAGERSTOWN_MD",1,E,8.20a,6.00p
+6.6,"Williamsport Station, Md.|PRR_WILLIAMSPORT_STATION_MD",0,E,8.35a,5.43p
+11.2,"Falling Waters, W. Va.|PRR_FALLING_WATERS_WV",0,E,8.46a,5.31p
+14.0,"Bedington, W. Va.|PRR_BEDINGTON_WV",0,E,8.52a,5.24p
+16.0,"Berkeley, W. Va.|PRR_BERKELEY_WV",0,E,8.59a,5.14p
+19.9,"Martinsburg, W. Va.|PRR_MARTINSBURG_WV",0,E,9.07a,4.55p
+24.5,"Tablers, W. Va.|PRR_TABLERS_WV",0,E,f9.17a,f4.44p
+27.8,"Inwood, W. Va.|PRR_INWOOD_WV",0,E,9.37a,4.38p
+29.6,"Bunker Hill, W. Va.|PRR_BUNKER_HILL_WV",0,E,9.44a,4.29p
+32.3,"Ridgeway, W. Va.|PRR_RIDGEWAY_WV",0,E,9.50a,f4.23p
+35.4,"Clearbrook, Va.|PRR_CLEARBROOK_VA",0,E,9.57a,4.17p
+42.0,"Winchester, Va.|PRR_WINCHESTER_VA",1,E,10.20a,4.00p

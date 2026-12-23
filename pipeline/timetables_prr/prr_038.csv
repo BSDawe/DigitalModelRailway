@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=216 dir=down days="daily" kind=passenger name="Cincinnati Daylight Express"
+#train col=c1 num=109 dir=up days="daily" kind=passenger name="The Ohioan"
+#train col=c2 num=115 dir=up days="daily" kind=passenger name="The Ft. Hayes"
+#train col=c3 num=110 dir=down days="daily" kind=passenger name="The Ohioan"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,10.30a,8.10a,4.25p,11.45p
+7.0,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,10.45a,7.55a,4.10p,12.00a
+38.0,"Crown Point, Ind.|PRR_CROWN_POINT_IN",0,E,11.25a,,3.25p,f12.39a
+74.4,"North Judson (Bass Lake), Ind.|PRR_NORTH_JUDSON_BASS_LAKE_IN",0,E,12.10p,,2.33p,
+89.1,"Winamac, Ind.|PRR_WINAMAC_IN",0,E,12.28p,,2.15p,
+116.6,"Logansport, Ind.|PRR_LOGANSPORT_IN",1,E,ar 1.01p / lv 1.20p,ar 5.35a / lv 5.45a,ar 1.32p / lv 1.45p,ar 2.05a / lv 2.13a
+130.4,"Bunker Hill, Ind.|PRR_BUNKER_HILL_IN",0,E,1.42p,,1.10p,
+145.4,"Converse, Ind.|PRR_CONVERSE_IN",0,E,f1.59p,,f12.54p,
+156.7,"Marion, Ind.|PRR_MARION_IN",1,E,2.18p,4.40a,12.33p,3.05a
+161.8,"Gas City, Ind.|PRR_GAS_CITY_IN",0,E,f2.30p,,f12.24p,
+168.9,"Upland, Ind.|PRR_UPLAND_IN",0,E,f2.38p,,f12.15p,
+176.0,"Hartford City, Ind.|PRR_HARTFORD_CITY_IN",0,E,2.50p,f3.55a,12.05p,3.40a
+185.7,"Dunkirk, Ind.|PRR_DUNKIRK_IN",0,E,3.02p,3.35a,11.50a,4.00a
+196.8,"Ridgeville, Ind.|PRR_RIDGEVILLE_IN",0,E,3.18p,,11.30a,
+210.3,"Union City, Ind.|PRR_UNION_CITY_IN",0,E,3.38p,2.50a,11.12a,f4.40a
+231.0,"Bradford, Ohio|PRR_BRADFORD_OH",1,E,4.10p,,10.47a,
+241.2,"Piqua, Ohio|PRR_PIQUA_OH",1,E,4.25p,1.55a,10.25a,5.35a
+267.3,"Urbana, Ohio|PRR_URBANA_OH",0,E,5.05p,1.00a,9.52a,6.20a
+286.3,"Milford Centre, Ohio|PRR_MILFORD_CENTRE_OH",0,E,5.26p,,9.26a,
+314.3,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,6.00p,11.50p,8.45a,7.30a

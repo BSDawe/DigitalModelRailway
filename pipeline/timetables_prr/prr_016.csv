@@ -1,0 +1,53 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=581 dir=down days="daily" kind=passenger
+#train col=c1 num=580 dir=up days="daily" kind=passenger
+#train col=c2 num=527 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Susquehannock"
+#train col=c3 num=526 dir=up days="ex Sun" kind=passenger name="The Susquehannock"
+#train col=c4 num=971 dir=down days="ex Sun" kind=passenger
+#train col=c5 num=973 dir=down days="Sun" kind=passenger
+#train col=c6 num=970 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,8.10p,8.10a,5.40p,10.20a,,,
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,8.15p,8.02a,5.44p,10.16a,,,
+20.0,"Paoli, Pa.|PRR_PAOLI_PA",1,E,8.47p,7.38a,6.12p,9.52a,,,
+32.6,"Downingtown, Pa.|PRR_DOWNINGTOWN_PA",1,E,9.00p,7.20a,,9.37a,,,
+38.6,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,9.08p,7.11a,6.30p,9.28a,,,
+44.3,"Parkesburg, Pa.|PRR_PARKESBURG_PA",0,E,9.15p,7.04a,,9.19a,,,
+67.9,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,ar 9.37p / lv 9.57p,ar 6.25a / lv 6.40a,6.59p,8.55a,,,
+79.4,"Mount Joy, Pa.|PRR_MOUNT_JOY_PA",0,E,,6.10a,,8.41a,,,
+86.2,"Elizabethtown, Pa.|PRR_ELIZABETHTOWN_PA",0,E,10.21p,6.01a,,8.33a,,,
+93.7,"Middletown, Pa.|PRR_MIDDLETOWN_PA",0,E,10.29p,5.50a,,8.24a,,,
+103.2,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 10.44p / lv 11.00p,ar 4.58a / lv 5.37a,ar 7.36p / lv 7.44p,ar 7.54a / lv 8.12a,,,
+124.4,"Halifax, Pa.|PRR_HALIFAX_PA",0,E,,,f8.12p,f7.27a,,,
+130.2,"Millersburg, Pa.|PRR_MILLERSBURG_PA",0,E,11.36p,,8.20p,7.17a,,,
+156.6,"Sunbury, Pa.|DLW_SUNBURY_PA",1,E,12.13a,3.48a,8.54p,6.44a,,,
+165.6,"Montandon, Pa.|PRR_MONTANDON_PA",1,E,,,9.04p,6.29a,,,
+169.4,"Milton, Pa.|PRR_MILTON_PA",0,E,12.30a,3.14a,9.11p,6.22a,,,
+173.9,"Watsontown, Pa.|PRR_WATSONTOWN_PA",0,E,,,f9.17p,6.14a,,,
+180.5,"Montgomery, Pa.|PRR_MONTGOMERY_PA",0,E,,,f9.26p,f6.03a,,,
+184.4,"Muncy, Pa.|PRR_MUNCY_PA",0,E,,,f9.34p,5.58a,,,
+196.8,"Williamsport, Pa.|PRR_WILLIAMSPORT_PA",0,E,ar 1.09a / lv 1.29a,ar 1.50a / lv 2.30a,10.00p,5.40a,,,
+221.3,"Lock Haven, Pa.|PRR_LOCK_HAVEN_PA",1,E,2.05a,1.15a,,,,,
+249.3,"Renovo, Pa.|PRR_RENOVO_PA",1,E,ar 2.40a / lv 3.03a,ar 12.15a / lv 12.40a,,,,,
+294.5,"Emporium, Pa.|PRR_EMPORIUM_PA",0,E,4.04a,11.03p,,,3.55p,4.00p,11.30a
+316.2,"St. Marys, Pa.|PRR_ST_MARYS_PA",0,E,4.46a,10.15p,,,4.32p,4.37p,10.54a
+321.5,"Daguscahonda, Pa.|PRR_DAGUSCAHONDA_PA",0,E,,,,,f4.40p,f4.44p,f10.39a
+326.6,"Ridgway, Pa.|PRR_RIDGWAY_PA",0,E,5.16a,9.56p,,,4.58p,4.54p,10.30a
+334.3,"Johnsonburg, Pa.|PRR_JOHNSONBURG_PA",0,E,5.36a,9.39p,,,5.13p,5.09p,10.11a
+340.8,"Wilcox, Pa.|PRR_WILCOX_PA",0,E,5.48a,9.28p,,,5.24p,5.20p,9.56a
+345.6,"Sergeant, Pa.|PRR_SERGEANT_PA",0,E,,,,,f5.32p,f5.28p,f9.43a
+349.8,"Kane, Pa.|PRR_KANE_PA",1,E,6.15a,9.13p,,,5.54p,5.44p,9.35a
+359.0,"Ludlow, Pa.|PRR_LUDLOW_PA",0,E,f6.30a,,,,6.16p,6.00p,9.13a
+365.4,"Sheffield, Pa.|PRR_SHEFFIELD_PA",0,E,6.43a,8.42p,,,6.25p,6.11p,9.01a
+371.9,"Clarendon, Pa.|PRR_CLARENDON_PA",0,E,,,,,f6.35p,f6.20p,f8.45a
+378.8,"Warren, Pa.|PRR_WARREN_PA",1,E,7.16a,8.18p,,,7.03p,6.36p,8.30a
+384.4,"Irvineton, Pa.|PRR_IRVINETON_PA",0,E,,,,,f7.16p,f6.55p,8.07a
+387.2,"Youngsville, Pa.|PRR_YOUNGSVILLE_PA",0,E,f7.33a,f7.44p,,,f7.21p,f7.00p,8.01a
+390.4,"Pittsfield, Pa.|PRR_PITTSFIELD_PA",0,E,,,,,f7.26p,f7.05p,f7.52a
+394.5,"Garland, Pa.|PRR_GARLAND_PA",0,E,,,,,f7.32p,f7.11p,f7.45a
+400.5,"Spring Creek, Pa.|PRR_SPRING_CREEK_PA",0,E,,,,,f7.52p,f7.20p,f7.36a
+407.4,"Corry, Pa.|PRR_CORRY_PA",1,E,ar 8.05a / lv 8.17a,ar 7.00p / lv 7.08p,,,ar 8.05p / lv 8.25p,ar 7.40p / lv 7.50p,ar 7.05a / lv 7.25a
+413.0,"Elgin, Pa.|PRR_ELGIN_PA",0,E,,,,,f8.38p,f7.58p,f6.57a
+418.4,"Union City, Pa.|PRR_UNION_CITY_PA",0,E,8.35a,6.42p,,,8.50p,8.06p,6.50a
+426.1,"Waterford, Pa.|PRR_WATERFORD_PA",0,E,8.50a,,,,f9.05p,f8.17p,f6.35a
+443.8,"Erie, Pa.|NYC_ERIE_PA",1,E,9.30a,6.00p,,,9.45p,8.45p,6.00a

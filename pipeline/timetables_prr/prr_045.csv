@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=535 dir=down days="daily" kind=passenger
+#train col=c1 num=521 dir=down days="Sat" kind=passenger
+#train col=c2 num=529 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=541 dir=down days="daily" kind=passenger
+#train col=c4 num=543 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=545 dir=down days="daily" kind=passenger
+#train col=c6 num=532 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=534 dir=up days="ex Sun" kind=passenger
+#train col=c8 num=536 dir=up days="daily" kind=passenger
+#train col=c9 num=540 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=c10 num=528 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10
+0.0,"Baltimore (Calvert Station), Md.|PRR_BALTIMORE_CALVERT_STATION_MD",1,E,6.00a,12.25p,3.28p,4.25p,5.35p,10.15p,6.35a,7.40a,8.40a,3.50p,7.10p
+0.9,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,6.07a,12.29p,3.32p,4.34p,5.39p,10.20p,6.31a,7.30a,8.36a,3.46p,7.06p
+3.2,"Woodberry, Md.|PRR_WOODBERRY_MD",0,E,f6.14a,f12.35p,f3.38p,f4.40p,f5.45p,f10.26p,f6.24a,f7.23a,f8.29a,f3.40p,f7.00p
+5.9,"Mt. Washington, Md.|PRR_MT_WASHINGTON_MD",0,E,6.19a,12.40p,3.43p,4.45p,5.50p,f10.31p,f6.17a,7.17a,8.23a,3.34p,6.55p
+6.5,"Bare Hills, Md.|PRR_BARE_HILLS_MD",0,E,f6.20a,,f3.44p,f4.46p,f5.52p,,f6.14a,f7.15a,f8.21a,f3.32p,f6.53p
+7.7,"Lake, Md.|PRR_LAKE_MD",0,E,6.25a,f12.45p,f3.47p,f4.49p,,f10.37p,f6.11a,f7.11a,f8.18a,f3.29p,f6.50p
+8.3,"Ruxton, Md.|PRR_RUXTON_MD",0,E,6.27a,12.47p,3.49p,4.51p,5.57p,f10.39p,6.09a,7.09a,8.16a,3.27p,6.48p
+9.1,"Riderwood, Md.|PRR_RIDERWOOD_MD",0,E,6.29a,12.49p,3.51p,4.54p,5.59p,f10.40p,6.06a,7.06a,8.13a,3.25p,6.46p
+10.4,"Lutherville, Md.|PRR_LUTHERVILLE_MD",0,E,6.33a,12.52p,3.55p,4.58p,6.02p,f10.43p,6.03a,7.03a,8.10a,3.22p,6.43p
+11.6,"Timonium, Md.|PRR_TIMONIUM_MD",0,E,6.36a,12.55p,3.58p,5.01p,f6.05p,f10.46p,6.00a,7.00a,8.07a,3.19p,6.41p
+12.8,"Padonia, Md.|PRR_PADONIA_MD",0,E,f6.38a,f12.57p,f4.00p,f5.03p,f6.09p,f10.48p,f5.57a,f6.57a,f8.04a,f3.16p,f6.38p
+13.4,"Texas, Md.|PRR_TEXAS_MD",0,E,6.39a,12.59p,4.02p,5.05p,6.11p,f10.49p,5.55a,6.55a,8.02a,f3.14p,6.36p
+14.8,"Cockeysville, Md.|PRR_COCKEYSVILLE_MD",0,E,6.43a,1.02p,4.05p,5.09p,6.12p,f10.52p,5.52a,6.52a,7.59a,3.11p,6.33p
+15.7,"Ashland, Md.|PRR_ASHLAND_MD",0,E,f6.45a,f1.04p,f4.07p,f5.11p,f6.14p,,f5.49a,6.49a,f7.56a,f3.08p,6.30p
+17.7,"Phoenix, Md.|PRR_PHOENIX_MD",0,E,6.50a,f1.08p,f4.11p,f5.15p,f6.17p,f10.58p,5.46a,6.46a,f7.53a,3.05p,6.27p
+19.5,"Sparks, Md.|PRR_SPARKS_MD",0,E,6.54a,1.12p,f4.14p,5.19p,f6.21p,f11.02p,5.43a,6.43a,7.50a,3.02p,6.24p
+20.4,"Glencoe, Md.|PRR_GLENCOE_MD",0,E,f6.57a,1.14p,f4.17p,5.22p,f6.23p,f11.04p,5.41a,6.41a,f7.48a,3.00p,6.21p
+22.2,"Corbett, Md.|PRR_CORBETT_MD",0,E,f7.01a,f1.19p,f4.21p,5.26p,f6.27p,,5.38a,6.38a,f7.45a,2.57p,6.17p
+22.9,"Monkton, Md.|PRR_MONKTON_MD",0,E,7.04a,1.21p,f4.24p,5.29p,f6.29p,f11.09p,5.36a,6.35a,7.42a,2.55p,6.15p
+24.9,"Blue Mount, Md.|PRR_BLUE_MOUNT_MD",0,E,f7.08a,f1.25p,f4.27p,f5.33p,f6.32p,,f5.33a,6.32a,f7.39a,f2.52p,f6.12p
+26.4,"White Hall, Md.|PRR_WHITE_HALL_MD",0,E,7.11a,1.29p,f4.31p,5.37p,f6.36p,f11.14p,5.30a,6.29a,7.36a,f2.49p,6.09p
+27.1,"Graystone, Md.|PRR_GRAYSTONE_MD",0,E,f7.13a,1.31p,f4.33p,f5.39p,f6.38p,,f5.27a,f6.26a,f7.33a,f2.47p,f6.07p
+28.7,"Parkton, Md.|PRR_PARKTON_MD",1,E,7.17a,1.35p,4.38p,5.43p,6.42p,11.20p,5.25a,6.23a,7.30a,2.45p,6.04p

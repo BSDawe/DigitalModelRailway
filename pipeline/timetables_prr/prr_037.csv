@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=M909 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=M910 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Terre Haute, Ind.|PRR_TERRE_HAUTE_IN",1,E,6.50a,11.00p
+2.4,"West Terre Haute, Ind.|PRR_WEST_TERRE_HAUTE_IN",0,E,6.56a,
+7.9,"Farrington, Ill.|PRR_FARRINGTON_IL",0,E,f7.05a,f10.45p
+10.8,"Ferrell, Ill.|PRR_FERRELL_IL",0,E,f7.11a,f10.36p
+14.8,"Nevins, Ill.|PRR_NEVINS_IL",0,E,f7.19a,f10.25p
+20.3,"Paris, Ill.|PRR_PARIS_IL",0,E,7.37a,10.11p
+26.0,"Mays, Ill.|PRR_MAYS_IL",0,E,f7.51a,f9.53p
+30.0,"Redmon, Ill.|PRR_REDMON_IL",0,E,8.01a,9.45p
+34.1,"Borton, Ill.|PRR_BORTON_IL",0,E,f8.11a,f9.36p
+34.8,"Isabel, Ill.|PRR_ISABEL_IL",0,E,f8.14a,f9.33p
+38.6,"Oakland, Ill.|PRR_OAKLAND_IL",0,E,8.27a,9.24p
+45.0,"Hindsboro, Ill.|PRR_HINDSBORO_IL",0,E,8.47a,9.10p
+48.1,"Kemp, Ill.|PRR_KEMP_IL",0,E,f8.55a,f9.03p
+50.5,"Filson, Ill.|PRR_FILSON_IL",0,E,f9.01a,f8.54p
+54.6,"Arcola, Ill.|PRR_ARCOLA_IL",0,E,9.14a,8.45p
+59.1,"Chesterville, Ill.|PRR_CHESTERVILLE_IL",0,E,f9.25a,f8.34p
+63.6,"Arthur, Ill.|PRR_ARTHUR_IL",0,E,9.41a,8.24p
+66.6,"Fairbanks, Ill.|PRR_FAIRBANKS_IL",0,E,f9.49a,f8.14p
+69.0,"Williamsburg, Ill.|PRR_WILLIAMSBURG_IL",0,E,f9.55a,f8.09p
+72.1,"Lovington, Ill.|PRR_LOVINGTON_IL",0,E,10.08a,8.03p
+75.2,"Ullrich, Ill.|PRR_ULLRICH_IL",0,E,f10.15a,f7.54p
+77.5,"Lake City, Ill.|PRR_LAKE_CITY_IL",0,E,f10.21a,f7.49p
+81.0,"Prairie Hall, Ill.|PRR_PRAIRIE_HALL_IL",0,E,f10.28a,f7.42p
+84.7,"Hervey City, Ill.|PRR_HERVEY_CITY_IL",0,E,10.40a,f7.35p
+86.3,"Mt. Zion, Ill.|PRR_MT_ZION_IL",0,E,10.44a,f7.30p
+94.4,"Decatur, Ill.|PRR_DECATUR_IL",1,E,11.00a,7.15p

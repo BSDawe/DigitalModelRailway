@@ -73,6 +73,11 @@ RULES = _nyc() + [
     ('IC-13-ICT043A', None, 'IC-12-ICT040'), ('IC-14-ICT043A', None, 'IC-15-ICT040'),
     ('BM-717', ('end', 'Bellows Falls'), 'BM-5507'), ('BM-73', ('end', 'Bellows Falls'), 'BM-5503-T028'), ('BM-79', ('end', 'Bellows Falls'), 'BM-5511-T028'), ('BM-7059', ('end', 'Bellows Falls'), 'BM-5557-T028'),
     ('BM-5508-T028E', ('start', 'Bellows Falls'), 'BM-72-T016E'), ('BM-5504-T028E', ('start', 'Bellows Falls'), 'BM-78-T016E'), ('BM-5502-T028E-T028E', ('start', 'Bellows Falls'), 'BM-78-T016E'),
+    # Pennsylvania: the Wabash's cars Fort Wayne - Chicago are Pennsylvania trains; sections of one train from Logansport and Bradford; the New York & Long Branch's repeated columns; the New Haven's through trains' more stops
+    ('PRR-63', None, 'PRR-63-003'), ('PRR-7-003', None, 'PRR-7'), ('PRR-1-003', None, 'PRR-1'), ('PRR-8-003', None, 'PRR-8'), ('PRR-14-003', None, 'PRR-14'), ('PRR-200-003', None, 'PRR-200'),
+    ('PRR-115-038', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-315-047', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-319-047', ('end', 'Logansport'), 'PRR-207-053'), ('PRR-116-024', None, 'PRR-216-038'),
+    ('PRR-706', None, 'PRR-736'), ('PRR-704', None, 'PRR-732'), ('PRR-028-832x', None, 'PRR-781', 'conn'), ('PRR-028-835x', None, 'PRR-788', 'conn'),
+    ('PRR-182', None, 'NH-182'), ('PRR-188', None, 'NH-188'), ('PRR-183', None, ['NH-183', 'NH-183-T004WP']), ('PRR-189', None, 'NH-189'),
     ('BM-78', None, 'BM-78-T016E'), ('BM-505', None, 'BM-5507'), ('BM-Train-T012W', None, 'BM-2207'),
 ]
 LINK = [('NYC-97-NYCUST012', 'NYC-63-NYCUST009'), ('NYC-446-NYCUST014', 'NYC-446'), ('MILW-9-MILWMW20', 'DSSA-9'), ('DSSA-10', 'MILW-2-MILWMW20'), ('UP-53-UPMW1D', 'UP-53-UPMW23A'), ('UP-29', 'UP-49'),

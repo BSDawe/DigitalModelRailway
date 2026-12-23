@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 69 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=586 dir=down days="Mon,Sun" kind=passenger
+#train col=c1 num=585 dir=up days="Mon,Sun" kind=passenger
+#train col=c2 num=2372 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=2359 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Trenton, N.J.|NH_TRENTON_N_J",1,E,8.46a,5.50p,4.16p,6.45a
+1.6,"Warren Street, N.J.|PRR_WARREN_STREET_NJ",0,E,,5.43p,4.21p,6.39a
+9.4,"Washington Crossing, N.J.|PRR_WASHINGTON_CROSSING_NJ",0,E,,,4.32p,6.27a
+16.2,"Lambertville, N.J.|PRR_LAMBERTVILLE_NJ",0,E,9.15a,5.20p,4.48p,6.17a
+19.3,"Stockton, N.J.|PRR_STOCKTON_NJ",0,E,f9.20a,5.13p,4.55p,6.11a
+22.6,"Raven Rock, Pa.|PRR_RAVEN_ROCK_PA",0,E,,,f5.01p,f6.06a
+24.3,"Byram, Pa.|PRR_BYRAM_PA",0,E,f9.27a,f5.05p,f5.06p,6.03a
+31.5,"Frenchtown, Pa.|PRR_FRENCHTOWN_PA",0,E,9.37a,4.55p,5.18p,5.52a
+35.0,"Milford, N.J.|PRR_MILFORD_NJ",0,E,f9.43a,4.48p,5.25p,5.44a
+41.8,"Riegelsville, Pa.|PRR_RIEGELSVILLE_PA",0,E,,f4.39p,f5.36p,
+50.5,"Phillipsburg, N.J.|PRR_PHILLIPSBURG_NJ",1,E,10.09a,4.25p,5.50p,5.19a
+64.5,"Belvidere, N.J.|PRR_BELVIDERE_NJ",1,E,f10.33a,4.02p,,

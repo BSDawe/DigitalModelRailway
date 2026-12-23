@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=876 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=878 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=880 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=879 dir=up days="Sat" kind=passenger
+#train col=c4 num=881 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=883 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=877 dir=up days="ex Sun" kind=passenger
+#train col=c7 num=885 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Bridgeton, N.J.|PRR_BRIDGETON_NJ",1,E,3.50a,6.05a,4.00p,1.08p,3.25p,5.48p,5.50a,5.58p
+0.7,"Commerce Street, N.J.|PRR_COMMERCE_STREET_NJ",0,E,f3.52a,f6.07a,,f1.05p,f3.22p,f5.45p,,f5.55p
+1.3,"Irving Avenue, N.J.|PRR_IRVING_AVENUE_NJ",0,E,f3.54a,6.09a,f4.04p,1.03p,3.20p,5.43p,f5.45a,f5.53p
+4.4,"Finley, N.J.|PRR_FINLEY_NJ",0,E,f4.01a,f6.16a,f4.11p,f12.54p,f3.08p,f5.34p,f5.30a,f5.44p
+7.9,"Husted, N.J.|PRR_HUSTED_NJ",0,E,f4.06a,f6.21a,f4.17p,f12.49p,f3.03p,f5.29p,f5.24a,f5.39p
+9.8,"Palatine, N.J.|PRR_PALATINE_NJ",0,E,f4.10a,f6.25a,f4.21p,f12.45p,f2.59p,f5.25p,f5.19a,f5.35p
+12.6,"Elmer, N.J.|PRR_ELMER_NJ",0,E,4.15a,6.30a,4.27p,12.41p,2.55p,5.21p,5.12a,5.31p
+15.2,"Monroeville, N.J.|PRR_MONROEVILLE_NJ",0,E,f4.21a,6.35a,f4.34p,12.35p,2.48p,5.15p,f5.05a,5.25p
+18.3,"Aura, N.J.|PRR_AURA_NJ",0,E,f4.26a,f6.40a,f4.39p,f12.30p,f2.43p,f5.10p,f5.00a,f5.20p
+20.7,"Glassboro, N.J.|PRR_GLASSBORO_NJ",1,E,4.30a,6.45a,4.45p,12.26p,2.38p,5.06p,4.55a,5.16p

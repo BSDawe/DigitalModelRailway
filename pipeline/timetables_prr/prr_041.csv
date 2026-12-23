@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 41 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=405 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=404 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,4.35p,7.50a
+1.0,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,4.39p,7.45a
+6.0,"Avalon, Pa.|PRR_AVALON_PA",0,E,4.48p,
+7.0,"Emsworth, Pa.|PRR_EMSWORTH_PA",0,E,4.51p,7.36a
+9.4,"Glenfield, Pa.|PRR_GLENFIELD_PA",0,E,,7.33a
+11.9,"Glen Osborne, Pa.|PRR_GLEN_OSBORNE_PA",0,E,4.59p,7.29a
+12.5,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,5.03p,7.27a
+13.4,"Edgeworth, Pa.|PRR_EDGEWORTH_PA",0,E,5.05p,7.24a
+14.1,"Shields, Pa.|PRR_SHIELDS_PA",0,E,,7.22a
+14.9,"Leetsdale, Pa.|PRR_LEETSDALE_PA",0,E,5.09p,7.20a
+16.5,"Ambridge, Pa.|PRR_AMBRIDGE_PA",0,E,5.12p,7.18a
+18.0,"Economy, Pa.|PRR_ECONOMY_PA",0,E,5.16p,
+20.6,"Baden, Pa.|PRR_BADEN_PA",0,E,5.20p,
+23.9,"Freedom, Pa.|PRR_FREEDOM_PA",0,E,5.27p,7.07a
+25.8,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,5.32p,7.03a
+29.0,"New Brighton, Pa.|PRR_NEW_BRIGHTON_PA",0,E,5.36p,6.57a
+30.3,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,5.41p,6.54a
+34.8,"Homewood Junction, Pa.|PRR_HOMEWOOD_JUNCTION_PA",0,E,f5.53p,f6.46a
+36.3,"Koppel, Pa.|PRR_KOPPEL_PA",0,E,5.55p,6.40a
+47.5,"New Castle (Cherry Street), Pa.|PRR_NEW_CASTLE_CHERRY_STREET_PA",0,E,6.13p,6.22a
+49.7,"New Castle, Pa.|PRR_NEW_CASTLE_PA",0,E,6.25p,6.17a
+60.0,"Pulaski, Pa.|PRR_PULASKI_PA",0,E,f6.39p,f5.59a
+64.6,"West Middlesex, Pa.|PRR_WEST_MIDDLESEX_PA",0,E,f6.45p,f5.52a
+68.5,"Farrell, Pa.|PRR_FARRELL_PA",0,E,6.56p,5.44a
+69.8,"Sharon, Pa.|PRR_SHARON_PA",1,E,7.00p,5.40a

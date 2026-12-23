@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 59 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=510 dir=down days="daily" kind=passenger name="to No. 200; Grand Rapids - Fort Wayne daily"
+#train col=c1 num=511 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,8.30a,8.35p
+14.2,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,8.50a,8.10p
+28.0,"Port Matilda, Pa.|PRR_PORT_MATILDA_PA",0,E,9.10a,7.43p
+35.6,"Julian, Pa.|PRR_JULIAN_PA",0,E,9.19a,7.33p
+40.1,"Unionville, Pa.|PRR_UNIONVILLE_PA",0,E,9.27a,7.26p
+45.0,"Milesburg, Pa.|PRR_MILESBURG_PA",0,E,9.36a,
+47.6,"Bellefonte, Pa.|PRR_BELLEFONTE_PA",1,E,ar 9.42a / lv 9.48a,ar 6.59p / lv 7.08p
+50.2,"Milesburg, Pa.|PRR_MILESBURG_PA",0,E,,6.51p
+59.2,"Howard, Pa.|PRR_HOWARD_PA",0,E,10.12a,6.38p
+63.8,"Eagleville, Pa.|PRR_EAGLEVILLE_PA",0,E,10.37a,6.29p
+70.8,"Mill Hall, Pa.|PRR_MILL_HALL_PA",0,E,11.12a,6.18p
+73.7,"Lock Haven, Pa.|PRR_LOCK_HAVEN_PA",1,E,ar 11.18a / lv 11.20a,6.12p
+78.5,"McElhattan, Pa.|PRR_MCELHATTAN_PA",0,E,11.28a,
+86.6,"Jersey Shore, Pa.|PRR_JERSEY_SHORE_PA",0,E,11.40a,f5.55p
+98.2,"Williamsport, Pa.|PRR_WILLIAMSPORT_PA",1,E,12.01p,5.40p

@@ -1,0 +1,50 @@
+# Reading Railway System / Pennsylvania Railroad consolidated time-tables, Official Guide, May 1948, pages 357 - 360 (Brendan's images, 22 Dec 2026), April 25, 1948: the Pennsylvania's own trains Norristown - Reading (its Table 96). EASTERN STANDARD TIME.
+# The Reading's trains and the buses on these pages wait for the Reading's tables (page 361 on). Norristown, DeKalb Street is the Norristown (Bridgeport) of Table 95: 695 leaves two minutes after 663 comes in, 697 two after 689; 696 arrives as 680 leaves in 3 minutes; 685 and 686 (Sundays) run through to and from Broad Street Station.
+# n daily, except Saturday and Sunday; k Saturday; no sign about holidays on these trains (the triangle, will not run holidays, is not printed): Monday July 5 has the week-day trains.
+@table t096w 96 Norristown - Reading
+@cols 695 685 697
+@days Mon,Tue,Wed,Thu,Fri Sun Sat
+@start 11.45a 12.02p 12.19p
+@section A E
+17.6 | Norristown (Bridgeport) | 11.45 12.02 12.19
+18.2 | Haws Avenue (Norristown) | f11.48 12.04 f12.22
+20.1 | Port Indian | f11.52 f12.08 f12.26
+21.8 | Betzwood | f11.55 f12.11 f12.29
+23.2 | Protectory | f11.59 f12.15 f12.33
+24.8 | Oaks | f12.03 f12.19 f12.37
+26.6 | Port Providence | f12.07 - f12.41
+27.4 | Mont Clare | f12.09 f12.25 f12.43
+28.1 | Phoenixville | 12.12 12.28 12.46
+32.2 | Spring City | 12.19 12.35 12.53
+33.1 | Pennhurst | f12.21 f12.37 f12.55
+35.1 | Parker Ford | f12.25 f12.41 f12.59
+36.8 | Frick's Lock | f12.29 f12.45 f1.03
+40.2 | Pottstown | 12.35 12.51 1.09
+44.4 | Douglassville | f12.42 f12.58 f1.16
+46.7 | Monocacy | f12.46 f1.02 f1.20
+49.0 | Birdsboro | 12.51 1.07 1.25
+58.4 | Reading (Front and Penn Streets) | 1.07 1.23 1.41
+
+@table t096e 96 Reading - Norristown
+@cols 696 686
+@days exSun Sun
+@start 2.42p 2.45p
+@section A E
+0.0 | Reading (Front and Penn Streets) | 2.42 2.45
+9.4 | Birdsboro | 2.55 2.58
+11.7 | Monocacy | f2.59 f3.02
+14.0 | Douglassville | f3.03 f3.06
+18.2 | Pottstown | 3.10 3.13
+21.6 | Frick's Lock | f3.16 f3.19
+23.3 | Parker Ford | f3.19 f3.22
+25.3 | Pennhurst | - f3.26
+26.2 | Spring City | 3.26 3.29
+30.3 | Phoenixville | 3.34 3.37
+31.0 | Mont Clare | f3.36 f3.39
+31.8 | Port Providence | f3.38 f3.41
+33.6 | Oaks | f3.41 f3.44
+35.2 | Protectory | f3.45 f3.48
+36.6 | Betzwood | - -
+38.3 | Port Indian | f3.52 f3.55
+40.2 | Haws Avenue (Norristown) | f3.56 3.59
+40.8 | Norristown (Bridgeport) | 3.58 4.01

@@ -1,0 +1,95 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=59 dir=down days="daily" kind=passenger name="Liberty Limited"
+#train col=c1 num=58 dir=up days="daily" kind=passenger name="Liberty Limited"
+#train col=c2 num=51 dir=down days="daily" kind=passenger name="The Statesman, The Pennsylvania[n]"
+#train col=c3 num=47 dir=down days="daily" kind=passenger name="The St. Louisan"
+#train col=c4 num=538 dir=up days="daily" kind=passenger name="The Sunshine Special, The Clevelander, Manhattan Limited"
+#train col=c5 num=504 dir=up days="daily" kind=passenger name="The American"
+#train col=c6 num=568 dir=up days="daily" kind=passenger name="The Red Arrow"
+#train col=c7 num=530 dir=up days="daily" kind=passenger name="Spirit of St. Louis"
+#train col=c8 num=502 dir=up days="daily" kind=passenger name="Pennsylvania Limited"
+#train col=c9 num=554 dir=up days="daily" kind=passenger name="Gotham Limited"
+#train col=c10 num=562 dir=up days="daily" kind=passenger
+#train col=c11 num=544 dir=up days="daily" kind=passenger name="The Duquesne"
+#train col=c12 num=569 dir=down days="daily" kind=passenger name="The Red Arrow"
+#train col=c13 num=531 dir=down days="daily" kind=passenger name="Spirit of St. Louis, The Jeffersonian"
+#train col=c14 num=523 dir=down days="daily" kind=passenger
+#train col=c15 num=539 dir=down days="daily" kind=passenger name="The Clevelander, Manhattan Limited, The American"
+#train col=c16 num=513 dir=down days="daily" kind=passenger
+#train col=c17 num=505 dir=down days="ex Sun" kind=passenger
+#train col=c18 num=518 dir=up days="daily" kind=passenger
+#train col=c19 num=407 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c20 num=405 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c21 num=411 dir=up days="ex Sun" kind=motor
+#train col=c22 num=419 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c23 num=404 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c24 num=422 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c25 num=428 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c26 num=424 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26
+0.0,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,4.30p,8.50a,10.25p,12.30p,6.55a,7.40a,8.30a,10.10a,11.35a,5.10p,8.40p,9.30p,5.30p,6.20p,7.20p,7.50p,,,,5.40a,6.25a,6.45a,5.40p,5.48a,4.10p,4.48p,5.23p
+5.6,"Cheverly, Md.|PRR_CHEVERLY_MD",0,E,,,,,,,,,,,,,,,,,,,,,,6.36a,,,4.19p,,f5.31p
+7.1,"Landover, Md.|PRR_LANDOVER_MD",0,E,,,,,,,,,,,,,,,,,,,,5.29a,,6.33a,,,4.21p,,f5.34p
+9.8,"Lanham, Md.|PRR_LANHAM_MD",0,E,,,,,,,,,,,,,,,,,,,,5.25a,,6.29a,f5.27p,6.01a,4.25p,,5.38p
+11.2,"Seabrook, Md.|PRR_SEABROOK_MD",0,E,,,,,,,,,,,,,,,,,,,,5.22a,6.08a,6.26a,f5.23p,6.04a,4.28p,,5.41p
+12.8,"Glenndale, Md.|PRR_GLENNDALE_MD",0,E,,,,,,,,,,,,,,,,,,,,5.19a,f6.05a,6.23a,f5.19p,6.07a,4.31p,,5.43p
+15.3,"Bowie, Md.|PRR_BOWIE_MD",0,E,,,,,,,,,11.18a,,,,,,,,,,,5.15a,6.03a,6.18a,5.13p,6.12a,4.37p,,5.48p
+19.5,"Patuxent, Md.|PRR_PATUXENT_MD",0,E,,,,,,,,,,,,,,,,,,,,f5.07a,,f6.10a,f4.55p,6.19a,f4.44p,,f5.55p
+22.3,"Odenton, Md.|PRR_ODENTON_MD",0,E,,,,,,,,,,,,,,,,,,,,f5.03a,5.55a,6.06a,4.50p,6.25a,4.50p,,5.59p
+27.2,"Harman, Md.|PRR_HARMAN_MD",0,E,,,,,,,,,,,,,,,,,,,,f4.56a,,5.57a,4.42p,6.31a,4.57p,,f6.05p
+32.9,"Halethorpe, Md.|PRR_HALETHORPE_MD",0,E,,,,,,,,,,,,,,,,,,,,f4.48a,5.45a,,4.31p,6.43a,5.08p,,f6.13p
+36.0,"Frederick Road (Baltimore), Md.|PRR_FREDERICK_ROAD_BALTIMORE_MD",0,E,,,,,,,,,,,,,,,,,,,,4.44a,5.41a,,4.28p,6.50a,5.13p,,6.17p
+37.4,"Edmondson (Baltimore), Md.|PRR_EDMONDSON_BALTIMORE_MD",0,E,,,,,,7.04a,,,,,,,,,,,,,,4.41a,5.37a,5.44a,4.26p,6.53a,5.18p,5.25p,6.20p
+40.1,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,5.15p,8.04a,ar 11.05p / lv 11.22p,ar 1.10p / lv 1.17p,ar 6.00a / lv 6.07a,ar 6.50a / lv 6.57a,ar 7.40a / lv 7.47a,ar 9.23a / lv 9.28a,ar 10.40a / lv 10.50a,ar 4.22p / lv 4.29p,ar 7.48p / lv 7.59p,ar 8.35p / lv 8.48p,ar 6.10p / lv 6.15p,ar 7.00p / lv 7.05p,ar 8.01p / lv 8.10p,ar 8.30p / lv 8.37p,3.45a,2.18p,3.25a,4.35a,5.30a,5.37a,4.20p,7.01a,5.25p,5.33p,6.27p
+42.4,"Woodberry, Md.|PRR_WOODBERRY_MD",0,E,,,,,,,,,,,,,,,,,,2.24p,,,,,,,,,
+45.1,"Mt. Washington, Md.|PRR_MT_WASHINGTON_MD",0,E,,,,,,,,,,,,,,,,,,2.29p,,,,,,,,,
+46.9,"Lake, Md.|PRR_LAKE_MD",0,E,,,,,,,,,,,,,,,,,,f2.33p,,,,,,,,,
+47.5,"Ruxton, Md.|PRR_RUXTON_MD",0,E,,,,,,,,,f10.25a,,,f8.21p,,,,,3.59a,2.35p,,,,,,,,,
+48.3,"Riderwood, Md.|PRR_RIDERWOOD_MD",0,E,,,,,,,,,,,,,,,,,,2.37p,,,,,,,,,
+49.6,"Lutherville, Md.|PRR_LUTHERVILLE_MD",0,E,,,,,,,,,f10.21a,,,,,,,,4.04a,2.40p,,,,,,,,,
+50.8,"Timonium, Md.|PRR_TIMONIUM_MD",0,E,,,,,,,,,,,,,,,,,,f2.43p,,,,,,,,,
+52.0,"Padonia, Md.|PRR_PADONIA_MD",0,E,,,,,,,,,,,,,,,,,,f2.45p,,,,,,,,,
+52.6,"Texas, Md.|PRR_TEXAS_MD",0,E,,,,,,,,,,,,,,,,,,2.48p,,,,,,,,,
+54.0,"Cockeysville, Md.|PRR_COCKEYSVILLE_MD",0,E,,,,,,,,,10.13a,,7.22p,,,,,,f4.11a,2.52p,,,,,,,,,
+54.9,"Ashland, Md.|PRR_ASHLAND_MD",0,E,,,,,,,,,,,,,,,,,,f2.54p,,,,,,,,,
+56.9,"Phoenix, Md.|PRR_PHOENIX_MD",0,E,,,,,,,,,,,,,,,,,,f2.57p,,,,,,,,,
+58.7,"Sparks, Md.|PRR_SPARKS_MD",0,E,,,,,,,,,,,,,,,,,,3.01p,,,,,,,,,
+59.6,"Glencoe, Md.|PRR_GLENCOE_MD",0,E,,,,,,,,,f10.03a,,,,,,,,,f3.04p,,,,,,,,,
+61.4,"Corbett, Md.|PRR_CORBETT_MD",0,E,,,,,,,,,,,,,,,,,,f3.07p,,,,,,,,,
+62.1,"Monkton, Md.|PRR_MONKTON_MD",0,E,,,,,,,,,,,,,,,,,f4.24a,3.10p,,,,,,,,,
+64.1,"Blue Mount, Md.|PRR_BLUE_MOUNT_MD",0,E,,,,,,,,,,,,,,,,,,f3.15p,,,,,,,,,
+65.6,"White Hall, Md.|PRR_WHITE_HALL_MD",0,E,,,,,,,,,,,,,,,,,f4.30a,3.20p,,,,,,,,,
+66.3,"Graystone, Md.|PRR_GRAYSTONE_MD",0,E,,,,,,,,,,,,,,,,,f4.34a,f3.22p,,,,,,,,,
+67.9,"Parkton, Md.|PRR_PARKTON_MD",0,E,,,,,,,,,9.48a,,f6.58p,f7.48p,,,,,4.44a,3.27p,2.40a,,,,,,,,
+73.4,"Freeland, Md.|PRR_FREELAND_MD",0,E,,,,,,,,,,,,,,,,,f4.56a,f3.40p,,,,,,,,,
+76.2,"New Freedom, Pa.|PRR_NEW_FREEDOM_PA",0,E,,,,,,,,,9.31a,3.21p,6.42p,f7.32p,,,,9.36p,5.04a,3.47p,f2.27a,,,,,,,,
+77.7,"Shrewsbury, Pa.|PRR_SHREWSBURY_PA",0,E,,,,,,,,,,,,,,,,,f5.08a,f3.50p,,,,,,,,,
+80.9,"Glen Rock, Pa.|PRR_GLEN_ROCK_PA",0,E,,,,,,,,,9.20a,3.10p,6.32p,f7.22p,,,,,5.13a,3.56p,f2.19a,,,,,,,,
+83.4,"Larue, Pa.|PRR_LARUE_PA",0,E,,,,,,,,,,,,,,,,,f5.16a,f4.01p,,,,,,,,,
+86.1,"Smyser, Pa.|PRR_SMYSER_PA",0,E,,,,,,,,,,,,,,,,,f5.23a,f4.08p,,,,,,,,,
+96.3,"York, Pa.|PRR_YORK_PA",1,E,6.45p,6.27a,12.53a,2.47p,4.16a,5.11a,5.57a,7.42a,8.47a,2.43p,6.02p,6.52p,7.45p,8.35p,9.39p,10.06p,5.57a,4.28p,1.45a,,,,,,,,
+100.7,"Emigsville, Pa.|PRR_EMIGSVILLE_PA",0,E,,,,,,,,,,2.38p,f5.54p,,,,,,f6.04a,f4.47p,,,,,,,,,
+104.0,"Mount Wolf, Pa.|PRR_MOUNT_WOLF_PA",0,E,,,,,,,,,,2.32p,5.47p,,,,,,6.11a,4.52p,,,,,,,,,
+107.5,"York Haven, Pa.|PRR_YORK_HAVEN_PA",0,E,,,,,,,,,,2.27p,5.40p,,,,,,6.17a,4.58p,,,,,,,,,
+108.9,"Cly, Pa.|PRR_CLY_PA",0,E,,,,,,,,,,2.24p,5.37p,,,,,,6.21a,5.01p,,,,,,,,,
+111.4,"Goldsboro, Pa.|PRR_GOLDSBORO_PA",0,E,,,,,,,,,,2.19p,5.32p,,,,,,6.26a,5.06p,f1.19a,,,,,,,,
+120.2,"New Cumberland, Pa.|PRR_NEW_CUMBERLAND_PA",0,E,,,,,,,,,,2.08p,5.21p,,,,,,6.38a,5.18p,,,,,,,,,
+123.4,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,7.25p,5.46a,ar 1.35a / lv 2.00a,ar 3.30p / lv 3.51p,3.35a,4.35a,5.20a,7.05a,8.10a,2.00p,5.13p,6.14p,8.26p,9.16p,10.25p,10.50p,6.50a,5.30p,1.00a,,,,,,,,
+184.0,"Lewistown (State College), Pa.|PRR_LEWISTOWN_STATE_COLLEGE_PA",1,E,,,,5.00p,,,,,,,,,,,,,,,,,,,,,,,
+208.5,"Mount Union, Pa.|PRR_MOUNT_UNION_PA",0,E,,,,5.26p,,,,,,,,,,,,,,,,,,,,,,,
+220.4,"Huntingdon, Pa.|PRR_HUNTINGDON_PA",1,E,,,,5.42p,,,,,,,,,,,,,,,,,,,,,,,
+240.0,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,,,,6.08p,,,,,,,,,,,,,,,,,,,,,,,
+254.2,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,9.50p,3.24a,4.22a,6.33p,,,,,,,,,,,,,,,,,,,,,,,
+291.7,"Johnstown, Pa.|PRR_JOHNSTOWN_PA",1,E,,,5.28a,7.37p,,,,,,,,,,,,,,,,,,,,,,,
+328.0,"Latrobe, Pa.|PRR_LATROBE_PA",1,E,,,6.10a,8.18p,,,,,,,,,,,,,,,,,,,,,,,
+337.3,"Greensburg, Pa.|PRR_GREENSBURG_PA",1,E,,,6.28a,8.32p,,,,,,,,,,,,,,,,,,,,,,,
+355.9,"East Pittsburgh, Pa.|PRR_EAST_PITTSBURGH_PA",0,E,,,7.00a,,,,,,,,,,,,,,,,,,,,,,,,
+363.5,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,,,7.13a,9.08p,,,,,,,,,,,,,,,,,,,,,,,
+368.1,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,12.19a,12.54a,7.25a,9.20p,,,,,,,,,,,,,,,,,,,,,,,
+556.9,"Crestline, Ohio|PRR_CRESTLINE_OH",1,E,3.50a,9.27p,,,,,,,,,,,,,,,,,,,,,,,,,
+629.0,"Lima, Ohio|PRR_LIMA_OH",1,E,,8.20p,,,,,,,,,,,,,,,,,,,,,,,,,
+688.5,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,5.58a,7.18p,,,,,,,,,,,,,,,,,,,,,,,,,
+752.7,"Plymouth, Ind.|PRR_PLYMOUTH_IN",0,E,7.02a,6.21p,,,,,,,,,,,,,,,,,,,,,,,,,
+809.1,"Broadway (Gary), Ind.|PRR_GARY_IN",0,E,8.00a,5.25p,,,,,,,,,,,,,,,,,,,,,,,,,
+829.5,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,8.20a,5.05p,,,,,,,,,,,,,,,,,,,,,,,,,
+836.5,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,8.35a,4.50p,,,,,,,,,,,,,,,,,,,,,,,,,

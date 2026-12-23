@@ -1,0 +1,40 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=425 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=431 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=429 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=421 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=427 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=430 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=420 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=422 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=428 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=424 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=447 dir=down days="Sat" kind=passenger
+#train col=c11 num=423 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c12 num=426 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,2.45p,5.00p,4.20p,5.10a,4.10p,4.00p,6.30a,7.08a,8.33a,7.14a,11.30a,12.10p,7.35a
+1.0,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,2.49p,5.04p,4.24p,5.14a,4.14p,,,,,,11.34a,12.14p,
+3.4,"Woods Run, Pa.|PRR_WOODS_RUN_PA",0,E,2.54p,,4.29p,5.19a,,3.49p,6.19a,6.57a,,,,12.19p,
+5.1,"Bellevue, Pa.|PRR_BELLEVUE_PA",0,E,2.57p,5.11p,4.33p,5.22a,,3.46p,6.16a,6.53a,,,11.41a,12.22p,7.21a
+5.5,"West Bellevue, Pa.|PRR_WEST_BELLEVUE_PA",0,E,2.59p,,4.35p,,,,6.14a,6.51a,,,f11.42a,12.24p,7.19a
+6.0,"Avalon, Pa.|PRR_AVALON_PA",0,E,3.01p,5.13p,4.37p,5.25a,,3.43p,6.12a,6.49a,8.18a,,11.44a,12.26p,7.17a
+6.5,"Ben Avon, Pa.|PRR_BEN_AVON_PA",0,E,3.03p,5.15p,4.39p,,,3.41p,6.10a,6.47a,,,11.46a,12.27p,7.15a
+7.0,"Emsworth, Pa.|PRR_EMSWORTH_PA",0,E,3.05p,5.17p,4.41p,5.28a,4.24p,,6.08a,6.44a,8.15a,6.59a,11.48a,12.29p,7.13a
+7.7,"Clifton, Pa.|PRR_CLIFTON_PA_2",0,E,3.07p,5.19p,4.43p,,,3.39p,6.06a,6.41a,,6.57a,11.50a,12.30p,7.11a
+8.4,"Dixmont, Pa.|PRR_DIXMONT_PA",0,E,,,,5.31a,,,f6.04a,,,,,,
+9.4,"Glenfield, Pa.|PRR_GLENFIELD_PA",0,E,3.10p,5.22p,4.46p,5.33a,,3.36p,6.02a,6.37a,8.11a,,11.52a,,7.08a
+11.0,"Haysville, Pa.|PRR_HAYSVILLE_PA",0,E,3.13p,5.24p,4.49p,,,,5.59a,6.34a,,,f11.54a,,
+11.9,"Glen Osborne, Pa.|PRR_GLEN_OSBORNE_PA",0,E,3.15p,5.26p,,,4.30p,,5.57a,6.32a,,,11.56a,12.36p,7.05a
+12.5,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,3.17p,5.28p,4.52p,5.39a,4.33p,3.32p,5.55a,6.30a,8.06a,6.49a,11.58a,12.41p,7.03a
+13.4,"Edgeworth, Pa.|PRR_EDGEWORTH_PA",0,E,3.19p,5.30p,,,4.35p,,5.53a,6.27a,8.04a,,12.00p,12.43p,7.01a
+14.1,"Shields, Pa.|PRR_SHIELDS_PA",0,E,3.21p,f5.32p,,,4.37p,,,f6.24a,8.02a,,f12.02p,12.45p,6.59a
+14.9,"Leetsdale, Pa.|PRR_LEETSDALE_PA",0,E,3.24p,5.34p,4.58p,5.45a,4.40p,3.28p,5.49a,6.21a,8.00a,,12.04p,12.48p,6.57a
+16.5,"Ambridge, Pa.|PRR_AMBRIDGE_PA",0,E,3.27p,5.36p,5.01p,5.50a,4.43p,3.25p,5.46a,6.17a,7.57a,6.43a,12.08p,12.53p,6.54a
+18.0,"Economy, Pa.|PRR_ECONOMY_PA",0,E,f3.30p,,,f5.55a,,3.22p,5.42a,6.14a,,,f12.12p,,6.51a
+20.6,"Baden, Pa.|PRR_BADEN_PA",0,E,3.34p,5.41p,5.07p,5.59a,4.49p,3.18p,5.38a,6.09a,7.51a,,12.16p,12.58p,6.47a
+23.9,"Freedom, Pa.|PRR_FREEDOM_PA",0,E,3.42p,5.47p,5.13p,6.10a,4.54p,3.10p,5.32a,6.00a,7.46a,6.34a,12.21p,1.05p,
+25.8,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,3.46p,5.50p,5.17p,6.25a,4.58p,3.07p,5.28a,5.56a,7.43a,6.31a,12.25p,1.15p,6.38a
+29.0,"New Brighton, Pa.|PRR_NEW_BRIGHTON_PA",0,E,3.51p,5.55p,5.21p,f6.30a,5.02p,3.01p,5.23a,5.51a,7.38a,6.27a,12.30p,1.20p,6.33a
+30.3,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,3.57p,5.59p,5.25p,6.38a,5.06p,2.58p,5.20a,5.48a,7.35a,6.24a,12.35p,1.28p,6.30a
+32.8,"Morado, Pa.|PRR_MORADO_PA",1,E,f4.00p,,,,,,,,,,,,

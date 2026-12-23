@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 476). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 477). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -126,6 +126,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
 | `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
+| `prr_build` | prr_001 - (the Pennsylvania), prsl_001 - (the Seashore Lines): a line's number is kept in timetables_prr/keys.json; its tables are in the line's src and timetables_prr/specs.json | nh_build, wab_build, lv_build, dlw_build | timetables_prr/prr_*.csv, prsl_*.csv, specs.json, written by `python3 -W ignore tools/prr_places.py` (stations along the track; bases and points in timetables_prr/lines.json) and then `python3 -W ignore tools/prr_lines.py` (trains put together, lines) from timetables_prr/src and timetables_prsl/src; track: prr_track.py |
+| `prr_ferry_build` | prrf_0, prrf_1: the Camden ferry | prr_build | timetables_prr/ferry.json |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
@@ -441,6 +443,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 477: the Pennsylvania (84 lines) and the Pennsylvania-Reading Seashore Lines (13), the Camden ferry; prr_build, prr_ferry_build.
 - 476: the Pennsylvania's track imported (tools/prr_import.py); Fort Wayne - Chicago and Broad Street Station on it.
 - 475: Geismar and Ethel, La. on the I.C. main line.
 - 474: queued fixes: Relay Depot, Chicago Central Station track, South Chicago, Illinois Central Electric, Potomac Edison, boat landing names; GB&W Green Bay station and its own depots.
@@ -526,7 +529,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 385: Richelieu cruise as one out-and-back sailing (Mon - Tue out, Wed - Sun back).
 - 384: Catalina steamer on its 1948 time table; S.S. Richelieu Saguenay cruise; the Bateaux Blancs named (St. Lawrence, Tadoussac, Quebec in rotation).
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.
-- 382: the Arcade & Attica.
 
 ## After each version
 

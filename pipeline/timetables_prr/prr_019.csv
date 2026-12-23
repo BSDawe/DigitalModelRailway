@@ -1,0 +1,100 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=451 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=455 dir=down days="daily" kind=passenger name="Del-Mar-Va Express"
+#train col=c2 num=454 dir=up days="daily" kind=passenger name="Del-Mar-Va Express"
+#train col=c3 num=463 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=462 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=461 dir=down days="Sun" kind=passenger
+#train col=c6 num=460 dir=up days="Sun" kind=passenger
+#train col=c7 num=905 dir=down days="daily" kind=motor
+#train col=c8 num=931 dir=down days="ex Sun" kind=motor
+#train col=c9 num=933 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c10 num=937 dir=down days="daily" kind=motor
+#train col=c11 num=939 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c12 num=904 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c13 num=908 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c14 num=912 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c15 num=914 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c16 num=948 dir=up days="daily" kind=motor
+#train col=c17 num=960 dir=up days="ex Sun" kind=motor
+#train col=c18 num=950 dir=up days="ex Sun" kind=motor
+#train col=c19 num=977 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c20 num=971 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c21 num=973 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c22 num=975 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c23 num=976 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c24 num=972 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,5.55a,9.50a,7.15p,3.08p,8.43a,6.35a,9.20p,5.35a,3.43p,4.14p,4.22p,4.56p,6.38a,6.58a,7.54a,7.57a,6.27p,7.22p,8.12p,5.30a,5.50a,4.04p,4.40p,7.31a,3.43p
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,6.02a,9.57a,7.07p,3.13p,8.38a,6.40a,9.11p,5.39a,3.47p,4.19p,4.26p,5.00p,6.34a,6.54a,7.50a,7.53a,6.23p,7.18p,8.08p,5.34a,5.54a,4.08p,4.44p,7.27a,3.38p
+6.1,"Darby, Pa.|PRR_DARBY_PA",0,E,,,,,,,,5.47a,3.55p,,4.34p,5.09p,6.25a,,7.41a,,6.13p,7.09p,7.59p,,,4.17p,4.53p,,
+7.2,"Sharon Hill, Pa.|PRR_SHARON_HILL_PA",0,E,,,,,,,,5.51a,3.59p,,4.38p,5.13p,6.19a,,7.38a,,6.07p,7.05p,7.56p,,,4.21p,4.56p,,
+7.7,"Folcroft, Pa.|PRR_FOLCROFT_PA",0,E,,,,,,,,5.53a,4.01p,4.31p,4.40p,5.15p,6.16a,,7.36a,,6.04p,7.03p,7.55p,,,,4.58p,7.16a,
+8.3,"Glenolden, Pa.|PRR_GLENOLDEN_PA",0,E,,,,,,,,5.55a,4.03p,,4.42p,5.17p,6.13a,6.43a,7.34a,,6.01p,7.01p,7.53p,,,4.24p,5.00p,7.14a,
+9.0,"Norwood, Pa.|PRR_NORWOOD_PA",0,E,,,,,,,,5.57a,4.05p,4.35p,4.44p,5.20p,6.10a,6.40a,7.32a,,5.58p,6.58p,7.51p,,,,5.02p,7.12a,
+9.5,"Moore (Prospect Park), Pa.|PRR_MOORE_PROSPECT_PARK_PA",0,E,,,,,,,,5.59a,4.07p,,4.46p,5.22p,6.08a,,7.30a,,5.55p,6.56p,7.49p,,,4.27p,5.04p,7.10a,
+10.4,"Ridley Park, Pa.|PRR_RIDLEY_PARK_PA",0,E,6.21a,,,,,,,6.01a,4.09p,4.38p,4.48p,5.25p,6.05a,,7.28a,,5.51p,6.53p,7.47p,,,,5.07p,7.07a,
+11.1,"Crum Lynne, Pa.|PRR_CRUM_LYNNE_PA",0,E,,,,,,,,6.03a,4.11p,,4.50p,5.27p,6.02a,,,,5.48p,6.50p,7.45p,5.47a,6.10a,4.30p,5.09p,,3.18p
+11.7,"Baldwin, Pa.|PRR_BALDWIN_PA",0,E,,,,,,,,6.05a,4.13p,,4.52p,5.29p,6.00a,,7.25a,,5.46p,6.48p,7.44p,5.50a,6.14a,4.32p,5.11p,,3.15p
+12.3,"Eddystone, Pa.|PRR_EDDYSTONE_PA",0,E,,,,,,,,6.07a,4.16p,,4.54p,5.31p,5.58a,,7.23a,,f5.44p,6.46p,7.42p,5.52a,6.17a,4.34p,5.13p,,
+13.4,"Chester, Pa.|PRR_CHESTER_PA",1,E,6.31a,10.15a,,3.30p,8.16a,,,6.09a,4.19p,4.44p,4.56p,5.34p,5.56a,6.33a,7.21a,7.37a,5.42p,6.44p,7.40p,5.55a,6.20a,4.37p,5.16p,7.02a,
+14.3,"Lamokin Street (Chester), Pa.|PRR_LAMOKIN_STREET_CHESTER_PA",0,E,,,,,,,,6.11a,4.21p,,4.58p,5.37p,5.53a,,7.19a,,5.39p,f6.41p,7.37p,5.57a,6.23a,4.40p,5.19p,,
+15.4,"Highland Avenue (Chester), Pa.|PRR_HIGHLAND_AVENUE_CHESTER_PA",0,E,,,,,,,,6.13a,4.23p,,5.00p,5.40p,5.50a,,,,f5.36p,6.39p,7.35p,,,,,,
+17.1,"Marcus Hook, Pa.|PRR_MARCUS_HOOK_PA",0,E,,,,,,,,6.17a,4.27p,,5.04p,5.45p,5.45a,,7.14a,,5.32p,6.36p,7.32p,,,,,,
+18.5,"Naaman, Del.|PRR_NAAMAN_DE",0,E,,,,,,,,6.19a,f4.29p,,,f5.47p,f5.42a,,7.12a,,f5.29p,,f7.30p,,,,,,
+19.5,"Claymont, Del.|PRR_CLAYMONT_DE",0,E,,,,,,,,6.21a,4.31p,4.53p,5.07p,5.50p,5.40a,6.25a,7.10a,7.30a,f5.27p,f6.33p,7.28p,,,,,,
+23.9,"Edge Moor, Del.|PRR_EDGE_MOOR_DE",0,E,,,,,,,,f6.30a,4.39p,,5.14p,5.58p,f5.32a,,7.05a,,5.21p,6.28p,7.22p,,,,,,
+26.7,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,ar 6.50a / lv 7.10a,ar 10.31a / lv 10.50a,ar 6.30p / lv 6.37p,ar 3.47p / lv 3.50p,ar 7.54a / lv 8.00a,ar 7.11a / lv 7.15a,ar 8.38p / lv 8.40p,6.37a,4.47p,5.04p,5.19p,6.03p,5.25a,6.17a,7.00a,7.22a,5.15p,6.23p,7.18p,,,,,,
+33.0,"New Castle, Del.|PRR_NEW_CASTLE_DE",0,E,7.23a,,,4.02p,7.45a,7.25a,8.27p,,,,,,,,,,,,,,,,,,
+38.4,"Bear, Del.|PRR_BEAR_DE",0,E,7.31a,,,,f7.36a,,,,,,,,,,,,,,,,,,,,
+43.1,"Kirkwood, Del.|PRR_KIRKWOOD_DE",0,E,7.38a,,,f4.17p,f7.27a,,,,,,,,,,,,,,,,,,,,
+47.3,"Mt. Pleasant, Del.|PRR_MT_PLEASANT_DE",0,E,7.46a,,,,f7.22a,,,,,,,,,,,,,,,,,,,,
+51.5,"Middletown, Del.|PRR_MIDDLETOWN_DE",0,E,7.55a,11.28a,,4.29p,7.15a,f7.54a,8.03p,,,,,,,,,,,,,,,,,,
+55.7,"Townsend, Del.|PRR_TOWNSEND_DE",1,E,8.05a,,5.41p,4.37p,7.07a,8.04a,7.55p,,,,,,,,,,,,,,,,,,
+63.5,"Clayton (Smyrna), Del.|PRR_CLAYTON_SMYRNA_DE",1,E,8.20a,11.47a,5.31p,4.49p,6.58a,8.19a,7.46p,,,,,,,,,,,,,,,,,,
+69.1,"Cheswold, Del.|PRR_CHESWOLD_DE",0,E,8.28a,,,f4.56p,f6.49a,f8.25a,,,,,,,,,,,,,,,,,,,
+74.3,"Dover, Del.|PRR_DOVER_DE",1,E,8.39a,12.03p,5.18p,5.06p,6.43a,8.34a,7.24p,,,,,,,,,,,,,,,,,,
+77.4,"Wyoming, Del.|PRR_WYOMING_DE",0,E,8.44a,,,5.12p,6.36a,f8.38a,f7.16p,,,,,,,,,,,,,,,,,,
+80.8,"Woodside, Del.|PRR_WOODSIDE_DE",0,E,8.51a,,,f5.16p,f6.31a,,,,,,,,,,,,,,,,,,,,
+82.8,"Viola, Del.|PRR_VIOLA_DE",0,E,8.55a,,,,f6.27a,f8.45a,,,,,,,,,,,,,,,,,,,
+85.0,"Felton, Del.|PRR_FELTON_DE",0,E,8.59a,,,5.23p,6.23a,f8.49a,7.07p,,,,,,,,,,,,,,,,,,
+91.1,"Harrington (Milford), Del.|PRR_HARRINGTON_MILFORD_DE",1,E,9.17a,12.26p,4.56p,5.36p,6.15a,8.58a,7.00p,,,,,,,,,,,,,,,,,,
+94.8,"Farmington, Del.|PRR_FARMINGTON_DE",0,E,9.22a,,,,,,,,,,,,,,,,,,,,,,,,
+99.1,"Greenwood, Del.|PRR_GREENWOOD_DE",0,E,9.30a,,,5.45p,6.04a,f9.07a,6.50p,,,,,,,,,,,,,,,,,,
+103.7,"Bridgeville, Del.|PRR_BRIDGEVILLE_DE",0,E,9.38a,12.42p,4.40p,5.54p,5.57a,f9.13a,6.43p,,,,,,,,,,,,,,,,,,
+106.6,"Cannon, Del.|PRR_CANNON_DE",0,E,f9.43a,,,,,,,,,,,,,,,,,,,,,,,,
+110.9,"Seaford, Del.|PRR_SEAFORD_DE",1,E,10.15a,12.53p,4.29p,6.06p,5.47a,9.25a,6.34p,,,,,,,,,,,,,,,,,,
+117.1,"Laurel, Del.|PRR_LAUREL_DE",0,E,10.25a,1.03p,4.16p,6.16p,5.37a,9.34a,6.24p,,,,,,,,,,,,,,,,,,
+124.0,"Delmar, Md.|PRR_DELMAR_MD",1,E,ar 10.38a / lv 10.45a,ar 1.13p / lv 1.20p,ar 3.59p / lv 4.06p,6.26p,5.29a,9.45a,6.15p,,,,,,,,,,,,,,,,,,
+129.9,"Salisbury, Md.|PRR_SALISBURY_MD",1,E,11.01a,1.33p,3.49p,6.38p,5.20a,,,,,,,,,,,,,,,,,,,,
+133.7,"Fruitland, Md.|PRR_FRUITLAND_MD",0,E,11.08a,,,,,,,,,,,,,,,,,,,,,,,,
+136.9,"Eden, Md.|PRR_EDEN_MD",0,E,11.14a,,,,,,,,,,,,,,,,,,,,,,,,
+143.0,"Princess Anne, Md.|PRR_PRINCESS_ANNE_MD",1,E,11.24a,1.50p,3.29p,,,,,,,,,,,,,,,,,,,,,,
+151.3,"Costen, Md.|PRR_COSTEN_MD",0,E,f11.35a,,,,,,,,,,,,,,,,,,,,,,,,
+154.9,"Pocomoke, Md.|PRR_POCOMOKE_MD",1,E,11.45a,2.07p,3.13p,,,,,,,,,,,,,,,,,,,,,,
+158.8,"Beaver Dam, Md.|PRR_BEAVER_DAM_MD",0,E,f11.50a,,,,,,,,,,,,,,,,,,,,,,,,
+161.3,"New Church, Va.|PRR_NEW_CHURCH_VA",0,E,11.55a,,,,,,,,,,,,,,,,,,,,,,,,
+164.3,"Lecato, Va.|PRR_LECATO_VA",0,E,12.08p,2.18p,3.00p,,,,,,,,,,,,,,,,,,,,,,
+165.4,"Oak Hall, Va.|PRR_OAK_HALL_VA",0,E,12.12p,,,,,,,,,,,,,,,,,,,,,,,,
+166.7,"Makemie Park, Va.|PRR_MAKEMIE_PARK_VA",0,E,12.17p,,,,,,,,,,,,,,,,,,,,,,,,
+169.0,"Hallwood, Va.|PRR_HALLWOOD_VA",0,E,12.21p,,,,,,,,,,,,,,,,,,,,,,,,
+170.7,"Mears, Va.|PRR_MEARS_VA",0,E,12.25p,,,,,,,,,,,,,,,,,,,,,,,,
+172.8,"Bloxom, Va.|PRR_BLOXOM_VA",0,E,12.30p,,,,,,,,,,,,,,,,,,,,,,,,
+174.5,"Hopeton, Va.|PRR_HOPETON_VA",0,E,12.33p,,,,,,,,,,,,,,,,,,,,,,,,
+176.4,"Parksley, Va.|PRR_PARKSLEY_VA",0,E,12.41p,2.32p,2.46p,,,,,,,,,,,,,,,,,,,,,,
+179.6,"Green Bush, Va.|PRR_GREEN_BUSH_VA",0,E,12.47p,,,,,,,,,,,,,,,,,,,,,,,,
+182.0,"Tasley, Va.|PRR_TASLEY_VA",0,E,12.57p,2.43p,2.36p,,,,,,,,,,,,,,,,,,,,,,
+183.7,"Onley, Va.|PRR_ONLEY_VA",0,E,1.02p,2.45p,,,,,,,,,,,,,,,,,,,,,,,
+186.7,"Melfa, Va.|PRR_MELFA_VA",0,E,1.07p,,,,,,,,,,,,,,,,,,,,,,,,
+189.2,"Keller, Va.|PRR_KELLER_VA",0,E,1.12p,2.53p,2.24p,,,,,,,,,,,,,,,,,,,,,,
+191.7,"Painter, Va.|PRR_PAINTER_VA",0,E,1.18p,,,,,,,,,,,,,,,,,,,,,,,,
+194.6,"Belle Haven, Va.|PRR_BELLE_HAVEN_VA",0,E,f1.23p,,,,,,,,,,,,,,,,,,,,,,,,
+196.0,"Exmore, Va.|PRR_EXMORE_VA",1,E,1.30p,3.03p,2.13p,,,,,,,,,,,,,,,,,,,,,,
+200.3,"Nassawadox, Va.|PRR_NASSAWADOX_VA",0,E,1.38p,,,,,,,,,,,,,,,,,,,,,,,,
+201.6,"Wierwood, Va.|PRR_WIERWOOD_VA",0,E,1.42p,,,,,,,,,,,,,,,,,,,,,,,,
+203.1,"Birdsnest, Va.|PRR_BIRDSNEST_VA",0,E,1.47p,,,,,,,,,,,,,,,,,,,,,,,,
+205.9,"Machipongo, Va.|PRR_MACHIPONGO_VA",0,E,1.53p,,,,,,,,,,,,,,,,,,,,,,,,
+210.0,"Eastville, Va.|PRR_EASTVILLE_VA",0,E,2.02p,3.20p,1.55p,,,,,,,,,,,,,,,,,,,,,,
+212.9,"Cobbs, Va.|PRR_COBBS_VA",0,E,2.08p,,,,,,,,,,,,,,,,,,,,,,,,
+214.4,"Cheriton, Va.|PRR_CHERITON_VA",0,E,2.12p,,,,,,,,,,,,,,,,,,,,,,,,
+219.0,"Cape Charles, Va.|PRR_CAPE_CHARLES_VA",1,E,2.25p,3.35p,1.40p,,,,,,,,,,,,,,,,,,,,,,

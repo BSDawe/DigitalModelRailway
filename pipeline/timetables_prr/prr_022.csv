@@ -1,0 +1,60 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=901 dir=down days="daily" kind=passenger
+#train col=c1 num=904 dir=up days="daily" kind=passenger
+#train col=c2 num=913 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=912 dir=up days="ex Sun" kind=passenger
+#train col=c4 num=933 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=932 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=937 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=936 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=938 dir=up days="Sat" kind=passenger
+#train col=c9 num=935 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c10 num=931 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c11 num=934 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"Oil City, Pa.|PRR_OIL_CITY_PA",1,E,3.45p,1.45p,,,,,,,,,,
+9.4,"Franklin, Pa.|PRR_FRANKLIN_PA",0,E,4.05p,1.26p,,,,,,,,,,
+23.4,"Kennerdell, Pa.|PRR_KENNERDELL_PA",0,E,f4.38p,12.47p,,,,,,,,,,
+30.2,"Rockland, Pa.|PRR_ROCKLAND_PA",0,E,f4.50p,f12.37p,,,,,,,,,,
+36.6,"Emlenton, Pa.|PRR_EMLENTON_PA",0,E,5.01p,12.29p,,,,,,,,,,
+40.4,"Foxburg, Pa.|PRR_FOXBURG_PA",0,E,5.11p,12.22p,,,,,,,,,,
+43.1,"Parkers Landing, Pa.|PRR_PARKERS_LANDING_PA",0,E,5.18p,12.12p,,,,,,,,,,
+47.7,"West Monterey, Pa.|PRR_WEST_MONTEREY_PA",0,E,5.26p,12.01p,,,,,,,,,,
+53.9,"Sarah Furnace, Pa.|PRR_SARAH_FURNACE_PA",0,E,f5.38p,f11.50a,,,,,,,,,,
+57.1,"Red Bank, Pa.|PRR_RED_BANK_PA",1,E,5.56p,11.39a,5.06a,6.48p,,,,,,,,
+61.0,"Rimerton, Pa.|PRR_RIMERTON_PA",0,E,f6.02p,f11.33a,f5.12a,f6.39p,,,,,,,,
+63.6,"Hooks, Pa.|PRR_HOOKS_PA",0,E,f6.06p,f11.28a,,,,,,,,,,
+65.8,"Mahoning, Pa.|PRR_MAHONING_PA",0,E,f6.11p,f11.25a,f5.20a,6.32p,,,,,,,,
+66.9,"Templeton, Pa.|PRR_TEMPLETON_PA",0,E,f6.14p,11.22a,5.23a,6.29p,,,,,,,,
+71.0,"Mosgrove, Pa.|PRR_MOSGROVE_PA",0,E,f6.20p,,f5.30a,f6.22p,,,,,,,,
+76.0,"Kittanning, Pa.|PRR_KITTANNING_PA",1,E,6.39p,11.10a,5.41a,6.15p,,,,,,,,
+78.2,"Manorville, Pa.|PRR_MANORVILLE_PA",0,E,,f10.54a,,,,,,,,,,
+79.6,"Ford City, Pa.|PRR_FORD_CITY_PA",0,E,6.56p,10.51a,5.49a,6.02p,,,,,,,,
+81.3,"Rosston, Pa.|PRR_ROSSTON_PA",0,E,f7.00p,,f5.53a,f5.55p,,,,,,,,
+83.8,"Logansport, Pa.|PRR_LOGANSPORT_PA",1,E,f7.03p,f10.41a,5.58a,f5.52p,,,,,,,,
+85.7,"Kelly, Pa.|PRR_KELLY_PA",0,E,f7.06p,f10.38a,f6.01a,5.49p,,,,,,,,
+87.4,"Johnetta, Pa.|PRR_JOHNETTA_PA",0,E,,,,f5.46p,,,,,,,,
+88.5,"Godfrey, Pa.|PRR_GODFREY_PA",0,E,,,,f5.44p,,,,,,,,
+90.7,"Aladdin, Pa.|PRR_ALADDIN_PA",0,E,f7.15p,f10.30a,6.11a,f5.41p,3.10p,6.53a,,,,,,
+91.4,"Schenley, Pa.|PRR_SCHENLEY_PA",0,E,7.17p,10.28a,6.16a,5.38p,3.12p,6.50a,5.23a,4.32p,1.18p,,,
+91.8,"Kiskiminetas Junction, Pa.|PRR_KISKIMINETAS_JUNCTION_PA",0,E,7.21p,10.25a,6.20a,5.35p,3.15p,6.47a,5.26a,4.29p,1.15p,4.10p,,
+93.4,"Garver's Ferry, Pa.|PRR_GARVERS_FERRY_PA",0,E,f7.25p,10.21a,6.24a,5.31p,f3.18p,f6.43a,5.30a,4.25p,f1.12p,f4.13p,,
+94.9,"McKean, Pa.|PRR_MCKEAN_PA",0,E,,,f6.29a,,,,,f4.21p,,,,
+97.7,"Braeburn, Pa.|PRR_BRAEBURN_PA",0,E,f7.31p,10.14a,6.34a,5.25p,3.26p,6.35a,,4.18p,1.05p,4.20p,,
+98.4,"Edgecliff, Pa.|PRR_EDGECLIFF_PA",0,E,,,f6.36a,,,f6.31a,,,,f4.22p,,
+101.6,"Arnold, Pa.|PRR_ARNOLD_PA",0,E,f7.37p,,6.41a,5.19p,,6.27a,,4.12p,12.58p,4.26p,,
+102.4,"New Kensington, Pa.|PRR_NEW_KENSINGTON_PA",0,E,7.46p,10.06a,6.45a,5.16p,3.38p,6.17a,5.48a,4.10p,12.55p,4.32p,6.20a,5.38p
+103.1,"Parnassus, Pa.|PRR_PARNASSUS_PA",0,E,f7.48p,,6.47a,5.09p,,6.06a,,4.06p,12.52p,4.34p,6.22a,5.36p
+104.1,"Logan's Ferry, Pa.|PRR_LOGANS_FERRY_PA",0,E,f7.52p,,6.50a,5.05p,,f6.03a,,4.02p,f12.50p,f4.36p,6.24a,5.34p
+105.3,"Barking, Pa.|PRR_BARKING_PA",0,E,f7.55p,9.49a,f6.53a,5.02p,,f6.00a,,3.59p,f12.48p,f4.38p,6.26a,f5.32p
+107.6,"Black's Run, Pa.|PRR_BLACKS_RUN_PA",0,E,,,,,,,,,,,f6.29a,
+108.8,"Hulton, Pa.|PRR_HULTON_PA",0,E,,,f6.58a,4.56p,,5.54a,,3.53p,12.42p,,6.33a,5.25p
+109.4,"Oakmont, Pa.|PRR_OAKMONT_PA",0,E,8.02p,9.42a,7.01a,4.54p,3.49p,5.52a,6.00a,3.51p,12.40p,4.45p,6.35a,5.23p
+109.6,"Edgewater, Pa.|PRR_EDGEWATER_PA",0,E,,,7.04a,4.51p,f3.51p,,,3.49p,12.38p,,6.37a,5.21p
+110.2,"Verona, Pa.|PRR_VERONA_PA",0,E,f8.05p,9.38a,7.06a,4.49p,3.53p,5.47a,6.03a,3.47p,12.36p,4.48p,6.39a,5.19p
+111.7,"Sandy Creek, Pa.|PRR_SANDY_CREEK_PA",0,E,,,,,,,,,,,,f5.16p
+112.9,"Nadine, Pa.|PRR_NADINE_PA",0,E,,,,f4.41p,,,f6.08a,f3.40p,f12.30p,,f6.45a,f5.13p
+117.0,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,8.23p,9.22a,7.23a,4.33p,4.09p,5.28a,6.18a,3.31p,12.20p,5.05p,6.58a,5.04p
+117.9,"Roup, Pa.|PRR_ROUP_PA",0,E,,,7.25a,4.30p,,,,,,,7.00a,5.02p
+118.4,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,,,7.27a,4.28p,4.12p,,,3.28p,,,7.02a,5.00p
+121.6,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,8.35p,9.10a,7.35a,4.20p,4.20p,5.15a,6.30a,3.20p,12.10p,5.15p,7.10a,4.52p

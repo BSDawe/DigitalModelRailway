@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 79 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=551 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=559 dir=down days="Sun" kind=passenger
+#train col=c2 num=553 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=555 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=561 dir=down days="Sun" kind=passenger
+#train col=c5 num=557 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=565 dir=down days="Sun" kind=passenger
+#train col=c7 num=550 dir=up days="daily" kind=passenger
+#train col=c8 num=552 dir=up days="ex Sun" kind=passenger
+#train col=c9 num=556 dir=up days="ex Sun" kind=passenger
+#train col=c10 num=560 dir=up days="Sun" kind=passenger
+#train col=c11 num=558 dir=up days="ex Sun" kind=passenger
+#train col=c12 num=564 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,8.50a,10.05a,1.35p,5.38p,5.55p,9.03p,10.24p,7.10a,1.21p,5.03p,5.35p,8.38p,9.18p
+7.2,"Mountville, Pa.|PRR_MOUNTVILLE_PA",0,E,9.00a,,1.45p,,,,,,1.11p,,,,
+11.6,"Columbia, Pa.|PRR_COLUMBIA_PA",1,E,9.10a,10.25a,1.55p,5.58p,6.15p,9.23p,10.44p,6.50a,1.01p,4.43p,5.15p,8.18p,8.58p
+12.8,"Wrightsville, Pa.|PRR_WRIGHTSVILLE_PA",0,E,9.14a,10.29a,1.59p,6.02p,6.19p,9.27p,10.48p,6.36a,12.56p,4.39p,5.10p,8.12p,8.54p
+14.7,"Strickler, Pa.|PRR_STRICKLER_PA",0,E,f9.19a,f10.34a,f2.04p,f6.06p,f6.24p,f9.32p,f10.53p,f6.31a,f12.51p,f4.34p,f5.05p,f8.07p,f8.49p
+17.7,"Hellam, Pa.|PRR_HELLAM_PA",0,E,f9.24a,f10.39a,f2.09p,f6.11p,f6.29p,f9.37p,f10.58p,f6.26a,f12.47p,f4.30p,f5.01p,f8.03p,f8.44p
+24.7,"York, Pa.|PRR_YORK_PA",1,E,9.38a,10.53a,2.23p,6.26p,6.43p,9.51p,11.12p,6.12a,12.33p,4.15p,4.47p,7.50p,8.30p

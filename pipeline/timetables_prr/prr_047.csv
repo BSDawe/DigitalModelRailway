@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=306 dir=down days="daily" kind=passenger
+#train col=c1 num=308 dir=down days="Wed,Sat" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c2 num=315 dir=up days="daily" kind=passenger
+#train col=c3 num=319 dir=up days="daily" kind=passenger name="from Nos. 35, 37, 51"
+#train col=c4 num=309 dir=up days="Tue,Fri" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c5 num=307 dir=up days="daily" kind=passenger
+#train col=c6 num=208 dir=down days="daily" kind=passenger name="The Union"
+#train col=c7 num=216 dir=down days="daily" kind=passenger name="Cincinnati Daylight Express"
+#train col=c8 num=327 dir=up days="daily" kind=passenger
+#train col=c9 num=326 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,12.00a,9.10a,4.25p,9.50p,11.55p,8.00a,,,,
+7.0,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,12.15a,9.23a,4.10p,9.35p,11.40p,7.40a,,,,
+38.0,"Crown Point, Ind.|PRR_CROWN_POINT_IN",0,E,,,3.25p,8.50p,,6.55a,,,,
+74.4,"North Judson (Bass Lake), Ind.|PRR_NORTH_JUDSON_BASS_LAKE_IN",0,E,,,2.33p,f8.13p,,,,,,
+89.1,"Winamac, Ind.|PRR_WINAMAC_IN",0,E,,,2.15p,,,5.50a,,,,
+116.6,"Logansport, Ind.|PRR_LOGANSPORT_IN",1,E,,,ar 1.38p / lv 1.45p,ar 7.20p / lv 7.30p,,,ar 4.15p / lv 4.20p,ar 1.01p / lv 1.10p,,
+131.0,"Camden, Ind.|PRR_CAMDEN_IN",0,E,,,f1.15p,f6.56p,,,f4.39p,1.37p,,
+135.3,"Flora, Ind.|PRR_FLORA_IN",0,E,,,1.08p,f6.51p,,,f4.45p,1.42p,,
+154.1,"Frankfort, Ind.|PRR_FRANKFORT_IN",0,E,3.12a,,12.47p,6.29p,,4.07a,5.05p,2.10p,,
+170.4,"Lebanon, Ind.|PRR_LEBANON_IN",0,E,,,,6.10p,,,,2.28p,,
+202.0,"Indianapolis, Ind.|NYC_INDIANAPOLIS_UNION_STATION_IND",1,E,ar 4.25a / lv 4.40a,ar 12.45p / lv 12.48p,ar 11.40a / lv 11.50a,ar 5.18p / lv 5.30p,ar 8.03p / lv 8.05p,ar 2.50a / lv 3.00a,ar 6.00p / lv 6.15p,ar 3.05p / lv 3.15p,11.20p,10.40a
+222.3,"Franklin, Ind.|PRR_FRANKLIN_IN",0,E,,,11.16a,4.50p,,,,3.42p,,11.16a
+232.5,"Edinburg, Ind.|PRR_EDINBURG_IN",0,E,,,,f4.35p,,,f6.57p,,,
+243.0,"Columbus, Ind.|PRR_COLUMBUS_IN",1,E,,,10.50a,4.21p,,2.00a,7.12p,4.21p,10.27p,11.40a
+261.0,"Seymour, Ind.|PRR_SEYMOUR_IN",1,E,5.53a,,10.31a,4.02p,,1.37a,7.42p,4.45p,10.05p,12.05p
+276.5,"Austin, Ind.|PRR_AUSTIN_IN",0,E,,,f10.14a,,,,,f5.01p,,12.26p
+281.1,"Scottsburg, Ind.|PRR_SCOTTSBURG_IN",0,E,,,10.08a,3.40p,,,8.06p,5.09p,9.43p,12.36p
+309.1,"Jeffersonville (New Albany), Ind.|PRR_JEFFERSONVILLE_NEW_ALBANY_IN",0,E,6.47a,,9.40a,3.11p,,12.42a,8.37p,5.37p,9.12p,1.07p
+313.1,"Louisville (10th and Broadway), Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,7.10a,2.55p,9.30a,3.00p,6.00p,12.30a,8.50p,5.45p,9.00p,1.20p

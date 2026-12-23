@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 83 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=519t dir=down days="Tue,Thu,Sat" kind=passenger
+#train col=c1 num=520t dir=up days="Tue,Thu,Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Cadillac, Mich.|PRR_CADILLAC_MI",1,E,4.00a,10.10p
+46.5,"Traverse City, Mich.|PRR_TRAVERSE_CITY_MI",1,E,6.30a,7.40p

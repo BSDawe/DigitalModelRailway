@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 55 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=487 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=486 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Harrington (Milford), Del.|PRR_HARRINGTON_MILFORD_DE",1,E,9.35a,4.40p
+4.3,"Houston, Del.|PRR_HOUSTON_DE",0,E,9.45a,4.21p
+8.3,"Milford, Del.|PRR_MILFORD_DE",0,E,9.57a,4.10p
+11.3,"Lincoln City, Del.|PRR_LINCOLN_CITY_DE",0,E,10.05a,3.58p
+15.7,"Ellendale, Del.|PRR_ELLENDALE_DE",0,E,10.13a,3.50p
+23.9,"Georgetown, Del.|PRR_GEORGETOWN_DE",0,E,10.34a,3.35p
+28.4,"Stockley, Del.|PRR_STOCKLEY_DE",0,E,10.45a,f3.19p
+32.9,"Millsboro, Del.|PRR_MILLSBORO_DE",0,E,11.00a,3.10p
+36.6,"Dagsboro, Del.|PRR_DAGSBORO_DE",0,E,11.11a,3.01p
+38.8,"Frankford, Del.|PRR_FRANKFORD_DE",0,E,11.19a,2.56p
+43.0,"Selbyville, Del.|PRR_SELBYVILLE_DE",0,E,11.35a,2.47p
+45.0,"Bishop, Md.|PRR_BISHOP_MD",0,E,11.41a,f2.34p
+47.0,"Showell, Md.|PRR_SHOWELL_MD",0,E,11.46a,f2.29p
+52.0,"Berlin, Md.|PRR_BERLIN_MD",0,E,12.06p,2.21p
+58.5,"Queponco, Md.|PRR_QUEPONCO_MD",0,E,12.19p,2.06p
+65.7,"Snow Hill, Md.|PRR_SNOW_HILL_MD",1,E,12.32p,1.53p
+71.5,"Girdletree, Md.|PRR_GIRDLETREE_MD",0,E,f12.42p,f1.43p
+74.3,"Hursley, Md.|PRR_HURSLEY_MD",0,E,f12.47p,f1.38p
+78.2,"Franklin City, Va.|PRR_FRANKLIN_CITY_VA",1,E,12.58p,1.30p

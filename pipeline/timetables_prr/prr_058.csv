@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 58 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=980 dir=down days="daily" kind=passenger
+#train col=c1 num=981 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Oil City, Pa.|PRR_OIL_CITY_PA",1,E,5.00p,9.55a
+2.9,"Rouseville, Pa.|PRR_ROUSEVILLE_PA",0,E,5.07p,9.40a
+7.0,"Petroleum Center, Pa.|PRR_PETROLEUM_CENTER_PA",0,E,f5.17p,f9.32a
+11.4,"Miller Farm, Pa.|PRR_MILLER_FARM_PA",0,E,f5.27p,f9.22a
+17.0,"Titusville, Pa.|PRR_TITUSVILLE_PA",1,E,5.41p,9.10a
+20.4,"Hydetown, Pa.|PRR_HYDETOWN_PA",0,E,f5.48p,9.04a
+25.6,"Tryonville, Pa.|PRR_TRYONVILLE_PA",0,E,f5.57p,8.57a
+27.8,"Centerville, Pa.|PRR_CENTERVILLE_PA",0,E,6.03p,8.53a
+31.1,"Glynden, Pa.|PRR_GLYNDEN_PA",0,E,f6.09p,f8.47a
+35.0,"Spartansburg, Pa.|PRR_SPARTANSBURG_PA",0,E,6.16p,8.41a
+44.5,"Corry, Pa.|PRR_CORRY_PA",1,E,ar 6.37p / lv 6.57p,ar 8.00a / lv 8.25a
+52.2,"Clymer, N.Y.|PRR_CLYMER_NY",0,E,7.10p,7.45a
+64.1,"Sherman, N.Y.|PRR_SHERMAN_NY",0,E,f7.28p,f7.25a
+73.6,"Mayville (Chautauqua Lake), N.Y.|PRR_MAYVILLE_CHAUTAUQUA_LAKE_NY",1,E,7.43p,7.09a
+87.9,"Brocton, N.Y.|PRR_BROCTON_NY",0,E,f8.07p,f6.40a
+96.4,"Dunkirk, N.Y.|PRR_DUNKIRK_NY",0,E,8.19p,6.29a
+138.7,"Buffalo (Central Terminal), N.Y.|NYC_BUFFALO_CENTRAL_TERMINAL_N_Y",1,E,9.35p,5.25a

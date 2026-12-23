@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=815 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=814 dir=up days="Mon" kind=passenger
+#train col=c2 num=812 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=806 dir=up days="ex Sun" kind=passenger
+#train col=c4 num=810 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=801 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=807 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=804 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Brownsville, Pa.|PRR_BROWNSVILLE_PA",1,E,5.20p,6.49p,6.14p,10.35a,7.17p,5.55a,4.50a,2.55p
+1.5,"West Brownsville Junction, Pa.|PRR_WEST_BROWNSVILLE_JUNCTION_PA",0,E,,6.40p,6.05p,10.27a,7.07p,6.03a,4.57a,2.47p
+4.4,"California, Pa.|PRR_CALIFORNIA_PA",0,E,5.30p,6.35p,6.00p,10.22a,7.02p,6.08a,5.02a,2.42p
+5.0,"Coal Centre, Pa.|PRR_COAL_CENTRE_PA",0,E,,f6.28p,,,f6.55p,,5.04a,f2.40p
+7.7,"Roscoe, Pa.|PRR_ROSCOE_PA",0,E,5.35p,f6.20p,f5.53p,,f6.47p,,5.10a,f2.35p
+8.7,"Stockdale, Pa.|PRR_STOCKDALE_PA",0,E,f5.38p,,,,,,,
+9.8,"Allenport, Pa.|PRR_ALLENPORT_PA",0,E,5.42p,f6.14p,,,f6.41p,,f5.14a,f2.30p
+12.4,"Belle Vernon, Pa.|PRR_BELLE_VERNON_PA",0,E,5.48p,f6.11p,f5.45p,10.08a,f6.38p,,5.19a,f2.27p
+13.8,"Charleroi, Pa.|PRR_CHARLEROI_PA",0,E,5.52p,6.08p,5.43p,9.56a,6.35p,6.23a,5.22a,2.25p
+14.9,"West Monessen, Pa.|PRR_WEST_MONESSEN_PA",0,E,,f5.59p,f5.39p,,f6.26p,,5.25a,f2.21p
+18.4,"West Columbia, Pa.|PRR_WEST_COLUMBIA_PA",0,E,,,,,,,5.30a,
+19.1,"Donora, Pa.|PRR_DONORA_PA",0,E,6.09p,5.53p,5.32p,9.46a,6.20p,6.33a,5.33a,2.15p
+23.6,"Monongahela, Pa.|PRR_MONONGAHELA_PA",1,E,6.24p,5.43p,5.25p,9.33a,6.10p,6.40a,5.42a,2.08p
+26.3,"Courtney, Pa.|PRR_COURTNEY_PA",0,E,,f5.34p,,,f6.00p,,5.48a,f2.02p
+30.5,"Elrama, Pa.|PRR_ELRAMA_PA",0,E,6.38p,5.26p,5.12p,9.16a,5.52p,,5.57a,1.55p
+30.9,"Floreffe, Pa.|PRR_FLOREFFE_PA",0,E,,f5.23p,,9.13a,f5.49p,,f5.59a,
+32.5,"West Elizabeth, Pa.|PRR_WEST_ELIZABETH_PA",0,E,6.42p,5.20p,5.08p,9.09a,5.46p,6.55a,6.02a,1.51p
+34.3,"Clairton, Pa.|PRR_CLAIRTON_PA",0,E,6.47p,5.16p,5.04p,9.01a,5.42p,7.00a,6.07a,1.45p
+35.9,"Wilson, Pa.|PRR_WILSON_PA",0,E,,5.10p,5.01p,f8.56a,5.36p,7.03a,6.10a,1.42p
+38.9,"Dravosburg, Pa.|PRR_DRAVOSBURG_PA",0,E,6.58p,5.04p,4.56p,8.52a,5.30p,7.08a,6.15a,1.37p
+41.7,"South Duquesne, Pa.|PRR_SOUTH_DUQUESNE_PA",0,E,,f4.58p,4.50p,,f5.24p,f7.13a,6.21a,f1.31p
+42.6,"Duquesne, Pa.|PRR_DUQUESNE_PA",0,E,7.09p,4.56p,4.48p,8.45a,5.22p,7.17a,6.24a,1.29p
+46.1,"Munhall, Pa.|PRR_MUNHALL_PA",0,E,,f4.48p,f4.40p,,f5.14p,,6.29a,f1.21p
+46.9,"Homestead, Pa.|PRR_HOMESTEAD_PA",0,E,7.18p,4.45p,4.38p,8.33a,5.11p,7.25a,6.33a,1.19p
+47.7,"Mesta, Pa.|PRR_MESTA_PA",0,E,,4.38p,4.35p,f8.24a,5.04p,,f6.35a,f1.15p
+48.5,"Hays, Pa.|PRR_HAYS_PA",0,E,,4.35p,,,5.01p,,,
+51.3,"Thirtieth Street (Pittsburgh), Pa.|PRR_THIRTIETH_STREET_PITTSBURGH_PA",0,E,,4.29p,4.28p,,,,6.45a,1.09p
+53.8,"Fourth Avenue (Pittsburgh), Pa.|PRR_FOURTH_AVENUE_PITTSBURGH_PA",0,E,,4.22p,4.21p,8.13a,4.50p,,,1.02p
+54.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,7.40p,4.19p,4.19p,8.10a,4.47p,7.45a,6.55a,1.00p

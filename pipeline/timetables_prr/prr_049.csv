@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=711 dir=down days="Sat" kind=passenger
+#train col=c1 num=717 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=719 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=714 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=710 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=712 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=713 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=715 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=716 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,12.15p,4.30p,5.25p,7.20a,5.25a,6.30a,2.30p,4.10p,7.50a
+0.5,"Fourth Avenue (Pittsburgh), Pa.|PRR_FOURTH_AVENUE_PITTSBURGH_PA",0,E,12.18p,4.33p,5.28p,,,,2.33p,4.14p,
+1.2,"Smithfield Street (Pittsburgh), Pa.|PRR_SMITHFIELD_STREET_PITTSBURGH_PA",0,E,12.21p,4.36p,5.31p,7.13a,5.18a,6.23a,2.36p,4.16p,7.43a
+4.4,"Corliss, Pa.|PRR_CORLISS_PA",0,E,12.27p,4.44p,5.37p,7.07a,5.11a,6.16a,2.42p,4.24p,7.37a
+5.3,"Ingram, Pa.|PRR_INGRAM_PA",0,E,12.30p,4.47p,5.40p,,5.08a,6.13a,2.45p,4.27p,7.34a
+5.9,"Crafton, Pa.|PRR_CRAFTON_PA",0,E,12.32p,4.49p,5.42p,,5.06a,6.10a,2.47p,4.30p,7.31a
+6.7,"Idlewood, Pa.|PRR_IDLEWOOD_PA",0,E,12.34p,4.51p,5.44p,7.00a,5.03a,6.07a,2.49p,4.32p,7.28a
+7.7,"Rosslyn, Pa.|PRR_ROSSLYN_PA",0,E,12.37p,4.54p,5.47p,6.57a,5.01a,6.04a,2.52p,4.35p,7.25a
+8.4,"Carnegie, Pa.|PRR_CARNEGIE_PA",0,E,12.40p,4.57p,5.51p,6.55a,4.59a,6.02a,2.55p,4.39p,7.23a
+10.9,"Walker's Mill, Pa.|PRR_WALKERS_MILL_PA",0,E,12.45p,5.03p,f5.56p,6.48a,f4.54a,5.55a,3.01p,4.45p,7.15a
+11.7,"Rennerdale, Pa.|PRR_RENNERDALE_PA",0,E,f12.47p,5.05p,5.58p,6.46a,,5.53a,3.04p,4.48p,7.13a
+13.4,"Gregg, Pa.|PRR_GREGG_PA",0,E,f12.50p,5.08p,f6.01p,6.43a,f4.48a,5.50a,3.08p,4.52p,7.10a
+14.7,"Oakdale, Pa.|PRR_OAKDALE_PA",0,E,12.53p,5.12p,6.04p,6.40a,4.45a,5.47a,3.13p,4.56p,7.07a
+15.5,"Noblestown, Pa.|PRR_NOBLESTOWN_PA",0,E,12.55p,5.14p,6.06p,6.37a,f4.42a,5.44a,3.16p,4.59p,7.03a
+16.7,"Sturgeon, Pa.|PRR_STURGEON_PA",0,E,12.58p,5.17p,6.09p,6.34a,4.39a,5.42a,3.20p,5.03p,6.59a
+18.2,"McDonald, Pa.|PRR_MCDONALD_PA",0,E,1.02p,5.22p,6.13p,6.31a,4.36a,5.39a,3.27p,5.08p,6.56a
+19.7,"Primrose, Pa.|PRR_PRIMROSE_PA",0,E,f1.04p,5.25p,f6.16p,6.28a,f4.33a,5.36a,3.30p,5.11p,f6.53a
+21.4,"Midway, Pa.|PRR_MIDWAY_PA",0,E,1.08p,5.30p,6.20p,6.25a,4.30a,5.33a,3.35p,5.17p,6.50a
+23.6,"Bulger, Pa.|PRR_BULGER_PA",0,E,1.12p,5.34p,6.24p,6.20a,f4.25a,5.28a,3.39p,5.22p,6.45a
+25.4,"Raccoon, Pa.|PRR_RACCOON_PA",0,E,1.16p,5.37p,6.28p,6.16a,f4.21a,5.24a,3.42p,5.25p,6.41a
+27.9,"Burgettstown (Center Avenue), Pa.|PRR_BURGETTSTOWN_CENTER_AVENUE_PA",1,E,1.22p,5.43p,6.35p,6.10a,4.15a,5.18a,3.48p,5.32p,6.35a

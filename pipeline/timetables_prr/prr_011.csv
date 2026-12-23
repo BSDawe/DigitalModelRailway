@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="daily" kind=passenger name="The Clevelander"
+mile,station,principal,tz,c0
+0.0,"Cleveland (Pennsylvania Station), Ohio|PRR_CLEVELAND_PENNSYLVANIA_STATION_OH",1,E,7.05p
+3.2,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,7.15p
+25.4,"Hudson, Ohio|PRR_HUDSON_OH",0,E,7.43p
+55.4,"Alliance, Ohio|PRR_ALLIANCE_OH",1,E,8.16p
+68.8,"Salem, Ohio|PRR_SALEM_OH",0,E,8.32p
+125.9,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,9.40p
+138.4,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,ar 10.00p / lv 10.10p
+252.3,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,12.40a
+383.1,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,3.06a
+466.3,"Paoli, Pa.|PRR_PAOLI_PA",1,E,4.35a
+486.7,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,5.02a

@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 74 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=127 dir=down days="daily" kind=passenger
+#train col=c1 num=197 dir=down days="daily" kind=passenger
+#train col=c2 num=113 dir=down days="daily" kind=passenger
+#train col=c3 num=114 dir=up days="daily" kind=passenger
+#train col=c4 num=196 dir=up days="daily" kind=passenger
+#train col=c5 num=2d176 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,11.05a,12.45p,1.45p,10.30a,1.50p,3.45p
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,11.20a,1.00p,2.00p,10.14a,1.34p,3.29p
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,12.08p,1.49p,2.47p,9.29a,12.45p,
+85.9,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,12.41p,2.19p,3.19p,9.01a,12.15p,2.22p
+90.5,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,ar 12.51p / lv 12.58p,2.30p,3.29p,ar 8.47a / lv 8.51a,12.05p,2.13p
+116.3,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,1.35p,3.00p,4.00p,8.14a,11.33a,1.44p
+184.7,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,ar 2.37p / lv 2.50p,4.04p,5.08p,7.13a,10.32a,12.42p
+224.8,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,3.30p,4.45p,5.50p,6.30a,9.50a,12.00p

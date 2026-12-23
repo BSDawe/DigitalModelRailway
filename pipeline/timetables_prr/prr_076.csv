@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 76 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=493 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=495 dir=down days="Sun" kind=passenger
+#train col=c2 num=492 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Seaford, Del.|PRR_SEAFORD_DE",1,E,10.40a,9.30a,4.10p
+9.7,"Federalsburg, Md.|PRR_FEDERALSBURG_MD",0,E,11.05a,9.47a,3.47p
+13.5,"Williamsburg, Md.|PRR_WILLIAMSBURG_MD",0,E,f11.13a,f9.54a,f3.35p
+15.8,"Hurlock, Md.|PRR_HURLOCK_MD",0,E,11.23a,10.04a,3.30p
+19.9,"East New Market, Md.|PRR_EAST_NEW_MARKET_MD",0,E,11.32a,10.12a,3.15p
+24.3,"Linkwood, Md.|PRR_LINKWOOD_MD",0,E,11.41a,10.20a,3.08p
+27.0,"Airey, Md.|PRR_AIREY_MD",0,E,f11.46a,f10.25a,f3.03p
+29.5,"Thompson, Md.|PRR_THOMPSON_MD",0,E,f11.52a,f10.30a,f2.58p
+32.1,"Washington Street (Cambridge), Md.|PRR_WASHINGTON_STREET_CAMBRIDGE_MD",0,E,f11.57a,f10.35a,f2.52p
+32.8,"Cambridge, Md.|PRR_CAMBRIDGE_MD",1,E,12.01p,10.38a,2.50p

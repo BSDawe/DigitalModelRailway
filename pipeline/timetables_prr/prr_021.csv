@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
+#train col=c1 num=520 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)"
+#train col=c2 num=200 dir=up days="daily" kind=passenger name="The Southland (by Fort Wayne)"
+#train col=c3 num=201 dir=down days="daily" kind=passenger name="The Southland (by Fort Wayne)"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.40p,8.35a,7.30a,11.40p
+4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.50p,8.24a,7.19a,11.50p
+9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,6.00p,8.15a,7.09a,11.59p
+29.9,"Hamilton, Ohio|PRR_HAMILTON_OH",1,E,6.25p,7.45a,6.40a,12.27a
+73.8,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 7.25p / lv 7.30p,ar 6.40a / lv 6.45a,5.40a,1.30a
+98.3,"Winchester, Ind.|PRR_WINCHESTER_IN",0,E,f8.04p,6.07a,,
+117.0,"Portland, Ind.|PRR_PORTLAND_IN",0,E,f8.25p,5.45a,,
+144.5,"Decatur, Ind.|PRR_DECATUR_IN",0,E,f8.52p,5.15a,,
+165.8,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 9.25p / lv 9.35p,ar 4.35a / lv 4.40a,,
+259.2,"Kalamazoo, Mich.|PRR_KALAMAZOO_MI",1,E,f11.44p,f2.19a,,
+307.8,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,12.59a,12.59a,,
+376.5,"Reed City, Mich.|PRR_REED_CITY_MI",1,E,f3.10a,f10.58p,,
+405.5,"Cadillac, Mich.|PRR_CADILLAC_MI",1,E,4.00a,10.10p,,
+431.5,"Fife Lake, Mich.|PRR_FIFE_LAKE_MI",0,E,,f9.08p,,
+445.3,"Kalkaska, Mich.|PRR_KALKASKA_MI",0,E,f5.30a,f8.47p,,
+458.7,"Mancelona, Mich.|PRR_MANCELONA_MI",0,E,f5.55a,f8.22p,,
+490.0,"Walloon Lake, Mich.|PRR_WALLOON_LAKE_MI",0,E,6.47a,7.27p,,
+498.5,"Petoskey, Mich.|PRR_PETOSKEY_MI",1,E,7.30a,7.05p,,
+508.7,"Alanson, Mich.|PRR_ALANSON_MI",0,E,f7.50a,f6.21p,,
+516.4,"Pellston, Mich.|PRR_PELLSTON_MI",0,E,f8.06a,f6.09p,,
+526.5,"Carp Lake, Mich.|PRR_CARP_LAKE_MI",0,E,f8.28a,f5.52p,,
+533.5,"Mackinaw City, Mich.|NYC_MACKINAW_CITY_MICH",1,E,8.45a,5.40p,,

@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 78 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=409 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=416 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Bowie, Md.|PRR_BOWIE_MD",1,E,7.40a,3.20p
+13.8,"Marlboro, Md.|PRR_MARLBORO_MD",0,E,f8.32a,f2.40p
+25.0,"Brandywine, Md.|PRR_BRANDYWINE_MD",0,E,f9.28a,f1.35p
+31.1,"Waldorf, Md.|PRR_WALDORF_MD",0,E,f9.54a,f12.55p
+34.0,"Indian Head Junction, Md.|PRR_INDIAN_HEAD_JUNCTION_MD",0,E,f10.20a,f12.40p
+38.8,"La Plata, Md.|PRR_LA_PLATA_MD",0,E,f10.45a,f12.15p
+48.7,"Pope's Creek, Md.|PRR_POPES_CREEK_MD",1,E,11.15a,11.30a

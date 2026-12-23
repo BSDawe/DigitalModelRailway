@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=624 dir=down days="daily" kind=passenger
+#train col=c1 num=625 dir=up days="daily" kind=passenger
+#train col=c2 num=3530 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=3620 dir=down days="daily" kind=passenger
+#train col=c4 num=3190 dir=down days="daily" kind=passenger
+#train col=c5 num=3220 dir=down days="daily" kind=passenger
+#train col=c6 num=3280 dir=down days="daily" kind=passenger
+#train col=c7 num=3630 dir=down days="daily" kind=passenger
+#train col=c8 num=3290 dir=down days="daily" kind=passenger
+#train col=c9 num=3531 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=3621 dir=up days="daily" kind=passenger
+#train col=c11 num=3181 dir=up days="daily" kind=passenger
+#train col=c12 num=3221 dir=up days="daily" kind=passenger
+#train col=c13 num=3231 dir=up days="daily" kind=passenger
+#train col=c14 num=3631 dir=up days="daily" kind=passenger
+#train col=c15 num=3291 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
+0.0,"Cleveland (Pennsylvania Station), Ohio|PRR_CLEVELAND_PENNSYLVANIA_STATION_OH",1,E,8.45p,8.30a,,,,,,,,,,,,,,
+3.2,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,8.53p,8.19a,,,,,,,,,,,,,,
+7.5,"Harvard Avenue (Cleveland), Ohio|PRR_HARVARD_AVENUE_CLEVELAND_OH",0,E,,8.08a,,,,,,,,,,,,,,
+19.3,"Macedonia, Ohio|PRR_MACEDONIA_OH",0,E,f9.15p,,,,,,,,,,,,,,,
+25.4,"Hudson, Ohio|PRR_HUDSON_OH",0,E,9.25p,7.42a,6.15a,7.46a,10.50a,2.00p,4.50p,7.00p,10.40p,5.52a,7.30a,9.47a,1.42p,4.20p,6.42p,10.08p
+33.2,"Cuyahoga Falls, Ohio|PRR_CUYAHOGA_FALLS_OH",0,E,f9.37p,7.27a,6.29a,7.58a,11.04a,2.15p,5.02p,7.12p,10.52p,5.39a,7.19a,9.34a,1.29p,4.09p,6.29p,9.53p
+38.2,"Akron, Ohio|PRR_AKRON_OH",1,E,ar 9.48p / lv 10.00p,ar 6.55a / lv 7.15a,6.37a,8.06a,11.15a,2.25p,5.10p,7.22p,11.00p,5.30a,7.10a,9.25a,1.20p,4.00p,6.20p,9.45p
+45.6,"Barberton, Ohio|PRR_BARBERTON_OH",0,E,10.17p,6.43a,,,,,,,,,,,,,,
+51.8,"Clinton, Ohio|PRR_CLINTON_OH",0,E,f10.25p,,,,,,,,,,,,,,,
+52.6,"Warwick, Ohio|PRR_WARWICK_OH",0,E,f10.28p,,,,,,,,,,,,,,,
+57.6,"Marshalville, Ohio|PRR_MARSHALVILLE_OH",0,E,f10.38p,,,,,,,,,,,,,,,
+62.4,"Orrville, Ohio|PRR_ORRVILLE_OH",1,E,ar 10.47p / lv 11.12p,ar 6.00a / lv 6.15a,,,,,,,,,,,,,,
+70.3,"Apple Creek, Ohio|PRR_APPLE_CREEK_OH",0,E,f11.25p,,,,,,,,,,,,,,,
+76.2,"Fredericksburg, Ohio|PRR_FREDERICKSBURG_OH",0,E,f11.35p,,,,,,,,,,,,,,,
+80.5,"Holmesville, Ohio|PRR_HOLMESVILLE_OH",0,E,f11.41p,,,,,,,,,,,,,,,
+86.1,"Millersburg, Ohio|PRR_MILLERSBURG_OH",0,E,11.53p,5.28a,,,,,,,,,,,,,,
+92.0,"Killbuck, Ohio|PRR_KILLBUCK_OH",0,E,f12.03a,,,,,,,,,,,,,,,
+98.1,"Glenmont, Ohio|PRR_GLENMONT_OH",0,E,,f5.08a,,,,,,,,,,,,,,
+106.3,"Brink Haven, Ohio|PRR_BRINK_HAVEN_OH",0,E,f12.34a,,,,,,,,,,,,,,,
+110.5,"Danville, Ohio|PRR_DANVILLE_OH",0,E,f12.42a,,,,,,,,,,,,,,,
+115.2,"Howard, Ohio|PRR_HOWARD_OH",0,E,f12.49a,,,,,,,,,,,,,,,
+119.6,"Gambier, Ohio|PRR_GAMBIER_OH",0,E,f12.57a,,,,,,,,,,,,,,,
+125.3,"Mt. Vernon, Ohio|PRR_MT_VERNON_OH",1,E,1.11a,4.20a,,,,,,,,,,,,,,
+130.0,"Bangs, Ohio|PRR_BANGS_OH",0,E,f1.19a,,,,,,,,,,,,,,,
+134.2,"Mount Liberty, Ohio|PRR_MOUNT_LIBERTY_OH",0,E,f1.25a,,,,,,,,,,,,,,,
+138.7,"Centerburg, Ohio|PRR_CENTERBURG_OH",0,E,f1.30a,,,,,,,,,,,,,,,
+144.5,"Condit, Ohio|PRR_CONDIT_OH",0,E,f1.39a,,,,,,,,,,,,,,,
+148.6,"Sunbury, Ohio|PRR_SUNBURY_OH",1,E,f1.44a,,,,,,,,,,,,,,,
+150.4,"Galena, Ohio|PRR_GALENA_OH",0,E,f1.48a,,,,,,,,,,,,,,,
+157.4,"Westerville, Ohio|PRR_WESTERVILLE_OH",0,E,f2.01a,,,,,,,,,,,,,,,
+169.7,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,2.30a,3.05a,,,,,,,,,,,,,,

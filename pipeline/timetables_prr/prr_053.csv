@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 53 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=236 dir=down days="daily" kind=passenger name="Cincinnati Night Express"
+#train col=c1 num=208 dir=down days="daily" kind=passenger name="The Union"
+#train col=c2 num=215 dir=up days="daily" kind=passenger name="Chicago Daylight Express"
+#train col=c3 num=207 dir=up days="daily" kind=passenger name="The Union"
+#train col=c4 num=237 dir=up days="daily" kind=passenger name="Chicago Night Express"
+#train col=c5 num=216 dir=down days="daily" kind=passenger name="Cincinnati Daylight Express"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,10.20p,2.00p,4.25p,9.50p,6.45a,
+7.0,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,10.35p,2.15p,4.10p,9.35p,6.30a,
+38.0,"Crown Point, Ind.|PRR_CROWN_POINT_IN",0,E,11.14p,2.52p,3.25p,8.50p,5.40a,
+74.4,"North Judson (Bass Lake), Ind.|PRR_NORTH_JUDSON_BASS_LAKE_IN",0,E,f12.07a,f3.29p,2.33p,f8.13p,4.52a,
+89.1,"Winamac, Ind.|PRR_WINAMAC_IN",0,E,f12.25a,,2.15p,,4.35a,
+116.6,"Logansport, Ind.|PRR_LOGANSPORT_IN",1,E,ar 12.59a / lv 1.15a,ar 4.15p / lv 4.20p,ar 1.35p / lv 1.45p,ar 7.18p / lv 7.30p,ar 3.55a / lv 4.05a,ar 1.01p / lv 1.10p
+139.3,"Kokomo, Ind.|PRR_KOKOMO_IN",1,E,1.55a,4.54p,1.05p,6.50p,3.20a,1.52p
+161.0,"Elwood, Ind.|PRR_ELWOOD_IN",0,E,2.25a,5.19p,12.27p,6.21p,2.25a,2.20p
+175.9,"Anderson, Ind.|PRR_ANDERSON_IN",1,E,3.05a,5.46p,12.05p,5.55p,1.55a,2.50p
+197.4,"New Castle, Ind.|PRR_NEW_CASTLE_IN",0,E,3.40a,6.18p,11.34a,5.23p,1.01a,3.22p
+208.5,"Hagerstown, Ind.|PRR_HAGERSTOWN_IN",0,E,,,f11.19a,,,f3.38p
+224.2,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 4.15a / lv 4.30a,ar 6.50p / lv 6.55p,ar 10.48a / lv 10.58a,4.40p,ar 11.58p / lv 12.20a,ar 3.59p / lv 4.10p
+240.5,"Eaton, Ohio|PRR_EATON_OH",0,E,4.54a,,10.24a,,11.35p,4.35p
+249.3,"Camden, Ohio|PRR_CAMDEN_OH",0,E,f5.02a,,f10.08a,,11.20p,4.45p
+268.1,"Hamilton, Ohio|PRR_HAMILTON_OH",1,E,5.40a,7.50p,9.40a,3.45p,10.55p,5.25p
+288.8,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,6.10a,8.15p,9.10a,3.20p,10.20p,5.55p
+293.3,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,6.19a,8.24p,9.00a,3.10p,10.10p,6.01p
+298.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,6.30a,8.35p,8.50a,3.00p,10.00p,6.15p

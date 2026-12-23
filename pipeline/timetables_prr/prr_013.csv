@@ -1,0 +1,54 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="daily" kind=passenger
+#train col=c1 num=670 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,11.10a,
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,11.17a,
+20.0,"Paoli, Pa.|PRR_PAOLI_PA",1,E,11.45a,
+24.0,"Frazer, Pa.|PRR_FRAZER_PA",0,E,11.50a,
+32.6,"Downingtown, Pa.|PRR_DOWNINGTOWN_PA",1,E,11.59a,
+38.6,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,12.08p,
+44.3,"Parkesburg, Pa.|PRR_PARKESBURG_PA",0,E,12.16p,
+67.9,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,12.43p,
+103.2,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 1.25p / lv 1.35p,
+118.0,"Duncannon, Pa.|PRR_DUNCANNON_PA",0,E,1.57p,
+130.6,"Newport, Pa.|PRR_NEWPORT_PA",0,E,2.14p,
+152.2,"Mifflin, Pa.|PRR_MIFFLIN_PA",0,E,2.33p,
+163.8,"Lewistown (State College), Pa.|PRR_LEWISTOWN_STATE_COLLEGE_PA",1,E,2.50p,
+175.7,"McVeytown, Pa.|PRR_MCVEYTOWN_PA",0,E,3.05p,
+188.3,"Mount Union, Pa.|PRR_MOUNT_UNION_PA",0,E,3.21p,
+200.2,"Huntingdon, Pa.|PRR_HUNTINGDON_PA",1,E,3.39p,
+219.8,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,4.30p,
+234.0,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,ar 5.10p / lv 5.25p,9.25a
+245.8,"Gallitzin, Pa.|PRR_GALLITZIN_PA",0,E,5.43p,8.59a
+248.5,"Cresson, Pa.|PRR_CRESSON_PA",0,E,5.51p,8.50a
+251.5,"Lilly, Pa.|PRR_LILLY_PA",0,E,5.56p,8.23a
+253.3,"Cassandra, Pa.|PRR_CASSANDRA_PA",0,E,5.59p,
+255.4,"Portage, Pa.|PRR_PORTAGE_PA",0,E,6.02p,8.13a
+257.9,"Wilmore, Pa.|PRR_WILMORE_PA",0,E,6.05p,8.05a
+260.2,"Summerhill, Pa.|PRR_SUMMERHILL_PA",0,E,6.08p,8.00a
+262.1,"South Fork, Pa.|PRR_SOUTH_FORK_PA",0,E,6.12p,7.54a
+269.0,"Conemaugh, Pa.|PRR_CONEMAUGH_PA",0,E,,7.38a
+271.5,"Johnstown, Pa.|PRR_JOHNSTOWN_PA",1,E,6.40p,7.30a
+280.8,"Seward, Pa.|PRR_SEWARD_PA",0,E,6.54p,6.56a
+284.9,"New Florence, Pa.|PRR_NEW_FLORENCE_PA",0,E,7.01p,6.49a
+288.9,"Lockport, Pa.|PRR_LOCKPORT_PA",0,E,,6.41a
+290.5,"Bolivar, Pa.|PRR_BOLIVAR_PA",0,E,7.09p,6.38a
+295.6,"Torrance, Pa.|PRR_TORRANCE_PA",0,E,7.21p,6.29a
+297.5,"Gray, Pa.|PRR_GRAY_PA",0,E,,f5.52a
+299.5,"Hillside, Pa.|PRR_HILLSIDE_PA",0,E,,5.48a
+301.3,"Millwood, Pa.|PRR_MILLWOOD_PA",0,E,,f5.44a
+302.9,"Derry, Pa.|PRR_DERRY_PA",0,E,7.29p,5.41a
+307.8,"Latrobe, Pa.|PRR_LATROBE_PA",1,E,7.43p,5.24a
+317.1,"Greensburg, Pa.|PRR_GREENSBURG_PA",1,E,8.20p,4.58a
+321.2,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,8.42p,4.32a
+324.2,"Manor, Pa.|PRR_MANOR_PA",0,E,8.48p,4.17a
+326.5,"Irwin, Pa.|PRR_IRWIN_PA",0,E,8.55p,4.11a
+332.5,"Pitcairn, Pa.|PRR_PITCAIRN_PA",0,E,9.05p,3.56a
+334.1,"Wilmerding, Pa.|PRR_WILMERDING_PA",0,E,9.10p,3.51a
+335.7,"East Pittsburgh, Pa.|PRR_EAST_PITTSBURGH_PA",0,E,,3.46a
+337.8,"Braddock, Pa.|PRR_BRADDOCK_PA",0,E,9.18p,3.41a
+339.8,"Swissvale, Pa.|PRR_SWISSVALE_PA",0,E,9.23p,
+341.3,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,9.28p,3.30a
+343.3,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,9.35p,3.25a
+347.9,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,9.50p,3.15a

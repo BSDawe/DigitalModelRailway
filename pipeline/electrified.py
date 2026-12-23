@@ -45,6 +45,10 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('cssb', 'IC_RANDOLPH_STREET', 'NYC_KENSINGTON_ILL'),
     ('nycust089', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y', None),            # N.Y.C. Harlem Division: Grand Central - North White Plains (Brendan, 11 Dec 2026)
     ('nycust005', 'NYC_LINNDALE_OHIO', COLLINWOOD),                   # N.Y.C. Cleveland Union Terminal electrification: Linndale - Collinwood (Brendan, 11 Dec 2026)
+    # Pennsylvania (22 Dec 2026): New York - Washington (above, oncn051v), Philadelphia - Harrisburg (Paoli and beyond), Exchange Place, the Suburban Station lines (Chestnut Hill, White Marsh, West Chester, Wilmington,
+    # Norristown), South Amboy
+    ('prr_016', 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA', 'PRR_HARRISBURG_PA'), ('prr_003', 'NH_NORTH_PHILADELPHIA_PA', 'PRR_PAOLI_PA'), ('prr_025', None, None), ('prr_026', None, None), ('prr_027', None, None),
+    ('prr_028', None, 'PRR_SOUTH_AMBOY_NJ'), ('prr_018', None, None), ('prr_034', None, None), ('prr_051', None, None), ('prr_060', None, None), ('prr_061', None, None), ('prr_068', None, None), ('prr_077', None, None),
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}

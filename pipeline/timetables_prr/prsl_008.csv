@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=852 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=851 dir=up days="Sat" kind=passenger
+#train col=c2 num=853 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=855 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Salem, N.J.|PRR_SALEM_NJ",1,E,6.15a,1.02p,5.05p,5.52p
+3.8,"Penton, N.J.|PRR_PENTON_NJ",0,E,f6.20a,,f4.59p,f5.44p
+5.4,"Alloway Junction, N.J.|PRR_ALLOWAY_JUNCTION_NJ",0,E,f6.24a,f12.52p,f4.56p,f5.41p
+8.9,"Fenwick, N.J.|PRR_FENWICK_NJ",0,E,f6.28a,f12.46p,f4.49p,f5.36p
+10.4,"South Woodstown, N.J.|PRR_SOUTH_WOODSTOWN_NJ",0,E,f6.31a,f12.42p,f4.46p,f5.32p
+11.1,"Woodstown, N.J.|PRR_WOODSTOWN_NJ",0,E,6.34a,12.40p,4.44p,5.30p
+18.0,"Swedesboro, N.J.|PRR_SWEDESBORO_NJ",0,E,6.45a,12.29p,4.33p,5.19p
+18.9,"Rulon Road, N.J.|PRR_RULON_ROAD_NJ",0,E,f6.47a,f12.26p,f4.30p,
+20.9,"Tomlin, N.J.|PRR_TOMLIN_NJ",0,E,f6.49a,,f4.28p,f5.13p
+21.6,"Wolfert, N.J.|PRR_WOLFERT_NJ",0,E,f6.51a,,f4.26p,f5.12p
+22.7,"Mickleton, N.J.|PRR_MICKLETON_NJ",0,E,f6.52a,f12.21p,f4.24p,f5.10p
+23.8,"Clarksboro, N.J.|PRR_CLARKSBORO_NJ",0,E,6.54a,12.19p,4.22p,5.08p
+24.8,"Mount Royal, N.J.|PRR_MOUNT_ROYAL_NJ",0,E,6.56a,f12.16p,4.20p,f5.05p
+26.1,"Parkville, N.J.|PRR_PARKVILLE_NJ",0,E,f6.59a,,f4.17p,f5.02p
+28.7,"Woodbury, N.J.|PRR_WOODBURY_NJ",1,E,7.04a,12.10p,4.13p,4.58p

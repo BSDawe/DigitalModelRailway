@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=322 dir=down days="Sun" kind=passenger
+#train col=c1 num=305 dir=up days="Sun" kind=passenger
+#train col=c2 num=311 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=317 dir=up days="Sun" kind=passenger
+#train col=c4 num=325 dir=up days="Sat" kind=passenger
+#train col=c5 num=331 dir=up days="ex Sun" kind=passenger
+#train col=c6 num=337 dir=up days="Fri,Sat" kind=passenger
+#train col=c7 num=304 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=304 dir=down days="Sat" kind=passenger
+#train col=c9 num=314 dir=down days="ex Sun" kind=passenger
+#train col=c10 num=314 dir=down days="Sun" kind=passenger
+#train col=c11 num=1055 dir=up days="Sat" kind=passenger
+#train col=c12 num=1055 dir=up days="Sun" kind=passenger
+#train col=c13 num=1063 dir=up days="ex Sun" kind=passenger
+#train col=c14 num=1065 dir=up days="ex Sun" kind=passenger
+#train col=c15 num=1052 dir=down days="ex Sun" kind=passenger
+#train col=c16 num=1054 dir=down days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16
+0.0,"Cape May, N.J.|PRR_CAPE_MAY_NJ",1,E,4.55p,8.47a,9.39a,10.53a,1.41p,6.08p,9.26p,5.38a,5.38a,2.43p,2.43p,10.36a,10.35a,6.20p,7.20p,7.43a,1.33p
+4.0,"Erma (Bennett), N.J.|PRR_ERMA_BENNETT_NJ",0,E,,,f9.32a,,f1.33p,f6.01p,,f5.45a,f5.45a,f2.50p,f2.50p,,,f6.12p,,f7.50a,
+6.3,"Rio Grande, N.J.|PRR_RIO_GRANDE_NJ",0,E,f5.06p,8.36a,9.28a,,f1.29p,f5.57p,,5.49a,5.49a,2.54p,2.54p,f10.25a,f10.25a,f6.08p,f7.10p,f7.54a,
+7.6,"Wildwood Junction, N.J.|PRR_WILDWOOD_JUNCTION_NJ",1,E,5.10p,8.32a,9.24a,10.38a,1.26p,5.53p,9.11p,5.53a,5.53a,2.58p,2.58p,10.21a,10.21a,6.05p,7.07p,7.58a,1.48p

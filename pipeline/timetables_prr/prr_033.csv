@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=991 dir=down days="Sun" kind=passenger
+#train col=c1 num=993 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=997 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=988 dir=up days="ex Sun" kind=passenger
+#train col=c4 num=992 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=996 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Camden (Federal Street), N.J.|PRR_CAMDEN_FEDERAL_STREET_NJ",1,E,6.48a,8.33a,3.23p,8.37a,4.28p,6.53p
+0.6,"Broadway (Camden), N.J.|PRR_BROADWAY_CAMDEN_NJ",0,E,6.51a,8.36a,3.26p,8.34a,4.25p,6.49p
+4.7,"Merchantville, N.J.|PRR_MERCHANTVILLE_NJ",0,E,f7.00a,8.48a,3.38p,8.25a,4.16p,6.39p
+7.2,"Maple Shade, N.J.|PRR_MAPLE_SHADE_NJ",0,E,,f8.53a,f3.43p,f8.20a,f4.09p,
+8.3,"Lenola, N.J.|PRR_LENOLA_NJ",0,E,,,f3.46p,f8.17a,f4.05p,
+9.8,"West Moorestown, N.J.|PRR_WEST_MOORESTOWN_NJ",0,E,,9.01a,3.50p,8.14a,4.01p,
+10.4,"Moorestown, N.J.|PRR_MOORESTOWN_NJ",0,E,f7.10a,9.05a,3.54p,8.11a,3.58p,f6.29p
+11.1,"Stanwick Avenue (Moorestown), N.J.|PRR_STANWICK_AVENUE_MOORESTOWN_NJ",0,E,,,f3.56p,f8.08a,,
+13.1,"Hartford, N.J.|PRR_HARTFORD_NJ",0,E,,,f4.00p,,f3.45p,
+14.4,"Masonville, N.J.|PRR_MASONVILLE_NJ",0,E,,f9.15a,f4.04p,,f3.42p,
+16.9,"Hainesport, N.J.|PRR_HAINESPORT_NJ",0,E,,,f4.08p,,,
+18.7,"Mt. Holly, N.J.|PRR_MT_HOLLY_NJ",1,E,7.23a,9.27a,4.14p,7.57a,3.35p,6.15p
+21.2,"Smithville, N.J.|PRR_SMITHVILLE_NJ",0,E,,9.32a,f4.19p,f7.52a,f3.21p,
+22.1,"Ewansville, N.J.|PRR_EWANSVILLE_NJ",0,E,,,f4.22p,f7.49a,,
+23.3,"Birmingham, N.J.|PRR_BIRMINGHAM_NJ",0,E,f7.30a,9.37a,4.25p,7.46a,3.17p,f6.08p
+24.8,"South Pemberton, N.J.|PRR_SOUTH_PEMBERTON_NJ",0,E,f7.32a,9.40a,4.28p,f7.43a,3.12p,f6.05p
+28.0,"New Lisbon, N.J.|PRR_NEW_LISBON_NJ",0,E,f7.39a,f9.47a,f4.35p,f7.36a,f3.05p,f5.58p
+30.2,"Browns Mills, N.J.|PRR_BROWNS_MILLS_NJ",0,E,,f9.51a,f4.39p,f7.32a,f3.01p,
+33.6,"Upton, N.J.|PRR_UPTON_NJ",0,E,f7.48a,f9.57a,f4.45p,f7.26a,f2.55p,f5.49p
+41.8,"Whitings, N.J.|PRR_WHITINGS_NJ",0,E,f8.01a,10.10a,4.57p,7.14a,2.43p,f5.37p
+43.6,"Keswick Grove, N.J.|PRR_KESWICK_GROVE_NJ",0,E,f8.04a,f10.13a,f5.00p,f7.11a,f2.37p,f5.33p
+51.3,"Toms River, N.J.|PRR_TOMS_RIVER_NJ",1,E,8.20a,10.29a,5.14p,6.58a,2.21p,5.22p
+51.9,"Beachwood, N.J.|PRR_BEACHWOOD_NJ",0,E,f8.23a,f10.32a,f5.17p,f6.55a,f2.18p,f5.12p
+53.3,"Pine Beach, N.J.|PRR_PINE_BEACH_NJ",0,E,f8.27a,f10.35a,f5.20p,f6.52a,f2.15p,f5.09p
+54.9,"Ocean Gate, N.J.|PRR_OCEAN_GATE_NJ",0,E,f8.42a,f10.50a,f5.23p,f6.49a,f2.12p,f5.03p
+56.4,"Barnegat Pier, N.J.|PRR_BARNEGAT_PIER_NJ",1,E,8.45a,10.53a,5.25p,6.46a,2.10p,5.00p

@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 66 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=563 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=566 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"York, Pa.|PRR_YORK_PA",1,E,7.25a,2.35p
+10.1,"Spring Grove, Pa.|PRR_SPRING_GROVE_PA",0,E,7.46a,2.10p
+18.6,"Hanover, Pa.|PRR_HANOVER_PA",1,E,8.12a,1.31p
+25.7,"Littlestown, Pa.|PRR_LITTLESTOWN_PA",0,E,8.44a,1.15p
+27.7,"Kingsdale, Pa.|PRR_KINGSDALE_PA",0,E,f8.52a,1.04p
+33.4,"Taneytown, Md.|PRR_TANEYTOWN_MD",0,E,9.02a,12.52p
+38.8,"Keymar, Md.|PRR_KEYMAR_MD",0,E,9.15a,12.40p
+41.1,"Ladiesburg, Md.|PRR_LADIESBURG_MD",0,E,f9.22a,12.33p
+43.0,"New Midway, Md.|PRR_NEW_MIDWAY_MD",0,E,f9.27a,12.30p
+44.2,"Le Gore, Md.|PRR_LE_GORE_MD",0,E,9.31a,12.26p
+45.3,"Woodsboro, Md.|PRR_WOODSBORO_MD",0,E,9.35a,12.22p
+49.7,"Walkersville, Md.|PRR_WALKERSVILLE_MD",0,E,9.47a,12.12p
+55.7,"Frederick, Md.|PRR_FREDERICK_MD",1,E,10.02a,12.00p

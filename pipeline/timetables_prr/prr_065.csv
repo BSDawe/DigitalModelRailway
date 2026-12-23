@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 65 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=481 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=483 dir=down days="Sun" kind=passenger
+#train col=c2 num=480 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=482 dir=up days="Sun" kind=passenger
+#train col=c4 num=479 dir=down days="ex Sun" kind=passenger
+#train col=c5 num=478 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Clayton (Smyrna), Del.|PRR_CLAYTON_SMYRNA_DE",1,E,8.50a,8.20a,4.50p,7.35p,4.55p,6.50a
+4.7,"Kenton, Del.|PRR_KENTON_DE",0,E,8.59a,8.29a,4.40p,,,
+9.6,"Hartly, Del.|PRR_HARTLY_DE",0,E,9.07a,f8.36a,4.31p,f7.20p,f5.08p,f6.37a
+13.8,"Marydel, Md.|PRR_MARYDEL_MD",0,E,9.16a,f8.45a,4.21p,f7.11p,f5.15p,f6.28a
+16.6,"Henderson, Md.|PRR_HENDERSON_MD",0,E,9.21a,f8.52a,4.14p,,f5.20p,f6.23a
+19.6,"Goldsboro, Md.|PRR_GOLDSBORO_MD",0,E,9.28a,f8.58a,4.06p,f7.02p,f5.25p,f6.18a
+23.8,"Greensboro, Md.|PRR_GREENSBORO_MD",0,E,9.38a,9.07a,3.57p,6.54p,f5.30p,f6.11a
+28.1,"Ridgely, Md.|PRR_RIDGELY_MD",0,E,9.48a,9.17a,3.43p,6.46p,5.38p,6.04a
+32.3,"Queen Anne, Md.|PRR_QUEEN_ANNE_MD",0,E,9.57a,9.25a,3.33p,f6.38p,f5.44p,f5.57a
+36.1,"Cordova, Md.|PRR_CORDOVA_MD",0,E,10.06a,f9.33a,3.22p,f6.30p,f5.51p,f5.51a
+44.2,"Easton, Md.|PRR_EASTON_MD",1,E,10.39a,9.56a,3.08p,6.18p,6.04p,5.39a
+50.5,"Trappe, Md.|PRR_TRAPPE_MD",0,E,f10.52a,f10.09a,2.47p,f6.03p,,
+54.2,"Oxford, Md.|PRR_OXFORD_MD",1,E,10.59a,10.15a,2.40p,5.55p,,

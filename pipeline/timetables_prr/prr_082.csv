@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 82 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=519h dir=down days="ex Sun" kind=passenger
+#train col=c1 num=520h dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Petoskey, Mich.|PRR_PETOSKEY_MI",1,E,7.35a,6.35p
+1.0,"Bay View, Mich.|PRR_BAY_VIEW_MI",0,E,f7.37a,f6.33p
+6.7,"Wequetonsing, Mich.|PRR_WEQUETONSING_MI",0,E,f8.00a,f6.10p
+7.9,"Harbor Springs, Mich.|PRR_HARBOR_SPRINGS_MI",1,E,8.05a,6.05p

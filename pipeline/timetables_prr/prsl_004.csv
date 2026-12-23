@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1003 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=1011 dir=down days="daily" kind=passenger
+#train col=c2 num=1017 dir=down days="Sat,Sun" kind=passenger
+#train col=c3 num=1021 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=1029 dir=down days="daily" kind=passenger
+#train col=c5 num=1031 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=1007 dir=down days="Sun" kind=passenger
+#train col=c7 num=1002 dir=up days="ex Sun" kind=passenger
+#train col=c8 num=1008 dir=up days="ex Sun" kind=passenger
+#train col=c9 num=1022 dir=up days="ex Sun" kind=passenger
+#train col=c10 num=1022 dir=up days="Sun" kind=passenger
+#train col=c11 num=1026 dir=up days="daily" kind=passenger
+#train col=c12 num=1038 dir=up days="ex Sun" kind=passenger
+#train col=c13 num=1035 dir=down days="daily" kind=passenger
+#train col=c14 num=1041 dir=down days="daily" kind=passenger
+#train col=c15 num=1014 dir=up days="ex Sun" kind=passenger
+#train col=c16 num=1018 dir=up days="daily" kind=passenger
+#train col=c17 num=1010 dir=up days="Sun" kind=passenger
+#train col=c18 num=1032 dir=up days="Sun" kind=passenger
+#train col=c19 num=1036 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,7.15a,9.30a,11.30a,12.30p,3.40p,4.25p,8.30a,8.00a,9.08a,5.15p,5.15p,7.02p,10.35p,7.40p,10.59p,11.03a,2.00p,10.05a,9.05p,10.11p
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,7.20a,9.36a,11.34a,12.36p,3.44p,4.29p,8.34a,7.55a,9.04a,5.10p,5.10p,6.56p,10.31p,7.45p,11.03p,10.59a,1.56p,10.00a,9.01p,10.07p
+5.5,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,7.30a,9.47a,11.44a,12.48p,3.54p,4.38p,8.44a,7.46a,8.54a,4.58p,4.58p,6.46p,10.20p,7.56p,11.14p,10.50a,1.44p,9.51a,8.51p,9.57p
+8.7,"Frankford Junction, Pa.|PRR_FRANKFORD_JUNCTION_PA",0,E,7.36a,9.53a,11.49a,f12.53p,4.00p,4.44p,8.49a,7.40a,8.47a,4.51p,4.51p,6.39p,f10.12p,,,,,,,
+16.9,"Haddonfield, N.J.|PRR_HADDONFIELD_NJ",1,E,7.52a,,12.05p,1.08p,4.16p,4.59p,9.04a,7.25a,8.33a,4.36p,4.36p,,9.56p,8.17p,11.36p,10.30a,1.25p,9.32a,,
+40.4,"Hammonton, N.J.|PRR_HAMMONTON_NJ",1,E,8.17a,,12.30p,1.33p,,5.23p,,7.01a,8.09a,4.11p,,,9.31p,8.42p,12.01a,10.05a,,9.08a,,
+51.5,"Egg Harbor, N.J.|PRR_EGG_HARBOR_NJ",0,E,8.28a,,,1.45p,,,,,7.57a,,,,,8.54p,12.13a,9.52a,,8.56a,,
+62.2,"Absecon - Pleasantville, N.J.|PRR_ABSECON_PLEASANTVILLE_NJ",0,E,8.40a,10.50a,,1.57p,5.00p,5.45p,9.50a,6.40a,7.45a,3.45p,3.45p,5.40p,,9.05p,12.25a,9.40a,,8.45a,,
+68.3,"Atlantic City, N.J.|PRR_ATLANTIC_CITY_NJ",1,E,8.50a,11.00a,1.00p,2.07p,5.10p,5.55p,10.00a,6.30a,7.35a,3.35p,3.35p,5.30p,9.00p,9.15p,12.35a,9.30a,12.30p,8.35a,7.40p,8.40p

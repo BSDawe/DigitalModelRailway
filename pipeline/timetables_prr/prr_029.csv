@@ -1,0 +1,46 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=733 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=3703 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c2 num=3707 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c3 num=3715 dir=down days="Sat" kind=motor
+#train col=c4 num=3717 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c5 num=3719 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c6 num=3723 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c7 num=3727 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c8 num=3735 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c9 num=3706 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c10 num=3710 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c11 num=704 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c12 num=3718 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c13 num=3722 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c14 num=3726 dir=up days="Sat" kind=motor
+#train col=c15 num=3730 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c16 num=3734 dir=up days="Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16
+0.0,"Jersey City (Exchange Place), N.J.|PRR_JERSEY_CITY_EXCHANGE_PLACE_NJ",1,E,4.07p,5.33a,6.34a,12.51p,1.34p,3.16p,3.49p,4.20p,4.52p,6.26a,7.16a,7.29a,7.55a,9.03a,12.10p,4.46p,5.24p
+9.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,4.20p,5.48a,6.48a,1.04p,1.48p,3.29p,4.02p,4.33p,5.05p,6.12a,7.02a,7.14a,7.41a,8.50a,11.57a,4.33p,5.11p
+10.0,"Newark (South Street), N.J.|PRR_NEWARK_SOUTH_STREET_NJ",0,E,,5.50a,6.50a,,,3.31p,4.04p,,5.07p,,7.00a,,7.38a,,11.54a,4.30p,5.08p
+13.4,"North Elizabeth, N.J.|PRR_NORTH_ELIZABETH_NJ",0,E,,5.54a,6.55a,1.10p,,3.35p,4.08p,,5.11p,6.06a,,,7.33a,8.44a,11.50a,4.25p,5.04p
+14.5,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,,5.57a,6.58a,1.13p,1.56p,3.38p,4.11p,4.41p,5.14p,6.03a,6.54a,,7.30a,8.41a,11.47a,4.22p,5.01p
+15.1,"South Elizabeth, N.J.|PRR_SOUTH_ELIZABETH_NJ",0,E,,5.59a,7.00a,1.15p,,,4.13p,,5.16p,6.01a,6.51a,,7.28a,,,4.20p,4.58p
+17.7,"Linden, N.J.|PRR_LINDEN_NJ",0,E,,6.03a,7.03a,1.18p,2.00p,3.42p,4.17p,4.46p,5.19p,5.57a,6.47a,,7.25a,8.36a,11.41a,4.16p,4.54p
+19.2,"North Rahway, N.J.|PRR_NORTH_RAHWAY_NJ",0,E,,6.05a,7.05a,1.21p,,,4.19p,4.48p,5.21p,5.54a,6.44a,,7.22a,,11.38a,4.13p,4.51p
+19.8,"Rahway, N.J.|PRR_RAHWAY_NJ",1,E,,6.09a,7.08a,1.23p,2.03p,3.45p,4.21p,4.51p,5.24p,5.52a,6.42a,,7.20a,8.33a,11.36a,4.11p,4.49p
+22.0,"Avenel, N.J.|PRR_AVENEL_NJ",0,E,,6.13a,7.12a,1.27p,,3.49p,4.25p,4.54p,5.28p,5.48a,6.36a,,7.15a,8.28a,11.31a,4.04p,4.44p
+22.7,"Edgar, N.J.|PRR_EDGAR_NJ",0,E,,,7.14a,f1.29p,,3.51p,f4.27p,4.56p,5.30p,5.46a,6.34a,,7.13a,f8.26a,11.29a,4.02p,f4.42p
+23.5,"Woodbridge, N.J.|PRR_WOODBRIDGE_NJ",0,E,,6.17a,7.16a,1.31p,2.09p,3.54p,4.29p,4.59p,5.32p,5.44a,6.32a,,7.10a,8.24a,11.27a,4.00p,4.40p
+24.5,"Genasco, N.J.|PRR_GENASCO_NJ",0,E,,6.20a,7.19a,f1.33p,,3.56p,,,5.34p,,f6.29a,,f7.08a,,,3.57p,4.37p
+27.0,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,,6.25a,7.24a,1.38p,2.15p,4.02p,4.35p,5.06p,5.39p,5.38a,6.24a,,7.03a,8.18a,11.21a,3.52p,4.32p
+29.0,"South Amboy, N.J.|PRR_SOUTH_AMBOY_NJ",1,E,4.47p,6.30a,7.29a,1.43p,2.20p,4.06p,4.40p,5.10p,5.44p,5.34a,6.20a,6.48a,6.59a,8.14a,11.17a,3.48p,4.28p
+44.0,"Red Bank, N.J.|PRR_RED_BANK_NJ",1,E,5.06p,,,,,,,,,,,,,,,,
+50.0,"Long Branch, N.J.|PRR_LONG_BRANCH_NJ",1,E,5.16p,,,,,,,,,,,,,,,,
+54.2,"Allenhurst, N.J.|PRR_ALLENHURST_NJ",0,E,5.24p,,,,,,,,,,,,,,,,
+55.0,"North Asbury Park, N.J.|PRR_NORTH_ASBURY_PARK_NJ",0,E,5.27p,,,,,,,,,,,,,,,,
+55.7,"Asbury Park and Ocean Grove, N.J.|PRR_ASBURY_PARK_AND_OCEAN_GROVE_NJ",1,E,5.30p,,,,,,,,,,,,,,,,
+57.5,"Avon-by-the-Sea (Neptune City), N.J.|PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ",0,E,5.34p,,,,,,,,,,,,,,,,
+58.3,"Belmar, N.J.|PRR_BELMAR_NJ",0,E,5.37p,,,,,,,,,,,,,,,,
+60.4,"Spring Lake - Spring Lake Heights, N.J.|PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ",0,E,5.41p,,,,,,,,,,,,,,,,
+61.8,"Sea Girt, N.J.|PRR_SEA_GIRT_NJ",1,E,5.44p,,,,,,,,,,,,,,,,
+62.5,"Manasquan, N.J.|PRR_MANASQUAN_NJ",0,E,5.47p,,,,,,,,,,,,,,,,
+64.5,"Point Pleasant, N.J.|PRR_POINT_PLEASANT_NJ",0,E,5.51p,,,,,,,,,,,,,,,,
+65.6,"Bay Head Junction, N.J.|PRR_BAY_HEAD_JUNCTION_NJ",1,E,5.54p,,,,,,,,,,,,,,,,

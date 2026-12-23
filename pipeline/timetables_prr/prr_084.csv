@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 84 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=685 dir=down days="Sun" kind=passenger
+#train col=c1 num=686 dir=up days="Sun" kind=passenger
+#train col=c2 num=695 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=697 dir=down days="Sat" kind=passenger
+#train col=c4 num=696 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,11.20a,4.46p,,,
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,11.24a,4.42p,,,
+4.1,"52nd Street, Pa.|PRR_52ND_STREET_PA",0,E,11.30a,4.36p,,,
+5.0,"Wynnefield Avenue, Pa.|PRR_WYNNEFIELD_AVENUE_PA",0,E,11.32a,4.34p,,,
+5.8,"Bala, Pa.|PRR_BALA_PA",0,E,11.36a,4.32p,,,
+6.2,"Cynwyd, Pa.|PRR_CYNWYD_PA",0,E,11.39a,4.29p,,,
+7.0,"Barmouth, Pa.|PRR_BARMOUTH_PA",0,E,11.42a,f4.25p,,,
+8.0,"Manayunk, Pa.|PRR_MANAYUNK_PA",0,E,11.46a,4.22p,,,
+10.9,"Miquon, Pa.|PRR_MIQUON_PA",0,E,,f4.16p,,,
+12.5,"Spring Mill, Pa.|PRR_SPRING_MILL_PA",0,E,f11.53a,4.13p,,,
+13.7,"Conshohocken, Pa.|PRR_CONSHOHOCKEN_PA",0,E,11.56a,4.10p,,,
+15.2,"Ivy Rock, Pa.|PRR_IVY_ROCK_PA",0,E,,f4.06p,,,
+16.0,"Earnest, Pa.|PRR_EARNEST_PA",0,E,f11.59a,f4.04p,,,
+17.6,"Norristown (Bridgeport), Pa.|PRR_NORRISTOWN_BRIDGEPORT_PA",1,E,12.02p,4.01p,11.45a,12.19p,3.58p
+18.2,"Haws Avenue (Norristown), Pa.|PRR_HAWS_AVENUE_NORRISTOWN_PA",0,E,12.04p,3.59p,f11.48a,f12.22p,f3.56p
+20.1,"Port Indian, Pa.|PRR_PORT_INDIAN_PA",0,E,f12.08p,f3.55p,f11.52a,f12.26p,f3.52p
+21.8,"Betzwood, Pa.|PRR_BETZWOOD_PA",0,E,f12.11p,,f11.55a,f12.29p,
+23.2,"Protectory, Pa.|PRR_PROTECTORY_PA",0,E,f12.15p,f3.48p,f11.59a,f12.33p,f3.45p
+24.8,"Oaks, Pa.|PRR_OAKS_PA",0,E,f12.19p,f3.44p,f12.03p,f12.37p,f3.41p
+26.6,"Port Providence, Pa.|PRR_PORT_PROVIDENCE_PA",0,E,,f3.41p,f12.07p,f12.41p,f3.38p
+27.4,"Mont Clare, Pa.|PRR_MONT_CLARE_PA",0,E,f12.25p,f3.39p,f12.09p,f12.43p,f3.36p
+28.1,"Phoenixville, Pa.|PRR_PHOENIXVILLE_PA",1,E,12.28p,3.37p,12.12p,12.46p,3.34p
+32.2,"Spring City, Pa.|PRR_SPRING_CITY_PA",0,E,12.35p,3.29p,12.19p,12.53p,3.26p
+33.1,"Pennhurst, Pa.|PRR_PENNHURST_PA",0,E,f12.37p,f3.26p,f12.21p,f12.55p,
+35.1,"Parker Ford, Pa.|PRR_PARKER_FORD_PA",0,E,f12.41p,f3.22p,f12.25p,f12.59p,f3.19p
+36.8,"Frick's Lock, Pa.|PRR_FRICKS_LOCK_PA",0,E,f12.45p,f3.19p,f12.29p,f1.03p,f3.16p
+40.2,"Pottstown, Pa.|PRR_POTTSTOWN_PA",1,E,12.51p,3.13p,12.35p,1.09p,3.10p
+44.4,"Douglassville, Pa.|PRR_DOUGLASSVILLE_PA",0,E,f12.58p,f3.06p,f12.42p,f1.16p,f3.03p
+46.7,"Monocacy, Pa.|PRR_MONOCACY_PA",0,E,f1.02p,f3.02p,f12.46p,f1.20p,f2.59p
+49.0,"Birdsboro, Pa.|PRR_BIRDSBORO_PA",0,E,1.07p,2.58p,12.51p,1.25p,2.55p
+58.4,"Reading (Front and Penn Streets), Pa.|PRR_READING_FRONT_AND_PENN_STREETS_PA",1,E,1.23p,2.45p,1.07p,1.41p,2.42p

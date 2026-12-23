@@ -1743,6 +1743,43 @@
       "input_globs": [
         "timetables_nh/nh_t*.csv"
       ]
+    },
+    {
+      "name": "prr_build",
+      "script": "prr_build.py",
+      "needs": [
+        "nh_build",
+        "wab_build",
+        "lv_build",
+        "dlw_build"
+      ],
+      "inputs": [
+        "timetables_prr/specs.json",
+        "traces/prr/prr.geojson",
+        "traces/prr/prr_links.geojson",
+        "traces/prr/prr_hosts.geojson",
+        "traces/prsl/prsl.geojson",
+        "traces/prsl/prsl_links.geojson",
+        "traces/prsl/brendan_camden.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py"
+      ],
+      "input_globs": [
+        "timetables_prr/prr_*.csv",
+        "timetables_prr/prsl_*.csv"
+      ]
+    },
+    {
+      "name": "prr_ferry_build",
+      "script": "prr_ferry_build.py",
+      "needs": [
+        "prr_build"
+      ],
+      "inputs": [
+        "timetables_prr/ferry.json"
+      ],
+      "input_globs": []
     }
   ]
 }

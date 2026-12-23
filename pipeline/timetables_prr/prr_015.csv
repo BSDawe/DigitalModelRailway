@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=574 dir=down days="daily" kind=passenger
+#train col=c1 num=571 dir=up days="daily" kind=passenger
+#train col=c2 num=575 dir=up days="daily" kind=passenger name="The Sunshine Special, Dominion Express"
+#train col=c3 num=579 dir=up days="Sun" kind=passenger
+#train col=c4 num=577 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=578 dir=down days="daily" kind=passenger
+#train col=c6 num=501 dir=up days="ex Sun" kind=passenger name="to No. 69 at Altoona; Williamsport - Altoona daily"
+#train col=c7 num=525 dir=up days="Mon,Sun" kind=passenger
+#train col=c8 num=503 dir=up days="ex Sun" kind=passenger
+#train col=c9 num=500 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Buffalo (Central Terminal), N.Y.|NYC_BUFFALO_CENTRAL_TERMINAL_N_Y",1,E,10.00p,7.25p,7.55a,,,,,,,
+1.5,"Buffalo (Lord Street), N.Y.|PRR_BUFFALO_LORD_STREET_NY",0,E,,,7.33a,,,,,,,
+17.2,"East Aurora, N.Y.|PRR_EAST_AURORA_NY",0,E,10.32p,6.40p,7.05a,,,,,,,
+22.0,"South Wales, N.Y.|PRR_SOUTH_WALES_NY",0,E,,,f6.55a,,,,,,,
+26.7,"Holland, N.Y.|PRR_HOLLAND_NY",0,E,,,6.50a,,,,,,,
+32.9,"Chaffee, N.Y.|PRR_CHAFFEE_NY",0,E,,,f6.41a,,,,,,,
+35.8,"Arcade, N.Y.|PRR_ARCADE_NY",0,E,,6.14p,,,,,,,,
+49.7,"Franklinville, N.Y.|PRR_FRANKLINVILLE_NY",0,E,11.17p,5.56p,6.22a,,,,,,,
+70.3,"Olean, N.Y.|PRR_OLEAN_NY",1,E,11.51p,5.29p,6.00a,,,,,,,
+84.4,"Eldred, Pa.|PRR_ELDRED_PA",0,E,,4.58p,,,,,,,,
+96.7,"Port Allegany, Pa.|PRR_PORT_ALLEGANY_PA",0,E,12.26a,4.40p,5.17a,,,,,,,
+121.1,"Emporium, Pa.|PRR_EMPORIUM_PA",0,E,f1.11a,ar 3.43p / lv 3.55p,ar 4.32a / lv 4.36a,,,,,,,
+139.0,"Driftwood, Pa.|PRR_DRIFTWOOD_PA",0,E,,f3.18p,,,,,,,,
+142.0,"Sinnemahoning, Pa.|PRR_SINNEMAHONING_PA",0,E,,f3.13p,,,,,,,,
+153.9,"Keating, Pa.|PRR_KEATING_PA",0,E,,3.00p,,,,,,,,
+160.5,"Westport, Pa.|PRR_WESTPORT_PA",0,E,,f2.52p,,,,,,,,
+166.3,"Renovo, Pa.|PRR_RENOVO_PA",1,E,ar 2.16a / lv 2.24a,ar 2.36p / lv 2.43p,ar 3.16a / lv 3.32a,9.05a,7.27a,5.36p,,,,
+169.6,"North Bend, Pa.|PRR_NORTH_BEND_PA",0,E,,,,8.58a,7.15a,5.42p,,,,
+172.9,"Hyner, Pa.|PRR_HYNER_PA",0,E,,,,f8.53a,f7.10a,5.47p,,,,
+188.7,"Farrandsville, Pa.|PRR_FARRANDSVILLE_PA",0,E,,,,f8.29a,f6.50a,f6.07p,,,,
+194.3,"Lock Haven, Pa.|PRR_LOCK_HAVEN_PA",1,E,3.00a,1.56p,2.36a,8.19a,6.40a,6.29p,,,,
+199.1,"McElhattan, Pa.|PRR_MCELHATTAN_PA",0,E,,,,8.05a,6.28a,6.38p,,,,
+207.2,"Jersey Shore, Pa.|PRR_JERSEY_SHORE_PA",0,E,,1.33p,,7.53a,6.17a,6.50p,,,,
+218.8,"Williamsport, Pa.|PRR_WILLIAMSPORT_PA",0,E,ar 3.34a / lv 3.46a,ar 12.56p / lv 1.10p,ar 1.42a / lv 1.57a,ar 7.07a / lv 7.30a,ar 5.32a / lv 5.55a,ar 7.10p / lv 7.50p,5.17p,11.10p,7.20a,10.10a
+231.2,"Muncy, Pa.|PRR_MUNCY_PA",0,E,,12.37p,,6.44a,,8.08p,4.58p,f10.44p,6.56a,10.28a
+235.1,"Montgomery, Pa.|PRR_MONTGOMERY_PA",0,E,,,,6.35a,,8.16p,4.50p,f10.36p,6.46a,10.35a
+239.5,"Dewart, Pa.|PRR_DEWART_PA",0,E,,,,f6.23a,,8.23p,f4.39p,,f6.35a,
+241.7,"Watsontown, Pa.|PRR_WATSONTOWN_PA",0,E,,,,6.19a,,8.30p,4.34p,f10.27p,6.30a,10.46a
+246.2,"Milton, Pa.|PRR_MILTON_PA",0,E,,12.18p,,6.11a,4.55a,8.40p,4.24p,10.21p,6.23a,10.54a
+250.0,"Montandon, Pa.|PRR_MONTANDON_PA",1,E,,,,6.01a,,f8.47p,4.11p,10.14p,6.07a,11.01a
+257.0,"Northumberland, Pa.|DLW_NORTHUMBERLAND_PA",0,E,,,,5.52a,,8.58p,4.01p,,5.59a,11.13a
+259.0,"Sunbury, Pa.|DLW_SUNBURY_PA",1,E,4.39a,12.00p,12.51a,5.36a,4.34a,9.24p,3.55p,10.04p,5.52a,11.25a
+270.5,"Herndon, Pa.|PRR_HERNDON_PA",0,E,,,,,,9.41p,3.27p,,5.13a,11.40a
+275.4,"Dalmatia, Pa.|PRR_DALMATIA_PA",0,E,,,,,,f9.49p,3.19p,,5.04a,11.49a
+285.4,"Millersburg, Pa.|PRR_MILLERSBURG_PA",0,E,,11.25a,,4.44a,,10.06p,3.05p,9.30p,4.49a,12.03p
+291.2,"Halifax, Pa.|PRR_HALIFAX_PA",0,E,,11.18a,,,,f10.17p,2.51p,f9.22p,,12.12p
+303.5,"Dauphin, Pa.|PRR_DAUPHIN_PA",0,E,,,,,,,f2.34p,,,12.30p
+312.4,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 5.50a / lv 6.15a,ar 10.25a / lv 10.50a,ar 11.25p / lv 11.38p,4.00a,3.20a,10.50p,2.20p,8.54p,4.05a,12.50p
+339.5,"York, Pa.|PRR_YORK_PA",1,E,6.55a,9.39a,10.41p,,,,,,,
+354.9,"Glen Rock, Pa.|PRR_GLEN_ROCK_PA",0,E,,9.14a,,,,,,,,
+359.6,"New Freedom, Pa.|PRR_NEW_FREEDOM_PA",0,E,,9.05a,,,,,,,,
+395.7,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,ar 8.46a / lv 8.55a,ar 7.56a / lv 8.03a,ar 9.05p / lv 9.12p,,,,,,,
+413.5,"Odenton, Md.|PRR_ODENTON_MD",0,E,,7.36a,,,,,,,,
+420.5,"Bowie, Md.|PRR_BOWIE_MD",0,E,,7.27a,,,,,,,,
+435.8,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,9.35a,7.10a,8.25p,,,,,,,

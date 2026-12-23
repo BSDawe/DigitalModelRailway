@@ -1,0 +1,35 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=570 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Buffalo (Central Terminal), N.Y.|NYC_BUFFALO_CENTRAL_TERMINAL_N_Y",1,E,8.45a
+17.2,"East Aurora, N.Y.|PRR_EAST_AURORA_NY",0,E,9.18a
+35.8,"Arcade, N.Y.|PRR_ARCADE_NY",0,E,9.44a
+44.5,"Machias, N.Y.|PRR_MACHIAS_NY",0,E,9.57a
+49.7,"Franklinville, N.Y.|PRR_FRANKLINVILLE_NY",0,E,10.05a
+70.3,"Olean, N.Y.|PRR_OLEAN_NY",1,E,10.37a
+84.4,"Eldred, Pa.|PRR_ELDRED_PA",0,E,10.55a
+96.7,"Port Allegany, Pa.|PRR_PORT_ALLEGANY_PA",0,E,11.15a
+121.1,"Emporium, Pa.|PRR_EMPORIUM_PA",0,E,ar 12.04p / lv 12.12p
+129.6,"Sterling Run, Pa.|PRR_STERLING_RUN_PA",0,E,f12.23p
+139.0,"Driftwood, Pa.|PRR_DRIFTWOOD_PA",0,E,f12.37p
+160.5,"Westport, Pa.|PRR_WESTPORT_PA",0,E,f1.05p
+163.4,"Shintown, Pa.|PRR_SHINTOWN_PA",0,E,1.11p
+166.3,"Renovo, Pa.|PRR_RENOVO_PA",1,E,ar 1.19p / lv 1.23p
+194.3,"Lock Haven, Pa.|PRR_LOCK_HAVEN_PA",1,E,2.00p
+207.2,"Jersey Shore, Pa.|PRR_JERSEY_SHORE_PA",0,E,2.15p
+218.8,"Williamsport, Pa.|PRR_WILLIAMSPORT_PA",0,E,ar 2.34p / lv 2.47p
+231.2,"Muncy, Pa.|PRR_MUNCY_PA",0,E,f3.06p
+246.2,"Milton, Pa.|PRR_MILTON_PA",0,E,3.26p
+258.7,"Sunbury, Pa.|DLW_SUNBURY_PA",1,E,3.47p
+285.1,"Millersburg, Pa.|PRR_MILLERSBURG_PA",0,E,4.20p
+312.1,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 5.00p / lv 5.15p
+321.6,"Middletown, Pa.|PRR_MIDDLETOWN_PA",0,E,5.27p
+329.1,"Elizabethtown, Pa.|PRR_ELIZABETHTOWN_PA",0,E,5.36p
+335.9,"Mount Joy, Pa.|PRR_MOUNT_JOY_PA",0,E,5.44p
+347.4,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,5.58p
+371.0,"Parkesburg, Pa.|PRR_PARKESBURG_PA",0,E,6.20p
+376.7,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,6.28p
+382.7,"Downingtown, Pa.|PRR_DOWNINGTOWN_PA",1,E,6.37p
+395.3,"Paoli, Pa.|PRR_PAOLI_PA",1,E,6.53p
+414.4,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,7.17p
+415.3,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,7.21p

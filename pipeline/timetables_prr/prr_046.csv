@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 46 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=595 dir=down days="daily" kind=passenger
+#train col=c1 num=597 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=596 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=598 dir=up days="Sun" kind=passenger
+#train col=c4 num=594 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Williamsport, Pa.|PRR_WILLIAMSPORT_PA",1,E,3.05a,2.55p,1.47a,1.25a,1.05p
+18.2,"Trout Run, Pa.|PRR_TROUT_RUN_PA",0,E,,3.16p,,,12.31p
+28.7,"Ralston, Pa.|PRR_RALSTON_PA",0,E,f3.44a,f3.32p,f12.59a,f12.44a,f12.13p
+32.8,"Roaring Branch, Pa.|PRR_ROARING_BRANCH_PA",0,E,,f3.38p,,,f12.05p
+43.0,"Canton, Pa.|PRR_CANTON_PA",1,E,4.12a,3.56p,12.34a,12.21a,11.47a
+49.9,"Cowley, Pa.|PRR_COWLEY_PA",0,E,,f4.07p,,,f11.24a
+55.2,"Troy, Pa.|PRR_TROY_PA",0,E,4.34a,4.19p,12.08a,12.01a,11.05a
+59.8,"Columbia Cross Roads, Pa.|PRR_COLUMBIA_CROSS_ROADS_PA",0,E,,4.27p,,,10.55a
+79.8,"Elmira, N.Y.|PRR_ELMIRA_NY",1,E,ar 5.15a / lv 5.24a,ar 5.01p / lv 5.09p,ar 10.55p / lv 11.20p,ar 11.08p / lv 11.18p,ar 10.05a / lv 10.20a
+85.1,"Horseheads, N.Y.|PRR_HORSEHEADS_NY",0,E,5.36a,5.19p,f10.44p,f10.57p,9.55a
+98.1,"Montour Falls, N.Y.|PRR_MONTOUR_FALLS_NY",0,E,5.58a,5.40p,10.18p,10.32p,9.33a
+101.4,"Watkins Glen, N.Y.|PRR_WATKINS_GLEN_NY",1,E,6.08a,5.52p,10.12p,10.26p,9.26a
+107.6,"Rock Stream, N.Y.|PRR_ROCK_STREAM_NY",0,E,,f6.04p,,,f9.14a
+109.8,"Glenora, N.Y.|PRR_GLENORA_NY",0,E,,f6.08p,,,f9.09a
+112.3,"Starkey, N.Y.|PRR_STARKEY_NY",0,E,f6.32a,6.17p,f9.53p,f10.07p,9.04a
+116.3,"Himrod, N.Y.|PRR_HIMROD_NY",0,E,f6.40a,f6.25p,,,f8.56a
+123.9,"Penn Yan, N.Y.|PRR_PENN_YAN_NY",1,E,6.58a,6.50p,9.37p,9.51p,8.44a
+127.9,"Benton, N.Y.|PRR_BENTON_NY",0,E,,,,,f8.32a
+129.8,"Bellona, N.Y.|PRR_BELLONA_NY",0,E,,f6.59p,,,f8.27a
+133.7,"Hall, N.Y.|PRR_HALL_NY",0,E,f7.15a,7.04p,f9.19p,f9.34p,8.22a
+136.3,"Stanley, N.Y.|PRR_STANLEY_NY",0,E,7.20a,7.10p,f9.15p,f9.29p,8.17a
+148.1,"Canandaigua, N.Y.|PRR_CANANDAIGUA_NY",1,E,7.50a,7.35p,8.55p,9.10p,7.55a

@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 71 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=471 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=470 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Townsend, Del.|PRR_TOWNSEND_DE",1,E,8.25a,5.35p
+3.8,"Vandyke, Del.|PRR_VANDYKE_DE",0,E,f8.31a,f5.17p
+5.9,"Golt, Md.|PRR_GOLT_MD",0,E,f8.37a,f5.13p
+9.2,"Massey, Md.|PRR_MASSEY_MD",0,E,9.19a,5.05p
+12.8,"Lambson, Md.|PRR_LAMBSON_MD",0,E,f9.26a,f4.55p
+15.1,"Black, Md.|PRR_BLACK_MD",0,E,f9.32a,f4.45p
+18.3,"Kennedyville, Md.|PRR_KENNEDYVILLE_MD",0,E,9.39a,4.36p
+20.7,"Still Pond, Md.|PRR_STILL_POND_MD",0,E,f9.44a,f4.28p
+22.2,"Lynch, Md.|PRR_LYNCH_MD",0,E,f9.48a,f4.22p
+24.4,"Worton, Md.|PRR_WORTON_MD",0,E,f9.53a,f4.16p
+29.4,"Chestertown, Md.|PRR_CHESTERTOWN_MD",1,E,10.35a,4.00p

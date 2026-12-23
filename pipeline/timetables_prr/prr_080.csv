@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 80 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=521 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=524 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=523 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=522 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=515 dir=down days="ex Sun" kind=passenger
+#train col=c5 num=516 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,9.00a,5.00p,12.55p,11.59a,8.10p,7.30a
+17.2,"Conklin, Mich.|PRR_CONKLIN_MI",0,E,9.35a,4.23p,f1.30p,f11.24a,f8.41p,f6.54a
+22.4,"Ravenna, Mich.|PRR_RAVENNA_MI",0,E,9.44a,4.13p,f1.39p,,f8.53p,f6.44a
+27.2,"Sullivan, Mich.|PRR_SULLIVAN_MI",0,E,f9.52a,f4.03p,,,,
+39.7,"Muskegon, Mich.|PRR_MUSKEGON_MI",1,E,10.15a,3.45p,2.10p,10.50a,9.20p,6.20a

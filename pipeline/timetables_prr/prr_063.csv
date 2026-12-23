@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 63 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=203 dir=down days="daily" kind=passenger
+#train col=c1 num=204 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Springfield, Ohio|PRR_SPRINGFIELD_OH",1,E,10.20p,7.55a
+9.2,"Yellow Springs, Ohio|PRR_YELLOW_SPRINGS_OH",0,E,10.40p,7.35a
+19.2,"Xenia, Ohio|PRR_XENIA_OH",1,E,11.10p,6.57a
+35.2,"Dayton, Ohio|NYC_DAYTON_OHIO",1,E,ar 11.30p / lv 11.54p,ar 5.59a / lv 6.35a
+48.3,"Brookville, Ohio|PRR_BROOKVILLE_OH",0,E,12.14a,5.45a
+60.8,"West Manchester, Ohio|PRR_WEST_MANCHESTER_OH",0,E,12.29a,5.32a
+76.7,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 12.53a / lv 1.05a,ar 4.45a / lv 5.10a
+150.0,"Marion, Ind.|PRR_MARION_IN",1,E,2.40a,2.45a
+190.1,"Logansport, Ind.|PRR_LOGANSPORT_IN",1,E,ar 3.30a / lv 3.40a,ar 1.45a / lv 1.50a
+299.7,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,5.55a,11.45p
+306.7,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,6.10a,11.30p

@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 52 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=319 dir=down days="daily" kind=passenger name="from Nos. 35, 37, 51"
+#train col=c1 num=323 dir=down days="daily" kind=passenger
+#train col=c2 num=329 dir=down days="daily" kind=passenger name="from No. 75, The Duquesne"
+#train col=c3 num=318 dir=up days="daily" kind=passenger name="to No. 74, The Duquesne"
+#train col=c4 num=322 dir=up days="daily" kind=passenger
+#train col=c5 num=328 dir=up days="daily" kind=passenger name="The Buckeye (to No. 16)"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,7.40a,2.00p,7.45p,12.40p,4.40p,7.35p
+1.0,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,7.44a,2.04p,7.49p,12.36p,4.35p,
+12.5,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,8.00a,2.18p,8.04p,12.21p,4.18p,7.09p
+16.5,"Ambridge, Pa.|PRR_AMBRIDGE_PA",0,E,8.07a,,,,f4.11p,
+25.8,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,8.19a,2.33p,8.19p,12.06p,4.00p,6.53p
+29.0,"New Brighton, Pa.|PRR_NEW_BRIGHTON_PA",0,E,,,,12.00p,,
+30.3,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,8.27a,2.39p,8.26p,11.56a,3.52p,6.44p
+47.6,"New Castle Junction, Pa.|PRR_NEW_CASTLE_JUNCTION_PA",0,E,8.59a,3.06p,8.58p,11.29a,3.25p,6.16p
+65.2,"Youngstown, Ohio|PRR_YOUNGSTOWN_OH",1,E,9.29a,3.33p,9.25p,11.03a,2.58p,5.50p
+74.7,"Niles, Ohio|PRR_NILES_OH",0,E,9.48a,3.51p,9.45p,10.43a,2.38p,5.31p
+85.9,"Newton Falls, Ohio|PRR_NEWTON_FALLS_OH",0,E,10.04a,4.07p,,10.25a,2.20p,
+100.8,"Ravenna, Ohio|PRR_RAVENNA_OH",1,E,10.20a,4.23p,10.17p,10.09a,2.04p,4.58p
+112.7,"Hudson, Ohio|PRR_HUDSON_OH",0,E,10.36a,4.38p,10.33p,9.54a,1.49p,4.43p
+118.8,"Macedonia, Ohio|PRR_MACEDONIA_OH",0,E,,,,,,4.31p
+124.3,"Bedford, Ohio|PRR_BEDFORD_OH",0,E,,f4.48p,,,,
+130.6,"Harvard Avenue (Cleveland), Ohio|PRR_HARVARD_AVENUE_CLEVELAND_OH",0,E,10.56a,4.57p,10.53p,9.30a,1.25p,4.15p
+134.9,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,11.05a,5.06p,11.03p,9.23a,1.18p,4.08p
+138.1,"Cleveland (Pennsylvania Station), Ohio|PRR_CLEVELAND_PENNSYLVANIA_STATION_OH",1,E,11.15a,5.15p,11.15p,9.15a,1.10p,4.00p

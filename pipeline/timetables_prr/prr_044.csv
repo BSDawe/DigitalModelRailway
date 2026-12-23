@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=923 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=922 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=926 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Aladdin, Pa.|PRR_ALADDIN_PA",1,E,3.40p,6.41a,
+0.7,"Schenley, Pa.|PRR_SCHENLEY_PA",0,E,3.42p,6.39a,5.00p
+1.1,"Kiskiminetas Junction, Pa.|PRR_KISKIMINETAS_JUNCTION_PA",0,E,3.45p,6.35a,4.58p
+2.4,"Freeport, Pa.|PRR_FREEPORT_PA",1,E,3.50p,6.21a,4.55p
+7.2,"Natrona, Pa.|PRR_NATRONA_PA",0,E,3.59p,6.05a,4.46p
+8.1,"Brackenridge, Pa.|PRR_BRACKENRIDGE_PA",0,E,4.05p,6.00a,4.43p
+9.2,"Tarentum, Pa.|PRR_TARENTUM_PA",0,E,4.11p,5.54a,4.40p
+9.9,"West Tarentum, Pa.|PRR_WEST_TARENTUM_PA",0,E,f4.13p,f5.43a,f4.37p
+10.8,"Creighton, Pa.|PRR_CREIGHTON_PA",0,E,4.17p,5.41a,f4.35p
+11.4,"Glassmere, Pa.|PRR_GLASSMERE_PA",0,E,4.20p,5.36a,f4.33p
+12.4,"West New Kensington, Pa.|PRR_WEST_NEW_KENSINGTON_PA",0,E,f4.23p,f5.34a,4.31p
+14.0,"Springdale, Pa.|PRR_SPRINGDALE_PA",0,E,4.28p,5.31a,4.28p
+14.8,"Colfax, Pa.|PRR_COLFAX_PA",0,E,f4.31p,f5.26a,f4.25p
+16.1,"Cheswick, Pa.|PRR_CHESWICK_PA",0,E,4.36p,5.23a,4.23p
+18.1,"Harmarville, Pa.|PRR_HARMARVILLE_PA",0,E,f4.40p,,4.18p
+18.6,"Hulton Ferry, Pa.|PRR_HULTON_FERRY_PA",0,E,,,f4.16p
+20.6,"Glenover, Pa.|PRR_GLENOVER_PA",0,E,,,f4.13p
+21.5,"Blawnox, Pa.|PRR_BLAWNOX_PA",0,E,4.51p,5.11a,4.10p
+23.6,"Aspinwall, Pa.|PRR_ASPINWALL_PA",0,E,4.57p,f5.05a,4.06p
+26.7,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,5.08p,4.57a,3.57p
+27.6,"Roup, Pa.|PRR_ROUP_PA",0,E,,4.55a,3.55p
+28.1,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,,,3.53p
+31.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.18p,4.45a,3.45p

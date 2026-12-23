@@ -1,0 +1,91 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=123 dir=down days="daily" kind=passenger name="The Judiciary"
+#train col=c1 num=101 dir=down days="daily" kind=passenger
+#train col=c2 num=107 dir=down days="daily" kind=passenger
+#train col=c3 num=119 dir=down days="daily" kind=passenger
+#train col=c4 num=117 dir=down days="daily" kind=passenger
+#train col=c5 num=131 dir=down days="daily" kind=passenger name="The Legion"
+#train col=c6 num=109 dir=down days="daily" kind=passenger name="The Speaker"
+#train col=c7 num=111 dir=down days="daily" kind=passenger name="The Legislator"
+#train col=c8 num=115 dir=down days="daily" kind=passenger name="The President"
+#train col=c9 num=121 dir=down days="daily" kind=passenger name="The Representative"
+#train col=c10 num=125 dir=down days="daily" kind=passenger name="The Executive"
+#train col=c11 num=129 dir=down days="daily" kind=passenger name="The Potomac"
+#train col=c12 num=153 dir=down days="daily" kind=passenger name="The Congressional"
+#train col=c13 num=155 dir=down days="daily" kind=passenger name="The Embassy"
+#train col=c14 num=137 dir=down days="daily" kind=passenger name="The Mount Vernon"
+#train col=c15 num=143 dir=down days="daily" kind=passenger name="The Arlington"
+#train col=c16 num=135 dir=down days="daily" kind=passenger
+#train col=c17 num=141 dir=down days="daily" kind=passenger name="Havana Special"
+#train col=c18 num=145 dir=down days="Mon,Sun" kind=passenger
+#train col=c19 num=116 dir=up days="daily" kind=passenger
+#train col=c20 num=120 dir=up days="daily" kind=passenger name="The Speaker"
+#train col=c21 num=124 dir=up days="daily" kind=passenger name="The President"
+#train col=c22 num=126 dir=up days="daily" kind=passenger name="The Legislator"
+#train col=c23 num=130 dir=up days="daily" kind=passenger name="The Judiciary"
+#train col=c24 num=132 dir=up days="daily" kind=passenger name="The Executive"
+#train col=c25 num=152 dir=up days="daily" kind=passenger name="The Congressional"
+#train col=c26 num=142 dir=up days="daily" kind=passenger name="The Executive"
+#train col=c27 num=154 dir=up days="daily" kind=passenger name="The Embassy"
+#train col=c28 num=156 dir=up days="daily" kind=passenger name="The Mount Vernon"
+#train col=c29 num=100 dir=up days="Sun" kind=passenger name="The Arlington"
+#train col=c30 num=158 dir=up days="ex Sun" kind=passenger name="The Arlington"
+#train col=c31 num=198 dir=up days="Sun" kind=passenger name="The Constitution"
+#train col=c32 num=160 dir=up days="ex Sun" kind=passenger name="The Constitution"
+#train col=c33 num=150 dir=up days="daily" kind=passenger name="The Potomac"
+#train col=c34 num=102 dir=up days="daily" kind=passenger name="The Edison"
+#train col=c35 num=161 dir=down days="Mon,Sun" kind=passenger
+#train col=c36 num=Adv.118 dir=up days="daily" kind=passenger
+#train col=c37 num=162 dir=up days="daily" kind=passenger
+#train col=c38 num=420 dir=up days="daily" kind=passenger
+#train col=c39 num=108 dir=up days="daily" kind=passenger
+#train col=c40 num=402 dir=up days="ex Sun" kind=passenger
+#train col=c41 num=430 dir=up days="Sat" kind=passenger
+#train col=c42 num=418 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,11.30a,12.30a,12.50a,3.10a,5.30a,6.30a,7.30a,8.30a,9.30a,10.30a,12.30p,2.30p,3.30p,5.30p,6.30p,7.30p,8.30p,9.30p,10.25p,9.55a,11.00a,12.05p,2.00p,3.00p,5.05p,6.35p,8.00p,9.05p,9.55p,11.10p,11.35p,11.50p,12.15a,1.05a,4.50a,,,,,,,,
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,11.45a,12.47a,1.08a,3.27a,5.44a,6.45a,7.45a,8.45a,9.45a,10.45a,12.45p,2.45p,3.44p,5.45p,6.45p,7.45p,8.46p,9.45p,10.40p,9.40a,10.42a,11.49a,1.43p,2.43p,4.49p,6.20p,7.43p,8.48p,9.40p,10.55p,11.18p,11.33p,11.59p,12.47a,4.25a,,,,,,,,
+15.5,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,,12.55a,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.47p,11.10p,,,,,,,,,,,,
+20.8,"Rahway, N.J.|PRR_RAHWAY_NJ",1,E,,,,3.41a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+32.7,"New Brunswick, N.J.|PRR_NEW_BRUNSWICK_NJ",1,E,,1.21a,1.36a,,6.06a,,,,,,1.07p,,,,,,,,,9.17a,,11.27a,,,,,,,,10.30p,10.51p,,11.36p,,3.53a,,,,,,,,
+48.4,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9.03p,,,,,,,,,,,,,,
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,12.30p,1.52a,2.08a,4.19a,6.31a,7.31a,8.30a,9.31a,10.31a,11.31a,1.32p,3.32p,,6.33p,7.32p,8.29p,9.32p,10.37p,11.28p,8.53a,9.53a,11.01a,12.58p,1.58p,4.01p,,6.58p,8.01p,8.52p,10.06p,10.23p,10.48p,11.13p,12.02a,3.26a,,,,,,,,
+67.8,"Bristol, Pa.|PRR_BRISTOL_PA",0,E,,2.02a,,,,,,,,11.41a,,,,,,,,,,,,,,,,,,,,,,,f11.02p,,,,,,,,,,
+85.9,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,12.59p,ar 2.21a / lv 2.24a,ar 2.39a / lv 2.42a,ar 4.51a / lv 4.56a,7.01a,8.00a,9.00a,10.00a,11.00a,12.01p,2.00p,4.02p,4.49p,7.02p,8.00p,8.57p,ar 10.04p / lv 10.08p,11.11p,11.58p,8.25a,9.25a,10.33a,12.26p,1.31p,3.33p,5.16p,6.29p,7.34p,8.25p,9.39p,9.55p,10.20p,10.44p,11.35p,2.56a,1.03a,7.39a,,,4.50a,,,
+90.5,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,1.09p,ar 2.33a / lv 2.43a,,ar 5.05a / lv 5.18a,7.11a,ar 8.10a / lv 8.12a,9.10a,10.11a,11.10a,12.10p,2.09p,4.12p,4.57p,7.18p,8.10p,9.07p,ar 10.17p / lv 10.27p,11.22p,ar 12.08a / lv 12.10a,8.15a,9.15a,10.23a,12.16p,1.21p,ar 3.18p / lv 3.23p,5.08p,6.19p,ar 7.23p / lv 7.25p,8.15p,9.29p,ar 9.38p / lv 9.44p,10.10p,ar 10.30p / lv 10.35p,ar 11.22p / lv 11.26p,ar 2.42a / lv 2.46a,1.12a,7.25a,,,4.36a,,,
+103.0,"Chester, Pa.|PRR_CHESTER_PA",1,E,1.25p,2.59a,,,,8.27a,,,,,,4.29p,,,,9.23p,,11.38p,12.28a,,,10.04a,,1.03p,,,6.02p,,,9.12p,9.21p,,,11.05p,2.23a,1.28a,,,,,,,
+116.3,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,1.42p,3.17a,4.21a,5.57a,7.40a,8.45a,9.39a,10.45a,11.39a,12.39p,2.38p,4.44p,5.24p,7.48p,8.40p,9.38p,11.02p,11.55p,12.45a,7.44a,8.45a,9.48a,11.47a,12.48p,2.50p,4.41p,5.47p,6.52p,7.46p,8.57p,9.06p,9.42p,10.00p,10.50p,2.04a,1.44a,6.35a,11.06p,5.36p,4.05a,6.45a,1.30p,6.38p
+120.1,"Newport, Del.|PRR_NEWPORT_DE",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.32a,f1.22p,f6.30p
+122.5,"Stanton, Del.|PRR_STANTON_DE",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.27a,,f6.27p
+125.5,"Ruthby, Del.|PRR_RUTHBY_DE",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.22a,,
+128.3,"Newark, Del.|PRR_NEWARK_DE",1,E,,,,,,8.58a,,,,,,,,,,,11.17p,,12.58a,,,,,,,,,,,,,,,,,,,10.54p,,,6.17a,1.14p,6.18p
+131.0,"Iron Hill, Md.|PRR_IRON_HILL_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.11a,,f6.14p
+134.2,"Elkton, Md.|PRR_ELKTON_MD",1,E,,,4.43a,,,9.08a,,,,,,,,,,,,,1.05a,,,9.29a,,12.30p,,,,,,8.35p,8.42p,,,,,,,10.48p,5.18p,,6.05a,1.06p,6.10p
+140.5,"North East, Md.|PRR_NORTH_EAST_MD",0,E,,,4.51a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.11p,,5.55a,12.59p,6.02p
+143.1,"Charlestown, Md.|PRR_CHARLESTOWN_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.50a,f12.55p,f5.59p
+146.3,"Principio, Md.|PRR_PRINCIPIO_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.46a,,f5.55p
+148.5,"Perryville, Md.|PRR_PERRYVILLE_MD",1,E,,,5.05a,,,9.25a,,,,,,5.15p,,,,,11.39p,,1.21a,,,,11.18a,,2.18p,,,,,8.19p,8.26p,,,,,,,10.33p,5.02p,,5.42a,12.49p,5.52p
+149.7,"Havre de Grace, Md.|PRR_HAVRE_DE_GRACE_MD",1,E,,,5.12a,,,,,,,,,,,,,,,,,,,,,,,,,,,8.15p,8.22p,,,,,,,10.29p,4.58p,,5.37a,12.44p,5.48p
+154.5,"Aberdeen, Md.|PRR_ABERDEEN_MD",1,E,,,5.23a,,,,,,,,,,,,,,11.48p,,1.32a,,,,,,,,,,,,,,,,,2.20a,,10.23p,4.51p,,5.31a,12.37p,5.42p
+158.1,"Perryman, Md.|PRR_PERRYMAN_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f10.18p,,,5.24a,12.30p,5.34p
+160.9,"Bush River, Md.|PRR_BUSH_RIVER_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.31p
+161.6,"Otter Point, Md.|PRR_OTTER_POINT_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.15p,,,f5.19a,f12.25p,f5.29p
+164.2,"Edgewood, Md.|PRR_EDGEWOOD_MD",0,E,,,,,,,,,,,3.22p,,,,,,,,1.44a,,,,,,,,,,,,,,,,,2.32a,,10.12p,4.40p,,5.17a,12.22p,5.26p
+166.2,"Magnolia, Md.|PRR_MAGNOLIA_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.12a,,f5.22p
+167.4,"Gunpowder, Md.|PRR_GUNPOWDER_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.10a,f12.15p,f5.19p
+169.0,"Harewood Park, Md.|PRR_HAREWOOD_PARK_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.08a,f12.13p,f5.17p
+170.1,"Chase, Md.|PRR_CHASE_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.06p,,,f5.06a,12.11p,5.15p
+172.5,"Bengies, Md.|PRR_BENGIES_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.03a,f12.07p,f5.12p
+174.4,"Middle River, Md.|PRR_MIDDLE_RIVER_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f5.00a,f12.05p,f5.09p
+176.0,"Stemmer's Run, Md.|PRR_STEMMERS_RUN_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.05p
+183.4,"Biddle Street (Baltimore), Md.|PRR_BIDDLE_STREET_BALTIMORE_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4.49a,11.50a,4.54p
+184.7,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,2.45p,ar 4.21a / lv 4.30a,ar 6.00a / lv 6.15a,ar 7.05a / lv 7.12a,8.40a,10.02a,10.43a,11.48a,12.43p,1.42p,3.43p,5.50p,6.24p,8.53p,9.42p,10.40p,ar 12.16a / lv 12.30a,ar 12.57a / lv 1.03a,2.13a,6.42a,7.43a,8.42a,10.42a,11.43a,1.43p,3.41p,4.45p,5.43p,6.43p,7.42p,7.48p,8.41p,ar 8.40p / lv 8.51p,9.43p,ar 12.44a / lv 12.55a,2.54a,5.30a,ar 9.25p / lv 9.50p,4.19p,2.55a,4.45a,11.47a,4.50p
+187.4,"Edmondson (Baltimore), Md.|PRR_EDMONDSON_BALTIMORE_MD",0,E,,,6.22a,,,,,,,,,,,,,,,,,,,,,,,,4.36p,,,,,,,,,,,,4.11p,,,,
+188.8,"Frederick Road (Baltimore), Md.|PRR_FREDERICK_ROAD_BALTIMORE_MD",0,E,,,6.26a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4.08p,,,,
+191.9,"Halethorpe, Md.|PRR_HALETHORPE_MD",0,E,,,6.31a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+202.5,"Odenton, Md.|PRR_ODENTON_MD",0,E,,,6.42a,,,,,,,,,,,,,,,,2.34a,,,,,,,,,,,,,,,,,,,9.04p,3.54p,,,,
+209.5,"Bowie, Md.|PRR_BOWIE_MD",0,E,,,6.50a,,,10.27a,,,,,4.09p,,,,,,,,,,,,,,,,,,,,,,,,,,,8.56p,3.46p,,,,
+212.0,"Glenndale, Md.|PRR_GLENNDALE_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f8.51p,,,,,
+213.6,"Seabrook, Md.|PRR_SEABROOK_MD",0,E,,,,,,10.30a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f8.47p,,,,,
+215.0,"Lanham, Md.|PRR_LANHAM_MD",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f8.43p,,,,,
+224.8,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,3.25p,5.15a,7.10a,8.00a,9.20a,10.45a,11.25a,12.30p,1.25p,2.25p,4.25p,6.30p,7.05p,9.35p,10.25p,11.20p,1.10a,1.45a,3.00a,6.00a,7.00a,8.00a,10.00a,11.00a,1.00p,3.00p,4.00p,5.00p,6.00p,7.00p,7.00p,8.00p,8.00p,9.00p,11.59p,3.35a,4.45a,8.30p,3.30p,2.10a,,,

@@ -1,0 +1,73 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=308 dir=down days="ex Sun" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c1 num=301 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=750 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=752 dir=down days="Sat,Sun" kind=passenger
+#train col=c4 num=754 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=760 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=764 dir=down days="ex Sun" kind=passenger
+#train col=c7 num=768 dir=down days="ex Sun" kind=passenger
+#train col=c8 num=763 dir=up days="Sat" kind=passenger
+#train col=c9 num=751 dir=up days="daily" kind=passenger
+#train col=c10 num=765 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c11 num=755 dir=up days="daily" kind=passenger
+#train col=c12 num=753 dir=up days="ex Sun" kind=passenger
+#train col=c13 num=769 dir=up days="daily" kind=passenger
+#train col=c14 num=771 dir=up days="Sat" kind=passenger
+#train col=c15 num=773 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c16 num=766 dir=down days="daily" kind=passenger
+#train col=c17 num=776 dir=down days="daily" kind=passenger
+#train col=c18 num=779 dir=up days="ex Sun" kind=passenger
+#train col=c19 num=759 dir=up days="ex Sun" kind=passenger
+#train col=c20 num=775 dir=up days="ex Sun" kind=passenger
+#train col=c21 num=756 dir=down days="ex Sun" kind=passenger
+#train col=c22 num=758 dir=down days="ex Sun" kind=passenger
+#train col=c23 num=708 dir=down days="ex Sun" kind=passenger
+#train col=c24 num=705 dir=up days="Sat" kind=passenger
+#train col=c25 num=713 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c26 num=709 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c27 num=711 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c28 num=701 dir=up days="Sat" kind=passenger
+#train col=c29 num=704 dir=down days="ex Sun" kind=passenger
+#train col=c30 num=707 dir=up days="Sat" kind=passenger
+#train col=c31 num=710 dir=down days="ex Sun" kind=passenger
+#train col=c32 num=715 dir=up days="Sat" kind=passenger
+#train col=c33 num=706 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33
+0.0,"Wildwood, N.J.|PRR_WILDWOOD_NJ",1,E,2.20p,7.25a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4.0,"Wildwood Junction, N.J.|PRR_WILDWOOD_JUNCTION_NJ",0,E,f2.29p,7.12a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+5.0,"Whitesboro, N.J.|PRR_WHITESBORO_NJ",0,E,f2.32p,f7.09a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8.2,"Cape May Court House, N.J.|PRR_CAPE_MAY_COURT_HOUSE_NJ",0,E,2.38p,7.03a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+11.2,"Goshen, N.J.|PRR_GOSHEN_NJ",0,E,f2.46p,f6.56a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+14.4,"South Dennis, N.J.|PRR_SOUTH_DENNIS_NJ",0,E,f2.51p,f6.51a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+15.7,"Dennisville, N.J.|PRR_DENNISVILLE_NJ",0,E,f2.55p,f6.48a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+21.9,"Woodbine, N.J.|PRR_WOODBINE_NJ",0,E,3.16p,6.31a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+25.2,"Belleplain, N.J.|PRR_BELLEPLAIN_NJ",0,E,f3.24p,f6.22a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+32.0,"Manumuskin, N.J.|PRR_MANUMUSKIN_NJ",0,E,3.50p,f6.09a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+35.1,"Menantico, N.J.|PRR_MENANTICO_NJ",0,E,f3.57p,f6.04a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+38.4,"Millville, N.J.|PRR_MILLVILLE_NJ",0,E,4.40p,5.55a,4.00a,4.55a,4.55a,7.10a,10.15a,2.30p,2.20p,12.35a,3.15p,8.44a,7.55a,4.40p,5.30p,5.45p,1.00p,9.25p,7.25p,12.45p,6.20p,6.05a,6.30a,,,,,,,,,,,
+41.4,"South Vineland, N.J.|PRR_SOUTH_VINELAND_NJ",0,E,4.45p,f5.40a,f4.05a,f5.00a,f5.00a,f7.15a,f10.20a,f2.35p,f2.15p,f12.29a,f3.09p,8.39a,f7.50a,f4.35p,f5.25p,f5.39p,f1.05p,f9.30p,f7.20p,f12.39p,f6.15p,f6.10a,f6.34a,,,,,,,,,,,
+44.2,"Vineland, N.J.|PRR_VINELAND_NJ",1,E,4.53p,5.35a,4.10a,5.05a,5.05a,7.20a,10.26a,2.41p,2.09p,12.24a,3.04p,8.34a,7.45a,4.30p,5.20p,5.34p,1.10p,9.35p,7.15p,12.34p,6.10p,6.15a,6.40a,,,,,,,,,,,
+47.0,"North Vineland, N.J.|PRR_NORTH_VINELAND_NJ",0,E,f4.58p,f5.18a,f4.15a,f5.11a,f5.11a,f7.26a,f10.32a,f2.47p,f2.02p,f12.17a,f2.56p,f8.27a,f7.33a,f4.23p,f5.13p,f5.27p,f1.16p,f9.41p,f7.08p,f12.27p,f6.03p,f6.21a,,,,,,,,,,,,
+48.3,"Newfield, N.J.|PRR_NEWFIELD_NJ",1,E,5.09p,5.15a,4.17a,5.14a,5.14a,7.29a,10.35a,2.50p,1.59p,12.14a,2.53p,8.23a,7.30a,4.20p,5.10p,5.23p,1.20p,9.44p,7.05p,12.24p,6.01p,6.24a,6.46a,,,,,,,,,,,
+50.6,"Malaga, N.J.|PRR_MALAGA_NJ",0,E,f5.24p,f5.06a,4.21a,f5.19a,f5.19a,f7.33a,f10.39a,f2.55p,f1.52p,f12.09a,f2.48p,f8.17a,f7.25a,f4.15p,f5.04p,f5.17p,f1.25p,f9.48p,f7.00p,f12.19p,f5.56p,f6.28a,,,,,,,,,,,,
+53.0,"Iona, N.J.|PRR_IONA_NJ",0,E,f5.28p,f5.02a,f4.24a,f5.23a,f5.23a,f7.37a,f10.42a,f2.58p,f1.49p,f12.06a,f2.45p,f8.13a,f7.22a,f4.11p,f5.01p,f5.13p,f1.28p,f9.51p,f6.58p,f12.16p,f5.52p,f6.32a,,,,,,,,,,,,
+54.2,"Franklinville, N.J.|PRR_FRANKLINVILLE_NJ",0,E,f5.31p,4.59a,4.26a,5.26a,5.26a,f7.39a,f10.44a,3.00p,f1.47p,f12.04a,f2.43p,8.10a,7.19a,4.09p,4.58p,5.10p,1.31p,f9.53p,f6.56p,12.14p,f5.50p,6.34a,f6.53a,,,,,,,,,,,
+56.9,"Clayton, N.J.|PRR_CLAYTON_NJ",0,E,5.45p,4.53a,4.31a,5.32a,5.32a,7.44a,10.48a,3.05p,1.39p,12.00a,2.39p,8.06a,7.14a,4.04p,4.53p,5.05p,1.39p,f9.57p,6.52p,12.09p,5.45p,6.39a,6.56a,5.50a,1.12p,5.25p,,,,,,,,
+59.8,"South Glassboro, N.J.|PRR_SOUTH_GLASSBORO_NJ",0,E,f5.48p,f4.48a,f4.35a,f5.35a,f5.35a,f7.48a,f10.51a,f3.08p,f1.34p,f11.55p,f2.34p,8.02a,f7.09a,f3.59p,f4.48p,f5.00p,f1.44p,f10.00p,f6.47p,f12.04p,f5.40p,f6.42a,f7.00a,f5.55a,f1.07p,f5.20p,,,,,,,,
+60.5,"Glassboro, N.J.|PRR_GLASSBORO_NJ",1,E,5.56p,4.46a,4.39a,5.39a,5.39a,7.53a,10.55a,3.13p,1.33p,11.54p,2.33p,8.00a,7.07a,3.57p,4.46p,4.58p,1.48p,10.04p,6.46p,12.03p,5.38p,6.47a,7.02a,5.58a,1.04p,5.17p,4.30p,5.04p,12.25p,5.15a,2.33p,6.25a,5.12p,
+62.5,"Pitman, N.J.|PRR_PITMAN_NJ",0,E,6.00p,4.36a,4.43a,5.43a,5.43a,7.56a,10.58a,3.17p,1.29p,11.51p,2.29p,7.57a,7.01a,3.52p,4.41p,4.53p,1.51p,10.07p,6.43p,11.56a,5.34p,6.51a,7.05a,6.02a,1.00p,5.13p,4.26p,4.59p,12.20p,5.18a,2.29p,6.28a,5.09p,
+65.1,"Sewell, N.J.|PRR_SEWELL_NJ",0,E,6.05p,4.30a,4.46a,5.47a,5.47a,f8.00a,11.02a,3.21p,f1.24p,f11.47p,f2.24p,7.52a,6.56a,f3.47p,f4.36p,4.48p,1.54p,f10.10p,f6.38p,f11.51a,f5.29p,6.55a,7.08a,6.06a,f12.56p,5.09p,4.21p,4.54p,12.15p,5.22a,f2.24p,6.32a,5.04p,
+66.9,"Wenonah, N.J.|PRR_WENONAH_NJ",0,E,6.09p,4.26a,4.49a,5.50a,5.50a,8.03a,11.05a,3.24p,1.21p,f11.44p,2.21p,7.48a,6.52a,3.44p,4.32p,4.44p,1.57p,10.13p,6.35p,11.48a,5.26p,6.58a,7.11a,6.09a,f12.53p,5.06p,4.17p,4.50p,12.11p,5.25a,2.21p,6.36a,5.01p,
+68.6,"Woodbury Heights, N.J.|PRR_WOODBURY_HEIGHTS_NJ",0,E,,4.22a,4.52a,5.53a,5.53a,f8.06a,f11.08a,f3.27p,f1.18p,f11.41p,f2.18p,7.44a,f6.49a,f3.40p,f4.29p,4.39p,2.00p,f10.16p,f6.32p,f11.45a,f5.23p,7.02a,7.14a,6.13a,f12.49p,5.02p,4.13p,4.45p,12.08p,5.28a,f2.18p,6.40a,4.58p,
+70.0,"Woodbury, N.J.|PRR_WOODBURY_NJ",1,E,6.19p,4.09a,4.56a,5.58a,5.58a,8.11a,11.13a,3.33p,1.15p,11.38p,2.15p,7.41a,6.46a,3.37p,4.25p,4.36p,2.04p,10.20p,6.29p,11.42a,5.20p,7.05a,7.18a,6.16a,12.46p,4.59p,4.10p,4.42p,12.05p,5.32a,2.15p,6.43a,4.55p,6.01a
+70.9,"North Woodbury, N.J.|PRR_NORTH_WOODBURY_NJ",0,E,,,4.58a,6.00a,,f8.13a,f11.15a,f3.35p,f1.12p,f11.36p,f2.12p,7.38a,f6.38a,f3.34p,4.22p,4.31p,2.07p,f10.22p,f6.27p,f11.37a,5.17p,7.07a,,6.19a,f12.43p,4.56p,4.07p,4.39p,12.02p,5.34a,f2.12p,6.45a,4.52p,6.03a
+72.1,"South Westville, N.J.|PRR_SOUTH_WESTVILLE_NJ",0,E,,,f5.00a,6.03a,,f8.15a,f11.17a,f3.38p,f1.10p,f11.34p,f2.10p,7.35a,f6.36a,f3.32p,f4.20p,,f2.09p,f10.24p,f6.25p,f11.35a,f5.15p,,,6.22a,f12.40p,f4.53p,4.04p,4.36p,11.59a,5.37a,f2.10p,6.48a,f4.49p,6.06a
+72.6,"Westville, N.J.|PRR_WESTVILLE_NJ",0,E,6.24p,4.01a,5.01a,6.04a,,f8.17a,11.19a,3.40p,f1.09p,f11.33p,f2.09p,7.33a,6.34a,f3.29p,4.19p,4.28p,2.11p,f10.25p,6.24p,11.34a,5.14p,,7.22a,6.24a,12.38p,4.51p,4.03p,,11.58a,5.38a,f2.09p,6.50a,4.48p,6.08a
+73.2,"Brooklawn, N.J.|PRR_BROOKLAWN_NJ",0,E,,,f5.02a,f6.05a,,f8.18a,f11.20a,f3.41p,f1.08p,f11.32p,f2.08p,7.31a,f6.31a,f3.28p,f4.18p,4.27p,f2.12p,f10.26p,f6.23p,f11.33a,f5.13p,,f7.23a,f6.26a,f12.36p,f4.49p,f4.02p,,11.56a,f5.39a,f2.08p,6.52a,f4.47p,6.10a
+73.9,"South Gloucester, N.J.|PRR_SOUTH_GLOUCESTER_NJ",0,E,,,f5.04a,f6.07a,,f8.19a,f11.22a,f3.43p,f1.06p,f11.30p,f2.06p,7.28a,f6.29a,f3.26p,f4.16p,4.26p,f2.14p,f10.28p,f6.21p,f11.31a,f5.11p,,,6.28a,f12.33p,f4.46p,f4.00p,,,f5.41a,f2.06p,6.53a,f4.45p,6.12a
+74.4,"Gloucester, N.J.|PRR_GLOUCESTER_NJ",0,E,6.31p,3.56a,5.06a,6.09a,,f8.21a,11.24a,3.45p,f1.05p,f11.29p,f2.05p,7.26a,6.28a,f3.25p,f4.15p,f4.24p,2.17p,f10.30p,6.20p,11.30a,5.10p,,7.26a,6.30a,12.31p,4.44p,3.59p,,11.54a,5.43a,f2.05p,6.55a,4.44p,6.13a
+75.7,"Yorkship, N.J.|PRR_YORKSHIP_NJ",0,E,,,f5.09a,f6.12a,f6.06a,f8.23a,11.27a,f3.48p,f1.02p,11.27p,f2.02p,7.23a,f6.25a,3.22p,4.12p,4.21p,2.20p,f10.33p,f6.17p,f11.27a,f5.07p,7.13a,7.29a,6.33a,f12.28p,f4.41p,3.56p,,,f5.46a,f2.02p,6.58a,f4.41p,6.15a
+76.2,"South Camden, N.J.|PRR_SOUTH_CAMDEN_NJ",0,E,,,f5.11a,f6.15a,,,f11.29a,f3.50p,,f11.25p,f2.00p,7.20a,6.22a,f3.20p,f4.10p,,2.22p,f10.35p,f6.15p,f11.25a,f5.05p,7.15a,,f6.35a,f12.26p,f4.39p,f3.54p,,,f5.48a,f2.00p,f7.00a,f4.39p,6.17a
+78.2,"Broadway (Camden), N.J.|PRR_BROADWAY_CAMDEN_NJ",0,E,6.40p,3.48a,5.15a,6.19a,6.12a,8.29a,11.34a,3.54p,12.57p,11.21p,1.56p,7.16a,6.18a,3.16p,4.06p,4.16p,2.27p,10.39p,6.11p,11.21a,5.01p,7.19a,7.35a,6.39a,12.22p,4.36p,3.51p,4.26p,11.46a,5.53a,1.56p,7.04a,4.36p,6.21a
+78.8,"Camden (Federal Street), N.J.|PRR_CAMDEN_FEDERAL_STREET_NJ",1,E,6.43p,3.45a,5.18a,6.22a,6.15a,8.32a,11.37a,3.57p,12.54p,11.18p,1.53p,7.13a,6.15a,3.13p,4.03p,4.13p,2.30p,10.42p,6.08p,11.18a,4.58p,7.22a,7.38a,6.42a,12.19p,4.33p,3.48p,4.23p,11.43a,5.56a,1.53p,7.07a,4.33p,6.24a

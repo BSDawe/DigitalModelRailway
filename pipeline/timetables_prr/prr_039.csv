@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=761 dir=down days="Sat" kind=passenger
+#train col=c1 num=760 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=762 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=763 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=765 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,12.01p,7.15a,7.38a,4.25p,4.52p
+0.5,"Fourth Avenue (Pittsburgh), Pa.|PRR_FOURTH_AVENUE_PITTSBURGH_PA",0,E,12.04p,,,4.28p,4.55p
+1.2,"Smithfield Street (Pittsburgh), Pa.|PRR_SMITHFIELD_STREET_PITTSBURGH_PA",0,E,12.06p,7.09a,,,4.57p
+4.4,"Corliss, Pa.|PRR_CORLISS_PA",0,E,12.13p,,,,5.05p
+5.3,"Ingram, Pa.|PRR_INGRAM_PA",0,E,12.16p,6.59a,,,5.08p
+5.9,"Crafton, Pa.|PRR_CRAFTON_PA",0,E,12.20p,6.56a,,4.38p,5.11p
+6.7,"Idlewood, Pa.|PRR_IDLEWOOD_PA",0,E,12.22p,,,,5.13p
+7.7,"Rosslyn, Pa.|PRR_ROSSLYN_PA",0,E,12.25p,,,,5.16p
+8.4,"Carnegie, Pa.|PRR_CARNEGIE_PA",0,E,12.30p,6.50a,7.18a,4.45p,5.20p
+10.1,"Woodville, Pa.|PRR_WOODVILLE_PA",0,E,12.35p,f6.41a,,,f5.25p
+11.0,"Bower Hill, Pa.|PRR_BOWER_HILL_PA",0,E,12.37p,6.39a,,,5.27p
+11.6,"Kirwan, Pa.|PRR_KIRWAN_PA",0,E,,6.37a,,,f5.29p
+12.3,"Bridgeville, Pa.|PRR_BRIDGEVILLE_PA",0,E,12.42p,6.35a,7.11a,4.51p,5.33p
+14.7,"Mayview, Pa.|PRR_MAYVIEW_PA",0,E,12.47p,6.28a,,,5.40p
+15.9,"Boyce, Pa.|PRR_BOYCE_PA",0,E,f12.49p,6.24a,,,f5.43p
+16.9,"Hills, Pa.|PRR_HILLS_PA",0,E,12.52p,6.22a,,,5.46p
+20.8,"Morganza, Pa.|PRR_MORGANZA_PA",0,E,f12.57p,6.15a,,,f5.53p
+21.4,"Richfol, Pa.|PRR_RICHFOL_PA",0,E,f12.59p,f6.12a,,,5.55p
+22.5,"Canonsburg, Pa.|PRR_CANONSBURG_PA",0,E,1.03p,6.10a,6.55a,5.09p,6.01p
+23.7,"Houston, Pa.|PRR_HOUSTON_PA",0,E,1.06p,6.04a,6.52a,5.12p,6.04p
+26.3,"Meadow Lands, Pa.|PRR_MEADOW_LANDS_PA",0,E,f1.11p,5.58a,,,f6.10p
+28.2,"Arden, Pa.|PRR_ARDEN_PA",0,E,,,,,f6.13p
+30.1,"Tylerdale, Pa.|PRR_TYLERDALE_PA",0,E,1.17p,5.50a,,5.23p,6.17p
+31.1,"Washington (Chestnut Street), Pa.|PRR_WASHINGTON_CHESTNUT_STREET_PA",0,E,1.20p,5.48a,6.41a,5.26p,6.22p
+31.8,"Washington (Main Street), Pa.|PRR_WASHINGTON_MAIN_STREET_PA",1,E,1.25p,5.45a,6.38a,5.30p,6.25p

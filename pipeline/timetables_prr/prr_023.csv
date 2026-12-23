@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=34 dir=down days="daily" kind=passenger name="Valley Special"
+#train col=c1 num=45 dir=up days="daily" kind=passenger name="psi: bus between New Castle Junction and New Castle, hand baggage only (New Castle row left out)"
+mile,station,principal,tz,c0,c1
+0.0,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,8.00p,6.00a
+7.0,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,8.15p,5.45a
+19.9,"Indiana Harbor (East Chicago, Hammond), Ind.|PRR_INDIANA_HARBOR_EAST_CHICAGO_HAMMOND_IN",0,E,8.31p,5.28a
+27.4,"Broadway (Gary), Ind.|PRR_GARY_IN",0,E,8.38p,5.20a
+43.6,"Valparaiso, Ind.|PRR_VALPARAISO_IN",1,E,9.01p,4.54a
+83.8,"Plymouth, Ind.|PRR_PLYMOUTH_IN",0,E,,4.14a
+108.7,"Warsaw (Winona Lake), Ind.|PRR_WARSAW_WINONA_LAKE_IN",0,E,10.07p,
+129.1,"Columbia City, Ind.|PRR_COLUMBIA_CITY_IN",0,E,10.30p,
+148.0,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 10.53p / lv 11.15p,ar 2.52a / lv 3.12a
+180.4,"Van Wert, Ohio|PRR_VAN_WERT_OH",0,E,12.06a,f2.14a
+207.5,"Lima, Ohio|PRR_LIMA_OH",1,E,12.50a,1.45a
+267.2,"Bucyrus, Ohio|PRR_BUCYRUS_OH",0,E,1.54a,
+279.6,"Crestline, Ohio|PRR_CRESTLINE_OH",1,E,ar 2.15a / lv 2.45a,ar 12.05a / lv 12.20a
+293.1,"Mansfield, Ohio|PRR_MANSFIELD_OH",1,E,3.09a,11.44p
+333.3,"Wooster, Ohio|PRR_WOOSTER_OH",0,E,3.55a,10.35p
+344.4,"Orrville, Ohio|PRR_ORRVILLE_OH",1,E,ar 4.15a / lv 6.40a,10.20p
+358.9,"Massillon, Ohio|PRR_MASSILLON_OH",1,E,7.06a,9.59p
+366.7,"Canton, Ohio|PRR_CANTON_OH",1,E,7.40a,9.42p
+385.4,"Alliance, Ohio|PRR_ALLIANCE_OH",1,E,8.30a,ar 9.01p / lv 9.06p
+412.8,"Niles, Ohio|PRR_NILES_OH",0,E,9.16a,8.18p
+422.3,"Youngstown, Ohio|PRR_YOUNGSTOWN_OH",1,E,9.45a,8.00p
+430.4,"Lowellville, Ohio|PRR_LOWELLVILLE_OH",0,E,10.03a,
+439.9,"New Castle Junction, Pa.|PRR_NEW_CASTLE_JUNCTION_PA",0,E,10.19a,7.26p
+457.2,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,,6.54p
+461.7,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,10.55a,6.43p
+471.0,"Ambridge, Pa.|PRR_AMBRIDGE_PA",0,E,11.09a,6.29p
+475.0,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,11.18a,6.20p
+486.5,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,11.34a,6.04p
+487.5,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.40a,6.00p

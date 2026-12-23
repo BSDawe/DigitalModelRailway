@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=468 dir=down days="daily" kind=passenger name="The Cavalier"
+#train col=c1 num=469 dir=up days="daily" kind=passenger name="The Cavalier"
+#train col=c2 num=459 dir=up days="Mon,Sun" kind=passenger name="The Furlough"
+#train col=c3 num=450 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=D dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Cape Charles, Va.|PRR_CAPE_CHARLES_VA",1,E,11.25p,5.56a,2.45a,3.20p,
+4.6,"Cheriton, Va.|PRR_CHERITON_VA",0,E,,,,3.39p,
+6.1,"Cobbs, Va.|PRR_COBBS_VA",0,E,,,,3.42p,
+9.0,"Eastville, Va.|PRR_EASTVILLE_VA",0,E,,5.32a,,3.49p,
+13.1,"Machipongo, Va.|PRR_MACHIPONGO_VA",0,E,,,,4.02p,
+15.9,"Birdsnest, Va.|PRR_BIRDSNEST_VA",0,E,,,,4.08p,
+17.4,"Wierwood, Va.|PRR_WIERWOOD_VA",0,E,,,,f4.13p,
+18.7,"Nassawadox, Va.|PRR_NASSAWADOX_VA",0,E,,,,4.18p,
+23.0,"Exmore, Va.|PRR_EXMORE_VA",1,E,11.55p,5.13a,,4.31p,
+24.4,"Belle Haven, Va.|PRR_BELLE_HAVEN_VA",0,E,,,,f4.35p,
+27.3,"Painter, Va.|PRR_PAINTER_VA",0,E,,,,4.39p,
+29.8,"Keller, Va.|PRR_KELLER_VA",0,E,12.05a,5.01a,,4.49p,
+32.3,"Melfa, Va.|PRR_MELFA_VA",0,E,,,,4.55p,
+35.3,"Onley, Va.|PRR_ONLEY_VA",0,E,,,,5.00p,
+37.0,"Tasley, Va.|PRR_TASLEY_VA",0,E,12.20a,4.48a,2.00a,5.08p,
+39.4,"Green Bush, Va.|PRR_GREEN_BUSH_VA",0,E,,,,f5.13p,
+42.6,"Parksley, Va.|PRR_PARKSLEY_VA",0,E,f12.30a,4.34a,,5.21p,
+44.5,"Hopeton, Va.|PRR_HOPETON_VA",0,E,,,,5.25p,
+46.2,"Bloxom, Va.|PRR_BLOXOM_VA",0,E,,4.27a,,5.29p,
+48.3,"Mears, Va.|PRR_MEARS_VA",0,E,,,,f5.32p,
+50.0,"Hallwood, Va.|PRR_HALLWOOD_VA",0,E,,4.21a,,5.40p,
+52.3,"Makemie Park, Va.|PRR_MAKEMIE_PARK_VA",0,E,,,,5.45p,
+53.6,"Oak Hall, Va.|PRR_OAK_HALL_VA",0,E,,,,5.49p,
+54.7,"Lecato, Va.|PRR_LECATO_VA",0,E,f12.45a,4.11a,1.37a,6.01p,
+57.7,"New Church, Va.|PRR_NEW_CHURCH_VA",0,E,,,,6.07p,
+60.2,"Beaver Dam, Md.|PRR_BEAVER_DAM_MD",0,E,,,,f6.12p,
+64.1,"Pocomoke, Md.|PRR_POCOMOKE_MD",1,E,12.59a,3.53a,,6.21p,
+67.7,"Costen, Md.|PRR_COSTEN_MD",0,E,,,,f6.26p,
+76.0,"Princess Anne, Md.|PRR_PRINCESS_ANNE_MD",1,E,1.16a,3.31a,,6.41p,
+89.1,"Salisbury, Md.|PRR_SALISBURY_MD",1,E,1.37a,3.07a,1.00a,7.17p,
+95.0,"Delmar, Md.|PRR_DELMAR_MD",1,E,ar 1.49a / lv 1.56a,ar 2.36a / lv 2.43a,ar 12.42a / lv 12.49a,ar 7.37p / lv 7.45p,4.50p
+101.9,"Laurel, Del.|PRR_LAUREL_DE",0,E,f2.07a,2.26a,,7.57p,5.00p
+108.1,"Seaford, Del.|PRR_SEAFORD_DE",1,E,2.20a,2.16a,12.26a,8.14p,5.25p
+115.3,"Bridgeville, Del.|PRR_BRIDGEVILLE_DE",0,E,,1.59a,,8.27p,5.36p
+119.9,"Greenwood, Del.|PRR_GREENWOOD_DE",0,E,,,,,5.43p
+127.9,"Harrington (Milford), Del.|PRR_HARRINGTON_MILFORD_DE",1,E,f2.48a,1.41a,,8.46p,6.10p
+134.0,"Felton, Del.|PRR_FELTON_DE",0,E,,,,,6.19p
+141.6,"Wyoming, Del.|PRR_WYOMING_DE",0,E,,,,,6.32p
+144.7,"Dover, Del.|PRR_DOVER_DE",1,E,f3.11a,1.15a,,9.12p,6.47p
+149.9,"Cheswold, Del.|PRR_CHESWOLD_DE",0,E,,,,f9.21p,
+155.5,"Clayton (Smyrna), Del.|PRR_CLAYTON_SMYRNA_DE",1,E,f3.27a,12.58a,,9.32p,7.28p
+163.3,"Townsend, Del.|PRR_TOWNSEND_DE",1,E,,,,,f7.38p
+167.5,"Middletown, Del.|PRR_MIDDLETOWN_DE",0,E,f3.48a,12.39a,11.13p,9.52p,7.50p
+192.3,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,ar 4.25a / lv 4.33a,12.01a,10.30p,10.32p,8.41p
+205.6,"Chester, Pa.|PRR_CHESTER_PA",1,E,4.52a,,,,
+218.1,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,ar 5.10a / lv 5.25a,,,,
+222.7,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,5.35a,,,,
+250.5,"Trenton, N.J.|NH_TRENTON_N_J",1,E,6.05a,,,,
+298.6,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,6.59a,,,,
+308.6,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,7.15a,,,,

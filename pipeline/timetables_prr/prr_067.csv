@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 67 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=509 dir=down days="daily" kind=passenger name="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75"
+#train col=c1 num=512 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wilkes-Barre, Pa.|PRR_WILKES_BARRE_PA",1,E,8.50a,6.14p
+1.3,"South Wilkes-Barre, Pa.|PRR_SOUTH_WILKES_BARRE_PA",0,E,,f6.10p
+7.0,"Nanticoke, Pa.|PRR_NANTICOKE_PA",0,E,9.11a,6.00p
+12.3,"Retreat, Pa.|PRR_RETREAT_PA",0,E,9.20a,5.46p
+16.8,"Mocanaqua (Shickshinny), Pa.|PRR_MOCANAQUA_SHICKSHINNY_PA",0,E,9.30a,5.38p
+21.8,"Wapwallopen, Pa.|PRR_WAPWALLOPEN_PA",0,E,f9.38a,f5.27p
+27.3,"Nescopeck (Berwick), Pa.|PRR_NESCOPECK_BERWICK_PA",0,E,9.50a,5.18p
+32.3,"Creasy, Pa.|PRR_CREASY_PA",0,E,f9.58a,f5.04p
+39.6,"East Bloomsburg (Bloomsburg), Pa.|PRR_EAST_BLOOMSBURG_BLOOMSBURG_PA",0,E,10.12a,4.53p
+43.0,"Catawissa, Pa.|PRR_CATAWISSA_PA",0,E,10.18a,4.44p
+52.1,"South Danville (Danville), Pa.|PRR_SOUTH_DANVILLE_DANVILLE_PA",0,E,10.37a,4.30p
+64.0,"Sunbury, Pa.|DLW_SUNBURY_PA",1,E,11.05a,4.05p
