@@ -1,0 +1,112 @@
+# Pennsylvania Railroad, Official Guide, May 1948, Table 5, page 272 (Brendan's images, 22 Dec 2026). Condensed. Hudson Terminal rows left out. Louisville rows: connecting trains (Table 3).
+# Signs: i No. 11 runs via Piqua; the connecting train for Xenia and Dayton leaves Columbus 2.10 p.m.; # No. 155 leaves Dayton 11.25 p.m.; z Sunday leaves 2.30 a.m. (Hudson Terminal); Dennison is the station for Uhrichsville.
+@table t005w New York, Washington - Indianapolis, Louisville, St. Louis
+@cols 13 25-155-33 33 31 65 67 3 37-11 51-11
+@days daily daily daily daily daily daily daily daily daily
+@name 25-155-33 The Metropolitan
+@name 33 The St. Louisan
+@name 31 Spirit of St. Louis; no coaches
+@name 65 The Jeffersonian; all-coach train, all seats reserved
+@name 67 The American
+@name 3 The Sunshine Special
+@name 37-11 Iron City Express; no checked baggage Pittsburgh to St. Louis
+@name 51-11 The Statesman; no checked baggage Pittsburgh to St. Louis
+@start 2.45a 7.00a 12.25p 6.05p 6.15p 7.50p 8.50p 10.20p 10.25p
+@end a a a p p p p p p
+@section A E
+0 | New York (Penna. Station) lv | 2.45 7.00 ‡12.25 ‡6.05 g6.15 ‡7.50 o8.50 ‡10.20 .
+10.0 | Newark | 3.00 c7.17 ‡12.40 ‡6.19 g6.30 ‡8.04 o9.04 ‡10.35 .
+58.1 | Trenton | j3.49 c8.05 - - - - - ‡11.21 .
+85.9 | North Philadelphia | 4.19 8.35 c1.49 c7.38 g7.46 c9.19 o10.19 c11.51 .
+111.4 | Paoli | - 9.07 2.16 8.03 g8.11 9.46 - - .
+159.3 | Lancaster | 5.55 10.00 3.00 8.46 √8.55 - - 1.02 .
+194.6 | Harrisburg ar | 6.45 10.34 3.34 9.20 h9.30 11.06 o12.02 1.40 .
+@section B E
+@start - 7.10a 12.30p 6.20p 6.20p 7.50p 8.25p - 10.25p
+0 | Washington lv | . 7.10 12.30 6.20 h6.20 7.50 o8.25 . 10.25
+40.1 | Baltimore (Pa. Sta.) | . 8.03 1.17 7.05 h7.05 8.37 o9.12 . 11.22
+96.3 | York | . 9.39 2.47 8.35 h8.35 10.06 o10.41 . 12.53
+123.4 | Harrisburg ar | . 10.25 3.30 9.16 h9.16 10.50 o11.25 . 1.35
+@section C E
+@start 7.05a 10.44a 3.34p 9.20p 9.42p 11.20p 12.02a 1.50a 2.00a
+194.6 | Harrisburg lv | 7.05 10.44 3.34 9.20 h9.42 11.20 o12.02 1.50 2.00
+325.4 | Altoona | 9.55 1.17 6.06 11.48 h12.02 1.43 o2.30 4.12 4.22
+439.3 | Pittsburgh ar | 1.00 4.00 8.36 2.18 2.31 4.15 o5.03 6.55 7.25
+439.3 | Pittsburgh lv | 1.45 5.15 8.49 2.18 2.31 4.25 o5.03 y9.10 y9.10
+482.5 | Steubenville ar | 2.55 6.24 r9.56 - - f5.33 - y10.20 y10.20
+529.8 | Dennison | 3.57 7.26 - - 4.49 f6.32 - y11.23 y11.23
+561.7 | Coshocton | 4.35 8.04 - - - 7.08 - - -
+575.4 | Trinway | 4.53 f8.20 - - - 7.24 - - -
+597.1 | Newark, O. | 5.25 8.48 - - 6.01 7.51 - y12.44 y12.44
+630.2 | Columbus ar | 6.10 9.32 12.42 6.17 6.46 8.35 o9.05 1.30 1.30
+630.2 | Columbus lv | 6.25 9.45 12.42 6.17 6.46 8.35 o9.05 1.45 1.45
+684.9 | Xenia | 7.32 - - - - - - i3.06 i3.06
+700.9 | Dayton ar | 7.54 ♯11.06 2.04 7.39 8.10 9.57 o10.27 i3.27 i3.27
+@tz C
+742.4 | Richmond ar | 8.15 11.15 1.53 7.32 8.07 9.50 o10.20 3.20 3.20
+742.4 | Richmond lv | 8.30 11.24 1.53 7.32 8.07 9.50 o10.20 3.30 3.30
+810.6 | Indianapolis ar | 9.55 12.35 3.10 8.50 9.25 11.07 o11.37 4.55 4.55
+810.6 | Indianapolis lv | 10.20 3.10 3.10 8.50 9.25 11.07 o11.37 5.20 5.20
+882.6 | Terre Haute ar | 12.25 4.35 4.35 10.19 10.50 12.37 o1.01 7.00 7.00
+950.5 | Effingham | 2.00 5.38 5.38 11.24 11.55 1.49 - 8.30 8.30
+1000.2 | Greenville | 3.19 - - - - - - - -
+1047.3 | East St. Louis | 4.55 b7.15 b7.15 b12.57 b1.32 b3.22 - 10.40 10.40
+1050.6 | St. Louis ar | 5.15 7.35 7.35 1.15 1.50 3.40 4.00 11.00 11.00
+@section L C
+@start - 3.40a 3.40a 9.40a 9.40a 2.15p - 5.15p 5.15p
+810.6 | Indianapolis lv | . 3.40 3.40 9.40 9.40 2.15 . 5.15 5.15
+921.7 | Louisville ar | . 6.10 6.10 12.20 12.20 4.45 . 7.50 7.50
+
+@table t005e St. Louis, Louisville, Indianapolis - Washington, New York
+@cols 4 66 30 64 26-74 32 6-18
+@days daily daily daily daily daily daily daily
+@name 4 The Sunshine Special
+@name 66 The American
+@name 30 Spirit of St. Louis; no coaches
+@name 64 The Jeffersonian; all-coach train, all seats reserved
+@name 32 The St. Louisan; no checked baggage Pittsburgh to New York
+@start 9.30a 10.00a 12.30p 1.00p 3.45p 6.30p 12.27a
+@end a a a a p p a
+@section C C
+0 | St. Louis lv | 9.30 10.00 12.30 1.00 3.45 6.30 12.27
+3.3 | East St. Louis | - a10.15 a12.45 a1.15 4.00 a6.45 12.42
+50.4 | Greenville | - - - - 5.02 - -
+100.1 | Effingham | - 11.50 - p2.44 6.19 8.20 2.40
+168.0 | Terre Haute | t12.24 12.58 3.22 3.52 8.15 9.30 4.15
+240.0 | Indianapolis ar | t1.45 2.20 4.40 5.07 10.00 10.50 6.00
+240.0 | Indianapolis lv | t1.45 2.30 4.50 5.07 10.20 11.00 6.45
+308.2 | Richmond ar | t3.00 3.40 6.05 6.21 11.31 12.10 8.00
+308.2 | Richmond lv | t3.00 3.40 6.05 6.21 11.31 12.10 8.10
+@tz E
+349.7 | Dayton | t4.51 5.31 7.56 8.12 2.10 2.05 10.20
+365.7 | Xenia | - - - - b2.38 - 10.49
+420.4 | Columbus ar | t6.15 6.57 9.20 9.35 3.50 3.30 11.59
+420.4 | Columbus lv | t6.15 6.57 9.20 9.35 4.25 3.45 12.30
+453.5 | Newark, O. | - 7.48 10.10 10.25 5.38 4.30 1.20
+475.2 | Trinway | - f8.13 - - 6.13 - -
+488.9 | Coshocton | - 8.32 - l11.02 6.37 - 2.06
+520.8 | Dennison | - 9.08 - 11.38 7.32 - 2.51
+568.1 | Steubenville | - 10.05 n12.19 •12.38 9.00 6.43 3.57
+611.3 | Pittsburgh ar | t10.17 11.13 1.31 1.51 10.25 7.55 5.10
+611.3 | Pittsburgh lv | t10.17 11.13 1.31 1.51 1.00 8.05 5.40
+725.2 | Altoona ar | t12.52 1.58 4.06 4.29 3.40 10.37 9.27
+856.0 | Harrisburg ar | t3.16 4.22 6.28 d6.51 6.07 1.00 12.21
+@section B E
+@start 3.35a 4.35a 7.05a 7.05a 6.14p 2.00p -
+0 | Harrisburg lv | t3.35 4.35 7.05 7.05 6.14 2.00 .
+27.1 | York ar | t4.16 5.11 7.42 7.42 6.52 2.43 .
+83.3 | Baltimore (Pa. Sta.) | t6.00 6.50 9.23 9.23 8.35 4.22 .
+123.4 | Washington ar | t6.55 7.40 10.10 10.10 9.30 5.10 .
+@section A E
+@start 3.16a 4.22a 6.28a 6.51a 6.15p 1.00p 12.51a
+856.0 | Harrisburg lv | t3.16 4.22 6.28 d6.51 6.15 1.00 12.51
+891.3 | Lancaster ar | - - 7.07 7.36 6.50 1.45 1.33
+939.2 | Paoli | - x5.50 x7.53 x8.23 7.37 2.30 -
+964.7 | North Philadelphia | t5.15 d6.15 d8.21 d8.52 8.05 d2.55 2.54
+992.5 | Trenton | t5.47 6.47 q8.48 ψ9.21 - 3.27 d3.39
+1040.6 | Newark | t6.39 7.38 d9.34 ψ10.09 9.19 4.14 4.30
+1050.6 | New York (Penna. Station) ar | t6.55 7.55 9.50 10.25 9.35 4.30 4.55
+@section L C
+@start - 8.30a 2.00p 2.00p - 8.00p 11.30p
+0 | Louisville lv | . 8.30 2.00 2.00 . 8.00 11.30
+111.1 | Indianapolis ar | . 10.40 4.18 4.18 . 10.20 1.50

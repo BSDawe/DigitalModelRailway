@@ -1,0 +1,131 @@
+# Pennsylvania Railroad, Official Guide, May 1948, Table 13 (April 25, 1948), pages 276 - 277 (Brendan's images, 22 Dec 2026). Through trains New York / Washington - Pittsburgh, all their stops. EASTERN TIME.
+# Left out: Hudson Terminal and Jersey City (Exchange Place) rows and the Newark connection rows (Hudson & Manhattan). Lewistown is the station for State College (bus).
+# Signs: c / the natural sign / u / x / y / q / t: stops only to receive (west); d, o, r, v, t: only to discharge (east); s Sunday only; i Monday only. All are shown as stops.
+@table t013w New York, Washington - Pittsburgh
+@cols 13 15 25 207-19 75 33 33-47 5 77 49 59 29 69 41 71 31 65 39 67 23 3 35 35-51 37 37-51 51 61 79
+@days daily exSun daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily
+@name 25 The Metropolitan
+@name 207-19 passengers from New York change at Philadelphia (30th Street); No. 19 starts at Broad Street
+@name 75 The Duquesne
+@name 33 The St. Louisan
+@name 33-47 The St. Louisan (Pittsburgh Section)
+@name 5 Pennsylvania Limited
+@name 77 The Trail Blazer; all-coach train, all seats reserved
+@name 49 The General; no coaches or checked baggage
+@name 59 Liberty Limited; sleeping cars and reserved seat coaches
+@name 29 Broadway Limited; no coaches
+@name 69 The Red Arrow
+@name 41 Cincinnati Limited
+@name 71 The Admiral
+@name 31 Spirit of St. Louis; no coaches
+@name 65 The Jeffersonian; all-coach train, all seats reserved
+@name 39 The Clevelander
+@name 67 The American
+@name 23 Manhattan Limited, The Akronite
+@name 3 The Sunshine Special
+@name 35 Pittsburgh Night Express
+@name 35-51 Pittsburgh Night Express
+@name 37 Iron City Express
+@name 37-51 Iron City Express
+@name 51 The Statesman
+@name 61 The Pittsburgher; no coaches
+@name 79 The Pennsylvanian
+@start 2.45a 7.10a 7.00a 9.00a 10.00a 12.25p 12.25p 2.25p 3.05p 3.35p - 5.00p 5.10p 5.25p 5.45p 6.05p 6.15p 7.35p 7.50p 8.00p 8.50p 10.25p 10.25p 10.20p 10.20p - 11.00p 11.40p
+@end p p p p p p p p p p a a a a a a a a a a a a a a a a a a
+@section A E
+0 | New York (Penna. Station) lv | 2.45 . 7.00 9.00 10.00 ♮12.25 ♮12.25 ♮2.25 y3.05 ♮3.35 . u5.00 ♮5.10 ♮5.25 ♮5.45 ♮6.05 x6.15 x7.35 ♮7.50 ♮8.00 t8.50 . . ♮10.20 ♮10.20 . 11.00 ♮11.40
+10.0 | Newark | 3.00 . c7.17 9.14 10.15 ♮12.40 ♮12.40 ♮2.40 y3.19 ♮3.51 . u5.14 ♮5.24 ♮5.40 ♮6.00 ♮6.19 x6.30 x7.50 ♮8.04 ♮8.15 t9.04 . . ♮10.35 ♮10.35 . c11.15 ♮11.54
+58.1 | Trenton | i3.49 . c8.05 9.57 11.02 - - ♮3.27 - ♮4.39 . - ♮6.10 - - - - x8.35 - ♮9.00 - . . ♮11.21 ♮11.21 . - -
+85.9 | North Philadelphia | 4.19 . 8.35 - 11.32 c1.49 c1.49 c3.56 y4.34 c5.09 . u6.21 c6.43 c6.55 c7.14 c7.38 x7.46 x9.07 c9.19 c9.31 t10.19 . . c11.51 c11.51 . c12.29 u1.08
+91.4 | Philadelphia (Broad St.) | . 7.10 . 11.10 12.05 . . . . . . . . . . . . . . . . 10.25 10.25 . . . . .
+92.3 | Philadelphia (30th St.) | . 7.15 . 11.17 12.09 . . . . . . . . . . . . . . . . 10.30 10.30 . . . . .
+111.4 | Paoli | - 7.42 9.07 11.45 12.38 2.16 2.16 4.24 y5.05 5.36 . u6.46 7.10 7.22 7.42 8.03 x8.11 x9.35 9.46 9.58 - 10.57 10.57 - - . - -
+124.0 | Downingtown | - 7.56 9.21 11.59 - - - - - - . - - - - - - - - - - 11.11 11.11 - - . - -
+130.0 | Coatesville | - 8.05 9.30 12.08 12.57 - - 4.42 - - . - - - - - - - - - - 11.20 11.20 - - . - -
+159.3 | Lancaster | 5.55 8.43 10.00 12.43 1.26 3.00 3.00 5.11 q5.50 6.20 . - 7.53 8.05 8.28 8.46 r8.55 r10.19 - - - 11.54 11.54 1.02 1.02 . - -
+194.6 | Harrisburg ar | 6.45 9.35 10.34 1.25 2.00 3.34 3.34 5.45 q6.25 6.54 . u8.01 8.28 8.40 9.05 9.20 q9.30 u10.54 11.06 11.18 t12.02 12.34 12.34 1.40 1.40 . 2.16 2.51
+@section B E
+@start - - 7.10a - - 12.30p 12.30p - - - 4.30p - 5.30p - - 6.20p 6.20p 7.50p 7.50p 7.50p 8.25p - - - - 10.25p - 10.25p
+0 | Washington lv | . . 7.10 . . 12.30 12.30 . . . q4.30 . 5.30 . . 6.20 q6.20 u7.50 7.50 7.50 t8.25 . . . . 10.25 . 10.25
+40.1 | Baltimore (Pa. Sta.) | . . 8.03 . . 1.17 1.17 . . . q5.15 . 6.15 . . 7.05 q7.05 u8.37 8.37 8.37 t9.12 . . . . 11.22 . 11.22
+96.3 | York | . . 9.39 . . 2.47 2.47 . . . q6.45 . 7.45 . . 8.35 q8.35 u10.06 10.06 10.06 t10.41 . . . . 12.53 . 12.53
+123.4 | Harrisburg ar | . . 10.25 . . 3.30 3.30 . . . q7.25 . 8.26 . . 9.16 q9.16 u10.50 10.50 10.50 t11.25 . . . . 1.35 . 1.35
+@section C E
+@start 7.05a 9.55a 10.44a 1.35p 2.00p 3.34p 3.51p 5.45p 6.25p 6.54p 7.25p 8.01p 8.28p 8.40p 9.05p 9.20p 9.42p 10.54p 11.20p 11.30p 12.02a 1.00a 2.00a 1.50a 2.00a 2.00a 2.16a 2.51a
+194.6 | Harrisburg lv | 7.05 9.55 10.44 1.35 2.00 3.34 3.51 5.45 q6.25 6.54 q7.25 u8.01 8.28 8.40 9.05 9.20 q9.42 u10.54 11.20 11.30 t12.02 1.00 2.00 1.50 2.00 2.00 2.16 2.51
+255.2 | Lewistown | 8.22 11.15 - 2.50 - - 5.00 7.01 - - - - - - - - - - - 12.37 - - - - - - - -
+291.6 | Huntingdon | 9.05 12.05 - 3.39 - - 5.42 - - - - - - - - - - - - 1.16 - - - - - - - -
+311.2 | Tyrone | 9.32 12.34 12.50 4.30 4.14 - 6.08 - - - - - - - - - - - - 1.46 - - - - - - - -
+325.4 | Altoona ar | 9.55 1.00 1.17 5.10 4.41 6.06 6.33 8.19 8.50 9.21 q9.50 u10.24 10.56 11.06 11.35 11.48 q12.02 u1.26 1.43 2.11 t2.30 3.30 4.22 4.12 4.22 4.22 d5.01 5.18
+325.4 | Altoona lv | 9.55 1.25 1.17 5.25 4.41 6.06 6.33 8.19 8.50 9.21 q9.50 u10.24 10.56 11.06 11.35 11.48 q12.02 u1.26 1.43 2.11 t2.30 3.30 4.22 4.12 4.22 4.22 d5.01 5.18
+339.9 | Cresson | 10.37 1.56 - 5.51 - - - - - - - - - - - - - - - - - - - - - - - -
+362.9 | Johnstown | 11.08 2.31 2.19 6.40 5.41 - 7.37 - - - - - 11.57 - - - - - - s3.13 - 4.40 5.28 - 5.28 5.28 - -
+387.0 | Torrance | s11.36 3.07 - 7.21 - - - - - - - - - - - - - - - - - 5.08 - - - - - -
+399.2 | Latrobe | 11.52 3.27 - 7.43 6.20 - 8.18 - - - - - - - - - - - - - - - 6.10 - 6.10 6.10 - -
+408.5 | Greensburg | 12.09 3.44 3.10 8.20 6.34 - 8.32 - - - - - - - - - - - - - - 5.35 6.28 - 6.28 6.28 - -
+434.7 | East Liberty | 12.48 4.37 3.49 9.35 7.12 - 9.08 - - - - - - - - - - - - - - 6.23 7.13 6.42 7.13 7.13 d7.39 -
+439.3 | Pittsburgh ar | 1.00 4.50 4.00 9.50 7.25 8.36 9.20 10.55 11.21 11.52 12.19 u12.52 1.30 1.37 2.06 2.18 2.31 4.00 4.15 4.43 t5.03 6.35 7.25 6.55 7.25 7.25 7.50 7.55
+
+@table t013e Pittsburgh - Washington, New York
+@cols 42 2 14 32 72 54 24 74 46-186 18 16 16-604 22 60 38 4 36 70 66 48 40 68 76 28 58 30 64
+@days daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily
+@name 42 The Rainbow
+@name 2 Pennsylvania Limited
+@name 32 The St. Louisan
+@name 72 The Juniata; no checked baggage
+@name 54 Gotham Limited
+@name 74 The Duquesne
+@name 46-186 New Englander (46), Quaker (186, the New Haven train from Broad Street)
+@name 18 Mail
+@name 16 Iron City Express
+@name 16-604 Philadelphia Express
+@name 22 Manhattan Limited
+@name 60 The Pittsburgher; no coaches
+@name 38 The Clevelander
+@name 4 The Sunshine Special
+@name 36 Philadelphia Night Express
+@name 70 The Admiral, The Akronite
+@name 66 The American
+@name 48 The General; no coaches or checked baggage
+@name 40 Cincinnati Limited
+@name 68 The Red Arrow
+@name 76 The Trail Blazer; all-coach train, all seats reserved
+@name 28 Broadway Limited; no coaches
+@name 58 Liberty Limited; sleeping cars and reserved seat coaches
+@name 30 Spirit of St. Louis; no coaches
+@name 64 The Jeffersonian; all-coach train, all seats reserved
+@start 2.33a 2.56a 3.08a 8.05a 8.15a 8.55a 9.05a 1.00p 3.00p 5.40p 9.00p 9.00p 9.40p 10.00p 10.10p 10.17p 10.30p 10.47p 11.13p 11.42p 11.50p 12.09a 12.18a 12.26a 12.54a 1.31a 1.51a
+@end a a p p p p p p a a a a a a a a a a a a a a a a a a a
+@section C E
+0 | Pittsburgh lv | 2.33 2.56 3.08 8.05 8.15 8.55 9.05 1.00 3.00 5.40 9.00 9.00 9.40 10.00 10.10 t10.17 10.30 10.47 11.13 11.42 11.50 12.09 12.18 12.26 12.54 1.31 1.51
+4.6 | East Liberty | - - - - 8.26 - 9.17 1.11 c3.11 5.52 c9.11 c9.11 - c10.10 - - c10.41 - - - - - - - - - -
+30.8 | Greensburg | - - 3.51 - 8.58 - 10.23 1.44 3.45 6.38 9.45 9.45 - - - - 11.13 - - - - - - - - - -
+40.1 | Latrobe | - - - - 9.10 - 10.40 1.56 3.58 6.56 9.59 9.59 - - - - - - - - - - - - - - -
+52.3 | Torrance | - - - - - - 11.05 - 4.12 7.23 - - - - - - - - - - - - - - - - -
+76.4 | Johnstown | - - 4.50 9.34 9.52 10.24 12.05 2.36 4.42 8.00 10.42 10.42 - - - - 12.08 - - - - - - - - - -
+99.4 | Cresson | - - 5.35 - - - 12.55 - 5.18 8.50 - - - - - - - - - - - - - - - - -
+113.9 | Altoona ar | 5.08 5.26 6.06 10.37 10.55 11.25 1.30 3.40 5.50 9.27 11.53 11.53 12.15 12.33 12.40 t12.52 1.15 1.25 1.58 2.16 2.30 2.40 ♮2.48 d2.56 3.24 4.06 4.29
+113.9 | Altoona lv | 5.08 5.26 6.16 10.37 10.55 11.25 1.40 3.40 5.50 9.27 11.53 11.53 12.15 12.33 12.40 t12.52 1.15 1.25 1.58 2.16 2.30 2.40 ♮2.48 d2.56 3.24 4.06 4.29
+128.1 | Tyrone | - - 6.36 - 11.15 - 2.03 - 6.10 9.56 12.18 12.18 - - - - - - - - - - - - - - -
+147.7 | Huntingdon | - 6.09 7.10 - 11.41 - 2.35 - 6.37 10.23 12.43 12.43 - - - - - - - - - - - - - - -
+184.1 | Lewistown | - 6.48 8.02 - 12.19 - 3.26 4.58 7.23 11.03 1.20 1.20 - - - - - - - - - - - - - - -
+244.7 | Harrisburg ar | 7.32 8.00 9.15 1.00 1.32 1.49 5.45 6.07 8.38 12.21 2.40 2.40 2.50 2.58 3.06 t3.16 3.39 3.49 4.22 4.40 4.53 5.04 ♮5.11 d5.17 5.46 6.28 d6.51
+@section B E
+@start - 8.10a - - 2.00p 2.00p - 6.14p - - - - 3.35a - 3.35a 3.35a 4.35a - 4.35a - - 5.20a - - 5.46a 7.05a 7.05a
+0 | Harrisburg lv | . 8.10 . . 2.00 2.00 . 6.14 . . . . 3.35 . 3.35 t3.35 4.35 . 4.35 . . 5.20 . . 5.46 7.05 7.05
+27.1 | York ar | . 8.47 . . 2.43 2.43 . 6.52 . . . . 4.16 . 4.16 t4.16 5.11 . 5.11 . . 5.57 . . 6.27 7.42 7.42
+83.3 | Baltimore (Pa. Sta.) | . 10.40 . . 4.22 4.22 . 8.35 . . . . 6.00 . 6.00 t6.00 6.50 . 6.50 . . 7.40 . . d8.04 9.23 9.23
+123.4 | Washington ar | . 11.35 . . 5.10 5.10 . 9.30 . . . . 6.55 . 6.55 t6.55 7.40 . 7.40 . . 8.30 . . 8.50 10.10 10.10
+@section A E
+@start 7.39a 8.07a 9.30a 1.00p 1.42p 1.49p 6.25p 6.15p 8.48p 12.51a 2.40a 3.55a 2.50a 2.58a 3.06a 3.16a 3.50a 3.49a 4.22a 4.40a 4.53a 5.27a 5.11a 5.17a - 6.28a 6.51a
+244.7 | Harrisburg lv | 7.39 8.07 9.30 1.00 1.42 1.49 6.25 6.15 8.48 12.51 2.40 3.55 2.50 2.58 3.06 t3.16 3.50 3.49 4.22 4.40 4.53 5.27 ♮5.11 d5.17 . 6.28 d6.51
+280.0 | Lancaster | 8.13 8.41 10.07 1.45 2.17 2.30 7.05 6.50 9.28 1.33 - 4.48 - - - - - - - 5.22 - 6.00 - - . 7.07 7.36
+309.3 | Coatesville | 8.43 - - - 2.48 - 7.36 - 10.00 2.04 - 5.22 - - - - - - - - - - - - . - -
+315.3 | Downingtown | - - - - - - s7.44 - - - - 5.31 - - - - - - - - - - - - . - -
+327.9 | Paoli | 9.03 ♮9.27 10.55 2.30 3.07 3.17 7.57 7.37 10.23 - - 6.00 - - ♮4.35 - 5.10 ♮5.18 ♮5.50 d6.07 6.17 d6.49 ♮6.57 r6.38 . ♮7.53 ♮8.23
+347.0 | Philadelphia (30th St.) | . . . . . . d8.21 . d10.47 . . d6.25 . . . . d5.36 . . . . . . . . . .
+347.9 | Philadelphia (Broad St.) ar | . . . . . . 8.30 . 10.55 . . 6.30 . . . . 5.40 . . . . . . . . . .
+353.4 | North Philadelphia | d9.31 d9.53 d11.19 d2.55 d3.32 d3.41 . 8.05 11.44 2.54 d4.35 . d4.44 d5.21 d5.02 t5.15 . d5.47 d6.15 d6.34 d6.44 d7.16 ♮7.20 d7.03 . d8.21 d8.52
+381.2 | Trenton | v9.58 - - 3.27 - - . - 12.12 d3.39 - . 5.24 - 5.31 t5.47 . o6.15 6.47 o7.03 - 7.48 - - . o8.48 v9.21
+429.3 | Newark | d10.47 d11.07 d12.50 4.14 4.58 5.03 . 9.19 12.57 4.30 5.54 . 6.12 d6.51 6.21 t6.39 . 7.04 7.38 d7.48 7.59 8.34 ♮8.39 d8.15 . d9.34 v10.09
+439.3 | New York (Penna. Station) ar | 11.05 11.25 1.05 4.30 5.15 5.20 . 9.35 1.15 4.55 6.10 . 6.30 7.10 6.40 t6.55 . 7.20 7.55 8.05 8.15 8.50 8.55 8.30 . 9.50 10.25

@@ -1,0 +1,124 @@
+# Pennsylvania Railroad, Official Guide, May 1948, Tables 2, 2a (page 270), 3, 4 (page 271). Table 2 = Wabash Table 13 (wab_t013prr.csv, wab_t012.csv).
+@table t002n Chicago - Detroit
+@cols 200-44 14-4 8
+@days daily daily daily
+@start 11.30p 4.15p 9.15a
+@end a p p
+@section A C
+0 | Chicago (Un. Sta.) lv | 11.30 4.15 9.15
+7.0 | Englewood | 11.45 c4.30 9.30
+25.0 | Gary | t12.07 t4.52 t9.52
+148.0 | Fort Wayne ar | 1.59 6.36 11.41
+148.0 | Fort Wayne (Wab.) lv | 2.30 6.36 11.41
+179.6 | Butler ar | f3.14 - -
+@tz E
+197.6 | Montpelier | 4.40 - 1.28
+208.8 | Alvordton | f5.01 - -
+235.7 | Adrian | 5.45 9.03 2.08
+247.8 | Britton | f6.05 - -
+257.2 | Milan | f6.20 - -
+270.7 | Belleville | f6.45 - -
+275.5 | Romulus | f7.00 - -
+294.5 | Detroit (Fort Street) ar | 7.35 10.25 3.25
+
+@table t002s Detroit - Chicago
+@cols 1 7 201-63
+@days daily daily daily
+@start 8.05a 5.00p 11.59p
+@end p p a
+@section A E
+0 | Detroit (Fort Street) lv | 8.05 5.00 11.59
+37.3 | Milan | - - n12.45
+58.8 | Adrian | 9.14 6.07 1.12
+96.9 | Montpelier | 9.55 - 1.56
+@tz C
+146.5 | Fort Wayne ar | 9.50 6.38 1.55
+146.5 | Fort Wayne (P.R.R.) lv | 10.00 6.43 3.30
+269.5 | Gary | t11.49 t8.33 t5.40
+287.5 | Englewood | d12.10 d8.55 d6.05
+294.5 | Chicago (Un. Sta.) ar | 12.25 9.10 6.30
+
+@table t002an Cincinnati - Detroit
+@cols 201-2
+@days daily
+@start 11.40p
+@end a
+@section A E
+0 | Cincinnati lv | 11.40
+@tz C
+1 | Richmond lv | 12.30
+2 | Fort Wayne ar | 2.53
+2 | Fort Wayne (Wab.) lv | 4.14
+@tz E
+3 | Detroit ar | 8.30
+
+@table t002as Detroit - Cincinnati
+@cols 201-200
+@days daily
+@start 11.59p
+@end a
+@section A E
+0 | Detroit lv | 11.59
+@tz C
+1 | Fort Wayne (Wab.) ar | 1.55
+1 | Fort Wayne lv | 2.27
+2 | Richmond ar | 4.30
+@tz E
+3 | Cincinnati ar | 7.30
+
+@table t003s Chicago - Indianapolis - Louisville
+@cols 306 320 316 308
+@days daily daily daily z
+@name 308 The South Wind; all-coach train, seats reserved; dates in Table 11
+@start 11.00p 1.00p 9.30a 8.10a
+@end a p p p
+@section A C
+0 | Chicago (Un. Sta.) lv | 11.00 1.00 9.30 8.10
+202.0 | Indianapolis ar | 3.25 5.00 2.05 11.45
+202.0 | Indianapolis lv | 3.40 5.15 2.15 11.48
+313.1 | Louisville ar | 6.10 7.50 4.45 1.55
+
+@table t003n Louisville - Indianapolis - Chicago
+@cols 315 319 309 307
+@days daily daily z daily
+@name 309 The South Wind; all-coach train, seats reserved; dates in Table 11
+@start 8.30a 2.00p 5.00p 11.30p
+@end p p p a
+@section A C
+0 | Louisville lv | 8.30 2.00 5.00 11.30
+111.1 | Indianapolis ar | 10.40 4.18 7.03 1.50
+111.1 | Indianapolis lv | 10.50 4.30 7.05 2.00
+313.1 | Chicago (Un. Sta.) ar | 3.25 8.50 10.55 7.00
+
+@table t004w Pittsburgh - Youngstown - Chicago
+@cols 45
+@days daily
+@name 45 psi: bus between New Castle Junction and New Castle, hand baggage only (New Castle row left out)
+@start 6.00p
+@end a
+@section A E
+-1 | Pittsburgh lv | 6.00
+0 | Youngstown lv | 8.00
+36.9 | Alliance lv | 9.06
+77.9 | Orrville ar | 10.20
+77.9 | Orrville lv | 10.20
+@tz C
+258.8 | Fort Wayne ar | 1.52
+399.8 | Englewood ar | 4.45
+406.8 | Chicago (Un. Sta.) ar | 5.00
+
+@table t004e Chicago - Youngstown - Pittsburgh
+@cols 34
+@days daily
+@start 7.00p
+@end a
+@section A C
+0 | Chicago (Un. Sta.) lv | 7.00
+7.0 | Englewood lv | 7.15
+148.0 | Fort Wayne lv | 10.15
+@tz E
+344.4 | Orrville ar | 4.15
+344.4 | Orrville lv | 6.40
+385.4 | Alliance ar | 8.30
+422.3 | Youngstown ar | 9.45
+487 | Pittsburgh ar | 11.40

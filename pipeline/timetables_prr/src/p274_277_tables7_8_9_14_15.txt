@@ -1,0 +1,180 @@
+# Pennsylvania Railroad, Official Guide, May 1948, Tables 7, 8, 9 (page 274), 14 (page 276), 15 (page 277) (Brendan's images, 22 Dec 2026).
+# Table 7 east of Pittsburgh repeats Table 13; the L. & N. rows beyond Cincinnati and Table 8's N. & W. rows beyond Cincinnati are left out (those railways are not on the map yet; the times are on the scans).
+@table t007w Pittsburgh - Columbus - Cincinnati
+@cols 213 227 41 267
+@days exSat daily daily daily
+@name 213 from No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday (double dagger at Columbus and Cincinnati)
+@name 227 from No. 47, The St. Louisan (Pittsburgh Section)
+@name 41 Cincinnati Limited
+@name 267 from Nos. 37, 51 (Iron City Express, The Statesman)
+@start 1.45p 10.45p 1.37a 9.30a
+@end p a a p
+@section C E
+439.3 | Pittsburgh lv | 1.45 10.45 1.37 9.30
+482.5 | Steubenville ar | 2.55 12.06 - 10.42
+597.1 | Newark, O. | 5.25 2.45 - 1.15
+630.2 | Columbus ar | 6.10 3.35 5.45 2.00
+630.2 | Columbus lv | 6.40 4.00 5.45 2.15
+684.9 | Xenia | 7.43 5.15 x6.48 3.35
+755.1 | Cincinnati ar | 9.25 7.25 8.30 5.30
+
+@table t007e Cincinnati - Columbus - Pittsburgh
+@cols 202 206-6 222 40
+@days daily exSun daily daily
+@name 202 to No. 32, The St. Louisan
+@name 206-6 206 except Sunday to Columbus, then No. 6 daily to Pittsburgh and No. 18
+@name 222 to No. 16, Iron City Express
+@name 40 Cincinnati Limited
+@start 11.20p 9.20a 1.00p 5.15p
+@end a p p p
+@section C E
+0 | Cincinnati lv | 11.20 9.20 1.00 5.15
+70.2 | Xenia | 1.10 11.10 2.43 6.51
+124.9 | Columbus ar | 2.10 12.15 3.47 7.50
+124.9 | Columbus lv | 2.25 12.30 3.53 7.50
+158.0 | Newark, O. | 3.20 1.20 4.43 8.37
+272.6 | Steubenville | 5.45 3.57 7.22 10.43
+315.8 | Pittsburgh ar | 7.00 5.10 8.30 11.50
+
+@table t008s Chicago - Cincinnati
+@cols 200 236 208 216
+@days daily daily daily daily
+@name 200 The Southland (by Fort Wayne)
+@name 236 Cincinnati Night Express
+@name 208 The Union
+@name 216 Cincinnati Daylight Express
+@start 11.30p 9.20p 1.00p 9.30a
+@end a a p p
+@section C C
+0 | Chicago (Un. Sta.) lv | 11.30 9.20 1.00 9.30
+116.0 | Fort Wayne lv | 2.27 . . .
+116.6 | Logansport lv | . 12.15 3.20 12.10
+224.2 | Richmond lv | 4.40 3.30 5.55 3.10
+@tz E
+298.0 | Cincinnati (Un. Term.) ar | 7.30 6.30 8.35 6.15
+
+@table t008n Cincinnati - Chicago
+@cols 215 207 237 201
+@days daily daily daily daily
+@name 215 Chicago Daylight Express
+@name 207 The Union
+@name 237 Chicago Night Express
+@name 201 The Southland (by Fort Wayne)
+@start 8.50a 3.00p 10.00p 11.40p
+@end p p a a
+@section C E
+0 | Cincinnati (Un. Term.) lv | 8.50 3.00 10.00 11.40
+@tz C
+73.8 | Richmond ar | 9.48 3.40 10.58 12.30
+181.4 | Logansport ar | 12.35 6.18 2.55 .
+182.0 | Fort Wayne ar | . . . 2.53
+298.0 | Chicago (Un. Sta.) ar | 3.25 8.50 5.45 6.30
+
+@table t009n Fort Wayne - Mackinaw City
+@cols 519 537-509
+@days exSat daily
+@name 519 The Northern Arrow; from June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m.
+@name 537-509 from No. 201; beyond Grand Rapids except Sunday
+@start 5.40p 3.30a
+@end a p
+@section C E
+-150 | Cincinnati lv | 5.40 .
+@tz C
+-92 | Richmond lv | 6.30 .
+0 | Fort Wayne ar | 8.25 .
+0 | Fort Wayne lv | 8.35 3.30
+@tz E
+93 | Kalamazoo lv | 11.44 7.25
+142 | Grand Rapids ar | 12.59 8.50
+142 | Grand Rapids lv | 12.59 9.10
+240 | Cadillac ar | 4.00 12.20
+333 | Petoskey ar | 7.30 4.08
+368 | Mackinaw City ar | 8.45 5.20
+@note 519: the Traverse City cars arrive 6.30 a.m. Tue., Thu., Sat. (June 24 to Sept. 7); Harbor Springs: Petoskey 7.35, Harbor Springs 8.05 a.m. The steamer reaches Mackinac Island 9.40 a.m.
+
+@table t009s Mackinaw City - Fort Wayne
+@cols 510-506 520
+@days exSun exSat
+@name 510-506 to No. 200; Grand Rapids - Fort Wayne daily
+@name 520 The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)
+@start 8.45a 5.40p
+@end a a
+@section C E
+0 | Mackinaw City lv | 8.45 5.40
+35 | Petoskey lv | 9.55 7.05
+128 | Cadillac lv | 1.30 10.10
+226 | Grand Rapids ar | 4.50 12.59
+226 | Grand Rapids lv | 10.00 12.59
+275 | Kalamazoo ar | 11.44 f2.19
+@tz C
+368 | Fort Wayne ar | 1.23 3.35
+368 | Fort Wayne lv | . 3.40
+460 | Richmond | . 5.40
+@tz E
+534 | Cincinnati ar | . 8.35
+@note 520: leaves Harbor Springs 6.05, Petoskey ar. 6.35 p.m.; Traverse City 7.40 p.m. Tue., Thu., Sun. (June 24 to Sept. 7); Mackinac Island (steamer) 4.45 p.m. To Chicago: Fort Wayne 3.57, Chicago 6.40 a.m. (except Sunday).
+
+@table t014s Cleveland - Columbus - Cincinnati
+@cols 624
+@days daily
+@start 8.45p
+@end a
+@section C E
+0 | Cleveland (Pa. Sta.) lv | 8.45
+38.2 | Akron lv | 10.00
+62.4 | Orrville lv | 11.12
+169.7 | Columbus ar | 2.30
+294.6 | Cincinnati ar | 7.25
+
+@table t014n Cincinnati - Columbus - Cleveland
+@cols 625
+@days daily
+@start 11.20p
+@end a
+@section C E
+0 | Cincinnati lv | 11.20
+124.9 | Columbus lv | 3.05
+232.2 | Orrville ar | 6.00
+256.4 | Akron ar | 6.55
+294.6 | Cleveland (Pa. Sta.) ar | 8.30
+
+@table t015w Wilkes-Barre, Sunbury, Williamsport - Altoona, Pittsburgh
+@cols 35c 501-511 509-500
+@days daily exSun exSun
+@name 35c D.L.&W. to Sunbury (Scranton 5.40, Kingston 6.30, Sunbury 9.10 p.m.); Pennsylvania train Sunbury - Harrisburg, then No. 35
+@name 501-511 to No. 69 at Altoona; Williamsport - Altoona daily
+@name 509-500 509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75
+@start 9.24p 3.55p 8.50a
+@end p p p
+@section C E
+-60 | Wilkes-Barre lv | . . 8.50
+0 | Sunbury ar | . . 11.05
+0 | Sunbury lv | 9.24 3.55 11.25
+53 | Harrisburg ar | 10.50 . 12.50
+12 | Milton lv | . 4.24 .
+40 | Williamsport lv | . 5.40 .
+52 | Jersey Shore | . f5.55 .
+65 | Lock Haven | . 6.12 .
+90 | Bellefonte | . 7.08 .
+122 | Tyrone | . 8.10 .
+136 | Altoona ar | . 8.35 .
+
+@table t015e Altoona - Williamsport, Sunbury, Wilkes-Barre
+@cols 510-570-512 16c
+@days daily daily
+@name 510-570-512 from No. 14
+@name 16c from No. 16 at Harrisburg; Sunday leaves Harrisburg 4.00, arrives Sunbury 5.36 a.m.; D.L.&W. beyond (Sunbury 6.55, Scranton 10.45 a.m.)
+@start 8.30a 4.05a
+@end p a
+@section C E
+0 | Altoona lv | 8.30 .
+14 | Tyrone ar | 8.50 .
+46 | Bellefonte | 9.42 .
+71 | Lock Haven | 11.18 .
+84 | Jersey Shore | 11.40 .
+96 | Williamsport ar | 12.01 .
+124 | Milton ar | 3.26 .
+80 | Harrisburg lv | . 4.05
+136 | Sunbury ar | 3.47 5.52
+136 | Sunbury lv | 4.05 .
+196 | Wilkes-Barre ar | 6.14 .
