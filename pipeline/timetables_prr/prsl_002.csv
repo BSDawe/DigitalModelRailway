@@ -9,33 +9,36 @@
 #train col=c7 num=606 dir=down days="ex Sun" kind=passenger
 #train col=c8 num=609 dir=up days="ex Sun" kind=passenger
 #train col=c9 num=608 dir=down days="ex Sun" kind=passenger
-mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
-0.0,"Atlantic City, N.J.|PRR_ATLANTIC_CITY_NJ",1,E,5.25a,,,,,,,,,
-6.1,"Absecon - Pleasantville, N.J.|PRR_ABSECON_PLEASANTVILLE_NJ",0,E,5.35a,,,,,,,,,
-16.8,"Egg Harbor, N.J.|PRR_EGG_HARBOR_NJ",0,E,5.47a,,,,,,,,,
-27.9,"Hammonton, N.J.|PRR_HAMMONTON_NJ",1,E,6.01a,5.08a,4.50p,1.00p,5.38p,6.20p,4.25a,5.23a,,
-31.0,"Winslow Junction, N.J.|PRR_WINSLOW_JUNCTION_NJ",1,E,,5.15a,4.41p,f12.54p,f5.33p,f6.13p,4.32a,5.30a,5.24p,6.10a
-33.6,"Blue Anchor, N.J.|PRR_BLUE_ANCHOR_NJ",0,E,,f5.18a,f4.38p,f12.50p,5.29p,f6.08p,f4.35a,f5.33a,f5.18p,f6.14a
-34.4,"Braddock, N.J.|PRR_BRADDOCK_NJ",0,E,,f5.20a,f4.36p,f12.48p,5.27p,f6.06p,f4.37a,f5.35a,f5.16p,f6.16a
-35.6,"Cedar Brook, N.J.|PRR_CEDAR_BROOK_NJ",0,E,,f5.23a,4.33p,f12.45p,f5.24p,f6.03p,f4.40a,f5.38a,f5.13p,6.19a
-37.2,"Florence, N.J.|PRR_FLORENCE_NJ_2",0,E,,f5.26a,f4.30p,f12.42p,5.21p,f6.00p,f4.43a,f5.41a,f5.09p,f6.22a
-38.6,"Williamstown Junction, N.J.|PRR_WILLIAMSTOWN_JUNCTION_NJ",0,E,,5.29a,4.27p,12.39p,5.18p,f5.57p,f4.46a,5.44a,5.06p,6.25a
-39.5,"Penbryn, N.J.|PRR_PENBRYN_NJ",0,E,,f5.31a,f4.25p,f12.37p,5.16p,f5.55p,f4.47a,f5.46a,f5.03p,f6.27a
-40.8,"Albion, N.J.|PRR_ALBION_NJ",0,E,,f5.33a,f4.22p,f12.35p,5.14p,f5.53p,f4.50a,f5.48a,f5.00p,f6.29a
-42.1,"Pine Valley, N.J.|PRR_PINE_VALLEY_NJ",0,E,,f5.36a,f4.19p,,5.12p,f5.51p,f4.53a,f5.51a,f4.58p,f6.32a
-43.5,"Clementon, N.J.|PRR_CLEMENTON_NJ",0,E,,5.39a,4.16p,12.31p,5.09p,5.48p,4.56a,5.54a,4.55p,6.36a
-44.4,"Garden Lake, N.J.|PRR_GARDEN_LAKE_NJ",0,E,,f5.41a,f4.14p,f12.28p,5.07p,f5.45p,f4.58a,f5.56a,f4.51p,f6.38a
-44.9,"Laurel Springs, N.J.|PRR_LAUREL_SPRINGS_NJ",0,E,,5.43a,4.12p,12.27p,5.06p,5.43p,5.00a,5.58a,4.49p,6.40a
-45.6,"Stratford, N.J.|PRR_STRATFORD_NJ",0,E,,5.45a,4.10p,12.25p,5.04p,5.41p,5.02a,6.00a,4.47p,6.42a
-46.6,"Somerdale, N.J.|PRR_SOMERDALE_NJ",0,E,,f5.47a,f4.07p,f12.22p,5.01p,f5.38p,f5.04a,f6.02a,f4.44p,f6.44a
-47.7,"Magnolia, N.J.|PRR_MAGNOLIA_NJ",0,E,,5.50a,4.05p,12.20p,4.59p,5.36p,5.06a,6.05a,4.42p,6.47a
-49.2,"Barrington, N.J.|PRR_BARRINGTON_NJ",0,E,,5.54a,4.02p,12.17p,4.56p,5.32p,5.10a,6.09a,4.38p,6.51a
-50.0,"Haddon Heights, N.J.|PRR_HADDON_HEIGHTS_NJ",0,E,,5.56a,4.00p,12.15p,4.54p,5.30p,5.12a,6.11a,4.36p,6.55a
-50.6,"Orston, N.J.|PRR_ORSTON_NJ",0,E,,5.58a,3.58p,12.13p,4.52p,5.28p,5.14a,6.13a,4.33p,6.57a
-51.0,"Audubon, N.J.|PRR_AUDUBON_NJ",0,E,,6.00a,3.56p,12.11p,4.50p,5.26p,5.16a,6.15a,4.31p,6.59a
-51.8,"Oaklyn, N.J.|PRR_OAKLYN_NJ",0,E,,6.02a,3.54p,12.09p,4.48p,5.24p,5.18a,6.17a,4.29p,7.01a
-52.4,"West Collingswood, N.J.|PRR_WEST_COLLINGSWOOD_NJ",0,E,,6.04a,3.52p,12.07p,4.46p,5.22p,5.20a,6.19a,4.27p,7.03a
-53.9,"Ship Yard, N.J.|PRR_SHIP_YARD_NJ",0,E,6.34a,6.08a,3.48p,f12.04p,4.43p,f5.19p,f5.24a,6.23a,f4.24p,7.07a
-54.3,"South Camden, N.J.|PRR_SOUTH_CAMDEN_NJ",0,E,,f6.10a,f3.46p,f12.02p,f4.41p,f5.17p,f5.26a,f6.25a,f4.22p,f7.09a
-56.3,"Broadway (Camden), N.J.|PRR_BROADWAY_CAMDEN_NJ",0,E,6.39a,6.14a,3.42p,11.58a,4.38p,5.13p,5.30a,6.29a,4.18p,7.13a
-56.9,"Camden (Federal Street), N.J.|PRR_CAMDEN_FEDERAL_STREET_NJ",1,E,6.42a,6.17a,3.39p,11.55a,4.35p,5.10p,5.33a,6.32a,4.15p,7.16a
+#train col=c10 num=137 dir=up days="ex Sun" kind=passenger
+#train col=c11 num=108 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"Atlantic City, N.J.|PRR_ATLANTIC_CITY_NJ",1,E,5.25a,,,,,,,,,,6.20p,6.20a
+6.1,"Absecon - Pleasantville, N.J.|PRR_ABSECON_PLEASANTVILLE_NJ",0,E,5.35a,,,,,,,,,,6.10p,6.30a
+16.8,"Egg Harbor, N.J.|PRR_EGG_HARBOR_NJ",0,E,5.47a,,,,,,,,,,5.59p,6.42a
+21.7,"Elwood, N.J.|PRR_ELWOOD_NJ",0,E,,,,,,,,,,,f5.50p,
+27.9,"Hammonton, N.J.|PRR_HAMMONTON_NJ",1,E,6.01a,5.08a,4.50p,1.00p,5.38p,6.20p,4.25a,5.23a,,,5.45p,6.54a
+31.0,"Winslow Junction, N.J.|PRR_WINSLOW_JUNCTION_NJ",1,E,,5.15a,4.41p,f12.54p,f5.33p,f6.13p,4.32a,5.30a,5.24p,6.10a,,
+33.6,"Blue Anchor, N.J.|PRR_BLUE_ANCHOR_NJ",0,E,,f5.18a,f4.38p,f12.50p,5.29p,f6.08p,f4.35a,f5.33a,f5.18p,f6.14a,,
+34.4,"Braddock, N.J.|PRR_BRADDOCK_NJ",0,E,,f5.20a,f4.36p,f12.48p,5.27p,f6.06p,f4.37a,f5.35a,f5.16p,f6.16a,,
+35.6,"Cedar Brook, N.J.|PRR_CEDAR_BROOK_NJ",0,E,,f5.23a,4.33p,f12.45p,f5.24p,f6.03p,f4.40a,f5.38a,f5.13p,6.19a,,
+37.2,"Florence, N.J.|PRR_FLORENCE_NJ_2",0,E,,f5.26a,f4.30p,f12.42p,5.21p,f6.00p,f4.43a,f5.41a,f5.09p,f6.22a,,
+38.6,"Williamstown Junction, N.J.|PRR_WILLIAMSTOWN_JUNCTION_NJ",0,E,,5.29a,4.27p,12.39p,5.18p,f5.57p,f4.46a,5.44a,5.06p,6.25a,,
+39.5,"Penbryn, N.J.|PRR_PENBRYN_NJ",0,E,,f5.31a,f4.25p,f12.37p,5.16p,f5.55p,f4.47a,f5.46a,f5.03p,f6.27a,,
+40.8,"Albion, N.J.|PRR_ALBION_NJ",0,E,,f5.33a,f4.22p,f12.35p,5.14p,f5.53p,f4.50a,f5.48a,f5.00p,f6.29a,,
+42.1,"Pine Valley, N.J.|PRR_PINE_VALLEY_NJ",0,E,,f5.36a,f4.19p,,5.12p,f5.51p,f4.53a,f5.51a,f4.58p,f6.32a,,
+43.5,"Clementon, N.J.|PRR_CLEMENTON_NJ",0,E,,5.39a,4.16p,12.31p,5.09p,5.48p,4.56a,5.54a,4.55p,6.36a,,
+44.4,"Garden Lake, N.J.|PRR_GARDEN_LAKE_NJ",0,E,,f5.41a,f4.14p,f12.28p,5.07p,f5.45p,f4.58a,f5.56a,f4.51p,f6.38a,,
+44.9,"Laurel Springs, N.J.|PRR_LAUREL_SPRINGS_NJ",0,E,,5.43a,4.12p,12.27p,5.06p,5.43p,5.00a,5.58a,4.49p,6.40a,,
+45.6,"Stratford, N.J.|PRR_STRATFORD_NJ",0,E,,5.45a,4.10p,12.25p,5.04p,5.41p,5.02a,6.00a,4.47p,6.42a,,
+46.6,"Somerdale, N.J.|PRR_SOMERDALE_NJ",0,E,,f5.47a,f4.07p,f12.22p,5.01p,f5.38p,f5.04a,f6.02a,f4.44p,f6.44a,,
+47.7,"Magnolia, N.J.|PRR_MAGNOLIA_NJ",0,E,,5.50a,4.05p,12.20p,4.59p,5.36p,5.06a,6.05a,4.42p,6.47a,,
+49.2,"Barrington, N.J.|PRR_BARRINGTON_NJ",0,E,,5.54a,4.02p,12.17p,4.56p,5.32p,5.10a,6.09a,4.38p,6.51a,,
+50.0,"Haddon Heights, N.J.|PRR_HADDON_HEIGHTS_NJ",0,E,,5.56a,4.00p,12.15p,4.54p,5.30p,5.12a,6.11a,4.36p,6.55a,,
+50.6,"Orston, N.J.|PRR_ORSTON_NJ",0,E,,5.58a,3.58p,12.13p,4.52p,5.28p,5.14a,6.13a,4.33p,6.57a,,
+51.0,"Audubon, N.J.|PRR_AUDUBON_NJ",0,E,,6.00a,3.56p,12.11p,4.50p,5.26p,5.16a,6.15a,4.31p,6.59a,,
+51.8,"Oaklyn, N.J.|PRR_OAKLYN_NJ",0,E,,6.02a,3.54p,12.09p,4.48p,5.24p,5.18a,6.17a,4.29p,7.01a,,
+52.4,"West Collingswood, N.J.|PRR_WEST_COLLINGSWOOD_NJ",0,E,,6.04a,3.52p,12.07p,4.46p,5.22p,5.20a,6.19a,4.27p,7.03a,,
+53.9,"Ship Yard, N.J.|PRR_SHIP_YARD_NJ",0,E,6.34a,6.08a,3.48p,f12.04p,4.43p,f5.19p,f5.24a,6.23a,f4.24p,7.07a,,
+54.3,"South Camden, N.J.|PRR_SOUTH_CAMDEN_NJ",0,E,,f6.10a,f3.46p,f12.02p,f4.41p,f5.17p,f5.26a,f6.25a,f4.22p,f7.09a,,
+56.3,"Broadway (Camden), N.J.|PRR_BROADWAY_CAMDEN_NJ",0,E,6.39a,6.14a,3.42p,11.58a,4.38p,5.13p,5.30a,6.29a,4.18p,7.13a,5.11p,7.29a
+56.9,"Camden (Federal Street), N.J.|PRR_CAMDEN_FEDERAL_STREET_NJ",1,E,6.42a,6.17a,3.39p,11.55a,4.35p,5.10p,5.33a,6.32a,4.15p,7.16a,5.08p,7.32a

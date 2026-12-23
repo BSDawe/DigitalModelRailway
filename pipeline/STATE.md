@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 480). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 481). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -444,6 +444,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 481: junction stations moved off the branches (Frankford Junction and eight others); expresses no longer dip to 30th Street.
 - 480: the Pennsylvania corrected: expresses from New York, 30th Street's two levels, main-line routing, Buffalo Central Terminal, Millville electric.
 - 479: the Maine trains of page 284 (nh_t284e / w, bm_t284e / w / p / pe): The East Wind, Bar Harbor Express, Down Easter.
 - 478: the Long Island Rail Road (22 lines, 1,351 trains; lirr_build), the Princeton shuttle, 585 / 586 joined to the Lackawanna.
@@ -529,7 +530,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 389: NYC electric-zone trains as EMUs; the same train in several NYC tables drawn once (St. Louis 12 / 212).
 - 388: train origins and destinations always shown as the city (Brendan).
 - 387: NYC fixes (Brendan): limiteds run through Buffalo, Montreal-train duplicates out, Cleveland by the Union Terminal approach, MC main line not the Air Line, IC trackage rights Kensington - Kankakee, no Troy detour, no IT bridge at St. Louis.
-- 386: the New York Central system in the United States (nyc_build: 62 lines from the full Official Guide tables, Big Four, MC, B&A, P&E, P&LE; West Shore ferries as boats; Harlem and Cleveland electric zones; TH&B Terrace Station times).
 
 ## After each version
 

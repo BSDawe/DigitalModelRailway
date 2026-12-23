@@ -1,21 +1,40 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 94 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=40 dir=down days="daily" kind=passenger name="Cincinnati Limited"
-mile,station,principal,tz,c0
-0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.15p
-4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.25p
-9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,5.35p
-22.7,"Miamiville, Ohio|PRR_MIAMIVILLE_OH",0,E,
-34.7,"King's Mills, Ohio|PRR_KINGS_MILLS_OH",0,E,
-41.7,"Morrow, Ohio|PRR_MORROW_OH",0,E,
-70.2,"Xenia, Ohio|PRR_XENIA_OH",1,E,6.51p
-124.9,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,7.50p
-158.0,"Newark (Granville), Ohio|PRR_NEWARK_GRANVILLE_OH",1,E,8.37p
-272.6,"Steubenville, W. Va.|PRR_STEUBENVILLE_WV",1,E,10.43p
-315.8,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.50p
-342.5,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,
-429.7,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,2.30a
-560.5,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,4.53a
-643.7,"Paoli, Pa.|PRR_PAOLI_PA",1,E,6.17a
-664.1,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,6.44a
-740.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.59a
-750.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,8.15a
+#train col=c1 num=41 dir=up days="daily" kind=passenger name="Cincinnati Limited"
+#train col=c2 num=227 dir=up days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
+#train col=c3 num=267 dir=up days="daily" kind=passenger name="from Nos. 37, 51 (Iron City Express, The Statesman)"
+#train col=c4 num=202 dir=down days="daily" kind=passenger name="to No. 32, The St. Louisan"
+#train col=c5 num=222 dir=down days="daily" kind=passenger name="to No. 16, Iron City Express"
+#train col=c6 num=213 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="from No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday (double dagger at Columbus and Cincinnati)"
+#train col=c7 num=206 dir=down days="ex Sun" kind=passenger name="206 except Sunday to Columbus, then No. 6 daily to Pittsburgh and No. 18"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.15p,8.30a,7.25a,5.30p,11.20p,1.00p,9.25p,9.20a
+4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.25p,8.19a,7.14a,5.19p,11.30p,1.10p,9.13p,9.30a
+9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,5.35p,8.10a,7.02a,5.10p,11.40p,1.20p,9.04p,9.40a
+18.5,"Terrace Park, Ohio|PRR_TERRACE_PARK_OH",0,E,,7.53a,,,,,,
+19.3,"Milford, Ohio|PRR_MILFORD_OH",0,E,,,6.45a,4.55p,,,,9.56a
+22.7,"Miamiville, Ohio|PRR_MIAMIVILLE_OH",0,E,,,6.31a,,,1.40p,,
+28.2,"Loveland, Ohio|PRR_LOVELAND_OH",0,E,,,6.18a,4.35p,,,,10.10a
+34.7,"King's Mills, Ohio|PRR_KINGS_MILLS_OH",0,E,,7.30a,,,,,,10.21a
+41.7,"Morrow, Ohio|PRR_MORROW_OH",1,E,,,5.55a,4.10p,,,8.17p,10.34a
+70.2,"Xenia, Ohio|PRR_XENIA_OH",1,E,6.51p,6.48a,5.15a,3.35p,1.10a,2.43p,7.43p,11.10a
+88.9,"South Charleston, Ohio|PRR_SOUTH_CHARLESTON_OH",0,E,,,,3.10p,,,f7.21p,11.33a
+99.8,"London, Ohio|PRR_LONDON_OH",0,E,,,,2.55p,,f3.17p,f7.09p,11.47a
+124.9,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,7.50p,5.45a,ar 3.35a / lv 4.00a,ar 2.00p / lv 2.15p,ar 2.10a / lv 2.25a,ar 3.47p / lv 3.53p,ar 6.40p / lv 6.49p,12.15p
+158.0,"Newark (Granville), Ohio|PRR_NEWARK_GRANVILLE_OH",1,E,8.37p,,2.45a,1.15p,3.20a,4.43p,,
+179.7,"Trinway, Ohio|PRR_TRINWAY_OH",0,E,,,,12.43p,,5.08p,,
+193.4,"Coshocton, Ohio|PRR_COSHOCTON_OH",1,E,,,1.50a,12.26p,,5.28p,,
+207.7,"Newcomerstown, Ohio|PRR_NEWCOMERSTOWN_OH",0,E,,,,12.08p,,5.47p,,
+225.3,"Dennison (Uhrichsville), Ohio|PRR_DENNISON_UHRICHSVILLE_OH",0,E,,,1.10a,11.47a,4.38a,6.13p,,
+240.7,"Scio, Ohio|PRR_SCIO_OH",0,E,,,,,,6.32p,,
+245.9,"Jewett, Ohio|PRR_JEWETT_OH",0,E,,,,11.18a,,,,
+272.6,"Steubenville, W. Va.|PRR_STEUBENVILLE_WV",1,E,10.43p,,12.06a,10.42a,5.45a,7.22p,,
+315.8,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.50p,1.37a,10.45p,9.30a,7.00a,8.30p,,
+342.5,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,,,,,,,,
+429.7,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,2.30a,11.06p,,,,,,
+560.5,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,4.53a,8.40p,,,,,,
+595.8,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,,8.05p,,,,,,
+643.7,"Paoli, Pa.|PRR_PAOLI_PA",1,E,6.17a,7.22p,,,,,,
+664.1,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,6.44a,6.55p,,,,,,
+740.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.59a,5.40p,,,,,,
+750.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,8.15a,5.25p,,,,,,

@@ -259,6 +259,19 @@ if LOW30 in INFO:
         if any(x['s'] in _C for x in r['M']):
             for x in r['M']:
                 if x['s'] == LOW30: x['s'] = UP30
+# ------------------------------------------------ passed places that are off the train's way (Penna. Station for a train into Exchange Place), and Chestnut Hill trains at North Philadelphia, on their own platforms round the curve
+_NP = 'NH_NORTH_PHILADELPHIA_PA'
+if _NP in INFO:
+    _n = NODES[TREE.query(fwd(-75.1564, 39.9983))[1]]; INFO[_NP + '~U'] = dict(INFO[_NP], node=_n, p=tuple(round(x, 6) for x in inv(*_n)))
+for r in RUN:
+    i = 1
+    while i < len(r['M']) - 1:
+        a, b, c = r['M'][i - 1:i + 2]
+        if b['a'] is None and dist(a['s'], b['s']) + dist(b['s'], c['s']) - dist(a['s'], c['s']) > 3: r['M'].pop(i); LOG.append(f"{r['num']}: passes {b['s']} no more, off its way")
+        else: i += 1
+    if any(x['s'] == 'PRR_WESTMORELAND_PA' for x in r['M']):
+        for x in r['M']:
+            if x['s'] == _NP: x['s'] = _NP + '~U'
 # ------------------------------------------------ lines
 SUB = {'022p', '023', '026m', '026p', '069', '071', '077', '094', '095'}          # electric suburban tables: motor trains
 ELEC = {'020', '022p', '022', '022j', '023', '026m', '026p', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
@@ -342,6 +355,8 @@ for b, R in PL.items():
         if a and c and a != c: PM.setdefault((a, c), abs(m2 - m1)); PM.setdefault((c, a), abs(m2 - m1))
 for (a, c), v in list(PM.items()):
     if LOW30 in (a, c): PM.setdefault((UP30 if a == LOW30 else a, UP30 if c == LOW30 else c), v)
+for (a, c), v in list(PM.items()):
+    if 'NH_NORTH_PHILADELPHIA_PA' in (a, c): PM.setdefault(tuple(q + '~U' if q == 'NH_NORTH_PHILADELPHIA_PA' else q for q in (a, c)), v)
 BIG = (set(PT) - {'Bowie', 'Woodbine Junction', 'Allen Lane', 'Monmouth Junction', 'Frankford Junction', 'Philadelphia (Broad St. Suburban Station)', 'Princeton Junction', 'Trenton (Clinton St.)', 'Broadway (Camden)', 'Broadway (Gary)', 'Northumberland'}) | set('''Haddonfield Hammonton Newfield Vineland Woodbury Pottstown Phoenixville Norristown_(Bridgeport) Coatesville Downingtown Carlisle Chambersburg Hanover Montandon Lock_Haven Renovo Kane Warren Corry Olean Titusville Mayville_(Chautauqua_Lake)
     Canton Youngstown Akron Ravenna Mansfield Lima Massillon Orrville Mt._Vernon Steubenville Coshocton Newark,_O._(Granville) Xenia Richmond Terre_Haute Effingham Vandalia Logansport Marion Kokomo Anderson Hamilton Seymour Columbus,_Ind. Grand_Rapids Petoskey Reed_City Sturgis Bradford Piqua Kittanning Freeport
     Monongahela Dover Elkton Aberdeen Havre_de_Grace Pocomoke Exmore Easton Snow_Hill Newark_(Delaware) Freeport Rochester Beaver_Falls Greencastle Elmira Watkins_Glen Penn_Yan Bellefonte Lewisburg Milesburg Ocean_City_(10th_Street) Tuckahoe Winslow_Junction Glassboro'''.split())

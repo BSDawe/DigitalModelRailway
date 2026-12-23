@@ -4,9 +4,9 @@
 mile,station,principal,tz,c0,c1
 0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.05a,10.35p
 25.8,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,,10.01p
-47.6,"New Castle Junction, Pa.|PRR_NEW_CASTLE_JUNCTION_PA",0,E,6.09a,9.30p
-65.2,"Youngstown, Ohio|PRR_YOUNGSTOWN_OH",1,E,6.40a,9.03p
-74.7,"Niles, Ohio|PRR_NILES_OH",0,E,7.01a,8.44p
+47.6,"New Castle Junction, Ohio|PRR_NEW_CASTLE_JUNCTION_OH",0,E,6.09a,9.30p
+65.2,"Youngstown, Ohio|PRR_YOUNGSTOWN_OH_2",1,E,6.40a,9.03p
+74.7,"Niles, Ohio|PRR_NILES_OH_2",0,E,7.01a,8.44p
 100.8,"Ravenna, Ohio|PRR_RAVENNA_OH",1,E,f7.35a,8.12p
 120.5,"Cuyahoga Falls, Ohio|PRR_CUYAHOGA_FALLS_OH",0,E,8.06a,7.45p
 125.5,"Akron, Ohio|PRR_AKRON_OH",1,E,8.20a,7.35p

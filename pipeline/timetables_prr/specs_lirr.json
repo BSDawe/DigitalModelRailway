@@ -805,8 +805,8 @@
 "PRR_BRISTOL_PA": {
 "name": "Bristol, Pa.",
 "p": [
--74.856304,
-40.10417
+-74.857357,
+40.103624
 ]
 },
 "PRR_CORNWELLS_HEIGHTS_PA": {
@@ -826,36 +826,36 @@
 "PRR_HOLMESBURG_JUNCTION_PA": {
 "name": "Holmesburg Junction, Pa.",
 "p": [
--75.023186,
-40.033035
+-75.023909,
+40.032586
 ]
 },
 "PRR_TACONY_PA": {
 "name": "Tacony, Pa.",
 "p": [
--75.039629,
-40.022873
+-75.040381,
+40.02244
 ]
 },
 "PRR_BRIDESBURG_PA": {
 "name": "Bridesburg, Pa.",
 "p": [
--75.070914,
-40.010456
+-75.072201,
+40.010144
 ]
 },
 "PRR_FRANKFORD_PA": {
 "name": "Frankford, Pa.",
 "p": [
--75.084415,
-40.007149
+-75.085023,
+40.00699
 ]
 },
 "PRR_FRANKFORD_JUNCTION_PA": {
 "name": "Frankford Junction, Pa.",
 "p": [
--75.089759,
-39.999688
+-75.099026,
+40.001586
 ]
 },
 "PRR_PHILADELPHIA_SUBURBAN_STATION_PA": {
@@ -875,15 +875,15 @@
 "PRR_NORTH_PENN_PA": {
 "name": "North Penn, Pa.",
 "p": [
--75.133351,
-40.005073
+-75.136609,
+40.004097
 ]
 },
 "PRR_WISSINOMING_PA": {
 "name": "Wissinoming, Pa.",
 "p": [
--75.057326,
-40.014091
+-75.058054,
+40.013824
 ]
 },
 "PRR_ANDALUSIA_PA": {
@@ -903,8 +903,8 @@
 "PRR_CROYDON_PA": {
 "name": "Croydon, Pa.",
 "p": [
--74.907041,
-40.0935
+-74.908164,
+40.093339
 ]
 },
 "PRR_EDGELY_PA": {
@@ -917,8 +917,8 @@
 "PRR_TULLYTOWN_PA": {
 "name": "Tullytown, Pa.",
 "p": [
--74.816402,
-40.140789
+-74.817233,
+40.140046
 ]
 },
 "PRR_WARREN_STREET_NJ": {
@@ -1295,57 +1295,57 @@
 "PRR_PALMYRA_NJ": {
 "name": "Palmyra, N.J.",
 "p": [
--75.020451,
-40.00465
+-75.017057,
+40.006644
 ]
 },
 "PRR_RIVERTON_NJ": {
 "name": "Riverton, N.J.",
 "p": [
--75.01229,
-40.009441
+-75.007838,
+40.012049
 ]
 },
 "PRR_CAMBRIDGE_NJ": {
 "name": "Cambridge, N.J.",
 "p": [
--74.971318,
-40.033165
+-74.968012,
+40.034774
 ]
 },
 "PRR_RIVERSIDE_NJ": {
 "name": "Riverside, N.J.",
 "p": [
--74.958275,
-40.039606
+-74.956355,
+40.040904
 ]
 },
 "PRR_DELANCO_NJ": {
 "name": "Delanco, N.J.",
 "p": [
--74.951997,
-40.046243
+-74.950761,
+40.047703
 ]
 },
 "PRR_PERKINS_NJ": {
 "name": "Perkins, N.J.",
 "p": [
--74.931539,
-40.0563
+-74.930403,
+40.056634
 ]
 },
 "PRR_BEVERLY_NJ": {
 "name": "Beverly, N.J.",
 "p": [
--74.914001,
-40.061471
+-74.912784,
+40.061844
 ]
 },
 "PRR_EDGEWATER_PARK_NJ": {
 "name": "Edgewater Park, N.J.",
 "p": [
--74.898566,
-40.06601
+-74.897643,
+40.066284
 ]
 },
 "PRR_BURLINGTON_NJ": {
@@ -1407,43 +1407,43 @@
 "PRR_JAMESBURG_NJ": {
 "name": "Jamesburg, N.J.",
 "p": [
--74.439884,
-40.352057
+-74.444351,
+40.355587
 ]
 },
 "PRR_OLD_BRIDGE_NJ": {
 "name": "Old Bridge, N.J.",
 "p": [
--74.369354,
-40.41169
+-74.36866,
+40.412418
 ]
 },
 "PRR_EAST_SPOTSWOOD_NJ": {
 "name": "East Spotswood, N.J.",
 "p": [
--74.380085,
-40.402104
+-74.378756,
+40.40318
 ]
 },
 "PRR_SPOTSWOOD_NJ": {
 "name": "Spotswood, N.J.",
 "p": [
--74.397486,
-40.388522
+-74.395137,
+40.390004
 ]
 },
 "PRR_OUTCALT_NJ": {
 "name": "Outcalt, N.J.",
 "p": [
--74.410516,
-40.382202
+-74.407703,
+40.383401
 ]
 },
 "PRR_HELMETTA_NJ": {
 "name": "Helmetta, N.J.",
 "p": [
--74.430869,
-40.372194
+-74.426965,
+40.375218
 ]
 },
 "PRR_MATAWAN_NJ": {
@@ -1533,50 +1533,50 @@
 "PRR_BRADLEY_BEACH_NJ": {
 "name": "Bradley Beach, N.J.",
 "p": [
--74.019542,
-40.201997
+-74.019176,
+40.20302
 ]
 },
 "PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ": {
 "name": "Avon-by-the-Sea (Neptune City), N.J.",
 "p": [
--74.024662,
-40.187837
+-74.023889,
+40.189975
 ]
 },
 "PRR_BELMAR_NJ": {
 "name": "Belmar, N.J.",
 "p": [
--74.029069,
-40.175643
+-74.027833,
+40.179062
 ]
 },
 "PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ": {
 "name": "Spring Lake - Spring Lake Heights, N.J.",
 "p": [
--74.037369,
-40.142057
+-74.035958,
+40.148312
 ]
 },
 "PRR_SEA_GIRT_NJ": {
 "name": "Sea Girt, N.J.",
 "p": [
--74.052438,
-40.126848
+-74.043416,
+40.128775
 ]
 },
 "PRR_MANASQUAN_NJ": {
 "name": "Manasquan, N.J.",
 "p": [
--74.04595,
-40.12387
+-74.048316,
+40.119308
 ]
 },
 "PRR_POINT_PLEASANT_NJ": {
 "name": "Point Pleasant, N.J.",
 "p": [
--74.048353,
-40.09421
+-74.048106,
+40.092392
 ]
 },
 "PRR_BAY_HEAD_JUNCTION_NJ": {
@@ -1589,8 +1589,8 @@
 "PRR_ENGLISHTOWN_NJ": {
 "name": "Englishtown, N.J.",
 "p": [
--74.352463,
-40.287779
+-74.354722,
+40.288848
 ]
 },
 "PRR_FREEHOLD_NJ": {
@@ -1603,22 +1603,22 @@
 "PRR_FARMINGDALE_NJ": {
 "name": "Farmingdale, N.J.",
 "p": [
--74.18129,
-40.202805
+-74.169436,
+40.191276
 ]
 },
 "PRR_ALLENWOOD_NJ": {
 "name": "Allenwood, N.J.",
 "p": [
--74.11259,
-40.149224
+-74.101656,
+40.142632
 ]
 },
 "PRR_MANASQUAN_P_R_R_NJ": {
 "name": "Manasquan (P.R.R.), N.J.",
 "p": [
--74.063181,
-40.129364
+-74.052438,
+40.126848
 ]
 },
 "PRR_WESTMORELAND_PA": {
@@ -6769,50 +6769,50 @@
 "PRR_PLAIN_CITY_OH": {
 "name": "Plain City, Ohio",
 "p": [
--83.271402,
-40.107339
+-83.268711,
+40.106419
 ]
 },
 "PRR_MILFORD_CENTRE_OH": {
 "name": "Milford Centre, Ohio",
 "p": [
--83.443207,
-40.177931
+-83.437693,
+40.176633
 ]
 },
 "PRR_URBANA_OH": {
 "name": "Urbana, Ohio",
 "p": [
--83.769995,
-40.106673
+-83.7603,
+40.108892
 ]
 },
 "PRR_ST_PARIS_OH": {
 "name": "St. Paris, Ohio",
 "p": [
--83.971123,
-40.125118
+-83.95909,
+40.12454
 ]
 },
 "PRR_PIQUA_OH": {
 "name": "Piqua, Ohio",
 "p": [
--84.256466,
-40.14565
+-84.241446,
+40.146663
 ]
 },
 "PRR_COVINGTON_OH": {
 "name": "Covington, Ohio",
 "p": [
--84.370914,
-40.121721
+-84.354087,
+40.122436
 ]
 },
 "PRR_BRADFORD_OH": {
 "name": "Bradford, Ohio",
 "p": [
--84.445723,
-40.134388
+-84.428503,
+40.131229
 ]
 },
 "PRR_GETTYSBURG_OH": {
@@ -6825,15 +6825,15 @@
 "PRR_GREENVILLE_OH": {
 "name": "Greenville, Ohio",
 "p": [
--84.634515,
-40.095897
+-84.630567,
+40.095523
 ]
 },
 "PRR_NEW_MADISON_OH": {
 "name": "New Madison, Ohio",
 "p": [
--84.718882,
-39.964701
+-84.713889,
+39.96756
 ]
 },
 "PRR_WOODS_RUN_PA": {
@@ -7112,8 +7112,8 @@
 "PRR_ATWATER_OH": {
 "name": "Atwater, Ohio",
 "p": [
--81.164156,
-41.024813
+-81.163783,
+41.024103
 ]
 },
 "PRR_ROOTSTOWN_OH": {
@@ -7126,8 +7126,8 @@
 "PRR_RAVENNA_OH": {
 "name": "Ravenna, Ohio",
 "p": [
--81.239591,
-41.149802
+-81.248341,
+41.147635
 ]
 },
 "PRR_BRADYS_LAKE_OH": {
@@ -7147,43 +7147,43 @@
 "PRR_HUDSON_OH": {
 "name": "Hudson, Ohio",
 "p": [
--81.445887,
-41.237377
+-81.440478,
+41.237711
 ]
 },
 "PRR_HIGHLAND_SPRINGS_OH": {
 "name": "Highland Springs, Ohio",
 "p": [
--81.464182,
-41.255881
+-81.464441,
+41.256219
 ]
 },
 "PRR_MACEDONIA_OH": {
 "name": "Macedonia, Ohio",
 "p": [
--81.505634,
-41.30761
+-81.506533,
+41.3087
 ]
 },
 "PRR_BEDFORD_OH": {
 "name": "Bedford, Ohio",
 "p": [
--81.533638,
-41.383064
+-81.534222,
+41.384209
 ]
 },
 "PRR_HARVARD_AVENUE_CLEVELAND_OH": {
 "name": "Harvard Avenue (Cleveland), Ohio",
 "p": [
--81.627446,
-41.449371
+-81.627771,
+41.450622
 ]
 },
 "PRR_WOODLAND_AVENUE_CLEVELAND_OH": {
 "name": "Woodland Avenue (Cleveland), Ohio",
 "p": [
--81.627718,
-41.482335
+-81.627903,
+41.482639
 ]
 },
 "PRR_EUCLID_AVENUE_CLEVELAND_OH": {
@@ -7224,22 +7224,57 @@
 "PRR_NILES_OH": {
 "name": "Niles, Ohio",
 "p": [
--80.754734,
-41.172725
+-80.761348,
+41.176651
 ]
 },
 "PRR_NEWTON_FALLS_OH": {
 "name": "Newton Falls, Ohio",
 "p": [
--80.964298,
-41.189916
+-80.970546,
+41.19063
+]
+},
+"PRR_NEW_CASTLE_JUNCTION_OH": {
+"name": "New Castle Junction, Ohio",
+"p": [
+-80.497188,
+40.840317
+]
+},
+"PRR_LOWELLVILLE_OH_2": {
+"name": "Lowellville, Ohio",
+"p": [
+-80.646526,
+40.876903
+]
+},
+"PRR_YOUNGSTOWN_OH_2": {
+"name": "Youngstown, Ohio",
+"p": [
+-80.792311,
+40.864037
+]
+},
+"PRR_NILES_OH_2": {
+"name": "Niles, Ohio",
+"p": [
+-80.939747,
+40.924632
+]
+},
+"PRR_NEWTON_FALLS_OH_2": {
+"name": "Newton Falls, Ohio",
+"p": [
+-81.12759,
+40.956302
 ]
 },
 "PRR_CUYAHOGA_FALLS_OH": {
 "name": "Cuyahoga Falls, Ohio",
 "p": [
--81.48098,
-41.132838
+-81.4805,
+41.135053
 ]
 },
 "PRR_AKRON_OH": {
@@ -7560,22 +7595,22 @@
 "PRR_MORROW_OH": {
 "name": "Morrow, Ohio",
 "p": [
--84.11855,
-39.350594
+-84.131799,
+39.354412
 ]
 },
 "PRR_KINGS_MILLS_OH": {
 "name": "King's Mills, Ohio",
 "p": [
--84.235802,
-39.355704
+-84.242572,
+39.351274
 ]
 },
 "PRR_LOVELAND_OH": {
 "name": "Loveland, Ohio",
 "p": [
--84.257233,
-39.270422
+-84.258419,
+39.268022
 ]
 },
 "PRR_MIAMIVILLE_OH": {
@@ -8316,64 +8351,64 @@
 "PRR_UNION_CITY_IN": {
 "name": "Union City, Ind.",
 "p": [
--84.830442,
-40.19826
+-84.828861,
+40.197707
 ]
 },
 "PRR_RED_KEY_IN": {
 "name": "Red Key, Ind.",
 "p": [
--85.17474,
-40.358861
+-85.144292,
+40.344717
 ]
 },
 "PRR_DUNKIRK_IN": {
 "name": "Dunkirk, Ind.",
 "p": [
--85.23152,
-40.385148
+-85.202488,
+40.37173
 ]
 },
 "PRR_HARTFORD_CITY_IN": {
 "name": "Hartford City, Ind.",
 "p": [
--85.391825,
-40.457563
+-85.362547,
+40.445308
 ]
 },
 "PRR_UPLAND_IN": {
 "name": "Upland, Ind.",
 "p": [
--85.52342,
-40.473955
+-85.491549,
+40.473839
 ]
 },
 "PRR_GAS_CITY_IN": {
 "name": "Gas City, Ind.",
 "p": [
--85.621817,
-40.510934
+-85.620225,
+40.487203
 ]
 },
 "PRR_MARION_IN": {
 "name": "Marion, Ind.",
 "p": [
--85.69054,
-40.557598
+-85.660118,
+40.551484
 ]
 },
 "PRR_CONVERSE_IN": {
 "name": "Converse, Ind.",
 "p": [
--85.902662,
-40.59049
+-85.875254,
+40.581151
 ]
 },
 "PRR_BUNKER_HILL_IN": {
 "name": "Bunker Hill, Ind.",
 "p": [
--86.163482,
-40.682714
+-86.15157,
+40.678501
 ]
 },
 "PRR_LOGANSPORT_IN": {
@@ -8806,50 +8841,50 @@
 "PRR_DUNBARTON_NJ": {
 "name": "Dunbarton, N.J.",
 "p": [
--74.872436,
-39.745508
+-74.873068,
+39.746345
 ]
 },
 "PRR_FISHER_NJ": {
 "name": "Fisher, N.J.",
 "p": [
--74.86627,
-39.737341
+-74.866935,
+39.738215
 ]
 },
 "PRR_CHESILHURST_NJ": {
 "name": "Chesilhurst, N.J.",
 "p": [
--74.858817,
-39.727405
+-74.859606,
+39.728434
 ]
 },
 "PRR_WATERFORD_NJ": {
 "name": "Waterford, N.J.",
 "p": [
--74.851791,
-39.718093
+-74.852715,
+39.719418
 ]
 },
 "PRR_ANCORA_NJ": {
 "name": "Ancora, N.J.",
 "p": [
--74.846646,
-39.68842
+-74.844818,
+39.691197
 ]
 },
 "PRR_WINSLOW_JUNCTION_NJ": {
 "name": "Winslow Junction, N.J.",
 "p": [
--74.842288,
-39.658881
+-74.841868,
+39.661
 ]
 },
 "PRR_HAMMONTON_NJ": {
 "name": "Hammonton, N.J.",
 "p": [
--74.804719,
-39.635278
+-74.800267,
+39.63218
 ]
 },
 "PRR_ELWOOD_NJ": {
@@ -9177,15 +9212,15 @@
 "PRR_PENBRYN_NJ": {
 "name": "Penbryn, N.J.",
 "p": [
--74.940484,
-39.7614
+-74.941175,
+39.762255
 ]
 },
 "PRR_WILLIAMSTOWN_JUNCTION_NJ": {
 "name": "Williamstown Junction, N.J.",
 "p": [
--74.931228,
-39.749923
+-74.931819,
+39.750653
 ]
 },
 "PRR_FLORENCE_NJ_2": {
@@ -9205,8 +9240,8 @@
 "PRR_BRADDOCK_NJ": {
 "name": "Braddock, N.J.",
 "p": [
--74.886789,
-39.696235
+-74.887493,
+39.697259
 ]
 },
 "PRR_BLUE_ANCHOR_NJ": {
@@ -9422,50 +9457,50 @@
 "PRR_GLASSBORO_NJ": {
 "name": "Glassboro, N.J.",
 "p": [
--75.110814,
-39.701945
+-75.122199,
+39.705532
 ]
 },
 "PRR_AURA_NJ": {
 "name": "Aura, N.J.",
 "p": [
--75.134063,
-39.679486
+-75.136606,
+39.674771
 ]
 },
 "PRR_MONROEVILLE_NJ": {
 "name": "Monroeville, N.J.",
 "p": [
--75.155733,
-39.639169
+-75.157349,
+39.635168
 ]
 },
 "PRR_ELMER_NJ": {
 "name": "Elmer, N.J.",
 "p": [
--75.166474,
-39.604257
+-75.16757,
+39.600571
 ]
 },
 "PRR_PALATINE_NJ": {
 "name": "Palatine, N.J.",
 "p": [
--75.177509,
-39.565666
+-75.178263,
+39.563034
 ]
 },
 "PRR_HUSTED_NJ": {
 "name": "Husted, N.J.",
 "p": [
--75.184719,
-39.540144
+-75.185418,
+39.537644
 ]
 },
 "PRR_FINLEY_NJ": {
 "name": "Finley, N.J.",
 "p": [
--75.198257,
-39.492718
+-75.198621,
+39.491443
 ]
 },
 "PRR_IRVING_AVENUE_NJ": {
@@ -9492,8 +9527,8 @@
 "PRR_PITMAN_NJ": {
 "name": "Pitman, N.J.",
 "p": [
--75.126459,
-39.721359
+-75.129265,
+39.73327
 ]
 },
 "PRR_NEWFIELD_NJ": {
@@ -9597,50 +9632,50 @@
 "PRR_WOODBURY_HEIGHTS_NJ": {
 "name": "Woodbury Heights, N.J.",
 "p": [
--75.151796,
-39.815708
+-75.151884,
+39.817017
 ]
 },
 "PRR_WENONAH_NJ": {
 "name": "Wenonah, N.J.",
 "p": [
--75.150323,
-39.787634
+-75.150639,
+39.793637
 ]
 },
 "PRR_SEWELL_NJ": {
 "name": "Sewell, N.J.",
 "p": [
--75.139998,
-39.761036
+-75.145572,
+39.767795
 ]
 },
 "PRR_SOUTH_GLASSBORO_NJ": {
 "name": "South Glassboro, N.J.",
 "p": [
--75.114507,
-39.696073
+-75.11516,
+39.696928
 ]
 },
 "PRR_CLAYTON_NJ": {
 "name": "Clayton, N.J.",
 "p": [
--75.097948,
-39.656554
+-75.098349,
+39.657526
 ]
 },
 "PRR_FRANKLINVILLE_NJ": {
 "name": "Franklinville, N.J.",
 "p": [
--75.082519,
-39.619236
+-75.082881,
+39.620114
 ]
 },
 "PRR_IONA_NJ": {
 "name": "Iona, N.J.",
 "p": [
--75.071877,
-39.603862
+-75.072526,
+39.604625
 ]
 },
 "PRR_MALAGA_NJ": {
@@ -9753,6 +9788,13 @@
 "p": [
 -75.180229,
 39.956353
+]
+},
+"NH_NORTH_PHILADELPHIA_PA~U": {
+"name": "North Philadelphia, Pa.",
+"p": [
+-75.156381,
+39.998299
 ]
 },
 "LIRR_JAMAICA_NY": {

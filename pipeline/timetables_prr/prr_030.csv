@@ -20,7 +20,7 @@ mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
 3.2,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,8.53p,8.19a,,,,,,,,,,,,,,
 7.5,"Harvard Avenue (Cleveland), Ohio|PRR_HARVARD_AVENUE_CLEVELAND_OH",0,E,,8.08a,,,,,,,,,,,,,,
 19.3,"Macedonia, Ohio|PRR_MACEDONIA_OH",0,E,f9.15p,,,,,,,,,,,,,,,
-25.4,"Hudson, Ohio|PRR_HUDSON_OH",0,E,9.25p,7.42a,6.15a,7.46a,10.50a,2.00p,4.50p,7.00p,10.40p,5.52a,7.30a,9.47a,1.42p,4.20p,6.42p,10.08p
+25.4,"Hudson, Ohio|PRR_HUDSON_OH",1,E,9.25p,7.42a,6.15a,7.46a,10.50a,2.00p,4.50p,7.00p,10.40p,5.52a,7.30a,9.47a,1.42p,4.20p,6.42p,10.08p
 33.2,"Cuyahoga Falls, Ohio|PRR_CUYAHOGA_FALLS_OH",0,E,f9.37p,7.27a,6.29a,7.58a,11.04a,2.15p,5.02p,7.12p,10.52p,5.39a,7.19a,9.34a,1.29p,4.09p,6.29p,9.53p
 38.2,"Akron, Ohio|PRR_AKRON_OH",1,E,ar 9.48p / lv 10.00p,ar 6.55a / lv 7.15a,6.37a,8.06a,11.15a,2.25p,5.10p,7.22p,11.00p,5.30a,7.10a,9.25a,1.20p,4.00p,6.20p,9.45p
 45.6,"Barberton, Ohio|PRR_BARBERTON_OH",0,E,10.17p,6.43a,,,,,,,,,,,,,,
