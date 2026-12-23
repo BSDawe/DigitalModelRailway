@@ -1,0 +1,202 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 327 and 328 (Brendan's images, 22 Dec 2026): Table 151 (Harrisburg - Williamsport - Emporium - Erie) and Table 155 (Harrisburg - Williamsport - Elmira - Canandaigua), April 25, 1948. EASTERN STANDARD TIME. Written by tools/prr_gen/t151.py.
+# Harrisburg - Williamsport is printed in both tables, the same times; Dauphin, Dalmatia and Herndon are from 155.
+# New York, Philadelphia, Washington and Pittsburgh rows: the trains and connections of Tables 90, 93 and 103 (581 and 580, 527 and 526 run Philadelphia - Harrisburg there; 571, 575 and 574 from and to Washington, 503 likewise, by Tables 76 / 90).
+# 061 / 060 Harrisburg - Millersburg: buses (the black triangle): left out.
+# Emporium - Buffalo (its own table to come): 575 Emporium 4.32 a.m. - Olean 6.00 - Buffalo 7.55; 571 3.43 p.m. - 5.29 - 7.25; 574 Buffalo 10.00 p.m. - Olean 11.51 - Emporium f1.11; 570 Buffalo 8.45 a.m. - 10.37 - 12.12.
+# Corry - Oil City (its own table to come): from 581 at 8.25 a.m., Oil City 9.55; Oil City 5.00 p.m. - Corry 6.37 to 580.
+# Canandaigua: New York Central connections to and from Rochester, Buffalo and Niagara Falls.
+# 510 / 511 run on west of Lock Haven by Table 111. 971 / 973 continue 571 from Emporium; 970 continues as 570. 595 continues 575 and 597 571 from Williamsport; 596 / 598 run into 580 (596 arrives Williamsport daily except Monday, 598 Mondays), 594 into 570.
+# Days: 525 also runs July 5; 527 does not. Signs: e (the black dot) on signal Sundays only; f on signal; g (g and the natural sign) Saturdays and Sundays only; h, n on signal for passengers to or from beyond Corry or Renovo.
+@table t151w 151 Harrisburg - Williamsport - Emporium
+@cols 575 581 525 527 511 501 571 503 579 577
+@days daily daily Mon,Sun Tue,Wed,Thu,Fri,Sat daily exSun daily exSun Sun exSun
+@name 527 The Susquehannock
+@start 11.38p 11.00p 8.54p 7.44p 5.40p 2.20p 10.50a 4.05a 4.00a 3.20a
+@section A E
+0 | Harrisburg | 11.38 11.00 8.54 7.44 . 2.20 10.50 4.05 4.00 3.20
+8.9 | Dauphin | - - - - . f2.34 - - - -
+21.2 | Halifax | - - f9.22 f8.12 . 2.51 g11.18 - - -
+27.0 | Millersburg | - 11.36 9.30 8.20 . 3.05 11.25 4.49 4.44 -
+37.0 | Dalmatia | - - - - . 3.19 - 5.04 - -
+41.9 | Herndon | - - - - . 3.27 - 5.13 - -
+53.4 | Sunbury | 12.51 12.13 10.04 8.54 . 3.55 12.00 5.52 5.36 4.34
+55.3 | Northumberland | - - - - . 4.01 - 5.59 5.52 -
+62.1 | Montandon | - - 10.14 9.04 . 4.11 - 6.07 6.01 -
+65.9 | Milton | - 12.30 10.21 9.11 . 4.24 12.18 6.23 6.11 4.55
+70.4 | Watsontown | - - f10.27 f9.17 . 4.34 - 6.30 6.19 -
+72.6 | Dewart | - - - - . f4.39 - f6.35 f6.23 -
+77.0 | Montgomery | - - f10.36 f9.26 . 4.50 - 6.46 6.35 -
+80.9 | Muncy | - - f10.44 f9.34 . 4.58 12.37 6.56 6.44 -
+93.3 | Williamsport ar | 1.42 1.09 11.10 10.00 . 5.17 12.56 7.20 7.07 5.32
+93.3 | Williamsport lv | 1.57 1.29 . . 5.40 . 1.10 . 7.30 5.55
+104.9 | Jersey Shore | - - . . f5.55 . 1.33 . 7.53 6.17
+113.0 | McElhattan | - - . . - . - . 8.05 6.28
+117.8 | Lock Haven | 2.36 2.05 . . 6.12 . 1.56 . 8.19 6.40
+123.4 | Farrandsville | - - . . . . - . f8.29 f6.50
+139.2 | Hyner | - - . . . . - . f8.53 f7.10
+142.5 | North Bend | - - . . . . - . 8.58 7.15
+145.8 | Renovo ar | 3.16 2.40 . . . . 2.36 . 9.05 7.27
+145.8 | Renovo lv | 3.32 3.03 . . . . 2.43 . . .
+148.7 | Shintown | - - . . . . - . . .
+151.6 | Westport | - - . . . . f2.52 . . .
+158.2 | Keating | - - . . . . e3.00 . . .
+170.1 | Sinnemahoning | - - . . . . f3.13 . . .
+173.1 | Driftwood | - - . . . . f3.18 . . .
+182.5 | Sterling Run | - - . . . . - . . .
+191.0 | Emporium | 4.32 4.04 . . . . 3.43 . . .
+
+@table t151e 151 Emporium - Williamsport - Harrisburg
+@cols 580 574 526 500 510 570 578
+@days daily daily exSun exSun daily daily daily
+@name 526 The Susquehannock
+@start 11.03p 1.11a 5.40a 10.10a 11.20a 12.12p 5.36p
+@section A E
+0.0 | Emporium | 11.03 f1.11 . . . 12.12 .
+8.5 | Sterling Run | - - . . . f12.23 .
+17.9 | Driftwood | - - . . . f12.37 .
+20.9 | Sinnemahoning | - - . . . - .
+32.8 | Keating | - - . . . - .
+39.4 | Westport | - - . . . f1.05 .
+42.3 | Shintown | - - . . . e1.11 .
+45.2 | Renovo ar | 12.15 2.16 . . . 1.19 .
+45.2 | Renovo lv | 12.40 2.24 . . . 1.23 5.36
+48.5 | North Bend | - - . . . - 5.42
+51.8 | Hyner | - - . . . - 5.47
+67.6 | Farrandsville | - - . . . - f6.07
+73.2 | Lock Haven | 1.15 3.00 . . 11.20 2.00 6.29
+78.0 | McElhattan | - - . . 11.28 - 6.38
+86.1 | Jersey Shore | - - . . 11.40 2.15 6.50
+97.7 | Williamsport ar | 1.50 3.34 . . 12.01 2.34 7.10
+97.7 | Williamsport lv | 2.30 3.46 5.40 10.10 . 2.47 7.50
+110.1 | Muncy | - - 5.58 10.28 . f3.06 8.08
+114.0 | Montgomery | - - f6.03 10.35 . - 8.16
+118.4 | Dewart | - - - - . - 8.23
+120.6 | Watsontown | - - 6.14 10.46 . - 8.30
+125.1 | Milton | 3.14 - 6.22 10.54 . 3.26 8.40
+128.9 | Montandon | - - 6.29 11.01 . - f8.47
+135.7 | Northumberland | - - - 11.13 . - 8.58
+137.6 | Sunbury | 3.48 4.39 6.44 11.25 . 3.47 9.24
+149.1 | Herndon | - - - 11.40 . - 9.41
+154.0 | Dalmatia | - - - 11.49 . - f9.49
+164.0 | Millersburg | - - 7.17 12.03 . 4.20 10.06
+169.8 | Halifax | - - f7.27 12.12 . - f10.17
+182.1 | Dauphin | - - - 12.30 . - -
+191.0 | Harrisburg | 4.58 5.50 7.54 12.50 . 5.00 10.50
+
+@table t151x 151 Emporium - Erie
+@cols 581 973 971
+@days daily Sun exSun
+@start 4.04a 4.00p 3.55p
+@section A E
+191.0 | Emporium | 4.04 4.00 3.55
+212.7 | St. Marys | 4.46 4.37 4.32
+218.0 | Daguscahonda | - f4.44 f4.40
+223.1 | Ridgway | 5.16 4.54 4.58
+230.8 | Johnsonburg | 5.36 5.09 5.13
+237.3 | Wilcox | n5.48 5.20 5.24
+242.1 | Sergeant | - f5.28 f5.32
+246.3 | Kane | 6.15 5.44 5.54
+255.5 | Ludlow | f6.30 6.00 6.16
+261.9 | Sheffield | 6.43 6.11 6.25
+268.4 | Clarendon | - f6.20 f6.35
+275.3 | Warren | 7.16 6.36 7.03
+280.9 | Irvineton | - f6.55 f7.16
+283.7 | Youngsville | f7.33 f7.00 f7.21
+286.9 | Pittsfield | - f7.05 f7.26
+291.0 | Garland | - f7.11 f7.32
+297.0 | Spring Creek | - f7.20 f7.52
+303.9 | Corry ar | 8.05 7.40 8.05
+303.9 | Corry lv | 8.17 7.50 8.25
+309.5 | Elgin | - f7.58 f8.38
+314.9 | Union City | 8.35 8.06 8.50
+322.6 | Waterford | 8.50 f8.17 f9.05
+340.3 | Erie | 9.30 8.45 9.45
+
+@table t151y 151 Erie - Emporium
+@cols 580 970
+@days daily daily
+@start 6.00p 6.00a
+@section A E
+0.0 | Erie | 6.00 6.00
+17.7 | Waterford | - f6.35
+25.4 | Union City | 6.42 6.50
+30.8 | Elgin | - f6.57
+36.4 | Corry ar | 7.00 7.05
+36.4 | Corry lv | 7.08 7.25
+43.3 | Spring Creek | - f7.36
+49.3 | Garland | - f7.45
+53.4 | Pittsfield | - f7.52
+56.6 | Youngsville | f7.44 8.01
+59.4 | Irvineton | - 8.07
+65.0 | Warren | 8.18 8.30
+71.9 | Clarendon | - f8.45
+78.4 | Sheffield | 8.42 9.01
+84.8 | Ludlow | - 9.13
+94.0 | Kane | 9.13 9.35
+98.2 | Sergeant | - f9.43
+103.0 | Wilcox | h9.28 9.56
+109.5 | Johnsonburg | 9.39 10.11
+117.2 | Ridgway | 9.56 10.30
+122.3 | Daguscahonda | - f10.39
+127.6 | St. Marys | 10.15 10.54
+149.3 | Emporium | 11.03 11.30
+
+@table t155w 155 Williamsport - Elmira - Canandaigua
+@cols 595 597
+@days daily exSun
+@start 3.05a 2.55p
+@section A E
+93.3 | Williamsport | 3.05 2.55
+106.5 | Trout Run ar | - 3.16
+106.5 | Trout Run lv | - 3.16
+117.0 | Ralston | f3.44 f3.32
+121.1 | Roaring Branch | - f3.38
+131.3 | Canton | 4.12 3.56
+138.2 | Cowley | - f4.07
+143.5 | Troy | 4.34 4.19
+148.1 | Columbia Cross Roads | - 4.27
+168.1 | Elmira ar | 5.15 5.01
+168.1 | Elmira lv | 5.24 5.09
+173.4 | Horseheads | 5.36 5.19
+186.4 | Montour Falls | 5.58 5.40
+189.7 | Watkins Glen | 6.08 5.52
+195.9 | Rock Stream | - f6.04
+198.1 | Glenora | - f6.08
+200.6 | Starkey | f6.32 6.17
+204.6 | Himrod | f6.40 f6.25
+212.2 | Penn Yan | 6.58 6.50
+216.2 | Benton | - -
+218.1 | Bellona | - f6.59
+222.0 | Hall | f7.15 7.04
+224.6 | Stanley | 7.20 7.10
+236.4 | Canandaigua | 7.50 7.35
+
+@table t155e 155 Canandaigua - Elmira - Williamsport
+@cols 596 598 594
+@days exSun Sun exSun
+@start 8.55p 9.10p 7.55a
+@section A E
+0.0 | Canandaigua | 8.55 9.10 7.55
+11.8 | Stanley | f9.15 f9.29 8.17
+14.4 | Hall | f9.19 f9.34 8.22
+18.3 | Bellona | - - f8.27
+20.2 | Benton | - - f8.32
+24.2 | Penn Yan | 9.37 9.51 8.44
+31.8 | Himrod | - - f8.56
+35.8 | Starkey | f9.53 f10.07 9.04
+38.3 | Glenora | - - f9.09
+40.5 | Rock Stream | - - f9.14
+46.7 | Watkins Glen | 10.12 10.26 9.26
+50.0 | Montour Falls | 10.18 10.32 9.33
+63.0 | Horseheads | f10.44 f10.57 9.55
+68.3 | Elmira ar | 10.55 11.08 10.05
+68.3 | Elmira lv | 11.20 11.18 10.20
+88.3 | Columbia Cross Roads | - - 10.55
+92.9 | Troy | 12.08 12.01 11.05
+98.2 | Cowley | - - f11.24
+105.1 | Canton | 12.34 12.21 11.47
+115.3 | Roaring Branch | - - f12.05
+119.4 | Ralston | f12.59 f12.44 f12.13
+129.9 | Trout Run ar | - - 12.31
+129.9 | Trout Run lv | - - 12.31
+143.1 | Williamsport | 1.47 1.25 1.05

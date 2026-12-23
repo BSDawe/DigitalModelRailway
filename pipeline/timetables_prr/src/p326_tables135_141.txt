@@ -1,0 +1,180 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 326 (Brendan's images, 22 Dec 2026): Table 135 (Conemaugh Division, Pittsburgh - Oil City, the Allegheny Valley line) and Table 141 (Pittsburgh - Apollo by the west bank), April 25, 1948. EASTERN STANDARD TIME.
+# Days: the black dot = will not run July 5; the black square = daily except Saturday and Sunday; k Saturday only. s stops Sundays only.
+# Phillipston and East Brady are on a branch from Red Bank (912 and 913 only). Apollo - Avonmore - Blairsville - Torrance: freight service only.
+@table t135n 135 Pittsburgh - Oil City
+@cols 932 904 938 936 912 934
+@days Tue,Wed,Thu,Fri daily Sat Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri
+@start 5.15a 9.10a 12.10p 3.20p 4.20p 4.52p
+@section A E
+0 | Pittsburgh (Penna. Station) | 5.15 9.10 12.10 3.20 4.20 4.52
+3.2 | Shadyside | - - - 3.28 4.28 5.00
+3.7 | Roup | - - - - 4.30 5.02
+4.6 | East Liberty | 5.28 9.22 12.20 3.31 4.33 5.04
+8.7 | Nadine | - - f12.30 f3.40 f4.41 f5.13
+9.9 | Sandy Creek | - - - - - f5.16
+11.4 | Verona | 5.47 9.38 12.36 3.47 4.49 5.19
+12.0 | Edgewater | - - 12.38 3.49 4.51 5.21
+12.2 | Oakmont | 5.52 9.42 12.40 3.51 4.54 5.23
+12.8 | Hulton | 5.54 - 12.42 3.53 4.56 5.25
+14.0 | Black's Run | - - - - - -
+16.3 | Barking | f6.00 s9.49 f12.48 3.59 5.02 f5.32
+17.5 | Logan's Ferry | f6.03 - f12.50 4.02 5.05 5.34
+18.5 | Parnassus | 6.06 - 12.52 4.06 5.09 5.36
+19.2 | New Kensington | 6.17 10.06 12.55 4.10 5.16 5.38
+20.0 | Arnold | 6.27 - 12.58 4.12 5.19 .
+23.2 | Edgecliff | f6.31 - - - - .
+23.9 | Braeburn | 6.35 10.14 1.05 4.18 5.25 .
+26.7 | McKean | - - - f4.21 - .
+28.2 | Garver's Ferry | f6.43 10.21 f1.12 4.25 5.31 .
+29.8 | Kiskiminetas Junction | 6.47 10.25 1.15 4.29 5.35 .
+30.2 | Schenley | 6.50 10.28 1.18 4.32 5.38 .
+30.9 | Aladdin | 6.53 f10.30 . . f5.41 .
+33.1 | Godfrey | . - . . f5.44 .
+34.2 | Johnetta | . - . . f5.46 .
+35.9 | Kelly | . f10.38 . . 5.49 .
+37.8 | Logansport | . f10.41 . . f5.52 .
+40.3 | Rosston | . - . . f5.55 .
+42.0 | Ford City | . 10.51 . . 6.02 .
+43.4 | Manorville | . f10.54 . . - .
+45.6 | Kittanning | . 11.10 . . 6.15 .
+50.6 | Mosgrove | . - . . f6.22 .
+54.7 | Templeton | . 11.22 . . 6.29 .
+55.8 | Mahoning | . f11.25 . . 6.32 .
+58.0 | Hooks | . f11.28 . . - .
+60.6 | Rimerton | . f11.33 . . f6.39 .
+64.5 | Red Bank | . 11.39 . . 6.48 .
+67.1 | Phillipston | . . . . 7.01 .
+69.9 | East Brady | . . . . 7.10 .
+67.7 | Sarah Furnace | . f11.50 . . . .
+73.9 | West Monterey | . 12.01 . . . .
+78.5 | Parkers Landing | . 12.12 . . . .
+81.2 | Foxburg | . 12.22 . . . .
+85.0 | Emlenton | . 12.29 . . . .
+91.4 | Rockland | . f12.37 . . . .
+98.2 | Kennerdell | . 12.47 . . . .
+112.2 | Franklin | . 1.26 . . . .
+121.6 | Oil City | . 1.45 . . . .
+
+@table t135s 135 Oil City - Pittsburgh
+@cols 937 931 913 933 935 901
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri daily
+@start 5.23a 6.20a 4.45a 3.10p 4.10p 3.45p
+@section A E
+0.0 | Oil City | . . . . . 3.45
+9.4 | Franklin | . . . . . 4.05
+23.4 | Kennerdell | . . . . . f4.38
+30.2 | Rockland | . . . . . f4.50
+36.6 | Emlenton | . . . . . 5.01
+40.4 | Foxburg | . . . . . 5.11
+43.1 | Parkers Landing | . . . . . 5.18
+47.7 | West Monterey | . . . . . 5.26
+53.9 | Sarah Furnace | . . . . . f5.38
+51.7 | East Brady | . . 4.45 . . .
+54.5 | Phillipston | . . 4.55 . . .
+57.1 | Red Bank | . . 5.06 . . 5.56
+61.0 | Rimerton | . . f5.12 . . f6.02
+63.6 | Hooks | . . - . . f6.06
+65.8 | Mahoning | . . f5.20 . . f6.11
+66.9 | Templeton | . . 5.23 . . f6.14
+71.0 | Mosgrove | . . f5.30 . . f6.20
+76.0 | Kittanning | . . 5.41 . . 6.39
+78.2 | Manorville | . . - . . -
+79.6 | Ford City | . . 5.49 . . 6.56
+81.3 | Rosston | . . f5.53 . . f7.00
+83.8 | Logansport | . . 5.58 . . f7.03
+85.7 | Kelly | . . f6.01 . . f7.06
+87.4 | Johnetta | . . - . . -
+88.5 | Godfrey | . . - . . -
+90.7 | Aladdin | . . 6.11 3.10 . f7.15
+91.4 | Schenley | 5.23 . 6.16 3.12 . 7.17
+91.8 | Kiskiminetas Junction | 5.26 . 6.20 3.15 4.10 7.21
+93.4 | Garver's Ferry | 5.30 . 6.24 f3.18 f4.13 f7.25
+94.9 | McKean | - . f6.29 - - -
+97.7 | Braeburn | - . 6.34 3.26 4.20 f7.31
+98.4 | Edgecliff | - . f6.36 - f4.22 -
+101.6 | Arnold | - . 6.41 - 4.26 f7.37
+102.4 | New Kensington | 5.48 6.20 6.45 3.38 4.32 7.46
+103.1 | Parnassus | - 6.22 6.47 - 4.34 f7.48
+104.1 | Logan's Ferry | - 6.24 6.50 - f4.36 f7.52
+105.3 | Barking | - 6.26 f6.53 - f4.38 f7.55
+107.6 | Black's Run | - f6.29 - - - -
+108.8 | Hulton | - 6.33 f6.58 - - -
+109.4 | Oakmont | 6.00 6.35 7.01 3.49 4.45 8.02
+109.6 | Edgewater | - 6.37 7.04 f3.51 - -
+110.2 | Verona | 6.03 6.39 7.06 3.53 4.48 f8.05
+111.7 | Sandy Creek | - - - - - -
+112.9 | Nadine | f6.08 f6.45 - - - -
+117.0 | East Liberty | 6.18 6.58 7.23 4.09 5.05 8.23
+117.9 | Roup | - 7.00 7.25 - - -
+118.4 | Shadyside | - 7.02 7.27 4.12 - -
+121.6 | Pittsburgh (Penna. Station) | 6.30 7.10 7.35 4.20 5.15 8.35
+
+@table t141n 141 Pittsburgh - Apollo
+@cols 922 924 926 942
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri exSun
+@start 4.45a 2.40p 3.45p 4.45p
+@section A E
+0 | Pittsburgh (Penna. Station) | 4.45 2.40 3.45 4.45
+3.2 | Shadyside | - 2.48 3.53 4.53
+3.7 | Roup | 4.55 2.50 3.55 4.55
+4.6 | East Liberty | 4.57 2.53 3.57 4.57
+7.7 | Aspinwall | f5.05 3.03 4.06 5.06
+9.8 | Blawnox | 5.11 3.08 4.10 5.10
+10.7 | Glenover | - - f4.13 5.12
+12.7 | Hulton Ferry | - - f4.16 -
+13.2 | Harmarville | - f3.14 4.18 f5.16
+15.2 | Cheswick | 5.23 3.20 4.23 5.21
+16.5 | Colfax | f5.26 f3.22 f4.25 f5.23
+17.3 | Springdale | 5.31 3.25 4.28 5.26
+18.9 | West New Kensington | f5.34 3.28 4.31 -
+19.9 | Glassmere | 5.36 3.31 f4.33 -
+20.5 | Creighton | 5.41 3.34 f4.35 5.32
+21.4 | West Tarentum | f5.43 f3.37 f4.37 5.34
+22.1 | Tarentum | 5.54 3.42 4.40 5.38
+23.2 | Brackenridge | 6.00 3.46 4.43 5.42
+24.1 | Natrona | 6.05 3.50 4.46 5.45
+28.9 | Freeport | 6.21 4.02 4.55 5.53
+30.2 | Kiskiminetas Junction | d6.35 4.05 4.58 5.59
+30.6 | Schenley | d6.39 . 5.00 .
+31.3 | Aladdin | 6.41 . . .
+32.7 | Bagdad | . . . f6.05
+35.3 | Leechburg | . . . 6.11
+36.6 | Hyde Park | . . . f6.15
+40.6 | Vandergrift | . . . 6.23
+43.3 | West Apollo | . . . f6.30
+44.7 | Apollo | . . . 6.37
+
+@table t141s 141 Apollo - Pittsburgh
+@cols 941 921 923
+@days exSun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat
+@start 5.10a 6.24a 3.40p
+@section A E
+0.0 | Apollo | 5.10 . .
+1.4 | West Apollo | - . .
+4.1 | Vandergrift | 5.22 . .
+8.1 | Hyde Park | 5.28 . .
+9.4 | Leechburg | 5.32 . .
+12.0 | Bagdad | f5.39 . .
+13.4 | Aladdin | . . 3.40
+14.1 | Schenley | . . 3.42
+14.5 | Kiskiminetas Junction | 5.45 6.24 3.45
+15.8 | Freeport | 5.48 6.26 3.50
+20.6 | Natrona | 5.56 6.34 3.59
+21.5 | Brackenridge | 5.59 6.37 4.05
+22.6 | Tarentum | 6.02 6.40 4.11
+23.3 | West Tarentum | f6.04 6.42 f4.13
+24.2 | Creighton | f6.06 6.45 4.17
+24.8 | Glassmere | f6.08 f6.47 4.20
+25.8 | West New Kensington | f6.11 f6.50 f4.23
+27.4 | Springdale | 6.15 6.53 4.28
+28.2 | Colfax | 6.18 6.56 f4.31
+29.5 | Cheswick | 6.21 6.59 4.36
+31.5 | Harmarville | f6.25 f7.03 f4.40
+32.0 | Hulton Ferry | - - -
+34.0 | Glenover | - f7.07 -
+34.9 | Blawnox | 6.32 7.10 4.51
+37.0 | Aspinwall | 6.38 7.17 4.57
+40.1 | East Liberty | 6.50 7.26 5.08
+41.0 | Roup | 6.52 7.28 -
+41.5 | Shadyside | 6.54 7.30 -
+44.7 | Pittsburgh (Penna. Station) | 7.02 7.38 5.18
