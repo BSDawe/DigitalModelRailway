@@ -1,0 +1,197 @@
+# Reading Railway System, Official Guide, May 1948, page 369 (Brendan's image, 23 Dec 2026): Tables 9 (Allentown - Reading - Harrisburg), 10 (Reading - Lancaster), 11 and 12 (Lebanon - Tremont - Lykens), April 25, 1948. EASTERN STANDARD TIME.
+# Week-day trains do not run on holidays, Sunday trains do ('Independence Day ... or days celebrated as such'): Monday July 5 has the Sunday trains.
+# 193 / 195 / 199 and 190 / 192 / 194 are through trains from / to New York over the Central Railroad of New Jersey (New York 7.52 a.m., 12.10, 4.00 p.m.; arrive 10.43, 11.47 a.m., 8.50 p.m.): that part waits for the C.R.R. of N.J.'s tables.
+# 199: Womelsdorf Sunday only (p), Richland Sundays and holidays (e): separate columns. 193 at Richland: the sign before 11.51 is unclear, read as Sundays and holidays, like 199. d, z: on notice to leave passengers.
+# 393 / 396 Saturday only. 902 / 903 mixed. Buses left out.
+@table 9w Allentown - Reading - Harrisburg
+@cols 101 2191 193 193-s 195 199 199-h 199-s
+@days Tue,Wed,Thu,Fri,Sat Mon,Sun Tue,Wed,Thu,Fri,Sat Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon Sun
+@start 4.15a 7.45a 10.26a 10.26a 3.30p 6.40p 6.40p 6.40p
+@section A E
+0.0 | Allentown | 4.15 . 10.26 10.26 3.30 6.40 6.40 6.40
+5.7 | Emmaus | 4.26 . - - 3.41 - - -
+9.2 | Macungie | 4.31 . - - 3.47 - - -
+11.8 | Alburtis | 4.36 . - - 3.52 - - -
+14.3 | Shamrock | f4.40 . - - 3.56 - - -
+15.3 | Mertztown | 4.43 . - - 3.59 - - -
+16.1 | Hancock | f4.45 . - - f4.01 - - -
+17.1 | Topton | 4.48 . 10.53 10.53 4.05 - - -
+19.7 | Bowers | 4.53 . - - 4.09 - - -
+20.7 | Lyons | 4.56 . - - 4.12 - - -
+24.5 | Fleetwood | 5.02 . - - 4.19 - - -
+28.0 | Blandon | 5.09 . - - 4.24 - - -
+30.9 | Temple | 5.14 . - - 4.31 - - -
+35.8 | Reading ar | 5.25 . 11.16 11.16 4.42 7.28 7.28 7.28
+35.8 | Reading lv | 5.40 7.45 11.26 11.26 5.07 7.49 7.49 7.49
+37.6 | Wyomissing | - f7.50 - - f5.10 - - -
+41.5 | Sinking Spring | 5.50 7.55 - - 5.17 - - -
+44.4 | Wernersville | 5.55 8.01 11.38 11.38 5.22 8.02 8.02 8.02
+45.6 | South Mountain | f5.58 f8.04 - - - - - -
+47.8 | Robesonia | 6.02 8.08 - - 5.28 - - -
+50.2 | Womelsdorf | 6.07 8.12 - - 5.33 - - 8.10
+52.6 | Sheridan | 6.12 8.16 - - 5.38 - - -
+54.4 | Richland | 6.17 8.21 - 11.51 5.43 - 8.15 8.15
+56.9 | Myerstown | 6.23 8.25 11.54 11.54 5.48 d8.19 d8.19 d8.19
+61.5 | Avon | - f8.32 - - - - - -
+63.5 | Lebanon ar | 6.39 8.39 12.05 12.05 6.05 8.31 8.31 8.31
+63.5 | Lebanon lv | 6.39 8.39 12.05 12.05 6.05 8.31 8.31 8.31
+66.3 | Cleona | - - - - - - - -
+68.3 | Annville | 6.48 8.47 - - 6.14 d8.38 d8.38 d8.38
+73.1 | Palmyra | 6.57 8.54 - - 6.22 z8.45 z8.45 z8.45
+76.5 | Hershey | 7.03 8.59 12.24 12.24 6.29 8.50 8.50 8.50
+77.4 | Swatara | - f9.01 - - - - - -
+80.0 | Hummelstown | 7.12 9.05 - - 6.35 - - -
+83.7 | Rutherford | - - - - - - - -
+89.2 | Harrisburg | 7.35 9.20 12.45 12.45 6.57 9.14 9.14 9.14
+@table 9e Harrisburg - Reading - Allentown
+@cols 190 192 194 112 2112
+@days Tue,Wed,Thu,Fri,Sat daily daily Tue,Wed,Thu,Fri,Sat Mon,Sun
+@start 3.25a 7.05a 3.50p 4.15p 5.35p
+@section A E
+0.0 | Harrisburg | 3.25 7.05 3.50 4.15 5.35
+5.5 | Rutherford | 3.35 - - 4.26 5.45
+9.2 | Hummelstown | 3.42 - - 4.33 5.52
+11.8 | Swatara | - - - - -
+12.7 | Hershey | 3.50 7.23 4.08 4.41 5.58
+16.1 | Palmyra | 3.57 - - 4.47 6.04
+20.9 | Annville | 4.05 - - 4.55 6.11
+22.9 | Cleona | f4.08 - - - -
+25.7 | Lebanon lv | 4.22 7.41 4.26 5.09 6.21
+25.7 | Lebanon ar | 4.22 7.41 4.26 5.09 6.21
+27.7 | Avon | 4.27 - - - -
+32.3 | Myerstown | 4.36 7.50 - 5.20 6.32
+34.8 | Richland | 4.42 - - 5.25 6.37
+36.6 | Sheridan | 4.48 - - 5.31 6.41
+39.0 | Womelsdorf | 4.54 - - 5.35 6.46
+41.4 | Robesonia | 5.00 - - 5.41 6.52
+43.6 | South Mountain | f5.06 - - - -
+44.8 | Wernersville | 5.10 8.08 4.53 5.47 6.59
+47.7 | Sinking Spring | 5.17 - - 5.52 7.04
+51.6 | Wyomissing | 5.25 - - f5.58 f7.12
+53.4 | Reading lv | 5.30 8.21 5.07 6.03 7.18
+53.4 | Reading ar | 5.56 8.31 5.12 6.18 .
+58.3 | Temple | 6.05 - - 6.26 .
+61.2 | Blandon | 6.11 - - 6.31 .
+64.7 | Fleetwood | 6.17 - 5.28 6.37 .
+68.5 | Lyons | 6.24 - - 6.44 .
+69.5 | Bowers | 6.27 - - f6.46 .
+72.1 | Topton | 6.32 - 5.39 6.51 .
+73.1 | Hancock | 6.34 - - - .
+73.9 | Mertztown | 6.37 - - 6.55 .
+74.9 | Shamrock | 6.40 - - f6.57 .
+77.4 | Alburtis | 6.45 - - 7.01 .
+80.0 | Macungie | 6.50 - - 7.07 .
+83.5 | Emmaus | 6.58 - - 7.15 .
+89.2 | Allentown | 7.15 9.15 6.04 7.31 .
+@table 10s Reading - Lancaster
+@cols M903
+@days Tue,Wed,Thu,Fri,Sat
+@start 7.00a
+@section A E
+0.0 | Reading | 7.00
+5.7 | Sinking Spring | 7.20
+6.6 | Montello | f7.25
+8.4 | Fritztown | f7.30
+10.1 | Vinemont | f7.36
+12.4 | Reinholds | 7.45
+15.1 | Denver | 7.55
+16.6 | Stevens | 8.00
+19.4 | Ephrata | 8.35
+21.5 | Akron | 8.40
+23.0 | Millway | 8.45
+24.4 | Rothsville | f8.50
+27.0 | Lititz | 9.30
+31.7 | Manheim | 10.10
+34.1 | Lancaster Junction | f10.30
+37.3 | East Petersburg | 10.40
+39.0 | Shreiners | f10.45
+41.9 | Lancaster | 10.55
+@table 10n Lancaster - Reading
+@cols M902
+@days Tue,Wed,Thu,Fri,Sat
+@start 9.20a
+@section A E
+0.0 | Lancaster | 9.20
+2.9 | Shreiners | f9.30
+4.6 | East Petersburg | 9.40
+7.8 | Lancaster Junction | f9.55
+10.2 | Manheim | 10.10
+14.9 | Lititz | 10.35
+17.5 | Rothsville | f10.40
+18.9 | Millway | 10.45
+20.4 | Akron | 10.50
+22.5 | Ephrata | 11.10
+25.3 | Stevens | 11.20
+26.8 | Denver | 11.30
+29.5 | Reinholds | 11.40
+31.8 | Vinemont | 11.45
+33.5 | Fritztown | f11.51
+35.3 | Montello | f12.00
+36.2 | Sinking Spring | 12.10
+41.9 | Reading | 12.25
+@table 11n Lebanon - Tremont - Lykens
+@cols 393
+@days Sat
+@start 8.35a
+@section A E
+0.0 | Lebanon | 8.35
+2.3 | Westmont | f8.41
+3.8 | Heilman Dale | f8.46
+5.7 | Bunker Hill | f8.51
+7.2 | Jonestown | 9.10
+10.5 | Indiantown Gap | 9.20
+12.5 | Inwood | f9.26
+13.6 | Green Point | f9.34
+14.6 | Murray | f9.40
+18.8 | Suedburg | 9.55
+20.2 | Irving | f10.05
+21.5 | Exmoor | f10.10
+23.8 | Pine Grove | 10.30
+25.7 | North Pine Grove | f10.34
+26.6 | Lorberry Junction | 10.38
+30.7 | Tremont | 10.59
+31.7 | Donaldson | f11.03
+33.2 | West End | f11.09
+36.1 | Good Spring | 11.29
+37.8 | Keffers | 11.37
+41.2 | East Brookside | -
+42.6 | Williams Valley Junction | 11.50
+44.2 | Reiner | 11.56
+45.7 | Tower City | 12.06
+48.6 | Green Fields | f12.12
+49.2 | Williamstown | 12.19
+50.8 | Dayton | -
+53.8 | Lykens | 12.30
+@table 11s Lykens - Tremont - Lebanon
+@cols 396
+@days Sat
+@start 1.00p
+@section A E
+0.0 | Lykens | 1.00
+3.0 | Dayton | -
+4.6 | Williamstown | 1.11
+5.2 | Green Fields | f1.13
+8.1 | Tower City | 1.25
+9.6 | Reiner | 1.32
+11.2 | Williams Valley Junction | 1.44
+12.6 | East Brookside | 1.48
+16.0 | Keffers | 1.58
+17.7 | Good Spring | 2.05
+20.6 | West End | f2.13
+22.1 | Donaldson | f2.17
+23.1 | Tremont | 2.21
+27.2 | Lorberry Junction | f2.39
+28.1 | North Pine Grove | f2.43
+30.0 | Pine Grove | 2.58
+32.3 | Exmoor | f3.08
+33.6 | Irving | f3.13
+35.0 | Suedburg | 3.18
+39.2 | Murray | f3.28
+40.2 | Green Point | f3.31
+41.3 | Inwood | f3.40
+43.3 | Indiantown Gap | 3.45
+46.6 | Jonestown | 3.54
+48.1 | Bunker Hill | f3.57
+50.0 | Heilman Dale | f4.01
+51.5 | Westmont | -
+53.8 | Lebanon | 4.22

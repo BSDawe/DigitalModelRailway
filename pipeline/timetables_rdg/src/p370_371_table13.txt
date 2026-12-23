@@ -1,0 +1,103 @@
+# Reading Railway System, Official Guide, May 1948, page 370 - 371 (Brendan's image, 23 Dec 2026): Table 13 (Philadelphia - Shamokin - Williamsport), north of Port Clinton; Philadelphia - Pottsville is Table 8, April 25, 1948. EASTERN STANDARD TIME.
+# Week-day trains do not run on holidays, Sunday trains do ('Independence Day ... or days celebrated as such'): Monday July 5 has the Sunday trains.
+# The trains divide / join at Port Clinton: the times here are the Tamaqua - Shamokin - Williamsport cars'. 97: on Sundays and holidays six minutes earlier (97-s). 2109: Sundays and holidays from Pottsville by Tamaqua, not July 4 (a Sunday; it runs July 5 and 11).
+# 114 (printed 114-14, sign q): Monday mornings and mornings after holidays, not July 5: Tuesday July 6 only. 12 also July 5 (dagger). Buses left out.
+# Signs: f on signal; g on notice to let off; t (Gilberton, Locust Gap) on notice to take passengers for Reading, Philadelphia, New York; Barnesville on 2006 holidays only (2006-h).
+@table 13w Port Clinton - Shamokin - Williamsport
+@cols 91 2091 97 97-s 2109
+@days Mon,Tue,Wed,Thu,Fri,Sat Sun Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun
+@start 8.17a 8.08a 6.10p 6.04p 9.28p
+@section A E
+78.3 | Port Clinton | 8.17 8.08 6.10 6.04 .
+83.3 | Drehersville | - - - - .
+88.0 | New Ringgold | 8.33 8.26 - - .
+93.2 | Reynolds | 8.42 - - - .
+98.4 | Tamaqua ar | 8.52 8.44 6.42 6.36 .
+98.4 | Tamaqua lv | 8.57 8.47 6.45 6.39 9.28
+103.0 | Barnesville | - - - - -
+103.7 | East Mahanoy Junction | 9.09 f8.59 - - -
+107.0 | Buck Mountain | 9.18 - - - -
+109.2 | Mahanoy City | 9.27 9.13 7.10 7.04 9.52
+113.0 | Gilberton | 9.36 - - - -
+113.9 | Maizeville | 9.39 9.22 7.19 7.13 -
+114.7 | Mahanoy Plane | 9.45 9.26 7.23 7.17 10.04
+116.8 | Girardville | 9.50 9.31 7.28 7.22 10.10
+119.5 | Ashland | 9.58 9.36 7.33 7.27 10.15
+121.9 | Gordon | 10.03 9.41 7.38 7.32 10.20
+125.9 | Locust Dale | - - - - -
+127.7 | Locust Summit | f10.18 - f7.53 f7.47 f10.34
+129.3 | Locust Gap | 10.22 - f7.55 f7.49 g10.37
+130.4 | Mt. Carmel Junction | 10.28 10.02 7.58 7.52 10.40
+134.2 | Excelsior | f10.35 - - - -
+138.2 | Shamokin ar | 10.45 10.15 8.13 8.07 10.55
+138.2 | Shamokin lv | 10.55 . . . .
+143.6 | Paxinos | 11.04 . . . .
+149.7 | Snydertown | 11.15 . . . .
+156.5 | Sunbury | 11.30 . . . .
+162.1 | Winfield | 11.39 . . . .
+165.9 | Lewisburg | 11.46 . . . .
+170.2 | West Milton | 11.55 . . . .
+171.6 | New Columbia | 11.58 . . . .
+176.9 | Allenwood | 12.08 . . . .
+181.5 | Montgomery | 12.17 . . . .
+186.4 | Muncy | 12.29 . . . .
+194.7 | Montoursville | 12.47 . . . .
+198.8 | Williamsport | 12.54 . . . .
+201.5 | Newberry | 1.07 . . . .
+@table 13pw Pottsville - Tamaqua
+@cols 2109
+@days Mon,Sun
+@start 8.50p
+@section A E
+0.0 | Pottsville | 8.50
+5.9 | New Philadelphia | g9.02
+15.9 | Tamaqua | 9.20
+@table 13e Williamsport - Shamokin - Port Clinton
+@cols 114 92 6 2006 2006-h 12 2012
+@days Tue daily Tue,Wed,Thu,Fri,Sat Sun Mon Mon,Tue,Wed,Thu,Fri,Sat Sun
+@start 1.35a 7.20a 8.25a 8.25a 8.25a 2.08p 4.55p
+@section A E
+0.0 | Newberry | . . . . . 2.08 .
+2.7 | Williamsport | . . . . . 2.24 .
+6.8 | Montoursville | . . . . . 2.34 .
+15.1 | Muncy | . . . . . 2.49 .
+20.0 | Montgomery | . . . . . 2.58 .
+24.6 | Allenwood | . . . . . 3.07 .
+29.9 | New Columbia | . . . . . - .
+31.3 | West Milton | . . . . . 3.20 .
+35.6 | Lewisburg | . . . . . 3.31 .
+39.4 | Winfield | . . . . . f3.38 .
+45.0 | Sunbury | . . . . . 3.48 .
+51.8 | Snydertown | . . . . . 4.03 .
+57.9 | Paxinos | . . . . . - .
+63.3 | Shamokin ar | . . . . . 4.20 .
+63.3 | Shamokin lv | 1.35 . 8.25 8.25 8.25 4.33 4.55
+67.3 | Excelsior | - . - f8.34 f8.34 - -
+71.1 | Mt. Carmel Junction | 1.50 . 8.41 8.41 8.41 4.51 5.10
+72.2 | Locust Gap | - . f8.45 f8.45 f8.45 t4.54 -
+73.8 | Locust Summit | - . f8.49 f8.49 f8.49 f4.57 -
+75.6 | Locust Dale | - . - - - 5.01 -
+79.6 | Gordon | 2.08 . 9.02 9.02 9.02 5.10 5.27
+82.0 | Ashland | 2.14 . 9.08 9.08 9.08 5.16 5.33
+84.7 | Girardville | 2.19 . 9.14 9.14 9.14 5.22 5.38
+86.8 | Mahanoy Plane | 2.25 . 9.20 9.20 9.20 5.29 5.44
+87.6 | Maizeville | - . 9.24 9.24 9.24 5.32 5.48
+88.5 | Gilberton | - . t9.26 t9.26 t9.26 - -
+92.3 | Mahanoy City | 2.41 . 9.37 9.37 9.37 5.44 5.59
+94.5 | Buck Mountain | - . - - - - -
+97.8 | East Mahanoy Junction | - . 9.49 9.49 9.49 f5.57 f6.11
+98.5 | Barnesville | - . 9.50 - 9.50 - -
+103.1 | Tamaqua ar | 3.05 . 10.00 10.00 10.00 6.08 6.22
+103.1 | Tamaqua lv | . 7.20 10.03 10.03 10.03 6.15 6.25
+108.3 | Reynolds | . - 10.13 10.13 10.13 f6.25 -
+113.5 | New Ringgold | . - 10.22 10.22 10.22 6.35 6.42
+118.2 | Drehersville | . - - f10.29 f10.29 - -
+123.2 | Port Clinton | . 7.52 10.37 10.37 10.37 6.50 6.57
+@table 13pe Tamaqua - Pottsville
+@cols 114
+@days Tue
+@start 3.15a
+@section A E
+0.0 | Tamaqua | 3.15
+10.0 | New Philadelphia | -
+15.9 | Pottsville | 3.50

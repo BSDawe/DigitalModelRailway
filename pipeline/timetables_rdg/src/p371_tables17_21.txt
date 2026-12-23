@@ -1,0 +1,162 @@
+# Reading Railway System, Official Guide, May 1948, page 371 (Brendan's image, 23 Dec 2026): Tables 17 (Coatesville - Reading), 18 (Reading - Slatington), 19 (Perkiomen Junction - Allentown), 20 (Pottstown - Barto), 21 (Frankford), April 25, 1948. EASTERN STANDARD TIME.
+# Week-day trains do not run on holidays, Sunday trains do ('Independence Day ... or days celebrated as such'): Monday July 5 has the Sunday trains.
+# Table 20's mixed trains 605 / 632 run Mondays only (z) and not on holidays: Monday July 5 is one, so they do not run in the target week. Kept here with no day: entered as comments below.
+#   605: Pottstown 5.30 p.m., Glasgow f5.38, Pine Forge 5.56, Iron Stone f6.06, Colebrookdale f6.13, Boyertown ar 6.23 lv 7.43, New Berlinville f7.48, Bechtelsville 7.56, Eshbach f8.04, Barto 8.08
+#   632: Barto 8.28 p.m., Eshbach f8.32, Bechtelsville 8.40, New Berlinville f8.48, Boyertown ar 8.55 lv 9.18, Colebrookdale f9.24, Iron Stone f9.29, Pine Forge 9.37, Glasgow f9.55, Pottstown 10.03
+# Table 19: north and west of Perkiomen Junction the trains are 49, 2041, 40, 2048 of Table 8.
+@table 17n Coatesville - Reading
+@cols 701
+@days Tue,Wed,Thu,Fri,Sat
+@start 5.03a
+@section A E
+0.0 | Coatesville | 5.03
+0.9 | Valley | f5.06
+2.2 | Siousca | f5.09
+3.3 | Wagontown | 5.12
+5.0 | Cedar Knoll | f5.16
+6.7 | Brandamore | 5.20
+7.8 | Icedale | f5.23
+9.6 | Birdell | f5.27
+10.4 | Rocklyn | f5.29
+11.9 | Suplee | 5.32
+13.7 | Fontaine | f5.36
+15.2 | Isabella | f5.39
+17.1 | Conestoga | f5.43
+18.5 | Elverson | 5.46
+19.9 | Kenneys | f5.50
+20.7 | Joanna | 5.52
+21.7 | Joanna Heights | f5.54
+23.2 | Cold Run | f5.57
+24.9 | Geigertown | 6.01
+26.3 | White Bear | f6.04
+30.2 | Birdsboro | 6.17
+33.5 | Lorane | 6.25
+39.3 | Reading (Franklin Street) | 6.37
+40.0 | Reading | 6.40
+@table 17s Reading - Coatesville
+@cols 710
+@days Tue,Wed,Thu,Fri,Sat
+@start 4.25p
+@section A E
+0.0 | Reading | 4.25
+0.7 | Reading (Franklin Street) | 4.28
+6.5 | Lorane | 4.38
+9.8 | Birdsboro | 4.50
+13.7 | White Bear | f4.59
+15.1 | Geigertown | 5.03
+16.8 | Cold Run | f5.07
+18.3 | Joanna Heights | f5.11
+19.3 | Joanna | 5.14
+20.1 | Kenneys | f5.16
+21.5 | Elverson | 5.20
+22.9 | Conestoga | f5.23
+24.8 | Isabella | f5.27
+26.3 | Fontaine | f5.31
+28.1 | Suplee | 5.35
+29.6 | Rocklyn | f5.39
+30.4 | Birdell | f5.41
+32.2 | Icedale | f5.45
+33.3 | Brandamore | 5.48
+35.0 | Cedar Knoll | f5.52
+36.7 | Wagontown | 5.56
+37.8 | Siousca | f5.59
+39.1 | Valley | f6.02
+40.0 | Coatesville | 6.05
+@table 18n Reading - Slatington
+@cols 801
+@days Tue,Wed,Thu,Fri,Sat
+@start 6.48a
+@section A E
+0.0 | Reading | 6.48
+3.1 | Muhlenberg | 6.54
+4.6 | Laureldale | f6.57
+6.5 | Berkley | f7.01
+8.4 | Maiden Creek | 7.05
+10.4 | Evansville | 7.09
+12.1 | Moselem | f7.13
+13.9 | Virginville | 7.17
+17.7 | Lenhartsville | 7.26
+20.6 | Greenawald | f7.32
+21.7 | Albany | f7.35
+22.8 | Kempton | 7.40
+23.5 | Trexler | f7.42
+25.4 | Wanamaker | 7.47
+27.9 | Lynnport | 7.54
+30.9 | Tripoli | 8.02
+32.8 | Lochland | f8.08
+34.3 | Germansville | 8.14
+41.9 | Slatington | 8.45
+@table 18s Slatington - Reading
+@cols 810
+@days Tue,Wed,Thu,Fri,Sat
+@start 2.30p
+@section A E
+0.0 | Slatington | 2.30
+7.6 | Germansville | 2.52
+9.1 | Lochland | f2.56
+11.0 | Tripoli | 3.01
+14.0 | Lynnport | 3.09
+16.5 | Wanamaker | 3.15
+18.4 | Trexler | f3.19
+19.1 | Kempton | 3.21
+20.2 | Albany | f3.24
+21.3 | Greenawald | f3.27
+24.2 | Lenhartsville | 3.33
+28.0 | Virginville | 3.42
+29.8 | Moselem | f3.46
+31.5 | Evansville | 3.50
+33.5 | Maiden Creek | 3.55
+35.4 | Berkley | f3.59
+37.3 | Laureldale | f4.03
+38.8 | Muhlenberg | f4.07
+41.9 | Reading | 4.15
+@table 19n Perkiomen Junction - Allentown
+@cols 49 2041
+@days Tue,Wed,Thu,Fri,Sat Mon,Sun
+@start 5.18p 9.08a
+@section A E
+24.9 | Perkiomen Junction | 5.18 9.08
+30.9 | Collegeville | 5.31 9.21
+32.5 | Rahns | 5.35 9.24
+33.7 | Graterford | 5.38 9.27
+36.0 | Schwenksville | 5.43 9.31
+36.8 | Zieglersville | 5.45 9.34
+39.0 | Salford | 5.53 9.40
+41.9 | Perkiomenville | 6.01 9.46
+43.1 | Green Lane | 6.05 9.52
+48.0 | Pennsburg | 6.17 10.04
+48.6 | East Greenville | 6.20 10.06
+53.7 | Hosensack | f6.32 f10.18
+61.7 | Emmaus | 6.51 10.34
+67.6 | Allentown | 7.06 10.46
+@table 19s Allentown - Perkiomen Junction
+@cols 40 2048
+@days Tue,Wed,Thu,Fri,Sat Mon,Sun
+@start 4.25a 6.00p
+@section A E
+0.0 | Allentown | 4.25 6.00
+5.9 | Emmaus | 4.37 6.13
+13.9 | Hosensack | f4.56 f6.30
+19.0 | East Greenville | 5.06 6.40
+19.6 | Pennsburg | 5.10 6.44
+24.5 | Green Lane | 5.21 6.55
+25.7 | Perkiomenville | 5.24 6.59
+28.6 | Salford | 5.32 7.07
+30.8 | Zieglersville | 5.37 7.14
+31.6 | Schwenksville | 5.41 7.18
+33.9 | Graterford | 5.46 7.23
+35.1 | Rahns | 5.49 7.26
+36.7 | Collegeville | 6.01 7.31
+42.7 | Perkiomen Junction | 6.22 7.45
+@table 21s Frankford - Philadelphia
+@cols 891
+@days Tue,Wed,Thu,Fri,Sat
+@start 7.16a
+@section A E
+0.0 | Frankford | 7.16
+0.5 | Summerdale (Sears) | 7.18
+1.6 | Crescentville | 7.20
+2.7 | Olney | 7.24
+4.9 | Wayne Junction | 7.29
+7.1 | North Broad Street | 7.34
+10.0 | Philadelphia (Reading Terminal) | 7.43

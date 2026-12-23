@@ -1,0 +1,88 @@
+# Reading Railway System, Official Guide, May 1948, page 357 - 360 (Brendan's images, 22 Dec 2026): Table 8 (Philadelphia - Reading - Pottsville), the Reading trains of the consolidated time-tables, April 25, 1948. EASTERN STANDARD TIME.
+# Week-day trains do not run on holidays, Sunday trains do ('Independence Day ... or days celebrated as such'): Monday July 5 has the Sunday trains.
+# The Pennsylvania's own trains on these pages are in timetables_prr/src/p357_360_table96.txt. Buses left out, and the trains that only run Philadelphia - Norristown (Table 2: 113, 121, 123, 116, 146).
+# 'Will not run holidays' (triangle) and 'Sunday and holidays only' (y): Monday July 5 has the Sunday trains; 91 and 12 (dagger, no triangle) run on it too.
+# Stops for part of the week are separate columns: 7 (Sunday only Valley Forge, Perkiomen Junction, Sanatoga; Linfield except Saturday), 5 and 98 (Landingville, Port Clinton Saturday only), 6 (Leesport Saturday only).
+# Port Clinton: the times here are the Pottsville cars' leaving times; the Tamaqua - Shamokin - Williamsport trains are in Table 13. 32: daily except Saturday (and holidays). b, z: on notice to discharge.
+@table 8w Philadelphia - Reading - Pottsville
+@cols 1 91 2091 23 2003 2041 5 5-k 7 7-k 7-s 95 31 97 2097 49 35 9 37 11
+@days Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Sun Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Sat Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily daily daily
+@start 2.50a 6.00a 6.00a 7.30a 7.30a 8.10a 9.40a 9.40a 12.30p 12.30p 12.30p 3.15p 3.41p 4.05p 4.05p 4.28p 4.43p 6.05p 9.00p 11.15p
+@section A E
+0.0 | Philadelphia (Reading Terminal) | 2.50 6.00 6.00 7.30 7.30 8.10 9.40 9.40 12.30 12.30 12.30 3.15 3.41 4.05 4.05 4.28 4.43 6.05 9.00 11.15
+2.9 | North Broad Street | 2.57 6.07 6.07 7.38 7.38 8.17 9.47 9.47 12.37 12.37 12.37 3.22 3.47 4.11 4.11 4.35 4.50 6.11 9.07 11.22
+17.2 | Norristown (DeKalb Street) | 3.41 6.33 6.33 8.00 8.03 8.54 10.11 10.11 1.00 1.00 1.00 3.45 4.24 - 4.33 5.04 5.14 6.35 9.30 11.46
+19.1 | Abrams | - - - - - - - - - - - - - - - - - - - -
+21.5 | Port Kennedy | - - - - f8.09 - - - - - - - - - - 5.11 - - b9.37 -
+23.7 | Valley Forge | - - - - - 9.04 - - - - 1.09 - - - - 5.15 - - b9.41 -
+24.9 | Perkiomen Junction | - - - - - 9.07 - - - - 1.11 - - - - 5.18 - - - -
+27.7 | Phoenixville | 4.02 6.48 6.47 8.15 8.17 . 10.26 10.26 1.14 1.14 1.14 3.58 4.38 4.45 4.45 . 5.28 6.49 9.49 12.01
+32.0 | Royersford | 4.12 6.55 6.54 8.22 8.24 . 10.34 10.34 1.22 1.22 1.22 4.05 . 4.52 4.52 . 5.35 6.56 9.56 12.08
+34.4 | Linfield | 4.17 6.59 6.58 - 8.28 . - - z1.25 - z1.25 4.09 . - - . 5.39 - 10.01 -
+37.3 | Sanatoga | - - - - - . - - - - 1.31 - . - - . - - - -
+40.5 | Pottstown | 4.37 7.08 7.07 8.33 8.37 . 10.48 10.48 1.36 1.36 1.36 4.21 . 5.04 5.04 . 5.48 7.09 10.11 12.20
+42.2 | Stowe | 4.42 - - - - . - - - - - - . - - . 5.51 - - -
+44.7 | Douglassville | 4.48 - - - - . - - - - - - . - - . 5.55 - - -
+47.1 | Monocacy | 4.54 - - - - . - - - - - - . - - . 5.59 - - -
+49.5 | Birdsboro | 5.00 7.20 7.19 8.45 8.49 . 11.01 11.01 1.48 1.48 1.48 4.34 . - - . 6.03 - 10.24 12.33
+52.3 | Lorane | 5.06 - - - - . - - - - - - . - - . - - - -
+54.4 | Neversink | f5.10 - - - - . - - - - - - . - - . - - - -
+58.1 | Reading (Franklin Street) | 5.19 7.34 7.32 9.00 9.03 . 11.15 11.15 2.02 2.02 2.02 4.49 . 5.27 5.27 . 6.17 7.33 10.37 12.47
+58.8 | Reading ar | 5.22 7.37 7.35 9.03 9.05 . 11.18 11.18 2.05 2.05 2.05 4.52 . 5.30 5.30 . 6.20 7.36 10.40 12.50
+58.8 | Reading lv | 5.55 7.47 7.40 . 9.10 . 11.30 11.30 2.13 2.13 2.13 5.10 . 5.36 5.36 . . 7.45 . 1.04
+63.2 | Tuckerton | - - - . - . - - - - - - . - - . . - . -
+64.9 | Rickenbach | f6.06 - - . - . - - - - - - . - - . . - . -
+66.3 | Leesport | 6.10 - - . 9.21 . 11.41 11.41 2.24 2.24 2.24 5.21 . - - . . 7.56 . 1.15
+67.4 | Dauberville | - - - . - . - - - - - 5.25 . - - . . - . -
+68.6 | Mohrsville | 6.16 - - . - . - - - - - 5.28 . - - . . - . -
+70.2 | Shoemakersville | 6.21 - - . - . - - - - - 5.32 . - - . . - . -
+72.8 | Berne | 6.26 - - . - . - - - - - 5.37 . - - . . - . -
+75.3 | Hamburg | 6.35 8.10 8.02 . 9.33 . 11.54 11.54 2.37 2.37 2.37 5.42 . - 5.58 . . 8.09 . 1.29
+78.3 | Port Clinton | 6.42 8.21 8.12 . 9.38 . 12.00 12.00 2.43 2.43 2.43 6.04 . 6.04 6.10 . . 8.15 . -
+80.9 | Stony Creek | - - - . - . - - - - - - . - - . . - . -
+83.5 | Auburn | 6.51 8.31 8.22 . f9.48 . 12.10 12.10 2.51 2.51 2.51 6.12 . 6.12 6.18 . . 8.25 . f1.45
+86.4 | Landingville | 6.57 - - . - . - 12.14 2.57 2.57 2.57 - . - - . . - . -
+89.1 | Schuylkill Haven | 7.06 8.41 8.32 . 9.58 . 12.20 12.20 3.04 3.04 3.04 6.21 . 6.21 6.27 . . 8.35 . 1.56
+90.0 | Cressona | 7.09 - - . - . - - - - - - . - - . . - . -
+93.6 | Pottsville | 7.16 8.51 8.42 . 10.08 . 12.30 12.30 3.13 3.13 3.13 6.31 . 6.31 6.37 . . 8.45 . 2.06
+@table 8e Pottsville - Reading - Philadelphia
+@cols 24 14 40 90 2 2002 92 6 6-k 2006 8 32 10 2010 2048 12 2012 98 98-k
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Mon,Sun daily Tue,Wed,Thu,Fri Sat Mon,Sun daily Tue,Wed,Thu,Fri,Sun Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Tue,Wed,Thu,Fri,Sat Sun Mon,Tue,Wed,Thu,Fri,Sun Sat
+@start 4.00a 3.55a 6.22a 5.53a 5.55a 5.55a 7.23a 10.10a 10.10a 10.10a 12.50p 3.15p 3.55p 4.00p 7.45p 6.25p 6.25p 9.00p 9.00p
+@section A E
+0.0 | Pottsville | . 3.55 . . 5.55 5.55 7.23 10.10 10.10 10.10 12.50 . 3.55 4.00 . 6.25 6.25 9.00 9.00
+3.6 | Cressona | . - . . - - - - - - - . 4.01 - . - - - -
+4.5 | Schuylkill Haven | . 4.04 . . 6.04 6.04 7.31 10.19 10.19 10.19 12.58 . 4.05 4.09 . 6.35 6.33 9.08 9.08
+7.2 | Landingville | . - . . 6.08 6.08 - - - - 1.03 . 4.10 4.14 . - - - 9.12
+10.1 | Auburn | . 4.14 . . 6.14 6.14 7.40 10.29 10.29 10.29 1.10 . 4.16 4.20 . 6.43 6.42 9.18 9.18
+12.7 | Stony Creek | . - . . - - - - - - - . - - . - - - -
+15.3 | Port Clinton | . - . . 6.24 6.25 7.57 10.46 10.46 10.46 1.20 . 4.25 4.30 . 7.04 7.06 - 9.27
+18.3 | Hamburg | . 4.29 . . 6.32 6.31 8.02 10.51 10.51 10.51 1.26 . 4.31 4.36 . 7.10 7.12 9.31 9.31
+20.8 | Berne | . - . . - - - - - - - . - - . - - - -
+23.4 | Shoemakersville | . - . . - - - - - - - . - f4.43 . - - - -
+25.0 | Mohrsville | . - . . - - - - - - - . - 4.46 . - - - -
+26.2 | Dauberville | . - . . - - - - - - - . - - . - - - -
+27.3 | Leesport | . f4.42 . . 6.44 6.43 - - 11.05 11.05 1.38 . 4.43 4.51 . - 7.27 9.43 9.43
+28.7 | Rickenbach | . - . . - - - - - - - . - - . - - - -
+30.4 | Tuckerton | . - . . - - - - - - - . - - . - - - -
+34.8 | Reading lv | . 4.53 . . 6.55 6.55 8.23 11.17 11.17 11.17 1.50 . 4.58 5.04 . 7.35 7.38 9.54 9.54
+34.8 | Reading ar | 4.00 5.00 . 5.53 7.00 7.00 8.28 11.25 11.25 11.25 1.55 3.15 5.12 5.12 . 7.42 7.43 10.00 10.00
+35.5 | Reading (Franklin Street) | 4.03 5.03 . 5.56 7.03 7.03 8.31 11.28 11.28 11.28 1.58 3.18 5.15 5.15 . 7.45 7.46 10.03 10.03
+39.2 | Neversink | - f5.09 . - - - - - - - - 3.24 - - . - - - -
+41.3 | Lorane | - f5.12 . - - - - - - - - 3.29 - - . - - - -
+44.1 | Birdsboro | 4.14 5.17 . 6.08 7.14 7.14 - 11.39 11.39 11.39 2.09 3.34 5.27 5.26 . - 7.58 10.14 10.14
+46.5 | Monocacy | - 5.21 . - - - - - - - - 3.38 - - . - - - -
+48.9 | Douglassville | - 5.26 . - - - - - - - - 3.42 - - . - - - -
+51.4 | Stowe | - 5.30 . - - - - - - - - 3.47 - - . - - - -
+53.1 | Pottstown | 4.25 5.33 . 6.20 7.26 7.26 8.51 11.52 11.52 11.51 2.21 3.55 5.42 5.39 . 8.08 8.12 10.26 10.26
+56.3 | Sanatoga | - f5.39 . - - - - - - - - - - - . - - - -
+59.2 | Linfield | 4.33 5.44 . 6.28 - 7.34 - - - - - 4.05 - - . - - - -
+61.6 | Royersford | 4.38 5.49 . 6.32 7.38 7.39 9.04 12.05 12.05 12.03 2.32 4.12 5.54 5.50 . 8.21 8.25 10.37 10.37
+65.9 | Phoenixville | 4.46 5.57 . 6.40 7.45 7.46 9.11 12.13 12.13 12.10 2.40 4.23 6.04 5.59 . 8.29 8.33 10.46 10.46
+68.7 | Perkiomen Junction | - 6.01 6.22 - - 7.50 - - - - - 4.28 - - 7.45 - - - -
+69.9 | Valley Forge | f4.53 f6.04 6.25 - - f7.53 - - - - - 4.32 - - 7.49 - - - -
+72.1 | Port Kennedy | - 6.07 - - - - - - - - - 4.38 - - - - - - -
+74.5 | Abrams | - - - - - - - - - - - - - - - - - - -
+76.4 | Norristown (DeKalb Street) | 5.04 6.17 6.36 6.56 8.02 8.04 9.25 12.29 12.29 12.26 2.56 4.53 6.20 6.15 8.00 8.47 8.49 11.02 11.02
+90.7 | North Broad Street | 5.26 6.41 7.03 7.17 8.24 8.29 9.46 12.52 12.52 12.48 3.19 5.17 6.43 6.37 8.37 9.10 9.11 11.27 11.27
+93.6 | Philadelphia (Reading Terminal) | 5.34 6.48 7.13 7.25 8.33 8.37 9.55 1.00 1.00 12.56 3.27 5.26 6.52 6.45 8.45 9.19 9.20 11.35 11.35
