@@ -1,0 +1,127 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 321 (Brendan's image, 22 Dec 2026): Table 108 (the Wilkes-Barre - Sunbury part, 509 and 512), 109 (Sunbury - Montandon - Bellefonte), 111 (Tyrone - Lock Haven), April 25, 1948. EASTERN STANDARD TIME.
+# Table 108's other trains: the D.L.&W.'s own Nos. 1702 / 1705 Scranton - Northumberland - Sunbury (on the map from its tables); Sunbury - Harrisburg - Pittsburgh and Sunbury - Williamsport - Lock Haven (501, 509, 570 and others) in the P.R.R.'s own tables of those divisions; the Laurel Line (L.&W.V.) Scranton - Wilkes-Barre 7.30 - 8.10 a.m. and 6.45 - 7.25 p.m.
+# 510 and 511 go into Bellefonte and out again by Milesburg (reversing).
+# Freight service only or bus: Tables 110 (Mount Carmel), 112 (Millersburg - Lykens, bus), 113 (Butler), 114 (Bedford Branch): nothing.
+@table t108w 108 Wilkes-Barre - Sunbury
+@cols 509
+@days daily
+@start 8.50a
+@section A E
+0 | Wilkes-Barre | 8.50
+1.3 | South Wilkes-Barre | -
+7.0 | Nanticoke | 9.11
+12.3 | Retreat | 9.20
+16.8 | Mocanaqua (Shickshinny) | 9.30
+21.8 | Wapwallopen | f9.38
+27.3 | Nescopeck (Berwick) | 9.50
+32.3 | Creasy | f9.58
+39.6 | East Bloomsburg (Bloomsburg) | 10.12
+43.0 | Catawissa | 10.18
+52.1 | South Danville (Danville) | 10.37
+64.0 | Sunbury | 11.05
+
+@table t108e 108 Sunbury - Wilkes-Barre
+@cols 512
+@days daily
+@start 4.05p
+@section A E
+0.0 | Sunbury | 4.05
+11.9 | South Danville (Danville) | 4.30
+21.0 | Catawissa | 4.44
+24.4 | East Bloomsburg (Bloomsburg) | 4.53
+31.7 | Creasy | f5.04
+36.7 | Nescopeck (Berwick) | 5.18
+42.2 | Wapwallopen | f5.27
+47.2 | Mocanaqua (Shickshinny) | 5.38
+51.7 | Retreat | 5.46
+57.0 | Nanticoke | 6.00
+62.7 | South Wilkes-Barre | f6.10
+64.0 | Wilkes-Barre | 6.14
+
+@table t109w 109 Sunbury - Montandon - Bellefonte
+@cols 589 587
+@days Sun exSun
+@start 6.20a 6.05a
+@section A E
+0 | Sunbury | 6.20 6.05
+2 | Northumberland | f6.25 f6.11
+9 | Montandon | 6.35 f6.22
+10.6 | Lewisburg | 6.42 6.32
+16.1 | Vicksburg | - f6.47
+19.9 | Mifflinburg | 7.01 6.55
+24.4 | Swengel | f7.10 f7.04
+25.3 | Millmont | f7.12 7.07
+28.7 | Glen Iron | f7.19 7.15
+32.7 | Pardee | f7.26 f7.21
+33.9 | Weiker | f7.29 f7.25
+43.0 | Ingleby | f7.52 f7.48
+45.7 | Coburn | 7.59 7.54
+52.5 | Rising Springs | 8.14 8.09
+58.4 | Centre Hall | 8.28 8.23
+67.4 | Lemont (State College) | 8.51 8.56
+71.3 | Rockview | f8.59 f9.04
+73.0 | Pleasant Gap | f9.03 f9.09
+76.6 | Bellefonte | 9.15 9.25
+
+@table t109e 109 Bellefonte - Montandon - Sunbury
+@cols 586 588
+@days exSun Sun
+@start 10.00a 10.10a
+@section A E
+0.0 | Bellefonte | 10.00 10.10
+3.6 | Pleasant Gap | f10.11 f10.21
+5.3 | Rockview | f10.17 f10.25
+9.2 | Lemont (State College) | 10.25 10.36
+18.2 | Centre Hall | 10.45 f10.55
+24.1 | Rising Springs | 11.15 f11.20
+30.9 | Coburn | 11.55 f11.35
+33.6 | Ingleby | f12.01 f11.41
+42.7 | Weiker | f12.21 f12.01
+43.9 | Pardee | f12.24 f12.05
+47.9 | Glen Iron | f12.34 f12.12
+51.3 | Millmont | f12.44 f12.20
+52.2 | Swengel | f12.47 f12.23
+56.7 | Mifflinburg | 12.57 f12.33
+60.5 | Vicksburg | f1.05 f12.42
+66.0 | Lewisburg | 1.20 12.55
+67.6 | Montandon | 1.25 1.00
+74.6 | Northumberland | f1.33 f1.08
+76.6 | Sunbury | 1.40 1.13
+
+@table t111e 111 Altoona - Tyrone - Bellefonte - Lock Haven
+@cols 510
+@days daily
+@start 8.30a
+@section A E
+0 | Altoona | 8.30
+14.2 | Tyrone | 8.50
+28.0 | Port Matilda | 9.10
+35.6 | Julian | 9.19
+40.1 | Unionville | 9.27
+45.0 | Milesburg (to Bellefonte) | 9.36
+47.6 | Bellefonte ar | 9.42
+47.6 | Bellefonte lv | 9.48
+50.2 | Milesburg | -
+59.1 | Howard | 10.12
+63.7 | Eagleville | 10.37
+70.7 | Mill Hall | 11.12
+73.6 | Lock Haven | 11.18
+
+@table t111w 111 Lock Haven - Bellefonte - Tyrone - Altoona
+@cols 511
+@days daily
+@start 6.12p
+@section A E
+0.0 | Lock Haven | 6.12
+2.9 | Mill Hall | 6.18
+9.9 | Eagleville | 6.29
+14.5 | Howard | 6.38
+23.4 | Milesburg | 6.51
+26.0 | Bellefonte ar | 6.59
+26.0 | Bellefonte lv | 7.08
+28.6 | Milesburg (to Bellefonte) | -
+33.5 | Unionville | 7.26
+38.0 | Julian | 7.33
+45.6 | Port Matilda | 7.43
+59.4 | Tyrone | 8.10
+73.6 | Altoona | 8.35
