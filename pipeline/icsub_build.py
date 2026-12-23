@@ -8,7 +8,7 @@ Stations: shared with the lines already on the map where they are the same stati
 Park), 63rd Street (Woodlawn), Kensington, Harvey); the rest from tools/icsub_gen.py's street-grid points, put on the electric line.
 Holidays: the folder runs Sunday schedules on the Fourth of July; not applied (Monday 5 July 1948 runs the weekday schedule here: to confirm)."""
 import json, math, os, re
-import ab_lines, up_lines
+import ab_lines, ab_table, up_lines
 from ab_lines import build, trace, report
 from up_lines import canon
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -68,6 +68,8 @@ LINES = [('ic_s01main', 'icsub01main', 'Randolph St. – Kensington – Harvey �
 SPECS = [dict(key=k, rail='icsub', graph='sk:icsub', legs=[dict(csv=os.path.join('timetables_ic', stem + '.csv'))], dirs=list(dirs), short='IC Electric Suburban',
               label='Illinois Central', long=lg, src=SRC, cols=None, shift=-7200, tzrows=True, tznote=TZ, names={}, notes={}, via=(), noplace=(), force=(),
               drop=None, ends=True, realends=True) for stem, k, lg, dirs in LINES]
+for _s in SPECS:                                                     # the boards name the service, not 'Motor train' (Brendan, 18 Dec 2026); a printed train name stays
+    _s['names'] = {t['col']: t.get('name') or 'Illinois Central Electric' for t in ab_table.load(os.path.join(HERE, _s['legs'][0]['csv']))['trains']}
 if __name__ == '__main__':
     if os.environ.get('ICSUB_DRY'):
         for s in SPECS:

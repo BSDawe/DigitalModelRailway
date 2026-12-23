@@ -1,5 +1,5 @@
 """The Potomac Edison Company (formerly the Hagerstown & Frederick Railway), Frederick - Thurmont (Brendan, 16 Dec 2026): Official Guide, May 1948 (table dated March, 1948),
-timetables_hf/hf_t001.csv; an electric interurban (owner 'hf', drawn as interurban track), labelled Hagerstown & Frederick (the line's name; the Guide heads it Potomac Edison).
+timetables_hf/hf_t001.csv; an electric interurban (owner 'hf', drawn as interurban track), labelled Potomac Edison, its name in 1948 (Brendan, 16 Dec 2026).
 Colour: Claude's pick. Track and station points: Brendan's Potomac_Edison.kmz (private repo traces/hf/; traces/hf/hf.geojson: the line and his six station pins).
 Eastern Standard Time printed, shown on the Pacific clock (three hours earlier). Unnumbered trains."""
 import csv, json, os
@@ -11,7 +11,7 @@ _P = '+proj=lcc +lat_1=38 +lat_2=40 +lon_0=-77.4 +lat_0=39.5 +datum=WGS84 +units
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock
-ab_lines.RAILS['hf'] = dict(kind='HF', label='Hagerstown & Frederick', own='hf', agency='HF', color='2E7D32', pfx='HF')
+ab_lines.RAILS['hf'] = dict(kind='HF', label='Potomac Edison', own='hf', agency='HF', color='1C7ED6', pfx='HF')
 G = json.load(open(os.path.join(HERE, 'traces', 'hf', 'hf.geojson')))
 def _feed(add):
     for f in G['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
@@ -25,7 +25,7 @@ _G0 = ab_lines.EXT_GID.get
 class _G(dict):
     def get(self, k, d=None): return ('HF_' + k[1].split(',')[0].upper().replace(' ', '_') + '_MD') if k[0] == 'hf' else _G0(k, d)
 ab_lines.EXT_GID = _G()
-S = dict(key='hf', rail='hf', graph='sk:hf', legs=[dict(csv='timetables_hf/hf_t001.csv')], dirs=['to Thurmont', 'to Frederick'], short='H&F', long='Frederick – Thurmont',
+S = dict(key='hf', rail='hf', graph='sk:hf', legs=[dict(csv='timetables_hf/hf_t001.csv')], dirs=['to Thurmont', 'to Frederick'], short='Potomac Edison', long='Frederick – Thurmont',
          src='The Potomac Edison Company (formerly the Hagerstown & Frederick Railway), Frederick - Thurmont (Official Guide, May 1948; table dated March, 1948)', cols=None,
          shift=-10800, tzrows=True, tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.',
          names={}, notes={}, via=(), noplace=(), force=(), ends=True, realends=False)

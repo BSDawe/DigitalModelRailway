@@ -5022,3 +5022,11 @@ Kansas City, Toledo and Winona (Brendan, 22 December 2026). Kansas City: his tra
 into Union Station from the west; St. Louis - Kansas City 277.9 miles traced, 278.1 printed. The U.P. joins the Terminal at Armstrong and enters from the west too (up_build), no longer by a dashed line. The stop shown as "Kansas City (UP)" is the table's own row
 Kansas City, Kan., two miles out: now "Kansas City, Kansas", on the Terminal's track by printed miles. Toledo: the Wabash into Union Station by his trace; the station's mark at his point (station_names.MARK), an N.Y.C. property with the Wabash, B&O and C&O as tenants;
 the Ann Arbor's station is Cherry Street Station. Winona: the G.B.&W. to its station by his trace; the bridge, the line west of the Burlington and the station joint with the C.B.&Q. (union colour). Wabash Table 24 is freight only: left out.
+
+## Version 474
+
+Queued fixes (Brendan, 22 December 2026: "go ahead with any other ripe fixes"). East St. Louis: the Relay Depot at his point; the St. Louis - Carbondale trains (I.C. Tables 4, 10) run by the MacArthur Bridge to the Relay Depot, reverse there and go on by the I.C.'s own line to
+Belleville; they had been drawn past Valley Junction with the stop two kilometres south. Chicago: the Big Four and Michigan Central trains use the steam / diesel track between Kensington and Central Station, not the electric one; 87th and 91st Street are shown
+as South Chicago; the I.C. electric trains are called Illinois Central Electric instead of Motor train. The Hagerstown & Frederick is Potomac Edison, its 1948 name, in blue (Claude's pick). Boat landings in cities with a railway station show the pier alone at
+close zoom. Green Bay: the G.B.&W. station by his trace; its depots are its own but for Winona (C.B.&Q.) and Merrillan (C.&N.W.), so Black Creek and Amherst Junction are no longer shared with the Soo Line. Geismar and Ethel, La., checked: the
+stub-end runs agree with the printed miles.

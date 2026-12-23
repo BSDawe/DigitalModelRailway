@@ -10,8 +10,11 @@ Boston North Station: Brendan's trace (traces/bm/boston_north_brendan.geojson, 1
 import heapq, json, math, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TERMINALS = {'CP_BOSTON_NORTH': os.path.join(HERE, 'traces', 'bm', 'boston_north_brendan.geojson')}
-TERM = {'CP_BOSTON_NORTH': (-71.0623418, 42.3658329)}   # North Station: the station end of Brendan's trace
+TERMINALS = {'CP_BOSTON_NORTH': os.path.join(HERE, 'traces', 'bm', 'boston_north_brendan.geojson'),
+             'NYC_CHICAGO_CENTRAL_ILL': os.path.join(HERE, 'traces', 'ic', 'central_station_steam.geojson')}   # the Big Four and Michigan Central trains on the steam / diesel track, not the electric one (Brendan, 18 Dec 2026)
+REACHES = {'NYC_CHICAGO_CENTRAL_ILL': 26000.0}
+DRAWN_BY = {'NYC_CHICAGO_CENTRAL_ILL': 'onmc006'}     # this line draws the track; the others do not draw it again
+TERM = {'CP_BOSTON_NORTH': (-71.0623418, 42.3658329), 'NYC_CHICAGO_CENTRAL_ILL': (-87.622271, 41.867509)}   # North Station: the station end of Brendan's trace
 REACH = 6000.0      # metres of route from the terminal searched for the approach end
 NEAR = 80.0         # the route passes an approach end within this distance
 
@@ -65,7 +68,7 @@ def apply(viz):
         for L in viz.get('lines', []):
             st = L.get('stations') or []; r = L.get('route') or []
             hits = [s for s in st if s.get('gid') == gid]
-            if len(r) < 3: continue
+            if len(r) < 3 or L['key'] == DRAWN_BY.get(gid): continue
             term = TERM[gid]                         # the station at the trace's terminal end, for every line (a route may reach it without the station: through track)
             for at_start in (True, False):
                 if at_start and _m(r[0], term) > 300: continue
@@ -74,7 +77,7 @@ def apply(viz):
                 # the approach end the route passes farthest out (within REACH of the terminal)
                 pick = None
                 for i in range(len(R) - 1):
-                    if R[i][2] - R[0][2] > REACH: break
+                    if R[i][2] - R[0][2] > REACHES.get(gid, REACH): break
                     a, b = R[i], R[i + 1]
                     for e in ends:
                         if _m(e, term) < 300: continue
@@ -106,6 +109,7 @@ def apply(viz):
                     if 'chain' in s: s['chain'] = round(f(s['chain']), 1)
                 for sg in L.get('segments', []):
                     a, b = f(sg['a']), f(sg['b']); sg['a'], sg['b'] = round(min(a, b), 1), round(max(a, b), 1)
+                if gid in DRAWN_BY: L.setdefault('segments', []).insert(0, {'owner': 'none', 'a': 0.0, 'b': round(n1, 1)} if at_start else {'owner': 'none', 'a': round(ntot - n1, 1), 'b': ntot})
                 for s in hits: s['lon'], s['lat'] = term
                 done.append(L['key'])
     return done

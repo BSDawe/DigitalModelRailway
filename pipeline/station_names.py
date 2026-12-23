@@ -22,6 +22,7 @@ def INNER(n):
     m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
+    'ICS_CHICAGO_87TH_STREET_SOUTH_CHICAGO': ('87th Street', 'South Chicago'), 'ICS_CHICAGO_91ST_STREET_SOUTH_CHICAGO': ('91st Street', 'South Chicago'),   # Brendan, 18 Dec 2026
     'GBW_WINONA_MN': ('Winona (GB&W)', 'Winona'),   # joint with the Burlington (Brendan, 22 Dec 2026)
     'NYC_TOLEDO_OHIO': ('Union Station', 'Toledo'), 'ANN_TOLEDO_OH': ('Cherry Street Station', 'Toledo'),   # Brendan, 22 Dec 2026
     'UP_KANSAS_CITY_KS': ('Kansas City, Kansas', 'Kansas City, Kansas'),   # its own row in U.P. Table 6, across the state line from Union Station
@@ -146,7 +147,8 @@ OWNER_FIX = {'CP_ST_JOHNSBURY_VT': 'StJ&LC', 'MEC_BANGOR_ME': 'MEC', 'MEC_LAWREN
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
              'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'PORTLAND_UNION_STATION': 'Union', 'SP_WELLS_NV': 'SP', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'IC', 'SP_FORT_WORTH_UNION_STATION_TX': 'Union', 'SP_TUCUMCARI_NM': 'Union', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
-MARK = {'NYC_TOLEDO_OHIO': (-83.541460, 41.638012)}     # where the station's mark stands, for every line calling there (Brendan, 22 Dec 2026)
+PIER = re.compile(r'\b(dock|docks|pier|wharf|terminal|building|ferry|ferries|cove|landing|depot|bridge)\b|^foot of', re.I)
+MARK = {'IC_EAST_ST_LOUIS_RELAY_DEPOT_IL': (-90.164133, 38.627956), 'NYC_TOLEDO_OHIO': (-83.541460, 41.638012)}     # where the station's mark stands, for every line calling there (Brendan, 22 Dec 2026)
 OWNER_DESC = {'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and Rock Island jointly)', 'SP_FORT_WORTH_UNION_STATION_TX': 'Fort Worth Union Station (Santa Fe and Southern Pacific jointly; Rock Island and Frisco tenants)', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'Illinois Central station (Union Station, New Orleans)', 'PORTLAND_UNION_STATION': 'Portland Terminal Railroad station (a joint terminal company)', 'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
               'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'MILW_DES_MOINES_IA': 'Des Moines Union Railway station (Milwaukee Road and Wabash jointly; Burlington and CGW tenants)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',
@@ -159,6 +161,8 @@ OWNER_DESC = {'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and 
               'CN_CHICAGO_DEARBORN_ILL': 'Chicago & Western Indiana station (a union terminal railroad)',
               'CN_SAINT_JOHN': 'Canadian National station (the CPR a tenant)',
               'NYC_TOLEDO_OHIO': 'New York Central station (Union Station; Wabash, Baltimore & Ohio and Chesapeake & Ohio tenants)',
+              'GBW_MERRILLAN_WI': 'Green Bay & Western and Chicago & North Western joint station, at the crossing',
+              'IC_EAST_ST_LOUIS_RELAY_DEPOT_IL': 'Terminal Railroad Association station (the Relay Depot, a union station)',
               'GBW_WINONA_MN': 'Green Bay & Western and Burlington joint station',
               'UP_KANSAS_CITY_KS': 'Stop on the Kansas City Terminal Railway',
               'WAB_DETROIT_MI': 'Fort Street Union Depot (Chesapeake & Ohio and Wabash jointly; the Pennsylvania a tenant)',
@@ -199,7 +203,9 @@ def apply(viz, gt):
         n0 = cpr(n)
         if g in NAMED: z, c = NAMED[g]
         elif g.startswith('NAME:') and n in BY_NAME: z, c = BY_NAME[n]
-        elif g in water: z, c = n0, base(n0)
+        elif g in water:                                                  # a landing in a city with a railway station: the pier alone at close zoom, as for named stations (Brendan, 2 Dec 2026)
+            z, c = n0, base(n0); i = INNER(n0) or ''
+            if PIER.search(i) and (i[0].isupper() or i.startswith('foot of')) and any(km(pos[g], pos[h]) < 25 for h in groups.get(c, ())): z = i[0].upper() + i[1:]
         elif STN_NAME.search(INNER(n0)) and not g.startswith('NAME:'): z, c = INNER(n0), base(n0)     # a named station: its name at close zoom (Brendan, 3 Dec 2026: "Grand Central Station", the general rule)
         elif g.startswith('ICS_') and INNER(n0):                         # the IC electric suburban stations in Chicago: "Chicago (39th Street, Oakland)" -> "39th Street (Oakland)", as the folder prints them
             i = INNER(n0); z = (lambda a, b: f'{a} ({b})')(*i.split(', ', 1)) if ', ' in i else i; c = base(n0)
@@ -214,6 +220,7 @@ def apply(viz, gt):
         else: z, c = n0, base(n0)
         full = z if (c in z or z == c) else f'{z}, {c}'
         o = abbr(g)
+        if g in water and g not in NAMED: full = n0
         out[g] = dict(zname=z, city=c, name=full, owner=o, served=sorted(x for x in served[g] if x))
     # one 'Town (RR)' per railway: if two stations of one place come out the same, keep their printed names
     seen = defaultdict(list)

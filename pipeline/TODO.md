@@ -140,13 +140,13 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 ## REMINDED of 22 Dec 2026 (asked after V470, given with V471)
 - [x] TP&W bridge Hamilton - Keokuk and the Keokuk station: from the Wabash KMZ (V471).
 - [x] GB&W: track from the bridge into Winona and its station: Brendan's trace, joint with the C.B.&Q. (V473).
-- [ ] GB&W: was the Green Bay station at the end of the trace, on the west bank?
-- [ ] Were these shared stations: Gilman (IC), Sheldon (NYC), Wisconsin Rapids (Milwaukee Road)? (Winona: joint with the C.B.&Q., not the Milwaukee; Brendan, 22 Dec 2026.)
+- [x] GB&W Green Bay station: Brendan's trace (V474).
+- [ ] Were these shared stations (TP&W): Gilman (IC), Sheldon (NYC)? The GB&W had its own depots but for Winona (C.B.&Q.) and Merrillan (C.&N.W., at the crossing), as Brendan hears (22 Dec 2026).
 
 ## Toledo, Peoria & Western; Green Bay & Western (V470)
-- Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
+- Peoria Yard is placed by mileage.
 - The TP&W table is dated September 1942 ("passenger service connections uncertain"): entered because the May 1948 Guide still prints it. The colours are Claude's picks.
-- Separate stations assumed where other railways cross: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee). Shared: Peoria Union Station, Black Creek and Amherst Junction (Soo).
+- Separate stations assumed where other railways cross: Gilman (IC), Sheldon (NYC), Wisconsin Rapids, Black Creek, Amherst Junction. Shared: Peoria Union Station, Winona, Merrillan.
 
 ## Delaware, Lackawanna & Western (V466)
 - Suburban tables (V467): additional trains estimated from the locals; two that leave Hoboken at the same minute run one on the other (4.15, 5.15 p.m.). Printed oddities are listed at the head of tools/dlw_sub_gen.py (No. 651 Brick Church 7.59 read 7.49; No. 685 Short Hills - Chatham estimated; No. 504 East Orange left out).
@@ -242,39 +242,21 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
   (25.4), Hudson (27.7), (Marlboro 31.1, freight only) to Lancaster (39.4); 44 Boston - Stoneham (12.1); 45 Boston - Danvers (18.5) and Topsfield (24.1); 46 Boston - Salem (16.3)
   and Marblehead (19.8); 47 Boston - Saugus (9.6) and Lynn (13.5); 48 Portsmouth - Dover (11.0); 49 Newburyport - Amesbury (5.9); 50 Portsmouth - York Harbor and York Beach
   (11.0); 51 Rochester - Laconia (37.7). Wanted: their timetables (private repo scans/og1948_bm/p107_t39_51_index.png).
-- [ ] East St. Louis Relay Depot (Brendan, 18 Dec 2026): about 38 37 40.64 N, 90 09 50.88 W (38.627956, -90.164133), from the map in
-  https://towns-and-nature.blogspot.com/2021/03/east-st-louis-il-railroad-terminal.html (the post does not place or describe it further). Now one station
-  (IC_EAST_ST_LOUIS_RELAY_DEPOT_IL) drawn in two places: Table 18 (Chicago - St. Louis by the Eads Bridge) at -90.16504, 38.62888 (snapped to the NYC route, about 110 m off
-  Brendan's point; ic_build RELAY = -90.1644, 38.6276 is about 40 m off), and Tables 4 / 10 (St. Louis - Carbondale, "East St. Louis (R.D.)") placed by mileage on the MacArthur
-  Bridge - Valley Junction route at -90.16524, 38.60961, about 2 km south, under the Relay Depot's name. Fix: the Relay Depot at Brendan's point for Table 18 (and any other
-  railway's trains there). Relay Depot is a union station (Brendan): union-station owner and colour (own 'union'), shared by every railway calling there.
-  Tables 4 / 10 (Brendan, 18 Dec 2026): R.D. = the Relay Depot. The St. Louis - Carbondale trains (MacArthur Bridge side) also ran to the Relay Depot (presumably over IC
-  track from Valley Junction), where TRRA power and crews took over for Union Station, as for the Eads Bridge trains: an awkward move (a reversal at the Relay Depot). Fix:
-  their East St. Louis (R.D.) stop at the Relay Depot itself (one station with Table 18), routed Valley Junction - Relay Depot (reverse) - Union Station; check the track
-  between Valley Junction and the Relay Depot. Bridges (Brendan, 18 Dec 2026): trains from the north (Chicago, Table 18) take the Eads Bridge; trains from the south
-  (Carbondale, Tables 4 / 10) take the MacArthur Bridge, so Union Station - MacArthur Bridge - Relay Depot (reverse) - Valley Junction.
-- [ ] Chicago fixes (Brendan, 18 Dec 2026, queued):
-  - NYC trains into and out of Central Station (Big Four, Michigan Central) on the steam / diesel line (the Michigan Central's straight track), not the electric suburban line.
-  - South Chicago trains: from / to shown as "South Chicago", not "Chicago" (cityOf strips the bracket: "Chicago (91st Street, South Chicago)" -> "Chicago"; IC suburban ends,
-    and any other South Chicago terminal).
-  - Departure boards: the IC electric trains read "Illinois Central Electric to ..." in place of "Motor train" (icsub trips' name; check the panel and the list too).
-- [ ] Stub stations at Geismar and Ethel, La. (Brendan, 18 Dec 2026: to double-check; not now): IC Table 40 (ict040). Check whether the lines to them run out to a stub
-  end (a branch terminal reached by a spur, or the train backing out) and whether the track and the station points are right. Now: Ethel -91.1059, 30.8095; Geismar -90.9772, 30.2052.
-- [ ] State tags (Brendan, 18 Dec 2026): Ky., Ala. and Miss. are not in the hidden-tag lists (page_template.html shortName and station_names.py TAG: add to both), so
-  Kentucky, Alabama and Mississippi stations show their state on the page (also Fla. and Ga., V418). Check the other new states (La., Tex., Ark., Tenn. are in) at the same time.
+- [x] East St. Louis Relay Depot (V474): at Brendan's point; Tables 4 / 10 by the MacArthur Bridge, reversing there, then the IC's own line to Belleville (94.9 mi traced, 95.4 printed); Table 18 by the Eads Bridge. The reversal takes no time of its own (one time printed).
+- [x] Chicago fixes (V474): the Big Four and Michigan Central trains on the steam / diesel track Kensington - Central Station (terminal_track.py); 87th and 91st Street are in South Chicago; the IC electric trains read "Illinois Central Electric".
+- [ ] Geismar and Ethel, La. (checked V474): both are drawn as runs out to a stub end and back (Geismar about 1.6 mi, Ethel 2.0 mi each way). The printed miles want it: without the stubs St. Gabriel - Burnside is 11.4 mi against 13.5 printed, McManus - Slaughter 5.0 against 8.0; with them 14.5 and 8.9. Kept. Brendan to say if he knows better.
+- [x] State tags: done in V449, checked at every assembly.
 - [ ] IC electric suburban, to confirm (V417): (1) Monday 5 July 1948: the folder runs Sunday schedules on the Fourth of July (a Sunday in 1948); the South Shore took Monday 5 July
   as the holiday (Brendan, 26 Nov 2026), the IC suburban runs its weekday schedule for now. (2) The electric line is drawn 50 m east of the steam line from just south of Central
   Station to Richton (Claude's drawing choice; the real right of way had the electric tracks beside the steam tracks, a few metres apart). (3) Times read as printed where odd: No. 590
   53rd St. (printed 5.07, taken as 5.02), No. 634 Racine Ave. - West Pullman 6 min, No. 658 Olympia Fields one minute from 211th St.; several A-sign trains stop at 23rd St.
-- [ ] Potomac Edison (Brendan, 16 Dec 2026; queued): (1) label the railway by its 1948 name, Potomac Edison, not Hagerstown & Frederick (hf_build RAILS label, KIND_LABEL HF,
-  legend NAME 'hf', the GTFS agency name, the V414 notes); (2) a new colour: the green #2E7D32 makes it look like a Baltimore & Annapolis affiliate (pick one well apart from the
-  B&A and the other eastern railways; page CSS vars in 3 places). hf_build rerun, legend, assemble.
+- [x] Potomac Edison (V474): so named; colour now an electric blue #1C7ED6 (Claude's pick).
 - [ ] Trains drawn twice (V463, doubles.py): two pairs left for Brendan to rule on: (1) No. 82 The Genesee (Buffalo - New York, Pullman only) and No. 12 Southwestern Limited: scans checked 22 Dec 2026: No. 12 arrives Buffalo 11.15 p.m. (Table 5) and prints no
   departure (Table 7), No. 82 leaves 11.15; Harmon 6.31 and New York 7.30 the same. Probably No. 82's cars run in No. 12; the Guide's Pullman lists, pages 168 - 176 (wanted), may settle it; (2) Detroit - Chicago Nos. 315 / 316 Motor City Special (daily) and 347 / 348 (Saturday only, all stops), the same times at both ends and between.
 - [x] (V395: superseded, the NYC uses one St. Louis path and no other TRRA track) TRRA St. Louis (nyc_lines _graph): the "abandoned" folders are left out entirely, except the two Eads pieces (V394). Per Brendan's rule (12 Dec 2026, abandoned = before about 2017) feed them in at weight 1.1 like the NYC pieces. Small change, but it may move St. Louis routes: rebuild nyc_build and check the Eads route still holds. Ask first (Brendan is tidying St. Louis himself).
 - [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
 - [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
-- [ ] Boat landings the same way (Brendan, 2 Dec 2026, queued): in cities with both rail stations and steamer landings, a landing named "City (Pier)" shows only the pier at close zoom ("CPR Pier B-C" for the Vancouver CP pier, Brendan 2 Dec 2026; "Union Pier", "C.N. dock", "CPR Steamship Terminal", "Black Ball Terminal"), the city when zoomed out. station_names.py leaves landings alone now (water gids skipped): list the landings affected at the fix and check with Brendan.
+- [x] Boat landings (V474): in a city with a railway station the landing shows only its pier at close zoom ("CPR Pier", "Colman Dock"), about 55 of them; names that would say nothing alone ("wharf", "dock", "C.N.R.", "Point Edward") keep the city. Brendan to check.
 - [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
 - [ ] Region loading: the track part is done (V460, detail by view). Loading trips and stations by region too only if start-up gets slow again (tripled data: 3.3 s, simulated phone 11 s). Still wanted: the list and station boards scoped to the view.
 - [ ] Alcoa Steamship Co. (Brendan, 23 Nov 2026, Official Guide page): fortnightly sailings from Montreal and Halifax to Hamilton (Bermuda), St. Kitts, Antigua, St. Lucia,
@@ -423,7 +405,7 @@ Maritime tables where the traced line differs from the printed miles by 1 mi and
 - [ ] Station departure boards (Brendan, 4 Dec 2026, future fix): name each train's destination (and origin) by its city, not its station; "to Union Station" says nothing. Use the city part of the name (station_names.py already splits city and station for the zoom rule).
 - [ ] S.S. Evangeline leaving Hamilton, Bermuda (Saturday, V338; Brendan, 4 Dec 2026): the track makes a strange figure 8. Cause (Claude): the outbound course retraces the hand-drawn way in (North Channel to the sea buoy off St. David's, north-east of the island) and then turns back south-west for Nassau, crossing its own path; wants a proper departure course toward Nassau (west or south of the island).
 - [x] (V463: done, doubles.py; tools/find_doubles.py and tools/find_shadows.py list what is left, all interurbans, suburban lines and trains side by side) Duplicate-train audit (V296).
-- [ ] Victoria Bridge, Montreal (Brendan, 29 Nov 2026): draw the parallel interurban (Montreal & Southern Counties) and steam tracks across the bridge side by side, not as one line.
+- [x] Victoria Bridge, Montreal: the interurban and the steam tracks side by side since V472 (parallel.py).
 - [ ] Electrified main line (V261): Michigan Central Detroit River Tunnel electrification ends at Windsor Towers 2 and 3 (Brendan): their points wanted; marked to Windsor
   station meanwhile. CN Turcot yard limit at Claude's approximate point.
 - [ ] CP Table 8 south of the border (Newport - Wells River - Boston / New York); Table 25 (Montreal - Maine coast; Table 26, the Barre & Chelsea, done in Version 189); the Quebec - Levis ferry (QC Nos. 2 / 5); the Beebe Jct. - Rock Island bus. (25 Oct; U.S. stage) CP Table 10 east of Boundary and the N.B. tables: built (V159).

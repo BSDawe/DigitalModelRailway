@@ -1644,6 +1644,7 @@
       "inputs": [
         "traces/gbw/gbw.geojson",
         "traces/gbw/brendan_winona.geojson",
+        "traces/gbw/brendan_green_bay.geojson",
         "ab_lines.py",
         "ab_table.py"
       ],

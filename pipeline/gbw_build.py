@@ -12,11 +12,12 @@ ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._
 ab_lines.TZ_SHIFT['C'] = -7200
 ab_lines.RAILS['gbw'] = dict(kind='GB', label='Green Bay & Western', own='gbw', agency='GBW', color='0E7C7B', pfx='GBW')
 F = [(f['geometry']['coordinates'], f['properties']['own']) for f in json.load(open(os.path.join(HERE, 'traces', 'gbw', 'gbw.geojson')))['features']]
-F = [([p for p in c if p[1] < 44.0464 or p[0] > -91.613] + [(-91.613613, 44.046435)], 'union') if c[-1][0] < -91.60 else (c, own) for c, own in F]      # the Winona Bridge, west of the Burlington: joint with the C.B.&Q., like the line to the station and the station itself (Brendan, 22 Dec 2026)
-F += [(f['geometry']['coordinates'], 'union') for f in json.load(open(os.path.join(HERE, 'traces', 'gbw', 'brendan_winona.geojson')))['features']]
-PT = {'Green Bay': (-88.0247, 44.5100), 'Black Creek': (-88.454034, 44.473402), 'New London': (-88.7470, 44.3980), 'Amherst Junction': (-89.307115, 44.467239), 'Plover': (-89.54280, 44.45700), 'Wisconsin Rapids': (-89.8286, 44.4023),
-      'Merrillan': (-90.8449, 44.4536), 'East Winona': (-91.5955, 44.0485), 'Winona': (-91.634679, 44.052918)}   # Green Bay the end of the trace; Winona by Brendan
-GID = {'Amherst Junction': 'CP_AMHERST_JUNCTION_WIS', 'Black Creek': 'CP_BLACK_CREEK_WIS'}
+_B = lambda n: [tuple(p) for p in json.load(open(os.path.join(HERE, 'traces', 'gbw', n)))['features'][0]['geometry']['coordinates']]
+# Winona: the bridge, west of the Burlington, joint with the C.B.&Q., like the line to the station and the station itself; Green Bay: Brendan's trace to the station in place of the end of the file's (both Brendan, 22 Dec 2026)
+F = [([p for p in c if p[1] < 44.0464 or p[0] > -91.613] + _B('brendan_winona.geojson'), 'union') if c[-1][0] < -91.60 else (_B('brendan_green_bay.geojson')[::-1] + c[4:], own) if c[0][0] > -88.0247 else (c, own) for c, own in F]
+PT = {'Green Bay': (-88.023176, 44.509380), 'Black Creek': (-88.454034, 44.473402), 'New London': (-88.7470, 44.3980), 'Amherst Junction': (-89.307115, 44.467239), 'Plover': (-89.54280, 44.45700), 'Wisconsin Rapids': (-89.8286, 44.4023),
+      'Merrillan': (-90.8449, 44.4536), 'East Winona': (-91.5955, 44.0485), 'Winona': (-91.634679, 44.052918)}   # Green Bay and Winona by Brendan
+GID = {}      # its own depots, but for Winona (C.B.&Q.) and Merrillan (C.&N.W., at the crossing) (Brendan, 22 Dec 2026)
 base = lambda n: re.sub(r', (Wis\.|Minn\.)$', '', n)
 ab_lines.EXT_PLACE['gbw'] = lambda name, own=None: (*PT[base(name)], 'hand', 900) if base(name) in PT else None
 _G0 = ab_lines.EXT_GID.get

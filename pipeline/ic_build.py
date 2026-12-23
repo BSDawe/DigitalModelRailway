@@ -21,10 +21,11 @@ SHARE = {('chicago central station', 'IL'): 'NYC_CHICAGO_CENTRAL_ILL', ('chicago
          ('st louis union station', 'MO'): 'NYC_ST_LOUIS_UNION_STATION_MO', ('new orleans', 'LA'): 'SP_NEW_ORLEANS_UNION_STATION_LA',
          ('shreveport union station', 'LA'): 'SP_SHREVEPORT_UNION_STATION_LA'}
 _R = json.load(open(os.path.join(HERE, 'traces', 'nyc', 'stlouis_nyc_route.geojson')))['features'][0]['geometry']['coordinates']
-RELAY = (-90.1644, 38.6276); RELAYPT = tuple(min(_R, key=lambda p: ((p[0] - RELAY[0]) ** 2 * 0.6 + (p[1] - RELAY[1]) ** 2))[:2])
+RELAY = (-90.164133, 38.627956); RELAYPT = tuple(min(_R, key=lambda p: ((p[0] - RELAY[0]) ** 2 * 0.6 + (p[1] - RELAY[1]) ** 2))[:2])
 DEP = json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_depots.json')))
 HAND = {('memphis central station', 'TN'): (-90.059458, 35.132376, 'Memphis Central Station (Mississippi Rails depot outline)', 300),
-        ('east st louis relay depot', 'IL'): RELAYPT + ( 'East St. Louis, the Relay Depot at the east end of the Eads Bridge (NYC St. Louis route)', 400),
+        ('east st louis relay depot', 'IL'): RELAY + ('East St. Louis, the Relay Depot (Brendan, 18 Dec 2026)', 400),
+        ('macarthur bridge', 'MO'): (-90.183745, 38.614769, 'the west end of the MacArthur Bridge', 200),
         ('henderson union station', 'KY'): (-87.577306, 37.836878, 'Henderson Union Station, shared with the L&N (Brendan, 17 Dec 2026)', 300),
         ('valley junction', 'IL'): (-90.15564, 38.59733, 'Valley Junction (TRRA / Alton & Southern / IC)', 300),
         ('vicksburg cherry street', 'MS'): tuple(DEP['cherry street'][0]['pt']) + ('Vicksburg, the Cherry Street station (A&V; Mississippi Rails depot outline)', 300),
@@ -118,10 +119,10 @@ TZ = ' Shown in Pacific Standard time, two hours earlier than the Central time p
 PAGES = {'001': '653 - 654', '004': '655', '005': '656', '006': '656', '010': '656', '018': '657', '028': '658', '031': '659', '040': '660', '043': '660', '059': '662', '062': '662'}
 FORCE = {'ic_t040': (('Roxie, Miss.', 'Centreville, Miss.'),)}   # the Gloster line traces 37.9 weighted mi (abandoned-piece penalty) against 34.2 printed
 HOLD = set()   # the Gulf Coast Lines trains (ic_t040gcl) are built since V461, ahead of the Gulf Coast Lines themselves
-# St. Louis - Carbondale trains go by the MacArthur Bridge to Valley Junction and onto the IC (Brendan, 17 Dec 2026); the printed East St. Louis (Relay Depot) stop, at the Eads
-# Bridge, is not on that route: placed by its printed mileage. Chicago - St. Louis trains (Table 18) go Madison - Litchfield & Madison - TRRA - Relay Depot - Eads Bridge.
-SLVIA = dict(via=(('East St. Louis (Relay Depot), Ill.', 'Valley Junction, Ill.', 1.3),), noplace=('East St. Louis (Relay Depot), Ill.',))
-EXTRA = {'ic_t040gcl': dict(label='Gulf Coast Lines', long='Baton Rouge – New Orleans (Gulf Coast Lines over the Illinois Central)', short='IC Table 40 (Gulf Coast Lines)'), 'ic_t004s': SLVIA, 'ic_t010': SLVIA}
+# St. Louis (Brendan, 18 Dec 2026): the St. Louis - Carbondale trains (Tables 4, 10) take the MacArthur Bridge to the Relay Depot, reverse there (Terminal Railroad crews to Union Station) and go on by the
+# IC's own line to Belleville. Chicago - St. Louis trains (Table 18) go Madison - Litchfield & Madison - TRRA - Relay Depot - Eads Bridge: their stop is the point of the Eads line beside the depot.
+SLVIA = dict(via=(('St. Louis (Union Station), Mo.', 'MacArthur Bridge, Mo.', 1.7),))
+EXTRA = {'ic_t040gcl': dict(label='Gulf Coast Lines', long='Baton Rouge – New Orleans (Gulf Coast Lines over the Illinois Central)', short='IC Table 40 (Gulf Coast Lines)'), 'ic_t004s': SLVIA, 'ic_t010': SLVIA, 'ic_t018': dict(places={'East St. Louis (Relay Depot), Ill.': RELAYPT})}
 def spec(stem):
     import ab_table
     fn = os.path.join('timetables_ic', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']
