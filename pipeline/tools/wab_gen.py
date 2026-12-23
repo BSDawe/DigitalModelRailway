@@ -1,8 +1,9 @@
 """Wabash Railroad, Official Guide, May 1948 (tables dated April 25, 1948; Brendan's images, 22 Dec 2026; private repo scans/og1948_wab/), transcribed here (Claude) and written as ab_table CSVs. Central standard time; light a.m., bold p.m.
 Every lettered sign on page 249 (a b f h i j n r t u y z and the square, sharp, natural) is a stop on signal: entered [f]. q Tuesday, Thursday, Saturday; the check mark Monday, Wednesday, Friday.
-FREIGHT: the columns headed "Fht." (Nos. 70, 71, 74, 75, 76, 99) are transcribed but written only when Brendan has ruled on them. Printed 'Roddick' is Reddick. Table 11, p. 249: Nos. 1, 2, 3, 4 go on to and from Detroit by Table 12 and are entered there, whole.
+FREIGHT: the columns headed "Fht." (Nos. 70, 71, 74, 75, 76, 99) are transcribed but left out: freight trains, with no sign or note that they carry passengers (Brendan, 22 Dec 2026). Printed 'Roddick' is Reddick. Table 11, p. 249: Nos. 1, 2, 3, 4 go on to and from Detroit by Table 12 and are entered there, whole.
 Page 250 (Tables 13 and 14 dated September 28, 1947): Eastern time from Montpelier and Antwerp east. Table 12's Toledo row is Nos. 12 and 13 of Table 14 (Fort Wayne - Toledo). Table 13 (Detroit - Chicago) repeats Table 12 to Fort Wayne; its
-Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, for when the Pennsylvania is in. Champaign and Urbana are reached by the Illini Coach Company's bus: left out. Page 251: No. 9's stop at St. Charles (4.36 p.m., on signal Fridays only, for Mexico and west) and No. 11's at Salisbury (signs only, no time) are left out; Nos. 11 and 14 are
+Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv. The condensed Tables 1, 2, 3 and 10 (Brendan, 22 Dec 2026) agree with these at every time they print, and give the names: No. 4 Detroit Special, 2 Detroit Limited, 1 St. Louis Special, 3 St. Louis Limited, 7 and 8 The Red Bird; Nos. 1 and 4 are also
+The Chicago Arrow and The Detroit Arrow (Detroit - Chicago): the through train goes to the larger city (Brendan, 7 Dec 2026), Chicago, and the St. Louis train of the same number is drawn from and to Fort Wayne. Champaign and Urbana are reached by the Illini Coach Company's bus: left out. Page 251: No. 9's stop at St. Charles (4.36 p.m., on signal Fridays only, for Mexico and west) and No. 11's at Salisbury (signs only, no time) are left out; Nos. 11 and 14 are
 in Tables 17 and 18 (page 252), whole; No. 14's calls at Moravia and Salisbury's signs without a time are left out; Table 19 is a bus; the Union Pacific's trains west of Kansas City (Nos. 9 and 10, the City of St. Louis, run through) are on file with the Union Pacific; the Excelsior Springs motor service is a bus. Oakley's mile is 121.0 in Table 11, 118.2 in Table 12."""
 import os, re
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); FREIGHT = False
@@ -33,17 +34,19 @@ S12 = S[:19] + [(float(x.split(' ', 1)[0]), x.split(' ', 1)[1]) for x in """114.
 327.1 Roanoke|342.3 Fort Wayne|348.5 New Haven|373.9 Butler|391.9 Montpelier|399.0 Kunkle|402.7 Alvordton|408.8 Munson|415.2 North Morenci|418.6 Seneca|422.8 Sand Creek|429.6 Adrian|436.4 Holloway|441.5 Britton|446.2 Cone|451.1 Milan|456.9 Whittaker|460.2 Willis|464.6 Belleville|469.4 Romulus|
 481.8 Oakwood|488.8 Detroit""".replace('\n', '').split('|')]
 # the stations a train calls at, by name: 'Station=time'
-T12 = [(2, 'down', 'daily', 'St. Louis=6.15p; Delmar Boulevard=6.30; Granite City=f6.56; Edwardsville=7.14; Litchfield=7.53; Taylorville=8.30; Decatur=9.05/9.20; Tolono=10.11; Danville=11.10; Attica=f11.45; Lafayette=12.21; Logansport=1.32; Peru=2.00/2.10; Wabash=2.37; Huntington=3.10; '
+T12 = [(2, 'down', 'daily', 'Detroit Limited', '', 'St. Louis=6.15p; Delmar Boulevard=6.30; Granite City=f6.56; Edwardsville=7.14; Litchfield=7.53; Taylorville=8.30; Decatur=9.05/9.20; Tolono=10.11; Danville=11.10; Attica=f11.45; Lafayette=12.21; Logansport=1.32; Peru=2.00/2.10; Wabash=2.37; Huntington=3.10; '
                           'Fort Wayne=3.52/4.14; Montpelier=6.17/6.20; Adrian=7.04; Milan=f7.29; Detroit=8.30'),
-       (4, 'down', 'daily', 'St. Louis=9.15a; Delmar Boulevard=9.29; Granite City=f9.54; Edwardsville=10.10; Staunton=f10.27; Litchfield=10.44; Taylorville=11.19; Decatur=11.52/11.57; Tolono=12.47; Homer=f1.09; Danville=1.45; Williamsport=2.14; Attica=2.21; Lafayette=2.55; Delphi=3.20; Logansport=3.49; '
-                          'Peru=4.12/4.20; Wabash=4.44; Andrews=5.03; Huntington=5.20; Fort Wayne=6.02/6.36; Adrian=9.03; Detroit=10.25'),
-       (8, 'down', 'daily', 'Fort Wayne=11.41a; Montpelier=1.28/1.29; Adrian=2.08; Detroit=3.25'),
+       ('4:s', 'down', 'daily', 'Detroit Special', '', 'St. Louis=9.15a; Delmar Boulevard=9.29; Granite City=f9.54; Edwardsville=10.10; Staunton=f10.27; Litchfield=10.44; Taylorville=11.19; Decatur=11.52/11.57; Tolono=12.47; Homer=f1.09; Danville=1.45; Williamsport=2.14; Attica=2.21; Lafayette=2.55; Delphi=3.20; Logansport=3.49; '
+                          'Peru=4.12/4.20; Wabash=4.44; Andrews=5.03; Huntington=5.20; Fort Wayne=6.02'),
+       ('4', 'down', 'daily', 'The Detroit Arrow', '', 'Fort Wayne=6.36p; Adrian=9.03; Detroit=10.25'),
+       (8, 'down', 'daily', 'The Red Bird', '', 'Fort Wayne=11.41a; Montpelier=1.28/1.29; Adrian=2.08; Detroit=3.25'),
        (44, 'down', 'daily', 'Fort Wayne=2.30a; Butler=f3.14; Montpelier=4.40/4.45; Alvordton=f5.01; Adrian=5.45; Britton=f6.05; Milan=f6.20; Belleville=f6.45; Romulus=f7.00; Detroit=7.35'),
-       (1, 'up', 'daily', 'Detroit=8.05a; Adrian=9.14; Montpelier=9.54/9.55; Fort Wayne=9.50/10.05; Huntington=10.40; Wabash=11.03; Peru=11.20/11.28; Logansport=11.52; Delphi=12.17; Lafayette=12.43; Attica=1.07; Williamsport=1.13; Danville=1.50; Catlin=f2.10; Fairmount=f2.20; Homer=f2.30; Sidney=f2.40; '
+       ('1', 'up', 'daily', 'The Chicago Arrow', '', 'Detroit=8.05a; Adrian=9.14; Montpelier=9.54/9.55; Fort Wayne=9.50'),
+       ('1:s', 'up', 'daily', 'St. Louis Special', '', 'Fort Wayne=10.05a; Huntington=10.40; Wabash=11.03; Peru=11.20/11.28; Logansport=11.52; Delphi=12.17; Lafayette=12.43; Attica=1.07; Williamsport=1.13; Danville=1.50; Catlin=f2.10; Fairmount=f2.20; Homer=f2.30; Sidney=f2.40; '
                         'Philo=f2.48; Tolono=2.58; Sadorus=f3.06; Ivesdale=f3.15; Bement=f3.26; Decatur=3.52/3.57; Taylorville=4.33; Litchfield=5.12; Mt. Olive=f5.22; Staunton=f5.29; Edwardsville=f5.51; Granite City=f6.08; Delmar Boulevard=6.34; St. Louis=7.00'),
-       (3, 'up', 'daily', 'Detroit=8.00p; Milan=f8.50; Adrian=9.12; Montpelier=9.47/9.48; Fort Wayne=9.40/10.02; Huntington=10.45; Wabash=11.10; Peru=11.30/11.40; Logansport=12.19; Lafayette=1.33; Danville=3.05; Tolono=4.03; Decatur=4.55/5.05; Taylorville=f5.42; Litchfield=6.27; Mt. Olive=f6.38; '
+       (3, 'up', 'daily', 'St. Louis Limited', '', 'Detroit=8.00p; Milan=f8.50; Adrian=9.12; Montpelier=9.47/9.48; Fort Wayne=9.40/10.02; Huntington=10.45; Wabash=11.10; Peru=11.30/11.40; Logansport=12.19; Lafayette=1.33; Danville=3.05; Tolono=4.03; Decatur=4.55/5.05; Taylorville=f5.42; Litchfield=6.27; Mt. Olive=f6.38; '
                         'Staunton=f6.45; Edwardsville=f7.05; Granite City=f7.23; Delmar Boulevard=7.51; St. Louis=8.15'),
-       (201, 'up', 'daily', 'Detroit=11.59p; Milan=f12.45; Adrian=1.12; Montpelier=1.55/1.56; Fort Wayne=1.55'), (7, 'up', 'daily', 'Detroit=5.00p; Adrian=6.07; Fort Wayne=6.38')]
+       (201, 'up', 'daily', 'Detroit=11.59p; Milan=f12.45; Adrian=1.12; Montpelier=1.55/1.56; Fort Wayne=1.55'), (7, 'up', 'daily', 'The Red Bird', '', 'Detroit=5.00p; Adrian=6.07; Fort Wayne=6.38')]
 F12 = [('70', 'down', 'Mon,Wed,Fri', 'East Decatur', '7.20a 7.40 7.48 8.10 8.20 8.40 9.20 9.45 10.10 10.30 11.00 11.40 12.20'), ('74', 'down', 'ex Sun', 'Tilton', '6.00a f6.05 f6.25 f6.35 f6.45 f7.00 7.35 f7.50 f8.05 8.35 f9.05 f9.20 9.35 f10.00 f10.10 11.52 f12.15 12.45'),
        ('72', 'down', 'ex Sun', 'Peru', '6.00a f6.15 6.45 f7.00 f7.20 10.00 f10.40 11.25'), ('70', 'down', 'Tue,Thu,Sat', 'Montpelier', '8.10a 8.25 8.40 f9.02 9.23 f9.33 9.58 10.25 f10.55 11.25 f11.45 12.10 f12.37 f12.59 1.18 1.36 2.30'),
        ('71', 'up', 'Tue,Thu,Sat', 'Tilton', '7.30a 7.40 7.55 8.16 8.35 8.45 9.00 9.15 9.30 10.15 11.20 11.40 12.20'), ('75', 'up', 'ex Sun', 'Peru', '6.00a f6.20 6.57 f7.50 f8.25 8.40 f8.55 f9.05 9.25 f9.55 f10.20 11.20 f11.30 f11.45 f11.55 f12.15 f12.45 1.05'),
@@ -90,8 +93,8 @@ MAJOR |= {'Macon', 'La Plata', 'Kirksville', 'Moulton', 'Albia', 'Des Moines', '
 IA = {n for d, n in S17 if d >= 243} | {n for _, n in S17O} | {n for d, n in S18 if 344 < d < 413}
 MIXED = {('t016', n) for n in (39, 31, 30, 34)}
 SP = [(146.5, 'Fort Wayne'), (185.8, 'Warsaw'), (210.7, 'Plymouth'), (250.9, 'Valparaiso'), (268.9, 'Gary'), (287.4, 'Englewood (63d Street)'), (294.5, 'Chicago')]
-TP = [(63, 'down', 'daily', '', 'Fort Wayne', '3.30a - - - f5.40 f6.05 6.30'), (7, 'down', 'daily', '', 'Fort Wayne', '6.43p - - - f8.33 f8.55 9.10'), (1, 'down', 'daily', '', 'Fort Wayne', '10.00a - - - f11.49 f12.10 12.25'),
-      (8, 'up', 'daily', '', 'Chicago', '9.15a 9.30 f9.52 - - - 11.41'), (14, 'up', 'daily', '', 'Chicago', '4.15p f4.30 f4.52 - - - 6.36'), (200, 'up', 'daily', '', 'Chicago', '11.30p 11.45 f12.07 - - - 1.57')]
+TP = [(63, 'down', 'daily', '', 'Fort Wayne', '3.30a - - - f5.40 f6.05 6.30'), (7, 'down', 'daily', 'The Red Bird', 'Fort Wayne', '6.43p - - - f8.33 f8.55 9.10'), (1, 'down', 'daily', 'The Chicago Arrow', 'Fort Wayne', '10.00a - - - f11.49 f12.10 12.25'),
+      (8, 'up', 'daily', 'The Red Bird', 'Chicago', '9.15a 9.30 f9.52 - - - 11.41'), (14, 'up', 'daily', 'The Detroit Arrow', 'Chicago', '4.15p f4.30 f4.52 - - - 6.36'), (200, 'up', 'daily', '', 'Chicago', '11.30p 11.45 f12.07 - - - 1.57')]
 MAJOR |= {'Tolono', 'Danville', 'Attica', 'Lafayette', 'Delphi', 'Logansport', 'Peru', 'Wabash', 'Huntington', 'Fort Wayne', 'Montpelier', 'Adrian', 'Milan', 'Detroit', 'Defiance', 'Napoleon', 'Toledo', 'Gary', 'Englewood (63d Street)'}
 MAJOR |= {'St. Charles', 'Mexico', 'Centralia', 'Moberly', 'Salisbury', 'Brunswick', 'Carrollton', 'Henrietta', 'Kansas City', 'Columbia'}
 MO = {n for _, n in S15 + S16} | {n for d, n in S17 if d < 243} | {n for d, n in S18 if d < 344}; OH = {'Montpelier', 'Kunkle', 'Alvordton', 'Munson'} | {n for _, n in S14[4:]}
@@ -144,7 +147,7 @@ def cells(R, d, first, s):
 def write(key, title, R, T, F):
     C = []; KEY[0] = key
     for t in T:
-        num, d, days = t[:3]; name, first, s = t[3:] if len(t) == 6 else ('', '', t[3]); o, end = cells(R, d, first, s); C.append((str(num), num, d, days, name, 'mixed' if (key, num) in MIXED else 'motor' if (key, num) in MOTOR else 'passenger', o)); print(key, num, next(iter(o)), '-', end)
+        num, d, days = t[:3]; name, first, s = t[3:] if len(t) == 6 else ('', '', t[3]); o, end = cells(R, d, first, s); C.append((str(num).replace(':', ''), str(num).split(':')[0], d, days, name, 'mixed' if (key, num) in MIXED else 'motor' if (key, num) in MOTOR else 'passenger', o)); print(key, num, next(iter(o)), '-', end)
     for k, (num, d, days, first, s) in enumerate(F): o, end = cells(R, d, first, s); print(key, 'Fht', num, first, '-', end); C += [(f'M{num}_{k}', num, d, days, '', 'mixed', o)] if FREIGHT else []
     L = [f'# Wabash, Official Guide, May 1948, {title}. Written by tools/wab_gen.py (notes and signs there).']
     L += [f'#train col={c} num={n} dir={d} days="{y}" kind={k}' + (f' name="{a}"' if a else '') for c, n, d, y, a, k, _ in C]

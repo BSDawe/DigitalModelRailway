@@ -22,6 +22,7 @@ def INNER(n):
     m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
+    'WAB_DETROIT_MI': ('Fort Street Union Depot', 'Detroit'),   # owned by the C&O and the Wabash, used by the Pennsylvania too (Brendan, 22 Dec 2026)
     'ERIE_JERSEY_CITY_N_J': ('Pavonia Terminal', 'Pavonia Terminal'),   # the Erie's Jersey City terminal. The Jersey terminals go by their customary names, at every zoom, not "Jersey City" as the timetables print (Brendan, 21 Dec 2026): Pavonia, Exchange Place, Communipaw ...
     # North Shore Line (25 Nov 2026)
     'CNSM_ROOSEVELT': ('Roosevelt Road', 'Chicago'),
@@ -153,6 +154,7 @@ OWNER_DESC = {'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and 
               'CN_WASHINGTON_UNION_D_C': 'Washington Terminal Company station (Pennsylvania Railroad and Baltimore & Ohio, half each)',
               'CN_CHICAGO_DEARBORN_ILL': 'Chicago & Western Indiana station (a union terminal railroad)',
               'CN_SAINT_JOHN': 'Canadian National station (the CPR a tenant)',
+              'WAB_DETROIT_MI': 'Fort Street Union Depot (Chesapeake & Ohio and Wabash jointly; the Pennsylvania a tenant)',
               'CP_ST_JOHNSBURY_VT': 'St. Johnsbury and Lake Champlain station (Union Station)'}   # Illinois Central property, the Michigan Central by trackage rights (Brendan, 22 Nov 2026); its approach is a dashed estimate
 def owner_at(L, chain):
     for s in L.get('segments', []):

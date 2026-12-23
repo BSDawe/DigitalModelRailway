@@ -1,9 +1,9 @@
 # Wabash, Official Guide, May 1948, Table 13 (September 28, 1947), page 250: the Pennsylvania part. Written by tools/wab_gen.py (notes and signs there).
 #train col=63 num=63 dir=down days="daily" kind=passenger
-#train col=7 num=7 dir=down days="daily" kind=passenger
-#train col=1 num=1 dir=down days="daily" kind=passenger
-#train col=8 num=8 dir=up days="daily" kind=passenger
-#train col=14 num=14 dir=up days="daily" kind=passenger
+#train col=7 num=7 dir=down days="daily" kind=passenger name="The Red Bird"
+#train col=1 num=1 dir=down days="daily" kind=passenger name="The Chicago Arrow"
+#train col=8 num=8 dir=up days="daily" kind=passenger name="The Red Bird"
+#train col=14 num=14 dir=up days="daily" kind=passenger name="The Detroit Arrow"
 #train col=200 num=200 dir=up days="daily" kind=passenger
 mile,station,principal,prov,tz,63,7,1,8,14,200
 146.5,"Fort Wayne, Ind.",1,IN,C,3.30a,6.43p,10.00a,11.41a,6.36p,1.57a

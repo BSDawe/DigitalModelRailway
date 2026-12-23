@@ -128,11 +128,12 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
 ## Wabash and Ann Arbor (V471)
-- [ ] Brendan to rule: the "Fht." / "Freight" columns (26 runs; the only trains Bluffs - Keokuk, Forrest - Streator and Moulton - Ottumwa): mixed trains or left out? To switch on: FREIGHT in tools/wab_gen.py, and add t017o, t021, t023 to T in wab_build.py.
-- [ ] Dashed, track wanted: West Detroit - Fort Street Union Depot; Birmingham - North Kansas City - Hannibal Bridge; the last half mile into Toledo Union Station.
+- [x] The "Fht." / "Freight" columns: left out (Brendan, 22 Dec 2026): freight trains are drawn only where a sign or note shows at least minimal passenger carriage (in the caboose, say).
+- [ ] Dashed, track wanted: the Pennsylvania, Fort Wayne - Chicago (straight lines from town to town; PL in wab_build.py; the Chicago - Detroit trains, V472); Birmingham - North Kansas City - Hannibal Bridge; the last half mile into Toledo Union Station.
 - [ ] Wanted: Table 24 (Sidney - Champaign), cut off on the page 253 image. Ships' names and landing points for the Ann Arbor ferries (approximate).
-- Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is wab_t013prr.csv, for when the Pennsylvania is in. The B&OCT trace (traces/wab/brendan_boct_eastern_approach.geojson) is not used by any 1948 passenger train on file.
+- Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is line prr_t013 (V472), from wab_t013prr.csv: when the Pennsylvania is built, move it to that step and its track. The B&OCT trace (traces/wab/brendan_boct_eastern_approach.geojson) is not used by any 1948 passenger train on file.
 - Delmar station in St. Louis is the Wabash's alone (Brendan). Separate stations assumed where other railways cross (Litchfield, Gibson City, Adrian, Ann Arbor, Owosso, Ashley ...); shared: Forrest, Milan, Durand.
+- Parallel railways (parallel.py, V472): left hidden as too close to call from two traces: CP / CN near Battleford (-106.63, 53.37), Lakehead and Toronto, B&M / MEC near Whitefield, Milwaukee / BA&P at Butte; and the WP / SP paired track.
 - Next U.P. rebuild: the head comments of up_t006a / b say No. 39 is the City of St. Louis: it is No. 9 (corrected in the train lines).
 
 ## REMINDED of 22 Dec 2026 (asked after V470, given with V471)

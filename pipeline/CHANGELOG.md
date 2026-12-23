@@ -5007,3 +5007,11 @@ transcribed but not drawn until Brendan rules. Chicago: Brendan's trace to the C
 uses it. St. Louis: by Delmar, Wellston and the Merchants Bridge. No. 11 / 14: the through train is the Omaha one, the Des Moines part runs from Moberly. New step ann_ferry_build: the Ann Arbor's Lake Michigan car ferries (Kewaunee, Manitowoc,
 Manistique, Menominee), arrivals estimated from the printed running times. The City of St. Louis runs through between St. Louis and Denver (Wabash - Union Pacific at Kansas City); the U.P. had the name on No. 39, it belongs to No. 9 (page 841 scan).
 The T.P. & W.'s Hamilton - Keokuk bridge is now on track, from the Wabash KMZ.
+
+## Version 472
+
+Two railways side by side are both drawn (Brendan, 22 December 2026: the Wabash vanished beside the Illinois Terminal west of Decatur). The builders treated any line within 20 m of track already drawn as the same track, whoever owned it. New assembly
+pass parallel.py draws 124 km of it again (Wabash and New York Central beside the Illinois Terminal, New York Central beside the Canadian National, and others) and the page moves such a line and its trains up to 3 px aside so that neither covers the other. The Western
+Pacific - Southern Pacific paired track stays as it was. Detroit: Fort Street Union Depot (C&O and Wabash jointly, Pennsylvania a tenant) at Brendan's point, by his trace along the river. The Chicago - Detroit trains of Wabash Table 13 run whole: new line prr_t013, Fort
+Wayne - Chicago Union Station over the Pennsylvania, dashed (no track on file). Names from the consolidated Tables 1, 2, 3, 10, whose times all agree: Detroit Limited, Detroit Special, St. Louis Special, St. Louis Limited, The Red Bird, The Chicago Arrow, The Detroit
+Arrow. Nos. 1 and 4 at Fort Wayne: the through train is the Chicago one, the St. Louis train starts and ends there. Delmar station at Brendan's point. The "Fht." columns are left out for good (his ruling).
