@@ -1,0 +1,118 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 341 (Brendan's image, 22 Dec 2026): Tables 206 (Chicago - Cincinnati) and 207 (Chicago - Indianapolis - Louisville), April 25, 1948. CENTRAL STANDARD TIME; Eaton - Cincinnati EASTERN.
+# 200 / 201 The Southland, 519 / 520 The Northern Arrow: by Fort Wayne (Tables 170 and 192). 520's days here are the mornings of its arrival (June 24 - September 8 on this page). 207 / 208 The Union, 306 / 307 The Kentuckian, 308 / 309 The South Wind, 327 The St. Louisan.
+# The South Wind in the target week: from Chicago July 7 and 10; from Louisville July 6 and 9 (Table 11).
+# 216-316 and 208-320, 315-215 and 319-207: through trains to and from Louisville, one train with the Cincinnati section Chicago - Logansport.
+# Tables 208 (Logansport - South Bend) and the Shelbyville one: freight service only: nothing. Jeffersonville - New Albany: bus.
+@table t206s 206 Chicago - Logansport - Cincinnati
+@cols 216 208 236 200 520
+@days daily daily daily daily Mon,Tue,Wed,Thu,Fri,Sat
+@start 9.30a 1.00p 9.20p 4.30/4.40a 5.40/5.45a
+@section A C
+0.0 | Chicago (Union Station) | 9.30 1.00 9.20 . .
+7.0 | Englewood | 9.45 1.15 9.35 . .
+38.0 | Crown Point | 10.25 1.52 10.14 . .
+48.9 | Hebron | - - - . .
+74.4 | North Judson (Bass Lake) | 11.10 f2.29 f11.07 . .
+89.1 | Winamac | 11.28 - f11.25 . .
+116.6 | Logansport ar | 12.01 3.15 11.59 . .
+116.6 | Logansport lv | 12.10 3.20 12.15 . .
+139.3 | Kokomo | 12.52 3.54 12.55 . .
+161.0 | Elwood | 1.20 4.19 1.25 . .
+175.9 | Anderson | 1.50 4.46 2.05 . .
+197.4 | New Castle, Ind. | 2.22 5.18 2.40 . .
+208.5 | Hagerstown, Ind. | f2.38 - - . .
+224.2 | Richmond ar | 2.59 5.50 3.15 . .
+224.2 | Richmond lv | 3.10 5.55 3.30 4.40 5.45
+@tz E
+240.5 | Eaton | 4.35 - 4.54 - -
+249.3 | Camden, Ohio | 4.45 - f5.02 - -
+268.1 | Hamilton | 5.25 7.50 5.40 6.40 7.45
+288.8 | Norwood (Cincinnati) | d5.55 d8.15 d6.10 d7.09 d8.15
+293.3 | Winton Place (Cincinnati) | d6.01 d8.24 d6.19 d7.19 d8.24
+298.0 | Cincinnati (Union Terminal) | 6.15 8.35 6.30 7.30 8.35
+
+@table t206n 206 Cincinnati - Logansport - Chicago
+@cols 215 207 519 237 201
+@days daily daily Mon,Tue,Wed,Thu,Fri,Sun daily daily
+@start 8.50a 3.00p 5.40p 10.00p 11.40p
+@section A E
+0.0 | Cincinnati (Union Terminal) | 8.50 3.00 5.40 10.00 11.40
+4.7 | Winton Place (Cincinnati) | 9.00 3.10 5.50 10.10 11.50
+9.2 | Norwood (Cincinnati) | 9.10 3.20 6.00 10.20 11.59
+29.9 | Hamilton | 9.40 3.45 6.25 10.55 12.27
+48.7 | Camden, Ohio | f10.08 - - r11.20 -
+57.5 | Eaton | 10.24 - - 11.35 -
+@tz C
+73.8 | Richmond ar | 9.48 3.40 6.25 10.58 12.30
+73.8 | Richmond lv | 9.58 3.40 . 11.20 .
+89.5 | Hagerstown, Ind. | f10.19 - . - .
+100.6 | New Castle, Ind. | 10.34 4.23 . 12.01 .
+122.1 | Anderson | 11.05 4.55 . 12.55 .
+137.0 | Elwood | 11.27 5.21 . 1.25 .
+158.7 | Kokomo | 12.05 5.50 . 2.20 .
+181.4 | Logansport ar | 12.35 6.18 . 2.55 .
+181.4 | Logansport lv | 12.45 6.30 . 3.05 .
+208.9 | Winamac | 1.15 - . 3.35 .
+223.6 | North Judson (Bass Lake) | 1.33 f7.13 . 3.52 .
+249.1 | Hebron | - - . - .
+260.0 | Crown Point | 2.25 7.50 . 4.40 .
+291.0 | Englewood | d3.10 d8.35 . d5.30 .
+298.0 | Chicago (Union Station) | 3.25 8.50 . 5.45 .
+
+@table t207s 207 Chicago - Indianapolis - Louisville
+@cols 308 306 208 216 326
+@days Wed,Sat daily daily daily daily
+@start 8.10a 11.00p 1.00p 9.30a 9.40a
+@section A C
+0.0 | Chicago (Union Station) | 8.10 11.00 1.00 9.30 .
+7.0 | Englewood | 8.23 11.15 1.15 9.45 .
+38.0 | Crown Point | - - 1.52 10.25 .
+74.4 | North Judson (Bass Lake) | - - f2.29 11.10 .
+89.1 | Winamac | - - - 11.28 .
+116.6 | Logansport ar | - - 3.15 12.01 .
+116.6 | Logansport lv | - - 3.20 12.10 .
+131.0 | Camden, Ind. | - - f3.39 12.37 .
+135.3 | Flora, Ind. | - - f3.45 12.42 .
+154.1 | Frankfort | - 2.12 4.05 1.10 .
+170.4 | Lebanon, Ind. | - - - 1.28 .
+202.0 | Indianapolis ar | 11.45 3.25 5.00 2.05 .
+202.0 | Indianapolis lv | 11.48 3.40 5.15 2.15 9.40
+212.6 | Greenwood | - - - - -
+222.3 | Franklin, Ind. | - - - 2.42 10.16
+232.5 | Edinburg | - - f5.57 - -
+243.0 | Columbus, Ind. | - - 6.12 3.21 10.40
+261.0 | Seymour | - 4.53 6.42 3.45 11.05
+272.5 | Crothersville | - - - - -
+276.5 | Austin | - - - f4.01 11.26
+281.1 | Scottsburg | - - 7.06 4.09 11.36
+309.1 | Jeffersonville (New Albany) | - 5.47 7.37 4.37 12.07
+313.1 | Louisville (10th and Broadway) | 1.55 6.10 7.50 4.45 12.20
+
+@table t207n 207 Louisville - Indianapolis - Chicago
+@cols 315 319 309 327 307
+@days daily daily Tue,Fri daily daily
+@start 8.30a 2.00p 5.00p 8.00p 11.30p
+@section A C
+0.0 | Louisville (10th and Broadway) | 8.30 2.00 5.00 8.00 11.30
+4.0 | Jeffersonville (New Albany) | 8.40 2.11 - 8.12 11.42
+32.0 | Scottsburg | 9.08 2.40 - 8.43 -
+36.6 | Austin | f9.14 - - - -
+40.6 | Crothersville | - - - - -
+52.1 | Seymour | 9.31 3.02 - 9.05 12.37
+70.1 | Columbus, Ind. | 9.50 3.21 - 9.27 1.00
+80.6 | Edinburg | - f3.35 - - -
+90.8 | Franklin, Ind. | 10.16 3.50 - - -
+100.5 | Greenwood | - - - - -
+111.1 | Indianapolis ar | 10.40 4.18 7.03 10.20 1.50
+111.1 | Indianapolis lv | 10.50 4.30 7.05 . 2.00
+142.7 | Lebanon, Ind. | - a5.10 - . -
+159.0 | Frankfort | 11.47 5.29 - . 3.07
+177.8 | Flora, Ind. | 12.08 f5.51 - . -
+182.1 | Camden, Ind. | f12.15 f5.56 - . -
+196.5 | Logansport ar | 12.38 6.20 - . -
+196.5 | Logansport lv | 12.45 6.30 - . -
+224.0 | Winamac | 1.15 - - . 4.50
+238.7 | North Judson (Bass Lake) | 1.33 f7.13 - . -
+275.1 | Crown Point | 2.25 7.50 - . 4.55
+306.1 | Englewood | d3.10 d8.35 d10.40 . d5.40
+313.1 | Chicago (Union Station) | 3.25 8.50 10.55 . 6.00

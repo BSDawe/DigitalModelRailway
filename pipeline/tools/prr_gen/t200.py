@@ -1,19 +1,19 @@
 import sys;sys.path.insert(0,'tools');sys.path.insert(0,'tools/prr_gen')
 from t176 import *
 if __name__=='__main__':
-    X.D.update(sw8='Wed,Sat',sw9='Tue,Fri')
+    X.D.update(sw8='Wed,Sat',sw9='Tue,Fri',xsun='Mon,Tue,Wed,Thu,Fri,Sat')
     A=mk('CO=Columbus=0;PC=Plain City=17.7;MC=Milford Centre=28;UR=Urbana=47;SP=St. Paris=58;PQ=Piqua=73.1;CV=Covington=79.3;BF=Bradford=83.3;UC=Union City=104;RD=Ridgeville=117.5;RK=Red Key=125.1;DU=Dunkirk, Ind.=128.6;HC=Hartford City=138.3;UP=Upland=145.4;GC=Gas City=152.5;MA=Marion=157.6;CN=Converse=168.9;BH=Bunker Hill=183.9;LG=Logansport=197.7;WI=Winamac=225.2;NJ=North Judson (Bass Lake)=239.9;HB=Hebron=265.4;CP=Crown Point=276.3;EG=Englewood=307.3;CH=Chicago (Union Station)=314.3')
-    o=T('t200w','200 Columbus - Logansport - Chicago','''109 d p|11.50 >UR 1.00 >PQ 55 >UC 1.50 >DU 2.35 f55 >MA 3.40 >LG 4.35/45 >EG d55 10
+    o=T('t200w','200 Columbus - Logansport - Chicago','''109 d p|11.50 >UR 1.00 >PQ 55 >UC 1.50 >DU 2.35 f55 >MA 3.40 >LG 4.35/45 >EG d6.55 10
 115 d a|8.45 - r26 52 - 25 - 47 >UC 10.12 30 - 50 05 f15 f24 33 f54 10 32/45 15 33 - 25 d10 25''',A,('Union City','C'))
     o+=T('t200x','200 Marion - Chicago (No. 203)','203 d a|>MA 1.40 >LG 2.30/40 >EG d4.55 10',A,('Union City','C','C'))
     o+=T('t200e','200 Chicago - Logansport - Columbus','''216 d a|9.30 45 25 - 10 28 01/20 42 f59 18 f30 f38 50 02 - 18 38 >BF 4.10 - 25 - 05 q26 - 00
-110 d p|10.45 00 f39 >LG 1.05/13 >MA 2.05 >HC 40 00 >UC f3.40 >PQ 5.35 - 20 - - 30''',R(A),('Bradford','E','C'))
+110 d p|10.45 00 f39 >LG 1.05/13 >MA 2.05 >HC 40 00 >UC f3.40 >PQ 5.35 - 6.20 - - 7.30''',R(A),('Bradford','E','C'))
     B=mk('SF=Springfield=0;YS=Yellow Springs=9.2;XE=Xenia=19.2;DY=Dayton=35.2;BV=Brookville=48.3;WM=West Manchester=60.8;NP=New Paris=71.2;RI=Richmond=76.7;MA=Marion=150;LG=Logansport=184.3;EG=Englewood=293.9;CH=Chicago (Union Station)=300.9')
     o+=T('t201w','201 Springfield - Xenia - Richmond - Chicago (No. 203)','203 d p|10.20 40 11.10/10 54 t14 t29 - 11.53/05 1.40 2.30/40 >EG d4.55 10',B,('Richmond','C'))
     o+=T('t201e','201 Chicago - Richmond - Xenia - Springfield (No. 204)','204 d p|10.30 45 12.45/50 1.45 3.45/10 >WM 5.32 45 59/35 57 35 55',R(B),('New Paris','E','C'))
     save('p340_tables200_201.txt','''# Pennsylvania Railroad, Official Guide, May 1948, page 340 (Brendan's image, 22 Dec 2026): Tables 200 (Columbus - Logansport - Chicago) and 201 (Springfield - Dayton - Richmond - Chicago), April 25, 1948. EASTERN STANDARD TIME to Bradford / New Paris, CENTRAL from Union City / Richmond.
 # 109 The Ohioan, 110 The Ohioan; 115-215 and 216-116 The Fort Hayes (115 / 116 Bradford - Columbus also in Table 174); The Union: 907-207, 208-908 (Table 173 and 206), 906 (174). 203 and 204 go Richmond - Marion - Logansport (by Ridgeville, on the G.R.&I. line: Claude's reading). 236 and 237: Table 206.
-# 215 / 216 Cincinnati sections: Table 206: one train Logansport - Chicago with 115 / 116.
+# 215 / 216 Cincinnati sections: Table 206: one train Logansport - Chicago with 115 / 116. At Logansport 216's Columbus section leaves 12.20, the Cincinnati and Louisville sections 12.10.
 # Tables 202 (Indianapolis - Vincennes), 203 (Columbus - Madison), 204 (Lebanon, Hempstead, Middletown): freight service only: nothing. Marion's miles in 201 are approximate.
 ''',o)
     C=mk('CH=Chicago (Union Station)=0;EG=Englewood=7;CP=Crown Point=38;HB=Hebron=48.9;NJ=North Judson (Bass Lake)=74.4;WI=Winamac=89.1;LG=Logansport=116.6;KO=Kokomo=139.3;EL=Elwood=161;AN=Anderson=175.9;NC=New Castle, Ind.=197.4;HG=Hagerstown, Ind.=208.5;RI=Richmond=224.2;EA=Eaton=240.5;CA=Camden, Ohio=249.3;HA=Hamilton=268.1;NO=Norwood (Cincinnati)=288.8;WP=Winton Place (Cincinnati)=293.3;CI=Cincinnati (Union Terminal)=298')
