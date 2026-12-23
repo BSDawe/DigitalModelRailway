@@ -100,6 +100,7 @@ for k, t in T.items():
         for j in range(idx[0], idx[-1] + 1):
             r = t['rows'][j]; c = r['cells'][i]; n = strip(r['st'])
             if c is None or (not aux and k in ONLY and n not in ONLY[k]): continue
+            if k[:4] == 't107' and n == 'Huntingdon': continue             # Huntingdon - Mt. Dallas is the Huntingdon & Broad Top Mountain's (shortlines_build), joined in real_ends.py
             if aux: s = n
             else:
                 s = station(b, n)

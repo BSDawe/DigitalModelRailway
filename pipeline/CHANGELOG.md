@@ -5075,3 +5075,8 @@ Track: the Bala - Ardmore line of before 1850 out; Brendan's curve onto the Harr
 Trains that ran in and out of a branch at a junction (Brendan, 23 Dec 2026, Frankford Junction): the station stood on the branch. Moved to the junction itself: Frankford Junction, Sea Girt, Glassboro, Winslow Junction, Jamesburg, Morrow, Bradford, Hudson and Ravenna (the printed miles agree). The Chestnut Hill trains have their own platforms at North Philadelphia, on the curve. Winslow Junction has a short link from the main line to the Cape May line (Claude, estimated).
 Nineteen westbound expresses, the Broadway Limited (29) among them, were drawn down to 30th Street and back though they pass it by; 710 and 732 into Exchange Place by way of Pennsylvania Station: both corrected.
 Left as real reversals, the printed miles agreeing with the station: Logansport, Emporium, Baltimore (Harrisburg - Washington trains), Lock Haven, Bellefonte. tools/find_reversals.py lists places where a line turns back on itself.
+
+## Version 482
+
+The Huntingdon & Broad Top Mountain Railroad (Brendan's track and Official Guide table of April 25, 1948): Huntingdon - Saxton - Mt. Dallas, eight trains with every stop, steel blue (Claude's pick). Nos. 2, 22, 3 and 23 go through to and from Bedford as the Pennsylvania's 776, 780, 777 and 779, joined at Mt. Dallas; the straight estimate is gone.
+Three pieces of track at Pittsburgh from Brendan (Mississippi Rails, Pennsylvania state file): the west leg of the Brilliant Cut-off at East Liberty and its curves to the Allegheny Valley line and to the Aspinwall side. The Oil City and Apollo trains (Tables 135 and 141) now run by the main line through Shadyside, Roup and East Liberty and over the cut-off, no longer along the river.

@@ -14,7 +14,7 @@
 #train col=c12 num=600 dir=down days="daily" kind=passenger name="The Governor"
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
 0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,3.00p,9.50p,4.50p,6.35a,9.05a,10.30p,3.15a,,,,,,
-4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,3.11p,9.35p,4.37p,6.23a,9.17a,10.41p,3.25a,,,,,,
+4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",1,E,3.11p,9.35p,4.37p,6.23a,9.17a,10.41p,3.25a,,,,,,
 6.6,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,,9.28p,4.30p,,9.23a,,3.30a,,,,,,
 8.1,"Swissvale, Pa.|PRR_SWISSVALE_PA",0,E,,9.23p,,,,,,,,,,,
 10.1,"Braddock, Pa.|PRR_BRADDOCK_PA",0,E,,9.18p,,,9.30a,,3.41a,,,,,,

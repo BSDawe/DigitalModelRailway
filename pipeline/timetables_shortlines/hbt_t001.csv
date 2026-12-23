@@ -1,0 +1,28 @@
+# Huntingdon & Broad Top Mountain Railroad, Huntingdon - Saxton - Mt. Dallas - Bedford (Official Guide, May 1948; table dated April 25, 1948; Brendan's image, 23 Dec 2026; private repo scans/og1948_shortlines_ne/hbt.png).
+# Eastern time as printed. Mt. Dallas - Bedford is the Pennsylvania's: its Table 107 prints the same trains as 776 / 780 out and 777 / 779 back; that part is drawn by prr_build and joined (real_ends.py). f = on signal.
+#train col=No2 num=2 dir=down days="ex Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 2, daily except Sunday (Official Guide, May 1948; Eastern time). On to Bedford as the Pennsylvania's No. 776."
+#train col=No4 num=4 dir=down days="ex Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No22 num=22 dir=down days="Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 22, Sundays only (Official Guide, May 1948; Eastern time). On to Bedford as the Pennsylvania's No. 780."
+#train col=No24 num=24 dir=down days="Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 24, Sundays only (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=up days="ex Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=up days="ex Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 3, daily except Sunday (Official Guide, May 1948; Eastern time). From Bedford as the Pennsylvania's No. 777."
+#train col=No21 num=21 dir=up days="Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 21, Sundays only (Official Guide, May 1948; Eastern time)."
+#train col=No23 num=23 dir=up days="Sun" kind=passenger note="Huntingdon & Broad Top Mountain No. 23, Sundays only (Official Guide, May 1948; Eastern time). From Bedford as the Pennsylvania's No. 779."
+mile,station,principal,prov,tz,No2,No4,No22,No24,No1,No3,No21,No23
+0,"Huntingdon, Pa.",1,PA,E,lv 9.00a,lv 3.00p,lv 9.40a,lv 3.20p,ar 8.25a,ar 2.49p,ar 9.10a,ar 2.48p
+4.4,"McConnellstown, Pa.",0,PA,E,9.11a,f3.19p,9.49a,f3.29p,f8.13a,2.37p,f8.58a,f2.38p
+6.9,"Hesston, Pa.",0,PA,E,9.16a,f3.24p,9.54a,f3.34p,f8.09a,2.32p,f8.54a,f2.33p
+9.5,"Brumbaugh, Pa.",0,PA,E,f9.22a,f3.29p,f10.00a,f3.39p,f8.03a,f2.26p,f8.48a,f2.27p
+11.1,"Marklesburg, Pa.",0,PA,E,9.26a,f3.33p,f10.04a,f3.43p,f7.59a,2.22p,f8.44a,f2.22p
+14.5,"Entriken, Pa.",0,PA,E,9.33a,f3.40p,f10.11a,f3.50p,f7.52a,2.15p,f8.37a,f2.15p
+17.7,"Hummel, Pa.",0,PA,E,f9.39a,f3.46p,f10.17a,f3.56p,f7.46a,f2.09p,f8.31a,f2.08p
+20.0,"Cove, Pa.",0,PA,E,f9.43a,f3.49p,f10.21a,f3.59p,f7.42a,f2.05p,f8.27a,f2.04p
+24.1,"Saxton, Pa.",1,PA,E,9.55a,ar 4.00p,10.29a,ar 4.10p,lv 7.35a,1.56p,lv 8.20a,1.56p
+26.6,"Clark, Pa.",0,PA,E,f10.01a,,f10.34a,,,f1.46p,,f1.48p
+29.4,"Riddlesburg, Pa.",0,PA,E,10.10a,,f10.41a,,,f1.41p,,f1.43p
+31.5,"Hopewell, Pa.",0,PA,E,10.16a,,f10.47a,,,f1.35p,,f1.38p
+35.7,"Cypher, Pa.",0,PA,E,f10.26a,,f10.56a,,,f1.27p,,f1.29p
+38.1,"Brallier, Pa.",0,PA,E,f10.31a,,f11.00a,,,f1.23p,,f1.25p
+39.9,"Tatesville, Pa.",0,PA,E,f10.35a,,f11.03a,,,f1.20p,,f1.22p
+43.0,"Everett, Pa.",0,PA,E,10.48a,,11.16a,,,1.13p,,1.14p
+44.0,"Mt. Dallas, Pa.",1,PA,E,ar 10.53a,,ar 11.19a,,,lv 1.00p,,lv 1.02p

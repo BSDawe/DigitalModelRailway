@@ -22,7 +22,7 @@ mile,station,principal,tz,c0,c1,c2
 20.6,"Glenover, Pa.|PRR_GLENOVER_PA",0,E,,,f4.13p
 21.5,"Blawnox, Pa.|PRR_BLAWNOX_PA",0,E,4.51p,5.11a,4.10p
 23.6,"Aspinwall, Pa.|PRR_ASPINWALL_PA",0,E,4.57p,f5.05a,4.06p
-26.7,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,5.08p,4.57a,3.57p
-27.6,"Roup, Pa.|PRR_ROUP_PA",0,E,,4.55a,3.55p
-28.1,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,,,3.53p
+26.7,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",1,E,5.08p,4.57a,3.57p
+27.6,"Roup, Pa.|PRR_ROUP_PA",1,E,,4.55a,3.55p
+28.1,"Shadyside, Pa.|PRR_SHADYSIDE_PA",1,E,,,3.53p
 31.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.18p,4.45a,3.45p

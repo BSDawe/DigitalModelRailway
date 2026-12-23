@@ -54,7 +54,7 @@ mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
 110.2,"Verona, Pa.|PRR_VERONA_PA",0,E,f8.05p,9.38a,7.06a,4.49p,3.53p,5.47a,6.03a,3.47p,12.36p,4.48p,6.39a,5.19p
 111.7,"Sandy Creek, Pa.|PRR_SANDY_CREEK_PA",0,E,,,,,,,,,,,,f5.16p
 112.9,"Nadine, Pa.|PRR_NADINE_PA",0,E,,,,f4.41p,,,f6.08a,f3.40p,f12.30p,,f6.45a,f5.13p
-117.0,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,8.23p,9.22a,7.23a,4.33p,4.09p,5.28a,6.18a,3.31p,12.20p,5.05p,6.58a,5.04p
-117.9,"Roup, Pa.|PRR_ROUP_PA",0,E,,,7.25a,4.30p,,,,,,,7.00a,5.02p
-118.4,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,,,7.27a,4.28p,4.12p,,,3.28p,,,7.02a,5.00p
+117.0,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",1,E,8.23p,9.22a,7.23a,4.33p,4.09p,5.28a,6.18a,3.31p,12.20p,5.05p,6.58a,5.04p
+117.9,"Roup, Pa.|PRR_ROUP_PA",1,E,,,7.25a,4.30p,,,,,,,7.00a,5.02p
+118.4,"Shadyside, Pa.|PRR_SHADYSIDE_PA",1,E,,,7.27a,4.28p,4.12p,,,3.28p,,,7.02a,5.00p
 121.6,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,8.35p,9.10a,7.35a,4.20p,4.20p,5.15a,6.30a,3.20p,12.10p,5.15p,7.10a,4.52p

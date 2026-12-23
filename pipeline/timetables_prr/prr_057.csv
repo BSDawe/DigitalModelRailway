@@ -9,8 +9,8 @@
 #train col=c7 num=522 dir=down days="ex Sun" kind=passenger
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
 0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.30a,8.15a,7.30a,4.45p,4.25p,4.10p,1.30p,5.55a
-3.2,"Shadyside, Pa.|PRR_SHADYSIDE_PA",0,E,5.38a,8.07a,7.22a,4.37p,4.33p,4.02p,1.38p,6.03a
-4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,5.43a,8.03a,7.18a,4.33p,4.38p,3.58p,1.42p,6.07a
+3.2,"Shadyside, Pa.|PRR_SHADYSIDE_PA",1,E,5.38a,8.07a,7.22a,4.37p,4.33p,4.02p,1.38p,6.03a
+4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",1,E,5.43a,8.03a,7.18a,4.33p,4.38p,3.58p,1.42p,6.07a
 5.6,"Homewood, Pa.|PRR_HOMEWOOD_PA",0,E,5.46a,8.00a,7.15a,4.30p,4.41p,3.54p,1.45p,6.10a
 6.6,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,5.49a,7.57a,7.12a,4.27p,4.45p,3.51p,1.48p,6.13a
 7.3,"Edgewood, Pa.|PRR_EDGEWOOD_PA",0,E,5.51a,7.55a,7.09a,4.25p,4.47p,3.48p,1.50p,6.15a

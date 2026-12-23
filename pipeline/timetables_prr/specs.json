@@ -988,18 +988,6 @@
 "n": 6
 },
 {
-"key": "prr_081",
-"road": "prr",
-"ends": [
-"Huntingdon",
-"Bedford"
-],
-"src": [
-"107"
-],
-"n": 4
-},
-{
 "key": "prr_082",
 "road": "prr",
 "ends": [
@@ -1010,6 +998,18 @@
 "192h"
 ],
 "n": 2
+},
+{
+"key": "prr_110",
+"road": "prr",
+"ends": [
+"Mt. Dallas",
+"Bedford"
+],
+"src": [
+"107"
+],
+"n": 4
 },
 {
 "key": "prr_083",
@@ -1275,8 +1275,8 @@
 "PRR_HUNTINGDON_PA": {
 "name": "Huntingdon, Pa.",
 "p": [
--78.0121,
-40.4837
+-78.012183,
+40.483684
 ]
 },
 "PRR_TYRONE_PA": {
@@ -4775,15 +4775,15 @@
 "PRR_MT_DALLAS_PA": {
 "name": "Mt. Dallas, Pa.",
 "p": [
--78.38206,
-40.00634
+-78.39752,
+40.011496
 ]
 },
 "PRR_LUTZVILLE_PA": {
 "name": "Lutzville, Pa.",
 "p": [
--78.429657,
-40.013151
+-78.43492,
+40.00807
 ]
 },
 "PRR_BEDFORD_PA": {
@@ -5279,22 +5279,22 @@
 "PRR_EDGEWOOD_PA": {
 "name": "Edgewood, Pa.",
 "p": [
--79.885096,
-40.433366
+-79.885273,
+40.434225
 ]
 },
 "PRR_SWISSVALE_PA": {
 "name": "Swissvale, Pa.",
 "p": [
--79.886975,
-40.422332
+-79.886862,
+40.422665
 ]
 },
 "PRR_HAWKINS_RANKIN_PA": {
 "name": "Hawkins (Rankin), Pa.",
 "p": [
--79.875671,
-40.414056
+-79.87642,
+40.414163
 ]
 },
 "PRR_COPELAND_PA": {
@@ -5307,8 +5307,8 @@
 "PRR_BRADDOCK_PA": {
 "name": "Braddock, Pa.",
 "p": [
--79.864227,
-40.402295
+-79.86446,
+40.402476
 ]
 },
 "PRR_BESSEMER_PA": {
@@ -5342,8 +5342,8 @@
 "PRR_PITCAIRN_PA": {
 "name": "Pitcairn, Pa.",
 "p": [
--79.781237,
-40.400193
+-79.781579,
+40.400209
 ]
 },
 "PRR_TRAFFORD_PA": {
@@ -5405,8 +5405,8 @@
 "PRR_IRWIN_PA": {
 "name": "Irwin, Pa.",
 "p": [
--79.710193,
-40.335514
+-79.710737,
+40.335761
 ]
 },
 "PRR_LARIMER_PA": {
@@ -5552,22 +5552,22 @@
 "PRR_NADINE_PA": {
 "name": "Nadine, Pa.",
 "p": [
--79.868793,
-40.483018
+-79.874263,
+40.481849
 ]
 },
 "PRR_SANDY_CREEK_PA": {
 "name": "Sandy Creek, Pa.",
 "p": [
--79.850555,
-40.490099
+-79.853188,
+40.488199
 ]
 },
 "PRR_VERONA_PA": {
 "name": "Verona, Pa.",
 "p": [
--79.844373,
-40.509254
+-79.844543,
+40.508068
 ]
 },
 "PRR_EDGEWATER_PA": {
@@ -5846,113 +5846,113 @@
 "PRR_ASPINWALL_PA": {
 "name": "Aspinwall, Pa.",
 "p": [
--79.891637,
-40.486477
+-79.904108,
+40.488449
 ]
 },
 "PRR_BLAWNOX_PA": {
 "name": "Blawnox, Pa.",
 "p": [
--79.856935,
-40.494162
+-79.868073,
+40.488459
 ]
 },
 "PRR_GLENOVER_PA": {
 "name": "Glenover, Pa.",
 "p": [
--79.851053,
-40.505249
+-79.85539,
+40.495382
 ]
 },
 "PRR_HULTON_FERRY_PA": {
 "name": "Hulton Ferry, Pa.",
 "p": [
--79.847332,
-40.531723
+-79.851862,
+40.521104
 ]
 },
 "PRR_HARMARVILLE_PA": {
 "name": "Harmarville, Pa.",
 "p": [
--79.840389,
-40.536134
+-79.849846,
+40.527162
 ]
 },
 "PRR_CHESWICK_PA": {
 "name": "Cheswick, Pa.",
 "p": [
--79.805549,
-40.540387
+-79.82153,
+40.540206
 ]
 },
 "PRR_COLFAX_PA": {
 "name": "Colfax, Pa.",
 "p": [
--79.782958,
-40.53632
+-79.799333,
+40.538579
 ]
 },
 "PRR_SPRINGDALE_PA": {
 "name": "Springdale, Pa.",
 "p": [
--79.771607,
-40.542053
+-79.785959,
+40.536435
 ]
 },
 "PRR_WEST_NEW_KENSINGTON_PA": {
 "name": "West New Kensington, Pa.",
 "p": [
--79.773535,
-40.562801
+-79.770358,
+40.553649
 ]
 },
 "PRR_GLASSMERE_PA": {
 "name": "Glassmere, Pa.",
 "p": [
--79.778126,
-40.577075
+-79.775947,
+40.56829
 ]
 },
 "PRR_CREIGHTON_PA": {
 "name": "Creighton, Pa.",
 "p": [
--79.777167,
-40.584786
+-79.778126,
+40.577075
 ]
 },
 "PRR_WEST_TARENTUM_PA": {
 "name": "West Tarentum, Pa.",
 "p": [
--79.768807,
-40.594395
+-79.773244,
+40.590132
 ]
 },
 "PRR_TARENTUM_PA": {
 "name": "Tarentum, Pa.",
 "p": [
--79.758609,
-40.600151
+-79.763551,
+40.597743
 ]
 },
 "PRR_BRACKENRIDGE_PA": {
 "name": "Brackenridge, Pa.",
 "p": [
--79.740868,
-40.606708
+-79.743562,
+40.605839
 ]
 },
 "PRR_NATRONA_PA": {
 "name": "Natrona, Pa.",
 "p": [
--79.725967,
-40.613769
+-79.727633,
+40.611983
 ]
 },
 "PRR_FREEPORT_PA": {
 "name": "Freeport, Pa.",
 "p": [
--79.688252,
-40.671538
+-79.689584,
+40.671262
 ]
 },
 "PRR_BAGDAD_PA": {

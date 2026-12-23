@@ -950,7 +950,9 @@
         "timetables_shortlines/npr_t001.csv",
         "traces/shortlines/npr.geojson",
         "timetables_shortlines/sv_t001.csv",
-        "traces/shortlines/sv.geojson"
+        "traces/shortlines/sv.geojson",
+        "timetables_shortlines/hbt_t001.csv",
+        "traces/shortlines/hbt.geojson"
       ]
     },
     {
