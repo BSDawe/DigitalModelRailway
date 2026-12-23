@@ -16,9 +16,11 @@ def P(txt,ks):
                 if '.' in p1:cur,p1=p1.split('.');cur=int(cur);last=0
                 a=int(p1)
                 if a<last:cur=cur%12+1
-                c1=cur;b=int(p2)
+                c1=cur
+                if '.' in p2:cur,p2=p2.split('.');cur=int(cur);a0=a;a=-1
+                b=int(p2)
                 if b<a:cur=cur%12+1
-                last=b;r.append('%s%d.%02d/%d.%02d'%(q,c1,a,cur,b));continue
+                last=b;r.append('%s%d.%02d/%d.%02d'%(q,c1,int(p1),cur,b));continue
             if '.' in y:cur,m=map(int,y.split('.'))
             else:
                 m=int(y)

@@ -1,0 +1,145 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 340 (Brendan's image, 22 Dec 2026): Tables 200 (Columbus - Logansport - Chicago) and 201 (Springfield - Dayton - Richmond - Chicago), April 25, 1948. EASTERN STANDARD TIME to Bradford / New Paris, CENTRAL from Union City / Richmond.
+# 109 The Ohioan, 110 The Ohioan; 115-215 and 216-116 The Fort Hayes (115 / 116 Bradford - Columbus also in Table 174); The Union: 907-207, 208-908 (Table 173 and 206), 906 (174). 203 and 204 go Richmond - Marion - Logansport (by Ridgeville, on the G.R.&I. line: Claude's reading). 236 and 237: Table 206.
+# 215 / 216 Cincinnati sections: Table 206: one train Logansport - Chicago with 115 / 116.
+# Tables 202 (Indianapolis - Vincennes), 203 (Columbus - Madison), 204 (Lebanon, Hempstead, Middletown): freight service only: nothing. Marion's miles in 201 are approximate.
+@table t200w 200 Columbus - Logansport - Chicago
+@cols 109 115
+@days daily daily
+@start 11.50p 8.45a
+@section A E
+0.0 | Columbus | 11.50 8.45
+17.7 | Plain City | - -
+28.0 | Milford Centre | - r9.26
+47.0 | Urbana | 1.00 9.52
+58.0 | St. Paris | - -
+73.1 | Piqua | 1.55 10.25
+79.3 | Covington | - -
+83.3 | Bradford | - 10.47
+@tz C
+104.0 | Union City | 1.50 10.12
+117.5 | Ridgeville | - 10.30
+125.1 | Red Key | - -
+128.6 | Dunkirk, Ind. | 2.35 10.50
+138.3 | Hartford City | f2.55 11.05
+145.4 | Upland | - f11.15
+152.5 | Gas City | - f11.24
+157.6 | Marion | 3.40 11.33
+168.9 | Converse | - f11.54
+183.9 | Bunker Hill | - 12.10
+197.7 | Logansport ar | 4.35 12.32
+197.7 | Logansport lv | 4.45 12.45
+225.2 | Winamac | - 1.15
+239.9 | North Judson (Bass Lake) | - 1.33
+265.4 | Hebron | - -
+276.3 | Crown Point | - 2.25
+307.3 | Englewood | d4.55 d3.10
+314.3 | Chicago (Union Station) | 5.10 3.25
+
+@table t200x 200 Marion - Chicago (No. 203)
+@cols 203
+@days daily
+@start 1.40a
+@section A C
+0.0 | Columbus | .
+17.7 | Plain City | .
+28.0 | Milford Centre | .
+47.0 | Urbana | .
+58.0 | St. Paris | .
+73.1 | Piqua | .
+79.3 | Covington | .
+83.3 | Bradford | .
+@tz C
+104.0 | Union City | .
+117.5 | Ridgeville | .
+125.1 | Red Key | .
+128.6 | Dunkirk, Ind. | .
+138.3 | Hartford City | .
+145.4 | Upland | .
+152.5 | Gas City | .
+157.6 | Marion | 1.40
+168.9 | Converse | -
+183.9 | Bunker Hill | -
+197.7 | Logansport ar | 2.30
+197.7 | Logansport lv | 2.40
+225.2 | Winamac | -
+239.9 | North Judson (Bass Lake) | -
+265.4 | Hebron | -
+276.3 | Crown Point | -
+307.3 | Englewood | d4.55
+314.3 | Chicago (Union Station) | 5.10
+
+@table t200e 200 Chicago - Logansport - Columbus
+@cols 216 110
+@days daily daily
+@start 9.30a 10.45p
+@section A C
+0.0 | Chicago (Union Station) | 9.30 10.45
+7.0 | Englewood | 9.45 11.00
+38.0 | Crown Point | 10.25 f11.39
+48.9 | Hebron | - -
+74.4 | North Judson (Bass Lake) | 11.10 -
+89.1 | Winamac | 11.28 -
+116.6 | Logansport ar | 12.01 1.05
+116.6 | Logansport lv | 12.20 1.13
+130.4 | Bunker Hill | 12.42 -
+145.4 | Converse | f12.59 -
+156.7 | Marion | 1.18 2.05
+161.8 | Gas City | f1.30 -
+168.9 | Upland | f1.38 -
+176.0 | Hartford City | 1.50 2.40
+185.7 | Dunkirk, Ind. | 2.02 3.00
+189.2 | Red Key | - -
+196.8 | Ridgeville | 2.18 -
+210.3 | Union City | 2.38 f3.40
+@tz E
+231.0 | Bradford | 4.10 -
+235.0 | Covington | - -
+241.2 | Piqua | 4.25 5.35
+256.3 | St. Paris | - -
+267.3 | Urbana | 5.05 6.20
+286.3 | Milford Centre | q5.26 -
+296.6 | Plain City | - -
+314.3 | Columbus | 6.00 6.30
+
+@table t201w 201 Springfield - Xenia - Richmond - Chicago (No. 203)
+@cols 203
+@days daily
+@start 10.20p
+@section A E
+0.0 | Springfield | 10.20
+9.2 | Yellow Springs | 10.40
+19.2 | Xenia | 11.10
+35.2 | Dayton | 11.54
+48.3 | Brookville | t12.14
+60.8 | West Manchester | t12.29
+71.2 | New Paris | -
+@tz C
+76.7 | Richmond ar | 11.53
+76.7 | Richmond lv | 12.05
+150.0 | Marion | 1.40
+184.3 | Logansport ar | 2.30
+184.3 | Logansport lv | 2.40
+293.9 | Englewood | d4.55
+300.9 | Chicago (Union Station) | 5.10
+
+@table t201e 201 Chicago - Richmond - Xenia - Springfield (No. 204)
+@cols 204
+@days daily
+@start 10.30p
+@section A C
+0.0 | Chicago (Union Station) | 10.30
+7.0 | Englewood | 10.45
+116.6 | Logansport ar | 12.45
+116.6 | Logansport lv | 12.50
+150.9 | Marion | 1.45
+224.2 | Richmond ar | 3.45
+224.2 | Richmond lv | 4.10
+@tz E
+229.7 | New Paris | -
+240.1 | West Manchester | 5.32
+252.6 | Brookville | 5.45
+265.7 | Dayton ar | 5.59
+265.7 | Dayton lv | 6.35
+281.7 | Xenia | 6.57
+291.7 | Yellow Springs | 7.35
+300.9 | Springfield | 7.55

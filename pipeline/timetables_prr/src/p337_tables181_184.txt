@@ -1,0 +1,146 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 337 (Brendan's image, 22 Dec 2026): Tables 181 (Pittsburgh - Toledo - Detroit, from Mansfield), 182 (Hudson - Akron), 184 (Cleveland - Akron - Columbus), April 25, 1948. EASTERN STANDARD TIME.
+# Pittsburgh - Mansfield of 69, 105, 53 and 68, 106, 52 is in Table 170; 105 arrives Mansfield 2.15; 452 waits there for 52 (leaves 3.42). Names: 69 / 68 The Red Arrow, 105 Detroit Express, 106 Pittsburgh Express, 453 / 452 with The Fort Pitt.
+# The four-figure trains connect at Hudson with the train of the first three figures. 3530, 3531: not July 5 (the black square).
+# Table 183 (Pittsburgh - Columbus - Cincinnati via Youngstown, 45-624, 625-34): trains of Tables 170, 179 and 184, changing at Orrville. Table 184a (New Castle Junction - New Castle): bus: nothing.
+# Beyond Toledo: the Pere Marquette / C.&O. or the P.R.R.'s own line to Detroit: see the trace.
+@table t181n 181 Mansfield - Toledo - Detroit
+@cols 69 105 453
+@days daily daily daily
+@start 4.56a 2.18a 12.45p
+@section A E
+175.3 | Mansfield | 4.56 2.18 12.45
+192.6 | Tiro | - - -
+198.7 | New Washington | - - 1.17
+202.4 | Carrothers | - - -
+208.6 | Bloomville | - - -
+218.6 | Tiffin | 5.45 3.31 1.42
+226.1 | Maple Grove | - - -
+228.0 | Bettsville | - - f1.55
+229.8 | Burgoon | - - -
+235.3 | Helena | - - -
+238.7 | Gibsonburg | - - 2.07
+243.8 | Woodville | - - -
+261.1 | Toledo (Summit Street Station) | 6.35 4.55 2.48
+281.6 | Monroe | n7.03 f5.29 f3.16
+317.3 | Detroit (Fort Street Station) | 7.55 6.40 4.10
+
+@table t181s 181 Detroit - Toledo - Mansfield
+@cols 452 68 106
+@days daily daily daily
+@start 11.40a 5.45p 11.00p
+@section A E
+0.0 | Detroit (Fort Street Station) | 11.40 5.45 11.00
+35.7 | Monroe | n12.34 n6.30 a11.56
+56.2 | Toledo (Summit Street Station) | 1.10 7.02 12.35
+73.5 | Woodville | - - -
+78.6 | Gibsonburg | 1.41 - -
+82.0 | Helena | f1.45 - -
+87.5 | Burgoon | - - -
+89.3 | Bettsville | 1.56 - -
+91.2 | Maple Grove | - - -
+98.7 | Tiffin | 2.16 7.51 1.35
+108.7 | Bloomville | 2.30 - -
+114.9 | Carrothers | - - -
+118.6 | New Washington | 2.46 - -
+124.7 | Tiro | f2.55 - -
+142.0 | Mansfield | 3.42 8.48 2.35
+
+@table t182s 182 Hudson - Akron
+@cols 3530 3620 3190 3220 3280 3630 3290
+@days Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily
+@start 6.15a 7.46a 10.50a 2.00p 4.50p 7.00p 10.40p
+@section A E
+25.4 | Hudson | 6.15 7.46 10.50 2.00 4.50 7.00 10.40
+33.2 | Cuyahoga Falls | 6.29 7.58 11.04 2.15 5.02 7.12 10.52
+38.2 | Akron | 6.37 8.06 11.15 2.25 5.10 7.22 11.00
+
+@table t182n 182 Akron - Hudson
+@cols 3531 3621 3181 3221 3231 3631 3291
+@days Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily
+@start 5.30a 7.10a 9.25a 1.20p 4.00p 6.20p 9.45p
+@section A E
+0.0 | Akron | 5.30 7.10 9.25 1.20 4.00 6.20 9.45
+5.0 | Cuyahoga Falls | 5.39 7.19 9.34 1.29 4.09 6.29 9.53
+12.8 | Hudson | 5.52 7.30 9.47 1.42 4.20 6.42 10.08
+
+@table t184s 184 Cleveland - Akron - Columbus
+@cols 624
+@days daily
+@start 8.45p
+@section A E
+0.0 | Cleveland (Penna. Station) | 8.45
+3.2 | Euclid Avenue (Cleveland) | 8.53
+4.6 | Woodland Avenue (Cleveland) | -
+6.9 | Harvard Avenue (Cleveland) | -
+13.8 | Bedford | -
+19.3 | Macedonia | f9.15
+25.4 | Hudson | 9.25
+33.2 | Cuyahoga Falls | f9.37
+38.2 | Akron ar | 9.48
+38.2 | Akron lv | 10.00
+45.6 | Barberton | 10.17
+51.8 | Clinton | f10.25
+52.6 | Warwick | f10.28
+57.6 | Marshalville | f10.38
+62.4 | Orrville ar | 10.47
+62.4 | Orrville lv | 11.12
+70.3 | Apple Creek | f11.25
+76.2 | Fredericksburg | f11.35
+80.5 | Holmesville | f11.41
+86.1 | Millersburg | 11.53
+92.0 | Killbuck | f12.03
+98.1 | Glenmont | -
+106.3 | Brink Haven | f12.34
+110.5 | Danville | f12.42
+115.2 | Howard | f12.49
+119.6 | Gambier | f12.57
+125.3 | Mt. Vernon | 1.11
+130.0 | Bangs | f1.19
+134.2 | Mount Liberty | f1.25
+138.7 | Centerburg | f1.30
+144.5 | Condit | f1.39
+148.6 | Sunbury | f1.44
+150.4 | Galena | f1.48
+157.4 | Westerville | f2.01
+169.7 | Columbus | 2.30
+
+@table t184n 184 Columbus - Akron - Cleveland
+@cols 625
+@days daily
+@start 3.05a
+@section A E
+0.0 | Columbus | 3.05
+12.3 | Westerville | -
+19.3 | Galena | -
+21.1 | Sunbury | .
+25.2 | Condit | -
+31.0 | Centerburg | -
+35.5 | Mount Liberty | -
+39.7 | Bangs | -
+44.4 | Mt. Vernon | 4.20
+50.1 | Gambier | -
+54.5 | Howard | -
+59.2 | Danville | -
+63.4 | Brink Haven | -
+71.6 | Glenmont | f5.08
+77.7 | Killbuck | -
+83.6 | Millersburg | 5.28
+89.2 | Holmesville | -
+93.5 | Fredericksburg | -
+99.4 | Apple Creek | -
+107.3 | Orrville ar | 6.00
+107.3 | Orrville lv | 6.15
+112.1 | Marshalville | -
+117.1 | Warwick | -
+117.9 | Clinton | -
+124.1 | Barberton | 6.43
+131.5 | Akron ar | 6.55
+131.5 | Akron lv | 7.15
+136.5 | Cuyahoga Falls | 7.27
+144.3 | Hudson | 7.42
+150.4 | Macedonia | -
+155.9 | Bedford | -
+162.8 | Harvard Avenue (Cleveland) | 8.08
+165.1 | Woodland Avenue (Cleveland) | -
+166.5 | Euclid Avenue (Cleveland) | 8.19
+169.7 | Cleveland (Penna. Station) | 8.30

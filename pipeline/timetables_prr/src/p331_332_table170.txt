@@ -1,0 +1,331 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 331 and 332 (Brendan's images, 22 Dec 2026): Table 170, Pittsburgh - Chicago, both ways, April 25, 1948. EASTERN STANDARD TIME Pittsburgh - Van Wert, CENTRAL STANDARD TIME Fort Wayne - Chicago.
+# Additional trains Pittsburgh - Enon: Table 175 (another of that number, not the Waynesburg one). Table 171 (Alliance - East Liverpool): freight service only: nothing.
+# 45 and 34 run between Beaver Falls / Rochester and Alliance by Youngstown and Niles (not by Salem); 34 stands at Orrville 4.15 - 6.40 a.m.
+# 105 and 106, 69 and 68: to and from Detroit from Mansfield. 201 / 200 (The Southland, Florida), 1 / 7 and 8 / 14 (Detroit, with the Wabash): Fort Wayne - Chicago here. 201 takes 37 minutes from Englewood to Chicago as printed. 39 / 38 and 363 / 362: Cleveland trains to and from Alliance.
+# Days: 455, 454, 456 do not run July 5; 458 (Sundays) does. 44 daily except Saturday and 144 Saturdays, the days they leave Chicago. 144 also stops on signal at New Brighton (no time printed).
+# Signs: a to receive on signal; b, d to discharge; c to receive; e, i, p, t, u, v, y, z, n for long-distance passengers on signal or notice; f on signal; o daily except Sunday; q (the black square) for passengers from Toledo and beyond; s Sundays only.
+@table t170w 170 Pittsburgh - Chicago
+@cols 59 29 71 23 79 53 43 123 113 45 63 105 5 77 49 69 39 363
+@days daily daily daily daily daily daily daily Sun exSun daily daily daily daily daily daily daily daily daily
+@name 59 Liberty Limited
+@name 29 Broadway Limited
+@name 71 The Admiral
+@name 23 Manhattan Limited
+@name 79 The Pennsylvanian
+@name 53 The Fort Pitt
+@name 63 The Golden Triangle
+@name 5 Pennsylvania Limited
+@name 77 The Trail Blazer
+@name 49 The General
+@name 69 The Red Arrow
+@name 39 The Clevelander
+@start 12.19a 12.52a 2.06a 4.58a 8.05a 8.30a 9.50a 1.30p 1.30p 6.00p 10.00p 10.10p 10.55p 11.21p 11.52p 1.30a 4.20a 4.15p
+@section A E
+0 | Pittsburgh (Penna. Station) | 12.19 12.52 2.06 4.58 8.05 8.30 9.50 1.30 1.30 6.00 10.00 10.10 10.55 11.21 11.52 1.30 4.20 4.15
+1.0 | Federal Street (Pittsburgh) | - - - - - - - - - 6.04 - - - - - - - 4.19
+12.5 | Sewickley | - - - - - 8.49 10.10 1.50 1.50 6.20 f10.18 10.29 - - - - - 4.35
+16.5 | Ambridge | - - - - - - - - 1.58 6.29 - - - - - - - -
+23.9 | Freedom | - - - - - - - - - - - - - - - - - -
+25.8 | Rochester | - - - - - 9.05 10.28 2.07 2.10 6.43 10.34 10.45 - - - - - 4.51
+29.0 | New Brighton | - - - - - - - - - - - - - - - - - -
+30.3 | Beaver Falls | - - - - - 9.14 - - - 6.54 a10.40 10.51 - - - - - 4.58
+36.5 | Highland | - - - - - - - - - - - - - - - - - -
+40.2 | New Galilee | - - - - - - - - f2.28 - - - - - - - - -
+45.2 | Enon | - - - - - - - - - - - - - - - - - -
+49.9 | East Palestine | - - - - - 9.42 11.01 - - - - - - - - - - 5.24
+54.3 | New Waterford | - - - - - - - - 2.44 - - - - - - - - -
+59.7 | Columbiana | - - - - - - - - 2.50 - - - - - - - - -
+63.1 | Leetonia | - - - - - - - - 2.55 - - - - - - - - -
+69.6 | Salem | - - - - - 10.06 11.25 3.00 3.07 - 11.30 11.39 - - - - f5.40 5.50
+75.6 | Garfield | - - - - - - - - f3.14 - - - - - - - - -
+77.7 | Beloit | - - - - - - - - - - - - - - - - - -
+79.0 | Sebring | - - - - - - - - - - - - - - - - - -
+83.0 | Alliance | - - - 6.37 - 10.27 11.49 3.20 3.30 9.06 11.48 11.56 - - - - 6.02 6.13
+101.7 | Canton | - - - 7.06 10.04 10.53 12.23 3.52 4.06 9.42 - 12.23 - - - - . .
+109.5 | Massillon | - - - t7.19 - 11.06 12.39 4.07 4.23 9.59 - - - - - - . .
+116.6 | North Lawrence | - - - - - - - - - - - - - - - - . .
+124.0 | Orrville | - - - e7.35 - 11.24 12.59 4.25 4.51 10.20 12.38 a12.53 - - - - . .
+129.5 | Smithville | - - - - - - - - - - - - - - - - . .
+135.1 | Wooster | - - - 7.52 - 11.40 1.16 4.39 5.13 10.35 - - - - - - . .
+144.5 | Shreve | - - - - - - - - 5.29 - - - - - - - . .
+156.5 | Loudonville | - - - - - - e1.41 - 5.47 - - - - - - - . .
+175.3 | Mansfield | - - - 8.46 11.30 12.26 2.19 5.35 6.35 11.44 - 2.15 - 2.47 - 4.56 . .
+188.8 | Crestline ar | p3.50 d4.24 5.53 9.07 11.53 12.45 2.40 5.55 6.55 12.05 d2.07 . d2.48 3.10 d3.34 . . .
+188.8 | Crestline lv | p3.50 d4.24 5.53 9.14 11.53 12.51 2.50 6.01 7.10 12.20 d2.07 . d2.48 3.10 d3.34 . . .
+201.2 | Bucyrus | - - - 9.30 - 1.07 - 6.17 7.27 - - . - - - . . .
+218.0 | Upper Sandusky | - - - - - - 3.23 6.37 7.47 - - . - - - . . .
+236.8 | Dunkirk | - - - 10.06 - - - - - - - . - - - . . .
+246.1 | Ada | - - - 10.18 - 1.50 s3.51 - - - - . - - - . . .
+260.9 | Lima | - - 7.07 10.42 - 2.07 4.10 7.20 8.42 1.45 - . - 4.27 - . . .
+275.1 | Delphos | - - - - - - o4.24 - - - - . - - - . . .
+288.0 | Van Wert | - - f7.33 - - 2.35 4.40 - 9.10 f2.14 - . - - - . . .
+@tz C
+320.4 | Fort Wayne ar | p4.58 d5.32 7.07 10.38 1.00 2.12 4.18 7.22 8.47 1.52 3.30 . 3.57 4.25 4.43 . . .
+320.4 | Fort Wayne lv | p4.58 d5.32 7.07 10.43 1.00 2.17 4.28 7.27 9.02 2.12 3.30 . 3.57 4.25 4.43 . . .
+339.3 | Columbia City | - - 7.32 - - - - - - - - . - - - . . .
+359.7 | Warsaw (Winona Lake) | - - - 11.24 1.43 - 5.10 8.10 9.51 - - . - - - . . .
+384.6 | Plymouth | 6.02 - 8.14 11.53 - 3.17 5.40 8.40 10.21 3.14 - . - - - . . .
+424.8 | Valparaiso | - - - 12.31 - 3.57 6.22 - - 3.54 - . - - - . . .
+431.4 | Wheeler | - - - - - - - - - - - . - - - . . .
+435.3 | Hobart | - - - - - - - - - - - . - - - . . .
+441.0 | Broadway (Gary) | - - - - - - - - - - - . - - - . . .
+443.4 | Gary | p7.00 - i9.09 12.55 - 4.20 6.48 9.40 11.22 4.20 v5.40 . z5.59 d6.25 - . . .
+448.5 | Indiana Harbor (East Chicago, Hammond) | - - - - - - 6.54 - - 4.28 - . - - - . . .
+451.6 | Whiting | - - - - - - - - - - - . - - - . . .
+455.9 | South Chicago | - - - - - - - - - - - . - - - . . .
+461.4 | Englewood | d7.20 d7.45 d9.30 d1.20 d3.23 d4.41 d7.10 10.00 11.44 4.45 d6.05 . d6.23 d6.47 d7.05 . . .
+468.4 | Chicago (Union Station) | 7.35 8.00 9.45 1.35 3.40 5.00 7.30 10.15 12.05 5.00 6.30 . 6.40 7.05 7.20 . . .
+
+@table t170x 170 Fort Wayne / Valparaiso - Chicago
+@cols 451 455 201 1 7
+@days daily Tue,Wed,Thu,Fri,Sat daily daily daily
+@name 201 The Southland
+@name 1 The Chicago Arrow
+@name 7 The Red Bird
+@start 4.45a 5.25a 3.25a 10.00a 6.43p
+@section A C
+0 | Pittsburgh (Penna. Station) | . . . . .
+1.0 | Federal Street (Pittsburgh) | . . . . .
+12.5 | Sewickley | . . . . .
+16.5 | Ambridge | . . . . .
+23.9 | Freedom | . . . . .
+25.8 | Rochester | . . . . .
+29.0 | New Brighton | . . . . .
+30.3 | Beaver Falls | . . . . .
+36.5 | Highland | . . . . .
+40.2 | New Galilee | . . . . .
+45.2 | Enon | . . . . .
+49.9 | East Palestine | . . . . .
+54.3 | New Waterford | . . . . .
+59.7 | Columbiana | . . . . .
+63.1 | Leetonia | . . . . .
+69.6 | Salem | . . . . .
+75.6 | Garfield | . . . . .
+77.7 | Beloit | . . . . .
+79.0 | Sebring | . . . . .
+83.0 | Alliance | . . . . .
+101.7 | Canton | . . . . .
+109.5 | Massillon | . . . . .
+116.6 | North Lawrence | . . . . .
+124.0 | Orrville | . . . . .
+129.5 | Smithville | . . . . .
+135.1 | Wooster | . . . . .
+144.5 | Shreve | . . . . .
+156.5 | Loudonville | . . . . .
+175.3 | Mansfield | . . . . .
+188.8 | Crestline | . . . . .
+201.2 | Bucyrus | . . . . .
+218.0 | Upper Sandusky | . . . . .
+236.8 | Dunkirk | . . . . .
+246.1 | Ada | . . . . .
+260.9 | Lima | . . . . .
+275.1 | Delphos | . . . . .
+288.0 | Van Wert | . . . . .
+@tz C
+320.4 | Fort Wayne | . . 3.25 10.00 6.43
+339.3 | Columbia City | . . - - -
+359.7 | Warsaw (Winona Lake) | . . - - -
+384.6 | Plymouth | . . - - -
+424.8 | Valparaiso | 4.45 5.25 - - -
+431.4 | Wheeler | 4.53 5.33 - - -
+435.3 | Hobart | 4.59 5.39 - - -
+441.0 | Broadway (Gary) | 5.08 5.48 - - -
+443.4 | Gary | 5.12 5.53 v5.30 v11.49 v8.33
+448.5 | Indiana Harbor (East Chicago, Hammond) | 5.21 6.06 v5.37 - -
+451.6 | Whiting | 5.32 6.16 - - -
+455.9 | South Chicago | 5.40 6.25 - - -
+461.4 | Englewood | 5.48 6.33 d5.53 d12.10 d8.55
+468.4 | Chicago (Union Station) | 6.05 6.50 6.30 12.25 9.10
+
+@table t170e 170 Chicago - Pittsburgh
+@cols 52 22 70 48 76 28 58 42 2 34 62 54 144 44
+@days daily daily daily daily daily daily daily daily daily daily daily daily Sat Mon,Tue,Wed,Thu,Fri,Sun
+@name 52 The Fort Pitt
+@name 22 Manhattan Limited
+@name 70 The Admiral
+@name 48 The General
+@name 76 The Trail Blazer
+@name 28 Broadway Limited
+@name 58 Liberty Limited
+@name 42 The Rainbow
+@name 2 Pennsylvania Limited
+@name 34 Valley Special
+@name 62 The Golden Triangle
+@name 54 Gotham Limited
+@start 8.30a 11.30a 1.30p 2.30p 3.00p 3.30p 3.50p 4.30p 6.00p 7.00p 9.15p 11.15p 11.45p 11.45p
+@section A C
+0.0 | Chicago (Union Station) | 8.30 11.30 1.30 2.30 3.00 3.30 3.50 4.30 6.00 7.00 9.15 11.15 11.45 11.45
+7.0 | Englewood | 8.45 11.45 c1.45 2.45 3.15 3.45 4.05 4.45 6.15 7.15 9.30 11.30 11.59 11.59
+12.5 | South Chicago | - - - - - - - - - - - - - -
+16.8 | Whiting | - - - - - - - - - - - - - -
+19.9 | Indiana Harbor (East Chicago, Hammond) | - u12.01 - - - - - - - u7.31 - z11.45 - -
+25.0 | Gary | 9.07 a12.09 - y3.07 a3.37 - n4.25 a5.07 - 7.38 u9.51 z11.52 - -
+27.4 | Broadway (Gary) | - - - - - - - - - - - - - -
+33.1 | Hobart | - - - - - - - - - - - - - -
+37.0 | Wheeler | - - - - - - - - - - - - - -
+43.6 | Valparaiso | 9.29 - - - - - - y5.26 - 8.01 - - 12.44 12.44
+83.8 | Plymouth | 10.12 - - 4.02 4.31 - n5.21 6.07 - - - - 1.33 1.33
+108.7 | Warsaw (Winona Lake) | 10.40 - - - - - - 6.35 - 9.07 - - - -
+129.1 | Columbia City | - - - - - - - - - 9.30 - - - -
+148.0 | Fort Wayne ar | 11.18 1.56 3.51 4.59 5.28 5.51 n6.18 7.12 8.21 9.53 11.39 1.43 2.30 2.30
+148.0 | Fort Wayne lv | 11.25 2.01 3.51 4.59 5.28 5.51 n6.18 7.17 8.21 10.15 11.39 1.43 2.55 2.55
+@tz E
+180.4 | Van Wert | 1.01 - 5.27 - - - - - - 12.06 - - 4.31 4.31
+193.3 | Delphos | 1.19 - - - - - - - - - - - - -
+207.5 | Lima | 1.45 3.59 5.56 - 7.30 - 8.20 9.20 - 12.50 1.47 - 5.20 5.20
+222.3 | Ada | 1.57 - - - - - - - - - - - - -
+231.6 | Dunkirk | - 4.22 - - - - - - - - - - - -
+250.4 | Upper Sandusky | 2.27 - - - - - - 10.04 - - - - 6.04 6.04
+267.2 | Bucyrus | 2.52 - - - - - - - - 1.54 - - 6.27 6.27
+279.6 | Crestline ar | 3.12 5.13 7.07 8.10 8.37 8.59 n9.27 10.40 11.29 2.15 3.00 d5.03 6.45 6.45
+279.6 | Crestline lv | 3.19 5.20 7.07 8.10 8.37 8.59 n9.27 10.40 11.29 2.45 3.00 d5.03 7.10 7.10
+293.1 | Mansfield | 3.42 5.39 7.32 - 9.02 - - 11.08 - 3.09 - - 7.40 7.40
+311.9 | Loudonville | - - - - - - - - - - - - 8.06 8.06
+323.9 | Shreve | - - - - - - - - - - - - - 8.25
+333.3 | Wooster | 4.27 6.21 - - - - - - - 3.55 - - 8.41 8.43
+338.9 | Smithville | - - - - - - - - - - - - - 8.55
+344.4 | Orrville ar | 4.45 6.38 - - - - - 12.03 - 4.15 - - 9.06 9.15
+344.4 | Orrville lv | 4.45 6.38 - - - - - 12.03 - 6.40 - - 9.06 9.15
+351.8 | North Lawrence | - - - - - - - - - - - - - f9.24
+358.9 | Massillon | 5.03 6.56 - - - - - - - 7.06 - - 9.29 9.41
+366.7 | Canton | 5.22 7.13 8.51 - 10.23 - - 12.33 - 7.40 - 6.46 9.53 10.07
+385.4 | Alliance | 5.50 7.36 - - - - - - - 8.30 5.13 - 10.27 10.43
+389.4 | Sebring | - - - - - - - - - - - - f10.37 10.55
+390.7 | Beloit | - - - - - - - - - - - - 10.39 10.57
+392.8 | Garfield | - - - - - - - - - - - - - -
+398.8 | Salem | 6.06 - - - - - - - - - - 7.23 10.52 11.16
+405.3 | Leetonia | - - - - - - - - - - - - f11.03 11.28
+408.7 | Columbiana | - - - - - - - - - - - - f11.13 11.35
+414.1 | New Waterford | - - - - - - - - - - - - - -
+418.5 | East Palestine | 6.32 - - - - - - - - - - - f11.29 11.54
+423.2 | Enon | - - - - - - - - - - - - - f12.02
+428.2 | New Galilee | - - - - - - - - - - - - - 12.12
+431.9 | Highland | - - - - - - - - - - - - f11.51 f12.18
+438.1 | Beaver Falls | b6.58 8.35 10.11 - - - - - - - v6.14 - 12.04 12.33
+439.4 | New Brighton | - - - - - - - - - - - - - 12.38
+442.6 | Rochester | - 8.44 - - - - - - - 10.55 - - 12.16 12.48
+444.5 | Freedom | - - - - - - - - - - - - - -
+451.9 | Ambridge | o7.15 - - - - - - - - 11.09 - - 12.30 1.03
+455.9 | Sewickley | 7.21 8.59 - - - - - - - 11.18 b6.36 - 12.47 1.13
+467.4 | Federal Street (Pittsburgh) | - - - - - - - - - d11.34 - - - -
+468.4 | Pittsburgh (Penna. Station) | 7.45 9.20 10.47 11.42 12.18 12.26 12.54 2.33 2.56 11.40 7.00 8.48 1.15 1.35
+
+@table t170y 170 Mansfield / Alliance - Pittsburgh
+@cols 106 362 38 68
+@days daily daily daily daily
+@name 38 The Clevelander
+@name 68 The Red Arrow
+@start 2.35a 8.21a 8.16p 8.48p
+@section A E
+0.0 | Chicago (Union Station) | . . . .
+7.0 | Englewood | . . . .
+12.5 | South Chicago | . . . .
+16.8 | Whiting | . . . .
+19.9 | Indiana Harbor (East Chicago, Hammond) | . . . .
+25.0 | Gary | . . . .
+27.4 | Broadway (Gary) | . . . .
+33.1 | Hobart | . . . .
+37.0 | Wheeler | . . . .
+43.6 | Valparaiso | . . . .
+83.8 | Plymouth | . . . .
+108.7 | Warsaw (Winona Lake) | . . . .
+129.1 | Columbia City | . . . .
+148.0 | Fort Wayne | . . . .
+180.4 | Van Wert | . . . .
+193.3 | Delphos | . . . .
+207.5 | Lima | . . . .
+222.3 | Ada | . . . .
+231.6 | Dunkirk | . . . .
+250.4 | Upper Sandusky | . . . .
+267.2 | Bucyrus | . . . .
+279.6 | Crestline | . . . .
+293.1 | Mansfield | 2.35 . . 8.48
+311.9 | Loudonville | - . . -
+323.9 | Shreve | - . . -
+333.3 | Wooster | - . . -
+338.9 | Smithville | - . . -
+344.4 | Orrville | 3.39 . . -
+351.8 | North Lawrence | - . . -
+358.9 | Massillon | - . . -
+366.7 | Canton | 4.12 . . 10.08
+385.4 | Alliance | 4.38 8.21 8.16 f10.31
+389.4 | Sebring | - - - -
+390.7 | Beloit | - - - -
+392.8 | Garfield | - - - -
+398.8 | Salem | 4.55 8.39 8.32 -
+405.3 | Leetonia | - - - -
+408.7 | Columbiana | - - - -
+414.1 | New Waterford | - - - -
+418.5 | East Palestine | 5.17 9.01 - -
+423.2 | Enon | - - - -
+428.2 | New Galilee | - - - -
+431.9 | Highland | - - - -
+438.1 | Beaver Falls | 5.45 9.27 - -
+439.4 | New Brighton | - - - -
+442.6 | Rochester | 5.53 9.34 - -
+444.5 | Freedom | - - - -
+451.9 | Ambridge | - - - -
+455.9 | Sewickley | q6.13 9.51 9.40 -
+467.4 | Federal Street (Pittsburgh) | - d10.09 - -
+468.4 | Pittsburgh (Penna. Station) | 6.40 10.15 10.00 12.09
+
+@table t170z 170 Chicago - Valparaiso / Fort Wayne
+@cols 8 14 200 460 458 454 456
+@days daily daily daily Sat Mon,Sun Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat
+@name 8 The Red Bird
+@name 14 The Detroit Arrow
+@name 200 The Southland, Mid-City Express
+@start 9.15a 4.15p 11.30p 11.35a 2.32p 3.32p 4.35p
+@section A C
+0.0 | Chicago (Union Station) | 9.15 4.15 11.30 11.35 2.32 3.32 4.35
+7.0 | Englewood | 9.30 c4.30 11.45 11.50 2.45 3.46 4.50
+12.5 | South Chicago | - - - 11.58 2.53 3.53 4.58
+16.8 | Whiting | - - - 12.08 3.04 4.05 5.08
+19.9 | Indiana Harbor (East Chicago, Hammond) | - - - 12.16 3.09 4.14 5.15
+25.0 | Gary | u9.52 u4.52 u12.07 12.24 3.15 4.26 5.23
+27.4 | Broadway (Gary) | - - - 12.29 3.20 4.31 5.28
+33.1 | Hobart | - - - 12.39 3.31 4.42 5.38
+37.0 | Wheeler | - - - 12.45 3.37 4.50 5.45
+43.6 | Valparaiso | - - - 12.55 3.47 5.00 5.55
+83.8 | Plymouth | - - - . . . .
+108.7 | Warsaw (Winona Lake) | - - - . . . .
+129.1 | Columbia City | - - - . . . .
+148.0 | Fort Wayne | 11.41 6.36 1.57 . . . .
+@tz E
+180.4 | Van Wert | . . . . . . .
+193.3 | Delphos | . . . . . . .
+207.5 | Lima | . . . . . . .
+222.3 | Ada | . . . . . . .
+231.6 | Dunkirk | . . . . . . .
+250.4 | Upper Sandusky | . . . . . . .
+267.2 | Bucyrus | . . . . . . .
+279.6 | Crestline | . . . . . . .
+293.1 | Mansfield | . . . . . . .
+311.9 | Loudonville | . . . . . . .
+323.9 | Shreve | . . . . . . .
+333.3 | Wooster | . . . . . . .
+338.9 | Smithville | . . . . . . .
+344.4 | Orrville | . . . . . . .
+351.8 | North Lawrence | . . . . . . .
+358.9 | Massillon | . . . . . . .
+366.7 | Canton | . . . . . . .
+385.4 | Alliance | . . . . . . .
+389.4 | Sebring | . . . . . . .
+390.7 | Beloit | . . . . . . .
+392.8 | Garfield | . . . . . . .
+398.8 | Salem | . . . . . . .
+405.3 | Leetonia | . . . . . . .
+408.7 | Columbiana | . . . . . . .
+414.1 | New Waterford | . . . . . . .
+418.5 | East Palestine | . . . . . . .
+423.2 | Enon | . . . . . . .
+428.2 | New Galilee | . . . . . . .
+431.9 | Highland | . . . . . . .
+438.1 | Beaver Falls | . . . . . . .
+439.4 | New Brighton | . . . . . . .
+442.6 | Rochester | . . . . . . .
+444.5 | Freedom | . . . . . . .
+451.9 | Ambridge | . . . . . . .
+455.9 | Sewickley | . . . . . . .
+467.4 | Federal Street (Pittsburgh) | . . . . . . .
+468.4 | Pittsburgh (Penna. Station) | . . . . . . .

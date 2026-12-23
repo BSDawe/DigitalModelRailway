@@ -1,0 +1,115 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 338 (Brendan's image, 22 Dec 2026): Tables 185 (Columbus - Cincinnati) and 186 (Pittsburgh - Burgettstown - Wheeling), April 25, 1948. EASTERN STANDARD TIME.
+# 213 leaves Columbus 6.40 p.m. here and in Table 7, 6.49 in Table 173: 6.40 taken. Pittsburgh - Columbus of 267, 41, 227 and 222, 40, 202, 206-6: Table 173. 203 / 204 and 907 / 908 meet the Cincinnati trains at Xenia.
+# The black square = no checked baggage; the trident = will not run July 5. 717 at Crafton Saturdays only (h); 715 daily except Saturday and Sunday. d at Fourth Avenue inward: to discharge, no time printed. The miles of Center Avenue are Claude's.
+# g, t, x, b, c, d, e: stops for some passengers or days; x regular, not Sundays; e Saturdays only.
+@table t185s 185 Columbus - Cincinnati
+@cols 213 267 41 227
+@days Mon,Tue,Wed,Thu,Fri,Sun daily daily daily
+@start 6.40p 2.15p 5.45a 4.00a
+@section A E
+0.0 | Columbus | 6.40 2.15 5.45 4.00
+25.1 | London | f7.09 2.55 - -
+36.0 | South Charleston | f7.21 3.10 - -
+54.7 | Xenia | 7.43 3.35 g6.48 5.15
+83.2 | Morrow | 8.17 4.10 - 5.55
+90.2 | King's Mills | - - t7.30 -
+96.7 | Loveland | - 4.35 - 6.18
+102.2 | Miamiville | - - - x6.31
+105.6 | Milford | - b4.55 - x6.45
+106.4 | Terrace Park | - - t7.53 -
+115.7 | Norwood (Cincinnati) | d9.04 d5.10 d8.10 d7.02
+120.2 | Winton Place (Cincinnati) | d9.13 d5.19 d8.19 d7.14
+124.9 | Cincinnati (Union Terminal) | 9.25 5.30 8.30 7.25
+
+@table t185n 185 Cincinnati - Columbus
+@cols 206 222 40 202
+@days exSun daily daily daily
+@start 9.20a 1.00p 5.15p 11.20p
+@section A E
+0.0 | Cincinnati (Union Terminal) | 9.20 1.00 5.15 11.20
+4.7 | Winton Place (Cincinnati) | 9.30 1.10 5.25 11.30
+9.2 | Norwood (Cincinnati) | 9.40 1.20 5.35 11.40
+18.5 | Terrace Park | - - - -
+19.3 | Milford | 9.56 - - -
+22.7 | Miamiville | - e1.40 - -
+28.2 | Loveland | 10.10 - - -
+34.7 | King's Mills | 10.21 - - -
+41.7 | Morrow | 10.34 - - -
+70.2 | Xenia | 11.10 2.43 6.51 1.10
+88.9 | South Charleston | b11.33 - - -
+99.8 | London | b11.47 f3.17 - -
+124.9 | Columbus | 12.15 3.47 7.50 2.10
+
+@table t186w 186 Pittsburgh - Burgettstown - Wheeling
+@cols 719 717 715 713 711 701
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Sat daily
+@start 5.25p 4.30p 4.10p 2.30p 12.15p 5.20a
+@section A E
+0.0 | Pittsburgh (Penna. Station) | 5.25 4.30 4.10 2.30 12.15 5.20
+0.5 | Fourth Avenue (Pittsburgh) | 5.28 4.33 4.14 2.33 12.18 -
+1.3 | Smithfield Street (Pittsburgh) | 5.31 4.36 4.16 2.36 12.21 -
+4.5 | Corliss | 5.37 4.44 4.24 2.42 12.27 -
+5.4 | Ingram | 5.40 4.47 4.27 2.45 12.30 -
+6.0 | Crafton | 5.42 h4.49 4.30 2.47 12.32 -
+6.8 | Idlewood | 5.44 4.51 4.32 2.49 12.34 -
+7.8 | Rosslyn | 5.47 4.54 4.35 2.52 12.37 -
+8.5 | Carnegie | 5.51 4.57 4.39 2.55 12.40 5.50
+11.0 | Walker's Mill | f5.56 5.03 b4.45 3.01 12.45 -
+11.8 | Rennerdale | 5.58 5.05 4.48 3.04 f12.47 -
+13.5 | Gregg | f6.01 5.08 b4.52 3.08 f12.50 -
+14.8 | Oakdale | 6.04 5.12 4.56 3.13 12.53 6.04
+15.6 | Noblestown | 6.06 5.14 4.59 3.16 12.55 x6.06
+16.8 | Sturgeon | 6.09 5.17 5.03 3.20 12.58 x6.09
+18.3 | McDonald | 6.13 5.22 5.08 3.27 1.02 6.15
+19.8 | Primrose | f6.16 5.25 5.11 3.30 f1.04 -
+21.5 | Midway | 6.20 5.30 5.17 3.35 1.08 6.21
+23.7 | Bulger | 6.24 5.34 5.22 3.39 1.12 -
+25.5 | Raccoon | 6.28 5.37 5.25 3.42 1.16 f6.26
+27.5 | Burgettstown | . . . . . 6.38
+28.0 | Burgettstown (Center Avenue) | 6.35 5.43 5.32 3.48 1.22 .
+29.9 | Bertha | . . . . . 6.43
+32.1 | Hanlin | . . . . . 6.47
+35.6 | Collier | . . . . . 6.54
+41.2 | Weirton Junction | . . . . . 7.07
+43.5 | East Steubenville | . . . . . 7.12
+45.9 | Follansbee | . . . . . 7.18
+49.5 | Wellsburg | . . . . . 7.29
+62.0 | Warwood | . . . . . b7.50
+65.8 | Wheeling | . . . . . 8.00
+
+@table t186e 186 Wheeling - Burgettstown - Pittsburgh
+@cols 710 712 714 740 716 702
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily
+@start 4.15a 5.18a 6.10a 7.04a 6.35a 9.00p
+@section A E
+0.0 | Wheeling | . . . . . 9.00
+3.8 | Warwood | . . . . . -
+16.3 | Wellsburg | . . . . . 9.26
+19.9 | Follansbee | . . . . . -
+22.3 | East Steubenville | . . . . . 9.37
+24.6 | Weirton Junction | . . . . . -
+30.2 | Collier | . . . . . x9.49
+33.7 | Hanlin | . . . . . -
+35.9 | Bertha | . . . . . -
+37.8 | Burgettstown (Center Avenue) | 4.15 5.18 6.10 . 6.35 .
+38.3 | Burgettstown | . . . . . 10.05
+40.3 | Raccoon | f4.21 5.24 6.16 . 6.41 -
+42.1 | Bulger | f4.25 5.28 6.20 . 6.45 f10.13
+44.3 | Midway | 4.30 5.33 6.25 . 6.50 f10.16
+46.0 | Primrose | f4.33 5.36 6.28 . f6.53 -
+47.5 | McDonald | 4.36 5.39 6.31 . 6.56 10.22
+49.0 | Sturgeon | 4.39 5.42 6.34 . 6.59 -
+50.2 | Noblestown | f4.42 5.44 6.37 . 7.03 -
+51.0 | Oakdale | 4.45 5.47 6.40 . 7.07 10.28
+52.3 | Gregg | f4.48 5.50 6.43 . c7.10 -
+54.0 | Rennerdale | - 5.53 6.46 . 7.13 -
+54.8 | Walker's Mill | f4.54 5.55 6.48 . 7.15 -
+57.3 | Carnegie | 4.59 6.02 6.55 7.04 7.23 -
+58.0 | Rosslyn | 5.01 6.04 6.57 7.05 7.25 -
+59.0 | Idlewood | 5.03 6.07 7.00 7.08 7.28 -
+59.8 | Crafton | 5.06 6.10 - 7.11 7.31 -
+60.4 | Ingram | 5.08 6.13 - 7.13 7.34 -
+61.3 | Corliss | 5.11 6.16 7.07 7.16 7.37 -
+64.5 | Smithfield Street (Pittsburgh) | 5.18 6.23 7.13 7.23 7.43 -
+65.3 | Fourth Avenue (Pittsburgh) | - - - - - -
+65.8 | Pittsburgh (Penna. Station) | 5.25 6.30 7.20 7.30 7.50 11.00

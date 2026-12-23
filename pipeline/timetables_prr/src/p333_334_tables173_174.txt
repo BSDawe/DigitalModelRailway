@@ -1,0 +1,432 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 333 and 334 (Brendan's images, 22 Dec 2026): Table 173, Pittsburgh - Columbus - Indianapolis - St. Louis, and Table 174, Columbus - Richmond via Piqua, April 25, 1948. EASTERN STANDARD TIME to New Paris / New Madison, CENTRAL STANDARD TIME from Richmond.
+# 27 / 33: 27 from Columbus goes on from 33 (cars), 11 and 27 run Columbus - Richmond via Piqua and are given west of Richmond in t173r; 11 from Pittsburgh 9.10 a.m. (z), Steubenville 10.20, Dennison 11.23, Newark 12.44 p.m., Columbus 1.30 p.m.; 116 from Columbus is 66; 916 is St. Louis - Columbus, on to Pittsburgh as 6.
+# 155 runs Pittsburgh - Richmond and is joined at Richmond and Indianapolis to 33 (11.24 p.m. - Indianapolis 12.35, 3.10 a.m.): "155-33". 213 (from 13 at Columbus) daily except Saturday; 206 (to 6) daily except Sunday; 203 / 204, 907 / 908 and the like connect with the Cincinnati trains at Xenia (their own table).
+# Table 174a (Trinway - Zanesville): buses. Tables 175 (Waynesburg & Washington, narrow gauge) and 175a (Sandusky Branch): freight service only: nothing.
+# Signs: a, b, c, e, j, n, p, q, t, u, v, y, z: stops for some passengers or some days only (p, u regular but not Sundays; y Saturdays only westward); f on signal.
+@table t173w 173 Pittsburgh - Columbus - St. Louis
+@cols 31 65 67 3 907 267 13 213 155 203 33 227 41
+@days daily daily daily daily daily daily daily Mon,Tue,Wed,Thu,Fri,Sun daily daily daily daily daily
+@name 31 Spirit of St. Louis
+@name 65 The Jeffersonian
+@name 67 The American
+@name 3 The Sunshine Special
+@name 33 The St. Louisan
+@name 41 Cincinnati Limited
+@start 2.18a 2.31a 4.25a 5.03a 2.10p 9.30a 1.45p 6.49p 5.15p 11.10p 8.49p 10.45p 1.37a
+@section A E
+0 | Pittsburgh (Penna. Station) | 2.18 2.31 4.25 5.03 . 9.30 1.45 . 5.15 . 8.49 10.45 1.37
+8.5 | Carnegie | - - - - . - - . - . - - -
+43.2 | Steubenville | - - f5.33 - . 10.42 2.55 . 6.24 . j9.56 12.06 -
+46.3 | Mingo Junction | - - - - . - c3.01 . - . - - -
+57.7 | Broadacre | - - - - . - - . - . - - -
+61.4 | Unionport | - - - - . - - . - . - - -
+69.9 | Jewett, O. | - - - - . 11.18 - . - . - - -
+75.1 | Scio | - - - - . - - . 7.04 . - - -
+81.2 | Bowerston | - - - - . - - . - . - - -
+90.5 | Dennison, O. (Uhrichsville) | - 4.49 f6.32 - . 11.47 3.57 . 7.26 . - 1.10 -
+96.9 | Gnadenhutten | - - - - . - - . - . - - -
+101.8 | Port Washington | - - - - . - - . - . - - -
+108.1 | Newcomerstown | - - f6.52 - . 12.08 - . 7.47 . - - -
+115.8 | West Lafayette | - - - - . - - . - . - - -
+122.4 | Coshocton | - - 7.08 - . 12.26 4.35 . 8.04 . - 1.50 -
+136.1 | Trinway ar | - - 7.24 - . 12.43 4.53 . f8.20 . - - -
+136.1 | Trinway lv | - - 7.24 - . 12.43 4.53 . f8.20 . - - -
+141.9 | Frazeysburg | - - - - . - - . - . - - -
+149.8 | Hanover | - - - - . - - . - . - - -
+157.8 | Newark, O. (Granville) | - 6.01 7.51 - . 1.15 5.25 . 8.48 . - 2.45 -
+161.8 | Heath | - - - - . - - . - . - - -
+169.1 | Outville | - - - - . - - . - . - - -
+173.3 | Pataskala | - - - - . - - . - . - - -
+177.4 | Summit | . . . . . . . . . . . . .
+180.6 | Black Lick | - - - - . - - . - . - - -
+190.9 | Columbus ar | 6.17 6.46 8.35 n9.05 . 2.00 6.10 . 9.32 . 12.42 3.35 5.45
+190.9 | Columbus lv | 6.17 6.46 8.35 n9.05 2.10 2.15 6.25 6.49 9.45 . 12.42 4.00 5.45
+216.0 | London | - - - - a2.37 2.55 y6.57 f7.09 - . - - -
+226.9 | South Charleston | - - - - - 3.10 y7.12 f7.21 - . - - -
+245.6 | Xenia | - - - - 3.06 3.35 7.32 7.43 - 11.10 - 5.15 p6.48
+261.6 | Dayton ar | 7.39 8.10 9.57 n10.27 3.27 . 7.54 . 11.06 11.30 2.04 . .
+261.6 | Dayton lv | 7.39 8.10 9.57 n10.27 3.30 . 8.20 . 11.25 11.54 2.04 . .
+268.9 | Trotwood | - - - - - . - . - - - . .
+274.7 | Brookville | - - - - f3.46 . - . - t12.14 - . .
+287.2 | West Manchester | - - - - f4.01 . - . - t12.29 - . .
+289.8 | Eldorado | - - - - - . - . - - - . .
+297.6 | New Paris | - - - - - . - . - - - . .
+@tz C
+303.1 | Richmond ar | 7.32 8.07 9.50 n10.20 3.25 . 8.15 . 11.15 11.53 1.53 . .
+303.1 | Richmond lv | 7.32 8.07 9.50 n10.20 . . 8.30 . . . 1.53 . .
+318.5 | Cambridge City | - - - - . . - . . . - . .
+350.6 | Greenfield | - - - - . . p9.30 . . . - . .
+371.3 | Indianapolis ar | 8.50 9.25 11.07 n11.37 . . 9.55 . . . 3.10 . .
+371.3 | Indianapolis lv | 8.50 9.25 11.07 n11.37 . . 10.20 . . . 3.10 . .
+410.2 | Greencastle | - - q11.58 - . . 11.14 . . . - . .
+428.2 | Brazil | - - - - . . - . . . - . .
+443.3 | Terre Haute | 10.19 10.50 12.37 n1.01 . . 12.25 . . . 4.35 . .
+461.6 | Marshall, Ill. | - - - - . . - . . . - . .
+472.3 | Martinsville | - - - - . . - . . . - . .
+478.7 | Casey | - - - - . . - . . . - . .
+488.9 | Greenup | - - - - . . - . . . - . .
+493.5 | Jewett | - - - - . . - . . . - . .
+501.6 | Montrose | - - - - . . - . . . - . .
+507.0 | Teutopolis | - - - - . . - . . . - . .
+511.2 | Effingham | 11.24 11.55 1.49 - . . 2.00 . . . 5.38 . .
+522.8 | Altamont | - - - - . . 2.26 . . . - . .
+528.5 | St. Elmo | - - - - . . - . . . - . .
+532.5 | Avena | - - - - . . - . . . - . .
+534.5 | Brownstown | - - - - . . - . . . - . .
+542.8 | Vandalia | - - - - . . - . . . - . .
+546.8 | Hagarstown | - - - - . . - . . . - . .
+552.6 | Mulberry Grove | - - - - . . - . . . - . .
+556.9 | Smithboro | - - - - . . - . . . - . .
+560.9 | Greenville | - - - - . . 3.19 . . . - . .
+570.3 | Pocahontas | - - - - . . - . . . - . .
+574.5 | Pierron | - - - - . . - . . . - . .
+579.7 | Highland | - - - - . . 3.52 . . . - . .
+584.6 | St. Jacob | - - - - . . - . . . - . .
+597.3 | Collinsville | - - - - . . 4.25 . . . - . .
+608.0 | East St. Louis | b12.57 b1.32 b3.22 - . . 4.55 . . . b7.15 . .
+611.3 | St. Louis | 1.15 1.50 3.40 4.00 . . 5.15 . . . 7.35 . .
+
+@table t173p 173 Pittsburgh - Columbus (No. 11)
+@cols 11
+@days daily
+@start 9.10a
+@section A E
+0 | Pittsburgh (Penna. Station) | 9.10
+8.5 | Carnegie | -
+43.2 | Steubenville | z10.20
+46.3 | Mingo Junction | -
+57.7 | Broadacre | -
+61.4 | Unionport | -
+69.9 | Jewett, O. | -
+75.1 | Scio | -
+81.2 | Bowerston | -
+90.5 | Dennison, O. (Uhrichsville) | z11.23
+96.9 | Gnadenhutten | -
+101.8 | Port Washington | -
+108.1 | Newcomerstown | -
+115.8 | West Lafayette | -
+122.4 | Coshocton | -
+136.1 | Trinway ar | -
+136.1 | Trinway lv | -
+141.9 | Frazeysburg | -
+149.8 | Hanover | -
+157.8 | Newark, O. (Granville) | z12.44
+161.8 | Heath | -
+169.1 | Outville | -
+173.3 | Pataskala | -
+177.4 | Summit | .
+180.6 | Black Lick | -
+190.9 | Columbus | 1.30
+216.0 | London | .
+226.9 | South Charleston | .
+245.6 | Xenia | .
+261.6 | Dayton | .
+268.9 | Trotwood | .
+274.7 | Brookville | .
+287.2 | West Manchester | .
+289.8 | Eldorado | .
+297.6 | New Paris | .
+@tz C
+303.1 | Richmond | .
+318.5 | Cambridge City | .
+350.6 | Greenfield | .
+371.3 | Indianapolis | .
+410.2 | Greencastle | .
+428.2 | Brazil | .
+443.3 | Terre Haute | .
+461.6 | Marshall, Ill. | .
+472.3 | Martinsville | .
+478.7 | Casey | .
+488.9 | Greenup | .
+493.5 | Jewett | .
+501.6 | Montrose | .
+507.0 | Teutopolis | .
+511.2 | Effingham | .
+522.8 | Altamont | .
+528.5 | St. Elmo | .
+532.5 | Avena | .
+534.5 | Brownstown | .
+542.8 | Vandalia | .
+546.8 | Hagarstown | .
+552.6 | Mulberry Grove | .
+556.9 | Smithboro | .
+560.9 | Greenville | .
+570.3 | Pocahontas | .
+574.5 | Pierron | .
+579.7 | Highland | .
+584.6 | St. Jacob | .
+597.3 | Collinsville | .
+608.0 | East St. Louis | .
+611.3 | St. Louis | .
+
+@table t173q 173 Richmond - Indianapolis (No. 155)
+@cols 155
+@days daily
+@start 11.24p
+@section A C
+0 | Pittsburgh (Penna. Station) | .
+8.5 | Carnegie | .
+43.2 | Steubenville | .
+46.3 | Mingo Junction | .
+57.7 | Broadacre | .
+61.4 | Unionport | .
+69.9 | Jewett, O. | .
+75.1 | Scio | .
+81.2 | Bowerston | .
+90.5 | Dennison, O. (Uhrichsville) | .
+96.9 | Gnadenhutten | .
+101.8 | Port Washington | .
+108.1 | Newcomerstown | .
+115.8 | West Lafayette | .
+122.4 | Coshocton | .
+136.1 | Trinway ar | .
+136.1 | Trinway lv | .
+141.9 | Frazeysburg | .
+149.8 | Hanover | .
+157.8 | Newark, O. (Granville) | .
+161.8 | Heath | .
+169.1 | Outville | .
+173.3 | Pataskala | .
+177.4 | Summit | .
+180.6 | Black Lick | .
+190.9 | Columbus | .
+216.0 | London | .
+226.9 | South Charleston | .
+245.6 | Xenia | .
+261.6 | Dayton | .
+268.9 | Trotwood | .
+274.7 | Brookville | .
+287.2 | West Manchester | .
+289.8 | Eldorado | .
+297.6 | New Paris | .
+@tz C
+303.1 | Richmond | 11.24
+318.5 | Cambridge City | -
+350.6 | Greenfield | -
+371.3 | Indianapolis | 12.35
+410.2 | Greencastle | .
+428.2 | Brazil | .
+443.3 | Terre Haute | .
+461.6 | Marshall, Ill. | .
+472.3 | Martinsville | .
+478.7 | Casey | .
+488.9 | Greenup | .
+493.5 | Jewett | .
+501.6 | Montrose | .
+507.0 | Teutopolis | .
+511.2 | Effingham | .
+522.8 | Altamont | .
+528.5 | St. Elmo | .
+532.5 | Avena | .
+534.5 | Brownstown | .
+542.8 | Vandalia | .
+546.8 | Hagarstown | .
+552.6 | Mulberry Grove | .
+556.9 | Smithboro | .
+560.9 | Greenville | .
+570.3 | Pocahontas | .
+574.5 | Pierron | .
+579.7 | Highland | .
+584.6 | St. Jacob | .
+597.3 | Collinsville | .
+608.0 | East St. Louis | .
+611.3 | St. Louis | .
+
+@table t173r 173 Richmond - St. Louis
+@cols 11 27
+@days daily daily
+@start 3.30p 4.45a
+@section A C
+0 | Pittsburgh (Penna. Station) | . .
+8.5 | Carnegie | . .
+43.2 | Steubenville | . .
+46.3 | Mingo Junction | . .
+57.7 | Broadacre | . .
+61.4 | Unionport | . .
+69.9 | Jewett, O. | . .
+75.1 | Scio | . .
+81.2 | Bowerston | . .
+90.5 | Dennison, O. (Uhrichsville) | . .
+96.9 | Gnadenhutten | . .
+101.8 | Port Washington | . .
+108.1 | Newcomerstown | . .
+115.8 | West Lafayette | . .
+122.4 | Coshocton | . .
+136.1 | Trinway ar | . .
+136.1 | Trinway lv | . .
+141.9 | Frazeysburg | . .
+149.8 | Hanover | . .
+157.8 | Newark, O. (Granville) | . .
+161.8 | Heath | . .
+169.1 | Outville | . .
+173.3 | Pataskala | . .
+177.4 | Summit | . .
+180.6 | Black Lick | . .
+190.9 | Columbus | . .
+216.0 | London | . .
+226.9 | South Charleston | . .
+245.6 | Xenia | . .
+261.6 | Dayton | . .
+268.9 | Trotwood | . .
+274.7 | Brookville | . .
+287.2 | West Manchester | . .
+289.8 | Eldorado | . .
+297.6 | New Paris | . .
+@tz C
+303.1 | Richmond | 3.30 4.45
+318.5 | Cambridge City | - p5.05
+350.6 | Greenfield | - 5.40
+371.3 | Indianapolis ar | 4.55 6.10
+371.3 | Indianapolis lv | 5.20 6.30
+410.2 | Greencastle | - 7.22
+428.2 | Brazil | 6.29 u7.42
+443.3 | Terre Haute | 7.00 8.20
+461.6 | Marshall, Ill. | - -
+472.3 | Martinsville | - u8.57
+478.7 | Casey | - u9.08
+488.9 | Greenup | - u9.23
+493.5 | Jewett | - -
+501.6 | Montrose | - -
+507.0 | Teutopolis | - f9.49
+511.2 | Effingham | 8.30 10.10
+522.8 | Altamont | - f10.32
+528.5 | St. Elmo | - f10.42
+532.5 | Avena | - -
+534.5 | Brownstown | - -
+542.8 | Vandalia | f9.12 11.08
+546.8 | Hagarstown | - -
+552.6 | Mulberry Grove | - -
+556.9 | Smithboro | - -
+560.9 | Greenville | - 11.39
+570.3 | Pocahontas | - f11.49
+574.5 | Pierron | - -
+579.7 | Highland | - 12.04
+584.6 | St. Jacob | - -
+597.3 | Collinsville | - 12.28
+608.0 | East St. Louis | 10.40 12.40
+611.3 | St. Louis | 11.00 1.00
+
+@table t173e 173 St. Louis - Columbus - Pittsburgh
+@cols 4 66 40 908 30 64 202 26 32 204 6 206 222 916
+@days daily daily daily daily daily daily daily daily daily daily daily exSun daily daily
+@name 4 The Sunshine Special
+@name 66 The American
+@name 40 Cincinnati Limited
+@name 30 Spirit of St. Louis
+@name 64 The Jeffersonian
+@name 32 The St. Louisan
+@start 9.30a 10.00a 6.51p 6.00p 12.30p 1.00p 1.10a 3.45p 6.30p 4.10a 12.27a 11.10a 2.43p 11.00p
+@section A C
+0.0 | St. Louis | 9.30 10.00 . . 12.30 1.00 . 3.45 6.30 . 12.27 . . 11.00
+3.3 | East St. Louis | - a10.15 . . a12.45 a1.15 . 4.00 a6.45 . 12.42 . . 11.15
+14.0 | Collinsville | - - . . - - . u4.15 - . - . . -
+26.7 | St. Jacob | - - . . - - . - - . - . . -
+31.6 | Highland | - - . . - - . 4.36 - . - . . -
+36.8 | Pierron | - - . . - - . - - . - . . -
+41.0 | Pocahontas | - - . . - - . - - . - . . -
+50.4 | Greenville | - - . . - - . 5.02 - . - . . 11.59
+54.4 | Smithboro | - - . . - - . - - . - . . -
+58.7 | Mulberry Grove | - - . . - - . - - . - . . -
+64.5 | Hagarstown | - - . . - - . - - . - . . -
+68.5 | Vandalia | - - . . - - . 5.23 - . 1.43 . . 12.22
+76.8 | Brownstown | - - . . - - . - - . - . . -
+78.8 | Avena | - - . . - - . - - . - . . -
+82.8 | St. Elmo | - - . . - - . 5.40 - . - . . -
+88.5 | Altamont | - - . . - - . 5.49 - . - . . 12.46
+100.1 | Effingham | - 11.50 . . - y2.44 . 6.19 8.20 . 2.40 . . 1.20
+104.3 | Teutopolis | - - . . - - . - - . - . . -
+109.7 | Montrose | - - . . - - . - - . - . . -
+117.8 | Jewett | - - . . - - . - - . - . . -
+122.4 | Greenup | - - . . - - . u6.46 - . - . . -
+132.6 | Casey | - - . . - - . 7.02 - . 3.13 . . -
+139.0 | Martinsville | - - . . - - . 7.16 - . - . . -
+149.7 | Marshall, Ill. | - - . . - - . f7.38 - . - . . -
+168.0 | Terre Haute | n12.24 12.58 . . 3.22 3.52 . 8.15 9.30 . 4.15 . . 2.55
+183.1 | Brazil | - - . . - - . 8.38 - . 4.42 . . -
+201.1 | Greencastle | y12.59 - . . - - . 9.04 - . - . . -
+240.0 | Indianapolis ar | n1.45 2.20 . . 4.40 5.07 . 10.00 10.50 . 6.00 . . 4.35
+240.0 | Indianapolis lv | n1.45 2.30 . . 4.50 5.07 . 10.20 11.00 . 6.45 . . 5.05
+260.7 | Greenfield | - - . . - - . - - . - . . u5.38
+292.8 | Cambridge City | - - . . - - . - - . - . . u6.28
+308.2 | Richmond ar | n3.00 3.40 . . 6.05 6.21 . 11.31 12.10 . 8.00 . . 6.49
+308.2 | Richmond lv | n3.00 3.40 . 6.00 6.05 6.21 . 11.31 12.10 4.10 8.10 . . .
+@tz E
+313.7 | New Paris | - - . - - - . - - - - . . .
+321.5 | Eldorado | - - . - - - . - - - - . . .
+324.1 | West Manchester | - - . - - - . - - 5.32 - . . .
+336.6 | Brookville | - - . - - - . - - 5.45 - . . .
+342.4 | Trotwood | - - . - - - . - - - - . . .
+349.7 | Dayton ar | n4.51 5.31 . 7.43 7.56 8.12 . 1.44 2.01 5.59 9.59 . . .
+349.7 | Dayton lv | n4.51 5.31 . 7.45 7.56 8.12 . 2.10 2.05 6.35 10.20 . . .
+365.7 | Xenia | - - 6.51 8.09 - - 1.10 b2.38 - 6.57 10.49 11.10 2.43 .
+384.4 | South Charleston | - - - - - - - - - . 11.12 b11.33 - .
+395.3 | London | - - - b8.39 - - - - - . 11.27 b11.47 f3.17 .
+420.4 | Columbus ar | n6.15 6.57 7.50 9.05 9.20 9.35 2.10 3.50 3.30 . 11.59 12.15 3.47 .
+420.4 | Columbus lv | n6.15 6.57 7.50 . 9.20 9.35 2.25 4.25 3.45 . 12.30 . 3.53 .
+430.7 | Black Lick | - - - . - - - 4.50 - . - . - .
+433.9 | Summit | . . . . . . . f4.57 . . . . . .
+438.0 | Pataskala | - - - . - - - 5.08 - . - . - .
+442.2 | Outville | - - - . - - - f5.16 - . - . - .
+449.5 | Heath | - - - . - - - f5.28 - . - . - .
+453.5 | Newark, O. (Granville) | - 7.48 8.37 . 10.10 10.25 3.20 5.38 4.30 . 1.20 . 4.43 .
+461.5 | Hanover | - - - . - - - 5.51 - . - . - .
+469.4 | Frazeysburg | - - - . - - - 6.05 - . 1.41 . - .
+475.2 | Trinway ar | - f8.13 - . - - - 6.13 - . - . 5.08 .
+475.2 | Trinway lv | - f8.13 - . - - - 6.13 - . - . 5.08 .
+488.9 | Coshocton | - 8.32 - . - z11.02 - 6.37 - . 2.06 . 5.28 .
+495.5 | West Lafayette | - - - . - - - 6.46 - . - . - .
+503.2 | Newcomerstown | - - - . - - - 6.59 - . 2.24 . 5.47 .
+509.5 | Port Washington | - - - . - - - f7.07 - . - . - .
+514.4 | Gnadenhutten | - - - . - - - f7.13 - . - . - .
+520.8 | Dennison, O. (Uhrichsville) | - 9.08 - . - 11.38 4.38 7.32 - . 2.51 . 6.13 .
+530.1 | Bowerston | - - - . - - - f7.47 - . - . - .
+536.2 | Scio | - - - . - - - 7.56 - . - . 6.32 .
+541.4 | Jewett, O. | - - - . - - - 8.06 - . - . - .
+549.9 | Unionport | - - - . - - - f8.20 - . - . - .
+553.6 | Broadacre | - - - . - - - f8.28 - . - . - .
+565.0 | Mingo Junction | - - - . - - - 8.44 - . - . - .
+568.1 | Steubenville | - 10.05 10.43 . t12.19 e12.38 5.45 9.00 6.43 . 3.57 . 7.22 .
+602.8 | Carnegie | - - - . - - - 10.04 - . u4.51 . - .
+611.3 | Pittsburgh (Penna. Station) | n10.17 11.13 11.50 . 1.31 1.51 7.00 10.25 7.55 . 5.10 . 8.30 .
+
+@table t174w 174 Columbus - Richmond via Piqua
+@cols 27 115 11 109
+@days daily daily daily daily
+@name 115 The Ft. Hayes
+@name 109 The Ohioan
+@start 2.20a 8.45a 1.45p 11.50p
+@section A E
+0 | Columbus | 2.20 8.45 1.45 11.50
+17.7 | Plain City | - - - -
+28.0 | Milford Centre | - - - -
+47.0 | Urbana | - 9.52 2.42 1.00
+58.0 | St. Paris | - - - -
+73.1 | Piqua | u4.00 10.25 3.15 1.55
+79.3 | Covington | - - - .
+83.3 | Bradford | - 10.47 - .
+87.1 | Gettysburg | - . - .
+94.5 | Greenville | 4.45 . 3.48 .
+104.8 | New Madison | - . - .
+@tz C
+119.6 | Richmond | 4.20 . 3.20 .
+
+@table t174e 174 Richmond - Columbus via Piqua
+@cols 110 916 116 906
+@days daily daily daily daily
+@name 110 The Ohioan
+@name 116 The Ft. Hayes
+@start 5.35a 7.10a 4.10p 6.40p
+@section A C
+0.0 | Richmond | . 7.10 . 6.40
+@tz E
+14.8 | New Madison | . - . -
+25.1 | Greenville | . u9.00 . 8.18
+32.5 | Gettysburg | . - . -
+36.3 | Bradford | . - 4.10 -
+40.3 | Covington | . - - -
+46.5 | Piqua | 5.35 9.45 4.25 8.45
+61.6 | St. Paris | - - - -
+72.6 | Urbana | 6.20 10.30 5.05 9.20
+91.6 | Milford Centre | - - - -
+101.9 | Plain City | - - - -
+119.6 | Columbus | 7.30 11.40 6.00 10.15

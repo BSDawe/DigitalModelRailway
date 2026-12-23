@@ -1,0 +1,359 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 339 (Brendan's image, 22 Dec 2026): Tables 192 (Cincinnati - Mackinaw City, from Richmond; Cincinnati - Richmond: Table 206), 193 (Terre Haute - Decatur) and 194 (Grand Rapids - Muskegon), April 25, 1948. CENTRAL STANDARD TIME to Howe, EASTERN from Sturgis (192); CENTRAL (193); EASTERN (194).
+# 519 / 520, The Northern Arrow: runs June 22 / 23 to September 6 / 7, daily except Saturday (the days named are those of leaving Cincinnati and Mackinaw City). Its sections (numbers with h, t: Claude's): Petoskey - Harbor Springs; Cadillac - Traverse City, northward Tuesday, Thursday and Saturday mornings from June 24, southward Tuesday, Thursday and Sunday evenings: the train leaves the main line south of Fife Lake. 519t's leaving Cadillac and 520t's arriving are 519's and 520's times.
+# Steamers Mackinaw City - Mackinac Island: arrive the Island 9.40 a.m.; leave 4.45 p.m. (‡): the Arnold line, on the map (compare).
+# Fort Wayne - Chicago through cars: 519 leaves Chicago 6.00 p.m., 520 arrives 6.40 a.m.; 537 from Chicago 11.45 p.m.: with trains of Table 170 or their own? 519's Fort Wayne section Chicago 6.00, Englewood 6.15, Fort Wayne 8.21 is No. 2 (Pennsylvania Limited); 520's Fort Wayne 3.57, Englewood d6.23, Chicago 6.40 is No. 5; 506's Fort Wayne 2.12, Plymouth 3.14, Gary 4.20, Englewood 4.45, Chicago 5.00 is No. 45.
+# 909, 910: "Mixed train, subject to delay"; not July 5. 523, 522 not July 5. Table 197 (Missaukee Branch) freight service only; Table 198 (Muskegon - Milwaukee car ferry) "Daily Freight Service only": nothing.
+# s stops Sundays only (Rome City); t for passengers to or from north of Grand Rapids.
+@table t192n 192 Richmond - Fort Wayne - Grand Rapids - Mackinaw City
+@cols 519
+@days Mon,Tue,Wed,Thu,Fri,Sun
+@start 6.30p
+@section A C
+73.8 | Richmond | 6.30
+82.7 | Fountain City | -
+89.1 | Lynn | -
+98.3 | Winchester | f7.04
+106.8 | Ridgeville | -
+117.0 | Portland | f7.25
+124.1 | Briant | -
+128.0 | Geneva | -
+132.6 | Berne | -
+138.6 | Monroe | -
+144.5 | Decatur | f7.52
+153.4 | Hoagland | -
+165.8 | Fort Wayne ar | 8.25
+165.8 | Fort Wayne lv | 8.35
+194.0 | Kendallville | -
+201.1 | Rome City | -
+212.2 | La Grange | -
+217.5 | Howe | -
+@tz E
+222.9 | Sturgis | -
+246.8 | Vicksburg | -
+259.2 | Kalamazoo | f11.44
+286.8 | Wayland | -
+307.8 | Grand Rapids | 12.59
+321.7 | Rockford | -
+329.0 | Cedar Springs | -
+341.7 | Howard City | -
+348.1 | Morley | -
+363.7 | Big Rapids | -
+376.5 | Reed City | f3.10
+389.0 | Le Roy | -
+393.6 | Tustin | -
+405.5 | Cadillac | 4.00
+417.8 | Manton | -
+431.5 | Fife Lake | -
+437.2 | South Boardman | -
+445.3 | Kalkaska | f5.30
+458.7 | Mancelona | f5.55
+465.2 | Alba | -
+473.9 | Elmira, Mich. | -
+482.8 | Boyne Falls | -
+490.0 | Walloon Lake | 6.47
+498.5 | Petoskey | 7.30
+508.7 | Alanson | f7.50
+516.4 | Pellston | f8.06
+522.4 | Levering | -
+526.5 | Carp Lake | f8.28
+533.5 | Mackinaw City | 8.45
+
+@table t192p 192 Richmond - Fort Wayne - Grand Rapids
+@cols 537
+@days daily
+@start 12.30a
+@section A C
+73.8 | Richmond | 12.30
+82.7 | Fountain City | -
+89.1 | Lynn | -
+98.3 | Winchester | -
+106.8 | Ridgeville | -
+117.0 | Portland | -
+124.1 | Briant | -
+128.0 | Geneva | -
+132.6 | Berne | -
+138.6 | Monroe | -
+144.5 | Decatur | -
+153.4 | Hoagland | -
+165.8 | Fort Wayne ar | 2.53
+165.8 | Fort Wayne lv | 3.30
+194.0 | Kendallville | 4.22
+201.1 | Rome City | s4.37
+212.2 | La Grange | 4.55
+217.5 | Howe | 5.05
+@tz E
+222.9 | Sturgis | 6.15
+246.8 | Vicksburg | 6.51
+259.2 | Kalamazoo | 7.25
+286.8 | Wayland | 8.15
+307.8 | Grand Rapids | 8.50
+
+@table t192q 192 Grand Rapids - Mackinaw City
+@cols 509
+@days exSun
+@start 9.10a
+@section A E
+307.8 | Grand Rapids | 9.10
+321.7 | Rockford | 9.46
+329.0 | Cedar Springs | 10.01
+341.7 | Howard City | 10.21
+348.1 | Morley | 10.31
+363.7 | Big Rapids | 10.58
+376.5 | Reed City | 11.23
+389.0 | Le Roy | 11.52
+393.6 | Tustin | 12.01
+405.5 | Cadillac | 12.40
+417.8 | Manton | 1.19
+431.5 | Fife Lake | 1.42
+437.2 | South Boardman | 1.52
+445.3 | Kalkaska | 2.10
+458.7 | Mancelona | 2.35
+465.2 | Alba | 2.45
+473.9 | Elmira, Mich. | 2.59
+482.8 | Boyne Falls | 3.17
+490.0 | Walloon Lake | 3.29
+498.5 | Petoskey | 4.08
+508.7 | Alanson | 4.30
+516.4 | Pellston | -
+522.4 | Levering | 4.52
+526.5 | Carp Lake | -
+533.5 | Mackinaw City | 5.20
+
+@table t192s 192 Mackinaw City - Grand Rapids - Fort Wayne - Richmond
+@cols 520
+@days Mon,Tue,Wed,Thu,Fri,Sun
+@start 5.40p
+@section A E
+0.0 | Mackinaw City | 5.40
+7.0 | Carp Lake | f5.52
+11.1 | Levering | -
+17.1 | Pellston | f6.09
+24.8 | Alanson | f6.21
+35.0 | Petoskey | 7.05
+43.5 | Walloon Lake | 7.27
+50.7 | Boyne Falls | -
+59.6 | Elmira, Mich. | -
+68.3 | Alba | -
+74.8 | Mancelona | f8.22
+88.2 | Kalkaska | f8.47
+96.3 | South Boardman | -
+102.0 | Fife Lake | f9.08
+115.7 | Manton | -
+128.0 | Cadillac | 10.10
+139.9 | Tustin | -
+144.5 | Le Roy | -
+157.0 | Reed City | f10.58
+169.8 | Big Rapids | -
+185.4 | Morley | -
+191.8 | Howard City | -
+204.5 | Cedar Springs | -
+211.8 | Rockford | -
+225.7 | Grand Rapids | 12.59
+246.7 | Wayland | -
+274.3 | Kalamazoo | f2.19
+286.7 | Vicksburg | -
+310.6 | Sturgis | -
+@tz C
+316.0 | Howe | -
+321.3 | La Grange | -
+332.4 | Rome City | -
+339.5 | Kendallville | -
+367.7 | Fort Wayne ar | 3.35
+367.7 | Fort Wayne lv | 3.40
+380.1 | Hoagland | -
+389.0 | Decatur | t4.15
+394.9 | Monroe | -
+400.9 | Berne | -
+405.5 | Geneva | -
+409.4 | Briant | -
+416.5 | Portland | t4.45
+426.7 | Ridgeville | -
+435.2 | Winchester | t5.07
+444.4 | Lynn | -
+450.8 | Fountain City | -
+459.7 | Richmond | 5.40
+
+@table t192r 192 Mackinaw City - Grand Rapids
+@cols 510
+@days exSun
+@start 8.45a
+@section A E
+0.0 | Mackinaw City | 8.45
+7.0 | Carp Lake | -
+11.1 | Levering | 9.09
+17.1 | Pellston | 9.17
+24.8 | Alanson | 9.32
+35.0 | Petoskey | 9.55
+43.5 | Walloon Lake | 10.19
+50.7 | Boyne Falls | 10.31
+59.6 | Elmira, Mich. | 10.54
+68.3 | Alba | 11.08
+74.8 | Mancelona | 11.20
+88.2 | Kalkaska | 11.50
+96.3 | South Boardman | 12.02
+102.0 | Fife Lake | 12.12
+115.7 | Manton | 12.34
+128.0 | Cadillac | 1.30
+139.9 | Tustin | 1.50
+144.5 | Le Roy | 1.58
+157.0 | Reed City | 2.20
+169.8 | Big Rapids | 2.50
+185.4 | Morley | 3.18
+191.8 | Howard City | 3.32
+204.5 | Cedar Springs | 3.57
+211.8 | Rockford | 4.13
+225.7 | Grand Rapids | 4.50
+
+@table t192t 192 Grand Rapids - Fort Wayne - Richmond
+@cols 506
+@days daily
+@start 10.00p
+@section A E
+225.7 | Grand Rapids | 10.00
+246.7 | Wayland | -
+274.3 | Kalamazoo | 11.44
+286.7 | Vicksburg | 12.05
+310.6 | Sturgis | 12.39
+@tz C
+316.0 | Howe | -
+321.3 | La Grange | 11.58
+332.4 | Rome City | -
+339.5 | Kendallville | 12.33
+367.7 | Fort Wayne ar | 1.23
+367.7 | Fort Wayne lv | 1.27
+380.1 | Hoagland | -
+389.0 | Decatur | -
+394.9 | Monroe | -
+400.9 | Berne | -
+405.5 | Geneva | -
+409.4 | Briant | -
+416.5 | Portland | -
+426.7 | Ridgeville | -
+435.2 | Winchester | -
+444.4 | Lynn | -
+450.8 | Fountain City | -
+459.7 | Richmond | 4.30
+
+@table t192h 192 Petoskey - Harbor Springs (with 519)
+@cols 519h
+@days Mon,Tue,Wed,Thu,Fri,Sat
+@start 7.35a
+@section A E
+498.5 | Petoskey | 7.35
+499.5 | Bay View | f7.37
+505.2 | Wequetonsing | f8.00
+506.4 | Harbor Springs | 8.05
+
+@table t192i 192 Harbor Springs - Petoskey (with 520)
+@cols 520h
+@days Mon,Tue,Wed,Thu,Fri,Sun
+@start 6.05p
+@section A E
+0.0 | Harbor Springs | 6.05
+1.2 | Wequetonsing | f6.10
+6.9 | Bay View | f6.33
+7.9 | Petoskey | 6.35
+
+@table t192v 192 Cadillac - Traverse City (with 519)
+@cols 519t
+@days Tue,Thu,Sat
+@start 4.00a
+@section A E
+405.5 | Cadillac | 4.00
+452.0 | Traverse City | 6.30
+
+@table t192w 192 Traverse City - Cadillac (with 520)
+@cols 520t
+@days Tue,Thu,Sun
+@start 7.40p
+@section A E
+0.0 | Traverse City | 7.40
+46.5 | Cadillac | 10.10
+
+@table t193w 193 Terre Haute - Decatur (mixed)
+@cols M909
+@days Tue,Wed,Thu,Fri,Sat
+@start 5.50a
+@section A C
+@tz C
+0.0 | Terre Haute | 5.50
+2.4 | West Terre Haute | 5.56
+7.9 | Farrington | f6.05
+10.8 | Ferrell | f6.11
+14.8 | Nevins | f6.19
+20.3 | Paris, Ill. | 6.37
+26.0 | Mays | f6.51
+30.0 | Redmon | 7.01
+34.1 | Borton | f7.11
+34.8 | Isabel | f7.14
+38.6 | Oakland | 7.27
+45.0 | Hindsboro | 7.47
+48.1 | Kemp | f7.55
+50.5 | Filson | f8.01
+54.6 | Arcola | 8.14
+59.1 | Chesterville | f8.25
+63.6 | Arthur | 8.41
+66.6 | Fairbanks | f8.49
+69.0 | Williamsburg | f8.55
+72.1 | Lovington | 9.08
+75.2 | Ullrich | f9.15
+77.5 | Lake City | f9.21
+81.0 | Prairie Hall | f9.28
+84.7 | Hervey City | 9.40
+86.3 | Mt. Zion | 9.44
+94.4 | Decatur, Ill. | 10.00
+
+@table t193e 193 Decatur - Terre Haute (mixed)
+@cols M910
+@days Tue,Wed,Thu,Fri,Sat
+@start 6.15p
+@section A C
+@tz C
+0.0 | Decatur, Ill. | 6.15
+8.1 | Mt. Zion | f6.30
+9.7 | Hervey City | f6.35
+13.4 | Prairie Hall | f6.42
+16.9 | Lake City | f6.49
+19.2 | Ullrich | f6.54
+22.3 | Lovington | 7.03
+25.4 | Williamsburg | f7.09
+27.8 | Fairbanks | f7.14
+30.8 | Arthur | 7.24
+35.3 | Chesterville | f7.34
+39.8 | Arcola | 7.45
+43.9 | Filson | f7.54
+46.3 | Kemp | f8.03
+49.4 | Hindsboro | 8.10
+55.8 | Oakland | 8.24
+59.6 | Isabel | f8.33
+60.3 | Borton | f8.36
+64.4 | Redmon | 8.45
+68.4 | Mays | f8.53
+74.1 | Paris, Ill. | 9.11
+79.6 | Nevins | f9.25
+83.6 | Ferrell | f9.36
+86.5 | Farrington | f9.45
+92.0 | West Terre Haute | -
+94.4 | Terre Haute | 10.00
+
+@table t194w 194 Grand Rapids - Muskegon
+@cols 521 523 515
+@days exSun Tue,Wed,Thu,Fri,Sat exSun
+@start 9.00a 12.55p 8.10p
+@section A E
+0.0 | Grand Rapids | 9.00 12.55 8.10
+17.2 | Conklin | 9.35 f1.30 f8.41
+22.4 | Ravenna, Mich. | 9.44 f1.39 f8.53
+27.2 | Sullivan | f9.52 . .
+39.7 | Muskegon | 10.15 2.10 9.20
+
+@table t194e 194 Muskegon - Grand Rapids
+@cols 516 522 524
+@days exSun Tue,Wed,Thu,Fri,Sat exSun
+@start 6.20a 10.50a 3.45p
+@section A E
+0.0 | Muskegon | 6.20 10.50 3.45
+12.5 | Sullivan | . . f4.03
+17.3 | Ravenna, Mich. | f6.44 - 4.13
+22.5 | Conklin | f6.54 f11.24 4.23
+39.7 | Grand Rapids | 7.30 11.59 5.00

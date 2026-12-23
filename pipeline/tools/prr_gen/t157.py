@@ -14,9 +14,9 @@ B=[('OC','Oil City',0),('RO','Rouseville',2.9),('PC','Petroleum Center',7.0),('M
 H='''# Pennsylvania Railroad, Official Guide, May 1948, page 330 (Brendan's images, 22 Dec 2026): Table 157 (Buffalo - Emporium; south of there Table 151 has every stop) and Table 160 (Oil City - Corry - Buffalo), April 25, 1948. EASTERN STANDARD TIME.
 # 574 runs on as 574-604 / 574-600; 575 and 571 come from Harrisburg (Table 151). 575 stops b at Lord Street on notice to discharge.
 # Corry, with 581 / 580 to and from Emporium (Table 151). Pittsburgh - Oil City of Table 160 is 904 / 901 of Table 135.
-# Brocton - Dunkirk - Buffalo: over which railway, to settle at the build.
+# Brocton - Dunkirk - Buffalo: on the Pennsylvania's own track (in the traces).
 # Connections at Buffalo to and from Toronto (the T.H.&B. pool trains) and Niagara Falls (N.Y.C.): on the map from their own tables.
 '''
 o=emit('t157s','157 Buffalo - Emporium',P(s,K(A)),A,False,{})[0]+emit('t157n','157 Emporium - Buffalo',P(n,K(R(A))),R(A),False,{})[0]
-o+=emit('t160n','160 Oil City - Corry - Buffalo',P('980 d p|5.00 07 f17 f27 41 f48 f57 03 f09 16 37/57 10 f28 43 f07 19 35',K(B)),B,False,{})[0]+emit('t160s','160 Buffalo - Corry - Oil City',P('981 d a|5.25 6.29 f40 7.09 f25 45 00/25 41 f47 53 57 04 10 f22 f32 40 55',K(R(B))),R(B),False,{})[0]
+o+=emit('t160n','160 Oil City - Corry - Buffalo',P('980 d p|5.00 07 f17 f27 41 f48 f57 03 f09 16 37/57 10 f28 43 f07 19 9.35',K(B)),B,False,{})[0]+emit('t160s','160 Buffalo - Corry - Oil City',P('981 d a|5.25 6.29 f40 7.09 f25 45 00/25 41 f47 53 57 04 10 f22 f32 40 55',K(R(B))),R(B),False,{})[0]
 open('timetables_prr/src/p330_tables157_160.txt','w').write(H+'\n'.join(o))
