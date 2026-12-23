@@ -1,0 +1,138 @@
+# Long Island Rail Road (owned by the Pennsylvania), Official Guide, May 1948, pages 349 and 350 (Brendan's image, 22 Dec 2026): Table 254 (Long Beach Branch) both ways; Tables 252 and 253 westbound, January 12, 1948.
+# PRINTED IN DAYLIGHT SAVING TIME: one hour later than Eastern Standard Time. The build takes an hour off.
+# "Holidays" are only February 23 and May 31: Monday July 5 has the weekday service.
+# Each train's column is in parts: New York (Pennsylvania Station) - Jamaica, Brooklyn (Flatbush Avenue) - Jamaica, and the line beyond. Passengers of one of the two changed at Jamaica: which part is the through train is not printed.
+# Signs: s (z in print, 808) stops Sundays only; v (o, r in print) stops Saturdays only; 866 from Brooklyn Saturdays only (k); d (819) to discharge; 854 from Brooklyn Sundays 6 minutes earlier; 874 from Brooklyn Saturday 9 minutes earlier; 827 to Brooklyn Saturday four minutes later.
+# 1478-870: a Brooklyn train to Valley Stream, there joined to 870 (6.24): entered as 1478 to Valley Stream. 821-1421: Long Beach cars of 821 with 1421 from Valley Stream 7.58 (Mon. - Fri.), Brooklyn 8.36. 805 is 805-4801 (4801 on Sundays). 807 is one number for the Far Rockaway (252) and Long Beach (254) trains, together from Valley Stream 6.09.
+# 1121 to Brooklyn Saturdays only; 1119 and 1421 are one train to Gibson 7.50.
+# Additional trains, ends only, Sundays: Long Beach: New York 9.14, 10.22, 11.35 a.m., 12.44, 1.33, 2.28, 5.45, 6.33, 7.44, 10.17 p.m.; Brooklyn 9.14, 10.22, 11.35 a.m., 12.37, 1.34, 2.31, 5.42, 6.34, 7.42, 10.19 p.m.; leave Long Beach 6.19 a.m., 12.17, 2.48, 5.22, 6.53, 8.11, 9.22 p.m.
+#   252 westbound: leave Arverne 10.44, 11.34 a.m., 1.21, 2.36, 3.32, 5.11, 6.16, 7.22, 8.03, 9.33 p.m.; leave Far Rockaway 6.38, 10.56, 11.26, 11.45 a.m., 1.32, 2.47, 3.44, 5.22, 6.29, 7.35, 8.15, 8.47, 9.44 p.m. (those a few minutes after the Arverne times are probably the same trains).
+@table l254on 254 Long Beach Branch: New York - Jamaica
+@cols 800 802 804 806 808 810 812 814 818 822 826 828 832 834 842 848 850 852 854 856 858 860 864 866 870 874 876 878 882 886 890 894 898 4810
+@days daily daily daily exSun daily exSun exSun exSun exSun exSun exSun Sat Sat Mon,Tue,Wed,Thu,Fri exSun Sat Mon,Tue,Wed,Thu,Fri exSun daily exSun exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun daily exSun exSun daily Sun
+@start 12.22a 1.39a 2.45a 5.18a 6.19a 7.25a 8.26a 8.54a 9.56a 11.03a 11.58a 12.19p 12.47p 12.55p 1.58p 2.47p 2.58p 3.27p 3.59p 4.20p 4.44p 5.05p 5.21p 5.32p 5.49p 6.17p 6.35p 7.07p 7.56p 8.56p 9.58p 10.55p 11.36p 8.31a
+@section A E
+0.0 | New York (Penna. Station) | 12.22 1.39 2.45 5.18 6.19 7.25 8.26 8.54 9.56 11.03 11.58 12.19 12.47 12.55 1.58 2.47 2.58 3.27 3.59 4.20 4.44 5.05 5.21 5.32 5.49 6.17 6.35 7.07 7.56 8.56 9.58 10.55 11.36 8.31
+
+@table l254ob 254 Long Beach Branch: Brooklyn - Jamaica
+@cols 800 802 804 806 808 810 812 814 818 822 826 828 832 834 842 848 850 852 854 856 858 860 866 868 1478 874 876 878 882 886 890 894 898 4810
+@days daily daily daily exSun daily exSun exSun exSun exSun exSun exSun Sat Sat Mon,Tue,Wed,Thu,Fri exSun Sat Mon,Tue,Wed,Thu,Fri exSun daily exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun daily exSun exSun daily Sun
+@start 12.22a 1.38a 2.39a 5.21a 6.20a 7.31a 8.26a 8.57a 9.58a 10.58a 11.58a 12.17p 12.50p 12.55p 1.58p 2.49p 2.58p 3.25p 4.03p 4.18p 4.40p 5.02p 5.23p 5.36p 5.39p 6.07p 6.34p 7.09p 7.58p 8.58p 9.58p 10.59p 11.41p 8.29a
+@section A E
+0.0 | Brooklyn (Flatbush Avenue) | 12.22 1.38 2.39 5.21 6.20 7.31 8.26 8.57 9.58 10.58 11.58 12.17 12.50 12.55 1.58 2.49 2.58 3.25 4.03 4.18 4.40 5.02 v5.23 5.36 5.39 6.07 6.34 7.09 7.58 8.58 9.58 10.59 11.41 8.29
+4.0 | East New York | 12.32 1.48 2.49 5.31 6.30 7.41 8.36 9.07 10.08 11.08 12.08 12.27 1.00 1.05 2.08 2.59 3.08 3.35 4.13 4.28 4.50 5.12 v5.33 5.46 5.49 6.17 6.44 7.19 8.08 9.08 10.08 11.09 11.51 8.39
+
+@table l254om 254 Long Beach Branch: Jamaica - Long Beach
+@cols 800 802 804 806 808 810 812 814 818 822 826 828 832 834 842 848 850 852 854 856 858 860 864 866 868 1478 870 874 876 878 882 886 890 894 898 4810
+@days daily daily daily exSun daily exSun exSun exSun exSun exSun exSun Sat Sat Mon,Tue,Wed,Thu,Fri exSun Sat Mon,Tue,Wed,Thu,Fri exSun daily exSun exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun daily exSun exSun daily Sun
+@start 12.45a 2.02a 3.05a 5.47a 6.45a 7.54a 8.51a 9.20a 10.23a 11.23a 12.23p 12.38p 1.12p 1.18p 2.23p 3.12p 3.23p 3.47p 4.23p 4.43p 5.03p 5.25p 5.48p 5.49p 6.11p 6.01p 6.13p 6.40p 6.57p 7.31p 8.23p 9.23p 10.23p 11.20p 12.06a 8.52a
+@section A E
+11.3 | Jamaica | 12.45 2.02 3.05 5.47 6.45 7.54 8.51 9.20 10.23 11.23 12.23 12.38 1.12 1.18 2.23 3.12 3.23 3.47 4.23 4.43 5.03 5.25 . v5.49 . 6.01 . 6.40 6.57 7.31 8.23 9.23 10.23 11.20 12.06 8.52
+14.6 | Higbie Avenue | - - - - s6.52 - - - - - - - - - - - - - - - 5.12 - . - . 6.09 6.13 6.47 - - - - 10.31 - 12.14 -
+15.1 | Laurelton | - - 3.11 - s6.54 8.01 - - - - - - - - - - - - 4.30 - 5.14 - . - . 6.11 6.16 6.49 - - - - 10.33 11.27 - -
+16.0 | Rosedale | - - 3.13 - 6.56 - 9.00 - - - - - - - - - - - 4.32 - 5.17 5.33 . - . 6.14 6.20 6.51 - - - - 10.35 11.29 - -
+17.7 | Valley Stream | - 2.12 3.16 6.00 7.00 8.06 9.04 9.30 10.32 11.32 12.32 12.48 1.21 1.27 2.32 3.21 3.32 - 4.36 - 5.20 - 5.48 5.59 . 6.24 6.24 6.55 7.07 - 8.32 9.32 10.38 11.32 12.19 9.02
+19.5 | Lynbrook | 12.57 2.15 3.19 6.03 7.04 8.10 9.07 9.34 10.35 11.35 12.35 12.51 1.24 1.30 2.35 3.24 3.35 3.59 4.39 4.55 5.23 5.40 5.52 6.05 6.11 . 6.28 6.59 7.10 7.43 8.35 9.35 10.41 11.35 12.22 9.05
+20.5 | East Rockaway | 1.01 2.19 3.23 6.07 7.08 8.14 9.11 9.37 10.38 11.38 12.38 12.54 1.27 1.33 2.38 3.28 3.38 4.02 4.43 4.58 5.27 5.43 - 6.09 6.15 . 6.32 7.03 7.14 7.47 8.38 9.38 10.44 11.39 12.26 9.09
+23.7 | Island Park | 1.09 2.27 3.31 6.14 7.16 8.23 9.19 9.45 10.46 11.46 12.46 1.02 1.35 1.41 2.46 3.36 3.46 4.10 4.51 5.06 5.35 5.50 - 6.17 6.23 . 6.40 7.11 7.22 7.55 8.46 9.46 10.52 11.47 12.33 9.17
+24.6 | Long Beach | 1.13 2.31 3.35 6.18 7.21 8.26 9.23 9.49 10.50 11.50 12.50 1.06 1.39 1.45 2.50 3.40 3.50 4.14 4.55 5.10 5.39 5.54 6.02 6.21 6.27 . 6.44 7.17 7.26 7.59 8.50 9.50 10.56 11.52 12.37 9.21
+
+@table l254im 254 Long Beach Branch: Long Beach - Jamaica
+@cols 801 803 805 807 809 811 813 815 819 821 823 827 831 833 835 837 841 845 851 855 859 863 867 871 875 879 883 887 891 4809 4815 4819 4833 4845 4897
+@days daily daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri daily exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun daily Sun Sun Sun Sun Sun Sun
+@start 12.25a 1.35a 3.48a 5.50a 6.32a 6.50a 6.56a 7.14a 7.29a 7.33a 7.57a 8.03a 8.42a 9.03a 9.36a 10.10a 11.10a 12.10p 1.15p 2.10p 3.09p 4.15p 5.13p 6.23p 7.18p 8.07p 9.10p 10.10p 11.30p 7.27a 9.43a 10.56a 1.52p 4.12p 10.19p
+@section A E
+0.0 | Long Beach | 12.25 1.35 3.48 5.50 6.32 6.50 6.56 7.14 7.29 7.33 7.57 8.03 8.42 9.03 9.36 10.10 11.10 12.10 1.15 2.10 3.09 4.15 5.13 6.23 7.18 8.07 9.10 10.10 11.30 7.27 9.43 10.56 1.52 4.12 10.19
+0.9 | Island Park | 12.30 1.40 3.52 5.54 6.36 6.54 7.00 7.18 - 7.38 - 8.07 8.46 9.07 9.40 10.14 11.14 12.14 1.19 2.14 3.13 4.20 5.17 6.27 7.22 8.11 9.14 10.14 11.34 7.31 9.47 11.00 1.56 4.17 10.24
+4.1 | East Rockaway | 12.36 1.45 4.00 6.02 6.44 7.02 7.07 7.26 - 7.47 - 8.15 8.51 9.15 9.48 10.22 11.22 12.22 1.27 2.22 3.21 4.27 5.25 6.35 7.30 8.19 9.22 10.22 11.40 7.39 9.55 11.08 2.04 4.24 10.32
+5.1 | Lynbrook | 12.39 1.47 4.04 6.06 6.48 7.06 7.11 7.30 7.39 7.53 8.09 8.19 8.55 9.19 9.52 10.26 11.26 12.26 1.31 2.26 3.25 4.31 5.29 6.39 7.34 8.23 9.26 10.26 11.44 7.43 9.59 11.12 2.07 4.28 10.36
+6.9 | Valley Stream | 12.42 1.51 4.07 6.09 6.52 - 7.15 v7.33 - 7.57 - 8.24 - - 9.56 10.30 11.30 12.30 1.35 2.30 3.29 4.34 5.33 6.43 7.38 8.27 9.30 10.30 11.48 7.47 10.02 - 2.10 4.32 10.40
+8.6 | Rosedale | - - 4.10 6.12 - - 7.19 - - - - 8.27 - - - - - - - - 3.32 - 5.37 - 7.41 - - - 11.51 7.49 10.06 11.19 2.13 4.35 -
+9.5 | Laurelton | - - 4.12 6.14 - 7.14 - - 7.48 - 8.18 8.30 - - - - - - - - - - 5.40 - 7.43 - - - 11.53 7.51 10.08 11.21 2.15 4.37 -
+10.0 | Higbie Avenue | - - 4.14 6.16 - - - - - - . 8.32 - - - - - - - - - - - - 7.45 - - - 11.55 - 10.10 11.23 2.17 4.39 -
+13.3 | Jamaica | 12.52 2.01 4.22 6.24 7.01 7.21 7.32 7.44 d7.57 v8.09 . 8.38 9.09 9.33 10.07 10.39 11.39 12.39 1.44 2.39 3.39 4.43 5.48 6.52 7.52 8.36 9.40 10.39 12.03 7.58 10.18 11.27 2.24 4.47 10.49
+
+@table l254ib 254 Long Beach Branch: Jamaica - Brooklyn
+@cols 801 803 805 807 809 811 813 815 819 821 827 831 833 835 837 841 845 851 855 859 863 867 871 875 879 883 887 891 4809 4815 4819 4833 4845 4897
+@days daily daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun daily exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun daily Sun Sun Sun Sun Sun Sun
+@start 1.04a 2.23a 4.35a 6.38a 7.13a 7.38a 7.46a 7.58a 8.13a 8.27a 8.51a 9.21a 9.50a 10.21a 10.51a 11.50a 12.50p 1.56p 2.50p 3.50p 5.00p 5.59p 7.04p 8.04p 8.49p 9.52p 10.51p 12.15a 8.11a 10.32a 11.39a 2.36p 5.00p 11.02p
+@section A E
+0.0 | East New York | 1.04 2.23 4.35 6.38 7.13 7.38 7.46 7.58 8.13 v8.27 8.51 9.21 9.50 10.21 10.51 11.50 12.50 1.56 2.50 3.50 5.00 5.59 7.04 8.04 8.49 9.52 10.51 12.15 8.11 10.32 11.39 2.36 5.00 11.02
+4.0 | Brooklyn (Flatbush Avenue) | 1.13 2.32 4.44 6.47 7.24 7.49 7.57 8.09 8.24 v8.38 9.02 9.32 10.01 10.30 11.00 11.59 12.59 2.05 2.59 3.59 5.09 6.09 7.13 8.13 8.58 10.01 11.00 12.24 8.22 10.41 11.48 2.45 5.09 11.11
+
+@table l254in 254 Long Beach Branch: Jamaica - New York
+@cols 801 803 805 807 809 811 813 815 819 821 823 827 831 833 835 837 841 845 851 855 859 863 867 871 875 879 883 887 891 4809 4815 4819 4833 4845 4897
+@days daily daily daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri daily exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun daily Sun Sun Sun Sun Sun Sun
+@start 1.14a 2.33a 4.45a 6.48a 7.24a 7.42a 7.56a 8.10a 8.18a 8.32a 8.44a 9.00a 9.33a 9.53a 10.31a 11.00a 12.00p 1.00p 2.06p 3.00p 4.00p 5.03p 6.08p 7.09p 8.21p 8.58p 10.02p 11.00p 12.25a 8.23a 10.39a 11.49a 2.47p 5.11p 11.12p
+@section A E
+0.0 | New York (Penna. Station) | 1.14 2.33 4.45 6.48 7.24 7.42 7.56 8.10 8.18 8.32 8.44 9.00 9.33 9.53 10.31 11.00 12.00 1.00 2.06 3.00 4.00 5.03 6.08 7.09 8.21 8.58 10.02 11.00 12.25 8.23 10.39 11.49 2.47 5.11 11.12
+
+@table l252im 252 Far Rockaway Branch: Arverne - Far Rockaway - Valley Stream - Jamaica
+@cols 1199 1303 1107 807 1311 1313 1113 1317 1115 1117 1119 1421 1121 1123 1125 1321 1127 1131 1137 1143 1149 1159 1165 1171 1351 1355 1177 1179 1361 1365 1189 1371 1383 1385 1197 5309
+@days daily daily daily Mon,Tue,Wed,Thu,Fri exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun daily Sun
+@start 12.05a 1.39a 5.22a 5.48a 6.26a 6.43a 6.57a 7.21a 7.43a 7.34a 7.36a 7.36a 8.04a 8.17a 8.11a 8.28a 9.01a 10.25a 11.25a 12.20p 1.25p 2.25p 3.25p 4.11p 4.51p 5.21p 5.47p 6.06p 6.41p 6.53p 7.22p 8.08p 9.11p 10.04p 11.02p 8.11a
+@section A E
+0.0 | Arverne (67th Street) | 12.05 . . . . . . . . . . . . . 8.11 . 9.01 10.25 11.25 12.20 1.25 2.25 3.25 4.11 4.51 5.21 5.47 6.06 6.41 6.53 7.22 8.08 . 10.04 11.02 8.11
+0.4 | Arverne (Straiton Avenue) | 12.07 . . . . . . . . . . . . . 8.13 . 9.03 10.27 11.27 12.22 1.27 2.27 3.27 4.13 4.53 5.23 5.49 6.08 6.43 6.55 7.24 8.10 . 10.06 11.04 8.13
+1.6 | Edgemere | 12.11 . . . . . . . . . . . . . 8.17 . 9.07 10.31 11.31 12.26 1.31 2.31 3.31 4.17 4.57 5.27 5.53 6.12 6.47 6.59 7.28 8.14 . 10.10 11.08 8.17
+2.7 | Far Rockaway | 12.19 1.39 5.22 5.48 6.26 6.43 6.57 7.21 . 7.34 7.36 7.36 8.04 . 8.22 8.28 9.13 10.35 11.35 12.30 1.35 2.35 3.35 4.22 5.03 5.33 5.58 6.17 6.51 7.03 7.32 8.19 9.11 10.16 11.13 8.21
+3.4 | Inwood | 12.21 1.41 5.24 5.50 6.28 6.45 6.59 7.23 . 7.36 7.38 7.38 8.06 8.17 8.24 8.30 9.16 10.38 11.38 12.33 1.38 2.38 3.38 4.24 5.05 5.35 6.00 6.19 6.53 7.05 7.34 8.21 9.13 10.18 11.15 8.23
+3.8 | Lawrence | 12.23 1.43 5.26 5.52 6.30 6.47 7.01 7.25 . 7.38 7.40 7.40 8.08 8.19 8.26 8.32 9.18 10.40 11.40 12.36 1.40 2.40 3.40 4.26 5.07 5.37 6.02 6.21 6.55 7.07 7.36 8.23 9.15 10.20 11.17 8.25
+4.6 | Cedarhurst | 12.26 1.45 5.28 5.54 6.32 6.49 7.03 7.27 . 7.40 7.42 7.42 8.10 8.21 8.28 8.35 9.21 10.42 11.42 12.38 1.42 2.42 3.42 4.28 5.09 5.39 6.04 6.23 6.57 7.09 7.38 8.26 9.17 10.22 11.19 8.27
+5.5 | Woodmere | 12.28 1.47 5.30 5.56 6.34 6.51 7.05 7.29 . 7.43 7.45 7.45 8.13 8.24 8.31 8.37 9.24 10.44 11.44 12.41 1.44 2.44 3.44 4.30 5.11 5.41 6.06 6.25 6.59 7.11 7.40 8.28 9.19 10.25 11.21 8.29
+6.1 | Hewlett | 12.30 1.50 5.32 5.58 6.37 6.53 7.08 7.32 7.43 7.46 7.48 7.48 8.16 8.27 8.34 8.40 9.27 10.46 11.46 12.45 1.46 2.46 3.46 4.32 5.13 5.43 6.08 6.27 7.02 7.13 7.42 8.31 9.22 10.27 11.23 8.32
+7.0 | Gibson | 12.32 1.52 5.35 6.01 6.39 6.56 7.10 7.34 7.45 7.48 7.50 7.50 8.18 8.29 8.36 8.42 9.29 10.48 11.48 12.47 1.48 2.48 3.48 4.34 5.16 5.45 6.10 6.29 7.04 7.15 7.44 8.33 9.24 10.29 11.25 8.34
+7.9 | Valley Stream | 12.35 1.55 5.38 6.09 6.42 6.59 7.13 7.37 7.48 7.51 7.53 7.58 - . 8.39 8.45 9.32 10.51 11.51 12.51 1.51 2.51 3.51 4.37 5.19 5.48 6.13 6.32 7.07 7.18 7.47 8.36 9.27 10.32 11.28 8.37
+9.6 | Rosedale | - 1.59 5.42 6.12 6.45 7.03 - 7.41 7.51 7.55 . - - . - 8.49 9.36 10.55 11.54 12.55 1.54 2.54 3.55 4.40 5.23 5.52 - 6.36 - 7.21 7.50 8.40 - 10.36 - 8.41
+10.5 | Laurelton | 12.39 2.01 5.44 6.14 6.48 7.06 - 7.44 - 7.58 . - - . - 8.52 9.38 10.58 11.56 12.57 1.56 2.56 3.58 4.42 5.25 5.54 - 6.38 - 7.23 7.52 8.43 - 10.39 - 8.43
+11.0 | Higbie Avenue | - 2.03 5.46 6.16 6.50 7.08 7.19 7.46 7.55 8.00 . - - . - 8.54 9.40 11.00 11.58 1.00 1.58 2.58 4.00 4.44 5.27 5.56 - 6.40 - 7.25 7.54 8.45 - 10.41 - 8.45
+12.8 | Cedar Manor | - 2.07 5.50 6.20 6.55 7.13 - 7.51 8.00 8.05 . - - . - 8.59 9.44 11.05 12.02 1.05 2.02 3.02 4.05 - 5.31 6.00 - 6.44 - 7.29 7.57 8.49 - 10.45 - 8.49
+14.3 | Jamaica | 12.49 2.11 5.54 6.24 6.59 7.18 7.26 7.55 8.05 8.09 . 8.10 v8.30 . 8.49 9.03 9.48 11.09 12.06 1.09 2.06 3.06 4.09 4.49 5.35 6.04 6.22 6.48 7.17 7.32 8.00 8.53 9.37 10.49 11.37 8.53
+
+@table l252ib 252 Far Rockaway Branch: Jamaica - Brooklyn
+@cols 1199 1303 1107 807 1311 1313 1113 1317 1115 1117 1421 1121 1125 1321 1127 1131 1137 1143 1149 1159 1165 1171 1351 1355 1177 1179 1361 1365 1189 1371 1383 1385 1197 5309
+@days daily daily daily Mon,Tue,Wed,Thu,Fri exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun daily Sun
+@start 1.04a 2.23a 6.06a 6.38a 7.13a 7.30a 7.38a 8.11a 8.21a 8.27a 8.25a 8.48a 9.05a 9.16a 10.04a 11.21a 12.21p 1.21p 2.20p 3.20p 4.22p 5.00p 5.47p 6.22p 6.37p 7.04p 7.31p 7.44p 8.16p 9.08p 9.52p 11.03p 11.53p 9.08a
+@section A E
+0.0 | East New York | 1.04 2.23 6.06 6.38 7.13 7.30 7.38 8.11 8.21 8.27 8.25 v8.48 9.05 9.16 10.04 11.21 12.21 1.21 2.20 3.20 4.22 5.00 5.47 6.22 6.37 7.04 7.31 7.44 8.16 9.08 9.52 11.03 11.53 9.08
+4.0 | Brooklyn (Flatbush Avenue) | 1.13 2.32 6.15 6.47 7.24 7.41 7.49 8.22 8.32 8.38 8.36 v8.58 9.16 9.27 10.13 11.30 12.30 1.30 2.29 3.29 4.31 5.09 5.56 6.32 6.46 7.13 7.40 7.53 8.25 9.17 10.01 11.12 12.02 9.19
+
+@table l252in 252 Far Rockaway Branch: Jamaica - New York
+@cols 1199 1303 1107 807 1311 1313 1113 1317 1115 1117 1119 1121 1123 1125 1321 1127 1131 1137 1143 1149 1159 1165 1171 1351 1355 1177 1179 1361 1365 1189 1371 1383 1385 1197 5309
+@days daily daily daily Mon,Tue,Wed,Thu,Fri exSun exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun exSun daily Sun
+@start 1.07a 2.33a 6.16a 6.48a 7.24a 7.44a 7.50a 8.18a 8.28a 8.30a 8.30a 8.50a 9.05a 9.16a 9.29a 10.08a 11.31a 12.32p 1.31p 2.30p 3.30p 4.31p 5.13p 5.53p 6.33p 6.40p 7.06p 7.39p 7.54p 8.26p 9.17p 9.55p 11.13p 12.03a 9.20a
+@section A E
+0.0 | New York (Penna. Station) | 1.07 2.33 6.16 6.48 7.24 7.44 7.50 8.18 8.28 8.30 8.30 8.50 9.05 9.16 9.29 10.08 11.31 12.32 1.31 2.30 3.30 4.31 5.13 5.53 6.33 6.40 7.06 7.39 7.54 8.26 9.17 9.55 11.13 12.03 9.20
+
+@table l253im 253 Rockaway Beach Division, "Jamaica Bay Route": Gibson - Far Rockaway - Arverne - Woodhaven
+@cols 1003 1205 1015 1209 1021 1213 1219 1029 1033 1035 1039 1041 1045 1049 1055 1057 1061 1065 1239 1069 1073 1081 1089 5007 5009 5221 5023 5225 5235 5047 5239 5063
+@days daily exSun exSun exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri exSun exSun exSun daily exSun exSun exSun Sun Sun Sun Sun Sun Sun Sun Sun Sun
+@start 12.53a 5.52a 6.43a 6.48a 7.19a 7.15a 7.46a 7.53a 8.19a 8.45a 9.43a 10.14a 11.14a 12.14p 1.05p 1.14p 2.14p 3.14p 4.08p 4.43p 5.33p 7.18p 9.14p 8.45a 9.43a 12.18p 1.25p 2.18p 6.48p 7.32p 8.24p 9.58p
+@section A E
+0.0 | Gibson | 12.53 5.52 . 6.48 . 7.15 7.46 7.53 8.19 8.45 9.43 10.14 11.14 12.14 1.05 1.14 2.14 3.14 4.08 4.43 5.33 7.18 9.14 8.45 9.43 12.18 1.25 2.18 6.48 7.32 8.24 9.58
+0.9 | Hewlett | 12.55 5.54 . 6.50 . 7.17 7.48 7.56 8.21 8.47 9.45 10.16 11.16 12.16 1.07 1.16 2.16 3.16 4.10 4.45 5.35 7.20 9.16 8.47 9.45 12.20 1.27 2.20 6.50 7.34 8.26 10.00
+1.5 | Woodmere | 12.57 5.56 . 6.52 . 7.19 7.51 7.58 8.23 8.49 9.47 10.18 11.18 12.18 1.09 1.18 2.18 3.18 4.12 4.47 5.37 7.22 9.18 8.50 9.47 12.23 1.29 2.22 6.52 7.36 8.28 10.02
+2.4 | Cedarhurst | 1.00 5.58 . 6.54 . 7.21 7.53 8.00 8.26 8.52 9.50 10.21 11.21 12.21 1.12 1.21 2.21 3.21 4.15 4.50 5.40 7.25 9.21 8.54 9.50 12.26 1.31 2.24 6.55 7.39 8.30 10.05
+3.2 | Lawrence | 1.02 6.00 . 6.57 . 7.24 7.56 8.03 8.28 8.54 9.52 10.23 11.23 12.23 1.14 1.23 2.23 3.23 4.17 4.52 5.42 7.27 9.23 8.56 9.52 12.29 1.34 2.27 6.57 7.41 8.33 10.07
+3.6 | Inwood | 1.04 6.02 . 6.59 . 7.26 7.58 8.05 8.30 8.56 9.54 10.25 11.25 12.25 1.16 1.25 2.25 3.25 4.19 4.54 5.44 7.29 9.25 8.58 9.54 12.31 1.36 2.29 6.59 7.43 8.35 10.09
+4.3 | Far Rockaway | 1.06 6.06 6.43 7.01 7.19 7.29 8.01 8.08 8.32 8.59 9.56 10.28 11.28 12.28 1.20 1.28 2.28 3.28 4.23 4.57 5.48 7.32 9.27 9.06 9.57 12.35 1.39 2.32 7.01 7.45 8.38 10.12
+5.4 | Edgemere | 1.11 6.10 6.48 7.06 7.24 7.34 8.05 8.13 8.37 9.03 10.02 10.32 11.32 12.32 1.24 1.32 2.32 3.32 4.27 5.01 5.55 7.36 9.32 9.10 10.02 12.39 1.43 2.36 7.05 7.49 8.42 10.16
+6.6 | Arverne (Straiton Avenue) | 1.15 6.14 6.52 7.10 7.29 7.38 8.09 8.17 8.41 9.07 10.06 10.36 11.36 12.36 1.29 1.36 2.36 3.36 4.32 5.06 6.01 7.41 9.36 9.14 10.06 12.43 1.47 2.40 7.09 7.54 8.47 10.21
+7.0 | Arverne (67th Street) | 1.17 6.16 6.54 7.12 7.32 7.40 8.12 8.20 8.43 9.09 10.08 10.38 11.38 12.38 1.31 1.38 2.38 3.38 4.34 5.08 6.04 7.43 9.38 9.16 10.08 12.46 1.49 2.42 7.11 7.56 8.50 10.23
+14.3 | Ozone Park | 1.31 6.30 7.08 7.26 . 7.56 8.26 - - 9.23 10.22 10.52 11.52 12.52 1.45 1.52 2.52 3.52 4.48 5.22 6.20 7.57 9.52 9.30 10.21 1.00 2.03 2.56 7.25 8.10 9.04 -
+14.6 | Woodhaven | 1.36 6.34 7.10 . . . . v8.34 8.57 9.27 10.26 10.56 11.56 12.56 1.46 1.56 2.56 3.56 . 5.23 6.22 8.01 9.56 9.31 10.22 . 2.05 . . . . 10.38
+
+@table l253ib 253 Rockaway Beach Division, "Jamaica Bay Route": Jamaica - Brooklyn
+@cols 1003 1205 1209 1213 1219 1029 1033 1035 1039 1041 1045 1049 1055 1057 1061 1065 1239 1073 1081 1089 5007 5009 5221 5225 5235 5239 5063
+@days daily exSun exSun exSun Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri exSun exSun exSun exSun exSun exSun Sun Sun Sun Sun Sun Sun Sun
+@start 1.40a 6.41a 7.34a 8.02a 8.35a 8.48a 9.05a 9.32a 10.34a 11.04a 12.04p 1.04p 1.56p 2.04p 3.04p 4.04p 4.55p 6.37p 8.10p 10.04p 9.45a 10.32a 1.07p 3.03p 7.32p 9.11p 10.48p
+@section A E
+0.0 | East New York | 1.40 6.41 7.34 8.02 8.35 v8.48 9.05 9.32 10.34 11.04 12.04 1.04 1.56 2.04 3.04 4.04 4.55 6.37 8.10 10.04 9.45 10.32 1.07 3.03 7.32 9.11 10.48
+4.0 | Brooklyn (Flatbush Avenue) | 1.49 6.50 7.45 8.13 8.46 v8.58 9.16 9.43 10.43 11.13 12.13 1.13 2.05 2.13 3.13 4.13 5.04 6.46 8.19 10.13 9.56 10.41 1.17 3.12 7.41 9.20 10.57
+
+@table l253in 253 Rockaway Beach Division, "Jamaica Bay Route": Jamaica - New York
+@cols 1003 1205 1015 1021 1029 1033 1035 1039 1041 1045 1049 1055 1057 1061 1065 1069 1073 1081 1089 5007 5009 5023 5047 5063
+@days daily exSun exSun exSun exSun exSun exSun exSun exSun exSun exSun Sat Mon,Tue,Wed,Thu,Fri exSun exSun daily exSun exSun exSun Sun Sun Sun Sun Sun
+@start 1.57a 6.57a 7.36a 8.06a 8.54a 9.22a 9.51a 10.48a 11.18a 12.18p 1.18p 2.09p 2.18p 3.18p 4.18p 5.45p 6.45p 8.23p 10.18p 9.55a 10.43a 2.25p 8.27p 10.54p
+@section A E
+0.0 | New York (Penna. Station) | 1.57 6.57 7.36 8.06 8.54 9.22 9.51 10.48 11.18 12.18 1.18 2.09 2.18 3.18 4.18 5.45 6.45 8.23 10.18 9.55 10.43 2.25 8.27 10.54

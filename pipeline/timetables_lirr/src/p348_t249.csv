@@ -1,0 +1,16 @@
+# Long Island Rail Road, Official Guide, May 1948, page 348 (Brendan's image, 22 Dec 2026): Table 249, Rockaway Beach Division: New York / Brooklyn - Holland, Playland, Seaside, Rockaway Park (19.2 miles), "time of trip about 50 minutes". DAYLIGHT SAVING TIME (take an hour off). Only leaving times are printed. days: w week-days, y Mon. - Fri., k Saturday, s Sunday.
+from,days,to,times
+New York,w,RP,12.33a 1.35a 2.36a 6.25a 7.27a 7.59a 8.56a 9.44a 10.44a 11.39a 12.44p 1.44p 2.44p 3.33p 4.16p 5.01p 5.45p 6.07p 6.29p 6.55p 7.27p 8.26p 9.25p 10.24p 11.24p
+New York,y,RP,5.17p
+New York,k,RP,3.25p
+New York,s,RP,12.33a 1.35a 2.36a 6.25a 10.07a 10.54a 11.29a 12.25p 2.14p 3.14p 4.16p 5.38p 6.24p 7.22p 8.54p 9.27p 10.24p 11.24p
+Brooklyn,w,RP,12.38a 1.38a 2.39a 6.20a 7.31a 8.01a 8.57a 9.53a 10.53a 11.48a 12.53p 1.53p 2.53p 3.41p 4.21p 5.02p 5.33p 6.10p 6.25p 7.36p 8.29p 9.37p 10.36p 11.33p
+Brooklyn,s,RP,12.38a 1.38a 2.39a 6.20a 8.59a 10.16a 11.08a 11.35a 12.43p 1.41p 2.39p 3.44p 4.45p 5.48p 7.31p 9.07p 10.36p 11.33p
+Rockaway Park,w,NY,1.01a 4.32a 6.01a 6.33a 7.25a 7.51a 8.25a 8.53a 9.54a 10.24a 11.24a 12.24p 2.24p 3.24p 4.16p 4.50p 6.25p 7.29p 8.30p 9.24p 11.06p
+Rockaway Park,y,NY,7.07a 7.44a 1.24p
+Rockaway Park,k,NY,11.35a 12.35p 1.11p 1.35p 2.35p 3.35p 4.08p 4.44p 5.36p 6.03p
+Rockaway Park,s,NY,1.01a 4.32a 6.46a 8.55a 11.03a 11.56a 1.04p 2.25p 3.28p 4.44p 4.50p 5.51p 7.27p 8.30p 9.58p 11.06p
+Rockaway Park,w,Brooklyn,1.01a 4.32a 6.01a 6.33a 7.25a 8.25a 8.53a 9.54a 10.24a 11.24a 12.24p 2.24p 3.24p 4.16p 4.50p 6.25p 7.29p 8.30p 9.24p 11.06p
+Rockaway Park,y,Brooklyn,7.07a 7.55a 1.24p
+Rockaway Park,k,Brooklyn,7.51a 1.11p
+Rockaway Park,s,Brooklyn,1.01a 4.32a 6.46a 8.05a 8.55a 10.18a 11.03a 11.56a 1.04p 2.25p 3.42p 4.50p 6.04p 7.17p 8.30p 9.38p 11.06p
