@@ -1,0 +1,75 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 303 and 304 (Brendan's images, 22 Dec 2026): Tables 39, 46, 47, 48. EASTERN STANDARD TIME.
+# Table 39 (Philadelphia - Long Branch by Trenton): "Schedule effective April 25 to June 26, inclusive": the July schedule is not in this Guide; used as the nearest (Table 34 has 814 and 815 from June 28, so the summer service was larger: no times beyond Jamesburg). Days: Table 34's.
+# Only the branch's own trains; the New York, Washington and Philadelphia rows are connecting trains. 2500 is printed at Jamesburg 4.51 a.m. (arriving; Table 34 leaves 5.15). The Sea Girt - Bay Head Junction connecting trains are 832x, 805x, 835x (numbers Claude's; on Saturdays 805x leaves Bay Head Jct. 5.53, Point Pleasant 5.56, arrives Sea Girt 6.04). p, y: those meeting 812 and 822 are Jersey Central trains (its table).
+# Table 46 (New York - Ocean City, Wildwood, Cape May): change at North Philadelphia or Market Street Wharf to trains of the Pennsylvania-Reading Seashore Lines (pages 351 - 356): nothing of its own to draw. Sea Isle City and Stone Harbor by bus.
+# Table 47 / 48: New York - Atlantic City through trains 1070 - 1080, in Tables 22 and 33; Absecon-Pleasantville: 1073 11.55 a.m., 1075 2.50 p.m., 1077 4.53 p.m., 1070 8.25 a.m., 1072 2.10 p.m. (1078 not printed, 1080 6.30 p.m.). The others change at North Philadelphia to P.-R.S.L. 1003 - 1041 and 1002 - 1038:
+#   1003 No. Phila. 7.30 a.m. - Atlantic City 8.50; 1011 9.47 - 11.00; 1017 11.44 - 1.00; 1021 12.48 - 2.07; 1029 3.54 - 5.10; 1031 4.38 (1035, 1041 likewise); 1002 6.30 - 7.46; 1008 7.35 - 8.54; 1014 9.30 - 10.50; 1018 12.30 - 1.44; 1022 3.35 - 4.58; 1026 5.30 - 6.46; 1038 9.00 - 10.20. To be taken from the P.-R.S.L. tables.
+@table t039e 39 Trenton - Jamesburg - Long Branch - Red Bank
+@cols 812 822 832
+@days Tue,Wed,Thu,Fri Sat Sun,Mon
+@start 4.18p 12.40p 8.00a
+@section A E
+33.3 | Trenton | 4.18 12.40 8.00
+43.0 | Princeton Junction | 4.30 12.51 8.12
+49.0 | Monmouth Junction | 4.37 12.58 -
+54.6 | Jamesburg | 4.46 1.07 8.27
+61.4 | Englishtown | 4.56 1.18 -
+66.1 | Freehold | 5.06 1.26 8.45
+73.6 | Farmingdale | 5.16 f1.38 f8.57
+78.6 | Allenwood | f5.22 f1.44 -
+81.5 | Manasquan (P.R.R.) | 5.27 1.49 f9.07
+82.1 | Sea Girt | 5.29 1.52 9.09
+83.5 | Spring Lake - Spring Lake Heights | 5.32 1.55 9.12
+85.6 | Belmar | 5.36 1.59 9.16
+86.4 | Avon-by-the-Sea (Neptune City) | - - 9.19
+87.3 | Bradley Beach | 5.40 2.04 9.22
+88.2 | Asbury Park and Ocean Grove | 5.43 2.08 9.26
+88.9 | North Asbury Park | 5.46 2.10 -
+89.7 | Allenhurst | 5.51 2.14 -
+91.7 | Elberon | - - -
+93.9 | Long Branch | 5.58 2.21 9.35
+99.9 | Red Bank | 6.10 2.30 .
+
+@table t039w 39 Red Bank - Long Branch - Jamesburg - Trenton
+@cols 805 835
+@days Tue,Wed,Thu,Fri,Sat Sun,Mon
+@start 5.47a 6.40p
+@section A E
+0.0 | Red Bank | 5.47 .
+6.0 | Long Branch | 6.01 6.40
+8.2 | Elberon | - -
+10.2 | Allenhurst | 6.07 -
+11.0 | North Asbury Park | 6.10 -
+11.7 | Asbury Park and Ocean Grove | 6.13 6.50
+12.6 | Bradley Beach | 6.16 6.54
+13.5 | Avon-by-the-Sea (Neptune City) | 6.18 -
+14.3 | Belmar | 6.21 7.00
+16.4 | Spring Lake - Spring Lake Heights | 6.25 7.05
+17.8 | Sea Girt | 6.28 7.09
+18.4 | Manasquan (P.R.R.) | 6.30 7.11
+21.3 | Allenwood | f6.34 -
+26.3 | Farmingdale | 6.41 f7.21
+33.8 | Freehold | 6.56 7.33
+38.5 | Englishtown | 7.05 -
+45.3 | Jamesburg | 7.17 7.52
+50.9 | Monmouth Junction | 7.26 -
+56.9 | Princeton Junction | 7.35 8.09
+66.6 | Trenton | 7.46 8.20
+
+@table t039a 39 Sea Girt - Bay Head Junction
+@cols 832x
+@days Sun,Mon
+@start 9.35a
+@section A E
+0 | Sea Girt | 9.35
+2.7 | Point Pleasant | 9.42
+3.8 | Bay Head Junction | 9.45
+
+@table t039b 39 Bay Head Junction - Sea Girt
+@cols 805x 835x
+@days exSun Sun,Mon
+@start 6.15a 6.29p
+@section A E
+0.0 | Bay Head Junction | z6.15 6.29
+1.1 | Point Pleasant | z6.18 6.32
+3.8 | Sea Girt | z6.25 6.38

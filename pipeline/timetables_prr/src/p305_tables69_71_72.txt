@@ -1,0 +1,95 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 305 (Brendan's image, 22 Dec 2026): Tables 69 (Germantown and Chestnut Hill Branch), 71 (Fort Washington Branch), 72 (Pope's Creek Branch), April 25, 1948. EASTERN STANDARD TIME.
+# Table 70 (Octoraro Branch, Wawa - Oxford): passenger service discontinued May 1, 1948: nothing. Table 72a (Catonsville Branch): freight only: nothing.
+# The Chestnut Hill and Fort Washington branches are electric: motor trains. The sharp sign = will not run May 31, July 5 or Sept. 6. 804, 813, 856, 863 are separate trains Allen Lane - White Marsh; the rows above Allen Lane are connections of Table 69 (804's is 802, 813's 815, 856's 854, 863's 865).
+# 409 / 416 (Pope's Creek): the Baltimore and Washington rows are connecting trains. 12 miles an hour: a mixed train by its speed, but no sign says so.
+@table t069o 69 Philadelphia - Chestnut Hill
+@cols 802 806 810 812 814 816 818 820 822 824 826 828 830 832 834 836 838 840 842 844 846 848 850 852 854 858 860 862 866 868 870 872 874 876 878 880 882 884 800
+@days Tue,Wed,Thu,Fri,Sat exSun Tue,Wed,Thu,Fri,Sat,Sun exSun Tue,Wed,Thu,Fri,Sat daily Sun exSun Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sun daily Tue,Wed,Thu,Fri,Sat,Sun daily daily daily daily daily daily
+@start 6.07a 6.40a 7.10a 7.24a 8.04a 8.34a 9.25a 9.34a 10.04a 10.34a 11.07a 11.11a 11.34a 12.04p 12.34p 1.04p 1.34p 2.06p 2.34p 3.10p 3.29p 3.51p 4.02p 4.12p 4.24p 4.32p 4.43p 4.54p 5.06p 5.25p 5.54p 6.29p 7.04p 7.34p 8.34p 9.10p 10.01p 10.57p 11.35p
+@section A E
+0 | Philadelphia (Broad St. Suburban Station) | 6.07 6.40 7.10 7.24 8.04 8.34 9.25 9.34 10.04 10.34 11.07 11.11 11.34 12.04 12.34 1.04 1.34 2.06 2.34 3.10 3.29 3.51 4.02 4.12 4.24 4.32 4.43 4.54 5.06 5.25 5.54 6.29 7.04 7.34 8.34 9.10 10.01 10.57 11.35
+0.9 | Philadelphia (30th St.) | 6.10 6.43 7.13 7.27 8.07 8.37 9.28 9.37 10.07 10.37 11.10 11.14 11.37 12.07 12.37 1.07 1.37 2.09 2.37 3.13 3.32 3.54 4.05 4.15 4.27 4.35 4.46 4.57 5.09 5.28 5.57 6.32 7.07 7.37 8.37 9.13 10.04 11.00 11.38
+5.5 | North Philadelphia | 6.18 6.51 7.21 7.35 8.15 8.45 9.36 9.45 10.15 10.45 11.18 11.22 11.45 12.15 12.45 1.16 1.45 2.17 2.45 3.21 3.40 4.02 4.15 4.23 4.35 4.43 4.54 5.05 5.17 5.36 6.05 6.40 7.15 7.45 8.45 9.21 10.12 11.08 11.46
+6.2 | Westmoreland | 6.20 6.53 7.23 7.37 8.17 8.47 9.38 9.47 10.17 10.47 11.20 11.24 11.47 12.17 12.47 1.18 1.47 2.19 2.47 3.23 3.42 4.04 4.17 4.25 - 4.45 4.56 5.07 5.19 5.38 6.07 6.42 7.17 7.47 8.47 9.23 10.14 11.10 11.48
+7.7 | Queen Lane | 6.22 6.56 7.25 7.39 8.19 8.49 9.40 9.49 10.19 10.49 11.22 11.27 11.49 12.19 12.49 1.20 1.49 2.21 2.49 3.25 3.44 4.06 4.19 4.27 4.38 4.47 4.58 5.09 5.21 5.40 6.09 6.44 7.19 7.49 8.49 9.25 10.16 11.12 11.50
+8.2 | Chelten Avenue (Germantown) | 6.24 6.59 7.27 7.41 8.21 8.51 9.42 9.51 10.21 10.51 11.24 11.29 11.51 12.21 12.51 1.22 1.51 2.23 2.51 3.27 3.46 4.08 4.21 4.29 4.40 4.49 5.00 5.11 5.23 5.42 6.11 6.46 7.21 7.51 8.51 9.27 10.18 11.14 11.52
+8.7 | Tulpehocken | 6.25 7.01 7.28 7.42 8.22 8.52 9.43 9.52 10.22 10.52 11.25 11.30 11.52 12.22 12.52 1.23 1.52 2.24 2.52 3.28 3.47 4.09 4.22 4.30 4.41 4.50 5.01 5.12 5.24 5.43 6.12 6.47 7.22 7.52 8.52 9.28 10.19 11.15 11.53
+9.2 | Upsal | 6.27 7.03 7.30 7.44 8.24 8.54 9.45 9.54 10.24 10.54 11.27 11.32 11.54 12.24 12.54 1.25 1.54 2.26 2.54 3.30 3.49 4.11 4.24 4.32 4.43 4.52 5.03 5.14 5.26 5.45 6.14 6.49 7.24 7.54 8.54 9.30 10.21 11.17 11.55
+9.8 | Carpenter | 6.29 7.05 7.32 7.46 8.26 8.56 9.47 9.56 10.26 10.56 11.29 11.34 11.56 12.26 12.56 1.27 1.56 2.28 2.56 3.32 3.51 4.13 4.26 4.34 4.45 4.54 5.05 5.16 5.28 5.47 6.16 6.51 7.26 7.56 8.56 9.32 10.23 11.19 11.57
+10.3 | Allen Lane | 6.31 7.08 7.34 7.48 8.28 8.58 9.49 9.58 10.28 10.58 11.31 11.36 11.58 12.28 12.58 1.29 1.58 2.30 2.58 3.34 3.53 4.15 4.28 4.36 4.47 4.56 5.07 5.18 5.30 5.49 6.18 6.53 7.28 7.58 8.58 9.34 10.25 11.21 11.59
+11.1 | St. Martins | 6.33 7.10 7.36 7.50 8.30 9.00 9.51 10.00 10.30 11.00 11.32 11.38 12.00 12.30 1.00 1.31 2.00 2.32 3.00 3.36 3.55 4.17 4.30 4.38 4.49 4.58 5.09 5.20 5.32 5.51 6.20 6.55 7.30 8.00 9.00 9.36 10.27 11.23 12.01
+12.0 | Chestnut Hill | 6.37 7.14 7.40 7.54 8.34 9.04 9.55 10.04 10.34 11.04 11.37 11.42 12.04 12.34 1.04 1.34 2.04 2.36 3.04 3.40 3.59 4.21 4.34 4.42 4.53 5.02 5.13 5.24 5.36 5.55 6.24 6.59 7.34 8.04 9.04 9.40 10.31 11.27 12.05
+
+@table t069i 69 Chestnut Hill - Philadelphia
+@cols 801 803 807 809 811 815 817 819 821 823 825 827 829 831 833 835 837 839 841 843 845 847 849 851 853 855 857 861 865 867 869 871 873 875 879 881 883
+@days Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily daily daily daily
+@start 5.39a 6.05a 6.29a 6.46a 7.00a 7.12a 7.22a 7.36a 7.49a 8.03a 8.28a 8.44a 9.15a 9.47a 10.17a 10.47a 11.17a 11.47a 12.17p 12.47p 1.17p 1.47p 2.17p 2.47p 3.17p 3.48p 4.07p 4.40p 5.21p 5.47p 6.15p 6.48p 7.17p 7.47p 8.47p 9.47p 10.58p
+@section A E
+0.0 | Chestnut Hill | 5.39 6.05 6.29 6.46 7.00 7.12 7.22 7.36 7.49 8.03 8.28 8.44 9.15 9.47 10.17 10.47 11.17 11.47 12.17 12.47 1.17 1.47 2.17 2.47 3.17 3.48 4.07 4.40 5.21 5.47 6.15 6.48 7.17 7.47 8.47 9.47 10.58
+0.9 | St. Martins | 5.41 6.07 6.31 6.48 7.02 7.14 7.24 7.38 7.51 8.05 8.30 8.46 9.17 9.49 10.19 10.49 11.19 11.49 12.19 12.49 1.19 1.49 2.19 2.49 3.19 3.50 4.09 4.43 5.23 5.49 6.17 6.50 7.19 7.49 8.49 9.49 11.00
+1.7 | Allen Lane | 5.43 6.09 6.33 6.50 7.04 7.16 7.26 7.40 7.53 8.07 8.32 8.48 9.19 9.51 10.21 10.51 11.21 11.51 12.21 12.51 1.21 1.51 2.21 2.51 3.21 3.52 4.11 4.46 5.25 5.51 6.19 6.52 7.21 7.51 8.51 9.51 11.02
+2.2 | Carpenter | 5.44 6.10 6.34 6.51 7.05 7.17 7.27 7.41 7.54 8.08 8.33 8.49 9.20 9.52 10.22 10.52 11.22 11.52 12.22 12.52 1.22 1.52 2.22 2.52 3.22 3.53 4.12 4.47 5.26 5.52 6.20 6.53 7.22 7.52 8.52 9.52 11.03
+2.8 | Upsal | 5.46 6.12 6.36 6.53 7.07 7.19 7.29 7.43 7.56 8.10 8.35 8.51 9.22 9.54 10.24 10.54 11.24 11.54 12.24 12.54 1.24 1.54 2.24 2.54 3.24 3.55 4.14 4.49 5.28 5.54 6.22 6.55 7.24 7.54 8.54 9.54 11.05
+3.3 | Tulpehocken | 5.48 6.14 6.38 6.55 7.09 7.21 7.31 7.45 7.58 8.12 8.37 8.53 9.24 9.56 10.26 10.56 11.26 11.56 12.26 12.56 1.26 1.56 2.26 2.56 3.26 3.57 4.16 4.51 5.30 5.56 6.24 6.57 7.26 7.56 8.56 9.56 11.07
+3.8 | Chelten Avenue (Germantown) | 5.50 6.16 6.40 6.57 7.11 7.23 7.33 7.47 8.00 8.14 8.39 8.55 9.26 9.58 10.28 10.58 11.28 11.58 12.28 12.58 1.28 1.58 2.28 2.58 3.28 3.59 4.18 4.53 5.32 5.58 6.26 6.59 7.28 7.58 8.58 9.58 11.09
+4.3 | Queen Lane | 5.52 6.18 6.42 6.59 7.13 7.25 7.35 7.49 8.02 8.16 8.41 8.57 9.28 10.00 10.30 11.00 11.30 12.00 12.30 1.00 1.30 2.00 2.30 3.00 3.30 4.01 4.20 4.55 5.34 6.00 6.28 7.01 7.30 8.00 9.00 10.00 11.11
+5.8 | Westmoreland | 5.55 6.21 6.45 7.02 7.16 7.28 7.38 7.52 8.05 8.19 8.44 9.00 9.31 10.03 10.33 11.03 11.33 12.03 12.33 1.03 1.33 2.03 2.33 3.03 3.33 4.04 4.23 4.58 5.37 6.03 6.31 7.04 7.33 8.03 9.03 10.03 11.14
+6.5 | North Philadelphia | 5.57 6.23 6.47 7.04 7.18 7.31 7.40 7.54 8.07 8.21 8.46 9.03 9.33 10.05 10.35 11.05 11.35 12.05 12.35 1.05 1.35 2.05 2.35 3.05 3.35 4.06 4.25 5.00 5.39 6.05 6.33 7.06 7.35 8.05 9.05 10.05 11.16
+11.1 | Philadelphia (30th St.) | 6.05 6.32 6.55 7.12 7.26 7.39 7.48 8.03 8.15 8.29 8.54 9.11 9.41 10.13 10.43 11.13 11.43 12.13 12.43 1.13 1.43 2.13 2.43 3.13 3.43 4.14 4.33 5.08 5.47 6.13 6.41 7.14 7.44 8.13 9.13 10.13 11.24
+12.0 | Philadelphia (Broad St. Suburban Station) | 6.08 6.35 6.58 7.15 7.29 7.42 7.51 8.06 8.18 8.32 8.57 9.14 9.44 10.16 10.46 11.16 11.46 12.16 12.46 1.16 1.46 2.16 2.46 3.16 3.46 4.17 4.36 5.11 5.50 6.16 6.44 7.17 7.47 8.16 9.16 10.16 11.27
+
+@table t071o 71 Allen Lane - White Marsh
+@cols 804 856
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri
+@start 6.38a 4.50p
+@section A E
+10.3 | Allen Lane | 6.38 4.50
+11.0 | Germantown Road | f6.40 f4.52
+11.8 | East Lane | f6.42 f4.54
+12.1 | Wyndmoor | f6.43 f4.55
+12.7 | Hill Crest | f6.45 f4.57
+13.4 | Laverock | f6.47 f4.59
+14.3 | Enfield | f6.49 f5.01
+15.6 | Sunnybrook | f6.51 f5.03
+16.8 | White Marsh | 6.53 5.05
+
+@table t071i 71 White Marsh - Allen Lane
+@cols 813 863
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri
+@start 6.56a 5.07p
+@section A E
+0.0 | White Marsh | 6.56 5.07
+1.2 | Sunnybrook | f6.58 f5.09
+2.5 | Enfield | f7.00 f5.11
+3.4 | Laverock | f7.02 f5.13
+4.1 | Hill Crest | f7.04 f5.15
+4.7 | Wyndmoor | f7.06 f5.17
+5.0 | East Lane | f7.07 f5.18
+5.8 | Germantown Road | f7.09 f5.20
+6.5 | Allen Lane | 7.11 5.22
+
+@table t072s 72 Bowie - Pope's Creek
+@cols 409
+@days Tue,Wed,Thu,Fri,Sat
+@start 7.40a
+@section A E
+0 | Bowie | 7.40
+13.8 | Marlboro | f8.32
+25.0 | Brandywine | f9.28
+31.1 | Waldorf | f9.54
+34.0 | Indian Head Junction | f10.20
+38.8 | La Plata | f10.45
+48.7 | Pope's Creek | 11.15
+
+@table t072n 72 Pope's Creek - Bowie
+@cols 416
+@days Tue,Wed,Thu,Fri,Sat
+@start 11.30a
+@section A E
+0.0 | Pope's Creek | 11.30
+9.9 | La Plata | f12.15
+14.7 | Indian Head Junction | f12.40
+17.6 | Waldorf | f12.55
+23.7 | Brandywine | f1.35
+34.9 | Marlboro | f2.40
+48.7 | Bowie | 3.20
