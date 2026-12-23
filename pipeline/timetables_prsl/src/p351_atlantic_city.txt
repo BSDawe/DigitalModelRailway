@@ -1,0 +1,70 @@
+# Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 351 (Brendan's images, 22 Dec 2026): Philadelphia - Atlantic City, both ways. EASTERN STANDARD TIME.
+# The page prints no train numbers: 1002 - 1041 are from the Pennsylvania's Tables 47 / 48 (same North Philadelphia and Atlantic City times); the rest are Claude's labels (the leaving time with a letter) until the detailed tables come. The through New York trains 1070 - 1080 are in the Pennsylvania's Tables 22 and 33.
+# The two tables are "Week-days, except May 31" and "Sundays, and May 31": Monday July 5 has the week-day service.
+# Connections by Camden printed with sign t change at Haddonfield: here with their Camden times only (s351c, s351f); the Haddonfield times are in the detailed tables. The 8.15 a.m. from Atlantic City (Absecon - Pleasantville 8.25) has only a Camden connection: Camden (Broadway) 9.18.
+# Left out: sign g, Monday May 31 only (4.05 p.m. from the Wharf on Sundays; 6.30, 8.15 a.m. and 9.00 p.m. from Atlantic City on Sundays).
+# Days: k Saturday (11.30 a.m. from Broad Street, also in the Sunday table: Saturday and Sunday; 12.00 noon from the Wharf); y, p except Saturdays from May 21 / 24 (3.00 p.m., 6.10 a.m.); s and z except Saturday (connections). m accommodation train (5.50 a.m., 2.30 p.m.). Parlor cars to Broad Street marked in print.
+# Philadelphia (Market Street Wharf) - Camden (Federal Street) is the Pennsylvania's ferry. Miles are Claude's, for the checks.
+@table s351a Philadelphia (Broad St.) - Atlantic City
+@cols 1003 1011 1017 1021 1029 1031 1035 1041 s830
+@days Mon,Tue,Wed,Thu,Fri,Sat daily Sat,Sun Mon,Tue,Wed,Thu,Fri,Sat daily Mon,Tue,Wed,Thu,Fri,Sat daily daily Sun
+@start 7.15a 9.30a 11.30a 12.30p 3.40p 4.25p 7.40p 10.59p 8.30a
+@section A E
+-6.0 | Philadelphia (Broad St.) | 7.15 9.30 11.30 12.30 3.40 4.25 7.40 10.59 8.30
+-5.1 | Philadelphia (30th St.) | 7.20 9.36 11.34 12.36 3.44 4.29 7.45 11.03 8.34
+-0.5 | North Philadelphia | 7.30 9.47 11.44 12.48 3.54 4.38 7.56 11.14 8.44
+2.7 | Frankford Junction | 7.36 9.53 11.49 f12.53 4.00 4.44 - - 8.49
+52.0 | Absecon - Pleasantville | 8.40 10.50 - 1.57 5.00 5.45 9.05 12.25 9.50
+58.5 | Atlantic City | 8.50 11.00 1.00 2.07 5.10 5.55 9.15 12.35 10.00
+
+@table s351b Philadelphia (Market Street Wharf) - Camden - Atlantic City
+@cols w550 w1200 w300 w405 w500 s800 s1000 s100
+@days Mon,Tue,Wed,Thu,Fri,Sat Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Sun Sun Sun
+@start 5.50a 12.00p 3.00p 4.05p 5.00p 8.00a 10.00a 1.00p
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 5.50 12.00 3.00 4.05 5.00 8.00 10.00 1.00
+1.0 | Camden (Federal Street) | 5.58 12.08 3.07 4.13 5.08 8.08 10.08 1.08
+1.6 | Broadway (Camden) | 6.01 12.11 3.10 4.16 5.11 8.11 10.11 1.11
+51.0 | Absecon - Pleasantville | 7.44 1.05 - 5.08 6.10 9.05 11.00 2.05
+58.0 | Atlantic City | 7.55 1.15 4.05 5.20 6.20 9.15 11.10 2.15
+
+@table s351c Philadelphia (Market Street Wharf) - Camden: change at Haddonfield
+@cols c725 c1045 c1240 c750
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri daily
+@start 7.25a 10.45a 12.40p 7.50p
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 7.25 10.45 12.40 7.50
+1.0 | Camden (Federal Street) | 7.33 10.53 12.48 7.58
+1.6 | Broadway (Camden) | 7.36 10.56 12.51 8.01
+
+@table s351d Atlantic City - Philadelphia (Broad St.)
+@cols 1002 1008 1014 1018 1022 1026 1038 s835 s740 s840
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat daily daily daily Mon,Tue,Wed,Thu,Fri,Sat Sun Sun Sun
+@start 6.30a 7.35a 9.30a 12.30p 3.35p 5.30p 9.00p 8.35a 7.40p 8.40p
+@section A E
+0.0 | Atlantic City | 6.30 7.35 9.30 12.30 3.35 5.30 9.00 8.35 7.40 8.40
+6.5 | Absecon - Pleasantville | 6.40 7.45 9.40 - 3.45 a5.40 - 8.45 - -
+55.8 | Frankford Junction | 7.40 8.47 - - 4.51 d6.39 f10.12 - - -
+59.0 | North Philadelphia | 7.46 8.54 10.50 1.44 4.58 6.46 10.20 9.51 8.51 9.57
+63.6 | Philadelphia (30th St.) | 7.55 9.04 10.59 1.56 5.10 6.56 10.31 10.00 9.01 10.07
+64.5 | Philadelphia (Broad St.) | 8.00 9.08 11.03 2.00 5.15 7.02 10.35 10.05 9.05 10.11
+
+@table s351e Atlantic City - Camden - Philadelphia (Market Street Wharf)
+@cols e525 e610 e620 e230 s500 s720 s930
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Sun Sun Sun
+@start 5.25a 6.10a 6.20a 2.30p 5.00p 7.20p 9.30p
+@section A E
+0.0 | Atlantic City | 5.25 6.10 6.20 2.30 5.00 7.20 9.30
+7.0 | Absecon - Pleasantville | 5.35 - 6.30 2.40 5.10 f7.30 -
+56.4 | Broadway (Camden) | 6.39 7.05 7.29 4.19 6.02 8.24 10.29
+57.0 | Camden (Federal Street) | 6.42 7.08 7.32 4.22 6.05 8.27 10.32
+58.0 | Philadelphia (Market Street Wharf) | 6.50 7.15 7.40 4.30 6.15 8.35 10.40
+
+@table s351f Camden - Philadelphia (Market Street Wharf): change at Haddonfield
+@cols f740 f845 f918 f1040 f139 f450 f1007 f944
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat daily Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Sun
+@start 7.40a 8.45a 9.18a 10.40a 1.39p 4.50p 10.07p 9.44a
+@section A E
+0.0 | Broadway (Camden) | 7.40 8.45 9.18 10.40 1.39 4.50 10.07 9.44
+0.6 | Camden (Federal Street) | 7.43 8.48 9.21 10.43 1.42 4.53 10.10 9.47
+1.6 | Philadelphia (Market Street Wharf) | 7.50 8.55 9.30 10.50 1.50 5.00 10.20 9.55

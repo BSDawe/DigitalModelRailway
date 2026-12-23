@@ -1,0 +1,58 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Winslow Junction connection",
+    "own": "prsl",
+    "note": "Brendan's trace, 22 Dec 2026: the connection between the Pennsylvania and the Reading lines after the 1933 consolidation, his estimate"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.846697,
+      39.66196
+     ],
+     [
+      -74.845968,
+      39.661597
+     ],
+     [
+      -74.84536,
+      39.661362
+     ],
+     [
+      -74.844721,
+      39.661272
+     ],
+     [
+      -74.844098,
+      39.661265
+     ],
+     [
+      -74.843521,
+      39.661351
+     ],
+     [
+      -74.842952,
+      39.661337
+     ],
+     [
+      -74.842496,
+      39.661237
+     ],
+     [
+      -74.84209,
+      39.661113
+     ],
+     [
+      -74.841868,
+      39.661
+     ]
+    ]
+   }
+  }
+ ]
+}
