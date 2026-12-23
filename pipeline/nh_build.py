@@ -75,7 +75,8 @@ LINES = [('t009o', 'New York (Grand Central) – New Haven – Hartford – Spri
          ('t037o', 'Boston – Whitman – Plymouth', 'to Plymouth'), ('t037i', 'Plymouth – Whitman – Boston', 'to Boston'), ('t037ho', 'North Abington – West Hanover', 'to West Hanover'), ('t037hi', 'West Hanover – North Abington – Braintree', 'to North Abington'),
          ('t040o', 'Boston – Middleboro – Hyannis', 'to Hyannis'), ('t040i', 'Hyannis – Middleboro – Boston', 'to Boston'), ('t045o', 'Boston – Buzzards Bay – Woods Hole', 'to Woods Hole'), ('t045i', 'Woods Hole – Buzzards Bay – Boston', 'to Boston'),
          ('t038o', 'New York (Grand Central) – Providence – Taunton', 'to Cape Cod'), ('t038i', 'Taunton – Providence – New York (Grand Central)', 'to New York'), ('t038ho', 'Taunton – Buzzards Bay – Hyannis', 'to Hyannis'), ('t038hi', 'Hyannis – Buzzards Bay – Taunton', 'to Taunton'),
-         ('t038wo', 'Buzzards Bay – Woods Hole', 'to Woods Hole'), ('t038wi', 'Woods Hole – Buzzards Bay', 'to Buzzards Bay')]
+         ('t038wo', 'Buzzards Bay – Woods Hole', 'to Woods Hole'), ('t038wi', 'Woods Hole – Buzzards Bay', 'to Buzzards Bay'),
+         ('t284e', 'Philadelphia – New York (Pennsylvania Station) – Providence – Worcester', 'to Maine'), ('t284w', 'Worcester – Providence – New York (Pennsylvania Station) – Philadelphia', 'to New York')]
 if os.environ.get('NH_ONLY'): LINES = [x for x in LINES if re.match(os.environ['NH_ONLY'], x[0])]
 SPECS = [dict(key='nh_' + k, rail='nh', graph='sk:nh', legs=[dict(csv=os.path.join('timetables_nh', f'nh_{k}.csv'))], dirs=[d, d], short='NH', label='New York, New Haven & Hartford', long=lg,
               src='New York, New Haven & Hartford, Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)', cols=None, shift=-10800, tzrows=True,

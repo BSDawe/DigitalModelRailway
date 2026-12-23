@@ -130,7 +130,7 @@ def meet(x, y):
 TR = []; names = {}
 for num, cs in by.items():
     det = [c for c in cs if not c['aux']]; left = list(range(len(det)))
-    for c in [c for c in cs if c['aux'] and c['name']]: names.setdefault(num, c['name'])
+    for c in [c for c in cs if c['aux'] and c['name'] and not c['t'].startswith('t284')]: names.setdefault(num, c['name'])
     while left:
         grp = [(left.pop(0), 0)]; k = 0
         while k < len(grp):

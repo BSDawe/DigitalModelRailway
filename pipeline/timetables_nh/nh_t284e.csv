@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 284 (Pennsylvania Railroad section): The East Wind, Bar Harbor Express, Down Easter (Brendan's image, 22 Dec 2026; transcription timetables_prr/src/p284_maine_trains.txt). EASTERN STANDARD TIME. ~ = estimated: the table prints no Worcester or Lowell time for these trains, which passed there.
+#train col=192 num=192 dir=down days="daily" kind=passenger name="The East Wind" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284). Cars from Philadelphia by Nos. 202 and 182."
+#train col=184 num=184 dir=down days="Mon,Wed,Fri" kind=passenger name="Bar Harbor Express" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284). Cars from Washington by No. 132. Beds only; to Ellsworth and Rockland by the Maine Central."
+#train col=122 num=122 dir=down days="Fri" kind=passenger name="Down Easter" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284). Also cars for Plymouth, N.H."
+mile,station,principal,prov,tz,192,184,122
+0.9,"Philadelphia (30th Street Station), Pa.",1,PA,E,,lv 4.30p,
+6.4,"North Philadelphia, Pa.",1,PA,E,,4.40p,
+34.4,"Trenton, N.J.",1,NJ,E,,5.10p,
+82.4,"Newark (Pennsylvania Station), N.J.",1,NJ,E,,5.58p,
+91.4,"New York (Pennsylvania Station), N.Y.",1,NY,E,lv 8.55a,ar 6.15p / lv 6.30p,lv 7.10p
+163.7,"New Haven, Conn.",1,CT,E,10.25a,8.17p,8.55p
+276.7,"Providence, R.I.",1,RI,E,12.23p,10.30p,11.04p
+319.9,"Worcester, Mass.",1,MA,E,ar 1.30p,ar ~11.37p,ar ~12.11a

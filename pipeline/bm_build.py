@@ -142,6 +142,7 @@ LINES = [('t006w', 'Boston – Fitchburg – Greenfield – Troy – Albany', 't
          ('t027', 'Worcester – Gardner – Winchendon – Peterboro', 'to Peterboro'), ('t027e', 'Peterboro – Winchendon – Gardner – Worcester', 'to Worcester'),
          ('t028', 'Boston – Fitchburg – Keene – Bellows Falls – White River Jct.', 'to White River Jct.'), ('t028e', 'White River Jct. – Bellows Falls – Keene – Fitchburg – Boston', 'to Boston'),
          ('t030', 'Worcester – Ayer – Lowell – Lawrence', 'to Lowell'), ('t030e', 'Lawrence – Lowell – Ayer – Worcester', 'to Worcester'),
+         ('t284e', 'Worcester – Lowell – Dover – Portland', 'to Portland'), ('t284w', 'Portland – Dover – Lowell – Worcester', 'to Worcester'), ('t284p', 'Lowell – Concord – Plymouth', 'to Plymouth'), ('t284pe', 'Plymouth – Concord – Lowell', 'to Lowell'),
          ('t033', 'Boston – Dover – Rochester – Sanbornville – Conway – Intervale', 'to Intervale'), ('t033e', 'Intervale – Conway – Sanbornville – Rochester – Dover – Boston', 'to Boston'),
          ('t033w', 'Rochester – Sanbornville – Wolfeboro', 'to Wolfeboro'), ('t033we', 'Wolfeboro – Sanbornville', 'to Sanbornville'),
          # the B&M's April 1949 public timetable, for lines the May 1948 Guide prints no schedule for (Brendan, 18 Dec 2026)

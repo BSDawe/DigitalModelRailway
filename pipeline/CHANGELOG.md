@@ -5056,3 +5056,9 @@ The Long Island Rail Road (the Official Guide of May 1948, pages 343 - 350, Tabl
 The tables do not say whether the New York or the Brooklyn part of a train is the one that ran through past Jamaica, and print one city train under several branches. Each city train is drawn once: it goes on over the branch whose other city part is already spoken for, and otherwise runs to Jamaica (Claude's sharing out). Where only leaving times are printed (Port Washington, West Hempstead, Rockaway Park and the lists of additional trains) the other times are estimated.
 The trains round the Rockaway loop, printed once outward and once inward under two numbers (1126 / 1127), are one train that changes its number at Far Rockaway: 55 of them. Trains wholly in the electric district are motor trains.
 The Pennsylvania's Princeton shuttle (79 trips), and its Belvidere train on to Delaware, N.J., where it joins the Lackawanna's 585 / 586 for East Stroudsburg.
+
+## Version 479
+
+The summer trains to Maine (the Official Guide of May 1948, page 284; Brendan's image): The East Wind (192 / 193, daily), the Bar Harbor Express (184 on Monday, Wednesday and Friday, 185 on Sunday, Tuesday and Thursday) and the Down Easter (122 on Friday, 123 on Monday and Sunday, with its Plymouth, N.H., section), by the New Haven to Worcester and the Boston & Maine by Lowell and Dover to Portland, joined to the Maine Central's trains for Bangor, Ellsworth and Waterville. Worcester and Lowell times of the night trains are estimated: the table prints none.
+South of New York the East Wind's cars ran in the Pennsylvania's own trains (202, 182, 137, 227; the printed times are the same), so it starts and ends at New York; the Bar Harbor Express runs through to and from Philadelphia.
+The name Down Easter taken off two Pennsylvania trains, 122 and 123, that only share its numbers.

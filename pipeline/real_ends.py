@@ -112,11 +112,12 @@ NUM_JOINS = {('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835'
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento'), ('1', '4301', 'Concord, N.H.'), ('4308', '24', 'Concord, N.H.'), ('6056', '26', 'Woodsville'),
              ('14', '4', 'Fort Wayne'), ('200', '44', 'Fort Wayne'), ('201', '63', 'Fort Wayne'),
-             ('586', '585', 'Delaware, N')}     # Philadelphia - Scranton: the Pennsylvania's Belvidere train is 586 out and 585 on the Lackawanna, and the other way     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
+             ('586', '585', 'Delaware, N'),
+             *((n, n, 'Worcester') for n in ('192', '193', '184', '185', '122', '123')), *((a, b, p) for a, b in (('184', '85'), ('84', '185'), ('84', '123')) for p in ('Portland', 'Union Station, Portland'))}     # Philadelphia - Scranton: the Pennsylvania's Belvidere train is 586 out and 585 on the Lackawanna, and the other way     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -154,7 +155,8 @@ def _auto_chain(viz, gt):
                 if x['L']['label'] != y['L']['label'] and {x['L']['label'], y['L']['label']} == {'Union Pacific', 'Southern Pacific'} and 'Ogden' not in x['b']['name']: continue     # UP - SP only at Ogden (Brendan, 4 Dec 2026: UP No. 19 Spokane - Portland is not the Klamath)
                 if {x['L']['label'], y['L']['label']} == {'United Railways of Havana', 'Cuba Railroad'} and not (x['num'] in ('1', '2') and x['b']['name'].startswith('Santa Clara')): continue   # Havana - Santiago de Cuba Nos. 1 / 2 only (Brendan, 6 Dec 2026)
                 if {x['L']['label'], y['L']['label']} == {'Wabash', 'Union Pacific'} and not (x['num'] in ('9', '10') and 'Kansas City' in x['b']['name']): continue       # the City of St. Louis runs through
-                if {x['L']['label'], y['L']['label']} == {'New York, New Haven & Hartford', 'Boston & Maine'} and x['num'] == y['num']: continue       # only the State of Maine's pairs (NUM_JOINS)
+                if {x['L']['label'], y['L']['label']} == {'Maine Central', 'Boston & Maine'} and x['num'] == y['num']: continue       # only the Bar Harbor Express and the Down Easter (NUM_JOINS); handoffs.py joins the others
+                if {x['L']['label'], y['L']['label']} == {'New York, New Haven & Hartford', 'Boston & Maine'} and x['num'] == y['num'] and not any(x['num'] == p == q for p, q, _ in NUM_JOINS): continue       # only the State of Maine's pairs (NUM_JOINS)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400

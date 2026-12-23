@@ -11,7 +11,7 @@
 #train col=c9 num=52 dir=up days="daily" kind=passenger name="The Fort Pitt"
 #train col=c10 num=62 dir=up days="daily" kind=passenger name="The Golden Triangle"
 #train col=c11 num=44 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
-#train col=c12 num=123 dir=down days="Sun" kind=passenger name="Down Easter"
+#train col=c12 num=123 dir=down days="Sun" kind=passenger
 #train col=c13 num=113 dir=down days="ex Sun" kind=passenger
 #train col=c14 num=63 dir=down days="daily" kind=passenger name="The Golden Triangle"
 #train col=c15 num=144 dir=up days="Sat" kind=passenger

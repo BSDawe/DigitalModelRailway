@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 284 (Pennsylvania Railroad section): The East Wind, Bar Harbor Express, Down Easter (Brendan's image, 22 Dec 2026; transcription timetables_prr/src/p284_maine_trains.txt). EASTERN STANDARD TIME. ~ = estimated: the table prints no Worcester or Lowell time for these trains, which passed there.
+#train col=193 num=193 dir=down days="daily" kind=passenger name="The East Wind" note="Boston & Maine; Official Guide, May 1948 (page 284)."
+#train col=185 num=185 dir=down days="Sun,Tue,Thu" kind=passenger name="Bar Harbor Express" note="Boston & Maine; Official Guide, May 1948 (page 284). From Ellsworth and Rockland by the Maine Central."
+#train col=123 num=123 dir=down days="Mon,Sun" kind=passenger name="Down Easter" note="Boston & Maine; Official Guide, May 1948 (page 284). From Waterville and Rockland (Monday) by the Maine Central."
+mile,station,principal,prov,tz,193,185,123
+0.0,"Portland, Me.",1,ME,E,lv 10.15a,lv 9.00p,lv 9.10p
+12.0,"Old Orchard Beach, Me.",1,ME,E,10.31a,,
+25.7,"Kennebunk, Me.",1,ME,E,10.49a,,
+30.6,"Wells Beach, Me.",1,ME,E,10.56a,,
+47.6,"Dover, N.H.",1,NH,E,11.17a,,
+64.3,"Exeter, N.H.",1,NH,E,11.34a,,
+103.3,"Lowell, Mass.",1,MA,E,12.23p,~11.20p,~11.35p
+147.5,"Worcester, Mass.",1,MA,E,ar ~1.37p,ar ~12.35a,ar ~12.52a

@@ -1,0 +1,13 @@
+# Official Guide, May 1948, page 284 (Pennsylvania Railroad section): The East Wind, Bar Harbor Express, Down Easter (Brendan's image, 22 Dec 2026; transcription timetables_prr/src/p284_maine_trains.txt). EASTERN STANDARD TIME. ~ = estimated: the table prints no Worcester or Lowell time for these trains, which passed there.
+#train col=193 num=193 dir=down days="daily" kind=passenger name="The East Wind" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284). Cars on to Washington by No. 137, to Philadelphia by No. 227."
+#train col=185 num=185 dir=down days="Mon,Wed,Fri" kind=passenger name="Bar Harbor Express" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284). Cars on to Washington by No. 131."
+#train col=123 num=123 dir=down days="Mon,Tue" kind=passenger name="Down Easter" note="New York, New Haven & Hartford; Official Guide, May 1948 (page 284)."
+mile,station,principal,prov,tz,193,185,123
+0,"Worcester, Mass.",1,MA,E,lv 1.40p,lv ~12.38a,lv ~12.55a
+43.2,"Providence, R.I.",1,RI,E,2.47p,1.45a,2.05a
+156.2,"New Haven, Conn.",1,CT,E,4.46p,4.10a,4.30a
+228.5,"New York (Pennsylvania Station), N.Y.",1,NY,E,ar 6.15p,ar 6.05a,ar 6.15a
+237.5,"Newark (Pennsylvania Station), N.J.",1,NJ,E,,6.30a,
+285.5,"Trenton, N.J.",1,NJ,E,,7.20a,
+313.5,"North Philadelphia, Pa.",1,PA,E,,7.55a,
+319.0,"Philadelphia (30th Street Station), Pa.",1,PA,E,,ar 8.05a,

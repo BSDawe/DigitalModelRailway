@@ -1,0 +1,11 @@
+# Official Guide, May 1948, page 284 (Pennsylvania Railroad section): The East Wind, Bar Harbor Express, Down Easter (Brendan's image, 22 Dec 2026; transcription timetables_prr/src/p284_maine_trains.txt). EASTERN STANDARD TIME. ~ = estimated: the table prints no Worcester or Lowell time for these trains, which passed there.
+#train col=123p num=123 dir=down days="Mon" kind=passenger name="Down Easter" note="Boston & Maine; Official Guide, May 1948 (page 284). Plymouth section; time at Lowell estimated."
+#train col=123q num=123 dir=down days="Sun" kind=passenger name="Down Easter" note="Boston & Maine; Official Guide, May 1948 (page 284). Plymouth section; time at Lowell estimated."
+mile,station,principal,prov,tz,123p,123q
+0,"Plymouth, N.H.",1,NH,E,lv 5.40p,lv 6.00p
+17.5,"Weirs, N.H.",1,NH,E,6.13p,6.32p
+23.7,"Laconia, N.H.",1,NH,E,6.26p,6.43p
+51.3,"Concord, N.H.",1,NH,E,7.20p,7.35p
+68.9,"Manchester, N.H.",1,NH,E,7.53p,8.01p
+85.6,"Nashua (Union Station), N.H.",1,NH,E,8.18p,8.25p
+99.0,"Lowell, Mass.",1,MA,E,ar ~8.38p,ar ~8.45p

@@ -1,7 +1,7 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 72 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=105 dir=down days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
 #train col=c1 num=106 dir=up days="daily" kind=passenger name="to No. 72, The Juniata"
-#train col=c2 num=122 dir=up days="daily" kind=passenger name="Down Easter"
+#train col=c2 num=122 dir=up days="daily" kind=passenger
 #train col=c3 num=195 dir=down days="daily" kind=passenger
 #train col=c4 num=133 dir=down days="daily" kind=passenger
 #train col=c5 num=104 dir=up days="daily" kind=passenger
