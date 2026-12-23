@@ -1,0 +1,96 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 284 (Brendan's images, 22 Dec 2026): The East Wind, Bar Harbor Express, Down Easter. EASTERN STANDARD TIME. The table prints no miles: those here are approximate, for the checks only.
+# In the target week (July 5 - 11, 1948): 192 / 193 The East Wind daily; 184 Bar Harbor Express Mon., Wed., Fri.; 185 Sun., Tue., Thu.; 122 Down Easter Friday July 9; 123 Down Easter Monday July 5 and Sunday July 11.
+# On the map already: the Maine Central parts (mec_t004, mec_t005, mec_t007: 84, 85, 53, 58, 5). NOT BUILT: New York - Portland (N.Y.N.H.&H. by Providence to Worcester, B.&M. by Lowell, Exeter and Dover) and Philadelphia / Washington - New York.
+# Left out: connecting trains Lowell - Plymouth, Dover - Intervale and Portland - Rockland / Bangor (B.&M. and M.C. tables; the Down Easter's own cars to Plymouth are entered below); buses (sign g; Ellsworth - Bar Harbor).
+# Signs (stops to receive or discharge for points beyond): v beyond Worcester, n Lowell and beyond, d only to discharge, b, t, y, the bullet Portland and beyond; x no checked baggage. No coaches Philadelphia - Ellsworth on 184 / 185, nor New York - Rockland on 122 / 123.
+@table t284n Washington, Philadelphia - New York - Portland
+@cols 192wk 192su 184 122
+@days exSun Sun Mon,Wed,Fri Fri
+@name 192wk The East Wind
+@name 192su The East Wind
+@name 184 Bar Harbor Express
+@name 122 Down Easter
+@start 7.00a 7.05a 1.00p 7.10p
+@end p p a a
+@section A E
+0 | Washington lv | . . •1.00 .
+40 | Baltimore (Pa. Sta.) | . . •1.43 .
+108 | Wilmington | . . •2.50 .
+134.2 | Philadelphia (Broad St.) lv | v7.00 v7.05 . .
+135 | Philadelphia (30th St.) | v7.04 v7.09 •4.30 .
+140 | North Philadelphia | v7.12 v7.17 •4.40 .
+168 | Trenton | - v7.43 •5.10 .
+216 | Newark | v8.19 v8.30 •5.58 .
+226 | New York (Penna. Station) ar | v8.34 v8.45 •6.15 .
+226 | New York (Penna. Station) lv | v8.55 v8.55 •6.30 y7.10
+301 | New Haven | v10.25 v10.25 •8.17 y8.55
+414 | Providence | n12.23 n12.23 •10.30 y11.04
+457 | Worcester ar | b1.30 b1.30 . -
+503 | Lowell ar | d2.49 d2.49 . -
+541 | Exeter ar | d3.43 d3.43 . .
+558 | Dover ar | d4.05 d4.05 . .
+576 | Wells Beach ar | d4.27 d4.27 . .
+581 | Kennebunk ar | d4.36 d4.36 . .
+594 | Old Orchard Beach ar | d4.57 d4.57 . .
+606 | Portland ar | 5.15 5.15 3.15 4.00
+
+@table t284p Down Easter, Plymouth section
+@cols 122p
+@days Sat
+@start 3.04a
+@end a
+@section A E
+516 | Nashua ar | 3.04
+533 | Manchester | 3.35
+551 | Concord | 4.10
+580 | Laconia | 5.14
+582 | Lakeport | 5.17
+586 | Weirs | 5.25
+605 | Plymouth ar | 5.57
+@note runs in the night after No. 122 leaves New York (Friday): Saturday morning
+
+@table t284s Portland - New York - Philadelphia, Washington
+@cols 193wa 193ph 185ph 185wa 123
+@days daily daily Sun,Tue,Thu Sun,Tue,Thu Mon,Sun
+@name 193wa The East Wind; 6.30 p.m. from New York to Washington (no checked baggage)
+@name 193ph The East Wind; 7.00 p.m. from New York to Philadelphia (Broad Street)
+@name 185ph Bar Harbor Express; 6.05 a.m. from New York to Philadelphia
+@name 185wa Bar Harbor Express; 6.30 a.m. from New York to Washington
+@name 123 Down Easter
+@start 10.15a 10.15a 9.00p 9.00p 9.10p
+@end p p a a a
+@section A E
+0 | Portland lv | v10.15 v10.15 9.00 9.00 9.10
+12 | Old Orchard Beach | v10.31 v10.31 . . .
+25 | Kennebunk | v10.49 v10.49 . . .
+30 | Wells Beach | v10.56 v10.56 . . .
+48 | Dover lv | v11.17 v11.17 . . .
+65 | Exeter | v11.34 v11.34 . . .
+103 | Lowell lv | t12.23 t12.23 . . .
+149 | Worcester lv | ♮1.40 ♮1.40 . . .
+192 | Providence ar | n2.47 n2.47 •1.45 •1.45 ψ2.05
+305 | New Haven ar | v4.46 v4.46 •4.10 •4.10 ψ4.30
+380 | New York (Penna. Station) ar | v6.15 v6.15 •6.05 •6.05 ψ6.15
+380 | New York (Penna. Station) lv | v6.30 v7.00 •6.05 •6.30 .
+390 | Newark ar | v6.45 v7.15 •6.30 •6.45 .
+438 | Trenton ar | v7.32 v8.06 •7.20 •7.31 .
+466 | North Philadelphia ar | v8.00 v8.38 •7.55 •8.00 .
+471 | Philadelphia (30th St.) ar | v8.10 v8.48 •8.05 •8.10 .
+472 | Philadelphia (Broad St.) ar | . v8.55 . . .
+498 | Wilmington ar | v8.39 . . •8.42 .
+566 | Baltimore (Pa. Sta.) ar | v9.42 . . •10.02 .
+606 | Washington ar | v10.25 . . •10.45 .
+@note New York - Washington / Philadelphia: whether these are the through trains or regular trains carrying the cars will show in the New York - Washington tables; the car-service page (285) was not sent
+
+@table t284q Down Easter, Plymouth section, southward
+@cols 123mo 123su
+@days Mon Sun
+@start 5.40p 6.00p
+@end p p
+@section A E
+0 | Plymouth lv | 5.40 6.00
+19 | Weirs | 6.13 6.32
+25 | Laconia | 6.26 6.43
+54 | Concord | 7.20 7.35
+72 | Manchester | 7.53 8.01
+89 | Nashua | 8.18 8.25

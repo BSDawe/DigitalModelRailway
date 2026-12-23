@@ -1,0 +1,48 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 287 (Brendan's images, 22 Dec 2026): Table 19, New York - Philadelphia - Baltimore - Washington, April 25, 1948. EASTERN STANDARD TIME. "For Express Service between New York, Philadelphia, Baltimore, Washington and Richmond, see following page" (288).
+# The Hudson Terminal and Jersey City (Exchange Place) rows are Hudson & Manhattan trains connecting at Newark: not entered (the H.&M. is a railway of its own).
+# Days in the target week (Monday July 5 - Sunday July 11): 431 (daily ex Mon., not July 6) Wed. - Sun.; 449 (Mondays, also July 6) Mon., Tue.; 103 and 401 (h: ex Sun. and July 5) Tue. - Sat.; 145 (Sundays, also July 5) Mon., Sun.; 161 (Monday July 5 instead of July 4) Mon., Sun.
+# Signs kept with the times: a stops Sat. and Sun. only; c to receive; d to discharge; o ex Sun.; t to receive for points south of Philadelphia. 103: No Coaches; only New York, Baltimore and Washington are printed. 108: its Washington - Philadelphia sleeping car reaches Broad Street at 5.35 a.m. (s), not a train time of 108.
+# 30th Street has no printed mileage (90.5 is Claude's). Adv. 118 = "Advance" 118.
+@table t019s 19 New York - Washington
+@cols 431 449 101 107 103 119 401 117 131 109 169 111 115 121 123 125 175 129 153 177 429 155 137 171 143 135 141 145 161
+@days Wed,Thu,Fri,Sat,Sun Mon,Tue daily daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily daily daily daily daily daily daily exSat daily daily daily daily daily daily Sun,Mon Mon,Sun
+@start 1.00a 2.05a 12.30a 12.50a 12.55a 3.10a 6.05a 5.30a 6.30a 7.30a 7.35a 8.30a 9.30a 10.30a 11.30a 12.30p 1.30p 2.30p 3.30p 4.30p 6.40p 5.30p 6.30p 6.55p 7.30p 8.30p 9.30p 10.25p 11.30p
+@end a a a a a a a a a a p p p p p p p p p p p p p p p a a a a
+@section A E
+0 | New York (Penna. Station) | . . 12.30 12.50 12.55 3.10 . 5.30 6.30 7.30 7.35 8.30 9.30 10.30 11.30 12.30 1.30 2.30 3.30 4.30 . 5.30 6.30 6.55 7.30 8.30 9.30 10.25 11.30
+10.0 | Newark | . . 12.47 1.08 - 3.27 . 5.44 6.45 7.45 7.50 8.45 9.45 10.45 11.45 12.45 1.45 2.45 c3.44 4.44 . 5.45 6.45 t7.10 7.45 8.46 9.45 10.40 c11.44
+15.5 | Elizabeth | . . 12.55 - - - . - - - 7.58 - - - - - - - - - . - - - - - - - -
+32.7 | New Brunswick | . . 1.21 1.36 - - . 6.06 - - 8.15 - - - - c1.07 - - - - . - - - - - - - -
+58.1 | Trenton | . . 1.52 2.08 - 4.19 . 6.31 7.31 8.30 8.40 9.31 10.31 11.31 12.30 1.32 - 3.32 - - . 6.33 7.32 - 8.29 9.32 10.37 11.28 -
+85.9 | North Philadelphia | . . 2.24 2.42 - 4.56 . 7.01 8.00 9.00 9.11 10.00 11.00 12.01 12.59 2.00 2.58 4.02 4.49 6.01 . 7.02 8.00 8.24 8.57 10.08 11.11 11.58 c1.03
+91.4 | Philadelphia (Broad St.) | 1.00 2.05 . . . . 6.05 . . . . . . . . . . . . . . . . . . . . . .
+90.5 | Philadelphia (30th St.) | 1.14 2.12 2.43 - - 5.18 6.09 7.11 8.12 9.10 9.27 10.11 11.10 12.10 1.09 2.09 3.09 4.12 4.57 6.11 6.40 7.18 8.10 8.34 9.07 10.27 11.22 12.10 c1.12
+104.8 | Chester | 1.40 2.29 2.59 - - - 6.26 - a8.27 - 9.45 - - - 1.25 - - 4.29 - - 6.58 - - - 9.23 - 11.38 12.28 1.28
+118.1 | Wilmington | 2.17 2.47 3.17 4.21 - 5.57 6.45 7.40 8.45 9.39 10.02 10.45 11.39 12.39 1.42 2.38 3.39 4.44 5.24 6.40 7.17 7.48 8.40 9.03 9.38 11.02 11.55 12.45 1.44
+136.0 | Elkton | 2.41 - - 4.43 - - 7.04 - 9.08 - 10.23 - - - - - - - - - 7.36 - - - - - - 1.05 -
+150.3 | Perryville | 2.58 - - 5.05 - - 7.23 - 9.25 - 10.42 - - - - - - 5.15 - - 7.53 - - - - o11.39 - 1.21 -
+151.5 | Havre de Grace | - - - 5.12 - - 7.29 - - - 10.47 - - - - - - - - - 7.56 - - - - - - - -
+186.5 | Baltimore (Penna. Station) ar | 3.32 4.00 4.21 6.00 5.35 7.05 8.15 8.40 10.02 10.43 11.22 11.48 12.43 1.42 2.45 3.43 4.45 5.50 6.24 7.42 8.35 8.53 9.42 10.04 10.40 12.16 12.57 2.13 2.54
+226.6 | Washington (Union Station) ar | 5.00 4.50 5.15 7.10 6.50 8.00 9.00 9.20 10.45 11.25 12.10 12.30 1.25 2.25 3.25 4.25 5.30 6.30 7.05 8.25 9.25 9.35 10.25 10.45 11.20 1.10 1.45 3.00 3.35
+
+@table t019n 19 Washington - New York
+@cols 440 400 108 Adv.118 116 120 124 174 126 130 176 132 170 152 168 142 154 156 100 158 198 160 150 172 102
+@days Mon Tue,Wed,Thu,Fri,Sat,Sun daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily Sun exSun Sun exSun daily daily daily
+@start 12.35a 1.30a 2.10a 4.45a 6.00a 7.00a 8.00a 9.00a 10.00a 11.00a 12.00p 1.00p 2.00p 3.00p 3.10p 4.00p 5.00p 6.00p 7.00p 7.00p 8.00p 8.00p 9.00p 10.00p 11.59p
+@end a a a a a a p p p p p p p p p p p p p p p a a a a
+@section A E
+0 | Washington (Union Station) | 12.35 1.30 2.10 4.45 6.00 7.00 8.00 9.00 10.00 11.00 12.00 1.00 2.00 3.00 3.10 4.00 5.00 6.00 7.00 7.00 8.00 8.00 9.00 10.00 11.59
+40.1 | Baltimore (Penna. Station) | 1.31 2.45 2.55 5.30 6.42 7.43 8.42 9.41 10.42 11.43 12.42 1.43 2.42 3.41 3.57 4.45 5.43 6.43 7.42 7.48 8.41 8.51 9.43 10.43 12.55
+75.1 | Havre de Grace | 2.09 3.24 - - - - - - - - - - - - - - - - 8.15 8.22 - - - - -
+76.3 | Perryville | 2.16 3.42 - - - - - - 11.18 - - 2.18 - - - - - - 8.19 8.26 - - - - -
+90.6 | Elkton | 2.37 4.09 - - - - 9.29 - - 12.30 - - - - - - - - 8.35 8.42 - - - - -
+108.5 | Wilmington | 2.59 5.00 4.05 6.35 7.44 8.45 9.48 10.43 11.47 12.48 1.44 2.50 3.44 4.41 5.04 5.47 6.52 7.46 8.57 9.06 9.42 10.00 10.50 11.46 2.04
+121.8 | Chester | - - - - - - 10.04 - - 1.03 - - - - - 6.02 - - 9.12 9.21 - - 11.05 - 2.23
+136 | Philadelphia (30th St.) ar | 3.38 d5.41 4.36 d7.25 8.15 9.15 10.23 11.12 12.16 1.21 2.13 3.18 4.13 5.08 5.34 6.19 7.23 8.15 9.29 9.38 10.10 10.30 11.22 12.18 2.42
+137 | Philadelphia (Broad St.) ar | 3.43 5.45 . . . . . . . . . . . . . . . . . . . . . . .
+140.7 | North Philadelphia ar | . . 4.50 d7.39 8.25 9.25 10.33 11.21 12.26 1.31 2.22 3.33 4.22 5.16 5.48 6.29 7.34 8.25 9.39 9.55 10.20 10.44 11.35 12.27 2.56
+168.5 | Trenton ar | . . - d8.10 8.53 9.53 11.01 - 12.58 1.58 - 4.01 - - 6.16 6.58 8.01 8.52 10.06 10.23 10.48 11.13 12.02 12.55 3.26
+193.9 | New Brunswick ar | . . - - d9.17 - d11.27 - - - - - - - - - - - 10.30 10.51 - 11.36 - - 3.53
+211.1 | Elizabeth ar | . . - - - - - - - - - - - - - - - - 10.47 11.10 - - - - -
+216.6 | Newark ar | . . 6.08 d8.59 9.40 10.42 11.49 12.28 1.43 2.43 3.29 4.49 5.29 6.20 7.03 7.43 8.48 9.40 10.55 11.18 11.33 11.59 12.47 1.41 4.25
+226.6 | New York (Penna. Station) ar | . . 6.25 9.15 9.55 11.00 12.05 12.45 2.00 3.00 3.45 5.05 5.45 6.35 7.20 8.00 9.05 9.55 11.10 11.35 11.50 12.15 1.05 1.58 4.50

@@ -1,0 +1,54 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 288 (Brendan's images, 22 Dec 2026): Table 20, Express Service New York - Philadelphia - Baltimore - Washington - Richmond, April 25, 1948. EASTERN STANDARD TIME.
+# Miles south of Washington are Claude's approximations (none printed). Washington - Richmond is the R.F.&P. (Broad Street) and the S.A.L. from Richmond (Main Street): those trains belong to the R.F.&P. / S.A.L. / A.C.L. tables; here for the joins at Washington. Times there under a Pennsylvania number are connecting or through cars.
+# Trains only for passengers to or from beyond Washington (signs u, v; p, x beyond Richmond; r, y Columbia and beyond) are those of the southern railways: 127, 197, 195, 113, 149, 105, 133, 157, 139; 118, 114, 104, 122, 194, 148, 196, 106, 2d 176, 110. COLOUR RULE: a train that goes on to another railway bears that railway's colour the whole way. Which is whose (names) from Table 11 / 14 and pages 289 - 291 (car service, not sent).
+# 133 is printed twice, one Pennsylvania train with two trains south of Washington (7.15 and 7.30 p.m.): 133b is the second. 194 and 108 are also printed twice, the second column from Washington only (194) or without Richmond (108): the same times.
+# Hudson Terminal and Exchange Place rows (Hudson & Manhattan) not entered. Days in the target week as in Table 19.
+@table t020s 20 New York - Washington - Richmond
+@cols 431 449 101 103 119 117 109 115 127 125 197 195 113 149 105 133 133b 153 157 137 139 143 141
+@days Wed,Thu,Fri,Sat,Sun Mon,Tue daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily
+@start 1.00a 2.05a 12.30a 12.55a 3.10a 5.30a 7.30a 9.30a 11.05a 12.30p 12.45p 1.20p 1.45p 1.50p 2.35p 2.50p 2.50p 3.30p 4.35p 6.30p 6.35p 7.30p 9.30p
+@end a a a a a p a p p p p p p p p p p p p p p a a
+@section A E
+0 | New York (Penna. Station) | . . 12.30 12.55 3.10 5.30 7.30 9.30 u11.05 12.30 u12.45 u1.20 x1.45 u1.50 u2.35 u2.50 u2.50 3.30 u4.35 6.30 u6.35 7.30 9.30
+10.0 | Newark | . . 12.47 - 3.27 5.44 7.45 9.45 u11.20 12.45 u1.00 u1.35 x2.00 u2.05 u2.49 u3.05 u3.05 c3.44 u4.51 6.45 u6.50 7.45 9.45
+15.5 | Elizabeth | . . 12.55 - - - - - - - - - - - - - - - - - - - -
+58.1 | Trenton | . . 1.52 - 4.19 6.31 8.30 10.31 u12.08 1.32 u1.49 u2.23 x2.47 u2.52 u3.38 u3.54 u3.54 - u5.47 7.32 u7.38 8.29 10.37
+85.9 | North Philadelphia | . . 2.24 - 4.56 7.01 9.00 11.00 u12.41 2.00 u2.19 u2.51 x3.19 u3.25 u4.09 u4.22 u4.22 4.49 u6.14 8.00 u8.07 8.57 11.11
+90.5 | Philadelphia (30th St.) ar | . . 2.33 - 5.05 7.11 9.10 11.10 u12.51 2.09 u2.30 u3.02 x3.29 u3.35 u4.19 u4.32 u4.32 4.57 u6.23 8.10 u8.16 9.07 11.22
+91.4 | Philadelphia (Broad St.) | 1.00 2.05 . . . . . . . . . . . . . . . . . . . . .
+90.5 | Philadelphia (30th St.) | 1.14 2.12 2.43 - 5.18 7.11 9.10 11.10 u12.58 2.09 u2.30 u3.02 x3.29 u3.38 u4.22 u4.32 u4.32 4.57 u6.23 8.10 u8.23 9.07 11.22
+104.8 | Chester | 1.40 2.29 2.59 - - - - - - - - - - - - - - - - - - 9.23 11.38
+118.1 | Wilmington | 2.17 2.47 3.17 - 5.57 7.40 9.39 11.39 u1.35 2.38 u3.00 u3.33 x4.00 u4.10 u4.51 u5.07 u5.07 5.24 u6.52 8.40 u8.54 9.38 11.55
+186.5 | Baltimore (Penna. Station) ar | 3.32 4.00 4.21 5.35 7.05 8.40 10.43 12.43 u2.37 3.43 u4.04 u4.40 x5.08 u5.13 u6.02 u6.08 u6.08 6.24 u7.53 9.42 u9.55 10.40 12.57
+186.5 | Baltimore (Penna. Station) lv | 4.07 4.00 4.30 5.50 7.12 8.40 10.43 12.43 u2.50 3.43 u4.04 u4.40 x5.08 u5.19 u6.02 u6.08 u6.08 6.24 u7.53 9.42 u10.10 10.40 1.03
+226.6 | Washington (Union Station) ar | 5.00 4.50 5.15 6.50 8.00 9.20 11.25 1.25 u3.30 4.25 u4.45 u5.20 x5.50 u6.00 u6.45 u6.50 u6.50 7.05 u8.35 10.25 u11.00 11.20 1.45
+226.6 | Washington (R.F.&P.) lv | 5.35 5.35 5.35 7.45 8.45 10.25 . . 4.00 . 5.10 5.50 x6.10 . 7.05 7.15 7.30 8.00 . . . 12.05 2.20
+234.8 | Alexandria | 5.53 5.53 5.53 8.05 9.03 10.43 . . 4.18 . - - - . - - 7.48 8.18 . . . 12.23 2.38
+281 | Fredericksburg | 6.58 6.58 6.58 9.30 10.08 11.48 . . 5.19 . t6.29 - - . - - 8.53 9.23 . . . 1.28 3.55
+342 | Richmond (Main Street, S.A.L.) ar | . . . . 11.40 . . . 6.45 . 7.54 . y8.57 . . . . 10.55 . . . 3.00 .
+342 | Richmond (Broad Street, R.F.&P.) ar | 8.15 8.15 8.15 11.05 . 1.05 . . . . . 8.20 . . 9.35 9.45 10.10 . . . . . 5.25
+
+@table t020n 20 Richmond - Washington - New York
+@cols Adv.118 118 114 104 122 194 174 148 196 106 2d176 132 152 154 100 158 198 160 172 102 110 108
+@days daily daily daily daily daily daily daily daily daily daily daily daily daily daily Sun exSun Sun exSun daily daily daily daily
+@start 1.15a 4.55a 3.25a 3.55a 4.25a 5.35a 5.45a 9.35a 6.45a 7.40a 8.40a 1.00p 12.20p 1.30p 7.00p 7.00p 5.15p 5.15p 6.15p 8.30p 10.10p 10.10p
+@end a a a a a p p p p p p p p p p p p a a a a a
+@section A E
+0 | Richmond (Broad Street, R.F.&P.) lv | . . . 3.55 4.25 5.35 . . . 7.40 . . 12.20 1.30 . . 5.15 5.15 . 8.30 10.10 10.10
+0 | Richmond (Main Street, S.A.L.) lv | 1.15 . r3.25 . . . 5.45 . 6.45 . 8.40 . . . . . . . 6.15 . . .
+61 | Fredericksburg | 2.41 . - - 5.40 6.44 7.12 . - - 10.07 . 1.24 2.40 . . 6.19 6.19 7.56 9.45 11.28 11.28
+107 | Alexandria | - . - - 6.48 - - . - - - . 2.15 - . . 7.13 7.13 9.18 10.48 - -
+115.4 | Washington (R.F.&P.) ar | 4.05 . p6.10 6.25 7.10 8.05 8.40 . 9.25 10.10 11.30 . 2.35 4.05 . . 7.35 7.35 9.40 11.10 1.05 1.05
+115.4 | Washington (Union Station) | 4.45 v4.55 p6.30 v6.45 v7.30 v8.40 9.00 v9.35 v9.50 v10.30 v12.00 1.00 3.00 5.00 7.00 7.00 8.00 8.00 10.00 11.59 v1.45 2.10
+155.5 | Baltimore (Penna. Station) ar | 5.30 v5.40 p7.13 v7.27 v8.15 v9.22 9.41 v10.17 v10.32 v11.12 v12.42 1.43 3.41 5.43 7.42 7.48 8.41 8.40 10.43 12.44 v2.28 2.55
+155.5 | Baltimore (Penna. Station) | 5.30 v5.40 p7.13 v7.27 v8.15 v9.22 9.41 v10.17 v10.32 v11.12 v12.42 1.43 3.41 5.43 7.42 7.48 8.41 8.51 10.43 12.55 v2.38 2.55
+223.9 | Wilmington ar | 6.35 v6.49 p8.14 v8.29 v9.16 v10.24 10.43 v11.18 v11.33 v12.13 v1.44 2.47 4.41 6.44 8.54 9.01 9.41 9.54 11.45 2.01 v3.45 4.02
+237.2 | Chester | - - - - - - - - - - - - - - 9.12 9.21 - - - 2.23 - -
+251.5 | Philadelphia (30th St.) ar | d7.25 v7.25 p8.47 v9.07 v9.48 v10.55 11.12 v11.48 v12.05 v12.45 v2.13 3.18 5.08 7.23 9.29 9.38 10.10 10.30 12.18 2.42 v4.22 4.36
+252 | Philadelphia (Broad St.) ar | . . . . . . . . . . . . . . . . . . . . . .
+251.5 | Philadelphia (30th St.) lv | d7.29 v7.29 p8.51 v9.11 v9.51 v10.55 11.12 v11.48 v12.05 v12.45 v2.13 3.23 5.08 7.25 9.29 9.44 10.10 10.35 12.18 2.46 v4.30 4.41
+256.1 | North Philadelphia ar | d7.39 v7.39 p9.01 v9.21 v10.01 v11.05 11.21 v11.59 v12.15 v12.55 v2.22 3.33 5.16 7.34 9.39 9.55 10.20 10.44 12.27 2.56 v4.40 4.50
+283.9 | Trenton ar | d8.10 v8.10 p9.29 v9.48 v10.27 v11.33 - v12.27 v12.45 v1.23 - 4.01 - 8.01 10.06 10.23 10.48 11.13 12.55 3.26 v5.09 -
+326.5 | Elizabeth ar | - - - - v11.05 - - - - - - - - - 10.47 11.10 - - - - - -
+332 | Newark ar | d8.59 v8.59 p10.14 v10.37 v11.14 v12.18 12.28 v1.14 v1.34 v2.13 v3.29 4.49 6.20 8.48 10.55 11.18 11.33 11.59 1.41 4.25 v6.01 6.08
+342 | New York (Penna. Station) ar | 9.15 v9.15 p10.30 v10.55 v11.30 v12.35 12.45 v1.30 v1.50 v2.30 v3.45 5.05 6.35 9.05 11.10 11.35 11.50 12.15 1.58 4.50 v6.20 6.25

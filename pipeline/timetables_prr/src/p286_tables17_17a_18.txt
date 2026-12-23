@@ -1,0 +1,110 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 286 (Brendan's images, 22 Dec 2026): through trains by the Hell Gate Bridge Route. EASTERN STANDARD TIME.
+# East / north of New York these are the New Haven's trains (and B.&M., C.V., C.N.R. beyond), on the map from their own tables. The use here: which Pennsylvania train each is, and its times south and west of New York.
+# Table 17: The New Englander (46) goes on from New York as The Quaker (186); The William Penn is 189 - 37 - 51. The Springfield legs are connecting trains (p Sundays New Haven 7.05, Meriden 7.40, Hartford 8.04, Springfield 8.48 a.m.; r Sundays Springfield 6.40, Hartford 7.18, Meriden 7.43, New Haven 8.13 p.m.).
+# Table 17a: Washington - Hyannis, cars on 168 (Fridays June 18 - Sept. 3) and 169 (from Hyannis Sundays June 20 - Aug. 29 except July 4, and Mondays July 5, Sept. 6). In the target week: north Friday July 9, south Monday July 5 and Sunday July 11.
+# Table 18: The Montrealer / The Washingtonian (168 / 169). Night White Mountains: s Fridays July 2 - Sept. 3, New Haven 11.00 p.m. - White River Jct. 3.50 / 4.00 - Fabyan 7.00 a.m.; o Monday July 5 and Sundays July 11 - Aug. 29, Fabyan 8.30 p.m. - White River Jct. 11.35.
+@table t017e 17 Pittsburgh - New York (The New Englander)
+@cols 46
+@days daily
+@name 46 The New Englander
+@start 3.00p
+@end a
+@section A E
+0 | Pittsburgh (Penna. Station) lv | 3.00
+4.6 | East Liberty | c3.11
+12.2 | East Pittsburgh | -
+30.8 | Greensburg | 3.45
+40.1 | Latrobe | 3.58
+52.3 | Torrance | 4.12
+76.4 | Johnstown | 4.42
+113.9 | Altoona | 5.50
+244.7 | Harrisburg | 8.48
+280.0 | Lancaster | 9.28
+439.3 | New York (Penna. Station) ar | 1.15
+
+@table t017w 17 New York - Pittsburgh (The William Penn)
+@cols 51
+@days daily
+@name 51 The William Penn
+@start 10.20p
+@end a
+@section A E
+0 | New York (Penna. Station) lv | 10.20
+159.3 | Lancaster | 1.02
+194.6 | Harrisburg | 1.40
+325.4 | Altoona | 4.22
+362.9 | Johnstown | 5.28
+387 | Torrance | -
+399.2 | Latrobe | 6.10
+408.5 | Greensburg | 6.28
+427.1 | East Pittsburgh | b7.00
+434.7 | East Liberty | 7.13
+439.3 | Pittsburgh (Penna. Station) ar | 7.25
+
+@table t018n 18 Washington - New York - Montreal
+@cols 168
+@days daily
+@name 168 The Montrealer
+@start 3.10p
+@end a
+@section A E
+0 | Washington lv | 3.10
+40.1 | Baltimore (Penna. Station) | 3.57
+108.5 | Wilmington | 5.04
+121.8 | Chester | -
+136 | Philadelphia (30th St.) | 5.38
+140.7 | North Philadelphia | 5.48
+168.5 | Trenton | 6.16
+216.6 | Newark | 7.03
+226.6 | New York (Penna. Station) ar | 7.20
+226.6 | New York (Penna. Station) lv | 7.45
+262.6 | Stamford ar | 8.36
+285.5 | Bridgeport ar | 9.07
+301.8 | New Haven ar | 9.27
+301.8 | New Haven lv | 9.37
+320.4 | Meriden ar | 10.08
+338.4 | Hartford ar | 10.31
+363.8 | Springfield ar | 11.23
+424.1 | Brattleboro ar | 1.06
+487.0 | White River Junction ar | 2.53
+487.0 | White River Junction lv | 3.03
+548.6 | Montpelier Junction ar | 4.24
+580.4 | Essex Junction ar | 5.08
+604.2 | St. Albans ar | 5.42
+646.3 | St. Johns ar | 7.10
+665.5 | St. Lambert ar | u7.38
+669.5 | Montreal (Central Station) ar | 8.00
+
+@table t018s 18 Montreal - New York - Washington
+@cols 169
+@days daily
+@name 169 The Washingtonian
+@start 7.40p
+@end p
+@section A E
+0 | Montreal (Central Station) lv | 7.40
+4 | St. Lambert | t7.58
+23.2 | St. Johns | t8.25
+65.3 | St. Albans | 9.45
+89.1 | Essex Junction | 10.18
+120.9 | Montpelier Junction | 11.04
+182.5 | White River Junction ar | 12.30
+182.5 | White River Junction lv | 12.45
+245.4 | Brattleboro | 2.20
+305.7 | Springfield | 3.59
+331.1 | Hartford | 4.34
+349.1 | Meriden | 4.58
+367.7 | New Haven ar | 5.23
+367.7 | New Haven lv | 5.35
+384 | Bridgeport | 5.57
+406.9 | Stamford | -
+442.9 | New York (Penna. Station) ar | 7.10
+442.9 | New York (Penna. Station) lv | 7.35
+452.9 | Newark ar | 7.50
+501 | Trenton ar | 8.40
+528.8 | North Philadelphia ar | 9.11
+533 | Philadelphia (30th St.) ar | 9.20
+547.7 | Chester ar | 9.45
+561 | Wilmington ar | 10.00
+629.4 | Baltimore (Penna. Station) ar | 11.22
+669.5 | Washington ar | 12.10
