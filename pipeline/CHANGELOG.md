@@ -5015,3 +5015,10 @@ pass parallel.py draws 124 km of it again (Wabash and New York Central beside th
 Pacific - Southern Pacific paired track stays as it was. Detroit: Fort Street Union Depot (C&O and Wabash jointly, Pennsylvania a tenant) at Brendan's point, by his trace along the river. The Chicago - Detroit trains of Wabash Table 13 run whole: new line prr_t013, Fort
 Wayne - Chicago Union Station over the Pennsylvania, dashed (no track on file). Names from the consolidated Tables 1, 2, 3, 10, whose times all agree: Detroit Limited, Detroit Special, St. Louis Special, St. Louis Limited, The Red Bird, The Chicago Arrow, The Detroit
 Arrow. Nos. 1 and 4 at Fort Wayne: the through train is the Chicago one, the St. Louis train starts and ends there. Delmar station at Brendan's point. The "Fht." columns are left out for good (his ruling).
+
+## Version 473
+
+Kansas City, Toledo and Winona (Brendan, 22 December 2026). Kansas City: his trace Birmingham - Hannibal Bridge (two parallel tracks, one the Wabash's, one the Burlington's; the Wabash's is drawn), then the Kansas City Terminal (his Mississippi Rails KMZ, traces/kct/)
+into Union Station from the west; St. Louis - Kansas City 277.9 miles traced, 278.1 printed. The U.P. joins the Terminal at Armstrong and enters from the west too (up_build), no longer by a dashed line. The stop shown as "Kansas City (UP)" is the table's own row
+Kansas City, Kan., two miles out: now "Kansas City, Kansas", on the Terminal's track by printed miles. Toledo: the Wabash into Union Station by his trace; the station's mark at his point (station_names.MARK), an N.Y.C. property with the Wabash, B&O and C&O as tenants;
+the Ann Arbor's station is Cherry Street Station. Winona: the G.B.&W. to its station by his trace; the bridge, the line west of the Burlington and the station joint with the C.B.&Q. (union colour). Wabash Table 24 is freight only: left out.

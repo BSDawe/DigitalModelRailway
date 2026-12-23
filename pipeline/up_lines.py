@@ -63,6 +63,8 @@ def _graph():
                 add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')
         for f in json.load(open(os.path.join(HERE, 'traces', 'up', 'up_links.geojson')))['features']:   # short gaps in the KMZ, and estimated links (dashed)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'est' if f['properties'].get('est') else None)
+        for f in json.load(open(os.path.join(HERE, 'traces', 'kct', 'kct.geojson')))['features'][:1]:     # the Kansas City Terminal, Armstrong - Union Station: into the station from the west (Brendan, 22 Dec 2026)
+            add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'union')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:upmw'] = _graph()
@@ -110,6 +112,7 @@ ab_lines.EXT_GRAPH['sk:spe'] = _sp_graph('e')
 # ---------------------------------------------------------------- places
 dmsx = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {
+        ('kansas city', 'KS'): (-94.616594, 39.090520, 'Kansas City, Kan.: a stop of its own in Table 6, on the Kansas City Terminal two printed miles from Union Station (Claude, 22 Dec 2026, approximate)', 300),
         ('garfield', 'UT'): (-112.18828, 40.72876, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
         ('warner', 'UT'): (-112.33703, 40.51079, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
         ('stockton', 'UT'): (-112.3669, 40.44452, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),

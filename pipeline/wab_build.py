@@ -1,6 +1,6 @@
 """The Wabash and its subsidiary the Ann Arbor (Brendan, 22 Dec 2026), Official Guide, May 1948, pages 249 - 253 and the Ann Arbor's: transcribed in tools/wab_gen.py and tools/aa_gen.py (timetables_wab/, timetables_aa/). Drawn in the Lehigh Valley's red.
 Track: Brendan's Mississippi Rails KMZs (tools/wab_import.py). Over others: St. Louis Union Station and the Merchants Bridge (Terminal Railroad), the C&WI into Dearborn Station, the KCT into Kansas City, the U.P. bridge to Omaha, the Des Moines Union.
-Detroit: Fort Street Union Depot by Brendan's trace (union colour: owned by the C&O and the Wabash). Chicago: Brendan's trace to the C&WI at 76th Street, then the C&WI main. No track on file, dashed: the Pennsylvania Fort Wayne - Chicago (PL; the Chicago - Detroit trains of Table 13); (LINKS) Birmingham - North Kansas City - Hannibal Bridge; into Toledo Union Station. Stations: PT and the larger towns' positions (us_cities) snapped to the track, the
+Detroit: Fort Street Union Depot by Brendan's trace (union colour: owned by the C&O and the Wabash). Chicago: Brendan's trace to the C&WI at 76th Street, then the C&WI main. No track on file, dashed: the Pennsylvania Fort Wayne - Chicago (PL; the Chicago - Detroit trains of Table 13). Kansas City: Brendan's trace to the Hannibal Bridge, then the Kansas City Terminal; Toledo: his trace into Union Station. Stations: PT and the larger towns' positions (us_cities) snapped to the track, the
 rest by printed miles. Central and Eastern standard time, on the Pacific clock."""
 import csv, json, os, re
 from pyproj import Transformer
@@ -22,15 +22,14 @@ F += [(f['geometry']['coordinates'], 'union') for f in G('ssw', 'stlouis_approac
 F += [(f['geometry']['coordinates'], 'cwi') for f in G('maritimes', 'gtw.geojson') if (f['properties']['name'] or '').startswith('Chicago & Western Indiana: GTW junction')]
 F += [(f['geometry']['coordinates'], 'union') for f in G('milw', 'des_moines_union.geojson')]
 F += [(f['geometry']['coordinates'], 'up') for f in G('milw', 'milw_links.geojson') if (f['properties']['name'] or '').startswith('Omaha to Lane')]
-F += [(f['geometry']['coordinates'], 'union') for f in G('up', 'up_links.geojson') if (f['properties'].get('name') or '').startswith('Kansas City: the Kansas Pacific line to Unio')]
+F += [(f['geometry']['coordinates'], 'union') for f in G('kct', 'kct.geojson')]      # the Kansas City Terminal: from the Hannibal Bridge into Union Station from the west (Brendan, 22 Dec 2026)
+F += [(f['geometry']['coordinates'], f['properties']['own']) for f in G('wab', 'brendan_hannibal_bridge.geojson') + G('wab', 'brendan_toledo_union_station.geojson')]
 def _to(pt, name):                                                  # from a loose end to the nearest point of the named piece
     c = next(f['geometry']['coordinates'] for f in G('wab', 'wab.geojson') if f['properties']['name'] == name); q = min(c, key=lambda p: (p[0] - pt[0]) ** 2 * .6 + (p[1] - pt[1]) ** 2); return [pt, tuple(q)]
 BEM, WEL = _to((-88.57945, 39.92378), 'Springfield IL to Danville IL'), _to((-90.29803, 38.67684), 'St Louis to Ferguson MO')
 SHORT = [[(-90.2324, 38.6284), (-90.2360, 38.6300)], [(-91.35766, 39.71425), (-91.36149, 39.71899)], BEM, WEL]                     # gaps of a few hundred metres between the pieces: joined solid (Rankin Avenue, Hannibal, Bement, Wellston)
-LINKS = [ [(-94.4560, 39.1670), (-94.5730, 39.1300), (-94.5890, 39.1120), (-94.5948, 39.1053)],
-         [(-83.5360, 41.6450), (-83.540953, 41.636956)]]
-F += [(c, 'est') for c in LINKS] + [(c, 'union' if i in (0, 3) else 'wab') for i, c in enumerate(SHORT)]
-PT = {'St. Louis, Mo.': (-90.20796, 38.629009), 'Delmar Boulevard, Mo.': (-90.294386, 38.655172), 'Chicago, Ill.': (-87.629208, 41.871672), 'Englewood (63d St.), Ill.': (-87.6395, 41.7796), 'Detroit, Mich.': (-83.054339, 42.327308), 'Toledo, Ohio': (-83.540953, 41.636956),
+F += [(c, 'union' if i in (0, 3) else 'wab') for i, c in enumerate(SHORT)]
+PT = {'St. Louis, Mo.': (-90.20796, 38.629009), 'Delmar Boulevard, Mo.': (-90.294386, 38.655172), 'Chicago, Ill.': (-87.629208, 41.871672), 'Englewood (63d St.), Ill.': (-87.6395, 41.7796), 'Detroit, Mich.': (-83.054339, 42.327308), 'Toledo, Ohio': (-83.541460, 41.638012),
       'Kansas City, Mo.': (-94.585725, 39.085712), 'Omaha, Neb.': (-95.928703, 41.25119), 'Council Bluffs, Iowa': (-95.8788, 41.2501), 'Des Moines, Iowa': (-93.622879, 41.583775), 'Forrest, Ill.': (-88.406341, 40.74927), 'Moberly, Mo.': (-92.4360, 39.4190),
       'Granite City, Ill.': (-90.1534, 38.7055), 'Milan, Mich.': (-83.685976, 42.076717), 'Centralia, Mo.': (-92.1410, 39.2130), 'Columbia, Mo.': (-92.3250, 38.9540), 'Bement, Ill.': BEM[1], 'Hannibal, Mo.': (-91.3580, 39.7140), 'Montpelier, Ohio': (-84.6050, 41.5800), 'Decatur, Ill.': (-88.9450, 39.8470),
       'Moulton, Iowa': (-92.6800, 40.6760), 'Albia, Iowa': (-92.8070, 41.0330)}

@@ -38,7 +38,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - [ ] C&NW Chicago - Omaha (V295): the UP through trains cross Iowa without stops (only Chicago, Council Bluffs, Omaha printed in the UP tables). The C&NW's own Official Guide tables would add the stops; the Omaha - St. Paul - Minneapolis section (Nos. 21, 23, 1, 13, 111 / 22, 24, 28, 2, 106) waits for the C&NW / Omaha Road track there.
 - [x] (DONE: FDDM&S Des Moines V400 / V401; Crandic Cedar Rapids and Iowa City V402, Brendan's traces and points, via Alexander Rapp) Brendan (2 Dec 2026): "I think you still have the Des Moines FDDM terminus and both CRANDIC termini wrong."
 - [ ] UP stations for Brendan to check (V291; Salt Lake City, Butte and Wells answered in V297): St. Joseph, Mo.
-  (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point), Kansas City Union Station approach (dashed estimate).
+  (no UP track across the river in the KMZ: a straight estimate from Elwood, Kan., to the town point). (Kansas City Union Station approach: on the Terminal Railway since V473.)
 - [ ] UP Table 37 (Idaho Falls - St. Anthony locals): the Menan route is a straight estimate (29 mi, printed 21) and the reading is in doubt; check the image.
 - [ ] UP Ogden link (traces/up/up_links.geojson, 1.6 km, drawn solid in V291): Brendan would have drawn it dashed and will fix it (2 Dec 2026). Los Angeles Union Station: his trace, V294.
 - [ ] Santa Fe track used by the LA&SL (Daggett - San Bernardino - Riverside): drawn in UP colours for now. A Santa Fe colour is wanted (Brendan, 2 Dec 2026: "we can fix that later"); do it when the Santa Fe comes in or when he asks.
@@ -129,21 +129,22 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 
 ## Wabash and Ann Arbor (V471)
 - [x] The "Fht." / "Freight" columns: left out (Brendan, 22 Dec 2026): freight trains are drawn only where a sign or note shows at least minimal passenger carriage (in the caboose, say).
-- [ ] Dashed, track wanted: the Pennsylvania, Fort Wayne - Chicago (straight lines from town to town; PL in wab_build.py; the Chicago - Detroit trains, V472); Birmingham - North Kansas City - Hannibal Bridge; the last half mile into Toledo Union Station.
-- [ ] Wanted: Table 24 (Sidney - Champaign), cut off on the page 253 image. Ships' names and landing points for the Ann Arbor ferries (approximate).
+- [ ] Dashed, track wanted: the Pennsylvania, Fort Wayne - Chicago (straight lines from town to town; PL in wab_build.py; the Chicago - Detroit trains, V472).
+- [ ] Wanted: ships' names and landing points for the Ann Arbor ferries (approximate). (Table 24, Sidney - Champaign, is freight only: left out; Brendan, 22 Dec 2026.)
+- When the Burlington comes in: Birmingham - Hannibal Bridge is two parallel tracks, one the Wabash's (drawn) and one the Burlington's (traces/wab/brendan_hannibal_bridge.geojson); it shares the Winona Bridge line and Winona station with the GB&W; and its trains and others use the Kansas City Terminal (traces/kct/kct.geojson, three pieces; the south side line not used yet).
+- [ ] Kansas City, Kan. (U.P. Table 6, a row of its own two miles from Union Station, with its own times): kept as a stop on the Kansas City Terminal, by printed miles. Brendan: a point, or take it out?
 - Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is line prr_t013 (V472), from wab_t013prr.csv: when the Pennsylvania is built, move it to that step and its track. The B&OCT trace (traces/wab/brendan_boct_eastern_approach.geojson) is not used by any 1948 passenger train on file.
 - Delmar station in St. Louis is the Wabash's alone (Brendan). Separate stations assumed where other railways cross (Litchfield, Gibson City, Adrian, Ann Arbor, Owosso, Ashley ...); shared: Forrest, Milan, Durand.
 - Parallel railways (parallel.py, V472): left hidden as too close to call from two traces: CP / CN near Battleford (-106.63, 53.37), Lakehead and Toronto, B&M / MEC near Whitefield, Milwaukee / BA&P at Butte; and the WP / SP paired track.
-- Next U.P. rebuild: the head comments of up_t006a / b say No. 39 is the City of St. Louis: it is No. 9 (corrected in the train lines).
 
 ## REMINDED of 22 Dec 2026 (asked after V470, given with V471)
 - [x] TP&W bridge Hamilton - Keokuk and the Keokuk station: from the Wabash KMZ (V471).
-- [ ] GB&W: track from the bridge into Winona and a point for its station there.
+- [x] GB&W: track from the bridge into Winona and its station: Brendan's trace, joint with the C.B.&Q. (V473).
 - [ ] GB&W: was the Green Bay station at the end of the trace, on the west bank?
-- [ ] Were these shared stations: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee Road)?
+- [ ] Were these shared stations: Gilman (IC), Sheldon (NYC), Wisconsin Rapids (Milwaukee Road)? (Winona: joint with the C.B.&Q., not the Milwaukee; Brendan, 22 Dec 2026.)
 
 ## Toledo, Peoria & Western; Green Bay & Western (V470)
-- [ ] Wanted: the last mile in Winona and the GB&W's station there (dashed, point approximate, Claude); Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
+- Peoria Yard is placed by mileage; Green Bay station at the end of the trace, west bank.
 - The TP&W table is dated September 1942 ("passenger service connections uncertain"): entered because the May 1948 Guide still prints it. The colours are Claude's picks.
 - Separate stations assumed where other railways cross: Gilman (IC), Sheldon (NYC), Wisconsin Rapids and Winona (Milwaukee). Shared: Peoria Union Station, Black Creek and Amherst Junction (Soo).
 

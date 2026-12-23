@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 472). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 473). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -119,8 +119,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `dlw_build` | dlw_t001* (Hoboken - Buffalo by Morristown / Boonton, old road, Interstate Express), dlw_t008*, dlw_t010*, dlw_t011*, suburban dlw_t003*, t004*, t006*, t017*: Delaware, Lackawanna & Western | nyc_build (Utica) | dlw_build.py, timetables_dlw/*.csv (tools/dlw_gen.py, tools/dlw_sub_gen.py), traces/dlw/dlw.geojson (tools/dlw_import.py) |
 | `dlw_ferry_build` | dlwf_b0/b1, dlwf_c0/c1 (DL&W ferries Barclay Street and Christopher Street - Hoboken) | dlw_build | dlw_ferry_build.py (times in the script) |
 | `tpw_build` | tpw_e, tpw_w, tpw_x (Toledo, Peoria & Western) | nyc_build (Peoria Union Station) | tpw_build.py, timetables_tpw/*.csv (tools/tpw_gbw_gen.py), traces/tpw/tpw.geojson |
-| `gbw_build` | gbw_e, gbw_w (Green Bay & Western) | on_build (Black Creek, Amherst Junction) | gbw_build.py, timetables_gbw/*.csv (tools/tpw_gbw_gen.py), traces/gbw/gbw.geojson |
-| `wab_build` | wab_t011 ... wab_t022 (Wabash by Guide table), prr_t013 (its Chicago - Detroit trains over the Pennsylvania), ann_main (Ann Arbor) | nyc_build, milw_build, up_build, on_build, tpw_build (shared stations) | wab_build.py, timetables_wab/ (tools/wab_gen.py), timetables_aa/ (tools/aa_gen.py), traces/wab/ (tools/wab_import.py; brendan_chicago_approach, cwi_main) |
+| `gbw_build` | gbw_e, gbw_w (Green Bay & Western) | on_build (Black Creek, Amherst Junction) | gbw_build.py, timetables_gbw/*.csv (tools/tpw_gbw_gen.py), traces/gbw/gbw.geojson, brendan_winona.geojson |
+| `wab_build` | wab_t011 ... wab_t022 (Wabash by Guide table), prr_t013 (its Chicago - Detroit trains over the Pennsylvania), ann_main (Ann Arbor) | nyc_build, milw_build, up_build, on_build, tpw_build (shared stations) | wab_build.py, timetables_wab/ (tools/wab_gen.py), timetables_aa/ (tools/aa_gen.py), traces/wab/ (tools/wab_import.py; brendan_chicago_approach, cwi_main, brendan_*), traces/kct/kct.geojson |
 | `ann_ferry_build` | annf_* (Ann Arbor car ferries, Frankfort - Kewaunee, Manitowoc, Manistique, Menominee) | wab_build | ann_ferry_build.py, tools/aa_gen.py (BOATS), annf_legs.json (lane cache) |
 | `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
 | `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
@@ -368,6 +368,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   (`d0` on a trip: the day of the week it starts, which may be before Monday; single-day service codes). (V169)
 - **Ships**: a ship is a passenger service if it was advertised for passengers, including passenger-carrying freighters (12 passengers);
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
+- **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
 - **Freight trains** in a passenger table ("Fht.", "Freight" columns) are left out unless a sign or note shows at least minimal passenger carriage, as in the caboose (Brendan, 22 Dec 2026).
 - **Railways side by side** are both drawn (Brendan, 22 Dec 2026): `parallel.py`, an assembly pass, draws again what the builders hid as shared track, and the page moves the line and its trains up to 3 px aside (`par`).
 - **The Newfoundland Railway** runs on the CN summer folder of May 1949 with the days and trains of the July 1948 notices; trains known only from
@@ -439,6 +440,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 473: Kansas City by the Terminal Railway (Wabash over the Hannibal Bridge, U.P. by Armstrong); Toledo Union Station and Cherry Street Station; Winona station, joint GB&W / CB&Q.
 - 472: railways side by side both drawn (parallel.py); Fort Street Union Depot, Detroit; the Chicago - Detroit trains over the Pennsylvania (prr_t013, dashed); Wabash train names; freight columns left out.
 - 471: the Wabash and the Ann Arbor (wab_build) with the Ann Arbor's Lake Michigan ferries (ann_ferry_build); the City of St. Louis through at Kansas City; TP&W Keokuk bridge on track.
 - 470: the Toledo, Peoria & Western (tpw_build) and the Green Bay & Western (gbw_build), mixed trains.
@@ -524,7 +526,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 381: UP - SP through trains joined again at Ogden.
 - 380: StJ&LC / MEC into St. Johnsbury over CP track; Bangor reverse move; UP Salt Lake City - Lynndyl by Tooele.
 - 379: MEC stations corrected (Yarmouth Junction, Northern Maine Junction, North Conway, the Bangor bridge); St. Johnsbury owned by the StJ&LC.
-- 378: the Maine Central (Tables 1 - 10, pages 91 - 94), with the B&M Boston runs and the Mountaineer; St. Johnsbury Union Station.
 
 ## After each version
 

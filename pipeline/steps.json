@@ -1097,6 +1097,7 @@
         "up_lines.py",
         "traces/up/up_mw.geojson",
         "traces/up/up_links.geojson",
+        "traces/kct/kct.geojson",
         "places/us/us_cities.csv",
         "timetables_up/up_lnpw.csv",
         "timetables_up/up_sev.csv",
@@ -1642,6 +1643,7 @@
       ],
       "inputs": [
         "traces/gbw/gbw.geojson",
+        "traces/gbw/brendan_winona.geojson",
         "ab_lines.py",
         "ab_table.py"
       ],
@@ -1664,6 +1666,9 @@
         "traces/wab/brendan_chicago_approach.geojson",
         "traces/wab/cwi_main.geojson",
         "traces/wab/brendan_fort_street_union_depot.geojson",
+        "traces/wab/brendan_hannibal_bridge.geojson",
+        "traces/wab/brendan_toledo_union_station.geojson",
+        "traces/kct/kct.geojson",
         "ab_lines.py",
         "ab_table.py"
       ],
