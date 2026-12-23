@@ -1,0 +1,123 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 322 (Brendan's image, 22 Dec 2026): Table 115 (Monongahela Division, Pittsburgh - Brownsville) and Table 116 (additional trains Pittsburgh - North Trafford), April 25, 1948. EASTERN STANDARD TIME.
+# Days: the natural sign = will not run July 5; the black square = daily except Saturday and Sunday; the trident (814) = runs May 31, July 5 and Sept. 6 only: here Monday July 5. 519 has no natural sign: Monday - Friday, July 5 too.
+# 801, 807 and 815 also stop at Fourth Avenue to discharge (no time printed). b = on notice to discharge.
+# 806 and 815 meet the Monongahela Railway at Brownsville (its own trains, daily except Sunday): Brownsville 10.45 a.m. - Morgantown 12.20 - Fairmont 1.10 p.m.; Fairmont 2.50 - Morgantown 3.38 - Brownsville 5.10 p.m.: to build with the Monongahela Railway.
+# Numbers 502, 512, 514 - 529 here are not the trains of the same numbers east of Altoona.
+# Freight service only: Tables 117 (Cresson Branch), 118 (Turtle Creek), 119 (Brownsville - Uniontown), 120 (Windber), 121 (Southwest Branch), 122 (Watsontown - Millville): nothing.
+@table t115s 115 Pittsburgh - Brownsville
+@cols 806 804 812 814 810
+@days exSun Sat Tue,Wed,Thu,Fri Mon Tue,Wed,Thu,Fri,Sat
+@start 8.10a 1.00p 4.19p 4.19p 4.47p
+@section A E
+0 | Pittsburgh (Penna. Station) | 8.10 1.00 4.19 4.19 4.47
+0.5 | Fourth Avenue (Pittsburgh) | 8.13 1.02 4.21 4.22 4.50
+3.0 | Thirtieth Street (Pittsburgh) | - 1.09 4.28 4.29 -
+5.8 | Hays | - - - b4.35 b5.01
+6.6 | Mesta | f8.24 f1.15 4.35 b4.38 b5.04
+7.4 | Homestead | 8.33 1.19 4.38 4.45 5.11
+8.2 | Munhall | - f1.21 f4.40 f4.48 f5.14
+11.7 | Duquesne | 8.45 1.29 4.48 4.56 5.22
+12.6 | South Duquesne | - f1.31 4.50 f4.58 f5.24
+15.4 | Dravosburg | 8.52 1.37 4.56 5.04 5.30
+18.4 | Wilson | f8.56 1.42 5.01 5.10 5.36
+20.0 | Clairton | 9.01 1.45 5.04 5.16 5.42
+21.8 | West Elizabeth | 9.09 1.51 5.08 5.20 5.46
+23.4 | Floreffe | 9.13 - - f5.23 f5.49
+23.8 | Elrama | 9.16 1.55 5.12 5.26 5.52
+28.0 | Courtney | - f2.02 - f5.34 f6.00
+30.7 | Monongahela | 9.33 2.08 5.25 5.43 6.10
+35.2 | Donora | 9.46 2.15 5.32 5.53 6.20
+35.9 | West Columbia | - - - - -
+39.4 | West Monessen | - f2.21 f5.39 f5.59 f6.26
+40.5 | Charleroi | 9.56 2.25 5.43 6.08 6.35
+41.9 | Belle Vernon | 10.08 f2.27 f5.45 f6.11 f6.38
+44.5 | Allenport | - f2.30 - f6.14 f6.41
+45.6 | Stockdale | - - - - -
+46.6 | Roscoe | - f2.35 f5.53 f6.20 f6.47
+49.3 | Coal Centre | - f2.40 - f6.28 f6.55
+49.9 | California | 10.22 2.42 6.00 6.35 7.02
+52.8 | West Brownsville Junction | 10.27 2.47 6.05 6.40 7.07
+54.3 | Brownsville | 10.35 2.55 6.14 6.49 7.17
+
+@table t115n 115 Brownsville - Pittsburgh
+@cols 807 801 815
+@days Tue,Wed,Thu,Fri,Sat exSun exSun
+@start 4.50a 5.55a 5.20p
+@section A E
+0.0 | Brownsville | 4.50 5.55 5.20
+1.5 | West Brownsville Junction | 4.57 6.03 -
+4.4 | California | 5.02 6.08 5.30
+5.0 | Coal Centre | 5.04 - -
+7.7 | Roscoe | 5.10 - 5.35
+8.7 | Stockdale | - - f5.38
+9.8 | Allenport | f5.14 - 5.42
+12.4 | Belle Vernon | 5.19 - 5.48
+13.8 | Charleroi | 5.22 6.23 5.52
+14.9 | West Monessen | 5.25 - -
+18.4 | West Columbia | 5.30 - -
+19.1 | Donora | 5.33 6.33 6.09
+23.6 | Monongahela | 5.42 6.40 6.24
+26.3 | Courtney | 5.48 - -
+30.5 | Elrama | 5.57 - 6.38
+30.9 | Floreffe | f5.59 - -
+32.5 | West Elizabeth | 6.02 6.55 6.42
+34.3 | Clairton | 6.07 7.00 6.47
+35.9 | Wilson | 6.10 7.03 -
+38.9 | Dravosburg | 6.15 7.08 6.58
+41.7 | South Duquesne | 6.21 f7.13 -
+42.6 | Duquesne | 6.24 7.17 7.09
+46.1 | Munhall | 6.29 - -
+46.9 | Homestead | 6.33 7.25 7.18
+47.7 | Mesta | f6.35 - -
+48.5 | Hays | - - -
+51.3 | Thirtieth Street (Pittsburgh) | 6.45 - -
+53.8 | Fourth Avenue (Pittsburgh) | - - -
+54.3 | Pittsburgh (Penna. Station) | 6.55 7.45 7.40
+
+@table t116e 116 Pittsburgh - North Trafford
+@cols 512 520 522 526 502 528 514
+@days Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri exSun
+@start 5.10a 5.30a 5.55a 1.30p 4.10p 4.25p 9.05p
+@section A E
+0 | Pittsburgh (Penna. Station) | 5.10 5.30 5.55 1.30 4.10 4.25 9.05
+3.2 | Shadyside | 5.18 5.38 6.03 1.38 4.18 4.33 9.13
+4.6 | East Liberty | 5.23 5.43 6.07 1.42 4.22 4.38 9.17
+5.6 | Homewood | 5.26 5.46 6.10 1.45 4.25 4.41 9.20
+6.6 | Wilkinsburg | 5.29 5.49 6.13 1.48 4.28 4.45 9.23
+7.3 | Edgewood | 5.31 5.51 6.15 1.50 4.31 4.47 9.25
+8.1 | Swissvale | 5.34 5.54 6.18 1.52 4.36 4.49 9.28
+9.0 | Hawkins (Rankin) | 5.36 5.56 6.21 1.55 . 4.52 9.31
+9.6 | Copeland | 5.39 5.58 6.24 1.57 . 4.54 9.34
+10.1 | Braddock | 5.41 6.01 6.27 1.59 . 4.56 9.36
+10.9 | Bessemer | 5.44 6.03 6.30 2.01 . 4.58 f9.38
+12.2 | East Pittsburgh | 5.47 6.07 6.34 2.04 . 5.01 9.41
+12.7 | Turtle Creek | 5.50 6.09 6.36 - . 5.03 -
+13.8 | Wilmerding | 5.53 6.13 6.38 2.09 . 5.06 9.44
+15.4 | Pitcairn | 5.57 6.16 6.42 2.13 . 5.10 9.48
+17.0 | Trafford ar | . 6.20 6.46 2.17 . 5.13 .
+17.0 | Trafford lv | . 6.20 6.46 2.17 . 5.13 .
+17.4 | North Trafford | . 6.22 6.48 2.20 . 5.16 .
+
+@table t116w 116 North Trafford - Pittsburgh
+@cols 513 521 523 519 527 529
+@days Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri
+@start 6.23a 6.40a 7.26a 3.15p 3.18p 3.50p
+@section A E
+0.0 | North Trafford | . 6.40 7.26 . 3.18 3.50
+0.4 | Trafford ar | . 6.43 7.29 . 3.20 3.53
+0.4 | Trafford lv | . 6.43 7.29 . 3.20 3.53
+2.0 | Pitcairn | 6.23 6.46 7.32 3.15 3.23 3.57
+3.6 | Wilmerding | 6.27 6.50 7.36 3.20 3.26 4.01
+4.7 | Turtle Creek | 6.30 6.52 - - 3.28 4.04
+5.2 | East Pittsburgh | 6.32 6.54 7.40 3.26 3.31 4.12
+6.5 | Bessemer | - - - 3.30 3.37 4.15
+7.3 | Braddock | 6.37 6.59 7.45 3.32 3.39 4.17
+7.8 | Copeland | 6.39 7.01 7.47 3.35 3.41 4.19
+8.4 | Hawkins (Rankin) | - 7.03 7.49 3.37 3.43 -
+9.3 | Swissvale | 6.44 7.06 7.52 3.40 3.45 4.22
+10.1 | Edgewood | 6.47 7.09 7.55 3.43 3.48 4.25
+10.8 | Wilkinsburg | 6.50 7.12 7.57 3.46 3.51 4.27
+11.8 | Homewood | 6.53 7.15 8.00 3.49 3.54 4.30
+12.8 | East Liberty | - 7.18 8.03 3.53 3.58 4.33
+14.2 | Shadyside | - 7.22 8.07 3.57 4.02 4.37
+17.4 | Pittsburgh (Penna. Station) | 7.05 7.30 8.15 4.05 4.10 4.45
