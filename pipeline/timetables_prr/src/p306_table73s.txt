@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 306 (Brendan's image, 22 Dec 2026): Table 73, Philadelphia - Baltimore - Washington, southward, April 25, 1948. EASTERN STANDARD TIME.
+# Every stop between Philadelphia and Baltimore: use these rows for the trains also in Tables 19 and 20. New York times are left to Table 22. 103 (The Edison) prints only Baltimore and Washington.
+# Days in the target week as in Table 19; 145 and 161 are named by the day they leave New York (Sunday, July 5): south of North Philadelphia it is the next morning. 415, 417, 421, 425, 427 are only here.
+# 415 arrives Washington 8.30 a.m. only by a connecting train. Local trains to Wilmington: page 308.
+# n = stops week-days except July 5, only to receive (125 at Edgewood); z = Sat. and Sun. only (131 at Chester); u = week-days only (135 at Perryville and Aberdeen); b to discharge, c to receive; f on signal. Perryville (Bainbridge): a bus to the Naval Training Station, not a train.
+@table t073s 73 Philadelphia - Wilmington - Baltimore - Washington
+@cols 449 101 107 415 119 401 117 131 109 169 111 417 115 121 123 421 125 175 425 427 129 153 177 429 155 137 171 143 135 141 145 161 431
+@days Mon,Tue daily daily exSun daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily Sat daily daily daily exSun daily daily exSun Sun daily daily daily Mon,Tue,Wed,Thu,Fri,Sun daily daily daily daily daily daily Sun,Mon Sun,Mon Wed,Thu,Fri,Sat,Sun
+@start 2.05a 2.24a 2.42a 4.00a 4.56a 6.05a 7.01a 8.00a 9.00a 9.11a 10.00a 10.33a 11.00a 12.01p 12.59p 1.20p 2.00p 2.58p 3.27p 3.30p 4.02p 4.49p 6.01p 6.40p 7.02p 8.00p 8.24p 8.57p 10.08p 11.11p 11.58p 1.03a 1.00a
+@section A E
+-5.5 | North Philadelphia | . 2.24 2.42 . 4.56 . 7.01 8.00 9.00 9.11 10.00 . 11.00 12.01 12.59 . 2.00 2.58 . . 4.02 4.49 6.01 . 7.02 8.00 8.24 8.57 10.08 11.11 11.58 c1.03 .
+0 | Philadelphia (Broad St.) | 2.05 . . 4.00 . 6.05 . . . . . 10.33 . . . 1.20 . . 3.27 3.30 . . . . . . . . . . . . 1.00
+0.9 | Philadelphia (30th St.) | 2.12 2.43 - 4.05 5.18 6.09 7.11 8.12 9.10 9.27 10.11 10.37 11.10 12.10 1.09 1.24 2.09 3.09 3.32 3.34 4.12 4.57 6.11 6.40 7.18 8.10 8.34 9.07 10.27 11.22 12.10 c1.12 1.14
+7.2 | Sharon Hill | - - - 4.15 - - - - - - - 10.48 - - - 1.37 - - - 3.45 - - - - - - - - - - - - -
+8.3 | Glenolden | - - - 4.19 - - - - - - - 10.52 - - - 1.41 - - - 3.49 - - - - - - - - - - - - -
+9.5 | Moore (Prospect Park) | - - - 4.26 - - - - - - - 10.56 - - - 1.45 - - - 3.53 - - - - - - - - - - - - -
+10.4 | Ridley Park | - - - 4.29 - - - - - - - 10.58 - - - 1.47 - - - 3.55 - - - - - - - - - - - - -
+13.4 | Chester | 2.29 2.59 - 4.40 - 6.26 - z8.27 - 9.45 - 11.07 - - 1.25 1.57 - - 3.53 4.04 4.29 - - 6.58 - - - 9.23 - 11.38 12.28 1.28 1.40
+14.3 | Lamokin Street (Chester) | - - - - - - - - - - - 11.09 - - - 1.59 - - 3.55 4.06 - - - - - - - - - - - - -
+17.1 | Marcus Hook | - - - 4.48 - - - - - - - 11.13 - - - 2.05 - - 4.01 4.12 - - - - - - - - - - - - -
+19.5 | Claymont | - - - 4.52 - - - - - - - - - - - f2.10 - - 4.05 f4.17 - - - - - - - - - - - - -
+23.9 | Edge Moor | - - - 4.57 - - - - - - - f11.21 - - - f2.18 - - 4.12 f4.24 - - - - - - - - - - - - -
+26.7 | Wilmington | 2.47 3.17 4.21 5.12 5.57 6.45 7.40 8.45 9.39 10.02 10.45 11.28 11.39 12.39 1.42 2.32 2.38 3.39 4.24 4.35 4.44 5.24 6.40 7.17 7.48 8.40 9.03 9.38 11.02 11.55 12.45 1.44 2.17
+30.5 | Newport | - - - 5.19 - - - - - - - f11.34 - - - f2.38 - - 4.30 f4.41 - - - - - - - - - - - - -
+32.9 | Stanton | - - - 5.24 - - - - - - - - - - - - - - 4.33 f4.44 - - - - - - - - - - - - -
+35.9 | Ruthby | - - - f5.28 - - - - - - - - - - - - - - f4.36 - - - - - - - - - - - - - -
+38.7 | Newark (Delaware) | - - - 5.33 - 6.59 - 8.58 - - - 11.43 - - - 2.51 - - 4.41 4.52 - - - 7.30 - - - - b11.17 - 12.58 - -
+41.4 | Iron Hill | - - - f5.36 - - - - - - - f11.46 - - - - - - f4.45 f4.56 - - - - - - - - - - - - -
+44.6 | Elkton | - - 4.43 5.41 - 7.04 - 9.08 - 10.23 - 11.49 - - - 3.00 - - 4.49 5.00 - - - 7.36 - - - - - - 1.05 - 2.41
+50.9 | North East | - - 4.51 5.52 - 7.12 - - - - - 12.02 - - - 3.08 - - 4.57 5.08 - - - - - - - - - - - - -
+53.5 | Charlestown | - - - 5.56 - - - - - - - 12.04 - - - 3.12 - - 5.01 f5.12 - - - - - - - - - - - - -
+56.7 | Principio | - - - - - - - - - - - - - - - - - - f5.04 - - - - - - - - - - - - - -
+58.9 | Perryville | - - 5.05 6.08 - 7.23 - 9.25 - 10.42 - 12.12 - - - 3.22 - - 5.17 5.21 5.15 - - 7.53 - - - - u11.39 - 1.21 - 2.58
+60.1 | Havre de Grace | - - 5.12 6.12 - 7.29 - - - 10.47 - 12.16 - - - 3.27 - - 5.21 5.25 - - - 7.56 - - - - - - - - -
+64.9 | Aberdeen | - - 5.23 6.21 - 7.38 - - - - - 12.23 - - - 3.34 - - 5.28 5.31 - - - 8.05 - - - - u11.48 - 1.32 2.20 -
+68.5 | Perryman | - - - 6.27 - 7.44 - - - - - 12.27 - - - 3.40 - - 5.34 5.37 - - - - - - - - - - - - -
+71.3 | Bush River | - - - f6.30 - - - - - - - - - - - - - - f5.37 f5.40 - - - - - - - - - - - - -
+72.0 | Otter Point | - - - f6.32 - - - - - - - f12.31 - - - f3.45 - - f5.39 f5.42 - - - - - - - - - - - - -
+74.6 | Edgewood | - - - 6.36 - 7.52 - - - - - 12.35 - - - 3.51 n3.22 - 5.43 5.45 - - - 8.15 - - - - - - 1.44 2.32 -
+76.6 | Magnolia | - - - 6.39 - - - - - - - - - - - 3.57 - - 5.46 5.47 - - - - - - - - - - - - -
+77.8 | Gunpowder | - - - f6.42 - - - - - - - f12.41 - - - - - - f5.49 f5.50 - - - - - - - - - - - - -
+79.4 | Harewood Park | - - - f6.44 - - - - - - - f12.43 - - - f4.01 - - f5.51 f5.53 - - - - - - - - - - - - -
+80.5 | Chase | - - - 6.47 - - - - - - - 12.45 - - - 4.04 - - f5.53 f5.55 - - - - - - - - - - - - -
+82.9 | Bengies | - - - f6.50 - - - - - - - f12.48 - - - f4.07 - - f5.56 f5.58 - - - - - - - - - - - - -
+84.8 | Middle River | - - - f6.53 - - - - - - - f12.51 - - - f4.10 - - f5.59 f6.01 - - - - - - - - - - - - -
+86.4 | Stemmer's Run | - - - f6.56 - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+93.8 | Biddle Street (Baltimore) | - - - 7.07 - - - - - - - 1.03 - - - 4.23 - - 6.12 6.14 - - - - - - - - - - - - -
+95.1 | Baltimore (Penna. Station) ar | 4.00 4.21 6.00 7.10 7.05 8.15 8.40 10.02 10.43 11.22 11.48 1.07 12.43 1.42 2.45 4.26 3.43 4.45 6.15 6.17 5.50 6.24 7.42 8.35 8.53 9.42 10.04 10.40 12.16 12.57 2.13 2.54 3.32
+135.2 | Washington (Union Station) ar | 4.50 5.15 7.10 . 8.00 9.00 9.20 10.45 11.25 12.10 12.30 . 1.25 2.25 3.25 . 4.25 5.30 . . 6.30 7.05 8.25 9.25 9.35 10.25 10.45 11.20 1.10 1.45 3.00 3.35 5.00
