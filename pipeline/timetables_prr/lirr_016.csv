@@ -1,0 +1,59 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=800 dir=down days="daily" kind=motor
+#train col=c1 num=802 dir=down days="daily" kind=motor
+#train col=c2 num=804 dir=down days="daily" kind=motor
+#train col=c3 num=808 dir=down days="daily" kind=motor
+#train col=c4 num=810 dir=down days="ex Sun" kind=motor
+#train col=c5 num=814 dir=down days="ex Sun" kind=motor
+#train col=c6 num=822 dir=down days="ex Sun" kind=motor
+#train col=c7 num=828 dir=down days="Sat" kind=motor
+#train col=c8 num=834 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c9 num=854 dir=down days="daily" kind=motor
+#train col=c10 num=856 dir=down days="ex Sun" kind=motor
+#train col=c11 num=858 dir=down days="ex Sun" kind=motor
+#train col=c12 num=876 dir=down days="ex Sun" kind=motor
+#train col=c13 num=898 dir=down days="daily" kind=motor
+#train col=c14 num=809 dir=up days="ex Sun" kind=motor
+#train col=c15 num=815 dir=up days="ex Sun" kind=motor
+#train col=c16 num=827 dir=up days="daily" kind=motor
+#train col=c17 num=833 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c18 num=835 dir=up days="ex Sun" kind=motor
+#train col=c19 num=851 dir=up days="ex Sun" kind=motor
+#train col=c20 num=863 dir=up days="ex Sun" kind=motor
+#train col=c21 num=867 dir=up days="ex Sun" kind=motor
+#train col=c22 num=879 dir=up days="ex Sun" kind=motor
+#train col=c23 num=887 dir=up days="ex Sun" kind=motor
+#train col=c24 num=4815 dir=up days="Sun" kind=motor
+#train col=c25 num=4845 dir=up days="Sun" kind=motor
+#train col=llb1x num= dir=down days="Sun" kind=motor
+#train col=llb5x num= dir=down days="Sun" kind=motor
+#train col=llb8x num= dir=down days="Sun" kind=motor
+#train col=llb9x num= dir=down days="Sun" kind=motor
+#train col=llb16x num= dir=up days="Sun" kind=motor
+#train col=llb17x num= dir=up days="Sun" kind=motor
+#train col=c32 num=806 dir=down days="ex Sun" kind=motor
+#train col=c33 num=812 dir=down days="ex Sun" kind=motor
+#train col=c34 num=878 dir=down days="ex Sun" kind=motor
+#train col=c35 num=801 dir=up days="daily" kind=motor
+#train col=c36 num=803 dir=up days="daily" kind=motor
+#train col=c37 num=805 dir=up days="daily" kind=motor
+#train col=c38 num=807 dir=up days="ex Sun" kind=motor
+#train col=c39 num=813 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c40 num=883 dir=up days="ex Sun" kind=motor
+#train col=c41 num=891 dir=up days="daily" kind=motor
+#train col=c42 num=4809 dir=up days="Sun" kind=motor
+#train col=c43 num=4897 dir=up days="Sun" kind=motor
+#train col=llb10x num= dir=down days="Sun" kind=motor
+#train col=c45 num=868 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,llb1x,llb5x,llb8x,llb9x,llb16x,llb17x,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42,c43,llb10x,c45
+0.0,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,12.22a,1.38a,2.39a,6.20a,7.31a,8.57a,10.58a,12.17p,12.55p,4.03p,4.18p,4.40p,6.34p,11.41p,7.24a,8.09a,9.02a,10.01a,10.30a,2.05p,5.09p,6.09p,8.58p,11.00p,10.41a,5.09p,9.14a,1.34p,6.34p,7.42p,~9.05p,~10.16p,,,,,,,,,,,,,,5.36p
+4.0,"East New York, N.Y.|LIRR_EAST_NEW_YORK_NY",0,E,12.32a,1.48a,2.49a,6.30a,7.41a,9.07a,11.08a,12.27p,1.05p,4.13p,4.28p,4.50p,6.44p,11.51p,7.13a,7.58a,8.51a,9.50a,10.21a,1.56p,5.00p,5.59p,8.49p,10.51p,10.32a,5.00p,~9.24a,~1.44p,~6.44p,~7.52p,~8.56p,~10.07p,,,,,,,,,,,,,,5.46p
+9.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,12.45a,2.02a,3.05a,6.45a,7.54a,9.20a,11.23a,12.38p,1.18p,4.23p,4.43p,5.03p,6.57p,12.06a,7.01a,7.44a,8.38a,9.33a,10.07a,1.44p,4.43p,5.48p,8.36p,10.39p,10.18a,4.47p,~9.38a,~1.57p,~6.58p,~8.09p,~8.44p,~9.55p,5.47a,8.51a,7.31p,12.52a,2.01a,4.22a,6.24a,7.32a,9.40p,12.03a,7.58a,10.49p,~10.42p,
+12.6,"Higbie Avenue, N.Y.|LIRR_HIGBIE_AVENUE_NY",0,E,,,,6.52a,,,,,,,,5.12p,,12.14a,,,8.32a,,,,,,,,10.10a,4.39p,,,~7.06p,~8.17p,~8.36p,~9.47p,,,,,,4.14a,6.16a,,,11.55p,,,,
+13.1,"Laurelton, N.Y.|LIRR_LAURELTON_NY",0,E,,,3.11a,6.54a,8.01a,,,,,4.30p,,5.14p,,,,,8.30a,,,,,5.40p,,,10.08a,4.37p,~9.45a,~2.04p,~7.08p,~8.19p,~8.34p,~9.45p,,,,,,4.12a,6.14a,,,11.53p,7.51a,,~10.49p,
+14.0,"Rosedale, N.Y.|LIRR_ROSEDALE_NY",0,E,,,3.13a,6.56a,,,,,,4.32p,,5.17p,,,,,8.27a,,,,,5.37p,,,10.06a,4.35p,~9.47a,~2.06p,~7.10p,~8.21p,~8.32p,~9.43p,,9.00a,,,,4.10a,6.12a,7.19a,,11.51p,7.49a,,~10.51p,
+15.7,"Valley Stream, N.Y.|LIRR_VALLEY_STREAM_NY",0,E,,2.12a,3.16a,7.00a,8.06a,9.30a,11.32a,12.48p,1.27p,4.36p,,5.20p,7.07p,12.19a,6.52a,7.33a,8.24a,,9.56a,1.35p,4.34p,5.33p,8.27p,10.30p,10.02a,4.32p,~9.51a,~2.10p,~7.13p,~8.24p,~8.29p,~9.40p,6.00a,9.04a,,12.42a,1.51a,4.07a,6.09a,7.15a,9.30p,11.48p,7.47a,10.40p,~10.54p,
+17.5,"Lynbrook, N.Y.|LIRR_LYNBROOK_NY",0,E,12.57a,2.15a,3.19a,7.04a,8.10a,9.34a,11.35a,12.51p,1.30p,4.39p,4.55p,5.23p,7.10p,12.22a,6.48a,7.30a,8.19a,9.19a,9.52a,1.31p,4.31p,5.29p,8.23p,10.26p,9.59a,4.28p,~9.54a,~2.13p,~7.16p,~8.27p,~8.25p,~9.36p,6.03a,9.07a,7.43p,12.39a,1.47a,4.04a,6.06a,7.11a,9.26p,11.44p,7.43a,10.36p,~10.57p,6.11p
+18.5,"East Rockaway, N.Y.|LIRR_EAST_ROCKAWAY_NY",0,E,1.01a,2.19a,3.23a,7.08a,8.14a,9.37a,11.38a,12.54p,1.33p,4.43p,4.58p,5.27p,7.14p,12.26a,6.44a,7.26a,8.15a,9.15a,9.48a,1.27p,4.27p,5.25p,8.19p,10.22p,9.55a,4.24p,~9.58a,~2.17p,~7.19p,~8.30p,~8.21p,~9.32p,6.07a,9.11a,7.47p,12.36a,1.45a,4.00a,6.02a,7.07a,9.22p,11.40p,7.39a,10.32p,~11.01p,6.15p
+21.7,"Island Park, N.Y.|LIRR_ISLAND_PARK_NY",0,E,1.09a,2.27a,3.31a,7.16a,8.23a,9.45a,11.46a,1.02p,1.41p,4.51p,5.06p,5.35p,7.22p,12.33a,6.36a,7.18a,8.07a,9.07a,9.40a,1.19p,4.20p,5.17p,8.11p,10.14p,9.47a,4.17p,~10.06a,~2.25p,~7.27p,~8.38p,~8.15p,~9.26p,6.14a,9.19a,7.55p,12.30a,1.40a,3.52a,5.54a,7.00a,9.14p,11.34p,7.31a,10.24p,~11.09p,6.23p
+22.6,"Long Beach, N.Y.|LIRR_LONG_BEACH_NY",1,E,1.13a,2.31a,3.35a,7.21a,8.26a,9.49a,11.50a,1.06p,1.45p,4.55p,5.10p,5.39p,7.26p,12.37a,6.32a,7.14a,8.03a,9.03a,9.36a,1.15p,4.15p,5.13p,8.07p,10.10p,9.43a,4.12p,~10.10a,~2.29p,~7.31p,~8.42p,8.11p,9.22p,6.18a,9.23a,7.59p,12.25a,1.35a,3.48a,5.50a,6.56a,9.10p,11.30p,7.27a,10.19p,~11.14p,6.27p

@@ -38,7 +38,7 @@ ALLC = [(p[0], p[1], p[2]) for v in CITY.values() for p in v if p[2] in AB]
 def state(p): return min(ALLC, key=lambda c: (c[0] - p[0]) ** 2 * .59 + (c[1] - p[1]) ** 2)[2]
 HANDST = {'New York (Penna. Station)': 'NY', 'Louisville (10th and Broadway)': 'KY', 'St. Louis': 'MO', 'Camden': 'NJ', 'Broadway (Camden)': 'NJ', 'Trenton': 'NJ', 'Phillipsburg': 'NJ', 'East St. Louis': 'IL', 'Norwood (Cincinnati)': 'OH', 'Winton Place (Cincinnati)': 'OH'}
 HANDST.update({n: 'PA' for n in ('Frankford', 'Frankford Junction', 'Bridesburg', 'Tacony', 'Holmesburg Junction', 'Torresdale', 'Cornwells Heights', 'Bristol', 'Morrisville', 'Andalusia', 'Eddington', 'Croydon', 'Edgely', 'Tullytown', 'Wissinoming', 'North Penn', 'North Philadelphia', 'Philadelphia (30th St.)', 'Philadelphia (Broad St.)', 'Philadelphia (Broad St. Suburban Station)')})
-GID = {'New York (Penna. Station)': 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'Newark': 'PRR_NEWARK_N_J', 'Trenton': 'NH_TRENTON_N_J', 'North Philadelphia': 'NH_NORTH_PHILADELPHIA_PA', 'Philadelphia (30th St.)': 'NH_PHILADELPHIA_30TH_STREET_STATION_PA', 'Philadelphia (Broad St.)': 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA',
+GID = {'Delaware': 'DLW_DELAWARE_N_J', 'New York (Penna. Station)': 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'Newark': 'PRR_NEWARK_N_J', 'Trenton': 'NH_TRENTON_N_J', 'North Philadelphia': 'NH_NORTH_PHILADELPHIA_PA', 'Philadelphia (30th St.)': 'NH_PHILADELPHIA_30TH_STREET_STATION_PA', 'Philadelphia (Broad St.)': 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA',
        'Wilmington': 'NH_WILMINGTON_DEL', 'Baltimore (Penna. Station)': 'NH_BALTIMORE_PENNSYLVANIA_STATION_MD', 'Washington (Union Station)': 'CN_WASHINGTON_UNION_D_C', 'Fort Wayne': 'WAB_FORT_WAYNE_IN', 'Englewood': 'NYC_ENGLEWOOD_ILL', 'Chicago (Union Station)': 'GN_CHICAGO_IL', 'Broadway (Gary)': 'PRR_GARY_IN',
        'Columbus': 'NYC_COLUMBUS_UNION_STATION_OHIO', 'Dayton': 'NYC_DAYTON_OHIO', 'Indianapolis': 'NYC_INDIANAPOLIS_UNION_STATION_IND', 'St. Louis': 'NYC_ST_LOUIS_UNION_STATION_MO', 'East St. Louis': 'IC_EAST_ST_LOUIS_RELAY_DEPOT_IL', 'Cincinnati (Union Terminal)': 'NYC_CINCINNATI_UNION_TERMINAL_OHIO',
        'Buffalo (Central Terminal)': 'NYC_BUFFALO_CENTRAL_TERMINAL_N_Y', 'Erie': 'NYC_ERIE_PA', 'Detroit (Fort Street Station)': 'WAB_DETROIT_MI', 'Mackinaw City': 'NYC_MACKINAW_CITY_MICH', 'Sunbury': 'DLW_SUNBURY_PA', 'Northumberland': 'DLW_NORTHUMBERLAND_PA'}
@@ -62,7 +62,7 @@ def station(b, n):
     st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
-    elif n in GID and (near_pt or n in ('East St. Louis',)): s = GID[n]
+    elif n in GID and (near_pt or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
     else: s = ('LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
@@ -226,8 +226,8 @@ for tr in TR:
 
 
 # ------------------------------------------------ lines
-SUB = {'023', '026m', '026p', '069', '071', '077', '094', '095'}          # electric suburban tables: motor trains
-ELEC = {'020', '022', '022j', '023', '026m', '026p', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
+SUB = {'022p', '023', '026m', '026p', '069', '071', '077', '094', '095'}          # electric suburban tables: motor trains
+ELEC = {'020', '022p', '022', '022j', '023', '026m', '026p', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
 def motor(r):
     b = set(r['bases']); n = r['num']
     if not b <= ELEC: return False

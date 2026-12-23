@@ -48,7 +48,10 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     # Pennsylvania (22 Dec 2026): New York - Washington (above, oncn051v), Philadelphia - Harrisburg (Paoli and beyond), Exchange Place, the Suburban Station lines (Chestnut Hill, White Marsh, West Chester, Wilmington,
     # Norristown), South Amboy
     ('prr_016', 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA', 'PRR_HARRISBURG_PA'), ('prr_003', 'NH_NORTH_PHILADELPHIA_PA', 'PRR_PAOLI_PA'), ('prr_025', None, None), ('prr_026', None, None), ('prr_027', None, None),
-    ('prr_028', None, 'PRR_SOUTH_AMBOY_NJ'), ('prr_018', None, None), ('prr_034', None, None), ('prr_051', None, None), ('prr_060', None, None), ('prr_061', None, None), ('prr_068', None, None), ('prr_077', None, None),
+    ('prr_028', None, 'PRR_SOUTH_AMBOY_NJ'), ('prr_018', None, None), ('prr_034', None, None), ('prr_051', None, None), ('prr_060', None, None), ('prr_061', None, None), ('prr_068', None, None), ('prr_077', None, None), ('prr_085', None, None),
+    # Long Island (22 Dec 2026): to Babylon, Hempstead, Long Beach, Far Rockaway and Rockaway Park, Port Washington, West Hempstead, East Williston
+    ('lirr_001', 'LIRR_BABYLON_NY', 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), ('lirr_005', None, None), ('lirr_023', None, None), ('lirr_008', None, None), ('lirr_024', None, None), ('lirr_012', 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_EAST_WILLISTON_WILLISTON_PARK_NY'),
+    ('lirr_014', None, None), ('lirr_016', None, None), ('lirr_018', None, None), ('lirr_020', None, None), ('lirr_022', None, None),
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}

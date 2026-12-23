@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=107 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c1 num=117 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c2 num=103 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c3 num=109 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Babylon, N.Y.|LIRR_BABYLON_NY",1,E,7.07a,7.52a,7.01a,7.22a
+2.7,"Lindenhurst, N.Y.|LIRR_LINDENHURST_NY",0,E,7.12a,7.57a,,
+4.2,"Copiague, N.Y.|LIRR_COPIAGUE_NY",0,E,,8.00a,7.07a,
+5.3,"Amityville, N.Y.|LIRR_AMITYVILLE_NY",0,E,7.16a,8.02a,7.10a,7.30a
+7.1,"Massapequa Park, N.Y.|LIRR_MASSAPEQUA_PARK_NY",0,E,,8.05a,7.13a,
+7.9,"Massapequa, N.Y.|LIRR_MASSAPEQUA_NY",0,E,,8.07a,7.15a,7.34a
+8.8,"Seaford, N.Y.|LIRR_SEAFORD_NY",1,E,7.22a,,,
+10.0,"Wantagh, N.Y.|LIRR_WANTAGH_NY",0,E,7.25a,8.11a,,
+11.0,"Bellmore, N.Y.|LIRR_BELLMORE_NY",0,E,7.28a,8.14a,7.20a,
+12.3,"Merrick, N.Y.|LIRR_MERRICK_NY",0,E,7.31a,8.17a,7.23a,
+14.1,"Freeport, N.Y.|LIRR_FREEPORT_NY",1,E,7.35a,8.20a,7.27a,7.43a
+15.3,"Baldwin, N.Y.|LIRR_BALDWIN_NY",0,E,7.40a,8.23a,7.32a,
+17.3,"Rockville Centre, N.Y.|LIRR_ROCKVILLE_CENTRE_NY",0,E,7.44a,8.26a,7.36a,7.48a
+18.7,"Lynbrook, N.Y.|LIRR_LYNBROOK_NY",0,E,,8.30a,,
+24.2,"St. Albans, N.Y.|LIRR_ST_ALBANS_NY",0,E,7.55a,,,
+37.9,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,8.22a,9.04a,8.16a,8.24a

@@ -111,11 +111,12 @@ NUM_JOINS = {('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835'
              ('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento'), ('1', '4301', 'Concord, N.H.'), ('4308', '24', 'Concord, N.H.'), ('6056', '26', 'Woodsville'),
-             ('14', '4', 'Fort Wayne'), ('200', '44', 'Fort Wayne'), ('201', '63', 'Fort Wayne')}     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
+             ('14', '4', 'Fort Wayne'), ('200', '44', 'Fort Wayne'), ('201', '63', 'Fort Wayne'),
+             ('586', '585', 'Delaware, N')}     # Philadelphia - Scranton: the Pennsylvania's Belvidere train is 586 out and 585 on the Lackawanna, and the other way     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):

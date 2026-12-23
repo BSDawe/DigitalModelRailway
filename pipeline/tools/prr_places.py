@@ -34,6 +34,12 @@ def tables():
             T[t['key']] = t
     for f in sorted(glob.glob(os.path.join(H, 'timetables_lirr', 'src', '*.txt'))):                  # the Long Island (tools/lirr_lines.py)
         for t in load(f): T[t['key']] = t
+    U = [l.rstrip('\n').split(',') for l in open(os.path.join(H, 'timetables_prr', 'src', 'p293_296_princeton.csv')) if l[0] in 'io']       # the Princeton shuttle: unnumbered
+    mm = lambda x: int(x[:-1].split('.')[0]) % 12 * 60 + int(x[:-1].split('.')[1]) + (720 if x[-1] == 'p' else 0)
+    for k, w, names in (('t022po', 'out', ('Princeton Junction', 'Princeton')), ('t022pi', 'in', ('Princeton', 'Princeton Junction'))):
+        u = [r for r in U if r[0] == w and not (w == 'out' and r[2] == '6.14a')]; dn = 'Mon Tue Wed Thu Fri Sat Sun'.split()      # 6.09 and 6.14 a.m. are one trip: 6.09
+        T[k] = dict(key=k, title='22 Princeton', cols=[f'{w}{i}x' for i in range(1, len(u) + 1)], days=['daily' if r[1] == '1' * 7 else ','.join(d for d, b in zip(dn, r[1]) if b == '1') for r in u], names={}, notes=[],
+                    rows=[dict(mile=2.7 * j, st=n, sec='A', tz='E', cells=[('', mm(r[2 + j]), mm(r[2 + j]) + (1440 if j and mm(r[3]) < mm(r[2]) else 0)) for r in u]) for j, n in enumerate(names)])
     return T
 def merged(T, keys, drop=()):
     """the stations of a table's two directions in one order, with miles: the first table's order; a station only in another table goes in by its mile"""

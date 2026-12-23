@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=rb297x num= dir=down days="Sun" kind=motor
+#train col=rb298x num= dir=down days="Sun" kind=motor
+#train col=rb299x num= dir=down days="Sun" kind=motor
+#train col=rb300x num= dir=down days="Sun" kind=motor
+#train col=rb301x num= dir=down days="Sun" kind=motor
+#train col=rb302x num= dir=down days="Sun" kind=motor
+#train col=rb303x num= dir=down days="Sun" kind=motor
+#train col=rb304x num= dir=down days="Sun" kind=motor
+#train col=rb376x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=rb378x num= dir=up days="Sat" kind=motor
+#train col=rb383x num= dir=up days="Sun" kind=motor
+#train col=rb385x num= dir=up days="Sun" kind=motor
+#train col=rb390x num= dir=up days="Sun" kind=motor
+#train col=rb392x num= dir=up days="Sun" kind=motor
+#train col=rb393x num= dir=up days="Sun" kind=motor
+#train col=rb395x num= dir=up days="Sun" kind=motor
+mile,station,principal,tz,rb297x,rb298x,rb299x,rb300x,rb301x,rb302x,rb303x,rb304x,rb376x,rb378x,rb383x,rb385x,rb390x,rb392x,rb393x,rb395x
+0.0,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,8.59a,11.08a,12.43p,1.41p,2.39p,3.44p,4.45p,9.07p,~8.38a,~8.34a,~8.48a,~11.01a,~4.25p,~6.47p,~8.00p,~10.21p
+1.6,"Brooklyn (Nostrand Avenue), N.Y.|LIRR_BROOKLYN_NOSTRAND_AVENUE_NY",0,E,~9.03a,~11.12a,~12.47p,~1.45p,~2.43p,~3.48p,~4.49p,~9.11p,~8.34a,~8.30a,~8.44a,~10.57a,~4.21p,~6.43p,~7.56p,~10.17p
+4.0,"East New York, N.Y.|LIRR_EAST_NEW_YORK_NY",0,E,~9.10a,~11.19a,~12.54p,~1.52p,~2.50p,~3.55p,~4.56p,~9.18p,~8.27a,~8.23a,~8.37a,~10.50a,~4.14p,~6.36p,~7.49p,~10.10p
+7.2,"Woodhaven, N.Y.|LIRR_WOODHAVEN_NY",0,E,~9.19a,~11.28a,~1.03p,~2.01p,~2.59p,~4.04p,~5.05p,~9.27p,~8.19a,~8.15a,~8.29a,~10.42a,~4.06p,~6.28p,~7.41p,~10.02p
+7.5,"Ozone Park, N.Y.|LIRR_OZONE_PARK_NY",0,E,~9.19a,~11.28a,~1.03p,~2.01p,~2.59p,~4.04p,~5.05p,~9.27p,~8.18a,~8.14a,~8.28a,~10.41a,~4.05p,~6.27p,~7.40p,~10.01p
+13.9,"Holland, N.Y.|LIRR_HOLLAND_NY",0,E,~9.37a,~11.46a,~1.21p,~2.19p,~3.17p,~4.22p,~5.23p,~9.45p,~8.00a,~7.56a,~8.10a,~10.23a,~3.47p,~6.09p,~7.22p,~9.43p
+14.7,"Playland, N.Y.|LIRR_PLAYLAND_NY",0,E,~9.39a,~11.48a,~1.23p,~2.21p,~3.19p,~4.24p,~5.25p,~9.47p,~7.58a,~7.54a,~8.08a,~10.21a,~3.45p,~6.07p,~7.20p,~9.41p
+15.3,"Seaside, N.Y.|LIRR_SEASIDE_NY",0,E,~9.41a,~11.50a,~1.25p,~2.23p,~3.21p,~4.26p,~5.27p,~9.49p,~7.57a,~7.53a,~8.07a,~10.20a,~3.44p,~6.06p,~7.19p,~9.40p
+15.9,"Rockaway Park, N.Y.|LIRR_ROCKAWAY_PARK_NY",1,E,~9.42a,~11.51a,~1.26p,~2.24p,~3.22p,~4.27p,~5.28p,~9.50p,7.55a,7.51a,8.05a,10.18a,3.42p,6.04p,7.17p,9.38p

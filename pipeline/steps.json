@@ -1780,6 +1780,25 @@
         "timetables_prr/ferry.json"
       ],
       "input_globs": []
+    },
+    {
+      "name": "lirr_build",
+      "script": "lirr_build.py",
+      "needs": [
+        "prr_build"
+      ],
+      "inputs": [
+        "timetables_prr/specs_lirr.json",
+        "traces/prr/prr.geojson",
+        "traces/prr/prr_links.geojson",
+        "traces/prr/prr_hosts.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py"
+      ],
+      "input_globs": [
+        "timetables_prr/lirr_*.csv"
+      ]
     }
   ]
 }

@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=wh205x num= dir=down days="Sat" kind=motor
+#train col=wh218x num= dir=up days="ex Sun" kind=motor
+#train col=wh219x num= dir=up days="ex Sun" kind=motor
+#train col=wh221x num= dir=up days="ex Sun" kind=motor
+#train col=wh223x num= dir=up days="ex Sun" kind=motor
+#train col=wh224x num= dir=up days="ex Sun" kind=motor
+#train col=wh225x num= dir=up days="ex Sun" kind=motor
+#train col=wh226x num= dir=up days="ex Sun" kind=motor
+#train col=wh227x num= dir=up days="ex Sun" kind=motor
+#train col=wh228x num= dir=up days="ex Sun" kind=motor
+#train col=wh229x num= dir=up days="ex Sun" kind=motor
+#train col=wh230x num= dir=up days="ex Sun" kind=motor
+#train col=wh231x num= dir=up days="ex Sun" kind=motor
+#train col=wh232x num= dir=up days="ex Sun" kind=motor
+#train col=wh233x num= dir=up days="ex Sun" kind=motor
+#train col=wh234x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=wh235x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=wh236x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=wh237x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=wh238x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=wh240x num= dir=up days="Sat" kind=motor
+#train col=wh242x num= dir=up days="Sat" kind=motor
+#train col=wh243x num= dir=up days="Sun" kind=motor
+#train col=wh244x num= dir=up days="Sun" kind=motor
+#train col=wh245x num= dir=up days="Sun" kind=motor
+#train col=wh246x num= dir=up days="Sun" kind=motor
+#train col=wh247x num= dir=up days="Sun" kind=motor
+#train col=wh250x num= dir=up days="Sun" kind=motor
+#train col=wh251x num= dir=up days="Sun" kind=motor
+mile,station,principal,tz,wh205x,wh218x,wh219x,wh221x,wh223x,wh224x,wh225x,wh226x,wh227x,wh228x,wh229x,wh230x,wh231x,wh232x,wh233x,wh234x,wh235x,wh236x,wh237x,wh238x,wh240x,wh242x,wh243x,wh244x,wh245x,wh246x,wh247x,wh250x,wh251x
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,1.20p,~12.49a,~7.02a,~7.58a,~9.01a,~9.35a,~10.57a,~12.04p,~5.14p,~6.16p,~7.43p,~8.57p,~9.57p,~10.57p,~11.59p,~12.57p,~1.57p,~2.57p,~3.55p,~8.19p,~2.24p,~4.24p,~7.29a,~9.10a,~11.37a,~1.39p,~3.46p,~9.25p,~11.27p
+5.1,"Woodside, N.Y.|LIRR_WOODSIDE_NY",0,E,~1.29p,~12.41a,~6.54a,~7.50a,~8.53a,~9.27a,~10.49a,~11.56a,~5.06p,~6.08p,~7.35p,~8.49p,~9.49p,~10.49p,~11.51p,~12.49p,~1.49p,~2.49p,~3.47p,~8.11p,~2.16p,~4.16p,~7.21a,~9.02a,~11.29a,~1.31p,~3.38p,~9.17p,~11.19p
+9.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,~1.37p,~12.33a,~6.46a,~7.42a,~8.45a,~9.19a,~10.41a,~11.48a,~4.58p,~6.00p,~7.27p,~8.41p,~9.41p,~10.41p,~11.43p,~12.41p,~1.41p,~2.41p,~3.39p,~8.03p,~2.08p,~4.08p,~7.13a,~8.54a,~11.21a,~1.23p,~3.30p,~9.09p,~11.11p
+11.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 1.39p / lv 1.43p,ar 12.28a / lv 12.30a,ar 6.41a / lv 6.43a,ar 7.37a / lv 7.39a,ar 8.40a / lv 8.42a,ar 9.14a / lv 9.16a,ar 10.36a / lv 10.38a,ar 11.43a / lv 11.45a,ar 4.53p / lv 4.55p,ar 5.55p / lv 5.57p,ar 7.22p / lv 7.24p,ar 8.36p / lv 8.38p,ar 9.36p / lv 9.38p,ar 10.36p / lv 10.38p,ar 11.38p / lv 11.40p,ar 12.36p / lv 12.38p,ar 1.36p / lv 1.38p,ar 2.36p / lv 2.38p,ar 3.34p / lv 3.36p,ar 7.58p / lv 8.00p,ar 2.03p / lv 2.05p,ar 4.03p / lv 4.05p,ar 7.08a / lv 7.10a,ar 8.49a / lv 8.51a,ar 11.16a / lv 11.18a,ar 1.18p / lv 1.20p,ar 3.25p / lv 3.27p,ar 9.04p / lv 9.06p,ar 11.06p / lv 11.08p
+17.7,"Valley Stream, N.Y.|LIRR_VALLEY_STREAM_NY",0,E,~1.57p,~12.14a,~6.27a,~7.23a,~8.26a,~9.00a,~10.22a,~11.29a,~4.39p,~5.41p,~7.08p,~8.22p,~9.22p,~10.22p,~11.24p,~12.22p,~1.22p,~2.22p,~3.20p,~7.44p,~1.49p,~3.49p,~6.54a,~8.35a,~11.02a,~1.04p,~3.11p,~8.50p,~10.52p
+18.6,"Westwood, N.Y.|LIRR_WESTWOOD_NY",0,E,~1.59p,~12.12a,~6.25a,~7.21a,~8.24a,~8.58a,~10.20a,~11.27a,~4.37p,~5.39p,~7.06p,~8.20p,~9.20p,~10.20p,~11.22p,~12.20p,~1.20p,~2.20p,~3.18p,~7.42p,~1.47p,~3.47p,~6.52a,~8.33a,~11.00a,~1.02p,~3.09p,~8.48p,~10.50p
+19.4,"Malverne, N.Y.|LIRR_MALVERNE_NY",0,E,~2.01p,~12.10a,~6.23a,~7.19a,~8.22a,~8.56a,~10.18a,~11.25a,~4.35p,~5.37p,~7.04p,~8.18p,~9.18p,~10.18p,~11.20p,~12.18p,~1.18p,~2.18p,~3.16p,~7.40p,~1.45p,~3.45p,~6.50a,~8.31a,~10.58a,~1.00p,~3.07p,~8.46p,~10.48p
+20.3,"Lake View, N.Y.|LIRR_LAKE_VIEW_NY",0,E,~2.03p,~12.08a,~6.21a,~7.17a,~8.20a,~8.54a,~10.16a,~11.23a,~4.33p,~5.35p,~7.02p,~8.16p,~9.16p,~10.16p,~11.18p,~12.16p,~1.16p,~2.16p,~3.14p,~7.38p,~1.43p,~3.43p,~6.48a,~8.29a,~10.56a,~12.58p,~3.05p,~8.44p,~10.46p
+21.1,"Hempstead Gardens, N.Y.|LIRR_HEMPSTEAD_GARDENS_NY",0,E,~2.05p,~12.07a,~6.20a,~7.16a,~8.19a,~8.53a,~10.15a,~11.22a,~4.32p,~5.34p,~7.01p,~8.15p,~9.15p,~10.15p,~11.17p,~12.15p,~1.15p,~2.15p,~3.13p,~7.37p,~1.42p,~3.42p,~6.47a,~8.28a,~10.55a,~12.57p,~3.04p,~8.43p,~10.45p
+22.3,"West Hempstead, N.Y.|LIRR_WEST_HEMPSTEAD_NY",1,E,~2.07p,12.04a,6.17a,7.13a,8.16a,8.50a,10.12a,11.19a,4.29p,5.31p,6.58p,8.12p,9.12p,10.12p,11.14p,12.12p,1.12p,2.12p,3.10p,7.34p,1.39p,3.39p,6.44a,8.25a,10.52a,12.54p,3.01p,8.40p,10.42p

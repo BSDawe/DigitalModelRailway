@@ -35,7 +35,6 @@
 ],
 "states": "NJ PA",
 "drop": [
-"Delaware",
 "Portland",
 "Water Gap",
 "Stroudsburg",
@@ -44,9 +43,9 @@
 "Scranton"
 ],
 "pt": {
-"Manunka Chunk": [
--75.0465,
-40.857
+"Delaware": [
+-75.058008,
+40.882231
 ]
 }
 },
@@ -2462,12 +2461,16 @@
 "Huntington": [
 -73.4101,
 40.8527
+],
+"Woodhaven": [
+-73.8447,
+40.6893
 ]
 },
 "toward": {
-"Woodhaven": [
--73.875,
-40.7
+"Gibson": [
+-73.7047,
+40.6613
 ]
 }
 },
@@ -3046,5 +3049,13 @@
 15.9
 ]
 ]
+},
+"022p": {
+"tables": [
+"t022po",
+"t022pi"
+],
+"states": "NJ",
+"pt": {}
 }
 }

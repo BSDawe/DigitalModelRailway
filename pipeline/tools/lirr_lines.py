@@ -85,7 +85,8 @@ def add(base, inn, far, ny='', bk='', tb='x'):
         NUMX[base] += 1; B.append(dict(num=f'{base}{NUMX[base]}x', days=d, M=sh(p['M'][:i + 1], n, True), f=f, inn=False, base=base, name='', add=1))
 add('lmn', False, 'Ronkonkoma', 's 11.08a 11.40a 4.33p 7.29p y 9.36p', 's 10.58a 11.35a 4.33p 7.28p y 9.29p')
 add('lmn', True, 'Ronkonkoma', 's 8.09p 10.26p')
-add('loy', False, 'East Williston (Williston Park)', 'w 10.58a 12.29p y 5.27p 5.53p w 8.06p 10.55p', 'w 10.58a 12.28p y 5.26p w 8.18p 10.59p')
+# (Brooklyn 8.18 p.m. is printed, New York 8.06: 8.08 read, as the other pairs are a minute or two apart; Claude)
+add('loy', False, 'East Williston (Williston Park)', 'w 10.58a 12.29p y 5.27p 5.53p w 8.06p 10.55p', 'w 10.58a 12.28p y 5.26p w 8.08p 10.59p')
 add('loy', True, 'East Williston (Williston Park)', 'y 7.42a'); add('loy', True, 'East Williston (Williston Park)', 'w 11.49a y 2.47p 6.44p', 'n')
 add('lpj', False, 'Port Jefferson', 's 8.14a k 6.05p', 's 8.11a k 5.58p'); add('lpj', False, 'Northport', 'y 5.03p', 'y 4.56p')
 add('lmt', False, 'Patchogue', 's 11.17a 4.01p 6.14p', 's 11.22a 3.57p 6.06p')
@@ -185,6 +186,46 @@ for (inn, q, t), (F, D) in FE.items():
     left += 1; RUN.append(dict(num=f'f{left}x', days=rest, M=F, name='', bases=[b], tabs=()))
 RUN += [dict(x, days=set(x['days']), tabs=()) for x in X]
 ELB = {'lny', 'lbk', 'lhe', 'llb', 'lfr', 'lrk', 'lwh', 'lpw', 'lrp', 'lrb'}
+# ------------------------------------------------ the Rockaway loop, and trains printed twice (22 Dec 2026)
+# Table 252 prints the trains that go round the loop (out by Ozone Park, back by Valley Stream, or the other way) once outward and once inward, each half with a number of its own (1126 out, 1127 back) and the same
+# times 67th Street - Gibson. They are one train: the first number to Far Rockaway, the second from there, linked in lirr_build.py (LINKS).
+FR = station('lfr', 'Far Rockaway'); LINKS = []; EXTRA = []
+at = lambda r: {x['s']: x for x in r['M'] if x['a'] is not None}
+def same(x, y, tol):
+    A, C_ = at(x), at(y); o = [(s, A[s]['a']) for s in A if s in C_ and min((A[s]['a'] - C_[s]['a']) % 1440, (C_[s]['a'] - A[s]['a']) % 1440) <= tol]
+    if len(o) < 5: return []
+    o.sort(key=lambda p: p[1]); return [s for s, _ in o] if C_[o[0][0]]['a'] < C_[o[-1][0]]['a'] else []
+NY_ = {station('lny', 'New York (Penna. Station)'), station('lbk', 'Brooklyn (Flatbush Avenue)'), station('lny', JA)}
+loop = [r for r in RUN if {'lfr', 'lrk'} & set(r['bases'])]; cutx, cuty = {}, {}
+for i, x in enumerate(loop):
+    for y in loop:
+        if x is y or not x['days'] & y['days']: continue
+        kx, ky = list(at(x)), list(at(y))
+        o = same(x, y, 2 if 'x' in x['num'] + y['num'] else 0)
+        if len(o) < 7 or FR not in o or kx[-1] != o[-1] or ky[0] != o[0] or kx[0] == o[0] or ky[-1] == o[-1]: continue      # x ends and y begins inside the shared stretch
+        cutx.setdefault(id(x), (x, []))[1].append(y); cuty.setdefault(id(y), (y, []))[1].append(x)
+for x, ys in cutx.values():
+    cov = set().union(*(y['days'] for y in ys))
+    if not x['days'] <= cov: print('  loop: some days without the second half', x['num'], sorted(x['days'] - cov)); EXTRA.append(dict(x, days=x['days'] - cov)); x['days'] &= cov
+for y, xs in cuty.values():
+    cov = set().union(*(x['days'] for x in xs))
+    if not y['days'] <= cov: print('  loop: some days without the first half', y['num'], sorted(y['days'] - cov)); EXTRA.append(dict(y, days=y['days'] - cov)); y['days'] &= cov
+for x, ys in cutx.values():
+    i = [c['s'] for c in x['M']].index(FR); x['M'] = x['M'][:i + 1]; LINKS += [(x['num'], y['num']) for y in ys]
+for y, xs in cuty.values():
+    i = [c['s'] for c in y['M']].index(FR); M = [dict(c) for c in y['M'][i:]]; a = max((c['M'][-1]['a'] - M[0]['a'] + 720) % 1440 - 720 for c in xs)
+    if a > 0: M[0]['a'] = M[0]['d'] = M[0]['a'] + a                 # an estimated half a minute or two early
+    y['M'] = M
+RUN += EXTRA
+def trim(num, days, a=None, z=None, n=0):
+    """keep a train from station a, or to station z"""
+    r = [r for r in RUN if r['num'] == num and (days is None or r['days'] == days)]
+    assert len(r) == 1, (num, len(r)); r = r[0]; k = [c['s'] for c in r['M']]
+    r['M'] = r['M'][k.index(a) if a else 0:k.index(z) + 1 if z else None]
+trim('807', set(range(5)), z=station('lfr', 'Valley Stream'))                 # the Far Rockaway and Long Beach parts of one train join at Valley Stream
+trim('1421', None, a=station('lfr', 'Gibson'))                                # printed with 1119 at the same times to Gibson: one train there
+RUN = [r for r in RUN if r['num'] != 'lmt44x']; trim('lmt60x', None, a=station('lmt', JA))   # Sundays 2.39 and 10.37 p.m. from Babylon are the Patchogue trains of 2.01 and 9.59 (Claude)
+print(len(LINKS), 'loop trains joined at Far Rockaway')
 _far = {station('lmt', n) for n, m, *_ in PL['lmt'] if m > 38.3} | {station('loy', n) for n, m, *_ in PL['loy'] if m > 21.9}
 def motor(r):
     b = set(r['bases']) - ELB
@@ -194,10 +235,17 @@ if __name__ == '__main__':
         k = [x for x in r['M'] if x['a'] is not None]
         w = [(a['s'], b['s'], round(dist(a['s'], b['s']), 1), b['a'] - a['d']) for a, b in zip(k, k[1:]) if b['a'] < a['d'] or dist(a['s'], b['s']) > 2 and dist(a['s'], b['s']) / max((b['a'] - a['d']) / 60, .01) > 70]
         if w: print('  fast:', r['num'], sorted(r['days']), w[:3])
+    for b, R in PL.items():
+        if b[0] != 'l': continue
+        for i, x in enumerate(R):
+            for y in R[i + 1:]:
+                p, q = Q.STN.get((b, x[0])), Q.STN.get((b, y[0]))
+                if p and q and p != q: Q.PM.setdefault((p, q), abs(y[1] - x[1])); Q.PM.setdefault((q, p), abs(y[1] - x[1]))
+    for r in RUN: r['num'] = re.sub(r'(?<=\d)[a-w]$', '', r['num'])
     Q.motor = motor; Q.road = lambda r: 'lirr'
     c0 = Q.cell
     Q.cell = lambda x: re.sub(r'(?<![\d.])(?=\d)', '~', c0(x)) if x.get('e') and x['a'] is not None else c0(x)
     L = build_lines(RUN); S = write(L, pfx='lirr')
-    p = os.path.join(H, 'timetables_prr', 'specs_lirr.json'); json.dump(dict(lines=S, stations={s: dict(name=I['name'], p=I['p']) for s, I in INFO.items()}), open(p, 'w'), ensure_ascii=False, indent=0)
+    p = os.path.join(H, 'timetables_prr', 'specs_lirr.json'); json.dump(dict(lines=S, links=LINKS, stations={s: dict(name=I['name'], p=I['p']) for s, I in INFO.items()}), open(p, 'w'), ensure_ascii=False, indent=0)
     print(len(B), 'branch trains; through with', dict(thr), ';', left, 'feeders of their own;', len(RUN), 'trains;', sum(motor(r) for r in RUN), 'motor')
     for s, l in zip(S, L): print(f"  {s['key']} {s['n']:3d} runs {l['c'][-1]:6.1f} mi {len(l['s']):3d} st  {s['ends'][0]} - {s['ends'][1]}  {' '.join(s['src'])}")

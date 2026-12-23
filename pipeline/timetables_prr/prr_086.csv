@@ -1,4 +1,4 @@
-# Pennsylvania Railroad, Official Guide, May 1948: line 69 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+# Pennsylvania Railroad, Official Guide, May 1948: line 86 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=586 dir=down days="Mon,Sun" kind=passenger
 #train col=c1 num=585 dir=up days="Mon,Sun" kind=passenger
 #train col=c2 num=2372 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
@@ -15,4 +15,5 @@ mile,station,principal,tz,c0,c1,c2,c3
 35.0,"Milford, N.J.|PRR_MILFORD_NJ",0,E,f9.43a,4.48p,5.25p,5.44a
 41.8,"Riegelsville, Pa.|PRR_RIEGELSVILLE_PA",0,E,,f4.39p,f5.36p,
 50.5,"Phillipsburg, N.J.|PRR_PHILLIPSBURG_NJ",1,E,10.09a,4.25p,5.50p,5.19a
-64.5,"Belvidere, N.J.|PRR_BELVIDERE_NJ",1,E,f10.33a,4.02p,,
+64.5,"Belvidere, N.J.|PRR_BELVIDERE_NJ",0,E,f10.33a,4.02p,,
+69.5,"Delaware, N.J.|DLW_DELAWARE_N_J",1,E,f10.44a,f3.50p,,

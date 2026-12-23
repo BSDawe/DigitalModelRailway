@@ -1,0 +1,53 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=818 dir=down days="ex Sun" kind=motor
+#train col=c1 num=826 dir=down days="ex Sun" kind=motor
+#train col=c2 num=832 dir=down days="Sat" kind=motor
+#train col=c3 num=842 dir=down days="ex Sun" kind=motor
+#train col=c4 num=848 dir=down days="Sat" kind=motor
+#train col=c5 num=850 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c6 num=852 dir=down days="ex Sun" kind=motor
+#train col=c7 num=860 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c8 num=866 dir=down days="ex Sun" kind=motor
+#train col=c9 num=874 dir=down days="ex Sun" kind=motor
+#train col=c10 num=882 dir=down days="ex Sun" kind=motor
+#train col=c11 num=886 dir=down days="daily" kind=motor
+#train col=c12 num=890 dir=down days="ex Sun" kind=motor
+#train col=c13 num=894 dir=down days="ex Sun" kind=motor
+#train col=c14 num=4810 dir=down days="Sun" kind=motor
+#train col=c15 num=811 dir=up days="ex Sun" kind=motor
+#train col=c16 num=819 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c17 num=821 dir=up days="ex Sun" kind=motor
+#train col=c18 num=831 dir=up days="ex Sun" kind=motor
+#train col=c19 num=837 dir=up days="ex Sun" kind=motor
+#train col=c20 num=841 dir=up days="ex Sun" kind=motor
+#train col=c21 num=845 dir=up days="ex Sun" kind=motor
+#train col=c22 num=855 dir=up days="ex Sun" kind=motor
+#train col=c23 num=859 dir=up days="ex Sun" kind=motor
+#train col=c24 num=871 dir=up days="ex Sun" kind=motor
+#train col=c25 num=875 dir=up days="ex Sun" kind=motor
+#train col=c26 num=4819 dir=up days="Sun" kind=motor
+#train col=c27 num=4833 dir=up days="Sun" kind=motor
+#train col=llb2x num= dir=down days="Sun" kind=motor
+#train col=llb3x num= dir=down days="Sun" kind=motor
+#train col=llb4x num= dir=down days="Sun" kind=motor
+#train col=llb6x num= dir=down days="Sun" kind=motor
+#train col=llb7x num= dir=down days="Sun" kind=motor
+#train col=llb11x num= dir=up days="Sun" kind=motor
+#train col=llb12x num= dir=up days="Sun" kind=motor
+#train col=llb13x num= dir=up days="Sun" kind=motor
+#train col=llb14x num= dir=up days="Sun" kind=motor
+#train col=llb15x num= dir=up days="Sun" kind=motor
+#train col=c38 num=870 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c39 num=823 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c40 num=864 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,llb2x,llb3x,llb4x,llb6x,llb7x,llb11x,llb12x,llb13x,llb14x,llb15x,c38,c39,c40
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,9.56a,11.58a,12.47p,1.58p,2.47p,2.58p,3.27p,5.05p,5.32p,6.17p,7.56p,8.56p,9.58p,10.55p,8.31a,7.42a,8.18a,8.32a,9.33a,11.00a,12.00p,1.00p,3.00p,4.00p,7.09p,8.21p,11.49a,2.47p,10.22a,11.35a,12.44p,2.28p,5.45p,~7.19a,~1.12p,~3.39p,~6.25p,~7.56p,5.49p,8.44a,5.21p
+11.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,10.23a,12.23p,1.12p,2.23p,3.12p,3.23p,3.47p,5.25p,5.49p,6.40p,8.23p,9.23p,10.23p,11.20p,8.52a,7.21a,7.57a,8.09a,9.09a,10.39a,11.39a,12.39p,2.39p,3.39p,6.52p,7.52p,11.27a,2.24p,~10.46a,~11.59a,~1.08p,~2.52p,~6.08p,~6.55a,~12.49p,~3.18p,~5.56p,~7.27p,,,
+14.6,"Higbie Avenue, N.Y.|LIRR_HIGBIE_AVENUE_NY",0,E,,,,,,,,,,6.47p,,,10.31p,,,,,,,,,,,,,7.45p,11.23a,2.17p,,,,,~6.15p,,~12.42p,,~5.49p,~7.20p,6.13p,,
+15.1,"Laurelton, N.Y.|LIRR_LAURELTON_NY",0,E,,,,,,,,,,6.49p,,,10.33p,11.27p,,7.14a,7.48a,,,,,,,,,7.43p,11.21a,2.15p,~10.53a,~12.06p,~1.15p,~2.59p,~6.17p,,~12.40p,,~5.47p,~7.18p,6.16p,8.18a,
+16.0,"Rosedale, N.Y.|LIRR_ROSEDALE_NY",0,E,,,,,,,,5.33p,,6.51p,,,10.35p,11.29p,,,,,,,,,,3.32p,,7.41p,11.19a,2.13p,~10.55a,~12.08p,~1.17p,~3.01p,~6.19p,~6.42a,~12.38p,~3.11p,~5.45p,~7.16p,6.20p,,
+17.7,"Valley Stream, N.Y.|LIRR_VALLEY_STREAM_NY",0,E,10.32a,12.32p,1.21p,2.32p,3.21p,3.32p,,,5.59p,6.55p,8.32p,9.32p,10.38p,11.32p,9.02a,,,7.57a,,10.30a,11.30a,12.30p,2.30p,3.29p,6.43p,7.38p,,2.10p,~10.59a,~12.12p,~1.21p,~3.05p,~6.23p,~6.38a,~12.35p,~3.08p,~5.42p,~7.13p,6.24p,,5.48p
+19.5,"Lynbrook, N.Y.|LIRR_LYNBROOK_NY",0,E,10.35a,12.35p,1.24p,2.35p,3.24p,3.35p,3.59p,5.40p,6.05p,6.59p,8.35p,9.35p,10.41p,11.35p,9.05a,7.06a,7.39a,7.53a,8.55a,10.26a,11.26a,12.26p,2.26p,3.25p,6.39p,7.34p,11.12a,2.07p,~11.02a,~12.15p,~1.24p,~3.08p,~6.27p,~6.34a,~12.32p,~3.04p,~5.38p,~7.09p,6.28p,8.09a,5.52p
+20.5,"East Rockaway, N.Y.|LIRR_EAST_ROCKAWAY_NY",0,E,10.38a,12.38p,1.27p,2.38p,3.28p,3.38p,4.02p,5.43p,6.09p,7.03p,8.38p,9.38p,10.44p,11.39p,9.09a,7.02a,,7.47a,8.51a,10.22a,11.22a,12.22p,2.22p,3.21p,6.35p,7.30p,11.08a,2.04p,~11.06a,~12.19p,~1.28p,~3.12p,~6.31p,~6.30a,~12.29p,~3.00p,~5.34p,~7.05p,6.32p,,
+23.7,"Island Park, N.Y.|LIRR_ISLAND_PARK_NY",0,E,10.46a,12.46p,1.35p,2.46p,3.36p,3.46p,4.10p,5.50p,6.17p,7.11p,8.46p,9.46p,10.52p,11.47p,9.17a,6.54a,,7.38a,8.46a,10.14a,11.14a,12.14p,2.14p,3.13p,6.27p,7.22p,11.00a,1.56p,~11.14a,~12.27p,~1.36p,~3.20p,~6.39p,~6.23a,~12.21p,~2.52p,~5.26p,~6.57p,6.40p,,
+24.6,"Long Beach, N.Y.|LIRR_LONG_BEACH_NY",1,E,10.50a,12.50p,1.39p,2.50p,3.40p,3.50p,4.14p,5.54p,6.21p,7.17p,8.50p,9.50p,10.56p,11.52p,9.21a,6.50a,7.29a,7.33a,8.42a,10.10a,11.10a,12.10p,2.10p,3.09p,6.23p,7.18p,10.56a,1.52p,~11.18a,~12.31p,~1.40p,~3.24p,~6.45p,6.19a,12.17p,2.48p,5.22p,6.53p,6.44p,7.57a,6.02p

@@ -846,6 +846,18 @@
 "n": 2
 },
 {
+"key": "prr_086",
+"road": "prr",
+"ends": [
+"Trenton",
+"Delaware"
+],
+"src": [
+"024"
+],
+"n": 4
+},
+{
 "key": "prr_064",
 "road": "prr",
 "ends": [
@@ -904,18 +916,6 @@
 "069"
 ],
 "n": 76
-},
-{
-"key": "prr_069",
-"road": "prr",
-"ends": [
-"Trenton",
-"Belvidere"
-],
-"src": [
-"024"
-],
-"n": 4
 },
 {
 "key": "prr_070",
@@ -1085,6 +1085,18 @@
 "192v"
 ],
 "n": 2
+},
+{
+"key": "prr_085",
+"road": "prr",
+"ends": [
+"Princeton Junction",
+"Princeton"
+],
+"src": [
+"022p"
+],
+"n": 79
 },
 {
 "key": "prsl_001",
@@ -1625,15 +1637,22 @@
 "PRR_BELVIDERE_NJ": {
 "name": "Belvidere, N.J.",
 "p": [
--75.081495,
-40.82418
+-75.081198,
+40.824705
 ]
 },
 "PRR_MANUNKA_CHUNK_NJ": {
 "name": "Manunka Chunk, N.J.",
 "p": [
--75.050452,
-40.859068
+-75.049659,
+40.859882
+]
+},
+"DLW_DELAWARE_N_J": {
+"name": "Delaware, N.J.",
+"p": [
+-75.058007,
+40.882231
 ]
 },
 "PRR_NORTH_ELIZABETH_NJ": {
@@ -10496,6 +10515,13 @@
 "p": [
 -74.528503,
 39.392602
+]
+},
+"PRR_PRINCETON_NJ": {
+"name": "Princeton, N.J.",
+"p": [
+-74.659221,
+40.343056
 ]
 }
 }

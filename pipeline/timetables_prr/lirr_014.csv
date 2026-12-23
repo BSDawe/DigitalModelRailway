@@ -1,0 +1,198 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=pw1x num= dir=down days="ex Sun" kind=motor
+#train col=pw2x num= dir=down days="ex Sun" kind=motor
+#train col=pw3x num= dir=down days="ex Sun" kind=motor
+#train col=pw4x num= dir=down days="ex Sun" kind=motor
+#train col=pw5x num= dir=down days="ex Sun" kind=motor
+#train col=pw6x num= dir=down days="ex Sun" kind=motor
+#train col=pw7x num= dir=down days="ex Sun" kind=motor
+#train col=pw8x num= dir=down days="ex Sun" kind=motor
+#train col=pw9x num= dir=down days="ex Sun" kind=motor
+#train col=pw10x num= dir=down days="ex Sun" kind=motor
+#train col=pw11x num= dir=down days="ex Sun" kind=motor
+#train col=pw12x num= dir=down days="ex Sun" kind=motor
+#train col=pw13x num= dir=down days="ex Sun" kind=motor
+#train col=pw14x num= dir=down days="ex Sun" kind=motor
+#train col=pw15x num= dir=down days="ex Sun" kind=motor
+#train col=pw16x num= dir=down days="ex Sun" kind=motor
+#train col=pw17x num= dir=down days="ex Sun" kind=motor
+#train col=pw18x num= dir=down days="ex Sun" kind=motor
+#train col=pw19x num= dir=down days="ex Sun" kind=motor
+#train col=pw20x num= dir=down days="ex Sun" kind=motor
+#train col=pw21x num= dir=down days="ex Sun" kind=motor
+#train col=pw22x num= dir=down days="ex Sun" kind=motor
+#train col=pw23x num= dir=down days="ex Sun" kind=motor
+#train col=pw24x num= dir=down days="ex Sun" kind=motor
+#train col=pw25x num= dir=down days="ex Sun" kind=motor
+#train col=pw26x num= dir=down days="ex Sun" kind=motor
+#train col=pw27x num= dir=down days="ex Sun" kind=motor
+#train col=pw28x num= dir=down days="ex Sun" kind=motor
+#train col=pw29x num= dir=down days="ex Sun" kind=motor
+#train col=pw30x num= dir=down days="ex Sun" kind=motor
+#train col=pw31x num= dir=down days="ex Sun" kind=motor
+#train col=pw32x num= dir=down days="ex Sun" kind=motor
+#train col=pw33x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw34x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw35x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw36x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw37x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw38x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw39x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw40x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw41x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw42x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw43x num= dir=down days="Sat" kind=motor
+#train col=pw44x num= dir=down days="Sat" kind=motor
+#train col=pw45x num= dir=down days="Sat" kind=motor
+#train col=pw46x num= dir=down days="Sat" kind=motor
+#train col=pw47x num= dir=down days="Sat" kind=motor
+#train col=pw48x num= dir=down days="Sat" kind=motor
+#train col=pw55x num= dir=down days="Sun" kind=motor
+#train col=pw56x num= dir=down days="Sun" kind=motor
+#train col=pw57x num= dir=down days="Sun" kind=motor
+#train col=pw58x num= dir=down days="Sun" kind=motor
+#train col=pw59x num= dir=down days="Sun" kind=motor
+#train col=pw60x num= dir=down days="Sun" kind=motor
+#train col=pw61x num= dir=down days="Sun" kind=motor
+#train col=pw62x num= dir=down days="Sun" kind=motor
+#train col=pw63x num= dir=down days="Sun" kind=motor
+#train col=pw64x num= dir=down days="Sun" kind=motor
+#train col=pw65x num= dir=down days="Sun" kind=motor
+#train col=pw66x num= dir=down days="Sun" kind=motor
+#train col=pw67x num= dir=down days="Sun" kind=motor
+#train col=pw68x num= dir=down days="Sun" kind=motor
+#train col=pw69x num= dir=down days="Sun" kind=motor
+#train col=pw70x num= dir=down days="Sun" kind=motor
+#train col=pw71x num= dir=down days="Sun" kind=motor
+#train col=pw72x num= dir=down days="Sun" kind=motor
+#train col=pw73x num= dir=down days="Sun" kind=motor
+#train col=pw74x num= dir=down days="Sun" kind=motor
+#train col=pw75x num= dir=down days="Sun" kind=motor
+#train col=pw76x num= dir=down days="Sun" kind=motor
+#train col=pw77x num= dir=down days="Sun" kind=motor
+#train col=pw78x num= dir=down days="Sun" kind=motor
+#train col=pw79x num= dir=down days="Sun" kind=motor
+#train col=pw80x num= dir=down days="Sun" kind=motor
+#train col=pw81x num= dir=down days="Sun" kind=motor
+#train col=pw82x num= dir=down days="Sun" kind=motor
+#train col=pw83x num= dir=down days="Sun" kind=motor
+#train col=pw84x num= dir=down days="Sun" kind=motor
+#train col=pw85x num= dir=down days="Sun" kind=motor
+#train col=pw86x num= dir=down days="Sun" kind=motor
+#train col=pw87x num= dir=down days="Sun" kind=motor
+#train col=pw88x num= dir=down days="Sun" kind=motor
+#train col=pw89x num= dir=up days="ex Sun" kind=motor
+#train col=pw90x num= dir=up days="ex Sun" kind=motor
+#train col=pw91x num= dir=up days="ex Sun" kind=motor
+#train col=pw92x num= dir=up days="ex Sun" kind=motor
+#train col=pw93x num= dir=up days="ex Sun" kind=motor
+#train col=pw94x num= dir=up days="ex Sun" kind=motor
+#train col=pw95x num= dir=up days="ex Sun" kind=motor
+#train col=pw96x num= dir=up days="ex Sun" kind=motor
+#train col=pw97x num= dir=up days="ex Sun" kind=motor
+#train col=pw98x num= dir=up days="ex Sun" kind=motor
+#train col=pw99x num= dir=up days="ex Sun" kind=motor
+#train col=pw100x num= dir=up days="ex Sun" kind=motor
+#train col=pw101x num= dir=up days="ex Sun" kind=motor
+#train col=pw102x num= dir=up days="ex Sun" kind=motor
+#train col=pw103x num= dir=up days="ex Sun" kind=motor
+#train col=pw104x num= dir=up days="ex Sun" kind=motor
+#train col=pw105x num= dir=up days="ex Sun" kind=motor
+#train col=pw106x num= dir=up days="ex Sun" kind=motor
+#train col=pw107x num= dir=up days="ex Sun" kind=motor
+#train col=pw108x num= dir=up days="ex Sun" kind=motor
+#train col=pw109x num= dir=up days="ex Sun" kind=motor
+#train col=pw110x num= dir=up days="ex Sun" kind=motor
+#train col=pw111x num= dir=up days="ex Sun" kind=motor
+#train col=pw112x num= dir=up days="ex Sun" kind=motor
+#train col=pw113x num= dir=up days="ex Sun" kind=motor
+#train col=pw114x num= dir=up days="ex Sun" kind=motor
+#train col=pw115x num= dir=up days="ex Sun" kind=motor
+#train col=pw116x num= dir=up days="ex Sun" kind=motor
+#train col=pw117x num= dir=up days="ex Sun" kind=motor
+#train col=pw118x num= dir=up days="ex Sun" kind=motor
+#train col=pw119x num= dir=up days="ex Sun" kind=motor
+#train col=pw120x num= dir=up days="ex Sun" kind=motor
+#train col=pw121x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw122x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw123x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw124x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw125x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw126x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw127x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw128x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw129x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw130x num= dir=up days="Sat" kind=motor
+#train col=pw131x num= dir=up days="Sat" kind=motor
+#train col=pw132x num= dir=up days="Sat" kind=motor
+#train col=pw133x num= dir=up days="Sat" kind=motor
+#train col=pw134x num= dir=up days="Sat" kind=motor
+#train col=pw135x num= dir=up days="Sat" kind=motor
+#train col=pw136x num= dir=up days="Sat" kind=motor
+#train col=pw137x num= dir=up days="Sat" kind=motor
+#train col=pw147x num= dir=up days="Sun" kind=motor
+#train col=pw148x num= dir=up days="Sun" kind=motor
+#train col=pw149x num= dir=up days="Sun" kind=motor
+#train col=pw150x num= dir=up days="Sun" kind=motor
+#train col=pw151x num= dir=up days="Sun" kind=motor
+#train col=pw152x num= dir=up days="Sun" kind=motor
+#train col=pw153x num= dir=up days="Sun" kind=motor
+#train col=pw154x num= dir=up days="Sun" kind=motor
+#train col=pw155x num= dir=up days="Sun" kind=motor
+#train col=pw156x num= dir=up days="Sun" kind=motor
+#train col=pw157x num= dir=up days="Sun" kind=motor
+#train col=pw158x num= dir=up days="Sun" kind=motor
+#train col=pw159x num= dir=up days="Sun" kind=motor
+#train col=pw160x num= dir=up days="Sun" kind=motor
+#train col=pw161x num= dir=up days="Sun" kind=motor
+#train col=pw162x num= dir=up days="Sun" kind=motor
+#train col=pw163x num= dir=up days="Sun" kind=motor
+#train col=pw164x num= dir=up days="Sun" kind=motor
+#train col=pw165x num= dir=up days="Sun" kind=motor
+#train col=pw166x num= dir=up days="Sun" kind=motor
+#train col=pw167x num= dir=up days="Sun" kind=motor
+#train col=pw168x num= dir=up days="Sun" kind=motor
+#train col=pw169x num= dir=up days="Sun" kind=motor
+#train col=pw170x num= dir=up days="Sun" kind=motor
+#train col=pw171x num= dir=up days="Sun" kind=motor
+#train col=pw172x num= dir=up days="Sun" kind=motor
+#train col=pw173x num= dir=up days="Sun" kind=motor
+#train col=pw174x num= dir=up days="Sun" kind=motor
+#train col=pw175x num= dir=up days="Sun" kind=motor
+#train col=pw176x num= dir=up days="Sun" kind=motor
+#train col=pw177x num= dir=up days="Sun" kind=motor
+#train col=pw178x num= dir=up days="Sun" kind=motor
+#train col=pw179x num= dir=up days="Sun" kind=motor
+#train col=pw180x num= dir=up days="Sun" kind=motor
+#train col=pw49x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw50x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw51x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw52x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw53x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw54x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw138x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw139x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw140x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw141x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw142x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw143x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw144x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw145x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=pw146x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+mile,station,principal,tz,pw1x,pw2x,pw3x,pw4x,pw5x,pw6x,pw7x,pw8x,pw9x,pw10x,pw11x,pw12x,pw13x,pw14x,pw15x,pw16x,pw17x,pw18x,pw19x,pw20x,pw21x,pw22x,pw23x,pw24x,pw25x,pw26x,pw27x,pw28x,pw29x,pw30x,pw31x,pw32x,pw33x,pw34x,pw35x,pw36x,pw37x,pw38x,pw39x,pw40x,pw41x,pw42x,pw43x,pw44x,pw45x,pw46x,pw47x,pw48x,pw55x,pw56x,pw57x,pw58x,pw59x,pw60x,pw61x,pw62x,pw63x,pw64x,pw65x,pw66x,pw67x,pw68x,pw69x,pw70x,pw71x,pw72x,pw73x,pw74x,pw75x,pw76x,pw77x,pw78x,pw79x,pw80x,pw81x,pw82x,pw83x,pw84x,pw85x,pw86x,pw87x,pw88x,pw89x,pw90x,pw91x,pw92x,pw93x,pw94x,pw95x,pw96x,pw97x,pw98x,pw99x,pw100x,pw101x,pw102x,pw103x,pw104x,pw105x,pw106x,pw107x,pw108x,pw109x,pw110x,pw111x,pw112x,pw113x,pw114x,pw115x,pw116x,pw117x,pw118x,pw119x,pw120x,pw121x,pw122x,pw123x,pw124x,pw125x,pw126x,pw127x,pw128x,pw129x,pw130x,pw131x,pw132x,pw133x,pw134x,pw135x,pw136x,pw137x,pw147x,pw148x,pw149x,pw150x,pw151x,pw152x,pw153x,pw154x,pw155x,pw156x,pw157x,pw158x,pw159x,pw160x,pw161x,pw162x,pw163x,pw164x,pw165x,pw166x,pw167x,pw168x,pw169x,pw170x,pw171x,pw172x,pw173x,pw174x,pw175x,pw176x,pw177x,pw178x,pw179x,pw180x,pw49x,pw50x,pw51x,pw52x,pw53x,pw54x,pw138x,pw139x,pw140x,pw141x,pw142x,pw143x,pw144x,pw145x,pw146x
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,12.12a,12.45a,1.42a,3.12a,5.45a,7.47a,8.37a,9.12a,9.42a,10.12a,10.42a,11.12a,11.42a,12.12p,12.42p,1.12p,1.42p,2.12p,2.42p,3.12p,3.42p,6.42p,7.12p,7.42p,8.12p,8.42p,9.12p,9.42p,10.12p,10.42p,11.12p,11.42p,6.48a,4.28p,4.55p,5.11p,5.19p,5.25p,5.37p,5.39p,5.55p,6.21p,6.59a,4.12p,4.42p,5.12p,5.42p,6.12p,12.12a,12.45a,1.42a,3.12a,6.45a,8.12a,9.12a,10.12a,11.12a,11.42a,12.12p,12.42p,1.12p,1.42p,2.12p,2.42p,3.12p,3.42p,4.12p,4.42p,5.12p,5.42p,6.12p,6.42p,7.12p,7.42p,8.12p,8.42p,9.12p,9.42p,10.12p,10.42p,11.12p,11.42p,~12.46a,~1.54a,~2.46a,~5.09a,~5.44a,~6.44a,~7.14a,~7.43a,~8.56a,~10.16a,~10.46a,~11.16a,~11.46a,~12.16p,~12.46p,~1.16p,~1.46p,~2.16p,~2.46p,~3.16p,~3.46p,~4.16p,~4.46p,~8.16p,~8.46p,~9.16p,~9.46p,~10.16p,~10.46p,~11.16p,~11.46p,~12.16a,~7.58a,~8.21a,~8.41a,~8.48a,~9.23a,~9.44a,~5.19p,~6.01p,~7.24p,~8.10a,~8.34a,~9.20a,~9.46a,~5.16p,~6.16p,~6.46p,~7.16p,~12.46a,~1.54a,~2.46a,~6.44a,~7.43a,~8.46a,~9.46a,~10.46a,~11.46a,~12.16p,~12.46p,~1.16p,~1.46p,~2.16p,~2.46p,~3.16p,~3.46p,~4.16p,~4.46p,~5.16p,~5.46p,~6.16p,~6.46p,~7.16p,~7.46p,~8.16p,~8.46p,~9.16p,~9.46p,~10.16p,~10.46p,~11.16p,~11.46p,~12.16a,7.18a,8.07a,4.09p,4.32p,5.59p,6.03p,~8.10a,~8.27a,~8.35a,~9.05a,~9.29a,~9.49a,~6.30p,~7.15p,~7.45p
+5.1,"Woodside, N.Y.|LIRR_WOODSIDE_NY",0,E,~12.23a,~12.56a,~1.53a,~3.23a,~5.56a,~7.58a,~8.48a,~9.23a,~9.53a,~10.23a,~10.53a,~11.23a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~6.53p,~7.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~6.59a,~4.39p,~5.06p,~5.22p,~5.30p,~5.36p,~5.48p,~5.50p,~6.06p,~6.32p,~7.10a,~4.23p,~4.53p,~5.23p,~5.53p,~6.23p,~12.23a,~12.56a,~1.53a,~3.23a,~6.56a,~8.23a,~9.23a,~10.23a,~11.23a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~4.23p,~4.53p,~5.23p,~5.53p,~6.23p,~6.53p,~7.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~12.35a,~1.43a,~2.35a,~4.58a,~5.33a,~6.33a,~7.03a,~7.32a,~8.45a,~10.05a,~10.35a,~11.05a,~11.35a,~12.05p,~12.35p,~1.05p,~1.35p,~2.05p,~2.35p,~3.05p,~3.35p,~4.05p,~4.35p,~8.05p,~8.35p,~9.05p,~9.35p,~10.05p,~10.35p,~11.05p,~11.35p,~12.05a,~7.47a,~8.10a,~8.30a,~8.37a,~9.12a,~9.33a,~5.08p,~5.50p,~7.13p,~7.59a,~8.23a,~9.09a,~9.35a,~5.05p,~6.05p,~6.35p,~7.05p,~12.35a,~1.43a,~2.35a,~6.33a,~7.32a,~8.35a,~9.35a,~10.35a,~11.35a,~12.05p,~12.35p,~1.05p,~1.35p,~2.05p,~2.35p,~3.05p,~3.35p,~4.05p,~4.35p,~5.05p,~5.35p,~6.05p,~6.35p,~7.05p,~7.35p,~8.05p,~8.35p,~9.05p,~9.35p,~10.05p,~10.35p,~11.05p,~11.35p,~12.05a,~7.29a,~8.18a,~4.20p,~4.43p,~6.10p,~6.14p,~7.59a,~8.16a,~8.24a,~8.54a,~9.18a,~9.38a,~6.19p,~7.04p,~7.34p
+6.6,"Elmhurst, N.Y.|LIRR_ELMHURST_NY",0,E,~12.27a,~1.00a,~1.57a,~3.27a,~6.00a,~8.02a,~8.52a,~9.27a,~9.57a,~10.27a,~10.57a,~11.27a,~11.57a,~12.27p,~12.57p,~1.27p,~1.57p,~2.27p,~2.57p,~3.27p,~3.57p,~6.57p,~7.27p,~7.57p,~8.27p,~8.57p,~9.27p,~9.57p,~10.27p,~10.57p,~11.27p,~11.57p,~7.03a,~4.43p,~5.10p,~5.26p,~5.34p,~5.40p,~5.52p,~5.54p,~6.10p,~6.36p,~7.14a,~4.27p,~4.57p,~5.27p,~5.57p,~6.27p,~12.27a,~1.00a,~1.57a,~3.27a,~7.00a,~8.27a,~9.27a,~10.27a,~11.27a,~11.57a,~12.27p,~12.57p,~1.27p,~1.57p,~2.27p,~2.57p,~3.27p,~3.57p,~4.27p,~4.57p,~5.27p,~5.57p,~6.27p,~6.57p,~7.27p,~7.57p,~8.27p,~8.57p,~9.27p,~9.57p,~10.27p,~10.57p,~11.27p,~11.57p,~12.32a,~1.40a,~2.32a,~4.55a,~5.30a,~6.30a,~7.00a,~7.29a,~8.42a,~10.02a,~10.32a,~11.02a,~11.32a,~12.02p,~12.32p,~1.02p,~1.32p,~2.02p,~2.32p,~3.02p,~3.32p,~4.02p,~4.32p,~8.02p,~8.32p,~9.02p,~9.32p,~10.02p,~10.32p,~11.02p,~11.32p,~12.02a,~7.44a,~8.07a,~8.27a,~8.34a,~9.09a,~9.30a,~5.05p,~5.47p,~7.10p,~7.56a,~8.20a,~9.06a,~9.32a,~5.02p,~6.02p,~6.32p,~7.02p,~12.32a,~1.40a,~2.32a,~6.30a,~7.29a,~8.32a,~9.32a,~10.32a,~11.32a,~12.02p,~12.32p,~1.02p,~1.32p,~2.02p,~2.32p,~3.02p,~3.32p,~4.02p,~4.32p,~5.02p,~5.32p,~6.02p,~6.32p,~7.02p,~7.32p,~8.02p,~8.32p,~9.02p,~9.32p,~10.02p,~10.32p,~11.02p,~11.32p,~12.02a,~7.33a,~8.22a,~4.24p,~4.47p,~6.14p,~6.18p,~7.55a,~8.12a,~8.20a,~8.50a,~9.14a,~9.34a,~6.15p,~7.00p,~7.30p
+7.4,"Corona, N.Y.|LIRR_CORONA_NY",0,E,~12.28a,~1.01a,~1.58a,~3.28a,~6.01a,~8.03a,~8.53a,~9.28a,~9.58a,~10.28a,~10.58a,~11.28a,~11.58a,~12.28p,~12.58p,~1.28p,~1.58p,~2.28p,~2.58p,~3.28p,~3.58p,~6.58p,~7.28p,~7.58p,~8.28p,~8.58p,~9.28p,~9.58p,~10.28p,~10.58p,~11.28p,~11.58p,~7.04a,~4.44p,~5.11p,~5.27p,~5.35p,~5.41p,~5.53p,~5.55p,~6.11p,~6.37p,~7.15a,~4.28p,~4.58p,~5.28p,~5.58p,~6.28p,~12.28a,~1.01a,~1.58a,~3.28a,~7.01a,~8.28a,~9.28a,~10.28a,~11.28a,~11.58a,~12.28p,~12.58p,~1.28p,~1.58p,~2.28p,~2.58p,~3.28p,~3.58p,~4.28p,~4.58p,~5.28p,~5.58p,~6.28p,~6.58p,~7.28p,~7.58p,~8.28p,~8.58p,~9.28p,~9.58p,~10.28p,~10.58p,~11.28p,~11.58p,~12.30a,~1.38a,~2.30a,~4.53a,~5.28a,~6.28a,~6.58a,~7.27a,~8.40a,~10.00a,~10.30a,~11.00a,~11.30a,~12.00p,~12.30p,~1.00p,~1.30p,~2.00p,~2.30p,~3.00p,~3.30p,~4.00p,~4.30p,~8.00p,~8.30p,~9.00p,~9.30p,~10.00p,~10.30p,~11.00p,~11.30p,~12.00a,~7.42a,~8.05a,~8.25a,~8.32a,~9.07a,~9.28a,~5.03p,~5.45p,~7.08p,~7.54a,~8.18a,~9.04a,~9.30a,~5.00p,~6.00p,~6.30p,~7.00p,~12.30a,~1.38a,~2.30a,~6.28a,~7.27a,~8.30a,~9.30a,~10.30a,~11.30a,~12.00p,~12.30p,~1.00p,~1.30p,~2.00p,~2.30p,~3.00p,~3.30p,~4.00p,~4.30p,~5.00p,~5.30p,~6.00p,~6.30p,~7.00p,~7.30p,~8.00p,~8.30p,~9.00p,~9.30p,~10.00p,~10.30p,~11.00p,~11.30p,~12.00a,~7.34a,~8.23a,~4.25p,~4.48p,~6.15p,~6.19p,~7.53a,~8.10a,~8.18a,~8.48a,~9.12a,~9.32a,~6.13p,~6.58p,~7.28p
+8.7,"United Nations, N.Y.|LIRR_UNITED_NATIONS_NY",0,E,~12.31a,~1.04a,~2.01a,~3.31a,~6.04a,~8.06a,~8.56a,~9.31a,~10.01a,~10.31a,~11.01a,~11.31a,~12.01p,~12.31p,~1.01p,~1.31p,~2.01p,~2.31p,~3.01p,~3.31p,~4.01p,~7.01p,~7.31p,~8.01p,~8.31p,~9.01p,~9.31p,~10.01p,~10.31p,~11.01p,~11.31p,~12.01a,~7.07a,~4.47p,~5.14p,~5.30p,~5.38p,~5.44p,~5.56p,~5.58p,~6.14p,~6.40p,~7.18a,~4.31p,~5.01p,~5.31p,~6.01p,~6.31p,~12.31a,~1.04a,~2.01a,~3.31a,~7.04a,~8.31a,~9.31a,~10.31a,~11.31a,~12.01p,~12.31p,~1.01p,~1.31p,~2.01p,~2.31p,~3.01p,~3.31p,~4.01p,~4.31p,~5.01p,~5.31p,~6.01p,~6.31p,~7.01p,~7.31p,~8.01p,~8.31p,~9.01p,~9.31p,~10.01p,~10.31p,~11.01p,~11.31p,~12.01a,~12.27a,~1.35a,~2.27a,~4.50a,~5.25a,~6.25a,~6.55a,~7.24a,~8.37a,~9.57a,~10.27a,~10.57a,~11.27a,~11.57a,~12.27p,~12.57p,~1.27p,~1.57p,~2.27p,~2.57p,~3.27p,~3.57p,~4.27p,~7.57p,~8.27p,~8.57p,~9.27p,~9.57p,~10.27p,~10.57p,~11.27p,~11.57p,~7.39a,~8.02a,~8.22a,~8.29a,~9.04a,~9.25a,~5.00p,~5.42p,~7.05p,~7.51a,~8.15a,~9.01a,~9.27a,~4.57p,~5.57p,~6.27p,~6.57p,~12.27a,~1.35a,~2.27a,~6.25a,~7.24a,~8.27a,~9.27a,~10.27a,~11.27a,~11.57a,~12.27p,~12.57p,~1.27p,~1.57p,~2.27p,~2.57p,~3.27p,~3.57p,~4.27p,~4.57p,~5.27p,~5.57p,~6.27p,~6.57p,~7.27p,~7.57p,~8.27p,~8.57p,~9.27p,~9.57p,~10.27p,~10.57p,~11.27p,~11.57p,~7.37a,~8.26a,~4.28p,~4.51p,~6.18p,~6.22p,~7.51a,~8.08a,~8.16a,~8.46a,~9.10a,~9.30a,~6.11p,~6.56p,~7.26p
+9.5,"Flushing (Main Street), N.Y.|LIRR_FLUSHING_MAIN_STREET_NY",0,E,~12.33a,~1.06a,~2.03a,~3.33a,~6.06a,~8.08a,~8.58a,~9.33a,~10.03a,~10.33a,~11.03a,~11.33a,~12.03p,~12.33p,~1.03p,~1.33p,~2.03p,~2.33p,~3.03p,~3.33p,~4.03p,~7.03p,~7.33p,~8.03p,~8.33p,~9.03p,~9.33p,~10.03p,~10.33p,~11.03p,~11.33p,~12.03a,~7.09a,~4.49p,~5.16p,~5.32p,~5.40p,~5.46p,~5.58p,~6.00p,~6.16p,~6.42p,~7.20a,~4.33p,~5.03p,~5.33p,~6.03p,~6.33p,~12.33a,~1.06a,~2.03a,~3.33a,~7.06a,~8.33a,~9.33a,~10.33a,~11.33a,~12.03p,~12.33p,~1.03p,~1.33p,~2.03p,~2.33p,~3.03p,~3.33p,~4.03p,~4.33p,~5.03p,~5.33p,~6.03p,~6.33p,~7.03p,~7.33p,~8.03p,~8.33p,~9.03p,~9.33p,~10.03p,~10.33p,~11.03p,~11.33p,~12.03a,~12.25a,~1.33a,~2.25a,~4.48a,~5.23a,~6.23a,~6.53a,~7.22a,~8.35a,~9.55a,~10.25a,~10.55a,~11.25a,~11.55a,~12.25p,~12.55p,~1.25p,~1.55p,~2.25p,~2.55p,~3.25p,~3.55p,~4.25p,~7.55p,~8.25p,~8.55p,~9.25p,~9.55p,~10.25p,~10.55p,~11.25p,~11.55p,~7.37a,~8.00a,~8.20a,~8.27a,~9.02a,~9.23a,~4.58p,~5.40p,~7.03p,~7.49a,~8.13a,~8.59a,~9.25a,~4.55p,~5.55p,~6.25p,~6.55p,~12.25a,~1.33a,~2.25a,~6.23a,~7.22a,~8.25a,~9.25a,~10.25a,~11.25a,~11.55a,~12.25p,~12.55p,~1.25p,~1.55p,~2.25p,~2.55p,~3.25p,~3.55p,~4.25p,~4.55p,~5.25p,~5.55p,~6.25p,~6.55p,~7.25p,~7.55p,~8.25p,~8.55p,~9.25p,~9.55p,~10.25p,~10.55p,~11.25p,~11.55p,~7.39a,~8.28a,~4.30p,~4.53p,~6.20p,~6.24p,~7.49a,~8.06a,~8.14a,~8.44a,~9.08a,~9.28a,~6.09p,~6.54p,~7.24p
+10.3,"Murray Hill, N.Y.|LIRR_MURRAY_HILL_NY",0,E,~12.35a,~1.08a,~2.05a,~3.35a,~6.08a,~8.10a,~9.00a,~9.35a,~10.05a,~10.35a,~11.05a,~11.35a,~12.05p,~12.35p,~1.05p,~1.35p,~2.05p,~2.35p,~3.05p,~3.35p,~4.05p,~7.05p,~7.35p,~8.05p,~8.35p,~9.05p,~9.35p,~10.05p,~10.35p,~11.05p,~11.35p,~12.05a,~7.11a,~4.51p,~5.18p,~5.34p,~5.42p,~5.48p,~6.00p,~6.02p,~6.18p,~6.44p,~7.22a,~4.35p,~5.05p,~5.35p,~6.05p,~6.35p,~12.35a,~1.08a,~2.05a,~3.35a,~7.08a,~8.35a,~9.35a,~10.35a,~11.35a,~12.05p,~12.35p,~1.05p,~1.35p,~2.05p,~2.35p,~3.05p,~3.35p,~4.05p,~4.35p,~5.05p,~5.35p,~6.05p,~6.35p,~7.05p,~7.35p,~8.05p,~8.35p,~9.05p,~9.35p,~10.05p,~10.35p,~11.05p,~11.35p,~12.05a,~12.23a,~1.31a,~2.23a,~4.46a,~5.21a,~6.21a,~6.51a,~7.20a,~8.33a,~9.53a,~10.23a,~10.53a,~11.23a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~4.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~7.35a,~7.58a,~8.18a,~8.25a,~9.00a,~9.21a,~4.56p,~5.38p,~7.01p,~7.47a,~8.11a,~8.57a,~9.23a,~4.53p,~5.53p,~6.23p,~6.53p,~12.23a,~1.31a,~2.23a,~6.21a,~7.20a,~8.23a,~9.23a,~10.23a,~11.23a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~4.23p,~4.53p,~5.23p,~5.53p,~6.23p,~6.53p,~7.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~7.41a,~8.30a,~4.32p,~4.55p,~6.22p,~6.26p,~7.47a,~8.04a,~8.12a,~8.42a,~9.06a,~9.26a,~6.07p,~6.52p,~7.22p
+11.0,"Broadway, N.Y.|LIRR_BROADWAY_NY",0,E,~12.36a,~1.09a,~2.06a,~3.36a,~6.09a,~8.11a,~9.01a,~9.36a,~10.06a,~10.36a,~11.06a,~11.36a,~12.06p,~12.36p,~1.06p,~1.36p,~2.06p,~2.36p,~3.06p,~3.36p,~4.06p,~7.06p,~7.36p,~8.06p,~8.36p,~9.06p,~9.36p,~10.06p,~10.36p,~11.06p,~11.36p,~12.06a,~7.12a,~4.52p,~5.19p,~5.35p,~5.43p,~5.49p,~6.01p,~6.03p,~6.19p,~6.45p,~7.23a,~4.36p,~5.06p,~5.36p,~6.06p,~6.36p,~12.36a,~1.09a,~2.06a,~3.36a,~7.09a,~8.36a,~9.36a,~10.36a,~11.36a,~12.06p,~12.36p,~1.06p,~1.36p,~2.06p,~2.36p,~3.06p,~3.36p,~4.06p,~4.36p,~5.06p,~5.36p,~6.06p,~6.36p,~7.06p,~7.36p,~8.06p,~8.36p,~9.06p,~9.36p,~10.06p,~10.36p,~11.06p,~11.36p,~12.06a,~12.22a,~1.30a,~2.22a,~4.45a,~5.20a,~6.20a,~6.50a,~7.19a,~8.32a,~9.52a,~10.22a,~10.52a,~11.22a,~11.52a,~12.22p,~12.52p,~1.22p,~1.52p,~2.22p,~2.52p,~3.22p,~3.52p,~4.22p,~7.52p,~8.22p,~8.52p,~9.22p,~9.52p,~10.22p,~10.52p,~11.22p,~11.52p,~7.34a,~7.57a,~8.17a,~8.24a,~8.59a,~9.20a,~4.55p,~5.37p,~7.00p,~7.46a,~8.10a,~8.56a,~9.22a,~4.52p,~5.52p,~6.22p,~6.52p,~12.22a,~1.30a,~2.22a,~6.20a,~7.19a,~8.22a,~9.22a,~10.22a,~11.22a,~11.52a,~12.22p,~12.52p,~1.22p,~1.52p,~2.22p,~2.52p,~3.22p,~3.52p,~4.22p,~4.52p,~5.22p,~5.52p,~6.22p,~6.52p,~7.22p,~7.52p,~8.22p,~8.52p,~9.22p,~9.52p,~10.22p,~10.52p,~11.22p,~11.52p,~7.42a,~8.31a,~4.33p,~4.56p,~6.23p,~6.27p,~7.45a,~8.02a,~8.10a,~8.40a,~9.04a,~9.24a,~6.05p,~6.50p,~7.20p
+11.7,"Auburndale, N.Y.|LIRR_AUBURNDALE_NY",0,E,~12.38a,~1.11a,~2.08a,~3.38a,~6.11a,~8.13a,~9.03a,~9.38a,~10.08a,~10.38a,~11.08a,~11.38a,~12.08p,~12.38p,~1.08p,~1.38p,~2.08p,~2.38p,~3.08p,~3.38p,~4.08p,~7.08p,~7.38p,~8.08p,~8.38p,~9.08p,~9.38p,~10.08p,~10.38p,~11.08p,~11.38p,~12.08a,~7.14a,~4.54p,~5.21p,~5.37p,~5.45p,~5.51p,~6.03p,~6.05p,~6.21p,~6.47p,~7.25a,~4.38p,~5.08p,~5.38p,~6.08p,~6.38p,~12.38a,~1.11a,~2.08a,~3.38a,~7.11a,~8.38a,~9.38a,~10.38a,~11.38a,~12.08p,~12.38p,~1.08p,~1.38p,~2.08p,~2.38p,~3.08p,~3.38p,~4.08p,~4.38p,~5.08p,~5.38p,~6.08p,~6.38p,~7.08p,~7.38p,~8.08p,~8.38p,~9.08p,~9.38p,~10.08p,~10.38p,~11.08p,~11.38p,~12.08a,~12.20a,~1.28a,~2.20a,~4.43a,~5.18a,~6.18a,~6.48a,~7.17a,~8.30a,~9.50a,~10.20a,~10.50a,~11.20a,~11.50a,~12.20p,~12.50p,~1.20p,~1.50p,~2.20p,~2.50p,~3.20p,~3.50p,~4.20p,~7.50p,~8.20p,~8.50p,~9.20p,~9.50p,~10.20p,~10.50p,~11.20p,~11.50p,~7.32a,~7.55a,~8.15a,~8.22a,~8.57a,~9.18a,~4.53p,~5.35p,~6.58p,~7.44a,~8.08a,~8.54a,~9.20a,~4.50p,~5.50p,~6.20p,~6.50p,~12.20a,~1.28a,~2.20a,~6.18a,~7.17a,~8.20a,~9.20a,~10.20a,~11.20a,~11.50a,~12.20p,~12.50p,~1.20p,~1.50p,~2.20p,~2.50p,~3.20p,~3.50p,~4.20p,~4.50p,~5.20p,~5.50p,~6.20p,~6.50p,~7.20p,~7.50p,~8.20p,~8.50p,~9.20p,~9.50p,~10.20p,~10.50p,~11.20p,~11.50p,~7.44a,~8.33a,~4.35p,~4.58p,~6.25p,~6.29p,~7.44a,~8.01a,~8.09a,~8.39a,~9.03a,~9.23a,~6.04p,~6.49p,~7.19p
+12.6,"Bayside, N.Y.|LIRR_BAYSIDE_NY",0,E,~12.40a,~1.13a,~2.10a,~3.40a,~6.13a,~8.15a,~9.05a,~9.40a,~10.10a,~10.40a,~11.10a,~11.40a,~12.10p,~12.40p,~1.10p,~1.40p,~2.10p,~2.40p,~3.10p,~3.40p,~4.10p,~7.10p,~7.40p,~8.10p,~8.40p,~9.10p,~9.40p,~10.10p,~10.40p,~11.10p,~11.40p,~12.10a,~7.16a,~4.56p,~5.23p,~5.39p,~5.47p,~5.53p,~6.05p,~6.07p,~6.23p,~6.49p,~7.27a,~4.40p,~5.10p,~5.40p,~6.10p,~6.40p,~12.40a,~1.13a,~2.10a,~3.40a,~7.13a,~8.40a,~9.40a,~10.40a,~11.40a,~12.10p,~12.40p,~1.10p,~1.40p,~2.10p,~2.40p,~3.10p,~3.40p,~4.10p,~4.40p,~5.10p,~5.40p,~6.10p,~6.40p,~7.10p,~7.40p,~8.10p,~8.40p,~9.10p,~9.40p,~10.10p,~10.40p,~11.10p,~11.40p,~12.10a,~12.18a,~1.26a,~2.18a,~4.41a,~5.16a,~6.16a,~6.46a,~7.15a,~8.28a,~9.48a,~10.18a,~10.48a,~11.18a,~11.48a,~12.18p,~12.48p,~1.18p,~1.48p,~2.18p,~2.48p,~3.18p,~3.48p,~4.18p,~7.48p,~8.18p,~8.48p,~9.18p,~9.48p,~10.18p,~10.48p,~11.18p,~11.48p,~7.30a,~7.53a,~8.13a,~8.20a,~8.55a,~9.16a,~4.51p,~5.33p,~6.56p,~7.42a,~8.06a,~8.52a,~9.18a,~4.48p,~5.48p,~6.18p,~6.48p,~12.18a,~1.26a,~2.18a,~6.16a,~7.15a,~8.18a,~9.18a,~10.18a,~11.18a,~11.48a,~12.18p,~12.48p,~1.18p,~1.48p,~2.18p,~2.48p,~3.18p,~3.48p,~4.18p,~4.48p,~5.18p,~5.48p,~6.18p,~6.48p,~7.18p,~7.48p,~8.18p,~8.48p,~9.18p,~9.48p,~10.18p,~10.48p,~11.18p,~11.48p,~7.46a,~8.35a,~4.37p,~5.00p,~6.27p,~6.31p,~7.42a,~7.59a,~8.07a,~8.37a,~9.01a,~9.21a,~6.02p,~6.47p,~7.17p
+13.9,"Douglaston, N.Y.|LIRR_DOUGLASTON_NY",0,E,~12.43a,~1.16a,~2.13a,~3.43a,~6.16a,~8.18a,~9.08a,~9.43a,~10.13a,~10.43a,~11.13a,~11.43a,~12.13p,~12.43p,~1.13p,~1.43p,~2.13p,~2.43p,~3.13p,~3.43p,~4.13p,~7.13p,~7.43p,~8.13p,~8.43p,~9.13p,~9.43p,~10.13p,~10.43p,~11.13p,~11.43p,~12.13a,~7.19a,~4.59p,~5.26p,~5.42p,~5.50p,~5.56p,~6.08p,~6.10p,~6.26p,~6.52p,~7.30a,~4.43p,~5.13p,~5.43p,~6.13p,~6.43p,~12.43a,~1.16a,~2.13a,~3.43a,~7.16a,~8.43a,~9.43a,~10.43a,~11.43a,~12.13p,~12.43p,~1.13p,~1.43p,~2.13p,~2.43p,~3.13p,~3.43p,~4.13p,~4.43p,~5.13p,~5.43p,~6.13p,~6.43p,~7.13p,~7.43p,~8.13p,~8.43p,~9.13p,~9.43p,~10.13p,~10.43p,~11.13p,~11.43p,~12.13a,~12.15a,~1.23a,~2.15a,~4.38a,~5.13a,~6.13a,~6.43a,~7.12a,~8.25a,~9.45a,~10.15a,~10.45a,~11.15a,~11.45a,~12.15p,~12.45p,~1.15p,~1.45p,~2.15p,~2.45p,~3.15p,~3.45p,~4.15p,~7.45p,~8.15p,~8.45p,~9.15p,~9.45p,~10.15p,~10.45p,~11.15p,~11.45p,~7.27a,~7.50a,~8.10a,~8.17a,~8.52a,~9.13a,~4.48p,~5.30p,~6.53p,~7.39a,~8.03a,~8.49a,~9.15a,~4.45p,~5.45p,~6.15p,~6.45p,~12.15a,~1.23a,~2.15a,~6.13a,~7.12a,~8.15a,~9.15a,~10.15a,~11.15a,~11.45a,~12.15p,~12.45p,~1.15p,~1.45p,~2.15p,~2.45p,~3.15p,~3.45p,~4.15p,~4.45p,~5.15p,~5.45p,~6.15p,~6.45p,~7.15p,~7.45p,~8.15p,~8.45p,~9.15p,~9.45p,~10.15p,~10.45p,~11.15p,~11.45p,~7.49a,~8.38a,~4.40p,~5.03p,~6.30p,~6.34p,~7.39a,~7.56a,~8.04a,~8.34a,~8.58a,~9.18a,~5.59p,~6.44p,~7.14p
+14.5,"Little Neck, N.Y.|LIRR_LITTLE_NECK_NY",0,E,~12.44a,~1.17a,~2.14a,~3.44a,~6.17a,~8.19a,~9.09a,~9.44a,~10.14a,~10.44a,~11.14a,~11.44a,~12.14p,~12.44p,~1.14p,~1.44p,~2.14p,~2.44p,~3.14p,~3.44p,~4.14p,~7.14p,~7.44p,~8.14p,~8.44p,~9.14p,~9.44p,~10.14p,~10.44p,~11.14p,~11.44p,~12.14a,~7.20a,~5.00p,~5.27p,~5.43p,~5.51p,~5.57p,~6.09p,~6.11p,~6.27p,~6.53p,~7.31a,~4.44p,~5.14p,~5.44p,~6.14p,~6.44p,~12.44a,~1.17a,~2.14a,~3.44a,~7.17a,~8.44a,~9.44a,~10.44a,~11.44a,~12.14p,~12.44p,~1.14p,~1.44p,~2.14p,~2.44p,~3.14p,~3.44p,~4.14p,~4.44p,~5.14p,~5.44p,~6.14p,~6.44p,~7.14p,~7.44p,~8.14p,~8.44p,~9.14p,~9.44p,~10.14p,~10.44p,~11.14p,~11.44p,~12.14a,~12.14a,~1.22a,~2.14a,~4.37a,~5.12a,~6.12a,~6.42a,~7.11a,~8.24a,~9.44a,~10.14a,~10.44a,~11.14a,~11.44a,~12.14p,~12.44p,~1.14p,~1.44p,~2.14p,~2.44p,~3.14p,~3.44p,~4.14p,~7.44p,~8.14p,~8.44p,~9.14p,~9.44p,~10.14p,~10.44p,~11.14p,~11.44p,~7.26a,~7.49a,~8.09a,~8.16a,~8.51a,~9.12a,~4.47p,~5.29p,~6.52p,~7.38a,~8.02a,~8.48a,~9.14a,~4.44p,~5.44p,~6.14p,~6.44p,~12.14a,~1.22a,~2.14a,~6.12a,~7.11a,~8.14a,~9.14a,~10.14a,~11.14a,~11.44a,~12.14p,~12.44p,~1.14p,~1.44p,~2.14p,~2.44p,~3.14p,~3.44p,~4.14p,~4.44p,~5.14p,~5.44p,~6.14p,~6.44p,~7.14p,~7.44p,~8.14p,~8.44p,~9.14p,~9.44p,~10.14p,~10.44p,~11.14p,~11.44p,~7.50a,~8.39a,~4.41p,~5.04p,~6.31p,~6.35p,~7.38a,~7.55a,~8.03a,~8.33a,~8.57a,~9.17a,~5.58p,~6.43p,~7.13p
+15.7,"Great Neck, N.Y.|LIRR_GREAT_NECK_NY",0,E,~12.47a,~1.20a,~2.17a,~3.47a,~6.20a,~8.22a,~9.12a,~9.47a,~10.17a,~10.47a,~11.17a,~11.47a,~12.17p,~12.47p,~1.17p,~1.47p,~2.17p,~2.47p,~3.17p,~3.47p,~4.17p,~7.17p,~7.47p,~8.17p,~8.47p,~9.17p,~9.47p,~10.17p,~10.47p,~11.17p,~11.47p,~12.17a,~7.23a,~5.03p,~5.30p,~5.46p,~5.54p,~6.00p,~6.12p,~6.14p,~6.30p,~6.56p,~7.34a,~4.47p,~5.17p,~5.47p,~6.17p,~6.47p,~12.47a,~1.20a,~2.17a,~3.47a,~7.20a,~8.47a,~9.47a,~10.47a,~11.47a,~12.17p,~12.47p,~1.17p,~1.47p,~2.17p,~2.47p,~3.17p,~3.47p,~4.17p,~4.47p,~5.17p,~5.47p,~6.17p,~6.47p,~7.17p,~7.47p,~8.17p,~8.47p,~9.17p,~9.47p,~10.17p,~10.47p,~11.17p,~11.47p,~12.17a,~12.11a,~1.19a,~2.11a,~4.34a,~5.09a,~6.09a,~6.39a,~7.08a,~8.21a,~9.41a,~10.11a,~10.41a,~11.11a,~11.41a,~12.11p,~12.41p,~1.11p,~1.41p,~2.11p,~2.41p,~3.11p,~3.41p,~4.11p,~7.41p,~8.11p,~8.41p,~9.11p,~9.41p,~10.11p,~10.41p,~11.11p,~11.41p,~7.23a,~7.46a,~8.06a,~8.13a,~8.48a,~9.09a,~4.44p,~5.26p,~6.49p,~7.35a,~7.59a,~8.45a,~9.11a,~4.41p,~5.41p,~6.11p,~6.41p,~12.11a,~1.19a,~2.11a,~6.09a,~7.08a,~8.11a,~9.11a,~10.11a,~11.11a,~11.41a,~12.11p,~12.41p,~1.11p,~1.41p,~2.11p,~2.41p,~3.11p,~3.41p,~4.11p,~4.41p,~5.11p,~5.41p,~6.11p,~6.41p,~7.11p,~7.41p,~8.11p,~8.41p,~9.11p,~9.41p,~10.11p,~10.41p,~11.11p,~11.41p,~7.53a,~8.42a,~4.44p,~5.07p,~6.34p,~6.38p,7.35a,7.52a,8.00a,8.30a,8.54a,9.14a,5.55p,6.40p,7.10p
+17.2,"Manhasset, N.Y.|LIRR_MANHASSET_NY",0,E,~12.50a,~1.23a,~2.20a,~3.50a,~6.23a,~8.25a,~9.15a,~9.50a,~10.20a,~10.50a,~11.20a,~11.50a,~12.20p,~12.50p,~1.20p,~1.50p,~2.20p,~2.50p,~3.20p,~3.50p,~4.20p,~7.20p,~7.50p,~8.20p,~8.50p,~9.20p,~9.50p,~10.20p,~10.50p,~11.20p,~11.50p,~12.20a,~7.26a,~5.06p,~5.33p,~5.49p,~5.57p,~6.03p,~6.15p,~6.17p,~6.33p,~6.59p,~7.37a,~4.50p,~5.20p,~5.50p,~6.20p,~6.50p,~12.50a,~1.23a,~2.20a,~3.50a,~7.23a,~8.50a,~9.50a,~10.50a,~11.50a,~12.20p,~12.50p,~1.20p,~1.50p,~2.20p,~2.50p,~3.20p,~3.50p,~4.20p,~4.50p,~5.20p,~5.50p,~6.20p,~6.50p,~7.20p,~7.50p,~8.20p,~8.50p,~9.20p,~9.50p,~10.20p,~10.50p,~11.20p,~11.50p,~12.20a,~12.08a,~1.16a,~2.08a,~4.31a,~5.06a,~6.06a,~6.36a,~7.05a,~8.18a,~9.38a,~10.08a,~10.38a,~11.08a,~11.38a,~12.08p,~12.38p,~1.08p,~1.38p,~2.08p,~2.38p,~3.08p,~3.38p,~4.08p,~7.38p,~8.08p,~8.38p,~9.08p,~9.38p,~10.08p,~10.38p,~11.08p,~11.38p,~7.20a,~7.43a,~8.03a,~8.10a,~8.45a,~9.06a,~4.41p,~5.23p,~6.46p,~7.32a,~7.56a,~8.42a,~9.08a,~4.38p,~5.38p,~6.08p,~6.38p,~12.08a,~1.16a,~2.08a,~6.06a,~7.05a,~8.08a,~9.08a,~10.08a,~11.08a,~11.38a,~12.08p,~12.38p,~1.08p,~1.38p,~2.08p,~2.38p,~3.08p,~3.38p,~4.08p,~4.38p,~5.08p,~5.38p,~6.08p,~6.38p,~7.08p,~7.38p,~8.08p,~8.38p,~9.08p,~9.38p,~10.08p,~10.38p,~11.08p,~11.38p,,,,,,,,,,,,,,,
+18.3,"Plandome, N.Y.|LIRR_PLANDOME_NY",0,E,~12.53a,~1.26a,~2.23a,~3.53a,~6.26a,~8.28a,~9.18a,~9.53a,~10.23a,~10.53a,~11.23a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~4.23p,~7.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~12.23a,~7.29a,~5.09p,~5.36p,~5.52p,~6.00p,~6.06p,~6.18p,~6.20p,~6.36p,~7.02p,~7.40a,~4.53p,~5.23p,~5.53p,~6.23p,~6.53p,~12.53a,~1.26a,~2.23a,~3.53a,~7.26a,~8.53a,~9.53a,~10.53a,~11.53a,~12.23p,~12.53p,~1.23p,~1.53p,~2.23p,~2.53p,~3.23p,~3.53p,~4.23p,~4.53p,~5.23p,~5.53p,~6.23p,~6.53p,~7.23p,~7.53p,~8.23p,~8.53p,~9.23p,~9.53p,~10.23p,~10.53p,~11.23p,~11.53p,~12.23a,~12.06a,~1.14a,~2.06a,~4.29a,~5.04a,~6.04a,~6.34a,~7.03a,~8.16a,~9.36a,~10.06a,~10.36a,~11.06a,~11.36a,~12.06p,~12.36p,~1.06p,~1.36p,~2.06p,~2.36p,~3.06p,~3.36p,~4.06p,~7.36p,~8.06p,~8.36p,~9.06p,~9.36p,~10.06p,~10.36p,~11.06p,~11.36p,~7.18a,~7.41a,~8.01a,~8.08a,~8.43a,~9.04a,~4.39p,~5.21p,~6.44p,~7.30a,~7.54a,~8.40a,~9.06a,~4.36p,~5.36p,~6.06p,~6.36p,~12.06a,~1.14a,~2.06a,~6.04a,~7.03a,~8.06a,~9.06a,~10.06a,~11.06a,~11.36a,~12.06p,~12.36p,~1.06p,~1.36p,~2.06p,~2.36p,~3.06p,~3.36p,~4.06p,~4.36p,~5.06p,~5.36p,~6.06p,~6.36p,~7.06p,~7.36p,~8.06p,~8.36p,~9.06p,~9.36p,~10.06p,~10.36p,~11.06p,~11.36p,,,,,,,,,,,,,,,
+19.9,"Port Washington, N.Y.|LIRR_PORT_WASHINGTON_NY",1,E,~12.56a,~1.29a,~2.26a,~3.56a,~6.29a,~8.31a,~9.21a,~9.56a,~10.26a,~10.56a,~11.26a,~11.56a,~12.26p,~12.56p,~1.26p,~1.56p,~2.26p,~2.56p,~3.26p,~3.56p,~4.26p,~7.26p,~7.56p,~8.26p,~8.56p,~9.26p,~9.56p,~10.26p,~10.56p,~11.26p,~11.56p,~12.26a,~7.32a,~5.12p,~5.39p,~5.55p,~6.03p,~6.09p,~6.21p,~6.23p,~6.39p,~7.05p,~7.43a,~4.56p,~5.26p,~5.56p,~6.26p,~6.56p,~12.56a,~1.29a,~2.26a,~3.56a,~7.29a,~8.56a,~9.56a,~10.56a,~11.56a,~12.26p,~12.56p,~1.26p,~1.56p,~2.26p,~2.56p,~3.26p,~3.56p,~4.26p,~4.56p,~5.26p,~5.56p,~6.26p,~6.56p,~7.26p,~7.56p,~8.26p,~8.56p,~9.26p,~9.56p,~10.26p,~10.56p,~11.26p,~11.56p,~12.26a,12.02a,1.10a,2.02a,4.25a,5.00a,6.00a,6.30a,6.59a,8.12a,9.32a,10.02a,10.32a,11.02a,11.32a,12.02p,12.32p,1.02p,1.32p,2.02p,2.32p,3.02p,3.32p,4.02p,7.32p,8.02p,8.32p,9.02p,9.32p,10.02p,10.32p,11.02p,11.32p,7.14a,7.37a,7.57a,8.04a,8.39a,9.00a,4.35p,5.17p,6.40p,7.26a,7.50a,8.36a,9.02a,4.32p,5.32p,6.02p,6.32p,12.02a,1.10a,2.02a,6.00a,6.59a,8.02a,9.02a,10.02a,11.02a,11.32a,12.02p,12.32p,1.02p,1.32p,2.02p,2.32p,3.02p,3.32p,4.02p,4.32p,5.02p,5.32p,6.02p,6.32p,7.02p,7.32p,8.02p,8.32p,9.02p,9.32p,10.02p,10.32p,11.02p,11.32p,,,,,,,,,,,,,,,
