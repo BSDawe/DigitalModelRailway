@@ -1,0 +1,106 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 330 (Brendan's images, 22 Dec 2026): Table 157 (Buffalo - Emporium; south of there Table 151 has every stop) and Table 160 (Oil City - Corry - Buffalo), April 25, 1948. EASTERN STANDARD TIME.
+# 574 runs on as 574-604 / 574-600; 575 and 571 come from Harrisburg (Table 151). 575 stops b at Lord Street on notice to discharge.
+# Corry, with 581 / 580 to and from Emporium (Table 151). Pittsburgh - Oil City of Table 160 is 904 / 901 of Table 135.
+# Brocton - Dunkirk - Buffalo: over which railway, to settle at the build.
+# Connections at Buffalo to and from Toronto (the T.H.&B. pool trains) and Niagara Falls (N.Y.C.): on the map from their own tables.
+@table t157s 157 Buffalo - Emporium
+@cols 574 570
+@days daily daily
+@start 10.00p 8.45a
+@section A E
+0 | Buffalo (Central Terminal) | 10.00 8.45
+1.5 | Buffalo (Lord Street) | - -
+6.7 | Ebenezer | - -
+12.9 | Elma | - -
+14.7 | Jamison Road | - -
+17.2 | East Aurora | 10.32 9.18
+19.6 | Blakeley | - -
+22.0 | South Wales | - -
+26.7 | Holland | - -
+30.3 | Protection | - -
+32.9 | Chaffee | - -
+35.8 | Arcade | - 9.44
+38.9 | Delevan | - -
+44.5 | Machias | - 9.57
+49.7 | Franklinville | 11.17 10.05
+63.3 | Hinsdale | - -
+70.3 | Olean | 11.51 10.37
+84.4 | Eldred | - 10.55
+96.7 | Port Allegany | 12.26 11.15
+121.1 | Emporium | f1.11 12.04
+
+@table t157n 157 Emporium - Buffalo
+@cols 575 571
+@days daily daily
+@start 4.36a 3.55p
+@section A E
+0.0 | Emporium | 4.36 3.55
+24.4 | Port Allegany | 5.17 4.40
+36.7 | Eldred | - 4.58
+50.8 | Olean | 6.00 5.29
+57.8 | Hinsdale | - -
+71.4 | Franklinville | 6.22 5.56
+76.6 | Machias | - -
+82.2 | Delevan | - -
+85.3 | Arcade | - 6.14
+88.2 | Chaffee | f6.41 -
+90.8 | Protection | - -
+94.4 | Holland | 6.50 -
+99.1 | South Wales | f6.55 -
+101.5 | Blakeley | - -
+103.9 | East Aurora | 7.05 6.40
+106.4 | Jamison Road | - -
+108.2 | Elma | - -
+114.4 | Ebenezer | - -
+119.6 | Buffalo (Lord Street) | b7.33 -
+121.1 | Buffalo (Central Terminal) | 7.55 7.25
+
+@table t160n 160 Oil City - Corry - Buffalo
+@cols 980
+@days daily
+@start 5.00p
+@section A E
+0 | Oil City | 5.00
+2.9 | Rouseville | 5.07
+7.0 | Petroleum Center | f5.17
+11.4 | Miller Farm | f5.27
+17.0 | Titusville | 5.41
+20.4 | Hydetown | f5.48
+25.6 | Tryonville ar | f5.57
+25.6 | Tryonville lv | f5.57
+27.8 | Centerville | 6.03
+31.1 | Glynden | f6.09
+35.0 | Spartansburg | 6.16
+44.5 | Corry ar | 6.37
+44.5 | Corry lv | 6.57
+52.2 | Clymer | 7.10
+64.1 | Sherman | f7.28
+73.6 | Mayville (Chautauqua Lake) | 7.43
+87.9 | Brocton | f8.07
+96.4 | Dunkirk | 8.19
+138.7 | Buffalo (Central Terminal) | 8.35
+
+@table t160s 160 Buffalo - Corry - Oil City
+@cols 981
+@days daily
+@start 5.25a
+@section A E
+0.0 | Buffalo (Central Terminal) | 5.25
+42.3 | Dunkirk | 6.29
+50.8 | Brocton | f6.40
+65.1 | Mayville (Chautauqua Lake) | 7.09
+74.6 | Sherman | f7.25
+86.5 | Clymer | 7.45
+94.2 | Corry ar | 8.00
+94.2 | Corry lv | 8.25
+103.7 | Spartansburg | 8.41
+107.6 | Glynden | f8.47
+110.9 | Centerville | 8.53
+113.1 | Tryonville ar | 8.57
+113.1 | Tryonville lv | 8.57
+118.3 | Hydetown | 9.04
+121.7 | Titusville | 9.10
+127.3 | Miller Farm | f9.22
+131.7 | Petroleum Center | f9.32
+135.8 | Rouseville | 9.40
+138.7 | Oil City | 9.55
