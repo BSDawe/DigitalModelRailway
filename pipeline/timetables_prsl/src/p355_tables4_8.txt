@@ -1,0 +1,273 @@
+# Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 355 (Brendan's images, 22 Dec 2026): Tables 4 (Philadelphia - Hammonton by Clementon), 5 (Penns Grove Branch), 6 (Bridgeton Branch), 7 (Salem Branch), 8 (Millville and Wildwood), April 25, 1948. EASTERN STANDARD TIME. No end date on these tables.
+# "Will not run May 31": nothing about July 5; week-day service.
+# The square = passengers change cars: the Bridgeton trains run Glassboro - Bridgeton, the Penns Grove and Salem trains Woodbury - Penns Grove / Salem. The trains between Philadelphia and those junctions are other trains: here with c and the number of the column (c829 also serves 853, c879 serves 851, c885 serves 855, c878 serves 852, 301 serves 877, 308 serves 880): their own numbers and stops should be on page 356.
+# 602: Table 4 says daily except Sunday, Table 2 says twice daily except Saturday and Sunday: Monday to Friday used.
+# 102 stops at Ship Yard; 137 and 108 (Table 2) are not in Table 4: no stops between Hammonton and Broadway. 609 ends and 608 begins at Winslow Junction.
+# 301 and 308 joined with their stops in Table 3 (Dennisville, South Dennis, Goshen, Whitesboro, Wildwood Junction); miles after Woodbine by Table 8's Court House. 308 stands at Millville: 3.57 at Menantico, 4.40 at Millville, both arrival and leaving, as printed.
+@table s4a 4 Philadelphia - Hammonton by Clementon
+@cols 603 607 609 611 613
+@days Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat
+@start 11.45a 3.30p 4.05p 4.25p 5.00p
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 11.45 3.30 4.05 4.25 5.00
+1.0 | Camden (Federal Street) | 11.55 3.39 4.15 4.35 5.10
+1.6 | Broadway (Camden) | 11.58 3.42 4.18 4.38 5.13
+3.6 | South Camden | f12.02 f3.46 f4.22 f4.41 f5.17
+4.0 | Ship Yard | f12.04 3.48 f4.24 4.43 f5.19
+5.5 | West Collingswood | 12.07 3.52 4.27 4.46 5.22
+6.1 | Oaklyn | 12.09 3.54 4.29 4.48 5.24
+6.9 | Audubon | 12.11 3.56 4.31 4.50 5.26
+7.3 | Orston | 12.13 3.58 4.33 4.52 5.28
+7.9 | Haddon Heights | 12.15 4.00 4.36 4.54 5.30
+8.7 | Barrington | 12.17 4.02 4.38 4.56 5.32
+10.2 | Magnolia | 12.20 4.05 4.42 4.59 5.36
+11.3 | Somerdale | f12.22 f4.07 f4.44 5.01 f5.38
+12.3 | Stratford | 12.25 4.10 4.47 5.04 5.41
+13.0 | Laurel Springs | 12.27 4.12 4.49 5.06 5.43
+13.5 | Garden Lake | f12.28 f4.14 f4.51 b5.07 f5.45
+14.4 | Clementon | 12.31 4.16 4.55 5.09 5.48
+15.8 | Pine Valley | - f4.19 f4.58 b5.12 f5.51
+17.1 | Albion | f12.35 f4.22 f5.00 b5.14 f5.53
+18.4 | Penbryn | f12.37 f4.25 f5.03 b5.16 f5.55
+19.3 | Williamstown Junction | 12.39 4.27 5.06 b5.18 f5.57
+20.7 | Florence | f12.42 f4.30 f5.09 b5.21 f6.00
+22.3 | Cedar Brook | f12.45 4.33 f5.13 f5.24 f6.03
+23.5 | Braddock | f12.48 f4.36 f5.16 b5.27 f6.06
+24.3 | Blue Anchor | f12.50 f4.38 f5.18 b5.29 f6.08
+26.9 | Winslow Junction | f12.54 4.41 5.24 f5.33 f6.13
+30.0 | Hammonton | 1.00 4.50 . 5.38 6.20
+41.1 | Egg Harbor | . . . . .
+51.8 | Absecon - Pleasantville | . . . . .
+57.9 | Atlantic City | . . . . .
+
+@table s4b 4 Hammonton - Philadelphia by Clementon
+@cols 602 604 606 102 608
+@days Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat
+@start 4.25a 5.08a 5.23a 5.25a 6.10a
+@section A E
+0.0 | Atlantic City | . . . 5.25 .
+6.1 | Absecon - Pleasantville | . . . 5.35 .
+16.8 | Egg Harbor | . . . 5.47 .
+27.9 | Hammonton | 4.25 5.08 5.23 6.01 .
+31.0 | Winslow Junction | 4.32 5.15 5.30 - 6.10
+33.6 | Blue Anchor | f4.35 f5.18 f5.33 - f6.14
+34.4 | Braddock | f4.37 f5.20 f5.35 - f6.16
+35.6 | Cedar Brook | f4.40 f5.23 f5.38 - 6.19
+37.2 | Florence | f4.43 f5.26 f5.41 - f6.22
+38.6 | Williamstown Junction | f4.46 5.29 5.44 - 6.25
+39.5 | Penbryn | f4.47 f5.31 f5.46 - f6.27
+40.8 | Albion | f4.50 f5.33 f5.48 - f6.29
+42.1 | Pine Valley | f4.53 f5.36 f5.51 - f6.32
+43.5 | Clementon | 4.56 5.39 5.54 - 6.36
+44.4 | Garden Lake | f4.58 f5.41 f5.56 - f6.38
+44.9 | Laurel Springs | 5.00 5.43 5.58 - 6.40
+45.6 | Stratford | 5.02 5.45 6.00 - 6.42
+46.6 | Somerdale | f5.04 f5.47 f6.02 - f6.44
+47.7 | Magnolia | 5.06 5.50 6.05 - 6.47
+49.2 | Barrington | 5.10 5.54 6.09 - 6.51
+50.0 | Haddon Heights | 5.12 5.56 6.11 - 6.55
+50.6 | Orston | 5.14 5.58 6.13 - 6.57
+51.0 | Audubon | 5.16 6.00 6.15 - 6.59
+51.8 | Oaklyn | 5.18 6.02 6.17 - 7.01
+52.4 | West Collingswood | 5.20 6.04 6.19 - 7.03
+53.9 | Ship Yard | f5.24 6.08 6.23 6.34 7.07
+54.3 | South Camden | f5.26 f6.10 f6.25 - f7.09
+56.3 | Broadway (Camden) | 5.30 6.14 6.29 6.39 7.13
+56.9 | Camden (Federal Street) | 5.33 6.17 6.32 6.42 7.16
+57.9 | Philadelphia (Market Street Wharf) | 5.40 6.25 6.40 6.50 7.25
+
+@table s5a 5 Woodbury - Penns Grove
+@cols 827 829 831
+@days Sat Mon,Tue,Wed,Thu,Fri Sat
+@start 1.18p 4.14p 5.23p
+@section A E
+9.8 | Woodbury | 1.18 4.14 5.23
+10.7 | West End | f1.20 f4.16 f5.25
+12.6 | Thoroughfare | f1.23 f4.19 f5.28
+15.3 | Paulsboro | 1.29 4.25 5.34
+18.1 | Gibbstown | f1.35 f4.31 f5.40
+19.6 | Repaupo | f1.38 f4.34 f5.43
+22.0 | Bridgeport | f1.43 f4.39 f5.48
+22.9 | Prospect | - f4.41 f5.51
+24.4 | Centre Square | f1.48 f4.44 f5.54
+25.2 | Jumbo | f1.50 f4.46 f5.56
+26.0 | Pedricktown | f1.53 f4.49 f5.58
+27.1 | Oldman | - f4.51 f6.00
+28.1 | Perkintown | f1.57 f4.53 f6.02
+29.4 | Friendship | f2.00 f4.56 f6.05
+30.1 | Penns Grove | 2.05 5.02 6.10
+
+@table s5b 5 Penns Grove - Woodbury
+@cols 828
+@days Mon,Tue,Wed,Thu,Fri,Sat
+@start 5.25a
+@section A E
+0.0 | Penns Grove | 5.25
+0.7 | Friendship | f5.30
+2.0 | Perkintown | f5.32
+3.0 | Oldman | f5.34
+4.1 | Pedricktown | 5.36
+4.9 | Jumbo | f5.38
+5.7 | Centre Square | f5.41
+7.2 | Prospect | f5.43
+8.1 | Bridgeport | 5.45
+10.5 | Repaupo | f5.51
+12.0 | Gibbstown | 5.54
+14.8 | Paulsboro | 5.59
+17.5 | Thoroughfare | f6.04
+19.4 | West End | f6.07
+20.3 | Woodbury | 6.11
+
+@table s7a 7 Woodbury - Salem
+@cols 851 853 855
+@days Sat Mon,Tue,Wed,Thu,Fri Sat
+@start 12.10p 4.13p 4.58p
+@section A E
+9.8 | Woodbury | 12.10 4.13 4.58
+12.4 | Parkville | - f4.17 f5.02
+13.7 | Mount Royal | f12.16 4.20 f5.05
+14.7 | Clarksboro | 12.19 4.22 5.08
+15.8 | Mickleton | f12.21 f4.24 f5.10
+16.9 | Wolfert | - f4.26 f5.12
+17.6 | Tomlin | - f4.28 f5.13
+19.6 | Rulon Road | f12.26 f4.30 -
+20.5 | Swedesboro | 12.29 4.33 5.19
+27.4 | Woodstown | 12.40 4.44 5.30
+28.1 | South Woodstown | f12.42 f4.46 f5.32
+29.6 | Fenwick | f12.46 f4.49 f5.36
+33.1 | Alloway Junction | f12.52 f4.56 f5.41
+34.7 | Penton | - f4.59 f5.44
+38.5 | Salem | 1.02 5.05 5.52
+
+@table s7b 7 Salem - Woodbury
+@cols 852
+@days Mon,Tue,Wed,Thu,Fri,Sat
+@start 6.15a
+@section A E
+0.0 | Salem | 6.15
+3.8 | Penton | f6.20
+5.4 | Alloway Junction | f6.24
+8.9 | Fenwick | f6.28
+10.4 | South Woodstown | f6.31
+11.1 | Woodstown | 6.34
+18.0 | Swedesboro | 6.45
+18.9 | Rulon Road | f6.47
+20.9 | Tomlin | f6.49
+21.6 | Wolfert | f6.51
+22.7 | Mickleton | f6.52
+23.8 | Clarksboro | 6.54
+24.8 | Mount Royal | 6.56
+26.1 | Parkville | f6.59
+28.7 | Woodbury | 7.04
+
+@table s6a 6 Glassboro - Bridgeton
+@cols 877 879 881 883 885
+@days Mon,Tue,Wed,Thu,Fri,Sat Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat
+@start 4.55a 12.26p 2.38p 5.06p 5.16p
+@section A E
+19.3 | Glassboro | 4.55 12.26 2.38 5.06 5.16
+21.7 | Aura | f5.00 f12.30 f2.43 f5.10 f5.20
+24.8 | Monroeville | f5.05 12.35 2.48 5.15 5.25
+27.4 | Elmer | 5.12 12.41 2.55 5.21 5.31
+30.2 | Palatine | f5.19 f12.45 f2.59 f5.25 f5.35
+32.1 | Husted | f5.24 f12.49 f3.03 f5.29 f5.39
+35.6 | Finley | f5.30 f12.54 f3.08 f5.34 f5.44
+38.7 | Irving Avenue | f5.45 1.03 3.20 5.43 f5.53
+39.3 | Commerce Street | - f1.05 f3.22 f5.45 f5.55
+40.0 | Bridgeton | 5.50 1.08 3.25 5.48 5.58
+
+@table s6b 6 Bridgeton - Glassboro
+@cols 876 878 880
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat
+@start 3.50a 6.05a 4.00p
+@section A E
+0.0 | Bridgeton | 3.50 6.05 4.00
+0.7 | Commerce Street | f3.52 f6.07 -
+1.3 | Irving Avenue | f3.54 6.09 f4.04
+4.4 | Finley | f4.01 f6.16 f4.11
+7.9 | Husted | f4.06 f6.21 f4.17
+9.8 | Palatine | f4.10 f6.25 f4.21
+12.6 | Elmer | 4.15 6.30 4.27
+15.2 | Monroeville | f4.21 6.35 f4.34
+18.3 | Aura | f4.26 f6.40 f4.39
+20.7 | Glassboro | 4.30 6.45 4.45
+
+@table s8a 8 Philadelphia - Millville - Wildwood
+@cols 301
+@days Mon,Tue,Wed,Thu,Fri,Sat
+@start 3.30a
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 3.30
+1.0 | Camden (Federal Street) | 3.45
+1.6 | Broadway (Camden) | a3.48
+9.8 | Woodbury | 4.09
+17.3 | Pitman | 4.36
+19.3 | Glassboro | 4.46
+31.5 | Newfield | 5.15
+35.6 | Vineland | 5.35
+41.4 | Millville | 5.55
+44.7 | Menantico | f6.04
+47.8 | Manumuskin | f6.09
+54.6 | Belleplain | f6.22
+57.9 | Woodbine | 6.31
+60.7 | Woodbine Junction | -
+64.1 | Dennisville | f6.48
+65.4 | South Dennis | f6.51
+68.6 | Goshen | f6.56
+71.6 | Cape May Court House | 7.03
+74.8 | Whitesboro | f7.09
+75.8 | Wildwood Junction | 7.12
+78.6 | West Wildwood | -
+79.8 | Wildwood | 7.25
+
+@table s8b 8 Wildwood - Millville - Philadelphia
+@cols 308
+@days Mon,Tue,Wed,Thu,Fri,Sat
+@start 2.20p
+@section A E
+0.0 | Wildwood | 2.20
+1.2 | West Wildwood | -
+4.0 | Wildwood Junction | f2.29
+5.0 | Whitesboro | f2.32
+8.2 | Cape May Court House | 2.38
+11.2 | Goshen | f2.46
+14.4 | South Dennis | f2.51
+15.7 | Dennisville | f2.55
+19.1 | Woodbine Junction | -
+21.9 | Woodbine | 3.16
+25.2 | Belleplain | f3.24
+32.0 | Manumuskin | 3.50
+35.1 | Menantico | f3.57
+38.4 | Millville | 4.40
+44.2 | Vineland | 4.53
+48.3 | Newfield | 5.09
+60.5 | Glassboro | 5.56
+62.5 | Pitman | 6.00
+70.0 | Woodbury | 6.19
+78.2 | Broadway (Camden) | 6.40
+78.8 | Camden (Federal Street) | 6.43
+79.8 | Philadelphia (Market Street Wharf) | 6.50
+
+@table s6c 5 - 7 Philadelphia - Woodbury - Glassboro: the connecting trains (change cars)
+@cols c827 c829 c831 c879 c881 c883 c885
+@days Sat Mon,Tue,Wed,Thu,Fri Sat Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat
+@start 12.45p 3.40p 4.50p 11.35a 1.45p 4.15p 4.25p
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 12.45 3.40 4.50 11.35 1.45 4.15 4.25
+1.0 | Camden (Federal Street) | 12.54 3.48 4.58 11.43 1.53 4.23 4.33
+1.6 | Broadway (Camden) | 12.57 3.51 5.01 11.46 1.56 4.26 4.36
+9.8 | Woodbury | 1.15 4.10 5.20 12.05 2.15 4.42 4.55
+17.3 | Pitman | . . . 12.20 2.29 4.59 5.09
+19.3 | Glassboro | . . . 12.25 2.33 5.04 5.12
+
+@table s6d 5 - 7 Glassboro - Woodbury - Philadelphia: the connecting trains (change cars)
+@cols c876 c828 c878
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat
+@start 4.39a 6.16a 6.47a
+@section A E
+0.0 | Glassboro | 4.39 . 6.47
+2.0 | Pitman | 4.43 . 6.51
+9.5 | Woodbury | 4.56 6.16 7.05
+17.7 | Broadway (Camden) | 5.15 6.39 7.19
+18.3 | Camden (Federal Street) | 5.18 6.42 7.22
+19.3 | Philadelphia (Market Street Wharf) | 5.25 6.50 7.30
