@@ -1,6 +1,6 @@
 # Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 355 (Brendan's images, 22 Dec 2026): Tables 4 (Philadelphia - Hammonton by Clementon), 5 (Penns Grove Branch), 6 (Bridgeton Branch), 7 (Salem Branch), 8 (Millville and Wildwood), April 25, 1948. EASTERN STANDARD TIME. No end date on these tables.
 # "Will not run May 31": nothing about July 5; week-day service.
-# The square = passengers change cars: the Bridgeton trains run Glassboro - Bridgeton, the Penns Grove and Salem trains Woodbury - Penns Grove / Salem. The trains between Philadelphia and those junctions are other trains: here with c and the number of the column (c829 also serves 853, c879 serves 851, c885 serves 855, c878 serves 852, 301 serves 877, 308 serves 880): their own numbers and stops should be on page 356.
+# The square = passengers change cars: the Bridgeton trains run Glassboro - Bridgeton, the Penns Grove and Salem trains Woodbury - Penns Grove / Salem. The trains between Philadelphia and those junctions are other trains: here with their numbers from Table 9 (page 356), which has all their stops: use that; these columns are kept only to compare.
 # 602: Table 4 says daily except Sunday, Table 2 says twice daily except Saturday and Sunday: Monday to Friday used.
 # 102 stops at Ship Yard; 137 and 108 (Table 2) are not in Table 4: no stops between Hammonton and Broadway. 609 ends and 608 begins at Winslow Junction.
 # 301 and 308 joined with their stops in Table 3 (Dennisville, South Dennis, Goshen, Whitesboro, Wildwood Junction); miles after Woodbine by Table 8's Court House. 308 stands at Millville: 3.57 at Menantico, 4.40 at Millville, both arrival and leaving, as printed.
@@ -249,7 +249,7 @@
 79.8 | Philadelphia (Market Street Wharf) | 6.50
 
 @table s6c 5 - 7 Philadelphia - Woodbury - Glassboro: the connecting trains (change cars)
-@cols c827 c829 c831 c879 c881 c883 c885
+@cols 763 709 775 701 765 711 715
 @days Sat Mon,Tue,Wed,Thu,Fri Sat Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat
 @start 12.45p 3.40p 4.50p 11.35a 1.45p 4.15p 4.25p
 @section A E
@@ -261,7 +261,7 @@
 19.3 | Glassboro | . . . 12.25 2.33 5.04 5.12
 
 @table s6d 5 - 7 Glassboro - Woodbury - Philadelphia: the connecting trains (change cars)
-@cols c876 c828 c878
+@cols 750 708 756
 @days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat
 @start 4.39a 6.16a 6.47a
 @section A E

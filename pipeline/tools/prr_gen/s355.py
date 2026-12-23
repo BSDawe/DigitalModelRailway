@@ -34,19 +34,19 @@ if __name__=='__main__':
 880 wk p|4.00 - f04 f11 f17 f21 27 f34 f39 45''',R(BT))
     o+=T('s8a','8 Philadelphia - Millville - Wildwood','301 wk a|3.30 45 a48 09 36 46 5.15 35 55 f04 f09 f22 31 - f48 f51 f56 03 f09 12 - 25',W)
     o+=T('s8b','8 Wildwood - Millville - Philadelphia','308 wk p|2.20 - f29 f32 38 f46 f51 f55 - 3.16 f24 50 f57 4.40 53 09 56 00 19 40 43 50',R(W))
-    o+=T('s6c','5 - 7 Philadelphia - Woodbury - Glassboro: the connecting trains (change cars)','''c827 sat p|12.45 54 57 15
-c829 mf p|3.40 48 51 10
-c831 sat p|4.50 58 01 20
-c879 sat a|11.35 43 46 05 20 25
-c881 mf p|1.45 53 56 15 29 33
-c883 mf p|4.15 23 26 42 59 04
-c885 sat p|4.25 33 36 55 09 12''',G)
-    o+=T('s6d','5 - 7 Glassboro - Woodbury - Philadelphia: the connecting trains (change cars)','''c876 wk a|4.39 43 56 15 18 25
-c828 wk a|>WY 6.16 39 42 50
-c878 wk a|6.47 51 05 19 22 30''',R(G))
+    o+=T('s6c','5 - 7 Philadelphia - Woodbury - Glassboro: the connecting trains (change cars)','''763 sat p|12.45 54 57 15
+709 mf p|3.40 48 51 10
+775 sat p|4.50 58 01 20
+701 sat a|11.35 43 46 05 20 25
+765 mf p|1.45 53 56 15 29 33
+711 mf p|4.15 23 26 42 59 04
+715 sat p|4.25 33 36 55 09 12''',G)
+    o+=T('s6d','5 - 7 Glassboro - Woodbury - Philadelphia: the connecting trains (change cars)','''750 wk a|4.39 43 56 15 18 25
+708 wk a|>WY 6.16 39 42 50
+756 wk a|6.47 51 05 19 22 30''',R(G))
     open(OUT+'p355_tables4_8.txt','w').write('''# Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 355 (Brendan's images, 22 Dec 2026): Tables 4 (Philadelphia - Hammonton by Clementon), 5 (Penns Grove Branch), 6 (Bridgeton Branch), 7 (Salem Branch), 8 (Millville and Wildwood), April 25, 1948. EASTERN STANDARD TIME. No end date on these tables.
 # "Will not run May 31": nothing about July 5; week-day service.
-# The square = passengers change cars: the Bridgeton trains run Glassboro - Bridgeton, the Penns Grove and Salem trains Woodbury - Penns Grove / Salem. The trains between Philadelphia and those junctions are other trains: here with c and the number of the column (c829 also serves 853, c879 serves 851, c885 serves 855, c878 serves 852, 301 serves 877, 308 serves 880): their own numbers and stops should be on page 356.
+# The square = passengers change cars: the Bridgeton trains run Glassboro - Bridgeton, the Penns Grove and Salem trains Woodbury - Penns Grove / Salem. The trains between Philadelphia and those junctions are other trains: here with their numbers from Table 9 (page 356), which has all their stops: use that; these columns are kept only to compare.
 # 602: Table 4 says daily except Sunday, Table 2 says twice daily except Saturday and Sunday: Monday to Friday used.
 # 102 stops at Ship Yard; 137 and 108 (Table 2) are not in Table 4: no stops between Hammonton and Broadway. 609 ends and 608 begins at Winslow Junction.
 # 301 and 308 joined with their stops in Table 3 (Dennisville, South Dennis, Goshen, Whitesboro, Wildwood Junction); miles after Woodbine by Table 8's Court House. 308 stands at Millville: 3.57 at Menantico, 4.40 at Millville, both arrival and leaving, as printed.
