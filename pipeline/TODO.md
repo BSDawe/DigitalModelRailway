@@ -117,7 +117,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   - No. 721: Kingston 9.37 and Cordage 9.42 entered ten minutes later (estimated). No. 780: Monument Beach 10.35 entered as 10.25 (estimated).
   - The evening Brockton - Boston train is 744 in Table 37, 774 in Table 41: 774. The sign for "not Saturdays in summer" is at No. 760 in Table 40, No. 762 in Table 41: No. 760.
   - Table 38's triple numbers (as 110-831-833): taken as New York - Taunton, Taunton - Hyannis, Buzzards Bay - Woods Hole.
-- [ ] Broad Street Station, Philadelphia: the approach from 30th Street is a dashed straight line; track wanted (or with the Pennsylvania).
+- [x] Broad Street Station, Philadelphia: on Brendan's Pennsylvania KMZ (V476).
 - When the Pennsylvania comes in: hand its part of Table 4's trains over (handoffs.py), as with the Montrealer.
 - Table numbers 3 and 8 do not exist (Brendan); 5 and 6 not seen.
 - In the feed, the Montrealer / Washingtonian also run as the New Haven's Nos. 168 / 169 between New York and Springfield (one train on the page).
@@ -127,12 +127,20 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - The violet is Claude's pick (the O&W's own maroon is too near the C.P.'s and the L.V.'s reds). Small stations at the O&W Railway Historical Society's mileposts, scaled along the trace (points welcome).
 - Nos. 11 and 37 (and 12, 6) also stopped on signal between Little Ferry and West Point for O&W passengers: no times printed, in the notes only. Rock Tavern, Meadow Brook etc. "z" stops (New York passengers only) are drawn as stops.
 
+## The Pennsylvania (started 22 Dec 2026; "we is doing the big'un")
+- Track: traces/prr/prr.geojson (tools/prr_import.py from Brendan's Mississippi Rails KMZ with his edits, private repo traces/prr/): 1,226 pieces, 11,680 miles, each with its company (folder) and owner; 88 lines gone before 1948 left out (run the importer with -v for the list). Brendan's own three traces are in it: Suburban Station, the Pittsburgh - New York Subway (Philadelphia), the Washington through tracks. traces/prr/prr_links.geojson: joins at Harrisburg, Arsenal Bridge, Dayton and Indianapolis Union Stations, Richmond, Adams, South Chicago, Olean, Loudonville, and into Chicago Union Station.
+- Checked by routing: New York - Philadelphia - Harrisburg - Pittsburgh - Chicago; Pittsburgh - Columbus - Indianapolis - St. Louis; Columbus - Cincinnati; Columbus - Richmond - Logansport - Chicago; Indianapolis - Louisville; Pittsburgh - Cleveland, Erie, Buffalo; Harrisburg - Buffalo, Erie, Elmira, Baltimore, Hagerstown; Philadelphia - Washington; Delmarva to Norfolk (Cape Charles); Fort Wayne - Mackinaw City; Atlantic City; Montauk: all within a few miles of the known mileages.
+- Known gaps: Elmira - Rochester (Canandaigua) breaks north of Elmira (Erie trackage rights); Toledo - Detroit 270 m at Toledo and 510 m at Delray; Columbus - Toledo reaches Toledo 570 m short; Camden terminal about 1 km from the trace; Louisville (Ohio River bridge to Union Station); the East St. Louis - St. Louis approach (Terminal Railroad).
+- [ ] Wanted: the Official Guide's Pennsylvania pages (and the Long Island, the Pennsylvania-Reading Seashore Lines and the New York & Long Branch).
+- RULE (Brendan, 22 Dec 2026): Northeast Corridor trains that go on to other railways carry that railway's colour (STATE).
+- To do at the build: electrified stretches in electrified.py (New York - Washington, Philadelphia - Harrisburg, Broad Street and Suburban Station, Paoli, Chestnut Hill, West Chester, Norristown ...), suburban trains there as motor trains; hand over New Haven Table 4's trains, the Lehigh Valley's New York - Newark, DL&W 585 / 586, prr_t013.
+
 ## Wabash and Ann Arbor (V471)
 - [x] The "Fht." / "Freight" columns: left out (Brendan, 22 Dec 2026): freight trains are drawn only where a sign or note shows at least minimal passenger carriage (in the caboose, say).
-- [ ] Dashed, track wanted: the Pennsylvania, Fort Wayne - Chicago (straight lines from town to town; PL in wab_build.py; the Chicago - Detroit trains, V472).
+- [x] Fort Wayne - Chicago on the Pennsylvania's own track (V476).
 - [ ] Wanted: ships' names and landing points for the Ann Arbor ferries (approximate). (Table 24, Sidney - Champaign, is freight only: left out; Brendan, 22 Dec 2026.)
 - When the Burlington comes in: Birmingham - Hannibal Bridge is two parallel tracks, one the Wabash's (drawn) and one the Burlington's (traces/wab/brendan_hannibal_bridge.geojson); it shares the Winona Bridge line and Winona station with the GB&W; and its trains and others use the Kansas City Terminal (traces/kct/kct.geojson, three pieces; the south side line not used yet).
-- [ ] Kansas City, Kan. (U.P. Table 6, a row of its own two miles from Union Station, with its own times): kept as a stop on the Kansas City Terminal, by printed miles. Brendan: a point, or take it out?
+- [x] Kansas City, Kan. (U.P. Table 6): stays, two miles out on the Kansas City Terminal (Brendan, 22 Dec 2026).
 - Table 13: the Pennsylvania part (Fort Wayne - Chicago Union Station) is line prr_t013 (V472), from wab_t013prr.csv: when the Pennsylvania is built, move it to that step and its track. The B&OCT trace (traces/wab/brendan_boct_eastern_approach.geojson) is not used by any 1948 passenger train on file.
 - Delmar station in St. Louis is the Wabash's alone (Brendan). Separate stations assumed where other railways cross (Litchfield, Gibson City, Adrian, Ann Arbor, Owosso, Ashley ...); shared: Forrest, Milan, Durand.
 - Parallel railways (parallel.py, V472): left hidden as too close to call from two traces: CP / CN near Battleford (-106.63, 53.37), Lakehead and Toronto, B&M / MEC near Whitefield, Milwaukee / BA&P at Butte; and the WP / SP paired track.

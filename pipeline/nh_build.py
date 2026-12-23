@@ -17,7 +17,8 @@ ab_lines.TZ_SHIFT['E'] = -10800
 ab_lines.RAILS['nh'] = dict(kind='NN', label='New York, New Haven & Hartford', own='nh', agency='NH', color='B5651D', pfx='NH')
 G = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))
 FE = [f for f in G['features'] if f['properties'].get('status', 'ok') == 'ok' and any(-77.1 < c[0] < -71.8 and 38.8 < c[1] < 42.15 for c in f['geometry']['coordinates'])]
-for p in (('nh', 'springfield_link'), ('nh', 'nh'), ('nh', 'broad_street'), ('nh', 'providence_union_station_brendan'), ('nyc', 'boston_south_station_approach_brendan')): FE += json.load(open(os.path.join(HERE, 'traces', p[0], p[1] + '.geojson')))['features']
+for p in (('nh', 'springfield_link'), ('nh', 'nh'), ('nh', 'providence_union_station_brendan'), ('nyc', 'boston_south_station_approach_brendan')): FE += json.load(open(os.path.join(HERE, 'traces', p[0], p[1] + '.geojson')))['features']
+FE += [f for f in json.load(open(os.path.join(HERE, 'traces', 'prr', 'prr.geojson')))['features'] if f['properties']['name'].startswith('Philadelphia Broad St Station')]
 PT = {'New York (Grand Central Terminal), N.Y.': (-73.97725, 40.7527), 'New York (Pennsylvania Station), N.Y.': (-73.99362, 40.75034), 'New York (125th Street), N.Y.': (-73.938876, 40.805348),
       'Springfield, Mass.': (-72.593118, 42.106276), 'Mount Vernon, N.Y.': (-73.8325, 40.9122), 'New Rochelle, N.Y.': (-73.7843, 40.9115), 'Mamaroneck, N.Y.': (-73.7361, 40.9542), 'Rye, N.Y.': (-73.6823, 40.9859),
       'Port Chester, N.Y.': (-73.6647, 41.0009), 'Greenwich, Conn.': (-73.6249, 41.0212), 'Stamford, Conn.': (-73.5422, 41.0469), 'Darien, Conn.': (-73.4729, 41.0768), 'Norwalk and South Norwalk, Conn.': (-73.4218, 41.0957),

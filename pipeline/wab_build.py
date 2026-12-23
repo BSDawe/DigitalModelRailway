@@ -1,6 +1,6 @@
 """The Wabash and its subsidiary the Ann Arbor (Brendan, 22 Dec 2026), Official Guide, May 1948, pages 249 - 253 and the Ann Arbor's: transcribed in tools/wab_gen.py and tools/aa_gen.py (timetables_wab/, timetables_aa/). Drawn in the Lehigh Valley's red.
 Track: Brendan's Mississippi Rails KMZs (tools/wab_import.py). Over others: St. Louis Union Station and the Merchants Bridge (Terminal Railroad), the C&WI into Dearborn Station, the KCT into Kansas City, the U.P. bridge to Omaha, the Des Moines Union.
-Detroit: Fort Street Union Depot by Brendan's trace (union colour: owned by the C&O and the Wabash). Chicago: Brendan's trace to the C&WI at 76th Street, then the C&WI main. No track on file, dashed: the Pennsylvania Fort Wayne - Chicago (PL; the Chicago - Detroit trains of Table 13). Kansas City: Brendan's trace to the Hannibal Bridge, then the Kansas City Terminal; Toledo: his trace into Union Station. Stations: PT and the larger towns' positions (us_cities) snapped to the track, the
+Detroit: Fort Street Union Depot by Brendan's trace (union colour: owned by the C&O and the Wabash). Chicago: Brendan's trace to the C&WI at 76th Street, then the C&WI main. The Chicago - Detroit trains of Table 13 run Fort Wayne - Chicago over the Pennsylvania (prr_t013). Kansas City: Brendan's trace to the Hannibal Bridge, then the Kansas City Terminal; Toledo: his trace into Union Station. Stations: PT and the larger towns' positions (us_cities) snapped to the track, the
 rest by printed miles. Central and Eastern standard time, on the Pacific clock."""
 import csv, json, os, re
 from pyproj import Transformer
@@ -50,7 +50,7 @@ def place(rail, name):
     if name in P: return (*P[name], 'hand', 900)
     n, s = name.rsplit(', ', 1); c = CITY.get((n.replace('Mt.', 'Mount'), AB[s]))
     if (rail, name) in BIG and c and min(l.distance(Point(_T.transform(*c))) for l in _TK[rail]) < 1100: return (*c, 'hand', 1200)
-PP = {'Fort Wayne, Ind.': None, 'Warsaw, Ind.': (-85.8530, 41.2385), 'Plymouth, Ind.': (-86.3097, 41.3436), 'Valparaiso, Ind.': (-87.0611, 41.4731), 'Gary, Ind.': (-87.3366, 41.5985), 'Englewood (63d Street), Ill.': (-87.628146, 41.782933), 'Chicago, Ill.': (-87.638975, 41.878747)}
+PP = {'Fort Wayne, Ind.': None, 'Warsaw, Ind.': (-85.8530, 41.2385), 'Plymouth, Ind.': (-86.3097, 41.3436), 'Valparaiso, Ind.': (-87.0611, 41.4731), 'Gary, Ind.': (-87.3366, 41.58109), 'Englewood (63d Street), Ill.': (-87.628146, 41.782933), 'Chicago, Ill.': (-87.638975, 41.878747)}
 PP['Fort Wayne, Ind.'] = (-85.136296, 41.071333)
 GP = {'Fort Wayne, Ind.': 'WAB_FORT_WAYNE_IN', 'Englewood (63d Street), Ill.': 'NYC_ENGLEWOOD_ILL', 'Chicago, Ill.': 'GN_CHICAGO_IL'}
 ab_lines.EXT_PLACE['prr'] = lambda name, own=None: (*PP[name], 'hand', 900)
@@ -69,10 +69,12 @@ def feed(which):
     return f
 ab_lines.EXT_GRAPH['sk:wab'] = lambda: ab_lines.make_graph(feed('wab'), tie_end=120, tie_loose=60, tie_each=True)
 ab_lines.EXT_GRAPH['sk:ann'] = lambda: ab_lines.make_graph(feed('ann'), tie_end=120, tie_loose=60, tie_each=True)
-PL = [([PP[a], PP[b]], 'est') for a, b in zip(list(PP), list(PP)[1:])]     # Fort Wayne - Chicago over the Pennsylvania: no track on file yet, straight from town to town, dashed
+# Fort Wayne - Chicago Union Station over the Pennsylvania (Brendan's KMZ, tools/prr_import.py; joins: prr_links.geojson)
+PL = [(f['geometry']['coordinates'], f['properties']['own']) for f in G('prr', 'prr.geojson') if f['properties']['folder'] in ('IN', 'IL') and any(-87.7 < p[0] < -85.0 and 41.0 < p[1] < 41.9 for p in f['geometry']['coordinates'])]
+PL += [(f['geometry']['coordinates'], f['properties']['own']) for f in G('prr', 'prr_links.geojson') if f['properties']['name'].startswith('Chicago')]
 def _pf(add):
     for c, own in PL: add(ab_lines._xy(c), 1.0, 'b', own)
-ab_lines.EXT_GRAPH['sk:prrw'] = lambda: ab_lines.make_graph(_pf, tie_end=60, tie_loose=30, tie_each=True)
+ab_lines.EXT_GRAPH['sk:prrw'] = lambda: ab_lines.make_graph(_pf, tie_end=150, tie_loose=60, tie_each=True)
 T = [('t011', 'St. Louis – Decatur – Chicago', ['to Chicago', 'to St. Louis']), ('t012', 'St. Louis – Decatur – Fort Wayne – Detroit', ['to Detroit', 'to St. Louis']), ('t014', 'Fort Wayne – Toledo', ['to Toledo', 'to Fort Wayne']),
      ('t015', 'St. Louis – Moberly – Kansas City', ['to Kansas City', 'to St. Louis']), ('t016', 'Centralia – Columbia', ['to Columbia', 'to Centralia']), ('t017', 'Moberly – Des Moines', ['to Des Moines', 'to Moberly']), ('t018', 'St. Louis – Moberly – Omaha', ['to Omaha', 'to St. Louis']),
      ('t020', 'Decatur – Springfield – Hannibal', ['to Hannibal', 'to Decatur']), ('t022', 'Gary – Montpelier', ['to Montpelier', 'to Gary'])]

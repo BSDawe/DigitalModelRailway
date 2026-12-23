@@ -5035,3 +5035,9 @@ stub-end runs agree with the printed miles.
 
 Illinois Central Table 40 (Brendan, 22 December 2026): Geismar, La. moved to the main line, by its printed mileage: the branch it stood on is an industrial spur built after 1948. Ethel, La. at his point on the main line (30 47 24.19 N, 91 7 52.82 W), from
 topographic maps of the time. Trains no longer run out and back at either. St. Gabriel falls back beside its town; Baton Rouge - Burnside 28.0 miles traced, 27.9 printed.
+
+## Version 476
+
+The Pennsylvania's track is in (Brendan's Mississippi Rails KMZ with his edits, 22 December 2026; tools/prr_import.py, traces/prr/): 11,680 miles, 88 lines gone before 1948 left out by the years in the file's own descriptions, joins at junctions and union
+stations in prr_links.geojson. First uses: the Wabash's Chicago - Detroit trains run Fort Wayne - Chicago on it (148.1 miles traced, 148.0 printed), no longer on straight dashed lines, and the New Haven's Philadelphia trains reach Broad Street Station on it.
+The Pennsylvania's own trains wait for the Guide's tables. New rule: Corridor trains that go on to another railway carry that railway's colour.

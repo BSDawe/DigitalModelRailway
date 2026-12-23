@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 475). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 476). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -114,13 +114,13 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cofg_build` | cofg (Central of Georgia, Dothan - Atlanta: the through Pullman) | asab_build (Dothan) | cofg_build.py, timetables_cofg/cofg_t001.csv, traces/cofg/cofg.geojson (tools/cofg_import.py) |
 | `bm_build` | bm (Boston & Maine: Guide Tables 6, 7, 8, 11, 12, 14, 17) | on_build (shared stations, Troy - Albany track) | bm_build.py, timetables_bm/bm_t*.csv (tools/bm_gen.py from timetables_bm/t*.py), traces/bm/bm.geojson (tools/bm_import.py) |
 | `lv_build` | lv_t001w/e, lv_t001wm/em (the Maple Leaf, New York - Buffalo; change at Depew for the CN), lv_t001r/re, lv_t001f/fe (Flemington Branch, CSVs written directly), lv_t002/e, lv_t003/e, lv_t005/e (Lehigh Valley: Guide Tables 1, 2, 3, 5, April 25, 1948) | on_build (shared stations, the CN Maple Leaf route Suspension Bridge - Buffalo) | lv_build.py, timetables_lv/lv_t*.csv (tools/lv_gen.py from timetables_lv/t*.py), traces/maritimes/lv.geojson, nec.geojson (PRR into Penn Station), traces/lv/brendan_hunter_connection.json (own prr), traces/lv/brendan_rochester_court_st.json |
-| `nh_build` | nh_t* : the New Haven by Guide table number: t009 (Springfield), t011 (Stamford locals), t001 / t019 (Shore Line), t004 (Washington, Philadelphia), t007 (State of Maine), t012 - t016 (Connecticut branches), t024 - t028, t031, t032, t035, t037, t040 - t045 (Boston side), t038 (Cape Codders) | nyc_build, bm_build (shared stations, joins) | nh_build.py, timetables_nh/*.csv (tools/nh_gen.py, nh_gen2.py - nh_gen4.py), traces/maritimes/nec.geojson, traces/nh/nh.geojson (tools/nh_import.py from the KMZ), springfield_link, broad_street, providence_union_station_brendan |
+| `nh_build` | nh_t* : the New Haven by Guide table number: t009 (Springfield), t011 (Stamford locals), t001 / t019 (Shore Line), t004 (Washington, Philadelphia), t007 (State of Maine), t012 - t016 (Connecticut branches), t024 - t028, t031, t032, t035, t037, t040 - t045 (Boston side), t038 (Cape Codders) | nyc_build, bm_build (shared stations, joins) | nh_build.py, timetables_nh/*.csv (tools/nh_gen.py, nh_gen2.py - nh_gen4.py), traces/maritimes/nec.geojson, traces/nh/nh.geojson (tools/nh_import.py from the KMZ), springfield_link, traces/prr/prr.geojson (Broad Street), providence_union_station_brendan |
 | `nyow_build` | nyow_m (Weehawken - Middletown - Walton), nyow_d (Walton - Delhi): New York, Ontario & Western | nyc_build (the West Shore, Weehawken and Cornwall) | nyow_build.py, timetables_nyow/*.csv and traces/nyow/points.json (tools/nyow_gen.py), traces/nyow/nyow.geojson (tools/nyow_import.py) |
 | `dlw_build` | dlw_t001* (Hoboken - Buffalo by Morristown / Boonton, old road, Interstate Express), dlw_t008*, dlw_t010*, dlw_t011*, suburban dlw_t003*, t004*, t006*, t017*: Delaware, Lackawanna & Western | nyc_build (Utica) | dlw_build.py, timetables_dlw/*.csv (tools/dlw_gen.py, tools/dlw_sub_gen.py), traces/dlw/dlw.geojson (tools/dlw_import.py) |
 | `dlw_ferry_build` | dlwf_b0/b1, dlwf_c0/c1 (DL&W ferries Barclay Street and Christopher Street - Hoboken) | dlw_build | dlw_ferry_build.py (times in the script) |
 | `tpw_build` | tpw_e, tpw_w, tpw_x (Toledo, Peoria & Western) | nyc_build (Peoria Union Station) | tpw_build.py, timetables_tpw/*.csv (tools/tpw_gbw_gen.py), traces/tpw/tpw.geojson |
 | `gbw_build` | gbw_e, gbw_w (Green Bay & Western) | – | gbw_build.py, timetables_gbw/*.csv (tools/tpw_gbw_gen.py), traces/gbw/gbw.geojson, brendan_winona.geojson, brendan_green_bay.geojson |
-| `wab_build` | wab_t011 ... wab_t022 (Wabash by Guide table), prr_t013 (its Chicago - Detroit trains over the Pennsylvania), ann_main (Ann Arbor) | nyc_build, milw_build, up_build, on_build, tpw_build (shared stations) | wab_build.py, timetables_wab/ (tools/wab_gen.py), timetables_aa/ (tools/aa_gen.py), traces/wab/ (tools/wab_import.py; brendan_chicago_approach, cwi_main, brendan_*), traces/kct/kct.geojson |
+| `wab_build` | wab_t011 ... wab_t022 (Wabash by Guide table), prr_t013 (its Chicago - Detroit trains over the Pennsylvania), ann_main (Ann Arbor) | nyc_build, milw_build, up_build, on_build, tpw_build (shared stations) | wab_build.py, timetables_wab/ (tools/wab_gen.py), timetables_aa/ (tools/aa_gen.py), traces/wab/ (tools/wab_import.py; brendan_chicago_approach, cwi_main, brendan_*), traces/kct/kct.geojson, traces/prr/ (tools/prr_import.py) |
 | `ann_ferry_build` | annf_* (Ann Arbor car ferries, Frankfort - Kewaunee, Manitowoc, Manistique, Menominee) | wab_build | ann_ferry_build.py, tools/aa_gen.py (BOATS), annf_legs.json (lane cache) |
 | `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
 | `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
@@ -302,6 +302,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Origins and destinations** (Brendan, 12 Dec 2026): a train's from / to (station boards, train rows, search) is always the city ("Chicago", "New York"), never the station ("Union Station", "Grand Central Terminal"), zoomed in or out; ends beyond the map lose their bracketed station too (cityOf in the page). Station panels and the map labels keep the station names. Boats: the place ("Nanaimo to Vancouver"), but a harbour ferry (a line under 15 km: West Shore, SF ferry, Arnold Transit ...) names the landing ("Weehawken to New York (Cortlandt Street ferry)"; Brendan, 12 Dec 2026).
 
 - **Unnumbered connecting trains** (Brendan, 8 Dec 2026): a connecting train with no number of its own is shown without a number, the connection named in its note (not the parent train's number).
+- **Northeast Corridor through trains** (Brendan, 22 Dec 2026): a train that goes on from the Pennsylvania's Corridor to another railway carries the onward railway's colour over the Pennsylvania too: the Southern 'owns' the Crescent, the Seaboard and the Atlantic Coast Line their Florida trains, and so on. The track keeps its owner's colour.
 - **Trackage rights** (Brendan, 7 Dec 2026): a railway with trackage rights runs over the owner's track (drawn in the owner's colour), not a tie of its own.
 - **Joint trains** (Brendan, 18 Dec 2026; the general approach): handed off like UP - SP at Ogden: each railway's piece over its own track in its own colour, joined at
   the handoff station so the train shows its whole timetable and route. handoffs.py (assembly) cuts the foreign piece and joins it (HANDOFF table).
@@ -440,6 +441,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 476: the Pennsylvania's track imported (tools/prr_import.py); Fort Wayne - Chicago and Broad Street Station on it.
 - 475: Geismar and Ethel, La. on the I.C. main line.
 - 474: queued fixes: Relay Depot, Chicago Central Station track, South Chicago, Illinois Central Electric, Potomac Edison, boat landing names; GB&W Green Bay station and its own depots.
 - 473: Kansas City by the Terminal Railway (Wabash over the Hannibal Bridge, U.P. by Armstrong); Toledo Union Station and Cherry Street Station; Winona station, joint GB&W / CB&Q.
@@ -525,7 +527,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 384: Catalina steamer on its 1948 time table; S.S. Richelieu Saguenay cruise; the Bateaux Blancs named (St. Lawrence, Tadoussac, Quebec in rotation).
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.
 - 382: the Arcade & Attica.
-- 381: UP - SP through trains joined again at Ogden.
 
 ## After each version
 
