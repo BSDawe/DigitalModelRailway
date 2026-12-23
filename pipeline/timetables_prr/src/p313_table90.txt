@@ -1,0 +1,105 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 313 (Brendan's image, 22 Dec 2026): Table 90, Baltimore - Harrisburg (the Northern Central), April 25, 1948. EASTERN STANDARD TIME. Table 92 (Georgetown - Rehoboth): freight service only: nothing.
+# Baltimore - Washington of the 500s, 47 and 51 is in Table 76; 58 and 59 (Liberty Limited, for Pittsburgh passengers only: q) are not there, so their Washington times are here. 513, 521, 535, 541 ...: the Washington times are connecting trains.
+# Baltimore, Calvert Station: the locals start and end there, daily except Sunday (e at the time); on Sundays they start and end at Pennsylvania Station. Its miles are Claude's.
+# q receives for Pittsburgh and beyond; y Saturday only (539); z Saturday only to discharge (554); s Sunday only; d to discharge; f on signal. 529, 532, 540, 543 do not run July 5.
+# 540 prints the daily sign with "Will not run July 5" and the daily-except-Sunday sign at Calvert Station: entered daily but July 5, on Sundays to Pennsylvania Station.
+@table t090n 90 Baltimore - York - Harrisburg
+@cols 513 535 571 521 47 505 529 541 59 543 569 531 523 539 575 545 51
+@days daily daily daily Sat daily exSun Tue,Wed,Thu,Fri daily daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily
+@name 47 The St. Louisan
+@name 59 Liberty Limited
+@name 569 The Red Arrow
+@name 531 Spirit of St. Louis, The Jeffersonian
+@name 539 The Clevelander, The Manhattan Limited, The American
+@name 575 The Sunshine Special, Dominion Express
+@name 51 The Statesman, The Pennsylvanian
+@start 3.45a 6.00a 8.03a 12.25p 1.17p 2.18p 3.28p 4.25p 4.30p 5.35p 6.15p 7.05p 8.10p 8.37p 9.12p 10.15p 11.22p
+@section A E
+-40.1 | Washington (Union Station) | . . . . . . . . q4.30 . . . . . . . .
+-1.3 | Baltimore (Calvert Station) | . e6.00 . 12.25 . . 3.28 e4.25 . 5.35 . . . . . e10.15 .
+0 | Baltimore (Penna. Station) | 3.45 6.07 8.03 12.29 1.17 2.18 3.32 4.34 q5.15 5.39 6.15 7.05 8.10 8.37 9.12 10.20 11.22
+2.3 | Woodberry | - f6.14 - f12.35 - 2.24 f3.38 f4.40 - f5.45 - - - - - f10.26 -
+5.0 | Mt. Washington | - 6.19 - 12.40 - 2.29 3.43 4.45 - 5.50 - - - - - f10.31 -
+5.6 | Bare Hills | - f6.20 - - - - f3.44 f4.46 - f5.52 - - - - - - -
+6.8 | Lake | - 6.25 - f12.45 - f2.33 f3.47 f4.49 - - - - - - - f10.37 -
+7.4 | Ruxton | 3.59 6.27 - 12.47 - 2.35 3.49 4.51 - 5.57 - - - - - f10.39 -
+8.2 | Riderwood | - 6.29 - 12.49 - 2.37 3.51 4.54 - 5.59 - - - - - f10.40 -
+9.5 | Lutherville | 4.04 6.33 - 12.52 - 2.40 3.55 4.58 - 6.02 - - - - - f10.43 -
+10.7 | Timonium | - 6.36 - 12.55 - f2.43 3.58 5.01 - f6.05 - - - - - f10.46 -
+11.9 | Padonia | - f6.38 - f12.57 - f2.45 f4.00 f5.03 - f6.09 - - - - - f10.48 -
+12.5 | Texas | - 6.39 - 12.59 - 2.48 4.02 5.05 - 6.11 - - - - - f10.49 -
+13.9 | Cockeysville | f4.11 6.43 - 1.02 - 2.52 4.05 5.09 - 6.12 - - - - - f10.52 -
+14.8 | Ashland | - f6.45 - f1.04 - f2.54 f4.07 f5.11 - f6.14 - - - - - - -
+16.8 | Phoenix | - 6.50 - f1.08 - f2.57 f4.11 f5.15 - f6.17 - - - - - f10.58 -
+18.6 | Sparks | - 6.54 - 1.12 - 3.01 f4.14 5.19 - f6.21 - - - - - f11.02 -
+19.5 | Glencoe | - f6.57 - 1.14 - f3.04 f4.17 5.22 - f6.23 - - - - - f11.04 -
+21.3 | Corbett | - f7.01 - f1.19 - f3.07 f4.21 5.26 - f6.27 - - - - - - -
+22.0 | Monkton | f4.24 7.04 - 1.21 - 3.10 f4.24 5.29 - f6.29 - - - - - f11.09 -
+24.0 | Blue Mount | - f7.08 - f1.25 - f3.15 f4.27 f5.33 - f6.32 - - - - - - -
+25.5 | White Hall | f4.30 7.11 - 1.29 - 3.20 f4.31 5.37 - f6.36 - - - - - f11.14 -
+26.2 | Graystone | f4.34 f7.13 - 1.31 - f3.22 f4.33 f5.39 - f6.38 - - - - - - -
+27.8 | Parkton | 4.44 7.17 - 1.35 - 3.27 4.38 5.43 - 6.42 - - - - - 11.20 -
+33.3 | Freeland | f4.56 . - . - f3.40 . . - . - - - - - . -
+36.1 | New Freedom | 5.04 . 9.05 . - 3.47 . . - . - - - y9.36 - . -
+37.6 | Shrewsbury | f5.08 . - . - f3.50 . . - . - - - - - . -
+40.8 | Glen Rock | 5.13 . 9.14 . - 3.56 . . - . - - - - - . -
+43.3 | Larue | f5.16 . - . - f4.01 . . - . - - - - - . -
+46.0 | Smyser | f5.23 . - . - f4.08 . . - . - - - - - . -
+56.2 | York | 5.57 . 9.39 . 2.47 4.28 . . q6.45 . 7.45 8.35 9.39 10.06 10.41 . 12.53
+60.6 | Emigsville | f6.04 . - . - f4.47 . . - . - - - - - . -
+63.9 | Mount Wolf | 6.11 . - . - 4.52 . . - . - - - - - . -
+67.4 | York Haven | 6.17 . - . - 4.58 . . - . - - - - - . -
+68.8 | Cly | 6.21 . - . - 5.01 . . - . - - - - - . -
+71.3 | Goldsboro | 6.26 . - . - 5.06 . . - . - - - - - . -
+80.1 | New Cumberland | 6.38 . - . - 5.18 . . - . - - - - - . -
+83.3 | Harrisburg | 6.50 . 10.25 . 3.30 5.30 . . q7.25 . 8.26 9.16 10.25 10.50 11.25 . 1.35
+
+@table t090s 90 Harrisburg - York - Baltimore
+@cols 538 532 504 534 568 58 536 574 530 502 540 554 528 562 544 518
+@days daily Tue,Wed,Thu,Fri,Sat daily exSun daily daily daily daily daily daily Tue,Wed,Thu,Fri,Sat,Sun daily daily daily daily daily
+@name 538 The Sunshine Special, The Clevelander, Manhattan Limited
+@name 504 The American
+@name 568 The Red Arrow
+@name 58 Liberty Limited
+@name 530 Spirit of St. Louis
+@name 554 Gotham Limited
+@start 3.35a 5.25a 4.35a 6.23a 5.20a 5.46a 7.30a 6.15a 7.05a 8.10a 2.45p 2.00p 6.04p 5.13p 6.14p 1.00a
+@section A E
+0.0 | Harrisburg | 3.35 . 4.35 . 5.20 5.46 . 6.15 7.05 8.10 . 2.00 . 5.13 6.14 1.00
+3.2 | New Cumberland | - . - . - - . - - - . z2.08 . 5.21 - -
+12.0 | Goldsboro | - . - . - - . - - - . z2.19 . 5.32 - f1.19
+14.5 | Cly | - . - . - - . - - - . z2.24 . 5.37 - -
+15.9 | York Haven | - . - . - - . - - - . z2.27 . 5.40 - -
+19.4 | Mount Wolf | - . - . - - . - - - . z2.32 . 5.47 - -
+22.7 | Emigsville | - . - . - - . - - - . z2.38 . f5.54 - -
+27.1 | York | 4.16 . 5.11 . 5.57 6.27 . 6.55 7.42 8.47 . 2.43 . 6.02 6.52 1.45
+37.3 | Smyser | - . - . - - . - - - . - . - - -
+40.0 | Larue | - . - . - - . - - - . - . - - -
+42.5 | Glen Rock | - . - . - - . - - 9.20 . z3.10 . 6.32 f7.22 f2.19
+45.7 | Shrewsbury | - . - . - - . - - - . - . - - -
+47.2 | New Freedom | - . - . - - . - - 9.31 . 3.21 . 6.42 f7.32 f2.27
+50.0 | Freeland | - . - . - - . - - - . - . - - -
+55.5 | Parkton | - 5.25 - 6.23 - - 7.30 - - 9.48 2.45 - 6.04 f6.58 f7.48 2.40
+57.1 | Graystone | - f5.27 - f6.26 - - f7.33 - - - f2.47 - f6.07 - - -
+57.8 | White Hall | - 5.30 - 6.29 - - 7.36 - - - f2.49 - 6.09 - - -
+59.3 | Blue Mount | - f5.33 - 6.32 - - f7.39 - - - f2.52 - f6.12 - - -
+61.3 | Monkton | - 5.36 - 6.35 - - 7.42 - - - 2.55 - 6.15 - - -
+62.0 | Corbett | - 5.38 - 6.38 - - f7.45 - - - 2.57 - 6.17 - - -
+63.8 | Glencoe | - 5.41 - 6.41 - - f7.48 - - f10.03 3.00 - 6.21 - - -
+64.7 | Sparks | - 5.43 - 6.43 - - 7.50 - - - 3.02 - 6.24 - - -
+66.5 | Phoenix | - 5.46 - 6.46 - - f7.53 - - - 3.05 - 6.27 - - -
+68.5 | Ashland | - f5.49 - 6.49 - - f7.56 - - - f3.08 - 6.30 - - -
+69.4 | Cockeysville | - 5.52 - 6.52 - - 7.59 - - 10.13 3.11 - 6.33 s7.22 - -
+70.8 | Texas | - 5.55 - 6.55 - - 8.02 - - - f3.14 - 6.36 - - -
+71.4 | Padonia | - f5.57 - f6.57 - - f8.04 - - - f3.16 - f6.38 - - -
+72.6 | Timonium | - 6.00 - 7.00 - - 8.07 - - - 3.19 - 6.41 - - -
+73.8 | Lutherville | - 6.03 - 7.03 - - 8.10 - - f10.21 3.22 - 6.43 - - -
+75.1 | Riderwood | - 6.06 - 7.06 - - 8.13 - - - 3.25 - 6.46 - - -
+75.9 | Ruxton | - 6.09 - 7.09 - - 8.16 - - f10.25 3.27 - 6.48 - f8.21 -
+76.5 | Lake | - f6.11 - f7.11 - - f8.18 - - - f3.29 - f6.50 - - -
+77.7 | Bare Hills | - f6.14 - f7.15 - - f8.21 - - - f3.32 - f6.53 - - -
+78.3 | Mt. Washington | - f6.17 - 7.17 - - 8.23 - - - 3.34 - 6.55 - - -
+81.0 | Woodberry | - f6.24 - f7.23 - - f8.29 - - - f3.40 - f7.00 - - -
+83.3 | Baltimore (Penna. Station) ar | 6.00 d6.31 6.50 d7.30 7.40 d8.04 d8.36 8.46 9.23 10.40 d3.46 4.22 d7.06 7.48 8.35 3.25
+84.6 | Baltimore (Calvert Station) ar | . 6.35 . 7.40 . . e8.40 . . . e3.50 . e7.10 . . .
+123.4 | Washington (Union Station) ar | . . . . . 8.50 . . . . . . . . . .

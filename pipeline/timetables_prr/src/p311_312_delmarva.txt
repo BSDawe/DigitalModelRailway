@@ -1,0 +1,314 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 311 and 312 (Brendan's images, 22 Dec 2026): Tables 78 (Delmarva Division), 79 (Virginia Ferry Corporation), 80, 81, 83, 84, 85 (branches; 86, the Centreville Branch, freight service only: nothing), April 25, 1948. EASTERN STANDARD TIME.
+# Philadelphia - Wilmington: 451, 461, 455, 463 and 462, 454, 460, 468 are in Table 75 (one train). 459 and 469 from Philadelphia 9.55 and 11.10 p.m., Wilmington 10.24 and 11.46; 469 New York 9.00 p.m. (Table 22). 450 on from Wilmington 10.55, Philadelphia (30th St.) 11.32, Broad Street 11.37 p.m. (d); D-16 on 9.06, Chester 9.21, 30th St. 9.38 p.m.
+# 459 (The Furlough): Sundays, but Monday July 5 instead of July 4. No sign says that any train here does not run on July 5.
+# D-16 is printed so. h = stops week-days only (454 at Townsend); d to discharge; y to discharge from Wilmington and beyond and to receive for Cape Charles and beyond.
+# The P.R.R.'s own steamer, Cape Charles - Old Point Comfort - Norfolk: Cape Charles 3.55 p.m. - Old Point Comfort 5.55 - Norfolk 6.50 p.m.; Cape Charles 6.55 a.m. - 8.55 - Norfolk 9.45 a.m.; Norfolk 10.20 a.m. - Old Point Comfort 11.20 - Cape Charles 1.20 p.m.; Norfolk 7.45 p.m. - 8.40 - Cape Charles 10.40 p.m.: daily. 24.0 and 36.0 miles.
+# Table 79, Virginia Ferry Corporation, Cape Charles - Little Creek (bus to Norfolk), daily. Leave Cape Charles 3.00 (arr. 4.45), 5.45 (7.30), 7.15, 8.45, 10.15, 11.45 a.m., 1.15, 2.45, 4.15, 5.45, 7.15, 8.45, 10.15, 11.45 p.m.: 1 h 45 min each.
+#   Leave Little Creek 3.30 a.m. (additional, no arrival printed), 5.00 (arr. 6.45), 6.30, 8.00, 9.30, 11.00 a.m., 12.30, 2.00, 3.30, 5.00, 6.30, 8.00, 9.30, 11.00 p.m.: 1 h 45 min each.
+# 498 is one train, Crisfield 4.30 p.m. - Princess Anne 6.10 - Delmar 6.50.
+@table t078s 78 Wilmington - Delmar - Cape Charles
+@cols 451 461 455 463 459 469
+@days exSun Sun daily exSun Mon,Sun daily
+@name 455 Del-Mar-Va Express
+@name 459 The Furlough
+@name 469 The Cavalier
+@start 7.10a 7.15a 10.50a 3.50p 10.30p 12.01a
+@section A E
+0 | Wilmington | 7.10 7.15 10.50 3.50 10.30 12.01
+6.3 | New Castle | 7.23 7.25 - 4.02 - -
+11.7 | Bear | 7.31 - - - - -
+16.4 | Kirkwood | 7.38 - - f4.17 - -
+20.6 | Mt. Pleasant | 7.46 - - - - -
+24.8 | Middletown | 7.55 f7.54 11.28 4.29 11.13 12.39
+29.0 | Townsend | 8.05 8.04 - 4.37 - -
+36.8 | Clayton (Smyrna) | 8.20 8.19 11.47 4.49 - 12.58
+42.4 | Cheswold | 8.28 f8.25 - f4.56 - -
+47.6 | Dover | 8.39 8.34 12.03 5.06 - 1.15
+50.7 | Wyoming | 8.44 f8.38 - 5.12 - -
+54.1 | Woodside | 8.51 - - f5.16 - -
+56.1 | Viola | 8.55 f8.45 - - - -
+58.3 | Felton | 8.59 f8.49 - 5.23 - -
+64.4 | Harrington (Milford) | 9.17 8.58 12.26 5.36 - 1.41
+68.1 | Farmington | 9.22 - - - - -
+72.4 | Greenwood | 9.30 f9.07 - 5.45 - -
+77.0 | Bridgeville | 9.38 f9.13 12.42 5.54 - 1.59
+79.9 | Cannon | f9.43 - - - - -
+84.2 | Seaford | 10.15 9.25 12.53 6.06 12.26 2.16
+90.4 | Laurel | 10.25 9.34 1.03 6.16 - 2.26
+97.3 | Delmar ar | 10.38 9.45 1.13 6.26 12.42 2.36
+97.3 | Delmar lv | 10.45 . 1.20 6.26 12.49 2.43
+103.2 | Salisbury | 11.01 . 1.33 6.38 1.00 3.07
+107.0 | Fruitland | 11.08 . - . - -
+110.2 | Eden | 11.14 . - . - -
+116.3 | Princess Anne | 11.24 . 1.50 . - 3.31
+124.6 | Costen | f11.35 . - . - -
+128.2 | Pocomoke | 11.45 . 2.07 . - 3.53
+132.1 | Beaver Dam | f11.50 . - . - -
+134.6 | New Church | 11.55 . - . - -
+137.6 | Lecato | 12.08 . 2.18 . d1.37 4.11
+138.7 | Oak Hall | 12.12 . - . - -
+140.0 | Makemie Park | 12.17 . - . - -
+142.3 | Hallwood | 12.21 . - . - 4.21
+144.0 | Mears | 12.25 . - . - -
+146.1 | Bloxom | 12.30 . - . - y4.27
+147.8 | Hopeton | 12.33 . - . - -
+149.7 | Parksley | 12.41 . 2.32 . - 4.34
+152.9 | Green Bush | 12.47 . - . - -
+155.3 | Tasley | 12.57 . 2.43 . 2.00 4.48
+157.0 | Onley | 1.02 . d2.45 . - -
+160.0 | Melfa | 1.07 . - . - -
+162.5 | Keller | 1.12 . 2.53 . - 5.01
+165.0 | Painter | 1.18 . - . - -
+167.9 | Belle Haven | f1.23 . - . - -
+169.3 | Exmore | 1.30 . 3.03 . - 5.13
+173.6 | Nassawadox | 1.38 . - . - -
+174.9 | Wierwood | 1.42 . - . - -
+176.4 | Birdsnest | 1.47 . - . - -
+179.2 | Machipongo | 1.53 . - . - -
+183.3 | Eastville | 2.02 . d3.20 . - 5.32
+186.2 | Cobbs | 2.08 . - . - -
+187.7 | Cheriton | 2.12 . - . - -
+192.3 | Cape Charles | 2.25 . 3.35 . 2.45 5.56
+
+@table t078n 78 Cape Charles - Delmar - Wilmington
+@cols 462 454 D-16 460 498 450 468
+@days exSun daily exSun Sun exSun exSun daily
+@name 454 Del-Mar-Va Express
+@name 468 The Cavalier
+@start 5.20a 1.40p 4.50p 6.15p 6.10p 3.20p 11.25p
+@section A E
+0.0 | Cape Charles | . 1.40 . . . 3.20 11.25
+4.6 | Cheriton | . - . . . 3.39 -
+6.1 | Cobbs | . - . . . 3.42 -
+9.0 | Eastville | . 1.55 . . . 3.49 -
+13.1 | Machipongo | . - . . . 4.02 -
+15.9 | Birdsnest | . - . . . 4.08 -
+17.4 | Wierwood | . - . . . f4.13 -
+18.7 | Nassawadox | . - . . . 4.18 -
+23.0 | Exmore | . 2.13 . . . 4.31 11.55
+24.4 | Belle Haven | . - . . . f4.35 -
+27.3 | Painter | . - . . . 4.39 -
+29.8 | Keller | . 2.24 . . . 4.49 12.05
+32.3 | Melfa | . - . . . 4.55 -
+35.3 | Onley | . - . . . 5.00 -
+37.0 | Tasley | . 2.36 . . . 5.08 12.20
+39.4 | Green Bush | . - . . . f5.13 -
+42.6 | Parksley | . 2.46 . . . 5.21 f12.30
+44.5 | Hopeton | . - . . . 5.25 -
+46.2 | Bloxom | . - . . . 5.29 -
+48.3 | Mears | . - . . . f5.32 -
+50.0 | Hallwood | . - . . . 5.40 -
+52.3 | Makemie Park | . - . . . 5.45 -
+53.6 | Oak Hall | . - . . . 5.49 -
+54.7 | Lecato | . 3.00 . . . 6.01 f12.45
+57.7 | New Church | . - . . . 6.07 -
+60.2 | Beaver Dam | . - . . . f6.12 -
+64.1 | Pocomoke | . 3.13 . . . 6.21 12.59
+67.7 | Costen | . - . . . f6.26 -
+76.0 | Princess Anne | . 3.29 . . 6.10 6.41 1.16
+82.1 | Eden | . - . . - - -
+85.3 | Fruitland | . - . . - - -
+89.1 | Salisbury | 5.20 3.49 . . 6.35 7.17 1.37
+95.0 | Delmar ar | 5.29 3.59 . . 6.50 7.37 1.49
+95.0 | Delmar lv | 5.29 4.06 4.50 6.15 . 7.45 1.56
+101.9 | Laurel | 5.37 4.16 5.00 6.24 . 7.57 f2.07
+108.1 | Seaford | 5.47 4.29 5.25 6.34 . 8.14 2.20
+112.4 | Cannon | - - - - . - -
+115.3 | Bridgeville | 5.57 d4.40 5.36 6.43 . 8.27 -
+119.9 | Greenwood | 6.04 - 5.43 6.50 . - -
+124.2 | Farmington | - - - - . - -
+127.9 | Harrington (Milford) | 6.15 4.56 6.10 7.00 . 8.46 f2.48
+134.0 | Felton | 6.23 - 6.19 7.07 . - -
+136.2 | Viola | f6.27 - - - . - -
+138.2 | Woodside | f6.31 - - - . - -
+141.6 | Wyoming | 6.36 - 6.32 f7.16 . - -
+144.7 | Dover | 6.43 5.18 6.47 7.24 . 9.12 f3.11
+149.9 | Cheswold | f6.49 - - - . f9.21 -
+155.5 | Clayton (Smyrna) | 6.58 5.31 7.28 7.46 . 9.32 f3.27
+163.3 | Townsend | 7.07 h5.41 f7.38 7.55 . - -
+167.5 | Middletown | 7.15 - 7.50 8.03 . 9.52 f3.48
+171.7 | Mt. Pleasant | f7.22 - - - . - -
+175.9 | Kirkwood | f7.27 - - - . - -
+180.6 | Bear | f7.36 - - - . - -
+186.0 | New Castle | 7.45 - - 8.27 . - -
+192.3 | Wilmington | 7.54 6.30 8.41 8.38 . 10.32 4.25
+
+@table t080o 80 Crisfield Branch: Princess Anne - Crisfield
+@cols 499
+@days exSun
+@start 11.34a
+@section A E
+0 | Princess Anne | 11.34
+5.5 | Westover | 12.05
+9.2 | Kingston | 12.20
+12.7 | Marion | 12.45
+18.6 | Pine Street (Crisfield) | 1.20
+19.2 | Crisfield | 1.50
+
+@table t080i 80 Crisfield Branch: Princess Anne - Crisfield (return)
+@cols 498
+@days exSun
+@start 4.30p
+@section A E
+0.0 | Crisfield | 4.30
+0.6 | Pine Street (Crisfield) | 4.35
+6.5 | Marion | 5.07
+10.0 | Kingston | 5.20
+13.7 | Westover | 5.35
+19.2 | Princess Anne | 6.10
+
+@table t081o 81 Delaware, Maryland and Virginia Branch: Harrington - Franklin City
+@cols 487
+@days exSun
+@start 9.35a
+@section A E
+0 | Harrington (Milford) | 9.35
+4.3 | Houston | 9.45
+8.3 | Milford | 9.57
+11.3 | Lincoln City | 10.05
+15.7 | Ellendale | 10.13
+23.9 | Georgetown | 10.34
+28.4 | Stockley | 10.45
+32.9 | Millsboro | 11.00
+36.6 | Dagsboro | 11.11
+38.8 | Frankford | 11.19
+43.0 | Selbyville | 11.35
+45.0 | Bishop | 11.41
+47.0 | Showell | 11.46
+52.0 | Berlin | 12.06
+58.5 | Queponco | 12.19
+65.7 | Snow Hill | 12.32
+71.5 | Girdletree | f12.42
+74.3 | Hursley | f12.47
+78.2 | Franklin City | 12.58
+
+@table t081i 81 Delaware, Maryland and Virginia Branch: Harrington - Franklin City (return)
+@cols 486
+@days exSun
+@start 1.30p
+@section A E
+0.0 | Franklin City | 1.30
+3.9 | Hursley | f1.38
+6.7 | Girdletree | f1.43
+12.5 | Snow Hill | 1.53
+19.7 | Queponco | 2.06
+26.2 | Berlin | 2.21
+31.2 | Showell | f2.29
+33.2 | Bishop | f2.34
+35.2 | Selbyville | 2.47
+39.4 | Frankford | 2.56
+41.6 | Dagsboro | 3.01
+45.3 | Millsboro | 3.10
+49.8 | Stockley | f3.19
+54.3 | Georgetown | 3.35
+62.5 | Ellendale | 3.50
+66.9 | Lincoln City | 3.58
+69.9 | Milford | 4.10
+73.9 | Houston | 4.21
+78.2 | Harrington (Milford) | 4.40
+
+@table t083o 83 Oxford Branch: Clayton - Easton - Oxford
+@cols 479 481 483
+@days exSun exSun Sun
+@start 4.55p 8.50a 8.20a
+@section A E
+0 | Clayton (Smyrna) | 4.55 8.50 8.20
+4.7 | Kenton | - 8.59 8.29
+9.6 | Hartly | f5.08 9.07 f8.36
+13.8 | Marydel | f5.15 9.16 f8.45
+16.6 | Henderson | f5.20 9.21 f8.52
+19.6 | Goldsboro | f5.25 9.28 f8.58
+23.8 | Greensboro | f5.30 9.38 9.07
+28.1 | Ridgely | 5.38 9.48 9.17
+32.3 | Queen Anne | f5.44 9.57 9.25
+36.1 | Cordova | f5.51 10.06 f9.33
+44.2 | Easton | 6.04 10.39 9.56
+50.5 | Trappe ar | . f10.52 f10.09
+50.5 | Trappe lv | . f10.52 f10.09
+54.2 | Oxford | . 10.59 10.15
+
+@table t083i 83 Oxford Branch: Clayton - Easton - Oxford (return)
+@cols 478 480 482
+@days exSun exSun Sun
+@start 5.39a 2.40p 5.55p
+@section A E
+0.0 | Oxford | . 2.40 5.55
+3.7 | Trappe ar | . 2.47 f6.03
+3.7 | Trappe lv | . 2.47 f6.03
+10.0 | Easton | 5.39 3.08 6.18
+18.1 | Cordova | f5.51 3.22 f6.30
+21.9 | Queen Anne | f5.57 3.33 f6.38
+26.1 | Ridgely | 6.04 3.43 6.46
+30.4 | Greensboro | f6.11 3.57 6.54
+34.6 | Goldsboro | f6.18 4.06 f7.02
+37.6 | Henderson | f6.23 4.14 -
+40.4 | Marydel | f6.28 4.21 f7.11
+44.6 | Hartly | f6.37 4.31 f7.20
+49.5 | Kenton | - 4.40 -
+54.2 | Clayton (Smyrna) | 6.50 4.50 7.35
+
+@table t084o 84 Chestertown Branch: Townsend - Chestertown
+@cols 471
+@days exSun
+@start 8.25a
+@section A E
+0 | Townsend | 8.25
+3.8 | Vandyke | f8.31
+5.9 | Golt | f8.37
+9.2 | Massey | 9.19
+12.8 | Lambson | f9.26
+15.1 | Black | f9.32
+18.3 | Kennedyville | 9.39
+20.7 | Still Pond | f9.44
+22.2 | Lynch | f9.48
+24.4 | Worton | f9.53
+29.4 | Chestertown | 10.35
+
+@table t084i 84 Chestertown Branch: Townsend - Chestertown (return)
+@cols 470
+@days exSun
+@start 4.00p
+@section A E
+0.0 | Chestertown | 4.00
+5.0 | Worton | f4.16
+7.2 | Lynch | f4.22
+8.7 | Still Pond | f4.28
+11.1 | Kennedyville | 4.36
+14.3 | Black | f4.45
+16.6 | Lambson | f4.55
+20.2 | Massey | 5.05
+23.5 | Golt | f5.13
+25.6 | Vandyke | f5.17
+29.4 | Townsend | 5.35
+
+@table t085o 85 Cambridge Branch: Seaford - Cambridge
+@cols 493 495
+@days exSun Sun
+@start 10.40a 9.30a
+@section A E
+0 | Seaford | 10.40 9.30
+9.7 | Federalsburg | 11.05 9.47
+13.5 | Williamsburg | f11.13 f9.54
+15.8 | Hurlock | 11.23 10.04
+19.9 | East New Market | 11.32 10.12
+24.3 | Linkwood | 11.41 10.20
+27.0 | Airey | f11.46 f10.25
+29.5 | Thompson | f11.52 f10.30
+32.1 | Washington Street (Cambridge) | f11.57 f10.35
+32.8 | Cambridge | 12.01 10.38
+
+@table t085i 85 Cambridge Branch: Seaford - Cambridge (return)
+@cols 492
+@days daily
+@start 2.50p
+@section A E
+0.0 | Cambridge | 2.50
+0.7 | Washington Street (Cambridge) | f2.52
+3.3 | Thompson | f2.58
+5.8 | Airey | f3.03
+8.5 | Linkwood | 3.08
+12.9 | East New Market | 3.15
+17.0 | Hurlock | 3.30
+19.3 | Williamsburg | f3.35
+23.1 | Federalsburg | 3.47
+32.8 | Seaford | 4.10

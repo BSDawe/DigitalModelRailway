@@ -1,0 +1,94 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 309 (Brendan's image, 22 Dec 2026): Table 76, Baltimore - Washington, April 25, 1948. EASTERN STANDARD TIME. Every stop; the Fort George G. Meade rows are buses from Odenton (left out).
+# The 500s are the Washington sections of the western trains, Harrisburg - Washington (Table 90).
+# Days: as printed at Baltimore. 145 (x Mondays, also July 6), 449 the same; 161 runs Tuesday July 6 instead of Monday July 5 (it left New York on July 5): Mondays otherwise. 431 not July 6.
+# Baltimore is the leaving time southward (Table 73 the arriving time) and the arriving time northward. n (natural sign) 504 at Edmondson: daily except Saturday and Sunday; s Sundays only; v to discharge, daily except Sunday; f on signal.
+# 160 arrives Baltimore 8.40 here and in Table 20; 102 12.44.
+@table t076s 76 Baltimore - Washington
+@cols 135 141 145 161 449 431 101 407 405 411 538 107 504 119 568 401 117 574 530 131 109 502 169 111 115 121 123 125 419 554 175 129 153 177 562 429 544 155 137 171 143
+@days daily daily Mon,Tue Mon,Tue Mon,Tue Wed,Thu,Fri,Sat,Sun daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat exSun daily daily daily daily daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily daily daily daily daily daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily Mon,Tue,Wed,Thu,Fri,Sun daily daily daily daily daily
+@name 141 Havana Special
+@name 538 Manhattan Limited, The Sunshine Special, The Clevelander
+@name 504 The American
+@name 568 The Red Arrow
+@name 530 Spirit of St. Louis
+@name 131 The Legion
+@name 109 The Speaker
+@name 502 Pennsylvania Limited
+@name 169 The Washingtonian
+@name 111 The Legislator
+@name 115 The President
+@name 121 The Representative
+@name 123 The Judiciary
+@name 125 The Executive
+@name 554 Gotham Limited
+@name 175 The Colonial
+@name 129 The Potomac
+@name 153 The Congressional
+@name 177 The Senator
+@name 544 The Duquesne
+@name 155 The Embassy
+@name 137 The Mount Vernon
+@name 171 The Patriot
+@name 143 The Arlington
+@start 12.30a 1.03a 2.13a 2.54a 4.00a 4.07a 4.30a 4.35a 5.30a 5.37a 6.07a 6.15a 6.57a 7.12a 7.47a 8.15a 8.40a 8.55a 9.28a 10.02a 10.43a 10.50a 11.27a 11.48a 12.43p 1.42p 2.45p 3.43p 4.20p 4.29p 4.45p 5.50p 6.24p 7.42p 7.59p 8.40p 8.48p 8.53p 9.42p 10.04p 10.40p
+@section A E
+0 | Baltimore (Penna. Station) | 12.30 1.03 2.13 2.54 4.00 4.07 4.30 4.35 5.30 5.37 6.07 6.15 6.57 7.12 7.47 8.15 8.40 8.55 9.28 10.02 10.43 10.50 11.27 11.48 12.43 1.42 2.45 3.43 4.20 4.29 4.45 5.50 6.24 7.42 7.59 8.40 8.48 8.53 9.42 10.04 10.40
+2.7 | Edmondson (Baltimore) | - - - - - - - 4.41 5.37 5.44 - 6.22 n7.04 - - - - - - - - - - - - - - - 4.26 - - - - - - - - - - - -
+4.1 | Frederick Road (Baltimore) | - - - - - - - 4.44 5.41 - - 6.26 - - - - - - - - - - - - - - - - 4.28 - - - - - - - - - - - -
+7.2 | Halethorpe | - - - - - - - f4.48 5.45 - - 6.31 - - - - - - - - - - - - - - - - 4.31 - - - - - - - - - - - -
+12.9 | Harman | - - - - - - - f4.56 - 5.57 - - - - - - - - - - - - - - - - - - 4.42 - - - - - - - - - - - -
+17.8 | Odenton | - - 2.34 - - - - f5.03 5.55 6.06 - 6.42 - - - 8.34 - - - - - - 11.48 - - - - - 4.50 - - - - - - 9.00 - - - - -
+20.6 | Patuxent | - - - - - - - f5.07 - f6.10 - - - - - - - - - - - - - - - - - - f4.55 - - - - - - - - - - - -
+24.8 | Bowie | - - - - - - - 5.15 6.03 6.18 - 6.50 - - - 8.41 - - - s10.27 - 11.18 - - - - - 4.09 5.13 - - - - - - 9.07 - - - - -
+27.3 | Glenndale | - - - - - - - 5.19 f6.05 6.23 - - - - - - - - - - - - - - - - - - f5.19 - - - - - - - - - - - -
+28.9 | Seabrook | - - - - - - - 5.22 6.08 6.26 - - - - - - - - - s10.30 - - - - - - - - f5.23 - - - - - - - - - - - -
+30.3 | Lanham | - - - - - - - 5.25 - 6.29 - - - - - - - - - - - - - - - - - - f5.27 - - - - - - - - - - - -
+33.0 | Landover | - - - - - - - 5.29 - 6.33 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+34.5 | Cheverly | - - - - - - - - - 6.36 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+40.1 | Washington (Union Station) ar | 1.10 1.45 3.00 3.35 4.50 5.00 5.15 5.40 6.25 6.45 6.55 7.10 7.40 8.00 8.30 9.00 9.20 9.35 10.10 10.45 11.25 11.35 12.10 12.30 1.25 2.25 3.25 4.25 5.40 5.10 5.30 6.30 7.05 8.25 8.40 9.25 9.30 9.35 10.25 10.45 11.20
+
+@table t076n 76 Washington - Baltimore
+@cols 440 400 Adv.118 404 116 120 571 124 174 126 130 176 47 132 412 170 152 168 420 142 422 428 154 424 569 156 531 100 158 523 539 160 198 575 162 150 172 51 102
+@days Mon Tue,Wed,Thu,Fri,Sat,Sun daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily daily daily daily exSun daily daily daily daily daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri daily exSun daily daily daily Sun exSun daily daily exSun Sun daily daily daily daily daily daily
+@name 120 The Speaker
+@name 124 The President
+@name 174 The Colonial
+@name 126 The Legislator
+@name 130 The Judiciary
+@name 176 The Senator
+@name 47 The St. Louisan
+@name 132 The Executive
+@name 170 The Patriot
+@name 152 The Congressional
+@name 168 The Montrealer
+@name 142 The Executive
+@name 154 The Embassy
+@name 569 The Red Arrow
+@name 156 The Mount Vernon
+@name 531 Spirit of St. Louis, The Jeffersonian
+@name 100 The Arlington
+@name 158 The Arlington
+@name 539 The Clevelander, Manhattan Limited, The American
+@name 160 The Constitution
+@name 198 The Constitution
+@name 575 The Sunshine Special, Dominion Express
+@name 150 The Potomac
+@name 172 The Federal
+@name 51 The Statesman, The Pennsylvania[n]
+@name 102 The Edison
+@start 12.35a 1.30a 4.45a 5.48a 6.00a 7.00a 7.10a 8.00a 9.00a 10.00a 11.00a 12.00p 12.30p 1.00p 1.05p 2.00p 3.00p 3.10p 3.30p 4.00p 4.10p 4.48p 5.00p 5.23p 5.30p 6.00p 6.20p 7.00p 7.00p 7.20p 7.50p 8.00p 8.00p 8.25p 8.30p 9.00p 10.00p 10.25p 11.59p
+@section A E
+0.0 | Washington (Union Station) | 12.35 1.30 4.45 5.48 6.00 7.00 7.10 8.00 9.00 10.00 11.00 12.00 12.30 1.00 1.05 2.00 3.00 3.10 3.30 4.00 4.10 4.48 5.00 5.23 5.30 6.00 6.20 7.00 7.00 7.20 7.50 8.00 8.00 8.25 8.30 9.00 10.00 10.25 11.59
+5.6 | Cheverly | - - - - - - - - - - - - - - - - - - - - 4.19 - - f5.31 - - - - - - - - - - - - - - -
+7.1 | Landover | - - - - - - - - - - - - - - f1.16 - - - - - 4.21 - - f5.34 - - - - - - - - - - - - - - -
+9.8 | Lanham | - - - 6.01 - - - - - - - - - - f1.20 - - - - - 4.25 - - 5.38 - - - - - - - - - - f8.43 - - - -
+11.2 | Seabrook | - - - 6.04 - - - - - - - - - - f1.24 - - - - - 4.28 - - 5.41 - - - - - - - - - - f8.47 - - - -
+12.8 | Glenndale | - - - 6.07 - - - - - - - - - - f1.27 - - - - - 4.31 - - 5.43 - - - - - - - - - - f8.51 - - - -
+15.3 | Bowie | f12.53 f1.48 - 6.12 - - 7.27 - - - - - - - 1.32 - - - s3.46 - 4.37 - - 5.48 - - - - - - - - - - 8.56 - - - -
+19.5 | Patuxent | - - - 6.19 - - - - - - - - - - - - - - - - f4.44 - - f5.55 - - - - - - - - - - - - - - -
+22.3 | Odenton | 1.01 1.55 - 6.25 - - 7.36 - - - - - - - 1.42 - - - 3.54 - 4.50 - - 5.59 - - - - - - - - - - 9.04 - - - -
+27.2 | Harman | - - - 6.31 - - - - - - - - - - f1.49 - - - - - 4.57 - - f6.05 - - - - - - - - - - - - - - -
+32.9 | Halethorpe | - - - 6.43 - - - - - - - - - - - - - - - - 5.08 - - f6.13 - - - - - - - - - - - - - - -
+36.0 | Frederick Road (Baltimore) | - - - 6.50 - - - - - - - - - - - - - - v4.08 - 5.13 - - 6.17 - - - - - - - - - - - - - - -
+37.4 | Edmondson (Baltimore) | - - - 6.53 - - - - - - - - - - - - - - 4.11 v4.36 5.18 5.25 - 6.20 - - - - - - - - - - - - - - -
+40.1 | Baltimore (Penna. Station) ar | 1.21 2.15 5.30 7.01 6.42 7.43 7.56 8.42 9.41 10.42 11.43 12.42 1.10 1.43 2.05 2.42 3.41 3.57 4.19 4.45 5.25 5.33 5.43 6.27 6.10 6.43 7.00 7.42 7.48 8.01 8.30 8.40 8.41 9.05 9.25 9.43 10.43 11.05 12.44

@@ -1,0 +1,75 @@
+# Pennsylvania Railroad, Official Guide, May 1948, page 314 (Brendan's image, 22 Dec 2026): Table 93, Philadelphia Division, Philadelphia - Harrisburg, April 25, 1948. EASTERN STANDARD TIME. New York times: Table 22; beyond Harrisburg: Table 13. Local service Philadelphia - Paoli: Table 94.
+# Every stop between Philadelphia and Harrisburg: use these rows for the trains also in Table 13. The electric engines run through; motor trains: 605, 609, 617, 619, 621 (to Parkesburg or Lancaster).
+# Signs: c to receive; d to discharge; e Saturdays to discharge; g for points west of Pittsburgh; i for Altoona and beyond; n Sundays on signal; s Sundays only; t for Lancaster, Pittsburgh and beyond; y for Pittsburgh and beyond.
+# Lancaster - Columbia - York: the connecting trains are in Table 102 with their numbers (551 - 565). 61's York time is that of a sleeping car by Harrisburg.
+@table t093w 93 Philadelphia - Harrisburg
+@cols 605 13 619 601 615 15 25 19 75 33 609 617 5 631 77 621 49 527 29 69 41 71 31 65 581 39 67 23 35 37 61 79 11
+@days exSun daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Sun exSun daily daily daily daily Tue,Wed,Thu,Fri,Sat exSun daily daily daily Tue,Wed,Thu,Fri daily Tue,Wed,Thu,Fri,Sat daily daily daily daily daily daily daily daily daily daily daily daily daily daily daily
+@name 601 The Governor
+@name 25 The Metropolitan
+@name 75 The Duquesne
+@name 33 The St. Louisan
+@name 5 Pennsylvania Limited
+@name 77 The Trail Blazer
+@name 49 The General
+@name 527 The Susquehannock
+@name 29 Broadway Limited
+@name 69 The Red Arrow
+@name 41 Cincinnati Limited
+@name 71 The Admiral
+@name 31 Spirit of St. Louis
+@name 65 The Jeffersonian
+@name 39 The Clevelander
+@name 67 The American
+@name 23 Manhattan Limited, The Akronite
+@name 35 Pittsburgh Night Express
+@name 37 Iron City Express
+@name 61 The Pittsburgher
+@name 79 The Pennsylvanian
+@start 1.40a 4.19a 5.00a 6.40a 7.10a 7.10a 8.35a 11.10a 11.32a 1.49p 2.45p 3.45p 3.56p 4.03p 4.34p 4.50p 5.09p 5.40p 6.21p 6.43p 6.55p 7.14p 7.38p 7.46p 8.10p 9.07p 9.19p 9.31p 10.25p 11.51p 12.29a 1.08a 1.29a
+@section A E
+-1 | North Philadelphia | . 4.19 . . . . 8.35 . 11.32 c1.49 . . c3.56 . i4.34 . c5.09 . g6.21 c6.43 c6.55 c7.14 c7.38 t7.46 . t9.07 c9.19 c9.31 . c11.51 c12.29 g1.08 1.29
+0 | Philadelphia (Broad St.) | . . . 6.40 7.10 7.10 . 11.10 12.05 . . . . 4.03 . . . 5.40 . . . . . . 8.10 . . . 10.25 . . . .
+0 | Philadelphia (Broad St. Suburban Station) | 1.40 . 5.00 . . . . . . . 2.45 3.45 . . . 4.50 . . . . . . . . . . . . . . . . .
+0.9 | Philadelphia (30th St.) | 1.45 - 5.03 6.44 7.14 7.15 - 11.17 12.09 - 2.48 3.50 - 4.07 - 4.53 - 5.44 - - - - - - 8.15 - - - 10.30 - - - -
+4.1 | 52nd Street | - - 5.08 - - - - - - - 2.53 3.56 - - - - - - - - - - - - - - - - - - - - -
+5.6 | Overbrook | - - 5.11 - - - - - - - 2.56 3.59 - - - - - - - - - - - - - - - - - - - - -
+6.1 | Merion | - - 5.13 - - - - - - - 2.58 4.01 - - - - - - - - - - - - - - - - - - - - -
+7.0 | Narberth | 1.55 - 5.15 - - - - - - - 3.00 4.04 - - - - - - - - - - - - - - - - - - - - -
+7.6 | Wynnewood | - - 5.18 - - - - - - - 3.02 4.06 - - - - - - - - - - - - - - - - - - - - -
+8.6 | Ardmore | 2.02 - 5.21 - - - - - - - 3.04 4.09 - - - - - - - - - - - - - - - - - - - - -
+9.3 | Haverford | 2.04 - 5.23 - - - - - - - 3.06 4.11 - - - - - - - - - - - - - - - - - - - - -
+10.3 | Bryn Mawr | 2.09 - 5.25 - - - - - - - 3.08 4.15 - - - - - - - - - - - - - - - - - - - - -
+11.0 | Rosemont | - - 5.27 - - - - - - - 3.10 4.17 - - - - - - - - - - - - - - - - - - - - -
+12.1 | Villanova | - - 5.29 - - - - - - - 3.12 4.19 - - - - - - - - - - - - - - - - - - - - -
+13.1 | Radnor | - - 5.31 - - - - - - - 3.14 4.21 - - - - - - - - - - - - - - - - - - - - -
+13.9 | St. Davids | - - 5.33 - - - - - - - 3.16 4.23 - - - - - - - - - - - - - - - - - - - - -
+14.6 | Wayne | 2.18 - 5.35 - - - - - - - 3.18 4.25 - - - - - - - - - - - - - - - - - - - - -
+15.5 | Strafford | - - 5.37 - - - - - - - 3.20 4.27 - - - - - - - - - - - - - - - - - - - - -
+16.6 | Devon | f2.22 - 5.39 - - - - - - - 3.22 4.29 - - - - - - - - - - - - - - - - - - - - -
+17.7 | Berwyn | f2.24 - 5.41 - - - - - - - 3.24 4.32 - - - - - - - - - - - - - - - - - - - - -
+18.7 | Daylesford | - - - - - - - - - - - f4.34 - - - - - - - - - - - - - - - - - - - - -
+20.0 | Paoli | 2.28 - 5.45 7.08 7.39 7.42 9.07 11.45 12.38 2.16 3.29 4.38 4.24 4.33 i5.05 5.17 5.36 6.12 g6.46 7.10 7.22 7.42 8.03 t8.11 8.47 t9.35 9.46 9.58 10.57 - - - -
+21.7 | Malvern | f2.33 - f5.48 - - - - - - - - f4.42 - - - f5.19 - - - - - - - - - - - - - - - - -
+24.0 | Frazer | - - f5.52 - - - - n11.50 - - - f4.46 - - - f5.22 - - - - - - - - - - - - - - - - -
+25.5 | Glen Loch | - - f5.54 - f7.45 e7.48 - - - - - f4.49 - - - f5.24 - - - - - - - - - - - - - - - - -
+26.8 | Ship Road | - - f5.56 - - - - - - - - f4.51 - - - f5.26 - - - - - - - - - - - - - - - - -
+27.5 | Whiteland | - - f5.58 - - - - - - - - f4.53 - - - f5.28 - - - - - - - - - - - - - - - - -
+28.5 | Whitford | - - f6.00 - - - - - - - - f4.55 - - - f5.30 - - - - - - - - - - - - - - - - -
+32.6 | Downingtown | 2.48 - 6.07 - 7.53 7.56 9.21 11.59 - - 3.47 5.01 - 4.47 - 5.35 - - - - - - - - 9.00 - - - 11.11 - - - -
+35.0 | Thorndale | - - f6.11 - - - - - - - - f5.04 - - - f5.38 - - - - - - - - - - - - - - - - -
+38.6 | Coatesville | 3.02 - 6.16 7.25 8.01 8.05 9.30 12.08 12.57 - 3.55 5.11 4.42 4.55 - 5.44 - 6.30 - - - - - - 9.08 - - - 11.20 - - - -
+44.3 | Parkesburg | 3.12 - 6.25 - 8.09 8.14 - 12.16 - - 4.04 5.20 - 5.03 - 5.51 - - - - - - - - 9.15 - - - - - - - -
+47.1 | Atglen | 3.17 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+48.5 | Christiana | 3.22 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+51.1 | Gap | 3.26 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+56.6 | Leaman Place | 3.31 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+58.0 | Gordonville | 3.35 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+61.1 | Bird-in-Hand | 3.42 - . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+67.9 | Lancaster ar | 3.56 5.55 . 7.52 8.32 8.43 10.00 12.43 1.26 3.00 . . 5.11 5.29 y5.50 . 6.20 6.59 - 7.53 8.05 8.28 8.46 8.55 9.37 10.19 - - 11.54 1.02 - - -
+67.9 | Lancaster lv | . 5.55 . 7.52 8.32 8.43 10.00 12.43 1.26 3.00 . . 5.11 5.29 y5.50 . 6.20 6.59 - 7.53 8.05 8.28 8.46 8.55 9.57 10.19 - - 11.54 1.02 - - -
+79.4 | Mount Joy | . 6.08 . - 8.44 8.55 - - - - . . - 5.43 - . - - - - - - - - - - - - - - - - -
+80.6 | Florin | . 6.12 . - - - - - - - . . - - - . - - - - - - - - - - - - - - - - -
+86.2 | Elizabethtown | . 6.22 . - 8.53 9.07 - - - - . . - 5.54 - . - - - - - - - - 10.21 - - - - - - - -
+93.7 | Middletown | . 6.33 . - 9.03 9.21 - - - - . . - 6.05 - . - - - - - - - - s10.29 - - - - - - - -
+103.2 | Harrisburg | . 6.45 . 8.25 9.15 9.35 10.34 1.25 2.00 3.34 . . 5.45 6.20 y6.25 . 6.54 7.36 g8.01 8.28 8.40 9.04 9.20 y9.30 10.44 g10.54 11.06 11.18 12.34 1.40 2.16 2.51 3.19
