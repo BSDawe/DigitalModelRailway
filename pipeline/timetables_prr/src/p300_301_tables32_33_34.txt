@@ -1,0 +1,184 @@
+# Pennsylvania Railroad, Official Guide, May 1948, pages 300 and 301 (Brendan's images, 22 Dec 2026): Tables 32, 33 and 34, April 25, 1948. EASTERN STANDARD TIME. Table 37 (Kinkora Branch) is freight service only: nothing.
+# Table 32: "Schedule effective April 25 to June 26, inclusive": the July schedule is not in this Guide; used as the nearest. The buses Toms River - Island Heights / Seaside Park - Point Pleasant are left out. The wharf at Market Street, Philadelphia, is the P.R.R. ferry's: Philadelphia - Camden across the Delaware is a boat (8 - 10 minutes).
+# Table 33: trains to and from Philadelphia, Broad Street run by Frankford Junction and the Delair bridge; those to and from Market Street Wharf by Camden (boat). 2566 and 2571 do not run June 14 to September 7: left out. The Trenton - New York rows are connecting trains except for 1070 - 1080, which are in Table 22 (Trenton leaving times there).
+# p = discharges (receives) passengers from (for) Bordentown, Palmyra and intermediate points only; z on Saturday...: 1070 at Haddonfield, "will not stop July 5 or September 6".
+# Table 34: New York - Trenton by Perth Amboy and Jamesburg (the old Camden & Amboy, South Amboy - Jamesburg - Monmouth Junction).
+@table t032e 32 Philadelphia - Pemberton - Toms River - Barnegat Pier
+@cols 991 993 977 979 997 983 987 989
+@days Sun exSun Sat Sat exSun Mon,Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri
+@start 6.40a 8.25a 11.40a 12.35p 3.10p 4.10p 4.35p 5.05p
+@section A E
+0 | Philadelphia (Market Street Wharf) | 6.40 8.25 11.40 12.35 3.10 4.10 4.35 5.05
+1.0 | Camden | 6.48 8.33 11.50 12.43 3.23 4.20 4.43 5.14
+1.6 | Broadway (Camden) | 6.51 8.36 11.53 12.46 3.26 4.23 4.46 5.17
+5.1 | West Merchantville | - - 12.02 f12.53 - 4.30 4.53 5.24
+5.7 | Merchantville | f7.00 8.48 12.04 12.55 3.38 4.32 4.55 5.26
+6.6 | Pensauken | - - f12.07 f12.58 - 4.34 4.57 5.28
+8.2 | Maple Shade | - f8.53 12.10 1.01 f3.43 4.37 5.00 5.31
+9.3 | Lenola | - - 12.13 1.04 f3.46 4.40 5.03 5.34
+10.8 | West Moorestown | - 9.01 12.17 1.08 3.50 4.44 5.07 5.38
+11.4 | Moorestown | f7.10 9.05 12.19 1.11 3.54 4.46 5.09 5.40
+12.1 | Stanwick Avenue (Moorestown) | - - 12.22 1.14 f3.56 4.49 5.12 5.43
+14.1 | Hartford | - - 12.26 1.18 f4.00 4.53 5.16 f5.47
+15.4 | Masonville | - f9.15 12.30 1.22 f4.04 4.57 5.20 f5.51
+17.9 | Hainesport | - - 12.34 1.26 f4.08 5.01 5.24 f5.55
+19.7 | Mt. Holly | 7.23 9.27 12.39 1.31 4.14 5.06 5.29 6.00
+22.2 | Smithville | - 9.32 f12.44 f1.36 f4.19 f5.11 f5.34 f6.05
+23.1 | Ewansville | - - f12.46 f1.38 f4.22 f5.13 f5.36 f6.07
+24.3 | Birmingham | f7.30 9.37 f12.49 f1.41 4.25 f5.16 f5.39 f6.10
+25.8 | Pemberton | . . 12.53 1.46 . 5.21 5.44 6.15
+25.8 | South Pemberton | f7.32 9.40 . . 4.28 . . .
+29.0 | New Lisbon | f7.39 f9.47 . . f4.35 . . .
+31.2 | Browns Mills | - f9.51 . . f4.39 . . .
+34.6 | Upton | f7.48 f9.57 . . f4.45 . . .
+42.8 | Whitings | f8.01 10.10 . . 4.57 . . .
+44.6 | Keswick Grove | f8.04 f10.13 . . f5.00 . . .
+52.3 | Toms River | 8.20 10.29 . . 5.14 . . .
+52.9 | Beachwood | f8.23 f10.32 . . f5.17 . . .
+54.3 | Pine Beach | f8.27 f10.35 . . f5.20 . . .
+55.9 | Ocean Gate | f8.42 f10.50 . . f5.23 . . .
+57.4 | Barnegat Pier | 8.45 10.53 . . 5.25 . . .
+
+@table t032w 32 Barnegat Pier - Toms River - Pemberton - Philadelphia
+@cols 980 982 984 988 992 996
+@days exSun exSun exSun exSun exSun Sun
+@start 5.11a 5.47a 6.15a 6.46a 2.10p 5.00p
+@section A E
+0.0 | Barnegat Pier | . . . 6.46 2.10 5.00
+1.5 | Ocean Gate | . . . f6.49 f2.12 f5.03
+3.1 | Pine Beach | . . . f6.52 f2.15 f5.09
+4.5 | Beachwood | . . . f6.55 f2.18 f5.12
+5.1 | Toms River | . . . 6.58 2.21 5.22
+12.8 | Keswick Grove | . . . f7.11 f2.37 f5.33
+14.6 | Whitings | . . . 7.14 2.43 f5.37
+22.8 | Upton | . . . f7.26 f2.55 f5.49
+26.2 | Browns Mills | . . . f7.32 f3.01 -
+28.4 | New Lisbon | . . . f7.36 f3.05 f5.58
+31.6 | South Pemberton | . . . f7.43 3.12 f6.05
+31.6 | Pemberton | 5.11 5.47 6.15 . . .
+33.1 | Birmingham | f5.16 f5.52 f6.20 7.46 3.17 f6.08
+34.3 | Ewansville | f5.19 f5.55 f6.23 f7.49 - -
+35.2 | Smithville | f5.22 f5.58 f6.26 f7.52 f3.21 -
+37.7 | Mt. Holly | 5.27 6.03 6.31 7.57 3.35 6.15
+39.5 | Hainesport | f5.31 6.07 6.35 - - -
+42.0 | Masonville | f5.35 6.11 6.39 - f3.42 -
+43.3 | Hartford | 5.38 6.14 6.42 - f3.45 -
+45.3 | Stanwick Avenue (Moorestown) | 5.43 6.19 6.47 f8.08 - -
+46.0 | Moorestown | 5.45 6.21 6.49 8.11 3.58 f6.29
+46.6 | West Moorestown | 5.47 6.22 6.51 8.14 4.01 -
+48.1 | Lenola | 5.50 6.26 6.55 f8.17 f4.05 -
+49.2 | Maple Shade | 5.53 6.29 6.58 f8.20 f4.09 -
+50.8 | Pensauken | f5.56 6.32 - - - -
+51.7 | Merchantville | 5.59 6.35 7.02 8.25 4.16 6.39
+52.3 | West Merchantville | 6.01 6.37 f7.04 - - -
+55.8 | Broadway (Camden) | 6.09 6.45 7.12 8.34 4.25 6.49
+56.4 | Camden | 6.12 6.48 7.15 8.37 4.28 6.53
+57.4 | Philadelphia (Market Street Wharf) | 6.20 6.55 7.25 8.45 4.35 7.00
+
+@table t033e 33 Philadelphia - Camden - Burlington - Trenton
+@cols 2552 2554 1070 2590 2560 1072 2592 2568 2594 1078 2570 1080 2582
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat exSun Sat Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Sun,Mon Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat
+@start 4.50a 6.10a 8.15a 11.25a 12.20p 2.00p 3.48p 4.10p 4.20p 4.00p 4.50p 6.20p 9.30p
+@section A E
+-6 | Philadelphia (Broad St.) | . . . 11.25 . . 3.48 . 4.20 . . . .
+-5.1 | Philadelphia (30th St.) | . . . 11.29 . . 3.52 . 4.24 . . . .
+-0.5 | North Philadelphia | . . . 11.38 . . 4.01 . 4.35 . . . .
+2.7 | Frankford Junction | . . . f11.43 . . 4.06 . f4.40 . . . .
+0 | Philadelphia (Market Street Wharf) | 4.50 6.10 . . 12.20 . . 4.10 . . 4.50 . 9.30
+1 | Camden | 5.03 6.18 . . 12.28 . . 4.18 . . 4.58 . 9.38
+1.6 | Broadway (Camden) | 5.06 6.21 . . 12.31 . . 4.21 . . 5.01 . 9.41
+3.3 | Pavonia | 5.10 f6.25 . . f12.36 . . f4.25 . . . . f9.46
+-49 | Atlantic City | . . 8.15 . . 2.00 . . . 4.00 . 6.20 .
+3 | Haddonfield | . . z9.07 . . . . . . . . . .
+5.9 | Delair | f5.14 f6.29 . . 12.40 . . 4.29 . . 5.08 . f9.50
+8.6 | Palmyra | 5.20 6.34 - 11.57 12.46 - 4.20 4.34 4.54 - 5.15 - 9.54
+9.2 | Riverton | 5.22 6.37 - 11.59 12.48 - 4.22 4.37 4.57 - 5.18 - 9.56
+11.9 | Cambridge | - - - - - - f4.26 - f5.01 - - - -
+12.7 | Riverside | 5.28 6.45 - 12.04 12.54 - 4.28 4.43 5.04 - 5.26 - 10.02
+13.3 | Delanco | 5.31 6.48 - 12.06 12.56 - 4.31 4.46 5.07 - 5.29 - 10.04
+14.6 | Perkins | - - - f12.08 - - - f4.48 f5.09 - f5.31 - f10.06
+15.6 | Beverly | 5.36 6.55 - 12.11 1.00 - 4.35 4.52 5.12 - 5.34 - 10.09
+16.5 | Edgewater Park | 5.38 6.57 - f12.13 f1.02 - 4.37 4.55 5.14 - 5.36 - f10.11
+18.8 | Burlington | 5.45 7.04 9.33 12.17 1.06 3.16 4.41 4.59 5.18 5.18 5.40 7.39 10.15
+19.3 | East Burlington | 5.48 7.07 - - 1.09 - - - - - - - -
+23.3 | Florence | f5.54 f7.13 - f12.26 - - - 5.08 f5.27 - b5.52 - f10.24
+24.2 | Roebling | 5.57 7.16 - f12.29 1.15 - 4.50 5.11 f5.29 - 5.54 - 10.26
+27.0 | Fieldsboro | - - - - f1.19 - - f5.15 - - - - -
+28.0 | Bordentown | 6.08 7.24 - 12.35 1.22 - 4.56 5.19 5.35 - 6.02 - 10.32
+32.7 | Trenton (Lalor St.) | f6.16 - - - - - - - - - - - -
+33.4 | Trenton (Broad St.) | 6.18 7.33 - - f1.31 - p5.05 f5.29 - - - - -
+34.1 | Trenton | 6.20 7.35 9.56 p12.45 1.33 3.38 p5.07 5.31 p5.45 5.42 6.12 8.02 10.42
+
+@table t033w 33 Trenton - Burlington - Camden - Philadelphia
+@cols 2557 2559 2591 2561 2593 1073 2569 1075 1077 2577 1079
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily Sat Sat exSun Tue,Wed,Thu,Fri,Sat Fri
+@start 4.37a 5.30a 5.50a 6.00a 6.29a 10.24a 11.20a 1.19p 3.16p 4.18p 6.46p
+@section A E
+0.0 | Trenton | 4.37 5.30 p5.50 6.00 p6.29 10.24 11.20 1.19 3.16 4.18 6.46
+0.7 | Trenton (Broad St.) | - f5.32 - 6.02 f6.31 - 11.22 - - 4.20 -
+1.4 | Trenton (Lalor St.) | - - - f6.04 - - - - - f4.22 -
+6.1 | Bordentown | 4.46 5.40 5.59 6.13 6.39 - 11.30 - - 4.31 -
+7.1 | Fieldsboro | f4.48 - - - - - - - - - -
+9.9 | Roebling | 4.52 5.46 6.05 6.19 f6.45 - 11.36 - - 4.39 -
+10.8 | Florence | f4.54 - f6.07 f6.21 - - f11.38 - - f4.41 -
+14.8 | East Burlington | - - - - - - - - - - -
+15.3 | Burlington | 5.02 5.57 6.17 6.31 6.54 10.46 11.47 1.41 3.38 4.54 7.08
+17.6 | Edgewater Park | f5.06 f6.01 f6.21 6.35 f6.58 - - - - f4.58 -
+18.5 | Beverly | 5.08 6.04 6.23 6.38 7.00 - 11.52 - - 5.00 -
+19.5 | Perkins | - f6.06 - - - - - - - - -
+20.8 | Delanco | 5.15 6.09 6.27 6.42 7.04 - f11.56 - - 5.04 -
+21.4 | Riverside | 5.18 6.11 6.29 6.47 7.06 - 11.59 - - 5.12 -
+22.2 | Cambridge | - - - - f7.07 - - - - - -
+24.9 | Riverton | 5.24 6.16 6.34 6.53 7.12 - 12.04 - - 5.17 -
+25.5 | Palmyra | 5.27 6.18 6.37 6.56 7.15 - 12.07 - - 5.21 -
+28.2 | Delair | 5.33 6.24 . f7.01 . . . . . f5.26 .
+30.8 | Pavonia | 5.38 6.28 . . . . f12.14 . . f5.30 .
+32.5 | Broadway (Camden) | 5.43 6.33 . 7.09 . . 12.19 . . 5.35 .
+33.1 | Camden | 5.46 6.36 . 7.12 . . 12.22 . . 5.38 .
+34.1 | Philadelphia (Market Street Wharf) | 5.55 6.45 . 7.20 . . 12.35 . . 5.45 .
+31.4 | Frankford Junction | . . f6.50 . f7.28 . . . . . .
+34.6 | North Philadelphia | . . 6.56 . 7.33 . . . . . .
+39.2 | Philadelphia (30th St.) | . . 7.06 . 7.43 . . . . . .
+40.1 | Philadelphia (Broad St.) | . . 7.10 . 7.47 . . . . . .
+31.1 | Haddonfield | . . . . . 11.12 . . 4.11 . .
+83.1 | Atlantic City | . . . . . 12.05 . 3.00 5.04 . 8.25
+
+@table t034s 34 New York - Jamesburg - Trenton
+@cols 805 2507 2509 815 835
+@days Tue,Wed,Thu,Fri,Sat Sat Mon,Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Sun,Mon
+@start 7.17a 11.50a 4.20p 6.55p 7.52p
+@section A E
+0 | New York (Penna. Station) | . 11.50 4.20 . .
+10.0 | Newark | . 12.04 4.36 . .
+15.5 | Elizabeth | . 12.13 4.45 . .
+20.8 | Rahway | . 12.22 4.55 . .
+24.5 | Woodbridge | . 12.31 5.03 . .
+28.0 | Perth Amboy | . 12.38 5.10 . .
+37.2 | Old Bridge | . 12.51 5.25 . .
+38.1 | East Spotswood | . f12.53 f5.27 . .
+39.4 | Spotswood | . 12.55 5.30 . .
+40.3 | Outcalt | . f12.57 f5.32 . .
+41.6 | Helmetta | . 1.00 5.36 . .
+43.4 | Jamesburg | 7.17 1.10 6.08 6.55 7.52
+49.0 | Monmouth Junction | 7.26 - - 7.04 -
+64.7 | Trenton | 7.46 1.37 6.35 7.24 8.20
+
+@table t034n 34 Trenton - Jamesburg - New York
+@cols 2500 832 822 814 812
+@days exSun Sun,Mon Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri
+@start 4.25a 8.00a 12.40p 2.00p 4.18p
+@section A E
+0.0 | Trenton | 4.25 8.00 12.40 2.00 4.18
+15.7 | Monmouth Junction | - - 12.58 2.20 4.37
+21.3 | Jamesburg | 5.15 8.27 1.07 2.29 4.46
+23.1 | Helmetta | 5.19 . . . .
+24.4 | Outcalt | f5.21 . . . .
+25.3 | Spotswood | 5.24 . . . .
+26.6 | East Spotswood | f5.26 . . . .
+27.5 | Old Bridge | 5.31 . . . .
+36.7 | Perth Amboy | 5.49 . . . .
+40.2 | Woodbridge | 5.56 . . . .
+43.9 | Rahway | 6.07 . . . .
+49.2 | Elizabeth | 6.19 . . . .
+54.7 | Newark | 6.29 . . . .
+64.7 | New York (Penna. Station) | 6.45 . . . .
