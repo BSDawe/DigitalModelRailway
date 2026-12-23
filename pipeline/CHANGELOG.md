@@ -5030,3 +5030,8 @@ Belleville; they had been drawn past Valley Junction with the stop two kilometre
 as South Chicago; the I.C. electric trains are called Illinois Central Electric instead of Motor train. The Hagerstown & Frederick is Potomac Edison, its 1948 name, in blue (Claude's pick). Boat landings in cities with a railway station show the pier alone at
 close zoom. Green Bay: the G.B.&W. station by his trace; its depots are its own but for Winona (C.B.&Q.) and Merrillan (C.&N.W.), so Black Creek and Amherst Junction are no longer shared with the Soo Line. Geismar and Ethel, La., checked: the
 stub-end runs agree with the printed miles.
+
+## Version 475
+
+Illinois Central Table 40 (Brendan, 22 December 2026): Geismar, La. moved to the main line, by its printed mileage: the branch it stood on is an industrial spur built after 1948. Ethel, La. at his point on the main line (30 47 24.19 N, 91 7 52.82 W), from
+topographic maps of the time. Trains no longer run out and back at either. St. Gabriel falls back beside its town; Baton Rouge - Burnside 28.0 miles traced, 27.9 printed.

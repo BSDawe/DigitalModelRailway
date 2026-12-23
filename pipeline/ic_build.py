@@ -26,6 +26,7 @@ DEP = json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_depots.json')))
 HAND = {('memphis central station', 'TN'): (-90.059458, 35.132376, 'Memphis Central Station (Mississippi Rails depot outline)', 300),
         ('east st louis relay depot', 'IL'): RELAY + ('East St. Louis, the Relay Depot (Brendan, 18 Dec 2026)', 400),
         ('macarthur bridge', 'MO'): (-90.183745, 38.614769, 'the west end of the MacArthur Bridge', 200),
+        ('ethel', 'LA'): (-91.131339, 30.790053, 'Ethel, on the main line in the topographic maps of the time (Brendan, 22 Dec 2026)', 300),
         ('henderson union station', 'KY'): (-87.577306, 37.836878, 'Henderson Union Station, shared with the L&N (Brendan, 17 Dec 2026)', 300),
         ('valley junction', 'IL'): (-90.15564, 38.59733, 'Valley Junction (TRRA / Alton & Southern / IC)', 300),
         ('vicksburg cherry street', 'MS'): tuple(DEP['cherry street'][0]['pt']) + ('Vicksburg, the Cherry Street station (A&V; Mississippi Rails depot outline)', 300),
@@ -122,7 +123,8 @@ HOLD = set()   # the Gulf Coast Lines trains (ic_t040gcl) are built since V461, 
 # St. Louis (Brendan, 18 Dec 2026): the St. Louis - Carbondale trains (Tables 4, 10) take the MacArthur Bridge to the Relay Depot, reverse there (Terminal Railroad crews to Union Station) and go on by the
 # IC's own line to Belleville. Chicago - St. Louis trains (Table 18) go Madison - Litchfield & Madison - TRRA - Relay Depot - Eads Bridge: their stop is the point of the Eads line beside the depot.
 SLVIA = dict(via=(('St. Louis (Union Station), Mo.', 'MacArthur Bridge, Mo.', 1.7),))
-EXTRA = {'ic_t040gcl': dict(label='Gulf Coast Lines', long='Baton Rouge – New Orleans (Gulf Coast Lines over the Illinois Central)', short='IC Table 40 (Gulf Coast Lines)'), 'ic_t004s': SLVIA, 'ic_t010': SLVIA, 'ic_t018': dict(places={'East St. Louis (Relay Depot), Ill.': RELAYPT})}
+# Geismar: on the main line, by its printed mileage; the spur to the town's point is an industrial one built after 1948 (Brendan, 22 Dec 2026)
+EXTRA = {'ic_t040': dict(noplace=('Geismar, La.',)), 'ic_t040gcl': dict(label='Gulf Coast Lines', long='Baton Rouge – New Orleans (Gulf Coast Lines over the Illinois Central)', short='IC Table 40 (Gulf Coast Lines)'), 'ic_t004s': SLVIA, 'ic_t010': SLVIA, 'ic_t018': dict(places={'East St. Louis (Relay Depot), Ill.': RELAYPT})}
 def spec(stem):
     import ab_table
     fn = os.path.join('timetables_ic', stem + '.csv'); tab = ab_table.load(os.path.join(HERE, fn)); R = tab['rows']

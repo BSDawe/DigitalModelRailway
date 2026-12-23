@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 474). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 475). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -440,6 +440,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 475: Geismar and Ethel, La. on the I.C. main line.
 - 474: queued fixes: Relay Depot, Chicago Central Station track, South Chicago, Illinois Central Electric, Potomac Edison, boat landing names; GB&W Green Bay station and its own depots.
 - 473: Kansas City by the Terminal Railway (Wabash over the Hannibal Bridge, U.P. by Armstrong); Toledo Union Station and Cherry Street Station; Winona station, joint GB&W / CB&Q.
 - 472: railways side by side both drawn (parallel.py); Fort Street Union Depot, Detroit; the Chicago - Detroit trains over the Pennsylvania (prr_t013, dashed); Wabash train names; freight columns left out.
@@ -525,7 +526,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 383: lines used only by mixed trains drawn thinner; MEC Littleton and Bethlehem; Cuba Union - Alacranes piece and Woodin - Florida times.
 - 382: the Arcade & Attica.
 - 381: UP - SP through trains joined again at Ogden.
-- 380: StJ&LC / MEC into St. Johnsbury over CP track; Bangor reverse move; UP Salt Lake City - Lynndyl by Tooele.
 
 ## After each version
 

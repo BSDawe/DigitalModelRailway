@@ -244,7 +244,7 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
   (11.0); 51 Rochester - Laconia (37.7). Wanted: their timetables (private repo scans/og1948_bm/p107_t39_51_index.png).
 - [x] East St. Louis Relay Depot (V474): at Brendan's point; Tables 4 / 10 by the MacArthur Bridge, reversing there, then the IC's own line to Belleville (94.9 mi traced, 95.4 printed); Table 18 by the Eads Bridge. The reversal takes no time of its own (one time printed).
 - [x] Chicago fixes (V474): the Big Four and Michigan Central trains on the steam / diesel track Kensington - Central Station (terminal_track.py); 87th and 91st Street are in South Chicago; the IC electric trains read "Illinois Central Electric".
-- [ ] Geismar and Ethel, La. (checked V474): both are drawn as runs out to a stub end and back (Geismar about 1.6 mi, Ethel 2.0 mi each way). The printed miles want it: without the stubs St. Gabriel - Burnside is 11.4 mi against 13.5 printed, McManus - Slaughter 5.0 against 8.0; with them 14.5 and 8.9. Kept. Brendan to say if he knows better.
+- [x] Geismar and Ethel, La. (V475): both on the main line (Brendan, 22 Dec 2026): the Geismar branch is a post-1948 industrial spur; Ethel at his point from period topographic maps.
 - [x] State tags: done in V449, checked at every assembly.
 - [ ] IC electric suburban, to confirm (V417): (1) Monday 5 July 1948: the folder runs Sunday schedules on the Fourth of July (a Sunday in 1948); the South Shore took Monday 5 July
   as the holiday (Brendan, 26 Nov 2026), the IC suburban runs its weekday schedule for now. (2) The electric line is drawn 50 m east of the steam line from just south of Central
