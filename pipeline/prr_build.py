@@ -12,7 +12,7 @@ R = dict(prsl=('PS', 'Pennsylvania-Reading Seashore Lines', 'PRSL', '6E5A22', 'P
 S = json.load(open(os.path.join(D, 'specs.json'))); ST = S['stations']
 _g0 = ab_lines.EXT_GID.get
 class _G(dict):
-    def get(self, k, d=None): return k[1].split('|')[1] if '|' in k[1] else _g0(k, d)
+    def get(self, k, d=None): return k[1].split('|')[1].split('~')[0] if '|' in k[1] else _g0(k, d)
 ab_lines.EXT_GID = _G()
 for r, (kind, label, ag, col, *_x) in R.items():
     ab_lines.RAILS[r] = dict(kind=kind, label=label, own='prsl' if r == 'prsl' else 'prr', agency=ag, color=col, pfx=ag)
@@ -34,7 +34,7 @@ def clean():
             for s in L['stations']: s['name'] = s['name'].split('|')[0]
     open(vp, 'w').write(json.dumps(V, separators=(',', ':')))
     for f in ('stops.txt', 'trips.txt', 'routes.txt'):
-        p = os.path.join(HERE, 'gtfs', f); s = open(p, newline='').read(); open(p, 'w', newline='').write(re.sub(r'\|[A-Z0-9_]+', '', s))
+        p = os.path.join(HERE, 'gtfs', f); s = open(p, newline='').read(); open(p, 'w', newline='').write(re.sub(r'\|[A-Z0-9_~]+', '', s))
 if __name__ == '__main__':
     LS = [spec(L) for L in S['lines'] if re.fullmatch(os.environ.get('PRR_ONLY', '.*'), L['key'])]
     if os.environ.get('PRR_DRY'):

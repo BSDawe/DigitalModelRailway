@@ -8,6 +8,7 @@
 "St. Louis"
 ],
 "src": [
+"013",
 "022",
 "093",
 "103",
@@ -15,7 +16,7 @@
 "133",
 "173"
 ],
-"n": 72
+"n": 59
 },
 {
 "key": "prr_002",
@@ -25,6 +26,7 @@
 "New York (Pennsylvania Station)"
 ],
 "src": [
+"013",
 "022",
 "093",
 "103",
@@ -34,59 +36,48 @@
 "n": 10
 },
 {
-"key": "prr_003",
+"key": "prr_087",
 "road": "prr",
 "ends": [
-"North Philadelphia",
-"Chicago (Union Station)"
+"New York (Pennsylvania Station)",
+"St. Louis"
 ],
 "src": [
+"013",
 "093",
 "103",
 "133",
-"170"
+"173"
 ],
-"n": 28
+"n": 5
 },
 {
-"key": "prr_004",
+"key": "prr_088",
 "road": "prr",
 "ends": [
 "Chicago (Union Station)",
-"North Philadelphia"
+"New York (Pennsylvania Station)"
 ],
 "src": [
+"013",
+"022",
 "093",
 "103",
 "133",
 "170"
 ],
-"n": 8
+"n": 29
 },
 {
-"key": "prr_005",
+"key": "prr_089",
 "road": "prr",
 "ends": [
-"Washington (Union Station)",
-"Chicago (Union Station)"
+"Detroit (Fort Street Station)",
+"New York (Pennsylvania Station)"
 ],
 "src": [
-"076",
-"090",
-"103",
-"133",
-"170"
-],
-"n": 27
-},
-{
-"key": "prr_006",
-"road": "prr",
-"ends": [
-"North Philadelphia",
-"Detroit (Fort Street Station)"
-],
-"src": [
+"013",
+"022",
 "093",
 "103",
 "133",
@@ -96,61 +87,31 @@
 "n": 5
 },
 {
-"key": "prr_007",
+"key": "prr_090",
 "road": "prr",
 "ends": [
-"Detroit (Fort Street Station)",
-"North Philadelphia"
+"New York (Pennsylvania Station)",
+"Chicago (Union Station)"
 ],
 "src": [
+"013",
 "093",
 "103",
 "133",
-"170",
-"181"
-],
-"n": 1
-},
-{
-"key": "prr_008",
-"road": "prr",
-"ends": [
-"North Philadelphia",
-"Cincinnati (Union Terminal)"
-],
-"src": [
-"093",
-"103",
-"133",
-"173",
-"185"
+"170"
 ],
 "n": 7
 },
 {
-"key": "prr_009",
+"key": "prr_091",
 "road": "prr",
 "ends": [
-"Cincinnati (Union Terminal)",
-"North Philadelphia"
+"Cleveland (Pennsylvania Station)",
+"New York (Pennsylvania Station)"
 ],
 "src": [
-"093",
-"103",
-"133",
-"173",
-"185"
-],
-"n": 1
-},
-{
-"key": "prr_010",
-"road": "prr",
-"ends": [
-"North Philadelphia",
-"Cleveland (Pennsylvania Station)"
-],
-"src": [
+"013",
+"022",
 "093",
 "103",
 "133",
@@ -160,13 +121,82 @@
 "n": 6
 },
 {
-"key": "prr_011",
+"key": "prr_092",
 "road": "prr",
 "ends": [
-"Cleveland (Pennsylvania Station)",
-"North Philadelphia"
+"New York (Pennsylvania Station)",
+"Detroit (Fort Street Station)"
 ],
 "src": [
+"013",
+"093",
+"103",
+"133",
+"170",
+"181"
+],
+"n": 1
+},
+{
+"key": "prr_005",
+"road": "prr",
+"ends": [
+"Washington (Union Station)",
+"Chicago (Union Station)"
+],
+"src": [
+"013",
+"076",
+"090",
+"103",
+"133",
+"170"
+],
+"n": 27
+},
+{
+"key": "prr_093",
+"road": "prr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Cincinnati (Union Terminal)"
+],
+"src": [
+"013",
+"093",
+"103",
+"133",
+"173",
+"185"
+],
+"n": 7
+},
+{
+"key": "prr_094",
+"road": "prr",
+"ends": [
+"Cincinnati (Union Terminal)",
+"New York (Pennsylvania Station)"
+],
+"src": [
+"013",
+"093",
+"103",
+"133",
+"173",
+"185"
+],
+"n": 1
+},
+{
+"key": "prr_095",
+"road": "prr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Cleveland (Pennsylvania Station)"
+],
+"src": [
+"013",
 "093",
 "103",
 "133",
@@ -183,26 +213,44 @@
 "Pittsburgh (Pennsylvania Station)"
 ],
 "src": [
+"013",
 "022",
 "093",
 "103",
 "133"
 ],
-"n": 50
+"n": 1
 },
 {
-"key": "prr_013",
+"key": "prr_097",
 "road": "prr",
 "ends": [
-"Philadelphia (Broad Street Station)",
-"Pittsburgh (Pennsylvania Station)"
+"Pittsburgh (Pennsylvania Station)",
+"New York (Pennsylvania Station)"
 ],
 "src": [
+"013",
+"022",
 "093",
 "103",
 "133"
 ],
 "n": 2
+},
+{
+"key": "prr_101",
+"road": "prr",
+"ends": [
+"Pittsburgh (Pennsylvania Station)",
+"North Philadelphia"
+],
+"src": [
+"013",
+"093",
+"103",
+"133"
+],
+"n": 13
 },
 {
 "key": "prr_014",
@@ -271,6 +319,7 @@
 "src": [
 "022",
 "073",
+"075",
 "076"
 ],
 "n": 43
@@ -289,6 +338,19 @@
 "n": 25
 },
 {
+"key": "prr_102",
+"road": "prr",
+"ends": [
+"Pittsburgh (Pennsylvania Station)",
+"St. Louis"
+],
+"src": [
+"173",
+"174"
+],
+"n": 5
+},
+{
 "key": "prr_020",
 "road": "prr",
 "ends": [
@@ -300,7 +362,22 @@
 "075",
 "076"
 ],
-"n": 14
+"n": 13
+},
+{
+"key": "prr_103",
+"road": "prr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Washington (Union Station)"
+],
+"src": [
+"019",
+"020",
+"073",
+"076"
+],
+"n": 4
 },
 {
 "key": "prr_021",
@@ -313,7 +390,7 @@
 "192",
 "206"
 ],
-"n": 4
+"n": 8
 },
 {
 "key": "prr_022",
@@ -341,19 +418,6 @@
 "n": 2
 },
 {
-"key": "prr_024",
-"road": "prr",
-"ends": [
-"Columbus",
-"St. Louis"
-],
-"src": [
-"173",
-"174"
-],
-"n": 5
-},
-{
 "key": "prr_025",
 "road": "prr",
 "ends": [
@@ -365,7 +429,20 @@
 "023",
 "026m"
 ],
-"n": 49
+"n": 30
+},
+{
+"key": "prr_107",
+"road": "prr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Philadelphia (Suburban Station)"
+],
+"src": [
+"022",
+"023"
+],
+"n": 57
 },
 {
 "key": "prr_026",
@@ -509,7 +586,7 @@
 "n": 4
 },
 {
-"key": "prr_036",
+"key": "prr_108",
 "road": "prr",
 "ends": [
 "New York (Pennsylvania Station)",
@@ -519,7 +596,7 @@
 "022",
 "033"
 ],
-"n": 19
+"n": 16
 },
 {
 "key": "prr_037",
@@ -698,6 +775,20 @@
 "n": 5
 },
 {
+"key": "prr_063",
+"road": "prr",
+"ends": [
+"Springfield",
+"Chicago (Union Station)"
+],
+"src": [
+"173",
+"200",
+"201"
+],
+"n": 2
+},
+{
 "key": "prr_051",
 "road": "prr",
 "ends": [
@@ -833,19 +924,6 @@
 "n": 2
 },
 {
-"key": "prr_063",
-"road": "prr",
-"ends": [
-"Springfield",
-"Chicago (Union Station)"
-],
-"src": [
-"173",
-"201"
-],
-"n": 2
-},
-{
 "key": "prr_086",
 "road": "prr",
 "ends": [
@@ -952,18 +1030,6 @@
 "020"
 ],
 "n": 8
-},
-{
-"key": "prr_073",
-"road": "prr",
-"ends": [
-"New York (Pennsylvania Station)",
-"Washington (Union Station)"
-],
-"src": [
-"020"
-],
-"n": 1
 },
 {
 "key": "prr_074",
@@ -1099,6 +1165,20 @@
 "n": 79
 },
 {
+"key": "prsl_014",
+"road": "prsl",
+"ends": [
+"New York (Pennsylvania Station)",
+"Atlantic City"
+],
+"src": [
+"022",
+"033",
+"p2b"
+],
+"n": 3
+},
+{
 "key": "prsl_001",
 "road": "prsl",
 "ends": [
@@ -1133,7 +1213,7 @@
 "src": [
 "p2b"
 ],
-"n": 36
+"n": 33
 },
 {
 "key": "prsl_004",
@@ -1277,13 +1357,6 @@
 40.73454
 ]
 },
-"PRR_ELIZABETH_NJ": {
-"name": "Elizabeth, N.J.",
-"p": [
--74.215341,
-40.667605
-]
-},
 "NH_TRENTON_N_J": {
 "name": "Trenton, N.J.",
 "p": [
@@ -1298,11 +1371,144 @@
 39.997465
 ]
 },
+"PRR_PAOLI_PA": {
+"name": "Paoli, Pa.",
+"p": [
+-75.483279,
+40.042881
+]
+},
+"PRR_DOWNINGTOWN_PA": {
+"name": "Downingtown, Pa.",
+"p": [
+-75.710513,
+40.002041
+]
+},
+"PRR_COATESVILLE_PA": {
+"name": "Coatesville, Pa.",
+"p": [
+-75.82154,
+39.98575
+]
+},
+"PRR_LANCASTER_PA": {
+"name": "Lancaster, Pa.",
+"p": [
+-76.308019,
+40.054828
+]
+},
+"PRR_HARRISBURG_PA": {
+"name": "Harrisburg, Pa.",
+"p": [
+-76.877404,
+40.261791
+]
+},
+"PRR_LEWISTOWN_STATE_COLLEGE_PA": {
+"name": "Lewistown (State College), Pa.",
+"p": [
+-77.580281,
+40.587966
+]
+},
+"PRR_HUNTINGDON_PA": {
+"name": "Huntingdon, Pa.",
+"p": [
+-78.0121,
+40.4837
+]
+},
+"PRR_TYRONE_PA": {
+"name": "Tyrone, Pa.",
+"p": [
+-78.240731,
+40.667709
+]
+},
+"PRR_ALTOONA_PA": {
+"name": "Altoona, Pa.",
+"p": [
+-78.401316,
+40.514331
+]
+},
+"PRR_CRESSON_PA": {
+"name": "Cresson, Pa.",
+"p": [
+-78.590826,
+40.463436
+]
+},
+"PRR_JOHNSTOWN_PA": {
+"name": "Johnstown, Pa.",
+"p": [
+-78.92126,
+40.329931
+]
+},
+"PRR_TORRANCE_PA": {
+"name": "Torrance, Pa.",
+"p": [
+-79.223915,
+40.418517
+]
+},
+"PRR_LATROBE_PA": {
+"name": "Latrobe, Pa.",
+"p": [
+-79.385449,
+40.317841
+]
+},
+"PRR_GREENSBURG_PA": {
+"name": "Greensburg, Pa.",
+"p": [
+-79.546566,
+40.304875
+]
+},
+"PRR_EAST_LIBERTY_PA": {
+"name": "East Liberty, Pa.",
+"p": [
+-79.917575,
+40.459945
+]
+},
+"PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA": {
+"name": "Pittsburgh (Pennsylvania Station), Pa.",
+"p": [
+-79.992189,
+40.4447
+]
+},
+"NH_PHILADELPHIA_BROAD_STREET_STATION_PA": {
+"name": "Philadelphia (Broad Street Station), Pa.",
+"p": [
+-75.165469,
+39.953025
+]
+},
 "NH_PHILADELPHIA_30TH_STREET_STATION_PA": {
 "name": "Philadelphia (30th Street Station), Pa.",
 "p": [
 -75.181646,
 39.955546
+]
+},
+"PRR_ELIZABETH_NJ": {
+"name": "Elizabeth, N.J.",
+"p": [
+-74.215341,
+40.667605
+]
+},
+"PRR_NEW_BRUNSWICK_NJ": {
+"name": "New Brunswick, N.J.",
+"p": [
+-74.445948,
+40.497037
 ]
 },
 "PRR_CHESTER_PA": {
@@ -1317,6 +1523,27 @@
 "p": [
 -75.550536,
 39.73673
+]
+},
+"PRR_ELKTON_MD": {
+"name": "Elkton, Md.",
+"p": [
+-75.831352,
+39.61335
+]
+},
+"PRR_PERRYVILLE_MD": {
+"name": "Perryville, Md.",
+"p": [
+-76.073805,
+39.557927
+]
+},
+"PRR_HAVRE_DE_GRACE_MD": {
+"name": "Havre de Grace, Md.",
+"p": [
+-76.094641,
+39.551763
 ]
 },
 "NH_BALTIMORE_PENNSYLVANIA_STATION_MD": {
@@ -1387,13 +1614,6 @@
 "p": [
 -74.410864,
 40.519255
-]
-},
-"PRR_NEW_BRUNSWICK_NJ": {
-"name": "New Brunswick, N.J.",
-"p": [
--74.445948,
-40.497037
 ]
 },
 "PRR_ADAMS_NJ": {
@@ -1494,18 +1714,11 @@
 39.999688
 ]
 },
-"NH_PHILADELPHIA_BROAD_STREET_STATION_PA": {
-"name": "Philadelphia (Broad Street Station), Pa.",
-"p": [
--75.165471,
-39.953489
-]
-},
 "PRR_PHILADELPHIA_SUBURBAN_STATION_PA": {
 "name": "Philadelphia (Suburban Station), Pa.",
 "p": [
--75.167825,
-39.953789
+-75.167711,
+39.954108
 ]
 },
 "PRR_JERSEY_CITY_EXCHANGE_PLACE_NJ": {
@@ -2523,13 +2736,6 @@
 39.646586
 ]
 },
-"PRR_ELKTON_MD": {
-"name": "Elkton, Md.",
-"p": [
--75.831352,
-39.61335
-]
-},
 "PRR_NORTH_EAST_MD": {
 "name": "North East, Md.",
 "p": [
@@ -2549,20 +2755,6 @@
 "p": [
 -76.036002,
 39.570033
-]
-},
-"PRR_PERRYVILLE_MD": {
-"name": "Perryville, Md.",
-"p": [
--76.073805,
-39.557927
-]
-},
-"PRR_HAVRE_DE_GRACE_MD": {
-"name": "Havre de Grace, Md.",
-"p": [
--76.094641,
-39.551763
 ]
 },
 "PRR_ABERDEEN_MD": {
@@ -2967,8 +3159,8 @@
 "PRR_NEW_CASTLE_DE": {
 "name": "New Castle, Del.",
 "p": [
--75.572443,
-39.661347
+-75.572587,
+39.661217
 ]
 },
 "PRR_BEAR_DE": {
@@ -3933,8 +4125,8 @@
 "PRR_CLY_PA": {
 "name": "Cly, Pa.",
 "p": [
--76.731183,
-40.121704
+-76.731786,
+40.121849
 ]
 },
 "PRR_GOLDSBORO_PA": {
@@ -3947,15 +4139,8 @@
 "PRR_NEW_CUMBERLAND_PA": {
 "name": "New Cumberland, Pa.",
 "p": [
--76.861577,
-40.227524
-]
-},
-"PRR_HARRISBURG_PA": {
-"name": "Harrisburg, Pa.",
-"p": [
--76.877404,
-40.261791
+-76.862502,
+40.228119
 ]
 },
 "PRR_BALTIMORE_CALVERT_STATION_MD": {
@@ -4084,13 +4269,6 @@
 40.043096
 ]
 },
-"PRR_PAOLI_PA": {
-"name": "Paoli, Pa.",
-"p": [
--75.483279,
-40.042881
-]
-},
 "PRR_MALVERN_PA": {
 "name": "Malvern, Pa.",
 "p": [
@@ -4133,25 +4311,11 @@
 40.014838
 ]
 },
-"PRR_DOWNINGTOWN_PA": {
-"name": "Downingtown, Pa.",
-"p": [
--75.710513,
-40.002041
-]
-},
 "PRR_THORNDALE_PA": {
 "name": "Thorndale, Pa.",
 "p": [
 -75.754704,
 39.993855
-]
-},
-"PRR_COATESVILLE_PA": {
-"name": "Coatesville, Pa.",
-"p": [
--75.82154,
-39.98575
 ]
 },
 "PRR_PARKESBURG_PA": {
@@ -4203,13 +4367,6 @@
 40.039325
 ]
 },
-"PRR_LANCASTER_PA": {
-"name": "Lancaster, Pa.",
-"p": [
--76.308019,
-40.054828
-]
-},
 "PRR_MOUNT_JOY_PA": {
 "name": "Mount Joy, Pa.",
 "p": [
@@ -4241,78 +4398,78 @@
 "PRR_WYNNEFIELD_AVENUE_PA": {
 "name": "Wynnefield Avenue, Pa.",
 "p": [
--75.221415,
-40.000019
+-75.22566,
+39.991135
 ]
 },
 "PRR_BALA_PA": {
 "name": "Bala, Pa.",
 "p": [
--75.231976,
-40.007388
+-75.228821,
+40.002359
 ]
 },
 "PRR_CYNWYD_PA": {
 "name": "Cynwyd, Pa.",
 "p": [
--75.231455,
-40.012927
+-75.232006,
+40.007687
 ]
 },
 "PRR_BARMOUTH_PA": {
 "name": "Barmouth, Pa.",
 "p": [
--75.223683,
-40.021748
+-75.225646,
+40.017414
 ]
 },
 "PRR_MANAYUNK_PA": {
 "name": "Manayunk, Pa.",
 "p": [
--75.234048,
-40.033172
+-75.229489,
+40.029321
 ]
 },
 "PRR_SHAWMONT_PA": {
 "name": "Shawmont, Pa.",
 "p": [
--75.257348,
-40.050154
+-75.252498,
+40.046692
 ]
 },
 "PRR_MIQUON_PA": {
 "name": "Miquon, Pa.",
 "p": [
--75.271554,
-40.063586
+-75.266156,
+40.060088
 ]
 },
 "PRR_SPRING_MILL_PA": {
 "name": "Spring Mill, Pa.",
 "p": [
--75.293943,
-40.07319
+-75.287386,
+40.074236
 ]
 },
 "PRR_CONSHOHOCKEN_PA": {
 "name": "Conshohocken, Pa.",
 "p": [
--75.314354,
-40.076692
+-75.308777,
+40.073142
 ]
 },
 "PRR_IVY_ROCK_PA": {
 "name": "Ivy Rock, Pa.",
 "p": [
--75.31995,
-40.097348
+-75.320397,
+40.092264
 ]
 },
 "PRR_EARNEST_PA": {
 "name": "Earnest, Pa.",
 "p": [
--75.325198,
-40.10649
+-75.320197,
+40.103673
 ]
 },
 "PRR_NORRISTOWN_BRIDGEPORT_PA": {
@@ -4619,8 +4776,8 @@
 "PRR_MARYSVILLE_PA": {
 "name": "Marysville, Pa.",
 "p": [
--76.928301,
-40.342829
+-76.929108,
+40.341778
 ]
 },
 "PRR_PERDIX_PA": {
@@ -4640,15 +4797,15 @@
 "PRR_DUNCANNON_PA": {
 "name": "Duncannon, Pa.",
 "p": [
--77.029451,
-40.389575
+-77.029516,
+40.389219
 ]
 },
 "PRR_AQUEDUCT_PA": {
 "name": "Aqueduct, Pa.",
 "p": [
--77.020061,
-40.43223
+-77.019535,
+40.43096
 ]
 },
 "PRR_NEWPORT_PA": {
@@ -4661,8 +4818,8 @@
 "PRR_MILLERSTOWN_PA": {
 "name": "Millerstown, Pa.",
 "p": [
--77.159642,
-40.548007
+-77.159164,
+40.547417
 ]
 },
 "PRR_THOMPSONTOWN_PA": {
@@ -4675,8 +4832,8 @@
 "PRR_TUSCARORA_PA": {
 "name": "Tuscarora, Pa.",
 "p": [
--77.33275,
-40.522567
+-77.332229,
+40.522408
 ]
 },
 "PRR_PORT_ROYAL_PA": {
@@ -4698,13 +4855,6 @@
 "p": [
 -77.504373,
 40.593417
-]
-},
-"PRR_LEWISTOWN_STATE_COLLEGE_PA": {
-"name": "Lewistown (State College), Pa.",
-"p": [
--77.580281,
-40.587966
 ]
 },
 "PRR_MCVEYTOWN_PA": {
@@ -4742,13 +4892,6 @@
 40.39341
 ]
 },
-"PRR_HUNTINGDON_PA": {
-"name": "Huntingdon, Pa.",
-"p": [
--78.0121,
-40.4837
-]
-},
 "PRR_PETERSBURG_PA": {
 "name": "Petersburg, Pa.",
 "p": [
@@ -4763,25 +4906,11 @@
 40.585126
 ]
 },
-"PRR_TYRONE_PA": {
-"name": "Tyrone, Pa.",
-"p": [
--78.240731,
-40.667709
-]
-},
 "PRR_BELLWOOD_PA": {
 "name": "Bellwood, Pa.",
 "p": [
 -78.336295,
 40.597465
-]
-},
-"PRR_ALTOONA_PA": {
-"name": "Altoona, Pa.",
-"p": [
--78.401316,
-40.514331
 ]
 },
 "PRR_MT_DALLAS_PA": {
@@ -5071,13 +5200,6 @@
 41.136732
 ]
 },
-"PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA": {
-"name": "Pittsburgh (Pennsylvania Station), Pa.",
-"p": [
--79.992189,
-40.4447
-]
-},
 "PRR_FOURTH_AVENUE_PITTSBURGH_PA": {
 "name": "Fourth Avenue (Pittsburgh), Pa.",
 "p": [
@@ -5281,13 +5403,6 @@
 40.45408
 ]
 },
-"PRR_EAST_LIBERTY_PA": {
-"name": "East Liberty, Pa.",
-"p": [
--79.917575,
-40.459945
-]
-},
 "PRR_HOMEWOOD_PA": {
 "name": "Homewood, Pa.",
 "p": [
@@ -5298,29 +5413,29 @@
 "PRR_WILKINSBURG_PA": {
 "name": "Wilkinsburg, Pa.",
 "p": [
--79.887479,
-40.444006
+-79.887391,
+40.44373
 ]
 },
 "PRR_EDGEWOOD_PA": {
 "name": "Edgewood, Pa.",
 "p": [
--79.885273,
-40.434225
+-79.885096,
+40.433366
 ]
 },
 "PRR_SWISSVALE_PA": {
 "name": "Swissvale, Pa.",
 "p": [
--79.886862,
-40.422665
+-79.886975,
+40.422332
 ]
 },
 "PRR_HAWKINS_RANKIN_PA": {
 "name": "Hawkins (Rankin), Pa.",
 "p": [
--79.87642,
-40.414163
+-79.875671,
+40.414056
 ]
 },
 "PRR_COPELAND_PA": {
@@ -5333,8 +5448,8 @@
 "PRR_BRADDOCK_PA": {
 "name": "Braddock, Pa.",
 "p": [
--79.86446,
-40.402476
+-79.864227,
+40.402295
 ]
 },
 "PRR_BESSEMER_PA": {
@@ -5354,22 +5469,22 @@
 "PRR_TURTLE_CREEK_PA": {
 "name": "Turtle Creek, Pa.",
 "p": [
--79.826157,
-40.402915
+-79.825868,
+40.402933
 ]
 },
 "PRR_WILMERDING_PA": {
 "name": "Wilmerding, Pa.",
 "p": [
--79.808244,
-40.395805
+-79.809284,
+40.393883
 ]
 },
 "PRR_PITCAIRN_PA": {
 "name": "Pitcairn, Pa.",
 "p": [
--79.780864,
-40.400158
+-79.781237,
+40.400193
 ]
 },
 "PRR_TRAFFORD_PA": {
@@ -5386,13 +5501,6 @@
 40.388576
 ]
 },
-"PRR_GREENSBURG_PA": {
-"name": "Greensburg, Pa.",
-"p": [
--79.546566,
-40.304875
-]
-},
 "PRR_RADEBAUGH_PA": {
 "name": "Radebaugh, Pa.",
 "p": [
@@ -5403,8 +5511,8 @@
 "PRR_GRAPEVILLE_PA": {
 "name": "Grapeville, Pa.",
 "p": [
--79.608027,
-40.323403
+-79.60856,
+40.323728
 ]
 },
 "PRR_JEANNETTE_PA": {
@@ -5417,8 +5525,8 @@
 "PRR_PENN_PA": {
 "name": "Penn, Pa.",
 "p": [
--79.642222,
-40.328558
+-79.642602,
+40.328478
 ]
 },
 "PRR_MANOR_PA": {
@@ -5470,13 +5578,6 @@
 40.333228
 ]
 },
-"PRR_LATROBE_PA": {
-"name": "Latrobe, Pa.",
-"p": [
--79.385449,
-40.317841
-]
-},
 "PRR_DONOHOE_PA": {
 "name": "Donohoe, Pa.",
 "p": [
@@ -5489,13 +5590,6 @@
 "p": [
 -78.553141,
 40.481949
-]
-},
-"PRR_CRESSON_PA": {
-"name": "Cresson, Pa.",
-"p": [
--78.590826,
-40.463436
 ]
 },
 "PRR_LILLY_PA": {
@@ -5529,8 +5623,8 @@
 "PRR_SOUTH_FORK_PA": {
 "name": "South Fork, Pa.",
 "p": [
--78.792646,
-40.366741
+-78.792858,
+40.366667
 ]
 },
 "PRR_CONEMAUGH_PA": {
@@ -5538,13 +5632,6 @@
 "p": [
 -78.882353,
 40.347001
-]
-},
-"PRR_JOHNSTOWN_PA": {
-"name": "Johnstown, Pa.",
-"p": [
--78.92126,
-40.329931
 ]
 },
 "PRR_SEWARD_PA": {
@@ -5573,13 +5660,6 @@
 "p": [
 -79.150067,
 40.397137
-]
-},
-"PRR_TORRANCE_PA": {
-"name": "Torrance, Pa.",
-"p": [
--79.223915,
-40.418517
 ]
 },
 "PRR_GRAY_PA": {
@@ -6523,232 +6603,232 @@
 "NYC_BUFFALO_CENTRAL_TERMINAL_N_Y": {
 "name": "Buffalo (Central Terminal), N.Y.",
 "p": [
--78.801112,
-42.893085
+-78.829731,
+42.88928
 ]
 },
 "PRR_BUFFALO_LORD_STREET_NY": {
 "name": "Buffalo (Lord Street), N.Y.",
 "p": [
--78.81179,
-42.876305
+-78.84233,
+42.877217
 ]
 },
 "PRR_EBENEZER_NY": {
 "name": "Ebenezer, N.Y.",
 "p": [
--78.738912,
-42.84253
+-78.751008,
+42.843809
 ]
 },
 "PRR_ELMA_NY": {
 "name": "Elma, N.Y.",
 "p": [
--78.628988,
-42.818078
+-78.63348,
+42.825201
 ]
 },
 "PRR_JAMISON_ROAD_NY": {
 "name": "Jamison Road, N.Y.",
 "p": [
--78.616335,
-42.793694
+-78.618616,
+42.801367
 ]
 },
 "PRR_EAST_AURORA_NY": {
 "name": "East Aurora, N.Y.",
 "p": [
--78.608053,
-42.758033
+-78.611687,
+42.765322
 ]
 },
 "PRR_BLAKELEY_NY": {
 "name": "Blakeley, N.Y.",
 "p": [
--78.5863,
-42.727226
+-78.590712,
+42.733536
 ]
 },
 "PRR_SOUTH_WALES_NY": {
 "name": "South Wales, N.Y.",
 "p": [
--78.566482,
-42.695617
+-78.570821,
+42.702
 ]
 },
 "PRR_HOLLAND_NY": {
 "name": "Holland, N.Y.",
 "p": [
--78.526358,
-42.634787
+-78.531662,
+42.640731
 ]
 },
 "PRR_PROTECTION_NY": {
 "name": "Protection, N.Y.",
 "p": [
--78.48561,
-42.592575
+-78.49073,
+42.597714
 ]
 },
 "PRR_CHAFFEE_NY": {
 "name": "Chaffee, N.Y.",
 "p": [
--78.471232,
-42.55638
+-78.474069,
+42.56286
 ]
 },
 "PRR_ARCADE_NY": {
 "name": "Arcade, N.Y.",
 "p": [
--78.461242,
-42.519713
+-78.457891,
+42.524783
 ]
 },
 "PRR_DELEVAN_NY": {
 "name": "Delevan, N.Y.",
 "p": [
--78.477547,
-42.477115
+-78.475534,
+42.482297
 ]
 },
 "PRR_MACHIAS_NY": {
 "name": "Machias, N.Y.",
 "p": [
--78.472318,
-42.397264
+-78.473858,
+42.402303
 ]
 },
 "PRR_FRANKLINVILLE_NY": {
 "name": "Franklinville, N.Y.",
 "p": [
--78.463938,
-42.322081
+-78.463097,
+42.327904
 ]
 },
 "PRR_HINSDALE_NY": {
 "name": "Hinsdale, N.Y.",
 "p": [
--78.404156,
-42.15894
+-78.401821,
+42.162731
 ]
 },
 "PRR_OLEAN_NY": {
 "name": "Olean, N.Y.",
 "p": [
--78.41129,
-42.07767
+-78.415375,
+42.079004
 ]
 },
 "PRR_ELDRED_PA": {
 "name": "Eldred, Pa.",
 "p": [
--78.378156,
-41.942781
+-78.379124,
+41.945346
 ]
 },
 "PRR_PORT_ALLEGANY_PA": {
 "name": "Port Allegany, Pa.",
 "p": [
--78.273834,
-41.79646
+-78.274377,
+41.797419
 ]
 },
 "PRR_ROUSEVILLE_PA": {
 "name": "Rouseville, Pa.",
 "p": [
--79.691572,
-41.458818
+-79.691557,
+41.458457
 ]
 },
 "PRR_PETROLEUM_CENTER_PA": {
 "name": "Petroleum Center, Pa.",
 "p": [
--79.681331,
-41.511811
+-79.6807,
+41.510741
 ]
 },
 "PRR_MILLER_FARM_PA": {
 "name": "Miller Farm, Pa.",
 "p": [
--79.651357,
-41.557035
+-79.651124,
+41.555559
 ]
 },
 "PRR_TITUSVILLE_PA": {
 "name": "Titusville, Pa.",
 "p": [
--79.663409,
-41.62155
+-79.661084,
+41.619728
 ]
 },
 "PRR_HYDETOWN_PA": {
 "name": "Hydetown, Pa.",
 "p": [
--79.718312,
-41.642167
+-79.715281,
+41.640698
 ]
 },
 "PRR_TRYONVILLE_PA": {
 "name": "Tryonville, Pa.",
 "p": [
--79.768897,
-41.703971
+-79.768252,
+41.700307
 ]
 },
 "PRR_CENTERVILLE_PA": {
 "name": "Centerville, Pa.",
 "p": [
--79.761378,
-41.73173
+-79.763488,
+41.728886
 ]
 },
 "PRR_GLYNDEN_PA": {
 "name": "Glynden, Pa.",
 "p": [
--79.724296,
-41.768885
+-79.726865,
+41.764388
 ]
 },
 "PRR_SPARTANSBURG_PA": {
 "name": "Spartansburg, Pa.",
 "p": [
--79.687993,
-41.818249
+-79.690063,
+41.813005
 ]
 },
 "PRR_CLYMER_NY": {
 "name": "Clymer, N.Y.",
 "p": [
--79.603204,
-42.019475
+-79.611504,
+42.015808
 ]
 },
 "PRR_SHERMAN_NY": {
 "name": "Sherman, N.Y.",
 "p": [
--79.580952,
-42.180074
+-79.583027,
+42.170936
 ]
 },
 "PRR_MAYVILLE_CHAUTAUQUA_LAKE_NY": {
 "name": "Mayville (Chautauqua Lake), N.Y.",
 "p": [
--79.494142,
-42.261306
+-79.494049,
+42.250958
 ]
 },
 "PRR_BROCTON_NY": {
 "name": "Brocton, N.Y.",
 "p": [
--79.432683,
-42.405453
+-79.446061,
+42.397803
 ]
 },
 "PRR_DUNKIRK_NY": {
 "name": "Dunkirk, N.Y.",
 "p": [
--79.316026,
-42.484794
+-79.327441,
+42.473848
 ]
 },
 "PRR_FEDERAL_STREET_PITTSBURGH_PA": {
@@ -7615,8 +7695,8 @@
 "PRR_WOODS_RUN_PA": {
 "name": "Woods Run, Pa.",
 "p": [
--80.038396,
-40.472013
+-80.038402,
+40.472135
 ]
 },
 "PRR_BELLEVUE_PA": {
@@ -10522,6 +10602,13 @@
 "p": [
 -74.659221,
 40.343056
+]
+},
+"NH_PHILADELPHIA_30TH_STREET_STATION_PA~U": {
+"name": "Philadelphia (30th Street Station), Pa.",
+"p": [
+-75.180229,
+39.956353
 ]
 }
 }

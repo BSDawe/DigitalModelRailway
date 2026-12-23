@@ -1,6 +1,0 @@
-# Pennsylvania Railroad, Official Guide, May 1948: line 73 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=103 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
-mile,station,principal,tz,c0
-0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,12.55a
-186.5,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,ar 5.35a / lv 5.50a
-226.6,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,6.50a

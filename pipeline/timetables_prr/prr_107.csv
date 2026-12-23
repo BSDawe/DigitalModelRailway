@@ -1,0 +1,95 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 107 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=285 dir=down days="Mon,Sun" kind=motor
+#train col=c1 num=287 dir=down days="Mon,Sun" kind=motor
+#train col=c2 num=275 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c3 num=289 dir=down days="Mon,Sun" kind=motor
+#train col=c4 num=253 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c5 num=255 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c6 num=257 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c7 num=261 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c8 num=263 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c9 num=258 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c10 num=272 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c11 num=268 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c12 num=270 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c13 num=276 dir=up days="Mon,Sun" kind=motor
+#train col=c14 num=274 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c15 num=252 dir=up days="daily" kind=motor
+#train col=c16 num=200 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Southland (by Fort Wayne)"
+#train col=c17 num=201 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Southland (by Fort Wayne)"
+#train col=c18 num=213 dir=down days="daily" kind=passenger name="from No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday (double dagger at Columbus and Cincinnati)"
+#train col=c19 num=227 dir=down days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
+#train col=c20 num=202 dir=up days="ex Sun" kind=passenger name="to No. 32, The St. Louisan"
+#train col=c21 num=206 dir=up days="daily" kind=passenger name="206 except Sunday to Columbus, then No. 6 daily to Pittsburgh and No. 18"
+#train col=c22 num=222 dir=up days="daily" kind=passenger name="to No. 16, Iron City Express"
+#train col=c23 num=208 dir=up days="daily" kind=passenger name="The Union"
+#train col=c24 num=216 dir=up days="daily" kind=passenger name="Cincinnati Daylight Express"
+#train col=c25 num=215 dir=down days="daily" kind=passenger name="Chicago Daylight Express"
+#train col=c26 num=207 dir=down days="daily" kind=passenger name="The Union"
+#train col=c27 num=203 dir=down days="daily" kind=passenger
+#train col=c28 num=205 dir=down days="daily" kind=passenger
+#train col=c29 num=211 dir=down days="daily" kind=passenger
+#train col=c30 num=217 dir=down days="daily" kind=passenger
+#train col=c31 num=219 dir=down days="daily" kind=passenger
+#train col=c32 num=221 dir=down days="daily" kind=passenger
+#train col=c33 num=271 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c34 num=223 dir=down days="daily" kind=passenger
+#train col=c35 num=225 dir=down days="daily" kind=passenger
+#train col=c36 num=229 dir=down days="daily" kind=passenger
+#train col=c37 num=183 dir=down days="daily" kind=passenger name="The Pilgrim"
+#train col=c38 num=233 dir=down days="daily" kind=passenger
+#train col=c39 num=189 dir=down days="daily" kind=passenger name="The William Penn"
+#train col=c40 num=256 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c41 num=182 dir=up days="daily" kind=passenger name="The William Penn"
+#train col=c42 num=204 dir=up days="daily" kind=passenger
+#train col=c43 num=188 dir=up days="daily" kind=passenger name="The Pilgrim"
+#train col=c44 num=210 dir=up days="daily" kind=passenger
+#train col=c45 num=212 dir=up days="daily" kind=passenger
+#train col=c46 num=214 dir=up days="daily" kind=passenger
+#train col=c47 num=218 dir=up days="daily" kind=passenger
+#train col=c48 num=220 dir=up days="daily" kind=passenger
+#train col=c49 num=224 dir=up days="daily" kind=passenger
+#train col=c50 num=226 dir=up days="daily" kind=passenger
+#train col=c51 num=228 dir=up days="daily" kind=passenger
+#train col=c52 num=290 dir=up days="Mon,Sun" kind=motor
+#train col=c53 num=294 dir=up days="Mon,Sun" kind=passenger
+#train col=c54 num=3857 dir=down days="Tue,Wed,Thu,Fri" kind=motor
+#train col=c55 num=3859 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c56 num=3853 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42,c43,c44,c45,c46,c47,c48,c49,c50,c51,c52,c53,c54,c55,c56
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,7.05a,3.50p,6.50p,7.55p,4.10a,5.50a,6.55a,12.55p,2.15p,10.40a,4.20p,6.05p,7.25p,11.05p,11.20p,2.05a,7.47a,6.00a,12.00p,7.00p,8.34a,10.35a,6.50p,11.35a,3.37p,1.00p,9.00a,7.00a,8.00a,11.00a,2.00p,3.00p,4.00p,4.05p,5.00p,6.00p,8.00p,8.20p,10.00p,10.30p,7.34a,8.45a,9.35a,9.45a,12.39p,1.37p,2.38p,4.39p,5.40p,7.40p,8.40p,9.45p,10.00p,10.40p,,,
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.21a,4.06p,7.06p,8.10p,4.29a,6.07a,7.12a,1.10p,2.32p,10.12a,4.03p,5.49p,7.10p,10.50p,11.04p,1.35a,7.31a,6.14a,12.14p,7.15p,8.19a,10.20a,6.35p,11.20a,3.21p,1.14p,9.14a,7.14a,8.15a,11.15a,2.14p,3.14p,4.15p,4.20p,5.17p,6.14p,8.18p,8.34p,10.15p,10.45p,7.19a,8.30a,9.19a,9.29a,12.23p,1.21p,2.23p,4.23p,5.25p,7.24p,8.24p,9.29p,9.44p,10.24p,,,
+11.0,"Newark (South Street), N.J.|PRR_NEWARK_SOUTH_STREET_NJ",0,E,,,,,,,7.15a,,,,,,7.05p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+15.5,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,7.29a,4.15p,7.17p,8.19p,4.39a,6.15a,7.22a,1.18p,2.43p,10.03a,3.53p,5.40p,6.59p,10.41p,10.54p,1.27a,,,12.21p,,,,,,,,,,,,,,,4.28p,,,,8.42p,,,,8.24a,,,,,,,,,,,9.35p,,,,
+18.7,"Linden, N.J.|PRR_LINDEN_NJ",0,E,7.32a,4.22p,7.23p,8.26p,4.45a,6.21a,7.27a,1.24p,2.51p,9.57a,,,6.51p,10.35p,10.47p,1.16a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20.8,"Rahway, N.J.|PRR_RAHWAY_NJ",1,E,7.36a,4.27p,7.28p,8.32p,4.50a,6.25a,7.33a,1.29p,2.58p,9.50a,,5.33p,6.46p,10.31p,10.43p,1.11a,7.19a,,,,,,,,,,,,,,,,,4.36p,,,,,,,,,,,,,,,,,,,9.27p,,,,
+22.9,"Colonia, N.J.|PRR_COLONIA_NJ",0,E,,f4.31p,,,,,,1.34p,,9.42a,,,,f10.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+24.1,"Iselin, N.J.|PRR_ISELIN_NJ",0,E,f7.41a,4.33p,7.33p,,4.55a,,f7.38a,1.36p,3.05p,9.40a,,,6.40p,10.24p,10.36p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+27.2,"Metuchen, N.J.|PRR_METUCHEN_NJ",0,E,7.45a,4.37p,7.38p,8.41p,5.01a,6.34a,7.43a,1.40p,3.09p,9.36a,,5.26p,6.36p,10.20p,10.32p,1.00a,,,,,,,,,,,,,,,,,,,,,,8.54p,,,7.00a,,,,,,,,,,,,9.20p,,,,
+30.3,"Stelton, N.J.|PRR_STELTON_NJ",0,E,7.49a,4.41p,,8.45p,5.05a,,,,,,,5.22p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+32.7,"New Brunswick, N.J.|PRR_NEW_BRUNSWICK_NJ",1,E,7.54a,4.47p,7.46p,8.50p,5.15a,6.41a,7.50a,1.48p,3.18p,9.29a,3.33p,5.18p,6.28p,10.13p,10.25p,12.52a,,,,,,,6.13p,,,,,,,11.37a,,,,4.50p,5.41p,6.36p,,9.01p,,11.11p,6.53a,8.08a,,,,,,,,,,,9.13p,,,,
+36.9,"Adams, N.J.|PRR_ADAMS_NJ",0,E,,f4.53p,,,,,,1.54p,3.23p,f9.20a,,,,f10.06p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+39.9,"Deans, N.J.|PRR_DEANS_NJ",0,E,,f4.57p,,,,,,,3.27p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+42.4,"Monmouth Junction, N.J.|PRR_MONMOUTH_JUNCTION_NJ",0,E,8.04a,5.01p,7.56p,,,6.52a,,2.01p,3.31p,9.13a,,f5.07p,6.13p,f10.00p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+48.4,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,8.11a,5.08p,8.04p,,5.43a,7.00a,8.11a,2.08p,3.38p,9.06a,3.16p,,6.06p,9.52p,10.06p,ar 12.25a / lv 12.27a,6.51a,6.50a,,,,,5.57p,,,,,,,,,3.49p,,5.07p,5.57p,6.52p,8.58p,,,11.26p,6.37a,7.53a,,8.53a,11.48a,,1.48p,,4.49p,6.49p,,,,,,,
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,ar 8.21a / lv 8.43a,5.19p,ar 8.14p / lv 8.37p,ar 9.17p / lv 9.34p,ar 5.54a / lv 6.08a,7.13a,ar 8.22a / lv 8.42a,ar 2.18p / lv 3.02p,ar 3.49p / lv 4.06p,ar 8.30a / lv 8.55a,3.05p,ar 4.28p / lv 4.51p,ar 5.30p / lv 5.54p,ar 9.35p / lv 9.42p,ar 9.45p / lv 9.55p,ar 11.48p / lv 12.15a,6.41a,7.01a,12.58p,8.06p,,9.38a,5.47p,10.38a,2.37p,2.00p,9.57a,7.58a,9.00a,12.01p,2.58p,4.00p,5.01p,5.19p,6.08p,7.03p,9.09p,9.25p,11.01p,11.37p,6.26a,7.43a,,8.43a,11.38a,12.38p,1.38p,3.40p,4.39p,6.38p,7.39p,8.44p,8.48p,9.40p,6.37a,11.10a,5.15a
+59.5,"Morrisville, Pa.|PRR_MORRISVILLE_PA",0,E,,,,,6.11a,,,,f4.09p,,,,5.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.40a,,f5.18a
+64.5,"Tullytown, Pa.|PRR_TULLYTOWN_PA",0,E,,f5.26p,,f9.41p,6.17a,f7.20a,f8.49a,3.09p,,f8.22a,f2.56p,4.20p,5.20p,f9.28p,f9.39p,f11.40p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.46a,f11.18a,f5.24a
+65.7,"Edgely, Pa.|PRR_EDGELY_PA",0,E,,5.28p,,,6.20a,,f8.51a,3.11p,,,2.54p,f4.18p,5.17p,f9.25p,f9.37p,f11.38p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.48a,f11.20a,5.27a
+67.8,"Bristol, Pa.|PRR_BRISTOL_PA",0,E,8.54a,5.31p,8.50p,9.45p,6.25a,7.25a,8.55a,3.17p,4.19p,8.17a,2.51p,4.15p,5.13p,9.22p,9.33p,11.35p,6.30a,,,,,9.29a,5.37p,,2.28p,,,,,,,,,5.29p,,,,,11.11p,,,,,,,,,,,,,8.34p,,,6.51a,11.23a,5.32a
+70.6,"Croydon, Pa.|PRR_CROYDON_PA",0,E,8.58a,5.35p,f8.54p,f9.49p,6.28a,,8.59a,3.21p,4.23p,8.10a,2.47p,4.11p,5.09p,f9.18p,f9.29p,11.31p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.55a,11.27a,5.36a
+72.3,"Eddington, Pa.|PRR_EDDINGTON_PA",0,E,,5.37p,,,6.32a,,,f3.24p,4.26p,f8.07a,f2.44p,4.08p,5.06p,f9.15p,f9.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.58a,11.30a,5.39a
+73.5,"Cornwells Heights, Pa.|PRR_CORNWELLS_HEIGHTS_PA",0,E,9.01a,5.40p,,f9.53p,6.35a,7.32a,9.03a,3.28p,4.29p,8.04a,2.42p,4.05p,5.03p,f9.12p,f9.23p,f11.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.00a,11.33a,5.42a
+74.6,"Andalusia, Pa.|PRR_ANDALUSIA_PA",0,E,,,,,6.38a,,9.06a,,,8.01a,2.40p,4.02p,5.00p,f9.10p,f9.21p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.02a,f11.35a,5.44a
+75.6,"Torresdale, Pa.|PRR_TORRESDALE_PA",0,E,9.05a,5.43p,f9.00p,9.57p,6.41a,7.36a,9.09a,3.33p,4.33p,7.58a,2.38p,3.59p,4.57p,9.08p,9.19p,f11.22p,,,1.14p,,,,,,,,,,,,,,,5.38p,,,,,,,,,,,,,,,,,,,,,7.05a,11.38a,5.47a
+78.1,"Holmesburg Junction, Pa.|PRR_HOLMESBURG_JUNCTION_PA",0,E,,,f9.05p,f10.02p,6.46a,,f9.14a,3.38p,4.37p,7.55a,f2.35p,3.56p,4.53p,,,f11.18p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.09a,f11.42a,5.52a
+79.2,"Tacony, Pa.|PRR_TACONY_PA",0,E,,f5.48p,f9.07p,f10.04p,6.48a,,f9.16a,3.41p,4.39p,7.51a,2.32p,3.53p,4.50p,9.02p,9.13p,f11.15p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5.54a
+80.3,"Wissinoming, Pa.|PRR_WISSINOMING_PA",0,E,,,f9.09p,f10.06p,6.51a,,,f3.43p,f4.41p,7.47a,2.30p,3.52p,4.47p,,,f11.13p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.12a,,5.56a
+81.1,"Bridesburg, Pa.|PRR_BRIDESBURG_PA",0,E,,,,f10.08p,6.53a,,,3.46p,f4.43p,7.44a,2.28p,3.50p,4.44p,8.58p,9.11p,11.12p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f11.47a,5.58a
+81.8,"Frankford, Pa.|PRR_FRANKFORD_PA",0,E,,f5.52p,,,6.56a,,,3.49p,f4.44p,7.42a,2.25p,3.47p,4.40p,8.56p,9.08p,11.09p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.15a,f11.49a,6.01a
+82.7,"Frankford Junction, Pa.|PRR_FRANKFORD_JUNCTION_PA",0,E,,,,f10.11p,6.58a,,f9.20a,3.51p,4.46p,7.39a,2.23p,3.44p,4.37p,8.54p,9.05p,11.06p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.17a,f11.51a,6.03a
+84.8,"North Penn, Pa.|PRR_NORTH_PENN_PA",0,E,,,,,7.02a,,,3.54p,,7.36a,,3.39p,4.33p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.08a
+85.9,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,9.18a,5.59p,9.21p,10.16p,7.05a,7.50a,9.25a,3.58p,4.54p,7.34a,2.16p,3.37p,4.30p,8.47p,8.59p,11.01p,6.12a,7.28a,1.25p,8.38p,7.12a,9.12a,5.16p,10.12a,2.12p,2.29p,10.24a,8.26a,9.29a,12.28p,3.28p,4.28p,5.29p,5.52p,6.36p,7.32p,9.38p,9.53p,11.32p,12.03a,6.00a,7.17a,8.12a,8.17a,11.12a,12.12p,1.12p,3.13p,4.13p,6.12p,7.12p,8.15p,8.19p,9.13p,7.23a,11.56a,6.12a
+90.5,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,9.26a,6.07p,9.30p,10.25p,7.15a,8.00a,9.33a,4.08p,5.04p,7.24a,2.08p,3.29p,4.20p,8.39p,8.45p,10.52p,6.04a,7.36a,1.33p,8.48p,7.04a,9.04a,5.05p,10.04a,2.04p,2.38p,10.34a,8.35a,9.37a,12.36p,3.36p,4.36p,5.38p,6.01p,6.45p,7.42p,9.48p,10.01p,11.41p,12.13a,5.50a,7.09a,8.04a,8.09a,11.04a,12.04p,1.04p,3.04p,4.04p,6.04p,7.04p,8.05p,8.09p,9.04p,7.32a,12.05p,6.21a
+91.4,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,,,,,7.19a,8.05a,9.38a,4.12p,5.08p,7.20a,2.04p,3.25p,4.16p,8.35p,8.40p,10.45p,6.00a,7.40a,1.37p,8.55p,7.00a,9.00a,5.00p,10.00a,2.00p,2.42p,10.40a,8.39a,9.41a,12.40p,3.40p,4.40p,5.42p,6.05p,6.49p,7.46p,9.52p,10.05p,11.45p,12.17a,5.46a,7.05a,8.00a,8.05a,11.00a,12.00p,1.00p,3.00p,4.00p,6.00p,7.00p,8.00p,8.05p,9.00p,,,6.25a
+91.4,"Philadelphia (Suburban Station), Pa.|PRR_PHILADELPHIA_SUBURBAN_STATION_PA",1,E,9.29a,6.10p,9.33p,10.28p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7.35a,12.08p,

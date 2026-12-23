@@ -22,6 +22,7 @@ def INNER(n):
     m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
+    'NYC_ENGLEWOOD_ILL': ('Englewood Union Station', 'Englewood'),   # the Pennsylvania, New York Central, Rock Island and Nickel Plate together (Brendan, 22 Dec 2026)
     'ICS_CHICAGO_87TH_STREET_SOUTH_CHICAGO': ('87th Street', 'South Chicago'), 'ICS_CHICAGO_91ST_STREET_SOUTH_CHICAGO': ('91st Street', 'South Chicago'),   # Brendan, 18 Dec 2026
     'GBW_WINONA_MN': ('Winona (GB&W)', 'Winona'),   # joint with the Burlington (Brendan, 22 Dec 2026)
     'NYC_TOLEDO_OHIO': ('Union Station', 'Toledo'), 'ANN_TOLEDO_OH': ('Cherry Street Station', 'Toledo'),   # Brendan, 22 Dec 2026

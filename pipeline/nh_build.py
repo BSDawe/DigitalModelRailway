@@ -7,7 +7,7 @@ Stations: Grand Central, 125th Street, Pennsylvania Station and Springfield shar
 Eastern Standard Time, shown three hours earlier. July 5 is named in the tables: Monday runs the holiday service."""
 import csv, json, os, re
 from pyproj import Transformer
-import ab_lines, handoffs
+import ab_lines, handoffs, prr_track
 from ab_lines import build, trace, report
 HERE = os.path.dirname(os.path.abspath(__file__))
 _P = '+proj=lcc +lat_1=40.7 +lat_2=42 +lon_0=-73 +lat_0=41.3 +datum=WGS84 +units=m +no_defs'
@@ -18,13 +18,13 @@ ab_lines.RAILS['nh'] = dict(kind='NN', label='New York, New Haven & Hartford', o
 G = json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))
 FE = [f for f in G['features'] if f['properties'].get('status', 'ok') == 'ok' and any(-77.1 < c[0] < -71.8 and 38.8 < c[1] < 42.15 for c in f['geometry']['coordinates'])]
 for p in (('nh', 'springfield_link'), ('nh', 'nh'), ('nh', 'providence_union_station_brendan'), ('nyc', 'boston_south_station_approach_brendan')): FE += json.load(open(os.path.join(HERE, 'traces', p[0], p[1] + '.geojson')))['features']
-FE += [f for f in json.load(open(os.path.join(HERE, 'traces', 'prr', 'prr.geojson')))['features'] if f['properties']['name'].startswith('Philadelphia Broad St Station')]
+FE += [f for f in prr_track.features() if (f['properties'].get('name') or '').startswith('Philadelphia Broad St Station')]
 PT = {'New York (Grand Central Terminal), N.Y.': (-73.97725, 40.7527), 'New York (Pennsylvania Station), N.Y.': (-73.99362, 40.75034), 'New York (125th Street), N.Y.': (-73.938876, 40.805348),
       'Springfield, Mass.': (-72.593118, 42.106276), 'Mount Vernon, N.Y.': (-73.8325, 40.9122), 'New Rochelle, N.Y.': (-73.7843, 40.9115), 'Mamaroneck, N.Y.': (-73.7361, 40.9542), 'Rye, N.Y.': (-73.6823, 40.9859),
       'Port Chester, N.Y.': (-73.6647, 41.0009), 'Greenwich, Conn.': (-73.6249, 41.0212), 'Stamford, Conn.': (-73.5422, 41.0469), 'Darien, Conn.': (-73.4729, 41.0768), 'Norwalk and South Norwalk, Conn.': (-73.4218, 41.0957),
       'Westport and Saugatuck, Conn.': (-73.3714, 41.1189), 'Bridgeport, Conn.': (-73.1871, 41.1784), 'Stratford, Conn.': (-73.1315, 41.1942), 'Milford, Conn.': (-73.0577, 41.2231), 'New Haven, Conn.': (-72.9267, 41.2977),
       'Wallingford, Conn.': (-72.8253, 41.4567), 'Meriden, Conn.': (-72.8010, 41.5389), 'Berlin, Conn.': (-72.7655, 41.6353), 'Hartford, Conn.': (-72.6815, 41.7688), 'Windsor, Conn.': (-72.6423, 41.8521)}
-PT.update({'Washington (Union Station), D.C.': (-77.006271, 38.897568), 'Baltimore (Pennsylvania Station), Md.': (-76.6157, 39.3075), 'Wilmington, Del.': (-75.5511, 39.7367), 'Philadelphia (Broad Street Station), Pa.': (-75.1652, 39.9535),
+PT.update({'Washington (Union Station), D.C.': (-77.006271, 38.897568), 'Baltimore (Pennsylvania Station), Md.': (-76.6157, 39.3075), 'Wilmington, Del.': (-75.5511, 39.7367), 'Philadelphia (Broad Street Station), Pa.': (-75.165469, 39.953025),
       'Philadelphia (30th Street Station), Pa.': (-75.1820, 39.9557), 'North Philadelphia, Pa.': (-75.1547, 39.9970), 'Trenton, N.J.': (-74.7550, 40.2187), 'Newark (Pennsylvania Station), N.J.': (-74.164207, 40.73448),
       'Branford, Conn.': (-72.8173, 41.2745), 'Guilford, Conn.': (-72.6735, 41.2756), 'Madison, Conn.': (-72.5993, 41.2836), 'Clinton, Conn.': (-72.5283, 41.2795), 'Old Saybrook, Conn.': (-72.3769, 41.3004), 'New London, Conn.': (-72.0931, 41.3542),
       'Mystic, Conn.': (-71.9631, 41.3509), 'Westerly, R.I.': (-71.8305, 41.3814), 'Kingston, R.I.': (-71.5607, 41.4840), 'Wickford Junction, R.I.': (-71.4911, 41.5813), 'Providence, R.I.': (-71.4125, 41.8272), 'Pawtucket and Central Falls, R.I.': (-71.3920, 41.8782),
@@ -49,9 +49,11 @@ _G0 = ab_lines.EXT_GID.get
 class _G(dict):
     def get(self, k, d=None): return _G0(k, d) if k[0] != 'nh' else GID.get(k[1]) or 'NH_' + re.sub(r'\W+', '_', k[1].replace("'", '').upper()).strip('_')
 ab_lines.EXT_GID = _G()
+_FN = []
 def _feed(add):
-    for f in FE: add(ab_lines._xy([c[:2] for c in f['geometry']['coordinates']]), f['properties'].get('cost', 1.0), 'b', f['properties']['own'])
-ab_lines.EXT_GRAPH['sk:nh'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
+    _FN.clear()
+    for f in FE: _FN.append(f['properties'].get('name') or ''); add(ab_lines._xy([c[:2] for c in f['geometry']['coordinates']]), f['properties'].get('cost', 1.0), 'b', f['properties']['own'])
+ab_lines.EXT_GRAPH['sk:nh'] = lambda: prr_track.levels(ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True), _FN, None, _T)       # 30th Street's two levels
 ab_lines.IGNORE_DRAWN |= set(handoffs.HANDOFF) | set(handoffs.MID)
 GC, PS = 'New York (Grand Central Terminal), N.Y.', 'New York (Pennsylvania Station), N.Y.'
 FORCE = tuple(x for a, b in ((GC, 'New York (125th Street), N.Y.'), ('New York (125th Street), N.Y.', 'Mount Vernon, N.Y.'), (PS, 'New Rochelle, N.Y.'), (PS, 'Stamford, Conn.')) for x in ((a, b), (b, a)))
@@ -80,7 +82,7 @@ LINES = [('t009o', 'New York (Grand Central) – New Haven – Hartford – Spri
 if os.environ.get('NH_ONLY'): LINES = [x for x in LINES if re.match(os.environ['NH_ONLY'], x[0])]
 SPECS = [dict(key='nh_' + k, rail='nh', graph='sk:nh', legs=[dict(csv=os.path.join('timetables_nh', f'nh_{k}.csv'))], dirs=[d, d], short='NH', label='New York, New Haven & Hartford', long=lg,
               src='New York, New Haven & Hartford, Official Guide, May 1948 (Tables 9, 10 and 11, April 25, 1948)', cols=None, shift=-10800, tzrows=True,
-              tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.', names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True) for k, lg, d in LINES]
+              tznote=' Eastern Standard Time printed; shown in Pacific time, three hours earlier.', names={}, notes={}, via=(), noplace=(), force=FORCE, ends=True, realends=True, **(dict(places={'Philadelphia (30th Street Station), Pa.': (-75.1802, 39.9564)}) if k in ('t004ep', 't004wp') else {})) for k, lg, d in LINES]
 if __name__ == '__main__':
     if os.environ.get('NH_DRY'):
         for s in SPECS: rows, trains, pieces = trace(s); report(s, rows, pieces)

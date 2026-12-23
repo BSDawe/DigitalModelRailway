@@ -15,7 +15,7 @@ PT = {'New York (Penna. Station)': (-73.99362, 40.75034), 'Jersey City (Exchange
       'Delmar': (-75.5772, 38.4560), 'Harrington (Milford)': (-75.5777, 38.9237), 'Salisbury': (-75.5994, 38.3660), 'Princess Anne': (-75.6927, 38.2028), 'Cape Charles': (-76.0200, 37.2660), 'Clayton (Smyrna)': (-75.6340, 39.2905), 'Townsend': (-75.6916, 39.3951), 'Seaford': (-75.6110, 38.6412), 'Crisfield': (-75.8538, 37.9835),
       'York': (-76.7281, 39.9712), 'Harrisburg': (-76.8771, 40.2616), 'Lancaster': (-76.3079, 40.0539), 'Paoli': (-75.4838, 40.0429), 'Hagerstown': (-77.7260, 39.6410), 'Columbia': (-76.5080, 40.0320),
       'Altoona': (-78.4014, 40.5146), 'Huntingdon': (-78.0121, 40.4837), 'Lewistown (State College)': (-77.5800, 40.5880), 'Tyrone': (-78.2405, 40.6677), 'Sunbury': (-76.792774, 40.861954), 'Northumberland': (-76.7968, 40.887227), 'Pittsburgh (Penna. Station)': (-79.9920, 40.4446), 'Johnstown': (-78.9218, 40.3296), 'Greensburg': (-79.5469, 40.3047), 'Latrobe': (-79.3850, 40.3172),
-      'Buffalo (Central Terminal)': (-78.8115, 42.8905), 'Canandaigua': (-77.279422, 42.887995), 'Erie': (-80.0850, 42.1210), 'Alliance': (-81.0990, 40.9200), 'Crestline': (-82.7410, 40.7870), 'Fort Wayne': (-85.136296, 41.071333), 'Gary': (-87.3366, 41.58109), 'Englewood': (-87.628146, 41.782933), 'Chicago (Union Station)': (-87.638975, 41.878747),
+      'Buffalo (Central Terminal)': (-78.829731, 42.88928), 'Canandaigua': (-77.279422, 42.887995), 'Erie': (-80.0850, 42.1210), 'Alliance': (-81.0990, 40.9200), 'Crestline': (-82.7410, 40.7870), 'Fort Wayne': (-85.136296, 41.071333), 'Gary': (-87.3366, 41.58109), 'Englewood': (-87.628146, 41.782933), 'Chicago (Union Station)': (-87.638975, 41.878747),
       'Valparaiso': (-87.0611, 41.4731), 'Columbus': (-83.000608, 39.971326), 'Dayton': (-84.194954, 39.754439), 'Indianapolis': (-86.15989, 39.762092), 'St. Louis': (-90.20796, 38.629009), 'Cincinnati (Union Terminal)': (-84.5378, 39.1100), 'Cleveland (Penna. Station)': (-81.6930, 41.5060), 'Toledo (Summit Street Station)': (-83.5330, 41.6560),
       'Detroit (Fort Street Station)': (-83.054339, 42.327308), 'Mackinaw City': (-84.724444, 45.779984), 'Cadillac': (-85.401375, 44.249184), 'Traverse City': (-85.616705, 44.755468), 'Kalamazoo': (-85.584271, 42.295593), 'Washington, Pa. (Main Street)': (-80.2450, 40.1690), 'Louisville (10th and Broadway)': (-85.7690, 38.2470)}
 CITY = {}
@@ -40,6 +40,21 @@ def tables():
         u = [r for r in U if r[0] == w and not (w == 'out' and r[2] == '6.14a')]; dn = 'Mon Tue Wed Thu Fri Sat Sun'.split()      # 6.09 and 6.14 a.m. are one trip: 6.09
         T[k] = dict(key=k, title='22 Princeton', cols=[f'{w}{i}x' for i in range(1, len(u) + 1)], days=['daily' if r[1] == '1' * 7 else ','.join(d for d, b in zip(dn, r[1]) if b == '1') for r in u], names={}, notes=[],
                     rows=[dict(mile=2.7 * j, st=n, sec='A', tz='E', cells=[('', mm(r[2 + j]), mm(r[2 + j]) + (1440 if j and mm(r[3]) < mm(r[2]) else 0)) for r in u]) for j, n in enumerate(names)])
+    for k in ('t013w', 't013e'):                                   # each part of Table 13 starts its own clock: one clock for the column; Pittsburgh by its full name
+        for r in T[k]['rows']: r['st'] = re.sub(r'^Lewistown$', 'Lewistown (State College)', r['st'])
+        for r in T[k]['rows']: r['st'] = re.sub(r'^Pittsburgh\b(?! \()', 'Pittsburgh (Penna. Station)', r['st'])
+        for i in range(len(T[k]['cols'])):
+            last = {}
+            for r in T[k]['rows']:
+                c = r['cells'][i]
+                if not isinstance(c, tuple) or r['mile'] is None: continue
+                w = 'w' if re.match('Washington|Baltimore|York', r['st']) else 'n'
+                p = last.get('n')
+                if w == 'n':
+                    n = 0
+                    while p is not None and c[1] + n < p - 60: n += 1440
+                    if n: r['cells'][i] = c = (c[0], c[1] + n, c[2] + n)
+                    last['n'] = c[2]
     return T
 def merged(T, keys, drop=()):
     """the stations of a table's two directions in one order, with miles: the first table's order; a station only in another table goes in by its mile"""
@@ -109,7 +124,7 @@ def lay(base, T, verbose=False):
     for i, j in zip(ks, ks[1:]):
         p, L = seg(i, j); dm = S[j][1] - S[i][1]
         if p is None: log.append(f'  {base}: NO TRACK {S[i][0]} - {S[j][0]}'); p = [A[i], A[j]]; L = LineString(p).length / MI
-        elif abs(L - dm) > max(1.0, .03 * dm): log.append(f'  {base}: {S[i][0]} - {S[j][0]} {L:.1f} mi of track, {dm:.1f} printed')
+        elif abs((L or 0) - dm) > max(1.0, .03 * dm): log.append(f'  {base}: {S[i][0]} - {S[j][0]} {L or 0:.1f} mi of track, {dm:.1f} printed')
         ls = LineString(p) if len(p) > 1 else None
         for k in range(i, j):
             f = (S[k][1] - S[i][1]) / dm if dm > 0 else 0; q = ls.interpolate(f, normalized=True).coords[0] if ls else A[i]

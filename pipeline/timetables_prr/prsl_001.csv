@@ -1,38 +1,38 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=308 dir=down days="ex Sun" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
 #train col=c1 num=301 dir=up days="ex Sun" kind=passenger
-#train col=c2 num=750 dir=down days="ex Sun" kind=passenger
-#train col=c3 num=752 dir=down days="Sat,Sun" kind=passenger
-#train col=c4 num=754 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c5 num=760 dir=down days="ex Sun" kind=passenger
-#train col=c6 num=764 dir=down days="ex Sun" kind=passenger
-#train col=c7 num=768 dir=down days="ex Sun" kind=passenger
-#train col=c8 num=763 dir=up days="Sat" kind=passenger
-#train col=c9 num=751 dir=up days="daily" kind=passenger
-#train col=c10 num=765 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c11 num=755 dir=up days="daily" kind=passenger
-#train col=c12 num=753 dir=up days="ex Sun" kind=passenger
-#train col=c13 num=769 dir=up days="daily" kind=passenger
-#train col=c14 num=771 dir=up days="Sat" kind=passenger
-#train col=c15 num=773 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c16 num=766 dir=down days="daily" kind=passenger
-#train col=c17 num=776 dir=down days="daily" kind=passenger
-#train col=c18 num=779 dir=up days="ex Sun" kind=passenger
-#train col=c19 num=759 dir=up days="ex Sun" kind=passenger
-#train col=c20 num=775 dir=up days="ex Sun" kind=passenger
-#train col=c21 num=756 dir=down days="ex Sun" kind=passenger
-#train col=c22 num=758 dir=down days="ex Sun" kind=passenger
-#train col=c23 num=708 dir=down days="ex Sun" kind=passenger
-#train col=c24 num=705 dir=up days="Sat" kind=passenger
-#train col=c25 num=713 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c26 num=709 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c27 num=711 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c28 num=701 dir=up days="Sat" kind=passenger
-#train col=c29 num=704 dir=down days="ex Sun" kind=passenger
-#train col=c30 num=707 dir=up days="Sat" kind=passenger
-#train col=c31 num=710 dir=down days="ex Sun" kind=passenger
-#train col=c32 num=715 dir=up days="Sat" kind=passenger
-#train col=c33 num=706 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=750 dir=down days="ex Sun" kind=motor
+#train col=c3 num=752 dir=down days="Sat,Sun" kind=motor
+#train col=c4 num=754 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c5 num=760 dir=down days="ex Sun" kind=motor
+#train col=c6 num=764 dir=down days="ex Sun" kind=motor
+#train col=c7 num=768 dir=down days="ex Sun" kind=motor
+#train col=c8 num=763 dir=up days="Sat" kind=motor
+#train col=c9 num=751 dir=up days="daily" kind=motor
+#train col=c10 num=765 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c11 num=755 dir=up days="daily" kind=motor
+#train col=c12 num=753 dir=up days="ex Sun" kind=motor
+#train col=c13 num=769 dir=up days="daily" kind=motor
+#train col=c14 num=771 dir=up days="Sat" kind=motor
+#train col=c15 num=773 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c16 num=766 dir=down days="daily" kind=motor
+#train col=c17 num=776 dir=down days="daily" kind=motor
+#train col=c18 num=779 dir=up days="ex Sun" kind=motor
+#train col=c19 num=759 dir=up days="ex Sun" kind=motor
+#train col=c20 num=775 dir=up days="ex Sun" kind=motor
+#train col=c21 num=756 dir=down days="ex Sun" kind=motor
+#train col=c22 num=758 dir=down days="ex Sun" kind=motor
+#train col=c23 num=708 dir=down days="ex Sun" kind=motor
+#train col=c24 num=705 dir=up days="Sat" kind=motor
+#train col=c25 num=713 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c26 num=709 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c27 num=711 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c28 num=701 dir=up days="Sat" kind=motor
+#train col=c29 num=704 dir=down days="ex Sun" kind=motor
+#train col=c30 num=707 dir=up days="Sat" kind=motor
+#train col=c31 num=710 dir=down days="ex Sun" kind=motor
+#train col=c32 num=715 dir=up days="Sat" kind=motor
+#train col=c33 num=706 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33
 0.0,"Wildwood, N.J.|PRR_WILDWOOD_NJ",1,E,2.20p,7.25a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 4.0,"Wildwood Junction, N.J.|PRR_WILDWOOD_JUNCTION_NJ",0,E,f2.29p,7.12a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

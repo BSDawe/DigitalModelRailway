@@ -4,66 +4,65 @@
 #train col=c2 num=440 dir=up days="Mon" kind=passenger
 #train col=c3 num=400 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
 #train col=c4 num=412 dir=up days="ex Sun" kind=passenger
-#train col=c5 num=429 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
-#train col=c6 num=401 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
-#train col=c7 num=415 dir=down days="ex Sun" kind=passenger
-#train col=c8 num=417 dir=down days="Sat" kind=passenger
-#train col=c9 num=421 dir=down days="ex Sun" kind=passenger
-#train col=c10 num=425 dir=down days="ex Sun" kind=passenger
-#train col=c11 num=427 dir=down days="Sun" kind=passenger
-#train col=c12 num=406 dir=up days="ex Sun" kind=passenger
-#train col=c13 num=408 dir=up days="Sun" kind=passenger
-mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
-0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,1.00a,2.05a,3.43a,5.45a,5.57p,,6.05a,4.00a,10.33a,1.20p,3.27p,3.30p,9.18a,8.58a
-0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,1.14a,2.12a,3.38a,5.41a,5.53p,6.40p,6.09a,4.05a,10.37a,1.24p,3.32p,3.34p,9.13a,8.54a
-6.1,"Darby, Pa.|PRR_DARBY_PA",0,E,,,,,,,,,f10.45a,1.33p,,3.42p,9.01a,8.45a
-7.2,"Sharon Hill, Pa.|PRR_SHARON_HILL_PA",0,E,,,,,,,,4.15a,10.48a,1.37p,,3.45p,8.56a,8.41a
-7.7,"Folcroft, Pa.|PRR_FOLCROFT_PA",0,E,,,,,,,,4.17a,10.50a,1.39p,,3.47p,8.53a,8.39a
-8.3,"Glenolden, Pa.|PRR_GLENOLDEN_PA",0,E,,,,,,,,4.19a,10.52a,1.41p,,3.49p,8.50a,8.37a
-9.0,"Norwood, Pa.|PRR_NORWOOD_PA",0,E,,,,,,,,4.22a,10.54a,1.43p,,3.51p,8.47a,8.35a
-9.5,"Moore (Prospect Park), Pa.|PRR_MOORE_PROSPECT_PARK_PA",0,E,,,,,,,,4.26a,10.56a,1.45p,,3.53p,8.45a,8.33a
-10.4,"Ridley Park, Pa.|PRR_RIDLEY_PARK_PA",0,E,,,,,,,,4.29a,10.58a,1.47p,,3.55p,8.42a,8.31a
-11.1,"Crum Lynne, Pa.|PRR_CRUM_LYNNE_PA",0,E,,,,,,,,,11.00a,1.48p,3.47p,3.57p,8.39a,f8.29a
-11.7,"Baldwin, Pa.|PRR_BALDWIN_PA",0,E,,,,,,,,,,1.50p,3.49p,,8.37a,8.27a
-12.3,"Eddystone, Pa.|PRR_EDDYSTONE_PA",0,E,,,,,,,,,11.04a,1.52p,,4.01p,8.35a,8.25a
-13.4,"Chester, Pa.|PRR_CHESTER_PA",1,E,1.40a,2.29a,,,5.32p,6.58p,6.26a,4.40a,11.07a,1.57p,3.53p,4.04p,8.33a,8.23a
-14.3,"Lamokin Street (Chester), Pa.|PRR_LAMOKIN_STREET_CHESTER_PA",0,E,,,,,,,,,11.09a,1.59p,3.55p,4.06p,8.29a,8.20a
-15.4,"Highland Avenue (Chester), Pa.|PRR_HIGHLAND_AVENUE_CHESTER_PA",0,E,,,,,,,,,,2.01p,3.58p,4.08p,8.26a,8.18a
-17.1,"Marcus Hook, Pa.|PRR_MARCUS_HOOK_PA",0,E,,,,,,,,4.48a,11.13a,2.05p,4.01p,4.12p,8.21a,8.15a
-18.5,"Naaman, Del.|PRR_NAAMAN_DE",0,E,,,,,,,,,,f2.08p,f4.03p,f4.14p,f8.19a,f8.13a
-19.5,"Claymont, Del.|PRR_CLAYMONT_DE",0,E,,,,,,,,4.52a,,f2.10p,4.05p,f4.17p,8.17a,8.11a
-23.9,"Edge Moor, Del.|PRR_EDGE_MOOR_DE",0,E,,,,,,,,4.57a,f11.21a,f2.18p,4.12p,f4.24p,8.10a,f8.04a
-26.7,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,ar 1.57a / lv 2.17a,ar 2.45a / lv 2.47a,2.59a,5.00a,5.10p,ar 7.14p / lv 7.17p,6.45a,ar 5.04a / lv 5.12a,ar 11.27a / lv 11.28a,ar 2.28p / lv 2.32p,ar 4.21p / lv 4.24p,ar 4.30p / lv 4.35p,8.05a,8.00a
-30.5,"Newport, Del.|PRR_NEWPORT_DE",0,E,,,,,4.43p,,,5.19a,f11.34a,f2.38p,4.30p,f4.41p,f7.54a,f7.52a
-32.9,"Stanton, Del.|PRR_STANTON_DE",0,E,,,,,,,,5.24a,,,4.33p,f4.44p,f7.50a,f7.48a
-35.9,"Ruthby, Del.|PRR_RUTHBY_DE",0,E,,,,,,,,f5.28a,,,f4.36p,,,
-38.7,"Newark, Del.|PRR_NEWARK_DE",1,E,,,2.44a,4.18a,4.35p,7.30p,6.59a,5.33a,11.43a,2.51p,4.41p,4.52p,7.43a,7.40a
-41.4,"Iron Hill, Md.|PRR_IRON_HILL_MD",0,E,,,,,,,,f5.36a,f11.46a,,f4.45p,f4.56p,f7.39a,f7.36a
-44.6,"Elkton, Md.|PRR_ELKTON_MD",1,E,2.41a,,2.37a,4.09a,4.15p,7.36p,7.04a,5.41a,11.49a,3.00p,4.49p,5.00p,7.35a,7.32a
-50.9,"North East, Md.|PRR_NORTH_EAST_MD",0,E,,,,3.56a,4.01p,,7.12a,5.52a,12.02p,3.08p,4.57p,5.08p,7.28a,7.24a
-53.5,"Charlestown, Md.|PRR_CHARLESTOWN_MD",0,E,,,,,3.55p,,,5.56a,12.04p,3.12p,5.01p,f5.12p,7.24a,7.20a
-56.7,"Principio, Md.|PRR_PRINCIPIO_MD",0,E,,,,,,,,,,,f5.04p,,,
-58.9,"Perryville, Md.|PRR_PERRYVILLE_MD",1,E,2.58a,,2.16a,3.42a,3.47p,7.53p,7.23a,6.08a,12.12p,3.22p,5.17p,5.21p,7.17a,7.16a
-60.1,"Havre de Grace, Md.|PRR_HAVRE_DE_GRACE_MD",1,E,,,2.09a,3.24a,3.38p,7.56p,7.29a,6.12a,12.16p,3.27p,5.21p,5.25p,7.04a,7.09a
-64.9,"Aberdeen, Md.|PRR_ABERDEEN_MD",1,E,,,2.02a,3.17a,3.28p,8.05p,7.38a,6.21a,12.23p,3.34p,5.28p,5.31p,6.57a,7.02a
-68.5,"Perryman, Md.|PRR_PERRYMAN_MD",0,E,,,,,3.16p,,7.44a,6.27a,12.27p,3.40p,5.34p,5.37p,6.49a,6.57a
-71.3,"Bush River, Md.|PRR_BUSH_RIVER_MD",0,E,,,,,f3.12p,,,f6.30a,,,f5.37p,f5.40p,f6.46a,f6.54a
-72.0,"Otter Point, Md.|PRR_OTTER_POINT_MD",0,E,,,,,f3.09p,,,f6.32a,f12.31p,f3.45p,f5.39p,f5.42p,f6.44a,f6.52a
-74.6,"Edgewood, Md.|PRR_EDGEWOOD_MD",0,E,,,1.52a,3.06a,3.05p,8.15p,7.52a,6.36a,12.35p,3.51p,5.43p,5.45p,6.41a,6.49a
-76.6,"Magnolia, Md.|PRR_MAGNOLIA_MD",0,E,,,,,f2.56p,,,6.39a,,3.57p,5.46p,5.47p,6.37a,f6.46a
-77.8,"Gunpowder, Md.|PRR_GUNPOWDER_MD",0,E,,,,,f2.52p,,,f6.42a,f12.41p,,f5.49p,f5.50p,f6.34a,f6.43a
-79.4,"Harewood Park, Md.|PRR_HAREWOOD_PARK_MD",0,E,,,,,,,,f6.44a,f12.43p,f4.01p,f5.51p,f5.53p,f6.32a,f6.41a
-80.5,"Chase, Md.|PRR_CHASE_MD",0,E,,,,,f2.47p,,,6.47a,12.45p,4.04p,f5.53p,f5.55p,6.29a,6.38a
-82.9,"Bengies, Md.|PRR_BENGIES_MD",0,E,,,,,,,,f6.50a,f12.48p,f4.07p,f5.56p,f5.58p,6.25a,f6.35a
-84.8,"Middle River, Md.|PRR_MIDDLE_RIVER_MD",0,E,,,,,,,,f6.53a,f12.51p,f4.10p,f5.59p,f6.01p,6.22a,f6.32a
-86.4,"Stemmer's Run, Md.|PRR_STEMMERS_RUN_MD",0,E,,,,,,,,f6.56a,,,,,,
-93.8,"Biddle Street (Baltimore), Md.|PRR_BIDDLE_STREET_BALTIMORE_MD",0,E,,,,,,,,7.07a,1.03p,4.23p,6.12p,6.14p,6.08a,6.20a
-95.1,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,ar 3.32a / lv 4.07a,4.00a,ar 1.21a / lv 1.31a,ar 2.15a / lv 2.45a,ar 2.05p / lv 2.29p,ar 8.35p / lv 8.40p,8.15a,7.10a,1.07p,4.26p,6.15p,6.17p,6.05a,6.17a
-108.0,"Harman, Md.|PRR_HARMAN_MD",0,E,,,,,f1.49p,,,,,,,,,
-112.9,"Odenton, Md.|PRR_ODENTON_MD",0,E,,,1.01a,1.55a,1.42p,9.00p,8.34a,,,,,,,
-119.9,"Bowie, Md.|PRR_BOWIE_MD",0,E,,,f12.53a,f1.48a,1.32p,9.07p,8.41a,,,,,,,
-122.4,"Glenndale, Md.|PRR_GLENNDALE_MD",0,E,,,,,f1.27p,,,,,,,,,
-124.0,"Seabrook, Md.|PRR_SEABROOK_MD",0,E,,,,,f1.24p,,,,,,,,,
-125.4,"Lanham, Md.|PRR_LANHAM_MD",0,E,,,,,f1.20p,,,,,,,,,
-128.1,"Landover, Md.|PRR_LANDOVER_MD",0,E,,,,,f1.16p,,,,,,,,,
-135.2,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,5.00a,4.50a,12.35a,1.30a,1.05p,9.25p,9.00a,,,,,,,
+#train col=c5 num=401 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=415 dir=down days="ex Sun" kind=passenger
+#train col=c7 num=417 dir=down days="Sat" kind=passenger
+#train col=c8 num=421 dir=down days="ex Sun" kind=passenger
+#train col=c9 num=425 dir=down days="ex Sun" kind=passenger
+#train col=c10 num=427 dir=down days="Sun" kind=passenger
+#train col=c11 num=406 dir=up days="ex Sun" kind=passenger
+#train col=c12 num=408 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,1.00a,2.05a,3.43a,5.45a,5.57p,6.05a,4.00a,10.33a,1.20p,3.27p,3.30p,9.18a,8.58a
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,1.14a,2.12a,3.38a,5.41a,5.53p,6.09a,4.05a,10.37a,1.24p,3.32p,3.34p,9.13a,8.54a
+6.1,"Darby, Pa.|PRR_DARBY_PA",0,E,,,,,,,,f10.45a,1.33p,,3.42p,9.01a,8.45a
+7.2,"Sharon Hill, Pa.|PRR_SHARON_HILL_PA",0,E,,,,,,,4.15a,10.48a,1.37p,,3.45p,8.56a,8.41a
+7.7,"Folcroft, Pa.|PRR_FOLCROFT_PA",0,E,,,,,,,4.17a,10.50a,1.39p,,3.47p,8.53a,8.39a
+8.3,"Glenolden, Pa.|PRR_GLENOLDEN_PA",0,E,,,,,,,4.19a,10.52a,1.41p,,3.49p,8.50a,8.37a
+9.0,"Norwood, Pa.|PRR_NORWOOD_PA",0,E,,,,,,,4.22a,10.54a,1.43p,,3.51p,8.47a,8.35a
+9.5,"Moore (Prospect Park), Pa.|PRR_MOORE_PROSPECT_PARK_PA",0,E,,,,,,,4.26a,10.56a,1.45p,,3.53p,8.45a,8.33a
+10.4,"Ridley Park, Pa.|PRR_RIDLEY_PARK_PA",0,E,,,,,,,4.29a,10.58a,1.47p,,3.55p,8.42a,8.31a
+11.1,"Crum Lynne, Pa.|PRR_CRUM_LYNNE_PA",0,E,,,,,,,,11.00a,1.48p,3.47p,3.57p,8.39a,f8.29a
+11.7,"Baldwin, Pa.|PRR_BALDWIN_PA",0,E,,,,,,,,,1.50p,3.49p,,8.37a,8.27a
+12.3,"Eddystone, Pa.|PRR_EDDYSTONE_PA",0,E,,,,,,,,11.04a,1.52p,,4.01p,8.35a,8.25a
+13.4,"Chester, Pa.|PRR_CHESTER_PA",1,E,1.40a,2.29a,,,5.32p,6.26a,4.40a,11.07a,1.57p,3.53p,4.04p,8.33a,8.23a
+14.3,"Lamokin Street (Chester), Pa.|PRR_LAMOKIN_STREET_CHESTER_PA",0,E,,,,,,,,11.09a,1.59p,3.55p,4.06p,8.29a,8.20a
+15.4,"Highland Avenue (Chester), Pa.|PRR_HIGHLAND_AVENUE_CHESTER_PA",0,E,,,,,,,,,2.01p,3.58p,4.08p,8.26a,8.18a
+17.1,"Marcus Hook, Pa.|PRR_MARCUS_HOOK_PA",0,E,,,,,,,4.48a,11.13a,2.05p,4.01p,4.12p,8.21a,8.15a
+18.5,"Naaman, Del.|PRR_NAAMAN_DE",0,E,,,,,,,,,f2.08p,f4.03p,f4.14p,f8.19a,f8.13a
+19.5,"Claymont, Del.|PRR_CLAYMONT_DE",0,E,,,,,,,4.52a,,f2.10p,4.05p,f4.17p,8.17a,8.11a
+23.9,"Edge Moor, Del.|PRR_EDGE_MOOR_DE",0,E,,,,,,,4.57a,f11.21a,f2.18p,4.12p,f4.24p,8.10a,f8.04a
+26.7,"Wilmington, Del.|NH_WILMINGTON_DEL",1,E,ar 1.57a / lv 2.17a,ar 2.45a / lv 2.47a,2.59a,5.00a,5.10p,6.45a,ar 5.04a / lv 5.12a,ar 11.27a / lv 11.28a,ar 2.28p / lv 2.32p,ar 4.21p / lv 4.24p,ar 4.30p / lv 4.35p,8.05a,8.00a
+30.5,"Newport, Del.|PRR_NEWPORT_DE",0,E,,,,,4.43p,,5.19a,f11.34a,f2.38p,4.30p,f4.41p,f7.54a,f7.52a
+32.9,"Stanton, Del.|PRR_STANTON_DE",0,E,,,,,,,5.24a,,,4.33p,f4.44p,f7.50a,f7.48a
+35.9,"Ruthby, Del.|PRR_RUTHBY_DE",0,E,,,,,,,f5.28a,,,f4.36p,,,
+38.7,"Newark, Del.|PRR_NEWARK_DE",1,E,,,2.44a,4.18a,4.35p,6.59a,5.33a,11.43a,2.51p,4.41p,4.52p,7.43a,7.40a
+41.4,"Iron Hill, Md.|PRR_IRON_HILL_MD",0,E,,,,,,,f5.36a,f11.46a,,f4.45p,f4.56p,f7.39a,f7.36a
+44.6,"Elkton, Md.|PRR_ELKTON_MD",1,E,2.41a,,2.37a,4.09a,4.15p,7.04a,5.41a,11.49a,3.00p,4.49p,5.00p,7.35a,7.32a
+50.9,"North East, Md.|PRR_NORTH_EAST_MD",0,E,,,,3.56a,4.01p,7.12a,5.52a,12.02p,3.08p,4.57p,5.08p,7.28a,7.24a
+53.5,"Charlestown, Md.|PRR_CHARLESTOWN_MD",0,E,,,,,3.55p,,5.56a,12.04p,3.12p,5.01p,f5.12p,7.24a,7.20a
+56.7,"Principio, Md.|PRR_PRINCIPIO_MD",0,E,,,,,,,,,,f5.04p,,,
+58.9,"Perryville, Md.|PRR_PERRYVILLE_MD",1,E,2.58a,,2.16a,3.42a,3.47p,7.23a,6.08a,12.12p,3.22p,5.17p,5.21p,7.17a,7.16a
+60.1,"Havre de Grace, Md.|PRR_HAVRE_DE_GRACE_MD",1,E,,,2.09a,3.24a,3.38p,7.29a,6.12a,12.16p,3.27p,5.21p,5.25p,7.04a,7.09a
+64.9,"Aberdeen, Md.|PRR_ABERDEEN_MD",1,E,,,2.02a,3.17a,3.28p,7.38a,6.21a,12.23p,3.34p,5.28p,5.31p,6.57a,7.02a
+68.5,"Perryman, Md.|PRR_PERRYMAN_MD",0,E,,,,,3.16p,7.44a,6.27a,12.27p,3.40p,5.34p,5.37p,6.49a,6.57a
+71.3,"Bush River, Md.|PRR_BUSH_RIVER_MD",0,E,,,,,f3.12p,,f6.30a,,,f5.37p,f5.40p,f6.46a,f6.54a
+72.0,"Otter Point, Md.|PRR_OTTER_POINT_MD",0,E,,,,,f3.09p,,f6.32a,f12.31p,f3.45p,f5.39p,f5.42p,f6.44a,f6.52a
+74.6,"Edgewood, Md.|PRR_EDGEWOOD_MD",0,E,,,1.52a,3.06a,3.05p,7.52a,6.36a,12.35p,3.51p,5.43p,5.45p,6.41a,6.49a
+76.6,"Magnolia, Md.|PRR_MAGNOLIA_MD",0,E,,,,,f2.56p,,6.39a,,3.57p,5.46p,5.47p,6.37a,f6.46a
+77.8,"Gunpowder, Md.|PRR_GUNPOWDER_MD",0,E,,,,,f2.52p,,f6.42a,f12.41p,,f5.49p,f5.50p,f6.34a,f6.43a
+79.4,"Harewood Park, Md.|PRR_HAREWOOD_PARK_MD",0,E,,,,,,,f6.44a,f12.43p,f4.01p,f5.51p,f5.53p,f6.32a,f6.41a
+80.5,"Chase, Md.|PRR_CHASE_MD",0,E,,,,,f2.47p,,6.47a,12.45p,4.04p,f5.53p,f5.55p,6.29a,6.38a
+82.9,"Bengies, Md.|PRR_BENGIES_MD",0,E,,,,,,,f6.50a,f12.48p,f4.07p,f5.56p,f5.58p,6.25a,f6.35a
+84.8,"Middle River, Md.|PRR_MIDDLE_RIVER_MD",0,E,,,,,,,f6.53a,f12.51p,f4.10p,f5.59p,f6.01p,6.22a,f6.32a
+86.4,"Stemmer's Run, Md.|PRR_STEMMERS_RUN_MD",0,E,,,,,,,f6.56a,,,,,,
+93.8,"Biddle Street (Baltimore), Md.|PRR_BIDDLE_STREET_BALTIMORE_MD",0,E,,,,,,,7.07a,1.03p,4.23p,6.12p,6.14p,6.08a,6.20a
+95.1,"Baltimore (Pennsylvania Station), Md.|NH_BALTIMORE_PENNSYLVANIA_STATION_MD",1,E,ar 3.32a / lv 4.07a,4.00a,ar 1.21a / lv 1.31a,ar 2.15a / lv 2.45a,ar 2.05p / lv 2.29p,8.15a,7.10a,1.07p,4.26p,6.15p,6.17p,6.05a,6.17a
+108.0,"Harman, Md.|PRR_HARMAN_MD",0,E,,,,,f1.49p,,,,,,,,
+112.9,"Odenton, Md.|PRR_ODENTON_MD",0,E,,,1.01a,1.55a,1.42p,8.34a,,,,,,,
+119.9,"Bowie, Md.|PRR_BOWIE_MD",0,E,,,f12.53a,f1.48a,1.32p,8.41a,,,,,,,
+122.4,"Glenndale, Md.|PRR_GLENNDALE_MD",0,E,,,,,f1.27p,,,,,,,,
+124.0,"Seabrook, Md.|PRR_SEABROOK_MD",0,E,,,,,f1.24p,,,,,,,,
+125.4,"Lanham, Md.|PRR_LANHAM_MD",0,E,,,,,f1.20p,,,,,,,,
+128.1,"Landover, Md.|PRR_LANDOVER_MD",0,E,,,,,f1.16p,,,,,,,,
+135.2,"Washington (Union Station), D.C.|CN_WASHINGTON_UNION_D_C",1,E,5.00a,4.50a,12.35a,1.30a,1.05p,9.00a,,,,,,,

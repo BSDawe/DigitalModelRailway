@@ -1,28 +1,52 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
 #train col=c1 num=520 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)"
-#train col=c2 num=200 dir=up days="daily" kind=passenger name="The Southland (by Fort Wayne)"
-#train col=c3 num=201 dir=down days="daily" kind=passenger name="The Southland (by Fort Wayne)"
-mile,station,principal,tz,c0,c1,c2,c3
-0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.40p,8.35a,7.30a,11.40p
-4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.50p,8.24a,7.19a,11.50p
-9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,6.00p,8.15a,7.09a,11.59p
-29.9,"Hamilton, Ohio|PRR_HAMILTON_OH",1,E,6.25p,7.45a,6.40a,12.27a
-73.8,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 7.25p / lv 7.30p,ar 6.40a / lv 6.45a,5.40a,1.30a
-98.3,"Winchester, Ind.|PRR_WINCHESTER_IN",0,E,f8.04p,6.07a,,
-117.0,"Portland, Ind.|PRR_PORTLAND_IN",0,E,f8.25p,5.45a,,
-144.5,"Decatur, Ind.|PRR_DECATUR_IN",0,E,f8.52p,5.15a,,
-165.8,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 9.25p / lv 9.35p,ar 4.35a / lv 4.40a,,
-259.2,"Kalamazoo, Mich.|PRR_KALAMAZOO_MI",1,E,f11.44p,f2.19a,,
-307.8,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,12.59a,12.59a,,
-376.5,"Reed City, Mich.|PRR_REED_CITY_MI",1,E,f3.10a,f10.58p,,
-405.5,"Cadillac, Mich.|PRR_CADILLAC_MI",1,E,4.00a,10.10p,,
-431.5,"Fife Lake, Mich.|PRR_FIFE_LAKE_MI",0,E,,f9.08p,,
-445.3,"Kalkaska, Mich.|PRR_KALKASKA_MI",0,E,f5.30a,f8.47p,,
-458.7,"Mancelona, Mich.|PRR_MANCELONA_MI",0,E,f5.55a,f8.22p,,
-490.0,"Walloon Lake, Mich.|PRR_WALLOON_LAKE_MI",0,E,6.47a,7.27p,,
-498.5,"Petoskey, Mich.|PRR_PETOSKEY_MI",1,E,7.30a,7.05p,,
-508.7,"Alanson, Mich.|PRR_ALANSON_MI",0,E,f7.50a,f6.21p,,
-516.4,"Pellston, Mich.|PRR_PELLSTON_MI",0,E,f8.06a,f6.09p,,
-526.5,"Carp Lake, Mich.|PRR_CARP_LAKE_MI",0,E,f8.28a,f5.52p,,
-533.5,"Mackinaw City, Mich.|NYC_MACKINAW_CITY_MICH",1,E,8.45a,5.40p,,
+#train col=c2 num=510 dir=up days="ex Sun" kind=passenger name="to No. 200; Grand Rapids - Fort Wayne daily"
+#train col=c3 num=509 dir=down days="ex Sun" kind=passenger name="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75"
+#train col=c4 num=537 dir=down days="daily" kind=passenger name="from No. 201; beyond Grand Rapids except Sunday"
+#train col=c5 num=506 dir=up days="daily" kind=passenger
+#train col=c6 num=200 dir=up days="daily" kind=passenger name="The Southland (by Fort Wayne)"
+#train col=c7 num=201 dir=down days="daily" kind=passenger name="The Southland (by Fort Wayne)"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.40p,8.35a,,,,,7.30a,11.40p
+4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.50p,8.24a,,,,,7.19a,11.50p
+9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,6.00p,8.15a,,,,,7.09a,11.59p
+29.9,"Hamilton, Ohio|PRR_HAMILTON_OH",1,E,6.25p,7.45a,,,,,6.40a,12.27a
+73.8,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 7.25p / lv 7.30p,ar 6.40a / lv 6.45a,,,1.30a,5.30a,5.40a,1.30a
+98.3,"Winchester, Ind.|PRR_WINCHESTER_IN",0,E,f8.04p,6.07a,,,,,,
+117.0,"Portland, Ind.|PRR_PORTLAND_IN",0,E,f8.25p,5.45a,,,,,,
+144.5,"Decatur, Ind.|PRR_DECATUR_IN",0,E,f8.52p,5.15a,,,,,,
+165.8,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 9.25p / lv 9.35p,ar 4.35a / lv 4.40a,,,ar 3.53a / lv 4.30a,ar 2.23a / lv 2.27a,,
+194.0,"Kendallville, Ind.|PRR_KENDALLVILLE_IN",0,E,,,,,5.22a,1.33a,,
+201.1,"Rome City, Ind.|PRR_ROME_CITY_IN",0,E,,,,,5.37a,,,
+212.2,"La Grange, Ind.|PRR_LA_GRANGE_IN",0,E,,,,,5.55a,12.58a,,
+217.5,"Howe, Ind.|PRR_HOWE_IN",0,E,,,,,6.05a,,,
+222.9,"Sturgis, Mich.|PRR_STURGIS_MI",1,E,,,,,6.15a,12.39a,,
+246.8,"Vicksburg, Mich.|PRR_VICKSBURG_MI",0,E,,,,,6.51a,12.05a,,
+259.2,"Kalamazoo, Mich.|PRR_KALAMAZOO_MI",1,E,f11.44p,f2.19a,,,7.25a,11.44p,,
+286.8,"Wayland, Mich.|PRR_WAYLAND_MI",0,E,,,,,8.15a,,,
+307.8,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,12.59a,12.59a,4.50p,9.10a,8.50a,10.00p,,
+321.7,"Rockford, Mich.|PRR_ROCKFORD_MI",0,E,,,4.13p,9.46a,,,,
+329.0,"Cedar Springs, Mich.|PRR_CEDAR_SPRINGS_MI",0,E,,,3.57p,10.01a,,,,
+341.7,"Howard City, Mich.|PRR_HOWARD_CITY_MI",0,E,,,3.32p,10.21a,,,,
+348.1,"Morley, Mich.|PRR_MORLEY_MI",0,E,,,3.18p,10.31a,,,,
+363.7,"Big Rapids, Mich.|PRR_BIG_RAPIDS_MI",0,E,,,2.50p,10.58a,,,,
+376.5,"Reed City, Mich.|PRR_REED_CITY_MI",1,E,f3.10a,f10.58p,2.20p,11.23a,,,,
+389.0,"Le Roy, Mich.|PRR_LE_ROY_MI",0,E,,,1.58p,11.52a,,,,
+393.6,"Tustin, Mich.|PRR_TUSTIN_MI",0,E,,,1.50p,12.01p,,,,
+405.5,"Cadillac, Mich.|PRR_CADILLAC_MI",1,E,4.00a,10.10p,1.30p,12.40p,,,,
+417.8,"Manton, Mich.|PRR_MANTON_MI",0,E,,,12.34p,1.19p,,,,
+431.5,"Fife Lake, Mich.|PRR_FIFE_LAKE_MI",0,E,,f9.08p,12.12p,1.42p,,,,
+437.2,"South Boardman, Mich.|PRR_SOUTH_BOARDMAN_MI",0,E,,,12.02p,1.52p,,,,
+445.3,"Kalkaska, Mich.|PRR_KALKASKA_MI",0,E,f5.30a,f8.47p,11.50a,2.10p,,,,
+458.7,"Mancelona, Mich.|PRR_MANCELONA_MI",0,E,f5.55a,f8.22p,11.20a,2.35p,,,,
+465.2,"Alba, Mich.|PRR_ALBA_MI",0,E,,,11.08a,2.45p,,,,
+473.9,"Elmira, Mich.|PRR_ELMIRA_MI",0,E,,,10.54a,2.59p,,,,
+482.8,"Boyne Falls, Mich.|PRR_BOYNE_FALLS_MI",0,E,,,10.31a,3.17p,,,,
+490.0,"Walloon Lake, Mich.|PRR_WALLOON_LAKE_MI",0,E,6.47a,7.27p,10.19a,3.29p,,,,
+498.5,"Petoskey, Mich.|PRR_PETOSKEY_MI",1,E,7.30a,7.05p,9.55a,4.08p,,,,
+508.7,"Alanson, Mich.|PRR_ALANSON_MI",0,E,f7.50a,f6.21p,9.32a,4.30p,,,,
+516.4,"Pellston, Mich.|PRR_PELLSTON_MI",0,E,f8.06a,f6.09p,9.17a,,,,,
+522.4,"Levering, Mich.|PRR_LEVERING_MI",0,E,,,9.09a,4.52p,,,,
+526.5,"Carp Lake, Mich.|PRR_CARP_LAKE_MI",0,E,f8.28a,f5.52p,,,,,,
+533.5,"Mackinaw City, Mich.|NYC_MACKINAW_CITY_MICH",1,E,8.45a,5.40p,8.45a,5.20p,,,,

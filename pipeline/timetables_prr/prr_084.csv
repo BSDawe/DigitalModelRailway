@@ -6,7 +6,7 @@
 #train col=c4 num=696 dir=up days="ex Sun" kind=passenger
 mile,station,principal,tz,c0,c1,c2,c3,c4
 0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,11.20a,4.46p,,,
-0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,11.24a,4.42p,,,
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,11.24a,4.42p,,,
 4.1,"52nd Street, Pa.|PRR_52ND_STREET_PA",0,E,11.30a,4.36p,,,
 5.0,"Wynnefield Avenue, Pa.|PRR_WYNNEFIELD_AVENUE_PA",0,E,11.32a,4.34p,,,
 5.8,"Bala, Pa.|PRR_BALA_PA",0,E,11.36a,4.32p,,,

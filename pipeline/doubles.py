@@ -74,18 +74,18 @@ RULES = _nyc() + [
     ('BM-717', ('end', 'Bellows Falls'), 'BM-5507'), ('BM-73', ('end', 'Bellows Falls'), 'BM-5503-T028'), ('BM-79', ('end', 'Bellows Falls'), 'BM-5511-T028'), ('BM-7059', ('end', 'Bellows Falls'), 'BM-5557-T028'),
     ('BM-5508-T028E', ('start', 'Bellows Falls'), 'BM-72-T016E'), ('BM-5504-T028E', ('start', 'Bellows Falls'), 'BM-78-T016E'), ('BM-5502-T028E-T028E', ('start', 'Bellows Falls'), 'BM-78-T016E'),
     # Pennsylvania: the Wabash's cars Fort Wayne - Chicago are Pennsylvania trains; sections of one train from Logansport and Bradford; the New York & Long Branch's repeated columns; the New Haven's through trains' more stops
-    ('PRR-63', None, 'PRR-63-003'), ('PRR-7-003', None, 'PRR-7'), ('PRR-1-003', None, 'PRR-1'), ('PRR-8-003', None, 'PRR-8'), ('PRR-14-003', None, 'PRR-14'), ('PRR-200-003', None, 'PRR-200'),
-    ('PRR-115-038', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-315-047', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-319-047', ('end', 'Logansport'), 'PRR-207-053'), ('PRR-116-024', None, 'PRR-216-038'),
+    ('PRR-63', None, 'PRR-63-088'), ('PRR-7-088', None, 'PRR-7'), ('PRR-1-088', None, 'PRR-1'), ('PRR-8-088', None, 'PRR-8'), ('PRR-14-088', None, 'PRR-14'), ('PRR-200-088', None, 'PRR-200'),
+    ('PRR-115-038', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-315-047', ('end', 'Logansport'), 'PRR-215-053'), ('PRR-319-047', ('end', 'Logansport'), 'PRR-207-053'), ('PRR-116-102', None, 'PRR-216-038'),
     ('PRR-706', None, 'PRR-736'), ('PRR-704', None, 'PRR-732'), ('PRR-028-832x', None, 'PRR-781', 'conn'), ('PRR-028-835x', None, 'PRR-788', 'conn'),
-    ('PRR-182', None, 'NH-182'), ('PRR-188', None, 'NH-188'), ('PRR-183', None, ['NH-183', 'NH-183-T004WP']), ('PRR-189', None, 'NH-189'),
+    ('PRR-168', None, 'CV-21-b'), ('PRR-169', None, 'CV-20-b'), ('PRR-Adv.118', ('end', 'Philadelphia (30th'), 'SOU-118'), ('PRR-182', None, 'NH-182'), ('PRR-188', None, 'NH-188'), ('PRR-183', None, ['NH-183', 'NH-183-T004WP']), ('PRR-189', None, 'NH-189'),
     ('BM-78', None, 'BM-78-T016E'), ('BM-505', None, 'BM-5507'), ('BM-Train-T012W', None, 'BM-2207'),
 ]
 LINK = [('NYC-97-NYCUST012', 'NYC-63-NYCUST009'), ('NYC-446-NYCUST014', 'NYC-446'), ('MILW-9-MILWMW20', 'DSSA-9'), ('DSSA-10', 'MILW-2-MILWMW20'), ('UP-53-UPMW1D', 'UP-53-UPMW23A'), ('UP-29', 'UP-49'),
         ('IRCA-IRCACHAMPERICO-T2', 'IRCA-IRCAAYUTLA-T9'), ('IRCA-IRCACHAMPERICO-T3', 'IRCA-IRCAAYUTLA-T7')]   # follow on (one way where the second already has its own first part)
 NOTE = {'CRR-CRRA-i6': 'Also the connection with No. 78.', 'CRR-CRRA-o6': 'Also the connection with No. 78.', 'NP-1-TAC': 'Also the connection from No. 3, The Alaskan.'}
 NUM = {'NYC-17-NYCUSMC037': '325'}                      # Table 37 heads the column "17-325": No. 325 from Jackson
-DEP = {'DH-34': ('Union Station, Troy', 47400), 'NYC-41-NYCUST015R': ('Indianapolis', 103500), 'IRCA-IRCAAYUTLA-T7': ('Retalhuleu', None, 63000)}     # (station, leaves, arrives)         # N.Y.C. Table 7: No. 144 leaves Troy 4.10 p.m.
-GID = {'Union Station, Albany': ('DH_ALBANY_N_Y',), 'Union Station, Troy': ('DH_TROY_N_Y',), 'Union Depot': ('CP_CHAMPION_MICH',), 'Central Terminal': ('NYC_BUFFALO_CENTRAL_TERMINAL_N_Y',), 'Union Station, Ogden': ('UP_OGDEN_UT',)}      # stations are renamed only after this pass (station_names)
+DEP = {'CV-20-b': ('Pennsylvania Station, New York', 102900, 101400), 'CV-21-b': ('Pennsylvania Station, New York', None, 58800), 'DH-34': ('Union Station, Troy', 47400), 'NYC-41-NYCUST015R': ('Indianapolis', 103500), 'IRCA-IRCAAYUTLA-T7': ('Retalhuleu', None, 63000)}     # (station, leaves, arrives)         # N.Y.C. Table 7: No. 144 leaves Troy 4.10 p.m.
+GID = {'Pennsylvania Station, New York': ('CN_NEW_YORK_PENNSYLVANIA_N_Y',), 'Union Station, Albany': ('DH_ALBANY_N_Y',), 'Union Station, Troy': ('DH_TROY_N_Y',), 'Union Depot': ('CP_CHAMPION_MICH',), 'Central Terminal': ('NYC_BUFFALO_CENTRAL_TERMINAL_N_Y',), 'Union Station, Ogden': ('UP_OGDEN_UT',)}      # stations are renamed only after this pass (station_names)
 TOL = {'NYC-502-NYCUST079', 'UP-M225', 'NYC-307-NYCUST014R', 'BM-505', 'THB-76', 'NYC-49-NYCUST058', 'RUT-52', 'RUT-64', 'UP-531', 'UP-532', 'UP-94', 'IC-13-ICT043A', 'CN-SKCN193A-AddRC2', 'IRCA-IRCACHAMPERICO-T3', 'CRR-CRRA-o78'}      # printed a few minutes apart at a station; looked at one by one
 
 DAYS = 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split()

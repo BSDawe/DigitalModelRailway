@@ -1,15 +1,21 @@
-# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+# Pennsylvania Railroad, Official Guide, May 1948: line 94 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=40 dir=down days="daily" kind=passenger name="Cincinnati Limited"
 mile,station,principal,tz,c0
 0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.15p
 4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.25p
 9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,5.35p
+22.7,"Miamiville, Ohio|PRR_MIAMIVILLE_OH",0,E,
+34.7,"King's Mills, Ohio|PRR_KINGS_MILLS_OH",0,E,
+41.7,"Morrow, Ohio|PRR_MORROW_OH",0,E,
 70.2,"Xenia, Ohio|PRR_XENIA_OH",1,E,6.51p
 124.9,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,7.50p
 158.0,"Newark (Granville), Ohio|PRR_NEWARK_GRANVILLE_OH",1,E,8.37p
 272.6,"Steubenville, W. Va.|PRR_STEUBENVILLE_WV",1,E,10.43p
 315.8,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.50p
+342.5,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,
 429.7,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,2.30a
 560.5,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,4.53a
 643.7,"Paoli, Pa.|PRR_PAOLI_PA",1,E,6.17a
 664.1,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,6.44a
+740.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.59a
+750.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,8.15a

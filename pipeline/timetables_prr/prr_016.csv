@@ -8,7 +8,7 @@
 #train col=c6 num=970 dir=up days="daily" kind=passenger
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
 0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,8.10p,8.10a,5.40p,10.20a,,,
-0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,8.15p,8.02a,5.44p,10.16a,,,
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,8.15p,8.02a,5.44p,10.16a,,,
 20.0,"Paoli, Pa.|PRR_PAOLI_PA",1,E,8.47p,7.38a,6.12p,9.52a,,,
 32.6,"Downingtown, Pa.|PRR_DOWNINGTOWN_PA",1,E,9.00p,7.20a,,9.37a,,,
 38.6,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,9.08p,7.11a,6.30p,9.28a,,,

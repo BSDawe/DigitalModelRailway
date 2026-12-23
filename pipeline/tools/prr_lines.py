@@ -18,13 +18,18 @@ SKIPSTN = {('022', 'Jersey City (Exchange Place)')}
 # the southern railways' trains New York - Washington (Table 20): by the Richmond station they use (Main Street the Seaboard, Broad Street the Coast Line); no Richmond time: the Southern. Brendan's rule: they bear that railway's colour
 ROAD = {n: r for r, v in (('sal', '127 197 113 114 196 2d176'), ('acl', '195 105 133 104 194 106 110 122'), ('sou', '149 157 139 118 148')) for n in v.split()}
 # trains of the New Haven (its Table 4) and the Central Vermont (the Montrealer / Washingtonian), on the map from those railways' tables all the way to Washington: left out here (182, 183, 188, 189 have more stops here: doubles.py gives them to the New Haven's)
-THEIRS = {'168', '169', '170', '171', '172', '173', '174', '175', '176', '177', '186', '187'}
+THEIRS = {'170', '171', '172', '173', '174', '175', '176', '177', '186', '187'}
 ONLY20 = set(ROAD) | {'103'}
 UNLINK = {'t192v', 't192w', 't192h', 't192i'}                     # the Northern Arrow's sections: trains of their own
 base_of = {}
 for b, B in ED.items():
     for k in B['tables']: base_of.setdefault(k, []).append(b)
 T = {k: t for k, t in T.items() if not (k[0] == 'l' and k not in base_of)} | {k: t for k, t in T.items() if k[0] == 'l'}
+# tables that are condensed but the only ones with some trains' times (Brendan, 22 Dec 2026: the Broadway Limited runs from New York): Table 13 has the expresses New York - Philadelphia, Table 19 Nos. 108 and 161. Their other columns only for the names
+base_of['t013e'] = ['013']
+FILL = {'t013w': None, 't013e': None, 't019s': {'161'}, 't019n': {'108', 'Adv.118'}}
+NOFILL = {'33-47', '35-51', '37-51', '16-604', '207-19', '46-186'}      # printed as another column of the table, or another train beyond the junction
+ONLY = {k: set(ED[b]['only']) for k, b in (('t013w', '013'), ('t013e', '013'))}
 AUX = [k for k in T if k not in base_of and k[0] != 'l']
 # ------------------------------------------------ stations: a name in one place is one station
 pos = collections.defaultdict(list)
@@ -85,6 +90,7 @@ for k, t in T.items():
     for i, num in enumerate(t['cols']):
         if k in ('t020s', 't020n') and num not in ONLY20: continue
         calls = []; miles = {}
+        aux = k in AUX or (k in FILL and (num in NOFILL if FILL[k] is None else num not in FILL[k]))
         idx = [j for j, r in enumerate(t['rows']) if isinstance(r['cells'][i], tuple)]
         if not idx: continue
         nb = base_of.get(k, ['aux'])
@@ -93,7 +99,7 @@ for k, t in T.items():
         b = nb[0]
         for j in range(idx[0], idx[-1] + 1):
             r = t['rows'][j]; c = r['cells'][i]; n = strip(r['st'])
-            if c is None: continue
+            if c is None or (not aux and k in ONLY and n not in ONLY[k]): continue
             if aux: s = n
             else:
                 s = station(b, n)
@@ -128,6 +134,7 @@ def meet(x, y):
             if e <= 75 and (best is None or e < best[0]): best = (e, sh)
     return best
 TR = []; names = {}
+DIFF13 = []
 for num, cs in by.items():
     det = [c for c in cs if not c['aux']]; left = list(range(len(det)))
     for c in [c for c in cs if c['aux'] and c['name'] and not c['t'].startswith('t284')]: names.setdefault(num, c['name'])
@@ -141,6 +148,17 @@ for num, cs in by.items():
                 if m: grp.append((j, sh + m[1])); left.remove(j)
         t0 = min(next(c['a'] for c in det[i]['calls'] if c['a'] is not None) + sh for i, sh in grp); base = (t0 // 1440) * 1440
         TR.append(dict(num=num.split('|')[0], parts=[(det[i], sh - base) for i, sh in grp]))
+for tr in TR:                                                     # Tables 13 and 19 only fill in: where a detailed table has the train at the station, its time stands
+    for c, sh in tr['parts']:
+        if c['t'] not in FILL: continue
+        for x in c['calls']:
+            ys = [(y, so) for o, so in tr['parts'] if o['t'] not in FILL for y in o['calls'] if x['a'] is not None and y['a'] is not None and y['s'] == x['s']]
+            if ys:
+                e = min(abs((p - y[q] + 720) % 1440 - 720) for y, _ in ys for p in (x['a'], x['d']) for q in 'ad')
+                if e: DIFF13.append((tr['num'], c['t'], x['s'], f"{x['a'] % 1440 // 60}.{x['a'] % 60:02}", '/'.join(f"{y['a'] % 1440 // 60}.{y['a'] % 60:02}" for y, _ in ys)))
+                if x['s'].startswith('NH_PHILADELPHIA'): x['a'] = x['d'] = None
+                else: x['a'], x['d'] = min(y['a'] + so - sh for y, so in ys), max(y['d'] + so - sh for y, so in ys)
+    tr['parts'] = [(c, sh) for c, sh in tr['parts'] if any(x['a'] is not None for x in c['calls'])]
 def segs(tr): return sorted(tr['parts'], key=lambda p: next(c['a'] for c in p[0]['calls'] if c['a'] is not None) + p[1])
 def plen(X): return sum(dist(a['s'], b['s']) for a, b in zip(X, X[1:]))
 def join(parts, log, extra):
@@ -225,10 +243,29 @@ for tr in TR:
             if sum(x['a'] is not None for x in X) > 1: RUN.append(dict(num=tr['num'], days=dd, M=X, name=nm, tabs=act, bases=sorted({x['b'] for x in X})))
 
 
+# the New York - Atlantic City trains: Table 33 as far as Burlington, the Seashore Lines' Table 2 from Haddonfield: one train
+for a in list(RUN):
+    for b in list(RUN):
+        if a is b or a not in RUN or b not in RUN or a['num'] != b['num'] or a['days'] != b['days'] or not re.match(r'10\d\d$', a['num']): continue
+        x, y = a['M'][-1], b['M'][0]
+        if {x['s'], y['s']} == {'PRR_BURLINGTON_NJ', 'PRR_HADDONFIELD_NJ'} and 0 < y['a'] - x['d'] < 60:
+            a['M'] += b['M']; a['bases'] = a['bases'] + b['bases']; a['tabs'] += b['tabs']; a['name'] = a['name'] or b['name']; RUN.remove(b); LOG.append(f"{a['num']}: Burlington - Haddonfield joined, {dist(x['s'], y['s']):.1f} mi in {y['a'] - x['d']} min")
+# ------------------------------------------------ 30th Street has two levels (Brendan, 22 Dec 2026): a train that calls at Broad Street or Suburban Station uses the upper one
+LOW30 = 'NH_PHILADELPHIA_30TH_STREET_STATION_PA'; UP30 = LOW30 + '~U'
+if LOW30 in INFO:
+    _n = NODES[TREE.query(fwd(-75.1802, 39.9564))[1]]; INFO[UP30] = dict(INFO[LOW30], node=_n, p=tuple(round(x, 6) for x in inv(*_n)))
+    _C = {s for (b, n), s in STN.items() if n in ('Philadelphia (Broad St.)', 'Philadelphia (Broad St. Suburban Station)')}
+    for r in RUN:
+        if any(x['s'] in _C for x in r['M']):
+            for x in r['M']:
+                if x['s'] == LOW30: x['s'] = UP30
 # ------------------------------------------------ lines
 SUB = {'022p', '023', '026m', '026p', '069', '071', '077', '094', '095'}          # electric suburban tables: motor trains
 ELEC = {'020', '022p', '022', '022j', '023', '026m', '026p', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
+_MV = [next((s for s, I in INFO.items() if I['raw'] == n and s.endswith('_NJ')), None) for n in ('Camden', 'Millville')]
 def motor(r):
+    if set(r['bases']) <= {'p8', 'p9'} and all(_MV):              # Camden - Glassboro - Millville: electric until 1949 (Brendan, 22 Dec 2026)
+        return all(dist(_MV[0], x['s']) + dist(x['s'], _MV[1]) < dist(*_MV) + 1.2 for x in r['M'] if x['a'] is not None)
     b = set(r['bases']); n = r['num']
     if not b <= ELEC: return False
     if b & SUB: return not r['name']
@@ -303,6 +340,8 @@ for b, R in PL.items():
     for (n1, m1, *_), (n2, m2, *_) in ((x, y) for i, x in enumerate(R) for y in R[i + 1:i + 40]):
         a, c = STN.get((b, n1)), STN.get((b, n2))
         if a and c and a != c: PM.setdefault((a, c), abs(m2 - m1)); PM.setdefault((c, a), abs(m2 - m1))
+for (a, c), v in list(PM.items()):
+    if LOW30 in (a, c): PM.setdefault((UP30 if a == LOW30 else a, UP30 if c == LOW30 else c), v)
 BIG = (set(PT) - {'Bowie', 'Woodbine Junction', 'Allen Lane', 'Monmouth Junction', 'Frankford Junction', 'Philadelphia (Broad St. Suburban Station)', 'Princeton Junction', 'Trenton (Clinton St.)', 'Broadway (Camden)', 'Broadway (Gary)', 'Northumberland'}) | set('''Haddonfield Hammonton Newfield Vineland Woodbury Pottstown Phoenixville Norristown_(Bridgeport) Coatesville Downingtown Carlisle Chambersburg Hanover Montandon Lock_Haven Renovo Kane Warren Corry Olean Titusville Mayville_(Chautauqua_Lake)
     Canton Youngstown Akron Ravenna Mansfield Lima Massillon Orrville Mt._Vernon Steubenville Coshocton Newark,_O._(Granville) Xenia Richmond Terre_Haute Effingham Vandalia Logansport Marion Kokomo Anderson Hamilton Seymour Columbus,_Ind. Grand_Rapids Petoskey Reed_City Sturgis Bradford Piqua Kittanning Freeport
     Monongahela Dover Elkton Aberdeen Havre_de_Grace Pocomoke Exmore Easton Snow_Hill Newark_(Delaware) Freeport Rochester Beaver_Falls Greencastle Elmira Watkins_Glen Penn_Yan Bellefonte Lewisburg Milesburg Ocean_City_(10th_Street) Tuckahoe Winslow_Junction Glassboro'''.split())
@@ -327,6 +366,13 @@ def write(L, d='timetables_prr', pfx='prr'):
                 if x['a'] is not None: at[i, col] = cell(x)
             cols.append((col, r, dr, un))
         used_rows = [i for i in range(len(st)) if any((i, c[0]) in at for c in cols)]
+        # a station the trains pass is kept where the shortest track between their calls is another way than the train's own (Brendan, 22 Dec 2026: the expresses keep to the main line)
+        k0 = 0
+        while k0 < len(used_rows) - 1:
+            i, j = used_rows[k0], used_rows[k0 + 1]
+            if j - i > 1 and abs(l['c'][j] - l['c'][i] - dist(st[i], st[j])) > .1:
+                m = max(range(i + 1, j), key=lambda m: min(m - i, j - m)); used_rows.insert(k0 + 1, m); continue
+            k0 += 1
         mile = [0.0]
         for a, b in zip(used_rows, used_rows[1:]):
             t = l['c'][b] - l['c'][a]; p = PM.get((st[a], st[b])); mile.append(mile[-1] + (p if p is not None and abs(p - t) < max(2.5, .15 * t) else t))
@@ -355,6 +401,7 @@ def ferry():
     json.dump([[d, w, f, ''.join('1' if x in s_ else '0' for x in range(7)), sorted(set(n))] for (d, w), (f, s_, n) in sorted(B.items())], open(os.path.join(H, 'timetables_prr', 'ferry.json'), 'w'), separators=(',', ':'))
     print(len(B), 'ferry sailings')
 if __name__ == '__main__':
+    for d in DIFF13: print('  Table 13 / 19 differs:', *d)
     ferry()
     print(len(C), 'columns;', len(TR), 'trains;', len(RUN), 'runs with their days;', len(INFO), 'stations'); print('\n'.join(LOG))
     got = {r['num'] for r in RUN}

@@ -1,52 +1,45 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=66 dir=down days="daily" kind=passenger name="The American"
-#train col=c1 num=30 dir=down days="daily" kind=passenger name="Spirit of St. Louis"
-#train col=c2 num=64 dir=down days="daily" kind=passenger name="The Jeffersonian"
-#train col=c3 num=32 dir=down days="daily" kind=passenger name="The St. Louisan"
-#train col=c4 num=74 dir=down days="daily" kind=passenger name="The Duquesne"
-#train col=c5 num=18 dir=down days="daily" kind=passenger name="Mail"
-#train col=c6 num=14 dir=down days="daily" kind=passenger
-#train col=c7 num=72 dir=down days="daily" kind=passenger name="The Juniata"
-#train col=c8 num=16 dir=down days="daily" kind=passenger name="Iron City Express"
-#train col=c9 num=60 dir=down days="daily" kind=passenger name="The Pittsburgher"
+#train col=c1 num=32 dir=down days="daily" kind=passenger name="The St. Louisan"
+#train col=c2 num=30 dir=down days="daily" kind=passenger name="Spirit of St. Louis"
+#train col=c3 num=64 dir=down days="daily" kind=passenger name="The Jeffersonian"
+#train col=c4 num=14 dir=down days="daily" kind=passenger
+#train col=c5 num=72 dir=down days="daily" kind=passenger name="The Juniata; no checked baggage"
+#train col=c6 num=16 dir=down days="daily" kind=passenger name="Iron City Express"
+#train col=c7 num=60 dir=down days="daily" kind=passenger name="The Pittsburgher; no coaches"
+#train col=c8 num=3 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c9 num=4 dir=down days="daily" kind=passenger name="The Sunshine Special"
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
-0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,11.00a,1.30p,2.00p,7.30p,,,,,,
-3.3,"East St. Louis (Relay Depot), Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",0,E,11.15a,1.45p,2.15p,7.45p,,,,,,
-100.1,"Effingham, Ill.|PRR_EFFINGHAM_IL",1,E,12.50p,,3.44p,9.20p,,,,,,
-168.0,"Terre Haute, Ind.|PRR_TERRE_HAUTE_IN",1,E,1.58p,4.22p,4.52p,10.30p,,,,,,
-240.0,"Indianapolis, Ind.|NYC_INDIANAPOLIS_UNION_STATION_IND",1,E,ar 3.20p / lv 3.30p,ar 5.40p / lv 5.50p,6.07p,ar 11.50p / lv 12.00a,,,,,,
-308.2,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,4.40p,7.05p,7.21p,1.10a,,,,,,
-349.7,"Dayton, Ohio|NYC_DAYTON_OHIO",1,E,5.31p,7.56p,8.12p,ar 2.01a / lv 2.05a,,,,,,
-420.4,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,6.57p,9.20p,9.35p,ar 3.30a / lv 3.45a,,,,,,
-453.5,"Newark (Granville), Ohio|PRR_NEWARK_GRANVILLE_OH",1,E,7.48p,10.10p,10.25p,4.30a,,,,,,
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,11.00a,7.30p,1.30p,2.00p,,,,,5.00p,10.30a
+3.3,"East St. Louis (Relay Depot), Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",0,E,11.15a,7.45p,1.45p,2.15p,,,,,,
+100.1,"Effingham, Ill.|PRR_EFFINGHAM_IL",1,E,12.50p,9.20p,,3.44p,,,,,,
+168.0,"Terre Haute, Ind.|PRR_TERRE_HAUTE_IN",1,E,1.58p,10.30p,4.22p,4.52p,,,,,2.01p,1.24p
+201.1,"Greencastle, Ind.|PRR_GREENCASTLE_IN",1,E,,,,,,,,,,1.59p
+240.0,"Indianapolis, Ind.|NYC_INDIANAPOLIS_UNION_STATION_IND",1,E,ar 3.20p / lv 3.30p,ar 11.50p / lv 12.00a,ar 5.40p / lv 5.50p,6.07p,,,,,12.37p,2.45p
+308.2,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,4.40p,1.10a,7.05p,7.21p,,,,,11.20a,4.00p
+349.7,"Dayton, Ohio|NYC_DAYTON_OHIO",1,E,5.31p,ar 2.01a / lv 2.05a,7.56p,8.12p,,,,,10.27a,4.51p
+420.4,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,6.57p,ar 3.30a / lv 3.45a,9.20p,9.35p,,,,,9.05a,6.15p
+453.5,"Newark (Granville), Ohio|PRR_NEWARK_GRANVILLE_OH",1,E,7.48p,4.30a,10.10p,10.25p,,,,,,
 475.2,"Trinway, Ohio|PRR_TRINWAY_OH",0,E,f8.13p,,,,,,,,,
-488.9,"Coshocton, Ohio|PRR_COSHOCTON_OH",1,E,8.32p,,11.02p,,,,,,,
-520.8,"Dennison (Uhrichsville), Ohio|PRR_DENNISON_UHRICHSVILLE_OH",0,E,9.08p,,11.38p,,,,,,,
-568.1,"Steubenville, W. Va.|PRR_STEUBENVILLE_WV",1,E,10.05p,12.19a,12.38a,6.43a,,,,,,
-611.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.13p,1.31a,1.51a,ar 7.55a / lv 8.05a,1.00p,5.40p,3.08a,8.15a,9.00p,10.00p
-615.9,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,,,,,1.11p,5.52p,,8.26a,9.11p,10.10p
-617.9,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,,,,,,5.55p,,,,
-623.5,"East Pittsburgh, Pa.|PRR_EAST_PITTSBURGH_PA",0,E,,,,,,6.06p,,,,
-625.1,"Wilmerding, Pa.|PRR_WILMERDING_PA",0,E,,,,,,6.10p,,,,
-642.1,"Greensburg, Pa.|PRR_GREENSBURG_PA",1,E,,,,,1.44p,6.38p,3.51a,8.58a,9.45p,
-651.4,"Latrobe, Pa.|PRR_LATROBE_PA",1,E,,,,,1.56p,6.56p,,9.10a,9.59p,
-656.3,"Derry, Pa.|PRR_DERRY_PA",0,E,,,,,,7.06p,,,,
-663.6,"Torrance, Pa.|PRR_TORRANCE_PA",0,E,,,,,,7.23p,,,,
-668.7,"Bolivar, Pa.|PRR_BOLIVAR_PA",0,E,,,,,,7.30p,,,,
-674.3,"New Florence, Pa.|PRR_NEW_FLORENCE_PA",0,E,,,,,,7.40p,,,,
-687.7,"Johnstown, Pa.|PRR_JOHNSTOWN_PA",1,E,,,,9.34a,2.36p,8.00p,4.50a,9.52a,10.42p,
-710.7,"Cresson, Pa.|PRR_CRESSON_PA",0,E,,,,,,8.50p,5.35a,,,
-725.2,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,1.58a,4.06a,4.29a,10.37a,3.40p,9.27p,ar 6.06a / lv 6.16a,10.55a,11.53p,12.33a
-739.4,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,,,,,,9.56p,6.36a,11.15a,12.18a,
-759.0,"Huntingdon, Pa.|PRR_HUNTINGDON_PA",1,E,,,,,,10.23p,7.10a,11.41a,12.43a,
-770.9,"Mount Union, Pa.|PRR_MOUNT_UNION_PA",0,E,,,,,,,7.25a,,,
-795.4,"Lewistown (State College), Pa.|PRR_LEWISTOWN_STATE_COLLEGE_PA",1,E,,,,,4.58p,11.03p,8.02a,12.19p,1.20a,
-856.0,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,4.22a,6.28a,6.51a,1.00p,ar 6.07p / lv 6.15p,ar 12.21a / lv 12.51a,ar 9.15a / lv 9.30a,ar 1.32p / lv 1.42p,2.40a,2.58a
-891.3,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,,7.07a,7.36a,1.45p,6.50p,1.33a,10.07a,2.17p,,
-920.6,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,,,,,,2.04a,,2.48p,,
-939.2,"Paoli, Pa.|PRR_PAOLI_PA",1,E,5.50a,7.53a,8.23a,2.30p,7.37p,,10.55a,3.07p,,
-959.6,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,6.15a,8.21a,8.52a,2.55p,8.05p,2.54a,11.19a,3.32p,4.35a,5.21a
-987.4,"Trenton, N.J.|NH_TRENTON_N_J",1,E,,,,,,3.39a,,,,
-1030.0,"Elizabeth, N.J.|PRR_ELIZABETH_NJ",1,E,,,,,,4.22a,,,,
-1035.5,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,,,,,9.19p,4.30a,,,,
-1045.5,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,,,,,9.35p,4.55a,,,,
+488.9,"Coshocton, Ohio|PRR_COSHOCTON_OH",1,E,8.32p,,,11.02p,,,,,,
+520.8,"Dennison (Uhrichsville), Ohio|PRR_DENNISON_UHRICHSVILLE_OH",0,E,9.08p,,,11.38p,,,,,,
+568.1,"Steubenville, W. Va.|PRR_STEUBENVILLE_WV",1,E,10.05p,6.43a,12.19a,12.38a,,,,,,
+611.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,11.13p,ar 7.55a / lv 8.05a,1.31a,1.51a,3.08a,8.15a,9.00p,10.00p,5.03a,10.17p
+615.9,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,,,,,,8.26a,9.11p,10.10p,,
+642.1,"Greensburg, Pa.|PRR_GREENSBURG_PA",1,E,,,,,3.51a,8.58a,9.45p,,,
+651.4,"Latrobe, Pa.|PRR_LATROBE_PA",1,E,,,,,,9.10a,9.59p,,,
+687.7,"Johnstown, Pa.|PRR_JOHNSTOWN_PA",1,E,,9.34a,,,4.50a,9.52a,10.42p,,,
+710.7,"Cresson, Pa.|PRR_CRESSON_PA",0,E,,,,,5.35a,,,,,
+725.2,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,1.58a,10.37a,4.06a,4.29a,ar 6.06a / lv 6.16a,10.55a,11.53p,12.33a,2.30a,12.52a
+739.4,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,,,,,6.36a,11.15a,12.18a,,,
+759.0,"Huntingdon, Pa.|PRR_HUNTINGDON_PA",1,E,,,,,7.10a,11.41a,12.43a,,,
+770.9,"Mount Union, Pa.|PRR_MOUNT_UNION_PA",0,E,,,,,7.25a,,,,,
+795.4,"Lewistown (State College), Pa.|PRR_LEWISTOWN_STATE_COLLEGE_PA",1,E,,,,,8.02a,12.19p,1.20a,,,
+856.0,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,4.22a,1.00p,6.28a,6.51a,ar 9.15a / lv 9.30a,ar 1.32p / lv 1.42p,2.40a,2.58a,ar 11.25p / lv 12.02a,ar 3.16a / lv 3.35a
+891.3,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,,1.45p,7.07a,7.36a,10.07a,2.17p,,,,
+920.6,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,,,,,,2.48p,,,,
+939.2,"Paoli, Pa.|PRR_PAOLI_PA",1,E,5.50a,2.30p,7.53a,8.23a,10.55a,3.07p,,,,
+959.6,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,6.15a,2.55p,8.21a,8.52a,11.19a,3.32p,4.35a,5.21a,10.19p,5.15a
+987.4,"Trenton, N.J.|NH_TRENTON_N_J",1,E,6.47a,3.27p,8.48a,9.21a,,,,,,5.47a
+1035.5,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.38a,4.14p,9.34a,10.09a,12.50p,4.58p,5.54a,6.51a,9.04p,6.39a
+1045.5,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,7.55a,4.30p,9.50a,10.25a,1.05p,5.15p,6.10a,7.10a,8.50p,6.55a

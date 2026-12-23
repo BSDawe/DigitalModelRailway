@@ -18,6 +18,7 @@ Limits (Brendan, 29 Nov 2026; Trains Magazine's list of electrifications as a ch
 - Illinois Central electric suburban lines (icsub_build): the whole of each line, drawn on its own track beside the steam line (LINES)."""
 import math
 TOL = 30.0
+_BR, _SU, _EX = 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA', 'PRR_PHILADELPHIA_SUBURBAN_STATION_PA', 'PRR_JERSEY_CITY_EXCHANGE_PLACE_NJ'
 NEW_HAVEN = (-72.9267, 41.2977)        # New Haven Union Station (Claude's point)
 TURCOT = (-73.5925, 45.4718)           # CN Turcot yard (Claude's approximate point, 29 Nov 2026)
 COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the east end of the Cleveland electrification (Claude's approximate point, 11 Dec 2026)
@@ -47,11 +48,12 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     ('nycust005', 'NYC_LINNDALE_OHIO', COLLINWOOD),                   # N.Y.C. Cleveland Union Terminal electrification: Linndale - Collinwood (Brendan, 11 Dec 2026)
     # Pennsylvania (22 Dec 2026): New York - Washington (above, oncn051v), Philadelphia - Harrisburg (Paoli and beyond), Exchange Place, the Suburban Station lines (Chestnut Hill, White Marsh, West Chester, Wilmington,
     # Norristown), South Amboy
-    ('prr_016', 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA', 'PRR_HARRISBURG_PA'), ('prr_003', 'NH_NORTH_PHILADELPHIA_PA', 'PRR_PAOLI_PA'), ('prr_025', None, None), ('prr_026', None, None), ('prr_027', None, None),
-    ('prr_028', None, 'PRR_SOUTH_AMBOY_NJ'), ('prr_018', None, None), ('prr_034', None, None), ('prr_051', None, None), ('prr_060', None, None), ('prr_061', None, None), ('prr_068', None, None), ('prr_077', None, None), ('prr_085', None, None),
-    # Long Island (22 Dec 2026): to Babylon, Hempstead, Long Beach, Far Rockaway and Rockaway Park, Port Washington, West Hempstead, East Williston
-    ('lirr_001', 'LIRR_BABYLON_NY', 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), ('lirr_005', None, None), ('lirr_023', None, None), ('lirr_008', None, None), ('lirr_024', None, None), ('lirr_012', 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_EAST_WILLISTON_WILLISTON_PARK_NY'),
-    ('lirr_014', None, None), ('lirr_016', None, None), ('lirr_018', None, None), ('lirr_020', None, None), ('lirr_022', None, None),
+    # the Pennsylvania, the Seashore Lines (Camden - Millville, to 1949: Brendan) and the Long Island, by the stations at the ends: 'prefix*' = the line of that railway that joins the two by the shortest way (their line numbers change with the tables)
+    *(('prr_*', a, b) for a, b in (('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'CN_WASHINGTON_UNION_D_C'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'PRR_HARRISBURG_PA'), (_BR, 'PRR_HARRISBURG_PA'), (_BR, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), (_BR, 'CN_WASHINGTON_UNION_D_C'), (_BR, _EX),
+      (_SU, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), (_SU, 'PRR_PAOLI_PA'), (_SU, 'PRR_WEST_CHESTER_PA'), (_SU, 'NH_WILMINGTON_DEL'), (_SU, 'PRR_HAWS_AVENUE_NORRISTOWN_PA'), (_SU, 'PRR_CHESTNUT_HILL_PA'), ('PRR_ALLEN_LANE_PA', 'PRR_WHITE_MARSH_PA'), (_EX, 'PRR_SOUTH_AMBOY_NJ'), ('PRR_PRINCETON_JUNCTION_NJ', 'PRR_PRINCETON_NJ'))),
+    ('prsl_*', 'PRR_CAMDEN_FEDERAL_STREET_NJ', 'PRR_MILLVILLE_NJ'),
+    *(('lirr_*', a, b) for a, b in (('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_JAMAICA_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_JAMAICA_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_PORT_WASHINGTON_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_ROCKAWAY_PARK_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_ROCKAWAY_PARK_NY'),
+      *(('LIRR_JAMAICA_NY', f'LIRR_{x}_NY') for x in ('BABYLON', 'HEMPSTEAD', 'LONG_BEACH', 'FAR_ROCKAWAY', 'WEST_HEMPSTEAD', 'EAST_WILLISTON_WILLISTON_PARK')))),
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
 ]
 OWNERS = {'bap'}
@@ -92,6 +94,10 @@ class _Index:   # corridor segments in a coarse grid, for point-distance tests
 def apply(viz):
     LK = {L['key']: L for L in viz['lines']}; ix = _Index(); missing = []
     for key, a, b in STRETCHES:
+        if key.endswith('*'):
+            c = [(abs(_chain_of(l, a) - _chain_of(l, b)), k) for k, l in LK.items() if k.startswith(key[:-1]) and {a, b} <= {s.get('gid') for s in l['stations']}]
+            if not c: missing.append(f'{key} {a} - {b}'); continue
+            key = min(c)[1]
         L = LK.get(key)
         if not L: missing.append(key); continue
         ix.add(_slice(L, _chain_of(L, a), _chain_of(L, b)))

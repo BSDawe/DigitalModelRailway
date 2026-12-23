@@ -26,7 +26,7 @@
 #train col=c24 num=972 dir=up days="Tue,Wed,Thu,Fri" kind=motor
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24
 0.0,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,5.55a,9.50a,7.15p,3.08p,8.43a,6.35a,9.20p,5.35a,3.43p,4.14p,4.22p,4.56p,6.38a,6.58a,7.54a,7.57a,6.27p,7.22p,8.12p,5.30a,5.50a,4.04p,4.40p,7.31a,3.43p
-0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,6.02a,9.57a,7.07p,3.13p,8.38a,6.40a,9.11p,5.39a,3.47p,4.19p,4.26p,5.00p,6.34a,6.54a,7.50a,7.53a,6.23p,7.18p,8.08p,5.34a,5.54a,4.08p,4.44p,7.27a,3.38p
+0.9,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,6.02a,9.57a,7.07p,3.13p,8.38a,6.40a,9.11p,5.39a,3.47p,4.19p,4.26p,5.00p,6.34a,6.54a,7.50a,7.53a,6.23p,7.18p,8.08p,5.34a,5.54a,4.08p,4.44p,7.27a,3.38p
 6.1,"Darby, Pa.|PRR_DARBY_PA",0,E,,,,,,,,5.47a,3.55p,,4.34p,5.09p,6.25a,,7.41a,,6.13p,7.09p,7.59p,,,4.17p,4.53p,,
 7.2,"Sharon Hill, Pa.|PRR_SHARON_HILL_PA",0,E,,,,,,,,5.51a,3.59p,,4.38p,5.13p,6.19a,,7.38a,,6.07p,7.05p,7.56p,,,4.21p,4.56p,,
 7.7,"Folcroft, Pa.|PRR_FOLCROFT_PA",0,E,,,,,,,,5.53a,4.01p,4.31p,4.40p,5.15p,6.16a,,7.36a,,6.04p,7.03p,7.55p,,,,4.58p,7.16a,

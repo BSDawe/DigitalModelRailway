@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 95 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=39 dir=down days="daily" kind=passenger name="The Clevelander"
+mile,station,principal,tz,c0
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,7.35p
+10.0,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,7.50p
+58.1,"Trenton, N.J.|NH_TRENTON_N_J",1,E,8.35p
+85.9,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,9.07p
+90.5,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA",1,E,
+93.7,"52nd Street, Pa.|PRR_52ND_STREET_PA",0,E,
+95.7,"Merion, Pa.|PRR_MERION_PA",0,E,
+99.9,"Bryn Mawr, Pa.|PRR_BRYN_MAWR_PA",0,E,
+109.6,"Paoli, Pa.|PRR_PAOLI_PA",1,E,9.35p
+157.5,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,10.19p
+192.8,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,10.54p
+323.6,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,1.26a
+410.3,"Grapeville, Pa.|PRR_GRAPEVILLE_PA",0,E,
+437.5,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,ar 4.00a / lv 4.20a
+507.1,"Salem, Ohio|PRR_SALEM_OH",0,E,f5.40a
+520.5,"Alliance, Ohio|PRR_ALLIANCE_OH",1,E,6.02a
+538.6,"Ravenna, Ohio|PRR_RAVENNA_OH",1,E,f6.24a
+550.5,"Hudson, Ohio|PRR_HUDSON_OH",0,E,6.38a
+568.4,"Harvard Avenue (Cleveland), Ohio|PRR_HARVARD_AVENUE_CLEVELAND_OH",0,E,7.00a
+572.7,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,7.10a
+575.9,"Cleveland (Pennsylvania Station), Ohio|PRR_CLEVELAND_PENNSYLVANIA_STATION_OH",1,E,7.20a

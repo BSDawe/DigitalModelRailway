@@ -10,7 +10,8 @@
   Missabe line junction (where the DM&IR trace starts) into the depot is drawn as NP (OWN_FIX: a segment put first, so it wins on the page)."""
 TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: lines whose route is cut at that station (the part with smaller chain dropped)
 
-OWN_FIX = [('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np')]   # line key, from point, to station gid, owner
+OWN_FIX = [('gnmwt001ccbq', (-87.6377, 41.8606), 'GN_CHICAGO_IL', 'union'),      # the way into Union Station from 16th Street, the Burlington's and the Pennsylvania's together (Brendan, 22 Dec 2026)
+           ('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np')]   # line key, from point, to station gid, owner
 
 def own_fix(viz):
     import math

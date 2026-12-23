@@ -1,0 +1,76 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 101 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=46 dir=down days="daily" kind=passenger name="The New Englander"
+#train col=c1 num=19 dir=up days="daily" kind=passenger
+#train col=c2 num=15 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=35 dir=up days="daily" kind=passenger name="Pittsburgh Night Express"
+#train col=c4 num=24 dir=down days="daily" kind=passenger
+#train col=c5 num=36 dir=down days="daily" kind=passenger name="Philadelphia Night Express"
+#train col=c6 num=670 dir=down days="ex Sun" kind=passenger
+#train col=c7 num=624 dir=down days="ex Sun" kind=passenger
+#train col=c8 num=601 dir=up days="Tue,Wed,Thu,Fri" kind=passenger name="The Governor"
+#train col=c9 num=615 dir=up days="Sun" kind=passenger
+#train col=c10 num=631 dir=up days="daily" kind=passenger
+#train col=c11 num=604 dir=down days="daily" kind=passenger
+#train col=c12 num=600 dir=down days="daily" kind=passenger name="The Governor"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,3.00p,9.50p,4.50p,6.35a,9.05a,10.30p,3.15a,,,,,,
+4.6,"East Liberty, Pa.|PRR_EAST_LIBERTY_PA",0,E,3.11p,9.35p,4.37p,6.23a,9.17a,10.41p,3.25a,,,,,,
+6.6,"Wilkinsburg, Pa.|PRR_WILKINSBURG_PA",0,E,,9.28p,4.30p,,9.23a,,3.30a,,,,,,
+8.1,"Swissvale, Pa.|PRR_SWISSVALE_PA",0,E,,9.23p,,,,,,,,,,,
+10.1,"Braddock, Pa.|PRR_BRADDOCK_PA",0,E,,9.18p,,,9.30a,,3.41a,,,,,,
+12.2,"East Pittsburgh, Pa.|PRR_EAST_PITTSBURGH_PA",0,E,,,,,9.35a,,3.46a,,,,,,
+13.8,"Wilmerding, Pa.|PRR_WILMERDING_PA",0,E,,9.10p,4.15p,,9.42a,,3.51a,,,,,,
+15.4,"Pitcairn, Pa.|PRR_PITCAIRN_PA",0,E,,9.05p,4.12p,,,,3.56a,,,,,,
+21.4,"Irwin, Pa.|PRR_IRWIN_PA",0,E,,8.55p,4.04p,,9.55a,,4.11a,,,,,,
+23.7,"Manor, Pa.|PRR_MANOR_PA",0,E,,8.48p,3.59p,,,,4.17a,,,,,,
+26.7,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,,8.42p,3.53p,,10.05a,,4.32a,,,,,,
+30.8,"Greensburg, Pa.|PRR_GREENSBURG_PA",1,E,3.45p,8.20p,3.44p,5.35a,10.23a,11.13p,4.58a,,,,,,
+40.1,"Latrobe, Pa.|PRR_LATROBE_PA",1,E,3.58p,7.43p,3.27p,,10.40a,,5.24a,,,,,,
+45.0,"Derry, Pa.|PRR_DERRY_PA",0,E,,7.29p,f3.18p,,10.51a,,5.41a,,,,,,
+46.6,"Millwood, Pa.|PRR_MILLWOOD_PA",0,E,,,,,,,f5.44a,,,,,,
+48.4,"Hillside, Pa.|PRR_HILLSIDE_PA",0,E,,,,,,,5.48a,,,,,,
+50.4,"Gray, Pa.|PRR_GRAY_PA",0,E,,,,,,,f5.52a,,,,,,
+52.3,"Torrance, Pa.|PRR_TORRANCE_PA",0,E,4.12p,7.21p,3.07p,5.08a,11.05a,,6.29a,,,,,,
+57.4,"Bolivar, Pa.|PRR_BOLIVAR_PA",0,E,,7.09p,2.57p,,11.15a,,6.38a,,,,,,
+59.0,"Lockport, Pa.|PRR_LOCKPORT_PA",0,E,,,,,,,6.41a,,,,,,
+63.0,"New Florence, Pa.|PRR_NEW_FLORENCE_PA",0,E,,7.01p,2.50p,,,,6.49a,,,,,,
+67.1,"Seward, Pa.|PRR_SEWARD_PA",0,E,,6.54p,2.44p,,,,6.56a,,,,,,
+76.4,"Johnstown, Pa.|PRR_JOHNSTOWN_PA",1,E,4.42p,6.40p,2.31p,4.40a,12.05p,12.08a,7.30a,,,,,,
+78.9,"Conemaugh, Pa.|PRR_CONEMAUGH_PA",0,E,,,,,,,7.38a,,,,,,
+85.8,"South Fork, Pa.|PRR_SOUTH_FORK_PA",0,E,,6.12p,2.14p,,12.22p,,7.54a,,,,,,
+87.7,"Summerhill, Pa.|PRR_SUMMERHILL_PA",0,E,,6.08p,,,,,8.00a,,,,,,
+90.0,"Wilmore, Pa.|PRR_WILMORE_PA",0,E,,6.05p,,,,,8.05a,,,,,,
+92.5,"Portage, Pa.|PRR_PORTAGE_PA",0,E,,6.02p,2.06p,,12.34p,,8.13a,,,,,,
+94.6,"Cassandra, Pa.|PRR_CASSANDRA_PA",0,E,,5.59p,,,,,,,,,,,
+96.4,"Lilly, Pa.|PRR_LILLY_PA",0,E,,5.56p,,,,,8.23a,,,,,,
+99.4,"Cresson, Pa.|PRR_CRESSON_PA",0,E,5.18p,5.51p,1.56p,,12.55p,,8.50a,,,,,,
+102.1,"Gallitzin, Pa.|PRR_GALLITZIN_PA",0,E,,5.43p,,,1.03p,,8.59a,,,,,,
+113.9,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,5.50p,ar 5.10p / lv 5.25p,ar 1.00p / lv 1.25p,3.30a,ar 1.30p / lv 1.40p,1.15a,9.25a,,,,,,
+128.1,"Tyrone, Pa.|PRR_TYRONE_PA",1,E,6.10p,4.30p,12.34p,,2.03p,,,,,,,,
+138.1,"Barree, Pa.|PRR_BARREE_PA",0,E,,,,,f2.20p,,,,,,,,
+141.4,"Petersburg, Pa.|PRR_PETERSBURG_PA",0,E,,,,,2.24p,,,,,,,,
+147.7,"Huntingdon, Pa.|PRR_HUNTINGDON_PA",1,E,6.37p,3.39p,12.05p,,2.35p,,,,,,,,
+159.6,"Mount Union, Pa.|PRR_MOUNT_UNION_PA",0,E,6.53p,3.21p,11.44a,,2.53p,,,,,,,,
+172.2,"McVeytown, Pa.|PRR_MCVEYTOWN_PA",0,E,,3.05p,,,,,,,,,,,
+184.1,"Lewistown (State College), Pa.|PRR_LEWISTOWN_STATE_COLLEGE_PA",1,E,7.23p,2.50p,11.15a,,3.26p,,,,,,,,
+195.7,"Mifflin, Pa.|PRR_MIFFLIN_PA",0,E,7.40p,2.33p,10.57a,,3.53p,,,,,,,,
+198.5,"Port Royal, Pa.|PRR_PORT_ROYAL_PA",0,E,,,10.50a,,4.00p,,,,,,,,
+217.3,"Newport, Pa.|PRR_NEWPORT_PA",0,E,,2.14p,10.31a,,4.32p,,,,,,,,
+229.9,"Duncannon, Pa.|PRR_DUNCANNON_PA",0,E,,1.57p,10.17a,,4.55p,,,,,,,,
+244.7,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 8.38p / lv 8.48p,ar 1.25p / lv 1.35p,ar 9.35a / lv 9.55a,ar 12.34a / lv 1.00a,ar 5.45p / lv 6.25p,ar 3.39a / lv 3.50a,,4.15p,8.25a,9.15a,6.20p,3.55a,6.45a
+254.2,"Middletown, Pa.|PRR_MIDDLETOWN_PA",0,E,,,9.21a,,,,,4.28p,,9.03a,6.05p,,
+261.7,"Elizabethtown, Pa.|PRR_ELIZABETHTOWN_PA",0,E,9.06p,,9.07a,,,,,4.38p,,8.53a,5.54p,,
+267.3,"Florin, Pa.|PRR_FLORIN_PA",0,E,,,,,,,,4.44p,,,,,
+268.5,"Mount Joy, Pa.|PRR_MOUNT_JOY_PA",0,E,,,8.55a,,,,,4.49p,,8.44a,5.43p,,
+280.0,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,9.28p,12.43p,8.43a,11.54p,7.05p,,,5.12p,7.52a,8.32a,5.29p,ar 4.29a / lv 4.48a,7.18a
+303.6,"Parkesburg, Pa.|PRR_PARKESBURG_PA",0,E,,12.16p,8.14a,,,,,5.44p,,8.09a,5.03p,5.14a,
+309.3,"Coatesville, Pa.|PRR_COATESVILLE_PA",1,E,10.00p,12.08p,8.05a,11.20p,7.36p,,,5.57p,7.25a,8.01a,4.55p,5.22a,7.48a
+315.3,"Downingtown, Pa.|PRR_DOWNINGTOWN_PA",1,E,,11.59a,7.56a,11.11p,7.44p,,,6.07p,,7.53a,4.47p,5.31a,
+321.1,"Ship Road, Pa.|PRR_SHIP_ROAD_PA",0,E,,,,,,,,,,,,f5.39a,
+322.4,"Glen Loch, Pa.|PRR_GLEN_LOCH_PA",0,E,,,7.48a,,,,,,,f7.45a,,,
+323.9,"Frazer, Pa.|PRR_FRAZER_PA",0,E,,11.50a,,,,,,,,,,f5.45a,
+326.2,"Malvern, Pa.|PRR_MALVERN_PA",0,E,,,,,,,,,,,,5.55a,
+327.9,"Paoli, Pa.|PRR_PAOLI_PA",1,E,10.23p,11.45a,7.42a,10.57p,7.57p,5.10a,,6.25p,7.08a,7.39a,4.33p,6.00a,8.07a
+347.0,"Philadelphia (30th Street Station), Pa.|NH_PHILADELPHIA_30TH_STREET_STATION_PA~U",1,E,10.47p,11.17a,7.15a,10.30p,8.21p,5.36a,,6.51p,6.44a,7.14a,4.07p,6.25a,8.31a
+347.9,"Philadelphia (Broad Street Station), Pa.|NH_PHILADELPHIA_BROAD_STREET_STATION_PA",1,E,10.55p,11.10a,7.10a,10.25p,8.30p,5.40a,,6.55p,6.40a,7.10a,4.03p,6.30a,8.35a
+353.4,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,11.44p,,,,,,,,,,,,

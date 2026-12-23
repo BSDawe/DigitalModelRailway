@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 89 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=68 dir=down days="daily" kind=passenger name="The Red Arrow"
+#train col=c1 num=105 dir=up days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
+#train col=c2 num=106 dir=down days="daily" kind=passenger name="to No. 72, The Juniata"
+#train col=c3 num=452 dir=down days="daily" kind=passenger name="to No. 16, Iron City Express"
+#train col=c4 num=453 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Detroit (Fort Street Station), Mich.|WAB_DETROIT_MI",1,E,5.45p,6.40a,11.00p,11.40a,4.10p
+35.7,"Monroe, Mich.|PRR_MONROE_MI",0,E,6.30p,f5.29a,11.56p,12.34p,f3.16p
+56.2,"Toledo (Summit Street Station), Ohio|PRR_TOLEDO_SUMMIT_STREET_STATION_OH",1,E,7.02p,4.55a,12.35a,1.10p,2.48p
+78.6,"Gibsonburg, Ohio|PRR_GIBSONBURG_OH",0,E,,,,1.41p,2.07p
+82.0,"Helena, Ohio|PRR_HELENA_OH",0,E,,,,f1.45p,
+89.3,"Bettsville, Ohio|PRR_BETTSVILLE_OH",0,E,,,,1.56p,f1.55p
+98.7,"Tiffin, Ohio|PRR_TIFFIN_OH",0,E,7.51p,3.31a,1.35a,2.16p,1.42p
+108.7,"Bloomville, Ohio|PRR_BLOOMVILLE_OH",0,E,,,,2.30p,
+118.6,"New Washington, Ohio|PRR_NEW_WASHINGTON_OH",0,E,,,,2.46p,1.17p
+124.7,"Tiro, Ohio|PRR_TIRO_OH",0,E,,,,f2.55p,
+142.0,"Mansfield, Ohio|PRR_MANSFIELD_OH",1,E,8.48p,ar 2.15a / lv 2.18a,2.35a,3.42p,12.45p
+193.3,"Orrville, Ohio|PRR_ORRVILLE_OH",1,E,,12.53a,3.39a,,
+215.6,"Canton, Ohio|PRR_CANTON_OH",1,E,10.08p,12.23a,4.12a,,
+234.3,"Alliance, Ohio|PRR_ALLIANCE_OH",1,E,f10.31p,11.56p,4.38a,,
+247.7,"Salem, Ohio|PRR_SALEM_OH",0,E,,11.39p,4.55a,,
+267.4,"East Palestine, Ohio|PRR_EAST_PALESTINE_OH",0,E,,,5.17a,,
+287.0,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,,10.51p,5.45a,,
+291.5,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,,10.45p,5.53a,,
+304.8,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,,10.29p,6.13a,,
+317.3,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,12.09a,10.10p,6.40a,,
+344.0,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,,,,,
+431.2,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,2.40a,,,,
+562.0,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,ar 5.04a / lv 5.27a,,,,
+597.3,"Lancaster, Pa.|PRR_LANCASTER_PA",1,E,6.00a,,,,
+645.2,"Paoli, Pa.|PRR_PAOLI_PA",1,E,6.49a,,,,
+665.6,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,7.16a,,,,
+693.4,"Trenton, N.J.|NH_TRENTON_N_J",1,E,7.48a,,,,
+741.5,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,8.34a,,,,
+751.5,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,8.50a,,,,

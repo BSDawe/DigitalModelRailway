@@ -482,7 +482,9 @@
 "tables": [
 "t173w",
 "t173e",
-"t173r"
+"t173r",
+"t173p",
+"t173q"
 ],
 "states": "PA WV OH IN IL MO",
 "pt": {
@@ -641,7 +643,11 @@
 "192": {
 "tables": [
 "t192n",
-"t192s"
+"t192s",
+"t192p",
+"t192q",
+"t192r",
+"t192t"
 ],
 "states": "IN MI"
 },
@@ -692,7 +698,8 @@
 "200": {
 "tables": [
 "t200w",
-"t200e"
+"t200e",
+"t200x"
 ],
 "states": "OH IN IL",
 "pt": {
@@ -3057,5 +3064,134 @@
 ],
 "states": "NJ",
 "pt": {}
+},
+"013": {
+"tables": [
+"t013w"
+],
+"states": "NY NJ PA",
+"only": [
+"New York (Penna. Station)",
+"Newark",
+"Trenton",
+"North Philadelphia",
+"Philadelphia (Broad St.)",
+"Philadelphia (30th St.)",
+"Paoli",
+"Downingtown",
+"Coatesville",
+"Lancaster",
+"Harrisburg",
+"Lewistown (State College)",
+"Huntingdon",
+"Tyrone",
+"Altoona",
+"Cresson",
+"Johnstown",
+"Torrance",
+"Latrobe",
+"Greensburg",
+"East Liberty",
+"Pittsburgh (Penna. Station)"
+],
+"drop": [
+"Philadelphia (Broad St.)"
+],
+"rows": [
+[
+"New York (Penna. Station)",
+0.0
+],
+[
+"Newark",
+10.0
+],
+[
+"Trenton",
+58.1
+],
+[
+"North Philadelphia",
+85.9
+],
+[
+"Philadelphia (30th St.)",
+92.3
+],
+[
+"Paoli",
+111.4
+],
+[
+"Downingtown",
+124.0
+],
+[
+"Coatesville",
+130.0
+],
+[
+"Lancaster",
+159.3
+],
+[
+"Harrisburg",
+194.6
+],
+[
+"Lewistown (State College)",
+255.2
+],
+[
+"Huntingdon",
+291.6
+],
+[
+"Tyrone",
+311.2
+],
+[
+"Altoona",
+325.4
+],
+[
+"Cresson",
+339.9
+],
+[
+"Johnstown",
+362.9
+],
+[
+"Torrance",
+387.0
+],
+[
+"Latrobe",
+399.2
+],
+[
+"Greensburg",
+408.5
+],
+[
+"East Liberty",
+434.7
+],
+[
+"Pittsburgh (Penna. Station)",
+439.3
+]
+]
+},
+"019": {
+"tables": [
+"t019s",
+"t019n"
+],
+"states": "NY NJ PA DE MD DC",
+"drop": [
+"Philadelphia (Broad St.)"
+]
 }
 }

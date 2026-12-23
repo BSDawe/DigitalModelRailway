@@ -1,0 +1,37 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 91 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="daily" kind=passenger name="The Clevelander"
+#train col=c1 num=363 dir=up days="daily" kind=passenger
+#train col=c2 num=362 dir=down days="daily" kind=passenger name="to No. 74, The Duquesne"
+#train col=c3 num=353 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=352 dir=down days="Sat" kind=passenger
+#train col=c5 num=354 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Cleveland (Pennsylvania Station), Ohio|PRR_CLEVELAND_PENNSYLVANIA_STATION_OH",1,E,7.05p,7.30p,7.00a,6.50a,12.15p,4.25p
+3.2,"Euclid Avenue (Cleveland), Ohio|PRR_EUCLID_AVENUE_CLEVELAND_OH",0,E,7.15p,7.20p,7.08a,6.40a,12.22p,4.32p
+4.6,"Woodland Avenue (Cleveland), Ohio|PRR_WOODLAND_AVENUE_CLEVELAND_OH",0,E,,,,6.35a,12.25p,4.35p
+7.5,"Harvard Avenue (Cleveland), Ohio|PRR_HARVARD_AVENUE_CLEVELAND_OH",0,E,,7.11p,7.15a,6.30a,12.32p,4.42p
+13.8,"Bedford, Ohio|PRR_BEDFORD_OH",0,E,,,,6.21a,12.42p,4.54p
+19.3,"Macedonia, Ohio|PRR_MACEDONIA_OH",0,E,,,,6.13a,12.51p,5.03p
+23.6,"Highland Springs, Ohio|PRR_HIGHLAND_SPRINGS_OH",0,E,,,,f6.07a,f12.56p,f5.08p
+25.4,"Hudson, Ohio|PRR_HUDSON_OH",0,E,7.43p,6.52p,7.41a,6.05a,1.03p,5.15p
+31.8,"Earlville, Ohio|PRR_EARLVILLE_OH",0,E,,,,f5.54a,f1.12p,f5.23p
+34.0,"Brady's Lake, Ohio|PRR_BRADYS_LAKE_OH",0,E,,,,f5.51a,1.16p,5.26p
+37.3,"Ravenna, Ohio|PRR_RAVENNA_OH",1,E,,6.37p,7.56a,5.47a,1.23p,5.32p
+41.0,"Rootstown, Ohio|PRR_ROOTSTOWN_OH",0,E,,,,5.37a,1.28p,5.38p
+47.2,"Atwater, Ohio|PRR_ATWATER_OH",0,E,,,,5.25a,1.35p,5.47p
+55.4,"Alliance, Ohio|PRR_ALLIANCE_OH",1,E,8.16p,ar 6.13p / lv 6.17p,ar 8.17a / lv 8.21a,5.10a,1.50p,6.00p
+68.8,"Salem, Ohio|PRR_SALEM_OH",0,E,8.32p,5.50p,8.39a,,,
+88.5,"East Palestine, Ohio|PRR_EAST_PALESTINE_OH",0,E,,5.24p,9.01a,,,
+108.1,"Beaver Falls, Pa.|PRR_BEAVER_FALLS_PA",1,E,,4.58p,9.27a,,,
+112.6,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,,4.51p,9.34a,,,
+125.9,"Sewickley, Pa.|PRR_SEWICKLEY_PA",0,E,9.40p,4.35p,9.51a,,,
+137.4,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,,4.19p,10.09a,,,
+138.4,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,ar 10.00p / lv 10.10p,4.15p,10.15a,,,
+165.1,"Jeannette, Pa.|PRR_JEANNETTE_PA",0,E,,,,,,
+252.3,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,12.40a,,,,,
+383.1,"Harrisburg, Pa.|PRR_HARRISBURG_PA",1,E,3.06a,,,,,
+466.3,"Paoli, Pa.|PRR_PAOLI_PA",1,E,4.35a,,,,,
+486.7,"North Philadelphia, Pa.|NH_NORTH_PHILADELPHIA_PA",1,E,5.02a,,,,,
+514.5,"Trenton, N.J.|NH_TRENTON_N_J",1,E,5.31a,,,,,
+562.6,"Newark (Pennsylvania Station), N.J.|PRR_NEWARK_N_J",1,E,6.21a,,,,,
+572.6,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,6.40a,,,,,
