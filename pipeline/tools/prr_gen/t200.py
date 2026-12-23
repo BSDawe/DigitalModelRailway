@@ -37,7 +37,7 @@ if __name__=='__main__':
 319 d p|2.00 11 40 - - 02 21 f35 50 - 4.18/30 a10 29 f51 f56 6.20/30 - f13 50 d35 50
 309 sw9 p|5.00 >IN 7.03/05 >EG d10.40 55
 327 d p|8.00 12 43 - - 05 27 >IN 10.20
-307 d p|11.30 42 >SE 12.37 00 >IN 1.50/00 >FR 3.07 >WI 4.50 - 55 d40 00''',R(E),('Zzz','C','C'))
+307 d p|11.30 42 >SE 12.37 00 >IN 1.50/00 >FR 3.07 >WI 4.50 - 5.55 d40 00''',R(E),('Zzz','C','C'))
     save('p341_tables206_207.txt','''# Pennsylvania Railroad, Official Guide, May 1948, page 341 (Brendan's image, 22 Dec 2026): Tables 206 (Chicago - Cincinnati) and 207 (Chicago - Indianapolis - Louisville), April 25, 1948. CENTRAL STANDARD TIME; Eaton - Cincinnati EASTERN.
 # 200 / 201 The Southland, 519 / 520 The Northern Arrow: by Fort Wayne (Tables 170 and 192). 520's days here are the mornings of its arrival (June 24 - September 8 on this page). 207 / 208 The Union, 306 / 307 The Kentuckian, 308 / 309 The South Wind, 327 The St. Louisan.
 # The South Wind in the target week: from Chicago July 7 and 10; from Louisville July 6 and 9 (Table 11).

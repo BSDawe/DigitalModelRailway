@@ -28,7 +28,7 @@ def P(txt,ks):
             last=m;r.append('%s%d.%02d'%(q,cur,m))
         assert len(r)<=len(ks),(no,len(r))
         v=[(k,t) for k,t in zip(ks,r) if t]
-        out.append('%s %s %s%s|%s'%(no,dy,v[0][1].lstrip('abcdefghijklmnopqrstuvwxyz~'),ap,' '.join(k+' '+t for k,t in v)))
+        out.append('%s %s %s%s|%s'%(no,dy,v[0][1].split('/')[-1].lstrip('abcdefghijklmnopqrstuvwxyz~'),ap,' '.join(k+' '+t for k,t in v)))
     return '\n'.join(out)
 s='''431 ws a|1.00 . 14 >CH 40 >WI 57
 449 mt a|2.05 . 12 >CH 29 >WI 45

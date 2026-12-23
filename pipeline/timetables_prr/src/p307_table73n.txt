@@ -2,7 +2,6 @@
 # Every stop between Baltimore and Philadelphia: use these rows for the trains also in Tables 19 and 20. New York times are left to Table 22.
 # 402 is printed as 402-910 (not July 5) and 402-962 (July 5), "Connects at Wilmington": 402 to Wilmington is entered here; 910 and 962, Wilmington - Philadelphia (Broad St. Suburban), are on page 308. Printed here: 910 Wilmington 6.45, Edge Moor 6.50, Claymont f6.57, Marcus Hook 7.01, Lamokin St. 7.07, Chester 7.10, Ridley Park 7.18, Moore 7.20, Sharon Hill 7.25, 30th St. 7.37, Suburban 7.40; 962 6.45, 6.49, f6.55, 6.59, 7.05, 7.07, 7.15, 7.17, Glenolden 7.21, 7.25, 7.38, 7.41.
 # 162 ends at Wilmington here; Table 22 has a 162 from North Philadelphia 2.10 a.m. 412 and 162 are long on the way Washington - Baltimore (84 and 80 min): local stops in the Baltimore - Washington table, if it comes.
-# 162: Otter Point b10.16 and Perryman f10.18, 3.5 miles, as printed.
 # 440 Monday; 400 ex Monday; days otherwise as in Table 19. s Sundays only; b, d to discharge; f on signal. 108's Broad Street time is that of its sleeping car (left out).
 @table t073n 73 Washington - Baltimore - Wilmington - Philadelphia
 @cols 440 400 108 402 Adv.118 406 408 116 120 124 174 126 130 430 176 132 412 170 152 168 420 142 418 154 156 100 158 198 160 162 150 172 102

@@ -6,7 +6,7 @@
 @table t206s 206 Chicago - Logansport - Cincinnati
 @cols 216 208 236 200 520
 @days daily daily daily daily Mon,Tue,Wed,Thu,Fri,Sat
-@start 9.30a 1.00p 9.20p 4.30/4.40a 5.40/5.45a
+@start 9.30a 1.00p 9.20p 4.40a 5.45a
 @section A C
 0.0 | Chicago (Union Station) | 9.30 1.00 9.20 . .
 7.0 | Englewood | 9.45 1.15 9.35 . .
@@ -113,6 +113,6 @@
 196.5 | Logansport lv | 12.45 6.30 - . -
 224.0 | Winamac | 1.15 - - . 4.50
 238.7 | North Judson (Bass Lake) | 1.33 f7.13 - . -
-275.1 | Crown Point | 2.25 7.50 - . 4.55
-306.1 | Englewood | d3.10 d8.35 d10.40 . d5.40
-313.1 | Chicago (Union Station) | 3.25 8.50 10.55 . 6.00
+275.1 | Crown Point | 2.25 7.50 - . 5.55
+306.1 | Englewood | d3.10 d8.35 d10.40 . d6.40
+313.1 | Chicago (Union Station) | 3.25 8.50 10.55 . 7.00
