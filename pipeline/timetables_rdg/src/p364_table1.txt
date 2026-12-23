@@ -1,0 +1,81 @@
+# Reading Railway System, Official Guide, May 1948, page 364 (Brendan's image, 23 Dec 2026): Table 1, Philadelphia - New York, April 25, 1948. EASTERN STANDARD TIME.
+# Days: 'week-day, except holiday' and 'Sunday and holiday' tables; Independence Day 'or days celebrated as such' is a holiday: Monday July 5 has the Sunday trains. A train printed the same in both is entered once, daily.
+# Bound Brook - Jersey City is the Central Railroad of New Jersey; Jersey City - New York (Liberty Street) is its ferry. The Baltimore & Ohio's trains (2 or 3 figures: 1 - 8, 27, 28, 504 - 528) run to and from 24th and Chestnut Streets by Wayne Junction.
+# Buses West Trenton - Trenton (Warren Street) not entered. Trenton (Rail): the Bound Brook locals 652 - 673 run to and from Trenton themselves (Claude's reading: the rail times fit them); other trains printed beside a rail time connect at West Trenton.
+# Signs: L (natural sign) no passengers carried locally Reading Terminal - Wayne Junction; d (black square) stops on notice to discharge passengers from Wayne Junction and beyond; f on signal; g, n (652, 654) passengers for beyond Bound Brook change at Belle Mead to 600 / 602.
+# 634: v, daily except Monday a.m. and a.m. following holidays: not Monday July 5, not Tuesday July 6.
+# Left out: times signed e (Reading Terminal and North Broad Street, change at Wayne Junction for the B. & O. trains); 602's Plainfield 8.07 and Elizabeth 8.25 (q: they are 654's, change at Belle Mead).
+@table 1e Philadelphia - New York
+@cols 634 528 530 600 532 602 534 606 510 538 2 540 6 542 544 614 4 546 548 504 552 620 554 558 28 560 8 562 628 564 566 570
+@days Wed,Thu,Fri,Sat,Sun daily daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily daily daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat daily daily daily
+@start 12.01a 4.17a 5.25a 6.00a 6.15a 6.40a 7.40a 9.00a 9.35a 9.43a 10.25a 10.40a 11.20a 11.40a 12.40p 1.00p 1.25p 1.40p 2.45p 2.52p 3.40p 4.00p 4.17p 4.40p 5.01p 5.18p 6.30p 6.43p 8.00p 8.40p 9.40p 10.55p
+@section A E
+-0.1 | Philadelphia (24th and Chestnut Streets) | . 4.17 . . . . . . 9.35 . 10.25 . 11.20 . . . 1.25 . . 2.52 . . . . 5.01 . 6.30 . . . . .
+0 | Philadelphia (Reading Terminal) | 12.01 . 5.25 L6.00 6.15 L6.40 7.40 9.00 . 9.43 . 10.40 . 11.40 12.40 L1.00 . 1.40 2.45 . 3.40 4.00 4.17 4.40 . 5.18 . 6.43 8.00 8.40 9.40 10.55
+2.9 | North Broad Street | 12.08 . 5.30 L6.06 6.20 L6.46 7.45 9.06 . 9.48 . 10.45 . 11.45 12.45 L1.06 . 1.46 2.50 . 3.45 4.06 4.23 4.46 . 5.27 . 6.49 8.06 8.45 9.46 11.00
+5.1 | Wayne Junction | 12.14 4.34 5.35 L6.11 6.25 L6.51 7.50 9.11 9.51 9.53 10.41 10.50 11.36 11.50 12.50 L1.11 1.41 1.51 2.55 3.08 3.50 4.11 4.28 4.51 5.16 5.32 6.46 6.54 8.12 8.50 9.51 11.05
+10.8 | Jenkintown (Wyncote) | 12.23 - 5.42 6.18 6.34 6.58 7.59 9.19 - 10.02 - 10.59 - 11.59 12.58 1.18 - 2.00 3.04 - 3.59 4.20 4.37 4.59 - 5.42 - 7.03 8.20 9.00 10.02 11.18
+15.1 | Bethayres | - - 5.51 - 6.42 - 8.07 - - 10.10 - 11.07 - 12.07 1.06 - - 2.08 3.13 - 4.07 - 4.46 5.09 - 5.50 - 7.11 - 9.08 10.10 11.26
+18.2 | Somerton | - - 5.56 - 6.48 - 8.13 - - 10.15 - 11.12 - 12.12 1.11 - - 2.13 3.19 - 4.12 - 4.51 5.14 - 5.56 - 7.16 - 9.13 10.15 11.31
+23.9 | Langhorne (Penndel) | 12.40 - 6.10 - 6.59 - 8.23 9.33 - 10.26 - 11.23 - 12.23 1.21 - - 2.23 3.31 - 4.22 4.34 5.03 5.24 - 6.06 - 7.26 8.35 9.24 10.25 11.42
+32.5 | West Trenton | 12.55 - 6.28 6.38 7.13 7.18 8.37 9.45 - 10.41 - 11.37 - 12.37 1.34 1.38 - 2.37 3.48 - 4.36 4.45 5.18 5.38 - 6.22 - 7.40 8.46 9.38 10.40 11.57
+37.9 | Pennington | - - . - . - . - - . - . - . . - - . . - . f4.50 . . - . - . f9.02 . . .
+42.6 | Hopewell | - - . - . - . f9.56 - . - . - . . - - . . - . 4.56 . . - . - . 9.10 . . .
+45.8 | Skillman | - - . - . - . - - . - . - . . - - . . - . f5.00 . . - . - . 9.15 . . .
+50.1 | Belle Mead | - - . 6.54 . 7.35 . f10.05 - . - . - . . - - . . - . 5.05 . . - . - . f9.21 . . .
+60.1 | Bound Brook ar | 1.31 - . - . - . 10.18 - . - . - . . 2.04 - . . - . 5.18 . . - . - . 9.36 . . .
+60.1 | Bound Brook lv | 1.31 - . - . - . 10.18 - . - . - . . 2.04 - . . - . 5.18 . . - . - . 9.36 . . .
+67.3 | Plainfield | 1.45 d5.53 . - . - . 10.27 d10.46 . d11.36 . d12.31 . . 2.13 d2.36 . . d4.03 . 5.30 . . d6.11 . d7.41 . 9.49 . . .
+78.8 | Elizabeth | 2.09 d6.11 . - . - . 10.46 d10.59 . d11.49 . d12.44 . . 2.26 d2.49 . . d4.16 . 5.49 . . d6.24 . d7.54 . 10.09 . . .
+90.3 | Jersey City | 2.34 6.30 . 7.38 . 8.19 . 11.02 11.15 . 12.05 . 1.00 . . 2.42 3.05 . . 4.32 . 6.08 . . 6.40 . 8.10 . 10.32 . . .
+91.3 | New York (Liberty Street) | 2.46 6.50 . 7.50 . 8.31 . 11.15 11.30 . 12.20 . 1.12 . . 2.54 3.20 . . 4.46 . 6.20 . . 6.54 . 8.24 . 10.44 . . .
+@name 600 Crusader
+@name 614 Crusader
+@name 602 Wall Street
+@name 2 The National Limited
+@name 6 The Capitol Limited
+@name 4 The Diplomat
+@name 504 The Marylander
+@name 28 The Royal Blue
+@name 8 The Shenandoah
+@table 1es Philadelphia - New York, Sundays and holidays
+@cols 2532 2602 2536 2606 2614 2548 2618 2622 2562 2628
+@days Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun Mon,Sun
+@start 6.35a 7.00a 8.40a 9.00a 1.00p 2.40p 3.10p 5.10p 6.49p 8.00p
+@section A E
+-0.1 | Philadelphia (24th and Chestnut Streets) | . . . . . . . . . .
+0 | Philadelphia (Reading Terminal) | 6.35 7.00 8.40 9.00 1.00 2.40 3.10 5.10 6.49 8.00
+2.9 | North Broad Street | 6.41 7.06 8.45 9.06 1.06 2.45 3.16 5.16 6.54 8.06
+5.1 | Wayne Junction | 6.46 7.11 8.50 9.11 1.11 2.50 3.21 5.21 6.59 8.12
+10.8 | Jenkintown (Wyncote) | 6.55 7.18 8.59 9.18 1.18 2.59 3.29 5.28 7.09 8.21
+15.1 | Bethayres | 7.03 - 9.07 - - 3.07 - - 7.17 -
+18.2 | Somerton | 7.08 - 9.12 - - 3.12 - - 7.22 -
+23.9 | Langhorne (Penndel) | 7.19 - 9.23 9.32 - 3.22 - - 7.32 8.37
+32.5 | West Trenton | 7.32 7.38 9.37 9.42 1.38 3.36 3.49 5.48 7.46 8.49
+37.9 | Pennington | . - . - - . 3.55 5.55 . f8.57
+42.6 | Hopewell | . - . f9.51 1.48 . 4.01 6.03 . f9.05
+45.8 | Skillman | . - . - - . 4.05 6.08 . f9.10
+50.1 | Belle Mead | . f7.55 . - - . 4.12 6.14 . f9.16
+60.1 | Bound Brook ar | . 8.07 . 10.10 2.07 . 4.27 6.27 . 9.31
+60.1 | Bound Brook lv | . 8.07 . 10.10 2.07 . 4.27 6.27 . 9.31
+67.3 | Plainfield | . 8.17 . 10.18 2.15 . 4.35 6.36 . 9.41
+78.8 | Elizabeth | . 8.30 . 10.31 2.28 . 4.48 6.50 . 9.58
+90.3 | Jersey City | . 8.48 . 10.47 2.44 . 5.05 7.06 . 10.17
+91.3 | New York (Liberty Street) | . 9.00 . 10.59 2.56 . 5.17 7.19 . 10.29
+@table 1eb Trenton - Bound Brook - New York locals
+@cols 652 654 656 666
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat
+@start 6.07a 6.20a 9.45a 3.07p
+@section A E
+28.5 | Trenton | 6.07 6.20 9.45 3.07
+32.5 | West Trenton | 6.20 6.58 10.00 3.38
+37.9 | Pennington | g6.28 n7.07 10.08 3.46
+42.6 | Hopewell | g6.36 n7.17 10.17 3.55
+45.8 | Skillman | g6.42 n7.24 10.23 4.01
+50.1 | Belle Mead | 6.54 7.35 10.30 4.08
+60.1 | Bound Brook ar | 7.08 7.51 10.50 4.27
+60.1 | Bound Brook lv | . 7.57 10.55 4.32
+67.3 | Plainfield | . 8.07 11.04 4.41
+78.8 | Elizabeth | . 8.25 11.17 5.06
+90.3 | Jersey City | . 8.43 11.35 5.24
+91.3 | New York (Liberty Street) | . 8.55 11.47 5.36
