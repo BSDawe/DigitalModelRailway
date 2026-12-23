@@ -1,0 +1,61 @@
+# Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 352 (Brendan's image, 22 Dec 2026): Table 2, Philadelphia - Atlantic City, April 25, 1948. EASTERN STANDARD TIME.
+# "Schedule in effect April 25 to June 26, 1948, inclusive": the July schedule is not in this Guide; used as the nearest (as with the Pennsylvania's Tables 32 and 39).
+# "Week-days, except May 31" and "Sundays and May 31": Monday July 5 has the week-day service. 135 and 1077 in the Sunday table run May 31 only; 315 ended May 23: left out.
+# The table prints the connections of 1003 (503), 1073 (573), 1021 (521) and 1035 (535) in the same columns, with sign q (change at Haddonfield for points east): here the local trains Market Street Wharf - Haddonfield stand by themselves. 1073 and 1077 come from New York (the Pennsylvania's Tables 22 and 33).
+# By Clementon (the Reading side: Table 4): 603, 607, 611, 613, 137.
+# Signs: a Mon. - Fri.; k Saturday; f on signal; v (1029 at Haddonfield) on Sundays does not stop (May 31 only). Market Street Wharf - Camden is the Pennsylvania's ferry. Miles west of Camden by Frankford Junction are Claude's.
+@table s2a 2 Philadelphia - Atlantic City
+@cols 105 503 1003 311 1011 573 1073 1017 125 651 521 1021 655 133 1077 1029 135 509 1031 663 665 535 1035 1041 111 1007 117 129
+@days Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat daily Mon,Tue,Wed,Thu,Fri,Sat daily Sat,Sun Sat Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat daily Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri daily daily daily Sun Sun Sun Sun
+@start 5.50a 7.25a 7.15a 7.40a 9.30a 10.45a 11.12a 11.30a 12.00p 12.00p 12.40p 12.30p 2.15p 3.00p 4.11p 3.40p 4.05p 4.20p 4.25p 4.50p 5.25p 7.50p 7.40p 10.59p 8.00a 8.30a 10.00a 1.00p
+@section A E
+-9.4 | Philadelphia (Broad St.) | . . 7.15 . 9.30 . . 11.30 . . . 12.30 . . . 3.40 . . 4.25 . . . 7.40 10.59 . 8.30 . .
+-8.5 | Philadelphia (30th St.) | . . 7.20 . 9.36 . . 11.34 . . . 12.36 . . . 3.44 . . 4.29 . . . 7.45 11.03 . 8.34 . .
+-3.9 | North Philadelphia | . . 7.30 . 9.47 . . 11.44 . . . 12.48 . . . 3.54 . . 4.38 . . . 7.56 11.14 . 8.44 . .
+-0.7 | Frankford Junction | . . 7.36 . 9.53 . . 11.49 . . . f12.53 . . . 4.00 . . 4.44 . . . . . . 8.49 . .
+0.0 | Philadelphia (Market Street Wharf) | 5.50 7.25 . 7.40 . 10.45 . . 12.00 12.00 12.40 . 2.15 3.00 . . 4.05 4.20 . 4.50 5.25 7.50 . . 8.00 . 10.00 1.00
+1.0 | Camden (Federal Street) | 5.58 7.33 . 7.48 . 10.53 . . 12.08 12.09 12.48 . 2.23 3.07 . . 4.13 4.28 . 5.00 5.33 7.58 . . 8.08 . 10.08 1.08
+1.6 | Broadway (Camden) | 6.01 7.36 . 7.51 . 10.56 . . 12.11 12.12 12.51 . 2.26 3.10 . . 4.16 4.31 . 5.03 5.36 8.01 . . 8.11 . 10.11 1.11
+5.1 | Collingswood | 6.08 - - - - - . - - 12.18 - - 2.32 - . - - 4.38 - 5.09 5.42 - - - - - - -
+5.8 | Cuthbert | f6.10 - - - - - . - - 12.20 - - f2.34 - . - - 4.40 - 5.11 5.44 - - - - - - -
+6.5 | Westmont | f6.12 - - - - - . - - 12.22 - - f2.36 - . - - 4.42 - 5.13 5.46 - - - - - - -
+7.0 | West Haddonfield | f6.14 - - - - - . - - 12.24 - - f2.38 - . - - 4.45 - 5.15 5.48 - - - - - - -
+7.5 | Haddonfield | 6.16 7.45 7.52 8.00 - 11.04 11.12 12.05 - 12.26 12.59 1.08 2.40 - 4.11 v4.16 - 4.47 4.59 5.17 5.50 8.09 8.17 11.36 - 9.04 - -
+9.6 | Woodcrest | f6.20 . - . - . - - - 12.30 . - f2.44 - - - - f4.50 - f5.21 5.54 . - - - - - -
+10.5 | Ashland | 6.22 . - . - . - - - 12.32 . - 2.46 - - - - 4.53 - 5.23 5.56 . - - - - - -
+11.2 | Osage | f6.23 . - . - . - - - f12.34 . - f2.48 - - - - . - 5.25 f5.58 . - - - - - -
+12.2 | Kirkwood | 6.26 . - . - . - - - 12.37 . - 2.50 - - - - . - 5.28 f6.01 . - - - - - -
+13.3 | Lindenwold | 6.29 . - . - . - - - 12.40 . - f2.53 - - - - . - 5.31 f6.04 . - - - - - -
+14.6 | Lucaston | 6.32 . - . - . - - - f12.43 . - f2.56 - - - - . - 5.34 f6.07 . - - - - - -
+16.0 | West Berlin | 6.35 . - . - . - - - 12.46 . - 2.59 - - - - . - 5.37 6.10 . - - - - - -
+16.8 | Reed Crossing | f6.37 . - . - . - - - f12.48 . - f3.01 - - - - . - 5.39 f6.12 . - - - - - -
+17.2 | Berlin | 6.39 . - . - . - - - 12.50 . - 3.03 - - - - . - 5.41 6.14 . - - - - - -
+18.4 | Bishops Bridge | f6.41 . - . - . - - - 12.52 . - f3.05 - - - - . - 5.43 f6.16 . - - - - - -
+19.8 | Atco | 6.45 . - . - . - - - 12.56 . - 3.09 - - - - . - 5.47 6.19 . - - - - - -
+21.4 | Dunbarton | f6.49 . - . - . - - - f12.59 . - f3.12 - - - - . - f5.51 f6.22 . - - - - - -
+22.0 | Fisher | f6.50 . - . - . - - - f1.01 . - f3.13 - - - - . - 5.53 f6.24 . - - - - - -
+22.8 | Chesilhurst | f6.52 . - . - . - - - f1.03 . - f3.15 - - - - . - 5.55 f6.26 . - - - - - -
+23.5 | Waterford | 6.55 . - . - . - - - 1.05 . - f3.17 - - - - . - 5.57 f6.28 . - - - - - -
+25.5 | Ancora | f6.58 . - . - . - - - - . - - - - - - . - f6.00 f6.31 . - - - - - -
+27.9 | Winslow Junction | 7.01 . - . - . - - - - . - f3.23 - - - - . - - f6.35 . - - - - - -
+31.0 | Hammonton | 7.08 . 8.17 . - . - 12.30 12.42 1.16 . 1.33 3.28 - - - 4.46 . 5.23 6.10 6.40 . 8.42 12.01 8.42 - - 1.42
+37.2 | Elwood | 7.16 . - . - . - - - . . - . - - - - . - . . . - - - - - -
+42.1 | Egg Harbor | 7.26 . 8.28 . - . - - 12.53 . . 1.45 . - - - 4.57 . - . . . 8.54 12.13 8.53 - - 1.53
+47.3 | Pomona | 7.33 . - . - . - - - . . - . - - - - . - . . . - - - - - -
+52.8 | Absecon - Pleasantville | 7.44 . 8.40 . 10.50 . 11.55 - 1.05 . . 1.57 . - 4.53 5.00 5.08 . 5.45 . . . 9.05 12.25 9.05 9.50 11.00 2.05
+58.9 | Atlantic City | 7.55 . 8.50 . 11.00 . 12.05 1.00 1.15 . . 2.07 . 4.05 5.04 5.10 5.20 . 5.55 . . . 9.15 12.35 9.15 10.00 11.10 2.15
+
+@table s2c 2 Philadelphia - Hammonton - Atlantic City by Clementon
+@cols 603 607 611 137 613
+@days Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri,Sat Mon,Tue,Wed,Thu,Fri,Sat
+@start 11.45a 3.30p 4.25p 5.00p 5.00p
+@section A E
+0.0 | Philadelphia (Market Street Wharf) | 11.45 3.30 4.25 5.00 5.00
+1.0 | Camden (Federal Street) | 11.55 3.39 4.35 5.08 5.10
+1.6 | Broadway (Camden) | 11.58 3.42 4.38 5.11 5.13
+31.0 | Hammonton | 1.00 4.50 5.38 5.45 6.20
+37.2 | Elwood | . . . f5.50 .
+42.1 | Egg Harbor | . . . 5.59 .
+47.3 | Pomona | . . . - .
+52.8 | Absecon - Pleasantville | . . . 6.10 .
+58.9 | Atlantic City | . . . 6.20 .
