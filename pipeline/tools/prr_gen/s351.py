@@ -34,26 +34,26 @@ if __name__=='__main__':
 1022 d p|3.35 45 4.51 58 10 15
 1026 d p|5.30 a40 d6.39 46 56 02
 1038 wk p|9.00 - f10.12 20 31 35
-s835 sun a|8.35 45 - 9.51 00 05
-s740 sun p|7.40 - - 8.51 01 05
-s840 sun p|8.40 - - 9.57 07 11''',R(E))
-    o+=T('s351e','Atlantic City - Camden - Philadelphia (Market Street Wharf)','''e525 wk a|5.25 35 6.39 42 50
-e610 mf a|6.10 - 7.05 08 15
-e620 wk a|6.20 30 7.29 32 40
-e230 wk p|2.30 40 4.19 22 30
-s500 sun p|5.00 10 6.02 05 15
-s720 sun p|7.20 f30 8.24 27 35
-s930 sun p|9.30 - 10.29 32 40''',R(C))
-    o+=T('s351f','Camden - Philadelphia (Market Street Wharf): change at Haddonfield','''f740 wk a|7.40 43 50
-f845 wk a|8.45 48 55
-f918 wk a|9.18 21 30
-f1040 wk a|10.40 43 50
-f139 d p|1.39 42 50
-f450 mf p|4.50 53 00
-f1007 wk p|10.07 10 20
-f944 sun a|9.44 47 55''',R(H))
+1010 sun a|8.35 45 - 9.51 00 05
+1032 sun p|7.40 - - 8.51 01 05
+1036 sun p|8.40 - - 9.57 07 11''',R(E))
+    o+=T('s351e','Atlantic City - Camden - Philadelphia (Market Street Wharf)','''102 wk a|5.25 35 6.39 42 50
+104 mf a|6.10 - 7.05 08 15
+108 wk a|6.20 30 7.29 32 40
+116 wk p|2.30 40 4.19 22 30
+120 sun p|5.00 10 6.02 05 15
+126 sun p|7.20 f30 8.24 27 35
+134 sun p|9.30 - 10.29 32 40''',R(C))
+    o+=T('s351f','Camden - Philadelphia (Market Street Wharf): change at Haddonfield','''502 wk a|7.40 43 50
+508 wk a|8.45 48 55
+570 wk a|9.18 21 30
+514 wk a|10.40 43 50
+518 d p|1.39 42 50
+522 mf p|4.50 53 00
+538 wk p|10.07 10 20
+510 sun a|9.44 47 55''',R(H))
     open(OUT+'p351_atlantic_city.txt','w').write('''# Pennsylvania-Reading Seashore Lines, Official Guide, May 1948, page 351 (Brendan's images, 22 Dec 2026): Philadelphia - Atlantic City, both ways. EASTERN STANDARD TIME.
-# The page prints no train numbers: 1002 - 1041 are from the Pennsylvania's Tables 47 / 48 (same North Philadelphia and Atlantic City times); outward the rest are from Table 2 (page 352), which agrees with every time here: use Table 2; inward some are Claude's labels (the leaving time with a letter) until the detailed tables come. The through New York trains 1070 - 1080 are in the Pennsylvania's Tables 22 and 33.
+# The page prints no train numbers: 1002 - 1041 are from the Pennsylvania's Tables 47 / 48 (same North Philadelphia and Atlantic City times); outward the rest are from Table 2 (page 352), which agrees with every time here: use Table 2; inward they are from page 353 (use that). The through New York trains 1070 - 1080 are in the Pennsylvania's Tables 22 and 33.
 # The two tables are "Week-days, except May 31" and "Sundays, and May 31": Monday July 5 has the week-day service.
 # Connections by Camden printed with sign t change at Haddonfield: here with their Camden times only (s351c, s351f); the Haddonfield times are in the detailed tables. The 8.15 a.m. from Atlantic City (Absecon - Pleasantville 8.25) has only a Camden connection: Camden (Broadway) 9.18.
 # Left out: sign g, Monday May 31 only (4.05 p.m. from the Wharf on Sundays; 6.30, 8.15 a.m. and 9.00 p.m. from Atlantic City on Sundays).
