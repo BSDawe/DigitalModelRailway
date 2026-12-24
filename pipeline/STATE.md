@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 502). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 503). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -126,7 +126,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ann_ferry_build` | annf_* (Ann Arbor car ferries, Frankfort - Kewaunee, Manitowoc, Manistique, Menominee) | wab_build | ann_ferry_build.py, tools/aa_gen.py (BOATS), annf_legs.json (lane cache) |
 | `nysw_build` | nysw_w1/w2/w3, nysw_e1/e2/e3 (New York, Susquehanna & Western: direct, by Paterson City, Paterson City - Susquehanna Transfer) | nyc_build (Ridgefield Park) | nysw_build.py, timetables_nysw/*.csv (tools/nysw_gen.py), traces/nysw/nysw.geojson (tools/nysw_import.py), traces/erie/erie_jersey_city.geojson (own erie) |
 | `msl_build` | msl_n, msl_v (Massachusetts Steamship Lines: Woods Hole - Oak Bluffs - Nantucket, Woods Hole - Vineyard Haven) | – | msl_build.py (sailings in the script, from New Haven Table 38), msl_legs.json (lane cache) |
-| `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script) |
+| `nysw_ferry_build` | erief_0, erief_1 (Erie ferry Chambers Street - Jersey City, the NYS&W connections) | nysw_build | nysw_ferry_build.py (times in the script), timetables_erie/ferry.json (V503: tools/erie_lines.py) |
 | `pofc_build` | pofc_s, pofc_n (Prescott & Ogdensburg Ferry) | – | pofc_build.py (times in the script) |
 | `prr_build` | prr_001 - (the Pennsylvania), prsl_001 - (the Seashore Lines): a line's number is kept in timetables_prr/keys.json; its tables are in the line's src and timetables_prr/specs.json | nh_build, wab_build, lv_build, dlw_build | timetables_prr/prr_*.csv, prsl_*.csv, specs.json, written by `python3 -W ignore tools/prr_places.py` (stations along the track; bases and points in timetables_prr/lines.json) and then `python3 -W ignore tools/prr_lines.py` (trains put together, lines) from timetables_prr/src and timetables_prsl/src; track: prr_track.py |
 | `prr_ferry_build` | prrf_0, prrf_1: the Camden ferry | prr_build | timetables_prr/ferry.json |
@@ -134,6 +134,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `rdg_build` | rdg_001 - (the Reading), rbo_001 (the B. & O.'s trains Philadelphia, 24th and Chestnut - Communipaw) | lv_build, prr_build | timetables_rdg/r*.csv, specs.json, written by `python3 -W ignore tools/rdg_lines.py` from timetables_rdg/src (stations: timetables_rdg/lines.json); it runs tools/prr_places.py and prr_lines.py with RAIL_SYS=rdg: the way to do another railway with many divisions; track: rdg_track.py, traces/rdg/ (tools/rdg_import.py) |
 | `cnj_build` | cnj_001 - (the Central Railroad of New Jersey) | rdg_build, prr_build, lv_build | timetables_cnj/cnj_*.csv, specs.json, written by `python3 -W ignore tools/cnj_lines.py` from timetables_cnj/src (tools/cnj_gen/; stations: timetables_cnj/lines.json); track: cnj_track.py, traces/cnj/ (tools/cnj_import.py) |
 | `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
+| `erie_build` | erie_001 - erie_012 (the Erie; erie_006 the New Jersey & New York) | bo_build, nyc_build, prr_build, lv_build, wab_build, nysw_build | timetables_erie/erie_*.csv, specs.json, written by `python3 -W ignore tools/erie_lines.py` from timetables_erie/src, itself written by `python3 tools/erie_gen/gen.py` from tools/erie_gen/p*.txt (the tables as printed); track erie_track.py, traces/erie/ |
 | `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
 | `sirt_build` | sirt_t, sirt_b, sirt_a (0 out, 1 in): the Staten Island Rapid Transit | bo_build | timetables_sirt/schedule.txt, traces/bo/bo.geojson; interurban style, B. & O. colour |
 | `lwv_build` | lwv_s, lwv_n (the Laurel Line, Scranton - Wilkes-Barre) | – | timetables_lwv/laurel_line.txt, traces/lwv/laurel_line.geojson (tools/lwv_import.py) |
@@ -449,6 +450,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 503: the Erie Railroad and the New Jersey & New York (erie_build, 309 trains); Youngstown Commerce Street and New York Central stations; through trains Cleveland - Pittsburgh and Buffalo - Pittsburgh.
 - 502: the Bessemer & Lake Erie (over the Nickel Plate into Erie) and the Detroit, Toledo & Ironton, Springfield - Jackson, Ohio (shortlines_build).
 - 501: the Alaska Railroad's steamer Nenana (Nenana - Marshall) and the connecting Agulleit to St. Michael (ak_river_build, a model schedule); the lower Yukon at its true width, the delta's passes.
 - 500: every S.P., N.W.P. and S.P. of Mexico table read a second time against the scans: some 30 corrected (Eagle Pass, Bremond - Waco, The Owl, Nos. 243 / 244 Sundays); North Battle Mountain.

@@ -107,21 +107,6 @@
 "n": 2
 },
 {
-"key": "bo_010",
-"road": "bo",
-"ends": [
-"Philadelphia (24th and Chestnut)",
-"Cleveland (Erie Station)"
-],
-"src": [
-"001",
-"003",
-"08p",
-"13d"
-],
-"n": 2
-},
-{
 "key": "bo_012",
 "road": "bo",
 "ends": [
@@ -132,6 +117,21 @@
 "014"
 ],
 "n": 4
+},
+{
+"key": "bo_010",
+"road": "bo",
+"ends": [
+"Philadelphia (24th and Chestnut)",
+"Youngstown (P. & L. E.)"
+],
+"src": [
+"001",
+"003",
+"08p",
+"13d"
+],
+"n": 2
 },
 {
 "key": "bo_013",
@@ -503,8 +503,8 @@
 "CN_WASHINGTON_UNION_D_C": {
 "name": "Washington, D.C.",
 "p": [
--77.006248,
-38.897701
+-77.006336,
+38.897606
 ]
 },
 "BO_SINGERLY_MD": {
@@ -685,8 +685,8 @@
 "BO_HYATTSVILLE_MD": {
 "name": "Hyattsville, Md.",
 "p": [
--76.941597,
-38.950119
+-76.941993,
+38.949651
 ]
 },
 "BO_CUMBERLAND_MD": {
@@ -2064,22 +2064,8 @@
 "NYC_YOUNGSTOWN_OHIO": {
 "name": "Youngstown (P. & L. E.), Ohio",
 "p": [
--80.6382,
-41.0938
-]
-},
-"BO_CLEVELAND_93D_STREET_OH": {
-"name": "Cleveland (93d Street), Ohio",
-"p": [
--81.621999,
-41.467
-]
-},
-"BO_CLEVELAND_ERIE_STATION_OH": {
-"name": "Cleveland (Erie Station), Ohio",
-"p": [
--81.700999,
-41.4915
+-80.651438,
+41.102585
 ]
 },
 "BO_BOWLING_GREEN_OH": {

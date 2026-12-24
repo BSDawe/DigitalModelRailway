@@ -1,0 +1,45 @@
+# Erie Railroad, Official Guide, May 1948: line 3 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=10 dir=down days="ex Sun" kind=passenger name="Southern Tier Express"
+#train col=c1 num=1 dir=up days="daily" kind=passenger name="The Erie Limited"
+#train col=c2 num=477 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=2 dir=down days="daily" kind=passenger name="The Erie Limited"
+#train col=c4 num=471 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Buffalo, N.Y.|CN_BUFFALO_LEHIGH_VALLEY_N_Y",1,E,4.35p,7.20p,12.20p,7.00a,6.45a
+3.1,"East Buffalo, N.Y.|ERIE_EAST_BUFFALO_NY",0,E,4.40p,,,,6.33a
+9.7,"Depew, N.Y.|ERIE_DEPEW_NY",0,E,4.50p,,12.01p,,6.23a
+11.0,"Lancaster, N.Y.|ERIE_LANCASTER_NY",1,E,4.54p,,11.57a,7.20a,6.19a
+15.7,"Town Line, N.Y.|ERIE_TOWN_LINE_NY",0,E,5.02p,,,,6.11a
+17.0,"Marilla, N.Y.|ERIE_MARILLA_NY",0,E,5.06p,,,,6.07a
+19.9,"Alden, N.Y.|ERIE_ALDEN_NY",0,E,5.13p,6.48p,11.45a,7.32a,6.01a
+25.5,"Darien Center, N.Y.|ERIE_DARIEN_CENTER_NY",0,E,5.24p,,11.36a,,5.52a
+27.7,"Griswolds, N.Y.|ERIE_GRISWOLDS_NY",0,E,5.29p,,,,f5.47a
+31.6,"Attica, N.Y.|ERIE_ATTICA_NY",1,E,5.37p,6.30p,11.26a,7.58a,5.40a
+38.7,"Linden, N.Y.|ERIE_LINDEN_NY",0,E,,,f11.12a,,
+43.0,"Dale, N.Y.|ERIE_DALE_NY",0,E,f5.54p,,f11.05a,,
+48.8,"Warsaw, N.Y.|ERIE_WARSAW_NY",1,E,6.04p,6.05p,10.57a,8.24a,
+53.0,"Rock Glen, N.Y.|ERIE_ROCK_GLEN_NY",0,E,,,10.48a,,
+56.1,"Silver Springs, N.Y.|ERIE_SILVER_SPRINGS_NY",1,E,6.16p,,10.43a,8.35a,
+58.8,"Castile, N.Y.|ERIE_CASTILE_NY",0,E,6.22p,,10.36a,8.41a,
+62.7,"Portage, N.Y.|ERIE_PORTAGE_NY",0,E,f6.29p,,10.27a,,
+66.7,"Washington Hunt, N.Y.|ERIE_WASHINGTON_HUNT_NY",0,E,,,10.19a,,
+68.9,"Dalton, N.Y.|ERIE_DALTON_NY",0,E,6.40p,,10.14a,,
+76.0,"Swains, N.Y.|ERIE_SWAINS_NY",0,E,f6.49p,5.16p,f10.04a,,
+80.3,"Canaseraga, N.Y.|ERIE_CANASERAGA_NY",0,E,6.57p,,9.57a,9.09a,
+87.2,"Arkport, N.Y.|ERIE_ARKPORT_NY",0,E,f7.16p,,9.44a,9.19a,
+92.9,"Hornell, N.Y.|ERIE_HORNELL_NY",1,E,ar 7.30p / lv 7.40p,5.00p,9.35a,9.40a,
+122.9,"Addison, N.Y.|ERIE_ADDISON_NY",1,E,8.15p,,,,
+134.0,"Corning, N.Y.|ERIE_CORNING_NY",1,E,8.44p,,,,
+151.4,"Elmira, N.Y.|PRR_ELMIRA_NY",1,E,9.17p,,,,
+169.0,"Waverly, N.Y.|ERIE_WAVERLY_NY",1,E,9.41p,,,,
+188.1,"Owego, N.Y.|ERIE_OWEGO_NY",1,E,10.04p,,,,
+201.5,"Endicott, N.Y.|ERIE_ENDICOTT_NY",1,E,10.23p,,,,
+210.1,"Binghamton, N.Y.|ERIE_BINGHAMTON_NY",1,E,ar 10.35p / lv 10.59p,,,,
+232.6,"Susquehanna, Pa.|ERIE_SUSQUEHANNA_PA",1,E,11.40p,,,,
+248.1,"Deposit, N.Y.|ERIE_DEPOSIT_NY",1,E,12.08a,,,,
+261.2,"Hancock, N.Y.|ERIE_HANCOCK_NY",1,E,12.26a,,,,
+289.0,"Callicoon, N.Y.|ERIE_CALLICOON_NY",1,E,1.04a,,,,
+302.8,"Narrowsburg, N.Y.|ERIE_NARROWSBURG_NY",1,E,1.26a,,,,
+337.0,"Port Jervis, N.Y.|ERIE_PORT_JERVIS_NY",1,E,ar 2.15a / lv 2.20a,,,,
+358.1,"Middletown, N.Y.|ERIE_MIDDLETOWN_NY",1,E,3.02a,,,,
+424.3,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,4.30a,,,,

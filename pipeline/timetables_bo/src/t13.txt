@@ -184,7 +184,7 @@
 65.5 | Youngstown | 10.25
 0.0 | Pittsburgh (P. & L. E. Station) | 11.55
 
-@table b13dw Pittsburgh - Youngstown - Cleveland by the Erie
+@table b13dw Pittsburgh - Youngstown (on to Cleveland by the Erie: its No. 623, V503)
 @cols 21
 @days daily
 @start 6.00p
@@ -192,16 +192,12 @@
 0.0 | Pittsburgh (P. & L. E. Station) | 6.00
 47.2 | New Castle | u7.06
 65.5 | Youngstown (P. & L. E.) | u7.40
-126.0 | Cleveland (93d Street) | 9.11
-131.0 | Cleveland (Erie Station) | 9.25
 
-@table b13de Cleveland - Youngstown - Pittsburgh by the Erie
+@table b13de Youngstown - Pittsburgh (from Cleveland by the Erie: its No. 624, V503)
 @cols 22
 @days daily
-@start 7.00a
+@start 8.40a
 @section A E
-131.0 | Cleveland (Erie Station) | 7.00
-126.0 | Cleveland (93d Street) | 7.13
 65.5 | Youngstown (P. & L. E.) | u8.40
 47.2 | New Castle | u9.05
 0.0 | Pittsburgh (P. & L. E. Station) | 10.15

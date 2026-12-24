@@ -1,0 +1,35 @@
+# Erie Railroad, Official Guide, May 1948: line 7 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=319 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=315 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=306 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=321 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=317 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=313 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=311 dir=down days="Sat" kind=passenger
+#train col=c7 num=307 dir=down days="Sat" kind=passenger
+#train col=c8 num=300 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c9 num=302 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=304 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c11 num=308 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,4.45p,4.05p,7.40a,5.22p,4.27p,3.40p,2.33p,11.30a,5.27a,6.25a,7.03a,8.02a
+7.4,"Harrison, N.J.|ERIE_HARRISON_NJ",0,E,4.59p,4.17p,7.27a,5.34p,4.39p,3.52p,2.46p,f11.43a,5.14a,6.12a,6.50a,7.48a
+7.8,"Kearny, N.J.|ERIE_KEARNY_NJ",0,E,5.01p,4.19p,7.25a,5.35p,f4.40p,f3.54p,2.48p,f11.45a,5.13a,f6.10a,6.48a,7.46a
+8.4,"Newark, N.J.|ERIE_NEWARK_NJ",1,E,5.04p,4.21p,7.23a,5.37p,4.42p,3.57p,2.51p,11.48a,5.11a,6.08a,6.46a,7.44a
+9.2,"Riverside, N.J.|ERIE_RIVERSIDE_NJ",0,E,5.06p,,,5.39p,,f3.59p,f2.53p,,,6.06a,6.43a,7.42a
+9.7,"Woodside, N.J.|ERIE_WOODSIDE_NJ",0,E,5.08p,4.24p,,5.41p,,4.01p,2.55p,11.52a,,,6.41a,f7.40a
+10.3,"Belleville (Cleveland Street), N.J.|ERIE_BELLEVILLE_CLEVELAND_STREET_NJ",0,E,5.10p,4.26p,,5.43p,4.46p,4.03p,2.57p,11.54a,,6.03a,6.39a,7.38a
+11.1,"Belleville, N.J.|ERIE_BELLEVILLE_NJ",0,E,5.13p,4.28p,7.18a,5.45p,4.48p,4.05p,2.59p,11.56a,5.07a,6.01a,6.37a,7.36a
+12.4,"Nutley (Walnut Street), N.J.|ERIE_NUTLEY_WALNUT_STREET_NJ",0,E,5.16p,4.31p,7.15a,5.47p,4.51p,4.08p,3.02p,11.59a,f5.05a,5.58a,6.34a,7.33a
+13.0,"Nutley, N.J.|ERIE_NUTLEY_NJ",1,E,5.18p,4.33p,7.12a,5.50p,4.53p,4.10p,3.04p,12.01p,5.03a,5.56a,6.31a,7.30a
+13.5,"Nutley (Franklin Avenue), N.J.|ERIE_NUTLEY_FRANKLIN_AVENUE_NJ",0,E,5.20p,4.35p,7.10a,5.52p,4.55p,4.13p,3.06p,12.03p,5.01a,5.54a,6.29a,7.28a
+14.9,"Allwood, N.J.|ERIE_ALLWOOD_NJ",0,E,5.24p,4.38p,7.07a,5.55p,4.59p,f4.16p,f3.09p,12.07p,4.59a,5.51a,6.26a,7.25a
+16.3,"Athenia, N.J.|ERIE_ATHENIA_NJ",0,E,5.28p,4.41p,7.04a,5.58p,5.03p,4.19p,3.12p,12.10p,4.57a,5.48a,6.23a,7.22a
+18.7,"South Paterson, N.J.|ERIE_SOUTH_PATERSON_NJ",0,E,5.32p,4.45p,6.59a,6.02p,5.07p,4.24p,3.16p,12.14p,4.53a,5.43a,6.19a,7.17a
+19.8,"Paterson, N.J.|ERIE_PATERSON_NJ",1,E,5.36p,4.50p,6.56a,6.07p,5.10p,4.27p,3.19p,12.17p,4.50a,5.39a,6.16a,7.14a
+20.8,"River Street (Paterson), N.J.|ERIE_RIVER_STREET_PATERSON_NJ",0,E,5.38p,4.52p,,,,,,,,,,
+21.8,"Hawthorne, N.J.|ERIE_HAWTHORNE_NJ",1,E,5.41p,4.55p,6.51a,,,,,,,,,
+23.6,"Glen Rock, N.J.|ERIE_GLEN_ROCK_NJ",1,E,5.45p,4.59p,6.48a,,,,,,,,,
+24.9,"Ridgewood, N.J.|ERIE_RIDGEWOOD_NJ",1,E,5.49p,5.03p,6.44a,,,,,,,,,
+26.3,"Ho-Ho-Kus, N.J.|ERIE_HO_HO_KUS_NJ",0,E,5.52p,5.06p,6.41a,,,,,,,,,
+27.4,"Waldwick, N.J.|ERIE_WALDWICK_NJ",1,E,5.55p,5.10p,6.38a,,,,,,,,,

@@ -1,0 +1,199 @@
+# Erie Railroad, Official Guide, May 1948, pages 438 and 439 (Brendan's images, 24 Dec 2026). EASTERN STANDARD TIME, tables dated April 25, 1948. Table 13 beyond Youngstown is the Pittsburgh & Lake Erie and the B. & O.
+# 628 and 629 do not run on Independence Day (the natural sign). 477 is the Buffalo section of No. 7 (Hornell 9.35 a.m., daily except Sunday); 1-b, 2-b the Buffalo sections of Nos. 1 and 2, which run to and from Chicago.
+@table t13e Cleveland - Youngstown
+@cols 620 686 606 628 626 624 688
+@code N D D T D D D
+@ap p p p p p a a
+0 | Cleveland | 9.00 6.00 4.55 4.30 1.00 7.00 3.20
+3.3 | East 55th Street | 9.08 6.08 - 4.37 1.07 7.07 -
+5.6 | East 93d Street | 9.13 6.13 5.07 4.42 1.11 7.13 -
+10.7 | North Randall | - - - 4.51 - - -
+15.8 | Solon | f9.28 - - 4.59 v1.27 - -
+20.4 | Geauga Lake | f9.33 - - 5.05 - - -
+23.6 | Aurora | f9.38 - - 5.10 v1.35 - -
+30 | Mantua | f9.46 - - 5.18 x1.42 - -
+34.2 | Jeddoe | - - - f5.24 - - -
+36.7 | Garrettsville-Hiram | f9.57 - - 5.29 1.51 7.50 -
+40.3 | Mahoning | - - - f5.35 - - -
+45.3 | Phalanx | - - - 5.41 - - -
+49.4 | Leavittsburg | - - - 5.48 - - -
+52.6 | Warren | 10.18 7.05 6.00 6.20 2.12 8.11 4.40
+57.7 | Niles | 10.27 7.16 t6.08 6.35 2.20 8.20 g4.50
+61.9 | Girard | f10.34 - - 6.40 - - -
+66.5 | Youngstown | 10.43 7.30 6.21 6.50 2.35 8.35 5.05
+@table t13w Youngstown - Cleveland
+@up
+@cols 629 619 605 685 623 679 687
+@code T N D D D D D
+@ap a a a p p p a
+0 | Cleveland | 7.03 9.15 10.44 3.34 9.25 12.03 3.23
+3.3 | East 55th Street | 6.53 9.06 - 3.25 9.17 - -
+5.6 | East 93d Street | 6.47 9.00 10.30 3.18 9.11 11.49 -
+10.7 | North Randall | 6.39 - - - - - -
+15.8 | Solon | 6.31 - - - - - -
+20.4 | Geauga Lake | 6.22 - - - - - -
+23.6 | Aurora | 6.17 8.37 - - - - -
+30 | Mantua | 6.06 i8.29 - f2.50 - - -
+34.2 | Jeddoe | f5.57 - - - - - -
+36.7 | Garrettsville-Hiram | 5.52 8.19 a9.55 2.40 8.34 q11.14 -
+40.3 | Mahoning | f5.45 - - - - - -
+45.3 | Phalanx | 5.36 8.08 - - - - -
+49.4 | Leavittsburg | 5.28 - - - - - -
+52.6 | Warren | 5.22 7.59 9.37 2.22 8.15 10.56 2.18
+57.7 | Niles | 5.07 7.49 f9.27 2.11 8.00 10.47 q2.09
+61.9 | Girard | 4.58 - - - - - -
+66.5 | Youngstown | 4.50 7.35 9.16 1.57 7.45 10.34 1.58
+@table t18w Hornell - Buffalo
+@cols 1-b 477 471
+@code D S T
+@ap p a a
+332.3 | Hornell | 5.00 9.35 .
+338 | Arkport | - 9.44 .
+344.9 | Canaseraga | - 9.57 .
+349.2 | Swains | 5.16 f10.04 .
+356.3 | Dalton | - 10.14 .
+358.5 | Washington Hunt | - 10.19 .
+362.5 | Portage-Letchworth Park | - 10.27 .
+366.4 | Castile | - 10.36 .
+369.1 | Silver Springs | - 10.43 .
+372.2 | Rock Glen | - 10.48 .
+376.4 | Warsaw | 6.05 10.57 .
+382.2 | Dale | - f11.05 .
+386.5 | Linden | - f11.12 .
+393.6 | Attica | 6.30 11.26 5.40
+397.5 | Griswolds | - - f5.47
+399.7 | Darien Center | - 11.36 5.52
+405.3 | Alden | 6.48 11.45 6.01
+408.2 | Marilla | - - 6.07
+409.5 | Town Line | - - 6.11
+414.2 | Lancaster | - 11.57 6.19
+415.5 | Depew | - 12.01 6.23
+422.1 | East Buffalo | - - 6.33
+425.2 | Buffalo (Lehigh Valley Terminal) | 7.20 12.20 6.45
+@table t18e Buffalo - Hornell
+@up
+@cols 2-b 10
+@code D S
+@ap a p
+332.3 | Hornell | 9.40 7.30
+338 | Arkport | 9.19 f7.16
+344.9 | Canaseraga | 9.09 6.57
+349.2 | Swains | - f6.49
+356.3 | Dalton | - 6.40
+358.5 | Washington Hunt | - -
+362.5 | Portage-Letchworth Park | - f6.29
+366.4 | Castile | 8.41 6.22
+369.1 | Silver Springs | 8.35 6.16
+372.2 | Rock Glen | - -
+376.4 | Warsaw | 8.24 6.04
+382.2 | Dale | - f5.54
+386.5 | Linden | - -
+393.6 | Attica | 7.58 5.37
+397.5 | Griswolds | - 5.29
+399.7 | Darien Center | - 5.24
+405.3 | Alden | 7.32 5.13
+408.2 | Marilla | - 5.06
+409.5 | Town Line | - 5.02
+414.2 | Lancaster | 7.20 4.54
+415.5 | Depew | - 4.50
+422.1 | East Buffalo | - 4.40
+425.2 | Buffalo (Lehigh Valley Terminal) | 7.00 4.35
+@table t20w Buffalo - Jamestown
+@cols 519
+@code D
+@ap p
+0 | Buffalo (Lehigh Valley Terminal) | 4.10
+7.4 | Blasdell | 4.30
+13.3 | Hamburg | 4.44
+14.4 | Water Valley | -
+16.8 | Eden Valley | -
+19.1 | Eden Center | 4.56
+23.4 | North Collins | 5.04
+27.3 | Lawtons | 5.11
+30.4 | Collins | 5.18
+33.4 | Gowanda | 5.28
+38 | Dayton | 5.43
+43.3 | South Dayton | 5.54
+48.3 | Cherry Creek | 6.03
+52.6 | Conewango | 6.11
+60.6 | Kennedy | -
+66.4 | Falconer | 6.30
+69.5 | Jamestown | 6.37
+@table t20e Jamestown - Buffalo
+@up
+@cols 516
+@code D
+@ap a
+0 | Buffalo (Lehigh Valley Terminal) | 10.30
+7.4 | Blasdell | 10.11
+13.3 | Hamburg | 10.01
+14.4 | Water Valley | -
+16.8 | Eden Valley | f9.51
+19.1 | Eden Center | 9.48
+23.4 | North Collins | 9.38
+27.3 | Lawtons | 9.30
+30.4 | Collins | 9.23
+33.4 | Gowanda | 9.19
+38 | Dayton | 9.04
+43.3 | South Dayton | 8.55
+48.3 | Cherry Creek | 8.46
+52.6 | Conewango | 8.40
+60.6 | Kennedy | 8.29
+66.4 | Falconer | 8.21
+69.5 | Jamestown | 8.15
+# 307, 311, 313, 317 and 321 change at Paterson: from there on it is No. 157, 235, 161, 127 and 139 (Table 27, the same times); so 300, 302, 304, 308 come from 150, 104, 108, 158. Left to Table 27 / 29. 315, 319 and 306 run through.
+@table t21w Newark Branch, New York - Waldwick
+@cols 321 319 317 315 313 311 307
+@code V V V V V K K
+@ap p p p p p p a
+0 | New York (Chambers Street) | 5.10 4.28 4.08 3.50 3.20 2.20 11.10
+0.9 | Jersey City | 5.22 4.45 4.27 4.05 3.40 2.33 11.30
+8.3 | Harrison | 5.34 4.59 4.39 4.17 3.52 2.46 f11.43
+8.7 | Kearny | 5.35 5.01 f4.40 4.19 f3.54 2.48 f11.45
+9.3 | Newark | 5.37 5.04 4.42 4.21 3.57 2.51 11.48
+10.1 | Riverside | 5.39 5.06 - - f3.59 f2.53 -
+10.6 | Woodside | 5.41 5.08 - 4.24 4.01 2.55 11.52
+11.2 | Belleville (Cleveland Street) | 5.43 5.10 4.46 4.26 4.03 2.57 11.54
+12 | Belleville | 5.45 5.13 4.48 4.28 4.05 2.59 11.56
+13.3 | Nutley (Walnut Street) | 5.47 5.16 4.51 4.31 4.08 3.02 11.59
+13.9 | Nutley | 5.50 5.18 4.53 4.33 4.10 3.04 12.01
+14.4 | Nutley (Franklin Avenue) | 5.52 5.20 4.55 4.35 4.13 3.06 12.03
+15.8 | Allwood | 5.55 5.24 4.59 4.38 f4.16 f3.09 12.07
+17.2 | Athenia | 5.58 5.28 5.03 4.41 4.19 3.12 12.10
+19.6 | South Paterson | 6.02 5.32 5.07 4.45 4.24 3.16 12.14
+20.7 | Paterson ar | 6.07 5.36 5.10 4.50 4.27 3.19 12.17
+20.7 | Paterson lv | . 5.36 . 4.50 . . .
+21.7 | River Street (Paterson) | . 5.38 . 4.52 . . .
+22.7 | Hawthorne | . 5.41 . 4.55 . . .
+24.5 | Glen Rock | . 5.45 . 4.59 . . .
+25.8 | Ridgewood | . 5.49 . 5.03 . . .
+27.2 | Hohokus | . 5.52 . 5.06 . . .
+28.3 | Waldwick | . 5.55 . 5.10 . . .
+@table t21e Newark Branch, Waldwick - New York
+@up
+@cols 300 302 304 306 308
+@code V T V T T
+@ap a a a a a
+0 | New York (Chambers Street) | 5.39 6.44 7.17 7.57 8.14
+0.9 | Jersey City | 5.27 6.25 7.03 7.40 8.02
+8.3 | Harrison | 5.14 6.12 6.50 7.27 7.48
+8.7 | Kearny | 5.13 f6.10 6.48 7.25 7.46
+9.3 | Newark | 5.11 6.08 6.46 7.23 7.44
+10.1 | Riverside | - 6.06 6.43 - 7.42
+10.6 | Woodside | - - 6.41 - f7.40
+11.2 | Belleville (Cleveland Street) | - 6.03 6.39 - 7.38
+12 | Belleville | 5.07 6.01 6.37 7.18 7.36
+13.3 | Nutley (Walnut Street) | f5.05 5.58 6.34 7.15 7.33
+13.9 | Nutley | 5.03 5.56 6.31 7.12 7.30
+14.4 | Nutley (Franklin Avenue) | 5.01 5.54 6.29 7.10 7.28
+15.8 | Allwood | 4.59 5.51 6.26 7.07 7.25
+17.2 | Athenia | 4.57 5.48 6.23 7.04 7.22
+19.6 | South Paterson | 4.53 5.43 6.19 6.59 7.17
+20.7 | Paterson lv | 4.50 5.39 6.16 6.56 7.14
+20.7 | Paterson ar | . . . 6.56 .
+21.7 | River Street (Paterson) | . . . - .
+22.7 | Hawthorne | . . . 6.51 .
+24.5 | Glen Rock | . . . 6.48 .
+25.8 | Ridgewood | . . . 6.44 .
+27.2 | Hohokus | . . . 6.41 .
+28.3 | Waldwick | . . . 6.38 .

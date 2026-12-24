@@ -1,0 +1,39 @@
+# Erie Railroad, Official Guide, May 1948: line 6 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=619 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=685 dir=down days="Sat" kind=passenger
+#train col=c2 num=623 dir=down days="Tue,Wed,Thu,Fri" kind=passenger name="The Washingtonian"
+#train col=c3 num=625 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=693 dir=down days="Sat" kind=passenger
+#train col=c5 num=617 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=615 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=613 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=689 dir=down days="Sat" kind=passenger
+#train col=c9 num=604 dir=up days="ex Sun" kind=passenger
+#train col=c10 num=610 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=614 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c12 num=616 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c13 num=650 dir=up days="Sat" kind=passenger
+#train col=c14 num=618 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,4.42p,12.35p,5.04p,5.55p,4.30p,4.30p,4.13p,3.45p,2.20p,5.54a,6.52a,7.17a,7.25a,7.35a,7.35a
+8.9,"Carlstadt, N.J.|ERIE_CARLSTADT_NJ",1,E,4.58p,12.52p,5.20p,6.11p,4.46p,,,4.01p,2.37p,5.37a,6.35a,7.00a,,,
+9.8,"Wood-Ridge (Moonachie), N.J.|ERIE_WOOD_RIDGE_MOONACHIE_NJ",0,E,5.01p,12.55p,5.23p,6.13p,4.48p,,4.29p,4.03p,2.39p,5.35a,6.33a,6.57a,,7.17a,7.17a
+10.8,"Hasbrouck Heights, N.J.|ERIE_HASBROUCK_HEIGHTS_NJ",0,E,5.04p,12.58p,5.26p,6.16p,4.51p,,4.31p,4.05p,2.41p,5.33a,6.30a,6.54a,7.07a,7.14a,
+11.8,"Hasbrouck Heights (Williams Avenue), N.J.|ERIE_HASBROUCK_HEIGHTS_WILLIAMS_AVENUE_NJ",0,E,5.06p,1.00p,5.28p,6.18p,f4.53p,,,4.07p,2.43p,5.30a,f6.27a,,,7.11a,
+12.6,"Hackensack (Essex Street), N.J.|ERIE_HACKENSACK_ESSEX_STREET_NJ",0,E,5.09p,1.02p,5.31p,6.21p,4.56p,,,4.09p,2.45p,5.28a,6.25a,6.50a,,,
+13.2,"Hackensack (Central Avenue), N.J.|ERIE_HACKENSACK_CENTRAL_AVENUE_NJ",0,E,5.11p,1.04p,,6.23p,4.58p,,,4.11p,2.47p,5.26a,6.22a,,,,
+13.7,"Hackensack (Anderson Street), N.J.|ERIE_HACKENSACK_ANDERSON_STREET_NJ",1,E,5.13p,1.07p,5.34p,6.25p,5.00p,,4.36p,4.13p,2.49p,5.24a,6.20a,6.47a,,7.09a,7.11a
+14.2,"Hackensack (Fairmount Avenue), N.J.|ERIE_HACKENSACK_FAIRMOUNT_AVENUE_NJ",0,E,5.15p,1.09p,5.36p,6.27p,5.02p,,4.38p,4.15p,2.51p,5.22a,6.18a,6.44a,,,
+15.0,"North Hackensack, N.J.|ERIE_NORTH_HACKENSACK_NJ",0,E,5.18p,1.12p,5.39p,6.29p,5.04p,,4.40p,4.18p,2.54p,5.20a,6.15a,6.42a,,,
+16.7,"River Edge, N.J.|ERIE_RIVER_EDGE_NJ",0,E,5.21p,1.15p,5.42p,6.32p,5.07p,4.56p,4.43p,4.21p,2.57p,5.17a,6.12a,6.39a,,7.04a,7.06a
+17.5,"New Milford, N.J.|ERIE_NEW_MILFORD_NJ",0,E,5.24p,1.17p,5.45p,6.34p,5.09p,4.58p,4.45p,4.24p,3.00p,5.15a,6.09a,6.36a,,,
+18.0,"Oradell, N.J.|ERIE_ORADELL_NJ",1,E,5.27p,1.19p,5.48p,6.37p,5.12p,5.01p,4.48p,4.26p,3.02p,5.13a,6.07a,6.34a,6.57a,7.00a,
+19.5,"Emerson, N.J.|ERIE_EMERSON_NJ",0,E,5.30p,1.22p,5.51p,6.40p,5.15p,5.04p,,4.29p,3.05p,5.10a,6.04a,6.31a,,6.57a,7.02a
+20.7,"Westwood, N.J.|ERIE_WESTWOOD_NJ",1,E,5.33p,1.25p,5.54p,6.43p,5.18p,5.07p,4.53p,4.33p,3.08p,5.07a,6.01a,6.28a,,6.54a,7.00a
+21.6,"Hillsdale, N.J.|ERIE_HILLSDALE_NJ",1,E,5.36p,1.27p,5.57p,6.46p,5.21p,5.10p,4.55p,4.36p,3.11p,5.05a,5.58a,6.25a,,6.51a,6.57a
+22.9,"Woodcliff Lake, N.J.|ERIE_WOODCLIFF_LAKE_NJ",1,E,5.40p,1.32p,6.01p,6.50p,5.26p,5.14p,5.00p,4.40p,3.14p,5.02a,5.55a,6.22a,6.50a,6.48a,
+23.8,"Park Ridge, N.J.|ERIE_PARK_RIDGE_NJ",1,E,5.43p,1.35p,6.04p,6.53p,5.29p,5.17p,5.03p,4.44p,3.17p,5.00a,5.53a,6.20a,6.47a,6.46a,6.52a
+24.4,"Montvale, N.J.|ERIE_MONTVALE_NJ",1,E,5.46p,1.38p,6.07p,6.55p,5.31p,5.20p,5.07p,4.48p,3.19p,4.58a,5.51a,6.18a,6.45a,6.44a,
+25.7,"Pearl River, N.Y.|ERIE_PEARL_RIVER_NY",1,E,5.49p,1.43p,6.10p,6.59p,5.34p,5.24p,5.10p,4.51p,3.24p,4.55a,5.48a,6.15a,6.42a,6.41a,6.48a
+28.1,"Nanuet, N.Y.|ERIE_NANUET_NY",1,E,5.54p,1.48p,6.15p,7.04p,5.39p,5.29p,5.15p,4.56p,3.29p,4.50a,5.43a,6.10a,6.37a,6.36a,
+30.6,"Spring Valley, N.Y.|ERIE_SPRING_VALLEY_NY",1,E,6.05p,1.58p,6.26p,7.15p,5.50p,5.36p,5.26p,5.07p,~3.39p,4.45a,5.38a,6.05a,6.32a,6.31a,6.40a

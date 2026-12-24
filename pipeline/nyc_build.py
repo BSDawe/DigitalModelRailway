@@ -28,7 +28,7 @@ NAMES = {'on_nycfull_t005': 'Chicago – Toledo – Cleveland – Buffalo (Lake 
 OVER = {'on_nycfull_t007': dict(drop=['Troy']), 'on_nycfull_t009': dict(drop=['Troy']),   # Troy: the "u" connecting trains (and the D&H / Rutland Montreal trains, drawn by those lines): the main-line trains do not go there (Brendan, 12 Dec 2026)
         'on_nycfull_t090': dict(a='Sedgwick Ave.', long='Sedgwick Ave. – Yorktown Heights – Brewster (Putnam Division)'),
         'on_nycfull_t058': dict(force=[('Niagara Falls', 'North Tonawanda'), ('Tonawanda', 'Buffalo (Terrace Station)')]),
-        'on_nycfull_t045': dict(a='Ashtabula', b='Youngstown', long='Ashtabula – Youngstown (Franklin Division)'),
+        'on_nycfull_t045': dict(a='Ashtabula', b='New York Central Sta.', long='Ashtabula – Youngstown (Franklin Division)'),
         'on_nycfull_t079': dict(a='Weehawken'), 'on_nycfull_t080': dict(a='Weehawken'), 'on_nycfull_t080r': dict(a='Weehawken'),
         'on_pe_t024': dict(label='Peoria & Eastern', short='P&E Table 24'),
         'on_ple_t172': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 172'), 'on_ple_t173': dict(label='Pittsburgh & Lake Erie', short='P&LE Table 173'),

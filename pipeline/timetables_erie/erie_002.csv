@@ -1,0 +1,114 @@
+# Erie Railroad, Official Guide, May 1948: line 2 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=6 dir=down days="daily" kind=passenger name="The Lake Cities"
+#train col=c1 num=8 dir=down days="daily" kind=passenger name="Atlantic Express"
+#train col=c2 num=7 dir=up days="daily" kind=passenger name="Pacific Express"
+#train col=c3 num=10 dir=down days="Sun" kind=passenger name="Southern Tier Express"
+#train col=c4 num=27 dir=up days="daily" kind=passenger name="The Mountain Express"
+#train col=c5 num=63 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Tuxedo"
+#train col=c6 num=67 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=204 dir=down days="Mon,Sat" kind=passenger
+#train col=c8 num=700 dir=down days="Sun" kind=passenger
+#train col=c9 num=56 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Tuxedo"
+#train col=c10 num=205 dir=up days="Sat" kind=passenger
+#train col=c11 num=71 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+#train col=c12 num=70 dir=down days="Mon,Sun" kind=passenger
+#train col=c13 num=52 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c14 num=50 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c15 num=167 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c16 num=165 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c17 num=163 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c18 num=255 dir=up days="Sat" kind=passenger
+#train col=c19 num=154 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c20 num=156 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c21 num=160 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c22 num=184 dir=down days="ex Sun" kind=passenger
+#train col=c23 num=129 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c24 num=237 dir=up days="Sat" kind=passenger
+#train col=c25 num=233 dir=up days="Sat" kind=passenger
+#train col=c26 num=112 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c27 num=120 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c28 num=123 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c29 num=133 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29
+0.0,"Chicago (Dearborn Station), Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,10.35a,10.55p,12.50a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+6.3,"Englewood, Ill.|WAB_ENGLEWOOD_63D_ST_IL",1,E,10.49a,11.09p,12.35a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20.6,"Hammond, Ind.|ERIE_HAMMOND_IN",1,E,11.13a,11.36p,12.13a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+100.9,"Rochester, Ind.|ERIE_ROCHESTER_IN",1,E,12.27p,f1.02a,10.44p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+142.6,"Huntington, Ind.|ERIE_HUNTINGTON_IN",1,E,1.15p,1.52a,ar 9.48p / lv 9.56p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+173.4,"Decatur, Ind.|ERIE_DECATUR_IN",1,E,,,9.15p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+189.9,"Ohio City, Ohio|ERIE_OHIO_CITY_OH",1,E,,,8.55p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+217.2,"Lima, Ohio|ERIE_LIMA_OH",1,E,2.22p,3.11a,8.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+244.2,"Kenton, Ohio|ERIE_KENTON_OH",1,E,,3.43a,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+269.1,"Marion, Ohio|NYC_MARION_OHIO",1,E,3.19p,ar 4.11a / lv 4.26a,ar 7.11p / lv 7.26p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+290.1,"Galion, Ohio|ERIE_GALION_OH",1,E,3.42p,4.54a,6.49p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+305.5,"Mansfield, Ohio|ERIE_MANSFIELD_OH",1,E,4.01p,5.20a,6.15p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+322.2,"Ashland, Ohio|ERIE_ASHLAND_OH",1,E,4.21p,5.45a,5.50p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+354.4,"Rittman, Ohio|ERIE_RITTMAN_OH",0,E,,6.24a,5.10p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+358.8,"Wadsworth, Ohio|ERIE_WADSWORTH_OH",0,E,,6.34a,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+365.4,"Barberton, Ohio|ERIE_BARBERTON_OH",1,E,,6.45a,4.52p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+372.7,"Akron, Ohio|PRR_AKRON_OH",1,E,5.14p,7.03a,4.44p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+382.8,"Kent, Ohio|ERIE_KENT_OH",1,E,5.35p,7.23a,4.23p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+389.1,"Ravenna, Ohio|ERIE_RAVENNA_OH",1,E,,7.35a,4.09p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+413.0,"Warren, Ohio|ERIE_WARREN_OH",1,E,6.10p,8.02a,3.40p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+418.1,"Niles, Ohio|ERIE_NILES_OH",1,E,,8.09a,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+426.9,"Youngstown, Ohio|NYC_YOUNGSTOWN_OHIO",1,E,ar 6.28p / lv 6.40p,ar 8.19a / lv 8.28a,ar 3.03p / lv 3.18p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+440.5,"Sharon, Pa.|ERIE_SHARON_PA",1,E,7.00p,8.53a,2.42p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+456.6,"Greenville, Pa.|ERIE_GREENVILLE_PA",1,E,7.22p,9.15a,2.18p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+482.8,"Meadville, Pa.|ERIE_MEADVILLE_PA",1,E,8.08p,ar 9.56a / lv 10.01a,ar 1.39p / lv 1.44p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+489.2,"Saegertown, Pa.|ERIE_SAEGERTOWN_PA",0,E,,10.08a,1.31p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+497.5,"Cambridge Springs, Pa.|ERIE_CAMBRIDGE_SPRINGS_PA",1,E,8.23p,10.19a,1.22p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+513.1,"Union City, Pa.|ERIE_UNION_CITY_PA",1,E,8.38p,10.38a,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+524.5,"Corry, Pa.|ERIE_CORRY_PA",1,E,8.51p,10.56a,12.50p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+551.4,"Jamestown, N.Y.|ERIE_JAMESTOWN_NY",1,E,9.32p,11.52a,ar 12.00p / lv 12.11p,,,,,,,,,,,,,,,,,,,,,,,,,,,
+567.6,"Randolph, N.Y.|ERIE_RANDOLPH_NY",0,E,,12.13p,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+585.1,"Salamanca, N.Y.|ERIE_SALAMANCA_NY",1,E,10.19p,1.05p,ar 11.13a / lv 11.23a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+603.0,"Olean, N.Y.|ERIE_OLEAN_NY",1,E,10.47p,1.32p,10.52a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+615.4,"Cuba, N.Y.|ERIE_CUBA_NY",1,E,,,10.30a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+624.3,"Friendship, N.Y.|ERIE_FRIENDSHIP_NY",0,E,,,10.19a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+631.8,"Belmont, N.Y.|ERIE_BELMONT_NY",0,E,,,10.09a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+640.2,"Wellsville, N.Y.|ERIE_WELLSVILLE_NY",1,E,11.33p,2.23p,10.00a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+648.8,"Andover, N.Y.|ERIE_ANDOVER_NY",0,E,,,9.41a,,,,,,,,,,,,,,,,,,,,,,,,,,,
+666.4,"Hornell, N.Y.|ERIE_HORNELL_NY",1,E,ar 12.06a / lv 12.14a,ar 3.00p / lv 3.15p,ar 9.03a / lv 9.15a,7.40p,12.40a,,,,,,,,,,,,,,,,,,,,,,,,,
+696.4,"Addison, N.Y.|ERIE_ADDISON_NY",1,E,,3.48p,8.12a,8.15p,12.03a,,,,,,,,,,,,,,,,,,,,,,,,,
+707.5,"Corning, N.Y.|ERIE_CORNING_NY",1,E,12.59a,4.10p,7.52a,8.44p,11.30p,,,,,,,,,,,,,,,,,,,,,,,,,
+724.9,"Elmira, N.Y.|PRR_ELMIRA_NY",1,E,1.22a,4.38p,7.16a,9.17p,11.00p,,,,,,,,,,,,,,,,,,,,,,,,,
+742.5,"Waverly, N.Y.|ERIE_WAVERLY_NY",1,E,,,6.33a,9.41p,10.14p,,,,,,,,,,,,,,,,,,,,,,,,,
+761.6,"Owego, N.Y.|ERIE_OWEGO_NY",1,E,,,6.07a,10.04p,9.49p,,,,,,,,,,,,,,,,,,,,,,,,,
+775.0,"Endicott, N.Y.|ERIE_ENDICOTT_NY",1,E,2.14a,5.33p,5.50a,10.23p,9.29p,,,,,,,,,,,,,,,,,,,,,,,,,
+783.6,"Binghamton, N.Y.|ERIE_BINGHAMTON_NY",1,E,ar 2.22a / lv 2.30a,ar 5.42p / lv 5.44p,ar 5.11a / lv 5.37a,ar 10.35p / lv 10.59p,ar 9.02p / lv 9.12p,,,,,,,,,,,,,,,,,,,,,,,,,
+806.1,"Susquehanna, Pa.|ERIE_SUSQUEHANNA_PA",1,E,2.57a,6.21p,4.33a,11.40p,8.29p,,,,,,,,,,,,,,,,,,,,,,,,,
+821.6,"Deposit, N.Y.|ERIE_DEPOSIT_NY",1,E,,,4.06a,12.08a,8.02p,,,,,,,,,,,,,,,,,,,,,,,,,
+834.7,"Hancock, N.Y.|ERIE_HANCOCK_NY",1,E,,,3.47a,12.26a,7.44p,,,,,,,,,,,,,,,,,,,,,,,,,
+862.5,"Callicoon, N.Y.|ERIE_CALLICOON_NY",1,E,,,3.11a,1.04a,7.07p,,,,,,,,,,,,,,,,,,,,,,,,,
+867.7,"Cochecton, N.Y.|ERIE_COCHECTON_NY",0,E,,,,,6.56p,,,,,,,,,,,,,,,,,,,,,,,,,
+876.3,"Narrowsburg, N.Y.|ERIE_NARROWSBURG_NY",1,E,,,2.50a,1.26a,6.43p,,,,,,,,,,,,,,,,,,,,,,,,,
+891.6,"Shohola, Pa.|ERIE_SHOHOLA_PA",0,E,,,,,6.19p,,,,,,,,,,,,,,,,,,,,,,,,,
+910.5,"Port Jervis, N.Y.|ERIE_PORT_JERVIS_NY",1,E,ar 5.16a / lv 5.26a,ar 8.41p / lv 8.51p,ar 1.50a / lv 2.00a,ar 2.15a / lv 2.20a,ar 5.45p / lv 5.50p,5.30p,7.15p,4.30a,5.40a,6.00a,,,,4.30a,,,,,,,,,,,,,,,,
+923.0,"Otisville, N.Y.|ERIE_OTISVILLE_NY",0,E,,,,,,5.11p,6.54p,4.48a,,6.20a,,,,4.48a,,,,,,,,,,,,,,,,
+927.7,"Howells, N.Y.|ERIE_HOWELLS_NY",0,E,,,,,,5.04p,6.46p,,,6.26a,,,,,,,,,,,,,,,,,,,,
+931.6,"Middletown, N.Y.|ERIE_MIDDLETOWN_NY",1,E,5.55a,9.21p,,3.02a,5.09p,4.55p,6.39p,5.29a,6.20a,6.33a,1.40p,7.38p,3.25p,5.29a,,,,,,,,,,,,,,,,
+935.0,"New Hampton, N.Y.|ERIE_NEW_HAMPTON_NY",0,E,,,,,,4.47p,,5.34a,,6.38a,,,,5.34a,,,,,,,,,,,,,,,,
+939.0,"Goshen, N.Y.|ERIE_GOSHEN_NY",1,E,,,,,4.56p,4.42p,6.28p,5.41a,6.30a,6.44a,1.26p,7.24p,3.36p,5.41a,,,,,,,,,,,,,,,,
+943.4,"Chester, N.Y.|ERIE_CHESTER_NY",0,E,,,,,,4.34p,6.20p,5.48a,6.37a,6.51a,1.18p,7.15p,3.44p,5.48a,,,,,,,,,,,,,,,,
+946.4,"Oxford, N.Y.|ERIE_OXFORD_NY",0,E,,,,,,,,f5.52a,,,,,,5.52a,,,,,,,,,,,,,,,,
+949.2,"Monroe, N.Y.|ERIE_MONROE_NY",1,E,,,,,,4.25p,6.08p,6.00a,6.46a,7.00a,1.08p,7.05p,3.55p,6.00a,5.26a,,,,,,,,,,,,,,,
+951.7,"Harriman, N.Y.|ERIE_HARRIMAN_NY",1,E,,,,,,4.20p,6.04p,6.08a,6.51a,7.05a,1.03p,7.00p,4.00p,6.08a,5.30a,,,,,,,,,,,,,,,
+954.3,"Arden, N.Y.|ERIE_ARDEN_NY",0,E,,,,,,4.15p,,f6.12a,,7.10a,f12.58p,,4.06p,,f5.34a,,,,,,,,,,,,,,,
+956.7,"Southfields, N.Y.|ERIE_SOUTHFIELDS_NY",0,E,,,,,,4.11p,5.54p,6.16a,,7.14a,12.54p,,4.12p,6.16a,5.38a,,,,,,,,,,,,,,,
+960.5,"Tuxedo, N.Y.|ERIE_TUXEDO_NY",1,E,,,,,,4.04p,5.47p,6.22a,,7.20a,12.47p,6.43p,4.19p,6.22a,5.44a,,,,,,,,,,,,,,,
+963.1,"Sloatsburg, N.Y.|ERIE_SLOATSBURG_NY",1,E,,,,,,4.00p,5.41p,6.27a,,7.25a,12.42p,6.38p,4.24p,6.27a,5.48a,,,,,,,,,,,,,,,
+966.1,"Hillburn, N.Y.|ERIE_HILLBURN_NY",0,E,,,,,,,5.33p,6.32a,,,,,,6.32a,5.52a,,,,,,,,,,,,,,,
+966.8,"Suffern, N.Y.|ERIE_SUFFERN_NY",1,E,,,,,,3.55p,5.30p,6.35a,7.11a,7.31a,12.36p,6.33p,,6.35a,6.04a,6.01p,5.20p,5.01p,1.48p,5.23a,6.20a,6.40a,6.53a,,,,,,,
+968.5,"Mahwah, N.J.|ERIE_MAHWAH_NJ",1,E,,,,,,,5.25p,6.38a,,7.34a,12.33p,6.30p,,6.38a,6.07a,5.59p,5.16p,4.57p,1.44p,5.26a,6.23a,6.43a,6.55a,,,,,,,
+971.1,"Ramsey, N.J.|ERIE_RAMSEY_NJ",1,E,,,,,,,,6.45a,7.18a,7.39a,12.28p,6.25p,,,6.14a,5.55p,5.11p,4.53p,1.39p,5.32a,6.29a,6.49a,7.02a,5.34p,,,,,,
+973.0,"Allendale, N.J.|ERIE_ALLENDALE_NJ",1,E,,,,,,,,6.48a,7.21a,,12.23p,6.22p,,,6.17a,5.50p,5.06p,4.48p,1.34p,5.35a,6.32a,6.52a,7.05a,5.29p,,,,,,
+974.4,"Waldwick, N.J.|ERIE_WALDWICK_NJ",1,E,,,,,,,,,,,,,4.45p,,6.20a,5.45p,5.01p,4.44p,1.30p,5.38a,6.35a,,7.08a,5.25p,5.08p,12.45p,6.25a,6.43a,,
+975.5,"Ho-Ho-Kus, N.J.|ERIE_HO_HO_KUS_NJ",0,E,,,,,,,5.11p,6.55a,,,,,,6.51a,6.23a,5.42p,4.57p,4.41p,1.27p,5.41a,6.38a,,7.11a,,5.05p,12.41p,6.28a,,,
+976.9,"Ridgewood, N.J.|ERIE_RIDGEWOOD_NJ",1,E,6.50a,10.14p,,,4.04p,3.42p,,6.58a,7.28a,7.47a,,6.14p,4.50p,,6.26a,5.39p,4.54p,4.37p,1.24p,5.44a,6.41a,,7.14a,5.18p,5.02p,12.37p,6.31a,6.51a,,
+978.2,"Glen Rock (Bergen County), N.J.|ERIE_GLEN_ROCK_BERGEN_COUNTY_NJ",0,E,,,,,,,,7.01a,7.32a,,,6.10p,4.54p,,6.29a,5.34p,4.48p,4.32p,1.20p,5.47a,6.44a,7.02a,7.18a,5.12p,4.57p,12.33p,6.34a,,5.00p,
+979.9,"Fair Lawn (Radburn), N.J.|ERIE_FAIR_LAWN_RADBURN_NJ",1,E,,,,,,,,7.03a,7.35a,,,6.07p,4.57p,,6.32a,5.30p,,4.29p,1.17p,5.50a,6.48a,,7.21a,,4.54p,12.30p,6.37a,,4.57p,5.23p
+981.2,"Fair Lawn (Broadway), N.J.|ERIE_FAIR_LAWN_BROADWAY_NJ",0,E,,,,,,,,7.05a,,,,6.04p,,,,,,4.26p,1.14p,5.53a,6.51a,,7.24a,,4.51p,12.28p,6.40a,,4.53p,5.19p
+983.9,"Plauderville, N.J.|ERIE_PLAUDERVILLE_NJ",0,E,,,,,,,,,,,,5.59p,,,,,,,1.09p,5.57a,,,7.29a,,4.47p,,6.45a,,4.49p,5.13p
+985.2,"Garfield, N.J.|ERIE_GARFIELD_NJ",1,E,,,,,,,,7.10a,7.42a,,,5.56p,5.03p,,,,,,1.06p,6.00a,6.56a,,7.32a,,4.44p,12.20p,6.48a,,4.46p,5.10p
+988.1,"Rutherford-East Rutherford, N.J.|ERIE_RUTHERFORD_EAST_RUTHERFORD_NJ",1,E,,,,,,,,,,,,,5.10p,,,,,,1.00p,6.07a,,,,,,,6.56a,,4.40p,5.04p
+996.7,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,7.25a,10.45p,11.55p,4.30a,3.35p,3.14p,4.40p,7.28a,8.00a,8.14a,11.52a,5.38p,5.25p,7.22a,6.58a,5.07p,4.23p,4.03p,12.45p,6.22a,7.14a,7.28a,7.50a,4.46p,4.25p,12.02p,7.10a,7.20a,4.25p,4.49p

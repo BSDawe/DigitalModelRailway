@@ -205,7 +205,7 @@ two(o, 'b13b', 'Pittsburgh - Evans City - Ellwood City', 'New Castle - Ellwood C
 51 D p -6 f7.21 .26 .32 - f.40 f.44 f.50 - f.58 f8.02 - f.10 - .35
 32 D a 11.05 - .39 - .58 - 12.12 f.19 f.26 - p.37 -8 1.30''')
 two(o, 'b13c', 'Pittsburgh - Akron - Cleveland', 'Cleveland - Akron - Pittsburgh', R('0.0 Pittsburgh (P. & L. E. Station)|65.5 Youngstown|122.1 Akron (Howard Street)|156.7 Cleveland (Union Terminal)'), '17 D a 3.45 5.10 6.22 7.35', '18 D p 8.15 9.20 10.25 11.55')
-two(o, 'b13d', 'Pittsburgh - Youngstown - Cleveland by the Erie', 'Cleveland - Youngstown - Pittsburgh by the Erie', R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|65.5 Youngstown (P. & L. E.)|126.0 Cleveland (93d Street)|131.0 Cleveland (Erie Station)'), '21 D p 6.00 u7.06 u.40 9.11 .25', '22 D a 7.00 .13 u8.40 u9.05 10.15')
+two(o, 'b13d', 'Pittsburgh - Youngstown (on to Cleveland by the Erie: its No. 623, V503)', 'Youngstown - Pittsburgh (from Cleveland by the Erie: its No. 624, V503)', R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|65.5 Youngstown (P. & L. E.)'), '21 D p 6.00 u7.06 u.40', '22 D a u8.40 u9.05 10.15')
 two(o, 'b13t', 'Fostoria - Bowling Green - Toledo - Detroit', 'Detroit - Toledo - Bowling Green - Fostoria', R('229.9 Fostoria|243.8 North Baltimore|256.4 Bowling Green|277.0 Toledo|300.8 Monroe|334.6 Detroit (Michigan Central Station)'), '19 D a 5.14 - .51 6.30 a7.08 .50', '20 D p 5.45 a6.30 7.05 h.42 - d8.18')
 save('t13.txt', ['Table 13 (Pittsburgh - Akron - Chicago; Pittsburgh - Butler line - Ellwood City; Pittsburgh - Cleveland; to Detroit). Garrett and west in CENTRAL TIME.',
  'Misprint: No. 9 arrives Garrett 2.45 E.T.: 3.45, as in Table 33.',

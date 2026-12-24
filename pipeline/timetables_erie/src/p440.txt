@@ -1,0 +1,129 @@
+# Erie Railroad, Official Guide, May 1948, page 440 (Brendan's image, 24 Dec 2026): Table 27, New York to Suffern, week-day schedules, and Table 28, the Bergen County R.R. EASTERN STANDARD TIME, April 25, 1948.
+# Monday July 5 is a holiday (Independence Day observed): dagger and 'u' trains run; those with a black square and 'v' do not; 'h' runs then only, 'c' then and on Saturday.
+# 'y' at Glen Rock: the stop is on the Bergen County R.R. (Table 28). 103, 151, 153 also stop on signal at Fifth Avenue Crossing, Paterson (no time). No. 69 runs beyond Waldwick on holidays only.
+
+@table t27a New York - Suffern, week-days
+@cols 55 101 251 103 151 153 105 701 107 9 109 231 157 111 253 61 113 257 115 235
+@days exSun Mon,Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri exSun exSun Tue,Wed,Thu,Fri,Sat Mon exSun exSun exSun Sat exSun Tue,Wed,Thu,Fri Sat exSun Mon,Tue,Wed,Thu,Fri Sat exSun Sat
+@start 3.00a 4.45a 5.15a 5.45a 6.00a 7.10a 8.00a 8.30a 9.20a 9.40a 10.10a 11.00a 11.30a 12.10p 12.10p 12.50p 1.20p 1.30p 2.10p 2.50p
+@section A E
+0 | New York (Chambers Street) | 3.00 4.45 5.15 5.45 6.00 7.10 8.00 8.30 9.20 9.40 10.10 11.00 11.30 12.10 12.10 12.50 1.20 1.30 2.10 2.50
+0.9 | Jersey City | 3.30 5.00 5.30 5.58 6.20 7.25 8.20 8.50 9.35 10.00 10.25 11.15 11.47 12.25 12.22 1.10 1.35 1.45 2.25 3.05
+9.5 | Rutherford-East Rutherford | 3.50 5.15 5.45 6.13 6.35 7.41 8.35 9.05 9.50 - 10.40 11.30 12.02 12.40 12.37 1.25 1.50 2.00 2.40 3.20
+10.7 | Carlton Hill | - - 5.49 6.17 - 7.45 - - - - - 11.34 12.06 - 12.41 - 1.54 2.04 2.44 3.24
+11.3 | Passaic Park | - - 5.51 6.19 - 7.47 - - 9.55 - - 11.36 12.08 - 12.43 - 1.56 2.06 2.46 3.26
+12 | Prospect Street (Passaic) | - - - - 6.40 - - - - - - - - - - - - - - 3.28
+12.5 | Passaic | 4.05 5.23 5.54 6.22 6.43 7.52 8.43 9.12 9.59 10.20 10.50 11.40 12.13 12.46 12.47 1.33 2.00 2.11 2.49 3.32
+12.9 | Harrison Street (Passaic) | - - - - - - - - - - - - - - - - - - - -
+13.4 | Clifton | 4.09 5.26 5.57 6.25 6.46 7.55 8.46 9.15 10.02 - 10.53 11.43 12.16 12.49 12.50 1.36 2.03 2.14 2.52 3.35
+14.8 | Lake View | 4.12 5.29 6.00 6.28 6.49 7.58 8.49 - 10.05 - - 11.46 12.19 - 12.53 - 2.06 2.17 2.55 3.38
+16.7 | Paterson | 4.27 5.37 6.06 6.34 6.56 8.05 8.55 9.20 10.11 10.29 11.03 11.51 12.26 12.55 12.59 1.42 2.12 2.25 3.00 3.44
+17.7 | River Street (Paterson) | - 5.39 6.08 6.36 6.58 8.07 . - - - - 11.53 12.28 . 1.01 - 2.14 - 3.02 3.46
+18.7 | Hawthorne | - 5.42 6.11 6.39 7.01 8.10 . - 10.15 - - 11.56 12.31 . 1.04 1.46 2.17 2.28 3.04 3.49
+20.5 | Glen Rock | 4.34 - 6.15 6.43 7.05 8.14 . - 10.19 - f11.09 12.00 12.35 . 1.08 1.50 2.21 2.32 3.08 3.53
+21.8 | Ridgewood | 4.45 5.50 6.19 6.47 7.12 8.18 . 9.30 10.23 10.39 11.19 12.05 12.42 . 1.13 1.54 2.26 2.38 3.12 3.58
+23.2 | Hohokus | 4.49 5.53 6.22 f6.50 7.15 f8.21 . - f10.26 - 11.22 12.09 12.45 . - 1.57 2.29 2.41 3.15 4.02
+24.3 | Waldwick | 4.53 5.57 6.25 6.53 7.18 8.24 . 9.35 10.30 - 11.25 12.12 12.49 . 1.17 2.00 2.32 2.44 3.18 4.05
+25.7 | Allendale | 4.58 6.02 6.30 . 7.23 8.29 . 9.40 . - f11.29 . 12.54 . 1.21 2.04 . 2.47 . .
+27.6 | Ramsey | 5.03 6.07 6.35 . 7.28 8.35 . 9.45 . - 11.34 . 12.59 . 1.26 2.09 . 2.52 . .
+30.2 | Mahwah | 5.10 6.12 6.40 . 7.33 8.41 . - . - f11.39 . 1.05 . 1.31 2.14 . 2.57 . .
+31.9 | Suffern | 5.18 6.16 6.44 . 7.38 8.46 . 9.53 . 10.57 11.42 . 1.10 . 1.34 2.19 . 3.02 . .
+
+@table t27c New York - Suffern, week-day afternoons
+@cols 159 117 161 119 751 207 125 127 135 69 139 239 141 143 171
+@days Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri Mon Mon,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri exSun Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri exSun
+@start 2.50p 3.00p 3.40p 4.00p 4.00p 4.08p 4.20p 4.28p 4.48p 5.00p 5.20p 5.40p 6.00p 6.20p 6.50p
+@section A E
+0 | New York (Chambers Street) | 2.50 3.00 3.40 4.00 4.00 4.08 4.20 4.28 4.48 5.00 5.20 5.40 6.00 6.20 6.50
+0.9 | Jersey City | 3.05 3.17 3.54 4.15 4.20 4.30 4.33 4.45 5.02 5.13 5.35 5.55 6.15 6.35 7.05
+9.5 | Rutherford-East Rutherford | - 3.32 4.10 4.30 4.35 4.45 4.48 - 5.17 5.28 5.50 6.10 6.30 6.50 7.20
+10.7 | Carlton Hill | - 3.36 4.14 - 4.39 4.49 4.52 5.01 5.21 5.32 5.54 6.14 6.34 6.54 7.24
+11.3 | Passaic Park | - 3.38 4.16 - 4.41 4.51 4.55 5.03 5.23 5.34 5.56 6.16 6.36 6.56 7.26
+12 | Prospect Street (Passaic) | - 3.40 - - - 4.53 - 5.06 5.25 5.36 - - - - -
+12.5 | Passaic | 3.25 3.44 4.21 4.37 4.46 4.56 4.59 5.09 5.27 5.39 6.00 6.20 6.40 6.59 7.29
+12.9 | Harrison Street (Passaic) | - - - - - 4.58 - 5.11 - - - - - - -
+13.4 | Clifton | 3.28 3.47 4.24 4.41 4.49 5.01 5.03 5.13 5.30 5.42 6.03 6.24 6.44 7.02 7.32
+14.8 | Lake View | - 3.50 4.27 - 4.52 5.04 5.07 5.16 5.33 5.45 6.06 6.27 6.47 7.05 7.35
+16.7 | Paterson | 3.38 3.56 4.32 4.47 5.01 5.12 5.12 5.20 5.39 5.50 6.11 6.36 6.56 7.10 7.40
+17.7 | River Street (Paterson) | - 3.58 4.35 4.49 5.04 5.14 . 5.22 . 5.52 - 6.39 6.59 7.12 -
+18.7 | Hawthorne | - 4.01 4.38 4.51 5.07 5.17 . 5.25 . 5.55 6.14 6.42 7.02 7.14 7.43
+20.5 | Glen Rock | 3.44 4.05 4.42 4.55 5.11 5.21 . 5.29 . - 6.18 6.46 7.06 7.18 7.47
+21.8 | Ridgewood | 3.49 4.10 4.47 5.00 5.16 5.26 . 5.33 . 6.02 6.22 6.51 7.11 7.22 7.50
+23.2 | Hohokus | 3.53 4.14 4.50 5.03 5.19 5.29 . 5.36 . - 6.25 6.54 7.14 7.25 7.53
+24.3 | Waldwick | 3.56 4.17 4.54 . 5.22 5.34 . 5.40 . 6.06 6.29 6.57 7.17 7.28 7.56
+25.7 | Allendale | 4.00 . 4.58 . 5.26 5.38 . . . . . . . 7.31 7.59
+27.6 | Ramsey | 4.05 . 5.03 . 5.31 5.43 . . . . . . . 7.36 8.04
+30.2 | Mahwah | 4.10 . 5.07 . 5.36 5.48 . . . . . . . 7.41 8.09
+31.9 | Suffern | 4.13 . 5.10 . 5.40 5.51 . . . . . . . 7.44 8.11
+
+@table t27e New York - Suffern, week-day evenings
+@cols 145 259 173 241 147 175 177 51 179
+@days Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri exSun exSun Mon,Tue,Wed,Thu,Fri exSun
+@start 7.30p 7.40p 8.15p 8.40p 9.00p 10.00p 10.55p 11.30p 12.00a
+@section A E
+0 | New York (Chambers Street) | 7.30 7.40 8.15 8.40 9.00 10.00 10.55 11.30 12.00
+0.9 | Jersey City | 7.45 7.55 8.30 8.55 9.15 10.15 11.10 11.50 12.15
+9.5 | Rutherford-East Rutherford | 8.00 8.10 8.45 9.10 9.30 10.31 11.25 12.05 12.30
+10.7 | Carlton Hill | 8.04 8.14 8.49 9.14 9.34 10.35 11.29 12.09 12.34
+11.3 | Passaic Park | 8.06 8.16 8.51 9.16 9.36 10.37 11.31 12.11 12.36
+12 | Prospect Street (Passaic) | - - - - - - - - -
+12.5 | Passaic | 8.10 8.20 8.55 9.20 9.41 10.41 11.34 12.15 12.39
+12.9 | Harrison Street (Passaic) | - - - - - - - - -
+13.4 | Clifton | 8.13 8.23 8.58 9.23 9.44 10.44 11.42 12.18 12.42
+14.8 | Lake View | 8.16 8.26 9.01 9.26 9.47 10.47 11.45 - 12.45
+16.7 | Paterson | 8.21 8.31 9.06 9.31 9.55 10.52 11.52 12.27 12.50
+17.7 | River Street (Paterson) | - 8.33 9.08 9.33 - 10.54 11.54 12.29 -
+18.7 | Hawthorne | 8.25 8.36 9.11 9.36 10.00 10.57 11.57 - 12.54
+20.5 | Glen Rock | 8.29 8.40 9.15 9.40 10.04 11.01 12.01 - 12.58
+21.8 | Ridgewood | 8.33 8.45 9.20 9.45 10.09 11.06 12.06 12.39 1.03
+23.2 | Hohokus | - 8.48 9.23 9.48 10.12 11.09 12.09 12.42 1.06
+24.3 | Waldwick | 8.38 8.51 9.26 9.51 10.15 11.12 12.12 12.46 1.09
+25.7 | Allendale | . 8.55 9.30 . . 11.16 12.16 12.50 1.13
+27.6 | Ramsey | . 9.00 9.35 . . 11.21 12.21 12.55 1.18
+30.2 | Mahwah | . 9.05 9.40 . . 11.26 12.26 1.00 1.23
+31.9 | Suffern | . 9.08 9.43 . . 11.29 12.30 1.03 1.26
+# Tables 27 and 28 together for the trains by the Bergen County R.R. 71: Sundays too (Table 33). 63 stops at Glen Rock on Saturday to leave passengers (no time).
+
+@table t28w New York - Suffern by the Bergen County R.R.
+@cols 71 167 133 129 237 123 165 163 63 255 233 205 67
+@days exMon Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Sat Sat Sat Tue,Wed,Thu,Fri
+@start 5.20p 4.48p 4.28p 4.28p 4.08p 4.08p 4.08p 3.50p 3.00p 12.30p 11.50a 11.40a 4.28p
+@name 63 The Tuxedo
+@section A E
+0 | New York (Chambers Street) | 5.20 4.48 4.28 4.28 4.08 4.08 4.08 3.50 3.00 12.30 11.50 11.40 4.28
+0.9 | Jersey City | 5.38 5.07 4.49 4.46 4.25 4.25 4.23 4.03 3.14 12.45 12.02 11.52 4.40
+9.5 | Rutherford-East Rutherford | - - 5.04 - - 4.40 - - - 1.00 - - -
+12.4 | Garfield | 5.56 - 5.10 - 4.44 4.46 - - - 1.06 12.20 - -
+13.7 | Plauderville | 5.59 - 5.13 - 4.47 4.49 - - - 1.09 - - -
+16.4 | Fair Lawn (Broadway) | 6.04 - 5.19 - 4.51 4.53 - 4.26 - 1.14 12.28 - -
+17.7 | Fair Lawn (Radburn) | 6.07 5.30 5.23 - 4.54 4.57 - 4.29 - 1.17 12.30 - -
+19.4 | Glen Rock (Bergen County) | 6.10 5.34 . 5.12 4.57 5.00 4.48 4.32 - 1.20 12.33 - -
+20.7 | Ridgewood | 6.14 5.39 . 5.18 5.02 . 4.54 4.37 3.42 1.24 12.37 - -
+22.1 | Hohokus | - 5.42 . - 5.05 . 4.57 4.41 - 1.27 12.41 - 5.11
+23.2 | Waldwick | - 5.45 . 5.25 5.08 . 5.01 4.44 - 1.30 12.45 - -
+24.6 | Allendale | 6.22 5.50 . 5.29 . . 5.06 4.48 - 1.34 . 12.23 -
+26.5 | Ramsey | 6.25 5.55 . 5.34 . . 5.11 4.53 - 1.39 . 12.28 -
+29.1 | Mahwah | 6.30 5.59 . . . . 5.16 4.57 - 1.44 . 12.33 5.25
+30.8 | Suffern | 6.33 6.01 . . . . 5.20 5.01 3.55 1.48 . 12.36 5.30
+
+@table t28e Ridgewood - New York by the Bergen County R.R.
+@cols 154 50 112 156 120 204 160 184 56 70 700
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Mon,Sat Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri,Sat Mon,Sun Sun
+@start 5.23a 6.04a 6.25a 6.20a 6.43a 6.35a 6.40a 6.53a 7.31a 4.45p 7.11a
+@name 56 The Tuxedo
+@section A E
+0.0 | Suffern | 5.23 6.04 . 6.20 . 6.35 6.40 6.53 7.31 . 7.11
+1.7 | Mahwah | 5.26 6.07 . 6.23 . 6.38 6.43 6.55 7.34 . -
+4.3 | Ramsey | 5.32 6.14 . 6.29 . 6.45 6.49 7.02 7.39 . 7.18
+6.2 | Allendale | 5.35 6.17 . 6.32 . 6.48 6.52 7.05 - . 7.21
+7.6 | Waldwick | 5.38 6.20 6.25 6.35 6.43 - - 7.08 - 4.45 -
+8.7 | Hohokus | 5.41 6.23 6.28 6.38 - 6.55 - 7.11 - - -
+10.1 | Ridgewood | 5.44 6.26 6.31 k6.41 6.51 6.58 - 7.14 7.47 4.50 7.28
+11.4 | Glen Rock (Bergen County) | 5.47 6.29 6.34 6.44 - 7.01 7.02 7.18 - 4.54 7.32
+13.1 | Fair Lawn (Radburn) | 5.50 6.32 6.37 6.48 - s7.03 - 7.21 - 4.57 7.35
+14.4 | Fair Lawn (Broadway) | 5.53 - 6.40 6.51 - s7.05 - 7.24 - - -
+17.1 | Plauderville | 5.57 - 6.45 - - - - 7.29 - - -
+18.4 | Garfield | 6.00 - 6.48 k6.56 - s7.10 - 7.32 - 5.03 7.42
+21.3 | Rutherford-East Rutherford | 6.07 - 6.56 - - - - - - 5.10 -
+29.9 | Jersey City | 6.22 6.58 7.10 7.14 7.20 7.28 7.28 7.50 8.14 5.25 8.00
+30.8 | New York (Chambers Street) | 6.34 7.11 7.26 7.26 7.32 7.43 7.43 8.03 8.27 5.44 8.19

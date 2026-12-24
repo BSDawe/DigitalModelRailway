@@ -1,7 +1,6 @@
-"""The Chambers Street ferry (Erie Railroad), New York - Jersey City, as printed with the New York, Susquehanna & Western's trains (Official Guide, tables dated April 25, 1948):
-connecting ferries drawn as little boats, like the West Shore's (nyc_ferry_build.py; Brendan, 11 Dec 2026). To Jersey City: leaves Chambers Street at the printed time, 10 minutes
-across (Claude); from Jersey City: reaches Chambers Street at the printed time. Only the sailings printed with these trains: the Erie's own tables will add the rest.
-Eastern Daylight Saving time as printed, shown on the Pacific (standard) clock. Course straight, slip approximate (Claude). Run after nysw_build."""
+"""The Chambers Street ferry (Erie Railroad), New York - Pavonia Terminal, Jersey City: the boats printed with the Erie's trains (timetables_erie/ferry.json, both times printed; V503) and with the New York,
+Susquehanna & Western's (the Chambers Street time printed, 10 minutes across: Claude; Eastern Daylight time in its tables). Little boats, like the West Shore's (Brendan, 11 Dec 2026).
+Pacific (standard) clock. Course straight, slip approximate (Claude). Run after nysw_build."""
 import csv, json, math, os, sys
 import ab_table
 from nrwn_graph import fwd, MI
@@ -19,6 +18,7 @@ FROM = [('904', X, 6.39), ('906', X, 7.44), ('908', TF, 8.11), ('910', TF, 8.26)
 sec = lambda h: int(h) * 3600 + round(h % 1 * 100) * 60
 svc = lambda days: 'W_' + ''.join(map(str, ab_table.weekdays(days)))
 def hm(x): return f"{(x // 3600 - 1) % 12 + 1}.{x % 3600 // 60:02d} {'a.m.' if x % 86400 < 43200 else 'p.m.'}"
+EB = json.load(open(os.path.join(HERE, 'timetables_erie', 'ferry.json')))       # tools/erie_lines.py
 NEW = []
 for d, T in ((0, TO), (1, FROM)):
     pts = [SLIP[1], (JC['lon'], JC['lat'])][::1 if d == 0 else -1]; n = math.dist(fwd(*pts[0]), fwd(*pts[1])); r = [[*pts[0], 0.0], [*pts[1], round(n, 1)]]
@@ -30,15 +30,21 @@ for d, T in ((0, TO), (1, FROM)):
         x = by.setdefault(sec(h), [[], '0' * 7]); x[0].append(num); x[1] = ''.join(max(a, b) for a, b in zip(x[1], svc(days)[2:]))
     for x in st:
         if x['gid'] == JC['gid']: x['name'] = 'Pavonia Terminal'
-    trips = []
+    trips = []; S = {}                                         # Pacific seconds at Chambers Street -> [seconds at the other end, days, the trains]: the Erie's sailings (both times printed), then the NYS&W's
+    for dd, w, c, wk, nums in EB:
+        if dd == d: S[w * 60] = [w * 60 + ((c - w) * 60 if d == 0 else -((w - c) % 1440) * 60), wk, ['Erie ' + ', '.join(n if n[0] == 'a' else n for n in nums)], True]
     for t, (nums, wk) in sorted(by.items()):
-        t0, t1 = (t, t + CROSS) if d == 0 else (t - CROSS, t)
-        note = (f"Erie Railroad ferry, {st[0]['name']} - {st[1]['name']}: leaves {hm(t0)}, arrives {hm(t1)} (Eastern Daylight Saving time; the Chambers Street time printed, the other end "
-                f"estimated), with New York, Susquehanna & Western No. {', '.join(nums)}. Shown in Pacific (standard) time, four hours earlier.")
-        t0 -= 14400; t1 -= 14400
-        trips.append(dict(id=f"ERIEF-{d}-{t // 3600:02d}{t % 3600 // 60:02d}-{wk}", num='Erie Ferry', name='Erie Ferry', svc='W_' + wk, dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
+        h = (t - 3600) % 86400                                   # daylight to standard time
+        x = S.setdefault(h, [h + CROSS if d == 0 else h - CROSS, '0' * 7, [], False]); x[1] = ''.join(max(a, b) for a, b in zip(x[1], wk)); x[2].append('New York, Susquehanna & Western No. ' + ', '.join(nums))
+    for w, (c, wk, tr, both) in sorted(S.items()):
+        t0, t1 = (w, c) if d == 0 else (c, w)
+        note = (f"Erie Railroad ferry, {st[0]['name']} - {st[1]['name']}: leaves {hm(t0 % 86400)}, arrives {hm(t1 % 86400)} (Eastern standard time; " + ('both times printed' if both else 'the Chambers Street time printed, the other end estimated')
+                + f"), with {' and '.join(tr)}. Only the boats printed with the trains are shown.")
+        t0 -= 10800; t1 -= 10800
+        if t0 < 0: t0 += 86400; t1 += 86400; wk = wk[1:] + wk[0]
+        trips.append(dict(id=f"ERIEF-{d}-{w // 3600:02d}{w % 3600 // 60:02d}", num='Erie Ferry', name='Erie Ferry', svc='W_' + wk, dir=0, stops=[[0, t0, t0, 1], [1, t1, t1, 1]], vessel='', note=note))
     NEW.append(dict(key=f'erief_{d}', kind='v', label=f"{st[0]['name']} – {st[1]['name']} (Erie ferry)", mainline=True, water=True, livery='erief', owner='erie', route=r, stations=st,
-                    dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips, src="Erie Railroad ferry: the sailings printed with the New York, Susquehanna & Western's trains (Official Guide, April 25, 1948)"))
+                    dirLabels=['to ' + st[-1]['name'], ''], segments=[], trips=trips, src="Erie Railroad ferry: the sailings printed with the Erie's and the New York, Susquehanna & Western's trains (Official Guide, April 25, 1948)"))
     print(f"erief_{d}: {n / MI:.1f} mi, {len(trips)} sailings")
 vd['lines'] = [x for x in vd['lines'] if not x['key'].startswith('erief_')] + NEW
 open(os.path.join(HERE, 'viz_data.json'), 'w').write(json.dumps(vd, separators=(',', ':')))
@@ -50,7 +56,7 @@ if new_cal: app('calendar.txt', [[c, *c[2:], '19480101', '19491231'] for c in ne
 gseen = have('stops.txt')
 for L in NEW:
     st = L['stations']
-    app('routes.txt', [['' + L['key'].upper(), 'ERIE', 'Erie ferry', L['label'], 4, '3D3D3D', 'FFFFFF', L['src'] + '. Course drawn straight (Claude). Times on the Pacific clock.']])
+    app('routes.txt', [['' + L['key'].upper(), 'ERIE', 'Erie ferry', L['label'], 4, '2A7F62', 'FFFFFF', L['src'] + '. Course drawn straight (Claude). Times on the Pacific clock.']])
     new = [[s['gid'], s['name'], f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
     if new: app('stops.txt', new); gseen |= {r[0] for r in new}
     fmt = lambda x: f'{x // 3600:02d}:{x % 3600 // 60:02d}:{x % 60:02d}'

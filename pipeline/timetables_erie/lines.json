@@ -1,0 +1,416 @@
+{
+"_pt": {
+"Jersey City": [
+-74.0305474,
+40.7267382
+],
+"Susquehanna Transfer": [
+-74.041889,
+40.776306
+],
+"Rutherford-East Rutherford": [
+-74.1007,
+40.8283
+],
+"Paterson": [
+-74.1673,
+40.9149
+],
+"Hawthorne": [
+-74.1526,
+40.9427
+],
+"Glen Rock": [
+-74.1335,
+40.9624
+],
+"Ridgewood": [
+-74.1206,
+40.9809
+],
+"Hohokus": [
+-74.1131,
+40.9984
+],
+"Waldwick": [
+-74.1235,
+41.011
+],
+"Allendale": [
+-74.1309,
+41.0309
+],
+"Ramsey": [
+-74.1418,
+41.0573
+],
+"Mahwah": [
+-74.1459,
+41.0942
+],
+"Suffern": [
+-74.1534,
+41.1132
+],
+"Garfield": [
+-74.1055,
+40.8665
+],
+"Plauderville": [
+-74.1103,
+40.8847
+],
+"Fair Lawn (Radburn)": [
+-74.1214,
+40.9396
+],
+"Glen Rock (Bergen County)": [
+-74.1295,
+40.9614
+],
+"Sloatsburg": [
+-74.1915,
+41.156
+],
+"Tuxedo": [
+-74.1842,
+41.1947
+],
+"Goshen": [
+-74.3239,
+41.4017
+],
+"Port Jervis": [
+-74.6947,
+41.3747
+],
+"Binghamton": [
+-75.9128,
+42.1022
+],
+"Elmira": [
+-76.807002,
+42.091417
+],
+"Hornell": [
+-77.6557,
+42.3277
+],
+"Salamanca": [
+-78.715,
+42.16
+],
+"Jamestown": [
+-79.2467,
+42.0976
+],
+"Meadville": [
+-80.151,
+41.6376
+],
+"Youngstown": [
+-80.651438,
+41.102585
+],
+"Akron": [
+-81.5109,
+41.0821
+],
+"Marion": [
+-83.1353,
+40.5898
+],
+"Lima": [
+-84.1015,
+40.7235
+],
+"Chicago (Dearborn Station)": [
+-87.6292,
+41.8717
+],
+"Englewood": [
+-87.6396,
+41.7799
+],
+"Hammond": [
+-87.5135,
+41.6148
+],
+"Cleveland": [
+-81.701,
+41.4915
+],
+"Buffalo (Lehigh Valley Terminal)": [
+-78.8754,
+42.8775
+],
+"Attica": [
+-78.28,
+42.864
+],
+"Bradford": [
+-78.643,
+41.959
+],
+"Watchung Avenue (Montclair)": [
+-74.2069,
+40.8299
+],
+"Upper Montclair": [
+-74.2096,
+40.8421
+],
+"Montclair Heights": [
+-74.2025,
+40.8577
+],
+"Little Falls": [
+-74.235,
+40.8805
+],
+"Mountain View": [
+-74.2681,
+40.914
+],
+"Hackensack (Essex Street)": [
+-74.0515,
+40.8784
+],
+"Hackensack (Anderson Street)": [
+-74.0436,
+40.8944
+],
+"North Hackensack": [
+-74.035,
+40.9107
+],
+"River Edge": [
+-74.0291,
+40.9353
+],
+"Oradell": [
+-74.0298,
+40.9537
+],
+"Emerson": [
+-74.0279,
+40.9753
+],
+"Westwood": [
+-74.0329,
+40.9909
+],
+"Hillsdale": [
+-74.0411,
+41.0024
+],
+"Woodcliff Lake": [
+-74.0408,
+41.0211
+],
+"Park Ridge": [
+-74.036,
+41.0323
+],
+"Montvale": [
+-74.0292,
+41.0409
+],
+"Pearl River": [
+-74.0219,
+41.0588
+],
+"Spring Valley": [
+-74.0438,
+41.1118
+],
+"West Orange": [
+-74.2395,
+40.774
+],
+"Essex Fells": [
+-74.301,
+40.825
+],
+"Nyack": [
+-73.922,
+41.089
+],
+"Wanaque-Midvale": [
+-74.295,
+41.044
+],
+"Englewood, N.J.": [
+-73.9735,
+40.8935
+],
+"Newark": [
+-74.1655,
+40.7585
+]
+},
+"002": {
+"tables": [
+"t02w",
+"t03e",
+"t03k",
+"t27a",
+"t27c",
+"t27e",
+"t29a",
+"t29r",
+"t29c",
+"t29e",
+"t33w",
+"t33e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ NY",
+"nocity": 1
+},
+"028": {
+"tables": [
+"t28w",
+"t28e",
+"t02b",
+"t03b"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ NY",
+"nocity": 1
+},
+"004": {
+"tables": [
+"t04w",
+"t04e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NY PA"
+},
+"008": {
+"tables": [
+"t08w",
+"t08e",
+"t08s"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NY PA OH IN IL"
+},
+"012": {
+"tables": [
+"t12w",
+"t12e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NY PA",
+"nocity": 1
+},
+"013": {
+"tables": [
+"t13e",
+"t13w"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "OH"
+},
+"018": {
+"tables": [
+"t18w",
+"t18e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NY"
+},
+"020": {
+"tables": [
+"t20w",
+"t20e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NY"
+},
+"021": {
+"tables": [
+"t21w",
+"t21e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ",
+"nocity": 1
+},
+"034": {
+"tables": [
+"t34w",
+"t34e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ",
+"nocity": 1
+},
+"035": {
+"tables": [
+"t35w",
+"t35e",
+"t36w",
+"t36e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ",
+"nocity": 1
+},
+"35c": {
+"tables": [
+"t35c",
+"t35d"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ",
+"nocity": 1
+},
+"037": {
+"tables": [
+"t37w",
+"t37e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ NY",
+"nocity": 1
+},
+"055": {
+"tables": [
+"t55w",
+"t55e"
+],
+"drop": [
+"New York (Chambers Street)"
+],
+"states": "NJ NY",
+"nocity": 1
+}
+}

@@ -1,0 +1,35 @@
+# Erie Railroad, Official Guide, May 1948: line 8 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=620 dir=down days="Sun" kind=passenger
+#train col=c1 num=686 dir=down days="daily" kind=passenger
+#train col=c2 num=606 dir=down days="daily" kind=passenger name="The Lake Cities"
+#train col=c3 num=628 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=626 dir=down days="daily" kind=passenger
+#train col=c5 num=624 dir=down days="daily" kind=passenger name="The Washingtonian"
+#train col=c6 num=688 dir=down days="daily" kind=passenger
+#train col=c7 num=629 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=619 dir=up days="Sun" kind=passenger
+#train col=c9 num=605 dir=up days="daily" kind=passenger name="The Lake Cities"
+#train col=c10 num=685 dir=up days="daily" kind=passenger
+#train col=c11 num=623 dir=up days="daily" kind=passenger name="The Washingtonian"
+#train col=c12 num=679 dir=up days="daily" kind=passenger
+#train col=c13 num=687 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Erie Station, Cleveland, Ohio|BO_CLEVELAND_ERIE_STATION_OH",1,E,9.00p,6.00p,4.55p,4.30p,1.00p,7.00a,3.20a,7.03a,9.15a,10.44a,3.34p,9.25p,12.03a,3.23a
+3.3,"55th Street, Cleveland, Ohio|ERIE_55TH_STREET_CLEVELAND_OH",0,E,9.08p,6.08p,,4.37p,1.07p,7.07a,,6.53a,9.06a,,3.25p,9.17p,,
+5.6,"93d Street, Cleveland, Ohio|BO_CLEVELAND_93D_STREET_OH",0,E,9.13p,6.13p,5.07p,4.42p,1.11p,7.13a,,6.47a,9.00a,10.30a,3.18p,9.11p,11.49p,
+10.7,"North Randall, Ohio|ERIE_NORTH_RANDALL_OH",0,E,,,,4.51p,,,,6.39a,,,,,,
+15.8,"Solon, Ohio|ERIE_SOLON_OH",0,E,f9.28p,,,4.59p,1.27p,,,6.31a,,,,,,
+20.4,"Geauga Lake, Ohio|ERIE_GEAUGA_LAKE_OH",0,E,f9.33p,,,5.05p,,,,6.22a,,,,,,
+23.6,"Aurora, Ohio|ERIE_AURORA_OH",0,E,f9.38p,,,5.10p,1.35p,,,6.17a,8.37a,,,,,
+30.0,"Mantua, Ohio|ERIE_MANTUA_OH",0,E,f9.46p,,,5.18p,1.42p,,,6.06a,8.29a,,f2.50p,,,
+34.2,"Jeddoe, Ohio|ERIE_JEDDOE_OH",0,E,,,,f5.24p,,,,f5.57a,,,,,,
+36.7,"Garrettsville-Hiram, Ohio|ERIE_GARRETTSVILLE_HIRAM_OH",1,E,f9.57p,,,5.29p,1.51p,7.50a,,5.52a,8.19a,9.55a,2.40p,8.34p,11.14p,
+40.3,"Mahoning, Ohio|ERIE_MAHONING_OH",0,E,,,,f5.35p,,,,f5.45a,,,,,,
+45.3,"Phalanx, Ohio|ERIE_PHALANX_OH",0,E,,,,5.41p,,,,5.36a,8.08a,,,,,
+49.4,"Leavittsburg, Ohio|ERIE_LEAVITTSBURG_OH",0,E,,,,5.48p,,,,5.28a,,,,,,
+52.6,"Warren, Ohio|ERIE_WARREN_OH",1,E,10.18p,7.05p,6.00p,6.20p,2.12p,8.11a,4.40a,5.22a,7.59a,9.37a,2.22p,8.15p,10.56p,2.18a
+57.7,"Niles, Ohio|ERIE_NILES_OH",1,E,10.27p,7.16p,6.08p,6.35p,2.20p,8.20a,4.50a,5.07a,7.49a,f9.27a,2.11p,8.00p,10.47p,2.09a
+61.9,"Girard, Ohio|ERIE_GIRARD_OH",0,E,f10.34p,,,6.40p,,,,4.58a,,,,,,
+66.5,"Youngstown, Ohio|NYC_YOUNGSTOWN_OHIO",1,E,ar 10.43p / lv 10.46p,7.30p,6.21p,6.50p,2.35p,8.35a,5.05a,4.50a,7.35a,9.16a,1.57p,7.45p,10.34p,1.58a
+74.1,"Hubbard, Ohio|ERIE_HUBBARD_OH",0,E,10.57p,,,,,,,,,,,,,
+80.1,"Sharon, Pa.|ERIE_SHARON_PA",1,E,11.11p,,,,,,,,,,,,,

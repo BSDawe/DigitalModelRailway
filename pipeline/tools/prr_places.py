@@ -6,6 +6,7 @@ import networkx as nx
 SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': tools/rdg_lines.py runs this for the Reading
 if SYS == 'rdg': import rdg_track as prr_track
 elif SYS == 'bo': import bo_track as prr_track                      # tools/bo_lines.py, the Baltimore & Ohio
+elif SYS == 'erie': import erie_track as prr_track                  # tools/erie_lines.py, the Erie
 elif SYS == 'cnj': import cnj_track as prr_track                    # tools/cnj_lines.py, the Central R.R. of New Jersey
 else: import prr_track
 from prr_check import load

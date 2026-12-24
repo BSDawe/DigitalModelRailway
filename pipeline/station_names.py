@@ -33,6 +33,7 @@ NAMED = {
     'NYC_TOLEDO_OHIO': ('Union Station', 'Toledo'), 'ANN_TOLEDO_OH': ('Cherry Street Station', 'Toledo'),   # Brendan, 22 Dec 2026
     'UP_KANSAS_CITY_KS': ('Kansas City, Kansas', 'Kansas City, Kansas'),   # its own row in U.P. Table 6, across the state line from Union Station
     'WAB_DETROIT_MI': ('Fort Street Union Depot', 'Detroit'),   # owned by the C&O and the Wabash, used by the Pennsylvania too (Brendan, 22 Dec 2026)
+    'NYC_NEW_YORK_CENTRAL_STA_OHIO': ('New York Central Station', 'Youngstown'), 'NYC_YOUNGSTOWN_OHIO': ('Commerce Street', 'Youngstown'), 'NYC_MARION_OHIO': ('Union Station', 'Marion'), 'BO_CLEVELAND_ERIE_STATION_OH': ('Erie Station', 'Cleveland'), 'BO_CLEVELAND_93D_STREET_OH': ('East 93rd Street', 'Cleveland'), 'ERIE_55TH_STREET_CLEVELAND_OH': ('East 55th Street', 'Cleveland'),   # the Erie (Brendan, 24 Dec 2026)
     'ERIE_JERSEY_CITY_N_J': ('Pavonia Terminal', 'Pavonia Terminal'),   # the Erie's Jersey City terminal. The Jersey terminals go by their customary names, at every zoom, not "Jersey City" as the timetables print (Brendan, 21 Dec 2026): Pavonia, Exchange Place, Communipaw ...
     # North Shore Line (25 Nov 2026)
     'CNSM_ROOSEVELT': ('Roosevelt Road', 'Chicago'),

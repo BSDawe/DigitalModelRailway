@@ -1,0 +1,82 @@
+# Erie Railroad, Official Guide, May 1948: line 4 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=503 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=507 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=509 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=509 dir=down days="Sun" kind=passenger
+#train col=c4 num=579 dir=down days="Sat" kind=passenger
+#train col=c5 num=513 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=513 dir=down days="Sun" kind=passenger
+#train col=c7 num=517 dir=down days="ex Sun" kind=passenger
+#train col=c8 num=517 dir=down days="Sun" kind=passenger
+#train col=c9 num=523 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c10 num=527 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c11 num=529 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c12 num=533 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c13 num=535 dir=down days="ex Sun" kind=passenger
+#train col=c14 num=535 dir=down days="Sun" kind=passenger
+#train col=c15 num=539 dir=down days="ex Sun" kind=passenger
+#train col=c16 num=539 dir=down days="Sun" kind=passenger
+#train col=c17 num=543 dir=down days="ex Sun" kind=passenger
+#train col=c18 num=543 dir=down days="Sun" kind=passenger
+#train col=c19 num=545 dir=down days="ex Sun" kind=passenger
+#train col=c20 num=547 dir=down days="ex Sun" kind=passenger
+#train col=c21 num=547 dir=down days="Sun" kind=passenger
+#train col=c22 num=500 dir=up days="ex Sun" kind=passenger
+#train col=c23 num=502 dir=up days="ex Sun" kind=passenger
+#train col=c24 num=504 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c25 num=580 dir=up days="Sat" kind=passenger
+#train col=c26 num=580 dir=up days="Sun" kind=passenger
+#train col=c27 num=506 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c28 num=508 dir=up days="ex Sun" kind=passenger
+#train col=c29 num=510 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c30 num=514 dir=up days="ex Sun" kind=passenger
+#train col=c31 num=518 dir=up days="ex Sun" kind=passenger
+#train col=c32 num=522 dir=up days="ex Sun" kind=passenger
+#train col=c33 num=526 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c34 num=530 dir=up days="ex Sun" kind=passenger
+#train col=c35 num=534 dir=up days="ex Sun" kind=passenger
+#train col=c36 num=534 dir=up days="Sun" kind=passenger
+#train col=c37 num=536 dir=up days="ex Sun" kind=passenger
+#train col=c38 num=536 dir=up days="Sun" kind=passenger
+#train col=c39 num=505 dir=down days="Sun" kind=passenger
+#train col=c40 num=550 dir=up days="Sun" kind=passenger
+#train col=c41 num=524 dir=up days="Sun" kind=passenger
+#train col=c42 num=484 dir=up days="Sun" kind=passenger
+#train col=c43 num=552 dir=up days="Sun" kind=passenger
+#train col=c44 num=554 dir=up days="Sun" kind=passenger
+#train col=c45 num=495 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c46 num=511 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c47 num=521 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c48 num=525 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c49 num=541 dir=down days="ex Sun" kind=passenger
+#train col=c50 num=520 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c51 num=528 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c52 num=532 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c53 num=538 dir=up days="ex Sun" kind=passenger
+#train col=c54 num=499 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42,c43,c44,c45,c46,c47,c48,c49,c50,c51,c52,c53,c54
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,6.03a,8.30a,10.30a,10.30a,12.15p,2.25p,2.25p,3.46p,3.46p,4.33p,4.42p,4.55p,5.33p,6.03p,6.03p,7.35p,7.35p,9.35p,9.35p,10.55p,11.50p,11.50p,4.43a,5.36a,6.15a,6.30a,6.30a,6.40a,7.06a,7.20a,7.50a,9.27a,12.32p,2.15p,5.16p,8.42p,8.42p,10.12p,10.12p,7.58a,9.10a,1.27p,3.27p,5.08p,6.32p,9.05a,12.30p,4.17p,4.37p,8.45p,10.32a,4.45p,6.11p,10.37p,1.30p
+6.9,"Arlington, N.J.|ERIE_ARLINGTON_NJ",0,E,6.17a,8.42a,10.42a,10.42a,12.27p,2.38p,2.38p,3.58p,3.58p,,4.55p,5.07p,5.45p,6.16p,6.16p,7.48p,7.48p,9.48p,9.48p,11.08p,12.04a,12.04a,4.32a,5.24a,6.02a,6.17a,6.17a,6.27a,6.53a,,7.38a,9.14a,12.20p,2.04p,5.03p,8.23p,8.23p,9.59p,9.59p,8.10a,8.58a,1.15p,3.15p,4.55p,6.20p,9.17a,12.43p,4.30p,,8.58p,10.20a,4.31p,5.59p,10.24p,1.43p
+7.6,"West Arlington, N.J.|ERIE_WEST_ARLINGTON_NJ",0,E,f6.19a,f8.44a,f10.44a,f10.44a,12.29p,,,,,,,5.09p,5.47p,6.18p,6.18p,7.50p,7.50p,,,11.10p,,,4.30a,5.22a,5.59a,6.14a,6.14a,6.25a,6.50a,,7.36a,f9.12a,12.18p,f2.02p,5.00p,,,,,f8.12a,f8.56a,,,4.52p,f6.18p,,12.45p,,,9.00p,10.18a,4.29p,f5.57p,,1.45p
+8.0,"North Newark, N.J.|ERIE_NORTH_NEWARK_NJ",0,E,6.21a,8.46a,10.46a,10.46a,12.31p,2.41p,2.41p,4.01p,4.01p,4.46p,4.56p,5.11p,5.49p,6.20p,6.20p,7.52p,7.52p,9.52p,9.52p,11.12p,12.08a,12.08a,4.28a,5.20a,5.57a,6.12a,6.12a,6.23a,6.48a,7.07a,7.34a,9.10a,12.16p,2.00p,4.58p,8.18p,8.18p,9.55p,9.55p,8.14a,8.54a,1.12p,3.13p,4.50p,6.16p,9.20a,12.47p,4.33p,,9.02p,10.16a,4.27p,5.55p,10.21p,1.47p
+8.6,"Forest Hill, N.J.|ERIE_FOREST_HILL_NJ",1,E,6.23a,8.48a,10.48a,10.48a,12.33p,2.43p,2.43p,4.03p,4.03p,,5.00p,5.13p,5.51p,6.22p,6.22p,7.54p,7.54p,,,11.14p,12.10a,12.10a,4.26a,5.18a,5.55a,6.10a,6.10a,6.21a,6.46a,,7.32a,9.08a,12.14p,1.58p,4.54p,,,,,8.16a,8.52a,1.10p,3.11p,4.48p,6.14p,,12.49p,,,9.04p,10.14a,4.25p,5.53p,10.19p,1.49p
+9.5,"Belwood Park, N.J.|ERIE_BELWOOD_PARK_NJ",0,E,f6.25a,,f10.50a,f10.50a,12.35p,,,4.05p,4.05p,,,5.15p,5.53p,6.24p,6.24p,7.56p,7.56p,,,11.16p,12.12a,12.12a,4.24a,5.16a,5.53a,6.07a,6.07a,,6.44a,,,,,f1.56p,,,,9.48p,,f8.18a,,,,,f6.12p,,,,4.53p,9.07p,,,,10.17p,1.51p
+10.0,"Orchard Street, N.J.|ERIE_ORCHARD_STREET_NJ",0,E,6.28a,8.51a,10.52a,10.52a,12.37p,2.46p,2.46p,4.07p,4.07p,,5.04p,5.17p,5.55p,6.26p,6.26p,7.58p,7.58p,9.57p,9.57p,11.18p,12.14a,12.14a,4.22a,5.14a,5.51a,6.05a,6.05a,6.18a,6.42a,7.02a,7.29a,9.05a,12.10p,1.54p,4.49p,8.16p,8.16p,9.47p,9.47p,f8.20a,8.49a,1.08p,3.09p,4.45p,6.10p,f9.23a,12.52p,4.37p,,9.09p,10.11a,4.21p,,,1.53p
+10.3,"Bloomfield (Walnut Street), N.J.|ERIE_BLOOMFIELD_WALNUT_STREET_NJ",0,E,6.32a,8.53a,,,12.39p,2.48p,2.48p,4.09p,4.09p,,5.06p,5.19p,5.57p,6.28p,6.28p,8.00p,8.00p,,,11.20p,12.16a,12.16a,4.20a,5.12a,5.49a,6.03a,6.03a,6.16a,6.40a,,7.27a,9.03a,12.08p,1.52p,4.47p,8.14p,8.14p,9.45p,9.45p,8.22a,8.47a,1.06p,3.07p,4.43p,6.08p,f9.25a,12.54p,4.39p,,9.11p,10.09a,4.19p,5.48p,,1.55p
+11.0,"Glen Ridge, N.J.|ERIE_GLEN_RIDGE_NJ",0,E,6.36a,8.56a,,,12.41p,2.50p,2.50p,4.12p,4.12p,,,5.22p,5.59p,6.30p,6.30p,8.02p,8.02p,10.01p,10.01p,11.22p,12.18a,12.18a,4.18a,5.10a,5.47a,6.01a,6.01a,6.14a,6.38a,,7.25a,9.01a,12.06p,1.50p,4.45p,8.12p,8.12p,9.43p,9.43p,8.24a,8.45a,1.04p,3.05p,4.41p,6.06p,f9.27a,12.56p,4.41p,4.57p,9.13p,10.07a,4.17p,5.46p,10.14p,1.57p
+12.0,"Montclair, N.J.|ERIE_MONTCLAIR_NJ",1,E,6.39a,8.59a,10.59a,10.59a,12.44p,2.54p,2.54p,4.15p,4.15p,4.53p,5.10p,5.25p,6.02p,6.33p,6.33p,8.05p,8.05p,10.04p,10.04p,11.25p,12.21a,12.21a,4.16a,5.08a,5.45a,5.59a,5.59a,6.12a,6.35a,,7.23a,8.59a,12.04p,1.48p,4.42p,8.10p,8.10p,9.41p,9.41p,8.26a,8.43a,1.02p,3.03p,4.39p,6.04p,9.30a,12.59p,4.44p,5.01p,9.15p,10.05a,4.14p,5.44p,10.12p,2.00p
+12.9,"Watchung Avenue (Montclair), N.J.|ERIE_WATCHUNG_AVENUE_MONTCLAIR_NJ",0,E,6.41a,9.01a,11.02a,11.02a,12.46p,2.57p,2.57p,4.18p,4.18p,,5.13p,5.28p,6.05p,6.36p,6.36p,8.07p,8.07p,10.06p,10.06p,11.27p,12.23a,12.23a,4.14a,5.06a,5.43a,5.57a,5.57a,6.10a,6.32a,6.57a,7.21a,8.57a,12.02p,1.46p,4.39p,8.08p,8.08p,9.39p,9.39p,8.28a,8.41a,1.00p,3.01p,4.37p,6.02p,f9.32a,1.01p,4.47p,5.05p,9.17p,10.03a,4.12p,5.42p,10.10p,2.03p
+13.8,"Upper Montclair, N.J.|ERIE_UPPER_MONTCLAIR_NJ",1,E,6.45a,9.03a,11.05a,11.05a,12.48p,3.00p,3.00p,4.21p,4.21p,,5.16p,5.31p,6.08p,6.39p,6.39p,8.09p,8.09p,10.09p,10.09p,11.29p,12.26a,12.26a,,5.04a,5.41a,5.55a,5.55a,6.08a,6.29a,,7.19a,8.55a,12.00p,1.44p,4.36p,8.06p,8.06p,9.37p,9.37p,8.30a,8.39a,12.58p,2.59p,4.35p,6.00p,f9.34a,1.03p,4.50p,5.09p,9.19p,10.01a,4.10p,5.40p,10.08p,2.06p
+14.3,"Mountain Avenue, N.J.|ERIE_MOUNTAIN_AVENUE_NJ",0,E,f6.47a,,f11.07a,f11.07a,12.51p,3.02p,3.02p,4.23p,4.23p,,5.18p,5.33p,6.10p,6.41p,6.41p,8.11p,8.11p,,,11.31p,12.28a,12.28a,4.11a,5.02a,5.39a,5.53a,5.53a,6.06a,6.27a,,7.17a,8.53a,11.58a,1.42p,4.33p,,,,,8.32a,8.37a,12.56p,2.57p,4.33p,5.58p,,,4.52p,5.11p,9.22p,9.59a,4.08p,,,
+14.9,"Montclair Heights, N.J.|ERIE_MONTCLAIR_HEIGHTS_NJ",0,E,6.49a,f9.06a,f11.09a,f11.09a,12.53p,3.04p,3.04p,4.25p,4.25p,,5.20p,5.35p,6.12p,6.43p,6.43p,8.13p,8.13p,,,11.33p,12.30a,12.30a,,5.00a,5.37a,5.51a,5.51a,6.04a,6.25a,,7.15a,f8.51a,11.56a,1.40p,4.31p,,,9.34p,9.34p,f8.34a,f8.35a,12.54p,2.55p,4.31p,5.56p,f9.37a,,4.54p,5.13p,9.24p,9.57a,4.06p,5.37p,10.06p,
+16.5,"Great Notch, N.J.|ERIE_GREAT_NOTCH_NJ",1,E,6.54a,9.10a,11.11a,11.11a,12.56p,3.08p,3.08p,4.30p,4.30p,5.05p,5.25p,5.40p,6.16p,6.47p,6.47p,8.18p,8.18p,10.17p,10.17p,11.37p,12.34a,12.34a,4.07a,4.58a,5.33a,5.47a,5.47a,6.00a,6.21a,6.50a,7.11a,8.46a,11.52a,1.35p,4.26p,8.02p,8.02p,9.32p,9.32p,f8.38a,8.30a,12.50p,2.51p,4.26p,5.52p,9.41a,1.08p,4.58p,5.18p,9.28p,9.53a,4.02p,5.33p,10.03p,
+18.7,"Little Falls, N.J.|ERIE_LITTLE_FALLS_NJ",1,E,7.11a,9.15a,11.16a,11.16a,1.00p,3.12p,3.12p,4.35p,4.35p,5.10p,5.30p,5.45p,6.21p,6.52p,6.52p,8.23p,8.23p,10.22p,10.22p,11.42p,12.39a,12.39a,4.03a,4.54a,5.29a,5.42a,5.42a,5.56a,6.16a,6.44a,7.06a,8.41a,11.47a,1.30p,4.21p,7.57p,7.57p,9.28p,9.28p,8.43a,8.25a,12.45p,2.47p,4.21p,5.47p,,,,,,,,,,
+19.2,"Singac, N.J.|ERIE_SINGAC_NJ",0,E,,f9.17a,,,1.02p,,,f4.37p,f4.37p,5.12p,,5.47p,6.23p,,,8.25p,8.25p,,,,,,4.01a,4.52a,5.27a,5.40a,5.40a,5.54a,6.14a,,7.04a,,,,,,,,,f8.45a,f8.23a,12.42p,f2.44p,,f5.45p,,,,,,,,,,
+21.6,"Mountain View, N.J.|ERIE_MOUNTAIN_VIEW_NJ",1,E,7.15a,9.21a,11.21a,11.21a,1.05p,3.17p,3.17p,4.40p,4.40p,5.16p,5.34p,5.51p,6.26p,6.56p,6.56p,8.28p,8.28p,10.26p,10.26p,11.46p,12.43a,12.43a,3.58a,4.49a,5.24a,5.37a,5.37a,5.50a,6.10a,6.38a,7.00a,8.36a,11.43a,1.25p,4.15p,7.53p,7.53p,9.24p,9.24p,8.48a,8.20a,12.39p,2.42p,4.15p,5.42p,,,,,,,,,,
+22.5,"Wayne, N.J.|ERIE_WAYNE_NJ",0,E,7.18a,9.24a,11.24a,11.24a,1.08p,3.20p,3.20p,4.43p,4.43p,5.19p,5.37p,5.54p,6.29p,6.59p,6.59p,8.31p,8.31p,10.29p,10.29p,11.48p,12.46a,12.46a,3.55a,4.46a,5.21a,5.34a,5.34a,5.47a,6.07a,6.35a,6.56a,8.33a,11.40a,f1.22p,4.12p,7.49p,7.49p,9.23p,9.23p,8.51a,8.17a,12.36p,2.39p,4.12p,5.39p,,,,,,,,,,
+24.0,"Pequannock, N.J.|ERIE_PEQUANNOCK_NJ",0,E,7.21a,9.27a,11.27a,11.27a,1.11p,3.23p,3.23p,4.46p,4.46p,5.22p,5.40p,5.57p,6.32p,7.02p,7.02p,8.34p,8.34p,10.32p,10.32p,11.51p,12.49a,12.49a,3.52a,4.43a,5.18a,5.31a,5.31a,5.44a,6.04a,6.32a,6.53a,8.30a,11.37a,1.20p,4.09p,7.46p,7.46p,9.21p,9.21p,8.54a,8.14a,12.33p,2.36p,4.09p,5.36p,,,,,,,,,,
+25.6,"Pompton Plains, N.J.|ERIE_POMPTON_PLAINS_NJ",0,E,7.24a,9.30a,11.30a,11.30a,1.15p,3.26p,3.26p,4.49p,4.49p,5.26p,5.43p,6.00p,6.35p,7.05p,7.05p,8.37p,8.37p,10.35p,10.35p,11.54p,12.52a,12.52a,3.49a,4.40a,5.15a,5.28a,5.28a,5.41a,6.01a,6.29a,6.50a,8.27a,11.34a,1.17p,4.06p,f7.44p,f7.44p,9.19p,9.19p,8.57a,8.11a,12.30p,2.33p,4.06p,5.33p,,,,,,,,,,
+27.0,"Riverdale, N.J.|ERIE_RIVERDALE_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.46a,,,,,,,,,,,,,,,,,,,,,,,,
+27.7,"Pompton, N.J.|ERIE_POMPTON_NJ",1,E,7.29a,9.34a,11.36a,11.36a,1.19p,3.31p,3.31p,4.53p,4.53p,5.30p,5.47p,6.04p,6.39p,7.09p,7.09p,8.41p,8.41p,10.38p,10.38p,11.57p,12.56a,12.56a,3.46a,4.36a,5.12a,5.24a,5.24a,5.37a,5.57a,6.25a,6.44a,8.22a,11.27a,1.12p,4.02p,7.41p,7.41p,9.16p,9.16p,9.01a,8.07a,12.26p,2.29p,4.02p,5.29p,,,,,,,,,,
+29.9,"Haskell, N.J.|ERIE_HASKELL_NJ",0,E,7.34a,,11.41a,11.41a,1.23p,3.35p,3.35p,4.57p,4.57p,5.35p,5.51p,6.08p,6.43p,7.13p,7.13p,8.46p,8.46p,10.43p,10.43p,12.01a,1.00a,1.00a,,4.31a,5.08a,5.19a,5.19a,5.33a,5.53a,6.21a,6.40a,8.18a,11.23a,f1.08p,3.58p,7.38p,7.38p,9.13p,9.13p,9.05a,8.03a,12.23p,2.25p,3.58p,5.24p,,,,,,,,,,
+31.4,"Wanaque-Midvale, N.J.|ERIE_WANAQUE_MIDVALE_NJ",1,E,7.37a,9.40a,11.45a,11.45a,1.27p,3.39p,3.39p,5.00p,5.00p,5.38p,5.55p,6.11p,6.47p,7.16p,7.16p,8.49p,8.49p,10.46p,10.46p,12.04a,1.03a,1.03a,3.40a,4.28a,5.05a,5.16a,5.16a,5.30a,5.50a,6.18a,6.37a,8.15a,11.20a,1.06p,3.55p,7.35p,7.35p,9.10p,9.10p,9.09a,8.00a,12.20p,2.22p,3.55p,5.21p,,,,,,,,,,

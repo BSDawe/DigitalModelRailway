@@ -5234,3 +5234,21 @@ header. About 90 tables; some 30 had something to correct, most of it in the pag
   Track: Brendan's Mississippi Rails files (tools/ble_import.py); the Nickel Plate's file is kept whole for its own trains.
 - The Detroit, Toledo & Ironton, Springfield - Washington C. H. - Waverly - Jackson, Ohio: Nos. 1 and 2, daily except Sunday (the Guide's table is dated 1 August 1942). In the Pennsylvania family's red, with the Lehigh Valley
   and the Wabash (Brendan). Track: tools/dti_import.py. Its Springfield station stands at the end of the track on file, about a mile from the Pennsylvania's (approximate).
+
+## Version 503
+
+24 December 2026. The Erie Railroad (Brendan's Guide pages 435 - 445 and his Mississippi Rails file).
+
+- 309 trains on 12 lines: New York (Pavonia Terminal) - Port Jervis - Binghamton - Hornell - Salamanca - Youngstown - Akron - Marion - Chicago; Hornell - Buffalo; Buffalo - Jamestown; Cleveland - Youngstown - Sharon; Salamanca -
+  Bradford; the suburban trains to Suffern by Paterson and by the Bergen County line, the Newark branch, the Greenwood Lake line (Wanaque-Midvale, Essex Fells, West Orange), the Northern Railroad of New Jersey (Nyack)
+  and the New Jersey & New York (Spring Valley; its own name, as the Guide gives it its own heading). Tables 2 - 37 and 55; Tables printed "freight service only" are left out.
+- Monday July 5 is a holiday in these tables (Independence Day observed; Table 37 names the date): the trains that will not run on holidays do not, the holiday trains do.
+- Stations (Brendan): its own Cleveland station, Youngstown in Commerce Street shared with the Pittsburgh & Lake Erie, a tenant in the Lehigh Valley's Buffalo terminal, Marion Union Station, Akron Union Depot, Dearborn Station.
+- The P. & L. E. trains reach Commerce Street over the Erie; those that meet the N.Y.C.'s Ashtabula trains stop at the New York Central station instead, as Table 172 prints it, and run through (Nos. 5 / 282, 7 / 272, 33 / 284,
+  279 / 38, 251 / 10, 283 / 34). The Cleveland - Pittsburgh trains run through by both railways, and the Washingtonian by the Erie and the B. & O.
+- The Chambers Street ferry: the boats printed with the Erie's trains, both times printed, with those of the N.Y.S. & W. on the same clock.
+- The Newark branch trains that connect at Paterson (Nos. 307, 311, 313, 317, 321; 300, 302, 304, 308) end or start there: beyond, the table repeats the main-line trains (157, 235, 161, 127, 139; 150, 104, 108, 158).
+- Printed errors: No. 6's column (page 437) is one line too low from Mansfield to Marion: moved up a line, it matches No. 5. No. 689 at Spring Valley (3.30, one minute after Nanuet): 3.39, estimated. The Essex Fells train that
+  meets No. 523: Verona 5.15 for 5.12, estimated.
+- Dashed, no track on file: Griffith - Hammond - State Line, and the Chicago & Western Indiana from there to 81st Street; Buffalo, the last mile of the Jamestown line. Corning by the old line through the town (the bypass is of 1952).
+- Files: tools/erie_gen (tables as printed; gen.py), tools/erie_lines.py, erie_track.py, erie_build.py, timetables_erie/, traces/erie/.

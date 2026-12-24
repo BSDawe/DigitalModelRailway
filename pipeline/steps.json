@@ -1738,7 +1738,8 @@
         "nysw_build"
       ],
       "inputs": [
-        "tools/nysw_gen.py"
+        "tools/nysw_gen.py",
+        "timetables_erie/ferry.json"
       ],
       "input_globs": []
     },
@@ -1913,6 +1914,30 @@
       ],
       "input_globs": [
         "timetables_bo/bo_*.csv"
+      ]
+    },
+    {
+      "name": "erie_build",
+      "script": "erie_build.py",
+      "needs": [
+        "bo_build",
+        "nyc_build",
+        "prr_build",
+        "lv_build",
+        "wab_build",
+        "nysw_build"
+      ],
+      "inputs": [
+        "timetables_erie/specs.json",
+        "traces/erie/erie.geojson",
+        "traces/erie/erie_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "erie_track.py"
+      ],
+      "input_globs": [
+        "timetables_erie/erie_*.csv"
       ]
     },
     {

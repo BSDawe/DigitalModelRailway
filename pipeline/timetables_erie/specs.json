@@ -1,0 +1,2166 @@
+{
+"lines": [
+{
+"key": "erie_001",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"Chicago (Dearborn Station)"
+],
+"src": [
+"002",
+"004",
+"008"
+],
+"n": 141
+},
+{
+"key": "erie_002",
+"road": "erie",
+"ends": [
+"Chicago (Dearborn Station)",
+"Pavonia Terminal"
+],
+"src": [
+"004",
+"008",
+"028"
+],
+"n": 30
+},
+{
+"key": "erie_003",
+"road": "erie",
+"ends": [
+"Buffalo",
+"Pavonia Terminal"
+],
+"src": [
+"004",
+"018",
+"028"
+],
+"n": 5
+},
+{
+"key": "erie_004",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"Wanaque-Midvale"
+],
+"src": [
+"035"
+],
+"n": 55
+},
+{
+"key": "erie_005",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"Nyack"
+],
+"src": [
+"037"
+],
+"n": 8
+},
+{
+"key": "erie_006",
+"road": "njny",
+"ends": [
+"Pavonia Terminal",
+"Spring Valley"
+],
+"src": [
+"055"
+],
+"n": 15
+},
+{
+"key": "erie_007",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"Waldwick"
+],
+"src": [
+"021"
+],
+"n": 12
+},
+{
+"key": "erie_008",
+"road": "erie",
+"ends": [
+"Erie Station, Cleveland",
+"Sharon"
+],
+"src": [
+"008",
+"013"
+],
+"n": 14
+},
+{
+"key": "erie_009",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"Essex Fells"
+],
+"src": [
+"35c"
+],
+"n": 11
+},
+{
+"key": "erie_010",
+"road": "erie",
+"ends": [
+"Buffalo",
+"Jamestown"
+],
+"src": [
+"020"
+],
+"n": 2
+},
+{
+"key": "erie_011",
+"road": "erie",
+"ends": [
+"Pavonia Terminal",
+"West Orange"
+],
+"src": [
+"034"
+],
+"n": 14
+},
+{
+"key": "erie_012",
+"road": "erie",
+"ends": [
+"Salamanca",
+"Bradford"
+],
+"src": [
+"012"
+],
+"n": 2
+}
+],
+"stations": {
+"ERIE_JERSEY_CITY_N_J": {
+"name": "Pavonia Terminal, N.J.",
+"p": [
+-74.030547,
+40.726738
+]
+},
+"ERIE_RUTHERFORD_EAST_RUTHERFORD_NJ": {
+"name": "Rutherford-East Rutherford, N.J.",
+"p": [
+-74.100646,
+40.828392
+]
+},
+"ERIE_PASSAIC_NJ": {
+"name": "Passaic, N.J.",
+"p": [
+-74.128118,
+40.863191
+]
+},
+"ERIE_PATERSON_NJ": {
+"name": "Paterson, N.J.",
+"p": [
+-74.167369,
+40.914989
+]
+},
+"ERIE_RIDGEWOOD_NJ": {
+"name": "Ridgewood, N.J.",
+"p": [
+-74.120383,
+40.981244
+]
+},
+"ERIE_HO_HO_KUS_NJ": {
+"name": "Ho-Ho-Kus, N.J.",
+"p": [
+-74.113869,
+40.998086
+]
+},
+"ERIE_WALDWICK_NJ": {
+"name": "Waldwick, N.J.",
+"p": [
+-74.12325,
+41.011553
+]
+},
+"ERIE_ALLENDALE_NJ": {
+"name": "Allendale, N.J.",
+"p": [
+-74.130893,
+41.030799
+]
+},
+"ERIE_RAMSEY_NJ": {
+"name": "Ramsey, N.J.",
+"p": [
+-74.142317,
+41.057528
+]
+},
+"ERIE_MAHWAH_NJ": {
+"name": "Mahwah, N.J.",
+"p": [
+-74.146584,
+41.093974
+]
+},
+"ERIE_SUFFERN_NY": {
+"name": "Suffern, N.Y.",
+"p": [
+-74.15331,
+41.113194
+]
+},
+"ERIE_HILLBURN_NY": {
+"name": "Hillburn, N.Y.",
+"p": [
+-74.160448,
+41.121951
+]
+},
+"ERIE_RAMAPO_NY": {
+"name": "Ramapo, N.Y.",
+"p": [
+-74.166582,
+41.137853
+]
+},
+"ERIE_SLOATSBURG_NY": {
+"name": "Sloatsburg, N.Y.",
+"p": [
+-74.191189,
+41.155647
+]
+},
+"ERIE_TUXEDO_NY": {
+"name": "Tuxedo, N.Y.",
+"p": [
+-74.184372,
+41.194362
+]
+},
+"ERIE_SOUTHFIELDS_NY": {
+"name": "Southfields, N.Y.",
+"p": [
+-74.173043,
+41.245786
+]
+},
+"ERIE_ARDEN_NY": {
+"name": "Arden, N.Y.",
+"p": [
+-74.150015,
+41.275775
+]
+},
+"ERIE_HARRIMAN_NY": {
+"name": "Harriman, N.Y.",
+"p": [
+-74.145042,
+41.309225
+]
+},
+"ERIE_MONROE_NY": {
+"name": "Monroe, N.Y.",
+"p": [
+-74.185495,
+41.327692
+]
+},
+"ERIE_OXFORD_NY": {
+"name": "Oxford, N.Y.",
+"p": [
+-74.216748,
+41.351611
+]
+},
+"ERIE_CHESTER_NY": {
+"name": "Chester, N.Y.",
+"p": [
+-74.269713,
+41.362686
+]
+},
+"ERIE_GOSHEN_NY": {
+"name": "Goshen, N.Y.",
+"p": [
+-74.324599,
+41.401519
+]
+},
+"ERIE_NEW_HAMPTON_NY": {
+"name": "New Hampton, N.Y.",
+"p": [
+-74.393473,
+41.411335
+]
+},
+"ERIE_MIDDLETOWN_NY": {
+"name": "Middletown, N.Y.",
+"p": [
+-74.419828,
+41.447292
+]
+},
+"ERIE_HOWELLS_NY": {
+"name": "Howells, N.Y.",
+"p": [
+-74.465791,
+41.484831
+]
+},
+"ERIE_OTISVILLE_NY": {
+"name": "Otisville, N.Y.",
+"p": [
+-74.544356,
+41.474746
+]
+},
+"ERIE_GRAHAM_NY": {
+"name": "Graham, N.Y.",
+"p": [
+-74.598338,
+41.42333
+]
+},
+"ERIE_PORT_JERVIS_NY": {
+"name": "Port Jervis, N.Y.",
+"p": [
+-74.694892,
+41.374918
+]
+},
+"ERIE_SPARROWBUSH_NY": {
+"name": "Sparrowbush, N.Y.",
+"p": [
+-74.73066,
+41.399348
+]
+},
+"ERIE_MILL_RIFT_PA": {
+"name": "Mill Rift, Pa.",
+"p": [
+-74.740582,
+41.413262
+]
+},
+"ERIE_POND_EDDY_PA": {
+"name": "Pond Eddy, Pa.",
+"p": [
+-74.827788,
+41.429939
+]
+},
+"ERIE_PARKERS_GLEN_PA": {
+"name": "Parker's Glen, Pa.",
+"p": [
+-74.892953,
+41.437697
+]
+},
+"ERIE_SHOHOLA_PA": {
+"name": "Shohola, Pa.",
+"p": [
+-74.920895,
+41.476182
+]
+},
+"ERIE_LACKAWAXEN_PA": {
+"name": "Lackawaxen, Pa.",
+"p": [
+-74.988724,
+41.484596
+]
+},
+"ERIE_WESTCOLANG_PARK_PA": {
+"name": "Westcolang Park, Pa.",
+"p": [
+-75.006636,
+41.515337
+]
+},
+"ERIE_TUSTEN_NY": {
+"name": "Tusten, N.Y.",
+"p": [
+-75.035737,
+41.568448
+]
+},
+"ERIE_NARROWSBURG_NY": {
+"name": "Narrowsburg, N.Y.",
+"p": [
+-75.059784,
+41.607498
+]
+},
+"ERIE_SKINNERS_NY": {
+"name": "Skinners, N.Y.",
+"p": [
+-75.056915,
+41.674672
+]
+},
+"ERIE_COCHECTON_NY": {
+"name": "Cochecton, N.Y.",
+"p": [
+-75.062913,
+41.709699
+]
+},
+"ERIE_CALLICOON_NY": {
+"name": "Callicoon, N.Y.",
+"p": [
+-75.063442,
+41.768689
+]
+},
+"ERIE_HANKINS_NY": {
+"name": "Hankins, N.Y.",
+"p": [
+-75.089659,
+41.813869
+]
+},
+"ERIE_LONG_EDDY_NY": {
+"name": "Long Eddy, N.Y.",
+"p": [
+-75.137505,
+41.852183
+]
+},
+"ERIE_LORDVILLE_NY": {
+"name": "Lordville, N.Y.",
+"p": [
+-75.218056,
+41.866524
+]
+},
+"ERIE_HANCOCK_NY": {
+"name": "Hancock, N.Y.",
+"p": [
+-75.288082,
+41.954285
+]
+},
+"ERIE_HALES_EDDY_NY": {
+"name": "Hale's Eddy, N.Y.",
+"p": [
+-75.386953,
+42.005098
+]
+},
+"ERIE_DEPOSIT_NY": {
+"name": "Deposit, N.Y.",
+"p": [
+-75.433215,
+42.056696
+]
+},
+"ERIE_GULF_SUMMIT_NY": {
+"name": "Gulf Summit, N.Y.",
+"p": [
+-75.533029,
+42.016072
+]
+},
+"ERIE_SUSQUEHANNA_PA": {
+"name": "Susquehanna, Pa.",
+"p": [
+-75.612666,
+41.943672
+]
+},
+"ERIE_GREAT_BEND_PA": {
+"name": "Great Bend, Pa.",
+"p": [
+-75.746364,
+41.972025
+]
+},
+"ERIE_BINGHAMTON_NY": {
+"name": "Binghamton, N.Y.",
+"p": [
+-75.912628,
+42.104052
+]
+},
+"ERIE_JOHNSON_CITY_NY": {
+"name": "Johnson City, N.Y.",
+"p": [
+-75.959839,
+42.116865
+]
+},
+"ERIE_ENDICOTT_NY": {
+"name": "Endicott, N.Y.",
+"p": [
+-76.0659,
+42.098767
+]
+},
+"ERIE_OWEGO_NY": {
+"name": "Owego, N.Y.",
+"p": [
+-76.266263,
+42.107335
+]
+},
+"ERIE_TIOGA_CENTRE_NY": {
+"name": "Tioga Centre, N.Y.",
+"p": [
+-76.345273,
+42.05627
+]
+},
+"ERIE_SMITHBORO_NY": {
+"name": "Smithboro, N.Y.",
+"p": [
+-76.402432,
+42.032441
+]
+},
+"ERIE_BARTON_NY": {
+"name": "Barton, N.Y.",
+"p": [
+-76.449095,
+42.042499
+]
+},
+"ERIE_WAVERLY_NY": {
+"name": "Waverly, N.Y.",
+"p": [
+-76.540414,
+42.000602
+]
+},
+"ERIE_CHEMUNG_NY": {
+"name": "Chemung, N.Y.",
+"p": [
+-76.62199,
+42.00355
+]
+},
+"PRR_ELMIRA_NY": {
+"name": "Elmira, N.Y.",
+"p": [
+-76.807002,
+42.091417
+]
+},
+"ERIE_HORSEHEADS_NY": {
+"name": "Horseheads, N.Y.",
+"p": [
+-76.834204,
+42.155189
+]
+},
+"ERIE_BIG_FLATS_NY": {
+"name": "Big Flats, N.Y.",
+"p": [
+-76.930455,
+42.138329
+]
+},
+"ERIE_CORNING_NY": {
+"name": "Corning, N.Y.",
+"p": [
+-77.054779,
+42.142699
+]
+},
+"ERIE_PAINTED_POST_NY": {
+"name": "Painted Post, N.Y.",
+"p": [
+-77.086015,
+42.154965
+]
+},
+"ERIE_ADDISON_NY": {
+"name": "Addison, N.Y.",
+"p": [
+-77.23847,
+42.107579
+]
+},
+"ERIE_RATHBONE_NY": {
+"name": "Rathbone, N.Y.",
+"p": [
+-77.319323,
+42.134318
+]
+},
+"ERIE_CAMERON_MILLS_NY": {
+"name": "Cameron Mills, N.Y.",
+"p": [
+-77.367967,
+42.18062
+]
+},
+"ERIE_CAMERON_NY": {
+"name": "Cameron, N.Y.",
+"p": [
+-77.409395,
+42.199161
+]
+},
+"ERIE_CANISTEO_NY": {
+"name": "Canisteo, N.Y.",
+"p": [
+-77.604746,
+42.280787
+]
+},
+"ERIE_HORNELL_NY": {
+"name": "Hornell, N.Y.",
+"p": [
+-77.662157,
+42.324199
+]
+},
+"ERIE_ALFRED_NY": {
+"name": "Alfred, N.Y.",
+"p": [
+-77.76025,
+42.264656
+]
+},
+"ERIE_ANDOVER_NY": {
+"name": "Andover, N.Y.",
+"p": [
+-77.803025,
+42.155807
+]
+},
+"ERIE_WELLSVILLE_NY": {
+"name": "Wellsville, N.Y.",
+"p": [
+-77.951867,
+42.126736
+]
+},
+"ERIE_BELMONT_NY": {
+"name": "Belmont, N.Y.",
+"p": [
+-78.034186,
+42.22572
+]
+},
+"ERIE_FRIENDSHIP_NY": {
+"name": "Friendship, N.Y.",
+"p": [
+-78.135451,
+42.209182
+]
+},
+"ERIE_CUBA_NY": {
+"name": "Cuba, N.Y.",
+"p": [
+-78.286538,
+42.215039
+]
+},
+"ERIE_OLEAN_NY": {
+"name": "Olean, N.Y.",
+"p": [
+-78.437154,
+42.095288
+]
+},
+"ERIE_ALLEGANY_NY": {
+"name": "Allegany, N.Y.",
+"p": [
+-78.496257,
+42.090267
+]
+},
+"ERIE_SALAMANCA_NY": {
+"name": "Salamanca, N.Y.",
+"p": [
+-78.715113,
+42.160078
+]
+},
+"ERIE_RANDOLPH_NY": {
+"name": "Randolph, N.Y.",
+"p": [
+-78.985014,
+42.16106
+]
+},
+"ERIE_FALCONER_NY": {
+"name": "Falconer, N.Y.",
+"p": [
+-79.195095,
+42.113892
+]
+},
+"ERIE_JAMESTOWN_NY": {
+"name": "Jamestown, N.Y.",
+"p": [
+-79.24664,
+42.094329
+]
+},
+"ERIE_CORRY_PA": {
+"name": "Corry, Pa.",
+"p": [
+-79.647502,
+41.918963
+]
+},
+"ERIE_UNION_CITY_PA": {
+"name": "Union City, Pa.",
+"p": [
+-79.854367,
+41.896024
+]
+},
+"ERIE_CAMBRIDGE_SPRINGS_PA": {
+"name": "Cambridge Springs, Pa.",
+"p": [
+-80.061795,
+41.803321
+]
+},
+"ERIE_SAEGERTOWN_PA": {
+"name": "Saegertown, Pa.",
+"p": [
+-80.144159,
+41.719338
+]
+},
+"ERIE_MEADVILLE_PA": {
+"name": "Meadville, Pa.",
+"p": [
+-80.157675,
+41.637918
+]
+},
+"ERIE_AMASA_PA": {
+"name": "Amasa, Pa.",
+"p": [
+-80.370311,
+41.436275
+]
+},
+"ERIE_GREENVILLE_PA": {
+"name": "Greenville, Pa.",
+"p": [
+-80.385354,
+41.401042
+]
+},
+"ERIE_SHENANGO_PA": {
+"name": "Shenango, Pa.",
+"p": [
+-80.39866,
+41.372697
+]
+},
+"ERIE_TRANSFER_PA": {
+"name": "Transfer, Pa.",
+"p": [
+-80.433261,
+41.32676
+]
+},
+"ERIE_SHARPSVILLE_PA": {
+"name": "Sharpsville, Pa.",
+"p": [
+-80.495035,
+41.260536
+]
+},
+"ERIE_SHARON_PA": {
+"name": "Sharon, Pa.",
+"p": [
+-80.517413,
+41.219774
+]
+},
+"ERIE_HUBBARD_OH": {
+"name": "Hubbard, Ohio",
+"p": [
+-80.579168,
+41.165593
+]
+},
+"NYC_YOUNGSTOWN_OHIO": {
+"name": "Youngstown, Ohio",
+"p": [
+-80.651438,
+41.102585
+]
+},
+"ERIE_GIRARD_OH": {
+"name": "Girard, Ohio",
+"p": [
+-80.70467,
+41.153664
+]
+},
+"ERIE_NILES_OH": {
+"name": "Niles, Ohio",
+"p": [
+-80.75879,
+41.181584
+]
+},
+"ERIE_WARREN_OH": {
+"name": "Warren, Ohio",
+"p": [
+-80.821808,
+41.233813
+]
+},
+"ERIE_LEAVITTSBURG_OH": {
+"name": "Leavittsburg, Ohio",
+"p": [
+-80.8837,
+41.237993
+]
+},
+"ERIE_BRACEVILLE_OH": {
+"name": "Braceville, Ohio",
+"p": [
+-80.961194,
+41.228876
+]
+},
+"ERIE_RAVENNA_OH": {
+"name": "Ravenna, Ohio",
+"p": [
+-81.253371,
+41.16402
+]
+},
+"ERIE_KENT_OH": {
+"name": "Kent, Ohio",
+"p": [
+-81.359822,
+41.151986
+]
+},
+"PRR_AKRON_OH": {
+"name": "Akron, Ohio",
+"p": [
+-81.511092,
+41.082057
+]
+},
+"ERIE_BARBERTON_OH": {
+"name": "Barberton, Ohio",
+"p": [
+-81.610638,
+41.020286
+]
+},
+"ERIE_WADSWORTH_OH": {
+"name": "Wadsworth, Ohio",
+"p": [
+-81.728965,
+41.017486
+]
+},
+"ERIE_RITTMAN_OH": {
+"name": "Rittman, Ohio",
+"p": [
+-81.778965,
+40.970298
+]
+},
+"ERIE_STERLING_OH": {
+"name": "Sterling, Ohio",
+"p": [
+-81.843278,
+40.968369
+]
+},
+"ERIE_CRESTON_OH": {
+"name": "Creston, Ohio",
+"p": [
+-81.893279,
+40.982639
+]
+},
+"ERIE_ASHLAND_OH": {
+"name": "Ashland, Ohio",
+"p": [
+-82.317258,
+40.873646
+]
+},
+"ERIE_MANSFIELD_OH": {
+"name": "Mansfield, Ohio",
+"p": [
+-82.510938,
+40.770016
+]
+},
+"ERIE_GALION_OH": {
+"name": "Galion, Ohio",
+"p": [
+-82.786369,
+40.728336
+]
+},
+"ERIE_MARTEL_OH": {
+"name": "Martel, Ohio",
+"p": [
+-82.901584,
+40.673986
+]
+},
+"NYC_MARION_OHIO": {
+"name": "Marion, Ohio",
+"p": [
+-83.135327,
+40.589948
+]
+},
+"ERIE_KENTON_OH": {
+"name": "Kenton, Ohio",
+"p": [
+-83.605793,
+40.635983
+]
+},
+"ERIE_LIMA_OH": {
+"name": "Lima, Ohio",
+"p": [
+-84.101236,
+40.723987
+]
+},
+"ERIE_SPENCERVILLE_OH": {
+"name": "Spencerville, Ohio",
+"p": [
+-84.343995,
+40.714457
+]
+},
+"ERIE_OHIO_CITY_OH": {
+"name": "Ohio City, Ohio",
+"p": [
+-84.609465,
+40.768802
+]
+},
+"ERIE_DECATUR_IN": {
+"name": "Decatur, Ind.",
+"p": [
+-84.915483,
+40.825047
+]
+},
+"ERIE_KINGSLAND_IN": {
+"name": "Kingsland, Ind.",
+"p": [
+-85.169483,
+40.830999
+]
+},
+"ERIE_HUNTINGTON_IN": {
+"name": "Huntington, Ind.",
+"p": [
+-85.481842,
+40.880074
+]
+},
+"ERIE_BOLIVAR_IN": {
+"name": "Bolivar, Ind.",
+"p": [
+-85.781327,
+40.962679
+]
+},
+"ERIE_AKRON_IN": {
+"name": "Akron, Ind.",
+"p": [
+-86.018514,
+41.033349
+]
+},
+"ERIE_ROCHESTER_IN": {
+"name": "Rochester, Ind.",
+"p": [
+-86.211914,
+41.072561
+]
+},
+"ERIE_NORTH_JUDSON_IN": {
+"name": "North Judson, Ind.",
+"p": [
+-86.768426,
+41.219098
+]
+},
+"ERIE_WILDERS_IN": {
+"name": "Wilders, Ind.",
+"p": [
+-86.887136,
+41.264158
+]
+},
+"ERIE_CROWN_POINT_IN": {
+"name": "Crown Point, Ind.",
+"p": [
+-87.350578,
+41.42495
+]
+},
+"ERIE_GRIFFITH_IN": {
+"name": "Griffith, Ind.",
+"p": [
+-87.423841,
+41.515138
+]
+},
+"ERIE_HAMMOND_IN": {
+"name": "Hammond, Ind.",
+"p": [
+-87.5135,
+41.6148
+]
+},
+"WAB_ENGLEWOOD_63D_ST_IL": {
+"name": "Englewood, Ill.",
+"p": [
+-87.639635,
+41.77985
+]
+},
+"CN_CHICAGO_DEARBORN_ILL": {
+"name": "Chicago (Dearborn Station), Ill.",
+"p": [
+-87.629208,
+41.871672
+]
+},
+"ERIE_CARROLLTON_NY": {
+"name": "Carrollton, N.Y.",
+"p": [
+-78.653202,
+42.110976
+]
+},
+"ERIE_LIMESTONE_NY": {
+"name": "Limestone, N.Y.",
+"p": [
+-78.628976,
+42.01998
+]
+},
+"ERIE_EAST_BRADFORD_PA": {
+"name": "East Bradford, Pa.",
+"p": [
+-78.62839,
+41.969287
+]
+},
+"ERIE_BRADFORD_PA": {
+"name": "Bradford, Pa.",
+"p": [
+-78.642706,
+41.959099
+]
+},
+"BO_CLEVELAND_ERIE_STATION_OH": {
+"name": "Erie Station, Cleveland, Ohio",
+"p": [
+-81.699594,
+41.49211
+]
+},
+"ERIE_55TH_STREET_CLEVELAND_OH": {
+"name": "55th Street, Cleveland, Ohio",
+"p": [
+-81.648657,
+41.471267
+]
+},
+"BO_CLEVELAND_93D_STREET_OH": {
+"name": "93d Street, Cleveland, Ohio",
+"p": [
+-81.619326,
+41.45133
+]
+},
+"ERIE_NORTH_RANDALL_OH": {
+"name": "North Randall, Ohio",
+"p": [
+-81.527375,
+41.425194
+]
+},
+"ERIE_SOLON_OH": {
+"name": "Solon, Ohio",
+"p": [
+-81.442762,
+41.389373
+]
+},
+"ERIE_GEAUGA_LAKE_OH": {
+"name": "Geauga Lake, Ohio",
+"p": [
+-81.369881,
+41.352342
+]
+},
+"ERIE_AURORA_OH": {
+"name": "Aurora, Ohio",
+"p": [
+-81.332704,
+41.316671
+]
+},
+"ERIE_MANTUA_OH": {
+"name": "Mantua, Ohio",
+"p": [
+-81.223592,
+41.281493
+]
+},
+"ERIE_JEDDOE_OH": {
+"name": "Jeddoe, Ohio",
+"p": [
+-81.145485,
+41.27734
+]
+},
+"ERIE_GARRETTSVILLE_HIRAM_OH": {
+"name": "Garrettsville-Hiram, Ohio",
+"p": [
+-81.102174,
+41.282019
+]
+},
+"ERIE_MAHONING_OH": {
+"name": "Mahoning, Ohio",
+"p": [
+-81.051048,
+41.263377
+]
+},
+"ERIE_PHALANX_OH": {
+"name": "Phalanx, Ohio",
+"p": [
+-80.959092,
+41.249403
+]
+},
+"ERIE_ARKPORT_NY": {
+"name": "Arkport, N.Y.",
+"p": [
+-77.70565,
+42.398492
+]
+},
+"ERIE_CANASERAGA_NY": {
+"name": "Canaseraga, N.Y.",
+"p": [
+-77.786643,
+42.458374
+]
+},
+"ERIE_SWAINS_NY": {
+"name": "Swains, N.Y.",
+"p": [
+-77.857407,
+42.480835
+]
+},
+"ERIE_DALTON_NY": {
+"name": "Dalton, N.Y.",
+"p": [
+-77.954576,
+42.540981
+]
+},
+"ERIE_WASHINGTON_HUNT_NY": {
+"name": "Washington Hunt, N.Y.",
+"p": [
+-77.996236,
+42.548703
+]
+},
+"ERIE_PORTAGE_NY": {
+"name": "Portage, N.Y.",
+"p": [
+-78.049344,
+42.577795
+]
+},
+"ERIE_CASTILE_NY": {
+"name": "Castile, N.Y.",
+"p": [
+-78.060981,
+42.628297
+]
+},
+"ERIE_SILVER_SPRINGS_NY": {
+"name": "Silver Springs, N.Y.",
+"p": [
+-78.084487,
+42.662724
+]
+},
+"ERIE_ROCK_GLEN_NY": {
+"name": "Rock Glen, N.Y.",
+"p": [
+-78.122748,
+42.686901
+]
+},
+"ERIE_WARSAW_NY": {
+"name": "Warsaw, N.Y.",
+"p": [
+-78.153307,
+42.741211
+]
+},
+"ERIE_DALE_NY": {
+"name": "Dale, N.Y.",
+"p": [
+-78.175263,
+42.819156
+]
+},
+"ERIE_LINDEN_NY": {
+"name": "Linden, N.Y.",
+"p": [
+-78.164764,
+42.875371
+]
+},
+"ERIE_ATTICA_NY": {
+"name": "Attica, N.Y.",
+"p": [
+-78.280102,
+42.862754
+]
+},
+"ERIE_GRISWOLDS_NY": {
+"name": "Griswolds, N.Y.",
+"p": [
+-78.345947,
+42.890795
+]
+},
+"ERIE_DARIEN_CENTER_NY": {
+"name": "Darien Center, N.Y.",
+"p": [
+-78.387305,
+42.893268
+]
+},
+"ERIE_ALDEN_NY": {
+"name": "Alden, N.Y.",
+"p": [
+-78.495182,
+42.896537
+]
+},
+"ERIE_MARILLA_NY": {
+"name": "Marilla, N.Y.",
+"p": [
+-78.55249,
+42.898783
+]
+},
+"ERIE_TOWN_LINE_NY": {
+"name": "Town Line, N.Y.",
+"p": [
+-78.577278,
+42.901375
+]
+},
+"ERIE_LANCASTER_NY": {
+"name": "Lancaster, N.Y.",
+"p": [
+-78.670746,
+42.904843
+]
+},
+"ERIE_DEPEW_NY": {
+"name": "Depew, N.Y.",
+"p": [
+-78.696196,
+42.906233
+]
+},
+"ERIE_EAST_BUFFALO_NY": {
+"name": "East Buffalo, N.Y.",
+"p": [
+-78.818976,
+42.879937
+]
+},
+"CN_BUFFALO_LEHIGH_VALLEY_N_Y": {
+"name": "Buffalo, N.Y.",
+"p": [
+-78.875363,
+42.877464
+]
+},
+"ERIE_BLASDELL_NY": {
+"name": "Blasdell, N.Y.",
+"p": [
+-78.831095,
+42.794365
+]
+},
+"ERIE_HAMBURG_NY": {
+"name": "Hamburg, N.Y.",
+"p": [
+-78.842899,
+42.718932
+]
+},
+"ERIE_WATER_VALLEY_NY": {
+"name": "Water Valley, N.Y.",
+"p": [
+-78.856414,
+42.70561
+]
+},
+"ERIE_EDEN_VALLEY_NY": {
+"name": "Eden Valley, N.Y.",
+"p": [
+-78.884322,
+42.678382
+]
+},
+"ERIE_EDEN_CENTER_NY": {
+"name": "Eden Center, N.Y.",
+"p": [
+-78.903958,
+42.648547
+]
+},
+"ERIE_NORTH_COLLINS_NY": {
+"name": "North Collins, N.Y.",
+"p": [
+-78.937773,
+42.59129
+]
+},
+"ERIE_LAWTONS_NY": {
+"name": "Lawtons, N.Y.",
+"p": [
+-78.934586,
+42.536436
+]
+},
+"ERIE_COLLINS_NY": {
+"name": "Collins, N.Y.",
+"p": [
+-78.922068,
+42.49396
+]
+},
+"ERIE_GOWANDA_NY": {
+"name": "Gowanda, N.Y.",
+"p": [
+-78.934896,
+42.45663
+]
+},
+"ERIE_DAYTON_NY": {
+"name": "Dayton, N.Y.",
+"p": [
+-78.979118,
+42.412356
+]
+},
+"ERIE_SOUTH_DAYTON_NY": {
+"name": "South Dayton, N.Y.",
+"p": [
+-79.051405,
+42.358178
+]
+},
+"ERIE_CHERRY_CREEK_NY": {
+"name": "Cherry Creek, N.Y.",
+"p": [
+-79.091951,
+42.293241
+]
+},
+"ERIE_CONEWANGO_NY": {
+"name": "Conewango, N.Y.",
+"p": [
+-79.058371,
+42.237129
+]
+},
+"ERIE_KENNEDY_NY": {
+"name": "Kennedy, N.Y.",
+"p": [
+-79.10586,
+42.154483
+]
+},
+"ERIE_HARRISON_NJ": {
+"name": "Harrison, N.J.",
+"p": [
+-74.152422,
+40.751308
+]
+},
+"ERIE_KEARNY_NJ": {
+"name": "Kearny, N.J.",
+"p": [
+-74.159879,
+40.752769
+]
+},
+"ERIE_NEWARK_NJ": {
+"name": "Newark, N.J.",
+"p": [
+-74.165295,
+40.758289
+]
+},
+"ERIE_RIVERSIDE_NJ": {
+"name": "Riverside, N.J.",
+"p": [
+-74.159092,
+40.768824
+]
+},
+"ERIE_WOODSIDE_NJ": {
+"name": "Woodside, N.J.",
+"p": [
+-74.156206,
+40.775722
+]
+},
+"ERIE_BELLEVILLE_CLEVELAND_STREET_NJ": {
+"name": "Belleville (Cleveland Street), N.J.",
+"p": [
+-74.152295,
+40.783457
+]
+},
+"ERIE_BELLEVILLE_NJ": {
+"name": "Belleville, N.J.",
+"p": [
+-74.148327,
+40.794794
+]
+},
+"ERIE_NUTLEY_WALNUT_STREET_NJ": {
+"name": "Nutley (Walnut Street), N.J.",
+"p": [
+-74.14709,
+40.812849
+]
+},
+"ERIE_NUTLEY_NJ": {
+"name": "Nutley, N.J.",
+"p": [
+-74.150951,
+40.821007
+]
+},
+"ERIE_NUTLEY_FRANKLIN_AVENUE_NJ": {
+"name": "Nutley (Franklin Avenue), N.J.",
+"p": [
+-74.154139,
+40.827236
+]
+},
+"ERIE_ALLWOOD_NJ": {
+"name": "Allwood, N.J.",
+"p": [
+-74.156485,
+40.847097
+]
+},
+"ERIE_ATHENIA_NJ": {
+"name": "Athenia, N.J.",
+"p": [
+-74.15852,
+40.866425
+]
+},
+"ERIE_SOUTH_PATERSON_NJ": {
+"name": "South Paterson, N.J.",
+"p": [
+-74.164435,
+40.900271
+]
+},
+"ERIE_RIVER_STREET_PATERSON_NJ": {
+"name": "River Street (Paterson), N.J.",
+"p": [
+-74.162137,
+40.929214
+]
+},
+"ERIE_HAWTHORNE_NJ": {
+"name": "Hawthorne, N.J.",
+"p": [
+-74.152824,
+40.942208
+]
+},
+"ERIE_GLEN_ROCK_NJ": {
+"name": "Glen Rock, N.J.",
+"p": [
+-74.133332,
+40.962504
+]
+},
+"ERIE_CARLTON_HILL_NJ": {
+"name": "Carlton Hill, N.J.",
+"p": [
+-74.113199,
+40.84185
+]
+},
+"ERIE_PASSAIC_PARK_NJ": {
+"name": "Passaic Park, N.J.",
+"p": [
+-74.121826,
+40.847342
+]
+},
+"ERIE_PROSPECT_STREET_PASSAIC_NJ": {
+"name": "Prospect Street (Passaic), N.J.",
+"p": [
+-74.122639,
+40.857109
+]
+},
+"ERIE_HARRISON_STREET_PASSAIC_NJ": {
+"name": "Harrison Street (Passaic), N.J.",
+"p": [
+-74.131395,
+40.86841
+]
+},
+"ERIE_CLIFTON_NJ": {
+"name": "Clifton, N.J.",
+"p": [
+-74.135423,
+40.874526
+]
+},
+"ERIE_LAKE_VIEW_NJ": {
+"name": "Lake View, N.J.",
+"p": [
+-74.150638,
+40.891673
+]
+},
+"ERIE_GARFIELD_NJ": {
+"name": "Garfield, N.J.",
+"p": [
+-74.105339,
+40.866326
+]
+},
+"ERIE_PLAUDERVILLE_NJ": {
+"name": "Plauderville, N.J.",
+"p": [
+-74.103085,
+40.883231
+]
+},
+"ERIE_FAIR_LAWN_BROADWAY_NJ": {
+"name": "Fair Lawn (Broadway), N.J.",
+"p": [
+-74.114763,
+40.921183
+]
+},
+"ERIE_FAIR_LAWN_RADBURN_NJ": {
+"name": "Fair Lawn (Radburn), N.J.",
+"p": [
+-74.121311,
+40.939125
+]
+},
+"ERIE_GLEN_ROCK_BERGEN_COUNTY_NJ": {
+"name": "Glen Rock (Bergen County), N.J.",
+"p": [
+-74.129359,
+40.961468
+]
+},
+"ERIE_ARLINGTON_NJ": {
+"name": "Arlington, N.J.",
+"p": [
+-74.139722,
+40.769542
+]
+},
+"ERIE_WEST_ARLINGTON_NJ": {
+"name": "West Arlington, N.J.",
+"p": [
+-74.149578,
+40.776358
+]
+},
+"ERIE_NORTH_NEWARK_NJ": {
+"name": "North Newark, N.J.",
+"p": [
+-74.154829,
+40.779486
+]
+},
+"ERIE_FOREST_HILL_NJ": {
+"name": "Forest Hill, N.J.",
+"p": [
+-74.165263,
+40.783879
+]
+},
+"ERIE_SILVER_LAKE_NJ": {
+"name": "Silver Lake, N.J.",
+"p": [
+-74.182067,
+40.780349
+]
+},
+"ERIE_BLOOMFIELD_NJ": {
+"name": "Bloomfield, N.J.",
+"p": [
+-74.192332,
+40.780399
+]
+},
+"ERIE_EAST_ORANGE_NJ": {
+"name": "East Orange, N.J.",
+"p": [
+-74.207839,
+40.780333
+]
+},
+"ERIE_BRIGHTON_AVENUE_NJ": {
+"name": "Brighton Avenue, N.J.",
+"p": [
+-74.219204,
+40.781013
+]
+},
+"ERIE_ORANGE_NJ": {
+"name": "Orange, N.J.",
+"p": [
+-74.226509,
+40.780691
+]
+},
+"ERIE_LLEWELLYN_NJ": {
+"name": "Llewellyn, N.J.",
+"p": [
+-74.237037,
+40.777972
+]
+},
+"ERIE_WEST_ORANGE_NJ": {
+"name": "West Orange, N.J.",
+"p": [
+-74.239262,
+40.774088
+]
+},
+"ERIE_BELWOOD_PARK_NJ": {
+"name": "Belwood Park, N.J.",
+"p": [
+-74.175716,
+40.79371
+]
+},
+"ERIE_ORCHARD_STREET_NJ": {
+"name": "Orchard Street, N.J.",
+"p": [
+-74.185353,
+40.796047
+]
+},
+"ERIE_BLOOMFIELD_WALNUT_STREET_NJ": {
+"name": "Bloomfield (Walnut Street), N.J.",
+"p": [
+-74.190264,
+40.797269
+]
+},
+"ERIE_GLEN_RIDGE_NJ": {
+"name": "Glen Ridge, N.J.",
+"p": [
+-74.199259,
+40.804878
+]
+},
+"ERIE_MONTCLAIR_NJ": {
+"name": "Montclair, N.J.",
+"p": [
+-74.20961,
+40.816901
+]
+},
+"ERIE_WATCHUNG_AVENUE_MONTCLAIR_NJ": {
+"name": "Watchung Avenue (Montclair), N.J.",
+"p": [
+-74.206864,
+40.829761
+]
+},
+"ERIE_UPPER_MONTCLAIR_NJ": {
+"name": "Upper Montclair, N.J.",
+"p": [
+-74.209325,
+40.841906
+]
+},
+"ERIE_MOUNTAIN_AVENUE_NJ": {
+"name": "Mountain Avenue, N.J.",
+"p": [
+-74.205677,
+40.848222
+]
+},
+"ERIE_MONTCLAIR_HEIGHTS_NJ": {
+"name": "Montclair Heights, N.J.",
+"p": [
+-74.202462,
+40.857443
+]
+},
+"ERIE_GREAT_NOTCH_NJ": {
+"name": "Great Notch, N.J.",
+"p": [
+-74.205153,
+40.873948
+]
+},
+"ERIE_LITTLE_FALLS_NJ": {
+"name": "Little Falls, N.J.",
+"p": [
+-74.235531,
+40.880816
+]
+},
+"ERIE_SINGAC_NJ": {
+"name": "Singac, N.J.",
+"p": [
+-74.241732,
+40.885518
+]
+},
+"ERIE_MOUNTAIN_VIEW_NJ": {
+"name": "Mountain View, N.J.",
+"p": [
+-74.268033,
+40.914193
+]
+},
+"ERIE_WAYNE_NJ": {
+"name": "Wayne, N.J.",
+"p": [
+-74.27523,
+40.92577
+]
+},
+"ERIE_PEQUANNOCK_NJ": {
+"name": "Pequannock, N.J.",
+"p": [
+-74.285501,
+40.944582
+]
+},
+"ERIE_POMPTON_PLAINS_NJ": {
+"name": "Pompton Plains, N.J.",
+"p": [
+-74.292609,
+40.965676
+]
+},
+"ERIE_RIVERDALE_NJ": {
+"name": "Riverdale, N.J.",
+"p": [
+-74.299653,
+40.98363
+]
+},
+"ERIE_POMPTON_NJ": {
+"name": "Pompton, N.J.",
+"p": [
+-74.300165,
+40.993209
+]
+},
+"ERIE_POMPTON_JUNCTION_NJ": {
+"name": "Pompton Junction, N.J.",
+"p": [
+-74.300039,
+41.001311
+]
+},
+"ERIE_HASKELL_NJ": {
+"name": "Haskell, N.J.",
+"p": [
+-74.298615,
+41.023364
+]
+},
+"ERIE_WANAQUE_MIDVALE_NJ": {
+"name": "Wanaque-Midvale, N.J.",
+"p": [
+-74.292563,
+41.04275
+]
+},
+"ERIE_CEDAR_GROVE_NJ": {
+"name": "Cedar Grove, N.J.",
+"p": [
+-74.236707,
+40.852126
+]
+},
+"ERIE_VERONA_NJ": {
+"name": "Verona, N.J.",
+"p": [
+-74.261024,
+40.834766
+]
+},
+"ERIE_CALDWELL_NJ": {
+"name": "Caldwell, N.J.",
+"p": [
+-74.283455,
+40.833193
+]
+},
+"ERIE_ESSEX_FELLS_NJ": {
+"name": "Essex Fells, N.J.",
+"p": [
+-74.300743,
+40.825335
+]
+},
+"NYSW_SUSQUEHANNA_TRANSFER_N_J": {
+"name": "Susquehanna Transfer, N.J.",
+"p": [
+-74.042084,
+40.775872
+]
+},
+"ERIE_NORTH_BERGEN_NJ": {
+"name": "North Bergen, N.J.",
+"p": [
+-74.037848,
+40.782421
+]
+},
+"ERIE_NEW_DURHAM_NJ": {
+"name": "New Durham, N.J.",
+"p": [
+-74.031526,
+40.792008
+]
+},
+"ERIE_BABBITT_NJ": {
+"name": "Babbitt, N.J.",
+"p": [
+-74.018313,
+40.811527
+]
+},
+"ERIE_FAIRVIEW_NJ": {
+"name": "Fairview, N.J.",
+"p": [
+-74.012408,
+40.821249
+]
+},
+"ERIE_RIDGEFIELD_NJ": {
+"name": "Ridgefield, N.J.",
+"p": [
+-74.011227,
+40.834298
+]
+},
+"ERIE_MORSEMERE_NJ": {
+"name": "Morsemere, N.J.",
+"p": [
+-74.00724,
+40.843726
+]
+},
+"ERIE_PALISADES_PARK_NJ": {
+"name": "Palisades Park, N.J.",
+"p": [
+-74.004191,
+40.850724
+]
+},
+"ERIE_LEONIA_NJ": {
+"name": "Leonia, N.J.",
+"p": [
+-73.995645,
+40.86349
+]
+},
+"ERIE_ENGLEWOOD_N_J_NJ": {
+"name": "Englewood, N.J., N.J.",
+"p": [
+-73.974889,
+40.894573
+]
+},
+"ERIE_HUDSON_AVENUE_ENGLEWOOD_NJ": {
+"name": "Hudson Avenue (Englewood), N.J.",
+"p": [
+-73.968553,
+40.909031
+]
+},
+"ERIE_TENAFLY_NJ": {
+"name": "Tenafly, N.J.",
+"p": [
+-73.965056,
+40.923288
+]
+},
+"ERIE_CRESSKILL_NJ": {
+"name": "Cresskill, N.J.",
+"p": [
+-73.962687,
+40.940156
+]
+},
+"ERIE_DEMAREST_NJ": {
+"name": "Demarest, N.J.",
+"p": [
+-73.963052,
+40.955015
+]
+},
+"ERIE_CLOSTER_NJ": {
+"name": "Closter, N.J.",
+"p": [
+-73.961854,
+40.97035
+]
+},
+"ERIE_NORWOOD_NJ": {
+"name": "Norwood, N.J.",
+"p": [
+-73.955108,
+40.994728
+]
+},
+"ERIE_NORTHVALE_NJ": {
+"name": "Northvale, N.J.",
+"p": [
+-73.947913,
+41.005564
+]
+},
+"ERIE_SPARKILL_NY": {
+"name": "Sparkill, N.Y.",
+"p": [
+-73.929106,
+41.030005
+]
+},
+"ERIE_PIERMONT_NY": {
+"name": "Piermont, N.Y.",
+"p": [
+-73.918995,
+41.042353
+]
+},
+"ERIE_GRAND_VIEW_NY": {
+"name": "Grand View, N.Y.",
+"p": [
+-73.921974,
+41.06121
+]
+},
+"ERIE_SOUTH_NYACK_NY": {
+"name": "South Nyack, N.Y.",
+"p": [
+-73.920836,
+41.081462
+]
+},
+"ERIE_NYACK_NY": {
+"name": "Nyack, N.Y.",
+"p": [
+-73.921806,
+41.088517
+]
+},
+"ERIE_CARLSTADT_NJ": {
+"name": "Carlstadt, N.J.",
+"p": [
+-74.087195,
+40.832902
+]
+},
+"ERIE_WOOD_RIDGE_MOONACHIE_NJ": {
+"name": "Wood-Ridge (Moonachie), N.J.",
+"p": [
+-74.078721,
+40.844002
+]
+},
+"ERIE_HASBROUCK_HEIGHTS_NJ": {
+"name": "Hasbrouck Heights, N.J.",
+"p": [
+-74.069425,
+40.856089
+]
+},
+"ERIE_HASBROUCK_HEIGHTS_WILLIAMS_AVENUE_NJ": {
+"name": "Hasbrouck Heights (Williams Avenue), N.J.",
+"p": [
+-74.059488,
+40.86902
+]
+},
+"ERIE_HACKENSACK_ESSEX_STREET_NJ": {
+"name": "Hackensack (Essex Street), N.J.",
+"p": [
+-74.052145,
+40.878594
+]
+},
+"ERIE_HACKENSACK_CENTRAL_AVENUE_NJ": {
+"name": "Hackensack (Central Avenue), N.J.",
+"p": [
+-74.048072,
+40.886782
+]
+},
+"ERIE_HACKENSACK_ANDERSON_STREET_NJ": {
+"name": "Hackensack (Anderson Street), N.J.",
+"p": [
+-74.044013,
+40.894089
+]
+},
+"ERIE_HACKENSACK_FAIRMOUNT_AVENUE_NJ": {
+"name": "Hackensack (Fairmount Avenue), N.J.",
+"p": [
+-74.039984,
+40.900282
+]
+},
+"ERIE_NORTH_HACKENSACK_NJ": {
+"name": "North Hackensack, N.J.",
+"p": [
+-74.035322,
+40.910345
+]
+},
+"ERIE_RIVER_EDGE_NJ": {
+"name": "River Edge, N.J.",
+"p": [
+-74.029169,
+40.935
+]
+},
+"ERIE_NEW_MILFORD_NJ": {
+"name": "New Milford, N.J.",
+"p": [
+-74.027036,
+40.946793
+]
+},
+"ERIE_ORADELL_NJ": {
+"name": "Oradell, N.J.",
+"p": [
+-74.029986,
+40.95377
+]
+},
+"ERIE_EMERSON_NJ": {
+"name": "Emerson, N.J.",
+"p": [
+-74.027351,
+40.975538
+]
+},
+"ERIE_WESTWOOD_NJ": {
+"name": "Westwood, N.J.",
+"p": [
+-74.032538,
+40.990703
+]
+},
+"ERIE_HILLSDALE_NJ": {
+"name": "Hillsdale, N.J.",
+"p": [
+-74.040693,
+41.002066
+]
+},
+"ERIE_WOODCLIFF_LAKE_NJ": {
+"name": "Woodcliff Lake, N.J.",
+"p": [
+-74.040836,
+41.020821
+]
+},
+"ERIE_PARK_RIDGE_NJ": {
+"name": "Park Ridge, N.J.",
+"p": [
+-74.035877,
+41.032664
+]
+},
+"ERIE_MONTVALE_NJ": {
+"name": "Montvale, N.J.",
+"p": [
+-74.029294,
+41.040679
+]
+},
+"ERIE_PEARL_RIVER_NY": {
+"name": "Pearl River, N.Y.",
+"p": [
+-74.022315,
+41.058594
+]
+},
+"ERIE_NANUET_NY": {
+"name": "Nanuet, N.Y.",
+"p": [
+-74.014826,
+41.09092
+]
+},
+"ERIE_SPRING_VALLEY_NY": {
+"name": "Spring Valley, N.Y.",
+"p": [
+-74.043748,
+41.111915
+]
+}
+}
+}

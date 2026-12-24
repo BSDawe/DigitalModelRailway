@@ -28,12 +28,14 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through. Montreal West: the Windsor trains for Park Avenue take the wrong leg.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, Santa Fe, Erie (own trains), R.F.&P., C.&O., N.&W., L.&N., Southern and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, Santa Fe, Nickel Plate (its track is on file), R.F.&P., C.&O., N.&W., L.&N., Southern and others are not on the map.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). Santa Fe colour for Daggett - San Bernardino - Riverside
   (now U.P.). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
-  from the I.C. to Houston. Erie: Youngstown - Cleveland for B.&O. 21 / 22. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
+  from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
+- [ ] Erie: Griffith - Hammond - State Line; the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); the Jamestown line into Buffalo
+  (last mile); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: Norwood - Winton Place; the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
@@ -44,6 +46,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 
 ## Wanted from Brendan: stations (placed by Claude, by miles or trace ends)
+- [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima, Hammond; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
 - [ ] Manistee & Northeastern; Detroit & Mackinac (Alpena, Rogers City); D.M.&I.R. termini; National Railroad of Honduras; Key System stops; Cuba (list in the archive); D.&H. junctions.

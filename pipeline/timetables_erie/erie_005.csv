@@ -1,0 +1,30 @@
+# Erie Railroad, Official Guide, May 1948: line 5 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1105 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=1103 dir=down days="Mon" kind=passenger
+#train col=c2 num=1103 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=1101 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=1183 dir=down days="Sat" kind=passenger
+#train col=c5 num=1100 dir=up days="ex Sun" kind=passenger
+#train col=c6 num=1102 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=1104 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,5.35p,4.40p,4.40p,4.15p,12.27p,6.12a,7.22a,7.44a
+4.7,"Susquehanna Transfer, N.J.|NYSW_SUSQUEHANNA_TRANSFER_N_J",1,E,,,4.49p,,12.37p,,7.13a,7.35a
+8.4,"Fairview, N.J.|ERIE_FAIRVIEW_NJ",0,E,,,,,,5.57a,,
+9.3,"Ridgefield, N.J.|ERIE_RIDGEFIELD_NJ",0,E,5.51p,4.56p,4.56p,4.30p,12.43p,5.55a,7.06a,7.29a
+10.0,"Morsemere, N.J.|ERIE_MORSEMERE_NJ",0,E,,,,,12.45p,5.53a,,7.27a
+10.6,"Palisades Park, N.J.|ERIE_PALISADES_PARK_NJ",0,E,,5.00p,5.00p,4.33p,12.47p,,7.02a,7.25a
+11.6,"Leonia, N.J.|ERIE_LEONIA_NJ",0,E,5.56p,5.03p,5.03p,4.35p,12.49p,5.50a,6.59a,7.22a
+14.1,"Englewood, N.J., N.J.|ERIE_ENGLEWOOD_N_J_NJ",1,E,6.01p,5.08p,5.08p,4.39p,12.54p,5.46a,6.55a,7.18a
+15.1,"Hudson Avenue (Englewood), N.J.|ERIE_HUDSON_AVENUE_ENGLEWOOD_NJ",0,E,6.04p,5.11p,5.11p,4.42p,12.56p,5.44a,6.52a,7.15a
+16.1,"Tenafly, N.J.|ERIE_TENAFLY_NJ",1,E,6.07p,5.14p,5.14p,4.44p,12.59p,5.41a,6.49a,7.12a
+17.3,"Cresskill, N.J.|ERIE_CRESSKILL_NJ",0,E,6.10p,5.17p,5.17p,4.47p,1.02p,5.37a,6.45a,7.09a
+18.3,"Demarest, N.J.|ERIE_DEMAREST_NJ",0,E,6.13p,5.20p,5.20p,4.50p,1.04p,5.34a,6.42a,7.06a
+19.3,"Closter, N.J.|ERIE_CLOSTER_NJ",0,E,6.16p,5.23p,5.23p,4.53p,1.07p,5.31a,6.39a,7.03a
+21.0,"Norwood, N.J.|ERIE_NORWOOD_NJ",0,E,6.19p,5.26p,5.26p,4.56p,1.10p,5.28a,6.36a,7.00a
+21.8,"Northvale, N.J.|ERIE_NORTHVALE_NJ",0,E,6.22p,5.29p,5.29p,4.58p,1.12p,5.25a,6.33a,6.58a
+23.8,"Sparkill, N.Y.|ERIE_SPARKILL_NY",1,E,6.27p,5.34p,5.34p,5.03p,1.16p,5.21a,6.29a,6.54a
+24.9,"Piermont, N.Y.|ERIE_PIERMONT_NY",1,E,6.31p,5.38p,5.38p,5.07p,1.20p,5.17a,6.25a,6.50a
+26.2,"Grand View, N.Y.|ERIE_GRAND_VIEW_NY",0,E,,5.42p,5.42p,5.11p,f1.24p,,6.22a,6.47a
+27.6,"South Nyack, N.Y.|ERIE_SOUTH_NYACK_NY",0,E,6.37p,5.46p,5.46p,5.15p,1.28p,5.12a,6.19a,6.44a
+28.1,"Nyack, N.Y.|ERIE_NYACK_NY",1,E,6.39p,5.48p,5.48p,5.17p,1.30p,5.10a,6.17a,6.42a

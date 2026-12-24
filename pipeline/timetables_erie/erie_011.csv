@@ -1,0 +1,28 @@
+# Erie Railroad, Official Guide, May 1948: line 11 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=413 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=409 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=483 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=404 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=406 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=408 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=o517x num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=o513x num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=o503x num= dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=401 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=o580x num= dir=up days="Sat" kind=passenger
+#train col=o528x num= dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=o530x num= dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c13 num=412 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,o517x,o513x,o503x,c9,o580x,o528x,o530x,c13
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,5.04p,4.25p,6.51a,6.52a,7.27a,8.10a,,,,,,,,
+6.9,"Arlington, N.J.|ERIE_ARLINGTON_NJ",0,E,5.17p,4.37p,7.02a,6.39a,7.14a,7.58a,,,,,,,,
+7.6,"West Arlington, N.J.|ERIE_WEST_ARLINGTON_NJ",0,E,5.19p,4.39p,,6.36a,7.12a,7.56a,,,,,,,,
+8.0,"North Newark, N.J.|ERIE_NORTH_NEWARK_NJ",0,E,5.21p,4.41p,7.06a,6.34a,7.10a,7.54a,,,,,,,,
+8.6,"Forest Hill, N.J.|ERIE_FOREST_HILL_NJ",1,E,5.24p,4.43p,7.10a,6.32a,7.08a,7.52a,4.20p,3.30p,6.25a,5.34a,~6.08a,~4.19p,~4.50p,5.15p
+9.4,"Silver Lake, N.J.|ERIE_SILVER_LAKE_NJ",0,E,5.26p,4.46p,7.12a,6.30a,7.06a,f7.50a,4.22p,3.32p,f6.29a,5.36a,6.05a,f4.16p,4.47p,
+9.9,"Bloomfield, N.J.|ERIE_BLOOMFIELD_NJ",1,E,5.28p,4.48p,7.14a,6.28a,7.04a,7.48a,4.24p,3.34p,f6.32a,5.38a,6.03a,f4.14p,,
+10.7,"East Orange, N.J.|ERIE_EAST_ORANGE_NJ",0,E,5.30p,4.51p,f7.17a,6.24a,7.00a,7.46a,4.28p,3.36p,f6.34a,f5.42a,5.59a,4.10p,,5.10p
+11.3,"Brighton Avenue, N.J.|ERIE_BRIGHTON_AVENUE_NJ",0,E,5.32p,4.53p,f7.19a,6.22a,6.58a,7.44a,4.30p,3.38p,f6.36a,,5.57a,4.08p,,
+11.7,"Orange, N.J.|ERIE_ORANGE_NJ",1,E,5.34p,4.55p,7.21a,6.20a,6.56a,f7.42a,4.32p,3.40p,f6.38a,f5.44a,5.55a,4.06p,,
+12.4,"Llewellyn, N.J.|ERIE_LLEWELLYN_NJ",0,E,5.36p,4.57p,f7.23a,6.18a,6.54a,f7.40a,4.34p,3.42p,f6.40a,5.46a,5.53a,4.04p,4.37p,
+12.7,"West Orange, N.J.|ERIE_WEST_ORANGE_NJ",1,E,5.37p,4.58p,7.25a,6.16a,6.52a,7.38a,4.35p,3.44p,6.42a,5.47a,5.52a,4.03p,4.36p,5.02p

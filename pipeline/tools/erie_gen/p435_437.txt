@@ -1,0 +1,407 @@
+# Erie Railroad, Official Guide, May 1948, pages 435 - 437 (Brendan's images, 24 Dec 2026; private repo scans/og1948_erie/). EASTERN STANDARD TIME (Central west of Ohio City). Tables dated April 25, 1948.
+@table t02w New York - Port Jervis
+@cols 55 57 59 1 701 9 703 61 207 69 5 705 51
+@code S N N D M D N D C H D N X
+@ap a a a a a a a p p p p p p
+0 | New York (Chambers Street) | 3.00 3.30 7.10 8.30 8.30 9.40 11.00 12.50 4.08 5.00 7.15 7.30 11.30
+0.9 | Jersey City | 3.30 3.55 7.25 8.45 8.50 10.00 11.15 1.10 4.30 5.13 7.30 7.45 11.50
+9.5 | Rutherford-East Rutherford | 3.50 4.10 7.40 - 9.05 - 11.30 1.25 4.45 5.28 - 8.00 12.05
+12.5 | Passaic | 4.05 4.18 7.49 t9.04 9.12 10.20 11.40 1.33 4.56 5.39 v7.51 8.10 12.15
+16.7 | Paterson | 4.27 4.31 8.00 e9.11 9.20 10.29 11.51 1.42 5.12 5.50 e7.58 8.21 12.27
+21.8 | Ridgewood | 4.45 4.42 8.12 e9.20 9.30 10.39 12.04 1.54 5.26 6.02 e8.07 8.33 12.39
+23.2 | Hohokus | 4.49 f4.46 - - - - 12.07 1.57 5.29 6.04 - - 12.42
+24.3 | Waldwick | 4.53 4.49 8.16 - 9.35 - 12.10 2.00 5.34 6.06 - 8.38 12.46
+25.7 | Allendale | 4.58 4.53 8.19 - 9.40 - 12.12 2.04 5.38 6.11 - 8.42 12.50
+27.6 | Ramsey | 5.03 4.58 8.24 - 9.45 - 12.17 2.09 5.43 6.14 - 8.47 12.55
+30.2 | Mahwah | 5.10 5.04 8.29 - - - 12.23 2.14 5.48 6.18 - - 1.00
+31.9 | Suffern | 5.18 5.09 8.33 t9.33 9.53 10.57 12.26 2.19 5.51 6.21 - 8.53 1.03
+32.6 | Hillburn | 5.27 5.12 - - - - - 2.21 5.53 - - - -
+33.7 | Ramapo | 5.30 - - - - - - - - - - - -
+35.6 | Sloatsburg | 5.35 5.17 8.40 - 9.59 - - 2.29 6.01 6.26 - 8.59 -
+38.2 | Tuxedo | 5.45 5.22 8.45 - 10.04 - - 2.34 6.07 6.31 - - -
+42 | Southfields | 5.50 5.28 . - f10.11 - - f2.41 6.14 - - - -
+44.4 | Arden | 5.55 f5.33 . - f10.16 - - - - - - - -
+47 | Harriman | 6.02 5.39 . - 10.20 - - 2.48 6.24 6.48 - 9.15 -
+49.5 | Monroe | 6.12 5.44 . - 10.25 11.26 - 2.53 6.29 6.53 - 9.20 1.27
+52.3 | Oxford | - - . - . - - f2.58 - - - - -
+55.3 | Chester | 6.25 5.54 . - . s11.36 1.03 3.05 6.38 7.02 - 9.29 -
+59.7 | Goshen | 6.32 6.02 . 10.04 . 11.45 1.12 3.14 6.45 7.11 8.50 9.37 1.44
+63.7 | New Hampton | 6.40 f6.07 . - . - - 3.19 - - - - -
+67.1 | Middletown | 7.05 6.25 . 10.15 . 12.00 1.25 3.29 6.56 7.25 9.01 9.50 2.05
+71 | Howells | 7.15 f6.33 . - . - . 3.36 7.06 . - - -
+75.7 | Otisville | 7.30 6.45 . - . - . 3.45 7.13 . - 10.03 -
+80.7 | Graham | f7.38 f6.53 . - . - . - - . - - -
+88.2 | Port Jervis | 7.50 7.05 . 10.45 . 12.44 . 4.05 7.33 . 9.33 10.23 2.50
+# The trains by the Bergen County R.R. (Bergen Short Cut). 27: Passaic and Paterson are a connecting train.
+@table t02b New York - Port Jervis, by the Bergen Short Cut
+@cols 205 63 27 67 71 7
+@code K T D V R D
+@ap a p p p p p
+0 | New York (Chambers Street) | 11.40 3.00 3.20 4.28 5.20 11.30
+0.9 | Jersey City | 11.52 3.14 3.35 4.40 5.38 11.55
+20.7 | Ridgewood | - 3.42 e4.04 - 6.14 -
+22.1 | Hohokus | - - - 5.11 - -
+23.2 | Waldwick | - - - - - -
+24.6 | Allendale | 12.23 - - - 6.22 -
+26.5 | Ramsey | 12.28 - - - 6.25 -
+29.1 | Mahwah | 12.33 - - 5.25 6.30 -
+30.8 | Suffern | 12.36 3.55 - 5.30 6.33 -
+31.5 | Hillburn | - - - 5.33 - -
+34.5 | Sloatsburg | 12.42 4.00 - 5.41 6.38 -
+37.1 | Tuxedo | 12.47 4.04 - 5.47 6.43 -
+40.9 | Southfields | 12.54 4.11 - 5.54 - -
+43.3 | Arden | f12.58 4.15 - - - -
+45.9 | Harriman | 1.03 4.20 - 6.04 7.00 -
+48.4 | Monroe | 1.08 4.25 - 6.08 7.05 -
+51.2 | Oxford | - - - - - -
+54.2 | Chester | 1.18 4.34 - 6.20 7.15 -
+58.6 | Goshen | 1.26 4.42 4.56 6.28 7.24 -
+62.6 | New Hampton | - 4.47 - - - -
+66 | Middletown | 1.40 4.55 5.09 6.39 7.38 -
+69.9 | Howells | . 5.04 - 6.46 . -
+74.6 | Otisville | . 5.11 - 6.54 . -
+87.1 | Port Jervis | . 5.30 5.45 7.15 . 1.50
+@table t03e Port Jervis - New York
+@cols 58 30 62 28 2 708 64 68
+@code M D V D D M T D
+@ap a a p p p p p p
+0 | Port Jervis | 6.57 9.20 1.25 3.30 4.08 5.35 5.55 .
+12.5 | Otisville | 7.16 9.40 1.45 v3.52 - 5.56 6.14 .
+17.2 | Howells | 7.22 f9.47 f1.53 - - 6.03 - .
+21.1 | Middletown | 7.31 9.58 2.10 4.06 4.37 6.14 6.30 9.40
+24.5 | New Hampton | 7.36 - - - - - - -
+28.5 | Goshen | 7.42 10.09 2.22 4.17 4.47 6.26 6.41 9.50
+32.9 | Chester | 7.49 10.17 2.30 4.24 - 6.34 6.49 9.57
+35.9 | Oxford | - - - - - - - -
+38.7 | Monroe | 7.58 10.27 2.40 4.34 - 6.44 6.58 10.07
+41.2 | Harriman | 8.05 10.32 2.48 - - 6.52 7.04 10.12
+43.8 | Arden | - - - - - 6.56 - -
+46.2 | Southfields | - - f2.55 - - 7.00 - 10.20
+50 | Tuxedo | 8.16 10.44 3.01 - - 7.06 7.15 10.27
+52.6 | Sloatsburg | 8.21 f10.47 3.06 - - 7.11 - 10.32
+55.6 | Hillburn | - - - - - - - -
+56.3 | Suffern | 8.27 10.53 3.13 g4.58 a5.21 7.18 7.28 10.40
+58 | Mahwah | 8.29 - - - - - - -
+60.6 | Ramsey | 8.35 11.00 3.20 - - 7.26 7.35 10.47
+62.5 | Allendale | 8.38 11.03 - - - - 7.38 10.50
+63.9 | Waldwick | 8.41 - 3.25 - - - 7.42 10.53
+65 | Hohokus | 8.43 - 3.28 - - - - -
+66.4 | Ridgewood | 8.46 11.10 3.31 - - 7.37 7.47 10.57
+71.5 | Paterson | 8.57 11.20 3.41 - - 7.47 7.57 11.09
+75.7 | Passaic | 9.08 11.28 3.52 - a5.50 7.55 8.05 11.20
+78.7 | Rutherford-East Rutherford | 9.16 11.35 4.00 - - 8.02 8.12 11.27
+87.3 | Jersey City | 9.30 11.50 4.15 5.52 6.10 8.17 8.27 11.42
+88.2 | New York (Chambers Street) | 9.44 12.04 4.33 6.09 6.27 8.39 8.39 11.54
+@table t03k Middletown - New York, No. 62 on Saturday
+@cols 62
+@code K
+@ap p
+21.1 | Middletown | 2.10
+28.5 | Goshen | 2.22
+32.9 | Chester | 2.30
+38.7 | Monroe | 2.40
+41.2 | Harriman | 2.48
+46.2 | Southfields | f2.55
+50 | Tuxedo | 3.01
+52.6 | Sloatsburg | 3.06
+56.3 | Suffern | 3.13
+60.6 | Ramsey | 3.20
+63.9 | Waldwick | 3.25
+65 | Hohokus | 3.28
+66.4 | Ridgewood | 3.31
+@table t03b Port Jervis - New York, by the Bergen Short Cut
+@cols 10 50 52 204 6 700 56 70 8
+@code D V V C D N T M D
+@ap a a a a a a a p p
+0 | Port Jervis | 2.20 . 4.30 4.30 5.26 5.40 6.00 . 8.51
+12.5 | Otisville | - . 4.48 4.48 - - 6.20 . -
+17.2 | Howells | - . - - - - 6.26 . -
+21.1 | Middletown | 3.02 . 5.29 5.29 b5.55 6.20 6.33 3.25 9.21
+24.5 | New Hampton | - . 5.34 5.34 - - 6.38 - -
+28.5 | Goshen | - . 5.41 5.41 - 6.30 6.44 3.36 -
+32.9 | Chester | - . 5.48 5.48 - 6.37 6.51 3.44 -
+35.9 | Oxford | - . 5.52 f5.52 - - - - -
+38.7 | Monroe | - 5.26 6.00 6.00 - 6.46 7.00 3.55 -
+41.2 | Harriman | - 5.30 6.08 6.08 - 6.51 7.05 4.00 -
+43.8 | Arden | - f5.34 - f6.12 - - 7.10 4.06 -
+46.2 | Southfields | - 5.38 6.16 6.16 - - 7.14 4.12 -
+50 | Tuxedo | - 5.44 6.22 6.22 - - 7.20 4.19 -
+52.6 | Sloatsburg | - 5.48 6.27 6.27 - - 7.25 4.24 -
+55.6 | Hillburn | - 5.52 6.32 6.32 - - - - -
+56.3 | Suffern | - 6.04 6.35 6.35 - 7.11 7.31 - -
+58 | Mahwah | - 6.07 6.38 6.38 - - 7.34 - -
+60.6 | Ramsey | - 6.14 - 6.45 - 7.18 7.39 - -
+62.5 | Allendale | - 6.17 - 6.48 - 7.21 - - -
+63.9 | Waldwick | - 6.20 - - - - - 4.45 -
+65 | Hohokus | - 6.23 6.51 6.55 - - - - -
+66.4 | Ridgewood | - 6.26 - 6.58 y6.50 7.28 7.47 4.50 s10.14
+77.6 | Rutherford-East Rutherford | - - - - - - - 5.10 -
+86.2 | Jersey City | 4.30 6.58 7.22 7.28 7.25 8.00 8.14 5.25 10.45
+87.1 | New York (Chambers Street) | 4.54 7.11 7.37 7.43 7.43 8.19 8.27 5.44 11.19
+@table t04w Port Jervis - Salamanca
+@cols 5 27 9 1 7
+@code D D D D D
+@ap p p p a a
+88.2 | Port Jervis | 9.43 5.50 12.54 10.55 2.00
+90.8 | Sparrowbush | - - 1.01 - -
+92.2 | Mill Rift | - - 1.06 - -
+99.5 | Pond Eddy | - - 1.17 - -
+103.3 | Parker's Glen | - - - - -
+107.1 | Shohola | - 6.19 1.31 - -
+111.1 | Lackawaxen | - - 1.44 - -
+114.1 | Westcolang Park | - - - - -
+118.9 | Tusten | - - - - -
+122.4 | Narrowsburg | 10.28 6.43 2.04 11.42 2.50
+128.2 | Skinners | - - - - -
+131 | Cochecton | - 6.56 2.17 - -
+136.2 | Callicoon | 10.47 7.07 2.46 12.02 3.11
+143 | Hankins | - - 2.59 - -
+147.3 | Long Eddy | - - 3.08 - -
+153.6 | Lordville | - - 3.19 - -
+164 | Hancock | 11.22 7.44 3.34 12.38 3.47
+172.1 | Hale's Eddy | - - - - -
+177.1 | Deposit | - 8.02 4.03 12.56 4.06
+184.2 | Gulf Summit | - - - - -
+192.6 | Susquehanna | 12.05 8.29 4.34 1.23 4.33
+200.8 | Great Bend | - - 4.57 - -
+215.1 | Binghamton ar | 12.40 9.02 5.15 1.58 5.11
+215.1 | Binghamton lv | 12.55 9.12 5.35 2.06 5.37
+217.8 | Johnson City | - - - - -
+223.7 | Endicott | 1.06 9.29 5.51 2.18 5.50
+237.1 | Owego | - 9.49 6.21 2.35 6.07
+242.8 | Tioga Centre | - - - - -
+246.8 | Smithboro | - - - - -
+249.4 | Barton | - - - - -
+256.2 | Waverly | - 10.14 6.46 2.57 6.33
+261 | Chemung | - - - - -
+273.8 | Elmira | 2.06 11.00 7.10 3.22 7.16
+278.4 | Horseheads | - - . - -
+283.6 | Big Flats | - - . - -
+291.2 | Corning | 2.31 11.30 . 3.47 7.52
+293.1 | Painted Post | - - . - -
+302.3 | Addison | - 12.03 . 4.01 8.12
+307.4 | Rathbone | - - . - -
+312.5 | Cameron Mills | - - . - -
+315.1 | Cameron | - - . - -
+328.1 | Canisteo | - - . - -
+332.3 | Hornell ar | 3.20 12.40 . 4.39 9.03
+332.3 | Hornell lv | 3.29 . . 4.49 9.15
+341.5 | Alfred | - . . - -
+349.9 | Andover | - . . - d9.41
+358.5 | Wellsville | 4.05 . . 5.25 10.00
+366.9 | Belmont | - . . - d10.09
+374.4 | Friendship | - . . - d10.19
+383.3 | Cuba | q4.33 . . q5.52 d10.30
+395.7 | Olean | 4.55 . . 6.12 10.52
+399.1 | Allegany | - . . - -
+413.6 | Salamanca | 5.15 . . 6.32 11.13
+@table t04e Salamanca - Port Jervis
+@up
+@cols 28 2 8 10 6
+@code D D D D D
+@ap a a p p p
+88.2 | Port Jervis | 3.18 3.58 8.41 2.15 5.16
+90.8 | Sparrowbush | 3.13 - - - -
+92.2 | Mill Rift | u3.07 - - - -
+99.5 | Pond Eddy | 2.56 - - - -
+103.3 | Parker's Glen | u2.49 - - - -
+107.1 | Shohola | 2.43 - - - -
+111.1 | Lackawaxen | 2.34 - - - -
+114.1 | Westcolang Park | - - - - -
+118.9 | Tusten | - - - - -
+122.4 | Narrowsburg | 2.01 3.14 - 1.26 -
+128.2 | Skinners | 1.45 - - - -
+131 | Cochecton | 1.30 - - - -
+136.2 | Callicoon | 1.17 2.52 - 1.04 -
+143 | Hankins | 12.59 - - - -
+147.3 | Long Eddy | 12.50 - - - -
+153.6 | Lordville | 12.38 - - - -
+164 | Hancock | 12.21 2.14 - 12.26 -
+172.1 | Hale's Eddy | 11.56 - - - -
+177.1 | Deposit | 11.47 1.56 - 12.08 -
+184.2 | Gulf Summit | 11.25 - - - -
+192.6 | Susquehanna | 11.07 1.28 6.21 11.40 2.57
+200.8 | Great Bend | 10.38 - - - -
+215.1 | Binghamton lv | 9.52 12.49 5.44 10.59 2.30
+215.1 | Binghamton ar | 9.37 12.37 5.42 10.35 2.22
+217.8 | Johnson City | - - - - -
+223.7 | Endicott | 9.27 12.28 5.33 10.23 e2.14
+237.1 | Owego | 9.10 12.11 - 10.04 -
+242.8 | Tioga Centre | - - - - -
+246.8 | Smithboro | - - - - -
+249.4 | Barton | - - - - -
+256.2 | Waverly | 8.25 11.49 - 9.41 -
+261 | Chemung | - - - - -
+273.8 | Elmira | 7.55 11.27 4.38 9.17 1.22
+278.4 | Horseheads | . - - - -
+283.6 | Big Flats | . - - - -
+291.2 | Corning | . 11.03 4.10 8.44 12.59
+293.1 | Painted Post | . - - - -
+302.3 | Addison | . 10.48 3.48 8.15 -
+307.4 | Rathbone | . - - - -
+312.5 | Cameron Mills | . - - - -
+315.1 | Cameron | . - - - -
+328.1 | Canisteo | . - - - -
+332.3 | Hornell lv | . 10.14 3.15 7.40 12.14
+332.3 | Hornell ar | . 10.04 3.00 . 12.06
+341.5 | Alfred | . - - . -
+349.9 | Andover | . - - . -
+358.5 | Wellsville | . 9.29 2.23 . 11.33
+366.9 | Belmont | . - - . -
+374.4 | Friendship | . - - . -
+383.3 | Cuba | . q8.59 - . -
+395.7 | Olean | . 8.45 1.32 . 10.47
+399.1 | Allegany | . - - . -
+413.6 | Salamanca | . 8.21 1.05 . 10.19
+# 5, 1, 6 at Cleveland, 7, 8, 2 at Pittsburgh: other trains (Table 13). Page 437 prints No. 6 at
+# Ashland 4.21, Mansfield 4.21, Galion 4.01, Marion 3.42 and 3.19: one line too low from Mansfield down (Mansfield - Akron, 67 miles, would take 53 minutes). Moved up a line: then every time is No. 5's the other way.
+@table t08w Salamanca - Chicago
+@cols 5 1 7
+@code D D D
+@ap a p a
+413.6 | Salamanca | 5.15 6.42 11.23
+431.1 | Randolph | 5.46 - -
+444.2 | Falconer | - - -
+447.3 | Jamestown ar | 6.11 7.29 12.00
+447.3 | Jamestown lv | 6.11 7.29 12.11
+474.2 | Corry | 6.44 8.06 12.50
+485.6 | Union City | 6.58 q8.18 -
+501.2 | Cambridge Springs | 7.17 q8.36 1.22
+509.5 | Saegertown | - - q1.31
+515.9 | Meadville ar | 7.39 8.59 1.39
+515.9 | Meadville lv | 7.39 8.59 1.44
+539.3 | Amasa | - - -
+542.1 | Greenville | 8.15 9.32 2.18
+544.3 | Shenango | - - -
+548.3 | Transfer | - - -
+554.9 | Sharpsville | - - -
+558.2 | Sharon | 8.39 9.56 2.42
+564.2 | Hubbard | - - -
+571.8 | Youngstown ar | 8.56 10.16 3.03
+571.8 | Youngstown lv | 9.10 10.22 3.18
+576.4 | Girard | - - -
+580.6 | Niles | - u10.32 -
+585.7 | Warren | 9.31 10.43 3.40
+588.9 | Leavittsburg | - - -
+593 | Braceville | - - -
+609.6 | Ravenna | a9.57 - 4.09
+615.9 | Kent | 10.12 11.23 4.23
+626 | Akron | 10.27 11.48 4.44
+633.3 | Barberton | - - n4.52
+639.9 | Wadsworth | - - -
+644.3 | Rittman | - - 5.10
+647.9 | Sterling | - - -
+650.7 | Creston | - - -
+676.5 | Ashland | 11.18 12.53 5.50
+693.2 | Mansfield | 11.38 1.22 6.15
+708.6 | Galion | 11.57 1.50 6.49
+715.8 | Martel | - - -
+729.6 | Marion ar | 12.18 2.24 7.11
+729.6 | Marion lv | 12.25 2.24 7.26
+754.5 | Kenton | - 2.55 -
+781.5 | Lima | 1.15 3.30 8.26
+794.3 | Spencerville | - - -
+808.8 | Ohio City | - - 8.55
+@tz C
+825.3 | Decatur | - 3.23 8.15
+838.7 | Kingsland | - - -
+856.1 | Huntington ar | 1.33 4.05 8.48
+856.1 | Huntington lv | 1.33 4.05 8.56
+873.8 | Bolivar | - - -
+887.4 | Akron, Ind. | - - -
+897.8 | Rochester | 2.14 4.55 9.44
+928.9 | North Judson | - f5.28 -
+935.8 | Wilders | - - -
+962.4 | Crown Point | - 6.04 -
+969.8 | Griffith | - - -
+978.1 | Hammond | 3.33 6.28 11.13
+992.4 | Englewood | 3.55 6.50 s11.35
+998.7 | Chicago (Dearborn Station) | 4.10 7.05 11.50
+@table t08e Chicago - Salamanca
+@up
+@cols 2 8 12 6
+@code D D R D
+@ap p p p a
+413.6 | Salamanca | 8.21 1.05 . 10.19
+431.1 | Randolph | - 12.13 . -
+444.2 | Falconer | - - . -
+447.3 | Jamestown | 7.34 11.52 9.05 9.32
+474.2 | Corry | 6.54 10.56 8.27 8.51
+485.6 | Union City | t6.36 10.38 8.07 q8.38
+501.2 | Cambridge Springs | t6.17 10.19 7.49 q8.23
+509.5 | Saegertown | - q10.08 - -
+515.9 | Meadville lv | 6.01 10.01 7.29 8.08
+515.9 | Meadville ar | 6.01 9.56 7.29 8.08
+539.3 | Amasa | - - - -
+542.1 | Greenville | 5.09 9.15 6.43 7.22
+544.3 | Shenango | - - - -
+548.3 | Transfer | - - - -
+554.9 | Sharpsville | - - - -
+558.2 | Sharon | 4.38 8.53 6.10 7.00
+564.2 | Hubbard | - - - -
+571.8 | Youngstown lv | 4.07 8.28 5.35 6.40
+571.8 | Youngstown ar | 3.50 8.19 . 6.28
+576.4 | Girard | - - . -
+580.6 | Niles | - v8.09 . -
+585.7 | Warren | 3.32 8.02 . 6.10
+588.9 | Leavittsburg | - - . -
+593 | Braceville | - - . -
+609.6 | Ravenna | - 7.35 . -
+615.9 | Kent | 2.54 7.23 . 5.35
+626 | Akron | 2.34 7.03 . 5.14
+633.3 | Barberton | - 6.45 . -
+639.9 | Wadsworth | - 6.34 . -
+644.3 | Rittman | - 6.24 . -
+647.9 | Sterling | - - . -
+650.7 | Creston | - - . -
+676.5 | Ashland | 1.24 5.45 . 4.21
+693.2 | Mansfield | 12.56 q5.20 . 4.01
+708.6 | Galion | 12.29 4.54 . 3.42
+715.8 | Martel | - - . -
+729.6 | Marion lv | 11.57 4.26 . 3.19
+729.6 | Marion ar | 11.57 4.11 . -
+754.5 | Kenton | - 3.43 . -
+781.5 | Lima | 10.53 3.11 . 2.22
+794.3 | Spencerville | - - . -
+808.8 | Ohio City | 10.19 - . -
+@tz C
+825.3 | Decatur | 8.59 - . -
+838.7 | Kingsland | - - . -
+856.1 | Huntington lv | 8.24 12.52 . 12.15
+856.1 | Huntington ar | 8.24 12.52 . 12.15
+873.8 | Bolivar | - - . -
+887.4 | Akron, Ind. | - - . -
+897.8 | Rochester | 7.31 f12.02 . 11.27
+928.9 | North Judson | f6.56 - . -
+935.8 | Wilders | - - . -
+962.4 | Crown Point | 6.20 - . -
+969.8 | Griffith | - - . -
+978.1 | Hammond | 6.00 10.36 . 10.13
+992.4 | Englewood | 5.34 10.09 . 9.49
+998.7 | Chicago (Dearborn Station) | 5.20 9.55 . 9.35
+@table t08s Youngstown - Sharon, No. 620
+@cols 620
+@code N
+@ap p
+0 | Youngstown | 10.46
+7.6 | Hubbard | 10.57
+13.6 | Sharon | 11.11
+@table t12w Salamanca - Bradford
+@cols 557
+@code D
+@ap a
+0 | Salamanca | 5.50
+5.4 | Carrollton | -
+11.9 | Limestone | 6.15
+15.5 | East Bradford | -
+16.6 | Bradford | 6.30
+@table t12e Bradford - Salamanca
+@up
+@cols 560
+@code D
+@ap p
+0 | Salamanca | 9.35
+5.4 | Carrollton | -
+11.9 | Limestone | -
+15.5 | East Bradford | -
+16.6 | Bradford | 8.55

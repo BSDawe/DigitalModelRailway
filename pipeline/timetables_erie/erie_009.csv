@@ -1,0 +1,32 @@
+# Erie Railroad, Official Guide, May 1948: line 9 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=519 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=516 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=583 dir=down days="Sat" kind=passenger
+#train col=c3 num=585 dir=down days="Mon" kind=passenger
+#train col=c4 num=531 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=593 dir=down days="Mon,Sat" kind=passenger
+#train col=c6 num=458 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=582 dir=up days="Sat" kind=passenger
+#train col=c8 num=464 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c9 num=537 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=o523x num= dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,o523x
+0.0,"Pavonia Terminal, N.J.|ERIE_JERSEY_CITY_N_J",1,E,4.14p,8.15a,12.37p,1.03p,5.14p,5.14p,7.13a,7.20a,7.35a,6.47p,
+6.9,"Arlington, N.J.|ERIE_ARLINGTON_NJ",0,E,,8.02a,12.50p,1.16p,,5.27p,,,,7.00p,
+7.6,"West Arlington, N.J.|ERIE_WEST_ARLINGTON_NJ",0,E,,8.00a,12.52p,1.18p,,,,,,7.02p,
+8.0,"North Newark, N.J.|ERIE_NORTH_NEWARK_NJ",0,E,,7.59a,12.54p,1.20p,,5.30p,,7.07a,,7.04p,
+8.6,"Forest Hill, N.J.|ERIE_FOREST_HILL_NJ",1,E,,7.57a,12.56p,1.22p,,5.32p,,,,7.06p,
+9.5,"Belwood Park, N.J.|ERIE_BELWOOD_PARK_NJ",0,E,,,12.58p,1.25p,,5.34p,,,,,
+10.0,"Orchard Street, N.J.|ERIE_ORCHARD_STREET_NJ",0,E,,7.55a,1.00p,1.27p,,5.36p,,7.01a,,7.10p,
+10.3,"Bloomfield (Walnut Street), N.J.|ERIE_BLOOMFIELD_WALNUT_STREET_NJ",0,E,,7.53a,1.02p,1.29p,,5.38p,,,,7.12p,
+11.0,"Glen Ridge, N.J.|ERIE_GLEN_RIDGE_NJ",0,E,,7.51a,1.05p,1.32p,,5.40p,6.55a,6.58a,7.17a,7.14p,
+12.0,"Montclair, N.J.|ERIE_MONTCLAIR_NJ",1,E,,7.49a,1.08p,1.36p,5.33p,5.43p,6.53a,6.56a,7.15a,7.17p,
+12.9,"Watchung Avenue (Montclair), N.J.|ERIE_WATCHUNG_AVENUE_MONTCLAIR_NJ",0,E,4.32p,7.47a,1.11p,1.39p,5.36p,5.46p,6.50a,6.54a,7.12a,7.20p,
+13.8,"Upper Montclair, N.J.|ERIE_UPPER_MONTCLAIR_NJ",1,E,4.37p,7.45a,1.13p,1.41p,5.40p,5.48p,6.47a,6.52a,7.09a,7.23p,
+14.3,"Mountain Avenue, N.J.|ERIE_MOUNTAIN_AVENUE_NJ",0,E,4.39p,7.43a,1.16p,1.44p,5.42p,5.50p,6.45a,6.50a,7.06a,7.25p,
+14.9,"Montclair Heights, N.J.|ERIE_MONTCLAIR_HEIGHTS_NJ",0,E,4.41p,7.41a,1.18p,1.47p,5.44p,5.52p,6.43a,6.48a,7.04a,,
+16.5,"Great Notch, N.J.|ERIE_GREAT_NOTCH_NJ",1,E,,7.37a,1.23p,1.53p,5.49p,5.58p,6.39a,6.44a,,7.31p,5.06p
+18.5,"Cedar Grove, N.J.|ERIE_CEDAR_GROVE_NJ",0,E,4.49p,7.33a,1.28p,1.58p,5.54p,6.05p,6.34a,6.40a,6.57a,7.38p,5.11p
+20.2,"Verona, N.J.|ERIE_VERONA_NJ",1,E,4.54p,7.29a,1.34p,2.05p,6.02p,6.11p,6.30a,6.36a,6.53a,7.44p,~5.15p
+21.3,"Caldwell, N.J.|ERIE_CALDWELL_NJ",1,E,4.57p,7.26a,1.37p,2.08p,6.06p,6.14p,6.27a,6.33a,6.50a,7.48p,5.19p
+22.3,"Essex Fells, N.J.|ERIE_ESSEX_FELLS_NJ",1,E,5.00p,7.23a,1.40p,2.11p,6.09p,6.17p,6.22a,6.30a,6.45a,,5.22p

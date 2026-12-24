@@ -1,0 +1,20 @@
+# Erie Railroad, Official Guide, May 1948: line 10 of tools/erie_lines.py (the notes are with the transcriptions, timetables_erie/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=519 dir=down days="daily" kind=passenger
+#train col=c1 num=516 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Buffalo, N.Y.|CN_BUFFALO_LEHIGH_VALLEY_N_Y",1,E,4.10p,10.30a
+7.4,"Blasdell, N.Y.|ERIE_BLASDELL_NY",0,E,4.30p,10.11a
+13.3,"Hamburg, N.Y.|ERIE_HAMBURG_NY",1,E,4.44p,10.01a
+16.8,"Eden Valley, N.Y.|ERIE_EDEN_VALLEY_NY",0,E,,f9.51a
+19.1,"Eden Center, N.Y.|ERIE_EDEN_CENTER_NY",0,E,4.56p,9.48a
+23.4,"North Collins, N.Y.|ERIE_NORTH_COLLINS_NY",0,E,5.04p,9.38a
+27.3,"Lawtons, N.Y.|ERIE_LAWTONS_NY",0,E,5.11p,9.30a
+30.4,"Collins, N.Y.|ERIE_COLLINS_NY",0,E,5.18p,9.23a
+33.4,"Gowanda, N.Y.|ERIE_GOWANDA_NY",1,E,5.28p,9.19a
+38.0,"Dayton, N.Y.|ERIE_DAYTON_NY",1,E,5.43p,9.04a
+43.3,"South Dayton, N.Y.|ERIE_SOUTH_DAYTON_NY",0,E,5.54p,8.55a
+48.3,"Cherry Creek, N.Y.|ERIE_CHERRY_CREEK_NY",0,E,6.03p,8.46a
+52.6,"Conewango, N.Y.|ERIE_CONEWANGO_NY",0,E,6.11p,8.40a
+60.6,"Kennedy, N.Y.|ERIE_KENNEDY_NY",0,E,,8.29a
+66.4,"Falconer, N.Y.|ERIE_FALCONER_NY",1,E,6.30p,8.21a
+69.5,"Jamestown, N.Y.|ERIE_JAMESTOWN_NY",1,E,6.37p,8.15a
