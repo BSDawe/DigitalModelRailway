@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 505). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 506). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -47,7 +47,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   at levels 0-7 (finest 40 km, source detail; coarser levels simplified to about a pixel), in the page's projection. **Re-run it after any
   change to the water files or to the projection (`PROJ` in build_tiles.py must match `P` in the template)**, and commit `basemap/tiles/`.
   **The published tiles' water is Brendan's own layer (24 Nov 2026), which is not in the repo, with `basemap/patch_water.py` laid over it (V497: the coast from Barnegat to
-  Portsmouth with New York and Boston harbours, and the Yukon, Tanana and Nenana; V501: the lower Yukon and its delta). Do not rebuild the water from `water_*.json`: patch it (sources/water_patches/README.md).**
+  Portsmouth with New York and Boston harbours, and the Yukon, Tanana and Nenana; V501: the lower Yukon and its delta; V506: Havana and the Cuban coast from Cabanas to Cardenas). Do not rebuild the water from `water_*.json`: patch it (sources/water_patches/README.md).**
   The page (`TILES`, `tilesFor`, `loadTile` in the template) draws the tiles the view needs, a loaded parent standing in until a tile
   arrives. Borders: dashed, ink-soft at 45 %. The single-file page draws its inline water and no borders.
 - Track detail by view (V460; coarse.py): the step files carry a simplified route for each main line and lane (never more than 120 m out at the same mileage; the points either
@@ -450,6 +450,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 506: Havana harbour and the coast Cabanas - Cardenas (water patch "havana"); Port McNicoll's track straightened (track_fixes.REROUTE).
 - 505: the Western Maryland (Baltimore - Cumberland - Elkins - Durbin, 15 trains) and the Monon (Chicago - Indianapolis, - Louisville, French Lick, 10 trains), shortlines_build; the Erie off its yard tracks.
 - 504: the Erie between Griffith, Hammond and the Illinois line on its own track (Brendan's trace); the Erie into the Lehigh Valley Terminal, Buffalo, on his traces; the Arcade & Attica in orange.
 - 503: the Erie Railroad and the New Jersey & New York (erie_build, 309 trains); Youngstown Commerce Street and New York Central stations; through trains Cleveland - Pittsburgh and Buffalo - Pittsburgh.

@@ -17,6 +17,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Campbell's Creek Railroad (Guide page 428): skipped until his track scraper finishes.
 
 ## Ready to build (nothing wanted)
+- [ ] Track that runs to and fro over loose yard tracks away from a station, as at Port McNicoll (fixed V506 by track_fixes.REROUTE): look at Oban, Sask. (52.137, -108.154), St. Prosper - St. Stanislas, Que.
+  (46.626, -72.337), Villeroy, Que. (46.389, -71.883), Don, Toronto (43.657, -79.354), Brosseau (45.435, -73.460), Trenton Junction (44.113, -77.598), McGregor Bay (46.020, -81.770), Bedell (44.995, -75.633).
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
 - [ ] Unnumbered connecting trains still under a parent's number: sk_cn_t180. (S.P. and N.P. Tacoma done V497.)
 - [ ] "Expansion joints" and joined trains: every place a train is split without a printed stop, and every same-number meeting real_ends does not join, handled one way (as at Ogden).

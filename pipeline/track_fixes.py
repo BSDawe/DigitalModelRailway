@@ -33,8 +33,29 @@ def own_fix(viz):
             a, b = sorted((chain(pt), st['chain'] if st else chain(gid))); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
     return n
 
+# the track between two points of a line's route, by hand: line key, from, to, the points between (Port McNicoll: the trace ran to and fro over loose yard tracks; Brendan, 24 Dec 2026)
+REROUTE = [('oncp058p', (-79.80467, 44.73554), (-79.80368, 44.74463), [(-79.80460, 44.73720), (-79.80451, 44.73840), (-79.80446, 44.73946), (-79.80436, 44.74002)])]
+
+def reroute(viz):
+    import math
+    D = lambda p, q: math.hypot((p[0] - q[0]) * math.cos(math.radians(p[1])), p[1] - q[1]) * 111195; n = 0
+    for key, a, b, pts in REROUTE:
+        for L in viz['lines']:
+            if L['key'] != key: continue
+            R = L['route']; i, j = (min(range(len(R)), key=lambda k: D(R[k], p)) for p in (a, b))
+            if not i < j or D(R[i], a) > 30 or D(R[j], b) > 30: print('  !! track_fixes.REROUTE: no such place on', key); continue
+            new = []; c = R[i][2]; q = R[i]
+            for p in pts: c += D(q, p); q = p; new.append([p[0], p[1], round(c, 1)] + list(R[i][3:]))
+            c0, c1 = R[i][2], R[j][2]; d = c + D(q, R[j]) - c1
+            f = lambda x: x if x <= c0 else x + d if x >= c1 else c0 + (x - c0) * (c1 + d - c0) / (c1 - c0)      # chains beyond move; those between are stretched
+            L['route'] = R[:i + 1] + new + [[p[0], p[1], round(p[2] + d, 1)] + list(p[3:]) for p in R[j:]]
+            for s in L['stations']: s['chain'] = round(f(s['chain']), 1)
+            for s in L.get('segments', []): s['a'], s['b'] = round(f(s['a']), 1), round(f(s['b']), 1)
+            n += 1
+    return n
+
 def apply(viz):
-    n = 0
+    n = reroute(viz)
     for gid, keys in TRIM_BEFORE.items():
         for L in viz['lines']:
             if L['key'] not in keys: continue

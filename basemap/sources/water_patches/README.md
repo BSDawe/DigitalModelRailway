@@ -13,5 +13,7 @@ which reads the finished shapes in `basemap/sources/water_patches.json`:
   (`rivers_f` in the same package), given widths of about 660, 380 and 190 metres. The other rivers of Alaska are left out (Brendan, 23 December 2026).
 - **yukon_lower, yukon_delta** (Version 501): below Koyukuk the two river lines are the Yukon's banks, not two channels, so there the river is the GSHHS outline (1 to 4 km wide, with its islands).
   In the delta: Kwikpak, Apoon and Kwiguk Passes from World Data Bank II; Akulurak Pass, the head of Alakanuk Pass and the Andreafsky up to St. Mary's drawn by hand, approximately (`alaska_yukon_lower.py`).
+- **havana** (Version 506): Havana harbour and the coast from Cabañas to Cárdenas: the edge of the municipalities of Cuba, which is the shore with its wharves (OpenStreetMap, by way of geoBoundaries, CUB ADM2, ODbL;
+  `havana_harbour.py`, which reads the finished tiles for the old shore: run it only on tiles without the patch).
 
 The scripts here are the ones that made the shapes, kept as a record; their paths are to a working folder that is not in the repository.

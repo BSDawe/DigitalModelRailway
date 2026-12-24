@@ -5276,3 +5276,11 @@ State Line to 81st Street is still dashed.
 - The Erie ran over yard tracks at Middletown, Attica, Buffalo, Marion and Cleveland: every piece of the file counted the same. tools/erie_import.py now marks the yard pieces and erie_track.py makes them dearer (Brendan).
 - parallel.py: a railway that crosses a pair of side-by-side railways no longer breaks the pair (V504, Buffalo).
 - Files: tools/wm_monon_import.py (track), tools/wm_monon_gen.py (tables as printed), timetables_shortlines/wm_*, monon_*, traces/shortlines/wm.geojson, monon.geojson.
+
+## Version 506
+
+24 December 2026 (Brendan).
+
+- Havana: the harbour, with its wharves, the entrance and the bay arms, and the coast from Cabanas to Cardenas (Mariel, Matanzas and Varadero with it), which the map had as a coarse line without any harbour. The shore is the
+  edge of the municipalities (OpenStreetMap by way of geoBoundaries, ODbL): basemap/sources/water_patches/havana_harbour.py, patch "havana". It is today's shore. Beyond the two ends the old outline goes on, run together over 3 km.
+- Port McNicoll: the C.P. track ran to and fro over loose yard tracks for the last mile; now straight up to the wharf station (track_fixes.REROUTE). Eight more such places are listed in TODO.md.

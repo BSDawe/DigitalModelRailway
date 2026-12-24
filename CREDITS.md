@@ -50,6 +50,7 @@ the page.
   PyPI package `basemap-data-hires`; **New York City Department of City Planning** borough boundaries (by way of [dwillis/nyc-maps](https://github.com/dwillis/nyc-maps));
   **City of Boston** neighborhood boundaries (by way of [click_that_hood](https://github.com/codeforamerica/click_that_hood)); fitted to the **U.S. Census Bureau**'s
   1:500,000 county boundaries. How: `basemap/sources/water_patches/README.md`.
+- Havana harbour and the coast from Cabañas to Cárdenas, Cuba: municipal boundaries from **OpenStreetMap** (© OpenStreetMap contributors, ODbL), by way of **geoBoundaries** (William & Mary geoLab).
 - The Yukon, Tanana and Nenana rivers in Alaska: **World Data Bank II**, distributed with GSHHG; the lower Yukon's banks and islands: **GSHHG**.
 - Alaska Railroad river service: river miles from **AlaskaRails.org** (https://alaskarails.org/historical/river/index.html); the Agulleit from **Wikipedia**, "Steamboats of the Yukon River" (CC BY-SA).
 - U.S. towns: **U.S. Cities Database** (Kelvin S. do Prado, MIT licence) and **[GeoNames](https://www.geonames.org/)** (CC BY 4.0; used to check and correct small stations).
