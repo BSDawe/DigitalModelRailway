@@ -34,8 +34,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
-- [ ] Erie: Griffith - Hammond - State Line; the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); the Jamestown line into Buffalo
-  (last mile); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
+- [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: Norwood - Winton Place; the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).

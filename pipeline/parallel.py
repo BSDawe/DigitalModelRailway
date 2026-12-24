@@ -86,7 +86,7 @@ def apply(viz):
             o = min(b, key=lambda x: b[x][0])
             if frozenset((own, o)) not in SKIP: found.append((own, o, p[2], b[o][0]))
         for pr in sorted({(f[0], f[1]) for f in found}):
-            for r in _runs([f for f in found if (f[0], f[1]) == pr], 150):
+            for r in _runs([f for f in found if (f[0], f[1]) == pr], 250):   # 250: another railway crossing the pair does not cut it in two
                 e = sorted(f[3] for f in r); a, b = r[0][2] - 60, r[-1][2] + 60; m = e[len(e) // 2]
                 if b - a < RUN or not (m >= 2.5 if set(pr) & INTER else m >= APART and e[len(e) // 10] >= NEAR): continue
                 new = []

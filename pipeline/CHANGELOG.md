@@ -5252,3 +5252,12 @@ header. About 90 tables; some 30 had something to correct, most of it in the pag
   meets No. 523: Verona 5.15 for 5.12, estimated.
 - Dashed, no track on file: Griffith - Hammond - State Line, and the Chicago & Western Indiana from there to 81st Street; Buffalo, the last mile of the Jamestown line. Corning by the old line through the town (the bypass is of 1952).
 - Files: tools/erie_gen (tables as printed; gen.py), tools/erie_lines.py, erie_track.py, erie_build.py, timetables_erie/, traces/erie/.
+
+## Version 504
+
+24 December 2026. The Erie between Griffith, Hammond and the Illinois line on its own track, solid instead of a dashed straight line (Brendan's trace from Mississippi Rails; traces/erie/erie_links.geojson).
+Hammond station moved to the printed 8.3 miles from Griffith (timetables_erie/lines.json). The second piece he sent, Griffith to Merrillville, was in the file already. The Chicago & Western Indiana from
+State Line to 81st Street is still dashed.
+- Buffalo, on Brendan's two traces (same day): the Erie's trains cross to the Lehigh Valley's line at about Babcock Street and run over it into its terminal (they had run on to the Erie's old station tracks and then
+  square across); the Jamestown trains come up beside the Pennsylvania (his line kept 13 m west of the Pennsylvania's, so that both are drawn) and join the Erie's main line, no longer by the harbour branch. Nothing dashed is left in Buffalo.
+- The Arcade & Attica is orange (#C9661A, Claude's pick): its teal was too near the Erie's green, which it meets at Attica (Brendan).

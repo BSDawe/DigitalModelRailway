@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 503). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 504). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -450,6 +450,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 504: the Erie between Griffith, Hammond and the Illinois line on its own track (Brendan's trace); the Erie into the Lehigh Valley Terminal, Buffalo, on his traces; the Arcade & Attica in orange.
 - 503: the Erie Railroad and the New Jersey & New York (erie_build, 309 trains); Youngstown Commerce Street and New York Central stations; through trains Cleveland - Pittsburgh and Buffalo - Pittsburgh.
 - 502: the Bessemer & Lake Erie (over the Nickel Plate into Erie) and the Detroit, Toledo & Ironton, Springfield - Jackson, Ohio (shortlines_build).
 - 501: the Alaska Railroad's steamer Nenana (Nenana - Marshall) and the connecting Agulleit to St. Michael (ak_river_build, a model schedule); the lower Yukon at its true width, the delta's passes.
