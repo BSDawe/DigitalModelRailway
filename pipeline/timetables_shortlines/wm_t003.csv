@@ -1,0 +1,39 @@
+# Western Maryland Railway, Table 3, Cumberland - Elkins, April 25, 1948. Eastern time. f = flag stop. Nos. 9 and 10 are the trains Baltimore - Cumberland Nos. 3 and 2 (wm_t001.csv). Left out, no train stops there: Gleason, Schell, Wallman.
+#train col=No9 num=9 dir=down days="ex Sun" kind=passenger note="Western Maryland No. 9, daily except Sunday, through from Baltimore as No. 3 (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Western Maryland No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No10 num=10 dir=up days="ex Sun" kind=passenger note="Western Maryland No. 10, daily except Sunday, through to Baltimore as No. 2 (Official Guide, May 1948; Eastern time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=passenger note="Western Maryland No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No9,No1,No10,No4
+0.0,"Cumberland, Md.",1,MD,E,lv 2.45p,lv 7.05a,ar 11.30a,ar 5.55p
+5.4,"Seymour, Md.",0,MD,E,,f7.19a,f11.13a,f5.40p
+11.9,"Rawlings, Md.",0,MD,E,f3.08p,f7.28a,,
+15.0,"Black Oak, Md.",0,MD,E,,f7.35a,,f5.24p
+16.8,"Gerstell, W. Va.",0,WV,E,f3.18p,,f10.55a,
+21.5,"McCoole (Keyser), Md.",1,MD,E,3.27p,7.47a,10.45a,5.13p
+26.8,"Westernport, Md.",1,MD,E,3.36p,7.56a,10.34a,5.02p
+27.8,"Luke, Md.",0,MD,E,3.40p,8.00a,10.31a,4.59p
+28.2,"W. V. C. Junction, W. Va.",0,WV,E,f3.43p,f8.03a,f10.24a,f4.56p
+29.6,"Hampshire, W. Va.",0,WV,E,f3.51p,f8.06a,f10.22a,
+34.9,"Barnum, W. Va.",0,WV,E,f4.02p,f8.16a,f10.12a,f4.45p
+37.5,"Shaw, W. Va.",0,WV,E,4.05p,8.19a,10.04a,4.39p
+41.4,"Chaffee, W. Va.",0,WV,E,f4.15p,f8.29a,f9.56a,f4.31p
+44.7,"Blaine, W. Va.",0,WV,E,4.22p,8.36a,9.50a,4.24p
+46.4,"Harrison, W. Va.",0,WV,E,4.27p,8.41a,9.46a,4.19p
+57.1,"Steyer, Md.",0,MD,E,f4.49p,f9.02a,f9.24a,f3.57p
+59.1,"Gorman, Md.",0,MD,E,4.52p,9.07a,9.22a,3.53p
+61.5,"Bayard, W. Va.",0,WV,E,4.59p,9.13a,9.13a,3.46p
+64.0,"Wilson, W. Va.",0,WV,E,f5.04p,,f9.10a,
+66.7,"Henry, W. Va.",0,WV,E,f5.10p,f9.22a,f9.04a,f3.37p
+71.0,"Beechwood, W. Va.",0,WV,E,f5.19p,f9.29a,f8.54a,f3.27p
+74.9,"William, W. Va.",0,WV,E,,f9.36a,f8.44a,
+77.0,"Thomas, W. Va.",1,WV,E,5.32p,9.42a,8.38a,3.13p
+78.8,"Douglas, W. Va.",0,WV,E,f5.39p,9.47a,8.33a,3.08p
+87.0,"Hendricks, W. Va.",1,WV,E,6.04p,10.10a,8.10a,2.44p
+87.8,"Hambleton, W. Va.",0,WV,E,6.06p,10.12a,8.08a,2.42p
+90.3,"Parsons, W. Va.",1,WV,E,6.11p,10.17a,8.01a,2.35p
+92.7,"Porterwood, W. Va.",0,WV,E,f6.18p,f10.22a,f7.58a,
+94.2,"Moore, W. Va.",0,WV,E,,f10.25a,f7.55a,
+100.4,"Montrose, W. Va.",0,WV,E,6.33p,10.37a,7.41a,2.15p
+104.7,"Kerens, W. Va.",0,WV,E,6.40p,10.45a,7.35a,2.09p
+106.8,"Whyte, W. Va.",0,WV,E,,f10.50a,f7.31a,f2.05p
+112.1,"Elkins, W. Va.",1,WV,E,ar 6.55p,ar 11.00a,lv 7.20a,lv 1.55p

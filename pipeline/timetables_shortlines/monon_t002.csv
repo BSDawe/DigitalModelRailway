@@ -1,0 +1,31 @@
+# Chicago, Indianapolis & Louisville Railway (Monon), Table 1, April 25, 1948. Central time. f = flag stop. Chicago - Louisville. Left out, no train stops there: St. John, Dyer (Nos. 11 only), Thayer, Rose Lawn, Fair Oaks, Bainbridge, Cloverdale, Campbellsburg.
+# No. 6 stops at Shelby on signal on Sundays only, to take on passengers: a column for Sundays. The columns 3-23 and 4-24 are Nos. 3 and 4 as far as Bloomington, then Nos. 23 and 24 (monon_t003.csv).
+#train col=No3 num=3 dir=down days="daily" kind=passenger name="The Bluegrass" note="Monon No. 3, daily, with cars for French Lick (No. 23 from Bloomington) (Official Guide, May 1948; Central time)."
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="The Thoroughbred" note="Monon No. 5, daily (Official Guide, May 1948; Central time)."
+#train col=No6 num=6 dir=up days="ex Sun" kind=passenger name="The Thoroughbred" note="Monon No. 6, daily except Sunday, daily; on Sundays it also stops at Shelby (Official Guide, May 1948; Central time)."
+#train col=No6s num=6 dir=up days="Sun" kind=passenger name="The Thoroughbred" note="Monon No. 6, Sunday only, daily; Shelby on Sundays only, on signal, to take on passengers (Official Guide, May 1948; Central time)."
+#train col=No4 num=4 dir=up days="daily" kind=passenger name="The Bluegrass" note="Monon No. 4, daily, with cars from French Lick (No. 24 to Bloomington) (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No3,No5,No6,No6s,No4
+0.0,"Chicago (Dearborn Station), Ill.",1,IL,C,lv 11.05p,lv 1.35p,ar 7.55p,ar 7.55p,ar 7.40a
+6.6,"Englewood, Ill.",1,IL,C,11.19p,1.49p,7.41p,7.41p,7.26a
+20.7,"Hammond, Ind.",1,IN,C,11.43p,2.13p,7.15p,7.15p,7.01a
+29.0,"Dyer, Ind.",0,IN,C,,,,,
+39.5,"Cedar Lake, Ind.",0,IN,C,,,6.47p,6.47p,
+44.8,"Lowell, Ind.",1,IN,C,,2.43p,6.38p,6.38p,6.25a
+52.6,"Shelby, Ind.",0,IN,C,,,,f6.32p,
+73.0,"Rensselaer, Ind.",1,IN,C,12.38a,3.10p,6.03p,6.03p,5.51a
+88.4,"Monon, Ind.",1,IN,C,ar 12.55a / lv 12.59a,ar 3.26p / lv 3.28p,ar 5.44p / lv 5.47p,ar 5.44p / lv 5.47p,ar 5.29a / lv 5.34a
+95.8,"Reynolds, Ind.",1,IN,C,,f3.36p,,,
+120.0,"Lafayette, Ind.",1,IN,C,1.47a,4.15p,4.59p,4.59p,4.43a
+137.0,"Linden, Ind.",1,IN,C,2.12a,4.40p,4.30p,4.30p,4.15a
+147.3,"Crawfordsville, Ind.",1,IN,C,2.32a,4.56p,4.15p,4.15p,3.59a
+157.8,"Ladoga, Ind.",0,IN,C,,5.09p,,,
+162.2,"Roachdale, Ind.",1,IN,C,2.53a,5.16p,3.54p,3.54p,3.36a
+177.8,"Greencastle, Ind.",1,IN,C,3.10a,5.38p,3.35p,3.35p,3.10a
+220.5,"Bloomington, Ind.",1,IN,C,4.21a,6.37p,2.41p,2.41p,2.02a
+245.8,"Bedford, Ind.",1,IN,C,5.05a,7.17p,2.00p,2.00p,1.08a
+255.3,"Mitchell, Ind.",1,IN,C,5.22a,7.32p,1.43p,1.43p,12.51a
+261.5,"Orleans, Ind.",1,IN,C,5.35a,7.48p,1.32p,1.32p,12.39a
+282.1,"Salem, Ind.",1,IN,C,5.59a,8.10p,1.12p,1.12p,12.19a
+317.5,"New Albany, Ind.",1,IN,C,6.57a,8.57p,12.28p,12.28p,11.28p
+324.1,"Louisville (Union Station), Ky.",1,KY,C,ar 7.30a,ar 9.25p,lv 12.01p,lv 12.01p,lv 11.00p

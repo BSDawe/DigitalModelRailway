@@ -1,0 +1,71 @@
+"""timetables_shortlines/wm_t00*.csv and monon_t00*.csv: the Western Maryland (Official Guide, May 1948, pages 448 - 449) and the Monon (page 453), tables dated April 25, 1948, from Brendan's images
+(24 Dec 2026). One word a station, top to bottom; '-' no time. Run: python3 tools/wm_monon_gen.py"""
+import csv, os
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+def out(name, head, st, trains, tz, src):
+    """st: (mile, name, principal); trains: (column, number, direction, days, kind, extra note, train name, times)"""
+    n = len(st); fh = open(os.path.join(H, 'timetables_shortlines', name + '.csv'), 'w', newline=''); fh.write(''.join('# ' + h + '\n' for h in head)); T = []
+    for col, num, d, days, kind, note, nm, t in trains:
+        t = t.split(); assert len(t) == n, (name, col, len(t), n); i = [k for k, x in enumerate(t) if x != '-']; a, b = (i[0], i[-1]) if d == 'down' else (i[-1], i[0])
+        t = [('' if x == '-' else x.replace('/', ' / lv ') if '/' in x else x) for x in t]; t = ['ar ' + x if ' / lv ' in x else x for x in t]
+        t[a] = 'lv ' + t[a]; t[b] = 'ar ' + t[b]; T.append(t)
+        when = {'daily': 'daily', 'ex Sun': 'daily except Sunday', 'Sun': 'Sunday only', 'Sat': 'Saturday only'}.get(days, '')
+        fh.write(f'#train col={col} num={num} dir={d} days="{days}" kind={kind} ' + (f'name="{nm}" ' if nm else '') + f'note="{src} No. {num}' + (', ' + when if when else '') + (', ' if note else '') + note + f' (Official Guide, May 1948; {tz[1]} time)."\n')
+    w = csv.writer(fh, lineterminator='\n'); w.writerow(['mile', 'station', 'principal', 'prov', 'tz'] + [x[0] for x in trains])
+    for k, (m, s, p) in enumerate(st): w.writerow([m, s, p, {'Md.': 'MD', 'W. Va.': 'WV', 'Pa.': 'PA', 'Ind.': 'IN', 'Ill.': 'IL', 'Ky.': 'KY'}[s.split(', ')[-1]], tz[0]] + [t[k] for t in T])
+def S(txt, tag, big): return [(float(a), b.strip() + (', ' + tag if ', ' not in b else ''), int(b.strip().split(',')[0] in big)) for a, b in (x.strip().split(' ', 1) for x in txt.split(';'))]
+E, C = ('E', 'Eastern'), ('C', 'Central')
+WM = S('0 Baltimore (Hillen Station); 1.0 Baltimore (Pennsylvania Station); 3.9 Walbrook (Baltimore); 6.8 Arlington; 9.4 Howardville; 9.8 Sudbrook; 10.7 Pikesville; 11.8 Mount Wilson; 12.4 McDonogh; 14.7 Owings Mills; 16.4 Gwynnbrook; '
+  "18.5 St. George's; 19.4 Glyndon; 20.2 Glen Morris; 23.4 Cedarhurst; 26.8 Patapsco; 28.7 Carrollton; 30.7 Tannery; 33.7 Westminster; 36.6 Avondale; 37.8 Medford; 41.2 New Windsor; 43.5 Linwood; 45.4 Union Bridge; 48.3 Middleburg; "
+  "49.3 Keymar; 51.1 Detour; 54.2 Rocky Ridge; 55.8 Loy's; 59.1 Thurmont; 63.9 Deerfield; 66.0 Sabillasville; 68.5 Sanatorium; 69.1 Blue Ridge; 69.8 Highfield; 70.4 Camp Ritchie; 71.7 Pen-Mar; 75.3 Edgemont; 77.9 Smithsburg; "
+  '81.3 Chewsville; 84.2 Security; 85.7 Potomac Avenue (Hagerstown); 86.8 Hagerstown; 93.0 Williamsport; 95.3 Pinesburg; 97.2 Charlton; 99.7 Big Spring; 105.3 Big Pool; 115.6 Hancock; 127.1 Pearre; 130.8 Little Orleans; '
+  "135.7 Green Ridge; 142.3 Keifer's; 151.0 Oldtown; 157.5 Spring Gap; 165.8 Cumberland", 'Md.', {'Baltimore (Hillen Station)', 'Baltimore (Pennsylvania Station)', 'Glyndon', 'Westminster', 'New Windsor', 'Union Bridge', 'Keymar', 'Rocky Ridge', 'Thurmont', 'Blue Ridge', 'Highfield', 'Smithsburg', 'Hagerstown', 'Williamsport', 'Hancock', 'Cumberland'})
+W0 = ' -' * 13; HOL = 'not on Independence Day, observed Monday, July 5'
+out('wm_t001', ['Western Maryland Railway, Tables 1 and 2, Baltimore - Hagerstown - Cumberland, April 25, 1948. Eastern time. f = flag stop.',
+  'Left out, no train stops there: Lawndale (25.1), Graceham (57.6), Park Head, Moffet, Cohill, Woodmont Club, Campbells, Jerome, Town Creek. Table 2 counts its miles from Hagerstown (86.8).',
+  'Columns 3-9 and 10-2: No. 3 and No. 2 here; between Cumberland and Elkins (Table 3) the same trains are Nos. 9 and 10. The page does not say where the number changes.',
+  'Nos. 21, 121 and 20 do not run on Independence Day or on the Monday after when it falls on a Sunday (the sign at the head of the column): not on Monday, July 5, 1948.',
+  'Emmitsburg and Waynesboro ("see notice to passengers"): buses. Thurmont - Frederick: the Potomac Edison (hf_build). Odd as printed: No. 103 Sanatorium 10.33 - Blue Ridge 10.42 (0.6 mile), No. 2 Walbrook 4.56 - Pennsylvania Station 5.12.'], WM, [
+ ('No103', 103, 'down', 'Sun', 'passenger', '', '', '8.10a 8.15a 8.24a 8.32a - - - - - - - - f8.53a - f9.02a 9.09a f9.13a - 9.21a - - 9.36a - 9.45a - f9.53a - f10.04a - 10.11a - - 10.33a 10.42a f10.44a f10.49a 10.54a f11.02a f11.07a f11.14a f11.19a f11.23a 11.30a' + W0),
+ ('No21', 21, 'down', 'Tue,Wed,Thu,Fri', 'passenger', 'daily except Saturday and Sunday, ' + HOL, '', '4.30p 4.35p 4.43p f4.52p f4.57p f4.59p f5.02p f5.05p f5.07p f5.12p f5.15p f5.19p 5.22p f5.24p f5.30p f5.38p f5.42p f5.45p 5.49p f5.59p f6.02p 6.09p f6.15p 6.20p' + ' -' * 19 + W0),
+ ('No5', 5, 'down', 'ex Sun', 'passenger', '', '', "2.45p 2.55p 3.02p f3.10p - f3.15p - f3.19p f3.20p f3.25p - - 3.34p - f3.42p f3.49p - f3.57p 4.01p - f4.11p 4.17p f4.22p 4.24p f4.30p 4.31p f4.36p f4.41p f4.44p 4.48p - f5.03p 5.10p 5.13p f5.14p f5.16p f5.20p f5.26p f5.31p - - f5.45p 5.50p" + W0),
+ ('No121', 121, 'down', 'Sat', 'passenger', '', '', '12.20p 12.25p 12.33p f12.42p f12.47p f12.49p f12.52p f12.55p f12.57p f1.02p f1.05p f1.09p 1.12p f1.14p f1.20p f1.28p f1.32p f1.35p 1.39p f1.49p f1.52p 1.59p f2.05p 2.10p' + ' -' * 19 + W0),
+ ('No3', 3, 'down', 'ex Sun', 'passenger', 'No. 9 from Cumberland to Elkins', '', '8.25a 8.32a 8.41a f8.49a - - - f8.57a - f9.03a - - 9.13a - f9.22a f9.29a f9.34a f9.38a 9.42a - f9.57a 10.03a f10.08a 10.12a - 10.19a - f10.31a - 10.40a - - f11.10a f11.13a f11.15a - f11.21a f11.27a f11.32a - f11.42a - 11.50a/11.59a '
+   '12.15p f12.20p f12.24p 12.28p 12.36p 12.54p f1.20p 1.26p f1.36p f1.46p 2.02p f2.12p 2.30p'),
+ ('No20', 20, 'up', 'Tue,Wed,Thu,Fri,Sat', 'passenger', 'daily except Sunday, ' + HOL, '', '6.51a 6.47a 6.39a f6.33a f6.28a f6.26a f6.23a f6.19a f6.17a f6.12a f6.08a f6.04a 6.00a f5.56a f5.50a f5.44a f5.39a f5.34a 5.25a f5.20a f5.17a 5.10a f5.03a 5.00a' + ' -' * 19 + W0),
+ ('No6', 6, 'up', 'ex Sun', 'passenger', '', '', '9.10a 9.03a 8.55a f8.49a - f8.44a - - f8.39a f8.36a - - 8.29a - f8.20a f8.13a f8.07a f8.04a 7.57a - f7.48a 7.42a f7.34a 7.32a f7.26a f7.24a f7.18a f7.12a - 7.01a f6.52a f6.49a f6.44a 6.42a f6.37a f6.36a f6.31a f6.24a f6.18a - f6.08a f6.05a 6.00a' + W0),
+ ('No2', 2, 'up', 'ex Sun', 'passenger', 'No. 10 from Elkins to Cumberland', '', '5.15p 5.12p 4.56p f4.50p - - - - - 4.40p - - 4.33p - f4.23p f4.16p f4.12p - 4.01p - f3.54p 3.48p - 3.41p - 3.34p - f3.24p - 3.14p - - f2.57p f2.54p f2.49p - f2.43p - f2.30p - - - 2.08p/2.14p '
+   '1.53p - - 1.42p 1.33p 1.15p f12.55p 12.48p f12.39p f12.29p 12.15p f12.05p 11.45a'),
+ ('No104', 104, 'up', 'Sun', 'passenger', '', '', '6.40p 6.35p 6.27p f6.20p - - - - - - - - 5.57p - f5.47p 5.41p f5.36p - 5.25p - - 5.12p - 5.03p - f4.56p - f4.46p - 4.34p - - 4.18p 4.15p f4.08p f4.07p f4.02p f3.54p 3.49p f3.43p f3.39p f3.35p 3.30p' + W0)], E, 'Western Maryland')
+W3 = S('0 Cumberland, Md.; 5.4 Seymour, Md.; 11.9 Rawlings, Md.; 15.0 Black Oak, Md.; 16.8 Gerstell, W. Va.; 21.5 McCoole (Keyser), Md.; 26.8 Westernport, Md.; 27.8 Luke, Md.; 28.2 W. V. C. Junction, W. Va.; 29.6 Hampshire; 34.9 Barnum; 37.5 Shaw; 41.4 Chaffee; 44.7 Blaine; '
+  '46.4 Harrison; 57.1 Steyer, Md.; 59.1 Gorman, Md.; 61.5 Bayard; 64.0 Wilson; 66.7 Henry; 71.0 Beechwood; 74.9 William; 77.0 Thomas; 78.8 Douglas; 87.0 Hendricks; 87.8 Hambleton; 90.3 Parsons; 92.7 Porterwood; 94.2 Moore; 100.4 Montrose; 104.7 Kerens; 106.8 Whyte; 112.1 Elkins',
+  'W. Va.', {'Cumberland', 'McCoole (Keyser)', 'Westernport', 'Thomas', 'Hendricks', 'Parsons', 'Elkins'})
+out('wm_t003', ['Western Maryland Railway, Table 3, Cumberland - Elkins, April 25, 1948. Eastern time. f = flag stop. Nos. 9 and 10 are the trains Baltimore - Cumberland Nos. 3 and 2 (wm_t001.csv). Left out, no train stops there: Gleason, Schell, Wallman.'], W3, [
+ ('No9', 9, 'down', 'ex Sun', 'passenger', 'through from Baltimore as No. 3', '', '2.45p - f3.08p - f3.18p 3.27p 3.36p 3.40p f3.43p f3.51p f4.02p 4.05p f4.15p 4.22p 4.27p f4.49p 4.52p 4.59p f5.04p f5.10p f5.19p - 5.32p f5.39p 6.04p 6.06p 6.11p f6.18p - 6.33p 6.40p - 6.55p'),
+ ('No1', 1, 'down', 'ex Sun', 'passenger', '', '', '7.05a f7.19a f7.28a f7.35a - 7.47a 7.56a 8.00a f8.03a f8.06a f8.16a 8.19a f8.29a 8.36a 8.41a f9.02a 9.07a 9.13a - f9.22a f9.29a f9.36a 9.42a 9.47a 10.10a 10.12a 10.17a f10.22a f10.25a 10.37a 10.45a f10.50a 11.00a'),
+ ('No10', 10, 'up', 'ex Sun', 'passenger', 'through to Baltimore as No. 2', '', '11.30a f11.13a - - f10.55a 10.45a 10.34a 10.31a f10.24a f10.22a f10.12a 10.04a f9.56a 9.50a 9.46a f9.24a 9.22a 9.13a f9.10a f9.04a f8.54a f8.44a 8.38a 8.33a 8.10a 8.08a 8.01a f7.58a f7.55a 7.41a 7.35a f7.31a 7.20a'),
+ ('No4', 4, 'up', 'ex Sun', 'passenger', '', '', '5.55p f5.40p - f5.24p - 5.13p 5.02p 4.59p f4.56p - f4.45p 4.39p f4.31p 4.24p 4.19p f3.57p 3.53p 3.46p - f3.37p f3.27p - 3.13p 3.08p 2.44p 2.42p 2.35p - - 2.15p 2.09p f2.05p 1.55p')], E, 'Western Maryland')
+W4 = S('0 Elkins; 2.9 Canfield; 6.1 Lumber; 7.7 Meadows; 9.5 Faulkner; 10.2 Bowden; 13.1 Weese; 15.7 Flint; 17.0 Walker; 18.8 Bemis; 21.8 Cheat Junction; 24.5 Glady; 27.9 Beulah; 31.2 Wildell; 36.4 May; 44.8 Olive; 47.1 Durbin', 'W. Va.', {'Elkins', 'Durbin'})
+out('wm_t004', ['Western Maryland Railway, Table 4, Elkins - Durbin, April 25, 1948: mixed trains. Eastern time. f = flag stop. At Durbin a Chesapeake & Ohio motor train connects for Ronceverte (its times are on the page; not entered, it is the C.&O.\'s).'], W4, [
+ ('No153', 153, 'down', 'ex Sun', 'mixed', '', '', '11.05a f11.13a f11.22a f11.27a f11.30a 11.34a f11.42a f11.49a f11.53a 11.59a f12.09p 12.18p f12.28p f12.38p f12.54p f1.22p 1.30p'),
+ ('No154', 154, 'up', 'ex Sun', 'mixed', '', '', '4.30p f4.19p f4.08p f4.03p f4.00p 3.56p f3.48p f3.41p f3.37p 3.31p f3.21p 3.12p f3.02p f2.52p f2.36p f2.08p 2.00p')], E, 'Western Maryland')
+N = '0 Chicago (Dearborn Station), Ill.; 6.6 Englewood, Ill.; 20.7 Hammond; 29.0 Dyer; 39.5 Cedar Lake; 44.8 Lowell; 52.6 Shelby; 73.0 Rensselaer; 88.4 Monon'
+BIG = {'Chicago (Dearborn Station)', 'Englewood', 'Hammond', 'Lowell', 'Rensselaer', 'Monon', 'Monticello', 'Delphi', 'Frankfort', 'Indianapolis (Union Station)', 'Reynolds', 'Lafayette', 'Linden', 'Crawfordsville', 'Roachdale', 'Greencastle', 'Bloomington', 'Bedford', 'Mitchell', 'Orleans', 'Salem', 'New Albany', 'Louisville (Union Station)', 'Paoli', 'West Baden', 'French Lick'}
+HD = 'Chicago, Indianapolis & Louisville Railway (Monon), Table 1, April 25, 1948. Central time. f = flag stop. '
+out('monon_t001', [HD + 'Chicago - Indianapolis. Left out, no train stops there: St. John, Thayer, Rose Lawn, Fair Oaks, Rossville, Kirklin, Westfield, Carmel. The bus is not entered.'], S(N + '; 98.6 Monticello; 111.0 Delphi; 136.0 Frankfort; 155.4 Sheridan; 178.5 Boulevard Station (Indianapolis); 183.5 Indianapolis (Union Station)', 'Ind.', BIG), [
+ ('No15', 15, 'down', 'daily', 'passenger', 'Englewood only to take on passengers, Lowell only to let off passengers from Chicago and Hammond', 'The Hoosier', '5.15p 5.29p 5.53p - - 6.22p - 6.48p 7.03p/7.05p 7.18p 7.34p 8.05p - 8.53p 9.15p'),
+ ('No11', 11, 'down', 'daily', 'passenger', '', 'The Tippecanoe', '8.05a 8.19a 8.43a f8.55a 9.09a 9.22a f9.30a 9.52a 10.07a/10.09a 10.23a 10.39a 11.10a 11.31a 12.01p 12.20p'),
+ ('No12', 12, 'up', 'daily', 'passenger', '', 'The Tippecanoe', '10.35a 10.21a 9.55a - - f9.22a - 8.54a 8.38a/8.40a 8.24a 8.08a 7.33a 7.14a 6.45a 6.30a'),
+ ('No14', 14, 'up', 'daily', 'passenger', '', 'The Hoosier', '9.15p 9.01p 8.35p - - - - 7.36p 7.20p/7.22p 7.04p 6.48p 6.15p - 5.30p 5.15p')], C, 'Monon')
+out('monon_t002', [HD + 'Chicago - Louisville. Left out, no train stops there: St. John, Dyer (Nos. 11 only), Thayer, Rose Lawn, Fair Oaks, Bainbridge, Cloverdale, Campbellsburg.',
+  'No. 6 stops at Shelby on signal on Sundays only, to take on passengers: a column for Sundays. The columns 3-23 and 4-24 are Nos. 3 and 4 as far as Bloomington, then Nos. 23 and 24 (monon_t003.csv).'], S(N + '; 95.8 Reynolds; 120.0 Lafayette; 137.0 Linden; 147.3 Crawfordsville; 157.8 Ladoga; '
+  '162.2 Roachdale; 177.8 Greencastle; 220.5 Bloomington; 245.8 Bedford; 255.3 Mitchell; 261.5 Orleans; 282.1 Salem; 317.5 New Albany; 324.1 Louisville (Union Station), Ky.', 'Ind.', BIG), [
+ ('No3', 3, 'down', 'daily', 'passenger', 'with cars for French Lick (No. 23 from Bloomington)', 'The Bluegrass', '11.05p 11.19p 11.43p - - - - 12.38a 12.55a/12.59a - 1.47a 2.12a 2.32a - 2.53a 3.10a 4.21a 5.05a 5.22a 5.35a 5.59a 6.57a 7.30a'),
+ ('No5', 5, 'down', 'daily', 'passenger', '', 'The Thoroughbred', '1.35p 1.49p 2.13p - - 2.43p - 3.10p 3.26p/3.28p f3.36p 4.15p 4.40p 4.56p 5.09p 5.16p 5.38p 6.37p 7.17p 7.32p 7.48p 8.10p 8.57p 9.25p'),
+ ('No6', 6, 'up', 'ex Sun', 'passenger', 'daily; on Sundays it also stops at Shelby', 'The Thoroughbred', '7.55p 7.41p 7.15p - 6.47p 6.38p - 6.03p 5.44p/5.47p - 4.59p 4.30p 4.15p - 3.54p 3.35p 2.41p 2.00p 1.43p 1.32p 1.12p 12.28p 12.01p'),
+ ('No6s', 6, 'up', 'Sun', 'passenger', 'daily; Shelby on Sundays only, on signal, to take on passengers', 'The Thoroughbred', '7.55p 7.41p 7.15p - 6.47p 6.38p f6.32p 6.03p 5.44p/5.47p - 4.59p 4.30p 4.15p - 3.54p 3.35p 2.41p 2.00p 1.43p 1.32p 1.12p 12.28p 12.01p'),
+ ('No4', 4, 'up', 'daily', 'passenger', 'with cars from French Lick (No. 24 to Bloomington)', 'The Bluegrass', '7.40a 7.26a 7.01a - - 6.25a - 5.51a 5.29a/5.34a - 4.43a 4.15a 3.59a - 3.36a 3.10a 2.02a 1.08a 12.51a 12.39a 12.19a 11.28p 11.00p')], C, 'Monon')
+out('monon_t003', [HD + 'Bloomington - French Lick: Nos. 23 and 24, which carry the through cars of the Bluegrass (Nos. 3 and 4). The other times printed for this branch, with a double dagger, are motor buses.'],
+  S('220.5 Bloomington; 245.8 Bedford; 255.3 Mitchell; 261.5 Orleans; 269.1 Paoli; 278.1 West Baden; 279.2 French Lick', 'Ind.', BIG), [
+ ('No23', 23, 'down', 'daily', 'passenger', 'with the through cars from Chicago off No. 3', 'The Bluegrass', '5.40a 6.23a 6.41a 6.55a 7.15a 7.35a 7.45a'),
+ ('No24', 24, 'up', 'daily', 'passenger', 'with the through cars for Chicago, taken on by No. 4', 'The Bluegrass', '11.30p 10.53p 10.30p 10.15p 9.55p 9.35p 9.30p')], C, 'Monon')

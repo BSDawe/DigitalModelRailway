@@ -1,0 +1,71 @@
+# Western Maryland Railway, Tables 1 and 2, Baltimore - Hagerstown - Cumberland, April 25, 1948. Eastern time. f = flag stop.
+# Left out, no train stops there: Lawndale (25.1), Graceham (57.6), Park Head, Moffet, Cohill, Woodmont Club, Campbells, Jerome, Town Creek. Table 2 counts its miles from Hagerstown (86.8).
+# Columns 3-9 and 10-2: No. 3 and No. 2 here; between Cumberland and Elkins (Table 3) the same trains are Nos. 9 and 10. The page does not say where the number changes.
+# Nos. 21, 121 and 20 do not run on Independence Day or on the Monday after when it falls on a Sunday (the sign at the head of the column): not on Monday, July 5, 1948.
+# Emmitsburg and Waynesboro ("see notice to passengers"): buses. Thurmont - Frederick: the Potomac Edison (hf_build). Odd as printed: No. 103 Sanatorium 10.33 - Blue Ridge 10.42 (0.6 mile), No. 2 Walbrook 4.56 - Pennsylvania Station 5.12.
+#train col=No103 num=103 dir=down days="Sun" kind=passenger note="Western Maryland No. 103, Sunday only (Official Guide, May 1948; Eastern time)."
+#train col=No21 num=21 dir=down days="Tue,Wed,Thu,Fri" kind=passenger note="Western Maryland No. 21, daily except Saturday and Sunday, not on Independence Day, observed Monday, July 5 (Official Guide, May 1948; Eastern time)."
+#train col=No5 num=5 dir=down days="ex Sun" kind=passenger note="Western Maryland No. 5, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No121 num=121 dir=down days="Sat" kind=passenger note="Western Maryland No. 121, Saturday only (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Western Maryland No. 3, daily except Sunday, No. 9 from Cumberland to Elkins (Official Guide, May 1948; Eastern time)."
+#train col=No20 num=20 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger note="Western Maryland No. 20, daily except Sunday, not on Independence Day, observed Monday, July 5 (Official Guide, May 1948; Eastern time)."
+#train col=No6 num=6 dir=up days="ex Sun" kind=passenger note="Western Maryland No. 6, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Western Maryland No. 2, daily except Sunday, No. 10 from Elkins to Cumberland (Official Guide, May 1948; Eastern time)."
+#train col=No104 num=104 dir=up days="Sun" kind=passenger note="Western Maryland No. 104, Sunday only (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No103,No21,No5,No121,No3,No20,No6,No2,No104
+0.0,"Baltimore (Hillen Station), Md.",1,MD,E,lv 8.10a,lv 4.30p,lv 2.45p,lv 12.20p,lv 8.25a,ar 6.51a,ar 9.10a,ar 5.15p,ar 6.40p
+1.0,"Baltimore (Pennsylvania Station), Md.",1,MD,E,8.15a,4.35p,2.55p,12.25p,8.32a,6.47a,9.03a,5.12p,6.35p
+3.9,"Walbrook (Baltimore), Md.",0,MD,E,8.24a,4.43p,3.02p,12.33p,8.41a,6.39a,8.55a,4.56p,6.27p
+6.8,"Arlington, Md.",0,MD,E,8.32a,f4.52p,f3.10p,f12.42p,f8.49a,f6.33a,f8.49a,f4.50p,f6.20p
+9.4,"Howardville, Md.",0,MD,E,,f4.57p,,f12.47p,,f6.28a,,,
+9.8,"Sudbrook, Md.",0,MD,E,,f4.59p,f3.15p,f12.49p,,f6.26a,f8.44a,,
+10.7,"Pikesville, Md.",0,MD,E,,f5.02p,,f12.52p,,f6.23a,,,
+11.8,"Mount Wilson, Md.",0,MD,E,,f5.05p,f3.19p,f12.55p,f8.57a,f6.19a,,,
+12.4,"McDonogh, Md.",0,MD,E,,f5.07p,f3.20p,f12.57p,,f6.17a,f8.39a,,
+14.7,"Owings Mills, Md.",0,MD,E,,f5.12p,f3.25p,f1.02p,f9.03a,f6.12a,f8.36a,4.40p,
+16.4,"Gwynnbrook, Md.",0,MD,E,,f5.15p,,f1.05p,,f6.08a,,,
+18.5,"St. George's, Md.",0,MD,E,,f5.19p,,f1.09p,,f6.04a,,,
+19.4,"Glyndon, Md.",1,MD,E,f8.53a,5.22p,3.34p,1.12p,9.13a,6.00a,8.29a,4.33p,5.57p
+20.2,"Glen Morris, Md.",0,MD,E,,f5.24p,,f1.14p,,f5.56a,,,
+23.4,"Cedarhurst, Md.",0,MD,E,f9.02a,f5.30p,f3.42p,f1.20p,f9.22a,f5.50a,f8.20a,f4.23p,f5.47p
+26.8,"Patapsco, Md.",0,MD,E,9.09a,f5.38p,f3.49p,f1.28p,f9.29a,f5.44a,f8.13a,f4.16p,5.41p
+28.7,"Carrollton, Md.",0,MD,E,f9.13a,f5.42p,,f1.32p,f9.34a,f5.39a,f8.07a,f4.12p,f5.36p
+30.7,"Tannery, Md.",0,MD,E,,f5.45p,f3.57p,f1.35p,f9.38a,f5.34a,f8.04a,,
+33.7,"Westminster, Md.",1,MD,E,9.21a,5.49p,4.01p,1.39p,9.42a,5.25a,7.57a,4.01p,5.25p
+36.6,"Avondale, Md.",0,MD,E,,f5.59p,,f1.49p,,f5.20a,,,
+37.8,"Medford, Md.",0,MD,E,,f6.02p,f4.11p,f1.52p,f9.57a,f5.17a,f7.48a,f3.54p,
+41.2,"New Windsor, Md.",1,MD,E,9.36a,6.09p,4.17p,1.59p,10.03a,5.10a,7.42a,3.48p,5.12p
+43.5,"Linwood, Md.",0,MD,E,,f6.15p,f4.22p,f2.05p,f10.08a,f5.03a,f7.34a,,
+45.4,"Union Bridge, Md.",1,MD,E,9.45a,ar 6.20p,4.24p,ar 2.10p,10.12a,lv 5.00a,7.32a,3.41p,5.03p
+48.3,"Middleburg, Md.",0,MD,E,,,f4.30p,,,,f7.26a,,
+49.3,"Keymar, Md.",1,MD,E,f9.53a,,4.31p,,10.19a,,f7.24a,3.34p,f4.56p
+51.1,"Detour, Md.",0,MD,E,,,f4.36p,,,,f7.18a,,
+54.2,"Rocky Ridge, Md.",1,MD,E,f10.04a,,f4.41p,,f10.31a,,f7.12a,f3.24p,f4.46p
+55.8,"Loy's, Md.",0,MD,E,,,f4.44p,,,,,,
+59.1,"Thurmont, Md.",1,MD,E,10.11a,,4.48p,,10.40a,,7.01a,3.14p,4.34p
+63.9,"Deerfield, Md.",0,MD,E,,,,,,,f6.52a,,
+66.0,"Sabillasville, Md.",0,MD,E,,,f5.03p,,,,f6.49a,,
+68.5,"Sanatorium, Md.",0,MD,E,10.33a,,5.10p,,f11.10a,,f6.44a,f2.57p,4.18p
+69.1,"Blue Ridge, Md.",1,MD,E,10.42a,,5.13p,,f11.13a,,6.42a,f2.54p,4.15p
+69.8,"Highfield, Md.",1,MD,E,f10.44a,,f5.14p,,f11.15a,,f6.37a,f2.49p,f4.08p
+70.4,"Camp Ritchie, Md.",0,MD,E,f10.49a,,f5.16p,,,,f6.36a,,f4.07p
+71.7,"Pen-Mar, Md.",0,MD,E,10.54a,,f5.20p,,f11.21a,,f6.31a,f2.43p,f4.02p
+75.3,"Edgemont, Md.",0,MD,E,f11.02a,,f5.26p,,f11.27a,,f6.24a,,f3.54p
+77.9,"Smithsburg, Md.",1,MD,E,f11.07a,,f5.31p,,f11.32a,,f6.18a,f2.30p,3.49p
+81.3,"Chewsville, Md.",0,MD,E,f11.14a,,,,,,,,f3.43p
+84.2,"Security, Md.",0,MD,E,f11.19a,,,,f11.42a,,f6.08a,,f3.39p
+85.7,"Potomac Avenue (Hagerstown), Md.",0,MD,E,f11.23a,,f5.45p,,,,f6.05a,,f3.35p
+86.8,"Hagerstown, Md.",1,MD,E,ar 11.30a,,ar 5.50p,,ar 11.50a / lv 11.59a,,lv 6.00a,ar 2.08p / lv 2.14p,lv 3.30p
+93.0,"Williamsport, Md.",1,MD,E,,,,,12.15p,,,1.53p,
+95.3,"Pinesburg, Md.",0,MD,E,,,,,f12.20p,,,,
+97.2,"Charlton, Md.",0,MD,E,,,,,f12.24p,,,,
+99.7,"Big Spring, Md.",0,MD,E,,,,,12.28p,,,1.42p,
+105.3,"Big Pool, Md.",0,MD,E,,,,,12.36p,,,1.33p,
+115.6,"Hancock, Md.",1,MD,E,,,,,12.54p,,,1.15p,
+127.1,"Pearre, Md.",0,MD,E,,,,,f1.20p,,,f12.55p,
+130.8,"Little Orleans, Md.",0,MD,E,,,,,1.26p,,,12.48p,
+135.7,"Green Ridge, Md.",0,MD,E,,,,,f1.36p,,,f12.39p,
+142.3,"Keifer's, Md.",0,MD,E,,,,,f1.46p,,,f12.29p,
+151.0,"Oldtown, Md.",0,MD,E,,,,,2.02p,,,12.15p,
+157.5,"Spring Gap, Md.",0,MD,E,,,,,f2.12p,,,f12.05p,
+165.8,"Cumberland, Md.",1,MD,E,,,,,ar 2.30p,,,lv 11.45a,

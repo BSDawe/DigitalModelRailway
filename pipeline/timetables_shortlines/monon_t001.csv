@@ -1,0 +1,21 @@
+# Chicago, Indianapolis & Louisville Railway (Monon), Table 1, April 25, 1948. Central time. f = flag stop. Chicago - Indianapolis. Left out, no train stops there: St. John, Thayer, Rose Lawn, Fair Oaks, Rossville, Kirklin, Westfield, Carmel. The bus is not entered.
+#train col=No15 num=15 dir=down days="daily" kind=passenger name="The Hoosier" note="Monon No. 15, daily, Englewood only to take on passengers, Lowell only to let off passengers from Chicago and Hammond (Official Guide, May 1948; Central time)."
+#train col=No11 num=11 dir=down days="daily" kind=passenger name="The Tippecanoe" note="Monon No. 11, daily (Official Guide, May 1948; Central time)."
+#train col=No12 num=12 dir=up days="daily" kind=passenger name="The Tippecanoe" note="Monon No. 12, daily (Official Guide, May 1948; Central time)."
+#train col=No14 num=14 dir=up days="daily" kind=passenger name="The Hoosier" note="Monon No. 14, daily (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No15,No11,No12,No14
+0.0,"Chicago (Dearborn Station), Ill.",1,IL,C,lv 5.15p,lv 8.05a,ar 10.35a,ar 9.15p
+6.6,"Englewood, Ill.",1,IL,C,5.29p,8.19a,10.21a,9.01p
+20.7,"Hammond, Ind.",1,IN,C,5.53p,8.43a,9.55a,8.35p
+29.0,"Dyer, Ind.",0,IN,C,,f8.55a,,
+39.5,"Cedar Lake, Ind.",0,IN,C,,9.09a,,
+44.8,"Lowell, Ind.",1,IN,C,6.22p,9.22a,f9.22a,
+52.6,"Shelby, Ind.",0,IN,C,,f9.30a,,
+73.0,"Rensselaer, Ind.",1,IN,C,6.48p,9.52a,8.54a,7.36p
+88.4,"Monon, Ind.",1,IN,C,ar 7.03p / lv 7.05p,ar 10.07a / lv 10.09a,ar 8.38a / lv 8.40a,ar 7.20p / lv 7.22p
+98.6,"Monticello, Ind.",1,IN,C,7.18p,10.23a,8.24a,7.04p
+111.0,"Delphi, Ind.",1,IN,C,7.34p,10.39a,8.08a,6.48p
+136.0,"Frankfort, Ind.",1,IN,C,8.05p,11.10a,7.33a,6.15p
+155.4,"Sheridan, Ind.",0,IN,C,,11.31a,7.14a,
+178.5,"Boulevard Station (Indianapolis), Ind.",0,IN,C,8.53p,12.01p,6.45a,5.30p
+183.5,"Indianapolis (Union Station), Ind.",1,IN,C,ar 9.15p,ar 12.20p,lv 6.30a,lv 5.15p

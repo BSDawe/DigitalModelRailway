@@ -1,0 +1,21 @@
+# Western Maryland Railway, Table 4, Elkins - Durbin, April 25, 1948: mixed trains. Eastern time. f = flag stop. At Durbin a Chesapeake & Ohio motor train connects for Ronceverte (its times are on the page; not entered, it is the C.&O.'s).
+#train col=No153 num=153 dir=down days="ex Sun" kind=mixed note="Western Maryland No. 153, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No154 num=154 dir=up days="ex Sun" kind=mixed note="Western Maryland No. 154, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No153,No154
+0.0,"Elkins, W. Va.",1,WV,E,lv 11.05a,ar 4.30p
+2.9,"Canfield, W. Va.",0,WV,E,f11.13a,f4.19p
+6.1,"Lumber, W. Va.",0,WV,E,f11.22a,f4.08p
+7.7,"Meadows, W. Va.",0,WV,E,f11.27a,f4.03p
+9.5,"Faulkner, W. Va.",0,WV,E,f11.30a,f4.00p
+10.2,"Bowden, W. Va.",0,WV,E,11.34a,3.56p
+13.1,"Weese, W. Va.",0,WV,E,f11.42a,f3.48p
+15.7,"Flint, W. Va.",0,WV,E,f11.49a,f3.41p
+17.0,"Walker, W. Va.",0,WV,E,f11.53a,f3.37p
+18.8,"Bemis, W. Va.",0,WV,E,11.59a,3.31p
+21.8,"Cheat Junction, W. Va.",0,WV,E,f12.09p,f3.21p
+24.5,"Glady, W. Va.",0,WV,E,12.18p,3.12p
+27.9,"Beulah, W. Va.",0,WV,E,f12.28p,f3.02p
+31.2,"Wildell, W. Va.",0,WV,E,f12.38p,f2.52p
+36.4,"May, W. Va.",0,WV,E,f12.54p,f2.36p
+44.8,"Olive, W. Va.",0,WV,E,f1.22p,f2.08p
+47.1,"Durbin, W. Va.",1,WV,E,ar 1.30p,lv 2.00p

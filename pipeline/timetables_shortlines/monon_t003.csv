@@ -1,0 +1,11 @@
+# Chicago, Indianapolis & Louisville Railway (Monon), Table 1, April 25, 1948. Central time. f = flag stop. Bloomington - French Lick: Nos. 23 and 24, which carry the through cars of the Bluegrass (Nos. 3 and 4). The other times printed for this branch, with a double dagger, are motor buses.
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="The Bluegrass" note="Monon No. 23, daily, with the through cars from Chicago off No. 3 (Official Guide, May 1948; Central time)."
+#train col=No24 num=24 dir=up days="daily" kind=passenger name="The Bluegrass" note="Monon No. 24, daily, with the through cars for Chicago, taken on by No. 4 (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No23,No24
+220.5,"Bloomington, Ind.",1,IN,C,lv 5.40a,ar 11.30p
+245.8,"Bedford, Ind.",1,IN,C,6.23a,10.53p
+255.3,"Mitchell, Ind.",1,IN,C,6.41a,10.30p
+261.5,"Orleans, Ind.",1,IN,C,6.55a,10.15p
+269.1,"Paoli, Ind.",1,IN,C,7.15a,9.55p
+278.1,"West Baden, Ind.",1,IN,C,7.35a,9.35p
+279.2,"French Lick, Ind.",1,IN,C,ar 7.45a,lv 9.30p

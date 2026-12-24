@@ -108,6 +108,7 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
 NUM_JOINS = {*((a, b, 'Youngstown') for a, b in (('21', '623'), ('79', '679'), ('85', '685'), ('87', '687'), ('624', '22'), ('626', '26'), ('686', '86'), ('688', '88'))),
              *((a, b, 'New York Central Sta') for a, b in (('5', '282'), ('33', '284'), ('7', '272'), ('279', '38'), ('251', '10'), ('283', '34'))),      # Buffalo - Pittsburgh by the N.Y.C. and the P. & L. E. (Table 45)      # Cleveland - Pittsburgh by the Erie and the P. & L. E. (V503)
+             ('3', '9', 'Cumberland'), ('10', '2', 'Cumberland'),      # the Western Maryland's columns 3-9 and 10-2, Baltimore - Elkins (V505)
              ('833', '815', 'Brownsville'),      # the Monongahela's No. 833 on to Pittsburgh as the Pennsylvania's 815 (V496)
              ('158', '70', 'Connellsville'),      # B. & O. Table 8: 158 goes on as 70 to Fairmont (V493)
              ('2193', '193', 'Allentown'), ('194', '2194', 'Allentown'),      # New York - Harrisburg by the Jersey Central and the Reading (V488)

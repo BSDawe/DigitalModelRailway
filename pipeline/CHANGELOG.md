@@ -5261,3 +5261,18 @@ State Line to 81st Street is still dashed.
 - Buffalo, on Brendan's two traces (same day): the Erie's trains cross to the Lehigh Valley's line at about Babcock Street and run over it into its terminal (they had run on to the Erie's old station tracks and then
   square across); the Jamestown trains come up beside the Pennsylvania (his line kept 13 m west of the Pennsylvania's, so that both are drawn) and join the Erie's main line, no longer by the harbour branch. Nothing dashed is left in Buffalo.
 - The Arcade & Attica is orange (#C9661A, Claude's pick): its teal was too near the Erie's green, which it meets at Attica (Brendan).
+
+## Version 505
+
+24 December 2026. The Western Maryland and the Monon (Brendan's images and Mississippi Rails KMZs); the Erie off its yard tracks.
+
+- Western Maryland, Tables 1 - 4 (April 25, 1948): Baltimore (Hillen Station) - Union Bridge - Hagerstown - Cumberland - Elkins and the mixed trains to Durbin. From Pennsylvania Station to Fulton Junction it runs on the
+  Pennsylvania's track, drawn in its colour. The columns 3-9 and 10-2 are one train each way, numbered 3 / 2 east of Cumberland and 9 / 10 west of it (joined there; where the number changed is not printed). Nos. 21, 121
+  and 20 do not run on Monday, July 5 (the page's holiday sign). Emmitsburg and Waynesboro (buses), Thurmont - Frederick (the Potomac Edison's, on the map already) and the Chesapeake & Ohio's motor train at Durbin are left out.
+- Monon, Table 1 (April 25, 1948): The Hoosier, The Tippecanoe, The Thoroughbred, The Bluegrass, and Nos. 23 / 24 Bloomington - French Lick with the Bluegrass's through cars. The motor buses are left out. No. 6 stops at
+  Shelby on Sundays only. It uses Dearborn Station by the Chicago & Western Indiana, Indianapolis Union Station by the New York Central, and Union Station, Louisville (10th and Broadway). Dashed: Dyer - Hammond - State Line, the
+  C.&W.I. to 81st Street, New Albany - Louisville.
+- Colours, Claude's picks: Western Maryland amber #C8741A, Monon gold #B08900.
+- The Erie ran over yard tracks at Middletown, Attica, Buffalo, Marion and Cleveland: every piece of the file counted the same. tools/erie_import.py now marks the yard pieces and erie_track.py makes them dearer (Brendan).
+- parallel.py: a railway that crosses a pair of side-by-side railways no longer breaks the pair (V504, Buffalo).
+- Files: tools/wm_monon_import.py (track), tools/wm_monon_gen.py (tables as printed), timetables_shortlines/wm_*, monon_*, traces/shortlines/wm.geojson, monon.geojson.
