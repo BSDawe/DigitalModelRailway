@@ -5202,7 +5202,7 @@ Documents: TODO.md rewritten short, the old one kept as TODO_ARCHIVE.md; README,
 ## Version 500
 
 24 December 2026. The fifth improvement: every S.P. table (and the Northwestern Pacific's, the S.P. of Mexico's, the San Francisco commute tables) read a second time against its scan; each file says so in its
-header. About 90 tables; 30 had something to correct, most of it in the pages scanned sideways (879 - 897).
+header. About 90 tables; some 30 had something to correct, most of it in the pages scanned sideways (879 - 897).
 
 - Days: Nos. 243 and 244 (Sacramento - Oakland) are Sunday trains; Nos. 65 and 66 (Bremond - Waco) and No. 227 (Spofford - Eagle Pass) run daily; Nos. 974 / 975 on the Ajo branch run on alternate days; 406 daily.
 - Night for day: No. 228 leaves Eagle Pass at 10.45 p.m., not 10.45 a.m.; No. 379 leaves Nogales at 2.45 p.m., not 12.45.

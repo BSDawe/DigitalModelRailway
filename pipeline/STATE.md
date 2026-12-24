@@ -448,7 +448,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 500: every S.P., N.W.P. and S.P. of Mexico table read a second time against the scans: 27 corrected (Eagle Pass, Bremond - Waco, The Owl, Nos. 243 / 244 Sundays); North Battle Mountain.
+- 500: every S.P., N.W.P. and S.P. of Mexico table read a second time against the scans: some 30 corrected (Eagle Pass, Bremond - Waco, The Owl, Nos. 243 / 244 Sundays); North Battle Mountain.
 - 499: dots at the widest zooms, "Copy link", the colour guide by view, the Hudson & Manhattan on its own track to Journal Square.
 - 498: stations one railway had at two places: G.N. 200 / 209 by Casselton, The Akronite by Youngstown, N.P. into Superior, La Crosse, Austin, The Sioux a through train, U.P. Table 37.
 - 497: boxes keep the view, the list by view; New York and Boston harbours, Yukon and Nenana; boats off the land; 390 stations to their towns; misreadings (Milwaukee 11, S.P. Texas tables); TODO rewritten.

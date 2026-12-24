@@ -655,5 +655,5 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
   sailing); from Long Beach (Pacific & Ocean) 8.50 / 9.05 a.m., back 7.15 / 7.55 p.m. (11.55 p.m.): check against the PE Catalina boat train (pe build). Two Harbors (the Isthmus,
   14 miles from Avalon): stage and boat trips from Avalon, no times (not drawn). Source to credit in sources.html.
   Built V384. Richelieu: Eastern Standard read; Chicoutimi times and the Monday Quebec arrival estimated; Chicoutimi wharf point approximate. Catalina: the P.E. boat trains not re-checked.
-- [x] The S.P. tables from sideways scans, second reading: done V500, all of them (27 corrected).
+- [x] The S.P. tables from sideways scans, second reading: done V500, all of them (some 30 corrected).
 - [x] Battle Mountain (W.P.) 7.6 km from the town: right. S.P. Table 15 eastbound prints "North Battle Mountain" too (V500).
