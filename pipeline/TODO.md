@@ -269,6 +269,7 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] RIPE, can wait (Brendan, 23 Dec 2026): the Hudson & Manhattan runs on its own track beside the Pennsylvania as far as Journal Square, and on the Pennsylvania only west of there (V490 joins it at Waldo, too soon). In hm_build: piece C to go on along the NJDOT trace's fifth feature from (-74.0550, 40.7240) past Journal Square to where it meets the Pennsylvania at (-74.0636, 40.7321); P to start there; P0 (Journal Square - Waldo for the 33rd Street trains) on the same own track. Draw both side by side: Grove Street - Waldo the two traces lie within 0 - 3 m, so the H.&M. needs a sideways nudge there ('par', parallel.py), on the south-west side, where it lies (13 - 47 m) from Waldo to Journal Square. West of Journal Square no nudge.
 - [ ] RIPE (Brendan, 23 Dec 2026: ready to do, nothing wanted from him): boat mileages. Most boat lines measure distance on the map projection (nrwn_graph.fwd), so their miles are about 10 - 32 % too long in the east (the New York ferries 22 %). Printed times are not affected. Fix: true ground distance, at assembly or in each boat step; check estimated times between ports.
 - [ ] With it, interurban mileages (Brendan, 23 Dec 2026): these take their miles from the map, not a timetable: North Shore Line, CA&E, South Shore, Baltimore & Annapolis, Pacific Electric, Key System, Lehigh Valley Transit, N.St.C.&T. (001 and 003; 002 partly), Quebec Ry. L.&P., M.&S.C. suburban, Lulu Island and Marpole - New Westminster, H.&M. Checked: the measuring is right (within 0.5 % of the ground), unlike the boats. To do: go through their sources for printed miles and use those where there are any (rule: as printed).
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
@@ -344,7 +345,7 @@ Pacific Electric, Key System (transbay).
 - [ ] Shaker Heights Rapid Transit (still runs; suburban / rapid transit: scope call).
 - [ ] Sand Springs Railway, Oklahoma (to about 1955; suburban: scope call).
 - [ ] Denver & Intermountain, the Golden line (to 1950).
-- [x] Hudson & Manhattan: BUILT V490 (simulated). Open: a better point for Hudson Terminal and its loop; where the Pennsylvania's ownership began (taken at Waldo); a 1948 H.&M. timetable would replace the guesses for rush hours, nights and Sundays.
+- [x] Hudson & Manhattan: BUILT V490 (simulated). Open: a better point for Hudson Terminal and its loop; a 1948 H.&M. timetable would replace the guesses for rush hours, nights and Sundays.
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
   Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,
