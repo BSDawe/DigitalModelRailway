@@ -26,7 +26,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Station boards: name a train's destination by its city, not its station. Region loading of trips, only if start-up gets slow.
 - [ ] S.S. Evangeline leaving Hamilton, Bermuda: a proper departure course (now a figure 8).
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
-- [ ] Pembroke Junction: CN Nos. 1 / 2 straight through. Montreal West: the Windsor trains for Park Avenue take the wrong leg.
+- [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
 - [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, Santa Fe, Nickel Plate (its track is on file), R.F.&P., C.&O., N.&W., L.&N., Southern and others are not on the map.
@@ -35,6 +35,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
+- [ ] Junctions with a curve probably missing: tools/junctions_v508.kml (sent 24 Dec 2026), pins J001 - J566 in four folders by how sure it is: 1 trains go round the corner without a stop (158); 2 the printed miles leave no room for the
+  run in and back (89); 3 trains stop there and may have backed (201); 4 miles agree, probably real (118). When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
+  in and back kept for now: Kennewick 1.65 km, Prinham, St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
+- [ ] CN Red Deer spur: Brendan drew a slight error and will correct it (his trace is folder 0 of the same file; traces/alberta_railway_bits.kml no. 3). Track Red Deer Junction - Red Deer 9.9 miles, printed 8.4.
 - [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: Dyer - Hammond - State Line (straight), New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -84,5 +88,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Spain, Piedmont & Northern, Youngstown & Suburban, Arkansas Valley, Houston North Shore, San Mateo line.
 
 ## Later
+- [ ] Milwaukee Table 27: Nos. 182 / 171 start at Reddington on the map (no time printed at Seymour Junction), five miles of track with no train on it. N.Y.C. Augusta - Battle Creek - Marshall, Mich.: two tracks 42 m apart (onmc006, nycusmc028).
 - [ ] Los Angeles harbour ship movements, July 1948 (San Pedro News Pilot): which ships carried passengers. Vancouver Sun ads of 5 July 1948 against the Union Steamships and Harbour Navigation boats.
 - [ ] Licence of the Wikipedia Canadian Government Railways map data (for the credits).

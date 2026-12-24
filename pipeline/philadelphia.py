@@ -16,10 +16,12 @@ THROUGH = ('oncn051v', 'nh_t004e', 'nh_t004w', 'prr_014', 'prr_018', 'prr_042', 
 TO30TH = ('nh_t284e', 'nh_t284w'); STN = LOWER.index((-75.18165, 39.95555))                      # trains that end at 30th Street
 UPPER = ('prr_025', 'prr_107', 'prr_026', 'prr_050', 'prr_068', 'prsl_004', 'prsl_006', 'nh_t004ep', 'nh_t004wp')
 CURVE = [(-75.19684, 39.96945), (-75.19600, 39.96893), (-75.19500, 39.96842), (-75.19380, 39.96800)]      # from the New York line down to the main line at Zoo, without the square corner
+SUBURBAN = ('prr_025', 'prr_107', 'prr_027', 'prr_034', 'prr_051', 'prr_060', 'prr_068')
+SPLIT = [(-75.17885, 39.95593), (-75.17760, 39.95556), (-75.17620, 39.95538), (-75.17450, 39.95510), (-75.17337, 39.95491)]      # Suburban Station's own way from the east end of the river bridge (Brendan, 24 Dec 2026: further west)
 SOUTH = ('prr_019', 'prr_020', 'prr_051'); S0 = LOWER.index((-75.19930, 39.94515))
 BOX = (-75.2150, -75.1600, 39.9362, 39.9796)
 DRAW = [('prr_018', LOWER[0], LOWER[-1]), ('prr_016', (-75.2150, 39.9738), (-75.165469, 39.953025)), ('prr_001', (-75.2080, 39.9718), (-75.1981, 39.97291)), ('prr_025', (-75.19684, 39.96945), (-75.1925, 39.9674)),
-        ('prr_025', (-75.1742, 39.9547), (-75.1677, 39.9541)), ('prr_019', (-75.1862, 39.9568), (-75.1925, 39.9465)), ('prr_034', (-75.1950, 39.9456), (-75.2150, 39.9433))]
+        ('prr_025', (-75.1780, 39.9557), (-75.1677, 39.9541)), ('prr_019', (-75.1862, 39.9568), (-75.1925, 39.9465)), ('prr_034', (-75.1950, 39.9456), (-75.2150, 39.9433))]
 KIN = ('prr_', 'prsl_', 'nh_', 'oncn051v')
 
 def near(R, p):
@@ -50,7 +52,7 @@ def relay(L, pts):
 
 def apply(viz):
     K = {L['key']: L for L in viz['lines']}; n = 0
-    for ks, pts in ((THROUGH, LOWER), (SOUTH, LOWER[S0:]), (UPPER, CURVE), (TO30TH, LOWER[:STN + 1])):
+    for ks, pts in ((THROUGH, LOWER), (SOUTH, LOWER[S0:]), (UPPER, CURVE), (TO30TH, LOWER[:STN + 1]), (SUBURBAN, SPLIT)):
         for k in ks: n += k in K and relay(K[k], pts)
     inside = lambda p: BOX[0] < p[0] < BOX[1] and BOX[2] < p[1] < BOX[3]
     for L in viz['lines']:                                               # nothing drawn here but what DRAW says

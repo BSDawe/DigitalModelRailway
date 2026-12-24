@@ -11,7 +11,7 @@ tot = 0
 for L in V['lines']:
     run = []
     for s in _gaps(L, L['route'], L.get('segments', [])) + L.get('segments', []):
-        if s['owner'] != 'none': continue
+        if s['owner'] != 'none' or s.get('idle'): continue
         for p in _points(L['route'], s['a'], s['b']):
             x, y = cell(p); k = math.cos(math.radians(p[1]))
             if not any(math.hypot((p[0] - q[0]) * k, p[1] - q[1]) * 111195 < 250 for i in (-1, 0, 1) for j in (-1, 0, 1) for q in G.get((x + i, y + j), ())): run.append(p)

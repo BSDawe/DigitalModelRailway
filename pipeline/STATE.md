@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 507). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 508). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -158,6 +158,9 @@ Assembly passes that change routes: track_fixes.py (trims), terminal_track.py (V
 terminal; TERMINALS / TERM name the trace and the station end; Boston North Station, Chicago Central Station; EXTEND carries a line's route on to a union station a few hundred metres
 away: NYC Table 91 into North Adams). terminal_track must not import networkx, nor track_fixes shapely (the deploy has neither; V440 failed on it). track_fixes.OWN_FIX recolours a stretch of a line (Duluth Union Depot approach as NP).
 
+track_tidy.py (V508, after track_fixes): puts lines on other points from a list, track_tidy.json (written by tools/track_tidy_gen.py from the review in tools/track_review/run.sh; by-hand entries in tools/track_tidy_extra.json); after a line is
+rebuilt an entry that no longer fits is left alone and named in the build log: take it out or redo it. join(), after parallel, closes junctions up. Rule for a run in and back (Brendan: "sometimes it's a real junction and sometimes it's not"): the
+printed miles decide; doubtful ones go on the junction list (tools/junction_list.py), not away.
 philadelphia.py (V507, called by track_fixes): the one lower-level track Zoo - 30th Street - Arsenal for every railway's trains, and which line draws each piece there (DRAW); a new line through Philadelphia goes in its key lists.
 
 Rules that keep this working:
@@ -452,6 +455,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 508: whole-map track scan (tools/track_scan.py): misleading spurs, unused wye curves, jogs, doubled track and open junctions put right from track_tidy.json (track_tidy.py); Suburban Station splits off at the river bridge.
 - 507: track that ran to and fro taken out at Don, Brosseau, Trenton Junction, Bedell and Villeroy, by the printed miles (track_fixes.REROUTE); one Pennsylvania track through 30th Street, Philadelphia (philadelphia.py).
 - 506: Havana harbour and the coast Cabanas - Cardenas (water patch "havana"); Port McNicoll's track straightened (track_fixes.REROUTE).
 - 505: the Western Maryland (Baltimore - Cumberland - Elkins - Durbin, 15 trains) and the Monon (Chicago - Indianapolis, - Louisville, French Lick, 10 trains), shortlines_build; the Erie off its yard tracks.

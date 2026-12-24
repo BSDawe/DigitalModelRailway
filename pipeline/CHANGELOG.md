@@ -5293,3 +5293,18 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - Philadelphia (Brendan): the New York - Washington trains came in on three traces of the Pennsylvania (its own, the New Haven's, the Central Vermont's) side by side from Zoo through 30th Street to Arsenal, and cut across from the Media
   branch beyond. One track now, for all of them (philadelphia.py, an assembly pass). Left: the lower level; the main line and the upper level into Broad Street, with Suburban Station's approach; the curves at Zoo; the leg from the
   upper level to Arsenal for the Media and Wilmington locals; the Media branch.
+
+## Version 508
+
+24 December 2026 (Brendan: "a whole system scan for track duplicates, misleading spurs (NYC near Sandusky?), unclean junctions"; "sometimes it's a real junction and sometimes it's not, gotta be careful").
+
+- tools/track_scan.py goes over every line on the map for runs out and back, corners no train could take, one railway's track drawn twice, drawn track that stops short, and drawn track without a train. The fixes are a list,
+  track_tidy.json, put on at assembly by track_tidy.py:
+  - misleading spurs at 89 places, Sandusky first. Cut only where the line runs straight past and the printed miles are no worse without the run in and back; the longest are Val Alain, Austin, Reynaud, North Transcona, Paducah, Epping, N.H., Cantic.
+  - wye curves that were on file, or that another line already used, now used at 31 places: Bank Street, Ottawa, Bradford, Ohio, Brosseau, Cap Rouge, Carman (CPR), Dent, Colo., Filion, Fort Erie (CN), Fulton, Ky., Guelph (CN), Hamilton (TH&B), La Grande, Ore., Lampman, Lathrop (SP), Lowell, Mass., Macklin, Merrickville, Montreal West, Morinville (CN), Palais Station, Quebec, Point of Rocks, Md., Portage la Prairie (CN), Romford, Saskatoon (CN), Sharbot Lake, St. Albert, St. Gregoire, St. Henri, Tyrone, Pa., West Toronto (CPR), Wymark.
+  - sideways jogs of under 45 m between two traces straightened at 185 places.
+  - one track for one railway's lines at Newark, Baltimore, Odenton, Pembroke, Jersey City, Minneapolis, Benwood and Batavia.
+  - 1,300 junctions closed up: a line leaving another's track was drawn only from where the two were 30 - 90 m apart.
+  - track without a passenger train in its table no longer drawn: Richland - Oswego (NYC Table 61) and Colfax - Tekoa (UP).
+- Philadelphia: Suburban Station's track leaves the Broad Street line at the river bridge, further west than before (Brendan).
+- Not touched: a run in and back that the printed miles agree with, and the doubtful ones (TODO.md). tools/junction_list.py writes the junctions where a curve is probably missing as a KML for Google Earth, for Brendan to trace.
