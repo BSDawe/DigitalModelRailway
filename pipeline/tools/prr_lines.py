@@ -286,13 +286,14 @@ for r in RUN:
             if x['s'] == _NP: x['s'] = _NP + '~U'
 # ------------------------------------------------ lines
 SUB = {'022p', '023', '026m', '026p', '069', '071', '077', '094', '095'}          # electric suburban tables: motor trains
-ELEC = {'020', '022p', '022', '022j', '023', '026m', '026p', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
+ELEC = {'020', '022p', '022', '022j', '023', '026m', '026p', '034', '069', '071', '073', '075', '076', '077', '093', '094', '095'}
 _MV = [next((s for s, I in INFO.items() if I['raw'] == n and s.endswith('_NJ')), None) for n in ('Camden', 'Millville')]
 def motor(r):
     if set(r['bases']) <= {'p8', 'p9'} and all(_MV):              # Camden - Glassboro - Millville: electric until 1949 (Brendan, 22 Dec 2026)
         return all(dist(_MV[0], x['s']) + dist(x['s'], _MV[1]) < dist(*_MV) + 1.2 for x in r['M'] if x['a'] is not None)
     b = set(r['bases']); n = r['num']
     if not b <= ELEC: return False
+    if '034' in b: return True                                      # by Jamesburg, wired throughout (Brendan, 23 Dec 2026); 805, 812, 822, 832, 835 go on to Long Branch behind steam (Table 39)
     if b & SUB: return not r['name']
     if '075' in b: return re.fullmatch(r'9\d\d', n) is not None
     if b == {'093'}: return n in ('605', '609', '617', '619', '621', '610', '618', '622')

@@ -5118,3 +5118,7 @@ The Hudson & Manhattan Railroad (Brendan, 23 Dec 2026; hm_build.py): Hudson Term
 ## Version 491
 
 Birdsboro, Pa.: the Reading had two stations (Brendan, 23 Dec 2026; pointed out by Charles Fulton, @goodbyeplease.com on Bluesky). The Philadelphia - Reading main line's stands north of the Schuylkill, at Brendan's point (40 16 13.44 N, 75 48 30.48 W), the Wilmington line's in town (40 15 48 N, 75 48 29 W). One point in town had sent the main line's trains over the river and back. The Coatesville trains take the east leg of the wye, on Brendan's trace (traces/rdg/brendan_birdsboro_wye.geojson).
+
+## Version 492
+
+The limits of the Pennsylvania's electrification (Brendan, 23 Dec 2026, from the railway's map of its electrified lines, January 1, 1947; private repo scans/og1948_prr/prr_electrified_lines_1947_map.png): added Monmouth Junction - Jamesburg - Perth Amboy, Lancaster - Columbia, Harrisburg - Lemoyne - Wago Junction on the west bank, the Delair bridge (Frankford Junction - Delair) and Delair - Pavonia. electrified.py can now end a stretch at a point between stations. Nos. 2500, 2507, 2509 and the Trenton - Jamesburg 814 and 815 now run wholly under the wires: motor trains, by the standing rule.

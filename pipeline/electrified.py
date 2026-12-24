@@ -20,6 +20,8 @@ import math
 TOL = 30.0
 _BR, _SU, _EX = 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA', 'PRR_PHILADELPHIA_SUBURBAN_STATION_PA', 'PRR_JERSEY_CITY_EXCHANGE_PLACE_NJ'
 NEW_HAVEN = (-72.9267, 41.2977)        # New Haven Union Station (Claude's point)
+WAGO = (-76.6971, 40.0892)              # Wago Junction, Pa., where the line from York joins (the end of the Shocks Mills piece of Brendan's trace)
+DELAIR, DELAIR_S = (-75.0619, 39.9778), (-75.0653, 39.9753)   # Delair, N.J.: the bridge line's east end, and where its south leg meets the Camden - Trenton line
 TURCOT = (-73.5925, 45.4718)           # CN Turcot yard (Claude's approximate point, 29 Nov 2026)
 COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the east end of the Cleveland electrification (Claude's approximate point, 11 Dec 2026)
 STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
@@ -50,7 +52,10 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     # Norristown), South Amboy
     # the Pennsylvania, the Seashore Lines (Camden - Millville, to 1949: Brendan) and the Long Island, by the stations at the ends: 'prefix*' = the line of that railway that joins the two by the shortest way (their line numbers change with the tables)
     *(('prr_*', a, b) for a, b in (('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'CN_WASHINGTON_UNION_D_C'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'PRR_HARRISBURG_PA'), (_BR, 'PRR_HARRISBURG_PA'), (_BR, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), (_BR, 'CN_WASHINGTON_UNION_D_C'), (_BR, _EX),
-      (_SU, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), (_SU, 'PRR_PAOLI_PA'), (_SU, 'PRR_WEST_CHESTER_PA'), (_SU, 'NH_WILMINGTON_DEL'), (_SU, 'PRR_HAWS_AVENUE_NORRISTOWN_PA'), (_SU, 'PRR_CHESTNUT_HILL_PA'), ('PRR_ALLEN_LANE_PA', 'PRR_WHITE_MARSH_PA'), (_EX, 'PRR_SOUTH_AMBOY_NJ'), ('PRR_PRINCETON_JUNCTION_NJ', 'PRR_PRINCETON_NJ'))),
+      (_SU, 'CN_NEW_YORK_PENNSYLVANIA_N_Y'), (_SU, 'PRR_PAOLI_PA'), (_SU, 'PRR_WEST_CHESTER_PA'), (_SU, 'NH_WILMINGTON_DEL'), (_SU, 'PRR_HAWS_AVENUE_NORRISTOWN_PA'), (_SU, 'PRR_CHESTNUT_HILL_PA'), ('PRR_ALLEN_LANE_PA', 'PRR_WHITE_MARSH_PA'), (_EX, 'PRR_SOUTH_AMBOY_NJ'), ('PRR_PRINCETON_JUNCTION_NJ', 'PRR_PRINCETON_NJ'),
+      # Brendan, 23 Dec 2026, from the Pennsylvania's map of its electrified lines, January 1, 1947: Monmouth Junction - Jamesburg - Perth Amboy, Lancaster - Columbia, and Harrisburg - Lemoyne - Wago Junction (the west bank, wired from Enola Yard)
+      ('PRR_MONMOUTH_JUNCTION_NJ', 'PRR_PERTH_AMBOY_NJ'), ('PRR_LANCASTER_PA', 'PRR_COLUMBIA_PA'), ('PRR_HARRISBURG_PA', WAGO), (DELAIR_S, 'PRR_PAVONIA_NJ'))),
+    ('prsl_*', 'PRR_FRANKFORD_JUNCTION_PA', DELAIR),                 # the Delair bridge (Brendan, 23 Dec 2026), and by the same map's inset on to Pavonia yard (above); not to Haddonfield
     *(('rdg_*', 'RDG_PHILADELPHIA_READING_TERMINAL_PA', f'RDG_{x}') for x in ('DOYLESTOWN_PA', 'HATBORO_PA', 'WEST_TRENTON_NJ', 'NORRISTOWN_ELM_STREET_PA', 'CHESTNUT_HILL_PA')),      # the Reading's suburban lines, electric 1931 - 1933 (V484)
     ('prsl_*', 'PRR_CAMDEN_FEDERAL_STREET_NJ', 'PRR_MILLVILLE_NJ'),
     *(('lirr_*', a, b) for a, b in (('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_JAMAICA_NY'), ('LIRR_OZONE_PARK_NY', 'LIRR_FAR_ROCKAWAY_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_JAMAICA_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_PORT_WASHINGTON_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_ROCKAWAY_PARK_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_ROCKAWAY_PARK_NY'),
@@ -72,6 +77,19 @@ def _chain_of(L, ref):
         raise KeyError(f"electrified: {ref} not on {L['key']}")
     kx, ky = _m(ref[1]); best = min(L['route'], key=lambda q: ((q[0] - ref[0]) * kx) ** 2 + ((q[1] - ref[1]) * ky) ** 2)
     return best[2]
+def _at(L, p):
+    """nearest point of the route to p: metres away, the segment, how far along it"""
+    kx, ky = _m(p[1]); best = (9e9, 0, 0.0); R = L['route']
+    for i, (a, b) in enumerate(zip(R, R[1:])):
+        ax, ay, bx, by = (a[0] - p[0]) * kx, (a[1] - p[1]) * ky, (b[0] - p[0]) * kx, (b[1] - p[1]) * ky; dx, dy = bx - ax, by - ay; l = dx * dx + dy * dy
+        t = 0 if l == 0 else max(0, min(1, -(ax * dx + ay * dy) / l)); d = math.hypot(ax + t * dx, ay + t * dy)
+        if d < best[0]: best = (d, i, t)
+    return best
+def _by(L, p): return _at(L, p)[0] < TOL
+def _mark(L, p):
+    """put a point on the route at p, so that the wires can end there and not at the next bend"""
+    d, i, t = _at(L, p)
+    if d < TOL and 0.02 < t < 0.98: a, b = L['route'][i:i + 2]; L['route'].insert(i + 1, [round(a[0] + t * (b[0] - a[0]), 6), round(a[1] + t * (b[1] - a[1]), 6), round(a[2] + t * (b[2] - a[2]), 1)])
 def _slice(L, a, b):
     R = L['route']; a = R[0][2] if a is None else a; b = R[-1][2] if b is None else b
     lo, hi = min(a, b), max(a, b)
@@ -96,7 +114,9 @@ def apply(viz):
     LK = {L['key']: L for L in viz['lines']}; ix = _Index(); missing = []
     for key, a, b in STRETCHES:
         if key.endswith('*'):
-            c = [(abs(_chain_of(l, a) - _chain_of(l, b)), k) for k, l in LK.items() if k.startswith(key[:-1]) and {a, b} <= {s.get('gid') for s in l['stations']}]
+            for l in LK.values():
+                if l['key'][:3] in ('prr', 'prs'): [_mark(l, x) for x in (a, b) if isinstance(x, tuple)]
+            c = [(abs(_chain_of(l, a) - _chain_of(l, b)), k) for k, l in LK.items() if k.startswith(key[:-1]) and {x for x in (a, b) if isinstance(x, str)} <= {s.get('gid') for s in l['stations']} and all(_by(l, x) for x in (a, b) if not isinstance(x, str))]
             if not c: missing.append(f'{key} {a} - {b}'); continue
             key = min(c)[1]
         L = LK.get(key)

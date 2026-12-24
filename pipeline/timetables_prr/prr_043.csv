@@ -1,9 +1,9 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=2500 dir=down days="ex Sun" kind=passenger
-#train col=c1 num=2507 dir=up days="Sat" kind=passenger
-#train col=c2 num=2509 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c3 num=815 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
-#train col=c4 num=814 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c0 num=2500 dir=down days="ex Sun" kind=motor
+#train col=c1 num=2507 dir=up days="Sat" kind=motor
+#train col=c2 num=2509 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c3 num=815 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
+#train col=c4 num=814 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
 mile,station,principal,tz,c0,c1,c2,c3,c4
 0.0,"Trenton, N.J.|NH_TRENTON_N_J",1,E,4.25a,1.37p,6.35p,7.24p,2.00p
 9.7,"Princeton Junction, N.J.|PRR_PRINCETON_JUNCTION_NJ",0,E,,,,7.13p,2.12p
