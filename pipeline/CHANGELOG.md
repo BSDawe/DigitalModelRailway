@@ -5106,3 +5106,7 @@ The curve at the Falls of Schuylkill, Philadelphia, between the Reading's line o
 ## Version 488
 
 The Central Railroad of New Jersey (Brendan's Guide pages 375 - 382, 23 Dec 2026; timetables_cnj/, tools/cnj_gen, tools/cnj_lines.py, cnj_build.py): 287 trains on 14 lines, New York (Communipaw) - Allentown - Mauch Chunk - Scranton, the suburban trains to Dunellen and Raritan, the shore trains to Bay Head Junction, Atlantic Highlands and Highlands, Barnegat, Freehold, Flemington, Chrome, Newark and Kearny; Monday July 5 has the Sunday and holiday trains. The New York - Harrisburg trains run through on the Reading at Allentown, the Philadelphia - Scranton trains at Bethlehem. The ferry Liberty Street - Communipaw (cnj_ferry_build.py), the boats printed with the trains. The New York & Long Branch (pages 383 - 386) drawn as joint track; its pages take the Pennsylvania's 707, 710, 712, 730, 731, 734, 735 and 739 off Monday July 5. The Reading's Trenton locals end at Bound Brook, where the Jersey Central's trains connect.
+
+## Version 489
+
+The Jersey Central's Liberty Street ferries in its blue: the boats' hulls and their label, which had fallen back to the Canadian Pacific's red (Brendan, 23 Dec 2026). The Pennsylvania's Camden ferry had the same fault in its label: now the Pennsylvania's colour.
