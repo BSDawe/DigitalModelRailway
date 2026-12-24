@@ -346,7 +346,7 @@ Annapolis, North Shore Line, CA&E, South Shore Line, Illinois Terminal, FDDM&S, 
 Pacific Electric, Key System (transbay).
 ### To add
 - [ ] Philadelphia Suburban Transportation (Red Arrow): the Norristown line (still runs) and the West Chester line (to about 1954).
-- [ ] Lackawanna & Wyoming Valley (the Laurel Line), Scranton - Wilkes-Barre (to about 1952).
+- [ ] Lackawanna & Wyoming Valley (the Laurel Line), Scranton - Wilkes-Barre (to about 1952). Timetable received 23 Dec 2026 and transcribed (timetables_lwv/laurel_line.txt: 36 trains south, 37 north on weekdays, one specimen each way). WANTED: the track; what to run on Sunday (the Guide says only "frequent"); a colour.
 - [ ] West Penn Railways (to about 1952).
 - [ ] Pittsburgh Railways: the Washington and Charleroi lines (to about 1953; arguably suburban).
 - [ ] Milwaukee Electric: the Hales Corners and Waukesha lines (to 1951; Brendan: "pain in the neck").
