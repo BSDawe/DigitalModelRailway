@@ -5098,3 +5098,7 @@ The Central R.R. of New Jersey's track (Brendan's Mississippi Rails KMZ, 23 Dec 
 ## Version 486
 
 The Long Island Rail Road's folder LI-8 (July 19, 1948, from trainsarefun.com; Brendan, 23 Dec 2026). Long Island City - Hunterspoint Avenue - Jamaica: 16 weekday trains without numbers, three of them by the Lower Montauk line (Penny Bridge, Haberman, Fresh Pond, Glendale, Richmond Hill), as steam trains. The Far Rockaway Branch is taken from the folder in place of the Guide's January tables: all trains numbered with every stop, the Sunday trains no longer estimated; the folder's notes settle which part runs through at Jamaica. New stations Wave Crest, Frank Avenue, Locust Manor. Connecting trains a few minutes apart in the two sources are one train. The New York Connecting Railroad's colour is kept to its own length, Sunnyside - Hell Gate - Port Morris (Brendan's map): the Bronx north of it is the New Haven's, the East River tunnels and Sunnyside the Pennsylvania's. The tunnels are one alignment (two before), and no train gets from them onto the Lower Montauk line.
+
+## Version 487
+
+The curve at the Falls of Schuylkill, Philadelphia, between the Reading's line on the west bank and the Port Richmond Branch, on Brendan's trace (23 Dec 2026; traces/rdg/brendan_falls_curve.geojson): the B. & O.'s New York trains take it in place of a sharp corner.
