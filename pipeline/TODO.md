@@ -11,6 +11,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   (Detroit - Chicago, Saturday), the same times throughout.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
+## Fixes queued
+- [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
+  impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
+- [ ] Campbell's Creek Railroad (Guide page 428): skipped until his track scraper finishes.
+
 ## Ready to build (nothing wanted)
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
 - [ ] Unnumbered connecting trains still under a parent's number: sk_cn_t180. (S.P. and N.P. Tacoma done V497.)

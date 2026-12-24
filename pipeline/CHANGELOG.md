@@ -5224,3 +5224,13 @@ header. About 90 tables; some 30 had something to correct, most of it in the pag
   Sunday 10.30 a.m. A model too. She was a 45-foot gasoline boat, so not called a steamship.
 - The lower Yukon at its true width: what Version 497 drew as two channels are its banks. The delta's passes added (Kwikpak, Apoon, Kwiguk; Akulurak and the Andreafsky by hand).
 - View "The Yukon below Nenana".
+
+## Version 502
+
+24 December 2026. Two more railways (shortlines_build).
+
+- The Bessemer & Lake Erie, Erie - Greenville - Mercer - Butler - North Bessemer, Pa.: Nos. 13, 12, 1 and 2, daily except Sunday (Official Guide, May 1948; table of March 1948). In the D.M. & I.R.'s livery, as both were
+  U.S. Steel's (Brendan). Over the Nickel Plate from Wallace Junction to Erie, in the Nickel Plate's colour (Claude's pick). Trains run into Mercer and out again on its spur. Unity Junction is shared with the Unity Railways.
+  Track: Brendan's Mississippi Rails files (tools/ble_import.py); the Nickel Plate's file is kept whole for its own trains.
+- The Detroit, Toledo & Ironton, Springfield - Washington C. H. - Waverly - Jackson, Ohio: Nos. 1 and 2, daily except Sunday (the Guide's table is dated 1 August 1942). In the Pennsylvania family's red, with the Lehigh Valley
+  and the Wabash (Brendan). Track: tools/dti_import.py. Its Springfield station stands at the end of the track on file, about a mile from the Pennsylvania's (approximate).

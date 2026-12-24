@@ -1,0 +1,28 @@
+# Detroit, Toledo & Ironton Railroad, Main Line, Springfield - Jackson, Ohio: the Official Guide, May 1948, whose table is dated August 1, 1942 (Brendan's image, 24 Dec 2026). Eastern time.
+# Left out, no stop: Thrifton (255.4), Glen Jean (289.7), Greggs (293.1). Below Jackson (Bloom Junction, Superior, Lisman ... Ironton) no times are printed ("Operated ...", cut off in the image).
+# The dagger's meaning (daily except Sunday, as elsewhere in the Guide) is not in the image.
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Detroit, Toledo & Ironton No. 1, daily except Sunday (Official Guide, May 1948; its table is dated August 1, 1942; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Detroit, Toledo & Ironton No. 2, daily except Sunday (Official Guide, May 1948; its table is dated August 1, 1942; Eastern time)."
+mile,station,principal,prov,tz,No1,No2
+204.2,"Springfield, Ohio",1,OH,E,lv 2.00p,ar 1.10p
+216.8,"South Charleston, Ohio",1,OH,E,2.33p,12.27p
+222.8,"South Solon, Ohio",0,OH,E,2.45p,12.18p
+225.5,"Blessings, Ohio",0,OH,E,f2.50p,f12.08p
+229.3,"Jeffersonville, Ohio",1,OH,E,3.03p,12.02p
+232.6,"Parrott, Ohio",0,OH,E,f3.08p,f11.58a
+234.6,"Heglers, Ohio",0,OH,E,f3.11p,f11.54a
+240.1,"Washington C. H., Ohio",1,OH,E,3.40p,11.45a
+247.9,"Good Hope, Ohio",0,OH,E,f3.52p,f11.22a
+254.7,"Greenfield, Ohio",1,OH,E,4.01p,11.12a
+259,"Fruitdale, Ohio",0,OH,E,f4.13p,f11.01a
+261.8,"Humboldt, Ohio",0,OH,E,f4.19p,f10.57a
+266,"Bainbridge, Ohio",1,OH,E,4.38p,10.49a
+270.8,"Storms, Ohio",0,OH,E,f4.46p,f10.39a
+272.3,"Spargursville, Ohio",0,OH,E,f4.49p,f10.36a
+278.1,"Summit, Ohio",0,OH,E,f5.06p,f10.23a
+282.2,"Denver, Ohio",0,OH,E,f5.13p,f10.15a
+288.6,"Waverly, Ohio",1,OH,E,5.34p,10.03a
+295.4,"Givens, Ohio",0,OH,E,f5.54p,f9.48a
+301,"Beaver, Ohio",0,OH,E,6.07p,9.40a
+305.6,"Cove, Ohio",0,OH,E,f6.16p,f9.31a
+313.4,"Jackson, Ohio",1,OH,E,ar 6.30p,lv 9.20a

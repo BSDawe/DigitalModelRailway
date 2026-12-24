@@ -1,0 +1,47 @@
+# Bessemer & Lake Erie Railroad, Erie - Greenville - Butler - North Bessemer, table dated March, 1948 (Brendan's image, 24 Dec 2026). Eastern time. All four trains daily except Sunday; f = flag stop.
+# Left out, no train stops there: Wallace Junction (14.4), Meadville Junction (44.6), Shenango (64.8, freight service only), Mercer Junction (80.1), Houston Junction (80.7). Mercer (81.0) is on a spur: the trains run in and out.
+# Erie - Wallace Junction over the Nickel Plate (Brendan). River Valley is a flag stop for No. 1 and a regular one for No. 2, as printed.
+#train col=No13 num=13 dir=down days="ex Sun" kind=passenger note="Bessemer & Lake Erie No. 13, daily except Sunday (Official Guide, table dated March, 1948; Eastern time)."
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Bessemer & Lake Erie No. 1, daily except Sunday (Official Guide, table dated March, 1948; Eastern time)."
+#train col=No12 num=12 dir=up days="ex Sun" kind=passenger note="Bessemer & Lake Erie No. 12, daily except Sunday (Official Guide, table dated March, 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Bessemer & Lake Erie No. 2, daily except Sunday (Official Guide, table dated March, 1948; Eastern time)."
+mile,station,principal,prov,tz,No13,No1,No12,No2
+0,"Erie, Pa.",1,PA,E,lv 3.20p,,ar 9.25a,
+11.1,"Fairview, Pa.",0,PA,E,3.47p,,8.59a,
+15.5,"Girard, Pa.",0,PA,E,3.57p,,8.50a,
+20.4,"Platea, Pa.",0,PA,E,4.07p,,8.41a,
+23.8,"Cranesville, Pa.",0,PA,E,4.13p,,8.34a,
+24.8,"Albion, Pa.",1,PA,E,4.17p,,8.31a,
+28.6,"Pennside, Pa.",0,PA,E,f4.24p,,f8.23a,
+31.3,"Shadeland, Pa.",0,PA,E,f4.28p,,f8.20a,
+32.5,"Springboro, Pa.",0,PA,E,4.31p,,8.18a,
+35.5,"Conneautville, Pa.",0,PA,E,4.37p,,8.12a,
+39.6,"Dicksonburg, Pa.",0,PA,E,f4.43p,,f8.05a,
+45.9,"Shermansville, Pa.",0,PA,E,f4.56p,,f7.49a,
+51.5,"Hartstown, Pa.",0,PA,E,5.04p,,7.40a,
+54.3,"Adamsville, Pa.",0,PA,E,5.09p,,7.35a,
+59.3,"Osgood, Pa.",0,PA,E,f5.18p,,f7.27a,
+62.9,"Greenville, Pa.",1,PA,E,ar 5.25p,lv 7.00a,lv 7.20a,ar 7.18p
+73.5,"Fredonia, Pa.",0,PA,E,,7.18a,,6.57p
+81,"Mercer, Pa.",1,PA,E,,7.34a,,6.43p
+85.1,"Pardoe, Pa.",0,PA,E,,7.45a,,6.30p
+90.1,"Grove City, Pa.",1,PA,E,,7.57a,,6.22p
+96.2,"Harrisville, Pa.",0,PA,E,,8.08a,,6.11p
+98.8,"Branchton, Pa.",0,PA,E,,8.13a,,6.04p
+100.7,"Keisters, Pa.",0,PA,E,,8.17a,,f6.01p
+103.7,"Hallston, Pa.",0,PA,E,,f8.21a,,f5.55p
+106.2,"Claytonia, Pa.",0,PA,E,,f8.24a,,f5.52p
+107.9,"Euclid, Pa.",0,PA,E,,8.28a,,5.47p
+109.6,"Queen Junction, Pa.",0,PA,E,,8.32a,,5.43p
+115.6,"Oneida, Pa.",0,PA,E,,f8.41a,,f5.34p
+119.5,"Butler, Pa.",1,PA,E,,8.54a,,5.25p
+129.7,"Rockdale, Pa.",0,PA,E,,f9.09a,,f5.05p
+135.6,"Ivywood, Pa.",0,PA,E,,f9.18a,,f4.57p
+138.5,"Cunningham, Pa.",0,PA,E,,f9.23a,,f4.53p
+140,"Culmerville, Pa.",0,PA,E,,f9.26a,,f4.51p
+141.7,"Curtisville, Pa.",0,PA,E,,9.29a,,4.48p
+142.8,"Russellton, Pa.",0,PA,E,,9.32a,,f4.44p
+145.4,"Rural Ridge, Pa.",0,PA,E,,f9.36a,,f4.40p
+148.2,"River Valley, Pa.",0,PA,E,,f9.41a,,4.36p
+152.6,"Unity Junction, Pa.",0,PA,E,,f9.47a,,f4.28p
+152.9,"North Bessemer, Pa.",1,PA,E,,ar 9.51a,,lv 4.24p
