@@ -1855,6 +1855,19 @@
         "timetables_cnj/ferry.json"
       ],
       "input_globs": []
+    },
+    {
+      "name": "hm_build",
+      "script": "hm_build.py",
+      "needs": [
+        "prr_build",
+        "dlw_build"
+      ],
+      "inputs": [
+        "timetables_hm/newark_connections.txt",
+        "traces/hm/njdot_path_rail_line.geojson"
+      ],
+      "input_globs": []
     }
   ]
 }

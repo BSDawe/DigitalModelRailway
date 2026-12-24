@@ -5110,3 +5110,7 @@ The Central Railroad of New Jersey (Brendan's Guide pages 375 - 382, 23 Dec 2026
 ## Version 489
 
 The Jersey Central's Liberty Street ferries in its blue: the boats' hulls and their label, which had fallen back to the Canadian Pacific's red (Brendan, 23 Dec 2026). The Pennsylvania's Camden ferry had the same fault in its label: now the Pennsylvania's colour.
+
+## Version 490
+
+The Hudson & Manhattan Railroad (Brendan, 23 Dec 2026; hm_build.py): Hudson Terminal - Newark, Hudson Terminal - Hoboken, Hoboken - 33rd Street and Journal Square - 33rd Street, 8 lines (one a direction), about 1,620 trains a weekday. The Official Guide prints only running times and headways, so the trains are SIMULATED (choices listed at the top of hm_build.py: heavy hours 7.00 - 9.30 a.m. and 4.30 - 7.00 p.m. daylight time, 3 minutes, Newark 6; by day 6, Newark 10; evenings, early mornings and Sundays 10; midnight to 5 every 30; Monday July 5 as a Sunday). The Newark trains are fitted to the Hudson Terminal times printed in the Pennsylvania's Table 21 and the Lehigh Valley's Table 1 (timetables_hm/newark_connections.txt). Track: New Jersey D.O.T.'s PATH line (Brendan); Hudson Terminal's loop at Church Street estimated; west of Waldo on the Pennsylvania's track. Rapid transit style, dark grey.

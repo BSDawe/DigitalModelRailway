@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 489). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 490). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -132,6 +132,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `rdg_build` | rdg_001 - (the Reading), rbo_001 (the B. & O.'s trains Philadelphia, 24th and Chestnut - Communipaw) | lv_build, prr_build | timetables_rdg/r*.csv, specs.json, written by `python3 -W ignore tools/rdg_lines.py` from timetables_rdg/src (stations: timetables_rdg/lines.json); it runs tools/prr_places.py and prr_lines.py with RAIL_SYS=rdg: the way to do another railway with many divisions; track: rdg_track.py, traces/rdg/ (tools/rdg_import.py) |
 | `cnj_build` | cnj_001 - (the Central Railroad of New Jersey) | rdg_build, prr_build, lv_build | timetables_cnj/cnj_*.csv, specs.json, written by `python3 -W ignore tools/cnj_lines.py` from timetables_cnj/src (tools/cnj_gen/; stations: timetables_cnj/lines.json); track: cnj_track.py, traces/cnj/ (tools/cnj_import.py) |
 | `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
+| `hm_build` | hm_nw, hm_ne, hm_hw, hm_he, hm_ue, hm_uw, hm_je, hm_jw (Hudson & Manhattan, one line a direction; simulated) | prr_build, dlw_build | hm_build.py, timetables_hm/newark_connections.txt, traces/hm/njdot_path_rail_line.geojson |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
@@ -448,6 +449,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 490: the Hudson & Manhattan (hm_build, 8 lines, simulated from headways, Newark trains fitted to the printed connections), on New Jersey's PATH trace.
 - 489: the Jersey Central's ferries in its blue; ferry labels need a .badge.v.<livery> rule.
 - 488: the Central Railroad of New Jersey (cnj_build, 14 lines, 287 trains), its Liberty Street ferry (cnj_ferry_build), the New York & Long Branch as joint track.
 - 487: the B. & O.'s trains round the curve at the Falls of Schuylkill, Philadelphia (Brendan's trace).
@@ -533,7 +535,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 - 397: LVT No. 3 northbound split: Mon. - Sat. as printed, Sunday 15 min earlier at Summit Lawn and Allentown (the x note).
 - 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).
-- 395: St. Louis one path (Union Station - tunnel - Eads Bridge - Brendan's trace to the NYC); West Shore avoided upstate; Oneida 1948 line; Herkimer southern line; Herkimer / Fonda / Poughkeepsie merged.
 
 ## After each version
 

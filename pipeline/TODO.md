@@ -342,7 +342,8 @@ Pacific Electric, Key System (transbay).
 - [ ] Shaker Heights Rapid Transit (still runs; suburban / rapid transit: scope call).
 - [ ] Sand Springs Railway, Oklahoma (to about 1955; suburban: scope call).
 - [ ] Denver & Intermountain, the Golden line (to 1950).
-- [ ] Hudson & Manhattan (still runs as PATH): in the Official Guide, so it counts (Brendan).
+- [x] Hudson & Manhattan: BUILT V490 (simulated). Open: a better point for Hudson Terminal and its loop; where the Pennsylvania's ownership began (taken at Waldo); a 1948 H.&M. timetable would replace the guesses for rush hours, nights and Sundays.
+- [ ] Boat mileages (found 23 Dec 2026): most boat lines measure distance on the map projection (nrwn_graph.fwd), so their miles are about 10 - 30 % too long in the east (the New York ferries 22 %); the printed times are not affected, estimated times between ports divided by distance hardly. Fix: true ground distance, at assembly or in each boat step. Waiting for Brendan's word.
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
   Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,

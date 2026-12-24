@@ -1,0 +1,10 @@
+# Hudson & Manhattan trains Hudson Terminal - Newark whose times are printed in the Official Guide, May 1948, as connections of the Pennsylvania (page 292, Table 21) and the Lehigh Valley (Table 1).
+# EASTERN STANDARD TIME. W: leaves Hudson Terminal (Newark 20 minutes later); E: arrives Hudson Terminal (left Newark 20 minutes earlier).
+# Days: M Monday July 5 (Sunday service: the signs t, x and y put the holiday with the Sundays), w Tuesday - Friday, a Saturday, s Sunday.
+# Left out, two minutes from another printed train the same day: 7.18 a.m. on M a s (7.20 kept), 3.50 p.m. on Saturday (3.48 kept).
+W 2.00a wa|2.30a s|3.00a Mwas|4.00a Mwas|4.30a wa|5.15a Ms|5.20a wa|5.50a wa|6.15a Mws|6.20a a|6.30a wa|6.45a Mws|6.50a a|7.18a w|7.20a Mas|7.24a w|7.40a s|7.48a Mwas|8.20a Mwas|8.50a Mwas|9.20a Mwas|9.40a Mwas|9.50a Mwas
+W 10.20a Mwas|10.50a Mwas|11.20a Mwas|11.50a Mwas|12.20p Mwas|12.50p Mwas|1.20p Mwas|1.50p Mwas|2.20p Mwas|2.45p w|2.50p Mas|3.15p w|3.20p Mas|3.48p Mwas|3.54p w|4.18p Mwas|4.48p Mwas|5.18p Mwas|5.45p w|5.50p Mas
+W 6.20p Mwas|6.50p Mwas|7.20p Mwas|7.50p Mwas|8.00p Mwas|8.20p Mwas|8.50p Mwas|9.20p Mwas|9.50p Mwas|10.10p Ms|10.20p Mwas|10.50p Mwas|11.45p Mwas|12.15a Mwas|12.30a Mwas
+E 12.05a M|12.21a was|1.20a s|1.50a Mwa|2.20a s|2.50a Mwa|4.51a Mwas|7.22a Mwas|7.40a wa|7.52a wa|8.41a wa|8.51a Mwas|9.41a Mwas|9.51a Mwas|10.01a Mwas|10.41a Mwas|11.11a Mwas|11.41a Mwas|12.11p Mwas|12.51p Mwas
+E 1.41p Mwas|2.11p Mwas|2.46p w|2.51p Mas|3.09p Mwas|3.43p Mwas|3.49p Mwas|4.43p w|4.51p Mas|5.13p Mwas|5.46p w|5.51p Mas|5.54p Mwas|6.41p Mwas|7.01p Mwas|7.31p Mwas|7.51p Mwas|8.11p Mwas|8.51p Mwas|9.11p Mwas|9.41p Mwas
+E 9.51p Mwas|10.01p Mwas|10.11p Ms|10.51p Ms|11.25p s|11.50p wa
