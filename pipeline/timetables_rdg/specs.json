@@ -336,43 +336,43 @@
 "RDG_STOWE_PA": {
 "name": "Stowe, Pa.",
 "p": [
--75.685032,
-40.244736
+-75.682155,
+40.245098
 ]
 },
 "RDG_DOUGLASSVILLE_PA": {
 "name": "Douglassville, Pa.",
 "p": [
--75.732121,
-40.258492
+-75.726842,
+40.255156
 ]
 },
 "RDG_MONOCACY_PA": {
 "name": "Monocacy, Pa.",
 "p": [
--75.77796,
-40.265112
+-75.768187,
+40.260982
 ]
 },
 "RDG_BIRDSBORO_PA": {
 "name": "Birdsboro, Pa.",
 "p": [
--75.807329,
-40.262869
+-75.808478,
+40.270363
 ]
 },
 "RDG_LORANE_PA": {
 "name": "Lorane, Pa.",
 "p": [
--75.847485,
-40.284122
+-75.85479,
+40.287306
 ]
 },
 "RDG_NEVERSINK_PA": {
 "name": "Neversink, Pa.",
 "p": [
--75.882636,
-40.299573
+-75.886562,
+40.302961
 ]
 },
 "RDG_READING_FRANKLIN_STREET_PA": {
@@ -2086,43 +2086,43 @@
 "RDG_KENNEYS_PA": {
 "name": "Kenneys, Pa.",
 "p": [
--75.852818,
-40.166288
+-75.853832,
+40.166832
 ]
 },
 "RDG_JOANNA_PA": {
 "name": "Joanna, Pa.",
 "p": [
--75.862291,
-40.174427
+-75.862619,
+40.176407
 ]
 },
 "RDG_JOANNA_HEIGHTS_PA": {
 "name": "Joanna Heights, Pa.",
 "p": [
--75.854476,
-40.186133
+-75.851353,
+40.186945
 ]
 },
 "RDG_COLD_RUN_PA": {
 "name": "Cold Run, Pa.",
 "p": [
--75.831922,
-40.197472
+-75.82954,
+40.200748
 ]
 },
 "RDG_GEIGERTOWN_PA": {
 "name": "Geigertown, Pa.",
 "p": [
--75.830938,
-40.218772
+-75.835665,
+40.221528
 ]
 },
 "RDG_WHITE_BEAR_PA": {
 "name": "White Bear, Pa.",
 "p": [
--75.851284,
-40.226569
+-75.846648,
+40.231392
 ]
 },
 "RDG_MUHLENBERG_PA": {
@@ -2361,6 +2361,13 @@
 "p": [
 -75.493965,
 40.527863
+]
+},
+"RDG_BIRDSBORO_WILMINGTON_LINE_PA": {
+"name": "Birdsboro, Pa.",
+"p": [
+-75.807917,
+40.263192
 ]
 }
 }

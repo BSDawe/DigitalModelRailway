@@ -4,7 +4,7 @@ import hashlib, json, os, pickle, tempfile
 import ab_lines
 from prr_track import _T, _I
 HERE = os.path.dirname(os.path.abspath(__file__))
-FILES = [os.path.join(HERE, 'traces', 'rdg', f) for f in ('rdg.geojson', 'rdg_links.geojson', 'brendan_bo_philadelphia.geojson', 'brendan_falls_curve.geojson')] + [os.path.join(HERE, 'traces', 'cnj', 'cnj.geojson')]
+FILES = [os.path.join(HERE, 'traces', 'rdg', f) for f in ('rdg.geojson', 'rdg_links.geojson', 'brendan_bo_philadelphia.geojson', 'brendan_falls_curve.geojson', 'brendan_birdsboro_wye.geojson')] + [os.path.join(HERE, 'traces', 'cnj', 'cnj.geojson')]
 COST = {'12': 6.0, '300': 6.0}                                      # the first line along Pennsylvania Avenue to Broad and Callowhill Streets: freight by 1948
 NAMES = []
 def features(): return [f for fn in FILES if os.path.exists(fn) for f in json.load(open(fn))['features']]

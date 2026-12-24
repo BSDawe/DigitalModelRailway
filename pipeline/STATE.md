@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 490). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 491). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -449,6 +449,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 491: Birdsboro's two Reading stations at Brendan's points, and the wye's east leg on his trace (pointed out by Charles Fulton).
 - 490: the Hudson & Manhattan (hm_build, 8 lines, simulated from headways, Newark trains fitted to the printed connections), on New Jersey's PATH trace.
 - 489: the Jersey Central's ferries in its blue; ferry labels need a .badge.v.<livery> rule.
 - 488: the Central Railroad of New Jersey (cnj_build, 14 lines, 287 trains), its Liberty Street ferry (cnj_ferry_build), the New York & Long Branch as joint track.
@@ -534,7 +535,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 - 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 - 397: LVT No. 3 northbound split: Mon. - Sat. as printed, Sunday 15 min earlier at Summit Lawn and Allentown (the x note).
-- 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).
 
 ## After each version
 

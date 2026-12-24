@@ -20,6 +20,14 @@ for r in RUN:
     if '019' in r['bases']:
         for x in r['M']:
             if x['s'] == E_: x['s'] = E_ + '~U'
+B_, W_ = 'RDG_BIRDSBORO_PA', 'RDG_BIRDSBORO_WILMINGTON_LINE_PA'        # Birdsboro: two stations (Brendan, 23 Dec 2026), the main line's north of the Schuylkill and the Wilmington line's in town, both at his points; pointed out by Charles Fulton
+n_ = NODES[TREE.query(fwd(-75.808056, 40.263333))[1]]; INFO[W_] = dict(INFO[B_], node=n_, p=tuple(round(x, 6) for x in inv(*n_)))
+for r in RUN:
+    if '017' in r['bases']:
+        for x in r['M']:
+            if x['s'] == B_: x['s'] = W_
+for (a, c), v in list(Q.PM.items()):
+    if B_ in (a, c): Q.PM.setdefault(tuple(W_ if q == B_ else q for q in (a, c)), v)
 for Z_ in (R_, E_):
   for (a, c), v in list(Q.PM.items()):
     if Z_ in (a, c): Q.PM.setdefault(tuple(q + '~U' if q == Z_ else q for q in (a, c)), v)

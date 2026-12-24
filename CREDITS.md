@@ -46,6 +46,7 @@ the page.
 ## Thanks
 
 - **Alexander Rapp**, for details on the Iowa interurbans and for explaining the Key System's routing after 1941.
+- **Charles Fulton** (@goodbyeplease.com on Bluesky), for pointing out the Reading's two stations at Birdsboro.
 - The **Western Railway Museum** (Suisun City, California; [wrm.org](https://www.wrm.org)), for the Key System timetables from its archives.
 - **Cambridge Lutece**, for obtaining and sending the Key System timetables.
 - **Interurban Era** ([interurbanera.com](https://interurbanera.com), [@interurbanera.bsky.social](https://bsky.app/profile/interurbanera.bsky.social)).

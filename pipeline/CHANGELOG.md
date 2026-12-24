@@ -5114,3 +5114,7 @@ The Jersey Central's Liberty Street ferries in its blue: the boats' hulls and th
 ## Version 490
 
 The Hudson & Manhattan Railroad (Brendan, 23 Dec 2026; hm_build.py): Hudson Terminal - Newark, Hudson Terminal - Hoboken, Hoboken - 33rd Street and Journal Square - 33rd Street, 8 lines (one a direction), about 1,620 trains a weekday. The Official Guide prints only running times and headways, so the trains are SIMULATED (choices listed at the top of hm_build.py: heavy hours 7.00 - 9.30 a.m. and 4.30 - 7.00 p.m. daylight time, 3 minutes, Newark 6; by day 6, Newark 10; evenings, early mornings and Sundays 10; midnight to 5 every 30; Monday July 5 as a Sunday). The Newark trains are fitted to the Hudson Terminal times printed in the Pennsylvania's Table 21 and the Lehigh Valley's Table 1 (timetables_hm/newark_connections.txt). Track: New Jersey D.O.T.'s PATH line (Brendan); Hudson Terminal's loop at Church Street estimated; west of Waldo on the Pennsylvania's track. Rapid transit style, dark grey.
+
+## Version 491
+
+Birdsboro, Pa.: the Reading had two stations (Brendan, 23 Dec 2026; pointed out by Charles Fulton, @goodbyeplease.com on Bluesky). The Philadelphia - Reading main line's stands north of the Schuylkill, at Brendan's point (40 16 13.44 N, 75 48 30.48 W), the Wilmington line's in town (40 15 48 N, 75 48 29 W). One point in town had sent the main line's trains over the river and back. The Coatesville trains take the east leg of the wye, on Brendan's trace (traces/rdg/brendan_birdsboro_wye.geojson).
