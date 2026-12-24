@@ -11,5 +11,7 @@ which reads the finished shapes in `basemap/sources/water_patches.json`:
   rivers, coarse in it, are drawn by hand to about their width.
 - **yukon, tanana, nenana**: the Yukon in Alaska, the Tanana from Nenana down to it, and the Nenana, from the World Data Bank II river lines
   (`rivers_f` in the same package), given widths of about 660, 380 and 190 metres. The other rivers of Alaska are left out (Brendan, 23 December 2026).
+- **yukon_lower, yukon_delta** (Version 501): below Koyukuk the two river lines are the Yukon's banks, not two channels, so there the river is the GSHHS outline (1 to 4 km wide, with its islands).
+  In the delta: Kwikpak, Apoon and Kwiguk Passes from World Data Bank II; Akulurak Pass, the head of Alakanuk Pass and the Andreafsky up to St. Mary's drawn by hand, approximately (`alaska_yukon_lower.py`).
 
 The scripts here are the ones that made the shapes, kept as a record; their paths are to a working folder that is not in the repository.

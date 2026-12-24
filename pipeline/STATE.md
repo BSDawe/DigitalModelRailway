@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 500). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 501). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -47,7 +47,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   at levels 0-7 (finest 40 km, source detail; coarser levels simplified to about a pixel), in the page's projection. **Re-run it after any
   change to the water files or to the projection (`PROJ` in build_tiles.py must match `P` in the template)**, and commit `basemap/tiles/`.
   **The published tiles' water is Brendan's own layer (24 Nov 2026), which is not in the repo, with `basemap/patch_water.py` laid over it (V497: the coast from Barnegat to
-  Portsmouth with New York and Boston harbours, and the Yukon, Tanana and Nenana). Do not rebuild the water from `water_*.json`: patch it (sources/water_patches/README.md).**
+  Portsmouth with New York and Boston harbours, and the Yukon, Tanana and Nenana; V501: the lower Yukon and its delta). Do not rebuild the water from `water_*.json`: patch it (sources/water_patches/README.md).**
   The page (`TILES`, `tilesFor`, `loadTile` in the template) draws the tiles the view needs, a loaded parent standing in until a tile
   arrives. Borders: dashed, ink-soft at 45 %. The single-file page draws its inline water and no borders.
 - Track detail by view (V460; coarse.py): the step files carry a simplified route for each main line and lane (never more than 120 m out at the same mileage; the points either
@@ -147,6 +147,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cks_build` | cks (Condon, Kinzua & Southern) | – | cks_build.py, timetables_cks/cks_t001.csv, traces/cks/cks.geojson |
 | `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
+| `ak_river_build` | arrv (Alaska Railroad steamer Nenana, Nenana - Marshall), ncc (Northern Commercial Co. Agulleit, Marshall - St. Michael): a model week | ak_build (the agency) | ak_river_build.py (times in the script; nenana_1948_estimated.txt), ak_river_legs.json (lane cache), basemap tiles |
 | `shortlines_build` | mga, lgv, unity (Monongahela, Ligonier Valley, Unity Railways, V496; tools/pa_short_gen.py, tools/mga_import.py), hbt (Huntingdon & Broad Top Mountain, V482; its Bedford trains joined to the Pennsylvania's at Mt. Dallas), vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), npr, sv (Narragansett Pier, Suncook Valley), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central), dm, dm_rc (Detroit & Mackinac) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
 | `cuba_build` | urhn, urhw, urhs, urhm, urhj, urhk, urhe, urhp, urhb, urha, urhsc, urhcr, urhcs (United Railways of Havana), gw, gwb (Guantanamo & Western), hcr, hcrj, hcrb, hcrs, hcrc (Hershey Cuban Railway), gtr (Guantanamo Railroad) | – | cuba_build.py, timetables_cuba/ (also transcribed, unbuilt tables), traces/cuba/ (OSM, private) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
@@ -448,6 +449,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 501: the Alaska Railroad's steamer Nenana (Nenana - Marshall) and the connecting Agulleit to St. Michael (ak_river_build, a model schedule); the lower Yukon at its true width, the delta's passes.
 - 500: every S.P., N.W.P. and S.P. of Mexico table read a second time against the scans: some 30 corrected (Eagle Pass, Bremond - Waco, The Owl, Nos. 243 / 244 Sundays); North Battle Mountain.
 - 499: dots at the widest zooms, "Copy link", the colour guide by view, the Hudson & Manhattan on its own track to Journal Square.
 - 498: stations one railway had at two places: G.N. 200 / 209 by Casselton, The Akronite by Youngstown, N.P. into Superior, La Crosse, Austin, The Sioux a through train, U.P. Table 37.

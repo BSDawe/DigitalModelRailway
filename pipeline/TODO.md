@@ -5,6 +5,7 @@ is TODO_ARCHIVE.md: look there before starting an item. Done items go to TODO_DO
 Before a rebuild of a step, look here for work filed for it. Brendan's "queue", "hold", "it can wait": put under "Fixes queued" and ask before the next rebuild.
 
 ## Remind Brendan
+(24 Dec 2026: he will come back to the B.&O. headings, the 60 waiting trains, Bay City and Saginaw, and the missing S.P. tables; as they are for now.)
 - [ ] The B.&O.'s double headings at Washington (109-11, 27-9, 10-510, 26-6 ...): two trains, or one through train? Drawn as two, not joined. (He asked to be reminded, 23 Dec 2026.)
 - [ ] No. 82 The Genesee and No. 12 Southwestern Limited (N.Y.C., Buffalo - New York): one train? The Guide's Pullman lists, pages 168 - 176, may settle it. And Nos. 315 / 316 with 347 / 348
   (Detroit - Chicago, Saturday), the same times throughout.
@@ -56,6 +57,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
 
 ## Confirm (built one way meanwhile)
+- [ ] The Agulleit (Marshall - St. Michael): the order of calls through the delta is Claude's, by the river; weekly rather than fortnightly? Nenana - Marshall: 774 miles by the Alaska Railroad's table, 858 as
+  usually quoted (the hours are the same either way).
 - [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
 - [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. ones checked again, 24 Dec 2026.

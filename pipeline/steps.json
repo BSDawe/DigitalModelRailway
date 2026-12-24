@@ -827,6 +827,13 @@
       "script": "us_boats_build.py"
     },
     {
+      "name": "ak_river_build",
+      "script": "ak_river_build.py",
+      "needs": [
+        "ak_build"
+      ]
+    },
+    {
       "name": "cuba_build",
       "script": "cuba_build.py",
       "inputs": [

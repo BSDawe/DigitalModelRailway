@@ -5213,3 +5213,14 @@ header. About 90 tables; some 30 had something to correct, most of it in the pag
 - Table 7: East Bridge Junction, West Bridge Junction and High Bridge are "for information only": the trains no longer stop there.
 - Added from the other tables on file: flag stops at Pinole, Port Costa and Elmira (Table 135); San Mateo, Redwood City and Mountain View for the Coast Mail and the Del Monte; Galt for the Sacramento Daylight (Table 140).
 - Eastbound, the S.P.'s table prints "North Battle Mountain", as the Western Pacific's does: the depot 7.6 km from the town is right, and has that name now.
+
+## Version 501
+
+24 December 2026. The Alaska Railroad's river boat and her connection (Brendan; planned 20 October, waiting for the river's course).
+
+- The steamer Nenana, Nenana - Marshall (ak_river_build): away Tuesday 6 July 4.00 p.m., after the train from Fairbanks; Marshall Friday 2.30 p.m.; back from Saturday 8.00 a.m., due at Nenana on Friday 16 July. Calls at Minto,
+  Tanana, Ruby, Galena, Koyukuk, Nulato, Kaltag, Anvik, Holy Cross and Russian Mission. A model: the Guide prints the service and the boat, no times. The time between landings is shared out by the railroad's own river miles.
+- The Agulleit, Northern Commercial Co., Marshall - St. Michael by Pilot Station, St. Mary's, Akulurak, Sheldon Point, Alakanuk, Kwiguk and Kotlik: at Marshall Friday 10.00 a.m., before the Nenana; away 8.00 p.m.; St. Michael
+  Sunday 10.30 a.m. A model too. She was a 45-foot gasoline boat, so not called a steamship.
+- The lower Yukon at its true width: what Version 497 drew as two channels are its banks. The delta's passes added (Kwikpak, Apoon, Kwiguk; Akulurak and the Andreafsky by hand).
+- View "The Yukon below Nenana".
