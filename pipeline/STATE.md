@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 506). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 507). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -157,6 +157,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 Assembly passes that change routes: track_fixes.py (trims), terminal_track.py (Version 423: hand-traced terminal approaches shared by every line using the
 terminal; TERMINALS / TERM name the trace and the station end; Boston North Station, Chicago Central Station; EXTEND carries a line's route on to a union station a few hundred metres
 away: NYC Table 91 into North Adams). terminal_track must not import networkx, nor track_fixes shapely (the deploy has neither; V440 failed on it). track_fixes.OWN_FIX recolours a stretch of a line (Duluth Union Depot approach as NP).
+
+philadelphia.py (V507, called by track_fixes): the one lower-level track Zoo - 30th Street - Arsenal for every railway's trains, and which line draws each piece there (DRAW); a new line through Philadelphia goes in its key lists.
 
 Rules that keep this working:
 
@@ -450,6 +452,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 507: track that ran to and fro taken out at Don, Brosseau, Trenton Junction, Bedell and Villeroy, by the printed miles (track_fixes.REROUTE); one Pennsylvania track through 30th Street, Philadelphia (philadelphia.py).
 - 506: Havana harbour and the coast Cabanas - Cardenas (water patch "havana"); Port McNicoll's track straightened (track_fixes.REROUTE).
 - 505: the Western Maryland (Baltimore - Cumberland - Elkins - Durbin, 15 trains) and the Monon (Chicago - Indianapolis, - Louisville, French Lick, 10 trains), shortlines_build; the Erie off its yard tracks.
 - 504: the Erie between Griffith, Hammond and the Illinois line on its own track (Brendan's trace); the Erie into the Lehigh Valley Terminal, Buffalo, on his traces; the Arcade & Attica in orange.

@@ -5284,3 +5284,12 @@ State Line to 81st Street is still dashed.
 - Havana: the harbour, with its wharves, the entrance and the bay arms, and the coast from Cabanas to Cardenas (Mariel, Matanzas and Varadero with it), which the map had as a coarse line without any harbour. The shore is the
   edge of the municipalities (OpenStreetMap by way of geoBoundaries, ODbL): basemap/sources/water_patches/havana_harbour.py, patch "havana". It is today's shore. Beyond the two ends the old outline goes on, run together over 3 km.
 - Port McNicoll: the C.P. track ran to and fro over loose yard tracks for the last mile; now straight up to the wharf station (track_fixes.REROUTE). Eight more such places are listed in TODO.md.
+
+## Version 507
+
+24 December 2026 (Brendan: "ok", to the list of V506). Track that ran to and fro beside a station, taken out where the printed miles say so (track_fixes.REROUTE). Miles printed / before / now:
+Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round the Brosseau wye) 19.2 / 20.03 / 19.22; Trenton Junction - Brighton 9.2 / 9.80 / 9.22; Bedell - Oxford 4.3 / 4.79 / 4.39; Val Alain - Villeroy
+6.3 / 6.96 / 6.28. Brosseau (C.N. local) tidied; small kinks out at St. Prosper and McGregor Bay. Oban, Sask. is left: the run down to the station and back is what its printed miles have (4.2; track 4.18).
+- Philadelphia (Brendan): the New York - Washington trains came in on three traces of the Pennsylvania (its own, the New Haven's, the Central Vermont's) side by side from Zoo through 30th Street to Arsenal, and cut across from the Media
+  branch beyond. One track now, for all of them (philadelphia.py, an assembly pass). Left: the lower level; the main line and the upper level into Broad Street, with Suburban Station's approach; the curves at Zoo; the leg from the
+  upper level to Arsenal for the Media and Wilmington locals; the Media branch.

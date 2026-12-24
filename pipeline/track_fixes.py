@@ -34,7 +34,17 @@ def own_fix(viz):
     return n
 
 # the track between two points of a line's route, by hand: line key, from, to, the points between (Port McNicoll: the trace ran to and fro over loose yard tracks; Brendan, 24 Dec 2026)
-REROUTE = [('oncp058p', (-79.80467, 44.73554), (-79.80368, 44.74463), [(-79.80460, 44.73720), (-79.80451, 44.73840), (-79.80446, 44.73946), (-79.80436, 44.74002)])]
+REROUTE = [('oncp058p', (-79.80467, 44.73554), (-79.80368, 44.74463), [(-79.80460, 44.73720), (-79.80451, 44.73840), (-79.80446, 44.73946), (-79.80436, 44.74002)]),
+           # V507, by the printed miles: Don (twice up to the station), Brosseau (round its wye), Trenton Junction and Bedell (down a wye and back), Villeroy (a spur); small kinks at St. Prosper and McGregor Bay
+           ('oncn122', (-79.35118, 43.65316), (-79.35275, 43.65596), [(-79.35099, 43.65357), (-79.35096, 43.65385), (-79.35100, 43.65412), (-79.35120, 43.65453), (-79.35157, 43.65492)]),
+           ('oncn126b', (-79.35118, 43.65316), (-79.35275, 43.65596), [(-79.35099, 43.65357), (-79.35096, 43.65385), (-79.35100, 43.65412), (-79.35120, 43.65453), (-79.35157, 43.65492)]),
+           ('oncn051a', (-73.45896, 45.43703), (-73.45695, 45.43449), [(-73.45765, 45.43542)]), ('oncn051vs', (-73.45896, 45.43703), (-73.45695, 45.43449), [(-73.45765, 45.43542)]),
+           ('oncn072', (-73.45896, 45.43703), (-73.45695, 45.43449), [(-73.45929, 45.43617), (-73.45958, 45.43539), (-73.45929, 45.43617), (-73.45765, 45.43542)]),
+           ('oncn082', (-77.59732, 44.11683), (-77.59955, 44.11435), [(-77.59831, 44.11579)]),
+           ('oncp044a', (-75.63177, 44.99721), (-75.63117, 44.99488), [(-75.63149, 44.99613)]),
+           ('oncn054', (-71.7667, 46.40534), (-71.88369, 46.39175), [(-71.87602, 46.38981)]),
+           ('oncn064q', (-72.34555, 46.61810), (-72.33695, 46.62625), [(-72.33740, 46.62585)]), ('oncn064q', (-72.32630, 46.62875), (-72.3191, 46.63514), [(-72.32526, 46.62958)]),
+           ('oncp070b', (-81.77039, 46.02015), (-81.77041, 46.01982), []), ('oncp070b', (-81.77490, 46.01645), (-81.78066, 46.01610), [(-81.77579, 46.01637)])]
 
 def reroute(viz):
     import math
@@ -49,7 +59,14 @@ def reroute(viz):
             c0, c1 = R[i][2], R[j][2]; d = c + D(q, R[j]) - c1
             f = lambda x: x if x <= c0 else x + d if x >= c1 else c0 + (x - c0) * (c1 + d - c0) / (c1 - c0)      # chains beyond move; those between are stretched
             L['route'] = R[:i + 1] + new + [[p[0], p[1], round(p[2] + d, 1)] + list(p[3:]) for p in R[j:]]
-            for s in L['stations']: s['chain'] = round(f(s['chain']), 1)
+            for s in L['stations']:
+                if not c0 < s['chain'] < c1: s['chain'] = round(f(s['chain']), 1); continue
+                k = math.cos(math.radians(s['lat'])); best = None                                                       # a station on the new piece: its nearest point there
+                for p, u in zip(L['route'][i:], L['route'][i + 1:i + len(new) + 40]):
+                    x, y = (u[0] - p[0]) * k, u[1] - p[1]; m = x * x + y * y; t = max(0, min(1, ((s['lon'] - p[0]) * k * x + (s['lat'] - p[1]) * y) / m)) if m else 0
+                    e = math.hypot(p[0] + t * (u[0] - p[0]) - s['lon'], p[1] + t * (u[1] - p[1]) - s['lat'])
+                    if best is None or e < best[0] - 1e-9: best = (e, p[2] + t * (u[2] - p[2]))
+                s['chain'] = round(best[1], 1)
             for s in L.get('segments', []): s['a'], s['b'] = round(f(s['a']), 1), round(f(s['b']), 1)
             n += 1
     return n
@@ -67,7 +84,8 @@ def apply(viz):
                 i = len(R) - len(keep); a, b = R[i - 1], R[i]; t = (c - a[2]) / (b[2] - a[2])
                 keep.insert(0, [a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), c] + list(a[3:]))
             L['route'] = keep; n += 1
-    return n + trim_bl(viz) + np_butte(viz) + own_fix(viz)
+    import philadelphia
+    return n + trim_bl(viz) + np_butte(viz) + own_fix(viz) + philadelphia.apply(viz)
 
 def trim_bl(viz):
     B = viz.get('bl')
