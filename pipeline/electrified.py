@@ -62,10 +62,13 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
       *(('LIRR_JAMAICA_NY', f'LIRR_{x}_NY') for x in ('BABYLON', 'HEMPSTEAD', 'LONG_BEACH', 'FAR_ROCKAWAY', 'WEST_HEMPSTEAD', 'EAST_WILLISTON_WILLISTON_PARK')))),
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
     ('bo_*', 'BNA_BALTIMORE_CAMDEN', (-76.601672, 39.318832)),       # the B. & O.'s Howard Street Tunnel wires: Camden Station - Mt. Royal - Waverly, 3.5 miles (queued by Brendan, 1 Dec 2026; the end point Claude's)
+    # Norfolk & Western, the Bluefield Division wires (1915 - June 1950; Brendan, 24 Dec 2026): Bluefield - Iaeger over the Elkhorn Tunnel (52.4 miles), and about 17 miles of branches: Bluestone - Pocahontas, Bluestone - Montcalm and up
+    # Crane Creek, Welch - Wilcoe up the Tug Fork Branch. The end on Crane Creek is not in the sources: Crystal, by the 17 miles (Claude)
+    *(('nw_*', a, b) for a, b in (('NW_BLUEFIELD_WV', 'NW_IAEGER_WV'), ('NW_BLUESTONE_WV', 'NW_POCAHONTAS_VA'), ('NW_BLUESTONE_WV', 'NW_MONTCALM_WV'), ('NW_MONTCALM_WV', 'NW_CRYSTAL_WV'), ('NW_WELCH_WV', 'NW_WILCOE_WV'))),
 ]
 OWNERS = {'bap'}
 LINES = {'icsub01main', 'icsub02sc', 'icsub03bi'}   # lines electric throughout, without marking other railways' track near them: the IC electric suburban service (Brendan, 18 Dec 2026)
-NEVER = {'np', 'cp'}       # railways with no electrification in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster)
+NEVER = {'np', 'cp', 'nkp'}       # railways with no electrification of their own in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster, the Nickel Plate beside the Cleveland Union Terminal: electric only on the terminal's track; Brendan, 24 Dec 2026)
 MIN_RUN = 300.0            # metres: shorter electric runs (crossings, a touch at a junction) are dropped
 BCER_BOX = (-122.92, -122.87, 49.19, 49.23)   # the New Westminster bridge: main-line track within TOL of the BCER Chilliwack route here
 

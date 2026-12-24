@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 509). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 510). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -457,6 +457,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 510: the Norfolk & Western's electric division (Bluefield - Iaeger and branches); the Nickel Plate electric at Cleveland only on the Union Terminal's track.
 - 509: the Norfolk & Western (nw_build, 104 trains) and the Nickel Plate (nkp_build, 10 trains); Pennsylvania and B. & O. mixed trains no longer "MM".
 - 508: whole-map track scan (tools/track_scan.py): misleading spurs, unused wye curves, jogs, doubled track and open junctions put right from track_tidy.json (track_tidy.py); Suburban Station splits off at the river bridge.
 - 507: track that ran to and fro taken out at Don, Brosseau, Trenton Junction, Bedell and Villeroy, by the printed miles (track_fixes.REROUTE); one Pennsylvania track through 30th Street, Philadelphia (philadelphia.py).

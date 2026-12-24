@@ -5323,3 +5323,11 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - Nickel Plate Road (nkp_build, 4 lines, 10 trains; pages 474 - 475): Chicago (La Salle Street) - Cleveland Union Terminal - Buffalo (the Lackawanna's terminal), St. Louis - Cleveland by the Merchants Bridge, Lima - Peoria, and the mixed trains East St. Louis -
   Charleston. Freight-only tables (4, 6 - 9) left out. Dashed: 95th Street - Grand Crossing, Chicago.
 - Mixed trains of the Pennsylvania (909, 910) and the B. & O. (81, 82) read "MM909": now M909.
+
+## Version 510
+
+24 December 2026 (Brendan).
+
+- The Norfolk & Western's electric division, 1915 - June 1950, drawn as electrified: Bluefield - Iaeger over the Elkhorn Tunnel (52 miles), Bluestone - Pocahontas, Bluestone - Montcalm and up Crane Creek, Welch - Wilcoe up the Tug Fork Branch. Where the wires
+  ended on Crane Creek is not in the sources (american-rails.com: 17 miles of branches in all): Crystal, by the miles.
+- The Nickel Plate is electric at Cleveland only on the Union Terminal's track; its own line beside the wires, 4 miles, no longer is (electrified.NEVER).
