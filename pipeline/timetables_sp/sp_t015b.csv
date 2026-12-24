@@ -6,8 +6,9 @@
 # (on signal for Sparks or beyond): entered as flag stops (f) where a time is printed; signs without times not entered. Truckee - Lake Tahoe (triangle): Pacific Greyhound bus, not
 # entered. Chicago (C&NW) and Salt Lake City (UP / D&RGW) rows: the UP trains (Tables 1 / 2). "West Applegate" (westbound) and "East Applegate" (eastbound) entered as one station,
 # Applegate (Claude). Replaces the condensed Ogden - San Francisco rows of UP Tables 1 / 2 (up_t001e, up_t002b).
-# Part b: eastbound, as printed (read down). Miles from Oakland Pier (782 less the westbound miles). Oakland (16th Street) for 28, 102: printed; "North Battle Mountain"
-# (eastbound) entered as Battle Mountain. Oakland Pier arr. from San Francisco: 12.20, 6.20, 8.20, 8.50, 9.20.
+# Part b: eastbound, as printed (read down). Miles from Oakland Pier (782 less the westbound miles). Oakland (16th Street) for 28, 102: printed; "North Battle Mountain":
+# the Western Pacific station, 7.6 km from the town. Oakland Pier arr. from San Francisco: 12.20, 6.20, 8.20, 8.50, 9.20.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No28 num=28 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 28, Oakland Pier - Ogden (San Francisco, Market Street Ferry, lve. 12.00 noon)."
 #train col=No102 num=102 dir=down days="daily" kind=passenger name="City of San Francisco" note="Streamliner City of San Francisco, No. 102, Oakland Pier - Ogden (San Francisco lve. 6.00 p.m.)."
 #train col=No24 num=24 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 24, Oakland Pier - Ogden (San Francisco lve. 8.00 p.m.)."
@@ -18,9 +19,12 @@ mile,station,principal,prov,tz,No28,No102,No24,No22,No26
 2,"Oakland (16th Street), Calif.",1,CA,D,12.38p,6.37p,8.44p,9.14p,10.06p
 5,"Berkeley, Calif.",0,CA,D,12.47p,6.45p,8.54p,9.24p,10.18p
 11,"Richmond, Calif.",0,CA,D,12.56p,,9.06p,9.36p,10.32p
+19,"Pinole, Calif.",0,CA,D,,,,,f10.44p
 25,"Crockett, Calif.",0,CA,D,1.17p,,9.30p,10.00p,10.58p
+27,"Port Costa, Calif.",0,CA,D,,,,,11.02p
 31,"Martinez, Calif.",0,CA,D,,,9.45p,10.14p,11.15p
 48,"Suisun-Fairfield, Calif.",0,CA,D,,,10.10p,10.38p,11.41p
+59,"Elmira, Calif.",0,CA,D,,,,,f11.55p
 67,"Dixon, Calif.",0,CA,D,,,f10.33p,,f12.07a
 75,"Davis, Calif.",1,CA,D,,,10.54p,11.20p,12.30a
 88,"Sacramento, Calif.",1,CA,D,ar 2.35p / lv 2.40p,ar 8.13p / lv 8.18p,ar 11.20p / lv 11.40p,ar 11.45p / lv 12.10a,ar 12.55a / lv 1.30a
@@ -58,7 +62,7 @@ mile,station,principal,prov,tz,No28,No102,No24,No22,No26
 416,"Winnemucca, Nev.",1,NV,P,,,8.54a,9.19a,1.25p
 420,"Weso, Nev.",1,NV,P,,,f9.00a,f9.25a,f1.33p
 432,"Golconda, Nev.",0,NV,P,,,f9.13a,f9.38a,1.52p
-472,"Battle Mountain, Nev.",1,NV,P,,,f9.50a,f10.15a,2.47p
+472,"North Battle Mountain, Nev.",1,NV,P,,,f9.50a,f10.15a,2.47p
 502,"Beowawe, Nev.",0,NV,P,,,f10.19a,f10.44a,3.28p
 519,"Palisade, Nev.",1,NV,P,,,f10.38a,f11.03a,3.55p
 528,"Carlin, Nev.",1,NV,P,12.09a,4.21a,11.00a,11.25a,4.20p

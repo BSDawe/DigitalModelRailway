@@ -5,6 +5,7 @@
 # Davis - Sacramento bus connections (black square) not entered. No. 19: at Davis its passengers for Los Angeles take the bus to Sacramento (7.00 a.m.) and the 8.35 a.m. train
 # (sp_t035d). Signs entered as flag stops: bullet (No. 19 Canby, Halsey), double dagger, e (No. 19 Black Butte), x (No. 11 Richmond). No. 19 Mazama g4.56 (stops on signal
 # Monday only) and Chemawa bullet, Shasta Springs r, with no times: not entered. McCredie Springs Psi (stops on signal Mon., Wed., Thu.): entered as a flag stop daily.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=19 num=19 dir=down days="daily" kind=passenger name="Klamath" note="Klamath, No. 19, Portland - San Francisco via the Cascade Line (ferry Oakland Pier 9.00 a.m., San Francisco 9.20 a.m.)."
 #train col=11 num=11 dir=down days="daily" kind=passenger name="Cascade" note="Cascade, No. 11 (all Pullman), Portland - San Francisco via the Cascade Line (ferry 12.00 noon, San Francisco 12.20 p.m.)."
 #train col=13 num=13 dir=down days="daily" kind=passenger name="Beaver" note="Beaver, No. 13 (economy type train), Portland - San Francisco via the Cascade Line (ferry 12.30 p.m., San Francisco 12.50 p.m.)."

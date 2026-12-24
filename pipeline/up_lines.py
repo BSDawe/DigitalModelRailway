@@ -206,11 +206,11 @@ def gid(name):
     if (c, st) == ('council bluffs', 'IA'): return 'CNW_COUNCIL_BLUFFS_IA'       # the C&NW station (the Milwaukee's is MILW_COUNCIL_BLUFFS_IA)
     if (c, st) in SP_ST: return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
     return SHARE.get((c, st)) or 'UP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + (('_' + st) if st else '')
-PAIRED = {'deeth', 'halleck', 'elko', 'carlin', 'palisade', 'beowawe', 'battle mountain', 'golconda'}   # Weso - Alazon: eastbound trains on the WP track stop at the WP depot (Carlin: Brendan's WP trace through the town)
+PAIRED = {'deeth', 'halleck', 'elko', 'carlin', 'palisade', 'beowawe', 'north battle mountain', 'golconda'}   # Weso - Alazon: eastbound trains on the WP track stop at the WP depot (Carlin: Brendan's WP trace through the town)
 def place(name, gk='sk:upmw', east=False):
     n, st = split(name); c = canon(n)
     if east and st == 'NV' and c in PAIRED:          # the WP depot: the eastbound (WP) track nearest the SP station (the westbound line, built first)
-        t = _map().get('SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st)
+        t = _map().get('SP_' + re.sub(r'\W+', '_', c.removeprefix('north ').upper()).strip('_') + '_' + st)
         if t:
             G, nodes, tree = ab_lines.graph(gk); d, i = tree.query(ab_lines.fwd(*t))
             if d <= 10000: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'hand', 200)

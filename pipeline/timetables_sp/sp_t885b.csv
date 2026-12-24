@@ -2,6 +2,8 @@
 # Supersedes the condensed Coast Line rows of pages 867 / 868 (sp_t867j, sp_t868a: not to be built).
 # Northbound Los Angeles - Santa Barbara - San Luis Obispo - Salinas - San Jose - San Francisco. No. 71 Naples / Tangair "x" (stops to discharge from any station) entered as flag
 # stops; Oceano 1.09 - Pismo 1.10 as printed. The Oakland Lark (75 - 73) San Jose - Oakland Pier in sp_t885c; No. 77 (from Pacific Grove) in sp_t885d.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
+# San Mateo, Redwood City and Mountain View: from the SP public timetable, 1948, Tables 164 / 165 (the Guide leaves them out).
 #train col=71 num=71 dir=down days="daily" kind=passenger name="Coast Mail" note="Coast Mail, No. 71, Los Angeles - San Francisco (the Coast Line local; name: Brendan, 5 Dec 2026)."
 #train col=99 num=99 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 99, Los Angeles - San Francisco (all seats reserved)."
 #train col=97 num=97 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 97, Los Angeles - San Francisco (all seats reserved)."
@@ -51,6 +53,9 @@ mile,station,principal,prov,tz,71,99,97,69,75
 77,"Gilroy, Calif.",1,CA,D,7.15p,,,6.22a,
 67,"Morganhill, Calif.",0,CA,D,7.28p,,,,
 47,"San Jose, Calif.",1,CA,D,ar 7.55p / lv 8.10p,ar 4.58p / lv 5.03p,ar 8.56p / lv 8.58p,ar 6.58a / lv 7.18a,ar 7.25a / lv 7.45a
+36,"Mountain View, Calif.",0,CA,D,8.26p,,,,
 30,"Palo Alto, Calif.",1,CA,D,8.37p,,,7.45a,8.09a
+25,"Redwood City, Calif.",1,CA,D,8.47p,,,,
+18,"San Mateo, Calif.",1,CA,D,8.56p,,,,
 16,"Burlingame, Calif.",0,CA,D,9.01p,,,8.14a,f8.29a
 0,"San Francisco (Third Street), Calif.",1,CA,D,ar 9.30p,ar 6.00p,ar 9.55p,ar 8.45a,ar 9.00a

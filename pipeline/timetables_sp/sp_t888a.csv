@@ -3,6 +3,7 @@
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
 # Southbound Nos. 52 San Joaquin Daylight and 56 (San Francisco - Los Angeles). The Sacramento Daylight (54) joins No. 52 at Lathrop (sp_t888c). No. 58 The Owl runs Tracy - Los
 # Banos - Fresno (Table 119, sp_t119.csv). No. 15 - 60 West Coast (Sacramento - Los Angeles) is sp_t035b; the Tracy - Stockton buses (x) not entered.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=52 num=52 dir=down days="daily" kind=passenger name="San Joaquin Daylight" note="San Joaquin Daylight, No. 52, San Francisco - Los Angeles (seats reserved; ferry from San Francisco)."
 #train col=56 num=56 dir=down days="daily" kind=passenger note="No. 56, San Francisco - Los Angeles (San Joaquin Valley)."
 mile,station,principal,prov,tz,52,56
@@ -10,7 +11,9 @@ mile,station,principal,prov,tz,52,56
 6,"Oakland (16th Street), Calif.",1,CA,D,8.32a,10.38a
 9,"Berkeley, Calif.",1,CA,D,8.40a,10.47a
 15,"Richmond, Calif.",1,CA,D,8.49a,10.57a
+23,"Pinole, Calif.",0,CA,D,,f11.09a
 29,"Crockett, Calif.",0,CA,D,9.12a,11.26a
+31,"Port Costa, Calif.",0,CA,D,,11.32a
 35,"Martinez, Calif.",1,CA,D,9.25a,11.46a
 38,"Avon, Calif.",0,CA,D,,11.53a
 41,"Port Chicago, Calif.",0,CA,D,,11.58a

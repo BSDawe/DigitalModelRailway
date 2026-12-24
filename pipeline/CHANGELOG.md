@@ -5198,3 +5198,18 @@ Documents: TODO.md rewritten short, the old one kept as TODO_ARCHIVE.md; README,
   on the south-west side ('par_hand', kept by parallel.py).
 - Pennsylvania train names cleaned: 40 transcriber's remarks ("from No. 47 ...", "psi: bus between ...", "no coaches") that stood as names are notes now, and four Seashore Lines trains no longer carry the name of a
   Pennsylvania train with the same number (tools/prr_lines.py split_name).
+
+## Version 500
+
+24 December 2026. The fifth improvement: every S.P. table (and the Northwestern Pacific's, the S.P. of Mexico's, the San Francisco commute tables) read a second time against its scan; each file says so in its
+header. About 90 tables; 30 had something to correct, most of it in the pages scanned sideways (879 - 897).
+
+- Days: Nos. 243 and 244 (Sacramento - Oakland) are Sunday trains; Nos. 65 and 66 (Bremond - Waco) and No. 227 (Spofford - Eagle Pass) run daily; Nos. 974 / 975 on the Ajo branch run on alternate days; 406 daily.
+- Night for day: No. 228 leaves Eagle Pass at 10.45 p.m., not 10.45 a.m.; No. 379 leaves Nogales at 2.45 p.m., not 12.45.
+- The Owl: its times from Bakersfield to Glendale (before, "too faint to read") are on file: Tehachapi 5.08, Mojave 5.44, Saugus 7.54, Burbank 8.34; seven more stops, and No. 57's times at Richmond, Martinez, Dos Palos and Mendota.
+- The West Coast, No. 15: all of its stops between Sacramento and Los Angeles, from page 888.
+- Stations and times: misreadings on Tables 37, 39, 87, 90, 91, 93, 150 (Wendson, Walton, Booth), 153 (Jetty; Mayo, Belding, Barview, Garibaldi miles), the Inter-California (451, 452), the Northwestern
+  Pacific (Novato, Geyserville, Dos Rios). Table 91: the returns from Fort Huachuca and Patagonia are Nos. 943 and 945.
+- Table 7: East Bridge Junction, West Bridge Junction and High Bridge are "for information only": the trains no longer stop there.
+- Added from the other tables on file: flag stops at Pinole, Port Costa and Elmira (Table 135); San Mateo, Redwood City and Mountain View for the Coast Mail and the Del Monte; Galt for the Sacramento Daylight (Table 140).
+- Eastbound, the S.P.'s table prints "North Battle Mountain", as the Western Pacific's does: the depot 7.6 km from the town is right, and has that name now.

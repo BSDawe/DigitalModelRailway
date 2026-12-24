@@ -1,6 +1,7 @@
 # Southern Pacific Railroad Company of Mexico, from the SP public timetable, 1948 (Brendan, 3 Dec 2026: "for Mexico, let's use the public time table"; private repo
 # scans/sp_public_1948/spdem_*.png; https://streamlinermemories.info/SP/SP48-1TT.pdf). Replaces the Official Guide page 896 reading. Mountain Standard time (Guadalajara Central).
 # Quila - Eldorado, mixed, daily except Sunday. 23 km (14 mi).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=Out num= dir=down days="ex Sun" kind=mixed note="Mixed, Quila - Eldorado."
 #train col=Back num= dir=up days="ex Sun" kind=mixed note="Mixed, Eldorado - Quila."
 mile,station,principal,prov,tz,Out,Back

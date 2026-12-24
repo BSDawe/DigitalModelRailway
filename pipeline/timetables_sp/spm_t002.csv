@@ -1,6 +1,7 @@
 # Southern Pacific Railroad Company of Mexico, from the SP public timetable, 1948 (Brendan, 3 Dec 2026: "for Mexico, let's use the public time table"; private repo
 # scans/sp_public_1948/spdem_*.png; https://streamlinermemories.info/SP/SP48-1TT.pdf). Replaces the Official Guide page 896 reading. Mountain Standard time (Guadalajara Central).
 # Nogales - Del Rio - Cananea, mixed: Mon. Wed. Fri. out, Tue. Thu. Sat. back. Kilometres printed (Del Rio 125, Cananea 140): miles 78, 87.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=S1 num= dir=down days="Mon,Wed,Fri" kind=mixed note="Mixed, Nogales - Del Rio - Cananea."
 #train col=N1 num= dir=up days="Tue,Thu,Sat" kind=mixed note="Mixed, Cananea - Del Rio - Nogales."
 mile,station,principal,prov,tz,S1,N1

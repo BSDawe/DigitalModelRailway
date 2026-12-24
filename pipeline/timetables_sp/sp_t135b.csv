@@ -1,18 +1,19 @@
 # Official Guide, May 1948, page 892 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p892_*.png). SP Table 135, Local Service San Francisco - Crockett - Martinez -
 # Suisun - Davis - Sacramento (March, 1948), CDST. Entered: the local trains not in other files (the Overland, Shasta Route and San Joaquin trains are in sp_t015*, sp_t035*,
 # sp_t888*). Crockett - Vallejo buses not entered. c / o: daily except Sunday and holidays (entered ex Sun); square: Sunday and holidays (entered Sunday).
-# Westbound (to San Francisco): Nos. 247, 223 (daily), 229, 243, 241 (ex Sun), 245 (Sunday). Nos. 245 / 241 replace sp_t035g (the Sunday train read from Table 35's columns).
+# Westbound (to San Francisco): Nos. 247, 223 (daily), 229, 241 (ex Sun), 243, 245 (Sunday: the square). Nos. 245 / 241 replace sp_t035g (the Sunday train read from Table 35's columns).
 # No. 241 Teal "h" (Tue. and Sat. flag) and No. 229 Cygnus "b": not entered. No. 223 Crockett and Richmond: no times read.
+# Read again against the scan, 24 Dec 2026 (Claude): corrected.
 #train col=247 num=247 dir=up days="daily" kind=passenger name="El Dorado" note="The El Dorado, No. 247, Sacramento - Oakland Pier (ferry to San Francisco, arr. 9.50 a.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 #train col=229 num=229 dir=up days="ex Sun" kind=passenger name="Governor" note="The Governor, No. 229, Sacramento - Oakland Pier (local; ferry to San Francisco, arr. 5.20 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
-#train col=243 num=243 dir=up days="ex Sun" kind=passenger name="Governor" note="The Governor, No. 243, Sacramento - Oakland Pier (ferry to San Francisco, arr. 4.50 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
+#train col=243 num=243 dir=up days="Sun" kind=passenger name="Governor" note="The Governor, No. 243, Sundays, Sacramento - Oakland Pier (ferry to San Francisco, arr. 4.50 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 #train col=223 num=223 dir=up days="daily" kind=passenger name="Senator" note="The Senator, No. 223, Sacramento - Oakland Pier (ferry to San Francisco, arr. 7.50 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 #train col=245 num=245 dir=up days="Sun" kind=passenger name="Sierra" note="The Sierra, No. 245, Sundays, Sacramento - Oakland Pier (ferry to San Francisco, arr. 10.50 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 #train col=241 num=241 dir=up days="ex Sun" kind=passenger name="Sierra" note="The Sierra, No. 241, Sacramento - Oakland Pier (ferry to San Francisco, arr. 11.10 p.m.). (name from the SP San Francisco - Sacramento public timetable, 1948; Brendan)."
 mile,station,principal,prov,tz,247,229,243,223,245,241
 4,"Oakland Pier, Calif.",1,CA,D,ar 9.23a,ar 4.45p,ar 4.20p,ar 7.20p,ar 10.25p,ar 10.42p
 6,"Oakland (16th Street), Calif.",1,CA,D,9.16a,4.35p,4.12p,7.13p,10.17p,10.35p
-9,"Berkeley, Calif.",1,CA,D,9.05a,4.18p,4.01p,7.03p,10.05p,10.10p
+9,"Berkeley, Calif.",1,CA,D,9.05a,4.18p,4.01p,7.03p,10.05p,10.20p
 15,"Richmond, Calif.",1,CA,D,,4.03p,3.50p,,9.53p,10.05p
 23,"Pinole, Calif.",0,CA,D,,3.46p,,,,
 29,"Crockett, Calif.",0,CA,D,,3.36p,3.28p,,9.30p,9.40p

@@ -11,8 +11,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
 ## Ready to build (nothing wanted)
-- [ ] The S.P. tables from sideways scans (Dec 3 - 4 transcriptions): nine tables read again on 24 Dec 2026 had wrong rows, miles or times (54, 57, 64, 68, 73, 74, 77, 83, 119); 53, 67, 69, 75, 85 were
-  right. The others want the same second reading, by the tools/audit.py list first.
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
 - [ ] Unnumbered connecting trains still under a parent's number: sk_cn_t180. (S.P. and N.P. Tacoma done V497.)
 - [ ] "Expansion joints" and joined trains: every place a train is split without a printed stop, and every same-number meeting real_ends does not join, handled one way (as at Ogden).
@@ -43,7 +41,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
 - [ ] Manistee & Northeastern; Detroit & Mackinac (Alpena, Rogers City); D.M.&I.R. termini; National Railroad of Honduras; Key System stops; Cuba (list in the archive); D.&H. junctions.
-- [ ] Battle Mountain (W.P.) 7.6 km from the town: is that right? The other W.P. depots beside the S.P.
 - [ ] Shared or separate stations: Gilman (I.C.), Sheldon (N.Y.C.) with the T.P.&W.; Corsicana, Athens, Lufkin (Cotton Belt / S.P.); Virginia, Minn.; Woodstock, Chipman, Grand Falls,
   St. Leonard, L'Epiphanie (CN / CP).
 - [ ] Places a station has two spots because the lines are on different tracks there (tools/audit.py place): Rosetown Jct., Sask. (4 km), Ferrona Jct. (3 km), Deering, Mo. (4 km), Esperanza and
@@ -53,6 +50,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Long Island folders of summer 1948 (Brooklyn, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon, Montauk, Oyster Bay, Port Jefferson). C.N.J. Tables 5, 9 - 12. P.R.R. pages 289 - 291.
 - [ ] New Haven folders (April 1949, "Suburban Trains" April 28, 1948), Boston & Albany 1948; Massachusetts Steamship Lines, summer 1948. H.&M. 1948.
 - [ ] I.C. page 661 (Tables 40, 56); Southern Pacific public timetable 1948 for the small Mexican railways. C. of Ga. train numbers Macon - Atlanta.
+- [ ] S.P. Table 37 below I.&V. Junction (to Eunice) and Table 46 (St. Martinville - Leonville): cut off or not on file.
 - [ ] CN Montreal suburban folder, 1948 (Cartierville, "via Cartierville" trains). CN Stratford table (No. 10). M.&S.C. suburban folder, 1948.
 - [ ] Boats: dated July 1948 sailings (Laurentia, Beaverford, Lady boats, Alcoa); Clarke North Shore ships; Lower St. Lawrence ferries (Matane, Rimouski, Tadoussac); Lake George and Lake
   Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
@@ -60,7 +58,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## Confirm (built one way meanwhile)
 - [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
-- [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. commute ones (Tables 104 - 110) not yet checked.
+- [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. ones checked again, 24 Dec 2026.
 - [ ] Monday 5 July 1948: I.C. electric suburban on the weekday schedule, though its folder has Sunday service on the Fourth. CA&E Sunday "frequent service": nothing extra drawn.
 - [ ] Suncook Valley, Concord - Suncook in B.&M. colours (leased by the S.V. from 1936?). Seattle - Portland pool split from the August 1952 Guide. Saskatchewan's clock on Mountain time.
 - [ ] CP Table 108's Mountaineer over the Milwaukee Road's track in Wisconsin. St. Louis: did Nos. 25 / 26 and others stop at the Relay Depot?

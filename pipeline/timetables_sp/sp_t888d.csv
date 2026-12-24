@@ -2,6 +2,8 @@
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
 # The Sacramento Daylight, No. 53 (the 51 - 53 column), Modesto - Lathrop - Stockton - Lodi - Sacramento (with No. 51 from Los Angeles to Lathrop; entered from Modesto, its last
 # time before Lathrop). Miles from Los Angeles; Lathrop - Sacramento by the Tracy - Sacramento rows (Lathrop 11, Stockton 20, Lodi 33, Sacramento 68 from Tracy).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
+# Galt from Table 140 (page 893).
 #train col=53 num=53 dir=down days="daily" kind=passenger name="Sacramento Daylight" note="Sacramento Daylight, No. 53, Los Angeles - Lathrop (with No. 51) - Sacramento."
 mile,station,principal,prov,tz,53
 370,"Modesto, Calif.",1,CA,D,lv 5.15p

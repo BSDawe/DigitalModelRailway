@@ -1,7 +1,8 @@
 # Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
 # The Owl, No. 57, Los Angeles - Bakersfield - Fresno (on by Los Banos, Table 119, sp_t119); and No. 59 (the 59 - 16 column), Los Angeles - Fresno - Stockton - Sacramento (No. 16
-# West Coast from Sacramento to Portland, sp_t035o). Signs entered as flag stops: v, p, f, the bullet (Kingsburg, Selma). No. 57 Burbank (#) and No. 59 Delano (Psi): no times.
+# West Coast from Sacramento to Portland, sp_t035o). Signs entered as flag stops: v, p, f, the bullet (Kingsburg, Selma). No. 59 leaves Stockton 7.10 a.m. (Table 140). No. 57 Burbank (#) and No. 59 Delano (Psi): no times.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=57 num=57 dir=down days="daily" kind=passenger name="Owl" note="The Owl, No. 57, Los Angeles - Fresno (on to San Francisco by Los Banos)."
 #train col=59 num=59 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 59, Los Angeles - Sacramento (No. 16 on to Portland; Table 35 prints it 224 - 16)."
 mile,station,principal,prov,tz,57,59
@@ -24,6 +25,6 @@ mile,station,principal,prov,tz,57,59
 357,"Turlock, Calif.",0,CA,D,,5.41a
 370,"Modesto, Calif.",1,CA,D,,6.14a
 390,"Lathrop, Calif.",1,CA,D,,
-399,"Stockton, Calif.",1,CA,D,,6.53a
+399,"Stockton, Calif.",1,CA,D,,ar 6.53a / lv 7.10a
 412,"Lodi, Calif.",0,CA,D,,7.31a
 447,"Sacramento, Calif.",1,CA,D,,ar 8.30a

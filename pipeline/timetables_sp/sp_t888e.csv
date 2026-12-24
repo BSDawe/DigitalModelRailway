@@ -1,12 +1,18 @@
 # Official Guide, May 1948, page 888 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p888_*.png). SP San Joaquin Valley Line (March, 1948), CDST.
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
-# No. 58 The Owl, Fresno - Bakersfield - Los Angeles (San Francisco - Tracy - Los Banos - Fresno in sp_t119). Times between Bakersfield and Glendale too faint to read: wanted.
+# No. 58 The Owl, Fresno - Bakersfield - Los Angeles (San Francisco - Tracy - Los Banos - Fresno in sp_t119). Lancaster and Palmdale (g, n) and San Fernando (y, z): signs only, no times.
+# Read again against the scan, 24 Dec 2026 (Claude): corrected.
 #train col=58 num=58 dir=down days="daily" kind=passenger name="Owl" note="The Owl, No. 58, Fresno - Los Angeles (from San Francisco by Los Banos)."
 mile,station,principal,prov,tz,58
 206,"Fresno, Calif.",1,CA,D,lv 12.55a
+221,"Selma, Calif.",0,CA,D,f1.15a
+226,"Kingsburg, Calif.",0,CA,D,f1.21a
 250,"Tulare, Calif.",1,CA,D,1.50a
+281,"Delano, Calif.",0,CA,D,f2.31a
 313,"Bakersfield, Calif.",1,CA,D,ar 3.10a / lv 3.20a
-381,"Mojave, Calif.",1,CA,D,
-406,"Lancaster, Calif.",1,CA,D,
+361,"Tehachapi, Calif.",0,CA,D,f5.08a
+381,"Mojave, Calif.",1,CA,D,5.44a
+451,"Saugus, Calif.",0,CA,D,f7.54a
+472,"Burbank, Calif.",0,CA,D,f8.34a
 477,"Glendale, Calif.",1,CA,D,8.50a
 483,"Los Angeles, Calif.",1,CA,D,ar 9.10a

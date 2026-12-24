@@ -1,6 +1,7 @@
 # Official Guide, May 1948, page 881 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p881_*.png). Central time.
 # Southern Pacific Table 67, Gonzales - Harwood (April 4, 1948). Mixed 218 / 216 (south) and 217 / 219 (north); signs dagger (ex Sun) on 218, 217, 219; 216 daily-except (pilcrow,
 # ex Mon). Entered: 218, 217, 219 ex Sun; 216 daily except Monday read as "Sun,Tue,Wed,Thu,Fri,Sat" (to check).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=218 num=218 dir=down days="ex Sun" kind=mixed note="Mixed No. 218, Gonzales - Harwood."
 #train col=216 num=216 dir=down days="Sun,Tue,Wed,Thu,Fri,Sat" kind=mixed note="Mixed No. 216, Gonzales - Harwood."
 #train col=217 num=217 dir=up days="ex Sun" kind=mixed note="Mixed No. 217, Harwood - Gonzales."

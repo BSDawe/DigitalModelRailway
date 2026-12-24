@@ -2,6 +2,7 @@
 # scans/sp_public_1948/spdem_*.png; https://streamlinermemories.info/SP/SP48-1TT.pdf). Replaces the Official Guide page 896 reading. Mountain Standard time (Guadalajara Central).
 # El Costeno, Nos. 9 / 10, daily. Empalme de Orendain: arr. 2.05 p.m. Mountain, lve. 3.20 p.m. Central (entered 2.20 Mountain); No. 9 arr. 12.55 p.m. Central (11.55 Mountain), lve. 12.10.
 # Miles as printed (kilometres also printed). Compostela (in the Guide) is not in this table.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=10 num=10 dir=down days="daily" kind=passenger name="El Costeño" note="El Costeño, No. 10, Nogales - Mazatlan - Guadalajara (Sud Pacifico de Mexico; SP public timetable, 1948)."
 mile,station,principal,prov,tz,10
 0,"Nogales, Son.",1,SON,M,lv 2.00p

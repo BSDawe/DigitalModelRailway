@@ -4,6 +4,7 @@
 # Nos. 132, 170 and 129 are the same trains as in the Peninsula commute tables (SP public timetable Tables 164 / 165, Official Guide Table 110): their Peninsula stops
 # are entered here from those tables (sp_t110a / b) and the trains left out of the commute lines (Brendan, 4 Dec 2026: duplicated). Miles there from Table 110.
 # No. 132 x (daily except Saturday, Sunday and holidays): Mon. - Fri.; No. 170 k (Saturday only); No. 129 b (daily except Sunday and holidays): ex Sun.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=132 num=132 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger note="No. 132, San Francisco - Los Altos - Los Gatos (bus on to Santa Cruz)."
 #train col=170 num=170 dir=down days="Sat" kind=passenger note="No. 170, Saturdays, San Francisco - Los Altos - Los Gatos."
 #train col=129 num=129 dir=up days="ex Sun" kind=passenger note="No. 129, Los Gatos - Los Altos - San Francisco."

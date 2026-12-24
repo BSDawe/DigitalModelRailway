@@ -3,6 +3,7 @@
 # Supersedes the condensed San Joaquin rows of pages 867 / 868 (sp_t867k, sp_t868b: not to be built). The image is small and printed sideways: readings to check.
 # Northbound Nos. 51 San Joaquin Daylight and 55 (Los Angeles - San Francisco). Miles from Los Angeles as printed. No. 51 Tehachapi 11.35 (the 51 - 53 column prints 11.25: to check);
 # Lathrop "does not stop" (black square). The Sacramento Daylight (53) leaves No. 51 at Lathrop (sp_t888d); the Stockton - Tracy buses (x) not entered.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=51 num=51 dir=down days="daily" kind=passenger name="San Joaquin Daylight" note="San Joaquin Daylight, No. 51, Los Angeles - San Francisco (seats reserved; ferry to San Francisco)."
 #train col=55 num=55 dir=down days="daily" kind=passenger note="No. 55, Los Angeles - San Francisco (San Joaquin Valley)."
 mile,station,principal,prov,tz,51,55
@@ -51,7 +52,9 @@ mile,station,principal,prov,tz,51,55
 442,"Port Chicago, Calif.",0,CA,D,,5.04p
 445,"Avon, Calif.",0,CA,D,,5.10p
 448,"Martinez, Calif.",1,CA,D,6.55p,5.23p
+452,"Port Costa, Calif.",0,CA,D,,5.30p
 454,"Crockett, Calif.",0,CA,D,7.07p,5.41p
+460,"Pinole, Calif.",0,CA,D,,f5.51p
 468,"Richmond, Calif.",1,CA,D,7.28p,6.06p
 474,"Berkeley, Calif.",1,CA,D,7.39p,6.20p
 477,"Oakland (16th Street), Calif.",1,CA,D,7.51p,6.35p

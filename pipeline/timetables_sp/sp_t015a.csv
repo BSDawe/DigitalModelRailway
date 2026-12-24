@@ -7,6 +7,7 @@
 # entered. Chicago (C&NW) and Salt Lake City (UP / D&RGW) rows: the UP trains (Tables 1 / 2). "West Applegate" (westbound) and "East Applegate" (eastbound) entered as one station,
 # Applegate (Claude). Replaces the condensed Ogden - San Francisco rows of UP Tables 1 / 2 (up_t001e, up_t002b).
 # Part a: westbound. Miles from Ogden. No. 25's Promontory Point f10.05 a.m. is Pacific time (Ogden 10.30 Mountain = 9.30 Pacific).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No27 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland" note="San Francisco Overland, No. 27, Ogden - Oakland Pier (San Francisco ferry lve. Oakland Pier 7.30 p.m., arr. 7.50 p.m.)."
 #train col=No21 num=21 dir=down days="daily" kind=passenger name="Pacific" note="Pacific (mail), No. 21, Ogden - Oakland Pier (ferry lve. 6.30 a.m., San Francisco 6.50 a.m.)."
 #train col=No23 num=23 dir=down days="daily" kind=passenger name="Gold Coast" note="Gold Coast, No. 23, Ogden - Oakland Pier (ferry lve. 9.30 a.m., San Francisco 9.50 a.m.)."

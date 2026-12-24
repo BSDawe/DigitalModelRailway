@@ -2,11 +2,12 @@
 # Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
 # Black Butte - Ashland CDST, Ashland - Grants Pass PST (Ashland arr. 7.10 a.m. CDST, lve. 6.20 a.m. PST). Miles from Black Butte (0 - 130). Dunsmuir lve. *1.50 a.m., Mt. Shasta 2.40,
 # Black Butte 3.00 a.m. printed in its column: entered from Dunsmuir (Black Butte -23, -9).
+# Read again against the scan, 24 Dec 2026 (Claude): corrected.
 #train col=328 num=328 dir=down days="daily" kind=passenger note="No. 328, Dunsmuir - Black Butte - Ashland - Grants Pass (connects with No. 14 at Dunsmuir)."
 mile,station,principal,prov,tz,328
 -23,"Dunsmuir, Calif.",1,CA,D,lv *1.50a
 -9,"Mt. Shasta, Calif.",1,CA,D,2.40a
-0,"Black Butte, Calif.",0,CA,D,3.00a
+0,"Black Butte, Calif.",0,CA,D,ar 3.00a / lv 3.05a
 4,"Weed, Calif.",1,CA,D,3.22a
 9,"Edgewood, Calif.",0,CA,D,3.35a
 17,"Gazelle, Calif.",0,CA,D,3.48a

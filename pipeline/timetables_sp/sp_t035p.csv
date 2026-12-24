@@ -1,6 +1,7 @@
 # Southern Pacific Table 35, No. 202 ("Train 202, via Marysville"), Sacramento - Roseville - Marysville - Chico - Tehama - Gerber (April, 1948; CDST).
 # Official Guide, May 1948, page 878 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p878_*.png). SP Table 35 (Shasta Route), northbound, April 1948.
 # Miles from Sacramento on the Marysville line (0 - 123 Tehama); Gerber entered 124.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=202 num=202 dir=down days="daily" kind=passenger note="No. 202, Sacramento - Marysville - Gerber (No. 224 from Los Angeles)."
 mile,station,principal,prov,tz,202
 0,"Sacramento, Calif.",1,CA,D,lv 10.05a

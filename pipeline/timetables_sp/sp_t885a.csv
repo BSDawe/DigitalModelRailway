@@ -3,6 +3,8 @@
 # Southbound San Francisco - San Jose - Salinas - San Luis Obispo - Santa Barbara - Los Angeles. Signs entered as flag stops where a time is printed (a, h, f, v, the box at Paso
 # Robles for No. 70 entered as a stop). Bus connections (Salinas - Monterey, Peerless Stages Oakland - San Jose) not entered. No. 78 (to Pacific Grove) in sp_t885d; the Oakland
 # Lark (No. 74) Oakland Pier - San Jose in sp_t885c.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
+# San Mateo, Redwood City and Mountain View: from the SP public timetable, 1948, Tables 164 / 165 (the Guide leaves them out).
 #train col=98 num=98 dir=down days="daily" kind=passenger name="Morning Daylight" note="Morning Daylight, No. 98, San Francisco - Los Angeles (all seats reserved)."
 #train col=72 num=72 dir=down days="daily" kind=passenger name="Coast Mail" note="Coast Mail, No. 72, San Francisco - Los Angeles (the Coast Line local; name: Brendan, 5 Dec 2026)."
 #train col=96 num=96 dir=down days="daily" kind=passenger name="Noon Daylight" note="Noon Daylight, No. 96, San Francisco - Los Angeles (all seats reserved)."
@@ -11,6 +13,8 @@
 mile,station,principal,prov,tz,98,72,96,70,76
 0,"San Francisco (Third Street), Calif.",1,CA,D,lv *8.15a,lv *8.20a,lv *12.15p,lv *7.00p,lv *9.00p
 16,"Burlingame, Calif.",0,CA,D,,8.45a,,7.21p,f9.23p
+18,"San Mateo, Calif.",1,CA,D,,8.48a,,,
+25,"Redwood City, Calif.",1,CA,D,,8.56a,,,
 30,"Palo Alto, Calif.",1,CA,D,,9.05a,,7.39p,f9.42p
 47,"San Jose, Calif.",1,CA,D,ar 9.08a / lv 9.12a,ar 9.30a / lv 9.45a,ar 1.06p / lv 1.08p,ar 8.05p / lv 8.15p,ar 10.03p / lv 10.12p
 67,"Morganhill, Calif.",0,CA,D,,10.11a,,,

@@ -3,6 +3,7 @@
 # Los Angeles - Sacramento is No. 59 (page 888, "59 - 16"; Table 35 prints "224-16" / "224-202"): sp_t888f; entered here from Sacramento. Miles: from Los Angeles to Davis (461) as printed, then the San Francisco miles plus 382.
 # Klamath Falls arr. 10.50 p.m. CDST entered 9.50 PST. Signs: o, q, p entered as flag stops; Cottonwood double dagger / Psi and Shasta Springs triangle, no times: not entered.
 # The Siskiyou Line bus connecting with No. 16 (Black Butte - Weed - Ashland - Grants Pass 11.04 p.m.; Dunsmuir 7.15 p.m. - Mt. Shasta 7.33 p.m.): not entered.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=16 num=16 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 16 (No. 224 to Sacramento), Los Angeles - Sacramento - Portland via the Cascade Line."
 mile,station,principal,prov,tz,16
 448,"Sacramento, Calif.",1,CA,D,lv 11.30a

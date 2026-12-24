@@ -3,6 +3,8 @@
 # Times as sp_t035a (Klamath Falls lve. 8.55 a.m. CDST entered 7.55 PST). Sacramento - Los Angeles is No. 245 (the page's "15-245" column); "201-241" prints the same times
 # Sacramento - Los Angeles (one train). Miles Sacramento - Los Angeles printed from Davis 13 - 462: entered 652 - 1101. Siskiyou Line bus to Dunsmuir (Mt. Shasta 11.10 a.m.,
 # Dunsmuir 11.30 a.m.), "thence Train 15": not entered.
+# Sacramento - Los Angeles: every stop from page 888 (the 15 - 60 column; read 24 Dec 2026); Table 35 prints only six.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=15 num=15 dir=down days="daily" kind=passenger name="West Coast" note="West Coast, No. 15 (No. 245 from Sacramento), Portland - Sacramento - Los Angeles via the Cascade Line."
 mile,station,principal,prov,tz,15
 0,"Portland (Union Station), Ore.",1,OR,P,lv *9.50p
@@ -39,9 +41,18 @@ mile,station,principal,prov,tz,15
 630,"Woodland, Calif.",1,CA,D,6.03p
 639,"Davis, Calif.",1,CA,D,ar 6.20p / lv 6.25p
 652,"Sacramento, Calif.",1,CA,D,ar 6.45p / lv 7.45p
+688,"Lodi, Calif.",0,CA,D,8.40p
 701,"Stockton, Calif.",1,CA,D,9.12p
+730,"Modesto, Calif.",1,CA,D,10.00p
+743,"Turlock, Calif.",0,CA,D,10.21p
 768,"Merced, Calif.",1,CA,D,11.00p
-823,"Fresno, Calif.",1,CA,D,12.43a
-931,"Bakersfield, Calif.",1,CA,D,3.15a
+801,"Madera, Calif.",0,CA,D,11.45p
+823,"Fresno, Calif.",1,CA,D,ar 12.23a / lv 12.43a
+867,"Tulare, Calif.",1,CA,D,1.51a
+931,"Bakersfield, Calif.",1,CA,D,ar 3.05a / lv 3.15a
+998,"Mojave, Calif.",1,CA,D,5.40a
+1023,"Lancaster, Calif.",1,CA,D,f6.13a
+1068,"Saugus, Calif.",0,CA,D,f7.38a
+1079,"San Fernando, Calif.",0,CA,D,f8.02a
 1095,"Glendale, Calif.",1,CA,D,8.28a
 1101,"Los Angeles, Calif.",1,CA,D,ar 8.45a

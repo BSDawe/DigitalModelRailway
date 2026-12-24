@@ -3,6 +3,7 @@
 # Grants Pass - Ashland Pacific Standard time; Ashland lve. 5.55 p.m. CDST (entered 4.55 PST), then California Daylight Saving time. "Connects with No. 19" at Dunsmuir.
 # Miles from Eugene as printed (Grants Pass 173 - Black Butte 303); Mt. Shasta and Dunsmuir entered 311 and 326 (8 and 23 mi from Black Butte, the Klamath Falls line's miles).
 # The Siskiyou Line bus (Pacific Greyhound: Grants Pass 5.40 a.m. - Weed 10.50 a.m., printed in the No. 15 column): not entered.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=327 num=327 dir=down days="daily" kind=passenger note="No. 327, Grants Pass - Ashland - Black Butte - Dunsmuir (connects with No. 19 at Dunsmuir)."
 mile,station,principal,prov,tz,327
 173,"Grants Pass, Ore.",1,OR,P,lv *3.05p

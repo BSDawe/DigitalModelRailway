@@ -5,6 +5,7 @@
 # g, q, u, colon (stops on flag to leave from Davis and west). No times / not entered: No. 20 Lamoine and Castle Crag v, Shasta Springs u-Psi, Westfir, Lowell, Halsey, Chemawa.
 # No. 14 Crockett 6.19 - Martinez 6.53 - Davis 7.28 p.m. as printed (6 mi in 34 min, then 44 mi in 35 min: to check). Sacramento - Davis bus connections not entered.
 # C: the morning train San Francisco 7.20 a.m. - Davis 9.30 - Sacramento 9.50 a.m. printed in the "224-202" and "224-16" columns (no number of its own): to Davis here, Sacramento in sp_t035n_sfsac.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=14 num=14 dir=down days="daily" kind=passenger name="Beaver" note="Beaver, No. 14 (economy type train), San Francisco - Portland via the Cascade Line (ferry from San Francisco 5.00 p.m.)."
 #train col=12 num=12 dir=down days="daily" kind=passenger name="Cascade" note="Cascade, No. 12 (all Pullman), San Francisco - Portland via the Cascade Line (ferry from San Francisco 6.00 p.m.)."
 #train col=20 num=20 dir=down days="daily" kind=passenger name="Klamath" note="Klamath, No. 20, San Francisco - Portland via the Cascade Line (ferry from San Francisco 9.00 p.m.)."
@@ -16,6 +17,7 @@ mile,station,principal,prov,tz,14,12,20
 29,"Crockett, Calif.",0,CA,D,6.19p,7.21p,10.47p
 35,"Martinez, Calif.",1,CA,D,6.53p,,11.02p
 53,"Suisun-Fairfield, Calif.",1,CA,D,,,11.25p
+63,"Elmira, Calif.",0,CA,D,,,f11.36p
 71,"Dixon, Calif.",0,CA,D,,,f11.44p
 79,"Davis, Calif.",1,CA,D,ar 7.28p / lv 7.35p,ar 8.20p / lv 8.25p,ar 12.00a / lv 12.35a
 88,"Woodland, Calif.",1,CA,D,f7.49p,,12.52a

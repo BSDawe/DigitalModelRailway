@@ -6,6 +6,7 @@
 # The Coast Line trains in these tables (72, 78 / 77, 69, 71) are in sp_t885*; the PGL bus not entered. No. 106 (12.30 a.m.) is printed '105' in Table 164 (106 in the Guide).
 # Transcribed by Claude, 3 Dec 2026.
 # Northbound (Table 165).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=105 num=105 dir=up days="ex Sun" kind=passenger note="No. 105, Peninsula local (SP Tables 164 / 165; Official Guide Table 110)."
 #train col=107 num=107 dir=up days="daily" kind=passenger note="No. 107, Peninsula local (SP Tables 164 / 165; Official Guide Table 110)."
 #train col=109 num=109 dir=up days="ex Sun" kind=passenger note="No. 109, Peninsula local (SP Tables 164 / 165; Official Guide Table 110)."

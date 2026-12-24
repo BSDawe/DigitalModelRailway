@@ -3,6 +3,7 @@
 # The motor-bus trips (Nacozari 8.30 a.m. Sun / Tue / Fri; Agua Prieta 1.00 p.m. Mon / Wed / Sat) are left out. Mountain time.
 # Stations: the 1951 Nacozari Railroad timetable points (MexList, FC_de_Nacozari_txt_horario; Kilometro 47 left out), all stops (Brendan, 15 Dec 2026). Miles: the 1951 kilometres
 # scaled to the printed 78 miles. Intermediate times: estimated (Claude), evenly by mileage between the printed end times.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=Down num= dir=down days="Tue,Fri" kind=mixed note="Mixed train, Agua Prieta - Nacozari (Nacozari Railroad). Intermediate times estimated."
 #train col=Up num= dir=up days="Mon,Thu" kind=mixed note="Mixed train, Nacozari - Agua Prieta (Nacozari Railroad). Intermediate times estimated."
 mile,station,principal,prov,tz,Down,Up
