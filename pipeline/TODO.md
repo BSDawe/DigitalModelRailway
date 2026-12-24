@@ -144,7 +144,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
     - No. 550 York 6.22 a.m. - Hellam 6.26 (7 miles): printed so twice; 6.12 more likely (Claude).
   - Page 322 (115 Pittsburgh - Brownsville, 116 Pittsburgh - North Trafford; 117 - 122 freight only): transcribed.
     - [x] The Monongahela Railway: BUILT V496 (shortlines_build, mga); No. 806 through from Pittsburgh, 833 on as the Pennsylvania's 815. The Pennsylvania's Brownsville station moved over the river to the P. & L. E. / Monongahela one (its 1.5 miles from West Brownsville Junction fit only there).
-    - [ ] The Monongahela, Ligonier Valley and Unity Railways (V496): most Monongahela flag stops have no printed time (estimated); McLaughlin and New Texas placed at thirds of the way; colours (copper, violet, rose) Claude's picks; stations by printed miles.
+    - [ ] The Monongahela, Ligonier Valley and Unity Railways (V496): most Monongahela flag stops have no printed time (estimated); McLaughlin and New Texas placed at thirds of the way; stations by printed miles, points welcome. Colours (copper, violet, rose) approved (Brendan, 23 Dec 2026).
   - Pages 323 - 328: 133 Altoona - Pittsburgh (357 times shared with Table 13 compared by tools/prr_cross.py: all agree but No. 71 at Harrisburg, 9.04 / 9.05), 135 Pittsburgh - Oil City, 141 Pittsburgh - Apollo, 151 Harrisburg - Williamsport - Erie, 155 Williamsport - Elmira - Canandaigua: transcribed. Emporium - Buffalo and Corry - Oil City: Tables 157 and 160, page 330.
   - Page 330 (157 Buffalo - Emporium, 160 Oil City - Corry - Buffalo): transcribed.
   - Pages 331 - 341 (Tables 170 - 208: Pittsburgh - Chicago, Columbus, St. Louis, Cincinnati, Cleveland, Akron, Detroit, Wheeling, Mackinaw City, Muskegon, Decatur, Louisville): transcribed. Freight only, nothing to draw: 171, 175 (Waynesburg), 175a, 180a, 197, 198 (Muskegon - Milwaukee car ferry), 202, 203, 204, 208.
@@ -347,7 +347,7 @@ Annapolis, North Shore Line, CA&E, South Shore Line, Illinois Terminal, FDDM&S, 
 Pacific Electric, Key System (transbay).
 ### To add
 - [ ] Philadelphia Suburban Transportation (Red Arrow): the Norristown line (still runs) and the West Chester line (to about 1954).
-- [x] Lackawanna & Wyoming Valley (the Laurel Line): BUILT V495 (lwv_build) on Brendan's OpenStreetMap export with his pieces over the gaps. Open: Sundays are simulated hourly and Monday July 5 runs as a weekday (Claude's proposals, 23 Dec 2026, no answer yet); station points (by miles and running time; Scranton and Wilkes-Barre at the ends of the trace); the green is Claude's pick.
+- [x] Lackawanna & Wyoming Valley (the Laurel Line): BUILT V495 (lwv_build) on Brendan's OpenStreetMap export with his pieces over the gaps. Hourly simulated Sundays and the laurel green approved (Brendan, 23 Dec 2026); Monday July 5 runs as a weekday. Open: station points (by miles and running time; Scranton and Wilkes-Barre at the ends of the trace).
 - [ ] West Penn Railways (to about 1952).
 - [ ] Pittsburgh Railways: the Washington and Charleroi lines (to about 1953; arguably suburban).
 - [ ] Milwaukee Electric: the Hales Corners and Waukesha lines (to 1951; Brendan: "pain in the neck").
