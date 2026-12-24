@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """The junctions where a curve is probably missing, as a KML for Google Earth, for Brendan to trace (24 December 2026: "a list of junctions with likely missing diverging tracks that I can fill in"). Run after tools/track_review/run.sh:
 python3 tools/junction_list.py OUT.kml. Folders by how sure it is: 1 trains go round the corner without a stop; 2 run in to a station and back though the printed miles leave no room for it; 3 a stop at the corner, so the train may really have
-backed; 4 miles that do agree with the run in and back (probably real; to look at only). Each pin has the two arms that a train joins, drawn in red."""
+backed; 4 miles that do agree with the run in and back (probably real; to look at only). Each pin has a sketched curve
+between the two arms a train joins (a guide only); the track the map draws within 1.5 km of a pin is in cyan. Pin numbers never change once sent: tools/junctions_v508.kml is the first list (numbers by its order).
+A station the same train calls at twice, before and after the run in, is a real reversal and goes in folder 4 (Rycroft, Alta., 24 December 2026)."""
 import json, sys, math, html
 J = json.load(open('tools/out/junc.json')); KY = 111195.0
 OUT = sys.argv[1]; SKIP = ('Ipala', 'Zacatecoluca', 'Mulgrave switchback'); F = {1: [], 2: [], 3: [], 4: []}; seen = {}
@@ -24,20 +26,62 @@ for o in J:
         F[f].append((o, x, spur, tip))
 T = {1: '1. Curve most likely missing (trains go round the corner without stopping)', 2: '2. Probably missing (the printed miles leave no room for running in and back)', 3: '3. Perhaps (trains stop here, so some may really have backed)', 4: '4. Probably real (the miles agree with running in and back)'}
 S = ''.join(f'<Style id="f{i}"><IconStyle><color>{c}</color><scale>1.0</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle><LineStyle><color>{c}</color><width>4</width></LineStyle></Style>' for i, c in ((1, 'ff2020e0'), (2, 'ff2080ff'), (3, 'ff20d0f0'), (4, 'ff909090')))
-b = []; n = 0; txt = []
+V = json.load(open('viz_data.json'))['lines']; K = {l['key']: l for l in V}
+def twice(x):
+    """does a train of these lines call at the same station both before and after the turn?"""
+    for k in x['keys']:
+        l = K[k]; R = l['route']; p = x['p']; c = math.cos(math.radians(p[1])); D = lambda s: math.hypot((s['lon'] - p[0]) * c, s['lat'] - p[1]) * KY
+        S = l['stations']; g = {}
+        for i, s in enumerate(S):
+            if D(s) < max(700, x['L'] + 500): g.setdefault(s['gid'], []).append(i)
+        for ix in g.values():
+            if len(ix) > 1 and any(sum(r[0] in ix for r in t['stops']) > 1 for t in l['trips']): return True
+b = []; n = 0; txt = []; ALL = []; real = 0
 for f in F:
-    F[f].sort(key=lambda q: -q[1]['trips']); r = []
-    for o, x, spur, tip in F[f]:
-        n += 1; w = f"J{n:03d}"; nums = ', '.join(dict.fromkeys(str(z) for z in x['nums'])); lab = ' / '.join(x['labels'])
+    F[f].sort(key=lambda q: -q[1]['trips'])
+    for q in F[f]: n += 1; ALL.append((n, f, q))
+G = {1: [], 2: [], 3: [], 4: []}
+for n, f, q in ALL:
+    t = twice(q[1]); real += bool(t and f < 4); G[4 if t else f].append((n, t, q))
+def bez(a, p, c, n=8): return [((1 - t) ** 2 * a[0] + 2 * t * (1 - t) * p[0] + t * t * c[0], (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * p[1] + t * t * c[1]) for t in (i / n for i in range(n + 1))]
+for f in G:
+    r = []; vis = f'<visibility>{int(f < 4)}</visibility>'
+    for n, tw, (o, x, spur, tip) in G[f]:
+        w = f"J{n:03d}"; nums = ', '.join(dict.fromkeys(str(z) for z in x['nums'])); lab = ' / '.join(x['labels'])
         d = [lab, f"Joins the arms toward {x['dirs'][0]} and {x['dirs'][1]}", f"{x['trips']} trains in the week's tables: {nums[:90]}"]
+        if tw: d.append('The table has the same train at this station twice, before and after the turn: a real reversal')
         if spur: d.append(f"Now runs {x['L']} m to {tip or 'a stub'} and back; " + {'W': 'printed miles fit better without it', 'U': 'printed miles do not settle it', 'R': 'printed miles agree with it', 'S': 'too short for the miles to settle'}.get(x['cat'], ''))
         if x['calls']: d.append(f"{x['calls']} of them stop within 450 m" + (f" ({x['st']})" if x.get('st') else ''))
         if x['file']: d.append('Some other track is on file inside the corner')
         if x.get('near'): d.append('Another line on the map has a curve here')
-        L = ' '.join(f'{p[0]},{p[1]},0' for p in x['leg'])
-        r.append(f"<Placemark><name>{w} {html.escape(o['name'] if o['off'] < 700 else f"near {o['name']} ({o['off'] / 1609.344:.1f} mi)")}</name><styleUrl>#f{f}</styleUrl><description><![CDATA[{'<br>'.join(d)}]]></description><MultiGeometry><Point><coordinates>{x['p'][0]},{x['p'][1]},0</coordinates></Point><LineString><tessellate>1</tessellate><coordinates>{L}</coordinates></LineString></MultiGeometry></Placemark>")
+        nm = html.escape(o['name'] if o['off'] < 700 else f"near {o['name']} ({o['off'] / 1609.344:.1f} mi)"); L = ' '.join(f'{a:.6f},{b_:.6f},0' for a, b_ in bez(*x['leg']))
+        r.append(f"<Placemark><name>{w} {nm}</name>{vis}<styleUrl>#f{f}</styleUrl><description><![CDATA[{'<br>'.join(d)}]]></description><Point><coordinates>{x['p'][0]},{x['p'][1]},0</coordinates></Point></Placemark>"
+                 f"<Placemark><name>{w} sketch, not a trace</name>{vis}<styleUrl>#f{f}</styleUrl><LineString><tessellate>1</tessellate><coordinates>{L}</coordinates></LineString></Placemark>")
         txt.append((f, w, o['name'], lab, x['trips']))
-    b.append(f"<Folder><name>{T[f]} ({len(r)})</name><visibility>{int(f < 4)}</visibility>{''.join(r)}</Folder>")
+    b.append(f"<Folder><name>{T[f]} ({len(G[f])})</name>{vis}{''.join(r)}</Folder>")
+# the track the map draws near the pins
+cell = lambda x, y: (int(x * 250), int(y * 330)); near = set()
+for n, f, (o, x, sp, tp) in ALL:
+    u, v = cell(*x['p']); near |= {(u + i, v + j) for i in range(-5, 6) for j in range(-5, 6)}
+tr = {}
+for l in V:
+    if l.get('water') or l.get('kind') == 'v': continue
+    R = l['route']; run = []
+    def flush():
+        if len(run) > 1: tr.setdefault(l['label'], []).append(' '.join(f'{q[0]:.5f},{q[1]:.5f},0' for q in run))
+        run.clear()
+    for a, c in zip(R, R[1:]):
+        m = max(1, int((c[2] - a[2]) / 300))
+        for j in range(m):
+            z = [(a[0] + t * (c[0] - a[0]), a[1] + t * (c[1] - a[1]), a[2] + t * (c[2] - a[2])) for t in (j / m, (j + 1) / m)]; h = (z[0][2] + z[1][2]) / 2
+            own = next((s['owner'] for s in l.get('segments', []) if s['a'] <= h <= s['b']), l.get('owner'))
+            if own == 'none' or cell(*z[0][:2]) not in near: flush(); continue
+            if not run: run.append(z[0])
+            run.append(z[1])
+    flush()
+S += '<Style id="tk"><LineStyle><color>ffffff00</color><width>3</width></LineStyle></Style>'
+b.append('<Folder><name>Track on the map now, near the pins</name>' + ''.join(f"<Placemark><name>{html.escape(k)}</name><styleUrl>#tk</styleUrl><MultiGeometry>{''.join(f'<LineString><tessellate>1</tessellate><coordinates>{q}</coordinates></LineString>' for q in tr[k])}</MultiGeometry></Placemark>" for k in sorted(tr)) + '</Folder>')
+F = G; print('real reversals moved to folder 4:', real)
 extra = open(sys.argv[2]).read() if len(sys.argv) > 2 else ''
 open(OUT, 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Junctions to trace (Version 508)</name>{S}{extra}{"".join(b)}</Document></kml>')
 print({f: len(F[f]) for f in F}); json.dump(txt, open('tools/out/junction_list.json', 'w'))

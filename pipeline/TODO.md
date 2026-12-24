@@ -36,7 +36,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: track
 - [ ] Junctions with a curve probably missing: tools/junctions_v508.kml (sent 24 Dec 2026), pins J001 - J566 in four folders by how sure it is: 1 trains go round the corner without a stop (158); 2 the printed miles leave no room for the
-  run in and back (89); 3 trains stop there and may have backed (201); 4 miles agree, probably real (118). When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
+  run in and back (88); 3 trains stop there and may have backed (188); 4 real or probably real (132; Rycroft is real). Sketched curves are guides; cyan is the map's track. When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
   in and back kept for now: Kennewick 1.65 km, Prinham, St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] CN Red Deer spur: Brendan drew a slight error and will correct it (his trace is folder 0 of the same file; traces/alberta_railway_bits.kml no. 3). Track Red Deer Junction - Red Deer 9.9 miles, printed 8.4.
 - [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
