@@ -1,0 +1,40 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 22 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=70 dir=down days="daily" kind=passenger
+#train col=c1 num=66 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=69 dir=up days="daily" kind=passenger
+#train col=c3 num=65 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Connellsville, Pa.|BO_CONNELLSVILLE_PA",1,E,7.20p,10.00a,9.35a,6.40p
+4.0,"Dunbar, Pa.|BO_DUNBAR_PA",0,E,,10.12a,,6.24p
+7.0,"Mt. Braddock, Pa.|BO_MT_BRADDOCK_PA",0,E,,f10.20a,,f6.19p
+13.0,"Uniontown, Pa.|BO_UNIONTOWN_PA",1,E,7.50p,10.34a,9.06a,6.05p
+16.5,"Brownfield, Pa.|BO_BROWNFIELD_PA",0,E,,f10.41a,,
+17.9,"Oliphant, Pa.|BO_OLIPHANT_PA",0,E,,f10.45a,,f5.44p
+19.9,"Fairchance, Pa.|BO_FAIRCHANCE_PA",0,E,f8.04p,10.48a,f8.50a,5.39p
+23.2,"Smithfield, Pa.|BO_SMITHFIELD_PA",0,E,8.12p,10.56a,8.44a,5.32p
+25.9,"Outcrop, Pa.|BO_OUTCROP_PA",0,E,,f11.01a,,f5.27p
+27.6,"Gans, Pa.|BO_GANS_PA",0,E,,f11.04a,,f5.23p
+30.5,"Lake Lynn, Pa.|BO_LAKE_LYNN_PA",0,E,,11.10a,,5.15p
+32.3,"Nilan, Pa.|BO_NILAN_PA",0,E,,f11.14a,,f5.12p
+33.6,"Point Marion, Pa.|BO_POINT_MARION_PA",1,E,8.30p,11.19a,8.26a,5.08p
+36.5,"Hoard, W. Va.|BO_HOARD_WV",0,E,,f11.24a,,f5.01p
+38.9,"Van Vorhis, W. Va.|BO_VAN_VORHIS_WV",0,E,,f11.28a,,f4.57p
+41.6,"Star City, W. Va.|BO_STAR_CITY_WV",0,E,,11.34a,,4.51p
+44.9,"Morgantown, W. Va.|BO_MORGANTOWN_WV",1,E,8.54p,11.55a,8.05a,4.45p
+48.5,"Uffington, W. Va.|BO_UFFINGTON_WV",0,E,,f12.03p,,f4.33p
+50.8,"Round Bottom, W. Va.|BO_ROUND_BOTTOM_WV",0,E,,f12.08p,,f4.27p
+52.5,"Outing, W. Va.|BO_OUTING_WV",0,E,,,,f4.24p
+53.6,"Little Falls, W. Va.|BO_LITTLE_FALLS_WV",0,E,,f12.15p,,f4.22p
+57.3,"Beechwood, W. Va.|BO_BEECHWOOD_WV",0,E,,f12.22p,,f4.16p
+59.4,"Opekiska, W. Va.|BO_OPEKISKA_WV",0,E,,12.28p,,f4.12p
+61.2,"Jordan, W. Va.|BO_JORDAN_WV",0,E,,f12.32p,,f4.08p
+63.3,"Catawba, W. Va.|BO_CATAWBA_WV",0,E,,f12.37p,,f4.04p
+65.2,"Montana, W. Va.|BO_MONTANA_WV",0,E,,f12.41p,,f4.01p
+67.8,"Hoult, W. Va.|BO_HOULT_WV",0,E,,f12.47p,,f3.57p
+70.4,"Fairmont, W. Va.|BO_FAIRMONT_WV",1,E,ar 9.45p / lv 10.00p,12.55p,7.20a,3.50p
+73.9,"Kingmont, W. Va.|BO_KINGMONT_WV",0,E,f10.07p,f1.04p,f7.00a,f3.34p
+78.1,"Colfax, W. Va.|BO_COLFAX_WV",0,E,,f1.11p,f6.53a,f3.27p
+81.4,"Powell, W. Va.|BO_POWELL_WV",0,E,,f1.18p,f6.46a,
+83.0,"Hammond, W. Va.|BO_HAMMOND_WV",0,E,,f1.20p,f6.44a,f3.19p
+86.4,"Coffman, W. Va.|BO_COFFMAN_WV",0,E,,f1.25p,f6.39a,f3.14p
+92.5,"Grafton, W. Va.|BO_GRAFTON_WV",1,E,10.40p,1.40p,6.30a,3.05p

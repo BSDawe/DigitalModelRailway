@@ -61,6 +61,7 @@ STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; Non
     *(('lirr_*', a, b) for a, b in (('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_JAMAICA_NY'), ('LIRR_OZONE_PARK_NY', 'LIRR_FAR_ROCKAWAY_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_JAMAICA_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_PORT_WASHINGTON_NY'), ('CN_NEW_YORK_PENNSYLVANIA_N_Y', 'LIRR_ROCKAWAY_PARK_NY'), ('LIRR_BROOKLYN_FLATBUSH_AVENUE_NY', 'LIRR_ROCKAWAY_PARK_NY'),
       *(('LIRR_JAMAICA_NY', f'LIRR_{x}_NY') for x in ('BABYLON', 'HEMPSTEAD', 'LONG_BEACH', 'FAR_ROCKAWAY', 'WEST_HEMPSTEAD', 'EAST_WILLISTON_WILLISTON_PARK')))),
     ('bna', 'BNA_BALTIMORE_CAMDEN', (-76.6361666, 39.2709087)),       # the B&O track the B&A uses into Camden Station (Brendan, 1 Dec 2026), to where the B&A's own track begins
+    ('bo_*', 'BNA_BALTIMORE_CAMDEN', (-76.601672, 39.318832)),       # the B. & O.'s Howard Street Tunnel wires: Camden Station - Mt. Royal - Waverly, 3.5 miles (queued by Brendan, 1 Dec 2026; the end point Claude's)
 ]
 OWNERS = {'bap'}
 LINES = {'icsub01main', 'icsub02sc', 'icsub03bi'}   # lines electric throughout, without marking other railways' track near them: the IC electric suburban service (Brendan, 18 Dec 2026)

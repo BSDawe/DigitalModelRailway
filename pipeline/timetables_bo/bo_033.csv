@@ -1,0 +1,21 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 33 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=79 dir=down days="daily" kind=passenger
+#train col=c1 num=78 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Addison, N.Y.|BO_ADDISON_NY",1,E,4.45p,3.00p
+4.9,"Freeman, N.Y.|BO_FREEMAN_NY",0,E,f4.55p,f2.44p
+6.8,"Van Vleet, Pa.|BO_VAN_VLEET_PA",0,E,f5.01p,f2.39p
+8.9,"Nichols, Pa.|BO_NICHOLS_PA",0,E,f5.05p,f2.34p
+14.2,"Elkland, Pa.|BO_ELKLAND_PA",1,E,5.18p,2.20p
+15.9,"Osceola, Pa.|BO_OSCEOLA_PA",0,E,5.23p,2.14p
+21.2,"Knoxville, Pa.|BO_KNOXVILLE_PA",0,E,5.35p,2.03p
+24.0,"Phillips, Pa.|BO_PHILLIPS_PA",0,E,f5.41p,f1.55p
+24.9,"Cowanesque, Pa.|BO_COWANESQUE_PA",0,E,5.45p,1.52p
+27.0,"Westfield, Pa.|BO_WESTFIELD_PA",1,E,5.49p,1.46p
+31.0,"Sabinsville, Pa.|BO_SABINSVILLE_PA",0,E,5.59p,1.36p
+35.6,"Davis, Pa.|BO_DAVIS_PA",0,E,f6.11p,f1.24p
+40.3,"Gaines, Pa.|BO_GAINES_PA",0,E,6.20p,1.15p
+41.2,"Gaines Junction, Pa.|BO_GAINES_JUNCTION_PA",0,E,6.23p,1.12p
+41.4,"Watrous, Pa.|BO_WATROUS_PA",0,E,6.24p,1.11p
+45.2,"Galeton (Bridge Street), Pa.|BO_GALETON_BRIDGE_STREET_PA",0,E,f6.38p,1.01p
+45.8,"Galeton, Pa.|BO_GALETON_PA",1,E,6.40p,1.00p

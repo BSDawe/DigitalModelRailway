@@ -1,0 +1,33 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 25 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=74 dir=down days="ex Sun" kind=motor
+#train col=c1 num=73 dir=up days="ex Sun" kind=motor
+#train col=c2 num=71 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2
+0.0,"Hagerstown, Md.|BO_HAGERSTOWN_MD",1,E,12.45p,10.10a,
+1.2,"Corbett, Md.|BO_CORBETT_MD",0,E,f12.48p,f10.08a,
+2.0,"Funkstown, Md.|BO_FUNKSTOWN_MD",0,E,f12.50p,f10.06a,
+3.3,"Fiery Siding, Md.|BO_FIERY_SIDING_MD",0,E,f12.52p,f10.03a,
+3.7,"Balls Road, Md.|BO_BALLS_ROAD_MD",0,E,f12.53p,f10.02a,
+5.5,"Roxbury, Md.|BO_ROXBURY_MD",0,E,f12.56p,f9.58a,
+6.7,"Breatheds, Md.|BO_BREATHEDS_MD",0,E,f12.58p,f9.55a,
+8.2,"Burtner, Md.|BO_BURTNER_MD",0,E,f1.01p,f9.52a,
+9.2,"Showman, Md.|BO_SHOWMAN_MD",0,E,f1.03p,f9.50a,
+11.1,"Keedysville, Md.|BO_KEEDYSVILLE_MD",0,E,1.07p,9.46a,
+12.6,"Eakle's Mills, Md.|BO_EAKLES_MILLS_MD",0,E,f1.10p,f9.41a,
+15.5,"Rohrersville, Md.|BO_ROHRERSVILLE_MD",0,E,1.16p,9.35a,
+16.9,"Beeler's Summit, Md.|BO_BEELERS_SUMMIT_MD",0,E,f1.19p,f9.32a,
+17.9,"Gapland, Md.|BO_GAPLAND_MD",0,E,f1.21p,f9.30a,
+19.3,"Brownsville, Md.|BO_BROWNSVILLE_MD",0,E,f1.24p,f9.27a,
+20.4,"Augusta, Md.|BO_AUGUSTA_MD",0,E,f1.27p,f9.24a,
+21.7,"Garrett's Mill, Md.|BO_GARRETTS_MILL_MD",0,E,f1.30p,f9.21a,
+22.5,"Stonebreaker, Md.|BO_STONEBREAKER_MD",0,E,f1.32p,f9.18a,
+23.7,"Weverton, Md.|BO_WEVERTON_MD",0,E,f1.35p,f9.16a,
+24.5,"Knoxville, Md.|BO_KNOXVILLE_MD",0,E,f1.37p,f9.14a,
+26.9,"Brunswick, Md.|BO_BRUNSWICK_MD",1,E,ar 1.45p / lv 2.10p,9.10a,4.45p
+33.8,"Point of Rocks, Md.|BO_POINT_OF_ROCKS_MD",1,E,2.20p,,4.31p
+37.2,"Doub, Md.|BO_DOUB_MD",0,E,f2.25p,,f4.23p
+38.1,"Adamstown, Md.|BO_ADAMSTOWN_MD",0,E,f2.28p,,f4.20p
+40.1,"Buckeystown, Md.|BO_BUCKEYSTOWN_MD",0,E,f2.32p,,f4.15p
+41.8,"Lime Kiln, Md.|BO_LIME_KILN_MD",0,E,f2.36p,,f4.11p
+44.4,"Frederick Junction, Md.|BO_FREDERICK_JUNCTION_MD",1,E,2.40p,,4.07p
+48.0,"Frederick, Md.|BO_FREDERICK_MD",1,E,2.55p,,3.55p

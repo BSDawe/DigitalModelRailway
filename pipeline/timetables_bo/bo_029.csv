@@ -1,0 +1,23 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 29 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=67 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=68 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Rochester (Main Street), N.Y.|BO_ROCHESTER_MAIN_STREET_NY",1,E,4.45p,10.45a
+1.8,"Lincoln Park, N.Y.|BO_LINCOLN_PARK_NY",0,E,4.50p,10.40a
+7.6,"Brookdale, N.Y.|BO_BROOKDALE_NY",0,E,f4.58p,
+11.9,"Scottsville, N.Y.|BO_SCOTTSVILLE_NY",0,E,5.04p,10.22a
+14.2,"Garbutt, N.Y.|BO_GARBUTT_NY",0,E,f5.08p,f10.18a
+18.2,"Mumford, N.Y.|BO_MUMFORD_NY",0,E,5.16p,10.13a
+21.6,"Lime Rock, N.Y.|BO_LIME_ROCK_NY",0,E,f5.23p,
+25.2,"LeRoy, N.Y.|BO_LEROY_NY",1,E,5.34p,10.03a
+29.3,"D. L. & W. Junction, N.Y.|BO_D_L_W_JUNCTION_NY",0,E,5.40p,f9.56a
+33.0,"Pavilion, N.Y.|BO_PAVILION_NY",0,E,5.45p,9.51a
+35.6,"Pearl Creek, N.Y.|BO_PEARL_CREEK_NY",0,E,f5.50p,f9.48a
+38.1,"Wyoming, N.Y.|BO_WYOMING_NY",0,E,5.55p,9.44a
+43.7,"Warsaw, N.Y.|BO_WARSAW_NY",1,E,6.10p,9.37a
+48.2,"Rock Glen, N.Y.|BO_ROCK_GLEN_NY",0,E,f6.17p,f9.31a
+49.9,"Silver Lake Junction, N.Y.|BO_SILVER_LAKE_JUNCTION_NY",1,E,6.25p,9.28a
+51.2,"Silver Springs, N.Y.|BO_SILVER_SPRINGS_NY",0,E,6.29p,9.22a
+54.5,"Fairview, N.Y.|BO_FAIRVIEW_NY",0,E,f6.33p,f9.12a
+55.8,"Silver Lake, N.Y.|BO_SILVER_LAKE_NY",0,E,f6.40p,f9.10a
+57.6,"Perry, N.Y.|BO_PERRY_NY",1,E,6.50p,9.05a

@@ -1,0 +1,39 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 10 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger name="The Washingtonian"
+#train col=c1 num=22 dir=up days="daily" kind=passenger name="The Washingtonian"
+mile,station,principal,tz,c0,c1
+0.0,"Philadelphia (24th and Chestnut), Pa.|RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA",1,E,7.01a,9.15p
+11.9,"Chester, Pa.|BO_CHESTER_PA",0,E,7.16a,8.55p
+25.0,"Wilmington, Del.|BO_WILMINGTON_DE",1,E,7.31a,8.37p
+37.2,"Newark, Md.|BO_NEWARK_MD",0,E,7.45a,8.23p
+56.2,"Aikin, Md.|BO_AIKIN_MD",0,E,f8.08a,f8.03p
+63.4,"Aberdeen, Md.|BO_ABERDEEN_MD",1,E,8.18a,7.53p
+94.4,"Baltimore (Mt. Royal), Md.|BO_BALTIMORE_MT_ROYAL_MD",1,E,8.52a,7.21p
+95.9,"Baltimore (Camden), Md.|BNA_BALTIMORE_CAMDEN",1,E,ar 8.57a / lv 9.00a,ar 7.10p / lv 7.15p
+132.7,"Washington, D.C.|CN_WASHINGTON_UNION_D_C",1,E,ar 9.45a / lv 10.05a,ar 6.10p / lv 6.30p
+139.6,"Silver Spring, Md.|BO_SILVER_SPRING_MD",1,E,10.18a,5.50p
+181.7,"Brunswick, Md.|BO_BRUNSWICK_MD",1,E,,5.03p
+187.8,"Harper's Ferry, W. Va.|BO_HARPERS_FERRY_WV",1,E,11.11a,4.52p
+206.0,"Martinsburg, W. Va.|BO_MARTINSBURG_WV",1,E,11.36a,4.26p
+229.1,"Hancock, Md.|BO_HANCOCK_MD",0,E,,3.55p
+257.3,"Paw Paw, W. Va.|BO_PAW_PAW_WV",0,E,,f3.18p
+278.6,"Cumberland, Md.|BO_CUMBERLAND_MD",1,E,ar 1.10p / lv 1.15p,ar 2.42p / lv 2.47p
+292.4,"Hyndman, Pa.|BO_HYNDMAN_PA",0,E,f1.34p,
+301.9,"Glencoe, Pa.|BO_GLENCOE_PA",0,E,f1.56p,
+311.8,"Sand Patch, Pa.|BO_SAND_PATCH_PA",0,E,f2.20p,
+315.6,"Meyersdale, Pa.|BO_MEYERSDALE_PA",1,E,2.29p,1.42p
+320.5,"Garrett, Pa.|BO_GARRETT_PA",0,E,f2.41p,1.28p
+327.4,"Rockwood, Pa.|BO_ROCKWOOD_PA",1,E,2.56p,1.18p
+343.8,"Confluence, Pa.|BO_CONFLUENCE_PA",0,E,3.23p,12.49p
+370.8,"Connellsville, Pa.|BO_CONNELLSVILLE_PA",1,E,ar 4.09p / lv 4.14p,ar 12.08p / lv 12.13p
+395.5,"West Newton, Pa.|BO_WEST_NEWTON_PA",1,E,f4.45p,11.34a
+413.9,"McKeesport, Pa.|BO_MCKEESPORT_PA",1,E,5.12p,11.09a
+418.9,"Braddock (P. & L. E.), Pa.|NYC_BRADDOCK_PA",1,E,5.22p,10.58a
+419.8,"Rankin, Pa.|BO_RANKIN_PA",0,E,,
+424.0,"Glenwood, Pa.|BO_GLENWOOD_PA",0,E,,
+424.8,"Hazelwood, Pa.|BO_HAZELWOOD_PA",0,E,,
+431.5,"Pittsburgh (P. & L. E. Station), Pa.|NYC_PITTSBURGH_PA",1,E,ar 5.40p / lv 6.00p,ar 10.15a / lv 10.40a
+478.7,"New Castle, Pa.|NYC_NEW_CASTLE_PA",1,E,7.06p,9.05a
+497.0,"Youngstown (P. & L. E.), Ohio|NYC_YOUNGSTOWN_OHIO",1,E,7.40p,8.40a
+557.5,"Cleveland (93d Street), Ohio|BO_CLEVELAND_93D_STREET_OH",1,E,9.11p,7.13a
+562.5,"Cleveland (Erie Station), Ohio|BO_CLEVELAND_ERIE_STATION_OH",1,E,9.25p,7.00a

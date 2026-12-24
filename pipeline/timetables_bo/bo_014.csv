@@ -1,0 +1,49 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 14 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="daily" kind=passenger
+#train col=c1 num=46 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wheeling, W. Va.|BO_WHEELING_WV",1,E,6.30p,10.35a
+4.4,"Benwood Junction, W. Va.|BO_BENWOOD_JUNCTION_WV",1,E,6.42p,10.20a
+5.1,"Bellaire, Ohio|BO_BELLAIRE_OH",1,E,6.52p,10.14a
+9.3,"Neffs, Ohio|BO_NEFFS_OH",0,E,,10.05a
+23.6,"Belmont, Ohio|BO_BELMONT_OH",0,E,,f9.43a
+25.6,"Bethesda, Ohio|BO_BETHESDA_OH",0,E,,9.39a
+31.7,"Barnesville, Ohio|BO_BARNESVILLE_OH",1,E,7.33p,9.28a
+40.0,"Quaker City, Ohio|BO_QUAKER_CITY_OH",0,E,,9.07a
+41.9,"Salesville, Ohio|BO_SALESVILLE_OH",0,E,,f9.02a
+46.2,"Gibson, Ohio|BO_GIBSON_OH",0,E,,f8.53a
+48.7,"Lore City, Ohio|BO_LORE_CITY_OH",0,E,f8.01p,8.49a
+56.9,"Cambridge, Ohio|BO_CAMBRIDGE_OH",1,E,8.23p,8.37a
+65.7,"New Concord, Ohio|BO_NEW_CONCORD_OH",0,E,8.36p,8.18a
+76.1,"Sonora, Ohio|BO_SONORA_OH",0,E,,f8.01a
+83.6,"Zanesville, Ohio|BO_ZANESVILLE_OH",1,E,9.17p,7.48a
+92.2,"Pleasant Valley, Ohio|BO_PLEASANT_VALLEY_OH",0,E,,7.20a
+98.7,"Toboso, Ohio|BO_TOBOSO_OH",0,E,,f7.08a
+108.8,"Newark, Ohio|BO_NEWARK_OH",1,E,ar 9.55p / lv 10.05p,ar 6.42a / lv 6.52a
+122.1,"Utica, Ohio|BO_UTICA_OH",0,E,,6.20a
+133.6,"Mt. Vernon, Ohio|BO_MT_VERNON_OH",1,E,10.45p,6.03a
+140.5,"Fredericktown, Ohio|BO_FREDERICKTOWN_OH",0,E,,f5.47a
+151.0,"Butler, Ohio|BO_BUTLER_OH",0,E,,f5.32a
+170.1,"Mansfield, Ohio|BO_MANSFIELD_OH",1,E,11.48p,5.03a
+181.7,"Shelby, Ohio|BO_SHELBY_OH",0,E,12.15a,
+182.4,"Shelby Junction, Ohio|BO_SHELBY_JUNCTION_OH",0,E,,4.40a
+190.1,"Plymouth, Ohio|BO_PLYMOUTH_OH",0,E,,4.23a
+195.8,"Willard, Ohio|BO_WILLARD_OH",1,E,ar 12.40a / lv 1.30a,ar 3.57a / lv 4.12a
+220.0,"Tiffin, Ohio|BO_TIFFIN_OH",1,E,1.58a,3.27a
+232.5,"Fostoria, Ohio|BO_FOSTORIA_OH",1,E,2.16a,3.08a
+258.2,"Deshler, Ohio|BO_DESHLER_OH",1,E,3.00a,2.37a
+283.2,"Defiance, Ohio|BO_DEFIANCE_OH",1,E,3.27a,2.03a
+320.5,"Auburn, Ind.|BO_AUBURN_IN",1,E,4.05a,f1.22a
+323.7,"Garrett, Ind.|BO_GARRETT_IN",0,E,ar 4.10a / lv 4.15a,ar 1.10a / lv 1.17a
+356.3,"Syracuse, Ind.|BO_SYRACUSE_IN",0,E,f5.02a,12.29a
+369.6,"Nappanee, Ind.|BO_NAPPANEE_IN",1,E,5.20a,12.12a
+377.2,"Bremen, Ind.|BO_BREMEN_IN",0,E,,12.03a
+385.5,"La Paz, Ind.|BO_LA_PAZ_IN",0,E,f5.38a,
+394.9,"Walkerton, Ind.|BO_WALKERTON_IN",0,E,f5.50a,11.41p
+402.9,"Kingsbury, Ind.|BO_KINGSBURY_IN",0,E,f5.59a,
+409.5,"Wellsboro, Ind.|BO_WELLSBORO_IN",0,E,f6.09a,
+440.7,"Gary, Ind.|BO_GARY_IN",1,E,6.50a,10.47p
+447.2,"Indiana Harbor, Ind.|BO_INDIANA_HARBOR_IN",0,E,,f10.36p
+454.8,"South Chicago, Ill.|BO_SOUTH_CHICAGO_IL",1,E,7.11a,10.26p
+464.5,"Chicago (63rd Street), Ill.|BO_CHICAGO_63RD_STREET_IL",1,E,7.30a,10.08p
+474.0,"Chicago (Grand Central Station), Ill.|CP_CHICAGO_GRAND_CENTRAL_ILL",1,E,7.55a,9.45p

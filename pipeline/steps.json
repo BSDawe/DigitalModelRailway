@@ -1868,6 +1868,44 @@
         "traces/hm/njdot_path_rail_line.geojson"
       ],
       "input_globs": []
+    },
+    {
+      "name": "bo_build",
+      "script": "bo_build.py",
+      "needs": [
+        "cnj_build",
+        "prr_build",
+        "rdg_build",
+        "nyc_build",
+        "ic_build",
+        "dlw_build"
+      ],
+      "inputs": [
+        "timetables_bo/specs.json",
+        "traces/bo/bo.geojson",
+        "traces/bo/bo_hosts.geojson",
+        "traces/bo/bo_links.geojson",
+        "traces/rdg/brendan_bo_philadelphia.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "bo_track.py"
+      ],
+      "input_globs": [
+        "timetables_bo/bo_*.csv"
+      ]
+    },
+    {
+      "name": "sirt_build",
+      "script": "sirt_build.py",
+      "needs": [
+        "bo_build"
+      ],
+      "inputs": [
+        "timetables_sirt/schedule.txt",
+        "traces/bo/bo.geojson"
+      ],
+      "input_globs": []
     }
   ]
 }

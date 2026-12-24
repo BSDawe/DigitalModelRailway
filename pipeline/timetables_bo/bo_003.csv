@@ -1,0 +1,95 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 3 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="daily" kind=passenger name="The Shenandoah"
+#train col=c1 num=6 dir=up days="daily" kind=passenger name="The Capitol Limited"
+#train col=c2 num=8 dir=up days="daily" kind=passenger name="The Shenandoah"
+#train col=c3 num=5 dir=down days="daily" kind=passenger name="The Capitol Limited"
+#train col=c4 num=9 dir=down days="daily" kind=passenger name="Washington-Pittsburgh-Chicago Express"
+#train col=c5 num=15 dir=down days="daily" kind=passenger name="Blue Ridge Limited"
+#train col=c6 num=10 dir=up days="daily" kind=passenger name="Chicago-Pittsburgh-Washington Express"
+#train col=c7 num=26 dir=up days="daily" kind=passenger name="The Columbian"
+#train col=c8 num=25 dir=down days="daily" kind=passenger name="The Columbian"
+#train col=c9 num=34 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Philadelphia (24th and Chestnut), Pa.|RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA",1,E,ar 7.59p / lv 8.02p,ar 11.17a / lv 11.20a,ar 6.26p / lv 6.30p,ar 1.39p / lv 1.41p,,,,,,
+11.9,"Chester, Pa.|BO_CHESTER_PA",0,E,f8.16p,,6.10p,1.54p,,,,,,
+25.0,"Wilmington, Del.|BO_WILMINGTON_DE",1,E,8.30p,10.51a,5.56p,2.09p,,,,,,
+37.2,"Newark, Md.|BO_NEWARK_MD",0,E,,,5.40p,,,,,,,
+63.4,"Aberdeen, Md.|BO_ABERDEEN_MD",1,E,f9.10p,,,,,,,,,
+94.4,"Baltimore (Mt. Royal), Md.|BO_BALTIMORE_MT_ROYAL_MD",1,E,9.42p,9.46a,4.46p,3.18p,,,,,,
+95.9,"Baltimore (Camden), Md.|BNA_BALTIMORE_CAMDEN",1,E,ar 9.47p / lv 9.50p,ar 9.38a / lv 9.40a,ar 4.38p / lv 4.40p,ar 3.23p / lv 3.25p,,,,,,2.10p
+100.0,"Lansdowne, Md.|BO_LANSDOWNE_MD",0,E,,,,,,,,,,f2.00p
+103.1,"Relay, Md.|BO_RELAY_MD",1,E,,,,,,,,,,1.50p
+107.4,"Dorsey, Md.|BO_DORSEY_MD",0,E,,,,,,,,,,f1.39p
+109.8,"Jessup, Md.|BO_JESSUP_MD",0,E,,,,,,,,,,1.32p
+110.4,"Bridewell, Md.|BO_BRIDEWELL_MD",0,E,,,,,,,,,,1.30p
+111.9,"Fort George G. Meade Junction, Md.|BO_FORT_GEORGE_G_MEADE_JUNCTION_MD",0,E,,,,,,,,,,1.28p
+115.3,"Laurel, Md.|BO_LAUREL_MD",1,E,,,,,,,,,,1.20p
+119.0,"Muirkirk, Md.|BO_MUIRKIRK_MD",0,E,,,,,,,,,,f1.13p
+121.2,"Beltsville, Md.|BO_BELTSVILLE_MD",0,E,,,,,,,,,,f1.08p
+124.3,"Berwyn, Md.|BO_BERWYN_MD",0,E,,,,,,,,,,f1.02p
+126.5,"Riverdale, Md.|BO_RIVERDALE_MD",0,E,,,,,,,,,,f12.55p
+127.5,"Hyattsville, Md.|BO_HYATTSVILLE_MD",0,E,,,,,,,,,,f12.50p
+132.7,"Washington, D.C.|CN_WASHINGTON_UNION_D_C",1,E,ar 10.35p / lv 10.59p,ar 8.40a / lv 9.00a,ar 3.30p / lv 4.00p,ar 4.10p / lv 4.30p,1.00p,7.10p,6.15a,8.25a,4.40p,ar 11.05a / lv 12.35p
+139.6,"Silver Spring, Md.|BO_SILVER_SPRING_MD",1,E,11.13p,8.20a,3.12p,4.44p,1.14p,7.24p,5.57a,8.06a,4.54p,10.40a
+148.7,"Rockville, Md.|BO_ROCKVILLE_MD",0,E,,,,,,,,,,10.17a
+153.8,"Gaithersburg, Md.|BO_GAITHERSBURG_MD",0,E,,,,,,,,,,10.07a
+174.8,"Point of Rocks, Md.|BO_POINT_OF_ROCKS_MD",1,E,,,,,,,,,,9.15a
+181.7,"Brunswick, Md.|BO_BRUNSWICK_MD",1,E,,,,,2.00p,8.15p,5.12a,,,9.00a
+184.9,"Weverton, Md.|BO_WEVERTON_MD",0,E,,,,,,,,,,8.50a
+187.8,"Harper's Ferry, W. Va.|BO_HARPERS_FERRY_WV",1,E,,,2.20p,,2.11p,,5.01a,,,8.44a
+195.1,"Shenandoah Junction, W. Va.|BO_SHENANDOAH_JUNCTION_WV",0,E,12.16a,,2.07p,,2.22p,,4.49a,,,8.27a
+206.0,"Martinsburg, W. Va.|BO_MARTINSBURG_WV",1,E,12.34a,7.05a,1.50p,6.00p,2.43p,8.51p,4.31a,6.51a,6.10p,8.04a
+213.6,"North Mountain, W. Va.|BO_NORTH_MOUNTAIN_WV",0,E,,,,,,,,,,7.46a
+219.7,"Cherry Run, W. Va.|BO_CHERRY_RUN_WV",0,E,,,,,,,,,,f7.35a
+229.1,"Hancock, Md.|BO_HANCOCK_MD",0,E,,,,,3.13p,,,,,7.20a
+234.7,"Sir John's Run, W. Va.|BO_SIR_JOHNS_RUN_WV",0,E,,,,,,,,,,f7.08a
+238.8,"Great Cacapon, W. Va.|BO_GREAT_CACAPON_WV",0,E,,,,,,,,,,f7.01a
+255.2,"Magnolia, W. Va.|BO_MAGNOLIA_WV",0,E,,,,,,,,,,f6.36a
+257.3,"Paw Paw, W. Va.|BO_PAW_PAW_WV",0,E,,,,,3.50p,,,,,6.29a
+259.3,"Okonoko, W. Va.|BO_OKONOKO_WV",0,E,,,,,,,,,,6.19a
+264.5,"Green Spring, W. Va.|BO_GREEN_SPRING_WV",0,E,,,,,,,,,,6.08a
+278.6,"Cumberland, Md.|BO_CUMBERLAND_MD",1,E,ar 2.08a / lv 2.13a,ar 5.29a / lv 5.34a,ar 12.12p / lv 12.17p,7.36p,ar 4.26p / lv 4.31p,ar 10.33p / lv 10.38p,ar 2.50a / lv 2.57a,ar 5.17a / lv 5.22a,7.47p,5.45a
+292.4,"Hyndman, Pa.|BO_HYNDMAN_PA",0,E,,,,,,,2.29a,,,
+315.6,"Meyersdale, Pa.|BO_MEYERSDALE_PA",1,E,3.16a,,11.12a,,5.34p,,1.47a,,,
+327.4,"Rockwood, Pa.|BO_ROCKWOOD_PA",1,E,3.36a,,10.51a,,5.53p,,1.23a,,,
+343.8,"Confluence, Pa.|BO_CONFLUENCE_PA",0,E,4.01a,,,,f6.17p,,,,,
+354.0,"Ohio Pyle, Pa.|BO_OHIO_PYLE_PA",0,E,,,,,,f12.31a,,,,
+370.8,"Connellsville, Pa.|BO_CONNELLSVILLE_PA",1,E,ar 4.41a / lv 4.47a,,ar 9.47a / lv 9.52a,9.52p,ar 6.57p / lv 7.02p,ar 1.00a / lv 1.05a,ar 12.11a / lv 12.16a,ar 3.02a / lv 3.05a,10.04p,
+395.5,"West Newton, Pa.|BO_WEST_NEWTON_PA",1,E,,,f9.15a,,,,11.38p,,,
+413.9,"McKeesport, Pa.|BO_MCKEESPORT_PA",1,E,5.43a,2.18a,8.50a,10.42p,8.00p,,11.13p,2.08a,10.58p,
+418.9,"Braddock (P. & L. E.), Pa.|NYC_BRADDOCK_PA",1,E,5.54a,,8.36a,,8.10p,,11.01p,,,
+419.8,"Rankin, Pa.|BO_RANKIN_PA",0,E,,,,,,,,,,
+424.0,"Glenwood, Pa.|BO_GLENWOOD_PA",0,E,,,,,,,,,,
+424.8,"Hazelwood, Pa.|BO_HAZELWOOD_PA",0,E,,,,,,,,,,
+431.5,"Pittsburgh (P. & L. E. Station), Pa.|NYC_PITTSBURGH_PA",1,E,ar 6.15a / lv 6.40a,ar 1.48a / lv 1.51a,ar 8.00a / lv 8.20a,ar 11.10p / lv 11.20p,ar 8.30p / lv 8.50p,ar 2.28a / lv 2.42a,ar 10.18p / lv 10.43p,ar 1.36a / lv 1.41a,ar 11.25p / lv 11.35p,
+478.7,"New Castle, Pa.|NYC_NEW_CASTLE_PA",1,E,7.50a,,6.50a,,10.00p,3.47a,9.05p,,,
+497.0,"Youngstown, Ohio|BO_YOUNGSTOWN_OH",1,E,8.15a,12.20a,6.25a,,10.25p,4.12a,8.35p,12.08a,,
+531.1,"Ravenna, Ohio|BO_RAVENNA_OH",1,E,,,,,,4.50a,7.50p,,,
+538.2,"Kent, Ohio|BO_KENT_OH",1,E,,,5.40a,,,4.58a,7.41p,,,
+550.2,"Akron (Union Station), Ohio|PRR_AKRON_OH",1,E,9.15a,11.25p,5.25a,,11.40p,5.35a,7.25p,11.08p,,
+557.6,"Barberton, Ohio|BO_BARBERTON_OH",1,E,f9.25a,,,,,f5.45a,7.05p,,,
+572.6,"Rittman, Ohio|BO_RITTMAN_OH",0,E,,,,,,f6.05a,6.46p,,,
+624.7,"Willard, Ohio|BO_WILLARD_OH",1,E,ar 10.33a / lv 10.38a,ar 10.08p / lv 10.13p,ar 4.05a / lv 4.10a,,ar 1.05a / lv 1.20a,ar 7.03a / lv 7.08a,ar 5.48p / lv 5.55p,ar 9.50p / lv 9.55p,,
+648.9,"Tiffin, Ohio|BO_TIFFIN_OH",1,E,11.04a,9.40p,,,1.46a,7.36a,5.15p,9.18p,,
+661.4,"Fostoria, Ohio|BO_FOSTORIA_OH",1,E,11.20a,9.26p,,,2.02a,7.53a,4.50p,9.00p,,
+675.3,"North Baltimore, Ohio|BO_NORTH_BALTIMORE_OH",1,E,,,,,,8.10a,4.32p,,,
+687.1,"Deshler, Ohio|BO_DESHLER_OH",1,E,11.51a,,2.53a,,2.32a,8.26a,4.17p,,4.21a,
+699.3,"Holgate, Ohio|BO_HOLGATE_OH",0,E,,,,,,8.41a,,,,
+712.1,"Defiance, Ohio|BO_DEFIANCE_OH",1,E,12.19p,,,,3.00a,8.57a,3.48p,8.14p,,
+732.6,"Hicksville, Ohio|BO_HICKSVILLE_OH",0,E,,,,,,f9.19a,3.23p,,,
+749.4,"Auburn, Ind.|BO_AUBURN_IN",1,E,,,,,,9.38a,3.03p,,,
+752.6,"Garrett, Ind.|BO_GARRETT_IN",0,E,ar 12.57p / lv 1.02p,ar 8.01p / lv 8.05p,ar 1.41a / lv 1.46a,ar 5.05a / lv 5.09a,ar 3.45a / lv 3.50a,ar 9.42a / lv 9.45a,ar 2.50p / lv 2.55p,ar 7.33p / lv 7.38p,ar 5.23a / lv 5.27a,
+768.1,"Albion, Ind.|BO_ALBION_IN",0,E,,,,,,10.13a,2.27p,,,
+782.9,"Wawasee, Ind.|BO_WAWASEE_IN",0,E,,,,,,10.28a,f2.11p,,,
+785.2,"Syracuse, Ind.|BO_SYRACUSE_IN",0,E,,,,,4.30a,10.33a,2.06p,,,
+798.5,"Nappanee, Ind.|BO_NAPPANEE_IN",1,E,,7.21p,,5.53a,,10.49a,1.49p,,,
+806.1,"Bremen, Ind.|BO_BREMEN_IN",0,E,,,,,,10.59a,1.38p,,,
+814.4,"La Paz, Ind.|BO_LA_PAZ_IN",0,E,,7.06p,,6.08a,4.58a,11.10a,f1.29p,6.39p,6.26a,
+823.8,"Walkerton, Ind.|BO_WALKERTON_IN",0,E,,,,,,,f1.20p,,,
+831.8,"Kingsbury, Ind.|BO_KINGSBURY_IN",0,E,,,,,,,f1.14p,,,
+838.4,"Wellsboro, Ind.|BO_WELLSBORO_IN",0,E,,,,,,,f1.08p,,,
+869.6,"Gary, Ind.|BO_GARY_IN",1,E,f2.48p,6.15p,12.00a,7.07a,5.55a,f12.25p,12.41p,5.50p,7.20a,
+876.1,"Indiana Harbor, Ind.|BO_INDIANA_HARBOR_IN",0,E,,,,,6.07a,,12.32p,,,
+883.7,"South Chicago, Ill.|BO_SOUTH_CHICAGO_IL",1,E,3.09p,5.55p,11.40p,7.28a,6.16a,12.46p,12.22p,5.31p,7.46a,
+893.4,"Chicago (63rd Street), Ill.|BO_CHICAGO_63RD_STREET_IL",1,E,3.30p,5.38p,11.23p,7.49a,6.35a,1.05p,12.03p,5.13p,8.02a,
+902.9,"Chicago (Grand Central Station), Ill.|CP_CHICAGO_GRAND_CENTRAL_ILL",1,E,3.55p,5.15p,11.00p,8.15a,7.00a,1.30p,11.40a,4.50p,8.25a,

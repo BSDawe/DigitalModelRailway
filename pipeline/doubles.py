@@ -51,6 +51,8 @@ def _nyc():
     return R
 
 RULES = _nyc() + [
+    # the Washingtonian over the Pittsburgh & Lake Erie (Baltimore - Cleveland): B. & O. Nos. 21, 22 (V493)
+    ('NYC-23-NYCUST172', None, 'BO-21'), ('NYC-24-NYCUST172', None, 'BO-22'),
     # Union Pacific: Salt Lake City - Ogden - Pocatello; branch trains printed again on the main line
     ('UP-31', None, 'UP-11-UPMW5C'), ('UP-32', None, 'UP-12-UPMW5D'), ('UP-33', ('start', 'Pocatello'), 'UP-17-UPMW5C'), ('UP-34', ('end', 'Pocatello'), 'UP-18-UPMW5D'),
     ('UP-49-UPMW5C', None, 'UP-29'), ('UP-50-UPMW5D', None, 'UP-30'), ('UP-5-UPMW1B', ('end', 'Union Station, Ogden'), 'UP-30'), ('UP-6', ('start', 'Union Station, Ogden'), 'UP-11-UPMW5C'),

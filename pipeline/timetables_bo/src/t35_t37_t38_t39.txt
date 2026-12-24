@@ -1,0 +1,374 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 35 (Cumberland - Parkersburg), 37 (Buckhannon - Pickens), 38 (Grafton - Charleston), 39 (Burnsville Junction - Richwood).
+# 75, 1, 3 and 76, 2, 4 have no time at Cumberland (Tables 3 and 35 alike). 23 ends and 24 / 30 begin at Parkersburg. The Fairmont rows are a limousine to Grafton and Clarksburg.
+# Table 38's 35 / 36 are not the Pittsburgh - Cincinnati 35 / 36 of Table 14; Table 39's 65 not Table 15's. 65 leaves Burnsville Junction 1.10, 36 having come in at 12.38.
+# Signs a, b, t, z: conditional stops.
+
+@table b35w Cumberland - Grafton - Parkersburg
+@cols 23 11 75 1 3
+@days daily daily daily daily daily
+@start 1.58a 10.48a 11.01a 9.57p 12.49a
+@section A E
+0.0 | Cumberland | 1.58 10.48 - - -
+5.9 | Amcelle | - - - - -
+9.2 | McKenzie | - - - - -
+13.2 | Rawlings | - - - - -
+17.7 | Dawson, Md. | - - - - -
+23.3 | Keyser | 2.34 11.23 11.01 9.57 12.49
+28.3 | Piedmont, W. Va. | 2.50 11.34 - - -
+30.3 | Bloomington | - - - - -
+34.3 | Bond | - - - - -
+36.1 | Frankville | - - - - -
+41.3 | Swanton | - - - - -
+45.1 | Altamont | - - - - -
+47.9 | Deer Park | - - - - -
+51.3 | Mountain Lake Park | - 12.29 - - -
+53.9 | Oakland | 3.54 12.39 - a10.57 -
+59.3 | Hutton | - - - - -
+59.9 | Corinth | - - - - -
+63.7 | Terra Alta | 4.20 1.00 - - -
+69.0 | Rodemer | - - - - -
+72.3 | Amblersburg | - - - - -
+75.4 | M. & K. Junction | f4.42 f1.22 - - -
+76.1 | Rowlesburg | - - - - -
+80.6 | Blaser | - - - - -
+82.0 | Tunnelton | f5.02 1.41 - - -
+83.7 | West End | - - - - -
+85.2 | Austen | - - - - -
+88.9 | Newburg | f5.16 f1.55 - - -
+90.1 | Independence | - - - - -
+91.5 | Hardman | - - - - -
+96.1 | Thornton | - - - - -
+101.4 | Grafton ar | 5.42 2.20 1.13 12.23 3.08
+101.4 | Grafton lv | 5.57 2.30 1.18 12.28 3.13
+109.4 | Simpson | - - - - -
+111.5 | Flemington | - - - - -
+113.4 | Rosemont | - - - - -
+119.0 | Bridgeport, W. Va. | - - - - -
+124.1 | Clarksburg | 6.45 3.14 1.53 z1.05 3.52
+128.2 | Wilsonburg | - - - - -
+131.4 | Wolf Summit | - - - - -
+135.5 | Bristol | - - - - -
+137.5 | Salem | 7.07 3.36 - - -
+143.1 | Long Run | f7.14 - - - -
+148.3 | Smithburg | - - - - -
+151.3 | West Union | 7.27 4.01 - - -
+154.3 | Central | f7.32 - - - -
+158.6 | Greenwood | - - - - -
+160.1 | Toll Gate | - - - - -
+163.5 | Pennsboro | 7.51 4.25 - - -
+168.8 | Ellenboro | 8.02 - - - -
+173.6 | Cornwallis | f8.10 - - - -
+176.2 | Cairo, W. Va. | f8.15 - - - -
+178.3 | Silver Run | f8.22 - - - -
+183.2 | Petroleum | f8.31 - - - -
+186.2 | Eaton | f8.37 - - - -
+190.6 | Walker | f8.45 t5.15 - - -
+195.6 | Kanawha | f8.54 - - - -
+198.5 | Davisville | f9.00 - - - -
+204.8 | Parkersburg (6th Street) | 9.25 5.38 3.42 3.12 5.56
+
+@table b35e Parkersburg - Grafton - Cumberland
+@cols 4 30 76 12 24 2
+@days daily daily daily daily daily daily
+@start 1.41a 4.20a 12.30p 2.15p 7.45p 10.24p
+@section A E
+204.8 | Parkersburg (6th Street) | 1.41 4.20 12.30 2.15 7.45 10.24
+198.5 | Davisville | - f4.36 - - f7.58 -
+195.6 | Kanawha | - f4.41 - - f8.02 -
+190.6 | Walker | - 4.50 - - f8.11 -
+186.2 | Eaton | - f4.57 - - f8.17 -
+183.2 | Petroleum | - 5.03 - - f8.21 -
+178.3 | Silver Run | - f5.15 - - f8.30 -
+176.2 | Cairo, W. Va. | - 5.20 - - f8.34 -
+173.6 | Cornwallis | - 5.27 - - f8.38 -
+168.8 | Ellenboro | - 5.40 - - 8.49 -
+163.5 | Pennsboro | - 5.51 - 3.30 9.00 -
+160.1 | Toll Gate | - f5.54 - - - -
+158.6 | Greenwood | - f5.58 - - - -
+154.3 | Central | - f6.09 - - f9.15 -
+151.3 | West Union | - 6.16 - 3.50 9.20 -
+148.3 | Smithburg | - f6.22 - - - -
+143.1 | Long Run | - f6.31 - - f9.33 -
+137.5 | Salem | - 6.44 - 4.13 9.43 -
+135.5 | Bristol | - f6.48 - - - -
+131.4 | Wolf Summit | - f6.56 - - - -
+128.2 | Wilsonburg | - f7.01 - - - -
+124.1 | Clarksburg | 3.47 7.30 2.17 4.41 10.12 12.28
+119.0 | Bridgeport, W. Va. | - 7.45 - - - -
+113.4 | Rosemont | - f7.54 - - - -
+111.5 | Flemington | - 8.01 - - - -
+109.4 | Simpson | - f8.08 - - - -
+101.4 | Grafton lv | 4.25 8.40 2.53 5.17 10.50 1.12
+101.4 | Grafton ar | 4.33 8.57 2.58 5.25 10.55 1.22
+96.1 | Thornton | - f9.08 - - - -
+91.5 | Hardman | - f9.16 - - - -
+90.1 | Independence | - f9.19 - - - -
+88.9 | Newburg | - 9.22 - f5.44 f11.15 -
+85.2 | Austen | - f9.31 - - - -
+83.7 | West End | - f9.36 - - - -
+82.0 | Tunnelton | - 9.41 - f6.03 f11.35 -
+80.6 | Blaser | - f9.44 - - - -
+76.1 | Rowlesburg | - 9.53 - - f11.47 -
+75.4 | M. & K. Junction | - 9.57 - 6.18 11.51 -
+72.3 | Amblersburg | - f10.08 - - - -
+69.0 | Rodemer | - f10.18 - - - -
+63.7 | Terra Alta | - 10.36 - 6.50 12.27 -
+59.9 | Corinth | - f10.42 - - - -
+59.3 | Hutton | - f10.44 - - - -
+53.9 | Oakland | - 10.56 - 7.06 12.44 -
+51.3 | Mountain Lake Park | - 11.02 - - f12.49 -
+47.9 | Deer Park | - f11.10 - - - -
+45.1 | Altamont | - f11.18 - - - -
+41.3 | Swanton | - f11.26 - - - -
+36.1 | Frankville | - f11.36 - - - -
+34.3 | Bond | - f11.42 - - - -
+30.3 | Bloomington | - f11.48 - - - -
+28.3 | Piedmont, W. Va. | b6.49 11.54 - 7.52 1.37 -
+23.3 | Keyser | 7.00 12.04 5.12 8.02 1.48 4.03
+17.7 | Dawson, Md. | - f12.11 - - - -
+13.2 | Rawlings | - f12.19 - - - -
+9.2 | McKenzie | - - - - - -
+5.9 | Amcelle | - - - - - -
+0.0 | Cumberland | - 12.45 - 8.36 2.25 -
+
+@table b37w Buckhannon - Pickens
+@cols 53
+@days exSun
+@start 1.40p
+@section A E
+0.0 | Buckhannon | 1.40
+1.6 | South Buckhannon | f1.44
+2.6 | Tennerton | f1.47
+5.2 | Hampton | f1.54
+7.9 | Sago | f2.01
+12.7 | Ten Mile | 2.16
+14.6 | Imperial | f2.22
+18.0 | Alton | f2.33
+19.6 | Taylor and Gould | f2.37
+21.5 | Alexander | 2.45
+24.6 | Selbyville | 3.00
+25.2 | Newlon | f3.03
+27.6 | Craddock | f3.10
+29.6 | Arvondale | f3.16
+30.4 | Suncrest | f3.19
+31.2 | Silica | f3.22
+34.5 | Pickens | 3.35
+
+@table b37e Pickens - Buckhannon
+@cols 54
+@days exSun
+@start 8.00a
+@section A E
+34.5 | Pickens | 8.00
+31.2 | Silica | f8.07
+30.4 | Suncrest | f8.09
+29.6 | Arvondale | f8.11
+27.6 | Craddock | f8.16
+25.2 | Newlon | f8.27
+24.6 | Selbyville | f8.30
+21.5 | Alexander | 8.40
+19.6 | Taylor and Gould | f8.45
+18.0 | Alton | f8.48
+14.6 | Imperial | f8.56
+12.7 | Ten Mile | 9.04
+7.9 | Sago | 9.17
+5.2 | Hampton | f9.26
+2.6 | Tennerton | f9.31
+1.6 | South Buckhannon | f9.34
+0.0 | Buckhannon | 9.45
+
+@table b38w Grafton - Gassaway - Charleston
+@cols 35
+@days exSun
+@start 9.25a
+@section A E
+0.0 | Grafton | 9.25
+10.8 | Pleasant Creek | 9.46
+12.8 | Berryburg Junction | f9.49
+14.4 | Meriden | f9.51
+15.9 | Philippi | 10.05
+19.8 | Lillian | f10.11
+21.2 | Tygart Junction | f10.15
+22.1 | Carrollton | f10.17
+25.4 | Century Junction | f10.25
+26.4 | Boulder | f10.27
+29.4 | Murphy | f10.34
+31.7 | Peck's Run | f10.39
+34.0 | Fishing Camp | f10.45
+34.9 | Post Mill | f10.47
+37.8 | Buckhannon | 10.53
+43.0 | Hampton | f11.17
+47.0 | Adrian | 11.27
+49.5 | Abbott | f11.32
+53.9 | Frenchton | 11.39
+59.2 | Crawford | f11.55
+60.4 | Walkersville | 12.01
+67.1 | Chapman | f12.13
+70.7 | Orlando | 12.20
+71.7 | Orlando Junction | f12.22
+74.7 | Burnsville Junction | 12.38
+77.6 | Hyers | f12.54
+79.5 | Gilmer | 1.00
+81.1 | Bower | f1.03
+83.0 | Copen | 1.09
+85.5 | Arnette | f1.13
+89.0 | Exchange | 1.24
+90.8 | Chapelle | f1.27
+92.5 | Pembroke | f1.30
+97.0 | Gassaway | 1.45
+101.0 | Shady Side | f1.53
+105.5 | Frametown | 2.03
+109.5 | Glendon, W. Va. | f2.10
+111.7 | Strange Creek | 2.14
+115.0 | Villa Nova | 2.20
+118.0 | Groves | f2.26
+125.1 | Otter | 2.36
+136.8 | Dundon | 2.56
+137.9 | Clay | 3.03
+141.4 | Hartland | f3.09
+144.3 | Elkhurst | f3.15
+145.9 | Dorfee | f3.18
+148.8 | Shelton | f3.24
+154.0 | Marne | f3.36
+156.9 | Camp | f3.42
+161.2 | Porters | 3.47
+164.3 | Queen Shoals | 3.53
+168.4 | Clendennin | 4.06
+170.0 | Reamer | f4.10
+171.7 | Falling Rock | 4.14
+174.0 | Walgrove | f4.18
+175.5 | Blue Creek | 4.22
+178.6 | Pinch | f4.28
+184.5 | Barlow | f4.40
+188.8 | Charleston (B. & O.) | 4.55
+
+@table b38e Charleston - Gassaway - Grafton
+@cols 36
+@days exSun
+@start 7.05a
+@section A E
+188.8 | Charleston (B. & O.) | 7.05
+184.5 | Barlow | f7.13
+178.6 | Pinch | f7.24
+175.5 | Blue Creek | 7.32
+174.0 | Walgrove | f7.35
+171.7 | Falling Rock | 7.40
+170.0 | Reamer | f7.44
+168.4 | Clendennin | 7.52
+164.3 | Queen Shoals | 7.59
+161.2 | Porters | 8.06
+156.9 | Camp | f8.11
+154.0 | Marne | f8.16
+148.8 | Shelton | f8.29
+145.9 | Dorfee | f8.35
+144.3 | Elkhurst | f8.38
+141.4 | Hartland | f8.44
+137.9 | Clay | 8.50
+136.8 | Dundon | 8.58
+125.1 | Otter | 9.19
+118.0 | Groves | f9.33
+115.0 | Villa Nova | 9.39
+111.7 | Strange Creek | 9.45
+109.5 | Glendon, W. Va. | f9.49
+105.5 | Frametown | 9.58
+101.0 | Shady Side | f10.08
+97.0 | Gassaway | 10.25
+92.5 | Pembroke | f10.34
+90.8 | Chapelle | f10.38
+89.0 | Exchange | 10.42
+85.5 | Arnette | f10.52
+83.0 | Copen | 10.56
+81.1 | Bower | f11.00
+79.5 | Gilmer | 11.05
+77.6 | Hyers | f11.09
+74.7 | Burnsville Junction | 11.20
+71.7 | Orlando Junction | f11.26
+70.7 | Orlando | 11.30
+67.1 | Chapman | f11.36
+60.4 | Walkersville | 11.48
+59.2 | Crawford | f11.55
+53.9 | Frenchton | 12.10
+49.5 | Abbott | f12.18
+47.0 | Adrian | 12.23
+43.0 | Hampton | f12.30
+37.8 | Buckhannon | 12.50
+34.9 | Post Mill | f12.55
+34.0 | Fishing Camp | f12.57
+31.7 | Peck's Run | f1.02
+29.4 | Murphy | f1.09
+26.4 | Boulder | f1.17
+25.4 | Century Junction | f1.22
+22.1 | Carrollton | f1.26
+21.2 | Tygart Junction | f1.30
+19.8 | Lillian | f1.33
+15.9 | Philippi | 1.48
+14.4 | Meriden | f1.53
+12.8 | Berryburg Junction | f1.55
+10.8 | Pleasant Creek | 2.00
+0.0 | Grafton | 2.35
+
+@table b39w Burnsville Junction - Richwood
+@cols 65
+@days exSun
+@start 1.10p
+@section A E
+0.0 | Burnsville Junction | 1.10
+0.2 | Burnsville | 1.13
+2.3 | Coger | f1.17
+7.1 | Rollyson | f1.28
+8.7 | Heaters | 1.41
+12.0 | Shaversville | f1.50
+12.6 | Flatwoods | f1.57
+15.0 | Morrison | f2.03
+18.0 | Gillespie | 2.11
+20.2 | Holly | f2.16
+24.9 | Centralia | 2.28
+26.6 | Camp Run | f2.34
+28.0 | Prestonia | f2.38
+33.5 | Erbacon | 2.58
+35.8 | Wainville | f3.06
+38.3 | Arcola | f3.15
+41.3 | Halo | f3.25
+44.5 | Cowen | 3.40
+53.1 | Camden-on-Gauley | 4.00
+54.1 | Allingdale | 4.03
+60.7 | Woodbine, W. Va. | f4.17
+62.6 | Curtin | f4.22
+66.2 | Holcomb | f4.32
+68.5 | Fenwick | f4.37
+70.3 | Dain | f4.40
+71.7 | Richwood | 4.45
+
+@table b39e Richwood - Burnsville Junction
+@cols 62
+@days exSun
+@start 7.40a
+@section A E
+71.7 | Richwood | 7.40
+70.3 | Dain | f7.45
+68.5 | Fenwick | f7.50
+66.2 | Holcomb | f7.55
+62.6 | Curtin | f8.02
+60.7 | Woodbine, W. Va. | f8.07
+54.1 | Allingdale | 8.21
+53.1 | Camden-on-Gauley | 8.26
+44.5 | Cowen | 8.48
+41.3 | Halo | f8.54
+38.3 | Arcola | f9.04
+35.8 | Wainville | f9.12
+33.5 | Erbacon | 9.22
+28.0 | Prestonia | f9.38
+26.6 | Camp Run | f9.44
+24.9 | Centralia | 9.50
+20.2 | Holly | f10.02
+18.0 | Gillespie | 10.07
+15.0 | Morrison | f10.15
+12.6 | Flatwoods | 10.23
+12.0 | Shaversville | f10.26
+8.7 | Heaters | 10.35
+7.1 | Rollyson | f10.39
+2.3 | Coger | f10.49
+0.2 | Burnsville | 11.02
+0.0 | Burnsville Junction | 11.05
+

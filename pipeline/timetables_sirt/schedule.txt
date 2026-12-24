@@ -1,0 +1,7 @@
+# Staten Island Rapid Transit Railway, Official Guide, May 1948 (Brendan's image: private repo scans/og1948_bo/staten_island.png). Daylight saving time. Perth Amboy Division, St. George - Tottenville 14.3 miles.
+# The page prints leaving times at the ends only. day | end | times: a single time, or first-last/minutes ("every n minutes"), or first-last/* ("every 12 to 20 minutes": divided at 15, 15, 16 ... evenly).
+# Printed: weekdays; Sundays and holidays (Monday July 5: Claude's reading). a = a.m., p = p.m.; n = after midnight (the night's last trains, run in the small hours of the next calendar day).
+W | St. George | 2.59a 4.59a 5.29a-7.29a/20 7.46a-5.28p/15 5.38p-6.59p/10 7.14p-9.29p/15 9.59p 10.29p 10.49p-12.29n/20 12.59n 1.29n 1.59n
+W | Tottenville | 4.17a 5.07a 5.27a 5.47a 6.03a-7.37a/* 7.47a-8.47p/15 9.07p-9.47p/20 10.27p-11.17p/20 11.47p 12.02n 12.17n 12.48n 1.17n 2.17n
+S | St. George | 2.59a 6.29a 7.29a 7.59a 8.29a-11.09p/20 11.29p 11.49p 12.09n 12.29n 12.59n 1.29n 1.59n
+S | Tottenville | 4.17a 5.17a 6.17a 6.42a 7.12a-9.02a/40 9.22a-11.02p/20 11.12p 11.32p 11.51p 12.02n 12.17n 12.48n 1.17n 2.17n

@@ -1,0 +1,57 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 16 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="daily" kind=passenger
+#train col=c1 num=51 dir=down days="daily" kind=passenger
+#train col=c2 num=52 dir=up days="daily" kind=passenger
+#train col=c3 num=50 dir=up days="daily" kind=passenger
+#train col=c4 num=61 dir=down days="ex Sun" kind=passenger
+#train col=c5 num=60 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Buffalo (D. L. & W. Station), N.Y.|PORT_BUFFALO_LACKAWANNA_DEPOT",1,E,10.50p,11.10a,6.05p,6.50a,5.00p,11.00a
+5.0,"Lackawanna, N.Y.|BO_LACKAWANNA_NY",0,E,,,,,f5.13p,f10.42a
+11.3,"Orchard Park, N.Y.|BO_ORCHARD_PARK_NY",0,E,,f11.32a,f5.40p,f6.21a,5.24p,10.32a
+14.5,"Loveland, N.Y.|BO_LOVELAND_NY",0,E,,,,,f5.40p,f10.27a
+15.6,"Jewettville, N.Y.|BO_JEWETTVILLE_NY",0,E,,f11.39a,,f6.14a,f5.42p,f10.25a
+16.5,"West Falls, N.Y.|BO_WEST_FALLS_NY",0,E,,f11.41a,,f6.10a,5.44p,f10.23a
+21.5,"Colden, N.Y.|BO_COLDEN_NY",0,E,,f11.49a,,f6.02a,f5.51p,f10.16a
+23.8,"Glenwood, N.Y.|BO_GLENWOOD_NY",0,E,,f11.53a,,f5.58a,f5.55p,10.13a
+28.4,"East Concord, N.Y.|BO_EAST_CONCORD_NY",0,E,,f12.02p,,f5.50a,f6.01p,10.07a
+31.9,"Springville, N.Y.|BO_SPRINGVILLE_NY",1,E,11.42p,12.10p,5.11p,5.42a,6.06p,10.01a
+41.2,"West Valley, N.Y.|BO_WEST_VALLEY_NY",0,E,,f12.28p,4.53p,f5.20a,6.23p,9.44a
+47.5,"Ashford, N.Y.|BO_ASHFORD_NY",0,E,,,,,f6.34p,f9.34a
+51.9,"Ellicottville, N.Y.|BO_ELLICOTTVILLE_NY",0,E,12.14a,f12.50p,f4.37p,f5.02a,6.40p,9.28a
+56.3,"Great Valley, N.Y.|BO_GREAT_VALLEY_NY",0,E,,,,,f6.47p,f9.22a
+60.8,"East Salamanca, N.Y.|BO_EAST_SALAMANCA_NY",1,E,ar 12.26a / lv 12.49a,ar 1.04p / lv 1.15p,ar 4.16p / lv 4.24p,ar 4.21a / lv 4.49a,ar 6.54p / lv 6.59p,ar 9.11a / lv 9.15a
+71.5,"Limestone, N.Y.|BO_LIMESTONE_NY",0,E,,,,,f7.13p,f8.57a
+76.8,"Bradford, Pa.|BO_BRADFORD_PA",1,E,1.16a,1.40p,3.55p,3.59a,7.25p,8.50a
+89.3,"Bingham, Pa.|BO_BINGHAM_PA",0,E,,,,,f7.47p,f8.27a
+100.7,"Mt. Jewett, Pa.|BO_MT_JEWETT_PA",1,E,1.57a,2.18p,3.14p,3.15a,8.03p,8.13a
+111.8,"Rasselas, Pa.|BO_RASSELAS_PA",0,E,,,,,f8.19p,f7.55a
+122.1,"Johnsonburg, Pa.|BO_JOHNSONBURG_PA",1,E,2.38a,2.58p,2.34p,2.29a,8.38p,7.34a
+129.8,"Ridgway, Pa.|BO_RIDGWAY_PA",1,E,3.00a,3.14p,2.17p,2.06a,8.52p,7.21a
+137.5,"Carman, Pa.|BO_CARMAN_PA",0,E,,,,,f9.03p,f7.08a
+147.1,"Brockway, Pa.|BO_BROCKWAY_PA",1,E,3.25a,3.42p,1.44p,f1.31a,9.18p,6.54a
+149.5,"Lanes Mills, Pa.|BO_LANES_MILLS_PA",0,E,,,,,,f6.48a
+155.5,"Falls Creek, Pa.|BO_FALLS_CREEK_PA",0,E,,f3.56p,1.28p,,f9.31p,6.37a
+157.6,"Du Bois, Pa.|BO_DU_BOIS_PA",1,E,ar 3.50a / lv 4.02a,ar 4.06p / lv 4.13p,ar 1.12p / lv 1.23p,ar 12.50a / lv 1.10a,9.40p,6.30a
+164.7,"Sykesville, Pa.|BO_SYKESVILLE_PA",0,E,,4.27p,12.59p,,,
+172.5,"Big Run, Pa.|BO_BIG_RUN_PA",0,E,,4.35p,12.48p,,,
+179.0,"Punxsutawney, Pa.|BO_PUNXSUTAWNEY_PA",1,E,4.37a,4.51p,12.37p,12.20a,,
+184.5,"Valier, Pa.|BO_VALIER_PA",0,E,,f5.00p,f12.22p,,,
+197.9,"Dayton, Pa.|BO_DAYTON_PA",0,E,5.05a,5.21p,12.03p,f11.47p,,
+220.0,"Cowan, Pa.|BO_COWAN_PA",0,E,,f6.00p,f11.26a,,,
+225.0,"Craigsville, Pa.|BO_CRAIGSVILLE_PA",0,E,,f6.08p,f11.17a,,,
+229.9,"Fenelton, Pa.|BO_FENELTON_PA",0,E,,f6.21p,f11.09a,,,
+240.1,"Butler, Pa.|BO_BUTLER_PA",1,E,6.25a,6.50p,ar 10.40a / lv 10.52a,ar 10.33p / lv 10.41p,,
+246.3,"Renfrew, Pa.|BO_RENFREW_PA",0,E,f6.35a,f7.00p,f10.25a,,,
+248.3,"Ribold, Pa.|BO_RIBOLD_PA",0,E,f6.39a,7.04p,10.21a,,,
+252.1,"Buhls, Pa.|BO_BUHLS_PA",0,E,f6.44a,f7.09p,f10.15a,f10.10p,,
+259.1,"Evans City, Pa.|BO_EVANS_CITY_PA",0,E,f6.57a,f7.21p,f10.03a,f9.58p,,
+262.2,"Callery, Pa.|BO_CALLERY_PA",1,E,f7.02a,7.26p,f9.58a,f9.53p,,
+265.1,"Mars, Pa.|BO_MARS_PA",0,E,f7.08a,7.32p,f9.53a,f9.48p,,
+269.0,"Bakerstown, Pa.|BO_BAKERSTOWN_PA",0,E,,f7.40p,f9.47a,f9.42p,,
+270.7,"Gibsonia, Pa.|BO_GIBSONIA_PA",0,E,,f7.44p,,,,
+273.4,"Wildwood, Pa.|BO_WILDWOOD_PA",0,E,,f7.50p,,,,
+277.3,"Allison Park, Pa.|BO_ALLISON_PARK_PA",0,E,,f7.58p,,,,
+279.6,"Glenshaw, Pa.|BO_GLENSHAW_PA",0,E,,f8.02p,,,,
+282.7,"Etna, Pa.|BO_ETNA_PA",0,E,,f8.10p,,,,
+292.5,"Pittsburgh (B. & O. Station), Pa.|BO_PITTSBURGH_B_O_STATION_PA",1,E,8.05a,8.35p,9.05a,9.00p,,

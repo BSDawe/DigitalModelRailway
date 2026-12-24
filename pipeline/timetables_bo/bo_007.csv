@@ -1,0 +1,84 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 7 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=77 dir=down days="daily" kind=passenger
+#train col=c1 num=72 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=78 dir=up days="daily" kind=passenger
+#train col=c3 num=73 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=731 dir=down days="Sun" kind=passenger
+#train col=c5 num=M81 dir=down days="ex Sun" kind=mixed
+#train col=c6 num=M82 dir=up days="ex Sun" kind=mixed
+#train col=c7 num=720 dir=up days="Sun" kind=passenger
+#train col=c8 num=72 dir=up days="Sun" kind=passenger
+#train col=c9 num=73 dir=down days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Pittsburgh (B. & O. Station), Pa.|BO_PITTSBURGH_B_O_STATION_PA",1,E,9.05p,8.20p,,,,,,,8.20p,
+17.8,"Finleyville, Pa.|BO_FINLEYVILLE_PA",0,E,f9.41p,f7.40p,,,,,,,f7.40p,
+35.2,"Washington, Pa.|BO_WASHINGTON_PA",1,E,10.25p,7.10p,,,,,,,7.10p,
+46.5,"Claysville, Pa.|BO_CLAYSVILLE_PA",1,E,f10.47p,f6.45p,,,,,,,f6.45p,
+52.9,"West Alexander, Pa.|BO_WEST_ALEXANDER_PA",0,E,f11.00p,,,,,,,,,
+62.5,"Elm Grove, W. Va.|BO_ELM_GROVE_WV",0,E,f11.18p,,,,,,,,,
+67.2,"Wheeling, W. Va.|BO_WHEELING_WV",1,E,ar 11.30p / lv 11.40p,ar 6.00p / lv 6.10p,5.00a,10.45a,,,,,ar 6.00p / lv 6.10p,10.45a
+71.6,"Benwood Junction, W. Va.|BO_BENWOOD_JUNCTION_WV",1,E,f11.51p,5.47p,4.49a,10.55a,,,,,5.47p,10.55a
+78.2,"Moundsville, W. Va.|BO_MOUNDSVILLE_WV",1,E,12.05a,5.32p,4.35a,11.10a,,,,,5.32p,11.10a
+86.4,"Lang, W. Va.|BO_LANG_WV",0,E,,f5.15p,,f11.23a,,,,,f5.15p,f11.23a
+94.0,"Clarington, W. Va.|BO_CLARINGTON_WV",0,E,,f5.02p,,f11.37a,,,,,f5.02p,f11.37a
+104.6,"New Martinsville, W. Va.|BO_NEW_MARTINSVILLE_WV",1,E,12.46a,4.45p,3.56a,11.57a,,,,,4.45p,11.57a
+110.0,"Paden City, W. Va.|BO_PADEN_CITY_WV",0,E,12.56a,4.29p,3.47a,12.06p,,,,,4.29p,12.06p
+114.5,"Sistersville, W. Va.|BO_SISTERSVILLE_WV",1,E,1.06a,4.19p,3.38a,12.18p,,,,,4.19p,12.18p
+119.1,"Friendly, W. Va.|BO_FRIENDLY_WV",0,E,,f4.10p,,12.25p,,,,,f4.10p,12.25p
+123.5,"Bens Run, W. Va.|BO_BENS_RUN_WV",0,E,,f4.04p,,f12.31p,,,,,f4.04p,f12.31p
+131.4,"St. Mary's, W. Va.|BO_ST_MARYS_WV",1,E,1.30a,3.52p,3.13a,12.42p,,,,,3.52p,12.42p
+141.9,"Waverly, W. Va.|BO_WAVERLY_WV",0,E,,f3.34p,,f1.01p,,,,,f3.34p,f1.01p
+148.4,"Williamstown, W. Va.|BO_WILLIAMSTOWN_WV",1,E,1.57a,3.25p,2.46a,1.10p,,,,,3.25p,1.10p
+161.0,"Parkersburg (Ann Street), W. Va.|BO_PARKERSBURG_ANN_STREET_WV",1,E,ar 2.30a / lv 2.45a,ar 2.50p / lv 3.00p,ar 2.15a / lv 2.25a,ar 1.40p / lv 1.50p,1.50p,6.00a,1.10p,2.50p,3.00p,1.40p
+163.5,"Blennerhassett, W. Va.|BO_BLENNERHASSETT_WV",0,E,,,,,,f6.10a,f12.55p,f2.45p,,
+167.1,"Washington, W. Va.|BO_WASHINGTON_WV",0,E,,,,2.01p,2.01p,f6.15a,f12.50p,f2.40p,,
+168.3,"Tallmans, W. Va.|BO_TALLMANS_WV",0,E,,,,,,f6.17a,f12.35p,f2.38p,,
+170.0,"Meldahls, W. Va.|BO_MELDAHLS_WV",0,E,,,,,,f6.19a,f12.32p,f2.36p,,
+172.4,"New England, W. Va.|BO_NEW_ENGLAND_WV",0,E,,,,f2.09p,f2.09p,f6.22a,f12.29p,f2.31p,,
+174.6,"Harris Ferry, W. Va.|BO_HARRIS_FERRY_WV",0,E,,,,,,f6.27a,f12.25p,f2.27p,,
+176.8,"Lee Creek, W. Va.|BO_LEE_CREEK_WV",0,E,,,,,,f6.29a,f12.15p,f2.23p,,
+177.9,"Humphreys, W. Va.|BO_HUMPHREYS_WV",0,E,,,,,,f6.31a,f12.13p,f2.21p,,
+178.9,"Belleville, W. Va.|BO_BELLEVILLE_WV",0,E,,f2.19p,,f2.19p,f2.19p,6.40a,12.10p,f2.19p,,
+180.3,"Pond Creek, W. Va.|BO_POND_CREEK_WV",0,E,,,,,,f6.43a,f11.56a,f2.16p,,
+182.0,"Lone Cedar, W. Va.|BO_LONE_CEDAR_WV",0,E,,f2.14p,,f2.23p,f2.23p,f6.45a,f11.54a,f2.14p,,
+183.3,"Neptune, W. Va.|BO_NEPTUNE_WV",0,E,,2.12p,,f2.25p,f2.25p,f6.48a,f11.52a,2.12p,,
+185.0,"Murrayville, W. Va.|BO_MURRAYVILLE_WV",0,E,,f2.09p,,f2.28p,f2.28p,f6.50a,f11.50a,f2.09p,,
+187.8,"Polk, W. Va.|BO_POLK_WV",0,E,,f2.05p,,f2.33p,f2.33p,f7.00a,f11.45a,f2.05p,,
+189.7,"Morgan, W. Va.|BO_MORGAN_WV",0,E,,f2.02p,,,,f7.03a,f11.34a,f2.02p,,
+191.2,"Portland, W. Va.|BO_PORTLAND_WV",0,E,,f2.00p,,f2.38p,f2.38p,f7.07a,f11.32a,f2.00p,,
+191.9,"Sherman, W. Va.|BO_SHERMAN_WV",0,E,,,,,,f7.09a,f11.31a,f1.59p,,
+195.6,"Ravenswood, W. Va.|BO_RAVENSWOOD_WV",1,E,3.43a,1.54p,1.25a,2.47p,2.47p,7.30a,11.25a,1.54p,,
+199.5,"Pleasant View, W. Va.|BO_PLEASANT_VIEW_WV",0,E,,,,f2.53p,f2.53p,f7.45a,f10.36a,f1.46p,,
+201.3,"Hills Crossing, W. Va.|BO_HILLS_CROSSING_WV",0,E,,,,,,f7.48a,f10.33a,f1.44p,,
+202.7,"Willow Grove, W. Va.|BO_WILLOW_GROVE_WV",0,E,,,,f2.58p,f2.58p,f7.50a,f10.30a,f1.42p,,
+205.4,"Estar, W. Va.|BO_ESTAR_WV",0,E,,f1.39p,,f3.02p,f3.02p,f7.55a,f10.18a,f1.39p,,
+206.6,"Millwood, W. Va.|BO_MILLWOOD_WV",1,E,,f1.37p,,f3.06p,f3.06p,ar 8.00a / lv 10.15a,10.15a,f1.37p,,
+211.6,"Letart, W. Va.|BO_LETART_WV",0,E,,1.30p,,3.14p,3.14p,10.30a,9.52a,1.30p,,
+214.2,"Longdale, W. Va.|BO_LONGDALE_WV",0,E,,,,,,f10.40a,f9.42a,,,
+217.2,"Graham, W. Va.|BO_GRAHAM_WV",0,E,,,,,f3.22p,f10.50a,f9.38a,f1.22p,,
+220.4,"New Haven, W. Va.|BO_NEW_HAVEN_WV",0,E,,f1.18p,,f3.27p,f3.27p,11.05a,9.30a,f1.18p,,
+222.1,"Hartford, W. Va.|BO_HARTFORD_WV",0,E,,1.15p,,f3.30p,f3.30p,11.25a,9.20a,1.15p,,
+224.9,"Mason City, W. Va.|BO_MASON_CITY_WV",1,E,4.27a,1.10p,12.40a,3.36p,3.36p,11.39a,8.55a,1.10p,,
+226.6,"Clifton, W. Va.|BO_CLIFTON_WV",0,E,,,,,f3.39p,f11.42a,f8.45a,f1.07p,,
+228.5,"West Columbia, W. Va.|BO_WEST_COLUMBIA_WV",0,E,,,,,f3.42p,f11.44a,f8.42a,f1.04p,,
+229.2,"Hallwood, W. Va.|BO_HALLWOOD_WV",0,E,,,,,f3.43p,f11.46a,f8.40a,f1.03p,,
+230.9,"Lakin, W. Va.|BO_LAKIN_WV",0,E,,,,f3.46p,f3.46p,f11.49a,f8.32a,f1.00p,,
+235.4,"York, W. Va.|BO_YORK_WV",0,E,,f12.53p,,f3.53p,f3.53p,f11.58a,f8.25a,f12.53p,,
+239.9,"Point Pleasant, W. Va.|BO_POINT_PLEASANT_WV",1,E,4.53a,12.43p,12.17a,4.05p,4.05p,12.43p,7.55a,12.43p,,
+241.2,"Henderson, W. Va.|BO_HENDERSON_WV",0,E,,,,,,f12.49p,f7.43a,f12.39p,,
+245.5,"Gallipolis, W. Va.|BO_GALLIPOLIS_WV",1,E,,,,f4.15p,f4.15p,1.00p,7.35a,f12.33p,,
+251.4,"Ben Lomond, W. Va.|BO_BEN_LOMOND_WV",0,E,,,,,f4.23p,f1.10p,f7.20a,f12.25p,,
+252.7,"Hogsett, W. Va.|BO_HOGSETT_WV",0,E,,,,,f4.25p,f1.12p,f7.17a,f12.23p,,
+254.8,"Apple Grove, W. Va.|BO_APPLE_GROVE_WV",0,E,,,,,f4.28p,f1.17p,f7.12a,f12.20p,,
+255.7,"Mercers Bottom, W. Va.|BO_MERCERS_BOTTOM_WV",0,E,,,,,f4.30p,f1.19p,f7.10a,f12.18p,,
+257.3,"Ashton, W. Va.|BO_ASHTON_WV",0,E,,,,,f4.32p,f1.22p,f7.07a,f12.16p,,
+259.9,"Glenwood, W. Va.|BO_GLENWOOD_WV",0,E,,,,,f4.36p,f1.27p,f7.02a,f12.13p,,
+263.5,"Homestead, W. Va.|BO_HOMESTEAD_WV",0,E,,,,,f4.41p,f1.32p,f6.54a,f12.08p,,
+265.2,"Crown City, W. Va.|BO_CROWN_CITY_WV",0,E,,,,,f4.43p,f1.38p,f6.52a,f12.06p,,
+267.1,"Green Bottom, W. Va.|BO_GREEN_BOTTOM_WV",0,E,,,,,f4.47p,f1.41p,f6.45a,f12.03p,,
+270.0,"Lesage, W. Va.|BO_LESAGE_WV",0,E,,,,,f4.51p,f1.47p,f6.41a,f11.59a,,
+272.6,"Cox Landing, W. Va.|BO_COX_LANDING_WV",0,E,,,,,f4.55p,f1.53p,f6.37a,f11.55a,,
+278.5,"Guyandotte, W. Va.|BO_GUYANDOTTE_WV",1,E,,,,,f5.03p,f2.18p,f6.18a,f11.47a,,
+281.9,"Huntington, W. Va.|BO_HUNTINGTON_WV",1,E,6.08a,11.40a,11.10p,5.25p,5.25p,2.40p,6.08a,11.40a,,
+284.5,"West Huntington, W. Va.|BO_WEST_HUNTINGTON_WV",0,E,,,,,f5.35p,f2.50p,f5.50a,f11.18a,,
+290.1,"Kenova, W. Va.|BO_KENOVA_WV",1,E,6.40a,11.10a,10.05p,5.45p,5.45p,3.05p,5.40a,11.10a,,

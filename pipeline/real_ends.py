@@ -106,7 +106,8 @@ NO_JOINS = {('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('2193', '193', 'Allentown'), ('194', '2194', 'Allentown'),      # New York - Harrisburg by the Jersey Central and the Reading (V488)
+NUM_JOINS = {('158', '70', 'Connellsville'),      # B. & O. Table 8: 158 goes on as 70 to Fairmont (V493)
+             ('2193', '193', 'Allentown'), ('194', '2194', 'Allentown'),      # New York - Harrisburg by the Jersey Central and the Reading (V488)
              ('9', '2109', 'Pottsville'), ('114', '14', 'Pottsville'),      # the Reading (V484)
              ('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835', 'Taunton'), ('106', '839', 'Taunton'), ('846', '113', 'Taunton'), ('832', '105', 'Taunton'), ('836', '107', 'Taunton'), ('840', '109', 'Taunton'), ('842', '111', 'Taunton'),     # the Cape Codders and the Neptune (Table 38)
              ('384', '64', 'New Haven'), ('52', '62', 'New Haven'), ('48', '58', 'New Haven'), ('124', '81', 'Worcester'), ('126', '83', 'Worcester'), ('88', '125', 'Worcester'),     # (and the State of Maine, New Haven / B&M at Worcester) one train renumbered at New Haven (N.Y.N.H.&H. Table 9: 384-64, 52-62, 48-58)

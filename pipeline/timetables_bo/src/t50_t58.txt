@@ -1,0 +1,375 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 50 (Cincinnati - Toledo - Detroit), 51 (Flora - Shawneetown), 54 (Hamilton - Indianapolis), 55 (Beardstown - Flora), 58 (Indianapolis - Decatur). 51, 55, 58 in CENTRAL TIME, 54 from College Corner.
+# Louisville - Detroit through: 58 and 54 (Tables 45 and 47 to Cincinnati), 57 southward goes on as 57 at 7.35 a.m. 56 goes on from the St. Louis 12 at Cincinnati. Toledo - Detroit over the Michigan Central.
+# 56-48: the coach for Indianapolis changes at Hamilton to 48; 49 connects there with 53. Swanders: flag stop without times.
+# Motor trains (so printed): 42, 43 (Table 51), 48, 49 (54, 58), 40, 41 (55). The three stretches meet: 48 and 49 run Hamilton - Indianapolis - Decatur with a wait.
+# Not entered: Table 52 (New York - Louisville - New Orleans, a summary with the Illinois Central). Freight only: 56, 57, 59, 65.
+
+@table b50w Cincinnati - Toledo - Detroit
+@cols 58 54 56
+@days daily daily exSun
+@start 11.45p 12.50p 8.25a
+@section A E
+0.0 | Cincinnati | 11.45 12.50 8.25
+4.6 | Winton Place | 11.56 1.00 8.35
+6.4 | Ivorydale | - - -
+7.3 | Elmwood Place | - - -
+9.4 | Hartwell | - - -
+10.6 | Wyoming, Ohio | - - -
+13.8 | Glendale | - - 8.58
+18.0 | Stockton | - - -
+22.8 | Lindenwald | - - -
+24.3 | Hamilton | 12.35 1.35 9.20
+28.9 | Overpeck | - - f9.27
+32.6 | Trenton, Ohio | - - 9.31
+36.4 | Middletown, Ohio | - v1.48 9.37
+40.8 | Poast Town | - - -
+42.8 | Carlisle | - - f9.45
+47.7 | Miamisburg | - - 9.54
+58.0 | Dayton ar | 1.15 2.12 10.10
+58.0 | Dayton lv | 1.25 2.15 10.20
+66.8 | Vandalia | - - 10.34
+72.8 | Tipp City | - - 10.44
+78.0 | Troy | 1.56 2.45 10.51
+86.1 | Piqua | 2.13 2.57 11.07
+91.3 | Kirkwood | - - f11.20
+96.6 | Sidney | 2.30 3.15 11.29
+101.8 | Swanders | - - -
+104.3 | Anna | - - f11.40
+109.2 | Botkins | - - f11.47
+116.5 | Wapakoneta | 3.00 3.43 12.01
+122.7 | Cridersville | - - f12.10
+129.4 | Lima | 3.25 4.05 12.35
+135.5 | Cairo, Ohio | - - f12.45
+141.7 | Columbus Grove | - - 1.00
+148.7 | Ottawa | - - 1.12
+155.5 | Leipsic Junction | - - 1.25
+159.5 | Belmore | - - f1.30
+163.7 | Deshler ar | 4.15 4.45 2.00
+163.7 | Deshler lv | 4.40 4.45 2.00
+169.8 | Custar | - - f2.08
+171.1 | Milton | - - f2.11
+174.6 | Weston | - - f2.17
+180.4 | Tontogany | - - f2.25
+184.0 | Haskins | - - f2.31
+188.6 | Roachton | - - -
+191.8 | Perrysburg | - - 2.44
+200.5 | Toledo | s5.30 s5.40 3.05
+224.3 | Monroe | - - -
+258.1 | Detroit (Michigan Central Station) | 7.20 7.10 -
+
+@table b50e Detroit - Toledo - Cincinnati
+@cols 57 55 53
+@days daily exSun daily
+@start 11.55p 7.30a 2.45p
+@section A E
+258.1 | Detroit (Michigan Central Station) | 11.55 - 2.45
+224.3 | Monroe | - - -
+200.5 | Toledo | y1.30 7.30 y4.12
+191.8 | Perrysburg | - 7.50 -
+188.6 | Roachton | - - -
+184.0 | Haskins | - f8.01 -
+180.4 | Tontogany | - f8.06 -
+174.6 | Weston | - f8.14 -
+171.1 | Milton | - f8.19 -
+169.8 | Custar | - f8.23 -
+163.7 | Deshler lv | 2.25 8.45 5.00
+163.7 | Deshler ar | 2.25 8.45 5.00
+159.5 | Belmore | - f8.52 -
+155.5 | Leipsic Junction | - 9.00 -
+148.7 | Ottawa | - 9.13 -
+141.7 | Columbus Grove | - 9.24 -
+135.5 | Cairo, Ohio | - f9.33 -
+129.4 | Lima | 3.15 9.55 5.45
+122.7 | Cridersville | - f10.06 -
+116.5 | Wapakoneta | b3.36 10.17 6.03
+109.2 | Botkins | - f10.29 -
+104.3 | Anna | - 10.36 -
+101.8 | Swanders | - - -
+96.6 | Sidney | b4.04 10.50 6.31
+91.3 | Kirkwood | - f10.58 -
+86.1 | Piqua | b4.20 11.07 6.44
+78.0 | Troy | 4.40 11.24 7.00
+72.8 | Tipp City | - 11.32 -
+66.8 | Vandalia | - f11.45 -
+58.0 | Dayton lv | 5.13 12.05 7.30
+58.0 | Dayton ar | 5.18 12.20 7.35
+47.7 | Miamisburg | - 12.36 -
+42.8 | Carlisle | - f12.42 -
+40.8 | Poast Town | - - -
+36.4 | Middletown, Ohio | - 12.53 j8.00
+32.6 | Trenton, Ohio | - 12.59 -
+28.9 | Overpeck | - f1.03 -
+24.3 | Hamilton | 6.05 1.20 8.18
+22.8 | Lindenwald | - - -
+18.0 | Stockton | - - -
+13.8 | Glendale | - 1.36 -
+10.6 | Wyoming, Ohio | - - -
+9.4 | Hartwell | - - -
+7.3 | Elmwood Place | - - -
+6.4 | Ivorydale | - - -
+4.6 | Winton Place | 6.47 2.05 8.53
+0.0 | Cincinnati | 7.00 2.15 9.05
+
+@table b51w Flora - Shawneetown
+@cols 42
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Flora | 7.00
+6.9 | Rinard | 7.22
+11.1 | Cisne | 7.33
+16.3 | Geff | 7.44
+21.1 | Fairfield | 7.58
+24.0 | Hubbard | f8.04
+27.7 | Barn Hill | 8.11
+30.5 | Mill Shoals | 8.18
+35.3 | Springer | 8.29
+40.9 | Enfield | 8.40
+45.6 | Sacramento | f8.48
+49.1 | Norris City | 8.58
+52.3 | Roland | f9.04
+55.9 | Omaha, Ill. | 9.12
+62.6 | Ridgway, Ill. | 9.25
+65.7 | Bartley | f9.30
+68.2 | Junction | 9.35
+72.1 | New Shawneetown | 9.41
+74.0 | Shawneetown | 10.00
+
+@table b51e Shawneetown - Flora
+@cols 43
+@days exSun
+@start 11.10a
+@section A C
+74.0 | Shawneetown | 11.10
+72.1 | New Shawneetown | 11.17
+68.2 | Junction | 11.23
+65.7 | Bartley | f11.27
+62.6 | Ridgway, Ill. | 11.34
+55.9 | Omaha, Ill. | 11.45
+52.3 | Roland | f11.50
+49.1 | Norris City | 11.58
+45.6 | Sacramento | f12.04
+40.9 | Enfield | 12.13
+35.3 | Springer | 12.23
+30.5 | Mill Shoals | 12.33
+27.7 | Barn Hill | -
+24.0 | Hubbard | f12.45
+21.1 | Fairfield | 12.56
+16.3 | Geff | 1.06
+11.1 | Cisne | 1.18
+6.9 | Rinard | 1.28
+0.0 | Flora | 1.50
+
+@table b55w Beardstown - Flora
+@cols 40
+@days exSun
+@start 3.15p
+@section A C
+0.0 | Beardstown | 3.15
+5.1 | Bluff Springs | 3.25
+9.6 | Cass | f3.34
+13.0 | Virginia | 3.41
+16.3 | Burlingame | f3.47
+18.6 | Philadelphia, Ill. | 3.53
+22.6 | Gurney | f4.00
+25.2 | Ashland | 4.06
+29.8 | Pleasant Plains | 4.15
+33.7 | Richland, Ill. | f4.20
+37.0 | Farmingdale | f4.26
+40.5 | Bradfordton | f4.32
+45.8 | Springfield, Ill. | 4.55
+53.3 | Rochester, Ill. | 5.14
+57.6 | Berry | f5.21
+59.2 | Breckenridge | f5.24
+63.4 | Edinburg | 5.33
+67.1 | Sharpsburg | 5.39
+72.4 | Taylorville | 5.49
+76.7 | Velma | f5.56
+79.9 | Owaneco | 6.02
+82.7 | Millersville | f6.07
+88.5 | Pana | 6.22
+95.1 | Tower Hill | 6.32
+100.6 | Lakewood | 6.42
+106.2 | Cowden | 6.55
+109.4 | Holliday | f7.00
+112.2 | Beecher City | 7.06
+115.5 | Moccasin | f7.12
+121.5 | Altamont | 7.30
+127.1 | Gilmore | f7.38
+132.6 | Edgewood | 7.50
+139.1 | Iola | 8.00
+143.0 | Riffle | f8.07
+146.9 | Louis | 8.17
+154.1 | Flora | 8.35
+
+@table b55e Flora - Beardstown
+@cols 41
+@days exSun
+@start 5.30a
+@section A C
+154.1 | Flora | 5.30
+146.9 | Louis | 5.44
+143.0 | Riffle | f5.51
+139.1 | Iola | 5.59
+132.6 | Edgewood | 6.13
+127.1 | Gilmore | f6.21
+121.5 | Altamont | 6.35
+115.5 | Moccasin | f6.46
+112.2 | Beecher City | 6.53
+109.4 | Holliday | 6.59
+106.2 | Cowden | 7.00
+100.6 | Lakewood | 7.19
+95.1 | Tower Hill | 7.29
+88.5 | Pana | 7.47
+82.7 | Millersville | f7.56
+79.9 | Owaneco | 8.02
+76.7 | Velma | f8.08
+72.4 | Taylorville | 8.20
+67.1 | Sharpsburg | 8.28
+63.4 | Edinburg | 8.35
+59.2 | Breckenridge | f8.43
+57.6 | Berry | f8.46
+53.3 | Rochester, Ill. | 8.55
+45.8 | Springfield, Ill. | 9.25
+40.5 | Bradfordton | 9.36
+37.0 | Farmingdale | f9.41
+33.7 | Richland, Ill. | f9.48
+29.8 | Pleasant Plains | 9.55
+25.2 | Ashland | 10.05
+22.6 | Gurney | f10.10
+18.6 | Philadelphia, Ill. | 10.17
+16.3 | Burlingame | f10.21
+13.0 | Virginia | 10.33
+9.6 | Cass | f10.40
+5.1 | Bluff Springs | 10.49
+0.0 | Beardstown | 11.10
+
+@table b58w Indianapolis - Decatur
+@cols 48
+@days exSun
+@start 5.20p
+@section A C
+0.0 | Indianapolis | 5.20
+15.4 | Tilden | f5.45
+26.8 | North Salem | f6.01
+29.7 | Barnard | -
+35.2 | Roachdale | 6.12
+40.2 | Raccoon | f6.21
+44.0 | Russellville | f6.29
+47.8 | Milligan | f6.34
+51.9 | Guion | -
+56.3 | Marshall, Ind. | 6.45
+59.8 | Bloomingdale | 6.50
+67.3 | Montezuma | 7.01
+68.1 | Hillsdale | 7.10
+74.6 | Dana | 7.20
+80.3 | Scotland | f7.28
+84.4 | Chrisman | 7.35
+91.3 | Metcalf | f7.45
+94.7 | Hume | 7.52
+97.5 | McCown | -
+100.8 | Newman | 8.02
+105.6 | Murdock | f8.10
+110.4 | Camargo | f8.18
+116.8 | Tuscola | 8.25
+120.4 | Ficklin | -
+124.2 | Garrett, Ill. | f8.40
+126.1 | Atwood | 8.46
+129.7 | Pierson | f8.55
+133.1 | Hammond, Ill. | f9.02
+135.1 | Burrowsville | -
+137.0 | Lintner | -
+139.7 | La Place | f9.12
+143.7 | Casner | -
+146.4 | Long Creek | -
+152.7 | Decatur | 9.35
+
+@table b58e Decatur - Indianapolis
+@cols 49
+@days exSun
+@start 7.30a
+@section A C
+152.7 | Decatur | 7.30
+146.4 | Long Creek | -
+143.7 | Casner | -
+139.7 | La Place | f7.49
+137.0 | Lintner | -
+135.1 | Burrowsville | -
+133.1 | Hammond, Ill. | f8.00
+129.7 | Pierson | f8.05
+126.1 | Atwood | 8.10
+124.2 | Garrett, Ill. | f8.14
+120.4 | Ficklin | -
+116.8 | Tuscola | 8.27
+110.4 | Camargo | f8.36
+105.6 | Murdock | f8.43
+100.8 | Newman | 8.52
+97.5 | McCown | -
+94.7 | Hume | 9.03
+91.3 | Metcalf | f9.09
+84.4 | Chrisman | 9.21
+80.3 | Scotland | f9.28
+74.6 | Dana | 9.37
+68.1 | Hillsdale | f9.45
+67.3 | Montezuma | 9.46
+59.8 | Bloomingdale | 10.04
+56.3 | Marshall, Ind. | 10.10
+51.9 | Guion | -
+47.8 | Milligan | f10.22
+44.0 | Russellville | f10.28
+40.2 | Raccoon | f10.36
+35.2 | Roachdale | 10.46
+29.7 | Barnard | -
+26.8 | North Salem | f10.59
+15.4 | Tilden | f11.16
+0.0 | Indianapolis | 11.45
+
+@table b54w Hamilton - Indianapolis
+@cols 48
+@days exSun
+@start 9.30a
+@section A E
+24.3 | Hamilton | 9.30
+38.4 | Oxford, Ohio | 9.56
+@tz C
+43.8 | College Corner | f9.04
+47.0 | Cottage Grove | -
+51.9 | Liberty | 9.15
+58.1 | Brownsville, Ind. | -
+61.8 | Lyonsville | -
+66.2 | Connersville | 9.36
+76.1 | Glenwood, Ind. | f9.50
+83.9 | Rushville | 10.00
+91.0 | Arlington, Ind. | f10.08
+95.1 | Gwynneville | -
+97.9 | Morristown | f10.16
+102.5 | Fountaintown | -
+104.9 | Reedville | -
+108.6 | New Palestine | f10.28
+123.4 | Indianapolis | 10.50
+
+@table b54e Indianapolis - Hamilton
+@cols 49
+@days exSun
+@start 4.30p
+@section A C
+123.4 | Indianapolis | 4.30
+108.6 | New Palestine | f4.50
+104.9 | Reedville | -
+102.5 | Fountaintown | -
+97.9 | Morristown | f5.01
+95.1 | Gwynneville | -
+91.0 | Arlington, Ind. | f5.08
+83.9 | Rushville | 5.18
+76.1 | Glenwood, Ind. | f5.26
+66.2 | Connersville | 5.44
+61.8 | Lyonsville | -
+58.1 | Brownsville, Ind. | -
+51.9 | Liberty | 6.05
+47.0 | Cottage Grove | -
+43.8 | College Corner | f6.18
+@tz E
+38.4 | Oxford, Ohio | 7.29
+24.3 | Hamilton | 7.55
+

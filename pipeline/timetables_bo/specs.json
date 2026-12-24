@@ -1,0 +1,8162 @@
+{
+"lines": [
+{
+"key": "bo_041",
+"road": "bo",
+"ends": [
+"Philadelphia (24th and Chestnut)",
+"St. Louis"
+],
+"src": [
+"001",
+"003",
+"035",
+"042",
+"047"
+],
+"n": 50
+},
+{
+"key": "bo_001",
+"road": "bo",
+"ends": [
+"Washington",
+"St. Louis"
+],
+"src": [
+"003",
+"035",
+"042",
+"047"
+],
+"n": 6
+},
+{
+"key": "bo_003",
+"road": "bo",
+"ends": [
+"Philadelphia (24th and Chestnut)",
+"Chicago (Grand Central Station)"
+],
+"src": [
+"001",
+"003",
+"008",
+"013"
+],
+"n": 10
+},
+{
+"key": "bo_011",
+"road": "bo",
+"ends": [
+"Chicago (Grand Central Station)",
+"Washington"
+],
+"src": [
+"003",
+"008",
+"009",
+"013",
+"13b"
+],
+"n": 26
+},
+{
+"key": "bo_006",
+"road": "bo",
+"ends": [
+"Baltimore (Camden)",
+"Detroit (Michigan Central Station)"
+],
+"src": [
+"003",
+"008",
+"013",
+"13t"
+],
+"n": 2
+},
+{
+"key": "bo_009",
+"road": "bo",
+"ends": [
+"Baltimore (Camden)",
+"Cleveland (Union Terminal)"
+],
+"src": [
+"003",
+"008",
+"020",
+"13c"
+],
+"n": 2
+},
+{
+"key": "bo_007",
+"road": "bo",
+"ends": [
+"Pittsburgh (B. & O. Station)",
+"Kenova"
+],
+"src": [
+"014",
+"019",
+"19b"
+],
+"n": 10
+},
+{
+"key": "bo_010",
+"road": "bo",
+"ends": [
+"Philadelphia (24th and Chestnut)",
+"Cleveland (Erie Station)"
+],
+"src": [
+"001",
+"003",
+"008",
+"13d"
+],
+"n": 2
+},
+{
+"key": "bo_012",
+"road": "bo",
+"ends": [
+"Cincinnati",
+"Pittsburgh (B. & O. Station)"
+],
+"src": [
+"014"
+],
+"n": 4
+},
+{
+"key": "bo_013",
+"road": "bo",
+"ends": [
+"Louisville",
+"Detroit (Michigan Central Station)"
+],
+"src": [
+"045",
+"047",
+"050"
+],
+"n": 13
+},
+{
+"key": "bo_014",
+"road": "bo",
+"ends": [
+"Wheeling",
+"Chicago (Grand Central Station)"
+],
+"src": [
+"013",
+"014",
+"033"
+],
+"n": 2
+},
+{
+"key": "bo_016",
+"road": "bo",
+"ends": [
+"Buffalo (D. L. & W. Station)",
+"Pittsburgh (B. & O. Station)"
+],
+"src": [
+"025",
+"034",
+"13b"
+],
+"n": 6
+},
+{
+"key": "bo_017",
+"road": "bo",
+"ends": [
+"Grafton",
+"Charleston (B&O)"
+],
+"src": [
+"038"
+],
+"n": 2
+},
+{
+"key": "bo_040",
+"road": "bo",
+"ends": [
+"Portsmouth (Market Street)",
+"Parkersburg (6th Street)"
+],
+"src": [
+"043"
+],
+"n": 2
+},
+{
+"key": "bo_019",
+"road": "bo",
+"ends": [
+"Wheeling",
+"Cleveland (Union Terminal)"
+],
+"src": [
+"020"
+],
+"n": 2
+},
+{
+"key": "bo_020",
+"road": "bo",
+"ends": [
+"Beardstown",
+"Flora"
+],
+"src": [
+"055"
+],
+"n": 2
+},
+{
+"key": "bo_021",
+"road": "bo",
+"ends": [
+"Indianapolis",
+"Decatur"
+],
+"src": [
+"058"
+],
+"n": 2
+},
+{
+"key": "bo_022",
+"road": "bo",
+"ends": [
+"Connellsville",
+"Grafton"
+],
+"src": [
+"015",
+"048"
+],
+"n": 4
+},
+{
+"key": "bo_023",
+"road": "bo",
+"ends": [
+"Parkersburg (6th Street)",
+"Zanesville"
+],
+"src": [
+"044"
+],
+"n": 2
+},
+{
+"key": "bo_024",
+"road": "bo",
+"ends": [
+"Rochester (Main Street)",
+"East Salamanca"
+],
+"src": [
+"25r"
+],
+"n": 4
+},
+{
+"key": "bo_025",
+"road": "bo",
+"ends": [
+"Hagerstown",
+"Frederick"
+],
+"src": [
+"017",
+"06b"
+],
+"n": 3
+},
+{
+"key": "bo_026",
+"road": "bo",
+"ends": [
+"Baltimore (Camden)",
+"Mount Airy"
+],
+"src": [
+"006"
+],
+"n": 2
+},
+{
+"key": "bo_027",
+"road": "bo",
+"ends": [
+"Burnsville Junction",
+"Richwood"
+],
+"src": [
+"039"
+],
+"n": 2
+},
+{
+"key": "bo_028",
+"road": "bo",
+"ends": [
+"Ravenswood",
+"Spencer"
+],
+"src": [
+"021"
+],
+"n": 2
+},
+{
+"key": "bo_029",
+"road": "bo",
+"ends": [
+"Rochester (Main Street)",
+"Perry"
+],
+"src": [
+"030",
+"25r"
+],
+"n": 2
+},
+{
+"key": "bo_030",
+"road": "bo",
+"ends": [
+"Wheeling",
+"Fairmont"
+],
+"src": [
+"048"
+],
+"n": 2
+},
+{
+"key": "bo_031",
+"road": "bo",
+"ends": [
+"Brunswick",
+"Strasburg"
+],
+"src": [
+"007"
+],
+"n": 2
+},
+{
+"key": "bo_032",
+"road": "bo",
+"ends": [
+"Shawneetown",
+"Flora"
+],
+"src": [
+"051"
+],
+"n": 2
+},
+{
+"key": "bo_039",
+"road": "bo",
+"ends": [
+"Singerly",
+"Baltimore (Camden)"
+],
+"src": [
+"012"
+],
+"n": 2
+},
+{
+"key": "bo_033",
+"road": "bo",
+"ends": [
+"Addison",
+"Galeton"
+],
+"src": [
+"028"
+],
+"n": 2
+},
+{
+"key": "bo_034",
+"road": "bo",
+"ends": [
+"Hamilton",
+"Indianapolis"
+],
+"src": [
+"054"
+],
+"n": 2
+},
+{
+"key": "bo_035",
+"road": "bo",
+"ends": [
+"Pickens",
+"Buckhannon"
+],
+"src": [
+"037"
+],
+"n": 2
+},
+{
+"key": "bo_036",
+"road": "bo",
+"ends": [
+"Punxsutawney",
+"Indiana"
+],
+"src": [
+"027"
+],
+"n": 4
+},
+{
+"key": "bo_038",
+"road": "bo",
+"ends": [
+"Millwood",
+"Ripley"
+],
+"src": [
+"023"
+],
+"n": 2
+}
+],
+"stations": {
+"RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA": {
+"name": "Philadelphia (24th and Chestnut), Pa.",
+"p": [
+-75.180187,
+39.952578
+]
+},
+"BO_CHESTER_PA": {
+"name": "Chester, Pa.",
+"p": [
+-75.375315,
+39.851715
+]
+},
+"BO_WILMINGTON_DE": {
+"name": "Wilmington, Del.",
+"p": [
+-75.577981,
+39.750987
+]
+},
+"BO_NEWARK_MD": {
+"name": "Newark, Md.",
+"p": [
+-75.7707,
+39.676865
+]
+},
+"BO_AIKIN_MD": {
+"name": "Aikin, Md.",
+"p": [
+-76.075714,
+39.573295
+]
+},
+"BO_ABERDEEN_MD": {
+"name": "Aberdeen, Md.",
+"p": [
+-76.172103,
+39.509995
+]
+},
+"BO_BALTIMORE_MT_ROYAL_MD": {
+"name": "Baltimore (Mt. Royal), Md.",
+"p": [
+-76.620123,
+39.305864
+]
+},
+"BNA_BALTIMORE_CAMDEN": {
+"name": "Baltimore (Camden), Md.",
+"p": [
+-76.619214,
+39.285385
+]
+},
+"CN_WASHINGTON_UNION_D_C": {
+"name": "Washington, D.C.",
+"p": [
+-77.006248,
+38.897701
+]
+},
+"BO_SINGERLY_MD": {
+"name": "Singerly, Md.",
+"p": [
+-75.835971,
+39.651549
+]
+},
+"BO_CHILDS_MD": {
+"name": "Childs, Md.",
+"p": [
+-75.861182,
+39.646581
+]
+},
+"BO_LESLIE_MD": {
+"name": "Leslie, Md.",
+"p": [
+-75.94618,
+39.617846
+]
+},
+"BO_HAVRE_DE_GRACE_MD": {
+"name": "Havre de Grace, Md.",
+"p": [
+-76.107624,
+39.548958
+]
+},
+"BO_BELCAMP_MD": {
+"name": "Belcamp, Md.",
+"p": [
+-76.237639,
+39.470082
+]
+},
+"BO_SEWELL_MD": {
+"name": "Sewell, Md.",
+"p": [
+-76.255074,
+39.461315
+]
+},
+"BO_VAN_BIBBER_MD": {
+"name": "Van Bibber, Md.",
+"p": [
+-76.299392,
+39.443945
+]
+},
+"BO_JOPPA_MD": {
+"name": "Joppa, Md.",
+"p": [
+-76.356832,
+39.43055
+]
+},
+"BO_BRADSHAW_MD": {
+"name": "Bradshaw, Md.",
+"p": [
+-76.376433,
+39.421153
+]
+},
+"BO_LORELEY_MD": {
+"name": "Loreley, Md.",
+"p": [
+-76.401428,
+39.402758
+]
+},
+"BO_WHITE_MARSH_MD": {
+"name": "White Marsh, Md.",
+"p": [
+-76.428897,
+39.381925
+]
+},
+"BO_BAY_VIEW_MD": {
+"name": "Bay View, Md.",
+"p": [
+-76.549386,
+39.298869
+]
+},
+"BO_BALTIMORE_GAY_STREET_MD": {
+"name": "Baltimore (Gay Street), Md.",
+"p": [
+-76.580292,
+39.314571
+]
+},
+"BO_MT_WINANS_MD": {
+"name": "Mt. Winans, Md.",
+"p": [
+-76.642193,
+39.266355
+]
+},
+"BO_LANSDOWNE_MD": {
+"name": "Lansdowne, Md.",
+"p": [
+-76.664996,
+39.245726
+]
+},
+"BO_RELAY_MD": {
+"name": "Relay, Md.",
+"p": [
+-76.710945,
+39.223709
+]
+},
+"BO_DORSEY_MD": {
+"name": "Dorsey, Md.",
+"p": [
+-76.746404,
+39.179708
+]
+},
+"BO_JESSUP_MD": {
+"name": "Jessup, Md.",
+"p": [
+-76.774916,
+39.153216
+]
+},
+"BO_BRIDEWELL_MD": {
+"name": "Bridewell, Md.",
+"p": [
+-76.781436,
+39.145578
+]
+},
+"BO_FORT_GEORGE_G_MEADE_JUNCTION_MD": {
+"name": "Fort George G. Meade Junction, Md.",
+"p": [
+-76.790276,
+39.125637
+]
+},
+"BO_LAUREL_MD": {
+"name": "Laurel, Md.",
+"p": [
+-76.839981,
+39.103336
+]
+},
+"BO_MUIRKIRK_MD": {
+"name": "Muirkirk, Md.",
+"p": [
+-76.883958,
+39.063067
+]
+},
+"BO_BELTSVILLE_MD": {
+"name": "Beltsville, Md.",
+"p": [
+-76.905707,
+39.035985
+]
+},
+"BO_BERWYN_MD": {
+"name": "Berwyn, Md.",
+"p": [
+-76.922181,
+38.993651
+]
+},
+"BO_RIVERDALE_MD": {
+"name": "Riverdale, Md.",
+"p": [
+-76.934944,
+38.962929
+]
+},
+"BO_HYATTSVILLE_MD": {
+"name": "Hyattsville, Md.",
+"p": [
+-76.941597,
+38.950119
+]
+},
+"BO_CUMBERLAND_MD": {
+"name": "Cumberland, Md.",
+"p": [
+-78.758756,
+39.652721
+]
+},
+"BO_SILVER_SPRING_MD": {
+"name": "Silver Spring, Md.",
+"p": [
+-77.029383,
+38.99195
+]
+},
+"BO_ROCKVILLE_MD": {
+"name": "Rockville, Md.",
+"p": [
+-77.146184,
+39.084475
+]
+},
+"BO_GAITHERSBURG_MD": {
+"name": "Gaithersburg, Md.",
+"p": [
+-77.196105,
+39.141529
+]
+},
+"BO_POINT_OF_ROCKS_MD": {
+"name": "Point of Rocks, Md.",
+"p": [
+-77.533116,
+39.273676
+]
+},
+"BO_BRUNSWICK_MD": {
+"name": "Brunswick, Md.",
+"p": [
+-77.626961,
+39.311248
+]
+},
+"BO_WEVERTON_MD": {
+"name": "Weverton, Md.",
+"p": [
+-77.680421,
+39.329908
+]
+},
+"BO_HARPERS_FERRY_WV": {
+"name": "Harper's Ferry, W. Va.",
+"p": [
+-77.731647,
+39.324729
+]
+},
+"BO_SHENANDOAH_JUNCTION_WV": {
+"name": "Shenandoah Junction, W. Va.",
+"p": [
+-77.845879,
+39.360007
+]
+},
+"BO_MARTINSBURG_WV": {
+"name": "Martinsburg, W. Va.",
+"p": [
+-77.96071,
+39.458972
+]
+},
+"BO_NORTH_MOUNTAIN_WV": {
+"name": "North Mountain, W. Va.",
+"p": [
+-77.980403,
+39.563492
+]
+},
+"BO_CHERRY_RUN_WV": {
+"name": "Cherry Run, W. Va.",
+"p": [
+-78.034069,
+39.628951
+]
+},
+"BO_HANCOCK_MD": {
+"name": "Hancock, Md.",
+"p": [
+-78.179249,
+39.692286
+]
+},
+"BO_SIR_JOHNS_RUN_WV": {
+"name": "Sir John's Run, W. Va.",
+"p": [
+-78.241016,
+39.648875
+]
+},
+"BO_GREAT_CACAPON_WV": {
+"name": "Great Cacapon, W. Va.",
+"p": [
+-78.293688,
+39.622204
+]
+},
+"BO_GREEN_RIDGE_WV": {
+"name": "Green Ridge, W. Va.",
+"p": [
+-78.430066,
+39.559736
+]
+},
+"BO_MAGNOLIA_WV": {
+"name": "Magnolia, W. Va.",
+"p": [
+-78.461374,
+39.522336
+]
+},
+"BO_PAW_PAW_WV": {
+"name": "Paw Paw, W. Va.",
+"p": [
+-78.496784,
+39.517027
+]
+},
+"BO_OKONOKO_WV": {
+"name": "Okonoko, W. Va.",
+"p": [
+-78.532669,
+39.522915
+]
+},
+"BO_GREEN_SPRING_WV": {
+"name": "Green Spring, W. Va.",
+"p": [
+-78.619622,
+39.533085
+]
+},
+"BO_HALETHORPE_MD": {
+"name": "Halethorpe, Md.",
+"p": [
+-76.679742,
+39.23135
+]
+},
+"BO_ST_DENIS_MD": {
+"name": "St. Denis, Md.",
+"p": [
+-76.702328,
+39.224834
+]
+},
+"BO_AVALON_MD": {
+"name": "Avalon, Md.",
+"p": [
+-76.719586,
+39.227766
+]
+},
+"BO_GLENARTNEY_MD": {
+"name": "Glenartney, Md.",
+"p": [
+-76.725867,
+39.22969
+]
+},
+"BO_VINEYARD_MD": {
+"name": "Vineyard, Md.",
+"p": [
+-76.733356,
+39.231519
+]
+},
+"BO_ORANGE_GROVE_MD": {
+"name": "Orange Grove, Md.",
+"p": [
+-76.747238,
+39.240291
+]
+},
+"BO_ILCHESTER_MD": {
+"name": "Ilchester, Md.",
+"p": [
+-76.762219,
+39.250074
+]
+},
+"BO_GRAY_MD": {
+"name": "Gray, Md.",
+"p": [
+-76.77973,
+39.256555
+]
+},
+"BO_ELLICOTT_CITY_MD": {
+"name": "Ellicott City, Md.",
+"p": [
+-76.793727,
+39.265651
+]
+},
+"BO_OELLA_MD": {
+"name": "Oella, Md.",
+"p": [
+-76.790971,
+39.272889
+]
+},
+"BO_HOLLOFIELD_MD": {
+"name": "Hollofield, Md.",
+"p": [
+-76.794141,
+39.308747
+]
+},
+"BO_DANIELS_MD": {
+"name": "Daniels, Md.",
+"p": [
+-76.810095,
+39.315234
+]
+},
+"BO_WOODSTOCK_MD": {
+"name": "Woodstock, Md.",
+"p": [
+-76.867706,
+39.331366
+]
+},
+"BO_MARRIOTTSVILLE_MD": {
+"name": "Marriottsville, Md.",
+"p": [
+-76.896177,
+39.35167
+]
+},
+"BO_HENRYTON_MD": {
+"name": "Henryton, Md.",
+"p": [
+-76.90918,
+39.352102
+]
+},
+"BO_GORSUCH_MD": {
+"name": "Gorsuch, Md.",
+"p": [
+-76.938198,
+39.359195
+]
+},
+"BO_SYKESVILLE_MD": {
+"name": "Sykesville, Md.",
+"p": [
+-76.966596,
+39.362416
+]
+},
+"BO_GAITHER_MD": {
+"name": "Gaither, Md.",
+"p": [
+-76.989396,
+39.361712
+]
+},
+"BO_HOODS_MILL_MD": {
+"name": "Hood's Mill, Md.",
+"p": [
+-77.008194,
+39.354907
+]
+},
+"BO_MORGAN_MD": {
+"name": "Morgan, Md.",
+"p": [
+-77.043205,
+39.359327
+]
+},
+"BO_WOODBINE_MD": {
+"name": "Woodbine, Md.",
+"p": [
+-77.058036,
+39.359898
+]
+},
+"BO_WATERSVILLE_MD": {
+"name": "Watersville, Md.",
+"p": [
+-77.099509,
+39.368741
+]
+},
+"BO_MOUNT_AIRY_MD": {
+"name": "Mount Airy, Md.",
+"p": [
+-77.152498,
+39.361656
+]
+},
+"BO_FREDERICK_MD": {
+"name": "Frederick, Md.",
+"p": [
+-77.407835,
+39.411949
+]
+},
+"BO_FREDERICK_JUNCTION_MD": {
+"name": "Frederick Junction, Md.",
+"p": [
+-77.390679,
+39.372418
+]
+},
+"BO_LIME_KILN_MD": {
+"name": "Lime Kiln, Md.",
+"p": [
+-77.427697,
+39.350288
+]
+},
+"BO_BUCKEYSTOWN_MD": {
+"name": "Buckeystown, Md.",
+"p": [
+-77.448564,
+39.331997
+]
+},
+"BO_ADAMSTOWN_MD": {
+"name": "Adamstown, Md.",
+"p": [
+-77.47489,
+39.311963
+]
+},
+"BO_DOUB_MD": {
+"name": "Doub, Md.",
+"p": [
+-77.486628,
+39.303346
+]
+},
+"BO_KNOXVILLE_MD": {
+"name": "Knoxville, Md.",
+"p": [
+-77.665159,
+39.326339
+]
+},
+"BO_STONEBREAKER_MD": {
+"name": "Stonebreaker, Md.",
+"p": [
+-77.688879,
+39.340687
+]
+},
+"BO_GARRETTS_MILL_MD": {
+"name": "Garrett's Mill, Md.",
+"p": [
+-77.685567,
+39.35235
+]
+},
+"BO_AUGUSTA_MD": {
+"name": "Augusta, Md.",
+"p": [
+-77.675702,
+39.368485
+]
+},
+"BO_BROWNSVILLE_MD": {
+"name": "Brownsville, Md.",
+"p": [
+-77.667053,
+39.382274
+]
+},
+"BO_GAPLAND_MD": {
+"name": "Gapland, Md.",
+"p": [
+-77.66045,
+39.401012
+]
+},
+"BO_BEELERS_SUMMIT_MD": {
+"name": "Beeler's Summit, Md.",
+"p": [
+-77.670321,
+39.413114
+]
+},
+"BO_ROHRERSVILLE_MD": {
+"name": "Rohrersville, Md.",
+"p": [
+-77.677648,
+39.430877
+]
+},
+"BO_EAKLES_MILLS_MD": {
+"name": "Eakle's Mills, Md.",
+"p": [
+-77.686097,
+39.469611
+]
+},
+"BO_KEEDYSVILLE_MD": {
+"name": "Keedysville, Md.",
+"p": [
+-77.69872,
+39.487941
+]
+},
+"BO_SHOWMAN_MD": {
+"name": "Showman, Md.",
+"p": [
+-77.718716,
+39.50889
+]
+},
+"BO_BURTNER_MD": {
+"name": "Burtner, Md.",
+"p": [
+-77.719691,
+39.523082
+]
+},
+"BO_BREATHEDS_MD": {
+"name": "Breatheds, Md.",
+"p": [
+-77.719816,
+39.544326
+]
+},
+"BO_ROXBURY_MD": {
+"name": "Roxbury, Md.",
+"p": [
+-77.718712,
+39.561965
+]
+},
+"BO_BALLS_ROAD_MD": {
+"name": "Balls Road, Md.",
+"p": [
+-77.724141,
+39.587052
+]
+},
+"BO_FIERY_SIDING_MD": {
+"name": "Fiery Siding, Md.",
+"p": [
+-77.724465,
+39.593222
+]
+},
+"BO_FUNKSTOWN_MD": {
+"name": "Funkstown, Md.",
+"p": [
+-77.727671,
+39.611784
+]
+},
+"BO_CORBETT_MD": {
+"name": "Corbett, Md.",
+"p": [
+-77.727128,
+39.622828
+]
+},
+"BO_HAGERSTOWN_MD": {
+"name": "Hagerstown, Md.",
+"p": [
+-77.723502,
+39.639806
+]
+},
+"BO_MILLVILLE_WV": {
+"name": "Millville, W. Va.",
+"p": [
+-77.782038,
+39.294397
+]
+},
+"BO_HALLTOWN_WV": {
+"name": "Halltown, W. Va.",
+"p": [
+-77.794005,
+39.31344
+]
+},
+"BO_CHARLES_TOWN_WV": {
+"name": "Charles Town, W. Va.",
+"p": [
+-77.856155,
+39.292794
+]
+},
+"BO_ALDRIDGE_WV": {
+"name": "Aldridge, W. Va.",
+"p": [
+-77.91507,
+39.300669
+]
+},
+"BO_SUMMIT_POINT_WV": {
+"name": "Summit Point, W. Va.",
+"p": [
+-77.958652,
+39.249956
+]
+},
+"BO_WADESVILLE_VA": {
+"name": "Wadesville, Va.",
+"p": [
+-78.038145,
+39.243109
+]
+},
+"BO_STEPHENSON_VA": {
+"name": "Stephenson, Va.",
+"p": [
+-78.10695,
+39.23723
+]
+},
+"BO_WINCHESTER_VA": {
+"name": "Winchester, Va.",
+"p": [
+-78.161654,
+39.185001
+]
+},
+"BO_KERNSTOWN_VA": {
+"name": "Kernstown, Va.",
+"p": [
+-78.191328,
+39.133151
+]
+},
+"BO_BARTONVILLE_VA": {
+"name": "Bartonville, Va.",
+"p": [
+-78.212198,
+39.112023
+]
+},
+"BO_STEPHENS_CITY_VA": {
+"name": "Stephens City, Va.",
+"p": [
+-78.226538,
+39.089814
+]
+},
+"BO_MIDDLETOWN_VA": {
+"name": "Middletown, Va.",
+"p": [
+-78.279197,
+39.034259
+]
+},
+"BO_CEDAR_CREEK_VA": {
+"name": "Cedar Creek, Va.",
+"p": [
+-78.303186,
+39.023866
+]
+},
+"BO_CAPON_ROAD_VA": {
+"name": "Capon Road, Va.",
+"p": [
+-78.348611,
+39.013344
+]
+},
+"BO_STRASBURG_JUNCTION_VA": {
+"name": "Strasburg Junction, Va.",
+"p": [
+-78.365353,
+39.008578
+]
+},
+"BO_STRASBURG_VA": {
+"name": "Strasburg, Va.",
+"p": [
+-78.374756,
+38.999562
+]
+},
+"BO_ELLERSLIE_MD": {
+"name": "Ellerslie, Md.",
+"p": [
+-78.772657,
+39.722733
+]
+},
+"BO_COOKS_MILLS_MD": {
+"name": "Cook's Mills, Md.",
+"p": [
+-78.737663,
+39.751541
+]
+},
+"BO_HYNDMAN_PA": {
+"name": "Hyndman, Pa.",
+"p": [
+-78.719544,
+39.819467
+]
+},
+"BO_HOBLITZELL_PA": {
+"name": "Hoblitzell, Pa.",
+"p": [
+-78.750268,
+39.835465
+]
+},
+"BO_FAIRHOPE_PA": {
+"name": "Fairhope, Pa.",
+"p": [
+-78.793808,
+39.842135
+]
+},
+"BO_GLENCOE_PA": {
+"name": "Glencoe, Pa.",
+"p": [
+-78.845746,
+39.820473
+]
+},
+"BO_PHILSON_PA": {
+"name": "Philson, Pa.",
+"p": [
+-78.88436,
+39.811871
+]
+},
+"BO_MANCE_PA": {
+"name": "Mance, Pa.",
+"p": [
+-78.940925,
+39.832993
+]
+},
+"BO_SAND_PATCH_PA": {
+"name": "Sand Patch, Pa.",
+"p": [
+-78.973534,
+39.797952
+]
+},
+"BO_KEYSTONE_PA": {
+"name": "Keystone, Pa.",
+"p": [
+-78.984549,
+39.805263
+]
+},
+"BO_MEYERSDALE_PA": {
+"name": "Meyersdale, Pa.",
+"p": [
+-79.02188,
+39.81538
+]
+},
+"BO_SALISBURY_JUNCTION_PA": {
+"name": "Salisbury Junction, Pa.",
+"p": [
+-79.037545,
+39.828761
+]
+},
+"BO_GARRETT_PA": {
+"name": "Garrett, Pa.",
+"p": [
+-79.061471,
+39.863306
+]
+},
+"BO_ATLANTIC_PA": {
+"name": "Atlantic, Pa.",
+"p": [
+-79.100875,
+39.881912
+]
+},
+"BO_ROCKWOOD_PA": {
+"name": "Rockwood, Pa.",
+"p": [
+-79.151712,
+39.914097
+]
+},
+"BO_CASSELMAN_PA": {
+"name": "Casselman, Pa.",
+"p": [
+-79.210284,
+39.884082
+]
+},
+"BO_MARKLETON_PA": {
+"name": "Markleton, Pa.",
+"p": [
+-79.229534,
+39.860841
+]
+},
+"BO_PINKERTON_PA": {
+"name": "Pinkerton, Pa.",
+"p": [
+-79.237794,
+39.8469
+]
+},
+"BO_URSINA_PA": {
+"name": "Ursina, Pa.",
+"p": [
+-79.326918,
+39.814728
+]
+},
+"BO_CONFLUENCE_PA": {
+"name": "Confluence, Pa.",
+"p": [
+-79.358499,
+39.812706
+]
+},
+"BO_BIDWELL_PA": {
+"name": "Bidwell, Pa.",
+"p": [
+-79.422031,
+39.855873
+]
+},
+"BO_OHIO_PYLE_PA": {
+"name": "Ohio Pyle, Pa.",
+"p": [
+-79.493603,
+39.872385
+]
+},
+"BO_KAUFMANN_PA": {
+"name": "Kaufmann, Pa.",
+"p": [
+-79.473935,
+39.903301
+]
+},
+"BO_INDIAN_CREEK_PA": {
+"name": "Indian Creek, Pa.",
+"p": [
+-79.512256,
+39.96832
+]
+},
+"BO_CONNELLSVILLE_PA": {
+"name": "Connellsville, Pa.",
+"p": [
+-79.593211,
+40.020419
+]
+},
+"BO_BROAD_FORD_PA": {
+"name": "Broad Ford, Pa.",
+"p": [
+-79.60827,
+40.04642
+]
+},
+"BO_DAWSON_PA": {
+"name": "Dawson, Pa.",
+"p": [
+-79.654737,
+40.045475
+]
+},
+"BO_LAYTON_PA": {
+"name": "Layton, Pa.",
+"p": [
+-79.723867,
+40.09016
+]
+},
+"BO_BANNING_PA": {
+"name": "Banning, Pa.",
+"p": [
+-79.751755,
+40.120588
+]
+},
+"BO_JACOBS_CREEK_PA": {
+"name": "Jacobs Creek, Pa.",
+"p": [
+-79.742434,
+40.130975
+]
+},
+"BO_SMITHTON_PA": {
+"name": "Smithton, Pa.",
+"p": [
+-79.743144,
+40.157644
+]
+},
+"BO_FITZ_HENRY_PA": {
+"name": "Fitz Henry, Pa.",
+"p": [
+-79.760502,
+40.170224
+]
+},
+"BO_WEST_NEWTON_PA": {
+"name": "West Newton, Pa.",
+"p": [
+-79.76772,
+40.209863
+]
+},
+"BO_SUTER_PA": {
+"name": "Suter, Pa.",
+"p": [
+-79.802458,
+40.241095
+]
+},
+"BO_SCOTT_HAVEN_PA": {
+"name": "Scott Haven, Pa.",
+"p": [
+-79.788452,
+40.257954
+]
+},
+"BO_SHANER_PA": {
+"name": "Shaner, Pa.",
+"p": [
+-79.775442,
+40.283707
+]
+},
+"BO_COULTER_PA": {
+"name": "Coulter, Pa.",
+"p": [
+-79.805296,
+40.300078
+]
+},
+"BO_VERSAILLES_PA": {
+"name": "Versailles, Pa.",
+"p": [
+-79.839932,
+40.322729
+]
+},
+"BO_MCKEESPORT_PA": {
+"name": "McKeesport, Pa.",
+"p": [
+-79.86586,
+40.351869
+]
+},
+"BO_BESSEMER_PA": {
+"name": "Bessemer, Pa.",
+"p": [
+-79.855825,
+40.391381
+]
+},
+"NYC_BRADDOCK_PA": {
+"name": "Braddock (P. & L. E.), Pa.",
+"p": [
+-79.871337,
+40.40112
+]
+},
+"BO_BRADDOCK_B_O_STATION_PA": {
+"name": "Braddock (B. & O. Station), Pa.",
+"p": [
+-79.873906,
+40.403163
+]
+},
+"BO_RANKIN_PA": {
+"name": "Rankin, Pa.",
+"p": [
+-79.881379,
+40.410552
+]
+},
+"BO_GLENWOOD_PA": {
+"name": "Glenwood, Pa.",
+"p": [
+-79.935657,
+40.39954
+]
+},
+"BO_HAZELWOOD_PA": {
+"name": "Hazelwood, Pa.",
+"p": [
+-79.944136,
+40.407344
+]
+},
+"NYC_PITTSBURGH_PA": {
+"name": "Pittsburgh (P. & L. E. Station), Pa.",
+"p": [
+-80.002076,
+40.43314
+]
+},
+"BO_PITTSBURGH_B_O_STATION_PA": {
+"name": "Pittsburgh (B. & O. Station), Pa.",
+"p": [
+-79.994438,
+40.434027
+]
+},
+"BO_CHRISTY_PARK_PA": {
+"name": "Christy Park, Pa.",
+"p": [
+-79.849015,
+40.328496
+]
+},
+"BO_RIVERTON_PA": {
+"name": "Riverton, Pa.",
+"p": [
+-79.843943,
+40.354416
+]
+},
+"BO_DEMMLER_PA": {
+"name": "Demmler, Pa.",
+"p": [
+-79.835331,
+40.371887
+]
+},
+"NYC_NEW_CASTLE_PA": {
+"name": "New Castle, Pa.",
+"p": [
+-80.3863,
+40.982184
+]
+},
+"BO_NEW_CASTLE_B_O_PA": {
+"name": "New Castle (B&O), Pa.",
+"p": [
+-80.343304,
+40.997716
+]
+},
+"BO_LOWELLVILLE_OH": {
+"name": "Lowellville, Ohio",
+"p": [
+-80.537951,
+41.038
+]
+},
+"BO_YOUNGSTOWN_OH": {
+"name": "Youngstown, Ohio",
+"p": [
+-80.656664,
+41.099267
+]
+},
+"BO_NEWTON_FALLS_OH": {
+"name": "Newton Falls, Ohio",
+"p": [
+-80.974061,
+41.191035
+]
+},
+"BO_APCO_OH": {
+"name": "Apco, Ohio",
+"p": [
+-81.084751,
+41.166343
+]
+},
+"BO_RAVENNA_OH": {
+"name": "Ravenna, Ohio",
+"p": [
+-81.242236,
+41.149597
+]
+},
+"BO_KENT_OH": {
+"name": "Kent, Ohio",
+"p": [
+-81.36061,
+41.151329
+]
+},
+"BO_CUYAHOGA_FALLS_OH": {
+"name": "Cuyahoga Falls, Ohio",
+"p": [
+-81.480243,
+41.135192
+]
+},
+"PRR_AKRON_OH": {
+"name": "Akron (Union Station), Ohio",
+"p": [
+-81.510891,
+41.082045
+]
+},
+"BO_BARBERTON_OH": {
+"name": "Barberton, Ohio",
+"p": [
+-81.605519,
+41.011088
+]
+},
+"BO_WARWICK_OH": {
+"name": "Warwick, Ohio",
+"p": [
+-81.643138,
+40.922193
+]
+},
+"BO_RITTMAN_OH": {
+"name": "Rittman, Ohio",
+"p": [
+-81.785463,
+40.965913
+]
+},
+"BO_STERLING_OH": {
+"name": "Sterling, Ohio",
+"p": [
+-81.854588,
+40.972218
+]
+},
+"BO_LODI_OH": {
+"name": "Lodi, Ohio",
+"p": [
+-82.021437,
+41.02976
+]
+},
+"BO_GREENWICH_OH": {
+"name": "Greenwich, Ohio",
+"p": [
+-82.517561,
+41.034919
+]
+},
+"BO_WILLARD_OH": {
+"name": "Willard, Ohio",
+"p": [
+-82.722671,
+41.056281
+]
+},
+"BO_TIFFIN_OH": {
+"name": "Tiffin, Ohio",
+"p": [
+-83.177296,
+41.119432
+]
+},
+"BO_FOSTORIA_OH": {
+"name": "Fostoria, Ohio",
+"p": [
+-83.415835,
+41.153211
+]
+},
+"BO_NORTH_BALTIMORE_OH": {
+"name": "North Baltimore, Ohio",
+"p": [
+-83.674193,
+41.181012
+]
+},
+"BO_DESHLER_OH": {
+"name": "Deshler, Ohio",
+"p": [
+-83.905979,
+41.206931
+]
+},
+"BO_HOLGATE_OH": {
+"name": "Holgate, Ohio",
+"p": [
+-84.132088,
+41.249205
+]
+},
+"BO_DEFIANCE_OH": {
+"name": "Defiance, Ohio",
+"p": [
+-84.371529,
+41.278897
+]
+},
+"BO_HICKSVILLE_OH": {
+"name": "Hicksville, Ohio",
+"p": [
+-84.761837,
+41.296829
+]
+},
+"BO_AUBURN_IN": {
+"name": "Auburn, Ind.",
+"p": [
+-85.073266,
+41.351715
+]
+},
+"BO_GARRETT_IN": {
+"name": "Garrett, Ind.",
+"p": [
+-85.134521,
+41.352419
+]
+},
+"BO_ALBION_IN": {
+"name": "Albion, Ind.",
+"p": [
+-85.426665,
+41.39131
+]
+},
+"BO_KIMMELL_IN": {
+"name": "Kimmell, Ind.",
+"p": [
+-85.549468,
+41.39674
+]
+},
+"BO_CROMWELL_IN": {
+"name": "Cromwell, Ind.",
+"p": [
+-85.613782,
+41.406878
+]
+},
+"BO_WAWASEE_IN": {
+"name": "Wawasee, Ind.",
+"p": [
+-85.705544,
+41.417973
+]
+},
+"BO_SYRACUSE_IN": {
+"name": "Syracuse, Ind.",
+"p": [
+-85.749704,
+41.421996
+]
+},
+"BO_NAPPANEE_IN": {
+"name": "Nappanee, Ind.",
+"p": [
+-86.002785,
+41.441001
+]
+},
+"BO_BREMEN_IN": {
+"name": "Bremen, Ind.",
+"p": [
+-86.149447,
+41.451781
+]
+},
+"BO_LA_PAZ_IN": {
+"name": "La Paz, Ind.",
+"p": [
+-86.307906,
+41.460329
+]
+},
+"BO_WALKERTON_IN": {
+"name": "Walkerton, Ind.",
+"p": [
+-86.489245,
+41.47017
+]
+},
+"BO_KINGSBURY_IN": {
+"name": "Kingsbury, Ind.",
+"p": [
+-86.64171,
+41.486253
+]
+},
+"BO_WELLSBORO_IN": {
+"name": "Wellsboro, Ind.",
+"p": [
+-86.767714,
+41.498003
+]
+},
+"BO_GARY_IN": {
+"name": "Gary, Ind.",
+"p": [
+-87.337861,
+41.605574
+]
+},
+"BO_INDIANA_HARBOR_IN": {
+"name": "Indiana Harbor, Ind.",
+"p": [
+-87.441278,
+41.651254
+]
+},
+"BO_SOUTH_CHICAGO_IL": {
+"name": "South Chicago, Ill.",
+"p": [
+-87.546795,
+41.722099
+]
+},
+"BO_CHICAGO_63RD_STREET_IL": {
+"name": "Chicago (63rd Street), Ill.",
+"p": [
+-87.679143,
+41.778443
+]
+},
+"CP_CHICAGO_GRAND_CENTRAL_ILL": {
+"name": "Chicago (Grand Central Station), Ill.",
+"p": [
+-87.633711,
+41.874256
+]
+},
+"BO_MILLVALE_PA": {
+"name": "Millvale, Pa.",
+"p": [
+-79.962886,
+40.482213
+]
+},
+"BO_ETNA_PA": {
+"name": "Etna, Pa.",
+"p": [
+-79.944221,
+40.501732
+]
+},
+"BO_WEST_ETNA_PA": {
+"name": "West Etna, Pa.",
+"p": [
+-79.94782,
+40.509305
+]
+},
+"BO_GLENSHAW_PA": {
+"name": "Glenshaw, Pa.",
+"p": [
+-79.9615,
+40.535092
+]
+},
+"BO_ALLISON_PARK_PA": {
+"name": "Allison Park, Pa.",
+"p": [
+-79.964903,
+40.563693
+]
+},
+"BO_SAMPLE_PA": {
+"name": "Sample, Pa.",
+"p": [
+-79.972921,
+40.578342
+]
+},
+"BO_WILDWOOD_PA": {
+"name": "Wildwood, Pa.",
+"p": [
+-79.9726,
+40.599652
+]
+},
+"BO_GIBSONIA_PA": {
+"name": "Gibsonia, Pa.",
+"p": [
+-79.970965,
+40.636701
+]
+},
+"BO_BAKERSTOWN_PA": {
+"name": "Bakerstown, Pa.",
+"p": [
+-79.971267,
+40.660691
+]
+},
+"BO_VALENCIA_PA": {
+"name": "Valencia, Pa.",
+"p": [
+-79.994797,
+40.67572
+]
+},
+"BO_MARS_PA": {
+"name": "Mars, Pa.",
+"p": [
+-80.011499,
+40.701081
+]
+},
+"BO_CALLERY_PA": {
+"name": "Callery, Pa.",
+"p": [
+-80.035276,
+40.737729
+]
+},
+"BO_EVANS_CITY_PA": {
+"name": "Evans City, Pa.",
+"p": [
+-80.069434,
+40.772251
+]
+},
+"BO_HARMONY_PA": {
+"name": "Harmony, Pa.",
+"p": [
+-80.130145,
+40.800045
+]
+},
+"BO_ZELIENOPLE_PA": {
+"name": "Zelienople, Pa.",
+"p": [
+-80.149336,
+40.790651
+]
+},
+"BO_FOMBELL_PA": {
+"name": "Fombell, Pa.",
+"p": [
+-80.202264,
+40.808904
+]
+},
+"BO_ELLWOOD_CITY_PA": {
+"name": "Ellwood City, Pa.",
+"p": [
+-80.287307,
+40.859378
+]
+},
+"BO_CHEWTON_PA": {
+"name": "Chewton, Pa.",
+"p": [
+-80.345587,
+40.903508
+]
+},
+"BO_AKRON_HOWARD_STREET_OH": {
+"name": "Akron (Howard Street), Ohio",
+"p": [
+-81.516011,
+41.089801
+]
+},
+"NYC_CLEVELAND_UNION_TERMINAL_OHIO": {
+"name": "Cleveland (Union Terminal), Ohio",
+"p": [
+-81.694585,
+41.497408
+]
+},
+"NYC_YOUNGSTOWN_OHIO": {
+"name": "Youngstown (P. & L. E.), Ohio",
+"p": [
+-80.6382,
+41.0938
+]
+},
+"BO_CLEVELAND_93D_STREET_OH": {
+"name": "Cleveland (93d Street), Ohio",
+"p": [
+-81.621999,
+41.467
+]
+},
+"BO_CLEVELAND_ERIE_STATION_OH": {
+"name": "Cleveland (Erie Station), Ohio",
+"p": [
+-81.700999,
+41.4915
+]
+},
+"BO_BOWLING_GREEN_OH": {
+"name": "Bowling Green, Ohio",
+"p": [
+-83.657101,
+41.375659
+]
+},
+"NYC_TOLEDO_OHIO": {
+"name": "Toledo, Ohio",
+"p": [
+-83.540953,
+41.636956
+]
+},
+"NYC_MONROE_MICH": {
+"name": "Monroe, Mich.",
+"p": [
+-83.403731,
+41.916579
+]
+},
+"NYC_DETROIT_MICH": {
+"name": "Detroit (Michigan Central Station), Mich.",
+"p": [
+-83.078153,
+42.327495
+]
+},
+"BO_WILLOCK_PA": {
+"name": "Willock, Pa.",
+"p": [
+-79.967027,
+40.350722
+]
+},
+"BO_BRUCETON_PA": {
+"name": "Bruceton, Pa.",
+"p": [
+-79.979011,
+40.315763
+]
+},
+"BO_COCHRANS_MILL_PA": {
+"name": "Cochran's Mill, Pa.",
+"p": [
+-79.969222,
+40.290684
+]
+},
+"BO_SNOWDEN_PA": {
+"name": "Snowden, Pa.",
+"p": [
+-79.966814,
+40.274743
+]
+},
+"BO_FINLEYVILLE_PA": {
+"name": "Finleyville, Pa.",
+"p": [
+-80.004272,
+40.251268
+]
+},
+"BO_ANDERSON_PA": {
+"name": "Anderson, Pa.",
+"p": [
+-80.039032,
+40.245523
+]
+},
+"BO_THOMAS_PA": {
+"name": "Thomas, Pa.",
+"p": [
+-80.091035,
+40.235674
+]
+},
+"BO_GILKESON_PA": {
+"name": "Gilkeson, Pa.",
+"p": [
+-80.109378,
+40.220761
+]
+},
+"BO_WYLANDVILLE_PA": {
+"name": "Wylandville, Pa.",
+"p": [
+-80.134768,
+40.193192
+]
+},
+"BO_EIGHTY_FOUR_PA": {
+"name": "Eighty Four, Pa.",
+"p": [
+-80.135028,
+40.181003
+]
+},
+"BO_CLOKEY_PA": {
+"name": "Clokey, Pa.",
+"p": [
+-80.146472,
+40.18297
+]
+},
+"BO_ZEDIKER_PA": {
+"name": "Zediker, Pa.",
+"p": [
+-80.175393,
+40.171393
+]
+},
+"BO_WASHINGTON_PA": {
+"name": "Washington, Pa.",
+"p": [
+-80.243142,
+40.167003
+]
+},
+"BO_WEST_WASHINGTON_PA": {
+"name": "West Washington, Pa.",
+"p": [
+-80.261788,
+40.168789
+]
+},
+"BO_DUVALL_PA": {
+"name": "Duvall, Pa.",
+"p": [
+-80.31545,
+40.158276
+]
+},
+"BO_TAYLORSTOWN_PA": {
+"name": "Taylorstown, Pa.",
+"p": [
+-80.370022,
+40.150635
+]
+},
+"BO_CLAYSVILLE_PA": {
+"name": "Claysville, Pa.",
+"p": [
+-80.412168,
+40.116453
+]
+},
+"BO_VIENNA_PA": {
+"name": "Vienna, Pa.",
+"p": [
+-80.460002,
+40.111793
+]
+},
+"BO_WEST_ALEXANDER_PA": {
+"name": "West Alexander, Pa.",
+"p": [
+-80.515871,
+40.104558
+]
+},
+"BO_POINT_MILLS_WV": {
+"name": "Point Mills, W. Va.",
+"p": [
+-80.585977,
+40.080255
+]
+},
+"BO_RONEYS_POINT_WV": {
+"name": "Roneys Point, W. Va.",
+"p": [
+-80.596492,
+40.074901
+]
+},
+"BO_TRIADELPHIA_WV": {
+"name": "Triadelphia, W. Va.",
+"p": [
+-80.628403,
+40.052214
+]
+},
+"BO_ELM_GROVE_WV": {
+"name": "Elm Grove, W. Va.",
+"p": [
+-80.660106,
+40.045556
+]
+},
+"BO_WHEELING_WV": {
+"name": "Wheeling, W. Va.",
+"p": [
+-80.720731,
+40.063197
+]
+},
+"BO_BENWOOD_JUNCTION_WV": {
+"name": "Benwood Junction, W. Va.",
+"p": [
+-80.734324,
+40.003564
+]
+},
+"BO_BELLAIRE_OH": {
+"name": "Bellaire, Ohio",
+"p": [
+-80.744314,
+40.013212
+]
+},
+"BO_NEFFS_OH": {
+"name": "Neffs, Ohio",
+"p": [
+-80.812897,
+40.022764
+]
+},
+"BO_GLENCOE_OH": {
+"name": "Glencoe, Ohio",
+"p": [
+-80.889035,
+40.006508
+]
+},
+"BO_WARNOCK_OH": {
+"name": "Warnock, Ohio",
+"p": [
+-80.9403,
+40.02201
+]
+},
+"BO_LAMIRA_OH": {
+"name": "Lamira, Ohio",
+"p": [
+-80.996181,
+40.026206
+]
+},
+"BO_BELMONT_OH": {
+"name": "Belmont, Ohio",
+"p": [
+-81.043178,
+40.027353
+]
+},
+"BO_BETHESDA_OH": {
+"name": "Bethesda, Ohio",
+"p": [
+-81.075939,
+40.014941
+]
+},
+"BO_SPEIDEL_OH": {
+"name": "Speidel, Ohio",
+"p": [
+-81.117,
+40.003146
+]
+},
+"BO_TACOMA_OH": {
+"name": "Tacoma, Ohio",
+"p": [
+-81.146513,
+39.997516
+]
+},
+"BO_BARNESVILLE_OH": {
+"name": "Barnesville, Ohio",
+"p": [
+-81.173135,
+39.988606
+]
+},
+"BO_ELDON_OH": {
+"name": "Eldon, Ohio",
+"p": [
+-81.271199,
+39.963455
+]
+},
+"BO_QUAKER_CITY_OH": {
+"name": "Quaker City, Ohio",
+"p": [
+-81.301915,
+39.968532
+]
+},
+"BO_SALESVILLE_OH": {
+"name": "Salesville, Ohio",
+"p": [
+-81.33758,
+39.971714
+]
+},
+"BO_GIBSON_OH": {
+"name": "Gibson, Ohio",
+"p": [
+-81.416649,
+39.976963
+]
+},
+"BO_LORE_CITY_OH": {
+"name": "Lore City, Ohio",
+"p": [
+-81.460845,
+39.985364
+]
+},
+"BO_CAMBRIDGE_OH": {
+"name": "Cambridge, Ohio",
+"p": [
+-81.594731,
+40.024138
+]
+},
+"BO_NEW_CONCORD_OH": {
+"name": "New Concord, Ohio",
+"p": [
+-81.735695,
+39.992306
+]
+},
+"BO_NORWICH_OH": {
+"name": "Norwich, Ohio",
+"p": [
+-81.793447,
+39.976429
+]
+},
+"BO_SONORA_OH": {
+"name": "Sonora, Ohio",
+"p": [
+-81.904182,
+39.98311
+]
+},
+"BO_ZANESVILLE_OH": {
+"name": "Zanesville, Ohio",
+"p": [
+-82.009862,
+39.942081
+]
+},
+"BO_DILLON_OH": {
+"name": "Dillon, Ohio",
+"p": [
+-82.060737,
+39.970606
+]
+},
+"BO_PLEASANT_VALLEY_OH": {
+"name": "Pleasant Valley, Ohio",
+"p": [
+-82.127523,
+40.013584
+]
+},
+"BO_TOBOSO_OH": {
+"name": "Toboso, Ohio",
+"p": [
+-82.221313,
+40.051322
+]
+},
+"BO_NEWARK_OH": {
+"name": "Newark, Ohio",
+"p": [
+-82.40033,
+40.055126
+]
+},
+"BO_HEATH_OH": {
+"name": "Heath, Ohio",
+"p": [
+-82.474217,
+40.033629
+]
+},
+"BO_KYLESBURG_OH": {
+"name": "Kylesburg, Ohio",
+"p": [
+-82.51938,
+40.019264
+]
+},
+"BO_OUTVILLE_OH": {
+"name": "Outville, Ohio",
+"p": [
+-82.597974,
+39.994383
+]
+},
+"BO_PATASKALA_OH": {
+"name": "Pataskala, Ohio",
+"p": [
+-82.67897,
+39.996191
+]
+},
+"BO_SUMMIT_OH": {
+"name": "Summit, Ohio",
+"p": [
+-82.755101,
+39.997915
+]
+},
+"BO_BLACK_LICK_OH": {
+"name": "Black Lick, Ohio",
+"p": [
+-82.815453,
+39.995472
+]
+},
+"BO_TAYLOR_OH": {
+"name": "Taylor, Ohio",
+"p": [
+-82.848763,
+39.987682
+]
+},
+"BO_EAST_COLUMBUS_OH": {
+"name": "East Columbus, Ohio",
+"p": [
+-82.916511,
+39.98307
+]
+},
+"NYC_COLUMBUS_UNION_STATION_OHIO": {
+"name": "Columbus, Ohio",
+"p": [
+-83.00058,
+39.970902
+]
+},
+"BO_COLUMBUS_BROAD_STREET_OH": {
+"name": "Columbus (Broad Street), Ohio",
+"p": [
+-83.030582,
+39.956096
+]
+},
+"BO_BRIGGSDALE_OH": {
+"name": "Briggsdale, Ohio",
+"p": [
+-83.061991,
+39.924118
+]
+},
+"BO_GROVE_CITY_OH": {
+"name": "Grove City, Ohio",
+"p": [
+-83.097628,
+39.880676
+]
+},
+"BO_PLEASANT_CORNERS_OH": {
+"name": "Pleasant Corners, Ohio",
+"p": [
+-83.129771,
+39.841554
+]
+},
+"BO_ORIENT_OH": {
+"name": "Orient, Ohio",
+"p": [
+-83.157375,
+39.803906
+]
+},
+"BO_DERBY_OH": {
+"name": "Derby, Ohio",
+"p": [
+-83.207328,
+39.767614
+]
+},
+"BO_ERA_OH": {
+"name": "Era, Ohio",
+"p": [
+-83.245186,
+39.738678
+]
+},
+"BO_MT_STERLING_OH": {
+"name": "Mt. Sterling, Ohio",
+"p": [
+-83.270917,
+39.718638
+]
+},
+"BO_COOKS_OH": {
+"name": "Cooks, Ohio",
+"p": [
+-83.308257,
+39.681657
+]
+},
+"BO_MADISON_MILLS_OH": {
+"name": "Madison Mills, Ohio",
+"p": [
+-83.341953,
+39.651296
+]
+},
+"BO_BLOOMINGBURG_OH": {
+"name": "Bloomingburg, Ohio",
+"p": [
+-83.389762,
+39.604355
+]
+},
+"BO_WASHINGTON_C_H_OH": {
+"name": "Washington C. H., Ohio",
+"p": [
+-83.446274,
+39.53596
+]
+},
+"BO_GLENDON_OH": {
+"name": "Glendon, Ohio",
+"p": [
+-83.555924,
+39.510735
+]
+},
+"BO_SABINA_OH": {
+"name": "Sabina, Ohio",
+"p": [
+-83.637914,
+39.491819
+]
+},
+"BO_REESVILLE_OH": {
+"name": "Reesville, Ohio",
+"p": [
+-83.679766,
+39.482125
+]
+},
+"BO_MELVIN_OH": {
+"name": "Melvin, Ohio",
+"p": [
+-83.720335,
+39.472762
+]
+},
+"BO_WILMINGTON_OH": {
+"name": "Wilmington, Ohio",
+"p": [
+-83.824998,
+39.441987
+]
+},
+"BO_CUBA_OH": {
+"name": "Cuba, Ohio",
+"p": [
+-83.866274,
+39.361577
+]
+},
+"BO_MIDLAND_CITY_OH": {
+"name": "Midland City, Ohio",
+"p": [
+-83.911639,
+39.30369
+]
+},
+"BO_BLANCHESTER_OH": {
+"name": "Blanchester, Ohio",
+"p": [
+-83.985537,
+39.292484
+]
+},
+"BO_LOVELAND_OH": {
+"name": "Loveland, Ohio",
+"p": [
+-84.26329,
+39.265954
+]
+},
+"BO_MADISONVILLE_OH": {
+"name": "Madisonville, Ohio",
+"p": [
+-84.39782,
+39.157221
+]
+},
+"BO_OAKLEY_OH": {
+"name": "Oakley, Ohio",
+"p": [
+-84.425905,
+39.155881
+]
+},
+"NYC_WINTON_PLACE_OHIO": {
+"name": "Winton Place, Ohio",
+"p": [
+-84.513873,
+39.165528
+]
+},
+"NYC_CINCINNATI_UNION_TERMINAL_OHIO": {
+"name": "Cincinnati, Ohio",
+"p": [
+-84.538511,
+39.109604
+]
+},
+"BO_DUNBAR_PA": {
+"name": "Dunbar, Pa.",
+"p": [
+-79.615202,
+39.972323
+]
+},
+"BO_MT_BRADDOCK_PA": {
+"name": "Mt. Braddock, Pa.",
+"p": [
+-79.652565,
+39.941934
+]
+},
+"BO_UNIONTOWN_PA": {
+"name": "Uniontown, Pa.",
+"p": [
+-79.720809,
+39.901235
+]
+},
+"BO_BROWNFIELD_PA": {
+"name": "Brownfield, Pa.",
+"p": [
+-79.718968,
+39.855164
+]
+},
+"BO_OLIPHANT_PA": {
+"name": "Oliphant, Pa.",
+"p": [
+-79.732835,
+39.83788
+]
+},
+"BO_FAIRCHANCE_PA": {
+"name": "Fairchance, Pa.",
+"p": [
+-79.756627,
+39.81692
+]
+},
+"BO_SMITHFIELD_PA": {
+"name": "Smithfield, Pa.",
+"p": [
+-79.808498,
+39.794666
+]
+},
+"BO_OUTCROP_PA": {
+"name": "Outcrop, Pa.",
+"p": [
+-79.823241,
+39.763386
+]
+},
+"BO_GANS_PA": {
+"name": "Gans, Pa.",
+"p": [
+-79.825635,
+39.739216
+]
+},
+"BO_LAKE_LYNN_PA": {
+"name": "Lake Lynn, Pa.",
+"p": [
+-79.862617,
+39.729255
+]
+},
+"BO_NILAN_PA": {
+"name": "Nilan, Pa.",
+"p": [
+-79.888407,
+39.733928
+]
+},
+"BO_POINT_MARION_PA": {
+"name": "Point Marion, Pa.",
+"p": [
+-79.901483,
+39.735679
+]
+},
+"BO_HOARD_WV": {
+"name": "Hoard, W. Va.",
+"p": [
+-79.934004,
+39.702857
+]
+},
+"BO_VAN_VORHIS_WV": {
+"name": "Van Vorhis, W. Va.",
+"p": [
+-79.95926,
+39.683218
+]
+},
+"BO_STAR_CITY_WV": {
+"name": "Star City, W. Va.",
+"p": [
+-79.991587,
+39.656662
+]
+},
+"BO_MORGANTOWN_WV": {
+"name": "Morgantown, W. Va.",
+"p": [
+-79.962938,
+39.626463
+]
+},
+"BO_UFFINGTON_WV": {
+"name": "Uffington, W. Va.",
+"p": [
+-79.982527,
+39.587624
+]
+},
+"BO_ROUND_BOTTOM_WV": {
+"name": "Round Bottom, W. Va.",
+"p": [
+-80.014945,
+39.58529
+]
+},
+"BO_OUTING_WV": {
+"name": "Outing, W. Va.",
+"p": [
+-80.002048,
+39.567299
+]
+},
+"BO_LITTLE_FALLS_WV": {
+"name": "Little Falls, W. Va.",
+"p": [
+-80.003072,
+39.556739
+]
+},
+"BO_BEECHWOOD_WV": {
+"name": "Beechwood, W. Va.",
+"p": [
+-80.051937,
+39.580255
+]
+},
+"BO_OPEKISKA_WV": {
+"name": "Opekiska, W. Va.",
+"p": [
+-80.057889,
+39.555317
+]
+},
+"BO_JORDAN_WV": {
+"name": "Jordan, W. Va.",
+"p": [
+-80.08304,
+39.548492
+]
+},
+"BO_CATAWBA_WV": {
+"name": "Catawba, W. Va.",
+"p": [
+-80.081864,
+39.525084
+]
+},
+"BO_MONTANA_WV": {
+"name": "Montana, W. Va.",
+"p": [
+-80.105568,
+39.529425
+]
+},
+"BO_HOULT_WV": {
+"name": "Hoult, W. Va.",
+"p": [
+-80.129565,
+39.507047
+]
+},
+"BO_FAIRMONT_WV": {
+"name": "Fairmont, W. Va.",
+"p": [
+-80.141714,
+39.482722
+]
+},
+"BO_GRAFTON_WV": {
+"name": "Grafton, W. Va.",
+"p": [
+-80.020221,
+39.340348
+]
+},
+"BO_MOUNDSVILLE_WV": {
+"name": "Moundsville, W. Va.",
+"p": [
+-80.74927,
+39.915981
+]
+},
+"BO_LANG_WV": {
+"name": "Lang, W. Va.",
+"p": [
+-80.803066,
+39.854659
+]
+},
+"BO_CLARINGTON_WV": {
+"name": "Clarington, W. Va.",
+"p": [
+-80.86253,
+39.76689
+]
+},
+"BO_HANNIBAL_WV": {
+"name": "Hannibal, W. Va.",
+"p": [
+-80.860517,
+39.661716
+]
+},
+"BO_NEW_MARTINSVILLE_WV": {
+"name": "New Martinsville, W. Va.",
+"p": [
+-80.861291,
+39.641197
+]
+},
+"BO_PADEN_CITY_WV": {
+"name": "Paden City, W. Va.",
+"p": [
+-80.939359,
+39.605204
+]
+},
+"BO_SISTERSVILLE_WV": {
+"name": "Sistersville, W. Va.",
+"p": [
+-80.99842,
+39.560027
+]
+},
+"BO_FRIENDLY_WV": {
+"name": "Friendly, W. Va.",
+"p": [
+-81.060578,
+39.516198
+]
+},
+"BO_BENS_RUN_WV": {
+"name": "Bens Run, W. Va.",
+"p": [
+-81.108749,
+39.465437
+]
+},
+"BO_ST_MARYS_WV": {
+"name": "St. Mary's, W. Va.",
+"p": [
+-81.206506,
+39.390413
+]
+},
+"BO_WAVERLY_WV": {
+"name": "Waverly, W. Va.",
+"p": [
+-81.379995,
+39.338395
+]
+},
+"BO_WILLIAMSTOWN_WV": {
+"name": "Williamstown, W. Va.",
+"p": [
+-81.451689,
+39.40514
+]
+},
+"BO_VIENNA_WV": {
+"name": "Vienna, W. Va.",
+"p": [
+-81.552273,
+39.333614
+]
+},
+"BO_PARKERSBURG_ANN_STREET_WV": {
+"name": "Parkersburg (Ann Street), W. Va.",
+"p": [
+-81.56588,
+39.26586
+]
+},
+"BO_BLENNERHASSETT_WV": {
+"name": "Blennerhassett, W. Va.",
+"p": [
+-81.611146,
+39.267469
+]
+},
+"BO_WASHINGTON_WV": {
+"name": "Washington, W. Va.",
+"p": [
+-81.674021,
+39.260009
+]
+},
+"BO_TALLMANS_WV": {
+"name": "Tallmans, W. Va.",
+"p": [
+-81.685316,
+39.245099
+]
+},
+"BO_MELDAHLS_WV": {
+"name": "Meldahls, W. Va.",
+"p": [
+-81.688745,
+39.221299
+]
+},
+"BO_NEW_ENGLAND_WV": {
+"name": "New England, W. Va.",
+"p": [
+-81.72623,
+39.205419
+]
+},
+"BO_HARRIS_FERRY_WV": {
+"name": "Harris Ferry, W. Va.",
+"p": [
+-81.750649,
+39.181159
+]
+},
+"BO_LEE_CREEK_WV": {
+"name": "Lee Creek, W. Va.",
+"p": [
+-81.739513,
+39.151433
+]
+},
+"BO_HUMPHREYS_WV": {
+"name": "Humphreys, W. Va.",
+"p": [
+-81.731951,
+39.136367
+]
+},
+"BO_BELLEVILLE_WV": {
+"name": "Belleville, W. Va.",
+"p": [
+-81.732961,
+39.121417
+]
+},
+"BO_POND_CREEK_WV": {
+"name": "Pond Creek, W. Va.",
+"p": [
+-81.740058,
+39.101555
+]
+},
+"BO_LONE_CEDAR_WV": {
+"name": "Lone Cedar, W. Va.",
+"p": [
+-81.757712,
+39.082035
+]
+},
+"BO_NEPTUNE_WV": {
+"name": "Neptune, W. Va.",
+"p": [
+-81.779901,
+39.075069
+]
+},
+"BO_MURRAYVILLE_WV": {
+"name": "Murrayville, W. Va.",
+"p": [
+-81.808892,
+39.07778
+]
+},
+"BO_POLK_WV": {
+"name": "Polk, W. Va.",
+"p": [
+-81.786199,
+39.043833
+]
+},
+"BO_MORGAN_WV": {
+"name": "Morgan, W. Va.",
+"p": [
+-81.761952,
+39.023359
+]
+},
+"BO_PORTLAND_WV": {
+"name": "Portland, W. Va.",
+"p": [
+-81.761345,
+39.001951
+]
+},
+"BO_SHERMAN_WV": {
+"name": "Sherman, W. Va.",
+"p": [
+-81.761909,
+38.99222
+]
+},
+"BO_RAVENSWOOD_WV": {
+"name": "Ravenswood, W. Va.",
+"p": [
+-81.760086,
+38.945196
+]
+},
+"BO_PLEASANT_VIEW_WV": {
+"name": "Pleasant View, W. Va.",
+"p": [
+-81.798189,
+38.929067
+]
+},
+"BO_HILLS_CROSSING_WV": {
+"name": "Hills Crossing, W. Va.",
+"p": [
+-81.824304,
+38.942374
+]
+},
+"BO_WILLOW_GROVE_WV": {
+"name": "Willow Grove, W. Va.",
+"p": [
+-81.833504,
+38.926136
+]
+},
+"BO_ESTAR_WV": {
+"name": "Estar, W. Va.",
+"p": [
+-81.846464,
+38.889792
+]
+},
+"BO_MILLWOOD_WV": {
+"name": "Millwood, W. Va.",
+"p": [
+-81.84416,
+38.882209
+]
+},
+"BO_LETART_WV": {
+"name": "Letart, W. Va.",
+"p": [
+-81.92945,
+38.885681
+]
+},
+"BO_LONGDALE_WV": {
+"name": "Longdale, W. Va.",
+"p": [
+-81.913129,
+38.920226
+]
+},
+"BO_GRAHAM_WV": {
+"name": "Graham, W. Va.",
+"p": [
+-81.925485,
+38.962199
+]
+},
+"BO_NEW_HAVEN_WV": {
+"name": "New Haven, W. Va.",
+"p": [
+-81.973352,
+38.98959
+]
+},
+"BO_HARTFORD_WV": {
+"name": "Hartford, W. Va.",
+"p": [
+-81.99122,
+39.00718
+]
+},
+"BO_MASON_CITY_WV": {
+"name": "Mason City, W. Va.",
+"p": [
+-82.030152,
+39.022665
+]
+},
+"BO_CLIFTON_WV": {
+"name": "Clifton, W. Va.",
+"p": [
+-82.042155,
+39.001381
+]
+},
+"BO_WEST_COLUMBIA_WV": {
+"name": "West Columbia, W. Va.",
+"p": [
+-82.065885,
+38.982091
+]
+},
+"BO_HALLWOOD_WV": {
+"name": "Hallwood, W. Va.",
+"p": [
+-82.076665,
+38.97799
+]
+},
+"BO_LAKIN_WV": {
+"name": "Lakin, W. Va.",
+"p": [
+-82.09118,
+38.957576
+]
+},
+"BO_YORK_WV": {
+"name": "York, W. Va.",
+"p": [
+-82.124987,
+38.90687
+]
+},
+"BO_POINT_PLEASANT_WV": {
+"name": "Point Pleasant, W. Va.",
+"p": [
+-82.134057,
+38.845035
+]
+},
+"BO_HENDERSON_WV": {
+"name": "Henderson, W. Va.",
+"p": [
+-82.137096,
+38.829808
+]
+},
+"BO_GALLIPOLIS_WV": {
+"name": "Gallipolis, W. Va.",
+"p": [
+-82.199889,
+38.791755
+]
+},
+"BO_BEN_LOMOND_WV": {
+"name": "Ben Lomond, W. Va.",
+"p": [
+-82.177843,
+38.707217
+]
+},
+"BO_HOGSETT_WV": {
+"name": "Hogsett, W. Va.",
+"p": [
+-82.176152,
+38.687316
+]
+},
+"BO_APPLE_GROVE_WV": {
+"name": "Apple Grove, W. Va.",
+"p": [
+-82.173587,
+38.656477
+]
+},
+"BO_MERCERS_BOTTOM_WV": {
+"name": "Mercers Bottom, W. Va.",
+"p": [
+-82.172102,
+38.64326
+]
+},
+"BO_ASHTON_WV": {
+"name": "Ashton, W. Va.",
+"p": [
+-82.165151,
+38.619468
+]
+},
+"BO_GLENWOOD_WV": {
+"name": "Glenwood, W. Va.",
+"p": [
+-82.190729,
+38.590207
+]
+},
+"BO_HOMESTEAD_WV": {
+"name": "Homestead, W. Va.",
+"p": [
+-82.258843,
+38.58524
+]
+},
+"BO_CROWN_CITY_WV": {
+"name": "Crown City, W. Va.",
+"p": [
+-82.281757,
+38.572404
+]
+},
+"BO_GREEN_BOTTOM_WV": {
+"name": "Green Bottom, W. Va.",
+"p": [
+-82.286745,
+38.544405
+]
+},
+"BO_MILLERSPORT_WV": {
+"name": "Millersport, W. Va.",
+"p": [
+-82.296455,
+38.528317
+]
+},
+"BO_LESAGE_WV": {
+"name": "Lesage, W. Va.",
+"p": [
+-82.298484,
+38.503197
+]
+},
+"BO_COX_LANDING_WV": {
+"name": "Cox Landing, W. Va.",
+"p": [
+-82.308466,
+38.465548
+]
+},
+"BO_GUYANDOTTE_WV": {
+"name": "Guyandotte, W. Va.",
+"p": [
+-82.396857,
+38.423703
+]
+},
+"BO_HUNTINGTON_WV": {
+"name": "Huntington, W. Va.",
+"p": [
+-82.4425,
+38.4235
+]
+},
+"BO_WEST_HUNTINGTON_WV": {
+"name": "West Huntington, W. Va.",
+"p": [
+-82.485087,
+38.413638
+]
+},
+"BO_KENOVA_WV": {
+"name": "Kenova, W. Va.",
+"p": [
+-82.578,
+38.3995
+]
+},
+"BO_BRIDGEPORT_OH": {
+"name": "Bridgeport, Ohio",
+"p": [
+-80.743791,
+40.070854
+]
+},
+"BO_BLAINE_OH": {
+"name": "Blaine, Ohio",
+"p": [
+-80.817787,
+40.072915
+]
+},
+"BO_BARTON_OH": {
+"name": "Barton, Ohio",
+"p": [
+-80.847498,
+40.107455
+]
+},
+"BO_CRESCENT_OH": {
+"name": "Crescent, Ohio",
+"p": [
+-80.865271,
+40.117075
+]
+},
+"BO_MAYNARD_OH": {
+"name": "Maynard, Ohio",
+"p": [
+-80.884532,
+40.124386
+]
+},
+"BO_FAIRPOINT_OH": {
+"name": "Fairpoint, Ohio",
+"p": [
+-80.942993,
+40.122117
+]
+},
+"BO_BANNOCK_OH": {
+"name": "Bannock, Ohio",
+"p": [
+-80.982693,
+40.104931
+]
+},
+"BO_LAFFERTY_OH": {
+"name": "Lafferty, Ohio",
+"p": [
+-81.026342,
+40.112406
+]
+},
+"BO_FLUSHING_OH": {
+"name": "Flushing, Ohio",
+"p": [
+-81.077625,
+40.144802
+]
+},
+"BO_HOLLOWAY_OH": {
+"name": "Holloway, Ohio",
+"p": [
+-81.142462,
+40.164268
+]
+},
+"BO_PIEDMONT_OH": {
+"name": "Piedmont, Ohio",
+"p": [
+-81.20789,
+40.192098
+]
+},
+"BO_FREEPORT_OH": {
+"name": "Freeport, Ohio",
+"p": [
+-81.271526,
+40.207923
+]
+},
+"BO_TIPPECANOE_OH": {
+"name": "Tippecanoe, Ohio",
+"p": [
+-81.289941,
+40.274397
+]
+},
+"BO_STILLWATER_OH": {
+"name": "Stillwater, Ohio",
+"p": [
+-81.304333,
+40.332247
+]
+},
+"BO_NEWPORT_OH": {
+"name": "Newport, Ohio",
+"p": [
+-81.343669,
+40.36179
+]
+},
+"BO_UHRICHSVILLE_OH": {
+"name": "Uhrichsville, Ohio",
+"p": [
+-81.357431,
+40.39566
+]
+},
+"BO_MIDVALE_OH": {
+"name": "Midvale, Ohio",
+"p": [
+-81.37775,
+40.431346
+]
+},
+"BO_NEW_PHILADELPHIA_OH": {
+"name": "New Philadelphia, Ohio",
+"p": [
+-81.450318,
+40.486062
+]
+},
+"BO_DOVER_OH": {
+"name": "Dover, Ohio",
+"p": [
+-81.484339,
+40.51721
+]
+},
+"BO_STRASBURG_OH": {
+"name": "Strasburg, Ohio",
+"p": [
+-81.526407,
+40.599471
+]
+},
+"BO_BEACH_CITY_OH": {
+"name": "Beach City, Ohio",
+"p": [
+-81.579906,
+40.659887
+]
+},
+"BO_JUSTUS_OH": {
+"name": "Justus, Ohio",
+"p": [
+-81.580013,
+40.704924
+]
+},
+"BO_MASSILLON_OH": {
+"name": "Massillon, Ohio",
+"p": [
+-81.529699,
+40.795741
+]
+},
+"BO_CRYSTAL_SPRINGS_OH": {
+"name": "Crystal Springs, Ohio",
+"p": [
+-81.534537,
+40.844659
+]
+},
+"BO_CANAL_FULTON_OH": {
+"name": "Canal Fulton, Ohio",
+"p": [
+-81.601587,
+40.890666
+]
+},
+"BO_CLINTON_OH": {
+"name": "Clinton, Ohio",
+"p": [
+-81.633189,
+40.927512
+]
+},
+"BO_OLD_PORTAGE_OH": {
+"name": "Old Portage, Ohio",
+"p": [
+-81.54801,
+41.132955
+]
+},
+"BO_BOTZUM_OH": {
+"name": "Botzum, Ohio",
+"p": [
+-81.576231,
+41.162322
+]
+},
+"BO_IRA_OH": {
+"name": "Ira, Ohio",
+"p": [
+-81.584235,
+41.182803
+]
+},
+"BO_EVERETT_OH": {
+"name": "Everett, Ohio",
+"p": [
+-81.572463,
+41.20525
+]
+},
+"BO_PENINSULA_OH": {
+"name": "Peninsula, Ohio",
+"p": [
+-81.549186,
+41.242713
+]
+},
+"BO_BOSTON_MILL_OH": {
+"name": "Boston Mill, Ohio",
+"p": [
+-81.560361,
+41.262377
+]
+},
+"BO_JAITE_OH": {
+"name": "Jaite, Ohio",
+"p": [
+-81.57285,
+41.289176
+]
+},
+"BO_BRECKSVILLE_OH": {
+"name": "Brecksville, Ohio",
+"p": [
+-81.587962,
+41.318975
+]
+},
+"BO_ALEXANDERS_OH": {
+"name": "Alexanders, Ohio",
+"p": [
+-81.601007,
+41.355155
+]
+},
+"BO_SOUTH_PARK_OH": {
+"name": "South Park, Ohio",
+"p": [
+-81.623614,
+41.382149
+]
+},
+"BO_WILLOW_OH": {
+"name": "Willow, Ohio",
+"p": [
+-81.642867,
+41.41428
+]
+},
+"BO_BROOKLYN_OH": {
+"name": "Brooklyn, Ohio",
+"p": [
+-81.686975,
+41.448522
+]
+},
+"BO_R_S_G_JUNCTION_WV": {
+"name": "R. S. & G. Junction, W. Va.",
+"p": [
+-81.75405,
+38.940791
+]
+},
+"BO_SILVERTON_WV": {
+"name": "Silverton, W. Va.",
+"p": [
+-81.72075,
+38.921861
+]
+},
+"BO_VARNERS_WV": {
+"name": "Varners, W. Va.",
+"p": [
+-81.702411,
+38.90768
+]
+},
+"BO_CROW_SUMMIT_WV": {
+"name": "Crow Summit, W. Va.",
+"p": [
+-81.684492,
+38.905974
+]
+},
+"BO_NEW_ERA_WV": {
+"name": "New Era, W. Va.",
+"p": [
+-81.660382,
+38.907765
+]
+},
+"BO_SANDYVILLE_WV": {
+"name": "Sandyville, W. Va.",
+"p": [
+-81.658573,
+38.901766
+]
+},
+"BO_MURRAY_WV": {
+"name": "Murray, W. Va.",
+"p": [
+-81.636189,
+38.896297
+]
+},
+"BO_MEADOWDALE_WV": {
+"name": "Meadowdale, W. Va.",
+"p": [
+-81.59652,
+38.899309
+]
+},
+"BO_DUNCAN_WV": {
+"name": "Duncan, W. Va.",
+"p": [
+-81.568904,
+38.904172
+]
+},
+"BO_LEROY_WV": {
+"name": "Leroy, W. Va.",
+"p": [
+-81.54434,
+38.90432
+]
+},
+"BO_LIVERPOOL_WV": {
+"name": "Liverpool, W. Va.",
+"p": [
+-81.527789,
+38.895419
+]
+},
+"BO_SANDY_SUMMIT_WV": {
+"name": "Sandy Summit, W. Va.",
+"p": [
+-81.497408,
+38.90151
+]
+},
+"BO_SUN_FLOWER_WV": {
+"name": "Sun Flower, W. Va.",
+"p": [
+-81.478065,
+38.904467
+]
+},
+"BO_SEAMAN_WV": {
+"name": "Seaman, W. Va.",
+"p": [
+-81.458123,
+38.901712
+]
+},
+"BO_DUKES_WV": {
+"name": "Dukes, W. Va.",
+"p": [
+-81.451035,
+38.895804
+]
+},
+"BO_REEDY_WV": {
+"name": "Reedy, W. Va.",
+"p": [
+-81.425259,
+38.898469
+]
+},
+"BO_MOORES_WV": {
+"name": "Moores, W. Va.",
+"p": [
+-81.409183,
+38.883918
+]
+},
+"BO_BILLINGS_WV": {
+"name": "Billings, W. Va.",
+"p": [
+-81.402849,
+38.85519
+]
+},
+"BO_DEPUE_WV": {
+"name": "Depue, W. Va.",
+"p": [
+-81.392877,
+38.827991
+]
+},
+"BO_BARRS_WV": {
+"name": "Barrs, W. Va.",
+"p": [
+-81.382312,
+38.823309
+]
+},
+"BO_NANCY_RUN_WV": {
+"name": "Nancy Run, W. Va.",
+"p": [
+-81.351336,
+38.817232
+]
+},
+"BO_SPENCER_WV": {
+"name": "Spencer, W. Va.",
+"p": [
+-81.3495,
+38.803077
+]
+},
+"BO_CUSHINGS_WV": {
+"name": "Cushings, W. Va.",
+"p": [
+-81.827912,
+38.865098
+]
+},
+"BO_COTTAGEVILLE_WV": {
+"name": "Cottageville, W. Va.",
+"p": [
+-81.826552,
+38.857933
+]
+},
+"BO_ANGERONA_WV": {
+"name": "Angerona, W. Va.",
+"p": [
+-81.796119,
+38.833483
+]
+},
+"BO_EVANS_WV": {
+"name": "Evans, W. Va.",
+"p": [
+-81.773945,
+38.819571
+]
+},
+"BO_WESLEY_CHURCH_WV": {
+"name": "Wesley Church, W. Va.",
+"p": [
+-81.761191,
+38.821252
+]
+},
+"BO_PARCHMENT_WV": {
+"name": "Parchment, W. Va.",
+"p": [
+-81.751945,
+38.818151
+]
+},
+"BO_RIPLEY_WV": {
+"name": "Ripley, W. Va.",
+"p": [
+-81.716762,
+38.8191
+]
+},
+"BO_BUTLER_PA": {
+"name": "Butler, Pa.",
+"p": [
+-79.885984,
+40.858721
+]
+},
+"BO_EAST_BUTLER_PA": {
+"name": "East Butler, Pa.",
+"p": [
+-79.843174,
+40.873831
+]
+},
+"BO_FENELTON_PA": {
+"name": "Fenelton, Pa.",
+"p": [
+-79.719915,
+40.867395
+]
+},
+"BO_CRAIGSVILLE_PA": {
+"name": "Craigsville, Pa.",
+"p": [
+-79.645617,
+40.84955
+]
+},
+"BO_COWAN_PA": {
+"name": "Cowan, Pa.",
+"p": [
+-79.581759,
+40.879547
+]
+},
+"BO_EAST_MOSGROVE_PA": {
+"name": "East Mosgrove, Pa.",
+"p": [
+-79.476903,
+40.870081
+]
+},
+"BO_DAYTON_PA": {
+"name": "Dayton, Pa.",
+"p": [
+-79.246056,
+40.88131
+]
+},
+"BO_HAMILTON_PA": {
+"name": "Hamilton, Pa.",
+"p": [
+-79.080623,
+40.916583
+]
+},
+"BO_VALIER_PA": {
+"name": "Valier, Pa.",
+"p": [
+-79.044633,
+40.910621
+]
+},
+"BO_PUNXSUTAWNEY_PA": {
+"name": "Punxsutawney, Pa.",
+"p": [
+-78.971257,
+40.94608
+]
+},
+"BO_BIG_RUN_PA": {
+"name": "Big Run, Pa.",
+"p": [
+-78.878478,
+40.967558
+]
+},
+"BO_SYKESVILLE_PA": {
+"name": "Sykesville, Pa.",
+"p": [
+-78.819095,
+41.050508
+]
+},
+"BO_STANLEY_PA": {
+"name": "Stanley, Pa.",
+"p": [
+-78.800648,
+41.051229
+]
+},
+"BO_DU_BOIS_PA": {
+"name": "Du Bois, Pa.",
+"p": [
+-78.767747,
+41.126922
+]
+},
+"BO_FALLS_CREEK_PA": {
+"name": "Falls Creek, Pa.",
+"p": [
+-78.79772,
+41.146283
+]
+},
+"BO_LANES_MILLS_PA": {
+"name": "Lanes Mills, Pa.",
+"p": [
+-78.780659,
+41.226013
+]
+},
+"BO_BROCKWAY_PA": {
+"name": "Brockway, Pa.",
+"p": [
+-78.802523,
+41.254953
+]
+},
+"BO_CARMAN_PA": {
+"name": "Carman, Pa.",
+"p": [
+-78.821245,
+41.367747
+]
+},
+"BO_RIDGWAY_PA": {
+"name": "Ridgway, Pa.",
+"p": [
+-78.735437,
+41.424754
+]
+},
+"BO_JOHNSONBURG_PA": {
+"name": "Johnsonburg, Pa.",
+"p": [
+-78.680612,
+41.489028
+]
+},
+"BO_KETNER_PA": {
+"name": "Ketner, Pa.",
+"p": [
+-78.630518,
+41.54398
+]
+},
+"BO_RASSELAS_PA": {
+"name": "Rasselas, Pa.",
+"p": [
+-78.629631,
+41.607021
+]
+},
+"BO_HUTCHINS_PA": {
+"name": "Hutchins, Pa.",
+"p": [
+-78.632347,
+41.665302
+]
+},
+"BO_MT_JEWETT_PA": {
+"name": "Mt. Jewett, Pa.",
+"p": [
+-78.639945,
+41.726847
+]
+},
+"BO_BACKUS_PA": {
+"name": "Backus, Pa.",
+"p": [
+-78.573256,
+41.804018
+]
+},
+"BO_BINGHAM_PA": {
+"name": "Bingham, Pa.",
+"p": [
+-78.614372,
+41.820189
+]
+},
+"BO_BRADFORD_PA": {
+"name": "Bradford, Pa.",
+"p": [
+-78.639928,
+41.960131
+]
+},
+"BO_LIMESTONE_NY": {
+"name": "Limestone, N.Y.",
+"p": [
+-78.631356,
+42.027931
+]
+},
+"BO_EAST_SALAMANCA_NY": {
+"name": "East Salamanca, N.Y.",
+"p": [
+-78.694293,
+42.163279
+]
+},
+"BO_GREAT_VALLEY_NY": {
+"name": "Great Valley, N.Y.",
+"p": [
+-78.643435,
+42.21494
+]
+},
+"BO_ELLICOTTVILLE_NY": {
+"name": "Ellicottville, N.Y.",
+"p": [
+-78.665366,
+42.271499
+]
+},
+"BO_ASHFORD_NY": {
+"name": "Ashford, N.Y.",
+"p": [
+-78.610629,
+42.318399
+]
+},
+"BO_WEST_VALLEY_NY": {
+"name": "West Valley, N.Y.",
+"p": [
+-78.604688,
+42.404179
+]
+},
+"BO_SPRINGVILLE_NY": {
+"name": "Springville, N.Y.",
+"p": [
+-78.678527,
+42.505391
+]
+},
+"BO_EAST_CONCORD_NY": {
+"name": "East Concord, N.Y.",
+"p": [
+-78.644248,
+42.548082
+]
+},
+"BO_GLENWOOD_NY": {
+"name": "Glenwood, N.Y.",
+"p": [
+-78.653267,
+42.611883
+]
+},
+"BO_COLDEN_NY": {
+"name": "Colden, N.Y.",
+"p": [
+-78.681102,
+42.63727
+]
+},
+"BO_WEST_FALLS_NY": {
+"name": "West Falls, N.Y.",
+"p": [
+-78.684369,
+42.7058
+]
+},
+"BO_JEWETTVILLE_NY": {
+"name": "Jewettville, N.Y.",
+"p": [
+-78.680251,
+42.71833
+]
+},
+"BO_LOVELAND_NY": {
+"name": "Loveland, N.Y.",
+"p": [
+-78.691967,
+42.729925
+]
+},
+"BO_ORCHARD_PARK_NY": {
+"name": "Orchard Park, N.Y.",
+"p": [
+-78.74219,
+42.755711
+]
+},
+"BO_LACKAWANNA_NY": {
+"name": "Lackawanna, N.Y.",
+"p": [
+-78.815403,
+42.825703
+]
+},
+"PORT_BUFFALO_LACKAWANNA_DEPOT": {
+"name": "Buffalo (D. L. & W. Station), N.Y.",
+"p": [
+-78.87727,
+42.874319
+]
+},
+"BO_MACHIAS_NY": {
+"name": "Machias, N.Y.",
+"p": [
+-78.478035,
+42.40856
+]
+},
+"BO_ELTON_NY": {
+"name": "Elton, N.Y.",
+"p": [
+-78.430657,
+42.439012
+]
+},
+"BO_FARMERSVILLE_NY": {
+"name": "Farmersville, N.Y.",
+"p": [
+-78.360126,
+42.427786
+]
+},
+"BO_FREEDOM_NY": {
+"name": "Freedom, N.Y.",
+"p": [
+-78.331547,
+42.481698
+]
+},
+"BO_EAGLE_NY": {
+"name": "Eagle, N.Y.",
+"p": [
+-78.290361,
+42.547306
+]
+},
+"BO_BLISS_NY": {
+"name": "Bliss, N.Y.",
+"p": [
+-78.256986,
+42.57994
+]
+},
+"BO_HARDYS_NY": {
+"name": "Hardys, N.Y.",
+"p": [
+-78.178263,
+42.618322
+]
+},
+"BO_GAINESVILLE_NY": {
+"name": "Gainesville, N.Y.",
+"p": [
+-78.131895,
+42.639065
+]
+},
+"BO_SILVER_LAKE_JUNCTION_NY": {
+"name": "Silver Lake Junction, N.Y.",
+"p": [
+-78.093413,
+42.674707
+]
+},
+"BO_ROCK_GLEN_NY": {
+"name": "Rock Glen, N.Y.",
+"p": [
+-78.118653,
+42.687348
+]
+},
+"BO_WARSAW_NY": {
+"name": "Warsaw, N.Y.",
+"p": [
+-78.128806,
+42.747155
+]
+},
+"BO_WYOMING_NY": {
+"name": "Wyoming, N.Y.",
+"p": [
+-78.080155,
+42.818835
+]
+},
+"BO_PEARL_CREEK_NY": {
+"name": "Pearl Creek, N.Y.",
+"p": [
+-78.048496,
+42.847468
+]
+},
+"BO_PAVILION_NY": {
+"name": "Pavilion, N.Y.",
+"p": [
+-78.025511,
+42.878908
+]
+},
+"BO_D_L_W_JUNCTION_NY": {
+"name": "D. L. & W. Junction, N.Y.",
+"p": [
+-78.025539,
+42.930932
+]
+},
+"BO_LEROY_NY": {
+"name": "LeRoy, N.Y.",
+"p": [
+-77.992499,
+42.982184
+]
+},
+"BO_LIME_ROCK_NY": {
+"name": "Lime Rock, N.Y.",
+"p": [
+-77.923173,
+42.981465
+]
+},
+"BO_P_L_JUNCTION_NY": {
+"name": "P. & L. Junction, N.Y.",
+"p": [
+-77.874812,
+42.981578
+]
+},
+"BO_MUMFORD_NY": {
+"name": "Mumford, N.Y.",
+"p": [
+-77.85935,
+42.988473
+]
+},
+"BO_GARBUTT_NY": {
+"name": "Garbutt, N.Y.",
+"p": [
+-77.792956,
+43.012085
+]
+},
+"BO_SCOTTSVILLE_NY": {
+"name": "Scottsville, N.Y.",
+"p": [
+-77.754552,
+43.025213
+]
+},
+"BO_BROOKDALE_NY": {
+"name": "Brookdale, N.Y.",
+"p": [
+-77.717604,
+43.079932
+]
+},
+"BO_LINCOLN_PARK_NY": {
+"name": "Lincoln Park, N.Y.",
+"p": [
+-77.655173,
+43.150581
+]
+},
+"BO_ROCHESTER_MAIN_STREET_NY": {
+"name": "Rochester (Main Street), N.Y.",
+"p": [
+-77.621153,
+43.154059
+]
+},
+"BO_SILVER_SPRINGS_NY": {
+"name": "Silver Springs, N.Y.",
+"p": [
+-78.081071,
+42.659433
+]
+},
+"BO_CHACE_NY": {
+"name": "Chace, N.Y.",
+"p": [
+-78.063006,
+42.666196
+]
+},
+"BO_FAIRVIEW_NY": {
+"name": "Fairview, N.Y.",
+"p": [
+-78.030404,
+42.68485
+]
+},
+"BO_EPWORTH_INN_NY": {
+"name": "Epworth Inn, N.Y.",
+"p": [
+-78.023376,
+42.698233
+]
+},
+"BO_SILVER_LAKE_NY": {
+"name": "Silver Lake, N.Y.",
+"p": [
+-78.02258,
+42.701935
+]
+},
+"BO_WALKERS_NY": {
+"name": "Walkers, N.Y.",
+"p": [
+-78.022097,
+42.708408
+]
+},
+"BO_PERRY_NY": {
+"name": "Perry, N.Y.",
+"p": [
+-78.005358,
+42.717493
+]
+},
+"BO_RIKER_PA": {
+"name": "Riker, Pa.",
+"p": [
+-78.941339,
+40.947274
+]
+},
+"BO_CLOE_PA": {
+"name": "Cloe, Pa.",
+"p": [
+-78.929322,
+40.943135
+]
+},
+"BO_ROSSITER_PA": {
+"name": "Rossiter, Pa.",
+"p": [
+-78.939952,
+40.916619
+]
+},
+"BO_JUNEAU_PA": {
+"name": "Juneau, Pa.",
+"p": [
+-78.953842,
+40.896864
+]
+},
+"BO_LOCUST_PA": {
+"name": "Locust, Pa.",
+"p": [
+-78.970488,
+40.865004
+]
+},
+"BO_SAVAN_PA": {
+"name": "Savan, Pa.",
+"p": [
+-78.985486,
+40.82241
+]
+},
+"BO_OAK_TREE_PA": {
+"name": "Oak Tree, Pa.",
+"p": [
+-79.045184,
+40.818015
+]
+},
+"BO_MARION_CENTER_PA": {
+"name": "Marion Center, Pa.",
+"p": [
+-79.054692,
+40.778358
+]
+},
+"BO_HOME_PA": {
+"name": "Home, Pa.",
+"p": [
+-79.097681,
+40.743716
+]
+},
+"BO_KIMMEL_PA": {
+"name": "Kimmel, Pa.",
+"p": [
+-79.114194,
+40.720537
+]
+},
+"BO_CHAMBERSVILLE_PA": {
+"name": "Chambersville, Pa.",
+"p": [
+-79.15764,
+40.705965
+]
+},
+"BO_CUMMINGS_PA": {
+"name": "Cummings, Pa.",
+"p": [
+-79.173753,
+40.692548
+]
+},
+"BO_CREEKSIDE_PA": {
+"name": "Creekside, Pa.",
+"p": [
+-79.186889,
+40.682347
+]
+},
+"BO_ERNEST_PA": {
+"name": "Ernest, Pa.",
+"p": [
+-79.163954,
+40.67599
+]
+},
+"BO_INDIANA_PA": {
+"name": "Indiana, Pa.",
+"p": [
+-79.160259,
+40.625311
+]
+},
+"BO_ADDISON_NY": {
+"name": "Addison, N.Y.",
+"p": [
+-77.234047,
+42.107388
+]
+},
+"BO_FREEMAN_NY": {
+"name": "Freeman, N.Y.",
+"p": [
+-77.27501,
+42.060818
+]
+},
+"BO_VAN_VLEET_PA": {
+"name": "Van Vleet, Pa.",
+"p": [
+-77.282577,
+42.041078
+]
+},
+"BO_NICHOLS_PA": {
+"name": "Nichols, Pa.",
+"p": [
+-77.269694,
+42.013622
+]
+},
+"BO_ELKLAND_PA": {
+"name": "Elkland, Pa.",
+"p": [
+-77.306861,
+41.995615
+]
+},
+"BO_OSCEOLA_PA": {
+"name": "Osceola, Pa.",
+"p": [
+-77.33584,
+41.985453
+]
+},
+"BO_KNOXVILLE_PA": {
+"name": "Knoxville, Pa.",
+"p": [
+-77.431169,
+41.958342
+]
+},
+"BO_PHILLIPS_PA": {
+"name": "Phillips, Pa.",
+"p": [
+-77.475967,
+41.942457
+]
+},
+"BO_COWANESQUE_PA": {
+"name": "Cowanesque, Pa.",
+"p": [
+-77.489549,
+41.934931
+]
+},
+"BO_WESTFIELD_PA": {
+"name": "Westfield, Pa.",
+"p": [
+-77.527934,
+41.923949
+]
+},
+"BO_SABINSVILLE_PA": {
+"name": "Sabinsville, Pa.",
+"p": [
+-77.521314,
+41.873158
+]
+},
+"BO_DAVIS_PA": {
+"name": "Davis, Pa.",
+"p": [
+-77.569958,
+41.826319
+]
+},
+"BO_GAINES_PA": {
+"name": "Gaines, Pa.",
+"p": [
+-77.560087,
+41.76247
+]
+},
+"BO_GAINES_JUNCTION_PA": {
+"name": "Gaines Junction, Pa.",
+"p": [
+-77.561805,
+41.752255
+]
+},
+"BO_WATROUS_PA": {
+"name": "Watrous, Pa.",
+"p": [
+-77.564878,
+41.75139
+]
+},
+"BO_GALETON_BRIDGE_STREET_PA": {
+"name": "Galeton (Bridge Street), Pa.",
+"p": [
+-77.632301,
+41.737509
+]
+},
+"BO_GALETON_PA": {
+"name": "Galeton, Pa.",
+"p": [
+-77.642288,
+41.733038
+]
+},
+"BO_VANATTA_OH": {
+"name": "Vanatta, Ohio",
+"p": [
+-82.428197,
+40.127675
+]
+},
+"BO_ST_LOUISVILLE_OH": {
+"name": "St. Louisville, Ohio",
+"p": [
+-82.42018,
+40.17242
+]
+},
+"BO_UTICA_OH": {
+"name": "Utica, Ohio",
+"p": [
+-82.450453,
+40.236552
+]
+},
+"BO_MT_VERNON_OH": {
+"name": "Mt. Vernon, Ohio",
+"p": [
+-82.492867,
+40.39556
+]
+},
+"BO_FREDERICKTOWN_OH": {
+"name": "Fredericktown, Ohio",
+"p": [
+-82.544175,
+40.485708
+]
+},
+"BO_ANKENYTOWN_OH": {
+"name": "Ankenytown, Ohio",
+"p": [
+-82.502944,
+40.533843
+]
+},
+"BO_BUTLER_OH": {
+"name": "Butler, Ohio",
+"p": [
+-82.426008,
+40.593636
+]
+},
+"BO_BELLVILLE_OH": {
+"name": "Bellville, Ohio",
+"p": [
+-82.516132,
+40.624077
+]
+},
+"BO_LEXINGTON_OH": {
+"name": "Lexington, Ohio",
+"p": [
+-82.581555,
+40.684231
+]
+},
+"BO_MANSFIELD_OH": {
+"name": "Mansfield, Ohio",
+"p": [
+-82.514334,
+40.771844
+]
+},
+"BO_SHELBY_OH": {
+"name": "Shelby, Ohio",
+"p": [
+-82.656948,
+40.877976
+]
+},
+"BO_SHELBY_JUNCTION_OH": {
+"name": "Shelby Junction, Ohio",
+"p": [
+-82.657821,
+40.888486
+]
+},
+"BO_PLYMOUTH_OH": {
+"name": "Plymouth, Ohio",
+"p": [
+-82.668871,
+40.998653
+]
+},
+"BO_NEW_HAVEN_OH": {
+"name": "New Haven, Ohio",
+"p": [
+-82.694975,
+41.031129
+]
+},
+"BO_BUHLS_PA": {
+"name": "Buhls, Pa.",
+"p": [
+-80.02605,
+40.802859
+]
+},
+"BO_RIBOLD_PA": {
+"name": "Ribold, Pa.",
+"p": [
+-79.988172,
+40.797442
+]
+},
+"BO_RENFREW_PA": {
+"name": "Renfrew, Pa.",
+"p": [
+-79.96028,
+40.805732
+]
+},
+"BO_MACKIN_PA": {
+"name": "Mackin, Pa.",
+"p": [
+-79.922182,
+40.834859
+]
+},
+"BO_AMCELLE_WV": {
+"name": "Amcelle, W. Va.",
+"p": [
+-78.814324,
+39.60447
+]
+},
+"BO_MCKENZIE_MD": {
+"name": "McKenzie, Md.",
+"p": [
+-78.832658,
+39.56638
+]
+},
+"BO_RAWLINGS_MD": {
+"name": "Rawlings, Md.",
+"p": [
+-78.882589,
+39.530088
+]
+},
+"BO_DAWSON_MD": {
+"name": "Dawson, Md.",
+"p": [
+-78.93398,
+39.4868
+]
+},
+"BO_KEYSER_WV": {
+"name": "Keyser, W. Va.",
+"p": [
+-78.979215,
+39.44427
+]
+},
+"BO_PIEDMONT_WV": {
+"name": "Piedmont, W. Va.",
+"p": [
+-79.052801,
+39.479666
+]
+},
+"BO_BLOOMINGTON_MD": {
+"name": "Bloomington, Md.",
+"p": [
+-79.073865,
+39.482023
+]
+},
+"BO_BOND_MD": {
+"name": "Bond, Md.",
+"p": [
+-79.133066,
+39.504397
+]
+},
+"BO_FRANKVILLE_MD": {
+"name": "Frankville, Md.",
+"p": [
+-79.159209,
+39.499129
+]
+},
+"BO_SWANTON_MD": {
+"name": "Swanton, Md.",
+"p": [
+-79.230612,
+39.455727
+]
+},
+"BO_ALTAMONT_MD": {
+"name": "Altamont, Md.",
+"p": [
+-79.285068,
+39.431354
+]
+},
+"BO_DEER_PARK_MD": {
+"name": "Deer Park, Md.",
+"p": [
+-79.325192,
+39.420826
+]
+},
+"BO_MOUNTAIN_LAKE_PARK_MD": {
+"name": "Mountain Lake Park, Md.",
+"p": [
+-79.375544,
+39.394609
+]
+},
+"BO_OAKLAND_MD": {
+"name": "Oakland, Md.",
+"p": [
+-79.410753,
+39.411131
+]
+},
+"BO_HUTTON_WV": {
+"name": "Hutton, W. Va.",
+"p": [
+-79.483771,
+39.419464
+]
+},
+"BO_CORINTH_WV": {
+"name": "Corinth, W. Va.",
+"p": [
+-79.494189,
+39.423867
+]
+},
+"BO_TERRA_ALTA_WV": {
+"name": "Terra Alta, W. Va.",
+"p": [
+-79.547238,
+39.4451
+]
+},
+"BO_RODEMER_WV": {
+"name": "Rodemer, W. Va.",
+"p": [
+-79.596227,
+39.413624
+]
+},
+"BO_AMBLERSBURG_WV": {
+"name": "Amblersburg, W. Va.",
+"p": [
+-79.634475,
+39.385626
+]
+},
+"BO_M_K_JUNCTION_WV": {
+"name": "M. & K. Junction, W. Va.",
+"p": [
+-79.662622,
+39.350769
+]
+},
+"BO_ROWLESBURG_WV": {
+"name": "Rowlesburg, W. Va.",
+"p": [
+-79.673936,
+39.346875
+]
+},
+"BO_BLASER_WV": {
+"name": "Blaser, W. Va.",
+"p": [
+-79.725511,
+39.390476
+]
+},
+"BO_TUNNELTON_WV": {
+"name": "Tunnelton, W. Va.",
+"p": [
+-79.748231,
+39.391699
+]
+},
+"BO_WEST_END_WV": {
+"name": "West End, W. Va.",
+"p": [
+-79.777393,
+39.388557
+]
+},
+"BO_AUSTEN_WV": {
+"name": "Austen, W. Va.",
+"p": [
+-79.801705,
+39.390602
+]
+},
+"BO_NEWBURG_WV": {
+"name": "Newburg, W. Va.",
+"p": [
+-79.855875,
+39.38758
+]
+},
+"BO_INDEPENDENCE_WV": {
+"name": "Independence, W. Va.",
+"p": [
+-79.875021,
+39.390607
+]
+},
+"BO_HARDMAN_WV": {
+"name": "Hardman, W. Va.",
+"p": [
+-79.89608,
+39.390541
+]
+},
+"BO_THORNTON_WV": {
+"name": "Thornton, W. Va.",
+"p": [
+-79.942683,
+39.34455
+]
+},
+"BO_SIMPSON_WV": {
+"name": "Simpson, W. Va.",
+"p": [
+-80.092953,
+39.267233
+]
+},
+"BO_FLEMINGTON_WV": {
+"name": "Flemington, W. Va.",
+"p": [
+-80.13358,
+39.265539
+]
+},
+"BO_ROSEMONT_WV": {
+"name": "Rosemont, W. Va.",
+"p": [
+-80.168426,
+39.267706
+]
+},
+"BO_BRIDGEPORT_WV": {
+"name": "Bridgeport, W. Va.",
+"p": [
+-80.267534,
+39.288594
+]
+},
+"BO_CLARKSBURG_WV": {
+"name": "Clarksburg, W. Va.",
+"p": [
+-80.348753,
+39.280522
+]
+},
+"BO_WILSONBURG_WV": {
+"name": "Wilsonburg, W. Va.",
+"p": [
+-80.406787,
+39.292136
+]
+},
+"BO_WOLF_SUMMIT_WV": {
+"name": "Wolf Summit, W. Va.",
+"p": [
+-80.460954,
+39.280738
+]
+},
+"BO_BRISTOL_WV": {
+"name": "Bristol, W. Va.",
+"p": [
+-80.526192,
+39.288839
+]
+},
+"BO_SALEM_WV": {
+"name": "Salem, W. Va.",
+"p": [
+-80.560071,
+39.28265
+]
+},
+"BO_LONG_RUN_WV": {
+"name": "Long Run, W. Va.",
+"p": [
+-80.656485,
+39.270927
+]
+},
+"BO_SMITHBURG_WV": {
+"name": "Smithburg, W. Va.",
+"p": [
+-80.736807,
+39.291471
+]
+},
+"BO_WEST_UNION_WV": {
+"name": "West Union, W. Va.",
+"p": [
+-80.777384,
+39.295367
+]
+},
+"BO_CENTRAL_WV": {
+"name": "Central, W. Va.",
+"p": [
+-80.829521,
+39.292978
+]
+},
+"BO_GREENWOOD_WV": {
+"name": "Greenwood, W. Va.",
+"p": [
+-80.89494,
+39.275595
+]
+},
+"BO_TOLL_GATE_WV": {
+"name": "Toll Gate, W. Va.",
+"p": [
+-80.915639,
+39.270317
+]
+},
+"BO_PENNSBORO_WV": {
+"name": "Pennsboro, W. Va.",
+"p": [
+-80.971307,
+39.285323
+]
+},
+"BO_ELLENBORO_WV": {
+"name": "Ellenboro, W. Va.",
+"p": [
+-81.058763,
+39.263858
+]
+},
+"BO_CORNWALLIS_WV": {
+"name": "Cornwallis, W. Va.",
+"p": [
+-81.121462,
+39.224984
+]
+},
+"BO_CAIRO_WV": {
+"name": "Cairo, W. Va.",
+"p": [
+-81.157247,
+39.207706
+]
+},
+"BO_SILVER_RUN_WV": {
+"name": "Silver Run, W. Va.",
+"p": [
+-81.190645,
+39.207897
+]
+},
+"BO_PETROLEUM_WV": {
+"name": "Petroleum, W. Va.",
+"p": [
+-81.270272,
+39.190407
+]
+},
+"BO_EATON_WV": {
+"name": "Eaton, W. Va.",
+"p": [
+-81.315443,
+39.196013
+]
+},
+"BO_WALKER_WV": {
+"name": "Walker, W. Va.",
+"p": [
+-81.385316,
+39.178592
+]
+},
+"BO_KANAWHA_WV": {
+"name": "Kanawha, W. Va.",
+"p": [
+-81.451681,
+39.193481
+]
+},
+"BO_DAVISVILLE_WV": {
+"name": "Davisville, W. Va.",
+"p": [
+-81.500467,
+39.20141
+]
+},
+"BO_PARKERSBURG_6TH_STREET_WV": {
+"name": "Parkersburg (6th Street), W. Va.",
+"p": [
+-81.559127,
+39.266266
+]
+},
+"BO_BUCKHANNON_WV": {
+"name": "Buckhannon, W. Va.",
+"p": [
+-80.231907,
+38.996915
+]
+},
+"BO_SOUTH_BUCKHANNON_WV": {
+"name": "South Buckhannon, W. Va.",
+"p": [
+-80.216166,
+38.9837
+]
+},
+"BO_TENNERTON_WV": {
+"name": "Tennerton, W. Va.",
+"p": [
+-80.226433,
+38.971278
+]
+},
+"BO_HAMPTON_WV": {
+"name": "Hampton, W. Va.",
+"p": [
+-80.240807,
+38.940264
+]
+},
+"BO_SAGO_WV": {
+"name": "Sago, W. Va.",
+"p": [
+-80.228262,
+38.913488
+]
+},
+"BO_TEN_MILE_WV": {
+"name": "Ten Mile, W. Va.",
+"p": [
+-80.18865,
+38.873203
+]
+},
+"BO_IMPERIAL_WV": {
+"name": "Imperial, W. Va.",
+"p": [
+-80.203625,
+38.852714
+]
+},
+"BO_ALTON_WV": {
+"name": "Alton, W. Va.",
+"p": [
+-80.213735,
+38.819006
+]
+},
+"BO_TAYLOR_AND_GOULD_WV": {
+"name": "Taylor and Gould, W. Va.",
+"p": [
+-80.207834,
+38.799756
+]
+},
+"BO_ALEXANDER_WV": {
+"name": "Alexander, W. Va.",
+"p": [
+-80.226072,
+38.781885
+]
+},
+"BO_SELBYVILLE_WV": {
+"name": "Selbyville, W. Va.",
+"p": [
+-80.23725,
+38.750263
+]
+},
+"BO_NEWLON_WV": {
+"name": "Newlon, W. Va.",
+"p": [
+-80.239768,
+38.743131
+]
+},
+"BO_CRADDOCK_WV": {
+"name": "Craddock, W. Va.",
+"p": [
+-80.265706,
+38.718601
+]
+},
+"BO_ARVONDALE_WV": {
+"name": "Arvondale, W. Va.",
+"p": [
+-80.26086,
+38.692939
+]
+},
+"BO_SUNCREST_WV": {
+"name": "Suncrest, W. Va.",
+"p": [
+-80.248955,
+38.687575
+]
+},
+"BO_SILICA_WV": {
+"name": "Silica, W. Va.",
+"p": [
+-80.235716,
+38.68528
+]
+},
+"BO_PICKENS_WV": {
+"name": "Pickens, W. Va.",
+"p": [
+-80.214365,
+38.650377
+]
+},
+"BO_PLEASANT_CREEK_WV": {
+"name": "Pleasant Creek, W. Va.",
+"p": [
+-80.051584,
+39.206588
+]
+},
+"BO_BERRYBURG_JUNCTION_WV": {
+"name": "Berryburg Junction, W. Va.",
+"p": [
+-80.031295,
+39.186205
+]
+},
+"BO_MERIDEN_WV": {
+"name": "Meriden, W. Va.",
+"p": [
+-80.026857,
+39.163872
+]
+},
+"BO_PHILIPPI_WV": {
+"name": "Philippi, W. Va.",
+"p": [
+-80.041089,
+39.152192
+]
+},
+"BO_LILLIAN_WV": {
+"name": "Lillian, W. Va.",
+"p": [
+-80.065515,
+39.114804
+]
+},
+"BO_TYGART_JUNCTION_WV": {
+"name": "Tygart Junction, W. Va.",
+"p": [
+-80.075093,
+39.098208
+]
+},
+"BO_CARROLLTON_WV": {
+"name": "Carrollton, W. Va.",
+"p": [
+-80.086609,
+39.089513
+]
+},
+"BO_CENTURY_JUNCTION_WV": {
+"name": "Century Junction, W. Va.",
+"p": [
+-80.116822,
+39.073479
+]
+},
+"BO_BOULDER_WV": {
+"name": "Boulder, W. Va.",
+"p": [
+-80.102865,
+39.069241
+]
+},
+"BO_MURPHY_WV": {
+"name": "Murphy, W. Va.",
+"p": [
+-80.140391,
+39.057321
+]
+},
+"BO_PECKS_RUN_WV": {
+"name": "Peck's Run, W. Va.",
+"p": [
+-80.17873,
+39.052859
+]
+},
+"BO_FISHING_CAMP_WV": {
+"name": "Fishing Camp, W. Va.",
+"p": [
+-80.182243,
+39.022246
+]
+},
+"BO_POST_MILL_WV": {
+"name": "Post Mill, W. Va.",
+"p": [
+-80.190129,
+39.012663
+]
+},
+"BO_ADRIAN_WV": {
+"name": "Adrian, W. Va.",
+"p": [
+-80.273529,
+38.904359
+]
+},
+"BO_ABBOTT_WV": {
+"name": "Abbott, W. Va.",
+"p": [
+-80.314931,
+38.919206
+]
+},
+"BO_FRENCHTON_WV": {
+"name": "Frenchton, W. Va.",
+"p": [
+-80.35503,
+38.873783
+]
+},
+"BO_CRAWFORD_WV": {
+"name": "Crawford, W. Va.",
+"p": [
+-80.437003,
+38.870737
+]
+},
+"BO_WALKERSVILLE_WV": {
+"name": "Walkersville, W. Va.",
+"p": [
+-80.456622,
+38.868986
+]
+},
+"BO_CHAPMAN_WV": {
+"name": "Chapman, W. Va.",
+"p": [
+-80.547025,
+38.856934
+]
+},
+"BO_ORLANDO_WV": {
+"name": "Orlando, W. Va.",
+"p": [
+-80.594615,
+38.871419
+]
+},
+"BO_ORLANDO_JUNCTION_WV": {
+"name": "Orlando Junction, W. Va.",
+"p": [
+-80.611544,
+38.870714
+]
+},
+"BO_BURNSVILLE_JUNCTION_WV": {
+"name": "Burnsville Junction, W. Va.",
+"p": [
+-80.660567,
+38.861704
+]
+},
+"BO_HYERS_WV": {
+"name": "Hyers, W. Va.",
+"p": [
+-80.701063,
+38.861095
+]
+},
+"BO_GILMER_WV": {
+"name": "Gilmer, W. Va.",
+"p": [
+-80.714347,
+38.878831
+]
+},
+"BO_BOWER_WV": {
+"name": "Bower, W. Va.",
+"p": [
+-80.717797,
+38.859273
+]
+},
+"BO_COPEN_WV": {
+"name": "Copen, W. Va.",
+"p": [
+-80.729224,
+38.837956
+]
+},
+"BO_ARNETTE_WV": {
+"name": "Arnette, W. Va.",
+"p": [
+-80.719313,
+38.807132
+]
+},
+"BO_EXCHANGE_WV": {
+"name": "Exchange, W. Va.",
+"p": [
+-80.74179,
+38.769595
+]
+},
+"BO_CHAPELLE_WV": {
+"name": "Chapelle, W. Va.",
+"p": [
+-80.740931,
+38.746627
+]
+},
+"BO_PEMBROKE_WV": {
+"name": "Pembroke, W. Va.",
+"p": [
+-80.740272,
+38.725687
+]
+},
+"BO_GASSAWAY_WV": {
+"name": "Gassaway, W. Va.",
+"p": [
+-80.776952,
+38.670472
+]
+},
+"BO_SHADY_SIDE_WV": {
+"name": "Shady Side, W. Va.",
+"p": [
+-80.816052,
+38.652915
+]
+},
+"BO_FRAMETOWN_WV": {
+"name": "Frametown, W. Va.",
+"p": [
+-80.862636,
+38.635308
+]
+},
+"BO_GLENDON_WV": {
+"name": "Glendon, W. Va.",
+"p": [
+-80.884239,
+38.592524
+]
+},
+"BO_STRANGE_CREEK_WV": {
+"name": "Strange Creek, W. Va.",
+"p": [
+-80.896567,
+38.567363
+]
+},
+"BO_VILLA_NOVA_WV": {
+"name": "Villa Nova, W. Va.",
+"p": [
+-80.937018,
+38.58201
+]
+},
+"BO_GROVES_WV": {
+"name": "Groves, W. Va.",
+"p": [
+-80.961112,
+38.558056
+]
+},
+"BO_OTTER_WV": {
+"name": "Otter, W. Va.",
+"p": [
+-81.036447,
+38.535275
+]
+},
+"BO_DUNDON_WV": {
+"name": "Dundon, W. Va.",
+"p": [
+-81.072307,
+38.463177
+]
+},
+"BO_CLAY_WV": {
+"name": "Clay, W. Va.",
+"p": [
+-81.088088,
+38.459626
+]
+},
+"BO_HARTLAND_WV": {
+"name": "Hartland, W. Va.",
+"p": [
+-81.111885,
+38.430647
+]
+},
+"BO_ELKHURST_WV": {
+"name": "Elkhurst, W. Va.",
+"p": [
+-81.154028,
+38.449952
+]
+},
+"BO_DORFEE_WV": {
+"name": "Dorfee, W. Va.",
+"p": [
+-81.168877,
+38.450147
+]
+},
+"BO_SHELTON_WV": {
+"name": "Shelton, W. Va.",
+"p": [
+-81.186785,
+38.435259
+]
+},
+"BO_MARNE_WV": {
+"name": "Marne, W. Va.",
+"p": [
+-81.195901,
+38.473649
+]
+},
+"BO_CAMP_WV": {
+"name": "Camp, W. Va.",
+"p": [
+-81.21598,
+38.492324
+]
+},
+"BO_PORTERS_WV": {
+"name": "Porters, W. Va.",
+"p": [
+-81.255708,
+38.48481
+]
+},
+"BO_QUEEN_SHOALS_WV": {
+"name": "Queen Shoals, W. Va.",
+"p": [
+-81.280861,
+38.472637
+]
+},
+"BO_CLENDENNIN_WV": {
+"name": "Clendennin, W. Va.",
+"p": [
+-81.346087,
+38.488989
+]
+},
+"BO_REAMER_WV": {
+"name": "Reamer, W. Va.",
+"p": [
+-81.370395,
+38.476208
+]
+},
+"BO_FALLING_ROCK_WV": {
+"name": "Falling Rock, W. Va.",
+"p": [
+-81.398574,
+38.468654
+]
+},
+"BO_WALGROVE_WV": {
+"name": "Walgrove, W. Va.",
+"p": [
+-81.433277,
+38.463849
+]
+},
+"BO_BLUE_CREEK_WV": {
+"name": "Blue Creek, W. Va.",
+"p": [
+-81.453046,
+38.451247
+]
+},
+"BO_PINCH_WV": {
+"name": "Pinch, W. Va.",
+"p": [
+-81.488844,
+38.422631
+]
+},
+"BO_BARLOW_WV": {
+"name": "Barlow, W. Va.",
+"p": [
+-81.579484,
+38.397863
+]
+},
+"BO_CHARLESTON_B_O_WV": {
+"name": "Charleston (B&O), W. Va.",
+"p": [
+-81.627657,
+38.354233
+]
+},
+"BO_BURNSVILLE_WV": {
+"name": "Burnsville, W. Va.",
+"p": [
+-80.657235,
+38.862792
+]
+},
+"BO_COGER_WV": {
+"name": "Coger, W. Va.",
+"p": [
+-80.640937,
+38.861017
+]
+},
+"BO_ROLLYSON_WV": {
+"name": "Rollyson, W. Va.",
+"p": [
+-80.66526,
+38.813028
+]
+},
+"BO_HEATERS_WV": {
+"name": "Heaters, W. Va.",
+"p": [
+-80.644525,
+38.802921
+]
+},
+"BO_SHAVERSVILLE_WV": {
+"name": "Shaversville, W. Va.",
+"p": [
+-80.640783,
+38.76289
+]
+},
+"BO_FLATWOODS_WV": {
+"name": "Flatwoods, W. Va.",
+"p": [
+-80.649969,
+38.758592
+]
+},
+"BO_MORRISON_WV": {
+"name": "Morrison, W. Va.",
+"p": [
+-80.651335,
+38.729179
+]
+},
+"BO_GILLESPIE_WV": {
+"name": "Gillespie, W. Va.",
+"p": [
+-80.637422,
+38.694619
+]
+},
+"BO_HOLLY_WV": {
+"name": "Holly, W. Va.",
+"p": [
+-80.625732,
+38.668374
+]
+},
+"BO_CENTRALIA_WV": {
+"name": "Centralia, W. Va.",
+"p": [
+-80.580277,
+38.635683
+]
+},
+"BO_CAMP_RUN_WV": {
+"name": "Camp Run, W. Va.",
+"p": [
+-80.565977,
+38.618506
+]
+},
+"BO_PRESTONIA_WV": {
+"name": "Prestonia, W. Va.",
+"p": [
+-80.573126,
+38.599474
+]
+},
+"BO_ERBACON_WV": {
+"name": "Erbacon, W. Va.",
+"p": [
+-80.577588,
+38.54177
+]
+},
+"BO_WAINVILLE_WV": {
+"name": "Wainville, W. Va.",
+"p": [
+-80.58511,
+38.513353
+]
+},
+"BO_ARCOLA_WV": {
+"name": "Arcola, W. Va.",
+"p": [
+-80.564777,
+38.48122
+]
+},
+"BO_HALO_WV": {
+"name": "Halo, W. Va.",
+"p": [
+-80.520506,
+38.463867
+]
+},
+"BO_COWEN_WV": {
+"name": "Cowen, W. Va.",
+"p": [
+-80.553173,
+38.427536
+]
+},
+"BO_CAMDEN_ON_GAULEY_WV": {
+"name": "Camden-on-Gauley, W. Va.",
+"p": [
+-80.586741,
+38.362589
+]
+},
+"BO_ALLINGDALE_WV": {
+"name": "Allingdale, W. Va.",
+"p": [
+-80.606066,
+38.36701
+]
+},
+"BO_WOODBINE_WV": {
+"name": "Woodbine, W. Va.",
+"p": [
+-80.610879,
+38.302476
+]
+},
+"BO_CURTIN_WV": {
+"name": "Curtin, W. Va.",
+"p": [
+-80.639468,
+38.289897
+]
+},
+"BO_HOLCOMB_WV": {
+"name": "Holcomb, W. Va.",
+"p": [
+-80.60111,
+38.255584
+]
+},
+"BO_FENWICK_WV": {
+"name": "Fenwick, W. Va.",
+"p": [
+-80.582823,
+38.227757
+]
+},
+"BO_DAIN_WV": {
+"name": "Dain, W. Va.",
+"p": [
+-80.553873,
+38.220345
+]
+},
+"BO_RICHWOOD_WV": {
+"name": "Richwood, W. Va.",
+"p": [
+-80.5281,
+38.226494
+]
+},
+"BO_BELPRE_OH": {
+"name": "Belpre, Ohio",
+"p": [
+-81.57627,
+39.278555
+]
+},
+"BO_ROCKLAND_OH": {
+"name": "Rockland, Ohio",
+"p": [
+-81.602863,
+39.280605
+]
+},
+"BO_PORTERFIELD_OH": {
+"name": "Porterfield, Ohio",
+"p": [
+-81.658198,
+39.282577
+]
+},
+"BO_LITTLE_HOCKING_OH": {
+"name": "Little Hocking, Ohio",
+"p": [
+-81.697644,
+39.260445
+]
+},
+"BO_TORCH_HILL_OH": {
+"name": "Torch Hill, Ohio",
+"p": [
+-81.747346,
+39.241465
+]
+},
+"BO_COOLVILLE_OH": {
+"name": "Coolville, Ohio",
+"p": [
+-81.78518,
+39.244988
+]
+},
+"BO_FROSTS_OH": {
+"name": "Frost's, Ohio",
+"p": [
+-81.82916,
+39.276367
+]
+},
+"BO_BEEBE_OH": {
+"name": "Beebe, Ohio",
+"p": [
+-81.855914,
+39.312931
+]
+},
+"BO_STEWART_OH": {
+"name": "Stewart, Ohio",
+"p": [
+-81.891638,
+39.307234
+]
+},
+"BO_GUYSVILLE_OH": {
+"name": "Guysville, Ohio",
+"p": [
+-81.921871,
+39.289134
+]
+},
+"BO_CANAANVILLE_OH": {
+"name": "Canaanville, Ohio",
+"p": [
+-81.98751,
+39.317942
+]
+},
+"BO_ATHENS_OH": {
+"name": "Athens, Ohio",
+"p": [
+-82.103471,
+39.326748
+]
+},
+"BO_GROSVENOR_OH": {
+"name": "Grosvenor, Ohio",
+"p": [
+-82.128927,
+39.331976
+]
+},
+"BO_LUHRIG_OH": {
+"name": "Luhrig, Ohio",
+"p": [
+-82.174096,
+39.338604
+]
+},
+"BO_NEW_MARSHFIELD_OH": {
+"name": "New Marshfield, Ohio",
+"p": [
+-82.216503,
+39.326295
+]
+},
+"BO_MINERAL_OH": {
+"name": "Mineral, Ohio",
+"p": [
+-82.260905,
+39.32638
+]
+},
+"BO_INGHAMS_OH": {
+"name": "Inghams, Ohio",
+"p": [
+-82.297344,
+39.313644
+]
+},
+"BO_MOONVILLE_OH": {
+"name": "Moonville, Ohio",
+"p": [
+-82.321688,
+39.307062
+]
+},
+"BO_HOPE_OH": {
+"name": "Hope, Ohio",
+"p": [
+-82.346757,
+39.317903
+]
+},
+"BO_ZALESKI_OH": {
+"name": "Zaleski, Ohio",
+"p": [
+-82.391386,
+39.282007
+]
+},
+"BO_RED_DIAMOND_OH": {
+"name": "Red Diamond, Ohio",
+"p": [
+-82.432297,
+39.253184
+]
+},
+"BO_DUNDAS_OH": {
+"name": "Dundas, Ohio",
+"p": [
+-82.477941,
+39.209709
+]
+},
+"BO_HAMDEN_OH": {
+"name": "Hamden, Ohio",
+"p": [
+-82.524113,
+39.159387
+]
+},
+"BO_RICHLAND_OH": {
+"name": "Richland, Ohio",
+"p": [
+-82.602716,
+39.185752
+]
+},
+"BO_BYERS_OH": {
+"name": "Byers, Ohio",
+"p": [
+-82.633582,
+39.18279
+]
+},
+"BO_WEST_JUNCTION_OH": {
+"name": "West Junction, Ohio",
+"p": [
+-82.772328,
+39.220844
+]
+},
+"BO_VIGO_OH": {
+"name": "Vigo, Ohio",
+"p": [
+-82.798628,
+39.251416
+]
+},
+"BO_SCHOOLEYS_OH": {
+"name": "Schooleys, Ohio",
+"p": [
+-82.875472,
+39.269908
+]
+},
+"BO_CHILLICOTHE_OH": {
+"name": "Chillicothe, Ohio",
+"p": [
+-82.980811,
+39.33968
+]
+},
+"BO_ANDERSON_OH": {
+"name": "Anderson, Ohio",
+"p": [
+-83.09068,
+39.359527
+]
+},
+"BO_MUSSELMAN_OH": {
+"name": "Musselman, Ohio",
+"p": [
+-83.149739,
+39.373593
+]
+},
+"BO_ROXABEL_OH": {
+"name": "Roxabel, Ohio",
+"p": [
+-83.196082,
+39.381253
+]
+},
+"BO_HARPERS_OH": {
+"name": "Harpers, Ohio",
+"p": [
+-83.268676,
+39.36074
+]
+},
+"BO_LYNDON_OH": {
+"name": "Lyndon, Ohio",
+"p": [
+-83.340021,
+39.350324
+]
+},
+"BO_GREENFIELD_OH": {
+"name": "Greenfield, Ohio",
+"p": [
+-83.389705,
+39.346566
+]
+},
+"BO_EAST_MONROE_OH": {
+"name": "East Monroe, Ohio",
+"p": [
+-83.506532,
+39.357103
+]
+},
+"BO_LEESBURG_OH": {
+"name": "Leesburg, Ohio",
+"p": [
+-83.542405,
+39.343988
+]
+},
+"BO_HIGHLAND_OH": {
+"name": "Highland, Ohio",
+"p": [
+-83.599857,
+39.334209
+]
+},
+"BO_NEW_VIENNA_OH": {
+"name": "New Vienna, Ohio",
+"p": [
+-83.698951,
+39.322149
+]
+},
+"BO_FARMERS_OH": {
+"name": "Farmers, Ohio",
+"p": [
+-83.767879,
+39.320438
+]
+},
+"BO_MARTINSVILLE_OH": {
+"name": "Martinsville, Ohio",
+"p": [
+-83.818283,
+39.319727
+]
+},
+"BO_PLEASANT_PLAIN_OH": {
+"name": "Pleasant Plain, Ohio",
+"p": [
+-84.111428,
+39.280079
+]
+},
+"BO_COZADDALE_OH": {
+"name": "Cozaddale, Ohio",
+"p": [
+-84.16155,
+39.270885
+]
+},
+"BO_HILLS_OH": {
+"name": "Hills, Ohio",
+"p": [
+-84.188898,
+39.255137
+]
+},
+"BO_WELLSTON_OH": {
+"name": "Wellston, Ohio",
+"p": [
+-82.53564,
+39.123488
+]
+},
+"BO_ROADS_OH": {
+"name": "Roads, Ohio",
+"p": [
+-82.5427,
+39.081053
+]
+},
+"BO_JACKSON_OH": {
+"name": "Jackson, Ohio",
+"p": [
+-82.632835,
+39.050977
+]
+},
+"BO_KEYSTONE_OH": {
+"name": "Keystone, Ohio",
+"p": [
+-82.605414,
+38.988259
+]
+},
+"BO_CAMBA_OH": {
+"name": "Camba, Ohio",
+"p": [
+-82.604385,
+38.964488
+]
+},
+"BO_BANNER_OH": {
+"name": "Banner, Ohio",
+"p": [
+-82.595369,
+38.940678
+]
+},
+"BO_CLAY_OH": {
+"name": "Clay, Ohio",
+"p": [
+-82.566871,
+38.931209
+]
+},
+"BO_OAK_HILL_OH": {
+"name": "Oak Hill, Ohio",
+"p": [
+-82.571975,
+38.896291
+]
+},
+"BO_BLACK_FORK_JUNCTION_OH": {
+"name": "Black Fork Junction, Ohio",
+"p": [
+-82.600737,
+38.861254
+]
+},
+"BO_ROMAN_OH": {
+"name": "Roman, Ohio",
+"p": [
+-82.626002,
+38.861493
+]
+},
+"BO_FIRE_BRICK_OH": {
+"name": "Fire Brick, Ohio",
+"p": [
+-82.646166,
+38.838996
+]
+},
+"BO_EIFORT_OH": {
+"name": "Eifort, Ohio",
+"p": [
+-82.652215,
+38.832863
+]
+},
+"BO_HALES_CREEK_OH": {
+"name": "Hale's Creek, Ohio",
+"p": [
+-82.674638,
+38.810969
+]
+},
+"BO_BLOOM_JUNCTION_OH": {
+"name": "Bloom Junction, Ohio",
+"p": [
+-82.693384,
+38.805242
+]
+},
+"BO_BLOOM_OH": {
+"name": "Bloom, Ohio",
+"p": [
+-82.700164,
+38.802292
+]
+},
+"BO_SOUTH_WEBSTER_OH": {
+"name": "South Webster, Ohio",
+"p": [
+-82.72614,
+38.815976
+]
+},
+"BO_SCIOTO_FURNACE_OH": {
+"name": "Scioto Furnace, Ohio",
+"p": [
+-82.76526,
+38.802374
+]
+},
+"BO_GEPHARTS_OH": {
+"name": "Gepharts, Ohio",
+"p": [
+-82.792694,
+38.788708
+]
+},
+"BO_SLOCUMS_OH": {
+"name": "Slocums, Ohio",
+"p": [
+-82.834366,
+38.765204
+]
+},
+"BO_SCIOTOVILLE_OH": {
+"name": "Sciotoville, Ohio",
+"p": [
+-82.88367,
+38.764201
+]
+},
+"BO_NEW_BOSTON_OH": {
+"name": "New Boston, Ohio",
+"p": [
+-82.929808,
+38.749629
+]
+},
+"BO_PORTSMOUTH_WALLER_STREET_OH": {
+"name": "Portsmouth (Waller Street), Ohio",
+"p": [
+-82.97636,
+38.737733
+]
+},
+"BO_PORTSMOUTH_MARKET_STREET_OH": {
+"name": "Portsmouth (Market Street), Ohio",
+"p": [
+-82.989978,
+38.739042
+]
+},
+"BO_FAIR_OAKS_OH": {
+"name": "Fair Oaks, Ohio",
+"p": [
+-82.009509,
+39.915533
+]
+},
+"BO_SEALOVER_OH": {
+"name": "Sealover, Ohio",
+"p": [
+-81.942918,
+39.86975
+]
+},
+"BO_PHILO_OH": {
+"name": "Philo, Ohio",
+"p": [
+-81.906235,
+39.863614
+]
+},
+"BO_MERRIAM_OH": {
+"name": "Merriam, Ohio",
+"p": [
+-81.901871,
+39.80081
+]
+},
+"BO_STONE_OH": {
+"name": "Stone, Ohio",
+"p": [
+-81.908472,
+39.780414
+]
+},
+"BO_DURANT_OH": {
+"name": "Durant, Ohio",
+"p": [
+-81.914372,
+39.749808
+]
+},
+"BO_EAGLEPORT_OH": {
+"name": "Eagleport, Ohio",
+"p": [
+-81.913595,
+39.734212
+]
+},
+"BO_OIL_SPRING_OH": {
+"name": "Oil Spring, Ohio",
+"p": [
+-81.891327,
+39.680177
+]
+},
+"BO_MALTA_MCCONNELSVILLE_OH": {
+"name": "Malta (McConnelsville), Ohio",
+"p": [
+-81.858096,
+39.646598
+]
+},
+"BO_HOOKSBURG_OH": {
+"name": "Hooksburg, Ohio",
+"p": [
+-81.785806,
+39.581852
+]
+},
+"BO_STOCKPORT_OH": {
+"name": "Stockport, Ohio",
+"p": [
+-81.790289,
+39.548173
+]
+},
+"BO_ROXBURY_OH": {
+"name": "Roxbury, Ohio",
+"p": [
+-81.748345,
+39.522816
+]
+},
+"BO_SWIFT_OH": {
+"name": "Swift, Ohio",
+"p": [
+-81.716146,
+39.554914
+]
+},
+"BO_BECKETT_OH": {
+"name": "Beckett, Ohio",
+"p": [
+-81.707475,
+39.584871
+]
+},
+"BO_RELIEF_OH": {
+"name": "Relief, Ohio",
+"p": [
+-81.687564,
+39.589581
+]
+},
+"BO_WATERFORD_OH": {
+"name": "Waterford, Ohio",
+"p": [
+-81.639721,
+39.542409
+]
+},
+"BO_EQUITY_OH": {
+"name": "Equity, Ohio",
+"p": [
+-81.574724,
+39.558432
+]
+},
+"BO_LOWELL_OH": {
+"name": "Lowell, Ohio",
+"p": [
+-81.508985,
+39.522736
+]
+},
+"BO_RAINBOW_OH": {
+"name": "Rainbow, Ohio",
+"p": [
+-81.465656,
+39.495134
+]
+},
+"BO_WEST_MARIETTA_OH": {
+"name": "West Marietta, Ohio",
+"p": [
+-81.46298,
+39.409315
+]
+},
+"BO_MARIETTA_OH": {
+"name": "Marietta, Ohio",
+"p": [
+-81.4525,
+39.413
+]
+},
+"BO_MOORES_JUNCTION_OH": {
+"name": "Moore's Junction, Ohio",
+"p": [
+-81.51412,
+39.373854
+]
+},
+"BO_GRAVEL_BANK_OH": {
+"name": "Gravel Bank, Ohio",
+"p": [
+-81.545303,
+39.359833
+]
+},
+"BO_CONSTITUTION_OH": {
+"name": "Constitution, Ohio",
+"p": [
+-81.559048,
+39.340978
+]
+},
+"BO_BRIGGS_OH": {
+"name": "Briggs, Ohio",
+"p": [
+-81.563588,
+39.320553
+]
+},
+"BO_NORTH_VERNON_IN": {
+"name": "North Vernon, Ind.",
+"p": [
+-85.6261,
+39.005552
+]
+},
+"BO_LOVETT_IN": {
+"name": "Lovett, Ind.",
+"p": [
+-85.634393,
+38.905716
+]
+},
+"BO_COMMISKEY_IN": {
+"name": "Commiskey, Ind.",
+"p": [
+-85.644673,
+38.852609
+]
+},
+"BO_PARIS_IN": {
+"name": "Paris, Ind.",
+"p": [
+-85.649958,
+38.821822
+]
+},
+"BO_DEPUTY_IN": {
+"name": "Deputy, Ind.",
+"p": [
+-85.650963,
+38.788096
+]
+},
+"BO_BLOCHER_IN": {
+"name": "Blocher, Ind.",
+"p": [
+-85.65843,
+38.715603
+]
+},
+"BO_LEXINGTON_IN": {
+"name": "Lexington, Ind.",
+"p": [
+-85.620607,
+38.652752
+]
+},
+"BO_NABB_IN": {
+"name": "Nabb, Ind.",
+"p": [
+-85.633414,
+38.604496
+]
+},
+"BO_MARYSVILLE_IN": {
+"name": "Marysville, Ind.",
+"p": [
+-85.643487,
+38.585877
+]
+},
+"BO_OTISCO_IN": {
+"name": "Otisco, Ind.",
+"p": [
+-85.666834,
+38.542357
+]
+},
+"BO_CHARLESTOWN_IN": {
+"name": "Charlestown, Ind.",
+"p": [
+-85.66,
+38.45725
+]
+},
+"BO_WATSON_IN": {
+"name": "Watson, Ind.",
+"p": [
+-85.701873,
+38.360401
+]
+},
+"BO_NEW_ALBANY_IN": {
+"name": "New Albany, Ind.",
+"p": [
+-85.8175,
+38.2855
+]
+},
+"IC_LOUISVILLE_KY": {
+"name": "Louisville, Ky.",
+"p": [
+-85.76182,
+38.258445
+]
+},
+"BO_STORRS_OH": {
+"name": "Storrs, Ohio",
+"p": [
+-84.546551,
+39.101533
+]
+},
+"BO_DELHI_OH": {
+"name": "Delhi, Ohio",
+"p": [
+-84.688305,
+39.106231
+]
+},
+"BO_FERN_BANK_OH": {
+"name": "Fern Bank, Ohio",
+"p": [
+-84.703446,
+39.12372
+]
+},
+"BO_ADDYSTON_OH": {
+"name": "Addyston, Ohio",
+"p": [
+-84.717018,
+39.136604
+]
+},
+"BO_NORTH_BEND_OH": {
+"name": "North Bend, Ohio",
+"p": [
+-84.749241,
+39.149472
+]
+},
+"BO_FINNEY_OH": {
+"name": "Finney, Ohio",
+"p": [
+-84.790175,
+39.118266
+]
+},
+"BO_COLUMBIA_PARK_IN": {
+"name": "Columbia Park, Ind.",
+"p": [
+-84.805365,
+39.115156
+]
+},
+"BO_LAWRENCEBURG_IN": {
+"name": "Lawrenceburg, Ind.",
+"p": [
+-84.851134,
+39.091443
+]
+},
+"BO_AURORA_IN": {
+"name": "Aurora, Ind.",
+"p": [
+-84.903307,
+39.057409
+]
+},
+"BO_COCHRAN_IN": {
+"name": "Cochran, Ind.",
+"p": [
+-84.92913,
+39.051975
+]
+},
+"BO_DILLSBORO_IN": {
+"name": "Dillsboro, Ind.",
+"p": [
+-85.039339,
+39.031341
+]
+},
+"BO_COLD_SPRINGS_IN": {
+"name": "Cold Springs, Ind.",
+"p": [
+-85.073372,
+39.071872
+]
+},
+"BO_MOORES_HILL_IN": {
+"name": "Moore's Hill, Ind.",
+"p": [
+-85.094845,
+39.106796
+]
+},
+"BO_MILAN_IN": {
+"name": "Milan, Ind.",
+"p": [
+-85.133113,
+39.12371
+]
+},
+"BO_PIERCEVILLE_IN": {
+"name": "Pierceville, Ind.",
+"p": [
+-85.179899,
+39.13501
+]
+},
+"BO_DELAWARE_IN": {
+"name": "Delaware, Ind.",
+"p": [
+-85.221221,
+39.138422
+]
+},
+"BO_OSGOOD_IN": {
+"name": "Osgood, Ind.",
+"p": [
+-85.294008,
+39.128236
+]
+},
+"BO_DABNEY_IN": {
+"name": "Dabney, Ind.",
+"p": [
+-85.340216,
+39.09248
+]
+},
+"BO_HOLTON_IN": {
+"name": "Holton, Ind.",
+"p": [
+-85.390233,
+39.073759
+]
+},
+"BO_NEBRASKA_IN": {
+"name": "Nebraska, Ind.",
+"p": [
+-85.462332,
+39.062019
+]
+},
+"BO_BUTLERVILLE_IN": {
+"name": "Butlerville, Ind.",
+"p": [
+-85.514929,
+39.033436
+]
+},
+"BO_OAKDALE_IN": {
+"name": "Oakdale, Ind.",
+"p": [
+-85.563592,
+39.019225
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.20796,
+38.629009
+]
+},
+"BO_HAYDEN_IN": {
+"name": "Hayden, Ind.",
+"p": [
+-85.732545,
+38.978588
+]
+},
+"BO_FLEMING_IN": {
+"name": "Fleming, Ind.",
+"p": [
+-85.786998,
+38.975594
+]
+},
+"BO_SEYMOUR_IN": {
+"name": "Seymour, Ind.",
+"p": [
+-85.886013,
+38.95917
+]
+},
+"BO_BROWNSTOWN_IN": {
+"name": "Brownstown, Ind.",
+"p": [
+-86.056396,
+38.885939
+]
+},
+"BO_VALLONIA_IN": {
+"name": "Vallonia, Ind.",
+"p": [
+-86.095748,
+38.854858
+]
+},
+"BO_MEDORA_IN": {
+"name": "Medora, Ind.",
+"p": [
+-86.167854,
+38.82497
+]
+},
+"BO_SPARKSVILLE_IN": {
+"name": "Sparksville, Ind.",
+"p": [
+-86.227246,
+38.778545
+]
+},
+"BO_FORT_RITNER_IN": {
+"name": "Fort Ritner, Ind.",
+"p": [
+-86.269698,
+38.770505
+]
+},
+"BO_TUNNELTON_IN": {
+"name": "Tunnelton, Ind.",
+"p": [
+-86.345415,
+38.766413
+]
+},
+"BO_RIVERVALE_IN": {
+"name": "Rivervale, Ind.",
+"p": [
+-86.396592,
+38.769133
+]
+},
+"BO_MITCHELL_IN": {
+"name": "Mitchell, Ind.",
+"p": [
+-86.472096,
+38.732045
+]
+},
+"BO_GEORGIA_IN": {
+"name": "Georgia, Ind.",
+"p": [
+-86.568363,
+38.711499
+]
+},
+"BO_HURON_IN": {
+"name": "Huron, Ind.",
+"p": [
+-86.675881,
+38.721316
+]
+},
+"BO_WILLOW_VALLEY_IN": {
+"name": "Willow Valley, Ind.",
+"p": [
+-86.72119,
+38.69101
+]
+},
+"BO_SHOALS_IN": {
+"name": "Shoals, Ind.",
+"p": [
+-86.794019,
+38.666954
+]
+},
+"BO_LOOGOOTEE_IN": {
+"name": "Loogootee, Ind.",
+"p": [
+-86.920316,
+38.675158
+]
+},
+"BO_CANNELBURG_IN": {
+"name": "Cannelburg, Ind.",
+"p": [
+-87.002415,
+38.669645
+]
+},
+"BO_MONTGOMERY_IN": {
+"name": "Montgomery, Ind.",
+"p": [
+-87.048315,
+38.666378
+]
+},
+"BO_WASHINGTON_IN": {
+"name": "Washington, Ind.",
+"p": [
+-87.179867,
+38.655554
+]
+},
+"BO_WHEATLAND_IN": {
+"name": "Wheatland, Ind.",
+"p": [
+-87.309982,
+38.663906
+]
+},
+"BO_FRITCHTON_IN": {
+"name": "Fritchton, Ind.",
+"p": [
+-87.427081,
+38.682372
+]
+},
+"BO_VINCENNES_IN": {
+"name": "Vincennes, Ind.",
+"p": [
+-87.521381,
+38.683094
+]
+},
+"BO_LAWRENCEVILLE_IL": {
+"name": "Lawrenceville, Ill.",
+"p": [
+-87.688904,
+38.715441
+]
+},
+"BO_BRIDGEPORT_IL": {
+"name": "Bridgeport, Ill.",
+"p": [
+-87.761523,
+38.705085
+]
+},
+"BO_SUMNER_IL": {
+"name": "Sumner, Ill.",
+"p": [
+-87.86445,
+38.716491
+]
+},
+"BO_CLAREMONT_IL": {
+"name": "Claremont, Ill.",
+"p": [
+-87.97208,
+38.718793
+]
+},
+"BO_OLNEY_IL": {
+"name": "Olney, Ill.",
+"p": [
+-88.084665,
+38.725601
+]
+},
+"BO_NOBLE_IL": {
+"name": "Noble, Ill.",
+"p": [
+-88.22311,
+38.69687
+]
+},
+"BO_CLAY_CITY_IL": {
+"name": "Clay City, Ill.",
+"p": [
+-88.352964,
+38.690824
+]
+},
+"BO_FLORA_IL": {
+"name": "Flora, Ill.",
+"p": [
+-88.484569,
+38.668492
+]
+},
+"BO_KENNERS_IL": {
+"name": "Kenner's, Ill.",
+"p": [
+-88.563889,
+38.647158
+]
+},
+"BO_XENIA_IL": {
+"name": "Xenia, Ill.",
+"p": [
+-88.633889,
+38.635413
+]
+},
+"BO_GREENDALE_IL": {
+"name": "Greendale, Ill.",
+"p": [
+-88.699969,
+38.62541
+]
+},
+"BO_IUKA_IL": {
+"name": "Iuka, Ill.",
+"p": [
+-88.788603,
+38.615815
+]
+},
+"BO_BANNISTER_IL": {
+"name": "Bannister, Ill.",
+"p": [
+-88.85878,
+38.618868
+]
+},
+"BO_SALEM_IL": {
+"name": "Salem, Ill.",
+"p": [
+-88.945094,
+38.622478
+]
+},
+"BO_ODIN_IL": {
+"name": "Odin, Ill.",
+"p": [
+-89.052831,
+38.616945
+]
+},
+"BO_SANDOVAL_IL": {
+"name": "Sandoval, Ill.",
+"p": [
+-89.120578,
+38.613291
+]
+},
+"BO_SHATTUC_IL": {
+"name": "Shattuc, Ill.",
+"p": [
+-89.195437,
+38.609159
+]
+},
+"BO_HUEY_IL": {
+"name": "Huey, Ill.",
+"p": [
+-89.293393,
+38.603729
+]
+},
+"BO_CARLYLE_IL": {
+"name": "Carlyle, Ill.",
+"p": [
+-89.369751,
+38.608988
+]
+},
+"BO_BECKEMEYER_IL": {
+"name": "Beckemeyer, Ill.",
+"p": [
+-89.436328,
+38.606271
+]
+},
+"BO_BREESE_IL": {
+"name": "Breese, Ill.",
+"p": [
+-89.531651,
+38.606999
+]
+},
+"BO_AVISTON_IL": {
+"name": "Aviston, Ill.",
+"p": [
+-89.610352,
+38.608616
+]
+},
+"BO_TRENTON_IL": {
+"name": "Trenton, Ill.",
+"p": [
+-89.686367,
+38.600648
+]
+},
+"BO_SUMMERFIELD_IL": {
+"name": "Summerfield, Ill.",
+"p": [
+-89.754471,
+38.596108
+]
+},
+"BO_LEBANON_IL": {
+"name": "Lebanon, Ill.",
+"p": [
+-89.809274,
+38.594116
+]
+},
+"BO_OFALLON_IL": {
+"name": "O'Fallon, Ill.",
+"p": [
+-89.915657,
+38.592212
+]
+},
+"BO_FURMAN_IL": {
+"name": "Furman, Ill.",
+"p": [
+-89.975454,
+38.601607
+]
+},
+"BO_CASEYVILLE_IL": {
+"name": "Caseyville, Ill.",
+"p": [
+-90.03119,
+38.640943
+]
+},
+"IC_EAST_ST_LOUIS_RELAY_DEPOT_IL": {
+"name": "East St. Louis, Ill.",
+"p": [
+-90.164282,
+38.627801
+]
+},
+"BO_COFFMAN_WV": {
+"name": "Coffman, W. Va.",
+"p": [
+-80.057483,
+39.380714
+]
+},
+"BO_HAMMOND_WV": {
+"name": "Hammond, W. Va.",
+"p": [
+-80.102235,
+39.406972
+]
+},
+"BO_POWELL_WV": {
+"name": "Powell, W. Va.",
+"p": [
+-80.124309,
+39.404931
+]
+},
+"BO_COLFAX_WV": {
+"name": "Colfax, W. Va.",
+"p": [
+-80.131155,
+39.436114
+]
+},
+"BO_KINGMONT_WV": {
+"name": "Kingmont, W. Va.",
+"p": [
+-80.178672,
+39.448339
+]
+},
+"BO_BARRACKVILLE_WV": {
+"name": "Barrackville, W. Va.",
+"p": [
+-80.165956,
+39.506001
+]
+},
+"BO_FARMINGTON_WV": {
+"name": "Farmington, W. Va.",
+"p": [
+-80.247591,
+39.5131
+]
+},
+"BO_RACHEL_WV": {
+"name": "Rachel, W. Va.",
+"p": [
+-80.302439,
+39.518207
+]
+},
+"BO_MANNINGTON_WV": {
+"name": "Mannington, W. Va.",
+"p": [
+-80.343125,
+39.531407
+]
+},
+"BO_METZ_WV": {
+"name": "Metz, W. Va.",
+"p": [
+-80.369458,
+39.579545
+]
+},
+"BO_GLOVER_GAP_WV": {
+"name": "Glover Gap, W. Va.",
+"p": [
+-80.404566,
+39.608872
+]
+},
+"BO_BURTON_WV": {
+"name": "Burton, W. Va.",
+"p": [
+-80.431639,
+39.664359
+]
+},
+"BO_HUNDRED_WV": {
+"name": "Hundred, W. Va.",
+"p": [
+-80.459241,
+39.6838
+]
+},
+"BO_LITTLETON_WV": {
+"name": "Littleton, W. Va.",
+"p": [
+-80.515637,
+39.696698
+]
+},
+"BO_DENVER_WV": {
+"name": "Denver, W. Va.",
+"p": [
+-80.553692,
+39.75422
+]
+},
+"BO_WOODRUFF_WV": {
+"name": "Woodruff, W. Va.",
+"p": [
+-80.538995,
+39.769403
+]
+},
+"BO_CAMERON_WV": {
+"name": "Cameron, W. Va.",
+"p": [
+-80.562849,
+39.827146
+]
+},
+"BO_LOUDENVILLE_WV": {
+"name": "Loudenville, W. Va.",
+"p": [
+-80.597128,
+39.834346
+]
+},
+"BO_GLEN_EASTON_WV": {
+"name": "Glen Easton, W. Va.",
+"p": [
+-80.641537,
+39.834953
+]
+},
+"BO_ROSEBY_ROCK_WV": {
+"name": "Roseby Rock, W. Va.",
+"p": [
+-80.706373,
+39.840294
+]
+},
+"BO_GRAVE_CREEK_WV": {
+"name": "Grave Creek, W. Va.",
+"p": [
+-80.722444,
+39.870594
+]
+},
+"BO_IVORYDALE_OH": {
+"name": "Ivorydale, Ohio",
+"p": [
+-84.496403,
+39.183537
+]
+},
+"BO_ELMWOOD_PLACE_OH": {
+"name": "Elmwood Place, Ohio",
+"p": [
+-84.486428,
+39.194166
+]
+},
+"BO_HARTWELL_OH": {
+"name": "Hartwell, Ohio",
+"p": [
+-84.465868,
+39.217608
+]
+},
+"BO_WYOMING_OH": {
+"name": "Wyoming, Ohio",
+"p": [
+-84.464285,
+39.233983
+]
+},
+"BO_GLENDALE_OH": {
+"name": "Glendale, Ohio",
+"p": [
+-84.457379,
+39.2767
+]
+},
+"BO_STOCKTON_OH": {
+"name": "Stockton, Ohio",
+"p": [
+-84.496613,
+39.323973
+]
+},
+"BO_LINDENWALD_OH": {
+"name": "Lindenwald, Ohio",
+"p": [
+-84.551381,
+39.373383
+]
+},
+"BO_HAMILTON_OH": {
+"name": "Hamilton, Ohio",
+"p": [
+-84.558962,
+39.39379
+]
+},
+"BO_OVERPECK_OH": {
+"name": "Overpeck, Ohio",
+"p": [
+-84.514521,
+39.449235
+]
+},
+"BO_TRENTON_OH": {
+"name": "Trenton, Ohio",
+"p": [
+-84.457297,
+39.47867
+]
+},
+"BO_MIDDLETOWN_OH": {
+"name": "Middletown, Ohio",
+"p": [
+-84.416625,
+39.521551
+]
+},
+"BO_POAST_TOWN_OH": {
+"name": "Poast Town, Ohio",
+"p": [
+-84.358316,
+39.562513
+]
+},
+"BO_CARLISLE_OH": {
+"name": "Carlisle, Ohio",
+"p": [
+-84.326157,
+39.578463
+]
+},
+"BO_MIAMISBURG_OH": {
+"name": "Miamisburg, Ohio",
+"p": [
+-84.29517,
+39.638674
+]
+},
+"NYC_DAYTON_OHIO": {
+"name": "Dayton, Ohio",
+"p": [
+-84.195064,
+39.754815
+]
+},
+"BO_VANDALIA_OH": {
+"name": "Vandalia, Ohio",
+"p": [
+-84.172063,
+39.874625
+]
+},
+"BO_TIPP_CITY_OH": {
+"name": "Tipp City, Ohio",
+"p": [
+-84.173225,
+39.959173
+]
+},
+"BO_TROY_OH": {
+"name": "Troy, Ohio",
+"p": [
+-84.201578,
+40.029794
+]
+},
+"BO_PIQUA_OH": {
+"name": "Piqua, Ohio",
+"p": [
+-84.224336,
+40.142861
+]
+},
+"BO_KIRKWOOD_OH": {
+"name": "Kirkwood, Ohio",
+"p": [
+-84.197803,
+40.213608
+]
+},
+"BO_SIDNEY_OH": {
+"name": "Sidney, Ohio",
+"p": [
+-84.161382,
+40.283142
+]
+},
+"BO_SWANDERS_OH": {
+"name": "Swanders, Ohio",
+"p": [
+-84.174754,
+40.35769
+]
+},
+"BO_ANNA_OH": {
+"name": "Anna, Ohio",
+"p": [
+-84.178175,
+40.392864
+]
+},
+"BO_BOTKINS_OH": {
+"name": "Botkins, Ohio",
+"p": [
+-84.185017,
+40.463631
+]
+},
+"BO_WAPAKONETA_OH": {
+"name": "Wapakoneta, Ohio",
+"p": [
+-84.192519,
+40.568731
+]
+},
+"BO_CRIDERSVILLE_OH": {
+"name": "Cridersville, Ohio",
+"p": [
+-84.145272,
+40.65191
+]
+},
+"BO_LIMA_OH": {
+"name": "Lima, Ohio",
+"p": [
+-84.101069,
+40.74147
+]
+},
+"BO_CAIRO_OH": {
+"name": "Cairo, Ohio",
+"p": [
+-84.081779,
+40.829413
+]
+},
+"BO_COLUMBUS_GROVE_OH": {
+"name": "Columbus Grove, Ohio",
+"p": [
+-84.059152,
+40.918996
+]
+},
+"BO_OTTAWA_OH": {
+"name": "Ottawa, Ohio",
+"p": [
+-84.047528,
+41.020479
+]
+},
+"BO_LEIPSIC_JUNCTION_OH": {
+"name": "Leipsic Junction, Ohio",
+"p": [
+-83.978503,
+41.105332
+]
+},
+"BO_BELMORE_OH": {
+"name": "Belmore, Ohio",
+"p": [
+-83.940524,
+41.155439
+]
+},
+"BO_CUSTAR_OH": {
+"name": "Custar, Ohio",
+"p": [
+-83.845902,
+41.27987
+]
+},
+"BO_MILTON_OH": {
+"name": "Milton, Ohio",
+"p": [
+-83.833262,
+41.296419
+]
+},
+"BO_WESTON_OH": {
+"name": "Weston, Ohio",
+"p": [
+-83.799241,
+41.341026
+]
+},
+"BO_TONTOGANY_OH": {
+"name": "Tontogany, Ohio",
+"p": [
+-83.743771,
+41.413523
+]
+},
+"BO_HASKINS_OH": {
+"name": "Haskins, Ohio",
+"p": [
+-83.708667,
+41.459334
+]
+},
+"BO_ROACHTON_OH": {
+"name": "Roachton, Ohio",
+"p": [
+-83.664135,
+41.517288
+]
+},
+"BO_PERRYSBURG_OH": {
+"name": "Perrysburg, Ohio",
+"p": [
+-83.631528,
+41.557104
+]
+},
+"BO_RINARD_IL": {
+"name": "Rinard, Ill.",
+"p": [
+-88.464396,
+38.572776
+]
+},
+"BO_CISNE_IL": {
+"name": "Cisne, Ill.",
+"p": [
+-88.437814,
+38.515783
+]
+},
+"BO_GEFF_IL": {
+"name": "Geff, Ill.",
+"p": [
+-88.408533,
+38.444946
+]
+},
+"BO_FAIRFIELD_IL": {
+"name": "Fairfield, Ill.",
+"p": [
+-88.369631,
+38.382087
+]
+},
+"BO_HUBBARD_IL": {
+"name": "Hubbard, Ill.",
+"p": [
+-88.366612,
+38.340519
+]
+},
+"BO_BARN_HILL_IL": {
+"name": "Barn Hill, Ill.",
+"p": [
+-88.365618,
+38.287144
+]
+},
+"BO_MILL_SHOALS_IL": {
+"name": "Mill Shoals, Ill.",
+"p": [
+-88.347407,
+38.250157
+]
+},
+"BO_SPRINGER_IL": {
+"name": "Springer, Ill.",
+"p": [
+-88.351848,
+38.179801
+]
+},
+"BO_ENFIELD_IL": {
+"name": "Enfield, Ill.",
+"p": [
+-88.34641,
+38.099649
+]
+},
+"BO_SACRAMENTO_IL": {
+"name": "Sacramento, Ill.",
+"p": [
+-88.340951,
+38.031521
+]
+},
+"BO_NORRIS_CITY_IL": {
+"name": "Norris City, Ill.",
+"p": [
+-88.329258,
+37.981834
+]
+},
+"BO_ROLAND_IL": {
+"name": "Roland, Ill.",
+"p": [
+-88.300002,
+37.941641
+]
+},
+"BO_OMAHA_IL": {
+"name": "Omaha, Ill.",
+"p": [
+-88.299947,
+37.890798
+]
+},
+"BO_RIDGWAY_IL": {
+"name": "Ridgway, Ill.",
+"p": [
+-88.261789,
+37.798742
+]
+},
+"BO_BARTLEY_IL": {
+"name": "Bartley, Ill.",
+"p": [
+-88.254066,
+37.753992
+]
+},
+"BO_JUNCTION_IL": {
+"name": "Junction, Ill.",
+"p": [
+-88.237074,
+37.724361
+]
+},
+"BO_NEW_SHAWNEETOWN_IL": {
+"name": "New Shawneetown, Ill.",
+"p": [
+-88.169279,
+37.707731
+]
+},
+"BO_SHAWNEETOWN_IL": {
+"name": "Shawneetown, Ill.",
+"p": [
+-88.139607,
+37.694218
+]
+},
+"BO_BEARDSTOWN_IL": {
+"name": "Beardstown, Ill.",
+"p": [
+-90.426454,
+40.017688
+]
+},
+"BO_BLUFF_SPRINGS_IL": {
+"name": "Bluff Springs, Ill.",
+"p": [
+-90.344298,
+39.987626
+]
+},
+"BO_CASS_IL": {
+"name": "Cass, Ill.",
+"p": [
+-90.265294,
+39.967395
+]
+},
+"BO_VIRGINIA_IL": {
+"name": "Virginia, Ill.",
+"p": [
+-90.205028,
+39.951088
+]
+},
+"BO_BURLINGAME_IL": {
+"name": "Burlingame, Ill.",
+"p": [
+-90.158701,
+39.924011
+]
+},
+"BO_PHILADELPHIA_IL": {
+"name": "Philadelphia, Ill.",
+"p": [
+-90.117068,
+39.919125
+]
+},
+"BO_GURNEY_IL": {
+"name": "Gurney, Ill.",
+"p": [
+-90.046114,
+39.898037
+]
+},
+"BO_ASHLAND_IL": {
+"name": "Ashland, Ill.",
+"p": [
+-89.998566,
+39.890864
+]
+},
+"BO_PLEASANT_PLAINS_IL": {
+"name": "Pleasant Plains, Ill.",
+"p": [
+-89.913805,
+39.873248
+]
+},
+"BO_RICHLAND_IL": {
+"name": "Richland, Ill.",
+"p": [
+-89.852204,
+39.842761
+]
+},
+"BO_FARMINGDALE_IL": {
+"name": "Farmingdale, Ill.",
+"p": [
+-89.797075,
+39.822518
+]
+},
+"BO_BRADFORDTON_IL": {
+"name": "Bradfordton, Ill.",
+"p": [
+-89.729897,
+39.822788
+]
+},
+"BO_SPRINGFIELD_IL": {
+"name": "Springfield, Ill.",
+"p": [
+-89.639769,
+39.803799
+]
+},
+"BO_ROCHESTER_IL": {
+"name": "Rochester, Ill.",
+"p": [
+-89.529771,
+39.745248
+]
+},
+"BO_BERRY_IL": {
+"name": "Berry, Ill.",
+"p": [
+-89.464131,
+39.708032
+]
+},
+"BO_BRECKENRIDGE_IL": {
+"name": "Breckenridge, Ill.",
+"p": [
+-89.44018,
+39.69444
+]
+},
+"BO_EDINBURG_IL": {
+"name": "Edinburg, Ill.",
+"p": [
+-89.385522,
+39.651368
+]
+},
+"BO_SHARPSBURG_IL": {
+"name": "Sharpsburg, Ill.",
+"p": [
+-89.346473,
+39.607755
+]
+},
+"BO_TAYLORVILLE_IL": {
+"name": "Taylorville, Ill.",
+"p": [
+-89.285145,
+39.54919
+]
+},
+"BO_VELMA_IL": {
+"name": "Velma, Ill.",
+"p": [
+-89.22627,
+39.5098
+]
+},
+"BO_OWANECO_IL": {
+"name": "Owaneco, Ill.",
+"p": [
+-89.186572,
+39.475432
+]
+},
+"BO_MILLERSVILLE_IL": {
+"name": "Millersville, Ill.",
+"p": [
+-89.15252,
+39.445909
+]
+},
+"BO_PANA_IL": {
+"name": "Pana, Ill.",
+"p": [
+-89.074335,
+39.39013
+]
+},
+"BO_TOWER_HILL_IL": {
+"name": "Tower Hill, Ill.",
+"p": [
+-88.952492,
+39.384974
+]
+},
+"BO_LAKEWOOD_IL": {
+"name": "Lakewood, Ill.",
+"p": [
+-88.897021,
+39.319808
+]
+},
+"BO_COWDEN_IL": {
+"name": "Cowden, Ill.",
+"p": [
+-88.85892,
+39.245585
+]
+},
+"BO_HOLLIDAY_IL": {
+"name": "Holliday, Ill.",
+"p": [
+-88.818707,
+39.211605
+]
+},
+"BO_BEECHER_CITY_IL": {
+"name": "Beecher City, Ill.",
+"p": [
+-88.783362,
+39.183943
+]
+},
+"BO_MOCCASIN_IL": {
+"name": "Moccasin, Ill.",
+"p": [
+-88.757535,
+39.141367
+]
+},
+"BO_ALTAMONT_IL": {
+"name": "Altamont, Ill.",
+"p": [
+-88.751551,
+39.055114
+]
+},
+"BO_GILMORE_IL": {
+"name": "Gilmore, Ill.",
+"p": [
+-88.713412,
+38.982758
+]
+},
+"BO_EDGEWOOD_IL": {
+"name": "Edgewood, Ill.",
+"p": [
+-88.659679,
+38.916165
+]
+},
+"BO_IOLA_IL": {
+"name": "Iola, Ill.",
+"p": [
+-88.622205,
+38.830163
+]
+},
+"BO_RIFFLE_IL": {
+"name": "Riffle, Ill.",
+"p": [
+-88.559046,
+38.802608
+]
+},
+"BO_LOUIS_IL": {
+"name": "Louis, Ill.",
+"p": [
+-88.506168,
+38.765623
+]
+},
+"NYC_INDIANAPOLIS_UNION_STATION_IND": {
+"name": "Indianapolis, Ind.",
+"p": [
+-86.160115,
+39.762126
+]
+},
+"BO_TILDEN_IN": {
+"name": "Tilden, Ind.",
+"p": [
+-86.437866,
+39.821857
+]
+},
+"BO_NORTH_SALEM_IN": {
+"name": "North Salem, Ind.",
+"p": [
+-86.64547,
+39.85561
+]
+},
+"BO_BARNARD_IN": {
+"name": "Barnard, Ind.",
+"p": [
+-86.700826,
+39.853299
+]
+},
+"BO_ROACHDALE_IN": {
+"name": "Roachdale, Ind.",
+"p": [
+-86.80452,
+39.853477
+]
+},
+"BO_RACCOON_IN": {
+"name": "Raccoon, Ind.",
+"p": [
+-86.898197,
+39.854847
+]
+},
+"BO_RUSSELLVILLE_IN": {
+"name": "Russellville, Ind.",
+"p": [
+-86.967427,
+39.85566
+]
+},
+"BO_MILLIGAN_IN": {
+"name": "Milligan, Ind.",
+"p": [
+-87.038295,
+39.846526
+]
+},
+"BO_GUION_IN": {
+"name": "Guion, Ind.",
+"p": [
+-87.112666,
+39.843353
+]
+},
+"BO_MARSHALL_IN": {
+"name": "Marshall, Ind.",
+"p": [
+-87.189448,
+39.847631
+]
+},
+"BO_BLOOMINGDALE_IN": {
+"name": "Bloomingdale, Ind.",
+"p": [
+-87.252674,
+39.833142
+]
+},
+"BO_MONTEZUMA_IN": {
+"name": "Montezuma, Ind.",
+"p": [
+-87.372413,
+39.781879
+]
+},
+"BO_HILLSDALE_IN": {
+"name": "Hillsdale, Ind.",
+"p": [
+-87.386555,
+39.778082
+]
+},
+"BO_DANA_IN": {
+"name": "Dana, Ind.",
+"p": [
+-87.49442,
+39.804052
+]
+},
+"BO_SCOTLAND_IL": {
+"name": "Scotland, Ill.",
+"p": [
+-87.602415,
+39.802057
+]
+},
+"BO_CHRISMAN_IL": {
+"name": "Chrisman, Ill.",
+"p": [
+-87.679293,
+39.800035
+]
+},
+"BO_METCALF_IL": {
+"name": "Metcalf, Ill.",
+"p": [
+-87.809493,
+39.799064
+]
+},
+"BO_HUME_IL": {
+"name": "Hume, Ill.",
+"p": [
+-87.872735,
+39.798996
+]
+},
+"BO_MCCOWN_IL": {
+"name": "McCown, Ill.",
+"p": [
+-87.924317,
+39.798988
+]
+},
+"BO_NEWMAN_IL": {
+"name": "Newman, Ill.",
+"p": [
+-87.986941,
+39.7989
+]
+},
+"BO_MURDOCK_IL": {
+"name": "Murdock, Ill.",
+"p": [
+-88.076769,
+39.798513
+]
+},
+"BO_CAMARGO_IL": {
+"name": "Camargo, Ill.",
+"p": [
+-88.167211,
+39.799047
+]
+},
+"BO_TUSCOLA_IL": {
+"name": "Tuscola, Ill.",
+"p": [
+-88.287005,
+39.798536
+]
+},
+"BO_FICKLIN_IL": {
+"name": "Ficklin, Ill.",
+"p": [
+-88.355057,
+39.79876
+]
+},
+"BO_GARRETT_IL": {
+"name": "Garrett, Ill.",
+"p": [
+-88.427564,
+39.798987
+]
+},
+"BO_ATWOOD_IL": {
+"name": "Atwood, Ill.",
+"p": [
+-88.462049,
+39.799071
+]
+},
+"BO_PIERSON_IL": {
+"name": "Pierson, Ill.",
+"p": [
+-88.530799,
+39.799198
+]
+},
+"BO_HAMMOND_IL": {
+"name": "Hammond, Ill.",
+"p": [
+-88.594376,
+39.799461
+]
+},
+"BO_BURROWSVILLE_IL": {
+"name": "Burrowsville, Ill.",
+"p": [
+-88.631485,
+39.79941
+]
+},
+"BO_LINTNER_IL": {
+"name": "Lintner, Ill.",
+"p": [
+-88.667617,
+39.799543
+]
+},
+"BO_LA_PLACE_IL": {
+"name": "La Place, Ill.",
+"p": [
+-88.717327,
+39.799535
+]
+},
+"BO_CASNER_IL": {
+"name": "Casner, Ill.",
+"p": [
+-88.793058,
+39.80085
+]
+},
+"BO_LONG_CREEK_IL": {
+"name": "Long Creek, Ill.",
+"p": [
+-88.842033,
+39.812575
+]
+},
+"BO_DECATUR_IL": {
+"name": "Decatur, Ill.",
+"p": [
+-88.947292,
+39.847596
+]
+},
+"BO_OXFORD_OH": {
+"name": "Oxford, Ohio",
+"p": [
+-84.748075,
+39.5085
+]
+},
+"BO_COLLEGE_CORNER_IN": {
+"name": "College Corner, Ind.",
+"p": [
+-84.815314,
+39.566642
+]
+},
+"BO_COTTAGE_GROVE_IN": {
+"name": "Cottage Grove, Ind.",
+"p": [
+-84.860676,
+39.596421
+]
+},
+"BO_LIBERTY_IN": {
+"name": "Liberty, Ind.",
+"p": [
+-84.932143,
+39.636565
+]
+},
+"BO_BROWNSVILLE_IN": {
+"name": "Brownsville, Ind.",
+"p": [
+-85.003608,
+39.664992
+]
+},
+"BO_LYONSVILLE_IN": {
+"name": "Lyonsville, Ind.",
+"p": [
+-85.057856,
+39.652224
+]
+},
+"BO_CONNERSVILLE_IN": {
+"name": "Connersville, Ind.",
+"p": [
+-85.133999,
+39.646085
+]
+},
+"BO_GLENWOOD_IN": {
+"name": "Glenwood, Ind.",
+"p": [
+-85.305754,
+39.628615
+]
+},
+"BO_RUSHVILLE_IN": {
+"name": "Rushville, Ind.",
+"p": [
+-85.450169,
+39.610384
+]
+},
+"BO_ARLINGTON_IN": {
+"name": "Arlington, Ind.",
+"p": [
+-85.577358,
+39.643579
+]
+},
+"BO_GWYNNEVILLE_IN": {
+"name": "Gwynneville, Ind.",
+"p": [
+-85.650203,
+39.662947
+]
+},
+"BO_MORRISTOWN_IN": {
+"name": "Morristown, Ind.",
+"p": [
+-85.698975,
+39.675815
+]
+},
+"BO_FOUNTAINTOWN_IN": {
+"name": "Fountaintown, Ind.",
+"p": [
+-85.782196,
+39.696732
+]
+},
+"BO_REEDVILLE_IN": {
+"name": "Reedville, Ind.",
+"p": [
+-85.824511,
+39.707308
+]
+},
+"BO_NEW_PALESTINE_IN": {
+"name": "New Palestine, Ind.",
+"p": [
+-85.891363,
+39.723187
+]
+}
+}
+}

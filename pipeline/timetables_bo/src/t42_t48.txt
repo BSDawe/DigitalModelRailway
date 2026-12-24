@@ -1,0 +1,578 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 42 (Parkersburg - Cincinnati), 43 (Hamden - Portsmouth), 44 (Zanesville - Parkersburg), 45 (Louisville - North Vernon), 47 (Cincinnati - St. Louis; CENTRAL TIME from Lawrenceburg; Table 45 all Central), 48 (Grafton - Wheeling).
+# 35, 33 and 38, 36 between Midland City and Cincinnati are Table 14's trains; Table 42 adds 35 at Pleasant Plain 6.43 and Cozaddale 6.50, 38 at Cozaddale 2.48 and Pleasant Plain 2.53, daily except Sunday (not entered).
+# Headed Motor: 43 and 44 (Tables 42, 43); 55 and 56 of Table 44 (motor train sign). They are not the 43 / 44 of Table 48 (69-43 and 70-44, Grafton - Wheeling, with 69 / 70 of Table 15 to Fairmont) nor the 55 / 56 of Tables 7 and 45.
+# Through at North Vernon: 63, 51, 57 Cincinnati - Louisville; 54, 52, 58 Louisville - Cincinnati; 59 (from 11), 55 (from 2), 50 (to 2) and 56 (to 12) connect. St. Louis - Louisville and Louisville - St. Louis passengers change there. Miles on Table 45 counted from North Vernon; beyond Marietta (Table 44) with the run in and out counted.
+# 62 waits 28 minutes Hayden - North Vernon (10.32 - 11.00). 1 at Vincennes 10.11 from Washington 9.47. The French Lick rows are motor coaches.
+# Signs: conditional stops.
+
+@table b42w Parkersburg - Cincinnati
+@cols 11 75 3 1
+@days daily daily daily daily
+@start 5.50p 3.45p 6.00a 3.15a
+@section A E
+0.0 | Parkersburg (6th Street) | 5.50 3.45 6.00 3.15
+1.3 | Belpre | - - - -
+2.7 | Rockland | - - - -
+5.7 | Porterfield | - - - -
+8.4 | Little Hocking | - - - -
+11.8 | Torch Hill | - - - -
+13.9 | Coolville | - - - -
+18.0 | Frost's | - - - -
+21.3 | Beebe | - - - -
+23.5 | Stewart | - - - -
+25.6 | Guysville | - - - -
+29.8 | Canaanville | - - - -
+37.0 | Athens | 6.36 4.27 6.42 3.59
+38.5 | Grosvenor | - - - -
+41.4 | Luhrig | - - - -
+44.0 | New Marshfield | - - - -
+46.8 | Mineral | - - - -
+48.9 | Inghams | - - - -
+50.4 | Moonville | - - - -
+52.0 | Hope | - - - -
+55.7 | Zaleski | - - - -
+58.9 | Red Diamond | - - - -
+63.3 | Dundas | - - - -
+67.7 | Hamden | 7.15 - 7.16 -
+73.3 | Richland | - - - -
+75.0 | Byers | - - - -
+82.9 | West Junction | - - - -
+85.4 | Vigo | - - - -
+90.0 | Schooleys | - - - -
+97.3 | Chillicothe ar | 7.58 5.32 7.55 5.07
+97.3 | Chillicothe lv | 8.05 5.35 8.00 5.12
+104.0 | Anderson, Ohio | - - - -
+107.5 | Musselman | - - - -
+110.2 | Roxabel | - - - -
+114.6 | Harpers | - - - -
+118.5 | Lyndon | - - - -
+121.2 | Greenfield | 8.52 - 8.30 -
+127.8 | East Monroe | - - - -
+130.0 | Leesburg | - - - -
+133.2 | Highland | - - - -
+138.7 | New Vienna | - - - -
+142.4 | Farmers | - - - -
+145.1 | Martinsville | - - - -
+150.3 | Midland City | - - - -
+154.8 | Blanchester | f9.37 - d9.06 -
+161.4 | Pleasant Plain | - - - -
+164.1 | Cozaddale | - - - -
+165.9 | Hills | - - - -
+170.4 | Loveland | - - - -
+181.8 | Madisonville | - - - -
+183.4 | Oakley | 10.18 7.07 9.44 6.51
+188.6 | Winton Place | 10.27 7.16 9.53 7.01
+193.2 | Cincinnati | 10.40 7.30 10.05 7.15
+
+@table b42e Cincinnati - Parkersburg
+@cols 76 12 2 4
+@days daily daily daily daily
+@start 8.45a 9.05a 6.20p 9.25p
+@section A E
+193.2 | Cincinnati | 8.45 9.05 6.20 9.25
+188.6 | Winton Place | 8.55 9.15 6.29 9.35
+183.4 | Oakley | 9.04 9.27 6.40 9.45
+181.8 | Madisonville | - - - -
+170.4 | Loveland | - 9.48 - -
+165.9 | Hills | - - - -
+164.1 | Cozaddale | - - - -
+161.4 | Pleasant Plain | - - - -
+154.8 | Blanchester | - 10.18 - d10.22
+150.3 | Midland City | - 10.30 - -
+145.1 | Martinsville | - - - -
+142.4 | Farmers | - - - -
+138.7 | New Vienna | - 10.48 - -
+133.2 | Highland | - - - -
+130.0 | Leesburg | - 11.00 - -
+127.8 | East Monroe | - - - -
+121.2 | Greenfield | - 11.18 f7.50 10.55
+118.5 | Lyndon | - - - -
+114.6 | Harpers | - - - -
+110.2 | Roxabel | - - - -
+107.5 | Musselman | - - - -
+104.0 | Anderson, Ohio | - - - -
+97.3 | Chillicothe lv | 10.32 11.48 8.18 11.28
+97.3 | Chillicothe ar | 10.35 11.55 8.25 11.33
+90.0 | Schooleys | - - - -
+85.4 | Vigo | - - - -
+82.9 | West Junction | - - - -
+75.0 | Byers | - - - -
+73.3 | Richland | - - - -
+67.7 | Hamden | - 12.36 f8.59 -
+63.3 | Dundas | - - - -
+58.9 | Red Diamond | - - - -
+55.7 | Zaleski | - - - -
+52.0 | Hope | - - - -
+50.4 | Moonville | - - - -
+48.9 | Inghams | - - - -
+46.8 | Mineral | - - - -
+44.0 | New Marshfield | - - - -
+41.4 | Luhrig | - - - -
+38.5 | Grosvenor | - - - -
+37.0 | Athens | 11.41 1.19 9.32 12.46
+29.8 | Canaanville | - - - -
+25.6 | Guysville | - - - -
+23.5 | Stewart | - - - -
+21.3 | Beebe | - - - -
+18.0 | Frost's | - - - -
+13.9 | Coolville | - - - -
+11.8 | Torch Hill | - - - -
+8.4 | Little Hocking | - - - -
+5.7 | Porterfield | - - - -
+2.7 | Rockland | - - - -
+1.3 | Belpre | - - - -
+0.0 | Parkersburg (6th Street) | 12.28 2.08 10.21 1.36
+
+@table b43w Parkersburg - Hamden - Portsmouth
+@cols 43
+@days exSun
+@start 2.20p
+@section A E
+0.0 | Parkersburg (6th Street) | 2.20
+1.3 | Belpre | 2.25
+2.7 | Rockland | f2.28
+5.7 | Porterfield | 2.34
+8.4 | Little Hocking | 2.39
+11.8 | Torch Hill | 2.46
+13.9 | Coolville | f2.50
+18.0 | Frost's | 2.58
+21.3 | Beebe | f3.05
+23.5 | Stewart | 3.10
+25.6 | Guysville | 3.15
+29.8 | Canaanville | f3.23
+37.0 | Athens | 3.36
+38.5 | Grosvenor | f3.39
+41.4 | Luhrig | f3.45
+44.0 | New Marshfield | 3.52
+46.8 | Mineral | 3.59
+48.9 | Inghams | f4.03
+50.4 | Moonville | f4.06
+52.0 | Hope | f4.09
+55.7 | Zaleski | 4.19
+58.9 | Red Diamond | f4.25
+63.3 | Dundas | 4.33
+67.7 | Hamden ar | 4.43
+67.7 | Hamden lv | 5.05
+70.8 | Wellston | 5.13
+73.8 | Roads | f5.22
+79.7 | Jackson | 5.41
+84.4 | Keystone, Ohio | f5.50
+86.0 | Camba | f5.53
+87.8 | Banner | f5.57
+89.5 | Clay, Ohio | f6.00
+92.6 | Oak Hill | 6.07
+95.7 | Black Fork Junction | 6.13
+97.2 | Roman | f6.16
+99.2 | Fire Brick | 6.20
+99.8 | Eifort | 6.21
+101.8 | Hale's Creek | f6.25
+102.9 | Bloom Junction | f6.28
+103.3 | Bloom | f6.29
+105.1 | South Webster | 6.33
+107.9 | Scioto Furnace | 6.40
+110.0 | Gepharts | f6.46
+114.2 | Slocums | f6.54
+117.1 | Sciotoville | f7.00
+120.0 | New Boston | f7.08
+122.8 | Portsmouth (Waller Street) | f7.16
+123.6 | Portsmouth (Market Street) | 7.25
+
+@table b43e Portsmouth - Hamden - Parkersburg
+@cols 44
+@days exSun
+@start 7.30a
+@section A E
+123.6 | Portsmouth (Market Street) | 7.30
+122.8 | Portsmouth (Waller Street) | f7.35
+120.0 | New Boston | f7.42
+117.1 | Sciotoville | f7.49
+114.2 | Slocums | f7.55
+110.0 | Gepharts | f8.03
+107.9 | Scioto Furnace | 8.08
+105.1 | South Webster | 8.16
+103.3 | Bloom | f8.19
+102.9 | Bloom Junction | f8.21
+101.8 | Hale's Creek | f8.24
+99.8 | Eifort | 8.28
+99.2 | Fire Brick | 8.30
+97.2 | Roman | f8.34
+95.7 | Black Fork Junction | 8.37
+92.6 | Oak Hill | 8.44
+89.5 | Clay, Ohio | f8.50
+87.8 | Banner | f8.53
+86.0 | Camba | f8.58
+84.4 | Keystone, Ohio | f9.01
+79.7 | Jackson | 9.13
+73.8 | Roads | f9.27
+70.8 | Wellston | 9.40
+67.7 | Hamden lv | 9.50
+67.7 | Hamden ar | 9.54
+63.3 | Dundas | 10.05
+58.9 | Red Diamond | f10.13
+55.7 | Zaleski | 10.20
+52.0 | Hope | f10.28
+50.4 | Moonville | f10.32
+48.9 | Inghams | f10.35
+46.8 | Mineral | 10.41
+44.0 | New Marshfield | 10.46
+41.4 | Luhrig | f10.50
+38.5 | Grosvenor | f10.56
+37.0 | Athens | 11.06
+29.8 | Canaanville | f11.19
+25.6 | Guysville | 11.26
+23.5 | Stewart | 11.32
+21.3 | Beebe | f11.37
+18.0 | Frost's | 11.44
+13.9 | Coolville | f11.51
+11.8 | Torch Hill | 11.56
+8.4 | Little Hocking | 12.12
+5.7 | Porterfield | 12.20
+2.7 | Rockland | 12.25
+1.3 | Belpre | 12.35
+0.0 | Parkersburg (6th Street) | 12.45
+
+@table b44w Zanesville - Marietta - Parkersburg
+@cols 56
+@days exSun
+@start 8.05a
+@section A E
+0.0 | Zanesville | 8.05
+1.9 | Fair Oaks | f8.12
+7.1 | Sealover | -
+9.3 | Philo | 8.27
+13.7 | Merriam | 8.37
+15.3 | Stone, Ohio | f8.40
+18.0 | Durant | f8.45
+19.2 | Eagleport | f8.48
+23.6 | Oil Spring | f8.55
+26.6 | Malta (McConnelsville) | 9.05
+33.2 | Hooksburg | f9.20
+36.1 | Stockport | 9.26
+39.4 | Roxbury, Ohio | f9.34
+43.4 | Swift | f9.42
+45.6 | Beckett | f9.46
+46.8 | Relief | f9.49
+51.5 | Waterford | 9.57
+56.3 | Equity | f10.07
+61.0 | Lowell | 10.17
+64.4 | Rainbow | f10.25
+73.8 | West Marietta | 10.42
+74.5 | Marietta ar | 10.52
+74.5 | Marietta lv | 10.52
+75.2 | West Marietta | f10.56
+79.4 | Moore's Junction | f11.01
+81.6 | Gravel Bank | f11.05
+83.3 | Constitution | f11.10
+84.9 | Briggs | f11.15
+88.4 | Belpre | 11.30
+89.7 | Parkersburg (6th Street) | 11.35
+
+@table b44e Parkersburg - Marietta - Zanesville
+@cols 55
+@days exSun
+@start 4.00p
+@section A E
+89.7 | Parkersburg (6th Street) | 4.00
+88.4 | Belpre | 4.05
+84.9 | Briggs | f4.11
+83.3 | Constitution | f4.14
+81.6 | Gravel Bank | f4.19
+79.4 | Moore's Junction | f4.24
+75.2 | West Marietta | 4.28
+74.5 | Marietta lv | 4.42
+74.5 | Marietta ar | 4.42
+73.8 | West Marietta | 4.47
+64.4 | Rainbow | f5.08
+61.0 | Lowell | 5.15
+56.3 | Equity | f5.25
+51.5 | Waterford | 5.35
+46.8 | Relief | f5.45
+45.6 | Beckett | f5.49
+43.4 | Swift | f5.54
+39.4 | Roxbury, Ohio | 6.04
+36.1 | Stockport | 6.10
+33.2 | Hooksburg | f6.15
+26.6 | Malta (McConnelsville) | 6.30
+23.6 | Oil Spring | f6.37
+19.2 | Eagleport | f6.47
+18.0 | Durant | f6.50
+15.3 | Stone, Ohio | f6.55
+13.7 | Merriam | 7.00
+9.3 | Philo | 7.10
+7.1 | Sealover | -
+1.9 | Fair Oaks | 7.26
+0.0 | Zanesville | 7.40
+
+@table b45w North Vernon - Louisville
+@cols 59 57 51 55 63
+@days daily daily daily daily daily
+@start 5.55a 8.27a 11.02a 3.30p 7.24p
+@section A C
+0.0 | North Vernon | 5.55 8.27 11.02 3.30 7.24
+6.7 | Lovett | - - - - -
+10.3 | Commiskey | f6.09 - - - -
+12.5 | Paris | f6.13 - - - -
+14.9 | Deputy | f6.18 - - - -
+20.1 | Blocher | - - - - -
+25.1 | Lexington, Ind. | f6.31 - - - -
+28.6 | Nabb | f6.36 - - - -
+30.1 | Marysville, Ind. | f6.40 - - - -
+33.4 | Otisco | - - - - -
+40.3 | Charlestown | f6.57 f9.20 11.49 f4.16 -
+46.6 | Watson | - - - - -
+54.0 | New Albany | 7.25 9.50 12.09 4.35 8.35
+57.6 | Louisville | 7.40 10.05 12.20 4.45 8.50
+
+@table b45e Louisville - North Vernon
+@cols 54 50 52 58 56
+@days daily daily daily daily daily
+@start 8.15a 1.40p 5.15p 7.00p 11.35p
+@section A C
+57.6 | Louisville | 8.15 1.40 5.15 7.00 11.35
+54.0 | New Albany | 8.25 1.50 5.25 7.10 11.45
+46.6 | Watson | - - - - -
+40.3 | Charlestown | f8.40 2.07 5.40 - f11.59
+33.4 | Otisco | - - - - -
+30.1 | Marysville, Ind. | - - - - -
+28.6 | Nabb | - - - - -
+25.1 | Lexington, Ind. | - - - - -
+20.1 | Blocher | - - - - -
+14.9 | Deputy | - - - - -
+12.5 | Paris | - - - - -
+10.3 | Commiskey | - - - - -
+6.7 | Lovett | - - - - -
+0.0 | North Vernon | 9.26 2.55 6.24 8.14 12.47
+
+@table b47w Cincinnati - St. Louis
+@cols 63 61 51 3 57 1 11
+@days daily exSun daily daily daily daily daily
+@start 6.30p 5.30p 10.25a 10.20a 7.35a 7.30a 12.10a
+@section A E
+0.0 | Cincinnati | 6.30 5.30 10.25 10.20 7.35 7.30 12.10
+0.7 | Storrs | - - - - - - -
+9.6 | Delhi, Ohio | - f5.52 - - - - -
+11.0 | Fern Bank | - f5.54 - - - - -
+12.2 | Addyston | - f5.56 - - - - -
+14.2 | North Bend | - f6.00 - - - - -
+17.4 | Finney | - f6.04 - - - - -
+18.2 | Columbia Park | - f6.05 - - - - -
+@tz C
+21.2 | Lawrenceburg | f6.02 5.15 f9.56 z9.51 7.10 z7.01 f11.43
+24.9 | Aurora, Ind. | f6.08 5.25 - - 7.17 - f11.51
+26.4 | Cochran | - - - - - - -
+33.0 | Dillsboro | - 5.37 - - - - -
+36.5 | Cold Springs | - f5.42 - - - - -
+39.2 | Moore's Hill | - 5.47 - - - - -
+41.7 | Milan, Ind. | f6.33 5.53 - - f7.44 - -
+44.3 | Pierceville | - f5.56 - - - - -
+46.5 | Delaware, Ind. | - f5.59 - - - - -
+50.6 | Osgood | f6.53 6.05 - - f7.56 - -
+54.2 | Dabney | - f6.10 - - - - -
+57.2 | Holton | - 6.14 - - - - -
+61.2 | Nebraska | - 6.19 - - - - -
+64.7 | Butlerville | - 6.24 - - - - -
+67.5 | Oakdale | - f6.35 - - - - -
+71.3 | North Vernon ar | 7.19 6.42 10.55 10.49 8.21 7.59 12.49
+71.3 | North Vernon lv | - 6.52 - 10.54 - 8.02 1.07
+77.9 | Hayden | - f7.00 - - - - -
+80.8 | Fleming | - f7.04 - - - - -
+86.3 | Seymour | - 7.09 - 11.08 - y8.16 1.26
+96.9 | Brownstown | - 7.23 - - - - -
+100.0 | Vallonia | - 7.29 - - - - -
+104.5 | Medora | - 7.37 - - - - -
+109.1 | Sparksville | - 7.45 - - - - -
+112.1 | Fort Ritner | - 7.50 - - - - -
+116.8 | Tunnelton, Ind. | - f7.57 - - - - -
+120.0 | Rivervale | - f8.03 - - - - -
+125.5 | Mitchell | - 8.20 - 11.59 - 9.00 2.22
+131.0 | Georgia | - f8.28 - - - - -
+137.1 | Huron | - 8.36 - - - - -
+140.5 | Willow Valley | - f8.42 - - - - -
+146.1 | Shoals | - 8.52 - - - - -
+154.6 | Loogootee | - 9.10 - - - - -
+159.1 | Cannelburg | - 9.16 - - - - -
+161.6 | Montgomery | - 9.20 - - - - -
+168.7 | Washington, Ind. | - 9.35 - 12.47 - 9.47 3.18
+175.8 | Wheatland | - - - - - - -
+182.3 | Fritchton | - - - - - - -
+187.6 | Vincennes | - - - 1.16 - 10.11 4.05
+197.5 | Lawrenceville | - - - t1.27 - - f4.18
+201.5 | Bridgeport, Ill. | - - - - - - -
+207.3 | Sumner | - - - - - - -
+213.1 | Claremont | - - - - - - -
+219.3 | Olney | - - - t1.49 - - f4.44
+227.1 | Noble | - - - - - - -
+234.2 | Clay City | - - - - - - -
+241.6 | Flora | - - - t2.13 - - 5.15
+246.1 | Kenner's | - - - - - - -
+250.0 | Xenia, Ill. | - - - - - - -
+253.6 | Greendale | - - - - - - -
+258.4 | Iuka | - - - - - - -
+262.2 | Bannister | - - - - - - -
+266.8 | Salem | - - - t2.44 - - v5.47
+272.6 | Odin | - - - - - - v5.55
+276.3 | Sandoval | - - - - - - -
+280.3 | Shattuc | - - - - - - -
+285.6 | Huey | - - - - - - -
+289.8 | Carlyle | - - - - - - v6.15
+293.4 | Beckemeyer | - - - - - - -
+298.5 | Breese | - - - - - - -
+302.7 | Aviston | - - - - - - -
+306.9 | Trenton | - - - - - - -
+310.6 | Summerfield | - - - - - - -
+313.5 | Lebanon | - - - - - - -
+319.3 | O'Fallon | - - - - - - -
+322.6 | Furman | - - - - - - -
+327.1 | Caseyville | - - - - - - -
+334.8 | East St. Louis | - - - 3.55 - c12.40 7.19
+338.1 | St. Louis | - - - 4.15 - 1.00 7.40
+
+@table b47e St. Louis - Cincinnati
+@cols 54 62 2 4 52 58 30 12
+@days daily exSun daily daily daily daily daily daily
+@start 9.32a 8.10a 9.55a 12.45p 6.29p 8.20p 9.30p 11.20p
+@section A C
+338.1 | St. Louis | - - 9.55 12.45 - - 9.30 11.20
+334.8 | East St. Louis | - - 10.08 12.58 - - 9.47 11.34
+327.1 | Caseyville | - - - - - - - -
+322.6 | Furman | - - - - - - - -
+319.3 | O'Fallon | - - - - - - - -
+313.5 | Lebanon | - - - - - - - -
+310.6 | Summerfield | - - - - - - - -
+306.9 | Trenton | - - - - - - - -
+302.7 | Aviston | - - - - - - - -
+298.5 | Breese | - - - - - - - -
+293.4 | Beckemeyer | - - - - - - - -
+289.8 | Carlyle | - - - - - - 10.42 -
+285.6 | Huey | - - - - - - - -
+280.3 | Shattuc | - - - - - - - -
+276.3 | Sandoval | - - - - - - - -
+272.6 | Odin | - - - - - - 11.05 -
+266.8 | Salem | - - e11.20 2.15 - - 11.20 -
+262.2 | Bannister | - - - - - - - -
+258.4 | Iuka | - - - - - - - -
+253.6 | Greendale | - - - - - - - -
+250.0 | Xenia, Ill. | - - - - - - - -
+246.1 | Kenner's | - - - - - - - -
+241.6 | Flora | - - e11.44 2.44 - - 12.10 -
+234.2 | Clay City | - - - - - - - -
+227.1 | Noble | - - - - - - - -
+219.3 | Olney | - - e12.06 x3.06 - - 12.40 -
+213.1 | Claremont | - - - - - - - -
+207.3 | Sumner | - - - - - - - -
+201.5 | Bridgeport, Ill. | - - - - - - - -
+197.5 | Lawrenceville | - - e12.28 x3.30 - - 1.12 -
+187.6 | Vincennes | - - 12.44 3.49 - - 1.40 1.58
+182.3 | Fritchton | - - - - - - - -
+175.8 | Wheatland | - - - - - - - -
+168.7 | Washington, Ind. | - 8.10 1.10 4.15 - - 2.15 2.37
+161.6 | Montgomery | - f8.20 - - - - - -
+159.1 | Cannelburg | - 8.24 - - - - - -
+154.6 | Loogootee | - 8.31 - - - - - -
+146.1 | Shoals | - 8.44 - - - - - -
+140.5 | Willow Valley | - f8.50 - - - - - -
+137.1 | Huron | - f8.54 - - - - - -
+131.0 | Georgia | - f9.06 - - - - - -
+125.5 | Mitchell | - 9.18 2.00 5.06 - - 3.15 3.36
+120.0 | Rivervale | - f9.26 - - - - - -
+116.8 | Tunnelton, Ind. | - f9.30 - - - - - -
+112.1 | Fort Ritner | - f9.35 - - - - - -
+109.1 | Sparksville | - f9.40 - - - - - -
+104.5 | Medora | - 9.46 - - - - - -
+100.0 | Vallonia | - f9.52 - - - - - -
+96.9 | Brownstown | - 9.58 - - - - - -
+86.3 | Seymour | - 10.20 2.51 5.58 - - 4.05 b4.28
+80.8 | Fleming | - f10.27 - - - - - -
+77.9 | Hayden | - f10.32 - - - - - -
+71.3 | North Vernon lv | 9.32 11.00 3.08 6.15 6.29 8.20 4.23 4.47
+71.3 | North Vernon ar | - 11.10 3.18 6.20 - - 4.35 4.53
+67.5 | Oakdale | - f11.17 - - - - - -
+64.7 | Butlerville | - f11.22 - - - - - -
+61.2 | Nebraska | - f11.26 - - - - - -
+57.2 | Holton | - f11.31 - - - - - -
+54.2 | Dabney | - f11.34 - - - - - -
+50.6 | Osgood | f9.59 11.42 - - - z8.44 - -
+46.5 | Delaware, Ind. | - f11.47 - - - - - -
+44.3 | Pierceville | - 11.51 - - - - - -
+41.7 | Milan, Ind. | f10.11 12.00 - - - f8.54 - -
+39.2 | Moore's Hill | - f12.05 - - - - - -
+36.5 | Cold Springs | - f12.11 - - - - - -
+33.0 | Dillsboro | - 12.17 - - - - - -
+26.4 | Cochran | - f12.27 - - - - - -
+24.9 | Aurora, Ind. | 10.35 12.32 - - - f9.17 - 5.55
+21.2 | Lawrenceburg | 10.43 12.45 n4.24 n7.24 f7.33 9.23 - 6.02
+@tz E
+18.2 | Columbia Park | - f1.51 - - - - - -
+17.4 | Finney | - f1.53 - - - - - -
+14.2 | North Bend | - f1.59 - - - - - -
+12.2 | Addyston | - f2.03 - - - - - -
+11.0 | Fern Bank | - f2.05 - - - - - -
+9.6 | Delhi, Ohio | - f2.08 - - - - - -
+0.7 | Storrs | - - - - - - - -
+0.0 | Cincinnati | 12.20 2.30 6.00 9.00 9.10 11.00 8.25 7.50
+
+@table b48w Grafton - Wheeling
+@cols 65 69 43
+@days exSun daily daily
+@start 3.05p 6.30a 7.35a
+@section A E
+0.0 | Grafton | 3.05 6.30 -
+6.1 | Coffman | f3.14 f6.39 -
+9.5 | Hammond, W. Va. | f3.19 f6.44 -
+11.1 | Powell | - f6.46 -
+14.4 | Colfax | f3.27 f6.53 -
+18.6 | Kingmont | f3.34 f7.00 -
+22.1 | Fairmont | 3.50 7.20 7.35
+27.4 | Barrackville | - - f7.46
+32.8 | Farmington | - - 7.56
+36.6 | Rachel | - - f8.04
+40.0 | Mannington | - - 8.11
+44.3 | Metz | - - f8.17
+47.3 | Glover Gap | - - f8.25
+51.8 | Burton | - - 8.34
+53.9 | Hundred | - - 8.38
+58.0 | Littleton | - - 8.44
+64.3 | Denver, W. Va. | - - f8.57
+66.4 | Woodruff | - - f9.03
+71.8 | Cameron | - - 9.26
+73.8 | Loudenville | - - f9.31
+76.4 | Glen Easton | - - f9.38
+82.0 | Roseby Rock | - - f9.46
+85.0 | Grave Creek | - - f9.51
+88.8 | Moundsville | - - 10.10
+95.4 | Benwood Junction | - - 10.29
+99.8 | Wheeling | - - 10.40
+
+@table b48e Wheeling - Grafton
+@cols 66 44 70
+@days exSun daily daily
+@start 12.55p 7.00p 10.00p
+@section A E
+99.8 | Wheeling | - 7.00 -
+95.4 | Benwood Junction | - 7.11 -
+88.8 | Moundsville | - 7.30 -
+85.0 | Grave Creek | - f7.37 -
+82.0 | Roseby Rock | - f7.41 -
+76.4 | Glen Easton | - f7.50 -
+73.8 | Loudenville | - f7.54 -
+71.8 | Cameron | - 8.00 -
+66.4 | Woodruff | - f8.11 -
+64.3 | Denver, W. Va. | - - -
+58.0 | Littleton | - f8.27 -
+53.9 | Hundred | - f8.35 -
+51.8 | Burton | - - -
+47.3 | Glover Gap | - - -
+44.3 | Metz | - - -
+40.0 | Mannington | - 9.00 -
+36.6 | Rachel | - - -
+32.8 | Farmington | - f9.12 -
+27.4 | Barrackville | - - -
+22.1 | Fairmont | 12.55 10.00 10.00
+18.6 | Kingmont | f1.04 - f10.07
+14.4 | Colfax | f1.11 - -
+11.1 | Powell | f1.18 - -
+9.5 | Hammond, W. Va. | f1.20 - -
+6.1 | Coffman | f1.25 - -
+0.0 | Grafton | 1.40 - 10.40
+

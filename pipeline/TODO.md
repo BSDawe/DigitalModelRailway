@@ -227,7 +227,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 - Trains calling at Paterson City on their way (Nos. 829, 843, 851, 931, 957; 834, 914, 924) run in and out of the branch, by Broadway both ways.
 - Stops with a sign but no time are left out. The Chambers Street ferries are only the sailings printed with these trains; the Erie's tables will add the rest.
 
-## Speed check: 28 impossible hops (Brendan, 21 Dec 2026: on the list; not started)
+## Speed check: 30 impossible hops (two more from the B. & O., as printed: Washington - Hyattsville 5.0 mi in 3 min, Holliday - Cowden 3.2 mi in 1; Brendan, 21 Dec 2026: on the list; not started)
 From tools/check_speeds.py, V449 (straight-line miles between consecutive calls against the minutes between them; re-run for the current list). For each, check the time against the scan
 and the two station points. Likely kinds: a misread digit; a misplaced station; a fast train with a rounded time (SP commute, NYC suburban). Start with the ones at 0 minutes or going backwards.
 - [ ] Zero or negative minutes: 
@@ -267,6 +267,12 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
 - Station points by Claude: Newark Penn (PRR_NEWARK_N_J), Flemington Jct., Easton, Mauch Chunk, Wilkes-Barre, Ithaca, East Ithaca, Rochester Jct., Van Etten; Lansing, Etna and Spencer by printed mileage (Brendan's points since: Allentown, Hillside, Slatington, Tunkhannock, Towanda, Rochester Court St.). Small stations without points by mileage (Ithaca - Geneva west shore stops, the Auburn branch, the Cortland branch).
 - Forced traces longer than printed: Newark Penn - Hillside 3.9 mi on track by the Hunter connection (printed 2.7; Hillside at Brendan's point, so the print looks short), Romulus - Geneva 11.5 (9.5), Van Etten - Spencer, East Ithaca - Freeville.
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
+
+## Baltimore & Ohio and Staten Island Rapid Transit (built V493)
+- [x] Tables 1 - 58, all pages sent (timetables_bo/src); Table 52 (freight) and Table 11 (motor coach) not entered; Communipaw - Philadelphia stays rbo_001 (rdg_build).
+- [ ] No track on file, drawn dashed: Youngstown - Cleveland by the Erie (Nos. 21, 22; replace when the Erie is built), Watson - New Albany - Louisville (K. & I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta.
+- [ ] To ask: trains the tables head "Motor" are drawn as motor trains (23: listed in tools/bo_lines.py MOTOR); the double headings at Washington (109-11, 27-9, 10-510, 26-6 ...) are two trains there, not joined; terminals confirmed by Brendan 23 Dec 2026 (Buffalo DL&W, Columbus, St. Louis, Toledo, Cincinnati union stations, Louisville Central Station at 7th Street).
+- [ ] Staten Island: running times (40, 14, 16 minutes) are Claude's estimates, South Beach and Arlington trains simulated; station points Claude's; daylight time.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
 - [ ] RIPE, can wait (Brendan, 23 Dec 2026): the Hudson & Manhattan runs on its own track beside the Pennsylvania as far as Journal Square, and on the Pennsylvania only west of there (V490 joins it at Waldo, too soon). In hm_build: piece C to go on along the NJDOT trace's fifth feature from (-74.0550, 40.7240) past Journal Square to where it meets the Pennsylvania at (-74.0636, 40.7321); P to start there; P0 (Journal Square - Waldo for the 33rd Street trains) on the same own track. Draw both side by side: Grove Street - Waldo the two traces lie within 0 - 3 m, so the H.&M. needs a sideways nudge there ('par', parallel.py), on the south-west side, where it lies (13 - 47 m) from Waldo to Journal Square. West of Journal Square no nudge.
@@ -321,7 +327,7 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
 - [ ] Milwaukee Road in Indiana (Brendan, 12 Dec 2026, "no need to fix yet"): Table 27a, trains 101 / 104 Bridge Junction - Maple Avenue (Terre Haute), milwmw27a, is a dashed straight estimate (6.7 mi against 4.0 printed; Grover by mileage); it has been so since at least V383. Needs the track (and perhaps the Maple Avenue point).
 - [ ] Seen while looking (12 Dec 2026, not asked): CP Table 108's Mountaineer (skjcp13, from the North Western Terminal) is drawn over the Milwaukee Road Brookfield - Portage - La Crosse - St. Paul in CP colour, so milwmw1 counts that stretch as shared. Right route for 1948?
 - [x] Boat landings (V474): in a city with a railway station the landing shows only its pier at close zoom ("CPR Pier", "Colman Dock"), about 55 of them; names that would say nothing alone ("wharf", "dock", "C.N.R.", "Point Edward") keep the city. Brendan to check.
-- [ ] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): with the B&O main line, later. (The B&A's Camden Station approach: done in V291.)
+- [x] Howard Street Tunnel electrification (B&O, Baltimore; Brendan, 1 Dec 2026): done V493 (Camden Station - Waverly). (The B&A's Camden Station approach: done in V291.)
 - [ ] Region loading: the track part is done (V460, detail by view). Loading trips and stations by region too only if start-up gets slow again (tripled data: 3.3 s, simulated phone 11 s). Still wanted: the list and station boards scoped to the view.
 - [ ] Alcoa Steamship Co. (Brendan, 23 Nov 2026, Official Guide page): fortnightly sailings from Montreal and Halifax to Hamilton (Bermuda), St. Kitts, Antigua, St. Lucia,
   Barbados, St. Vincent, Grenada, Port of Spain, Georgetown; also calls Dominica, Montserrat, Martinique and Guadeloupe as cargo offers. No dates: like the other ocean sailings

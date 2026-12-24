@@ -1,0 +1,30 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 26 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="ex Sun" kind=motor
+#train col=c1 num=48 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Baltimore (Camden), Md.|BNA_BALTIMORE_CAMDEN",1,E,4.30p,7.20a
+4.1,"Lansdowne, Md.|BO_LANSDOWNE_MD",0,E,,7.07a
+5.4,"Halethorpe, Md.|BO_HALETHORPE_MD",0,E,,f7.04a
+6.7,"St. Denis, Md.|BO_ST_DENIS_MD",0,E,4.41p,6.56a
+7.2,"Relay, Md.|BO_RELAY_MD",1,E,4.43p,6.52a
+7.8,"Avalon, Md.|BO_AVALON_MD",0,E,f4.45p,f6.50a
+8.2,"Glenartney, Md.|BO_GLENARTNEY_MD",0,E,f4.47p,f6.48a
+8.6,"Vineyard, Md.|BO_VINEYARD_MD",0,E,f4.49p,f6.46a
+9.6,"Orange Grove, Md.|BO_ORANGE_GROVE_MD",0,E,f4.51p,f6.44a
+10.7,"Ilchester, Md.|BO_ILCHESTER_MD",0,E,4.53p,6.42a
+11.8,"Gray, Md.|BO_GRAY_MD",0,E,f4.56p,f6.40a
+12.8,"Ellicott City, Md.|BO_ELLICOTT_CITY_MD",0,E,5.02p,6.37a
+13.4,"Oella, Md.|BO_OELLA_MD",0,E,f5.04p,f6.35a
+16.6,"Hollofield, Md.|BO_HOLLOFIELD_MD",0,E,f5.12p,f6.29a
+17.9,"Daniels, Md.|BO_DANIELS_MD",0,E,5.15p,6.26a
+21.8,"Woodstock, Md.|BO_WOODSTOCK_MD",0,E,5.23p,6.19a
+24.4,"Marriottsville, Md.|BO_MARRIOTTSVILLE_MD",0,E,f5.29p,f6.13a
+25.2,"Henryton, Md.|BO_HENRYTON_MD",0,E,f5.32p,f6.11a
+26.9,"Gorsuch, Md.|BO_GORSUCH_MD",0,E,f5.35p,f6.08a
+28.8,"Sykesville, Md.|BO_SYKESVILLE_MD",0,E,5.40p,6.04a
+30.1,"Gaither, Md.|BO_GAITHER_MD",0,E,f5.46p,f6.00a
+31.3,"Hood's Mill, Md.|BO_HOODS_MILL_MD",0,E,f5.50p,5.56a
+33.3,"Morgan, Md.|BO_MORGAN_MD",0,E,f5.54p,f5.52a
+34.2,"Woodbine, Md.|BO_WOODBINE_MD",0,E,5.57p,5.50a
+36.6,"Watersville, Md.|BO_WATERSVILLE_MD",0,E,f6.03p,f5.44a
+39.6,"Mount Airy, Md.|BO_MOUNT_AIRY_MD",1,E,6.20p,5.30a

@@ -1,0 +1,40 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 20 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=40 dir=down days="ex Sun" kind=motor
+#train col=c1 num=41 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Beardstown, Ill.|BO_BEARDSTOWN_IL",1,E,4.15p,12.10p
+5.1,"Bluff Springs, Ill.|BO_BLUFF_SPRINGS_IL",0,E,4.25p,11.49a
+9.6,"Cass, Ill.|BO_CASS_IL",0,E,f4.34p,f11.40a
+13.0,"Virginia, Ill.|BO_VIRGINIA_IL",1,E,4.41p,11.33a
+16.3,"Burlingame, Ill.|BO_BURLINGAME_IL",0,E,f4.47p,f11.21a
+18.6,"Philadelphia, Ill.|BO_PHILADELPHIA_IL",0,E,4.53p,11.17a
+22.6,"Gurney, Ill.|BO_GURNEY_IL",0,E,f5.00p,f11.10a
+25.2,"Ashland, Ill.|BO_ASHLAND_IL",0,E,5.06p,11.05a
+29.8,"Pleasant Plains, Ill.|BO_PLEASANT_PLAINS_IL",0,E,5.15p,10.55a
+33.7,"Richland, Ill.|BO_RICHLAND_IL",0,E,f5.20p,f10.48a
+37.0,"Farmingdale, Ill.|BO_FARMINGDALE_IL",0,E,f5.26p,f10.41a
+40.5,"Bradfordton, Ill.|BO_BRADFORDTON_IL",0,E,f5.32p,10.36a
+45.8,"Springfield, Ill.|BO_SPRINGFIELD_IL",1,E,5.55p,10.25a
+53.3,"Rochester, Ill.|BO_ROCHESTER_IL",0,E,6.14p,9.55a
+57.6,"Berry, Ill.|BO_BERRY_IL",0,E,f6.21p,f9.46a
+59.2,"Breckenridge, Ill.|BO_BRECKENRIDGE_IL",0,E,f6.24p,f9.43a
+63.4,"Edinburg, Ill.|BO_EDINBURG_IL",0,E,6.33p,9.35a
+67.1,"Sharpsburg, Ill.|BO_SHARPSBURG_IL",0,E,6.39p,9.28a
+72.4,"Taylorville, Ill.|BO_TAYLORVILLE_IL",1,E,6.49p,9.20a
+76.7,"Velma, Ill.|BO_VELMA_IL",0,E,f6.56p,f9.08a
+79.9,"Owaneco, Ill.|BO_OWANECO_IL",0,E,7.02p,9.02a
+82.7,"Millersville, Ill.|BO_MILLERSVILLE_IL",0,E,f7.07p,f8.56a
+88.5,"Pana, Ill.|BO_PANA_IL",1,E,7.22p,8.47a
+95.1,"Tower Hill, Ill.|BO_TOWER_HILL_IL",0,E,7.32p,8.29a
+100.6,"Lakewood, Ill.|BO_LAKEWOOD_IL",0,E,7.42p,8.19a
+106.2,"Cowden, Ill.|BO_COWDEN_IL",0,E,7.55p,8.00a
+109.4,"Holliday, Ill.|BO_HOLLIDAY_IL",0,E,f8.00p,7.59a
+112.2,"Beecher City, Ill.|BO_BEECHER_CITY_IL",0,E,8.06p,7.53a
+115.5,"Moccasin, Ill.|BO_MOCCASIN_IL",0,E,f8.12p,f7.46a
+121.5,"Altamont, Ill.|BO_ALTAMONT_IL",1,E,8.30p,7.35a
+127.1,"Gilmore, Ill.|BO_GILMORE_IL",0,E,f8.38p,f7.21a
+132.6,"Edgewood, Ill.|BO_EDGEWOOD_IL",0,E,8.50p,7.13a
+139.1,"Iola, Ill.|BO_IOLA_IL",0,E,9.00p,6.59a
+143.0,"Riffle, Ill.|BO_RIFFLE_IL",0,E,f9.07p,f6.51a
+146.9,"Louis, Ill.|BO_LOUIS_IL",0,E,9.17p,6.44a
+154.1,"Flora, Ill.|BO_FLORA_IL",1,E,9.35p,6.30a

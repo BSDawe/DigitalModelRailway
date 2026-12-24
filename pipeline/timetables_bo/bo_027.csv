@@ -1,0 +1,30 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 27 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=65 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=62 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Burnsville Junction, W. Va.|BO_BURNSVILLE_JUNCTION_WV",1,E,1.10p,11.05a
+0.2,"Burnsville, W. Va.|BO_BURNSVILLE_WV",0,E,1.13p,11.02a
+2.3,"Coger, W. Va.|BO_COGER_WV",0,E,f1.17p,f10.49a
+7.1,"Rollyson, W. Va.|BO_ROLLYSON_WV",0,E,f1.28p,f10.39a
+8.7,"Heaters, W. Va.|BO_HEATERS_WV",0,E,1.41p,10.35a
+12.0,"Shaversville, W. Va.|BO_SHAVERSVILLE_WV",0,E,f1.50p,f10.26a
+12.6,"Flatwoods, W. Va.|BO_FLATWOODS_WV",0,E,f1.57p,10.23a
+15.0,"Morrison, W. Va.|BO_MORRISON_WV",0,E,f2.03p,f10.15a
+18.0,"Gillespie, W. Va.|BO_GILLESPIE_WV",0,E,2.11p,10.07a
+20.2,"Holly, W. Va.|BO_HOLLY_WV",0,E,f2.16p,f10.02a
+24.9,"Centralia, W. Va.|BO_CENTRALIA_WV",0,E,2.28p,9.50a
+26.6,"Camp Run, W. Va.|BO_CAMP_RUN_WV",0,E,f2.34p,f9.44a
+28.0,"Prestonia, W. Va.|BO_PRESTONIA_WV",0,E,f2.38p,f9.38a
+33.5,"Erbacon, W. Va.|BO_ERBACON_WV",0,E,2.58p,9.22a
+35.8,"Wainville, W. Va.|BO_WAINVILLE_WV",0,E,f3.06p,f9.12a
+38.3,"Arcola, W. Va.|BO_ARCOLA_WV",0,E,f3.15p,f9.04a
+41.3,"Halo, W. Va.|BO_HALO_WV",0,E,f3.25p,f8.54a
+44.5,"Cowen, W. Va.|BO_COWEN_WV",1,E,3.40p,8.48a
+53.1,"Camden-on-Gauley, W. Va.|BO_CAMDEN_ON_GAULEY_WV",0,E,4.00p,8.26a
+54.1,"Allingdale, W. Va.|BO_ALLINGDALE_WV",0,E,4.03p,8.21a
+60.7,"Woodbine, W. Va.|BO_WOODBINE_WV",0,E,f4.17p,f8.07a
+62.6,"Curtin, W. Va.|BO_CURTIN_WV",0,E,f4.22p,f8.02a
+66.2,"Holcomb, W. Va.|BO_HOLCOMB_WV",0,E,f4.32p,f7.55a
+68.5,"Fenwick, W. Va.|BO_FENWICK_WV",0,E,f4.37p,f7.50a
+70.3,"Dain, W. Va.|BO_DAIN_WV",0,E,f4.40p,f7.45a
+71.7,"Richwood, W. Va.|BO_RICHWOOD_WV",1,E,4.45p,7.40a

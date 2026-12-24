@@ -1,0 +1,63 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 17 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=36 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Grafton, W. Va.|BO_GRAFTON_WV",1,E,9.25a,2.35p
+10.8,"Pleasant Creek, W. Va.|BO_PLEASANT_CREEK_WV",0,E,9.46a,2.00p
+12.8,"Berryburg Junction, W. Va.|BO_BERRYBURG_JUNCTION_WV",0,E,f9.49a,f1.55p
+14.4,"Meriden, W. Va.|BO_MERIDEN_WV",0,E,f9.51a,f1.53p
+15.9,"Philippi, W. Va.|BO_PHILIPPI_WV",1,E,10.05a,1.48p
+19.8,"Lillian, W. Va.|BO_LILLIAN_WV",0,E,f10.11a,f1.33p
+21.2,"Tygart Junction, W. Va.|BO_TYGART_JUNCTION_WV",0,E,f10.15a,f1.30p
+22.1,"Carrollton, W. Va.|BO_CARROLLTON_WV",0,E,f10.17a,f1.26p
+25.4,"Century Junction, W. Va.|BO_CENTURY_JUNCTION_WV",0,E,f10.25a,f1.22p
+26.4,"Boulder, W. Va.|BO_BOULDER_WV",0,E,f10.27a,f1.17p
+29.4,"Murphy, W. Va.|BO_MURPHY_WV",0,E,f10.34a,f1.09p
+31.7,"Peck's Run, W. Va.|BO_PECKS_RUN_WV",0,E,f10.39a,f1.02p
+34.0,"Fishing Camp, W. Va.|BO_FISHING_CAMP_WV",0,E,f10.45a,f12.57p
+34.9,"Post Mill, W. Va.|BO_POST_MILL_WV",0,E,f10.47a,f12.55p
+37.8,"Buckhannon, W. Va.|BO_BUCKHANNON_WV",1,E,10.53a,12.50p
+43.0,"Hampton, W. Va.|BO_HAMPTON_WV",0,E,f11.17a,f12.30p
+47.0,"Adrian, W. Va.|BO_ADRIAN_WV",0,E,11.27a,12.23p
+49.5,"Abbott, W. Va.|BO_ABBOTT_WV",0,E,f11.32a,f12.18p
+53.9,"Frenchton, W. Va.|BO_FRENCHTON_WV",0,E,11.39a,12.10p
+59.2,"Crawford, W. Va.|BO_CRAWFORD_WV",0,E,f11.55a,f11.55a
+60.4,"Walkersville, W. Va.|BO_WALKERSVILLE_WV",0,E,12.01p,11.48a
+67.1,"Chapman, W. Va.|BO_CHAPMAN_WV",0,E,f12.13p,f11.36a
+70.7,"Orlando, W. Va.|BO_ORLANDO_WV",0,E,12.20p,11.30a
+71.7,"Orlando Junction, W. Va.|BO_ORLANDO_JUNCTION_WV",0,E,f12.22p,f11.26a
+74.7,"Burnsville Junction, W. Va.|BO_BURNSVILLE_JUNCTION_WV",1,E,12.38p,11.20a
+77.6,"Hyers, W. Va.|BO_HYERS_WV",0,E,f12.54p,f11.09a
+79.5,"Gilmer, W. Va.|BO_GILMER_WV",0,E,1.00p,11.05a
+81.1,"Bower, W. Va.|BO_BOWER_WV",0,E,f1.03p,f11.00a
+83.0,"Copen, W. Va.|BO_COPEN_WV",0,E,1.09p,10.56a
+85.5,"Arnette, W. Va.|BO_ARNETTE_WV",0,E,f1.13p,f10.52a
+89.0,"Exchange, W. Va.|BO_EXCHANGE_WV",0,E,1.24p,10.42a
+90.8,"Chapelle, W. Va.|BO_CHAPELLE_WV",0,E,f1.27p,f10.38a
+92.5,"Pembroke, W. Va.|BO_PEMBROKE_WV",0,E,f1.30p,f10.34a
+97.0,"Gassaway, W. Va.|BO_GASSAWAY_WV",1,E,1.45p,10.25a
+101.0,"Shady Side, W. Va.|BO_SHADY_SIDE_WV",0,E,f1.53p,f10.08a
+105.5,"Frametown, W. Va.|BO_FRAMETOWN_WV",0,E,2.03p,9.58a
+109.5,"Glendon, W. Va.|BO_GLENDON_WV",0,E,f2.10p,f9.49a
+111.7,"Strange Creek, W. Va.|BO_STRANGE_CREEK_WV",0,E,2.14p,9.45a
+115.0,"Villa Nova, W. Va.|BO_VILLA_NOVA_WV",0,E,2.20p,9.39a
+118.0,"Groves, W. Va.|BO_GROVES_WV",0,E,f2.26p,f9.33a
+125.1,"Otter, W. Va.|BO_OTTER_WV",0,E,2.36p,9.19a
+136.8,"Dundon, W. Va.|BO_DUNDON_WV",0,E,2.56p,8.58a
+137.9,"Clay, W. Va.|BO_CLAY_WV",0,E,3.03p,8.50a
+141.4,"Hartland, W. Va.|BO_HARTLAND_WV",0,E,f3.09p,f8.44a
+144.3,"Elkhurst, W. Va.|BO_ELKHURST_WV",0,E,f3.15p,f8.38a
+145.9,"Dorfee, W. Va.|BO_DORFEE_WV",0,E,f3.18p,f8.35a
+148.8,"Shelton, W. Va.|BO_SHELTON_WV",0,E,f3.24p,f8.29a
+154.0,"Marne, W. Va.|BO_MARNE_WV",0,E,f3.36p,f8.16a
+156.9,"Camp, W. Va.|BO_CAMP_WV",0,E,f3.42p,f8.11a
+161.2,"Porters, W. Va.|BO_PORTERS_WV",0,E,3.47p,8.06a
+164.3,"Queen Shoals, W. Va.|BO_QUEEN_SHOALS_WV",0,E,3.53p,7.59a
+168.4,"Clendennin, W. Va.|BO_CLENDENNIN_WV",0,E,4.06p,7.52a
+170.0,"Reamer, W. Va.|BO_REAMER_WV",0,E,f4.10p,f7.44a
+171.7,"Falling Rock, W. Va.|BO_FALLING_ROCK_WV",0,E,4.14p,7.40a
+174.0,"Walgrove, W. Va.|BO_WALGROVE_WV",0,E,f4.18p,f7.35a
+175.5,"Blue Creek, W. Va.|BO_BLUE_CREEK_WV",0,E,4.22p,7.32a
+178.6,"Pinch, W. Va.|BO_PINCH_WV",0,E,f4.28p,f7.24a
+184.5,"Barlow, W. Va.|BO_BARLOW_WV",0,E,f4.40p,f7.13a
+188.8,"Charleston (B&O), W. Va.|BO_CHARLESTON_B_O_WV",1,E,4.55p,7.05a

@@ -1,0 +1,21 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 39 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=61 dir=down days="ex Sun" kind=motor
+#train col=c1 num=60 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Singerly, Md.|BO_SINGERLY_MD",1,E,5.25a,5.55p
+1.3,"Childs, Md.|BO_CHILDS_MD",0,E,f5.28a,f5.51p
+6.0,"Leslie, Md.|BO_LESLIE_MD",0,E,f5.34a,f5.45p
+13.5,"Aikin, Md.|BO_AIKIN_MD",0,E,f5.45a,f5.35p
+15.9,"Havre de Grace, Md.|BO_HAVRE_DE_GRACE_MD",1,E,f5.50a,f5.30p
+20.7,"Aberdeen, Md.|BO_ABERDEEN_MD",1,E,6.00a,5.08p
+25.5,"Belcamp, Md.|BO_BELCAMP_MD",0,E,6.09a,f5.01p
+26.6,"Sewell, Md.|BO_SEWELL_MD",0,E,f6.12a,f4.58p
+29.2,"Van Bibber, Md.|BO_VAN_BIBBER_MD",0,E,6.17a,4.53p
+32.3,"Joppa, Md.|BO_JOPPA_MD",0,E,f6.23a,f4.46p
+33.6,"Bradshaw, Md.|BO_BRADSHAW_MD",0,E,6.30a,4.43p
+35.5,"Loreley, Md.|BO_LORELEY_MD",0,E,f6.35a,f4.38p
+37.6,"White Marsh, Md.|BO_WHITE_MARSH_MD",0,E,6.40a,4.34p
+46.4,"Bay View, Md.|BO_BAY_VIEW_MD",0,E,6.55a,f4.17p
+48.5,"Baltimore (Gay Street), Md.|BO_BALTIMORE_GAY_STREET_MD",0,E,7.00a,4.10p
+51.7,"Baltimore (Mt. Royal), Md.|BO_BALTIMORE_MT_ROYAL_MD",1,E,7.07a,4.05p
+53.2,"Baltimore (Camden), Md.|BNA_BALTIMORE_CAMDEN",1,E,7.12a,4.00p

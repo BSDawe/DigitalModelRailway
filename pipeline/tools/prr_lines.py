@@ -44,6 +44,7 @@ def state(p):
     if PP.SYS == 'cnj': return 'NJ' if p[0] > -75.203 else 'PA'
     if PP.SYS == 'rdg': return 'NJ' if p[0] > -74.83 else 'PA'    # the Delaware
     return min(ALLC, key=lambda c: (c[0] - p[0]) ** 2 * .59 + (c[1] - p[1]) ** 2)[2]
+HANDBO = {'Newark': 'DE', 'South Chicago': 'IL', 'Oakley': 'OH', 'Cherry Run': 'WV', 'Hoard': 'WV', 'Parkersburg (6th Street)': 'WV', 'Louisville': 'KY', 'Bellaire': 'OH', 'Briggs': 'OH', 'Ridgeley': 'WV'}
 HANDST = {'New York (Penna. Station)': 'NY', 'Louisville (10th and Broadway)': 'KY', 'St. Louis': 'MO', 'Camden': 'NJ', 'Broadway (Camden)': 'NJ', 'Trenton': 'NJ', 'Phillipsburg': 'NJ', 'East St. Louis': 'IL', 'Norwood (Cincinnati)': 'OH', 'Winton Place (Cincinnati)': 'OH'}
 HANDST.update({n: 'PA' for n in ('Frankford', 'Frankford Junction', 'Bridesburg', 'Tacony', 'Holmesburg Junction', 'Torresdale', 'Cornwells Heights', 'Bristol', 'Morrisville', 'Andalusia', 'Eddington', 'Croydon', 'Edgely', 'Tullytown', 'Wissinoming', 'North Penn', 'North Philadelphia', 'Philadelphia (30th St.)', 'Philadelphia (Broad St.)', 'Philadelphia (Broad St. Suburban Station)')})
 GID = {'Delaware': 'DLW_DELAWARE_N_J', 'New York (Penna. Station)': 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'Newark': 'PRR_NEWARK_N_J', 'Trenton': 'NH_TRENTON_N_J', 'North Philadelphia': 'NH_NORTH_PHILADELPHIA_PA', 'Philadelphia (30th St.)': 'NH_PHILADELPHIA_30TH_STREET_STATION_PA', 'Philadelphia (Broad St.)': 'NH_PHILADELPHIA_BROAD_STREET_STATION_PA',
@@ -61,6 +62,12 @@ if PP.SYS == 'cnj':                                               # the New York
         n = v['name'].rsplit(', ', 1)[0]
         if s[:4] == 'PRR_' and s[-3:] == '_NJ' and n in ('Perth Amboy', 'South Amboy', 'Matawan', 'Middletown', 'Red Bank', 'Branchport', 'Long Branch', 'Deal', 'Allenhurst', 'North Asbury Park', 'Bradley Beach', 'Belmar', 'Sea Girt', 'Manasquan', 'Point Pleasant', 'Bay Head Junction', 'Hazlet', 'Cliffwood', *_N): NYLB[_N.get(n, n)] = (s, n, tuple(v['p']))
     GID, NAMEFIX = {'Jersey City': 'CNJ_COMMUNIPAW_NJ', 'Allentown': 'RDG_ALLENTOWN_PA', 'Bethlehem (Reading Sta.)': 'LV_BETHLEHEM_PA', **{k: v[0] for k, v in NYLB.items()}}, {'Jersey City': 'Communipaw', 'Bethlehem (Reading Sta.)': 'Bethlehem', 'Fanwood-Scotch Plains': 'Fanwood', 'Roselle-Roselle Park': 'Roselle', **{k: v[1] for k, v in NYLB.items()}}
+if PP.SYS == 'bo':                                                # the stations it shares with railways already on the map
+    GID = {'Philadelphia (24th and Chestnut)': 'RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA', 'Baltimore (Camden)': 'BNA_BALTIMORE_CAMDEN', 'Washington': 'CN_WASHINGTON_UNION_D_C', 'Pittsburgh (P. & L. E. Station)': 'NYC_PITTSBURGH_PA', 'Braddock (P. & L. E.)': 'NYC_BRADDOCK_PA',
+           'New Castle': 'NYC_NEW_CASTLE_PA', 'Youngstown (P. & L. E.)': 'NYC_YOUNGSTOWN_OHIO', 'Cincinnati': 'NYC_CINCINNATI_UNION_TERMINAL_OHIO', 'Winton Place': 'NYC_WINTON_PLACE_OHIO', 'St. Louis': 'NYC_ST_LOUIS_UNION_STATION_MO', 'East St. Louis': 'IC_EAST_ST_LOUIS_RELAY_DEPOT_IL', 'Columbus': 'NYC_COLUMBUS_UNION_STATION_OHIO',
+           'Cleveland (Union Terminal)': 'NYC_CLEVELAND_UNION_TERMINAL_OHIO', 'Toledo': 'NYC_TOLEDO_OHIO', 'Detroit (Michigan Central Station)': 'NYC_DETROIT_MICH', 'Monroe': 'NYC_MONROE_MICH', 'Indianapolis': 'NYC_INDIANAPOLIS_UNION_STATION_IND', 'Chicago (Grand Central Station)': 'CP_CHICAGO_GRAND_CENTRAL_ILL', 'Akron (Union Station)': 'PRR_AKRON_OH',
+           'Louisville': 'IC_LOUISVILLE_KY', 'Dayton': 'NYC_DAYTON_OHIO', 'Buffalo (D. L. & W. Station)': 'PORT_BUFFALO_LACKAWANNA_DEPOT'}
+    NAMEFIX = {'New Castle (B. & O.)': 'New Castle (B&O)', 'Charleston (B. & O.)': 'Charleston (B&O)', 'Parkersburg': 'Parkersburg (Ann Street)', 'Pittsburgh (B. & O. Station)': 'Pittsburgh (B. & O. Station)', 'Braddock (B. & O.)': 'Braddock (B. & O. Station)', 'Pittsburgh (P. & L. E. Station)': 'Pittsburgh (P. & L. E. Station)'}
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
     here = next(((p, a) for p, a, x in pos.get(n, []) if x == b), None)
@@ -75,12 +82,14 @@ def station(b, n):
         best = max(((len(PL[x]), p) for p, a, x in pos.get(n, []) if km(p, here[0]) < 6), default=(0, None))[1]
         if best: here = (best, True)
     st = HANDST.get(n) if PP.SYS == 'prr' and n in HANDST and not (n == 'Frankford' and here[0][1] < 39) and not (n == 'Trenton' and km(here[0], PT['Trenton']) > 6) else None
-    st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?$', '', nm)
+    if PP.SYS == 'bo':                                            # only the states the table runs through; the Ohio River lines by the bank
+        ok = set(ED[b]['states'].split()); st = HANDBO.get(n) or min((c for c in ALLC if not ok or c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
+    st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
-    elif n in GID and (near_pt or PP.SYS == 'cnj' or n in ('East St. Louis', 'Delaware')): s = GID[n]
+    elif n in GID and (near_pt or PP.SYS in ('cnj', 'bo') or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
-    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
+    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'BO_' if PP.SYS == 'bo' else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
     if s in INFO and km(INFO[s]['p'], here[0]) > 6: s += '_2'
     if s not in INFO: INFO[s] = dict(raw=n, name=nm + ', ' + AB[st], p=tuple(round(x, 6) for x in inv(*node)), node=node)
@@ -128,10 +137,11 @@ for k, t in T.items():
                 continue
             calls.append(x)
         if sum(x['a'] is not None for x in calls) < 2: continue
-        C.append(dict(t=k, b=b, col=num, num=num, days=dset(t['days'][i]), calls=calls, aux=aux, name=t['names'].get(num, '')))
+        C.append(dict(t=k, b=b, col=num, num=num, days=dset(t['days'][i]), calls=calls, aux=aux, name=t['names'].get(num, ''), ends=[station(b, strip(t['rows'][j]['st'])) for j in (0, -1)] if PP.SYS == 'bo' else None))
 # ------------------------------------------------ the same number meeting at a station: one train
 by = collections.defaultdict(list)
 for c in C: by[(c['num'] + '|' + c['t'] if c['t'] in UNLINK else c['num'] if PP.SYS != 'prr' else c['num'].split('-')[0]) if not c['aux'] else c['num'].split('-')[0]].append(c)
+LOG0 = []
 def meet(x, y):
     """shift in minutes (whole days) that puts y on x's clock, if they meet"""
     A = {}
@@ -143,7 +153,14 @@ def meet(x, y):
         q = A[c['s']]
         for sh in (-1440, 0, 1440):
             e = min(abs(c['a'] + sh - q['d']), abs(c['d'] + sh - q['a']), abs(c['a'] + sh - q['a']))
-            if e <= 75 and (best is None or e < best[0]): best = (e, sh)
+            if e <= (95 if PP.SYS == 'bo' else 75) and (best is None or e < best[0]): best = (e, sh)
+    if best is None and PP.SYS == 'bo':                            # neither prints a time at the station where one table ends and the other begins (Nos. 1, 5 at Cumberland): the clock and the miles over it
+        for p, q, w in ((x, y, 1), (y, x, -1)):
+            i = max(k for k, c in enumerate(p['calls']) if c['a'] is not None); j = min(k for k, c in enumerate(q['calls']) if c['a'] is not None); u, v = p['calls'][i], q['calls'][j]
+            J = p['ends'][1]
+            if J is None or J != q['ends'][0]: continue
+            g = (v['a'] - u['d']) % 1440; D = dist(u['s'], v['s'])
+            if D * 60 / 68 <= g <= D * 60 / 22 + 15: best = (0, u['d'] + g - v['a'] if w == 1 else v['a'] - g - u['d']); p['calls'].append(dict(s=J, a=None, d=None, sg='', m=None)) if p['calls'][-1]['s'] != J else 0; q['calls'].insert(0, dict(s=J, a=None, d=None, sg='', m=None)) if q['calls'][0]['s'] != J else 0; LOG0.append(f"{x['num'] if 'num' in x else ''} joined over {D:.0f} mi in {g} min: {u['s']} - {v['s']}"); break
     return best
 TR = []; names = {}
 DIFF13 = []
@@ -404,10 +421,10 @@ def write(L, d='timetables_prr', pfx='prr'):
         mile = [0.0]
         for a, b in zip(used_rows, used_rows[1:]):
             t = l['c'][b] - l['c'][a]; p = PM.get((st[a], st[b])); mile.append(mile[-1] + (p if p is not None and abs(p - t) < max(2.5, .15 * t) else t))
-        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d[-3:]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
+        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Baltimore & Ohio' if d == 'timetables_bo' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d.split('_')[1]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
         for col, r, dr, un in cols:
             dd = 'daily' if len(r['days']) == 7 else 'ex Sun' if r['days'] == set(range(6)) else ','.join(DAYS[x] for x in sorted(r['days']))
-            nm = r['name'].replace('"', "'"); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "passenger"}' + (f' name="{nm}"' if nm else ''))
+            nm = r['name'].replace('"', "'"); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "mixed" if r["num"][0] == "M" else "passenger"}' + (f' name="{nm}"' if nm else ''))
         with open(os.path.join(H, d, key + '.csv'), 'w', newline='') as fh:
             fh.write('\n'.join(head) + '\n'); w = csv.writer(fh, lineterminator='\n'); w.writerow(['mile', 'station', 'principal', 'tz'] + [c[0] for c in cols])
             for i, m in zip(used_rows, mile): w.writerow([round(m, 1), INFO[st[i]]['name'] + '|' + st[i], int(INFO[st[i]]['raw'] in BIG or i in (used_rows[0], used_rows[-1])), 'E'] + [at.get((i, c[0]), '') for c in cols])

@@ -1,0 +1,12 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 38 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=61 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=62 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Millwood, W. Va.|BO_MILLWOOD_WV",1,E,8.15a,10.15a
+1.9,"Cushings, W. Va.|BO_CUSHINGS_WV",0,E,f8.20a,f10.07a
+2.7,"Cottageville, W. Va.|BO_COTTAGEVILLE_WV",0,E,f8.25a,f10.02a
+6.3,"Angerona, W. Va.|BO_ANGERONA_WV",0,E,f8.38a,f9.51a
+8.0,"Evans, W. Va.|BO_EVANS_WV",0,E,f8.43a,f9.44a
+9.0,"Wesley Church, W. Va.|BO_WESLEY_CHURCH_WV",0,E,f8.46a,f9.40a
+9.8,"Parchment, W. Va.|BO_PARCHMENT_WV",0,E,f8.49a,f9.38a
+12.3,"Ripley, W. Va.|BO_RIPLEY_WV",1,E,9.00a,9.30a

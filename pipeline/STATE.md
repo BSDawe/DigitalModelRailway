@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 492). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 23 December 2026 (Version 493). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -132,6 +132,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `rdg_build` | rdg_001 - (the Reading), rbo_001 (the B. & O.'s trains Philadelphia, 24th and Chestnut - Communipaw) | lv_build, prr_build | timetables_rdg/r*.csv, specs.json, written by `python3 -W ignore tools/rdg_lines.py` from timetables_rdg/src (stations: timetables_rdg/lines.json); it runs tools/prr_places.py and prr_lines.py with RAIL_SYS=rdg: the way to do another railway with many divisions; track: rdg_track.py, traces/rdg/ (tools/rdg_import.py) |
 | `cnj_build` | cnj_001 - (the Central Railroad of New Jersey) | rdg_build, prr_build, lv_build | timetables_cnj/cnj_*.csv, specs.json, written by `python3 -W ignore tools/cnj_lines.py` from timetables_cnj/src (tools/cnj_gen/; stations: timetables_cnj/lines.json); track: cnj_track.py, traces/cnj/ (tools/cnj_import.py) |
 | `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
+| `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
+| `sirt_build` | sirt_t, sirt_b, sirt_a (0 out, 1 in): the Staten Island Rapid Transit | bo_build | timetables_sirt/schedule.txt, traces/bo/bo.geojson; interurban style, B. & O. colour |
 | `hm_build` | hm_nw, hm_ne, hm_hw, hm_he, hm_ue, hm_uw, hm_je, hm_jw (Hudson & Manhattan, one line a direction; simulated) | prr_build, dlw_build | hm_build.py, timetables_hm/newark_connections.txt, traces/hm/njdot_path_rail_line.geojson |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -450,6 +452,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 493: the Baltimore & Ohio (bo_build, 34 lines, 184 trains), the Howard Street Tunnel wires, the Staten Island Rapid Transit (sirt_build, partly simulated), Louisville Central Station at 7th Street.
 - 492: the Pennsylvania's electrification by its 1947 map: Jamesburg, Columbia, Harrisburg - Wago Junction, the Delair bridge and Pavonia.
 - 491: Birdsboro's two Reading stations at Brendan's points, and the wye's east leg on his trace (pointed out by Charles Fulton).
 - 490: the Hudson & Manhattan (hm_build, 8 lines, simulated from headways, Newark trains fitted to the printed connections), on New Jersey's PATH trace.
@@ -535,7 +538,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 - 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
-- 398: Liberty Bell cars through over the P&W, Norristown - 69th Street (P&W colour), with the table's P&W times and day marks.
 
 ## After each version
 

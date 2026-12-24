@@ -1,0 +1,22 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 36 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=211 dir=down days="ex Sun" kind=motor
+#train col=c1 num=215 dir=down days="ex Sun" kind=motor
+#train col=c2 num=212 dir=up days="ex Sun" kind=motor
+#train col=c3 num=216 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Punxsutawney, Pa.|BO_PUNXSUTAWNEY_PA",1,E,7.20a,2.30p,10.25a,5.25p
+1.9,"Riker, Pa.|BO_RIKER_PA",0,E,7.26a,2.36p,10.17a,5.20p
+2.9,"Cloe, Pa.|BO_CLOE_PA",0,E,7.29a,2.39p,10.08a,5.12p
+5.0,"Rossiter, Pa.|BO_ROSSITER_PA",0,E,7.35a,2.45p,10.04a,5.08p
+6.6,"Juneau, Pa.|BO_JUNEAU_PA",0,E,7.39a,2.50p,10.00a,5.05p
+9.3,"Locust, Pa.|BO_LOCUST_PA",0,E,f7.44a,f2.56p,f9.54a,f4.59p
+12.7,"Savan, Pa.|BO_SAVAN_PA",0,E,7.50a,3.02p,9.46a,4.52p
+15.9,"Oak Tree, Pa.|BO_OAK_TREE_PA",0,E,f7.55a,f3.07p,f9.40a,f4.47p
+18.9,"Marion Center, Pa.|BO_MARION_CENTER_PA",0,E,8.02a,3.15p,9.35a,4.42p
+22.5,"Home, Pa.|BO_HOME_PA",0,E,8.08a,3.21p,9.28a,4.36p
+24.5,"Kimmel, Pa.|BO_KIMMEL_PA",0,E,f8.12a,f3.25p,f9.23a,f4.32p
+27.1,"Chambersville, Pa.|BO_CHAMBERSVILLE_PA",0,E,8.15a,3.28p,9.19a,4.27p
+28.5,"Cummings, Pa.|BO_CUMMINGS_PA",0,E,f8.18a,f3.31p,f9.16a,
+29.5,"Creekside, Pa.|BO_CREEKSIDE_PA",0,E,8.21a,3.34p,9.13a,4.22p
+31.2,"Ernest, Pa.|BO_ERNEST_PA",0,E,8.25a,3.38p,9.09a,4.18p
+36.1,"Indiana, Pa.|BO_INDIANA_PA",1,E,8.35a,3.50p,9.00a,4.10p

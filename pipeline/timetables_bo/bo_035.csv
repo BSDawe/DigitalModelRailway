@@ -1,0 +1,21 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 35 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=53 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pickens, W. Va.|BO_PICKENS_WV",1,E,8.00a,3.35p
+3.3,"Silica, W. Va.|BO_SILICA_WV",0,E,f8.07a,f3.22p
+4.1,"Suncrest, W. Va.|BO_SUNCREST_WV",0,E,f8.09a,f3.19p
+4.9,"Arvondale, W. Va.|BO_ARVONDALE_WV",0,E,f8.11a,f3.16p
+6.9,"Craddock, W. Va.|BO_CRADDOCK_WV",0,E,f8.16a,f3.10p
+9.3,"Newlon, W. Va.|BO_NEWLON_WV",0,E,f8.27a,f3.03p
+9.9,"Selbyville, W. Va.|BO_SELBYVILLE_WV",0,E,f8.30a,3.00p
+13.0,"Alexander, W. Va.|BO_ALEXANDER_WV",0,E,8.40a,2.45p
+14.9,"Taylor and Gould, W. Va.|BO_TAYLOR_AND_GOULD_WV",0,E,f8.45a,f2.37p
+16.5,"Alton, W. Va.|BO_ALTON_WV",0,E,f8.48a,f2.33p
+19.9,"Imperial, W. Va.|BO_IMPERIAL_WV",0,E,f8.56a,f2.22p
+21.8,"Ten Mile, W. Va.|BO_TEN_MILE_WV",0,E,9.04a,2.16p
+26.6,"Sago, W. Va.|BO_SAGO_WV",0,E,9.17a,f2.01p
+29.3,"Hampton, W. Va.|BO_HAMPTON_WV",0,E,f9.26a,f1.54p
+31.9,"Tennerton, W. Va.|BO_TENNERTON_WV",0,E,f9.31a,f1.47p
+32.9,"South Buckhannon, W. Va.|BO_SOUTH_BUCKHANNON_WV",0,E,f9.34a,f1.44p
+34.5,"Buckhannon, W. Va.|BO_BUCKHANNON_WV",1,E,9.45a,1.40p

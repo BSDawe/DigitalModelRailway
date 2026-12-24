@@ -52,7 +52,8 @@ R3 = R("0.0 Baltimore (Mt. Royal)|1.5 Baltimore (Camden)|3.6 Mt. Winans|5.6 Lans
 two(o, 'b03', 'Baltimore - Washington - Cumberland', 'Cumberland - Washington - Baltimore', R3, '''511 D a 4.50 5.10 -13 6.00
 107 Y a - 5.20 -2 .30 f.36 .41 -2 .49 -4 6.03 .15
 139 W a - 5.25 - f.32 f.39 f.49 .53 f.55 .58 6.10 f.18 f.24 f.32 f.38 .44 7.05
-109-11 D a 5.40 .45 -2 .55 -4 6.07 -5 .30 .40 .55 -2 7.35 .56 - 8.07 .25 .47 -2 9.23 -4 10.01 - s.14 .38
+109 D a 5.40 .45 -2 .55 -4 6.07 -5 .30
+11 D a -16 6.40 .55 -2 7.35 .56 - 8.07 .25 .47 -2 9.23 -4 10.01 - s.14 .38
 143 Y a 6.10 .15 -2 .25 - .34 - .37 .42 -5 7.10
 145 Y a 6.38 .45 -2 .55 -4 7.07 -5 .30
 75 D a 7.00 .05 -13 .50 8.00 .13 -7 9.23
@@ -60,7 +61,8 @@ two(o, 'b03', 'Baltimore - Washington - Cumberland', 'Cumberland - Washington - 
 21 D a 8.52 9.00 -13 .45 10.05 .18 -5 11.11 - .36 -10 1.10
 149 D a - 10.00 -4 .17 -2 .26 -5 .50
 509 D a 10.48 .55 -13 11.40
-27-9 D a 11.37 .44 -13 12.30 1.00 .14 -3 2.00 - .11 .22 .43 -2 3.13 -4 .50 -2 4.26
+27 D a 11.37 .44 -13 12.30
+9 D p -16 1.00 .14 -3 2.00 - .11 .22 .43 -2 3.13 -4 .50 -2 4.26
 151 D p - 12.45 -2 .55 -4 1.07 -5 .30
 651 K p - 1.00 f.04 f.09 .17 f.28 .33 - f.37 .44 -3 f.58 - 2.10
 153 W p - 1.40 -2 .50 .56 2.00 - f.04 .10 -5 .35
@@ -85,7 +87,8 @@ two(o, 'b03', 'Baltimore - Washington - Cumberland', 'Cumberland - Washington - 
 38 W a -15 4.30 .39 5.12 .22 .42 6.00
 144 W a -20 6.05 -5 .25 -2 .32 f.36 .47 .55 - 7.05
 146 W a -20 6.25 - .35 -3 .46 -7 7.10
-10-510 D a 2.57 -10 4.31 .49 5.01 - .12 -3 .57 6.15 7.00 -13 .38 .46
+10 D a 2.57 -10 4.31 .49 5.01 - .12 -3 .57 6.15
+510 D a -20 7.00 -13 .38 .46
 78 W a -15 5.35 .45 6.20 .31 .50 7.05
 80 D a 3.55 -10 5.38 -7 7.00 .20
 18 D a 4.08 -10 5.50 -7 7.10 .30 .45 -13 8.25
@@ -123,7 +126,7 @@ two(o, 'b17', 'Brunswick - Hagerstown', 'Hagerstown - Brunswick', R17, '73 W a 9
 R7 = R("0.0 Brunswick|3.2 Weverton|6.1 Harper's Ferry ar|6.1 Harper's Ferry lv|10.2 Millville|12.2 Halltown|16.4 Charles Town|19.6 Aldridge|24.1 Summit Point|28.5 Wadesville|32.9 Stephenson|37.8 Winchester|41.8 Kernstown|43.7 Bartonville|45.4 Stephens City|50.3 Middletown|52.1 Cedar Creek|55.4 Capon Road|56.5 Strasburg Junction|57.5 Strasburg")
 two(o, 'b07', 'Brunswick - Strasburg', 'Strasburg - Brunswick', R7, '55 W a 9.35 f.40 .45 .48 .55 .59 10.07 f.12 .20 f.27 f.34 .50 f.58 f11.02 .06 .15 f.19 f.27 .30 .35', '54 W p 4.50 5.00 f.02 f.07 .11 f.19 f.22 f.26 .38 .46 f.53 6.04 f.10 .21 .29 .34 .42 .44 f.49 .54')
 save('t03_t06_t07_t17.txt', ['Tables 3 (Baltimore - Washington - Cumberland, two pages), 6 (Baltimore - Mount Airy; Frederick - Point of Rocks), 7 (Harper\'s Ferry - Strasburg), 17 (Washington County Branch).',
- 'Double headings: 109-11 = 109 to Washington, 11 beyond (the Baltimore part of 11); 27-9 = 27 and 9; 45-77, 5-25, 1-15, 3-23, 167-79 = the first to Washington, the second from there (entered apart); 10-510, 26-6, 734-4, 12-528 the same eastward.',
+ 'Double headings: 109-11 = 109 to Washington, 11 beyond (the Baltimore part of 11); 27-9 = 27 and 9; 45-77, 5-25, 1-15, 3-23, 167-79 = the first to Washington, the second from there (entered apart); 109-11, 27-9, 10-510, 26-6, 734-4, 12-528 the same eastward.',
  'NAMES: 75 / 76 The Cincinnatian, 21 / 22 The Washingtonian, 25 / 26 The Columbian, 19 / 20 The Ambassador, 15 Blue Ridge Limited, 17 / 18 Cleveland Night Express, 23 The West Virginian, 10 Washington Express; the rest as Table 1.',
  'Days: Y = the sign a (except Saturday, Sunday and holidays) or h (except Saturday and Sunday). 37 and 38 do not run on the Fourth of July (a Sunday in 1948). S before a time: Sunday only; K: flag stop, Saturday only; s: Sunday only (5, 25 at Martinsburg: on notice); d: to discharge.',
  'As printed: 75, 5, 25, 1 and 3 have no time at Cumberland here (75, 1 and 3 go to Parkersburg: pages to come); 2, 4 and 76 come from there. 159: Laurel 5.30, Muirkirk 5.59 (3.7 miles in 29 minutes); 156 waits the same way.',
@@ -178,38 +181,38 @@ save('t08_t09.txt', ['Tables 8 (Cumberland - Pittsburgh) and 9 (Pittsburgh - Ver
 
 # ---------------------------------------------------------------- Table 13
 o = []
-R13 = R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|57.2 Lowellville|65.5 Youngstown|85.1 Newton Falls|91.2 Apco|99.6 Ravenna|106.7 Kent|113.6 Cuyahoga Falls|118.7 Akron (Union Station)|126.1 Barberton|133.0 Warwick|141.1 Rittman|144.9 Sterling|154.7 Lodi|181.7 Greenwich|193.2 Willard ar|193.2 Willard lv|217.4 Tiffin|229.9 Fostoria|243.8 North Baltimore|255.6 Deshler|267.8 Holgate|280.6 Defiance|301.1 Hicksville|317.9 Auburn|321.1 Garrett ar|321.1 Garrett lv|336.6 Albion|343.2 Kimmell|346.6 Cromwell|351.4 Wawasee|353.7 Syracuse|367.0 Nappanee|374.6 Bremen|382.9 La Paz|392.3 Walkerton|400.3 Kingsbury|406.9 Wellsboro|438.1 Gary|444.6 Indiana Harbor|452.2 South Chicago|461.9 Chicago (63rd Street)|471.4 Chicago (Grand Central Station)')
-two(o, 'b13', 'Pittsburgh - Chicago', 'Chicago - Pittsburgh', R13, '''9 D p 8.50 10.00 - .25 -5 11.40 -6 1.05 .20 c.46 c2.02 - .32 - c3.00 -2 .45 2.50 -11 r4.55 - 5.16 .35 6.00
-45 D a -17 1.30 .58 2.16 - 3.00 - .27 - 4.05 .10 3.15 -4 f4.02 .20 - f.38 f.50 f.59 f5.09 .50 - 6.11 .30 .55
-7 D a 6.40 7.50 - 8.15 -5 9.15 f.25 -5 10.33 .38 11.04 .20 - .51 - 12.19 -2 .57 12.02 -11 f1.48 - 2.09 .30 .55
-15 D a 2.42 3.47 - 4.12 -2 d.50 d.58 - 5.35 f.45 - f6.05 -3 7.03 .08 .36 .53 8.10 .26 c.41 .57 f9.19 c.38 .42 8.45 9.13 -2 c.28 c.33 c.49 .59 d10.10 -3 f11.25 - .46 12.05 .30
-19 D a 12.54 -2 2.13 -5 3.10 -6 4.30 .35 - z5.14
-25 D p 11.35 -20 4.21 -4 5.23 4.27 -11 o6.20 - .46 7.02 .25
-5 D p 11.20 -25 5.05 4.09 -11 r6.07 - .28 .49 7.15''', '''10 D a 10.40 11.03 .22 - .41 f12.08 f.14 f.20 f.29 .38 .49 1.06 f.11 -2 .27 .50 2.55 3.03 .23 .48 - 4.17 .32 .50 5.15 .48 .55 -3 6.46 - 7.05 .25 - v.41 v.50 -2 8.35 - 9.05 10.18
-20 D p -24 d8.18 d.32 .59 9.04 -6 10.20 -2 y.42 -2 11.20 - .45 1.00
-26 D p 3.50 4.13 .31 - h.50 -3 h5.39 -7 6.33 7.38 -2 q8.14 -3 q9.00 q.18 .50 .55 -6 11.08 -5 12.08 -2 1.36
-6 D p 4.15 .38 .55 - l5.15 -3 l6.06 - y.21 -5 7.01 8.05 -6 V9.26 V.40 10.08 .13 -6 11.25 -5 12.20 -2 1.48
+R13 = R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|47.2 New Castle (B. & O.)|57.2 Lowellville|65.5 Youngstown|85.1 Newton Falls|91.2 Apco|99.6 Ravenna|106.7 Kent|113.6 Cuyahoga Falls|118.7 Akron (Union Station)|126.1 Barberton|133.0 Warwick|141.1 Rittman|144.9 Sterling|154.7 Lodi|181.7 Greenwich|193.2 Willard ar|193.2 Willard lv|217.4 Tiffin|229.9 Fostoria|243.8 North Baltimore|255.6 Deshler|267.8 Holgate|280.6 Defiance|301.1 Hicksville|317.9 Auburn|321.1 Garrett ar|321.1 Garrett lv|336.6 Albion|343.2 Kimmell|346.6 Cromwell|351.4 Wawasee|353.7 Syracuse|367.0 Nappanee|374.6 Bremen|382.9 La Paz|392.3 Walkerton|400.3 Kingsbury|406.9 Wellsboro|438.1 Gary|444.6 Indiana Harbor|452.2 South Chicago|461.9 Chicago (63rd Street)|471.4 Chicago (Grand Central Station)')
+two(o, 'b13', 'Pittsburgh - Chicago', 'Chicago - Pittsburgh', R13, '''9 D p 8.50 10.00 -2 .25 -5 11.40 -6 1.05 .20 c.46 c2.02 - .32 - c3.00 -2 3.45 2.50 -4 v3.30 -2 v.58 -3 r4.55 q5.07 .16 .35 6.00
+45 D a -18 1.30 .58 2.16 - 3.00 - .27 - 4.05 .10 3.15 -4 f4.02 .20 - f.38 f.50 f.59 f5.09 .50 - 6.11 .30 .55
+7 D a 6.40 7.50 -2 8.15 -5 9.15 f.25 -5 10.33 .38 11.04 .20 - .51 - 12.19 -2 .57 12.02 -11 f1.48 - 2.09 .30 .55
+15 D a 2.42 3.47 -2 4.12 -2 d.50 d.58 - 5.35 f.45 - f6.05 -3 7.03 .08 .36 .53 8.10 .26 c.41 .57 f9.19 c.38 .42 8.45 9.13 -2 c.28 c.33 c.49 .59 d10.10 -3 f11.25 - .46 12.05 .30
+19 D a 12.54 -3 2.13 -5 3.10 -6 4.30 .35 - z5.14
+25 D p 11.35 -21 4.21 -4 5.23 4.27 -7 e5.26 -3 o6.20 - .46 7.02 .25
+5 D p 11.20 -26 5.05 4.09 -5 j.53 - e5.08 -3 r6.07 - .28 .49 7.15''', '''10 D a 10.40 11.03 .22 e.32 .41 f12.08 f.14 f.20 f.29 .38 .49 1.06 f.11 -2 .27 .50 2.55 3.03 .23 .48 - 4.17 .32 .50 5.15 .48 .55 -3 6.46 - 7.05 .25 - v.41 v.50 -2 8.35 -2 9.05 10.18
+20 D p -24 d8.18 d.32 .59 9.04 -6 10.20 -2 y.42 -2 11.20 -2 .45 1.00
+26 D p 3.50 4.13 .31 - h.50 -3 h5.39 -7 6.33 7.38 -2 q8.14 -3 q9.00 q.18 .50 .55 -6 11.08 -5 12.08 -3 1.36
+6 D p 4.15 .38 .55 - l5.15 -3 l6.06 - y.21 -5 7.01 8.05 -6 V9.26 V.40 10.08 .13 -6 11.25 -5 12.20 -3 1.48
 46 D p 8.45 9.08 .26 f.36 .47 -2 d10.41 - d11.03 .12 d.29 -4 12.10 1.17 f.22 - 2.03 - .37 - 3.08 .27 .57
-8 D p 10.00 .23 .40 - 11.00 -11 12.41 1.46 -4 2.53 -3 4.05 .10 -6 5.25 - V.40 -3 6.25 - .50 8.00
+8 D p 10.00 .23 .40 - 11.00 -11 12.41 1.46 -4 2.53 -3 4.05 .10 -6 5.25 - V.40 -3 6.25 -2 .50 8.00
 32 D p 10.45 -15 1.45 2.53 3.00 .21 .50 - 4.40 M.54 5.22 .45 6.25 .40 - f7.20 - f.35 - 8.00 .45 - 9.10 .25 - .50 10.30 - 11.05''')
 i = next(i for i, l in enumerate(o) if l.startswith('321.1 | Garrett lv')); o.insert(i, '@tz C')
 j = [i for i, l in enumerate(o) if l.startswith('471.4')][1]; o.insert(j, '@tz C'); k = next(i for i in range(j, len(o)) if o[i].startswith('321.1 | Garrett ar')); o.insert(k, '@tz E')
-R13b = R('0.0 Pittsburgh (B. & O. Station)|7.8 Millvale|9.8 Etna|10.5 West Etna|12.9 Glenshaw|15.2 Allison Park|17.3 Sample|19.1 Wildwood|21.8 Gibsonia|23.5 Bakerstown|25.4 Valencia|27.4 Mars|30.3 Callery|33.4 Evans City|37.7 Harmony|39.1 Zelienople|42.8 Fombell|49.9 Ellwood City|53.5 Chewton|59.0 New Castle')
+R13b = R('0.0 Pittsburgh (B. & O. Station)|7.8 Millvale|9.8 Etna|10.5 West Etna|12.9 Glenshaw|15.2 Allison Park|17.3 Sample|19.1 Wildwood|21.8 Gibsonia|23.5 Bakerstown|25.4 Valencia|27.4 Mars|30.3 Callery|33.4 Evans City|37.7 Harmony|39.1 Zelienople|42.8 Fombell|49.9 Ellwood City|53.5 Chewton|59.0 New Castle (B. & O.)')
 two(o, 'b13b', 'Pittsburgh - Evans City - Ellwood City', 'New Castle - Ellwood City - Pittsburgh', R13b, '''55 W p 4.25 f.40 .44 .46 .50 .55 f.59 5.04 .11 .16 .19 .25 .31 .36 f.43 .47 f.52 6.05
-521 D a 9.05 -8 f.47 - f.53 f.58 f10.03
-501 D p 9.00 -8 f.42 - f.48 f.53 f.58''', '''56 W a -2 5.00 f.12 .18 f.21 .29 .34 .40 f.45 f.49 f.53 f.59 f6.03 .08 f.14 .19 .21 f.25 .50
-530 D a -6 f6.57 f7.02 f.08 -10 8.05
-510 D p -6 f7.21 .26 .32 - f.40 f.44 f.50 - f.58 f8.02 - f.10 - .35
+52 D a 9.05 -8 f.47 - f.53 f.58 f10.03
+50 D p 9.00 -8 f.42 - f.48 f.53 f.58''', '''56 W a -2 5.00 f.12 .18 f.21 .29 .34 .40 f.45 f.49 f.53 f.59 f6.03 .08 f.14 .19 .21 f.25 .50
+53 D a -6 f6.57 f7.02 f.08 -10 8.05
+51 D p -6 f7.21 .26 .32 - f.40 f.44 f.50 - f.58 f8.02 - f.10 - .35
 32 D a 11.05 - .39 - .58 - 12.12 f.19 f.26 - p.37 -8 1.30''')
 two(o, 'b13c', 'Pittsburgh - Akron - Cleveland', 'Cleveland - Akron - Pittsburgh', R('0.0 Pittsburgh (P. & L. E. Station)|65.5 Youngstown|122.1 Akron (Howard Street)|156.7 Cleveland (Union Terminal)'), '17 D a 3.45 5.10 6.22 7.35', '18 D p 8.15 9.20 10.25 11.55')
-two(o, 'b13d', 'Pittsburgh - Youngstown - Cleveland by the Erie', 'Cleveland - Youngstown - Pittsburgh by the Erie', R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|65.5 Youngstown|126.0 Cleveland (93d Street)|131.0 Cleveland (Erie Station)'), '21 D p 6.00 u7.06 u.40 9.11 .25', '22 D a 7.00 .13 u8.40 u9.05 10.15')
-two(o, 'b13t', 'Fostoria - Bowling Green - Toledo - Detroit', 'Detroit - Toledo - Bowling Green - Fostoria', R('229.9 Fostoria|243.8 North Baltimore|256.4 Bowling Green|277.0 Toledo|334.6 Detroit (Michigan Central Station)'), '19 D a 5.14 - .51 6.30 7.50', '20 D p 5.45 7.05 h.42 - d8.18')
+two(o, 'b13d', 'Pittsburgh - Youngstown - Cleveland by the Erie', 'Cleveland - Youngstown - Pittsburgh by the Erie', R('0.0 Pittsburgh (P. & L. E. Station)|47.2 New Castle|65.5 Youngstown (P. & L. E.)|126.0 Cleveland (93d Street)|131.0 Cleveland (Erie Station)'), '21 D p 6.00 u7.06 u.40 9.11 .25', '22 D a 7.00 .13 u8.40 u9.05 10.15')
+two(o, 'b13t', 'Fostoria - Bowling Green - Toledo - Detroit', 'Detroit - Toledo - Bowling Green - Fostoria', R('229.9 Fostoria|243.8 North Baltimore|256.4 Bowling Green|277.0 Toledo|300.8 Monroe|334.6 Detroit (Michigan Central Station)'), '19 D a 5.14 - .51 6.30 a7.08 .50', '20 D p 5.45 a6.30 7.05 h.42 - d8.18')
 save('t13.txt', ['Table 13 (Pittsburgh - Akron - Chicago; Pittsburgh - Butler line - Ellwood City; Pittsburgh - Cleveland; to Detroit). Garrett and west in CENTRAL TIME.',
- 'Misprint: No. 9 arrives Garrett 2.45 E.T. between Defiance 3.00 and its leaving at 2.50 C.T. (3.50 E.T.): 3.45.',
- '9 stops at Ravenna and Kent, Barberton and Rittman to leave passengers from Pittsburgh and east, Syracuse and La Paz to discharge, without times: left out; so 25, 5 (La Paz, Nappanee) and 10 (Indiana Harbor). 32 at North Baltimore Mondays only (M).',
- '45 / 46: an air-conditioned coach only; the Wheeling - Chicago cars go in 9 from Willard. 45 comes from Wheeling and Newark (Table 14); Newark - Willard in a table still to come.',
- '521 / 501 and 530 / 510 run to and from Butler: they are 52, 50 and 53, 51 (Table 25, the same times). 32: New Castle to the B. & O. Station by Ellwood City. 21 / 22 run over the P. & L. E. to Youngstown and the Erie to Cleveland; their miles beyond Youngstown, and Ellwood City - New Castle, are Claude\'s.',
- 'The Ellwood City rows of the P. & L. E. trains are buses. Not entered: the Deshler - Toledo - Detroit connections printed in the columns of 9 (4.40, 5.30, 7.20 a.m.), 7 (2.00, 3.05 p.m.; Detroit 7.10), 46 and 8 (Detroit 11.55 p.m., Toledo 1.30, Deshler 2.25 a.m.) and 32 / Sunday 4.45 - 5.40 p.m.: they belong to the Cincinnati - Toledo - Detroit table.',
+ 'Misprint: No. 9 arrives Garrett 2.45 E.T.: 3.45, as in Table 33.',
+ '9 stops at Ravenna and Kent, Barberton and Rittman to leave passengers from Pittsburgh and east, without times: left out. Table 33 (Wheeling - Newark - Willard - Chicago) prints the times of its conditional stops farther west, and those of 5, 10 and 25: used. 32 at North Baltimore Mondays only (M).',
+ '45 / 46: an air-conditioned coach only; the Wheeling - Chicago cars go in 9 from Willard. 45 comes from Wheeling and Newark (Table 14); Newark - Willard: Table 33.',
+ 'The Butler trains are printed 521 / 501 and 530 / 510: entered as 52, 50 and 53, 51 (Table 25, the same times). 32: New Castle to the B. & O. Station by Ellwood City. 21 / 22 run over the P. & L. E. to Youngstown and the Erie to Cleveland; their miles beyond Youngstown, and Ellwood City - New Castle, are Claude\'s.',
+ 'The Ellwood City rows of the P. & L. E. trains are buses. Not entered: the Deshler - Toledo - Detroit connections printed in the columns of 9 (4.40, 5.30, 7.20 a.m.), 7 (2.00, 3.05 p.m.; Detroit 7.10), 46 and 8 (Detroit 11.55 p.m., Toledo 1.30, Deshler 2.25 a.m.) and 32 / Sunday 4.45 - 5.40 p.m.: they are the trains of Table 50.',
  'The Cleveland (Erie Station) times in the columns of 5, 7, 8, 9 and 10 are a connecting service by the P. & L. E. and the Erie.'], o)
 
 # ---------------------------------------------------------------- Tables 14, 15
@@ -274,6 +277,134 @@ two(o, 'b27', 'Punxsutawney - Indiana', 'Indiana - Punxsutawney', R('0.0 Punxsut
 216 W p 4.10 .18 .22 - .27 f.32 .36 .42 f.47 .52 f.59 5.05 .08 .12 .20 .25''')
 two(o, 'b28', 'Addison - Galeton', 'Galeton - Addison', R('0.0 Addison|4.9 Freeman|6.8 Van Vleet|8.9 Nichols|14.2 Elkland|15.9 Osceola|21.2 Knoxville|24.0 Phillips|24.9 Cowanesque|27.0 Westfield|31.0 Sabinsville|35.6 Davis|40.3 Gaines|41.2 Gaines Junction|41.4 Watrous|45.2 Galeton (Bridge Street)|45.8 Galeton'), '79 D p 4.45 f.55 f5.01 f.05 .18 .23 .35 f.41 .45 .49 .59 f6.11 .20 .23 .24 f.38 .40', '78 D p 1.00 .01 .11 .12 .15 f.24 .36 .46 .52 f.55 2.03 .14 .20 f.34 f.39 f.44 3.00')
 save('t25_t27_t28_t30.txt', ['Tables 25 (Pittsburgh - East Salamanca - Buffalo and Rochester), 27 (Punxsutawney - Indiana), 28 (Addison - Galeton), 30 (Rochester - Perry).',
- '50 / 150 and 52 / 152 divide at East Salamanca, 51 / 151 and 53 / 153 unite there. 67 and 68 run Rochester - Perry (the main line part in Table 25). Local trains Pittsburgh - Butler: Table 34, to come.',
+ '50 / 150 and 52 / 152 divide at East Salamanca, 51 / 151 and 53 / 153 unite there. 67 and 68 run Rochester - Perry (the main line part in Table 25). Evans City - Butler: Table 34.',
  '211, 212, 215, 216 are motor trains (signed so). Signs b (150), c, z, d, a: conditional stops or Sunday flag stops; b also for the natural sign (daily except Sunday), 151 and 152 at D. L. & W. Junction.',
  'Table 29 (Genesee Dock - Cobourg, the Ontario Car Ferry, daily June 30 - September 12): on the map already (locf).'], o)
+
+# ================================================================ by station name: "Name time" or "Name arrival/departure"
+def nm(rows, t):
+    names = [x[1] for x in rows]; out = ['-'] * len(rows); k = 0
+    for x in t.split(','):
+        n, v = x.strip().rsplit(' ', 1)
+        try: k = next(i for i in range(k, len(names)) if names[i].startswith(n))
+        except StopIteration: raise SystemExit(f'no {n!r} after {names[k]!r}')
+        for y in v.split('/'): out[k] = y; k += 1
+    return ' '.join(out)
+def tab(o, key, title, back, rows, a, b, tz='E'):
+    """tz: E, C, or (name of the first Central row going forward)"""
+    for sfx, ti, rr, cc in ((key + 'w', title, rows, a), (key + 'e', back, rv(rows), b)):
+        q = []; T(sfx, ti, rr, [(n, {'D': D, 'W': W, 'S': S}[d], h, nm(rr, t)) for n, d, h, t in (l.split(None, 3) for l in cc.strip().split('\n'))], q)
+        if tz == 'C': q = [l.replace('@section A E', '@section A C') for l in q]
+        elif tz != 'E':
+            i = next(i for i, l in enumerate(q) if ' | ' + tz in l)
+            if sfx[-1] == 'w': q.insert(i, '@tz C')
+            else: q = [l.replace('@section A E', '@section A C') for l in q]; q.insert(i + 1, '@tz E')
+        o += q
+# ---------------------------------------------------------------- Tables 33, 34
+o = []
+tab(o, 'b33', 'Newark - Willard', 'Willard - Newark', R('108.8 Newark, Ohio|114.2 Vanatta|117.3 St. Louisville|122.1 Utica, Ohio|133.6 Mt. Vernon|140.5 Fredericktown|145.0 Ankenytown|151.0 Butler, Ohio|156.3 Bellville|162.0 Lexington, Ohio|170.1 Mansfield|181.7 Shelby|182.4 Shelby Junction|190.1 Plymouth|193.2 New Haven, Ohio|195.8 Willard'),
+ '45 D p Newark 10.05, Mt. Vernon .45, Mansfield 11.48, Shelby 12.15, Willard .40', '46 D a Willard 4.12, Plymouth .23, Shelby .40, Mansfield 5.03, Butler f.32, Fredericktown f.47, Mt. Vernon 6.03, Utica .20, Newark .42')
+tab(o, 'b34', 'Pittsburgh - Butler', 'Butler - Pittsburgh', R('0.0 Pittsburgh (B. & O. Station)|30.3 Callery|33.4 Evans City|40.4 Buhls|44.2 Ribold|46.2 Renfrew|49.6 Mackin|52.4 Butler'),
+ """52 D a Pittsburgh 9.05, Callery f.58, Evans City f10.03, Buhls f.15, Ribold b.21, Renfrew f.25, Butler .40
+50 D p Pittsburgh 9.00, Callery f.53, Evans City f.58, Buhls f10.10, Butler .33""", """53 D a Butler 6.25, Renfrew f.35, Ribold f.39, Buhls f.44, Evans City f.57, Callery f7.02, Pittsburgh 8.05
+51 D p Butler 6.50, Renfrew f7.00, Ribold b.04, Buhls f.09, Evans City f.21, Callery .26, Pittsburgh 8.35""")
+save('t33_t34.txt', ['Tables 33 (Wheeling - Newark - Willard - Chicago: only Newark - Willard entered here, Nos. 45 and 46, the rest being Tables 13 and 14) and 34 (Pittsburgh - Butler).',
+ 'Table 34: 521, 501, 530, 510 are the main-line 52, 50, 53, 51 (Table 25). 510 at Renfrew is printed 7.09, after Ribold 7.04: 7.00 (Claude). Ribold: on signal, Saturday only. Evans City by Table 13\'s mile.'], o)
+# ---------------------------------------------------------------- Tables 35, 37, 38, 39
+o = []
+R35 = R("0.0 Cumberland|5.9 Amcelle|9.2 McKenzie|13.2 Rawlings|17.7 Dawson, Md.|23.3 Keyser|28.3 Piedmont, W. Va.|30.3 Bloomington|34.3 Bond|36.1 Frankville|41.3 Swanton|45.1 Altamont|47.9 Deer Park|51.3 Mountain Lake Park|53.9 Oakland|59.3 Hutton|59.9 Corinth|63.7 Terra Alta|69.0 Rodemer|72.3 Amblersburg|75.4 M. & K. Junction|76.1 Rowlesburg|80.6 Blaser|82.0 Tunnelton|83.7 West End|85.2 Austen|88.9 Newburg|90.1 Independence|91.5 Hardman|96.1 Thornton|101.4 Grafton ar|101.4 Grafton lv|109.4 Simpson|111.5 Flemington|113.4 Rosemont|119.0 Bridgeport, W. Va.|124.1 Clarksburg|128.2 Wilsonburg|131.4 Wolf Summit|135.5 Bristol|137.5 Salem|143.1 Long Run|148.3 Smithburg|151.3 West Union|154.3 Central|158.6 Greenwood|160.1 Toll Gate|163.5 Pennsboro|168.8 Ellenboro|173.6 Cornwallis|176.2 Cairo, W. Va.|178.3 Silver Run|183.2 Petroleum|186.2 Eaton|190.6 Walker|195.6 Kanawha|198.5 Davisville|204.8 Parkersburg (6th Street)")
+tab(o, 'b35', 'Cumberland - Grafton - Parkersburg', 'Parkersburg - Grafton - Cumberland', R35, """23 D a Cumberland 1.58, Keyser 2.34, Piedmont .50, Oakland 3.54, Terra 4.20, M. & K. f.42, Tunnelton f5.02, Newburg f.16, Grafton .42/.57, Clarksburg 6.45, Salem 7.07, Long f.14, West Union .27, Central f.32, Pennsboro .51, Ellenboro 8.02, Cornwallis f.10, Cairo f.15, Silver f.22, Petroleum f.31, Eaton f.37, Walker f.45, Kanawha f.54, Davisville f9.00, Parkersburg .25
+11 D a Cumberland 10.48, Keyser 11.23, Piedmont .34, Mountain 12.29, Oakland .39, Terra 1.00, M. & K. f.22, Tunnelton .41, Newburg f.55, Grafton 2.20/.30, Clarksburg 3.14, Salem .36, West Union 4.01, Pennsboro .25, Walker t5.15, Parkersburg .38
+75 D a Keyser 11.01, Grafton 1.13/.18, Clarksburg .53, Parkersburg 3.42
+1 D p Keyser 9.57, Oakland a10.57, Grafton 12.23/.28, Clarksburg z1.05, Parkersburg 3.12
+3 D a Keyser 12.49, Grafton 3.08/.13, Clarksburg .52, Parkersburg 5.56""", """4 D a Parkersburg 1.41, Clarksburg 3.47, Grafton 4.25/.33, Piedmont b6.49, Keyser 7.00
+30 D a Parkersburg 4.20, Davisville f.36, Kanawha f.41, Walker .50, Eaton f.57, Petroleum 5.03, Silver f.15, Cairo .20, Cornwallis .27, Ellenboro .40, Pennsboro .51, Toll f.54, Greenwood f.58, Central f6.09, West Union .16, Smithburg f.22, Long f.31, Salem .44, Bristol f.48, Wolf f.56, Wilsonburg f7.01, Clarksburg .30, Bridgeport .45, Rosemont f.54, Flemington 8.01, Simpson f.08, Grafton .40/.57, Thornton f9.08, Hardman f.16, Independence f.19, Newburg .22, Austen f.31, West End f.36, Tunnelton .41, Blaser f.44, Rowlesburg .53, M. & K. .57, Amblersburg f10.08, Rodemer f.18, Terra .36, Corinth f.42, Hutton f.44, Oakland .56, Mountain 11.02, Deer f.10, Altamont f.18, Swanton f.26, Frankville f.36, Bond f.42, Bloomington f.48, Piedmont .54, Keyser 12.04, Dawson f.11, Rawlings f.19, Cumberland .45
+76 D p Parkersburg 12.30, Clarksburg 2.17, Grafton .53/.58, Keyser 5.12
+12 D p Parkersburg 2.15, Pennsboro 3.30, West Union .50, Salem 4.13, Clarksburg .41, Grafton 5.17/.25, Newburg f.44, Tunnelton f6.03, M. & K. .18, Terra .50, Oakland 7.06, Piedmont .52, Keyser 8.02, Cumberland .36
+24 D p Parkersburg 7.45, Davisville f.58, Kanawha f8.02, Walker f.11, Eaton f.17, Petroleum f.21, Silver f.30, Cairo f.34, Cornwallis f.38, Ellenboro .49, Pennsboro 9.00, Central f.15, West Union .20, Long f.33, Salem .43, Clarksburg 10.12, Grafton .50/.55, Newburg f11.15, Tunnelton f.35, Rowlesburg f.47, M. & K. .51, Terra 12.27, Oakland .44, Mountain f.49, Piedmont 1.37, Keyser .48, Cumberland 2.25
+2 D p Parkersburg 10.24, Clarksburg 12.28, Grafton 1.12/.22, Keyser 4.03""")
+tab(o, 'b37', 'Buckhannon - Pickens', 'Pickens - Buckhannon', R('0.0 Buckhannon|1.6 South Buckhannon|2.6 Tennerton|5.2 Hampton|7.9 Sago|12.7 Ten Mile|14.6 Imperial|18.0 Alton|19.6 Taylor and Gould|21.5 Alexander|24.6 Selbyville|25.2 Newlon|27.6 Craddock|29.6 Arvondale|30.4 Suncrest|31.2 Silica|34.5 Pickens'),
+ '53 W p Buckhannon 1.40, South f.44, Tennerton f.47, Hampton f.54, Sago f2.01, Ten .16, Imperial f.22, Alton f.33, Taylor f.37, Alexander .45, Selbyville 3.00, Newlon f.03, Craddock f.10, Arvondale f.16, Suncrest f.19, Silica f.22, Pickens .35',
+ '54 W a Pickens 8.00, Silica f.07, Suncrest f.09, Arvondale f.11, Craddock f.16, Newlon f.27, Selbyville f.30, Alexander .40, Taylor f.45, Alton f.48, Imperial f.56, Ten 9.04, Sago .17, Hampton f.26, Tennerton f.31, South f.34, Buckhannon .45')
+R38 = R("0.0 Grafton|10.8 Pleasant Creek|12.8 Berryburg Junction|14.4 Meriden|15.9 Philippi|19.8 Lillian|21.2 Tygart Junction|22.1 Carrollton|25.4 Century Junction|26.4 Boulder|29.4 Murphy|31.7 Peck's Run|34.0 Fishing Camp|34.9 Post Mill|37.8 Buckhannon|43.0 Hampton|47.0 Adrian|49.5 Abbott|53.9 Frenchton|59.2 Crawford|60.4 Walkersville|67.1 Chapman|70.7 Orlando|71.7 Orlando Junction|74.7 Burnsville Junction|77.6 Hyers|79.5 Gilmer|81.1 Bower|83.0 Copen|85.5 Arnette|89.0 Exchange|90.8 Chapelle|92.5 Pembroke|97.0 Gassaway|101.0 Shady Side|105.5 Frametown|109.5 Glendon, W. Va.|111.7 Strange Creek|115.0 Villa Nova|118.0 Groves|125.1 Otter|136.8 Dundon|137.9 Clay|141.4 Hartland|144.3 Elkhurst|145.9 Dorfee|148.8 Shelton|154.0 Marne|156.9 Camp|161.2 Porters|164.3 Queen Shoals|168.4 Clendennin|170.0 Reamer|171.7 Falling Rock|174.0 Walgrove|175.5 Blue Creek|178.6 Pinch|184.5 Barlow|188.8 Charleston (B. & O.)")
+two(o, 'b38', 'Grafton - Gassaway - Charleston', 'Charleston - Gassaway - Grafton', R38, '35 W a 9.25 .46 f.49 f.51 10.05 f.11 f.15 f.17 f.25 f.27 f.34 f.39 f.45 f.47 .53 f11.17 .27 f.32 .39 f.55 12.01 f.13 .20 f.22 .38 f.54 1.00 f.03 .09 f.13 .24 f.27 f.30 .45 f.53 2.03 f.10 .14 .20 f.26 .36 .56 3.03 f.09 f.15 f.18 f.24 f.36 f.42 .47 .53 4.06 f.10 .14 f.18 .22 f.28 f.40 .55',
+ '36 W a 7.05 f.13 f.24 .32 f.35 .40 f.44 .52 .59 8.06 f.11 f.16 f.29 f.35 f.38 f.44 .50 .58 9.19 f.33 .39 .45 f.49 .58 f10.08 .25 f.34 f.38 .42 f.52 .56 f11.00 .05 f.09 .20 f.26 .30 f.36 .48 f.55 12.10 f.18 .23 f.30 .50 f.55 f.57 f1.02 f.09 f.17 f.22 f.26 f.30 f.33 .48 f.53 f.55 2.00 .35')
+R39 = R('0.0 Burnsville Junction|0.2 Burnsville|2.3 Coger|7.1 Rollyson|8.7 Heaters|12.0 Shaversville|12.6 Flatwoods|15.0 Morrison|18.0 Gillespie|20.2 Holly|24.9 Centralia|26.6 Camp Run|28.0 Prestonia|33.5 Erbacon|35.8 Wainville|38.3 Arcola|41.3 Halo|44.5 Cowen|53.1 Camden-on-Gauley|54.1 Allingdale|60.7 Woodbine, W. Va.|62.6 Curtin|66.2 Holcomb|68.5 Fenwick|70.3 Dain|71.7 Richwood')
+two(o, 'b39', 'Burnsville Junction - Richwood', 'Richwood - Burnsville Junction', R39, '65 W p 1.10 .13 f.17 f.28 .41 f.50 f.57 f2.03 .11 f.16 .28 f.34 f.38 .58 f3.06 f.15 f.25 .40 4.00 .03 f.17 f.22 f.32 f.37 f.40 .45', '62 W a 7.40 f.45 f.50 f.55 f8.02 f.07 .21 .26 .48 f.54 f9.04 f.12 .22 f.38 f.44 .50 f10.02 .07 f.15 .23 f.26 .35 f.39 f.49 11.02 .05')
+save('t35_t37_t38_t39.txt', ['Tables 35 (Cumberland - Parkersburg), 37 (Buckhannon - Pickens), 38 (Grafton - Charleston), 39 (Burnsville Junction - Richwood).',
+ '75, 1, 3 and 76, 2, 4 have no time at Cumberland (Tables 3 and 35 alike). 23 ends and 24 / 30 begin at Parkersburg. The Fairmont rows are a limousine to Grafton and Clarksburg.',
+ 'Table 38\'s 35 / 36 are not the Pittsburgh - Cincinnati 35 / 36 of Table 14; Table 39\'s 65 not Table 15\'s. 65 leaves Burnsville Junction 1.10, 36 having come in at 12.38.', 'Signs a, b, t, z: conditional stops.'], o)
+# ---------------------------------------------------------------- Tables 42, 43, 44, 45, 47, 48
+o = []
+R42 = R("0.0 Parkersburg (6th Street)|1.3 Belpre|2.7 Rockland|5.7 Porterfield|8.4 Little Hocking|11.8 Torch Hill|13.9 Coolville|18.0 Frost's|21.3 Beebe|23.5 Stewart|25.6 Guysville|29.8 Canaanville|37.0 Athens|38.5 Grosvenor|41.4 Luhrig|44.0 New Marshfield|46.8 Mineral|48.9 Inghams|50.4 Moonville|52.0 Hope|55.7 Zaleski|58.9 Red Diamond|63.3 Dundas|67.7 Hamden|73.3 Richland|75.0 Byers|82.9 West Junction|85.4 Vigo|90.0 Schooleys|97.3 Chillicothe ar|97.3 Chillicothe lv|104.0 Anderson, Ohio|107.5 Musselman|110.2 Roxabel|114.6 Harpers|118.5 Lyndon|121.2 Greenfield|127.8 East Monroe|130.0 Leesburg|133.2 Highland|138.7 New Vienna|142.4 Farmers|145.1 Martinsville|150.3 Midland City|154.8 Blanchester|161.4 Pleasant Plain|164.1 Cozaddale|165.9 Hills|170.4 Loveland|181.8 Madisonville|183.4 Oakley|188.6 Winton Place|193.2 Cincinnati")
+tab(o, 'b42', 'Parkersburg - Cincinnati', 'Cincinnati - Parkersburg', R42, """11 D p Parkersburg 5.50, Athens 6.36, Hamden 7.15, Chillicothe .58/8.05, Greenfield .52, Blanchester f9.37, Oakley 10.18, Winton .27, Cincinnati .40
+75 D p Parkersburg 3.45, Athens 4.27, Chillicothe 5.32/.35, Oakley 7.07, Winton .16, Cincinnati .30
+3 D a Parkersburg 6.00, Athens .42, Hamden 7.16, Chillicothe .55/8.00, Greenfield .30, Blanchester d9.06, Oakley .44, Winton .53, Cincinnati 10.05
+1 D a Parkersburg 3.15, Athens .59, Chillicothe 5.07/.12, Oakley 6.51, Winton 7.01, Cincinnati .15""", """76 D a Cincinnati 8.45, Winton .55, Oakley 9.04, Chillicothe 10.32/.35, Athens 11.41, Parkersburg 12.28
+12 D a Cincinnati 9.05, Winton .15, Oakley .27, Loveland .48, Blanchester 10.18, Midland .30, New Vienna .48, Leesburg 11.00, Greenfield .18, Chillicothe .48/.55, Hamden 12.36, Athens 1.19, Parkersburg 2.08
+2 D p Cincinnati 6.20, Winton .29, Oakley .40, Greenfield f7.50, Chillicothe 8.18/.25, Hamden f.59, Athens 9.32, Parkersburg 10.21
+4 D p Cincinnati 9.25, Winton .35, Oakley .45, Blanchester d10.22, Greenfield .55, Chillicothe 11.28/.33, Athens 12.46, Parkersburg 1.36""")
+R43 = [x for x in R42 if x[0] <= 67.7] + R("67.7 Hamden lv|70.8 Wellston|73.8 Roads|79.7 Jackson|84.4 Keystone, Ohio|86.0 Camba|87.8 Banner|89.5 Clay, Ohio|92.6 Oak Hill|95.7 Black Fork Junction|97.2 Roman|99.2 Fire Brick|99.8 Eifort|101.8 Hale's Creek|102.9 Bloom Junction|103.3 Bloom|105.1 South Webster|107.9 Scioto Furnace|110.0 Gepharts|114.2 Slocums|117.1 Sciotoville|120.0 New Boston|122.8 Portsmouth (Waller Street)|123.6 Portsmouth (Market Street)")
+R43[23] = (67.7, 'Hamden ar')
+two(o, 'b43', 'Parkersburg - Hamden - Portsmouth', 'Portsmouth - Hamden - Parkersburg', R43, "43 W p 2.20 .25 f.28 .34 .39 .46 f.50 .58 f3.05 .10 .15 f.23 .36 f.39 f.45 .52 .59 f4.03 f.06 f.09 .19 f.25 .33 .43 5.05 .13 f.22 .41 f.50 f.53 f.57 f6.00 .07 .13 f.16 .20 .21 f.25 f.28 f.29 .33 .40 f.46 f.54 f7.00 f.08 f.16 .25",
+ "44 W a 7.30 f.35 f.42 f.49 f.55 f8.03 .08 .16 f.19 f.21 f.24 .28 .30 f.34 .37 .44 f.50 f.53 f.58 f9.01 .13 f.27 .40 .50 .54 10.05 f.13 .20 f.28 f.32 f.35 .41 .46 f.50 f.56 11.06 f.19 .26 .32 f.37 .44 f.51 .56 12.12 .20 .25 .35 .45")
+R44 = R("0.0 Zanesville|1.9 Fair Oaks|7.1 Sealover|9.3 Philo|13.7 Merriam|15.3 Stone, Ohio|18.0 Durant|19.2 Eagleport|23.6 Oil Spring|26.6 Malta (McConnelsville)|33.2 Hooksburg|36.1 Stockport|39.4 Roxbury, Ohio|43.4 Swift|45.6 Beckett|46.8 Relief|51.5 Waterford|56.3 Equity|61.0 Lowell|64.4 Rainbow|73.8 West Marietta|74.5 Marietta ar|74.5 Marietta lv|75.2 West Marietta|79.4 Moore's Junction|81.6 Gravel Bank|83.3 Constitution|84.9 Briggs|88.4 Belpre|89.7 Parkersburg (6th Street)")
+two(o, 'b44', 'Zanesville - Marietta - Parkersburg', 'Parkersburg - Marietta - Zanesville', R44, '56 W a 8.05 f.12 - .27 .37 f.40 f.45 f.48 f.55 9.05 f.20 .26 f.34 f.42 f.46 f.49 .57 f10.07 .17 f.25 .42 .52 .52 f.56 f11.01 f.05 f.10 f.15 .30 .35', '55 W p 4.00 .05 f.11 f.14 f.19 f.24 .28 .42 .42 .47 f5.08 .15 f.25 .35 f.45 f.49 f.54 6.04 .10 f.15 .30 f.37 f.47 f.50 f.55 7.00 .10 - .26 .40')
+tab(o, 'b45', 'North Vernon - Louisville', 'Louisville - North Vernon', R('0.0 North Vernon|6.7 Lovett|10.3 Commiskey|12.5 Paris|14.9 Deputy|20.1 Blocher|25.1 Lexington, Ind.|28.6 Nabb|30.1 Marysville, Ind.|33.4 Otisco|40.3 Charlestown|46.6 Watson|54.0 New Albany|57.6 Louisville'),
+ """59 D a North Vernon 5.55, Commiskey f6.09, Paris f.13, Deputy f.18, Lexington f.31, Nabb f.36, Marysville f.40, Charlestown f.57, New Albany 7.25, Louisville .40
+57 D a North Vernon 8.27, Charlestown f9.20, New Albany .50, Louisville 10.05
+51 D a North Vernon 11.02, Charlestown .49, New Albany 12.09, Louisville .20
+55 D p North Vernon 3.30, Charlestown f4.16, New Albany .35, Louisville .45
+63 D p North Vernon 7.24, New Albany 8.35, Louisville .50""", """54 D a Louisville 8.15, New Albany .25, Charlestown f.40, North Vernon 9.26
+50 D p Louisville 1.40, New Albany .50, Charlestown 2.07, North Vernon .55
+52 D p Louisville 5.15, New Albany .25, Charlestown .40, North Vernon 6.24
+58 D p Louisville 7.00, New Albany .10, North Vernon 8.14
+56 D p Louisville 11.35, New Albany .45, Charlestown f.59, North Vernon 12.47""", 'C')
+R47 = R("0.0 Cincinnati|0.7 Storrs|9.6 Delhi, Ohio|11.0 Fern Bank|12.2 Addyston|14.2 North Bend|17.4 Finney|18.2 Columbia Park|21.2 Lawrenceburg|24.9 Aurora, Ind.|26.4 Cochran|33.0 Dillsboro|36.5 Cold Springs|39.2 Moore's Hill|41.7 Milan, Ind.|44.3 Pierceville|46.5 Delaware, Ind.|50.6 Osgood|54.2 Dabney|57.2 Holton|61.2 Nebraska|64.7 Butlerville|67.5 Oakdale|71.3 North Vernon ar|71.3 North Vernon lv|77.9 Hayden|80.8 Fleming|86.3 Seymour|96.9 Brownstown|100.0 Vallonia|104.5 Medora|109.1 Sparksville|112.1 Fort Ritner|116.8 Tunnelton, Ind.|120.0 Rivervale|125.5 Mitchell|131.0 Georgia|137.1 Huron|140.5 Willow Valley|146.1 Shoals|154.6 Loogootee|159.1 Cannelburg|161.6 Montgomery|168.7 Washington, Ind.|175.8 Wheatland|182.3 Fritchton|187.6 Vincennes|197.5 Lawrenceville|201.5 Bridgeport, Ill.|207.3 Sumner|213.1 Claremont|219.3 Olney|227.1 Noble|234.2 Clay City|241.6 Flora|246.1 Kenner's|250.0 Xenia, Ill.|253.6 Greendale|258.4 Iuka|262.2 Bannister|266.8 Salem|272.6 Odin|276.3 Sandoval|280.3 Shattuc|285.6 Huey|289.8 Carlyle|293.4 Beckemeyer|298.5 Breese|302.7 Aviston|306.9 Trenton|310.6 Summerfield|313.5 Lebanon|319.3 O'Fallon|322.6 Furman|327.1 Caseyville|334.8 East St. Louis|338.1 St. Louis")
+tab(o, 'b47', 'Cincinnati - St. Louis', 'St. Louis - Cincinnati', R47, """63 D p Cincinnati 6.30, Lawrenceburg f6.02, Aurora f.08, Milan f.33, Osgood f.53, North Vernon 7.19
+61 W p Cincinnati 5.30, Delhi f.52, Fern f.54, Addyston f.56, North Bend f6.00, Finney f.04, Columbia f.05, Lawrenceburg 5.15, Aurora .25, Dillsboro .37, Cold f.42, Moore .47, Milan .53, Pierceville f.56, Delaware f.59, Osgood 6.05, Dabney f.10, Holton .14, Nebraska .19, Butlerville .24, Oakdale f.35, North Vernon .42/.52, Hayden f7.00, Fleming f.04, Seymour .09, Brownstown .23, Vallonia .29, Medora .37, Sparksville .45, Fort .50, Tunnelton f.57, Rivervale f8.03, Mitchell .20, Georgia f.28, Huron .36, Willow f.42, Shoals .52, Loogootee 9.10, Cannelburg .16, Montgomery .20, Washington .35
+51 D a Cincinnati 10.25, Lawrenceburg f9.56, North Vernon 10.55
+3 D a Cincinnati 10.20, Lawrenceburg z9.51, North Vernon 10.49/.54, Seymour 11.08, Mitchell .59, Washington 12.47, Vincennes 1.16, Lawrenceville t.27, Olney t.49, Flora t2.13, Salem t.44, East 3.55, St. Louis 4.15
+57 D a Cincinnati 7.35, Lawrenceburg 7.10, Aurora .17, Milan f.44, Osgood f.56, North Vernon 8.21
+1 D a Cincinnati 7.30, Lawrenceburg z7.01, North Vernon .59/8.02, Seymour y.16, Mitchell 9.00, Washington .47, Vincennes 10.11, East c12.40, St. Louis 1.00
+11 D a Cincinnati 12.10, Lawrenceburg f11.43, Aurora f.51, North Vernon 12.49/1.07, Seymour .26, Mitchell 2.22, Washington 3.18, Vincennes 4.05, Lawrenceville f.18, Olney f.44, Flora 5.15, Salem v.47, Odin v.55, Carlyle v6.15, East 7.19, St. Louis .40""", """54 D a North Vernon 9.32, Osgood f.59, Milan f10.11, Aurora .35, Lawrenceburg .43, Cincinnati 12.20
+62 W a Washington 8.10, Montgomery f.20, Cannelburg .24, Loogootee .31, Shoals .44, Willow f.50, Huron f.54, Georgia f9.06, Mitchell .18, Rivervale f.26, Tunnelton f.30, Fort f.35, Sparksville f.40, Medora .46, Vallonia f.52, Brownstown .58, Seymour 10.20, Fleming f.27, Hayden f.32, North Vernon 11.00/.10, Oakdale f.17, Butlerville f.22, Nebraska f.26, Holton f.31, Dabney f.34, Osgood .42, Delaware f.47, Pierceville .51, Milan 12.00, Moore f.05, Cold f.11, Dillsboro .17, Cochran f.27, Aurora .32, Lawrenceburg .45, Columbia f1.51, Finney f.53, North Bend f.59, Addyston f2.03, Fern f.05, Delhi f.08, Cincinnati .30
+2 D a St. Louis 9.55, East 10.08, Salem e11.20, Flora e.44, Olney e12.06, Lawrenceville e.28, Vincennes .44, Washington 1.10, Mitchell 2.00, Seymour .51, North Vernon 3.08/.18, Lawrenceburg n4.24, Cincinnati 6.00
+4 D p St. Louis 12.45, East .58, Salem 2.15, Flora .44, Olney x3.06, Lawrenceville x.30, Vincennes .49, Washington 4.15, Mitchell 5.06, Seymour .58, North Vernon 6.15/.20, Lawrenceburg n7.24, Cincinnati 9.00
+52 D p North Vernon 6.29, Lawrenceburg f7.33, Cincinnati 9.10
+58 D p North Vernon 8.20, Osgood z.44, Milan f.54, Aurora f9.17, Lawrenceburg .23, Cincinnati 11.00
+30 D p St. Louis 9.30, East .47, Carlyle 10.42, Odin 11.05, Salem .20, Flora 12.10, Olney .40, Lawrenceville 1.12, Vincennes .40, Washington 2.15, Mitchell 3.15, Seymour 4.05, North Vernon .23/.35, Cincinnati 8.25
+12 D p St. Louis 11.20, East .34, Vincennes 1.58, Washington 2.37, Mitchell 3.36, Seymour b4.28, North Vernon .47/.53, Aurora 5.55, Lawrenceburg 6.02, Cincinnati 7.50""", 'Lawrenceburg')
+R48 = R('0.0 Grafton|6.1 Coffman|9.5 Hammond, W. Va.|11.1 Powell|14.4 Colfax|18.6 Kingmont|22.1 Fairmont|27.4 Barrackville|32.8 Farmington|36.6 Rachel|40.0 Mannington|44.3 Metz|47.3 Glover Gap|51.8 Burton|53.9 Hundred|58.0 Littleton|64.3 Denver, W. Va.|66.4 Woodruff|71.8 Cameron|73.8 Loudenville|76.4 Glen Easton|82.0 Roseby Rock|85.0 Grave Creek|88.8 Moundsville|95.4 Benwood Junction|99.8 Wheeling')
+two(o, 'b48', 'Grafton - Wheeling', 'Wheeling - Grafton', R48, """65 W p 3.05 f.14 f.19 - f.27 f.34 .50
+69 D a 6.30 f.39 f.44 f.46 f.53 f7.00 .20
+43 D a -6 7.35 f.46 .56 f8.04 .11 f.17 f.25 .34 .38 .44 f.57 f9.03 .26 f.31 f.38 f.46 f.51 10.10 .29 .40""", """66 W p -19 12.55 f1.04 f.11 f.18 f.20 f.25 .40
+44 D p 7.00 .11 .30 f.37 f.41 f.50 f.54 8.00 f.11 - f.27 f.35 -3 9.00 - f.12 - 10.00
+70 D p -19 10.00 f.07 -4 .40""")
+save('t42_t48.txt', ['Tables 42 (Parkersburg - Cincinnati), 43 (Hamden - Portsmouth), 44 (Zanesville - Parkersburg), 45 (Louisville - North Vernon), 47 (Cincinnati - St. Louis; CENTRAL TIME from Lawrenceburg; Table 45 all Central), 48 (Grafton - Wheeling).',
+ '35, 33 and 38, 36 between Midland City and Cincinnati are Table 14\'s trains; Table 42 adds 35 at Pleasant Plain 6.43 and Cozaddale 6.50, 38 at Cozaddale 2.48 and Pleasant Plain 2.53, daily except Sunday (not entered).',
+ 'Headed Motor: 43 and 44 (Tables 42, 43); 55 and 56 of Table 44 (motor train sign). They are not the 43 / 44 of Table 48 (69-43 and 70-44, Grafton - Wheeling, with 69 / 70 of Table 15 to Fairmont) nor the 55 / 56 of Tables 7 and 45.',
+ 'Through at North Vernon: 63, 51, 57 Cincinnati - Louisville; 54, 52, 58 Louisville - Cincinnati; 59 (from 11), 55 (from 2), 50 (to 2) and 56 (to 12) connect. St. Louis - Louisville and Louisville - St. Louis passengers change there. Miles on Table 45 counted from North Vernon; beyond Marietta (Table 44) with the run in and out counted.',
+ '62 waits 28 minutes Hayden - North Vernon (10.32 - 11.00). 1 at Vincennes 10.11 from Washington 9.47. The French Lick rows are motor coaches.', 'Signs: conditional stops.'], o)
+# ---------------------------------------------------------------- Tables 50, 51, 54, 55, 58
+o = []
+R50 = R('0.0 Cincinnati|4.6 Winton Place|6.4 Ivorydale|7.3 Elmwood Place|9.4 Hartwell|10.6 Wyoming, Ohio|13.8 Glendale|18.0 Stockton|22.8 Lindenwald|24.3 Hamilton|28.9 Overpeck|32.6 Trenton, Ohio|36.4 Middletown, Ohio|40.8 Poast Town|42.8 Carlisle|47.7 Miamisburg|58.0 Dayton ar|58.0 Dayton lv|66.8 Vandalia|72.8 Tipp City|78.0 Troy|86.1 Piqua|91.3 Kirkwood|96.6 Sidney|101.8 Swanders|104.3 Anna|109.2 Botkins|116.5 Wapakoneta|122.7 Cridersville|129.4 Lima|135.5 Cairo, Ohio|141.7 Columbus Grove|148.7 Ottawa|155.5 Leipsic Junction|159.5 Belmore|163.7 Deshler ar|163.7 Deshler lv|169.8 Custar|171.1 Milton|174.6 Weston|180.4 Tontogany|184.0 Haskins|188.6 Roachton|191.8 Perrysburg|200.5 Toledo|224.3 Monroe|258.1 Detroit (Michigan Central Station)')
+tab(o, 'b50', 'Cincinnati - Toledo - Detroit', 'Detroit - Toledo - Cincinnati', R50, """58 D p Cincinnati 11.45, Winton .56, Hamilton 12.35, Dayton 1.15/.25, Troy .56, Piqua 2.13, Sidney .30, Wapakoneta 3.00, Lima .25, Deshler 4.15/.40, Toledo s5.30, Detroit 7.20
+54 D p Cincinnati 12.50, Winton 1.00, Hamilton .35, Middletown v.48, Dayton 2.12/.15, Troy .45, Piqua .57, Sidney 3.15, Wapakoneta .43, Lima 4.05, Deshler .45/.45, Toledo s5.40, Detroit 7.10
+56 W a Cincinnati 8.25, Winton .35, Glendale .58, Hamilton 9.20, Overpeck f.27, Trenton .31, Middletown .37, Carlisle f.45, Miamisburg .54, Dayton 10.10/.20, Vandalia .34, Tipp .44, Troy .51, Piqua 11.07, Kirkwood f.20, Sidney .29, Anna f.40, Botkins f.47, Wapakoneta 12.01, Cridersville f.10, Lima .35, Cairo f.45, Columbus 1.00, Ottawa .12, Leipsic .25, Belmore f.30, Deshler 2.00/.00, Custar f.08, Milton f.11, Weston f.17, Tontogany f.25, Haskins f.31, Perrysburg .44, Toledo 3.05""", """57 D p Detroit 11.55, Toledo y1.30, Deshler 2.25/.25, Lima 3.15, Wapakoneta b.36, Sidney b4.04, Piqua b.20, Troy .40, Dayton 5.13/.18, Hamilton 6.05, Winton .47, Cincinnati 7.00
+55 W a Toledo 7.30, Perrysburg .50, Haskins f8.01, Tontogany f.06, Weston f.14, Milton f.19, Custar f.23, Deshler .45/.45, Belmore f.52, Leipsic 9.00, Ottawa .13, Columbus .24, Cairo f.33, Lima .55, Cridersville f10.06, Wapakoneta .17, Botkins f.29, Anna .36, Sidney .50, Kirkwood f.58, Piqua 11.07, Troy .24, Tipp .32, Vandalia f.45, Dayton 12.05/.20, Miamisburg .36, Carlisle f.42, Middletown .53, Trenton .59, Overpeck f1.03, Hamilton .20, Glendale .36, Winton 2.05, Cincinnati .15
+53 D p Detroit 2.45, Toledo y4.12, Deshler 5.00/.00, Lima .45, Wapakoneta 6.03, Sidney .31, Piqua .44, Troy 7.00, Dayton .30/.35, Middletown j8.00, Hamilton .18, Winton .53, Cincinnati 9.05""")
+R51 = R('0.0 Flora|6.9 Rinard|11.1 Cisne|16.3 Geff|21.1 Fairfield|24.0 Hubbard|27.7 Barn Hill|30.5 Mill Shoals|35.3 Springer|40.9 Enfield|45.6 Sacramento|49.1 Norris City|52.3 Roland|55.9 Omaha, Ill.|62.6 Ridgway, Ill.|65.7 Bartley|68.2 Junction|72.1 New Shawneetown|74.0 Shawneetown')
+q = []
+two(q, 'b51', 'Flora - Shawneetown', 'Shawneetown - Flora', R51, '42 W a 7.00 .22 .33 .44 .58 f8.04 .11 .18 .29 .40 f.48 .58 f9.04 .12 .25 f.30 .35 .41 10.00', '43 W a 11.10 .17 .23 f.27 .34 .45 f.50 .58 f12.04 .13 .23 .33 - f.45 .56 1.06 .18 .28 .50')
+R55 = R('0.0 Beardstown|5.1 Bluff Springs|9.6 Cass|13.0 Virginia|16.3 Burlingame|18.6 Philadelphia, Ill.|22.6 Gurney|25.2 Ashland|29.8 Pleasant Plains|33.7 Richland, Ill.|37.0 Farmingdale|40.5 Bradfordton|45.8 Springfield, Ill.|53.3 Rochester, Ill.|57.6 Berry|59.2 Breckenridge|63.4 Edinburg|67.1 Sharpsburg|72.4 Taylorville|76.7 Velma|79.9 Owaneco|82.7 Millersville|88.5 Pana|95.1 Tower Hill|100.6 Lakewood|106.2 Cowden|109.4 Holliday|112.2 Beecher City|115.5 Moccasin|121.5 Altamont|127.1 Gilmore|132.6 Edgewood|139.1 Iola|143.0 Riffle|146.9 Louis|154.1 Flora')
+two(q, 'b55', 'Beardstown - Flora', 'Flora - Beardstown', R55, '40 W p 3.15 .25 f.34 .41 f.47 .53 f4.00 .06 .15 f.20 f.26 f.32 .55 5.14 f.21 f.24 .33 .39 .49 f.56 6.02 f.07 .22 .32 .42 .55 f7.00 .06 f.12 .30 f.38 .50 8.00 f.07 .17 .35', '41 W a 5.30 .44 f.51 .59 6.13 f.21 .35 f.46 .53 .59 7.00 .19 .29 .47 f.56 8.02 f.08 .20 .28 .35 f.43 f.46 .55 9.25 .36 f.41 f.48 .55 10.05 f.10 .17 f.21 .33 f.40 .49 11.10')
+R58 = R('0.0 Indianapolis|15.4 Tilden|26.8 North Salem|29.7 Barnard|35.2 Roachdale|40.2 Raccoon|44.0 Russellville|47.8 Milligan|51.9 Guion|56.3 Marshall, Ind.|59.8 Bloomingdale|67.3 Montezuma|68.1 Hillsdale|74.6 Dana|80.3 Scotland|84.4 Chrisman|91.3 Metcalf|94.7 Hume|97.5 McCown|100.8 Newman|105.6 Murdock|110.4 Camargo|116.8 Tuscola|120.4 Ficklin|124.2 Garrett, Ill.|126.1 Atwood|129.7 Pierson|133.1 Hammond, Ill.|135.1 Burrowsville|137.0 Lintner|139.7 La Place|143.7 Casner|146.4 Long Creek|152.7 Decatur')
+two(q, 'b58', 'Indianapolis - Decatur', 'Decatur - Indianapolis', R58, '48 W p 5.20 f.45 f6.01 - .12 f.21 f.29 f.34 - .45 .50 7.01 .10 .20 f.28 .35 f.45 .52 - 8.02 f.10 f.18 .25 - f.40 .46 f.55 f9.02 -2 f.12 -2 .35', '49 W a 7.30 -2 f.49 -2 f8.00 f.05 .10 f.14 - .27 f.36 f.43 .52 - 9.03 f.09 .21 f.28 .37 f.45 .46 10.04 .10 - f.22 f.28 f.36 .46 - f.59 f11.16 .45')
+o += [l.replace('@section A E', '@section A C') for l in q]
+R54 = R('24.3 Hamilton|38.4 Oxford, Ohio|43.8 College Corner|47.0 Cottage Grove|51.9 Liberty|58.1 Brownsville, Ind.|61.8 Lyonsville|66.2 Connersville|76.1 Glenwood, Ind.|83.9 Rushville|91.0 Arlington, Ind.|95.1 Gwynneville|97.9 Morristown|102.5 Fountaintown|104.9 Reedville|108.6 New Palestine|123.4 Indianapolis')
+tab(o, 'b54', 'Hamilton - Indianapolis', 'Indianapolis - Hamilton', R54, '48 W a Hamilton 9.30, Oxford .56, College f9.04, Liberty .15, Connersville .36, Glenwood f.50, Rushville 10.00, Arlington f.08, Morristown f.16, New f.28, Indianapolis .50', '49 W p Indianapolis 4.30, New f.50, Morristown f5.01, Arlington f.08, Rushville .18, Glenwood f.26, Connersville .44, Liberty 6.05, College f.18, Oxford 7.29, Hamilton .55', 'College')
+save('t50_t58.txt', ['Tables 50 (Cincinnati - Toledo - Detroit), 51 (Flora - Shawneetown), 54 (Hamilton - Indianapolis), 55 (Beardstown - Flora), 58 (Indianapolis - Decatur). 51, 55, 58 in CENTRAL TIME, 54 from College Corner.',
+ 'Louisville - Detroit through: 58 and 54 (Tables 45 and 47 to Cincinnati), 57 southward goes on as 57 at 7.35 a.m. 56 goes on from the St. Louis 12 at Cincinnati. Toledo - Detroit over the Michigan Central.',
+ '56-48: the coach for Indianapolis changes at Hamilton to 48; 49 connects there with 53. Swanders: flag stop without times.', 'Motor trains (so printed): 42, 43 (Table 51), 48, 49 (54, 58), 40, 41 (55). The three stretches meet: 48 and 49 run Hamilton - Indianapolis - Decatur with a wait.',
+ 'Not entered: Table 52 (New York - Louisville - New Orleans, a summary with the Illinois Central). Freight only: 56, 57, 59, 65.'], o)

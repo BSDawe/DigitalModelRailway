@@ -23,7 +23,8 @@ SHARE = {('chicago central station', 'IL'): 'NYC_CHICAGO_CENTRAL_ILL', ('chicago
 _R = json.load(open(os.path.join(HERE, 'traces', 'nyc', 'stlouis_nyc_route.geojson')))['features'][0]['geometry']['coordinates']
 RELAY = (-90.164133, 38.627956); RELAYPT = tuple(min(_R, key=lambda p: ((p[0] - RELAY[0]) ** 2 * 0.6 + (p[1] - RELAY[1]) ** 2))[:2])
 DEP = json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_depots.json')))
-HAND = {('memphis central station', 'TN'): (-90.059458, 35.132376, 'Memphis Central Station (Mississippi Rails depot outline)', 300),
+HAND = {('louisville', 'KY'): (-85.76182, 38.258446, 'Louisville Central Station, the 7th Street depot (Brendan, 23 Dec 2026)', 300),
+        ('memphis central station', 'TN'): (-90.059458, 35.132376, 'Memphis Central Station (Mississippi Rails depot outline)', 300),
         ('east st louis relay depot', 'IL'): RELAY + ('East St. Louis, the Relay Depot (Brendan, 18 Dec 2026)', 400),
         ('macarthur bridge', 'MO'): (-90.183745, 38.614769, 'the west end of the MacArthur Bridge', 200),
         ('ethel', 'LA'): (-91.131339, 30.790053, 'Ethel, on the main line in the topographic maps of the time (Brendan, 22 Dec 2026)', 300),

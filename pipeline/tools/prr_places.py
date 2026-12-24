@@ -5,6 +5,7 @@ H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = 
 import networkx as nx
 SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': tools/rdg_lines.py runs this for the Reading
 if SYS == 'rdg': import rdg_track as prr_track
+elif SYS == 'bo': import bo_track as prr_track                      # tools/bo_lines.py, the Baltimore & Ohio
 elif SYS == 'cnj': import cnj_track as prr_track                    # tools/cnj_lines.py, the Central R.R. of New Jersey
 else: import prr_track
 from prr_check import load
@@ -24,7 +25,7 @@ PT = {'New York (Penna. Station)': (-73.99362, 40.75034), 'Jersey City (Exchange
       'Detroit (Fort Street Station)': (-83.054339, 42.327308), 'Mackinaw City': (-84.724444, 45.779984), 'Cadillac': (-85.401375, 44.249184), 'Traverse City': (-85.616705, 44.755468), 'Kalamazoo': (-85.584271, 42.295593), 'Washington, Pa. (Main Street)': (-80.2450, 40.1690), 'Louisville (10th and Broadway)': (-85.7690, 38.2470)}
 CITY = {}
 for r in csv.DictReader(open(os.path.join(H, 'places', 'us', 'us_cities.csv'))): CITY.setdefault(r['CITY'].lower(), []).append((float(r['LONGITUDE']), float(r['LATITUDE']), r['STATE_CODE']))
-def bare(n): return re.sub(r'\s*\(.*?\)', '', re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?(?= |$)', '', n)).replace('Mt.', 'Mount').strip()
+def bare(n): return re.sub(r'\s*\(.*?\)', '', re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?(?= |$)', '', n)).replace('Mt.', 'Mount').strip()
 strip = lambda s: re.sub(r' (lv|ar)$', '', s)
 ED = json.load(open(os.path.join(H, 'timetables_' + SYS, 'lines.json')))
 if SYS != 'prr': PT = {k: tuple(v) for k, v in ED.pop('_pt').items()}

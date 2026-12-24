@@ -1,0 +1,31 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 24 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=151 dir=down days="daily" kind=passenger
+#train col=c1 num=153 dir=down days="daily" kind=passenger
+#train col=c2 num=150 dir=up days="daily" kind=passenger
+#train col=c3 num=152 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Rochester (Main Street), N.Y.|BO_ROCHESTER_MAIN_STREET_NY",1,E,10.00a,9.50p,7.25a,7.25p
+1.8,"Lincoln Park, N.Y.|BO_LINCOLN_PARK_NY",0,E,10.05a,9.55p,7.20a,7.18p
+11.9,"Scottsville, N.Y.|BO_SCOTTSVILLE_NY",0,E,10.22a,f10.08p,7.05a,7.03p
+14.2,"Garbutt, N.Y.|BO_GARBUTT_NY",0,E,,,f7.01a,
+18.2,"Mumford, N.Y.|BO_MUMFORD_NY",0,E,10.31a,f10.17p,6.56a,6.51p
+25.2,"LeRoy, N.Y.|BO_LEROY_NY",1,E,10.45a,10.30p,6.45a,6.36p
+29.3,"D. L. & W. Junction, N.Y.|BO_D_L_W_JUNCTION_NY",0,E,10.51a,,,6.28p
+33.0,"Pavilion, N.Y.|BO_PAVILION_NY",0,E,f10.56a,f10.41p,f6.34a,6.23p
+35.6,"Pearl Creek, N.Y.|BO_PEARL_CREEK_NY",0,E,,,f6.30a,
+38.1,"Wyoming, N.Y.|BO_WYOMING_NY",0,E,f11.03a,10.49p,f6.27a,6.17p
+43.7,"Warsaw, N.Y.|BO_WARSAW_NY",1,E,11.12a,10.56p,6.20a,6.10p
+48.2,"Rock Glen, N.Y.|BO_ROCK_GLEN_NY",0,E,,,,6.01p
+49.9,"Silver Lake Junction, N.Y.|BO_SILVER_LAKE_JUNCTION_NY",1,E,f11.21a,,,f5.58p
+54.3,"Gainesville, N.Y.|BO_GAINESVILLE_NY",0,E,11.29a,f11.14p,6.04a,5.51p
+57.9,"Hardys, N.Y.|BO_HARDYS_NY",0,E,f11.35a,,,f5.42p
+63.1,"Bliss, N.Y.|BO_BLISS_NY",0,E,11.43a,f11.28p,5.47a,5.33p
+66.2,"Eagle, N.Y.|BO_EAGLE_NY",0,E,f11.49a,,f5.41a,f5.28p
+71.6,"Freedom, N.Y.|BO_FREEDOM_NY",0,E,11.56a,f11.41p,5.34a,5.21p
+75.9,"Farmersville, N.Y.|BO_FARMERSVILLE_NY",0,E,f12.05p,f11.47p,5.28a,5.14p
+79.9,"Elton, N.Y.|BO_ELTON_NY",0,E,f12.11p,,,f5.08p
+83.3,"Machias, N.Y.|BO_MACHIAS_NY",0,E,f12.17p,f11.57p,f5.18a,5.02p
+93.6,"Ashford, N.Y.|BO_ASHFORD_NY",0,E,f12.33p,,,f4.48p
+98.0,"Ellicottville, N.Y.|BO_ELLICOTTVILLE_NY",0,E,12.39p,f12.18a,f4.57a,4.41p
+102.4,"Great Valley, N.Y.|BO_GREAT_VALLEY_NY",0,E,f12.46p,,,f4.34p
+106.9,"East Salamanca, N.Y.|BO_EAST_SALAMANCA_NY",1,E,12.53p,12.30a,4.44a,4.26p

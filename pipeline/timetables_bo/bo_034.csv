@@ -1,0 +1,15 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 34 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=48 dir=down days="ex Sun" kind=motor
+#train col=c1 num=49 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Hamilton, Ohio|BO_HAMILTON_OH",1,E,9.30a,7.55p
+14.1,"Oxford, Ohio|BO_OXFORD_OH",0,E,9.56a,7.29p
+19.5,"College Corner, Ind.|BO_COLLEGE_CORNER_IN",0,E,f10.04a,f7.18p
+27.6,"Liberty, Ind.|BO_LIBERTY_IN",0,E,10.15a,7.05p
+41.9,"Connersville, Ind.|BO_CONNERSVILLE_IN",1,E,10.36a,6.44p
+51.8,"Glenwood, Ind.|BO_GLENWOOD_IN",0,E,f10.50a,f6.26p
+59.6,"Rushville, Ind.|BO_RUSHVILLE_IN",1,E,11.00a,6.18p
+66.7,"Arlington, Ind.|BO_ARLINGTON_IN",0,E,f11.08a,f6.08p
+73.6,"Morristown, Ind.|BO_MORRISTOWN_IN",0,E,f11.16a,f6.01p
+84.3,"New Palestine, Ind.|BO_NEW_PALESTINE_IN",0,E,f11.28a,f5.50p
+99.1,"Indianapolis, Ind.|NYC_INDIANAPOLIS_UNION_STATION_IND",1,E,11.50a,5.30p

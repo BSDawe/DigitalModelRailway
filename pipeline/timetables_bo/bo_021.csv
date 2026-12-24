@@ -1,0 +1,30 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 21 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=48 dir=down days="ex Sun" kind=motor
+#train col=c1 num=49 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Indianapolis, Ind.|NYC_INDIANAPOLIS_UNION_STATION_IND",1,E,6.20p,12.45p
+15.4,"Tilden, Ind.|BO_TILDEN_IN",0,E,f6.45p,f12.16p
+26.8,"North Salem, Ind.|BO_NORTH_SALEM_IN",0,E,f7.01p,f11.59a
+35.2,"Roachdale, Ind.|BO_ROACHDALE_IN",1,E,7.12p,11.46a
+40.2,"Raccoon, Ind.|BO_RACCOON_IN",0,E,f7.21p,f11.36a
+44.0,"Russellville, Ind.|BO_RUSSELLVILLE_IN",0,E,f7.29p,f11.28a
+47.8,"Milligan, Ind.|BO_MILLIGAN_IN",0,E,f7.34p,f11.22a
+56.3,"Marshall, Ind.|BO_MARSHALL_IN",0,E,7.45p,11.10a
+59.8,"Bloomingdale, Ind.|BO_BLOOMINGDALE_IN",0,E,7.50p,11.04a
+67.3,"Montezuma, Ind.|BO_MONTEZUMA_IN",0,E,8.01p,10.46a
+68.1,"Hillsdale, Ind.|BO_HILLSDALE_IN",0,E,8.10p,f10.45a
+74.6,"Dana, Ind.|BO_DANA_IN",0,E,8.20p,10.37a
+80.3,"Scotland, Ill.|BO_SCOTLAND_IL",0,E,f8.28p,f10.28a
+84.4,"Chrisman, Ill.|BO_CHRISMAN_IL",0,E,8.35p,10.21a
+91.3,"Metcalf, Ill.|BO_METCALF_IL",0,E,f8.45p,f10.09a
+94.7,"Hume, Ill.|BO_HUME_IL",0,E,8.52p,10.03a
+100.8,"Newman, Ill.|BO_NEWMAN_IL",0,E,9.02p,9.52a
+105.6,"Murdock, Ill.|BO_MURDOCK_IL",0,E,f9.10p,f9.43a
+110.4,"Camargo, Ill.|BO_CAMARGO_IL",0,E,f9.18p,f9.36a
+116.8,"Tuscola, Ill.|BO_TUSCOLA_IL",1,E,9.25p,9.27a
+124.2,"Garrett, Ill.|BO_GARRETT_IL",0,E,f9.40p,f9.14a
+126.1,"Atwood, Ill.|BO_ATWOOD_IL",0,E,9.46p,9.10a
+129.7,"Pierson, Ill.|BO_PIERSON_IL",0,E,f9.55p,f9.05a
+133.1,"Hammond, Ill.|BO_HAMMOND_IL",0,E,f10.02p,f9.00a
+139.7,"La Place, Ill.|BO_LA_PLACE_IL",0,E,f10.12p,f8.49a
+152.7,"Decatur, Ill.|BO_DECATUR_IL",1,E,10.35p,8.30a

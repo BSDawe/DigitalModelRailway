@@ -1,0 +1,51 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 40 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=44 dir=down days="ex Sun" kind=motor
+#train col=c1 num=43 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Portsmouth (Market Street), Ohio|BO_PORTSMOUTH_MARKET_STREET_OH",1,E,7.30a,7.25p
+0.8,"Portsmouth (Waller Street), Ohio|BO_PORTSMOUTH_WALLER_STREET_OH",0,E,f7.35a,f7.16p
+3.6,"New Boston, Ohio|BO_NEW_BOSTON_OH",0,E,f7.42a,f7.08p
+6.5,"Sciotoville, Ohio|BO_SCIOTOVILLE_OH",0,E,f7.49a,f7.00p
+9.4,"Slocums, Ohio|BO_SLOCUMS_OH",0,E,f7.55a,f6.54p
+13.6,"Gepharts, Ohio|BO_GEPHARTS_OH",0,E,f8.03a,f6.46p
+15.7,"Scioto Furnace, Ohio|BO_SCIOTO_FURNACE_OH",0,E,8.08a,6.40p
+18.5,"South Webster, Ohio|BO_SOUTH_WEBSTER_OH",0,E,8.16a,6.33p
+20.3,"Bloom, Ohio|BO_BLOOM_OH",0,E,f8.19a,f6.29p
+20.7,"Bloom Junction, Ohio|BO_BLOOM_JUNCTION_OH",0,E,f8.21a,f6.28p
+21.8,"Hale's Creek, Ohio|BO_HALES_CREEK_OH",0,E,f8.24a,f6.25p
+23.8,"Eifort, Ohio|BO_EIFORT_OH",0,E,8.28a,6.21p
+24.4,"Fire Brick, Ohio|BO_FIRE_BRICK_OH",0,E,8.30a,6.20p
+26.4,"Roman, Ohio|BO_ROMAN_OH",0,E,f8.34a,f6.16p
+27.9,"Black Fork Junction, Ohio|BO_BLACK_FORK_JUNCTION_OH",0,E,8.37a,6.13p
+31.0,"Oak Hill, Ohio|BO_OAK_HILL_OH",0,E,8.44a,6.07p
+34.1,"Clay, Ohio|BO_CLAY_OH",0,E,f8.50a,f6.00p
+35.8,"Banner, Ohio|BO_BANNER_OH",0,E,f8.53a,f5.57p
+37.6,"Camba, Ohio|BO_CAMBA_OH",0,E,f8.58a,f5.53p
+39.2,"Keystone, Ohio|BO_KEYSTONE_OH",0,E,f9.01a,f5.50p
+43.9,"Jackson, Ohio|BO_JACKSON_OH",1,E,9.13a,5.41p
+49.8,"Roads, Ohio|BO_ROADS_OH",0,E,f9.27a,f5.22p
+52.8,"Wellston, Ohio|BO_WELLSTON_OH",1,E,9.40a,5.13p
+55.9,"Hamden, Ohio|BO_HAMDEN_OH",1,E,ar 9.50a / lv 9.54a,ar 4.43p / lv 5.05p
+60.3,"Dundas, Ohio|BO_DUNDAS_OH",0,E,10.05a,4.33p
+64.7,"Red Diamond, Ohio|BO_RED_DIAMOND_OH",0,E,f10.13a,f4.25p
+67.9,"Zaleski, Ohio|BO_ZALESKI_OH",0,E,10.20a,4.19p
+71.6,"Hope, Ohio|BO_HOPE_OH",0,E,f10.28a,f4.09p
+73.2,"Moonville, Ohio|BO_MOONVILLE_OH",0,E,f10.32a,f4.06p
+74.7,"Inghams, Ohio|BO_INGHAMS_OH",0,E,f10.35a,f4.03p
+76.8,"Mineral, Ohio|BO_MINERAL_OH",0,E,10.41a,3.59p
+79.6,"New Marshfield, Ohio|BO_NEW_MARSHFIELD_OH",0,E,10.46a,3.52p
+82.2,"Luhrig, Ohio|BO_LUHRIG_OH",0,E,f10.50a,f3.45p
+85.1,"Grosvenor, Ohio|BO_GROSVENOR_OH",0,E,f10.56a,f3.39p
+86.6,"Athens, Ohio|BO_ATHENS_OH",1,E,11.06a,3.36p
+93.8,"Canaanville, Ohio|BO_CANAANVILLE_OH",0,E,f11.19a,f3.23p
+98.0,"Guysville, Ohio|BO_GUYSVILLE_OH",0,E,11.26a,3.15p
+100.1,"Stewart, Ohio|BO_STEWART_OH",0,E,11.32a,3.10p
+102.3,"Beebe, Ohio|BO_BEEBE_OH",0,E,f11.37a,f3.05p
+105.6,"Frost's, Ohio|BO_FROSTS_OH",0,E,11.44a,2.58p
+109.7,"Coolville, Ohio|BO_COOLVILLE_OH",0,E,f11.51a,f2.50p
+111.8,"Torch Hill, Ohio|BO_TORCH_HILL_OH",0,E,11.56a,2.46p
+115.2,"Little Hocking, Ohio|BO_LITTLE_HOCKING_OH",0,E,12.12p,2.39p
+117.9,"Porterfield, Ohio|BO_PORTERFIELD_OH",0,E,12.20p,2.34p
+120.9,"Rockland, Ohio|BO_ROCKLAND_OH",0,E,12.25p,f2.28p
+122.3,"Belpre, Ohio|BO_BELPRE_OH",0,E,12.35p,2.25p
+123.6,"Parkersburg (6th Street), W. Va.|BO_PARKERSBURG_6TH_STREET_WV",1,E,12.45p,2.20p

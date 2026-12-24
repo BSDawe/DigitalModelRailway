@@ -1,0 +1,26 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 28 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=67 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=68 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Ravenswood, W. Va.|BO_RAVENSWOOD_WV",1,E,3.10p,1.10p
+3.2,"Silverton, W. Va.|BO_SILVERTON_WV",0,E,f3.24p,f12.50p
+4.9,"Varners, W. Va.|BO_VARNERS_WV",0,E,f3.31p,f12.41p
+6.3,"Crow Summit, W. Va.|BO_CROW_SUMMIT_WV",0,E,f3.35p,f12.37p
+7.9,"New Era, W. Va.|BO_NEW_ERA_WV",0,E,f3.40p,f12.30p
+8.3,"Sandyville, W. Va.|BO_SANDYVILLE_WV",0,E,f3.42p,12.25p
+10.0,"Murray, W. Va.|BO_MURRAY_WV",0,E,f3.47p,f12.16p
+12.6,"Meadowdale, W. Va.|BO_MEADOWDALE_WV",0,E,f3.57p,f12.08p
+14.4,"Duncan, W. Va.|BO_DUNCAN_WV",0,E,f4.01p,f12.00p
+15.8,"Leroy, W. Va.|BO_LEROY_WV",0,E,f4.06p,f11.55a
+17.0,"Liverpool, W. Va.|BO_LIVERPOOL_WV",0,E,f4.11p,11.52a
+18.8,"Sandy Summit, W. Va.|BO_SANDY_SUMMIT_WV",0,E,f4.19p,f11.45a
+19.9,"Sun Flower, W. Va.|BO_SUN_FLOWER_WV",0,E,f4.22p,f11.35a
+21.0,"Seaman, W. Va.|BO_SEAMAN_WV",0,E,f4.25p,f11.30a
+21.6,"Dukes, W. Va.|BO_DUKES_WV",0,E,f4.27p,f11.28a
+23.1,"Reedy, W. Va.|BO_REEDY_WV",0,E,f4.38p,11.25a
+24.9,"Moores, W. Va.|BO_MOORES_WV",0,E,f4.43p,f11.15a
+27.1,"Billings, W. Va.|BO_BILLINGS_WV",0,E,f4.54p,f11.10a
+29.1,"Depue, W. Va.|BO_DEPUE_WV",0,E,f4.59p,f11.00a
+30.0,"Barrs, W. Va.|BO_BARRS_WV",0,E,f5.03p,f10.57a
+31.8,"Nancy Run, W. Va.|BO_NANCY_RUN_WV",0,E,f5.08p,f10.53a
+33.1,"Spencer, W. Va.|BO_SPENCER_WV",1,E,5.25p,10.50a

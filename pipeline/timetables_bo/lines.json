@@ -1,0 +1,774 @@
+{
+"_pt": {
+"Philadelphia (24th and Chestnut)": [
+-75.18,
+39.9527
+],
+"Wilmington": [
+-75.5735,
+39.7455
+],
+"Baltimore (Mt. Royal)": [
+-76.6205,
+39.3063
+],
+"Baltimore (Camden)": [
+-76.6195,
+39.2849
+],
+"Relay": [
+-76.711,
+39.224
+],
+"Washington": [
+-77.0063,
+38.8976
+],
+"Silver Spring": [
+-77.0257,
+38.9935
+],
+"Point of Rocks": [
+-77.5332,
+39.2737
+],
+"Brunswick": [
+-77.627,
+39.3118
+],
+"Harper's Ferry": [
+-77.7315,
+39.3245
+],
+"Martinsburg": [
+-77.9602,
+39.4588
+],
+"Cumberland": [
+-78.7633,
+39.6515
+],
+"Hagerstown": [
+-77.725,
+39.64
+],
+"Frederick": [
+-77.4075,
+39.4115
+],
+"Frederick Junction": [
+-77.3905,
+39.3725
+],
+"Mount Airy": [
+-77.1555,
+39.3725
+],
+"Winchester": [
+-78.163,
+39.185
+],
+"Strasburg": [
+-78.36,
+38.99
+],
+"Connellsville": [
+-79.594,
+40.02
+],
+"McKeesport": [
+-79.866,
+40.352
+],
+"Pittsburgh (P. & L. E. Station)": [
+-80.0021,
+40.4331
+],
+"Pittsburgh (B. & O. Station)": [
+-79.9945,
+40.4335
+],
+"Braddock (P. & L. E.)": [
+-79.8713,
+40.4011
+],
+"New Castle": [
+-80.3862,
+40.9821
+],
+"New Castle (B. & O.)": [
+-80.344,
+40.998
+],
+"Youngstown": [
+-80.652,
+41.1005
+],
+"Youngstown (P. & L. E.)": [
+-80.6382,
+41.0938
+],
+"Ellwood City": [
+-80.287,
+40.861
+],
+"Callery": [
+-80.036,
+40.738
+],
+"Akron (Union Station)": [
+-81.5109,
+41.0821
+],
+"Akron (Howard Street)": [
+-81.5165,
+41.0895
+],
+"Cleveland (Union Terminal)": [
+-81.6946,
+41.4974
+],
+"Cleveland (93d Street)": [
+-81.622,
+41.467
+],
+"Cleveland (Erie Station)": [
+-81.701,
+41.4915
+],
+"Willard": [
+-82.7266,
+41.053
+],
+"Deshler": [
+-83.906,
+41.2076
+],
+"Gary": [
+-87.338,
+41.6065
+],
+"South Chicago": [
+-87.547,
+41.722
+],
+"Chicago (63rd Street)": [
+-87.683,
+41.779
+],
+"Chicago (Grand Central Station)": [
+-87.6342,
+41.874
+],
+"Washington, Pa.": [
+-80.2435,
+40.167
+],
+"Wheeling": [
+-80.721,
+40.066
+],
+"Benwood Junction": [
+-80.734,
+40.004
+],
+"Bellaire": [
+-80.744,
+40.0135
+],
+"Newark, Ohio": [
+-82.4,
+40.055
+],
+"Columbus": [
+-83.0006,
+39.9713
+],
+"Midland City": [
+-83.912,
+39.305
+],
+"Blanchester": [
+-83.986,
+39.293
+],
+"Loveland": [
+-84.264,
+39.267
+],
+"Winton Place": [
+-84.5142,
+39.1654
+],
+"Cincinnati": [
+-84.5385,
+39.1096
+],
+"Mansfield": [
+-82.514,
+40.772
+],
+"Grafton": [
+-80.02,
+39.341
+],
+"Clarksburg": [
+-80.344,
+39.281
+],
+"Fairmont": [
+-80.142,
+39.483
+],
+"Uniontown": [
+-79.722,
+39.901
+],
+"Parkersburg (6th Street)": [
+-81.557,
+39.268
+],
+"Parkersburg": [
+-81.5625,
+39.265
+],
+"Athens": [
+-82.101,
+39.329
+],
+"Hamden": [
+-82.522,
+39.158
+],
+"Chillicothe": [
+-82.987,
+39.333
+],
+"Portsmouth (Market Street)": [
+-83.0,
+38.735
+],
+"Zanesville": [
+-82.01,
+39.942
+],
+"Marietta": [
+-81.4525,
+39.413
+],
+"West Marietta": [
+-81.4629,
+39.4094
+],
+"North Vernon": [
+-85.627,
+39.006
+],
+"Vincennes": [
+-87.521,
+38.683
+],
+"Flora": [
+-88.485,
+38.668
+],
+"East St. Louis": [
+-90.1643,
+38.6278
+],
+"St. Louis": [
+-90.208,
+38.629
+],
+"New Albany": [
+-85.8175,
+38.2855
+],
+"Louisville": [
+-85.7618202,
+38.2584459
+],
+"Hamilton": [
+-84.5595,
+39.3935
+],
+"Dayton": [
+-84.195,
+39.7544
+],
+"Lima": [
+-84.1,
+40.741
+],
+"Toledo": [
+-83.541,
+41.637
+],
+"Detroit (Michigan Central Station)": [
+-83.0781,
+42.3275
+],
+"Monroe": [
+-83.4037,
+41.9166
+],
+"Bowling Green": [
+-83.657,
+41.376
+],
+"Fostoria": [
+-83.416,
+41.153
+],
+"North Baltimore": [
+-83.674,
+41.181
+],
+"Indianapolis": [
+-86.1599,
+39.7621
+],
+"Decatur": [
+-88.947,
+39.844
+],
+"Springfield, Ill.": [
+-89.64,
+39.8
+],
+"Beardstown": [
+-90.426,
+40.018
+],
+"Shawneetown": [
+-88.14,
+37.694
+],
+"Buckhannon": [
+-80.232,
+38.997
+],
+"Pickens": [
+-80.214,
+38.65
+],
+"Burnsville Junction": [
+-80.66,
+38.86
+],
+"Charleston (B. & O.)": [
+-81.63,
+38.355
+],
+"Richwood": [
+-80.53,
+38.228
+],
+"Ravenswood": [
+-81.76,
+38.946
+],
+"Spencer": [
+-81.349,
+38.803
+],
+"Millwood": [
+-81.835,
+38.886
+],
+"Ripley": [
+-81.717,
+38.819
+],
+"Guyandotte": [
+-82.397,
+38.424
+],
+"Huntington": [
+-82.4425,
+38.4235
+],
+"Kenova": [
+-82.578,
+38.3995
+],
+"Butler": [
+-79.886,
+40.859
+],
+"Punxsutawney": [
+-78.971,
+40.946
+],
+"Du Bois": [
+-78.77,
+41.125
+],
+"East Salamanca": [
+-78.693,
+42.163
+],
+"Buffalo (D. L. & W. Station)": [
+-78.8785,
+42.8755
+],
+"Rochester (Main Street)": [
+-77.62,
+43.153
+],
+"Silver Lake Junction": [
+-78.093,
+42.675
+],
+"Perry": [
+-78.005,
+42.717
+],
+"Indiana": [
+-79.152,
+40.622
+],
+"Addison": [
+-77.234,
+42.107
+],
+"Galeton": [
+-77.642,
+41.733
+]
+},
+"001": {
+"tables": [
+"b01w",
+"b01e"
+],
+"states": "PA DE MD DC",
+"drop": [
+"Jersey City",
+"Elizabeth",
+"Plainfield",
+"Wayne Junction"
+]
+},
+"003": {
+"tables": [
+"b03w",
+"b03e"
+],
+"states": "MD WV DC"
+},
+"006": {
+"tables": [
+"b06w",
+"b06e"
+],
+"states": "MD"
+},
+"007": {
+"tables": [
+"b07w",
+"b07e"
+],
+"states": "MD WV VA"
+},
+"008": {
+"tables": [
+"b08w",
+"b08e"
+],
+"states": "PA MD WV"
+},
+"009": {
+"tables": [
+"b09w",
+"b09e"
+],
+"states": "PA",
+"pt": {
+"Versailles": [
+-79.8312,
+40.3156
+]
+}
+},
+"012": {
+"tables": [
+"b12w",
+"b12e"
+],
+"states": "MD",
+"pt": {
+"Singerly": [
+-75.832,
+39.647
+]
+}
+},
+"013": {
+"tables": [
+"b13w",
+"b13e"
+],
+"states": "PA OH IN IL",
+"pt": {
+"Garrett": [
+-85.1355,
+41.3495
+]
+},
+"drop": [
+"New Castle (B. & O.)"
+]
+},
+"014": {
+"tables": [
+"b14w",
+"b14e"
+],
+"states": "PA WV OH"
+},
+"015": {
+"tables": [
+"b15w",
+"b15e"
+],
+"states": "PA WV"
+},
+"017": {
+"tables": [
+"b17w",
+"b17e"
+],
+"states": "MD"
+},
+"019": {
+"tables": [
+"b19w",
+"b19e"
+],
+"states": "WV"
+},
+"020": {
+"tables": [
+"b20w",
+"b20e"
+],
+"states": "WV OH"
+},
+"021": {
+"tables": [
+"b21w",
+"b21e"
+],
+"states": "WV"
+},
+"023": {
+"tables": [
+"b23w",
+"b23e"
+],
+"states": "WV"
+},
+"025": {
+"tables": [
+"b25w",
+"b25e"
+],
+"states": "PA NY"
+},
+"027": {
+"tables": [
+"b27w",
+"b27e"
+],
+"states": "PA"
+},
+"028": {
+"tables": [
+"b28w",
+"b28e"
+],
+"states": "NY PA"
+},
+"030": {
+"tables": [
+"b30w",
+"b30e"
+],
+"states": "NY"
+},
+"033": {
+"tables": [
+"b33w",
+"b33e"
+],
+"states": "OH"
+},
+"034": {
+"tables": [
+"b34w",
+"b34e"
+],
+"states": "PA MD WV OH"
+},
+"035": {
+"tables": [
+"b35w",
+"b35e"
+],
+"states": "MD WV"
+},
+"037": {
+"tables": [
+"b37w",
+"b37e"
+],
+"states": "WV"
+},
+"038": {
+"tables": [
+"b38w",
+"b38e"
+],
+"states": "WV"
+},
+"039": {
+"tables": [
+"b39w",
+"b39e"
+],
+"states": "WV"
+},
+"042": {
+"tables": [
+"b42w",
+"b42e"
+],
+"states": "WV OH"
+},
+"043": {
+"tables": [
+"b43w",
+"b43e"
+],
+"states": "WV OH"
+},
+"044": {
+"tables": [
+"b44w",
+"b44e"
+],
+"states": "OH"
+},
+"045": {
+"tables": [
+"b45w",
+"b45e"
+],
+"states": "IN KY"
+},
+"047": {
+"tables": [
+"b47w",
+"b47e"
+],
+"states": "OH IN IL MO"
+},
+"048": {
+"tables": [
+"b48w",
+"b48e"
+],
+"states": "WV"
+},
+"050": {
+"tables": [
+"b50w",
+"b50e"
+],
+"states": "OH MI"
+},
+"051": {
+"tables": [
+"b51w",
+"b51e"
+],
+"states": "IL"
+},
+"054": {
+"tables": [
+"b54w",
+"b54e"
+],
+"states": "OH IN"
+},
+"055": {
+"tables": [
+"b55w",
+"b55e"
+],
+"states": "IL"
+},
+"058": {
+"tables": [
+"b58w",
+"b58e"
+],
+"states": "IN IL"
+},
+"06b": {
+"tables": [
+"b06bw",
+"b06be"
+],
+"states": "MD"
+},
+"13b": {
+"tables": [
+"b13bw",
+"b13be"
+],
+"states": "PA MD WV OH"
+},
+"13c": {
+"tables": [
+"b13cw",
+"b13ce"
+],
+"states": "PA MD WV OH",
+"pt": {
+"Garrett": [
+-85.1355,
+41.3495
+]
+}
+},
+"13d": {
+"tables": [
+"b13dw",
+"b13de"
+],
+"states": "PA MD WV OH"
+},
+"13t": {
+"tables": [
+"b13tw",
+"b13te"
+],
+"states": "OH MI"
+},
+"19b": {
+"tables": [
+"b19bw",
+"b19be"
+],
+"states": "WV"
+},
+"25r": {
+"tables": [
+"b25rw",
+"b25re"
+],
+"states": "NY"
+}
+}

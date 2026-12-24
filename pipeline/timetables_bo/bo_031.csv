@@ -1,0 +1,23 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 31 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=55 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=54 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Brunswick, Md.|BO_BRUNSWICK_MD",1,E,9.35a,6.54p
+3.2,"Weverton, Md.|BO_WEVERTON_MD",0,E,f9.40a,f6.49p
+6.1,"Harper's Ferry, W. Va.|BO_HARPERS_FERRY_WV",1,E,ar 9.45a / lv 9.48a,ar 6.42p / lv 6.44p
+10.2,"Millville, W. Va.|BO_MILLVILLE_WV",0,E,9.55a,6.34p
+12.2,"Halltown, W. Va.|BO_HALLTOWN_WV",0,E,9.59a,6.29p
+16.4,"Charles Town, W. Va.|BO_CHARLES_TOWN_WV",1,E,10.07a,6.21p
+19.6,"Aldridge, W. Va.|BO_ALDRIDGE_WV",0,E,f10.12a,f6.10p
+24.1,"Summit Point, W. Va.|BO_SUMMIT_POINT_WV",0,E,10.20a,6.04p
+28.5,"Wadesville, Va.|BO_WADESVILLE_VA",0,E,f10.27a,f5.53p
+32.9,"Stephenson, Va.|BO_STEPHENSON_VA",0,E,f10.34a,5.46p
+37.8,"Winchester, Va.|BO_WINCHESTER_VA",1,E,10.50a,5.38p
+41.8,"Kernstown, Va.|BO_KERNSTOWN_VA",0,E,f10.58a,f5.26p
+43.7,"Bartonville, Va.|BO_BARTONVILLE_VA",0,E,f11.02a,f5.22p
+45.4,"Stephens City, Va.|BO_STEPHENS_CITY_VA",0,E,11.06a,f5.19p
+50.3,"Middletown, Va.|BO_MIDDLETOWN_VA",0,E,11.15a,5.11p
+52.1,"Cedar Creek, Va.|BO_CEDAR_CREEK_VA",0,E,f11.19a,f5.07p
+55.4,"Capon Road, Va.|BO_CAPON_ROAD_VA",0,E,f11.27a,f5.02p
+56.5,"Strasburg Junction, Va.|BO_STRASBURG_JUNCTION_VA",0,E,11.30a,5.00p
+57.5,"Strasburg, Va.|BO_STRASBURG_VA",1,E,11.35a,4.50p

@@ -1,0 +1,65 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 13 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="daily" kind=passenger
+#train col=c1 num=58 dir=down days="daily" kind=passenger
+#train col=c2 num=57 dir=up days="daily" kind=passenger
+#train col=c3 num=53 dir=up days="daily" kind=passenger
+#train col=c4 num=55 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=56 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=52 dir=down days="daily" kind=passenger
+#train col=c7 num=51 dir=up days="daily" kind=passenger
+#train col=c8 num=63 dir=up days="daily" kind=passenger
+#train col=c9 num=55 dir=up days="daily" kind=passenger
+#train col=c10 num=50 dir=down days="daily" kind=passenger
+#train col=c11 num=56 dir=down days="daily" kind=passenger
+#train col=c12 num=59 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+0.0,"Louisville, Ky.|IC_LOUISVILLE_KY",1,E,9.15a,8.00p,11.05a,,,,6.15p,1.20p,9.50p,5.45p,2.40p,12.35a,8.40a
+3.6,"New Albany, Ind.|BO_NEW_ALBANY_IN",1,E,9.25a,8.10p,10.50a,,,,6.25p,1.09p,9.35p,5.35p,2.50p,12.45a,8.25a
+17.3,"Charlestown, Ind.|BO_CHARLESTOWN_IN",0,E,f9.40a,,f10.20a,,,,6.40p,12.49p,,f5.16p,3.07p,f12.59a,f7.57a
+27.5,"Marysville, Ind.|BO_MARYSVILLE_IN",0,E,,,,,,,,,,,,,f7.40a
+29.0,"Nabb, Ind.|BO_NABB_IN",0,E,,,,,,,,,,,,,f7.36a
+32.5,"Lexington, Ind.|BO_LEXINGTON_IN",0,E,,,,,,,,,,,,,f7.31a
+42.7,"Deputy, Ind.|BO_DEPUTY_IN",0,E,,,,,,,,,,,,,f7.18a
+45.1,"Paris, Ind.|BO_PARIS_IN",0,E,,,,,,,,,,,,,f7.13a
+47.3,"Commiskey, Ind.|BO_COMMISKEY_IN",0,E,,,,,,,,,,,,,f7.09a
+57.6,"North Vernon, Ind.|BO_NORTH_VERNON_IN",1,E,ar 10.26a / lv 10.32a,ar 9.14p / lv 9.20p,ar 9.21a / lv 9.27a,,,,ar 7.24p / lv 7.29p,ar 11.55a / lv 12.02p,ar 8.19p / lv 8.24p,4.30p,3.55p,1.47a,6.55a
+78.3,"Osgood, Ind.|BO_OSGOOD_IN",0,E,f10.59a,9.44p,f8.56a,,,,,,f7.53p,,,,
+87.2,"Milan, Ind.|BO_MILAN_IN",0,E,f11.11a,f9.54p,f8.44a,,,,,,f7.33p,,,,
+104.0,"Aurora, Ind.|BO_AURORA_IN",0,E,11.35a,f10.17p,8.17a,,,,,,f7.08p,,,,
+107.7,"Lawrenceburg, Ind.|BO_LAWRENCEBURG_IN",1,E,11.43a,10.23p,8.10a,,,,f8.33p,f10.56a,f7.02p,,,,
+128.9,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,ar 12.20p / lv 12.50p,ar 11.00p / lv 11.45p,ar 7.00a / lv 7.35a,9.05p,2.15p,8.25a,9.10p,10.25a,6.30p,,,,
+133.5,"Winton Place, Ohio|NYC_WINTON_PLACE_OHIO",1,E,1.00p,11.56p,6.47a,8.53p,2.05p,8.35a,,,,,,,
+142.7,"Glendale, Ohio|BO_GLENDALE_OH",0,E,,,,,1.36p,8.58a,,,,,,,
+153.2,"Hamilton, Ohio|BO_HAMILTON_OH",1,E,1.35p,12.35a,6.05a,8.18p,1.20p,9.20a,,,,,,,
+157.8,"Overpeck, Ohio|BO_OVERPECK_OH",0,E,,,,,f1.03p,f9.27a,,,,,,,
+161.5,"Trenton, Ohio|BO_TRENTON_OH",0,E,,,,,12.59p,9.31a,,,,,,,
+165.3,"Middletown, Ohio|BO_MIDDLETOWN_OH",1,E,1.48p,,,8.00p,12.53p,9.37a,,,,,,,
+171.7,"Carlisle, Ohio|BO_CARLISLE_OH",0,E,,,,,f12.42p,f9.45a,,,,,,,
+176.6,"Miamisburg, Ohio|BO_MIAMISBURG_OH",0,E,,,,,12.36p,9.54a,,,,,,,
+186.9,"Dayton, Ohio|NYC_DAYTON_OHIO",1,E,ar 2.12p / lv 2.15p,ar 1.15a / lv 1.25a,ar 5.13a / lv 5.18a,ar 7.30p / lv 7.35p,ar 12.05p / lv 12.20p,ar 10.10a / lv 10.20a,,,,,,,
+195.7,"Vandalia, Ohio|BO_VANDALIA_OH",0,E,,,,,f11.45a,10.34a,,,,,,,
+201.7,"Tipp City, Ohio|BO_TIPP_CITY_OH",0,E,,,,,11.32a,10.44a,,,,,,,
+206.9,"Troy, Ohio|BO_TROY_OH",1,E,2.45p,1.56a,4.40a,7.00p,11.24a,10.51a,,,,,,,
+215.0,"Piqua, Ohio|BO_PIQUA_OH",1,E,2.57p,2.13a,4.20a,6.44p,11.07a,11.07a,,,,,,,
+220.2,"Kirkwood, Ohio|BO_KIRKWOOD_OH",0,E,,,,,f10.58a,f11.20a,,,,,,,
+225.5,"Sidney, Ohio|BO_SIDNEY_OH",1,E,3.15p,2.30a,4.04a,6.31p,10.50a,11.29a,,,,,,,
+233.2,"Anna, Ohio|BO_ANNA_OH",0,E,,,,,10.36a,f11.40a,,,,,,,
+238.1,"Botkins, Ohio|BO_BOTKINS_OH",0,E,,,,,f10.29a,f11.47a,,,,,,,
+245.4,"Wapakoneta, Ohio|BO_WAPAKONETA_OH",1,E,3.43p,3.00a,3.36a,6.03p,10.17a,12.01p,,,,,,,
+251.6,"Cridersville, Ohio|BO_CRIDERSVILLE_OH",0,E,,,,,f10.06a,f12.10p,,,,,,,
+258.3,"Lima, Ohio|BO_LIMA_OH",1,E,4.05p,3.25a,3.15a,5.45p,9.55a,12.35p,,,,,,,
+264.4,"Cairo, Ohio|BO_CAIRO_OH",0,E,,,,,f9.33a,f12.45p,,,,,,,
+270.6,"Columbus Grove, Ohio|BO_COLUMBUS_GROVE_OH",0,E,,,,,9.24a,1.00p,,,,,,,
+277.6,"Ottawa, Ohio|BO_OTTAWA_OH",1,E,,,,,9.13a,1.12p,,,,,,,
+284.4,"Leipsic Junction, Ohio|BO_LEIPSIC_JUNCTION_OH",0,E,,,,,9.00a,1.25p,,,,,,,
+288.4,"Belmore, Ohio|BO_BELMORE_OH",0,E,,,,,f8.52a,f1.30p,,,,,,,
+292.6,"Deshler, Ohio|BO_DESHLER_OH",1,E,4.45p,ar 4.15a / lv 4.40a,2.25a,5.00p,8.45a,2.00p,,,,,,,
+298.7,"Custar, Ohio|BO_CUSTAR_OH",0,E,,,,,f8.23a,f2.08p,,,,,,,
+300.0,"Milton, Ohio|BO_MILTON_OH",0,E,,,,,f8.19a,f2.11p,,,,,,,
+303.5,"Weston, Ohio|BO_WESTON_OH",0,E,,,,,f8.14a,f2.17p,,,,,,,
+309.3,"Tontogany, Ohio|BO_TONTOGANY_OH",0,E,,,,,f8.06a,f2.25p,,,,,,,
+312.9,"Haskins, Ohio|BO_HASKINS_OH",0,E,,,,,f8.01a,f2.31p,,,,,,,
+320.7,"Perrysburg, Ohio|BO_PERRYSBURG_OH",0,E,,,,,7.50a,2.44p,,,,,,,
+329.4,"Toledo, Ohio|NYC_TOLEDO_OHIO",1,E,5.40p,5.30a,1.30a,4.12p,7.30a,3.05p,,,,,,,
+353.2,"Monroe, Mich.|NYC_MONROE_MICH",1,E,,,,,,,,,,,,,
+387.0,"Detroit (Michigan Central Station), Mich.|NYC_DETROIT_MICH",1,E,7.10p,7.20a,11.55p,2.45p,,,,,,,,,

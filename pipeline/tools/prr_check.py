@@ -34,6 +34,7 @@ def load(fn):
             else:
                 v = (h % 12) * 60 + mi + Z[t['tz']]
                 while v < t['last'][i]: v += 720
+                while v - 720 >= t['last'][i]: v -= 720                 # just after midnight Eastern is still the evening in the Central zone
             t['last'][i] = v; row['cells'].append((q[1], v - Z[t['tz']], v))
         t['rows'].append(row)
     return out

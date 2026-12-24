@@ -1,0 +1,23 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 32 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=43 dir=down days="ex Sun" kind=motor
+#train col=c1 num=42 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Shawneetown, Ill.|BO_SHAWNEETOWN_IL",1,E,12.10p,11.00a
+1.9,"New Shawneetown, Ill.|BO_NEW_SHAWNEETOWN_IL",0,E,12.17p,10.41a
+5.8,"Junction, Ill.|BO_JUNCTION_IL",0,E,12.23p,10.35a
+8.3,"Bartley, Ill.|BO_BARTLEY_IL",0,E,f12.27p,f10.30a
+11.4,"Ridgway, Ill.|BO_RIDGWAY_IL",0,E,12.34p,10.25a
+18.1,"Omaha, Ill.|BO_OMAHA_IL",0,E,12.45p,10.12a
+21.7,"Roland, Ill.|BO_ROLAND_IL",0,E,f12.50p,f10.04a
+24.9,"Norris City, Ill.|BO_NORRIS_CITY_IL",0,E,12.58p,9.58a
+28.4,"Sacramento, Ill.|BO_SACRAMENTO_IL",0,E,f1.04p,f9.48a
+33.1,"Enfield, Ill.|BO_ENFIELD_IL",0,E,1.13p,9.40a
+38.7,"Springer, Ill.|BO_SPRINGER_IL",0,E,1.23p,9.29a
+43.5,"Mill Shoals, Ill.|BO_MILL_SHOALS_IL",0,E,1.33p,9.18a
+46.3,"Barn Hill, Ill.|BO_BARN_HILL_IL",0,E,,9.11a
+50.0,"Hubbard, Ill.|BO_HUBBARD_IL",0,E,f1.45p,f9.04a
+52.9,"Fairfield, Ill.|BO_FAIRFIELD_IL",1,E,1.56p,8.58a
+57.7,"Geff, Ill.|BO_GEFF_IL",0,E,2.06p,8.44a
+62.9,"Cisne, Ill.|BO_CISNE_IL",0,E,2.18p,8.33a
+67.1,"Rinard, Ill.|BO_RINARD_IL",0,E,2.28p,8.22a
+74.0,"Flora, Ill.|BO_FLORA_IL",1,E,2.50p,8.00a

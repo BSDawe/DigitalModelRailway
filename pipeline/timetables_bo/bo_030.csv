@@ -1,0 +1,24 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 30 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=44 dir=down days="daily" kind=passenger
+#train col=c1 num=43 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wheeling, W. Va.|BO_WHEELING_WV",1,E,7.00p,10.40a
+4.4,"Benwood Junction, W. Va.|BO_BENWOOD_JUNCTION_WV",1,E,7.11p,10.29a
+11.0,"Moundsville, W. Va.|BO_MOUNDSVILLE_WV",1,E,7.30p,10.10a
+14.8,"Grave Creek, W. Va.|BO_GRAVE_CREEK_WV",0,E,f7.37p,f9.51a
+17.8,"Roseby Rock, W. Va.|BO_ROSEBY_ROCK_WV",0,E,f7.41p,f9.46a
+23.4,"Glen Easton, W. Va.|BO_GLEN_EASTON_WV",0,E,f7.50p,f9.38a
+26.0,"Loudenville, W. Va.|BO_LOUDENVILLE_WV",0,E,f7.54p,f9.31a
+28.0,"Cameron, W. Va.|BO_CAMERON_WV",1,E,8.00p,9.26a
+33.4,"Woodruff, W. Va.|BO_WOODRUFF_WV",0,E,f8.11p,f9.03a
+35.5,"Denver, W. Va.|BO_DENVER_WV",0,E,,f8.57a
+41.8,"Littleton, W. Va.|BO_LITTLETON_WV",0,E,f8.27p,8.44a
+45.9,"Hundred, W. Va.|BO_HUNDRED_WV",0,E,f8.35p,8.38a
+48.0,"Burton, W. Va.|BO_BURTON_WV",0,E,,8.34a
+52.5,"Glover Gap, W. Va.|BO_GLOVER_GAP_WV",0,E,,f8.25a
+55.5,"Metz, W. Va.|BO_METZ_WV",0,E,,f8.17a
+59.8,"Mannington, W. Va.|BO_MANNINGTON_WV",1,E,9.00p,8.11a
+63.2,"Rachel, W. Va.|BO_RACHEL_WV",0,E,,f8.04a
+67.0,"Farmington, W. Va.|BO_FARMINGTON_WV",0,E,f9.12p,7.56a
+72.4,"Barrackville, W. Va.|BO_BARRACKVILLE_WV",0,E,,f7.46a
+77.7,"Fairmont, W. Va.|BO_FAIRMONT_WV",1,E,10.00p,7.35a

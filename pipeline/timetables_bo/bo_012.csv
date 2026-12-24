@@ -1,0 +1,35 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948: line 12 of tools/bo_lines.py (the notes are with the transcriptions, timetables_bo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="daily" kind=passenger
+#train col=c1 num=35 dir=up days="daily" kind=passenger
+#train col=c2 num=33 dir=up days="daily" kind=passenger
+#train col=c3 num=36 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,2.00p,7.45a,5.40p,9.35p
+4.6,"Winton Place, Ohio|NYC_WINTON_PLACE_OHIO",1,E,2.10p,7.31a,5.30p,9.45p
+9.8,"Oakley, Ohio|BO_OAKLEY_OH",0,E,2.21p,7.21a,5.20p,9.56p
+22.8,"Loveland, Ohio|BO_LOVELAND_OH",1,E,f2.36p,,5.00p,
+38.4,"Blanchester, Ohio|BO_BLANCHESTER_OH",1,E,3.03p,6.35a,4.41p,f10.37p
+42.9,"Midland City, Ohio|BO_MIDLAND_CITY_OH",1,E,3.12p,6.27a,4.34p,10.44p
+53.7,"Wilmington, Ohio|BO_WILMINGTON_OH",1,E,3.28p,6.05a,4.18p,11.00p
+64.4,"Sabina, Ohio|BO_SABINA_OH",0,E,3.44p,5.46a,3.57p,11.16p
+75.1,"Washington C. H., Ohio|BO_WASHINGTON_C_H_OH",1,E,4.07p,5.22a,3.33p,11.36p
+90.9,"Mt. Sterling, Ohio|BO_MT_STERLING_OH",0,E,,5.05a,,
+114.3,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,ar 4.53p / lv 5.03p,ar 4.17a / lv 4.33a,ar 2.32p / lv 2.45p,ar 12.23a / lv 12.36a
+147.5,"Newark, Ohio|BO_NEWARK_OH",1,E,ar 5.43p / lv 5.48p,ar 3.27a / lv 3.34a,ar 1.47p / lv 1.52p,ar 1.20a / lv 1.30a
+172.7,"Zanesville, Ohio|BO_ZANESVILLE_OH",1,E,6.31p,2.48a,1.14p,2.17a
+190.6,"New Concord, Ohio|BO_NEW_CONCORD_OH",0,E,6.57p,,12.42p,
+199.4,"Cambridge, Ohio|BO_CAMBRIDGE_OH",1,E,7.15p,2.03a,12.29p,3.11a
+207.6,"Lore City, Ohio|BO_LORE_CITY_OH",0,E,f7.27p,,f12.15p,
+216.3,"Quaker City, Ohio|BO_QUAKER_CITY_OH",0,E,f7.40p,,f12.00p,
+224.6,"Barnesville, Ohio|BO_BARNESVILLE_OH",1,E,7.59p,1.25a,11.48a,3.57a
+230.7,"Bethesda, Ohio|BO_BETHESDA_OH",0,E,,,11.36a,
+251.2,"Bellaire, Ohio|BO_BELLAIRE_OH",1,E,8.43p,12.44a,11.02a,4.42a
+251.9,"Benwood Junction, W. Va.|BO_BENWOOD_JUNCTION_WV",1,E,8.48p,12.32a,10.53a,4.50a
+256.3,"Wheeling, W. Va.|BO_WHEELING_WV",1,E,ar 9.05p / lv 9.15p,ar 12.10a / lv 12.20a,ar 10.25a / lv 10.40a,ar 5.07a / lv 5.32a
+261.0,"Elm Grove, W. Va.|BO_ELM_GROVE_WV",0,E,,,f10.14a,5.41a
+270.6,"West Alexander, Pa.|BO_WEST_ALEXANDER_PA",0,E,,,,f6.03a
+277.0,"Claysville, Pa.|BO_CLAYSVILLE_PA",1,E,,f11.30p,,f6.14a
+280.6,"Taylorstown, Pa.|BO_TAYLORSTOWN_PA",0,E,,,,f6.22a
+288.3,"Washington, Pa.|BO_WASHINGTON_PA",1,E,10.10p,11.11p,9.23a,6.42a
+305.7,"Finleyville, Pa.|BO_FINLEYVILLE_PA",0,E,,,,f7.16a
+323.5,"Pittsburgh (B. & O. Station), Pa.|BO_PITTSBURGH_B_O_STATION_PA",1,E,11.15p,10.10p,8.15a,7.55a
