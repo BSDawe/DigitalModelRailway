@@ -186,6 +186,7 @@ def part_sha(name):
 
 def finish(state):
     viz, gt = state
+    import boats; print('  boats:', boats.apply(viz, gt))               # boats kept off the land, their distances measured on the ground (24 December 2026)
     import merge_stations                                              # joint stations: one stop for two railways (Brendan, 17 October 2026)
     unused = merge_stations.apply(viz, gt)
     if unused: print('  merge_stations: no such stations', unused)
@@ -208,6 +209,8 @@ def finish(state):
     if miss: print('  real_ends: no such trips', miss)
     import station_names                                               # names by zoom (city / station), owners, CPR (22 November 2026)
     print('  station_names:', station_names.apply(viz, gt), 'stations renamed')
+    import station_moves; print('  station moves:', station_moves.apply(viz, gt))   # misplaced small stations to their towns; one place for one station (24 December 2026)
+    import spikes; print('  spikes:', spikes.apply(viz, gt))               # out-and-back track no train needs (24 December 2026)
     import track_fixes; print('  track fixes:', track_fixes.apply(viz), 'lines trimmed')
     import terminal_track; print('  terminal track:', len(terminal_track.apply(viz)), 'lines on the hand-traced terminal approaches;', len(terminal_track.extend(viz)), 'carried on to a union station')   # Boston North Station (18 Dec 2026)
     import parallel; _pr, _pn = parallel.apply(viz); print(f"  parallel railways: {sum(_pr.values()) / 1000:.0f} km drawn again ({', '.join(f'{x} beside {y} {m / 1000:.0f}' for (x, y), m in sorted(_pr.items(), key=lambda q: -q[1])[:8])}); {_pn} lines moved aside")   # (Brendan, 22 December 2026)

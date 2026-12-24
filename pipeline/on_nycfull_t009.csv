@@ -1,4 +1,5 @@
 # New York Central Table 9, New York, Albany, Utica, Syracuse and Rochester to Buffalo and Niagara Falls (Official Guide, April 25, 1948; Brendan's scans 22 Nov 2026, private repo
+# No. 399 Syracuse: printed 1.20 p.m., after Lyons 12.47: entered as 11.59 a.m., estimated from the other trains (24 Dec 2026).
 # scans/og1948_mc/t09_p1_a.png + t09_p1_b.png (page 1; b overlaps a from the Albany arr. line down) and t09_p2_a.png + t09_p2_b.png (page 2, "Continued"; b overlaps a from St.
 # Johnsville down)): FULL transcription, every train column, every printed row, as printed. Supersedes on_nycfull_t009x.csv (the five Michigan Central trains 17, 35, 39, 47, 51
 # only). Michigan Central through-Canada trains: 17 The Wolverine, 35 The Iroquois, 39 North Shore Limited, 47 The Detroiter, 51 Empire State Express (their Ontario runs:
@@ -164,7 +165,7 @@ mile,station,principal,prov,tz,No199,No159,No9,No399,No175,No133,No9b,No107,No55
 279.2,Kirkville,0,NY,E,,-,,,,,,,-,-,,-,,,,-,,-,-,-,,-,-,-,-,,-,-,,,,,-,,-,-,-,-,-,,-,,-,-,-,-,-,-,,,-,-,-,-,-,,-
 281.6,Minoa,0,NY,E,,-,,,,,,,-,-,,-,,,,-,,-,-,-,,-,-,-,-,,-,-,,,,,-,,-,-,-,-,-,,-,,-,-,-,-,-,-,,,-,-,-,-,-,,-
 284.9,East Syracuse,0,NY,E,,-,,,,,,,-,-,,-,,,,-,,-,-,-,,-,-,-,-,,-,-,,,,,-,,-,-,-,-,-,,-,,-,-,-,-,-,-,,,-,-,-,-,-,,-
-289.6,Syracuse,1,NY,E,,ar 10.55a / lv 11.00a,,lv 1.20p[§],,,lv 12.20p[†],,ar 1.15p / lv 1.20p,ar 1.22p / lv 1.28p,,ar 4.40p / lv 4.50p,,,,ar 6.35p / lv 6.40p,,ar 8.18p,ar 7.30p / lv 7.35p,ar 7.55p / lv 8.00p,,ar 8.25p[♮] / lv 8.25p[♮],ar 8.40p / lv 8.40p,-,ar 10.30p,,ar 9.20p / lv 9.20p,ar 9.15p / lv 9.15p,,lv 9.30p[†],,,ar 10.45p / lv 10.45p,,ar 11.40p / lv 11.40p,-,ar 10.45p / lv 10.45p,ar 11.25p / lv 11.25p,ar 11.59p / lv 11.59p,,ar 3.10a[¶],,lv 12.20a[h],lv 12.45a[v],lv 12.45a[h],lv 1.35a[h],lv 2.05a[h],ar 3.30a / lv 3.40a,,,ar 4.40a / lv 4.50a,-,-,ar 4.52a / lv 5.02a,ar 5.15a / lv 5.30a,,ar 9.20a / lv 9.35a
+289.6,Syracuse,1,NY,E,,ar 10.55a / lv 11.00a,,lv ~11.59a[§],,,lv 12.20p[†],,ar 1.15p / lv 1.20p,ar 1.22p / lv 1.28p,,ar 4.40p / lv 4.50p,,,,ar 6.35p / lv 6.40p,,ar 8.18p,ar 7.30p / lv 7.35p,ar 7.55p / lv 8.00p,,ar 8.25p[♮] / lv 8.25p[♮],ar 8.40p / lv 8.40p,-,ar 10.30p,,ar 9.20p / lv 9.20p,ar 9.15p / lv 9.15p,,lv 9.30p[†],,,ar 10.45p / lv 10.45p,,ar 11.40p / lv 11.40p,-,ar 10.45p / lv 10.45p,ar 11.25p / lv 11.25p,ar 11.59p / lv 11.59p,,ar 3.10a[¶],,lv 12.20a[h],lv 12.45a[v],lv 12.45a[h],lv 1.35a[h],lv 2.05a[h],ar 3.30a / lv 3.40a,,,ar 4.40a / lv 4.50a,-,-,ar 4.52a / lv 5.02a,ar 5.15a / lv 5.30a,,ar 9.20a / lv 9.35a
 301.5,Memphis,0,NY,E,,-,,-,,,-,,-,-,,-,,,,-,,,-,-,,-,-,-,,,-,-,,-,,,-,,-,-,-,-,-,,,,-,-,-,-,-,-,,,-,-,-,-,-,,-
 306.6,Jordan,0,NY,E,,-,,-,,,-,,-,-,,-,,,,-,,,-,-,,-,-,-,,,-,-,,-,,,-,,-,-,-,-,-,,,,-,-,-,-,-,-,,,-,-,-,-,-,,-
 311.0,North Weedsport,0,NY,E,,-,,-,,,-,,-,-,,-,,,,-,,,-,-,,-,-,-,,,-,-,,-,,,-,,-,-,-,-,-,,,,-,-,-,-,-,-,,,-,-,-,-,-,,-

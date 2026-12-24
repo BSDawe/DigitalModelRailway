@@ -1,4 +1,5 @@
 # Milwaukee Road, Table 2, Chicago - Milwaukee - St. Paul - Minneapolis - Gallatin Gateway - Butte - Spokane - Seattle - Tacoma (Official Guide, May 1948; table dated
+# No. 18 Reeder: printed 8.54 a.m., the same as Bowman 23 miles on: entered as 9.24, estimated (24 Dec 2026).
 # February 22, 1948; Brendan's images, 30 Nov 2026; scans in the private repo, scans/og1948_milw/milw_t002a/b.png). Minneapolis - Missoula. CENTRAL TIME to Mobridge, MOUNTAIN TIME
 # from Mobridge (Mobridge tz C/M: arrival Central, departure Mountain, both printed). Miles from Chicago. NOT BUILT YET.
 # The Chicago, Milwaukee and St. Paul rows at the head of the table repeat Table 1 (with older times: No. 101 St. Paul 7.18, No. 17 St. Paul 8.20): not entered; Table 1 has them.
@@ -100,7 +101,7 @@ mile,station,principal,prov,tz,No5,No5x,No15,No17,No16,No18,No6x,No6
 919,"Haynes, N. Dak.",0,ND,M,,2.05p,,,,,11.40a,
 927,"Hettinger, N. Dak.",1,ND,M,,2.30p,6.10a,8.03p,8.31p,9.50a,11.25a,
 936,"Bucyrus, N. Dak.",0,ND,M,,2.45p,,,,,11.10a,
-944,"Reeder, N. Dak.",0,ND,M,,3.05p,,x8.31p,,8.54a,10.59a,
+944,"Reeder, N. Dak.",0,ND,M,,3.05p,,x8.31p,,~9.24a,10.59a,
 951,"Gascoyne, N. Dak.",0,ND,M,,3.15p,,,,,10.50a,
 955,"Scranton, N. Dak.",0,ND,M,,3.30p,,,,,10.43a,
 959,"Buffalo Springs, N. Dak.",0,ND,M,,3.45p,,,,,10.35a,

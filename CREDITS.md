@@ -12,6 +12,9 @@ the page.
 - Gulf Islands Ferry Co. 1941 summer schedule (Brendan Dawe's copy).
 - Key System public timetables, 1948 (transbay A, B, C, E and F lines), from the archives of the **Western Railway Museum**, Suisun City,
   California ([wrm.org](https://www.wrm.org)), sent by Cambridge Lutece. The scans are not reproduced; the times at stops between the timing points are estimated.
+- Long Island Rail Road public folder LI-8 (19 July 1948): [trainsarefun.com](https://www.trainsarefun.com). Southern Pacific public timetable, 1948:
+  [streamlinermemories.info](https://streamlinermemories.info). Boston & Maine public timetable, 24 April 1949: Wikimedia Commons. CN Montreal District employee
+  timetable, 20 June 1948: [traingeek.ca](https://www.traingeek.ca). The full list, railway by railway, is on the map's Sources page (`pipeline/sources.html`).
 - Some services are reconstructed from described frequencies or estimated; each says so in its notes on the map.
 
 ## Track
@@ -19,12 +22,14 @@ the page.
 - **National Railway Network (NRWN)**, Natural Resources Canada, under the Open Government Licence – Canada.
 - **North American Rail Network / NTAD**, U.S. Bureau of Transportation Statistics (White Pass in Alaska, Alaska Railroad).
 - **Canadian Electric Railway Mapping Project** and the **Ontario Railway Map Collection**, Paul Delamere (B.C. Electric routes, the Lakehead, the CN Cartierville spur in Montreal).
-- Railway KMLs by **Tony Howe and David Price, Mississippi Rails** (Washington, Oregon and the Midwest: Great Northern, Northern
-  Pacific, Soo Line, Chicago & North Western and others).
+- Railway maps by **Tony Howe and David Price, [Mississippi Rails](https://www.msrailroads.com)**: nearly all the railways of the United States on the map.
 - Canadian Northern and Grand Trunk Pacific track sets from the maps in the Wikipedia articles
   ["Canadian Northern Railway"](https://en.wikipedia.org/wiki/Canadian_Northern_Railway) and
   ["Grand Trunk Pacific Railway"](https://en.wikipedia.org/wiki/Grand_Trunk_Pacific_Railway), CC BY-SA.
-- Abandoned and disused lines in Saskatchewan, Manitoba, the Maritimes and Newfoundland from **OpenStreetMap**, © OpenStreetMap contributors, ODbL.
+- **OpenStreetMap**, © OpenStreetMap contributors, ODbL: abandoned and disused lines in Saskatchewan, Manitoba, the Maritimes and Newfoundland; the railways of Cuba; the
+  Laurel Line; the Monongahela Railway in West Virginia.
+- Hudson & Manhattan: PATH rail line, **New Jersey Department of Transportation** open data.
+- New York, Ontario & Western station mileposts: **Ontario & Western Railway Historical Society**.
 - The National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) from **OpenStreetMap** (the Ferrocarril Nacional ways), © OpenStreetMap contributors, ODbL.
 - Key System and Southern Pacific East Bay Electric lines from the 1927 maps in Wikipedia (CC BY-SA); the Key System's routing after 1941
   as explained by **Alexander Rapp**.
@@ -41,6 +46,12 @@ the page.
 - **Canadian Geographical Names Database**, Natural Resources Canada (Open Government Licence – Canada).
 - Washington place names: Washington State Department of Ecology's copy of the U.S. Geological Survey GNIS.
 - Lakes, rivers and coast: **Statistics Canada** (Open Government Licence – Canada) and the Washington State Department of Ecology.
+- Coast from Barnegat to Portsmouth, N.H., with New York and Boston harbours: **GSHHG** full resolution (Paul Wessel and Walter H. F. Smith; LGPL), by way of the
+  PyPI package `basemap-data-hires`; **New York City Department of City Planning** borough boundaries (by way of [dwillis/nyc-maps](https://github.com/dwillis/nyc-maps));
+  **City of Boston** neighborhood boundaries (by way of [click_that_hood](https://github.com/codeforamerica/click_that_hood)); fitted to the **U.S. Census Bureau**'s
+  1:500,000 county boundaries. How: `basemap/sources/water_patches/README.md`.
+- The Yukon, Tanana and Nenana rivers in Alaska: **World Data Bank II**, distributed with GSHHG.
+- U.S. towns: **U.S. Cities Database** (Kelvin S. do Prado, MIT licence) and **[GeoNames](https://www.geonames.org/)** (CC BY 4.0; used to check and correct small stations).
 - Province, state and international borders: **Natural Earth** 1:10m (public domain).
 
 ## Thanks

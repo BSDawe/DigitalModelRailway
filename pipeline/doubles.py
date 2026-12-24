@@ -60,8 +60,8 @@ RULES = _nyc() + [
     ('UP-547', None, 'UP-547-UPMW8'), ('UP-548', None, 'UP-548-UPMW8'), ('UP-531', None, 'UP-531-UPMW19'), ('UP-532', None, 'UP-532-UPMW19'), ('UP-93', None, 'UP-M93'), ('UP-94', None, 'UP-M94'),
     ('UP-53-UPMW1D', ('end', 'La Salle'), 'UP-53-UPMW23A'), ('UP-UPMW2F-C6', None, 'UP-52'),
     # Southern Pacific, Great Northern, Northern Pacific, Milwaukee
-    ('SP-309', ('end', 'Kenedy'), 'SP-314'), ('SP-310', ('start', 'Kenedy'), 'SP-313'), ('SP-85', None, 'SP-17-SPSYS062B'), ('SP-86', None, 'SP-18-SPSYS062B'), ('SP-52', None, 'SP-54'), ('SP-51', None, 'SP-53'),
-    ('SP-SPSYS867CGLOBE-Out', None, 'SP-382'), ('SP-SPSYS867CGLOBE-Back', None, 'SP-381'), ('GN-209', None, 'GN-209-GNMWT012'), ('GN-105', None, 'GN-105-GNMWT011'), ('GN-106', None, 'GN-106-GNMWT011'), ('NP-3-TAC', None, 'NP-1-TAC'),
+    ('SP-309', ('end', 'Kenedy'), 'SP-314'), ('SP-310', ('start', 'Kenedy'), 'SP-313'), ('SP-85', None, 'SP-17-SPSYS062B'), ('SP-86', None, 'SP-18-SPSYS062B'), ('SP-Train', None, 'SP-54'), ('SP-Train-SPSYS035Q', None, 'SP-53'),
+    ('SP-SPSYS867CGLOBE-Out', None, 'SP-382'), ('SP-SPSYS867CGLOBE-Back', None, 'SP-381'), ('GN-209', None, 'GN-209-GNMWT012'), ('GN-105', None, 'GN-105-GNMWT011'), ('GN-106', None, 'GN-106-GNMWT011'), 
     ('MILW-9-MILWMW20', ('end', 'Union Depot'), 'DSSA-9'), ('MILW-2-MILWMW20', ('start', 'Union Depot'), 'DSSA-10'), ('MILW-M98-MILWMW11S', None, 'MILW-303'),
     # Canada
     ('CN-25-ONCN061', None, 'CN-25-ONCN082B'), ('CN-26-ONCN061', None, 'CN-26-ONCN082B'), ('CV-43', ('end', 'St. Johns'), 'CN-605'), ('CV-608', ('start', 'St. Johns'), 'CN-608'),

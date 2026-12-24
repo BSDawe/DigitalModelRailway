@@ -1,4 +1,5 @@
 # Union Pacific, Table 8a, Kansas City - Topeka - Marysville - Grand Island (Official Guide, May 1948; February 29, 1948; page 843). CENTRAL TIME. NOT BUILT YET.
+# No. 187 Sullivan: printed f9.20 a.m., the same as Lillis 5 miles on: entered as 9.31, estimated (24 Dec 2026).
 # Motor 537 (Table 6's No. 537 Kansas City - Menoken, on to Marysville; from Marysville its car goes on with No. 543 to Grand Island, Table 7) and 538 back (Marysville 1.20 p.m.;
 # from Grand Island with No. 544). 187 / 188: local freight with caboose, hand baggage only (triangle), daily except Saturday (double dagger): entered as mixed.
 # AS READ, TO CHECK: No. 187 Lillis 9.20 and Sullivan f9.20; No. 188 Marysville lve. 4.15 a.m. (sign smudged). 538 / 188 read upward.
@@ -18,7 +19,7 @@ mile,station,principal,prov,tz,No537,No187,No538,No188
 106,"Onaga, Kan.",0,KS,C,11.09a,8.15a,2.25p,7.00a
 114,"Duluth, Kan.",0,KS,C,f11.17a,f8.30a,f2.15p,f6.40a
 122,"Lillis, Kan.",0,KS,C,11.31a,9.20a,2.03p,6.10a
-127,"Sullivan, Kan.",0,KS,C,f11.38a,f9.20a,f1.55p,f5.55a
+127,"Sullivan, Kan.",0,KS,C,f11.38a,f~9.31a,f1.55p,f5.55a
 132,"Frankfort, Kan.",0,KS,C,11.47a,9.42a,1.49p,5.40a
 139,"Winifred, Kan.",0,KS,C,f11.57a,f10.30a,1.39p,f5.10a
 148,"Marysville, Kan.",1,KS,C,ar 12.30p,ar 11.30a,lv 1.20p,lv 4.15a

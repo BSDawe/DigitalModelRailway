@@ -1,12 +1,12 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 23 December 2026 (Version 496). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 497). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
-Brendan Dawe's "digital model railroad": an animated map of passenger trains and steamers running to their summer-1948 timetables, from British Columbia, Alaska and
-Washington across the Prairies, the Midwest, Ontario and Quebec to the Maritimes and Newfoundland, plus a GTFS feed of the same.
+Brendan Dawe's "digital model railroad": an animated map of passenger trains and steamers running to their summer-1948 timetables: Canada and Newfoundland, Alaska, the
+United States as far as the Official Guide has been worked through (the Baltimore & Ohio, December 2026), parts of Mexico, Cuba, Central America and Panama, plus a GTFS feed of the same.
 The target week is **Monday 5 to Sunday 11 July 1948**.
 
 **Since 22 October 2026 the project lives in git** (Version 62 was the last zip bundle):
@@ -46,6 +46,8 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   Natural Earth borders (provinces/states of Canada, the U.S. and Mexico, Nunavut and the N.W.T. as one; the international land boundaries of North and Central America to Panama; cut copies in `basemap/sources/`; `build_tiles.py --borders-only` re-cuts them into the existing tiles without the water file), and cuts them into tiles
   at levels 0-7 (finest 40 km, source detail; coarser levels simplified to about a pixel), in the page's projection. **Re-run it after any
   change to the water files or to the projection (`PROJ` in build_tiles.py must match `P` in the template)**, and commit `basemap/tiles/`.
+  **The published tiles' water is Brendan's own layer (24 Nov 2026), which is not in the repo, with `basemap/patch_water.py` laid over it (V497: the coast from Barnegat to
+  Portsmouth with New York and Boston harbours, and the Yukon, Tanana and Nenana). Do not rebuild the water from `water_*.json`: patch it (sources/water_patches/README.md).**
   The page (`TILES`, `tilesFor`, `loadTile` in the template) draws the tiles the view needs, a loaded parent standing in until a tile
   arrives. Borders: dashed, ink-soft at 45 %. The single-file page draws its inline water and no borders.
 - Track detail by view (V460; coarse.py): the step files carry a simplified route for each main line and lane (never more than 120 m out at the same mileage; the points either
@@ -252,32 +254,10 @@ straight line from station to station, **drawn dashed** (only those: NTAD track 
 - Station positions from the names file are the settlement, not the station building; in the cities the station is a hand point and
   approximate (CP Edmonton, South Edmonton, CN Calgary, CN Camrose, Medicine Hat, Waterways).
 
-## Credits (Brendan, 4 October 2026)
+## Credits
 
-To go on the page as a credits line with the next update (the footer now names only the National Railway Network, Statistics Canada and the
-timetables). The federal sources are under open licences that ask for an attribution line: copy the wording from each licence page.
-
-- B.C. Electric routes, and the station architecture KML (Carrall Street station): the **Canadian Electric Railway Map Collection**, a KMZ
-  data set that has since disappeared from the internet.
-- Main-line track: the **National Railway Network (NRWN)**, Natural Resources Canada. The White Pass in Alaska: **NTAD**, U.S. Bureau of
-  Transportation Statistics.
-- Canadian Northern and Grand Trunk Pacific track sets (`traces/cnor_all.geojson`, `gtp_all.geojson`): the maps embedded in the **Wikipedia** articles
-  "Canadian Northern Railway" and "Grand Trunk Pacific Railway": cite and link the two articles (Brendan, 4 October), with Wikipedia's
-  licence, CC BY-SA.
-- Kettle Valley line: **https://www.kettlevalleyrailway.ca/map.html**
-- Brendan's own traces, from Google Earth and OpenRailwayMap (OpenRailwayMap is OpenStreetMap data: "© OpenStreetMap contributors").
-- Water: **Statistics Canada** lakes and rivers polygons (B.C. and Alberta). Alberta station positions: the **Canadian Geographical Names**
-  database, Natural Resources Canada.
-- Timetable scans: **Timetableworld.com** (the Official Guide, CP, CN, GN, S.I., E&N, PGE). It does not cover the B.C. Electric or Union
-  Steamships timetables: their source is not recorded here.
-- CN's Grand Trunk in New England (Norton - Portland, the Lewiston branch; traces/maritimes/cn_gtr.geojson) and the U.S. traces generally: **Mississippi Rails** (Tony Howe and David Price).
-- Washington State (Brendan, 9 October 2026, for the next stage; not used yet): railway KMLs by **Tony Howe and David Price, Mississippi
-  Rails** (`traces/washington/Washington State/`: `Washington State Map 6-3-2018.kmz`, 364 placemarks in folders by railway: NP, S.I.,
-  SP&S and its subsidiaries, UP/OWR&N, Milwaukee, GN, Washington short lines; `Spokane_Portland_&_Seattle.kmz`; and his screenshots in
-  folders GN, NP, Milw, SP&S, UP and Washington Steamlines). Place names: **Washington State** (Department of Ecology's copy of the federal
-  GNIS names, 42,945 features of every class; `places/wa/wa_place_names.csv`, columns FEATURE_NAME, FEATURE_CLASS, PRIM_LAT_DEC,
-  PRIM_LONG_DEC; Populated Place 3,285, Locale 4,421). Brendan: "await further instructions".
-- Inspiration: TRAVIC.
+The credits are kept in two places, both to be updated when a source is added: `sources.html` (the page's Sources, railway by railway) and `../CREDITS.md`. Licences that ask for
+attribution: NRWN, Statistics Canada, C.G.N. (Open Government Licence - Canada), OpenStreetMap (ODbL), Wikipedia maps (CC BY-SA), GeoNames (CC BY 4.0), GSHHG (LGPL).
 
 ## The page data, briefly
 
@@ -431,6 +411,9 @@ the occasional base redraw.
 
 - Anything new that is drawn every frame must be cheap and belong to a moving thing. Static things go in `renderBase`.
 - Per frame (V224): off-screen trains are skipped, the day's trips are cached (`activeTrips`), and the "On the line" list is rebuilt at most once a second. Keep it so.
+- V497 (Brendan, 23 Dec 2026: the list cost too much): `liveTrips(day, T)` gives the trips of the ten-minute slot, so a frame looks at about 1,500 trips and not 15,000. The list shows only what is
+  on the part of the map in view: up to 40 trains are listed; more, and the railways are listed with their counts, each opening to its trains (at most 60). A rebuild fell from 90 ms to
+  2 - 8 ms. Hiding or showing the boxes, turning a phone or resizing the window never moves the map (Brendan, same day). No "summer time" zone in the clock menu.
 - `python3 tools/perf.py` prints frame times by view for a desktop and a phone-sized screen (headless, no GPU, so pessimistic). At Version 33:
   about 4 ms a frame still or panning (it was about 90 ms at Version 32), and 45–80 ms for a base redraw. Re-run it after adding lines.
 
@@ -441,11 +424,19 @@ the occasional base redraw.
     python3 tools/perf.py          # frame times by view; see "How the page draws"
     python3 tools/shots.py '[{"name":"x","T":37800,"view":"sound","sel":"359"}]'    # screenshot to tools/out/x.png; look at one or two, not all
 
+    python3 tools/audit.py [viz.json] [place hops slow wait turns miles words]   # the wide look of 24 Dec 2026: stations off their line or at two places, times that do not fit the other trains', sharp corners ...
+
 After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
-    python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly; 28 at V449, listed in TODO.md "Speed check"); check_gtfs: 0 problems since V178
+    python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly)
 
 - One train printed in two tables is drawn once (doubles.py, V463; Brendan, 22 Dec 2026). A shared number is no evidence: the C.N. and the N.Y.C. used the same number for unrelated trains in different parts of their
   systems. Two columns are one train only when their printed times match at the stations they share. After building or rebuilding a railway run tools/find_doubles.py and tools/find_shadows.py and add rules for new pairs.
+- Assembly passes added in V497, in this order: boats.py (boats off the land by boat_fixes.json, true distances), then after real_ends: station_moves.py (small U.S. stations to their towns by
+  station_moves.json; one place for one station), spikes.py (out-and-back track no train needs). After a boat step or the water changes run `python3 tools/boats_afloat.py [KEY ...]` (about 15 min for
+  all); after a U.S. railway is built or rebuilt run `python3 tools/town_moves.py` (needs `pip install geonamescache`) and read its list. Assembly says when either file is out of date.
+- A misread table shows up as: a hop out of line with the other trains (audit hops), an impossible hop (check_speeds), a station away from its town (town_moves), the same number leaving a
+  junction 12 hours after it came in (light and heavy type mixed up: Milwaukee No. 11, B.&M. 5551 and 2559 were). Sideways scans are the risky ones: read them turned, row by row.
+- A time printed that cannot be (the same minute 20 miles on) is entered as '~' with an estimate and a note at the head of the file; everything else stays as printed.
 - A line that is cut or dropped may be the one that draws track other lines share: doubles.py hands it on; tools/check_undrawn.py must print 0.0 km.
 - Holidays named in a table (July 5) go in the column's days, not only in its note.
 
@@ -454,6 +445,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 497: boxes keep the view, the list by view; New York and Boston harbours, Yukon and Nenana; boats off the land; 390 stations to their towns; misreadings (Milwaukee 11, S.P. Texas tables); TODO rewritten.
 - 496: the Monongahela Railway, the Ligonier Valley and the Unity Railways (shortlines_build); the Pennsylvania's Brownsville station across the river.
 - 495: the Laurel Line (lwv_build): Scranton - Wilkes-Barre, 73 weekday trains; Sundays simulated.
 - 494: B. & O. corrections: no backing to Hazelwood, P. & L. E. rights McKeesport - New Castle Junction, the Washington and Chicago wyes, the way into Cleveland Union Terminal; one joint line into Washington Union Station; Clarksburg, Millwood and Monroe stations on the main line.
@@ -539,7 +531,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 414: the Hagerstown & Frederick (Potomac Edison) interurban, Frederick - Thurmont (hf_build).
 - 413: the queued fixes: Cotton Belt Memphis, Dallas, MacArthur Bridge, Table 5, Rivervale, Texarkana and Shreveport Union Stations; SP of Mexico to Guadalajara over the NdeM (green), Quila - Eldorado, 1960 station points; the Nacozari Railroad; El Paso through trains; Ark. / Tenn. tags.
 - 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
-- 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
 
 ## After each version
 

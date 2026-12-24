@@ -19,7 +19,7 @@
 # Dropped from the time: colon (No. 22 Calmar 12.40: "Arrives 12.15 a.m.", entered ar 12.15 / lv 12.40), bullet (Nos. 22, 118 Ossian: stops to leave from beyond Calmar and take
 # for beyond Marquette), raised dot (No. 11 Calmar 2.12).
 #train col=No3 num=3 dir=down days=daily kind=passenger name="The Marquette" note="Milwaukee Road No. 3 (The Marquette), daily: Marquette 4.03 a.m. to Mason City 7.45 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Chicago (milw_t011a); on to Austin, St. Paul and Minneapolis by Table 14?"
-#train col=No11 num=11 dir=down days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 11 (The Sioux), daily: Marquette 12.55 p.m. to Rapid City 9.00 p.m. Mountain time (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Chicago (milw_t011a) and Milwaukee (milw_t011b, section 11m) joined at Madison; has section 11 at Canton (Canton 10.10 - Sioux Falls 10.45 a.m., Table 5)"
+#train col=No11 num=11 dir=down days=daily kind=passenger name="The Sioux" note="Milwaukee Road No. 11 (The Sioux), daily: Marquette 12.55 a.m. to Rapid City 9.00 p.m. Mountain time (Official Guide, May 1948, Table 11, February 22, 1948)." links="from Chicago (milw_t011a) and Milwaukee (milw_t011b, section 11m) joined at Madison; has section 11 at Canton (Canton 10.10 - Sioux Falls 10.45 a.m., Table 5)"
 #train col=No65 num=65 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 65, daily except Sunday: Sanborn 7.30 p.m. to Canton 12.01 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)."
 #train col=No3x num=3 dir=down days="ex Sun" kind=mixed note="Milwaukee Road No. 3, daily except Sunday: Canton 4.45 p.m. to Mitchell 6.55 p.m. (Official Guide, May 1948, Table 11, February 22, 1948)." links="connection from No. 22 (Sioux Falls 4.05 - Canton 4.40 p.m., Table 5; column 22-3)"
 #train col=No2 num=2 dir=up days=daily kind=passenger note="Milwaukee Road No. 2, daily: Rapid City 8.30 p.m. to Canton 9.20 a.m. Central time (Official Guide, May 1948, Table 11, February 22, 1948)." links="column 2-22: No. 22 (The Sioux) leaves Canton 4.50 p.m."
@@ -30,53 +30,53 @@
 #train col=No64 num=64 dir=up days="Tue,Thu,Sat" kind=mixed note="Milwaukee Road No. 64, Tuesday, Thursday and Saturday: Mitchell 10.00 p.m. to Sanborn 7.15 a.m. (Official Guide, May 1948, Table 11, February 22, 1948)."
 mile,station,principal,prov,tz,No3,No11,No65,No3x,No2,No22,No118,No98,No66,No64
 140,"Madison, Wis.",1,WI,C,,,,,,,,,,
-239,"Marquette, Iowa",1,IA,C,lv 4.03a,lv 12.55p,,,,ar 2.25a,ar 2.39p,,,
-253,"Monona, Iowa",0,IA,C,4.32a,d1.23p,,,,1.50a,2.07p,,,
-264,"Postville, Iowa",0,IA,C,4.52a,1.39p,,,,1.18a,1.53p,,,
-274,"Ossian, Iowa",0,IA,C,5.11a,d1.54p,,,,12.50a,1.37p,,,
-281,"Calmar, Iowa",1,IA,C,5.35a,2.12p,,,,ar 12.15a / lv 12.40a,1.27p,,,
+239,"Marquette, Iowa",1,IA,C,lv 4.03a,lv 12.55a,,,,ar 2.25a,ar 2.39p,,,
+253,"Monona, Iowa",0,IA,C,4.32a,d1.23a,,,,1.50a,2.07p,,,
+264,"Postville, Iowa",0,IA,C,4.52a,1.39a,,,,1.18a,1.53p,,,
+274,"Ossian, Iowa",0,IA,C,5.11a,d1.54a,,,,12.50a,1.37p,,,
+281,"Calmar, Iowa",1,IA,C,5.35a,2.12a,,,,ar 12.15a / lv 12.40a,1.27p,,,
 287,"Fort Atkinson, Iowa",0,IA,C,5.45a,,,,,,,,,
 292,"Jackson Junction, Iowa",0,IA,C,t5.54a,,,,,,,,,
-299,"Lawler, Iowa",0,IA,C,6.04a,d2.39p,,,,f11.46p,u12.55p,,,
-308,"New Hampton, Iowa",0,IA,C,6.21a,2.54p,,,,11.33p,12.45p,,,
-328,"Charles City, Iowa",1,IA,C,6.56a,3.21p,,,,11.02p,12.22p,,,
+299,"Lawler, Iowa",0,IA,C,6.04a,d2.39a,,,,f11.46p,u12.55p,,,
+308,"New Hampton, Iowa",0,IA,C,6.21a,2.54a,,,,11.33p,12.45p,,,
+328,"Charles City, Iowa",1,IA,C,6.56a,3.21a,,,,11.02p,12.22p,,,
 345,"Nora Springs, Iowa",0,IA,C,7.21a,,,,,,,,,
-346,"Nora Junction, Iowa",0,IA,C,f7.22a,3.44p,,,,10.35p,,,,
-356,"Mason City, Iowa",1,IA,C,ar 7.45a,ar 4.05p / lv 4.20p,,,,ar 10.00p / lv 10.20p,lv 11.50a,,,
-365,"Clear Lake, Iowa",0,IA,C,,4.37p,,,,9.45p,,,,
-376,"Garner, Iowa",0,IA,C,,5.02p,,,,9.25p,,,,
-386,"Britt, Iowa",0,IA,C,,5.27p,,,,9.10p,,,,
-408,"Algona, Iowa",1,IA,C,,6.04p,,,,8.32p,,,,
-419,"Whittemore, Iowa",0,IA,C,,6.21p,,,,8.14p,,,,
-432,"Emmetsburg, Iowa",0,IA,C,,6.45p,,,,7.53p,,,,
-443,"Ruthven, Iowa",0,IA,C,,7.05p,,,,7.32p,,,,
-456,"Spencer, Iowa",1,IA,C,,7.30p,,,,7.10p,,,,
-465,"Everly, Iowa",0,IA,C,,7.43p,,,,6.44p,,,,
-473,"Hartley, Iowa",0,IA,C,,7.56p,,,,6.34p,,,,
-482,"Sanborn, Iowa",0,IA,C,,8.15p,lv 7.30p,,,6.18p,,,ar 7.15a,ar 7.15a
-492,"Sheldon, Iowa",1,IA,C,,8.28p,8.10p,,,6.01p,,,f6.40a,f6.40a
-499,"Boyden, Iowa",0,IA,C,,8.48p,8.35p,,,5.43p,,,f6.05a,f6.05a
-506,"Hull, Iowa",0,IA,C,,8.58p,9.00p,,,5.33p,,,f5.35a,f5.35a
-514,"Rock Valley, Iowa",0,IA,C,,9.12p,9.50p,,,5.18p,,,f5.10a,f5.10a
-525,"Inwood, Iowa",0,IA,C,,9.28p,10.20p,,,5.04p,,,f4.35a,f4.35a
-534,"Canton, S. Dak.",1,SD,C,,ar 9.45p / lv 10.05p,ar 12.01a,lv 4.45p,ar 9.20a,lv 4.50p,,ar 3.55p,4.05a,4.05a
-543,"Worthing, S. Dak.",0,SD,C,,f10.17p,,f4.58p,f9.05a,,,3.30p,f2.20a,f2.35a
-550,"Lennox, S. Dak.",0,SD,C,,10.27p,,f5.08p,8.55a,,,3.20p,2.00a,f2.15a
-562,"Parker, S. Dak.",0,SD,C,,10.47p,,5.29p,8.34a,,,2.50p,f12.55a,f1.20a
-569,"Marion Junction, S. Dak.",0,SD,C,,10.59p,,5.40p,8.22a,,,2.30p,ar 9.20p / lv 12.35a,f12.50a
-584,"Bridgewater, S. Dak.",0,SD,C,,11.23p,,f6.03p,f7.52a,,,1.50p,t8.20p,f11.50p
-600,"Alexandria, S. Dak.",0,SD,C,,11.51p,,f6.32p,f7.21a,,,1.10p,f7.30p,f10.45p
-613,"Mitchell, S. Dak.",1,SD,C,,ar 12.15a / lv 12.45a,,ar 6.55p,ar 6.40a / lv 7.00a,,,lv 12.45p,lv 7.05p,lv 10.00p
-625,"Mount Vernon, S. Dak.",0,SD,C,,1.05a,,,f6.11a,,,,,
-636,"Plankinton, S. Dak.",0,SD,C,,1.24a,,,5.52a,,,,,
-648,"White Lake, S. Dak.",0,SD,C,,1.45a,,,5.32a,,,,,
-660,"Kimball, S. Dak.",0,SD,C,,2.06a,,,5.11a,,,,,
-680,"Chamberlain, S. Dak.",1,SD,C,,2.45a,,,4.32a,,,,,
-697,"Reliance, S. Dak.",0,SD,C,,3.17a,,,4.00a,,,,,
-710,"Kennebec, S. Dak.",0,SD,C,,3.43a,,,3.35a,,,,,
-720,"Presho, S. Dak.",0,SD,C,,4.02a,,,3.15a,,,,,
-732,"Vivian, S. Dak.",0,SD,C,,4.22a,,,f2.55a,,,,,
-745,"Draper, S. Dak.",0,SD,C,,4.46a,,,f2.33a,,,,,
+346,"Nora Junction, Iowa",0,IA,C,f7.22a,3.44a,,,,10.35p,,,,
+356,"Mason City, Iowa",1,IA,C,ar 7.45a,ar 4.05a / lv 4.20a,,,,ar 10.00p / lv 10.20p,lv 11.50a,,,
+365,"Clear Lake, Iowa",0,IA,C,,4.37a,,,,9.45p,,,,
+376,"Garner, Iowa",0,IA,C,,5.02a,,,,9.25p,,,,
+386,"Britt, Iowa",0,IA,C,,5.27a,,,,9.10p,,,,
+408,"Algona, Iowa",1,IA,C,,6.04a,,,,8.32p,,,,
+419,"Whittemore, Iowa",0,IA,C,,6.21a,,,,8.14p,,,,
+432,"Emmetsburg, Iowa",0,IA,C,,6.45a,,,,7.53p,,,,
+443,"Ruthven, Iowa",0,IA,C,,7.05a,,,,7.32p,,,,
+456,"Spencer, Iowa",1,IA,C,,7.30a,,,,7.10p,,,,
+465,"Everly, Iowa",0,IA,C,,7.43a,,,,6.44p,,,,
+473,"Hartley, Iowa",0,IA,C,,7.56a,,,,6.34p,,,,
+482,"Sanborn, Iowa",0,IA,C,,8.15a,lv 7.30p,,,6.18p,,,ar 7.15a,ar 7.15a
+492,"Sheldon, Iowa",1,IA,C,,8.28a,8.10p,,,6.01p,,,f6.40a,f6.40a
+499,"Boyden, Iowa",0,IA,C,,8.48a,8.35p,,,5.43p,,,f6.05a,f6.05a
+506,"Hull, Iowa",0,IA,C,,8.58a,9.00p,,,5.33p,,,f5.35a,f5.35a
+514,"Rock Valley, Iowa",0,IA,C,,9.12a,9.50p,,,5.18p,,,f5.10a,f5.10a
+525,"Inwood, Iowa",0,IA,C,,9.28a,10.20p,,,5.04p,,,f4.35a,f4.35a
+534,"Canton, S. Dak.",1,SD,C,,ar 9.45a / lv 10.05a,ar 12.01a,lv 4.45p,ar 9.20a,lv 4.50p,,ar 3.55p,4.05a,4.05a
+543,"Worthing, S. Dak.",0,SD,C,,f10.17a,,f4.58p,f9.05a,,,3.30p,f2.20a,f2.35a
+550,"Lennox, S. Dak.",0,SD,C,,10.27a,,f5.08p,8.55a,,,3.20p,2.00a,f2.15a
+562,"Parker, S. Dak.",0,SD,C,,10.47a,,5.29p,8.34a,,,2.50p,f12.55a,f1.20a
+569,"Marion Junction, S. Dak.",0,SD,C,,10.59a,,5.40p,8.22a,,,2.30p,ar 9.20p / lv 12.35a,f12.50a
+584,"Bridgewater, S. Dak.",0,SD,C,,11.23a,,f6.03p,f7.52a,,,1.50p,t8.20p,f11.50p
+600,"Alexandria, S. Dak.",0,SD,C,,11.51a,,f6.32p,f7.21a,,,1.10p,f7.30p,f10.45p
+613,"Mitchell, S. Dak.",1,SD,C,,ar 12.15p / lv 12.45p,,ar 6.55p,ar 6.40a / lv 7.00a,,,lv 12.45p,lv 7.05p,lv 10.00p
+625,"Mount Vernon, S. Dak.",0,SD,C,,1.05p,,,f6.11a,,,,,
+636,"Plankinton, S. Dak.",0,SD,C,,1.24p,,,5.52a,,,,,
+648,"White Lake, S. Dak.",0,SD,C,,1.45p,,,5.32a,,,,,
+660,"Kimball, S. Dak.",0,SD,C,,2.06p,,,5.11a,,,,,
+680,"Chamberlain, S. Dak.",1,SD,C,,2.45p,,,4.32a,,,,,
+697,"Reliance, S. Dak.",0,SD,C,,3.17p,,,4.00a,,,,,
+710,"Kennebec, S. Dak.",0,SD,C,,3.43p,,,3.35a,,,,,
+720,"Presho, S. Dak.",0,SD,C,,4.02p,,,3.15a,,,,,
+732,"Vivian, S. Dak.",0,SD,C,,4.22p,,,f2.55a,,,,,
+745,"Draper, S. Dak.",0,SD,C,,4.46p,,,f2.33a,,,,,
 755,"Murdo, S. Dak.",1,SD,C/M,,ar 5.05p / lv 4.07p,,,ar 1.04a / lv 2.12a,,,,,
 766,"Okaton, S. Dak.",0,SD,M,,4.25p,,,f12.40a,,,,,
 788,"Belvidere, S. Dak.",0,SD,M,,5.06p,,,12.01a,,,,,

@@ -1,4 +1,5 @@
 # Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
+# Read again against the scan, 24 Dec 2026 (Claude): miles and times corrected.
 # Southern Pacific Table 77, Beaumont - Rockland - Nacogdoches - Jacksonville - Dallas (April 11, 1948). Nos. 155 / 156 daily. The Palestine - Rusk - Jacksonville rows (no times
 # on the image) not entered; Jiba (mile 247, no times) not entered; Eustace - Frankston rows corrected from the scan 3 Dec 2026 (V322: miles and times had been misread); miles Jacksonville - Dallas printed from Nacogdoches by Jacksonville (171 - 291).
 #train col=155 num=155 dir=down days="daily" kind=passenger note="No. 155, Beaumont - Nacogdoches - Dallas."
@@ -7,22 +8,22 @@ mile,station,principal,prov,tz,155,156
 0,"Beaumont, Tex.",1,TX,C,lv *8.00p,ar 8.35a
 9,"Voth, Tex.",0,TX,C,f8.19p,f8.07a
 24,"Kountze, Tex.",0,TX,C,8.53p,7.35a
-39,"Warren, Tex.",0,TX,C,9.29p,6.58a
+42,"Warren, Tex.",0,TX,C,9.29p,6.58a
 46,"Hillister, Tex.",0,TX,C,9.39p,6.48a
-54,"Woodville, Tex.",0,TX,C,9.57p,6.31a
-60,"Doucette, Tex.",0,TX,C,10.05p,6.21a
+54,"Woodville, Tex.",0,TX,C,9.57p,6.28a
+57,"Doucette, Tex.",0,TX,C,10.05p,6.20a
 63,"Colmesneil, Tex.",0,TX,C,10.19p,6.04a
-72,"Rockland, Tex.",0,TX,C,10.38p,5.40a
-85,"Zavalla, Tex.",0,TX,C,11.05p,5.15a
+73,"Rockland, Tex.",0,TX,C,10.38p,5.40a
+84,"Zavalla, Tex.",0,TX,C,11.05p,5.10a
 96,"Huntington, Tex.",0,TX,C,11.33p,4.39a
-115,"Nacogdoches, Tex.",1,TX,C,ar 12.28a / lv 12.50a,ar 3.20a / lv 3.45a
-125,"Trawick, Tex.",0,TX,C,f1.10a,f2.38a
-135,"Cushing, Tex.",0,TX,C,1.45a,2.25a
-143,"Sacul, Tex.",0,TX,C,2.10a,2.10a
-147,"Reklaw, Tex.",0,TX,C,2.25a,1.55a
+121,"Nacogdoches, Tex.",1,TX,C,ar 12.28a / lv 12.50a,ar 3.10a / lv 3.45a
+135,"Trawick, Tex.",0,TX,C,f1.30a,f2.38a
+141,"Cushing, Tex.",0,TX,C,1.45a,2.25a
+146,"Sacul, Tex.",0,TX,C,2.10a,2.10a
+152,"Reklaw, Tex.",0,TX,C,2.25a,1.55a
 157,"Ponta, Tex.",0,TX,C,2.40a,1.40a
-162,"Gallatin, Tex.",0,TX,C,2.50a,1.28a
-165,"Turney, Tex.",0,TX,C,3.00a,1.20a
+162,"Gallatin, Tex.",0,TX,C,2.50a,1.30a
+165,"Turney, Tex.",0,TX,C,3.00a,1.22a
 171,"Jacksonville, Tex.",1,TX,C,ar 3.20a / lv 3.35a,ar 12.55a / lv 1.10a
 181,"Cuney, Tex.",0,TX,C,f3.56a,
 187,"Frankston, Tex.",0,TX,C,4.10a,12.15a

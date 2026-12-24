@@ -382,7 +382,7 @@ NSY['gid'] = _gid_of('oncn005', 'North Sydney') or NSY['gid']; PAQ['gid'] = _gid
 ns_route, ns_st = water_route([NSY, PAQ], 150)
 SVC.update({'SaTuTh': 'W_0101010', 'WeFr': 'W_0010100', 'Mo': 'W_1000000'}); DAYS.update({'SaTuTh': 'Saturday, Tuesday and Thursday', 'WeFr': 'Wednesday and Friday', 'Mo': 'Monday'})
 NN = (' Newfoundland Railway steamer across the Cabot Strait, connecting with the Canadian National trains at North Sydney and the Newfoundland Railway at Port aux Basques.'
-      ' Atlantic time at North Sydney, Newfoundland summer time (an hour and a half later) at Port aux Basques; times of the CN Newfoundland folder of May 1949, days as in the Official Guide of April 1948. The ship on the run was generally the S.S. Cabot Strait (Brendan).')
+      ' Printed in Newfoundland summer time, an hour later than the standard time shown, at Port aux Basques; times of the CN Newfoundland folder of May 1949, days as in the Official Guide of April 1948. The ship on the run was generally the S.S. Cabot Strait (Brendan).')
 def _ns(d, dy, a, b, txt): return dict(id=f'NFSS-{"DU"[d]}{dy}', num='Cabot Strait', name='Newfoundland Railway steamer', svc=SVC[dy], dir=d, vessel='Cabot Strait',   # Brendan, 16 Nov 2026: "would generally have been the Cabot Strait" (was unnamed, 9 Nov)
                                       
                                        stops=[[0 if d == 0 else 1, a, a, 1], [1 if d == 0 else 0, b, b, 1]], note=txt + NN)
@@ -390,9 +390,9 @@ def _ns(d, dy, a, b, txt): return dict(id=f'NFSS-{"DU"[d]}{dy}', num='Cabot Stra
 # keeps the days of the April 1948 Official Guide page (North Sydney Tues., Thurs., Sat.; Port aux Basques Wed., Fri. evening and Monday morning) and meets the
 # summer trains: Nos. 1 and 3 into Port aux Basques, No. 2 out. Newfoundland summer time at Port aux Basques (Atlantic + 1 1/2 h).
 _NTS = 4 * 3600 + 5400
-NS = [_ns(0, 'SaTuTh', hm('7.30p') - 4 * 3600, 86400 + hm('5.30a') - _NTS, 'North Sydney Tues., Thurs. and Sat. 7.30 p.m. (Atlantic time) to Port aux Basques 5.30 a.m. (Newfoundland summer time) Wed., Fri. and Sun., for express No. 2 at 9.00 a.m.'),
-      _ns(1, 'WeFr', hm('9.00p') - _NTS, 86400 + hm('4.30a') - 4 * 3600, 'Port aux Basques Wed. and Fri. 9.00 p.m. (Newfoundland summer time; from foreign express No. 1, in at 6.40 p.m.) to North Sydney 4.30 a.m. Thurs. and Sat.'),
-      _ns(1, 'Mo', hm('9.30a') - _NTS, hm('5.00p') - 4 * 3600, 'Port aux Basques Monday 9.30 a.m. (Newfoundland summer time; from the Overland Limited, in at 8.50 a.m.) to North Sydney 5.00 p.m.')]
+NS = [_ns(0, 'SaTuTh', hm('7.30p') - 4 * 3600, 86400 + hm('5.30a') - _NTS, 'North Sydney Tues., Thurs. and Sat. 7.30 p.m. (Atlantic time) to Port aux Basques 5.30 a.m. (printed in Newfoundland summer time) Wed., Fri. and Sun., for express No. 2 at 9.00 a.m.'),
+      _ns(1, 'WeFr', hm('9.00p') - _NTS, 86400 + hm('4.30a') - 4 * 3600, 'Port aux Basques Wed. and Fri. 9.00 p.m. (printed in Newfoundland summer time; from foreign express No. 1, in at 6.40 p.m.) to North Sydney 4.30 a.m. Thurs. and Sat.'),
+      _ns(1, 'Mo', hm('9.30a') - _NTS, hm('5.00p') - 4 * 3600, 'Port aux Basques Monday 9.30 a.m. (printed in Newfoundland summer time; from the Overland Limited, in at 8.50 a.m.) to North Sydney 5.00 p.m.')]
 mkline('nfss', 'North Sydney – Port aux Basques (Newfoundland Railway steamer)', ns_route, ns_st, NS, ['to Port aux Basques', 'to North Sydney'],
        'Newfoundland Railway steamer, North Sydney - Port aux Basques: CN folder "Lines in Newfoundland", May 8, 1949 (summer times); days as CN page 1115, Official Guide, April 25, 1948 (Brendan)', 'nfr')
 

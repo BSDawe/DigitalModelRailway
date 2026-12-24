@@ -5138,3 +5138,37 @@ The Laurel Line, the Lackawanna & Wyoming Valley Railroad (Brendan's Official Gu
 ## Version 496
 
 Three Pennsylvania short lines (Brendan's Official Guide images, KMLs and Overpass export, 23 Dec 2026), in shortlines_build: the Monongahela Railway, Brownsville - Morgantown - Fairmont (No. 806 through from Pittsburgh with the Pennsylvania's 806, No. 833 on to Pittsburgh as its 815; flag stops without a printed time estimated), the Ligonier Valley, Latrobe - Ligonier (13 trains; the additional Sunday trains' stops estimated), and the Unity Railways, Unity Junction - Renton (one train each way). The Pennsylvania's Brownsville trains now cross the river at Brownsville Junction to the station shared with the P. & L. E. and the Monongahela.
+
+## Version 497
+
+24 December 2026. Brendan's list of 23 December (page fixes, water, an error scan, a shorter to-do list, credits).
+
+Page
+- "Hide boxes" / "Show boxes" no longer moves the map; nor does turning a phone or resizing the window.
+- "On the line" lists what is on the part of the map in view: up to 40 trains by railway; more, and the railways with their counts, busiest first, each opening to its trains. The panel changes only
+  the rows that differ. A rebuild costs 2 - 8 ms (it was about 90 ms, once a second), and a frame looks only at the trips of its ten minutes.
+- Newfoundland summer time is out of the clock menu; the trains and boats printed in it are shown in Newfoundland standard time, and say so.
+- Views added: New York and New Jersey, New England, Boston, Philadelphia, Pittsburgh, Ohio - Indiana - Michigan; Baltimore and Annapolis takes in Washington.
+
+Water (basemap/patch_water.py, basemap/sources/water_patches/)
+- The coast from Barnegat to Portsmouth, N.H., with New York and Boston harbours, from GSHHG full resolution fitted to the two cities' own shorelines.
+- The Yukon in Alaska, the Tanana below Nenana and the Nenana (World Data Bank II). The other Alaskan rivers stay out.
+
+Boats (boats.py, tools/boats_afloat.py, boat_fixes.json)
+- 1,040 stretches where a boat cut across land now go round by water; every boat line is measured on the ground (the ripe item: distances were 10 - 32 per cent long in the east).
+
+Stations and track
+- About 390 station placings of small U.S. towns that stood 2 - 10 km out moved to their towns (station_moves.py, tools/town_moves.py; GeoNames): Palmdale, Lancaster, Kokomo, Grants Pass, Del Rio,
+  Roundup, Mobridge ... Impossible hops went from 30 to 20 with this and the readings below, none new.
+- About 100 stations that two tables put at two places on one track are at one.
+- 378 out-and-back pieces of track that no train needs cut (155 km; spikes.py).
+
+Readings corrected
+- Milwaukee No. 11, The Sioux: Marquette - Murdo was twelve hours out (a.m. for p.m.); it reaches Rapid City at 9.00 p.m. of the same day. B.&M. 5551 (Cheshire Branch) and 2559 (Gloucester
+  Branch): the same slip.
+- S.P. Tables 54, 57, 64, 68, 73, 74, 77 and 119 read again against the scans: rows one off, miles and times wrong. New stops: Runge, Simonton, Fulshear, Flewellen, Gaston, Clodine, Alief,
+  Jeannetta, Bellaire, Hills, Daffan, Pasadena, San Leon.
+- "ar 7.50p / lv *11.40p" and "ar ~4.35a / lv ~5.10a" lost their arrival (ab_table.cell): Houston, San Antonio and about 90 Long Island and New Haven stops now show the wait.
+- Five printed impossibilities entered as estimates (TODO.md, "Confirm"). The S.P.'s Sacramento and the N.P.'s Tacoma sections are unnumbered trains (his ruling of 8 Dec 2026).
+
+Documents: TODO.md rewritten short, the old one kept as TODO_ARCHIVE.md; README, CREDITS, the Sources page, STATE and HANDOFF brought up to date; tools/audit.py.

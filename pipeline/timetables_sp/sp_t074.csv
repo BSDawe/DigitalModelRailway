@@ -1,4 +1,5 @@
 # Official Guide, May 1948, page 882 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p882_*.png). Central time.
+# Read again against the scan, 24 Dec 2026 (Claude): miles and times corrected.
 # Southern Pacific Table 74, Houston - Hempstead - Brenham - Giddings - Elgin - Austin (May 19, 1946). Trains "1-45" / "7-45" / "3-43" (westbound) and "42-4" / "46-2" /
 # "46-8" (eastbound), connecting from New Orleans and Galveston (those rows not entered); entered from Houston as Nos. 45, 43 and 42, 46. No. 45 is the night train (Houston 11.35 p.m.) and No. 43 the morning train (8.05 a.m.), as the Houston - Dallas table prints.
 #train col=45 num=45 dir=down days="daily" kind=passenger note="No. 45, Houston - Austin (from Nos. 1, 7)."
@@ -7,18 +8,20 @@
 #train col=46 num=46 dir=up days="daily" kind=passenger note="No. 46, Austin - Houston (to Nos. 2, 8)."
 mile,station,principal,prov,tz,45,43,42,46
 0,"Houston (Grand Central Station), Tex.",1,TX,C,lv *11.35p,lv *8.05a,ar 6.45p,ar 5.15a
-51,"Hempstead, Tex.",1,TX,C,ar 1.05a / lv 1.20a,ar 9.30a / lv 9.36a,ar 5.06p / lv 5.25p,ar 3.45a / lv 3.45a
-62,"Chapel Hill, Tex.",0,TX,C,1.30a,9.49a,4.55p,3.22a
-73,"Brenham, Tex.",1,TX,C,1.52a,10.02a,4.50p,3.00a
-85,"Mill Creek, Tex.",0,TX,C,f2.10a,f10.17a,f4.38p,f2.42a
-90,"Burton, Tex.",0,TX,C,2.28a,10.22a,4.29p,2.28a
-95,"Carmine, Tex.",0,TX,C,2.45a,10.35a,4.18p,2.14a
-102,"Ledbetter, Tex.",0,TX,C,2.58a,10.48a,4.09p,2.00a
-108,"Giddings, Tex.",1,TX,C,ar 3.20a / lv 3.20a,ar 10.48a / lv 10.48a,ar 3.56p / lv 3.56p,ar 1.40a / lv 1.40a
-120,"Paige, Tex.",0,TX,C,3.42a,11.04a,3.39p,1.15a
-129,"McDade, Tex.",0,TX,C,4.01a,11.13a,3.24p,12.54a
-134,"Butler, Tex.",0,TX,C,f4.11a,f11.26a,f3.17p,f12.44a
+51,"Hempstead, Tex.",1,TX,C,1.05a,9.20a,5.25p,3.45a
+62,"Chapel Hill, Tex.",0,TX,C,1.30a,9.36a,5.06p,3.22a
+72,"Brenham, Tex.",1,TX,C,1.52a,9.49a,4.50p,3.00a
+78,"Mill Creek, Tex.",0,TX,C,f2.10a,f10.02a,f4.38p,f2.42a
+85,"Burton, Tex.",0,TX,C,2.28a,10.12a,4.29p,2.28a
+91,"Carmine, Tex.",0,TX,C,2.45a,10.22a,4.19p,2.15a
+97,"Ledbetter, Tex.",0,TX,C,2.58a,10.32a,4.09p,2.00a
+107,"Giddings, Tex.",1,TX,C,3.20a,10.48a,3.56p,1.40a
+113,"Hills, Tex.",0,TX,C,f3.32a,,,f1.25a
+118,"Paige, Tex.",0,TX,C,3.42a,11.04a,3.39p,1.15a
+128,"McDade, Tex.",0,TX,C,4.01a,11.19a,3.24p,12.54a
+133,"Butler, Tex.",0,TX,C,f4.11a,f11.26a,f3.16p,f12.44a
 139,"Elgin, Tex.",1,TX,C,4.23a,11.35a,3.07p,12.33a
-146,"Littig, Tex.",0,TX,C,f4.35a,,f2.57p,f12.21a
-152,"Manor, Tex.",0,TX,C,4.45a,11.56a,2.47p,12.07a
+144,"Littig, Tex.",0,TX,C,,f11.45a,f2.57p,f12.21a
+151,"Manor, Tex.",0,TX,C,4.45a,11.56a,2.47p,12.07a
+156,"Daffan, Tex.",0,TX,C,,,,f11.56p
 166,"Austin, Tex.",1,TX,C,ar 5.30a,ar 12.30p,lv *2.20p,lv *11.30p

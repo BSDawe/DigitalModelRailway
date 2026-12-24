@@ -30,13 +30,13 @@ def load(fn):
 def cell(txt):
     """-> (arr, dep, flag, doubt) in seconds after midnight as printed, or None if the train does not call"""
     arr = dep = None
-    for m in re.finditer(r'(ar|lv)?\s*[a-z]?\s*(\d+)\.(\d+)([ap])', txt or ''):
+    for m in re.finditer(r'(ar|lv)?[\s*~]*[a-z]?~?\s*(\d+)\.(\d+)([ap])', txt or ''):          # '*' after ar / lv too: "ar 7.50p / lv *11.40p" lost its arrival until 24 Dec 2026, and "ar ~4.35a / lv ~5.10a"
         t = (int(m.group(2)) % 12 + (12 if m.group(4) == 'p' else 0)) * 3600 + int(m.group(3)) * 60
         if m.group(1) == 'ar': arr = t
         elif m.group(1) == 'lv': dep = t
         else: arr = dep = t
     if arr is None and dep is None: return None
-    return (arr if arr is not None else dep), (dep if dep is not None else arr), bool(re.search(r'\bf\s*\d', txt)), '?' in txt
+    return (arr if arr is not None else dep), (dep if dep is not None else arr), bool(re.search(r'\bf\s*~?\d', txt)), '?' in txt
 def shift_text(txt, secs=-3600):
     """the same cell with every time moved by secs (Mountain to Pacific: an hour earlier); a '?' is dropped"""
     def f(m):

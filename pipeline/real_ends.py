@@ -25,7 +25,7 @@ REAL = {
     **{f'{p}-{n}{sfx}': (('Chicago', None) if int(n) % 2 else (None, 'Chicago'))
        for p, ns, sfxs in (('NP', ('1', '2', '3', '4'), ('', '-TAC')), ('GN', ('1', '2', '3', '4'), ('', '-GN')), ('MILW', ('15', '16', '17', '18'), ('', '-TAC')),
                            ('UP', ('17', '18', '105', '106', '11', '12'), ('',)))
-       for n in ns for sfx in sfxs},
+       for n in ns for sfx in sfxs if (p, sfx) != ('NP', '-TAC') or n in '12'},       # the Tacoma sections of 3 and 4 are unnumbered trains (V497)
     'GN-27': ('St. Paul', None), 'GN-28': (None, 'St. Paul'),
     'NP-311': (None, 'Lewiston'), 'NP-313': (None, 'Lewiston'), 'NP-312': ('Lewiston', None), 'NP-314': ('Lewiston', None),
     'UP-67': (None, 'Wallace'), 'UP-68': ('Wallace', None),
@@ -35,7 +35,7 @@ REAL = {
 NAMES = {'CN-3': 'The Continental Limited', 'CN-4': 'The Continental Limited',
          # Brendan, 9 October 2026: NP 1 and 2 are always the North Coast Limited; 3 and 4 at this time "The Alaskan" (and their Tacoma sections)
          **{f'NP-{n}{sfx}': nm for n, nm in (('1', 'The North Coast Limited'), ('2', 'The North Coast Limited'), ('3', 'The Alaskan'), ('4', 'The Alaskan'))
-            for sfx in ('', '-TAC')}}
+            for sfx in ('', '-TAC') if not sfx or n in '12'}}
 
 def apply(viz, gt):
     seen = set()
