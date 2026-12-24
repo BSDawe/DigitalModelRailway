@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 23 December 2026 (Version 493). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 494). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -452,6 +452,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 494: B. & O. corrections: no backing to Hazelwood, P. & L. E. rights McKeesport - New Castle Junction, the Washington and Chicago wyes, the way into Cleveland Union Terminal; one joint line into Washington Union Station; Clarksburg, Millwood and Monroe stations on the main line.
 - 493: the Baltimore & Ohio (bo_build, 34 lines, 184 trains), the Howard Street Tunnel wires, the Staten Island Rapid Transit (sirt_build, partly simulated), Louisville Central Station at 7th Street.
 - 492: the Pennsylvania's electrification by its 1947 map: Jamesburg, Columbia, Harrisburg - Wago Junction, the Delair bridge and Pavonia.
 - 491: Birdsboro's two Reading stations at Brendan's points, and the wye's east leg on his trace (pointed out by Charles Fulton).
@@ -537,7 +538,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
 - 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
-- 408: the Detroit & Mackinac (Bay City - Alpena - Cheboygan, Rogers City branch) in its own colour, replacing the Table 36 stand-in; joint Cheboygan; NYC and D&M Pinconning stations.
 
 ## After each version
 

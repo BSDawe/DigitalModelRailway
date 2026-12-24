@@ -10,5 +10,9 @@ for name, k, a, b, own in CUT:
     l = L[k]; c = {s['gid']: s['chain'] for s in l['stations']}; x = c[a]
     for y in ([c[b]] if isinstance(b, str) else [x - b, x + b]):
         r = [p[:2] for p in l['route'] if min(x, y) <= p[2] <= max(x, y)]
+        if name.endswith('Pittsburgh - Youngstown'):                    # trackage rights McKeesport - New Castle Junction (Brendan, 23 Dec 2026); beyond it only the Washingtonian, so that stretch costs more
+            i = min(range(len(r)), key=lambda i: (r[i][0] + 80.3789) ** 2 + (r[i][1] - 40.9742) ** 2); w = r[i:] if r[0][1] < r[-1][1] else r[:i + 1]
+            F.append(dict(type='Feature', properties=dict(name='Pittsburgh & Lake Erie, New Castle Junction - Youngstown', own=own, cost=1.3), geometry=dict(type='LineString', coordinates=w))); r = r[:i + 1] if r[0][1] < r[-1][1] else r[i:]
+            name = 'Pittsburgh & Lake Erie, Pittsburgh - New Castle Junction'
         if len(r) > 1: F.append(dict(type='Feature', properties=dict(name=name, own=own), geometry=dict(type='LineString', coordinates=r)))
 json.dump(dict(type='FeatureCollection', source='cut from lines on the map', features=F), open(os.path.join(H, 'traces', 'bo', 'bo_hosts.geojson'), 'w')); print(len(F), 'pieces')

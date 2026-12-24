@@ -142,3 +142,29 @@ def extend(viz):
                 for s in st: s['chain'] = 0.0; s['lon'], s['lat'] = p
             done.append(L['key']); break
     return done
+
+# Washington (Brendan, 23 Dec 2026): one line in, from the B. & O. / Pennsylvania junction (C Tower) to Union Station, for every railway, in the joint colour (the Washington Terminal Company's track, owned by the two).
+# A route may run through the station (the B. & O.'s trains reverse there): each side of it is done.
+WASHINGTON = ('CN_WASHINGTON_UNION_D_C', [(-77.0023, 38.9081), (-77.0026, 38.9073), (-77.0037, 38.9042), (-77.0042, 38.9027), (-77.0044, 38.9019), (-77.0046, 38.9011), (-77.0055, 38.8987), (-77.0058, 38.8983), (-77.006271, 38.897568)])
+def washington(viz):
+    gid, W = WASHINGTON; done = []; wl = [0.0]
+    for a, b in zip(W, W[1:]): wl.append(wl[-1] + _m(a, b))
+    n = wl[-1]
+    for L in viz.get('lines', []):
+        for side in (0, 1):                                                   # 0: the way in, by chain; 1: the way out
+            s = next((s for s in L.get('stations') or [] if s.get('gid') == gid), None); r = L.get('route') or []
+            if not s or len(r) < 3: break
+            cs = s['chain']; near = [p for p in r if (cs - 1900 < p[2] < cs - 300 if side == 0 else cs + 300 < p[2] < cs + 1900)]
+            if not near: continue
+            j = min(near, key=lambda p: _m(p, W[0]))
+            if _m(j, W[0]) > 90: continue
+            cj = j[2]; old = abs(cs - cj); new = _m(j, W[0]) + n; e = new - old   # the stretch grows by e
+            f = (lambda c: c if c <= cj else c + e if c >= cs else cj + (c - cj) * new / old) if side == 0 else (lambda c: c if c <= cs else c + e if c >= cj else cs + (c - cs) * new / old)
+            if side == 0: mid = [[*p, round(cj + new - n + w, 1)] for p, w in zip(W, wl)]; R = [p for p in r if p[2] <= cj] + mid + [[p[0], p[1], round(f(p[2]), 1)] for p in r if p[2] > cs + 1]
+            else: mid = [[*p, round(cs + n - w, 1)] for p, w in zip(W[::-1], wl[::-1])]; R = [p for p in r if p[2] < cs - 1] + mid + [[p[0], p[1], round(f(p[2]), 1)] for p in r if p[2] >= cj]
+            L['route'] = R
+            for x in L['stations']: x['chain'] = round(f(x['chain']), 1)
+            for g in L.get('segments') or []: g['a'], g['b'] = round(f(g['a']), 1), round(f(g['b']), 1)
+            s['lon'], s['lat'] = W[-1]
+            a, b = sorted((s['chain'], mid[0][2] if side == 0 else mid[-1][2])); L.setdefault('segments', []).insert(0, dict(owner='none' if done else 'union', a=a, b=b)); done.append(L['key'])
+    return done

@@ -41,8 +41,8 @@
 "src": [
 "001",
 "003",
-"008",
-"013"
+"013",
+"08p"
 ],
 "n": 10
 },
@@ -71,24 +71,9 @@
 ],
 "src": [
 "003",
-"008",
 "013",
+"08p",
 "13t"
-],
-"n": 2
-},
-{
-"key": "bo_009",
-"road": "bo",
-"ends": [
-"Baltimore (Camden)",
-"Cleveland (Union Terminal)"
-],
-"src": [
-"003",
-"008",
-"020",
-"13c"
 ],
 "n": 2
 },
@@ -107,6 +92,21 @@
 "n": 10
 },
 {
+"key": "bo_009",
+"road": "bo",
+"ends": [
+"Baltimore (Camden)",
+"Cleveland (Union Terminal)"
+],
+"src": [
+"003",
+"020",
+"08p",
+"13c"
+],
+"n": 2
+},
+{
 "key": "bo_010",
 "road": "bo",
 "ends": [
@@ -116,7 +116,7 @@
 "src": [
 "001",
 "003",
-"008",
+"08p",
 "13d"
 ],
 "n": 2
@@ -1550,46 +1550,11 @@
 40.351869
 ]
 },
-"BO_BESSEMER_PA": {
-"name": "Bessemer, Pa.",
-"p": [
--79.855825,
-40.391381
-]
-},
 "NYC_BRADDOCK_PA": {
 "name": "Braddock (P. & L. E.), Pa.",
 "p": [
 -79.871337,
 40.40112
-]
-},
-"BO_BRADDOCK_B_O_STATION_PA": {
-"name": "Braddock (B. & O. Station), Pa.",
-"p": [
--79.873906,
-40.403163
-]
-},
-"BO_RANKIN_PA": {
-"name": "Rankin, Pa.",
-"p": [
--79.881379,
-40.410552
-]
-},
-"BO_GLENWOOD_PA": {
-"name": "Glenwood, Pa.",
-"p": [
--79.935657,
-40.39954
-]
-},
-"BO_HAZELWOOD_PA": {
-"name": "Hazelwood, Pa.",
-"p": [
--79.944136,
-40.407344
 ]
 },
 "NYC_PITTSBURGH_PA": {
@@ -1604,6 +1569,41 @@
 "p": [
 -79.994438,
 40.434027
+]
+},
+"BO_BESSEMER_PA": {
+"name": "Bessemer, Pa.",
+"p": [
+-79.849717,
+40.388095
+]
+},
+"BO_BRADDOCK_B_O_STATION_PA": {
+"name": "Braddock (B. & O. Station), Pa.",
+"p": [
+-79.867403,
+40.397022
+]
+},
+"BO_RANKIN_PA": {
+"name": "Rankin, Pa.",
+"p": [
+-79.87586,
+40.404765
+]
+},
+"BO_GLENWOOD_PA": {
+"name": "Glenwood, Pa.",
+"p": [
+-79.935657,
+40.39954
+]
+},
+"BO_HAZELWOOD_PA": {
+"name": "Hazelwood, Pa.",
+"p": [
+-79.944136,
+40.407344
 ]
 },
 "BO_CHRISTY_PARK_PA": {
@@ -1627,11 +1627,11 @@
 40.371887
 ]
 },
-"NYC_NEW_CASTLE_PA": {
+"BO_NEW_CASTLE_PA": {
 "name": "New Castle, Pa.",
 "p": [
--80.3863,
-40.982184
+-80.378902,
+40.974245
 ]
 },
 "BO_NEW_CASTLE_B_O_PA": {
@@ -1644,8 +1644,8 @@
 "BO_LOWELLVILLE_OH": {
 "name": "Lowellville, Ohio",
 "p": [
--80.537951,
-41.038
+-80.533423,
+41.036005
 ]
 },
 "BO_YOUNGSTOWN_OH": {
@@ -2099,8 +2099,8 @@
 "NYC_MONROE_MICH": {
 "name": "Monroe, Mich.",
 "p": [
--83.403731,
-41.916579
+-83.38648,
+41.910006
 ]
 },
 "NYC_DETROIT_MICH": {
@@ -3114,57 +3114,57 @@
 "BO_PLEASANT_VIEW_WV": {
 "name": "Pleasant View, W. Va.",
 "p": [
--81.798189,
-38.929067
+-81.794481,
+38.926368
 ]
 },
 "BO_HILLS_CROSSING_WV": {
 "name": "Hills Crossing, W. Va.",
 "p": [
--81.824304,
-38.942374
+-81.818689,
+38.942176
 ]
 },
 "BO_WILLOW_GROVE_WV": {
 "name": "Willow Grove, W. Va.",
 "p": [
--81.833504,
-38.926136
+-81.835706,
+38.931955
 ]
 },
 "BO_ESTAR_WV": {
 "name": "Estar, W. Va.",
 "p": [
--81.846464,
-38.889792
+-81.841883,
+38.89789
 ]
 },
 "BO_MILLWOOD_WV": {
 "name": "Millwood, W. Va.",
 "p": [
--81.84416,
-38.882209
+-81.854999,
+38.885592
 ]
 },
 "BO_LETART_WV": {
 "name": "Letart, W. Va.",
 "p": [
--81.92945,
-38.885681
+-81.932499,
+38.891282
 ]
 },
 "BO_LONGDALE_WV": {
 "name": "Longdale, W. Va.",
 "p": [
--81.913129,
-38.920226
+-81.910569,
+38.924844
 ]
 },
 "BO_GRAHAM_WV": {
 "name": "Graham, W. Va.",
 "p": [
--81.925485,
-38.962199
+-81.926354,
+38.964141
 ]
 },
 "BO_NEW_HAVEN_WV": {
@@ -3541,85 +3541,85 @@
 "BO_OLD_PORTAGE_OH": {
 "name": "Old Portage, Ohio",
 "p": [
--81.54801,
-41.132955
+-81.546262,
+41.132824
 ]
 },
 "BO_BOTZUM_OH": {
 "name": "Botzum, Ohio",
 "p": [
--81.576231,
-41.162322
+-81.575769,
+41.160752
 ]
 },
 "BO_IRA_OH": {
 "name": "Ira, Ohio",
 "p": [
--81.584235,
-41.182803
+-81.584336,
+41.180785
 ]
 },
 "BO_EVERETT_OH": {
 "name": "Everett, Ohio",
 "p": [
--81.572463,
-41.20525
+-81.573513,
+41.202875
 ]
 },
 "BO_PENINSULA_OH": {
 "name": "Peninsula, Ohio",
 "p": [
--81.549186,
-41.242713
+-81.549621,
+41.239287
 ]
 },
 "BO_BOSTON_MILL_OH": {
 "name": "Boston Mill, Ohio",
 "p": [
--81.560361,
-41.262377
+-81.557739,
+41.258864
 ]
 },
 "BO_JAITE_OH": {
 "name": "Jaite, Ohio",
 "p": [
--81.57285,
-41.289176
+-81.571553,
+41.284661
 ]
 },
 "BO_BRECKSVILLE_OH": {
 "name": "Brecksville, Ohio",
 "p": [
--81.587962,
-41.318975
+-81.587312,
+41.313249
 ]
 },
 "BO_ALEXANDERS_OH": {
 "name": "Alexanders, Ohio",
 "p": [
--81.601007,
-41.355155
+-81.597949,
+41.348977
 ]
 },
 "BO_SOUTH_PARK_OH": {
 "name": "South Park, Ohio",
 "p": [
--81.623614,
-41.382149
+-81.618178,
+41.37726
 ]
 },
 "BO_WILLOW_OH": {
 "name": "Willow, Ohio",
 "p": [
--81.642867,
-41.41428
+-81.635905,
+41.409438
 ]
 },
 "BO_BROOKLYN_OH": {
 "name": "Brooklyn, Ohio",
 "p": [
--81.686975,
-41.448522
+-81.680013,
+41.442436
 ]
 },
 "BO_R_S_G_JUNCTION_WV": {
@@ -3779,43 +3779,43 @@
 "BO_CUSHINGS_WV": {
 "name": "Cushings, W. Va.",
 "p": [
--81.827912,
-38.865098
+-81.835975,
+38.869513
 ]
 },
 "BO_COTTAGEVILLE_WV": {
 "name": "Cottageville, W. Va.",
 "p": [
--81.826552,
-38.857933
+-81.823886,
+38.864663
 ]
 },
 "BO_ANGERONA_WV": {
 "name": "Angerona, W. Va.",
 "p": [
--81.796119,
-38.833483
+-81.802413,
+38.831582
 ]
 },
 "BO_EVANS_WV": {
 "name": "Evans, W. Va.",
 "p": [
--81.773945,
-38.819571
+-81.778629,
+38.820346
 ]
 },
 "BO_WESLEY_CHURCH_WV": {
 "name": "Wesley Church, W. Va.",
 "p": [
--81.761191,
-38.821252
+-81.764598,
+38.822671
 ]
 },
 "BO_PARCHMENT_WV": {
 "name": "Parchment, W. Va.",
 "p": [
--81.751945,
-38.818151
+-81.754185,
+38.817407
 ]
 },
 "BO_RIPLEY_WV": {
@@ -4899,176 +4899,176 @@
 "BO_SIMPSON_WV": {
 "name": "Simpson, W. Va.",
 "p": [
--80.092953,
-39.267233
+-80.098326,
+39.267603
 ]
 },
 "BO_FLEMINGTON_WV": {
 "name": "Flemington, W. Va.",
 "p": [
--80.13358,
-39.265539
+-80.136686,
+39.265609
 ]
 },
 "BO_ROSEMONT_WV": {
 "name": "Rosemont, W. Va.",
 "p": [
--80.168426,
-39.267706
+-80.169177,
+39.267788
 ]
 },
 "BO_BRIDGEPORT_WV": {
 "name": "Bridgeport, W. Va.",
 "p": [
--80.267534,
-39.288594
+-80.264075,
+39.285618
 ]
 },
 "BO_CLARKSBURG_WV": {
 "name": "Clarksburg, W. Va.",
 "p": [
--80.348753,
-39.280522
+-80.350921,
+39.287246
 ]
 },
 "BO_WILSONBURG_WV": {
 "name": "Wilsonburg, W. Va.",
 "p": [
--80.406787,
-39.292136
+-80.41789,
+39.2934
 ]
 },
 "BO_WOLF_SUMMIT_WV": {
 "name": "Wolf Summit, W. Va.",
 "p": [
--80.460954,
-39.280738
+-80.471404,
+39.279723
 ]
 },
 "BO_BRISTOL_WV": {
 "name": "Bristol, W. Va.",
 "p": [
--80.526192,
-39.288839
+-80.536749,
+39.288448
 ]
 },
 "BO_SALEM_WV": {
 "name": "Salem, W. Va.",
 "p": [
--80.560071,
-39.28265
+-80.570485,
+39.282104
 ]
 },
 "BO_LONG_RUN_WV": {
 "name": "Long Run, W. Va.",
 "p": [
--80.656485,
-39.270927
+-80.663065,
+39.275142
 ]
 },
 "BO_SMITHBURG_WV": {
 "name": "Smithburg, W. Va.",
 "p": [
--80.736807,
-39.291471
+-80.743422,
+39.293837
 ]
 },
 "BO_WEST_UNION_WV": {
 "name": "West Union, W. Va.",
 "p": [
--80.777384,
-39.295367
+-80.784521,
+39.292842
 ]
 },
 "BO_CENTRAL_WV": {
 "name": "Central, W. Va.",
 "p": [
--80.829521,
-39.292978
+-80.831228,
+39.287897
 ]
 },
 "BO_GREENWOOD_WV": {
 "name": "Greenwood, W. Va.",
 "p": [
--80.89494,
-39.275595
+-80.9016,
+39.276282
 ]
 },
 "BO_TOLL_GATE_WV": {
 "name": "Toll Gate, W. Va.",
 "p": [
--80.915639,
-39.270317
+-80.920674,
+39.269622
 ]
 },
 "BO_PENNSBORO_WV": {
 "name": "Pennsboro, W. Va.",
 "p": [
--80.971307,
-39.285323
+-80.97773,
+39.284514
 ]
 },
 "BO_ELLENBORO_WV": {
 "name": "Ellenboro, W. Va.",
 "p": [
--81.058763,
-39.263858
+-81.061803,
+39.261479
 ]
 },
 "BO_CORNWALLIS_WV": {
 "name": "Cornwallis, W. Va.",
 "p": [
--81.121462,
-39.224984
+-81.125021,
+39.224217
 ]
 },
 "BO_CAIRO_WV": {
 "name": "Cairo, W. Va.",
 "p": [
--81.157247,
-39.207706
+-81.160684,
+39.205984
 ]
 },
 "BO_SILVER_RUN_WV": {
 "name": "Silver Run, W. Va.",
 "p": [
--81.190645,
-39.207897
+-81.193418,
+39.208131
 ]
 },
 "BO_PETROLEUM_WV": {
 "name": "Petroleum, W. Va.",
 "p": [
--81.270272,
-39.190407
+-81.273453,
+39.188884
 ]
 },
 "BO_EATON_WV": {
 "name": "Eaton, W. Va.",
 "p": [
--81.315443,
-39.196013
+-81.318057,
+39.196526
 ]
 },
 "BO_WALKER_WV": {
 "name": "Walker, W. Va.",
 "p": [
--81.385316,
-39.178592
+-81.386947,
+39.177626
 ]
 },
 "BO_KANAWHA_WV": {
 "name": "Kanawha, W. Va.",
 "p": [
--81.451681,
-39.193481
+-81.452821,
+39.193732
 ]
 },
 "BO_DAVISVILLE_WV": {
 "name": "Davisville, W. Va.",
 "p": [
--81.500467,
-39.20141
+-81.501655,
+39.202194
 ]
 },
 "BO_PARKERSBURG_6TH_STREET_WV": {

@@ -11,7 +11,8 @@
 TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: lines whose route is cut at that station (the part with smaller chain dropped)
 
 OWN_FIX = [('gnmwt001ccbq', (-87.6377, 41.8606), 'GN_CHICAGO_IL', 'union'),      # the way into Union Station from 16th Street, the Burlington's and the Pennsylvania's together (Brendan, 22 Dec 2026)
-           ('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np')]   # line key, from point, to station gid, owner
+           ('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np'),
+           ('bo_003', (-87.6856, 41.86341), (-87.68311, 41.86324), 'bo')]   # line key, from point, to station gid or point, owner (the last: the east end of Brendan's wye at Western Avenue, Chicago, hidden as too near the other leg)
 
 def own_fix(viz):
     import math
@@ -19,15 +20,17 @@ def own_fix(viz):
     for key, pt, gid, own in OWN_FIX:
         for L in viz['lines']:
             if L['key'] != key: continue
-            st = next((s for s in L['stations'] if s['gid'] == gid), None)
-            if not st: continue
-            k = math.cos(math.radians(pt[1])); best = None                  # the route's chain nearest the point (no shapely on the deploy machine)
-            for a, b in zip(L['route'], L['route'][1:]):
-                dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L2 = dx * dx + dy * dy
-                t = 0.0 if not L2 else max(0.0, min(1.0, ((pt[0] - a[0]) * k * dx + (pt[1] - a[1]) * dy) / L2))
-                d = ((a[0] + t * (b[0] - a[0]) - pt[0]) * k) ** 2 + (a[1] + t * (b[1] - a[1]) - pt[1]) ** 2
-                if best is None or d < best[0]: best = (d, a[2] + t * (b[2] - a[2]))
-            a, b = sorted((best[1], st['chain'])); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
+            st = next((s for s in L['stations'] if s['gid'] == gid), None) if isinstance(gid, str) else None
+            if isinstance(gid, str) and not st: continue
+            def chain(pt):                                                                      # the route's chain nearest the point (no shapely on the deploy machine)
+                k = math.cos(math.radians(pt[1])); best = None
+                for a, b in zip(L['route'], L['route'][1:]):
+                    dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; L2 = dx * dx + dy * dy
+                    t = 0.0 if not L2 else max(0.0, min(1.0, ((pt[0] - a[0]) * k * dx + (pt[1] - a[1]) * dy) / L2))
+                    d = ((a[0] + t * (b[0] - a[0]) - pt[0]) * k) ** 2 + (a[1] + t * (b[1] - a[1]) - pt[1]) ** 2
+                    if best is None or d < best[0]: best = (d, a[2] + t * (b[2] - a[2]))
+                return best[1]
+            a, b = sorted((chain(pt), st['chain'] if st else chain(gid))); L['segments'] = [dict(owner=own, a=round(a, 1), b=round(b, 1))] + L.get('segments', []); n += 1
     return n
 
 def apply(viz):

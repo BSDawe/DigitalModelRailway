@@ -22,7 +22,7 @@ def INNER(n):
     m = re.search(r'\((.*)\)', tagless(n)); return m.group(1) if m else ''
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
-    'IC_LOUISVILLE_KY': ('Central Station', 'Louisville'), 'PRR_AKRON_OH': ('Union Depot', 'Akron'), 'NYC_PITTSBURGH_PA': ('P. & L. E. Station', 'Pittsburgh'), 'BO_PITTSBURGH_B_O_STATION_PA': ('B. & O. Station', 'Pittsburgh'),
+    'BO_NEW_CASTLE_PA': ('New Castle Junction', 'New Castle'), 'IC_LOUISVILLE_KY': ('Central Station', 'Louisville'), 'PRR_AKRON_OH': ('Union Depot', 'Akron'), 'NYC_PITTSBURGH_PA': ('P. & L. E. Station', 'Pittsburgh'), 'BO_PITTSBURGH_B_O_STATION_PA': ('B. & O. Station', 'Pittsburgh'),
     'CNJ_COMMUNIPAW_NJ': ('Communipaw', 'Communipaw'),   # the Jersey Central's terminal (customary names: Brendan, 21 Dec 2026)
     'CNJ_NEWARK_BROAD_STREET_NJ': ('Broad Street', 'Newark'), 'CNJ_NEWARK_FERRY_STREET_NJ': ('Ferry Street', 'Newark'), 'CNJ_NEWARK_EAST_FERRY_STREET_NJ': ('East Ferry Street', 'Newark'),
     'RDG_READING_PA': ('Outer Station', 'Reading'),   # beside the Franklin Street station and the P.R.R.'s at Front and Penn Streets
@@ -148,7 +148,7 @@ def cpr(s):    # the Canadian Pacific's period abbreviation
     return re.sub(r'\bCP\b(?!_)', 'CPR', s)
 def tagless(n): return TAG.sub('', n)
 def base(n): return tagless(n).split(' (')[0].strip()
-OWNER_FIX = {'NYC_BRADDOCK_PA': 'NYC', 'NYC_NEW_CASTLE_PA': 'NYC', 'CNJ_ELIZABETH_NJ': 'CNJ', 'CNJ_PLAINFIELD_NJ': 'CNJ', 'CNJ_BOUND_BROOK_NJ': 'CNJ', 'CNJ_COMMUNIPAW_NJ': 'CNJ', 'CP_ST_JOHNSBURY_VT': 'StJ&LC', 'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC', 'CN_SOUTH_BEND_IND': 'NYC', 'PW_VILLANOVA_PA': 'P&W', 'PW_BRYN_MAWR_PA': 'P&W', 'PW_69TH_STREET_PA': 'P&W',
+OWNER_FIX = {'NYC_BRADDOCK_PA': 'NYC', 'CNJ_ELIZABETH_NJ': 'CNJ', 'CNJ_PLAINFIELD_NJ': 'CNJ', 'CNJ_BOUND_BROOK_NJ': 'CNJ', 'CNJ_COMMUNIPAW_NJ': 'CNJ', 'CP_ST_JOHNSBURY_VT': 'StJ&LC', 'MEC_BANGOR_ME': 'MEC', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC', 'CN_SOUTH_BEND_IND': 'NYC', 'PW_VILLANOVA_PA': 'P&W', 'PW_BRYN_MAWR_PA': 'P&W', 'PW_69TH_STREET_PA': 'P&W',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
              'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'PORTLAND_UNION_STATION': 'Union', 'SP_WELLS_NV': 'SP', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'IC', 'SP_FORT_WORTH_UNION_STATION_TX': 'Union', 'SP_TUCUMCARI_NM': 'Union', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)

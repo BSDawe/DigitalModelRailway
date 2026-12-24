@@ -9,7 +9,7 @@ for r, (kind, label, ag, col, *_x) in R.items():
     ab_lines.RAILS[r] = dict(kind=kind, label=label, own='bo', agency=ag, color=col, pfx='BO')
     ab_lines.EXT_PLACE[r] = lambda name, own=None: (*ST[name.split('|')[1]]['p'], 'hand', 900)
 ab_lines.EXT_GRAPH['sk:bo'] = bo_track.graph
-TAB = {'06b': '6', '13b': '13', '13c': '13', '13d': '13', '13t': '13', '19b': '19', '25r': '25'}
+TAB = {'06b': '6', '08p': '8', '13b': '13', '13c': '13', '13d': '13', '13t': '13', '19b': '19', '25r': '25'}
 def spec(L):
     fn = os.path.join('timetables_bo', L['key'] + '.csv'); T = ab_lines.ab_table.load(os.path.join(HERE, fn)); n = [r['station'] for r in T['rows']]; e = L['ends']; kind, label, ag, *_x = R[L['road']]
     short = lambda x: re.sub(r' \((24th and Chestnut|Union Terminal|Union Station|Grand Central Station|Camden|B\. & O\. Station|P\. & L\. E\. Station|D\. L\. & W\. Station|Michigan Central Station|Erie Station|Main Street|6th Street|Market Street|B\. & O\.)\)$', '', x); t = sorted({TAB.get(b, str(int(re.sub(r'\D', '', b)))) for b in L['src']}, key=int)

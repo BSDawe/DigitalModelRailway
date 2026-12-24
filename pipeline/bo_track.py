@@ -4,7 +4,7 @@ import hashlib, json, os, pickle, tempfile
 import ab_lines
 from prr_track import _T, _I
 HERE = os.path.dirname(os.path.abspath(__file__))
-FILES = [os.path.join(HERE, 'traces', 'bo', f) for f in ('bo.geojson', 'bo_hosts.geojson', 'bo_links.geojson')] + [os.path.join(HERE, 'traces', 'rdg', 'brendan_bo_philadelphia.geojson')]
+FILES = [os.path.join(HERE, 'traces', 'bo', f) for f in ('bo.geojson', 'bo_hosts.geojson', 'bo_links.geojson')] + [os.path.join(HERE, 'traces', 'bo', f) for f in ('brendan_washington_wye.geojson', 'brendan_chicago_wye.geojson', 'brendan_cleveland_cut.geojson')] + [os.path.join(HERE, 'traces', 'rdg', 'brendan_bo_philadelphia.geojson')]
 COST = {}
 NAMES = []
 def features(): return [f for fn in FILES if os.path.exists(fn) for f in json.load(open(fn))['features']]

@@ -10,18 +10,15 @@ mile,station,principal,tz,c0,c1
 182.7,"Cumberland, Md.|BO_CUMBERLAND_MD",1,E,ar 8.58p / lv 9.03p,ar 4.55a / lv 5.00a
 274.9,"Connellsville, Pa.|BO_CONNELLSVILLE_PA",1,E,ar 11.23p / lv 11.27p,ar 2.34a / lv 2.37a
 318.0,"McKeesport, Pa.|BO_MCKEESPORT_PA",1,E,12.24a,1.38a
-323.2,"Braddock (B. & O. Station), Pa.|BO_BRADDOCK_B_O_STATION_PA",0,E,,
-328.1,"Glenwood, Pa.|BO_GLENWOOD_PA",0,E,,
-328.9,"Hazelwood, Pa.|BO_HAZELWOOD_PA",0,E,,
-335.6,"Pittsburgh (P. & L. E. Station), Pa.|NYC_PITTSBURGH_PA",1,E,ar 12.51a / lv 12.54a,ar 1.00a / lv 1.12a
-382.8,"New Castle, Pa.|NYC_NEW_CASTLE_PA",1,E,,11.45p
-401.1,"Youngstown, Ohio|BO_YOUNGSTOWN_OH",1,E,2.13a,11.20p
-435.2,"Ravenna, Ohio|BO_RAVENNA_OH",1,E,,10.42p
-454.3,"Akron (Union Station), Ohio|PRR_AKRON_OH",1,E,3.10a,10.20p
-528.8,"Willard, Ohio|BO_WILLARD_OH",1,E,ar 4.30a / lv 4.35a,ar 8.59p / lv 9.04p
-553.0,"Tiffin, Ohio|BO_TIFFIN_OH",1,E,,8.32p
-565.5,"Fostoria, Ohio|BO_FOSTORIA_OH",1,E,5.14a,8.18p
-592.0,"Bowling Green, Ohio|BO_BOWLING_GREEN_OH",1,E,5.51a,7.42p
-617.2,"Toledo, Ohio|NYC_TOLEDO_OHIO",1,E,6.30a,7.05p
-641.0,"Monroe, Mich.|NYC_MONROE_MICH",1,E,7.08a,6.30p
-674.8,"Detroit (Michigan Central Station), Mich.|NYC_DETROIT_MICH",1,E,7.50a,5.45p
+332.8,"Pittsburgh (P. & L. E. Station), Pa.|NYC_PITTSBURGH_PA",1,E,ar 12.51a / lv 12.54a,ar 1.00a / lv 1.12a
+380.0,"New Castle, Pa.|BO_NEW_CASTLE_PA",1,E,,11.45p
+398.3,"Youngstown, Ohio|BO_YOUNGSTOWN_OH",1,E,2.13a,11.20p
+432.4,"Ravenna, Ohio|BO_RAVENNA_OH",1,E,,10.42p
+451.5,"Akron (Union Station), Ohio|PRR_AKRON_OH",1,E,3.10a,10.20p
+526.0,"Willard, Ohio|BO_WILLARD_OH",1,E,ar 4.30a / lv 4.35a,ar 8.59p / lv 9.04p
+550.2,"Tiffin, Ohio|BO_TIFFIN_OH",1,E,,8.32p
+562.7,"Fostoria, Ohio|BO_FOSTORIA_OH",1,E,5.14a,8.18p
+589.2,"Bowling Green, Ohio|BO_BOWLING_GREEN_OH",1,E,5.51a,7.42p
+614.4,"Toledo, Ohio|NYC_TOLEDO_OHIO",1,E,6.30a,7.05p
+638.2,"Monroe, Mich.|NYC_MONROE_MICH",1,E,7.08a,6.30p
+672.0,"Detroit (Michigan Central Station), Mich.|NYC_DETROIT_MICH",1,E,7.50a,5.45p

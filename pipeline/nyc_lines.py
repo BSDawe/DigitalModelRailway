@@ -47,7 +47,8 @@ def _terms():
         out[f['properties']['name']] = tuple(f['geometry']['coordinates'])
     return out
 _TP = _terms()
-HAND = {('englewood', 'IL'): (-87.6269, 41.7797, 'Englewood Union Station (Brendan, 23 Dec 2026)', 600),
+HAND = {('monroe', 'MI'): (-83.38648, 41.910006, 'Monroe, Mich., on the main line (Claude, 23 Dec 2026: the town point sat a mile up a spur)', 600),
+        ('englewood', 'IL'): (-87.6269, 41.7797, 'Englewood Union Station (Brendan, 23 Dec 2026)', 600),
         ('pinconning', 'MI'): (-83.962178, 43.855664, 'Pinconning, the NYC station (Brendan, 14 Dec 2026; the D&M had its own)', 600),
         ('cheboygan', 'MI'): (-84.48542021046163, 45.63996613808672, 'Cheboygan, the joint NYC - Detroit & Mackinac station at the end of the D&M trace (Brendan, 14 Dec 2026)', 600),
         ('cleveland (union terminal)', 'OH'): (*_TP['Cleveland Union Terminal'], 'Cleveland Union Terminal (Brendan, 11 Dec 2026): an NYC station', 600),

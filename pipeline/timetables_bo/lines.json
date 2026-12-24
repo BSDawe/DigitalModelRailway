@@ -93,8 +93,8 @@
 40.4011
 ],
 "New Castle": [
--80.3862,
-40.9821
+-80.3789,
+40.9742
 ],
 "New Castle (B. & O.)": [
 -80.344,
@@ -213,8 +213,8 @@
 39.341
 ],
 "Clarksburg": [
--80.344,
-39.281
+-80.35096,
+39.28729
 ],
 "Fairmont": [
 -80.142,
@@ -309,8 +309,8 @@
 42.3275
 ],
 "Monroe": [
--83.4037,
-41.9166
+-83.38648,
+41.910006
 ],
 "Bowling Green": [
 -83.657,
@@ -373,8 +373,8 @@
 38.803
 ],
 "Millwood": [
--81.835,
-38.886
+-81.855,
+38.88559
 ],
 "Ripley": [
 -81.717,
@@ -476,7 +476,11 @@
 "b08w",
 "b08e"
 ],
-"states": "PA MD WV"
+"states": "PA MD WV",
+"drop": [
+"Braddock (P. & L. E.)",
+"Pittsburgh (P. & L. E. Station)"
+]
 },
 "009": {
 "tables": [
@@ -770,5 +774,22 @@
 "b25re"
 ],
 "states": "NY"
+},
+"08p": {
+"tables": [
+"b08w",
+"b08e"
+],
+"states": "PA MD WV",
+"drop": [
+"Braddock (B. & O.)",
+"Rankin",
+"Glenwood",
+"Hazelwood",
+"Bessemer",
+"Demmler",
+"Riverton",
+"Pittsburgh (B. & O. Station)"
+]
 }
 }
