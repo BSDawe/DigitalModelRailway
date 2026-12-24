@@ -1,0 +1,26 @@
+# Nickel Plate Railroad, Official Guide, May 1948: line 4 of tools/nkp_lines.py (the notes are with the transcriptions, timetables_nkp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=11 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"East St. Louis (Nickel Plate Terminal), Ill.|NKP_EAST_ST_LOUIS_NICKEL_PLATE_TERMINAL_IL",1,E,3.15p,12.25p
+3.5,"Madison, Ill.|NKP_MADISON_IL",0,E,3.35p,12.05p
+13.5,"Glen Carbon, Ill.|NKP_GLEN_CARBON_IL",0,E,f3.57p,f11.30a
+18.1,"Edwardsville, Ill.|NKP_EDWARDSVILLE_IL",1,E,4.07p,11.22a
+31.4,"Alhambra, Ill.|NKP_ALHAMBRA_IL",0,E,4.35p,10.57a
+37.6,"New Douglas, Ill.|NKP_NEW_DOUGLAS_IL",0,E,4.48p,10.44a
+43.3,"Sorento, Ill.|NKP_SORENTO_IL",1,E,5.00p,10.32a
+46.5,"Panama, Ill.|NKP_PANAMA_IL",0,E,f5.06p,f10.25a
+49.4,"Donnellson, Ill.|NKP_DONNELLSON_IL",0,E,5.12p,10.19a
+55.3,"Coffeen, Ill.|NKP_COFFEEN_IL",0,E,5.24p,10.07a
+61.6,"Fillmore, Ill.|NKP_FILLMORE_IL",0,E,5.35p,9.52a
+65.1,"Bingham, Ill.|NKP_BINGHAM_IL",0,E,f5.41p,9.45a
+67.6,"Bayle, Ill.|NKP_BAYLE_IL",0,E,f5.46p,9.40a
+71.5,"Ramsey, Ill.|NKP_RAMSEY_IL",1,E,6.01p,9.30a
+80.3,"Herrick, Ill.|NKP_HERRICK_IL",0,E,6.20p,9.00a
+87.4,"Cowden, Ill.|NKP_COWDEN_IL",1,E,6.30p,8.45a
+95.0,"Mode, Ill.|NKP_MODE_IL",0,E,f6.50p,8.13a
+100.7,"Stewardson, Ill.|NKP_STEWARDSON_IL",0,E,f7.02p,8.05a
+111.5,"Neoga, Ill.|NKP_NEOGA_IL",1,E,f7.40p,7.32a
+118.0,"Trilla, Ill.|NKP_TRILLA_IL",0,E,f7.50p,f7.23a
+122.6,"Lerna, Ill.|NKP_LERNA_IL",0,E,8.01p,7.15a
+131.1,"Charleston, Ill.|NKP_CHARLESTON_IL",1,E,8.15p,7.00a

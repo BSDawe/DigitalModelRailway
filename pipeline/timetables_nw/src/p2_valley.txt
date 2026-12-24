@@ -1,0 +1,252 @@
+# Norfolk & Western Railway, Official Guide, May 1948 (Brendan's images, 24 Dec 2026): Table 2, the Shenandoah Division; Table 4, Norfolk - Bristol (its trains west of Lynchburg; east of Roanoke the columns repeat Table 1); Table 5, Roanoke - Winston-Salem.
+# EASTERN STANDARD TIME, April 25, 1948. Nos. 1 / 2 are through with the Pennsylvania's 645 / 638 at Hagerstown (Table B, page of condensed schedules). Table 3, Hillsboro - Sardinia: freight service only. Stops printed as a sign without a time are passings.
+# Nos. 17, 45, 41, 18, 46, 42 are the Southern's trains (The Birmingham Special, The Tennessean, The Pelican), Lynchburg (Kemper Street) - Bristol. No. 13, Pulaski 8.02 - Max Meadows 8.38 p.m., as printed.
+
+@table t02w Hagerstown - Roanoke
+@cols 13 1
+@days daily daily
+@start 9.45a 2.05a
+@section A E
+0 | Hagerstown | 9.45 2.05
+5.7 | St. James | f9.56 -
+8.9 | Grimes | f10.01 -
+14.0 | Antietam | f10.08 -
+16.4 | Shepherdstown | 10.13 2.32
+22.1 | Shenandoah Junction ar | 10.25 2.44
+22.1 | Shenandoah Junction lv | 10.41 3.04
+27.5 | Charles Town | 10.51 3.13
+32.8 | Rippon | f10.59 -
+39.1 | Berryville | 11.07 3.28
+45.3 | Boyce | 11.19 3.37
+48.3 | White Post | f11.24 -
+52.2 | Ashby | f11.30 -
+58.2 | Riverton | 11.41 3.54
+61.2 | Front Royal | 11.47 -
+72.0 | Bentonville | f12.13 -
+78.3 | Rileyville | 12.25 4.26
+81.5 | Vaughn | f12.31 -
+84.0 | Elgin | f12.34 -
+87.8 | Luray | 12.38 4.38
+94.6 | Stanley | 12.50 4.53
+100.7 | Ingham | f1.02 -
+105.6 | Shenandoah | 1.20 5.25
+111.4 | Elkton | 1.28 5.33
+117.1 | Island Ford | f1.46 5.50
+123.8 | Lynnwood | f1.56 -
+126.1 | Port Republic | f2.01 -
+128.0 | Grottoes | 2.04 f6.05
+131.1 | Harriston | f2.10 -
+135.8 | Crimora | f2.18 -
+142.0 | Waynesboro | 2.34 6.38
+146.9 | Lyndhurst | f2.44 -
+151.9 | Stuarts Draft | 2.52 f6.51
+158.4 | Greenville | f3.02 7.01
+161.5 | Lofton | f3.08 -
+166.5 | Vesuvius | 3.17 f7.16
+173.8 | Midvale | f3.28 f7.27
+178.6 | Riverside | f3.35 7.33
+183.9 | Buena Vista | 3.51 7.51
+190.1 | Buffalo Forge | f4.01 -
+193.9 | Glasgow | f4.08 f8.07
+197.5 | Natural Bridge | 4.15 8.15
+213.1 | Buchanan | 4.40 8.40
+218.1 | Lithia | f4.48 f8.48
+223.5 | Nace | f4.57 8.59
+226.8 | Troutville | f5.07 f9.07
+231.0 | Cloverdale | f5.15 -
+232.6 | Hollins | 5.20 9.18
+238.1 | Roanoke | 5.40 9.30
+
+@table t02e Roanoke - Hagerstown
+@cols 14 2
+@days daily daily
+@start 7.00a 6.50p
+@section A E
+0.0 | Roanoke | 7.00 6.50
+5.5 | Hollins | 7.11 7.02
+7.1 | Cloverdale | f7.14 -
+11.3 | Troutville | f7.22 f7.12
+14.6 | Nace | f7.28 -
+20.0 | Lithia | f7.37 -
+25.0 | Buchanan | 7.46 7.34
+40.6 | Natural Bridge | 8.08 7.55
+44.2 | Glasgow | 8.15 f8.03
+48.0 | Buffalo Forge | f8.21 -
+54.2 | Buena Vista | 8.33 8.24
+59.5 | Riverside | f8.42 -
+64.3 | Midvale | f8.50 -
+71.6 | Vesuvius | 9.02 8.48
+76.6 | Lofton | f9.11 -
+79.7 | Greenville | f9.16 -
+86.2 | Stuarts Draft | 9.27 9.08
+91.2 | Lyndhurst | f9.39 -
+96.1 | Waynesboro | 9.58 9.32
+102.3 | Crimora | f10.06 -
+107.0 | Harriston | f10.12 -
+110.1 | Grottoes | 10.19 f9.53
+112.0 | Port Republic | f10.22 -
+114.3 | Lynnwood | f10.26 -
+121.0 | Island Ford | f10.36 10.08
+126.7 | Elkton | 10.54 10.21
+132.5 | Shenandoah | 11.14 10.41
+137.4 | Ingham | f11.22 -
+143.5 | Stanley | 11.34 f10.59
+150.3 | Luray | 11.47 11.10
+154.1 | Elgin | f11.53 -
+156.6 | Vaughn | f11.57 -
+159.8 | Rileyville | 12.02 -
+166.1 | Bentonville | f12.13 -
+176.9 | Front Royal | 12.33 -
+179.9 | Riverton | 12.40 11.54
+185.9 | Ashby | f12.51 -
+189.8 | White Post | f12.57 -
+192.8 | Boyce | 1.03 -
+199.0 | Berryville | 1.14 12.20
+205.3 | Rippon | f1.21 -
+210.6 | Charles Town | 1.30 -
+216.0 | Shenandoah Junction ar | 1.40 12.44
+216.0 | Shenandoah Junction lv | 1.57 12.54
+221.7 | Shepherdstown | 2.10 1.05
+224.1 | Antietam | f2.19 -
+229.2 | Grimes | f2.28 -
+232.4 | St. James | f2.33 -
+238.1 | Hagerstown | 2.50 1.37
+
+@table t04w Lynchburg - Bristol
+@cols 17 45 9 41 13
+@days daily daily daily daily daily
+@start 8.55p 12.55p 10.30a 4.20a 6.10p
+@name 17 The Birmingham Special
+@name 45 The Tennessean
+@name 41 The Pelican
+@section A E
+0 | Lynchburg (Kemper Street) | 8.55 12.55 . 4.20 .
+10.2 | Forest | - - . - .
+24.5 | Bedford | 9.25 1.27 . 4.53 .
+52.6 | Roanoke ar | 10.01 2.05 . 5.30 .
+52.6 | Roanoke lv | 10.13 2.20 10.30 5.55 6.10
+59.4 | Salem | 10.26 - 10.44 6.08 6.24
+72.7 | Elliston | - - f11.03 - f6.43
+76.2 | Shawsville | - - f11.10 - f6.50
+85.2 | Christiansburg | 11.02 3.11 11.26 6.46 7.09
+90.5 | Vicker | - - f11.39 - f7.20
+92.3 | Walton | - - - - -
+95.8 | Radford | 11.27 3.32 11.54 7.13 7.35
+98.0 | New River | - - - - f7.40
+103.8 | Dublin | - - 12.11 7.27 7.50
+107.6 | Wurno | - - - - -
+111.2 | Pulaski | - 3.55 12.30 7.37 8.02
+123.9 | Max Meadows | - - f12.58 - 8.38
+128.7 | Kent | - - f1.06 - -
+132.0 | Wytheville | - 4.28 1.20 8.11 8.51
+139.7 | Crockett | - - - - f9.06
+144.9 | Rural Retreat | - - 1.47 8.31 9.15
+148.9 | Groseclose | - - f1.58 - -
+153.7 | Atkins | - - f2.08 - -
+159.2 | Marion | - 5.06 2.22 8.49 9.42
+166.7 | Seven-Mile Ford | - - f2.38 - -
+170.0 | Chilhowie | - - f2.47 9.06 10.02
+175.5 | Glade Spring | - 5.29 3.02 9.15 10.16
+179.0 | Emory | - - f3.08 9.20 10.22
+181.1 | Meadow View | - - f3.13 - f10.26
+188.8 | Abingdon | - 5.49 3.36 9.35 10.48
+194.8 | Wyndale | - - f3.50 - -
+198.0 | Wallace | - - f3.56 - -
+203.7 | Bristol | 1.55 6.10 4.15 10.00 11.25
+
+@table t04e Bristol - Lynchburg
+@cols 18 12 46 10 42
+@days daily daily daily daily daily
+@start 2.20a 6.15a 10.50a 5.40p 7.55p
+@name 18 The Birmingham Special
+@name 46 The Tennessean
+@name 42 The Pelican
+@section A E
+0.0 | Bristol | 2.20 6.15 10.50 5.40 7.55
+5.7 | Wallace | - f6.25 - - -
+8.9 | Wyndale | - f6.29 - f5.57 -
+14.9 | Abingdon | - 6.42 11.12 6.08 8.19
+22.6 | Meadow View | - 6.59 - f6.21 -
+24.7 | Emory | - f7.04 - f6.26 8.35
+28.2 | Glade Spring | - 7.10 11.29 6.34 8.41
+33.7 | Chilhowie | - 7.20 - f6.46 8.50
+37.0 | Seven-Mile Ford | - f7.25 - - -
+44.5 | Marion | - 7.40 11.53 7.10 9.08
+50.0 | Atkins | - f7.49 - - -
+54.8 | Groseclose | - 7.57 - - -
+58.8 | Rural Retreat | - 8.05 - 7.34 9.30
+64.0 | Crockett | - 8.13 - 7.44 -
+71.7 | Wytheville | - 8.35 12.30 8.01 9.49
+75.0 | Kent | - f8.42 - - -
+79.8 | Max Meadows | - 8.52 - f8.16 -
+92.5 | Pulaski | - 9.16 12.59 8.40 10.23
+96.1 | Wurno | - f9.23 - - -
+99.9 | Dublin | - 9.30 - 9.07 10.33
+105.7 | New River | - f9.39 - - -
+107.9 | Radford ar | 4.44 9.45 1.20 9.21 10.47
+107.9 | Radford lv | 4.44 9.50 1.20 9.26 10.47
+111.4 | Walton | - - - - -
+113.2 | Vicker | - 10.00 - - -
+118.5 | Christiansburg | - 10.10 1.38 9.45 11.07
+127.5 | Shawsville | - 10.25 - - -
+131.0 | Elliston | - 10.30 - - -
+144.3 | Salem | - 10.47 - 10.20 11.48
+151.1 | Roanoke ar | 5.47 11.05 2.27 10.40 12.05
+151.1 | Roanoke lv | 6.02 . 2.42 . 12.40
+179.2 | Bedford | 6.38 . 3.18 . 1.17
+193.5 | Forest | - . - . -
+203.7 | Lynchburg (Kemper Street) | 7.15 . 3.50 . 1.50
+
+@table t05w Roanoke - Winston-Salem
+@cols 33 21
+@days daily daily
+@start 7.00p 10.20a
+@section A E
+0 | Roanoke | 7.00 10.20
+6.9 | Starkey | f7.14 -
+15.4 | Boones Mill | f7.28 f10.47
+20.6 | Wirtz | f7.37 f10.55
+27.1 | Rocky Mount | 7.48 11.04
+32.9 | Lanahan | f8.03 -
+36.7 | Ferrum | 8.10 f11.24
+43.7 | Henry | 8.23 f11.35
+47.9 | Philpott | f8.30 -
+51.6 | Bassett | 8.42 11.51
+58.3 | Fieldale | f8.57 12.01
+61.6 | Martinsville | 9.16 12.13
+71.5 | Ridgeway | f9.31 f12.27
+76.1 | Price | f9.39 -
+81.5 | Stoneville | 9.47 f12.44
+87.6 | Mayodan | 9.57 f12.54
+89.5 | Madison | 10.03 12.59
+97.9 | Pine Hall | f10.16 -
+103.8 | Walnut Cove | 10.28 1.21
+112.5 | Walkertown | f10.41 -
+121.9 | Winston-Salem | 11.00 2.00
+
+@table t05e Winston-Salem - Roanoke
+@cols 34 22
+@days daily daily
+@start 8.15a 2.45p
+@section A E
+0.0 | Winston-Salem | 8.15 2.45
+9.4 | Walkertown | f8.33 -
+18.1 | Walnut Cove | 8.45 f3.15
+24.0 | Pine Hall | f8.54 -
+32.4 | Madison | 9.04 3.34
+34.3 | Mayodan | 9.13 f3.40
+40.4 | Stoneville | 9.24 f3.51
+45.8 | Price | f9.32 -
+50.4 | Ridgeway | f9.40 f4.06
+60.3 | Martinsville | 9.54 4.21
+63.6 | Fieldale | 10.10 4.33
+70.3 | Bassett | 10.34 4.46
+74.0 | Philpott | f10.42 -
+78.2 | Henry | 10.52 f5.04
+85.2 | Ferrum | 11.07 f5.18
+89.0 | Lanahan | f11.17 -
+94.8 | Rocky Mount | 11.30 5.36
+101.3 | Wirtz | f11.39 f5.48
+106.5 | Boones Mill | f11.50 f5.59
+115.0 | Starkey | f12.04 -
+121.9 | Roanoke | 12.20 6.30

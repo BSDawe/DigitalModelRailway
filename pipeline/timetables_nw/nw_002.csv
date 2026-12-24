@@ -1,0 +1,97 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 2 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger name="The Cavalier"
+#train col=c1 num=3 dir=down days="daily" kind=passenger name="The Pocahontas"
+#train col=c2 num=25 dir=down days="daily" kind=passenger name="The Powhatan Arrow"
+#train col=c3 num=4 dir=up days="daily" kind=passenger name="The Pocahontas"
+#train col=c4 num=26 dir=up days="daily" kind=passenger name="The Powhatan Arrow"
+#train col=c5 num=16 dir=up days="daily" kind=passenger name="The Cavalier"
+#train col=c6 num=24 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Norfolk (Terminal Station), Va.|NW_NORFOLK_TERMINAL_STATION_VA",1,E,10.10p,2.40p,7.30a,4.05p,11.55p,8.00a,8.00p
+21.9,"Suffolk, Va.|NW_SUFFOLK_VA",1,E,10.47p,3.08p,7.56a,3.35p,11.27p,7.25a,7.20p
+29.6,"Myrtle, Va.|NW_MYRTLE_VA",0,E,,,,,,,f7.11p
+33.4,"Windsor, Va.|NW_WINDSOR_VA",0,E,,,,,,,f7.05p
+44.2,"Ivor, Va.|NW_IVOR_VA",0,E,,,,,,,f6.48p
+50.9,"Wakefield, Va.|NW_WAKEFIELD_VA",0,E,,3.37p,,3.04p,,6.41a,f6.38p
+58.4,"Waverly, Va.|NW_WAVERLY_VA",0,E,,3.45p,,2.56p,,6.32a,6.27p
+68.1,"Disputanta, Va.|NW_DISPUTANTA_VA",0,E,,,,,,,f6.14p
+80.9,"Petersburg, Va.|NW_PETERSBURG_VA",1,E,ar 11.55p / lv 12.25a,ar 4.10p / lv 4.20p,8.55a,ar 2.20p / lv 2.30p,10.30p,ar 5.40a / lv 6.05a,ar 5.35p / lv 5.55p
+95.3,"Church Road, Va.|NW_CHURCH_ROAD_VA",0,E,,,,,,,f5.10p
+101.2,"Ford, Va.|NW_FORD_VA",0,E,,,,,,,f4.59p
+108.7,"Wilson, Va.|NW_WILSON_VA",0,E,,,,,,,f4.47p
+112.3,"Wellville, Va.|NW_WELLVILLE_VA",0,E,,,,,,,f4.40p
+118.2,"Blackstone, Va.|NW_BLACKSTONE_VA",1,E,1.10a,5.03p,,1.37p,,4.52a,4.30p
+124.1,"Nottoway, Va.|NW_NOTTOWAY_VA",0,E,,,,,,,f4.15p
+128.8,"Crewe, Va.|NW_CREWE_VA",1,E,1.35a,5.25p,9.55a,1.20p,9.30p,4.35a,4.05p
+133.2,"Burkeville, Va.|NW_BURKEVILLE_VA",1,E,1.43a,,,,,4.20a,3.51p
+141.7,"Rice, Va.|NW_RICE_VA",0,E,,,,,,,3.38p
+150.1,"Farmville, Va.|NW_FARMVILLE_VA",1,E,2.10a,5.53p,10.21a,12.43p,8.59p,3.57a,3.25p
+159.4,"Prospect, Va.|NW_PROSPECT_VA",0,E,,,,,,,3.07p
+167.2,"Pamplin, Va.|NW_PAMPLIN_VA",0,E,,,,,,,2.55p
+173.3,"Evergreen, Va.|NW_EVERGREEN_VA",0,E,,,,,,,2.44p
+178.1,"Appomattox, Va.|NW_APPOMATTOX_VA",1,E,2.51a,,,,,3.15a,2.35p
+182.8,"Spout Spring, Va.|NW_SPOUT_SPRING_VA",0,E,,,,,,,2.24p
+186.9,"Concord, Va.|NW_CONCORD_VA",0,E,,,,,,,2.15p
+199.7,"Lynchburg (Union Station), Va.|NW_LYNCHBURG_UNION_STATION_VA",1,E,ar 3.30a / lv 4.00a,ar 6.58p / lv 7.05p,11.25a,ar 11.30a / lv 11.40a,8.00p,ar 2.10a / lv 2.40a,ar 1.35p / lv 1.55p
+209.9,"Forest, Va.|NW_FOREST_VA",0,E,,,,,,,1.17p
+215.9,"Goode, Va.|NW_GOODE_VA",0,E,,,,,,,1.07p
+218.6,"Lowry, Va.|NW_LOWRY_VA",0,E,,,,,,,f1.02p
+224.2,"Bedford, Va.|NW_BEDFORD_VA",1,E,4.40a,7.40p,,10.55a,,1.34a,12.52p
+229.3,"Thaxton, Va.|NW_THAXTON_VA",0,E,,,,,,,12.41p
+236.1,"Montvale, Va.|NW_MONTVALE_VA",0,E,,,,,,,12.31p
+240.9,"Blue Ridge, Va.|NW_BLUE_RIDGE_VA",0,E,,,,,,,f12.22p
+246.3,"Bonsack, Va.|NW_BONSACK_VA",0,E,,,,,,,f12.12p
+252.3,"Roanoke, Va.|NW_ROANOKE_VA",1,E,ar 5.25a / lv 6.25a,ar 8.22p / lv 8.45p,ar 12.35p / lv 12.45p,ar 10.00a / lv 10.20a,ar 6.45p / lv 6.55p,ar 12.10a / lv 12.55a,ar 11.35a / lv 12.01p
+259.1,"Salem, Va.|NW_SALEM_VA",1,E,6.38a,8.57p,,9.44a,,11.51p,11.16a
+272.4,"Elliston, Va.|NW_ELLISTON_VA",0,E,,,,,,,10.58a
+275.9,"Shawsville, Va.|NW_SHAWSVILLE_VA",0,E,,,,,,,10.52a
+284.9,"Christiansburg, Va.|NW_CHRISTIANSBURG_VA",1,E,7.25a,9.38p,1.29p,9.09a,5.59p,11.14p,10.39a
+290.2,"Vicker, Va.|NW_VICKER_VA",0,E,,,,,,,f10.28a
+292.0,"Walton, Va.|NW_WALTON_VA",0,E,7.45a,,,,,10.57p,
+298.4,"Belspring, Va.|NW_BELSPRING_VA",0,E,f7.57a,,,,,,10.10a
+306.5,"Eggleston, Va.|NW_EGGLESTON_VA",0,E,8.11a,,,,,f10.33p,9.56a
+310.5,"Pembroke, Va.|NW_PEMBROKE_VA",0,E,8.20a,,,,,f10.24p,9.47a
+313.5,"Ripplemead, Va.|NW_RIPPLEMEAD_VA",0,E,f8.27a,,,,,f10.18p,9.40a
+320.6,"Pearisburg, Va.|NW_PEARISBURG_VA",1,E,8.40a,10.30p,,8.16a,,10.07p,9.28a
+323.9,"Narrows, Va.|NW_NARROWS_VA",1,E,8.49a,,,8.10a,,9.59p,9.19a
+328.2,"Lurich, Va.|NW_LURICH_VA",0,E,,,,,,,f9.11a
+330.4,"Glen Lyn, Va.|NW_GLEN_LYN_VA",0,E,f9.03a,,,,,,9.06a
+337.2,"Oakvale, W. Va.|NW_OAKVALE_WV",0,E,f9.16a,,,,,f9.37p,8.54a
+342.9,"Ingleside, W. Va.|NW_INGLESIDE_WV",0,E,,,,,,,f8.43a
+348.9,"Ada, Va.|NW_ADA_VA",0,E,,,,,,,f8.33a
+353.2,"Bluefield, W. Va.|NW_BLUEFIELD_WV",1,E,ar 9.55a / lv 10.15a,ar 11.30p / lv 11.40p,ar 3.10p / lv 3.15p,ar 7.10a / lv 7.25a,ar 4.15p / lv 4.20p,ar 8.55p / lv 9.10p,ar 8.05a / lv 8.25a
+356.5,"Bluefield, Va., Va.|NW_BLUEFIELD_VA_VA",0,E,10.24a,,,,,,
+364.0,"Bluestone, W. Va.|NW_BLUESTONE_WV",0,E,10.42a,,,,,,
+375.3,"North Fork, W. Va.|NW_NORTH_FORK_WV",1,E,11.11a,12.23a,,6.16a,,7.57p,7.11a
+387.4,"Welch, W. Va.|NW_WELCH_WV",1,E,11.40a,12.47a,4.20p,5.50a,3.03p,7.28p,6.45a
+393.2,"Davy, W. Va.|NW_DAVY_WV",0,E,11.52a,,,,,,
+398.1,"Roderfield, W. Va.|NW_RODERFIELD_WV",0,E,,,,,,,
+405.7,"Iaeger, W. Va.|NW_IAEGER_WV",1,E,12.13p,,,5.19a,,6.54p,6.14a
+430.2,"Devon, W. Va.|NW_DEVON_WV",1,E,12.54p,,,,,,
+437.0,"Delorme, W. Va.|NW_DELORME_WV",0,E,,,,,,6.04p,
+443.9,"Matewan, W. Va.|NW_MATEWAN_WV",1,E,1.17p,,,,,5.53p,
+452.8,"Williamson, Ky.|NW_WILLIAMSON_KY",1,E,ar 1.35p / lv 1.42p,ar 2.30a / lv 2.35a,ar 6.00p / lv 6.05p,ar 4.00a / lv 4.10a,ar 1.20p / lv 1.25p,ar 5.30p / lv 5.40p,ar 4.50a / lv 5.05a
+471.9,"Kermit, W. Va.|NW_KERMIT_WV",0,E,2.11p,,,,,5.01p,f4.14a
+500.5,"Fort Gay, W. Va.|NW_FORT_GAY_WV",1,E,2.53p,,,,,4.22p,3.36a
+525.8,"Kenova, W. Va.|BO_KENOVA_WV",1,E,3.34p,4.18a,7.46p,2.11a,11.40a,3.40p,2.55a
+537.8,"Ironton, Ohio|NW_IRONTON_OH",1,E,3.54p,,8.00p,1.53a,11.25a,3.17p,2.25a
+565.0,"Portsmouth, Ohio|NW_PORTSMOUTH_OH",1,E,ar 4.30p / lv 4.50p,ar 5.10a / lv 5.25a,ar 8.30p / lv 8.35p,ar 1.00a / lv 1.20a,ar 10.50a / lv 10.55a,ar 2.20p / lv 2.40p,ar 1.30a / lv 1.50a
+574.4,"McDermott, Ohio|NW_MCDERMOTT_OH",0,E,5.05p,,,,,2.01p,
+583.8,"Otway, Ohio|NW_OTWAY_OH",0,E,5.21p,,,,,1.46p,
+589.1,"Rarden, Ohio|NW_RARDEN_OH",0,E,5.30p,,,,,1.38p,
+592.4,"Mineral Springs, Ohio|NW_MINERAL_SPRINGS_OH",0,E,f5.38p,,,,,f1.32p,
+599.3,"Peebles, Ohio|NW_PEEBLES_OH",0,E,5.48p,,,,,1.22p,
+603.3,"Lawshe, Ohio|NW_LAWSHE_OH",0,E,f5.56p,,,,,f1.10p,
+609.4,"Seaman, Ohio|NW_SEAMAN_OH",0,E,6.06p,,,,,1.01p,
+614.0,"Winchester, Ohio|NW_WINCHESTER_OH",0,E,6.17p,,,,,12.51p,
+618.6,"Macon, Ohio|NW_MACON_OH",0,E,f6.23p,,,,,f12.44p,
+623.5,"Sardinia, Ohio|NW_SARDINIA_OH",1,E,6.28p,,,11.42p,,12.36p,12.09a
+630.1,"Mount Oreb, Ohio|NW_MOUNT_OREB_OH",0,E,6.46p,,,,,12.18p,
+637.8,"Williamsburg, Ohio|NW_WILLIAMSBURG_OH",0,E,6.56p,,,,,12.04p,
+640.5,"Afton, Ohio|NW_AFTON_OH",0,E,f7.02p,,,,,f11.57a,
+647.0,"Batavia, Ohio|NW_BATAVIA_OH",1,E,7.12p,,,,,11.42a,
+661.0,"Newtown, Ohio|NW_NEWTOWN_OH",0,E,f7.33p,,,,,11.20a,
+662.2,"Clare, Ky.|NW_CLARE_KY",0,E,7.45p,,,,,11.15a,
+667.8,"Norwood (Cincinnati), Ky.|PRR_NORWOOD_CINCINNATI_OH",1,E,7.54p,7.49a,10.54p,10.40p,8.40a,11.05a,11.05p
+671.1,"Winton Place, Ohio|NYC_WINTON_PLACE_OHIO",1,E,8.04p,f7.59a,f11.03p,10.30p,8.30a,10.55a,10.55p
+676.6,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,8.15p,8.10a,11.15p,10.20p,8.20a,10.45a,10.45p

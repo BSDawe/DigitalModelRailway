@@ -1,0 +1,11 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 17 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=158 dir=down days="daily" kind=mixed
+#train col=c1 num=159 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Filbert, W. Va.|NW_FILBERT_WV",1,E,2.11p,2.10p
+1.9,"Elbert, W. Va.|NW_ELBERT_WV",0,E,2.18p,2.04p
+2.6,"Ream, W. Va.|NW_REAM_WV",0,E,2.24p,1.59p
+4.0,"Gary, W. Va.|NW_GARY_WV",1,E,2.33p,1.55p
+5.6,"Wilcoe, W. Va.|NW_WILCOE_WV",0,E,2.44p,
+8.2,"Havaco, W. Va.|NW_HAVACO_WV",0,E,2.56p,
+11.0,"Welch, W. Va.|NW_WELCH_WV",1,E,3.10p,

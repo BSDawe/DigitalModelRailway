@@ -1,0 +1,19 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 8 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=202 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Abingdon, Va.|NW_ABINGDON_VA",1,E,7.30a,3.40p
+9.2,"Alvarado, Va.|NW_ALVARADO_VA",0,E,7.55a,3.11p
+16.2,"Damascus, Va.|NW_DAMASCUS_VA",0,E,8.20a,2.46p
+17.9,"Laureldale, Va.|NW_LAURELDALE_VA",0,E,f8.28a,f2.36p
+22.9,"Taylor's Valley, Va.|NW_TAYLORS_VALLEY_VA",0,E,8.48a,2.21p
+26.7,"Creek Junction, Va.|NW_CREEK_JUNCTION_VA",0,E,f9.08a,f2.06p
+30.6,"Green Cove, Va.|NW_GREEN_COVE_VA",0,E,f9.29a,f1.51p
+33.7,"Whitetop, Va.|NW_WHITETOP_VA",0,E,9.54a,1.36p
+39.7,"Nella, N.C.|NW_NELLA_NC",0,E,f10.16a,f1.11p
+44.1,"Tuckerdale, N.C.|NW_TUCKERDALE_NC",0,E,10.29a,12.59p
+46.6,"Lansing, N.C.|NW_LANSING_NC",0,E,10.39a,12.49p
+47.9,"Bina, N.C.|NW_BINA_NC",0,E,f10.44a,f12.39p
+50.1,"Warrensville, N.C.|NW_WARRENSVILLE_NC",0,E,10.51a,12.31p
+53.1,"Smethport, N.C.|NW_SMETHPORT_NC",0,E,f11.01a,f12.21p
+55.6,"West Jefferson, N.C.|NW_WEST_JEFFERSON_NC",1,E,11.15a,12.15p

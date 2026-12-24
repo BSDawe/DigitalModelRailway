@@ -1,0 +1,37 @@
+# Nickel Plate Railroad, Official Guide, May 1948: line 1 of tools/nkp_lines.py (the notes are with the transcriptions, timetables_nkp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=6 dir=down days="daily" kind=passenger
+#train col=c1 num=8 dir=down days="daily" kind=passenger
+#train col=c2 num=7 dir=up days="daily" kind=passenger
+#train col=c3 num=5 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Chicago (La Salle Street Station), Ill.|NYC_CHICAGO_LA_SALLE_STREET_ILL",1,E,11.20p,10.20a,4.10p,7.25a
+6.7,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,11.33p,10.33a,3.55p,7.10a
+19.9,"Hammond, Ind.|NKP_HAMMOND_IN",1,E,11.59p,11.00a,3.05p,6.19a
+30.6,"South Gary, Ind.|NKP_SOUTH_GARY_IN",0,E,,,2.46p,6.04a
+46.5,"Valparaiso, Ind.|NKP_VALPARAISO_IN",1,E,,11.27a,,5.46a
+72.0,"Knox, Ind.|NKP_KNOX_IN",1,E,1.01a,12.00p,1.59p,5.19a
+84.8,"Hibbard, Ind.|NKP_HIBBARD_IN",1,E,1.16a,12.14p,1.42p,4.59a
+126.5,"South Whitley, Ind.|NKP_SOUTH_WHITLEY_IN",1,E,,f12.55p,f12.55p,4.08a
+152.2,"Fort Wayne, Ind.|NKP_FORT_WAYNE_IN",1,E,ar 2.35a / lv 2.45a,ar 1.30p / lv 1.35p,ar 12.23p / lv 12.30p,ar 3.25a / lv 3.35a
+174.0,"Payne, Ohio|NKP_PAYNE_OH",0,E,,1.58p,11.55a,
+198.0,"Continental, Ohio|NKP_CONTINENTAL_OH",1,E,3.34a,2.22p,11.27a,2.21a
+213.0,"Leipsic Junction, Ohio|NKP_LEIPSIC_JUNCTION_OH",1,E,3.53a,,11.10a,2.01a
+222.9,"McComb, Ohio|NKP_MCCOMB_OH",0,E,,2.49p,f10.57a,
+230.5,"Mortimer, Ohio|NKP_MORTIMER_OH",0,E,4.12a,3.00p,10.48a,f1.37a
+243.1,"Fostoria, Ohio|NKP_FOSTORIA_OH",1,E,4.33a,3.20p,10.33a,1.18a
+275.6,"Bellevue, Ohio|NKP_BELLEVUE_OH",1,E,5.15a,4.04p,9.54a,12.37a
+313.0,"Lorain, Ohio|NKP_LORAIN_OH",1,E,6.03a,4.50p,9.03a,11.45p
+331.0,"Rocky River, Ohio|NKP_ROCKY_RIVER_OH",1,E,6.24a,5.10p,8.40a,11.15p
+339.7,"Cleveland (Union Terminal), Ohio|NYC_CLEVELAND_UNION_TERMINAL_OHIO",1,E,ar 6.50a / lv 7.50a,ar 5.30p / lv 5.45p,ar 8.05a / lv 8.20a,ar 10.30p / lv 10.55p
+346.7,"East Cleveland (Superior Avenue), Ohio|NKP_EAST_CLEVELAND_SUPERIOR_AVENUE_OH",1,E,8.05a,6.00p,7.49a,10.10p
+354.8,"Wickliffe, Ohio|NKP_WICKLIFFE_OH",0,E,f8.19a,,,
+359.6,"Willoughby, Ohio|NKP_WILLOUGHBY_OH",1,E,f8.24a,,,
+369.9,"Painesville, Ohio|NKP_PAINESVILLE_OH",1,E,8.46a,6.26p,7.24a,9.41p
+390.3,"Saybrook, Ohio|NKP_SAYBROOK_OH",0,E,f9.11a,,,
+395.6,"Ashtabula, Ohio|NKP_ASHTABULA_OH",1,E,9.25a,6.54p,6.57a,9.14p
+408.7,"Conneaut, Ohio|NKP_CONNEAUT_OH",1,E,9.50a,7.16p,6.39a,8.56p
+436.8,"Erie, Pa.|NKP_ERIE_PA",1,E,10.35a,7.51p,6.01a,8.15p
+450.5,"North East, Pa.|NKP_NORTH_EAST_PA",1,E,10.55a,,,
+466.2,"Westfield, N.Y.|NKP_WESTFIELD_NY",1,E,f11.13a,,,
+482.7,"Dunkirk, N.Y.|NKP_DUNKIRK_NY",1,E,11.35a,,,7.18p
+523.8,"Buffalo, N.Y.|PORT_BUFFALO_LACKAWANNA_DEPOT",1,E,12.40p,9.35p,4.25a,6.25p

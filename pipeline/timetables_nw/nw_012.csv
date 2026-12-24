@@ -1,0 +1,17 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 12 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="daily" kind=passenger
+#train col=c1 num=33 dir=down days="daily" kind=passenger
+#train col=c2 num=34 dir=up days="daily" kind=passenger
+#train col=c3 num=36 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Portsmouth, Ohio|NW_PORTSMOUTH_OH",1,E,4.45p,5.35a,12.55a,1.55p
+9.6,"Lucasville, Ohio|NW_LUCASVILLE_OH",0,E,4.57p,f5.46a,,1.35p
+22.8,"Piketon, Ohio|NW_PIKETON_OH",0,E,5.16p,f6.02a,,f1.17p
+27.8,"Waverly, Ohio|NW_WAVERLY_OH",1,E,5.24p,f6.10a,f12.12a,1.09p
+32.2,"Omega, Ohio|NW_OMEGA_OH",0,E,f5.30p,,,f1.01p
+36.3,"Higbys, Ohio|NW_HIGBYS_OH",0,E,f5.35p,,,f12.55p
+47.8,"Chillicothe, Ohio|NW_CHILLICOTHE_OH",1,E,5.55p,6.40a,11.44p,12.39p
+58.2,"Kingston, Ohio|NW_KINGSTON_OH",0,E,6.09p,,,f12.18p
+67.3,"Circleville, Ohio|NW_CIRCLEVILLE_OH",1,E,6.23p,7.06a,11.08p,12.05p
+76.1,"Ashville, Ohio|NW_ASHVILLE_OH",0,E,6.36p,,,f11.51a
+98.2,"Columbus (Union Station), Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,7.10p,7.50a,10.25p,11.15a

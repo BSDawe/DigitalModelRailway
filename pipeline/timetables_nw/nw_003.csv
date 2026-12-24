@@ -1,0 +1,84 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 3 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=13 dir=down days="daily" kind=passenger
+#train col=c1 num=1 dir=down days="daily" kind=passenger
+#train col=c2 num=14 dir=up days="daily" kind=passenger
+#train col=c3 num=2 dir=up days="daily" kind=passenger
+#train col=c4 num=9 dir=down days="daily" kind=passenger
+#train col=c5 num=10 dir=up days="daily" kind=passenger
+#train col=c6 num=12 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Hagerstown, Md.|PRR_HAGERSTOWN_MD",1,E,9.45a,2.05a,2.50p,1.37a,,,
+5.7,"St. James, Md.|NW_ST_JAMES_MD",0,E,f9.56a,,f2.33p,,,,
+8.9,"Grimes, Md.|NW_GRIMES_MD",0,E,f10.01a,,f2.28p,,,,
+14.0,"Antietam, Md.|NW_ANTIETAM_MD",0,E,f10.08a,,f2.19p,,,,
+16.4,"Shepherdstown, W. Va.|NW_SHEPHERDSTOWN_WV",0,E,10.13a,2.32a,2.10p,1.05a,,,
+22.1,"Shenandoah Junction, W. Va.|BO_SHENANDOAH_JUNCTION_WV",1,E,ar 10.25a / lv 10.41a,ar 2.44a / lv 3.04a,ar 1.40p / lv 1.57p,ar 12.44a / lv 12.54a,,,
+27.5,"Charles Town, W. Va.|NW_CHARLES_TOWN_WV",1,E,10.51a,3.13a,1.30p,,,,
+32.8,"Rippon, W. Va.|NW_RIPPON_WV",0,E,f10.59a,,f1.21p,,,,
+39.1,"Berryville, Va.|NW_BERRYVILLE_VA",1,E,11.07a,3.28a,1.14p,12.20a,,,
+45.3,"Boyce, Va.|NW_BOYCE_VA",0,E,11.19a,3.37a,1.03p,,,,
+48.3,"White Post, Va.|NW_WHITE_POST_VA",0,E,f11.24a,,f12.57p,,,,
+52.2,"Ashby, Va.|NW_ASHBY_VA",0,E,f11.30a,,f12.51p,,,,
+58.2,"Riverton, Va.|NW_RIVERTON_VA",1,E,11.41a,3.54a,12.40p,11.54p,,,
+61.2,"Front Royal, Va.|NW_FRONT_ROYAL_VA",1,E,11.47a,,12.33p,,,,
+72.0,"Bentonville, Va.|NW_BENTONVILLE_VA",0,E,f12.13p,,f12.13p,,,,
+78.3,"Rileyville, Va.|NW_RILEYVILLE_VA",0,E,12.25p,4.26a,12.02p,,,,
+81.5,"Vaughn, Va.|NW_VAUGHN_VA",0,E,f12.31p,,f11.57a,,,,
+84.0,"Elgin, Va.|NW_ELGIN_VA",0,E,f12.34p,,f11.53a,,,,
+87.8,"Luray, Va.|NW_LURAY_VA",1,E,12.38p,4.38a,11.47a,11.10p,,,
+94.6,"Stanley, Va.|NW_STANLEY_VA",0,E,12.50p,4.53a,11.34a,f10.59p,,,
+100.7,"Ingham, Va.|NW_INGHAM_VA",0,E,f1.02p,,f11.22a,,,,
+105.6,"Shenandoah, Va.|NW_SHENANDOAH_VA",1,E,1.20p,5.25a,11.14a,10.41p,,,
+111.4,"Elkton, Va.|NW_ELKTON_VA",1,E,1.28p,5.33a,10.54a,10.21p,,,
+117.1,"Island Ford, Va.|NW_ISLAND_FORD_VA",0,E,f1.46p,5.50a,f10.36a,10.08p,,,
+123.8,"Lynnwood, Va.|NW_LYNNWOOD_VA",0,E,f1.56p,,f10.26a,,,,
+126.1,"Port Republic, Va.|NW_PORT_REPUBLIC_VA",0,E,f2.01p,,f10.22a,,,,
+128.0,"Grottoes, Va.|NW_GROTTOES_VA",0,E,2.04p,f6.05a,10.19a,f9.53p,,,
+131.1,"Harriston, Va.|NW_HARRISTON_VA",0,E,f2.10p,,f10.12a,,,,
+135.8,"Crimora, Va.|NW_CRIMORA_VA",0,E,f2.18p,,f10.06a,,,,
+142.0,"Waynesboro, Va.|NW_WAYNESBORO_VA",1,E,2.34p,6.38a,9.58a,9.32p,,,
+146.9,"Lyndhurst, Va.|NW_LYNDHURST_VA",0,E,f2.44p,,f9.39a,,,,
+151.9,"Stuarts Draft, Va.|NW_STUARTS_DRAFT_VA",0,E,2.52p,f6.51a,9.27a,9.08p,,,
+158.4,"Greenville, Va.|NW_GREENVILLE_VA",0,E,f3.02p,7.01a,f9.16a,,,,
+161.5,"Lofton, Va.|NW_LOFTON_VA",0,E,f3.08p,,f9.11a,,,,
+166.5,"Vesuvius, Va.|NW_VESUVIUS_VA",0,E,3.17p,f7.16a,9.02a,8.48p,,,
+173.8,"Midvale, Va.|NW_MIDVALE_VA",0,E,f3.28p,f7.27a,f8.50a,,,,
+178.6,"Riverside, Va.|NW_RIVERSIDE_VA",0,E,f3.35p,7.33a,f8.42a,,,,
+183.9,"Buena Vista, Va.|NW_BUENA_VISTA_VA",1,E,3.51p,7.51a,8.33a,8.24p,,,
+190.1,"Buffalo Forge, Va.|NW_BUFFALO_FORGE_VA",0,E,f4.01p,,f8.21a,,,,
+193.9,"Glasgow, Va.|NW_GLASGOW_VA",0,E,f4.08p,f8.07a,8.15a,f8.03p,,,
+197.5,"Natural Bridge, Va.|NW_NATURAL_BRIDGE_VA",1,E,4.15p,8.15a,8.08a,7.55p,,,
+213.1,"Buchanan, Va.|NW_BUCHANAN_VA",0,E,4.40p,8.40a,7.46a,7.34p,,,
+218.1,"Lithia, Va.|NW_LITHIA_VA",0,E,f4.48p,f8.48a,f7.37a,,,,
+223.5,"Nace, Va.|NW_NACE_VA",0,E,f4.57p,8.59a,f7.28a,,,,
+226.8,"Troutville, Va.|NW_TROUTVILLE_VA",0,E,f5.07p,f9.07a,f7.22a,f7.12p,,,
+231.0,"Cloverdale, Va.|NW_CLOVERDALE_VA",0,E,f5.15p,,f7.14a,,,,
+232.6,"Hollins, Va.|NW_HOLLINS_VA",0,E,5.20p,9.18a,7.11a,7.02p,,,
+238.1,"Roanoke, Va.|NW_ROANOKE_VA",1,E,ar 5.40p / lv 6.10p,9.30a,7.00a,6.50p,10.30a,10.40p,11.05a
+244.9,"Salem, Va.|NW_SALEM_VA",1,E,6.24p,,,,10.44a,10.20p,10.47a
+258.2,"Elliston, Va.|NW_ELLISTON_VA",0,E,f6.43p,,,,f11.03a,,10.30a
+261.7,"Shawsville, Va.|NW_SHAWSVILLE_VA",0,E,f6.50p,,,,f11.10a,,10.25a
+270.7,"Christiansburg, Va.|NW_CHRISTIANSBURG_VA",1,E,7.09p,,,,11.26a,9.45p,10.10a
+276.0,"Vicker, Va.|NW_VICKER_VA",0,E,f7.20p,,,,f11.39a,,10.00a
+281.3,"Radford, Va.|NW_RADFORD_VA",1,E,7.35p,,,,11.54a,ar 9.21p / lv 9.26p,ar 9.45a / lv 9.50a
+283.5,"New River, Va.|NW_NEW_RIVER_VA",0,E,f7.40p,,,,,,f9.39a
+289.3,"Dublin, Va.|NW_DUBLIN_VA",0,E,7.50p,,,,12.11p,9.07p,9.30a
+293.1,"Wurno, Va.|NW_WURNO_VA",0,E,,,,,,,f9.23a
+296.7,"Pulaski, Va.|NW_PULASKI_VA",1,E,8.02p,,,,12.30p,8.40p,9.16a
+309.4,"Max Meadows, Va.|NW_MAX_MEADOWS_VA",0,E,8.38p,,,,f12.58p,f8.16p,8.52a
+314.2,"Kent, Va.|NW_KENT_VA",0,E,,,,,f1.06p,,f8.42a
+317.5,"Wytheville, Va.|NW_WYTHEVILLE_VA",1,E,8.51p,,,,1.20p,8.01p,8.35a
+325.2,"Crockett, Va.|NW_CROCKETT_VA",0,E,f9.06p,,,,,7.44p,8.13a
+330.4,"Rural Retreat, Va.|NW_RURAL_RETREAT_VA",0,E,9.15p,,,,1.47p,7.34p,8.05a
+334.4,"Groseclose, Va.|NW_GROSECLOSE_VA",0,E,,,,,f1.58p,,7.57a
+339.2,"Atkins, Va.|NW_ATKINS_VA",0,E,,,,,f2.08p,,f7.49a
+344.7,"Marion, Va.|NW_MARION_VA",1,E,9.42p,,,,2.22p,7.10p,7.40a
+352.2,"Seven-Mile Ford, Va.|NW_SEVEN_MILE_FORD_VA",0,E,,,,,f2.38p,,f7.25a
+355.5,"Chilhowie, Va.|NW_CHILHOWIE_VA",0,E,10.02p,,,,f2.47p,f6.46p,7.20a
+361.0,"Glade Spring, Va.|NW_GLADE_SPRING_VA",1,E,10.16p,,,,3.02p,6.34p,7.10a
+364.5,"Emory, Va.|NW_EMORY_VA",0,E,10.22p,,,,f3.08p,f6.26p,f7.04a
+366.6,"Meadow View, Va.|NW_MEADOW_VIEW_VA",0,E,f10.26p,,,,f3.13p,f6.21p,6.59a
+374.3,"Abingdon, Va.|NW_ABINGDON_VA",1,E,10.48p,,,,3.36p,6.08p,6.42a
+380.3,"Wyndale, Va.|NW_WYNDALE_VA",0,E,,,,,f3.50p,f5.57p,f6.29a
+383.5,"Wallace, Va.|NW_WALLACE_VA",0,E,,,,,f3.56p,,f6.25a
+389.2,"Bristol, Va.|NW_BRISTOL_VA",1,E,11.25p,,,,4.15p,5.40p,6.15a

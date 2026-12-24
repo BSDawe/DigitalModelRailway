@@ -1,0 +1,194 @@
+{
+"_pt": {
+"Chicago": [
+-87.632009,
+41.876315
+],
+"Englewood": [
+-87.627013,
+41.779579
+],
+"Hammond": [
+-87.518,
+41.617
+],
+"Knox": [
+-86.625,
+41.294
+],
+"Fort Wayne": [
+-85.1385,
+41.0838
+],
+"Lorain": [
+-82.177,
+41.461
+],
+"Cleveland": [
+-81.694584,
+41.497408
+],
+"Ashtabula": [
+-80.79,
+41.86
+],
+"Erie": [
+-80.08,
+42.116
+],
+"Buffalo": [
+-78.87727,
+42.874319
+],
+"St. Louis": [
+-90.20796,
+38.629009
+],
+"Washington Avenue": [
+-90.1822,
+38.6305
+],
+"East St. Louis": [
+-90.1665,
+38.639
+],
+"Madison": [
+-90.14,
+38.681
+],
+"Edwardsville": [
+-89.953,
+38.811
+],
+"Charleston": [
+-88.176,
+39.496
+],
+"Cayuga": [
+-87.46,
+39.949
+],
+"Veedersburg": [
+-87.262,
+40.113
+],
+"Frankfort": [
+-86.513,
+40.283
+],
+"Tipton": [
+-86.041,
+40.282
+],
+"Muncie": [
+-85.386,
+40.1935
+],
+"Portland": [
+-84.978,
+40.434
+],
+"Lima": [
+-84.101,
+40.74
+],
+"Findlay": [
+-83.65,
+41.044
+],
+"St. Marys": [
+-84.389,
+40.542
+],
+"Peoria": [
+-89.5925,
+40.688
+],
+"Bloomington": [
+-88.996,
+40.475
+],
+"Lafayette": [
+-86.896,
+40.42
+],
+"Paxton": [
+-88.096,
+40.46
+],
+"Hoopeston": [
+-87.669,
+40.467
+],
+"Gibson City": [
+-88.373,
+40.464
+]
+},
+"_gid": {
+"Chicago": "NYC_CHICAGO_LA_SALLE_STREET_ILL",
+"Englewood": "NYC_ENGLEWOOD_ILL",
+"Cleveland": "NYC_CLEVELAND_UNION_TERMINAL_OHIO",
+"Buffalo": "PORT_BUFFALO_LACKAWANNA_DEPOT",
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"Peoria": "NYC_PEORIA_UNION_STATION_ILL"
+},
+"_names": {
+"Chicago": "Chicago (La Salle Street Station)",
+"Cleveland": "Cleveland (Union Terminal)",
+"St. Louis": "St. Louis (Union Station)",
+"Peoria": "Peoria (Union Station)",
+"East Cleveland (Superior Avenue)": "East Cleveland (Superior Avenue)",
+"Rocky River (Lakewood)": "Rocky River",
+"Hibbard (Culver)": "Hibbard",
+"Westfield (Chautauqua Lake)": "Westfield",
+"North Findlay (Mortimer)": "Mortimer",
+"East St. Louis": "East St. Louis (Nickel Plate Terminal)"
+},
+"_st": {
+"Hammond": "IN",
+"Chicago": "IL",
+"Edgerton": "IN",
+"Payne": "OH",
+"Portland": "IN",
+"Fort Recovery": "OH",
+"Cheneyville": "IL",
+"Ambia": "IN",
+"Humrick": "IL",
+"Cates": "IN",
+"Cayuga": "IN",
+"St. Louis": "MO",
+"Washington Avenue": "MO",
+"East St. Louis": "IL",
+"Conneaut": "OH",
+"Thornton Junction": "PA",
+"North East": "PA",
+"Ripley": "NY",
+"Peoria": "IL",
+"Stony Island": "IL"
+},
+"001": {
+"tables": [
+"t01e",
+"t01w"
+],
+"states": "IL IN OH PA NY"
+},
+"002": {
+"tables": [
+"t02e",
+"t02w"
+],
+"states": "MO IL IN OH",
+"drop": [
+"East St. Louis"
+]
+},
+"003": {
+"tables": [
+"t03w",
+"t03e"
+],
+"states": "OH IN IL"
+}
+}

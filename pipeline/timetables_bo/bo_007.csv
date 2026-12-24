@@ -4,8 +4,8 @@
 #train col=c2 num=78 dir=up days="daily" kind=passenger
 #train col=c3 num=73 dir=down days="ex Sun" kind=passenger
 #train col=c4 num=731 dir=down days="Sun" kind=passenger
-#train col=c5 num=M81 dir=down days="ex Sun" kind=mixed
-#train col=c6 num=M82 dir=up days="ex Sun" kind=mixed
+#train col=c5 num=81 dir=down days="ex Sun" kind=mixed
+#train col=c6 num=82 dir=up days="ex Sun" kind=mixed
 #train col=c7 num=720 dir=up days="Sun" kind=passenger
 #train col=c8 num=72 dir=up days="Sun" kind=passenger
 #train col=c9 num=73 dir=down days="Sun" kind=passenger

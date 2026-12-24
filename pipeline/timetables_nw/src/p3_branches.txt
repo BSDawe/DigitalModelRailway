@@ -1,0 +1,553 @@
+# Norfolk & Western Railway, Official Guide, May 1948 (Brendan's images, 24 Dec 2026): Tables 6 - 9, 11, 12, 14, 16, 17, 23 - 27. EASTERN STANDARD TIME, April 25, 1948. M: mixed train. Tables 10 (Lenore), 19 (Kenova - East Lynn), 20 (Big Creek), 28 (Pond Creek), 29 (Honaker): freight service only.
+# Table 6: Widemouth (No. 51, 1.10 p.m.) is on a spur beyond Giatto (24.9 miles; Smokeless, printed after it, 23.4). Table 9: No. 49 runs into Fries, comes back to Fries Junction as No. 56 and goes on to Galax; No. 48 likewise by No. 57: entered as 49 / 49-b, 48 / 48-b.
+# Table 12: no time at City Point; the trains run to Hopewell. Table 27: No. 163 ends at Wilcoe. Table 26: No. 105 Saturday only.
+
+@table t06s Boissevain - Wenonah
+@cols 36 34 51 47 22 20
+@days daily daily daily daily daily daily
+@start 7.54p 3.58p 10.52a 9.34a 9.18a 7.00a
+@section A E
+0 | Boissevain | . 3.58 . . 9.18 .
+3.9 | Pocahontas | 7.54 4.13 10.52 . 9.29 7.00
+5.4 | Bluestone ar | 7.59 4.18 10.57 . 9.34 7.05
+5.4 | Bluestone lv | . . 11.00 9.34 . .
+6.8 | Cooper | . . f11.05 9.38 . .
+8.0 | Bramwell | . . 11.09 9.43 . .
+8.6 | Simmons | . . f11.12 9.46 . .
+12.9 | Flipping ar | . . 11.25 . . .
+12.9 | Flipping lv | . . 11.45 . . .
+14.0 | Montcalm ar | . . 11.50 . . .
+14.0 | Montcalm lv | . . 12.30 . . .
+16.6 | Rock | . . 12.40 . . .
+21.2 | Matoaka | . . 12.55 . . .
+22.2 | Giatto | . . 1.00 . . .
+24.9 | Widemouth | . . 1.10 . . .
+23.4 | Smokeless | . . f1.22 . . .
+24.1 | Hiawatha | . . 1.27 . . .
+25.4 | Springton | . . 1.32 . . .
+26.6 | Wenonah | . . 1.50 . . .
+
+@table t06n Wenonah - Boissevain
+@cols 17 19 48 21 60 35
+@days daily daily daily daily daily daily
+@start 6.55a 9.00a 9.46a 10.47a 1.51p 7.49p
+@section A E
+0.0 | Wenonah | . . . . 1.51 .
+1.2 | Springton | . . . . 1.55 .
+2.5 | Hiawatha | . . . . 2.01 .
+3.2 | Smokeless | . . . . f2.04 .
+4.4 | Giatto | . . . . 2.11 .
+5.4 | Matoaka | . . . . 2.16 .
+10.0 | Rock | . . . . 2.31 .
+12.6 | Montcalm ar | . . . . 2.39 .
+12.6 | Montcalm lv | . . . . 3.17 .
+13.7 | Flipping | . . . . 3.21 .
+18.0 | Simmons | . . 9.46 . f3.32 .
+18.6 | Bramwell | . . 9.49 . 3.34 .
+19.8 | Cooper | . . f9.54 . f3.38 .
+21.2 | Bluestone ar | . . 9.59 . 3.43 .
+21.2 | Bluestone lv | 6.55 9.00 . 10.47 3.43 7.49
+22.7 | Pocahontas | 7.00 9.05 . 10.52 3.48 7.54
+26.6 | Boissevain | . 9.18 . . 3.58 .
+
+@table t6as Flipping - Goodwill
+@cols 129
+@days daily
+@start 11.25a
+@section A E
+0 | Flipping | 11.25
+0.3 | Duhring | 11.27
+2.1 | Goodwill | 11.35
+
+@table t6an Goodwill - Flipping
+@cols 130
+@days daily
+@start 11.35a
+@section A E
+0.0 | Goodwill | 11.35
+1.8 | Duhring | 11.43
+2.1 | Flipping | 11.45
+
+@table t07s Lynchburg - Durham
+@cols 35 M37
+@days daily daily
+@start 12.35p 8.00a
+@section A E
+0 | Lynchburg | 12.35 8.00
+2.3 | Lynchburg (12th Street) | 12.45 8.10
+7.4 | Lone Jack | - f8.30
+13.2 | Rustburg | 1.05 8.45
+17.7 | Winfall | - f8.55
+22.1 | Gladys | f1.20 9.03
+28.1 | Naruna | f1.31 9.16
+33.6 | Brookneal | 1.39 9.25
+39.2 | Clarkton | - f9.38
+44.0 | Nathalie | f1.59 9.50
+47.6 | Lennig | f2.05 f9.57
+50.4 | Crystal Hill | f2.10 f10.03
+58.2 | Halifax | 2.21 10.16
+63.4 | South Boston | 2.30 10.28
+69.3 | Cluster Springs | - f10.43
+72.5 | Denniston | f2.49 f10.51
+78.4 | Woodsdale | f2.59 f11.03
+85.5 | Roxboro | 3.10 11.15
+93.5 | Helena | - 11.35
+98.4 | Rougemont | f3.32 11.46
+102.9 | Bahama | f3.39 11.55
+105.2 | Willardville | - f12.01
+107.4 | Fairntosh | - f12.06
+117.1 | Durham | 4.05 12.35
+
+@table t07n Durham - Lynchburg
+@cols 36 M38
+@days daily daily
+@start 3.00p 5.10p
+@section A E
+0.0 | Durham | 3.00 5.10
+9.7 | Fairntosh | - f5.34
+11.9 | Willardville | - f5.40
+14.2 | Bahama | f3.25 f5.47
+18.7 | Rougemont | f3.32 5.56
+23.6 | Helena | - f6.06
+31.6 | Roxboro | 3.55 6.20
+38.7 | Woodsdale | f4.06 f6.35
+44.6 | Denniston | f4.14 f6.47
+47.8 | Cluster Springs | - f6.54
+53.7 | South Boston | 4.33 7.08
+58.9 | Halifax | 4.44 7.19
+66.7 | Crystal Hill | f4.56 f7.33
+69.5 | Lennig | f5.01 f7.39
+73.1 | Nathalie | f5.07 7.47
+77.9 | Clarkton | - f7.58
+83.5 | Brookneal | 5.28 8.10
+89.0 | Naruna | f5.38 f8.22
+95.0 | Gladys | f5.48 8.34
+99.4 | Winfall | - f8.41
+103.9 | Rustburg | 6.02 f8.50
+109.7 | Lone Jack | - -
+114.8 | Lynchburg (12th Street) | 6.21 9.16
+117.1 | Lynchburg | 6.30 9.25
+
+@table t08w Bluefield - Norton
+@cols 5
+@days daily
+@start 10.30a
+@section A E
+0 | Bluefield | 10.30
+3.3 | Bluefield, Va. | 10.39
+13.2 | Tip Top | f11.00
+22.6 | Tazewell | 11.23
+30.5 | Cliffield | -
+34.2 | Pounding Mill | 11.46
+38.0 | Cedar Bluff | 11.54
+41.0 | Richlands | 12.06
+44.5 | Raven | 12.16
+47.2 | Daw | f12.22
+52.4 | Swords Creek | 12.35
+57.2 | Honaker | 12.47
+61.8 | Finney | 12.57
+68.6 | Cleveland | 1.12
+71.5 | Carbo | f1.18
+73.4 | Carterton | f1.24
+77.5 | Castlewood | 1.33
+80.4 | St. Paul | 1.47
+90.6 | Banner | f2.14
+92.7 | Coeburn | 2.20
+96.8 | Tacoma | f2.28
+103.2 | Norton | 2.45
+
+@table t08e Norton - Bluefield
+@cols 6
+@days daily
+@start 4.15p
+@section A E
+0.0 | Norton | 4.15
+6.4 | Tacoma | f4.29
+10.5 | Coeburn ar | 4.37
+10.5 | Coeburn lv | 4.57
+12.6 | Banner | f5.02
+22.8 | St. Paul | 5.28
+25.7 | Castlewood | 5.36
+29.8 | Carterton | 5.45
+31.7 | Carbo | f5.50
+34.6 | Cleveland | 5.57
+41.4 | Finney | 6.12
+46.0 | Honaker | 6.24
+50.8 | Swords Creek | 6.35
+56.0 | Daw | f6.45
+58.7 | Raven | 6.51
+62.2 | Richlands | 7.00
+65.2 | Cedar Bluff | 7.08
+69.0 | Pounding Mill | 7.18
+72.7 | Cliffield | -
+80.6 | Tazewell | 7.44
+90.0 | Tip Top | 8.04
+99.9 | Bluefield, Va. | 8.25
+103.2 | Bluefield | 8.35
+
+@table t09s Pulaski - Fries
+@cols 49 M57
+@days daily daily
+@start 8.45a 12.44p
+@section A E
+0 | Pulaski | 8.45 .
+6.3 | Draper | 9.00 .
+9.1 | Delton | f9.05 .
+10.5 | Hiwassee | - .
+12.5 | Allisonia | 9.13 .
+13.5 | Reed | f9.16 .
+17.7 | Barren Springs | 9.24 .
+23.9 | Foster Falls | 9.36 .
+28.9 | Austinville | 9.46 .
+31.7 | Ivanhoe | 9.55 .
+39.8 | Fries Junction | 10.11 12.44
+45.3 | Fries | 10.20 1.05
+
+@table t09n Fries - Pulaski
+@cols 48 56
+@days daily daily
+@start 1.40p 10.25a
+@section A E
+0.0 | Fries | 1.40 10.25
+5.5 | Fries Junction | 1.55 10.40
+13.6 | Ivanhoe | 2.15 .
+16.4 | Austinville | 2.23 .
+21.4 | Foster Falls | 2.34 .
+27.6 | Barren Springs | 2.47 .
+31.8 | Reed | f2.55 .
+32.8 | Allisonia | 2.59 .
+34.8 | Hiwassee | - .
+36.2 | Delton | f3.07 .
+39.0 | Draper | 3.18 .
+45.3 | Pulaski | 3.35 .
+
+@table t9gs Fries Junction - Galax
+@cols 49-b
+@days daily
+@start 10.40a
+@section A E
+0 | Fries Junction | 10.40
+5.6 | Chestnut Yard | f10.54
+9.7 | Cliffview | f11.07
+12.4 | Galax | 11.15
+
+@table t9gn Galax - Fries Junction
+@cols 48-b
+@days daily
+@start 12.15p
+@section A E
+0.0 | Galax | 12.15
+2.7 | Cliffview | f12.21
+6.8 | Chestnut Yard | f12.34
+12.4 | Fries Junction | 12.44
+
+@table t11w Coeburn - Toms Creek
+@cols 119
+@days daily
+@start 4.37p
+@section A E
+0 | Coeburn | 4.37
+2.5 | Toms Creek | 4.47
+
+@table t11e Toms Creek - Coeburn
+@cols 120
+@days daily
+@start 4.47p
+@section A E
+0.0 | Toms Creek | 4.47
+2.5 | Coeburn | 4.57
+
+@table t12e Petersburg - Hopewell
+@cols M56
+@days exSun
+@start 7.30a
+@section A E
+0 | Petersburg | 7.30
+8.7 | Hopewell | 8.05
+
+@table t12w Hopewell - Petersburg
+@cols M55
+@days exSun
+@start 3.30p
+@section A E
+0.0 | Hopewell | 3.30
+8.7 | Petersburg | 4.00
+
+@table t14n Christiansburg - Blacksburg
+@cols M113 M111
+@days exSun exSun
+@start 11.20a 7.40a
+@section A E
+0 | Christiansburg | 11.20 7.40
+5.1 | Merrimac Mines | 11.40 8.00
+8.9 | Blacksburg | 11.55 8.15
+
+@table t14s Blacksburg - Christiansburg
+@cols M112 M114
+@days exSun exSun
+@start 8.35a 12.20p
+@section A E
+0.0 | Blacksburg | 8.35 12.20
+3.8 | Merrimac Mines | 8.50 12.35
+8.9 | Christiansburg | 9.05 12.55
+
+@table t16n Glade Spring - Saltville
+@cols M63 M61
+@days exSun exSun
+@start 2.00p 10.00a
+@section A E
+0 | Glade Spring | 2.00 10.00
+7.6 | Plasterco | 2.30 10.25
+9.4 | Saltville | 2.40 10.35
+
+@table t16s Saltville - Glade Spring
+@cols M60 M62
+@days exSun exSun
+@start 12.15p 4.45p
+@section A E
+0.0 | Saltville | 12.15 4.45
+1.8 | Plasterco | 12.23 4.53
+9.4 | Glade Spring | 12.45 5.15
+
+@table t17s Abingdon - West Jefferson
+@cols M201
+@days exSun
+@start 7.30a
+@section A E
+0 | Abingdon | 7.30
+4.4 | Watauga | -
+9.2 | Alvarado | 7.55
+11.1 | Delmar | -
+12.6 | Drowning Ford | -
+14.6 | Vails Mill | -
+16.2 | Damascus | 8.20
+17.9 | Laureldale | f8.28
+22.9 | Taylor's Valley | 8.48
+26.7 | Creek Junction | f9.08
+30.6 | Green Cove | f9.29
+33.7 | Whitetop | 9.54
+39.7 | Nella | f10.16
+44.1 | Tuckerdale | 10.29
+46.6 | Lansing | 10.39
+47.9 | Bina | f10.44
+50.1 | Warrensville | 10.51
+53.1 | Smethport | f11.01
+55.6 | West Jefferson | 11.15
+
+@table t17n West Jefferson - Abingdon
+@cols M202
+@days exSun
+@start 12.15p
+@section A E
+0.0 | West Jefferson | 12.15
+2.5 | Smethport | f12.21
+5.5 | Warrensville | 12.31
+7.7 | Bina | f12.39
+9.0 | Lansing | 12.49
+11.5 | Tuckerdale | 12.59
+15.9 | Nella | f1.11
+21.9 | Whitetop | 1.36
+25.0 | Green Cove | f1.51
+28.9 | Creek Junction | f2.06
+32.7 | Taylor's Valley | 2.21
+37.7 | Laureldale | f2.36
+39.4 | Damascus | 2.46
+41.0 | Vails Mill | -
+43.0 | Drowning Ford | -
+44.5 | Delmar | -
+46.4 | Alvarado | 3.11
+51.2 | Watauga | -
+55.6 | Abingdon | 3.40
+
+@table t23w Montcalm - McComas
+@cols 133 131
+@days daily daily
+@start 2.39p 11.50a
+@section A E
+0 | Montcalm | 2.39 11.50
+2.4 | Crystal | 2.47 12.01
+4.2 | McComas | 2.57 12.08
+
+@table t23e McComas - Montcalm
+@cols 132 134
+@days daily daily
+@start 12.10p 2.57p
+@section A E
+0.0 | McComas | 12.10 2.57
+1.8 | Crystal | 12.20 3.07
+4.2 | Montcalm | 12.30 3.17
+
+@table t24s Iaeger - Cedar Bluff
+@cols 214
+@days daily
+@start 12.20p
+@section A E
+0 | Iaeger | 12.20
+4.5 | Ritter | 12.35
+11.1 | Bradshaw | 12.57
+14.5 | Atwell | f1.07
+18.1 | English | 1.20
+21.8 | Excelsior | 1.31
+22.6 | War | 1.36
+25.9 | Rift ar | 1.46
+25.9 | Rift lv | 2.18
+27.3 | Berwind | 2.25
+33.8 | Amonate | 2.41
+34.9 | Field | f2.44
+39.3 | Bandy | 2.54
+45.3 | Cedar Bluff | 3.11
+
+@table t24n Cedar Bluff - Iaeger
+@cols 215
+@days daily
+@start 3.15p
+@section A E
+0.0 | Cedar Bluff | 3.15
+6.0 | Bandy | 3.30
+10.4 | Field | f3.41
+11.5 | Amonate | 3.45
+18.0 | Berwind | 4.04
+19.4 | Rift | f4.09
+22.7 | War | 4.18
+23.5 | Excelsior | 4.20
+27.2 | English | 4.30
+30.8 | Atwell | f4.40
+34.2 | Bradshaw | 4.50
+40.8 | Ritter | 5.08
+45.3 | Iaeger | 5.20
+
+@table t4aw Rift - Newhall
+@cols 220
+@days daily
+@start 1.46p
+@section A E
+0 | Rift | 1.46
+4.0 | Newhall | 1.57
+
+@table t4ae Newhall - Rift
+@cols 221
+@days daily
+@start 1.57p
+@section A E
+0.0 | Newhall | 1.57
+4.0 | Rift | 2.18
+
+@table t25s Devon - Grundy
+@cols M312
+@days exSun
+@start 8.40a
+@section A E
+0 | Devon | 8.40
+2.1 | Woodman, Ky. | 8.49
+4.7 | Bill | f8.59
+7.1 | Argo, Ky. | -
+9.5 | Kelsa | f9.15
+11.5 | Luke | f9.25
+12.7 | Hurley | 9.35
+18.6 | Raitt | 9.55
+19.8 | Home Creek | 10.00
+26.5 | Thomas | 10.20
+30.0 | Harman | 10.53
+36.2 | Grundy | 11.25
+
+@table t25n Grundy - Devon
+@cols M311
+@days exSun
+@start 1.10p
+@section A E
+0.0 | Grundy | 1.10
+6.2 | Harman | 1.25
+9.7 | Thomas | 1.41
+16.4 | Home Creek | 2.00
+17.6 | Raitt | 2.10
+23.5 | Hurley | 2.25
+24.7 | Luke | f2.35
+26.7 | Kelsa | f2.42
+29.1 | Argo, Ky. | -
+31.5 | Bill | f2.57
+34.1 | Woodman, Ky. | 3.07
+36.2 | Devon | 3.15
+
+@table t26e North Fork - Crumpler
+@cols 105 103 M101
+@days Sat daily daily
+@start 7.50p 4.00p 11.12a
+@section A E
+0 | North Fork | 7.50 4.00 11.12
+1.1 | Algoma | 7.53 4.03 11.14
+1.5 | Gilliam | 7.58 4.08 11.18
+2.0 | Jones | f8.01 f4.11 f11.21
+2.8 | Rolfe | 8.04 4.14 11.24
+3.1 | Bear Wallow | 8.07 4.17 11.27
+4.0 | Arlington | 8.11 4.21 11.30
+4.7 | McDowell | 8.14 4.24 11.33
+6.5 | Ashland | 8.20 4.30 11.37
+7.1 | Crumpler | 8.30 4.40 11.44
+
+@table t26w Crumpler - North Fork
+@cols M102 104
+@days daily daily
+@start 11.55a 4.50p
+@section A E
+0.0 | Crumpler | 11.55 4.50
+0.6 | Ashland | 12.11 4.56
+2.4 | McDowell | 12.15 5.00
+3.1 | Arlington | 12.18 5.03
+4.0 | Bear Wallow | 12.22 5.07
+4.3 | Rolfe | 12.25 5.10
+5.1 | Jones | f12.28 f5.13
+5.6 | Gilliam | 12.31 5.16
+6.0 | Algoma | 12.34 5.19
+7.1 | North Fork | 12.40 5.30
+
+@table t27s Welch - Jenkinjones
+@cols 163 161 M157
+@days daily daily daily
+@start 5.19p 3.15p 11.45a
+@section A E
+0 | Welch | 5.19 3.15 11.45
+2.8 | Havaco | 5.26 3.22 11.56
+5.4 | Wilcoe | 5.34 3.29 12.03
+7.0 | Gary | . 3.35 12.11
+9.7 | Thorpe | . 3.43 12.20
+12.6 | Black Wolf | . f3.50 f12.29
+14.7 | Pageton | . 3.55 12.36
+17.7 | Anawalt | . 4.03 12.46
+19.0 | O'Toole | . f4.07 f12.51
+21.3 | Jenkinjones | . 4.12 1.01
+
+@table t27n Jenkinjones - Welch
+@cols 152 M156 M158 164
+@days daily daily daily daily
+@start 9.00a 1.02p 2.33p 4.12p
+@section A E
+0.0 | Jenkinjones | . 1.02 . 4.12
+2.3 | O'Toole | . f1.12 . f4.19
+3.6 | Anawalt | . 1.20 . 4.24
+6.6 | Pageton | . 1.28 . 4.33
+8.7 | Black Wolf | . f1.37 . f4.39
+11.6 | Thorpe | . 1.44 . 4.47
+14.3 | Gary | 9.00 1.54 2.33 4.55
+15.9 | Wilcoe | 9.08 . 2.44 4.59
+18.5 | Havaco | 9.19 . 2.56 5.08
+21.3 | Welch | 9.30 . 3.10 5.19
+
+@table t7fs Gary - Filbert
+@cols M159
+@days daily
+@start 1.55p
+@section A E
+0 | Gary | 1.55
+1.4 | Ream | 1.59
+2.1 | Elbert | 2.04
+4.0 | Filbert | 2.10
+
+@table t7fn Filbert - Gary
+@cols M158
+@days daily
+@start 2.11p
+@section A E
+0.0 | Filbert | 2.11
+1.9 | Elbert | 2.18
+2.6 | Ream | 2.24
+4.0 | Gary | 2.33

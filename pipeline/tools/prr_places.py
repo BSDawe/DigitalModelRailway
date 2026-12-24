@@ -7,6 +7,7 @@ SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': too
 if SYS == 'rdg': import rdg_track as prr_track
 elif SYS == 'bo': import bo_track as prr_track                      # tools/bo_lines.py, the Baltimore & Ohio
 elif SYS == 'erie': import erie_track as prr_track                  # tools/erie_lines.py, the Erie
+elif SYS in ('nw', 'nkp'): import importlib; prr_track = importlib.import_module(SYS + '_track')     # tools/nw_lines.py, tools/nkp_lines.py
 elif SYS == 'cnj': import cnj_track as prr_track                    # tools/cnj_lines.py, the Central R.R. of New Jersey
 else: import prr_track
 from prr_check import load
@@ -30,7 +31,7 @@ for r in csv.DictReader(open(os.path.join(H, 'places', 'us', 'us_cities.csv'))):
 def bare(n): return re.sub(r'\s*\(.*?\)', '', re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?(?= |$)', '', n)).replace('Mt.', 'Mount').strip()
 strip = lambda s: re.sub(r' (lv|ar)$', '', s)
 ED = json.load(open(os.path.join(H, 'timetables_' + SYS, 'lines.json')))
-if SYS != 'prr': PT = {k: tuple(v) for k, v in ED.pop('_pt').items()}
+if SYS != 'prr': PT = {k: tuple(v) for k, v in ED.pop('_pt').items()}; ED = {k: v for k, v in ED.items() if k[0] != '_'}
 #     # bases: {base: {tables:[...], states, pt:{name:[lon,lat]}, drop:[names]}}
 def tables():
     T = {}

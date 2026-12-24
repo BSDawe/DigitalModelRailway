@@ -1,0 +1,8 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 18 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=49 dir=down days="daily" kind=passenger
+#train col=c1 num=48 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Fries Junction, Va.|NW_FRIES_JUNCTION_VA",1,E,10.40a,12.44p
+5.6,"Chestnut Yard, Va.|NW_CHESTNUT_YARD_VA",0,E,f10.54a,f12.34p
+9.7,"Cliffview, Va.|NW_CLIFFVIEW_VA",0,E,f11.07a,f12.21p
+12.4,"Galax, Va.|NW_GALAX_VA",1,E,11.15a,12.15p

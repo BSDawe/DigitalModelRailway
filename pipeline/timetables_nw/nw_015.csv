@@ -1,0 +1,17 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 15 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=105 dir=down days="Sat" kind=passenger
+#train col=c1 num=103 dir=down days="daily" kind=passenger
+#train col=c2 num=101 dir=down days="daily" kind=mixed
+#train col=c3 num=102 dir=up days="daily" kind=mixed
+#train col=c4 num=104 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"North Fork, W. Va.|NW_NORTH_FORK_WV",1,E,7.50p,4.00p,11.12a,12.40p,5.30p
+1.1,"Algoma, W. Va.|NW_ALGOMA_WV",0,E,7.53p,4.03p,11.14a,12.34p,5.19p
+1.5,"Gilliam, W. Va.|NW_GILLIAM_WV",0,E,7.58p,4.08p,11.18a,12.31p,5.16p
+2.0,"Jones, W. Va.|NW_JONES_WV",0,E,f8.01p,f4.11p,f11.21a,f12.28p,f5.13p
+2.8,"Rolfe, W. Va.|NW_ROLFE_WV",0,E,8.04p,4.14p,11.24a,12.25p,5.10p
+3.1,"Bear Wallow, W. Va.|NW_BEAR_WALLOW_WV",0,E,8.07p,4.17p,11.27a,12.22p,5.07p
+4.0,"Arlington, W. Va.|NW_ARLINGTON_WV",0,E,8.11p,4.21p,11.30a,12.18p,5.03p
+4.7,"McDowell, W. Va.|NW_MCDOWELL_WV",0,E,8.14p,4.24p,11.33a,12.15p,5.00p
+6.5,"Ashland, W. Va.|NW_ASHLAND_WV",0,E,8.20p,4.30p,11.37a,12.11p,4.56p
+7.1,"Crumpler, W. Va.|NW_CRUMPLER_WV",1,E,8.30p,4.40p,11.44a,11.55a,4.50p

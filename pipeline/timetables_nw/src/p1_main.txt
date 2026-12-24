@@ -1,0 +1,331 @@
+# Norfolk & Western Railway, Official Guide, May 1948 (Brendan's images, 24 Dec 2026; private repo scans/og1948_nw/): Table 1, Norfolk - Roanoke - Bluefield - Portsmouth - Cincinnati and Columbus. EASTERN STANDARD TIME, April 25, 1948. All trains daily.
+# Not entered: the rows of connections printed in the table (Lynchburg - Durham, Roanoke - Winston-Salem: Tables 7 and 5; Petersburg - Richmond, the Atlantic Coast Line). Nos. 17, 45, 41, 18, 46, 42 (the Southern's trains, Lynchburg - Bristol): Table 4.
+# No. 23 runs Walton - Radford - Walton (into Radford and back). Nos. 15 and 16 meet a local service Radford - Walton (table t01r). A conditional stop printed as a sign without a time (No. 3 at Ironton) is a passing. Radford is off this line: mile 295.5.
+
+@table t01w Norfolk - Cincinnati
+@cols 15 21 3 23 25 11 19 9
+@days daily daily daily daily daily daily daily daily
+@start 10.10p 7.25p 2.40p 8.40a 7.30a 4.00p 3.30p 6.30a
+@name 15 The Cavalier
+@name 3 The Pocahontas
+@name 25 The Powhatan Arrow
+@section A E
+0 | Norfolk | 10.10 7.25 2.40 8.40 7.30 . . .
+21.9 | Suffolk | 10.47 7.57 3.08 9.17 7.56 . . .
+29.6 | Myrtle | - - - f9.29 - . . .
+33.4 | Windsor | - - - f9.35 - . . .
+44.2 | Ivor | - - - f9.52 - . . .
+50.9 | Wakefield | - 8.28 3.37 10.03 - . . .
+58.4 | Waverly | - 8.37 3.45 10.15 - . . .
+68.1 | Disputanta | - - - f10.28 - . . .
+80.9 | Petersburg ar | 11.55 9.05 4.10 10.50 8.55 . . .
+80.9 | Petersburg lv | 12.25 . 4.20 11.15 8.55 . . .
+95.3 | Church Road | - . - f11.41 - . . .
+101.2 | Ford | - . - 11.52 - . . .
+108.7 | Wilson | - . - 12.05 - . . .
+112.3 | Wellville | - . - f12.12 - . . .
+118.2 | Blackstone | 1.10 . 5.03 12.20 - . . .
+124.1 | Nottoway | - . - 12.35 - . . .
+128.8 | Crewe | 1.35 . 5.25 12.57 9.55 . . .
+133.2 | Burkeville | 1.43 . - - - . . .
+141.7 | Rice | - . - 1.22 - . . .
+150.1 | Farmville | 2.10 . 5.53 1.40 10.21 . . .
+159.4 | Prospect | - . - 1.56 - . . .
+167.2 | Pamplin | - . - 2.10 - . . .
+173.3 | Evergreen | - . - 2.19 - . . .
+178.1 | Appomattox | 2.51 . - 2.30 - . . .
+182.8 | Spout Spring | - . - 2.40 - . . .
+186.9 | Concord | - . - 2.49 - . . .
+199.7 | Lynchburg ar | 3.30 . 6.58 3.15 11.25 . . .
+199.7 | Lynchburg lv | 4.00 . 7.05 3.45 11.25 . . .
+209.9 | Forest | - . - 4.05 - . . .
+215.9 | Goode | - . - f4.15 - . . .
+218.6 | Lowry | - . - f4.20 - . . .
+224.2 | Bedford | 4.40 . 7.40 4.34 - . . .
+229.3 | Thaxton | - . - 4.42 - . . .
+236.1 | Montvale | - . - 4.53 - . . .
+240.9 | Blue Ridge | - . - f5.04 - . . .
+246.3 | Bonsack | - . - f5.14 - . . .
+252.3 | Roanoke ar | 5.25 . 8.22 5.30 12.35 . . .
+252.3 | Roanoke lv | 6.25 . 8.45 6.00 12.45 . . .
+259.1 | Salem | 6.38 . 8.57 6.14 - . . .
+272.4 | Elliston | - . - 6.35 - . . .
+275.9 | Shawsville | - . - 6.42 - . . .
+284.9 | Christiansburg | 7.25 . 9.38 7.01 1.29 . . .
+290.2 | Vicker | - . - - - . . .
+292.0 | Walton | 7.45 . - - - . . .
+295.5 | Radford ar | - . - 7.27 - . . .
+295.5 | Radford lv | - . - 7.32 - . . .
+298.4 | Belspring | f7.57 . - f7.54 - . . .
+306.5 | Eggleston | 8.11 . - 8.09 - . . .
+310.5 | Pembroke | 8.20 . - 8.18 - . . .
+313.5 | Ripplemead | f8.27 . - f8.24 - . . .
+320.6 | Pearisburg | 8.40 . 10.30 8.37 - . . .
+323.9 | Narrows | 8.49 . - 8.45 - . . .
+328.2 | Lurich | - . - f8.54 - . . .
+330.4 | Glen Lyn | f9.03 . - f9.00 - . . .
+337.2 | Oakvale | f9.16 . - f9.12 - . . .
+342.9 | Ingleside | - . - f9.22 - . . .
+348.9 | Ada | - . - f9.35 - . . .
+353.2 | Bluefield ar | 9.55 . 11.30 9.55 3.10 . . .
+353.2 | Bluefield lv | 10.15 . 11.40 10.15 3.15 4.00 . 6.30
+356.5 | Bluefield, Va. | 10.24 . - 10.23 - 4.08 . 6.38
+359.8 | Falls Mill | - . - - - f4.15 . 6.44
+364.0 | Bluestone | 10.42 . - 10.36 - 4.25 . 7.05
+366.8 | Coaldale | - . - - - f4.33 . f7.13
+368.7 | Maybeury | - . - - - f4.37 . 7.16
+370.0 | Lick Branch | - . - - - f4.40 . 7.22
+372.3 | Elkhorn | - . - 10.54 - 4.46 . 7.28
+373.7 | Powhatan | - . - - - f4.49 . f7.31
+375.3 | North Fork | 11.11 . 12.23 11.03 - 4.55 . 7.39
+376.6 | Keystone | - . - - - 4.59 . 7.44
+377.7 | Eckman | - . - - - f5.02 . f7.48
+380.2 | Vivian | - . - - - f5.07 . 7.55
+381.2 | Kimball | - . - 11.15 - 5.11 . 7.58
+387.4 | Welch | 11.40 . 12.47 11.33 4.20 5.24 . 8.18
+393.2 | Davy | 11.52 . - 11.45 - 5.37 . 8.34
+396.4 | Claren | - . - - - f5.44 . 8.41
+398.1 | Roderfield | - . - - - f5.48 . 8.46
+401.6 | Wilmore | - . - - - f5.53 . f8.52
+405.7 | Iaeger | 12.13 . - 12.04 - 6.02 . 9.04
+409.3 | Hull | - . - - - f6.08 . f9.11
+413.2 | Panther | - . - - - 6.16 . 9.21
+423.5 | Glen Alum | - . - - - f6.35 . 9.44
+425.9 | Lindsey | - . - - - f6.40 . f9.49
+430.2 | Devon | 12.54 . - 12.39 - 6.49 . 9.57
+435.4 | Vulcan | - . - - - f6.59 . 10.09
+437.0 | Delorme | - . - - - f7.04 . 10.14
+439.6 | Thacker | - . - - - 7.10 . 10.21
+443.9 | Matewan | 1.17 . - 1.02 - 7.22 . 10.33
+446.2 | Sprigg | - . - - - f7.27 . 10.38
+452.8 | Williamson ar | 1.35 . 2.30 1.25 6.00 7.45 . 10.55
+452.8 | Williamson lv | 1.42 . 2.35 1.40 6.05 . 3.30 .
+456.5 | Chattaroy | - . - - - . 3.37 .
+460.0 | Nolan | - . - - - . 3.45 .
+466.6 | Naugatuck | - . - f2.02 - . 3.57 .
+471.9 | Kermit | 2.11 . - f2.11 - . 4.07 .
+475.5 | Stonecoal | - . - - - . f4.13 .
+478.0 | Crum | - . - - - . 4.20 .
+484.9 | Webb | - . - - - . 4.35 .
+491.4 | Glenhayes | - . - - - . 4.45 .
+500.5 | Fort Gay (Louisa, Ky.) | 2.53 . - 2.54 - . 5.02 .
+505.8 | Hewlet | - . - - - . f5.10 .
+512.6 | Prichard | - . - - - . 5.23 .
+517.8 | Cyrus | - . - - - . f5.29 .
+521.9 | Neal | - . - - - . f5.35 .
+525.8 | Kenova | 3.34 . 4.18 3.40 7.46 . 5.50 .
+533.7 | Coal Grove | - . - - - . f6.03 .
+537.8 | Ironton | 3.54 . - 4.02 8.00 . 6.11 .
+556.4 | Wheelersburg | - . - - - . f6.36 .
+559.3 | Sciotoville | - . - - - . f6.40 .
+565.0 | Portsmouth ar | 4.30 . 5.10 4.40 8.30 . 7.00 .
+565.0 | Portsmouth lv | 4.50 . 5.25 5.40 8.35 . . .
+574.4 | McDermott | 5.05 . - - - . . .
+580.4 | Henley | - . - - - . . .
+583.8 | Otway | 5.21 . - - - . . .
+589.1 | Rarden | 5.30 . - - - . . .
+592.4 | Mineral Springs | f5.38 . - - - . . .
+599.3 | Peebles | 5.48 . - 6.31 - . . .
+603.3 | Lawshe | f5.56 . - - - . . .
+609.4 | Seaman | 6.06 . - - - . . .
+614.0 | Winchester | 6.17 . - 6.55 - . . .
+618.6 | Macon | f6.23 . - - - . . .
+623.5 | Sardinia | 6.28 . - 7.07 - . . .
+630.1 | Mount Oreb | 6.46 . - - - . . .
+637.8 | Williamsburg | 6.56 . - - - . . .
+640.5 | Afton | f7.02 . - - - . . .
+647.0 | Batavia | 7.12 . - 7.46 - . . .
+661.0 | Newtown | f7.33 . - - - . . .
+662.2 | Clare | 7.45 . - - - . . .
+667.8 | Norwood | 7.54 . 7.49 8.19 10.54 . . .
+671.1 | Winton Place | 8.04 . f7.59 f8.29 f11.03 . . .
+676.6 | Cincinnati | 8.15 . 8.10 8.40 11.15 . . .
+
+@table t01e Cincinnati - Norfolk
+@cols 4 26 16 24 22 10 12 20
+@days daily daily daily daily daily daily daily daily
+@start 10.20p 8.20a 10.45a 10.45p 9.15a 7.00a 4.00p 6.30a
+@name 4 The Pocahontas
+@name 26 The Powhatan Arrow
+@name 16 The Cavalier
+@section A E
+0.0 | Cincinnati | 10.20 8.20 10.45 10.45 . . . .
+5.5 | Winton Place | 10.30 8.30 10.55 10.55 . . . .
+8.8 | Norwood | 10.40 8.40 11.05 11.05 . . . .
+14.4 | Clare | - - 11.15 - . . . .
+15.6 | Newtown | - - 11.20 - . . . .
+29.6 | Batavia | - - 11.42 - . . . .
+36.1 | Afton | - - f11.57 - . . . .
+38.8 | Williamsburg | - - 12.04 - . . . .
+46.5 | Mount Oreb | - - 12.18 - . . . .
+53.1 | Sardinia | 11.42 - 12.36 12.09 . . . .
+58.0 | Macon | - - f12.44 - . . . .
+62.6 | Winchester | - - 12.51 - . . . .
+67.2 | Seaman | - - 1.01 - . . . .
+73.3 | Lawshe | - - f1.10 - . . . .
+77.3 | Peebles | - - 1.22 - . . . .
+84.2 | Mineral Springs | - - f1.32 - . . . .
+87.5 | Rarden | - - 1.38 - . . . .
+92.8 | Otway | - - 1.46 - . . . .
+96.2 | Henley | - - - - . . . .
+102.2 | McDermott | - - 2.01 - . . . .
+111.6 | Portsmouth ar | 1.00 10.50 2.20 1.30 . . . .
+111.6 | Portsmouth lv | 1.20 10.55 2.40 1.50 . . . 6.30
+117.3 | Sciotoville | - - - - . . . 6.41
+120.2 | Wheelersburg | - - - - . . . 6.48
+138.8 | Ironton | 1.53 11.25 3.17 2.25 . . . 7.18
+142.9 | Coal Grove | - - - - . . . 7.25
+150.8 | Kenova | 2.11 11.40 3.40 2.55 . . . 7.52
+154.7 | Neal | - - - - . . . f7.57
+158.8 | Cyrus | - - - - . . . f8.04
+164.0 | Prichard | - - - - . . . 8.13
+170.8 | Hewlet | - - - - . . . f8.24
+176.1 | Fort Gay (Louisa, Ky.) | - - 4.22 3.36 . . . 8.34
+185.2 | Glenhayes | - - - - . . . 8.49
+191.7 | Webb | - - - - . . . f9.00
+198.6 | Crum | - - - - . . . 9.13
+201.1 | Stonecoal | - - - - . . . f9.18
+204.7 | Kermit | - - 5.01 f4.14 . . . 9.29
+210.0 | Naugatuck | - - - - . . . 9.39
+216.6 | Nolan | - - - - . . . 9.51
+220.1 | Chattaroy | - - - - . . . 10.00
+223.8 | Williamson ar | 4.00 1.20 5.30 4.50 . . . 10.10
+223.8 | Williamson lv | 4.10 1.25 5.40 5.05 . 7.00 4.00 .
+230.4 | Sprigg | - - - - . f7.16 4.16 .
+232.7 | Matewan | - - 5.53 - . 7.25 4.23 .
+237.0 | Thacker | - - - - . 7.36 4.34 .
+239.6 | Delorme | - - 6.04 - . 7.43 4.40 .
+241.2 | Vulcan | - - - - . f7.47 f4.45 .
+246.4 | Devon | - - - - . 7.59 4.58 .
+250.7 | Lindsey | - - - - . f8.08 f5.06 .
+253.1 | Glen Alum | - - - - . 8.13 5.12 .
+263.4 | Panther | - - - - . 8.35 5.33 .
+267.3 | Hull | - - - - . f8.44 f5.43 .
+270.9 | Iaeger | 5.19 - 6.54 6.14 . 8.56 5.52 .
+275.0 | Wilmore | - - - - . f9.07 f6.01 .
+278.5 | Roderfield | - - - - . 9.16 6.10 .
+280.2 | Claren | - - - - . f9.23 f6.15 .
+283.4 | Davy | - - - - . 9.35 6.24 .
+289.2 | Welch | 5.50 3.03 7.28 6.45 . 10.00 6.40 .
+295.4 | Kimball | - - - - . 10.17 6.56 .
+296.4 | Vivian | - - - - . 10.21 7.00 .
+298.9 | Eckman | - - - - . f10.29 f7.05 .
+300.0 | Keystone | - - - - . 10.35 7.10 .
+301.3 | North Fork | 6.16 - 7.57 7.11 . 10.43 7.15 .
+302.9 | Powhatan | - - - - . f10.48 - .
+304.3 | Elkhorn | - - - - . 10.55 7.23 .
+306.6 | Lick Branch | - - - - . 11.03 - .
+307.9 | Maybeury | - - - - . 11.08 f7.33 .
+309.8 | Coaldale | - - - - . f11.14 f7.38 .
+312.6 | Bluestone | - - - - . 11.27 7.59 .
+316.8 | Falls Mill | - - - - . 11.38 f8.11 .
+320.1 | Bluefield, Va. | - - - - . 11.50 8.19 .
+323.4 | Bluefield ar | 7.10 4.15 8.55 8.05 . 12.05 8.30 .
+323.4 | Bluefield lv | 7.25 4.20 9.10 8.25 . . . .
+327.7 | Ada | - - - f8.33 . . . .
+333.7 | Ingleside | - - - f8.43 . . . .
+339.4 | Oakvale | - - f9.37 8.54 . . . .
+346.2 | Glen Lyn | - - - 9.06 . . . .
+348.4 | Lurich | - - - f9.11 . . . .
+352.7 | Narrows | 8.10 - 9.59 9.19 . . . .
+356.0 | Pearisburg | 8.16 - 10.07 9.28 . . . .
+363.1 | Ripplemead | - - f10.18 9.40 . . . .
+366.1 | Pembroke | - - f10.24 9.47 . . . .
+370.1 | Eggleston | - - f10.33 9.56 . . . .
+378.2 | Belspring | - - - 10.10 . . . .
+384.6 | Walton | - - 10.57 - . . . .
+386.4 | Vicker | - - - f10.28 . . . .
+391.7 | Christiansburg | 9.09 5.59 11.14 10.39 . . . .
+400.7 | Shawsville | - - - 10.52 . . . .
+404.2 | Elliston | - - - 10.58 . . . .
+417.5 | Salem | 9.44 - 11.51 11.16 . . . .
+424.3 | Roanoke ar | 10.00 6.45 12.10 11.35 . . . .
+424.3 | Roanoke lv | 10.20 6.55 12.55 12.01 . . . .
+430.3 | Bonsack | - - - f12.12 . . . .
+435.7 | Blue Ridge | - - - f12.22 . . . .
+440.5 | Montvale | - - - 12.31 . . . .
+447.3 | Thaxton | - - - 12.41 . . . .
+452.4 | Bedford | 10.55 - 1.34 12.52 . . . .
+458.0 | Lowry | - - - f1.02 . . . .
+460.7 | Goode | - - - 1.07 . . . .
+466.7 | Forest | - - - 1.17 . . . .
+476.9 | Lynchburg ar | 11.30 8.00 2.10 1.35 . . . .
+476.9 | Lynchburg lv | 11.40 8.00 2.40 1.55 . . . .
+489.7 | Concord | - - - 2.15 . . . .
+493.8 | Spout Spring | - - - 2.24 . . . .
+498.5 | Appomattox | - - 3.15 2.35 . . . .
+503.3 | Evergreen | - - - 2.44 . . . .
+509.4 | Pamplin | - - - 2.55 . . . .
+517.2 | Prospect | - - - 3.07 . . . .
+526.5 | Farmville | 12.43 8.59 3.57 3.25 . . . .
+534.9 | Rice | - - - 3.38 . . . .
+543.4 | Burkeville | - - 4.20 3.51 . . . .
+547.8 | Crewe | 1.20 9.30 4.35 4.05 . . . .
+552.5 | Nottoway | - - - f4.15 . . . .
+558.4 | Blackstone | 1.37 - 4.52 4.30 . . . .
+564.3 | Wellville | - - - f4.40 . . . .
+567.9 | Wilson | - - - f4.47 . . . .
+575.4 | Ford | - - - f4.59 . . . .
+581.3 | Church Road | - - - f5.10 . . . .
+595.7 | Petersburg ar | 2.20 10.30 5.40 5.35 . . . .
+595.7 | Petersburg lv | 2.30 10.30 6.05 5.55 9.15 . . .
+608.5 | Disputanta | - - - f6.14 - . . .
+618.2 | Waverly | 2.56 - 6.32 6.27 9.42 . . .
+625.7 | Wakefield | 3.04 - 6.41 f6.38 9.51 . . .
+632.4 | Ivor | - - - f6.48 - . . .
+643.2 | Windsor | - - - f7.05 - . . .
+647.0 | Myrtle | - - - f7.11 - . . .
+654.7 | Suffolk | 3.35 11.27 7.25 7.20 10.20 . . .
+676.6 | Norfolk | 4.05 11.55 8.00 8.00 10.55 . . .
+
+@table t35w Portsmouth - Columbus
+@cols 35 33
+@days daily daily
+@start 4.45p 5.35a
+@section A E
+0 | Portsmouth | 4.45 5.35
+9.6 | Lucasville | 4.57 f5.46
+22.8 | Piketon | 5.16 f6.02
+27.8 | Waverly, O. | 5.24 f6.10
+32.2 | Omega | f5.30 -
+36.3 | Higbys | f5.35 -
+47.8 | Chillicothe | 5.55 6.40
+58.2 | Kingston | 6.09 -
+67.3 | Circleville | 6.23 7.06
+76.1 | Ashville | 6.36 -
+79.9 | Duvalls | - -
+98.2 | Columbus | 7.10 7.50
+
+@table t35e Columbus - Portsmouth
+@cols 34 36
+@days daily daily
+@start 10.25p 11.15a
+@section A E
+0.0 | Columbus | 10.25 11.15
+18.3 | Duvalls | - -
+22.1 | Ashville | - f11.51
+30.9 | Circleville | 11.08 12.05
+40.0 | Kingston | - f12.18
+50.4 | Chillicothe | 11.44 12.39
+61.9 | Higbys | - f12.55
+66.0 | Omega | - f1.01
+70.4 | Waverly, O. | f12.12 1.09
+75.4 | Piketon | - f1.17
+88.6 | Lucasville | - 1.35
+98.2 | Portsmouth | 12.55 1.55
+
+@table t01r Radford - Walton: the local service that meets Nos. 15 and 16
+@cols r1x r2x
+@days daily daily
+@start 7.45a 10.57p
+@section A E
+0 | Walton | 7.45 10.57
+3.5 | Radford | 7.55 11.07
+
+@table t01s Radford - Walton
+@cols r3x r4x
+@days daily daily
+@start 7.32a 10.37p
+@section A E
+0.0 | Radford | 7.32 10.37
+3.5 | Walton | 7.45 10.57

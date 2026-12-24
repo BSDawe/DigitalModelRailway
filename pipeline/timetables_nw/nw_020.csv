@@ -1,0 +1,9 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 20 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=113 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=111 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=112 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=114 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Christiansburg, Va.|NW_CHRISTIANSBURG_VA",1,E,11.20a,7.40a,9.05a,12.55p
+5.1,"Merrimac Mines, Va.|NW_MERRIMAC_MINES_VA",0,E,11.40a,8.00a,8.50a,12.35p
+8.9,"Blacksburg, Va.|NW_BLACKSBURG_VA",1,E,11.55a,8.15a,8.35a,12.20p

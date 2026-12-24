@@ -1,0 +1,17 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 13 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=48 dir=down days="daily" kind=passenger
+#train col=c1 num=49 dir=up days="daily" kind=passenger
+#train col=c2 num=57 dir=up days="daily" kind=mixed
+#train col=c3 num=56 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Fries, Va.|NW_FRIES_VA",1,E,1.40p,10.20a,1.05p,10.25a
+5.5,"Fries Junction, Va.|NW_FRIES_JUNCTION_VA",0,E,1.55p,10.11a,12.44p,10.40a
+13.6,"Ivanhoe, Va.|NW_IVANHOE_VA",0,E,2.15p,9.55a,,
+16.4,"Austinville, Va.|NW_AUSTINVILLE_VA",0,E,2.23p,9.46a,,
+21.4,"Foster Falls, Va.|NW_FOSTER_FALLS_VA",0,E,2.34p,9.36a,,
+27.6,"Barren Springs, Va.|NW_BARREN_SPRINGS_VA",0,E,2.47p,9.24a,,
+31.8,"Reed, Va.|NW_REED_VA",0,E,f2.55p,f9.16a,,
+32.8,"Allisonia, Va.|NW_ALLISONIA_VA",0,E,2.59p,9.13a,,
+36.2,"Delton, Va.|NW_DELTON_VA",0,E,f3.07p,f9.05a,,
+39.0,"Draper, Va.|NW_DRAPER_VA",0,E,3.18p,9.00a,,
+45.3,"Pulaski, Va.|NW_PULASKI_VA",1,E,3.35p,8.45a,,

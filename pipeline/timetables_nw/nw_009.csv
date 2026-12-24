@@ -1,0 +1,25 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 9 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="daily" kind=passenger
+#train col=c1 num=47 dir=down days="daily" kind=passenger
+#train col=c2 num=48 dir=up days="daily" kind=passenger
+#train col=c3 num=21 dir=up days="daily" kind=passenger
+#train col=c4 num=20 dir=down days="daily" kind=passenger
+#train col=c5 num=35 dir=up days="daily" kind=passenger
+#train col=c6 num=36 dir=down days="daily" kind=passenger
+#train col=c7 num=17 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Pocahontas, Va.|NW_POCAHONTAS_VA",1,E,10.52a,,,10.52a,7.00a,7.54p,7.54p,7.00a
+1.5,"Bluestone, W. Va.|NW_BLUESTONE_WV",0,E,ar 10.57a / lv 11.00a,9.34a,9.59a,10.47a,7.05a,7.49p,7.59p,6.55a
+2.9,"Cooper, W. Va.|NW_COOPER_WV",0,E,f11.05a,9.38a,f9.54a,,,,,
+4.1,"Bramwell, W. Va.|NW_BRAMWELL_WV",0,E,11.09a,9.43a,9.49a,,,,,
+4.7,"Simmons, W. Va.|NW_SIMMONS_WV",0,E,f11.12a,9.46a,9.46a,,,,,
+9.0,"Flipping, W. Va.|NW_FLIPPING_WV",0,E,ar 11.25a / lv 11.45a,,,,,,,
+10.1,"Montcalm, W. Va.|NW_MONTCALM_WV",1,E,ar 11.50a / lv 12.30p,,,,,,,
+12.7,"Rock, W. Va.|NW_ROCK_WV",0,E,12.40p,,,,,,,
+17.3,"Matoaka, W. Va.|NW_MATOAKA_WV",0,E,12.55p,,,,,,,
+18.3,"Giatto, W. Va.|NW_GIATTO_WV",0,E,1.00p,,,,,,,
+21.0,"Widemouth, W. Va.|NW_WIDEMOUTH_WV",0,E,1.10p,,,,,,,
+22.5,"Smokeless, W. Va.|NW_SMOKELESS_WV",0,E,f1.22p,,,,,,,
+23.2,"Hiawatha, W. Va.|NW_HIAWATHA_WV",0,E,1.27p,,,,,,,
+24.5,"Springton, W. Va.|NW_SPRINGTON_WV",0,E,1.32p,,,,,,,
+25.7,"Wenonah, W. Va.|NW_WENONAH_WV",1,E,1.50p,,,,,,,

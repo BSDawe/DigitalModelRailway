@@ -1949,6 +1949,50 @@
       ]
     },
     {
+      "name": "nw_build",
+      "script": "nw_build.py",
+      "needs": [
+        "erie_build",
+        "bo_build",
+        "nyc_build",
+        "prr_build"
+      ],
+      "inputs": [
+        "timetables_nw/specs.json",
+        "traces/nw/nw.geojson",
+        "traces/nw/nw_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "nw_track.py"
+      ],
+      "input_globs": [
+        "timetables_nw/nw_*.csv"
+      ]
+    },
+    {
+      "name": "nkp_build",
+      "script": "nkp_build.py",
+      "needs": [
+        "nw_build",
+        "erie_build",
+        "dlw_build",
+        "nyc_build"
+      ],
+      "inputs": [
+        "timetables_nkp/specs.json",
+        "traces/nkp/nkp.geojson",
+        "traces/nkp/nkp_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "nkp_track.py"
+      ],
+      "input_globs": [
+        "timetables_nkp/nkp_*.csv"
+      ]
+    },
+    {
       "name": "sirt_build",
       "script": "sirt_build.py",
       "needs": [

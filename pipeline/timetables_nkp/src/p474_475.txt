@@ -1,0 +1,475 @@
+# New York, Chicago & St. Louis Railroad (Nickel Plate Road), Official Guide, May 1948, pages 474 - 475 (Brendan's images, 24 Dec 2026; private repo scans/og1948_nkp/). April 25, 1948. Table 1, Chicago - Buffalo; Table 2, St. Louis - Cleveland; Table 3, Lima - Peoria.
+# CENTRAL TIME as far as Edgerton, Ind. (Table 1), Portland, Ind. (Tables 2, 3); EASTERN beyond. Nos. 5 - 10 daily; 11, 12 (mixed), 21, 22 except Sunday. Tables 4, 6 - 9 (Toledo - Frankfort, Michigan City - Indianapolis, Fort Wayne - Connersville, Sandusky, Minster): freight service only.
+# Table 1's columns 9 and 10 (Arcadia - Cleveland) and Table 2's 5 - 8 and 21 / 22 repeat trains given in full elsewhere: left out. The Lackawanna's rows Buffalo - New York (through cars of Nos. 5 - 8): its own tables. Nos. 9 / 10 go by the Merchants Bridge; 11 / 12 use the
+# (no miles are printed for Washington Avenue and East St. Louis: 2.4 and 4.4 are the track's)
+# Nickel Plate terminal at Spring and Front Streets, East St. Louis. A stop printed as a sign without a time is a passing; Notes C, D, E (stops anywhere on request) are not shown.
+
+@table t01e Chicago - Buffalo
+@cols 6 8
+@days daily daily
+@start 10.20p 9.20a
+@section A C
+0 | Chicago | 10.20 9.20
+6.7 | Englewood | 10.33 9.33
+11.3 | Stony Island | - -
+19.9 | Hammond | 10.59 10.00
+30.6 | South Gary | - -
+35.4 | Hobart | - -
+46.5 | Valparaiso | - 10.27
+55.6 | South Wanatah | - -
+60.6 | Thomaston | - -
+72.0 | Knox | 12.01 11.00
+83.2 | Burr Oak | - -
+84.8 | Hibbard (Culver) | 12.16 11.14
+92.2 | Argos | - -
+99.3 | Tippecanoe | - -
+104.0 | Mentone | - -
+107.8 | Burket | - -
+112.7 | Claypool | - -
+117.3 | Packertown | - -
+120.3 | Sidney | - -
+126.5 | South Whitley | - f11.55
+133.8 | Peabody | - -
+136.7 | Raber | - -
+152.2 | Fort Wayne ar | 1.35 12.30
+152.2 | Fort Wayne lv | 1.45 12.35
+158.8 | New Haven | - -
+169.7 | Edgerton | - -
+@tz E
+174.0 | Payne | - 1.58
+181.5 | Latty | - -
+189.9 | Melrose | - -
+192.2 | Oakwood | - -
+198.0 | Continental | 3.34 2.22
+205.1 | Millers City | - -
+212.1 | Leipsic | - -
+213.0 | Leipsic Junction | 3.53 -
+222.9 | McComb | - 2.49
+230.5 | North Findlay (Mortimer) | 4.12 3.00
+237.4 | Arcadia | - -
+243.1 | Fostoria | 4.33 3.20
+254.1 | Maple Grove | - -
+258.5 | Old Fort | - -
+263.4 | Green Springs | - -
+275.6 | Bellevue | 5.15 4.04
+283.2 | Kimball | - -
+287.4 | Avery | - -
+292.8 | Shinrock | - -
+294.3 | Berlin Heights | - -
+302.3 | Vermilion | - -
+313.0 | Lorain | 6.03 4.50
+321.3 | Avon Lake | - -
+326.4 | Bay Village | - -
+331.0 | Rocky River (Lakewood) | 6.24 5.10
+339.7 | Cleveland ar | 6.50 5.30
+339.7 | Cleveland lv | 7.50 5.45
+346.7 | East Cleveland (Superior Avenue) | 8.05 6.00
+351.2 | Euclid | - -
+354.8 | Wickliffe | f8.19 -
+359.6 | Willoughby | f8.24 -
+363.9 | Mentor | - -
+369.9 | Painesville | 8.46 6.26
+380.6 | Madison, O. | - -
+386.0 | Geneva | - -
+390.3 | Saybrook | f9.11 -
+395.6 | Ashtabula | 9.25 6.54
+401.3 | Kingsville | - -
+408.7 | Conneaut | 9.50 7.16
+418.8 | Thornton Junction | - -
+421.6 | Girard | - -
+422.3 | Wallace Junction | - -
+425.6 | Fairview | - -
+436.8 | Erie | 10.35 7.51
+450.5 | North East | 10.55 -
+458.2 | Ripley | - -
+466.2 | Westfield (Chautauqua Lake) | f11.13 -
+473.1 | Portland, N.Y. | - -
+474.2 | Brocton, N.Y. | - -
+482.7 | Dunkirk | 11.35 -
+492.3 | Silver Creek | - -
+502.2 | Angola | - -
+523.8 | Buffalo | 12.40 9.35
+
+@table t01w Buffalo - Chicago
+@cols 7 5
+@days daily daily
+@start 4.25a 6.25p
+@section A E
+0.0 | Buffalo | 4.25 6.25
+21.6 | Angola | - -
+31.5 | Silver Creek | - -
+41.1 | Dunkirk | - 7.18
+49.6 | Brocton, N.Y. | - -
+50.7 | Portland, N.Y. | - -
+57.6 | Westfield (Chautauqua Lake) | - -
+65.6 | Ripley | - -
+73.3 | North East | - -
+87.0 | Erie | 6.01 8.15
+98.2 | Fairview | - -
+101.5 | Wallace Junction | - -
+102.2 | Girard | - -
+105.0 | Thornton Junction | - -
+115.1 | Conneaut | 6.39 8.56
+122.5 | Kingsville | - -
+128.2 | Ashtabula | 6.57 9.14
+133.5 | Saybrook | - -
+137.8 | Geneva | - -
+143.2 | Madison, O. | - -
+153.9 | Painesville | 7.24 9.41
+159.9 | Mentor | - -
+164.2 | Willoughby | - -
+169.0 | Wickliffe | - -
+172.6 | Euclid | - -
+177.1 | East Cleveland (Superior Avenue) | 7.49 10.10
+184.1 | Cleveland ar | 8.05 10.30
+184.1 | Cleveland lv | 8.20 10.55
+192.8 | Rocky River (Lakewood) | 8.40 11.15
+197.4 | Bay Village | - -
+202.5 | Avon Lake | - -
+210.8 | Lorain | 9.03 11.45
+221.5 | Vermilion | - -
+229.5 | Berlin Heights | - -
+231.0 | Shinrock | - -
+236.4 | Avery | - -
+240.6 | Kimball | - -
+248.2 | Bellevue | 9.54 12.37
+260.4 | Green Springs | - -
+265.3 | Old Fort | - -
+269.7 | Maple Grove | - -
+280.7 | Fostoria | 10.33 1.18
+286.4 | Arcadia | - -
+293.3 | North Findlay (Mortimer) | 10.48 f1.37
+300.9 | McComb | f10.57 -
+310.8 | Leipsic Junction | 11.10 2.01
+311.7 | Leipsic | - -
+318.7 | Millers City | - -
+325.8 | Continental | 11.27 2.21
+331.6 | Oakwood | - -
+333.9 | Melrose | - -
+342.3 | Latty | - -
+349.8 | Payne | 11.55 -
+@tz C
+354.1 | Edgerton | - -
+365.0 | New Haven | - -
+371.6 | Fort Wayne ar | 11.23 2.25
+371.6 | Fort Wayne lv | 11.30 2.35
+387.1 | Raber | - -
+390.0 | Peabody | - -
+397.3 | South Whitley | f11.55 3.08
+403.5 | Sidney | - -
+406.5 | Packertown | - -
+411.1 | Claypool | - -
+416.0 | Burket | - -
+419.8 | Mentone | - -
+424.5 | Tippecanoe | - -
+431.6 | Argos | - -
+439.0 | Hibbard (Culver) | 12.42 3.59
+440.6 | Burr Oak | - -
+451.8 | Knox | 12.59 4.19
+463.2 | Thomaston | - -
+468.2 | South Wanatah | - -
+477.3 | Valparaiso | - 4.46
+488.4 | Hobart | - -
+493.2 | South Gary | 1.46 5.04
+503.9 | Hammond | 2.05 5.19
+512.5 | Stony Island | - -
+517.1 | Englewood | 2.55 6.10
+523.8 | Chicago | 3.10 6.25
+
+@table t02e St. Louis - Cleveland
+@cols M12 10
+@days exSun daily
+@start 2.15p 5.10p
+@section A C
+0 | St. Louis | . 5.10
+2.4 | Washington Avenue | . 5.18
+4.4 | East St. Louis | 2.15 .
+8.4 | Madison | 2.35 5.38
+18.4 | Glen Carbon | f2.57 -
+23.0 | Edwardsville | 3.07 5.55
+36.3 | Alhambra | 3.35 -
+42.5 | New Douglas | 3.48 -
+48.2 | Sorento | 4.00 -
+51.4 | Panama | f4.06 -
+54.3 | Donnellson | 4.12 -
+60.2 | Coffeen | 4.24 -
+66.5 | Fillmore | 4.35 -
+70.0 | Bingham | f4.41 -
+72.5 | Bayle | f4.46 -
+76.4 | Ramsey | 5.01 6.57
+85.2 | Herrick | 5.20 -
+92.3 | Cowden | 5.30 -
+99.9 | Mode | f5.50 -
+105.6 | Stewardson | f6.02 -
+116.4 | Neoga | f6.40 -
+122.9 | Trilla | f6.50 -
+127.5 | Lerna | 7.01 -
+136.0 | Charleston ar | 7.15 8.08
+136.0 | Charleston lv | . 8.13
+141.6 | Fair Grange | . -
+143.7 | Bushton | . -
+145.9 | Rardin | . -
+151.4 | Oakland | . -
+157.7 | Brocton | . -
+166.5 | Metcalf | . -
+177.1 | Ridge Farm | . -
+183.0 | Humrick | . -
+188.4 | Cayuga | . 9.21
+196.4 | Cates | . -
+205.8 | Veedersburg | . 9.47
+213.2 | Mellott | . -
+217.2 | Wingate | . -
+222.5 | New Richmond | . -
+226.4 | Linden | . 10.13
+231.2 | Kirkpatrick | . -
+236.9 | Clark's Hill | . -
+248.5 | Frankfort ar | . 10.45
+248.5 | Frankfort lv | . 10.55
+255.0 | Boyleston | . -
+257.9 | Hillisburg | . -
+260.1 | Scircleville | . -
+263.8 | Kempton | . -
+268.0 | Goldsmith | . -
+273.7 | Tipton | . 11.27
+278.6 | Hobbs | . -
+284.3 | Elwood | . 11.42
+293.1 | Alexandria | . f11.52
+309.3 | Muncie | . 12.23
+315.8 | De Soto | . -
+320.5 | Albany | . -
+326.3 | Red Key | . -
+337.2 | Portland | . 12.57
+@tz E
+348.2 | Fort Recovery | . -
+357.4 | Coldwater | . 2.29
+363.1 | Celina | . 2.42
+372.9 | St. Marys | . 2.54
+382.0 | Buckland | . -
+386.1 | Hume | . -
+392.7 | South Lima | . 3.35
+394.2 | Lima | . 4.05
+403.3 | Beaver Dam | . f4.18
+409.4 | Bluffton | . 4.30
+413.8 | Mount Cory | . f4.36
+416.5 | Rawson | . f4.40
+425.4 | Findlay | . 5.05
+434.4 | Arcadia | . f5.19
+440.1 | Fostoria | . 5.30
+460.4 | Green Springs | . 5.53
+472.6 | Bellevue | . 6.10
+499.3 | Vermilion | . f6.37
+510.0 | Lorain | . 6.55
+528.0 | Rocky River (Lakewood) | . 7.15
+536.7 | Cleveland | . 7.40
+
+@table t02w Cleveland - St. Louis
+@cols 9 M11
+@days daily exSun
+@start 6.30p 6.00a
+@section A E
+0.0 | Cleveland | 6.30 .
+8.7 | Rocky River (Lakewood) | 6.50 .
+26.7 | Lorain | 7.12 .
+37.4 | Vermilion | f7.24 .
+64.1 | Bellevue | 7.58 .
+76.3 | Green Springs | f8.12 .
+96.6 | Fostoria | 8.40 .
+102.3 | Arcadia | f8.49 .
+111.3 | Findlay | 9.15 .
+120.2 | Rawson | f9.27 .
+122.9 | Mount Cory | f9.32 .
+127.3 | Bluffton | 9.41 .
+133.4 | Beaver Dam | f9.50 .
+142.5 | Lima | 10.15 .
+144.0 | South Lima | 10.30 .
+150.6 | Hume | - .
+154.7 | Buckland | - .
+163.8 | St. Marys | 10.58 .
+173.6 | Celina | 11.16 .
+179.3 | Coldwater | 11.27 .
+188.5 | Fort Recovery | - .
+@tz C
+199.5 | Portland | 10.53 .
+210.4 | Red Key | - .
+216.2 | Albany | - .
+220.9 | De Soto | - .
+227.4 | Muncie | 11.38 .
+243.6 | Alexandria | f12.07 .
+252.4 | Elwood | 12.21 .
+258.1 | Hobbs | - .
+263.0 | Tipton | 12.40 .
+268.7 | Goldsmith | - .
+272.9 | Kempton | - .
+276.6 | Scircleville | - .
+278.8 | Hillisburg | - .
+281.7 | Boyleston | - .
+288.2 | Frankfort ar | 1.15 .
+288.2 | Frankfort lv | 1.25 .
+299.8 | Clark's Hill | - .
+305.5 | Kirkpatrick | - .
+310.3 | Linden | 1.55 .
+314.2 | New Richmond | - .
+319.5 | Wingate | - .
+323.5 | Mellott | - .
+330.9 | Veedersburg | 2.22 .
+340.3 | Cates | - .
+348.3 | Cayuga | 2.46 .
+353.7 | Humrick | - .
+359.6 | Ridge Farm | - .
+370.2 | Metcalf | - .
+379.0 | Brocton | - .
+385.3 | Oakland | - .
+390.8 | Rardin | - .
+393.0 | Bushton | - .
+395.1 | Fair Grange | - .
+400.7 | Charleston ar | 3.54 .
+400.7 | Charleston lv | 3.59 6.00
+409.2 | Lerna | - 6.15
+413.8 | Trilla | - f6.23
+420.3 | Neoga | - 6.32
+431.1 | Stewardson | - 7.05
+436.8 | Mode | - 7.13
+444.4 | Cowden | - 7.45
+451.5 | Herrick | - 8.00
+460.3 | Ramsey | 5.22 8.30
+464.2 | Bayle | - 8.40
+466.7 | Bingham | - 8.45
+470.2 | Fillmore | - 8.52
+476.5 | Coffeen | - 9.07
+482.4 | Donnellson | - 9.19
+485.3 | Panama | - f9.25
+488.5 | Sorento | 6.00 9.32
+494.2 | New Douglas | - 9.44
+500.4 | Alhambra | - 9.57
+513.7 | Edwardsville | 6.34 10.22
+518.3 | Glen Carbon | - f10.30
+528.3 | Madison | 6.55 11.05
+532.3 | East St. Louis | . 11.25
+534.3 | Washington Avenue | 7.24 .
+536.7 | St. Louis | 7.35 .
+
+@table t03w Lima - Peoria
+@cols 21
+@days exSun
+@start 7.00a
+@section A E
+0 | Lima | 7.00
+1.5 | South Lima | 7.09
+8.1 | Hume | 7.22
+12.2 | Buckland | 7.30
+21.3 | St. Marys | 7.48
+31.1 | Celina | 8.06
+36.8 | Coldwater | 8.18
+46.0 | Fort Recovery | 8.33
+@tz C
+57.0 | Portland | 7.55
+67.9 | Red Key | 8.11
+73.7 | Albany | 8.21
+78.4 | De Soto | f8.30
+84.9 | Muncie | 8.50
+101.1 | Alexandria | 9.15
+109.9 | Elwood | 9.32
+115.6 | Hobbs | 9.40
+120.5 | Tipton | 9.50
+126.2 | Goldsmith | 10.00
+130.4 | Kempton | 10.06
+134.1 | Scircleville | 10.11
+136.3 | Hillisburg | 10.15
+139.2 | Boyleston | 10.19
+145.7 | Frankfort ar | 10.30
+145.7 | Frankfort lv | 10.40
+154.7 | Mulberry | 10.54
+160.7 | Dayton | 11.03
+169.9 | Lafayette | 11.25
+178.8 | Montmorenci | 11.39
+182.5 | Otterbein | 11.45
+188.5 | Templeton | 11.53
+190.6 | Oxford | 11.57
+197.8 | Boswell | 12.11
+201.6 | Talbot | 12.16
+205.1 | Ambia | 12.23
+209.2 | Cheneyville | 12.29
+213.8 | Hoopeston | 12.35
+220.6 | East Lynn | 12.44
+225.6 | Rankin | 12.54
+229.6 | Clarence | f1.01
+236.1 | Paxton | 1.11
+240.6 | Perdueville | f1.18
+245.5 | Elliott | 1.25
+250.8 | Gibson City | 1.33
+260.1 | Saybrook, Ill. | 1.47
+266.2 | Arrowsmith | 1.57
+270.6 | Ellsworth | 2.04
+273.1 | Padua | f2.08
+275.4 | Holder | f2.12
+280.3 | Brokaw | f2.18
+286.2 | Bloomington | 2.29
+287.0 | Alton R.R. Junction | 2.40
+296.8 | Carlock | 3.06
+301.3 | Congerville | 3.14
+305.6 | Goodfield | 3.22
+308.5 | Deer Creek | 3.28
+326.9 | Peoria | 4.15
+
+@table t03e Peoria - Lima
+@cols 22
+@days exSun
+@start 6.30a
+@section A C
+0.0 | Peoria | 6.30
+18.4 | Deer Creek | 7.06
+21.3 | Goodfield | 7.11
+25.6 | Congerville | 7.18
+30.1 | Carlock | 7.24
+39.9 | Alton R.R. Junction | 7.42
+40.7 | Bloomington | 7.49
+46.6 | Brokaw | f7.59
+51.5 | Holder | f8.05
+53.8 | Padua | f8.10
+56.3 | Ellsworth | 8.15
+60.7 | Arrowsmith | 8.23
+66.8 | Saybrook, Ill. | 8.31
+76.1 | Gibson City | 8.47
+81.4 | Elliott | 8.55
+86.3 | Perdueville | f9.02
+90.8 | Paxton | 9.10
+97.3 | Clarence | f9.18
+101.3 | Rankin | 9.24
+106.3 | East Lynn | 9.32
+113.1 | Hoopeston | 9.45
+117.7 | Cheneyville | 9.50
+121.8 | Ambia | 9.57
+125.3 | Talbot | f10.03
+129.1 | Boswell | 10.11
+136.3 | Oxford | 10.24
+138.4 | Templeton | 10.29
+144.4 | Otterbein | 10.38
+148.1 | Montmorenci | 10.43
+157.0 | Lafayette | 11.03
+166.2 | Dayton | 11.21
+172.2 | Mulberry | 11.30
+181.2 | Frankfort ar | 11.55
+181.2 | Frankfort lv | 11.55
+187.7 | Boyleston | 12.05
+190.6 | Hillisburg | 12.10
+192.8 | Scircleville | 12.15
+196.5 | Kempton | 12.22
+200.7 | Goldsmith | 12.29
+206.4 | Tipton | 12.40
+211.3 | Hobbs | 12.47
+217.0 | Elwood | 12.57
+225.8 | Alexandria | 1.06
+242.0 | Muncie | 1.40
+248.5 | De Soto | f1.52
+253.2 | Albany | 2.00
+259.0 | Red Key | 2.10
+269.9 | Portland | 2.23
+@tz E
+280.9 | Fort Recovery | 3.48
+290.1 | Coldwater | 4.08
+295.8 | Celina | 4.25
+305.6 | St. Marys | 4.37
+314.7 | Buckland | 5.00
+318.8 | Hume | 5.10
+325.4 | South Lima | 5.30
+326.9 | Lima | 5.45

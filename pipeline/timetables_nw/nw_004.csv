@@ -1,0 +1,24 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 4 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger name="The Birmingham Special"
+#train col=c1 num=45 dir=down days="daily" kind=passenger name="The Tennessean"
+#train col=c2 num=41 dir=down days="daily" kind=passenger name="The Pelican"
+#train col=c3 num=18 dir=up days="daily" kind=passenger name="The Birmingham Special"
+#train col=c4 num=46 dir=up days="daily" kind=passenger name="The Tennessean"
+#train col=c5 num=42 dir=up days="daily" kind=passenger name="The Pelican"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Lynchburg (Kemper Street Station), Va.|NW_LYNCHBURG_KEMPER_STREET_STATION_VA",1,E,8.55p,12.55p,4.20a,7.15a,3.50p,1.50a
+24.5,"Bedford, Va.|NW_BEDFORD_VA",1,E,9.25p,1.27p,4.53a,6.38a,3.18p,1.17a
+52.6,"Roanoke, Va.|NW_ROANOKE_VA",1,E,ar 10.01p / lv 10.13p,ar 2.05p / lv 2.20p,ar 5.30a / lv 5.55a,ar 5.47a / lv 6.02a,ar 2.27p / lv 2.42p,ar 12.05a / lv 12.40a
+59.4,"Salem, Va.|NW_SALEM_VA",1,E,10.26p,,6.08a,,,11.48p
+85.2,"Christiansburg, Va.|NW_CHRISTIANSBURG_VA",1,E,11.02p,3.11p,6.46a,,1.38p,11.07p
+95.8,"Radford, Va.|NW_RADFORD_VA",1,E,11.27p,3.32p,7.13a,4.44a,1.20p,10.47p
+103.8,"Dublin, Va.|NW_DUBLIN_VA",0,E,,,7.27a,,,10.33p
+111.2,"Pulaski, Va.|NW_PULASKI_VA",1,E,,3.55p,7.37a,,12.59p,10.23p
+132.0,"Wytheville, Va.|NW_WYTHEVILLE_VA",1,E,,4.28p,8.11a,,12.30p,9.49p
+144.9,"Rural Retreat, Va.|NW_RURAL_RETREAT_VA",0,E,,,8.31a,,,9.30p
+159.2,"Marion, Va.|NW_MARION_VA",1,E,,5.06p,8.49a,,11.53a,9.08p
+170.0,"Chilhowie, Va.|NW_CHILHOWIE_VA",0,E,,,9.06a,,,8.50p
+175.5,"Glade Spring, Va.|NW_GLADE_SPRING_VA",1,E,,5.29p,9.15a,,11.29a,8.41p
+179.0,"Emory, Va.|NW_EMORY_VA",0,E,,,9.20a,,,8.35p
+188.8,"Abingdon, Va.|NW_ABINGDON_VA",1,E,,5.49p,9.35a,,11.12a,8.19p
+203.7,"Bristol, Va.|NW_BRISTOL_VA",1,E,1.55a,6.10p,10.00a,2.20a,10.50a,7.55p

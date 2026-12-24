@@ -1,0 +1,6 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 23 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=119 dir=down days="daily" kind=passenger
+#train col=c1 num=120 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Coeburn, Va.|NW_COEBURN_VA",1,E,4.37p,4.57p
+2.5,"Toms Creek, Va.|NW_TOMS_CREEK_VA",1,E,4.47p,4.47p

@@ -1,0 +1,2878 @@
+{
+"lines": [
+{
+"key": "nw_001",
+"road": "nw",
+"ends": [
+"Norfolk (Terminal Station)",
+"Cincinnati (Union Terminal)"
+],
+"src": [
+"001",
+"01r"
+],
+"n": 13
+},
+{
+"key": "nw_002",
+"road": "nw",
+"ends": [
+"Norfolk (Terminal Station)",
+"Cincinnati (Union Terminal)"
+],
+"src": [
+"001"
+],
+"n": 7
+},
+{
+"key": "nw_003",
+"road": "nw",
+"ends": [
+"Hagerstown",
+"Bristol"
+],
+"src": [
+"002",
+"004"
+],
+"n": 7
+},
+{
+"key": "nw_004",
+"road": "nw",
+"ends": [
+"Lynchburg (Kemper Street Station)",
+"Bristol"
+],
+"src": [
+"004"
+],
+"n": 6
+},
+{
+"key": "nw_005",
+"road": "nw",
+"ends": [
+"Lynchburg (Union Station)",
+"Durham"
+],
+"src": [
+"007"
+],
+"n": 4
+},
+{
+"key": "nw_006",
+"road": "nw",
+"ends": [
+"Bluefield",
+"Norton"
+],
+"src": [
+"008"
+],
+"n": 2
+},
+{
+"key": "nw_007",
+"road": "nw",
+"ends": [
+"Roanoke",
+"Winston-Salem"
+],
+"src": [
+"005"
+],
+"n": 4
+},
+{
+"key": "nw_008",
+"road": "nw",
+"ends": [
+"Abingdon",
+"West Jefferson"
+],
+"src": [
+"017"
+],
+"n": 2
+},
+{
+"key": "nw_009",
+"road": "nw",
+"ends": [
+"Pocahontas",
+"Wenonah"
+],
+"src": [
+"006"
+],
+"n": 8
+},
+{
+"key": "nw_010",
+"road": "nw",
+"ends": [
+"Wenonah",
+"Boissevain"
+],
+"src": [
+"006"
+],
+"n": 4
+},
+{
+"key": "nw_011",
+"road": "nw",
+"ends": [
+"Iaeger",
+"Cedar Bluff"
+],
+"src": [
+"024"
+],
+"n": 2
+},
+{
+"key": "nw_012",
+"road": "nw",
+"ends": [
+"Portsmouth",
+"Columbus (Union Station)"
+],
+"src": [
+"035"
+],
+"n": 4
+},
+{
+"key": "nw_013",
+"road": "nw",
+"ends": [
+"Fries",
+"Pulaski"
+],
+"src": [
+"009"
+],
+"n": 4
+},
+{
+"key": "nw_014",
+"road": "nw",
+"ends": [
+"Devon",
+"Grundy"
+],
+"src": [
+"025"
+],
+"n": 2
+},
+{
+"key": "nw_015",
+"road": "nw",
+"ends": [
+"North Fork",
+"Crumpler"
+],
+"src": [
+"026"
+],
+"n": 5
+},
+{
+"key": "nw_016",
+"road": "nw",
+"ends": [
+"Welch",
+"Jenkinjones"
+],
+"src": [
+"027"
+],
+"n": 6
+},
+{
+"key": "nw_017",
+"road": "nw",
+"ends": [
+"Filbert",
+"Welch"
+],
+"src": [
+"027",
+"27f"
+],
+"n": 2
+},
+{
+"key": "nw_018",
+"road": "nw",
+"ends": [
+"Fries Junction",
+"Galax"
+],
+"src": [
+"09g"
+],
+"n": 2
+},
+{
+"key": "nw_019",
+"road": "nw",
+"ends": [
+"Flipping",
+"Goodwill"
+],
+"src": [
+"06a"
+],
+"n": 2
+},
+{
+"key": "nw_020",
+"road": "nw",
+"ends": [
+"Christiansburg",
+"Blacksburg"
+],
+"src": [
+"014"
+],
+"n": 4
+},
+{
+"key": "nw_021",
+"road": "nw",
+"ends": [
+"Glade Spring",
+"Saltville"
+],
+"src": [
+"016"
+],
+"n": 4
+},
+{
+"key": "nw_022",
+"road": "nw",
+"ends": [
+"Montcalm",
+"McComas"
+],
+"src": [
+"023"
+],
+"n": 4
+},
+{
+"key": "nw_023",
+"road": "nw",
+"ends": [
+"Coeburn",
+"Toms Creek"
+],
+"src": [
+"011"
+],
+"n": 2
+},
+{
+"key": "nw_024",
+"road": "nw",
+"ends": [
+"Petersburg",
+"Hopewell"
+],
+"src": [
+"012"
+],
+"n": 2
+},
+{
+"key": "nw_025",
+"road": "nw",
+"ends": [
+"Rift",
+"Newhall"
+],
+"src": [
+"24a"
+],
+"n": 2
+}
+],
+"stations": {
+"NW_NORFOLK_TERMINAL_STATION_VA": {
+"name": "Norfolk (Terminal Station), Va.",
+"p": [
+-76.275877,
+36.84331
+]
+},
+"NW_SUFFOLK_VA": {
+"name": "Suffolk, Va.",
+"p": [
+-76.585485,
+36.72616
+]
+},
+"NW_MYRTLE_VA": {
+"name": "Myrtle, Va.",
+"p": [
+-76.698492,
+36.777334
+]
+},
+"NW_WINDSOR_VA": {
+"name": "Windsor, Va.",
+"p": [
+-76.751445,
+36.812084
+]
+},
+"NW_IVOR_VA": {
+"name": "Ivor, Va.",
+"p": [
+-76.90149,
+36.91049
+]
+},
+"NW_WAKEFIELD_VA": {
+"name": "Wakefield, Va.",
+"p": [
+-76.995212,
+36.971699
+]
+},
+"NW_WAVERLY_VA": {
+"name": "Waverly, Va.",
+"p": [
+-77.098888,
+37.039328
+]
+},
+"NW_DISPUTANTA_VA": {
+"name": "Disputanta, Va.",
+"p": [
+-77.23467,
+37.127643
+]
+},
+"NW_PETERSBURG_VA": {
+"name": "Petersburg, Va.",
+"p": [
+-77.40618,
+37.234077
+]
+},
+"NW_CHURCH_ROAD_VA": {
+"name": "Church Road, Va.",
+"p": [
+-77.637431,
+37.178784
+]
+},
+"NW_FORD_VA": {
+"name": "Ford, Va.",
+"p": [
+-77.734221,
+37.150333
+]
+},
+"NW_WILSON_VA": {
+"name": "Wilson, Va.",
+"p": [
+-77.86369,
+37.140569
+]
+},
+"NW_WELLVILLE_VA": {
+"name": "Wellville, Va.",
+"p": [
+-77.919358,
+37.128732
+]
+},
+"NW_BLACKSTONE_VA": {
+"name": "Blackstone, Va.",
+"p": [
+-77.998723,
+37.081034
+]
+},
+"NW_NOTTOWAY_VA": {
+"name": "Nottoway, Va.",
+"p": [
+-78.06858,
+37.127708
+]
+},
+"NW_CREWE_VA": {
+"name": "Crewe, Va.",
+"p": [
+-78.124921,
+37.172089
+]
+},
+"NW_BURKEVILLE_VA": {
+"name": "Burkeville, Va.",
+"p": [
+-78.203478,
+37.187914
+]
+},
+"NW_RICE_VA": {
+"name": "Rice, Va.",
+"p": [
+-78.293967,
+37.26894
+]
+},
+"NW_FARMVILLE_VA": {
+"name": "Farmville, Va.",
+"p": [
+-78.392444,
+37.304196
+]
+},
+"NW_PROSPECT_VA": {
+"name": "Prospect, Va.",
+"p": [
+-78.554818,
+37.301148
+]
+},
+"NW_PAMPLIN_VA": {
+"name": "Pamplin, Va.",
+"p": [
+-78.680457,
+37.262292
+]
+},
+"NW_EVERGREEN_VA": {
+"name": "Evergreen, Va.",
+"p": [
+-78.769853,
+37.310704
+]
+},
+"NW_APPOMATTOX_VA": {
+"name": "Appomattox, Va.",
+"p": [
+-78.826834,
+37.353071
+]
+},
+"NW_SPOUT_SPRING_VA": {
+"name": "Spout Spring, Va.",
+"p": [
+-78.906255,
+37.354098
+]
+},
+"NW_CONCORD_VA": {
+"name": "Concord, Va.",
+"p": [
+-78.972248,
+37.347348
+]
+},
+"NW_LYNCHBURG_UNION_STATION_VA": {
+"name": "Lynchburg (Union Station), Va.",
+"p": [
+-79.14139,
+37.4174
+]
+},
+"NW_FOREST_VA": {
+"name": "Forest, Va.",
+"p": [
+-79.290274,
+37.361512
+]
+},
+"NW_GOODE_VA": {
+"name": "Goode, Va.",
+"p": [
+-79.390011,
+37.357682
+]
+},
+"NW_LOWRY_VA": {
+"name": "Lowry, Va.",
+"p": [
+-79.43346,
+37.350239
+]
+},
+"NW_BEDFORD_VA": {
+"name": "Bedford, Va.",
+"p": [
+-79.522115,
+37.335814
+]
+},
+"NW_THAXTON_VA": {
+"name": "Thaxton, Va.",
+"p": [
+-79.613021,
+37.354109
+]
+},
+"NW_MONTVALE_VA": {
+"name": "Montvale, Va.",
+"p": [
+-79.724994,
+37.387906
+]
+},
+"NW_BLUE_RIDGE_VA": {
+"name": "Blue Ridge, Va.",
+"p": [
+-79.801077,
+37.377691
+]
+},
+"NW_BONSACK_VA": {
+"name": "Bonsack, Va.",
+"p": [
+-79.866473,
+37.323869
+]
+},
+"NW_ROANOKE_VA": {
+"name": "Roanoke, Va.",
+"p": [
+-79.941552,
+37.273276
+]
+},
+"NW_SALEM_VA": {
+"name": "Salem, Va.",
+"p": [
+-80.057513,
+37.283565
+]
+},
+"NW_ELLISTON_VA": {
+"name": "Elliston, Va.",
+"p": [
+-80.236856,
+37.211006
+]
+},
+"NW_SHAWSVILLE_VA": {
+"name": "Shawsville, Va.",
+"p": [
+-80.259728,
+37.171072
+]
+},
+"NW_CHRISTIANSBURG_VA": {
+"name": "Christiansburg, Va.",
+"p": [
+-80.40873,
+37.141503
+]
+},
+"NW_VICKER_VA": {
+"name": "Vicker, Va.",
+"p": [
+-80.493339,
+37.162912
+]
+},
+"NW_WALTON_VA": {
+"name": "Walton, Va.",
+"p": [
+-80.52052,
+37.151492
+]
+},
+"NW_RADFORD_VA": {
+"name": "Radford, Va.",
+"p": [
+-80.56386,
+37.140402
+]
+},
+"NW_BELSPRING_VA": {
+"name": "Belspring, Va.",
+"p": [
+-80.604622,
+37.194785
+]
+},
+"NW_EGGLESTON_VA": {
+"name": "Eggleston, Va.",
+"p": [
+-80.615099,
+37.294607
+]
+},
+"NW_PEMBROKE_VA": {
+"name": "Pembroke, Va.",
+"p": [
+-80.654217,
+37.313613
+]
+},
+"NW_RIPPLEMEAD_VA": {
+"name": "Ripplemead, Va.",
+"p": [
+-80.678356,
+37.337307
+]
+},
+"NW_PEARISBURG_VA": {
+"name": "Pearisburg, Va.",
+"p": [
+-80.761107,
+37.338001
+]
+},
+"NW_NARROWS_VA": {
+"name": "Narrows, Va.",
+"p": [
+-80.812603,
+37.335137
+]
+},
+"NW_LURICH_VA": {
+"name": "Lurich, Va.",
+"p": [
+-80.842179,
+37.380983
+]
+},
+"NW_GLEN_LYN_VA": {
+"name": "Glen Lyn, Va.",
+"p": [
+-80.865678,
+37.365424
+]
+},
+"NW_OAKVALE_WV": {
+"name": "Oakvale, W. Va.",
+"p": [
+-80.96352,
+37.334164
+]
+},
+"NW_INGLESIDE_WV": {
+"name": "Ingleside, W. Va.",
+"p": [
+-81.054098,
+37.313743
+]
+},
+"NW_ADA_VA": {
+"name": "Ada, Va.",
+"p": [
+-81.151499,
+37.292656
+]
+},
+"NW_BLUEFIELD_WV": {
+"name": "Bluefield, W. Va.",
+"p": [
+-81.223058,
+37.270124
+]
+},
+"NW_BLUEFIELD_VA_VA": {
+"name": "Bluefield, Va., Va.",
+"p": [
+-81.276189,
+37.255267
+]
+},
+"NW_FALLS_MILL_VA": {
+"name": "Falls Mill, Va.",
+"p": [
+-81.311274,
+37.277993
+]
+},
+"NW_BLUESTONE_WV": {
+"name": "Bluestone, W. Va.",
+"p": [
+-81.322126,
+37.314554
+]
+},
+"NW_COALDALE_WV": {
+"name": "Coaldale, W. Va.",
+"p": [
+-81.344868,
+37.3463
+]
+},
+"NW_MAYBEURY_WV": {
+"name": "Maybeury, W. Va.",
+"p": [
+-81.364671,
+37.363203
+]
+},
+"NW_LICK_BRANCH_WV": {
+"name": "Lick Branch, W. Va.",
+"p": [
+-81.381104,
+37.370401
+]
+},
+"NW_ELKHORN_WV": {
+"name": "Elkhorn, W. Va.",
+"p": [
+-81.409202,
+37.387036
+]
+},
+"NW_POWHATAN_WV": {
+"name": "Powhatan, W. Va.",
+"p": [
+-81.420498,
+37.398529
+]
+},
+"NW_NORTH_FORK_WV": {
+"name": "North Fork, W. Va.",
+"p": [
+-81.430651,
+37.41481
+]
+},
+"NW_KEYSTONE_WV": {
+"name": "Keystone, W. Va.",
+"p": [
+-81.446488,
+37.415597
+]
+},
+"NW_ECKMAN_WV": {
+"name": "Eckman, W. Va.",
+"p": [
+-81.461976,
+37.408206
+]
+},
+"NW_VIVIAN_WV": {
+"name": "Vivian, W. Va.",
+"p": [
+-81.488752,
+37.419096
+]
+},
+"NW_KIMBALL_WV": {
+"name": "Kimball, W. Va.",
+"p": [
+-81.503121,
+37.423875
+]
+},
+"NW_WELCH_WV": {
+"name": "Welch, W. Va.",
+"p": [
+-81.582776,
+37.4326
+]
+},
+"NW_DAVY_WV": {
+"name": "Davy, W. Va.",
+"p": [
+-81.650595,
+37.475032
+]
+},
+"NW_CLAREN_WV": {
+"name": "Claren, W. Va.",
+"p": [
+-81.703124,
+37.471358
+]
+},
+"NW_RODERFIELD_WV": {
+"name": "Roderfield, W. Va.",
+"p": [
+-81.705877,
+37.449813
+]
+},
+"NW_WILMORE_WV": {
+"name": "Wilmore, W. Va.",
+"p": [
+-81.754557,
+37.460285
+]
+},
+"NW_IAEGER_WV": {
+"name": "Iaeger, W. Va.",
+"p": [
+-81.815744,
+37.464289
+]
+},
+"NW_HULL_WV": {
+"name": "Hull, W. Va.",
+"p": [
+-81.847634,
+37.479513
+]
+},
+"NW_PANTHER_WV": {
+"name": "Panther, W. Va.",
+"p": [
+-81.89588,
+37.4832
+]
+},
+"NW_GLEN_ALUM_WV": {
+"name": "Glen Alum, W. Va.",
+"p": [
+-81.993797,
+37.542132
+]
+},
+"NW_LINDSEY_KY": {
+"name": "Lindsey, Ky.",
+"p": [
+-82.023554,
+37.539644
+]
+},
+"NW_DEVON_WV": {
+"name": "Devon, W. Va.",
+"p": [
+-82.062437,
+37.537074
+]
+},
+"NW_VULCAN_WV": {
+"name": "Vulcan, W. Va.",
+"p": [
+-82.124163,
+37.552731
+]
+},
+"NW_DELORME_WV": {
+"name": "Delorme, W. Va.",
+"p": [
+-82.141271,
+37.566092
+]
+},
+"NW_THACKER_WV": {
+"name": "Thacker, W. Va.",
+"p": [
+-82.129668,
+37.59197
+]
+},
+"NW_MATEWAN_WV": {
+"name": "Matewan, W. Va.",
+"p": [
+-82.163288,
+37.622007
+]
+},
+"NW_SPRIGG_WV": {
+"name": "Sprigg, W. Va.",
+"p": [
+-82.197062,
+37.628492
+]
+},
+"NW_WILLIAMSON_KY": {
+"name": "Williamson, Ky.",
+"p": [
+-82.277055,
+37.673538
+]
+},
+"NW_CHATTAROY_WV": {
+"name": "Chattaroy, W. Va.",
+"p": [
+-82.295961,
+37.702533
+]
+},
+"NW_NOLAN_WV": {
+"name": "Nolan, W. Va.",
+"p": [
+-82.3314,
+37.741622
+]
+},
+"NW_NAUGATUCK_WV": {
+"name": "Naugatuck, W. Va.",
+"p": [
+-82.34927,
+37.789645
+]
+},
+"NW_KERMIT_WV": {
+"name": "Kermit, W. Va.",
+"p": [
+-82.408845,
+37.842584
+]
+},
+"NW_STONECOAL_WV": {
+"name": "Stonecoal, W. Va.",
+"p": [
+-82.417819,
+37.882038
+]
+},
+"NW_CRUM_WV": {
+"name": "Crum, W. Va.",
+"p": [
+-82.447943,
+37.907478
+]
+},
+"NW_WEBB_WV": {
+"name": "Webb, W. Va.",
+"p": [
+-82.478675,
+37.962981
+]
+},
+"NW_GLENHAYES_WV": {
+"name": "Glenhayes, W. Va.",
+"p": [
+-82.519356,
+38.010499
+]
+},
+"NW_FORT_GAY_WV": {
+"name": "Fort Gay, W. Va.",
+"p": [
+-82.597293,
+38.11744
+]
+},
+"NW_HEWLET_WV": {
+"name": "Hewlet, W. Va.",
+"p": [
+-82.629812,
+38.169572
+]
+},
+"NW_PRICHARD_WV": {
+"name": "Prichard, W. Va.",
+"p": [
+-82.600432,
+38.244188
+]
+},
+"NW_CYRUS_WV": {
+"name": "Cyrus, W. Va.",
+"p": [
+-82.573259,
+38.305427
+]
+},
+"NW_NEAL_WV": {
+"name": "Neal, W. Va.",
+"p": [
+-82.593372,
+38.35732
+]
+},
+"BO_KENOVA_WV": {
+"name": "Kenova, W. Va.",
+"p": [
+-82.576559,
+38.398938
+]
+},
+"NW_COAL_GROVE_OH": {
+"name": "Coal Grove, Ohio",
+"p": [
+-82.640367,
+38.487406
+]
+},
+"NW_IRONTON_OH": {
+"name": "Ironton, Ohio",
+"p": [
+-82.685895,
+38.533343
+]
+},
+"NW_WHEELERSBURG_OH": {
+"name": "Wheelersburg, Ohio",
+"p": [
+-82.861922,
+38.727374
+]
+},
+"NW_SCIOTOVILLE_OH": {
+"name": "Sciotoville, Ohio",
+"p": [
+-82.892817,
+38.757742
+]
+},
+"NW_PORTSMOUTH_OH": {
+"name": "Portsmouth, Ohio",
+"p": [
+-82.990077,
+38.741241
+]
+},
+"NW_MCDERMOTT_OH": {
+"name": "McDermott, Ohio",
+"p": [
+-83.060638,
+38.834695
+]
+},
+"NW_HENLEY_OH": {
+"name": "Henley, Ohio",
+"p": [
+-83.155676,
+38.844117
+]
+},
+"NW_OTWAY_OH": {
+"name": "Otway, Ohio",
+"p": [
+-83.188764,
+38.864951
+]
+},
+"NW_RARDEN_OH": {
+"name": "Rarden, Ohio",
+"p": [
+-83.243599,
+38.921474
+]
+},
+"NW_MINERAL_SPRINGS_OH": {
+"name": "Mineral Springs, Ohio",
+"p": [
+-83.298304,
+38.94093
+]
+},
+"NW_PEEBLES_OH": {
+"name": "Peebles, Ohio",
+"p": [
+-83.415118,
+38.947819
+]
+},
+"NW_LAWSHE_OH": {
+"name": "Lawshe, Ohio",
+"p": [
+-83.476196,
+38.939698
+]
+},
+"NW_SEAMAN_OH": {
+"name": "Seaman, Ohio",
+"p": [
+-83.57926,
+38.944459
+]
+},
+"NW_WINCHESTER_OH": {
+"name": "Winchester, Ohio",
+"p": [
+-83.661473,
+38.939926
+]
+},
+"NW_MACON_OH": {
+"name": "Macon, Ohio",
+"p": [
+-83.736934,
+38.968766
+]
+},
+"NW_SARDINIA_OH": {
+"name": "Sardinia, Ohio",
+"p": [
+-83.812346,
+39.007747
+]
+},
+"NW_MOUNT_OREB_OH": {
+"name": "Mount Oreb, Ohio",
+"p": [
+-83.927589,
+39.03475
+]
+},
+"NW_WILLIAMSBURG_OH": {
+"name": "Williamsburg, Ohio",
+"p": [
+-84.062623,
+39.057535
+]
+},
+"NW_AFTON_OH": {
+"name": "Afton, Ohio",
+"p": [
+-84.112199,
+39.066199
+]
+},
+"NW_BATAVIA_OH": {
+"name": "Batavia, Ohio",
+"p": [
+-84.191465,
+39.088025
+]
+},
+"NW_NEWTOWN_OH": {
+"name": "Newtown, Ohio",
+"p": [
+-84.373341,
+39.136697
+]
+},
+"NW_CLARE_KY": {
+"name": "Clare, Ky.",
+"p": [
+-84.393512,
+39.137609
+]
+},
+"PRR_NORWOOD_CINCINNATI_OH": {
+"name": "Norwood (Cincinnati), Ky.",
+"p": [
+-84.4555,
+39.164
+]
+},
+"NYC_WINTON_PLACE_OHIO": {
+"name": "Winton Place, Ohio",
+"p": [
+-84.51643,
+39.164441
+]
+},
+"NYC_CINCINNATI_UNION_TERMINAL_OHIO": {
+"name": "Cincinnati (Union Terminal), Ohio",
+"p": [
+-84.538514,
+39.109996
+]
+},
+"NW_LUCASVILLE_OH": {
+"name": "Lucasville, Ohio",
+"p": [
+-82.995574,
+38.876771
+]
+},
+"NW_PIKETON_OH": {
+"name": "Piketon, Ohio",
+"p": [
+-83.015611,
+39.061891
+]
+},
+"NW_WAVERLY_OH": {
+"name": "Waverly, Ohio",
+"p": [
+-82.978648,
+39.119782
+]
+},
+"NW_OMEGA_OH": {
+"name": "Omega, Ohio",
+"p": [
+-82.911565,
+39.154452
+]
+},
+"NW_HIGBYS_OH": {
+"name": "Higbys, Ohio",
+"p": [
+-82.862099,
+39.195964
+]
+},
+"NW_CHILLICOTHE_OH": {
+"name": "Chillicothe, Ohio",
+"p": [
+-82.970128,
+39.334521
+]
+},
+"NW_KINGSTON_OH": {
+"name": "Kingston, Ohio",
+"p": [
+-82.918903,
+39.47069
+]
+},
+"NW_CIRCLEVILLE_OH": {
+"name": "Circleville, Ohio",
+"p": [
+-82.944794,
+39.592723
+]
+},
+"NW_ASHVILLE_OH": {
+"name": "Ashville, Ohio",
+"p": [
+-82.954547,
+39.71311
+]
+},
+"NW_DUVALLS_OH": {
+"name": "Duvalls, Ohio",
+"p": [
+-82.959131,
+39.765632
+]
+},
+"NYC_COLUMBUS_UNION_STATION_OHIO": {
+"name": "Columbus (Union Station), Ohio",
+"p": [
+-83.000337,
+39.971035
+]
+},
+"PRR_HAGERSTOWN_MD": {
+"name": "Hagerstown, Md.",
+"p": [
+-77.728334,
+39.642272
+]
+},
+"NW_ST_JAMES_MD": {
+"name": "St. James, Md.",
+"p": [
+-77.757487,
+39.566507
+]
+},
+"NW_GRIMES_MD": {
+"name": "Grimes, Md.",
+"p": [
+-77.769447,
+39.522401
+]
+},
+"NW_ANTIETAM_MD": {
+"name": "Antietam, Md.",
+"p": [
+-77.769109,
+39.451717
+]
+},
+"NW_SHEPHERDSTOWN_WV": {
+"name": "Shepherdstown, W. Va.",
+"p": [
+-77.802381,
+39.429582
+]
+},
+"BO_SHENANDOAH_JUNCTION_WV": {
+"name": "Shenandoah Junction, W. Va.",
+"p": [
+-77.845115,
+39.360384
+]
+},
+"NW_CHARLES_TOWN_WV": {
+"name": "Charles Town, W. Va.",
+"p": [
+-77.872595,
+39.285409
+]
+},
+"NW_RIPPON_WV": {
+"name": "Rippon, W. Va.",
+"p": [
+-77.915212,
+39.219605
+]
+},
+"NW_BERRYVILLE_VA": {
+"name": "Berryville, Va.",
+"p": [
+-77.977458,
+39.146083
+]
+},
+"NW_BOYCE_VA": {
+"name": "Boyce, Va.",
+"p": [
+-78.059753,
+39.090525
+]
+},
+"NW_WHITE_POST_VA": {
+"name": "White Post, Va.",
+"p": [
+-78.095865,
+39.058453
+]
+},
+"NW_ASHBY_VA": {
+"name": "Ashby, Va.",
+"p": [
+-78.135315,
+39.011373
+]
+},
+"NW_RIVERTON_VA": {
+"name": "Riverton, Va.",
+"p": [
+-78.190718,
+38.941772
+]
+},
+"NW_FRONT_ROYAL_VA": {
+"name": "Front Royal, Va.",
+"p": [
+-78.208144,
+38.911727
+]
+},
+"NW_BENTONVILLE_VA": {
+"name": "Bentonville, Va.",
+"p": [
+-78.31686,
+38.830005
+]
+},
+"NW_RILEYVILLE_VA": {
+"name": "Rileyville, Va.",
+"p": [
+-78.387242,
+38.76128
+]
+},
+"NW_VAUGHN_VA": {
+"name": "Vaughn, Va.",
+"p": [
+-78.39763,
+38.718185
+]
+},
+"NW_ELGIN_VA": {
+"name": "Elgin, Va.",
+"p": [
+-78.401788,
+38.685315
+]
+},
+"NW_LURAY_VA": {
+"name": "Luray, Va.",
+"p": [
+-78.460694,
+38.663303
+]
+},
+"NW_STANLEY_VA": {
+"name": "Stanley, Va.",
+"p": [
+-78.501586,
+38.574757
+]
+},
+"NW_INGHAM_VA": {
+"name": "Ingham, Va.",
+"p": [
+-78.579833,
+38.52792
+]
+},
+"NW_SHENANDOAH_VA": {
+"name": "Shenandoah, Va.",
+"p": [
+-78.626403,
+38.485319
+]
+},
+"NW_ELKTON_VA": {
+"name": "Elkton, Va.",
+"p": [
+-78.624449,
+38.408615
+]
+},
+"NW_ISLAND_FORD_VA": {
+"name": "Island Ford, Va.",
+"p": [
+-78.68948,
+38.352487
+]
+},
+"NW_LYNNWOOD_VA": {
+"name": "Lynnwood, Va.",
+"p": [
+-78.773576,
+38.306419
+]
+},
+"NW_PORT_REPUBLIC_VA": {
+"name": "Port Republic, Va.",
+"p": [
+-78.80779,
+38.286827
+]
+},
+"NW_GROTTOES_VA": {
+"name": "Grottoes, Va.",
+"p": [
+-78.821801,
+38.261293
+]
+},
+"NW_HARRISTON_VA": {
+"name": "Harriston, Va.",
+"p": [
+-78.83341,
+38.216114
+]
+},
+"NW_CRIMORA_VA": {
+"name": "Crimora, Va.",
+"p": [
+-78.851073,
+38.150577
+]
+},
+"NW_WAYNESBORO_VA": {
+"name": "Waynesboro, Va.",
+"p": [
+-78.878584,
+38.065899
+]
+},
+"NW_LYNDHURST_VA": {
+"name": "Lyndhurst, Va.",
+"p": [
+-78.951541,
+38.027911
+]
+},
+"NW_STUARTS_DRAFT_VA": {
+"name": "Stuarts Draft, Va.",
+"p": [
+-79.038237,
+38.023857
+]
+},
+"NW_GREENVILLE_VA": {
+"name": "Greenville, Va.",
+"p": [
+-79.138612,
+37.990879
+]
+},
+"NW_LOFTON_VA": {
+"name": "Lofton, Va.",
+"p": [
+-79.166155,
+37.953006
+]
+},
+"NW_VESUVIUS_VA": {
+"name": "Vesuvius, Va.",
+"p": [
+-79.199184,
+37.903968
+]
+},
+"NW_MIDVALE_VA": {
+"name": "Midvale, Va.",
+"p": [
+-79.288417,
+37.833738
+]
+},
+"NW_RIVERSIDE_VA": {
+"name": "Riverside, Va.",
+"p": [
+-79.343111,
+37.788785
+]
+},
+"NW_BUENA_VISTA_VA": {
+"name": "Buena Vista, Va.",
+"p": [
+-79.356881,
+37.73331
+]
+},
+"NW_BUFFALO_FORGE_VA": {
+"name": "Buffalo Forge, Va.",
+"p": [
+-79.420529,
+37.679976
+]
+},
+"NW_GLASGOW_VA": {
+"name": "Glasgow, Va.",
+"p": [
+-79.441739,
+37.643374
+]
+},
+"NW_NATURAL_BRIDGE_VA": {
+"name": "Natural Bridge, Va.",
+"p": [
+-79.496455,
+37.624193
+]
+},
+"NW_BUCHANAN_VA": {
+"name": "Buchanan, Va.",
+"p": [
+-79.681202,
+37.525488
+]
+},
+"NW_LITHIA_VA": {
+"name": "Lithia, Va.",
+"p": [
+-79.750506,
+37.478746
+]
+},
+"NW_NACE_VA": {
+"name": "Nace, Va.",
+"p": [
+-79.827073,
+37.438449
+]
+},
+"NW_TROUTVILLE_VA": {
+"name": "Troutville, Va.",
+"p": [
+-79.876463,
+37.415019
+]
+},
+"NW_CLOVERDALE_VA": {
+"name": "Cloverdale, Va.",
+"p": [
+-79.909028,
+37.362782
+]
+},
+"NW_HOLLINS_VA": {
+"name": "Hollins, Va.",
+"p": [
+-79.923159,
+37.344373
+]
+},
+"NW_LYNCHBURG_KEMPER_STREET_STATION_VA": {
+"name": "Lynchburg (Kemper Street Station), Va.",
+"p": [
+-79.1568,
+37.406
+]
+},
+"NW_NEW_RIVER_VA": {
+"name": "New River, Va.",
+"p": [
+-80.599094,
+37.134593
+]
+},
+"NW_DUBLIN_VA": {
+"name": "Dublin, Va.",
+"p": [
+-80.686588,
+37.103877
+]
+},
+"NW_WURNO_VA": {
+"name": "Wurno, Va.",
+"p": [
+-80.726909,
+37.065302
+]
+},
+"NW_PULASKI_VA": {
+"name": "Pulaski, Va.",
+"p": [
+-80.77837,
+37.046098
+]
+},
+"NW_MAX_MEADOWS_VA": {
+"name": "Max Meadows, Va.",
+"p": [
+-80.949449,
+36.970775
+]
+},
+"NW_KENT_VA": {
+"name": "Kent, Va.",
+"p": [
+-81.025489,
+36.947807
+]
+},
+"NW_WYTHEVILLE_VA": {
+"name": "Wytheville, Va.",
+"p": [
+-81.082039,
+36.941031
+]
+},
+"NW_CROCKETT_VA": {
+"name": "Crockett, Va.",
+"p": [
+-81.192837,
+36.884941
+]
+},
+"NW_RURAL_RETREAT_VA": {
+"name": "Rural Retreat, Va.",
+"p": [
+-81.2785,
+36.893689
+]
+},
+"NW_GROSECLOSE_VA": {
+"name": "Groseclose, Va.",
+"p": [
+-81.348987,
+36.888927
+]
+},
+"NW_ATKINS_VA": {
+"name": "Atkins, Va.",
+"p": [
+-81.427043,
+36.867108
+]
+},
+"NW_MARION_VA": {
+"name": "Marion, Va.",
+"p": [
+-81.513733,
+36.839673
+]
+},
+"NW_SEVEN_MILE_FORD_VA": {
+"name": "Seven-Mile Ford, Va.",
+"p": [
+-81.631988,
+36.810911
+]
+},
+"NW_CHILHOWIE_VA": {
+"name": "Chilhowie, Va.",
+"p": [
+-81.685419,
+36.795169
+]
+},
+"NW_GLADE_SPRING_VA": {
+"name": "Glade Spring, Va.",
+"p": [
+-81.773478,
+36.7903
+]
+},
+"NW_EMORY_VA": {
+"name": "Emory, Va.",
+"p": [
+-81.828555,
+36.775128
+]
+},
+"NW_MEADOW_VIEW_VA": {
+"name": "Meadow View, Va.",
+"p": [
+-81.860443,
+36.762019
+]
+},
+"NW_ABINGDON_VA": {
+"name": "Abingdon, Va.",
+"p": [
+-81.972702,
+36.709011
+]
+},
+"NW_WYNDALE_VA": {
+"name": "Wyndale, Va.",
+"p": [
+-82.072808,
+36.682249
+]
+},
+"NW_WALLACE_VA": {
+"name": "Wallace, Va.",
+"p": [
+-82.122686,
+36.656603
+]
+},
+"NW_BRISTOL_VA": {
+"name": "Bristol, Va.",
+"p": [
+-82.180054,
+36.594887
+]
+},
+"NW_STARKEY_VA": {
+"name": "Starkey, Va.",
+"p": [
+-79.997559,
+37.202986
+]
+},
+"NW_BOONES_MILL_VA": {
+"name": "Boones Mill, Va.",
+"p": [
+-79.952288,
+37.115212
+]
+},
+"NW_WIRTZ_VA": {
+"name": "Wirtz, Va.",
+"p": [
+-79.889867,
+37.075389
+]
+},
+"NW_ROCKY_MOUNT_VA": {
+"name": "Rocky Mount, Va.",
+"p": [
+-79.894434,
+37.000614
+]
+},
+"NW_LANAHAN_VA": {
+"name": "Lanahan, Va.",
+"p": [
+-79.961084,
+36.948403
+]
+},
+"NW_FERRUM_VA": {
+"name": "Ferrum, Va.",
+"p": [
+-80.012181,
+36.919497
+]
+},
+"NW_HENRY_VA": {
+"name": "Henry, Va.",
+"p": [
+-79.991181,
+36.828015
+]
+},
+"NW_PHILPOTT_VA": {
+"name": "Philpott, Va.",
+"p": [
+-80.001856,
+36.788147
+]
+},
+"NW_BASSETT_VA": {
+"name": "Bassett, Va.",
+"p": [
+-79.98816,
+36.757054
+]
+},
+"NW_FIELDALE_VA": {
+"name": "Fieldale, Va.",
+"p": [
+-79.912825,
+36.692252
+]
+},
+"NW_MARTINSVILLE_VA": {
+"name": "Martinsville, Va.",
+"p": [
+-79.871132,
+36.683714
+]
+},
+"NW_RIDGEWAY_VA": {
+"name": "Ridgeway, Va.",
+"p": [
+-79.862557,
+36.584037
+]
+},
+"NW_PRICE_VA": {
+"name": "Price, Va.",
+"p": [
+-79.915,
+36.535844
+]
+},
+"NW_STONEVILLE_NC": {
+"name": "Stoneville, N.C.",
+"p": [
+-79.908168,
+36.468463
+]
+},
+"NW_MAYODAN_NC": {
+"name": "Mayodan, N.C.",
+"p": [
+-79.963966,
+36.413999
+]
+},
+"NW_MADISON_NC": {
+"name": "Madison, N.C.",
+"p": [
+-79.957155,
+36.39061
+]
+},
+"NW_PINE_HALL_NC": {
+"name": "Pine Hall, N.C.",
+"p": [
+-80.047292,
+36.321917
+]
+},
+"NW_WALNUT_COVE_NC": {
+"name": "Walnut Cove, N.C.",
+"p": [
+-80.132133,
+36.289084
+]
+},
+"NW_WALKERTOWN_NC": {
+"name": "Walkertown, N.C.",
+"p": [
+-80.159114,
+36.183651
+]
+},
+"NW_WINSTON_SALEM_NC": {
+"name": "Winston-Salem, N.C.",
+"p": [
+-80.239513,
+36.097975
+]
+},
+"NW_POCAHONTAS_VA": {
+"name": "Pocahontas, Va.",
+"p": [
+-81.34078,
+37.305232
+]
+},
+"NW_BOISSEVAIN_VA": {
+"name": "Boissevain, Va.",
+"p": [
+-81.391126,
+37.278484
+]
+},
+"NW_COOPER_WV": {
+"name": "Cooper, W. Va.",
+"p": [
+-81.321786,
+37.328372
+]
+},
+"NW_BRAMWELL_WV": {
+"name": "Bramwell, W. Va.",
+"p": [
+-81.307059,
+37.329593
+]
+},
+"NW_SIMMONS_WV": {
+"name": "Simmons, W. Va.",
+"p": [
+-81.301963,
+37.333283
+]
+},
+"NW_FLIPPING_WV": {
+"name": "Flipping, W. Va.",
+"p": [
+-81.264911,
+37.345149
+]
+},
+"NW_MONTCALM_WV": {
+"name": "Montcalm, W. Va.",
+"p": [
+-81.25402,
+37.352656
+]
+},
+"NW_ROCK_WV": {
+"name": "Rock, W. Va.",
+"p": [
+-81.223148,
+37.366955
+]
+},
+"NW_MATOAKA_WV": {
+"name": "Matoaka, W. Va.",
+"p": [
+-81.239867,
+37.417645
+]
+},
+"NW_GIATTO_WV": {
+"name": "Giatto, W. Va.",
+"p": [
+-81.253624,
+37.419248
+]
+},
+"NW_WIDEMOUTH_WV": {
+"name": "Widemouth, W. Va.",
+"p": [
+-81.282061,
+37.437289
+]
+},
+"NW_SMOKELESS_WV": {
+"name": "Smokeless, W. Va.",
+"p": [
+-81.253547,
+37.431551
+]
+},
+"NW_HIAWATHA_WV": {
+"name": "Hiawatha, W. Va.",
+"p": [
+-81.244903,
+37.435871
+]
+},
+"NW_SPRINGTON_WV": {
+"name": "Springton, W. Va.",
+"p": [
+-81.24406,
+37.453538
+]
+},
+"NW_WENONAH_WV": {
+"name": "Wenonah, W. Va.",
+"p": [
+-81.25594,
+37.467592
+]
+},
+"NW_DUHRING_WV": {
+"name": "Duhring, W. Va.",
+"p": [
+-81.26651,
+37.347858
+]
+},
+"NW_GOODWILL_WV": {
+"name": "Goodwill, W. Va.",
+"p": [
+-81.293896,
+37.355065
+]
+},
+"NW_LYNCHBURG_12TH_STREET_VA": {
+"name": "Lynchburg (12th Street), Va.",
+"p": [
+-79.1445,
+37.405
+]
+},
+"NW_LONE_JACK_VA": {
+"name": "Lone Jack, Va.",
+"p": [
+-79.117125,
+37.353328
+]
+},
+"NW_RUSTBURG_VA": {
+"name": "Rustburg, Va.",
+"p": [
+-79.104807,
+37.275747
+]
+},
+"NW_WINFALL_VA": {
+"name": "Winfall, Va.",
+"p": [
+-79.095688,
+37.226268
+]
+},
+"NW_GLADYS_VA": {
+"name": "Gladys, Va.",
+"p": [
+-79.074599,
+37.165056
+]
+},
+"NW_NARUNA_VA": {
+"name": "Naruna, Va.",
+"p": [
+-79.003355,
+37.107094
+]
+},
+"NW_BROOKNEAL_VA": {
+"name": "Brookneal, Va.",
+"p": [
+-78.943427,
+37.048838
+]
+},
+"NW_CLARKTON_VA": {
+"name": "Clarkton, Va.",
+"p": [
+-78.906424,
+36.985734
+]
+},
+"NW_NATHALIE_VA": {
+"name": "Nathalie, Va.",
+"p": [
+-78.946955,
+36.934481
+]
+},
+"NW_LENNIG_VA": {
+"name": "Lennig, Va.",
+"p": [
+-78.909625,
+36.900166
+]
+},
+"NW_CRYSTAL_HILL_VA": {
+"name": "Crystal Hill, Va.",
+"p": [
+-78.90962,
+36.859826
+]
+},
+"NW_HALIFAX_VA": {
+"name": "Halifax, Va.",
+"p": [
+-78.928022,
+36.758749
+]
+},
+"NW_SOUTH_BOSTON_VA": {
+"name": "South Boston, Va.",
+"p": [
+-78.903919,
+36.694456
+]
+},
+"NW_CLUSTER_SPRINGS_VA": {
+"name": "Cluster Springs, Va.",
+"p": [
+-78.926513,
+36.614403
+]
+},
+"NW_DENNISTON_VA": {
+"name": "Denniston, Va.",
+"p": [
+-78.937896,
+36.569922
+]
+},
+"NW_WOODSDALE_NC": {
+"name": "Woodsdale, N.C.",
+"p": [
+-78.956871,
+36.488173
+]
+},
+"NW_ROXBORO_NC": {
+"name": "Roxboro, N.C.",
+"p": [
+-78.981033,
+36.391544
+]
+},
+"NW_HELENA_NC": {
+"name": "Helena, N.C.",
+"p": [
+-78.950255,
+36.284908
+]
+},
+"NW_ROUGEMONT_NC": {
+"name": "Rougemont, N.C.",
+"p": [
+-78.922919,
+36.218281
+]
+},
+"NW_BAHAMA_NC": {
+"name": "Bahama, N.C.",
+"p": [
+-78.87903,
+36.165404
+]
+},
+"NW_WILLARDVILLE_NC": {
+"name": "Willardville, N.C.",
+"p": [
+-78.860137,
+36.137818
+]
+},
+"NW_FAIRNTOSH_NC": {
+"name": "Fairntosh, N.C.",
+"p": [
+-78.849596,
+36.109645
+]
+},
+"NW_DURHAM_NC": {
+"name": "Durham, N.C.",
+"p": [
+-78.904994,
+35.996347
+]
+},
+"NW_TIP_TOP_VA": {
+"name": "Tip Top, Va.",
+"p": [
+-81.438223,
+37.20868
+]
+},
+"NW_TAZEWELL_VA": {
+"name": "Tazewell, Va.",
+"p": [
+-81.529482,
+37.131565
+]
+},
+"NW_CLIFFIELD_VA": {
+"name": "Cliffield, Va.",
+"p": [
+-81.659031,
+37.097548
+]
+},
+"NW_POUNDING_MILL_VA": {
+"name": "Pounding Mill, Va.",
+"p": [
+-81.71628,
+37.076735
+]
+},
+"NW_CEDAR_BLUFF_VA": {
+"name": "Cedar Bluff, Va.",
+"p": [
+-81.760027,
+37.085073
+]
+},
+"NW_RICHLANDS_VA": {
+"name": "Richlands, Va.",
+"p": [
+-81.797911,
+37.092795
+]
+},
+"NW_RAVEN_VA": {
+"name": "Raven, Va.",
+"p": [
+-81.855934,
+37.085015
+]
+},
+"NW_DAW_VA": {
+"name": "Daw, Va.",
+"p": [
+-81.858077,
+37.055674
+]
+},
+"NW_SWORDS_CREEK_VA": {
+"name": "Swords Creek, Va.",
+"p": [
+-81.913016,
+37.036933
+]
+},
+"NW_HONAKER_VA": {
+"name": "Honaker, Va.",
+"p": [
+-81.984923,
+37.015595
+]
+},
+"NW_FINNEY_VA": {
+"name": "Finney, Va.",
+"p": [
+-82.056202,
+36.992202
+]
+},
+"NW_CLEVELAND_VA": {
+"name": "Cleveland, Va.",
+"p": [
+-82.153151,
+36.944072
+]
+},
+"NW_CARBO_VA": {
+"name": "Carbo, Va.",
+"p": [
+-82.194761,
+36.924617
+]
+},
+"NW_CARTERTON_VA": {
+"name": "Carterton, Va.",
+"p": [
+-82.221847,
+36.914154
+]
+},
+"NW_CASTLEWOOD_VA": {
+"name": "Castlewood, Va.",
+"p": [
+-82.279649,
+36.893287
+]
+},
+"NW_ST_PAUL_VA": {
+"name": "St. Paul, Va.",
+"p": [
+-82.312436,
+36.903773
+]
+},
+"NW_BANNER_VA": {
+"name": "Banner, Va.",
+"p": [
+-82.430089,
+36.94922
+]
+},
+"NW_COEBURN_VA": {
+"name": "Coeburn, Va.",
+"p": [
+-82.466217,
+36.943107
+]
+},
+"NW_TACOMA_VA": {
+"name": "Tacoma, Va.",
+"p": [
+-82.534084,
+36.937066
+]
+},
+"NW_NORTON_VA": {
+"name": "Norton, Va.",
+"p": [
+-82.628971,
+36.932188
+]
+},
+"NW_DRAPER_VA": {
+"name": "Draper, Va.",
+"p": [
+-80.74443,
+36.995248
+]
+},
+"NW_DELTON_VA": {
+"name": "Delton, Va.",
+"p": [
+-80.736622,
+36.964994
+]
+},
+"NW_HIWASSEE_VA": {
+"name": "Hiwassee, Va.",
+"p": [
+-80.716927,
+36.959659
+]
+},
+"NW_ALLISONIA_VA": {
+"name": "Allisonia, Va.",
+"p": [
+-80.738885,
+36.936918
+]
+},
+"NW_REED_VA": {
+"name": "Reed, Va.",
+"p": [
+-80.755579,
+36.931894
+]
+},
+"NW_BARREN_SPRINGS_VA": {
+"name": "Barren Springs, Va.",
+"p": [
+-80.809004,
+36.924355
+]
+},
+"NW_FOSTER_FALLS_VA": {
+"name": "Foster Falls, Va.",
+"p": [
+-80.857463,
+36.88298
+]
+},
+"NW_AUSTINVILLE_VA": {
+"name": "Austinville, Va.",
+"p": [
+-80.921424,
+36.850623
+]
+},
+"NW_IVANHOE_VA": {
+"name": "Ivanhoe, Va.",
+"p": [
+-80.953594,
+36.838736
+]
+},
+"NW_FRIES_JUNCTION_VA": {
+"name": "Fries Junction, Va.",
+"p": [
+-80.956024,
+36.761549
+]
+},
+"NW_FRIES_VA": {
+"name": "Fries, Va.",
+"p": [
+-80.985164,
+36.715807
+]
+},
+"NW_CHESTNUT_YARD_VA": {
+"name": "Chestnut Yard, Va.",
+"p": [
+-80.917076,
+36.722819
+]
+},
+"NW_CLIFFVIEW_VA": {
+"name": "Cliffview, Va.",
+"p": [
+-80.917906,
+36.680626
+]
+},
+"NW_GALAX_VA": {
+"name": "Galax, Va.",
+"p": [
+-80.921628,
+36.661947
+]
+},
+"NW_TOMS_CREEK_VA": {
+"name": "Toms Creek, Va.",
+"p": [
+-82.448337,
+36.967036
+]
+},
+"NW_HOPEWELL_VA": {
+"name": "Hopewell, Va.",
+"p": [
+-77.288776,
+37.30054
+]
+},
+"NW_MERRIMAC_MINES_VA": {
+"name": "Merrimac Mines, Va.",
+"p": [
+-80.432799,
+37.183539
+]
+},
+"NW_BLACKSBURG_VA": {
+"name": "Blacksburg, Va.",
+"p": [
+-80.411881,
+37.22717
+]
+},
+"NW_PLASTERCO_VA": {
+"name": "Plasterco, Va.",
+"p": [
+-81.788984,
+36.862946
+]
+},
+"NW_SALTVILLE_VA": {
+"name": "Saltville, Va.",
+"p": [
+-81.764898,
+36.879874
+]
+},
+"NW_WATAUGA_VA": {
+"name": "Watauga, Va.",
+"p": [
+-81.9273,
+36.678765
+]
+},
+"NW_ALVARADO_VA": {
+"name": "Alvarado, Va.",
+"p": [
+-81.882965,
+36.646701
+]
+},
+"NW_DELMAR_VA": {
+"name": "Delmar, Va.",
+"p": [
+-81.852912,
+36.642536
+]
+},
+"NW_DROWNING_FORD_VA": {
+"name": "Drowning Ford, Va.",
+"p": [
+-81.840763,
+36.651444
+]
+},
+"NW_VAILS_MILL_VA": {
+"name": "Vails Mill, Va.",
+"p": [
+-81.809747,
+36.641981
+]
+},
+"NW_DAMASCUS_VA": {
+"name": "Damascus, Va.",
+"p": [
+-81.786853,
+36.632727
+]
+},
+"NW_LAURELDALE_VA": {
+"name": "Laureldale, Va.",
+"p": [
+-81.761278,
+36.624228
+]
+},
+"NW_TAYLORS_VALLEY_VA": {
+"name": "Taylor's Valley, Va.",
+"p": [
+-81.715617,
+36.62393
+]
+},
+"NW_CREEK_JUNCTION_VA": {
+"name": "Creek Junction, Va.",
+"p": [
+-81.676238,
+36.647641
+]
+},
+"NW_GREEN_COVE_VA": {
+"name": "Green Cove, Va.",
+"p": [
+-81.645004,
+36.619342
+]
+},
+"NW_WHITETOP_VA": {
+"name": "Whitetop, Va.",
+"p": [
+-81.623559,
+36.597911
+]
+},
+"NW_NELLA_NC": {
+"name": "Nella, N.C.",
+"p": [
+-81.551344,
+36.570424
+]
+},
+"NW_TUCKERDALE_NC": {
+"name": "Tuckerdale, N.C.",
+"p": [
+-81.531754,
+36.52684
+]
+},
+"NW_LANSING_NC": {
+"name": "Lansing, N.C.",
+"p": [
+-81.509796,
+36.497473
+]
+},
+"NW_BINA_NC": {
+"name": "Bina, N.C.",
+"p": [
+-81.500055,
+36.483583
+]
+},
+"NW_WARRENSVILLE_NC": {
+"name": "Warrensville, N.C.",
+"p": [
+-81.514734,
+36.458364
+]
+},
+"NW_SMETHPORT_NC": {
+"name": "Smethport, N.C.",
+"p": [
+-81.503428,
+36.429651
+]
+},
+"NW_WEST_JEFFERSON_NC": {
+"name": "West Jefferson, N.C.",
+"p": [
+-81.492779,
+36.400408
+]
+},
+"NW_CRYSTAL_WV": {
+"name": "Crystal, W. Va.",
+"p": [
+-81.272142,
+37.37592
+]
+},
+"NW_MCCOMAS_WV": {
+"name": "McComas, W. Va.",
+"p": [
+-81.291309,
+37.391849
+]
+},
+"NW_RITTER_WV": {
+"name": "Ritter, W. Va.",
+"p": [
+-81.78321,
+37.415789
+]
+},
+"NW_BRADSHAW_WV": {
+"name": "Bradshaw, W. Va.",
+"p": [
+-81.800897,
+37.354185
+]
+},
+"NW_ATWELL_WV": {
+"name": "Atwell, W. Va.",
+"p": [
+-81.754784,
+37.344662
+]
+},
+"NW_ENGLISH_WV": {
+"name": "English, W. Va.",
+"p": [
+-81.717078,
+37.336072
+]
+},
+"NW_EXCELSIOR_WV": {
+"name": "Excelsior, W. Va.",
+"p": [
+-81.693704,
+37.309109
+]
+},
+"NW_WAR_WV": {
+"name": "War, W. Va.",
+"p": [
+-81.685241,
+37.301655
+]
+},
+"NW_RIFT_WV": {
+"name": "Rift, W. Va.",
+"p": [
+-81.666751,
+37.282773
+]
+},
+"NW_BERWIND_WV": {
+"name": "Berwind, W. Va.",
+"p": [
+-81.664588,
+37.266484
+]
+},
+"NW_AMONATE_VA": {
+"name": "Amonate, Va.",
+"p": [
+-81.632114,
+37.194843
+]
+},
+"NW_FIELD_VA": {
+"name": "Field, Va.",
+"p": [
+-81.6454,
+37.184536
+]
+},
+"NW_BANDY_VA": {
+"name": "Bandy, Va.",
+"p": [
+-81.701493,
+37.145684
+]
+},
+"NW_NEWHALL_WV": {
+"name": "Newhall, W. Va.",
+"p": [
+-81.619671,
+37.263793
+]
+},
+"NW_WOODMAN_KY_KY": {
+"name": "Woodman, Ky., Ky.",
+"p": [
+-82.050273,
+37.517461
+]
+},
+"NW_BILL_KY": {
+"name": "Bill, Ky.",
+"p": [
+-82.056201,
+37.492389
+]
+},
+"NW_ARGO_KY_KY": {
+"name": "Argo, Ky., Ky.",
+"p": [
+-82.058718,
+37.4712
+]
+},
+"NW_KELSA_VA": {
+"name": "Kelsa, Va.",
+"p": [
+-82.056847,
+37.447926
+]
+},
+"NW_LUKE_VA": {
+"name": "Luke, Va.",
+"p": [
+-82.029894,
+37.43279
+]
+},
+"NW_HURLEY_VA": {
+"name": "Hurley, Va.",
+"p": [
+-82.022581,
+37.418237
+]
+},
+"NW_RAITT_VA": {
+"name": "Raitt, Va.",
+"p": [
+-82.055712,
+37.354914
+]
+},
+"NW_HOME_CREEK_VA": {
+"name": "Home Creek, Va.",
+"p": [
+-82.076468,
+37.353328
+]
+},
+"NW_THOMAS_VA": {
+"name": "Thomas, Va.",
+"p": [
+-82.176324,
+37.344597
+]
+},
+"NW_HARMAN_VA": {
+"name": "Harman, Va.",
+"p": [
+-82.166157,
+37.312272
+]
+},
+"NW_GRUNDY_VA": {
+"name": "Grundy, Va.",
+"p": [
+-82.102689,
+37.278105
+]
+},
+"NW_ALGOMA_WV": {
+"name": "Algoma, W. Va.",
+"p": [
+-81.417423,
+37.420596
+]
+},
+"NW_GILLIAM_WV": {
+"name": "Gilliam, W. Va.",
+"p": [
+-81.413147,
+37.4243
+]
+},
+"NW_JONES_WV": {
+"name": "Jones, W. Va.",
+"p": [
+-81.407642,
+37.419931
+]
+},
+"NW_ROLFE_WV": {
+"name": "Rolfe, W. Va.",
+"p": [
+-81.394877,
+37.415779
+]
+},
+"NW_BEAR_WALLOW_WV": {
+"name": "Bear Wallow, W. Va.",
+"p": [
+-81.390278,
+37.414398
+]
+},
+"NW_ARLINGTON_WV": {
+"name": "Arlington, W. Va.",
+"p": [
+-81.381259,
+37.4035
+]
+},
+"NW_MCDOWELL_WV": {
+"name": "McDowell, W. Va.",
+"p": [
+-81.369649,
+37.40417
+]
+},
+"NW_ASHLAND_WV": {
+"name": "Ashland, W. Va.",
+"p": [
+-81.347671,
+37.420397
+]
+},
+"NW_CRUMPLER_WV": {
+"name": "Crumpler, W. Va.",
+"p": [
+-81.340814,
+37.426988
+]
+},
+"NW_HAVACO_WV": {
+"name": "Havaco, W. Va.",
+"p": [
+-81.577897,
+37.403912
+]
+},
+"NW_WILCOE_WV": {
+"name": "Wilcoe, W. Va.",
+"p": [
+-81.564358,
+37.377016
+]
+},
+"NW_GARY_WV": {
+"name": "Gary, W. Va.",
+"p": [
+-81.549474,
+37.365614
+]
+},
+"NW_THORPE_WV": {
+"name": "Thorpe, W. Va.",
+"p": [
+-81.509378,
+37.366305
+]
+},
+"NW_BLACK_WOLF_WV": {
+"name": "Black Wolf, W. Va.",
+"p": [
+-81.485581,
+37.336712
+]
+},
+"NW_PAGETON_WV": {
+"name": "Pageton, W. Va.",
+"p": [
+-81.465565,
+37.348723
+]
+},
+"NW_ANAWALT_WV": {
+"name": "Anawalt, W. Va.",
+"p": [
+-81.436563,
+37.330676
+]
+},
+"NW_OTOOLE_WV": {
+"name": "O'Toole, W. Va.",
+"p": [
+-81.432739,
+37.311904
+]
+},
+"NW_JENKINJONES_WV": {
+"name": "Jenkinjones, W. Va.",
+"p": [
+-81.423757,
+37.281186
+]
+},
+"NW_REAM_WV": {
+"name": "Ream, W. Va.",
+"p": [
+-81.544917,
+37.350724
+]
+},
+"NW_ELBERT_WV": {
+"name": "Elbert, W. Va.",
+"p": [
+-81.540333,
+37.341603
+]
+},
+"NW_FILBERT_WV": {
+"name": "Filbert, W. Va.",
+"p": [
+-81.545869,
+37.3149
+]
+}
+}
+}

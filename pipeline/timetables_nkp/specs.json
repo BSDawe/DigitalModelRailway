@@ -1,0 +1,1300 @@
+{
+"lines": [
+{
+"key": "nkp_001",
+"road": "nkp",
+"ends": [
+"Chicago (La Salle Street Station)",
+"Buffalo"
+],
+"src": [
+"001"
+],
+"n": 4
+},
+{
+"key": "nkp_002",
+"road": "nkp",
+"ends": [
+"St. Louis (Union Station)",
+"Cleveland (Union Terminal)"
+],
+"src": [
+"002"
+],
+"n": 2
+},
+{
+"key": "nkp_003",
+"road": "nkp",
+"ends": [
+"Lima",
+"Peoria (Union Station)"
+],
+"src": [
+"003"
+],
+"n": 2
+},
+{
+"key": "nkp_004",
+"road": "nkp",
+"ends": [
+"East St. Louis (Nickel Plate Terminal)",
+"Charleston"
+],
+"src": [
+"002"
+],
+"n": 2
+}
+],
+"stations": {
+"NYC_CHICAGO_LA_SALLE_STREET_ILL": {
+"name": "Chicago (La Salle Street Station), Ill.",
+"p": [
+-87.632009,
+41.876315
+]
+},
+"NYC_ENGLEWOOD_ILL": {
+"name": "Englewood, Ill.",
+"p": [
+-87.627013,
+41.779579
+]
+},
+"NKP_STONY_ISLAND_IL": {
+"name": "Stony Island, Ill.",
+"p": [
+-87.586623,
+41.723619
+]
+},
+"NKP_HAMMOND_IN": {
+"name": "Hammond, Ind.",
+"p": [
+-87.517388,
+41.617345
+]
+},
+"NKP_SOUTH_GARY_IN": {
+"name": "South Gary, Ind.",
+"p": [
+-87.337886,
+41.545098
+]
+},
+"NKP_HOBART_IN": {
+"name": "Hobart, Ind.",
+"p": [
+-87.248403,
+41.530072
+]
+},
+"NKP_VALPARAISO_IN": {
+"name": "Valparaiso, Ind.",
+"p": [
+-87.059393,
+41.460547
+]
+},
+"NKP_SOUTH_WANATAH_IN": {
+"name": "South Wanatah, Ind.",
+"p": [
+-86.90092,
+41.406727
+]
+},
+"NKP_THOMASTON_IN": {
+"name": "Thomaston, Ind.",
+"p": [
+-86.811773,
+41.378412
+]
+},
+"NKP_KNOX_IN": {
+"name": "Knox, Ind.",
+"p": [
+-86.624774,
+41.296541
+]
+},
+"NKP_BURR_OAK_IN": {
+"name": "Burr Oak, Ind.",
+"p": [
+-86.417372,
+41.255851
+]
+},
+"NKP_HIBBARD_IN": {
+"name": "Hibbard, Ind.",
+"p": [
+-86.38645,
+41.251772
+]
+},
+"NKP_ARGOS_IN": {
+"name": "Argos, Ind.",
+"p": [
+-86.248936,
+41.233514
+]
+},
+"NKP_TIPPECANOE_IN": {
+"name": "Tippecanoe, Ind.",
+"p": [
+-86.11644,
+41.206256
+]
+},
+"NKP_MENTONE_IN": {
+"name": "Mentone, Ind.",
+"p": [
+-86.038466,
+41.172985
+]
+},
+"NKP_BURKET_IN": {
+"name": "Burket, Ind.",
+"p": [
+-85.970041,
+41.155441
+]
+},
+"NKP_CLAYPOOL_IN": {
+"name": "Claypool, Ind.",
+"p": [
+-85.882944,
+41.128401
+]
+},
+"NKP_PACKERTOWN_IN": {
+"name": "Packertown, Ind.",
+"p": [
+-85.79791,
+41.115359
+]
+},
+"NKP_SIDNEY_IN": {
+"name": "Sidney, Ind.",
+"p": [
+-85.742055,
+41.104479
+]
+},
+"NKP_SOUTH_WHITLEY_IN": {
+"name": "South Whitley, Ind.",
+"p": [
+-85.627131,
+41.088337
+]
+},
+"NKP_PEABODY_IN": {
+"name": "Peabody, Ind.",
+"p": [
+-85.489028,
+41.085646
+]
+},
+"NKP_RABER_IN": {
+"name": "Raber, Ind.",
+"p": [
+-85.433502,
+41.085575
+]
+},
+"NKP_FORT_WAYNE_IN": {
+"name": "Fort Wayne, Ind.",
+"p": [
+-85.138076,
+41.082176
+]
+},
+"NKP_NEW_HAVEN_IN": {
+"name": "New Haven, Ind.",
+"p": [
+-85.016074,
+41.071644
+]
+},
+"NKP_EDGERTON_IN": {
+"name": "Edgerton, Ind.",
+"p": [
+-84.807677,
+41.077523
+]
+},
+"NKP_PAYNE_OH": {
+"name": "Payne, Ohio",
+"p": [
+-84.725072,
+41.080698
+]
+},
+"NKP_LATTY_OH": {
+"name": "Latty, Ohio",
+"p": [
+-84.581307,
+41.086163
+]
+},
+"NKP_MELROSE_OH": {
+"name": "Melrose, Ohio",
+"p": [
+-84.42126,
+41.092037
+]
+},
+"NKP_OAKWOOD_OH": {
+"name": "Oakwood, Ohio",
+"p": [
+-84.378333,
+41.093586
+]
+},
+"NKP_CONTINENTAL_OH": {
+"name": "Continental, Ohio",
+"p": [
+-84.266913,
+41.097623
+]
+},
+"NKP_MILLERS_CITY_OH": {
+"name": "Millers City, Ohio",
+"p": [
+-84.131777,
+41.101557
+]
+},
+"NKP_LEIPSIC_OH": {
+"name": "Leipsic, Ohio",
+"p": [
+-83.996719,
+41.10451
+]
+},
+"NKP_LEIPSIC_JUNCTION_OH": {
+"name": "Leipsic Junction, Ohio",
+"p": [
+-83.979769,
+41.104863
+]
+},
+"NKP_MCCOMB_OH": {
+"name": "McComb, Ohio",
+"p": [
+-83.790838,
+41.108444
+]
+},
+"NKP_MORTIMER_OH": {
+"name": "Mortimer, Ohio",
+"p": [
+-83.645666,
+41.110628
+]
+},
+"NKP_ARCADIA_OH": {
+"name": "Arcadia, Ohio",
+"p": [
+-83.513936,
+41.112638
+]
+},
+"NKP_FOSTORIA_OH": {
+"name": "Fostoria, Ohio",
+"p": [
+-83.419277,
+41.15308
+]
+},
+"NKP_MAPLE_GROVE_OH": {
+"name": "Maple Grove, Ohio",
+"p": [
+-83.227909,
+41.216693
+]
+},
+"NKP_OLD_FORT_OH": {
+"name": "Old Fort, Ohio",
+"p": [
+-83.150568,
+41.240039
+]
+},
+"NKP_GREEN_SPRINGS_OH": {
+"name": "Green Springs, Ohio",
+"p": [
+-83.05834,
+41.249727
+]
+},
+"NKP_BELLEVUE_OH": {
+"name": "Bellevue, Ohio",
+"p": [
+-82.835022,
+41.272837
+]
+},
+"NKP_KIMBALL_OH": {
+"name": "Kimball, Ohio",
+"p": [
+-82.703401,
+41.310587
+]
+},
+"NKP_AVERY_OH": {
+"name": "Avery, Ohio",
+"p": [
+-82.625216,
+41.327006
+]
+},
+"NKP_SHINROCK_OH": {
+"name": "Shinrock, Ohio",
+"p": [
+-82.5261,
+41.345258
+]
+},
+"NKP_BERLIN_HEIGHTS_OH": {
+"name": "Berlin Heights, Ohio",
+"p": [
+-82.498485,
+41.352048
+]
+},
+"NKP_VERMILION_OH": {
+"name": "Vermilion, Ohio",
+"p": [
+-82.369075,
+41.41427
+]
+},
+"NKP_LORAIN_OH": {
+"name": "Lorain, Ohio",
+"p": [
+-82.175173,
+41.459209
+]
+},
+"NKP_AVON_LAKE_OH": {
+"name": "Avon Lake, Ohio",
+"p": [
+-82.023006,
+41.478416
+]
+},
+"NKP_BAY_VILLAGE_OH": {
+"name": "Bay Village, Ohio",
+"p": [
+-81.923431,
+41.477512
+]
+},
+"NKP_ROCKY_RIVER_OH": {
+"name": "Rocky River, Ohio",
+"p": [
+-81.835827,
+41.483626
+]
+},
+"NYC_CLEVELAND_UNION_TERMINAL_OHIO": {
+"name": "Cleveland (Union Terminal), Ohio",
+"p": [
+-81.694585,
+41.497408
+]
+},
+"NKP_EAST_CLEVELAND_SUPERIOR_AVENUE_OH": {
+"name": "East Cleveland (Superior Avenue), Ohio",
+"p": [
+-81.594045,
+41.521505
+]
+},
+"NKP_EUCLID_OH": {
+"name": "Euclid, Ohio",
+"p": [
+-81.53848,
+41.571344
+]
+},
+"NKP_WICKLIFFE_OH": {
+"name": "Wickliffe, Ohio",
+"p": [
+-81.485553,
+41.604993
+]
+},
+"NKP_WILLOUGHBY_OH": {
+"name": "Willoughby, Ohio",
+"p": [
+-81.410858,
+41.644289
+]
+},
+"NKP_MENTOR_OH": {
+"name": "Mentor, Ohio",
+"p": [
+-81.342317,
+41.675585
+]
+},
+"NKP_PAINESVILLE_OH": {
+"name": "Painesville, Ohio",
+"p": [
+-81.23939,
+41.714801
+]
+},
+"NKP_MADISON_OH": {
+"name": "Madison, Ohio",
+"p": [
+-81.053169,
+41.773685
+]
+},
+"NKP_GENEVA_OH": {
+"name": "Geneva, Ohio",
+"p": [
+-80.954311,
+41.797316
+]
+},
+"NKP_SAYBROOK_OH": {
+"name": "Saybrook, Ohio",
+"p": [
+-80.878468,
+41.820127
+]
+},
+"NKP_ASHTABULA_OH": {
+"name": "Ashtabula, Ohio",
+"p": [
+-80.791934,
+41.861585
+]
+},
+"NKP_KINGSVILLE_OH": {
+"name": "Kingsville, Ohio",
+"p": [
+-80.692761,
+41.893026
+]
+},
+"NKP_CONNEAUT_OH": {
+"name": "Conneaut, Ohio",
+"p": [
+-80.568079,
+41.944872
+]
+},
+"NKP_THORNTON_JUNCTION_PA": {
+"name": "Thornton Junction, Pa.",
+"p": [
+-80.383548,
+41.989271
+]
+},
+"NKP_GIRARD_PA": {
+"name": "Girard, Pa.",
+"p": [
+-80.337949,
+42.00957
+]
+},
+"NKP_WALLACE_JUNCTION_PA": {
+"name": "Wallace Junction, Pa.",
+"p": [
+-80.324547,
+42.012166
+]
+},
+"NKP_FAIRVIEW_PA": {
+"name": "Fairview, Pa.",
+"p": [
+-80.270238,
+42.036818
+]
+},
+"NKP_ERIE_PA": {
+"name": "Erie, Pa.",
+"p": [
+-80.080619,
+42.116514
+]
+},
+"NKP_NORTH_EAST_PA": {
+"name": "North East, Pa.",
+"p": [
+-79.842347,
+42.207831
+]
+},
+"NKP_RIPLEY_NY": {
+"name": "Ripley, N.Y.",
+"p": [
+-79.71377,
+42.263002
+]
+},
+"NKP_WESTFIELD_NY": {
+"name": "Westfield, N.Y.",
+"p": [
+-79.582564,
+42.326503
+]
+},
+"NKP_PORTLAND_N_Y_NY": {
+"name": "Portland, N.Y., N.Y.",
+"p": [
+-79.4719,
+42.384779
+]
+},
+"NKP_BROCTON_N_Y_NY": {
+"name": "Brocton, N.Y., N.Y.",
+"p": [
+-79.454481,
+42.393704
+]
+},
+"NKP_DUNKIRK_NY": {
+"name": "Dunkirk, N.Y.",
+"p": [
+-79.33453,
+42.473779
+]
+},
+"NKP_SILVER_CREEK_NY": {
+"name": "Silver Creek, N.Y.",
+"p": [
+-79.177207,
+42.544936
+]
+},
+"NKP_ANGOLA_NY": {
+"name": "Angola, N.Y.",
+"p": [
+-79.027222,
+42.631989
+]
+},
+"PORT_BUFFALO_LACKAWANNA_DEPOT": {
+"name": "Buffalo, N.Y.",
+"p": [
+-78.87727,
+42.874319
+]
+},
+"NKP_EAST_ST_LOUIS_NICKEL_PLATE_TERMINAL_IL": {
+"name": "East St. Louis (Nickel Plate Terminal), Ill.",
+"p": [
+-90.166387,
+38.638251
+]
+},
+"NKP_MADISON_IL": {
+"name": "Madison, Ill.",
+"p": [
+-90.139846,
+38.680926
+]
+},
+"NKP_GLEN_CARBON_IL": {
+"name": "Glen Carbon, Ill.",
+"p": [
+-89.983579,
+38.750059
+]
+},
+"NKP_EDWARDSVILLE_IL": {
+"name": "Edwardsville, Ill.",
+"p": [
+-89.949298,
+38.808416
+]
+},
+"NKP_ALHAMBRA_IL": {
+"name": "Alhambra, Ill.",
+"p": [
+-89.731393,
+38.8909
+]
+},
+"NKP_NEW_DOUGLAS_IL": {
+"name": "New Douglas, Ill.",
+"p": [
+-89.665939,
+38.963428
+]
+},
+"NKP_SORENTO_IL": {
+"name": "Sorento, Ill.",
+"p": [
+-89.572291,
+39.001703
+]
+},
+"NKP_PANAMA_IL": {
+"name": "Panama, Ill.",
+"p": [
+-89.522093,
+39.023325
+]
+},
+"NKP_DONNELLSON_IL": {
+"name": "Donnellson, Ill.",
+"p": [
+-89.471604,
+39.034201
+]
+},
+"NKP_COFFEEN_IL": {
+"name": "Coffeen, Ill.",
+"p": [
+-89.388664,
+39.090247
+]
+},
+"NKP_FILLMORE_IL": {
+"name": "Fillmore, Ill.",
+"p": [
+-89.276176,
+39.113413
+]
+},
+"NKP_BINGHAM_IL": {
+"name": "Bingham, Ill.",
+"p": [
+-89.210099,
+39.112254
+]
+},
+"NKP_BAYLE_IL": {
+"name": "Bayle, Ill.",
+"p": [
+-89.166325,
+39.115577
+]
+},
+"NKP_RAMSEY_IL": {
+"name": "Ramsey, Ill.",
+"p": [
+-89.108255,
+39.140211
+]
+},
+"NKP_HERRICK_IL": {
+"name": "Herrick, Ill.",
+"p": [
+-88.983818,
+39.2179
+]
+},
+"NKP_COWDEN_IL": {
+"name": "Cowden, Ill.",
+"p": [
+-88.86278,
+39.249343
+]
+},
+"NKP_MODE_IL": {
+"name": "Mode, Ill.",
+"p": [
+-88.735066,
+39.266646
+]
+},
+"NKP_STEWARDSON_IL": {
+"name": "Stewardson, Ill.",
+"p": [
+-88.628654,
+39.266291
+]
+},
+"NKP_NEOGA_IL": {
+"name": "Neoga, Ill.",
+"p": [
+-88.448526,
+39.318036
+]
+},
+"NKP_TRILLA_IL": {
+"name": "Trilla, Ill.",
+"p": [
+-88.351235,
+39.37502
+]
+},
+"NKP_LERNA_IL": {
+"name": "Lerna, Ill.",
+"p": [
+-88.287822,
+39.419154
+]
+},
+"NKP_CHARLESTON_IL": {
+"name": "Charleston, Ill.",
+"p": [
+-88.177712,
+39.498584
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis (Union Station), Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"NKP_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.182236,
+38.630215
+]
+},
+"NKP_FAIR_GRANGE_IL": {
+"name": "Fair Grange, Ill.",
+"p": [
+-88.172893,
+39.578155
+]
+},
+"NKP_BUSHTON_IL": {
+"name": "Bushton, Ill.",
+"p": [
+-88.139202,
+39.592838
+]
+},
+"NKP_RARDIN_IL": {
+"name": "Rardin, Ill.",
+"p": [
+-88.101175,
+39.606207
+]
+},
+"NKP_OAKLAND_IL": {
+"name": "Oakland, Ill.",
+"p": [
+-88.020969,
+39.654559
+]
+},
+"NKP_BROCTON_IL": {
+"name": "Brocton, Ill.",
+"p": [
+-87.931153,
+39.715578
+]
+},
+"NKP_METCALF_IL": {
+"name": "Metcalf, Ill.",
+"p": [
+-87.806128,
+39.800243
+]
+},
+"NKP_RIDGE_FARM_IL": {
+"name": "Ridge Farm, Ill.",
+"p": [
+-87.653645,
+39.900313
+]
+},
+"NKP_HUMRICK_IL": {
+"name": "Humrick, Ill.",
+"p": [
+-87.546157,
+39.917532
+]
+},
+"NKP_CAYUGA_IN": {
+"name": "Cayuga, Ind.",
+"p": [
+-87.460437,
+39.948718
+]
+},
+"NKP_CATES_IN": {
+"name": "Cates, Ind.",
+"p": [
+-87.336067,
+39.99538
+]
+},
+"NKP_VEEDERSBURG_IN": {
+"name": "Veedersburg, Ind.",
+"p": [
+-87.260016,
+40.112262
+]
+},
+"NKP_MELLOTT_IN": {
+"name": "Mellott, Ind.",
+"p": [
+-87.148284,
+40.165494
+]
+},
+"NKP_WINGATE_IN": {
+"name": "Wingate, Ind.",
+"p": [
+-87.074048,
+40.171055
+]
+},
+"NKP_NEW_RICHMOND_IN": {
+"name": "New Richmond, Ind.",
+"p": [
+-86.978853,
+40.193291
+]
+},
+"NKP_LINDEN_IN": {
+"name": "Linden, Ind.",
+"p": [
+-86.905148,
+40.19335
+]
+},
+"NKP_KIRKPATRICK_IN": {
+"name": "Kirkpatrick, Ind.",
+"p": [
+-86.817912,
+40.206247
+]
+},
+"NKP_CLARKS_HILL_IN": {
+"name": "Clark's Hill, Ind.",
+"p": [
+-86.726913,
+40.248911
+]
+},
+"NKP_FRANKFORT_IN": {
+"name": "Frankfort, Ind.",
+"p": [
+-86.512705,
+40.282577
+]
+},
+"NKP_BOYLESTON_IN": {
+"name": "Boyleston, Ind.",
+"p": [
+-86.388811,
+40.286653
+]
+},
+"NKP_HILLISBURG_IN": {
+"name": "Hillisburg, Ind.",
+"p": [
+-86.333113,
+40.286958
+]
+},
+"NKP_SCIRCLEVILLE_IN": {
+"name": "Scircleville, Ind.",
+"p": [
+-86.291893,
+40.28742
+]
+},
+"NKP_KEMPTON_IN": {
+"name": "Kempton, Ind.",
+"p": [
+-86.21995,
+40.288331
+]
+},
+"NKP_GOLDSMITH_IN": {
+"name": "Goldsmith, Ind.",
+"p": [
+-86.140224,
+40.289282
+]
+},
+"NKP_TIPTON_IN": {
+"name": "Tipton, Ind.",
+"p": [
+-86.037387,
+40.282913
+]
+},
+"NKP_HOBBS_IN": {
+"name": "Hobbs, Ind.",
+"p": [
+-85.952755,
+40.283444
+]
+},
+"NKP_ELWOOD_IN": {
+"name": "Elwood, Ind.",
+"p": [
+-85.839433,
+40.274169
+]
+},
+"NKP_ALEXANDRIA_IN": {
+"name": "Alexandria, Ind.",
+"p": [
+-85.667724,
+40.257919
+]
+},
+"NKP_MUNCIE_IN": {
+"name": "Muncie, Ind.",
+"p": [
+-85.381714,
+40.192942
+]
+},
+"NKP_DE_SOTO_IN": {
+"name": "De Soto, Ind.",
+"p": [
+-85.292707,
+40.243669
+]
+},
+"NKP_ALBANY_IN": {
+"name": "Albany, Ind.",
+"p": [
+-85.242516,
+40.299404
+]
+},
+"NKP_RED_KEY_IN": {
+"name": "Red Key, Ind.",
+"p": [
+-85.152864,
+40.347589
+]
+},
+"NKP_PORTLAND_IN": {
+"name": "Portland, Ind.",
+"p": [
+-84.981291,
+40.431125
+]
+},
+"NKP_FORT_RECOVERY_OH": {
+"name": "Fort Recovery, Ohio",
+"p": [
+-84.777381,
+40.41813
+]
+},
+"NKP_COLDWATER_OH": {
+"name": "Coldwater, Ohio",
+"p": [
+-84.628422,
+40.48142
+]
+},
+"NKP_CELINA_OH": {
+"name": "Celina, Ohio",
+"p": [
+-84.565783,
+40.548006
+]
+},
+"NKP_ST_MARYS_OH": {
+"name": "St. Marys, Ohio",
+"p": [
+-84.385963,
+40.540242
+]
+},
+"NKP_BUCKLAND_OH": {
+"name": "Buckland, Ohio",
+"p": [
+-84.260637,
+40.624016
+]
+},
+"NKP_HUME_OH": {
+"name": "Hume, Ohio",
+"p": [
+-84.203929,
+40.66182
+]
+},
+"NKP_SOUTH_LIMA_OH": {
+"name": "South Lima, Ohio",
+"p": [
+-84.108529,
+40.720804
+]
+},
+"NKP_LIMA_OH": {
+"name": "Lima, Ohio",
+"p": [
+-84.101191,
+40.740188
+]
+},
+"NKP_BEAVER_DAM_OH": {
+"name": "Beaver Dam, Ohio",
+"p": [
+-83.983956,
+40.828327
+]
+},
+"NKP_BLUFFTON_OH": {
+"name": "Bluffton, Ohio",
+"p": [
+-83.897449,
+40.885013
+]
+},
+"NKP_MOUNT_CORY_OH": {
+"name": "Mount Cory, Ohio",
+"p": [
+-83.829511,
+40.928763
+]
+},
+"NKP_RAWSON_OH": {
+"name": "Rawson, Ohio",
+"p": [
+-83.787491,
+40.955709
+]
+},
+"NKP_FINDLAY_OH": {
+"name": "Findlay, Ohio",
+"p": [
+-83.650942,
+41.044688
+]
+},
+"NKP_MULBERRY_IN": {
+"name": "Mulberry, Ind.",
+"p": [
+-86.663331,
+40.339382
+]
+},
+"NKP_DAYTON_IN": {
+"name": "Dayton, Ind.",
+"p": [
+-86.768584,
+40.372822
+]
+},
+"NKP_LAFAYETTE_IN": {
+"name": "Lafayette, Ind.",
+"p": [
+-86.897663,
+40.417795
+]
+},
+"NKP_MONTMORENCI_IN": {
+"name": "Montmorenci, Ind.",
+"p": [
+-87.029681,
+40.474315
+]
+},
+"NKP_OTTERBEIN_IN": {
+"name": "Otterbein, Ind.",
+"p": [
+-87.097497,
+40.488727
+]
+},
+"NKP_TEMPLETON_IN": {
+"name": "Templeton, Ind.",
+"p": [
+-87.206019,
+40.511671
+]
+},
+"NKP_OXFORD_IN": {
+"name": "Oxford, Ind.",
+"p": [
+-87.244838,
+40.517649
+]
+},
+"NKP_BOSWELL_IN": {
+"name": "Boswell, Ind.",
+"p": [
+-87.381003,
+40.519049
+]
+},
+"NKP_TALBOT_IN": {
+"name": "Talbot, Ind.",
+"p": [
+-87.450634,
+40.504951
+]
+},
+"NKP_AMBIA_IN": {
+"name": "Ambia, Ind.",
+"p": [
+-87.514443,
+40.491731
+]
+},
+"NKP_CHENEYVILLE_IL": {
+"name": "Cheneyville, Ill.",
+"p": [
+-87.582978,
+40.469342
+]
+},
+"NKP_HOOPESTON_IL": {
+"name": "Hoopeston, Ill.",
+"p": [
+-87.669066,
+40.468082
+]
+},
+"NKP_EAST_LYNN_IL": {
+"name": "East Lynn, Ill.",
+"p": [
+-87.799285,
+40.466169
+]
+},
+"NKP_RANKIN_IL": {
+"name": "Rankin, Ill.",
+"p": [
+-87.894028,
+40.46496
+]
+},
+"NKP_CLARENCE_IL": {
+"name": "Clarence, Ill.",
+"p": [
+-87.970592,
+40.463669
+]
+},
+"NKP_PAXTON_IL": {
+"name": "Paxton, Ill.",
+"p": [
+-88.094213,
+40.462555
+]
+},
+"NKP_PERDUEVILLE_IL": {
+"name": "Perdueville, Ill.",
+"p": [
+-88.179326,
+40.46541
+]
+},
+"NKP_ELLIOTT_IL": {
+"name": "Elliott, Ill.",
+"p": [
+-88.272508,
+40.464693
+]
+},
+"NKP_GIBSON_CITY_IL": {
+"name": "Gibson City, Ill.",
+"p": [
+-88.372569,
+40.464315
+]
+},
+"NKP_SAYBROOK_IL": {
+"name": "Saybrook, Ill.",
+"p": [
+-88.527414,
+40.424365
+]
+},
+"NKP_ARROWSMITH_IL": {
+"name": "Arrowsmith, Ill.",
+"p": [
+-88.632565,
+40.449521
+]
+},
+"NKP_ELLSWORTH_IL": {
+"name": "Ellsworth, Ill.",
+"p": [
+-88.716545,
+40.449957
+]
+},
+"NKP_PADUA_IL": {
+"name": "Padua, Ill.",
+"p": [
+-88.764249,
+40.449853
+]
+},
+"NKP_HOLDER_IL": {
+"name": "Holder, Ill.",
+"p": [
+-88.808539,
+40.450421
+]
+},
+"NKP_BROKAW_IL": {
+"name": "Brokaw, Ill.",
+"p": [
+-88.902172,
+40.451118
+]
+},
+"NKP_BLOOMINGTON_IL": {
+"name": "Bloomington, Ill.",
+"p": [
+-88.995937,
+40.475568
+]
+},
+"NKP_ALTON_R_R_JUNCTION_IL": {
+"name": "Alton R.R. Junction, Ill.",
+"p": [
+-89.009861,
+40.479084
+]
+},
+"NKP_CARLOCK_IL": {
+"name": "Carlock, Ill.",
+"p": [
+-89.132736,
+40.581543
+]
+},
+"NKP_CONGERVILLE_IL": {
+"name": "Congerville, Ill.",
+"p": [
+-89.204754,
+40.615327
+]
+},
+"NKP_GOODFIELD_IL": {
+"name": "Goodfield, Ill.",
+"p": [
+-89.277773,
+40.628952
+]
+},
+"NKP_DEER_CREEK_IL": {
+"name": "Deer Creek, Ill.",
+"p": [
+-89.332585,
+40.626839
+]
+},
+"NYC_PEORIA_UNION_STATION_ILL": {
+"name": "Peoria (Union Station), Ill.",
+"p": [
+-89.592501,
+40.688
+]
+}
+}
+}

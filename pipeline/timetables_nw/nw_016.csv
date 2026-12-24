@@ -1,0 +1,18 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 16 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=161 dir=down days="daily" kind=passenger
+#train col=c1 num=157 dir=down days="daily" kind=mixed
+#train col=c2 num=164 dir=up days="daily" kind=passenger
+#train col=c3 num=156 dir=up days="daily" kind=mixed
+#train col=c4 num=152 dir=up days="daily" kind=passenger
+#train col=c5 num=163 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Welch, W. Va.|NW_WELCH_WV",1,E,3.15p,11.45a,5.19p,,9.30a,5.19p
+2.8,"Havaco, W. Va.|NW_HAVACO_WV",0,E,3.22p,11.56a,5.08p,,9.19a,5.26p
+5.4,"Wilcoe, W. Va.|NW_WILCOE_WV",0,E,3.29p,12.03p,4.59p,,9.08a,5.34p
+7.0,"Gary, W. Va.|NW_GARY_WV",1,E,3.35p,12.11p,4.55p,1.54p,9.00a,
+9.7,"Thorpe, W. Va.|NW_THORPE_WV",0,E,3.43p,12.20p,4.47p,1.44p,,
+12.6,"Black Wolf, W. Va.|NW_BLACK_WOLF_WV",0,E,f3.50p,f12.29p,f4.39p,f1.37p,,
+14.7,"Pageton, W. Va.|NW_PAGETON_WV",0,E,3.55p,12.36p,4.33p,1.28p,,
+17.7,"Anawalt, W. Va.|NW_ANAWALT_WV",0,E,4.03p,12.46p,4.24p,1.20p,,
+19.0,"O'Toole, W. Va.|NW_OTOOLE_WV",0,E,f4.07p,f12.51p,f4.19p,f1.12p,,
+21.3,"Jenkinjones, W. Va.|NW_JENKINJONES_WV",1,E,4.12p,1.01p,4.12p,1.02p,,

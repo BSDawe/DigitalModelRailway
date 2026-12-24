@@ -1,12 +1,12 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 508). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 509). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
 Brendan Dawe's "digital model railroad": an animated map of passenger trains and steamers running to their summer-1948 timetables: Canada and Newfoundland, Alaska, the
-United States as far as the Official Guide has been worked through (the Baltimore & Ohio, December 2026), parts of Mexico, Cuba, Central America and Panama, plus a GTFS feed of the same.
+United States as far as the Official Guide has been worked through (the Nickel Plate, December 2026), parts of Mexico, Cuba, Central America and Panama, plus a GTFS feed of the same.
 The target week is **Monday 5 to Sunday 11 July 1948**.
 
 **Since 22 October 2026 the project lives in git** (Version 62 was the last zip bundle):
@@ -135,6 +135,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cnj_build` | cnj_001 - (the Central Railroad of New Jersey) | rdg_build, prr_build, lv_build | timetables_cnj/cnj_*.csv, specs.json, written by `python3 -W ignore tools/cnj_lines.py` from timetables_cnj/src (tools/cnj_gen/; stations: timetables_cnj/lines.json); track: cnj_track.py, traces/cnj/ (tools/cnj_import.py) |
 | `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
 | `erie_build` | erie_001 - erie_012 (the Erie; erie_006 the New Jersey & New York) | bo_build, nyc_build, prr_build, lv_build, wab_build, nysw_build | timetables_erie/erie_*.csv, specs.json, written by `python3 -W ignore tools/erie_lines.py` from timetables_erie/src, itself written by `python3 tools/erie_gen/gen.py` from tools/erie_gen/p*.txt (the tables as printed); track erie_track.py, traces/erie/ |
+| `nw_build` | nw_001 - nw_025 (the Norfolk & Western) | erie_build, bo_build, nyc_build, prr_build | timetables_nw/nw_*.csv, specs.json, written by `python3 -W ignore tools/nw_lines.py` from timetables_nw/src, itself written by `python3 tools/nw_gen/gen.py` from tools/nw_gen/p*.txt; stations, shared ids, names and states in timetables_nw/lines.json (_pt, _gid, _names, _st): the shortest way to do another railway; track nw_track.py, traces/nw/ (tools/nw_import.py, tools/nw_hosts.py) |
+| `nkp_build` | nkp_001 - nkp_004 (the Nickel Plate) | nw_build, erie_build, dlw_build, nyc_build | the same with nkp in place of nw (tools/nkp_gen/p474_475.txt has '@tz C' / '@tz E' rows); traces/nkp/ (tools/nkp_import.py, tools/nkp_hosts.py) |
 | `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
 | `sirt_build` | sirt_t, sirt_b, sirt_a (0 out, 1 in): the Staten Island Rapid Transit | bo_build | timetables_sirt/schedule.txt, traces/bo/bo.geojson; interurban style, B. & O. colour |
 | `lwv_build` | lwv_s, lwv_n (the Laurel Line, Scranton - Wilkes-Barre) | – | timetables_lwv/laurel_line.txt, traces/lwv/laurel_line.geojson (tools/lwv_import.py) |
@@ -455,6 +457,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 509: the Norfolk & Western (nw_build, 104 trains) and the Nickel Plate (nkp_build, 10 trains); Pennsylvania and B. & O. mixed trains no longer "MM".
 - 508: whole-map track scan (tools/track_scan.py): misleading spurs, unused wye curves, jogs, doubled track and open junctions put right from track_tidy.json (track_tidy.py); Suburban Station splits off at the river bridge.
 - 507: track that ran to and fro taken out at Don, Brosseau, Trenton Junction, Bedell and Villeroy, by the printed miles (track_fixes.REROUTE); one Pennsylvania track through 30th Street, Philadelphia (philadelphia.py).
 - 506: Havana harbour and the coast Cabanas - Cardenas (water patch "havana"); Port McNicoll's track straightened (track_fixes.REROUTE).

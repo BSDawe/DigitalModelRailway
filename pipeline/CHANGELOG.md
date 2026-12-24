@@ -5308,3 +5308,18 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
   - track without a passenger train in its table no longer drawn: Richland - Oswego (NYC Table 61) and Colfax - Tekoa (UP).
 - Philadelphia: Suburban Station's track leaves the Broad Street line at the river bridge, further west than before (Brendan).
 - Not touched: a run in and back that the printed miles agree with, and the doubtful ones (TODO.md). tools/junction_list.py writes the junctions where a curve is probably missing as a KML for Google Earth, for Brendan to trace.
+
+## Version 509
+
+24 December 2026 (Brendan's images and KMZ files).
+
+- Norfolk & Western Railway (nw_build, 25 lines, 104 trains; Official Guide, May 1948, April 25, 1948): Tables 1, 2, 4 - 9, 11, 12, 14, 16, 17, 23 - 27. Norfolk - Roanoke - Bluefield - Portsmouth - Cincinnati and Columbus (The Powhatan Arrow, The Pocahontas,
+  The Cavalier), Hagerstown - Roanoke, Lynchburg / Roanoke - Bristol, Winston-Salem, Durham, Norton, and the coal branches. Freight-only tables (3, 10, 19, 20, 28, 29) left out. All on track; every line within a mile or two of its printed miles.
+  - 1948 track: the old line over the Elkhorn Tunnel (the new one is of 1950); by Farmville, Lynchburg and Petersburg, not the freight cut-offs. Clare - Cincinnati over the Pennsylvania and the B. & O.; Columbus by the Pennsylvania.
+  - Nos. 1 / 2 run through with the Pennsylvania's 645 / 638 at Hagerstown (Harrisburg - Roanoke; Table B).
+  - The Birmingham Special, The Tennessean and The Pelican run Lynchburg (Kemper Street) - Bristol for now: the rest is the Southern's.
+  - No. 23 goes into Radford and back, No. 51 to Widemouth and back, as printed. Table 1's note of a local service Radford - Walton for Nos. 15 and 16 has no bus sign: entered as unnumbered trains.
+  - Dashed: Lynchburg, Union Station - 12th Street - the Durham line, and Kemper Street - the main line. Colour, Claude's pick: dark maroon #5A2740.
+- Nickel Plate Road (nkp_build, 4 lines, 10 trains; pages 474 - 475): Chicago (La Salle Street) - Cleveland Union Terminal - Buffalo (the Lackawanna's terminal), St. Louis - Cleveland by the Merchants Bridge, Lima - Peoria, and the mixed trains East St. Louis -
+  Charleston. Freight-only tables (4, 6 - 9) left out. Dashed: 95th Street - Grand Crossing, Chicago.
+- Mixed trains of the Pennsylvania (909, 910) and the B. & O. (81, 82) read "MM909": now M909.

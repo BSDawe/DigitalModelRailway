@@ -1,0 +1,17 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 11 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=214 dir=down days="daily" kind=passenger
+#train col=c1 num=215 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Iaeger, W. Va.|NW_IAEGER_WV",1,E,12.20p,5.20p
+4.5,"Ritter, W. Va.|NW_RITTER_WV",0,E,12.35p,5.08p
+11.1,"Bradshaw, W. Va.|NW_BRADSHAW_WV",0,E,12.57p,4.50p
+14.5,"Atwell, W. Va.|NW_ATWELL_WV",0,E,f1.07p,f4.40p
+18.1,"English, W. Va.|NW_ENGLISH_WV",0,E,1.20p,4.30p
+21.8,"Excelsior, W. Va.|NW_EXCELSIOR_WV",0,E,1.31p,4.20p
+22.6,"War, W. Va.|NW_WAR_WV",1,E,1.36p,4.18p
+25.9,"Rift, W. Va.|NW_RIFT_WV",0,E,ar 1.46p / lv 2.18p,f4.09p
+27.3,"Berwind, W. Va.|NW_BERWIND_WV",0,E,2.25p,4.04p
+33.8,"Amonate, Va.|NW_AMONATE_VA",0,E,2.41p,3.45p
+34.9,"Field, Va.|NW_FIELD_VA",0,E,f2.44p,f3.41p
+39.3,"Bandy, Va.|NW_BANDY_VA",0,E,2.54p,3.30p
+45.3,"Cedar Bluff, Va.|NW_CEDAR_BLUFF_VA",1,E,3.11p,3.15p

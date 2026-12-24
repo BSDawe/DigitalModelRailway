@@ -1,0 +1,25 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 6 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger
+#train col=c1 num=6 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Bluefield, W. Va.|NW_BLUEFIELD_WV",1,E,10.30a,8.35p
+3.3,"Bluefield, Va., Va.|NW_BLUEFIELD_VA_VA",0,E,10.39a,8.25p
+13.2,"Tip Top, Va.|NW_TIP_TOP_VA",0,E,f11.00a,8.04p
+22.6,"Tazewell, Va.|NW_TAZEWELL_VA",1,E,11.23a,7.44p
+34.2,"Pounding Mill, Va.|NW_POUNDING_MILL_VA",0,E,11.46a,7.18p
+38.0,"Cedar Bluff, Va.|NW_CEDAR_BLUFF_VA",1,E,11.54a,7.08p
+41.0,"Richlands, Va.|NW_RICHLANDS_VA",1,E,12.06p,7.00p
+44.5,"Raven, Va.|NW_RAVEN_VA",0,E,12.16p,6.51p
+47.2,"Daw, Va.|NW_DAW_VA",0,E,f12.22p,f6.45p
+52.4,"Swords Creek, Va.|NW_SWORDS_CREEK_VA",0,E,12.35p,6.35p
+57.2,"Honaker, Va.|NW_HONAKER_VA",1,E,12.47p,6.24p
+61.8,"Finney, Va.|NW_FINNEY_VA",0,E,12.57p,6.12p
+68.6,"Cleveland, Va.|NW_CLEVELAND_VA",0,E,1.12p,5.57p
+71.5,"Carbo, Va.|NW_CARBO_VA",0,E,f1.18p,f5.50p
+73.4,"Carterton, Va.|NW_CARTERTON_VA",0,E,f1.24p,5.45p
+77.5,"Castlewood, Va.|NW_CASTLEWOOD_VA",0,E,1.33p,5.36p
+80.4,"St. Paul, Va.|NW_ST_PAUL_VA",1,E,1.47p,5.28p
+90.6,"Banner, Va.|NW_BANNER_VA",0,E,f2.14p,f5.02p
+92.7,"Coeburn, Va.|NW_COEBURN_VA",1,E,2.20p,ar 4.37p / lv 4.57p
+96.8,"Tacoma, Va.|NW_TACOMA_VA",0,E,f2.28p,f4.29p
+103.2,"Norton, Va.|NW_NORTON_VA",1,E,2.45p,4.15p

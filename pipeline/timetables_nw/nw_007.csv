@@ -1,0 +1,27 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 7 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger
+#train col=c1 num=22 dir=up days="daily" kind=passenger
+#train col=c2 num=33 dir=down days="daily" kind=passenger
+#train col=c3 num=34 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Roanoke, Va.|NW_ROANOKE_VA",1,E,10.20a,6.30p,7.00p,12.20p
+6.9,"Starkey, Va.|NW_STARKEY_VA",0,E,,,f7.14p,f12.04p
+15.4,"Boones Mill, Va.|NW_BOONES_MILL_VA",0,E,f10.47a,f5.59p,f7.28p,f11.50a
+20.6,"Wirtz, Va.|NW_WIRTZ_VA",0,E,f10.55a,f5.48p,f7.37p,f11.39a
+27.1,"Rocky Mount, Va.|NW_ROCKY_MOUNT_VA",1,E,11.04a,5.36p,7.48p,11.30a
+32.9,"Lanahan, Va.|NW_LANAHAN_VA",0,E,,,f8.03p,f11.17a
+36.7,"Ferrum, Va.|NW_FERRUM_VA",0,E,f11.24a,f5.18p,8.10p,11.07a
+43.7,"Henry, Va.|NW_HENRY_VA",0,E,f11.35a,f5.04p,8.23p,10.52a
+47.9,"Philpott, Va.|NW_PHILPOTT_VA",0,E,,,f8.30p,f10.42a
+51.6,"Bassett, Va.|NW_BASSETT_VA",1,E,11.51a,4.46p,8.42p,10.34a
+58.3,"Fieldale, Va.|NW_FIELDALE_VA",0,E,12.01p,4.33p,f8.57p,10.10a
+61.6,"Martinsville, Va.|NW_MARTINSVILLE_VA",1,E,12.13p,4.21p,9.16p,9.54a
+71.5,"Ridgeway, Va.|NW_RIDGEWAY_VA",0,E,f12.27p,f4.06p,f9.31p,f9.40a
+76.1,"Price, Va.|NW_PRICE_VA",0,E,,,f9.39p,f9.32a
+81.5,"Stoneville, N.C.|NW_STONEVILLE_NC",0,E,f12.44p,f3.51p,9.47p,9.24a
+87.6,"Mayodan, N.C.|NW_MAYODAN_NC",0,E,f12.54p,f3.40p,9.57p,9.13a
+89.5,"Madison, N.C.|NW_MADISON_NC",1,E,12.59p,3.34p,10.03p,9.04a
+97.9,"Pine Hall, N.C.|NW_PINE_HALL_NC",0,E,,,f10.16p,f8.54a
+103.8,"Walnut Cove, N.C.|NW_WALNUT_COVE_NC",0,E,1.21p,f3.15p,10.28p,8.45a
+112.5,"Walkertown, N.C.|NW_WALKERTOWN_NC",0,E,,,f10.41p,f8.33a
+121.9,"Winston-Salem, N.C.|NW_WINSTON_SALEM_NC",1,E,2.00p,2.45p,11.00p,8.15a

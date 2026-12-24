@@ -1,0 +1,9 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 21 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=63 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=61 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=60 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=62 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Glade Spring, Va.|NW_GLADE_SPRING_VA",1,E,2.00p,10.00a,12.45p,5.15p
+7.6,"Plasterco, Va.|NW_PLASTERCO_VA",0,E,2.30p,10.25a,12.23p,4.53p
+9.4,"Saltville, Va.|NW_SALTVILLE_VA",1,E,2.40p,10.35a,12.15p,4.45p

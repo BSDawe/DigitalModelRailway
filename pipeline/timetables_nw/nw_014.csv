@@ -1,0 +1,15 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 14 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=312 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=311 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Devon, W. Va.|NW_DEVON_WV",1,E,8.40a,3.15p
+2.1,"Woodman, Ky., Ky.|NW_WOODMAN_KY_KY",0,E,8.49a,3.07p
+4.7,"Bill, Ky.|NW_BILL_KY",0,E,f8.59a,f2.57p
+9.5,"Kelsa, Va.|NW_KELSA_VA",0,E,f9.15a,f2.42p
+11.5,"Luke, Va.|NW_LUKE_VA",0,E,f9.25a,f2.35p
+12.7,"Hurley, Va.|NW_HURLEY_VA",0,E,9.35a,2.25p
+18.6,"Raitt, Va.|NW_RAITT_VA",0,E,9.55a,2.10p
+19.8,"Home Creek, Va.|NW_HOME_CREEK_VA",0,E,10.00a,2.00p
+26.5,"Thomas, Va.|NW_THOMAS_VA",0,E,10.20a,1.41p
+30.0,"Harman, Va.|NW_HARMAN_VA",0,E,10.53a,1.25p
+36.2,"Grundy, Va.|NW_GRUNDY_VA",1,E,11.25a,1.10p

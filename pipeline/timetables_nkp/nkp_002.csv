@@ -1,0 +1,38 @@
+# Nickel Plate Railroad, Official Guide, May 1948: line 2 of tools/nkp_lines.py (the notes are with the transcriptions, timetables_nkp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=10 dir=down days="daily" kind=passenger
+#train col=c1 num=9 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"St. Louis (Union Station), Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,6.10p,8.35a
+2.4,"Washington Avenue, Mo.|NKP_WASHINGTON_AVENUE_MO",0,E,6.18p,8.24a
+8.4,"Madison, Ill.|NKP_MADISON_IL",0,E,6.38p,7.55a
+23.0,"Edwardsville, Ill.|NKP_EDWARDSVILLE_IL",1,E,6.55p,7.34a
+48.2,"Sorento, Ill.|NKP_SORENTO_IL",1,E,,7.00a
+76.4,"Ramsey, Ill.|NKP_RAMSEY_IL",1,E,7.57p,6.22a
+136.0,"Charleston, Ill.|NKP_CHARLESTON_IL",1,E,ar 9.08p / lv 9.13p,ar 4.54a / lv 4.59a
+188.4,"Cayuga, Ind.|NKP_CAYUGA_IN",1,E,10.21p,3.46a
+205.8,"Veedersburg, Ind.|NKP_VEEDERSBURG_IN",1,E,10.47p,3.22a
+226.4,"Linden, Ind.|NKP_LINDEN_IN",1,E,11.13p,2.55a
+248.5,"Frankfort, Ind.|NKP_FRANKFORT_IN",1,E,ar 11.45p / lv 11.55p,ar 2.15a / lv 2.25a
+273.7,"Tipton, Ind.|NKP_TIPTON_IN",1,E,12.27a,1.40a
+284.3,"Elwood, Ind.|NKP_ELWOOD_IN",1,E,12.42a,1.21a
+293.1,"Alexandria, Ind.|NKP_ALEXANDRIA_IN",1,E,f12.52a,f1.07a
+309.3,"Muncie, Ind.|NKP_MUNCIE_IN",1,E,1.23a,12.38a
+337.2,"Portland, Ind.|NKP_PORTLAND_IN",1,E,1.57a,11.53p
+357.4,"Coldwater, Ohio|NKP_COLDWATER_OH",1,E,2.29a,11.27p
+363.1,"Celina, Ohio|NKP_CELINA_OH",1,E,2.42a,11.16p
+372.9,"St. Marys, Ohio|NKP_ST_MARYS_OH",1,E,2.54a,10.58p
+392.7,"South Lima, Ohio|NKP_SOUTH_LIMA_OH",0,E,3.35a,10.30p
+394.2,"Lima, Ohio|NKP_LIMA_OH",1,E,4.05a,10.15p
+403.3,"Beaver Dam, Ohio|NKP_BEAVER_DAM_OH",0,E,f4.18a,f9.50p
+409.4,"Bluffton, Ohio|NKP_BLUFFTON_OH",1,E,4.30a,9.41p
+413.8,"Mount Cory, Ohio|NKP_MOUNT_CORY_OH",0,E,f4.36a,f9.32p
+416.5,"Rawson, Ohio|NKP_RAWSON_OH",0,E,f4.40a,f9.27p
+425.4,"Findlay, Ohio|NKP_FINDLAY_OH",1,E,5.05a,9.15p
+434.4,"Arcadia, Ohio|NKP_ARCADIA_OH",0,E,f5.19a,f8.49p
+440.1,"Fostoria, Ohio|NKP_FOSTORIA_OH",1,E,5.30a,8.40p
+460.4,"Green Springs, Ohio|NKP_GREEN_SPRINGS_OH",0,E,5.53a,f8.12p
+472.6,"Bellevue, Ohio|NKP_BELLEVUE_OH",1,E,6.10a,7.58p
+499.3,"Vermilion, Ohio|NKP_VERMILION_OH",0,E,f6.37a,f7.24p
+510.0,"Lorain, Ohio|NKP_LORAIN_OH",1,E,6.55a,7.12p
+528.0,"Rocky River, Ohio|NKP_ROCKY_RIVER_OH",1,E,7.15a,6.50p
+536.7,"Cleveland (Union Terminal), Ohio|NYC_CLEVELAND_UNION_TERMINAL_OHIO",1,E,7.40a,6.30p

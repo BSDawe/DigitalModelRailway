@@ -1,0 +1,564 @@
+{
+"_pt": {
+"Norfolk": [
+-76.2764,
+36.8432
+],
+"Suffolk": [
+-76.586,
+36.729
+],
+"Petersburg": [
+-77.4056,
+37.2318
+],
+"Burkeville": [
+-78.2033,
+37.1882
+],
+"Farmville": [
+-78.3925,
+37.3037
+],
+"Crewe": [
+-78.1232,
+37.1735
+],
+"Lynchburg": [
+-79.14139,
+37.4174
+],
+"Lynchburg (Kemper Street)": [
+-79.1568,
+37.406
+],
+"Lynchburg (12th Street)": [
+-79.1445,
+37.405
+],
+"Forest": [
+-79.2896,
+37.364
+],
+"Bedford": [
+-79.5215,
+37.338
+],
+"Roanoke": [
+-79.9412,
+37.2735
+],
+"Salem": [
+-80.0537,
+37.288
+],
+"Christiansburg": [
+-80.4098,
+37.1432
+],
+"Walton": [
+-80.520519,
+37.151492
+],
+"Radford": [
+-80.563693,
+37.140454
+],
+"Bluefield": [
+-81.2225,
+37.27
+],
+"Williamson": [
+-82.2795,
+37.6728
+],
+"Kenova": [
+-82.577,
+38.3995
+],
+"Ironton": [
+-82.6815,
+38.535
+],
+"Portsmouth": [
+-82.9905,
+38.741
+],
+"Welch": [
+-81.5836,
+37.433
+],
+"Iaeger": [
+-81.8155,
+37.464
+],
+"Norwood": [
+-84.4555,
+39.164
+],
+"Winton Place": [
+-84.51643,
+39.164441
+],
+"Cincinnati": [
+-84.5378,
+39.11
+],
+"Columbus": [
+-83.000608,
+39.971326
+],
+"Hagerstown": [
+-77.728334,
+39.642272
+],
+"Shenandoah Junction": [
+-77.845879,
+39.360007
+],
+"Winston-Salem": [
+-80.239513,
+36.097975
+],
+"Durham": [
+-78.904994,
+35.996347
+],
+"Bristol": [
+-82.180055,
+36.594887
+],
+"Norton": [
+-82.6297,
+36.9337
+],
+"Grundy": [
+-82.099,
+37.278
+],
+"Devon": [
+-82.0635,
+37.536
+],
+"Fries": [
+-80.985164,
+36.715807
+],
+"Fries Junction": [
+-80.956024,
+36.761549
+],
+"Galax": [
+-80.919,
+36.6625
+],
+"Boissevain": [
+-81.391126,
+37.278484
+],
+"Pocahontas": [
+-81.3397,
+37.3036
+],
+"Bluestone": [
+-81.3222,
+37.315
+],
+"Flipping": [
+-81.264911,
+37.345149
+],
+"Montcalm": [
+-81.25402,
+37.352656
+],
+"Giatto": [
+-81.253624,
+37.419248
+],
+"Widemouth": [
+-81.282313,
+37.437406
+],
+"Smokeless": [
+-81.253547,
+37.431551
+],
+"Wenonah": [
+-81.25594,
+37.467708
+],
+"Goodwill": [
+-81.294054,
+37.355103
+],
+"McComas": [
+-81.29122,
+37.391995
+],
+"Blacksburg": [
+-80.411882,
+37.22717
+],
+"Hopewell": [
+-77.289,
+37.301
+],
+"Glade Spring": [
+-81.7735,
+36.7903
+],
+"Saltville": [
+-81.7657,
+36.88
+],
+"Abingdon": [
+-81.9727,
+36.709
+],
+"West Jefferson": [
+-81.4915,
+36.401
+],
+"Damascus": [
+-81.785,
+36.6345
+],
+"Cedar Bluff": [
+-81.76,
+37.085
+],
+"Rift": [
+-81.666751,
+37.282773
+],
+"Newhall": [
+-81.6189,
+37.2636
+],
+"Coeburn": [
+-82.4662,
+36.9431
+],
+"Toms Creek": [
+-82.448337,
+36.967036
+],
+"North Fork": [
+-81.431,
+37.415
+],
+"Crumpler": [
+-81.3425,
+37.428
+],
+"Gary": [
+-81.5495,
+37.365
+],
+"Filbert": [
+-81.545869,
+37.3149
+],
+"Jenkinjones": [
+-81.423757,
+37.281186
+],
+"Pulaski": [
+-80.778,
+37.047
+],
+"Hurley": [
+-82.022,
+37.418
+],
+"Chillicothe": [
+-82.9775,
+39.334
+],
+"Waynesboro": [
+-78.888,
+38.069
+],
+"Luray": [
+-78.461,
+38.664
+],
+"Buena Vista": [
+-79.357,
+37.733
+],
+"Elkton": [
+-78.622,
+38.408
+],
+"Natural Bridge": [
+-79.5,
+37.629
+],
+"Rocky Mount": [
+-79.892,
+36.996
+],
+"Martinsville": [
+-79.864,
+36.687
+],
+"Roxboro": [
+-78.984,
+36.393
+],
+"South Boston": [
+-78.9,
+36.697
+]
+},
+"_gid": {
+"Hagerstown": "PRR_HAGERSTOWN_MD",
+"Shenandoah Junction": "BO_SHENANDOAH_JUNCTION_WV",
+"Kenova": "BO_KENOVA_WV",
+"Norwood": "PRR_NORWOOD_CINCINNATI_OH",
+"Winton Place": "NYC_WINTON_PLACE_OHIO",
+"Cincinnati": "NYC_CINCINNATI_UNION_TERMINAL_OHIO",
+"Columbus": "NYC_COLUMBUS_UNION_STATION_OHIO"
+},
+"_names": {
+"Lynchburg": "Lynchburg (Union Station)",
+"Lynchburg (Kemper Street)": "Lynchburg (Kemper Street Station)",
+"Norwood": "Norwood (Cincinnati)",
+"Winton Place": "Winton Place",
+"Cincinnati": "Cincinnati (Union Terminal)",
+"Columbus": "Columbus (Union Station)",
+"Fort Gay (Louisa, Ky.)": "Fort Gay",
+"Norfolk": "Norfolk (Terminal Station)"
+},
+"_st": {
+"Bluefield": "WV",
+"Coal Grove": "OH",
+"Kenova": "WV",
+"Hagerstown": "MD",
+"Bluestone": "WV",
+"Falls Mill": "VA",
+"Fort Gay (Louisa, Ky.)": "WV",
+"Glen Lyn": "VA",
+"Oakvale": "WV",
+"Ironton": "OH",
+"Chattaroy": "WV",
+"Matewan": "WV",
+"Kelsa": "VA",
+"Hurley": "VA",
+"Bill": "KY",
+"Devon": "WV",
+"Delorme": "WV",
+"Kermit": "WV",
+"Bristol": "VA",
+"Berryville": "VA",
+"Rippon": "WV",
+"Hull": "WV",
+"Panther": "WV",
+"Neal": "WV",
+"Cyrus": "WV",
+"Prichard": "WV",
+"Glenhayes": "WV",
+"Webb": "WV",
+"Crum": "WV",
+"Stonecoal": "WV",
+"Naugatuck": "WV",
+"Nolan": "WV",
+"Sprigg": "WV",
+"Thacker": "WV",
+"Vulcan": "WV",
+"Amonate": "VA",
+"Bandy": "VA",
+"Field": "VA",
+"Denniston": "VA",
+"Woodsdale": "NC",
+"Price": "VA",
+"Stoneville": "NC",
+"Creek Junction": "VA",
+"Green Cove": "VA",
+"Whitetop": "VA",
+"Nella": "NC",
+"Pocahontas": "VA",
+"Boissevain": "VA",
+"Cooper": "WV",
+"Glen Alum": "WV",
+"Lurich": "VA",
+"St. James": "MD",
+"Grimes": "MD",
+"Antietam": "MD",
+"Shepherdstown": "WV",
+"Charles Town": "WV"
+},
+"001": {
+"tables": [
+"t01w",
+"t01e"
+],
+"states": "VA WV OH KY",
+"drop": [
+"Radford"
+]
+},
+"035": {
+"tables": [
+"t35w",
+"t35e"
+],
+"states": "OH"
+},
+"01r": {
+"tables": [
+"t01r",
+"t01s"
+],
+"states": "VA"
+},
+"002": {
+"tables": [
+"t02w",
+"t02e"
+],
+"states": "MD WV VA"
+},
+"004": {
+"tables": [
+"t04w",
+"t04e"
+],
+"states": "VA"
+},
+"005": {
+"tables": [
+"t05w",
+"t05e"
+],
+"states": "VA NC"
+},
+"006": {
+"tables": [
+"t06s",
+"t06n"
+],
+"states": "VA WV"
+},
+"06a": {
+"tables": [
+"t6as",
+"t6an"
+],
+"states": "WV"
+},
+"007": {
+"tables": [
+"t07s",
+"t07n"
+],
+"states": "VA NC"
+},
+"008": {
+"tables": [
+"t08w",
+"t08e"
+],
+"states": "WV VA"
+},
+"009": {
+"tables": [
+"t09s",
+"t09n"
+],
+"states": "VA"
+},
+"09g": {
+"tables": [
+"t9gs",
+"t9gn"
+],
+"states": "VA"
+},
+"011": {
+"tables": [
+"t11w",
+"t11e"
+],
+"states": "VA"
+},
+"012": {
+"tables": [
+"t12e",
+"t12w"
+],
+"states": "VA"
+},
+"014": {
+"tables": [
+"t14n",
+"t14s"
+],
+"states": "VA"
+},
+"016": {
+"tables": [
+"t16n",
+"t16s"
+],
+"states": "VA"
+},
+"017": {
+"tables": [
+"t17s",
+"t17n"
+],
+"states": "VA NC"
+},
+"023": {
+"tables": [
+"t23w",
+"t23e"
+],
+"states": "WV"
+},
+"024": {
+"tables": [
+"t24s",
+"t24n"
+],
+"states": "WV VA"
+},
+"24a": {
+"tables": [
+"t4aw",
+"t4ae"
+],
+"states": "WV"
+},
+"025": {
+"tables": [
+"t25s",
+"t25n"
+],
+"states": "WV KY VA"
+},
+"026": {
+"tables": [
+"t26e",
+"t26w"
+],
+"states": "WV"
+},
+"027": {
+"tables": [
+"t27s",
+"t27n"
+],
+"states": "WV"
+},
+"27f": {
+"tables": [
+"t7fs",
+"t7fn"
+],
+"states": "WV"
+}
+}

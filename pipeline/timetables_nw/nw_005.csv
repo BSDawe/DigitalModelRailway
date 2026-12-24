@@ -1,0 +1,30 @@
+# Norfolk & Western Railroad, Official Guide, May 1948: line 5 of tools/nw_lines.py (the notes are with the transcriptions, timetables_nw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="daily" kind=passenger
+#train col=c1 num=36 dir=up days="daily" kind=passenger
+#train col=c2 num=37 dir=down days="daily" kind=mixed
+#train col=c3 num=38 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Lynchburg (Union Station), Va.|NW_LYNCHBURG_UNION_STATION_VA",1,E,12.35p,6.30p,8.00a,9.25p
+2.3,"Lynchburg (12th Street), Va.|NW_LYNCHBURG_12TH_STREET_VA",0,E,12.45p,6.21p,8.10a,9.16p
+7.4,"Lone Jack, Va.|NW_LONE_JACK_VA",0,E,,,f8.30a,
+13.2,"Rustburg, Va.|NW_RUSTBURG_VA",0,E,1.05p,6.02p,8.45a,f8.50p
+17.7,"Winfall, Va.|NW_WINFALL_VA",0,E,,,f8.55a,f8.41p
+22.1,"Gladys, Va.|NW_GLADYS_VA",0,E,f1.20p,f5.48p,9.03a,8.34p
+28.1,"Naruna, Va.|NW_NARUNA_VA",0,E,f1.31p,f5.38p,9.16a,f8.22p
+33.6,"Brookneal, Va.|NW_BROOKNEAL_VA",1,E,1.39p,5.28p,9.25a,8.10p
+39.2,"Clarkton, Va.|NW_CLARKTON_VA",0,E,,,f9.38a,f7.58p
+44.0,"Nathalie, Va.|NW_NATHALIE_VA",0,E,f1.59p,f5.07p,9.50a,7.47p
+47.6,"Lennig, Va.|NW_LENNIG_VA",0,E,f2.05p,f5.01p,f9.57a,f7.39p
+50.4,"Crystal Hill, Va.|NW_CRYSTAL_HILL_VA",0,E,f2.10p,f4.56p,f10.03a,f7.33p
+58.2,"Halifax, Va.|NW_HALIFAX_VA",0,E,2.21p,4.44p,10.16a,7.19p
+63.4,"South Boston, Va.|NW_SOUTH_BOSTON_VA",1,E,2.30p,4.33p,10.28a,7.08p
+69.3,"Cluster Springs, Va.|NW_CLUSTER_SPRINGS_VA",0,E,,,f10.43a,f6.54p
+72.5,"Denniston, Va.|NW_DENNISTON_VA",0,E,f2.49p,f4.14p,f10.51a,f6.47p
+78.4,"Woodsdale, N.C.|NW_WOODSDALE_NC",0,E,f2.59p,f4.06p,f11.03a,f6.35p
+85.5,"Roxboro, N.C.|NW_ROXBORO_NC",1,E,3.10p,3.55p,11.15a,6.20p
+93.5,"Helena, N.C.|NW_HELENA_NC",0,E,,,11.35a,f6.06p
+98.4,"Rougemont, N.C.|NW_ROUGEMONT_NC",0,E,f3.32p,f3.32p,11.46a,5.56p
+102.9,"Bahama, N.C.|NW_BAHAMA_NC",0,E,f3.39p,f3.25p,11.55a,f5.47p
+105.2,"Willardville, N.C.|NW_WILLARDVILLE_NC",0,E,,,f12.01p,f5.40p
+107.4,"Fairntosh, N.C.|NW_FAIRNTOSH_NC",0,E,,,f12.06p,f5.34p
+117.1,"Durham, N.C.|NW_DURHAM_NC",1,E,4.05p,3.00p,12.35p,5.10p
