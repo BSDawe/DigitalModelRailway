@@ -23,6 +23,7 @@ def INNER(n):
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
     'CNJ_COMMUNIPAW_NJ': ('Communipaw', 'Communipaw'),   # the Jersey Central's terminal (customary names: Brendan, 21 Dec 2026)
+    'CNJ_NEWARK_BROAD_STREET_NJ': ('Broad Street', 'Newark'), 'CNJ_NEWARK_FERRY_STREET_NJ': ('Ferry Street', 'Newark'), 'CNJ_NEWARK_EAST_FERRY_STREET_NJ': ('East Ferry Street', 'Newark'),
     'RDG_READING_PA': ('Outer Station', 'Reading'),   # beside the Franklin Street station and the P.R.R.'s at Front and Penn Streets
     'RDG_PHILADELPHIA_READING_TERMINAL_PA': ('Reading Terminal', 'Philadelphia'), 'RDG_PHILADELPHIA_24TH_AND_CHESTNUT_STREETS_PA': ('24th and Chestnut Streets', 'Philadelphia'),   # the B. & O.'s
     'NYC_ENGLEWOOD_ILL': ('Englewood Union Station', 'Englewood'),   # the Pennsylvania, New York Central, Rock Island and Nickel Plate together (Brendan, 22 Dec 2026)

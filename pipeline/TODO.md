@@ -151,7 +151,7 @@ Last updated 17 December 2026 (Version 414; interurban list added).
   - Pages 343 - 350, the Long Island Rail Road (342 is its map): every table, 243 - 254, in timetables_lirr/src/ (written by tools/prr_gen/li.py and l243 - l254.py; check with `python3 tools/prr_check.py timetables_lirr/src/*.txt`): 9,065 times. PRINTED IN DAYLIGHT TIME: take an hour off. Monday July 5 has the weekday service ("holidays" are only February 23 and May 31).
     - For the build: each column is in three parts (New York - Jamaica, Brooklyn - Jamaica, the line beyond); which of the two feeders is the through train is not printed, and the same New York or Brooklyn train feeds several branches, so the feeders must be drawn once each.
     - Leaving times only: Port Washington (247), West Hempstead (247a), Rockaway Park (249, "about 50 minutes"), and the "additional trains" of every table (listed in the file heads): running times to be estimated from the trains printed in full. [ ] A Long Island public timetable of summer 1948 would replace the estimates.
-    - [x] No. 710 (Bay Head - Exchange Place) runs on Monday 5 July (Brendan, 23 Dec 2026): Table 38 does not name July 5, though every other Exchange Place train is off that day. Compare with the New York & Long Branch tables when they come in with the C.N.J. (Brendan).
+    - [x] No. 710 (Bay Head - Exchange Place): the New York & Long Branch's pages (V488) put it among the trains that do not run on holidays: off on Monday 5 July, with 707, 730, 731, 734, 735, 739 and 712.
     - [x] The Lower Montauk line and Long Island City (Brendan, 23 Dec 2026): BUILT in V486 from the public folder LI-8 (July 19, 1948; trainsarefun.com): 16 trains on weekdays, 3 of them by the Lower Montauk. No numbers are printed. [ ] They probably run through beyond Jamaica (steam trains of the Montauk, Oyster Bay and Port Jefferson branches); the folder does not say which: the branch folders of summer 1948 would.
     - [ ] Seen very close, a gap of about 60 m in the drawn line where the main line from Hunterspoint Avenue meets the Lower Montauk at Long Island City (the thinning of near-parallel track; trains run through it).
     - [x] The Far Rockaway Branch from the same folder in place of Tables 252 / 253 (January 12, 1948): every train numbered, Sundays too, with the part that runs through at Jamaica (tools/lirr_lines.py THRU). [ ] The other folders of summer 1948 (LI-9 Brooklyn - Jamaica, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon ...) would replace the estimates in the same way.
@@ -170,13 +170,23 @@ Last updated 17 December 2026 (Version 414; interurban list added).
 
 ## The Reading (V484, rdg_build)
 - [x] Pages 357 - 371 (Tables 1 - 21), every train in timetables_rdg/src; track from Brendan's KMZ, with the Reading Terminal tracks from its sidings folder; the B. & O. into 24th and Chestnut Streets on Brendan's trace.
-- [ ] With the Central R.R. of New Jersey: track received 23 Dec 2026 (the whole system with the Lehigh & Susquehanna to Scranton: traces/cnj/cnj.geojson, tools/cnj_import.py; Bound Brook - Communipaw in use since V485); its Guide pages are wanted; blue #2456b8 is Claude's pick; the Liberty Street ferry (its times are in Tables 1e / 1w, first and last rows); the through trains New York - Allentown - Harrisburg (Table 9: 193, 195, 199, 190, 192, 194) end at Allentown until then.
+- [x] With the Central R.R. of New Jersey: built V488 (cnj_build), the New York - Harrisburg and Philadelphia - Scranton trains joined, the Liberty Street ferry (cnj_ferry_build).
 - [ ] With the Baltimore & Ohio: Philadelphia (24th and Chestnut) - Washington; Brendan's trace goes on to Eastwick. 24th and Chestnut and most other station points are Claude's (points welcome).
-- [ ] With the Lackawanna: 301 / 306 carry the Philadelphia - Binghamton - Syracuse sleeper and a Scranton coach (Bethlehem - Portland by the Lehigh & New England?): how did they run beyond Bethlehem?
+- [x] 301 / 306 (the Philadelphia - Syracuse sleeper and Scranton coach) run Bethlehem - Allentown - Mauch Chunk - Scranton over the Jersey Central (its Table 1; V488).
 - The Pottstown - Barto mixed trains (Table 20) run Mondays only and not on holidays: Monday July 5 is one, so they do not run in the week.
 - Estimated (Claude): the trains of Tables 2, 3, 4 and 6 printed with leaving times only (one specimen train each way gives the running times); 5.40 p.m. from Norristown read as an express. 193's stop at Richland read as Sundays and holidays (sign unclear).
 - 97 and 95 are one train from Port Clinton to Pottsville (the same times). 91 and 12 go through to Williamsport, their Pottsville cars apart.
 - The Lykens trains reverse at Williams Valley Junction, the Trenton - Bound Brook trains at West Trenton (as the track lies).
+
+## The Jersey Central and the New York & Long Branch (V488, cnj_build)
+- [x] Pages 375 - 386: Tables 1 - 4, 6 - 8, 13, 14 in timetables_cnj/src (written by tools/cnj_gen/); the Long Branch's own pages compared: the Jersey Central's trains the same, the Pennsylvania's as its Table 38.
+- [ ] Not on file: Tables 5, 9, 10 (Nesquehoning), 11, 12: do any of them print a passenger train?
+- [ ] Points welcome: Newark (Broad, Ferry and East Ferry Streets, Airport), Kearny (3.3 miles from Broad Street, by the Western Electric works), Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton, the Liberty Street slip; other small stations by printed miles.
+- [ ] Bethlehem: the Philadelphia - Scranton trains cross the Lehigh from the Reading's station to the Jersey Central on a short dashed estimate (330 m): where was the connection?
+- The long way over the mountain, White Haven - Ashley, by the Back Track (30.0 miles, 30.2 printed), not the Ashley Planes.
+- Estimated (Claude): the unnumbered Sunday trains New York 7.15 a.m. and 1.30 p.m. - Cranford, the holiday 5.31 a.m. from Raritan, and the Newark - Kearny shuttles, printed with end times only. The Reading's 633 also stops at Westfield 11.43 and Dunellen 11.57 p.m. (not entered).
+- The Reading's Trenton locals 654, 656, 666, 655, 1659, 671 end at Bound Brook: their New York times are the Jersey Central's 418, 192, 434, 407, 251 and 417, a change of trains.
+- The New York & Long Branch, Perth Amboy - Bay Head Junction, in the joint colour (Claude's pick; owned half and half).
 
 ## Wabash and Ann Arbor (V471)
 - [x] The "Fht." / "Freight" columns: left out (Brendan, 22 Dec 2026): freight trains are drawn only where a sign or note shows at least minimal passenger carriage (in the caboose, say).

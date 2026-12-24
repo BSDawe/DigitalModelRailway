@@ -186,18 +186,6 @@
 "n": 13
 },
 {
-"key": "rdg_016",
-"road": "rdg",
-"ends": [
-"Trenton",
-"Communipaw"
-],
-"src": [
-"01t"
-],
-"n": 9
-},
-{
 "key": "rdg_017",
 "road": "rdg",
 "ends": [
@@ -221,6 +209,18 @@
 "004"
 ],
 "n": 55
+},
+{
+"key": "rdg_020",
+"road": "rdg",
+"ends": [
+"Trenton",
+"Bound Brook"
+],
+"src": [
+"01t"
+],
+"n": 9
 },
 {
 "key": "rdg_019",

@@ -1,0 +1,12 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 13 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2709 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=2705 dir=down days="Sat" kind=passenger
+#train col=c2 num=2700 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=2706 dir=up days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Somerville, N.J.|CNJ_SOMERVILLE_NJ",1,E,5.26p,1.33p,6.20a,3.40p
+2.6,"Royce, N.J.|CNJ_ROYCE_NJ",0,E,f5.32p,1.39p,f6.09a,f3.31p
+5.4,"Flagtown, N.J.|CNJ_FLAGTOWN_NJ",0,E,5.37p,1.44p,6.04a,3.26p
+7.7,"Neshanic, N.J.|CNJ_NESHANIC_NJ",0,E,5.42p,1.49p,5.59a,3.21p
+11.9,"Three Bridges, N.J.|CNJ_THREE_BRIDGES_NJ",0,E,5.51p,1.59p,5.49a,3.11p
+15.5,"Flemington, N.J.|CNJ_FLEMINGTON_NJ",1,E,5.58p,2.06p,5.42a,3.04p

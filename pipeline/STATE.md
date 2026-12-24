@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 487). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 488). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -130,6 +130,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `prr_ferry_build` | prrf_0, prrf_1: the Camden ferry | prr_build | timetables_prr/ferry.json |
 | `lirr_build.py` | The Long Island Rail Road (V478): CSVs and specs_lirr.json from tools/lirr_lines.py (timetables_lirr/src); DAYLIGHT time printed, shift -14400; links the Rockaway loop trains. After prr_build |
 | `rdg_build` | rdg_001 - (the Reading), rbo_001 (the B. & O.'s trains Philadelphia, 24th and Chestnut - Communipaw) | lv_build, prr_build | timetables_rdg/r*.csv, specs.json, written by `python3 -W ignore tools/rdg_lines.py` from timetables_rdg/src (stations: timetables_rdg/lines.json); it runs tools/prr_places.py and prr_lines.py with RAIL_SYS=rdg: the way to do another railway with many divisions; track: rdg_track.py, traces/rdg/ (tools/rdg_import.py) |
+| `cnj_build` | cnj_001 - (the Central Railroad of New Jersey) | rdg_build, prr_build, lv_build | timetables_cnj/cnj_*.csv, specs.json, written by `python3 -W ignore tools/cnj_lines.py` from timetables_cnj/src (tools/cnj_gen/; stations: timetables_cnj/lines.json); track: cnj_track.py, traces/cnj/ (tools/cnj_import.py) |
+| `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
 | `up_build` | upmw* (Union Pacific east of Washington, 70 lines; SE&V, LNP&W), spmw15a / b (Southern Pacific Table 15, Ogden - Oakland Pier; westbound rail spmw on graph sk:spw, eastbound rail spme on sk:spe: directional running, WP depots eastbound), wpmwe / wpmww / wpmwloy (Western Pacific; rails wpme / wpmw on sk:wpe / sk:wpw) | milw_build, wa_build, npmw_build | up_lines.py, timetables_up/*.csv, timetables_sp/*.csv, traces/up/up_mw.geojson (tools/up_import.py), traces/up/up_links.geojson, traces/up/la_union_access.geojson, traces/up/slc_approach.geojson, traces/sp/sp_overland.geojson (tools/sp_import.py), traces/sp/benicia_bridge.geojson, traces/cnw/cnw_overland.geojson (tools/cnw_import.py), traces/cnw/council_bluffs_connector.geojson, places/us/us_cities.csv |
@@ -446,6 +448,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 488: the Central Railroad of New Jersey (cnj_build, 14 lines, 287 trains), its Liberty Street ferry (cnj_ferry_build), the New York & Long Branch as joint track.
 - 487: the B. & O.'s trains round the curve at the Falls of Schuylkill, Philadelphia (Brendan's trace).
 - 486: the Long Island's Long Island City and Lower Montauk trains, and the Far Rockaway Branch from the folder of July 19, 1948 (timetables_lirr/src/li8_*.txt, tools/prr_gen/li8.py; THRU and WHOLE in tools/lirr_lines.py). New York Connecting only Sunnyside - Port Morris (tools/mar_import_nec.py own()); East River tunnels one alignment (prr_track._east_river), no joins to Long Island City.
 - 485: the Reading's and B. & O.'s New York trains on the Jersey Central's track (traces/cnj/).
@@ -531,7 +534,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 396: the Liberty Bell Route (Lehigh Valley Transit), Easton - Allentown - Norristown, from the 1946 timetable (lvt_build).
 - 395: St. Louis one path (Union Station - tunnel - Eads Bridge - Brendan's trace to the NYC); West Shore avoided upstate; Oneida 1948 line; Herkimer southern line; Herkimer / Fonda / Poughkeepsie merged.
 - 394: South Bend Union Station (NYC, GTW tenant); NYC St. Louis trains over the Eads Bridge; de-dup matches row by row (Grand Central no longer doubled on Harlem trains; No. 362 once).
-- 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 
 ## After each version
 

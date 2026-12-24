@@ -1823,6 +1823,38 @@
       "input_globs": [
         "timetables_rdg/r*.csv"
       ]
+    },
+    {
+      "name": "cnj_build",
+      "script": "cnj_build.py",
+      "needs": [
+        "rdg_build",
+        "prr_build",
+        "lv_build"
+      ],
+      "inputs": [
+        "timetables_cnj/specs.json",
+        "traces/cnj/cnj.geojson",
+        "traces/cnj/cnj_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "cnj_track.py"
+      ],
+      "input_globs": [
+        "timetables_cnj/cnj_*.csv"
+      ]
+    },
+    {
+      "name": "cnj_ferry_build",
+      "script": "cnj_ferry_build.py",
+      "needs": [
+        "cnj_build"
+      ],
+      "inputs": [
+        "timetables_cnj/ferry.json"
+      ],
+      "input_globs": []
     }
   ]
 }

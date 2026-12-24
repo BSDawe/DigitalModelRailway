@@ -1,0 +1,35 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 4 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4300 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=4313 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=4351 dir=up days="Mon,Sun" kind=passenger
+#train col=c3 num=4352 dir=down days="Mon,Sun" kind=passenger
+#train col=c4 num=4309 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c5 num=5005 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=5013 dir=up days="Sat" kind=passenger
+#train col=c7 num=5007 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=5031 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=5033 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c10 num=5016 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=5022 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c12 num=5030 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c13 num=5076 dir=down days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Highlands, N.J.|CNJ_HIGHLANDS_NJ",1,E,4.51a,5.55p,9.14a,6.47p,,9.22a,12.37p,12.42p,7.01p,10.07p,10.37a,3.15p,8.00p,7.36a
+0.9,"Water Witch, N.J.|CNJ_WATER_WITCH_NJ",0,E,4.54a,5.53p,9.11a,6.51p,,9.19a,12.35p,12.40p,6.59p,10.05p,10.40a,3.18p,8.03p,7.39a
+2.1,"Hiltons, N.J.|CNJ_HILTONS_NJ",0,E,,f5.50p,,,,f9.16a,f12.32p,f12.37p,f6.56p,f10.02p,f10.42a,f3.20p,,
+3.5,"Atlantic Highlands, N.J.|CNJ_ATLANTIC_HIGHLANDS_NJ",1,E,5.00a,5.47p,9.04a,7.01p,4.59p,9.12a,12.28p,12.33p,6.52p,9.58p,10.49a,3.25p,8.10p,7.48a
+4.6,"Leonardo, N.J.|CNJ_LEONARDO_NJ",0,E,5.04a,5.43p,9.00a,7.04p,4.56p,9.04a,12.23p,12.28p,6.48p,9.54p,10.52a,3.28p,8.13p,7.51a
+6.3,"Belford, N.J.|CNJ_BELFORD_NJ",0,E,5.08a,5.39p,8.55a,7.09p,4.52p,9.00a,12.19p,12.24p,6.44p,9.51p,10.56a,3.32p,8.17p,7.55a
+7.1,"Port Monmouth, N.J.|CNJ_PORT_MONMOUTH_NJ",0,E,5.10a,5.37p,8.52a,7.12p,4.49p,8.57a,12.16p,12.21p,6.42p,9.48p,10.58a,3.35p,8.19p,7.58a
+9.0,"Keansburg, N.J.|CNJ_KEANSBURG_NJ",1,E,5.16a,5.34p,8.48a,7.19p,4.45p,8.53a,12.12p,12.17p,6.39p,9.45p,11.04a,3.41p,8.23p,8.03a
+11.1,"Union Beach, N.J.|CNJ_UNION_BEACH_NJ",0,E,5.21a,5.28p,8.43a,7.24p,4.39p,8.45a,12.07p,12.12p,6.34p,9.40p,11.09a,3.47p,8.28p,8.07a
+12.8,"Keyport, N.J.|CNJ_KEYPORT_NJ",0,E,5.25a,5.24p,8.40a,7.28p,4.35p,8.41a,12.04p,12.08p,6.31p,9.37p,11.13a,3.53p,8.32p,8.11a
+14.4,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,ar 5.31a / lv 5.33a,ar 5.19p / lv 5.20p,ar 8.35a / lv 8.36a,ar 7.33p / lv 7.35p,ar 4.30p / lv 4.31p,8.35a,11.59a,12.03p,6.26p,9.32p,11.20a,4.02p,8.39p,8.15a
+17.9,"Morgan (Laurence Harbor), N.J.|CNJ_MORGAN_LAURENCE_HARBOR_NJ",0,E,5.39a,,,,,,,,,,,,,
+21.6,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,,,,,4.18p,,,,,,,,,
+25.8,"Port Reading, N.J.|CNJ_PORT_READING_NJ",0,E,,,,,4.10p,,,,,,,,,
+33.1,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,6.05a,4.52p,8.09a,,4.00p,,,,,,,,,
+36.3,"Newark Airport, N.J.|CNJ_NEWARK_AIRPORT_NJ",0,E,,,,,3.54p,,,,,,,,,
+38.0,"Newark (East Ferry Street), N.J.|CNJ_NEWARK_EAST_FERRY_STREET_NJ",0,E,6.16a,4.41p,,,3.48p,,,,,,,,,
+38.7,"Newark (Ferry Street), N.J.|CNJ_NEWARK_FERRY_STREET_NJ",0,E,6.18a,,7.57a,,3.46p,,,,,,,,,
+39.3,"Newark (Broad Street), N.J.|CNJ_NEWARK_BROAD_STREET_NJ",1,E,6.21a,4.37p,7.55a,8.16p,3.44p,,,,,,,,,

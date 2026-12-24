@@ -1,10 +1,10 @@
 # Pennsylvania Railroad, Official Guide, May 1948, page 302 (Brendan's image, 22 Dec 2026): Table 38, New York - Asbury Park - Point Pleasant - Bay Head Junction (by the New York & Long Branch from Perth Amboy), April 25, 1948. EASTERN STANDARD TIME.
 # Only the P.R.R.'s own trains (the Jersey Central's are in its tables). Times under a, b, n, q are connecting trains (change at South Amboy or Perth Amboy): left out. x = Jersey City R.R. station (Exchange Place itself): 733 from, 732 and 710 to.
-# Days: this table names May 31 but not July 5; Table 26 names both, and its days are used for the trains in both; the others (707, 761, 747, 749, 739, 731, 735; 734, 730, 710, 712, 754, 760, 762, 764, 768) as their dagger or section sign says.
+# Days: this table names May 31 but not July 5; Table 26 names both, and its days are used for the trains in both; the others (707, 761, 747, 749, 739, 731, 735; 734, 730, 710, 712, 754, 760, 762, 764, 768) as their dagger or section sign says. The New York & Long Branch's own pages (383 - 386, V488) put 731, 735, 734, 710 and 712 among the trains that do not run on holidays: not on Monday July 5; so too 707, 739 and 730, of the same kind.
 # Not in the target week: 729 (last trip June 10), 704 and 706 (last trip June 11), replaced by 739, 732 and 736 (with 730). 737's sign r: Hudson Terminal only. 718 at South Amboy is marked a (a connecting train's time): Table 26 prints 1.25 for 718 itself.
 @table t038s 38 New York - Asbury Park - Bay Head Junction
 @cols 703 781 785 707 709 761 711 745 747 767 717 719 749 787 723 725 727 739 731 733 735 737 797 741 799 743 791 701
-@days exSun Sun,Mon Sun,Mon exSun Tue,Wed,Thu,Fri,Sat Sun daily Sat Sat Sun,Mon Sat Tue,Wed,Thu,Fri Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri exSun Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun,Mon daily
+@days exSun Sun,Mon Sun,Mon Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Sun daily Sat Sat Sun,Mon Sat Tue,Wed,Thu,Fri Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun,Mon daily
 @start 5.15a 7.45a 8.25a 8.50a 8.40a 9.35a 9.40a 11.10a 11.20a 11.35a 11.35a 12.10p 12.35p 12.35p 1.40p 2.45p 3.25p 3.33p 3.55p 4.07p 4.15p 4.50p 4.50p 6.40p 7.15p 9.25p 10.10p 11.15p
 @section A E
 0 | New York (Penna. Station) | 5.15 7.45 8.25 . 8.40 9.35 9.40 11.10 11.20 11.35 11.35 12.10 12.35 12.35 1.40 2.45 3.25 3.33 3.55 . 4.15 4.50 4.50 6.40 7.15 9.25 10.10 11.15
@@ -38,7 +38,7 @@
 
 @table t038n 38 Bay Head Junction - Asbury Park - New York
 @cols 700 702 734 740 732 730 736 708 742 710 712 714 750 752 744 746 718 782 720 754 784 722 760 762 726 788 764 768 728 780
-@days Sat Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Sat Mon,Tue,Wed,Thu,Fri Mon,Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Sun,Mon Sun,Mon Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun Sun,Mon Tue,Wed,Thu,Fri,Sat Sun Sun Tue,Wed,Thu,Fri,Sat Sun,Mon Sun Sun Tue,Wed,Thu,Fri,Sat Sun,Mon
+@days Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Sun,Mon Sun,Mon Tue,Wed,Thu,Fri Sat Tue,Wed,Thu,Fri,Sat Sun,Mon Tue,Wed,Thu,Fri,Sat Sun Sun,Mon Tue,Wed,Thu,Fri,Sat Sun Sun Tue,Wed,Thu,Fri,Sat Sun,Mon Sun Sun Tue,Wed,Thu,Fri,Sat Sun,Mon
 @start 4.41a 4.45a 5.33a 5.37a 5.38a 5.46a 5.49a 6.15a 6.43a 6.44a 6.55a 7.55a 8.19a 11.15a 11.16a 11.25a 12.10p 12.24p 1.46p 3.40p 3.49p 4.04p 6.17p 6.27p 6.27p 6.29p 8.21p 8.11p 8.44p 8.45p
 @section A E
 0.0 | Bay Head Junction | 4.41 4.45 5.33 5.37 5.38 5.46 5.49 6.15 6.43 6.44 6.55 7.55 8.19 11.15 11.16 11.25 12.10 12.24 1.46 3.40 3.49 4.04 6.17 . 6.27 6.29 . 8.11 8.44 8.45

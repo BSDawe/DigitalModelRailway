@@ -1,0 +1,163 @@
+# Central Railroad Company of New Jersey, Official Guide, May 1948, page 379 (Brendan's images, 23 Dec 2026): Tables 3 (Red Bank - Lakewood - Lakehurst - Barnegat), 4 (Newark - Kearny), 6 (Sound Shore Branch), 7 (South Branch, Somerville - Flemington), 8 (Matawan - Freehold), April 25, 1948. EASTERN STANDARD TIME.
+# Lakehurst - Vineland - Bridgeton - Bowentown: freight service only. Monday July 5 is a holiday: the trains signed 'also runs holidays' (4251, 4268) run, those that 'will not run holidays' do not.
+# Combined columns: the second number (4625, 4623, 4509, 4505, 4606, 4516, 4522) is the branch train, change at Red Bank (z, u): the main-line trains are in Table 13. 4251, 4227 and 4268 run through (4227 on Fridays only, July 2 to September 3; 4625 not on those Fridays).
+# y: Public Service motor coach from Lakewood to Barnegat with 4509, 4505, 4522: left out. u, f: on notice.
+# Table 6: 7309 and 7312 run through from and to Newark; New York and Elizabeth times of the others are connections. Table 7: change at Somerville; 2709 has two columns (Saturdays, other days) with the same times. Table 8: change at Matawan but 4927 and 4902, through (Table 13).
+# Table 4: only the leaving times are printed (Broad Street, Ferry Street 2 and East Ferry Street 4 minutes later): the rest is estimated. Mondays to Fridays, not on holidays.
+
+@table c3s Red Bank - Barnegat
+@cols 4251 4625 4227 4623 4509 4505
+@days Mon,Sun Tue,Wed,Thu Fri Tue,Wed,Thu,Fri,Sat Sat Tue,Wed,Thu,Fri,Sat
+@start 7.15a 5.25p 4.05p 4.55p 12.39p 8.55a
+@section A E
+0.0 | New York (Liberty Street) | 7.15 - 4.05 - - -
+1.0 | Jersey City | 7.30 - 4.17 - - -
+10.6 | Elizabethport | 7.46 - 4.33 - - -
+22.1 | Perth Amboy | 8.03 - - - - -
+29.3 | Matawan | 8.14 - - - - -
+39.1 | Red Bank | 8.26 5.25 5.09 4.55 12.39 8.55
+40.9 | Shrewsbury | - - - - - 9.01
+42.4 | Eatontown | - 5.32 5.21 5.03 12.46 9.08
+49.1 | Earle | f8.43 f5.43 f5.32 f5.14 f12.56 f9.18
+51.8 | Farmingdale | 8.48 5.48 5.39 5.19 1.01 9.25
+54.5 | Maxim | f8.53 f5.52 f5.43 f5.23 - f9.29
+59.0 | Lakewood ar | 9.03 6.03 5.52 5.34 1.16 9.35
+59.0 | Lakewood lv | 9.03 6.03 5.52 5.34 1.16 9.45
+62.3 | South Lakewood | f9.09 f6.10 f5.59 f5.41 f1.22 f9.51
+66.9 | Lakehurst ar | 9.16 6.16 6.05 5.47 1.28 9.57
+66.9 | Lakehurst lv | 9.22 6.20 6.09 5.51 - -
+74.3 | Toms River | 9.41 6.35 6.24 6.06 - -
+75.2 | Beachwood | 9.44 6.37 6.26 6.08 - -
+78.4 | Pinewald | 9.51 6.43 6.32 6.14 - -
+80.4 | Lanoka Harbor | 9.56 f6.48 f6.37 f6.19 - -
+82.6 | Forked River | 10.02 6.53 6.42 6.24 - -
+86.0 | Waretown | 10.10 6.59 6.48 6.30 - -
+89.0 | Barnegat | 10.19 7.06 6.55 6.37 - -
+
+@table c3n Barnegat - Red Bank
+@cols 4606 4516 4522 4268
+@days Tue,Wed,Thu,Fri,Sat Sat Tue,Wed,Thu,Fri,Sat Mon,Sun
+@start 5.02a 10.17a 2.47p 5.46p
+@section A E
+0.0 | Barnegat | 5.02 - - 5.46
+3.0 | Waretown | 5.09 - - 5.53
+6.4 | Forked River | 5.15 - - 6.01
+8.6 | Lanoka Harbor | f5.20 - - 6.07
+10.6 | Pinewald | 5.25 - - 6.12
+13.8 | Beachwood | 5.31 - - 6.19
+14.7 | Toms River | 5.33 - - 6.22
+22.1 | Lakehurst ar | 5.48 - - 6.36
+22.1 | Lakehurst lv | 5.52 10.17 2.47 6.40
+26.7 | South Lakewood | f5.59 - f2.55 f6.47
+30.0 | Lakewood ar | 6.06 10.29 3.05 6.55
+30.0 | Lakewood lv | 6.06 10.29 3.05 6.55
+34.5 | Maxim | f6.12 - f3.11 f7.01
+37.2 | Farmingdale | 6.17 10.39 3.17 7.06
+39.9 | Earle | f6.21 - f3.21 f7.12
+46.6 | Eatontown | 6.31 - 3.32 -
+48.1 | Shrewsbury | f6.34 10.54 - -
+49.9 | Red Bank | 6.40 - 3.38 7.28
+59.7 | Matawan | - 11.02 - -
+66.9 | Perth Amboy | - - - -
+78.4 | Elizabethport | - - - 8.07
+88.0 | Jersey City | - - - 8.24
+89.0 | New York (Liberty Street) | - - - 8.40
+
+@table c4e Newark - Kearny
+@cols K1x K2x K3x K4x K5x
+@days Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri
+@start 5.29a 6.02a 6.30a 6.58a 7.25a
+@section A E
+0.0 | Newark (Broad Street) | 5.29 6.02 6.30 6.58 7.25
+0.6 | Newark (Ferry Street) | ~5.31 ~6.04 ~6.32 ~7.00 ~7.27
+1.3 | Newark (East Ferry Street) | ~5.33 ~6.06 ~6.34 ~7.02 ~7.29
+2.5 | Newark Transfer | ~5.37 ~6.10 ~6.38 ~7.06 ~7.33
+3.3 | Kearny | ~5.40 ~6.13 ~6.41 ~7.09 ~7.36
+
+@table c4w Kearny - Newark
+@cols K6x K7x K8x
+@days Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri
+@start 2.56p 3.50p 4.27p
+@section A E
+0.0 | Kearny | 2.56 3.50 4.27
+0.8 | Newark Transfer | ~2.59 ~3.53 ~4.30
+2.0 | Newark (East Ferry Street) | ~3.03 ~3.57 ~4.34
+2.7 | Newark (Ferry Street) | ~3.05 ~3.59 ~4.36
+3.3 | Newark (Broad Street) | ~3.07 ~4.01 ~4.38
+
+@table c6s Elizabethport - Chrome
+@cols 7309 1205 1203 1201
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat
+@start 2.10p 2.07p 6.36a 5.26a
+@section A E
+5.6 | Newark (Broad Street) | 2.10 - - -
+10.6 | Elizabethport | 2.34 2.07 6.36 5.26
+14.2 | Grasselli | 2.44 2.17 6.55 5.41
+15.4 | Warners | 2.48 2.21 6.59 5.46
+16.7 | Carteret | 2.53 2.26 7.06 5.53
+17.2 | Liebigs Lane | f2.58 - f7.16 f5.58
+17.7 | Chrome | 3.00 2.36 7.18 6.00
+
+@table c6n Chrome - Elizabethport
+@cols 1200 1202 1402 7312
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat
+@start 6.13a 7.37a 3.08p 4.00p
+@section A E
+0.0 | Chrome | 6.13 7.37 3.08 4.00
+0.5 | Liebigs Lane | f6.14 f7.38 f3.09 f4.01
+1.0 | Carteret | 6.18 7.42 3.12 4.05
+2.3 | Warners | 6.24 7.48 3.17 4.10
+3.5 | Grasselli | 6.28 7.53 3.21 4.16
+7.1 | Elizabethport | 6.40 8.04 3.33 4.27
+12.1 | Newark (Broad Street) | - - - 5.01
+
+@table c7w Somerville - Flemington
+@cols 2709 2705
+@days Tue,Wed,Thu,Fri,Sat Sat
+@start 5.26p 1.33p
+@section A E
+35.6 | Somerville | 5.26 1.33
+38.2 | Royce | f5.32 1.39
+41.0 | Flagtown | 5.37 1.44
+43.3 | Neshanic | 5.42 1.49
+47.5 | Three Bridges | 5.51 1.59
+51.1 | Flemington | 5.58 2.06
+
+@table c7e Flemington - Somerville
+@cols 2700 2706
+@days Tue,Wed,Thu,Fri,Sat Sat
+@start 5.42a 3.04p
+@section A E
+0.0 | Flemington | 5.42 3.04
+3.6 | Three Bridges | 5.49 3.11
+7.8 | Neshanic | 5.59 3.21
+10.1 | Flagtown | 6.04 3.26
+12.9 | Royce | f6.09 f3.31
+15.5 | Somerville | 6.20 3.40
+
+@table c8s Matawan - Freehold
+@cols 4919 4927
+@days Sat Tue,Wed,Thu,Fri
+@start 5.31p 5.28p
+@section A E
+29.3 | Matawan | 5.31 5.28
+30.9 | Freneau | 5.34 5.31
+32.5 | Morganville | 5.38 5.35
+34.6 | Wickatunk | f5.42 f5.39
+35.8 | Bradevelt | f5.45 f5.42
+37.3 | Marlboro | 5.49 5.46
+41.4 | Freehold | 5.58 5.55
+
+@table c8n Freehold - Matawan
+@cols 4902
+@days Tue,Wed,Thu,Fri,Sat
+@start 5.59a
+@section A E
+0.0 | Freehold | 5.59
+4.1 | Marlboro | f6.07
+5.6 | Bradevelt | f6.11
+6.8 | Wickatunk | f6.14
+8.9 | Morganville | f6.17
+10.5 | Freneau | 6.21
+12.1 | Matawan | 6.34
+

@@ -1,0 +1,401 @@
+{
+"_pt": {
+"Jersey City": [
+-74.035681,
+40.707375
+],
+"Elizabethport": [
+-74.1845,
+40.6587
+],
+"Elizabeth": [
+-74.21625,
+40.667319
+],
+"Plainfield": [
+-74.420605,
+40.618196
+],
+"Bound Brook": [
+-74.538926,
+40.56056
+],
+"Somerville": [
+-74.6135,
+40.5662
+],
+"High Bridge": [
+-74.8955,
+40.667
+],
+"Phillipsburg": [
+-75.1985,
+40.6885
+],
+"Easton": [
+-75.2085,
+40.6872
+],
+"Bethlehem": [
+-75.3785,
+40.6168
+],
+"Allentown": [
+-75.459025,
+40.6035
+],
+"Bethlehem (Reading Sta.)": [
+-75.383772,
+40.613592
+],
+"Mauch Chunk": [
+-75.7407,
+40.8712
+],
+"White Haven": [
+-75.7725,
+41.0585
+],
+"Wilkes-Barre": [
+-75.8785,
+41.2425
+],
+"Scranton": [
+-75.6705,
+41.407
+],
+"Flemington": [
+-74.8624,
+40.5039
+],
+"Freehold": [
+-74.2708,
+40.2582
+],
+"Barnegat": [
+-74.224,
+39.754
+],
+"Toms River": [
+-74.199,
+39.951
+],
+"Lakehurst": [
+-74.308,
+40.013
+],
+"Lakewood": [
+-74.2145,
+40.0905
+],
+"Newark (Broad Street)": [
+-74.1722,
+40.7334
+],
+"Kearny": [
+-74.112,
+40.7185
+],
+"Highlands": [
+-73.9862,
+40.3995
+],
+"Atlantic Highlands": [
+-74.0385,
+40.415
+],
+"Chrome": [
+-74.2242,
+40.57
+],
+"Perth Amboy": [
+-74.273667,
+40.509535
+],
+"South Amboy": [
+-74.281052,
+40.485575
+],
+"Matawan": [
+-74.2261,
+40.421732
+],
+"Red Bank": [
+-74.07458,
+40.348365
+],
+"Long Branch": [
+-73.988258,
+40.297267
+],
+"Asbury Park-Ocean Grove": [
+-74.014555,
+40.215875
+],
+"Belmar": [
+-74.027833,
+40.179062
+],
+"Sea Girt": [
+-74.043416,
+40.128775
+],
+"Point Pleasant": [
+-74.048106,
+40.092392
+],
+"Bay Head Junction": [
+-74.046134,
+40.077413
+],
+"Middletown": [
+-74.11902,
+40.392516
+],
+"Little Silver-Oceanport": [
+-74.040823,
+40.326632
+],
+"Branchport": [
+-74.002353,
+40.306852
+],
+"West End-West Long Branch": [
+-73.989348,
+40.285567
+],
+"Elberon-Oakhurst": [
+-73.997221,
+40.265922
+],
+"Deal": [
+-74.004172,
+40.244792
+],
+"Allenhurst": [
+-74.00683,
+40.237356
+],
+"North Asbury Park": [
+-74.011089,
+40.225512
+],
+"Bradley Beach": [
+-74.019176,
+40.20302
+],
+"Avon-by-the-Sea": [
+-74.023889,
+40.189975
+],
+"Spring Lake": [
+-74.035958,
+40.148312
+],
+"Manasquan": [
+-74.048316,
+40.119308
+]
+},
+"001": {
+"tables": [
+"c1w",
+"c1e"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"01p": {
+"tables": [
+"c1wp",
+"c1ep"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"01s": {
+"tables": [
+"c1ws",
+"c1es"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"002": {
+"tables": [
+"c2w",
+"c2ws",
+"c2e",
+"c2es"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"02n": {
+"tables": [
+"c2wn"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"02m": {
+"tables": [
+"c2en"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"02k": {
+"tables": [
+"c2wk"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"02l": {
+"tables": [
+"c2ek"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"003": {
+"tables": [
+"c3s",
+"c3n"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"004": {
+"tables": [
+"c4e",
+"c4w"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"006": {
+"tables": [
+"c6s",
+"c6n"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"007": {
+"tables": [
+"c7w",
+"c7e"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"008": {
+"tables": [
+"c8s",
+"c8n"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"013": {
+"tables": [
+"c13s",
+"c13t",
+"c13u",
+"c13n",
+"c13v"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"13n": {
+"tables": [
+"c13sn",
+"c13tn",
+"c13un",
+"c13nn",
+"c13vn"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"13k": {
+"tables": [
+"c13nk"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"014": {
+"tables": [
+"c14s",
+"c14n"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+},
+"14w": {
+"tables": [
+"c14w",
+"c14e"
+],
+"drop": [
+"New York (Liberty Street)"
+],
+"states": "NJ PA",
+"nocity": 1
+}
+}

@@ -5,6 +5,7 @@ H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = 
 import networkx as nx
 SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': tools/rdg_lines.py runs this for the Reading
 if SYS == 'rdg': import rdg_track as prr_track
+elif SYS == 'cnj': import cnj_track as prr_track                    # tools/cnj_lines.py, the Central R.R. of New Jersey
 else: import prr_track
 from prr_check import load
 from shapely.geometry import LineString

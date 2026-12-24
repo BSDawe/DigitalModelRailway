@@ -1,0 +1,82 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 3 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3303 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=3305 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=3313 dir=down days="Sat" kind=passenger
+#train col=c3 num=3307 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=3309 dir=down days="Sat" kind=passenger
+#train col=c5 num=3315 dir=down days="Sat" kind=passenger
+#train col=c6 num=3319 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c7 num=3323 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c8 num=3302 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=3304 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c10 num=3306 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c11 num=3308 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c12 num=3308 dir=up days="Sat" kind=passenger
+#train col=c13 num=3314 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c14 num=3316 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c15 num=3322 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c16 num=3324 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c17 num=3330 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c18 num=3325 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c19 num=3327 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c20 num=3331 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c21 num=3333 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c22 num=3373 dir=down days="Mon,Sun" kind=passenger
+#train col=c23 num=3377 dir=down days="Mon,Sun" kind=passenger
+#train col=c24 num=3375 dir=down days="Mon,Sun" kind=passenger
+#train col=c25 num=3379 dir=down days="Mon,Sun" kind=passenger
+#train col=c26 num=3381 dir=down days="Mon,Sun" kind=passenger
+#train col=c27 num=3376 dir=up days="Mon,Sun" kind=passenger
+#train col=c28 num=3380 dir=up days="Mon,Sun" kind=passenger
+#train col=c29 num=3394 dir=up days="Mon,Sun" kind=passenger
+#train col=c30 num=3384 dir=up days="Mon,Sun" kind=passenger
+#train col=c31 num=3386 dir=up days="Mon,Sun" kind=passenger
+#train col=c32 num=3203 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c33 num=3200 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c34 num=3204 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c35 num=3326 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c36 num=3275 dir=down days="Mon,Sun" kind=passenger
+#train col=c37 num=3270 dir=up days="Mon,Sun" kind=passenger
+#train col=c38 num=4927 dir=down days="Sat" kind=passenger
+#train col=c39 num=3201 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c40 num=3103 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c41 num=3106 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c42 num=3105 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c43 num=3175 dir=down days="Mon,Sun" kind=passenger
+#train col=c44 num=3176 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42,c43,c44
+0.0,"Communipaw, N.J.|CNJ_COMMUNIPAW_NJ",1,E,2.32a,7.38a,11.12a,11.12a,11.42a,12.52p,2.52p,3.52p,6.09a,7.09a,7.37a,8.08a,8.08a,9.12a,12.11p,4.59p,7.17p,9.29p,4.22p,4.42p,5.42p,8.42p,2.47a,8.33a,10.47a,3.22p,8.58p,9.07a,4.38p,6.59p,7.29p,9.04p,2.58p,6.59a,7.49p,9.22p,10.14a,6.48a,4.12p,6.20a,9.48a,4.34p,4.59p,3.48p,6.40p
+6.6,"West 8th Street (Bayonne), N.J.|CNJ_WEST_8TH_STREET_BAYONNE_NJ",0,E,,7.50a,,f11.23a,,,,,,,,,,,12.00p,,,f9.18p,,,,f8.53p,,,,,f9.09p,f8.57a,,,,,,,,,,,,,,,,,
+9.6,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,2.53a,7.58a,11.27a,11.30a,f11.58a,1.09p,f3.06p,f4.09p,5.51a,,f7.22a,f7.50a,f7.50a,8.54a,11.54a,4.44p,7.01p,9.12p,4.39p,4.58p,f5.58p,8.59p,3.03a,8.50a,11.04a,3.38p,9.15p,8.51a,4.21p,,7.12p,8.48p,3.16p,6.42a,7.30p,9.03p,10.38a,6.28a,4.42p,6.44a,10.13a,4.06p,5.27p,4.18p,6.16p
+10.5,"Elizabeth Avenue, N.J.|CNJ_ELIZABETH_AVENUE_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,3.07a,,,,,,,,,,3.19p,6.38a,7.27p,,10.41a,,4.45p,6.47a,10.17a,4.03p,5.30p,4.21p,6.13p
+11.4,"Bayway, N.J.|CNJ_BAYWAY_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6.49a,,3.59p,,,f6.09p
+13.5,"Tremley, N.J.|CNJ_TREMLEY_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f6.33a,,,f10.45a,,,6.53a,f10.21a,f3.53p,,f4.25p,f6.06p
+14.9,"West Carteret, N.J.|CNJ_WEST_CARTERET_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,f10.48a,,4.51p,6.56a,10.24a,f3.50p,f5.36p,f4.28p,f6.03p
+16.9,"Port Reading, N.J.|CNJ_PORT_READING_NJ",0,E,3.05a,,,,,,,,,,,,,,,,,,,,,,3.15a,,,,,,,,,,3.28p,6.28a,7.19p,,10.51a,6.18a,4.54p,7.00a,10.28a,3.47p,5.40p,4.32p,6.00p
+18.0,"Sewaren, N.J.|CNJ_SEWAREN_NJ",0,E,,,,,,,,,,,,,7.39a,,,,,,,,,,3.18a,,,,,,,,,,3.31p,6.26a,7.15p,f8.51p,10.53a,6.15a,4.56p,7.03a,10.32a,3.44p,5.43p,4.34p,5.57p
+19.2,"Barber, N.J.|CNJ_BARBER_NJ",0,E,,,,,,,,,,,,,,,,4.29p,,,,,,,,,,,,,,,,,3.34p,,,,f10.55a,,,7.06a,10.35a,3.41p,5.45p,4.36p,5.54p
+21.1,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,3.34a,8.15a,11.43a,11.46a,,1.25p,,,,,,,7.36a,8.38a,11.39a,4.23p,6.46p,8.56p,,5.14p,,9.16p,3.32a,,,3.54p,,8.34a,,,,8.32p,3.40p,6.19a,7.08p,8.45p,11.01a,6.09a,5.02p,7.15a,10.45a,3.36p,5.51p,4.42p,5.49p
+23.1,"South Amboy, N.J.|PRR_SOUTH_AMBOY_NJ",1,E,3.48a,8.20a,,,,,,,,,,,,8.33a,11.34a,4.18p,6.42p,8.51p,,,,9.20p,3.41a,,,3.58p,,8.29a,,,,,3.45p,6.14a,7.03p,8.31p,11.07a,6.04a,5.06p,7.30a,10.51a,3.29p,5.57p,4.48p,5.44p
+24.8,"Morgan (Laurence Harbor), N.J.|CNJ_MORGAN_LAURENCE_HARBOR_NJ",0,E,,,,,,1.32p,,,,,,,,,,,,,,,,f9.23p,,,,,,,,,,,3.48p,6.11a,f6.59p,,,f6.00a,5.09p,f7.34a,f10.54a,,6.01p,f4.51p,f5.40p
+27.1,"Cliffwood, N.J.|CNJ_CLIFFWOOD_NJ",0,E,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.51p,,f6.55p,,,f5.56a,5.12p,7.38a,f10.58a,,6.05p,f4.54p,f5.36p
+28.3,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,4.03a,8.31a,11.55a,12.00p,,1.40p,,,5.23a,6.28a,,7.25a,7.25a,8.24a,11.25a,4.06p,6.33p,8.42p,,5.25p,6.23p,9.29p,3.52a,9.16a,,4.07p,9.41p,8.19a,,,6.45p,,3.55p,6.05a,6.50p,8.22p,11.17a,5.52a,5.16p,7.42a,11.03a,3.16p,6.10p,4.58p,5.33p
+30.1,"Hazlet, N.J.|CNJ_HAZLET_NJ",0,E,4.07a,,,,,,,,5.19a,6.23a,,,,,,,,,,5.29p,,,,,,,,,,,,,3.59p,,f6.47p,8.15p,,5.47a,,,,,,,
+34.3,"Middletown, N.J.|PRR_MIDDLETOWN_NJ",0,E,4.14a,,,,,1.47p,,,5.13a,6.17a,6.51a,,,,,,,,5.09p,5.34p,6.30p,f9.36p,,,,,f9.48p,,,,,,4.05p,5.55a,f6.41p,8.08p,,5.41a,,,,,,,
+38.1,"Red Bank, N.J.|PRR_RED_BANK_NJ",1,E,4.37a,8.47a,12.07p,12.14p,12.33p,1.55p,3.42p,4.48p,5.06a,6.11a,6.45a,7.13a,7.13a,8.11a,11.13a,3.52p,6.21p,8.28p,5.15p,5.41p,6.36p,9.42p,4.12a,9.28a,,4.20p,9.55p,8.05a,3.44p,6.07p,6.32p,8.09p,4.12p,5.49a,6.35p,8.00p,11.29a,5.35a,,,,,,,
+40.5,"Little Silver, N.J.|PRR_LITTLE_SILVER_NJ",0,E,4.42a,,,,,1.59p,,4.52p,5.01a,6.06a,,7.09a,7.09a,8.05a,11.06a,3.45p,6.16p,,,5.45p,6.40p,9.46p,4.17a,9.32a,,4.25p,9.59p,8.00a,,,,,,,,,,,,,,,,,
+43.0,"Branchport, N.J.|PRR_BRANCHPORT_NJ",0,E,,,,,,,,4.56p,4.57a,6.01a,,,,8.00a,,,,,,5.49p,6.44p,9.50p,,,,,,,,,,,,,,,,,,,,,,,
+44.1,"Long Branch, N.J.|PRR_LONG_BRANCH_NJ",1,E,5.05a,9.01a,12.17p,12.25p,12.43p,2.08p,3.52p,5.00p,4.54a,5.58a,6.35a,7.03a,7.03a,7.57a,10.59a,3.38p,6.11p,8.19p,5.24p,5.53p,6.47p,9.54p,4.30a,9.40a,11.51a,4.31p,10.06p,7.54a,3.34p,5.58p,6.20p,7.59p,,,,,,,,,,,,,
+44.9,"West End - West Long Branch, N.J.|PRR_WEST_END_WEST_LONG_BRANCH_NJ",0,E,,,,,,,,,,5.55a,6.32a,,,7.53a,,,,,5.27p,5.56p,,,,,,,,,,,,,,,,,,,,,,,,,
+46.3,"Elberon, N.J.|PRR_ELBERON_NJ",0,E,5.09a,9.05a,,12.29p,12.47p,2.13p,3.56p,5.05p,4.50a,5.52a,6.29a,6.59a,6.59a,7.50a,10.55a,3.33p,6.07p,8.15p,5.30p,5.59p,6.51p,f9.58p,4.36a,9.44a,,4.35p,f10.10p,7.49a,3.29p,,6.15p,,,,,,,,,,,,,,
+47.8,"Deal, N.J.|PRR_DEAL_NJ",0,E,,,,,,,,,,,6.26a,,,,,,,,5.33p,,,,,,,,,,,,,,,,,,,,,,,,,,
+48.3,"Allenhurst, N.J.|PRR_ALLENHURST_NJ",0,E,5.15a,9.09a,,12.33p,12.51p,2.17p,,5.09p,4.46a,5.48a,6.24a,6.55a,6.55a,7.45a,10.51a,3.28p,6.02p,8.11p,5.35p,6.03p,6.55p,10.02p,4.41a,9.49a,,4.39p,10.14p,7.45a,3.25p,,6.11p,,,,,,,,,,,,,,
+49.1,"North Asbury Park, N.J.|PRR_NORTH_ASBURY_PARK_NJ",0,E,,,,,12.54p,,,5.12p,4.43a,5.45a,6.21a,6.52a,6.52a,7.42a,,,,,5.37p,,6.58p,10.05p,4.44a,9.52a,,,10.17p,7.42a,3.22p,,6.08p,,,,,,,,,,,,,,
+49.8,"Asbury Park and Ocean Grove, N.J.|PRR_ASBURY_PARK_AND_OCEAN_GROVE_NJ",1,E,5.37a,9.16a,12.28p,12.39p,12.57p,2.24p,4.03p,5.17p,4.41a,5.43a,6.19a,6.50a,6.50a,7.39a,10.47a,3.23p,5.57p,8.08p,5.40p,6.07p,7.01p,10.08p,4.56a,9.55a,12.01p,4.43p,10.20p,7.39a,3.19p,5.48p,6.05p,7.47p,,,,,,,,,,,,,
+50.7,"Bradley Beach, N.J.|PRR_BRADLEY_BEACH_NJ",0,E,5.40a,9.19a,12.31p,12.42p,1.00p,2.27p,,5.20p,4.38a,5.40a,6.16a,,,7.36a,10.42a,3.18p,5.54p,8.05p,5.43p,,7.04p,10.11p,5.00a,9.58a,12.04p,4.46p,10.23p,7.36a,3.15p,5.43p,6.01p,7.43p,,,,,,,,,,,,,
+51.6,"Avon-by-the-Sea (Neptune City), N.J.|PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ",0,E,5.44a,9.22a,,12.45p,,2.30p,,,4.35a,5.37a,6.13a,6.45a,6.45a,,,,,,5.45p,6.11p,,f10.14p,,10.01a,,,,7.33a,3.12p,,5.58p,7.40p,,,,,,,,,,,,,
+52.4,"Belmar, N.J.|PRR_BELMAR_NJ",1,E,5.49a,9.25a,12.35p,12.48p,1.04p,2.34p,4.09p,5.24p,4.33a,5.34a,6.11a,6.43a,6.43a,7.32a,10.38a,3.14p,5.50p,8.02p,5.48p,6.14p,7.08p,10.17p,5.05a,10.04a,12.10p,4.50p,10.27p,7.30a,3.09p,5.38p,5.55p,7.37p,,,,,,,,,,,,,
+54.5,"Spring Lake - Spring Lake Heights, N.J.|PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ",0,E,5.54a,9.30a,,12.52p,1.08p,2.39p,4.13p,5.28p,4.30a,5.30a,6.07a,6.39a,6.39a,7.28a,10.34a,3.10p,5.46p,7.58p,5.52p,6.18p,7.12p,10.21p,5.09a,10.08a,12.14p,4.54p,10.30p,7.26a,3.05p,5.35p,5.51p,7.33p,,,,,,,,,,,,,
+55.9,"Sea Girt, N.J.|PRR_SEA_GIRT_NJ",1,E,5.57a,,,12.55p,1.11p,2.42p,4.16p,5.31p,,,6.04a,,,7.25a,10.31a,3.07p,5.42p,,5.55p,6.21p,,10.24p,f5.12a,10.11a,,4.57p,,7.23a,3.02p,5.32p,5.48p,7.30p,,,,,,,,,,,,,
+56.6,"Manasquan, N.J.|PRR_MANASQUAN_NJ",1,E,6.04a,9.35a,12.41p,12.58p,1.14p,2.45p,4.19p,5.34p,4.26a,5.25a,6.02a,6.34a,6.34a,7.22a,10.29a,3.04p,5.40p,7.54p,5.58p,6.23p,7.16p,10.27p,5.15a,10.14a,12.18p,5.00p,10.35p,7.20a,2.59p,5.29p,5.45p,7.27p,,,,,,,,,,,,,
+58.6,"Point Pleasant, N.J.|PRR_POINT_PLEASANT_NJ",1,E,6.21a,9.40a,12.45p,1.02p,1.18p,2.49p,4.23p,5.38p,4.22a,5.21a,5.56a,6.30a,6.30a,7.18a,10.25a,3.00p,5.36p,7.50p,6.02p,6.27p,7.20p,10.31p,5.22a,10.18a,12.22p,5.04p,10.39p,7.16a,2.54p,5.25p,5.41p,7.23p,,,,,,,,,,,,,
+59.7,"Bay Head Junction, N.J.|PRR_BAY_HEAD_JUNCTION_NJ",1,E,6.24a,9.43a,12.48p,1.05p,1.21p,2.52p,4.26p,5.41p,4.19a,5.18a,5.53a,6.27a,6.27a,7.15a,10.22a,2.56p,5.33p,7.47p,6.05p,6.30p,7.23p,10.34p,5.30a,10.21a,12.25p,5.07p,10.42p,7.13a,2.50p,5.22p,5.38p,7.20p,,,,,,,,,,,,,

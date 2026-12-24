@@ -1,0 +1,75 @@
+# Central Railroad Company of New Jersey, Official Guide, May 1948, page 376 (Brendan's image, 23 Dec 2026; private repo scans/og1948_cnj/): Table 1, Scranton - Mauch Chunk - Allentown - Easton - New York, eastward, April 25, 1948. EASTERN STANDARD TIME.
+# Monday July 5 is a holiday (days celebrated as such): the Sunday trains run, and 2106, on holidays only.
+# 306 and 316 go to Philadelphia (Reading Terminal 6.45, 11.23 a.m.; Sunday 11.12) by the Reading's Bethlehem Branch: table c1ep. 192, 194, 2194 come from Harrisburg over the Reading (Harrisburg 7.05 a.m., 3.50 p.m.), 104 carries 190's cars (3.25 a.m.).
+# Combined columns: 200-404, change at Raritan: 4.54 there is 404's, 200 itself leaves 5.03 (Table 2). 202-7700, 202-450, 202-416, change at Somerville: 202 has a column of its own; the others are in Table 2. 276-472, change at Raritan: 276 ends there,
+# its arrival estimated (~7.28; 7.30 is 472's leaving time).
+# Signs: k (250) Saturday only; natural sign (204, the Hunterdon Hills Express) except Saturday and Sunday; u, f on notice. Not entered: a, b, r, black dot (Newark and West 8th Street by another train), black square (local connections), z (106 to Philadelphia, Saturday, change of station at Bethlehem).
+
+@table c1es Scranton - Mauch Chunk - Allentown
+@cols 306 104 316 106 2106 144
+@days daily Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Mon Mon,Sun
+@start 12.35a 6.05a 6.20a 11.10a 11.10a 5.05p
+@section A E
+0.0 | Scranton | 12.35 - 6.20 - - -
+10.1 | Pittston | - - - - - -
+18.5 | Wilkes-Barre | 1.54 - 7.00 - - -
+21.8 | Ashley | - - 7.08 - - -
+35.7 | Penobscot | - - - - - -
+48.7 | White Haven | - - 7.50 - - -
+73.2 | Mauch Chunk | 3.40 6.05 8.27 11.10 11.10 5.05
+76.3 | Lehighton | - 6.11 8.32 11.17 11.17 5.10
+77.1 | Weissport | - 6.14 - 11.20 11.20 -
+79.0 | Parryville | - 6.18 - 11.24 11.24 -
+80.0 | Bowmanstown | - 6.21 - 11.27 11.27 5.16
+82.9 | Palmerton | - 6.30 8.42 11.34 11.34 5.22
+83.5 | Lehigh Gap | - - - f11.36 f11.36 -
+86.4 | Walnutport (Slatington) | - 6.38 - 11.41 11.41 5.29
+88.6 | Lockport | - - - f11.44 f11.44 -
+91.2 | Treichler | - 6.46 - 11.48 11.48 5.38
+95.5 | Siegfried | - 6.54 - 11.55 11.55 -
+96.5 | Northampton | - 6.58 f9.02 12.01 12.01 5.48
+98.6 | Catasauqua | - 7.06 - 12.07 12.07 -
+102.5 | Allentown ar | 4.21 7.15 9.13 12.15 12.15 5.58
+
+@table c1ep Philadelphia trains, Allentown - Bethlehem
+@cols 306 316
+@days daily daily
+@start 4.38a 9.13a
+@section A E
+0.0 | Allentown lv | 4.38 9.13
+5.0 | Bethlehem (Reading Sta.) | 4.51 9.28
+
+@table c1e Allentown - Easton - New York
+@cols 200 202 250 204 104 192 106 2106 194 276 278 2194
+@days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat daily Tue,Wed,Thu,Fri,Sat Mon Tue,Wed,Thu,Fri,Sat Mon,Sun Mon,Sun Mon,Sun
+@start 3.55a 5.35a 6.02a 6.14a 7.30a 9.24a 12.30p 12.30p 6.15p 6.50a 6.15p 6.13p
+@section A E
+102.5 | Allentown lv | - - - - 7.30 9.24 12.30 12.30 6.15 - - 6.13
+107.5 | Bethlehem | - - - - 7.44 9.40 12.49 12.49 6.33 - - 6.29
+110.4 | Freemansburg | - - - - - - 12.54 12.54 - - - -
+119.0 | Easton | - - - - 8.11 9.59 1.19 1.16 6.55 - - 6.48
+119.7 | Phillipsburg | - - - - 8.14 10.02 1.22 1.20 6.58 - - 6.51
+127.1 | Bloomsbury | - - - - 8.25 - 1.32 1.30 - - - -
+131.8 | Ludlow-Asbury | - - - - 8.32 - 1.39 1.37 - - - -
+135.2 | Hampton | 3.55 5.35 6.02 6.14 8.38 - 1.44 1.42 - 6.50 6.15 -
+136.7 | Glen Gardner | 3.59 5.39 6.06 6.18 8.41 - 1.47 1.45 - 6.53 6.18 -
+139.6 | High Bridge | 4.05 5.46 6.12 6.24 8.48 10.28 1.53 1.51 7.24 6.59 6.24 7.16
+141.4 | Annandale | 4.09 5.50 6.17 6.29 8.52 - 1.57 1.55 - 7.03 6.27 -
+143.8 | Lebanon | 4.14 5.55 6.22 6.34 8.57 - 2.02 2.00 - 7.07 6.31 -
+147.6 | White House | 4.21 6.01 6.29 6.41 9.03 - 2.08 2.06 - 7.13 6.37 -
+152.5 | North Branch | 4.30 6.09 6.37 6.49 9.11 - 2.16 2.14 - 7.21 6.45 -
+156.0 | Raritan | 5.03 6.16 6.43 6.56 9.18 - 2.21 2.19 - ~7.28 6.51 -
+157.2 | Somerville | - 6.20 6.46 6.59 9.21 10.48 2.24 2.23 7.45 - 6.54 7.37
+161.6 | Bound Brook | - 6.29 6.56 7.09 9.29 10.55 - - 7.52 - 7.03 7.44
+165.9 | Dunellen | - - 7.03 7.15 9.35 - - - - - 7.10 -
+168.7 | Plainfield | - 6.42 7.12 7.22 9.41 11.04 2.39 2.39 8.02 - 7.15 7.54
+171.2 | Fanwood-Scotch Plains | - - 7.19 - - - - - - - - -
+173.3 | Westfield | - - 7.24 - 9.49 - - - - - 7.22 -
+175.6 | Cranford | - - 7.30 - 9.54 - - - - - 7.27 -
+177.8 | Roselle-Roselle Park | - - - - 9.59 - - - - - - -
+180.3 | Elizabeth | - - 7.38 - 10.06 11.17 2.54 2.54 8.17 - 7.34 8.09
+182.2 | Elizabethport | - - - - 10.10 11.21 2.58 2.58 - - 7.38 8.13
+185.2 | West 8th Street (Bayonne) | - - - - 10.17 - - - 8.26 - 7.45 -
+191.8 | Jersey City | - 7.17 7.57 7.52 10.31 11.35 3.13 3.13 8.36 - 7.56 8.28
+192.8 | New York (Liberty Street) | - 7.29 8.10 8.04 10.43 11.47 3.25 3.25 8.50 - 8.08 8.40
+

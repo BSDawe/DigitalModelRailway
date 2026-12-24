@@ -1,0 +1,25 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 8 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4927 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=4902 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=4919 dir=down days="Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Communipaw, N.J.|CNJ_COMMUNIPAW_NJ",1,E,4.12p,7.37a,
+9.6,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,4.42p,7.17a,
+10.5,"Elizabeth Avenue, N.J.|CNJ_ELIZABETH_AVENUE_NJ",0,E,4.45p,7.13a,
+11.4,"Bayway, N.J.|CNJ_BAYWAY_NJ",0,E,,7.09a,
+13.5,"Tremley, N.J.|CNJ_TREMLEY_NJ",0,E,,f7.06a,
+14.9,"West Carteret, N.J.|CNJ_WEST_CARTERET_NJ",0,E,4.51p,f7.03a,
+16.9,"Port Reading, N.J.|CNJ_PORT_READING_NJ",0,E,4.54p,6.59a,
+18.0,"Sewaren, N.J.|CNJ_SEWAREN_NJ",0,E,4.56p,6.56a,
+19.2,"Barber, N.J.|CNJ_BARBER_NJ",0,E,,6.53a,
+21.1,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,5.02p,6.48a,
+23.1,"South Amboy, N.J.|PRR_SOUTH_AMBOY_NJ",1,E,5.06p,6.43a,
+24.8,"Morgan (Laurence Harbor), N.J.|CNJ_MORGAN_LAURENCE_HARBOR_NJ",0,E,5.09p,6.40a,
+27.1,"Cliffwood, N.J.|CNJ_CLIFFWOOD_NJ",0,E,5.12p,6.37a,
+28.3,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,ar 5.16p / lv 5.28p,6.34a,5.31p
+29.9,"Freneau, N.J.|CNJ_FRENEAU_NJ",0,E,5.31p,6.21a,5.34p
+31.5,"Morganville, N.J.|CNJ_MORGANVILLE_NJ",0,E,5.35p,f6.17a,5.38p
+33.6,"Wickatunk, N.J.|CNJ_WICKATUNK_NJ",0,E,f5.39p,f6.14a,f5.42p
+34.8,"Bradevelt, N.J.|CNJ_BRADEVELT_NJ",0,E,f5.42p,f6.11a,f5.45p
+36.3,"Marlboro, N.J.|CNJ_MARLBORO_NJ",0,E,5.46p,f6.07a,5.49p
+40.4,"Freehold, N.J.|CNJ_FREEHOLD_NJ",1,E,5.55p,5.59a,5.58p

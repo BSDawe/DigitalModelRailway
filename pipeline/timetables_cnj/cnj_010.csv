@@ -1,0 +1,32 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 10 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4251 dir=down days="Mon,Sun" kind=passenger
+#train col=c1 num=4227 dir=down days="Fri" kind=passenger
+#train col=c2 num=4268 dir=up days="Mon,Sun" kind=passenger
+#train col=c3 num=4625 dir=down days="Tue,Wed,Thu" kind=passenger
+#train col=c4 num=4623 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=4606 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=4516 dir=up days="Sat" kind=passenger
+#train col=c7 num=4509 dir=down days="Sat" kind=passenger
+#train col=c8 num=4505 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c9 num=4522 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Communipaw, N.J.|CNJ_COMMUNIPAW_NJ",1,E,7.30a,4.17p,8.24p,,,,,,,
+9.6,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,7.46a,4.33p,8.07p,,,,,,,
+21.1,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,8.03a,,,,,,,,,
+28.3,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,8.14a,,,,,,11.02a,,,
+38.1,"Red Bank, N.J.|PRR_RED_BANK_NJ",1,E,8.26a,5.09p,7.28p,5.25p,4.55p,6.40a,,12.39p,8.55a,3.38p
+39.9,"Shrewsbury, N.J.|CNJ_SHREWSBURY_NJ",0,E,,,,,,f6.34a,10.54a,,9.01a,
+41.4,"Eatontown, N.J.|CNJ_EATONTOWN_NJ",0,E,,5.21p,,5.32p,5.03p,6.31a,,12.46p,9.08a,3.32p
+48.1,"Earle, N.J.|CNJ_EARLE_NJ",0,E,f8.43a,f5.32p,f7.12p,f5.43p,f5.14p,f6.21a,,f12.56p,f9.18a,f3.21p
+50.8,"Farmingdale, N.J.|CNJ_FARMINGDALE_NJ",0,E,8.48a,5.39p,7.06p,5.48p,5.19p,6.17a,10.39a,1.01p,9.25a,3.17p
+53.5,"Maxim, N.J.|CNJ_MAXIM_NJ",0,E,f8.53a,f5.43p,f7.01p,f5.52p,f5.23p,f6.12a,,,f9.29a,f3.11p
+58.0,"Lakewood, N.J.|CNJ_LAKEWOOD_NJ",1,E,9.03a,5.52p,6.55p,6.03p,5.34p,6.06a,10.29a,1.16p,ar 9.35a / lv 9.45a,3.05p
+61.3,"South Lakewood, N.J.|CNJ_SOUTH_LAKEWOOD_NJ",0,E,f9.09a,f5.59p,f6.47p,f6.10p,f5.41p,f5.59a,,f1.22p,f9.51a,f2.55p
+65.9,"Lakehurst, N.J.|CNJ_LAKEHURST_NJ",1,E,ar 9.16a / lv 9.22a,ar 6.05p / lv 6.09p,ar 6.36p / lv 6.40p,ar 6.16p / lv 6.20p,ar 5.47p / lv 5.51p,ar 5.48a / lv 5.52a,10.17a,1.28p,9.57a,2.47p
+73.3,"Toms River, N.J.|CNJ_TOMS_RIVER_NJ",1,E,9.41a,6.24p,6.22p,6.35p,6.06p,5.33a,,,,
+74.2,"Beachwood, N.J.|CNJ_BEACHWOOD_NJ",0,E,9.44a,6.26p,6.19p,6.37p,6.08p,5.31a,,,,
+77.4,"Pinewald, N.J.|CNJ_PINEWALD_NJ",0,E,9.51a,6.32p,6.12p,6.43p,6.14p,5.25a,,,,
+79.4,"Lanoka Harbor, N.J.|CNJ_LANOKA_HARBOR_NJ",0,E,9.56a,f6.37p,6.07p,f6.48p,f6.19p,f5.20a,,,,
+81.6,"Forked River, N.J.|CNJ_FORKED_RIVER_NJ",0,E,10.02a,6.42p,6.01p,6.53p,6.24p,5.15a,,,,
+85.0,"Waretown, N.J.|CNJ_WARETOWN_NJ",0,E,10.10a,6.48p,5.53p,6.59p,6.30p,5.09a,,,,
+88.0,"Barnegat, N.J.|CNJ_BARNEGAT_NJ",1,E,10.19a,6.55p,5.46p,7.06p,6.37p,5.02a,,,,

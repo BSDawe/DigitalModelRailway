@@ -1,0 +1,41 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 5 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4005 dir=down days="Sat" kind=passenger
+#train col=c1 num=4017 dir=down days="Sat" kind=passenger
+#train col=c2 num=4009 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=4011 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c4 num=4000 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=4002 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c6 num=4004 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=4008 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=4019 dir=down days="Sat" kind=passenger
+#train col=c9 num=4015 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c10 num=4051 dir=down days="Mon,Sun" kind=passenger
+#train col=c11 num=4053 dir=down days="Mon,Sun" kind=passenger
+#train col=c12 num=4055 dir=down days="Mon,Sun" kind=passenger
+#train col=c13 num=4050 dir=up days="Mon,Sun" kind=passenger
+#train col=c14 num=4060 dir=up days="Mon,Sun" kind=passenger
+#train col=c15 num=4070 dir=up days="Mon,Sun" kind=passenger
+#train col=c16 num=4057 dir=down days="Mon,Sun" kind=passenger
+#train col=c17 num=4052 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17
+0.0,"Communipaw, N.J.|CNJ_COMMUNIPAW_NJ",1,E,12.38p,2.22p,3.33p,3.57p,6.03a,7.06a,7.44a,8.18a,4.42p,4.50p,8.53a,11.32a,8.28p,4.21p,8.58p,10.31p,9.14a,7.18p
+6.6,"West 8th Street (Bayonne), N.J.|CNJ_WEST_8TH_STREET_BAYONNE_NJ",0,E,,2.33p,,,,,,,,,f9.03a,11.43a,,f4.10p,f8.47p,10.20p,f9.24a,f7.08p
+9.6,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,12.55p,2.39p,f3.51p,f4.13p,5.47a,6.48a,7.28a,8.01a,4.58p,5.09p,9.09a,11.50a,8.54p,4.03p,8.41p,10.13p,9.30a,7.02p
+10.5,"Elizabeth Avenue, N.J.|CNJ_ELIZABETH_AVENUE_NJ",0,E,,,,,5.43a,,,,,,,,8.57p,,,,,
+16.9,"Port Reading, N.J.|CNJ_PORT_READING_NJ",0,E,,,,,5.35a,,,,,,,11.59a,9.05p,,,,,
+18.0,"Sewaren, N.J.|CNJ_SEWAREN_NJ",0,E,,,,4.24p,5.32a,,,7.49a,,,,12.03p,9.09p,,,,,
+21.1,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,,2.55p,,4.32p,5.26a,,,7.43a,5.15p,,,12.09p,9.16p,3.46p,,,,
+23.1,"South Amboy, N.J.|PRR_SOUTH_AMBOY_NJ",1,E,,,,4.37p,5.21a,,7.10a,,5.20p,,,12.13p,9.22p,3.41p,,,,
+24.8,"Morgan (Laurence Harbor), N.J.|CNJ_MORGAN_LAURENCE_HARBOR_NJ",0,E,,,,,5.18a,,,,,,,f12.16p,f9.25p,,,,,
+27.1,"Cliffwood, N.J.|CNJ_CLIFFWOOD_NJ",0,E,,,,,f5.14a,,,,,,,f12.19p,f9.28p,,,,,
+28.3,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,ar 1.20p / lv 1.21p,ar 3.07p / lv 3.09p,ar 4.16p / lv 4.17p,ar 4.46p / lv 4.47p,ar 5.10a / lv 5.11a,ar 6.18a / lv 6.19a,ar 7.00a / lv 7.01a,ar 7.29a / lv 7.30a,ar 5.29p / lv 5.30p,ar 5.34p / lv 5.35p,ar 9.36a / lv 9.38a,ar 12.22p / lv 12.23p,ar 9.32p / lv 9.43p,ar 3.29p / lv 3.30p,ar 8.14p / lv 8.15p,ar 9.44p / lv 9.46p,,
+29.9,"Keyport, N.J.|CNJ_KEYPORT_NJ",0,E,1.26p,3.13p,4.21p,4.51p,5.05a,6.13a,6.56a,7.25a,5.34p,5.39p,9.42a,12.27p,9.47p,3.25p,8.10p,9.40p,10.01a,
+31.6,"Union Beach, N.J.|CNJ_UNION_BEACH_NJ",0,E,1.29p,3.17p,4.25p,4.55p,5.01a,6.08a,6.51a,7.21a,5.38p,5.42p,9.45a,12.30p,9.50p,3.21p,8.04p,9.36p,10.05a,6.28p
+33.7,"Keansburg, N.J.|CNJ_KEANSBURG_NJ",1,E,1.34p,3.23p,4.30p,5.01p,4.56a,6.03a,6.46a,7.16a,5.44p,5.47p,9.49a,12.35p,9.54p,3.17p,7.56p,9.29p,10.10a,6.23p
+35.6,"Port Monmouth, N.J.|CNJ_PORT_MONMOUTH_NJ",0,E,1.37p,3.27p,,5.05p,4.51a,5.58a,6.40a,,5.48p,5.50p,9.52a,12.38p,9.58p,3.13p,7.48p,9.24p,10.14a,6.16p
+36.4,"Belford, N.J.|CNJ_BELFORD_NJ",0,E,1.40p,3.30p,4.34p,5.08p,4.48a,5.55a,6.37a,7.11a,5.51p,5.53p,9.55a,12.41p,10.00p,3.10p,7.44p,9.21p,10.17a,6.13p
+38.1,"Leonardo, N.J.|CNJ_LEONARDO_NJ",0,E,1.45p,3.37p,4.38p,5.11p,4.43a,5.51a,6.33a,7.08a,5.55p,5.56p,9.59a,12.45p,10.04p,3.05p,7.38p,9.17p,10.21a,6.09p
+39.2,"Atlantic Highlands, N.J.|CNJ_ATLANTIC_HIGHLANDS_NJ",1,E,1.49p,3.41p,4.42p,5.16p,4.40a,5.47a,6.30a,7.05a,6.00p,6.01p,10.03a,12.50p,10.08p,3.02p,7.35p,9.14p,10.26a,6.06p
+40.6,"Hiltons, N.J.|CNJ_HILTONS_NJ",0,E,f1.53p,f3.45p,f4.46p,f5.19p,,,f6.26a,f7.00a,f6.04p,f6.05p,,,,,,,,
+41.8,"Water Witch, N.J.|CNJ_WATER_WITCH_NJ",0,E,1.56p,3.48p,4.48p,5.22p,4.34a,5.40a,6.23a,6.57a,6.07p,6.08p,10.10a,12.57p,10.15p,2.54p,7.27p,9.06p,10.33a,5.58p
+42.7,"Highlands, N.J.|CNJ_HIGHLANDS_NJ",1,E,1.58p,3.50p,4.50p,5.25p,4.31a,5.37a,6.20a,6.54a,6.10p,6.10p,10.13a,1.00p,10.18p,2.51p,7.23p,9.02p,10.36a,5.54p

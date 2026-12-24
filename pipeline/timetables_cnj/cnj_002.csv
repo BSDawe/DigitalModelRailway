@@ -1,0 +1,32 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 2 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3501 dir=down days="Sat" kind=passenger
+#train col=c1 num=3551 dir=down days="Sat" kind=passenger
+#train col=c2 num=3503 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=3550 dir=up days="Sat" kind=passenger
+#train col=c4 num=3561 dir=down days="Mon,Sun" kind=passenger
+#train col=c5 num=3563 dir=down days="Mon,Sun" kind=passenger
+#train col=c6 num=3562 dir=up days="Mon,Sun" kind=passenger
+#train col=c7 num=3566 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Newark (Broad Street), N.J.|CNJ_NEWARK_BROAD_STREET_NJ",1,E,7.36a,11.03a,3.30p,12.04p,7.30a,11.00a,7.08p,8.50p
+0.6,"Newark (Ferry Street), N.J.|CNJ_NEWARK_FERRY_STREET_NJ",0,E,7.38a,11.05a,,12.01p,,,,
+1.3,"Newark (East Ferry Street), N.J.|CNJ_NEWARK_EAST_FERRY_STREET_NJ",0,E,,,3.33p,,,,,
+6.2,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,7.50a,,3.43p,11.50a,,11.15a,,
+17.7,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,,,4.00p,,,,,
+24.9,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,8.17a,11.44a,4.11p,11.20a,,,,
+34.7,"Red Bank, N.J.|PRR_RED_BANK_NJ",1,E,8.30a,11.56a,4.24p,11.06a,,11.53a,6.16p,8.01p
+37.1,"Little Silver, N.J.|PRR_LITTLE_SILVER_NJ",0,E,,,4.28p,10.59a,,,,
+39.6,"Branchport, N.J.|PRR_BRANCHPORT_NJ",0,E,,,4.32p,,,,,
+40.7,"Long Branch, N.J.|PRR_LONG_BRANCH_NJ",1,E,8.40a,12.06p,4.37p,10.51a,8.28a,12.03p,6.06p,7.51p
+42.9,"Elberon, N.J.|PRR_ELBERON_NJ",0,E,,12.10p,4.41p,10.46a,,,,
+44.9,"Allenhurst, N.J.|PRR_ALLENHURST_NJ",0,E,,12.14p,4.45p,10.41a,,,,
+45.7,"North Asbury Park, N.J.|PRR_NORTH_ASBURY_PARK_NJ",0,E,,,4.48p,,,,,
+46.4,"Asbury Park and Ocean Grove, N.J.|PRR_ASBURY_PARK_AND_OCEAN_GROVE_NJ",1,E,8.52a,12.18p,4.51p,10.35a,8.40a,12.13p,5.56p,7.39p
+47.3,"Bradley Beach, N.J.|PRR_BRADLEY_BEACH_NJ",0,E,8.55a,12.21p,4.54p,10.32a,8.43a,12.16p,5.52p,7.35p
+48.2,"Avon-by-the-Sea (Neptune City), N.J.|PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ",0,E,8.58a,,4.57p,,,,,
+49.0,"Belmar, N.J.|PRR_BELMAR_NJ",1,E,9.01a,12.25p,5.00p,10.28a,8.49a,12.21p,5.47p,7.31p
+51.1,"Spring Lake - Spring Lake Heights, N.J.|PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ",0,E,9.05a,12.29p,5.04p,10.24a,8.53a,12.25p,5.43p,7.26p
+52.5,"Sea Girt, N.J.|PRR_SEA_GIRT_NJ",1,E,9.08a,,5.07p,10.21a,,,5.40p,
+53.2,"Manasquan, N.J.|PRR_MANASQUAN_NJ",1,E,9.11a,,5.10p,10.18a,8.58a,12.29p,5.37p,7.22p
+55.2,"Point Pleasant, N.J.|PRR_POINT_PLEASANT_NJ",1,E,9.15a,12.36p,5.14p,10.14a,9.02a,12.33p,5.32p,7.18p
+56.3,"Bay Head Junction, N.J.|PRR_BAY_HEAD_JUNCTION_NJ",1,E,9.18a,12.39p,5.17p,10.11a,9.05a,12.36p,5.28p,7.15p

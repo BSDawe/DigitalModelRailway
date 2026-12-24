@@ -41,6 +41,7 @@ INFO = {}
 AB = {'PA': 'Pa.', 'NJ': 'N.J.', 'NY': 'N.Y.', 'DE': 'Del.', 'MD': 'Md.', 'VA': 'Va.', 'WV': 'W. Va.', 'DC': 'D.C.', 'OH': 'Ohio', 'IN': 'Ind.', 'IL': 'Ill.', 'MI': 'Mich.', 'KY': 'Ky.', 'MO': 'Mo.'}
 ALLC = [(p[0], p[1], p[2]) for v in CITY.values() for p in v if p[2] in AB]
 def state(p):
+    if PP.SYS == 'cnj': return 'NJ' if p[0] > -75.203 else 'PA'
     if PP.SYS == 'rdg': return 'NJ' if p[0] > -74.83 else 'PA'    # the Delaware
     return min(ALLC, key=lambda c: (c[0] - p[0]) ** 2 * .59 + (c[1] - p[1]) ** 2)[2]
 HANDST = {'New York (Penna. Station)': 'NY', 'Louisville (10th and Broadway)': 'KY', 'St. Louis': 'MO', 'Camden': 'NJ', 'Broadway (Camden)': 'NJ', 'Trenton': 'NJ', 'Phillipsburg': 'NJ', 'East St. Louis': 'IL', 'Norwood (Cincinnati)': 'OH', 'Winton Place (Cincinnati)': 'OH'}
@@ -53,6 +54,13 @@ NAMEFIX = {'Newark': 'Newark (Pennsylvania Station)', 'New York (Penna. Station)
            'Baltimore (Penna. Station)': 'Baltimore (Pennsylvania Station)', 'Pittsburgh (Penna. Station)': 'Pittsburgh (Pennsylvania Station)', 'Cleveland (Penna. Station)': 'Cleveland (Pennsylvania Station)', 'Newark (Delaware)': 'Newark', 'Newark, O. (Granville)': 'Newark (Granville)', 'Dennison, O. (Uhrichsville)': 'Dennison (Uhrichsville)', 'Trenton (Clinton St.)': 'Trenton',
            'Camden': 'Camden (Federal Street)', 'Washington, Pa. (Main Street)': 'Washington (Main Street)', 'Washington, Pa. (Chestnut Street)': 'Washington (Chestnut Street)', 'Milesburg (to Bellefonte)': 'Milesburg', 'East St. Louis': 'East St. Louis (Relay Depot)'}
 if PP.SYS == 'rdg': GID, NAMEFIX = {'Bethlehem': 'LV_BETHLEHEM_PA', 'Jersey City': 'CNJ_COMMUNIPAW_NJ', **{x: 'CNJ_' + x.upper().replace(' ', '_') + '_NJ' for x in ('Elizabeth', 'Plainfield', 'Bound Brook')}}, {'Jersey City': 'Communipaw'}
+if PP.SYS == 'cnj':                                               # the New York & Long Branch's stations are the Pennsylvania's on the map too
+    _N = {'Laurence Harbor': 'Morgan (Laurence Harbor)', 'Little Silver': 'Little Silver-Oceanport', 'West End - West Long Branch': 'West End-West Long Branch', 'Elberon': 'Elberon-Oakhurst', 'Asbury Park and Ocean Grove': 'Asbury Park-Ocean Grove', 'Avon-by-the-Sea (Neptune City)': 'Avon-by-the-Sea', 'Spring Lake - Spring Lake Heights': 'Spring Lake'}
+    _P = json.load(open(os.path.join(H, 'timetables_prr', 'specs.json')))['stations']; NYLB = {}
+    for s, v in _P.items():
+        n = v['name'].rsplit(', ', 1)[0]
+        if s[:4] == 'PRR_' and s[-3:] == '_NJ' and n in ('Perth Amboy', 'South Amboy', 'Matawan', 'Middletown', 'Red Bank', 'Branchport', 'Long Branch', 'Deal', 'Allenhurst', 'North Asbury Park', 'Bradley Beach', 'Belmar', 'Sea Girt', 'Manasquan', 'Point Pleasant', 'Bay Head Junction', 'Hazlet', 'Cliffwood', *_N): NYLB[_N.get(n, n)] = (s, n, tuple(v['p']))
+    GID, NAMEFIX = {'Jersey City': 'CNJ_COMMUNIPAW_NJ', 'Allentown': 'RDG_ALLENTOWN_PA', 'Bethlehem (Reading Sta.)': 'LV_BETHLEHEM_PA', **{k: v[0] for k, v in NYLB.items()}}, {'Jersey City': 'Communipaw', 'Bethlehem (Reading Sta.)': 'Bethlehem', 'Fanwood-Scotch Plains': 'Fanwood', 'Roselle-Roselle Park': 'Roselle', **{k: v[1] for k, v in NYLB.items()}}
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
     here = next(((p, a) for p, a, x in pos.get(n, []) if x == b), None)
@@ -70,9 +78,9 @@ def station(b, n):
     st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
-    elif n in GID and (near_pt or n in ('East St. Louis', 'Delaware')): s = GID[n]
+    elif n in GID and (near_pt or PP.SYS == 'cnj' or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
-    else: s = ('RDG_' if PP.SYS == 'rdg' else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
+    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
     if s in INFO and km(INFO[s]['p'], here[0]) > 6: s += '_2'
     if s not in INFO: INFO[s] = dict(raw=n, name=nm + ', ' + AB[st], p=tuple(round(x, 6) for x in inv(*node)), node=node)
@@ -395,7 +403,7 @@ def write(L, d='timetables_prr', pfx='prr'):
         mile = [0.0]
         for a, b in zip(used_rows, used_rows[1:]):
             t = l['c'][b] - l['c'][a]; p = PM.get((st[a], st[b])); mile.append(mile[-1] + (p if p is not None and abs(p - t) < max(2.5, .15 * t) else t))
-        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d[-3:]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
+        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d[-3:]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
         for col, r, dr, un in cols:
             dd = 'daily' if len(r['days']) == 7 else 'ex Sun' if r['days'] == set(range(6)) else ','.join(DAYS[x] for x in sorted(r['days']))
             nm = r['name'].replace('"', "'"); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "passenger"}' + (f' name="{nm}"' if nm else ''))

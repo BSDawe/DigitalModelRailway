@@ -1,7 +1,7 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=733 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c1 num=732 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
-#train col=c2 num=710 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=710 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c3 num=3703 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c4 num=3707 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c5 num=3715 dir=down days="Sat" kind=motor

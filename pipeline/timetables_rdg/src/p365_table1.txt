@@ -4,6 +4,7 @@
 # Buses West Trenton - Trenton (Warren Street) not entered. Trenton (Rail): the Bound Brook locals 652 - 673 run to and from Trenton themselves (Claude's reading: the rail times fit them); other trains printed beside a rail time connect at West Trenton.
 # Signs: L as page 364; u stops on notice to agent to receive (B. & O.: for Wayne Junction and beyond; 623 at Elizabeth: black square); q stops on notice to agent for Reading Co. points; t stops on notice to discharge from C.R.R. of N.J. points; f on signal; 1613, 1659 Saturday only; 619, 671 except Saturday.
 # Left out: times signed e (change at Wayne Junction). 657 is printed from New York with 607's times to Bound Brook: 607 carries its passengers there, so 657 is entered from Bound Brook 9.57. 1659's Elizabeth 11.39 (v: another train, change at Plainfield).
+# 655, 1659, 671 start at Bound Brook: their times from New York are Jersey Central trains, 407, 251 and 417 in its own tables, arriving 5 to 19 minutes before (V488).
 @table 1bw Baltimore & Ohio trains, New York - Philadelphia
 @cols 509 27 5 1 523 3 7 511
 @days daily daily daily daily daily daily daily daily
@@ -76,13 +77,13 @@
 @table 1wb New York - Bound Brook - Trenton locals
 @cols 655 657 1659 671 673
 @days Tue,Wed,Thu,Fri,Sat Tue,Wed,Thu,Fri,Sat Sat Tue,Wed,Thu,Fri Tue,Wed,Thu,Fri,Sat
-@start 7.00a 9.57a 11.20a 2.40p 4.53p
+@start 7.58a 9.57a 12.42p 4.08p 4.53p
 @section A E
-0.0 | New York (Liberty Street) | 7.00 . 11.20 2.40 .
-1.0 | Jersey City | 7.12 . 11.32 2.53 .
-12.5 | Elizabeth | 7.29 . - 3.14 .
-24.0 | Plainfield | 7.43 . 12.09 3.40 .
-31.2 | Bound Brook ar | 7.53 . 12.23 3.53 .
+0.0 | New York (Liberty Street) | . . . . .
+1.0 | Jersey City | . . . . .
+12.5 | Elizabeth | . . . . .
+24.0 | Plainfield | . . . . .
+31.2 | Bound Brook ar | . . . . .
 31.2 | Bound Brook lv | 7.58 9.57 12.42 4.08 4.53
 41.2 | Belle Mead | 8.15 10.14 1.01 4.29 5.16
 45.5 | Skillman | 8.22 10.21 1.08 4.36 5.23

@@ -1,0 +1,1157 @@
+{
+"lines": [
+{
+"key": "cnj_001",
+"road": "cnj",
+"ends": [
+"Mauch Chunk",
+"Communipaw"
+],
+"src": [
+"001",
+"002",
+"01s"
+],
+"n": 153
+},
+{
+"key": "cnj_002",
+"road": "cnj",
+"ends": [
+"Newark (Broad Street)",
+"Bay Head Junction"
+],
+"src": [
+"13n"
+],
+"n": 8
+},
+{
+"key": "cnj_003",
+"road": "cnj",
+"ends": [
+"Communipaw",
+"Bay Head Junction"
+],
+"src": [
+"013"
+],
+"n": 45
+},
+{
+"key": "cnj_004",
+"road": "cnj",
+"ends": [
+"Highlands",
+"Newark (Broad Street)"
+],
+"src": [
+"014",
+"13n"
+],
+"n": 14
+},
+{
+"key": "cnj_005",
+"road": "cnj",
+"ends": [
+"Communipaw",
+"Highlands"
+],
+"src": [
+"013",
+"014",
+"14w"
+],
+"n": 18
+},
+{
+"key": "cnj_006",
+"road": "cnj",
+"ends": [
+"Bethlehem",
+"Scranton"
+],
+"src": [
+"01p",
+"01s"
+],
+"n": 4
+},
+{
+"key": "cnj_007",
+"road": "cnj",
+"ends": [
+"Raritan",
+"Newark (Broad Street)"
+],
+"src": [
+"02m",
+"02n"
+],
+"n": 7
+},
+{
+"key": "cnj_008",
+"road": "cnj",
+"ends": [
+"Communipaw",
+"Freehold"
+],
+"src": [
+"008",
+"013"
+],
+"n": 3
+},
+{
+"key": "cnj_009",
+"road": "cnj",
+"ends": [
+"Atlantic Highlands",
+"Kearny"
+],
+"src": [
+"014",
+"13k"
+],
+"n": 1
+},
+{
+"key": "cnj_010",
+"road": "cnj",
+"ends": [
+"Communipaw",
+"Barnegat"
+],
+"src": [
+"003"
+],
+"n": 10
+},
+{
+"key": "cnj_011",
+"road": "cnj",
+"ends": [
+"Kearny",
+"Dunellen"
+],
+"src": [
+"02k",
+"02l"
+],
+"n": 4
+},
+{
+"key": "cnj_012",
+"road": "cnj",
+"ends": [
+"Newark (Broad Street)",
+"Chrome"
+],
+"src": [
+"006"
+],
+"n": 8
+},
+{
+"key": "cnj_013",
+"road": "cnj",
+"ends": [
+"Somerville",
+"Flemington"
+],
+"src": [
+"007"
+],
+"n": 4
+},
+{
+"key": "cnj_014",
+"road": "cnj",
+"ends": [
+"Newark (Broad Street)",
+"Kearny"
+],
+"src": [
+"004"
+],
+"n": 8
+}
+],
+"stations": {
+"CNJ_COMMUNIPAW_NJ": {
+"name": "Communipaw, N.J.",
+"p": [
+-74.035681,
+40.707375
+]
+},
+"CNJ_WEST_8TH_STREET_BAYONNE_NJ": {
+"name": "West 8th Street (Bayonne), N.J.",
+"p": [
+-74.128144,
+40.654119
+]
+},
+"CNJ_ELIZABETHPORT_NJ": {
+"name": "Elizabethport, N.J.",
+"p": [
+-74.184607,
+40.658642
+]
+},
+"CNJ_ELIZABETH_NJ": {
+"name": "Elizabeth, N.J.",
+"p": [
+-74.21625,
+40.667319
+]
+},
+"CNJ_ROSELLE_NJ": {
+"name": "Roselle, N.J.",
+"p": [
+-74.263582,
+40.660929
+]
+},
+"CNJ_CRANFORD_NJ": {
+"name": "Cranford, N.J.",
+"p": [
+-74.304715,
+40.655309
+]
+},
+"CNJ_WESTFIELD_NJ": {
+"name": "Westfield, N.J.",
+"p": [
+-74.348308,
+40.649372
+]
+},
+"CNJ_FANWOOD_NJ": {
+"name": "Fanwood, N.J.",
+"p": [
+-74.385783,
+40.640588
+]
+},
+"CNJ_PLAINFIELD_NJ": {
+"name": "Plainfield, N.J.",
+"p": [
+-74.420605,
+40.618196
+]
+},
+"CNJ_DUNELLEN_NJ": {
+"name": "Dunellen, N.J.",
+"p": [
+-74.465029,
+40.589653
+]
+},
+"CNJ_BOUND_BROOK_NJ": {
+"name": "Bound Brook, N.J.",
+"p": [
+-74.538926,
+40.56056
+]
+},
+"CNJ_SOMERVILLE_NJ": {
+"name": "Somerville, N.J.",
+"p": [
+-74.613404,
+40.565942
+]
+},
+"CNJ_RARITAN_NJ": {
+"name": "Raritan, N.J.",
+"p": [
+-74.634232,
+40.57103
+]
+},
+"CNJ_NORTH_BRANCH_NJ": {
+"name": "North Branch, N.J.",
+"p": [
+-74.684271,
+40.592579
+]
+},
+"CNJ_WHITE_HOUSE_NJ": {
+"name": "White House, N.J.",
+"p": [
+-74.770587,
+40.61561
+]
+},
+"CNJ_LEBANON_NJ": {
+"name": "Lebanon, N.J.",
+"p": [
+-74.83513,
+40.636794
+]
+},
+"CNJ_ANNANDALE_NJ": {
+"name": "Annandale, N.J.",
+"p": [
+-74.878679,
+40.645178
+]
+},
+"CNJ_HIGH_BRIDGE_NJ": {
+"name": "High Bridge, N.J.",
+"p": [
+-74.895826,
+40.666781
+]
+},
+"CNJ_GLEN_GARDNER_NJ": {
+"name": "Glen Gardner, N.J.",
+"p": [
+-74.936469,
+40.692859
+]
+},
+"CNJ_HAMPTON_NJ": {
+"name": "Hampton, N.J.",
+"p": [
+-74.952504,
+40.709871
+]
+},
+"CNJ_LUDLOW_ASBURY_NJ": {
+"name": "Ludlow-Asbury, N.J.",
+"p": [
+-75.00367,
+40.68345
+]
+},
+"CNJ_BLOOMSBURY_NJ": {
+"name": "Bloomsbury, N.J.",
+"p": [
+-75.083029,
+40.653924
+]
+},
+"CNJ_PHILLIPSBURG_NJ": {
+"name": "Phillipsburg, N.J.",
+"p": [
+-75.199131,
+40.688064
+]
+},
+"CNJ_EASTON_PA": {
+"name": "Easton, Pa.",
+"p": [
+-75.208654,
+40.686942
+]
+},
+"CNJ_FREEMANSBURG_PA": {
+"name": "Freemansburg, Pa.",
+"p": [
+-75.336277,
+40.630199
+]
+},
+"CNJ_BETHLEHEM_PA": {
+"name": "Bethlehem, Pa.",
+"p": [
+-75.378276,
+40.616869
+]
+},
+"RDG_ALLENTOWN_PA": {
+"name": "Allentown, Pa.",
+"p": [
+-75.461896,
+40.603506
+]
+},
+"LV_BETHLEHEM_PA": {
+"name": "Bethlehem, Pa.",
+"p": [
+-75.383772,
+40.613592
+]
+},
+"CNJ_CATASAUQUA_PA": {
+"name": "Catasauqua, Pa.",
+"p": [
+-75.477249,
+40.652944
+]
+},
+"CNJ_NORTHAMPTON_PA": {
+"name": "Northampton, Pa.",
+"p": [
+-75.492278,
+40.680553
+]
+},
+"CNJ_SIEGFRIED_PA": {
+"name": "Siegfried, Pa.",
+"p": [
+-75.503914,
+40.692401
+]
+},
+"CNJ_TREICHLER_PA": {
+"name": "Treichler, Pa.",
+"p": [
+-75.543315,
+40.732411
+]
+},
+"CNJ_LOCKPORT_PA": {
+"name": "Lockport, Pa.",
+"p": [
+-75.578385,
+40.736442
+]
+},
+"CNJ_WALNUTPORT_SLATINGTON_PA": {
+"name": "Walnutport (Slatington), Pa.",
+"p": [
+-75.601831,
+40.757882
+]
+},
+"CNJ_LEHIGH_GAP_PA": {
+"name": "Lehigh Gap, Pa.",
+"p": [
+-75.616763,
+40.797248
+]
+},
+"CNJ_PALMERTON_PA": {
+"name": "Palmerton, Pa.",
+"p": [
+-75.62639,
+40.798093
+]
+},
+"CNJ_BOWMANSTOWN_PA": {
+"name": "Bowmanstown, Pa.",
+"p": [
+-75.669936,
+40.808181
+]
+},
+"CNJ_PARRYVILLE_PA": {
+"name": "Parryville, Pa.",
+"p": [
+-75.680166,
+40.818542
+]
+},
+"CNJ_WEISSPORT_PA": {
+"name": "Weissport, Pa.",
+"p": [
+-75.706179,
+40.836022
+]
+},
+"CNJ_LEHIGHTON_PA": {
+"name": "Lehighton, Pa.",
+"p": [
+-75.710017,
+40.847516
+]
+},
+"CNJ_MAUCH_CHUNK_PA": {
+"name": "Mauch Chunk, Pa.",
+"p": [
+-75.740659,
+40.871204
+]
+},
+"CNJ_WHITE_HAVEN_PA": {
+"name": "White Haven, Pa.",
+"p": [
+-75.772062,
+41.058744
+]
+},
+"CNJ_PENOBSCOT_PA": {
+"name": "Penobscot, Pa.",
+"p": [
+-75.866889,
+41.16286
+]
+},
+"CNJ_ASHLEY_PA": {
+"name": "Ashley, Pa.",
+"p": [
+-75.894096,
+41.213755
+]
+},
+"CNJ_WILKES_BARRE_PA": {
+"name": "Wilkes-Barre, Pa.",
+"p": [
+-75.87816,
+41.242246
+]
+},
+"CNJ_PITTSTON_PA": {
+"name": "Pittston, Pa.",
+"p": [
+-75.779423,
+41.31418
+]
+},
+"CNJ_SCRANTON_PA": {
+"name": "Scranton, Pa.",
+"p": [
+-75.672469,
+41.4061
+]
+},
+"CNJ_EAST_45TH_STREET_BAYONNE_NJ": {
+"name": "East 45th Street (Bayonne), N.J.",
+"p": [
+-74.102401,
+40.677756
+]
+},
+"CNJ_EAST_33D_STREET_BAYONNE_NJ": {
+"name": "East 33d Street (Bayonne), N.J.",
+"p": [
+-74.108789,
+40.670213
+]
+},
+"CNJ_EAST_22D_STREET_BAYONNE_NJ": {
+"name": "East 22d Street (Bayonne), N.J.",
+"p": [
+-74.11691,
+40.660595
+]
+},
+"CNJ_ELMORA_AVENUE_NJ": {
+"name": "Elmora Avenue, N.J.",
+"p": [
+-74.235747,
+40.664677
+]
+},
+"CNJ_LORRAINE_NJ": {
+"name": "Lorraine, N.J.",
+"p": [
+-74.247595,
+40.663068
+]
+},
+"CNJ_ALDENE_NJ": {
+"name": "Aldene, N.J.",
+"p": [
+-74.281388,
+40.658513
+]
+},
+"CNJ_GARWOOD_NJ": {
+"name": "Garwood, N.J.",
+"p": [
+-74.325096,
+40.652531
+]
+},
+"CNJ_NETHERWOOD_NJ": {
+"name": "Netherwood, N.J.",
+"p": [
+-74.402821,
+40.629631
+]
+},
+"CNJ_GRANT_AVENUE_NJ": {
+"name": "Grant Avenue, N.J.",
+"p": [
+-74.436958,
+40.607681
+]
+},
+"CNJ_CLINTON_AVENUE_NJ": {
+"name": "Clinton Avenue, N.J.",
+"p": [
+-74.448131,
+40.600487
+]
+},
+"CNJ_MIDDLESEX_NJ": {
+"name": "Middlesex, N.J.",
+"p": [
+-74.497891,
+40.56848
+]
+},
+"CNJ_MANVILLE_FINDERNE_NJ": {
+"name": "Manville-Finderne, N.J.",
+"p": [
+-74.585938,
+40.560746
+]
+},
+"CNJ_NEWARK_BROAD_STREET_NJ": {
+"name": "Newark (Broad Street), N.J.",
+"p": [
+-74.172178,
+40.733375
+]
+},
+"CNJ_KEARNY_NJ": {
+"name": "Kearny, N.J.",
+"p": [
+-74.111965,
+40.720687
+]
+},
+"CNJ_GREENVILLE_NJ": {
+"name": "Greenville, N.J.",
+"p": [
+-74.08871,
+40.691178
+]
+},
+"PRR_PERTH_AMBOY_NJ": {
+"name": "Perth Amboy, N.J.",
+"p": [
+-74.273667,
+40.509535
+]
+},
+"PRR_MATAWAN_NJ": {
+"name": "Matawan, N.J.",
+"p": [
+-74.2261,
+40.421732
+]
+},
+"PRR_RED_BANK_NJ": {
+"name": "Red Bank, N.J.",
+"p": [
+-74.07458,
+40.348365
+]
+},
+"CNJ_SHREWSBURY_NJ": {
+"name": "Shrewsbury, N.J.",
+"p": [
+-74.069834,
+40.322302
+]
+},
+"CNJ_EATONTOWN_NJ": {
+"name": "Eatontown, N.J.",
+"p": [
+-74.06913,
+40.300614
+]
+},
+"CNJ_EARLE_NJ": {
+"name": "Earle, N.J.",
+"p": [
+-74.142241,
+40.223066
+]
+},
+"CNJ_FARMINGDALE_NJ": {
+"name": "Farmingdale, N.J.",
+"p": [
+-74.168524,
+40.188973
+]
+},
+"CNJ_MAXIM_NJ": {
+"name": "Maxim, N.J.",
+"p": [
+-74.181967,
+40.150893
+]
+},
+"CNJ_LAKEWOOD_NJ": {
+"name": "Lakewood, N.J.",
+"p": [
+-74.211434,
+40.089529
+]
+},
+"CNJ_SOUTH_LAKEWOOD_NJ": {
+"name": "South Lakewood, N.J.",
+"p": [
+-74.25572,
+40.062017
+]
+},
+"CNJ_LAKEHURST_NJ": {
+"name": "Lakehurst, N.J.",
+"p": [
+-74.308281,
+40.013226
+]
+},
+"CNJ_TOMS_RIVER_NJ": {
+"name": "Toms River, N.J.",
+"p": [
+-74.19949,
+39.950491
+]
+},
+"CNJ_BEACHWOOD_NJ": {
+"name": "Beachwood, N.J.",
+"p": [
+-74.191842,
+39.938418
+]
+},
+"CNJ_PINEWALD_NJ": {
+"name": "Pinewald, N.J.",
+"p": [
+-74.173652,
+39.894468
+]
+},
+"CNJ_LANOKA_HARBOR_NJ": {
+"name": "Lanoka Harbor, N.J.",
+"p": [
+-74.174966,
+39.866586
+]
+},
+"CNJ_FORKED_RIVER_NJ": {
+"name": "Forked River, N.J.",
+"p": [
+-74.1969,
+39.838938
+]
+},
+"CNJ_WARETOWN_NJ": {
+"name": "Waretown, N.J.",
+"p": [
+-74.19609,
+39.790889
+]
+},
+"CNJ_BARNEGAT_NJ": {
+"name": "Barnegat, N.J.",
+"p": [
+-74.223627,
+39.753659
+]
+},
+"CNJ_NEWARK_FERRY_STREET_NJ": {
+"name": "Newark (Ferry Street), N.J.",
+"p": [
+-74.158795,
+40.731514
+]
+},
+"CNJ_NEWARK_EAST_FERRY_STREET_NJ": {
+"name": "Newark (East Ferry Street), N.J.",
+"p": [
+-74.142791,
+40.728261
+]
+},
+"CNJ_NEWARK_TRANSFER_NJ": {
+"name": "Newark Transfer, N.J.",
+"p": [
+-74.126717,
+40.724332
+]
+},
+"CNJ_GRASSELLI_NJ": {
+"name": "Grasselli, N.J.",
+"p": [
+-74.209508,
+40.615343
+]
+},
+"CNJ_WARNERS_NJ": {
+"name": "Warners, N.J.",
+"p": [
+-74.204767,
+40.599443
+]
+},
+"CNJ_CARTERET_NJ": {
+"name": "Carteret, N.J.",
+"p": [
+-74.213865,
+40.58294
+]
+},
+"CNJ_LIEBIGS_LANE_NJ": {
+"name": "Liebigs Lane, N.J.",
+"p": [
+-74.216729,
+40.576129
+]
+},
+"CNJ_CHROME_NJ": {
+"name": "Chrome, N.J.",
+"p": [
+-74.220329,
+40.569591
+]
+},
+"CNJ_ROYCE_NJ": {
+"name": "Royce, N.J.",
+"p": [
+-74.640571,
+40.537198
+]
+},
+"CNJ_FLAGTOWN_NJ": {
+"name": "Flagtown, N.J.",
+"p": [
+-74.687931,
+40.516477
+]
+},
+"CNJ_NESHANIC_NJ": {
+"name": "Neshanic, N.J.",
+"p": [
+-74.730793,
+40.50703
+]
+},
+"CNJ_THREE_BRIDGES_NJ": {
+"name": "Three Bridges, N.J.",
+"p": [
+-74.803932,
+40.519774
+]
+},
+"CNJ_FLEMINGTON_NJ": {
+"name": "Flemington, N.J.",
+"p": [
+-74.862401,
+40.503943
+]
+},
+"CNJ_FRENEAU_NJ": {
+"name": "Freneau, N.J.",
+"p": [
+-74.232591,
+40.407329
+]
+},
+"CNJ_MORGANVILLE_NJ": {
+"name": "Morganville, N.J.",
+"p": [
+-74.245867,
+40.385153
+]
+},
+"CNJ_WICKATUNK_NJ": {
+"name": "Wickatunk, N.J.",
+"p": [
+-74.251829,
+40.354019
+]
+},
+"CNJ_BRADEVELT_NJ": {
+"name": "Bradevelt, N.J.",
+"p": [
+-74.24243,
+40.337924
+]
+},
+"CNJ_MARLBORO_NJ": {
+"name": "Marlboro, N.J.",
+"p": [
+-74.243776,
+40.315585
+]
+},
+"CNJ_FREEHOLD_NJ": {
+"name": "Freehold, N.J.",
+"p": [
+-74.270781,
+40.258225
+]
+},
+"CNJ_ELIZABETH_AVENUE_NJ": {
+"name": "Elizabeth Avenue, N.J.",
+"p": [
+-74.197001,
+40.65087
+]
+},
+"CNJ_BAYWAY_NJ": {
+"name": "Bayway, N.J.",
+"p": [
+-74.205889,
+40.639855
+]
+},
+"CNJ_TREMLEY_NJ": {
+"name": "Tremley, N.J.",
+"p": [
+-74.222609,
+40.612287
+]
+},
+"CNJ_WEST_CARTERET_NJ": {
+"name": "West Carteret, N.J.",
+"p": [
+-74.233381,
+40.594471
+]
+},
+"CNJ_PORT_READING_NJ": {
+"name": "Port Reading, N.J.",
+"p": [
+-74.249802,
+40.567355
+]
+},
+"CNJ_SEWAREN_NJ": {
+"name": "Sewaren, N.J.",
+"p": [
+-74.257603,
+40.552447
+]
+},
+"CNJ_BARBER_NJ": {
+"name": "Barber, N.J.",
+"p": [
+-74.263388,
+40.535739
+]
+},
+"PRR_SOUTH_AMBOY_NJ": {
+"name": "South Amboy, N.J.",
+"p": [
+-74.281052,
+40.485575
+]
+},
+"CNJ_MORGAN_LAURENCE_HARBOR_NJ": {
+"name": "Morgan (Laurence Harbor), N.J.",
+"p": [
+-74.262543,
+40.465179
+]
+},
+"CNJ_CLIFFWOOD_NJ": {
+"name": "Cliffwood, N.J.",
+"p": [
+-74.238337,
+40.436668
+]
+},
+"CNJ_HAZLET_NJ": {
+"name": "Hazlet, N.J.",
+"p": [
+-74.191993,
+40.415622
+]
+},
+"PRR_MIDDLETOWN_NJ": {
+"name": "Middletown, N.J.",
+"p": [
+-74.11902,
+40.392516
+]
+},
+"PRR_LITTLE_SILVER_NJ": {
+"name": "Little Silver, N.J.",
+"p": [
+-74.040823,
+40.326632
+]
+},
+"PRR_BRANCHPORT_NJ": {
+"name": "Branchport, N.J.",
+"p": [
+-74.002353,
+40.306852
+]
+},
+"PRR_LONG_BRANCH_NJ": {
+"name": "Long Branch, N.J.",
+"p": [
+-73.988258,
+40.297267
+]
+},
+"PRR_WEST_END_WEST_LONG_BRANCH_NJ": {
+"name": "West End - West Long Branch, N.J.",
+"p": [
+-73.989348,
+40.285567
+]
+},
+"PRR_ELBERON_NJ": {
+"name": "Elberon, N.J.",
+"p": [
+-73.997221,
+40.265922
+]
+},
+"PRR_DEAL_NJ": {
+"name": "Deal, N.J.",
+"p": [
+-74.004172,
+40.244792
+]
+},
+"PRR_ALLENHURST_NJ": {
+"name": "Allenhurst, N.J.",
+"p": [
+-74.00683,
+40.237356
+]
+},
+"PRR_NORTH_ASBURY_PARK_NJ": {
+"name": "North Asbury Park, N.J.",
+"p": [
+-74.011089,
+40.225512
+]
+},
+"PRR_ASBURY_PARK_AND_OCEAN_GROVE_NJ": {
+"name": "Asbury Park and Ocean Grove, N.J.",
+"p": [
+-74.014555,
+40.215875
+]
+},
+"PRR_BRADLEY_BEACH_NJ": {
+"name": "Bradley Beach, N.J.",
+"p": [
+-74.019176,
+40.20302
+]
+},
+"PRR_AVON_BY_THE_SEA_NEPTUNE_CITY_NJ": {
+"name": "Avon-by-the-Sea (Neptune City), N.J.",
+"p": [
+-74.023889,
+40.189975
+]
+},
+"PRR_BELMAR_NJ": {
+"name": "Belmar, N.J.",
+"p": [
+-74.027833,
+40.179062
+]
+},
+"PRR_SPRING_LAKE_SPRING_LAKE_HEIGHTS_NJ": {
+"name": "Spring Lake - Spring Lake Heights, N.J.",
+"p": [
+-74.035958,
+40.148312
+]
+},
+"PRR_SEA_GIRT_NJ": {
+"name": "Sea Girt, N.J.",
+"p": [
+-74.043416,
+40.128775
+]
+},
+"PRR_MANASQUAN_NJ": {
+"name": "Manasquan, N.J.",
+"p": [
+-74.048316,
+40.119308
+]
+},
+"PRR_POINT_PLEASANT_NJ": {
+"name": "Point Pleasant, N.J.",
+"p": [
+-74.048106,
+40.092392
+]
+},
+"PRR_BAY_HEAD_JUNCTION_NJ": {
+"name": "Bay Head Junction, N.J.",
+"p": [
+-74.046134,
+40.077413
+]
+},
+"CNJ_NEWARK_AIRPORT_NJ": {
+"name": "Newark Airport, N.J.",
+"p": [
+-74.14934,
+40.707424
+]
+},
+"CNJ_KEYPORT_NJ": {
+"name": "Keyport, N.J.",
+"p": [
+-74.201864,
+40.430599
+]
+},
+"CNJ_UNION_BEACH_NJ": {
+"name": "Union Beach, N.J.",
+"p": [
+-74.173609,
+40.442219
+]
+},
+"CNJ_KEANSBURG_NJ": {
+"name": "Keansburg, N.J.",
+"p": [
+-74.133466,
+40.441293
+]
+},
+"CNJ_PORT_MONMOUTH_NJ": {
+"name": "Port Monmouth, N.J.",
+"p": [
+-74.101561,
+40.42709
+]
+},
+"CNJ_BELFORD_NJ": {
+"name": "Belford, N.J.",
+"p": [
+-74.088178,
+40.421151
+]
+},
+"CNJ_LEONARDO_NJ": {
+"name": "Leonardo, N.J.",
+"p": [
+-74.057502,
+40.414531
+]
+},
+"CNJ_ATLANTIC_HIGHLANDS_NJ": {
+"name": "Atlantic Highlands, N.J.",
+"p": [
+-74.038433,
+40.415464
+]
+},
+"CNJ_HILTONS_NJ": {
+"name": "Hiltons, N.J.",
+"p": [
+-74.015564,
+40.412413
+]
+},
+"CNJ_WATER_WITCH_NJ": {
+"name": "Water Witch, N.J.",
+"p": [
+-73.997865,
+40.405776
+]
+},
+"CNJ_HIGHLANDS_NJ": {
+"name": "Highlands, N.J.",
+"p": [
+-73.985865,
+40.399377
+]
+}
+}
+}

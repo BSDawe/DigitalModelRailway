@@ -5,6 +5,7 @@
 # Signs: L (natural sign) no passengers carried locally Reading Terminal - Wayne Junction; d (black square) stops on notice to discharge passengers from Wayne Junction and beyond; f on signal; g, n (652, 654) passengers for beyond Bound Brook change at Belle Mead to 600 / 602.
 # 634: v, daily except Monday a.m. and a.m. following holidays: not Monday July 5, not Tuesday July 6.
 # Left out: times signed e (Reading Terminal and North Broad Street, change at Wayne Junction for the B. & O. trains); 602's Plainfield 8.07 and Elizabeth 8.25 (q: they are 654's, change at Belle Mead).
+# 654, 656, 666 end at Bound Brook: their times on to New York are Jersey Central trains, printed as 418, 192 and 434 in its own tables, leaving 5 or 6 minutes later (V488).
 @table 1be Baltimore & Ohio trains, Philadelphia - New York
 @cols 528 510 2 6 4 504 28 8
 @days daily daily daily daily daily daily daily daily
@@ -85,8 +86,8 @@
 45.8 | Skillman | g6.42 n7.24 10.23 4.01
 50.1 | Belle Mead | 6.54 7.35 10.30 4.08
 60.1 | Bound Brook ar | 7.08 7.51 10.50 4.27
-60.1 | Bound Brook lv | . 7.57 10.55 4.32
-67.3 | Plainfield | . 8.07 11.04 4.41
-78.8 | Elizabeth | . 8.25 11.17 5.06
-90.3 | Jersey City | . 8.43 11.35 5.24
-91.3 | New York (Liberty Street) | . 8.55 11.47 5.36
+60.1 | Bound Brook lv | . . . .
+67.3 | Plainfield | . . . .
+78.8 | Elizabeth | . . . .
+90.3 | Jersey City | . . . .
+91.3 | New York (Liberty Street) | . . . .

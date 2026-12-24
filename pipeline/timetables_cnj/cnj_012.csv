@@ -1,0 +1,17 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 12 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7309 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=7312 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=1205 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=1203 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=1201 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=1200 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=1202 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c7 num=1402 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Newark (Broad Street), N.J.|CNJ_NEWARK_BROAD_STREET_NJ",1,E,2.10p,5.01p,,,,,,
+6.8,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,2.34p,4.27p,2.07p,6.36a,5.26a,6.40a,8.04a,3.33p
+10.4,"Grasselli, N.J.|CNJ_GRASSELLI_NJ",0,E,2.44p,4.16p,2.17p,6.55a,5.41a,6.28a,7.53a,3.21p
+11.6,"Warners, N.J.|CNJ_WARNERS_NJ",0,E,2.48p,4.10p,2.21p,6.59a,5.46a,6.24a,7.48a,3.17p
+12.9,"Carteret, N.J.|CNJ_CARTERET_NJ",1,E,2.53p,4.05p,2.26p,7.06a,5.53a,6.18a,7.42a,3.12p
+13.4,"Liebigs Lane, N.J.|CNJ_LIEBIGS_LANE_NJ",0,E,f2.58p,f4.01p,,f7.16a,f5.58a,f6.14a,f7.38a,f3.09p
+13.9,"Chrome, N.J.|CNJ_CHROME_NJ",1,E,3.00p,4.00p,2.36p,7.18a,6.00a,6.13a,7.37a,3.08p

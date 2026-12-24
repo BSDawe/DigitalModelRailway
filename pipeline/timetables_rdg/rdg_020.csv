@@ -1,0 +1,18 @@
+# Reading Railroad, Official Guide, May 1948: line 20 of tools/rdg_lines.py (the notes are with the transcriptions, timetables_rdg/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=652 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=654 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c2 num=656 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c3 num=666 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=655 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=657 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=1659 dir=up days="Sat" kind=passenger
+#train col=c7 num=671 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c8 num=673 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8
+0.0,"Trenton, N.J.|RDG_TRENTON_NJ",1,E,6.07a,6.20a,9.45a,3.07p,9.05a,11.01a,1.52p,5.17p,6.01p
+4.0,"West Trenton, N.J.|RDG_WEST_TRENTON_NJ",1,E,6.20a,6.58a,10.00a,3.38p,8.47a,10.46a,1.31p,5.03p,5.46p
+9.4,"Pennington, N.J.|RDG_PENNINGTON_NJ",0,E,6.28a,7.07a,10.08a,3.46p,8.37a,10.36a,1.22p,4.50p,5.37p
+14.1,"Hopewell, N.J.|RDG_HOPEWELL_NJ",1,E,6.36a,7.17a,10.17a,3.55p,8.28a,10.27a,1.14p,4.42p,5.29p
+17.3,"Skillman, N.J.|RDG_SKILLMAN_NJ",0,E,6.42a,7.24a,10.23a,4.01p,8.22a,10.21a,1.08p,4.36p,5.23p
+21.6,"Belle Mead, N.J.|RDG_BELLE_MEAD_NJ",0,E,6.54a,7.35a,10.30a,4.08p,8.15a,10.14a,1.01p,4.29p,5.16p
+31.6,"Bound Brook, N.J.|CNJ_BOUND_BROOK_NJ",1,E,7.08a,7.51a,10.50a,4.27p,7.58a,9.57a,12.42p,4.08p,4.53p

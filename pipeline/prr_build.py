@@ -30,7 +30,7 @@ def clean():
     """the station ids carried in the names come off again"""
     vp = os.path.join(HERE, 'viz_data.json'); V = json.load(open(vp))
     for L in V['lines']:
-        if re.match(r'(prr|prsl|lirr|rdg|rbo)_\d', L['key']):
+        if re.match(r'(prr|prsl|lirr|rdg|rbo|cnj)_\d', L['key']):
             for s in L['stations']: s['name'] = s['name'].split('|')[0]
     open(vp, 'w').write(json.dumps(V, separators=(',', ':')))
     for f in ('stops.txt', 'trips.txt', 'routes.txt'):

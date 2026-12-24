@@ -1,0 +1,21 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 9 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4012 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Atlantic Highlands, N.J.|CNJ_ATLANTIC_HIGHLANDS_NJ",1,E,4.13a
+1.1,"Leonardo, N.J.|CNJ_LEONARDO_NJ",0,E,4.16a
+2.8,"Belford, N.J.|CNJ_BELFORD_NJ",0,E,4.20a
+3.6,"Port Monmouth, N.J.|CNJ_PORT_MONMOUTH_NJ",0,E,4.22a
+5.5,"Keansburg, N.J.|CNJ_KEANSBURG_NJ",1,E,4.26a
+7.6,"Union Beach, N.J.|CNJ_UNION_BEACH_NJ",0,E,4.31a
+9.3,"Keyport, N.J.|CNJ_KEYPORT_NJ",0,E,4.35a
+10.9,"Matawan, N.J.|PRR_MATAWAN_NJ",1,E,ar 4.39a / lv 4.40a
+12.1,"Cliffwood, N.J.|CNJ_CLIFFWOOD_NJ",0,E,4.43a
+14.4,"Morgan (Laurence Harbor), N.J.|CNJ_MORGAN_LAURENCE_HARBOR_NJ",0,E,4.46a
+16.1,"South Amboy, N.J.|PRR_SOUTH_AMBOY_NJ",1,E,4.50a
+18.1,"Perth Amboy, N.J.|PRR_PERTH_AMBOY_NJ",1,E,4.55a
+20.0,"Barber, N.J.|CNJ_BARBER_NJ",0,E,5.00a
+21.2,"Sewaren, N.J.|CNJ_SEWAREN_NJ",0,E,5.03a
+22.3,"Port Reading, N.J.|CNJ_PORT_READING_NJ",0,E,5.06a
+28.7,"Elizabeth Avenue, N.J.|CNJ_ELIZABETH_AVENUE_NJ",0,E,5.15a
+29.6,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,5.19a
+35.6,"Kearny, N.J.|CNJ_KEARNY_NJ",1,E,5.41a

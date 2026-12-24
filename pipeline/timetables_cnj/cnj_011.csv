@@ -1,0 +1,22 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 11 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=713 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=721 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=706 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=710 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Kearny, N.J.|CNJ_KEARNY_NJ",1,E,3.00p,4.33p,7.08a,7.17a
+6.0,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,3.12p,,,
+7.9,"Elizabeth, N.J.|CNJ_ELIZABETH_NJ",1,E,3.18p,4.51p,6.50a,6.58a
+8.9,"Elmora Avenue, N.J.|CNJ_ELMORA_AVENUE_NJ",0,E,3.21p,,,6.55a
+9.6,"Lorraine, N.J.|CNJ_LORRAINE_NJ",0,E,3.23p,,6.46a,
+10.4,"Roselle, N.J.|CNJ_ROSELLE_NJ",0,E,3.25p,,,6.51a
+11.4,"Aldene, N.J.|CNJ_ALDENE_NJ",0,E,3.29p,,,
+12.6,"Cranford, N.J.|CNJ_CRANFORD_NJ",1,E,3.32p,5.00p,6.40a,6.46a
+13.7,"Garwood, N.J.|CNJ_GARWOOD_NJ",0,E,3.36p,5.03p,,6.43a
+14.9,"Westfield, N.J.|CNJ_WESTFIELD_NJ",1,E,3.40p,5.07p,6.36a,6.40a
+17.0,"Fanwood, N.J.|CNJ_FANWOOD_NJ",0,E,3.45p,5.12p,6.30a,6.34a
+18.2,"Netherwood, N.J.|CNJ_NETHERWOOD_NJ",0,E,3.48p,5.16p,6.26a,
+19.4,"Plainfield, N.J.|CNJ_PLAINFIELD_NJ",1,E,3.52p,5.20p,6.23a,6.28a
+20.5,"Grant Avenue, N.J.|CNJ_GRANT_AVENUE_NJ",0,E,3.55p,5.23p,,6.24a
+21.2,"Clinton Avenue, N.J.|CNJ_CLINTON_AVENUE_NJ",0,E,3.57p,5.25p,6.17a,
+22.3,"Dunellen, N.J.|CNJ_DUNELLEN_NJ",1,E,4.00p,5.29p,6.14a,6.18a

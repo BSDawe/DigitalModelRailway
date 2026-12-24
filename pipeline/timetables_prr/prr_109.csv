@@ -41,13 +41,13 @@
 #train col=c39 num=761 dir=down days="Sun" kind=passenger
 #train col=c40 num=747 dir=down days="Sat" kind=passenger
 #train col=c41 num=749 dir=down days="Sat" kind=passenger
-#train col=c42 num=739 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c43 num=731 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c44 num=735 dir=down days="ex Sun" kind=passenger
-#train col=c45 num=734 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c46 num=730 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c42 num=739 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c43 num=731 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c44 num=735 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c45 num=734 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c46 num=730 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c47 num=736 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
-#train col=c48 num=712 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c48 num=712 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c49 num=754 dir=up days="Sun" kind=passenger
 #train col=c50 num=760 dir=up days="Sun" kind=passenger
 #train col=c51 num=768 dir=up days="Sun" kind=passenger

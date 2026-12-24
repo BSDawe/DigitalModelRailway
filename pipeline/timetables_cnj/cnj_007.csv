@@ -1,0 +1,29 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 7 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7700 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c1 num=7600 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=7650 dir=down days="Sat" kind=passenger
+#train col=c3 num=7651 dir=up days="Sat" kind=passenger
+#train col=c4 num=7601 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c5 num=7503 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=7402 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Raritan, N.J.|CNJ_RARITAN_NJ",1,E,6.25a,,,,,,
+1.2,"Somerville, N.J.|CNJ_SOMERVILLE_NJ",1,E,6.29a,,,,,,
+2.9,"Manville-Finderne, N.J.|CNJ_MANVILLE_FINDERNE_NJ",0,E,6.34a,,,,,,
+5.6,"Bound Brook, N.J.|CNJ_BOUND_BROOK_NJ",1,E,6.40a,,,,,,
+7.8,"Middlesex, N.J.|CNJ_MIDDLESEX_NJ",0,E,6.44a,,,,,,
+9.9,"Dunellen, N.J.|CNJ_DUNELLEN_NJ",1,E,6.48a,6.01a,6.03a,12.12p,5.11p,,
+11.0,"Clinton Avenue, N.J.|CNJ_CLINTON_AVENUE_NJ",0,E,6.52a,6.05a,6.07a,12.09p,5.07p,,
+11.7,"Grant Avenue, N.J.|CNJ_GRANT_AVENUE_NJ",0,E,6.56a,6.08a,6.10a,12.07p,5.05p,,
+12.8,"Plainfield, N.J.|CNJ_PLAINFIELD_NJ",1,E,7.00a,6.12a,6.14a,12.04p,5.02p,,
+14.0,"Netherwood, N.J.|CNJ_NETHERWOOD_NJ",0,E,7.03a,6.15a,6.17a,12.01p,4.58p,,
+15.2,"Fanwood, N.J.|CNJ_FANWOOD_NJ",0,E,7.07a,6.19a,6.21a,11.58a,4.54p,,
+17.3,"Westfield, N.J.|CNJ_WESTFIELD_NJ",1,E,7.12a,6.24a,6.26a,11.53a,4.49p,,
+18.5,"Garwood, N.J.|CNJ_GARWOOD_NJ",0,E,,6.28a,6.30a,,4.45p,,
+19.6,"Cranford, N.J.|CNJ_CRANFORD_NJ",1,E,7.17a,6.32a,6.34a,11.48a,4.41p,5.26p,
+21.8,"Roselle, N.J.|CNJ_ROSELLE_NJ",0,E,7.21a,6.37a,6.39a,11.43a,4.35p,5.21p,7.50a
+22.6,"Lorraine, N.J.|CNJ_LORRAINE_NJ",0,E,,,,,,,7.53a
+23.3,"Elmora Avenue, N.J.|CNJ_ELMORA_AVENUE_NJ",0,E,,6.41a,6.43a,,,5.17p,7.55a
+24.3,"Elizabeth, N.J.|CNJ_ELIZABETH_NJ",1,E,7.26a,6.44a,6.47a,11.39a,4.29p,5.14p,7.58a
+26.2,"Elizabethport, N.J.|CNJ_ELIZABETHPORT_NJ",1,E,,,6.55a,,,,8.08a
+33.0,"Newark (Broad Street), N.J.|CNJ_NEWARK_BROAD_STREET_NJ",1,E,7.43a,7.04a,7.12a,11.20a,4.12p,4.57p,8.24a

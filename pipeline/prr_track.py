@@ -8,7 +8,7 @@ _P = '+proj=lcc +lat_1=38.5 +lat_2=42 +lon_0=-80 +lat_0=40 +datum=WGS84 +units=m
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
 FILES = [os.path.join(HERE, 'traces', *p) for p in (('prr', 'prr.geojson'), ('prr', 'prr_links.geojson'), ('prr', 'prr_hosts.geojson'), ('prsl', 'prsl.geojson'), ('prsl', 'prsl_links.geojson'), ('prsl', 'brendan_camden.geojson'), ('prr', 'brendan_pieces.geojson'))]
-OWN = {'nylb': 'prr', 'cnj': 'prr', 'rdg': 'prr', 'wm': 'prr', 'cei': 'prr'}       # small pieces of railways not on the map yet; the New York & Long Branch was the P.R.R.'s and the Jersey Central's together
+OWN = {'nylb': 'union', 'cnj': 'prr', 'rdg': 'prr', 'wm': 'prr', 'cei': 'prr'}       # small pieces of railways not on the map yet; the New York & Long Branch was the P.R.R.'s and the Jersey Central's together: the joint colour (V488)
 # Brendan's corrections of 22 Dec 2026, on top of the importer's file
 DROP = {'Original route Philadelphia'}                            # Bala - Ardmore by the first line: abandoned in 1850
 NOPASS = [('Buffalo trackage rights', None), ('Untitled Path', (-73.96, 40.730, -73.92, 40.755))]      # the Lower Montauk line's yard lead: no way into the Pennsylvania Station tunnels

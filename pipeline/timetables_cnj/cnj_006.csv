@@ -1,0 +1,16 @@
+# Jersey Central Railroad, Official Guide, May 1948: line 6 of tools/cnj_lines.py (the notes are with the transcriptions, timetables_cnj/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=301 dir=down days="daily" kind=passenger
+#train col=c1 num=327 dir=down days="daily" kind=passenger
+#train col=c2 num=306 dir=up days="daily" kind=passenger
+#train col=c3 num=316 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Bethlehem, Pa.|LV_BETHLEHEM_PA",1,E,12.18a,6.33p,4.51a,9.28a
+5.0,"Allentown, Pa.|RDG_ALLENTOWN_PA",1,E,12.40a,6.47p,ar 4.21a / lv 4.38a,9.13a
+11.0,"Northampton, Pa.|CNJ_NORTHAMPTON_PA",0,E,,f6.57p,,f9.02a
+24.6,"Palmerton, Pa.|CNJ_PALMERTON_PA",1,E,,7.16p,,8.42a
+31.2,"Lehighton, Pa.|CNJ_LEHIGHTON_PA",1,E,,7.26p,,8.32a
+34.3,"Mauch Chunk, Pa.|CNJ_MAUCH_CHUNK_PA",1,E,1.38a,7.33p,3.40a,8.27a
+58.8,"White Haven, Pa.|CNJ_WHITE_HAVEN_PA",1,E,,8.13p,,7.50a
+85.7,"Ashley, Pa.|CNJ_ASHLEY_PA",0,E,,9.01p,,7.08a
+89.0,"Wilkes-Barre, Pa.|CNJ_WILKES_BARRE_PA",1,E,3.32a,9.11p,1.54a,7.00a
+107.5,"Scranton, Pa.|CNJ_SCRANTON_PA",1,E,4.33a,9.55p,12.35a,6.20a
