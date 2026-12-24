@@ -1,4 +1,4 @@
-# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+# Pennsylvania Railroad, Official Guide, May 1948: line 115 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=815 dir=down days="ex Sun" kind=passenger
 #train col=c1 num=814 dir=up days="Mon" kind=passenger
 #train col=c2 num=812 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
@@ -8,8 +8,8 @@
 #train col=c6 num=807 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
 #train col=c7 num=804 dir=up days="Sat" kind=passenger
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
-0.0,"Brownsville, Pa.|PRR_BROWNSVILLE_PA",1,E,5.20p,6.49p,6.14p,10.35a,7.17p,5.55a,4.50a,2.55p
-1.5,"West Brownsville Junction, Pa.|PRR_WEST_BROWNSVILLE_JUNCTION_PA",0,E,,6.40p,6.05p,10.27a,7.07p,6.03a,4.57a,2.47p
+0.0,"Brownsville, Pa.|NYC_BROWNSVILLE_PA",1,E,5.20p,6.49p,6.14p,10.35a,7.17p,5.55a,4.50a,2.55p
+1.5,"West Brownsville Junction, Pa.|PRR_WEST_BROWNSVILLE_JUNCTION_PA",1,E,,6.40p,6.05p,10.27a,7.07p,6.03a,4.57a,2.47p
 4.4,"California, Pa.|PRR_CALIFORNIA_PA",0,E,5.30p,6.35p,6.00p,10.22a,7.02p,6.08a,5.02a,2.42p
 5.0,"Coal Centre, Pa.|PRR_COAL_CENTRE_PA",0,E,,f6.28p,,,f6.55p,,5.04a,f2.40p
 7.7,"Roscoe, Pa.|PRR_ROSCOE_PA",0,E,5.35p,f6.20p,f5.53p,,f6.47p,,5.10a,f2.35p

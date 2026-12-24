@@ -106,7 +106,8 @@ NO_JOINS = {('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('158', '70', 'Connellsville'),      # B. & O. Table 8: 158 goes on as 70 to Fairmont (V493)
+NUM_JOINS = {('833', '815', 'Brownsville'),      # the Monongahela's No. 833 on to Pittsburgh as the Pennsylvania's 815 (V496)
+             ('158', '70', 'Connellsville'),      # B. & O. Table 8: 158 goes on as 70 to Fairmont (V493)
              ('2193', '193', 'Allentown'), ('194', '2194', 'Allentown'),      # New York - Harrisburg by the Jersey Central and the Reading (V488)
              ('9', '2109', 'Pottsville'), ('114', '14', 'Pottsville'),      # the Reading (V484)
              ('110', '831', 'Taunton'), ('108', '843', 'Taunton'), ('104', '835', 'Taunton'), ('106', '839', 'Taunton'), ('846', '113', 'Taunton'), ('832', '105', 'Taunton'), ('836', '107', 'Taunton'), ('840', '109', 'Taunton'), ('842', '111', 'Taunton'),     # the Cape Codders and the Neptune (Table 38)
@@ -121,7 +122,7 @@ NUM_JOINS = {('158', '70', 'Connellsville'),      # B. & O. Table 8: 158 goes on
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):

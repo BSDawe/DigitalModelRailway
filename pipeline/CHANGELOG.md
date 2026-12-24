@@ -5134,3 +5134,7 @@ Baltimore & Ohio corrections (Brendan, 23 Dec 2026). Trains for the P. & L. E. S
 ## Version 495
 
 The Laurel Line, the Lackawanna & Wyoming Valley Railroad (Brendan's Official Guide image and OpenStreetMap export, 24 Dec 2026): lwv_build, Scranton - Pittston - Wilkes-Barre, 36 trains south and 37 north on weekdays from the printed leaving times and the specimen train's running times; Sundays simulated hourly (the Guide says only 'Frequent Sunday Service'). Laurel green, Claude's pick.
+
+## Version 496
+
+Three Pennsylvania short lines (Brendan's Official Guide images, KMLs and Overpass export, 23 Dec 2026), in shortlines_build: the Monongahela Railway, Brownsville - Morgantown - Fairmont (No. 806 through from Pittsburgh with the Pennsylvania's 806, No. 833 on to Pittsburgh as its 815; flag stops without a printed time estimated), the Ligonier Valley, Latrobe - Ligonier (13 trains; the additional Sunday trains' stops estimated), and the Unity Railways, Unity Junction - Renton (one train each way). The Pennsylvania's Brownsville trains now cross the river at Brownsville Junction to the station shared with the P. & L. E. and the Monongahela.

@@ -1,0 +1,25 @@
+# Ligonier Valley Railroad, Latrobe - Ligonier (Official Guide, May 1948, table dated April 25, 1948; Brendan's image, 23 Dec 2026). Eastern time. * daily, dagger daily except Sunday, z daily except Sunday and holidays, section Sundays only,
+# y Sundays and holidays only: holidays not taken into account (no word of July 5). Idlewild and Bells have no printed mile (by the running time). Additional trains: only the end times printed, stops estimated ('~').
+#train col=No2 num=2 dir=down days="ex Sun" kind=passenger note="Ligonier Valley No. 2 (Official Guide, May 1948; Eastern time)."
+#train col=No4 num=4 dir=down days="daily" kind=passenger note="Ligonier Valley No. 4 (Official Guide, May 1948; Eastern time)."
+#train col=No6 num=6 dir=down days="ex Sun" kind=passenger note="Ligonier Valley No. 6 (Official Guide, May 1948; Eastern time)."
+#train col=No8 num=8 dir=down days="ex Sun" kind=passenger note="Ligonier Valley No. 8 (Official Guide, May 1948; Eastern time)."
+#train col=No10 num=10 dir=down days="ex Sun" kind=passenger note="Ligonier Valley No. 10 (Official Guide, May 1948; Eastern time)."
+#train col=SL658 num=Train dir=down days="Sun" kind=passenger note="Ligonier Valley additional train, Sundays (Official Guide, May 1948): only the times at Latrobe and Ligonier printed, the stops estimated."
+#train col=No1 num=1 dir=up days="ex Sun" kind=passenger note="Ligonier Valley No. 1 (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=up days="ex Sun" kind=passenger note="Ligonier Valley No. 3 (Official Guide, May 1948; Eastern time)."
+#train col=No5 num=5 dir=up days="ex Sun" kind=passenger note="Ligonier Valley No. 5 (Official Guide, May 1948; Eastern time)."
+#train col=No7 num=7 dir=up days="ex Sun" kind=passenger note="Ligonier Valley No. 7 (Official Guide, May 1948; Eastern time)."
+#train col=No9 num=9 dir=up days="ex Sun" kind=passenger note="Ligonier Valley No. 9 (Official Guide, May 1948; Eastern time)."
+#train col=SL830 num=Train dir=up days="Sun" kind=passenger note="Ligonier Valley additional train, Sundays (Official Guide, May 1948): only the times at Ligonier and Latrobe printed, the stops estimated."
+#train col=SL550 num=Train dir=up days="Sun" kind=passenger note="Ligonier Valley additional train, Sundays (Official Guide, May 1948): only the times at Ligonier and Latrobe printed, the stops estimated."
+mile,station,principal,prov,tz,No2,No4,No6,No8,No10,SL658,No1,No3,No5,No7,No9,SL830,SL550
+0,"Latrobe, Pa.",1,PA,E,lv 6.30a,lv 9.12a,lv 2.00p,lv 4.00p,lv 5.30p,lv 6.58p,ar 6.05a,ar 7.25a,ar 11.40a,ar 3.20p,ar 5.15p,ar 8.55a,ar 6.15p
+1.1,"Oakville, Pa.",0,PA,E,f6.35a,f9.17a,f2.05p,f4.05p,f5.35p,~f7.03p,f6.00a,f7.20a,f11.35a,f3.15p,f5.10p,~f8.50a,~f6.10p
+3.5,"Kingston, Pa.",0,PA,E,f6.40a,9.22a,2.10p,4.10p,5.40p,~f7.08p,5.55a,7.15a,11.30a,3.10p,5.05p,~f8.45a,~f6.05p
+6.6,"Long Bridge, Pa.",0,PA,E,,f9.28a,f2.16p,f4.16p,f5.46p,~f7.14p,f5.49a,f7.09a,f11.24a,f3.04p,f4.59p,~f8.39a,~f5.59p
+7.4,"Darlington, Pa.",0,PA,E,6.47a,9.30a,2.18p,4.18p,5.48p,~f7.16p,5.47a,7.07a,11.22a,3.02p,4.57p,~f8.37a,~f5.57p
+7.9,"Idlewild, Pa.",0,PA,E,f6.49a,9.32a,2.20p,4.20p,5.50p,~f7.18p,f5.45a,7.05a,f11.20a,3.00p,4.55p,~f8.35a,~f5.55p
+8.2,"Millbank, Pa.",0,PA,E,f6.50a,f9.33a,f2.21p,f4.21p,f5.51p,~f7.19p,f5.44a,f7.04a,f11.19a,f2.59p,f4.54p,~f8.34a,~f5.54p
+9.4,"Bells, Pa.",0,PA,E,,f9.35a,f2.23p,f4.23p,f5.53p,~f7.21p,f5.42a,f7.02a,f11.17a,f2.57p,f4.52p,~f8.32a,~f5.52p
+10.5,"Ligonier, Pa.",1,PA,E,ar 6.53a,ar 9.37a,ar 2.25p,ar 4.25p,ar 5.55p,ar 7.23p,lv 5.40a,lv 7.00a,lv 11.15a,lv 2.55p,lv 4.50p,lv 8.30a,lv 5.50p

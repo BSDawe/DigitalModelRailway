@@ -952,6 +952,12 @@
         "timetables_shortlines/sv_t001.csv",
         "traces/shortlines/sv.geojson",
         "timetables_shortlines/hbt_t001.csv",
+        "timetables_shortlines/mga_t001.csv",
+        "traces/shortlines/mga.geojson",
+        "timetables_shortlines/lgv_t001.csv",
+        "traces/shortlines/lgv.geojson",
+        "timetables_shortlines/unity_t001.csv",
+        "traces/shortlines/unity.geojson",
         "traces/shortlines/hbt.geojson"
       ]
     },

@@ -1,0 +1,9 @@
+# Unity Railways Company, Unity Junction - Renton (Official Guide, May 1948, note dated March, 1948; Brendan's image, 23 Dec 2026). Eastern time. "Train leaves Unity Junction 6.00 a.m. for McLaughlin, New Texas, arriving Renton
+# (4 miles) 6.12 a.m. Returning, leaves Renton 7.25 a.m., arriving Unity Junction 7.37 a.m.", daily except Sunday. McLaughlin and New Texas: no miles or times printed, placed at thirds of the way (Claude).
+#train col=out num=Train dir=down days="ex Sun" kind=passenger note="Unity Railways train, daily except Sunday (Official Guide, May 1948; Eastern time); times at McLaughlin and New Texas estimated."
+#train col=back num=Train dir=up days="ex Sun" kind=passenger note="Unity Railways train, daily except Sunday (Official Guide, May 1948; Eastern time); times at McLaughlin and New Texas estimated."
+mile,station,principal,prov,tz,out,back
+0,"Unity Junction, Pa.",1,PA,E,lv 6.00a,ar 7.37a
+1.4,"McLaughlin, Pa.",0,PA,E,~6.04a,~7.33a
+2.8,"New Texas, Pa.",0,PA,E,~6.08a,~7.29a
+4,"Renton, Pa.",1,PA,E,ar 6.12a,lv 7.25a

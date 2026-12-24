@@ -1,0 +1,47 @@
+# Monongahela Railway, Brownsville - Morgantown - Fairmont (Official Guide, May 1948, table dated September, 1947; Brendan's image, 23 Dec 2026). Eastern Standard Time.
+# The table heads No. 806 from Pittsburgh (Penna. Station) 8.10 a.m. and No. 833 to Pittsburgh 7.40 p.m.: the Pennsylvania's Nos. 806 and 815 (its Table 115), joined at Brownsville. Flag stops printed "f -": times estimated by the miles.
+#train col=No806 num=806 dir=down days="ex Sun" kind=passenger note="Monongahela Railway No. 806, daily except Sunday, from Pittsburgh by the Pennsylvania (Official Guide, May 1948; Eastern time). Most flag stops are printed without a time: estimated."
+#train col=No833 num=833 dir=up days="ex Sun" kind=passenger note="Monongahela Railway No. 833, daily except Sunday, to Pittsburgh as the Pennsylvania's No. 815 (Official Guide, May 1948; Eastern time). Most flag stops are printed without a time: estimated."
+mile,station,principal,prov,tz,No806,No833
+0,"Brownsville, Pa.",1,PA,E,lv 10.45a,ar 5.10p
+0.9,"South Brownsville, Pa.",0,PA,E,~f10.47a,~f5.08p
+4.4,"Big Meadow Run, Pa.",0,PA,E,f10.55a,f4.58p
+6.1,"Maxwell, Pa.",0,PA,E,~f10.58a,~f4.55p
+7.5,"East Fredericktown, Pa.",0,PA,E,~f11.01a,~f4.52p
+9.3,"East Millsboro, Pa.",0,PA,E,f11.04a,f4.48p
+11.3,"East Rices Landing, Pa.",0,PA,E,~f11.07a,~f4.45p
+13.9,"Arensburg, Pa.",0,PA,E,~f11.12a,~f4.40p
+15.2,"Isabella, Pa.",0,PA,E,f11.14a,4.38p
+16,"East Riverside, Pa.",0,PA,E,~f11.16a,~f4.36p
+17.5,"Antram, Pa.",0,PA,E,~f11.18a,~f4.33p
+18.8,"Adah, Pa.",0,PA,E,f11.21a,~f4.30p
+19.2,"Gates, Pa.",0,PA,E,~f11.22a,~f4.29p
+20.5,"Huron, Pa.",0,PA,E,~f11.26a,~f4.26p
+21.3,"Ronco, Pa.",0,PA,E,~f11.29a,~f4.24p
+22.6,"Masontown, Pa.",1,PA,E,11.33a,4.21p
+24.5,"Grays Landing, Pa.",0,PA,E,f11.37a,f4.16p
+26.3,"Martin, Pa.",0,PA,E,f11.41a,~f4.13p
+28.1,"New Geneva, Pa.",0,PA,E,f11.44a,f4.10p
+30.2,"Poland, Pa.",1,PA,E,11.50a,4.06p
+31.9,"Dilliner, Pa.",0,PA,E,11.54a,4.01p
+32.9,"West Point Marion, Pa.",0,PA,E,f11.57a,f3.58p
+38.1,"West Van Voorhis, W. Va.",0,WV,E,~f12.08p,~f3.51p
+39.4,"Maidsville, W. Va.",0,WV,E,~f12.10p,f3.49p
+41.1,"Randall, W. Va.",0,WV,E,~f12.14p,~f3.45p
+44.2,"Morgantown, W. Va.",1,WV,E,12.20p,3.38p
+47.2,"Lock No. 11, W. Va.",0,WV,E,~f12.25p,~f3.32p
+48.9,"Hilderbrand, W. Va.",0,WV,E,~f12.28p,~f3.29p
+49.6,"Booth, W. Va.",0,WV,E,~f12.29p,~f3.27p
+51.4,"Tice, W. Va.",0,WV,E,~f12.33p,~f3.24p
+52.9,"Lock No. 12, W. Va.",0,WV,E,~f12.35p,~f3.21p
+54.3,"Lock No. 13, W. Va.",0,WV,E,~f12.38p,~f3.18p
+55.5,"Flaggy Meadow, W. Va.",0,WV,E,~f12.40p,~f3.16p
+56.5,"National, W. Va.",0,WV,E,~f12.42p,~f3.14p
+57.5,"Edna, W. Va.",0,WV,E,~f12.43p,~f3.12p
+58.5,"Lowsville, W. Va.",1,WV,E,12.45p,3.10p
+59.5,"John Y, W. Va.",0,WV,E,~f12.47p,~f3.08p
+60.7,"Byrne, W. Va.",0,WV,E,f12.50p,f3.05p
+63,"Radcliffe, W. Va.",0,WV,E,~f12.56p,~f3.00p
+64.3,"Prickett, W. Va.",0,WV,E,~f12.59p,~f2.57p
+66.1,"North Fairmont, W. Va.",0,WV,E,f1.04p,f2.53p
+67.8,"Fairmont, W. Va.",1,WV,E,ar 1.10p,lv 2.50p
