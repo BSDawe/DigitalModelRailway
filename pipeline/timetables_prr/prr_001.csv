@@ -3,20 +3,20 @@
 #train col=c1 num=66 dir=up days="daily" kind=passenger name="The American"
 #train col=c2 num=32 dir=up days="daily" kind=passenger name="The St. Louisan"
 #train col=c3 num=33 dir=down days="daily" kind=passenger name="The St. Louisan"
-#train col=c4 num=31 dir=down days="daily" kind=passenger name="Spirit of St. Louis; no coaches"
-#train col=c5 num=65 dir=down days="daily" kind=passenger name="The Jeffersonian; all-coach train, all seats reserved"
+#train col=c4 num=31 dir=down days="daily" kind=passenger name="Spirit of St. Louis" note="No coaches."
+#train col=c5 num=65 dir=down days="daily" kind=passenger name="The Jeffersonian" note="All-coach train, all seats reserved."
 #train col=c6 num=67 dir=down days="daily" kind=passenger name="The American"
 #train col=c7 num=30 dir=up days="daily" kind=passenger name="Spirit of St. Louis"
 #train col=c8 num=64 dir=up days="daily" kind=passenger name="The Jeffersonian"
 #train col=c9 num=25 dir=down days="daily" kind=passenger name="The Metropolitan"
-#train col=c10 num=61 dir=down days="daily" kind=passenger name="The Pittsburgher; no coaches"
+#train col=c10 num=61 dir=down days="daily" kind=passenger name="The Pittsburgher" note="No coaches."
 #train col=c11 num=74 dir=up days="daily" kind=passenger name="The Duquesne"
 #train col=c12 num=18 dir=up days="daily" kind=passenger name="Mail"
 #train col=c13 num=14 dir=up days="daily" kind=passenger
 #train col=c14 num=37 dir=down days="daily" kind=passenger name="Iron City Express"
-#train col=c15 num=72 dir=up days="daily" kind=passenger name="The Juniata; no checked baggage"
+#train col=c15 num=72 dir=up days="daily" kind=passenger name="The Juniata" note="No checked baggage."
 #train col=c16 num=16 dir=up days="daily" kind=passenger name="Iron City Express"
-#train col=c17 num=60 dir=up days="daily" kind=passenger name="The Pittsburgher; no coaches"
+#train col=c17 num=60 dir=up days="daily" kind=passenger name="The Pittsburgher" note="No coaches."
 #train col=c18 num=3 dir=down days="daily" kind=passenger name="The Sunshine Special"
 #train col=c19 num=4 dir=up days="daily" kind=passenger name="The Sunshine Special"
 #train col=c20 num=11 dir=down days="daily" kind=passenger
@@ -64,7 +64,7 @@
 #train col=c62 num=3840 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c63 num=3844 dir=up days="daily" kind=motor
 #train col=c64 num=3846 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
-#train col=c65 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="The Northern Arrow; from June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
+#train col=c65 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="The Northern Arrow" note="From June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
 #train col=c66 num=513 dir=down days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c67 num=638 dir=up days="ex Sun" kind=passenger
 #train col=c68 num=512 dir=up days="Tue,Wed,Thu,Fri" kind=passenger

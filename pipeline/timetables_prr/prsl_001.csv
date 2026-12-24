@@ -1,5 +1,5 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=308 dir=down days="ex Sun" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c0 num=308 dir=down days="ex Sun" kind=passenger
 #train col=c1 num=301 dir=up days="ex Sun" kind=passenger
 #train col=c2 num=750 dir=down days="ex Sun" kind=motor
 #train col=c3 num=752 dir=down days="Sat,Sun" kind=motor

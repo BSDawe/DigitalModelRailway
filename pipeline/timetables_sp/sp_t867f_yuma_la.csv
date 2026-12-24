@@ -3,6 +3,7 @@
 # Signs entered as flag stops: a (No. 1 Niland, No. 3 Colton), d (No. 3 Indio), : (No. 3 Palm Springs), g (No. 3 Pomona), z (Nos. 5, 43, 1: stops to discharge / entrain, see
 # the page's notes). No. 43 at Banning and Beaumont "z" with the diamond sign, no time: not entered; No. 47 Cabazon "f -": not entered.
 # No. 39 runs Yuma - Mexicali - Calexico - El Centro - Niland (sp_t867g_imperial.csv).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No3 num=3 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 3, Chicago - Los Angeles."
 #train col=No5 num=5 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 5, New Orleans - Los Angeles."
 #train col=No43 num=43 dir=down days="daily" kind=passenger note="No. 43, to Los Angeles."

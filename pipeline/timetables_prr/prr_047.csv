@@ -1,9 +1,9 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=306 dir=down days="daily" kind=passenger
-#train col=c1 num=308 dir=down days="Wed,Sat" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c1 num=308 dir=down days="Wed,Sat" kind=passenger name="The South Wind" note="All-coach train, seats reserved; dates in Table 11."
 #train col=c2 num=315 dir=up days="daily" kind=passenger
-#train col=c3 num=319 dir=up days="daily" kind=passenger name="from Nos. 35, 37, 51"
-#train col=c4 num=309 dir=up days="Tue,Fri" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c3 num=319 dir=up days="daily" kind=passenger note="From Nos. 35, 37, 51."
+#train col=c4 num=309 dir=up days="Tue,Fri" kind=passenger name="The South Wind" note="All-coach train, seats reserved; dates in Table 11."
 #train col=c5 num=307 dir=up days="daily" kind=passenger
 #train col=c6 num=208 dir=down days="daily" kind=passenger name="The Union"
 #train col=c7 num=216 dir=down days="daily" kind=passenger name="Cincinnati Daylight Express"

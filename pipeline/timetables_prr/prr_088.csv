@@ -1,8 +1,8 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 88 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=22 dir=down days="daily" kind=passenger name="Manhattan Limited"
 #train col=c1 num=5 dir=up days="daily" kind=passenger name="Pennsylvania Limited"
-#train col=c2 num=77 dir=up days="daily" kind=passenger name="The Trail Blazer; all-coach train, all seats reserved"
-#train col=c3 num=49 dir=up days="daily" kind=passenger name="The General; no coaches or checked baggage"
+#train col=c2 num=77 dir=up days="daily" kind=passenger name="The Trail Blazer" note="All-coach train, all seats reserved."
+#train col=c3 num=49 dir=up days="daily" kind=passenger name="The General" note="No coaches or checked baggage."
 #train col=c4 num=71 dir=up days="daily" kind=passenger name="The Admiral"
 #train col=c5 num=23 dir=up days="daily" kind=passenger name="Manhattan Limited, The Akronite"
 #train col=c6 num=79 dir=up days="daily" kind=passenger name="The Pennsylvanian"
@@ -13,7 +13,7 @@
 #train col=c11 num=42 dir=down days="daily" kind=passenger name="The Rainbow"
 #train col=c12 num=2 dir=down days="daily" kind=passenger name="Pennsylvania Limited"
 #train col=c13 num=54 dir=down days="daily" kind=passenger name="Gotham Limited"
-#train col=c14 num=29 dir=up days="daily" kind=passenger name="Broadway Limited; no coaches"
+#train col=c14 num=29 dir=up days="daily" kind=passenger name="Broadway Limited" note="No coaches."
 #train col=c15 num=53 dir=up days="daily" kind=passenger name="The Fort Pitt"
 #train col=c16 num=43 dir=up days="daily" kind=passenger
 #train col=c17 num=52 dir=down days="daily" kind=passenger name="The Fort Pitt"

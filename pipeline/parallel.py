@@ -111,4 +111,7 @@ def apply(viz):
                 x, y = r[0][2], r[-1][2]
                 if y - x >= 2000: out.append([[round(p[2]), round(p[3], 1), round(min(1, (p[2] - x) / 750, (y - p[2]) / 750), 2)] for p in r])
         if out: L['par'] = sorted(out); n += 1
+    for L in viz['lines']:                                            # set by the line's own step (the H.&M. beside the Pennsylvania, Grove Street - Journal Square)
+        h = L.pop('par_hand', None)
+        if h: L['par'] = sorted((L.get('par') or []) + h); n += 1
     return rep, n

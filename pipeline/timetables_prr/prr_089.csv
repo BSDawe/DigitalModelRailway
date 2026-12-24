@@ -1,9 +1,9 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 89 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=68 dir=down days="daily" kind=passenger name="The Red Arrow"
 #train col=c1 num=69 dir=up days="daily" kind=passenger name="The Red Arrow"
-#train col=c2 num=105 dir=up days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
-#train col=c3 num=106 dir=down days="daily" kind=passenger name="to No. 72, The Juniata"
-#train col=c4 num=452 dir=down days="daily" kind=passenger name="to No. 16, Iron City Express"
+#train col=c2 num=105 dir=up days="daily" kind=passenger note="From No. 47, The St. Louisan (Pittsburgh Section)."
+#train col=c3 num=106 dir=down days="daily" kind=passenger note="To No. 72, The Juniata."
+#train col=c4 num=452 dir=down days="daily" kind=passenger note="To No. 16, Iron City Express."
 #train col=c5 num=453 dir=up days="daily" kind=passenger
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5
 0.0,"Detroit (Fort Street Station), Mich.|WAB_DETROIT_MI",1,E,5.45p,7.55a,6.40a,11.00p,11.40a,4.10p

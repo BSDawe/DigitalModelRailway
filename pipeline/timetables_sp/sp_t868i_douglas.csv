@@ -2,6 +2,7 @@
 # Official Guide, May 1948, page 868 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p868_*.png). Eastbound.
 # Miles from San Francisco as printed (to Mastodon 1297); El Paso entered as 1311 (Mastodon - El Paso 14, from the westbound table; the page prints El Paso 1284, by Lordsburg).
 # Bisbee Junction - Bisbee buses not entered (Nos. 4, 40, 48, 44: Bisbee Junc. lve. 2.42 a.m., 7.58 a.m., 2.17 p.m., 2.17 p.m.; from Bisbee *2.12 a.m., *7.28 a.m., *1.40 p.m.).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare)."
 #train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago."
 #train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 48 (via Douglas and Columbus)."

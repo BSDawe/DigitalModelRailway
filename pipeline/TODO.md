@@ -11,7 +11,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
 ## Ready to build (nothing wanted)
-- [ ] Hudson & Manhattan on its own track beside the P.R.R. as far as Journal Square (hm_build; points in the archive).
 - [ ] The S.P. tables from sideways scans (Dec 3 - 4 transcriptions): nine tables read again on 24 Dec 2026 had wrong rows, miles or times (54, 57, 64, 68, 73, 74, 77, 83, 119); 53, 67, 69, 75, 85 were
   right. The others want the same second reading, by the tools/audit.py list first.
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).

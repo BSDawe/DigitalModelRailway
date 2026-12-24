@@ -1,9 +1,9 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
-#train col=c1 num=520 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)"
-#train col=c2 num=510 dir=up days="ex Sun" kind=passenger name="to No. 200; Grand Rapids - Fort Wayne daily"
-#train col=c3 num=509 dir=down days="ex Sun" kind=passenger name="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75"
-#train col=c4 num=537 dir=down days="daily" kind=passenger name="from No. 201; beyond Grand Rapids except Sunday"
+#train col=c0 num=519 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow" note="From June 22 (last trip Sept. 6); connections or cars from St. Louis 12.30 p.m., Louisville 12.40, Columbus 2.10, Cincinnati 5.40 p.m., Richmond 6.30, Chicago 6.00 p.m."
+#train col=c1 num=520 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="The Northern Arrow" note="From June 23 (to Sept. 7, also Sept. 10, 12, 15)."
+#train col=c2 num=510 dir=up days="ex Sun" kind=passenger note="To No. 200; Grand Rapids - Fort Wayne daily."
+#train col=c3 num=509 dir=down days="ex Sun" kind=passenger note="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75."
+#train col=c4 num=537 dir=down days="daily" kind=passenger note="From No. 201; beyond Grand Rapids except Sunday."
 #train col=c5 num=506 dir=up days="daily" kind=passenger
 #train col=c6 num=200 dir=up days="daily" kind=passenger name="The Southland (by Fort Wayne)"
 #train col=c7 num=201 dir=down days="daily" kind=passenger name="The Southland (by Fort Wayne)"

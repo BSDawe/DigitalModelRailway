@@ -1,10 +1,10 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 52 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=319 dir=down days="daily" kind=passenger name="from Nos. 35, 37, 51"
+#train col=c0 num=319 dir=down days="daily" kind=passenger note="From Nos. 35, 37, 51."
 #train col=c1 num=323 dir=down days="daily" kind=passenger
-#train col=c2 num=329 dir=down days="daily" kind=passenger name="from No. 75, The Duquesne"
-#train col=c3 num=318 dir=up days="daily" kind=passenger name="to No. 74, The Duquesne"
+#train col=c2 num=329 dir=down days="daily" kind=passenger note="From No. 75, The Duquesne."
+#train col=c3 num=318 dir=up days="daily" kind=passenger note="To No. 74, The Duquesne."
 #train col=c4 num=322 dir=up days="daily" kind=passenger
-#train col=c5 num=328 dir=up days="daily" kind=passenger name="The Buckeye (to No. 16)"
+#train col=c5 num=328 dir=up days="daily" kind=passenger name="The Buckeye" note="To No. 16."
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5
 0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,7.40a,2.00p,7.45p,12.40p,4.40p,7.35p
 1.0,"Federal Street (Pittsburgh), Pa.|PRR_FEDERAL_STREET_PITTSBURGH_PA",0,E,7.44a,2.04p,7.49p,12.36p,4.35p,

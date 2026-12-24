@@ -5184,3 +5184,17 @@ Documents: TODO.md rewritten short, the old one kept as TODO_ARCHIVE.md; README,
   again. The Sioux (11, 22) is now one through train Chicago - Rapid City: its pieces did not meet at Marquette.
 - U.P. Table 37 (Idaho Falls - St. Anthony) read again: Iona is mile 9 on the branch from Orvin, 398 starts from St. Anthony at 10.50, Newdale 10.20 / 11.15, by Menan 46 miles.
 - S.P. Table 57: Eagle Lake is mile 179 (170 before); Glidden at one place. Cuba: Camajuani at its station.
+
+## Version 499
+
+24 December 2026. Four of the five improvements Brendan took up ("Improvements 1-5 sound excellent"); the fifth, the S.P. tables, follows.
+
+- The widest zooms (DOT_K, under 0.00125 pixels a metre: about half the continent and out): every train is a dot, every boat a diamond, in its railway's colour; the track is thin and pale, without station marks, and the
+  larger cities are named. A frame of the whole map takes 7 ms (it was 53). A selected train keeps its cars.
+- "Copy link": the place, day, time, time zone and the selected train or station (and follow, paused, lines only) in the address: #at=lon,lat,km&day=wed&time=1435&zone=3&train=... The km is across the shorter side of the map, so
+  a link opens alike on a phone and a desk; the time is on the Pacific clock. A train that no longer exists is left out. The reader's own time zone choice is not written over.
+- "Railway colours in view": the colour guide lists only the railways on the part of the map in view (track drawn there, or trains on a line there). Four railways listed twice are listed once; Erie added.
+- The Hudson & Manhattan runs on its own track beside the Pennsylvania as far as Journal Square and joins it just west of there (Brendan, 23 Dec 2026); from Grove Street on it is moved aside by up to 3 pixels
+  on the south-west side ('par_hand', kept by parallel.py).
+- Pennsylvania train names cleaned: 40 transcriber's remarks ("from No. 47 ...", "psi: bus between ...", "no coaches") that stood as names are notes now, and four Seashore Lines trains no longer carry the name of a
+  Pennsylvania train with the same number (tools/prr_lines.py split_name).

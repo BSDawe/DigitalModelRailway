@@ -1,12 +1,12 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 94 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=40 dir=down days="daily" kind=passenger name="Cincinnati Limited"
 #train col=c1 num=41 dir=up days="daily" kind=passenger name="Cincinnati Limited"
-#train col=c2 num=227 dir=up days="daily" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
-#train col=c3 num=267 dir=up days="daily" kind=passenger name="from Nos. 37, 51 (Iron City Express, The Statesman)"
-#train col=c4 num=202 dir=down days="daily" kind=passenger name="to No. 32, The St. Louisan"
-#train col=c5 num=222 dir=down days="daily" kind=passenger name="to No. 16, Iron City Express"
-#train col=c6 num=213 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger name="from No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday (double dagger at Columbus and Cincinnati)"
-#train col=c7 num=206 dir=down days="ex Sun" kind=passenger name="206 except Sunday to Columbus, then No. 6 daily to Pittsburgh and No. 18"
+#train col=c2 num=227 dir=up days="daily" kind=passenger note="From No. 47, The St. Louisan (Pittsburgh Section)."
+#train col=c3 num=267 dir=up days="daily" kind=passenger note="From Nos. 37, 51 (Iron City Express, The Statesman)."
+#train col=c4 num=202 dir=down days="daily" kind=passenger note="To No. 32, The St. Louisan."
+#train col=c5 num=222 dir=down days="daily" kind=passenger note="To No. 16, Iron City Express."
+#train col=c6 num=213 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger note="From No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday."
+#train col=c7 num=206 dir=down days="ex Sun" kind=passenger note="206 except Sunday to Columbus, then No. 6 daily to Pittsburgh and No. 18."
 mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
 0.0,"Cincinnati (Union Terminal), Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,5.15p,8.30a,7.25a,5.30p,11.20p,1.00p,9.25p,9.20a
 4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.25p,8.19a,7.14a,5.19p,11.30p,1.10p,9.13p,9.30a

@@ -1,5 +1,5 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 59 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=510 dir=down days="daily" kind=passenger name="to No. 200; Grand Rapids - Fort Wayne daily"
+#train col=c0 num=510 dir=down days="daily" kind=passenger note="To No. 200; Grand Rapids - Fort Wayne daily."
 #train col=c1 num=511 dir=up days="daily" kind=passenger
 mile,station,principal,tz,c0,c1
 0.0,"Altoona, Pa.|PRR_ALTOONA_PA",1,E,8.30a,8.35p

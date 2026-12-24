@@ -3,6 +3,7 @@
 # Miles from San Francisco as printed to Picacho (969 by Phoenix); Picacho - Tucson printed on the main-line miles (926 - 972): entered as 969 - 1015.
 # No. 40 "o" with the Psi sign at Buckeye, Mesa, Coolidge, no time: not entered; No. 44 "t" with a check sign at Hyder, Buckeye, Litchfield: not entered; No. 4 Chandler "c" with box
 # sign, no time: not entered. No. 2 Chandler o12.44: entered as a flag stop.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare)."
 #train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
 #train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago."

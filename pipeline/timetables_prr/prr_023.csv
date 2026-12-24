@@ -1,6 +1,6 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=34 dir=down days="daily" kind=passenger name="Valley Special"
-#train col=c1 num=45 dir=up days="daily" kind=passenger name="psi: bus between New Castle Junction and New Castle, hand baggage only (New Castle row left out)"
+#train col=c1 num=45 dir=up days="daily" kind=passenger note="Bus between New Castle Junction and New Castle, hand baggage only."
 mile,station,principal,tz,c0,c1
 0.0,"Chicago (Union Station), Ill.|GN_CHICAGO_IL",1,E,8.00p,6.00a
 7.0,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,8.15p,5.45a

@@ -1,5 +1,6 @@
 # San Diego & Arizona Eastern / SP mixed No. 357, Calexico - El Centro - Imperial - Brawley - Calipatria - Niland (April, 1948; California Daylight Saving time).
 # Official Guide, May 1948, page 867 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p867_*.png). Westbound only on this page.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No357 num=357 dir=down days="daily" kind=passenger note="Mixed No. 357, Calexico - El Centro - Niland."
 mile,station,principal,prov,tz,No357
 61,"Calexico, Calif.",1,CA,D,lv *9.30p

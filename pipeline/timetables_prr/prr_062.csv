@@ -1,6 +1,6 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 62 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=9 dir=down days="daily" kind=passenger name="The Akronite (from No. 23, Manhattan Limited)"
-#train col=c1 num=10 dir=up days="daily" kind=passenger name="The Akronite (to No. 70)"
+#train col=c0 num=9 dir=down days="daily" kind=passenger name="The Akronite" note="From No. 23, Manhattan Limited."
+#train col=c1 num=10 dir=up days="daily" kind=passenger name="The Akronite" note="To No. 70."
 mile,station,principal,tz,c0,c1
 0.0,"Pittsburgh (Pennsylvania Station), Pa.|PRR_PITTSBURGH_PENNSYLVANIA_STATION_PA",1,E,5.05a,10.35p
 25.8,"Rochester, Pa.|PRR_ROCHESTER_PA",1,E,,10.01p

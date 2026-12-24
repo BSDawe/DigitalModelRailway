@@ -2,7 +2,7 @@
 #train col=c0 num=38 dir=down days="daily" kind=passenger name="The Clevelander"
 #train col=c1 num=39 dir=up days="daily" kind=passenger name="The Clevelander"
 #train col=c2 num=363 dir=up days="daily" kind=passenger
-#train col=c3 num=362 dir=down days="daily" kind=passenger name="to No. 74, The Duquesne"
+#train col=c3 num=362 dir=down days="daily" kind=passenger note="To No. 74, The Duquesne."
 #train col=c4 num=353 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
 #train col=c5 num=352 dir=down days="Sat" kind=passenger
 #train col=c6 num=354 dir=down days="Tue,Wed,Thu,Fri" kind=passenger

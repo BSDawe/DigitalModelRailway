@@ -11,18 +11,18 @@
 #train col=c9 num=306 dir=up days="daily" kind=motor
 #train col=c10 num=320 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c11 num=316 dir=up days="daily" kind=motor
-#train col=c12 num=308 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c12 num=308 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The South Wind" note="All-coach train, seats reserved; dates in Table 11."
 #train col=c13 num=315 dir=down days="daily" kind=motor
-#train col=c14 num=319 dir=down days="ex Sun" kind=passenger name="from Nos. 35, 37, 51"
-#train col=c15 num=309 dir=down days="daily" kind=passenger name="The South Wind; all-coach train, seats reserved; dates in Table 11"
+#train col=c14 num=319 dir=down days="ex Sun" kind=passenger note="From Nos. 35, 37, 51."
+#train col=c15 num=309 dir=down days="daily" kind=passenger name="The South Wind" note="All-coach train, seats reserved; dates in Table 11."
 #train col=c16 num=307 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c17 num=323 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c18 num=363 dir=down days="daily" kind=motor
-#train col=c19 num=329 dir=down days="daily" kind=passenger name="from No. 75, The Duquesne"
-#train col=c20 num=362 dir=up days="daily" kind=passenger name="to No. 74, The Duquesne"
-#train col=c21 num=318 dir=up days="Tue,Wed,Thu,Fri" kind=passenger name="to No. 74, The Duquesne"
+#train col=c19 num=329 dir=down days="daily" kind=passenger note="From No. 75, The Duquesne."
+#train col=c20 num=362 dir=up days="daily" kind=passenger note="To No. 74, The Duquesne."
+#train col=c21 num=318 dir=up days="Tue,Wed,Thu,Fri" kind=passenger note="To No. 74, The Duquesne."
 #train col=c22 num=322 dir=up days="daily" kind=motor
-#train col=c23 num=328 dir=up days="daily" kind=passenger name="The Buckeye (to No. 16)"
+#train col=c23 num=328 dir=up days="daily" kind=passenger name="The Buckeye" note="To No. 16."
 #train col=c24 num=305 dir=down days="daily" kind=motor
 #train col=c25 num=311 dir=down days="ex Sun" kind=motor
 #train col=c26 num=313 dir=down days="daily" kind=motor

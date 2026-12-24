@@ -1,5 +1,5 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=105 dir=down days="ex Sun" kind=passenger name="from No. 47, The St. Louisan (Pittsburgh Section)"
+#train col=c0 num=105 dir=down days="ex Sun" kind=passenger
 #train col=c1 num=117 dir=down days="Sun" kind=passenger
 #train col=c2 num=111 dir=down days="Sun" kind=passenger
 #train col=c3 num=125 dir=down days="Sat" kind=passenger
@@ -18,8 +18,8 @@
 #train col=c16 num=654 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
 #train col=c17 num=656 dir=up days="ex Sun" kind=passenger
 #train col=c18 num=652 dir=up days="ex Sun" kind=passenger
-#train col=c19 num=509 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75"
-#train col=c20 num=510 dir=up days="Sun" kind=passenger name="to No. 200; Grand Rapids - Fort Wayne daily"
+#train col=c19 num=509 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c20 num=510 dir=up days="Sun" kind=passenger
 #train col=c21 num=538 dir=up days="ex Sun" kind=passenger
 #train col=c22 num=502 dir=up days="ex Sun" kind=passenger
 #train col=c23 num=535 dir=down days="daily" kind=passenger

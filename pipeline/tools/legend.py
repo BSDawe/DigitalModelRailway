@@ -24,7 +24,7 @@ NAME = {'mga': 'Monongahela Railway', 'lgv': 'Ligonier Valley', 'unity': 'Unity 
         'tir': 'Thousand Islands', 'mcrp': 'Maritime Coal, Railway & Power', 'snl': 'Sydney & Louisburg and Cumberland Railway', 'thb': 'Toronto, Hamilton & Buffalo',
         'hlb': 'Huntsville & Lake of Bays', 'lps': 'London & Port Stanley', 'qrl': 'Quebec Railway, Light & Power', 'ter': 'Texas Electric', 'ptc': 'Portland Traction',
         'bna': 'Baltimore & Annapolis', 'cnsm': 'North Shore Line', 'cae': 'Chicago Aurora & Elgin', 'cssb': 'South Shore Line', 'rut': 'Rutland', 'mec': 'Maine Central', 'bc': 'Barre & Chelsea', 'wim': 'Washington, Idaho & Montana', 'bap': 'Butte, Anaconda & Pacific', 'cprr': 'Camas Prairie', 'irca': 'International Railways of Central America', 'panrr': 'Panama Railroad', 'fnh': 'National Railroad of Honduras', 'bam': 'Bamberger', 'pe': 'Pacific Electric', 'key': 'Key System', 'fddm': 'Fort Dodge, Des Moines & Southern', 'it': 'Illinois Terminal', 'crandic': 'Cedar Rapids & Iowa City', 'dmci': 'Des Moines & Central Iowa', 'hf': 'Potomac Edison', 'wcfn': 'Waterloo, Cedar Falls & Northern', 'ccw': 'Charles City Western'}
-TRACK_ONLY = {'lm': 'Litchfield & Madison', 'ndem': 'National Railways of Mexico', 'mp': 'Missouri Pacific', 'pw': 'Philadelphia & Western', 'atsf': 'Santa Fe', 'co': 'Chesapeake & Ohio', 'prr': 'Pennsylvania', 'bm': 'Boston & Maine', 'cnw': 'Chicago & North Western', 'lv': 'Lehigh Valley',
+TRACK_ONLY = {'erie': 'Erie', 'lm': 'Litchfield & Madison', 'ndem': 'National Railways of Mexico', 'mp': 'Missouri Pacific', 'pw': 'Philadelphia & Western', 'atsf': 'Santa Fe', 'co': 'Chesapeake & Ohio', 'prr': 'Pennsylvania', 'bm': 'Boston & Maine', 'cnw': 'Chicago & North Western', 'lv': 'Lehigh Valley',
               'bo': 'Baltimore & Ohio', 'cwi': 'Chicago & Western Indiana', 'cta': "Chicago Transit Authority ('L')", 'cbq': 'Burlington Route', 'rock': 'Rock Island', 'cgw': 'Chicago Great Western', 'union': 'Union and terminal stations'}
 def main():
     with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f: f.write(JS); js = f.name
@@ -39,12 +39,12 @@ def main():
     def sw(k, name):
         b = band(k)
         style = f'--c: var(--{k})' + (f'; --band: var({b})' if b else '')
-        return f'<span><i class="sw rail{" banded" if b else ""}" style="{style}"></i>{html.escape(name)}</span>'
+        return f'<span data-k="{k}"><i class="sw rail{" banded" if b else ""}" style="{style}"></i>{html.escape(name)}</span>'
     rows = [sw(k, NAME[k]) for k, n in sorted(cnt.items(), key=lambda kv: -kv[1]) if k in NAME]
     missing = [k for k in cnt if k not in NAME]
     if missing: print('no name for', missing, file=sys.stderr)
-    rows += [sw(k, nm) for k, nm in TRACK_ONLY.items() if f'--{k}:' in t]
-    block = ('<!-- legend:start (tools/legend.py) -->\n    <details class="rails"><summary>Railway colours</summary><div class="legend">' + ''.join(rows) + '</div></details>\n'
+    rows += [sw(k, nm) for k, nm in TRACK_ONLY.items() if f'--{k}:' in t and k not in cnt]
+    block = ('<!-- legend:start (tools/legend.py) -->\n    <details class="rails"><summary id="guideSum">Railway colours</summary><div class="legend">' + ''.join(rows) + '</div></details>\n'
              '    <div class="legend"><span><i class="sw consist plain"></i>Train</span><span><i class="sw mixedtrain"></i>Mixed train</span><span><i class="sw motor"></i>Motor train</span><span><i class="sw boat"></i>Steamer</span></div>\n'
              '    <!-- legend:end -->')
     if '<!-- legend:start' in t: t = re.sub(r'<!-- legend:start.*?<!-- legend:end -->', lambda _: block, t, flags=re.S)

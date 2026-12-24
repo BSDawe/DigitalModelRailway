@@ -6,6 +6,7 @@
 # the black square (No. 4 at Sulphur, Welsh, Rayne, Jeanerette, Franklin, Gibson) entered as flag stops. The bullet ("Train does not stop; for information only": No. 2 and No. 6 at
 # High Bridge, all trains at West and East Bridge Junction): not entered. Galveston connections (x: daily bus service via Texas Bus Lines): not entered.
 # Readings to check: No. 6 Tesnus 4.39 (no sign); No. 8 Sugar Land 5.05, Missouri City double dagger 5.20.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
 #train col=No6 num=6 dir=down days="daily" kind=passenger name="Argonaut" note="Argonaut, No. 6, Los Angeles - New Orleans."
 #train col=No8 num=8 dir=down days="daily" kind=passenger note="No. 8, San Antonio - Houston - New Orleans."

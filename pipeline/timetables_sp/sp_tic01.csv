@@ -1,6 +1,7 @@
 # Inter-California Railway Company (SP subsidiary; Mexicali, B.C.), Official Guide, May 1948 (March, 1948; California Daylight Saving time; Brendan's image, 4 Dec 2026;
 # private repo scans/og1948_sp/inter_california_1948.png). The through trains 39 / 40 and 362 / 363 are in sp_t867g / sp_t868d / sp_t867h / sp_t868e; here the mixed trains.
 # Miles from Calexico. Connection at Calexico with Southern Pacific Lines.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=358 num=358 dir=down days="daily" kind=mixed note="Mixed No. 358, Mexicali - Algodones (Inter-California Railway)."
 #train col=357 num=357 dir=up days="daily" kind=mixed note="Mixed No. 357, Algodones - Mexicali (Inter-California Railway)."
 mile,station,principal,prov,tz,358,357

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 498). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 499). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -414,6 +414,8 @@ the occasional base redraw.
 - V497 (Brendan, 23 Dec 2026: the list cost too much): `liveTrips(day, T)` gives the trips of the ten-minute slot, so a frame looks at about 1,500 trips and not 15,000. The list shows only what is
   on the part of the map in view: up to 40 trains are listed; more, and the railways are listed with their counts, each opening to its trains (at most 60). A rebuild fell from 90 ms to
   2 - 8 ms. Hiding or showing the boxes, turning a phone or resizing the window never moves the map (Brendan, same day). No "summer time" zone in the clock menu.
+- V499: below DOT_K the trains are dots (drawDots) and renderBase draws thin track and city names; guideInView() sets the colour guide when the base picture is drawn (a new railway needs a swatch with data-k: run
+  tools/legend.py, or add it to the parents' table there); linkHash / openLink write and read the link: anything new a link should keep goes in both.
 - `python3 tools/perf.py` prints frame times by view for a desktop and a phone-sized screen (headless, no GPU, so pessimistic). At Version 33:
   about 4 ms a frame still or panning (it was about 90 ms at Version 32), and 45–80 ms for a base redraw. Re-run it after adding lines.
 
@@ -446,6 +448,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 499: dots at the widest zooms, "Copy link", the colour guide by view, the Hudson & Manhattan on its own track to Journal Square.
 - 498: stations one railway had at two places: G.N. 200 / 209 by Casselton, The Akronite by Youngstown, N.P. into Superior, La Crosse, Austin, The Sioux a through train, U.P. Table 37.
 - 497: boxes keep the view, the list by view; New York and Boston harbours, Yukon and Nenana; boats off the land; 390 stations to their towns; misreadings (Milwaukee 11, S.P. Texas tables); TODO rewritten.
 - 496: the Monongahela Railway, the Ligonier Valley and the Unity Railways (shortlines_build); the Pennsylvania's Brownsville station across the river.

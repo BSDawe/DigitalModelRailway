@@ -5,7 +5,7 @@
 #train col=c3 num=579 dir=up days="Sun" kind=passenger
 #train col=c4 num=577 dir=up days="ex Sun" kind=passenger
 #train col=c5 num=578 dir=down days="daily" kind=passenger
-#train col=c6 num=501 dir=up days="ex Sun" kind=passenger name="to No. 69 at Altoona; Williamsport - Altoona daily"
+#train col=c6 num=501 dir=up days="ex Sun" kind=passenger note="To No. 69 at Altoona; Williamsport - Altoona daily."
 #train col=c7 num=525 dir=up days="Mon,Sun" kind=passenger
 #train col=c8 num=503 dir=up days="ex Sun" kind=passenger
 #train col=c9 num=500 dir=down days="ex Sun" kind=passenger

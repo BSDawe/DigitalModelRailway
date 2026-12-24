@@ -163,6 +163,18 @@ def meet(x, y):
             if D * 60 / 68 <= g <= D * 60 / 22 + 15: best = (0, u['d'] + g - v['a'] if w == 1 else v['a'] - g - u['d']); p['calls'].append(dict(s=J, a=None, d=None, sg='', m=None)) if p['calls'][-1]['s'] != J else 0; q['calls'].insert(0, dict(s=J, a=None, d=None, sg='', m=None)) if q['calls'][0]['s'] != J else 0; LOG0.append(f"{x['num'] if 'num' in x else ''} joined over {D:.0f} mi in {g} min: {u['s']} - {v['s']}"); break
     return best
 TR = []; names = {}
+def split_name(nm, prsl=False):
+    """a heading as transcribed -> (the train's name, the remark after it): only the name is a name (24 Dec 2026: 'from No. 47 ...' and 'psi: bus ...' stood as train names on the page). prsl: a name or remark
+    of a Pennsylvania train of the same number is not the Seashore Lines train's"""
+    nm = nm.replace('"', "'").strip()
+    if prsl and re.search(r'Wind|No\. |except|daily', nm): return '', ''
+    m = re.match(r'(from |to |psi: |\d)', nm)
+    if m: name, rem = '', re.sub(r'^psi: ', '', nm)
+    else:
+        q = re.search(r'; | \((?=from |to )', nm); name, rem = (nm[:q.start()], nm[q.end():].rstrip(')') if '(' in q.group() else nm[q.end():]) if q else (nm, '')
+    rem = re.sub(r' \(New Castle row left out\)', '', rem).strip()
+    rem = re.sub(r' \(double dagger[^)]*\)', '', rem)
+    return name.strip(), (rem[0].upper() + rem[1:].rstrip('.') + '.') if rem else ''
 DIFF13 = []
 for num, cs in by.items():
     det = [c for c in cs if not c['aux']]; left = list(range(len(det)))
@@ -424,7 +436,7 @@ def write(L, d='timetables_prr', pfx='prr'):
         head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Baltimore & Ohio' if d == 'timetables_bo' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d.split('_')[1]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
         for col, r, dr, un in cols:
             dd = 'daily' if len(r['days']) == 7 else 'ex Sun' if r['days'] == set(range(6)) else ','.join(DAYS[x] for x in sorted(r['days']))
-            nm = r['name'].replace('"', "'"); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "mixed" if r["num"][0] == "M" else "passenger"}' + (f' name="{nm}"' if nm else ''))
+            nm, rm = split_name(r['name'], pfx == 'prsl'); head.append(f'#train col={col} num={"" if un else r["num"]} dir={dr} days="{dd}" kind={"motor" if motor(r) else "mixed" if r["num"][0] == "M" else "passenger"}' + (f' name="{nm}"' if nm else '') + (f' note="{rm}"' if rm else ''))
         with open(os.path.join(H, d, key + '.csv'), 'w', newline='') as fh:
             fh.write('\n'.join(head) + '\n'); w = csv.writer(fh, lineterminator='\n'); w.writerow(['mile', 'station', 'principal', 'tz'] + [c[0] for c in cols])
             for i, m in zip(used_rows, mile): w.writerow([round(m, 1), INFO[st[i]]['name'] + '|' + st[i], int(INFO[st[i]]['raw'] in BIG or i in (used_rows[0], used_rows[-1])), 'E'] + [at.get((i, c[0]), '') for c in cols])

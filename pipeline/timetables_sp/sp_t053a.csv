@@ -1,6 +1,7 @@
 # Official Guide, May 1948, page 880 (Brendan's images, 3 Dec 2026; private repo scans/og1948_sp/sp_p880_*.png). Central time.
 # Southern Pacific Table 53, San Antonio - Kenedy - Beeville - Skidmore - Alice - McAllen - Brownsville (April 4, 1948). Nos. 313 - 315 and 312 - 314, daily (one train each way;
 # 313 also carries the through cars for Houston by Yoakum, Table 57, from Kenedy). Trains reverse at McAllen (Edinburg is called at twice). Miles as printed.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=313 num=313 dir=down days="daily" kind=passenger note="No. 313 - 315, San Antonio - Beeville - Alice - McAllen - Brownsville."
 #train col=314 num=314 dir=up days="daily" kind=passenger note="No. 312 - 314, Brownsville - McAllen - Alice - Beeville - San Antonio."
 mile,station,principal,prov,tz,313,314

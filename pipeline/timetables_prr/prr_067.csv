@@ -1,5 +1,5 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 67 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=509 dir=down days="daily" kind=passenger name="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75"
+#train col=c0 num=509 dir=down days="daily" kind=passenger note="509 daily Wilkes-Barre - Sunbury; 500 except Sunday to Harrisburg, then No. 75."
 #train col=c1 num=512 dir=up days="daily" kind=passenger
 mile,station,principal,tz,c0,c1
 0.0,"Wilkes-Barre, Pa.|PRR_WILKES_BARRE_PA",1,E,8.50a,6.14p

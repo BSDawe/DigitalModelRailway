@@ -12,6 +12,7 @@
 # Kansas City lve. 10.20 p.m., Davenport 5.55 a.m., Chicago 10.30 a.m.; Kansas City (Mo. Pac.) *11.45 p.m., St. Louis 7.28 a.m.; Kansas City (Wabash) *11.55 p.m., St. Louis 7.30 a.m.;
 # Kansas City (C.R.I.&P.) *11.45 p.m., Des Moines 6.30, St. Paul 1.40, Minneapolis 2.30 p.m.; Dalhart (C.&S.) 11.40 a.m., Trinidad 3.29, Pueblo 6.20, Colorado Springs 7.45, Denver
 # 9.40 p.m.; Tucumcari (C.R.I.&P.) lve. 6.50 a.m., Amarillo 9.35, El Reno 4.20 p.m., Oklahoma City 5.13, Little Rock 3.40 a.m., Memphis 8.15 a.m.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare; Rock Island from Tucumcari)."
 #train col=No40 num=40 dir=down days="daily" kind=passenger name="Imperial" note="Imperial, No. 40, Los Angeles - Chicago (Rock Island from Tucumcari)."
 #train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 44-48, El Paso - Tucumcari - Kansas City / Memphis (Rock Island from Tucumcari)."

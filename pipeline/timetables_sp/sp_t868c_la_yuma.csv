@@ -3,6 +3,7 @@
 # Signs entered as flag stops: a, b, c, o, r, n (see the page's notes: stops on signal to receive passengers for Wellton / Phoenix / Tucumcari / El Paso / east of Wellton, etc.).
 # No. 44 at Beaumont and Banning "r" with the box sign, no time; No. 2 Niland arr. "- -", lve. o6.26: entered as a stop at 6.26. No. 40 runs by El Centro and Mexicali
 # (sp_t868d_imperial.csv).
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No4 num=4 dir=down days="daily" kind=passenger name="Golden State" note="Golden State, No. 4, Los Angeles - Chicago (streamliner, extra fare)."
 #train col=No2 num=2 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 2, Los Angeles - New Orleans."
 #train col=No48 num=48 dir=down days="daily" kind=passenger note="No. 48, Los Angeles - El Paso (via Phoenix and Douglas); "44-48" east of El Paso."

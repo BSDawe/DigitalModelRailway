@@ -3,6 +3,7 @@
 # page 881 (table number not on the image). Column heads 1-17, 5-13, 3-15 / 16-4, 14-6, 18-2 (New Orleans and Galveston connections, not entered). The 1-45, 3-43, 42-4, 46-2
 # columns are the Austin trains of Table 74. Signs: Psi / dagger-like marks on the Hustler between Houston and Hempstead (no times), a (stops on flag), b (College Station for the
 # Sunbeam), # and box on The Owl: entered only where a time is printed.
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=17 num=17 dir=down days="daily" kind=passenger name="The Owl" note="The Owl, No. 17, Houston - Dallas (Fort Worth section from Ennis)."
 #train col=13 num=13 dir=down days="daily" kind=passenger name="Sunbeam" note="Sunbeam, No. 13 (streamlined), Houston - Dallas."
 #train col=15 num=15 dir=down days="daily" kind=passenger name="Hustler" note="Hustler, No. 15 (streamlined), Houston - Dallas."

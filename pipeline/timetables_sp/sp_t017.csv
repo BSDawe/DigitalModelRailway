@@ -5,6 +5,7 @@
 # in Daylight time: to check).
 # Days: No. 606 Reno lve. dagger 10.00 p.m. (daily except Sunday), after midnight Wabuska dagger 1.46, Schurz and Mina pilcrow (daily except Monday): entered Mon. - Sat. from Reno.
 # No. 605 Mina lve. dagger 11.30 a.m. (daily except Sunday), Reno arr. dagger 8.50 p.m.: Mon. - Sat. No. 606 Bango "- -".
+# Read again against the scan, 24 Dec 2026 (Claude): no change.
 #train col=No606 num=606 dir=down days="ex Sun" kind=mixed note="Mixed No. 606, Reno - Hazen - Mina (connects from No. 28)."
 #train col=No605 num=605 dir=up days="ex Sun" kind=mixed note="Mixed No. 605, Mina - Hazen - Reno (connects with No. 23)."
 mile,station,principal,prov,tz,No606,No605

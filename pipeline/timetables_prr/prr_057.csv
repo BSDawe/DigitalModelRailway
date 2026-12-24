@@ -1,5 +1,5 @@
 # Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
-#train col=c0 num=520 dir=down days="Tue,Wed,Thu,Fri" kind=passenger name="The Northern Arrow; from June 23 (to Sept. 7, also Sept. 10, 12, 15)"
+#train col=c0 num=520 dir=down days="Tue,Wed,Thu,Fri" kind=passenger name="The Northern Arrow" note="From June 23 (to Sept. 7, also Sept. 10, 12, 15)."
 #train col=c1 num=523 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c2 num=521 dir=up days="Tue,Wed,Thu,Fri" kind=passenger
 #train col=c3 num=529 dir=up days="Tue,Wed,Thu,Fri" kind=passenger

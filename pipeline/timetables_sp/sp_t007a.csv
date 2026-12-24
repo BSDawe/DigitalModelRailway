@@ -16,6 +16,8 @@
 # Spofford - Eagle Pass branch (36 mi): no times printed on this page; not entered.
 # Readings to check: No. 7 Berwick 12.07 (no sign); No. 3 Nome - Crosby times read plainly; No. 1 High Bridge sign read as double dagger; No. 5 El Paso 8.15 a.m. Mountain
 # (Ysleta 8.46 Central = 7.46 Mountain).
+# Read again against the scan, 24 Dec 2026 (Claude): corrected.
+# The natural sign (East and West Bridge Junction, High Bridge) is "Trains do not stop; for information only": taken out, as in Table 10.
 #train col=No7 num=7 dir=down days="daily" kind=passenger note="No. 7, New Orleans - Houston - San Antonio."
 #train col=No1 num=1 dir=down days="daily" kind=passenger name="Sunset Limited" note="Sunset Limited, No. 1, New Orleans - Los Angeles (to El Paso on this table)."
 #train col=No3 num=3 dir=down days="daily" kind=passenger name="Acadian" note="Acadian, No. 3, New Orleans - Houston."
@@ -23,8 +25,8 @@
 mile,station,principal,prov,tz,No7,No1,No3,No5
 0,"New Orleans (Union Station), La.",1,LA,C,lv *9.35a,lv *11.30a,lv *8.00p,lv *11.00p
 2,"Carrollton Avenue, La.",0,LA,C,9.44a,11.39a,8.09p,11.09p
-6,"East Bridge Junction, La.",0,LA,C,f9.51a,f11.46a,f8.16p,f11.16p
-11,"West Bridge Junction, La.",0,LA,C,f10.08a,f12.03p,f8.33p,f11.35p
+6,"East Bridge Junction, La.",0,LA,C,,,,
+11,"West Bridge Junction, La.",0,LA,C,,,,
 24,"Boutte, La.",0,LA,C,f10.25a,,,
 32,"Des Allemands, La.",0,LA,C,f10.35a,,,
 40,"Raceland Junction, La.",1,LA,C,10.48a,,9.14p,
@@ -113,7 +115,7 @@ mile,station,principal,prov,tz,No7,No1,No3,No5
 757,"Devil's River, Tex.",0,TX,C,,,,
 763,"Bullis, Tex.",0,TX,C,,,,
 777,"Comstock, Tex.",0,TX,C,,,,9.18p
-791,"High Bridge (Pecos River), Tex.",0,TX,C,,f5.43a,,f9.39p
+791,"High Bridge (Pecos River), Tex.",0,TX,C,,,,
 795,"Shumla, Tex.",0,TX,C,,,,
 807,"Langtry, Tex.",0,TX,C,,,,f10.03p
 822,"Pumpville, Tex.",0,TX,C,,,,f10.33p
