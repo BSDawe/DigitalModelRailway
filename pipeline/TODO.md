@@ -269,6 +269,8 @@ and the two station points. Likely kinds: a misread digit; a misplaced station; 
 - Maple Leaf times New York - Sayre and the Rochester section times: check against the table when Brendan has a moment.
 
 ## Fixes queued (Brendan: "don't fix yet"; ask before the next rebuild whether to include them)
+- [ ] RIPE (Brendan, 23 Dec 2026: ready to do, nothing wanted from him): boat mileages. Most boat lines measure distance on the map projection (nrwn_graph.fwd), so their miles are about 10 - 32 % too long in the east (the New York ferries 22 %). Printed times are not affected. Fix: true ground distance, at assembly or in each boat step; check estimated times between ports.
+- [ ] With it, interurban mileages (Brendan, 23 Dec 2026): these take their miles from the map, not a timetable: North Shore Line, CA&E, South Shore, Baltimore & Annapolis, Pacific Electric, Key System, Lehigh Valley Transit, N.St.C.&T. (001 and 003; 002 partly), Quebec Ry. L.&P., M.&S.C. suburban, Lulu Island and Marpole - New Westminster, H.&M. Checked: the measuring is right (within 0.5 % of the ground), unlike the boats. To do: go through their sources for printed miles and use those where there are any (rule: as printed).
 - [ ] B&M build (Brendan, 18 Dec 2026, in progress). Order (Brendan): missing lines first, then missing trains; missing stations later (a future to-do).
   - Official Guide May 1948 pages 100 - 107 (private repo scans/og1948_bm/): transcribed in timetables_bm/ (tools/bm_gen.py): Tables 6, 7 (weekday and Sunday), 8, 11, 12,
     14, 16, 17, 19, 20, 22, 23, 26, 27, 28, 30, 36, 37, 38 (21 buses only, 25 repeats). 33 done V430: all the Guide's B&M tables are in.
@@ -343,7 +345,6 @@ Pacific Electric, Key System (transbay).
 - [ ] Sand Springs Railway, Oklahoma (to about 1955; suburban: scope call).
 - [ ] Denver & Intermountain, the Golden line (to 1950).
 - [x] Hudson & Manhattan: BUILT V490 (simulated). Open: a better point for Hudson Terminal and its loop; where the Pennsylvania's ownership began (taken at Waldo); a 1948 H.&M. timetable would replace the guesses for rush hours, nights and Sundays.
-- [ ] Boat mileages (found 23 Dec 2026): most boat lines measure distance on the map projection (nrwn_graph.fwd), so their miles are about 10 - 30 % too long in the east (the New York ferries 22 %); the printed times are not affected, estimated times between ports divided by distance hardly. Fix: true ground distance, at assembly or in each boat step. Waiting for Brendan's word.
 - [ ] Salt Lake, Garfield & Western (Brendan, 28 Nov 2026): the interurban Salt Lake City - Saltair. Wanted: track (KMZ) and a 1948 timetable (Official Guide page, if it is there);
   its 1948 service was probably summer-only to the Saltair resort, so check the dates. Build like the Bamberger (interurban, own step).
   Source (Brendan, 7 Dec 2026): https://utahrails.net/utahrails/salt-lake-garfield-western.html (UtahRails.net). Claude's notes from it: Saltair closed 1942 for the war, reopened summer 1946,
