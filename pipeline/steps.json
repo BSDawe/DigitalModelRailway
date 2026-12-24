@@ -1909,6 +1909,16 @@
         "traces/bo/bo.geojson"
       ],
       "input_globs": []
+    },
+    {
+      "name": "lwv_build",
+      "script": "lwv_build.py",
+      "needs": [],
+      "inputs": [
+        "timetables_lwv/laurel_line.txt",
+        "traces/lwv/laurel_line.geojson"
+      ],
+      "input_globs": []
     }
   ]
 }

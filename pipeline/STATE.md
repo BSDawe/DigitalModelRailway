@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 494). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 495). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -134,6 +134,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cnj_ferry_build` | cnjf_0, cnjf_1: the Liberty Street ferry | cnj_build | timetables_cnj/ferry.json |
 | `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
 | `sirt_build` | sirt_t, sirt_b, sirt_a (0 out, 1 in): the Staten Island Rapid Transit | bo_build | timetables_sirt/schedule.txt, traces/bo/bo.geojson; interurban style, B. & O. colour |
+| `lwv_build` | lwv_s, lwv_n (the Laurel Line, Scranton - Wilkes-Barre) | – | timetables_lwv/laurel_line.txt, traces/lwv/laurel_line.geojson (tools/lwv_import.py) |
 | `hm_build` | hm_nw, hm_ne, hm_hw, hm_he, hm_ue, hm_uw, hm_je, hm_jw (Hudson & Manhattan, one line a direction; simulated) | prr_build, dlw_build | hm_build.py, timetables_hm/newark_connections.txt, traces/hm/njdot_path_rail_line.geojson |
 | `fnh_build` | fnh (National Railroad of Honduras, Puerto Cortes - Potrerillos) | – | fnh_build.py (times in the script), traces/honduras/fnh_route.geojson |
 | `pan_build` | panrr001 (Panama Railroad, Colon - Panama) | – | pan_build.py, pan_lines.py, timetables_panrr/panrr_t001.csv, traces/panama/panrr.geojson |
@@ -453,6 +454,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 495: the Laurel Line (lwv_build): Scranton - Wilkes-Barre, 73 weekday trains; Sundays simulated.
 - 494: B. & O. corrections: no backing to Hazelwood, P. & L. E. rights McKeesport - New Castle Junction, the Washington and Chicago wyes, the way into Cleveland Union Terminal; one joint line into Washington Union Station; Clarksburg, Millwood and Monroe stations on the main line.
 - 493: the Baltimore & Ohio (bo_build, 34 lines, 184 trains), the Howard Street Tunnel wires, the Staten Island Rapid Transit (sirt_build, partly simulated), Louisville Central Station at 7th Street.
 - 492: the Pennsylvania's electrification by its 1947 map: Jamesburg, Columbia, Harrisburg - Wago Junction, the Delair bridge and Pavonia.
@@ -538,7 +540,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
 - 411: the Prescott & Ogdensburg ferry read as daylight time (Brendan).
 - 410: the Prescott & Ogdensburg ferry (half-hourly, from an Ogdensburg Journal column of 14 Aug 1948 on its centenary; pofc_build).
-- 409: the National Railroad of Honduras (Puerto Cortes - San Pedro - Potrerillos) in its present livery colour; Honduras view (fnh_build).
 
 ## After each version
 

@@ -5130,3 +5130,7 @@ The Baltimore & Ohio (Brendan's Guide pages, Tables 1 - 58, and Mississippi Rail
 ## Version 494
 
 Baltimore & Ohio corrections (Brendan, 23 Dec 2026). Trains for the P. & L. E. Station at Pittsburgh ran up to Glenwood and Hazelwood and back: Table 8 is now laid twice, by the P. & L. E. (08p) and by the B. & O. Station (008). Trackage rights over the Pittsburgh & Lake Erie from McKeesport to New Castle Junction only; the B. & O.'s own track beyond, and its New Castle stop at the junction. His Washington wye (Metropolitan Branch) and Chicago wye (Western Avenue). Cleveland: into the Union Terminal tracks from the south-east at his point (his best guess). In-and-out moves taken out at Clarksburg, Millwood and Monroe, Mich. (the last for the N.Y.C. too, nyc_lines HAND). Washington: one line, in the joint colour, from the B. & O. / Pennsylvania junction into Union Station for every railway (terminal_track.washington).
+
+## Version 495
+
+The Laurel Line, the Lackawanna & Wyoming Valley Railroad (Brendan's Official Guide image and OpenStreetMap export, 24 Dec 2026): lwv_build, Scranton - Pittston - Wilkes-Barre, 36 trains south and 37 north on weekdays from the printed leaving times and the specimen train's running times; Sundays simulated hourly (the Guide says only 'Frequent Sunday Service'). Laurel green, Claude's pick.
