@@ -5094,3 +5094,7 @@ Bound Brook - Communipaw, the Central R.R. of N.J., is a dashed estimate until i
 ## Version 485
 
 The Central R.R. of New Jersey's track (Brendan's Mississippi Rails KMZ, 23 Dec 2026; 114 pieces with the Lehigh & Susquehanna, traces/cnj/) replaces the straight estimate Bound Brook - Communipaw: the Reading's and the B. & O.'s New York trains run on it, 90.2 miles Reading Terminal - Communipaw against 90.3 printed. The rest of the system waits for its Guide pages.
+
+## Version 486
+
+The Long Island Rail Road's folder LI-8 (July 19, 1948, from trainsarefun.com; Brendan, 23 Dec 2026). Long Island City - Hunterspoint Avenue - Jamaica: 16 weekday trains without numbers, three of them by the Lower Montauk line (Penny Bridge, Haberman, Fresh Pond, Glendale, Richmond Hill), as steam trains. The Far Rockaway Branch is taken from the folder in place of the Guide's January tables: all trains numbered with every stop, the Sunday trains no longer estimated; the folder's notes settle which part runs through at Jamaica. New stations Wave Crest, Frank Avenue, Locust Manor. Connecting trains a few minutes apart in the two sources are one train. The New York Connecting Railroad's colour is kept to its own length, Sunnyside - Hell Gate - Port Morris (Brendan's map): the Bronx north of it is the New Haven's, the East River tunnels and Sunnyside the Pennsylvania's. The tunnels are one alignment (two before), and no train gets from them onto the Lower Montauk line.

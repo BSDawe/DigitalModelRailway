@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 22 December 2026 (Version 485). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 22 December 2026 (Version 486). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -446,6 +446,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 486: the Long Island's Long Island City and Lower Montauk trains, and the Far Rockaway Branch from the folder of July 19, 1948 (timetables_lirr/src/li8_*.txt, tools/prr_gen/li8.py; THRU and WHOLE in tools/lirr_lines.py). New York Connecting only Sunnyside - Port Morris (tools/mar_import_nec.py own()); East River tunnels one alignment (prr_track._east_river), no joins to Long Island City.
 - 485: the Reading's and B. & O.'s New York trains on the Jersey Central's track (traces/cnj/).
 - 484: the Reading (rdg_build, 20 lines, 544 trains) and the B. & O.'s trains into Philadelphia.
 - 483: Englewood Union Station, Chicago, at Brendan's point.
@@ -531,7 +532,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 394: South Bend Union Station (NYC, GTW tenant); NYC St. Louis trains over the Eads Bridge; de-dup matches row by row (Grand Central no longer doubled on Harlem trains; No. 362 once).
 - 393: harbour ferries (lines under 15 km) name the landing in their from / to.
 - 392: West Shore ferries: one sailing per departure time (duplicates merged).
-- 391: a mixed-only line's track shared with passenger lines drawn full width (Woodstock - Zorra).
 
 ## After each version
 

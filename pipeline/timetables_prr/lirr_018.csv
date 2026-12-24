@@ -3,14 +3,13 @@
 #train col=wh184x num= dir=down days="ex Sun" kind=motor
 #train col=wh193x num= dir=down days="ex Sun" kind=motor
 #train col=wh202x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
-#train col=wh206x num= dir=down days="Sat" kind=motor
 #train col=wh212x num= dir=down days="Sun" kind=motor
 #train col=wh215x num= dir=down days="Sun" kind=motor
-#train col=wh216x num= dir=down days="Sun" kind=motor
 #train col=wh239x num= dir=up days="Sat" kind=motor
 #train col=wh241x num= dir=up days="Sat" kind=motor
 #train col=wh248x num= dir=up days="Sun" kind=motor
 #train col=wh249x num= dir=up days="Sun" kind=motor
+#train col=wh251x num= dir=up days="Sun" kind=motor
 #train col=wh181x num= dir=down days="ex Sun" kind=motor
 #train col=wh182x num= dir=down days="ex Sun" kind=motor
 #train col=wh185x num= dir=down days="ex Sun" kind=motor
@@ -31,6 +30,7 @@
 #train col=wh201x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
 #train col=wh203x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
 #train col=wh204x num= dir=down days="Sat" kind=motor
+#train col=wh206x num= dir=down days="Sat" kind=motor
 #train col=wh207x num= dir=down days="Sun" kind=motor
 #train col=wh208x num= dir=down days="Sun" kind=motor
 #train col=wh209x num= dir=down days="Sun" kind=motor
@@ -38,17 +38,18 @@
 #train col=wh211x num= dir=down days="Sun" kind=motor
 #train col=wh213x num= dir=down days="Sun" kind=motor
 #train col=wh214x num= dir=down days="Sun" kind=motor
+#train col=wh216x num= dir=down days="Sun" kind=motor
 #train col=wh217x num= dir=down days="Sun" kind=motor
 #train col=wh220x num= dir=up days="ex Sun" kind=motor
 #train col=wh222x num= dir=up days="ex Sun" kind=motor
-mile,station,principal,tz,wh183x,wh184x,wh193x,wh202x,wh206x,wh212x,wh215x,wh216x,wh239x,wh241x,wh248x,wh249x,wh181x,wh182x,wh185x,wh186x,wh187x,wh188x,wh189x,wh190x,wh191x,wh192x,wh194x,wh195x,wh196x,wh197x,wh198x,wh199x,wh200x,wh201x,wh203x,wh204x,wh207x,wh208x,wh209x,wh210x,wh211x,wh213x,wh214x,wh217x,wh220x,wh222x
-0.0,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,6.53a,7.52a,7.23p,5.08p,2.32p,1.10p,7.13p,9.28p,~12.54p,~3.28p,~6.39p,~8.00p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-1.6,"Brooklyn (Nostrand Avenue), N.Y.|LIRR_BROOKLYN_NOSTRAND_AVENUE_NY",0,E,~6.56a,~7.55a,~7.26p,~5.11p,~2.35p,~1.13p,~7.16p,~9.31p,~12.51p,~3.25p,~6.36p,~7.57p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-4.0,"East New York, N.Y.|LIRR_EAST_NEW_YORK_NY",0,E,~7.01a,~8.00a,~7.31p,~5.16p,~2.40p,~1.18p,~7.21p,~9.36p,~12.46p,~3.20p,~6.31p,~7.52p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-9.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 7.12a / lv 7.14a,ar 8.11a / lv 8.13a,ar 7.42p / lv 7.44p,ar 5.27p / lv 5.29p,ar 2.51p / lv 2.53p,ar 1.29p / lv 1.31p,ar 7.32p / lv 7.38p,ar 9.47p / lv 9.51p,ar 12.33p / lv 12.35p,ar 3.07p / lv 3.09p,ar 6.18p / lv 6.20p,ar 7.39p / lv 7.41p,1.02a,6.41a,9.24a,10.19a,11.19a,3.48p,4.41p,5.05p,5.53p,7.05p,8.19p,9.19p,10.19p,11.20p,12.02a,12.19p,1.16p,2.19p,6.22p,12.46p,1.02a,5.11a,6.41a,9.35a,11.43a,5.13p,6.35p,12.02a,~7.03a,~8.11a
-15.7,"Valley Stream, N.Y.|LIRR_VALLEY_STREAM_NY",0,E,~7.28a,~8.27a,~7.58p,~5.43p,~3.07p,~1.45p,~7.52p,~10.05p,~12.19p,~2.53p,~6.04p,~7.25p,~1.16a,~6.55a,~9.38a,~10.33a,~11.33a,~4.02p,~4.55p,~5.19p,~6.07p,~7.19p,~8.33p,~9.33p,~10.33p,~11.34p,~12.16a,~12.33p,~1.30p,~2.33p,~6.36p,~1.00p,~1.16a,~5.25a,~6.55a,~9.49a,~11.57a,~5.27p,~6.49p,~12.16a,~6.49a,~7.57a
-16.6,"Westwood, N.Y.|LIRR_WESTWOOD_NY",0,E,~7.30a,~8.29a,~8.00p,~5.45p,~3.09p,~1.47p,~7.54p,~10.07p,~12.17p,~2.51p,~6.02p,~7.23p,~1.18a,~6.57a,~9.40a,~10.35a,~11.35a,~4.04p,~4.57p,~5.21p,~6.09p,~7.21p,~8.35p,~9.35p,~10.35p,~11.36p,~12.18a,~12.35p,~1.32p,~2.35p,~6.38p,~1.02p,~1.18a,~5.27a,~6.57a,~9.51a,~11.59a,~5.29p,~6.51p,~12.18a,~6.47a,~7.55a
-17.4,"Malverne, N.Y.|LIRR_MALVERNE_NY",0,E,~7.32a,~8.31a,~8.02p,~5.47p,~3.11p,~1.49p,~7.56p,~10.09p,~12.15p,~2.49p,~6.00p,~7.21p,~1.20a,~6.59a,~9.42a,~10.37a,~11.37a,~4.06p,~4.59p,~5.23p,~6.11p,~7.23p,~8.37p,~9.37p,~10.37p,~11.38p,~12.20a,~12.37p,~1.34p,~2.37p,~6.40p,~1.04p,~1.20a,~5.29a,~6.59a,~9.53a,~12.01p,~5.31p,~6.53p,~12.20a,~6.45a,~7.53a
-18.3,"Lake View, N.Y.|LIRR_LAKE_VIEW_NY",0,E,~7.34a,~8.33a,~8.04p,~5.49p,~3.13p,~1.51p,~7.58p,~10.11p,~12.13p,~2.47p,~5.58p,~7.19p,~1.22a,~7.01a,~9.44a,~10.39a,~11.39a,~4.08p,~5.01p,~5.25p,~6.13p,~7.25p,~8.39p,~9.39p,~10.39p,~11.40p,~12.22a,~12.39p,~1.36p,~2.39p,~6.42p,~1.06p,~1.22a,~5.31a,~7.01a,~9.55a,~12.03p,~5.33p,~6.55p,~12.22a,~6.43a,~7.51a
-19.1,"Hempstead Gardens, N.Y.|LIRR_HEMPSTEAD_GARDENS_NY",0,E,~7.36a,~8.35a,~8.06p,~5.51p,~3.15p,~1.53p,~8.00p,~10.13p,~12.12p,~2.46p,~5.57p,~7.18p,~1.24a,~7.03a,~9.46a,~10.41a,~11.41a,~4.10p,~5.03p,~5.27p,~6.15p,~7.27p,~8.41p,~9.41p,~10.41p,~11.42p,~12.24a,~12.41p,~1.38p,~2.41p,~6.44p,~1.08p,~1.24a,~5.33a,~7.03a,~9.57a,~12.05p,~5.35p,~6.57p,~12.24a,~6.42a,~7.50a
-20.3,"West Hempstead, N.Y.|LIRR_WEST_HEMPSTEAD_NY",1,E,~7.38a,~8.37a,~8.08p,~5.53p,~3.17p,~1.55p,~8.02p,~10.15p,12.09p,2.43p,5.54p,7.15p,~1.26a,~7.05a,~9.48a,~10.43a,~11.43a,~4.12p,~5.05p,~5.29p,~6.17p,~7.29p,~8.43p,~9.43p,~10.43p,~11.44p,~12.26a,~12.43p,~1.40p,~2.43p,~6.46p,~1.10p,~1.26a,~5.35a,~7.05a,~9.59a,~12.07p,~5.37p,~6.59p,~12.26a,6.39a,7.47a
+mile,station,principal,tz,wh183x,wh184x,wh193x,wh202x,wh212x,wh215x,wh239x,wh241x,wh248x,wh249x,wh251x,wh181x,wh182x,wh185x,wh186x,wh187x,wh188x,wh189x,wh190x,wh191x,wh192x,wh194x,wh195x,wh196x,wh197x,wh198x,wh199x,wh200x,wh201x,wh203x,wh204x,wh206x,wh207x,wh208x,wh209x,wh210x,wh211x,wh213x,wh214x,wh216x,wh217x,wh220x,wh222x
+0.0,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,6.53a,7.52a,7.23p,5.08p,1.10p,7.13p,~12.54p,~3.28p,~6.39p,~8.00p,~11.27p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1.6,"Brooklyn (Nostrand Avenue), N.Y.|LIRR_BROOKLYN_NOSTRAND_AVENUE_NY",0,E,~6.56a,~7.55a,~7.26p,~5.11p,~1.13p,~7.16p,~12.51p,~3.25p,~6.36p,~7.57p,~11.24p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4.0,"East New York, N.Y.|LIRR_EAST_NEW_YORK_NY",0,E,~7.01a,~8.00a,~7.31p,~5.16p,~1.18p,~7.21p,~12.46p,~3.20p,~6.31p,~7.52p,~11.19p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+9.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 7.12a / lv 7.14a,ar 8.11a / lv 8.13a,ar 7.42p / lv 7.44p,ar 5.27p / lv 5.29p,ar 1.29p / lv 1.31p,ar 7.32p / lv 7.38p,ar 12.33p / lv 12.35p,ar 3.07p / lv 3.09p,ar 6.18p / lv 6.20p,ar 7.39p / lv 7.41p,ar 11.06p / lv 11.08p,1.02a,6.41a,9.24a,10.19a,11.19a,3.48p,4.41p,5.05p,5.53p,7.05p,8.19p,9.19p,10.19p,11.20p,12.02a,12.19p,1.16p,2.19p,6.22p,12.46p,2.53p,1.02a,5.11a,6.41a,9.35a,11.43a,5.13p,6.35p,9.51p,12.02a,~7.03a,~8.11a
+15.7,"Valley Stream, N.Y.|LIRR_VALLEY_STREAM_NY",0,E,~7.28a,~8.27a,~7.58p,~5.43p,~1.45p,~7.52p,~12.19p,~2.53p,~6.04p,~7.25p,~10.52p,~1.16a,~6.55a,~9.38a,~10.33a,~11.33a,~4.02p,~4.55p,~5.19p,~6.07p,~7.19p,~8.33p,~9.33p,~10.33p,~11.34p,~12.16a,~12.33p,~1.30p,~2.33p,~6.36p,~1.00p,~3.07p,~1.16a,~5.25a,~6.55a,~9.49a,~11.57a,~5.27p,~6.49p,~10.05p,~12.16a,~6.49a,~7.57a
+16.6,"Westwood, N.Y.|LIRR_WESTWOOD_NY",0,E,~7.30a,~8.29a,~8.00p,~5.45p,~1.47p,~7.54p,~12.17p,~2.51p,~6.02p,~7.23p,~10.50p,~1.18a,~6.57a,~9.40a,~10.35a,~11.35a,~4.04p,~4.57p,~5.21p,~6.09p,~7.21p,~8.35p,~9.35p,~10.35p,~11.36p,~12.18a,~12.35p,~1.32p,~2.35p,~6.38p,~1.02p,~3.09p,~1.18a,~5.27a,~6.57a,~9.51a,~11.59a,~5.29p,~6.51p,~10.07p,~12.18a,~6.47a,~7.55a
+17.4,"Malverne, N.Y.|LIRR_MALVERNE_NY",0,E,~7.32a,~8.31a,~8.02p,~5.47p,~1.49p,~7.56p,~12.15p,~2.49p,~6.00p,~7.21p,~10.48p,~1.20a,~6.59a,~9.42a,~10.37a,~11.37a,~4.06p,~4.59p,~5.23p,~6.11p,~7.23p,~8.37p,~9.37p,~10.37p,~11.38p,~12.20a,~12.37p,~1.34p,~2.37p,~6.40p,~1.04p,~3.11p,~1.20a,~5.29a,~6.59a,~9.53a,~12.01p,~5.31p,~6.53p,~10.09p,~12.20a,~6.45a,~7.53a
+18.3,"Lake View, N.Y.|LIRR_LAKE_VIEW_NY",0,E,~7.34a,~8.33a,~8.04p,~5.49p,~1.51p,~7.58p,~12.13p,~2.47p,~5.58p,~7.19p,~10.46p,~1.22a,~7.01a,~9.44a,~10.39a,~11.39a,~4.08p,~5.01p,~5.25p,~6.13p,~7.25p,~8.39p,~9.39p,~10.39p,~11.40p,~12.22a,~12.39p,~1.36p,~2.39p,~6.42p,~1.06p,~3.13p,~1.22a,~5.31a,~7.01a,~9.55a,~12.03p,~5.33p,~6.55p,~10.11p,~12.22a,~6.43a,~7.51a
+19.1,"Hempstead Gardens, N.Y.|LIRR_HEMPSTEAD_GARDENS_NY",0,E,~7.36a,~8.35a,~8.06p,~5.51p,~1.53p,~8.00p,~12.12p,~2.46p,~5.57p,~7.18p,~10.45p,~1.24a,~7.03a,~9.46a,~10.41a,~11.41a,~4.10p,~5.03p,~5.27p,~6.15p,~7.27p,~8.41p,~9.41p,~10.41p,~11.42p,~12.24a,~12.41p,~1.38p,~2.41p,~6.44p,~1.08p,~3.15p,~1.24a,~5.33a,~7.03a,~9.57a,~12.05p,~5.35p,~6.57p,~10.13p,~12.24a,~6.42a,~7.50a
+20.3,"West Hempstead, N.Y.|LIRR_WEST_HEMPSTEAD_NY",1,E,~7.38a,~8.37a,~8.08p,~5.53p,~1.55p,~8.02p,12.09p,2.43p,5.54p,7.15p,10.42p,~1.26a,~7.05a,~9.48a,~10.43a,~11.43a,~4.12p,~5.05p,~5.29p,~6.17p,~7.29p,~8.43p,~9.43p,~10.43p,~11.44p,~12.26a,~12.43p,~1.40p,~2.43p,~6.46p,~1.10p,~3.17p,~1.26a,~5.35a,~7.05a,~9.59a,~12.07p,~5.37p,~6.59p,~10.15p,~12.26a,6.39a,7.47a

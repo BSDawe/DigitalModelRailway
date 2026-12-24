@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=642 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=650 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=654 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=664 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=666 dir=down days="ex Sun" kind=passenger
+#train col=c5 num=668 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=4622 dir=down days="Sun" kind=passenger
+#train col=c7 num=4628 dir=down days="Sun" kind=passenger
+#train col=c8 num=609 dir=up days="ex Sun" kind=passenger
+#train col=c9 num=617 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c10 num=621 dir=up days="ex Sun" kind=passenger
+#train col=c11 num=625 dir=up days="ex Sun" kind=passenger
+#train col=c12 num=629 dir=up days="ex Sun" kind=passenger
+#train col=c13 num=631 dir=up days="Sat" kind=passenger
+#train col=c14 num=633 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c15 num=645 dir=up days="ex Sun" kind=passenger
+#train col=c16 num=4613 dir=up days="Sun" kind=passenger
+#train col=c17 num=4637 dir=up days="Sun" kind=passenger
+#train col=c18 num=4639 dir=up days="Sun" kind=passenger
+#train col=lpj1x num= dir=down days="Sun" kind=passenger
+#train col=lpj2x num= dir=down days="Sat" kind=passenger
+#train col=lpj3x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,lpj1x,lpj2x,lpj3x
+0.0,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,2.58p,4.30p,5.42p,7.58p,9.29p,11.12p,3.57p,6.34p,7.57a,8.49a,9.16a,11.30a,1.59p,4.31p,4.31p,8.25p,4.34p,10.15p,11.11p,8.11a,5.58p,4.56p
+9.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,3.27p,4.59p,6.06p,8.25p,9.58p,11.35p,4.30p,6.57p,7.30a,8.24a,8.48a,11.08a,1.35p,4.04p,4.09p,8.02p,4.14p,9.51p,10.45p,~8.41a,~6.29p,~5.26p
+18.5,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,3.40p,,,8.40p,10.11p,11.48p,4.43p,7.11p,7.15a,,,10.53a,1.21p,3.51p,3.56p,7.47p,4.02p,9.38p,10.31p,~8.56a,~6.43p,
+24.8,"Hicksville, N.Y.|LIRR_HICKSVILLE_NY",0,E,3.52p,,6.28p,8.51p,10.22p,11.58p,4.53p,7.23p,7.00a,,,10.43a,1.10p,3.40p,3.46p,7.36p,3.52p,9.24p,10.17p,~9.08a,~6.55p,
+29.0,"Syosset, N.Y.|LIRR_SYOSSET_NY",0,E,4.00p,5.27p,6.38p,8.58p,10.29p,12.05a,5.00p,7.30p,6.51a,8.00a,8.24a,10.35a,1.02p,3.31p,3.38p,7.27p,3.45p,9.16p,10.09p,~9.15a,~7.02p,~5.54p
+32.0,"Cold Spring Harbor, N.Y.|LIRR_COLD_SPRING_HARBOR_NY",0,E,4.06p,5.34p,6.45p,9.05p,10.36p,12.12a,5.07p,7.37p,6.43a,7.53a,8.18a,10.28a,12.55p,3.24p,3.31p,7.20p,3.38p,9.09p,10.02p,~9.22a,~7.09p,~6.02p
+34.6,"Huntington, N.Y.|LIRR_HUNTINGTON_NY",0,E,4.14p,5.41p,6.55p,9.11p,10.42p,12.18a,5.13p,7.44p,6.36a,7.48a,8.12a,10.21a,12.49p,3.18p,3.25p,7.14p,3.32p,9.02p,9.55p,~9.32a,~7.16p,~6.11p
+37.4,"Greenlawn (Centreport), N.Y.|LIRR_GREENLAWN_CENTREPORT_NY",0,E,4.22p,5.47p,7.02p,9.16p,10.48p,12.23a,5.18p,7.52p,6.29a,7.42a,8.07a,10.16a,12.41p,3.11p,3.19p,7.00p,3.26p,8.53p,9.47p,~9.38a,~7.24p,~6.17p
+39.5,"Northport, N.Y.|LIRR_NORTHPORT_NY",0,E,4.33p,5.53p,7.08p,9.21p,10.55p,12.28a,5.24p,8.00p,6.24a,7.37a,8.02a,10.08a,12.36p,3.06p,3.14p,6.50p,3.21p,8.47p,9.38p,~9.46a,~7.32p,~6.23p
+43.3,"Kings Park, N.Y.|LIRR_KINGS_PARK_NY",0,E,4.39p,6.01p,7.16p,9.27p,11.01p,12.34a,5.30p,8.06p,6.17a,7.30a,7.55a,10.01a,12.29p,3.00p,3.08p,6.37p,3.14p,8.40p,9.30p,~9.53a,~7.38p,
+47.0,"Smithtown, N.Y.|LIRR_SMITHTOWN_NY",0,E,4.46p,6.08p,7.24p,9.34p,11.08p,12.41a,5.36p,8.13p,6.09a,7.20a,7.48a,9.55a,12.23p,2.52p,3.01p,6.26p,3.07p,8.33p,9.23p,~10.01a,~7.45p,
+49.9,"St. James, N.Y.|LIRR_ST_JAMES_NY",0,E,4.52p,6.16p,7.33p,9.40p,11.14p,12.47a,5.42p,8.23p,6.03a,7.14a,7.40a,9.48a,12.17p,2.43p,2.54p,6.14p,2.58p,8.23p,9.16p,~10.07a,~7.55p,
+53.1,"Stony Brook, N.Y.|LIRR_STONY_BROOK_NY",0,E,4.59p,6.24p,7.39p,9.46p,11.20p,12.53a,5.49p,8.36p,5.57a,7.07a,7.34a,9.41a,12.11p,2.37p,2.48p,6.04p,2.49p,8.13p,9.09p,~10.15a,~8.08p,
+54.9,"Setauket, N.Y.|LIRR_SETAUKET_NY",0,E,5.04p,6.28p,7.44p,9.50p,11.24p,12.57a,5.54p,8.40p,5.53a,7.03a,7.30a,9.37a,12.07p,2.33p,2.44p,5.58p,2.45p,8.08p,9.04p,~10.20a,~8.12p,
+57.4,"Port Jefferson, N.Y.|LIRR_PORT_JEFFERSON_NY",1,E,5.10p,6.35p,7.53p,9.56p,11.30p,1.03a,6.00p,8.46p,5.47a,6.56a,7.24a,9.31a,12.01p,2.27p,2.38p,5.52p,2.38p,8.02p,8.58p,~10.27a,~8.18p,

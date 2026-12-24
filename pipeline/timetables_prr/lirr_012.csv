@@ -15,44 +15,43 @@
 #train col=c13 num=4529 dir=up days="Sun" kind=passenger
 #train col=c14 num=4553 dir=up days="Sun" kind=passenger
 #train col=c15 num=514 dir=down days="ex Sun" kind=passenger
-#train col=c16 num=524 dir=down days="ex Sun" kind=passenger
-#train col=c17 num=532 dir=down days="Sat" kind=passenger
-#train col=c18 num=552 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c19 num=562 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c20 num=564 dir=down days="ex Sun" kind=passenger
-#train col=c21 num=572 dir=down days="daily" kind=passenger
-#train col=c22 num=574 dir=down days="daily" kind=passenger
-#train col=c23 num=4544 dir=down days="Sun" kind=passenger
-#train col=c24 num=507 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c25 num=519 dir=up days="ex Sun" kind=passenger
-#train col=c26 num=521 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c27 num=523 dir=up days="ex Sun" kind=passenger
-#train col=c28 num=527 dir=up days="ex Sun" kind=passenger
-#train col=c29 num=529 dir=up days="ex Sun" kind=passenger
-#train col=c30 num=539 dir=up days="ex Sun" kind=passenger
-#train col=c31 num=4543 dir=up days="Sun" kind=passenger
-#train col=c32 num=4547 dir=up days="Sun" kind=passenger
-#train col=c33 num=4559 dir=up days="Sun" kind=passenger
-#train col=c34 num=516 dir=down days="daily" kind=passenger
-#train col=loy9x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
+#train col=c16 num=532 dir=down days="Sat" kind=passenger
+#train col=c17 num=552 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c18 num=564 dir=down days="ex Sun" kind=passenger
+#train col=c19 num=572 dir=down days="daily" kind=passenger
+#train col=c20 num=4544 dir=down days="Sun" kind=passenger
+#train col=c21 num=507 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c22 num=519 dir=up days="ex Sun" kind=passenger
+#train col=c23 num=521 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c24 num=523 dir=up days="ex Sun" kind=passenger
+#train col=c25 num=527 dir=up days="ex Sun" kind=passenger
+#train col=c26 num=529 dir=up days="ex Sun" kind=passenger
+#train col=c27 num=539 dir=up days="ex Sun" kind=passenger
+#train col=c28 num=4543 dir=up days="Sun" kind=passenger
+#train col=c29 num=4547 dir=up days="Sun" kind=passenger
+#train col=c30 num=4559 dir=up days="Sun" kind=passenger
+#train col=c31 num=516 dir=down days="daily" kind=passenger
+#train col=c32 num=566 dir=down days="ex Sun" kind=passenger
+#train col=c33 num=4532 dir=down days="Sun" kind=passenger
 #train col=loy10x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
 #train col=loy4x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=motor
 #train col=loy8x num= dir=up days="ex Sun" kind=motor
+#train col=loy9x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=motor
 #train col=loy1x num= dir=down days="ex Sun" kind=motor
-mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,loy9x,loy10x,loy4x,loy8x,loy1x
-0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,12.22a,6.51a,4.20p,5.27p,5.30p,4.49a,10.58a,2.30p,6.33p,7.54p,8.23a,11.05a,1.41p,3.49p,9.38p,7.25a,11.36a,12.35p,5.03p,6.01p,6.35p,9.03p,10.36p,7.44p,7.24a,8.38a,8.54a,9.20a,10.14a,11.54a,4.25p,6.12p,8.03p,10.36p,,~3.32p,~7.33p,5.53p,~12.27p,
-9.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,12.40a,7.09a,4.38p,5.44p,5.45p,5.07a,11.16a,2.13p,6.15p,7.37p,8.03a,10.48a,1.24p,3.31p,9.21p,,,,,,,,,,,,,,,,,,,,,~3.14p,~7.16p,,,
-11.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,12.45a,7.15a,4.45p,5.50p,5.56p,5.13a,11.21a,2.02p,6.08p,7.29p,7.58a,10.42a,1.18p,3.24p,9.14p,7.54a,11.57a,12.58p,5.25p,6.20p,6.58p,9.25p,10.56p,8.04p,7.01a,8.14a,8.30a,8.58a,9.52a,11.30a,4.00p,5.53p,7.43p,10.14p,9.26a,~3.07p,~7.08p,~6.12p,~12.07p,~11.21a
-18.2,"New Hyde Park, N.Y.|LIRR_NEW_HYDE_PARK_NY",0,E,12.56a,7.29a,,,6.08p,5.32a,11.32a,1.52p,5.56p,7.19p,7.48a,10.32a,,3.13p,9.04p,8.08a,12.09p,1.10p,,,,9.36p,11.07p,8.16p,6.51a,,,,9.42a,11.20a,3.49p,5.42p,,,9.37a,~2.56p,~6.58p,,~11.57a,~11.32a
-20.5,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,1.02a,7.35a,4.58p,,6.13p,5.37a,11.37a,1.46p,5.51p,7.13p,7.43a,10.28a,1.06p,3.08p,8.59p,8.15a,12.14p,1.15p,5.37p,6.33p,7.12p,9.42p,11.13p,8.20p,6.47a,8.02a,8.17a,8.46a,9.38a,11.16a,3.41p,5.37p,7.29p,10.00p,9.41a,~2.51p,~6.52p,~6.25p,~11.53a,~11.37a
-21.8,"East Williston (Williston Park), N.Y.|LIRR_EAST_WILLISTON_WILLISTON_PARK_NY",0,E,1.05a,7.39a,5.01p,,6.17p,5.40a,11.41a,1.42p,5.45p,7.05p,7.39a,10.24a,1.02p,3.04p,8.55p,8.19a,12.17p,1.18p,5.41p,6.37p,7.16p,9.45p,11.16p,8.23p,6.43a,7.58a,8.13a,8.41a,9.34a,11.12a,3.37p,5.33p,7.24p,9.56p,9.44a,2.47p,6.44p,~6.29p,11.49a,~11.41a
-22.7,"Albertson, N.Y.|LIRR_ALBERTSON_NY",0,E,,,5.04p,6.08p,6.20p,,,,,,,,,,,8.21a,,1.20p,,6.39p,7.18p,f9.46p,,,,7.55a,8.10a,,,,3.34p,,,,9.46a,,,,,
-24.2,"Roslyn, N.Y.|LIRR_ROSLYN_NY",0,E,1.10a,,5.08p,6.11p,6.23p,5.45a,11.46a,1.38p,5.40p,6.59p,7.34a,10.19a,12.58p,2.59p,8.50p,8.25a,12.22p,1.23p,5.46p,6.42p,7.21p,9.50p,11.20p,8.27p,6.38a,7.53a,8.08a,8.37a,9.30a,11.08a,3.31p,5.29p,7.18p,9.52p,9.49a,,,,,
-26.2,"Greenvale, N.Y.|LIRR_GREENVALE_NY",0,E,1.13a,,5.13p,6.16p,6.28p,,11.51a,1.33p,f5.36p,,7.30a,10.14a,12.53p,2.54p,f8.45p,8.28a,,1.28p,,6.46p,7.25p,9.53p,,,6.33a,7.47a,,8.31a,,,3.27p,f5.23p,,9.47p,9.52a,,,,,
-27.4,"Glen Head, N.Y.|LIRR_GLEN_HEAD_NY",0,E,1.16a,,5.17p,6.20p,6.31p,5.50a,11.54a,1.31p,5.32p,6.51p,7.27a,10.11a,12.51p,2.52p,8.42p,8.31a,12.27p,1.31p,5.52p,6.50p,7.28p,9.56p,11.26p,8.33p,6.31a,7.44a,8.01a,8.28a,9.24a,11.02a,3.25p,5.20p,7.12p,9.44p,9.55a,,,,,
-28.7,"Sea Cliff, N.Y.|LIRR_SEA_CLIFF_NY",0,E,1.19a,,5.20p,6.23p,6.34p,5.53a,11.57a,1.27p,5.28p,6.47p,7.24a,10.08a,12.47p,2.48p,8.38p,8.34a,12.31p,1.34p,5.56p,6.53p,7.31p,9.59p,11.29p,8.36p,6.28a,7.40a,7.57a,8.24a,9.20a,10.58a,3.21p,5.16p,7.08p,9.40p,9.58a,,,,,
-29.3,"Glen Cove (Glen Street), N.Y.|LIRR_GLEN_COVE_GLEN_STREET_NY",0,E,1.21a,8.05a,5.24p,6.27p,6.37p,5.55a,12.00p,1.25p,5.24p,6.44p,7.22a,10.06a,12.44p,2.46p,8.35p,8.38a,12.34p,1.37p,5.59p,6.56p,7.34p,10.02p,11.32p,8.38p,6.26a,7.37a,7.54a,8.22a,9.18a,10.55a,3.19p,5.13p,7.06p,9.37p,10.01a,,,,,
-29.8,"Glen Cove, N.Y.|LIRR_GLEN_COVE_NY",0,E,1.24a,,5.27p,6.31p,6.40p,5.58a,12.03p,1.23p,5.20p,6.38p,7.20a,10.04a,12.42p,2.44p,8.33p,8.41a,12.37p,1.40p,6.03p,6.59p,7.37p,10.04p,11.35p,8.41p,6.24a,7.34a,7.51a,8.19a,9.16a,10.53a,3.17p,5.10p,7.04p,9.35p,10.04a,,,,,
-31.0,"Locust Valley, N.Y.|LIRR_LOCUST_VALLEY_NY",0,E,1.27a,,5.31p,6.35p,6.43p,6.01a,12.06p,1.20p,5.17p,6.34p,7.17a,10.01a,12.39p,2.41p,8.30p,8.46a,12.41p,1.43p,6.06p,7.02p,7.40p,10.07p,11.38p,8.44p,6.21a,7.31a,7.48a,8.16a,9.13a,10.50a,3.14p,5.07p,7.01p,9.32p,10.07a,,,,,
-33.1,"Mill Neck, N.Y.|LIRR_MILL_NECK_NY",0,E,1.31a,,5.36p,6.40p,6.48p,f6.05a,f12.10p,1.16p,f5.12p,6.29p,f7.13a,f9.56a,f12.35p,f2.36p,8.25p,8.51a,12.45p,1.47p,6.11p,7.06p,f7.44p,f10.11p,11.43p,f8.48p,6.16a,7.25a,,8.10a,9.08a,10.45a,3.09p,f5.02p,6.56p,9.27p,f10.11a,,,,,
-35.0,"Oyster Bay, N.Y.|LIRR_OYSTER_BAY_NY",1,E,1.35a,8.25a,5.42p,6.45p,6.53p,6.10a,12.15p,1.12p,5.07p,6.25p,7.09a,9.52a,12.31p,2.32p,8.20p,8.58a,12.50p,1.52p,6.16p,7.11p,7.48p,10.15p,11.48p,8.53p,6.11a,7.20a,7.40a,8.05a,9.03a,10.41a,3.05p,4.57p,6.51p,9.22p,10.15a,,,,,
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,loy10x,loy4x,loy8x,loy9x,loy1x
+0.0,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,12.22a,6.51a,4.20p,5.27p,5.30p,4.49a,10.58a,2.30p,6.33p,7.54p,8.23a,11.05a,1.41p,3.49p,9.38p,7.25a,12.35p,5.03p,6.35p,9.03p,7.44p,7.24a,8.38a,8.54a,9.20a,10.14a,11.54a,4.25p,6.12p,8.03p,10.36p,,,,~7.33p,5.53p,~12.27p,,
+9.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,12.40a,7.09a,4.38p,5.44p,5.45p,5.07a,11.16a,2.13p,6.15p,7.37p,8.03a,10.48a,1.24p,3.31p,9.21p,,,,,,,,,,,,,,,,,,,,~7.16p,,,,
+11.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,12.45a,7.15a,4.45p,5.50p,5.56p,5.13a,11.21a,2.02p,6.08p,7.29p,7.58a,10.42a,1.18p,3.24p,9.14p,7.54a,12.58p,5.25p,6.58p,9.25p,8.04p,7.01a,8.14a,8.30a,8.58a,9.52a,11.30a,4.00p,5.53p,7.43p,10.14p,9.26a,7.38p,6.37p,~7.08p,~6.12p,~12.07p,~3.07p,~11.21a
+18.2,"New Hyde Park, N.Y.|LIRR_NEW_HYDE_PARK_NY",0,E,12.56a,7.29a,,,6.08p,5.32a,11.32a,1.52p,5.56p,7.19p,7.48a,10.32a,,3.13p,9.04p,8.08a,1.10p,,,9.36p,8.16p,6.51a,,,,9.42a,11.20a,3.49p,5.42p,,,9.37a,7.49p,6.48p,~6.58p,,~11.57a,~2.56p,~11.32a
+20.5,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,1.02a,7.35a,4.58p,,6.13p,5.37a,11.37a,1.46p,5.51p,7.13p,7.43a,10.28a,1.06p,3.08p,8.59p,8.15a,1.15p,5.37p,7.12p,9.42p,8.20p,6.47a,8.02a,8.17a,8.46a,9.38a,11.16a,3.41p,5.37p,7.29p,10.00p,9.41a,7.53p,6.52p,~6.52p,~6.25p,~11.53a,~2.51p,~11.37a
+21.8,"East Williston (Williston Park), N.Y.|LIRR_EAST_WILLISTON_WILLISTON_PARK_NY",0,E,1.05a,7.39a,5.01p,,6.17p,5.40a,11.41a,1.42p,5.45p,7.05p,7.39a,10.24a,1.02p,3.04p,8.55p,8.19a,1.18p,5.41p,7.16p,9.45p,8.23p,6.43a,7.58a,8.13a,8.41a,9.34a,11.12a,3.37p,5.33p,7.24p,9.56p,9.44a,7.56p,6.55p,6.44p,~6.29p,11.49a,2.47p,~11.41a
+22.7,"Albertson, N.Y.|LIRR_ALBERTSON_NY",0,E,,,5.04p,6.08p,6.20p,,,,,,,,,,,8.21a,1.20p,,7.18p,f9.46p,,,7.55a,8.10a,,,,3.34p,,,,9.46a,,f6.58p,,,,,
+24.2,"Roslyn, N.Y.|LIRR_ROSLYN_NY",0,E,1.10a,,5.08p,6.11p,6.23p,5.45a,11.46a,1.38p,5.40p,6.59p,7.34a,10.19a,12.58p,2.59p,8.50p,8.25a,1.23p,5.46p,7.21p,9.50p,8.27p,6.38a,7.53a,8.08a,8.37a,9.30a,11.08a,3.31p,5.29p,7.18p,9.52p,9.49a,8.01p,7.01p,,,,,
+26.2,"Greenvale, N.Y.|LIRR_GREENVALE_NY",0,E,1.13a,,5.13p,6.16p,6.28p,,11.51a,1.33p,f5.36p,,7.30a,10.14a,12.53p,2.54p,f8.45p,8.28a,1.28p,,7.25p,9.53p,,6.33a,7.47a,,8.31a,,,3.27p,f5.23p,,9.47p,9.52a,,,,,,,
+27.4,"Glen Head, N.Y.|LIRR_GLEN_HEAD_NY",0,E,1.16a,,5.17p,6.20p,6.31p,5.50a,11.54a,1.31p,5.32p,6.51p,7.27a,10.11a,12.51p,2.52p,8.42p,8.31a,1.31p,5.52p,7.28p,9.56p,8.33p,6.31a,7.44a,8.01a,8.28a,9.24a,11.02a,3.25p,5.20p,7.12p,9.44p,9.55a,8.06p,7.07p,,,,,
+28.7,"Sea Cliff, N.Y.|LIRR_SEA_CLIFF_NY",0,E,1.19a,,5.20p,6.23p,6.34p,5.53a,11.57a,1.27p,5.28p,6.47p,7.24a,10.08a,12.47p,2.48p,8.38p,8.34a,1.34p,5.56p,7.31p,9.59p,8.36p,6.28a,7.40a,7.57a,8.24a,9.20a,10.58a,3.21p,5.16p,7.08p,9.40p,9.58a,8.09p,7.10p,,,,,
+29.3,"Glen Cove (Glen Street), N.Y.|LIRR_GLEN_COVE_GLEN_STREET_NY",0,E,1.21a,8.05a,5.24p,6.27p,6.37p,5.55a,12.00p,1.25p,5.24p,6.44p,7.22a,10.06a,12.44p,2.46p,8.35p,8.38a,1.37p,5.59p,7.34p,10.02p,8.38p,6.26a,7.37a,7.54a,8.22a,9.18a,10.55a,3.19p,5.13p,7.06p,9.37p,10.01a,8.12p,7.13p,,,,,
+29.8,"Glen Cove, N.Y.|LIRR_GLEN_COVE_NY",0,E,1.24a,,5.27p,6.31p,6.40p,5.58a,12.03p,1.23p,5.20p,6.38p,7.20a,10.04a,12.42p,2.44p,8.33p,8.41a,1.40p,6.03p,7.37p,10.04p,8.41p,6.24a,7.34a,7.51a,8.19a,9.16a,10.53a,3.17p,5.10p,7.04p,9.35p,10.04a,8.14p,7.16p,,,,,
+31.0,"Locust Valley, N.Y.|LIRR_LOCUST_VALLEY_NY",0,E,1.27a,,5.31p,6.35p,6.43p,6.01a,12.06p,1.20p,5.17p,6.34p,7.17a,10.01a,12.39p,2.41p,8.30p,8.46a,1.43p,6.06p,7.40p,10.07p,8.44p,6.21a,7.31a,7.48a,8.16a,9.13a,10.50a,3.14p,5.07p,7.01p,9.32p,10.07a,8.17p,7.19p,,,,,
+33.1,"Mill Neck, N.Y.|LIRR_MILL_NECK_NY",0,E,1.31a,,5.36p,6.40p,6.48p,f6.05a,f12.10p,1.16p,f5.12p,6.29p,f7.13a,f9.56a,f12.35p,f2.36p,8.25p,8.51a,1.47p,6.11p,f7.44p,f10.11p,f8.48p,6.16a,7.25a,,8.10a,9.08a,10.45a,3.09p,f5.02p,6.56p,9.27p,f10.11a,f8.21p,7.23p,,,,,
+35.0,"Oyster Bay, N.Y.|LIRR_OYSTER_BAY_NY",1,E,1.35a,8.25a,5.42p,6.45p,6.53p,6.10a,12.15p,1.12p,5.07p,6.25p,7.09a,9.52a,12.31p,2.32p,8.20p,8.58a,1.52p,6.16p,7.48p,10.15p,8.53p,6.11a,7.20a,7.40a,8.05a,9.03a,10.41a,3.05p,4.57p,6.51p,9.22p,10.15a,8.25p,7.28p,,,,,

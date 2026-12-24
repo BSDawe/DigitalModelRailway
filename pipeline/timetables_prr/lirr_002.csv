@@ -24,46 +24,45 @@
 #train col=c22 num=38 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
 #train col=c23 num=46 dir=up days="daily" kind=passenger
 #train col=c24 num=31 dir=down days="ex Sun" kind=passenger
-#train col=c25 num=47 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c26 num=59 dir=down days="ex Sun" kind=passenger
-#train col=c27 num=4053 dir=down days="Sun" kind=passenger
-#train col=c28 num=32 dir=up days="Sat" kind=passenger
-#train col=c29 num=66 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c30 num=68 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
-#train col=c31 num=4058 dir=up days="Sun" kind=passenger
-#train col=c32 num=46 dir=up days="Mon" kind=passenger
-mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32
-0.0,"Montauk, N.Y.|LIRR_MONTAUK_NY",1,E,6.31a,8.29a,2.40p,3.28p,6.17p,7.29p,12.12p,3.51p,6.45p,7.38p,11.16a,12.09p,1.13p,8.39p,,,,,,,,,,,,,,,,,,,
-11.5,"Amagansett, N.Y.|LIRR_AMAGANSETT_NY",0,E,6.47a,8.45a,2.56p,3.44p,6.33p,7.45p,11.55a,3.35p,6.29p,7.22p,11.00a,11.53a,12.57p,8.23p,,,,,,,,,,,,,,,,,,,
-14.8,"East Hampton, N.Y.|LIRR_EAST_HAMPTON_NY",0,E,6.56a,8.56a,3.05p,3.53p,6.42p,7.54p,11.48a,3.28p,6.22p,7.14p,10.53a,11.46a,12.50p,8.15p,,,,,,,,,,,,,,,,,,,
-21.3,"Bridgehampton, N.Y.|LIRR_BRIDGEHAMPTON_NY",0,E,7.04a,9.08a,3.18p,4.04p,6.51p,8.05p,11.38a,3.18p,6.12p,7.05p,10.43a,11.36a,12.42p,7.50p,,,,,,,,,,,,,,,,,,,
-24.2,"Watermill, N.Y.|LIRR_WATERMILL_NY",0,E,,9.13a,f3.23p,,,,11.31a,,,,,f11.29a,,,,,,,,,,,,,,,,,,,,,
-26.5,"Southampton, N.Y.|LIRR_SOUTHAMPTON_NY",0,E,7.12a,9.19a,3.28p,4.17p,7.04p,8.18p,11.26a,3.03p,6.03p,6.56p,10.33a,11.24a,12.32p,7.42p,,,,,,,,,,,,,,,,,,,
-33.7,"Hampton Bays, N.Y.|LIRR_HAMPTON_BAYS_NY",0,E,7.22a,9.29a,3.39p,4.29p,7.14p,8.30p,11.07a,2.51p,5.50p,6.44p,10.21a,11.12a,12.20p,7.30p,,,,,,,,,,,,,,,,,,,
-38.7,"Quogue, N.Y.|LIRR_QUOGUE_NY",0,E,7.30a,9.36a,3.46p,4.36p,7.23p,8.37p,10.56a,2.43p,5.41p,6.36p,10.13a,11.04a,12.12p,7.23p,,,,,,,,,,,,,,,,,,,
-41.5,"Westhampton, N.Y.|LIRR_WESTHAMPTON_NY",0,E,7.36a,9.42a,3.53p,4.43p,7.30p,8.44p,10.50a,2.38p,5.36p,6.28p,10.08a,10.59a,12.05p,7.10p,,,,,,,,,,,,,,,,,,,
-44.3,"Speonk, N.Y.|LIRR_SPEONK_NY",0,E,7.46a,9.51a,4.03p,4.53p,7.40p,8.54p,10.42a,2.32p,5.30p,6.22p,10.02a,10.53a,11.57a,7.04p,6.45a,7.11a,8.44p,10.00p,5.47a,7.58p,3.41p,7.40p,7.57p,1.57a,5.35a,,,,,,,,
-45.9,"Eastport, N.Y.|LIRR_EASTPORT_NY",0,E,,9.55a,4.07p,4.58p,,,10.36a,,5.22p,6.15p,9.56a,10.47a,11.51a,6.58p,6.49a,7.15a,8.48p,10.04p,5.51a,8.02p,3.37p,7.36p,7.52p,1.53a,5.39a,,,,,,,,
-48.0,"East Moriches, N.Y.|LIRR_EAST_MORICHES_NY",0,E,,10.00a,4.11p,5.02p,,,10.32a,,,6.11p,9.52a,10.43a,11.47a,6.54p,6.54a,7.20a,8.52p,10.08p,5.55a,8.06p,3.33p,7.32p,7.48p,1.49a,5.44a,,,,,,,,
-49.4,"Center Moriches, N.Y.|LIRR_CENTER_MORICHES_NY",0,E,7.54a,10.04a,4.15p,5.06p,,,10.28a,2.21p,,6.08p,9.48a,10.39a,11.43a,6.50p,6.58a,7.24a,8.56p,10.12p,5.59a,8.10p,3.29p,7.28p,7.44p,1.45a,5.48a,,,,,,,,
-52.1,"Mastic, N.Y.|LIRR_MASTIC_NY",0,E,,10.09a,4.21p,5.12p,7.54p,,10.23a,,,6.03p,9.43a,10.34a,11.38a,6.45p,7.03a,7.29a,9.01p,10.17p,6.04a,8.16p,3.24p,7.23p,7.39p,1.40a,5.53a,,,,,,,,
-56.1,"Brookhaven, N.Y.|LIRR_BROOKHAVEN_NY",0,E,,10.15a,4.26p,5.18p,,,10.15a,,,f5.58p,,10.27a,f11.32a,6.40p,7.10a,7.36a,f9.06p,,f6.09a,8.24p,3.19p,7.18p,7.34p,1.35a,6.01a,,,,,,,,
-58.0,"Bellport, N.Y.|LIRR_BELLPORT_NY",0,E,,10.20a,4.31p,5.23p,,,10.07a,,,5.55p,9.34a,10.22a,11.29a,6.35p,7.15a,7.41a,9.11p,10.24p,6.14a,8.29p,3.14p,7.13p,7.29p,1.30a,6.06a,,,,,,,,
-61.8,"Patchogue, N.Y.|LIRR_PATCHOGUE_NY",0,E,8.11a,10.29a,4.47p,5.31p,,,9.58a,,,5.48p,9.27a,10.15a,11.22a,6.28p,7.23a,7.48a,9.20p,10.32p,6.22a,8.38p,3.07p,7.06p,7.22p,1.23a,6.14a,7.23a,3.10p,6.06p,1.56p,6.25p,6.49p,10.57p,
-63.2,"Blue Point, N.Y.|LIRR_BLUE_POINT_NY",0,E,,,,,,,,,,,,10.09a,,6.23p,7.27a,,,10.35p,6.25a,8.42p,3.03p,7.01p,7.17p,1.19a,6.18a,7.27a,3.13p,6.09p,1.52p,6.20p,6.45p,10.54p,
-64.2,"Bayport, N.Y.|LIRR_BAYPORT_NY",0,E,,,,,,,,,,,,10.06a,11.15a,6.19p,7.31a,,9.24p,10.38p,6.28a,8.46p,2.59p,6.57p,7.13p,1.16a,6.22a,7.31a,3.16p,6.13p,1.48p,6.16p,6.41p,10.51p,
-65.9,"Sayville, N.Y.|LIRR_SAYVILLE_NY",0,E,,10.37a,,,,,,,,5.40p,,10.02a,11.11a,6.15p,7.36a,7.56a,9.28p,10.42p,6.32a,8.51p,2.55p,6.53p,7.09p,1.12a,6.27a,7.36a,3.24p,6.18p,1.44p,6.12p,6.37p,10.47p,
-68.4,"Oakdale, N.Y.|LIRR_OAKDALE_NY",0,E,,,,,,,,,,,,9.57a,11.06a,6.10p,7.40a,,9.32p,10.46p,6.36a,8.55p,2.50p,6.48p,7.04p,1.08a,6.32a,7.40a,3.31p,6.22p,1.39p,6.07p,6.32p,10.43p,
-70.5,"Great River, N.Y.|LIRR_GREAT_RIVER_NY",0,E,,,,,,,,,,,,9.53a,,6.06p,7.44a,,,10.50p,6.40a,8.59p,2.46p,6.44p,6.59p,1.04a,6.36a,7.44a,3.35p,6.26p,1.35p,6.03p,6.28p,10.39p,
-72.6,"Islip, N.Y.|LIRR_ISLIP_NY",0,E,,10.46a,,,,,,,,5.33p,,9.49a,11.00a,6.02p,7.49a,8.05a,9.39p,10.54p,6.45a,9.04p,2.42p,6.40p,6.54p,1.00a,6.41a,7.49a,3.40p,6.31p,1.31p,5.59p,6.24p,10.35p,
-75.1,"Bay Shore, N.Y.|LIRR_BAY_SHORE_NY",0,E,8.28a,10.52a,5.10p,,,,9.39a,,,5.30p,9.08a,9.44a,10.55a,5.57p,7.55a,8.11a,9.45p,10.59p,6.50a,9.10p,2.37p,6.35p,6.48p,12.55a,6.47a,7.55a,3.49p,6.37p,1.26p,5.54p,6.19p,10.30p,
-79.2,"Babylon, N.Y.|LIRR_BABYLON_NY",0,E,,11.00a,,,,,,,,,,9.34a,10.47a,,8.03a,,,11.07p,6.58a,9.18p,2.29p,6.27p,6.37p,12.47a,,8.03a,3.57p,6.45p,1.18p,5.46p,,10.22p,12.47a
-87.5,"Bethpage, N.Y.|LIRR_BETHPAGE_NY",0,E,,,,,,,,,,,,,,,,,,,7.15a,,,,,,,,,,,,,,12.31a
-90.6,"Hicksville, N.Y.|LIRR_HICKSVILLE_NY",0,E,,,,,,,,,,,,,,,,,10.12p,,7.22a,,,6.07p,,,,,4.18p,,,,,10.02p,12.25a
-94.0,"Westbury, N.Y.|LIRR_WESTBURY_NY",0,E,,11.23a,,,,,,,,,,,,,,,10.18p,,7.28a,,,,,,,,,,,,,,
-96.9,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,,,,,,,,,,,,,,,8.31a,,10.24p,,,,,,,,,8.31a,,,,5.21p,,,12.16a
-106.1,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 9.09a / lv 9.13a,ar 11.41a / lv 11.45a,ar 5.53p / lv 6.02p,ar 6.30p / lv 6.35p,ar 9.05p / lv 9.10p,ar 10.17p / lv 10.23p,ar 8.51a / lv 8.54a,ar 1.12p / lv 1.16p,ar 4.07p / lv 4.11p,ar 4.47p / lv 4.51p,ar 8.23a / lv 8.25a,ar 8.52a / lv 8.57a,ar 10.04a / lv 10.09a,ar 5.12p / lv 5.15p,ar 8.43a / lv 8.52a,ar 8.50a / lv 8.52a,ar 10.37p / lv 10.40p,ar 11.42p / lv 11.43p,ar 7.44a / lv 7.56a,ar 9.55p / lv 9.58p,ar 1.52p / lv 1.54p,ar 5.41p / lv 5.46p,ar 5.54p / lv 6.02p,ar 12.01a / lv 12.04a,ar 7.33a / lv 7.38a,ar 8.43a / lv 8.47a,ar 4.39p / lv 4.45p,ar 7.21p / lv 7.26p,ar 12.37p / lv 12.40p,ar 5.04p / lv 5.08p,ar 5.36p / lv 5.38p,ar 9.38p / lv 9.41p,12.04a
-107.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,,,,,,,,,,,,,,5.09p,,,10.43p,11.46p,,,,,,11.58p,,,,,,,5.32p,,
-108.7,"Forest Hills, N.Y.|LIRR_FOREST_HILLS_NY",0,E,,,,,,,,,,,,,,5.07p,,,10.45p,11.48p,,,,,,11.56p,,,,,,,5.30p,,
-112.3,"Woodside, N.Y.|LIRR_WOODSIDE_NY",0,E,,,,,,,,,,,,,,5.01p,,,10.51p,11.54p,,10.08p,,5.32p,,11.50p,,,4.54p,,,,5.23p,,
-117.4,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,9.31a,12.02p,6.18p,6.52p,9.27p,10.39p,8.31a,12.55p,3.50p,4.30p,8.05a,8.35a,9.47a,4.51p,9.10a,9.10a,11.00p,12.03a,8.14a,10.17p,1.35p,5.23p,5.37p,11.36p,7.57a,9.06a,5.03p,7.43p,12.19p,4.47p,5.13p,9.19p,
+#train col=c25 num=59 dir=down days="ex Sun" kind=passenger
+#train col=c26 num=4053 dir=down days="Sun" kind=passenger
+#train col=c27 num=32 dir=up days="Sat" kind=passenger
+#train col=c28 num=66 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c29 num=68 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c30 num=4058 dir=up days="Sun" kind=passenger
+#train col=c31 num=46 dir=up days="Mon" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31
+0.0,"Montauk, N.Y.|LIRR_MONTAUK_NY",1,E,6.31a,8.29a,2.40p,3.28p,6.17p,7.29p,12.12p,3.51p,6.45p,7.38p,11.16a,12.09p,1.13p,8.39p,,,,,,,,,,,,,,,,,,
+11.5,"Amagansett, N.Y.|LIRR_AMAGANSETT_NY",0,E,6.47a,8.45a,2.56p,3.44p,6.33p,7.45p,11.55a,3.35p,6.29p,7.22p,11.00a,11.53a,12.57p,8.23p,,,,,,,,,,,,,,,,,,
+14.8,"East Hampton, N.Y.|LIRR_EAST_HAMPTON_NY",0,E,6.56a,8.56a,3.05p,3.53p,6.42p,7.54p,11.48a,3.28p,6.22p,7.14p,10.53a,11.46a,12.50p,8.15p,,,,,,,,,,,,,,,,,,
+21.3,"Bridgehampton, N.Y.|LIRR_BRIDGEHAMPTON_NY",0,E,7.04a,9.08a,3.18p,4.04p,6.51p,8.05p,11.38a,3.18p,6.12p,7.05p,10.43a,11.36a,12.42p,7.50p,,,,,,,,,,,,,,,,,,
+24.2,"Watermill, N.Y.|LIRR_WATERMILL_NY",0,E,,9.13a,f3.23p,,,,11.31a,,,,,f11.29a,,,,,,,,,,,,,,,,,,,,
+26.5,"Southampton, N.Y.|LIRR_SOUTHAMPTON_NY",0,E,7.12a,9.19a,3.28p,4.17p,7.04p,8.18p,11.26a,3.03p,6.03p,6.56p,10.33a,11.24a,12.32p,7.42p,,,,,,,,,,,,,,,,,,
+33.7,"Hampton Bays, N.Y.|LIRR_HAMPTON_BAYS_NY",0,E,7.22a,9.29a,3.39p,4.29p,7.14p,8.30p,11.07a,2.51p,5.50p,6.44p,10.21a,11.12a,12.20p,7.30p,,,,,,,,,,,,,,,,,,
+38.7,"Quogue, N.Y.|LIRR_QUOGUE_NY",0,E,7.30a,9.36a,3.46p,4.36p,7.23p,8.37p,10.56a,2.43p,5.41p,6.36p,10.13a,11.04a,12.12p,7.23p,,,,,,,,,,,,,,,,,,
+41.5,"Westhampton, N.Y.|LIRR_WESTHAMPTON_NY",0,E,7.36a,9.42a,3.53p,4.43p,7.30p,8.44p,10.50a,2.38p,5.36p,6.28p,10.08a,10.59a,12.05p,7.10p,,,,,,,,,,,,,,,,,,
+44.3,"Speonk, N.Y.|LIRR_SPEONK_NY",0,E,7.46a,9.51a,4.03p,4.53p,7.40p,8.54p,10.42a,2.32p,5.30p,6.22p,10.02a,10.53a,11.57a,7.04p,6.45a,7.11a,8.44p,10.00p,5.47a,7.58p,3.41p,7.40p,7.57p,1.57a,5.35a,,,,,,,
+45.9,"Eastport, N.Y.|LIRR_EASTPORT_NY",0,E,,9.55a,4.07p,4.58p,,,10.36a,,5.22p,6.15p,9.56a,10.47a,11.51a,6.58p,6.49a,7.15a,8.48p,10.04p,5.51a,8.02p,3.37p,7.36p,7.52p,1.53a,5.39a,,,,,,,
+48.0,"East Moriches, N.Y.|LIRR_EAST_MORICHES_NY",0,E,,10.00a,4.11p,5.02p,,,10.32a,,,6.11p,9.52a,10.43a,11.47a,6.54p,6.54a,7.20a,8.52p,10.08p,5.55a,8.06p,3.33p,7.32p,7.48p,1.49a,5.44a,,,,,,,
+49.4,"Center Moriches, N.Y.|LIRR_CENTER_MORICHES_NY",0,E,7.54a,10.04a,4.15p,5.06p,,,10.28a,2.21p,,6.08p,9.48a,10.39a,11.43a,6.50p,6.58a,7.24a,8.56p,10.12p,5.59a,8.10p,3.29p,7.28p,7.44p,1.45a,5.48a,,,,,,,
+52.1,"Mastic, N.Y.|LIRR_MASTIC_NY",0,E,,10.09a,4.21p,5.12p,7.54p,,10.23a,,,6.03p,9.43a,10.34a,11.38a,6.45p,7.03a,7.29a,9.01p,10.17p,6.04a,8.16p,3.24p,7.23p,7.39p,1.40a,5.53a,,,,,,,
+56.1,"Brookhaven, N.Y.|LIRR_BROOKHAVEN_NY",0,E,,10.15a,4.26p,5.18p,,,10.15a,,,f5.58p,,10.27a,f11.32a,6.40p,7.10a,7.36a,f9.06p,,f6.09a,8.24p,3.19p,7.18p,7.34p,1.35a,6.01a,,,,,,,
+58.0,"Bellport, N.Y.|LIRR_BELLPORT_NY",0,E,,10.20a,4.31p,5.23p,,,10.07a,,,5.55p,9.34a,10.22a,11.29a,6.35p,7.15a,7.41a,9.11p,10.24p,6.14a,8.29p,3.14p,7.13p,7.29p,1.30a,6.06a,,,,,,,
+61.8,"Patchogue, N.Y.|LIRR_PATCHOGUE_NY",0,E,8.11a,10.29a,4.47p,5.31p,,,9.58a,,,5.48p,9.27a,10.15a,11.22a,6.28p,7.23a,7.48a,9.20p,10.32p,6.22a,8.38p,3.07p,7.06p,7.22p,1.23a,6.14a,3.10p,6.06p,1.56p,6.25p,6.49p,10.57p,
+63.2,"Blue Point, N.Y.|LIRR_BLUE_POINT_NY",0,E,,,,,,,,,,,,10.09a,,6.23p,7.27a,,,10.35p,6.25a,8.42p,3.03p,7.01p,7.17p,1.19a,6.18a,3.13p,6.09p,1.52p,6.20p,6.45p,10.54p,
+64.2,"Bayport, N.Y.|LIRR_BAYPORT_NY",0,E,,,,,,,,,,,,10.06a,11.15a,6.19p,7.31a,,9.24p,10.38p,6.28a,8.46p,2.59p,6.57p,7.13p,1.16a,6.22a,3.16p,6.13p,1.48p,6.16p,6.41p,10.51p,
+65.9,"Sayville, N.Y.|LIRR_SAYVILLE_NY",0,E,,10.37a,,,,,,,,5.40p,,10.02a,11.11a,6.15p,7.36a,7.56a,9.28p,10.42p,6.32a,8.51p,2.55p,6.53p,7.09p,1.12a,6.27a,3.24p,6.18p,1.44p,6.12p,6.37p,10.47p,
+68.4,"Oakdale, N.Y.|LIRR_OAKDALE_NY",0,E,,,,,,,,,,,,9.57a,11.06a,6.10p,7.40a,,9.32p,10.46p,6.36a,8.55p,2.50p,6.48p,7.04p,1.08a,6.32a,3.31p,6.22p,1.39p,6.07p,6.32p,10.43p,
+70.5,"Great River, N.Y.|LIRR_GREAT_RIVER_NY",0,E,,,,,,,,,,,,9.53a,,6.06p,7.44a,,,10.50p,6.40a,8.59p,2.46p,6.44p,6.59p,1.04a,6.36a,3.35p,6.26p,1.35p,6.03p,6.28p,10.39p,
+72.6,"Islip, N.Y.|LIRR_ISLIP_NY",0,E,,10.46a,,,,,,,,5.33p,,9.49a,11.00a,6.02p,7.49a,8.05a,9.39p,10.54p,6.45a,9.04p,2.42p,6.40p,6.54p,1.00a,6.41a,3.40p,6.31p,1.31p,5.59p,6.24p,10.35p,
+75.1,"Bay Shore, N.Y.|LIRR_BAY_SHORE_NY",0,E,8.28a,10.52a,5.10p,,,,9.39a,,,5.30p,9.08a,9.44a,10.55a,5.57p,7.55a,8.11a,9.45p,10.59p,6.50a,9.10p,2.37p,6.35p,6.48p,12.55a,6.47a,3.49p,6.37p,1.26p,5.54p,6.19p,10.30p,
+79.2,"Babylon, N.Y.|LIRR_BABYLON_NY",0,E,,11.00a,,,,,,,,,,9.34a,10.47a,,8.03a,,,11.07p,6.58a,9.18p,2.29p,6.27p,6.37p,12.47a,,3.57p,6.45p,1.18p,5.46p,,10.22p,12.47a
+87.5,"Bethpage, N.Y.|LIRR_BETHPAGE_NY",0,E,,,,,,,,,,,,,,,,,,,7.15a,,,,,,,,,,,,,12.31a
+90.6,"Hicksville, N.Y.|LIRR_HICKSVILLE_NY",0,E,,,,,,,,,,,,,,,,,10.12p,,7.22a,,,6.07p,,,,4.18p,,,,,10.02p,12.25a
+94.0,"Westbury, N.Y.|LIRR_WESTBURY_NY",0,E,,11.23a,,,,,,,,,,,,,,,10.18p,,7.28a,,,,,,,,,,,,,
+96.9,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,,,,,,,,,,,,,,,8.31a,,10.24p,,,,,,,,,,,,5.21p,,,12.16a
+106.1,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 9.09a / lv 9.13a,ar 11.41a / lv 11.45a,ar 5.53p / lv 6.02p,ar 6.30p / lv 6.35p,ar 9.05p / lv 9.10p,ar 10.17p / lv 10.23p,ar 8.51a / lv 8.54a,ar 1.12p / lv 1.16p,ar 4.07p / lv 4.11p,ar 4.47p / lv 4.51p,ar 8.23a / lv 8.25a,ar 8.52a / lv 8.57a,ar 10.04a / lv 10.09a,ar 5.12p / lv 5.15p,ar 8.43a / lv 8.52a,ar 8.50a / lv 8.52a,ar 10.37p / lv 10.40p,ar 11.42p / lv 11.43p,ar 7.44a / lv 7.56a,ar 9.55p / lv 9.58p,ar 1.52p / lv 1.54p,ar 5.41p / lv 5.46p,ar 5.54p / lv 6.02p,ar 12.01a / lv 12.04a,ar 7.33a / lv 7.38a,ar 4.39p / lv 4.45p,ar 7.21p / lv 7.26p,ar 12.37p / lv 12.40p,ar 5.04p / lv 5.08p,ar 5.36p / lv 5.38p,ar 9.38p / lv 9.41p,12.04a
+107.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,,,,,,,,,,,,,,5.09p,,,10.43p,11.46p,,,,,,11.58p,,,,,,5.32p,,
+108.7,"Forest Hills, N.Y.|LIRR_FOREST_HILLS_NY",0,E,,,,,,,,,,,,,,5.07p,,,10.45p,11.48p,,,,,,11.56p,,,,,,5.30p,,
+112.3,"Woodside, N.Y.|LIRR_WOODSIDE_NY",0,E,,,,,,,,,,,,,,5.01p,,,10.51p,11.54p,,10.08p,,5.32p,,11.50p,,4.54p,,,,5.23p,,
+117.4,"New York (Pennsylvania Station), N.Y.|CN_NEW_YORK_PENNSYLVANIA_N_Y",1,E,9.31a,12.02p,6.18p,6.52p,9.27p,10.39p,8.31a,12.55p,3.50p,4.30p,8.05a,8.35a,9.47a,4.51p,9.10a,9.10a,11.00p,12.03a,8.14a,10.17p,1.35p,5.23p,5.37p,11.36p,7.57a,5.03p,7.43p,12.19p,4.47p,5.13p,9.19p,

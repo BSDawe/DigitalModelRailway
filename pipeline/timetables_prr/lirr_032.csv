@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=L352px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L446px num= dir=down days="ex Sun" kind=passenger
+#train col=L456px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L507px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L515px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L536px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L548px num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=L603px num= dir=down days="ex Sun" kind=passenger
+#train col=J725ax num= dir=up days="ex Sun" kind=passenger
+#train col=J746ax num= dir=up days="ex Sun" kind=passenger
+#train col=J812ax num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=J832ax num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=J845ax num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,L352px,L446px,L456px,L507px,L515px,L536px,L548px,L603px,J725ax,J746ax,J812ax,J832ax,J845ax
+0.0,"Long Island City, N.Y.|LIRR_LONG_ISLAND_CITY_NY",1,E,3.52p,4.46p,4.56p,5.07p,5.15p,5.36p,5.48p,6.03p,7.44a,8.04a,8.32a,8.51a,9.05a
+0.6,"Hunterspoint Avenue, N.Y.|LIRR_HUNTERSPOINT_AVENUE_NY",0,E,3.57p,4.49p,5.01p,5.10p,5.20p,5.41p,5.53p,6.08p,7.41a,8.00a,8.28a,8.47a,9.01a
+3.1,"Woodside, N.Y.|LIRR_WOODSIDE_NY",0,E,,4.55p,,5.16p,,,,,7.35a,,,,
+6.7,"Forest Hills, N.Y.|LIRR_FOREST_HILLS_NY",0,E,,,,5.22p,,,,,,,,,
+7.7,"Kew Gardens, N.Y.|LIRR_KEW_GARDENS_NY",0,E,,,,5.24p,,,,,,,,,
+9.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",1,E,4.13p,5.06p,5.18p,5.27p,5.37p,5.58p,6.10p,6.24p,7.25a,7.46a,8.12a,8.32a,8.45a

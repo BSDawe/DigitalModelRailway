@@ -2,6 +2,7 @@
 Brooklyn part and the line beyond Jamaica; which part is the through train is not printed, and one New York or Brooklyn train feeds several branches. Here every feeder is drawn once: a branch train takes the New
 York part if no other train has it, else the Brooklyn part, else it starts (ends) at Jamaica; trains with only one feeder choose first. Feeders left over are trains of their own to Jamaica.
 The "additional trains" and Tables 247, 247a, 249 print leaving times only: the other times are estimated (~) from the nearest train printed in full on the same line.
+The Far Rockaway Branch and Long Island City are from the folder of July 19, 1948 instead (WHOLE, THRU).
 The tables are in DAYLIGHT time; prr_build takes the hour off. Run after tools/prr_places.py: python3 -W ignore tools/lirr_lines.py"""
 import collections, contextlib, csv, io, json, os, re, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [H, os.path.join(H, 'tools')]
@@ -10,8 +11,10 @@ from prr_lines import T, ED, PL, station, strip, dset, build_lines, write, INFO,
 NY, BK, JA = 'New York (Penna. Station)', 'Brooklyn (Flatbush Avenue)', 'Jamaica'
 TB = [('l243', 'o', 'm', 'n', 'b', 'lmn'), ('l243', 'i', 'm', 'n', 'b', 'lmn'), ('l244', 'o', 'm', 'n', 'b', 'loy'), ('l244', 'i', 'm', 'n', 'b', 'loy'), ('l245', 'o', 'm', 'n', 'b', 'lpj'), ('l245', 'i', 'm', 'n', 'b', 'lpj'),
       ('l246', 'o', 'm', 'n', 'b', 'lmt'), ('l246', 'c', 'c', 'n', 'b', 'lcb'), ('l246', 'i', 'm', 'n', 'b', 'lmt'), ('l246', 'j', 'c', 'n', 'b', 'lcb'), ('l246', 'k', 'm', 'n', 'b', 'lmt'), ('l246', 'l', 'c', 'n', 'b', 'lcb'),
-      ('l248', 'o', 'm', 'n', 'b', 'lhe'), ('l248', 'i', 'm', 'n', 'b', 'lhe'), ('l254', 'o', 'm', 'n', 'b', 'llb'), ('l254', 'i', 'm', 'n', 'b', 'llb'), ('l252', 'o', 'm', 'n', 'b', 'lfr'), ('l252', 'i', 'm', 'n', 'b', 'lfr'),
-      ('l253', 'o', 'm', 'n', 'b', 'lrk'), ('l253', 'i', 'm', 'n', 'b', 'lrk')]
+      ('l248', 'o', 'm', 'n', 'b', 'lhe'), ('l248', 'i', 'm', 'n', 'b', 'lhe'), ('l254', 'o', 'm', 'n', 'b', 'llb'), ('l254', 'i', 'm', 'n', 'b', 'llb'), ('l8252', 'o', 'm', 'n', 'b', 'lfr'), ('l8252', 'i', 'm', 'n', 'b', 'lfr')]
+# The Far Rockaway Branch (Tables 252, 253) and Long Island City - Jamaica are from the public folder LI-8 of July 19, 1948 (li8_far_rockaway_1948_07_19.txt; Brendan, 23 Dec 2026): its notes name the through part
+WHOLE = [('l8253on', 'lrk'), ('l8253in', 'lrk'), ('l8253ob', 'lrx'), ('l8253ib', 'lrx'), ('l8255on', 'llc'), ('l8255in', 'llc'), ('l8255om', 'llm'), ('l8255im', 'llm')]
+THRU = dict(x.split('=') for l in open(os.path.join(H, 'timetables_lirr', 'src', 'li8_far_rockaway_1948_07_19.txt')) if l.startswith('# through: ') for x in l[11:].split())
 IN = set('ijkl')
 def col(k, num, b):
     t = T.get(k)
@@ -40,7 +43,7 @@ for tb, dr, mm, n, b, base in TB:
         for q, bs in (('n', 'lny'), ('b', 'lbk')):
             F, FD = col(tb + dr + q, num, bs)
             if F: f[q] = (F, FD & D if FD & D else FD)
-        B.append(dict(num=num, days=D, M=M, f=f, inn=dr in IN, base=base, name=t['names'].get(num, ''), tb=tb))
+        B.append(dict(num=num, days=D, M=M, f=f, inn=dr in IN, base=base, name=t['names'].get(num, ''), tb=tb, thr=THRU[num] if tb == 'l8252' else None))
 # ------------------------------------------------ additional trains: leaving times only
 W = dict(w=range(6), y=range(5), k=[5], s=[6], d=range(7)); W = {k: frozenset(v) for k, v in W.items()}
 def tm(x): h, m = x[:-1].split('.'); v = int(h) % 12 * 60 + int(m) + (720 if x[-1] == 'p' else 0); return v
@@ -107,8 +110,6 @@ add('lmt', True, 'Babylon', words(BL, 's'))
 HD = open(os.path.join(H, 'timetables_lirr', 'src', 'p348_t248.txt')).read(); g = lambda a, b: re.search(re.escape(a) + r'(.*?)' + b, HD, re.S).group(1)
 add('lhe', False, 'Hempstead', words(g('leave New York Sundays', r'\n'), 's'), words(g('Brooklyn Sundays', r'\n'), 's')); add('lhe', True, 'Hempstead', words(g('Leave Hempstead Sundays', r'\n'), 's'))
 add('llb', False, 'Long Beach', 's 9.14a 10.22a 11.35a 12.44p 1.33p 2.28p 5.45p 6.33p 7.44p 10.17p', 's 9.14a 10.22a 11.35a 12.37p 1.34p 2.31p 5.42p 6.34p 7.42p 10.19p'); add('llb', True, 'Long Beach', 's 6.19a 12.17p 2.48p 5.22p 6.53p 8.11p 9.22p')
-add('lfr', False, 'Arverne (67th Street)', 's 8.05a 8.59a 11.35a 12.44p 1.33p 6.05p 6.47p 7.44p 9.19p', 's 7.52a 9.01a 11.35a 12.37p 1.34p 6.06p 6.50p 7.42p 9.18p'); add('lfr', False, 'Far Rockaway', 's 2.45a 10.22a 2.28p 5.18p', 's 2.39a 10.22a 2.31p 5.19p')
-add('lfr', True, 'Arverne (67th Street)', 's 10.44a 11.34a 1.21p 2.36p 3.32p 5.11p 6.16p 7.22p 8.03p 9.33p'); add('lfr', True, 'Far Rockaway', 's 6.38a 11.26a 8.47p')
 # ------------------------------------------------ Tables 247, 247a, 249: leaving times only
 def run(base, names, t0, inn, speed):
     """calls at names (the line's order from the city), leaving t0, at so many miles an hour with the stops"""
@@ -119,6 +120,8 @@ def rows(f): return [r for r in csv.DictReader(l for l in open(os.path.join(H, '
 def tl(r): return [(W[r['days']], tm(x.lstrip('x'))) for x in r['times'].split()]
 PWN = [r[0] for r in PL['lpw']]; WHN = [r[0] for r in PL['lwh']]; RPN = [r[0] for r in PL['lrp']]; RBN = [r[0] for r in PL['lrb']]
 X = []; k = 0
+for tk, bs in WHOLE:
+    for num in T[tk]['cols']: M, D = col(tk, num, bs); X.append(dict(num=num, days=D, M=M, bases=[bs], name=''))
 for r in rows('p345_346_t247.csv'):
     gn = 'Great Neck' in (r['from'],) or r['to'] == 'GN'; N = PWN[:PWN.index('Great Neck') + 1] if gn else PWN
     for d, t in tl(r): k += 1; X.append(dict(num=f'pw{k}x', days=d, M=run('lpw', N, t, not r['from'].startswith('New'), 27.0), bases=['lpw'], name=''))
@@ -152,17 +155,27 @@ for d, t in RB:                                                   # the Brooklyn
 # ------------------------------------------------ feeders drawn once
 def city(F, inn): return (F[-1] if inn else F[0])['d'] % 1440
 claim = collections.defaultdict(set); FE = {}
+GK = {(b['inn'], q, city(F, b['inn'])): (F[0] if b['inn'] else F[-1])['d'] % 1440 for b in B if b.get('tb') != 'l8252' for q, (F, D) in b['f'].items()}; moved = 0
+for b in B:                                                       # the folder's connecting trains are the Guide's, a minute or two apart in places: its times are put on the Guide's train
+    if b.get('tb') != 'l8252': continue
+    for q, (F, D) in b['f'].items():
+        c, j = city(F, b['inn']), (F[0] if b['inn'] else F[-1])['d'] % 1440
+        if (b['inn'], q, c) in GK: continue
+        o = [k for k, v in GK.items() if k[:2] == (b['inn'], q) and abs(k[2] - c) <= 3 and abs(v - j) <= 4]
+        if o: b.setdefault('key', {})[q] = min(o, key=lambda k: abs(k[2] - c)); moved += 1
+def key(b, q): return b.get('key', {}).get(q) or (b['inn'], q, city(b['f'][q][0], b['inn']))
 for b in B:
     for q, (F, D) in b['f'].items():
-        k_ = (b['inn'], q, city(F, b['inn'])); e = FE.setdefault(k_, [F, set()]); e[1] |= D
+        k_ = key(b, q); e = FE.setdefault(k_, [F, set(), True]); e[1] |= D; e[2] = e[2] and (bool(b.get('add')) or b.get('tb') == 'l8252')
         if sum(x['a'] is not None for x in F) > sum(x['a'] is not None for x in e[0]): e[0] = F
 ORD = ['lcb', 'lmt', 'lmn', 'lpj', 'loy', 'lhe', 'llb', 'lfr', 'lrk', 'lwh']; RUN = []; thr = collections.Counter()
-for b in sorted(B, key=lambda b: (len(b['f']), bool(b.get('add')), ORD.index(b['base']))):
+for b in sorted(B, key=lambda b: (b.get('thr') is None, len(b['f']), bool(b.get('add')), ORD.index(b['base']))):
     got = None
-    for q in 'nb':
+    for q in 'nb' if b.get('thr') is None else b['thr']:
         if q not in b['f']: continue
-        F, D = b['f'][q]; k_ = (b['inn'], q, city(F, b['inn']))
-        if b['days'] <= D and not (claim[k_] & b['days']): claim[k_] |= b['days']; got = (q, F); break
+        F, D = b['f'][q]; k_ = key(b, q)
+        if b.get('thr') and claim[k_] & b['days']: print('  claimed twice', b['num'], q, k_)
+        if b.get('thr') or b['days'] <= D and not (claim[k_] & b['days']): claim[k_] |= b['days']; got = (q, F); break
     M = b['M']; bs = [b['base']]
     if got:
         F = got[1]; bs.append('lny' if got[0] == 'n' else 'lbk')
@@ -175,9 +188,17 @@ for b in sorted(B, key=lambda b: (len(b['f']), bool(b.get('add')), ORD.index(b['
         M = A + C_
     thr[got and got[0]] += 1
     RUN.append(dict(num=b['num'], days=set(b['days']), M=M, name=b['name'], bases=bs, tabs=()))
-left = 0
-for (inn, q, t), (F, D) in FE.items():
-    rest = set(D) - claim[(inn, q, t)]
+left = gone = 0; ends = []                                        # what runs already between the city and Jamaica: (inward, city, time there, time at Jamaica, days, firm)
+FIRM = {b['num'] for b in B if not b.get('add') and b.get('tb') != 'l8252'}
+for r in RUN:
+    a = {x['s']: x['d'] for x in r['M'] if x['d'] is not None}; j = station('lny', JA)
+    for q, c in (('n', station('lny', NY)), ('b', station('lbk', BK))):
+        if c in a and j in a: ends.append((a[j] < a[c], q, a[c] % 1440, a[j] % 1440, r['days'], r['num'] in FIRM))
+for (inn, q, t), (F, D, soft) in sorted(FE.items(), key=lambda x: x[1][2]):
+    rest = set(D) - claim[(inn, q, t)]; j = (F[0] if inn else F[-1])['d'] % 1440
+    for i_, q_, c_, j_, d_, firm in ends:                          # an estimated time, or the July folder's, a few minutes from another train's: the same train
+        if i_ == inn and q_ == q and abs(c_ - t) <= 3 and abs(j_ - j) <= 4 and (soft or not firm): gone += bool(rest & d_); rest -= d_
+    ends.append((inn, q, t, j, rest, not soft))
     if not rest: continue
     F = [dict(x) for x in F]; b = 'lny' if q == 'n' else 'lbk'; ja = station(b, JA)
     if all(x['s'] != ja for x in F):                              # to or from Jamaica, the time there estimated
@@ -185,7 +206,7 @@ for (inn, q, t), (F, D) in FE.items():
         F = [y] + F if inn else F + [y]
     left += 1; RUN.append(dict(num=f'f{left}x', days=rest, M=F, name='', bases=[b], tabs=()))
 RUN += [dict(x, days=set(x['days']), tabs=()) for x in X]
-ELB = {'lny', 'lbk', 'lhe', 'llb', 'lfr', 'lrk', 'lwh', 'lpw', 'lrp', 'lrb'}
+ELB = {'lny', 'lbk', 'lhe', 'llb', 'lfr', 'lrk', 'lwh', 'lpw', 'lrp', 'lrb', 'lrx'}
 # ------------------------------------------------ the Rockaway loop, and trains printed twice (22 Dec 2026)
 # Table 252 prints the trains that go round the loop (out by Ozone Park, back by Valley Stream, or the other way) once outward and once inward, each half with a number of its own (1126 out, 1127 back) and the same
 # times 67th Street - Gibson. They are one train: the first number to Far Rockaway, the second from there, linked in lirr_build.py (LINKS).
@@ -196,7 +217,7 @@ def same(x, y, tol):
     if len(o) < 5: return []
     o.sort(key=lambda p: p[1]); return [s for s, _ in o] if C_[o[0][0]]['a'] < C_[o[-1][0]]['a'] else []
 NY_ = {station('lny', 'New York (Penna. Station)'), station('lbk', 'Brooklyn (Flatbush Avenue)'), station('lny', JA)}
-loop = [r for r in RUN if {'lfr', 'lrk'} & set(r['bases'])]; cutx, cuty = {}, {}
+loop = [r for r in RUN if {'lfr', 'lrk', 'lrx'} & set(r['bases'])]; cutx, cuty = {}, {}
 for i, x in enumerate(loop):
     for y in loop:
         if x is y or not x['days'] & y['days']: continue
@@ -222,10 +243,8 @@ def trim(num, days, a=None, z=None, n=0):
     r = [r for r in RUN if r['num'] == num and (days is None or r['days'] == days)]
     assert len(r) == 1, (num, len(r)); r = r[0]; k = [c['s'] for c in r['M']]
     r['M'] = r['M'][k.index(a) if a else 0:k.index(z) + 1 if z else None]
-trim('807', set(range(5)), z=station('lfr', 'Valley Stream'))                 # the Far Rockaway and Long Beach parts of one train join at Valley Stream
-trim('1421', None, a=station('lfr', 'Gibson'))                                # printed with 1119 at the same times to Gibson: one train there
 RUN = [r for r in RUN if r['num'] != 'lmt44x']; trim('lmt60x', None, a=station('lmt', JA))   # Sundays 2.39 and 10.37 p.m. from Babylon are the Patchogue trains of 2.01 and 9.59 (Claude)
-print(len(LINKS), 'loop trains joined at Far Rockaway')
+print(gone, 'connecting trains taken as another a few minutes off;', moved, 'connecting trains of the folder put on the Guide\'s;', len(LINKS), 'loop trains joined at Far Rockaway')
 _far = {station('lmt', n) for n, m, *_ in PL['lmt'] if m > 38.3} | {station('loy', n) for n, m, *_ in PL['loy'] if m > 21.9}
 def motor(r):
     b = set(r['bases']) - ELB

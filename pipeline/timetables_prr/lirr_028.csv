@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Patchogue, N.Y.|LIRR_PATCHOGUE_NY",1,E,7.23a
+1.4,"Blue Point, N.Y.|LIRR_BLUE_POINT_NY",0,E,7.27a
+2.4,"Bayport, N.Y.|LIRR_BAYPORT_NY",0,E,7.31a
+4.1,"Sayville, N.Y.|LIRR_SAYVILLE_NY",0,E,7.36a
+6.6,"Oakdale, N.Y.|LIRR_OAKDALE_NY",0,E,7.40a
+8.7,"Great River, N.Y.|LIRR_GREAT_RIVER_NY",0,E,7.44a
+10.8,"Islip, N.Y.|LIRR_ISLIP_NY",0,E,7.49a
+13.3,"Bay Shore, N.Y.|LIRR_BAY_SHORE_NY",0,E,7.55a
+17.4,"Babylon, N.Y.|LIRR_BABYLON_NY",0,E,8.03a
+28.8,"Hicksville, N.Y.|LIRR_HICKSVILLE_NY",0,E,
+35.1,"Mineola, N.Y.|LIRR_MINEOLA_NY",0,E,8.31a
+44.3,"Jamaica, N.Y.|LIRR_JAMAICA_NY",0,E,ar 8.43a / lv 8.44a
+49.6,"East New York, N.Y.|LIRR_EAST_NEW_YORK_NY",0,E,8.54a
+52.0,"Brooklyn (Nostrand Avenue), N.Y.|LIRR_BROOKLYN_NOSTRAND_AVENUE_NY",0,E,8.59a
+53.6,"Brooklyn (Flatbush Avenue), N.Y.|LIRR_BROOKLYN_FLATBUSH_AVENUE_NY",1,E,9.05a

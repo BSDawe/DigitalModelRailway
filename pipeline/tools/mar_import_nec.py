@@ -4,7 +4,7 @@ NYNH&H traces) -> traces/maritimes/nec.geojson (read by mar_tracks with the othe
   raw file in the private repo, traces/nec/NEC2.geojson. Kept: the arcs inside Springfield - Washington (lon -77.1 .. -71.9, lat 38.85 .. 42.3) of the network classes main (M),
   other (O) and industry (I: the Hell Gate Bridge approaches are coded I); yards and sidings left out.
 - Owners in 1948 (drawn so): Massachusetts, Connecticut and Westchester (north of 40.87 N): the New Haven (own nh); the New York Connecting Railroad (Hell Gate Bridge, jointly PRR and
-  New Haven: the union-station colour, own union) in the Bronx and Queens; Manhattan (the Penn Station tunnels) and New Jersey to Washington: the Pennsylvania (own prr).
+  New Haven: the union-station colour, own union) from Sunnyside to Port Morris; the Harlem River branch north of it the New Haven; Manhattan, the East River tunnels, Sunnyside and New Jersey to Washington: the Pennsylvania (own prr).
 - Brendan's New York traces (20 Nov 2026; traces/nec/brendan_ny_pieces.json, KMLs in the private repo): the New Haven Woodlawn Jct. - state line (kept to where it meets the
   FRA arcs at New Rochelle; the rest duplicates them), the New York Central Harlem line Mott Haven Jct. - White Plains (split at Woodlawn Jct., where the New Haven trace
   starts) and the Grand Central Terminal final approach (Park Avenue), tied to the Harlem trace (0.17 km). Owners: own nh and own nyc. For the Ambassador's New York section.
@@ -17,7 +17,9 @@ def own(st, c):
     if st in ('MA', 'CT'): return 'nh'
     if st == 'NY':
         if lat >= 40.87: return 'nh' if (lat < 41.05 and lon > -73.87) else 'nyc'   # the New Haven only Woodlawn - Port Chester; the rest is the N.Y.C. Hudson line (Spuyten Duyvil - Albany; fixed 21 Nov 2026)
-        return 'prr' if lon < -73.96 else 'union'
+        if lat > 40.76 and lon < -73.925: return 'nyc'                # the New York Central's West Side line
+        # the New York Connecting Railroad only from the junction at Sunnyside to Port Morris (Brendan's map, 23 Dec 2026): west of it the Pennsylvania (Sunnyside, the East River tunnels), north of it the New Haven's Harlem River branch
+        return 'prr' if lon < -73.913 and lat < 40.76 else 'nh' if lat >= 40.8075 else 'union'
     return 'prr'
 NAME = {'nyc': 'New York Central (Hudson line)', 'nh': 'New York, New Haven & Hartford', 'union': 'New York Connecting Railroad (Hell Gate Bridge; PRR and New Haven)', 'prr': 'Pennsylvania Railroad'}
 feats = []

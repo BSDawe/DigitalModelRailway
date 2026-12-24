@@ -10,9 +10,10 @@ P.S = json.load(open(os.path.join(P.D, 'specs_lirr.json'))); P.ST = P.S['station
 ab_lines.RAILS['lirr'] = dict(kind='LI', label='Long Island', own='lirr', agency='LIRR', color='9A4A2F', pfx='LIRR')
 ab_lines.EXT_PLACE['lirr'] = lambda name, own=None: (*P.ST[name.split('|')[1]]['p'], 'hand', 900)
 TAB = dict(lmn='243', loy='244', lpj='245', lmt='246', lcb='246', lhe='248', llb='254', lfr='252', lrk='253', lpw='247', lwh='247a', lrp='249', lrb='249')
+LI8 = {'lfr', 'lrk', 'lrx', 'llc', 'llm'}                          # from the public folder of July 19, 1948
 def spec(L):
-    s = P.spec(dict(L, src=[])); t = sorted({TAB[b] for b in L['src'] if b in TAB})
-    s.update(src=f"Long Island Rail Road, Official Guide, May 1948 (Table{'s' if len(t) > 1 else ''} {', '.join(t)})", shift=-14400, tzrows=False, tznote=' Printed in Eastern Daylight Time; shown in Pacific Standard Time, four hours earlier.')
+    s = P.spec(dict(L, src=[])); t = sorted({TAB[b] for b in L['src'] if b in TAB and b not in LI8}); f = 'public folder LI-8, New York, Brooklyn - Far Rockaway, July 19, 1948 (trainsarefun.com)' if LI8 & set(L['src']) else ''
+    s.update(src='Long Island Rail Road, ' + '; '.join(x for x in (f, f"Official Guide, May 1948 (Table{'s' if len(t) > 1 else ''} {', '.join(t)})" if t else '') if x), shift=-14400, tzrows=False, tznote=' Printed in Eastern Daylight Time; shown in Pacific Standard Time, four hours earlier.')
     return s
 if __name__ == '__main__':
     LS = [spec(L) for L in P.S['lines']]

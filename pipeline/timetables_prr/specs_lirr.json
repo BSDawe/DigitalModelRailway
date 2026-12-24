@@ -11,7 +11,7 @@
 "lmt",
 "lny"
 ],
-"n": 132
+"n": 133
 },
 {
 "key": "lirr_002",
@@ -24,7 +24,7 @@
 "lcb",
 "lny"
 ],
-"n": 33
+"n": 32
 },
 {
 "key": "lirr_003",
@@ -37,7 +37,7 @@
 "lbk",
 "lmn"
 ],
-"n": 121
+"n": 65
 },
 {
 "key": "lirr_004",
@@ -50,10 +50,40 @@
 "lmn",
 "lny"
 ],
-"n": 46
+"n": 39
 },
 {
-"key": "lirr_005",
+"key": "lirr_025",
+"road": "lirr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Brooklyn (Flatbush Avenue)"
+],
+"src": [
+"lfr",
+"lny",
+"lrx"
+],
+"n": 100
+},
+{
+"key": "lirr_026",
+"road": "lirr",
+"ends": [
+"Arverne (67th Street)",
+"Brooklyn (Flatbush Avenue)"
+],
+"src": [
+"lbk",
+"lfr",
+"llb",
+"lmt",
+"lrb"
+],
+"n": 198
+},
+{
+"key": "lirr_027",
 "road": "lirr",
 "ends": [
 "Brooklyn (Flatbush Avenue)",
@@ -61,26 +91,22 @@
 ],
 "src": [
 "lbk",
-"lmt",
-"lrb"
+"lmt"
 ],
-"n": 165
+"n": 21
 },
 {
-"key": "lirr_023",
+"key": "lirr_028",
 "road": "lirr",
 "ends": [
-"Brooklyn (Flatbush Avenue)",
-"New York (Pennsylvania Station)"
+"Patchogue",
+"Brooklyn (Flatbush Avenue)"
 ],
 "src": [
 "lbk",
-"lfr",
-"llb",
-"lny",
-"lrk"
+"lcb"
 ],
-"n": 116
+"n": 1
 },
 {
 "key": "lirr_008",
@@ -93,7 +119,7 @@
 "lhe",
 "lny"
 ],
-"n": 86
+"n": 94
 },
 {
 "key": "lirr_009",
@@ -106,22 +132,7 @@
 "lbk",
 "lhe"
 ],
-"n": 43
-},
-{
-"key": "lirr_024",
-"road": "lirr",
-"ends": [
-"Brooklyn (Flatbush Avenue)",
-"New York (Pennsylvania Station)"
-],
-"src": [
-"lbk",
-"lfr",
-"lny",
-"lrk"
-],
-"n": 52
+"n": 35
 },
 {
 "key": "lirr_011",
@@ -134,7 +145,7 @@
 "lny",
 "lpj"
 ],
-"n": 37
+"n": 28
 },
 {
 "key": "lirr_012",
@@ -147,7 +158,7 @@
 "lny",
 "loy"
 ],
-"n": 40
+"n": 39
 },
 {
 "key": "lirr_013",
@@ -160,7 +171,7 @@
 "lbk",
 "loy"
 ],
-"n": 18
+"n": 19
 },
 {
 "key": "lirr_014",
@@ -175,7 +186,7 @@
 "n": 180
 },
 {
-"key": "lirr_015",
+"key": "lirr_029",
 "road": "lirr",
 "ends": [
 "Brooklyn (Flatbush Avenue)",
@@ -185,7 +196,19 @@
 "lbk",
 "lpj"
 ],
-"n": 13
+"n": 22
+},
+{
+"key": "lirr_030",
+"road": "lirr",
+"ends": [
+"New York (Pennsylvania Station)",
+"Far Rockaway"
+],
+"src": [
+"lrk"
+],
+"n": 70
 },
 {
 "key": "lirr_016",
@@ -198,7 +221,7 @@
 "lbk",
 "llb"
 ],
-"n": 46
+"n": 48
 },
 {
 "key": "lirr_017",
@@ -211,7 +234,7 @@
 "llb",
 "lny"
 ],
-"n": 41
+"n": 39
 },
 {
 "key": "lirr_018",
@@ -224,7 +247,7 @@
 "lbk",
 "lwh"
 ],
-"n": 42
+"n": 43
 },
 {
 "key": "lirr_019",
@@ -237,7 +260,7 @@
 "lny",
 "lwh"
 ],
-"n": 29
+"n": 28
 },
 {
 "key": "lirr_020",
@@ -262,44 +285,44 @@
 "lrp"
 ],
 "n": 95
+},
+{
+"key": "lirr_031",
+"road": "lirr",
+"ends": [
+"Long Island City",
+"Jamaica"
+],
+"src": [
+"llm"
+],
+"n": 3
+},
+{
+"key": "lirr_032",
+"road": "lirr",
+"ends": [
+"Long Island City",
+"Jamaica"
+],
+"src": [
+"llc"
+],
+"n": 13
 }
 ],
 "links": [
 [
-"1350",
-"1351"
+"5232",
+"5233"
 ],
 [
-"1354",
-"1355"
+"5050",
+"5051"
 ],
 [
-"1176",
-"1177"
-],
-[
-"1178",
-"1179"
-],
-[
-"1184",
-"1365"
-],
-[
-"1188",
-"1189"
-],
-[
-"5318",
-"lfr17x"
-],
-[
-"5324",
-"lfr19x"
-],
-[
-"1002",
-"1003"
+"5054",
+"5055"
 ],
 [
 "1204",
@@ -347,7 +370,7 @@
 ],
 [
 "1232",
-"1055"
+"1233"
 ],
 [
 "1056",
@@ -386,8 +409,84 @@
 "1089"
 ],
 [
-"1318",
-"1125"
+"1002",
+"1003"
+],
+[
+"5006",
+"5007"
+],
+[
+"1222s",
+"5009"
+],
+[
+"5010",
+"5011"
+],
+[
+"5212",
+"5213"
+],
+[
+"5018",
+"5019"
+],
+[
+"5218",
+"5219"
+],
+[
+"5020",
+"5021"
+],
+[
+"5224",
+"5225"
+],
+[
+"5022",
+"5023"
+],
+[
+"5024",
+"5025"
+],
+[
+"5228",
+"5229"
+],
+[
+"5038",
+"5039"
+],
+[
+"5234",
+"5041"
+],
+[
+"5042",
+"5043"
+],
+[
+"5046",
+"5237"
+],
+[
+"5238",
+"5239"
+],
+[
+"5060",
+"5061"
+],
+[
+"5242",
+"5243"
+],
+[
+"5062",
+"5063"
 ],
 [
 "1126",
@@ -398,15 +497,7 @@
 "1131"
 ],
 [
-"1134",
-"1131"
-],
-[
 "1136",
-"1137"
-],
-[
-"1140",
 "1137"
 ],
 [
@@ -414,28 +505,20 @@
 "1143"
 ],
 [
+"1144",
+"1145"
+],
+[
 "1146",
-"1143"
-],
-[
-"1148",
-"1149"
-],
-[
-"1152",
-"1149"
+"1147"
 ],
 [
 "1154",
-"1159"
+"1155"
 ],
 [
 "1158",
 "1159"
-],
-[
-"1162",
-"1165"
 ],
 [
 "1164",
@@ -446,12 +529,20 @@
 "1171"
 ],
 [
-"1360",
-"1361"
+"1176",
+"1177"
 ],
 [
-"1190",
-"1371"
+"1178",
+"1179"
+],
+[
+"1184",
+"1365"
+],
+[
+"1188",
+"1189"
 ],
 [
 "1192",
@@ -466,32 +557,100 @@
 "1199"
 ],
 [
+"5112",
+"5311"
+],
+[
+"5118",
+"5119"
+],
+[
+"5122",
+"5123"
+],
+[
+"5126",
+"5127"
+],
+[
+"5128",
+"5317"
+],
+[
 "5130",
-"lfr18x"
+"5131"
+],
+[
+"5134",
+"5135"
+],
+[
+"5142",
+"5343"
 ],
 [
 "5146",
-"lfr22x"
+"5147"
+],
+[
+"5148",
+"5149"
 ],
 [
 "5158",
-"lfr23x"
+"5159"
 ],
 [
-"lfr5x",
-"5225"
+"5166",
+"5167"
 ],
 [
-"lfr6x",
-"5235"
+"1318",
+"1125"
+],
+[
+"1350",
+"1351"
+],
+[
+"1354",
+"1355"
+],
+[
+"1360",
+"1361"
+],
+[
+"1370",
+"1371"
+],
+[
+"5312",
+"5313"
+],
+[
+"5314",
+"5315"
+],
+[
+"5318",
+"5319"
+],
+[
+"5324",
+"5325"
+],
+[
+"5330",
+"5331"
 ]
 ],
 "stations": {
 "CN_NEW_YORK_PENNSYLVANIA_N_Y": {
 "name": "New York (Pennsylvania Station), N.Y.",
 "p": [
--73.993825,
-40.750685
+-73.993616,
+40.750343
 ]
 },
 "PRR_NEWARK_N_J": {
@@ -560,8 +719,8 @@
 "PRR_HUNTINGDON_PA": {
 "name": "Huntingdon, Pa.",
 "p": [
--78.0121,
-40.4837
+-78.012183,
+40.483684
 ]
 },
 "PRR_TYRONE_PA": {
@@ -4060,15 +4219,15 @@
 "PRR_MT_DALLAS_PA": {
 "name": "Mt. Dallas, Pa.",
 "p": [
--78.38206,
-40.00634
+-78.39752,
+40.011496
 ]
 },
 "PRR_LUTZVILLE_PA": {
 "name": "Lutzville, Pa.",
 "p": [
--78.429657,
-40.013151
+-78.43492,
+40.00807
 ]
 },
 "PRR_BEDFORD_PA": {
@@ -4564,22 +4723,22 @@
 "PRR_EDGEWOOD_PA": {
 "name": "Edgewood, Pa.",
 "p": [
--79.885096,
-40.433366
+-79.885273,
+40.434225
 ]
 },
 "PRR_SWISSVALE_PA": {
 "name": "Swissvale, Pa.",
 "p": [
--79.886975,
-40.422332
+-79.886862,
+40.422665
 ]
 },
 "PRR_HAWKINS_RANKIN_PA": {
 "name": "Hawkins (Rankin), Pa.",
 "p": [
--79.875671,
-40.414056
+-79.87642,
+40.414163
 ]
 },
 "PRR_COPELAND_PA": {
@@ -4592,8 +4751,8 @@
 "PRR_BRADDOCK_PA": {
 "name": "Braddock, Pa.",
 "p": [
--79.864227,
-40.402295
+-79.86446,
+40.402476
 ]
 },
 "PRR_BESSEMER_PA": {
@@ -4627,8 +4786,8 @@
 "PRR_PITCAIRN_PA": {
 "name": "Pitcairn, Pa.",
 "p": [
--79.781237,
-40.400193
+-79.781579,
+40.400209
 ]
 },
 "PRR_TRAFFORD_PA": {
@@ -4690,8 +4849,8 @@
 "PRR_IRWIN_PA": {
 "name": "Irwin, Pa.",
 "p": [
--79.710193,
-40.335514
+-79.710737,
+40.335761
 ]
 },
 "PRR_LARIMER_PA": {
@@ -4837,22 +4996,22 @@
 "PRR_NADINE_PA": {
 "name": "Nadine, Pa.",
 "p": [
--79.868793,
-40.483018
+-79.874263,
+40.481849
 ]
 },
 "PRR_SANDY_CREEK_PA": {
 "name": "Sandy Creek, Pa.",
 "p": [
--79.850555,
-40.490099
+-79.853188,
+40.488199
 ]
 },
 "PRR_VERONA_PA": {
 "name": "Verona, Pa.",
 "p": [
--79.844373,
-40.509254
+-79.844543,
+40.508068
 ]
 },
 "PRR_EDGEWATER_PA": {
@@ -5131,113 +5290,113 @@
 "PRR_ASPINWALL_PA": {
 "name": "Aspinwall, Pa.",
 "p": [
--79.891637,
-40.486477
+-79.904108,
+40.488449
 ]
 },
 "PRR_BLAWNOX_PA": {
 "name": "Blawnox, Pa.",
 "p": [
--79.856935,
-40.494162
+-79.868073,
+40.488459
 ]
 },
 "PRR_GLENOVER_PA": {
 "name": "Glenover, Pa.",
 "p": [
--79.851053,
-40.505249
+-79.85539,
+40.495382
 ]
 },
 "PRR_HULTON_FERRY_PA": {
 "name": "Hulton Ferry, Pa.",
 "p": [
--79.847332,
-40.531723
+-79.851862,
+40.521104
 ]
 },
 "PRR_HARMARVILLE_PA": {
 "name": "Harmarville, Pa.",
 "p": [
--79.840389,
-40.536134
+-79.849846,
+40.527162
 ]
 },
 "PRR_CHESWICK_PA": {
 "name": "Cheswick, Pa.",
 "p": [
--79.805549,
-40.540387
+-79.82153,
+40.540206
 ]
 },
 "PRR_COLFAX_PA": {
 "name": "Colfax, Pa.",
 "p": [
--79.782958,
-40.53632
+-79.799333,
+40.538579
 ]
 },
 "PRR_SPRINGDALE_PA": {
 "name": "Springdale, Pa.",
 "p": [
--79.771607,
-40.542053
+-79.785959,
+40.536435
 ]
 },
 "PRR_WEST_NEW_KENSINGTON_PA": {
 "name": "West New Kensington, Pa.",
 "p": [
--79.773535,
-40.562801
+-79.770358,
+40.553649
 ]
 },
 "PRR_GLASSMERE_PA": {
 "name": "Glassmere, Pa.",
 "p": [
--79.778126,
-40.577075
+-79.775947,
+40.56829
 ]
 },
 "PRR_CREIGHTON_PA": {
 "name": "Creighton, Pa.",
 "p": [
--79.777167,
-40.584786
+-79.778126,
+40.577075
 ]
 },
 "PRR_WEST_TARENTUM_PA": {
 "name": "West Tarentum, Pa.",
 "p": [
--79.768807,
-40.594395
+-79.773244,
+40.590132
 ]
 },
 "PRR_TARENTUM_PA": {
 "name": "Tarentum, Pa.",
 "p": [
--79.758609,
-40.600151
+-79.763551,
+40.597743
 ]
 },
 "PRR_BRACKENRIDGE_PA": {
 "name": "Brackenridge, Pa.",
 "p": [
--79.740868,
-40.606708
+-79.743562,
+40.605839
 ]
 },
 "PRR_NATRONA_PA": {
 "name": "Natrona, Pa.",
 "p": [
--79.725967,
-40.613769
+-79.727633,
+40.611983
 ]
 },
 "PRR_FREEPORT_PA": {
 "name": "Freeport, Pa.",
 "p": [
--79.688252,
-40.671538
+-79.689584,
+40.671262
 ]
 },
 "PRR_BAGDAD_PA": {
@@ -6286,29 +6445,29 @@
 "PRR_INDIANA_HARBOR_EAST_CHICAGO_HAMMOND_IN": {
 "name": "Indiana Harbor (East Chicago, Hammond), Ind.",
 "p": [
--87.447563,
-41.651824
+-87.446339,
+41.650959
 ]
 },
 "PRR_WHITING_IN": {
 "name": "Whiting, Ind.",
 "p": [
--87.493058,
-41.682214
+-87.490605,
+41.680727
 ]
 },
 "PRR_SOUTH_CHICAGO_IN": {
 "name": "South Chicago, Ind.",
 "p": [
--87.552471,
-41.726193
+-87.549819,
+41.724335
 ]
 },
 "NYC_ENGLEWOOD_ILL": {
 "name": "Englewood, Ill.",
 "p": [
--87.630343,
-41.780886
+-87.626846,
+41.779072
 ]
 },
 "GN_CHICAGO_IL": {
@@ -9940,8 +10099,8 @@
 "LIRR_EAST_NEW_YORK_NY": {
 "name": "East New York, N.Y.",
 "p": [
--73.899484,
-40.675587
+-73.898361,
+40.675619
 ]
 },
 "LIRR_HOLBROOK_NY": {
@@ -10630,32 +10789,39 @@
 40.689276
 ]
 },
+"LIRR_LOCUST_MANOR_NY": {
+"name": "Locust Manor, N.Y.",
+"p": [
+-73.775685,
+40.681755
+]
+},
 "LIRR_GIBSON_NY": {
 "name": "Gibson, N.Y.",
 "p": [
--73.701844,
-40.650409
+-73.701821,
+40.652581
 ]
 },
 "LIRR_HEWLETT_NY": {
 "name": "Hewlett, N.Y.",
 "p": [
--73.703265,
-40.637922
+-73.70205,
+40.639382
 ]
 },
 "LIRR_WOODMERE_NY": {
 "name": "Woodmere, N.Y.",
 "p": [
--73.711978,
-40.632626
+-73.710534,
+40.633502
 ]
 },
 "LIRR_CEDARHURST_NY": {
 "name": "Cedarhurst, N.Y.",
 "p": [
--73.723925,
-40.623715
+-73.722602,
+40.624688
 ]
 },
 "LIRR_LAWRENCE_NY": {
@@ -10668,8 +10834,8 @@
 "LIRR_INWOOD_NY": {
 "name": "Inwood, N.Y.",
 "p": [
--73.741493,
-40.613336
+-73.740695,
+40.613639
 ]
 },
 "LIRR_FAR_ROCKAWAY_NY": {
@@ -10679,6 +10845,13 @@
 40.60787
 ]
 },
+"LIRR_WAVE_CREST_NY": {
+"name": "Wave Crest, N.Y.",
+"p": [
+-73.76098,
+40.600463
+]
+},
 "LIRR_EDGEMERE_NY": {
 "name": "Edgemere, N.Y.",
 "p": [
@@ -10686,11 +10859,18 @@
 40.596415
 ]
 },
+"LIRR_FRANK_AVENUE_NY": {
+"name": "Frank Avenue, N.Y.",
+"p": [
+-73.774603,
+40.593074
+]
+},
 "LIRR_ARVERNE_STRAITON_AVENUE_NY": {
 "name": "Arverne (Straiton Avenue), N.Y.",
 "p": [
--73.789539,
-40.592333
+-73.788585,
+40.592364
 ]
 },
 "LIRR_ARVERNE_67TH_STREET_NY": {
@@ -10700,11 +10880,81 @@
 40.590914
 ]
 },
+"LIRR_REGO_PARK_NY": {
+"name": "Rego Park, N.Y.",
+"p": [
+-73.866548,
+40.727593
+]
+},
+"LIRR_PARKSIDE_NY": {
+"name": "Parkside, N.Y.",
+"p": [
+-73.857426,
+40.711991
+]
+},
+"LIRR_BROOKLYN_MANOR_NY": {
+"name": "Brooklyn Manor, N.Y.",
+"p": [
+-73.846818,
+40.694211
+]
+},
 "LIRR_OZONE_PARK_NY": {
 "name": "Ozone Park, N.Y.",
 "p": [
 -73.842494,
 40.685509
+]
+},
+"LIRR_LONG_ISLAND_CITY_NY": {
+"name": "Long Island City, N.Y.",
+"p": [
+-73.957382,
+40.741139
+]
+},
+"LIRR_HUNTERSPOINT_AVENUE_NY": {
+"name": "Hunterspoint Avenue, N.Y.",
+"p": [
+-73.947103,
+40.742474
+]
+},
+"LIRR_PENNY_BRIDGE_NY": {
+"name": "Penny Bridge, N.Y.",
+"p": [
+-73.931056,
+40.728956
+]
+},
+"LIRR_HABERMAN_NY": {
+"name": "Haberman, N.Y.",
+"p": [
+-73.918281,
+40.725775
+]
+},
+"LIRR_FRESH_POND_NY": {
+"name": "Fresh Pond, N.Y.",
+"p": [
+-73.899034,
+40.71214
+]
+},
+"LIRR_GLENDALE_NY": {
+"name": "Glendale, N.Y.",
+"p": [
+-73.87818,
+40.706612
+]
+},
+"LIRR_RICHMOND_HILL_NY": {
+"name": "Richmond Hill, N.Y.",
+"p": [
+-73.832609,
+40.700713
 ]
 },
 "LIRR_ELMHURST_NY": {

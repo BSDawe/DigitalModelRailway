@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/prr_lines.py (the notes are with the transcriptions, timetables_prr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=L518px num= dir=down days="ex Sun" kind=passenger
+#train col=J707ax num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=J817ax num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,L518px,J707ax,J817ax
+0.0,"Long Island City, N.Y.|LIRR_LONG_ISLAND_CITY_NY",1,E,5.18p,7.41a,8.39a
+1.7,"Penny Bridge, N.Y.|LIRR_PENNY_BRIDGE_NY",0,E,5.24p,7.33a,8.35a
+2.4,"Haberman, N.Y.|LIRR_HABERMAN_NY",0,E,5.26p,7.29a,8.32a
+4.0,"Fresh Pond, N.Y.|LIRR_FRESH_POND_NY",0,E,5.32p,7.24a,8.29a
+5.1,"Glendale, N.Y.|LIRR_GLENDALE_NY",0,E,5.35p,7.19a,
+7.8,"Richmond Hill, N.Y.|LIRR_RICHMOND_HILL_NY",0,E,5.41p,7.13a,8.21a
+9.0,"Jamaica, N.Y.|LIRR_JAMAICA_NY",1,E,5.47p,7.07a,8.17a

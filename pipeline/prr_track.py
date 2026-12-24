@@ -11,11 +11,17 @@ FILES = [os.path.join(HERE, 'traces', *p) for p in (('prr', 'prr.geojson'), ('pr
 OWN = {'nylb': 'prr', 'cnj': 'prr', 'rdg': 'prr', 'wm': 'prr', 'cei': 'prr'}       # small pieces of railways not on the map yet; the New York & Long Branch was the P.R.R.'s and the Jersey Central's together
 # Brendan's corrections of 22 Dec 2026, on top of the importer's file
 DROP = {'Original route Philadelphia'}                            # Bala - Ardmore by the first line: abandoned in 1850
-NOPASS = [('Buffalo trackage rights', None), ('Bushwick Jct to Long Island City', None), ('Untitled Path', (-73.96, 40.735, -73.92, 40.755))]      # the Lower Montauk line and its yard lead: no way into the Pennsylvania Station tunnels, and no train of the tables on it
+NOPASS = [('Buffalo trackage rights', None), ('Untitled Path', (-73.96, 40.730, -73.92, 40.755))]      # the Lower Montauk line's yard lead: no way into the Pennsylvania Station tunnels
 COST = {n: 1.6 for n in ('Edgemoor to Newport', 'East Pittsburgh Branch', 'Wilmerding Branch', 'Wilmerding Branch existing', 'Allegheny Portage RR', 'Bolivar PA to Sheridan PA', 'LeMoyne PA to Marysville PA', 'Elloitt PA to Woods Run PA', 'Bradford OH to New Paris OH')}    # beside the main line: through trains keep to the main line
 BROAD = [-75.165469, 39.953025]                                    # Broad Street Station and Suburban Station at Brendan's points, each on its own tracks
 SUBURBAN = [-75.16675, 39.953972]
 UP = 'Philadelphia Broad St Station to West Philadelphia'          # 30th Street, upper level: east and west, into Broad Street and Suburban Station
+def _east_river():
+    A = {}
+    for f in json.load(open(os.path.join(HERE, 'traces', 'maritimes', 'nec.geojson')))['features']:
+        for k in ('536331', '388723', '388832'):
+            if f'FRA arc {k} ' in f['properties']['name']: A[k] = [q[:2] for q in f['geometry']['coordinates']]
+    return A['536331'] + A['388723'][1:] + [q for q in A['388832'][1:] if q[0] < -73.947]
 def _fix(f):
     n = f['properties'].get('name'); g = f['geometry']
     if n in DROP: return None
@@ -24,6 +30,9 @@ def _fix(f):
     if n == UP: c = [q[:2] for q in g['coordinates'] if q[0] < -75.1690]; f = dict(f, geometry=dict(type='LineString', coordinates=[BROAD] + c if c[0][0] > c[-1][0] else c + [BROAD]))
     if n == 'Suburban Station': c = [q[:2] for q in g['coordinates']]; c[0 if c[0][0] > c[-1][0] else -1] = SUBURBAN; f = dict(f, geometry=dict(type='LineString', coordinates=c))
     if n == 'York PA to LeMoyne PA': f = dict(f, geometry=dict(type='LineString', coordinates=[q for q in g['coordinates'] if q[1] < 40.2392]))      # into Harrisburg by Brendan's curve onto the bridge
+    if n == 'Sunnyside NY to Manhattan Transfer':                 # the East River tunnels on the surveyed line, the one the New Haven's trains have (Brendan, 23 Dec 2026: clean up): one alignment, from Penn Station to Hunterspoint Avenue
+        c = [q[:2] for q in g['coordinates']]; c = c if c[0][0] < c[-1][0] else c[::-1]; f = dict(f, geometry=dict(type='LineString', coordinates=[q for q in c if q[0] < -73.9945] + _east_river()))
+    if n == 'Bushwick Jct to Long Island City': f = dict(f, properties=dict(f['properties'], cost=1.03), geometry=dict(type='LineString', coordinates=[[-73.905671, 40.714484], [-73.906253, 40.714683]] + [q[:2] for q in g['coordinates'][1:]]))      # the Lower Montauk line: its end put on the track it leaves
     if n in COST: f = dict(f, properties=dict(f['properties'], cost=COST[n]))
     return f
 def features():
@@ -50,7 +59,10 @@ def levels(g, NAMES=NAMES, LOW=LOW, T=_T):
         if {UP, 'Suburban Station'} <= a | b and u[0] > _T.transform(-75.1715, 39.954)[0]: cut.append((u, v)); continue
         for p, q in ((a, b), (b, a)):
             if p & {UP, 'Market St to Grays Ferry'} and (q & LOW if LOW else q - {UP}): cut.append((u, v)); break
-    G.remove_edges_from(cut); return g
+    # the tunnels run under Long Island City: no way from them to the station there or to the Lower Montauk line (Brendan, 23 Dec 2026)
+    L = lambda s: any(n.startswith(('Bushwick Jct to Long Island City', 'Hunterspoint Avenue to Long Island City')) for n in s); S = {'Sunnyside NY to Manhattan Transfer'}
+    cut += [(u, v) for u, v, d in G.edges(data=True) if d['src'] == 'join' and (S & fid(u, v) and L(fid(v, u)) or S & fid(v, u) and L(fid(u, v)))]
+    G.remove_edges_from(set(cut)); return g
 def graph():
     h = hashlib.sha1(open(os.path.join(HERE, 'ab_lines.py'), 'rb').read() + open(__file__, 'rb').read())
     for fn in FILES:
