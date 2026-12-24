@@ -657,3 +657,4 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
   Built V384. Richelieu: Eastern Standard read; Chicoutimi times and the Monday Quebec arrival estimated; Chicoutimi wharf point approximate. Catalina: the P.E. boat trains not re-checked.
 - [x] The S.P. tables from sideways scans, second reading: done V500, all of them (some 30 corrected).
 - [x] Battle Mountain (W.P.) 7.6 km from the town: right. S.P. Table 15 eastbound prints "North Battle Mountain" too (V500).
+- [x] The Agulleit's order of calls and frequency, and the Nenana's miles: leave as built, "it's all very lightly supported simulation" (Brendan, 24 Dec 2026).

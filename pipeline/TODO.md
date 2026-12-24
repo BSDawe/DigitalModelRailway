@@ -57,8 +57,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
 
 ## Confirm (built one way meanwhile)
-- [ ] The Agulleit (Marshall - St. Michael): the order of calls through the delta is Claude's, by the river; weekly rather than fortnightly? Nenana - Marshall: 774 miles by the Alaska Railroad's table, 858 as
-  usually quoted (the hours are the same either way).
 - [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
 - [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. ones checked again, 24 Dec 2026.
