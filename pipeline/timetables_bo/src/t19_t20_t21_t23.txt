@@ -1,0 +1,362 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 19 (Wheeling - Parkersburg - Kenova), 20 (Wheeling - Akron - Cleveland), 21 (Ravenswood - Spencer), 23 (Millwood - Ripley; dated April 25, 1947 on the page).
+# 81 / 82 are mixed trains ("Mix."). 81 waits at Millwood 8.00 - 10.15 a.m., while its number's engine runs to Ripley and back as 61 / 62 (the times fit).
+# The Pittsburgh - Wheeling rows of 77, 33-73, 72 and 78-36 are Table 14's trains. The Charleston and Hinton rows are the C. & O. and the N. Y. C. beyond Huntington and Kenova: through sleeping cars and connections.
+# Clinton (Table 20) is a flag stop without times. Signs x, z, y, d, s: conditional stops.
+
+@table b19w Wheeling - Parkersburg
+@cols 77 73
+@days daily daily
+@start 11.40p 10.45a
+@section A E
+67.2 | Wheeling | 11.40 10.45
+71.6 | Benwood Junction | f11.51 10.55
+78.2 | Moundsville | 12.05 11.10
+86.4 | Lang | - f11.23
+94.0 | Clarington | - f11.37
+103.2 | Hannibal | - -
+104.6 | New Martinsville | 12.46 11.57
+110.0 | Paden City | d12.56 12.06
+114.5 | Sistersville | 1.06 12.18
+119.1 | Friendly | - 12.25
+123.5 | Bens Run | - f12.31
+131.4 | St. Mary's | 1.30 12.42
+141.9 | Waverly | - f1.01
+148.4 | Williamstown | 1.57 1.10
+156.2 | Vienna | - -
+161.0 | Parkersburg | 2.30 1.40
+
+@table b19e Parkersburg - Wheeling
+@cols 78 72
+@days daily daily
+@start 2.25a 3.00p
+@section A E
+161.0 | Parkersburg | 2.25 3.00
+156.2 | Vienna | - -
+148.4 | Williamstown | 2.46 3.25
+141.9 | Waverly | - f3.34
+131.4 | St. Mary's | 3.13 3.52
+123.5 | Bens Run | - f4.04
+119.1 | Friendly | - f4.10
+114.5 | Sistersville | 3.38 4.19
+110.0 | Paden City | d3.47 4.29
+104.6 | New Martinsville | 3.56 4.45
+103.2 | Hannibal | - -
+94.0 | Clarington | - f5.02
+86.4 | Lang | - f5.15
+78.2 | Moundsville | 4.35 5.32
+71.6 | Benwood Junction | 4.49 5.47
+67.2 | Wheeling | 5.00 6.00
+
+@table b19bw Parkersburg - Kenova
+@cols 77 731 73 M81
+@days daily Sun exSun exSun
+@start 2.45a 1.50p 1.50p 6.00a
+@section A E
+161.0 | Parkersburg | 2.45 1.50 1.50 6.00
+163.5 | Blennerhassett | - - - f6.10
+167.1 | Washington, W. Va. | - z2.01 z2.01 f6.15
+168.3 | Tallmans | - - - f6.17
+170.0 | Meldahls | - - - f6.19
+172.4 | New England | - f2.09 f2.09 f6.22
+174.6 | Harris Ferry | - - - f6.27
+176.8 | Lee Creek | - - - f6.29
+177.9 | Humphreys | - - - f6.31
+178.9 | Belleville | - f2.19 f2.19 6.40
+180.3 | Pond Creek | - - - f6.43
+182.0 | Lone Cedar | - f2.23 f2.23 f6.45
+183.3 | Neptune | - f2.25 f2.25 f6.48
+185.0 | Murrayville | - f2.28 f2.28 f6.50
+187.8 | Polk | - f2.33 f2.33 f7.00
+189.7 | Morgan | - - - f7.03
+191.2 | Portland | - f2.38 f2.38 f7.07
+191.9 | Sherman | - - - f7.09
+195.6 | Ravenswood | 3.43 2.47 2.47 7.30
+199.5 | Pleasant View | - f2.53 f2.53 f7.45
+201.3 | Hills Crossing | - - - f7.48
+202.7 | Willow Grove | - f2.58 f2.58 f7.50
+205.4 | Estar | - f3.02 f3.02 f7.55
+206.6 | Millwood ar | - f3.06 f3.06 8.00
+206.6 | Millwood lv | - f3.06 f3.06 10.15
+211.6 | Letart | - 3.14 3.14 10.30
+214.2 | Longdale | - - - f10.40
+217.2 | Graham | - f3.22 - f10.50
+220.4 | New Haven | - f3.27 f3.27 11.05
+222.1 | Hartford | - f3.30 f3.30 11.25
+224.9 | Mason City | 4.27 3.36 3.36 11.39
+226.6 | Clifton | - f3.39 - f11.42
+228.5 | West Columbia | - f3.42 - f11.44
+229.2 | Hallwood | - f3.43 - f11.46
+230.9 | Lakin | - f3.46 f3.46 f11.49
+235.4 | York | - f3.53 f3.53 f11.58
+239.9 | Point Pleasant | 4.53 4.05 4.05 12.43
+241.2 | Henderson | - - - f12.49
+245.5 | Gallipolis | - f4.15 f4.15 1.00
+251.4 | Ben Lomond | - f4.23 - f1.10
+252.7 | Hogsett | - f4.25 - f1.12
+254.8 | Apple Grove | - f4.28 - f1.17
+255.7 | Mercers Bottom | - f4.30 - f1.19
+257.3 | Ashton | - f4.32 - f1.22
+259.9 | Glenwood, W. Va. | - f4.36 - f1.27
+263.5 | Homestead | - f4.41 - f1.32
+265.2 | Crown City | - f4.43 - f1.38
+267.1 | Green Bottom | - f4.47 - f1.41
+268.3 | Millersport | - - - -
+270.0 | Lesage | - f4.51 - f1.47
+272.6 | Cox Landing | - f4.55 - f1.53
+278.5 | Guyandotte | - f5.03 - f2.18
+281.9 | Huntington | 6.08 5.25 5.25 2.40
+284.5 | West Huntington | - f5.35 - f2.50
+290.1 | Kenova | 6.40 5.45 5.45 3.05
+
+@table b19be Kenova - Parkersburg
+@cols 78 M82 72 720
+@days daily exSun exSun Sun
+@start 10.05p 5.40a 11.10a 11.10a
+@section A E
+290.1 | Kenova | 10.05 5.40 11.10 11.10
+284.5 | West Huntington | - f5.50 - f11.18
+281.9 | Huntington | 11.10 6.08 11.40 11.40
+278.5 | Guyandotte | - f6.18 - f11.47
+272.6 | Cox Landing | - f6.37 - f11.55
+270.0 | Lesage | - f6.41 - f11.59
+268.3 | Millersport | - - - -
+267.1 | Green Bottom | - f6.45 - f12.03
+265.2 | Crown City | - f6.52 - f12.06
+263.5 | Homestead | - f6.54 - f12.08
+259.9 | Glenwood, W. Va. | - f7.02 - f12.13
+257.3 | Ashton | - f7.07 - f12.16
+255.7 | Mercers Bottom | - f7.10 - f12.18
+254.8 | Apple Grove | - f7.12 - f12.20
+252.7 | Hogsett | - f7.17 - f12.23
+251.4 | Ben Lomond | - f7.20 - f12.25
+245.5 | Gallipolis | - 7.35 - f12.33
+241.2 | Henderson | - f7.43 - f12.39
+239.9 | Point Pleasant | 12.17 7.55 12.43 12.43
+235.4 | York | - f8.25 f12.53 f12.53
+230.9 | Lakin | - f8.32 - f1.00
+229.2 | Hallwood | - f8.40 - f1.03
+228.5 | West Columbia | - f8.42 - f1.04
+226.6 | Clifton | - f8.45 - f1.07
+224.9 | Mason City | 12.40 8.55 1.10 1.10
+222.1 | Hartford | - 9.20 x1.15 x1.15
+220.4 | New Haven | - 9.30 f1.18 f1.18
+217.2 | Graham | - f9.38 - f1.22
+214.2 | Longdale | - f9.42 - -
+211.6 | Letart | - 9.52 x1.30 x1.30
+206.6 | Millwood lv | - 10.15 f1.37 f1.37
+206.6 | Millwood ar | - 10.15 f1.37 f1.37
+205.4 | Estar | - f10.18 f1.39 f1.39
+202.7 | Willow Grove | - f10.30 - f1.42
+201.3 | Hills Crossing | - f10.33 - f1.44
+199.5 | Pleasant View | - f10.36 - f1.46
+195.6 | Ravenswood | 1.25 11.25 1.54 1.54
+191.9 | Sherman | - f11.31 - f1.59
+191.2 | Portland | - f11.32 f2.00 f2.00
+189.7 | Morgan | - f11.34 f2.02 f2.02
+187.8 | Polk | - f11.45 f2.05 f2.05
+185.0 | Murrayville | - f11.50 f2.09 f2.09
+183.3 | Neptune | - f11.52 d2.12 d2.12
+182.0 | Lone Cedar | - f11.54 f2.14 f2.14
+180.3 | Pond Creek | - f11.56 - f2.16
+178.9 | Belleville | - 12.10 f2.19 f2.19
+177.9 | Humphreys | - f12.13 - f2.21
+176.8 | Lee Creek | - f12.15 - f2.23
+174.6 | Harris Ferry | - f12.25 - f2.27
+172.4 | New England | - f12.29 - f2.31
+170.0 | Meldahls | - f12.32 - f2.36
+168.3 | Tallmans | - f12.35 - f2.38
+167.1 | Washington, W. Va. | - f12.50 - f2.40
+163.5 | Blennerhassett | - f12.55 - f2.45
+161.0 | Parkersburg | 2.15 1.10 2.50 2.50
+
+@table b20w Wheeling - Akron - Cleveland
+@cols 59 17
+@days exSun daily
+@start 4.50a 6.22a
+@section A E
+0.0 | Wheeling | 4.50 -
+4.4 | Benwood Junction | 5.02 -
+5.1 | Bellaire | 5.10 -
+9.5 | Bridgeport | 5.26 -
+14.6 | Blaine | - -
+18.0 | Barton | f5.39 -
+19.9 | Crescent | - -
+22.3 | Maynard | 5.46 -
+26.6 | Fairpoint | 5.59 -
+30.1 | Bannock | 6.06 -
+32.5 | Lafferty | 6.11 -
+36.4 | Flushing | 6.22 -
+40.6 | Holloway | 6.34 -
+44.6 | Piedmont | 6.41 -
+48.5 | Freeport | 6.51 -
+54.8 | Tippecanoe | 7.03 -
+59.6 | Stillwater | - -
+63.4 | Newport | - -
+65.9 | Uhrichsville | 7.21 -
+69.0 | Midvale | f7.30 -
+74.8 | New Philadelphia | 7.41 -
+77.7 | Dover | 7.47 -
+83.9 | Strasburg, Ohio | 8.04 -
+89.1 | Beach City | 8.12 -
+92.3 | Justus | f8.18 -
+100.1 | Massillon | 8.41 -
+103.9 | Crystal Springs | - -
+109.2 | Canal Fulton | 8.57 -
+112.4 | Warwick | 9.07 -
+113.1 | Clinton | - -
+119.3 | Barberton | 9.17 -
+126.7 | Akron (Union Station) | 9.40 -
+130.1 | Akron (Howard Street) | 9.52 6.22
+133.9 | Old Portage | - -
+136.6 | Botzum | - -
+138.1 | Ira | - -
+139.8 | Everett | - -
+142.7 | Peninsula | f10.12 -
+144.2 | Boston Mill | - -
+146.2 | Jaite | f10.18 -
+148.5 | Brecksville | - -
+151.3 | Alexanders | - -
+153.6 | South Park | f10.30 -
+156.1 | Willow | - -
+159.9 | Brooklyn | - -
+164.7 | Cleveland (Union Terminal) | 11.00 7.35
+
+@table b20e Cleveland - Akron - Wheeling
+@cols 58 18
+@days exSun daily
+@start 5.40p 8.15p
+@section A E
+164.7 | Cleveland (Union Terminal) | 5.40 8.15
+159.9 | Brooklyn | - -
+156.1 | Willow | - -
+153.6 | South Park | f6.09 -
+151.3 | Alexanders | - -
+148.5 | Brecksville | - -
+146.2 | Jaite | f6.21 -
+144.2 | Boston Mill | - -
+142.7 | Peninsula | f6.29 -
+139.8 | Everett | - -
+138.1 | Ira | - -
+136.6 | Botzum | - -
+133.9 | Old Portage | - -
+130.1 | Akron (Howard Street) | 6.50 9.20
+126.7 | Akron (Union Station) | 7.25 -
+119.3 | Barberton | 7.35 -
+113.1 | Clinton | - -
+112.4 | Warwick | 7.50 -
+109.2 | Canal Fulton | f7.55 -
+103.9 | Crystal Springs | - -
+100.1 | Massillon | 8.15 -
+92.3 | Justus | f8.28 -
+89.1 | Beach City | 8.34 -
+83.9 | Strasburg, Ohio | f8.44 -
+77.7 | Dover | 8.59 -
+74.8 | New Philadelphia | 9.05 -
+69.0 | Midvale | y9.14 -
+65.9 | Uhrichsville | 9.23 -
+63.4 | Newport | - -
+59.6 | Stillwater | f9.34 -
+54.8 | Tippecanoe | f9.41 -
+48.5 | Freeport | 9.53 -
+44.6 | Piedmont | f10.01 -
+40.6 | Holloway | 10.08 -
+36.4 | Flushing | 10.21 -
+32.5 | Lafferty | 10.29 -
+30.1 | Bannock | f10.34 -
+26.6 | Fairpoint | 10.40 -
+22.3 | Maynard | 10.49 -
+19.9 | Crescent | - -
+18.0 | Barton | f10.58 -
+14.6 | Blaine | - -
+9.5 | Bridgeport | 11.12 -
+5.1 | Bellaire | 11.22 -
+4.4 | Benwood Junction | 11.29 -
+0.0 | Wheeling | 11.40 -
+
+@table b21w Ravenswood - Spencer
+@cols 67
+@days exSun
+@start 3.10p
+@section A E
+0.0 | Ravenswood | 3.10
+0.5 | R. S. & G. Junction | -
+3.2 | Silverton | f3.24
+4.9 | Varners | f3.31
+6.3 | Crow Summit | f3.35
+7.9 | New Era | f3.40
+8.3 | Sandyville | f3.42
+10.0 | Murray | f3.47
+12.6 | Meadowdale | f3.57
+14.4 | Duncan | f4.01
+15.8 | Leroy | f4.06
+17.0 | Liverpool | f4.11
+18.8 | Sandy Summit | f4.19
+19.9 | Sun Flower | f4.22
+21.0 | Seaman | f4.25
+21.6 | Dukes | f4.27
+23.1 | Reedy | f4.38
+24.9 | Moores | f4.43
+27.1 | Billings | f4.54
+29.1 | Depue | f4.59
+30.0 | Barrs | f5.03
+31.8 | Nancy Run | f5.08
+33.1 | Spencer | 5.25
+
+@table b21e Spencer - Ravenswood
+@cols 68
+@days exSun
+@start 10.50a
+@section A E
+33.1 | Spencer | 10.50
+31.8 | Nancy Run | f10.53
+30.0 | Barrs | f10.57
+29.1 | Depue | f11.00
+27.1 | Billings | f11.10
+24.9 | Moores | f11.15
+23.1 | Reedy | 11.25
+21.6 | Dukes | f11.28
+21.0 | Seaman | f11.30
+19.9 | Sun Flower | f11.35
+18.8 | Sandy Summit | f11.45
+17.0 | Liverpool | 11.52
+15.8 | Leroy | f11.55
+14.4 | Duncan | f12.00
+12.6 | Meadowdale | f12.08
+10.0 | Murray | f12.16
+8.3 | Sandyville | 12.25
+7.9 | New Era | f12.30
+6.3 | Crow Summit | f12.37
+4.9 | Varners | f12.41
+3.2 | Silverton | f12.50
+0.5 | R. S. & G. Junction | -
+0.0 | Ravenswood | 1.10
+
+@table b23w Millwood - Ripley
+@cols 61
+@days exSun
+@start 8.15a
+@section A E
+0.0 | Millwood | 8.15
+1.9 | Cushings | f8.20
+2.7 | Cottageville | f8.25
+6.3 | Angerona | f8.38
+8.0 | Evans | f8.43
+9.0 | Wesley Church | f8.46
+9.8 | Parchment | f8.49
+12.3 | Ripley | 9.00
+
+@table b23e Ripley - Millwood
+@cols 62
+@days exSun
+@start 9.30a
+@section A E
+12.3 | Ripley | 9.30
+9.8 | Parchment | f9.38
+9.0 | Wesley Church | f9.40
+8.0 | Evans | f9.44
+6.3 | Angerona | f9.51
+2.7 | Cottageville | f10.02
+1.9 | Cushings | f10.07
+0.0 | Millwood | 10.15
+

@@ -1,0 +1,150 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 8 (Cumberland - Pittsburgh) and 9 (Pittsburgh - Versailles locals). Table 11 (Hancock - Berkeley Springs) is a motor coach.
+# Trains to and from the P. & L. E. Station run over the Pittsburgh & Lake Erie between McKeesport and Pittsburgh (and on to New Castle, Table 13); 79, 80, 32, 158, 140, 141, 147, 747 use the B. & O. Station.
+# Signs: s stops on notice to receive (5, 25: McKeesport, Connellsville, Cumberland); S Sunday only; n, p, t, v, z, d conditional. 158 goes on as 70 to Fairmont (Table 15).
+# 149, 157, 152 and 160 do not run on the Fourth of July (a Sunday in 1948).
+
+@table b08w Cumberland - Pittsburgh
+@cols 17 15 19 25 5 9 141 21 747 147 79 7
+@days daily daily daily daily daily daily exSun daily Sun exSun daily daily
+@start 11.45p 10.38p 9.03p 7.47p 7.36p 4.31p 4.25p 1.15p 8.30a 4.55a 3.10a 2.13a
+@section A E
+0.0 | Cumberland | 11.45 10.38 9.03 s7.47 s7.36 4.31 - 1.15 - - 3.10 2.13
+6.1 | Ellerslie | - - - - - - - - - - - -
+8.9 | Cook's Mills | - - - - - - - - - - - -
+13.8 | Hyndman | 12.06 - - - - - - f1.34 - - - -
+16.0 | Hoblitzell | - - - - - - - - - - - -
+19.4 | Fairhope | - - - - - - - - - - - -
+23.3 | Glencoe | - - - - - - - f1.56 - - - -
+26.1 | Philson | - - - - - - - - - - - -
+29.9 | Mance | - - - - - - - - - - - -
+33.2 | Sand Patch | - - - - - - - f2.20 - - - -
+34.2 | Keystone | - - - - - - - - - - - -
+37.0 | Meyersdale | - - - - - 5.34 - 2.29 - - - 3.16
+38.3 | Salisbury Junction | - - - - - - - - - - - -
+41.9 | Garrett | - - - - - - - f2.41 - - - -
+44.7 | Atlantic | - - - - - - - - - - - -
+48.8 | Rockwood | - - - - - 5.53 - 2.56 - - - 3.36
+53.1 | Casselman | - - - - - - - - - - - -
+55.8 | Markleton | - - - - - - - - - - - -
+57.1 | Pinkerton | - - - - - - - - - - - -
+63.3 | Ursina | - - - - - - - - - - - -
+65.2 | Confluence | - - - - - f6.17 - 3.23 - - - 4.01
+70.2 | Bidwell | - - - - - - - - - - - -
+75.4 | Ohio Pyle | - f12.31 - - - - - - - - - -
+78.0 | Kaufmann | - - - - - - - - - - - -
+84.8 | Indian Creek | - - - - - - - - - - - -
+92.2 | Connellsville ar | 2.06 1.00 11.23 - - 6.57 - 4.09 - - 5.35 4.41
+92.2 | Connellsville lv | 2.11 1.05 11.27 s10.04 s9.52 7.02 4.25 4.14 8.30 4.55 5.40 4.47
+94.6 | Broad Ford | - - - - - - 4.29 - f8.34 f4.59 - -
+97.6 | Dawson | - - - - - - f4.34 - f8.39 f5.04 - -
+104.9 | Layton | - - - - - - f4.45 - f8.50 f5.16 - -
+108.2 | Banning | - - - - - - f4.52 - f8.55 f5.23 - -
+109.1 | Jacobs Creek | - - - - - - f4.55 - f8.58 f5.25 - -
+111.0 | Smithton | - - - - - - f4.59 - f9.02 f5.30 - -
+112.5 | Fitz Henry | - - - - - - f5.02 - f9.05 f5.33 - -
+116.9 | West Newton | - - - - - - 5.12 f4.45 9.14 5.44 - -
+120.8 | Suter | - - - - - - f5.19 - f9.21 f5.52 - -
+122.2 | Scott Haven | - - - - - - f5.21 - f9.24 f5.56 - -
+124.9 | Shaner | - - - - - - f5.25 - f9.29 f6.02 - -
+127.6 | Coulter | - - - - - - f5.29 - f9.38 f6.11 - -
+132.4 | Versailles | - - - - - - f5.36 - 9.49 6.24 - -
+135.3 | McKeesport | 3.08 - 12.24 s10.58 s10.42 8.00 5.45 5.12 10.00 6.34 p6.40 5.43
+139.3 | Bessemer | - - - - - - f5.54 - - - - -
+140.3 | Braddock (P. & L. E.) | - - - - - n8.10 - p5.22 - - - n5.54
+140.5 | Braddock (B. & O.) | - - - - - - 5.58 - 10.13 6.48 p6.55 -
+141.2 | Rankin | - - - - - - f6.00 - f10.15 f6.50 - -
+145.4 | Glenwood | - - - - - - - - - - - -
+146.2 | Hazelwood | - - - - - - 6.08 - 10.24 7.00 - -
+150.1 | Pittsburgh (P. & L. E. Station) | 3.35 2.28 12.51 11.25 11.10 8.30 - 5.40 - - - 6.15
+150.1 | Pittsburgh (B. & O. Station) | - - - - - - 6.20 - 10.35 7.10 7.20 -
+
+@table b08e Pittsburgh - Cumberland
+@cols 18 20 26 6 140 8 22 32 158 10 80
+@days daily daily daily daily exSun daily daily daily daily daily daily
+@start 12.08a 1.12a 1.41a 1.51a 6.00a 8.20a 10.40a 2.00p 4.20p 10.43p 11.50p
+@section A E
+150.1 | Pittsburgh (B. & O. Station) | - - - - 6.00 - - 2.00 4.20 - 11.50
+150.1 | Pittsburgh (P. & L. E. Station) | 12.08 1.12 1.41 1.51 - 8.20 10.40 - - 10.43 -
+146.2 | Hazelwood | - - - - 6.08 - - - 4.28 - -
+145.4 | Glenwood | - - - - 6.10 - - - f4.30 - -
+141.2 | Rankin | - - - - f6.18 - - - f4.38 - -
+140.5 | Braddock (B. & O.) | - - - - 6.21 - - 2.16 4.40 - 12.08
+140.3 | Braddock (P. & L. E.) | - - - - - t8.36 t10.58 - - t11.01 -
+139.3 | Bessemer | - - - - f6.24 - - - - - -
+135.3 | McKeesport | 12.34 d1.38 z2.08 v2.18 6.38 8.50 11.09 2.27 4.52 11.13 12.20
+132.4 | Versailles | - - - - f6.47 - - - f5.00 - -
+127.6 | Coulter | - - - - f6.55 - - - f5.08 - -
+124.9 | Shaner | - - - - f7.02 - - - f5.15 - -
+122.2 | Scott Haven | - - - - 7.08 - - - S5.20 - -
+120.8 | Suter | - - - - f7.11 - - - f5.23 - -
+116.9 | West Newton | - - - - 7.20 f9.15 11.34 2.55 5.34 11.38 -
+112.5 | Fitz Henry | - - - - f7.29 - - - f5.42 - -
+111.0 | Smithton | - - - - 7.33 - - - 5.47 - -
+109.1 | Jacobs Creek | - - - - f7.36 - - - f5.51 - -
+108.2 | Banning | - - - - f7.38 - - - f5.53 - -
+104.9 | Layton | - - - - 7.46 - - - f6.01 - -
+97.6 | Dawson | - - - - 7.57 - - 3.24 6.15 - -
+94.6 | Broad Ford | - - - - f8.04 - - - f6.23 - -
+92.2 | Connellsville lv | 1.33 2.34 3.02 - 8.10 9.47 12.08 3.40 6.30 12.11 1.20
+92.2 | Connellsville ar | 1.38 2.37 3.05 - - 9.52 12.13 3.50 - 12.16 1.25
+84.8 | Indian Creek | - - - - - - - f4.00 - - -
+78.0 | Kaufmann | - - - - - - - - - - -
+75.4 | Ohio Pyle | - - - - - - - f4.18 - - -
+70.2 | Bidwell | - - - - - - - - - - -
+65.2 | Confluence | - - - - - - 12.49 4.34 - - -
+63.3 | Ursina | - - - - - - - - - - -
+57.1 | Pinkerton | - - - - - - - - - - -
+55.8 | Markleton | - - - - - - - f4.54 - - -
+53.1 | Casselman | - - - - - - - - - - -
+48.8 | Rockwood | - - - - - 10.51 1.18 5.10 - 1.23 -
+44.7 | Atlantic | - - - - - - - - - - -
+41.9 | Garrett | - - - - - - 1.28 5.21 - - -
+38.3 | Salisbury Junction | - - - - - - - - - - -
+37.0 | Meyersdale | - - - - - 11.12 1.42 5.37 - 1.47 -
+34.2 | Keystone | - - - - - - - - - - -
+33.2 | Sand Patch | - - - - - - - - - - -
+29.9 | Mance | - - - - - - - - - - -
+26.1 | Philson | - - - - - - - - - - -
+23.3 | Glencoe | - - - - - - - f6.04 - - -
+19.4 | Fairhope | - - - - - - - - - - -
+16.0 | Hoblitzell | - - - - - - - - - - -
+13.8 | Hyndman | - - - - - - - 6.22 - 2.29 -
+8.9 | Cook's Mills | - - - - - - - - - - -
+6.1 | Ellerslie | - - - - - - - - - - -
+0.0 | Cumberland | 4.03 4.55 5.17 5.29 - 12.12 2.42 6.50 - 2.50 3.50
+
+@table b09w Versailles - Pittsburgh
+@cols 167 165 163 161 159 157 149 145
+@days exSun exSun exSun exSun exSun exSun exSun exSun
+@start 6.20p 4.40p 3.05p 1.35p 11.40a 9.05a 7.25a 6.00a
+@section A E
+0.0 | Versailles | 6.20 4.40 3.05 1.35 11.40 9.05 7.25 6.00
+1.1 | Christy Park | f6.23 f4.43 f3.08 f1.38 f11.43 f9.08 f7.28 f6.03
+2.9 | McKeesport | 6.28 4.48 3.13 1.44 11.48 9.14 7.35 6.10
+4.1 | Riverton | 6.30 f4.50 - f1.46 f11.50 f9.16 f7.37 f6.13
+5.5 | Demmler | f6.32 - f3.18 f1.49 f11.52 f9.19 f7.43 f6.15
+6.9 | Bessemer | f6.35 f4.56 f3.21 f1.52 f11.56 f9.23 - f6.19
+8.0 | Braddock (B. & O.) | 6.38 4.59 3.24 1.55 11.58 9.25 7.46 6.22
+8.7 | Rankin | f6.40 f5.00 f3.25 f1.57 f12.00 f9.27 f7.48 6.25
+12.9 | Glenwood | 6.47 f5.07 3.32 2.04 f12.07 9.34 - 6.32
+13.7 | Hazelwood | 6.49 5.09 3.34 2.06 12.09 9.36 7.56 6.34
+17.6 | Pittsburgh (B. & O. Station) | 7.00 5.20 3.45 2.15 12.20 9.45 8.05 6.45
+
+@table b09e Pittsburgh - Versailles
+@cols 148 150 152 154 156 160 162 164
+@days exSun exSun exSun exSun exSun exSun exSun exSun
+@start 7.10a 10.30a 12.01p 2.05p 3.40p 5.00p 5.30p 8.15p
+@section A E
+17.6 | Pittsburgh (B. & O. Station) | 7.10 10.30 12.01 2.05 3.40 5.00 5.30 8.15
+13.7 | Hazelwood | 7.17 10.37 12.07 2.12 - 5.08 5.36 8.23
+12.9 | Glenwood | 7.19 10.39 12.09 2.14 - 5.10 - 8.25
+8.7 | Rankin | f7.26 f10.46 f12.16 2.21 3.53 f5.17 5.45 f8.33
+8.0 | Braddock (B. & O.) | 7.28 10.48 12.18 2.23 3.55 5.19 5.47 8.35
+6.9 | Bessemer | f7.31 f10.51 f12.21 f2.26 - f5.22 f5.50 f8.38
+5.5 | Demmler | f7.35 f10.55 - f2.29 - f5.26 - f8.42
+4.1 | Riverton | - - f12.26 f2.31 - f5.28 f5.55 f8.45
+2.9 | McKeesport | 7.40 11.00 12.28 2.34 4.05 5.32 5.58 8.49
+1.1 | Christy Park | d7.47 d11.07 d12.33 d2.39 d4.11 d5.38 d6.04 d8.55
+0.0 | Versailles | 7.50 11.10 12.35 2.43 4.14 5.40 6.07 9.00
+

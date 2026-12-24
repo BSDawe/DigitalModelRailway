@@ -1,0 +1,296 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 25 (Pittsburgh - East Salamanca - Buffalo and Rochester), 27 (Punxsutawney - Indiana), 28 (Addison - Galeton), 30 (Rochester - Perry).
+# 50 / 150 and 52 / 152 divide at East Salamanca, 51 / 151 and 53 / 153 unite there. 67 and 68 run Rochester - Perry (the main line part in Table 25). Local trains Pittsburgh - Butler: Table 34, to come.
+# 211, 212, 215, 216 are motor trains (signed so). Signs b (150), c, z, d, a: conditional stops or Sunday flag stops; b also for the natural sign (daily except Sunday), 151 and 152 at D. L. & W. Junction.
+# Table 29 (Genesee Dock - Cobourg, the Ontario Car Ferry, daily June 30 - September 12): on the map already (locf).
+
+@table b25w Pittsburgh - East Salamanca - Buffalo
+@cols 52 50 60
+@days daily daily exSun
+@start 9.05a 9.00p 6.30a
+@section A E
+0.0 | Pittsburgh (B. & O. Station) | 9.05 9.00 -
+52.4 | Butler | 10.52 10.41 -
+55.2 | East Butler | - - -
+62.6 | Fenelton | f11.09 - -
+67.5 | Craigsville | f11.17 - -
+72.5 | Cowan | f11.26 - -
+80.0 | East Mosgrove | - - -
+94.6 | Dayton, Pa. | 12.03 f11.47 -
+105.8 | Hamilton, Pa. | - - -
+108.0 | Valier | f12.22 - -
+113.5 | Punxsutawney | 12.37 12.20 -
+120.0 | Big Run | 12.48 - -
+127.8 | Sykesville, Pa. | 12.59 - -
+128.9 | Stanley | - - -
+134.9 | Du Bois ar | 1.12 12.50 -
+134.9 | Du Bois lv | 1.23 1.10 6.30
+137.0 | Falls Creek | 1.28 - 6.37
+143.0 | Lanes Mills | - - f6.48
+145.4 | Brockway | 1.44 f1.31 6.54
+155.0 | Carman | - - f7.08
+162.7 | Ridgway | 2.17 2.06 7.21
+170.4 | Johnsonburg | 2.34 2.29 7.34
+175.6 | Ketner | - - -
+180.7 | Rasselas | - - f7.55
+186.3 | Hutchins | - - -
+191.8 | Mt. Jewett | 3.14 3.15 8.13
+200.7 | Backus | - - -
+203.2 | Bingham | - - f8.27
+215.7 | Bradford | 3.55 3.59 8.50
+221.0 | Limestone | - - f8.57
+231.7 | East Salamanca ar | 4.16 4.21 9.11
+231.7 | East Salamanca lv | 4.24 4.49 9.15
+236.2 | Great Valley | - - f9.22
+240.6 | Ellicottville | f4.37 f5.02 9.28
+245.0 | Ashford | - - f9.34
+251.3 | West Valley | 4.53 f5.20 9.44
+260.6 | Springville | 5.11 5.42 10.01
+264.1 | East Concord | - f5.50 10.07
+268.7 | Glenwood, N. Y. | - f5.58 10.13
+271.0 | Colden | - f6.02 f10.16
+276.0 | West Falls | - f6.10 f10.23
+276.9 | Jewettville | - f6.14 f10.25
+278.0 | Loveland, N. Y. | - - f10.27
+281.2 | Orchard Park | f5.40 f6.21 10.32
+287.5 | Lackawanna | - - f10.42
+292.5 | Buffalo (D. L. & W. Station) | 6.05 6.50 11.00
+
+@table b25e Buffalo - East Salamanca - Pittsburgh
+@cols 51 53 61
+@days daily daily exSun
+@start 11.10a 10.50p 5.00p
+@section A E
+292.5 | Buffalo (D. L. & W. Station) | 11.10 10.50 5.00
+287.5 | Lackawanna | - - f5.13
+281.2 | Orchard Park | f11.32 - 5.24
+278.0 | Loveland, N. Y. | - - f5.40
+276.9 | Jewettville | f11.39 - f5.42
+276.0 | West Falls | f11.41 - 5.44
+271.0 | Colden | f11.49 - f5.51
+268.7 | Glenwood, N. Y. | f11.53 - f5.55
+264.1 | East Concord | f12.02 - f6.01
+260.6 | Springville | 12.10 11.42 6.06
+251.3 | West Valley | f12.28 - 6.23
+245.0 | Ashford | - - f6.34
+240.6 | Ellicottville | f12.50 z12.14 6.40
+236.2 | Great Valley | - - f6.47
+231.7 | East Salamanca lv | 1.04 12.26 6.54
+231.7 | East Salamanca ar | 1.15 12.49 6.59
+221.0 | Limestone | - - f7.13
+215.7 | Bradford | 1.40 1.16 7.25
+203.2 | Bingham | - - f7.47
+200.7 | Backus | - - -
+191.8 | Mt. Jewett | 2.18 1.57 8.03
+186.3 | Hutchins | - - -
+180.7 | Rasselas | - - f8.19
+175.6 | Ketner | - - -
+170.4 | Johnsonburg | 2.58 2.38 8.38
+162.7 | Ridgway | 3.14 3.00 8.52
+155.0 | Carman | - - f9.03
+145.4 | Brockway | 3.42 d3.25 9.18
+143.0 | Lanes Mills | - - -
+137.0 | Falls Creek | f3.56 - f9.31
+134.9 | Du Bois lv | 4.06 3.50 9.40
+134.9 | Du Bois ar | 4.13 4.02 -
+128.9 | Stanley | - - -
+127.8 | Sykesville, Pa. | 4.27 - -
+120.0 | Big Run | 4.35 - -
+113.5 | Punxsutawney | 4.51 4.37 -
+108.0 | Valier | f5.00 - -
+105.8 | Hamilton, Pa. | - - -
+94.6 | Dayton, Pa. | 5.21 5.05 -
+80.0 | East Mosgrove | - - -
+72.5 | Cowan | f6.00 - -
+67.5 | Craigsville | f6.08 - -
+62.6 | Fenelton | f6.21 - -
+55.2 | East Butler | - - -
+52.4 | Butler | 6.50 6.25 -
+0.0 | Pittsburgh (B. & O. Station) | 8.35 8.05 -
+
+@table b25rw East Salamanca - Rochester
+@cols 152 150 68
+@days daily daily exSun
+@start 4.26p 4.44a 9.28a
+@section A E
+231.7 | East Salamanca | 4.26 4.44 -
+236.2 | Great Valley | f4.34 - -
+240.6 | Ellicottville | 4.41 f4.57 -
+245.0 | Ashford | f4.48 - -
+255.3 | Machias | 5.02 f5.18 -
+258.7 | Elton | f5.08 - -
+262.7 | Farmersville | 5.14 b5.28 -
+267.0 | Freedom | 5.21 b5.34 -
+272.4 | Eagle | f5.28 f5.41 -
+275.5 | Bliss | 5.33 5.47 -
+280.7 | Hardys | f5.42 - -
+284.3 | Gainesville | 5.51 6.04 -
+288.7 | Silver Lake Junction | f5.58 - 9.28
+290.4 | Rock Glen | c6.01 - f9.31
+294.9 | Warsaw | 6.10 6.20 9.37
+300.5 | Wyoming | 6.17 f6.27 9.44
+303.0 | Pearl Creek | - f6.30 f9.48
+305.6 | Pavilion | 6.23 f6.34 9.51
+309.3 | D. L. & W. Junction | b6.28 - f9.56
+313.4 | LeRoy | 6.36 6.45 10.03
+317.0 | Lime Rock | - - -
+319.5 | P. & L. Junction | - - -
+320.4 | Mumford | 6.51 6.56 10.13
+324.4 | Garbutt | - f7.01 f10.18
+326.7 | Scottsville | 7.03 7.05 10.22
+331.0 | Brookdale | - - -
+336.8 | Lincoln Park | 7.18 7.20 10.40
+338.6 | Rochester (Main Street) | 7.25 7.25 10.45
+
+@table b25re Rochester - East Salamanca
+@cols 151 153 67
+@days daily daily exSun
+@start 10.00a 9.50p 4.45p
+@section A E
+338.6 | Rochester (Main Street) | 10.00 9.50 4.45
+336.8 | Lincoln Park | 10.05 9.55 4.50
+331.0 | Brookdale | - - f4.58
+326.7 | Scottsville | 10.22 f10.08 5.04
+324.4 | Garbutt | - - f5.08
+320.4 | Mumford | 10.31 f10.17 5.16
+319.5 | P. & L. Junction | - - -
+317.0 | Lime Rock | - - f5.23
+313.4 | LeRoy | 10.45 10.30 5.34
+309.3 | D. L. & W. Junction | b10.51 - 5.40
+305.6 | Pavilion | f10.56 f10.41 5.45
+303.0 | Pearl Creek | - - f5.50
+300.5 | Wyoming | f11.03 a10.49 5.55
+294.9 | Warsaw | 11.12 10.56 6.10
+290.4 | Rock Glen | - - f6.17
+288.7 | Silver Lake Junction | f11.21 - 6.25
+284.3 | Gainesville | 11.29 f11.14 -
+280.7 | Hardys | f11.35 - -
+275.5 | Bliss | 11.43 f11.28 -
+272.4 | Eagle | f11.49 - -
+267.0 | Freedom | 11.56 f11.41 -
+262.7 | Farmersville | f12.05 f11.47 -
+258.7 | Elton | f12.11 - -
+255.3 | Machias | f12.17 f11.57 -
+245.0 | Ashford | f12.33 - -
+240.6 | Ellicottville | 12.39 f12.18 -
+236.2 | Great Valley | f12.46 - -
+231.7 | East Salamanca | 12.53 12.30 -
+
+@table b30w Silver Lake Junction - Perry
+@cols 67
+@days exSun
+@start 6.25p
+@section A E
+49.9 | Silver Lake Junction | 6.25
+51.2 | Silver Springs | 6.29
+52.3 | Chace | -
+54.5 | Fairview | f6.33
+55.5 | Epworth Inn | -
+55.8 | Silver Lake | f6.40
+56.2 | Walkers | -
+57.6 | Perry | 6.50
+
+@table b30e Perry - Silver Lake Junction
+@cols 68
+@days exSun
+@start 9.05a
+@section A E
+57.6 | Perry | 9.05
+56.2 | Walkers | -
+55.8 | Silver Lake | f9.10
+55.5 | Epworth Inn | -
+54.5 | Fairview | f9.12
+52.3 | Chace | -
+51.2 | Silver Springs | 9.22
+49.9 | Silver Lake Junction | 9.28
+
+@table b27w Punxsutawney - Indiana
+@cols 211 215
+@days exSun exSun
+@start 7.20a 2.30p
+@section A E
+0.0 | Punxsutawney | 7.20 2.30
+1.9 | Riker | 7.26 2.36
+2.9 | Cloe | 7.29 2.39
+5.0 | Rossiter | 7.35 2.45
+6.6 | Juneau | 7.39 2.50
+9.3 | Locust | f7.44 f2.56
+12.7 | Savan | 7.50 3.02
+15.9 | Oak Tree | f7.55 f3.07
+18.9 | Marion Center | 8.02 3.15
+22.5 | Home | 8.08 3.21
+24.5 | Kimmel | f8.12 f3.25
+27.1 | Chambersville | 8.15 3.28
+28.5 | Cummings | f8.18 f3.31
+29.5 | Creekside | 8.21 3.34
+31.2 | Ernest | 8.25 3.38
+36.1 | Indiana | 8.35 3.50
+
+@table b27e Indiana - Punxsutawney
+@cols 212 216
+@days exSun exSun
+@start 9.00a 4.10p
+@section A E
+36.1 | Indiana | 9.00 4.10
+31.2 | Ernest | 9.09 4.18
+29.5 | Creekside | 9.13 4.22
+28.5 | Cummings | f9.16 -
+27.1 | Chambersville | 9.19 4.27
+24.5 | Kimmel | f9.23 f4.32
+22.5 | Home | 9.28 4.36
+18.9 | Marion Center | 9.35 4.42
+15.9 | Oak Tree | f9.40 f4.47
+12.7 | Savan | 9.46 4.52
+9.3 | Locust | f9.54 f4.59
+6.6 | Juneau | 10.00 5.05
+5.0 | Rossiter | 10.04 5.08
+2.9 | Cloe | 10.08 5.12
+1.9 | Riker | 10.17 5.20
+0.0 | Punxsutawney | 10.25 5.25
+
+@table b28w Addison - Galeton
+@cols 79
+@days daily
+@start 4.45p
+@section A E
+0.0 | Addison | 4.45
+4.9 | Freeman | f4.55
+6.8 | Van Vleet | f5.01
+8.9 | Nichols | f5.05
+14.2 | Elkland | 5.18
+15.9 | Osceola | 5.23
+21.2 | Knoxville | 5.35
+24.0 | Phillips | f5.41
+24.9 | Cowanesque | 5.45
+27.0 | Westfield | 5.49
+31.0 | Sabinsville | 5.59
+35.6 | Davis | f6.11
+40.3 | Gaines | 6.20
+41.2 | Gaines Junction | 6.23
+41.4 | Watrous | 6.24
+45.2 | Galeton (Bridge Street) | f6.38
+45.8 | Galeton | 6.40
+
+@table b28e Galeton - Addison
+@cols 78
+@days daily
+@start 1.00p
+@section A E
+45.8 | Galeton | 1.00
+45.2 | Galeton (Bridge Street) | 1.01
+41.4 | Watrous | 1.11
+41.2 | Gaines Junction | 1.12
+40.3 | Gaines | 1.15
+35.6 | Davis | f1.24
+31.0 | Sabinsville | 1.36
+27.0 | Westfield | 1.46
+24.9 | Cowanesque | 1.52
+24.0 | Phillips | f1.55
+21.2 | Knoxville | 2.03
+15.9 | Osceola | 2.14
+14.2 | Elkland | 2.20
+8.9 | Nichols | f2.34
+6.8 | Van Vleet | f2.39
+4.9 | Freeman | f2.44
+0.0 | Addison | 3.00
+

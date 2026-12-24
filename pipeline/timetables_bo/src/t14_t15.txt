@@ -1,0 +1,265 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Tables 14 (Pittsburgh - Wheeling - Columbus - Cincinnati) and 15 (Connellsville - Fairmont - Grafton).
+# 77 and 72 go on from and to Wheeling by Table 19 (Kenova); 33 / 36 carry its cars too. 70 comes from Pittsburgh as 158 (Table 8); 66 connects with 8 and 65 with 9 at Connellsville.
+# Signs v, V, t, j, p, d: conditional stops.
+
+@table b14w Pittsburgh - Wheeling - Columbus - Cincinnati
+@cols 35 77 45 33
+@days daily daily daily daily
+@start 10.10p 9.05p 6.30p 8.15a
+@section A E
+0.0 | Pittsburgh (B. & O. Station) | 10.10 9.05 - 8.15
+3.9 | Hazelwood | - - - -
+4.7 | Glenwood | - - - -
+9.2 | Willock | - - - -
+11.9 | Bruceton | - - - -
+13.8 | Cochran's Mill | - - - -
+15.0 | Snowden | - - - -
+17.8 | Finleyville | - f9.41 - -
+19.9 | Anderson | - - - -
+22.8 | Thomas | - - - -
+24.3 | Gilkeson | - - - -
+27.5 | Wylandville | - - - -
+28.4 | Eighty Four | - - - -
+29.1 | Clokey | - - - -
+31.2 | Zediker | - - - -
+35.2 | Washington, Pa. | 11.11 10.25 - 9.23
+36.3 | West Washington | - - - -
+39.5 | Duvall | - - - -
+42.9 | Taylorstown | - - - -
+46.5 | Claysville | f11.30 f10.47 - -
+49.3 | Vienna | - - - -
+52.9 | West Alexander | - f11.00 - -
+57.5 | Point Mills | - - - -
+58.2 | Roneys Point | - - - -
+60.7 | Triadelphia | - - - -
+62.5 | Elm Grove | - f11.18 - f10.14
+67.2 | Wheeling ar | 12.10 11.30 - 10.25
+67.2 | Wheeling lv | 12.20 - 6.30 10.40
+71.6 | Benwood Junction | 12.32 - 6.42 10.53
+72.3 | Bellaire | 12.44 - 6.52 11.02
+76.5 | Neffs | - - - -
+81.3 | Glencoe, Ohio | - - - -
+84.6 | Warnock | - - - -
+88.2 | Lamira | - - - -
+90.8 | Belmont | - - - -
+92.8 | Bethesda | - - - v11.36
+95.3 | Speidel | - - - -
+97.2 | Tacoma | - - - -
+98.9 | Barnesville | 1.25 - 7.33 11.48
+105.5 | Eldon | - - - -
+107.2 | Quaker City | - - - f12.00
+109.1 | Salesville | - - - -
+113.4 | Gibson | - - - -
+115.9 | Lore City | - - f8.01 f12.15
+124.1 | Cambridge | 2.03 - 8.23 12.29
+132.9 | New Concord | - - d8.36 12.42
+136.3 | Norwich | - - - -
+143.3 | Sonora | - - - -
+150.8 | Zanesville | 2.48 - 9.17 1.14
+154.3 | Dillon | - - - -
+159.4 | Pleasant Valley | - - - -
+165.9 | Toboso | - - - -
+176.0 | Newark, Ohio ar | 3.27 - 9.55 1.47
+176.0 | Newark, Ohio lv | 3.34 - - 1.52
+180.2 | Heath | - - - -
+182.8 | Kylesburg | - - - -
+187.4 | Outville | - - - -
+191.7 | Pataskala | - - - -
+195.7 | Summit | - - - -
+199.0 | Black Lick | - - - -
+200.8 | Taylor | - - - -
+204.4 | East Columbus | - - - -
+209.2 | Columbus ar | 4.17 - - 2.32
+209.2 | Columbus lv | 4.33 - - 2.45
+211.4 | Columbus (Broad Street) | - - - -
+214.3 | Briggsdale | - - - -
+217.8 | Grove City | - - - -
+221.0 | Pleasant Corners | - - - -
+224.1 | Orient | - - - -
+227.8 | Derby | - - - -
+230.7 | Era | - - - -
+232.6 | Mt. Sterling | t5.05 - - -
+235.9 | Cooks | - - - -
+238.6 | Madison Mills | - - - -
+242.8 | Bloomingburg | - - - -
+248.4 | Washington C. H. | 5.22 - - 3.33
+254.5 | Glendon | - - - -
+259.1 | Sabina | v5.46 - - V3.57
+261.4 | Reesville | - - - -
+263.7 | Melvin | - - - -
+269.8 | Wilmington, Ohio | 6.05 - - 4.18
+275.9 | Cuba | - - - -
+280.6 | Midland City | 6.27 - - 4.34
+285.1 | Blanchester | 6.35 - - 4.41
+300.7 | Loveland | - - - 5.00
+312.1 | Madisonville | - - - -
+313.7 | Oakley | 7.21 - - 5.20
+318.9 | Winton Place | 7.31 - - 5.30
+323.5 | Cincinnati | 7.45 - - 5.40
+
+@table b14e Cincinnati - Columbus - Wheeling - Pittsburgh
+@cols 36 38 46 72
+@days daily daily daily daily
+@start 9.35p 2.00p 6.52a 6.10p
+@section A E
+323.5 | Cincinnati | 9.35 2.00 - -
+318.9 | Winton Place | 9.45 2.10 - -
+313.7 | Oakley | 9.56 2.21 - -
+312.1 | Madisonville | - - - -
+300.7 | Loveland | - f2.36 - -
+285.1 | Blanchester | f10.37 3.03 - -
+280.6 | Midland City | 10.44 3.12 - -
+275.9 | Cuba | - - - -
+269.8 | Wilmington, Ohio | 11.00 3.28 - -
+263.7 | Melvin | - - - -
+261.4 | Reesville | - - - -
+259.1 | Sabina | j11.16 j3.44 - -
+254.5 | Glendon | - - - -
+248.4 | Washington C. H. | 11.36 4.07 - -
+242.8 | Bloomingburg | - - - -
+238.6 | Madison Mills | - - - -
+235.9 | Cooks | - - - -
+232.6 | Mt. Sterling | - - - -
+230.7 | Era | - - - -
+227.8 | Derby | - - - -
+224.1 | Orient | - - - -
+221.0 | Pleasant Corners | - - - -
+217.8 | Grove City | - - - -
+214.3 | Briggsdale | - - - -
+211.4 | Columbus (Broad Street) | - - - -
+209.2 | Columbus lv | 12.23 4.53 - -
+209.2 | Columbus ar | 12.36 5.03 - -
+204.4 | East Columbus | - - - -
+200.8 | Taylor | - - - -
+199.0 | Black Lick | - - - -
+195.7 | Summit | - - - -
+191.7 | Pataskala | - - - -
+187.4 | Outville | - - - -
+182.8 | Kylesburg | - - - -
+180.2 | Heath | - - - -
+176.0 | Newark, Ohio lv | 1.20 5.43 - -
+176.0 | Newark, Ohio ar | 1.30 5.48 6.52 -
+165.9 | Toboso | - - f7.08 -
+159.4 | Pleasant Valley | - - v7.20 -
+154.3 | Dillon | - - - -
+150.8 | Zanesville | 2.17 6.31 7.48 -
+143.3 | Sonora | - - f8.01 -
+136.3 | Norwich | - - - -
+132.9 | New Concord | - p6.57 8.18 -
+124.1 | Cambridge | 3.11 7.15 8.37 -
+115.9 | Lore City | - f7.27 8.49 -
+113.4 | Gibson | - - f8.53 -
+109.1 | Salesville | - - f9.02 -
+107.2 | Quaker City | - f7.40 9.07 -
+105.5 | Eldon | - - - -
+98.9 | Barnesville | 3.57 7.59 9.28 -
+97.2 | Tacoma | - - - -
+95.3 | Speidel | - - - -
+92.8 | Bethesda | - - 9.39 -
+90.8 | Belmont | - - f9.43 -
+88.2 | Lamira | - - - -
+84.6 | Warnock | - - - -
+81.3 | Glencoe, Ohio | - - - -
+76.5 | Neffs | - - 10.05 -
+72.3 | Bellaire | 4.42 8.43 10.14 -
+71.6 | Benwood Junction | 4.50 8.48 10.20 -
+67.2 | Wheeling lv | 5.07 9.05 10.35 -
+67.2 | Wheeling ar | 5.32 9.15 - 6.10
+62.5 | Elm Grove | 5.41 - - -
+60.7 | Triadelphia | - - - -
+58.2 | Roneys Point | - - - -
+57.5 | Point Mills | - - - -
+52.9 | West Alexander | f6.03 - - -
+49.3 | Vienna | - - - -
+46.5 | Claysville | f6.14 - - f6.45
+42.9 | Taylorstown | f6.22 - - -
+39.5 | Duvall | - - - -
+36.3 | West Washington | - - - -
+35.2 | Washington, Pa. | 6.42 10.10 - 7.10
+31.2 | Zediker | - - - -
+29.1 | Clokey | - - - -
+28.4 | Eighty Four | - - - -
+27.5 | Wylandville | - - - -
+24.3 | Gilkeson | - - - -
+22.8 | Thomas | - - - -
+19.9 | Anderson | - - - -
+17.8 | Finleyville | f7.16 - - f7.40
+15.0 | Snowden | - - - -
+13.8 | Cochran's Mill | - - - -
+11.9 | Bruceton | - - - -
+9.2 | Willock | - - - -
+4.7 | Glenwood | - - - -
+3.9 | Hazelwood | - - - -
+0.0 | Pittsburgh (B. & O. Station) | 7.55 11.15 - 8.20
+
+@table b15w Connellsville - Fairmont - Grafton
+@cols 70 66
+@days daily exSun
+@start 7.20p 10.00a
+@section A E
+0.0 | Connellsville | 7.20 10.00
+4.0 | Dunbar | - 10.12
+7.0 | Mt. Braddock | - f10.20
+13.0 | Uniontown | 7.50 10.34
+16.5 | Brownfield | - f10.41
+17.9 | Oliphant | - f10.45
+19.9 | Fairchance | f8.04 10.48
+23.2 | Smithfield | 8.12 10.56
+25.9 | Outcrop | - f11.01
+27.6 | Gans | - f11.04
+30.5 | Lake Lynn | - 11.10
+32.3 | Nilan | - f11.14
+33.6 | Point Marion | 8.30 11.19
+36.5 | Hoard | - f11.24
+38.9 | Van Vorhis | - f11.28
+41.6 | Star City | - 11.34
+44.9 | Morgantown | 8.54 11.55
+48.5 | Uffington | - f12.03
+50.8 | Round Bottom | - f12.08
+52.5 | Outing | - -
+53.6 | Little Falls | - f12.15
+57.3 | Beechwood | - f12.22
+59.4 | Opekiska | - 12.28
+61.2 | Jordan | - f12.32
+63.3 | Catawba | - f12.37
+65.2 | Montana | - f12.41
+67.8 | Hoult | - f12.47
+70.4 | Fairmont | 9.45 12.55
+92.5 | Grafton | 10.40 1.40
+
+@table b15e Grafton - Fairmont - Connellsville
+@cols 69 65
+@days daily exSun
+@start 6.30a 3.05p
+@section A E
+92.5 | Grafton | 6.30 3.05
+70.4 | Fairmont | 7.20 3.50
+67.8 | Hoult | - f3.57
+65.2 | Montana | - f4.01
+63.3 | Catawba | - f4.04
+61.2 | Jordan | - f4.08
+59.4 | Opekiska | - f4.12
+57.3 | Beechwood | - f4.16
+53.6 | Little Falls | - f4.22
+52.5 | Outing | - f4.24
+50.8 | Round Bottom | - f4.27
+48.5 | Uffington | - f4.33
+44.9 | Morgantown | 8.05 4.45
+41.6 | Star City | - 4.51
+38.9 | Van Vorhis | - f4.57
+36.5 | Hoard | - f5.01
+33.6 | Point Marion | 8.26 5.08
+32.3 | Nilan | - f5.12
+30.5 | Lake Lynn | - 5.15
+27.6 | Gans | - f5.23
+25.9 | Outcrop | - f5.27
+23.2 | Smithfield | 8.44 5.32
+19.9 | Fairchance | f8.50 5.39
+17.9 | Oliphant | - f5.44
+16.5 | Brownfield | - -
+13.0 | Uniontown | 9.06 6.05
+7.0 | Mt. Braddock | - f6.19
+4.0 | Dunbar | - 6.24
+0.0 | Connellsville | 9.35 6.40
+

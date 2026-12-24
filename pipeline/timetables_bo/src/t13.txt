@@ -1,0 +1,228 @@
+# Baltimore & Ohio Railroad, Official Guide, May 1948 (Brendan's images, 23 Dec 2026), tables of April 25, 1948. EASTERN STANDARD TIME.
+# Table 13 (Pittsburgh - Akron - Chicago; Pittsburgh - Butler line - Ellwood City; Pittsburgh - Cleveland; to Detroit). Garrett and west in CENTRAL TIME.
+# Misprint: No. 9 arrives Garrett 2.45 E.T. between Defiance 3.00 and its leaving at 2.50 C.T. (3.50 E.T.): 3.45.
+# 9 stops at Ravenna and Kent, Barberton and Rittman to leave passengers from Pittsburgh and east, Syracuse and La Paz to discharge, without times: left out; so 25, 5 (La Paz, Nappanee) and 10 (Indiana Harbor). 32 at North Baltimore Mondays only (M).
+# 45 / 46: an air-conditioned coach only; the Wheeling - Chicago cars go in 9 from Willard. 45 comes from Wheeling and Newark (Table 14); Newark - Willard in a table still to come.
+# 521 / 501 and 530 / 510 run to and from Butler: they are 52, 50 and 53, 51 (Table 25, the same times). 32: New Castle to the B. & O. Station by Ellwood City. 21 / 22 run over the P. & L. E. to Youngstown and the Erie to Cleveland; their miles beyond Youngstown, and Ellwood City - New Castle, are Claude's.
+# The Ellwood City rows of the P. & L. E. trains are buses. Not entered: the Deshler - Toledo - Detroit connections printed in the columns of 9 (4.40, 5.30, 7.20 a.m.), 7 (2.00, 3.05 p.m.; Detroit 7.10), 46 and 8 (Detroit 11.55 p.m., Toledo 1.30, Deshler 2.25 a.m.) and 32 / Sunday 4.45 - 5.40 p.m.: they belong to the Cincinnati - Toledo - Detroit table.
+# The Cleveland (Erie Station) times in the columns of 5, 7, 8, 9 and 10 are a connecting service by the P. & L. E. and the Erie.
+
+@table b13w Pittsburgh - Chicago
+@cols 9 45 7 15 19 25 5
+@days daily daily daily daily daily daily daily
+@start 8.50p 1.30a 6.40a 2.42a 12.54a 11.35p 11.20p
+@section A E
+0.0 | Pittsburgh (P. & L. E. Station) | 8.50 - 6.40 2.42 12.54 11.35 11.20
+47.2 | New Castle | 10.00 - 7.50 3.47 - - -
+57.2 | Lowellville | - - - - - - -
+65.5 | Youngstown | 10.25 - 8.15 4.12 2.13 - -
+85.1 | Newton Falls | - - - - - - -
+91.2 | Apco | - - - - - - -
+99.6 | Ravenna | - - - d4.50 - - -
+106.7 | Kent | - - - d4.58 - - -
+113.6 | Cuyahoga Falls | - - - - - - -
+118.7 | Akron (Union Station) | 11.40 - 9.15 5.35 3.10 - -
+126.1 | Barberton | - - f9.25 f5.45 - - -
+133.0 | Warwick | - - - - - - -
+141.1 | Rittman | - - - f6.05 - - -
+144.9 | Sterling | - - - - - - -
+154.7 | Lodi | - - - - - - -
+181.7 | Greenwich | - - - - - - -
+193.2 | Willard ar | 1.05 - 10.33 7.03 4.30 - -
+193.2 | Willard lv | 1.20 1.30 10.38 7.08 4.35 - -
+217.4 | Tiffin | c1.46 1.58 11.04 7.36 - - -
+229.9 | Fostoria | c2.02 2.16 11.20 7.53 z5.14 - -
+243.8 | North Baltimore | - - - 8.10 - - -
+255.6 | Deshler | 2.32 3.00 11.51 8.26 - 4.21 -
+267.8 | Holgate | - - - c8.41 - - -
+280.6 | Defiance | c3.00 3.27 12.19 8.57 - - -
+301.1 | Hicksville | - - - f9.19 - - -
+317.9 | Auburn | - 4.05 - c9.38 - - -
+321.1 | Garrett ar | 3.45 4.10 12.57 9.42 - 5.23 5.05
+@tz C
+321.1 | Garrett lv | 2.50 3.15 12.02 8.45 - 4.27 4.09
+336.6 | Albion | - - - 9.13 - - -
+343.2 | Kimmell | - - - - - - -
+346.6 | Cromwell | - - - - - - -
+351.4 | Wawasee | - - - c9.28 - - -
+353.7 | Syracuse | - f4.02 - c9.33 - - -
+367.0 | Nappanee | - 4.20 - c9.49 - - -
+374.6 | Bremen | - - - 9.59 - - -
+382.9 | La Paz | - f4.38 - d10.10 - - -
+392.3 | Walkerton | - f4.50 - - - - -
+400.3 | Kingsbury | - f4.59 - - - - -
+406.9 | Wellsboro | - f5.09 - - - - -
+438.1 | Gary | r4.55 5.50 f1.48 f11.25 - o6.20 r6.07
+444.6 | Indiana Harbor | - - - - - - -
+452.2 | South Chicago | 5.16 6.11 2.09 11.46 - 6.46 6.28
+461.9 | Chicago (63rd Street) | 5.35 6.30 2.30 12.05 - 7.02 6.49
+471.4 | Chicago (Grand Central Station) | 6.00 6.55 2.55 12.30 - 7.25 7.15
+
+@table b13e Chicago - Pittsburgh
+@cols 10 20 26 6 46 8 32
+@days daily daily daily daily daily daily daily
+@start 10.40a 8.18p 3.50p 4.15p 8.45p 10.00p 10.45p
+@section A E
+@tz C
+471.4 | Chicago (Grand Central Station) | 10.40 - 3.50 4.15 8.45 10.00 10.45
+461.9 | Chicago (63rd Street) | 11.03 - 4.13 4.38 9.08 10.23 -
+452.2 | South Chicago | 11.22 - 4.31 4.55 9.26 10.40 -
+444.6 | Indiana Harbor | - - - - f9.36 - -
+438.1 | Gary | 11.41 - h4.50 l5.15 9.47 11.00 -
+406.9 | Wellsboro | f12.08 - - - - - -
+400.3 | Kingsbury | f12.14 - - - - - -
+392.3 | Walkerton | f12.20 - - - d10.41 - -
+382.9 | La Paz | f12.29 - h5.39 l6.06 - - -
+374.6 | Bremen | 12.38 - - - d11.03 - -
+367.0 | Nappanee | 12.49 - - y6.21 11.12 - -
+353.7 | Syracuse | 1.06 - - - d11.29 - -
+351.4 | Wawasee | f1.11 - - - - - -
+346.6 | Cromwell | - - - - - - -
+343.2 | Kimmell | - - - - - - -
+336.6 | Albion | 1.27 - - - - - -
+321.1 | Garrett lv | 1.50 - 6.33 7.01 12.10 12.41 1.45
+@tz E
+321.1 | Garrett ar | 2.55 - 7.38 8.05 1.17 1.46 2.53
+317.9 | Auburn | 3.03 - - - f1.22 - 3.00
+301.1 | Hicksville | 3.23 - - - - - 3.21
+280.6 | Defiance | 3.48 - q8.14 - 2.03 - 3.50
+267.8 | Holgate | - - - - - - -
+255.6 | Deshler | 4.17 - - - 2.37 2.53 4.40
+243.8 | North Baltimore | 4.32 - - - - - M4.54
+229.9 | Fostoria | 4.50 d8.18 q9.00 V9.26 3.08 - 5.22
+217.4 | Tiffin | 5.15 d8.32 q9.18 V9.40 3.27 - 5.45
+193.2 | Willard lv | 5.48 8.59 9.50 10.08 3.57 4.05 6.25
+193.2 | Willard ar | 5.55 9.04 9.55 10.13 - 4.10 6.40
+181.7 | Greenwich | - - - - - - -
+154.7 | Lodi | - - - - - - f7.20
+144.9 | Sterling | - - - - - - -
+141.1 | Rittman | 6.46 - - - - - f7.35
+133.0 | Warwick | - - - - - - -
+126.1 | Barberton | 7.05 - - - - - 8.00
+118.7 | Akron (Union Station) | 7.25 10.20 11.08 11.25 - 5.25 8.45
+113.6 | Cuyahoga Falls | - - - - - - -
+106.7 | Kent | v7.41 - - - - V5.40 9.10
+99.6 | Ravenna | v7.50 y10.42 - - - - 9.25
+91.2 | Apco | - - - - - - -
+85.1 | Newton Falls | - - - - - - 9.50
+65.5 | Youngstown | 8.35 11.20 12.08 12.20 - 6.25 10.30
+57.2 | Lowellville | - - - - - - -
+47.2 | New Castle | 9.05 11.45 - - - 6.50 11.05
+0.0 | Pittsburgh (P. & L. E. Station) | 10.18 1.00 1.36 1.48 - 8.00 -
+
+@table b13bw Pittsburgh - Evans City - Ellwood City
+@cols 55 521 501
+@days exSun daily daily
+@start 4.25p 9.05a 9.00p
+@section A E
+0.0 | Pittsburgh (B. & O. Station) | 4.25 9.05 9.00
+7.8 | Millvale | f4.40 - -
+9.8 | Etna | 4.44 - -
+10.5 | West Etna | 4.46 - -
+12.9 | Glenshaw | 4.50 - -
+15.2 | Allison Park | 4.55 - -
+17.3 | Sample | f4.59 - -
+19.1 | Wildwood | 5.04 - -
+21.8 | Gibsonia | 5.11 - -
+23.5 | Bakerstown | 5.16 f9.47 f9.42
+25.4 | Valencia | 5.19 - -
+27.4 | Mars | 5.25 f9.53 f9.48
+30.3 | Callery | 5.31 f9.58 f9.53
+33.4 | Evans City | 5.36 f10.03 f9.58
+37.7 | Harmony | f5.43 - -
+39.1 | Zelienople | 5.47 - -
+42.8 | Fombell | f5.52 - -
+49.9 | Ellwood City | 6.05 - -
+53.5 | Chewton | - - -
+59.0 | New Castle | - - -
+
+@table b13be New Castle - Ellwood City - Pittsburgh
+@cols 56 530 510 32
+@days exSun daily daily daily
+@start 5.00a 6.57a 7.21p 11.05a
+@section A E
+59.0 | New Castle | - - - 11.05
+53.5 | Chewton | - - - -
+49.9 | Ellwood City | 5.00 - - 11.39
+42.8 | Fombell | f5.12 - - -
+39.1 | Zelienople | 5.18 - - 11.58
+37.7 | Harmony | f5.21 - - -
+33.4 | Evans City | 5.29 f6.57 f7.21 12.12
+30.3 | Callery | 5.34 f7.02 7.26 f12.19
+27.4 | Mars | 5.40 f7.08 7.32 f12.26
+25.4 | Valencia | f5.45 - - -
+23.5 | Bakerstown | f5.49 - f7.40 p12.37
+21.8 | Gibsonia | f5.53 - f7.44 -
+19.1 | Wildwood | f5.59 - f7.50 -
+17.3 | Sample | f6.03 - - -
+15.2 | Allison Park | 6.08 - f7.58 -
+12.9 | Glenshaw | f6.14 - f8.02 -
+10.5 | West Etna | 6.19 - - -
+9.8 | Etna | 6.21 - f8.10 -
+7.8 | Millvale | f6.25 - - -
+0.0 | Pittsburgh (B. & O. Station) | 6.50 8.05 8.35 1.30
+
+@table b13cw Pittsburgh - Akron - Cleveland
+@cols 17
+@days daily
+@start 3.45a
+@section A E
+0.0 | Pittsburgh (P. & L. E. Station) | 3.45
+65.5 | Youngstown | 5.10
+122.1 | Akron (Howard Street) | 6.22
+156.7 | Cleveland (Union Terminal) | 7.35
+
+@table b13ce Cleveland - Akron - Pittsburgh
+@cols 18
+@days daily
+@start 8.15p
+@section A E
+156.7 | Cleveland (Union Terminal) | 8.15
+122.1 | Akron (Howard Street) | 9.20
+65.5 | Youngstown | 10.25
+0.0 | Pittsburgh (P. & L. E. Station) | 11.55
+
+@table b13dw Pittsburgh - Youngstown - Cleveland by the Erie
+@cols 21
+@days daily
+@start 6.00p
+@section A E
+0.0 | Pittsburgh (P. & L. E. Station) | 6.00
+47.2 | New Castle | u7.06
+65.5 | Youngstown | u7.40
+126.0 | Cleveland (93d Street) | 9.11
+131.0 | Cleveland (Erie Station) | 9.25
+
+@table b13de Cleveland - Youngstown - Pittsburgh by the Erie
+@cols 22
+@days daily
+@start 7.00a
+@section A E
+131.0 | Cleveland (Erie Station) | 7.00
+126.0 | Cleveland (93d Street) | 7.13
+65.5 | Youngstown | u8.40
+47.2 | New Castle | u9.05
+0.0 | Pittsburgh (P. & L. E. Station) | 10.15
+
+@table b13tw Fostoria - Bowling Green - Toledo - Detroit
+@cols 19
+@days daily
+@start 5.14a
+@section A E
+229.9 | Fostoria | 5.14
+243.8 | North Baltimore | -
+256.4 | Bowling Green | 5.51
+277.0 | Toledo | 6.30
+334.6 | Detroit (Michigan Central Station) | 7.50
+
+@table b13te Detroit - Toledo - Bowling Green - Fostoria
+@cols 20
+@days daily
+@start 5.45p
+@section A E
+334.6 | Detroit (Michigan Central Station) | 5.45
+277.0 | Toledo | 7.05
+256.4 | Bowling Green | h7.42
+243.8 | North Baltimore | -
+229.9 | Fostoria | d8.18
+

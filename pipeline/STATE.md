@@ -377,6 +377,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Ships**: a ship is a passenger service if it was advertised for passengers, including passenger-carrying freighters (12 passengers);
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
+- **Motor trains** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
 - **Freight trains** in a passenger table ("Fht.", "Freight" columns) are left out unless a sign or note shows at least minimal passenger carriage, as in the caboose (Brendan, 22 Dec 2026).
 - **Sidings folders** in the Mississippi Rails files can hold the tracks into a downtown station (Reading Terminal; Brendan, 23 Dec 2026): look there when a line stops short of its terminal.
 - **Railways side by side** are both drawn (Brendan, 22 Dec 2026): `parallel.py`, an assembly pass, draws again what the builders hid as shared track, and the page moves the line and its trains up to 3 px aside (`par`).
@@ -449,7 +450,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 492: the Pennsylvania's electrification by its 1947 map: Jamesburg, Columbia, Harrisburg - Wago Junction, the Delair bridge and Pavonia; the Jamesburg trains as motor trains.
+- 492: the Pennsylvania's electrification by its 1947 map: Jamesburg, Columbia, Harrisburg - Wago Junction, the Delair bridge and Pavonia.
 - 491: Birdsboro's two Reading stations at Brendan's points, and the wye's east leg on his trace (pointed out by Charles Fulton).
 - 490: the Hudson & Manhattan (hm_build, 8 lines, simulated from headways, Newark trains fitted to the printed connections), on New Jersey's PATH trace.
 - 489: the Jersey Central's ferries in its blue; ferry labels need a .badge.v.<livery> rule.
