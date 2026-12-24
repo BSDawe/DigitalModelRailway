@@ -110,7 +110,9 @@ SPECS = [spec('urhn', 'URH', 'urh_t001', (-82.5, -79.8, 22.2, 23.3), 'URH', 'Hav
          spec('urhj', 'URH', 'urh_t002j', (-81.4, -81.0, 22.45, 22.8), 'URH', 'Navajas – Jaguey', ['to Jaguey', 'to Navajas'], hand={'Jaguey, Cuba': (-81.1385, 22.533)}),   # Jaguey Grande: the OSM track there (Claude, approximate; no station mapped). Torriente - Jaguey Grande (11.7 km) wanted: dashed meanwhile
          spec('urhk', 'URH', 'urh_t002k', (-81.3, -80.8, 22.6, 23.1), 'URH', 'Cardenas – Guareiras', ['to Guareiras', 'to Cardenas'], force=[('Cardenas, Cuba', 'Guareiras, Cuba')]),
          spec('urhe', 'URH', 'urh_t004', (-80.5, -79.4, 22.1, 22.9), 'URH', 'Cienfuegos – Santo Domingo – Sagua – Caibarien', ['to Caibarien', 'to Cienfuegos'],
-              cols=['25', '115', '3', '23', '27', '26', '116', '4', '28'], drop=['Placetas, Cuba']),   # Santo Domingo - Sagua: Brendan's pieces reach Sagua, but 4.2 km at the Santo Domingo end is still missing (dashed); forcing finds a 45 mi detour     # 29 / 30 are in urhcs
+              cols=['25', '115', '3', '23', '27', '26', '116', '4', '28'], drop=['Placetas, Cuba'],
+              hand={'Camajuani, Cuba': (-79.7240761, 22.468747)}, force=[('Sagua, Cuba', 'Camajuani, Cuba'), ('Camajuani, Cuba', 'Remedios, Cuba')]),   # the OSM station, south of the triangle: in and out (Claude, 24 Dec 2026)
+                # Santo Domingo - Sagua: Brendan's pieces reach Sagua, but 4.2 km at the Santo Domingo end is still missing (dashed); forcing finds a 45 mi detour     # 29 / 30 are in urhcs
          spec('urhp', 'URH', 'urh_t004p', (-79.8, -79.4, 22.2, 22.5), 'URH', 'Camajuani – Placetas', ['to Placetas', 'to Camajuani'], force=[('Camajuani, Cuba', 'Placetas, Cuba')]),
          spec('urhb', 'URH', 'urh_t006b', (-82.5, -82.2, 22.6, 23.2), 'URH', 'Havana – Batabano', ['to Batabano', 'to Havana'], force=[('Havana (Central Station), Cuba', 'Batabano, Cuba')]),
          spec('urha', 'URH', 'urh_t006a', (-82.7, -82.3, 22.7, 23.2), 'URH', 'Havana – Alquizar (gas cars)', ['to Alquizar', 'to Havana']),   # "Via Guines Line": not by San Felipe

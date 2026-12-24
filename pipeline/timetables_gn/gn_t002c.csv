@@ -1,0 +1,41 @@
+# Great Northern Railway, Table 2, No. 200 only (Official Guide, May 1948, page 1068; February 8, 1948): Fargo - Vance - Casselton - Vance - Nolan - New Rockford - Minot; from gn_t002.csv. CENTRAL TIME.
+# Casselton is on the Breckenridge - Larimore line (Table 10), nine miles south of Vance: No. 200 goes from Vance to Casselton and back (22 and 20 minutes each way at the
+# train's own pace; the direct way to Nolan is 18 miles). Miles counted by that way: Casselton Vance + 9, the rest 18 more than printed. (Claude, 24 Dec 2026; before, Casselton stood on the main line.)
+#train col=No200 num=200 dir=up days="ex Sun" kind=passenger note="Great Northern No. 200, daily except Sunday: Minot 6.15 a.m. by New Rockford and Casselton to Fargo 7.00 p.m. (Official Guide, May 1948, Table 2, February 8, 1948)."
+mile,station,principal,prov,tz,No200
+242,"Fargo, N. Dak.",1,ND,C,ar 7.00p
+248,"Pinkham, N. Dak.",0,ND,C,f6.30p
+254,"Prosper, N. Dak.",0,ND,C,f6.15p
+264,"Vance, N. Dak.",0,ND,C,5.50p
+273,"Casselton, N. Dak.",1,ND,C,ar 5.20p / lv 5.30p
+300,"Nolan, N. Dak.",0,ND,C,4.20p
+307,"Walden, N. Dak.",0,ND,C,4.05p
+312,"Pillsbury, N. Dak.",0,ND,C,3.51p
+320,"Luverne, N. Dak.",0,ND,C,3.30p
+326,"Karnak, N. Dak.",0,ND,C,3.10p
+332,"Hannaford, N. Dak.",1,ND,C,2.55p
+338,"Revere, N. Dak.",0,ND,C,2.30p
+346,"Sutton, N. Dak.",0,ND,C,2.20p
+353,"Glenfield, N. Dak.",0,ND,C,2.00p
+359,"Juanita, N. Dak.",0,ND,C,1.40p
+366,"Grace City, N. Dak.",0,ND,C,1.25p
+372,"Brantford, N. Dak.",0,ND,C,1.10p
+378,"Dundas, N. Dak.",0,ND,C,f12.55p
+384,"New Rockford, N. Dak.",1,ND,C,12.40p
+391,"Munster, N. Dak.",0,ND,C,f10.45a
+396,"Bremen, N. Dak.",0,ND,C,10.32a
+402,"Hamberg, N. Dak.",0,ND,C,10.14a
+408,"Heimdal, N. Dak.",0,ND,C,9.56a
+415,"Wellsburg, N. Dak.",0,ND,C,9.38a
+421,"Selz, N. Dak.",0,ND,C,9.20a
+428,"Clifton, N. Dak.",0,ND,C,9.01a
+437,"Aylmer, N. Dak.",0,ND,C,8.45a
+442,"Norfolk, N. Dak.",0,ND,C,f8.13a
+446,"Guthrie, N. Dak.",0,ND,C,8.05a
+452,"Rangeley, N. Dak.",0,ND,C,7.48a
+459,"Karlsruhe, N. Dak.",0,ND,C,7.37a
+465,"Verendrye, N. Dak.",0,ND,C,7.20a
+471,"Simcoe, N. Dak.",0,ND,C,7.03a
+477,"Genoa, N. Dak.",0,ND,C,f6.47a
+485,"Surrey, N. Dak.",0,ND,C,6.35a
+493,"Minot, N. Dak.",1,ND,C,lv 6.15a

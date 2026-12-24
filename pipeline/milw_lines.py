@@ -78,6 +78,9 @@ ab_lines.EXT_GRAPH['sk:milwmw'] = _graph()
 # ---------------------------------------------------------------- places
 _CHI = json.load(open(os.path.join(HERE, 'traces', 'milw', 'chicago_union_approach.geojson')))['features'][0]['geometry']['coordinates'][-1]
 HAND = {('chicago', 'IL'): (-(87 + 38 / 60 + 20.31 / 3600), 41 + 52 / 60 + 43.49 / 3600, 'Chicago Union Station (Brendan, 30 Nov 2026: 41 52 43.49 N, 87 38 20.31 W)'),
+        ('la crosse', 'WI'): (-91.2487, 43.8325, 'La Crosse, the Milwaukee Road station of 1927 (extant), east of the river bridges (Claude, 24 Dec 2026)'),
+        ('la crescent', 'MN'): (-91.3004, 43.8298, 'La Crescent, where the line from La Crosse meets the river line (Claude, 24 Dec 2026)'),
+        ('austin', 'MN'): (-92.9604, 43.6628, 'Austin, where the lines meet (Claude, 24 Dec 2026)'), ('marquette', 'IA'): (-91.1772, 43.0405, 'Marquette, the end of the pieces (Claude, 24 Dec 2026)'),
         ('western avenue', 'IL'): (-(87 + 41 / 60 + 17.2 / 3600), 41 + 53 / 60 + 21.1 / 3600, 'Western Avenue station, extant (Brendan, 30 Nov 2026: 41 53 21.1 N, 87 41 17.2 W)'),
         ('green island', 'IA'): (-(90 + 19 / 60 + 3.66 / 3600), 42 + 9 / 60 + 13.78 / 3600, 'Green Island (Brendan, 30 Nov 2026: 42 09 13.78 N, 90 19 03.66 W)'),
         ('cedar rapids', 'IA'): (-91.66603247302345, 41.97991051813101, 'Milwaukee Road station, Cedar Rapids (Brendan, 30 Nov 2026)'),

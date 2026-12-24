@@ -58,6 +58,7 @@ HAND = {('bonners ferry', 'ID'): (-116.31365093752477, 48.69518364539806, 'GN Bo
         ('havre', 'MT'): (-109.6841, 48.5500, 'Havre (town; approximate)'), ('shelby', 'MT'): (-111.8569, 48.5053, 'Shelby (town; approximate)'),
         ('williston', 'ND'): (-103.6177, 48.1467, 'Williston (town; approximate)'), ('whitefish', 'MT'): (-114.3376, 48.4111, 'Whitefish (town; approximate)'),
         ('billings', 'MT'): (-108.5017, 45.7836, 'Billings (town; approximate; the GN reached it over the NP from Mossmain)'),
+        ('casselton', 'ND'): (-97.2112, 46.9005, 'Casselton (town; approximate): on the Breckenridge - Larimore line, not the main line'),
         ('bemidji', 'MN'): (-94.8808, 47.4736, 'Bemidji (town; approximate)'), ('sandstone', 'MN'): (-92.8674, 46.1311, 'Sandstone (town; approximate)'),
         ('stone arch bridge', 'MN'): (-93.2525, 44.9806, 'Stone Arch Bridge (the route of the St. Paul - Minneapolis trains; Brendan, 27 Nov 2026)'),
         ('elbow lake', 'MN'): (-95.9767, 45.9940, 'Elbow Lake (town; approximate)'), ('sioux city', 'IA'): (-96.4003, 42.4963, 'Sioux City (town; approximate)'),

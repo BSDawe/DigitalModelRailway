@@ -112,6 +112,7 @@ ab_lines.EXT_GRAPH['sk:spe'] = _sp_graph('e')
 # ---------------------------------------------------------------- places
 dmsx = lambda d, m, s: d + m / 60 + s / 3600
 HAND = {
+        ('menan', 'ID'): (-112.0020, 43.7240, 'Menan: where the pieces from Ucon and to Egin meet (Claude, 24 Dec 2026)'), ('iona', 'ID'): (-111.9240, 43.5180, 'Iona, on the branch from Orvin (Claude, 24 Dec 2026, approximate)'),
         ('kansas city', 'KS'): (-94.616594, 39.090520, 'Kansas City, Kan.: a stop of its own in Table 6, on the Kansas City Terminal two printed miles from Union Station (Claude, 22 Dec 2026, approximate)', 300),
         ('garfield', 'UT'): (-112.18828, 40.72876, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),
         ('warner', 'UT'): (-112.33703, 40.51079, 'on the Leamington Cutoff (via Tooele) by printed miles from Salt Lake City (Claude, 7 Dec 2026: the through trains ran this way, Brendan)'),

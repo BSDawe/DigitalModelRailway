@@ -50,6 +50,8 @@ _LEW = json.load(open(os.path.join(HERE, 'traces', 'npmw', 'np_links.geojson')))
 HAND = {('butte', 'MT'): (-dms(112, 31, 35.95), dms(46, 0, 3.58), 'Butte Union Depot (Brendan, 27 Nov 2026)'),
         ('superior', 'WI'): (-92.107400, 46.726609, 'Superior Union Station (Brendan, 27 Nov 2026; GN, shared with the NP)'),
         ('lewiston', 'ID'): (_LEW[0], _LEW[1], 'Lewiston: the end of the Camas Prairie piece (Brendan, 27 Nov 2026); approximate for the depot'),
+        ('cent ave, superior', 'WI'): (-92.1085, 46.6640, 'Central Avenue, Superior: the end of the Carlton piece (Claude, 24 Dec 2026)'), ('pokegama', 'WI'): (-92.1460, 46.6490, 'Pokegama, on the Carlton - Superior line (Claude, 24 Dec 2026, approximate)'),
+        ('west duluth', 'MN'): (-92.1690, 46.7285, 'West Duluth, at the west end of the Grassy Point bridge (Claude, 24 Dec 2026, approximate)'),
         ('silver bow', 'MT'): (-dms(112, 40, 21.28), dms(46, 0, 16.90), 'Silver Bow (Brendan, 27 Nov 2026)'),
         ('sand point', 'ID'): (-116.5454488756524, 48.27645154114242, 'NP Sand Point station (Brendan, 28 Nov 2026)')}
 
@@ -141,7 +143,7 @@ def _map():
 ANCH = {}
 ALIAS = {('kildeer', 'ND'): ('killdeer', 'ND'), ('edgely', 'ND'): ('edgeley', 'ND'), ('juliaette', 'ID'): ('juliaetta', 'ID'), ('glouster', 'MN'): ('gloster', 'MN'),
          ('centre city', 'MN'): ('center city', 'MN'), ('moffit', 'ND'): ('moffitt', 'ND'), ('sydney', 'MT'): ('sidney', 'MT'), ('la moure', 'ND'): ('lamoure', 'ND'),
-         ('central ave superior', 'WI'): ('cent ave superior', 'WI')}
+         ('central ave superior', 'WI'): ('cent ave, superior', 'WI')}
 def _anchors():
     """(canon name, state) -> (lon, lat): the ends of KMZ pieces named "A ST to B ST" (as gn_lines._anchors)"""
     if ANCH: return ANCH

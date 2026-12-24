@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 497). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 498). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -424,6 +424,7 @@ the occasional base redraw.
     python3 tools/perf.py          # frame times by view; see "How the page draws"
     python3 tools/shots.py '[{"name":"x","T":37800,"view":"sound","sel":"359"}]'    # screenshot to tools/out/x.png; look at one or two, not all
 
+    python3 tools/twin_stations.py   # one railway's station at two places 1 - 25 km apart (its through trains then do not join); should list only the Key System streets and Kingston, Ont.
     python3 tools/audit.py [viz.json] [place hops slow wait turns miles words]   # the wide look of 24 Dec 2026: stations off their line or at two places, times that do not fit the other trains', sharp corners ...
 
 After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
@@ -445,6 +446,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 498: stations one railway had at two places: G.N. 200 / 209 by Casselton, The Akronite by Youngstown, N.P. into Superior, La Crosse, Austin, The Sioux a through train, U.P. Table 37.
 - 497: boxes keep the view, the list by view; New York and Boston harbours, Yukon and Nenana; boats off the land; 390 stations to their towns; misreadings (Milwaukee 11, S.P. Texas tables); TODO rewritten.
 - 496: the Monongahela Railway, the Ligonier Valley and the Unity Railways (shortlines_build); the Pennsylvania's Brownsville station across the river.
 - 495: the Laurel Line (lwv_build): Scranton - Wilkes-Barre, 73 weekday trains; Sundays simulated.
@@ -530,7 +532,6 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - 415: the Illinois Central (ic_build, 14 tables); Cotton Belt St. Louis approach by the TRRA East Approach to Valley Jct.
 - 414: the Hagerstown & Frederick (Potomac Edison) interurban, Frederick - Thurmont (hf_build).
 - 413: the queued fixes: Cotton Belt Memphis, Dallas, MacArthur Bridge, Table 5, Rivervale, Texarkana and Shreveport Union Stations; SP of Mexico to Guadalajara over the NdeM (green), Quila - Eldorado, 1960 station points; the Nacozari Railroad; El Paso through trains; Ark. / Tenn. tags.
-- 412: the Cotton Belt (St. Louis Southwestern; ssw_build, 13 lines; Tables 5 and the Rivervale trips held); SP and affiliates in the PE red.
 
 ## After each version
 

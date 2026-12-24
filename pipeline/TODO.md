@@ -12,7 +12,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Ready to build (nothing wanted)
 - [ ] Hudson & Manhattan on its own track beside the P.R.R. as far as Journal Square (hm_build; points in the archive).
-- [ ] The S.P. tables from sideways scans (Dec 3 - 4 transcriptions): seven Texas tables read again on 24 Dec 2026 had wrong rows or miles (54, 57, 64, 68, 73, 74, 77); 53, 67, 69, 75, 85 were
+- [ ] The S.P. tables from sideways scans (Dec 3 - 4 transcriptions): nine tables read again on 24 Dec 2026 had wrong rows, miles or times (54, 57, 64, 68, 73, 74, 77, 83, 119); 53, 67, 69, 75, 85 were
   right. The others want the same second reading, by the tools/audit.py list first.
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
 - [ ] Unnumbered connecting trains still under a parent's number: sk_cn_t180. (S.P. and N.P. Tacoma done V497.)
@@ -35,7 +35,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: Norwood - Winton Place; the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] C.N.J.: how the Philadelphia - Scranton trains crossed at Bethlehem (330 m dashed).
-- [ ] Milwaukee Road Table 27a, Bridge Junction - Maple Avenue, Terre Haute. U.P. Table 37, Ucon - Menan - St. Anthony (dashed; Iona and Menan stand wrong: the reading is in doubt too). U.P. St. Joseph.
+- [ ] Milwaukee Road Table 27a, Bridge Junction - Maple Avenue, Terre Haute. U.P. St. Joseph. N.P.: Pokegama - Anton, Wis. (5.8 mi, dashed).
 - [ ] Atlanta: East Point - Terminal Station. Dothan: C. of Ga. to the A.&St.A.B. station. Birmingham terminal (I.C., 2 km). Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
 - [ ] Central Vermont, St. Johns - St. Alexander. Rutland: Burlington station track. L.S.&I.: Marquette - West Yard. Newfoundland Railway into Port aux Basques.
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
@@ -61,13 +61,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## Confirm (built one way meanwhile)
 - [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
-- [ ] Impossible hops left (tools/check_speeds.py at every assembly, about 25): printed so where the scan is on file; the S.P. commute ones (Tables 104 - 110) not yet checked.
+- [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. commute ones (Tables 104 - 110) not yet checked.
 - [ ] Monday 5 July 1948: I.C. electric suburban on the weekday schedule, though its folder has Sunday service on the Fourth. CA&E Sunday "frequent service": nothing extra drawn.
 - [ ] Suncook Valley, Concord - Suncook in B.&M. colours (leased by the S.V. from 1936?). Seattle - Portland pool split from the August 1952 Guide. Saskatchewan's clock on Mountain time.
 - [ ] CP Table 108's Mountaineer over the Milwaukee Road's track in Wisconsin. St. Louis: did Nos. 25 / 26 and others stop at the Relay Depot?
 - [ ] New Haven print oddities (Nos. 72 / 721, 97 / 389, 774 / 744, 760 / 762); N.Y.S.&W. No. 934; Rutland No. 146's Boston columns; N.&St.L. No. 8 (4 miles in 2 h 20).
 - [ ] CP / CN Maritimes, Ontario and Quebec readings and mile gaps (about 40, all small): the archive's "Questions: readings to check" and "Mileage to review".
-- [ ] Colours that are Claude's picks and not yet approved are listed in STATE.md.
 
 ## Interurbans
 - [ ] To add when material is in hand: Red Arrow lines, West Penn, Pittsburgh Railways (Washington, Charleroi), Milwaukee Electric (Hales Corners, Waukesha), Denver & Intermountain (Golden),

@@ -5172,3 +5172,15 @@ Readings corrected
 - Five printed impossibilities entered as estimates (TODO.md, "Confirm"). The S.P.'s Sacramento and the N.P.'s Tacoma sections are unnumbered trains (his ruling of 8 Dec 2026).
 
 Documents: TODO.md rewritten short, the old one kept as TODO_ARCHIVE.md; README, CREDITS, the Sources page, STATE and HANDOFF brought up to date; tools/audit.py.
+
+## Version 498
+
+24 December 2026. The rest of the error scan: one railway's station standing at two places 1 - 25 km apart (tools/twin_stations.py, new). Ten, all corrected; what is left is two real pairs.
+
+- Great Northern 200 and 209 went straight from Vance to Nolan with "Casselton" on the main line 25 km from the town. They run down to Casselton and back (the printed times fit it): gn_t002c.csv, gn_t012c.csv.
+- Pennsylvania 9 and 10, The Akronite, were laid by Alliance with Youngstown and Niles beside it: now by Youngstown, Niles and Ravenna as printed.
+- Northern Pacific 55 - 58, 65 and 66 into Superior ran along the Minnesota side: now by Pokegama and Central Avenue, then the Grassy Point bridge to West Duluth (Pokegama - Anton, 5.8 mi, is a straight estimate).
+- Milwaukee: La Crosse at its 1927 station, east of the river (it stood on the west bank); La Crescent, Marquette and Austin each at one place; the La Crosse line's trains go into Austin from Ramsey and out
+  again. The Sioux (11, 22) is now one through train Chicago - Rapid City: its pieces did not meet at Marquette.
+- U.P. Table 37 (Idaho Falls - St. Anthony) read again: Iona is mile 9 on the branch from Orvin, 398 starts from St. Anthony at 10.50, Newdale 10.20 / 11.15, by Menan 46 miles.
+- S.P. Table 57: Eagle Lake is mile 179 (170 before); Glidden at one place. Cuba: Camajuani at its station.

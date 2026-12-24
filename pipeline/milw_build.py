@@ -11,6 +11,8 @@ SRC = 'Official Guide, May 1948'
 FIRST = ['milw_t001', 'milw_t024', 'milw_t002', 'milw_t003', 'milw_t006', 'milw_t009', 'milw_t008', 'milw_t004', 'milw_t005', 'milw_t013', 'milw_t013m', 'milw_t011',
          'milw_t014', 'milw_t016', 'milw_t017', 'milw_t020', 'milw_t021', 'milw_t012', 'milw_t015']
 OVER = {'milw_t003': dict(b='Spokane, Wash.', long='Missoula – Avery – St. Maries – Spokane'),
+        'milw_t012': dict(force=[('Brownsdale, Minn.', 'Austin, Minn.'), ('Austin, Minn.', 'Oakland, Minn.'), ('La Crosse, Wis.', 'La Crescent, Minn.'), ('La Crescent, Minn.', 'Hokah, Minn.')]),   # Austin is reached from Ramsey: 389 printed, Oakland 393 only (in and out by the same 3.5 miles)
+        'milw_t011': dict(force=[('Marquette, Iowa', 'Monona, Iowa')]), 'milw_t015': dict(force=[('La Crescent, Minn.', 'La Crosse, Wis.'), ('Brownsville, Minn.', 'La Crescent, Minn.')]),
         'milw_t026': dict(drop=['Latham Park, Ill.']),                  # Latham Park is printed 109 between Ruby 97 and Roscoe 103, and no train stops there
         'milw_t093': dict(b='Eau Claire, Wis.'), 'milw_t027a': dict(a='Bridge Junction, Ind.', b='Maple Avenue, Ind.'),   # 27a: trains only Bridge Junction - Maple Avenue                       # no train runs on to Chippewa Falls
         'milw_t002': dict(force=[('Minneapolis, Minn.', 'St. Louis Park, Minn.')]), 'milw_t045': dict(force=[('Red Wing, Minn.', 'Cannon Falls, Minn.')]),
