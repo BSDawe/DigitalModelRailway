@@ -57,7 +57,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Western Maryland: Hillen Station and the last 300 m into it, Hagerstown and Cumberland (its own stations, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
   Cumberland or at Hagerstown? Monon: Hammond, one station with the Erie? Mitchell, Roachdale and Linden, union stations?
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
-- [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, by the Eads Bridge (the N.Y.C.'s Washington Avenue stands half a mile west of it: one station?); Lima, Fort Wayne, Erie.
+- [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima, Hammond; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.

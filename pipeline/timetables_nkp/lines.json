@@ -45,8 +45,8 @@
 38.629009
 ],
 "Washington Avenue": [
--90.1822,
-38.6305
+-90.18243,
+38.6292
 ],
 "East St. Louis": [
 -90.1665,
@@ -131,7 +131,8 @@
 "Cleveland": "NYC_CLEVELAND_UNION_TERMINAL_OHIO",
 "Buffalo": "PORT_BUFFALO_LACKAWANNA_DEPOT",
 "St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
-"Peoria": "NYC_PEORIA_UNION_STATION_ILL"
+"Peoria": "NYC_PEORIA_UNION_STATION_ILL",
+"Washington Avenue": "NYC_WASHINGTON_AVENUE_MO"
 },
 "_names": {
 "Chicago": "Chicago (La Salle Street Station)",

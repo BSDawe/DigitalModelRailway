@@ -5331,3 +5331,10 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - The Norfolk & Western's electric division, 1915 - June 1950, drawn as electrified: Bluefield - Iaeger over the Elkhorn Tunnel (52 miles), Bluestone - Pocahontas, Bluestone - Montcalm and up Crane Creek, Welch - Wilcoe up the Tug Fork Branch. Where the wires
   ended on Crane Creek is not in the sources (american-rails.com: 17 miles of branches in all): Crystal, by the miles.
 - The Nickel Plate is electric at Cleveland only on the Union Terminal's track; its own line beside the wires, 4 miles, no longer is (electrified.NEVER).
+
+## Version 511
+
+24 December 2026 (Brendan: "Not sure about two Washington Avenue stations in St. Louis?").
+
+- One Washington Avenue station in St. Louis, at the west end of the Eads Bridge, for the New York Central (Nos. 427 and 431, by the tunnel and the bridge) and the Nickel Plate (Nos. 9 and 10, by the levee and the Merchants Bridge). The Central's had stood half a mile
+  west: its table prints no mile, and 1.0 had been entered only so that the file would load.

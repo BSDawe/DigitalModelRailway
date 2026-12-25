@@ -58,6 +58,7 @@ HAND = {('youngstown', 'OH'): (-80.651438, 41.102585, 'Youngstown, Commerce Stre
         ('columbus (union station)', 'OH'): (*_TP['Columbus Union Station'], 'Columbus Union Station, joint NYC and PRR (Brendan, 11 Dec 2026)', 600),
         ('indianapolis (union station)', 'IN'): (*_TP['Indianapolis Union Station'], 'Indianapolis Union Station, NYC and PRR jointly (Brendan, 11 Dec 2026)', 600),
         ('st louis (union station)', 'MO'): (*_TP['St. Louis Union Station'], 'St. Louis Union Station, Terminal Railroad Association (Brendan, 11 Dec 2026)', 600),
+        **{(n, 'MO'): (-90.18243, 38.6292, 'Washington Avenue, St. Louis, at the west end of the Eads Bridge, one station with the Nickel Plate (Brendan, 24 Dec 2026; the tables print no mile)', 300) for n in ('washington avenue', 'washington ave', 'washington ave.')},
         ('boston (south station)', 'MA'): (*_TP['Boston South Station'], 'Boston South Station, Boston Terminal Co. (Brendan, 11 Dec 2026)', 600),
         ('pittsburgh', 'PA'): (-80.0026, 40.4331, 'Pittsburgh, the P&LE station at Smithfield and Carson Streets (Claude, approximate)', 600),
         ('pittsburgh (p&le)', 'PA'): (-80.0026, 40.4331, 'Pittsburgh, the P&LE station at Smithfield and Carson Streets (Claude, approximate)', 600),

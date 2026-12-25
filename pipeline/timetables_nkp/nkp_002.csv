@@ -3,7 +3,7 @@
 #train col=c1 num=9 dir=up days="daily" kind=passenger
 mile,station,principal,tz,c0,c1
 0.0,"St. Louis (Union Station), Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,6.10p,8.35a
-2.4,"Washington Avenue, Mo.|NKP_WASHINGTON_AVENUE_MO",0,E,6.18p,8.24a
+2.4,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",0,E,6.18p,8.24a
 8.4,"Madison, Ill.|NKP_MADISON_IL",0,E,6.38p,7.55a
 23.0,"Edwardsville, Ill.|NKP_EDWARDSVILLE_IL",1,E,6.55p,7.34a
 48.2,"Sorento, Ill.|NKP_SORENTO_IL",1,E,,7.00a
