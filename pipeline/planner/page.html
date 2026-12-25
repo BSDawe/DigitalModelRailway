@@ -48,13 +48,14 @@ input[type=text], input[type=time], select { width: 100%; min-height: 44px; padd
 .times { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font: 400 23px/1.2 var(--display); color: var(--ink); font-variant-numeric: tabular-nums; }
 .times small { font: 500 13px/1.2 var(--ui); color: var(--muted); }
 .pm { font-weight: 700; }
+sub { margin-left: 1px; font: 500 max(11px, .56em)/1 var(--ui); vertical-align: -.18em; letter-spacing: .01em; }
 .sum { font-size: 14px; color: var(--muted); }
 .sum b { color: var(--text); font-weight: 600; }
 .bar { display: flex; gap: 2px; height: 7px; }
 .bar i { display: block; min-width: 3px; border-radius: 1px; }
 .bar i.gap { background: var(--rule); height: 1px; align-self: center; }
 .legs { padding: 2px 0 16px; }
-.leg { display: grid; grid-template-columns: 78px 14px 1fr; column-gap: 10px; }
+.leg { display: grid; grid-template-columns: 84px 14px 1fr; column-gap: 10px; }
 .leg .t { text-align: right; font: 400 17px/1.35 var(--display); font-variant-numeric: tabular-nums; }
 .leg .t small { display: block; font: 400 12px/1.25 var(--ui); color: var(--muted); }
 .leg .rail { position: relative; }
@@ -117,7 +118,7 @@ input[type=text], input[type=time], select { width: 100%; min-height: 44px; padd
     <div class="low">
       <div id="out" aria-live="polite"><p class="msg" id="load">Loading the timetables…</p></div>
       <div class="notes">
-        <p>Light type is a.m., heavy type p.m. All times are standard time.</p>
+        <p>As in the timetables of the day, light type is a.m. and heavy type p.m. All times are standard time.</p>
         <p>The trains of the week repeat before and after it; steamers that sailed less than weekly are shown on their real dates only. Local time follows the 1948 zone boundaries approximately. The times for crossing a city between stations are estimates. <a href="sources.html">Sources</a></p>
       </div>
     </div>

@@ -7,7 +7,7 @@ let net = null, places = [], A = null, B = null, res = [], cur = 0, run = 0;
 const DAYN = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], DAYK = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], DATE0 = Date.UTC(1948, 6, 5);
 const zoneAt = s => $('tz').value === '' ? net.st[s].zone : +$('tz').value;
 const local = (t, s) => t + zoneAt(s) * 3600, dayOf = x => Math.floor(x / DAY);
-const clock = (t, s) => { const x = Math.round((((local(t, s) % DAY) + DAY) % DAY) / 60) % 1440, h = Math.floor(x / 60); return `<span${h >= 12 ? ' class="pm"' : ''}>${h % 12 || 12}.${String(x % 60).padStart(2, '0')}</span>`; };
+const clock = (t, s) => { const x = Math.round((((local(t, s) % DAY) + DAY) % DAY) / 60) % 1440, h = Math.floor(x / 60); return `<span${h >= 12 ? ' class="pm"' : ''}>${h % 12 || 12}.${String(x % 60).padStart(2, '0')}<sub>${h >= 12 ? 'pm' : 'am'}</sub></span>`; };
 const date = (t, s, long) => { const d = dayOf(local(t, s)), q = new Date(DATE0 + d * DAY * 1000); return `${DAYN[((d % 7) + 7) % 7]} ${q.getUTCDate()}${long ? ' ' + ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August'][q.getUTCMonth()] : ''}`; };
 const dur = s => { const m = Math.round(s / 60), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60); return [d && `${d} d`, h && `${h} h`, !d && m % 60 && `${m % 60} min`].filter(Boolean).join(' ') || '0 min'; };
 

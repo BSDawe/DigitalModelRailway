@@ -5379,3 +5379,8 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - A mistake in the days: a train printed to leave after 11 p.m. Central on some days only was drawn a day early (tools/prr_lines.py kept the printed day on the Eastern clock): the Pennsylvania's 44 and 144 from Chicago (11.45 p.m.) and the Santa Fe's mixed trains 88 from Guthrie and 26 from Blythe put right.
 - "The super chief seems to turn into the texas chief somewhere?" (Brendan): the timetables were right, but the page let go of a chosen train when the day turned over at 3 a.m. Pacific, just as the Super Chief comes into Newton ten minutes behind the Texas Chief.
   A chosen or followed train now carries on over the change of day (page_template.html, frame()).
+
+## Version 515
+
+24 December 2026. A reader could not tell light type from heavy at a glance and asked for a switch to 24-hour time. Brendan did not want another switch: the journey planner's times now have a small "am" or "pm" after
+them, set low, and keep the light and heavy type (planner/page.js clock(), planner/page.html). The map's own boards are unchanged.
