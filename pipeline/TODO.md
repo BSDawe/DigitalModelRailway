@@ -12,7 +12,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the Southern Washington - Orange; the P.M. New Buffalo - Porter, Ind.; the L. & N. Anchorage - Louisville; the C. & O. bridge at
   Cincinnati and the station approach at Lexington, Ky.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
-- [ ] C.N. Table 29's column "262-5": does No. 262 go on as No. 5?
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
 ## Fixes queued
@@ -32,7 +31,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, R.F.&P., C.&O., L.&N., Southern and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, R.F.&P., L.&N., Southern and others are not on the map.
 - The Southern: carry Nos. 17 / 18, 41 / 42, 45 / 46 on from Lynchburg (Kemper Street) and Bristol; they are the N.&W.'s on the map meanwhile. The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
