@@ -82,6 +82,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Confirm (built one way meanwhile)
 - [ ] Santa Fe: No. 42 has no westbound partner in the tables. Nos. 77 and 78 are taken to start and end at Fort Worth (Table 73 is headed 112-77 and 78-111). Nos. 13 and 14 (Table 23) are taken to change at Winfield.
+- [ ] Puerto Rico (V519): stations placed by town and printed km, Santurce, Lajas and Arecibo least sure; did Nos. 21 and 22 use a San German stop on the loop? Did the Ponce & Guayama use the American Railroad's Ponce station? Colours are Claude's.
+  The Northern Porto Rico (Carmen - Dorado, 13 km): no times, no track identified.
 - [ ] C.N. Table 29: does 262 (printed "262-5") go on from New Glasgow or Stellarton as No. 5?
 - [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).

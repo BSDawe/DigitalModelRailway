@@ -45,6 +45,7 @@ the page.
 
 - **Canadian Geographical Names Database**, Natural Resources Canada (Open Government Licence – Canada).
 - Washington place names: Washington State Department of Ecology's copy of the U.S. Geological Survey GNIS.
+- Railways of Puerto Rico: traced from U.S. Geological Survey quadrangles, 1938 - 1950 (public domain), by Claude and Brendan Dawe.
 - Lakes, rivers and coast: **Statistics Canada** (Open Government Licence – Canada) and the Washington State Department of Ecology.
 - Coast from Barnegat to Portsmouth, N.H., with New York and Boston harbours: **GSHHG** full resolution (Paul Wessel and Walter H. F. Smith; LGPL), by way of the
   PyPI package `basemap-data-hires`; **New York City Department of City Planning** borough boundaries (by way of [dwillis/nyc-maps](https://github.com/dwillis/nyc-maps));

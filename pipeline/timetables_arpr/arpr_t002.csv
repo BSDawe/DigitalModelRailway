@@ -1,0 +1,8 @@
+# American Railroad Company of Porto Rico, Mayaguez City - Sabana Grande (Official Guide, table of April 1948). Atlantic time.
+#train col=t21 num=21 dir=down days="daily" kind=passenger note="No. 21, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t22 num=22 dir=up days="daily" kind=passenger note="No. 22, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+mile,station,principal,prov,tz,t21,t22
+116.8,"Mayagüez City",1,PR,A,lv 3.00p,ar 8.57a
+126.8,"Filial Amor",1,PR,A,3.45p,8.22a
+129.9,"San Germán",1,PR,A,4.05p,8.12a
+136.7,"Sabana Grande",1,PR,A,ar 4.25p,lv 7.50a

@@ -1,0 +1,22 @@
+# American Railroad Company of Porto Rico, San Juan - Ponce (Official Guide, table of April 1948). Atlantic time, an hour ahead of Eastern. Kilometres printed, here in miles. Nothing is timed at Boqueron (km 222): left out.
+#train col=t3 num=3 dir=down days="daily" kind=passenger note="No. 3, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t5 num=5 dir=down days="daily" kind=passenger note="No. 5, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t1 num=1 dir=down days="daily" kind=passenger note="No. 1, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t2 num=2 dir=up days="daily" kind=passenger note="No. 2, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t6 num=6 dir=up days="daily" kind=passenger note="No. 6, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+#train col=t4 num=4 dir=up days="daily" kind=passenger note="No. 4, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time)."
+mile,station,principal,prov,tz,t3,t5,t1,t2,t6,t4
+0.0,"San Juan",1,PR,A,lv 9.00p,lv 1.20p,lv 7.20a,ar 5.10p,ar 1.45p,ar 6.53a
+5.0,"Martín Peña",1,PR,A,9.26p,1.46p,7.46a,4.44p,1.12p,6.27a
+11.8,"Bayamón",1,PR,A,9.44p,2.06p,8.04a,4.22p,12.50p,6.04a
+28.6,"Vega Baja",1,PR,A,10.36p,3.01p,8.56a,3.29p,11.54a,5.12a
+36.0,"Manatí",1,PR,A,10.58p,3.22p,9.18a,3.06p,11.32a,4.50a
+53.4,"Arecibo",1,PR,A,11.54p,4.17p,10.11a,2.12p,10.36a,3.57a
+88.9,"Aguadilla",1,PR,A,2.03a,6.17p,12.17p,12.05p,8.31a,1.55a
+116.8,"Mayagüez City",1,PR,A,3.45a,ar 7.40p,1.57p,10.20a,lv 7.00a,12.09a
+126.8,"Filial Amor",1,PR,A,f4.13a,,2.28p,9.45a,,f11.29p
+129.9,"San Germán",1,PR,A,4.23a,,2.38p,9.35a,,11.18p
+135.5,"Lajas",1,PR,A,f4.47a,,3.04p,9.14a,,f10.56p
+147.9,"Santa Rita",1,PR,A,5.24a,,3.41p,8.37a,,10.12p
+150.4,"Yauco",1,PR,A,5.33a,,3.50p,8.24a,,10.02p
+172.1,"Ponce",1,PR,A,ar 6.35a,,ar 4.50p,lv 7.20a,,lv 9.00p

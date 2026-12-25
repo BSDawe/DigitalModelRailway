@@ -1,0 +1,9 @@
+# American Railroad Company of Porto Rico, San Juan and Humacao Line: leaves Santurce 6.04 a.m., Humacao 1.00 p.m., daily except Sunday and holy days (the sign is ignored), running time about 5 hours. Miles by the trace.
+#train col=out num=Train dir=down days="ex Sun" kind=passenger note="San Juan and Humacao Line, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time). Only the leaving times and a running time of about 5 hours are printed: the other times are estimated by distance. East of Carolina over the tracks of the Fajardo Development Co. and the Ferrocarriles del Este, by the trace."
+#train col=back num=Train dir=up days="ex Sun" kind=passenger note="San Juan and Humacao Line, American Railroad Company of Porto Rico (Official Guide, table of April 1948; Atlantic Standard Time). Only the leaving times and a running time of about 5 hours are printed: the other times are estimated by distance. East of Carolina over the tracks of the Fajardo Development Co. and the Ferrocarriles del Este, by the trace."
+mile,station,principal,prov,tz,out,back
+0.0,"Santurce",1,PR,A,lv 6.04a,ar ~6.00p
+1.8,"Martín Peña",1,PR,A,~6.13a,~5.51p
+3.7,"Río Piedras",1,PR,A,~6.23a,~5.41p
+10.2,"Carolina",1,PR,A,~6.57a,~5.07p
+57.8,"Humacao",1,PR,A,ar ~11.04a,lv 1.00p

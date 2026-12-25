@@ -2080,6 +2080,19 @@
         "traces/lwv/laurel_line.geojson"
       ],
       "input_globs": []
+    },
+    {
+      "name": "arpr_build",
+      "script": "arpr_build.py",
+      "needs": [],
+      "inputs": [
+        "traces/arpr/arpr.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_arpr/*.csv"
+      ]
     }
   ]
 }

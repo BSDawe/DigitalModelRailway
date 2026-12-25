@@ -1,0 +1,8 @@
+# Ponce & Guayama Railroad (Official Guide, table of April 1948). Atlantic time. The 75 kilometres printed are the whole system with its branches (Brendan): miles by the trace.
+#train col=dw num=Train dir=down days="ex Sun" kind=passenger note="Ponce & Guayama Railroad (Official Guide, table of April 1948; Atlantic Standard Time): only the times at Ponce and Guayama are printed."
+#train col=ds num=Train dir=down days="Sun" kind=passenger note="Ponce & Guayama Railroad (Official Guide, table of April 1948; Atlantic Standard Time): only the times at Ponce and Guayama are printed."
+#train col=uw num=Train dir=up days="ex Sun" kind=passenger note="Ponce & Guayama Railroad (Official Guide, table of April 1948; Atlantic Standard Time): only the times at Ponce and Guayama are printed."
+#train col=us num=Train dir=up days="Sun" kind=passenger note="Ponce & Guayama Railroad (Official Guide, table of April 1948; Atlantic Standard Time): only the times at Ponce and Guayama are printed."
+mile,station,principal,prov,tz,dw,ds,uw,us
+0.0,"Ponce",1,PR,A,lv 8.30a,lv 8.00a,ar 4.03p,ar 6.25p
+37.3,"Guayama",1,PR,A,ar 11.37a,ar 10.22a,lv 1.00p,lv 4.00p

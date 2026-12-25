@@ -85,6 +85,7 @@ const beyond = (L, lat, lon) => { if (lat <= L[0][0]) return lon > L[0][1]; for 
 function zoneOf(lon, lat) {
   if (lon == null) return 0;
   if (lon < -141) return -2;                                          // Alaska beyond the Panhandle, and Hawaii
+  if (lat < 19 && lon > -68) return 4;                                // Puerto Rico
   if (lat < 18) return lon < -83 ? 2 : 3;                             // Central America; Panama
   if (lat < 23.6 && lon > -85) return 3;                              // Cuba
   if (lat > 59) return lon > -64 ? 4.5 : lon > -110 ? 2 : 0;          // the Yukon and the White Pass

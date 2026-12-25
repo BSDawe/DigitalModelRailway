@@ -5414,3 +5414,14 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 25 December 2026 (Brendan: the C. & O.'s blue "is a little close to the B&O"; yellow agreed).
 
 - The Chesapeake & Ohio, the Pere Marquette and their boats are drawn in the C. & O.'s yellow (#E8B400; #FFE14A in the dark view), train numbers and badges in dark blue. The Monon's gold is a little darker in the dark view, to stay apart from it.
+
+## Version 519
+
+25 December 2026 (Brendan's Official Guide table of April 1948 and the trace made with him from the U.S.G.S. quadrangles: traces/arpr/porto_rico_railways_1940s.geojson, notes in the project's PUERTO_RICO_TRACE.md).
+
+- Puerto Rico (arpr_build): the American Railroad Company of Porto Rico, San Juan - Ponce (Nos. 1 - 6), Mayaguez - Sabana Grande (21, 22) and the San Juan and Humacao Line; the Ponce & Guayama, a train each way a day. Atlantic time as printed.
+- The Humacao train runs on trackage rights over the Fajardo Development Co. and the Ferrocarriles del Este, drawn in their own colours. Only its leaving times and "about 5 hours" are printed: the rest is estimated by distance.
+- Ponce & Guayama: only the end times are printed. Its printed 75 km is the whole system with branches (Brendan); the passenger line is 59 km by the trace.
+- Ponce station at Brendan's point (18 0 23.38 N, 66 36 57.24 W); the P. & G. trains are run into it. Other stations by town and printed kilometre (Claude); Santurce is approximate. Nos. 21 and 22 call at San German on the loop north of the town.
+- Not drawn: Boqueron (km 222, no train timed there), the Northern Porto Rico (Carmen - Dorado, no times), sugar and military track.
+- A view of Puerto Rico; the planner knows its state and Atlantic time.
