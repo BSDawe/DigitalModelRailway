@@ -62,6 +62,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
 `site/planner.html` (source: `planner/`): the best journeys between any two places, by every train and steamer on the map. It has no data of its own: the page fetches the map's data/manifest.json and the step
 files each time, so whatever is on the map is in the planner. make_site.py (planner()) copies in what it shares with the map's page from page_template.html: the colour tokens, SERVICES, shortName, KIND_COLOR,
 BOAT_COLOR and the projection; it stops the build if one of those is renamed.
+- The line weights on the planner's map stay as they are (Brendan likes them: even up close, a density map zoomed out). After adding a railway run `node tools/check_planner.js 100`: 0 problems.
 - `planner/router.js`: the search (no page code); `planner/page.js`: form, journeys, map; `planner/page.html`. Check: `node tools/check_planner.js 300` (every journey rideable, none later than an independent search finds).
 - Changes: 10 minutes at a station by default; between stations on foot (to 1 km) or across town in the same city (to 6 km), times estimated (links()). Pieces joined by `next` are one train.
 - States and provinces (Brendan, 24 Dec 2026): shown on every place in the planner, though not on the map. planner/states.py works them out from the station's position at assembly (data/states.<hash>.json, not fetched
