@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 512). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 513; 512 is the Santa Fe, in the other chat, to follow). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -57,7 +57,7 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
 - Before a step is rebuilt, search TODO.md for work filed for that step's next run and do it (the Cuban connections ruled on 8 Dec 2026 were missed until V461). A printed section with no bus sign is a train: enter it.
 - Start-up work must not compare every train or station with every other (V459): index by station or name first.
 
-## The journey planner (Version 512)
+## The journey planner (Version 513)
 
 `site/planner.html` (source: `planner/`): the best journeys between any two places, by every train and steamer on the map. It has no data of its own: the page fetches the map's data/manifest.json and the step
 files each time, so whatever is on the map is in the planner. make_site.py (planner()) copies in what it shares with the map's page from page_template.html: the colour tokens, SERVICES, shortName, KIND_COLOR,
@@ -466,7 +466,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
-- 512: the journey planner (planner.html), routing over the map's own data files; "Plan a journey" on the map's controls.
+- 513: the journey planner (planner.html), routing over the map's own data files; "Plan a journey" on the map's controls.
 - 511: one Washington Avenue station, St. Louis, at the Eads Bridge (N.Y.C. and Nickel Plate).
 - 510: the Norfolk & Western's electric division (Bluefield - Iaeger and branches); the Nickel Plate electric at Cleveland only on the Union Terminal's track.
 - 509: the Norfolk & Western (nw_build, 104 trains) and the Nickel Plate (nkp_build, 10 trains); Pennsylvania and B. & O. mixed trains no longer "MM".
