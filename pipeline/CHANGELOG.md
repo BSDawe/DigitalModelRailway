@@ -5384,3 +5384,14 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 
 24 December 2026. A reader could not tell light type from heavy at a glance and asked for a switch to 24-hour time. Brendan did not want another switch: the journey planner's times now have a small "am" or "pm" after
 them, set low, and keep the light and heavy type (planner/page.js clock(), planner/page.html). The map's own boards are unchanged.
+
+## Version 516
+
+24 December 2026 (Brendan: "Need province and state designations for stations in this tool").
+
+- The journey planner names the state, province or country of every place ("Vancouver, B.C. (GN)", "King Street Station, Seattle, Wash."): in the search, the journeys, the stops, trains' destinations and the
+  labels on its map's journey ends. A place can be searched with its state, short or full ("portland oregon"). Small station names on the planner's map stay bare.
+- Worked out from the station's position when the site is assembled (planner/states.py; U.S. Census 1:500,000 and Natural Earth boundaries, planner/boundaries.json), so new railways need no tagging. Against the 11,269
+  names already tagged it agrees on 99.5 %; 29 stations on river banks or on the line are set by hand (planner/states_by_hand.json).
+- Tags in the timetable data that look wrong (not changed): Steubenville "W. Va." (Ohio), Williamson "Ky." (W. Va.), Wellsburg and Warwood "Ohio" (W. Va.), Frenchtown, Byram, Raven Rock and Riegelsville "Pa." (N.J.),
+  Bigheart "Kan." (Okla.), South St. Joseph "Kan." (Mo.), Arapahoe "Kan." (Colo.), and the N. & W.'s "Bluefield, Va., Va.".

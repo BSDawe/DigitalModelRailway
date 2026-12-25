@@ -9,7 +9,7 @@ const zoneAt = s => $('tz').value === '' ? net.st[s].zone : +$('tz').value;
 const local = (t, s) => t + zoneAt(s) * 3600, dayOf = x => Math.floor(x / DAY);
 const clock = (t, s) => { const x = Math.round((((local(t, s) % DAY) + DAY) % DAY) / 60) % 1440, h = Math.floor(x / 60); return `<span${h >= 12 ? ' class="pm"' : ''}>${h % 12 || 12}.${String(x % 60).padStart(2, '0')}<sub>${h >= 12 ? 'pm' : 'am'}</sub></span>`; };
 const date = (t, s, long) => { const d = dayOf(local(t, s)), q = new Date(DATE0 + d * DAY * 1000); return `${DAYN[((d % 7) + 7) % 7]} ${q.getUTCDate()}${long ? ' ' + ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August'][q.getUTCMonth()] : ''}`; };
-const dur = s => { const m = Math.round(s / 60), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60); return [d && `${d} d`, h && `${h} h`, !d && m % 60 && `${m % 60} min`].filter(Boolean).join(' ') || '0 min'; };
+const dur = s => { const m = Math.round(s / 60), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60); return [d && `${d} d`, h && `${h} h`, !d && m % 60 && `${m % 60} min`].filter(Boolean).join(' ').replace(/(\d) /g, '$1\u00a0') || '0 min'; };
 
 // ---------------------------------------------------------------- names
 const trainName = p => { const { t, L, water } = p.trip;                // as the map heads its trains
@@ -19,13 +19,30 @@ const trainName = p => { const { t, L, water } = p.trip;                // as th
 const railway = p => p.trip.t.cpl ? 'Central Park Line' : p.trip.water && p.trip.t.name ? p.trip.t.name : p.trip.L.label;
 const colour = p => { const { L, water } = p.trip; return water ? BOAT_COLOR[L.livery] || 'cp' : L.mainline ? L.livery || (L.kind === 'd' ? 'sps' : KIND_COLOR[L.kind]) : KIND_COLOR[L.kind] || 'bcer'; };
 
+// where a place is: "Vancouver, B.C. (GN)", "King Street Station, Seattle, Wash." The states come from data/states.json, worked out from the stations' positions (planner/states.py).
+let STATES = {};
+function inState(name, state) {
+  const m = /^(.*?)\s*(\([^()]*\))?$/.exec(name), base = shortName(m[1]).replace(new RegExp(`(.), (${STATES[state] || state})$`), '$1'), paren = m[2] ? ' ' + m[2] : '';
+  return !state || base === state || base.endsWith(', ' + state) ? base + paren : `${base}, ${state}${paren}`;
+}
+const fullName = s => inState(s.raw, s.state), cityName = s => inState(s.city, s.state);
+function setStates(t) { STATES = t.names; for (const L of net.lines) { let i = 0; for (const [ab, n] of t.lines[L.key] || []) for (let k = 0; k < n; k++, i++) { const s = net.st[L.idx[i]]; if (s && !s.state) s.state = ab; } } }
+// a train's destination may be beyond the map: a tag of its own first, else the state of the nearest place of that name
+function destName(trip) {
+  const z = net.st[trip.stops[trip.stops.length - 1].s], to = trip.t.to && String(trip.t.to).replace(/\s*\([^)]*\)/g, '').trim(); if (!to) return cityName(z); if (shortName(to) !== to) return to;
+  let q = null, bd = 1e9; for (const s of net.byCity.get(to) || []) { const d = KM(s, z); if (d < bd) { bd = d; q = s; } } return q ? cityName(q) : to;
+}
+
 // ---------------------------------------------------------------- choosing places
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\bsaint\b/g, 'st').trim();
 function makePlaces() {
   const list = L => { const a = [...L]; return a.slice(0, 3).join(', ') + (a.length > 3 ? ` and ${a.length - 3} more` : ''); };
-  for (const c of new Set(net.city.values())) places.push({ id: '~' + c.lead.gid, ids: c.ids, label: c.name, show: c.raw, sub: `Any of ${c.ids.length} stations`, n: norm(c.raw), calls: c.calls * 3, city: true });
-  for (const s of net.st) if (s.calls && s.lon != null) places.push({ id: s.gid, ids: [s.i], label: s.name, show: s.raw, sub: list(s.lines), n: norm(s.raw), calls: s.calls, city: false });
-  // places of one name are told apart by the busiest place near them ("Vancouver, near Portland")
+  const words = (show, list) => ' ' + norm(show + ' ' + list.map(a => STATES[a] || '').join(' '));   // "Portland, Ore." is found by "portland oregon" too
+  for (const c of new Set(net.city.values())) { const by = new Map(); for (const i of c.ids) { const s = net.st[i]; if (s.state) by.set(s.state, (by.get(s.state) || 0) + s.calls); }
+    const all = [...by].sort((a, b) => b[1] - a[1]).map(x => x[0]), show = all.length ? inState(c.name, all[0]) + all.slice(1).map(a => ' / ' + a).join('') : c.raw;       // Niagara Falls, Ont. / N.Y.
+    places.push({ id: '~' + c.lead.gid, ids: c.ids, label: show, show, sub: `Any of ${c.ids.length} stations`, n: norm(show), words: words(show, all), calls: c.calls * 3, city: true }); }
+  for (const s of net.st) if (s.calls && s.lon != null) { const show = fullName(s); places.push({ id: s.gid, ids: [s.i], label: show, show, sub: list(s.lines), n: norm(show), words: words(show, [s.state]), calls: s.calls, city: false }); }
+  // two places of one name in one state are told apart by the busiest place near them
   const same = new Map(); for (const p of places) (same.get(p.n) || same.set(p.n, []).get(p.n)).push(p);
   const big = [...new Set(net.city.values())].filter(c => c.calls > 120).map(c => ({ city: c.name, lon: c.lead.lon, lat: c.lead.lat, calls: c.calls }));
   for (const g of same.values()) { const far = g.some(p => KM(net.st[p.ids[0]], net.st[g[0].ids[0]]) > 30); if (!far) continue;
@@ -34,7 +51,7 @@ function makePlaces() {
 }
 function search(q) {
   const n = norm(q); if (!n) return []; const w = n.split(' '), hit = [];
-  for (const p of places) { const words = ' ' + p.n; if (!w.every(x => words.includes(' ' + x))) continue; hit.push([p.n === n || p.n.startsWith(n + ' ') ? 0 : p.n.startsWith(n) ? 1 : 2, -p.calls, p]); }
+  for (const p of places) { if (!w.every(x => p.words.includes(' ' + x))) continue; hit.push([p.n === n || p.n.startsWith(n + ' ') ? 0 : p.n.startsWith(n) ? 1 : 2, -p.calls, p]); }
   return hit.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 12).map(h => h[2]);
 }
 function setEnd(which, p, go = true) { if (which === 'from') A = p; else B = p; $(which).value = p ? p.label : ''; if (go) query(); }
@@ -74,7 +91,7 @@ function dress(J) { if (J.info) return J; J.info = J.legs.map(l => legInfo(net, 
 function none() {
   const sea = !$('sea').checked; $('out').innerHTML = `<p class="msg"><b>No journey found within two weeks.</b> ${sea ? 'Steamships are turned off in the options; one may be needed here. ' : ''}The two places may not be joined by the lines on the map, or the only link may be a steamer that sailed on another date.</p>`; dirty(); }
 
-const placeName = s => esc(net.st[s].name), START = j => j.legs[0].link ? j.legs[0].link.from : j.info[0].calls[0].s, END = j => { const c = j.info[j.info.length - 1].calls; return j.end ? j.end.to : c[c.length - 1].s; };
+const placeName = s => esc(fullName(net.st[s])), START = j => j.legs[0].link ? j.legs[0].link.from : j.info[0].calls[0].s, END = j => { const c = j.info[j.info.length - 1].calls; return j.end ? j.end.to : c[c.length - 1].s; };
 function linkRow(k) { return `<div class="leg w"><div class="t"></div><div class="rail"></div><div class="body">${k.how === 'walk' ? 'Walk' : 'Cross town'} to ${placeName(k.to)}, ${(k.km * 0.6214).toFixed(1)} miles, allow ${Math.round(k.t / 60)} minutes</div></div>`; }
 function mapLink(p, dep, s) {                                          // the train on the map at the moment it is boarded: the map's day runs from 3 a.m. Pacific
   const dd = Math.floor((dep - 3 * 3600) / DAY), k = dd - p.day, T = dep - dd * DAY, dated = p.trip.t.d0 !== undefined; if (k < -1 || (dated && (dd < 0 || dd > 6))) return '';
@@ -84,10 +101,10 @@ function mapLink(p, dep, s) {                                          // the tr
 function legHTML(i) {
   const c = i.calls, a = c[0], z = c[c.length - 1], p = i.parts[0], e = i.parts[i.parts.length - 1], col = `style="--c:var(--${colour(p)})"`;
   const names = []; for (const q of i.parts) { const n = trainName(q) + '|' + railway(q); if (!names.some(x => x.n === n)) names.push({ n, q }); }
-  const own = p.trip.t.name && !p.trip.water ? p.trip.t.name : '', lastStop = e.trip.t.to || net.st[e.trip.stops[e.trip.stops.length - 1].s].city, mid = c.slice(1, -1);
+  const own = p.trip.t.name && !p.trip.water ? p.trip.t.name : '', mid = c.slice(1, -1);
   const est = x => x.est ? ' <small>est.</small>' : '', note = names.slice(1).map(x => `${esc(trainName(x.q))}, ${esc(railway(x.q))}`).join('; ');
   return `<div class="leg a" ${col}><div class="t">${clock(a.dep, a.s)}${est(a)}<small>${date(a.dep, a.s)}</small></div><div class="rail"></div><div><div class="p">${placeName(a.s)}</div>
-      <div class="body"><span class="badge">${esc(trainName(p))}</span>${own ? `<b>${esc(own)}</b>` : ''}<div class="r">${esc(railway(p))}, to ${esc(shortName(String(lastStop).replace(/\s*\([^)]*\)/g, '').trim()))} · ${dur(i.arr - i.dep)}</div>
+      <div class="body"><span class="badge">${esc(trainName(p))}</span>${own ? `<b>${esc(own)}</b>` : ''}<div class="r">${esc(railway(p))}, to ${esc(destName(e.trip))} · ${dur(i.arr - i.dep)}</div>
       ${note ? `<div class="r">Through as ${note}</div>` : ''}
       ${mid.length ? `<details><summary>${mid.length} ${mid.length === 1 ? 'stop' : 'stops'} on the way</summary><ol>${mid.map(x => `<li><span>${placeName(x.s)}</span><span>${clock(x.dep, x.s)}${est(x)}</span></li>`).join('')}</ol></details>` : ''}
       ${mapLink(p, a.dep, a.s)}</div></div></div>
@@ -163,7 +180,7 @@ function draw() {
   else for (const p of [A, B]) if (p) ends.push([p.ids[0], true]);
   g.textBaseline = 'middle'; const taken = [], seen = new Set();
   for (const [s] of ends) { const q = net.st[s]; g.beginPath(); g.arc(sx(q.x), sy(q.y), 5, 0, 7); g.fillStyle = css('panel'); g.fill(); g.strokeStyle = css('text'); g.lineWidth = 2.4; g.stroke(); }
-  for (const [s, big] of ends.sort((a, b) => b[1] - a[1])) { const q = net.st[s], n = q.city; if (seen.has(n)) continue; seen.add(n); g.font = `700 ${big ? 16 : 13.5}px ${css('display')}`; const w = g.measureText(n).width, x = sx(q.x), y = sy(q.y), left = x + 12 + w > W, r = left ? [x - 12 - w, y - 9, x - 8, y + 9] : [x + 8, y - 9, x + 12 + w, y + 9];
+  for (const [s, big] of ends.sort((a, b) => b[1] - a[1])) { const q = net.st[s], n = cityName(q); if (seen.has(n)) continue; seen.add(n); g.font = `700 ${big ? 16 : 13.5}px ${css('display')}`; const w = g.measureText(n).width, x = sx(q.x), y = sy(q.y), left = x + 12 + w > W, r = left ? [x - 12 - w, y - 9, x - 8, y + 9] : [x + 8, y - 9, x + 12 + w, y + 9];
     if (taken.some(t => r[0] < t[2] && r[2] > t[0] && r[1] < t[3] && r[3] > t[1])) continue; taken.push(r); label(g, n, left ? r[0] + 2 : r[0] + 1, y, css('ink')); }
 }
 function fitBox(x0, y0, x1, y1) { view.cx = (x0 + x1) / 2; view.cy = (y0 + y1) / 2; view.k = Math.max(0.00006, Math.min(0.03, Math.min((W - 90) / Math.max(1, x1 - x0), (H - 70) / Math.max(1, y1 - y0)))); dirty(); }
@@ -189,12 +206,13 @@ cv.addEventListener('pointerup', e => { const n = at(e); ptr.delete(e.pointerId)
   const note = $('load'), unpack = r => { if (!r || !r.p) return r; const p = r.p, out = new Array(p.length / 3); let a = 0, b = 0, c = 0; for (let i = 0, j = 0; i < p.length; i += 3, j++) { a += p[i]; b += p[i + 1]; c += p[i + 2]; out[j] = [a / 1e6, b / 1e6, c / 10]; } return out; };
   try {
     const man = await (await fetch('data/manifest.json', { cache: 'no-cache' })).json(); let done = 0;
+    const states = man.states ? fetch('data/' + man.states).then(r => r.json()).catch(() => null) : null;                          // without it the names go untagged; nothing else is lost
     if (man.tiles) fetch(man.tiles + 'index.json').then(r => r.json()).then(ix => { ix.base = man.tiles; ix.has = Object.keys(ix.tiles).sort((a, b) => a - b).map(z => new Set(ix.tiles[z])); TILES = ix; dirty(); }).catch(() => {});
     const got = await Promise.all(man.files.map(async f => { const r = await fetch('data/' + f.file); if (!r.ok) throw new Error(f.file + ': ' + r.status); const j = await r.json(); note.textContent = `Loading the timetables… ${++done} of ${man.files.length}`; return [f.name, j]; }));
     note.textContent = 'Putting the connections together…'; await new Promise(r => setTimeout(r, 30));
     const by = Object.fromEntries(got), core = by.core, lines = {}; core.route = unpack(core.route); if (core.bl) core.bl.route = unpack(core.bl.route);
     for (const [n, j] of got) if (n !== 'core' && n !== 'water') for (const L of j.lines) { L.route = unpack(L.route); lines[L.key] = L; }
     core.lines = man.order.map(k => lines[k]).filter(Boolean);
-    const N = buildNetwork(core, { SERVICES, shortName }); net = N; makeTracks(); makePlaces(); if (!location.hash) { const a = P(-126, 33), b = P(-60, 33), c = P(-95, 56), d = P(-95, 26); fitBox(a[0], c[1], b[0], d[1]); } openHash();
+    const N = buildNetwork(core, { SERVICES, shortName }); net = N; net.byCity = new Map(); for (const s of net.st) if (s.lon != null) (net.byCity.get(s.city) || net.byCity.set(s.city, []).get(s.city)).push(s); const t = await states; if (t) setStates(t); makeTracks(); makePlaces(); if (!location.hash) { const a = P(-126, 33), b = P(-60, 33), c = P(-95, 56), d = P(-95, 26); fitBox(a[0], c[1], b[0], d[1]); } openHash();
   } catch (e) { note.textContent = 'The timetables did not load: ' + e.message + '. Reload the page to try again.'; console.error(e); }
 })();

@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 550 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 515 is published (https://bsdawe.github.io/DigitalModelRailway/); what each version did is in STATE.md, "Recent versions", and CHANGELOG.md.
+- Version 516 is published (https://bsdawe.github.io/DigitalModelRailway/); what each version did is in STATE.md, "Recent versions", and CHANGELOG.md.
 - NEXT: whatever railway Brendan sends (the Santa Fe, pages 939 on, is in). If two chats are at work at once, read claude/COORDINATION.md in the project first. Ready to build without him: TODO.md, "Ready to build". Remind him of the B.&O.'s double headings at Washington (TODO.md, first section).
 - The Mississippi Rails site lost its Google Earth files on 23 Dec 2026: OpenStreetMap by Overpass is the fallback for track (write him the query; he runs it).
 - After building a railway: check_undrawn, find_doubles, find_shadows, find_backtracks, tools/audit.py, tools/town_moves.py.

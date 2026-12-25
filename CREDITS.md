@@ -54,7 +54,7 @@ the page.
 - The Yukon, Tanana and Nenana rivers in Alaska: **World Data Bank II**, distributed with GSHHG; the lower Yukon's banks and islands: **GSHHG**.
 - Alaska Railroad river service: river miles from **AlaskaRails.org** (https://alaskarails.org/historical/river/index.html); the Agulleit from **Wikipedia**, "Steamboats of the Yukon River" (CC BY-SA).
 - U.S. towns: **U.S. Cities Database** (Kelvin S. do Prado, MIT licence) and **[GeoNames](https://www.geonames.org/)** (CC BY 4.0; used to check and correct small stations).
-- Province, state and international borders: **Natural Earth** 1:10m (public domain).
+- Province, state and international borders: **Natural Earth** 1:10m (public domain); the state each U.S. station is in, for the journey planner: **U.S. Census Bureau** 1:500,000 (public domain).
 
 ## Thanks
 

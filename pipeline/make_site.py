@@ -79,6 +79,10 @@ def write(name, obj):
 # map's page (colours, service days, name rules, the projection) is taken from page_template.html here, not kept twice.
 SHARED = {'LAT0': 1, 'LCC': '})();', 'shortName': 1, 'KIND_COLOR': 1, 'BOAT_COLOR': 1, 'WKDY': 1, 'MAIN_ALL': 1, 'SERVICES': '] };'}   # 1: one line; else the end of its last line
 
+def planner_states(viz):
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('planner_states', os.path.join(HERE, 'planner', 'states.py')); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod); return mod.table(viz)
+
 def planner(tp):
     rows, out = tp.split('\n'), []
     for name, end in SHARED.items():
@@ -128,7 +132,8 @@ def main():
     if not m: raise SystemExit('make_site: the template script block was not found')
     app = 'const DATA = window.__DATA, WATER = window.__WATER;\n' + m.group(1)
     app_fn = f'app.{h8(app)}.js'; open(os.path.join(SITE, app_fn), 'w').write(app)
-    manifest = {'files': files, 'order': [L['key'] for L in lines], 'app': app_fn, 'tiles': tiles}
+    st = dumps(planner_states(viz)); st_fn = f'states.{h8(st)}.json'; open(os.path.join(DATA, st_fn), 'w').write(st)   # for the journey planner only; the map does not fetch it
+    manifest = {'states': st_fn, 'files': files, 'order': [L['key'] for L in lines], 'app': app_fn, 'tiles': tiles}
     open(os.path.join(DATA, 'manifest.json'), 'w').write(dumps(manifest))
     loader = open('site_loader.js').read()
     page = tp[:m.start()] + '<script>\n' + loader + '</script>' + tp[m.end():]
