@@ -1,0 +1,364 @@
+# Page 490 (September 28, 1947). The New York Central's trains in Table 43 left out. Tables 45 and 46: freight service only.
+
+@table t31w Huntington - Logan - Lorado
+@cols 52 50
+@days daily daily
+@start 4.45p 7.15a
+@section A E
+0.0 | Huntington | 4.45 7.15
+9.0 | Barboursville | 5.03 7.33
+19.0 | Inez | f5.23 f7.54
+27.0 | West Hamlin | 5.39 8.10
+32.0 | Branchland | 5.50 8.21
+36.0 | Midkiff | 5.58 8.30
+41.0 | Ranger | 6.10 8.43
+60.0 | Big Creek | 6.51 9.26
+64.0 | Chapmanville | 7.00 9.37
+73.0 | Peach Creek | 7.20 9.58
+74.0 | Logan | 7.30 10.06
+76.0 | Stollings | . f10.36
+80.0 | Rum Jct. | . f10.45
+88.0 | Man | . 11.07
+98.0 | Craneco | . f11.44
+99.0 | Lorado | . 11.53
+
+@table t31e Lorado - Logan - Huntington
+@cols 49 51
+@days daily daily
+@start 7.55a 11.55a
+@section A E
+0.0 | Lorado | . 11.55
+1.0 | Craneco | . 12.05
+11.0 | Man ar | . 12.34
+11.0 | Man lv | . 2.31
+19.0 | Rum Jct. | . f2.51
+23.0 | Stollings | . f2.59
+25.0 | Logan | 7.55 3.10
+26.0 | Peach Creek | 8.02 3.17
+35.0 | Chapmanville | 8.24 3.38
+39.0 | Big Creek | 8.33 3.48
+58.0 | Ranger | 9.10 4.27
+63.0 | Midkiff | 9.20 4.39
+67.0 | Branchland | 9.28 4.47
+72.0 | West Hamlin | 9.37 4.59
+80.0 | Inez | f9.54 f5.12
+90.0 | Barboursville | 10.12 5.28
+99.0 | Huntington | 10.30 5.47
+# Table 32: Huffville is on a branch of its own; 55 leaves it at 12.50 and 54 calls at Landville at 1.04: written as 54 all the way to West Gilbert
+
+@table t32aw Man - Huffville
+@cols 54-a
+@days daily
+@start 12.35p
+@section A E
+0.0 | Man | 12.35
+2.8 | Huffville | 12.49
+
+@table t32bw Huffville - West Gilbert
+@cols 54-b
+@days daily
+@start 12.50p
+@section A E
+0.0 | Huffville | 12.50
+3.0 | Landville | 1.04
+12.2 | West Gilbert | 1.55
+
+@table t32e West Gilbert - Man
+@cols 55
+@days daily
+@start 1.58p
+@section A E
+0.0 | West Gilbert | 1.58
+9.2 | Landville | 2.24
+11.9 | Man | 2.31
+
+@table t33w Allen - Wayland
+@cols 60 58
+@days daily daily
+@start 4.25p 10.42a
+@section A E
+0.0 | Allen | 4.25 10.42
+5.0 | Martin | 4.40 10.54
+17.5 | Garrett | . 11.38
+21.0 | Wayland | . 11.52
+
+@table t33e Wayland - Allen
+@cols 57 59
+@days daily daily
+@start 6.50a 2.40p
+@section A E
+0.0 | Wayland | . 2.40
+3.5 | Garrett | . 2.53
+16.0 | Martin | 6.50 3.40
+21.0 | Allen | 7.11 3.51
+
+@table t36w Shelby - Jenkins
+@cols 65
+@days exSun
+@start 12.10p
+@section A E
+0.0 | Shelby | 12.10
+4.1 | Yeager | f12.25
+8.1 | Penny | f12.37
+10.8 | Virgie | f12.45
+13.2 | Elswick | f12.53
+22.7 | Shelby Gap | f1.16
+25.4 | Burdine | f1.23
+28.1 | Jenkins | 1.38
+
+@table t36e Jenkins - Shelby
+@cols 64
+@days exSun
+@start 10.25a
+@section A E
+0.0 | Jenkins | 10.25
+2.7 | Burdine | f10.32
+5.4 | Shelby Gap | f10.38
+14.9 | Elswick | f11.00
+17.3 | Virgie | f11.09
+20.0 | Penny | f11.15
+24.0 | Yeager | f11.25
+28.1 | Shelby | 11.40
+# Table 38: No. 36 goes up to Hellier (12.42) and comes back as 55 (1.18), then on to Elkhorn City (1.45); its second start from Marrowbone is not printed: taken as 1.20. Paintsville - Carver is printed in the columns of 36 and 39, except Sundays, but is a train of its own without a number
+
+@table t38w Ashland - Elkhorn City
+@cols 38
+@days daily
+@start 3.50p
+@section A E
+0.0 | Ashland | 3.50
+5.3 | Catlettsburg | 4.04
+31.0 | Louisa | 4.58
+39.0 | Chapman | f5.16
+49.0 | Richardson | -
+58.0 | Whitehouse | 5.58
+67.0 | Paintsville | 6.21
+68.8 | Van Lear Jct. | f6.29
+80.0 | Prestonsburg | 6.54
+90.0 | Allen | 7.16
+100.0 | Harold | 7.38
+111.0 | Pikeville | 8.06
+119.0 | Shelby | 8.25
+121.2 | Sutton | -
+126.3 | Marrowbone | 8.42
+134.0 | Elkhorn City | 9.00
+
+@table t38hw Ashland - Hellier
+@cols 36-a
+@days daily
+@start 6.30a
+@section A E
+0.0 | Ashland | 6.30
+5.3 | Catlettsburg | 6.44
+31.0 | Louisa | 7.42
+39.0 | Chapman | f8.00
+49.0 | Richardson | -
+58.0 | Whitehouse | 8.45
+67.0 | Paintsville | 9.14
+68.8 | Van Lear Jct. | 9.22
+80.0 | Prestonsburg | 9.52
+90.0 | Allen | 10.22
+100.0 | Harold | 10.48
+111.0 | Pikeville | 11.37
+119.0 | Shelby | 12.03
+121.2 | Sutton | -
+126.3 | Marrowbone ar | 12.17
+126.3 | Marrowbone lv | 12.18
+134.1 | Hellier | 12.42
+
+@table t38he Hellier - Marrowbone
+@cols 55-h
+@days daily
+@start 12.45p
+@section A E
+0.0 | Hellier | 12.45
+7.8 | Marrowbone | 1.18
+
+@table t38iw Marrowbone - Elkhorn City
+@cols 36-b
+@days daily
+@start 1.20p
+@section A E
+0.0 | Marrowbone | 1.20
+7.7 | Elkhorn City | 1.45
+
+@table t38e Elkhorn City - Ashland
+@cols 37 39
+@days daily daily
+@start 5.45a 2.25p
+@section A E
+0.0 | Elkhorn City | 5.45 2.25
+7.7 | Marrowbone | 6.01 2.42
+12.8 | Sutton | f6.10 f2.51
+15.0 | Shelby | 6.16 2.56
+23.0 | Pikeville | 6.40 3.19
+34.0 | Harold | 7.06 3.48
+44.0 | Allen | 7.31 4.17
+54.0 | Prestonsburg | 7.51 4.38
+65.2 | Van Lear Jct. | f8.15 5.03
+67.0 | Paintsville | 8.25 5.20
+76.0 | Whitehouse | 8.45 5.40
+85.0 | Richardson | - -
+95.0 | Chapman | f9.25 f6.20
+103.0 | Louisa | 9.44 6.36
+128.7 | Catlettsburg | 10.38 7.31
+134.0 | Ashland | 10.50 7.45
+
+@table t38cw Paintsville - Carver
+@cols t38cw_1x
+@days exSun
+@start 9.50a
+@section A E
+0.0 | Paintsville | 9.50
+19.0 | Royalton | 11.25
+25.0 | Carver | 11.55
+
+@table t38ce Carver - Paintsville
+@cols t38ce_1x
+@days exSun
+@start 12.01p
+@section A E
+0.0 | Carver | 12.01
+6.0 | Royalton ar | 12.28
+6.0 | Royalton lv | 2.20
+25.0 | Paintsville | 3.50
+# Table 39: the start from Ligon is not printed for 158: taken as 12.07 (16 minutes for the 4 miles, as going up)
+
+@table t39aw Martin - Ligon
+@cols 158-a
+@days daily
+@start 10.54a
+@section A E
+0.0 | Martin | 10.54
+1.1 | Hite | f11.08
+3.1 | Salisbury | f11.13
+8.4 | Gibson | -
+10.2 | McDowell | f11.32
+12.1 | Orkney | f11.37
+14.3 | Gearhart | f11.43
+16.2 | Clear Creek Jct. | 11.48
+20.2 | Ligon | 12.04
+
+@table t39ae Ligon - Martin
+@cols 159-b
+@days daily
+@start 2.03p
+@section A E
+0.0 | Ligon | 2.03
+4.0 | Clear Creek Jct. | 2.18
+5.9 | Gearhart | f2.24
+8.1 | Orkney | f2.30
+10.0 | McDowell | f2.36
+11.8 | Gibson | -
+17.1 | Salisbury | f2.57
+19.1 | Hite | f3.03
+20.2 | Martin | 3.40
+
+@table t39bw Ligon - Wheelwright
+@cols 158-b
+@days daily
+@start 12.07p
+@section A E
+0.0 | Ligon | 12.07
+4.0 | Clear Creek Jct. | 12.23
+6.0 | Buckingham | f12.30
+7.5 | Burton | -
+7.9 | Wheelwright Jct. | 12.37
+9.4 | Wheelwright | 12.44
+
+@table t39cw Wheelwright - Weeksbury
+@cols 158-c
+@days daily
+@start 12.50p
+@section A E
+0.0 | Wheelwright | 12.50
+1.5 | Wheelwright Jct. | 12.57
+4.6 | Weeksbury | 1.07
+
+@table t39de Weeksbury - Ligon
+@cols 159-a
+@days daily
+@start 1.17p
+@section A E
+0.0 | Weeksbury | 1.17
+3.1 | Wheelwright Jct. | 1.29
+3.5 | Burton | -
+5.0 | Buckingham | f1.35
+7.0 | Clear Creek Jct. | 1.42
+11.0 | Ligon | 1.58
+
+@table t43w Columbus - Athens
+@cols 30
+@days exSun
+@start 8.35a
+@section A E
+0.0 | Columbus | 8.35
+4.3 | South Columbus | 8.46
+12.0 | Groveport | 9.00
+16.1 | Canal Winchester | 9.03
+22.8 | Carroll | f9.18
+31.7 | Lancaster | 9.36
+38.5 | Sugar Grove | 9.49
+49.7 | Logan (O.) ar | 10.10
+49.7 | Logan (O.) lv | 10.25
+56.5 | Haydenville | 10.40
+62.1 | Nelsonville | 10.50
+76.5 | Athens | 11.25
+
+@table t43e Athens - Columbus
+@cols 37
+@days exSun
+@start 5.35p
+@section A E
+0.0 | Athens | 5.35
+14.4 | Nelsonville | 6.03
+20.0 | Haydenville | 6.11
+26.8 | Logan (O.) | 6.30
+38.0 | Sugar Grove | c6.48
+44.8 | Lancaster | 7.00
+53.7 | Carroll | c7.12
+60.4 | Canal Winchester | f7.22
+64.5 | Groveport | f7.29
+72.2 | South Columbus | 7.44
+76.5 | Columbus | 8.00
+# Table 44: Columbus - Logan are the times of Table 43's 30 and 37; 130 has its own dagger at Logan
+
+@table t44w Logan - Pomeroy
+@cols 130
+@days exSun
+@start 10.20a
+@section A E
+0.0 | Logan (O.) | 10.20
+11.6 | Starr | 10.41
+13.9 | New Plymouth | 10.47
+25.7 | McArthur | 11.10
+28.5 | Dundas | 11.21
+36.6 | Radcliff | 11.37
+50.7 | Vinton | 12.05
+55.4 | Bidwell | 12.14
+59.4 | Kerrs | f12.23
+64.9 | Gallipolis | 12.39
+69.5 | Kanauga | f12.46
+75.5 | Cheshire | 12.57
+81.0 | Middleport | 1.07
+83.1 | Pomeroy | 1.15
+
+@table t44e Pomeroy - Logan
+@cols 137
+@days exSun
+@start 3.25p
+@section A E
+0.0 | Pomeroy | 3.25
+2.1 | Middleport | 3.30
+7.6 | Cheshire | 3.41
+13.6 | Kanauga | f3.52
+18.2 | Gallipolis | 4.04
+23.7 | Kerrs | f4.13
+27.7 | Bidwell | 4.22
+32.4 | Vinton | 4.32
+46.5 | Radcliff | 5.00
+54.6 | Dundas | 5.14
+57.4 | McArthur | 5.24
+69.2 | New Plymouth | 5.44
+71.5 | Starr | 5.49
+83.1 | Logan (O.) | 6.10

@@ -1,0 +1,5 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 61 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=219 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Whitesville, W. Va.|CO_WHITESVILLE_WV",1,E,1.15p
+4.0,"Blue Pennant, W. Va.|CO_BLUE_PENNANT_WV",1,E,1.33p

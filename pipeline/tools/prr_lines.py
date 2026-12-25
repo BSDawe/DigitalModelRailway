@@ -73,7 +73,7 @@ if PP.SYS == 'erie':                                              # stations it 
     GID = {'Jersey City': 'ERIE_JERSEY_CITY_N_J', 'Susquehanna Transfer': 'NYSW_SUSQUEHANNA_TRANSFER_N_J', 'Elmira': 'PRR_ELMIRA_NY', 'Buffalo (Lehigh Valley Terminal)': 'CN_BUFFALO_LEHIGH_VALLEY_N_Y', 'Youngstown': 'NYC_YOUNGSTOWN_OHIO', 'Cleveland': 'BO_CLEVELAND_ERIE_STATION_OH',
            'East 93d Street': 'BO_CLEVELAND_93D_STREET_OH', 'Akron': 'PRR_AKRON_OH', 'Marion': 'NYC_MARION_OHIO', 'Englewood': 'WAB_ENGLEWOOD_63D_ST_IL', 'Chicago (Dearborn Station)': 'CN_CHICAGO_DEARBORN_ILL'}
     NAMEFIX = {'Jersey City': 'Pavonia Terminal', 'Cleveland': 'Erie Station, Cleveland', 'East 93d Street': '93d Street, Cleveland', 'East 55th Street': '55th Street, Cleveland', 'Hohokus': 'Ho-Ho-Kus', 'Youngstown': 'Youngstown', 'Buffalo (Lehigh Valley Terminal)': 'Buffalo', 'Portage-Letchworth Park': 'Portage'}
-if PP.SYS in ('nw', 'nkp', 'atsf'):                                       # the newer railways keep their own in lines.json: _gid (shared stations), _names, _st (a station's state)
+if PP.SYS in ('nw', 'nkp', 'atsf', 'co'):                                       # the newer railways keep their own in lines.json: _gid (shared stations), _names, _st (a station's state)
     _X = json.load(open(os.path.join(H, 'timetables_' + PP.SYS, 'lines.json'))); GID, NAMEFIX, HANDX = _X.get('_gid', {}), _X.get('_names', {}), _X.get('_st', {})
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
@@ -89,15 +89,15 @@ def station(b, n):
         best = max(((len(PL[x]), p) for p, a, x in pos.get(n, []) if km(p, here[0]) < 6), default=(0, None))[1]
         if best: here = (best, True)
     st = HANDST.get(n) if PP.SYS == 'prr' and n in HANDST and not (n == 'Frankford' and here[0][1] < 39) and not (n == 'Trenton' and km(here[0], PT['Trenton']) > 6) else None
-    if PP.SYS in ('nw', 'nkp', 'atsf'): ok = set(ED[b]['states'].split()); st = HANDX.get(n) or ([*ok][0] if len(ok) == 1 else None) or min((c for c in ALLC if c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
+    if PP.SYS in ('nw', 'nkp', 'atsf', 'co'): ok = set(ED[b]['states'].split()); st = HANDX.get(n) or ([*ok][0] if len(ok) == 1 else None) or min((c for c in ALLC if c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
     if PP.SYS in ('bo', 'erie'):                                  # only the states the table runs through; the Ohio River lines by the bank
         ok = set(ED[b]['states'].split()); st = (HANDBO if PP.SYS == 'bo' else {'Sharon': 'PA', 'Sparrowbush': 'NY', 'Mill Rift': 'PA', 'Shohola': 'PA', 'Pond Eddy': 'PA', 'Westcolang Park': 'PA', 'Skinners': 'NY', 'Cochecton': 'NY', 'Lordville': 'NY', 'Gulf Summit': 'NY', 'Sparkill': 'NY', 'Pearl River': 'NY', 'Northvale': 'NJ'}).get(n) or min((c for c in ALLC if not ok or c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
     st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
-    elif n in GID and (near_pt or PP.SYS in ('cnj', 'bo', 'erie', 'nw', 'nkp', 'atsf') or n in ('East St. Louis', 'Delaware')): s = GID[n]
+    elif n in GID and (near_pt or PP.SYS in ('cnj', 'bo', 'erie', 'nw', 'nkp', 'atsf', 'co') or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
-    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'BO_' if PP.SYS == 'bo' else 'ERIE_' if PP.SYS == 'erie' else 'KCMO_' if st in ('CH', 'SI') else PP.SYS.upper() + '_' if PP.SYS in ('nw', 'nkp', 'atsf') else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
+    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'BO_' if PP.SYS == 'bo' else 'ERIE_' if PP.SYS == 'erie' else 'KCMO_' if st in ('CH', 'SI') else PP.SYS.upper() + '_' if PP.SYS in ('nw', 'nkp', 'atsf', 'co') else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
     if s in INFO and km(INFO[s]['p'], here[0]) > 6: s += '_2'
     if s not in INFO: INFO[s] = dict(raw=n, name=nm + ', ' + AB[st], p=tuple(round(x, 6) for x in inv(*node)), node=node)
@@ -442,7 +442,7 @@ def write(L, d='timetables_prr', pfx='prr'):
         mile = [0.0]
         for a, b in zip(used_rows, used_rows[1:]):
             t = l['c'][b] - l['c'][a]; p = PM.get((st[a], st[b])); mile.append(mile[-1] + (p if p is not None and abs(p - t) < max(2.5, .15 * t) else t))
-        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Baltimore & Ohio' if d == 'timetables_bo' else 'Erie' if d == 'timetables_erie' else 'Norfolk & Western' if d == 'timetables_nw' else 'Nickel Plate' if d == 'timetables_nkp' else 'Santa Fe' if d == 'timetables_atsf' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d.split('_')[1]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
+        head = [f"# {'Reading' if d == 'timetables_rdg' else 'Jersey Central' if d == 'timetables_cnj' else 'Baltimore & Ohio' if d == 'timetables_bo' else 'Erie' if d == 'timetables_erie' else 'Norfolk & Western' if d == 'timetables_nw' else 'Nickel Plate' if d == 'timetables_nkp' else 'Santa Fe' if d == 'timetables_atsf' else 'Chesapeake & Ohio' if d == 'timetables_co' else 'Pennsylvania'} Railroad, Official Guide, May 1948: line {k} of tools/{d.split('_')[1]}_lines.py (the notes are with the transcriptions, {d}/src). EASTERN STANDARD TIME throughout (Central an hour added)."]
         for col, r, dr, un in cols:
             dd = 'daily' if len(r['days']) == 7 else 'ex Sun' if r['days'] == set(range(6)) else ','.join(DAYS[x] for x in sorted(r['days']))
             nm, rm = split_name(r['name'], pfx == 'prsl'); head.append(f'#train col={col} num={"" if un else re.sub(r"^M(?=\d)", "", r["num"])} dir={dr} days="{dd}" kind={"motor" if motor(r) else "mixed" if r["num"][0] == "M" else "passenger"}' + (f' name="{nm}"' if nm else '') + (f' note="{rm}"' if rm else ''))

@@ -1,0 +1,11 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 33 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=305 dir=down days="daily" kind=mixed
+#train col=c1 num=303 dir=down days="daily" kind=passenger
+#train col=c2 num=310 dir=up days="daily" kind=mixed
+#train col=c3 num=306 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Clifton Forge, Va.|CO_CLIFTON_FORGE_VA",1,E,2.00p,6.15a,10.35a,9.45p
+13.0,"Covington, Va.|CO_COVINGTON_VA",1,E,2.35p,7.05a,10.05a,9.18p
+24.0,"Falling Spring, Va.|CO_FALLING_SPRING_VA",0,E,f3.08p,f7.33a,f9.25a,f8.50p
+29.0,"Jenkins Ford, Va.|CO_JENKINS_FORD_VA",0,E,f3.20p,f7.43a,f9.15a,f8.40p
+38.0,"Hot Springs, Va.|CO_HOT_SPRINGS_VA",1,E,4.00p,8.10a,8.45a,8.15p

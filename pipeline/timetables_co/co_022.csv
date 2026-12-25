@@ -1,0 +1,8 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 22 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=243 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0
+0.0,"Barrett, W. Va.|CO_BARRETT_WV",1,E,11.10a
+5.0,"Jackson, W. Va.|CO_JACKSON_WV",0,E,f11.20a
+6.0,"Kohlsaat, W. Va.|CO_KOHLSAAT_WV",0,E,f11.22a
+10.0,"West Jct., W. Va.|CO_WEST_JCT_WV",0,E,11.33a
+22.0,"Madison, W. Va.|CO_MADISON_WV",1,E,12.01p

@@ -1,0 +1,13 @@
+# Campbell's Creek Railroad (Official Guide, May 1948, table dated November, 1947). Eastern time; all daily, except Sunday. Nos. 6, 2 and 1 run up the Point Lick branch to Rensford and back on their way: laid here in two pieces, joined at Rensford.
+#train col=c6 num=6 dir=down days="ex Sun" kind=passenger note="Campbell's Creek Railroad No. 6 (Official Guide, May 1948; Eastern time)."
+#train col=c2 num=2 dir=down days="ex Sun" kind=passenger note="Campbell's Creek Railroad No. 2 (Official Guide, May 1948; Eastern time)."
+#train col=c1 num=1 dir=up days="ex Sun" kind=passenger note="Campbell's Creek Railroad No. 1 (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,c6,c2,c1
+0,"Rensford, W. Va.",1,WV,E,lv 3.23p,lv 6.13a,ar 8.01a
+1,"Midway, W. Va.",0,WV,E,3.27p,6.17a,7.56a
+2.5,"Point Lick Junction, W. Va.",0,WV,E,3.34p,6.24a,7.51a
+3.5,"Tad, W. Va.",0,WV,E,3.37p,6.27a,7.46a
+6.5,"Cinco, W. Va.",0,WV,E,3.47p,6.37a,7.36a
+8.7,"Eight Mile, W. Va.",0,WV,E,3.54p,6.44a,7.30a
+13,"Mill Hollow, W. Va.",0,WV,E,4.06p,6.56a,7.18a
+13.5,"Putney, W. Va.",1,WV,E,ar 4.10p,ar 7.00a,lv 7.15a

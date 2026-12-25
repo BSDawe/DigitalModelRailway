@@ -51,3 +51,5 @@ pipeline/traces/shortlines/*.kml
 pipeline/traces/cuba/Cuba_OSM_Stations.geojson
 pipeline/traces/hf/Potomac_Edison.kmz
 pipeline/scans/og1948_hf
+pipeline/traces/co/*.kmz
+pipeline/scans/og1948_co

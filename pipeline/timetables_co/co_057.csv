@@ -1,0 +1,7 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 57 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t38cw_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t38ce_1x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t38cw_1x,t38ce_1x
+0.0,"Paintsville, Ky.|CO_PAINTSVILLE_KY",1,E,9.50a,3.50p
+19.0,"Royalton, Ky.|CO_ROYALTON_KY",0,E,11.25a,ar 12.28p / lv 2.20p
+25.0,"Carver, Ky.|CO_CARVER_KY",1,E,11.55a,12.01p

@@ -1,0 +1,34 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 6 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=106 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,7.55a,11.20p
+5.0,"Comstock Park, Mich.|CO_COMSTOCK_PARK_MI",0,E,8.16a,
+15.0,"Sparta, Mich.|CO_SPARTA_MI",1,E,8.35a,f10.45p
+20.0,"Kent City, Mich.|CO_KENT_CITY_MI",0,E,8.45a,f10.37p
+22.0,"Casnovia, Mich.|CO_CASNOVIA_MI",0,E,8.52a,
+26.0,"Bailey, Mich.|CO_BAILEY_MI",0,E,f8.59a,
+30.0,"Grant, Mich.|CO_GRANT_MI",0,E,9.07a,f10.19p
+36.0,"Newaygo, Mich.|CO_NEWAYGO_MI",1,E,9.20a,f10.07p
+47.0,"White Cloud, Mich.|CO_WHITE_CLOUD_MI",1,E,9.44a,9.50p
+63.0,"Biteley, Mich.|CO_BITELEY_MI",0,E,10.12a,f9.23p
+74.0,"Baldwin, Mich.|CO_BALDWIN_MI",1,E,ar 10.30a / lv 10.45a,ar 8.51p / lv 9.06p
+85.0,"Peacock, Mich.|CO_PEACOCK_MI",0,E,,f8.33p
+91.0,"Irons, Mich.|CO_IRONS_MI",0,E,f11.13a,f8.23p
+98.0,"Wellston, Mich.|CO_WELLSTON_MI",0,E,f11.23a,f8.12p
+106.0,"Brethren, Mich.|CO_BRETHREN_MI",0,E,11.37a,f7.58p
+110.0,"Kaleva, Mich.|CO_KALEVA_MI",1,E,11.55a,7.51p
+121.0,"Thompsonville, Mich.|CO_THOMPSONVILLE_MI",1,E,12.15p,7.28p
+130.0,"Bendon, Mich.|CO_BENDON_MI",0,E,f12.31p,f7.09p
+134.0,"Interlochen, Mich.|CO_INTERLOCHEN_MI",0,E,f12.39p,f7.03p
+138.0,"Grawn, Mich.|CO_GRAWN_MI",0,E,12.46p,
+148.0,"Traverse City, Mich.|CO_TRAVERSE_CITY_MI",1,E,ar 1.01p / lv 1.16p,6.38p
+159.0,"Williamsburg, Mich.|CO_WILLIAMSBURG_MI",0,E,1.33p,6.06p
+168.0,"Rapid City, Mich.|CO_RAPID_CITY_MI",0,E,1.48p,5.51p
+172.0,"Alden, Mich.|CO_ALDEN_MI",0,E,1.55p,5.45p
+183.0,"Bellaire, Mich.|CO_BELLAIRE_MI",1,E,2.14p,5.28p
+191.0,"Central Lake, Mich.|CO_CENTRAL_LAKE_MI",0,E,2.25p,5.14p
+198.0,"Ellsworth, Mich.|CO_ELLSWORTH_MI",0,E,2.36p,5.02p
+210.0,"Charlevoix, Mich.|CO_CHARLEVOIX_MI",1,E,3.00p,4.43p
+218.0,"Bayshore, Mich.|CO_BAYSHORE_MI",0,E,f3.14p,f4.24p
+225.0,"Petoskey, Mich.|CO_PETOSKEY_MI",1,E,3.30p,4.10p

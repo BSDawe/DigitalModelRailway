@@ -5395,3 +5395,16 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
   names already tagged it agrees on 99.5 %; 29 stations on river banks or on the line are set by hand (planner/states_by_hand.json).
 - Tags in the timetable data that look wrong (not changed): Steubenville "W. Va." (Ohio), Williamson "Ky." (W. Va.), Wellsburg and Warwood "Ohio" (W. Va.), Frenchtown, Byram, Raven Rock and Riegelsville "Pa." (N.J.),
   Bigheart "Kan." (Okla.), South St. Joseph "Kan." (Mo.), Arapahoe "Kan." (Colo.), and the N. & W.'s "Bluefield, Va., Va.".
+
+## Version 517
+
+25 December 2026 (Brendan's Official Guide pages 484, 485 and 487 - 493 and his Chesapeake__Ohio.kmz, Pere_Marquette.kmz, Buffalo_Creek__Gauley_RR.kmz and Campbells_Creek_RR.kmz).
+
+- The Chesapeake & Ohio (co_build: co_001 - co_064): Phoebus and Washington - Cincinnati, Detroit and Louisville, the James River line, the Hot Springs, Greenbrier and mine branches, and the Pere Marquette District
+  under its own label, "Pere Marquette". 183 trains. Eastern time (Wisconsin and Chicago Central) as printed. Table 2 (page 486) is not on file.
+- The C. & O.'s boats (co_ferry_build): the car ferries Ludington - Manitowoc and Ludington - Milwaukee (12 crossings a day) and the steamer Norfolk - Newport News. Ludington - Kewaunee has no printed times: left out.
+- The Buffalo Creek & Gauley (Dundon - Widen) and Campbell's Creek Railroad (Reed - Rensford - Putney).
+- Mine-branch trains that change number where they turn are one train to follow (Cabin Creek - Kayford - Hazy Creek - Colcord; Hellier; Man - West Gilbert): real_ends NUM_JOINS.
+- Mixed trains of every railway are drawn with their boxcars again: the page looked only for the word "mixed" in the name; it now knows them by their "M" number too (Brendan saw it on the Santa Fe).
+- Estimated or set right, with a note on the train: No. 46 at Buckner, P.M. No. 1 at Scottville, No. 36 at Marrowbone, No. 158 at Ligon. Nos. 240 - 243 taken as motor trains.
+- Straight links where no trace is on file (tools/co_hosts.py): the Southern Washington - Orange, New Buffalo - Porter, the L. & N. into Louisville, the Cincinnati bridge, Lexington, Richmond; Monroe - Detroit on the P.R.R.'s way.

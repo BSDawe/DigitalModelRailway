@@ -1,0 +1,214 @@
+# Page 487 (November 30, 1947). Table 5 in Central time; Louisville - Lexington over the Louisville & Nashville. Table 6: the New York Central's own trains (1, 7, 8, 4) and its part of 35 / 36 (Toledo - Detroit) left out; Columbus - Ashland from Tables 3 and 6.
+# Table 7: the Monon train Chicago - Hammond is a connection. Table 2 (page 486) was not among the images.
+@table t04w Hot Springs Branch
+@cols M305 303
+@code D D
+@ap p a
+@tz E
+0 | Clifton Forge | 2.00 6.15
+13 | Covington | 2.35 7.05
+24 | Falling Spring | f3.08 f7.33
+29 | Jenkins Ford | f3.20 f7.43
+38 | Hot Springs | 4.00 8.10
+@table t04e Hot Springs Branch
+@up
+@cols M310 306
+@code D D
+@ap a p
+@tz E
+0 | Clifton Forge | 10.35 9.45
+13 | Covington | 10.05 9.18
+24 | Falling Spring | f9.25 f8.50
+29 | Jenkins Ford | f9.15 f8.40
+38 | Hot Springs | 8.45 8.15
+@table t05w Ashland - Louisville
+@cols 23 31 21
+@code D A D
+@ap a a a
+@tz C
+0 | Ashland | 10.40 6.30 4.30
+14 | Rush | - 6.59 -
+22 | Denton | o11.10 - -
+26 | Hitchins | 11.19 7.24 5.09
+41 | Olive Hill | 11.46 7.58 5.38
+50 | Soldier | - 8.20 -
+51 | Haldeman | y11.59 8.23 -
+59 | Morehead | 12.13 8.40 6.08
+67 | Farmer | f12.23 8.52 -
+71 | Salt Lick | f12.29 9.00 p6.22
+75 | Olympia | f12.36 f9.09 -
+79 | Preston | 12.41 9.18 p6.31
+83 | Stepstone | - f9.26 -
+91 | Mt. Sterling | 1.00 9.44 6.53
+99 | L. & E. Jct. | - f9.58 -
+106 | Winchester | 1.19 10.07 7.12
+116 | Chilesburg | - 10.30 -
+124 | Lexington ar | 1.50 10.50 7.45
+124 | Lexington lv | 2.00 . 7.55
+138 | Midway | t2.27 . t8.21
+153 | Frankfort | 2.55 . 8.47
+177 | Shelbyville | 3.43 . 9.28
+196 | Anchorage | o4.12 . o9.56
+203 | Crescent Hill | o4.24 . o10.09
+209 | Louisville | 4.40 . 10.25
+@table t05e Louisville - Ashland
+@up
+@cols 32 22 24
+@code B D D
+@ap a p p
+@tz C
+0 | Ashland | 12.50 7.40 11.59
+14 | Rush | 12.19 - -
+22 | Denton | f12.02 - -
+26 | Hitchins | 11.54 7.00 n11.17
+41 | Olive Hill | 11.14 6.31 10.50
+50 | Soldier | 10.49 r6.17 -
+51 | Haldeman | 10.46 - -
+59 | Morehead | 10.31 6.05 10.20
+67 | Farmer | 10.12 r5.53 n10.07
+71 | Salt Lick | 10.04 r5.48 n10.02
+75 | Olympia | f9.54 - n9.55
+79 | Preston | 9.48 r5.38 n9.51
+83 | Stepstone | 9.39 - -
+91 | Mt. Sterling | 9.25 5.22 9.35
+99 | L. & E. Jct. | f9.07 - -
+106 | Winchester | 8.56 4.59 9.11
+116 | Chilesburg | 8.31 - -
+124 | Lexington lv | 8.15 4.30 8.42
+124 | Lexington ar | . 4.20 8.32
+138 | Midway | . t3.57 t8.07
+153 | Frankfort | . 3.31 7.40
+177 | Shelbyville | . 2.54 7.04
+196 | Anchorage | . o2.25 o6.35
+203 | Crescent Hill | . - -
+209 | Louisville | . 2.00 6.10
+# Tables 3 and 6: Ashland - Columbus, no stops printed between
+@table t06aw Ashland - Columbus
+@cols 47
+@code D
+@ap p
+@name 47 The Sportsman
+@tz E
+520 | Ashland | 10.45
+642 | Columbus | 1.20
+@table t06ae Columbus - Ashland
+@up
+@cols 46
+@code D
+@ap p
+@name 46 The Sportsman
+@tz E
+520 | Ashland | 1.50
+642 | Columbus | 11.25
+@table t06w Columbus - Toledo
+@cols 35 47
+@code D D
+@ap p a
+@name 47 The Sportsman
+@tz E
+0 | Columbus | 3.15 1.45
+10 | Linworth | - -
+15 | Powell | - -
+19 | Hyatts | - -
+24 | Delaware | 3.50 w2.14
+36 | Prospect | - -
+46 | Marion | 4.18 2.52
+54 | Morral | - -
+58 | Harpster | - -
+64 | Upper Sandusky | 4.43 3.17
+74 | Carey | 4.57 y3.28
+89 | Fostoria | 5.20 3.57
+96 | Rising Sun | - -
+100 | Bradner | - -
+106 | Pemberville | - -
+118 | Walbridge | 5.53 -
+123 | Toledo | 6.08 4.45
+@table t06e Toledo - Columbus
+@up
+@cols 36 46
+@code D D
+@ap a p
+@name 46 The Sportsman
+@tz E
+0 | Columbus | 1.15 11.00
+10 | Linworth | f12.52 -
+15 | Powell | f12.45 -
+19 | Hyatts | f12.38 -
+24 | Delaware | 12.29 n10.15
+36 | Prospect | f12.12 -
+46 | Marion | 11.57 9.51
+54 | Morral | f11.43 -
+58 | Harpster | f11.36 -
+64 | Upper Sandusky | 11.26 9.23
+74 | Carey | 11.12 j9.08
+89 | Fostoria | 10.47 8.49
+96 | Rising Sun | f10.33 -
+100 | Bradner | f10.28 -
+106 | Pemberville | f10.19 -
+118 | Walbridge | 10.00 -
+123 | Toledo | 9.50 8.05
+@table t07w Cincinnati - Hammond
+@cols 19
+@code S
+@ap a
+@tz E
+0 | Cincinnati | 9.00
+1 | Brighton | f9.05
+5 | Cheviot ar | 9.19
+@tz C
+5 | Cheviot lv | 8.19
+22 | Shandon | f8.53
+26 | Okeana | 8.59
+39 | Bath | 9.23
+45 | Cottage Grove | f9.33
+63 | Richmond (Ind.) | 10.10
+73 | Williamsburg (Ind.) | 10.28
+86 | Losantville | f10.52
+103 | Muncie | 11.30
+127 | Jonesboro (Gas City) | 12.05
+132 | Marion (Ind.) | 12.15
+143 | Converse | 12.50
+160 | Peru ar | 1.20
+160 | Peru lv | 1.35
+180 | Fulton | f2.17
+189 | Kewanna | f2.29
+194 | Lake Bruce | f2.35
+202 | Beardstown (Bass Lake) | f2.48
+213 | North Judson | 3.01
+217 | English Lake | f3.13
+222 | La Crosse | f3.22
+254 | Griffith | 4.14
+262 | Hammond | 4.25
+@table t07e Hammond - Cincinnati
+@up
+@cols 20
+@code S
+@ap a
+@tz E
+0 | Cincinnati | 5.55
+1 | Brighton | f5.48
+5 | Cheviot lv | 5.40
+@tz C
+5 | Cheviot ar | 4.40
+22 | Shandon | f4.10
+26 | Okeana | 4.05
+39 | Bath | 3.44
+45 | Cottage Grove | f3.36
+63 | Richmond (Ind.) | 3.10
+73 | Williamsburg (Ind.) | 2.46
+86 | Losantville | f2.19
+103 | Muncie | 1.50
+127 | Jonesboro (Gas City) | 1.07
+132 | Marion (Ind.) | 12.57
+143 | Converse | 12.34
+160 | Peru lv | 12.05
+160 | Peru ar | 11.50
+180 | Fulton | f11.07
+189 | Kewanna | f10.55
+194 | Lake Bruce | f10.49
+202 | Beardstown (Bass Lake) | f10.39
+213 | North Judson | 10.26
+217 | English Lake | f10.21
+222 | La Crosse | f10.15
+254 | Griffith | 9.30
+262 | Hammond | 9.15

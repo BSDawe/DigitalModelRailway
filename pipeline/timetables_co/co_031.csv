@@ -1,0 +1,8 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 31 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=158 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Ligon, Ky.|CO_LIGON_KY",1,E,12.07p
+4.0,"Clear Creek Jct., Ky.|CO_CLEAR_CREEK_JCT_KY",0,E,12.23p
+6.0,"Buckingham, Ky.|CO_BUCKINGHAM_KY",0,E,f12.30p
+7.9,"Wheelwright Jct., Ky.|CO_WHEELWRIGHT_JCT_KY",0,E,12.37p
+9.4,"Wheelwright, Ky.|CO_WHEELWRIGHT_KY",1,E,12.44p

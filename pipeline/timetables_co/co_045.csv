@@ -1,0 +1,10 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 45 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="daily" kind=passenger
+#train col=c1 num=59 dir=up days="daily" kind=passenger
+#train col=c2 num=60 dir=down days="daily" kind=passenger
+#train col=c3 num=57 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Allen, Ky.|CO_ALLEN_KY",1,E,10.42a,3.51p,4.25p,7.11a
+5.0,"Martin, Ky.|CO_MARTIN_KY",1,E,10.54a,3.40p,4.40p,6.50a
+17.5,"Garrett, Ky.|CO_GARRETT_KY",0,E,11.38a,2.53p,,
+21.0,"Wayland, Ky.|CO_WAYLAND_KY",1,E,11.52a,2.40p,,

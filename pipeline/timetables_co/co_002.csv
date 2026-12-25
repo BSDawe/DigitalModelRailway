@@ -1,0 +1,82 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 2 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=43 dir=down days="daily" kind=passenger name="The F. F. V."
+#train col=c1 num=41 dir=down days="daily" kind=passenger name="The George Washington"
+#train col=c2 num=42 dir=up days="daily" kind=passenger name="The George Washington"
+#train col=c3 num=15 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=16 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=146 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Phoebus, Va.|CO_PHOEBUS_VA",1,E,7.10p,4.10p,11.15a,,,
+2.0,"Hampton, Va.|CO_HAMPTON_VA",1,E,7.17p,4.17p,10.55a,,,
+9.0,"Newport News, Va.|CO_NEWPORT_NEWS_VA",1,E,ar 7.40p / lv 7.50p,ar 4.40p / lv 4.48p,ar 10.30a / lv 10.40a,,,
+27.0,"Lee Hall, Va.|CO_LEE_HALL_VA",0,E,8.12p,5.08p,10.05a,,,
+36.0,"Williamsburg, Va.|CO_WILLIAMSBURG_VA",1,E,8.30p,5.23p,9.50a,,,
+84.0,"Richmond (Main Street Station), Va.|CO_RICHMOND_MAIN_STREET_STATION_VA",1,E,ar 9.30p / lv 11.00p,ar 6.20p / lv 6.35p,ar 8.30a / lv 9.00a,,,
+94.0,"Atlee, Va.|CO_ATLEE_VA",0,E,11.15p,6.48p,8.10a,,,
+102.0,"Hanover, Va.|CO_HANOVER_VA",0,E,11.27p,6.58p,7.58a,,,
+111.0,"Doswell, Va.|CO_DOSWELL_VA",0,E,11.40p,7.08p,7.47a,,,
+119.0,"Hewlett, Va.|CO_HEWLETT_VA",0,E,11.51p,7.16p,7.38a,,,
+124.0,"Beaver Dam, Va.|CO_BEAVER_DAM_VA",0,E,11.59p,7.20p,7.34a,,,
+129.0,"Bumpass, Va.|CO_BUMPASS_VA",0,E,12.06a,7.25p,7.28a,,,
+131.0,"Buckner, Va.|CO_BUCKNER_VA",0,E,12.08a,7.27p,7.26a,,,
+134.0,"Frederick Hall, Va.|CO_FREDERICK_HALL_VA",0,E,12.15a,7.30p,7.23a,,,
+139.0,"Pendleton, Va.|CO_PENDLETON_VA",0,E,12.22a,7.35p,7.18a,,,
+140.0,"Mineral, Va.|CO_MINERAL_VA",1,E,12.26a,7.36p,7.16a,,,
+146.0,"Louisa, Va.|CO_LOUISA_VA",1,E,12.36a,7.42p,7.10a,,,
+150.0,"Trevilian, Va.|CO_TREVILIAN_VA",0,E,12.43a,7.47p,7.05a,,,
+153.0,"Green Springs, Va.|CO_GREEN_SPRINGS_VA",0,E,12.49a,,7.01a,,,
+160.0,"Gordonsville, Va.|CO_GORDONSVILLE_VA",1,E,ar 12.55a / lv 1.00a,7.58p,6.53a,,,
+165.0,"Lindsay, Va.|CO_LINDSAY_VA",0,E,1.06a,,6.45a,,,
+167.0,"Cobham, Va.|CO_COBHAM_VA",0,E,1.09a,,6.43a,,,
+170.0,"Campbell, Va.|CO_CAMPBELL_VA",0,E,1.13a,,6.40a,,,
+174.0,"Keswick, Va.|CO_KESWICK_VA",0,E,1.18a,,6.35a,,,
+176.0,"Shadwell, Va.|CO_SHADWELL_VA",0,E,1.20a,,6.32a,,,
+181.0,"Charlottesville (Main St.), Va.|CO_CHARLOTTESVILLE_MAIN_ST_VA",1,E,ar 1.45a / lv 2.25a,ar 8.30p / lv 8.35p,ar 6.15a / lv 6.25a,,,
+182.0,"Charlottesville (Union Sta.), Va.|CO_CHARLOTTESVILLE_UNION_STA_VA",1,E,,,6.05a,,,
+207.0,"Waynesboro, Va.|NW_WAYNESBORO_VA",1,E,3.02a,9.17p,5.21a,,,
+220.0,"Staunton, Va.|CO_STAUNTON_VA",1,E,3.18a,9.35p,5.05a,,,
+243.0,"Craigsville, Va.|CO_CRAIGSVILLE_VA",0,E,3.50a,,,,,
+252.0,"Goshen, Va.|CO_GOSHEN_VA",0,E,4.00a,,,,,
+276.0,"Clifton Forge, Va.|CO_CLIFTON_FORGE_VA",1,E,ar 4.40a / lv 4.45a,ar 11.10p / lv 11.15p,ar 3.43a / lv 3.48a,,,
+289.0,"Covington, Va.|CO_COVINGTON_VA",1,E,5.03a,11.35p,,,,
+311.0,"White Sulphur Springs, W. Va.|CO_WHITE_SULPHUR_SPRINGS_WV",1,E,5.36a,12.10a,2.55a,,,
+322.0,"Ronceverte, W. Va.|CO_RONCEVERTE_WV",1,E,5.50a,,,,,
+335.0,"Alderson, W. Va.|CO_ALDERSON_WV",1,E,6.08a,,,,,
+356.0,"Hinton, W. Va.|CO_HINTON_WV",1,E,ar 6.40a / lv 6.45a,ar 1.10a / lv 1.15a,ar 1.52a / lv 2.00a,5.40a,6.40p,
+369.0,"Meadow Creek, W. Va.|CO_MEADOW_CREEK_WV",1,E,,,,6.05a,6.15p,
+378.0,"Quinnimont, W. Va.|CO_QUINNIMONT_WV",1,E,,,,6.30a,5.58p,
+379.0,"Prince, W. Va.|CO_PRINCE_WV",1,E,7.13a,,,6.33a,5.51p,
+390.0,"Thurmond, W. Va.|CO_THURMOND_WV",1,E,7.30a,1.58a,1.08a,7.04a,5.25p,
+397.0,"Sewell, W. Va.|CO_SEWELL_WV",0,E,,,,7.22a,5.04p,
+410.0,"Cotton Hill, W. Va.|CO_COTTON_HILL_WV",0,E,8.00a,,,7.48a,4.25p,
+414.0,"Gauley, W. Va.|CO_GAULEY_WV",1,E,,,,7.56a,f4.16p,
+420.0,"Deepwater, W. Va.|CO_DEEPWATER_WV",0,E,,,,8.14a,f4.07p,
+421.0,"West Deepwater, W. Va.|CO_WEST_DEEPWATER_WV",0,E,,,,f8.18a,,
+427.0,"Montgomery, W. Va.|CO_MONTGOMERY_WV",1,E,8.25a,,12.19a,8.37a,3.54p,
+429.0,"Handley, W. Va.|CO_HANDLEY_WV",0,E,,,,8.45a,3.49p,
+431.0,"Pratt, W. Va.|CO_PRATT_WV",1,E,,,,8.50a,3.44p,
+437.0,"Cabin Creek Jct., W. Va.|CO_CABIN_CREEK_JCT_WV",1,E,8.40a,,,9.09a,3.25p,
+453.0,"Charleston, W. Va.|CO_CHARLESTON_WV",1,E,9.00a,3.25a,11.43p,9.55a,2.56p,
+465.0,"St. Albans, W. Va.|CO_ST_ALBANS_WV",1,E,9.20a,,,10.17a,2.28p,
+472.0,"Scott, W. Va.|CO_SCOTT_WV",0,E,,,,10.31a,f2.13p,
+478.0,"Hurricane, W. Va.|CO_HURRICANE_WV",0,E,,,,10.42a,2.03p,
+485.0,"Milton, W. Va.|CO_MILTON_WV",0,E,,,,10.53a,1.52p,
+494.0,"Barboursville, W. Va.|CO_BARBOURSVILLE_WV",1,E,,,,11.07a,1.38p,
+503.0,"Huntington, W. Va.|CO_HUNTINGTON_WV",1,E,ar 10.10a / lv 10.25a,ar 4.20a / lv 4.28a,ar 10.38p / lv 10.43p,ar 11.20a / lv 1.40p,ar 12.55p / lv 1.20p,3.05a
+510.0,"Kenova, W. Va.|BO_KENOVA_WV",1,E,10.38a,,,1.55p,12.39p,2.51a
+513.0,"Catlettsburg, Ky.|CO_CATLETTSBURG_KY",0,E,10.44a,,,2.01p,12.28p,f2.36a
+519.0,"Ashland, Ky.|CO_ASHLAND_KY",1,E,ar 10.54a / lv 11.05a,ar 4.54a / lv 5.05a,ar 10.05p / lv 10.13p,2.20p,12.16p,ar 2.00a / lv 2.25a
+523.0,"Russell, Ky.|CO_RUSSELL_KY",0,E,11.14a,,,2.30p,11.59a,
+550.0,"South Portsmouth, Ohio|CO_SOUTH_PORTSMOUTH_OH",1,E,11.46a,5.42a,9.32p,3.24p,11.00a,1.19a
+562.0,"Garrison, Ky.|CO_GARRISON_KY",0,E,,,,3.46p,10.37a,
+571.0,"Vanceburg, Ky.|CO_VANCEBURG_KY",1,E,12.08p,,,4.02p,10.23a,
+590.0,"Trinity, Ohio|CO_TRINITY_OH",0,E,,,,4.38p,9.50a,
+601.0,"Maysville, Ky.|CO_MAYSVILLE_KY",1,E,12.38p,6.34a,8.43p,5.08p,9.31a,12.20a
+609.0,"South Ripley, Ohio|CO_SOUTH_RIPLEY_OH",0,E,,,,5.23p,9.14a,
+611.0,"Dover, Ohio|CO_DOVER_OH",0,E,,,,5.29p,9.08a,
+618.0,"Augusta, Ky.|CO_AUGUSTA_KY",1,E,12.56p,,,5.42p,8.57a,
+641.0,"New Richmond, Ohio|CO_NEW_RICHMOND_OH",0,E,,,,6.28p,8.13a,
+658.0,"Dayton, Ky.|CO_DAYTON_KY",0,E,,,,7.05p,7.36a,
+660.0,"Newport, Ky.|CO_NEWPORT_KY",1,E,1.40p,7.36a,7.44p,7.10p,7.31a,11.11p
+663.0,"Covington, Ky.|CO_COVINGTON_KY",1,E,1.48p,7.43a,7.38p,7.18p,7.20a,11.05p
+665.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,2.00p,7.55a,7.30p,7.30p,7.10a,10.55p

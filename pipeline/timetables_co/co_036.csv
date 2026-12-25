@@ -1,0 +1,9 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 36 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=154 dir=down days="daily" kind=passenger
+#train col=c1 num=153 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Quinnimont, W. Va.|CO_QUINNIMONT_WV",1,E,12.20p,1.17p
+1.0,"Export, W. Va.|CO_EXPORT_WV",0,E,f12.32p,f1.04p
+4.0,"Laurel, W. Va.|CO_LAUREL_WV",0,E,f12.37p,f12.59p
+5.0,"Brownwood, W. Va.|CO_BROWNWOOD_WV",0,E,f12.45p,f12.51p
+6.0,"Hemlock Hollow, W. Va.|CO_HEMLOCK_HOLLOW_WV",1,E,12.47p,12.49p

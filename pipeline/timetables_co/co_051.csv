@@ -1,0 +1,6 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 51 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=129 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Bentree, W. Va.|CO_BENTREE_WV",1,E,11.55a
+4.0,"Open Fork Jct., W. Va.|CO_OPEN_FORK_JCT_WV",0,E,
+10.0,"Greendale, W. Va.|CO_GREENDALE_WV",1,E,12.35p

@@ -1,0 +1,8 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 39 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=218 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Ridgeview, W. Va.|CO_RIDGEVIEW_WV",1,E,9.58a
+4.0,"Brushton, W. Va.|CO_BRUSHTON_WV",0,E,10.11a
+8.0,"Peytona, W. Va.|CO_PEYTONA_WV",0,E,10.22a
+15.0,"Seth, W. Va.|CO_SETH_WV",1,E,ar 10.40a / lv 11.45a
+29.0,"Whitesville, W. Va.|CO_WHITESVILLE_WV",1,E,12.35p

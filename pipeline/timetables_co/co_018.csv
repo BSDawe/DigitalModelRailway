@@ -1,0 +1,11 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 18 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=403 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=404 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Gordonsville, Va.|CO_GORDONSVILLE_VA",1,E,2.10p,8.40a
+5.0,"Lindsay, Va.|CO_LINDSAY_VA",0,E,f2.16p,f8.30a
+12.0,"Zion, Va.|CO_ZION_VA",0,E,f2.25p,
+15.0,"Troy, Va.|CO_TROY_VA",0,E,f2.32p,f8.10a
+25.0,"Carysbrook, Va.|CO_CARYSBROOK_VA",0,E,f2.52p,f7.35a
+30.0,"Fork Union, Va.|CO_FORK_UNION_VA",0,E,f3.00p,f7.20a
+35.0,"Strathmore, Va.|CO_STRATHMORE_VA",1,E,3.15p,7.00a

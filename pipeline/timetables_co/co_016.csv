@@ -1,0 +1,17 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 16 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=214 dir=down days="ex Sun" kind=motor
+#train col=c1 num=215 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"St. Albans, W. Va.|CO_ST_ALBANS_WV",1,E,8.25a,4.10p
+6.0,"Upper Falls, W. Va.|CO_UPPER_FALLS_WV",0,E,8.40a,f3.47p
+12.0,"Alum Creek, W. Va.|CO_ALUM_CREEK_WV",0,E,f8.51a,
+15.0,"Sproul, W. Va.|CO_SPROUL_WV",0,E,8.59a,3.28p
+22.0,"MacCorkle, W. Va.|CO_MACCORKLE_WV",0,E,9.13a,3.12p
+26.0,"Altman, W. Va.|CO_ALTMAN_WV",1,E,9.22a,ar 2.12p / lv 3.02p
+27.0,"Horse Creek Jct., W. Va.|CO_HORSE_CREEK_JCT_WV",0,E,,f2.09p
+32.0,"Rock Creek, W. Va.|CO_ROCK_CREEK_WV",0,E,f9.36a,
+35.0,"Danville, W. Va.|CO_DANVILLE_WV",0,E,9.46a,1.50p
+37.0,"Madison, W. Va.|CO_MADISON_WV",1,E,ar 9.51a / lv 12.01p,1.45p
+49.0,"Clothier, W. Va.|CO_CLOTHIER_WV",0,E,12.38p,1.13p
+52.0,"Sharples, W. Va.|CO_SHARPLES_WV",1,E,12.48p,1.07p
+54.0,"Monclo, W. Va.|CO_MONCLO_WV",1,E,12.51p,1.05p

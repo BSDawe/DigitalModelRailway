@@ -1,0 +1,11 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 54 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=144 dir=down days="Sun" kind=passenger
+#train col=c1 num=142 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=141 dir=up days="daily" kind=passenger
+#train col=c3 num=130 dir=down days="daily" kind=passenger
+#train col=c4 num=131 dir=up days="ex Sun" kind=passenger
+#train col=c5 num=133 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Jarrolds Valley, W. Va.|CO_JARROLDS_VALLEY_WV",1,E,8.25p,2.21p,5.46a,,,
+6.6,"Colcord, W. Va.|CO_COLCORD_WV",0,E,8.43p,2.40p,5.30a,5.15a,2.57p,9.00p
+8.0,"Ameagle, W. Va.|CO_AMEAGLE_WV",1,E,8.50p,2.48p,5.24a,5.23a,2.49p,8.52p

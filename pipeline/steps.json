@@ -976,6 +976,12 @@
         "timetables_shortlines/lgv_t001.csv",
         "traces/shortlines/lgv.geojson",
         "timetables_shortlines/unity_t001.csv",
+        "timetables_shortlines/bcg_t001.csv",
+        "traces/shortlines/bcg.geojson",
+        "timetables_shortlines/ccr_t001.csv",
+        "timetables_shortlines/ccr_t002.csv",
+        "timetables_shortlines/ccr_t003.csv",
+        "traces/shortlines/ccr.geojson",
         "traces/shortlines/unity.geojson",
         "traces/shortlines/hbt.geojson"
       ]
@@ -2015,6 +2021,42 @@
       ],
       "input_globs": [
         "timetables_atsf/atsf_*.csv"
+      ]
+    },
+    {
+      "name": "co_build",
+      "script": "co_build.py",
+      "needs": [
+        "atsf_build",
+        "bo_build",
+        "nw_build",
+        "prr_build",
+        "wab_build",
+        "nyc_build",
+        "ic_build",
+        "on_build"
+      ],
+      "inputs": [
+        "timetables_co/specs.json",
+        "traces/co/co.geojson",
+        "traces/co/co_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "co_track.py"
+      ],
+      "input_globs": [
+        "timetables_co/co_*.csv"
+      ]
+    },
+    {
+      "name": "co_ferry_build",
+      "script": "co_ferry_build.py",
+      "needs": [
+        "co_build"
+      ],
+      "inputs": [
+        "co_legs.json"
       ]
     },
     {

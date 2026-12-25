@@ -1,0 +1,12 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 23 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=65 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=64 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Shelby, Ky.|CO_SHELBY_KY",1,E,12.10p,11.40a
+4.1,"Yeager, Ky.|CO_YEAGER_KY",0,E,f12.25p,f11.25a
+8.1,"Penny, Ky.|CO_PENNY_KY",0,E,f12.37p,f11.15a
+10.8,"Virgie, Ky.|CO_VIRGIE_KY",0,E,f12.45p,f11.09a
+13.2,"Elswick, Ky.|CO_ELSWICK_KY",0,E,f12.53p,f11.00a
+22.7,"Shelby Gap, Ky.|CO_SHELBY_GAP_KY",0,E,f1.16p,f10.38a
+25.4,"Burdine, Ky.|CO_BURDINE_KY",0,E,f1.23p,f10.32a
+28.1,"Jenkins, Ky.|CO_JENKINS_KY",1,E,1.38p,10.25a

@@ -1,0 +1,18 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 14 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=36 dir=down days="daily" kind=passenger
+#train col=c1 num=55 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Ashland, Ky.|CO_ASHLAND_KY",1,E,6.30a,
+6.0,"Catlettsburg, Ky.|CO_CATLETTSBURG_KY",0,E,6.44a,
+31.7,"Louisa, Ky.|CO_LOUISA_KY",1,E,7.42a,
+39.7,"Chapman, Ky.|CO_CHAPMAN_KY",0,E,f8.00a,
+58.7,"Whitehouse, Ky.|CO_WHITEHOUSE_KY",0,E,8.45a,
+67.7,"Paintsville, Ky.|CO_PAINTSVILLE_KY",1,E,9.14a,
+69.5,"Van Lear Jct., Ky.|CO_VAN_LEAR_JCT_KY",0,E,9.22a,
+80.7,"Prestonsburg, Ky.|CO_PRESTONSBURG_KY",1,E,9.52a,
+90.7,"Allen, Ky.|CO_ALLEN_KY",1,E,10.22a,
+100.7,"Harold, Ky.|CO_HAROLD_KY",0,E,10.48a,
+111.7,"Pikeville, Ky.|CO_PIKEVILLE_KY",1,E,11.37a,
+119.7,"Shelby, Ky.|CO_SHELBY_KY",1,E,12.03p,
+127.0,"Marrowbone, Ky.|CO_MARROWBONE_KY",1,E,ar 12.17p / lv 12.18p,1.18p
+134.8,"Hellier, Ky.|CO_HELLIER_KY",1,E,12.42p,12.45p

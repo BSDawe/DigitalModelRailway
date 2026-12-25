@@ -1,0 +1,12 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 29 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="daily" kind=passenger
+#train col=c1 num=208 dir=up days="daily" kind=passenger
+#train col=c2 num=203 dir=down days="daily" kind=passenger
+#train col=c3 num=206 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c4 num=206 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Holland, Mich.|CO_HOLLAND_MI",1,E,6.10a,12.28a,8.40p,5.10p,6.15p
+10.0,"West Olive, Mich.|CO_WEST_OLIVE_MI",0,E,f6.33a,,,,
+21.0,"Grand Haven, Mich.|CO_GRAND_HAVEN_MI",1,E,7.00a,11.57p,9.13p,4.36p,5.41p
+31.0,"Muskegon Heights, Mich.|CO_MUSKEGON_HEIGHTS_MI",0,E,7.25a,11.39p,9.31p,4.20p,5.25p
+34.0,"Muskegon, Mich.|CO_MUSKEGON_MI",1,E,7.40a,11.30p,9.40p,4.10p,5.15p

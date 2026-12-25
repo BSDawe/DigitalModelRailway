@@ -1,0 +1,7 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 47 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=307 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=308 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bremo, Va.|CO_BREMO_VA",1,E,9.45a,1.20p
+9.0,"Johnson, Va.|CO_JOHNSON_VA",0,E,f10.30a,f12.37p
+16.0,"Dillwyn, Va.|CO_DILLWYN_VA",1,E,11.00a,12.10p

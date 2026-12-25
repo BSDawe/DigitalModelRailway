@@ -1,0 +1,466 @@
+# Pages 488 and 489. Tables 8 - 10, 14 - 17 November 30, 1947, Table 11 December 14, 1947, the others September 28, 1947. Eastern time.
+# Table 8: heavy dot = gas-electric motor train (all six). 'a -' at Springwood: a regular stop without a time; the page gives none. The sign that looks like a flat = mixed train. Tables 21 (Hawk's Nest), 22 (Keeneys Creek), 45, 46, 54: freight service only.
+@table t08w Richmond - Lynchburg - Clifton Forge
+@cols 11 9 33
+@code S D S
+@ap p a a
+@motor 11 9 33
+@tz E
+0 | Richmond | 5.15 7.10 .
+8 | Westham | f5.32 f7.27 .
+12 | Lorraine | f5.40 f7.35 .
+16 | Vinita | - - .
+20 | Sabot | f5.56 7.51 .
+25 | Lee | - - .
+31 | Maidens | f6.18 f8.13 .
+34 | Irwin | f6.23 - .
+41 | Rock Castle | f6.36 f8.31 .
+45 | Stokes | - - .
+48 | Pemberton | f6.50 f8.45 .
+52 | Elk Hill | f6.59 f8.54 .
+57 | Columbia | 7.10 9.05 .
+63 | Stearnes | - - .
+67 | Bremo | f7.30 9.25 .
+68.6 | Strathmore | 7.35 9.30 .
+73 | Hardware | - - .
+80 | Scottsville | 7.56 9.51 .
+86 | Warren | f8.10 10.05 .
+91 | Howardsville | f8.21 f10.16 .
+96 | Manteo | - - .
+100 | Warminster | f8.38 f10.33 .
+104 | Wingina | - - .
+109 | Norwood | f8.57 f10.52 .
+119 | Gladstone | 9.30 11.30 .
+123 | Riverville | - - .
+127 | Walkerford | f9.43 f11.43 .
+131 | Stapleton | - - .
+137 | Joshua Falls | f9.56 f12.01 .
+145 | Tyree | f10.10 f12.12 .
+147 | Lynchburg ar | 10.30 12.20 .
+147 | Lynchburg lv | . 12.30 7.00
+151 | Reusens | . 12.41 7.11
+164 | Waugh | . f1.08 f7.37
+166 | Big Island | . 1.11 7.40
+167.8 | Major | . f1.17 f7.42
+175 | Balcony Falls | . 1.35 8.00
+178 | Natural Bridge | . 1.42 8.07
+182 | Gilmore Mills | . f1.49 f8.14
+189 | Indian Rock | . - -
+191.9 | Dillon | . - f8.33
+196 | Buchanan | . 2.15 8.40
+199 | Springwood | . - -
+213 | Eagle Rock | . 2.55 9.16
+217 | Gala | . - -
+224 | Glen Wilton | . 3.24 9.47
+229 | Iron Gate | . 3.37 9.58
+230 | Clifton Forge | . 3.50 10.10
+@table t08e Clifton Forge - Lynchburg - Richmond
+@up
+@cols 12 10 34
+@code S D S
+@ap a a p
+@motor 12 10 34
+@tz E
+0 | Richmond | 8.10 5.05 .
+8 | Westham | f7.45 f4.40 .
+12 | Lorraine | f7.35 f4.30 .
+16 | Vinita | - - .
+20 | Sabot | f7.15 f4.15 .
+25 | Lee | - - .
+31 | Maidens | f6.50 f3.50 .
+34 | Irwin | - - .
+41 | Rock Castle | f6.30 f3.30 .
+45 | Stokes | - - .
+48 | Pemberton | f6.18 f3.10 .
+52 | Elk Hill | f6.05 f3.00 .
+57 | Columbia | 5.55 2.50 .
+63 | Stearnes | - - .
+67 | Bremo | f5.35 2.30 .
+68.6 | Strathmore | 5.30 2.23 .
+73 | Hardware | - - .
+80 | Scottsville | 5.10 2.05 .
+86 | Warren | f4.57 1.50 .
+91 | Howardsville | f4.45 f1.40 .
+96 | Manteo | - - .
+100 | Warminster | f4.28 f1.25 .
+104 | Wingina | - - .
+109 | Norwood | f4.10 f1.07 .
+119 | Gladstone | 3.50 12.45 .
+123 | Riverville | - - .
+127 | Walkerford | f3.12 f12.20 .
+131 | Stapleton | - - .
+137 | Joshua Falls | f2.52 f12.01 .
+145 | Tyree | f2.38 f11.46 .
+147 | Lynchburg lv | 2.30 11.38 .
+147 | Lynchburg ar | . 11.30 7.10
+151 | Reusens | . 11.21 6.45
+164 | Waugh | . f10.54 f6.03
+166 | Big Island | . 10.50 5.58
+167.8 | Major | . f10.46 f5.55
+175 | Balcony Falls | . 10.30 5.37
+178 | Natural Bridge | . 10.21 5.27
+182 | Gilmore Mills | . f10.14 f5.21
+189 | Indian Rock | . - f5.09
+191.9 | Dillon | . - f5.03
+196 | Buchanan | . 9.49 4.56
+199 | Springwood | . - -
+213 | Eagle Rock | . 9.16 4.25
+217 | Gala | . - -
+224 | Glen Wilton | . 8.53 4.03
+229 | Iron Gate | . 8.43 3.53
+230 | Clifton Forge | . 8.35 3.45
+@table t09w Lexington Branch
+@cols M200
+@code S
+@ap a
+@tz E
+0 | Balcony Falls | 8.00
+1 | Glasgow | 8.10
+11 | Buena Vista | 8.35
+19 | East Lexington | 9.15
+21 | Lexington (Va.) | 9.25
+@table t09e Lexington Branch
+@up
+@cols M201
+@code S
+@ap a
+@tz E
+0 | Balcony Falls | 12.30
+1 | Glasgow | 11.40
+11 | Buena Vista | 11.15
+19 | East Lexington | 9.40
+21 | Lexington (Va.) | 9.30
+@table t10w Greenbrier Division
+@cols 142
+@code S
+@ap a
+@motor 142
+@tz E
+0 | Ronceverte | 9.05
+3 | Whitcomb | f9.10
+5 | North Caldwell | 9.14
+8 | Camp Alleghany | -
+14 | Keister | -
+17 | Anthony | f9.42
+25 | Spring Creek | 9.58
+28 | Renick | 10.08
+35 | Droop Mountain | -
+42 | Beard | f10.40
+49 | Seebert | 10.58
+59 | Marlinton | 11.23
+74 | Clover Lick | f12.00
+80 | Sitlington | -
+84 | Cass | 12.23
+91 | Hosterman | f12.42
+98 | Durbin | 1.15
+@table t10e Greenbrier Division
+@up
+@cols 143
+@code S
+@ap p
+@motor 143
+@tz E
+0 | Ronceverte | 5.15
+3 | Whitcomb | f5.00
+5 | North Caldwell | f4.56
+8 | Camp Alleghany | -
+14 | Keister | -
+17 | Anthony | f4.32
+25 | Spring Creek | f4.16
+28 | Renick | 4.10
+35 | Droop Mountain | -
+42 | Beard | f3.42
+49 | Seebert | 3.27
+59 | Marlinton | 3.03
+74 | Clover Lick | 2.30
+80 | Sitlington | -
+84 | Cass | 2.10
+91 | Hosterman | f1.53
+98 | Durbin | 1.40
+# Table 11: "(Motor Trains.)"
+@table t11aw Meadow Creek - Marfrance
+@cols 211 207
+@code S S
+@ap p p
+@motor 211 207
+@tz E
+0 | Meadow Creek | 6.25 2.25
+8 | Meadow Bridge | 6.55 2.55
+19 | Rainelle | 7.25 3.35
+20 | G. & E. Jct. | . 3.38
+29 | Crichton | . 4.04
+30 | Quinwood | . 4.09
+31 | Marfrance | . 4.12
+@table t11ae Marfrance - Meadow Creek
+@up
+@cols 202 206 210
+@code S S S
+@ap a a p
+@motor 202 206 210
+@tz E
+0 | Meadow Creek | 7.35 12.31 5.50
+8 | Meadow Bridge | 7.16 12.12 5.30
+19 | Rainelle | 6.45 11.43 4.59
+20 | G. & E. Jct. | . . 4.46
+29 | Crichton | . . f4.21
+30 | Quinwood | . . 4.18
+31 | Marfrance | . . 4.15
+@table t11bw Meadow Creek - Clearco
+@cols 201
+@code S
+@ap a
+@motor 201
+@tz E
+0 | Meadow Creek | 8.35
+8 | Meadow Bridge | 9.07
+19 | Rainelle | 9.46
+28 | Rupert | 10.06
+41 | Clearco | 10.42
+@table t11be Clearco - Rainelle
+@up
+@cols 204
+@code S
+@ap a
+@motor 204
+@tz E
+19 | Rainelle | 11.39
+28 | Rupert | 11.17
+41 | Clearco | 10.45
+@table t11cw Rainelle - Nallen
+@cols 209
+@code S
+@ap a
+@motor 209
+@tz E
+19 | Rainelle | 11.41
+20 | G. & E. Jct. | 11.46
+39 | Nallen | 12.30
+@table t11ce Nallen - Rainelle
+@up
+@cols 208
+@code S
+@ap p
+@motor 208
+@tz E
+19 | Rainelle | 1.50
+20 | G. & E. Jct. | 1.46
+39 | Nallen | 1.02
+@table t12w Laurel Creek Branch
+@cols 154
+@code D
+@ap p
+@tz E
+0 | Quinnimont | 12.20
+1 | Export | f12.32
+4 | Laurel | f12.37
+5 | Brownwood | f12.45
+6 | Hemlock Hollow | 12.47
+@table t12e Laurel Creek Branch
+@up
+@cols 153
+@code D
+@ap p
+@tz E
+0 | Quinnimont | 1.17
+1 | Export | f1.04
+4 | Laurel | f12.59
+5 | Brownwood | f12.51
+6 | Hemlock Hollow | 12.49
+# Table 13: the trains run into Beckley and back to Beckley Junction. 158 does not (it leaves Mabscott 4.20; "Beckley 4.10" is 157 leaving). 155 is held up to 30 minutes for No. 43 at Prince
+@table t13aw Quinnimont - Beckley
+@cols 157-a 155-a
+@code S D
+@ap p a
+@tz E
+0 | Quinnimont | 2.45 7.35
+1 | Prince | 2.50 7.40
+3 | McCreary | f2.55 f7.46
+7 | Stanaford | f3.07 f7.57
+15 | Raleigh | 3.31 8.25
+17 | Beckley Jct. | 3.40 8.36
+19 | Beckley | 3.45 8.43
+@table t13ae Beckley - Quinnimont
+@up
+@cols 156-a
+@code D
+@ap a
+@tz E
+0 | Quinnimont | 11.55
+1 | Prince | 11.50
+3 | McCreary | f11.38
+7 | Stanaford | f11.26
+15 | Raleigh | 11.05
+17 | Beckley Jct. | 10.55
+19 | Beckley | 10.49
+@table t13bw Beckley - Lester
+@cols 157-b 155-b
+@code S D
+@ap p a
+@tz E
+0 | Beckley | 4.10 9.00
+2 | Beckley Jct. | 4.16 9.06
+3 | Mabscott | 4.18 9.09
+8 | Admiralty | . f9.23
+12 | Surveyor | . 9.38
+14 | Lester | . 9.45
+@table t13be Lester - Beckley
+@up
+@cols 156-b
+@code D
+@ap a
+@tz E
+0 | Beckley | 10.44
+2 | Beckley Jct. | 10.38
+3 | Mabscott | 10.35
+8 | Admiralty | f10.19
+12 | Surveyor | 10.03
+14 | Lester | 9.55
+@table t13ce Mabscott - Quinnimont
+@up
+@cols 158
+@code S
+@ap p
+@tz E
+0 | Quinnimont | 5.20
+1 | Prince | 5.16
+3 | McCreary | f5.08
+7 | Stanaford | f4.56
+15 | Raleigh | 4.38
+17 | Beckley Jct. | 4.22
+18 | Mabscott | 4.20
+@table t14w Buckingham Branch
+@cols M307
+@code S
+@ap a
+@tz E
+0 | Bremo | 9.45
+9 | Johnson | f10.30
+16 | Dillwyn | 11.00
+@table t14e Buckingham Branch
+@up
+@cols M308
+@code S
+@ap p
+@tz E
+0 | Bremo | 1.20
+9 | Johnson | f12.37
+16 | Dillwyn | 12.10
+@table t15w Virginia Air Line Branch
+@cols M403
+@code S
+@ap p
+@tz E
+0 | Gordonsville | 2.10
+5 | Lindsay | f2.16
+7 | Whitlock | -
+8 | Thelma | -
+12 | Zion | f2.25
+15 | Troy | f2.32
+19 | Wildwood | -
+22 | Palmyra | -
+25 | Carysbrook | f2.52
+30 | Fork Union | f3.00
+35 | Strathmore | 3.15
+@table t15e Virginia Air Line Branch
+@up
+@cols M404
+@code S
+@ap a
+@tz E
+0 | Gordonsville | 8.40
+5 | Lindsay | f8.30
+7 | Whitlock | -
+8 | Thelma | -
+12 | Zion | -
+15 | Troy | f8.10
+19 | Wildwood | -
+22 | Palmyra | -
+25 | Carysbrook | f7.35
+30 | Fork Union | f7.20
+35 | Strathmore | 7.00
+# Table 16: s Monday and Thursday
+@table t16w Craig Valley Branch
+@cols M109
+@code Mon,Thu
+@ap a
+@tz E
+0 | Eagle Rock | 11.00
+16 | Oriskany | f11.45
+22 | Barbour's Creek | f12.05
+28 | New Castle | 12.30
+@table t16e Craig Valley Branch
+@up
+@cols M108
+@code Mon,Thu
+@ap p
+@tz E
+0 | Eagle Rock | 3.30
+16 | Oriskany | f2.45
+22 | Barbour's Creek | f2.20
+28 | New Castle | 2.00
+@table t17w Alberene Branch
+@cols M209
+@code S
+@ap p
+@tz E
+0 | Warren | 1.50
+7 | Esmont | 2.15
+@table t17e Alberene Branch
+@up
+@cols M210
+@code S
+@ap p
+@tz E
+0 | Warren | 1.10
+7 | Esmont | 12.45
+# Table 18: Harvey and Red Star are both printed at mile 6
+@table t18aw Loup Creek Branch
+@cols 136 134
+@code S S
+@ap p a
+@tz E
+0 | Thurmond | 3.10 7.30
+0.3 | South Side Jct. | 3.12 7.32
+2 | Meadow Fork | f3.19 f7.39
+5.6 | Harvey | 3.30 7.52
+6.3 | Red Star | 3.35 7.56
+7 | Glen Jean | 3.38 7.59
+8 | White Oak Jct. | 3.41 8.03
+9 | Derryhale | f3.48 f8.12
+10 | Turkey Knob | f3.53 f8.18
+11 | Price Hill Jct. | f4.00 f8.25
+12 | Mt. Hope | 4.05 8.30
+@table t18ae Loup Creek Branch
+@up
+@cols 135 137
+@code S S
+@ap a p
+@tz E
+0 | Thurmond | 9.41 5.03
+0.3 | South Side Jct. | 9.37 5.01
+2 | Meadow Fork | f9.30 f4.56
+5.6 | Harvey | 9.20 4.49
+6.3 | Red Star | 9.15 4.45
+7 | Glen Jean | 9.11 4.42
+8 | White Oak Jct. | 9.08 4.39
+9 | Derryhale | f9.00 f4.33
+10 | Turkey Knob | f8.55 f4.29
+11 | Price Hill Jct. | f8.49 f4.25
+12 | Mt. Hope | 8.45 4.20
+@table t18bw Thurmond - Minden
+@cols 234
+@code S
+@ap a
+@tz E
+0 | Thurmond | 10.30
+0.3 | South Side Jct. | 10.32
+5 | Minden | 10.53
+@table t18be Thurmond - Minden
+@up
+@cols 235
+@code S
+@ap a
+@tz E
+0 | Thurmond | 11.16
+0.3 | South Side Jct. | 11.13
+5 | Minden | 10.54

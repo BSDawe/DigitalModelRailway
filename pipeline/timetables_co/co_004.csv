@@ -1,0 +1,49 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 4 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+#train col=c2 num=6 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=8 dir=up days="daily" kind=passenger
+#train col=c4 num=7 dir=down days="daily" kind=passenger
+#train col=c5 num=5 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c6 num=5 dir=down days="Mon,Sun" kind=passenger
+#train col=c7 num=3 dir=down days="Sun" kind=passenger
+#train col=c8 num=5 dir=down days="ex Sun" kind=passenger
+#train col=c9 num=6 dir=up days="daily" kind=passenger
+#train col=c10 num=4 dir=up days="ex Sun" kind=passenger
+#train col=c11 num=7 dir=down days="daily" kind=passenger
+#train col=c12 num=77 dir=down days="Mon,Sun" kind=passenger
+#train col=c13 num=66 dir=up days="Mon,Sun" kind=passenger
+#train col=c14 num=18 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14
+0.0,"Detroit, Mich.|WAB_DETROIT_MI",1,E,8.15a,10.20a,,,,,,8.15a,12.15p,8.10p,4.00p,5.15p,8.55p,11.50p,7.00a
+24.0,"Plymouth, Mich.|CO_PLYMOUTH_MI",1,E,8.48a,9.47a,,,,,,8.48a,12.48p,7.37p,3.27p,5.48p,9.25p,11.15p,6.23a
+45.0,"Brighton, Mich.|CO_BRIGHTON_MI",1,E,,,,,,,,,1.10p,,3.04p,,,,
+54.0,"Howell, Mich.|CO_HOWELL_MI",1,E,,,,,,,,,1.21p,,2.53p,,,,
+62.0,"Fowlerville, Mich.|CO_FOWLERVILLE_MI",0,E,,,,,,,,,f1.30p,,2.44p,,,,
+73.0,"Williamston, Mich.|CO_WILLIAMSTON_MI",0,E,,,,,,,,,f1.42p,,f2.30p,,,,
+87.0,"Lansing, Mich.|CO_LANSING_MI",1,E,9.52a,8.46a,,,,,,9.52a,2.04p,6.38p,2.15p,6.51p,10.30p,10.13p,
+99.0,"Grand Ledge, Mich.|CO_GRAND_LEDGE_MI",1,E,,,,,,,,,2.18p,,1.57p,,f10.45p,f9.57p,
+120.0,"Lake Odessa, Mich.|CO_LAKE_ODESSA_MI",1,E,,,,,,,,,2.40p,,1.35p,,11.02p,9.35p,
+152.0,"Grand Rapids, Mich.|PRR_GRAND_RAPIDS_MI",1,E,ar 10.55a / lv 11.20a,ar 6.45a / lv 7.40a,3.25p,9.10p,12.15a,5.00p,6.00p,10.55a,3.15p,5.30p,1.00p,7.55p,11.45p,9.00p,
+158.0,"Grandville, Mich.|CO_GRANDVILLE_MI",0,E,,f6.28a,,,,,,,,,,,,,
+163.0,"Hudsonville, Mich.|CO_HUDSONVILLE_MI",0,E,,f6.16a,,,f12.38a,,,,,,,,,,
+172.0,"Zeeland, Mich.|CO_ZEELAND_MI",0,E,,f6.02a,,,f12.50a,,,,,,,,,,
+177.0,"Holland, Mich.|CO_HOLLAND_MI",1,E,11.55a,ar 5.33a / lv 5.50a,2.50p,8.33p,ar 1.10a / lv 1.25a,5.38p,6.38p,,,,,,,,
+188.0,"New Richmond, Mich.|CO_NEW_RICHMOND_MI",0,E,,,,,f1.43a,,,,,,,,,,
+192.0,"Fennville, Mich.|CO_FENNVILLE_MI",0,E,12.18p,5.10a,2.26p,8.07p,1.57a,6.00p,7.00p,,,,,,,,
+198.0,"Bravo, Mich.|CO_BRAVO_MI",0,E,,,,,f2.06a,,,,,,,,,,
+200.0,"Pullman, Mich.|CO_PULLMAN_MI",0,E,,4.57a,,,2.13a,,,,,,,,,,
+205.0,"Grand Junction, Mich.|CO_GRAND_JUNCTION_MI",0,E,,f4.47a,,,2.26a,,,,,,,,,,
+212.0,"Bangor, Mich.|CO_BANGOR_MI",1,E,12.41p,4.32a,2.03p,7.45p,2.46a,6.22p,7.22p,,,,,,,,
+216.0,"McDonald, Mich.|CO_MCDONALD_MI",0,E,,,,,f2.55a,,,,,,,,,,
+221.0,"Hartford, Mich.|CO_HARTFORD_MI",1,E,12.53p,4.06a,1.51p,,3.08a,,,,,,,,,,
+226.0,"Watervliet, Mich.|CO_WATERVLIET_MI",0,E,1.00p,3.51a,1.43p,7.29p,3.21a,6.37p,7.37p,,,,,,,,
+229.0,"Coloma, Mich.|CO_COLOMA_MI",0,E,,f3.43a,1.36p,,f3.27a,,,,,,,,,,
+232.0,"Riverside, Mich.|CO_RIVERSIDE_MI",0,E,,f3.35a,,,,,,,,,,,,,
+238.0,"Benton Harbor, Mich.|CO_BENTON_HARBOR_MI",1,E,1.18p,3.25a,1.24p,7.12p,4.00a,6.54p,7.54p,,,,,,,,
+240.0,"St. Joseph, Mich.|CO_ST_JOSEPH_MI",1,E,1.28p,2.55a,1.14p,7.04p,4.25a,7.02p,8.02p,,,,,,,,
+267.0,"New Buffalo, Mich.|CO_NEW_BUFFALO_MI",1,E,,2.20a,,,5.15a,,,,,,,,,,
+277.0,"Michigan City, Ind.|CO_MICHIGAN_CITY_IN",1,E,,f2.03a,,,f5.45a,,,,,,,,,,
+317.0,"South Chicago, Ill.|BO_SOUTH_CHICAGO_IL",1,E,2.46p,1.15a,11.55a,5.47p,6.41a,8.20p,9.20p,,,,,,,,
+327.0,"Chicago (63d Street), Ill.|BO_CHICAGO_63RD_STREET_IL",1,E,3.07p,12.55a,11.38a,5.28p,7.05a,8.40p,9.40p,,,,,,,,
+336.0,"Chicago, Ill.|CP_CHICAGO_GRAND_CENTRAL_ILL",1,E,3.30p,12.30a,11.15a,5.05p,7.30a,9.05p,10.05p,,,,,,,,

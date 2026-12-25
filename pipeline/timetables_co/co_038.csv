@@ -1,0 +1,10 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 38 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=114 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=118 dir=down days="Sun" kind=passenger
+#train col=c2 num=113 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Cabin Creek Jct., W. Va.|CO_CABIN_CREEK_JCT_WV",1,E,9.50a,5.10p,8.40a
+10.0,"Cane Fork, W. Va.|CO_CANE_FORK_WV",0,E,10.21a,5.40p,8.10a
+11.4,"Leewood, W. Va.|CO_LEEWOOD_WV",1,E,f10.26a,f5.45p,f7.58a
+16.0,"Decota, W. Va.|CO_DECOTA_WV",0,E,10.38a,5.59p,7.44a
+18.5,"W. Va. No. 2, W. Va.|CO_W_VA_NO_2_WV",1,E,10.47a,,

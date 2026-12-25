@@ -1,0 +1,18 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 15 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=137 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=130 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pomeroy, Ohio|CO_POMEROY_OH",1,E,3.25p,1.15p
+2.1,"Middleport, Ohio|CO_MIDDLEPORT_OH",1,E,3.30p,1.07p
+7.6,"Cheshire, Ohio|CO_CHESHIRE_OH",0,E,3.41p,12.57p
+13.6,"Kanauga, Ohio|CO_KANAUGA_OH",0,E,f3.52p,f12.46p
+18.2,"Gallipolis, Ohio|CO_GALLIPOLIS_OH",1,E,4.04p,12.39p
+23.7,"Kerrs, Ohio|CO_KERRS_OH",0,E,f4.13p,f12.23p
+27.7,"Bidwell, Ohio|CO_BIDWELL_OH",0,E,4.22p,12.14p
+32.4,"Vinton, Ohio|CO_VINTON_OH",0,E,4.32p,12.05p
+46.5,"Radcliff, Ohio|CO_RADCLIFF_OH",0,E,5.00p,11.37a
+54.6,"Dundas, Ohio|CO_DUNDAS_OH",0,E,5.14p,11.21a
+57.4,"McArthur, Ohio|CO_MCARTHUR_OH",1,E,5.24p,11.10a
+69.2,"New Plymouth, Ohio|CO_NEW_PLYMOUTH_OH",0,E,5.44p,10.47a
+71.5,"Starr, Ohio|CO_STARR_OH",0,E,5.49p,10.41a
+83.1,"Logan, Ohio|CO_LOGAN_OH",1,E,6.10p,10.20a

@@ -1,0 +1,26 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 9 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=6 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Saginaw, Mich.|CO_SAGINAW_MI",1,E,6.45a,5.30p
+11.0,"Freeland, Mich.|CO_FREELAND_MI",0,E,7.03a,f5.12p
+21.0,"Midland, Mich.|CO_MIDLAND_MI",1,E,7.32a,4.55p
+29.0,"Sanford, Mich.|CO_SANFORD_MI",0,E,7.44a,f4.20p
+35.0,"North Bradley, Mich.|CO_NORTH_BRADLEY_MI",0,E,f7.52a,f4.10p
+40.0,"Coleman, Mich.|CO_COLEMAN_MI",0,E,8.04a,4.00p
+51.0,"Clare, Mich.|CO_CLARE_MI",1,E,8.34a,3.42p
+56.0,"Farwell, Mich.|CO_FARWELL_MI",0,E,8.41a,3.37p
+63.0,"Lake, Mich.|CO_LAKE_MI",0,E,8.52a,3.23p
+73.0,"Sears, Mich.|CO_SEARS_MI",0,E,9.10a,3.05p
+76.0,"Evart, Mich.|CO_EVART_MI",1,E,9.18a,2.56p
+86.0,"Hersey, Mich.|CO_HERSEY_MI",0,E,9.34a,2.42p
+90.0,"Reed City, Mich.|CO_REED_CITY_MI",1,E,9.39a,2.36p
+96.0,"Chase, Mich.|CO_CHASE_MI",0,E,9.59a,f2.21p
+100.0,"Nirvana, Mich.|CO_NIRVANA_MI",0,E,f10.05a,f2.15p
+103.0,"Idlewild, Mich.|CO_IDLEWILD_MI",0,E,f10.10a,2.10p
+108.0,"Baldwin, Mich.|CO_BALDWIN_MI",1,E,ar 10.25a / lv 10.45a,ar 1.50p / lv 2.05p
+117.0,"Branch, Mich.|CO_BRANCH_MI",0,E,10.57a,1.36p
+121.0,"Walhalla, Mich.|CO_WALHALLA_MI",0,E,11.04a,1.30p
+126.0,"Custer, Mich.|CO_CUSTER_MI",0,E,11.12a,1.20p
+129.0,"Scottville, Mich.|CO_SCOTTVILLE_MI",0,E,11.20a,1.14p
+138.0,"Ludington, Mich.|CO_LUDINGTON_MI",1,E,11.35a,1.00p

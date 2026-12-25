@@ -1,0 +1,6 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 63 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=240 dir=down days="ex Sun" kind=motor
+#train col=c1 num=241 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Altman, W. Va.|CO_ALTMAN_WV",1,E,2.12p,3.01p
+9.0,"Cameo, W. Va.|CO_CAMEO_WV",1,E,2.40p,2.41p

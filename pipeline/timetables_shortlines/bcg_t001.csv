@@ -1,0 +1,10 @@
+# Buffalo Creek & Gauley Railroad, Dundon - Widen, 18 miles (Official Guide, May 1948, note dated March, 1948). Eastern time; all daily, except Sunday. The 11.30 p.m. from Dundon reaches Widen at 1.30 a.m.
+#train col=u1030a num=Train dir=up days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+#train col=u1215p num=Train dir=up days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+#train col=u730p num=Train dir=up days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+#train col=d1000a num=Train dir=down days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+#train col=d400p num=Train dir=down days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+#train col=d1130p num=Train dir=down days="ex Sun" kind=passenger note="Buffalo Creek & Gauley (Official Guide, May 1948): only the times at Dundon and Widen are printed; Eastern time."
+mile,station,principal,prov,tz,u1030a,u1215p,u730p,d1000a,d400p,d1130p
+0,"Dundon, W. Va.",1,WV,E,ar 12.30p,ar 1.45p,ar 9.45p,lv 10.00a,lv 4.00p,lv 11.30p
+18,"Widen, W. Va.",1,WV,E,lv 10.30a,lv 12.15p,lv 7.30p,ar 11.45a,ar 6.00p,ar 1.30a

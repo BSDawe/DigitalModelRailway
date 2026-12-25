@@ -1,0 +1,15 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 17 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=30 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=37 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Columbus, Ohio|NYC_COLUMBUS_UNION_STATION_OHIO",1,E,8.35a,8.00p
+4.3,"South Columbus, Ohio|CO_SOUTH_COLUMBUS_OH",0,E,8.46a,7.44p
+12.0,"Groveport, Ohio|CO_GROVEPORT_OH",0,E,9.00a,f7.29p
+16.1,"Canal Winchester, Ohio|CO_CANAL_WINCHESTER_OH",0,E,9.03a,f7.22p
+22.8,"Carroll, Ohio|CO_CARROLL_OH",0,E,f9.18a,7.12p
+31.7,"Lancaster, Ohio|CO_LANCASTER_OH",1,E,9.36a,7.00p
+38.5,"Sugar Grove, Ohio|CO_SUGAR_GROVE_OH",0,E,9.49a,6.48p
+49.7,"Logan, Ohio|CO_LOGAN_OH",1,E,ar 10.10a / lv 10.25a,6.30p
+56.5,"Haydenville, Ohio|CO_HAYDENVILLE_OH",0,E,10.40a,6.11p
+62.1,"Nelsonville, Ohio|CO_NELSONVILLE_OH",1,E,10.50a,6.03p
+76.5,"Athens, Ohio|CO_ATHENS_OH",1,E,11.25a,5.35p

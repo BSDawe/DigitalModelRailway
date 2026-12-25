@@ -1,0 +1,10 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 26 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=158 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Mabscott, W. Va.|CO_MABSCOTT_WV",1,E,4.20p
+1.0,"Beckley Jct., W. Va.|CO_BECKLEY_JCT_WV",0,E,4.22p
+3.0,"Raleigh, W. Va.|CO_RALEIGH_WV",0,E,4.38p
+11.0,"Stanaford, W. Va.|CO_STANAFORD_WV",0,E,f4.56p
+15.0,"McCreary, W. Va.|CO_MCCREARY_WV",0,E,f5.08p
+17.0,"Prince, W. Va.|CO_PRINCE_WV",1,E,5.16p
+18.0,"Quinnimont, W. Va.|CO_QUINNIMONT_WV",1,E,5.20p

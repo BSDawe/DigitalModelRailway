@@ -1,0 +1,8 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 53 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=118 dir=down days="Sun" kind=passenger
+#train col=c1 num=114 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=113 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Cherokee, W. Va.|CO_CHEROKEE_WV",1,E,6.16p,11.34a,7.25a
+0.6,"Red Warrior Jct., W. Va.|CO_RED_WARRIOR_JCT_WV",0,E,,,7.21a
+3.7,"Kayford, W. Va.|CO_KAYFORD_WV",1,E,6.29p,11.50a,

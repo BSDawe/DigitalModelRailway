@@ -1,0 +1,12 @@
+# Campbell's Creek Railroad (Official Guide, May 1948, table dated November, 1947). Eastern time; all daily, except Sunday. Nos. 6, 2 and 1 run up the Point Lick branch to Rensford and back on their way: laid here in two pieces, joined at Rensford.
+#train col=c5 num=5 dir=up days="ex Sun" kind=passenger note="Campbell's Creek Railroad No. 5 (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,c5
+0,"Reed, W. Va.",1,WV,E,ar 5.00p
+1.2,"Spring Fork, W. Va.",0,WV,E,4.56p
+2.2,"Coal Fork, W. Va.",0,WV,E,4.53p
+3,"Point Lick Junction, W. Va.",0,WV,E,4.50p
+4,"Tad, W. Va.",0,WV,E,4.47p
+7,"Cinco, W. Va.",0,WV,E,4.37p
+9.2,"Eight Mile, W. Va.",0,WV,E,4.33p
+13.5,"Mill Hollow, W. Va.",0,WV,E,4.23p
+14,"Putney, W. Va.",1,WV,E,lv 4.20p

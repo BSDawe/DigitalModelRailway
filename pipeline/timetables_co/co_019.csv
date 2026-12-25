@@ -1,0 +1,17 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 19 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=136 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=134 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=135 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=137 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Thurmond, W. Va.|CO_THURMOND_WV",1,E,3.10p,7.30a,9.41a,5.03p
+0.3,"South Side Jct., W. Va.|CO_SOUTH_SIDE_JCT_WV",0,E,3.12p,7.32a,9.37a,5.01p
+2.0,"Meadow Fork, W. Va.|CO_MEADOW_FORK_WV",0,E,f3.19p,f7.39a,f9.30a,f4.56p
+5.6,"Harvey, W. Va.|CO_HARVEY_WV",0,E,3.30p,7.52a,9.20a,4.49p
+6.3,"Red Star, W. Va.|CO_RED_STAR_WV",0,E,3.35p,7.56a,9.15a,4.45p
+7.0,"Glen Jean, W. Va.|CO_GLEN_JEAN_WV",0,E,3.38p,7.59a,9.11a,4.42p
+8.0,"White Oak Jct., W. Va.|CO_WHITE_OAK_JCT_WV",0,E,3.41p,8.03a,9.08a,4.39p
+9.0,"Derryhale, W. Va.|CO_DERRYHALE_WV",0,E,f3.48p,f8.12a,f9.00a,f4.33p
+10.0,"Turkey Knob, W. Va.|CO_TURKEY_KNOB_WV",0,E,f3.53p,f8.18a,f8.55a,f4.29p
+11.0,"Price Hill Jct., W. Va.|CO_PRICE_HILL_JCT_WV",0,E,f4.00p,f8.25a,f8.49a,f4.25p
+12.0,"Mt. Hope, W. Va.|CO_MT_HOPE_WV",1,E,4.05p,8.30a,8.45a,4.20p

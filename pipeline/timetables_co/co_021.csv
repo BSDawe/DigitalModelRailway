@@ -1,0 +1,12 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 21 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=170 dir=down days="daily" kind=passenger
+#train col=c1 num=171 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pratt, W. Va.|CO_PRATT_WV",1,E,10.05a,3.15p
+3.0,"Gallagher, W. Va.|CO_GALLAGHER_WV",0,E,f10.18a,f3.00p
+11.0,"Whitaker, W. Va.|CO_WHITAKER_WV",0,E,f10.37a,f2.38p
+13.0,"Burnwell, W. Va.|CO_BURNWELL_WV",0,E,10.44a,2.31p
+15.0,"Mahan, W. Va.|CO_MAHAN_WV",0,E,10.54a,2.21p
+17.0,"Milburn, W. Va.|CO_MILBURN_WV",0,E,11.04a,2.09p
+19.0,"Westerly, W. Va.|CO_WESTERLY_WV",0,E,f11.10a,f2.00p
+22.0,"Kingston, W. Va.|CO_KINGSTON_WV",1,E,11.25a,1.50p

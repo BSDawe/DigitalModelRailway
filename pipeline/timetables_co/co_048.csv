@@ -1,0 +1,7 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 48 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=234 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=235 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Thurmond, W. Va.|CO_THURMOND_WV",1,E,10.30a,11.16a
+0.3,"South Side Jct., W. Va.|CO_SOUTH_SIDE_JCT_WV",0,E,10.32a,11.13a
+5.0,"Minden, W. Va.|CO_MINDEN_WV",1,E,10.53a,10.54a

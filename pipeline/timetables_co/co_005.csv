@@ -1,0 +1,44 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 5 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="daily" kind=motor
+#train col=c1 num=10 dir=up days="daily" kind=motor
+#train col=c2 num=11 dir=down days="ex Sun" kind=motor
+#train col=c3 num=12 dir=up days="ex Sun" kind=motor
+#train col=c4 num=33 dir=down days="ex Sun" kind=motor
+#train col=c5 num=34 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Richmond (Main Street Station), Va.|CO_RICHMOND_MAIN_STREET_STATION_VA",1,E,7.10a,5.05p,5.15p,8.10a,,
+8.0,"Westham, Va.|CO_WESTHAM_VA",0,E,f7.27a,f4.40p,f5.32p,f7.45a,,
+12.0,"Lorraine, Va.|CO_LORRAINE_VA",0,E,f7.35a,f4.30p,f5.40p,f7.35a,,
+20.0,"Sabot, Va.|CO_SABOT_VA",0,E,7.51a,f4.15p,f5.56p,f7.15a,,
+31.0,"Maidens, Va.|CO_MAIDENS_VA",0,E,f8.13a,f3.50p,f6.18p,f6.50a,,
+34.0,"Irwin, Va.|CO_IRWIN_VA",0,E,,,f6.23p,,,
+41.0,"Rock Castle, Va.|CO_ROCK_CASTLE_VA",0,E,f8.31a,f3.30p,f6.36p,f6.30a,,
+48.0,"Pemberton, Va.|CO_PEMBERTON_VA",0,E,f8.45a,f3.10p,f6.50p,f6.18a,,
+52.0,"Elk Hill, Va.|CO_ELK_HILL_VA",0,E,f8.54a,f3.00p,f6.59p,f6.05a,,
+57.0,"Columbia, Va.|CO_COLUMBIA_VA",0,E,9.05a,2.50p,7.10p,5.55a,,
+67.0,"Bremo, Va.|CO_BREMO_VA",0,E,9.25a,2.30p,f7.30p,f5.35a,,
+68.6,"Strathmore, Va.|CO_STRATHMORE_VA",1,E,9.30a,2.23p,7.35p,5.30a,,
+80.0,"Scottsville, Va.|CO_SCOTTSVILLE_VA",1,E,9.51a,2.05p,7.56p,5.10a,,
+86.0,"Warren, Va.|CO_WARREN_VA",1,E,10.05a,1.50p,f8.10p,f4.57a,,
+91.0,"Howardsville, Va.|CO_HOWARDSVILLE_VA",0,E,f10.16a,f1.40p,f8.21p,f4.45a,,
+100.0,"Warminster, Va.|CO_WARMINSTER_VA",0,E,f10.33a,f1.25p,f8.38p,f4.28a,,
+109.0,"Norwood, Va.|CO_NORWOOD_VA",0,E,f10.52a,f1.07p,f8.57p,f4.10a,,
+119.0,"Gladstone, Va.|CO_GLADSTONE_VA",0,E,11.30a,12.45p,9.30p,3.50a,,
+127.0,"Walkerford, Va.|CO_WALKERFORD_VA",0,E,f11.43a,f12.20p,f9.43p,f3.12a,,
+137.0,"Joshua Falls, Va.|CO_JOSHUA_FALLS_VA",0,E,f12.01p,f12.01p,f9.56p,f2.52a,,
+145.0,"Tyree, Va.|CO_TYREE_VA",0,E,f12.12p,f11.46a,f10.10p,f2.38a,,
+147.0,"Lynchburg, Va.|CO_LYNCHBURG_VA",1,E,ar 12.20p / lv 12.30p,ar 11.30a / lv 11.38a,10.30p,2.30a,7.00a,7.10p
+151.0,"Reusens, Va.|CO_REUSENS_VA",0,E,12.41p,11.21a,,,7.11a,6.45p
+164.0,"Waugh, Va.|CO_WAUGH_VA",0,E,f1.08p,f10.54a,,,f7.37a,f6.03p
+166.0,"Big Island, Va.|CO_BIG_ISLAND_VA",0,E,1.11p,10.50a,,,7.40a,5.58p
+167.8,"Major, Va.|CO_MAJOR_VA",0,E,f1.17p,f10.46a,,,f7.42a,f5.55p
+175.0,"Balcony Falls, Va.|CO_BALCONY_FALLS_VA",1,E,1.35p,10.30a,,,8.00a,5.37p
+178.0,"Natural Bridge, Va.|CO_NATURAL_BRIDGE_VA",1,E,1.42p,10.21a,,,8.07a,5.27p
+182.0,"Gilmore Mills, Va.|CO_GILMORE_MILLS_VA",0,E,f1.49p,f10.14a,,,f8.14a,f5.21p
+189.0,"Indian Rock, Va.|CO_INDIAN_ROCK_VA",0,E,,,,,,f5.09p
+191.9,"Dillon, Va.|CO_DILLON_VA",0,E,,,,,f8.33a,f5.03p
+196.0,"Buchanan, Va.|CO_BUCHANAN_VA",1,E,2.15p,9.49a,,,8.40a,4.56p
+213.0,"Eagle Rock, Va.|CO_EAGLE_ROCK_VA",1,E,2.55p,9.16a,,,9.16a,4.25p
+224.0,"Glen Wilton, Va.|CO_GLEN_WILTON_VA",0,E,3.24p,8.53a,,,9.47a,4.03p
+229.0,"Iron Gate, Va.|CO_IRON_GATE_VA",0,E,3.37p,8.43a,,,9.58a,3.53p
+230.0,"Clifton Forge, Va.|CO_CLIFTON_FORGE_VA",1,E,3.50p,8.35a,,,10.10a,3.45p

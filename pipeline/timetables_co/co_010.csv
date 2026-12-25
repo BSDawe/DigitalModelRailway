@@ -1,0 +1,24 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 10 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=104 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=101 dir=up days="daily" kind=passenger
+#train col=c2 num=103 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=106 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Bay City, Mich.|CO_BAY_CITY_MI",1,E,12.25p,5.15a,12.25p,5.40p
+2.0,"South Bay City, Mich.|CO_SOUTH_BAY_CITY_MI",0,E,12.43p,4.52a,12.07p,5.58p
+12.0,"Saginaw, Mich.|CO_SAGINAW_MI",1,E,ar 1.00p / lv 1.10p,ar 4.20a / lv 4.35a,ar 11.40a / lv 11.50a,ar 6.15p / lv 6.30p
+28.0,"Birch Run, Mich.|CO_BIRCH_RUN_MI",0,E,f1.29p,3.43a,,
+34.0,"Clio, Mich.|CO_CLIO_MI",0,E,1.37p,3.33a,,
+38.0,"Mount Morris, Mich.|CO_MOUNT_MORRIS_MI",0,E,1.45p,3.25a,,
+45.0,"Flint, Mich.|CO_FLINT_MI",1,E,2.12p,3.00a,10.50a,7.27p
+53.0,"Grand Blanc, Mich.|CO_GRAND_BLANC_MI",0,E,2.30p,2.26a,,
+62.0,"Holly, Mich.|CN_HOLLY_MICH",1,E,2.41p,2.08a,10.15a,7.57p
+67.0,"Rose Center, Mich.|CO_ROSE_CENTER_MI",0,E,,1.53a,,
+70.0,"Clyde, Mich.|CO_CLYDE_MI",0,E,,1.47a,,
+74.0,"Highland, Mich.|CO_HIGHLAND_MI",0,E,,1.41a,,
+77.0,"Milford, Mich.|CO_MILFORD_MI",1,E,3.05p,1.33a,9.53a,8.21p
+83.0,"Wixom, Mich.|CO_WIXOM_MI",0,E,3.13p,1.21a,9.44a,
+87.0,"Novi, Mich.|CO_NOVI_MI",0,E,3.21p,,9.38a,
+91.0,"Northville, Mich.|CO_NORTHVILLE_MI",0,E,3.29p,1.06a,9.31a,f8.38p
+95.0,"Plymouth, Mich.|CO_PLYMOUTH_MI",1,E,3.38p,12.50a,9.21a,8.55p
+119.0,"Detroit, Mich.|WAB_DETROIT_MI",1,E,4.15p,12.10a,8.45a,9.30p

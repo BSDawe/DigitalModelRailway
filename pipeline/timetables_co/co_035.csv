@@ -1,0 +1,9 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 35 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="ex Sun" kind=motor
+#train col=c1 num=204 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Meadow Creek, W. Va.|CO_MEADOW_CREEK_WV",1,E,8.35a,
+8.0,"Meadow Bridge, W. Va.|CO_MEADOW_BRIDGE_WV",0,E,9.07a,
+19.0,"Rainelle, W. Va.|CO_RAINELLE_WV",1,E,9.46a,11.39a
+28.0,"Rupert, W. Va.|CO_RUPERT_WV",0,E,10.06a,11.17a
+41.0,"Clearco, W. Va.|CO_CLEARCO_WV",1,E,10.42a,10.45a

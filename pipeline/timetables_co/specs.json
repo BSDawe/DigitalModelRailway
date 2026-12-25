@@ -1,0 +1,4616 @@
+{
+"lines": [
+{
+"key": "co_001",
+"road": "co",
+"ends": [
+"Phoebus",
+"Detroit"
+],
+"src": [
+"t01",
+"t03",
+"t06",
+"t06a",
+"t50t"
+],
+"n": 14
+},
+{
+"key": "co_002",
+"road": "co",
+"ends": [
+"Phoebus",
+"Cincinnati"
+],
+"src": [
+"t01",
+"t03"
+],
+"n": 6
+},
+{
+"key": "co_003",
+"road": "co",
+"ends": [
+"Washington",
+"Cincinnati"
+],
+"src": [
+"t02",
+"t03"
+],
+"n": 6
+},
+{
+"key": "co_004",
+"road": "pm",
+"ends": [
+"Detroit",
+"Chicago"
+],
+"src": [
+"t47",
+"t48"
+],
+"n": 15
+},
+{
+"key": "co_005",
+"road": "co",
+"ends": [
+"Richmond (Main Street Station)",
+"Clifton Forge"
+],
+"src": [
+"t08"
+],
+"n": 6
+},
+{
+"key": "co_006",
+"road": "pm",
+"ends": [
+"Grand Rapids",
+"Petoskey"
+],
+"src": [
+"t49"
+],
+"n": 2
+},
+{
+"key": "co_007",
+"road": "co",
+"ends": [
+"Ashland",
+"Louisville"
+],
+"src": [
+"t05"
+],
+"n": 6
+},
+{
+"key": "co_008",
+"road": "co",
+"ends": [
+"Cincinnati",
+"Hammond"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "co_009",
+"road": "pm",
+"ends": [
+"Saginaw",
+"Ludington"
+],
+"src": [
+"t53"
+],
+"n": 2
+},
+{
+"key": "co_010",
+"road": "pm",
+"ends": [
+"Bay City",
+"Detroit"
+],
+"src": [
+"t50"
+],
+"n": 4
+},
+{
+"key": "co_011",
+"road": "co",
+"ends": [
+"Ronceverte",
+"Durbin"
+],
+"src": [
+"t10"
+],
+"n": 2
+},
+{
+"key": "co_012",
+"road": "co",
+"ends": [
+"Huntington",
+"Lorado"
+],
+"src": [
+"t31"
+],
+"n": 4
+},
+{
+"key": "co_013",
+"road": "co",
+"ends": [
+"Ashland",
+"Elkhorn City"
+],
+"src": [
+"t38",
+"t38i"
+],
+"n": 4
+},
+{
+"key": "co_014",
+"road": "co",
+"ends": [
+"Ashland",
+"Hellier"
+],
+"src": [
+"t38h"
+],
+"n": 2
+},
+{
+"key": "co_015",
+"road": "co",
+"ends": [
+"Pomeroy",
+"Logan"
+],
+"src": [
+"t44"
+],
+"n": 2
+},
+{
+"key": "co_016",
+"road": "co",
+"ends": [
+"St. Albans",
+"Monclo"
+],
+"src": [
+"t27a"
+],
+"n": 2
+},
+{
+"key": "co_017",
+"road": "co",
+"ends": [
+"Columbus",
+"Athens"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "co_018",
+"road": "co",
+"ends": [
+"Gordonsville",
+"Strathmore"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "co_019",
+"road": "co",
+"ends": [
+"Thurmond",
+"Mt. Hope"
+],
+"src": [
+"t18a"
+],
+"n": 4
+},
+{
+"key": "co_020",
+"road": "co",
+"ends": [
+"Martin",
+"Ligon"
+],
+"src": [
+"t39a"
+],
+"n": 2
+},
+{
+"key": "co_021",
+"road": "co",
+"ends": [
+"Pratt",
+"Kingston"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "co_022",
+"road": "co",
+"ends": [
+"Barrett",
+"Madison"
+],
+"src": [
+"t30"
+],
+"n": 1
+},
+{
+"key": "co_023",
+"road": "co",
+"ends": [
+"Shelby",
+"Jenkins"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "co_024",
+"road": "co",
+"ends": [
+"Meadow Creek",
+"Marfrance"
+],
+"src": [
+"t11a"
+],
+"n": 5
+},
+{
+"key": "co_025",
+"road": "co",
+"ends": [
+"Quinnimont",
+"Beckley"
+],
+"src": [
+"t13a"
+],
+"n": 3
+},
+{
+"key": "co_026",
+"road": "co",
+"ends": [
+"Mabscott",
+"Quinnimont"
+],
+"src": [
+"t13c"
+],
+"n": 1
+},
+{
+"key": "co_027",
+"road": "co",
+"ends": [
+"St. Albans",
+"Ridgeview"
+],
+"src": [
+"t27b"
+],
+"n": 2
+},
+{
+"key": "co_028",
+"road": "co",
+"ends": [
+"Gordon",
+"Barrett"
+],
+"src": [
+"t30b"
+],
+"n": 1
+},
+{
+"key": "co_029",
+"road": "pm",
+"ends": [
+"Holland",
+"Muskegon"
+],
+"src": [
+"t51"
+],
+"n": 5
+},
+{
+"key": "co_030",
+"road": "co",
+"ends": [
+"Beckley",
+"Lester"
+],
+"src": [
+"t13b"
+],
+"n": 3
+},
+{
+"key": "co_031",
+"road": "co",
+"ends": [
+"Ligon",
+"Wheelwright"
+],
+"src": [
+"t39b"
+],
+"n": 1
+},
+{
+"key": "co_032",
+"road": "co",
+"ends": [
+"Weeksbury",
+"Ligon"
+],
+"src": [
+"t39d"
+],
+"n": 1
+},
+{
+"key": "co_033",
+"road": "co",
+"ends": [
+"Clifton Forge",
+"Hot Springs"
+],
+"src": [
+"t04"
+],
+"n": 4
+},
+{
+"key": "co_034",
+"road": "co",
+"ends": [
+"Balcony Falls",
+"Lexington"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "co_035",
+"road": "co",
+"ends": [
+"Meadow Creek",
+"Clearco"
+],
+"src": [
+"t11b"
+],
+"n": 2
+},
+{
+"key": "co_036",
+"road": "co",
+"ends": [
+"Quinnimont",
+"Hemlock Hollow"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "co_065",
+"road": "co",
+"ends": [
+"Greendale",
+"Gauley (branch line)"
+],
+"src": [
+"t24c"
+],
+"n": 1
+},
+{
+"key": "co_038",
+"road": "co",
+"ends": [
+"Cabin Creek Jct.",
+"W. Va. No. 2"
+],
+"src": [
+"t26a",
+"t26k"
+],
+"n": 3
+},
+{
+"key": "co_039",
+"road": "co",
+"ends": [
+"Ridgeview",
+"Whitesville"
+],
+"src": [
+"t27c"
+],
+"n": 1
+},
+{
+"key": "co_040",
+"road": "co",
+"ends": [
+"Blue Pennant",
+"Ridgeview"
+],
+"src": [
+"t27x"
+],
+"n": 1
+},
+{
+"key": "co_041",
+"road": "co",
+"ends": [
+"Eagle Rock",
+"New Castle"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "co_042",
+"road": "co",
+"ends": [
+"Republic",
+"Cherokee"
+],
+"src": [
+"t26c",
+"t26j"
+],
+"n": 3
+},
+{
+"key": "co_043",
+"road": "co",
+"ends": [
+"Kayford",
+"Hazy Creek"
+],
+"src": [
+"t26e",
+"t26f",
+"t26h"
+],
+"n": 8
+},
+{
+"key": "co_044",
+"road": "co",
+"ends": [
+"Madison",
+"Gordon"
+],
+"src": [
+"t30a"
+],
+"n": 1
+},
+{
+"key": "co_045",
+"road": "co",
+"ends": [
+"Allen",
+"Wayland"
+],
+"src": [
+"t33"
+],
+"n": 4
+},
+{
+"key": "co_046",
+"road": "co",
+"ends": [
+"Rainelle",
+"Nallen"
+],
+"src": [
+"t11c"
+],
+"n": 2
+},
+{
+"key": "co_047",
+"road": "co",
+"ends": [
+"Bremo",
+"Dillwyn"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "co_048",
+"road": "co",
+"ends": [
+"Thurmond",
+"Minden"
+],
+"src": [
+"t18b"
+],
+"n": 2
+},
+{
+"key": "co_066",
+"road": "co",
+"ends": [
+"Gauley (branch line)",
+"Bryce"
+],
+"src": [
+"t24a"
+],
+"n": 1
+},
+{
+"key": "co_050",
+"road": "co",
+"ends": [
+"Belva",
+"Bentree"
+],
+"src": [
+"t24b"
+],
+"n": 1
+},
+{
+"key": "co_051",
+"road": "co",
+"ends": [
+"Bentree",
+"Greendale"
+],
+"src": [
+"t24d"
+],
+"n": 1
+},
+{
+"key": "co_052",
+"road": "co",
+"ends": [
+"W. Va. No. 2",
+"Republic"
+],
+"src": [
+"t26b"
+],
+"n": 1
+},
+{
+"key": "co_053",
+"road": "co",
+"ends": [
+"Cherokee",
+"Kayford"
+],
+"src": [
+"t26d",
+"t26i"
+],
+"n": 3
+},
+{
+"key": "co_054",
+"road": "co",
+"ends": [
+"Jarrolds Valley",
+"Ameagle"
+],
+"src": [
+"t26g"
+],
+"n": 6
+},
+{
+"key": "co_055",
+"road": "co",
+"ends": [
+"Huffville",
+"West Gilbert"
+],
+"src": [
+"t32b"
+],
+"n": 1
+},
+{
+"key": "co_056",
+"road": "co",
+"ends": [
+"West Gilbert",
+"Man"
+],
+"src": [
+"t32"
+],
+"n": 1
+},
+{
+"key": "co_057",
+"road": "co",
+"ends": [
+"Paintsville",
+"Carver"
+],
+"src": [
+"t38c"
+],
+"n": 2
+},
+{
+"key": "co_058",
+"road": "co",
+"ends": [
+"Wheelwright",
+"Weeksbury"
+],
+"src": [
+"t39c"
+],
+"n": 1
+},
+{
+"key": "co_059",
+"road": "co",
+"ends": [
+"Warren",
+"Esmont"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "co_060",
+"road": "co",
+"ends": [
+"Bryce",
+"Belva"
+],
+"src": [
+"t24b"
+],
+"n": 1
+},
+{
+"key": "co_061",
+"road": "co",
+"ends": [
+"Whitesville",
+"Blue Pennant"
+],
+"src": [
+"t27d"
+],
+"n": 1
+},
+{
+"key": "co_062",
+"road": "co",
+"ends": [
+"Prenter",
+"Seth"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "co_063",
+"road": "co",
+"ends": [
+"Altman",
+"Cameo"
+],
+"src": [
+"t29"
+],
+"n": 2
+},
+{
+"key": "co_064",
+"road": "co",
+"ends": [
+"Man",
+"Huffville"
+],
+"src": [
+"t32a"
+],
+"n": 1
+}
+],
+"stations": {
+"CO_CHARLOTTESVILLE_MAIN_ST_VA": {
+"name": "Charlottesville (Main St.), Va.",
+"p": [
+-78.478416,
+38.028729
+]
+},
+"CO_CHARLOTTESVILLE_UNION_STA_VA": {
+"name": "Charlottesville (Union Sta.), Va.",
+"p": [
+-78.492175,
+38.031279
+]
+},
+"CO_IVY_VA": {
+"name": "Ivy, Va.",
+"p": [
+-78.597414,
+38.056578
+]
+},
+"CO_MECHUMS_RIVER_VA": {
+"name": "Mechum's River, Va.",
+"p": [
+-78.649731,
+38.061835
+]
+},
+"CO_CROZET_VA": {
+"name": "Crozet, Va.",
+"p": [
+-78.700412,
+38.069717
+]
+},
+"CO_GREENWOOD_VA": {
+"name": "Greenwood, Va.",
+"p": [
+-78.773725,
+38.053411
+]
+},
+"CO_AFTON_VA": {
+"name": "Afton, Va.",
+"p": [
+-78.836836,
+38.034841
+]
+},
+"NW_WAYNESBORO_VA": {
+"name": "Waynesboro, Va.",
+"p": [
+-78.873453,
+38.067541
+]
+},
+"CO_FISHERSVILLE_VA": {
+"name": "Fishersville, Va.",
+"p": [
+-78.968616,
+38.098118
+]
+},
+"CO_STAUNTON_VA": {
+"name": "Staunton, Va.",
+"p": [
+-79.071878,
+38.147475
+]
+},
+"CO_SWOOPE_VA": {
+"name": "Swoope, Va.",
+"p": [
+-79.20756,
+38.159152
+]
+},
+"CO_CHRISTIAN_VA": {
+"name": "Christian, Va.",
+"p": [
+-79.226643,
+38.180952
+]
+},
+"CO_NORTH_MOUNTAIN_VA": {
+"name": "North Mountain, Va.",
+"p": [
+-79.265544,
+38.162915
+]
+},
+"CO_FERROL_VA": {
+"name": "Ferrol, Va.",
+"p": [
+-79.286726,
+38.109952
+]
+},
+"CO_AUGUSTA_SPRINGS_VA": {
+"name": "Augusta Springs, Va.",
+"p": [
+-79.318719,
+38.09911
+]
+},
+"CO_FORDWICK_VA": {
+"name": "Fordwick, Va.",
+"p": [
+-79.365456,
+38.077171
+]
+},
+"CO_CRAIGSVILLE_VA": {
+"name": "Craigsville, Va.",
+"p": [
+-79.382885,
+38.07782
+]
+},
+"CO_BELLS_VALLEY_VA": {
+"name": "Bell's Valley, Va.",
+"p": [
+-79.449721,
+38.028078
+]
+},
+"CO_GOSHEN_VA": {
+"name": "Goshen, Va.",
+"p": [
+-79.4997,
+37.987419
+]
+},
+"CO_MILLBORO_VA": {
+"name": "Millboro, Va.",
+"p": [
+-79.605839,
+37.973815
+]
+},
+"CO_LONGDALE_VA": {
+"name": "Longdale, Va.",
+"p": [
+-79.781033,
+37.829787
+]
+},
+"CO_CLIFTON_FORGE_VA": {
+"name": "Clifton Forge, Va.",
+"p": [
+-79.828084,
+37.814089
+]
+},
+"CO_PHOEBUS_VA": {
+"name": "Phoebus, Va.",
+"p": [
+-76.316331,
+37.016687
+]
+},
+"CO_HAMPTON_VA": {
+"name": "Hampton, Va.",
+"p": [
+-76.34231,
+37.033032
+]
+},
+"CO_NEWPORT_NEWS_VA": {
+"name": "Newport News, Va.",
+"p": [
+-76.425049,
+36.980181
+]
+},
+"CO_LEE_HALL_VA": {
+"name": "Lee Hall, Va.",
+"p": [
+-76.579759,
+37.202732
+]
+},
+"CO_WILLIAMSBURG_VA": {
+"name": "Williamsburg, Va.",
+"p": [
+-76.706127,
+37.276105
+]
+},
+"CO_RICHMOND_MAIN_STREET_STATION_VA": {
+"name": "Richmond (Main Street Station), Va.",
+"p": [
+-77.429,
+37.5346
+]
+},
+"CO_ATLEE_VA": {
+"name": "Atlee, Va.",
+"p": [
+-77.408298,
+37.661959
+]
+},
+"CO_HANOVER_VA": {
+"name": "Hanover, Va.",
+"p": [
+-77.369223,
+37.755908
+]
+},
+"CO_DOSWELL_VA": {
+"name": "Doswell, Va.",
+"p": [
+-77.456335,
+37.858018
+]
+},
+"CO_HEWLETT_VA": {
+"name": "Hewlett, Va.",
+"p": [
+-77.574803,
+37.921635
+]
+},
+"CO_BEAVER_DAM_VA": {
+"name": "Beaver Dam, Va.",
+"p": [
+-77.656923,
+37.942757
+]
+},
+"CO_BUMPASS_VA": {
+"name": "Bumpass, Va.",
+"p": [
+-77.742603,
+37.96313
+]
+},
+"CO_BUCKNER_VA": {
+"name": "Buckner, Va.",
+"p": [
+-77.778143,
+37.96403
+]
+},
+"CO_FREDERICK_HALL_VA": {
+"name": "Frederick Hall, Va.",
+"p": [
+-77.823604,
+37.985527
+]
+},
+"CO_PENDLETON_VA": {
+"name": "Pendleton, Va.",
+"p": [
+-77.902034,
+37.997586
+]
+},
+"CO_MINERAL_VA": {
+"name": "Mineral, Va.",
+"p": [
+-77.908082,
+38.009962
+]
+},
+"CO_LOUISA_VA": {
+"name": "Louisa, Va.",
+"p": [
+-78.003185,
+38.025968
+]
+},
+"CO_TREVILIAN_VA": {
+"name": "Trevilian, Va.",
+"p": [
+-78.066474,
+38.05015
+]
+},
+"CO_GREEN_SPRINGS_VA": {
+"name": "Green Springs, Va.",
+"p": [
+-78.103442,
+38.080501
+]
+},
+"CO_GORDONSVILLE_VA": {
+"name": "Gordonsville, Va.",
+"p": [
+-78.18779,
+38.136354
+]
+},
+"CO_LINDSAY_VA": {
+"name": "Lindsay, Va.",
+"p": [
+-78.246173,
+38.088454
+]
+},
+"CO_COBHAM_VA": {
+"name": "Cobham, Va.",
+"p": [
+-78.264515,
+38.063979
+]
+},
+"CO_CAMPBELL_VA": {
+"name": "Campbell, Va.",
+"p": [
+-78.301429,
+38.03271
+]
+},
+"CO_KESWICK_VA": {
+"name": "Keswick, Va.",
+"p": [
+-78.36208,
+38.020116
+]
+},
+"CO_SHADWELL_VA": {
+"name": "Shadwell, Va.",
+"p": [
+-78.397004,
+38.012393
+]
+},
+"CN_WASHINGTON_UNION_D_C": {
+"name": "Washington, D.C.",
+"p": [
+-77.006271,
+38.897568
+]
+},
+"CO_ALEXANDRIA_VA": {
+"name": "Alexandria, Va.",
+"p": [
+-77.0622,
+38.8063
+]
+},
+"CO_MANASSAS_VA": {
+"name": "Manassas, Va.",
+"p": [
+-77.47361,
+38.751385
+]
+},
+"CO_CALVERTON_VA": {
+"name": "Calverton, Va.",
+"p": [
+-77.683036,
+38.630499
+]
+},
+"CO_CULPEPER_VA": {
+"name": "Culpeper, Va.",
+"p": [
+-77.990516,
+38.471066
+]
+},
+"CO_ORANGE_VA": {
+"name": "Orange, Va.",
+"p": [
+-78.110142,
+38.24541
+]
+},
+"CO_COVINGTON_VA": {
+"name": "Covington, Va.",
+"p": [
+-79.993253,
+37.787838
+]
+},
+"CO_ALLEGHANY_VA": {
+"name": "Alleghany, Va.",
+"p": [
+-80.243208,
+37.747215
+]
+},
+"CO_WHITE_SULPHUR_SPRINGS_WV": {
+"name": "White Sulphur Springs, W. Va.",
+"p": [
+-80.296833,
+37.790881
+]
+},
+"CO_RONCEVERTE_WV": {
+"name": "Ronceverte, W. Va.",
+"p": [
+-80.462556,
+37.749035
+]
+},
+"CO_FORT_SPRING_WV": {
+"name": "Fort Spring, W. Va.",
+"p": [
+-80.541011,
+37.741534
+]
+},
+"CO_ALDERSON_WV": {
+"name": "Alderson, W. Va.",
+"p": [
+-80.642711,
+37.724156
+]
+},
+"CO_PENCE_SPRINGS_WV": {
+"name": "Pence Springs, W. Va.",
+"p": [
+-80.73206,
+37.675451
+]
+},
+"CO_TALCOTT_WV": {
+"name": "Talcott, W. Va.",
+"p": [
+-80.745177,
+37.648253
+]
+},
+"CO_HINTON_WV": {
+"name": "Hinton, W. Va.",
+"p": [
+-80.892522,
+37.671478
+]
+},
+"CO_MEADOW_CREEK_WV": {
+"name": "Meadow Creek, W. Va.",
+"p": [
+-80.92202,
+37.80515
+]
+},
+"CO_QUINNIMONT_WV": {
+"name": "Quinnimont, W. Va.",
+"p": [
+-81.046096,
+37.853011
+]
+},
+"CO_PRINCE_WV": {
+"name": "Prince, W. Va.",
+"p": [
+-81.057613,
+37.856988
+]
+},
+"CO_THURMOND_WV": {
+"name": "Thurmond, W. Va.",
+"p": [
+-81.08101,
+37.956068
+]
+},
+"CO_SEWELL_WV": {
+"name": "Sewell, W. Va.",
+"p": [
+-81.026051,
+38.007317
+]
+},
+"CO_HAWKS_NEST_WV": {
+"name": "Hawk's Nest, W. Va.",
+"p": [
+-81.132767,
+38.111239
+]
+},
+"CO_COTTON_HILL_WV": {
+"name": "Cotton Hill, W. Va.",
+"p": [
+-81.150072,
+38.131349
+]
+},
+"CO_GAULEY_WV": {
+"name": "Gauley, W. Va.",
+"p": [
+-81.196062,
+38.158842
+]
+},
+"CO_KANAWHA_FALLS_WV": {
+"name": "Kanawha Falls, W. Va.",
+"p": [
+-81.217831,
+38.129626
+]
+},
+"CO_DEEPWATER_WV": {
+"name": "Deepwater, W. Va.",
+"p": [
+-81.261707,
+38.126697
+]
+},
+"CO_WEST_DEEPWATER_WV": {
+"name": "West Deepwater, W. Va.",
+"p": [
+-81.277786,
+38.132363
+]
+},
+"CO_MONTGOMERY_WV": {
+"name": "Montgomery, W. Va.",
+"p": [
+-81.344022,
+38.180665
+]
+},
+"CO_HANDLEY_WV": {
+"name": "Handley, W. Va.",
+"p": [
+-81.374013,
+38.193655
+]
+},
+"CO_PRATT_WV": {
+"name": "Pratt, W. Va.",
+"p": [
+-81.392666,
+38.204827
+]
+},
+"CO_CABIN_CREEK_JCT_WV": {
+"name": "Cabin Creek Jct., W. Va.",
+"p": [
+-81.480025,
+38.1962
+]
+},
+"CO_CHARLESTON_WV": {
+"name": "Charleston, W. Va.",
+"p": [
+-81.638973,
+38.346511
+]
+},
+"CO_SOUTH_CHARLESTON_WV": {
+"name": "South Charleston, W. Va.",
+"p": [
+-81.687501,
+38.365413
+]
+},
+"CO_ST_ALBANS_WV": {
+"name": "St. Albans, W. Va.",
+"p": [
+-81.83472,
+38.388492
+]
+},
+"CO_SCOTT_WV": {
+"name": "Scott, W. Va.",
+"p": [
+-81.908909,
+38.441903
+]
+},
+"CO_HURRICANE_WV": {
+"name": "Hurricane, W. Va.",
+"p": [
+-82.019698,
+38.432742
+]
+},
+"CO_MILTON_WV": {
+"name": "Milton, W. Va.",
+"p": [
+-82.134853,
+38.427135
+]
+},
+"CO_BARBOURSVILLE_WV": {
+"name": "Barboursville, W. Va.",
+"p": [
+-82.288118,
+38.410865
+]
+},
+"CO_HUNTINGTON_WV": {
+"name": "Huntington, W. Va.",
+"p": [
+-82.442505,
+38.415546
+]
+},
+"BO_KENOVA_WV": {
+"name": "Kenova, W. Va.",
+"p": [
+-82.57762,
+38.397773
+]
+},
+"CO_CATLETTSBURG_KY": {
+"name": "Catlettsburg, Ky.",
+"p": [
+-82.600725,
+38.420647
+]
+},
+"CO_ASHLAND_KY": {
+"name": "Ashland, Ky.",
+"p": [
+-82.636755,
+38.479854
+]
+},
+"CO_RUSSELL_KY": {
+"name": "Russell, Ky.",
+"p": [
+-82.685139,
+38.521128
+]
+},
+"CO_SOUTH_PORTSMOUTH_OH": {
+"name": "South Portsmouth, Ohio",
+"p": [
+-83.004137,
+38.726123
+]
+},
+"CO_GARRISON_KY": {
+"name": "Garrison, Ky.",
+"p": [
+-83.173591,
+38.609465
+]
+},
+"CO_VANCEBURG_KY": {
+"name": "Vanceburg, Ky.",
+"p": [
+-83.317091,
+38.600378
+]
+},
+"CO_TRINITY_OH": {
+"name": "Trinity, Ohio",
+"p": [
+-83.5983,
+38.681616
+]
+},
+"CO_MAYSVILLE_KY": {
+"name": "Maysville, Ky.",
+"p": [
+-83.745501,
+38.642552
+]
+},
+"CO_SOUTH_RIPLEY_OH": {
+"name": "South Ripley, Ohio",
+"p": [
+-83.845431,
+38.722607
+]
+},
+"CO_DOVER_OH": {
+"name": "Dover, Ohio",
+"p": [
+-83.862146,
+38.749124
+]
+},
+"CO_AUGUSTA_KY": {
+"name": "Augusta, Ky.",
+"p": [
+-83.984013,
+38.776104
+]
+},
+"CO_NEW_RICHMOND_OH": {
+"name": "New Richmond, Ohio",
+"p": [
+-84.28879,
+38.944922
+]
+},
+"CO_BRENT_KY": {
+"name": "Brent, Ky.",
+"p": [
+-84.435263,
+39.060058
+]
+},
+"CO_DAYTON_KY": {
+"name": "Dayton, Ky.",
+"p": [
+-84.474537,
+39.109622
+]
+},
+"CO_NEWPORT_KY": {
+"name": "Newport, Ky.",
+"p": [
+-84.488495,
+39.083573
+]
+},
+"CO_COVINGTON_KY": {
+"name": "Covington, Ky.",
+"p": [
+-84.513473,
+39.079352
+]
+},
+"NYC_CINCINNATI_UNION_TERMINAL_OHIO": {
+"name": "Cincinnati, Ohio",
+"p": [
+-84.53851,
+39.1096
+]
+},
+"CO_FALLING_SPRING_VA": {
+"name": "Falling Spring, Va.",
+"p": [
+-79.980234,
+37.889184
+]
+},
+"CO_JENKINS_FORD_VA": {
+"name": "Jenkins Ford, Va.",
+"p": [
+-79.942083,
+37.945973
+]
+},
+"CO_HOT_SPRINGS_VA": {
+"name": "Hot Springs, Va.",
+"p": [
+-79.833339,
+38.000065
+]
+},
+"CO_RUSH_KY": {
+"name": "Rush, Ky.",
+"p": [
+-82.77573,
+38.355193
+]
+},
+"CO_DENTON_KY": {
+"name": "Denton, Ky.",
+"p": [
+-82.856821,
+38.271607
+]
+},
+"CO_HITCHINS_KY": {
+"name": "Hitchins, Ky.",
+"p": [
+-82.918367,
+38.278494
+]
+},
+"CO_OLIVE_HILL_KY": {
+"name": "Olive Hill, Ky.",
+"p": [
+-83.173846,
+38.300119
+]
+},
+"CO_SOLDIER_KY": {
+"name": "Soldier, Ky.",
+"p": [
+-83.30361,
+38.260063
+]
+},
+"CO_HALDEMAN_KY": {
+"name": "Haldeman, Ky.",
+"p": [
+-83.317082,
+38.250614
+]
+},
+"CO_MOREHEAD_KY": {
+"name": "Morehead, Ky.",
+"p": [
+-83.431825,
+38.183697
+]
+},
+"CO_FARMER_KY": {
+"name": "Farmer, Ky.",
+"p": [
+-83.552063,
+38.142948
+]
+},
+"CO_SALT_LICK_KY": {
+"name": "Salt Lick, Ky.",
+"p": [
+-83.617343,
+38.117858
+]
+},
+"CO_OLYMPIA_KY": {
+"name": "Olympia, Ky.",
+"p": [
+-83.680108,
+38.099599
+]
+},
+"CO_PRESTON_KY": {
+"name": "Preston, Ky.",
+"p": [
+-83.751344,
+38.085874
+]
+},
+"CO_STEPSTONE_KY": {
+"name": "Stepstone, Ky.",
+"p": [
+-83.820576,
+38.081855
+]
+},
+"CO_MT_STERLING_KY": {
+"name": "Mt. Sterling, Ky.",
+"p": [
+-83.941883,
+38.054124
+]
+},
+"CO_L_E_JCT_KY": {
+"name": "L. & E. Jct., Ky.",
+"p": [
+-84.05797,
+37.998978
+]
+},
+"CO_WINCHESTER_KY": {
+"name": "Winchester, Ky.",
+"p": [
+-84.179083,
+37.996429
+]
+},
+"CO_CHILESBURG_KY": {
+"name": "Chilesburg, Ky.",
+"p": [
+-84.360859,
+38.006899
+]
+},
+"CO_LEXINGTON_KY": {
+"name": "Lexington, Ky.",
+"p": [
+-84.4945,
+38.045
+]
+},
+"CO_MIDWAY_KY": {
+"name": "Midway, Ky.",
+"p": [
+-84.683718,
+38.150854
+]
+},
+"CO_FRANKFORT_KY": {
+"name": "Frankfort, Ky.",
+"p": [
+-84.874817,
+38.198637
+]
+},
+"CO_SHELBYVILLE_KY": {
+"name": "Shelbyville, Ky.",
+"p": [
+-85.225482,
+38.211634
+]
+},
+"CO_ANCHORAGE_KY": {
+"name": "Anchorage, Ky.",
+"p": [
+-85.53323,
+38.262573
+]
+},
+"CO_CRESCENT_HILL_KY": {
+"name": "Crescent Hill, Ky.",
+"p": [
+-85.655743,
+38.253999
+]
+},
+"IC_LOUISVILLE_KY": {
+"name": "Louisville, Ky.",
+"p": [
+-85.7618,
+38.2585
+]
+},
+"NYC_COLUMBUS_UNION_STATION_OHIO": {
+"name": "Columbus, Ohio",
+"p": [
+-83.000606,
+39.971327
+]
+},
+"CO_LINWORTH_OH": {
+"name": "Linworth, Ohio",
+"p": [
+-83.052571,
+40.090925
+]
+},
+"CO_POWELL_OH": {
+"name": "Powell, Ohio",
+"p": [
+-83.077539,
+40.156725
+]
+},
+"CO_HYATTS_OH": {
+"name": "Hyatts, Ohio",
+"p": [
+-83.088048,
+40.214891
+]
+},
+"CO_DELAWARE_OH": {
+"name": "Delaware, Ohio",
+"p": [
+-83.08286,
+40.289911
+]
+},
+"CO_PROSPECT_OH": {
+"name": "Prospect, Ohio",
+"p": [
+-83.179025,
+40.450954
+]
+},
+"NYC_MARION_OHIO": {
+"name": "Marion, Ohio",
+"p": [
+-83.140792,
+40.588831
+]
+},
+"CO_MORRAL_OH": {
+"name": "Morral, Ohio",
+"p": [
+-83.217149,
+40.693153
+]
+},
+"CO_HARPSTER_OH": {
+"name": "Harpster, Ohio",
+"p": [
+-83.254783,
+40.744268
+]
+},
+"CO_UPPER_SANDUSKY_OH": {
+"name": "Upper Sandusky, Ohio",
+"p": [
+-83.291706,
+40.827233
+]
+},
+"CO_CAREY_OH": {
+"name": "Carey, Ohio",
+"p": [
+-83.377145,
+40.955315
+]
+},
+"CO_FOSTORIA_OH": {
+"name": "Fostoria, Ohio",
+"p": [
+-83.409103,
+41.159281
+]
+},
+"CO_RISING_SUN_OH": {
+"name": "Rising Sun, Ohio",
+"p": [
+-83.427734,
+41.264283
+]
+},
+"CO_BRADNER_OH": {
+"name": "Bradner, Ohio",
+"p": [
+-83.438268,
+41.324101
+]
+},
+"CO_PEMBERVILLE_OH": {
+"name": "Pemberville, Ohio",
+"p": [
+-83.453626,
+41.411796
+]
+},
+"CO_WALBRIDGE_OH": {
+"name": "Walbridge, Ohio",
+"p": [
+-83.496057,
+41.586987
+]
+},
+"NYC_TOLEDO_OHIO": {
+"name": "Toledo, Ohio",
+"p": [
+-83.541689,
+41.637203
+]
+},
+"CO_BRIGHTON_OH": {
+"name": "Brighton, Ohio",
+"p": [
+-84.54285,
+39.122155
+]
+},
+"CO_CHEVIOT_OH": {
+"name": "Cheviot, Ohio",
+"p": [
+-84.60849,
+39.129792
+]
+},
+"CO_SHANDON_OH": {
+"name": "Shandon, Ohio",
+"p": [
+-84.71392,
+39.316492
+]
+},
+"CO_OKEANA_OH": {
+"name": "Okeana, Ohio",
+"p": [
+-84.766828,
+39.350089
+]
+},
+"CO_BATH_IN": {
+"name": "Bath, Ind.",
+"p": [
+-84.863091,
+39.511964
+]
+},
+"CO_COTTAGE_GROVE_IN": {
+"name": "Cottage Grove, Ind.",
+"p": [
+-84.861862,
+39.598911
+]
+},
+"CO_RICHMOND_IN": {
+"name": "Richmond, Ind.",
+"p": [
+-84.897175,
+39.833323
+]
+},
+"CO_WILLIAMSBURG_IN": {
+"name": "Williamsburg, Ind.",
+"p": [
+-84.981193,
+39.949999
+]
+},
+"CO_LOSANTVILLE_IN": {
+"name": "Losantville, Ind.",
+"p": [
+-85.179799,
+40.019694
+]
+},
+"CO_MUNCIE_IN": {
+"name": "Muncie, Ind.",
+"p": [
+-85.379864,
+40.198236
+]
+},
+"CO_JONESBORO_GAS_CITY_IN": {
+"name": "Jonesboro (Gas City), Ind.",
+"p": [
+-85.625666,
+40.480812
+]
+},
+"CO_MARION_IN": {
+"name": "Marion, Ind.",
+"p": [
+-85.664905,
+40.546699
+]
+},
+"CO_CONVERSE_IN": {
+"name": "Converse, Ind.",
+"p": [
+-85.87112,
+40.582485
+]
+},
+"CO_PERU_IN": {
+"name": "Peru, Ind.",
+"p": [
+-86.066975,
+40.750792
+]
+},
+"CO_FULTON_IN": {
+"name": "Fulton, Ind.",
+"p": [
+-86.267416,
+40.947465
+]
+},
+"CO_KEWANNA_IN": {
+"name": "Kewanna, Ind.",
+"p": [
+-86.409875,
+41.022345
+]
+},
+"CO_LAKE_BRUCE_IN": {
+"name": "Lake Bruce, Ind.",
+"p": [
+-86.471534,
+41.074921
+]
+},
+"CO_BEARDSTOWN_BASS_LAKE_IN": {
+"name": "Beardstown (Bass Lake), Ind.",
+"p": [
+-86.598931,
+41.13425
+]
+},
+"CO_NORTH_JUDSON_IN": {
+"name": "North Judson, Ind.",
+"p": [
+-86.774201,
+41.219948
+]
+},
+"CO_ENGLISH_LAKE_IN": {
+"name": "English Lake, Ind.",
+"p": [
+-86.823084,
+41.266952
+]
+},
+"CO_LA_CROSSE_IN": {
+"name": "La Crosse, Ind.",
+"p": [
+-86.888919,
+41.319039
+]
+},
+"CO_GRIFFITH_IN": {
+"name": "Griffith, Ind.",
+"p": [
+-87.431694,
+41.524584
+]
+},
+"CO_HAMMOND_IN": {
+"name": "Hammond, Ind.",
+"p": [
+-87.521615,
+41.62586
+]
+},
+"CO_WESTHAM_VA": {
+"name": "Westham, Va.",
+"p": [
+-77.549309,
+37.564985
+]
+},
+"CO_LORRAINE_VA": {
+"name": "Lorraine, Va.",
+"p": [
+-77.619417,
+37.567391
+]
+},
+"CO_VINITA_VA": {
+"name": "Vinita, Va.",
+"p": [
+-77.686382,
+37.582345
+]
+},
+"CO_SABOT_VA": {
+"name": "Sabot, Va.",
+"p": [
+-77.744685,
+37.608418
+]
+},
+"CO_LEE_VA": {
+"name": "Lee, Va.",
+"p": [
+-77.821751,
+37.617252
+]
+},
+"CO_MAIDENS_VA": {
+"name": "Maidens, Va.",
+"p": [
+-77.890217,
+37.670869
+]
+},
+"CO_IRWIN_VA": {
+"name": "Irwin, Va.",
+"p": [
+-77.928304,
+37.691583
+]
+},
+"CO_ROCK_CASTLE_VA": {
+"name": "Rock Castle, Va.",
+"p": [
+-77.987638,
+37.632054
+]
+},
+"CO_STOKES_VA": {
+"name": "Stokes, Va.",
+"p": [
+-78.050108,
+37.655804
+]
+},
+"CO_PEMBERTON_VA": {
+"name": "Pemberton, Va.",
+"p": [
+-78.095853,
+37.675448
+]
+},
+"CO_ELK_HILL_VA": {
+"name": "Elk Hill, Va.",
+"p": [
+-78.089135,
+37.717912
+]
+},
+"CO_COLUMBIA_VA": {
+"name": "Columbia, Va.",
+"p": [
+-78.163586,
+37.752171
+]
+},
+"CO_STEARNES_VA": {
+"name": "Stearnes, Va.",
+"p": [
+-78.238072,
+37.696377
+]
+},
+"CO_BREMO_VA": {
+"name": "Bremo, Va.",
+"p": [
+-78.303398,
+37.714084
+]
+},
+"CO_STRATHMORE_VA": {
+"name": "Strathmore, Va.",
+"p": [
+-78.335987,
+37.723825
+]
+},
+"CO_HARDWARE_VA": {
+"name": "Hardware, Va.",
+"p": [
+-78.405208,
+37.74228
+]
+},
+"CO_SCOTTSVILLE_VA": {
+"name": "Scottsville, Va.",
+"p": [
+-78.494467,
+37.797107
+]
+},
+"CO_WARREN_VA": {
+"name": "Warren, Va.",
+"p": [
+-78.556656,
+37.766146
+]
+},
+"CO_HOWARDSVILLE_VA": {
+"name": "Howardsville, Va.",
+"p": [
+-78.63615,
+37.741906
+]
+},
+"CO_MANTEO_VA": {
+"name": "Manteo, Va.",
+"p": [
+-78.650247,
+37.683502
+]
+},
+"CO_WARMINSTER_VA": {
+"name": "Warminster, Va.",
+"p": [
+-78.694569,
+37.68584
+]
+},
+"CO_WINGINA_VA": {
+"name": "Wingina, Va.",
+"p": [
+-78.717336,
+37.648131
+]
+},
+"CO_NORWOOD_VA": {
+"name": "Norwood, Va.",
+"p": [
+-78.799948,
+37.646502
+]
+},
+"CO_GLADSTONE_VA": {
+"name": "Gladstone, Va.",
+"p": [
+-78.833757,
+37.539034
+]
+},
+"CO_RIVERVILLE_VA": {
+"name": "Riverville, Va.",
+"p": [
+-78.894288,
+37.534805
+]
+},
+"CO_WALKERFORD_VA": {
+"name": "Walkerford, Va.",
+"p": [
+-78.935313,
+37.502528
+]
+},
+"CO_STAPLETON_VA": {
+"name": "Stapleton, Va.",
+"p": [
+-78.967792,
+37.475823
+]
+},
+"CO_JOSHUA_FALLS_VA": {
+"name": "Joshua Falls, Va.",
+"p": [
+-79.045645,
+37.429717
+]
+},
+"CO_TYREE_VA": {
+"name": "Tyree, Va.",
+"p": [
+-79.111436,
+37.399016
+]
+},
+"CO_LYNCHBURG_VA": {
+"name": "Lynchburg, Va.",
+"p": [
+-79.137122,
+37.413308
+]
+},
+"CO_REUSENS_VA": {
+"name": "Reusens, Va.",
+"p": [
+-79.185135,
+37.456927
+]
+},
+"CO_WAUGH_VA": {
+"name": "Waugh, Va.",
+"p": [
+-79.346556,
+37.518064
+]
+},
+"CO_BIG_ISLAND_VA": {
+"name": "Big Island, Va.",
+"p": [
+-79.364332,
+37.543992
+]
+},
+"CO_MAJOR_VA": {
+"name": "Major, Va.",
+"p": [
+-79.371573,
+37.570214
+]
+},
+"CO_BALCONY_FALLS_VA": {
+"name": "Balcony Falls, Va.",
+"p": [
+-79.455618,
+37.626676
+]
+},
+"CO_NATURAL_BRIDGE_VA": {
+"name": "Natural Bridge, Va.",
+"p": [
+-79.502019,
+37.618524
+]
+},
+"CO_GILMORE_MILLS_VA": {
+"name": "Gilmore Mills, Va.",
+"p": [
+-79.557706,
+37.60424
+]
+},
+"CO_INDIAN_ROCK_VA": {
+"name": "Indian Rock, Va.",
+"p": [
+-79.630794,
+37.563551
+]
+},
+"CO_DILLON_VA": {
+"name": "Dillon, Va.",
+"p": [
+-79.638164,
+37.540068
+]
+},
+"CO_BUCHANAN_VA": {
+"name": "Buchanan, Va.",
+"p": [
+-79.679678,
+37.530934
+]
+},
+"CO_SPRINGWOOD_VA": {
+"name": "Springwood, Va.",
+"p": [
+-79.724337,
+37.541089
+]
+},
+"CO_EAGLE_ROCK_VA": {
+"name": "Eagle Rock, Va.",
+"p": [
+-79.808173,
+37.645426
+]
+},
+"CO_GALA_VA": {
+"name": "Gala, Va.",
+"p": [
+-79.817089,
+37.697233
+]
+},
+"CO_GLEN_WILTON_VA": {
+"name": "Glen Wilton, Va.",
+"p": [
+-79.808972,
+37.770123
+]
+},
+"CO_IRON_GATE_VA": {
+"name": "Iron Gate, Va.",
+"p": [
+-79.809363,
+37.813015
+]
+},
+"CO_GLASGOW_VA": {
+"name": "Glasgow, Va.",
+"p": [
+-79.445668,
+37.635754
+]
+},
+"CO_BUENA_VISTA_VA": {
+"name": "Buena Vista, Va.",
+"p": [
+-79.356667,
+37.73494
+]
+},
+"CO_EAST_LEXINGTON_VA": {
+"name": "East Lexington, Va.",
+"p": [
+-79.418193,
+37.784042
+]
+},
+"CO_LEXINGTON_VA": {
+"name": "Lexington, Va.",
+"p": [
+-79.426893,
+37.792871
+]
+},
+"CO_WHITCOMB_WV": {
+"name": "Whitcomb, W. Va.",
+"p": [
+-80.426036,
+37.778067
+]
+},
+"CO_NORTH_CALDWELL_WV": {
+"name": "North Caldwell, W. Va.",
+"p": [
+-80.39554,
+37.788107
+]
+},
+"CO_CAMP_ALLEGHANY_WV": {
+"name": "Camp Alleghany, W. Va.",
+"p": [
+-80.368365,
+37.817732
+]
+},
+"CO_KEISTER_WV": {
+"name": "Keister, W. Va.",
+"p": [
+-80.341996,
+37.863593
+]
+},
+"CO_ANTHONY_WV": {
+"name": "Anthony, W. Va.",
+"p": [
+-80.327464,
+37.896039
+]
+},
+"CO_SPRING_CREEK_WV": {
+"name": "Spring Creek, W. Va.",
+"p": [
+-80.347512,
+37.9609
+]
+},
+"CO_RENICK_WV": {
+"name": "Renick, W. Va.",
+"p": [
+-80.350448,
+37.990686
+]
+},
+"CO_DROOP_MOUNTAIN_WV": {
+"name": "Droop Mountain, W. Va.",
+"p": [
+-80.25515,
+38.024841
+]
+},
+"CO_BEARD_WV": {
+"name": "Beard, W. Va.",
+"p": [
+-80.219402,
+38.082424
+]
+},
+"CO_SEEBERT_WV": {
+"name": "Seebert, W. Va.",
+"p": [
+-80.176751,
+38.134516
+]
+},
+"CO_MARLINTON_WV": {
+"name": "Marlinton, W. Va.",
+"p": [
+-80.09318,
+38.222412
+]
+},
+"CO_CLOVER_LICK_WV": {
+"name": "Clover Lick, W. Va.",
+"p": [
+-79.970402,
+38.331427
+]
+},
+"CO_SITLINGTON_WV": {
+"name": "Sitlington, W. Va.",
+"p": [
+-79.931373,
+38.363056
+]
+},
+"CO_CASS_WV": {
+"name": "Cass, W. Va.",
+"p": [
+-79.906334,
+38.404709
+]
+},
+"CO_HOSTERMAN_WV": {
+"name": "Hosterman, W. Va.",
+"p": [
+-79.856852,
+38.476377
+]
+},
+"CO_DURBIN_WV": {
+"name": "Durbin, W. Va.",
+"p": [
+-79.822533,
+38.5453
+]
+},
+"CO_MEADOW_BRIDGE_WV": {
+"name": "Meadow Bridge, W. Va.",
+"p": [
+-80.846624,
+37.869234
+]
+},
+"CO_RAINELLE_WV": {
+"name": "Rainelle, W. Va.",
+"p": [
+-80.764557,
+37.977147
+]
+},
+"CO_G_E_JCT_WV": {
+"name": "G. & E. Jct., W. Va.",
+"p": [
+-80.764623,
+37.97725
+]
+},
+"CO_CRICHTON_WV": {
+"name": "Crichton, W. Va.",
+"p": [
+-80.719988,
+38.053076
+]
+},
+"CO_QUINWOOD_WV": {
+"name": "Quinwood, W. Va.",
+"p": [
+-80.703155,
+38.055893
+]
+},
+"CO_MARFRANCE_WV": {
+"name": "Marfrance, W. Va.",
+"p": [
+-80.708801,
+38.064392
+]
+},
+"CO_RUPERT_WV": {
+"name": "Rupert, W. Va.",
+"p": [
+-80.674429,
+37.973072
+]
+},
+"CO_CLEARCO_WV": {
+"name": "Clearco, W. Va.",
+"p": [
+-80.558418,
+38.093877
+]
+},
+"CO_NALLEN_WV": {
+"name": "Nallen, W. Va.",
+"p": [
+-80.879851,
+38.112505
+]
+},
+"CO_EXPORT_WV": {
+"name": "Export, W. Va.",
+"p": [
+-81.029814,
+37.848869
+]
+},
+"CO_LAUREL_WV": {
+"name": "Laurel, W. Va.",
+"p": [
+-80.984788,
+37.861654
+]
+},
+"CO_BROWNWOOD_WV": {
+"name": "Brownwood, W. Va.",
+"p": [
+-80.974876,
+37.873404
+]
+},
+"CO_HEMLOCK_HOLLOW_WV": {
+"name": "Hemlock Hollow, W. Va.",
+"p": [
+-80.972907,
+37.877845
+]
+},
+"CO_MCCREARY_WV": {
+"name": "McCreary, W. Va.",
+"p": [
+-81.092172,
+37.847977
+]
+},
+"CO_STANAFORD_WV": {
+"name": "Stanaford, W. Va.",
+"p": [
+-81.138001,
+37.81907
+]
+},
+"CO_RALEIGH_WV": {
+"name": "Raleigh, W. Va.",
+"p": [
+-81.168809,
+37.756464
+]
+},
+"CO_BECKLEY_JCT_WV": {
+"name": "Beckley Jct., W. Va.",
+"p": [
+-81.202755,
+37.765319
+]
+},
+"CO_BECKLEY_WV": {
+"name": "Beckley, W. Va.",
+"p": [
+-81.190559,
+37.77966
+]
+},
+"CO_MABSCOTT_WV": {
+"name": "Mabscott, W. Va.",
+"p": [
+-81.210133,
+37.770405
+]
+},
+"CO_ADMIRALTY_WV": {
+"name": "Admiralty, W. Va.",
+"p": [
+-81.279384,
+37.767342
+]
+},
+"CO_SURVEYOR_WV": {
+"name": "Surveyor, W. Va.",
+"p": [
+-81.311457,
+37.752066
+]
+},
+"CO_LESTER_WV": {
+"name": "Lester, W. Va.",
+"p": [
+-81.310604,
+37.729739
+]
+},
+"CO_JOHNSON_VA": {
+"name": "Johnson, Va.",
+"p": [
+-78.392615,
+37.628398
+]
+},
+"CO_DILLWYN_VA": {
+"name": "Dillwyn, Va.",
+"p": [
+-78.462193,
+37.543514
+]
+},
+"CO_WHITLOCK_VA": {
+"name": "Whitlock, Va.",
+"p": [
+-78.248165,
+38.062795
+]
+},
+"CO_THELMA_VA": {
+"name": "Thelma, Va.",
+"p": [
+-78.244754,
+38.050406
+]
+},
+"CO_ZION_VA": {
+"name": "Zion, Va.",
+"p": [
+-78.232988,
+37.994406
+]
+},
+"CO_TROY_VA": {
+"name": "Troy, Va.",
+"p": [
+-78.244812,
+37.954011
+]
+},
+"CO_WILDWOOD_VA": {
+"name": "Wildwood, Va.",
+"p": [
+-78.2575,
+37.899782
+]
+},
+"CO_PALMYRA_VA": {
+"name": "Palmyra, Va.",
+"p": [
+-78.265503,
+37.85965
+]
+},
+"CO_CARYSBROOK_VA": {
+"name": "Carysbrook, Va.",
+"p": [
+-78.249196,
+37.824535
+]
+},
+"CO_FORK_UNION_VA": {
+"name": "Fork Union, Va.",
+"p": [
+-78.293367,
+37.779019
+]
+},
+"CO_ORISKANY_VA": {
+"name": "Oriskany, Va.",
+"p": [
+-79.986413,
+37.617691
+]
+},
+"CO_BARBOURS_CREEK_VA": {
+"name": "Barbour's Creek, Va.",
+"p": [
+-80.046566,
+37.562075
+]
+},
+"CO_NEW_CASTLE_VA": {
+"name": "New Castle, Va.",
+"p": [
+-80.103963,
+37.506398
+]
+},
+"CO_ESMONT_VA": {
+"name": "Esmont, Va.",
+"p": [
+-78.611918,
+37.843187
+]
+},
+"CO_SOUTH_SIDE_JCT_WV": {
+"name": "South Side Jct., W. Va.",
+"p": [
+-81.078839,
+37.950154
+]
+},
+"CO_MEADOW_FORK_WV": {
+"name": "Meadow Fork, W. Va.",
+"p": [
+-81.096658,
+37.939016
+]
+},
+"CO_HARVEY_WV": {
+"name": "Harvey, W. Va.",
+"p": [
+-81.133209,
+37.933603
+]
+},
+"CO_RED_STAR_WV": {
+"name": "Red Star, W. Va.",
+"p": [
+-81.14044,
+37.935306
+]
+},
+"CO_GLEN_JEAN_WV": {
+"name": "Glen Jean, W. Va.",
+"p": [
+-81.147545,
+37.932998
+]
+},
+"CO_WHITE_OAK_JCT_WV": {
+"name": "White Oak Jct., W. Va.",
+"p": [
+-81.153663,
+37.925892
+]
+},
+"CO_DERRYHALE_WV": {
+"name": "Derryhale, W. Va.",
+"p": [
+-81.163045,
+37.918522
+]
+},
+"CO_TURKEY_KNOB_WV": {
+"name": "Turkey Knob, W. Va.",
+"p": [
+-81.159247,
+37.908908
+]
+},
+"CO_PRICE_HILL_JCT_WV": {
+"name": "Price Hill Jct., W. Va.",
+"p": [
+-81.152459,
+37.901073
+]
+},
+"CO_MT_HOPE_WV": {
+"name": "Mt. Hope, W. Va.",
+"p": [
+-81.16156,
+37.893933
+]
+},
+"CO_MINDEN_WV": {
+"name": "Minden, W. Va.",
+"p": [
+-81.12956,
+37.975361
+]
+},
+"CO_GAULEY_BRANCH_LINE_WV": {
+"name": "Gauley (branch line), W. Va.",
+"p": [
+-81.1937,
+38.162164
+]
+},
+"CO_K_M_JCT_WV": {
+"name": "K. & M. Jct., W. Va.",
+"p": [
+-81.196088,
+38.182668
+]
+},
+"CO_BRYCE_WV": {
+"name": "Bryce, W. Va.",
+"p": [
+-81.139429,
+38.210926
+]
+},
+"CO_BRYCE_WV_2": {
+"name": "Bryce, W. Va.",
+"p": [
+-81.197054,
+38.272388
+]
+},
+"CO_BELVA_WV": {
+"name": "Belva, W. Va.",
+"p": [
+-81.192174,
+38.229494
+]
+},
+"CO_OPEN_FORK_JCT_WV": {
+"name": "Open Fork Jct., W. Va.",
+"p": [
+-81.185653,
+38.23613
+]
+},
+"CO_BENTREE_WV": {
+"name": "Bentree, W. Va.",
+"p": [
+-81.190999,
+38.283355
+]
+},
+"CO_GREENDALE_WV": {
+"name": "Greendale, W. Va.",
+"p": [
+-81.151983,
+38.29607
+]
+},
+"CO_GALLAGHER_WV": {
+"name": "Gallagher, W. Va.",
+"p": [
+-81.402656,
+38.167654
+]
+},
+"CO_WHITAKER_WV": {
+"name": "Whitaker, W. Va.",
+"p": [
+-81.381706,
+38.06902
+]
+},
+"CO_BURNWELL_WV": {
+"name": "Burnwell, W. Va.",
+"p": [
+-81.368423,
+38.046313
+]
+},
+"CO_MAHAN_WV": {
+"name": "Mahan, W. Va.",
+"p": [
+-81.35631,
+38.021309
+]
+},
+"CO_MILBURN_WV": {
+"name": "Milburn, W. Va.",
+"p": [
+-81.345572,
+37.998226
+]
+},
+"CO_WESTERLY_WV": {
+"name": "Westerly, W. Va.",
+"p": [
+-81.323541,
+37.993212
+]
+},
+"CO_KINGSTON_WV": {
+"name": "Kingston, W. Va.",
+"p": [
+-81.308649,
+37.967554
+]
+},
+"CO_CANE_FORK_WV": {
+"name": "Cane Fork, W. Va.",
+"p": [
+-81.447849,
+38.088437
+]
+},
+"CO_LEEWOOD_WV": {
+"name": "Leewood, W. Va.",
+"p": [
+-81.451158,
+38.069438
+]
+},
+"CO_DECOTA_WV": {
+"name": "Decota, W. Va.",
+"p": [
+-81.420136,
+38.018469
+]
+},
+"CO_W_VA_NO_2_WV": {
+"name": "W. Va. No. 2, W. Va.",
+"p": [
+-81.4262,
+37.990164
+]
+},
+"CO_REPUBLIC_WV": {
+"name": "Republic, W. Va.",
+"p": [
+-81.381353,
+37.993263
+]
+},
+"CO_CHEROKEE_WV": {
+"name": "Cherokee, W. Va.",
+"p": [
+-81.451667,
+38.063041
+]
+},
+"CO_RED_WARRIOR_JCT_WV": {
+"name": "Red Warrior Jct., W. Va.",
+"p": [
+-81.457641,
+38.053491
+]
+},
+"CO_KAYFORD_WV": {
+"name": "Kayford, W. Va.",
+"p": [
+-81.448231,
+38.010894
+]
+},
+"CO_WHITESVILLE_WV": {
+"name": "Whitesville, W. Va.",
+"p": [
+-81.532507,
+37.979777
+]
+},
+"CO_JARROLDS_VALLEY_WV": {
+"name": "Jarrolds Valley, W. Va.",
+"p": [
+-81.535712,
+37.98392
+]
+},
+"CO_EDWIGHT_WV": {
+"name": "Edwight, W. Va.",
+"p": [
+-81.534338,
+37.886284
+]
+},
+"CO_HAZY_CREEK_WV": {
+"name": "Hazy Creek, W. Va.",
+"p": [
+-81.550944,
+37.868381
+]
+},
+"CO_COLCORD_WV": {
+"name": "Colcord, W. Va.",
+"p": [
+-81.437358,
+37.943171
+]
+},
+"CO_AMEAGLE_WV": {
+"name": "Ameagle, W. Va.",
+"p": [
+-81.425327,
+37.950396
+]
+},
+"CO_UPPER_FALLS_WV": {
+"name": "Upper Falls, W. Va.",
+"p": [
+-81.838008,
+38.340501
+]
+},
+"CO_ALUM_CREEK_WV": {
+"name": "Alum Creek, W. Va.",
+"p": [
+-81.804806,
+38.28692
+]
+},
+"CO_SPROUL_WV": {
+"name": "Sproul, W. Va.",
+"p": [
+-81.795794,
+38.250965
+]
+},
+"CO_MACCORKLE_WV": {
+"name": "MacCorkle, W. Va.",
+"p": [
+-81.83534,
+38.209875
+]
+},
+"CO_IRENE_WV": {
+"name": "Irene, W. Va.",
+"p": [
+-81.850695,
+38.18792
+]
+},
+"CO_ALTMAN_WV": {
+"name": "Altman, W. Va.",
+"p": [
+-81.857903,
+38.164287
+]
+},
+"CO_HORSE_CREEK_JCT_WV": {
+"name": "Horse Creek Jct., W. Va.",
+"p": [
+-81.853374,
+38.154628
+]
+},
+"CO_ROCK_CREEK_WV": {
+"name": "Rock Creek, W. Va.",
+"p": [
+-81.851752,
+38.105215
+]
+},
+"CO_DANVILLE_WV": {
+"name": "Danville, W. Va.",
+"p": [
+-81.834769,
+38.0806
+]
+},
+"CO_MADISON_WV": {
+"name": "Madison, W. Va.",
+"p": [
+-81.823611,
+38.061639
+]
+},
+"CO_CLOTHIER_WV": {
+"name": "Clothier, W. Va.",
+"p": [
+-81.81717,
+37.949812
+]
+},
+"CO_SHARPLES_WV": {
+"name": "Sharples, W. Va.",
+"p": [
+-81.830355,
+37.920799
+]
+},
+"CO_MONCLO_WV": {
+"name": "Monclo, W. Va.",
+"p": [
+-81.804233,
+37.910149
+]
+},
+"CO_BROUNLAND_WV": {
+"name": "Brounland, W. Va.",
+"p": [
+-81.775027,
+38.242888
+]
+},
+"CO_BRUSHTON_WV": {
+"name": "Brushton, W. Va.",
+"p": [
+-81.712158,
+38.168074
+]
+},
+"CO_RIDGEVIEW_WV": {
+"name": "Ridgeview, W. Va.",
+"p": [
+-81.759521,
+38.133931
+]
+},
+"CO_PEYTONA_WV": {
+"name": "Peytona, W. Va.",
+"p": [
+-81.67871,
+38.135514
+]
+},
+"CO_SETH_WV": {
+"name": "Seth, W. Va.",
+"p": [
+-81.6247,
+38.106617
+]
+},
+"CO_BLUE_PENNANT_WV": {
+"name": "Blue Pennant, W. Va.",
+"p": [
+-81.54448,
+37.975495
+]
+},
+"CO_PRENTER_WV": {
+"name": "Prenter, W. Va.",
+"p": [
+-81.635158,
+38.00148
+]
+},
+"CO_CAMEO_WV": {
+"name": "Cameo, W. Va.",
+"p": [
+-81.935528,
+38.110348
+]
+},
+"CO_LANTA_WV": {
+"name": "Lanta, W. Va.",
+"p": [
+-81.735284,
+37.98896
+]
+},
+"CO_WEST_JCT_WV": {
+"name": "West Jct., W. Va.",
+"p": [
+-81.700218,
+37.976087
+]
+},
+"CO_GORDON_WV": {
+"name": "Gordon, W. Va.",
+"p": [
+-81.693079,
+37.988557
+]
+},
+"CO_FENNIMORE_WV": {
+"name": "Fennimore, W. Va.",
+"p": [
+-81.709184,
+37.970872
+]
+},
+"CO_KOHLSAAT_WV": {
+"name": "Kohlsaat, W. Va.",
+"p": [
+-81.710941,
+37.944417
+]
+},
+"CO_JACKSON_WV": {
+"name": "Jackson, W. Va.",
+"p": [
+-81.70187,
+37.937921
+]
+},
+"CO_BIM_WV": {
+"name": "Bim, W. Va.",
+"p": [
+-81.688473,
+37.922934
+]
+},
+"CO_BARRETT_WV": {
+"name": "Barrett, W. Va.",
+"p": [
+-81.672778,
+37.894965
+]
+},
+"CO_INEZ_WV": {
+"name": "Inez, W. Va.",
+"p": [
+-82.239374,
+38.353515
+]
+},
+"CO_WEST_HAMLIN_WV": {
+"name": "West Hamlin, W. Va.",
+"p": [
+-82.196247,
+38.285945
+]
+},
+"CO_BRANCHLAND_WV": {
+"name": "Branchland, W. Va.",
+"p": [
+-82.202018,
+38.224355
+]
+},
+"CO_MIDKIFF_WV": {
+"name": "Midkiff, W. Va.",
+"p": [
+-82.176753,
+38.177069
+]
+},
+"CO_RANGER_WV": {
+"name": "Ranger, W. Va.",
+"p": [
+-82.185226,
+38.120357
+]
+},
+"CO_BIG_CREEK_WV": {
+"name": "Big Creek, W. Va.",
+"p": [
+-82.040057,
+38.002176
+]
+},
+"CO_CHAPMANVILLE_WV": {
+"name": "Chapmanville, W. Va.",
+"p": [
+-82.018592,
+37.973584
+]
+},
+"CO_PEACH_CREEK_WV": {
+"name": "Peach Creek, W. Va.",
+"p": [
+-81.985516,
+37.862163
+]
+},
+"CO_LOGAN_WV": {
+"name": "Logan, W. Va.",
+"p": [
+-81.993283,
+37.848778
+]
+},
+"CO_STOLLINGS_WV": {
+"name": "Stollings, W. Va.",
+"p": [
+-81.964775,
+37.8396
+]
+},
+"CO_RUM_JCT_WV": {
+"name": "Rum Jct., W. Va.",
+"p": [
+-81.935284,
+37.81614
+]
+},
+"CO_MAN_WV": {
+"name": "Man, W. Va.",
+"p": [
+-81.877504,
+37.741452
+]
+},
+"CO_CRANECO_WV": {
+"name": "Craneco, W. Va.",
+"p": [
+-81.75758,
+37.806135
+]
+},
+"CO_LORADO_WV": {
+"name": "Lorado, W. Va.",
+"p": [
+-81.744431,
+37.800746
+]
+},
+"CO_HUFFVILLE_WV": {
+"name": "Huffville, W. Va.",
+"p": [
+-81.860742,
+37.729964
+]
+},
+"CO_LANDVILLE_WV": {
+"name": "Landville, W. Va.",
+"p": [
+-81.866648,
+37.704376
+]
+},
+"CO_WEST_GILBERT_WV": {
+"name": "West Gilbert, W. Va.",
+"p": [
+-81.86652,
+37.620317
+]
+},
+"CO_ALLEN_KY": {
+"name": "Allen, Ky.",
+"p": [
+-82.731661,
+37.613554
+]
+},
+"CO_MARTIN_KY": {
+"name": "Martin, Ky.",
+"p": [
+-82.756127,
+37.571436
+]
+},
+"CO_GARRETT_KY": {
+"name": "Garrett, Ky.",
+"p": [
+-82.834029,
+37.478036
+]
+},
+"CO_WAYLAND_KY": {
+"name": "Wayland, Ky.",
+"p": [
+-82.807886,
+37.443445
+]
+},
+"CO_SHELBY_KY": {
+"name": "Shelby, Ky.",
+"p": [
+-82.495864,
+37.42667
+]
+},
+"CO_YEAGER_KY": {
+"name": "Yeager, Ky.",
+"p": [
+-82.524621,
+37.391512
+]
+},
+"CO_PENNY_KY": {
+"name": "Penny, Ky.",
+"p": [
+-82.560254,
+37.359611
+]
+},
+"CO_VIRGIE_KY": {
+"name": "Virgie, Ky.",
+"p": [
+-82.584308,
+37.337539
+]
+},
+"CO_ELSWICK_KY": {
+"name": "Elswick, Ky.",
+"p": [
+-82.593674,
+37.315217
+]
+},
+"CO_SHELBY_GAP_KY": {
+"name": "Shelby Gap, Ky.",
+"p": [
+-82.559427,
+37.216133
+]
+},
+"CO_BURDINE_KY": {
+"name": "Burdine, Ky.",
+"p": [
+-82.593528,
+37.195047
+]
+},
+"CO_JENKINS_KY": {
+"name": "Jenkins, Ky.",
+"p": [
+-82.631693,
+37.173795
+]
+},
+"CO_LOUISA_KY": {
+"name": "Louisa, Ky.",
+"p": [
+-82.603956,
+38.114343
+]
+},
+"CO_CHAPMAN_KY": {
+"name": "Chapman, Ky.",
+"p": [
+-82.623695,
+38.023313
+]
+},
+"CO_RICHARDSON_KY": {
+"name": "Richardson, Ky.",
+"p": [
+-82.645234,
+37.936693
+]
+},
+"CO_WHITEHOUSE_KY": {
+"name": "Whitehouse, Ky.",
+"p": [
+-82.715972,
+37.869201
+]
+},
+"CO_PAINTSVILLE_KY": {
+"name": "Paintsville, Ky.",
+"p": [
+-82.786831,
+37.788631
+]
+},
+"CO_VAN_LEAR_JCT_KY": {
+"name": "Van Lear Jct., Ky.",
+"p": [
+-82.792423,
+37.76957
+]
+},
+"CO_PRESTONSBURG_KY": {
+"name": "Prestonsburg, Ky.",
+"p": [
+-82.77161,
+37.663239
+]
+},
+"CO_HAROLD_KY": {
+"name": "Harold, Ky.",
+"p": [
+-82.636983,
+37.545146
+]
+},
+"CO_PIKEVILLE_KY": {
+"name": "Pikeville, Ky.",
+"p": [
+-82.545449,
+37.480127
+]
+},
+"CO_SUTTON_KY": {
+"name": "Sutton, Ky.",
+"p": [
+-82.462176,
+37.417747
+]
+},
+"CO_MARROWBONE_KY": {
+"name": "Marrowbone, Ky.",
+"p": [
+-82.413439,
+37.366236
+]
+},
+"CO_ELKHORN_CITY_KY": {
+"name": "Elkhorn City, Ky.",
+"p": [
+-82.351303,
+37.306028
+]
+},
+"CO_HELLIER_KY": {
+"name": "Hellier, Ky.",
+"p": [
+-82.471788,
+37.288319
+]
+},
+"CO_ROYALTON_KY": {
+"name": "Royalton, Ky.",
+"p": [
+-83.003463,
+37.675471
+]
+},
+"CO_CARVER_KY": {
+"name": "Carver, Ky.",
+"p": [
+-83.051177,
+37.639479
+]
+},
+"CO_HITE_KY": {
+"name": "Hite, Ky.",
+"p": [
+-82.749924,
+37.558068
+]
+},
+"CO_SALISBURY_KY": {
+"name": "Salisbury, Ky.",
+"p": [
+-82.745497,
+37.531171
+]
+},
+"CO_GIBSON_KY": {
+"name": "Gibson, Ky.",
+"p": [
+-82.753288,
+37.468054
+]
+},
+"CO_MCDOWELL_KY": {
+"name": "McDowell, Ky.",
+"p": [
+-82.738598,
+37.449385
+]
+},
+"CO_ORKNEY_KY": {
+"name": "Orkney, Ky.",
+"p": [
+-82.73467,
+37.427994
+]
+},
+"CO_GEARHART_KY": {
+"name": "Gearhart, Ky.",
+"p": [
+-82.744762,
+37.404205
+]
+},
+"CO_CLEAR_CREEK_JCT_KY": {
+"name": "Clear Creek Jct., Ky.",
+"p": [
+-82.730981,
+37.389956
+]
+},
+"CO_LIGON_KY": {
+"name": "Ligon, Ky.",
+"p": [
+-82.676479,
+37.373421
+]
+},
+"CO_BUCKINGHAM_KY": {
+"name": "Buckingham, Ky.",
+"p": [
+-82.739082,
+37.368048
+]
+},
+"CO_BURTON_KY": {
+"name": "Burton, Ky.",
+"p": [
+-82.717742,
+37.35513
+]
+},
+"CO_WHEELWRIGHT_JCT_KY": {
+"name": "Wheelwright Jct., Ky.",
+"p": [
+-82.71675,
+37.349727
+]
+},
+"CO_WHEELWRIGHT_KY": {
+"name": "Wheelwright, Ky.",
+"p": [
+-82.721,
+37.3325
+]
+},
+"CO_WEEKSBURY_KY": {
+"name": "Weeksbury, Ky.",
+"p": [
+-82.705702,
+37.305076
+]
+},
+"CO_SOUTH_COLUMBUS_OH": {
+"name": "South Columbus, Ohio",
+"p": [
+-82.996056,
+39.921925
+]
+},
+"CO_GROVEPORT_OH": {
+"name": "Groveport, Ohio",
+"p": [
+-82.881146,
+39.855185
+]
+},
+"CO_CANAL_WINCHESTER_OH": {
+"name": "Canal Winchester, Ohio",
+"p": [
+-82.803525,
+39.845316
+]
+},
+"CO_CARROLL_OH": {
+"name": "Carroll, Ohio",
+"p": [
+-82.706406,
+39.7965
+]
+},
+"CO_LANCASTER_OH": {
+"name": "Lancaster, Ohio",
+"p": [
+-82.599495,
+39.70931
+]
+},
+"CO_SUGAR_GROVE_OH": {
+"name": "Sugar Grove, Ohio",
+"p": [
+-82.549751,
+39.621958
+]
+},
+"CO_LOGAN_OH": {
+"name": "Logan, Ohio",
+"p": [
+-82.406476,
+39.535666
+]
+},
+"CO_HAYDENVILLE_OH": {
+"name": "Haydenville, Ohio",
+"p": [
+-82.319916,
+39.472405
+]
+},
+"CO_NELSONVILLE_OH": {
+"name": "Nelsonville, Ohio",
+"p": [
+-82.232773,
+39.45823
+]
+},
+"CO_ATHENS_OH": {
+"name": "Athens, Ohio",
+"p": [
+-82.113059,
+39.333408
+]
+},
+"CO_STARR_OH": {
+"name": "Starr, Ohio",
+"p": [
+-82.368566,
+39.398436
+]
+},
+"CO_NEW_PLYMOUTH_OH": {
+"name": "New Plymouth, Ohio",
+"p": [
+-82.401517,
+39.383113
+]
+},
+"CO_MCARTHUR_OH": {
+"name": "McArthur, Ohio",
+"p": [
+-82.475027,
+39.246096
+]
+},
+"CO_DUNDAS_OH": {
+"name": "Dundas, Ohio",
+"p": [
+-82.47757,
+39.206703
+]
+},
+"CO_RADCLIFF_OH": {
+"name": "Radcliff, Ohio",
+"p": [
+-82.380987,
+39.138168
+]
+},
+"CO_VINTON_OH": {
+"name": "Vinton, Ohio",
+"p": [
+-82.338679,
+38.973927
+]
+},
+"CO_BIDWELL_OH": {
+"name": "Bidwell, Ohio",
+"p": [
+-82.299076,
+38.917583
+]
+},
+"CO_KERRS_OH": {
+"name": "Kerrs, Ohio",
+"p": [
+-82.262002,
+38.870863
+]
+},
+"CO_GALLIPOLIS_OH": {
+"name": "Gallipolis, Ohio",
+"p": [
+-82.198747,
+38.811565
+]
+},
+"CO_KANAUGA_OH": {
+"name": "Kanauga, Ohio",
+"p": [
+-82.147429,
+38.859483
+]
+},
+"CO_CHESHIRE_OH": {
+"name": "Cheshire, Ohio",
+"p": [
+-82.116419,
+38.941473
+]
+},
+"CO_MIDDLEPORT_OH": {
+"name": "Middleport, Ohio",
+"p": [
+-82.049477,
+38.999927
+]
+},
+"CO_POMEROY_OH": {
+"name": "Pomeroy, Ohio",
+"p": [
+-82.033516,
+39.026697
+]
+},
+"CP_CHICAGO_GRAND_CENTRAL_ILL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.63371,
+41.874256
+]
+},
+"BO_CHICAGO_63RD_STREET_IL": {
+"name": "Chicago (63d Street), Ill.",
+"p": [
+-87.679143,
+41.778443
+]
+},
+"BO_SOUTH_CHICAGO_IL": {
+"name": "South Chicago, Ill.",
+"p": [
+-87.546116,
+41.722108
+]
+},
+"CO_MICHIGAN_CITY_IN": {
+"name": "Michigan City, Ind.",
+"p": [
+-86.895498,
+41.697276
+]
+},
+"CO_NEW_BUFFALO_MI": {
+"name": "New Buffalo, Mich.",
+"p": [
+-86.739084,
+41.788316
+]
+},
+"CO_LAKESIDE_MI": {
+"name": "Lakeside, Mich.",
+"p": [
+-86.664362,
+41.850262
+]
+},
+"CO_SAWYER_MI": {
+"name": "Sawyer, Mich.",
+"p": [
+-86.590413,
+41.891868
+]
+},
+"CO_BRIDGMAN_MI": {
+"name": "Bridgman, Mich.",
+"p": [
+-86.554943,
+41.942346
+]
+},
+"CO_STEVENSVILLE_MI": {
+"name": "Stevensville, Mich.",
+"p": [
+-86.521294,
+42.012784
+]
+},
+"CO_ST_JOSEPH_MI": {
+"name": "St. Joseph, Mich.",
+"p": [
+-86.483424,
+42.110847
+]
+},
+"CO_BENTON_HARBOR_MI": {
+"name": "Benton Harbor, Mich.",
+"p": [
+-86.449683,
+42.122869
+]
+},
+"CO_RIVERSIDE_MI": {
+"name": "Riverside, Mich.",
+"p": [
+-86.369197,
+42.184119
+]
+},
+"CO_COLOMA_MI": {
+"name": "Coloma, Mich.",
+"p": [
+-86.307992,
+42.18899
+]
+},
+"CO_WATERVLIET_MI": {
+"name": "Watervliet, Mich.",
+"p": [
+-86.254629,
+42.189005
+]
+},
+"CO_HARTFORD_MI": {
+"name": "Hartford, Mich.",
+"p": [
+-86.171776,
+42.207105
+]
+},
+"CO_MCDONALD_MI": {
+"name": "McDonald, Mich.",
+"p": [
+-86.151252,
+42.270367
+]
+},
+"CO_BANGOR_MI": {
+"name": "Bangor, Mich.",
+"p": [
+-86.112478,
+42.312849
+]
+},
+"CO_BREEDSVILLE_MI": {
+"name": "Breedsville, Mich.",
+"p": [
+-86.078824,
+42.347288
+]
+},
+"CO_GRAND_JUNCTION_MI": {
+"name": "Grand Junction, Mich.",
+"p": [
+-86.0764,
+42.405776
+]
+},
+"CO_PULLMAN_MI": {
+"name": "Pullman, Mich.",
+"p": [
+-86.09178,
+42.477225
+]
+},
+"CO_BRAVO_MI": {
+"name": "Bravo, Mich.",
+"p": [
+-86.092967,
+42.506376
+]
+},
+"CO_FENNVILLE_MI": {
+"name": "Fennville, Mich.",
+"p": [
+-86.102576,
+42.594212
+]
+},
+"CO_NEW_RICHMOND_MI": {
+"name": "New Richmond, Mich.",
+"p": [
+-86.102398,
+42.644854
+]
+},
+"CO_EAST_SAUGATUCK_MI": {
+"name": "East Saugatuck, Mich.",
+"p": [
+-86.078569,
+42.67365
+]
+},
+"CO_HOLLAND_MI": {
+"name": "Holland, Mich.",
+"p": [
+-86.098709,
+42.786821
+]
+},
+"CO_ZEELAND_MI": {
+"name": "Zeeland, Mich.",
+"p": [
+-86.018735,
+42.814595
+]
+},
+"CO_HUDSONVILLE_MI": {
+"name": "Hudsonville, Mich.",
+"p": [
+-85.863756,
+42.869586
+]
+},
+"CO_GRANDVILLE_MI": {
+"name": "Grandville, Mich.",
+"p": [
+-85.774048,
+42.90745
+]
+},
+"PRR_GRAND_RAPIDS_MI": {
+"name": "Grand Rapids, Mich.",
+"p": [
+-85.681872,
+42.959764
+]
+},
+"WAB_DETROIT_MI": {
+"name": "Detroit, Mich.",
+"p": [
+-83.0547,
+42.327264
+]
+},
+"CO_OAK_MI": {
+"name": "Oak, Mich.",
+"p": [
+-83.24599,
+42.379019
+]
+},
+"CO_BEECH_MI": {
+"name": "Beech, Mich.",
+"p": [
+-83.306084,
+42.37751
+]
+},
+"CO_PLYMOUTH_MI": {
+"name": "Plymouth, Mich.",
+"p": [
+-83.466489,
+42.380702
+]
+},
+"CO_SALEM_MI": {
+"name": "Salem, Mich.",
+"p": [
+-83.584138,
+42.412171
+]
+},
+"CO_SOUTH_LYON_MI": {
+"name": "South Lyon, Mich.",
+"p": [
+-83.648821,
+42.462538
+]
+},
+"CO_BRIGHTON_MI": {
+"name": "Brighton, Mich.",
+"p": [
+-83.783627,
+42.527735
+]
+},
+"CO_HOWELL_MI": {
+"name": "Howell, Mich.",
+"p": [
+-83.932803,
+42.602287
+]
+},
+"CO_FOWLERVILLE_MI": {
+"name": "Fowlerville, Mich.",
+"p": [
+-84.075745,
+42.656931
+]
+},
+"CO_WEBBERVILLE_MI": {
+"name": "Webberville, Mich.",
+"p": [
+-84.174527,
+42.663462
+]
+},
+"CO_WILLIAMSTON_MI": {
+"name": "Williamston, Mich.",
+"p": [
+-84.27183,
+42.683197
+]
+},
+"CO_OKEMOS_MI": {
+"name": "Okemos, Mich.",
+"p": [
+-84.427403,
+42.70295
+]
+},
+"CO_TROWBRIDGE_MI": {
+"name": "Trowbridge, Mich.",
+"p": [
+-84.505767,
+42.720366
+]
+},
+"CO_LANSING_MI": {
+"name": "Lansing, Mich.",
+"p": [
+-84.542143,
+42.730212
+]
+},
+"CO_DELTA_MI": {
+"name": "Delta, Mich.",
+"p": [
+-84.648655,
+42.772726
+]
+},
+"CO_GRAND_LEDGE_MI": {
+"name": "Grand Ledge, Mich.",
+"p": [
+-84.74305,
+42.758952
+]
+},
+"CO_MULLIKEN_MI": {
+"name": "Mulliken, Mich.",
+"p": [
+-84.896083,
+42.76291
+]
+},
+"CO_SUNFIELD_MI": {
+"name": "Sunfield, Mich.",
+"p": [
+-84.993095,
+42.763071
+]
+},
+"CO_WOODBURY_MI": {
+"name": "Woodbury, Mich.",
+"p": [
+-85.070561,
+42.763143
+]
+},
+"CO_LAKE_ODESSA_MI": {
+"name": "Lake Odessa, Mich.",
+"p": [
+-85.138518,
+42.784139
+]
+},
+"CO_CLARKSVILLE_MI": {
+"name": "Clarksville, Mich.",
+"p": [
+-85.235846,
+42.832786
+]
+},
+"CO_ELMDALE_MI": {
+"name": "Elmdale, Mich.",
+"p": [
+-85.307954,
+42.853302
+]
+},
+"CO_ALTO_MI": {
+"name": "Alto, Mich.",
+"p": [
+-85.386547,
+42.855161
+]
+},
+"CO_MCCORDS_MI": {
+"name": "McCords, Mich.",
+"p": [
+-85.441497,
+42.868165
+]
+},
+"CO_COMSTOCK_PARK_MI": {
+"name": "Comstock Park, Mich.",
+"p": [
+-85.669072,
+43.026819
+]
+},
+"CO_ALPINE_MI": {
+"name": "Alpine, Mich.",
+"p": [
+-85.682569,
+43.066578
+]
+},
+"CO_SPARTA_MI": {
+"name": "Sparta, Mich.",
+"p": [
+-85.703692,
+43.160786
+]
+},
+"CO_KENT_CITY_MI": {
+"name": "Kent City, Mich.",
+"p": [
+-85.749418,
+43.216604
+]
+},
+"CO_CASNOVIA_MI": {
+"name": "Casnovia, Mich.",
+"p": [
+-85.781414,
+43.233072
+]
+},
+"CO_BAILEY_MI": {
+"name": "Bailey, Mich.",
+"p": [
+-85.811422,
+43.278163
+]
+},
+"CO_GRANT_MI": {
+"name": "Grant, Mich.",
+"p": [
+-85.811393,
+43.336583
+]
+},
+"CO_NEWAYGO_MI": {
+"name": "Newaygo, Mich.",
+"p": [
+-85.801614,
+43.42063
+]
+},
+"CO_WHITE_CLOUD_MI": {
+"name": "White Cloud, Mich.",
+"p": [
+-85.770605,
+43.550336
+]
+},
+"CO_BROHMAN_MI": {
+"name": "Brohman, Mich.",
+"p": [
+-85.816644,
+43.685659
+]
+},
+"CO_BITELEY_MI": {
+"name": "Biteley, Mich.",
+"p": [
+-85.857687,
+43.745434
+]
+},
+"CO_BALDWIN_MI": {
+"name": "Baldwin, Mich.",
+"p": [
+-85.851768,
+43.897366
+]
+},
+"CO_PEACOCK_MI": {
+"name": "Peacock, Mich.",
+"p": [
+-85.886424,
+44.039191
+]
+},
+"CO_IRONS_MI": {
+"name": "Irons, Mich.",
+"p": [
+-85.915189,
+44.123817
+]
+},
+"CO_WELLSTON_MI": {
+"name": "Wellston, Mich.",
+"p": [
+-85.957466,
+44.215744
+]
+},
+"CO_BRETHREN_MI": {
+"name": "Brethren, Mich.",
+"p": [
+-86.01726,
+44.312344
+]
+},
+"CO_KALEVA_MI": {
+"name": "Kaleva, Mich.",
+"p": [
+-86.013404,
+44.370863
+]
+},
+"CO_THOMPSONVILLE_MI": {
+"name": "Thompsonville, Mich.",
+"p": [
+-85.940398,
+44.519004
+]
+},
+"CO_BENDON_MI": {
+"name": "Bendon, Mich.",
+"p": [
+-85.845074,
+44.628234
+]
+},
+"CO_INTERLOCHEN_MI": {
+"name": "Interlochen, Mich.",
+"p": [
+-85.769866,
+44.650247
+]
+},
+"CO_GRAWN_MI": {
+"name": "Grawn, Mich.",
+"p": [
+-85.696729,
+44.664776
+]
+},
+"CO_TRAVERSE_CITY_MI": {
+"name": "Traverse City, Mich.",
+"p": [
+-85.61496,
+44.757581
+]
+},
+"CO_WILLIAMSBURG_MI": {
+"name": "Williamsburg, Mich.",
+"p": [
+-85.406594,
+44.771963
+]
+},
+"CO_RAPID_CITY_MI": {
+"name": "Rapid City, Mich.",
+"p": [
+-85.284551,
+44.828378
+]
+},
+"CO_ALDEN_MI": {
+"name": "Alden, Mich.",
+"p": [
+-85.273879,
+44.887851
+]
+},
+"CO_BELLAIRE_MI": {
+"name": "Bellaire, Mich.",
+"p": [
+-85.207001,
+44.980294
+]
+},
+"CO_CENTRAL_LAKE_MI": {
+"name": "Central Lake, Mich.",
+"p": [
+-85.26233,
+45.070031
+]
+},
+"CO_ELLSWORTH_MI": {
+"name": "Ellsworth, Mich.",
+"p": [
+-85.243463,
+45.167208
+]
+},
+"CO_BELVEDERE_MI": {
+"name": "Belvedere, Mich.",
+"p": [
+-85.247088,
+45.312586
+]
+},
+"CO_CHARLEVOIX_MI": {
+"name": "Charlevoix, Mich.",
+"p": [
+-85.236584,
+45.324985
+]
+},
+"CO_BAYSHORE_MI": {
+"name": "Bayshore, Mich.",
+"p": [
+-85.094133,
+45.359794
+]
+},
+"CO_PETOSKEY_MI": {
+"name": "Petoskey, Mich.",
+"p": [
+-84.957711,
+45.376094
+]
+},
+"CO_NORTHVILLE_MI": {
+"name": "Northville, Mich.",
+"p": [
+-83.476011,
+42.431914
+]
+},
+"CO_NOVI_MI": {
+"name": "Novi, Mich.",
+"p": [
+-83.478707,
+42.4792
+]
+},
+"CO_WIXOM_MI": {
+"name": "Wixom, Mich.",
+"p": [
+-83.533271,
+42.522935
+]
+},
+"CO_MILFORD_MI": {
+"name": "Milford, Mich.",
+"p": [
+-83.602204,
+42.593561
+]
+},
+"CO_HIGHLAND_MI": {
+"name": "Highland, Mich.",
+"p": [
+-83.615271,
+42.63407
+]
+},
+"CO_CLYDE_MI": {
+"name": "Clyde, Mich.",
+"p": [
+-83.615019,
+42.688641
+]
+},
+"CO_ROSE_CENTER_MI": {
+"name": "Rose Center, Mich.",
+"p": [
+-83.617293,
+42.730265
+]
+},
+"CN_HOLLY_MICH": {
+"name": "Holly, Mich.",
+"p": [
+-83.625113,
+42.789878
+]
+},
+"CO_GRAND_BLANC_MI": {
+"name": "Grand Blanc, Mich.",
+"p": [
+-83.634155,
+42.926888
+]
+},
+"CO_FLINT_MI": {
+"name": "Flint, Mich.",
+"p": [
+-83.6946,
+43.015157
+]
+},
+"CO_MOUNT_MORRIS_MI": {
+"name": "Mount Morris, Mich.",
+"p": [
+-83.694889,
+43.118698
+]
+},
+"CO_CLIO_MI": {
+"name": "Clio, Mich.",
+"p": [
+-83.733824,
+43.172286
+]
+},
+"CO_BIRCH_RUN_MI": {
+"name": "Birch Run, Mich.",
+"p": [
+-83.794255,
+43.250545
+]
+},
+"CO_SAGINAW_MI": {
+"name": "Saginaw, Mich.",
+"p": [
+-83.934752,
+43.441422
+]
+},
+"CO_SOUTH_BAY_CITY_MI": {
+"name": "South Bay City, Mich.",
+"p": [
+-83.887831,
+43.577316
+]
+},
+"CO_BAY_CITY_MI": {
+"name": "Bay City, Mich.",
+"p": [
+-83.887671,
+43.604793
+]
+},
+"PRR_MONROE_MI": {
+"name": "Monroe, Mich.",
+"p": [
+-83.414515,
+41.914791
+]
+},
+"CO_HARLEM_MI": {
+"name": "Harlem, Mich.",
+"p": [
+-86.113639,
+42.86305
+]
+},
+"CO_WEST_OLIVE_MI": {
+"name": "West Olive, Mich.",
+"p": [
+-86.145124,
+42.91556
+]
+},
+"CO_GRAND_HAVEN_MI": {
+"name": "Grand Haven, Mich.",
+"p": [
+-86.224402,
+43.064123
+]
+},
+"CO_MUSKEGON_HEIGHTS_MI": {
+"name": "Muskegon Heights, Mich.",
+"p": [
+-86.243333,
+43.198185
+]
+},
+"CO_MUSKEGON_MI": {
+"name": "Muskegon, Mich.",
+"p": [
+-86.256025,
+43.236156
+]
+},
+"CO_FREELAND_MI": {
+"name": "Freeland, Mich.",
+"p": [
+-84.117144,
+43.528059
+]
+},
+"CO_MIDLAND_MI": {
+"name": "Midland, Mich.",
+"p": [
+-84.249162,
+43.61445
+]
+},
+"CO_SANFORD_MI": {
+"name": "Sanford, Mich.",
+"p": [
+-84.382148,
+43.672009
+]
+},
+"CO_NORTH_BRADLEY_MI": {
+"name": "North Bradley, Mich.",
+"p": [
+-84.495837,
+43.713648
+]
+},
+"CO_COLEMAN_MI": {
+"name": "Coleman, Mich.",
+"p": [
+-84.5858,
+43.755611
+]
+},
+"CO_CLARE_MI": {
+"name": "Clare, Mich.",
+"p": [
+-84.769948,
+43.818007
+]
+},
+"CO_FARWELL_MI": {
+"name": "Farwell, Mich.",
+"p": [
+-84.869515,
+43.834572
+]
+},
+"CO_LAKE_MI": {
+"name": "Lake, Mich.",
+"p": [
+-85.004632,
+43.853365
+]
+},
+"CO_CHIPPEWA_MI": {
+"name": "Chippewa, Mich.",
+"p": [
+-85.12089,
+43.883317
+]
+},
+"CO_SEARS_MI": {
+"name": "Sears, Mich.",
+"p": [
+-85.198158,
+43.900582
+]
+},
+"CO_EVART_MI": {
+"name": "Evart, Mich.",
+"p": [
+-85.25853,
+43.899585
+]
+},
+"CO_HERSEY_MI": {
+"name": "Hersey, Mich.",
+"p": [
+-85.439174,
+43.85556
+]
+},
+"CO_REED_CITY_MI": {
+"name": "Reed City, Mich.",
+"p": [
+-85.508325,
+43.876338
+]
+},
+"CO_CHASE_MI": {
+"name": "Chase, Mich.",
+"p": [
+-85.621548,
+43.883987
+]
+},
+"CO_NIRVANA_MI": {
+"name": "Nirvana, Mich.",
+"p": [
+-85.696393,
+43.898797
+]
+},
+"CO_IDLEWILD_MI": {
+"name": "Idlewild, Mich.",
+"p": [
+-85.753843,
+43.898938
+]
+},
+"CO_BRANCH_MI": {
+"name": "Branch, Mich.",
+"p": [
+-86.028857,
+43.936067
+]
+},
+"CO_WALHALLA_MI": {
+"name": "Walhalla, Mich.",
+"p": [
+-86.112924,
+43.943913
+]
+},
+"CO_CUSTER_MI": {
+"name": "Custer, Mich.",
+"p": [
+-86.216488,
+43.949854
+]
+},
+"CO_SCOTTVILLE_MI": {
+"name": "Scottville, Mich.",
+"p": [
+-86.27995,
+43.953234
+]
+},
+"CO_LUDINGTON_MI": {
+"name": "Ludington, Mich.",
+"p": [
+-86.440605,
+43.942483
+]
+}
+}
+}

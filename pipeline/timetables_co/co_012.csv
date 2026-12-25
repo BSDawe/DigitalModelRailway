@@ -1,0 +1,22 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 12 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=50 dir=down days="daily" kind=passenger
+#train col=c1 num=51 dir=up days="daily" kind=passenger
+#train col=c2 num=52 dir=down days="daily" kind=passenger
+#train col=c3 num=49 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Huntington, W. Va.|CO_HUNTINGTON_WV",1,E,7.15a,5.47p,4.45p,10.30a
+9.0,"Barboursville, W. Va.|CO_BARBOURSVILLE_WV",1,E,7.33a,5.28p,5.03p,10.12a
+19.0,"Inez, W. Va.|CO_INEZ_WV",0,E,f7.54a,f5.12p,f5.23p,f9.54a
+27.0,"West Hamlin, W. Va.|CO_WEST_HAMLIN_WV",0,E,8.10a,4.59p,5.39p,9.37a
+32.0,"Branchland, W. Va.|CO_BRANCHLAND_WV",0,E,8.21a,4.47p,5.50p,9.28a
+36.0,"Midkiff, W. Va.|CO_MIDKIFF_WV",0,E,8.30a,4.39p,5.58p,9.20a
+41.0,"Ranger, W. Va.|CO_RANGER_WV",0,E,8.43a,4.27p,6.10p,9.10a
+60.0,"Big Creek, W. Va.|CO_BIG_CREEK_WV",0,E,9.26a,3.48p,6.51p,8.33a
+64.0,"Chapmanville, W. Va.|CO_CHAPMANVILLE_WV",0,E,9.37a,3.38p,7.00p,8.24a
+73.0,"Peach Creek, W. Va.|CO_PEACH_CREEK_WV",0,E,9.58a,3.17p,7.20p,8.02a
+74.0,"Logan, W. Va.|CO_LOGAN_WV",1,E,10.06a,3.10p,7.30p,7.55a
+76.0,"Stollings, W. Va.|CO_STOLLINGS_WV",0,E,f10.36a,f2.59p,,
+80.0,"Rum Jct., W. Va.|CO_RUM_JCT_WV",0,E,f10.45a,f2.51p,,
+88.0,"Man, W. Va.|CO_MAN_WV",1,E,11.07a,ar 12.34p / lv 2.31p,,
+98.0,"Craneco, W. Va.|CO_CRANECO_WV",0,E,f11.44a,12.05p,,
+99.0,"Lorado, W. Va.|CO_LORADO_WV",1,E,11.53a,11.55a,,

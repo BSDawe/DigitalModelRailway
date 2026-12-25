@@ -1,0 +1,11 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 30 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=155 dir=down days="daily" kind=passenger
+#train col=c1 num=156 dir=up days="daily" kind=passenger
+#train col=c2 num=157 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Beckley, W. Va.|CO_BECKLEY_WV",1,E,9.00a,10.44a,4.10p
+2.0,"Beckley Jct., W. Va.|CO_BECKLEY_JCT_WV",0,E,9.06a,10.38a,4.16p
+3.0,"Mabscott, W. Va.|CO_MABSCOTT_WV",0,E,9.09a,10.35a,4.18p
+8.0,"Admiralty, W. Va.|CO_ADMIRALTY_WV",0,E,f9.23a,f10.19a,
+12.0,"Surveyor, W. Va.|CO_SURVEYOR_WV",0,E,9.38a,10.03a,
+14.0,"Lester, W. Va.|CO_LESTER_WV",1,E,9.45a,9.55a,

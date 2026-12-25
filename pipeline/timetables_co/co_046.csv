@@ -1,0 +1,7 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 46 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=209 dir=down days="ex Sun" kind=motor
+#train col=c1 num=208 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Rainelle, W. Va.|CO_RAINELLE_WV",1,E,11.41a,1.50p
+1.0,"G. & E. Jct., W. Va.|CO_G_E_JCT_WV",0,E,11.46a,1.46p
+20.0,"Nallen, W. Va.|CO_NALLEN_WV",1,E,12.30p,1.02p

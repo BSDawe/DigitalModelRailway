@@ -1,0 +1,6 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 55 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Huffville, W. Va.|CO_HUFFVILLE_WV",1,E,12.50p
+3.0,"Landville, W. Va.|CO_LANDVILLE_WV",0,E,1.04p
+12.2,"West Gilbert, W. Va.|CO_WEST_GILBERT_WV",1,E,1.55p

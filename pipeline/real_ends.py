@@ -101,12 +101,14 @@ def apply(viz, gt):
 # names that do not differ (no name matches any), not a turnaround (back to where the first came from), and one partner only on each side.
 HUBS = ('Montreal',)   # Brendan, 11 Nov 2026: Toronto - Montreal the only same-number places; then the Toronto candidates "are all Toronto through trains".
 # Montreal stays held: CN 16 Montreal - Portland, Me. is a different train from No. 16 The Maple Leaf (Detroit - Toronto - Montreal).
-NO_JOINS = {('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis: Detroit's No. 3 and the City of Kansas City, the Banner Blue and the Omaha train: one number, two trains (Claude, 22 Dec 2026)
+NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis: Detroit's No. 3 and the City of Kansas City, the Banner Blue and the Omaha train: one number, two trains (Claude, 22 Dec 2026)
             ('NH-348', 'NH-348-T012O'), ('NH-351-T012I', 'NH-351')}      # one number, two trains: Table 12 prints New York - Norwalk 'by connecting train' (Claude, 21 Dec 2026)
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {*((a, b, 'Youngstown') for a, b in (('21', '623'), ('79', '679'), ('85', '685'), ('87', '687'), ('624', '22'), ('626', '26'), ('686', '86'), ('688', '88'))),
+NUM_JOINS = {('36', '55', 'Hellier'), ('55', '36', 'Marrowbone'), ('114', '123', 'W. Va. No. 2'), ('123', '114', 'Cherokee'), ('141', '113', 'Red Warrior'), ('113', '122', 'Cherokee'), ('122', '113', 'Decota'), ('118', '125', 'Decota'), ('125', '118', 'Cherokee'),
+             ('114', '142', 'Kayford'), ('118', '144', 'Kayford'), ('143', '142', 'Jarrolds'), ('145', '144', 'Jarrolds'), ('142', '131', 'Ameagle'), ('144', '133', 'Ameagle'), ('130', '141', 'Ameagle'), ('54', '55', 'West Gilbert'),      # the Chesapeake & Ohio's mine-branch trains, renumbered where they turn (V517)
+             *((a, b, 'Youngstown') for a, b in (('21', '623'), ('79', '679'), ('85', '685'), ('87', '687'), ('624', '22'), ('626', '26'), ('686', '86'), ('688', '88'))),
              *((a, b, 'New York Central Sta') for a, b in (('5', '282'), ('33', '284'), ('7', '272'), ('279', '38'), ('251', '10'), ('283', '34'))),      # Buffalo - Pittsburgh by the N.Y.C. and the P. & L. E. (Table 45)      # Cleveland - Pittsburgh by the Erie and the P. & L. E. (V503)
              ('170', '117', 'Matthie'), ('118', '181', 'Matthie'), ('114', '13', 'Cherryvale'), ('13', '14', 'Winfield'), ('14', '113', 'Cherryvale'), ('80', '87', 'Ripley'), ('88', '79', 'Ripley'), ('86', '85', 'Byars'),      # the Santa Fe's columns headed 170-117, 114-13-14, 80-87 ... (V514)
              ('124', '263', 'New Glasgow'),      # C.N. Table 29's column 124-263 (V514)

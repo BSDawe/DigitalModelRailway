@@ -1,0 +1,11 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 27 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=218 dir=down days="daily" kind=passenger
+#train col=c1 num=219 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"St. Albans, W. Va.|CO_ST_ALBANS_WV",1,E,8.45a,4.30p
+6.0,"Upper Falls, W. Va.|CO_UPPER_FALLS_WV",0,E,f9.00a,f4.12p
+12.0,"Alum Creek, W. Va.|CO_ALUM_CREEK_WV",0,E,f9.11a,f4.00p
+15.0,"Sproul, W. Va.|CO_SPROUL_WV",0,E,9.19a,3.51p
+17.0,"Brounland, W. Va.|CO_BROUNLAND_WV",0,E,9.25a,3.44p
+25.0,"Brushton, W. Va.|CO_BRUSHTON_WV",0,E,f9.45a,3.18p
+29.0,"Ridgeview, W. Va.|CO_RIDGEVIEW_WV",1,E,9.58a,3.04p

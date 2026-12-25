@@ -1,0 +1,8 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 41 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=109 dir=down days="Mon,Thu" kind=mixed
+#train col=c1 num=108 dir=up days="Mon,Thu" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Eagle Rock, Va.|CO_EAGLE_ROCK_VA",1,E,11.00a,3.30p
+16.0,"Oriskany, Va.|CO_ORISKANY_VA",0,E,f11.45a,f2.45p
+22.0,"Barbour's Creek, Va.|CO_BARBOURS_CREEK_VA",0,E,f12.05p,f2.20p
+28.0,"New Castle, Va.|CO_NEW_CASTLE_VA",1,E,12.30p,2.00p

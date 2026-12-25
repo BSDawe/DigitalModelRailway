@@ -1,0 +1,32 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 7 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger
+#train col=c1 num=21 dir=down days="daily" kind=passenger
+#train col=c2 num=22 dir=up days="daily" kind=passenger
+#train col=c3 num=24 dir=up days="daily" kind=passenger
+#train col=c4 num=31 dir=down days="Mon,Wed,Fri" kind=passenger
+#train col=c5 num=32 dir=up days="Tue,Thu,Sat" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Ashland, Ky.|CO_ASHLAND_KY",1,E,11.40a,5.30a,8.40p,12.59a,7.30a,1.50p
+14.0,"Rush, Ky.|CO_RUSH_KY",0,E,,,,,7.59a,1.19p
+22.0,"Denton, Ky.|CO_DENTON_KY",0,E,12.10p,,,,,f1.02p
+26.0,"Hitchins, Ky.|CO_HITCHINS_KY",0,E,12.19p,6.09a,8.00p,12.17a,8.24a,12.54p
+41.0,"Olive Hill, Ky.|CO_OLIVE_HILL_KY",1,E,12.46p,6.38a,7.31p,11.50p,8.58a,12.14p
+50.0,"Soldier, Ky.|CO_SOLDIER_KY",0,E,,,7.17p,,9.20a,11.49a
+51.0,"Haldeman, Ky.|CO_HALDEMAN_KY",0,E,12.59p,,,,9.23a,11.46a
+59.0,"Morehead, Ky.|CO_MOREHEAD_KY",1,E,1.13p,7.08a,7.05p,11.20p,9.40a,11.31a
+67.0,"Farmer, Ky.|CO_FARMER_KY",0,E,f1.23p,,6.53p,11.07p,9.52a,11.12a
+71.0,"Salt Lick, Ky.|CO_SALT_LICK_KY",0,E,f1.29p,7.22a,6.48p,11.02p,10.00a,11.04a
+75.0,"Olympia, Ky.|CO_OLYMPIA_KY",0,E,f1.36p,,,10.55p,f10.09a,f10.54a
+79.0,"Preston, Ky.|CO_PRESTON_KY",0,E,1.41p,7.31a,6.38p,10.51p,10.18a,10.48a
+83.0,"Stepstone, Ky.|CO_STEPSTONE_KY",0,E,,,,,f10.26a,10.39a
+91.0,"Mt. Sterling, Ky.|CO_MT_STERLING_KY",1,E,2.00p,7.53a,6.22p,10.35p,10.44a,10.25a
+99.0,"L. & E. Jct., Ky.|CO_L_E_JCT_KY",0,E,,,,,f10.58a,f10.07a
+106.0,"Winchester, Ky.|CO_WINCHESTER_KY",1,E,2.19p,8.12a,5.59p,10.11p,11.07a,9.56a
+116.0,"Chilesburg, Ky.|CO_CHILESBURG_KY",0,E,,,,,11.30a,9.31a
+124.0,"Lexington, Ky.|CO_LEXINGTON_KY",1,E,ar 2.50p / lv 3.00p,ar 8.45a / lv 8.55a,ar 5.20p / lv 5.30p,ar 9.32p / lv 9.42p,11.50a,9.15a
+138.0,"Midway, Ky.|CO_MIDWAY_KY",0,E,3.27p,9.21a,4.57p,9.07p,,
+153.0,"Frankfort, Ky.|CO_FRANKFORT_KY",1,E,3.55p,9.47a,4.31p,8.40p,,
+177.0,"Shelbyville, Ky.|CO_SHELBYVILLE_KY",1,E,4.43p,10.28a,3.54p,8.04p,,
+196.0,"Anchorage, Ky.|CO_ANCHORAGE_KY",0,E,5.12p,10.56a,3.25p,7.35p,,
+203.0,"Crescent Hill, Ky.|CO_CRESCENT_HILL_KY",0,E,5.24p,11.09a,,,,
+209.0,"Louisville, Ky.|IC_LOUISVILLE_KY",1,E,5.40p,11.25a,3.00p,7.10p,,

@@ -1,0 +1,28 @@
+# Chesapeake & Ohio Railroad, Official Guide, May 1948: line 8 of tools/co_lines.py (the notes are with the transcriptions, timetables_co/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=20 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,9.00a,5.55p
+1.0,"Brighton, Ohio|CO_BRIGHTON_OH",1,E,f9.05a,f5.48p
+5.0,"Cheviot, Ohio|CO_CHEVIOT_OH",0,E,9.19a,5.40p
+22.0,"Shandon, Ohio|CO_SHANDON_OH",0,E,f9.53a,f5.10p
+26.0,"Okeana, Ohio|CO_OKEANA_OH",0,E,9.59a,5.05p
+39.0,"Bath, Ind.|CO_BATH_IN",0,E,10.23a,4.44p
+45.0,"Cottage Grove, Ind.|CO_COTTAGE_GROVE_IN",0,E,f10.33a,f4.36p
+63.0,"Richmond, Ind.|CO_RICHMOND_IN",1,E,11.10a,4.10p
+73.0,"Williamsburg, Ind.|CO_WILLIAMSBURG_IN",0,E,11.28a,3.46p
+86.0,"Losantville, Ind.|CO_LOSANTVILLE_IN",0,E,f11.52a,f3.19p
+103.0,"Muncie, Ind.|CO_MUNCIE_IN",1,E,12.30p,2.50p
+127.0,"Jonesboro (Gas City), Ind.|CO_JONESBORO_GAS_CITY_IN",0,E,1.05p,2.07p
+132.0,"Marion, Ind.|CO_MARION_IN",1,E,1.15p,1.57p
+143.0,"Converse, Ind.|CO_CONVERSE_IN",0,E,1.50p,1.34p
+160.0,"Peru, Ind.|CO_PERU_IN",1,E,ar 2.20p / lv 2.35p,ar 12.50p / lv 1.05p
+180.0,"Fulton, Ind.|CO_FULTON_IN",0,E,f3.17p,f12.07p
+189.0,"Kewanna, Ind.|CO_KEWANNA_IN",0,E,f3.29p,f11.55a
+194.0,"Lake Bruce, Ind.|CO_LAKE_BRUCE_IN",0,E,f3.35p,f11.49a
+202.0,"Beardstown (Bass Lake), Ind.|CO_BEARDSTOWN_BASS_LAKE_IN",0,E,f3.48p,f11.39a
+213.0,"North Judson, Ind.|CO_NORTH_JUDSON_IN",1,E,4.01p,11.26a
+217.0,"English Lake, Ind.|CO_ENGLISH_LAKE_IN",0,E,f4.13p,f11.21a
+222.0,"La Crosse, Ind.|CO_LA_CROSSE_IN",0,E,f4.22p,f11.15a
+254.0,"Griffith, Ind.|CO_GRIFFITH_IN",1,E,5.14p,10.30a
+262.0,"Hammond, Ind.|CO_HAMMOND_IN",1,E,5.25p,10.15a
