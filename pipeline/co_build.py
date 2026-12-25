@@ -5,7 +5,7 @@ import ab_lines, prr_build as P, co_track
 from ab_lines import build, trace, report
 HERE = P.HERE; D = os.path.join(HERE, 'timetables_co'); S = json.load(open(os.path.join(D, 'specs.json'))); ST = S['stations']
 _U = 'https://en.wikipedia.org/wiki/Chesapeake_and_Ohio_Railway'
-R = dict(co=('CO', 'Chesapeake & Ohio', 'CO', '1F3F8F', 'Chesapeake and Ohio Railway', _U), pm=('PM', 'Pere Marquette', 'PM', '1F3F8F', 'Pere Marquette District, Chesapeake and Ohio Railway', 'https://en.wikipedia.org/wiki/Pere_Marquette_Railway'))
+R = dict(co=('CO', 'Chesapeake & Ohio', 'CO', 'E8B400', 'Chesapeake and Ohio Railway', _U), pm=('PM', 'Pere Marquette', 'PM', 'E8B400', 'Pere Marquette District, Chesapeake and Ohio Railway', 'https://en.wikipedia.org/wiki/Pere_Marquette_Railway'))
 for r, (kind, label, ag, col, *_x) in R.items():
     ab_lines.RAILS[r] = dict(kind=kind, label=label, own='co', agency=ag, color=col, pfx='CO')
     ab_lines.EXT_PLACE[r] = lambda name, own=None: (*ST[name.split('|')[1]]['p'], 'hand', 900)
@@ -28,3 +28,7 @@ if __name__ == '__main__':
         with open(ap, 'a', newline='') as fh:
             for r, (_k, _l, a, _c, nm, u) in R.items():
                 if not any(x[0] == a for x in rows): csv.writer(fh).writerow([a, nm, u, 'America/Vancouver', 'en', ''])
+        rp = os.path.join(HERE, 'gtfs', 'routes.txt'); rows = list(csv.reader(open(rp)))      # dark blue lettering on the yellow (Brendan, 25 Dec 2026)
+        for r in rows:
+            if re.match(r'CO_\d', r[0]): r[6 if r[5] == 'E8B400' else 7] = '16265C'
+        with open(rp, 'w', newline='') as fh: csv.writer(fh, lineterminator='\n').writerows(rows)

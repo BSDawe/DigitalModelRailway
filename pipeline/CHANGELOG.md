@@ -5408,3 +5408,9 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 - Mixed trains of every railway are drawn with their boxcars again: the page looked only for the word "mixed" in the name; it now knows them by their "M" number too (Brendan saw it on the Santa Fe).
 - Estimated or set right, with a note on the train: No. 46 at Buckner, P.M. No. 1 at Scottville, No. 36 at Marrowbone, No. 158 at Ligon. Nos. 240 - 243 taken as motor trains.
 - Straight links where no trace is on file (tools/co_hosts.py): the Southern Washington - Orange, New Buffalo - Porter, the L. & N. into Louisville, the Cincinnati bridge, Lexington, Richmond; Monroe - Detroit on the P.R.R.'s way.
+
+## Version 518
+
+25 December 2026 (Brendan: the C. & O.'s blue "is a little close to the B&O"; yellow agreed).
+
+- The Chesapeake & Ohio, the Pere Marquette and their boats are drawn in the C. & O.'s yellow (#E8B400; #FFE14A in the dark view), train numbers and badges in dark blue. The Monon's gold is a little darker in the dark view, to stay apart from it.

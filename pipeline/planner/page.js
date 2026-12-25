@@ -104,7 +104,7 @@ function legHTML(i) {
   const own = p.trip.t.name && !p.trip.water ? p.trip.t.name : '', mid = c.slice(1, -1);
   const est = x => x.est ? ' <small>est.</small>' : '', note = names.slice(1).map(x => `${esc(trainName(x.q))}, ${esc(railway(x.q))}`).join('; ');
   return `<div class="leg a" ${col}><div class="t">${clock(a.dep, a.s)}${est(a)}<small>${date(a.dep, a.s)}</small></div><div class="rail"></div><div><div class="p">${placeName(a.s)}</div>
-      <div class="body"><span class="badge">${esc(trainName(p))}</span>${own ? `<b>${esc(own)}</b>` : ''}<div class="r">${esc(railway(p))}, to ${esc(destName(e.trip))} · ${dur(i.arr - i.dep)}</div>
+      <div class="body"><span class="badge" data-c="${colour(p)}">${esc(trainName(p))}</span>${own ? `<b>${esc(own)}</b>` : ''}<div class="r">${esc(railway(p))}, to ${esc(destName(e.trip))} · ${dur(i.arr - i.dep)}</div>
       ${note ? `<div class="r">Through as ${note}</div>` : ''}
       ${mid.length ? `<details><summary>${mid.length} ${mid.length === 1 ? 'stop' : 'stops'} on the way</summary><ol>${mid.map(x => `<li><span>${placeName(x.s)}</span><span>${clock(x.dep, x.s)}${est(x)}</span></li>`).join('')}</ol></details>` : ''}
       ${mapLink(p, a.dep, a.s)}</div></div></div>
