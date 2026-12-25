@@ -86,6 +86,7 @@
 @code S
 @ap p
 @end p
+@change M80-87 M80 | Ripley | M87
 @tz C
 0 | Cushing | 7.00
 6.4 | Amabel | f7.20
@@ -102,6 +103,7 @@
 @code S
 @ap p
 @end a
+@change M88-79 M88 | Ripley | M79:R
 @tz C
 0 | Cushing | 2.15
 6.4 | Amabel | f1.55

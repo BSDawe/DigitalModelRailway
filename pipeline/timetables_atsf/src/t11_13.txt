@@ -55,63 +55,63 @@
 # Table 12. MATTHIE, PARKER AND CADIZ. Phoenix - Parker Mountain time, Parker - Cadiz Pacific time.
 
 @table t12w Phoenix - Cadiz
-@cols 170-117
-@days daily
-@start 6.45p
-@end a
+@cols 170 117
+@days daily daily
+@start 6.45p 8.25p
+@end p a
 @section A M
-0.0 | Phoenix | 6.45
-9.5 | Glendale | 7.06
-13.8 | Peoria | 7.15
-17.0 | Marinette | -
-24.6 | Beardsley | -
-36.1 | Wittmann | -
-43.4 | Castle Hot Springs | f7.52
-54.1 | Wickenburg ar | 8.12
-54.1 | Wickenburg lv | 8.12
-58.8 | Matthie ar | 8.22
-58.8 | Matthie lv | 8.25
-65.0 | Divide | f8.35
-73.3 | Forepaugh | f8.46
-81.0 | Aguila | 8.57
-89.9 | Golden | f9.08
-103.6 | Wenden | f9.25
-108.8 | Salome | 9.34
-119.1 | Vicksburg | f9.48
-138.7 | Bouse | 10.13
-164.6 | Parker ar | 10.50
+0.0 | Phoenix | 6.45 .
+9.5 | Glendale | 7.06 .
+13.8 | Peoria | 7.15 .
+17.0 | Marinette | - .
+24.6 | Beardsley | - .
+36.1 | Wittmann | - .
+43.4 | Castle Hot Springs | f7.52 .
+54.1 | Wickenburg ar | 8.12 .
+54.1 | Wickenburg lv | 8.12 .
+58.8 | Matthie ar | 8.22 .
+58.8 | Matthie lv | . 8.25
+65.0 | Divide | . f8.35
+73.3 | Forepaugh | . f8.46
+81.0 | Aguila | . 8.57
+89.9 | Golden | . f9.08
+103.6 | Wenden | . f9.25
+108.8 | Salome | . 9.34
+119.1 | Vicksburg | . f9.48
+138.7 | Bouse | . 10.13
+164.6 | Parker ar | . 10.50
 @tz P
-164.6 | Parker lv | 9.55
-178.9 | Vidal | f10.19
-199.3 | Rice | 10.48
-223.0 | Milligan | f11.22
-249.3 | Cadiz | 12.15
+164.6 | Parker lv | . 9.55
+178.9 | Vidal | . f10.19
+199.3 | Rice | . 10.48
+223.0 | Milligan | . f11.22
+249.3 | Cadiz | . 12.15
 
 @table t12e Cadiz - Phoenix
-@cols 118-181
-@days daily
-@start 1.30a
-@end a
+@cols 118 181
+@days daily daily
+@start 1.30a 7.30a
+@end a a
 @section A P
-0.0 | Cadiz | 1.30
-26.3 | Milligan | f2.15
-50.0 | Rice | 2.55
-70.4 | Vidal | f3.27
-84.7 | Parker ar | 3.55
+0.0 | Cadiz | 1.30 .
+26.3 | Milligan | f2.15 .
+50.0 | Rice | 2.55 .
+70.4 | Vidal | f3.27 .
+84.7 | Parker ar | 3.55 .
 @tz M
-84.7 | Parker lv | 5.00
-110.6 | Bouse | 5.34
-130.2 | Vicksburg | f6.03
-140.5 | Salome | 6.27
-145.7 | Wenden | f6.34
-159.4 | Golden | f6.51
-168.3 | Aguila | 7.02
-176.0 | Forepaugh | f7.12
-184.3 | Divide | f7.22
-190.5 | Matthie | 7.30
-195.2 | Wickenburg ar | 7.40
-195.2 | Wickenburg lv | 7.40
-249.3 | Phoenix | 9.10
+84.7 | Parker lv | 5.00 .
+110.6 | Bouse | 5.34 .
+130.2 | Vicksburg | f6.03 .
+140.5 | Salome | 6.27 .
+145.7 | Wenden | f6.34 .
+159.4 | Golden | f6.51 .
+168.3 | Aguila | 7.02 .
+176.0 | Forepaugh | f7.12 .
+184.3 | Divide | f7.22 .
+190.5 | Matthie | 7.30 7.30
+195.2 | Wickenburg ar | . 7.40
+195.2 | Wickenburg lv | . 7.40
+249.3 | Phoenix | . 9.10
 # Table 13. STREATOR AND PEKIN. Central time. Miles from Chicago, as printed.
 
 @table t13s Streator - Pekin

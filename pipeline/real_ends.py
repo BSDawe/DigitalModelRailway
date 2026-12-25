@@ -108,6 +108,8 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
 NUM_JOINS = {*((a, b, 'Youngstown') for a, b in (('21', '623'), ('79', '679'), ('85', '685'), ('87', '687'), ('624', '22'), ('626', '26'), ('686', '86'), ('688', '88'))),
              *((a, b, 'New York Central Sta') for a, b in (('5', '282'), ('33', '284'), ('7', '272'), ('279', '38'), ('251', '10'), ('283', '34'))),      # Buffalo - Pittsburgh by the N.Y.C. and the P. & L. E. (Table 45)      # Cleveland - Pittsburgh by the Erie and the P. & L. E. (V503)
+             ('170', '117', 'Matthie'), ('118', '181', 'Matthie'), ('114', '13', 'Cherryvale'), ('13', '14', 'Winfield'), ('14', '113', 'Cherryvale'), ('80', '87', 'Ripley'), ('88', '79', 'Ripley'), ('86', '85', 'Byars'),      # the Santa Fe's columns headed 170-117, 114-13-14, 80-87 ... (V514)
+             ('124', '263', 'New Glasgow'),      # C.N. Table 29's column 124-263 (V514)
              ('645', '1', 'Hagerstown'), ('2', '638', 'Hagerstown'),      # Harrisburg - Roanoke by the Pennsylvania and the Norfolk & Western (V509)
              ('3', '9', 'Cumberland'), ('10', '2', 'Cumberland'),      # the Western Maryland's columns 3-9 and 10-2, Baltimore - Elkins (V505)
              ('833', '815', 'Brownsville'),      # the Monongahela's No. 833 on to Pittsburgh as the Pennsylvania's 815 (V496)

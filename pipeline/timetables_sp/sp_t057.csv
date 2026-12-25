@@ -2,8 +2,8 @@
 # Read again against the scan, 24 Dec 2026 (Claude): miles and times corrected.
 # Southern Pacific Table 57, San Antonio - Kenedy - Yoakum - Houston via Yoakum (April 4, 1948). "313-310" (westbound column read as eastbound San Antonio - Houston) and
 # "309-314" (Houston - San Antonio). Signs: black square (motor car between Kenedy and Houston). Entered as printed; readings to check (small image).
-#train col=310 num=310 dir=down days="daily" kind=passenger note="No. 313-310, San Antonio - Kenedy - Yoakum - Houston."
-#train col=309 num=309 dir=up days="daily" kind=passenger note="No. 309-314, Houston - Yoakum - Kenedy - San Antonio."
+#train col=310 num=310 dir=down days="daily" kind=motor note="No. 313-310, San Antonio - Kenedy - Yoakum - Houston; motor car Kenedy - Houston."
+#train col=309 num=309 dir=up days="daily" kind=motor note="No. 309-314, Houston - Yoakum - Kenedy - San Antonio; motor car Houston - Kenedy."
 mile,station,principal,prov,tz,310,309
 0,"San Antonio, Tex.",1,TX,C,lv *10.15p,ar 6.00a
 32,"Floresville, Tex.",0,TX,C,11.12p,4.50a

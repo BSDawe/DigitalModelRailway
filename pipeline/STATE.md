@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 513: 512 the Santa Fe, 513 the journey planner). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 514). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -380,7 +380,9 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Ships**: a ship is a passenger service if it was advertised for passengers, including passenger-carrying freighters (12 passengers);
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
-- **Motor trains** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
+- **"Motor" in a timetable** (Brendan, 24 Dec 2026): a train printed "Motor" (or with the page's motor sign) is drawn as a motor train.
+- **Several numbers over one column** (Brendan, 24 Dec 2026): generally several trains, each under its own number, cut where the number changes and joined; sometimes one train over two railways. Never one train headed "13-14-113".
+- **Motor trains by wires** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
 - **Transcribing by agents** (24 Dec 2026, the Santa Fe): one agent a page or group of small tables, all writing one checked text form (tools/atsf_gen/FORMAT.md), took about five minutes for 38 pages; condensed tables read apart are the check. Only when he asks for agents.
 - **Freight trains** in a passenger table ("Fht.", "Freight" columns) are left out unless a sign or note shows at least minimal passenger carriage, as in the caboose (Brendan, 22 Dec 2026).
 - **Sidings folders** in the Mississippi Rails files can hold the tracks into a downtown station (Reading Terminal; Brendan, 23 Dec 2026): look there when a line stops short of its terminal.
@@ -468,6 +470,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 514: San Diego one station (Santa Fe's); trains headed by several numbers cut where the number changes; S.P. motor trains; Bonaventure, Que.; a followed train carries on over the change of day; days of trains leaving after 11 p.m. Central.
 - 513: the journey planner (planner.html), routing over the map's own data files; "Plan a journey" on the map's controls.
 - 512: the Santa Fe system (atsf_build, 269 trains; G.C.&S.F. and P.&S.F. labels) and the Ferrocarril Kansas City, México y Oriente (12 trains); the U.P. over the Santa Fe in Santa Fe blue.
 - 511: one Washington Avenue station, St. Louis, at the Eads Bridge (N.Y.C. and Nickel Plate).

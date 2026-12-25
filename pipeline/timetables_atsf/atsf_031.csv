@@ -1,20 +1,23 @@
 # Santa Fe Railroad, Official Guide, May 1948: line 31 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
 #train col=c0 num=42 dir=down days="daily" kind=passenger
 #train col=c1 num=47 dir=up days="daily" kind=passenger
-mile,station,principal,tz,c0,c1
-0.0,"Phoenix, Ariz.|SP_PHOENIX_AZ",1,E,7.00p,10.00a
-9.5,"Glendale, Ariz.|ATSF_GLENDALE_AZ",0,E,7.22p,9.32a
-13.8,"Peoria, Ariz.|ATSF_PEORIA_AZ",0,E,7.30p,9.22a
-17.0,"Marinette, Ariz.|ATSF_MARINETTE_AZ",0,E,f7.37p,f9.17a
-24.6,"Beardsley, Ariz.|ATSF_BEARDSLEY_AZ",0,E,f7.46p,f9.07a
-36.1,"Wittmann, Ariz.|ATSF_WITTMANN_AZ",0,E,f8.01p,f8.53a
-43.4,"Castle Hot Springs, Ariz.|ATSF_CASTLE_HOT_SPRINGS_AZ",0,E,8.10p,8.45a
-54.1,"Wickenburg, Ariz.|ATSF_WICKENBURG_AZ",1,E,8.30p,8.21a
-92.2,"Hillside, Ariz.|ATSF_HILLSIDE_AZ",0,E,9.40p,7.07a
-106.9,"Kirkland, Ariz.|ATSF_KIRKLAND_AZ",0,E,10.09p,6.35a
-113.1,"Skull Valley, Ariz.|ATSF_SKULL_VALLEY_AZ",0,E,10.28p,6.21a
-136.6,"Prescott, Ariz.|ATSF_PRESCOTT_AZ",1,E,ar 11.35p / lv 11.40p,ar 5.00a / lv 5.10a
-142.7,"Entro, Ariz.|ATSF_ENTRO_AZ",0,E,f11.50p,f4.44a
-160.1,"Del Rio, Ariz.|ATSF_DEL_RIO_AZ",0,E,f12.24a,f4.09a
-172.4,"Drake, Ariz.|ATSF_DRAKE_AZ",1,E,f12.46a,f3.46a
-193.7,"Ash Fork, Ariz.|ATSF_ASH_FORK_AZ",1,E,1.30a,3.00a
+#train col=c2 num=170 dir=down days="daily" kind=passenger
+#train col=c3 num=181 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Phoenix, Ariz.|SP_PHOENIX_AZ",1,E,7.00p,10.00a,8.45p,11.10a
+9.5,"Glendale, Ariz.|ATSF_GLENDALE_AZ",0,E,7.22p,9.32a,9.06p,
+13.8,"Peoria, Ariz.|ATSF_PEORIA_AZ",0,E,7.30p,9.22a,9.15p,
+17.0,"Marinette, Ariz.|ATSF_MARINETTE_AZ",0,E,f7.37p,f9.17a,,
+24.6,"Beardsley, Ariz.|ATSF_BEARDSLEY_AZ",0,E,f7.46p,f9.07a,,
+36.1,"Wittmann, Ariz.|ATSF_WITTMANN_AZ",0,E,f8.01p,f8.53a,,
+43.4,"Castle Hot Springs, Ariz.|ATSF_CASTLE_HOT_SPRINGS_AZ",0,E,8.10p,8.45a,f9.52p,
+54.1,"Wickenburg, Ariz.|ATSF_WICKENBURG_AZ",1,E,8.30p,8.21a,10.12p,9.40a
+58.8,"Matthie, Ariz.|ATSF_MATTHIE_AZ",0,E,,,10.22p,9.30a
+92.2,"Hillside, Ariz.|ATSF_HILLSIDE_AZ",0,E,9.40p,7.07a,,
+106.9,"Kirkland, Ariz.|ATSF_KIRKLAND_AZ",0,E,10.09p,6.35a,,
+113.1,"Skull Valley, Ariz.|ATSF_SKULL_VALLEY_AZ",0,E,10.28p,6.21a,,
+136.6,"Prescott, Ariz.|ATSF_PRESCOTT_AZ",1,E,ar 11.35p / lv 11.40p,ar 5.00a / lv 5.10a,,
+142.7,"Entro, Ariz.|ATSF_ENTRO_AZ",0,E,f11.50p,f4.44a,,
+160.1,"Del Rio, Ariz.|ATSF_DEL_RIO_AZ",0,E,f12.24a,f4.09a,,
+172.4,"Drake, Ariz.|ATSF_DRAKE_AZ",1,E,f12.46a,f3.46a,,
+193.7,"Ash Fork, Ariz.|ATSF_ASH_FORK_AZ",1,E,1.30a,3.00a,,

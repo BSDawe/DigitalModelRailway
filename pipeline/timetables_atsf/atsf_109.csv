@@ -1,0 +1,18 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 109 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=117 dir=down days="daily" kind=passenger
+#train col=c1 num=118 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Matthie, Ariz.|ATSF_MATTHIE_AZ",1,E,10.25p,9.30a
+6.2,"Divide, Ariz.|ATSF_DIVIDE_AZ",0,E,f10.35p,f9.22a
+14.5,"Forepaugh, Ariz.|ATSF_FOREPAUGH_AZ",0,E,f10.46p,f9.12a
+22.2,"Aguila, Ariz.|ATSF_AGUILA_AZ",0,E,10.57p,9.02a
+31.1,"Golden, Ariz.|ATSF_GOLDEN_AZ",0,E,f11.08p,f8.51a
+44.8,"Wenden, Ariz.|ATSF_WENDEN_AZ",0,E,f11.25p,f8.34a
+50.0,"Salome, Ariz.|ATSF_SALOME_AZ",0,E,11.34p,8.27a
+60.3,"Vicksburg, Ariz.|ATSF_VICKSBURG_AZ",0,E,f11.48p,f8.03a
+79.9,"Bouse, Ariz.|ATSF_BOUSE_AZ",0,E,12.13a,7.34a
+105.8,"Parker, Ariz.|ATSF_PARKER_AZ",1,E,ar 12.50a / lv 12.55a,ar 6.55a / lv 7.00a
+120.1,"Vidal, Calif.|ATSF_VIDAL_CA",0,E,f1.19a,f6.27a
+140.5,"Rice, Calif.|ATSF_RICE_CA",1,E,1.48a,5.55a
+164.2,"Milligan, Calif.|ATSF_MILLIGAN_CA",0,E,f2.22a,f5.15a
+190.5,"Cadiz, Calif.|ATSF_CADIZ_CA",1,E,3.15a,4.30a

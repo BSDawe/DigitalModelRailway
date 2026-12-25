@@ -257,18 +257,6 @@
 "n": 2
 },
 {
-"key": "atsf_021",
-"road": "atsf",
-"ends": [
-"Phoenix",
-"Cadiz"
-],
-"src": [
-"t12"
-],
-"n": 2
-},
-{
 "key": "atsf_105",
 "road": "kcmo",
 "ends": [
@@ -288,9 +276,10 @@
 "Arkansas City"
 ],
 "src": [
-"t45"
+"t45",
+"t50"
 ],
-"n": 4
+"n": 6
 },
 {
 "key": "atsf_023",
@@ -355,18 +344,6 @@
 "n": 2
 },
 {
-"key": "atsf_027",
-"road": "atsf",
-"ends": [
-"Coffeyville",
-"Wichita"
-],
-"src": [
-"t23"
-],
-"n": 4
-},
-{
 "key": "atsf_028",
 "road": "atsf",
 "ends": [
@@ -422,9 +399,10 @@
 "Ash Fork"
 ],
 "src": [
-"t11"
+"t11",
+"t12"
 ],
-"n": 2
+"n": 4
 },
 {
 "key": "atsf_032",
@@ -523,6 +501,18 @@
 "n": 10
 },
 {
+"key": "atsf_109",
+"road": "atsf",
+"ends": [
+"Matthie",
+"Cadiz"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
 "key": "atsf_107",
 "road": "kcmo",
 "ends": [
@@ -555,6 +545,18 @@
 ],
 "src": [
 "t66"
+],
+"n": 2
+},
+{
+"key": "atsf_110",
+"road": "atsf",
+"ends": [
+"Winfield (Main St.)",
+"Cherryvale"
+],
+"src": [
+"t23"
 ],
 "n": 2
 },
@@ -796,21 +798,10 @@
 ],
 "src": [
 "t45",
-"t77"
+"t77",
+"t78"
 ],
-"n": 4
-},
-{
-"key": "atsf_064",
-"road": "atsf",
-"ends": [
-"Cushing",
-"Guthrie"
-],
-"src": [
-"t50"
-],
-"n": 2
+"n": 6
 },
 {
 "key": "atsf_065",
@@ -921,6 +912,18 @@
 "n": 2
 },
 {
+"key": "atsf_111",
+"road": "atsf",
+"ends": [
+"Ripley",
+"Guthrie"
+],
+"src": [
+"t50"
+],
+"n": 2
+},
+{
 "key": "atsf_074",
 "road": "atsf",
 "ends": [
@@ -941,6 +944,18 @@
 ],
 "src": [
 "t102"
+],
+"n": 2
+},
+{
+"key": "atsf_112",
+"road": "atsf",
+"ends": [
+"Winfield (Main St.)",
+"Wichita"
+],
+"src": [
+"t23"
 ],
 "n": 2
 },
@@ -1041,18 +1056,6 @@
 "n": 2
 },
 {
-"key": "atsf_083",
-"road": "atsf",
-"ends": [
-"Ada",
-"Pauls Valley"
-],
-"src": [
-"t78"
-],
-"n": 2
-},
-{
 "key": "atsf_084",
 "road": "atsf",
 "ends": [
@@ -1087,6 +1090,18 @@
 "t43"
 ],
 "n": 4
+},
+{
+"key": "atsf_113",
+"road": "atsf",
+"ends": [
+"Byars",
+"Ada"
+],
+"src": [
+"t78"
+],
+"n": 2
 },
 {
 "key": "atsf_087",
@@ -1147,6 +1162,18 @@
 "t17v"
 ],
 "n": 2
+},
+{
+"key": "atsf_114",
+"road": "atsf",
+"ends": [
+"Cherryvale",
+"Coffeyville"
+],
+"src": [
+"t23"
+],
+"n": 4
 },
 {
 "key": "atsf_092",
@@ -3639,8 +3666,8 @@
 "SP_SAN_DIEGO_CA": {
 "name": "San Diego, Calif.",
 "p": [
--117.170143,
-32.716452
+-117.170158,
+32.716877
 ]
 },
 "ATSF_SEDGWICK_KS": {

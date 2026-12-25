@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 112 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=motor
+#train col=c1 num=13 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Winfield (Main St.), Kan.|ATSF_WINFIELD_MAIN_ST_KS",1,E,2.00p,6.20p
+12.8,"Udall, Kan.|ATSF_UDALL_KS",0,E,f2.20p,f5.56p
+22.8,"Mulvane, Kan.|ATSF_MULVANE_KS",0,E,2.37p,5.41p
+27.7,"Derby, Kan.|ATSF_DERBY_KS",0,E,f2.42p,f5.31p
+38.4,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,3.00p,5.15p

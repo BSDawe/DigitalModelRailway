@@ -40,6 +40,7 @@
 @code S
 @ap p
 @end p
+@change M86-85 M86 | Byars | M85
 @tz C
 0 | Ada | 6.40
 12.6 | Vanoss | f7.30
@@ -54,6 +55,7 @@
 @code S
 @ap p
 @end p
+@change M86-85 M86 | Byars | M85
 @tz C
 0 | Ada | 5.10
 12.6 | Vanoss | f4.19

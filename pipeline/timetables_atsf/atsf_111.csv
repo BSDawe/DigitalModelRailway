@@ -1,0 +1,10 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 111 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=87 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=88 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Ripley, Okla.|ATSF_RIPLEY_OK",1,E,8.40p,2.45a
+10.0,"Perkins, Okla.|ATSF_PERKINS_OK",0,E,9.15p,2.00a
+16.4,"Goodnight, Okla.|ATSF_GOODNIGHT_OK",0,E,f9.35p,f1.40a
+21.7,"Coyle, Okla.|ATSF_COYLE_OK",0,E,9.55p,1.20a
+26.5,"Pleasant Valley, Okla.|ATSF_PLEASANT_VALLEY_OK",0,E,f10.10p,f1.01a
+39.9,"Guthrie, Okla.|ATSF_GUTHRIE_OK",1,E,11.00p,12.15a

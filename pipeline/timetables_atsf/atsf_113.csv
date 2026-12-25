@@ -1,0 +1,8 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 113 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=86 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Byars, Okla.|ATSF_BYARS_OK",1,E,4.25p,9.25p
+8.6,"Stratford, Okla.|ATSF_STRATFORD_OK",0,E,4.56p,8.53p
+15.3,"Vanoss, Okla.|ATSF_VANOSS_OK",0,E,f5.19p,f8.30p
+27.9,"Ada, Okla.|ATSF_ADA_OK",1,E,6.10p,7.40p

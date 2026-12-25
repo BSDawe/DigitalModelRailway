@@ -53,60 +53,60 @@
 # Table 23: X1 is headed "114-13-14", X2 is headed "13-14-113"
 
 @table t23s Coffeyville - Wichita
-@cols M74 114-13-14
-@days daily daily
-@start 7.30p 10.00a
-@end p p
-@note motor 114-13-14
+@cols M74 114 13 14
+@days daily daily daily daily
+@start 7.30p 10.00a 10.33a 1.00p
+@end p a p p
+@note motor 114 13 14
 @section A C
-0.0 | Coffeyville | 7.30 10.00
-8.3 | Liberty | 7.50 10.12
-16.6 | Cherryvale ar | 8.05 10.25
-16.6 | Cherryvale lv | . 10.33
-26.3 | Independence | . 10.50
-39.0 | Elk City | . 11.07
-45.4 | Oak Valley | . f11.15
-50.7 | Longton | . 11.22
-56.5 | Elk Falls | . 11.31
-63.2 | Moline | . 11.42
-71.6 | Grenola | . 11.55
-78.0 | Grand Summit | . f12.11
-86.3 | Cambridge | . 12.22
-91.6 | Burden | . 12.33
-99.5 | New Salem | . f12.46
-107.9 | Winfield (Main St.) | . 1.00
-120.7 | Udall | . f1.20
-130.7 | Mulvane | . 1.37
-135.6 | Derby | . f1.42
-146.3 | Wichita | . 2.00
+0.0 | Coffeyville | 7.30 10.00 . .
+8.3 | Liberty | 7.50 10.12 . .
+16.6 | Cherryvale ar | 8.05 10.25 . .
+16.6 | Cherryvale lv | . . 10.33 .
+26.3 | Independence | . . 10.50 .
+39.0 | Elk City | . . 11.07 .
+45.4 | Oak Valley | . . f11.15 .
+50.7 | Longton | . . 11.22 .
+56.5 | Elk Falls | . . 11.31 .
+63.2 | Moline | . . 11.42 .
+71.6 | Grenola | . . 11.55 .
+78.0 | Grand Summit | . . f12.11 .
+86.3 | Cambridge | . . 12.22 .
+91.6 | Burden | . . 12.33 .
+99.5 | New Salem | . . f12.46 .
+107.9 | Winfield (Main St.) | . . 1.00 1.00
+120.7 | Udall | . . . f1.20
+130.7 | Mulvane | . . . 1.37
+135.6 | Derby | . . . f1.42
+146.3 | Wichita | . . . 2.00
 
 @table t23n Wichita - Coffeyville
-@cols 13-14-113 M73
-@days daily daily
-@start 4.15p 2.50a
-@end p a
-@note motor 13-14-113
+@cols 13 14 113 M73
+@days daily daily daily daily
+@start 4.15p 5.20p 8.10p 2.50a
+@end p p p a
+@note motor 13 14 113
 @section A C
-0.0 | Wichita | 4.15 .
-10.7 | Derby | f4.31 .
-15.6 | Mulvane | 4.41 .
-25.6 | Udall | f4.56 .
-38.4 | Winfield (Main St.) | 5.20 .
-46.8 | New Salem | 5.35 .
-54.7 | Burden | 5.47 .
-60.0 | Cambridge | 5.57 .
-68.3 | Grand Summit | f6.13 .
-74.7 | Grenola | 6.26 .
-83.1 | Moline | 6.41 .
-89.8 | Elk Falls | 6.52 .
-95.6 | Longton | 7.01 .
-100.9 | Oak Valley | 7.10 .
-107.3 | Elk City | 7.22 .
-120.0 | Independence | 7.45 .
-129.7 | Cherryvale ar | 8.05 .
-129.7 | Cherryvale lv | 8.10 2.50
-138.0 | Liberty | 8.22 -
-146.3 | Coffeyville | 8.45 3.30
+0.0 | Wichita | 4.15 . . .
+10.7 | Derby | f4.31 . . .
+15.6 | Mulvane | 4.41 . . .
+25.6 | Udall | f4.56 . . .
+38.4 | Winfield (Main St.) | 5.20 5.20 . .
+46.8 | New Salem | . 5.35 . .
+54.7 | Burden | . 5.47 . .
+60.0 | Cambridge | . 5.57 . .
+68.3 | Grand Summit | . f6.13 . .
+74.7 | Grenola | . 6.26 . .
+83.1 | Moline | . 6.41 . .
+89.8 | Elk Falls | . 6.52 . .
+95.6 | Longton | . 7.01 . .
+100.9 | Oak Valley | . 7.10 . .
+107.3 | Elk City | . 7.22 . .
+120.0 | Independence | . 7.45 . .
+129.7 | Cherryvale ar | . 8.05 . .
+129.7 | Cherryvale lv | . . 8.10 2.50
+138.0 | Liberty | . . 8.22 -
+146.3 | Coffeyville | . . 8.45 3.30
 
 @table t25s Emporia - Winfield
 @cols 25

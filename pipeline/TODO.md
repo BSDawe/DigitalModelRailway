@@ -42,7 +42,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Nickel Plate: 95th Street - Grand Crossing, Chicago (3 miles, dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
-  El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot. San Diego: the San Diego & Arizona Eastern's station is 1.1 km from Union Depot.
+  El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
 - [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: Dyer - Hammond - State Line (straight), New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -79,8 +79,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
 
 ## Confirm (built one way meanwhile)
-- [ ] Santa Fe: trains printed "Motor" are drawn as motor trains. Trains with two numbers in the condensed tables (15-47, 11-211, 11-111, 48-4, 212-12, 1-5, 23-9 ...) are drawn as two trains with a change at Kansas City or Newton, as the numbered tables print them. No. 42 has
-  no westbound partner in the tables. Nos. 77 and 78 are taken to start and end at Fort Worth (Table 73 is headed 112-77 and 78-111).
+- [ ] Santa Fe: No. 42 has no westbound partner in the tables. Nos. 77 and 78 are taken to start and end at Fort Worth (Table 73 is headed 112-77 and 78-111). Nos. 13 and 14 (Table 23) are taken to change at Winfield.
+- [ ] C.N. Table 29: does 262 (printed "262-5") go on from New Glasgow or Stellarton as No. 5?
 - [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).
 - [ ] Norfolk & Western: the local service Radford - Walton that meets Nos. 15 and 16 (no bus sign) is drawn as trains. Its colour, dark maroon, is Claude's pick. Nickel Plate Nos. 5 - 8 carried through cars to Hoboken over the Lackawanna: not joined.

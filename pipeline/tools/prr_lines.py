@@ -145,7 +145,8 @@ for k, t in T.items():
                 continue
             calls.append(x)
         if sum(x['a'] is not None for x in calls) < 2: continue
-        C.append(dict(t=k, b=b, col=num, num=num, days=dset(t['days'][i]), calls=calls, aux=aux, name=t['names'].get(num, ''), ends=[station(b, strip(t['rows'][j]['st'])) for j in (0, -1)] if PP.SYS == 'bo' else None))
+        z0 = next(x['a'] for x in calls if x['a'] is not None) // 1440      # printed in Central time after 11 p.m. (Mountain 10, Pacific 9): already the next day on the Eastern clock the CSVs keep, so its days move on by one (V514)
+        C.append(dict(t=k, b=b, col=num, num=num, days=frozenset((d + z0) % 7 for d in dset(t['days'][i])), calls=calls, aux=aux, name=t['names'].get(num, ''), ends=[station(b, strip(t['rows'][j]['st'])) for j in (0, -1)] if PP.SYS == 'bo' else None))
 # ------------------------------------------------ the same number meeting at a station: one train
 by = collections.defaultdict(list)
 for c in C: by[(c['num'] + '|' + c['t'] if c['t'] in UNLINK else c['num'] if PP.SYS != 'prr' else c['num'].split('-')[0]) if not c['aux'] else c['num'].split('-')[0]].append(c)

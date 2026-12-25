@@ -3,12 +3,14 @@
 #train col=c1 num=306 dir=up days="ex Sun" kind=motor
 #train col=c2 num=301 dir=down days="Mon,Wed,Fri" kind=mixed
 #train col=c3 num=302 dir=up days="Tue,Thu,Sat" kind=mixed
-mile,station,principal,tz,c0,c1,c2,c3
-0.0,"Shawnee, Okla.|ATSF_SHAWNEE_OK",1,E,1.20p,10.10a,,
-1.7,"South Shawnee, Okla.|ATSF_SOUTH_SHAWNEE_OK",1,E,1.25p,10.02a,,
-4.2,"Tecumseh, Okla.|ATSF_TECUMSEH_OK",0,E,f1.32p,f9.56a,,
-30.1,"Wanette, Okla.|ATSF_WANETTE_OK",0,E,2.21p,9.05a,,
-37.1,"Byars, Okla.|ATSF_BYARS_OK",0,E,2.35p,8.54a,,
-52.1,"Pauls Valley, Okla.|ATSF_PAULS_VALLEY_OK",1,E,ar 3.08p / lv 3.12p,ar 8.15a / lv 8.20a,1.40p,2.45p
-64.7,"Maysville, Okla.|ATSF_MAYSVILLE_OK",0,E,3.40p,7.47a,2.30p,1.55p
-76.0,"Lindsay, Okla.|ATSF_LINDSAY_OK",1,E,4.10p,7.20a,3.25p,1.15p
+#train col=c4 num=85 dir=down days="ex Sun" kind=mixed
+#train col=c5 num=86 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Shawnee, Okla.|ATSF_SHAWNEE_OK",1,E,1.20p,10.10a,,,,
+1.7,"South Shawnee, Okla.|ATSF_SOUTH_SHAWNEE_OK",1,E,1.25p,10.02a,,,,
+4.2,"Tecumseh, Okla.|ATSF_TECUMSEH_OK",0,E,f1.32p,f9.56a,,,,
+30.1,"Wanette, Okla.|ATSF_WANETTE_OK",0,E,2.21p,9.05a,,,,
+37.1,"Byars, Okla.|ATSF_BYARS_OK",0,E,2.35p,8.54a,,,9.30p,4.20p
+52.1,"Pauls Valley, Okla.|ATSF_PAULS_VALLEY_OK",1,E,ar 3.08p / lv 3.12p,ar 8.15a / lv 8.20a,1.40p,2.45p,10.05p,3.50p
+64.7,"Maysville, Okla.|ATSF_MAYSVILLE_OK",0,E,3.40p,7.47a,2.30p,1.55p,,
+76.0,"Lindsay, Okla.|ATSF_LINDSAY_OK",1,E,4.10p,7.20a,3.25p,1.15p,,

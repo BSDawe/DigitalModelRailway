@@ -5366,3 +5366,16 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - Claude's choices, to confirm: 10 minutes to change; the walking and cross-town times; the time zone boundaries; connections by bus are not offered, as buses are not on the map.
 - tools/check_planner.js: 900 random pairs, no journey that cannot be ridden, none beaten by a second search written another way.
 - Seen on the way, not changed: a CN station on the Gaspe line (-65.5, 48.1) is named "Bonaventure Station, Montreal": it is Bonaventure, Que.
+
+## Version 514
+
+24 December 2026 (Brendan: "I generally read motor as motor train. Double numbers are generally multiple trains, though in some cases they are the same train over two railways. Fix the gaspe"; "the station in San Diego is a Santa Fe owned station and is also served by the SP/SD&AE").
+
+- Bonaventure, Que., on the Gaspe line has its own name again (station_names.py gave it Montreal's Bonaventure Station).
+- San Diego: one station, the Santa Fe's, at Brendan's point (32.717059, -117.170028); the San Diego & Arizona Eastern's trains run on to it over the Santa Fe's track (traces/sp/san_diego_atsf.geojson).
+- "Motor" printed = a motor train. All the railways' notes were searched for it: the S.P.'s 381 / 382 (Globe - Bowie) and 309 / 310 (Kenedy - Houston, black square) were not drawn so, and now are.
+- Columns headed by several numbers are cut where the number changes, each train under its own number and joined to the next (tools/atsf_gen/gen.py '@change', real_ends.NUM_JOINS): Santa Fe 170 - 117 and 118 - 181 (Matthie), 114 - 13 - 14 and 13 - 14 - 113
+  (Cherryvale; Winfield inferred, not printed), 80 - 87 and 88 - 79 (Ripley), 86 - 85 (Byars); C.N. 124 - 263 (New Glasgow) and 262 (printed 262-5; whether it goes on as No. 5 is not known).
+- A mistake in the days: a train printed to leave after 11 p.m. Central on some days only was drawn a day early (tools/prr_lines.py kept the printed day on the Eastern clock): the Pennsylvania's 44 and 144 from Chicago (11.45 p.m.) and the Santa Fe's mixed trains 88 from Guthrie and 26 from Blythe put right.
+- "The super chief seems to turn into the texas chief somewhere?" (Brendan): the timetables were right, but the page let go of a chosen train when the day turned over at 3 a.m. Pacific, just as the Super Chief comes into Newton ten minutes behind the Texas Chief.
+  A chosen or followed train now carries on over the change of day (page_template.html, frame()).

@@ -2,8 +2,30 @@
 import glob, os, re, sys, tempfile
 D = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(D, '..', '..'); OUT = os.path.join(H, 'timetables_atsf', 'src'); sys.path.insert(0, os.path.join(H, 'tools'))
 DAY = dict(D='daily', S='exSun', X='exSat', R='exMon', U='Mon,Tue,Wed,Thu,Fri', N='Sun', K='Sat', H='Mon', I='Tue', W='Wed', J='Thu', F='Fri', A='Mon,Wed,Fri', B='Tue,Thu,Sat')
+def change(t, v, fn):
+    """'@change M88-79 M88 | Ripley | M79:R': a column headed by several numbers is several trains (Brendan, 24 Dec 2026): cut where the number changes (':R': other days from there, for a piece that starts after midnight); real_ends.NUM_JOINS joins them."""
+    old, *w = v.split(' ', 1); w = w[0].split(' | '); nums = [x.partition(':')[0] for x in w[::2]]; days = [x.partition(':')[2] for x in w[::2]]; at = w[1::2]; i = t['cols'].index(old); R = t['rows'][::-1] if t['up'] else t['rows']
+    base = lambda s: re.sub(r' (ar|lv)$', '', s); new = [['.'] * len(nums) for _ in R]; j = 0; clock = {}; prev = None; h = 0
+    for k, (z, m, st, c) in enumerate(R):
+        x = c[i]; q = re.sub(r'^[^\d]*', '', x)
+        if q:                                                     # the hour, for each piece's a. or p.
+            a = (int(q.split('.')[0]) % 12) * 60 + int(q.split('.')[1]) - {'C': 0, 'M': -60, 'P': -120}[z]
+            if prev is None: h = a + 720 * (t['ap'].split()[i] == 'p')
+            else: h += (a - prev) % 720
+            prev = a; clock[k] = 'ap'[((h + {'C': 0, 'M': -60, 'P': -120}[z]) // 720) % 2]
+        new[k][j] = x
+        if j < len(at) and base(st) == at[j] and not (k + 1 < len(R) and base(R[k + 1][2]) == at[j]):      # the last row of the place where the number changes: the next train leaves here
+            j += 1; new[k][j] = x
+            if st.endswith(' lv'): new[k][j - 1] = '.'
+    assert j == len(at), (fn, t['key'], v, 'change not found'); ap = [next(clock[k] for k in range(len(R)) if new[k][q] not in '-.') for q in range(len(nums))]; en = [[clock[k] for k in range(len(R)) if new[k][q] not in '-.'][-1] for q in range(len(nums))]
+    put = lambda key, L: t.__setitem__(key, ' '.join((w := t[key].split())[:i] + L + w[i + 1:]))
+    put('code', [d or t['code'].split()[i] for d in days]); put('ap', ap)
+    if t.get('end'): put('end', en)
+    if t.get('motor'): t['motor'] = re.sub(rf'(?<!\S){re.escape(old)}(?!\S)', ' '.join(nums), t['motor'])
+    t['cols'][i:i + 1] = nums; new = new[::-1] if t['up'] else new; t['rows'] = [(z, m, st, c[:i] + n + c[i + 1:]) for (z, m, st, c), n in zip(t['rows'], new)]
 def flush(t, out, fn):
     if t.get('off'): return                                       # '@off': a block kept for the record, not used
+    if t.get('change'): change(t, t['change'], fn)
     if t.get('skip'):                                             # '@skip 79 M80': columns printed whole in another table
         K = [i for i, c in enumerate(t['cols']) if c not in t['skip'].split()]
         for k in ('code', 'ap', 'end'):

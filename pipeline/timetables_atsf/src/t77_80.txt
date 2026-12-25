@@ -35,30 +35,30 @@
 # Table 77. 301: sign a (Monday, Wednesday, Friday) before 12.40 at Pauls Valley; 302: sign c (Tuesday, Thursday, Saturday) before 12.15 at Lindsay.
 
 @table t78s Ada and Pauls Valley
-@cols M86-85
-@days exSun
-@start 6.40p
-@end p
+@cols M86 M85
+@days exSun exSun
+@start 6.40p 8.30p
+@end p p
 @section A C
-0.0 | Ada | 6.40
-12.6 | Vanoss | f7.30
-19.3 | Stratford | 7.53
-27.9 | Byars ar | 8.25
-27.9 | Byars lv | 8.30
-42.9 | Pauls Valley | 9.05
+0.0 | Ada | 6.40 .
+12.6 | Vanoss | f7.30 .
+19.3 | Stratford | 7.53 .
+27.9 | Byars ar | 8.25 .
+27.9 | Byars lv | . 8.30
+42.9 | Pauls Valley | . 9.05
 
 @table t78n Pauls Valley and Ada
-@cols M86-85
-@days exSun
-@start 2.50p
-@end p
+@cols M86 M85
+@days exSun exSun
+@start 2.50p 3.25p
+@end p p
 @section A C
-0.0 | Pauls Valley | 2.50
-15.0 | Byars ar | 3.20
-15.0 | Byars lv | 3.25
-23.6 | Stratford | 3.56
-30.3 | Vanoss | f4.19
-42.9 | Ada | 5.10
+0.0 | Pauls Valley | 2.50 .
+15.0 | Byars ar | 3.20 .
+15.0 | Byars lv | . 3.25
+23.6 | Stratford | . 3.56
+30.3 | Vanoss | . f4.19
+42.9 | Ada | . 5.10
 # Table 78. Both columns are headed 86-85, Mixed: the number changes at Byars (Table 77 has 85 Byars - Pauls Valley and 86 Pauls Valley - Byars), so Ada - Byars runs as 86 and Byars - Ada as 85.
 # Table 78, doubtful: Pauls Valley, 86-85 up: the dagger before 2.50 is worn and could be taken for a 1 (12.50); read as except Sunday, 2.50 p.m.: Table 77 clearly has the dagger and 2.50 for 86.
 

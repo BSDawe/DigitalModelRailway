@@ -18,11 +18,11 @@
 #train col=c16 num=43 dir=up days="daily" kind=passenger
 #train col=c17 num=52 dir=down days="daily" kind=passenger name="The Fort Pitt"
 #train col=c18 num=62 dir=down days="daily" kind=passenger name="The Golden Triangle"
-#train col=c19 num=44 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
+#train col=c19 num=44 dir=down days="ex Sun" kind=passenger
 #train col=c20 num=123 dir=up days="Sun" kind=passenger
 #train col=c21 num=113 dir=up days="ex Sun" kind=passenger
 #train col=c22 num=63 dir=up days="daily" kind=passenger name="The Golden Triangle"
-#train col=c23 num=144 dir=down days="Sat" kind=passenger
+#train col=c23 num=144 dir=down days="Sun" kind=passenger
 #train col=c24 num=200 dir=down days="daily" kind=passenger name="The Southland, Mid-City Express"
 #train col=c25 num=14 dir=down days="daily" kind=passenger name="The Detroit Arrow"
 #train col=c26 num=8 dir=down days="daily" kind=passenger name="The Red Bird"

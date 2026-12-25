@@ -15,7 +15,8 @@ up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lin
 split = up_lines.split
 ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='B22234', pfx='SP')
 dms = lambda d, m, s: d + m / 60 + s / 3600
-HAND = {('nogales', 'AZ'): (-dms(110, 56, 31.23), dms(31, 19, 59.07), 'Nogales, Ariz., the SP station near the border (Brendan, 15 Dec 2026)', 300),
+HAND = {('san diego', 'CA'): (-117.170028, 32.717059, 'San Diego: the Santa Fe station, used by the San Diego & Arizona Eastern too (Brendan, 24 Dec 2026)', 300),
+        ('nogales', 'AZ'): (-dms(110, 56, 31.23), dms(31, 19, 59.07), 'Nogales, Ariz., the SP station near the border (Brendan, 15 Dec 2026)', 300),
         ('shreveport union station', 'LA'): (-93.755141, 32.497117, 'Shreveport Union Station (Cotton Belt, SP (T&NO), KCS, L&A, IC; Brendan, 15 Dec 2026), by the IC track', 300),
         ('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
         ('dallas union station', 'TX'): (-dms(96, 48, 26.91), dms(32, 46, 33.84), 'Dallas Union Terminal (Union Terminal Co.; SP, T&P, MKT, Frisco, Santa Fe, Rock Island, Burlington, Cotton Belt) (Brendan, 3 Dec 2026)', 500),
@@ -101,6 +102,7 @@ def _graph():
             for f in T('sp', fn): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp')
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
+        for f in T('sp', 'san_diego_atsf.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # the Santa Fe's track into its San Diego station (Brendan, 24 Dec 2026)
         for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for f in T('spm', 'spm_mexlist.geojson'):                    # the Southern Pacific of Mexico (MexList, Lowell G. McManus; tools/spm_import.py)
             if not f['properties'].get('est'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')     # (the Oso branch placeholder: replaced by Brendan's Quila - Eldorado trace)

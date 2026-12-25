@@ -55,6 +55,7 @@
 @ap p a
 @end p p
 @motor 114-13-14
+@change 114-13-14 114 | Cherryvale | 13 | Winfield (Main St.) | 14
 @tz C
 0 | Coffeyville | 7.30 10.00
 8.3 | Liberty | 7.50 10.12
@@ -83,6 +84,7 @@
 @ap p a
 @end p a
 @motor 13-14-113
+@change 13-14-113 13 | Winfield (Main St.) | 14 | Cherryvale | 113
 @tz C
 0 | Coffeyville | 8.45 3.30
 8.3 | Liberty | 8.22 -

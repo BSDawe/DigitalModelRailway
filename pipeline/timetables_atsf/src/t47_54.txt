@@ -79,34 +79,34 @@
 100.7 | Rincon | 10.40
 
 @table t50s Cushing - Guthrie
-@cols M80-87
-@days exSun
-@start 7.00p
-@end p
+@cols M80 M87
+@days exSun exSun
+@start 7.00p 7.40p
+@end p p
 @section A C
-0.0 | Cushing | 7.00
-6.4 | Amabel | f7.20
-10.6 | Ripley | 7.40
-20.6 | Perkins | 8.15
-27.0 | Goodnight | f8.35
-32.3 | Coyle | 8.55
-37.1 | Pleasant Valley | f9.10
-50.5 | Guthrie | 10.00
+0.0 | Cushing | 7.00 .
+6.4 | Amabel | f7.20 .
+10.6 | Ripley | 7.40 7.40
+20.6 | Perkins | . 8.15
+27.0 | Goodnight | . f8.35
+32.3 | Coyle | . 8.55
+37.1 | Pleasant Valley | . f9.10
+50.5 | Guthrie | . 10.00
 
 @table t50n Guthrie - Cushing
-@cols M88-79
-@days exSun
-@start 11.15p
-@end a
+@cols M88 M79
+@days exSun exMon
+@start 11.15p 1.45a
+@end a a
 @section A C
-0.0 | Guthrie | 11.15
-13.4 | Pleasant Valley | f12.01
-18.2 | Coyle | 12.20
-23.5 | Goodnight | f12.40
-29.9 | Perkins | 1.00
-39.9 | Ripley | 1.45
-44.1 | Amabel | f1.55
-50.5 | Cushing | 2.15
+0.0 | Guthrie | 11.15 .
+13.4 | Pleasant Valley | f12.01 .
+18.2 | Coyle | 12.20 .
+23.5 | Goodnight | f12.40 .
+29.9 | Perkins | 1.00 .
+39.9 | Ripley | 1.45 1.45
+44.1 | Amabel | . f1.55
+50.5 | Cushing | . 2.15
 
 @table t51s Drumright - Cushing
 @cols M60

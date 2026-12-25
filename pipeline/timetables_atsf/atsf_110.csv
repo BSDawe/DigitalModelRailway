@@ -1,0 +1,17 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 110 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=motor
+#train col=c1 num=13 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Winfield (Main St.), Kan.|ATSF_WINFIELD_MAIN_ST_KS",1,E,6.20p,2.00p
+8.4,"New Salem, Kan.|ATSF_NEW_SALEM_KS",0,E,6.35p,f1.46p
+16.3,"Burden, Kan.|ATSF_BURDEN_KS",0,E,6.47p,1.33p
+21.6,"Cambridge, Kan.|ATSF_CAMBRIDGE_KS",0,E,6.57p,1.22p
+29.9,"Grand Summit, Kan.|ATSF_GRAND_SUMMIT_KS",0,E,f7.13p,f1.11p
+36.3,"Grenola, Kan.|ATSF_GRENOLA_KS",0,E,7.26p,12.55p
+44.7,"Moline, Kan.|ATSF_MOLINE_KS",0,E,7.41p,12.42p
+51.4,"Elk Falls, Kan.|ATSF_ELK_FALLS_KS",0,E,7.52p,12.31p
+57.2,"Longton, Kan.|ATSF_LONGTON_KS",0,E,8.01p,12.22p
+62.5,"Oak Valley, Kan.|ATSF_OAK_VALLEY_KS",0,E,8.10p,f12.15p
+68.9,"Elk City, Kan.|ATSF_ELK_CITY_KS",0,E,8.22p,12.07p
+81.6,"Independence, Kan.|ATSF_INDEPENDENCE_KS",1,E,8.45p,11.50a
+91.3,"Cherryvale, Kan.|ATSF_CHERRYVALE_KS",1,E,9.05p,11.33a
