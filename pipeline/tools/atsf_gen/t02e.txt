@@ -1,0 +1,139 @@
+# MILES: the eastbound page prints none. These are the printed miles of the westbound page of Table 2 (t02w.txt), turned round: Dodge City = 0, each block by its own way (t02e by Great Bend and Topeka, t02e_b by St. John and the Ottawa Cut-off).
+# Santa Fe, Official Guide May 1948, Table 2 - DODGE CITY, NEWTON AND KANSAS CITY. Dated April 4, 1948. Central Standard time. Read down.
+@table t02e Dodge City - Great Bend - Hutchinson - Newton - Emporia - Topeka - Holliday - Kansas City
+@cols 12 4 2 128 52 M56
+@code D D D D S N
+@ap a a p p p p
+@end p p p a p p
+@motor 52
+@name 12 The Chicagoan
+@name 4 California Limited
+@name 2 The Scout
+@tz C
+0.0 | Dodge City | . 9.50 . 7.50 . .
+7.8 | Wright | . - . f8.02 . .
+16.4 | Spearville | . - . 8.12 . .
+22.2 | Bellefont | . - . f8.19 . .
+27.8 | Offerle | . - . 8.30 . .
+35.8 | Kinsley ar | . f10.35 . 8.45 . .
+35.8 | Kinsley lv | . f10.35 . 8.45 . .
+50.0 | Garfield | . - . f9.03 . .
+60.7 | Larned | . 11.12 . 9.20 . .
+69.5 | Pawnee Rock | . - . f9.30 . .
+83.0 | Great Bend | . 11.50 . 9.55 . .
+93.1 | Ellinwood | . f12.10 . 10.15 . .
+103.5 | Raymond | . - . f10.33 . .
+109.6 | Alden | . - . f10.43 . .
+115.8 | Sterling | . f12.47 . 10.56 . .
+123.9 | Nickerson | . - . 11.07 . .
+134.5 | Hutchinson ar | . 1.25 . 11.30 . .
+134.5 | Hutchinson lv | . 1.25 . 11.30 . .
+148.4 | Burrton | . - . 11.58 . .
+157.9 | Halstead | . f1.58 . 12.10 . .
+167.4 | Newton ar | . 2.15 . 12.25 . .
+167.4 | Newton lv | 10.35 2.40 6.10 3.30 . .
+174.2 | Walton | - - - - . .
+184.2 | Peabody | - f3.07 - f3.52 . .
+195.6 | Florence | - 3.20 - 4.06 . .
+201.8 | Cedar Point | - - - - . .
+206.9 | Clements | - - - - . .
+214.2 | Elmdale | - - - - . .
+220.8 | Strong City | - f3.50 - 4.40 4.08 4.56
+229.1 | Saffordville | - - - - 4.21 5.13
+240.4 | Emporia ar | 11.40 4.20 7.25 5.10 4.35 5.40
+240.4 | Emporia lv | 11.40 4.25 7.30 5.30 . .
+255.9 | Reading | - - - 6.00 . .
+267.5 | Osage City | - f5.02 - 6.19 . .
+275.7 | Burlingame | - f5.13 - 6.31 . .
+281.0 | Scranton | - - - 6.41 . .
+284.7 | Carbondale | - - - 6.48 . .
+295.2 | Pauline | - - - f7.05 . .
+301.7 | Topeka ar | 12.45 5.50 8.40 7.15 . .
+301.7 | Topeka lv | 12.45 6.00 8.45 7.25 . .
+306.0 | Tecumseh | - - - 7.32 . .
+316.9 | Lecompton | - - - 7.45 . .
+327.8 | Lawrence | 1.12 6.50 9.20 8.02 . .
+335.2 | Eudora | - - - 8.17 . .
+343.2 | De Soto | - - - 8.31 . .
+354.4 | Holliday ar | - - - 8.46 . .
+354.4 | Holliday lv | - - - 8.46 . .
+357.6 | Morris | - - - f8.52 . .
+363.3 | Kansas City, Kan. (Arg. Sta.) | - - - 9.02 . .
+367.5 | Kansas City ar | 2.00 8.00 10.15 9.15 . .
+
+@table t02e_b Dodge City - St. John - Hutchinson - Newton - Emporia - Ottawa Jct. - Holliday - Kansas City
+@cols 28 24 10 18 68 22 20 16
+@code D D D D D D D D
+@ap a a p a a p p p
+@end a a a a a p a a
+@motor 68
+@name 28 The Antelope
+@name 24 The Grand Canyon
+@name 10 Centennial State
+@name 18 The Super Chief
+@name 22 El Capitan
+@name 20 The Chief
+@name 16 Texas Chief
+@tz C
+0.0 | Dodge City | . . 10.35 n12.58 . 6.23 8.57 .
+7.8 | Wright | . . - - . - - .
+16.4 | Spearville | . . - - . - - .
+22.2 | Bellefont | . . - - . - - .
+27.8 | Offerle | . . - - . - - .
+35.8 | Kinsley ar | . . - - . - - .
+35.8 | Kinsley lv | . . - - 6.00 - - .
+53.3 | Belpre | . . - - 6.28 - - .
+60.6 | Macksville | . . f11.47 - 6.38 - - .
+72.2 | St. John | . . f12.03 - 6.54 - - .
+81.2 | Stafford | . . f12.14 - 7.07 - - .
+87.1 | Zenith | . . - - f7.16 - - .
+91.8 | Sylvia | . . - - 7.25 - - .
+97.5 | Plevna | . . - - f7.35 - - .
+103.1 | Abbyville | . . - - f7.46 - - .
+109.3 | Partridge | . . - - f7.56 - - .
+120.2 | Hutchinson ar | . . 12.55 - 8.10 s7.57 10.42 .
+120.2 | Hutchinson lv | . . 12.55 - 8.15 s7.57 10.42 .
+134.1 | Burrton | . . - - f8.45 - - .
+143.6 | Halstead | . . - - f9.00 - - .
+153.1 | Newton ar | . . 1.50 n3.00 9.15 8.30 11.25 .
+153.1 | Newton lv | 2.45 3.10 . n3.05 . 8.35 11.30 10.10
+159.9 | Walton | - - . - . - - -
+169.9 | Peabody | - - . - . - - -
+181.3 | Florence | - - . - . - - -
+187.5 | Cedar Point | - - . - . - - -
+192.6 | Clements | - - . - . - - -
+199.9 | Elmdale | - - . - . - - -
+206.5 | Strong City | - - . - . - - -
+214.8 | Saffordville | - - . - . - - -
+226.1 | Emporia ar | 4.05 4.20 . - . - - 11.15
+226.1 | Emporia lv | 4.15 4.20 . - . - - 11.15
+236.9 | Neosho Rapids | - - . - . - - -
+244.8 | Lebo | - - . - . - - -
+266.8 | Quenemo | - - . - . - - -
+281.3 | Ottawa Jct. | 5.27 - . - . - - -
+293.1 | Wellsville | - - . - . - - -
+304.0 | Gardner | - - . - . - - -
+312.6 | Olathe | - - . - . - - -
+325.1 | Holliday ar | - - . - . - - -
+325.1 | Holliday lv | - - . - . - - -
+328.3 | Morris | - - . - . - - -
+334.0 | Kansas City, Kan. (Arg. Sta.) | - - . - . - - -
+338.2 | Kansas City ar | 6.50 6.30 . 5.55 . 11.25 2.40 1.10
+# SIGNS, complete: * Daily. Dagger: Daily, except Sunday (52). Section sign: Sunday only (56). a Stops to discharge paying passengers from Wichita and beyond. f Flag stop. z (a small letter, z or s) Stops to discharge paying passengers from beyond Chanute.
+# Black triangle: Stops to discharge paying passengers from Las Animas and beyond. Check mark: Stops to discharge paying passengers from Arizona and California points.
+# Black diamond (Ottawa, Ottawa Junction): Taxi service provided between Ottawa Junction and Ottawa for passengers making connections to or from points Ottawa Junction and south or to or from points intermediate Ottawa Junction-Lawrence or to or from points intermediate Ottawa Junction-Kansas City; checked baggage will not be handled via taxi-cab service.
+# Natural sign (here n): Operating stop only. Sharp sign (here s): Stops to receive paying passengers for Kansas City and beyond or discharge paying passengers from La Junta and beyond. Trident: Stops to discharge revenue passengers for south and west of Newton [so printed]. Black dot: Fred Harvey meal stop (seen at no train).
+# SIGN WITHOUT A TIME, written '-': No. 2 a at every station without a time, Walton - Kansas City, Kan.; No. 24 check mark at every station without a time, Walton - Kansas City, Kan., but the trident at Ottawa Junction; No. 10 triangle at every station without a time, Wright - Halstead;
+#   No. 4 sharp sign at Wright, Spearville, Bellefont, Offerle, Garfield, Pawnee Rock, Raymond, Alden, Nickerson (plain dashes at Burrton and from Newton on); No. 48 z at Olathe.
+# SIGN WITH A TIME: No. 18 n at Dodge City, Newton arr. and lve.: operating stops only, no passengers. No. 22 s at Hutchinson arr. and lve.
+# HEADINGS: 28-24, 212-12, 14-4, 48-4: written under the first number; the second is the train from Kansas City on.
+# No. 68 is in t02e_b: its times stand in the Kinsley - Belpre - St. John - Hutchinson rows (no "Via" printed). Nos. 52 and 56 run only Strong City - Emporia, common to both ways.
+# Ottawa has a row of its own between Quenemo and Ottawa Junction; Nos. 212, 14, 48 come from the south (Table 8) and start there; it is not on the way of the through trains (dots, '.').
+# Kinsley, Hutchinson, Emporia, Holliday: the rows of the other way are left out of each block; the page dots the trains there.
+# NOTES: 28: for schedule south of Newton, see Table 72; for connection west of Newton, see train No. 10; train No. 10 connects with train No. 28 at Newton. 24 and 2: for schedule beyond Newton, see Table 7. 12 and 16: for schedule south of Newton, see Table 72. 212, 14, 48: for schedule south of Ottawa, see Table 8.
+# 24 No extra fare. 18 Extra fare train, Lightweight Streamlined Standard Sleeping Cars only, for restrictions see note on page 942. 212 No extra fare, Lightweight Streamlined train. 12 Lightweight Streamlined train, Non extra fare train. 4 and 2 Non extra fare train.
+# 22 Lightweight Streamlined extra fare train, Chair Cars only, for restrictions see note on page 942. 20 Extra fare train, Lightweight Streamlined Standard Sleeping Cars only; for interstate passengers only, for restrictions see note on page 942. 16 Lightweight Streamlined train, Non extra fare train. "Mix" at 56.
+# LEFT OUT, the condensed foot, Kansas City lve. / Chicago arr.: 28 and 24 7.00a / 3.30p; 18 6.10a / 1.45p; 212 and 12 2.15p / 9.45p; 14, 4 and 48 9.00p / 7.30a; 2 10.45p / 8.45a; 22 11.40p / 7.15a; 20 2.55a / 11.30a; 16 1.30a / 9.00a.
+# No. 128 stands at Newton 12.25a - 3.30a, so printed.
+# DOUBTFUL: No. 28 Newton lve. 2.45a: the 4 is broken, only its right part printed (2.15 not excluded). Everything else is plain.
+# Nos. 212, 14 and 48 (Ottawa - Kansas City) are left out here: they are whole in Table 8 (the same times).

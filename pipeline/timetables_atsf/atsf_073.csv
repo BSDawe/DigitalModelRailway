@@ -1,0 +1,10 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 73 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=74 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lawrence, Kan.|ATSF_LAWRENCE_KS",1,E,5.00p,12.00p
+6.5,"Sibleyville, Kan.|ATSF_SIBLEYVILLE_KS",0,E,5.20p,11.40a
+9.7,"Vinland, Kan.|ATSF_VINLAND_KS",0,E,5.30p,11.30a
+15.4,"Baldwin, Kan.|ATSF_BALDWIN_KS",0,E,5.55p,11.15a
+26.2,"Ottawa Jct., Kan.|ATSF_OTTAWA_JCT_KS",0,E,6.20p,10.50a
+27.1,"Ottawa, Kan.|ATSF_OTTAWA_KS",1,E,6.25p,10.45a

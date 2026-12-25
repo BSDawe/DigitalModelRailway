@@ -1,0 +1,39 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 11 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=205 dir=down days="daily" kind=motor
+#train col=c1 num=206 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Somerville, Tex.|ATSF_SOMERVILLE_TX",1,E,6.20a,12.00a
+12.0,"Clay, Tex.|ATSF_CLAY_TX",0,E,6.41a,11.30p
+18.4,"Allenfarm, Tex.|ATSF_ALLENFARM_TX",0,E,f6.52a,f11.17p
+22.7,"Herrington, Tex.|ATSF_HERRINGTON_TX",0,E,f7.00a,f11.09p
+28.3,"Navasota, Tex.|ATSF_NAVASOTA_TX",1,E,7.14a,10.58p
+37.8,"Yarboro, Tex.|ATSF_YARBORO_TX",0,E,f7.34a,f10.37p
+40.6,"Stoneham, Tex.|ATSF_STONEHAM_TX",0,E,f7.39a,f10.32p
+43.6,"Plantersville, Tex.|ATSF_PLANTERSVILLE_TX",0,E,7.45a,10.26p
+49.1,"Bobville, Tex.|ATSF_BOBVILLE_TX",0,E,f7.56a,f10.15p
+50.1,"Dobbin, Tex.|ATSF_DOBBIN_TX",0,E,7.59a,10.12p
+55.7,"Montgomery, Tex.|ATSF_MONTGOMERY_TX",0,E,8.14a,9.57p
+62.5,"Keenan, Tex.|ATSF_KEENAN_TX",0,E,f8.28a,f9.39p
+65.4,"Honea, Tex.|ATSF_HONEA_TX",0,E,f8.34a,f9.34p
+74.1,"Conroe, Tex.|ATSF_CONROE_TX",1,E,8.55a,9.17p
+76.6,"Beach, Tex.|ATSF_BEACH_TX",0,E,f8.59a,f9.09p
+79.0,"Youens, Tex.|ATSF_YOUENS_TX",0,E,f9.03a,f9.04p
+81.1,"Waukegan, Tex.|ATSF_WAUKEGAN_TX",0,E,f9.06a,f9.00p
+85.0,"Timber, Tex.|ATSF_TIMBER_TX",0,E,f9.12a,f8.53p
+87.0,"Security, Tex.|ATSF_SECURITY_TX",0,E,f9.15a,f8.49p
+91.6,"Fostoria, Tex.|ATSF_FOSTORIA_TX",0,E,9.24a,8.41p
+96.9,"Cleveland, Tex.|ATSF_CLEVELAND_TX",1,E,9.35a,8.30p
+104.2,"Hightower, Tex.|ATSF_HIGHTOWER_TX",0,E,f9.47a,f8.17p
+107.4,"Rayburn, Tex.|ATSF_RAYBURN_TX",0,E,f9.52a,f8.11p
+113.0,"Romayor, Tex.|ATSF_ROMAYOR_TX",0,E,10.02a,8.01p
+116.0,"Milvid, Tex.|ATSF_MILVID_TX",0,E,f10.08a,f7.55p
+117.9,"Rye, Tex.|ATSF_RYE_TX",0,E,f10.11a,f7.52p
+119.7,"Fuqua, Tex.|ATSF_FUQUA_TX",0,E,f10.14a,f7.49p
+123.5,"Votaw, Tex.|ATSF_VOTAW_TX",0,E,10.21a,7.43p
+130.1,"Bragg, Tex.|ATSF_BRAGG_TX",0,E,f10.31a,f7.31p
+135.4,"Lelavale, Tex.|ATSF_LELAVALE_TX",0,E,f10.39a,f7.24p
+137.5,"Honey Island, Tex.|ATSF_HONEY_ISLAND_TX",0,E,10.43a,7.20p
+140.2,"Dies, Tex.|ATSF_DIES_TX",0,E,f10.47a,f7.16p
+145.2,"Kountze, Tex.|ATSF_KOUNTZE_TX",0,E,10.59a,7.07p
+154.1,"Silsbee, Tex.|ATSF_SILSBEE_TX",1,E,11.15a,6.50p
+175.1,"Beaumont, Tex.|ATSF_BEAUMONT_TX",1,E,12.05p,6.00p

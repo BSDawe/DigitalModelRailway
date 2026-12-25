@@ -1,0 +1,8 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 84 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=311 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Ardmore, Okla.|ATSF_ARDMORE_OK",1,E,9.00a
+10.2,"Lone Grove, Okla.|ATSF_LONE_GROVE_OK",0,E,f9.34a
+19.9,"Wilson, Okla.|ATSF_WILSON_OK",0,E,10.10a
+30.7,"Healdton, Okla.|ATSF_HEALDTON_OK",1,E,ar 10.47a / lv 11.10a
+41.8,"Ringling, Okla.|ATSF_RINGLING_OK",1,E,11.50a

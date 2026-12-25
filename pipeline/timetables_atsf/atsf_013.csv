@@ -1,0 +1,38 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 13 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=passenger
+#train col=c1 num=13 dir=up days="daily" kind=passenger
+#train col=c2 num=26 dir=down days="daily" kind=motor
+#train col=c3 num=25 dir=up days="daily" kind=motor
+#train col=c4 num=28 dir=down days="daily" kind=motor
+#train col=c5 num=27 dir=up days="daily" kind=motor
+#train col=c6 num=37 dir=up days="daily" kind=motor
+#train col=c7 num=29 dir=up days="daily" kind=motor
+#train col=c8 num=32 dir=down days="daily" kind=motor
+#train col=t10n_1x num= dir=down days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,t10n_1x
+0.0,"El Paso, Tex.|SP_EL_PASO_UNION_STATION_TX",1,E,1.10a,9.00a,,,,,,,,
+12.8,"Canutillo, Tex.|ATSF_CANUTILLO_TX",0,E,f1.35a,8.33a,,,,,,,,
+18.8,"La Tuna, Tex.|ATSF_LA_TUNA_TX",0,E,f1.46a,8.19a,,,,,,,,
+31.3,"Mesquite, N. Mex.|ATSF_MESQUITE_NM",0,E,f2.10a,f7.50a,,,,,,,,
+40.2,"Mesilla Park, N. Mex.|ATSF_MESILLA_PARK_NM",0,E,2.26a,7.31a,,,,,,,,
+42.7,"Las Cruces, N. Mex.|ATSF_LAS_CRUCES_NM",1,E,2.32a,7.25a,,,,,,,,
+48.3,"Dona Ana, N. Mex.|ATSF_DONA_ANA_NM",0,E,f2.43a,f7.12a,,,,,,,,
+51.7,"Hill, N. Mex.|ATSF_HILL_NM",0,E,f2.47a,f7.05a,,,,,,,,
+54.1,"Leasburg, N. Mex.|ATSF_LEASBURG_NM",0,E,f2.53a,f7.01a,,,,,,,,
+59.1,"Radium Springs, N. Mex.|ATSF_RADIUM_SPRINGS_NM",0,E,f3.01a,f6.51a,,,,,,,,
+67.9,"Tonuco, N. Mex.|ATSF_TONUCO_NM",0,E,f3.20a,f6.33a,,,,,,,,
+75.6,"Rincon, N. Mex.|ATSF_RINCON_NM",1,E,3.55a,6.20a,,,,,,,,
+81.6,"Grama, N. Mex.|ATSF_GRAMA_NM",0,E,f4.07a,f5.50a,,,,,,,,
+92.0,"Upham, N. Mex.|ATSF_UPHAM_NM",0,E,f4.26a,f5.33a,,,,,,,,
+103.9,"Cutter, N. Mex.|ATSF_CUTTER_NM",0,E,f4.50a,f5.13a,,,,,,,,
+112.1,"Engel, N. Mex.|ATSF_ENGEL_NM",0,E,5.15a,4.56a,,,,,,,,
+133.9,"Lava, N. Mex.|ATSF_LAVA_NM",0,E,f5.43a,f4.17a,,,,,,,,
+167.1,"San Antonio, N. Mex.|ATSF_SAN_ANTONIO_NM",0,E,6.35a,3.22a,,,,,,,,
+177.5,"Socorro, N. Mex.|ATSF_SOCORRO_NM",1,E,6.55a,3.06a,,,,,,,,
+191.8,"San Acacia, N. Mex.|ATSF_SAN_ACACIA_NM",0,E,f7.15a,f2.41a,,,,,,,,
+205.8,"Bernardo, N. Mex.|ATSF_BERNARDO_NM",0,E,f7.35a,f2.20a,,,,,,,,
+212.8,"Sabinal, N. Mex.|ATSF_SABINAL_NM",0,E,f7.45a,f2.08a,,,,,,,,
+222.7,"Belen, N. Mex.|ATSF_BELEN_NM",1,E,8.20a,1.50a,10.05a,9.20a,1.05p,12.35p,8.30p,5.30p,9.00p,6.05p
+232.9,"Los Lunas, N. Mex.|ATSF_LOS_LUNAS_NM",0,E,f8.38a,f1.21a,10.20a,f8.59a,f1.19p,f12.15p,f8.10p,f5.10p,f9.15p,
+240.3,"Isleta, N. Mex.|ATSF_ISLETA_NM",0,E,f8.50a,f1.07a,f10.32a,f8.50a,f1.31p,f12.04p,f8.01p,f4.59p,f9.27p,
+252.9,"Albuquerque, N. Mex.|ATSF_ALBUQUERQUE_NM",1,E,9.15a,12.45a,10.55a,8.30a,1.55p,11.45a,7.40p,4.40p,9.50p,6.55p

@@ -1,0 +1,16 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 48 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="daily" kind=mixed
+#train col=c1 num=54 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Amarillo, Tex.|ATSF_AMARILLO_TX",1,E,9.15a,10.30p
+124.0,"Boise City, Okla.|ATSF_BOISE_CITY_OK",1,E,ar 2.30p / lv 3.00p,ar 4.30p / lv 4.45p
+136.3,"Castaneda, Okla.|ATSF_CASTANEDA_OK",0,E,f3.30p,f3.30p
+152.8,"Campo, Colo.|ATSF_CAMPO_CO",0,E,4.00p,2.55p
+163.5,"Bisonte, Colo.|ATSF_BISONTE_CO",0,E,f4.20p,f2.30p
+174.1,"Springfield, Colo.|ATSF_SPRINGFIELD_CO",0,E,4.47p,2.05p
+187.0,"Harbord, Colo.|ATSF_HARBORD_CO",0,E,f5.10p,f1.30p
+197.6,"Frick, Colo.|ATSF_FRICK_CO",0,E,f5.30p,f1.05p
+213.9,"Ruxton, Colo.|ATSF_RUXTON_CO",0,E,f5.58p,f12.27p
+227.6,"Gilpin, Colo.|ATSF_GILPIN_CO",0,E,f6.20p,f11.59a
+238.9,"Las Animas, Colo.|ATSF_LAS_ANIMAS_CO",1,E,6.35p,11.35a
+257.8,"La Junta, Colo.|ATSF_LA_JUNTA_CO",1,E,7.15p,11.00a

@@ -1,0 +1,194 @@
+# Table 3. DODGE CITY, LA JUNTA AND ALBUQUERQUE. April 4, 1948. Left columns read down (westbound), right columns read up (eastbound). Central time above, Mountain time from the second Dodge City row on.
+
+@table t03w Dodge City - La Junta - Albuquerque
+@cols 3 127 17 21 9 19
+@days daily daily daily daily daily daily
+@start 8.15p 9.25a 7.17a 5.58a 5.50a 4.15a
+@end a p p p a p
+@name 3 California Limited
+@name 17 The Super Chief
+@name 21 El Capitan
+@name 9 Centennial State
+@name 19 The Chief
+@section A C
+0.0 | Dodge City ar | 8.15 h9.25 o7.17 5.58 5.50 4.15
+@tz M
+0.0 | Dodge City lv | 7.25 8.45 o6.20 5.01 4.55 3.20
+5.1 | Sears | - - - - - -
+8.9 | Howell | - f8.57 - - - -
+18.7 | Cimarron | 7.50 9.11 - - - -
+24.8 | Ingalls | - 9.19 - - - -
+31.5 | Charleston | - f9.28 - - - -
+37.6 | Pierceville | - 9.35 - - - -
+49.9 | Garden City | 8.25 9.54 - - 5.55 -
+64.5 | Deerfield | - 10.15 - - - -
+71.8 | Lakin | f8.53 10.24 - - - -
+79.1 | Hartland | - f10.32 - - - -
+89.7 | Kendall | - 10.45 - - - -
+101.4 | Syracuse ar | 9.27 11.00 - - 6.47 -
+101.4 | Syracuse lv | 9.32 11.05 - - 6.52 -
+116.3 | Coolidge | - 11.25 - - - -
+122.4 | Holly | 9.56 11.34 - - - -
+129.0 | Barton | - z11.43 - - - -
+132.8 | Granada | - 11.49 - - - -
+144.4 | Clucas | - z12.05 - - - -
+149.8 | Lamar | 10.45 12.13 - - 7.46 -
+157.9 | Prowers | - f12.24 - - - -
+168.7 | Caddoa | - 12.38 - - - -
+174.3 | Hilton | - z12.47 - - - -
+183.5 | Las Animas | 11.48 12.59 - - f8.22 -
+188.6 | Riverdale | - z1.06 - - - -
+202.4 | La Junta ar | 12.20 1.25 8.57 7.42 8.45 6.25
+202.4 | La Junta lv | 12.50 . 9.02 7.47 . 6.35
+219.9 | Timpas | f1.15 . - - . -
+247.7 | Thatcher | f1.49 . - - . -
+256.8 | Tyrone | - . - - . -
+266.0 | Earl | - . - - . -
+279.8 | El Moro | - . - - . -
+284.2 | Trinidad | 2.45 . - w9.05 . 8.05
+289.3 | Starkville | - . - - . -
+299.2 | Wootton | - . - - . -
+300.2 | Lynn | - . - - . -
+307.0 | Raton | 3.50 . o11.19 10.04 . 9.10
+309.8 | Dillon | - . - - . -
+311.9 | Otero | - . - - . -
+318.5 | Hebron | - . - - . -
+333.2 | Maxwell | f4.22 . - - . -
+338.2 | French | f4.28 . - - . -
+346.6 | Springer | 4.42 . - - . -
+357.4 | Colmor | f4.57 . - - . -
+361.7 | Nolan | - . - - . -
+372.7 | Wagon Mound | 5.18 . - - . -
+377.6 | Bond | - . - - . -
+382.7 | Optimo | - . - - . -
+389.7 | Shoemaker | f5.42 . - - . -
+397.1 | Watrous | f5.52 . - - . -
+417.0 | Las Vegas ar | 6.20 . o1.17 12.01 . 11.05
+417.0 | Las Vegas lv | 6.25 . o1.20 12.04 . 11.10
+435.5 | Chapelle | f6.59 . - - . -
+446.1 | Ribera | f7.18 . - - . -
+450.1 | Sands | - . - - . -
+453.5 | Ilfeld | f7.36 . - - . -
+462.3 | Rowe | f7.55 . - - . -
+471.5 | Glorieta | 8.16 . - - . f12.44
+476.1 | Canyoncito | - . - - . -
+481.2 | Lamy ar | 8.47 . - x1.50 . 1.07
+481.2 | Lamy lv | 8.47 . - x1.50 . 1.07
+489.7 | Kennedy | - . - - . -
+498.2 | Los Cerrillos | f9.12 . - - . -
+499.9 | Waldo | - . - - . -
+506.0 | Rosario | - . - - . -
+511.8 | Domingo | f9.35 . - - . -
+532.5 | Bernalillo | 10.05 . - - . -
+541.1 | Alameda | - . - - . -
+548.8 | Albuquerque | 10.35 . 4.20 3.10 . 2.20
+
+@table t03e Albuquerque - La Junta - Dodge City
+@cols 128 22 20 10 18 4
+@days daily daily daily daily daily daily
+@start 1.55p 7.40a 8.50a 5.20p 2.10p 6.30p
+@end p p p p a a
+@name 22 El Capitan
+@name 20 The Chief
+@name 10 Centennial State
+@name 18 The Super Chief
+@name 4 California Limited
+@section A M
+0.0 | Albuquerque | . 7.40 8.50 . 2.10 6.30
+7.7 | Alameda | . - - . - -
+16.3 | Bernalillo | . - - . - -
+37.0 | Domingo | . - - . - -
+42.8 | Rosario | . - - . - -
+48.9 | Waldo | . - - . - -
+50.6 | Los Cerrillos | . - - . - -
+59.1 | Kennedy | . - - . - -
+67.6 | Lamy ar | . n8.47 10.00 . - 7.55
+67.6 | Lamy lv | . n8.47 10.00 . - 7.55
+72.7 | Canyoncito | . - - . - -
+77.3 | Glorieta | . - f10.22 . - -
+86.5 | Rowe | . - - . - -
+95.3 | Ilfeld | . - - . - -
+98.7 | Sands | . - - . - -
+102.7 | Ribera | . - - . - -
+113.3 | Chapelle | . - - . - -
+131.8 | Las Vegas ar | . 10.20 11.42 . o4.56 9.50
+131.8 | Las Vegas lv | . 10.23 11.47 . o4.59 10.00
+151.7 | Watrous | . - - . - -
+159.1 | Shoemaker | . - - . - -
+166.1 | Optimo | . - - . - -
+171.2 | Bond | . - - . - -
+176.1 | Wagon Mound | . - - . - -
+187.1 | Nolan | . - - . - -
+191.4 | Colmor | . - - . - -
+202.2 | Springer | . - - . - f11.20
+210.6 | French | . - - . - -
+215.6 | Maxwell | . - - . - -
+230.3 | Hebron | . - - . - -
+236.9 | Otero | . - - . - -
+239.0 | Dillon | . - - . - -
+241.8 | Raton | . 12.23 1.55 . o6.48 12.10
+248.6 | Lynn | . - - . - -
+249.6 | Wootton | . - - . - -
+259.5 | Starkville | . - - . - -
+264.6 | Trinidad | . q1.20 2.55 . - 1.15
+269.0 | El Moro | . - - . - -
+282.8 | Earl | . - - . - -
+292.0 | Tyrone | . - - . - -
+301.1 | Thatcher | . - - . - -
+328.9 | Timpas | . - - . - -
+346.4 | La Junta ar | . 2.40 4.30 . 9.15 3.10
+346.4 | La Junta lv | 1.55 2.45 4.40 5.20 9.20 3.50
+360.2 | Riverdale | - - - - - -
+365.3 | Las Animas | 2.18 - - f5.43 - 4.12
+374.5 | Hilton | - - - - - -
+380.1 | Caddoa | 2.36 - - - - -
+390.9 | Prowers | f2.49 - - - - -
+399.0 | Lamar | 3.00 - - 6.25 - 4.50
+404.4 | Clucas | - - - - - -
+416.0 | Granada | 3.17 - - - - -
+419.8 | Barton | - - - - - -
+426.4 | Holly | 3.28 - - - - 5.22
+432.5 | Coolidge | 3.35 - - - - -
+447.4 | Syracuse ar | 3.55 - - 7.20 - 5.47
+447.4 | Syracuse lv | 4.03 - - 7.25 - 5.52
+459.1 | Kendall | 4.17 - - - - -
+469.7 | Hartland | f4.31 - - - - -
+477.0 | Lakin | 4.45 - - - - f6.36
+484.3 | Deerfield | 4.55 - - - - -
+498.9 | Garden City | 5.20 - - 8.25 - 7.20
+511.2 | Pierceville | 5.38 - - - - -
+517.3 | Charleston | f5.47 - - - - -
+524.0 | Ingalls | 5.56 - - - - -
+530.1 | Cimarron | 6.06 - - - - f8.06
+539.9 | Howell | f6.16 - - - - -
+543.7 | Sears | - - - - - -
+548.8 | Dodge City ar | h6.30 5.20 7.52 9.30 o11.55 8.40
+@tz C
+548.8 | Dodge City lv | 7.50 6.23 8.57 10.35 o12.58 9.50
+# EXPLANATION OF SIGNS: * Daily. f Flag stop. + Coupon stations. Telegraph stations. (car) Rail-Auto Service available at this point: Chicago, Kansas City, Santa Fe.
+# n Stops to discharge paying passengers from Gallup and beyond and to receive paying passengers for Trinidad and beyond.
+# q Stops to discharge paying passengers, and receive paying passengers for Kansas City and beyond.
+# t Stops to receive paying passengers for Pueblo and beyond or discharge paying passengers from Dodge City and beyond.
+# u Stops to receive paying passengers for beyond La Junta and discharge paying passengers from Albuquerque and beyond.
+# x Stops to discharge paying passengers from Trinidad or beyond and to receive paying passengers for Gallup or beyond.
+# y Stops to discharge paying passengers from Pueblo or beyond and to receive paying passengers for Dodge City or beyond.
+# z Stops to receive or discharge paying passengers.
+# (V-shaped sign) Stops to receive paying passengers for La Junta and beyond.
+# (sharp) Stops to receive paying passengers for Dodge City and beyond or discharge paying passengers from beyond La Junta.
+# (trident, psi) Stops to receive paying passengers for Raton or beyond and to discharge paying passengers from La Junta and beyond: written w here (train 21, Trinidad w9.05).
+# (natural) Operating stop only: written o here (trains 17 and 18).
+# (heavy dot) Fred Harvey meal stop: written h here (train 127 Dodge City ar h9.25, train 128 Dodge City ar h6.30).
+# Signs without a time, written '-': f, train 127: Sears. t, train 9: Holly. x, train 21: Glorieta. y, train 10: Holly. sharp, train 4: Deerfield. u, train 4: Wagon Mound. V-shaped sign, train 4: Los Cerrillos.
+# Column heads "23-9" and "10-24": written 9 and 10, the trains of this line; their cars go on with / come from 23 and 24 east of the table's own line.
+# Asterisk (daily) of 17 and 18 stands above / below the time beside A M. No. 10 has it at La Junta.
+# Notes in the columns: 3, 4 California Limited. Non Extra Fare Train. 17, 18 The Super Chief. Extra Fare Train. Lightweight Streamlined Standard Sleeping Cars only. See page 942 for rules.
+#   21, 22 El Capitan. Lightweight Streamlined Extra Fare Train. Chair Cars only. See page 942 for rules. 9, 10 Centennial State.
+#   19, 20 The Chief. Extra Fare Train. Lightweight Streamlined Standard Sleeping Cars only. See page 942 for rules.
+# Numbers at station names = tables of connecting trains: Dodge City 2, 40; Garden City 32; Holly 42; Lamar 43 or 48 (small print); Las Animas 42, 96; La Junta 9, 42, 96; Lamy and Santa Fe 47; Albuquerque 4, 7, 10.
+# LEFT OUT: the head rows Chicago (mile 0) and Kansas City (451.1); Lamy - Santa Fe (1288.6), "Motor coach service": 3 ar 9.45 a.m., lv 7.45 a.m.; 21 ar 2.40, lv 12.50 p.m.; 19 ar 2.00, lv 12.01 p.m.; 22 lv 7.45, ar 9.45 a.m.; 20 lv 9.00, ar 10.55 a.m.; 4 lv 7.00, ar 8.50 p.m.
+# Printed so: Lamy has the same time for ar and lv at every train that stops.
+# Printed so: 18 leaves Dodge City 12.58 a.m. Central = 11.58 p.m. Mountain, three minutes after arriving.
+# DOUBTFUL
+# Miles, Tyrone 1046.1 and Colmor 1146.7: the 6 before the point is broken in print; written 6 by its shape.
+# Train 128 Dodge City ar 6.30: the sign before it is smeared; taken for the meal stop dot (h), which 127 has there; other reading an asterisk.
+# Train 128 Sears two short dashes and Clucas one dash, set to the left as if a sign or figure were lost: written '-'.

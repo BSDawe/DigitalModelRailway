@@ -1,0 +1,168 @@
+# Santa Fe, Official Guide May 1948: Tables 21, 22, 23 and 25 (scan t11_25.png). Dated April 4, 1948, Central time.
+# There is no Table 24 on this page: Table 23 is followed directly by Table 25.
+@table t21s Burlingame - Alma
+@cols M95
+@code S
+@ap a
+@end p
+@tz C
+0 | Burlingame | 11.15
+8.5 | Harveyville | 11.35
+18.1 | Eskridge | 12.15
+25.5 | Hessdale | 12.45
+33.8 | Alma | 1.25
+@table t21n Alma - Burlingame
+@up
+@cols M96
+@code S
+@ap p
+@end p
+@tz C
+0 | Burlingame | 4.35
+8.5 | Harveyville | 4.15
+18.1 | Eskridge | 3.45
+25.5 | Hessdale | 3.20
+33.8 | Alma | 3.00
+@table t22s Lawrence - Ottawa
+@cols M73
+@code B
+@ap p
+@end p
+@tz C
+0 | Lawrence | 4.00
+6.5 | Sibleyville | 4.20
+9.7 | Vinland | 4.30
+15.4 | Baldwin | 4.55
+26.2 | Ottawa Jct. | 5.20
+27.1 | Ottawa | 5.25
+@table t22n Ottawa - Lawrence
+@up
+@cols M74
+@code A
+@ap a
+@end a
+@tz C
+0 | Lawrence | 11.00
+6.5 | Sibleyville | 10.40
+9.7 | Vinland | 10.30
+15.4 | Baldwin | 10.15
+26.2 | Ottawa Jct. | 9.50
+27.1 | Ottawa | 9.45
+# Table 23: X1 is headed "114-13-14", X2 is headed "13-14-113"
+@table t23s Coffeyville - Wichita
+@cols M74 114-13-14
+@code D D
+@ap p a
+@end p p
+@motor 114-13-14
+@tz C
+0 | Coffeyville | 7.30 10.00
+8.3 | Liberty | 7.50 10.12
+16.6 | Cherryvale ar | 8.05 10.25
+16.6 | Cherryvale lv | . 10.33
+26.3 | Independence | . 10.50
+39.0 | Elk City | . 11.07
+45.4 | Oak Valley | . f11.15
+50.7 | Longton | . 11.22
+56.5 | Elk Falls | . 11.31
+63.2 | Moline | . 11.42
+71.6 | Grenola | . 11.55
+78.0 | Grand Summit | . f12.11
+86.3 | Cambridge | . 12.22
+91.6 | Burden | . 12.33
+99.5 | New Salem | . f12.46
+107.9 | Winfield (Main St.) | . 1.00
+120.7 | Udall | . f1.20
+130.7 | Mulvane | . 1.37
+135.6 | Derby | . f1.42
+146.3 | Wichita | . 2.00
+@table t23n Wichita - Coffeyville
+@up
+@cols 13-14-113 M73
+@code D D
+@ap p a
+@end p a
+@motor 13-14-113
+@tz C
+0 | Coffeyville | 8.45 3.30
+8.3 | Liberty | 8.22 -
+16.6 | Cherryvale lv | 8.10 2.50
+16.6 | Cherryvale ar | 8.05 .
+26.3 | Independence | 7.45 .
+39.0 | Elk City | 7.22 .
+45.4 | Oak Valley | 7.10 .
+50.7 | Longton | 7.01 .
+56.5 | Elk Falls | 6.52 .
+63.2 | Moline | 6.41 .
+71.6 | Grenola | 6.26 .
+78.0 | Grand Summit | f6.13 .
+86.3 | Cambridge | 5.57 .
+91.6 | Burden | 5.47 .
+99.5 | New Salem | 5.35 .
+107.9 | Winfield (Main St.) | 5.20 .
+120.7 | Udall | f4.56 .
+130.7 | Mulvane | 4.41 .
+135.6 | Derby | f4.31 .
+146.3 | Wichita | 4.15 .
+@table t25s Emporia - Winfield
+@cols 25
+@code D
+@ap a
+@end p
+@motor 25
+@tz C
+0 | Emporia | 11.10
+8.1 | Plymouth | f11.23
+11.3 | Saffordville | f11.27
+13.3 | Ellinor | f11.30
+17.7 | Gladstone | 11.36
+24.0 | Bazar | 11.45
+32.3 | Matfield Green | 11.55
+42.1 | Cassoday | 12.08
+46.3 | Aikman | f12.14
+54.0 | Chelsea | f12.24
+62.2 | El Dorado | 12.48
+65.5 | Vanora | f12.53
+73.5 | Augusta | 1.07
+79.9 | Gordon | f1.15
+84.8 | Douglass | 1.22
+90.4 | Rock | f1.30
+96.6 | Akron | f1.40
+105.0 | Winfield | 1.55
+@table t25n Winfield - Emporia
+@up
+@cols 26
+@code D
+@ap p
+@end p
+@motor 26
+@tz C
+0 | Emporia | 7.00
+8.1 | Plymouth | f6.50
+11.3 | Saffordville | f6.45
+13.3 | Ellinor | f6.42
+17.7 | Gladstone | f6.35
+24.0 | Bazar | 6.26
+32.3 | Matfield Green | 6.15
+42.1 | Cassoday | 6.01
+46.3 | Aikman | f5.55
+54.0 | Chelsea | f5.43
+62.2 | El Dorado | 5.31
+65.5 | Vanora | f5.16
+73.5 | Augusta | 5.08
+79.9 | Gordon | f4.58
+84.8 | Douglass | 4.51
+90.4 | Rock | 4.41
+96.6 | Akron | f4.34
+105.0 | Winfield | 4.20
+# EXPLANATION OF SIGNS (foot of page, complete):
+# "* Daily; (dagger) daily, except Sunday; (section sign) Sunday only; a Monday, Wednesday and Friday; c Tuesday, Thursday and Saturday; f flag stop. (black square) Mixed train. (black triangle) Motor. + Coupon stations; (telegraph sign) Telegraph stations. (motor car picture) Rail-Auto Service available at this point."
+# Signs as they stand: black square at 95 and 96 (T. 21), 73 and 74 (T. 22), 74 and 73 (T. 23); black triangle at 114-13-14 and 13-14-113 (T. 23), 25 and 26 (T. 25).
+#   Dagger at 95 Burlingame 11.15 and 96 Alma 3.00; c at 73 Lawrence 4.00; a at 74 Ottawa 9.45; * at 74 Coffeyville 7.30, X1 Coffeyville 10.00, X2 Wichita 4.15, 73 Cherryvale 2.50, 25 Emporia 11.10, 26 Winfield 4.20.
+# The mixed trains 73 / 74 of Table 22 and 73 / 74 of Table 23 are different trains with the same numbers.
+# M73 (T. 23) at Liberty: a dash "- -", passes.
+# Number changes, T. 23: the page does NOT print where they happen. X1 is headed 114, 13, 14 in running order; X2 (from Wichita) 13, 14, 113.
+#   INFERRED, not printed: 114 / 113 between Coffeyville and Cherryvale, 13 / 14 between Cherryvale and Winfield (X1 as 13, X2 as 14), 14 / 13 between Winfield and Wichita (X1 as 14, X2 as 13). The second change could also be at Mulvane.
+# Connections: Table 8 repeats X1 Coffeyville 10.00 and X2 Coffeyville 8.45 p.m. as connections of The Tulsan at Cherryvale.
+# Table references printed at names: Burlingame 2; Lawrence 2; Ottawa Jct. 2, 8; Ottawa 2, 8, 20; Coffeyville 8; Cherryvale 8; Independence 8; Winfield 25, 72 (T. 23) and 23, 72 (T. 25); Mulvane 7, 72, 91; Wichita 7, 28, 29, 72, 91; Emporia 2, 17, 26; Saffordville 2.
+# Doubtful: T. 25 Ellinor miles 13.3, first figure blurred (could look like 23.3; only 13.3 fits between 11.3 and 17.7). Nothing else doubtful.

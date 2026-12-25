@@ -1,0 +1,11 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 70 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=69 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=70 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Attica, Kan.|ATSF_ATTICA_KS",1,E,7.45a,8.15p
+10.8,"Sharon, Kan.|ATSF_SHARON_KS",0,E,8.15a,7.40p
+15.9,"Pixley, Kan.|ATSF_PIXLEY_KS",0,E,f8.30a,f7.25p
+20.9,"Medicine Lodge, Kan.|ATSF_MEDICINE_LODGE_KS",1,E,9.30a,7.05p
+35.0,"Lake City, Kan.|ATSF_LAKE_CITY_KS",0,E,10.15a,4.30p
+40.7,"Sun City, Kan.|ATSF_SUN_CITY_KS",0,E,10.40a,4.00p
+51.9,"Belvidere, Kan.|ATSF_BELVIDERE_KS",1,E,11.30a,2.10p

@@ -1,0 +1,10 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 86 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=82 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=89 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c2 num=90 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c3 num=83 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Lamar, Colo.|ATSF_LAMAR_CO",1,E,11.15a,10.15a,2.30p,1.55p
+2.6,"Markham, Colo.|ATSF_MARKHAM_CO",0,E,f11.23a,f10.07a,f2.38p,f1.48p
+3.9,"Culp, Colo.|ATSF_CULP_CO",0,E,f11.27a,f10.03a,f2.42p,f1.43p
+4.9,"Wilson Jct., Colo.|ATSF_WILSON_JCT_CO",1,E,11.30a,10.00a,2.45p,1.40p

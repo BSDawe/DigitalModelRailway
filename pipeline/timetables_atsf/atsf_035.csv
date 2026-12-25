@@ -1,0 +1,20 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 35 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="daily" kind=passenger
+#train col=c1 num=96 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Amarillo, Tex.|ATSF_AMARILLO_TX",1,E,11.00a,6.45p
+17.4,"Canyon, Tex.|ATSF_CANYON_TX",1,E,11.20a,6.25p
+29.1,"Ogg, Tex.|ATSF_OGG_TX",0,E,f11.38a,f6.07p
+35.4,"Happy, Tex.|ATSF_HAPPY_TX",0,E,11.47a,5.58p
+43.4,"Kaffir, Tex.|ATSF_KAFFIR_TX",0,E,f11.55a,f5.47p
+50.3,"Tulia, Tex.|ATSF_TULIA_TX",0,E,12.05p,5.38p
+54.8,"Eunice, Tex.|ATSF_EUNICE_TX",0,E,f12.12p,f5.26p
+62.3,"Kress, Tex.|ATSF_KRESS_TX",0,E,12.21p,5.18p
+68.8,"Finney, Tex.|ATSF_FINNEY_TX",0,E,f12.29p,f5.08p
+74.6,"Plainview, Tex.|ATSF_PLAINVIEW_TX",1,E,12.42p,5.01p
+81.0,"Furguson, Tex.|ATSF_FURGUSON_TX",0,E,f12.50p,f4.45p
+87.9,"Hale Center, Tex.|ATSF_HALE_CENTER_TX",0,E,12.59p,4.37p
+93.5,"Underwood, Tex.|ATSF_UNDERWOOD_TX",0,E,f1.06p,f4.27p
+104.0,"Abernathy, Tex.|ATSF_ABERNATHY_TX",0,E,1.20p,4.15p
+110.3,"Monroe, Tex.|ATSF_MONROE_TX",0,E,f1.27p,f4.05p
+121.6,"Lubbock, Tex.|ATSF_LUBBOCK_TX",1,E,1.45p,3.45p

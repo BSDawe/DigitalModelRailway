@@ -1,0 +1,11 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 69 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=69 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=70 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Garden City, Kan.|ATSF_GARDEN_CITY_KS",1,E,12.30p,11.30a
+5.8,"Gillespie, Kan.|ATSF_GILLESPIE_KS",0,E,f12.45p,f11.15a
+8.7,"Alfalfa, Kan.|ATSF_ALFALFA_KS",0,E,f12.53p,f11.07a
+15.0,"Tennis, Kan.|ATSF_TENNIS_KS",0,E,f1.12p,f10.47a
+21.9,"Friend, Kan.|ATSF_FRIEND_KS",0,E,1.32p,10.27a
+29.6,"Shallow Water, Kan.|ATSF_SHALLOW_WATER_KS",0,E,2.05p,9.52a
+37.8,"Scott City, Kan.|ATSF_SCOTT_CITY_KS",1,E,2.30p,9.30a

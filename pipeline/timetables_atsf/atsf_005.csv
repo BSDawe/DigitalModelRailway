@@ -1,0 +1,84 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 5 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=16 dir=down days="daily" kind=passenger name="Texas Chief"
+#train col=c1 num=15 dir=up days="daily" kind=passenger name="Texas Chief"
+#train col=c2 num=6 dir=down days="daily" kind=passenger name="The Ranger"
+#train col=c3 num=5 dir=up days="daily" kind=passenger name="The Ranger"
+#train col=c4 num=28 dir=down days="daily" kind=passenger name="The Antelope"
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Galveston, Tex.|SP_GALVESTON_UNION_STATION_TX",1,E,7.45a,9.15p,9.30p,11.05a,
+14.6,"Hitchcock, Tex.|ATSF_HITCHCOCK_TX",0,E,,,9.54p,10.38a,
+21.1,"Arcadia, Tex.|ATSF_ARCADIA_TX",0,E,,,f10.04p,f10.28a,
+24.8,"Algoa, Tex.|ATSF_ALGOA_TX",0,E,,,f10.09p,f10.23a,
+29.0,"Alvin, Tex.|ATSF_ALVIN_TX",1,E,,,ar 10.14p / lv 10.16p,ar 10.16a / lv 10.18a,
+38.9,"Pearland, Tex.|ATSF_PEARLAND_TX",0,E,,,f10.30p,f10.06a,
+42.9,"Mykawa, Tex.|ATSF_MYKAWA_TX",0,E,,,f10.38p,f9.59a,
+53.0,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,ar 8.50a / lv 9.00a,ar 8.00p / lv 8.10p,ar 11.00p / lv 11.15p,ar 9.10a / lv 9.35a,
+89.4,"Richmond, Tex.|SP_RICHMOND_TX",0,E,,,f12.08a,f8.14a,
+92.4,"Rosenberg, Tex.|SP_ROSENBERG_TX",1,E,,,12.16a,8.10a,
+102.8,"Orchard, Tex.|ATSF_ORCHARD_TX",0,E,,,f12.33a,f7.48a,
+108.8,"Wallis, Tex.|ATSF_WALLIS_TX",0,E,,,12.44a,7.39a,
+121.1,"Sealy, Tex.|ATSF_SEALY_TX",1,E,,,1.03a,7.20a,
+134.2,"Bellville, Tex.|ATSF_BELLVILLE_TX",1,E,,,1.35a,6.45a,
+142.8,"Kenney, Tex.|ATSF_KENNEY_TX",0,E,,,f1.47a,f6.29a,
+152.6,"Brenham, Tex.|ATSF_BRENHAM_TX",1,E,,,1.59a,6.15a,
+162.2,"Gay Hill, Tex.|ATSF_GAY_HILL_TX",0,E,,,f2.16a,f5.54a,
+167.9,"Somerville, Tex.|ATSF_SOMERVILLE_TX",1,E,,,2.30a,5.45a,
+171.3,"Lyons, Tex.|ATSF_LYONS_TX",1,E,,,f2.36a,f5.33a,
+184.2,"Caldwell, Tex.|ATSF_CALDWELL_TX",1,E,,,2.58a,5.15a,
+191.1,"Chriesman, Tex.|ATSF_CHRIESMAN_TX",0,E,,,f3.07a,f5.02a,
+200.7,"Milano, Tex.|ATSF_MILANO_TX",1,E,,,3.28a,4.43a,
+214.3,"Cameron, Tex.|ATSF_CAMERON_TX",1,E,,,3.50a,4.27a,
+223.6,"Buckholts, Tex.|ATSF_BUCKHOLTS_TX",0,E,,,f4.10a,f4.10a,
+231.0,"Rogers, Tex.|ATSF_ROGERS_TX",0,E,,,4.20a,3.57a,
+238.6,"Heidenheimer, Tex.|ATSF_HEIDENHEIMER_TX",0,E,,,f4.29a,f3.46a,
+244.4,"Temple, Tex.|ATSF_TEMPLE_TX",1,E,ar 12.30p / lv 12.32p,ar 4.27p / lv 4.29p,ar 4.40a / lv 4.55a,ar 3.25a / lv 3.35a,
+251.7,"Pendleton, Tex.|ATSF_PENDLETON_TX",0,E,,,f5.08a,f3.11a,
+259.7,"Moody, Tex.|ATSF_MOODY_TX",0,E,,,5.19a,3.01a,
+269.7,"McGregor, Tex.|ATSF_MCGREGOR_TX",1,E,12.59p,4.00p,5.37a,2.45a,
+276.4,"Crawford, Tex.|ATSF_CRAWFORD_TX",0,E,,,f5.48a,f2.30a,
+285.4,"Valley Mills, Tex.|ATSF_VALLEY_MILLS_TX",0,E,,,6.03a,f2.16a,
+296.5,"Clifton, Tex.|ATSF_CLIFTON_TX",0,E,,,6.24a,1.59a,
+306.8,"Meridian, Tex.|ATSF_MERIDIAN_TX",0,E,,,6.41a,1.43a,
+314.2,"Morgan, Tex.|ATSF_MORGAN_TX",0,E,,,6.53a,1.32a,
+321.4,"Kopperl, Tex.|ATSF_KOPPERL_TX",0,E,,,f7.03a,f1.19a,
+329.5,"Blum, Tex.|ATSF_BLUM_TX",0,E,,,f7.15a,f1.09a,
+335.9,"Rio Vista, Tex.|ATSF_RIO_VISTA_TX",0,E,,,f7.26a,f1.01a,
+343.9,"Cleburne, Tex.|ATSF_CLEBURNE_TX",1,E,2.16p,2.45p,7.50a,12.50a,
+351.7,"Joshua, Tex.|ATSF_JOSHUA_TX",0,E,,,f8.03a,f12.32a,
+360.1,"Crowley, Tex.|ATSF_CROWLEY_TX",0,E,,,f8.15a,f12.19a,
+372.6,"Fort Worth, Tex.|SP_FORT_WORTH_UNION_STATION_TX",1,E,ar 2.50p / lv 3.00p,ar 1.55p / lv 2.05p,ar 8.40a / lv 9.00a,ar 11.25p / lv 11.55p,
+437.1,"Gainesville, Tex.|ATSF_GAINESVILLE_TX",1,E,4.06p,12.50p,10.14a,10.05p,
+459.5,"Marietta, Okla.|ATSF_MARIETTA_OK",0,E,,,10.47a,9.33p,
+477.0,"Ardmore, Okla.|ATSF_ARDMORE_OK",1,E,4.52p,12.05p,11.11a,9.10p,
+521.9,"Pauls Valley, Okla.|ATSF_PAULS_VALLEY_OK",1,E,5.48p,11.10a,12.21p,8.07p,
+543.9,"Purcell, Okla.|ATSF_PURCELL_OK",1,E,ar 6.15p / lv 6.20p,ar 10.40a / lv 10.45a,ar 12.57p / lv 1.02p,ar 7.25p / lv 7.30p,
+559.4,"Norman, Okla.|ATSF_NORMAN_OK",1,E,6.38p,10.23a,1.25p,7.00p,
+577.2,"Oklahoma City, Okla.|ATSF_OKLAHOMA_CITY_OK",1,E,ar 6.55p / lv 7.00p,ar 10.00a / lv 10.05a,ar 1.50p / lv 2.00p,ar 6.25p / lv 6.35p,10.15p
+584.4,"Britton, Okla.|ATSF_BRITTON_OK",0,E,,,f2.10p,,
+591.1,"Edmond, Okla.|ATSF_EDMOND_OK",0,E,,,f2.20p,f6.00p,10.35p
+608.6,"Guthrie, Okla.|ATSF_GUTHRIE_OK",1,E,7.38p,9.20a,2.45p,5.38p,10.55p
+622.4,"Mulhall, Okla.|ATSF_MULHALL_OK",0,E,,,,,11.12p
+628.5,"Orlando, Okla.|ATSF_ORLANDO_OK",0,E,,,f3.10p,,
+639.6,"Perry, Okla.|ATSF_PERRY_OK",1,E,f8.13p,f8.50a,3.25p,4.55p,11.43p
+654.4,"Red Rock, Okla.|ATSF_RED_ROCK_OK",0,E,,,,f4.35p,12.05a
+660.9,"Marland, Okla.|ATSF_MARLAND_OK",0,E,,,f3.50p,f4.25p,
+672.3,"Ponca City, Okla.|ATSF_PONCA_CITY_OK",1,E,8.45p,8.15a,4.10p,4.10p,12.35a
+680.2,"Kildare, Okla.|ATSF_KILDARE_OK",0,E,,,f4.22p,f3.54p,
+685.4,"Newkirk, Okla.|ATSF_NEWKIRK_OK",0,E,,,4.26p,3.48p,f12.52a
+697.8,"Arkansas City, Kan.|ATSF_ARKANSAS_CITY_KS",1,E,9.22p,7.40a,4.50p,3.30p,1.15a
+710.4,"Winfield, Kan.|ATSF_WINFIELD_KS",1,E,9.37p,7.20a,5.12p,3.08p,1.35a
+748.9,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,10.30p,6.35a,ar 6.00p / lv 6.10p,ar 2.10p / lv 2.20p,ar 2.40a / lv 2.50a
+776.1,"Newton, Kan.|ATSF_NEWTON_KS",1,E,ar 11.05p / lv 11.10p,ar 5.50a / lv 6.00a,6.50p,1.30p,ar 3.25a / lv 3.45a
+849.1,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,12.15a,4.45a,,,ar 5.05a / lv 5.15a
+904.3,"Ottawa Jct., Kan.|ATSF_OTTAWA_JCT_KS",0,E,,,,,6.27a
+935.6,"Olathe, Kan.|ATSF_OLATHE_KS",0,E,,,,,
+948.1,"Holliday, Kan.|ATSF_HOLLIDAY_KS",1,E,,,,,
+951.3,"Morris, Kan.|ATSF_MORRIS_KS",0,E,,,,,
+961.2,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 2.10a / lv 2.30a,ar 2.30a / lv 2.50a,,,7.50a
+1177.7,"Shopton, Iowa|ATSF_SHOPTON_IA",0,E,6.05a,10.50p,,,
+1179.4,"Fort Madison, Iowa|ATSF_FORT_MADISON_IA",0,E,6.10a,10.40p,,,
+1234.8,"Galesburg, Ill.|ATSF_GALESBURG_IL",1,E,6.55a,9.47p,,,
+1282.2,"Chillicothe, Ill.|ATSF_CHILLICOTHE_IL",1,E,7.35a,9.05p,,,
+1322.7,"Streator, Ill.|ATSF_STREATOR_IL",1,E,8.15a,8.28p,,,
+1374.8,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,9.05a,7.43p,,,
+1412.3,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,10.00a,7.00p,,,

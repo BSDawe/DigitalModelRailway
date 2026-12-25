@@ -1,0 +1,18 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 41 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=505 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=506 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"San Bernardino, Calif.|UP_SAN_BERNARDINO_CA",1,E,12.05p,7.30p
+3.5,"Colton, Calif.|UP_COLTON_CA",1,E,f12.16p,f7.15p
+7.3,"Highgrove, Calif.|ATSF_HIGHGROVE_CA",0,E,12.25p,7.05p
+14.3,"Box Springs, Calif.|ATSF_BOX_SPRINGS_CA",0,E,f12.47p,f6.25p
+16.6,"March Field, Calif.|ATSF_MARCH_FIELD_CA",0,E,f12.52p,f6.16p
+17.7,"Alessandro, Calif.|ATSF_ALESSANDRO_CA",0,E,f12.54p,f6.12p
+20.6,"Val Verde, Calif.|ATSF_VAL_VERDE_CA",0,E,f1.00p,f6.05p
+25.3,"Perris, Calif.|ATSF_PERRIS_CA",1,E,1.15p,5.55p
+29.2,"Ethanac, Calif.|ATSF_ETHANAC_CA",0,E,f1.27p,f5.43p
+31.5,"Menifee, Calif.|ATSF_MENIFEE_CA",0,E,f1.34p,f5.35p
+35.4,"Winchester, Calif.|ATSF_WINCHESTER_CA",0,E,f1.46p,f5.23p
+39.8,"Egan, Calif.|ATSF_EGAN_CA",0,E,f1.59p,f5.10p
+42.5,"Hemet, Calif.|ATSF_HEMET_CA",1,E,ar 2.10p / lv 2.30p,ar 3.15p / lv 5.00p
+44.8,"San Jacinto, Calif.|ATSF_SAN_JACINTO_CA",1,E,2.40p,3.01p

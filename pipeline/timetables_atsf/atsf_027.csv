@@ -1,0 +1,25 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 27 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=114-13-14 dir=down days="daily" kind=motor
+#train col=c1 num=13-14-113 dir=up days="daily" kind=motor
+#train col=c2 num=73 dir=up days="daily" kind=mixed
+#train col=c3 num=74 dir=down days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Coffeyville, Kan.|ATSF_COFFEYVILLE_KS",1,E,11.00a,9.45p,4.30a,8.30p
+8.3,"Liberty, Kan.|ATSF_LIBERTY_KS",0,E,11.12a,9.22p,,8.50p
+16.6,"Cherryvale, Kan.|ATSF_CHERRYVALE_KS",1,E,ar 11.25a / lv 11.33a,ar 9.05p / lv 9.10p,3.50a,9.05p
+26.3,"Independence, Kan.|ATSF_INDEPENDENCE_KS",1,E,11.50a,8.45p,,
+39.0,"Elk City, Kan.|ATSF_ELK_CITY_KS",0,E,12.07p,8.22p,,
+45.4,"Oak Valley, Kan.|ATSF_OAK_VALLEY_KS",0,E,f12.15p,8.10p,,
+50.7,"Longton, Kan.|ATSF_LONGTON_KS",0,E,12.22p,8.01p,,
+56.5,"Elk Falls, Kan.|ATSF_ELK_FALLS_KS",0,E,12.31p,7.52p,,
+63.2,"Moline, Kan.|ATSF_MOLINE_KS",0,E,12.42p,7.41p,,
+71.6,"Grenola, Kan.|ATSF_GRENOLA_KS",0,E,12.55p,7.26p,,
+78.0,"Grand Summit, Kan.|ATSF_GRAND_SUMMIT_KS",0,E,f1.11p,f7.13p,,
+86.3,"Cambridge, Kan.|ATSF_CAMBRIDGE_KS",0,E,1.22p,6.57p,,
+91.6,"Burden, Kan.|ATSF_BURDEN_KS",0,E,1.33p,6.47p,,
+99.5,"New Salem, Kan.|ATSF_NEW_SALEM_KS",0,E,f1.46p,6.35p,,
+107.9,"Winfield (Main St.), Kan.|ATSF_WINFIELD_MAIN_ST_KS",0,E,2.00p,6.20p,,
+120.7,"Udall, Kan.|ATSF_UDALL_KS",0,E,f2.20p,f5.56p,,
+130.7,"Mulvane, Kan.|ATSF_MULVANE_KS",0,E,2.37p,5.41p,,
+135.6,"Derby, Kan.|ATSF_DERBY_KS",0,E,f2.42p,f5.31p,,
+146.3,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,3.00p,5.15p,,

@@ -1,0 +1,208 @@
+# A. T. & S. F. Ry. - Panhandle and Santa Fe Railway. Table 92 - Amarillo, Clovis, Lubbock, Sweetwater, Brownwood, Temple and Galveston (Official Guide, May 1948). April 4, 1948. (Central time.)
+
+@table t92as Amarillo - Lubbock
+@cols 93
+@code D
+@ap a
+@end p
+@tz C
+0 | Amarillo | 10.00
+17.4 | Canyon | 10.20
+29.1 | Ogg | f10.38
+35.4 | Happy | 10.47
+43.4 | Kaffir | f10.55
+50.3 | Tulia | 11.05
+54.8 | Eunice | f11.12
+62.3 | Kress | 11.21
+68.8 | Finney | f11.29
+74.6 | Plainview | 11.42
+81.0 | Furguson | f11.50
+87.9 | Hale Center | 11.59
+93.5 | Underwood | f12.06
+104.0 | Abernathy | 12.20
+110.3 | Monroe | f12.27
+121.6 | Lubbock | 12.45
+
+@table t92an Lubbock - Amarillo
+@up
+@cols 96
+@code D
+@ap p
+@end p
+@tz C
+0 | Amarillo | 5.45
+17.4 | Canyon | 5.25
+29.1 | Ogg | f5.07
+35.4 | Happy | 4.58
+43.4 | Kaffir | f4.47
+50.3 | Tulia | 4.38
+54.8 | Eunice | f4.26
+62.3 | Kress | 4.18
+68.8 | Finney | f4.08
+74.6 | Plainview | 4.01
+81.0 | Furguson | f3.45
+87.9 | Hale Center | 3.37
+93.5 | Underwood | f3.27
+104.0 | Abernathy | 3.15
+110.3 | Monroe | f3.05
+121.6 | Lubbock | 2.45
+
+@table t92bs Clovis - Lubbock
+@name 91 The Texan; No. 98 from Clovis to Farwell-Texico
+@cols 91
+@code D
+@ap a
+@end a
+@tz C
+0 | Clovis | 1.45
+9.3 | Farwell-Texico | 1.57
+18.9 | Lariat | f2.05
+31.3 | Muleshoe | 2.25
+47.2 | Sudan | 2.50
+54.6 | Amherst | 3.01
+62.1 | Littlefield | 3.15
+74.7 | Anton | 3.30
+79.0 | Roundup | f3.38
+87.2 | Shallowater | 3.50
+98.8 | Lubbock | 4.10
+
+@table t92bn Lubbock - Clovis
+@name 92 California Special; No. 97 from Farwell-Texico to Clovis
+@up
+@cols 92
+@code D
+@ap p
+@end a
+@tz C
+0 | Clovis | 2.30
+9.3 | Farwell-Texico | 2.18
+18.9 | Lariat | f2.05
+31.3 | Muleshoe | 1.45
+47.2 | Sudan | 1.16
+54.6 | Amherst | 1.04
+62.1 | Littlefield | 12.51
+74.7 | Anton | 12.25
+79.0 | Roundup | f12.15
+87.2 | Shallowater | 12.01
+98.8 | Lubbock | 11.35
+
+@table t92cs Lubbock - Slaton - Sweetwater
+@name 91 The Texan
+@cols 95 91
+@code D D
+@ap p a
+@end a a
+@tz C
+0 | Lubbock | 9.15 4.20
+10.0 | Posey | f9.28 -
+15.3 | Slaton ar | 9.35 4.40
+15.3 | Slaton lv | 9.40 4.45
+22.7 | Southland | 9.51 f4.55
+39.2 | Post | 10.23 5.15
+54.4 | Justiceburg | f10.45 -
+72.2 | Dermott | - f5.57
+82.3 | Snyder | 11.20 6.15
+94.0 | Hermleigh | - 6.31
+121.3 | Sweetwater | 12.15 7.15
+
+@table t92cn Sweetwater - Slaton - Lubbock
+@name 92 California Special
+@up
+@cols 92 94
+@code D D
+@ap p a
+@end p a
+@tz C
+0 | Lubbock | 11.25 7.30
+10.0 | Posey | - f7.14
+15.3 | Slaton lv | 11.05 7.05
+15.3 | Slaton ar | 11.00 7.00
+22.7 | Southland | - 6.50
+39.2 | Post | 10.23 6.25
+54.4 | Justiceburg | - f6.05
+72.2 | Dermott | - f5.40
+82.3 | Snyder | 9.32 5.27
+94.0 | Hermleigh | - 5.08
+121.3 | Sweetwater | 8.35 4.30
+
+@table t92ds Sweetwater - Brownwood - Temple
+@name 76 The Texan
+@cols 76
+@code D
+@ap a
+@end p
+@tz C
+121.3 | Sweetwater | 7.25
+145.8 | Blair | f7.56
+157.5 | View | 8.11
+163.7 | Buffalo Gap | 8.28
+168.7 | Tuscola | 8.36
+174.6 | Lawn | 8.45
+187.4 | Novice | f9.01
+193.0 | Silver Valley | f9.08
+205.8 | Coleman | 9.30
+214.3 | Santa Anna | 9.44
+226.1 | Bangs | 10.01
+235.7 | Brownwood ar | 10.20
+235.7 | Brownwood lv | 10.30
+247.9 | Zephyr | -
+260.4 | Mullen | -
+270.7 | Goldthwaite | -
+292.4 | Lometa | 11.51
+311.4 | Lampasas (Radio Jct.) | -
+323.0 | Kempner | -
+331.9 | Copperas Cove | -
+342.6 | Killeen | -
+350.4 | Nolanville | -
+359.7 | Belton | -
+367.9 | Temple | 1.40
+
+@table t92dn Temple - Brownwood - Sweetwater
+@name 75 California Special
+@up
+@cols 75
+@code D
+@ap p
+@end p
+@tz C
+121.3 | Sweetwater | 8.25
+145.8 | Blair | f7.46
+157.5 | View | 7.32
+163.7 | Buffalo Gap | 7.20
+168.7 | Tuscola | 7.05
+174.6 | Lawn | 6.56
+187.4 | Novice | f6.38
+193.0 | Silver Valley | f6.30
+205.8 | Coleman | 6.13
+214.3 | Santa Anna | 5.53
+226.1 | Bangs | 5.35
+235.7 | Brownwood lv | 5.15
+235.7 | Brownwood ar | 5.05
+247.9 | Zephyr | -
+260.4 | Mullen | -
+270.7 | Goldthwaite | -
+292.4 | Lometa | 3.45
+311.4 | Lampasas (Radio Jct.) | -
+323.0 | Kempner | -
+331.9 | Copperas Cove | -
+342.6 | Killeen | -
+350.4 | Nolanville | -
+359.7 | Belton | -
+367.9 | Temple | 1.50
+
+# EXPLANATION OF SIGNS (as printed under Table 92). * Daily; a stops to discharge passengers from points west of Coleman and to receive passengers for Houston and beyond; b Monday, Wednesday and Friday; e Tuesday, Thursday and Sunday; f flag stop; o stops to discharge passengers from Houston and beyond and to receive passengers for points west of Coleman. [sign] Meal stop (not Fred Harvey service). + Coupon stations; [sign] Telegraph stations. [motor car sign] Rail-Auto Service available at this point.
+# b, e and the meal sign are not used in Table 92 (they belong to Table 91 on the same page). Rail-Auto sign: Amarillo, Lubbock, Fort Worth, Dallas.
+# Sign without a time, written '-': "a -" No. 76 and "o -" No. 75, both at Goldthwaite, Lampasas (Radio Jn.), Killeen and Belton (stops on condition). All other '-' are printed "- -".
+# Notes printed in the columns: "No. 98-91-76-65, The Texan carries air-conditioned 10-Section Drawing-room 2-Compartment Pullman Clovis to Temple (for Houston)."
+# "No. 66-75-92-97, California Special carries air-conditioned 10-Sec. D.R. 2 Compt. Pullman Temple to Clovis (from Houston)."
+# "No. 95 carries air-conditioned 12 Sec. D.R. Pullman Lubbock to Sweetwater (for Dallas)."
+# "No. 94 carries air-conditioned 12 Sec. D.R. Pullman Sweetwater to Lubbock (from Dallas)."
+# "For additional service Brownwood to Temple, see Table 76." "For additional service Temple to Brownwood, see Table 76."
+# Train numbers: the column 98-91 is headed No. 98 at Clovis and No. 91 from Farwell-Texico on; the column 92-97 is No. 92 Lubbock to Farwell-Texico and No. 97 (head of the column) into Clovis. No. 91 / 92 go on in t92c, then No. 76 / 75 in t92d (the same through train).
+# Farwell-Texico is printed "lve." on both sides. Heading "(G. C. & S. F. Ry.)" over the rows Sweetwater - Temple; miles there go on from Lubbock (Sweetwater 121.3), as printed.
+# The daily sign * stands at the first station of each run: 93 Amarillo, 96 Lubbock, 98 Clovis, 92 Lubbock (for Clovis) and Sweetwater, 95 and 91 Lubbock, 94 Sweetwater, 76 Sweetwater, 75 Temple.
+# Left out, Texas & Pacific rows: T. & P. No. 8 lv Sweetwater (0) *12.45 a.m., ar Fort Worth (201.3) 6.15 a.m., ar Dallas (233.4) 7.50 a.m.; T. & P. No. 2 lv Sweetwater *8.45 a.m., ar Fort Worth 2.30 p.m., ar Dallas 4.00 p.m.; T. & P. No. 7 lv Dallas *9.15 p.m., lv Fort Worth 10.40 p.m., ar Sweetwater 4.00 a.m.
+# Left out, foot Temple - Houston - Galveston: 65-15 lv Temple (367.9) *1.50 p.m., ar Houston (555.8) 6.50 p.m., ar Galveston (586.1) 8.15 p.m.; 16-66 lv Galveston *6.45 a.m., lv Houston 8.30 a.m., ar Temple 1.30 p.m.
+# Table references printed at the names: Amarillo 7, 96 (or 98; tiny); Canyon 7; Plainview 98; Clovis 7, 98; Lubbock 99, 100, 102; Slaton 102; Sweetwater 91; Santa Anna 76; Bangs 73, 76; Brownwood 73, 76, 81; Lometa 76, 81; Temple 72, 76, 86.
+# "Furguson" and "Kaffir" as printed. Finney 68.8: the point is not printed ("68 8").
+# The Clovis columns are headed 98 - 91 and 92 - 97 (the number changes at Farwell-Texico): written here as 91 and 92, one train with the Lubbock - Sweetwater columns (Claude, 24 Dec 2026).

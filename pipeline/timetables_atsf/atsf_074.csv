@@ -1,0 +1,12 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 74 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=52 dir=up days="ex Sun" kind=mixed
+#train col=c2 num=55 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=50 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Whitewater, N. Mex.|ATSF_WHITEWATER_NM",1,E,12.05p,5.15p,5.35p,11.30a
+8.3,"Hurley, N. Mex.|ATSF_HURLEY_NM",0,E,1.15p,4.50p,6.05p,11.05a
+12.9,"Bayard, N. Mex.|ATSF_BAYARD_NM",0,E,1.40p,3.55p,,
+14.4,"Hanover Jct., N. Mex.|ATSF_HANOVER_JCT_NM",0,E,1.51p,ar 2.45p / lv 3.50p,,
+14.7,"Cobre, N. Mex.|ATSF_COBRE_NM",0,E,f1.55p,f2.40p,,
+16.7,"Santa Rita, N. Mex.|ATSF_SANTA_RITA_NM",1,E,2.05p,2.30p,,

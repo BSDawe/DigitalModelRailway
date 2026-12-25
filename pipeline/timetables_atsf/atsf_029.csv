@@ -1,0 +1,14 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 29 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=90 dir=down days="daily" kind=passenger
+#train col=c1 num=130 dir=down days="daily" kind=passenger
+#train col=c2 num=101 dir=up days="daily" kind=passenger
+#train col=c3 num=141 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Pueblo, Colo.|ATSF_PUEBLO_CO",1,E,12.55p,6.55a,5.55p,12.55a
+32.1,"Fountain, Colo.|ATSF_FOUNTAIN_CO",0,E,,,f5.15p,
+44.5,"Colorado Springs, Colo.|ATSF_COLORADO_SPRINGS_CO",1,E,1.59p,8.00a,5.00p,12.00a
+63.8,"Monument, Colo.|ATSF_MONUMENT_CO",0,E,f2.32p,,,
+76.3,"Larkspur, Colo.|ATSF_LARKSPUR_CO",0,E,f2.52p,,,11.00p
+86.8,"Castle Rock, Colo.|ATSF_CASTLE_ROCK_CO",0,E,,,f3.52p,
+108.7,"Littleton, Colo.|ATSF_LITTLETON_CO",0,E,3.36p,,,
+119.3,"Denver, Colo.|UP_DENVER_CO",1,E,4.00p,9.50a,3.05p,9.50p

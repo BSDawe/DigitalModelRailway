@@ -1,0 +1,8 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 85 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=79 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=80 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Geuda Springs, Kan.|ATSF_GEUDA_SPRINGS_KS",1,E,11.10a,11.00a
+5.1,"Ashton, Kan.|ATSF_ASHTON_KS",0,E,11.30a,10.45a
+9.2,"Portland, Kan.|ATSF_PORTLAND_KS",0,E,11.55a,10.30a
+15.0,"South Haven, Kan.|ATSF_SOUTH_HAVEN_KS",1,E,12.15p,10.00a

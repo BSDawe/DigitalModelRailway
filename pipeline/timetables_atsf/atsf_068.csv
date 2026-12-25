@@ -1,0 +1,11 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 68 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=67 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=68 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,7.10a,5.30p
+15.2,"Goddard, Kan.|ATSF_GODDARD_KS",0,E,7.53a,4.10p
+27.0,"Cheney, Kan.|ATSF_CHENEY_KS",0,E,8.23a,3.30p
+35.3,"Murdock, Kan.|ATSF_MURDOCK_KS",0,E,8.44a,3.05p
+45.6,"Kingman, Kan.|ATSF_KINGMAN_KS",1,E,9.30a,2.30p
+63.6,"Cunningham, Kan.|ATSF_CUNNINGHAM_KS",0,E,10.30a,12.25p
+80.7,"Pratt, Kan.|ATSF_PRATT_KS",1,E,11.15a,11.30a

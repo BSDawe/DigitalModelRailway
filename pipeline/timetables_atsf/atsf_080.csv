@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 80 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=71 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=72 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Caney, Kan.|ATSF_CANEY_KS",1,E,8.25a,2.35p
+9.4,"Hulah, Okla.|ATSF_HULAH_OK",0,E,8.44a,2.10p
+22.2,"Bigheart, Kan.|ATSF_BIGHEART_KS",0,E,f9.08a,f1.45p
+37.1,"Pawhuska, Okla.|ATSF_PAWHUSKA_OK",0,E,9.36a,1.15p
+66.5,"Ralston, Okla.|ATSF_RALSTON_OK",1,E,11.00a,11.40a

@@ -1,0 +1,46 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 102 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger
+#train col=c1 num=7 dir=up days="daily" kind=passenger
+#train col=c2 num=61 dir=up days="daily" kind=passenger name="Golden Gate"
+#train col=c3 num=63 dir=up days="daily" kind=passenger name="Golden Gate"
+#train col=c4 num=60 dir=down days="daily" kind=passenger name="Golden Gate"
+#train col=c5 num=62 dir=down days="daily" kind=passenger name="Golden Gate"
+#train col=c6 num=6 dir=down days="daily" kind=passenger
+#train col=c7 num=23 dir=up days="daily" kind=passenger name="The Grand Canyon"
+#train col=c8 num=26 dir=down days="daily" kind=motor
+#train col=c9 num=15 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Oakland, Calif.|ATSF_OAKLAND_CA",1,E,12.55p,9.30a,8.00p,12.25a,11.22a,9.22p,1.35a,,,
+2.9,"Berkeley, Calif.|ATSF_BERKELEY_CA",1,E,1.05p,9.20a,7.50p,12.15a,11.32a,9.32p,1.45a,,,
+10.9,"Richmond, Calif.|ATSF_RICHMOND_CA",1,E,1.25p,9.00a,7.30p,11.56p,11.50a,9.50p,2.05a,,,
+19.0,"Pinole, Calif.|ATSF_PINOLE_CA",0,E,1.39p,f8.39a,7.18p,11.44p,12.00p,10.00p,2.20a,,,
+36.9,"Port Chicago, Calif.|ATSF_PORT_CHICAGO_CA",0,E,2.10p,f8.00a,,,,,2.52a,,,
+44.7,"Pittsburg, Calif.|ATSF_PITTSBURG_CA",1,E,2.21p,f7.45a,,,,,3.03a,,,
+48.4,"Antioch, Calif.|ATSF_ANTIOCH_CA",0,E,2.29p,7.38a,,,,,3.12a,,,
+54.4,"Oakley, Calif.|ATSF_OAKLEY_CA",0,E,f2.38p,f7.25a,,,,,f3.21a,,,
+57.5,"Knightsen, Calif.|ATSF_KNIGHTSEN_CA",0,E,f2.43p,f7.19a,,,,,f3.26a,,,
+65.7,"Middle River, Calif.|ATSF_MIDDLE_RIVER_CA",0,E,f2.54p,f7.05a,,,,,f3.38a,,,
+71.2,"Holt, Calif.|ATSF_HOLT_CA",0,E,f3.01p,f6.57a,,,,,f3.47a,,,
+79.1,"Stockton, Calif.|ATSF_STOCKTON_CA",1,E,3.20p,6.45a,6.07p,10.31p,1.12p,11.10p,4.15a,,,
+98.9,"Escalon, Calif.|ATSF_ESCALON_CA",0,E,f3.47p,f6.08a,,,,,f4.42a,,,
+104.2,"Riverbank, Calif.|ATSF_RIVERBANK_CA",0,E,4.00p,6.00a,,,,,4.55a,,,
+111.3,"Empire, Calif.|ATSF_EMPIRE_CA",0,E,f4.08p,f5.40a,,,,,f5.04a,,,
+114.7,"Hughson, Calif.|ATSF_HUGHSON_CA",0,E,4.18p,f5.35a,,,,,5.14a,,,
+120.9,"Denair, Calif.|ATSF_DENAIR_CA",0,E,f4.28p,f5.23a,,,,,f5.23a,,,
+144.4,"Merced, Calif.|ATSF_MERCED_CA",1,E,5.04p,4.45a,5.04p,9.29p,2.08p,12.09a,6.04a,,,
+159.0,"LeGrand, Calif.|ATSF_LEGRAND_CA",0,E,5.28p,f4.27a,,,,,f6.25a,,,
+180.9,"Madera, Calif.|ATSF_MADERA_CA",0,E,,f4.02a,,,,,f6.52a,,,
+202.4,"Fresno, Calif.|ATSF_FRESNO_CA",1,E,ar 6.30p / lv 6.40p,ar 3.12a / lv 3.30a,ar 4.02p / lv 4.05p,ar 8.27p / lv 8.30p,ar 3.02p / lv 3.05p,ar 1.05a / lv 1.07a,ar 7.25a / lv 7.40a,,6.20p,8.50a
+205.3,"Calwa, Calif.|ATSF_CALWA_CA",0,E,6.47p,3.06a,,,,,,,6.27p,8.40a
+224.5,"Laton, Calif.|ATSF_LATON_CA",0,E,f7.10p,f2.41a,,,,,f8.10a,,,
+232.6,"Hanford, Calif.|ATSF_HANFORD_CA",1,E,7.30p,2.28a,3.30p,7.55p,3.45p,1.41a,8.30a,,,
+249.6,"Corcoran, Calif.|ATSF_CORCORAN_CA",1,E,8.00p,1.59a,,,,,8.55a,,,
+258.4,"Angiola, Calif.|ATSF_ANGIOLA_CA",0,E,,f1.47a,,,,,,,,
+268.5,"Allensworth, Calif.|ATSF_ALLENSWORTH_CA",0,E,,f1.35a,,,,,f9.19a,,,
+287.5,"Wasco, Calif.|ATSF_WASCO_CA",0,E,8.45p,1.12a,,,,,9.43a,,,
+295.0,"Shafter, Calif.|ATSF_SHAFTER_CA",0,E,8.57p,1.00a,,,,,9.58a,,,
+312.8,"Bakersfield, Calif.|ATSF_BAKERSFIELD_CA",1,E,ar 9.30p / lv 9.45p,ar 12.20a / lv 12.35a,2.20p,6.45p,5.05p,3.05a,10.30a,1.50p,,
+382.4,"Mojave, Calif.|SP_MOJAVE_CA",1,E,12.10a,10.00p,,,,,,11.20a,,
+402.8,"Muroc, Calif.|ATSF_MUROC_CA",0,E,12.40a,9.10p,,,,,,,,
+443.6,"Hinkley, Calif.|ATSF_HINKLEY_CA",0,E,f1.32a,,,,,,,,,
+453.8,"Barstow, Calif.|UP_BARSTOW_CA",1,E,1.50a,8.00p,,,,,,9.20a,,

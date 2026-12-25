@@ -1,0 +1,14 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 51 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="daily" kind=mixed
+#train col=c1 num=74 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Dodge City, Kan.|ATSF_DODGE_CITY_KS",1,E,11.00a,4.15p
+26.5,"Montezuma, Kan.|ATSF_MONTEZUMA_KS",0,E,12.10p,2.35p
+49.8,"Sublette, Kan.|ATSF_SUBLETTE_KS",0,E,1.20p,1.20p
+58.2,"Satanta, Kan.|ATSF_SATANTA_KS",0,E,1.40p,1.01p
+87.0,"Hugoton, Kan.|ATSF_HUGOTON_KS",1,E,3.05p,11.15a
+103.0,"Rolla, Kan.|ATSF_ROLLA_KS",0,E,3.50p,10.27a
+119.9,"Elkhart, Kan.|ATSF_ELKHART_KS",1,E,4.45p,9.50a
+132.3,"Sturgis, Okla.|ATSF_STURGIS_OK",0,E,f5.17p,f9.15a
+143.8,"Keyes, Okla.|ATSF_KEYES_OK",0,E,5.50p,8.50a
+159.5,"Boise City, Okla.|ATSF_BOISE_CITY_OK",1,E,7.00p,8.15a

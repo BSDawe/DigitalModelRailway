@@ -7,7 +7,7 @@ SYS = os.environ.get('RAIL_SYS', 'prr')                             # 'rdg': too
 if SYS == 'rdg': import rdg_track as prr_track
 elif SYS == 'bo': import bo_track as prr_track                      # tools/bo_lines.py, the Baltimore & Ohio
 elif SYS == 'erie': import erie_track as prr_track                  # tools/erie_lines.py, the Erie
-elif SYS in ('nw', 'nkp'): import importlib; prr_track = importlib.import_module(SYS + '_track')     # tools/nw_lines.py, tools/nkp_lines.py
+elif SYS in ('nw', 'nkp', 'atsf'): import importlib; prr_track = importlib.import_module(SYS + '_track')     # tools/nw_lines.py, tools/nkp_lines.py
 elif SYS == 'cnj': import cnj_track as prr_track                    # tools/cnj_lines.py, the Central R.R. of New Jersey
 else: import prr_track
 from prr_check import load
@@ -28,6 +28,14 @@ PT = {'New York (Penna. Station)': (-73.99362, 40.75034), 'Jersey City (Exchange
       'Detroit (Fort Street Station)': (-83.054339, 42.327308), 'Mackinaw City': (-84.724444, 45.779984), 'Cadillac': (-85.401375, 44.249184), 'Traverse City': (-85.616705, 44.755468), 'Kalamazoo': (-85.584271, 42.295593), 'Washington, Pa. (Main Street)': (-80.2450, 40.1690), 'Louisville (10th and Broadway)': (-85.7690, 38.2470)}
 CITY = {}
 for r in csv.DictReader(open(os.path.join(H, 'places', 'us', 'us_cities.csv'))): CITY.setdefault(r['CITY'].lower(), []).append((float(r['LONGITUDE']), float(r['LATITUDE']), r['STATE_CODE']))
+if SYS == 'atsf':                                                 # GeoNames' towns in place of the U.S. Cities file, whose points are often miles out in the West (pip install geonamescache)
+    import geonamescache
+    _C = CITY; CITY = {}
+    for c in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
+        if c['countrycode'] == 'US': CITY.setdefault(c['name'].lower().replace('saint ', 'st. ').replace('fort ', 'ft. ') if c['name'].startswith('Saint ') else c['name'].lower(), []).append((c['longitude'], c['latitude'], c['admin1code']))
+    for k, v in _C.items():
+        for x in v:
+            if not any(y[2] == x[2] for y in CITY.get(k, [])): CITY.setdefault(k, []).append((*x, 'rough'))
 def bare(n): return re.sub(r'\s*\(.*?\)', '', re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?(?= |$)', '', n)).replace('Mt.', 'Mount').strip()
 strip = lambda s: re.sub(r' (lv|ar)$', '', s)
 ED = json.load(open(os.path.join(H, 'timetables_' + SYS, 'lines.json')))
@@ -104,8 +112,8 @@ def lay(base, T, verbose=False):
                 if d > 500: log.append(f'  {base}: {nm} moved {d:.0f} m to the track')
     def city(i, lim=1500):
         best = None
-        for lo, la, s in CITY.get(bare(S[i][0]).lower(), []):
-            if s in st:
+        for lo, la, s, *rough in CITY.get(bare(S[i][0]).lower(), []):
+            if s in st and not (rough and lim < 2000):
                 nd, d = snap((lo, la), lim)
                 if nd is not None and (best is None or d < best[1]): best = (nd, d)
         return best and best[0]
@@ -125,7 +133,7 @@ def lay(base, T, verbose=False):
     ks = sorted(A)
     for i, j in list(zip(ks, ks[1:])):
         p, L = seg(i, j); dm = S[j][1] - S[i][1]
-        if not B.get('nocity') and (L is None or abs(L - dm) > max(.6, .012 * dm)):
+        if not B.get('nocity') and (SYS == 'atsf' or L is None or abs(L - dm) > max(.6, .012 * dm)):
             last = i
             for k in range(i + 1, j):
                 if S[k][1] - S[last][1] < 6 or S[j][1] - S[k][1] < 4: continue

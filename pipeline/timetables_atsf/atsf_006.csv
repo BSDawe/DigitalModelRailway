@@ -1,0 +1,26 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 6 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=10 dir=down days="daily" kind=passenger name="Centennial State"
+#train col=c1 num=9 dir=up days="daily" kind=passenger name="Centennial State"
+#train col=c2 num=14 dir=down days="daily" kind=passenger
+#train col=c3 num=13 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Pueblo, Colo.|ATSF_PUEBLO_CO",1,E,6.00p,12.45p,1.05a,6.45a
+9.2,"Devine, Colo.|ATSF_DEVINE_CO",0,E,,f12.25p,,
+15.2,"Avondale, Colo.|ATSF_AVONDALE_CO",0,E,,12.15p,,
+20.2,"Boone, Colo.|ATSF_BOONE_CO",0,E,,f12.05p,,
+35.7,"Fowler, Colo.|ATSF_FOWLER_CO",0,E,,11.44a,1.48a,
+44.3,"Manzanola, Colo.|ATSF_MANZANOLA_CO",0,E,,11.30a,f1.58a,
+53.2,"Rocky Ford, Colo.|ATSF_ROCKY_FORD_CO",1,E,6.49p,11.20a,2.05a,5.45a
+59.0,"Swink, Colo.|ATSF_SWINK_CO",1,E,,11.08a,,
+63.9,"La Junta, Colo.|ATSF_LA_JUNTA_CO",1,E,ar 7.10p / lv 7.20p,ar 10.45a / lv 11.00a,2.30a,5.30a
+82.8,"Las Animas, Colo.|ATSF_LAS_ANIMAS_CO",1,E,f7.43p,f10.22a,,
+116.5,"Lamar, Colo.|ATSF_LAMAR_CO",1,E,8.25p,9.46a,,
+164.9,"Syracuse, Kan.|ATSF_SYRACUSE_KS",1,E,ar 9.20p / lv 9.25p,ar 8.47a / lv 8.52a,,
+216.4,"Garden City, Kan.|ATSF_GARDEN_CITY_KS",1,E,10.25p,7.55a,,
+266.3,"Dodge City, Kan.|ATSF_DODGE_CITY_KS",1,E,ar 11.30p / lv 11.35p,ar 6.50a / lv 6.55a,,
+302.1,"Kinsley, Kan.|ATSF_KINSLEY_KS",1,E,,6.05a,,
+326.9,"Macksville, Kan.|ATSF_MACKSVILLE_KS",0,E,f12.47a,f5.39a,,
+338.5,"St. John, Kan.|ATSF_ST_JOHN_KS",0,E,f1.03a,f5.28a,,
+347.5,"Stafford, Kan.|ATSF_STAFFORD_KS",0,E,f1.14a,f5.18a,,
+386.5,"Hutchinson, Kan.|ATSF_HUTCHINSON_KS",1,E,1.55a,4.32a,,
+419.4,"Newton, Kan.|ATSF_NEWTON_KS",1,E,2.50a,4.00a,,

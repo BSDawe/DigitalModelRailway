@@ -1,0 +1,23 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 21 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=170-117 dir=down days="daily" kind=passenger
+#train col=c1 num=118-181 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Phoenix, Ariz.|SP_PHOENIX_AZ",1,E,8.45p,11.10a
+9.5,"Glendale, Ariz.|ATSF_GLENDALE_AZ",0,E,9.06p,
+13.8,"Peoria, Ariz.|ATSF_PEORIA_AZ",0,E,9.15p,
+43.4,"Castle Hot Springs, Ariz.|ATSF_CASTLE_HOT_SPRINGS_AZ",0,E,f9.52p,
+54.1,"Wickenburg, Ariz.|ATSF_WICKENBURG_AZ",1,E,10.12p,9.40a
+58.8,"Matthie, Ariz.|ATSF_MATTHIE_AZ",0,E,ar 10.22p / lv 10.25p,9.30a
+65.0,"Divide, Ariz.|ATSF_DIVIDE_AZ",0,E,f10.35p,f9.22a
+73.3,"Forepaugh, Ariz.|ATSF_FOREPAUGH_AZ",0,E,f10.46p,f9.12a
+81.0,"Aguila, Ariz.|ATSF_AGUILA_AZ",0,E,10.57p,9.02a
+89.9,"Golden, Ariz.|ATSF_GOLDEN_AZ",0,E,f11.08p,f8.51a
+103.6,"Wenden, Ariz.|ATSF_WENDEN_AZ",0,E,f11.25p,f8.34a
+108.8,"Salome, Ariz.|ATSF_SALOME_AZ",0,E,11.34p,8.27a
+119.1,"Vicksburg, Ariz.|ATSF_VICKSBURG_AZ",0,E,f11.48p,f8.03a
+138.7,"Bouse, Ariz.|ATSF_BOUSE_AZ",0,E,12.13a,7.34a
+164.6,"Parker, Ariz.|ATSF_PARKER_AZ",1,E,ar 12.50a / lv 12.55a,ar 6.55a / lv 7.00a
+178.9,"Vidal, Calif.|ATSF_VIDAL_CA",0,E,f1.19a,f6.27a
+199.3,"Rice, Calif.|ATSF_RICE_CA",1,E,1.48a,5.55a
+223.0,"Milligan, Calif.|ATSF_MILLIGAN_CA",0,E,f2.22a,f5.15a
+249.3,"Cadiz, Calif.|ATSF_CADIZ_CA",1,E,3.15a,4.30a

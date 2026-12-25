@@ -1,0 +1,58 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 7 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="daily" kind=motor
+#train col=c1 num=46 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,6.40a,11.30p
+15.6,"Mulvane, Kan.|ATSF_MULVANE_KS",0,E,7.00a,11.00p
+34.1,"Wellington, Kan.|ATSF_WELLINGTON_KS",1,E,7.40a,10.25p
+42.2,"Mayfield, Kan.|ATSF_MAYFIELD_KS",0,E,7.53a,10.08p
+49.3,"Milan, Kan.|ATSF_MILAN_KS",0,E,8.02a,9.57p
+54.4,"Argonia, Kan.|ATSF_ARGONIA_KS",0,E,8.16a,9.47p
+61.7,"Danville, Kan.|ATSF_DANVILLE_KS",0,E,8.25a,9.35p
+69.0,"Harper, Kan.|ATSF_HARPER_KS",1,E,8.43a,9.23p
+80.8,"Attica, Kan.|ATSF_ATTICA_KS",1,E,9.05a,8.59p
+87.4,"Crisfield, Kan.|ATSF_CRISFIELD_KS",0,E,9.15a,8.45p
+95.0,"Hazelton, Kan.|ATSF_HAZELTON_KS",0,E,9.25a,8.30p
+102.1,"Kiowa, Kan.|ATSF_KIOWA_KS",1,E,9.40a,8.15p
+122.0,"Cherokee, Okla.|ATSF_CHEROKEE_OK",1,E,10.11a,7.35p
+127.8,"Yewed, Okla.|ATSF_YEWED_OK",0,E,10.25a,7.25p
+136.2,"Carmen, Okla.|ATSF_CARMEN_OK",0,E,10.41a,7.07p
+141.0,"Aline, Okla.|ATSF_ALINE_OK",0,E,10.50a,6.58p
+148.3,"West Cleo, Okla.|ATSF_WEST_CLEO_OK",0,E,11.03a,6.44p
+151.5,"Orienta, Okla.|ATSF_ORIENTA_OK",0,E,11.09a,6.38p
+157.7,"Fairview, Okla.|ATSF_FAIRVIEW_OK",0,E,11.27a,6.25p
+169.3,"Longdale, Okla.|ATSF_LONGDALE_OK",0,E,11.51a,6.00p
+175.7,"Canton, Okla.|ATSF_CANTON_OK",0,E,12.04p,5.48p
+186.7,"Oakwood, Okla.|ATSF_OAKWOOD_OK",0,E,12.26p,5.28p
+193.0,"Nobscott, Okla.|ATSF_NOBSCOTT_OK",0,E,f12.37p,f5.15p
+200.5,"Thomas, Okla.|ATSF_THOMAS_OK",0,E,12.53p,5.00p
+209.7,"Custer City, Okla.|ATSF_CUSTER_CITY_OK",0,E,1.13p,4.42p
+216.9,"Arapaho, Okla.|ATSF_ARAPAHO_OK",0,E,1.28p,4.29p
+222.5,"Clinton, Okla.|ATSF_CLINTON_OK",1,E,1.50p,4.15p
+233.5,"Braithwaite, Okla.|ATSF_BRAITHWAITE_OK",0,E,f2.18p,f3.39p
+241.6,"Dill City, Okla.|ATSF_DILL_CITY_OK",0,E,2.33p,3.26p
+250.4,"Sentinel, Okla.|ATSF_SENTINEL_OK",0,E,2.51p,3.13p
+256.5,"Cambridge, Okla.|ATSF_CAMBRIDGE_OK",0,E,f3.02p,f3.02p
+262.6,"Lone Wolf, Okla.|ATSF_LONE_WOLF_OK",0,E,3.13p,2.48p
+270.0,"Lugert, Okla.|ATSF_LUGERT_OK",0,E,3.26p,2.35p
+279.2,"Blair, Okla.|ATSF_BLAIR_OK",0,E,3.42p,2.21p
+289.0,"Altus, Okla.|ATSF_ALTUS_OK",1,E,ar 4.00p / lv 4.05p,ar 1.40p / lv 2.05p
+300.0,"Elmer, Okla., Okla.|ATSF_ELMER_OKLA_OK",0,E,4.25p,1.20p
+310.0,"Odell, Tex., Tex.|ATSF_ODELL_TEX_TX",0,E,4.43p,1.04p
+319.2,"Chillicothe, Tex.|ATSF_CHILLICOTHE_TX",1,E,4.59p,12.48p
+326.0,"Medicine Mound, Tex.|ATSF_MEDICINE_MOUND_TX",0,E,5.12p,12.36p
+336.3,"Margaret, Tex.|ATSF_MARGARET_TX",0,E,5.29p,12.19p
+343.0,"Crowell, Tex.|ATSF_CROWELL_TX",0,E,5.43p,12.08p
+350.8,"Foard City, Tex.|ATSF_FOARD_CITY_TX",0,E,5.57p,11.55a
+360.1,"Truscott, Tex.|ATSF_TRUSCOTT_TX",0,E,6.12p,11.39a
+372.8,"Benjamin, Tex.|ATSF_BENJAMIN_TX",0,E,6.33p,11.18a
+384.8,"Knox City, Tex.|ATSF_KNOX_CITY_TX",1,E,6.56p,11.00a
+387.4,"O'Brien, Tex.|ATSF_OBRIEN_TX",0,E,7.01p,10.56a
+392.2,"Rochester, Tex.|ATSF_ROCHESTER_TX",0,E,7.09p,10.48a
+401.8,"Rule, Tex.|ATSF_RULE_TX",0,E,7.24p,10.33a
+410.1,"Sagerton, Tex.|ATSF_SAGERTON_TX",0,E,7.38p,10.20a
+427.5,"Hamlin, Tex.|ATSF_HAMLIN_TX",1,E,8.15p,9.50a
+436.0,"McCaulley, Tex.|ATSF_MCCAULLEY_TX",0,E,8.31p,9.31a
+440.8,"Sylvester, Tex.|ATSF_SYLVESTER_TX",0,E,8.39p,9.23a
+448.2,"Longworth, Tex.|ATSF_LONGWORTH_TX",0,E,8.52p,9.10a
+461.8,"Sweetwater, Tex.|ATSF_SWEETWATER_TX",1,E,9.20p,8.45a

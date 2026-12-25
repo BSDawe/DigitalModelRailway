@@ -1,0 +1,11 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 71 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=86 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Manchester, Kan.|ATSF_MANCHESTER_KS",1,E,8.35a,1.30p
+5.7,"Vine Creek, Kan.|ATSF_VINE_CREEK_KS",0,E,8.50a,1.05p
+14.4,"Wells, Kan.|ATSF_WELLS_KS",0,E,9.20a,12.45p
+24.1,"Minneapolis, Kan.|ATSF_MINNEAPOLIS_KS",1,E,9.53a,12.26p
+34.3,"Ada, Kan.|ATSF_ADA_KS",0,E,10.26a,11.45a
+38.7,"Milo, Kan.|ATSF_MILO_KS",0,E,10.40a,11.35a
+43.1,"Barnard, Kan.|ATSF_BARNARD_KS",1,E,10.55a,11.25a

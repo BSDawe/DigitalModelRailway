@@ -1,0 +1,20 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 107 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=6 dir=down days="Fri" kind=mixed
+#train col=c1 num=5 dir=up days="Fri" kind=mixed
+#train col=c2 num=4 dir=down days="Mon,Wed" kind=mixed
+#train col=c3 num=3 dir=up days="Mon,Wed" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"San Pedro, Sin.|KCMO_SAN_PEDRO_SI",1,E,3.10p,2.50p,,
+5.0,"Hornillos, Sin.|KCMO_HORNILLOS_SI",0,E,3.30p,2.34p,,
+8.7,"Tetaroba, Sin.|KCMO_TETAROBA_SI",0,E,3.42p,2.22p,,
+15.5,"El Fuerte, Sin.|KCMO_EL_FUERTE_SI",0,E,4.07p,2.00p,,
+26.1,"Norotes, Sin.|KCMO_NOROTES_SI",0,E,4.47p,1.20p,,
+33.6,"Vega, Sin.|KCMO_VEGA_SI",0,E,5.12p,12.55p,,
+39.8,"San Blas, Sin.|SP_SAN_BLAS_SIN",0,E,ar 5.35p / lv 6.30p,ar 11.40a / lv 12.30p,6.20p,3.50p
+42.9,"Sufragio, Sin.|KCMO_SUFRAGIO_SI",0,E,6.45p,11.23a,6.35p,3.35p
+46.0,"Charay, Sin.|KCMO_CHARAY_SI",0,E,7.00p,11.08a,6.50p,3.15p
+49.7,"Cañas, Sin.|KCMO_CAÑAS_SI",0,E,7.15p,10.56a,7.02p,3.03p
+51.6,"Constancia, Sin.|KCMO_CONSTANCIA_SI",0,E,7.21p,10.50a,7.10p,2.57p
+56.5,"Cerrillos, Sin.|KCMO_CERRILLOS_SI",0,E,7.40p,10.38a,7.27p,2.40p
+64.6,"Empalme Mochis, Sin.|KCMO_EMPALME_MOCHIS_SI",0,E,8.10p,10.08a,7.52p,2.08p
+65.0,"Los Mochis, Sin.|KCMO_LOS_MOCHIS_SI",1,E,8.20p,10.00a,8.00p,2.00p

@@ -1,0 +1,27 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 105 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="Mon,Wed,Fri" kind=motor
+#train col=c1 num=3 dir=up days="Tue,Thu,Sat" kind=motor
+#train col=c2 num=2 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c3 num=1 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Ojinaga, Chih.|KCMO_OJINAGA_CH",1,E,10.00a,3.50p,10.00a,6.50p
+19.9,"Chapo, Chih.|KCMO_CHAPO_CH",0,E,10.40a,3.13p,11.00a,6.00p
+28.0,"La Mula, Chih.|KCMO_LA_MULA_CH",0,E,11.00a,2.53p,11.30a,5.31p
+36.7,"Lagunitas, Chih.|KCMO_LAGUNITAS_CH",0,E,11.23a,2.33p,11.55a,5.06p
+49.7,"Volcanes, Chih.|KCMO_VOLCANES_CH",0,E,11.53a,2.10p,12.30p,4.28p
+60.9,"Chilicote, Chih.|KCMO_CHILICOTE_CH",0,E,12.08p,2.00p,12.55p,4.06p
+75.2,"Púlpito, Chih.|KCMO_PÚLPITO_CH",0,E,12.36p,1.25p,1.25p,3.31p
+80.2,"Marquez, Chih.|KCMO_MARQUEZ_CH",0,E,12.46p,1.10p,1.37p,3.10p
+82.6,"Falomir, Chih.|KCMO_FALOMIR_CH",0,E,1.13p,1.00p,2.04p,3.00p
+85.1,"Pueblito, Chih.|KCMO_PUEBLITO_CH",0,E,1.21p,12.32p,2.14p,2.33p
+90.7,"Picachos, Chih.|KCMO_PICACHOS_CH",0,E,1.38p,12.17p,2.31p,2.15p
+98.2,"San Sostenes, Chih.|KCMO_SAN_SOSTENES_CH",0,E,1.55p,11.56a,3.02p,1.55p
+105.6,"Colonias, Chih.|KCMO_COLONIAS_CH",0,E,2.20p,11.36a,3.30p,1.27p
+112.5,"Encantada, Chih.|KCMO_ENCANTADA_CH",0,E,2.37p,11.18a,3.51p,1.05p
+134.8,"Trancas, Chih.|KCMO_TRANCAS_CH",0,E,3.28p,10.26a,4.51p,12.05p
+151.0,"Aldama, Chih.|KCMO_ALDAMA_CH",0,E,4.07p,9.46a,5.41p,11.15a
+152.8,"Bosque, Chih.|KCMO_BOSQUE_CH",0,E,4.10p,9.42a,5.46p,11.05a
+155.3,"Calera, Chih.|KCMO_CALERA_CH",0,E,4.17p,9.35a,5.53p,10.44a
+161.6,"Müller, Chih.|KCMO_MÜLLER_CH",0,E,4.30p,9.21a,6.07p,10.30a
+166.5,"Tabalaopa, Chih.|KCMO_TABALAOPA_CH",0,E,4.42p,9.06a,6.22p,10.10a
+170.9,"Chihuahua, Chih.|KCMO_CHIHUAHUA_CH",1,E,4.50p,9.00a,6.40p,10.00a

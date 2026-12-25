@@ -29,10 +29,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, Santa Fe, R.F.&P., C.&O., L.&N., Southern and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, R.F.&P., C.&O., L.&N., Southern and others are not on the map.
 - The Southern: carry Nos. 17 / 18, 41 / 42, 45 / 46 on from Lynchburg (Kemper Street) and Bristol; they are the N.&W.'s on the map meanwhile. The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
-- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). Santa Fe colour for Daggett - San Bernardino - Riverside
-  (now U.P.). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
+- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
@@ -42,6 +41,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] CN Red Deer spur: Brendan drew a slight error and will correct it (his trace is folder 0 of the same file; traces/alberta_railway_bits.kml no. 3). Track Red Deer Junction - Red Deer 9.9 miles, printed 8.4.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Nickel Plate: 95th Street - Grand Crossing, Chicago (3 miles, dashed).
+- [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
+  El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot. San Diego: the San Diego & Arizona Eastern's station is 1.1 km from Union Depot.
 - [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: Dyer - Hammond - State Line (straight), New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -57,6 +58,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Western Maryland: Hillen Station and the last 300 m into it, Hagerstown and Cumberland (its own stations, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
   Cumberland or at Hagerstown? Monon: Hammond, one station with the Erie? Mitchell, Roachdale and Linden, union stations?
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
+- [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima, Hammond; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
@@ -77,6 +79,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
 
 ## Confirm (built one way meanwhile)
+- [ ] Santa Fe: trains printed "Motor" are drawn as motor trains. Trains with two numbers in the condensed tables (15-47, 11-211, 11-111, 48-4, 212-12, 1-5, 23-9 ...) are drawn as two trains with a change at Kansas City or Newton, as the numbered tables print them. No. 42 has
+  no westbound partner in the tables. Nos. 77 and 78 are taken to start and end at Fort Worth (Table 73 is headed 112-77 and 78-111).
+- [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).
 - [ ] Norfolk & Western: the local service Radford - Walton that meets Nos. 15 and 16 (no bus sign) is drawn as trains. Its colour, dark maroon, is Claude's pick. Nickel Plate Nos. 5 - 8 carried through cars to Hoboken over the Lackawanna: not joined.
 - [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74

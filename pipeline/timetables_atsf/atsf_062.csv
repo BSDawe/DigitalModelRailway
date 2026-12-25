@@ -1,0 +1,12 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 62 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=81 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=82 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"South Haven, Kan.|ATSF_SOUTH_HAVEN_KS",1,E,12.15p,1.05p
+4.4,"Drury, Kan.|ATSF_DRURY_KS",0,E,12.35p,12.35p
+10.2,"Caldwell, Kan.|ATSF_CALDWELL_KS",1,E,1.05p,12.00p
+14.1,"Johnstons, Kan.|ATSF_JOHNSTONS_KS",0,E,f1.25p,f11.25a
+16.7,"Doster, Kan.|ATSF_DOSTER_KS",0,E,f1.35p,f11.15a
+20.8,"Metcalf, Kan.|ATSF_METCALF_KS",0,E,f1.53p,f11.01a
+25.9,"Bluff City, Kan.|ATSF_BLUFF_CITY_KS",1,E,2.15p,10.45a
+36.8,"Anthony, Kan.|ATSF_ANTHONY_KS",1,E,3.00p,10.00a

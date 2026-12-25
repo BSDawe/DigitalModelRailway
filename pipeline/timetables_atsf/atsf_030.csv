@@ -1,0 +1,21 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 30 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=115 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=116 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sealy, Tex.|ATSF_SEALY_TX",1,E,7.45a,3.00p
+10.1,"Beard, Tex.|ATSF_BEARD_TX",0,E,f8.07a,f2.35p
+18.3,"Eagle Lake, Tex.|ATSF_EAGLE_LAKE_TX",0,E,ar 8.30a / lv 10.40a,2.05p
+23.8,"Matthews, Tex.|ATSF_MATTHEWS_TX",0,E,f11.02a,f1.35p
+26.1,"McDow, Tex.|ATSF_MCDOW_TX",0,E,f11.10a,f1.25p
+29.1,"Bonus, Tex.|ATSF_BONUS_TX",0,E,f11.20a,f1.15p
+30.3,"Nedra, Tex.|ATSF_NEDRA_TX",0,E,f11.25a,f1.10p
+33.5,"Egypt, Tex.|ATSF_EGYPT_TX",0,E,f11.35a,f1.01p
+38.1,"Glen Flora, Tex.|ATSF_GLEN_FLORA_TX",0,E,f11.48a,f12.48p
+44.3,"Wharton, Tex.|ATSF_WHARTON_TX",0,E,ar 12.05p / lv 12.25p,ar 11.30a / lv 12.20p
+52.6,"Lane City, Tex.|ATSF_LANE_CITY_TX",0,E,f12.50p,f10.55a
+56.3,"Cane Jct., Tex.|ATSF_CANE_JCT_TX",0,E,f12.59p,f10.40a
+57.6,"Magnet, Tex.|ATSF_MAGNET_TX",0,E,f1.05p,f10.35a
+69.7,"Bay City, Tex.|ATSF_BAY_CITY_TX",0,E,ar 1.55p / lv 2.50p,ar 9.15a / lv 10.00a
+80.7,"Wadsworth, Tex.|ATSF_WADSWORTH_TX",0,E,f3.25p,f8.40a
+86.0,"Gulf Hill, Tex.|ATSF_GULF_HILL_TX",0,E,f3.50p,f8.15a
+91.1,"Matagorda, Tex.|ATSF_MATAGORDA_TX",1,E,4.30p,8.00a

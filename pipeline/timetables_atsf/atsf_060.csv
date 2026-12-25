@@ -1,0 +1,12 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 60 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=passenger
+#train col=c1 num=15 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Williams, Ariz.|ATSF_WILLIAMS_AZ",1,E,6.15a,12.20a
+9.5,"Red Lake, Ariz.|ATSF_RED_LAKE_AZ",0,E,f6.39a,f11.48p
+21.1,"Quivero, Ariz.|ATSF_QUIVERO_AZ",0,E,f7.04a,f11.25p
+38.3,"Willaha, Ariz.|ATSF_WILLAHA_AZ",0,E,,f10.54p
+45.5,"Anita, Ariz.|ATSF_ANITA_AZ",0,E,f7.47a,f10.43p
+52.6,"Apex, Ariz.|ATSF_APEX_AZ",0,E,f8.12a,f10.27p
+57.8,"Coconino, Ariz.|ATSF_COCONINO_AZ",0,E,f8.28a,
+64.3,"Grand Canyon, Ariz.|ATSF_GRAND_CANYON_AZ",1,E,9.00a,10.00p

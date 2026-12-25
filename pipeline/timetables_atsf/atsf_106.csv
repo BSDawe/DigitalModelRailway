@@ -1,0 +1,20 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 106 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=1 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"La Junta, Chih.|KCMO_LA_JUNTA_CH",1,E,3.45p,3.40p
+6.2,"Miñaca, Chih.|KCMO_MIÑACA_CH",0,E,4.05p,3.20p
+15.5,"Gonzales, Chih.|KCMO_GONZALES_CH",0,E,f4.35p,f2.40p
+18.0,"San Francisco, Chih.|KCMO_SAN_FRANCISCO_CH",0,E,f4.43p,f2.30p
+21.1,"Terrero, Chih.|KCMO_TERRERO_CH",0,E,4.55p,2.15p
+24.9,"Vergel, Chih.|KCMO_VERGEL_CH",0,E,f5.05p,f1.58p
+31.6,"Sigoyna, Chih.|KCMO_SIGOYNA_CH",0,E,f5.20p,f1.38p
+35.3,"Pichachic, Chih.|KCMO_PICHACHIC_CH",0,E,f5.35p,f1.20p
+41.5,"Ataros, Chih.|KCMO_ATAROS_CH",0,E,5.58p,12.55p
+47.1,"Treviño, Chih.|KCMO_TREVIÑO_CH",0,E,f6.25p,f12.30p
+54.0,"San Juanito, Chih.|KCMO_SAN_JUANITO_CH",0,E,6.50p,11.55a
+56.4,"Yerbaniz, Chih.|KCMO_YERBANIZ_CH",0,E,f7.00p,f11.38a
+58.9,"La Laja, Chih.|KCMO_LA_LAJA_CH",0,E,f7.08p,f11.27a
+62.0,"Babureachic, Chih.|KCMO_BABUREACHIC_CH",0,E,f7.23p,f10.57a
+65.8,"Bocoyna, Chih.|KCMO_BOCOYNA_CH",0,E,7.33p,10.40a
+76.9,"Creel, Chih.|KCMO_CREEL_CH",1,E,8.10p,10.00a

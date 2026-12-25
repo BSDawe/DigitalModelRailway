@@ -1,0 +1,25 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 24 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=145 dir=down days="daily" kind=motor
+#train col=c1 num=146 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Sweetwater, Tex.|ATSF_SWEETWATER_TX",1,E,8.30a,9.15p
+5.3,"Shaufler, Tex.|ATSF_SHAUFLER_TX",0,E,f8.39a,f9.04p
+17.2,"Maryneal, Tex.|ATSF_MARYNEAL_TX",0,E,9.00a,8.46p
+30.9,"Blackwell, Tex.|ATSF_BLACKWELL_TX",0,E,9.23a,8.25p
+37.4,"Ft. Chadbourne, Tex.|ATSF_FT_CHADBOURNE_TX",0,E,f9.33a,f8.11p
+45.2,"Bronte, Tex.|ATSF_BRONTE_TX",0,E,9.46a,8.00p
+55.4,"Tennyson, Tex.|ATSF_TENNYSON_TX",0,E,10.03a,7.42p
+62.0,"Wooland, Tex.|ATSF_WOOLAND_TX",0,E,10.14a,7.31p
+77.3,"San Angelo, Tex.|ATSF_SAN_ANGELO_TX",1,E,ar 10.45a / lv 11.00a,ar 5.45p / lv 7.00p
+92.3,"Tankersly, Tex.|ATSF_TANKERSLY_TX",0,E,11.32a,5.15p
+105.6,"Mertzon, Tex.|ATSF_MERTZON_TX",0,E,11.52a,4.56p
+131.5,"Barnhart, Tex.|ATSF_BARNHART_TX",0,E,f12.32p,4.13p
+150.5,"Big Lake, Tex.|ATSF_BIG_LAKE_TX",1,E,f1.03p,3.43p
+160.6,"Best, Tex.|ATSF_BEST_TX",0,E,1.19p,3.26p
+162.7,"Rita Santa, Tex.|ATSF_RITA_SANTA_TX",0,E,f1.23p,f3.21p
+164.7,"Texon, Tex.|ATSF_TEXON_TX",0,E,1.29p,3.18p
+179.8,"Rankin, Tex.|ATSF_RANKIN_TX",0,E,1.55p,2.56p
+198.5,"McCamey, Tex.|ATSF_MCCAMEY_TX",1,E,2.25p,2.25p
+209.5,"Girvin, Tex.|ATSF_GIRVIN_TX",0,E,2.41p,2.04p
+216.8,"Owego, Tex.|ATSF_OWEGO_TX",0,E,f2.52p,f1.51p
+241.6,"Fort Stockton, Tex.|ATSF_FORT_STOCKTON_TX",1,E,3.30p,1.15p

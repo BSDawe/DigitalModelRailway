@@ -1,0 +1,127 @@
+# Atchison, Topeka and Santa Fe, Official Guide May 1948. Table 1. KANSAS CITY AND CHICAGO. Dated April 4, 1948. Central Standard time. Read down.
+# Miles: none printed on this page; taken from the mile column of the opposite direction (page t01w, miles from Chicago), so they go down here.
+
+@table t01e Kansas City - Chicago
+@cols 16 20 18 24 12 58 4 2 22 26 14
+@days daily daily daily daily daily daily daily daily daily exSun exSun
+@start 1.30a 2.55a 6.10a 7.00a 2.15p 5.45p 9.00p 10.45p 11.40p 4.55a 9.05a
+@end a a p p p a a a a a p
+@name 16 Texas Chief
+@name 20 The Chief
+@name 18 The Super Chief
+@name 24 The Grand Canyon
+@name 12 The Chicagoan
+@name 4 California Limited
+@name 2 The Scout
+@name 22 El Capitan
+@note motor 58 26 14
+@section A C
+0.0 | Kansas City | 1.30 2.55 6.10 7.00 2.15 5.45 9.00 10.45 11.40 . .
+4.8 | Sheffield | - - - - - - - - - . .
+8.5 | Sugar Creek | - - - - - 6.03 - - - . .
+11.7 | Courtney | - - - - - 6.08 - - - . .
+17.1 | Atherton | - - - - - f6.15 - - - . .
+24.4 | Sibley | - - - - - 6.27 - - - . .
+29.4 | Floyd | - - - - - f6.35 - - - . .
+34.2 | Camden | - - - - - 6.45 - - - . .
+39.8 | Henrietta | - - - - - 6.55 9.55 - - . .
+45.7 | Hardin | - - - - - 7.05 - - - . .
+54.5 | Norborne | - - - - - 7.20 - - - . .
+64.7 | Carrollton | - - - - - 7.35 10.30 - - . .
+69.0 | Standish | - - - - - f7.40 - - - . .
+76.8 | Bosworth | - - - - - 7.53 - - - . .
+83.0 | Dean Lake | - - - - - f8.05 - - - . .
+86.4 | Whitham | - - - - - f8.10 - - - . .
+90.4 | Mendon | - - - - - 8.20 - - - . .
+96.5 | Rothville | - - - - - f8.28 - - - . .
+103.8 | Marceline ar | - - - 8.55 3.55 8.40 11.15 12.45 - . .
+103.8 | Marceline lv | - - - 8.55 3.55 8.45 11.20 12.50 - . .
+109.6 | Bucklin | - - - - - 8.55 - f1.00 - . .
+114.8 | Hart | - - - - - f9.05 - - - . .
+121.4 | Ethel | - - - - - 9.15 - - - . .
+128.2 | Elmer | - - - - - 9.25 - - - . .
+132.9 | Cardy | - - - - - f9.35 - - - . .
+138.4 | La Plata | - - - f9.34 4.30 9.45 12.05 f1.34 - . .
+144.7 | Gibbs | - - - - - f9.55 - - - . .
+151.0 | Hurdland | - - - - - 10.05 - - - . .
+154.9 | Kenwood | - - - - - - - - - . .
+160.4 | Baring | - - - - - 10.20 - - - . .
+168.5 | Rutledge | - - - - - 10.35 - - - . .
+173.5 | Gorin | - - - - - 10.45 - - - . .
+178.8 | Wyaconda | - - - - - 10.55 - - - . .
+188.0 | Medill | - - - - - 11.10 - - - . .
+195.1 | Revere | - - - - - f11.25 - - - . .
+198.8 | Dumas | - - - - - - - - - . .
+203.1 | Argyle | - - - - - f11.40 - - - . .
+207.7 | New Boston | - - - - - f11.50 - - - . .
+216.5 | Shopton | 5.05 6.50 o9.50 11.05 5.50 12.05 2.00 3.30 3.15 4.55 .
+218.2 | Fort Madison | 5.10 6.55 - 11.10 5.55 12.10 2.10 3.40 3.18 5.30 .
+220.1 | East Fort Madison | - - - - - . - - - 5.35 .
+224.5 | Pontoosuc | - - - - - . - - - 5.41 .
+226.3 | Dallas City | - - - - - . - - - 5.45 .
+232.2 | Lomax | - - - - - . - - - 5.54 .
+242.2 | Stronghurst | - - - - - . - - - 6.09 .
+246.5 | Media | - - - - - . - - - 6.15 .
+249.6 | Smithshire | - - - - - . - - - 6.20 .
+254.0 | Ponemah | - - - - - . - - - 6.26 .
+259.2 | Ormonde | - - - - - . - - - 6.33 .
+260.9 | Nemo | - - - - - . - - - f6.36 .
+265.1 | Cameron | - - - - - . - - - 6.42 .
+267.8 | Surrey | - - - - - . - - - f6.46 .
+273.6 | Galesburg | 5.55 - - 12.01 6.40 . 3.15 4.35 - 7.00 .
+277.0 | East Galesburg | - - - - - . - - - f7.07 .
+279.9 | Knox | - - - - - . - - - f7.10 .
+285.2 | Appleton | - - - - - . - - - 7.17 .
+287.8 | Dahinda | - - - - - . - - - 7.21 .
+292.8 | Williamsfield | - - - - - . - - - 7.30 .
+297.7 | Laura | - - - - - . - - - 7.37 .
+302.8 | Monica | - - - - - . - - - 7.44 .
+306.4 | Princeville | - - - - - . - - - 7.50 .
+313.0 | Edelstein | - - - - - . - - - 8.00 .
+321.0 | Chillicothe ar | 6.35 - - 12.50 7.20 . 4.10 5.30 - 8.10 .
+321.0 | Chillicothe lv | 6.35 - - 12.50 7.20 . 4.15 5.35 - 8.15 .
+330.2 | Wilbern | - - - - - . - - - 8.28 .
+335.1 | La Rose | - - - - - . - - - 8.37 .
+341.2 | Toluca | - - - - - . - - - 8.47 .
+349.0 | Leeds | - - - - - . - - - 8.59 .
+355.3 | Ancona | - - - - - . - - - f9.09 9.05
+357.2 | Moon | - - - - - . - - - f9.14 f9.08
+361.5 | Streator | 7.15 - - 1.30 8.00 . 5.10 6.25 - 9.20 9.30
+366.7 | Kernan | - - - - - . - - - . 9.40
+371.4 | Ransom | - - - - - . - - - . 9.48
+376.3 | Kinsman | - - - - - . - - - . 9.56
+380.3 | Verona | - - - - - . - - - . 10.02
+385.0 | Mazon | - - - - - . - - - . 10.10
+389.2 | Gorman | - - - - - . - - - . f10.15
+392.9 | Coal City | - - - - - . - 7.00 - . 10.21
+398.3 | Lorenzo | - - - - - . - - - . f10.29
+402.9 | Drummond | - - - - - . - - - . f10.37
+405.0 | Millsdale | - - - - - . - - - . f10.40
+413.6 | Joliet | 8.05 - - - 8.50 . f6.19 7.35 - . 10.55
+418.4 | Lockport | - - - - - . - - - . 11.06
+421.8 | Romeo | - - - - - . - - - . f11.11
+426.0 | Lemont | - - - - - . - - - . 11.18
+433.7 | Willow Springs | - - - - - . - - - . f11.30
+438.4 | McCook | - - - - - . - - - . 11.39
+451.1 | Chicago | 9.00 11.30 1.45 3.30 9.45 . 7.30 8.45 7.15 . 12.10
+# Printed under Chicago: (Dearborn Sta.).
+# EXPLANATION OF SIGNS (complete):
+# * Daily (16 20 18 24 12 58 4 2 22). † Daily, except Sunday (26 14). § Sunday only (no train on this page). f Flag stop.
+# n Stops to receive paying passengers for beyond Chicago.
+# p Stops to discharge paying passengers from beyond Kansas City.
+# y Stops to discharge paying passengers from Wichita and beyond.
+# z Stops to discharge paying passengers from scheduled stops in California.
+# V (a check-like sign) Stops to discharge paying passengers from California and Arizona points.
+# o (printed as a natural sign) Operating stop only: 18 at Shopton.
+# Signs printed WITHOUT a time, written '-' above:
+#   16: y at Marceline (arr. line) and La Plata.
+#   20: V at Carrollton, Marceline (arr. line), La Plata, Galesburg, Chillicothe (arr. line), Streator, Joliet.
+#   18: z at Galesburg only.
+#   24: V at every station without a time, Sheffield to McCook, Joliet included.
+#   2: p at every station without a time, Sheffield to McCook; n and p together at Toluca, Ransom, Kinsman, Verona, Mazon.
+#   22: z at Galesburg, Chillicothe (arr. line), Streator, Joliet.
+# Printed along the columns: 16 "Texas Chief. Non Extra Fare Train." 20 "The Chief. Extra fare train. Lightweight Streamlined Standard Sleeping Cars only; for interstate passengers only. Completely Air-conditioned. See rules on page 942."
+#   18 "The Super Chief. Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. Completely Air-conditioned. See rules on page 942." 24 "The Grand Canyon. Non Extra Fare Train."
+#   12 "The Chicagoan. Lightweight Streamlined train. Completely Air-conditioned. Non Extra Fare Train." 4 "California Limited. Non Extra Fare Train." 2 "The Scout. Non Extra Fare Train."
+#   22 "El Capitan. Lightweight Streamlined extra fare train. Completely Air-conditioned. Chair Car passengers only. Leaves Los Angeles and Kansas City. See rules on page 942." 58, 26, 14 "Motor."
+# 14 starts at Ancona 9.05 a.m., ahead of 26 (f9.09), and both run Ancona - Streator: so printed.

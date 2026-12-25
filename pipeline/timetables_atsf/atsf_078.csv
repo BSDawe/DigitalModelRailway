@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 78 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=89 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=90 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lubbock, Tex.|ATSF_LUBBOCK_TX",1,E,9.50a,2.00p
+12.0,"Idalou, Tex.|ATSF_IDALOU_TX",0,E,10.25a,1.24p
+20.3,"Lorenzo, Tex.|ATSF_LORENZO_TX",0,E,10.47a,1.04p
+29.1,"Ralls, Tex.|ATSF_RALLS_TX",0,E,11.10a,12.42p
+38.5,"Crosbyton, Tex.|ATSF_CROSBYTON_TX",1,E,11.35a,12.15p

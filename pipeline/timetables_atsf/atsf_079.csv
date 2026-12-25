@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 79 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=71 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=72 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Larned, Kan.|ATSF_LARNED_KS",1,E,10.00a,2.45p
+17.0,"Rozel, Kan.|ATSF_ROZEL_KS",0,E,10.45a,1.50p
+23.9,"Burdett, Kan.|ATSF_BURDETT_KS",0,E,11.02a,1.30p
+35.4,"Olney, Kan.|ATSF_OLNEY_KS",0,E,11.32a,12.55p
+46.2,"Jetmore, Kan.|ATSF_JETMORE_KS",1,E,12.00p,12.30p

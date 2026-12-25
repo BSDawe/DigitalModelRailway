@@ -1,0 +1,110 @@
+# Santa Fe, Official Guide May 1948, page with Tables 40 - 54: only Tables 45 and 46, both dated April 4, 1948, Central time.
+
+@table t45s Arkansas City - South Shawnee
+@cols 55 305 51
+@days Sun exSun exSun
+@start 5.25a 12.20p 7.00a
+@end a p p
+@note motor 55 305 51
+@section A C
+0.0 | Arkansas City | 5.25 . 7.00
+12.4 | Newkirk | 5.45 . 7.20
+23.1 | Uncas | 6.05 . 7.38
+28.9 | Kaw | 6.15 . 7.47
+37.2 | Burbank | 6.28 . 8.03
+49.1 | Fairfax | 6.45 . 8.25
+54.6 | Ralston | 6.55 . 8.36
+63.8 | Skedee | 7.07 . 8.51
+72.2 | Pawnee | 7.20 . 9.11
+83.5 | Glencoe | 7.41 . 9.33
+95.5 | Stillwater | 8.10 . 9.57
+103.5 | Mehan | f8.20 . f10.13
+106.0 | Ripley | 8.25 . 10.19
+116.6 | Cushing | 8.45 . 10.43
+123.6 | Avery | 8.55 . 10.54
+131.0 | Kendrick | 9.05 . 11.07
+136.6 | Davenport | 9.15 . 11.17
+143.9 | Sparks | 9.25 . 11.30
+148.8 | Payson | 9.32 . 11.38
+153.6 | Meeker | 9.39 . 11.46
+166.2 | Shawnee | 10.00 12.20 12.10
+167.9 | South Shawnee | . 12.25 .
+
+@table t45n South Shawnee - Arkansas City
+@cols 306 52 56
+@days exSun exSun Sun
+@start 9.02a 9.45a 10.30a
+@end a p p
+@note motor 306 52 56
+@section A C
+0.0 | South Shawnee | 9.02 . .
+1.7 | Shawnee | 9.10 9.45 10.30
+14.3 | Meeker | . 10.08 10.49
+19.1 | Payson | . f10.15 f10.57
+24.0 | Sparks | . 10.23 11.05
+31.3 | Davenport | . 10.35 11.17
+36.9 | Kendrick | . 10.45 11.27
+44.3 | Avery | . 10.54 11.40
+51.3 | Cushing | . 11.15 11.52
+61.9 | Ripley | . 11.38 12.15
+64.4 | Mehan | . f11.45 f12.20
+72.4 | Stillwater | . 12.05 12.37
+84.4 | Glencoe | . 12.30 1.00
+95.7 | Pawnee | . 12.50 1.20
+104.1 | Skedee | . 1.10 1.37
+113.3 | Ralston | . 1.30 1.55
+118.8 | Fairfax | . 1.38 2.06
+130.7 | Burbank | . 1.55 2.28
+139.0 | Kaw | . 2.09 2.44
+144.8 | Uncas | . 2.19 f2.54
+155.5 | Newkirk | . 2.35 3.15
+167.9 | Arkansas City | . 3.00 3.40
+
+@table t46s Guthrie - Kiowa
+@cols 54
+@days daily
+@start 8.35a
+@end a
+@note motor 54
+@section A C
+0.0 | Guthrie | 8.35
+13.9 | Crescent | 9.00
+21.5 | Lovell | 9.09
+28.3 | Marshall | 9.20
+36.3 | Douglas | 9.33
+43.9 | Fairmont | 9.45
+55.4 | Enid | 10.10
+68.8 | Hillsdale | 10.35
+76.7 | Nash | 10.45
+84.8 | Jet | 10.57
+97.0 | Cherokee | 11.15
+107.8 | Burlington | 11.30
+116.9 | Kiowa | 11.45
+
+@table t46n Kiowa - Guthrie
+@cols 53
+@days daily
+@start 1.05p
+@end p
+@note motor 53
+@section A C
+0.0 | Kiowa | 1.05
+9.1 | Burlington | 1.20
+19.9 | Cherokee | 1.35
+32.1 | Jet | 1.50
+40.2 | Nash | 2.05
+48.1 | Hillsdale | 2.18
+61.5 | Enid | 2.45
+73.0 | Fairmont | 3.05
+80.6 | Douglas | 3.20
+88.6 | Marshall | 3.35
+95.4 | Lovell | 3.45
+103.0 | Crescent | 3.55
+116.9 | Guthrie | 4.20
+# Explanation of signs (printed sideways at the right of Table 45, complete): * Daily; dagger daily, except Sunday; paragraph sign daily, except Monday; section sign Sunday only. a Monday, Wednesday and Friday. b Tuesday, Thursday and Saturday. f Flag stop. o Wednesday and Saturday. psi-like fork: Will be operated only when there are passengers arriving or departing Lamy on connecting trains. black triangle Motor. circled dot Mixed train. + Coupon stations; ring with cross Telegraph stations.
+# Table 45: black triangle at 55 and 56; "Motor." printed at 51 and 52 (head) and upright in the empty part of 305 and 306; "Mix" printed in the columns of 79 and 80 just above their times (whole run, Ripley - Cushing, mixed).
+# Table 45: signs at the first times: 55 and 56 section sign, 79 paragraph sign, 305, 306, 51, 52 and 80 dagger. Table 46: * and black triangle at 54 and 53.
+# Table 45: 79 and 80 run Ripley - Cushing only; 305 and 306 Shawnee - South Shawnee only. Cushing - Ripley is also in Table 50 (Cushing and Guthrie), whose trains are 80-87 and 88-79: the same mixed trains 80 and 79 going on; beware of counting them twice.
+# Table 45: Arkansas City - Newkirk and Table 46 Guthrie have further trains in Table 72; Shawnee Table 77.
+# Doubtful: Table 45 Arkansas City, 51: the last 0 of 7.00 is blotted (7.06 or 7.08 possible, less likely: 12.4 miles to Newkirk at 7.20).
+# Table 45 Ripley, 80: 7.30 p.m. is clear here, while Table 50 prints 7.40 p.m. for the same train (80-87); the other times (7.00 Cushing; 1.45 / 2.15 a.m. for 79) agree. So printed.

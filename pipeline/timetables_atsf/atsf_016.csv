@@ -1,0 +1,21 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 16 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=76 dir=down days="daily" kind=passenger name="The Texan"
+#train col=c1 num=75 dir=up days="daily" kind=passenger name="California Special"
+mile,station,principal,tz,c0,c1
+0.0,"Sweetwater, Tex.|ATSF_SWEETWATER_TX",1,E,8.25a,9.25p
+24.5,"Blair, Tex.|ATSF_BLAIR_TX",0,E,f8.56a,f8.46p
+36.2,"View, Tex.|ATSF_VIEW_TX",0,E,9.11a,8.32p
+42.4,"Buffalo Gap, Tex.|ATSF_BUFFALO_GAP_TX",0,E,9.28a,8.20p
+47.4,"Tuscola, Tex.|ATSF_TUSCOLA_TX",0,E,9.36a,8.05p
+53.3,"Lawn, Tex.|ATSF_LAWN_TX",0,E,9.45a,7.56p
+66.1,"Novice, Tex.|ATSF_NOVICE_TX",0,E,f10.01a,f7.38p
+71.7,"Silver Valley, Tex.|ATSF_SILVER_VALLEY_TX",0,E,f10.08a,f7.30p
+84.5,"Coleman, Tex.|ATSF_COLEMAN_TX",1,E,10.30a,7.13p
+93.1,"Santa Anna, Tex.|ATSF_SANTA_ANNA_TX",0,E,10.44a,6.53p
+104.9,"Bangs, Tex.|ATSF_BANGS_TX",0,E,11.01a,6.35p
+114.5,"Brownwood, Tex.|ATSF_BROWNWOOD_TX",1,E,ar 11.20a / lv 11.30a,ar 6.05p / lv 6.15p
+149.5,"Goldthwaite, Tex.|ATSF_GOLDTHWAITE_TX",1,E,12.16p,5.13p
+171.2,"Lometa, Tex.|ATSF_LOMETA_TX",1,E,12.51p,4.45p
+221.4,"Killeen, Tex.|ATSF_KILLEEN_TX",0,E,1.59p,3.30p
+238.5,"Belton, Tex.|ATSF_BELTON_TX",0,E,2.21p,3.05p
+246.7,"Temple, Tex.|ATSF_TEMPLE_TX",1,E,2.40p,2.50p

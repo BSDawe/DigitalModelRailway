@@ -1,0 +1,13 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 26 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=65 dir=down days="daily" kind=passenger name="The Texan"
+#train col=c1 num=66 dir=up days="daily" kind=passenger name="California Special"
+mile,station,principal,tz,c0,c1
+0.0,"Temple, Tex.|ATSF_TEMPLE_TX",1,E,2.50p,2.30p
+30.1,"Cameron, Tex.|ATSF_CAMERON_TX",1,E,3.28p,1.50p
+43.7,"Milano, Tex.|ATSF_MILANO_TX",1,E,3.44p,1.28p
+60.2,"Caldwell, Tex.|ATSF_CALDWELL_TX",1,E,4.11p,12.59p
+76.5,"Somerville, Tex.|ATSF_SOMERVILLE_TX",1,E,4.35p,12.30p
+91.8,"Brenham, Tex.|ATSF_BRENHAM_TX",1,E,5.01p,12.02p
+110.2,"Bellville, Tex.|ATSF_BELLVILLE_TX",1,E,5.30p,11.40a
+152.0,"Rosenberg, Tex.|SP_ROSENBERG_TX",1,E,6.45p,10.32a
+191.4,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,7.50p,9.30a

@@ -1,0 +1,206 @@
+# Santa Fe (A. T. & S. F. Ry. - G. C. & S. F. Ry.), Tables 73, 75 and 76, Official Guide May 1948 (page t72_76.png); April 4, 1948; Central time throughout; left columns read down (s), right columns up (n). Tables 72 and 74 are in other files.
+
+# Table 73. DALLAS-FORT WORTH AND BROWNWOOD-SAN ANGELO, April 4, 1948, Central time
+@table t73s Fort Worth - Brownwood
+@cols 77
+@code D
+@ap p
+@end a
+@tz C
+31.0 | Fort Worth | 11.00
+42.8 | Primrose | f11.25
+46.4 | Plover | f11.33
+56.2 | Cresson | 11.56
+65.1 | Waples | -
+70.9 | Granbury | 12.26
+80.8 | Tolar | 12.44
+89.5 | Bluffdale | 1.02
+96.9 | Immermere | f1.17
+106.7 | Stephenville | 1.36
+115.3 | Harbin | f2.01
+120.5 | Dublin | 2.20
+142.6 | Comanche | 3.07
+149.9 | Watson | -
+156.1 | Blanket | f3.43
+173.2 | Brownwood ar | 4.30
+@table t73n Brownwood - Fort Worth
+@up
+@cols 78
+@code D
+@ap a
+@end a
+@tz C
+31.0 | Fort Worth | 6.15
+42.8 | Primrose | f5.45
+46.4 | Plover | f5.37
+56.2 | Cresson | 5.15
+65.1 | Waples | -
+70.9 | Granbury | 4.42
+80.8 | Tolar | 4.22
+89.5 | Bluffdale | 4.06
+96.9 | Immermere | f3.54
+106.7 | Stephenville | 3.35
+115.3 | Harbin | f3.15
+120.5 | Dublin | 3.02
+142.6 | Comanche | 2.00
+149.9 | Watson | -
+156.1 | Blanket | f1.20
+173.2 | Brownwood lv | 12.45
+# Table 73, last row left out as a condensed repeat: "270.3 San Angelo", 112-77 arrive 7.30 a.m., 78-111 leave *9.45 p.m. All stations Brownwood - San Angelo of the same trains 77 and 78 are in Table 76 (blocks t76s_b, t76n_b): 77 Brownwood ar. 4.30, lv. 4.50 a.m.; 78 Brownwood ar. 12.25, lv. 12.45 a.m.
+#   Printed miles Brownwood - San Angelo: 97.1 in Table 73 (270.3 less 173.2), 98.0 in Table 76 (230.2 less 132.2).
+# Where the numbers change: Table 73 does not say. Heads "112-77" and "78-111"; the star (daily) is printed again at Fort Worth lv. *11.00 p.m. and at Brownwood lv. *12.45 a.m. Table 72 on the same page has Dallas - Fort Worth under "112-12" (*9.30 - 10.15 p.m.) and Fort Worth - Dallas
+#   under "11-111" (7.15 - 8.00 a.m.): so the change is at Fort Worth (112 Dallas - Fort Worth, then 77; 78 to Fort Worth, then 111). THE SAME RUNS 112 and 111 Dallas - Fort Worth are thus in Table 72 too: count once.
+# Printed along the right edge of Table 73: "Trains 112-77 and 78-11 carry 10-Section, 2 D.R. Pullman between Dallas and San Angelo." ("78-11" there, "78-111" at the head of the column.)
+
+# Table 75. CLEBURNE-DALLAS AND PARIS, April 4, 1948, Central time
+@table t75s Dallas - Paris
+@cols 67
+@code D
+@ap a
+@end p
+@motor 67
+@tz C
+53.3 | Dallas | 8.45
+63.0 | Reinhardt | f9.21
+69.1 | Garland | 9.31
+75.0 | Sachse | f9.40
+79.2 | Wylie | 9.48
+83.6 | Clear Lake | f9.56
+87.7 | Copeville | f10.03
+94.4 | Farmersville | 10.16
+99.5 | Merit | f10.28
+107.0 | Celeste | 10.44
+116.0 | Wolfe City | 11.02
+124.3 | Ladonia | 11.19
+130.3 | Pecan Gap | 11.32
+135.7 | Ben Franklin | 11.44
+141.2 | Roxton | 11.56
+153.8 | Paris (Union Depot) | 12.25
+@table t75n Paris - Dallas
+@up
+@cols 68
+@code D
+@ap p
+@end p
+@motor 68
+@tz C
+53.3 | Dallas | 8.40
+63.0 | Reinhardt | f8.04
+69.1 | Garland | 7.54
+75.0 | Sachse | f7.44
+79.2 | Wylie | 7.37
+83.6 | Clear Lake | f7.28
+87.7 | Copeville | f7.21
+94.4 | Farmersville | 7.09
+99.5 | Merit | f6.55
+107.0 | Celeste | 6.41
+116.0 | Wolfe City | 6.23
+124.3 | Ladonia | 6.06
+130.3 | Pecan Gap | 5.53
+135.7 | Ben Franklin | 5.41
+141.2 | Roxton | 5.29
+153.8 | Paris (Union Depot) | 5.00
+# Table 75, no block: Cleburne 0, Venus 19.6, Cedar Hill 34.6, Dallas 53.3 are bracketed "No Passenger Service" (printed in the column of 68; dots in the column of 67). Miles count from Cleburne.
+
+# Table 76. TEMPLE AND SAN ANGELO, April 4, 1948, Central time. Two ways: 75, 73 / 76, 74 through Coleman; 77 / 78 not through Coleman (dots in that row): blocks _b.
+@table t76s Temple - Coleman - San Angelo
+@cols 75 73
+@code D D
+@ap p a
+@end p p
+@motor 73
+@tz C
+0 | Temple | 1.50 4.10
+8.2 | Belton | a2.05 4.30
+17.5 | Nolanville | - f4.44
+25.3 | Killeen | a2.30 5.04
+36.0 | Copperas Cove | - 5.24
+44.9 | Kempner | - f5.38
+56.5 | Lampasas (Radio Jct.) | - 6.12
+75.5 | Lometa | 3.45 6.54
+97.2 | Goldthwaite | a4.13 7.29
+107.5 | Mullen | - 7.45
+120.0 | Zephyr | - 8.05
+132.2 | Brownwood ar | 5.05 8.30
+132.2 | Brownwood lv | 5.15 8.50
+153.6 | Santa Anna | 5.53 9.26
+162.2 | Coleman | 6.13 9.45
+168.7 | Valera | . 10.26
+178.2 | Talpa | . 10.41
+194.2 | Ballinger | . 11.11
+202.9 | Rowena | . 11.30
+211.5 | Miles | . 11.44
+230.2 | San Angelo | . 12.20
+@table t76s_b Brownwood - San Angelo (not through Coleman)
+@cols 77
+@code D
+@ap a
+@end a
+@tz C
+132.2 | Brownwood lv | 4.50
+153.6 | Santa Anna | 5.26
+168.7 | Valera | 5.48
+178.2 | Talpa | 6.03
+194.2 | Ballinger | 6.27
+202.9 | Rowena | 6.41
+211.5 | Miles | 6.54
+230.2 | San Angelo | 7.30
+@table t76n San Angelo - Coleman - Temple
+@up
+@cols 76 74
+@code D D
+@ap a p
+@end p a
+@motor 74
+@tz C
+0 | Temple | 1.40 1.30
+8.2 | Belton | b1.21 1.10
+17.5 | Nolanville | - f12.50
+25.3 | Killeen | b12.59 12.40
+36.0 | Copperas Cove | - 12.17
+44.9 | Kempner | - f12.01
+56.5 | Lampasas (Radio Jct.) | - 11.36
+75.5 | Lometa | 11.51 10.56
+97.2 | Goldthwaite | b11.16 10.13
+107.5 | Mullen | - f9.50
+120.0 | Zephyr | - f9.32
+132.2 | Brownwood lv | 10.30 9.10
+132.2 | Brownwood ar | 10.20 8.55
+153.6 | Santa Anna | 9.44 8.05
+162.2 | Coleman | 9.30 7.37
+168.7 | Valera | . 7.05
+178.2 | Talpa | . 6.50
+194.2 | Ballinger | . 6.23
+202.9 | Rowena | . 6.03
+211.5 | Miles | . 5.48
+230.2 | San Angelo | . 5.15
+@table t76n_b San Angelo - Brownwood (not through Coleman)
+@up
+@cols 78
+@code D
+@ap p
+@end a
+@tz C
+132.2 | Brownwood ar | 12.25
+153.6 | Santa Anna | 11.52
+168.7 | Valera | 11.26
+178.2 | Talpa | 11.12
+194.2 | Ballinger | 10.48
+202.9 | Rowena | 10.30
+211.5 | Miles | 10.17
+230.2 | San Angelo | 9.45
+# Table 76 notes
+# Conditional stops: a before the time: 75 at Belton, Killeen, Goldthwaite; b before the time: 76 at Goldthwaite, Killeen, Belton. A sign WITHOUT a time, "a -" 75 and "b -" 76, at Lampasas (Radio Jct.): a stop on condition, written "-". Printed "Lampasas (Radio Jn.)".
+# Coleman: one row only, "arr." on the left (75 6.13 p.m., 73 9.45 a.m. are arrivals), "lve." on the right (76 9.30 a.m., 74 7.37 p.m. are departures); the leaving time of 73 and the arrival of 74 are not printed. 75 ends and 76 begins at Coleman.
+# Miles as printed, also in the blocks through Coleman: Valera 168.7 and beyond are evidently counted by the direct way, not through Coleman (one mileage serves both ways; 73 takes 41 min and 74 32 min for the "6.5 miles" Coleman - Valera). Coleman lies at the end of a branch
+#   from Coleman Jct. (not in the table; 6.26 miles in kmz.txt), so 73 and 74 really run about 12.5 miles more than printed: Coleman - Valera about 19 miles.
+# Motor train sign (double-barred cross) at the heads of 67, 68, 73, 74; none at 75, 76, 77, 78, 112-77, 78-111. The star (daily) is printed at the starting time of every train.
+
+# EXPLANATION OF SIGNS (complete, for all tables of the page): * Daily; (dagger) daily, except Sunday; (double dagger) daily, except Saturday; a stops to discharge revenue passengers from Houston and beyond and to receive for west of Coleman;
+#   b stops to discharge revenue passengers from points west of Coleman and to receive for Houston and beyond; f flag stop; v stops to discharge passengers from Wichita and beyond and to receive for Houston and beyond;
+#   x stops to discharge passengers from Houston and beyond and to receive for Wichita and beyond; y stops to discharge passengers from Kansas City and beyond and to receive for Houston and beyond;
+#   s stops to discharge passengers from Houston and beyond and to receive for Kansas City and beyond. (sign like a tall slanting V) Stops to receive paying passengers for west of Brownwood. (psi-like fork) Stops to discharge revenue passengers from west of Brownwood.
+#   (double-barred cross) Motor train. (black square) Via Texas motor coaches. (black dot) Fred Harvey meal stop. (double bar) Meal stop (not Fred Harvey service). (triangle) Non-agency stations; + Coupon stations; (circle with cross) Telegraph stations. (motor car) Rail-Auto Service available at this point.
+# Triangle (non-agency): Primrose, Plover, Waples, Immermere, Harbin, Watson. Motor car (Rail-Auto): Dallas, Fort Worth.
+# Doubtful readings: none left in the times; Cleburne's mile looks like "c" (a broken 0).
+# Table 73 is headed 112-77 and 78-111: Dallas - Fort Worth is No. 112 / No. 111 of Table 72 (block t72dn, t72ds), so only Fort Worth - Brownwood is here, as Nos. 77 and 78 (Claude, 24 Dec 2026).

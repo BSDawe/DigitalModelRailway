@@ -1,0 +1,14 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 54 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=86 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Satanta, Kan.|ATSF_SATANTA_KS",1,E,1.40p,1.01p
+23.9,"Ulysses, Kan.|ATSF_ULYSSES_KS",0,E,3.05p,11.05a
+35.1,"Bigbow, Kan.|ATSF_BIGBOW_KS",0,E,f3.45p,f10.30a
+45.7,"Johnson, Kan.|ATSF_JOHNSON_KS",0,E,4.25p,10.05a
+53.5,"Manter, Kan.|ATSF_MANTER_KS",0,E,4.52p,9.45a
+69.0,"Bartlett, Colo.|ATSF_BARTLETT_CO",0,E,f5.50p,f9.05a
+77.0,"Walsh, Colo.|ATSF_WALSH_CO",0,E,6.20p,8.45a
+86.5,"Vilas, Colo.|ATSF_VILAS_CO",0,E,f6.55p,f8.10a
+95.9,"Springfield, Colo.|ATSF_SPRINGFIELD_CO",0,E,7.30p,7.45a
+109.6,"Pritchett, Colo.|ATSF_PRITCHETT_CO",1,E,8.45p,7.00a

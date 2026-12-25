@@ -1,0 +1,20 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 34 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=68 dir=down days="daily" kind=motor
+#train col=c1 num=67 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Paris, Tex.|ATSF_PARIS_TX",1,E,6.00p,1.25p
+12.6,"Roxton, Tex.|ATSF_ROXTON_TX",0,E,6.29p,12.56p
+18.1,"Ben Franklin, Tex.|ATSF_BEN_FRANKLIN_TX",0,E,6.41p,12.44p
+23.5,"Pecan Gap, Tex.|ATSF_PECAN_GAP_TX",0,E,6.53p,12.32p
+29.5,"Ladonia, Tex.|ATSF_LADONIA_TX",0,E,7.06p,12.19p
+37.8,"Wolfe City, Tex.|ATSF_WOLFE_CITY_TX",0,E,7.23p,12.02p
+46.8,"Celeste, Tex.|ATSF_CELESTE_TX",0,E,7.41p,11.44a
+54.3,"Merit, Tex.|ATSF_MERIT_TX",0,E,f7.55p,f11.28a
+59.4,"Farmersville, Tex.|ATSF_FARMERSVILLE_TX",0,E,8.09p,11.16a
+66.1,"Copeville, Tex.|ATSF_COPEVILLE_TX",0,E,f8.21p,f11.03a
+70.2,"Clear Lake, Tex.|ATSF_CLEAR_LAKE_TX",0,E,f8.28p,f10.56a
+74.6,"Wylie, Tex.|ATSF_WYLIE_TX",0,E,8.37p,10.48a
+78.8,"Sachse, Tex.|ATSF_SACHSE_TX",0,E,f8.44p,f10.40a
+84.7,"Garland, Tex.|ATSF_GARLAND_TX",0,E,8.54p,10.31a
+90.8,"Reinhardt, Tex.|ATSF_REINHARDT_TX",0,E,f9.04p,f10.21a
+100.5,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,9.40p,9.45a

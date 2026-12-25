@@ -1,0 +1,185 @@
+# Santa Fe, Tables 47 - 54 (page of Tables 40 - 54), Official Guide May 1948. Tables 47, 48, 49, 53, 54 dated February 29, 1948, Mountain time; Tables 50, 51, 52 dated April 4, 1948, Central time.
+
+@table t47s Lamy - Santa Fe
+@cols M93
+@days exSun
+@start 6.10a
+@end a
+@section A M
+0.0 | Lamy | 6.10
+18.1 | Santa Fe | 7.10
+
+@table t47n Santa Fe - Lamy
+@cols M94
+@days exSun
+@start 10.30a
+@end a
+@section A M
+0.0 | Santa Fe | 10.30
+18.1 | Lamy | 11.30
+
+@table t48s Socorro - Magdalena
+@cols M43
+@days exSun
+@start 8.45a
+@end a
+@section A M
+0.0 | Socorro | 8.45
+15.9 | Water Canyon | f9.35
+26.8 | Magdalena | 10.00
+
+@table t48n Magdalena - Socorro
+@cols M44
+@days exSun
+@start 10.30a
+@end a
+@section A M
+0.0 | Magdalena | 10.30
+10.9 | Water Canyon | f11.00
+26.8 | Socorro | 11.45
+
+@table t49s Rincon - Deming - Silver City
+@cols M47
+@days daily
+@start 5.30a
+@end a
+@section A M
+0.0 | Rincon | 5.30
+5.2 | Hatch | 5.50
+14.3 | Hockett | f6.10
+25.3 | Nutt | f6.32
+38.6 | Florida | f6.59
+53.3 | Deming ar | 7.40
+53.3 | Deming lv | 8.10
+57.3 | Peruhill | f8.25
+70.9 | Spalding | f8.55
+77.7 | Faywood | 9.10
+84.5 | Whitewater | 9.45
+90.6 | San Vincente | f9.55
+100.7 | Silver City | 11.05
+
+@table t49n Silver City - Deming - Rincon
+@cols M48
+@days daily
+@start 6.00p
+@end p
+@section A M
+0.0 | Silver City | 6.00
+10.1 | San Vincente | f6.30
+16.2 | Whitewater | 7.00
+23.0 | Faywood | f7.15
+29.8 | Spalding | f7.27
+43.4 | Peruhill | f7.59
+47.4 | Deming ar | 8.15
+47.4 | Deming lv | 8.40
+62.1 | Florida | f9.10
+75.4 | Nutt | f9.38
+86.4 | Hockett | f10.00
+95.5 | Hatch | 10.20
+100.7 | Rincon | 10.40
+
+@table t50s Cushing - Guthrie
+@cols M80-87
+@days exSun
+@start 7.00p
+@end p
+@section A C
+0.0 | Cushing | 7.00
+6.4 | Amabel | f7.20
+10.6 | Ripley | 7.40
+20.6 | Perkins | 8.15
+27.0 | Goodnight | f8.35
+32.3 | Coyle | 8.55
+37.1 | Pleasant Valley | f9.10
+50.5 | Guthrie | 10.00
+
+@table t50n Guthrie - Cushing
+@cols M88-79
+@days exSun
+@start 11.15p
+@end a
+@section A C
+0.0 | Guthrie | 11.15
+13.4 | Pleasant Valley | f12.01
+18.2 | Coyle | 12.20
+23.5 | Goodnight | f12.40
+29.9 | Perkins | 1.00
+39.9 | Ripley | 1.45
+44.1 | Amabel | f1.55
+50.5 | Cushing | 2.15
+
+@table t51s Drumright - Cushing
+@cols M60
+@days exSun
+@start 1.45p
+@end p
+@section A C
+0.0 | Drumright | 1.45
+13.6 | Cushing | 2.50
+
+@table t51n Cushing - Drumright
+@cols M59
+@days exSun
+@start 7.30a
+@end a
+@section A C
+0.0 | Cushing | 7.30
+13.6 | Drumright | 8.20
+
+@table t53s Whitewater - Santa Rita
+@cols M55 M51
+@days exSun exSun
+@start 3.35p 10.05a
+@end p p
+@section A M
+0.0 | Whitewater | 3.35 10.05
+8.3 | Hurley | 4.05 11.15
+12.9 | Bayard | . 11.40
+14.4 | Hanover Jct. ar | . 11.51
+14.4 | Hanover Jct. lv | . 11.51
+14.7 | Cobre | . f11.55
+16.7 | Santa Rita | . 12.05
+
+@table t53n Santa Rita - Whitewater
+@cols M50 M52
+@days exSun exSun
+@start 9.05a 12.30p
+@end a p
+@section A M
+0.0 | Santa Rita | . 12.30
+2.0 | Cobre | . f12.40
+2.3 | Hanover Jct. ar | . 12.45
+2.3 | Hanover Jct. lv | . 1.50
+3.8 | Bayard | . 1.55
+8.4 | Hurley | 9.05 2.50
+16.7 | Whitewater | 9.30 3.15
+
+@table t54s Hanover Jct. - Fierro
+@cols M53
+@days exSun
+@start 12.45p
+@end p
+@section A M
+0.0 | Hanover Jct. | 12.45
+3.3 | Hanover | 1.00
+5.8 | Fierro | 1.15
+
+@table t54n Fierro - Hanover Jct.
+@cols M54
+@days exSun
+@start 1.20p
+@end p
+@section A M
+0.0 | Fierro | 1.20
+2.5 | Hanover | 1.35
+5.8 | Hanover Jct. | 1.50
+# EXPLANATION OF SIGNS (complete, printed sideways at the right of Table 45): * Daily; (dagger) daily, except Sunday; (paragraph sign) daily, except Monday; (section sign) Sunday only. a Monday, Wednesday and Friday. b Tuesday, Thursday and Saturday. f Flag stop. o [small italic letter, o or c] Wednesday and Saturday. (psi-like fork) Will be operated only when there are passengers arriving or departing Lamy on connecting trains. (black triangle) Motor. (circle with a dot) Mixed train. + Coupon stations; (circle with a cross on top) Telegraph stations.
+# At the foot of the page: "For number of table upon which each station is located, see General Index of Stations in back part of Guide."
+# Mixed: Table 47 "Mix.", Table 51 "Mixed.", all others the circle with a dot before the number. No motor trains in Tables 47 - 54.
+# Table 47, buses left out (Lamy - Santa Fe): Lamy 9.00 a.m., 10.10 a.m. (fork), 1.15 p.m. (fork), 1.55 p.m. (fork), 8.05 p.m.; Santa Fe 7.45 a.m., 9.00 a.m. (fork), 12.01 p.m. (fork), 12.50 p.m. (fork), 7.00 p.m. The fork stands at buses only, not at 93 / 94.
+# Table 52 (Wellington, Tonkawa and Ponca City): BUS ONLY, all six columns headed "Bus."; no train, no block.
+# Table 53: Hanover Jn is printed twice (arr. / lve.) at 14.4 miles. Each train has one way and one number, so no train is split: 52 stands there 12.45 - 1.50 p.m., exactly the time of 53 / 54 to Fierro and back (Table 54: 12.45 - 1.15, 1.20 - 1.50), so probably the same train makes that trip under the numbers 53 and 54. 55 and 50 run only Whitewater - Hurley and back.
+# Table 53: "(Fort Bayard.)" is printed under Bayard, without miles or times: another name of the place, no row.
+# Table 50: the numbers are printed 80-87 and 88-79, the change of number apparently at Ripley: the mixed trains 80 and 79 of Table 45 (Ripley - Cushing) are these same trains; do not count them twice. Table 45: 80 Cushing 7.00, Ripley 7.30 p.m. (Table 50: 7.40; arrival and departure?), except Sunday; 79 Ripley 1.45, Cushing 2.15 a.m., except MONDAY there because 88 leaves Guthrie the evening before, except Sunday: the days agree.
+# Odd but clearly printed: Table 49, 47 Whitewater 9.45, San Vincente f9.55, Silver City 11.05 a.m. (6.1 miles in 10 minutes, then 10.1 miles in 70). Table 53, 51 Whitewater 10.05, Hurley 11.15 a.m. (8.3 miles in 70 minutes); 52 Bayard 1.55, Hurley 2.50 p.m. (4.6 miles in 55 minutes).
+# Table 49: "San Vincente" and "Peruhill" are so printed. 47 has no f at Faywood (9.10), 48 has (f7.15).

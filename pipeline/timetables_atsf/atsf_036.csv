@@ -1,0 +1,19 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 36 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="daily" kind=motor
+#train col=c1 num=57 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Ellinwood, Kan.|ATSF_ELLINWOOD_KS",1,E,9.00a,6.00p
+12.5,"Chase, Kan.|ATSF_CHASE_KS",0,E,9.22a,5.30p
+20.4,"Lyons, Kan.|ATSF_LYONS_KS",1,E,9.33a,5.15p
+26.5,"Mitchell, Kan.|ATSF_MITCHELL_KS",0,E,9.45a,5.01p
+32.3,"Little River, Kan.|ATSF_LITTLE_RIVER_KS",0,E,9.56a,4.48p
+37.9,"Windom, Kan.|ATSF_WINDOM_KS",0,E,10.08a,4.31p
+44.8,"Conway, Kan.|ATSF_CONWAY_KS",0,E,10.20a,4.20p
+51.3,"McPherson, Kan.|ATSF_MCPHERSON_KS",1,E,10.35a,4.10p
+58.6,"Galva, Kan.|ATSF_GALVA_KS",0,E,10.50a,3.54p
+64.4,"Canton, Kan.|ATSF_CANTON_KS",0,E,11.01a,3.44p
+72.2,"Lehigh, Kan.|ATSF_LEHIGH_KS",0,E,11.12a,3.31p
+78.0,"Hillsboro, Kan.|ATSF_HILLSBORO_KS",0,E,11.23a,3.22p
+83.2,"Canada, Kan.|ATSF_CANADA_KS",0,E,11.35a,3.10p
+88.4,"Marion, Kan.|ATSF_MARION_KS",0,E,11.45a,3.01p
+98.9,"Florence, Kan.|ATSF_FLORENCE_KS",1,E,12.10p,2.40p

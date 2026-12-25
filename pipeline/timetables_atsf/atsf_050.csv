@@ -1,0 +1,16 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 50 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=63 dir=down days="Mon,Wed,Fri" kind=motor
+#train col=c1 num=64 dir=up days="Tue,Thu,Sat" kind=motor
+#train col=c2 num=61 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c3 num=62 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Pampa, Tex.|ATSF_PAMPA_TX",1,E,8.45a,11.40a,8.45a,3.35p
+30.6,"Mobeetie, Tex.|ATSF_MOBEETIE_TX",0,E,9.38a,10.45a,10.05a,1.10p
+39.7,"Briscoe, Tex.|ATSF_BRISCOE_TX",0,E,9.52a,10.30a,10.30a,12.45p
+50.5,"Allison, Tex.|ATSF_ALLISON_TX",0,E,10.12a,10.12a,10.50a,12.20p
+62.1,"Reydon, Okla.|ATSF_REYDON_OK",0,E,10.27a,9.43a,11.12a,11.55a
+80.9,"Cheyenne, Okla.|ATSF_CHEYENNE_OK",0,E,10.53a,9.15a,12.30p,10.53a
+88.1,"Strong City, Okla.|ATSF_STRONG_CITY_OK",1,E,11.08a,9.03a,1.10p,10.20a
+107.2,"Hammon, Okla.|ATSF_HAMMON_OK",0,E,12.00p,8.22a,2.40p,9.05a
+116.6,"Butler, Okla.|ATSF_BUTLER_OK",0,E,12.30p,7.59a,3.25p,8.30a
+137.9,"Clinton, Okla.|ATSF_CLINTON_OK",1,E,1.40p,7.15a,5.20p,7.30a

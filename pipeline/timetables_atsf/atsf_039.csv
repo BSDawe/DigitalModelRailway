@@ -1,0 +1,25 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 39 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=78 dir=down days="daily" kind=passenger name="San Diegan"
+#train col=c1 num=76 dir=down days="daily" kind=passenger name="San Diegan"
+#train col=c2 num=74 dir=down days="daily" kind=passenger name="San Diegan"
+#train col=c3 num=72 dir=down days="daily" kind=passenger name="San Diegan"
+#train col=c4 num=70 dir=down days="daily" kind=passenger
+#train col=c5 num=71 dir=up days="daily" kind=passenger name="San Diegan"
+#train col=c6 num=73 dir=up days="daily" kind=passenger name="San Diegan"
+#train col=c7 num=75 dir=up days="daily" kind=passenger
+#train col=c8 num=77 dir=up days="daily" kind=passenger name="San Diegan"
+#train col=c9 num=79 dir=up days="daily" kind=passenger name="San Diegan"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Los Angeles, Calif.|UP_LOS_ANGELES_CA",1,E,10.30p,6.30p,2.45p,11.00a,3.30a,1.45p,5.30p,9.00p,9.30p,1.00a
+25.6,"Fullerton, Calif.|ATSF_FULLERTON_CA",1,E,,,,,4.09a,,4.47p,8.08p,,
+28.3,"Anaheim, Calif.|ATSF_ANAHEIM_CA",0,E,,,,,4.19a,,,7.56p,,
+33.2,"Orange, Calif.|ATSF_ORANGE_CA",0,E,,,,,4.30a,,,7.50p,,
+36.1,"Santa Ana, Calif.|ATSF_SANTA_ANA_CA",1,E,11.12p,7.12p,3.27p,11.42a,4.43a,12.45p,4.32p,7.40p,8.33p,11.57p
+48.6,"El Toro, Calif.|ATSF_EL_TORO_CA",0,E,,,,,f5.08a,,,f7.10p,,
+57.7,"San Juan Capistrano, Calif.|ATSF_SAN_JUAN_CAPISTRANO_CA",0,E,,,,,f5.20a,,,f6.51p,,
+64.2,"San Clemente, Calif.|ATSF_SAN_CLEMENTE_CA",0,E,,,,,f5.35a,,,f6.38p,,
+86.6,"Oceanside, Calif.|ATSF_OCEANSIDE_CA",1,E,12.10a,8.06p,4.22p,12.37p,6.22a,11.50a,3.38p,6.05p,7.34p,11.10p
+98.5,"Encinitas, Calif.|ATSF_ENCINITAS_CA",0,E,,,,,f6.47a,,,f5.40p,,
+104.5,"Del Mar, Calif.|ATSF_DEL_MAR_CA",0,E,,,,,f7.05a,,,f5.28p,,
+113.4,"Linda Vista, Calif.|ATSF_LINDA_VISTA_CA",0,E,,,,,f7.37a,,,f5.12p,,
+127.9,"San Diego, Calif.|SP_SAN_DIEGO_CA",1,E,1.15a,9.15p,5.30p,1.45p,8.15a,11.00a,2.45p,4.45p,6.45p,10.15p

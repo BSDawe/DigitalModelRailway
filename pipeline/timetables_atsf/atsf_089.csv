@@ -1,0 +1,8 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 89 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=127 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=128 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"San Angelo, Tex.|ATSF_SAN_ANGELO_TX",1,E,8.30a,4.00p
+18.8,"Christoval, Tex.|ATSF_CHRISTOVAL_TX",0,E,f9.25a,f3.02p
+44.7,"Eldorado, Tex.|ATSF_ELDORADO_TX",0,E,10.40a,1.45p
+66.4,"Sonora, Tex.|ATSF_SONORA_TX",1,E,11.40a,12.30p

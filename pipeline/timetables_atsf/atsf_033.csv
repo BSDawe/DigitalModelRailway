@@ -1,0 +1,20 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 33 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=25 dir=down days="daily" kind=motor
+#train col=c1 num=30 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Corcoran, Calif.|ATSF_CORCORAN_CA",1,E,4.00p,11.45a
+4.1,"Waukena, Calif.|ATSF_WAUKENA_CA",0,E,f4.06p,f11.35a
+14.7,"Tulare, Calif.|ATSF_TULARE_CA",0,E,4.25p,11.14a
+24.8,"Visalia, Calif.|ATSF_VISALIA_CA",1,E,4.45p,10.52a
+31.4,"Peral, Calif.|ATSF_PERAL_CA",0,E,f4.55p,f10.39a
+35.8,"Calgro, Calif.|ATSF_CALGRO_CA",0,E,f5.01p,f10.32a
+38.1,"Cutler, Calif.|ATSF_CUTLER_CA",0,E,5.05p,10.22a
+41.3,"Sultana, Calif.|ATSF_SULTANA_CA",0,E,f5.10p,f10.17a
+44.8,"Dinuba, Calif.|ATSF_DINUBA_CA",0,E,f5.16p,10.10a
+48.5,"Reedley, Calif.|ATSF_REEDLEY_CA",1,E,5.25p,10.03a
+50.7,"Lacjac, Calif.|ATSF_LACJAC_CA",0,E,f5.30p,f9.55a
+53.1,"Parlier, Calif.|ATSF_PARLIER_CA",0,E,5.35p,9.51a
+58.2,"Del Rey, Calif.|ATSF_DEL_REY_CA",0,E,5.45p,9.41a
+64.1,"Lone Star, Calif.|ATSF_LONE_STAR_CA",0,E,f5.52p,f9.32a
+68.6,"Calwa, Calif.|ATSF_CALWA_CA",0,E,6.02p,9.25a
+71.5,"Fresno, Calif.|ATSF_FRESNO_CA",1,E,6.10p,9.15a

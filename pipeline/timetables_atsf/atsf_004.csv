@@ -1,0 +1,59 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 4 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=24 dir=down days="daily" kind=passenger name="The Grand Canyon"
+#train col=c1 num=23 dir=up days="daily" kind=passenger name="The Grand Canyon"
+#train col=c2 num=51 dir=up days="daily" kind=passenger
+#train col=c3 num=55 dir=up days="daily" kind=passenger
+#train col=c4 num=54 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Los Angeles, Calif.|UP_LOS_ANGELES_CA",1,E,4.30p,1.40p,12.20p,7.10p,8.30p
+25.6,"Fullerton, Calif.|ATSF_FULLERTON_CA",1,E,5.05p,f12.51p,11.27a,6.12p,9.13p
+28.6,"Placentia, Calif.|ATSF_PLACENTIA_CA",0,E,,,11.15a,6.06p,9.18p
+30.9,"Atwood, Calif.|ATSF_ATWOOD_CA",0,E,,,11.10a,6.02p,9.24p
+47.5,"Corona (Norco), Calif.|ATSF_CORONA_NORCO_CA",0,E,f5.35p,f12.23p,10.48a,5.35p,9.52p
+55.2,"Arlington, Calif.|ATSF_ARLINGTON_CA",0,E,,,10.36a,5.20p,f10.06p
+57.6,"Casa Blanca, Calif.|ATSF_CASA_BLANCA_CA",0,E,,,10.32a,5.15p,f10.11p
+61.8,"Riverside, Calif.|ATSF_RIVERSIDE_CA",1,E,6.00p,12.05p,10.25a,5.10p,10.22p
+64.9,"Highgrove, Calif.|ATSF_HIGHGROVE_CA",0,E,,,10.16a,4.58p,10.30p
+68.7,"Colton, Calif.|UP_COLTON_CA",1,E,,,10.10a,4.52p,10.40p
+72.2,"San Bernardino, Calif.|UP_SAN_BERNARDINO_CA",1,E,ar 6.25p / lv 6.30p,11.45a,10.00a,4.40p,10.50p
+153.3,"Barstow, Calif.|UP_BARSTOW_CA",1,E,ar 8.55p / lv 9.25p,ar 9.00a / lv 9.30a,,,
+320.9,"Needles, Calif.|ATSF_NEEDLES_CA",1,E,ar 12.05a / lv 12.15a,ar 5.35a / lv 5.45a,,,
+469.9,"Seligman, Ariz.|ATSF_SELIGMAN_AZ",1,E,ar 3.35a / lv 3.38a,ar 2.50a / lv 2.53a,,,
+497.3,"Ash Fork, Ariz.|ATSF_ASH_FORK_AZ",1,E,4.20a,2.10a,,,
+520.3,"Williams, Ariz.|ATSF_WILLIAMS_AZ",1,E,ar 5.20a / lv 5.40a,ar 1.00a / lv 1.20a,,,
+612.6,"Winslow, Ariz.|ATSF_WINSLOW_AZ",1,E,ar 7.45a / lv 7.55a,ar 10.25p / lv 10.35p,,,
+740.5,"Gallup, N. Mex.|ATSF_GALLUP_NM",1,E,10.10a,8.23p,,,
+830.1,"Laguna, N. Mex.|ATSF_LAGUNA_NM",0,E,,,,,
+866.2,"Rio Puerco, N. Mex.|ATSF_RIO_PUERCO_NM",0,E,,,,,
+875.0,"Dalies, N. Mex.|ATSF_DALIES_NM",0,E,,,,,
+885.3,"Belen, N. Mex.|ATSF_BELEN_NM",1,E,ar 12.45p / lv 1.00p,ar 5.40p / lv 5.55p,,,
+1125.1,"Clovis, N. Mex.|ATSF_CLOVIS_NM",1,E,ar 5.25p / lv 5.35p,ar 12.40p / lv 12.55p,,,
+1182.3,"Hereford, Tex.|ATSF_HEREFORD_TX",1,E,6.41p,11.36a,,,
+1228.8,"Amarillo, Tex.|ATSF_AMARILLO_TX",1,E,ar 7.30p / lv 7.40p,ar 10.30a / lv 10.40a,,,
+1282.9,"Pampa, Tex.|ATSF_PAMPA_TX",1,E,8.42p,9.21a,,,
+1326.7,"Canadian, Tex.|ATSF_CANADIAN_TX",1,E,9.28p,8.35a,,,
+1367.4,"Shattuck, Okla.|ATSF_SHATTUCK_OK",1,E,10.19p,7.52a,,,
+1399.0,"Woodward, Okla.|ATSF_WOODWARD_OK",1,E,11.01p,7.15a,,,
+1435.1,"Waynoka, Okla.|ATSF_WAYNOKA_OK",0,E,ar 11.45p / lv 11.50p,ar 6.20a / lv 6.25a,,,
+1455.9,"Alva, Okla.|ATSF_ALVA_OK",0,E,12.20a,5.55a,,,
+1473.7,"Kiowa, Kan.|ATSF_KIOWA_KS",1,E,12.44a,5.31a,,,
+1541.7,"Wellington, Kan.|ATSF_WELLINGTON_KS",1,E,ar 2.00a / lv 2.10a,ar 4.10a / lv 4.20a,,,
+1575.8,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,ar 3.05a / lv 3.20a,ar 2.50a / lv 3.05a,,,
+1603.0,"Newton, Kan.|ATSF_NEWTON_KS",1,E,ar 4.00a / lv 4.10a,ar 1.55a / lv 2.10a,,,
+1676.0,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,5.20a,12.45a,,,
+1694.7,"Lebo, Kan.|ATSF_LEBO_KS",0,E,,,,,
+1716.7,"Quenemo, Kan.|ATSF_QUENEMO_KS",0,E,,,,,
+1731.2,"Ottawa Jct., Kan.|ATSF_OTTAWA_JCT_KS",0,E,,,,,
+1743.0,"Wellsville, Kan.|ATSF_WELLSVILLE_KS",0,E,,,,,
+1775.0,"Holliday, Kan.|ATSF_HOLLIDAY_KS",1,E,,,,,
+1788.1,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 7.30a / lv 8.00a,ar 10.15p / lv 10.45p,,,
+1827.9,"Henrietta, Mo.|ATSF_HENRIETTA_MO",0,E,,9.08p,,,
+1891.9,"Marceline, Mo.|ATSF_MARCELINE_MO",1,E,9.55a,8.00p,,,
+1926.5,"La Plata, Mo.|ATSF_LA_PLATA_MO",0,E,f10.34a,7.21p,,,
+2004.6,"Shopton, Iowa|ATSF_SHOPTON_IA",0,E,12.05p,5.50p,,,
+2006.3,"Fort Madison, Iowa|ATSF_FORT_MADISON_IA",0,E,12.10p,5.40p,,,
+2061.7,"Galesburg, Ill.|ATSF_GALESBURG_IL",1,E,1.01p,4.35p,,,
+2109.1,"Chillicothe, Ill.|ATSF_CHILLICOTHE_IL",1,E,1.50p,3.40p,,,
+2149.6,"Streator, Ill.|ATSF_STREATOR_IL",1,E,2.30p,2.50p,,,
+2201.7,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,,1.55p,,,
+2239.2,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,4.30p,1.01p,,,

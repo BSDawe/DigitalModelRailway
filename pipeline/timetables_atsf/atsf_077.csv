@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 77 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=96 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=95 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Alma, Kan.|ATSF_ALMA_KS",1,E,4.00p,2.25p
+8.3,"Hessdale, Kan.|ATSF_HESSDALE_KS",0,E,4.20p,1.45p
+15.7,"Eskridge, Kan.|ATSF_ESKRIDGE_KS",0,E,4.45p,1.15p
+25.3,"Harveyville, Kan.|ATSF_HARVEYVILLE_KS",0,E,5.15p,12.35p
+33.8,"Burlingame, Kan.|ATSF_BURLINGAME_KS",1,E,5.35p,12.15p

@@ -1,0 +1,27 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 22 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=52 dir=down days="ex Sun" kind=motor
+#train col=c1 num=51 dir=up days="ex Sun" kind=motor
+#train col=c2 num=55 dir=up days="Sun" kind=motor
+#train col=c3 num=56 dir=down days="Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Shawnee, Okla.|ATSF_SHAWNEE_OK",1,E,10.45a,1.10p,11.00a,11.30a
+12.6,"Meeker, Okla.|ATSF_MEEKER_OK",0,E,11.08a,12.46p,10.39a,11.49a
+17.4,"Payson, Okla.|ATSF_PAYSON_OK",0,E,f11.15a,12.38p,10.32a,f11.57a
+22.3,"Sparks, Okla.|ATSF_SPARKS_OK",0,E,11.23a,12.30p,10.25a,12.05p
+29.6,"Davenport, Okla.|ATSF_DAVENPORT_OK",0,E,11.35a,12.17p,10.15a,12.17p
+35.2,"Kendrick, Okla.|ATSF_KENDRICK_OK",0,E,11.45a,12.07p,10.05a,12.27p
+42.6,"Avery, Okla.|ATSF_AVERY_OK",0,E,11.54a,11.54a,9.55a,12.40p
+49.6,"Cushing, Okla.|ATSF_CUSHING_OK",1,E,12.15p,11.43a,9.45a,12.52p
+60.2,"Ripley, Okla.|ATSF_RIPLEY_OK",1,E,12.38p,11.19a,9.25a,1.15p
+62.7,"Mehan, Okla.|ATSF_MEHAN_OK",0,E,f12.45p,f11.13a,f9.20a,f1.20p
+70.7,"Stillwater, Okla.|ATSF_STILLWATER_OK",1,E,1.05p,10.57a,9.10a,1.37p
+82.7,"Glencoe, Okla.|ATSF_GLENCOE_OK",0,E,1.30p,10.33a,8.41a,2.00p
+94.0,"Pawnee, Okla.|ATSF_PAWNEE_OK",1,E,1.50p,10.11a,8.20a,2.20p
+102.4,"Skedee, Okla.|ATSF_SKEDEE_OK",0,E,2.10p,9.51a,8.07a,2.37p
+111.6,"Ralston, Okla.|ATSF_RALSTON_OK",1,E,2.30p,9.36a,7.55a,2.55p
+117.1,"Fairfax, Okla.|ATSF_FAIRFAX_OK",0,E,2.38p,9.25a,7.45a,3.06p
+129.0,"Burbank, Okla.|ATSF_BURBANK_OK",0,E,2.55p,9.03a,7.28a,3.28p
+137.3,"Kaw, Okla.|ATSF_KAW_OK",0,E,3.09p,8.47a,7.15a,3.44p
+143.1,"Uncas, Okla.|ATSF_UNCAS_OK",0,E,3.19p,8.38a,7.05a,f3.54p
+153.8,"Newkirk, Okla.|ATSF_NEWKIRK_OK",0,E,3.35p,8.20a,6.45a,4.15p
+166.2,"Arkansas City, Kan.|ATSF_ARKANSAS_CITY_KS",1,E,4.00p,8.00a,6.25a,4.40p

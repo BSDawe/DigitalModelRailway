@@ -1,0 +1,90 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 3 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger name="The Scout"
+#train col=c1 num=1 dir=up days="daily" kind=passenger name="The Scout"
+mile,station,principal,tz,c0,c1
+0.0,"Los Angeles, Calif.|UP_LOS_ANGELES_CA",1,E,11.15p,10.15a
+9.1,"Pasadena, Calif.|ATSF_PASADENA_CA",1,E,11.43p,9.40a
+59.4,"San Bernardino, Calif.|UP_SAN_BERNARDINO_CA",1,E,1.08a,7.45a
+140.5,"Barstow, Calif.|UP_BARSTOW_CA",1,E,ar 3.20a / lv 3.40a,ar 4.45a / lv 5.10a
+308.1,"Needles, Calif.|ATSF_NEEDLES_CA",1,E,ar 7.00a / lv 7.10a,ar 12.10a / lv 12.20a
+369.4,"Kingman, Ariz.|ATSF_KINGMAN_AZ",1,E,8.57a,10.45p
+457.1,"Seligman, Ariz.|ATSF_SELIGMAN_AZ",1,E,ar 11.30a / lv 11.35a,ar 8.40p / lv 8.50p
+484.5,"Ash Fork, Ariz.|ATSF_ASH_FORK_AZ",1,E,12.20p,7.45p
+507.5,"Williams, Ariz.|ATSF_WILLIAMS_AZ",1,E,1.20p,6.50p
+541.4,"Flagstaff, Ariz.|ATSF_FLAGSTAFF_AZ",1,E,2.12p,5.50p
+599.8,"Winslow, Ariz.|ATSF_WINSLOW_AZ",1,E,ar 3.25p / lv 3.35p,ar 3.40p / lv 3.50p
+632.2,"Holbrook, Ariz.|ATSF_HOLBROOK_AZ",1,E,4.12p,3.05p
+727.7,"Gallup, N. Mex.|ATSF_GALLUP_NM",1,E,5.55p,1.25p
+759.7,"Thoreau, N. Mex.|ATSF_THOREAU_NM",0,E,,f12.37p
+789.9,"Grants, N. Mex.|ATSF_GRANTS_NM",0,E,7.14p,11.55a
+817.3,"Laguna, N. Mex.|ATSF_LAGUNA_NM",0,E,,f11.16a
+853.4,"Rio Puerco, N. Mex.|ATSF_RIO_PUERCO_NM",0,E,,
+862.2,"Dalies, N. Mex.|ATSF_DALIES_NM",0,E,,
+872.5,"Belen, N. Mex.|ATSF_BELEN_NM",1,E,ar 8.45p / lv 9.00p,ar 9.45a / lv 10.00a
+913.3,"Mountainair, N. Mex.|ATSF_MOUNTAINAIR_NM",0,E,10.15p,8.38a
+926.9,"Willard, N. Mex.|ATSF_WILLARD_NM",0,E,f10.32p,8.14a
+965.2,"Encino, N. Mex.|ATSF_ENCINO_NM",0,E,f11.15p,f7.22a
+981.5,"Vaughn, N. Mex.|ATSF_VAUGHN_NM",1,E,11.40p,6.50a
+1025.1,"Yeso, N. Mex.|ATSF_YESO_NM",0,E,f12.30a,f5.53a
+1052.2,"Fort Sumner, N. Mex.|ATSF_FORT_SUMNER_NM",1,E,1.02a,5.13a
+1066.2,"Taiban, N. Mex.|ATSF_TAIBAN_NM",0,E,f1.21a,f4.53a
+1088.2,"Melrose, N. Mex.|ATSF_MELROSE_NM",0,E,1.52a,4.27a
+1112.3,"Clovis, N. Mex.|ATSF_CLOVIS_NM",1,E,ar 2.30a / lv 3.10a,ar 3.20a / lv 3.50a
+1121.6,"Farwell-Texico, N. Mex.|ATSF_FARWELL_TEXICO_NM",0,E,3.35a,3.04a
+1134.9,"Bovina, Tex.|ATSF_BOVINA_TX",0,E,f3.53a,f2.43a
+1147.2,"Friona, Tex.|ATSF_FRIONA_TX",0,E,4.15a,f2.25a
+1154.3,"Black, Tex.|ATSF_BLACK_TX",0,E,f4.25a,
+1169.5,"Hereford, Tex.|ATSF_HEREFORD_TX",1,E,4.52a,1.56a
+1182.4,"Dawn, Tex.|ATSF_DAWN_TX",0,E,f5.11a,
+1188.5,"Umbarger, Tex.|ATSF_UMBARGER_TX",0,E,f5.21a,f1.25a
+1198.6,"Canyon, Tex.|ATSF_CANYON_TX",1,E,5.42a,1.10a
+1216.0,"Amarillo, Tex.|ATSF_AMARILLO_TX",1,E,ar 6.10a / lv 6.30a,ar 12.20a / lv 12.40a
+1243.0,"Panhandle, Tex.|ATSF_PANHANDLE_TX",1,E,7.08a,11.46p
+1256.2,"White Deer, Tex.|ATSF_WHITE_DEER_TX",0,E,7.27a,11.30p
+1263.1,"Kingsmill, Tex.|ATSF_KINGSMILL_TX",0,E,f7.38a,f11.22p
+1270.1,"Pampa, Tex.|ATSF_PAMPA_TX",1,E,8.14a,10.52p
+1292.1,"Miami, Tex.|ATSF_MIAMI_TX",0,E,8.44a,10.25p
+1313.9,"Canadian, Tex.|ATSF_CANADIAN_TX",1,E,9.30a,9.45p
+1325.0,"Glazier, Tex.|ATSF_GLAZIER_TX",0,E,f9.50a,f9.29p
+1340.3,"Higgins, Tex.|ATSF_HIGGINS_TX",0,E,10.12a,9.12p
+1354.6,"Shattuck, Okla.|ATSF_SHATTUCK_OK",1,E,10.38a,8.50p
+1362.3,"Gage, Okla.|ATSF_GAGE_OK",0,E,10.53a,8.28p
+1370.7,"Fargo, Okla.|ATSF_FARGO_OK",0,E,f11.05a,f8.16p
+1386.2,"Woodward, Okla.|ATSF_WOODWARD_OK",1,E,11.32a,7.55p
+1396.8,"Mooreland, Okla.|ATSF_MOORELAND_OK",0,E,11.51a,7.28p
+1400.7,"Curtis, Okla.|ATSF_CURTIS_OK",0,E,f12.01p,f7.18p
+1406.6,"Quinlan, Okla.|ATSF_QUINLAN_OK",0,E,f12.12p,f7.08p
+1422.3,"Waynoka, Okla.|ATSF_WAYNOKA_OK",0,E,ar 12.45p / lv 12.50p,ar 6.40p / lv 6.45p
+1432.1,"Avard, Okla.|ATSF_AVARD_OK",0,E,f1.09p,f6.21p
+1443.1,"Alva, Okla.|ATSF_ALVA_OK",0,E,1.30p,6.03p
+1451.4,"Capron, Okla.|ATSF_CAPRON_OK",0,E,f1.43p,f5.43p
+1460.9,"Kiowa, Kan.|ATSF_KIOWA_KS",1,E,2.01p,5.31p
+1468.0,"Hazelton, Kan.|ATSF_HAZELTON_KS",0,E,f2.10p,
+1482.2,"Attica, Kan.|ATSF_ATTICA_KS",1,E,2.31p,5.02p
+1494.0,"Harper, Kan.|ATSF_HARPER_KS",1,E,2.55p,4.45p
+1501.3,"Danville, Kan.|ATSF_DANVILLE_KS",0,E,f3.05p,
+1513.7,"Milan, Kan.|ATSF_MILAN_KS",0,E,f3.24p,
+1528.9,"Wellington, Kan.|ATSF_WELLINGTON_KS",1,E,ar 3.55p / lv 4.05p,ar 3.45p / lv 3.55p
+1541.5,"Belle Plaine, Kan.|ATSF_BELLE_PLAINE_KS",0,E,4.37p,f3.17p
+1547.4,"Mulvane, Kan.|ATSF_MULVANE_KS",0,E,4.55p,3.05p
+1563.0,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,ar 5.25p / lv 5.35p,ar 2.30p / lv 2.45p
+1573.5,"Valley Center, Kan.|ATSF_VALLEY_CENTER_KS",0,E,5.55p,2.10p
+1580.1,"Sedgwick, Kan.|ATSF_SEDGWICK_KS",0,E,6.04p,f2.03p
+1590.2,"Newton, Kan.|ATSF_NEWTON_KS",1,E,ar 6.20p / lv 7.10p,ar 1.05p / lv 1.50p
+1618.4,"Florence, Kan.|ATSF_FLORENCE_KS",1,E,,12.32p
+1663.2,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,ar 8.25p / lv 8.30p,ar 11.45a / lv 11.50a
+1724.5,"Topeka, Kan.|ATSF_TOPEKA_KS",1,E,ar 9.40p / lv 9.45p,ar 10.20a / lv 10.25a
+1750.6,"Lawrence, Kan.|ATSF_LAWRENCE_KS",1,E,10.20p,9.48a
+1790.3,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 11.15p / lv 11.45p,ar 8.15a / lv 9.00a
+1830.1,"Henrietta, Mo.|ATSF_HENRIETTA_MO",0,E,,6.52a
+1894.1,"Marceline, Mo.|ATSF_MARCELINE_MO",1,E,ar 1.45a / lv 1.50a,ar 5.30a / lv 5.35a
+1899.9,"Bucklin, Mo.|ATSF_BUCKLIN_MO",0,E,f2.00a,
+1928.7,"La Plata, Mo.|ATSF_LA_PLATA_MO",0,E,f2.34a,4.50a
+2006.8,"Shopton, Iowa|ATSF_SHOPTON_IA",0,E,4.30a,3.15a
+2008.5,"Fort Madison, Iowa|ATSF_FORT_MADISON_IA",0,E,4.40a,3.05a
+2063.9,"Galesburg, Ill.|ATSF_GALESBURG_IL",1,E,5.35a,1.55a
+2111.3,"Chillicothe, Ill.|ATSF_CHILLICOTHE_IL",1,E,ar 6.30a / lv 6.35a,ar 12.45a / lv 12.50a
+2151.8,"Streator, Ill.|ATSF_STREATOR_IL",1,E,7.25a,12.00a
+2183.2,"Coal City, Ill.|ATSF_COAL_CITY_IL",0,E,8.00a,11.20p
+2203.9,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,8.35a,10.55p
+2241.4,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,9.45a,10.00p

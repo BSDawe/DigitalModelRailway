@@ -1,0 +1,25 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 20 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=78 dir=down days="daily" kind=passenger
+#train col=c1 num=77 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"San Angelo, Tex.|ATSF_SAN_ANGELO_TX",1,E,10.45p,8.30a
+18.7,"Miles, Tex.|ATSF_MILES_TX",0,E,11.17p,7.54a
+27.3,"Rowena, Tex.|ATSF_ROWENA_TX",1,E,11.30p,7.41a
+36.0,"Ballinger, Tex.|ATSF_BALLINGER_TX",1,E,11.48p,7.27a
+52.0,"Talpa, Tex.|ATSF_TALPA_TX",1,E,12.12a,7.03a
+61.5,"Valera, Tex.|ATSF_VALERA_TX",1,E,12.26a,6.48a
+76.6,"Santa Anna, Tex.|ATSF_SANTA_ANNA_TX",0,E,12.52a,6.26a
+98.0,"Brownwood, Tex.|ATSF_BROWNWOOD_TX",1,E,ar 1.25a / lv 1.45a,ar 5.30a / lv 5.50a
+115.1,"Blanket, Tex.|ATSF_BLANKET_TX",0,E,f2.20a,f4.43a
+128.6,"Comanche, Tex.|ATSF_COMANCHE_TX",1,E,3.00a,4.07a
+150.7,"Dublin, Tex.|ATSF_DUBLIN_TX",1,E,4.02a,3.20a
+155.9,"Harbin, Tex.|ATSF_HARBIN_TX",0,E,f4.15a,f3.01a
+164.5,"Stephenville, Tex.|ATSF_STEPHENVILLE_TX",0,E,4.35a,2.36a
+174.3,"Immermere, Tex.|ATSF_IMMERMERE_TX",0,E,f4.54a,f2.17a
+181.7,"Bluffdale, Tex.|ATSF_BLUFFDALE_TX",0,E,5.06a,2.02a
+190.4,"Tolar, Tex.|ATSF_TOLAR_TX",0,E,5.22a,1.44a
+200.3,"Granbury, Tex.|ATSF_GRANBURY_TX",1,E,5.42a,1.26a
+215.0,"Cresson, Tex.|ATSF_CRESSON_TX",0,E,6.15a,12.56a
+224.8,"Plover, Tex.|ATSF_PLOVER_TX",0,E,f6.37a,f12.33a
+228.4,"Primrose, Tex.|ATSF_PRIMROSE_TX",0,E,f6.45a,f12.25a
+240.2,"Fort Worth, Tex.|SP_FORT_WORTH_UNION_STATION_TX",1,E,7.15a,12.00a

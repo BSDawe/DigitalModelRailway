@@ -1,0 +1,12 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 61 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=63 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=64 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Kansas City, Kansas (Argentine Station), Kan.|ATSF_KANSAS_CITY_KANSAS_ARGENTINE_STATION_KS",1,E,8.15a,5.15p
+8.9,"Holliday, Kan.|ATSF_HOLLIDAY_KS",1,E,8.45a,4.30p
+12.7,"Wilder, Kan.|ATSF_WILDER_KS",0,E,9.15a,4.10p
+14.2,"Bonner Springs, Kan.|ATSF_BONNER_SPRINGS_KS",0,E,9.30a,4.00p
+24.5,"East Fairmount, Kan.|ATSF_EAST_FAIRMOUNT_KS",0,E,f10.00a,f3.05p
+29.4,"Lansing, Kan.|ATSF_LANSING_KS",0,E,10.30a,2.50p
+31.2,"Wadsworth, Kan.|ATSF_WADSWORTH_KS",0,E,10.40a,2.20p
+34.7,"Leavenworth, Kan.|ATSF_LEAVENWORTH_KS",1,E,11.10a,2.00p

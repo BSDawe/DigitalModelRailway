@@ -1,0 +1,217 @@
+# Santa Fe, Tables 34 - 39, Official Guide May 1948 (page t26_39.png); Central time throughout; left column reads down (s), right column up (n)
+
+# Table 34, Florence - Ellinwood, April 4, 1948, Central time
+@table t34s Florence - Ellinwood
+@cols 57
+@code D
+@ap p
+@end p
+@motor 57
+@tz C
+0 | Florence | 1.40
+10.5 | Marion | 2.01
+15.7 | Canada | 2.10
+20.9 | Hillsboro | 2.22
+26.7 | Lehigh | 2.31
+34.5 | Canton | 2.44
+40.3 | Galva | 2.54
+47.6 | McPherson | 3.10
+54.1 | Conway | 3.20
+61.0 | Windom | 3.31
+66.6 | Little River | 3.48
+72.4 | Mitchell | 4.01
+78.5 | Lyons | 4.15
+86.4 | Chase | 4.30
+98.9 | Ellinwood | 5.00
+@table t34n Ellinwood - Florence
+@up
+@cols 58
+@code D
+@ap a
+@end a
+@motor 58
+@tz C
+0 | Florence | 11.10
+10.5 | Marion | 10.45
+15.7 | Canada | 10.35
+20.9 | Hillsboro | 10.23
+26.7 | Lehigh | 10.12
+34.5 | Canton | 10.01
+40.3 | Galva | 9.50
+47.6 | McPherson | 9.35
+54.1 | Conway | 9.20
+61.0 | Windom | 9.08
+66.6 | Little River | 8.56
+72.4 | Mitchell | 8.45
+78.5 | Lyons | 8.33
+86.4 | Chase | 8.22
+98.9 | Ellinwood | 8.00
+
+# Table 35, Attica - Belvidere, April 4, 1948, Central time
+@table t35s Attica - Belvidere
+@cols M69
+@code S
+@ap a
+@end a
+@tz C
+0 | Attica | 6.45
+10.8 | Sharon | 7.15
+15.9 | Pixley | f7.30
+20.9 | Medicine Lodge | 8.30
+35.0 | Lake City | 9.15
+40.7 | Sun City | 9.40
+51.9 | Belvidere | 10.30
+@table t35n Belvidere - Attica
+@up
+@cols M70
+@code S
+@ap p
+@end p
+@tz C
+0 | Attica | 7.15
+10.8 | Sharon | 6.40
+15.9 | Pixley | f6.25
+20.9 | Medicine Lodge | 6.05
+35.0 | Lake City | 3.30
+40.7 | Sun City | 3.00
+51.9 | Belvidere | 1.10
+
+# Table 36, Little River - Galatia, April 4, 1948, Central time
+@table t36s Little River - Galatia
+@cols M89
+@code S
+@ap a
+@end p
+@tz C
+0 | Little River | 9.35
+11.5 | Geneseo | 10.05
+20.6 | Lorraine | 10.20
+26.2 | Holyrood | 10.40
+36.6 | Hitschmann | f11.10
+41.3 | Beaver | 11.25
+47.1 | Susank | 11.40
+50.0 | Stickney | f11.50
+53.0 | Millard | f11.58
+57.0 | Galatia | 12.10
+@table t36n Galatia - Little River
+@up
+@cols M90
+@code S
+@ap p
+@end p
+@tz C
+0 | Little River | 3.30
+11.5 | Geneseo | 2.45
+20.6 | Lorraine | 2.20
+26.2 | Holyrood | 2.00
+36.6 | Hitschmann | f1.25
+41.3 | Beaver | 1.10
+47.1 | Susank | 12.55
+50.0 | Stickney | f12.42
+53.0 | Millard | f12.35
+57.0 | Galatia | 12.25
+
+# Table 37, Abilene - Salina - Osborne, April 4, 1948, Central time
+@table t37s Abilene - Salina - Osborne
+@cols M79
+@code S
+@ap a
+@end p
+@tz C
+0 | Abilene | 8.00
+3.7 | Sand Springs | -
+8.3 | Solomon | -
+22.6 | Salina ar | 9.30
+22.6 | Salina lv | 9.30
+30.7 | Hedville | f9.50
+37.4 | Glendale | 10.05
+42.7 | Juniata | f10.15
+46.0 | Westfall | 10.25
+49.5 | Edalgo | f10.35
+57.4 | Lincoln Center | 11.00
+65.7 | Denmark | 11.20
+72.2 | Ash Grove | 11.35
+77.6 | Hunter | 11.45
+86.5 | Tipton | 12.05
+103.0 | Osborne | 12.40
+@table t37n Osborne - Salina - Abilene
+@up
+@cols M80
+@code S
+@ap a
+@end p
+@tz C
+0 | Abilene | 3.50
+3.7 | Sand Springs | -
+8.3 | Solomon | -
+22.6 | Salina lv | 2.05
+22.6 | Salina ar | 2.05
+30.7 | Hedville | f1.35
+37.4 | Glendale | 1.20
+42.7 | Juniata | f1.07
+46.0 | Westfall | 12.58
+49.5 | Edalgo | f12.50
+57.4 | Lincoln Center | 12.35
+65.7 | Denmark | 12.15
+72.2 | Ash Grove | 11.59
+77.6 | Hunter | 11.45
+86.5 | Tipton | 11.20
+103.0 | Osborne | 10.30
+
+# Table 38, Larned - Jetmore, February 29, 1948, Central time
+@table t38s Larned - Jetmore
+@cols M71
+@code S
+@ap a
+@end a
+@tz C
+0 | Larned | 9.00
+17.0 | Rozel | 9.45
+23.9 | Burdett | 10.02
+35.4 | Olney | 10.32
+46.2 | Jetmore | 11.00
+@table t38n Jetmore - Larned
+@up
+@cols M72
+@code S
+@ap a
+@end p
+@tz C
+0 | Larned | 1.45
+17.0 | Rozel | 12.50
+23.9 | Burdett | 12.30
+35.4 | Olney | 11.55
+46.2 | Jetmore | 11.30
+
+# Table 39, Caney - Ralston, April 4, 1948, Central time
+@table t39s Caney - Ralston
+@cols M71
+@code S
+@ap a
+@end a
+@tz C
+0 | Caney | 7.25
+9.4 | Hulah | 7.44
+22.2 | Bigheart | f8.08
+37.1 | Pawhuska | 8.36
+66.5 | Ralston | 10.00
+@table t39n Ralston - Caney
+@up
+@cols M72
+@code S
+@ap a
+@end p
+@tz C
+0 | Caney | 1.35
+9.4 | Hulah | 1.10
+22.2 | Bigheart | f12.45
+37.1 | Pawhuska | 12.15
+66.5 | Ralston | 10.40
+
+# Signs: * daily (57, 58); dagger daily except Sunday (all the others); black square = Mixed train (M; at the number in Tables 35, 37, 38, at the A M / P M line in 36 and 39); black triangle = Motor (57, 58); f flag stop; + coupon station; small circle sign = telegraph station (left out).
+# Table 37: Sand Springs and Solomon, 79 and 80: 'f -' printed, a flag stop without a time; written '-'.
+# Table 37: Salina, 79 arr. and lve. both 9.30; 80 arr. and lve. both 2.05, as printed (upper row 'arr. ... lve.', lower row 'lve. ... arr.').
+# Trains 71 and 72 are the numbers of two different pairs: Table 38 (Larned - Jetmore) and Table 39 (Caney - Ralston).
+# No bus, motor coach or part-column 'Mixed' in these six tables.
+# Connecting table numbers printed: Florence 2, Little River 36, Ellinwood 2; Attica 7, Belvidere 28; Little River 34; Abilene 26; Larned 2; Caney 8, Ralston 46.
+# Slow runs flagged by gen.py looked at again on the scan and really printed so: Table 35, 69 Lake City - Belvidere, 70 Belvidere - Medicine Lodge (1.10, 3.00, 3.30, 6.05 p.m.); Table 37, 80 Salina - Abilene (2.05 - 3.50 p.m.).

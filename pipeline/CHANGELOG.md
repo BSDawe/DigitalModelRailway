@@ -5338,3 +5338,20 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 
 - One Washington Avenue station in St. Louis, at the west end of the Eads Bridge, for the New York Central (Nos. 427 and 431, by the tunnel and the bridge) and the Nickel Plate (Nos. 9 and 10, by the levee and the Merchants Bridge). The Central's had stood half a mile
   west: its table prints no mile, and 1.0 had been entered only so that the file would load.
+
+## Version 512
+
+24 December 2026 (Brendan: "We gonna do santa fe", with 38 images of the Official Guide, May 1948, pages 939 on, and the Mississippi Rails KMZ; then "the Chihuaha Pacific was built out of this linked railway", with an image and two KMZs).
+
+- The Santa Fe system: 269 trains on 99 lines, 1,372 stations, Chicago - Kansas City - California, Oklahoma and Texas, Colorado, New Mexico and every branch with a passenger or mixed train in Tables 1 - 104. The Gulf, Colorado & Santa Fe and the Panhandle &
+  Santa Fe, which the timetable names, have their own labels in the same blue.
+- How it was done: some thirty agents, each transcribing one group of tables from the images in a form that a checker reads (tools/atsf_gen/FORMAT.md, gen.py). The condensed Tables A - U and page 939 were transcribed apart and compared by program: 1,569 times,
+  every difference explained by the print (arrival against departure, branch and motor coach rows, a minute or two between the tables). Where they differ the numbered table stands.
+- Track: tools/atsf_import.py. The 1948 line is kept through Ash Fork (the Crookton cut-off is of 1960), by the old main line Boron - Mojave (moved in 1953), and Ash Fork - Drake - Prescott by Drake; the track agrees with the printed miles within one per cent on
+  nearly every table. Towns by GeoNames (tools/prr_places.py, for this railway only): the U.S. Cities file is often miles out in the West.
+- Over other railways: the Chicago & Western Indiana into Dearborn, the Kansas City Terminal, the Southern Pacific Bakersfield - Mojave, Rosenberg - Houston, into Galveston and Alpine - Paisano, the Texas & Pacific Fort Worth - Dallas (Nos. 111, 112).
+- Dashed, no trace on file: Geuda Springs - Anthony, Enid - Blanton Junction, Fort Worth - Dallas, Houston Union Station, El Paso Union Depot, St. Joseph Union Depot, Fort Worth to the Rio Grande Division.
+- Trains the timetable marks "Motor" are drawn as motor trains. Left out: motor coaches and buses, freight-only branches (Tables 59 - 62, 67 - 69, 84, 89, 90), the Oakland - San Francisco coach.
+- The Union Pacific's trains Daggett - Barstow - San Bernardino - Riverside now run on track in Santa Fe blue (track_fixes.OWN_FIX; Brendan, 2 Dec 2026).
+- The Ferrocarril Kansas City, México y Oriente: Ojinaga - Chihuahua, La Junta - Creel and San Pedro - Los Mochis - Topolobampo, twelve mixed and motor trains on their days, on the line as it was before 1963 (tools/kcmo_import.py). It meets the Santa Fe's Presidio line.
+  "Mexico time" is taken as Central Standard. Teal is Claude's pick. The Mexico North Western between Chihuahua and La Junta prints no times and is not drawn beyond Tabalaopa - Chihuahua and La Junta - Miñaca.

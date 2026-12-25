@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 87 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=26 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=25 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Blythe, Calif.|ATSF_BLYTHE_CA",1,E,12.30a,10.30a
+23.7,"Midland, Calif.|ATSF_MIDLAND_CA",0,E,3.01a,9.00a
+42.0,"Rice, Calif.|ATSF_RICE_CA",1,E,5.00a,7.45a

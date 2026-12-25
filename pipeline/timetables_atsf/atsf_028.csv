@@ -1,0 +1,22 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 28 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=26 dir=down days="daily" kind=motor
+#train col=c1 num=25 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Winfield, Kan.|ATSF_WINFIELD_KS",1,E,5.20p,2.55p
+8.4,"Akron, Kan.|ATSF_AKRON_KS",0,E,f5.34p,f2.40p
+14.6,"Rock, Kan.|ATSF_ROCK_KS",0,E,5.41p,f2.30p
+20.2,"Douglass, Kan.|ATSF_DOUGLASS_KS",0,E,5.51p,2.22p
+25.1,"Gordon, Kan.|ATSF_GORDON_KS",0,E,f5.58p,f2.15p
+31.5,"Augusta, Kan.|ATSF_AUGUSTA_KS",1,E,6.08p,2.07p
+39.5,"Vanora, Kan.|ATSF_VANORA_KS",0,E,f6.16p,f1.53p
+42.8,"El Dorado, Kan.|ATSF_EL_DORADO_KS",1,E,6.31p,1.48p
+51.0,"Chelsea, Kan.|ATSF_CHELSEA_KS",0,E,f6.43p,f1.24p
+58.7,"Aikman, Kan.|ATSF_AIKMAN_KS",0,E,f6.55p,f1.14p
+62.9,"Cassoday, Kan.|ATSF_CASSODAY_KS",0,E,7.01p,1.08p
+72.7,"Matfield Green, Kan.|ATSF_MATFIELD_GREEN_KS",0,E,7.15p,12.55p
+81.0,"Bazar, Kan.|ATSF_BAZAR_KS",0,E,7.26p,12.45p
+87.3,"Gladstone, Kan.|ATSF_GLADSTONE_KS",0,E,f7.35p,12.36p
+91.7,"Ellinor, Kan.|ATSF_ELLINOR_KS",0,E,f7.42p,f12.30p
+93.7,"Saffordville, Kan.|ATSF_SAFFORDVILLE_KS",0,E,f7.45p,f12.27p
+96.9,"Plymouth, Kan.|ATSF_PLYMOUTH_KS",0,E,f7.50p,f12.23p
+105.0,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,8.00p,12.10p

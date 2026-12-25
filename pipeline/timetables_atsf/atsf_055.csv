@@ -1,0 +1,14 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 55 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=89 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=90 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Little River, Kan.|ATSF_LITTLE_RIVER_KS",1,E,10.35a,4.30p
+11.5,"Geneseo, Kan.|ATSF_GENESEO_KS",0,E,11.05a,3.45p
+20.6,"Lorraine, Kan.|ATSF_LORRAINE_KS",0,E,11.20a,3.20p
+26.2,"Holyrood, Kan.|ATSF_HOLYROOD_KS",0,E,11.40a,3.00p
+36.6,"Hitschmann, Kan.|ATSF_HITSCHMANN_KS",0,E,f12.10p,f2.25p
+41.3,"Beaver, Kan.|ATSF_BEAVER_KS",0,E,12.25p,2.10p
+47.1,"Susank, Kan.|ATSF_SUSANK_KS",0,E,12.40p,1.55p
+50.0,"Stickney, Kan.|ATSF_STICKNEY_KS",0,E,f12.50p,f1.42p
+53.0,"Millard, Kan.|ATSF_MILLARD_KS",0,E,f12.58p,f1.35p
+57.0,"Galatia, Kan.|ATSF_GALATIA_KS",1,E,1.10p,1.25p

@@ -1,0 +1,267 @@
+# Santa Fe, Tables 14 - 20 (page of Tables 11 - 25), Official Guide May 1948. All seven tables dated April 4, 1948, Central time.
+
+@table t14s Henrietta - St. Joseph
+@cols M43
+@days exSun
+@start 8.30a
+@end p
+@section A C
+0.0 | Henrietta | 8.30
+5.1 | Richmond | 9.30
+13.6 | Rayville | 10.00
+24.8 | Lawson | f10.35
+35.7 | Lathrop | 11.10
+38.9 | Wexford | -
+43.8 | Plattsburg | 12.10
+46.9 | Scearces | -
+52.9 | Gower | 12.35
+61.8 | Agency | 1.00
+65.2 | B. C. Jct. | 1.10
+68.6 | Ajax | f1.20
+73.1 | St. Joseph (U. D.) | 1.45
+
+@table t14n St. Joseph - Henrietta
+@cols M44
+@days exSun
+@start 5.00p
+@end p
+@section A C
+0.0 | St. Joseph (U. D.) | 5.00
+4.5 | Ajax | f5.17
+7.9 | B. C. Jct. | f5.25
+11.3 | Agency | f5.35
+20.2 | Gower | f5.55
+26.2 | Scearces | -
+29.3 | Plattsburg | f6.17
+34.2 | Wexford | -
+37.4 | Lathrop | f6.39
+48.3 | Lawson | f7.06
+59.5 | Rayville | f7.33
+68.0 | Richmond | 7.53
+73.1 | Henrietta | 8.05
+
+@table t15s St. Joseph - Topeka
+@cols 57
+@days daily
+@start 7.45a
+@end a
+@note motor 57
+@section A C
+0.0 | St. Joseph | 7.45
+2.8 | South St. Joseph | 7.59
+20.4 | Winthrop | 8.27
+20.8 | Atchison (U. D.) | 8.35
+27.3 | Parnell | f8.50
+29.6 | Hawthorne | f8.53
+31.6 | Cummings | 8.58
+37.6 | Nortonville | 9.10
+46.8 | Valley Falls | 9.25
+55.7 | Rock Creek | 9.40
+60.2 | Meriden | 9.47
+71.4 | Topeka | 10.05
+
+@table t15n Topeka - St. Joseph
+@cols 58
+@days daily
+@start 3.40p
+@end p
+@note motor 58
+@section A C
+0.0 | Topeka | 3.40
+11.2 | Meriden | 4.01
+15.7 | Rock Creek | 4.09
+24.6 | Valley Falls | 4.22
+33.8 | Nortonville | 4.39
+39.8 | Cummings | 4.48
+41.8 | Hawthorne | f4.52
+44.1 | Parnell | f4.56
+50.6 | Atchison (U. D.) | 5.15
+51.0 | Winthrop | 5.17
+68.6 | South St. Joseph | 5.42
+71.4 | St. Joseph | 6.00
+
+@table t16s Kansas City - Leavenworth
+@cols M63
+@days exSun
+@start 7.15a
+@end a
+@section A C
+0.0 | Kansas City, Kan. (Arg. Sta.) | 7.15
+8.9 | Holliday | 7.45
+12.7 | Wilder | 8.15
+14.2 | Bonner Springs | 8.30
+24.5 | East Fairmount | f9.00
+29.4 | Lansing | 9.30
+31.2 | Wadsworth | 9.40
+34.7 | Leavenworth | 10.10
+
+@table t16n Leavenworth - Kansas City
+@cols M64
+@days exSun
+@start 1.00p
+@end p
+@section A C
+0.0 | Leavenworth | 1.00
+3.5 | Wadsworth | 1.20
+5.3 | Lansing | 1.50
+10.2 | East Fairmount | f2.05
+20.5 | Bonner Springs | 3.00
+22.0 | Wilder | 3.10
+25.8 | Holliday | 3.30
+34.7 | Kansas City, Kan. (Arg. Sta.) | 4.15
+
+@table t17s Emporia - Moline
+@cols M96
+@days daily
+@start 7.30a
+@end a
+@section A C
+0.0 | Emporia | 7.30
+10.9 | Olpe | 8.10
+20.2 | Madison | 8.40
+23.8 | M. D. Jct. | -
+32.9 | Hamilton | 9.10
+39.8 | Utopia | f9.30
+47.4 | Eureka | 9.45
+56.6 | Climax | 10.05
+63.7 | Severy | 10.45
+69.4 | Fiat | f11.00
+76.3 | Howard | 11.20
+84.4 | Moline | 11.40
+
+@table t17n Moline - Emporia
+@cols M95
+@days daily
+@start 9.30a
+@end p
+@section A C
+0.0 | Moline | 9.30
+8.1 | Howard | 10.00
+15.0 | Fiat | f10.20
+20.7 | Severy | 10.45
+27.8 | Climax | 11.05
+37.0 | Eureka | 11.55
+44.6 | Utopia | f12.20
+51.5 | Hamilton | 12.55
+60.6 | M. D. Jct. ar | 1.20
+60.6 | M. D. Jct. lv | 2.50
+64.2 | Madison | 3.15
+73.5 | Olpe | 3.50
+84.4 | Emporia | 4.30
+
+@table t17vs Virgil - M. D. Jct.
+@cols M97
+@days daily
+@start 2.10p
+@end p
+@section A C
+0.0 | Virgil | 2.10
+5.4 | Hilltop | f2.30
+10.0 | M. D. Jct. | 2.50
+
+@table t17vn M. D. Jct. - Virgil
+@cols M95
+@days daily
+@start 1.20p
+@end p
+@section A C
+0.0 | M. D. Jct. | 1.20
+4.6 | Hilltop | f1.45
+10.0 | Virgil | 2.00
+
+@table t18s Fredonia - Chanute
+@cols 64
+@days exSun
+@start 6.45a
+@end a
+@note motor 64
+@section A C
+0.0 | Fredonia | 6.45
+8.4 | Benedict | 6.58
+13.4 | Rest | f7.04
+17.6 | Vilas | f7.10
+25.9 | Chanute | 7.25
+
+@table t18n Chanute - Fredonia
+@cols 63
+@days exSun
+@start 5.45a
+@end a
+@note motor 63
+@section A C
+0.0 | Chanute | 5.45
+8.3 | Vilas | f6.00
+12.5 | Rest | f6.08
+17.5 | Benedict | 6.15
+25.9 | Fredonia | 6.40
+
+@table t19s Chanute - Pittsburg
+@cols 57
+@days exSun
+@start 7.30a
+@end a
+@note motor 57
+@section A C
+0.0 | Chanute | 7.30
+11.1 | Shaw | 7.53
+15.5 | Erie | 8.01
+25.9 | Walnut | 8.16
+33.0 | Brazilton | 8.28
+40.8 | Girard | 8.40
+50.2 | Frontenac | 8.56
+54.1 | Pittsburg | 9.10
+
+@table t19n Pittsburg - Chanute
+@cols 58
+@days exSun
+@start 9.15a
+@end a
+@note motor 58
+@section A C
+0.0 | Pittsburg | 9.15
+3.9 | Frontenac | 9.30
+13.3 | Girard | 9.45
+21.1 | Brazilton | 9.57
+28.2 | Walnut | 10.07
+38.6 | Erie | 10.23
+43.0 | Shaw | 10.30
+54.1 | Chanute | 10.50
+
+@table t20s Ottawa - Gridley
+@cols M79
+@days exSun
+@start 9.35a
+@end p
+@section A C
+0.0 | Ottawa | 9.35
+16.6 | Williamsburg | 10.30
+22.8 | Agricola | 10.45
+27.0 | Waverly | 11.01
+37.3 | Sharpe | 11.30
+45.6 | Burlington | 12.15
+56.0 | Gridley | 12.45
+
+@table t20n Gridley - Ottawa
+@cols M80
+@days exSun
+@start 2.00p
+@end p
+@section A C
+0.0 | Gridley | 2.00
+10.4 | Burlington | 2.35
+18.7 | Sharpe | 3.00
+29.0 | Waverly | 3.40
+33.2 | Agricola | 3.55
+39.4 | Williamsburg | 4.15
+56.0 | Ottawa | 5.10
+# Signs, foot of the page: * daily; dagger daily, except Sunday; section sign Sunday only; a Monday, Wednesday and Friday; c Tuesday, Thursday and Saturday; f flag stop; black square = Mixed train; black triangle = Motor; + coupon stations; circle with cross = telegraph stations. (Rail-Auto Service sign: at none of these stations.)
+# In Tables 14 - 20 only * and dagger occur as day signs, always at the first time of the train; no a, c or section sign.
+# Table 14: Wexford and Scearces, trains 43 and 44: 'f -' printed (flag stop, no time), written '-'. The f of 44 at Scearces is broken in the print.
+# Table 14: St. Joseph (U. D.); Table 15: Atchison (U.D): U. D. as printed, not explained on the page. St. Joseph stands without it in Table 15.
+# Table 15: Atchison marked lve. (57) and arr. (58), one line only, no second time.
+# Table 16: Kansas City, Kan. (Arg. Sta.) as printed. A rule is drawn between it and Holliday; train 63 has the dagger again at Holliday (7.45, marked lve.; 64: arr. 3.30). The square stands at the head of both columns only once, so all is written as one mixed train.
+# Table 17: 95 reads up: Moline 9.30 a.m. - M. D. Jct. 1.20 p.m. - Virgil 2.00 p.m. (t17vn, * again at M. D. Jct. 1.20), back as 97 Virgil 2.10 - M. D. Jct. 2.50 (t17vs), and on as 95 from M. D. Jct. 2.50 to Emporia 4.30. The page prints M. D. Jct. (23.8) twice, above and below the Virgil group, without ar / lv; 'ar' and 'lv' in t17n are put in here.
+# Table 17: 96 has two dashes at both lines of M. D. Jct. (23.8): passes, does not go to Virgil; written once.
+# Miles as printed; those of the Virgil branch count from Virgil.
+# Numbers 57 and 58 stand in Table 15 (daily) and again in Table 19 (except Sunday): different trains, printed so.
+# No doubtful figures. The slow runs the checker lists (M43, M64, M96, M95, M79: all mixed trains) were looked at again in two crops: printed so.

@@ -1,0 +1,42 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 9 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=passenger name="The Antelope"
+#train col=c1 num=111 dir=down days="daily" kind=passenger name="The Kansas Cityan"
+#train col=c2 num=112 dir=up days="daily" kind=passenger name="Chicago Express"
+mile,station,principal,tz,c0,c1,c2
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,10.40p,,
+39.7,"Lawrence, Kan.|ATSF_LAWRENCE_KS",1,E,11.31p,,
+65.8,"Topeka, Kan.|ATSF_TOPEKA_KS",1,E,ar 12.05a / lv 12.10a,,
+127.1,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,ar 1.25a / lv 1.30a,,
+200.1,"Newton, Kan.|ATSF_NEWTON_KS",1,E,ar 2.45a / lv 3.05a,9.42p,11.30a
+227.3,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,ar 3.45a / lv 3.55a,10.15p,10.55a
+265.8,"Winfield, Kan.|ATSF_WINFIELD_KS",1,E,4.45a,11.00p,10.16a
+278.4,"Arkansas City, Kan.|ATSF_ARKANSAS_CITY_KS",1,E,5.15a,11.17p,10.02a
+290.8,"Newkirk, Okla.|ATSF_NEWKIRK_OK",0,E,5.37a,,
+303.9,"Ponca City, Okla.|ATSF_PONCA_CITY_OK",1,E,6.05a,11.45p,9.25a
+336.6,"Perry, Okla.|ATSF_PERRY_OK",1,E,7.00a,12.22a,f8.50a
+347.7,"Orlando, Okla.|ATSF_ORLANDO_OK",0,E,7.20a,,
+353.8,"Mulhall, Okla.|ATSF_MULHALL_OK",0,E,7.33a,,
+367.6,"Guthrie, Okla.|ATSF_GUTHRIE_OK",1,E,7.55a,12.56a,8.20a
+385.1,"Edmond, Okla.|ATSF_EDMOND_OK",0,E,8.33a,,
+391.8,"Britton, Okla.|ATSF_BRITTON_OK",0,E,8.43a,,
+399.0,"Oklahoma City, Okla.|ATSF_OKLAHOMA_CITY_OK",1,E,9.00a,ar 1.35a / lv 1.50a,ar 7.00a / lv 7.45a
+408.2,"Moore, Okla.|ATSF_MOORE_OK",0,E,,2.05a,6.40a
+416.8,"Norman, Okla.|ATSF_NORMAN_OK",1,E,,2.20a,6.25a
+423.1,"Noble, Okla.|ATSF_NOBLE_OK",0,E,,f2.30a,6.10a
+432.3,"Purcell, Okla.|ATSF_PURCELL_OK",1,E,,ar 2.45a / lv 2.50a,ar 5.50a / lv 5.55a
+439.6,"Wayne, Okla.|ATSF_WAYNE_OK",0,E,,f3.11a,f5.26a
+454.3,"Pauls Valley, Okla.|ATSF_PAULS_VALLEY_OK",1,E,,3.36a,4.59a
+461.8,"Wynnewood, Okla.|ATSF_WYNNEWOOD_OK",0,E,,3.49a,4.39a
+471.8,"Davis, Okla.|ATSF_DAVIS_OK",0,E,,4.04a,4.21a
+480.2,"Dougherty, Okla.|ATSF_DOUGHERTY_OK",0,E,,4.20a,4.04a
+489.5,"Gene Autry, Okla.|ATSF_GENE_AUTRY_OK",0,E,,f4.38a,f3.46a
+499.2,"Ardmore, Okla.|ATSF_ARDMORE_OK",1,E,,4.59a,3.28a
+516.7,"Marietta, Okla.|ATSF_MARIETTA_OK",0,E,,5.28a,2.51a
+526.8,"Thackerville, Okla.|ATSF_THACKERVILLE_OK",0,E,,f5.42a,f2.32a
+539.1,"Gainesville, Tex.|ATSF_GAINESVILLE_TX",1,E,,6.06a,2.11a
+550.0,"Valley View, Tex.|ATSF_VALLEY_VIEW_TX",0,E,,f6.20a,f1.44a
+557.6,"Sanger, Tex.|ATSF_SANGER_TX",0,E,,f6.33a,f1.31a
+566.2,"Krum, Tex.|ATSF_KRUM_TX",0,E,,f6.46a,f1.18a
+579.2,"Justin, Tex.|ATSF_JUSTIN_TX",0,E,,f7.06a,f12.56a
+603.6,"Fort Worth, Tex.|SP_FORT_WORTH_UNION_STATION_TX",1,E,,ar 7.50a / lv 8.15a,ar 11.15p / lv 12.10a
+634.6,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,,9.00a,10.30p

@@ -1,0 +1,216 @@
+# Santa Fe, Tables 77 - 80 (Official Guide, May 1948; page of Tables 77 - 90). Tables dated April 4, 1948. Central time.
+
+@table t77s Shawnee and Lindsay
+@cols M301 305
+@code A S
+@ap p p
+@end p p
+@motor 305
+@tz C
+0 | Shawnee | . 12.20
+4.4 | Tecumseh | . f12.32
+30.3 | Wanette | . 1.21
+37.3 | Byars | . 1.35
+52.3 | Pauls Valley ar | . 2.08
+52.3 | Pauls Valley lv | 12.40 2.12
+64.9 | Maysville | 1.30 2.40
+76.2 | Lindsay | 2.25 3.10
+
+@table t77n Lindsay and Shawnee
+@up
+@cols 306 M302
+@code S B
+@ap a p
+@end a p
+@motor 306
+@tz C
+0 | Shawnee | 9.10 .
+4.4 | Tecumseh | f8.56 .
+30.3 | Wanette | 8.05 .
+37.3 | Byars | 7.54 .
+52.3 | Pauls Valley lv | 7.20 .
+52.3 | Pauls Valley ar | 7.15 1.45
+64.9 | Maysville | 6.47 12.55
+76.2 | Lindsay | 6.20 12.15
+# Table 77. In Table 77 columns 85 (Mix, except Sunday: Byars 8.30 p.m. - Pauls Valley ar 9.05 p.m.) and 86 (Mix, except Sunday: Pauls Valley lv 2.50 p.m. - Byars 3.20 p.m.) are the runs of Table 78 between Byars and Pauls Valley; written only in Table 78 (t78s, t78n).
+# Table 77. 301: sign a (Monday, Wednesday, Friday) before 12.40 at Pauls Valley; 302: sign c (Tuesday, Thursday, Saturday) before 12.15 at Lindsay.
+
+@table t78s Ada and Pauls Valley
+@cols M86-85
+@code S
+@ap p
+@end p
+@tz C
+0 | Ada | 6.40
+12.6 | Vanoss | f7.30
+19.3 | Stratford | 7.53
+27.9 | Byars ar | 8.25
+27.9 | Byars lv | 8.30
+42.9 | Pauls Valley | 9.05
+
+@table t78n Pauls Valley and Ada
+@up
+@cols M86-85
+@code S
+@ap p
+@end p
+@tz C
+0 | Ada | 5.10
+12.6 | Vanoss | f4.19
+19.3 | Stratford | 3.56
+27.9 | Byars lv | 3.25
+27.9 | Byars ar | 3.20
+42.9 | Pauls Valley | 2.50
+# Table 78. Both columns are headed 86-85, Mixed: the number changes at Byars (Table 77 has 85 Byars - Pauls Valley and 86 Pauls Valley - Byars), so Ada - Byars runs as 86 and Byars - Ada as 85.
+# Table 78, doubtful: Pauls Valley, 86-85 up: the dagger before 2.50 is worn and could be taken for a 1 (12.50); read as except Sunday, 2.50 p.m.: Table 77 clearly has the dagger and 2.50 for 86.
+
+@table t79s Sealy and Matagorda
+@cols M115
+@code S
+@ap a
+@end p
+@tz C
+0 | Sealy | 6.45
+10.1 | Beard | f7.07
+18.3 | Eagle Lake ar | z7.30
+18.3 | Eagle Lake lv | z9.40
+23.8 | Matthews | f10.02
+26.1 | McDow | f10.10
+29.1 | Bonus | f10.20
+30.3 | Nedra | f10.25
+33.5 | Egypt | f10.35
+38.1 | Glen Flora | f10.48
+44.3 | Wharton ar | 11.05
+44.3 | Wharton lv | 11.25
+52.6 | Lane City | f11.50
+56.3 | Cane Jct. | f11.59
+57.6 | Magnet | f12.05
+61.6 | McCroskey | -
+69.7 | Bay City ar | 12.55
+69.7 | Bay City lv | 1.50
+80.7 | Wadsworth | f2.25
+86.0 | Gulf Hill | f2.50
+91.1 | Matagorda | 3.30
+
+@table t79n Matagorda and Sealy
+@up
+@cols M116
+@code S
+@ap a
+@end p
+@tz C
+0 | Sealy | 2.00
+10.1 | Beard | f1.35
+18.3 | Eagle Lake | 1.05
+23.8 | Matthews | f12.35
+26.1 | McDow | f12.25
+29.1 | Bonus | f12.15
+30.3 | Nedra | f12.10
+33.5 | Egypt | f12.01
+38.1 | Glen Flora | f11.48
+44.3 | Wharton lv | 11.20
+44.3 | Wharton ar | 10.30
+52.6 | Lane City | f9.55
+56.3 | Cane Jct. | f9.40
+57.6 | Magnet | f9.35
+61.6 | McCroskey | -
+69.7 | Bay City lv | 9.00
+69.7 | Bay City ar | 8.15
+80.7 | Wadsworth | f7.40
+86.0 | Gulf Hill | f7.15
+91.1 | Matagorda | 7.00
+# Table 79. z at Eagle Lake, train 115: "arrives 7 30 a.m."; the column has one row, 9.40 (the departure). Split here into ar 7.30 (from the note) and lv 9.40 (printed).
+
+@table t80s Somerville and Beaumont
+@cols 205
+@code D
+@ap a
+@end a
+@motor 205
+@tz C
+0 | Somerville | 5.20
+12.0 | Clay | 5.41
+18.4 | Allenfarm | f5.52
+22.7 | Herrington | f6.00
+28.3 | Navasota | 6.14
+37.8 | Yarboro | f6.34
+40.6 | Stoneham | f6.39
+43.6 | Plantersville | 6.45
+49.1 | Bobville | f6.56
+50.1 | Dobbin | 6.59
+55.7 | Montgomery | 7.14
+62.5 | Keenan | f7.28
+65.4 | Honea | f7.34
+74.1 | Conroe | 7.55
+76.6 | Beach | f7.59
+79.0 | Youens | f8.03
+81.1 | Waukegan | f8.06
+85.0 | Timber | f8.12
+87.0 | Security | f8.15
+91.6 | Fostoria | 8.24
+96.9 | Cleveland | 8.35
+104.2 | Hightower | f8.47
+107.4 | Rayburn | f8.52
+113.0 | Romayor | 9.02
+116.0 | Milvid | f9.08
+117.9 | Rye | f9.11
+119.7 | Fuqua | f9.14
+123.5 | Votaw | 9.21
+130.1 | Bragg | f9.31
+135.4 | Lelavale | f9.39
+137.5 | Honey Island | 9.43
+140.2 | Dies | f9.47
+145.2 | Kountze | 9.59
+150.2 | Fresenius | -
+154.1 | Silsbee ar | 10.15
+175.1 | Beaumont | 11.05
+
+@table t80n Beaumont and Somerville
+@up
+@cols 206
+@code D
+@ap p
+@end p
+@motor 206
+@tz C
+0 | Somerville | 11.00
+12.0 | Clay | 10.30
+18.4 | Allenfarm | f10.17
+22.7 | Herrington | f10.09
+28.3 | Navasota | 9.58
+37.8 | Yarboro | f9.37
+40.6 | Stoneham | f9.32
+43.6 | Plantersville | 9.26
+49.1 | Bobville | f9.15
+50.1 | Dobbin | 9.12
+55.7 | Montgomery | 8.57
+62.5 | Keenan | f8.39
+65.4 | Honea | f8.34
+74.1 | Conroe | 8.17
+76.6 | Beach | f8.09
+79.0 | Youens | f8.04
+81.1 | Waukegan | f8.00
+85.0 | Timber | f7.53
+87.0 | Security | f7.49
+91.6 | Fostoria | 7.41
+96.9 | Cleveland | 7.30
+104.2 | Hightower | f7.17
+107.4 | Rayburn | f7.11
+113.0 | Romayor | 7.01
+116.0 | Milvid | f6.55
+117.9 | Rye | f6.52
+119.7 | Fuqua | f6.49
+123.5 | Votaw | 6.43
+130.1 | Bragg | f6.31
+135.4 | Lelavale | f6.24
+137.5 | Honey Island | 6.20
+140.2 | Dies | f6.16
+145.2 | Kountze | 6.07
+150.2 | Fresenius | -
+154.1 | Silsbee lv | 5.50
+175.1 | Beaumont | 5.00
+# Table 80. Silsbee has one row (arr. for 205, lve. for 206); 206 has the daily sign * both at Beaumont and at Silsbee. No departure of 205 from Silsbee and no arrival of 206 there is printed.
+
+# EXPLANATION OF SIGNS (whole page). * Daily; † daily, except Sunday; a Monday, Wednesday and Friday; c Tuesday, Thursday and Saturday; d Monday, Wednesday and Saturday; e Sunday, Tuesday and Thursday; f flag stop; z arrives 7 30 a.m. Psi-like fork: Mixed train. Double-barred sign (like #): Motor. Heavy upright bar: Meal stop (not Fred Harvey service). Circled dot: Telephone stations; triangle: Non-agency stations; + Coupon stations; circle with a cross on top: Telegraph stations. Central time.
+# Page foot: "For number of table upon which each station is located, see General Index of Stations in back part of Guide."
+# Dashes without a time: McCroskey (115, 116), Fresenius (205, 206); no sign with them.

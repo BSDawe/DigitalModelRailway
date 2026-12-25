@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 97 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=109 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=110 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Eagle Lake, Tex.|ATSF_EAGLE_LAKE_TX",1,E,8.35a,10.30a
+10.3,"Eldridge, Tex.|ATSF_ELDRIDGE_TX",0,E,9.15a,
+12.2,"Garwood, Tex.|ATSF_GARWOOD_TX",1,E,9.30a,9.40a

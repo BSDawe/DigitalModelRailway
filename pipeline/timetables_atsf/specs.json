@@ -1,0 +1,11270 @@
+{
+"lines": [
+{
+"key": "atsf_001",
+"road": "atsf",
+"ends": [
+"Los Angeles",
+"Chicago"
+],
+"src": [
+"t01",
+"t02",
+"t03",
+"t04"
+],
+"n": 11
+},
+{
+"key": "atsf_002",
+"road": "atsf",
+"ends": [
+"Los Angeles",
+"Chicago"
+],
+"src": [
+"t01",
+"t02_b",
+"t03",
+"t04"
+],
+"n": 8
+},
+{
+"key": "atsf_003",
+"road": "atsf",
+"ends": [
+"Los Angeles",
+"Chicago"
+],
+"src": [
+"t01",
+"t02",
+"t04_b",
+"t07"
+],
+"n": 2
+},
+{
+"key": "atsf_004",
+"road": "atsf",
+"ends": [
+"Los Angeles",
+"Chicago"
+],
+"src": [
+"t01",
+"t02_b",
+"t04_b",
+"t05",
+"t05a",
+"t07",
+"t64"
+],
+"n": 5
+},
+{
+"key": "atsf_005",
+"road": "atsf",
+"ends": [
+"Galveston",
+"Chicago"
+],
+"src": [
+"t01",
+"t02_b",
+"t72",
+"t72g"
+],
+"n": 5
+},
+{
+"key": "atsf_006",
+"road": "atsf",
+"ends": [
+"Pueblo",
+"Newton"
+],
+"src": [
+"t02_b",
+"t03",
+"t09a"
+],
+"n": 4
+},
+{
+"key": "atsf_007",
+"road": "atsf",
+"ends": [
+"Wichita",
+"Sweetwater"
+],
+"src": [
+"t91"
+],
+"n": 2
+},
+{
+"key": "atsf_102",
+"road": "atsf",
+"ends": [
+"Oakland",
+"Barstow"
+],
+"src": [
+"t05",
+"t05a",
+"t65"
+],
+"n": 10
+},
+{
+"key": "atsf_009",
+"road": "atsf",
+"ends": [
+"Kansas City",
+"Dallas"
+],
+"src": [
+"t02",
+"t72",
+"t72d"
+],
+"n": 3
+},
+{
+"key": "atsf_010",
+"road": "atsf",
+"ends": [
+"Kansas City",
+"Tulsa"
+],
+"src": [
+"t08"
+],
+"n": 6
+},
+{
+"key": "atsf_011",
+"road": "gcsf",
+"ends": [
+"Somerville",
+"Beaumont"
+],
+"src": [
+"t80"
+],
+"n": 2
+},
+{
+"key": "atsf_012",
+"road": "atsf",
+"ends": [
+"Holly",
+"La Junta"
+],
+"src": [
+"t42",
+"t42_b"
+],
+"n": 2
+},
+{
+"key": "atsf_013",
+"road": "atsf",
+"ends": [
+"El Paso",
+"Albuquerque"
+],
+"src": [
+"t10"
+],
+"n": 10
+},
+{
+"key": "atsf_014",
+"road": "atsf",
+"ends": [
+"Pekin",
+"Chicago"
+],
+"src": [
+"t01",
+"t13"
+],
+"n": 2
+},
+{
+"key": "atsf_015",
+"road": "gcsf",
+"ends": [
+"Beaumont",
+"Longview"
+],
+"src": [
+"t85"
+],
+"n": 2
+},
+{
+"key": "atsf_018",
+"road": "atsf",
+"ends": [
+"Wichita",
+"Englewood"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "atsf_019",
+"road": "atsf",
+"ends": [
+"Hutchinson",
+"Ponca City"
+],
+"src": [
+"t30"
+],
+"n": 2
+},
+{
+"key": "atsf_020",
+"road": "gcsf",
+"ends": [
+"San Angelo",
+"Fort Worth"
+],
+"src": [
+"t73",
+"t76_b"
+],
+"n": 2
+},
+{
+"key": "atsf_016",
+"road": "gcsf",
+"ends": [
+"Sweetwater",
+"Temple"
+],
+"src": [
+"t76",
+"t92d"
+],
+"n": 2
+},
+{
+"key": "atsf_021",
+"road": "atsf",
+"ends": [
+"Phoenix",
+"Cadiz"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "atsf_105",
+"road": "kcmo",
+"ends": [
+"Ojinaga",
+"Chihuahua"
+],
+"src": [
+"t201"
+],
+"n": 4
+},
+{
+"key": "atsf_022",
+"road": "atsf",
+"ends": [
+"Shawnee",
+"Arkansas City"
+],
+"src": [
+"t45"
+],
+"n": 4
+},
+{
+"key": "atsf_023",
+"road": "atsf",
+"ends": [
+"Emporia",
+"Superior"
+],
+"src": [
+"t02",
+"t26"
+],
+"n": 6
+},
+{
+"key": "atsf_024",
+"road": "atsf",
+"ends": [
+"Sweetwater",
+"Fort Stockton"
+],
+"src": [
+"t91"
+],
+"n": 2
+},
+{
+"key": "atsf_025",
+"road": "gcsf",
+"ends": [
+"San Angelo",
+"Temple"
+],
+"src": [
+"t76"
+],
+"n": 2
+},
+{
+"key": "atsf_104",
+"road": "psf",
+"ends": [
+"Sweetwater",
+"Clovis"
+],
+"src": [
+"t92b",
+"t92c"
+],
+"n": 4
+},
+{
+"key": "atsf_026",
+"road": "gcsf",
+"ends": [
+"Temple",
+"Houston"
+],
+"src": [
+"t72g"
+],
+"n": 2
+},
+{
+"key": "atsf_027",
+"road": "atsf",
+"ends": [
+"Coffeyville",
+"Wichita"
+],
+"src": [
+"t23"
+],
+"n": 4
+},
+{
+"key": "atsf_028",
+"road": "atsf",
+"ends": [
+"Winfield",
+"Emporia"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "atsf_029",
+"road": "atsf",
+"ends": [
+"Pueblo",
+"Denver"
+],
+"src": [
+"t09b"
+],
+"n": 4
+},
+{
+"key": "atsf_106",
+"road": "kcmo",
+"ends": [
+"La Junta",
+"Creel"
+],
+"src": [
+"t202"
+],
+"n": 2
+},
+{
+"key": "atsf_030",
+"road": "gcsf",
+"ends": [
+"Sealy",
+"Matagorda"
+],
+"src": [
+"t79"
+],
+"n": 2
+},
+{
+"key": "atsf_031",
+"road": "atsf",
+"ends": [
+"Phoenix",
+"Ash Fork"
+],
+"src": [
+"t11"
+],
+"n": 2
+},
+{
+"key": "atsf_032",
+"road": "atsf",
+"ends": [
+"Great Bend",
+"Scott City"
+],
+"src": [
+"t32"
+],
+"n": 3
+},
+{
+"key": "atsf_033",
+"road": "atsf",
+"ends": [
+"Corcoran",
+"Fresno"
+],
+"src": [
+"t65"
+],
+"n": 2
+},
+{
+"key": "atsf_034",
+"road": "gcsf",
+"ends": [
+"Paris",
+"Dallas"
+],
+"src": [
+"t75"
+],
+"n": 2
+},
+{
+"key": "atsf_035",
+"road": "psf",
+"ends": [
+"Amarillo",
+"Lubbock"
+],
+"src": [
+"t92a"
+],
+"n": 2
+},
+{
+"key": "atsf_036",
+"road": "atsf",
+"ends": [
+"Ellinwood",
+"Florence"
+],
+"src": [
+"t34"
+],
+"n": 2
+},
+{
+"key": "atsf_037",
+"road": "atsf",
+"ends": [
+"Carlsbad",
+"Clovis"
+],
+"src": [
+"t93"
+],
+"n": 2
+},
+{
+"key": "atsf_038",
+"road": "atsf",
+"ends": [
+"Abilene",
+"Osborne"
+],
+"src": [
+"t37"
+],
+"n": 2
+},
+{
+"key": "atsf_039",
+"road": "atsf",
+"ends": [
+"Los Angeles",
+"San Diego"
+],
+"src": [
+"t06"
+],
+"n": 10
+},
+{
+"key": "atsf_107",
+"road": "kcmo",
+"ends": [
+"San Pedro",
+"Los Mochis"
+],
+"src": [
+"t203"
+],
+"n": 4
+},
+{
+"key": "atsf_040",
+"road": "gcsf",
+"ends": [
+"Lometa",
+"Eden"
+],
+"src": [
+"t86"
+],
+"n": 2
+},
+{
+"key": "atsf_041",
+"road": "atsf",
+"ends": [
+"San Bernardino",
+"San Jacinto"
+],
+"src": [
+"t66"
+],
+"n": 2
+},
+{
+"key": "atsf_042",
+"road": "atsf",
+"ends": [
+"Henrietta",
+"St. Joseph"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "atsf_043",
+"road": "atsf",
+"ends": [
+"Guthrie",
+"Kiowa"
+],
+"src": [
+"t46"
+],
+"n": 2
+},
+{
+"key": "atsf_044",
+"road": "gcsf",
+"ends": [
+"Brownwood",
+"Menard"
+],
+"src": [
+"t81"
+],
+"n": 2
+},
+{
+"key": "atsf_045",
+"road": "atsf",
+"ends": [
+"Topeka",
+"St. Joseph"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "atsf_046",
+"road": "atsf",
+"ends": [
+"Emporia",
+"Moline"
+],
+"src": [
+"t17",
+"t17v"
+],
+"n": 2
+},
+{
+"key": "atsf_047",
+"road": "atsf",
+"ends": [
+"Rincon",
+"Silver City"
+],
+"src": [
+"t49"
+],
+"n": 2
+},
+{
+"key": "atsf_048",
+"road": "psf",
+"ends": [
+"Amarillo",
+"La Junta"
+],
+"src": [
+"t96"
+],
+"n": 2
+},
+{
+"key": "atsf_050",
+"road": "psf",
+"ends": [
+"Pampa",
+"Clinton"
+],
+"src": [
+"t101"
+],
+"n": 4
+},
+{
+"key": "atsf_051",
+"road": "atsf",
+"ends": [
+"Dodge City",
+"Boise City"
+],
+"src": [
+"t40"
+],
+"n": 2
+},
+{
+"key": "atsf_053",
+"road": "atsf",
+"ends": [
+"Waynoka",
+"Buffalo"
+],
+"src": [
+"t31"
+],
+"n": 2
+},
+{
+"key": "atsf_054",
+"road": "atsf",
+"ends": [
+"Satanta",
+"Pritchett"
+],
+"src": [
+"t41"
+],
+"n": 2
+},
+{
+"key": "atsf_055",
+"road": "atsf",
+"ends": [
+"Little River",
+"Galatia"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "atsf_056",
+"road": "gcsf",
+"ends": [
+"Kirbyville",
+"Oakdale"
+],
+"src": [
+"t88"
+],
+"n": 2
+},
+{
+"key": "atsf_057",
+"road": "atsf",
+"ends": [
+"Carlsbad",
+"Pecos"
+],
+"src": [
+"t93"
+],
+"n": 2
+},
+{
+"key": "atsf_058",
+"road": "atsf",
+"ends": [
+"Fort Stockton",
+"Presidio"
+],
+"src": [
+"t91"
+],
+"n": 2
+},
+{
+"key": "atsf_059",
+"road": "atsf",
+"ends": [
+"Pittsburg",
+"Chanute"
+],
+"src": [
+"t19"
+],
+"n": 2
+},
+{
+"key": "atsf_060",
+"road": "atsf",
+"ends": [
+"Williams",
+"Grand Canyon"
+],
+"src": [
+"t55"
+],
+"n": 2
+},
+{
+"key": "atsf_061",
+"road": "atsf",
+"ends": [
+"Kansas City, Kansas (Argentine Station)",
+"Leavenworth"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "atsf_062",
+"road": "atsf",
+"ends": [
+"South Haven",
+"Anthony"
+],
+"src": [
+"t27"
+],
+"n": 2
+},
+{
+"key": "atsf_063",
+"road": "atsf",
+"ends": [
+"Shawnee",
+"Lindsay"
+],
+"src": [
+"t45",
+"t77"
+],
+"n": 4
+},
+{
+"key": "atsf_064",
+"road": "atsf",
+"ends": [
+"Cushing",
+"Guthrie"
+],
+"src": [
+"t50"
+],
+"n": 2
+},
+{
+"key": "atsf_065",
+"road": "psf",
+"ends": [
+"Shattuck",
+"Spearman"
+],
+"src": [
+"t94"
+],
+"n": 2
+},
+{
+"key": "atsf_066",
+"road": "atsf",
+"ends": [
+"Ottawa",
+"Gridley"
+],
+"src": [
+"t20"
+],
+"n": 2
+},
+{
+"key": "atsf_067",
+"road": "psf",
+"ends": [
+"Lubbock",
+"Bledsoe"
+],
+"src": [
+"t100"
+],
+"n": 2
+},
+{
+"key": "atsf_068",
+"road": "atsf",
+"ends": [
+"Wichita",
+"Pratt"
+],
+"src": [
+"t29"
+],
+"n": 2
+},
+{
+"key": "atsf_069",
+"road": "atsf",
+"ends": [
+"Garden City",
+"Scott City"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "atsf_070",
+"road": "atsf",
+"ends": [
+"Attica",
+"Belvidere"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "atsf_071",
+"road": "atsf",
+"ends": [
+"Manchester",
+"Barnard"
+],
+"src": [
+"t33"
+],
+"n": 2
+},
+{
+"key": "atsf_072",
+"road": "gcsf",
+"ends": [
+"San Angelo",
+"Sterling City"
+],
+"src": [
+"t82"
+],
+"n": 2
+},
+{
+"key": "atsf_073",
+"road": "atsf",
+"ends": [
+"Lawrence",
+"Ottawa"
+],
+"src": [
+"t22"
+],
+"n": 2
+},
+{
+"key": "atsf_074",
+"road": "atsf",
+"ends": [
+"Whitewater",
+"Santa Rita"
+],
+"src": [
+"t53"
+],
+"n": 4
+},
+{
+"key": "atsf_075",
+"road": "psf",
+"ends": [
+"Lubbock",
+"Seagraves"
+],
+"src": [
+"t102"
+],
+"n": 2
+},
+{
+"key": "atsf_076",
+"road": "atsf",
+"ends": [
+"Chanute",
+"Fredonia"
+],
+"src": [
+"t18"
+],
+"n": 2
+},
+{
+"key": "atsf_077",
+"road": "atsf",
+"ends": [
+"Alma",
+"Burlingame"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "atsf_108",
+"road": "kcmo",
+"ends": [
+"Los Mochis",
+"Topolobampo"
+],
+"src": [
+"t204"
+],
+"n": 2
+},
+{
+"key": "atsf_078",
+"road": "psf",
+"ends": [
+"Lubbock",
+"Crosbyton"
+],
+"src": [
+"t99"
+],
+"n": 2
+},
+{
+"key": "atsf_079",
+"road": "atsf",
+"ends": [
+"Larned",
+"Jetmore"
+],
+"src": [
+"t38"
+],
+"n": 2
+},
+{
+"key": "atsf_080",
+"road": "atsf",
+"ends": [
+"Caney",
+"Ralston"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "atsf_081",
+"road": "psf",
+"ends": [
+"Slaton",
+"Lamesa"
+],
+"src": [
+"t103"
+],
+"n": 2
+},
+{
+"key": "atsf_082",
+"road": "atsf",
+"ends": [
+"Prescott",
+"Blue Bell"
+],
+"src": [
+"t56"
+],
+"n": 2
+},
+{
+"key": "atsf_083",
+"road": "atsf",
+"ends": [
+"Ada",
+"Pauls Valley"
+],
+"src": [
+"t78"
+],
+"n": 2
+},
+{
+"key": "atsf_084",
+"road": "atsf",
+"ends": [
+"Ardmore",
+"Ringling"
+],
+"src": [
+"t87"
+],
+"n": 1
+},
+{
+"key": "atsf_085",
+"road": "atsf",
+"ends": [
+"Geuda Springs",
+"South Haven"
+],
+"src": [
+"t27"
+],
+"n": 2
+},
+{
+"key": "atsf_086",
+"road": "atsf",
+"ends": [
+"Lamar",
+"Wilson Jct."
+],
+"src": [
+"t43"
+],
+"n": 4
+},
+{
+"key": "atsf_087",
+"road": "atsf",
+"ends": [
+"Blythe",
+"Rice"
+],
+"src": [
+"t58"
+],
+"n": 2
+},
+{
+"key": "atsf_088",
+"road": "atsf",
+"ends": [
+"Ringling",
+"Ardmore"
+],
+"src": [
+"t87"
+],
+"n": 1
+},
+{
+"key": "atsf_089",
+"road": "psf",
+"ends": [
+"San Angelo",
+"Sonora"
+],
+"src": [
+"t104"
+],
+"n": 2
+},
+{
+"key": "atsf_090",
+"road": "atsf",
+"ends": [
+"Socorro",
+"Magdalena"
+],
+"src": [
+"t48"
+],
+"n": 2
+},
+{
+"key": "atsf_091",
+"road": "atsf",
+"ends": [
+"M. D. Jct.",
+"Virgil"
+],
+"src": [
+"t17v"
+],
+"n": 2
+},
+{
+"key": "atsf_092",
+"road": "psf",
+"ends": [
+"Plainview",
+"Floydada"
+],
+"src": [
+"t98"
+],
+"n": 2
+},
+{
+"key": "atsf_093",
+"road": "atsf",
+"ends": [
+"Moriarty",
+"Willard"
+],
+"src": [
+"t44"
+],
+"n": 2
+},
+{
+"key": "atsf_094",
+"road": "atsf",
+"ends": [
+"Hanover Jct.",
+"Fierro"
+],
+"src": [
+"t54"
+],
+"n": 2
+},
+{
+"key": "atsf_095",
+"road": "atsf",
+"ends": [
+"Drake",
+"Clarkdale"
+],
+"src": [
+"t57"
+],
+"n": 2
+},
+{
+"key": "atsf_096",
+"road": "atsf",
+"ends": [
+"Corona",
+"Elsinore"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
+"key": "atsf_097",
+"road": "gcsf",
+"ends": [
+"Eagle Lake",
+"Garwood"
+],
+"src": [
+"t83"
+],
+"n": 2
+},
+{
+"key": "atsf_098",
+"road": "atsf",
+"ends": [
+"Lamy",
+"Santa Fe"
+],
+"src": [
+"t47"
+],
+"n": 2
+},
+{
+"key": "atsf_099",
+"road": "atsf",
+"ends": [
+"Drumright",
+"Cushing"
+],
+"src": [
+"t51"
+],
+"n": 2
+},
+{
+"key": "atsf_103",
+"road": "psf",
+"ends": [
+"Borger",
+"Panhandle"
+],
+"src": [
+"t97"
+],
+"n": 2
+},
+{
+"key": "atsf_101",
+"road": "psf",
+"ends": [
+"White Deer",
+"Skellytown"
+],
+"src": [
+"t95"
+],
+"n": 2
+}
+],
+"stations": {
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.587008,
+39.086091
+]
+},
+"ATSF_SHEFFIELD_MO": {
+"name": "Sheffield, Mo.",
+"p": [
+-94.505274,
+39.108718
+]
+},
+"ATSF_SUGAR_CREEK_MO": {
+"name": "Sugar Creek, Mo.",
+"p": [
+-94.440514,
+39.126353
+]
+},
+"ATSF_COURTNEY_MO": {
+"name": "Courtney, Mo.",
+"p": [
+-94.397345,
+39.155294
+]
+},
+"ATSF_ATHERTON_MO": {
+"name": "Atherton, Mo.",
+"p": [
+-94.307195,
+39.184231
+]
+},
+"ATSF_SIBLEY_MO": {
+"name": "Sibley, Mo.",
+"p": [
+-94.192075,
+39.179619
+]
+},
+"ATSF_FLOYD_MO": {
+"name": "Floyd, Mo.",
+"p": [
+-94.112091,
+39.193176
+]
+},
+"ATSF_CAMDEN_MO": {
+"name": "Camden, Mo.",
+"p": [
+-94.023921,
+39.195219
+]
+},
+"ATSF_HENRIETTA_MO": {
+"name": "Henrietta, Mo.",
+"p": [
+-93.93275,
+39.233133
+]
+},
+"ATSF_HARDIN_MO": {
+"name": "Hardin, Mo.",
+"p": [
+-93.833561,
+39.270861
+]
+},
+"ATSF_NORBORNE_MO": {
+"name": "Norborne, Mo.",
+"p": [
+-93.678284,
+39.303724
+]
+},
+"ATSF_CARROLLTON_MO": {
+"name": "Carrollton, Mo.",
+"p": [
+-93.490768,
+39.351807
+]
+},
+"ATSF_STANDISH_MO": {
+"name": "Standish, Mo.",
+"p": [
+-93.427806,
+39.387375
+]
+},
+"ATSF_BOSWORTH_MO": {
+"name": "Bosworth, Mo.",
+"p": [
+-93.332363,
+39.469755
+]
+},
+"ATSF_DEAN_LAKE_MO": {
+"name": "Dean Lake, Mo.",
+"p": [
+-93.238114,
+39.519046
+]
+},
+"ATSF_WHITHAM_MO": {
+"name": "Whitham, Mo.",
+"p": [
+-93.192557,
+39.552294
+]
+},
+"ATSF_MENDON_MO": {
+"name": "Mendon, Mo.",
+"p": [
+-93.138373,
+39.59169
+]
+},
+"ATSF_ROTHVILLE_MO": {
+"name": "Rothville, Mo.",
+"p": [
+-93.05219,
+39.646912
+]
+},
+"ATSF_MARCELINE_MO": {
+"name": "Marceline, Mo.",
+"p": [
+-92.950097,
+39.712858
+]
+},
+"ATSF_BUCKLIN_MO": {
+"name": "Bucklin, Mo.",
+"p": [
+-92.890984,
+39.783359
+]
+},
+"ATSF_HART_MO": {
+"name": "Hart, Mo.",
+"p": [
+-92.826097,
+39.829171
+]
+},
+"ATSF_ETHEL_MO": {
+"name": "Ethel, Mo.",
+"p": [
+-92.744755,
+39.891803
+]
+},
+"ATSF_ELMER_MO": {
+"name": "Elmer, Mo.",
+"p": [
+-92.651777,
+39.955658
+]
+},
+"ATSF_CARDY_MO": {
+"name": "Cardy, Mo.",
+"p": [
+-92.590785,
+40.001543
+]
+},
+"ATSF_LA_PLATA_MO": {
+"name": "La Plata, Mo.",
+"p": [
+-92.494131,
+40.028976
+]
+},
+"ATSF_GIBBS_MO": {
+"name": "Gibbs, Mo.",
+"p": [
+-92.418767,
+40.092643
+]
+},
+"ATSF_HURDLAND_MO": {
+"name": "Hurdland, Mo.",
+"p": [
+-92.330448,
+40.148644
+]
+},
+"ATSF_KENWOOD_MO": {
+"name": "Kenwood, Mo.",
+"p": [
+-92.288878,
+40.191413
+]
+},
+"ATSF_BARING_MO": {
+"name": "Baring, Mo.",
+"p": [
+-92.210578,
+40.236911
+]
+},
+"ATSF_RUTLEDGE_MO": {
+"name": "Rutledge, Mo.",
+"p": [
+-92.096305,
+40.30733
+]
+},
+"ATSF_GORIN_MO": {
+"name": "Gorin, Mo.",
+"p": [
+-92.027756,
+40.354786
+]
+},
+"ATSF_WYACONDA_MO": {
+"name": "Wyaconda, Mo.",
+"p": [
+-91.940922,
+40.384854
+]
+},
+"ATSF_MEDILL_MO": {
+"name": "Medill, Mo.",
+"p": [
+-91.785619,
+40.430794
+]
+},
+"ATSF_REVERE_MO": {
+"name": "Revere, Mo.",
+"p": [
+-91.68199,
+40.488434
+]
+},
+"ATSF_DUMAS_MO": {
+"name": "Dumas, Mo.",
+"p": [
+-91.635885,
+40.521359
+]
+},
+"ATSF_ARGYLE_IA": {
+"name": "Argyle, Iowa",
+"p": [
+-91.571542,
+40.526377
+]
+},
+"ATSF_NEW_BOSTON_IA": {
+"name": "New Boston, Iowa",
+"p": [
+-91.499279,
+40.558459
+]
+},
+"ATSF_SHOPTON_IA": {
+"name": "Shopton, Iowa",
+"p": [
+-91.356371,
+40.618395
+]
+},
+"ATSF_FORT_MADISON_IA": {
+"name": "Fort Madison, Iowa",
+"p": [
+-91.313184,
+40.629447
+]
+},
+"ATSF_EAST_FORT_MADISON_IL": {
+"name": "East Fort Madison, Ill.",
+"p": [
+-91.283115,
+40.618824
+]
+},
+"ATSF_PONTOOSUC_IL": {
+"name": "Pontoosuc, Ill.",
+"p": [
+-91.20023,
+40.628798
+]
+},
+"ATSF_DALLAS_CITY_IL": {
+"name": "Dallas City, Ill.",
+"p": [
+-91.167531,
+40.637259
+]
+},
+"ATSF_LOMAX_IL": {
+"name": "Lomax, Ill.",
+"p": [
+-91.07382,
+40.682671
+]
+},
+"ATSF_STRONGHURST_IL": {
+"name": "Stronghurst, Ill.",
+"p": [
+-90.905058,
+40.747889
+]
+},
+"ATSF_MEDIA_IL": {
+"name": "Media, Ill.",
+"p": [
+-90.830487,
+40.773373
+]
+},
+"ATSF_SMITHSHIRE_IL": {
+"name": "Smithshire, Ill.",
+"p": [
+-90.77735,
+40.793224
+]
+},
+"ATSF_PONEMAH_IL": {
+"name": "Ponemah, Ill.",
+"p": [
+-90.701871,
+40.821832
+]
+},
+"ATSF_ORMONDE_IL": {
+"name": "Ormonde, Ill.",
+"p": [
+-90.611342,
+40.856044
+]
+},
+"ATSF_NEMO_IL": {
+"name": "Nemo, Ill.",
+"p": [
+-90.58307,
+40.866718
+]
+},
+"ATSF_CAMERON_IL": {
+"name": "Cameron, Ill.",
+"p": [
+-90.510795,
+40.89399
+]
+},
+"ATSF_SURREY_IL": {
+"name": "Surrey, Ill.",
+"p": [
+-90.46575,
+40.912157
+]
+},
+"ATSF_GALESBURG_IL": {
+"name": "Galesburg, Ill.",
+"p": [
+-90.36634,
+40.950749
+]
+},
+"ATSF_EAST_GALESBURG_IL": {
+"name": "East Galesburg, Ill.",
+"p": [
+-90.304519,
+40.941462
+]
+},
+"ATSF_KNOX_IL": {
+"name": "Knox, Ill.",
+"p": [
+-90.251599,
+40.933023
+]
+},
+"ATSF_APPLETON_IL": {
+"name": "Appleton, Ill.",
+"p": [
+-90.15598,
+40.93426
+]
+},
+"ATSF_DAHINDA_IL": {
+"name": "Dahinda, Ill.",
+"p": [
+-90.108194,
+40.92556
+]
+},
+"ATSF_WILLIAMSFIELD_IL": {
+"name": "Williamsfield, Ill.",
+"p": [
+-90.014305,
+40.921251
+]
+},
+"ATSF_LAURA_IL": {
+"name": "Laura, Ill.",
+"p": [
+-89.921421,
+40.920399
+]
+},
+"ATSF_MONICA_IL": {
+"name": "Monica, Ill.",
+"p": [
+-89.825811,
+40.920901
+]
+},
+"ATSF_PRINCEVILLE_IL": {
+"name": "Princeville, Ill.",
+"p": [
+-89.757019,
+40.922821
+]
+},
+"ATSF_EDELSTEIN_IL": {
+"name": "Edelstein, Ill.",
+"p": [
+-89.631991,
+40.939472
+]
+},
+"ATSF_CHILLICOTHE_IL": {
+"name": "Chillicothe, Ill.",
+"p": [
+-89.489413,
+40.930521
+]
+},
+"ATSF_WILBERN_IL": {
+"name": "Wilbern, Ill.",
+"p": [
+-89.322739,
+40.949423
+]
+},
+"ATSF_LA_ROSE_IL": {
+"name": "La Rose, Ill.",
+"p": [
+-89.236479,
+40.972163
+]
+},
+"ATSF_TOLUCA_IL": {
+"name": "Toluca, Ill.",
+"p": [
+-89.132372,
+41.000301
+]
+},
+"ATSF_LEEDS_IL": {
+"name": "Leeds, Ill.",
+"p": [
+-88.988527,
+41.020656
+]
+},
+"ATSF_ANCONA_IL": {
+"name": "Ancona, Ill.",
+"p": [
+-88.872457,
+41.03905
+]
+},
+"ATSF_MOON_IL": {
+"name": "Moon, Ill.",
+"p": [
+-88.857365,
+41.062979
+]
+},
+"ATSF_STREATOR_IL": {
+"name": "Streator, Ill.",
+"p": [
+-88.825797,
+41.118459
+]
+},
+"ATSF_KERNAN_IL": {
+"name": "Kernan, Ill.",
+"p": [
+-88.745682,
+41.139562
+]
+},
+"ATSF_RANSOM_IL": {
+"name": "Ransom, Ill.",
+"p": [
+-88.65912,
+41.157528
+]
+},
+"ATSF_KINSMAN_IL": {
+"name": "Kinsman, Ill.",
+"p": [
+-88.574415,
+41.189043
+]
+},
+"ATSF_VERONA_IL": {
+"name": "Verona, Ill.",
+"p": [
+-88.504041,
+41.215155
+]
+},
+"ATSF_MAZON_IL": {
+"name": "Mazon, Ill.",
+"p": [
+-88.419685,
+41.240121
+]
+},
+"ATSF_GORMAN_IL": {
+"name": "Gorman, Ill.",
+"p": [
+-88.343071,
+41.26106
+]
+},
+"ATSF_COAL_CITY_IL": {
+"name": "Coal City, Ill.",
+"p": [
+-88.280772,
+41.285061
+]
+},
+"ATSF_LORENZO_IL": {
+"name": "Lorenzo, Ill.",
+"p": [
+-88.21647,
+41.346261
+]
+},
+"ATSF_DRUMMOND_IL": {
+"name": "Drummond, Ill.",
+"p": [
+-88.177284,
+41.405269
+]
+},
+"ATSF_MILLSDALE_IL": {
+"name": "Millsdale, Ill.",
+"p": [
+-88.164569,
+41.434387
+]
+},
+"ATSF_JOLIET_IL": {
+"name": "Joliet, Ill.",
+"p": [
+-88.079221,
+41.524646
+]
+},
+"ATSF_LOCKPORT_IL": {
+"name": "Lockport, Ill.",
+"p": [
+-88.061459,
+41.589815
+]
+},
+"ATSF_ROMEO_IL": {
+"name": "Romeo, Ill.",
+"p": [
+-88.059502,
+41.638745
+]
+},
+"ATSF_LEMONT_IL": {
+"name": "Lemont, Ill.",
+"p": [
+-88.003028,
+41.675391
+]
+},
+"ATSF_WILLOW_SPRINGS_IL": {
+"name": "Willow Springs, Ill.",
+"p": [
+-87.883949,
+41.735865
+]
+},
+"ATSF_MCCOOK_IL": {
+"name": "McCook, Ill.",
+"p": [
+-87.832129,
+41.792169
+]
+},
+"CN_CHICAGO_DEARBORN_ILL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.629208,
+41.87167
+]
+},
+"ATSF_EAST_FT_MADISON_IL": {
+"name": "East Ft. Madison, Ill.",
+"p": [
+-91.283115,
+40.618824
+]
+},
+"ATSF_NEWTON_KS": {
+"name": "Newton, Kan.",
+"p": [
+-97.34464,
+38.046809
+]
+},
+"ATSF_WALTON_KS": {
+"name": "Walton, Kan.",
+"p": [
+-97.256391,
+38.116962
+]
+},
+"ATSF_PEABODY_KS": {
+"name": "Peabody, Kan.",
+"p": [
+-97.104501,
+38.16495
+]
+},
+"ATSF_FLORENCE_KS": {
+"name": "Florence, Kan.",
+"p": [
+-96.92486,
+38.239794
+]
+},
+"ATSF_CEDAR_POINT_KS": {
+"name": "Cedar Point, Kan.",
+"p": [
+-96.819809,
+38.26843
+]
+},
+"ATSF_CLEMENTS_KS": {
+"name": "Clements, Kan.",
+"p": [
+-96.738665,
+38.302204
+]
+},
+"ATSF_ELMDALE_KS": {
+"name": "Elmdale, Kan.",
+"p": [
+-96.644559,
+38.376462
+]
+},
+"ATSF_STRONG_CITY_KS": {
+"name": "Strong City, Kan.",
+"p": [
+-96.536515,
+38.393364
+]
+},
+"ATSF_SAFFORDVILLE_KS": {
+"name": "Saffordville, Kan.",
+"p": [
+-96.388718,
+38.404015
+]
+},
+"ATSF_EMPORIA_KS": {
+"name": "Emporia, Kan.",
+"p": [
+-96.180115,
+38.401318
+]
+},
+"ATSF_READING_KS": {
+"name": "Reading, Kan.",
+"p": [
+-95.956785,
+38.517914
+]
+},
+"ATSF_OSAGE_CITY_KS": {
+"name": "Osage City, Kan.",
+"p": [
+-95.827209,
+38.634844
+]
+},
+"ATSF_BURLINGAME_KS": {
+"name": "Burlingame, Kan.",
+"p": [
+-95.828967,
+38.75136
+]
+},
+"ATSF_SCRANTON_KS": {
+"name": "Scranton, Kan.",
+"p": [
+-95.739286,
+38.780838
+]
+},
+"ATSF_CARBONDALE_KS": {
+"name": "Carbondale, Kan.",
+"p": [
+-95.694745,
+38.819915
+]
+},
+"ATSF_PAULINE_KS": {
+"name": "Pauline, Kan.",
+"p": [
+-95.687702,
+38.961546
+]
+},
+"ATSF_TOPEKA_KS": {
+"name": "Topeka, Kan.",
+"p": [
+-95.664228,
+39.052284
+]
+},
+"ATSF_TECUMSEH_KS": {
+"name": "Tecumseh, Kan.",
+"p": [
+-95.586984,
+39.052742
+]
+},
+"ATSF_LECOMPTON_KS": {
+"name": "Lecompton, Kan.",
+"p": [
+-95.390726,
+39.04858
+]
+},
+"ATSF_LAWRENCE_KS": {
+"name": "Lawrence, Kan.",
+"p": [
+-95.23406,
+38.973374
+]
+},
+"ATSF_EUDORA_KS": {
+"name": "Eudora, Kan.",
+"p": [
+-95.099978,
+38.948687
+]
+},
+"ATSF_DE_SOTO_KS": {
+"name": "De Soto, Kan.",
+"p": [
+-94.968627,
+38.9814
+]
+},
+"ATSF_HOLLIDAY_KS": {
+"name": "Holliday, Kan.",
+"p": [
+-94.81434,
+39.042989
+]
+},
+"ATSF_MORRIS_KS": {
+"name": "Morris, Kan.",
+"p": [
+-94.757386,
+39.058339
+]
+},
+"ATSF_KANSAS_CITY_KANSAS_ARGENTINE_STATION_KS": {
+"name": "Kansas City, Kansas (Argentine Station), Kan.",
+"p": [
+-94.659973,
+39.076561
+]
+},
+"ATSF_DODGE_CITY_KS": {
+"name": "Dodge City, Kan.",
+"p": [
+-100.018239,
+37.752343
+]
+},
+"ATSF_WRIGHT_KS": {
+"name": "Wright, Kan.",
+"p": [
+-99.891616,
+37.782325
+]
+},
+"ATSF_SPEARVILLE_KS": {
+"name": "Spearville, Kan.",
+"p": [
+-99.757743,
+37.850917
+]
+},
+"ATSF_BELLEFONT_KS": {
+"name": "Bellefont, Kan.",
+"p": [
+-99.654513,
+37.873006
+]
+},
+"ATSF_OFFERLE_KS": {
+"name": "Offerle, Kan.",
+"p": [
+-99.552544,
+37.891657
+]
+},
+"ATSF_KINSLEY_KS": {
+"name": "Kinsley, Kan.",
+"p": [
+-99.411943,
+37.923564
+]
+},
+"ATSF_GARFIELD_KS": {
+"name": "Garfield, Kan.",
+"p": [
+-99.241258,
+38.076306
+]
+},
+"ATSF_LARNED_KS": {
+"name": "Larned, Kan.",
+"p": [
+-99.095702,
+38.178989
+]
+},
+"ATSF_PAWNEE_ROCK_KS": {
+"name": "Pawnee Rock, Kan.",
+"p": [
+-98.978335,
+38.265335
+]
+},
+"ATSF_GREAT_BEND_KS": {
+"name": "Great Bend, Kan.",
+"p": [
+-98.762046,
+38.356747
+]
+},
+"ATSF_ELLINWOOD_KS": {
+"name": "Ellinwood, Kan.",
+"p": [
+-98.581993,
+38.35338
+]
+},
+"ATSF_RAYMOND_KS": {
+"name": "Raymond, Kan.",
+"p": [
+-98.418528,
+38.277705
+]
+},
+"ATSF_ALDEN_KS": {
+"name": "Alden, Kan.",
+"p": [
+-98.314422,
+38.243056
+]
+},
+"ATSF_STERLING_KS": {
+"name": "Sterling, Kan.",
+"p": [
+-98.208837,
+38.207791
+]
+},
+"ATSF_NICKERSON_KS": {
+"name": "Nickerson, Kan.",
+"p": [
+-98.083779,
+38.147001
+]
+},
+"ATSF_HUTCHINSON_KS": {
+"name": "Hutchinson, Kan.",
+"p": [
+-97.930065,
+38.055652
+]
+},
+"ATSF_BURRTON_KS": {
+"name": "Burrton, Kan.",
+"p": [
+-97.669929,
+38.023655
+]
+},
+"ATSF_HALSTEAD_KS": {
+"name": "Halstead, Kan.",
+"p": [
+-97.508814,
+38.00592
+]
+},
+"ATSF_NEOSHO_RAPIDS_KS": {
+"name": "Neosho Rapids, Kan.",
+"p": [
+-95.984577,
+38.372793
+]
+},
+"ATSF_LEBO_KS": {
+"name": "Lebo, Kan.",
+"p": [
+-95.85226,
+38.414914
+]
+},
+"ATSF_QUENEMO_KS": {
+"name": "Quenemo, Kan.",
+"p": [
+-95.521722,
+38.576956
+]
+},
+"ATSF_OTTAWA_JCT_KS": {
+"name": "Ottawa Jct., Kan.",
+"p": [
+-95.270701,
+38.630982
+]
+},
+"ATSF_WELLSVILLE_KS": {
+"name": "Wellsville, Kan.",
+"p": [
+-95.081044,
+38.71459
+]
+},
+"ATSF_GARDNER_KS": {
+"name": "Gardner, Kan.",
+"p": [
+-94.926986,
+38.808135
+]
+},
+"ATSF_OLATHE_KS": {
+"name": "Olathe, Kan.",
+"p": [
+-94.821918,
+38.881784
+]
+},
+"ATSF_BELPRE_KS": {
+"name": "Belpre, Kan.",
+"p": [
+-99.10032,
+37.952675
+]
+},
+"ATSF_MACKSVILLE_KS": {
+"name": "Macksville, Kan.",
+"p": [
+-98.969962,
+37.963424
+]
+},
+"ATSF_ST_JOHN_KS": {
+"name": "St. John, Kan.",
+"p": [
+-98.760694,
+37.994713
+]
+},
+"ATSF_STAFFORD_KS": {
+"name": "Stafford, Kan.",
+"p": [
+-98.599855,
+37.968992
+]
+},
+"ATSF_ZENITH_KS": {
+"name": "Zenith, Kan.",
+"p": [
+-98.49358,
+37.958457
+]
+},
+"ATSF_SYLVIA_KS": {
+"name": "Sylvia, Kan.",
+"p": [
+-98.40739,
+37.960631
+]
+},
+"ATSF_PLEVNA_KS": {
+"name": "Plevna, Kan.",
+"p": [
+-98.30564,
+37.97419
+]
+},
+"ATSF_ABBYVILLE_KS": {
+"name": "Abbyville, Kan.",
+"p": [
+-98.204872,
+37.972265
+]
+},
+"ATSF_PARTRIDGE_KS": {
+"name": "Partridge, Kan.",
+"p": [
+-98.090833,
+37.969915
+]
+},
+"ATSF_SEARS_KS": {
+"name": "Sears, Kan.",
+"p": [
+-100.10997,
+37.762407
+]
+},
+"ATSF_HOWELL_KS": {
+"name": "Howell, Kan.",
+"p": [
+-100.175043,
+37.781065
+]
+},
+"ATSF_CIMARRON_KS": {
+"name": "Cimarron, Kan.",
+"p": [
+-100.349694,
+37.805385
+]
+},
+"ATSF_INGALLS_KS": {
+"name": "Ingalls, Kan.",
+"p": [
+-100.456493,
+37.829074
+]
+},
+"ATSF_CHARLESTON_KS": {
+"name": "Charleston, Kan.",
+"p": [
+-100.56849,
+37.864613
+]
+},
+"ATSF_PIERCEVILLE_KS": {
+"name": "Pierceville, Kan.",
+"p": [
+-100.676969,
+37.882622
+]
+},
+"ATSF_GARDEN_CITY_KS": {
+"name": "Garden City, Kan.",
+"p": [
+-100.87479,
+37.964361
+]
+},
+"ATSF_DEERFIELD_KS": {
+"name": "Deerfield, Kan.",
+"p": [
+-101.132252,
+37.978486
+]
+},
+"ATSF_LAKIN_KS": {
+"name": "Lakin, Kan.",
+"p": [
+-101.254323,
+37.938918
+]
+},
+"ATSF_HARTLAND_KS": {
+"name": "Hartland, Kan.",
+"p": [
+-101.368482,
+37.885623
+]
+},
+"ATSF_KENDALL_KS": {
+"name": "Kendall, Kan.",
+"p": [
+-101.54911,
+37.934314
+]
+},
+"ATSF_SYRACUSE_KS": {
+"name": "Syracuse, Kan.",
+"p": [
+-101.75465,
+37.979808
+]
+},
+"ATSF_COOLIDGE_KS": {
+"name": "Coolidge, Kan.",
+"p": [
+-102.012604,
+38.039342
+]
+},
+"ATSF_HOLLY_CO": {
+"name": "Holly, Colo.",
+"p": [
+-102.122037,
+38.050213
+]
+},
+"ATSF_BARTON_CO": {
+"name": "Barton, Colo.",
+"p": [
+-102.242429,
+38.04997
+]
+},
+"ATSF_GRANADA_CO": {
+"name": "Granada, Colo.",
+"p": [
+-102.309944,
+38.063611
+]
+},
+"ATSF_CLUCAS_CO": {
+"name": "Clucas, Colo.",
+"p": [
+-102.518019,
+38.092918
+]
+},
+"ATSF_LAMAR_CO": {
+"name": "Lamar, Colo.",
+"p": [
+-102.618314,
+38.089861
+]
+},
+"ATSF_PROWERS_CO": {
+"name": "Prowers, Colo.",
+"p": [
+-102.768153,
+38.081972
+]
+},
+"ATSF_CADDOA_CO": {
+"name": "Caddoa, Colo.",
+"p": [
+-102.960936,
+38.047961
+]
+},
+"ATSF_HILTON_CO": {
+"name": "Hilton, Colo.",
+"p": [
+-103.058668,
+38.06934
+]
+},
+"ATSF_LAS_ANIMAS_CO": {
+"name": "Las Animas, Colo.",
+"p": [
+-103.22042,
+38.06334
+]
+},
+"ATSF_RIVERDALE_CO": {
+"name": "Riverdale, Colo.",
+"p": [
+-103.313696,
+38.058992
+]
+},
+"ATSF_LA_JUNTA_CO": {
+"name": "La Junta, Colo.",
+"p": [
+-103.543272,
+37.988542
+]
+},
+"ATSF_TIMPAS_CO": {
+"name": "Timpas, Colo.",
+"p": [
+-103.774566,
+37.820175
+]
+},
+"ATSF_THATCHER_CO": {
+"name": "Thatcher, Colo.",
+"p": [
+-104.107913,
+37.54678
+]
+},
+"ATSF_TYRONE_CO": {
+"name": "Tyrone, Colo.",
+"p": [
+-104.210845,
+37.449679
+]
+},
+"ATSF_EARL_CO": {
+"name": "Earl, Colo.",
+"p": [
+-104.279323,
+37.330441
+]
+},
+"ATSF_EL_MORO_CO": {
+"name": "El Moro, Colo.",
+"p": [
+-104.457573,
+37.221134
+]
+},
+"ATSF_TRINIDAD_CO": {
+"name": "Trinidad, Colo.",
+"p": [
+-104.508046,
+37.172494
+]
+},
+"ATSF_STARKVILLE_CO": {
+"name": "Starkville, Colo.",
+"p": [
+-104.522753,
+37.118413
+]
+},
+"ATSF_WOOTTON_NM": {
+"name": "Wootton, N. Mex.",
+"p": [
+-104.487137,
+36.998239
+]
+},
+"ATSF_LYNN_NM": {
+"name": "Lynn, N. Mex.",
+"p": [
+-104.490757,
+36.984273
+]
+},
+"ATSF_RATON_NM": {
+"name": "Raton, N. Mex.",
+"p": [
+-104.437585,
+36.901048
+]
+},
+"ATSF_DILLON_NM": {
+"name": "Dillon, N. Mex.",
+"p": [
+-104.456973,
+36.863947
+]
+},
+"ATSF_OTERO_NM": {
+"name": "Otero, N. Mex.",
+"p": [
+-104.458655,
+36.833284
+]
+},
+"ATSF_HEBRON_NM": {
+"name": "Hebron, N. Mex.",
+"p": [
+-104.465945,
+36.739715
+]
+},
+"ATSF_MAXWELL_NM": {
+"name": "Maxwell, N. Mex.",
+"p": [
+-104.538541,
+36.53667
+]
+},
+"ATSF_FRENCH_NM": {
+"name": "French, N. Mex.",
+"p": [
+-104.561839,
+36.469734
+]
+},
+"ATSF_SPRINGER_NM": {
+"name": "Springer, N. Mex.",
+"p": [
+-104.593113,
+36.360851
+]
+},
+"ATSF_COLMOR_NM": {
+"name": "Colmor, N. Mex.",
+"p": [
+-104.650457,
+36.217679
+]
+},
+"ATSF_NOLAN_NM": {
+"name": "Nolan, N. Mex.",
+"p": [
+-104.672621,
+36.158683
+]
+},
+"ATSF_WAGON_MOUND_NM": {
+"name": "Wagon Mound, N. Mex.",
+"p": [
+-104.709991,
+36.00602
+]
+},
+"ATSF_BOND_NM": {
+"name": "Bond, N. Mex.",
+"p": [
+-104.762006,
+35.950827
+]
+},
+"ATSF_OPTIMO_NM": {
+"name": "Optimo, N. Mex.",
+"p": [
+-104.805402,
+35.88922
+]
+},
+"ATSF_SHOEMAKER_NM": {
+"name": "Shoemaker, N. Mex.",
+"p": [
+-104.875874,
+35.816523
+]
+},
+"ATSF_WATROUS_NM": {
+"name": "Watrous, N. Mex.",
+"p": [
+-104.982589,
+35.788806
+]
+},
+"ATSF_LAS_VEGAS_NM": {
+"name": "Las Vegas, N. Mex.",
+"p": [
+-105.212207,
+35.594123
+]
+},
+"ATSF_CHAPELLE_NM": {
+"name": "Chapelle, N. Mex.",
+"p": [
+-105.290599,
+35.387258
+]
+},
+"ATSF_RIBERA_NM": {
+"name": "Ribera, N. Mex.",
+"p": [
+-105.45084,
+35.374811
+]
+},
+"ATSF_SANDS_NM": {
+"name": "Sands, N. Mex.",
+"p": [
+-105.505601,
+35.407517
+]
+},
+"ATSF_ILFELD_NM": {
+"name": "Ilfeld, N. Mex.",
+"p": [
+-105.559562,
+35.420989
+]
+},
+"ATSF_ROWE_NM": {
+"name": "Rowe, N. Mex.",
+"p": [
+-105.676156,
+35.491714
+]
+},
+"ATSF_GLORIETA_NM": {
+"name": "Glorieta, N. Mex.",
+"p": [
+-105.77272,
+35.583658
+]
+},
+"ATSF_CANYONCITO_NM": {
+"name": "Canyoncito, N. Mex.",
+"p": [
+-105.828206,
+35.539465
+]
+},
+"ATSF_LAMY_NM": {
+"name": "Lamy, N. Mex.",
+"p": [
+-105.878786,
+35.481418
+]
+},
+"ATSF_KENNEDY_NM": {
+"name": "Kennedy, N. Mex.",
+"p": [
+-105.989311,
+35.401321
+]
+},
+"ATSF_LOS_CERRILLOS_NM": {
+"name": "Los Cerrillos, N. Mex.",
+"p": [
+-106.122245,
+35.436762
+]
+},
+"ATSF_WALDO_NM": {
+"name": "Waldo, N. Mex.",
+"p": [
+-106.147469,
+35.4495
+]
+},
+"ATSF_ROSARIO_NM": {
+"name": "Rosario, N. Mex.",
+"p": [
+-106.230861,
+35.499875
+]
+},
+"ATSF_DOMINGO_NM": {
+"name": "Domingo, N. Mex.",
+"p": [
+-106.329611,
+35.511689
+]
+},
+"ATSF_BERNALILLO_NM": {
+"name": "Bernalillo, N. Mex.",
+"p": [
+-106.55003,
+35.299102
+]
+},
+"ATSF_ALAMEDA_NM": {
+"name": "Alameda, N. Mex.",
+"p": [
+-106.610843,
+35.187435
+]
+},
+"ATSF_ALBUQUERQUE_NM": {
+"name": "Albuquerque, N. Mex.",
+"p": [
+-106.647401,
+35.082491
+]
+},
+"ATSF_DALIES_NM": {
+"name": "Dalies, N. Mex.",
+"p": [
+-106.855581,
+34.775082
+]
+},
+"ATSF_RIO_PUERCO_NM": {
+"name": "Rio Puerco, N. Mex.",
+"p": [
+-106.9871,
+34.79302
+]
+},
+"ATSF_SUWANEE_NM": {
+"name": "Suwanee, N. Mex.",
+"p": [
+-107.137714,
+34.934399
+]
+},
+"ATSF_LAGUNA_NM": {
+"name": "Laguna, N. Mex.",
+"p": [
+-107.424589,
+35.039942
+]
+},
+"ATSF_GRANTS_NM": {
+"name": "Grants, N. Mex.",
+"p": [
+-107.850739,
+35.149965
+]
+},
+"ATSF_THOREAU_NM": {
+"name": "Thoreau, N. Mex.",
+"p": [
+-108.223585,
+35.400686
+]
+},
+"ATSF_WINGATE_NM": {
+"name": "Wingate, N. Mex.",
+"p": [
+-108.541883,
+35.513504
+]
+},
+"ATSF_GALLUP_NM": {
+"name": "Gallup, N. Mex.",
+"p": [
+-108.74139,
+35.529106
+]
+},
+"ATSF_MANUELITO_AZ": {
+"name": "Manuelito, Ariz.",
+"p": [
+-108.992928,
+35.422689
+]
+},
+"ATSF_LUPTON_AZ": {
+"name": "Lupton, Ariz.",
+"p": [
+-109.055637,
+35.349894
+]
+},
+"ATSF_NAVAJO_AZ": {
+"name": "Navajo, Ariz.",
+"p": [
+-109.537656,
+35.122295
+]
+},
+"ATSF_ADAMANA_AZ": {
+"name": "Adamana, Ariz.",
+"p": [
+-109.8261,
+34.976468
+]
+},
+"ATSF_HOLBROOK_AZ": {
+"name": "Holbrook, Ariz.",
+"p": [
+-110.158422,
+34.900162
+]
+},
+"ATSF_JOSEPH_CITY_AZ": {
+"name": "Joseph City, Ariz.",
+"p": [
+-110.336919,
+34.949717
+]
+},
+"ATSF_WINSLOW_AZ": {
+"name": "Winslow, Ariz.",
+"p": [
+-110.699504,
+35.022125
+]
+},
+"ATSF_CANYON_DIABLO_AZ": {
+"name": "Canyon Diablo, Ariz.",
+"p": [
+-111.125832,
+35.1663
+]
+},
+"ATSF_WINONA_AZ": {
+"name": "Winona, Ariz.",
+"p": [
+-111.405893,
+35.203943
+]
+},
+"ATSF_FLAGSTAFF_AZ": {
+"name": "Flagstaff, Ariz.",
+"p": [
+-111.648522,
+35.196883
+]
+},
+"ATSF_WILLIAMS_AZ": {
+"name": "Williams, Ariz.",
+"p": [
+-112.191431,
+35.251022
+]
+},
+"ATSF_ASH_FORK_AZ": {
+"name": "Ash Fork, Ariz.",
+"p": [
+-112.484139,
+35.225516
+]
+},
+"ATSF_SELIGMAN_AZ": {
+"name": "Seligman, Ariz.",
+"p": [
+-112.87577,
+35.325346
+]
+},
+"ATSF_YAMPAI_AZ": {
+"name": "Yampai, Ariz.",
+"p": [
+-113.205749,
+35.494897
+]
+},
+"ATSF_NELSON_AZ": {
+"name": "Nelson, Ariz.",
+"p": [
+-113.336035,
+35.512958
+]
+},
+"ATSF_PEACH_SPRINGS_AZ": {
+"name": "Peach Springs, Ariz.",
+"p": [
+-113.424639,
+35.52767
+]
+},
+"ATSF_HACKBERRY_AZ": {
+"name": "Hackberry, Ariz.",
+"p": [
+-113.729492,
+35.378411
+]
+},
+"ATSF_KINGMAN_AZ": {
+"name": "Kingman, Ariz.",
+"p": [
+-114.052748,
+35.188124
+]
+},
+"ATSF_YUCCA_AZ": {
+"name": "Yucca, Ariz.",
+"p": [
+-114.154284,
+34.875242
+]
+},
+"ATSF_TOPOCK_AZ": {
+"name": "Topock, Ariz.",
+"p": [
+-114.479684,
+34.719326
+]
+},
+"ATSF_NEEDLES_CA": {
+"name": "Needles, Calif.",
+"p": [
+-114.605318,
+34.840653
+]
+},
+"ATSF_IBIS_AZ": {
+"name": "Ibis, Ariz.",
+"p": [
+-114.791525,
+34.939015
+]
+},
+"ATSF_GOFFS_AZ": {
+"name": "Goffs, Ariz.",
+"p": [
+-115.071175,
+34.915686
+]
+},
+"ATSF_FENNER_CA": {
+"name": "Fenner, Calif.",
+"p": [
+-115.181399,
+34.815146
+]
+},
+"ATSF_DANBY_CA": {
+"name": "Danby, Calif.",
+"p": [
+-115.345642,
+34.635099
+]
+},
+"ATSF_CADIZ_CA": {
+"name": "Cadiz, Calif.",
+"p": [
+-115.508725,
+34.519843
+]
+},
+"ATSF_BAGDAD_CA": {
+"name": "Bagdad, Calif.",
+"p": [
+-115.87048,
+34.585035
+]
+},
+"ATSF_LUDLOW_CA": {
+"name": "Ludlow, Calif.",
+"p": [
+-116.159938,
+34.720925
+]
+},
+"ATSF_PISGAH_CA": {
+"name": "Pisgah, Calif.",
+"p": [
+-116.361574,
+34.765262
+]
+},
+"ATSF_DAGGETT_CA": {
+"name": "Daggett, Calif.",
+"p": [
+-116.8841,
+34.862756
+]
+},
+"UP_BARSTOW_CA": {
+"name": "Barstow, Calif.",
+"p": [
+-117.025015,
+34.904128
+]
+},
+"UP_VICTORVILLE_CA": {
+"name": "Victorville, Calif.",
+"p": [
+-117.291114,
+34.535983
+]
+},
+"ATSF_SUMMIT_CA": {
+"name": "Summit, Calif.",
+"p": [
+-117.422931,
+34.326543
+]
+},
+"ATSF_CAJON_CA": {
+"name": "Cajon, Calif.",
+"p": [
+-117.460532,
+34.300153
+]
+},
+"ATSF_DEVORE_CA": {
+"name": "Devore, Calif.",
+"p": [
+-117.40133,
+34.216314
+]
+},
+"ATSF_ONO_CA": {
+"name": "Ono, Calif.",
+"p": [
+-117.342851,
+34.16562
+]
+},
+"UP_SAN_BERNARDINO_CA": {
+"name": "San Bernardino, Calif.",
+"p": [
+-117.310154,
+34.104567
+]
+},
+"ATSF_RIALTO_CA": {
+"name": "Rialto, Calif.",
+"p": [
+-117.371086,
+34.096775
+]
+},
+"ATSF_ETIWANDA_CA": {
+"name": "Etiwanda, Calif.",
+"p": [
+-117.523449,
+34.092911
+]
+},
+"ATSF_CUCAMONGA_CA": {
+"name": "Cucamonga, Calif.",
+"p": [
+-117.593199,
+34.091992
+]
+},
+"ATSF_UPLAND_ONTARIO_CA": {
+"name": "Upland (Ontario), Calif.",
+"p": [
+-117.648796,
+34.094415
+]
+},
+"ATSF_CLAREMONT_CA": {
+"name": "Claremont, Calif.",
+"p": [
+-117.715845,
+34.093901
+]
+},
+"ATSF_POMONA_CA": {
+"name": "Pomona, Calif.",
+"p": [
+-117.749493,
+34.094011
+]
+},
+"ATSF_LA_VERNE_CA": {
+"name": "La Verne, Calif.",
+"p": [
+-117.769112,
+34.097547
+]
+},
+"ATSF_SAN_DIMAS_CA": {
+"name": "San Dimas, Calif.",
+"p": [
+-117.808425,
+34.105866
+]
+},
+"ATSF_GLENDORA_CA": {
+"name": "Glendora, Calif.",
+"p": [
+-117.868398,
+34.133294
+]
+},
+"ATSF_AZUSA_CA": {
+"name": "Azusa, Calif.",
+"p": [
+-117.909923,
+34.134756
+]
+},
+"ATSF_MONROVIA_CA": {
+"name": "Monrovia, Calif.",
+"p": [
+-118.003682,
+34.133207
+]
+},
+"ATSF_ARCADIA_CA": {
+"name": "Arcadia, Calif.",
+"p": [
+-118.031765,
+34.1445
+]
+},
+"ATSF_SANTA_ANITA_CA": {
+"name": "Santa Anita, Calif.",
+"p": [
+-118.058317,
+34.148472
+]
+},
+"ATSF_LAMANDA_PARK_CA": {
+"name": "Lamanda Park, Calif.",
+"p": [
+-118.096784,
+34.148187
+]
+},
+"ATSF_PASADENA_CA": {
+"name": "Pasadena, Calif.",
+"p": [
+-118.14816,
+34.141881
+]
+},
+"ATSF_SOUTH_PASADENA_CA": {
+"name": "South Pasadena, Calif.",
+"p": [
+-118.174672,
+34.11086
+]
+},
+"ATSF_HIGHLAND_PARK_CA": {
+"name": "Highland Park, Calif.",
+"p": [
+-118.21433,
+34.086089
+]
+},
+"UP_LOS_ANGELES_CA": {
+"name": "Los Angeles, Calif.",
+"p": [
+-118.234939,
+34.055384
+]
+},
+"ATSF_BELEN_NM": {
+"name": "Belen, N. Mex.",
+"p": [
+-106.7668,
+34.661019
+]
+},
+"ATSF_HINKLEY_CA": {
+"name": "Hinkley, Calif.",
+"p": [
+-117.179744,
+34.930836
+]
+},
+"ATSF_KRAMER_CA": {
+"name": "Kramer, Calif.",
+"p": [
+-117.568097,
+34.994259
+]
+},
+"ATSF_MUROC_CA": {
+"name": "Muroc, Calif.",
+"p": [
+-117.863719,
+34.928246
+]
+},
+"SP_MOJAVE_CA": {
+"name": "Mojave, Calif.",
+"p": [
+-118.172149,
+35.047195
+]
+},
+"ATSF_BAKERSFIELD_CA": {
+"name": "Bakersfield, Calif.",
+"p": [
+-119.018873,
+35.371343
+]
+},
+"ATSF_SHAFTER_CA": {
+"name": "Shafter, Calif.",
+"p": [
+-119.270946,
+35.500749
+]
+},
+"ATSF_WASCO_CA": {
+"name": "Wasco, Calif.",
+"p": [
+-119.331765,
+35.594152
+]
+},
+"ATSF_KERNELL_CA": {
+"name": "Kernell, Calif.",
+"p": [
+-119.345039,
+35.759904
+]
+},
+"ATSF_ALLENSWORTH_CA": {
+"name": "Allensworth, Calif.",
+"p": [
+-119.385704,
+35.863991
+]
+},
+"ATSF_ANGIOLA_CA": {
+"name": "Angiola, Calif.",
+"p": [
+-119.477559,
+35.989961
+]
+},
+"ATSF_CORCORAN_CA": {
+"name": "Corcoran, Calif.",
+"p": [
+-119.557953,
+36.099925
+]
+},
+"ATSF_GUERNSEY_CA": {
+"name": "Guernsey, Calif.",
+"p": [
+-119.641932,
+36.214634
+]
+},
+"ATSF_HANFORD_CA": {
+"name": "Hanford, Calif.",
+"p": [
+-119.652183,
+36.326265
+]
+},
+"ATSF_SHIRLEY_CA": {
+"name": "Shirley, Calif.",
+"p": [
+-119.663993,
+36.40185
+]
+},
+"ATSF_LATON_CA": {
+"name": "Laton, Calif.",
+"p": [
+-119.686555,
+36.433308
+]
+},
+"ATSF_OLEANDER_CA": {
+"name": "Oleander, Calif.",
+"p": [
+-119.750179,
+36.646617
+]
+},
+"ATSF_CALWA_CA": {
+"name": "Calwa, Calif.",
+"p": [
+-119.759692,
+36.703208
+]
+},
+"ATSF_FRESNO_CA": {
+"name": "Fresno, Calif.",
+"p": [
+-119.782168,
+36.738319
+]
+},
+"ATSF_FIGARDEN_CA": {
+"name": "Figarden, Calif.",
+"p": [
+-119.861321,
+36.821243
+]
+},
+"ATSF_TRIGO_CA": {
+"name": "Trigo, Calif.",
+"p": [
+-119.96087,
+36.908667
+]
+},
+"ATSF_MADERA_CA": {
+"name": "Madera, Calif.",
+"p": [
+-120.019326,
+36.9748
+]
+},
+"ATSF_KISMET_CA": {
+"name": "Kismet, Calif.",
+"p": [
+-120.09326,
+37.046346
+]
+},
+"ATSF_SHARON_CA": {
+"name": "Sharon, Calif.",
+"p": [
+-120.131502,
+37.099545
+]
+},
+"ATSF_LEGRAND_CA": {
+"name": "LeGrand, Calif.",
+"p": [
+-120.246822,
+37.229598
+]
+},
+"ATSF_PLANADA_CA": {
+"name": "Planada, Calif.",
+"p": [
+-120.320426,
+37.288676
+]
+},
+"ATSF_MERCED_CA": {
+"name": "Merced, Calif.",
+"p": [
+-120.479461,
+37.308451
+]
+},
+"ATSF_CUBA_CA": {
+"name": "Cuba, Calif.",
+"p": [
+-120.570758,
+37.358892
+]
+},
+"ATSF_DENAIR_CA": {
+"name": "Denair, Calif.",
+"p": [
+-120.797345,
+37.526434
+]
+},
+"ATSF_HUGHSON_CA": {
+"name": "Hughson, Calif.",
+"p": [
+-120.867758,
+37.595267
+]
+},
+"ATSF_EMPIRE_CA": {
+"name": "Empire, Calif.",
+"p": [
+-120.902803,
+37.635316
+]
+},
+"ATSF_RIVERBANK_CA": {
+"name": "Riverbank, Calif.",
+"p": [
+-120.935118,
+37.732867
+]
+},
+"ATSF_ESCALON_CA": {
+"name": "Escalon, Calif.",
+"p": [
+-120.990846,
+37.792381
+]
+},
+"ATSF_AVENA_CA": {
+"name": "Avena, Calif.",
+"p": [
+-121.066413,
+37.842647
+]
+},
+"ATSF_BURNHAM_CA": {
+"name": "Burnham, Calif.",
+"p": [
+-121.147385,
+37.89112
+]
+},
+"ATSF_STOCKTON_CA": {
+"name": "Stockton, Calif.",
+"p": [
+-121.285742,
+37.945083
+]
+},
+"ATSF_HOLT_CA": {
+"name": "Holt, Calif.",
+"p": [
+-121.429364,
+37.934368
+]
+},
+"ATSF_MIDDLE_RIVER_CA": {
+"name": "Middle River, Calif.",
+"p": [
+-121.531065,
+37.939847
+]
+},
+"ATSF_ORWOOD_CA": {
+"name": "Orwood, Calif.",
+"p": [
+-121.567855,
+37.939919
+]
+},
+"ATSF_KNIGHTSEN_CA": {
+"name": "Knightsen, Calif.",
+"p": [
+-121.666419,
+37.971054
+]
+},
+"ATSF_OAKLEY_CA": {
+"name": "Oakley, Calif.",
+"p": [
+-121.711933,
+37.997853
+]
+},
+"ATSF_ANTIOCH_CA": {
+"name": "Antioch, Calif.",
+"p": [
+-121.817914,
+38.018051
+]
+},
+"ATSF_PITTSBURG_CA": {
+"name": "Pittsburg, Calif.",
+"p": [
+-121.884068,
+38.026523
+]
+},
+"ATSF_PORT_CHICAGO_CA": {
+"name": "Port Chicago, Calif.",
+"p": [
+-122.018498,
+38.048183
+]
+},
+"ATSF_VINE_HILL_CA": {
+"name": "Vine Hill, Calif.",
+"p": [
+-122.09581,
+38.005789
+]
+},
+"ATSF_MUIR_CA": {
+"name": "Muir, Calif.",
+"p": [
+-122.122527,
+37.993015
+]
+},
+"ATSF_GLEN_FRAZER_CA": {
+"name": "Glen Frazer, Calif.",
+"p": [
+-122.164718,
+37.998911
+]
+},
+"ATSF_CHRISTIE_CA": {
+"name": "Christie, Calif.",
+"p": [
+-122.200929,
+37.997647
+]
+},
+"ATSF_PINOLE_CA": {
+"name": "Pinole, Calif.",
+"p": [
+-122.29694,
+38.009412
+]
+},
+"ATSF_SAN_PABLO_CA": {
+"name": "San Pablo, Calif.",
+"p": [
+-122.358381,
+37.953254
+]
+},
+"ATSF_RICHMOND_CA": {
+"name": "Richmond, Calif.",
+"p": [
+-122.376254,
+37.933108
+]
+},
+"ATSF_BERKELEY_CA": {
+"name": "Berkeley, Calif.",
+"p": [
+-122.286482,
+37.86921
+]
+},
+"ATSF_OAKLAND_CA": {
+"name": "Oakland, Calif.",
+"p": [
+-122.278616,
+37.830289
+]
+},
+"ATSF_FULLERTON_CA": {
+"name": "Fullerton, Calif.",
+"p": [
+-117.922679,
+33.868592
+]
+},
+"ATSF_ANAHEIM_CA": {
+"name": "Anaheim, Calif.",
+"p": [
+-117.906784,
+33.838381
+]
+},
+"ATSF_ORANGE_CA": {
+"name": "Orange, Calif.",
+"p": [
+-117.857424,
+33.79241
+]
+},
+"ATSF_SANTA_ANA_CA": {
+"name": "Santa Ana, Calif.",
+"p": [
+-117.85592,
+33.752349
+]
+},
+"ATSF_EL_TORO_CA": {
+"name": "El Toro, Calif.",
+"p": [
+-117.696249,
+33.628801
+]
+},
+"ATSF_SAN_JUAN_CAPISTRANO_CA": {
+"name": "San Juan Capistrano, Calif.",
+"p": [
+-117.664097,
+33.501898
+]
+},
+"ATSF_SAN_CLEMENTE_CA": {
+"name": "San Clemente, Calif.",
+"p": [
+-117.631935,
+33.431223
+]
+},
+"ATSF_LAS_FLORES_CA": {
+"name": "Las Flores, Calif.",
+"p": [
+-117.450912,
+33.284482
+]
+},
+"ATSF_OCEANSIDE_CA": {
+"name": "Oceanside, Calif.",
+"p": [
+-117.381465,
+33.194345
+]
+},
+"ATSF_ENCINITAS_CA": {
+"name": "Encinitas, Calif.",
+"p": [
+-117.29185,
+33.037412
+]
+},
+"ATSF_DEL_MAR_CA": {
+"name": "Del Mar, Calif.",
+"p": [
+-117.267663,
+32.959937
+]
+},
+"ATSF_LINDA_VISTA_CA": {
+"name": "Linda Vista, Calif.",
+"p": [
+-117.175005,
+32.875162
+]
+},
+"SP_SAN_DIEGO_CA": {
+"name": "San Diego, Calif.",
+"p": [
+-117.170143,
+32.716452
+]
+},
+"ATSF_SEDGWICK_KS": {
+"name": "Sedgwick, Kan.",
+"p": [
+-97.422281,
+37.916513
+]
+},
+"ATSF_VALLEY_CENTER_KS": {
+"name": "Valley Center, Kan.",
+"p": [
+-97.376296,
+37.833517
+]
+},
+"ATSF_WICHITA_KS": {
+"name": "Wichita, Kan.",
+"p": [
+-97.330183,
+37.6845
+]
+},
+"ATSF_MULVANE_KS": {
+"name": "Mulvane, Kan.",
+"p": [
+-97.246504,
+37.473792
+]
+},
+"ATSF_BELLE_PLAINE_KS": {
+"name": "Belle Plaine, Kan.",
+"p": [
+-97.285543,
+37.398851
+]
+},
+"ATSF_WELLINGTON_KS": {
+"name": "Wellington, Kan.",
+"p": [
+-97.390169,
+37.26095
+]
+},
+"ATSF_MILAN_KS": {
+"name": "Milan, Kan.",
+"p": [
+-97.667209,
+37.259902
+]
+},
+"ATSF_DANVILLE_KS": {
+"name": "Danville, Kan.",
+"p": [
+-97.886035,
+37.286034
+]
+},
+"ATSF_HARPER_KS": {
+"name": "Harper, Kan.",
+"p": [
+-98.017867,
+37.291063
+]
+},
+"ATSF_ATTICA_KS": {
+"name": "Attica, Kan.",
+"p": [
+-98.221173,
+37.239713
+]
+},
+"ATSF_HAZELTON_KS": {
+"name": "Hazelton, Kan.",
+"p": [
+-98.404431,
+37.094848
+]
+},
+"ATSF_KIOWA_KS": {
+"name": "Kiowa, Kan.",
+"p": [
+-98.49016,
+37.019104
+]
+},
+"ATSF_CAPRON_OK": {
+"name": "Capron, Okla.",
+"p": [
+-98.574206,
+36.897157
+]
+},
+"ATSF_ALVA_OK": {
+"name": "Alva, Okla.",
+"p": [
+-98.667367,
+36.809857
+]
+},
+"ATSF_AVARD_OK": {
+"name": "Avard, Okla.",
+"p": [
+-98.789532,
+36.702922
+]
+},
+"ATSF_WAYNOKA_OK": {
+"name": "Waynoka, Okla.",
+"p": [
+-98.883016,
+36.584146
+]
+},
+"ATSF_BELVA_OK": {
+"name": "Belva, Okla.",
+"p": [
+-98.97351,
+36.499297
+]
+},
+"ATSF_QUINLAN_OK": {
+"name": "Quinlan, Okla.",
+"p": [
+-99.041993,
+36.457065
+]
+},
+"ATSF_CURTIS_OK": {
+"name": "Curtis, Okla.",
+"p": [
+-99.1378,
+36.442925
+]
+},
+"ATSF_MOORELAND_OK": {
+"name": "Mooreland, Okla.",
+"p": [
+-99.204878,
+36.440296
+]
+},
+"ATSF_WOODWARD_OK": {
+"name": "Woodward, Okla.",
+"p": [
+-99.389728,
+36.437393
+]
+},
+"ATSF_FARGO_OK": {
+"name": "Fargo, Okla.",
+"p": [
+-99.623805,
+36.377926
+]
+},
+"ATSF_GAGE_OK": {
+"name": "Gage, Okla.",
+"p": [
+-99.756629,
+36.319317
+]
+},
+"ATSF_SHATTUCK_OK": {
+"name": "Shattuck, Okla.",
+"p": [
+-99.883048,
+36.276477
+]
+},
+"ATSF_HIGGINS_TX": {
+"name": "Higgins, Tex.",
+"p": [
+-100.02469,
+36.118275
+]
+},
+"ATSF_GLAZIER_TX": {
+"name": "Glazier, Tex.",
+"p": [
+-100.260315,
+36.010342
+]
+},
+"ATSF_CANADIAN_TX": {
+"name": "Canadian, Tex.",
+"p": [
+-100.386671,
+35.916292
+]
+},
+"ATSF_MIAMI_TX": {
+"name": "Miami, Tex.",
+"p": [
+-100.63946,
+35.691815
+]
+},
+"ATSF_PAMPA_TX": {
+"name": "Pampa, Tex.",
+"p": [
+-100.959518,
+35.53494
+]
+},
+"ATSF_KINGSMILL_TX": {
+"name": "Kingsmill, Tex.",
+"p": [
+-101.067653,
+35.484979
+]
+},
+"ATSF_WHITE_DEER_TX": {
+"name": "White Deer, Tex.",
+"p": [
+-101.173604,
+35.435944
+]
+},
+"ATSF_PANHANDLE_TX": {
+"name": "Panhandle, Tex.",
+"p": [
+-101.376729,
+35.341403
+]
+},
+"ATSF_AMARILLO_TX": {
+"name": "Amarillo, Tex.",
+"p": [
+-101.826274,
+35.208328
+]
+},
+"ATSF_CANYON_TX": {
+"name": "Canyon, Tex.",
+"p": [
+-101.921115,
+34.985571
+]
+},
+"ATSF_UMBARGER_TX": {
+"name": "Umbarger, Tex.",
+"p": [
+-102.099378,
+34.956925
+]
+},
+"ATSF_DAWN_TX": {
+"name": "Dawn, Tex.",
+"p": [
+-102.196346,
+34.911045
+]
+},
+"ATSF_HEREFORD_TX": {
+"name": "Hereford, Tex.",
+"p": [
+-102.398897,
+34.814115
+]
+},
+"ATSF_BLACK_TX": {
+"name": "Black, Tex.",
+"p": [
+-102.609593,
+34.682925
+]
+},
+"ATSF_FRIONA_TX": {
+"name": "Friona, Tex.",
+"p": [
+-102.718582,
+34.633881
+]
+},
+"ATSF_BOVINA_TX": {
+"name": "Bovina, Tex.",
+"p": [
+-102.886152,
+34.523879
+]
+},
+"ATSF_FARWELL_TEXICO_NM": {
+"name": "Farwell-Texico, N. Mex.",
+"p": [
+-103.043105,
+34.389089
+]
+},
+"ATSF_CLOVIS_NM": {
+"name": "Clovis, N. Mex.",
+"p": [
+-103.203503,
+34.39729
+]
+},
+"ATSF_GALLAHER_NM": {
+"name": "Gallaher, N. Mex.",
+"p": [
+-103.301419,
+34.403455
+]
+},
+"ATSF_ST_VRAIN_NM": {
+"name": "St. Vrain, N. Mex.",
+"p": [
+-103.492648,
+34.415285
+]
+},
+"ATSF_MELROSE_NM": {
+"name": "Melrose, N. Mex.",
+"p": [
+-103.633016,
+34.423756
+]
+},
+"ATSF_TOLAR_NM": {
+"name": "Tolar, N. Mex.",
+"p": [
+-103.935458,
+34.449935
+]
+},
+"ATSF_TAIBAN_NM": {
+"name": "Taiban, N. Mex.",
+"p": [
+-104.00766,
+34.439237
+]
+},
+"ATSF_LA_LANDE_NM": {
+"name": "La Lande, N. Mex.",
+"p": [
+-104.131993,
+34.446395
+]
+},
+"ATSF_FORT_SUMNER_NM": {
+"name": "Fort Sumner, N. Mex.",
+"p": [
+-104.243178,
+34.475097
+]
+},
+"ATSF_RICARDO_NM": {
+"name": "Ricardo, N. Mex.",
+"p": [
+-104.379993,
+34.389166
+]
+},
+"ATSF_YESO_NM": {
+"name": "Yeso, N. Mex.",
+"p": [
+-104.610303,
+34.437125
+]
+},
+"ATSF_BUCHANAN_NM": {
+"name": "Buchanan, N. Mex.",
+"p": [
+-104.791898,
+34.433065
+]
+},
+"ATSF_DUORO_NM": {
+"name": "Duoro, N. Mex.",
+"p": [
+-104.947624,
+34.467894
+]
+},
+"ATSF_VAUGHN_NM": {
+"name": "Vaughn, N. Mex.",
+"p": [
+-105.197664,
+34.600755
+]
+},
+"ATSF_ENCINO_NM": {
+"name": "Encino, N. Mex.",
+"p": [
+-105.454887,
+34.648233
+]
+},
+"ATSF_PEDERNAL_NM": {
+"name": "Pedernal, N. Mex.",
+"p": [
+-105.650203,
+34.630803
+]
+},
+"ATSF_LUCY_NM": {
+"name": "Lucy, N. Mex.",
+"p": [
+-105.837844,
+34.6516
+]
+},
+"ATSF_WILLARD_NM": {
+"name": "Willard, N. Mex.",
+"p": [
+-106.03646,
+34.593243
+]
+},
+"ATSF_MOUNTAINAIR_NM": {
+"name": "Mountainair, N. Mex.",
+"p": [
+-106.23852,
+34.518587
+]
+},
+"ATSF_ABO_NM": {
+"name": "Abo, N. Mex.",
+"p": [
+-106.322617,
+34.46069
+]
+},
+"ATSF_SCHOLLE_NM": {
+"name": "Scholle, N. Mex.",
+"p": [
+-106.425192,
+34.426458
+]
+},
+"ATSF_TURNER_KS": {
+"name": "Turner, Kan.",
+"p": [
+-94.711197,
+39.086401
+]
+},
+"ATSF_ZARAH_KS": {
+"name": "Zarah, Kan.",
+"p": [
+-94.820812,
+39.0101
+]
+},
+"ATSF_EDGERTON_KS": {
+"name": "Edgerton, Kan.",
+"p": [
+-95.005261,
+38.764798
+]
+},
+"ATSF_LE_LOUP_KS": {
+"name": "Le Loup, Kan.",
+"p": [
+-95.160119,
+38.695959
+]
+},
+"ATSF_OTTAWA_KS": {
+"name": "Ottawa, Kan.",
+"p": [
+-95.269975,
+38.619166
+]
+},
+"ATSF_PRINCETON_KS": {
+"name": "Princeton, Kan.",
+"p": [
+-95.274204,
+38.490456
+]
+},
+"ATSF_RICHMOND_KS": {
+"name": "Richmond, Kan.",
+"p": [
+-95.257845,
+38.403829
+]
+},
+"ATSF_GARNETT_KS": {
+"name": "Garnett, Kan.",
+"p": [
+-95.240144,
+38.280687
+]
+},
+"ATSF_WELDA_KS": {
+"name": "Welda, Kan.",
+"p": [
+-95.29289,
+38.173229
+]
+},
+"ATSF_COLONY_KS": {
+"name": "Colony, Kan.",
+"p": [
+-95.367552,
+38.073059
+]
+},
+"ATSF_CARLYLE_KS": {
+"name": "Carlyle, Kan.",
+"p": [
+-95.387868,
+37.995367
+]
+},
+"ATSF_IOLA_KS": {
+"name": "Iola, Kan.",
+"p": [
+-95.41074,
+37.921747
+]
+},
+"ATSF_HUMBOLDT_KS": {
+"name": "Humboldt, Kan.",
+"p": [
+-95.428467,
+37.810864
+]
+},
+"ATSF_CHANUTE_KS": {
+"name": "Chanute, Kan.",
+"p": [
+-95.454055,
+37.678539
+]
+},
+"ATSF_EARLTON_KS": {
+"name": "Earlton, Kan.",
+"p": [
+-95.470646,
+37.583999
+]
+},
+"ATSF_THAYER_KS": {
+"name": "Thayer, Kan.",
+"p": [
+-95.470011,
+37.485982
+]
+},
+"ATSF_MOREHEAD_KS": {
+"name": "Morehead, Kan.",
+"p": [
+-95.509512,
+37.383119
+]
+},
+"ATSF_CHERRYVALE_KS": {
+"name": "Cherryvale, Kan.",
+"p": [
+-95.550859,
+37.27007
+]
+},
+"ATSF_INDEPENDENCE_KS": {
+"name": "Independence, Kan.",
+"p": [
+-95.708904,
+37.232275
+]
+},
+"ATSF_HAVANA_KS": {
+"name": "Havana, Kan.",
+"p": [
+-95.935786,
+37.094432
+]
+},
+"ATSF_CANEY_KS": {
+"name": "Caney, Kan.",
+"p": [
+-95.942331,
+37.011716
+]
+},
+"ATSF_DEWEY_OK": {
+"name": "Dewey, Okla.",
+"p": [
+-95.940745,
+36.795656
+]
+},
+"ATSF_BARTLESVILLE_OK": {
+"name": "Bartlesville, Okla.",
+"p": [
+-95.980589,
+36.750846
+]
+},
+"ATSF_OCHELATA_OK": {
+"name": "Ochelata, Okla.",
+"p": [
+-95.980735,
+36.599175
+]
+},
+"ATSF_RAMONA_OK": {
+"name": "Ramona, Okla.",
+"p": [
+-95.922401,
+36.531752
+]
+},
+"ATSF_VERA_OK": {
+"name": "Vera, Okla.",
+"p": [
+-95.878139,
+36.450783
+]
+},
+"ATSF_COLLINSVILLE_OK": {
+"name": "Collinsville, Okla.",
+"p": [
+-95.834915,
+36.363806
+]
+},
+"ATSF_OWASSO_OK": {
+"name": "Owasso, Okla.",
+"p": [
+-95.859028,
+36.267071
+]
+},
+"ATSF_TULSA_OK": {
+"name": "Tulsa, Okla.",
+"p": [
+-95.984322,
+36.161189
+]
+},
+"ATSF_SWINK_CO": {
+"name": "Swink, Colo.",
+"p": [
+-103.626249,
+38.014822
+]
+},
+"ATSF_NEWDALE_CO": {
+"name": "Newdale, Colo.",
+"p": [
+-103.665599,
+38.030796
+]
+},
+"ATSF_ROCKY_FORD_CO": {
+"name": "Rocky Ford, Colo.",
+"p": [
+-103.720477,
+38.052974
+]
+},
+"ATSF_VROMAN_CO": {
+"name": "Vroman, Colo.",
+"p": [
+-103.808855,
+38.088617
+]
+},
+"ATSF_MANZANOLA_CO": {
+"name": "Manzanola, Colo.",
+"p": [
+-103.867197,
+38.110022
+]
+},
+"ATSF_FOWLER_CO": {
+"name": "Fowler, Colo.",
+"p": [
+-104.022888,
+38.132059
+]
+},
+"ATSF_NEPESTA_CO": {
+"name": "Nepesta, Colo.",
+"p": [
+-104.137598,
+38.176392
+]
+},
+"ATSF_BOONE_CO": {
+"name": "Boone, Colo.",
+"p": [
+-104.253729,
+38.248581
+]
+},
+"ATSF_AVONDALE_CO": {
+"name": "Avondale, Colo.",
+"p": [
+-104.343221,
+38.261128
+]
+},
+"ATSF_NYBERG_CO": {
+"name": "Nyberg, Colo.",
+"p": [
+-104.379457,
+38.268344
+]
+},
+"ATSF_DEVINE_CO": {
+"name": "Devine, Colo.",
+"p": [
+-104.45012,
+38.274551
+]
+},
+"ATSF_BAXTER_CO": {
+"name": "Baxter, Colo.",
+"p": [
+-104.489759,
+38.275942
+]
+},
+"ATSF_PUEBLO_CO": {
+"name": "Pueblo, Colo.",
+"p": [
+-104.613316,
+38.261288
+]
+},
+"ATSF_BRAGDON_CO": {
+"name": "Bragdon, Colo.",
+"p": [
+-104.611431,
+38.404505
+]
+},
+"ATSF_PINON_CO": {
+"name": "Pinon, Colo.",
+"p": [
+-104.605383,
+38.449774
+]
+},
+"ATSF_WIGWAM_CO": {
+"name": "Wigwam, Colo.",
+"p": [
+-104.638138,
+38.534562
+]
+},
+"ATSF_BUTTES_CO": {
+"name": "Buttes, Colo.",
+"p": [
+-104.680565,
+38.607761
+]
+},
+"ATSF_FOUNTAIN_CO": {
+"name": "Fountain, Colo.",
+"p": [
+-104.703462,
+38.682065
+]
+},
+"ATSF_COLORADO_SPRINGS_CO": {
+"name": "Colorado Springs, Colo.",
+"p": [
+-104.813367,
+38.834138
+]
+},
+"ATSF_BREED_CO": {
+"name": "Breed, Colo.",
+"p": [
+-104.813662,
+38.942212
+]
+},
+"ATSF_MONUMENT_CO": {
+"name": "Monument, Colo.",
+"p": [
+-104.869412,
+39.093019
+]
+},
+"ATSF_PALMER_LAKE_CO": {
+"name": "Palmer Lake, Colo.",
+"p": [
+-104.911563,
+39.121611
+]
+},
+"ATSF_GREENLAND_CO": {
+"name": "Greenland, Colo.",
+"p": [
+-104.856659,
+39.180495
+]
+},
+"ATSF_LARKSPUR_CO": {
+"name": "Larkspur, Colo.",
+"p": [
+-104.886007,
+39.229006
+]
+},
+"ATSF_CASTLE_ROCK_CO": {
+"name": "Castle Rock, Colo.",
+"p": [
+-104.865617,
+39.371954
+]
+},
+"ATSF_SEDALIA_CO": {
+"name": "Sedalia, Colo.",
+"p": [
+-104.969693,
+39.440751
+]
+},
+"ATSF_LITTLETON_CO": {
+"name": "Littleton, Colo.",
+"p": [
+-105.014121,
+39.612834
+]
+},
+"ATSF_ENGLEWOOD_CO": {
+"name": "Englewood, Colo.",
+"p": [
+-105.000713,
+39.654074
+]
+},
+"ATSF_SOUTH_DENVER_CO": {
+"name": "South Denver, Colo.",
+"p": [
+-104.998882,
+39.714193
+]
+},
+"UP_DENVER_CO": {
+"name": "Denver, Colo.",
+"p": [
+-104.99491,
+39.75782
+]
+},
+"ATSF_LOUVIERS_CO": {
+"name": "Louviers, Colo.",
+"p": [
+-104.997483,
+39.488614
+]
+},
+"ATSF_ISLETA_NM": {
+"name": "Isleta, N. Mex.",
+"p": [
+-106.698439,
+34.907421
+]
+},
+"ATSF_LOS_LUNAS_NM": {
+"name": "Los Lunas, N. Mex.",
+"p": [
+-106.73574,
+34.806299
+]
+},
+"ATSF_SABINAL_NM": {
+"name": "Sabinal, N. Mex.",
+"p": [
+-106.798541,
+34.520373
+]
+},
+"ATSF_BERNARDO_NM": {
+"name": "Bernardo, N. Mex.",
+"p": [
+-106.831088,
+34.423121
+]
+},
+"ATSF_SAN_ACACIA_NM": {
+"name": "San Acacia, N. Mex.",
+"p": [
+-106.889219,
+34.256691
+]
+},
+"ATSF_LIMITAR_NM": {
+"name": "Limitar, N. Mex.",
+"p": [
+-106.900278,
+34.158097
+]
+},
+"ATSF_SOCORRO_NM": {
+"name": "Socorro, N. Mex.",
+"p": [
+-106.883701,
+34.059351
+]
+},
+"ATSF_SAN_ANTONIO_NM": {
+"name": "San Antonio, N. Mex.",
+"p": [
+-106.865697,
+33.912001
+]
+},
+"ATSF_ELMENDORF_NM": {
+"name": "Elmendorf, N. Mex.",
+"p": [
+-106.891362,
+33.814133
+]
+},
+"ATSF_SAN_MARCIAL_NM": {
+"name": "San Marcial, N. Mex.",
+"p": [
+-106.977597,
+33.695544
+]
+},
+"ATSF_LAVA_NM": {
+"name": "Lava, N. Mex.",
+"p": [
+-107.015115,
+33.483006
+]
+},
+"ATSF_ENGEL_NM": {
+"name": "Engel, N. Mex.",
+"p": [
+-107.031632,
+33.179531
+]
+},
+"ATSF_CUTTER_NM": {
+"name": "Cutter, N. Mex.",
+"p": [
+-107.023158,
+33.061604
+]
+},
+"ATSF_UPHAM_NM": {
+"name": "Upham, N. Mex.",
+"p": [
+-107.001661,
+32.890056
+]
+},
+"ATSF_GRAMA_NM": {
+"name": "Grama, N. Mex.",
+"p": [
+-107.031523,
+32.746712
+]
+},
+"ATSF_RINCON_NM": {
+"name": "Rincon, N. Mex.",
+"p": [
+-107.065641,
+32.671429
+]
+},
+"ATSF_TONUCO_NM": {
+"name": "Tonuco, N. Mex.",
+"p": [
+-106.996251,
+32.588525
+]
+},
+"ATSF_RADIUM_SPRINGS_NM": {
+"name": "Radium Springs, N. Mex.",
+"p": [
+-106.927977,
+32.500899
+]
+},
+"ATSF_LEASBURG_NM": {
+"name": "Leasburg, N. Mex.",
+"p": [
+-106.875814,
+32.449568
+]
+},
+"ATSF_HILL_NM": {
+"name": "Hill, N. Mex.",
+"p": [
+-106.849502,
+32.423814
+]
+},
+"ATSF_DONA_ANA_NM": {
+"name": "Dona Ana, N. Mex.",
+"p": [
+-106.824284,
+32.380689
+]
+},
+"ATSF_LAS_CRUCES_NM": {
+"name": "Las Cruces, N. Mex.",
+"p": [
+-106.786657,
+32.30774
+]
+},
+"ATSF_MESILLA_PARK_NM": {
+"name": "Mesilla Park, N. Mex.",
+"p": [
+-106.767489,
+32.276305
+]
+},
+"ATSF_MESQUITE_NM": {
+"name": "Mesquite, N. Mex.",
+"p": [
+-106.696888,
+32.164594
+]
+},
+"ATSF_BERINO_NM": {
+"name": "Berino, N. Mex.",
+"p": [
+-106.636123,
+32.068163
+]
+},
+"ATSF_LA_TUNA_TX": {
+"name": "La Tuna, Tex.",
+"p": [
+-106.606501,
+32.000146
+]
+},
+"ATSF_VINTON_TX": {
+"name": "Vinton, Tex.",
+"p": [
+-106.603448,
+31.950622
+]
+},
+"ATSF_CANUTILLO_TX": {
+"name": "Canutillo, Tex.",
+"p": [
+-106.600942,
+31.90969
+]
+},
+"SP_EL_PASO_UNION_STATION_TX": {
+"name": "El Paso, Tex.",
+"p": [
+-106.496599,
+31.7577
+]
+},
+"ATSF_DRAKE_AZ": {
+"name": "Drake, Ariz.",
+"p": [
+-112.375786,
+34.985246
+]
+},
+"ATSF_DEL_RIO_AZ": {
+"name": "Del Rio, Ariz.",
+"p": [
+-112.45116,
+34.845116
+]
+},
+"ATSF_ENTRO_AZ": {
+"name": "Entro, Ariz.",
+"p": [
+-112.405185,
+34.604438
+]
+},
+"ATSF_PRESCOTT_AZ": {
+"name": "Prescott, Ariz.",
+"p": [
+-112.46942,
+34.545361
+]
+},
+"ATSF_SKULL_VALLEY_AZ": {
+"name": "Skull Valley, Ariz.",
+"p": [
+-112.687717,
+34.496705
+]
+},
+"ATSF_KIRKLAND_AZ": {
+"name": "Kirkland, Ariz.",
+"p": [
+-112.710279,
+34.41736
+]
+},
+"ATSF_HILLSIDE_AZ": {
+"name": "Hillside, Ariz.",
+"p": [
+-112.914944,
+34.417391
+]
+},
+"ATSF_MATTHIE_AZ": {
+"name": "Matthie, Ariz.",
+"p": [
+-112.806783,
+33.991735
+]
+},
+"ATSF_WICKENBURG_AZ": {
+"name": "Wickenburg, Ariz.",
+"p": [
+-112.73074,
+33.967771
+]
+},
+"ATSF_CASTLE_HOT_SPRINGS_AZ": {
+"name": "Castle Hot Springs, Ariz.",
+"p": [
+-112.620579,
+33.850199
+]
+},
+"ATSF_WITTMANN_AZ": {
+"name": "Wittmann, Ariz.",
+"p": [
+-112.527787,
+33.777968
+]
+},
+"ATSF_BEARDSLEY_AZ": {
+"name": "Beardsley, Ariz.",
+"p": [
+-112.384586,
+33.666087
+]
+},
+"ATSF_MARINETTE_AZ": {
+"name": "Marinette, Ariz.",
+"p": [
+-112.284626,
+33.601421
+]
+},
+"ATSF_PEORIA_AZ": {
+"name": "Peoria, Ariz.",
+"p": [
+-112.237236,
+33.581462
+]
+},
+"ATSF_GLENDALE_AZ": {
+"name": "Glendale, Ariz.",
+"p": [
+-112.185776,
+33.538082
+]
+},
+"SP_PHOENIX_AZ": {
+"name": "Phoenix, Ariz.",
+"p": [
+-112.078676,
+33.443906
+]
+},
+"ATSF_DIVIDE_AZ": {
+"name": "Divide, Ariz.",
+"p": [
+-112.904112,
+34.002683
+]
+},
+"ATSF_FOREPAUGH_AZ": {
+"name": "Forepaugh, Ariz.",
+"p": [
+-113.043928,
+33.972173
+]
+},
+"ATSF_AGUILA_AZ": {
+"name": "Aguila, Ariz.",
+"p": [
+-113.174845,
+33.943432
+]
+},
+"ATSF_GOLDEN_AZ": {
+"name": "Golden, Ariz.",
+"p": [
+-113.323885,
+33.905064
+]
+},
+"ATSF_WENDEN_AZ": {
+"name": "Wenden, Ariz.",
+"p": [
+-113.541298,
+33.822893
+]
+},
+"ATSF_SALOME_AZ": {
+"name": "Salome, Ariz.",
+"p": [
+-113.616383,
+33.7813
+]
+},
+"ATSF_VICKSBURG_AZ": {
+"name": "Vicksburg, Ariz.",
+"p": [
+-113.751489,
+33.744538
+]
+},
+"ATSF_BOUSE_AZ": {
+"name": "Bouse, Ariz.",
+"p": [
+-114.005052,
+33.932459
+]
+},
+"ATSF_PARKER_AZ": {
+"name": "Parker, Ariz.",
+"p": [
+-114.28841,
+34.150793
+]
+},
+"ATSF_VIDAL_CA": {
+"name": "Vidal, Calif.",
+"p": [
+-114.511405,
+34.120033
+]
+},
+"ATSF_RICE_CA": {
+"name": "Rice, Calif.",
+"p": [
+-114.848402,
+34.084025
+]
+},
+"ATSF_MILLIGAN_CA": {
+"name": "Milligan, Calif.",
+"p": [
+-115.169852,
+34.277115
+]
+},
+"ATSF_LONG_POINT_IL": {
+"name": "Long Point, Ill.",
+"p": [
+-88.891562,
+41.00472
+]
+},
+"ATSF_DANA_IL": {
+"name": "Dana, Ill.",
+"p": [
+-88.950766,
+40.957046
+]
+},
+"ATSF_MINONK_IL": {
+"name": "Minonk, Ill.",
+"p": [
+-89.034765,
+40.904334
+]
+},
+"ATSF_BENSON_IL": {
+"name": "Benson, Ill.",
+"p": [
+-89.120656,
+40.849478
+]
+},
+"ATSF_ROANOKE_IL": {
+"name": "Roanoke, Ill.",
+"p": [
+-89.197304,
+40.795129
+]
+},
+"ATSF_EUREKA_IL": {
+"name": "Eureka, Ill.",
+"p": [
+-89.272683,
+40.723939
+]
+},
+"ATSF_WASHINGTON_IL": {
+"name": "Washington, Ill.",
+"p": [
+-89.400007,
+40.700271
+]
+},
+"ATSF_CRANDALL_IL": {
+"name": "Crandall, Ill.",
+"p": [
+-89.428036,
+40.634831
+]
+},
+"ATSF_MORTON_IL": {
+"name": "Morton, Ill.",
+"p": [
+-89.459925,
+40.614885
+]
+},
+"ATSF_PEKIN_IL": {
+"name": "Pekin, Ill.",
+"p": [
+-89.639759,
+40.569764
+]
+},
+"ATSF_RICHMOND_MO": {
+"name": "Richmond, Mo.",
+"p": [
+-93.99083,
+39.277624
+]
+},
+"ATSF_RAYVILLE_MO": {
+"name": "Rayville, Mo.",
+"p": [
+-94.067261,
+39.350434
+]
+},
+"ATSF_LAWSON_MO": {
+"name": "Lawson, Mo.",
+"p": [
+-94.204415,
+39.436688
+]
+},
+"ATSF_LATHROP_MO": {
+"name": "Lathrop, Mo.",
+"p": [
+-94.33346,
+39.542927
+]
+},
+"ATSF_WEXFORD_MO": {
+"name": "Wexford, Mo.",
+"p": [
+-94.388913,
+39.541777
+]
+},
+"ATSF_PLATTSBURG_MO": {
+"name": "Plattsburg, Mo.",
+"p": [
+-94.447168,
+39.567086
+]
+},
+"ATSF_SCEARCES_MO": {
+"name": "Scearces, Mo.",
+"p": [
+-94.502048,
+39.579845
+]
+},
+"ATSF_GOWER_MO": {
+"name": "Gower, Mo.",
+"p": [
+-94.59874,
+39.61197
+]
+},
+"ATSF_AGENCY_MO": {
+"name": "Agency, Mo.",
+"p": [
+-94.737569,
+39.646411
+]
+},
+"ATSF_B_C_JCT_MO": {
+"name": "B. C. Jct., Mo.",
+"p": [
+-94.792333,
+39.661833
+]
+},
+"ATSF_AJAX_MO": {
+"name": "Ajax, Mo.",
+"p": [
+-94.814724,
+39.705636
+]
+},
+"ATSF_ST_JOSEPH_MO": {
+"name": "St. Joseph, Mo.",
+"p": [
+-94.8521,
+39.7588
+]
+},
+"ATSF_SOUTH_ST_JOSEPH_KS": {
+"name": "South St. Joseph, Kan.",
+"p": [
+-94.866246,
+39.721065
+]
+},
+"ATSF_WINTHROP_KS": {
+"name": "Winthrop, Kan.",
+"p": [
+-95.114469,
+39.560147
+]
+},
+"ATSF_ATCHISON_U_D_KS": {
+"name": "Atchison (U. D.), Kan.",
+"p": [
+-95.121443,
+39.560249
+]
+},
+"ATSF_PARNELL_KS": {
+"name": "Parnell, Kan.",
+"p": [
+-95.206899,
+39.50509
+]
+},
+"ATSF_HAWTHORNE_KS": {
+"name": "Hawthorne, Kan.",
+"p": [
+-95.216824,
+39.474752
+]
+},
+"ATSF_CUMMINGS_KS": {
+"name": "Cummings, Kan.",
+"p": [
+-95.248786,
+39.46272
+]
+},
+"ATSF_NORTONVILLE_KS": {
+"name": "Nortonville, Kan.",
+"p": [
+-95.335288,
+39.417707
+]
+},
+"ATSF_VALLEY_FALLS_KS": {
+"name": "Valley Falls, Kan.",
+"p": [
+-95.455507,
+39.342938
+]
+},
+"ATSF_ROCK_CREEK_KS": {
+"name": "Rock Creek, Kan.",
+"p": [
+-95.541089,
+39.245712
+]
+},
+"ATSF_MERIDEN_KS": {
+"name": "Meriden, Kan.",
+"p": [
+-95.57271,
+39.190814
+]
+},
+"ATSF_WILDER_KS": {
+"name": "Wilder, Kan.",
+"p": [
+-94.879862,
+39.048537
+]
+},
+"ATSF_BONNER_SPRINGS_KS": {
+"name": "Bonner Springs, Kan.",
+"p": [
+-94.901659,
+39.059169
+]
+},
+"ATSF_EAST_FAIRMOUNT_KS": {
+"name": "East Fairmount, Kan.",
+"p": [
+-94.919238,
+39.192914
+]
+},
+"ATSF_LANSING_KS": {
+"name": "Lansing, Kan.",
+"p": [
+-94.899015,
+39.255808
+]
+},
+"ATSF_WADSWORTH_KS": {
+"name": "Wadsworth, Kan.",
+"p": [
+-94.899607,
+39.278742
+]
+},
+"ATSF_LEAVENWORTH_KS": {
+"name": "Leavenworth, Kan.",
+"p": [
+-94.922819,
+39.317492
+]
+},
+"ATSF_OLPE_KS": {
+"name": "Olpe, Kan.",
+"p": [
+-96.168445,
+38.260255
+]
+},
+"ATSF_MADISON_KS": {
+"name": "Madison, Kan.",
+"p": [
+-96.135916,
+38.139479
+]
+},
+"ATSF_M_D_JCT_KS": {
+"name": "M. D. Jct., Kan.",
+"p": [
+-96.109311,
+38.096169
+]
+},
+"ATSF_HAMILTON_KS": {
+"name": "Hamilton, Kan.",
+"p": [
+-96.164199,
+37.97983
+]
+},
+"ATSF_UTOPIA_KS": {
+"name": "Utopia, Kan.",
+"p": [
+-96.225552,
+37.899074
+]
+},
+"ATSF_EUREKA_KS": {
+"name": "Eureka, Kan.",
+"p": [
+-96.289156,
+37.824044
+]
+},
+"ATSF_CLIMAX_KS": {
+"name": "Climax, Kan.",
+"p": [
+-96.225317,
+37.721402
+]
+},
+"ATSF_SEVERY_KS": {
+"name": "Severy, Kan.",
+"p": [
+-96.225366,
+37.627499
+]
+},
+"ATSF_FIAT_KS": {
+"name": "Fiat, Kan.",
+"p": [
+-96.208325,
+37.548127
+]
+},
+"ATSF_HOWARD_KS": {
+"name": "Howard, Kan.",
+"p": [
+-96.264602,
+37.472555
+]
+},
+"ATSF_MOLINE_KS": {
+"name": "Moline, Kan.",
+"p": [
+-96.302037,
+37.360792
+]
+},
+"ATSF_VIRGIL_KS": {
+"name": "Virgil, Kan.",
+"p": [
+-96.014927,
+37.980473
+]
+},
+"ATSF_HILLTOP_KS": {
+"name": "Hilltop, Kan.",
+"p": [
+-96.043207,
+38.055533
+]
+},
+"ATSF_FREDONIA_KS": {
+"name": "Fredonia, Kan.",
+"p": [
+-95.832557,
+37.536027
+]
+},
+"ATSF_BENEDICT_KS": {
+"name": "Benedict, Kan.",
+"p": [
+-95.744742,
+37.629968
+]
+},
+"ATSF_REST_KS": {
+"name": "Rest, Kan.",
+"p": [
+-95.660296,
+37.652138
+]
+},
+"ATSF_VILAS_KS": {
+"name": "Vilas, Kan.",
+"p": [
+-95.585836,
+37.653097
+]
+},
+"ATSF_SHAW_KS": {
+"name": "Shaw, Kan.",
+"p": [
+-95.314239,
+37.597953
+]
+},
+"ATSF_ERIE_KS": {
+"name": "Erie, Kan.",
+"p": [
+-95.241383,
+37.576287
+]
+},
+"ATSF_WALNUT_KS": {
+"name": "Walnut, Kan.",
+"p": [
+-95.071253,
+37.599686
+]
+},
+"ATSF_BRAZILTON_KS": {
+"name": "Brazilton, Kan.",
+"p": [
+-94.957463,
+37.559076
+]
+},
+"ATSF_GIRARD_KS": {
+"name": "Girard, Kan.",
+"p": [
+-94.837617,
+37.51083
+]
+},
+"ATSF_FRONTENAC_KS": {
+"name": "Frontenac, Kan.",
+"p": [
+-94.689006,
+37.457117
+]
+},
+"ATSF_PITTSBURG_KS": {
+"name": "Pittsburg, Kan.",
+"p": [
+-94.699569,
+37.408812
+]
+},
+"ATSF_WILLIAMSBURG_KS": {
+"name": "Williamsburg, Kan.",
+"p": [
+-95.463461,
+38.47896
+]
+},
+"ATSF_AGRICOLA_KS": {
+"name": "Agricola, Kan.",
+"p": [
+-95.533902,
+38.419741
+]
+},
+"ATSF_WAVERLY_KS": {
+"name": "Waverly, Kan.",
+"p": [
+-95.60148,
+38.39202
+]
+},
+"ATSF_SHARPE_KS": {
+"name": "Sharpe, Kan.",
+"p": [
+-95.68706,
+38.278801
+]
+},
+"ATSF_BURLINGTON_KS": {
+"name": "Burlington, Kan.",
+"p": [
+-95.742446,
+38.190184
+]
+},
+"ATSF_GRIDLEY_KS": {
+"name": "Gridley, Kan.",
+"p": [
+-95.882458,
+38.096688
+]
+},
+"KCMO_OJINAGA_CH": {
+"name": "Ojinaga, Chih.",
+"p": [
+-104.383584,
+29.534159
+]
+},
+"KCMO_CHAPO_CH": {
+"name": "Chapo, Chih.",
+"p": [
+-104.358466,
+29.303307
+]
+},
+"KCMO_LA_MULA_CH": {
+"name": "La Mula, Chih.",
+"p": [
+-104.439851,
+29.211644
+]
+},
+"KCMO_LAGUNITAS_CH": {
+"name": "Lagunitas, Chih.",
+"p": [
+-104.529466,
+29.153953
+]
+},
+"KCMO_VOLCANES_CH": {
+"name": "Volcanes, Chih.",
+"p": [
+-104.68594,
+29.086729
+]
+},
+"KCMO_CHILICOTE_CH": {
+"name": "Chilicote, Chih.",
+"p": [
+-104.836052,
+28.99635
+]
+},
+"KCMO_PÚLPITO_CH": {
+"name": "Púlpito, Chih.",
+"p": [
+-105.049952,
+28.99237
+]
+},
+"KCMO_MARQUEZ_CH": {
+"name": "Marquez, Chih.",
+"p": [
+-105.115376,
+29.026016
+]
+},
+"KCMO_FALOMIR_CH": {
+"name": "Falomir, Chih.",
+"p": [
+-105.145441,
+29.066421
+]
+},
+"KCMO_PUEBLITO_CH": {
+"name": "Pueblito, Chih.",
+"p": [
+-105.159414,
+29.097676
+]
+},
+"KCMO_PICACHOS_CH": {
+"name": "Picachos, Chih.",
+"p": [
+-105.233878,
+29.137224
+]
+},
+"KCMO_SAN_SOSTENES_CH": {
+"name": "San Sostenes, Chih.",
+"p": [
+-105.33028,
+29.208858
+]
+},
+"KCMO_COLONIAS_CH": {
+"name": "Colonias, Chih.",
+"p": [
+-105.449923,
+29.222834
+]
+},
+"KCMO_ENCANTADA_CH": {
+"name": "Encantada, Chih.",
+"p": [
+-105.535498,
+29.192338
+]
+},
+"KCMO_TRANCAS_CH": {
+"name": "Trancas, Chih.",
+"p": [
+-105.656385,
+28.89641
+]
+},
+"KCMO_ALDAMA_CH": {
+"name": "Aldama, Chih.",
+"p": [
+-105.905328,
+28.832605
+]
+},
+"KCMO_BOSQUE_CH": {
+"name": "Bosque, Chih.",
+"p": [
+-105.923139,
+28.814212
+]
+},
+"KCMO_CALERA_CH": {
+"name": "Calera, Chih.",
+"p": [
+-105.941731,
+28.778101
+]
+},
+"KCMO_MÜLLER_CH": {
+"name": "Müller, Chih.",
+"p": [
+-105.980635,
+28.707892
+]
+},
+"KCMO_TABALAOPA_CH": {
+"name": "Tabalaopa, Chih.",
+"p": [
+-106.029914,
+28.637814
+]
+},
+"KCMO_CHIHUAHUA_CH": {
+"name": "Chihuahua, Chih.",
+"p": [
+-106.069721,
+28.61903
+]
+},
+"KCMO_LA_JUNTA_CH": {
+"name": "La Junta, Chih.",
+"p": [
+-107.330773,
+28.475023
+]
+},
+"KCMO_CARPIO_CH": {
+"name": "Carpio, Chih.",
+"p": [
+-107.381378,
+28.469459
+]
+},
+"KCMO_MIÑACA_CH": {
+"name": "Miñaca, Chih.",
+"p": [
+-107.426369,
+28.452028
+]
+},
+"KCMO_SAN_PEDRO_CH": {
+"name": "San Pedro, Chih.",
+"p": [
+-107.43139,
+28.372168
+]
+},
+"KCMO_GONZALES_CH": {
+"name": "Gonzales, Chih.",
+"p": [
+-107.435084,
+28.343727
+]
+},
+"KCMO_SAN_FRANCISCO_CH": {
+"name": "San Francisco, Chih.",
+"p": [
+-107.436006,
+28.309826
+]
+},
+"KCMO_TERRERO_CH": {
+"name": "Terrero, Chih.",
+"p": [
+-107.431346,
+28.269347
+]
+},
+"KCMO_VERGEL_CH": {
+"name": "Vergel, Chih.",
+"p": [
+-107.443395,
+28.236817
+]
+},
+"KCMO_SIGOYNA_CH": {
+"name": "Sigoyna, Chih.",
+"p": [
+-107.46851,
+28.161112
+]
+},
+"KCMO_PICHACHIC_CH": {
+"name": "Pichachic, Chih.",
+"p": [
+-107.463344,
+28.123129
+]
+},
+"KCMO_ATAROS_CH": {
+"name": "Ataros, Chih.",
+"p": [
+-107.470342,
+28.050726
+]
+},
+"KCMO_TREVIÑO_CH": {
+"name": "Treviño, Chih.",
+"p": [
+-107.53793,
+28.028262
+]
+},
+"KCMO_SAN_JUANITO_CH": {
+"name": "San Juanito, Chih.",
+"p": [
+-107.599666,
+27.970595
+]
+},
+"KCMO_YERBANIZ_CH": {
+"name": "Yerbaniz, Chih.",
+"p": [
+-107.594728,
+27.94811
+]
+},
+"KCMO_LA_LAJA_CH": {
+"name": "La Laja, Chih.",
+"p": [
+-107.59087,
+27.921437
+]
+},
+"KCMO_BABUREACHIC_CH": {
+"name": "Babureachic, Chih.",
+"p": [
+-107.58358,
+27.882217
+]
+},
+"KCMO_BOCOYNA_CH": {
+"name": "Bocoyna, Chih.",
+"p": [
+-107.585387,
+27.840837
+]
+},
+"KCMO_CREEL_CH": {
+"name": "Creel, Chih.",
+"p": [
+-107.634751,
+27.752516
+]
+},
+"KCMO_SAN_PEDRO_SI": {
+"name": "San Pedro, Sin.",
+"p": [
+-108.470717,
+26.521583
+]
+},
+"KCMO_HORNILLOS_SI": {
+"name": "Hornillos, Sin.",
+"p": [
+-108.503073,
+26.471207
+]
+},
+"KCMO_TETAROBA_SI": {
+"name": "Tetaroba, Sin.",
+"p": [
+-108.515228,
+26.42724
+]
+},
+"KCMO_EL_FUERTE_SI": {
+"name": "El Fuerte, Sin.",
+"p": [
+-108.59233,
+26.364523
+]
+},
+"KCMO_NOROTES_SI": {
+"name": "Norotes, Sin.",
+"p": [
+-108.70796,
+26.265423
+]
+},
+"KCMO_VEGA_SI": {
+"name": "Vega, Sin.",
+"p": [
+-108.734806,
+26.148917
+]
+},
+"SP_SAN_BLAS_SIN": {
+"name": "San Blas, Sin.",
+"p": [
+-108.765552,
+26.07987
+]
+},
+"KCMO_SUFRAGIO_SI": {
+"name": "Sufragio, Sin.",
+"p": [
+-108.795752,
+26.056636
+]
+},
+"KCMO_CHARAY_SI": {
+"name": "Charay, Sin.",
+"p": [
+-108.818738,
+26.017007
+]
+},
+"KCMO_CAÑAS_SI": {
+"name": "Cañas, Sin.",
+"p": [
+-108.860877,
+25.944239
+]
+},
+"KCMO_CONSTANCIA_SI": {
+"name": "Constancia, Sin.",
+"p": [
+-108.882033,
+25.907624
+]
+},
+"KCMO_CERRILLOS_SI": {
+"name": "Cerrillos, Sin.",
+"p": [
+-108.912669,
+25.854703
+]
+},
+"KCMO_EMPALME_MOCHIS_SI": {
+"name": "Empalme Mochis, Sin.",
+"p": [
+-108.963655,
+25.76636
+]
+},
+"KCMO_LOS_MOCHIS_SI": {
+"name": "Los Mochis, Sin.",
+"p": [
+-108.966873,
+25.760775
+]
+},
+"KCMO_CASE_SI": {
+"name": "Case, Sin.",
+"p": [
+-108.982928,
+25.732923
+]
+},
+"KCMO_VIZNAGA_SI": {
+"name": "Viznaga, Sin.",
+"p": [
+-109.012001,
+25.682468
+]
+},
+"KCMO_TOPOLOBAMPO_SI": {
+"name": "Topolobampo, Sin.",
+"p": [
+-109.060792,
+25.589555
+]
+},
+"ATSF_HARVEYVILLE_KS": {
+"name": "Harveyville, Kan.",
+"p": [
+-95.959167,
+38.792175
+]
+},
+"ATSF_ESKRIDGE_KS": {
+"name": "Eskridge, Kan.",
+"p": [
+-96.107544,
+38.861137
+]
+},
+"ATSF_HESSDALE_KS": {
+"name": "Hessdale, Kan.",
+"p": [
+-96.208972,
+38.912573
+]
+},
+"ATSF_ALMA_KS": {
+"name": "Alma, Kan.",
+"p": [
+-96.282489,
+39.015159
+]
+},
+"ATSF_SIBLEYVILLE_KS": {
+"name": "Sibleyville, Kan.",
+"p": [
+-95.197781,
+38.887271
+]
+},
+"ATSF_VINLAND_KS": {
+"name": "Vinland, Kan.",
+"p": [
+-95.184286,
+38.841905
+]
+},
+"ATSF_BALDWIN_KS": {
+"name": "Baldwin, Kan.",
+"p": [
+-95.200712,
+38.775147
+]
+},
+"ATSF_COFFEYVILLE_KS": {
+"name": "Coffeyville, Kan.",
+"p": [
+-95.613405,
+37.037175
+]
+},
+"ATSF_LIBERTY_KS": {
+"name": "Liberty, Kan.",
+"p": [
+-95.593731,
+37.156254
+]
+},
+"ATSF_ELK_CITY_KS": {
+"name": "Elk City, Kan.",
+"p": [
+-95.907863,
+37.29615
+]
+},
+"ATSF_OAK_VALLEY_KS": {
+"name": "Oak Valley, Kan.",
+"p": [
+-96.007548,
+37.342524
+]
+},
+"ATSF_LONGTON_KS": {
+"name": "Longton, Kan.",
+"p": [
+-96.087102,
+37.380121
+]
+},
+"ATSF_ELK_FALLS_KS": {
+"name": "Elk Falls, Kan.",
+"p": [
+-96.186637,
+37.367145
+]
+},
+"ATSF_GRENOLA_KS": {
+"name": "Grenola, Kan.",
+"p": [
+-96.449975,
+37.348284
+]
+},
+"ATSF_GRAND_SUMMIT_KS": {
+"name": "Grand Summit, Kan.",
+"p": [
+-96.546642,
+37.367727
+]
+},
+"ATSF_CAMBRIDGE_KS": {
+"name": "Cambridge, Kan.",
+"p": [
+-96.664314,
+37.316432
+]
+},
+"ATSF_BURDEN_KS": {
+"name": "Burden, Kan.",
+"p": [
+-96.753953,
+37.31302
+]
+},
+"ATSF_NEW_SALEM_KS": {
+"name": "New Salem, Kan.",
+"p": [
+-96.894671,
+37.310546
+]
+},
+"ATSF_WINFIELD_MAIN_ST_KS": {
+"name": "Winfield (Main St.), Kan.",
+"p": [
+-96.995811,
+37.244291
+]
+},
+"ATSF_UDALL_KS": {
+"name": "Udall, Kan.",
+"p": [
+-97.115415,
+37.386794
+]
+},
+"ATSF_DERBY_KS": {
+"name": "Derby, Kan.",
+"p": [
+-97.270553,
+37.540248
+]
+},
+"ATSF_PLYMOUTH_KS": {
+"name": "Plymouth, Kan.",
+"p": [
+-96.330548,
+38.405647
+]
+},
+"ATSF_ELLINOR_KS": {
+"name": "Ellinor, Kan.",
+"p": [
+-96.425463,
+38.394173
+]
+},
+"ATSF_GLADSTONE_KS": {
+"name": "Gladstone, Kan.",
+"p": [
+-96.488683,
+38.355922
+]
+},
+"ATSF_BAZAR_KS": {
+"name": "Bazar, Kan.",
+"p": [
+-96.533211,
+38.270363
+]
+},
+"ATSF_MATFIELD_GREEN_KS": {
+"name": "Matfield Green, Kan.",
+"p": [
+-96.564126,
+38.159395
+]
+},
+"ATSF_CASSODAY_KS": {
+"name": "Cassoday, Kan.",
+"p": [
+-96.639353,
+38.036748
+]
+},
+"ATSF_AIKMAN_KS": {
+"name": "Aikman, Kan.",
+"p": [
+-96.68446,
+37.986454
+]
+},
+"ATSF_CHELSEA_KS": {
+"name": "Chelsea, Kan.",
+"p": [
+-96.790448,
+37.91474
+]
+},
+"ATSF_EL_DORADO_KS": {
+"name": "El Dorado, Kan.",
+"p": [
+-96.849281,
+37.810296
+]
+},
+"ATSF_VANORA_KS": {
+"name": "Vanora, Kan.",
+"p": [
+-96.883645,
+37.769979
+]
+},
+"ATSF_AUGUSTA_KS": {
+"name": "Augusta, Kan.",
+"p": [
+-96.972658,
+37.678483
+]
+},
+"ATSF_GORDON_KS": {
+"name": "Gordon, Kan.",
+"p": [
+-96.993541,
+37.590007
+]
+},
+"ATSF_DOUGLASS_KS": {
+"name": "Douglass, Kan.",
+"p": [
+-97.008996,
+37.518772
+]
+},
+"ATSF_ROCK_KS": {
+"name": "Rock, Kan.",
+"p": [
+-97.010816,
+37.439819
+]
+},
+"ATSF_AKRON_KS": {
+"name": "Akron, Kan.",
+"p": [
+-97.020656,
+37.350241
+]
+},
+"ATSF_WINFIELD_KS": {
+"name": "Winfield, Kan.",
+"p": [
+-96.995811,
+37.244291
+]
+},
+"ATSF_HYMER_KS": {
+"name": "Hymer, Kan.",
+"p": [
+-96.687637,
+38.486027
+]
+},
+"ATSF_DIAMOND_SPRINGS_KS": {
+"name": "Diamond Springs, Kan.",
+"p": [
+-96.744004,
+38.556952
+]
+},
+"ATSF_BURDICK_KS": {
+"name": "Burdick, Kan.",
+"p": [
+-96.844188,
+38.561156
+]
+},
+"ATSF_LOST_SPRINGS_KS": {
+"name": "Lost Springs, Kan.",
+"p": [
+-96.96037,
+38.569657
+]
+},
+"ATSF_HOPE_KS": {
+"name": "Hope, Kan.",
+"p": [
+-97.083303,
+38.689033
+]
+},
+"ATSF_NAVARRE_KS": {
+"name": "Navarre, Kan.",
+"p": [
+-97.101102,
+38.793151
+]
+},
+"ATSF_ENTERPRISE_KS": {
+"name": "Enterprise, Kan.",
+"p": [
+-97.11498,
+38.902724
+]
+},
+"ATSF_ABILENE_KS": {
+"name": "Abilene, Kan.",
+"p": [
+-97.21376,
+38.913279
+]
+},
+"ATSF_TALMAGE_KS": {
+"name": "Talmage, Kan.",
+"p": [
+-97.261346,
+39.025607
+]
+},
+"ATSF_MANCHESTER_KS": {
+"name": "Manchester, Kan.",
+"p": [
+-97.324341,
+39.094594
+]
+},
+"ATSF_LONGFORD_KS": {
+"name": "Longford, Kan.",
+"p": [
+-97.331523,
+39.171865
+]
+},
+"ATSF_OAK_HILL_KS": {
+"name": "Oak Hill, Kan.",
+"p": [
+-97.340024,
+39.247236
+]
+},
+"ATSF_MILTONVALE_KS": {
+"name": "Miltonvale, Kan.",
+"p": [
+-97.446551,
+39.346897
+]
+},
+"ATSF_AURORA_KS": {
+"name": "Aurora, Kan.",
+"p": [
+-97.53405,
+39.453049
+]
+},
+"ATSF_CONCORDIA_KS": {
+"name": "Concordia, Kan.",
+"p": [
+-97.662928,
+39.574225
+]
+},
+"ATSF_KACKLEY_KS": {
+"name": "Kackley, Kan.",
+"p": [
+-97.852597,
+39.69947
+]
+},
+"ATSF_COURTLAND_KS": {
+"name": "Courtland, Kan.",
+"p": [
+-97.897456,
+39.776272
+]
+},
+"ATSF_LOVEWELL_KS": {
+"name": "Lovewell, Kan.",
+"p": [
+-97.975463,
+39.862614
+]
+},
+"ATSF_WEBBER_KS": {
+"name": "Webber, Kan.",
+"p": [
+-98.0299,
+39.926968
+]
+},
+"ATSF_SUPERIOR_NE": {
+"name": "Superior, Nebr.",
+"p": [
+-98.057241,
+40.016829
+]
+},
+"ATSF_SOUTH_HAVEN_KS": {
+"name": "South Haven, Kan.",
+"p": [
+-97.404229,
+37.049997
+]
+},
+"ATSF_DRURY_KS": {
+"name": "Drury, Kan.",
+"p": [
+-97.500144,
+37.047978
+]
+},
+"ATSF_CALDWELL_KS": {
+"name": "Caldwell, Kan.",
+"p": [
+-97.624659,
+37.045241
+]
+},
+"ATSF_JOHNSTONS_KS": {
+"name": "Johnstons, Kan.",
+"p": [
+-97.687324,
+37.054942
+]
+},
+"ATSF_DOSTER_KS": {
+"name": "Doster, Kan.",
+"p": [
+-97.728559,
+37.061305
+]
+},
+"ATSF_METCALF_KS": {
+"name": "Metcalf, Kan.",
+"p": [
+-97.794549,
+37.071458
+]
+},
+"ATSF_BLUFF_CITY_KS": {
+"name": "Bluff City, Kan.",
+"p": [
+-97.875412,
+37.083846
+]
+},
+"ATSF_ANTHONY_KS": {
+"name": "Anthony, Kan.",
+"p": [
+-98.036759,
+37.154187
+]
+},
+"ATSF_GEUDA_SPRINGS_KS": {
+"name": "Geuda Springs, Kan.",
+"p": [
+-97.179504,
+37.08093
+]
+},
+"ATSF_ASHTON_KS": {
+"name": "Ashton, Kan.",
+"p": [
+-97.256097,
+37.070437
+]
+},
+"ATSF_PORTLAND_KS": {
+"name": "Portland, Kan.",
+"p": [
+-97.317688,
+37.061962
+]
+},
+"ATSF_SCHULTE_KS": {
+"name": "Schulte, Kan.",
+"p": [
+-97.471434,
+37.619881
+]
+},
+"ATSF_CLONMEL_KS": {
+"name": "Clonmel, Kan.",
+"p": [
+-97.555496,
+37.561869
+]
+},
+"ATSF_VIOLA_KS": {
+"name": "Viola, Kan.",
+"p": [
+-97.648199,
+37.484007
+]
+},
+"ATSF_ANNESS_KS": {
+"name": "Anness, Kan.",
+"p": [
+-97.733194,
+37.481635
+]
+},
+"ATSF_NORWICH_KS": {
+"name": "Norwich, Kan.",
+"p": [
+-97.851274,
+37.460785
+]
+},
+"ATSF_ADAMS_KS": {
+"name": "Adams, Kan.",
+"p": [
+-97.981453,
+37.455998
+]
+},
+"ATSF_RAGO_KS": {
+"name": "Rago, Kan.",
+"p": [
+-98.081552,
+37.44734
+]
+},
+"ATSF_SPIVEY_KS": {
+"name": "Spivey, Kan.",
+"p": [
+-98.165332,
+37.444372
+]
+},
+"ATSF_ZENDA_KS": {
+"name": "Zenda, Kan.",
+"p": [
+-98.285377,
+37.445905
+]
+},
+"ATSF_NASHVILLE_KS": {
+"name": "Nashville, Kan.",
+"p": [
+-98.423956,
+37.44149
+]
+},
+"ATSF_ISABEL_KS": {
+"name": "Isabel, Kan.",
+"p": [
+-98.551711,
+37.466801
+]
+},
+"ATSF_SAWYER_KS": {
+"name": "Sawyer, Kan.",
+"p": [
+-98.681399,
+37.497118
+]
+},
+"ATSF_COATS_KS": {
+"name": "Coats, Kan.",
+"p": [
+-98.82502,
+37.510279
+]
+},
+"ATSF_SPRINGVALE_KS": {
+"name": "Springvale, Kan.",
+"p": [
+-98.944897,
+37.511822
+]
+},
+"ATSF_CROFTS_KS": {
+"name": "Crofts, Kan.",
+"p": [
+-98.994014,
+37.503554
+]
+},
+"ATSF_BELVIDERE_KS": {
+"name": "Belvidere, Kan.",
+"p": [
+-99.077977,
+37.450454
+]
+},
+"ATSF_WILMORE_KS": {
+"name": "Wilmore, Kan.",
+"p": [
+-99.210134,
+37.335745
+]
+},
+"ATSF_COLDWATER_KS": {
+"name": "Coldwater, Kan.",
+"p": [
+-99.326206,
+37.266945
+]
+},
+"ATSF_PROTECTION_KS": {
+"name": "Protection, Kan.",
+"p": [
+-99.481069,
+37.20587
+]
+},
+"ATSF_SITKA_KS": {
+"name": "Sitka, Kan.",
+"p": [
+-99.647446,
+37.174453
+]
+},
+"ATSF_ASHLAND_KS": {
+"name": "Ashland, Kan.",
+"p": [
+-99.758405,
+37.177995
+]
+},
+"ATSF_ACRES_KS": {
+"name": "Acres, Kan.",
+"p": [
+-99.872377,
+37.111685
+]
+},
+"ATSF_ENGLEWOOD_KS": {
+"name": "Englewood, Kan.",
+"p": [
+-99.971176,
+37.044575
+]
+},
+"ATSF_GODDARD_KS": {
+"name": "Goddard, Kan.",
+"p": [
+-97.585544,
+37.656853
+]
+},
+"ATSF_CHENEY_KS": {
+"name": "Cheney, Kan.",
+"p": [
+-97.782438,
+37.626623
+]
+},
+"ATSF_MURDOCK_KS": {
+"name": "Murdock, Kan.",
+"p": [
+-97.933255,
+37.608463
+]
+},
+"ATSF_KINGMAN_KS": {
+"name": "Kingman, Kan.",
+"p": [
+-98.114006,
+37.64153
+]
+},
+"ATSF_CUNNINGHAM_KS": {
+"name": "Cunningham, Kan.",
+"p": [
+-98.431647,
+37.644049
+]
+},
+"ATSF_PRATT_KS": {
+"name": "Pratt, Kan.",
+"p": [
+-98.735623,
+37.636596
+]
+},
+"ATSF_DARLOW_KS": {
+"name": "Darlow, Kan.",
+"p": [
+-97.949685,
+37.939672
+]
+},
+"ATSF_CASTLETON_KS": {
+"name": "Castleton, Kan.",
+"p": [
+-97.968982,
+37.866446
+]
+},
+"ATSF_PRETTY_PRAIRIE_KS": {
+"name": "Pretty Prairie, Kan.",
+"p": [
+-98.019068,
+37.779658
+]
+},
+"ATSF_VARNER_KS": {
+"name": "Varner, Kan.",
+"p": [
+-98.035063,
+37.719328
+]
+},
+"ATSF_CARVEL_KS": {
+"name": "Carvel, Kan.",
+"p": [
+-98.129748,
+37.553001
+]
+},
+"ATSF_BASIL_KS": {
+"name": "Basil, Kan.",
+"p": [
+-98.090292,
+37.513954
+]
+},
+"ATSF_DUQUOIN_KS": {
+"name": "Duquoin, Kan.",
+"p": [
+-98.073189,
+37.380529
+]
+},
+"ATSF_MANCHESTER_OK": {
+"name": "Manchester, Okla.",
+"p": [
+-98.034242,
+36.997332
+]
+},
+"ATSF_GIBBON_OK": {
+"name": "Gibbon, Okla.",
+"p": [
+-97.980242,
+36.940032
+]
+},
+"ATSF_WAKITA_OK": {
+"name": "Wakita, Okla.",
+"p": [
+-97.921183,
+36.884849
+]
+},
+"ATSF_CLYDE_OK": {
+"name": "Clyde, Okla.",
+"p": [
+-97.818374,
+36.845571
+]
+},
+"ATSF_MEDFORD_OK": {
+"name": "Medford, Okla.",
+"p": [
+-97.732405,
+36.810479
+]
+},
+"ATSF_NUMA_OK": {
+"name": "Numa, Okla.",
+"p": [
+-97.601854,
+36.803439
+]
+},
+"ATSF_DEER_CREEK_OK": {
+"name": "Deer Creek, Okla.",
+"p": [
+-97.516324,
+36.803518
+]
+},
+"ATSF_NARDIN_OK": {
+"name": "Nardin, Okla.",
+"p": [
+-97.445259,
+36.803652
+]
+},
+"ATSF_BLACKWELL_OK": {
+"name": "Blackwell, Okla.",
+"p": [
+-97.288006,
+36.803735
+]
+},
+"ATSF_AUTWINE_OK": {
+"name": "Autwine, Okla.",
+"p": [
+-97.230495,
+36.722707
+]
+},
+"ATSF_BODOCK_OK": {
+"name": "Bodock, Okla.",
+"p": [
+-97.160524,
+36.71713
+]
+},
+"ATSF_PONCA_CITY_OK": {
+"name": "Ponca City, Okla.",
+"p": [
+-97.084854,
+36.706853
+]
+},
+"ATSF_MCKINLEY_OK": {
+"name": "McKinley, Okla.",
+"p": [
+-98.909798,
+36.6405
+]
+},
+"ATSF_BRACE_OK": {
+"name": "Brace, Okla.",
+"p": [
+-98.982869,
+36.698433
+]
+},
+"ATSF_FAIR_VALLEY_OK": {
+"name": "Fair Valley, Okla.",
+"p": [
+-99.027174,
+36.735443
+]
+},
+"ATSF_FREEDOM_OK": {
+"name": "Freedom, Okla.",
+"p": [
+-99.114516,
+36.767513
+]
+},
+"ATSF_EDITH_OK": {
+"name": "Edith, Okla.",
+"p": [
+-99.21229,
+36.802781
+]
+},
+"ATSF_SALT_SPRINGS_OK": {
+"name": "Salt Springs, Okla.",
+"p": [
+-99.307024,
+36.779125
+]
+},
+"ATSF_LOVEDALE_OK": {
+"name": "Lovedale, Okla.",
+"p": [
+-99.391481,
+36.769002
+]
+},
+"ATSF_SELMAN_OK": {
+"name": "Selman, Okla.",
+"p": [
+-99.491124,
+36.80525
+]
+},
+"ATSF_BUFFALO_OK": {
+"name": "Buffalo, Okla.",
+"p": [
+-99.62687,
+36.832918
+]
+},
+"ATSF_HEIZER_KS": {
+"name": "Heizer, Kan.",
+"p": [
+-98.887747,
+38.421063
+]
+},
+"ATSF_ALBERT_KS": {
+"name": "Albert, Kan.",
+"p": [
+-99.011299,
+38.455643
+]
+},
+"ATSF_SHAFFER_KS": {
+"name": "Shaffer, Kan.",
+"p": [
+-99.088964,
+38.471222
+]
+},
+"ATSF_TIMKEN_KS": {
+"name": "Timken, Kan.",
+"p": [
+-99.175436,
+38.47323
+]
+},
+"ATSF_RUSH_CENTER_KS": {
+"name": "Rush Center, Kan.",
+"p": [
+-99.317109,
+38.466968
+]
+},
+"ATSF_NEKOMA_KS": {
+"name": "Nekoma, Kan.",
+"p": [
+-99.444435,
+38.472257
+]
+},
+"ATSF_ALEXANDER_KS": {
+"name": "Alexander, Kan.",
+"p": [
+-99.555447,
+38.46728
+]
+},
+"ATSF_BAZINE_KS": {
+"name": "Bazine, Kan.",
+"p": [
+-99.694649,
+38.44483
+]
+},
+"ATSF_NESS_CITY_KS": {
+"name": "Ness City, Kan.",
+"p": [
+-99.906511,
+38.451654
+]
+},
+"ATSF_LAIRD_KS": {
+"name": "Laird, Kan.",
+"p": [
+-100.057483,
+38.447439
+]
+},
+"ATSF_BEELER_KS": {
+"name": "Beeler, Kan.",
+"p": [
+-100.198946,
+38.441864
+]
+},
+"ATSF_ALAMOTA_KS": {
+"name": "Alamota, Kan.",
+"p": [
+-100.314213,
+38.460216
+]
+},
+"ATSF_DIGHTON_KS": {
+"name": "Dighton, Kan.",
+"p": [
+-100.467765,
+38.486271
+]
+},
+"ATSF_AMY_KS": {
+"name": "Amy, Kan.",
+"p": [
+-100.607048,
+38.483228
+]
+},
+"ATSF_GRIGSTON_KS": {
+"name": "Grigston, Kan.",
+"p": [
+-100.724427,
+38.485157
+]
+},
+"ATSF_SCOTT_CITY_KS": {
+"name": "Scott City, Kan.",
+"p": [
+-100.911962,
+38.483019
+]
+},
+"ATSF_SHALLOW_WATER_KS": {
+"name": "Shallow Water, Kan.",
+"p": [
+-100.915005,
+38.365995
+]
+},
+"ATSF_FRIEND_KS": {
+"name": "Friend, Kan.",
+"p": [
+-100.911372,
+38.256235
+]
+},
+"ATSF_TENNIS_KS": {
+"name": "Tennis, Kan.",
+"p": [
+-100.911133,
+38.162181
+]
+},
+"ATSF_ALFALFA_KS": {
+"name": "Alfalfa, Kan.",
+"p": [
+-100.911012,
+38.07229
+]
+},
+"ATSF_GILLESPIE_KS": {
+"name": "Gillespie, Kan.",
+"p": [
+-100.892512,
+38.037232
+]
+},
+"ATSF_VINE_CREEK_KS": {
+"name": "Vine Creek, Kan.",
+"p": [
+-97.416943,
+39.117563
+]
+},
+"ATSF_WELLS_KS": {
+"name": "Wells, Kan.",
+"p": [
+-97.55279,
+39.138782
+]
+},
+"ATSF_MINNEAPOLIS_KS": {
+"name": "Minneapolis, Kan.",
+"p": [
+-97.712729,
+39.12395
+]
+},
+"ATSF_ADA_KS": {
+"name": "Ada, Kan.",
+"p": [
+-97.893357,
+39.15007
+]
+},
+"ATSF_MILO_KS": {
+"name": "Milo, Kan.",
+"p": [
+-97.971058,
+39.169435
+]
+},
+"ATSF_BARNARD_KS": {
+"name": "Barnard, Kan.",
+"p": [
+-98.049035,
+39.189285
+]
+},
+"ATSF_MARION_KS": {
+"name": "Marion, Kan.",
+"p": [
+-97.019796,
+38.346243
+]
+},
+"ATSF_CANADA_KS": {
+"name": "Canada, Kan.",
+"p": [
+-97.109808,
+38.355375
+]
+},
+"ATSF_HILLSBORO_KS": {
+"name": "Hillsboro, Kan.",
+"p": [
+-97.205236,
+38.355275
+]
+},
+"ATSF_LEHIGH_KS": {
+"name": "Lehigh, Kan.",
+"p": [
+-97.302647,
+38.370394
+]
+},
+"ATSF_CANTON_KS": {
+"name": "Canton, Kan.",
+"p": [
+-97.428079,
+38.384274
+]
+},
+"ATSF_GALVA_KS": {
+"name": "Galva, Kan.",
+"p": [
+-97.533012,
+38.384178
+]
+},
+"ATSF_MCPHERSON_KS": {
+"name": "McPherson, Kan.",
+"p": [
+-97.663647,
+38.372545
+]
+},
+"ATSF_CONWAY_KS": {
+"name": "Conway, Kan.",
+"p": [
+-97.782575,
+38.368243
+]
+},
+"ATSF_WINDOM_KS": {
+"name": "Windom, Kan.",
+"p": [
+-97.908564,
+38.384753
+]
+},
+"ATSF_LITTLE_RIVER_KS": {
+"name": "Little River, Kan.",
+"p": [
+-98.01024,
+38.401138
+]
+},
+"ATSF_MITCHELL_KS": {
+"name": "Mitchell, Kan.",
+"p": [
+-98.099462,
+38.383293
+]
+},
+"ATSF_LYONS_KS": {
+"name": "Lyons, Kan.",
+"p": [
+-98.202287,
+38.351371
+]
+},
+"ATSF_CHASE_KS": {
+"name": "Chase, Kan.",
+"p": [
+-98.348837,
+38.351715
+]
+},
+"ATSF_SHARON_KS": {
+"name": "Sharon, Kan.",
+"p": [
+-98.415432,
+37.246546
+]
+},
+"ATSF_PIXLEY_KS": {
+"name": "Pixley, Kan.",
+"p": [
+-98.507212,
+37.251321
+]
+},
+"ATSF_MEDICINE_LODGE_KS": {
+"name": "Medicine Lodge, Kan.",
+"p": [
+-98.582504,
+37.278081
+]
+},
+"ATSF_LAKE_CITY_KS": {
+"name": "Lake City, Kan.",
+"p": [
+-98.813959,
+37.353214
+]
+},
+"ATSF_SUN_CITY_KS": {
+"name": "Sun City, Kan.",
+"p": [
+-98.910937,
+37.377856
+]
+},
+"ATSF_GENESEO_KS": {
+"name": "Geneseo, Kan.",
+"p": [
+-98.156672,
+38.519602
+]
+},
+"ATSF_LORRAINE_KS": {
+"name": "Lorraine, Kan.",
+"p": [
+-98.312061,
+38.565755
+]
+},
+"ATSF_HOLYROOD_KS": {
+"name": "Holyrood, Kan.",
+"p": [
+-98.410948,
+38.587804
+]
+},
+"ATSF_HITSCHMANN_KS": {
+"name": "Hitschmann, Kan.",
+"p": [
+-98.581992,
+38.625475
+]
+},
+"ATSF_BEAVER_KS": {
+"name": "Beaver, Kan.",
+"p": [
+-98.667764,
+38.638123
+]
+},
+"ATSF_SUSANK_KS": {
+"name": "Susank, Kan.",
+"p": [
+-98.775064,
+38.63951
+]
+},
+"ATSF_STICKNEY_KS": {
+"name": "Stickney, Kan.",
+"p": [
+-98.827844,
+38.638132
+]
+},
+"ATSF_MILLARD_KS": {
+"name": "Millard, Kan.",
+"p": [
+-98.88416,
+38.638025
+]
+},
+"ATSF_GALATIA_KS": {
+"name": "Galatia, Kan.",
+"p": [
+-98.957684,
+38.638449
+]
+},
+"ATSF_SAND_SPRINGS_KS": {
+"name": "Sand Springs, Kan.",
+"p": [
+-97.284633,
+38.906757
+]
+},
+"ATSF_SOLOMON_KS": {
+"name": "Solomon, Kan.",
+"p": [
+-97.370926,
+38.916862
+]
+},
+"ATSF_SALINA_KS": {
+"name": "Salina, Kan.",
+"p": [
+-97.613326,
+38.847847
+]
+},
+"ATSF_HEDVILLE_KS": {
+"name": "Hedville, Kan.",
+"p": [
+-97.759028,
+38.863662
+]
+},
+"ATSF_GLENDALE_KS": {
+"name": "Glendale, Kan.",
+"p": [
+-97.872391,
+38.896377
+]
+},
+"ATSF_JUNIATA_KS": {
+"name": "Juniata, Kan.",
+"p": [
+-97.96327,
+38.915226
+]
+},
+"ATSF_WESTFALL_KS": {
+"name": "Westfall, Kan.",
+"p": [
+-98.010531,
+38.928508
+]
+},
+"ATSF_EDALGO_KS": {
+"name": "Edalgo, Kan.",
+"p": [
+-98.04525,
+38.970185
+]
+},
+"ATSF_LINCOLN_CENTER_KS": {
+"name": "Lincoln Center, Kan.",
+"p": [
+-98.154262,
+39.039353
+]
+},
+"ATSF_DENMARK_KS": {
+"name": "Denmark, Kan.",
+"p": [
+-98.286483,
+39.088789
+]
+},
+"ATSF_ASH_GROVE_KS": {
+"name": "Ash Grove, Kan.",
+"p": [
+-98.360931,
+39.159749
+]
+},
+"ATSF_HUNTER_KS": {
+"name": "Hunter, Kan.",
+"p": [
+-98.396397,
+39.233011
+]
+},
+"ATSF_TIPTON_KS": {
+"name": "Tipton, Kan.",
+"p": [
+-98.466527,
+39.341059
+]
+},
+"ATSF_OSBORNE_KS": {
+"name": "Osborne, Kan.",
+"p": [
+-98.689513,
+39.439117
+]
+},
+"ATSF_ROZEL_KS": {
+"name": "Rozel, Kan.",
+"p": [
+-99.398672,
+38.193837
+]
+},
+"ATSF_BURDETT_KS": {
+"name": "Burdett, Kan.",
+"p": [
+-99.524966,
+38.192268
+]
+},
+"ATSF_OLNEY_KS": {
+"name": "Olney, Kan.",
+"p": [
+-99.713303,
+38.121574
+]
+},
+"ATSF_JETMORE_KS": {
+"name": "Jetmore, Kan.",
+"p": [
+-99.895532,
+38.077059
+]
+},
+"ATSF_HULAH_OK": {
+"name": "Hulah, Okla.",
+"p": [
+-96.028875,
+36.928095
+]
+},
+"ATSF_BIGHEART_KS": {
+"name": "Bigheart, Kan.",
+"p": [
+-96.220955,
+36.852728
+]
+},
+"ATSF_PAWHUSKA_OK": {
+"name": "Pawhuska, Okla.",
+"p": [
+-96.330542,
+36.668259
+]
+},
+"ATSF_RALSTON_OK": {
+"name": "Ralston, Okla.",
+"p": [
+-96.732838,
+36.504485
+]
+},
+"ATSF_MONTEZUMA_KS": {
+"name": "Montezuma, Kan.",
+"p": [
+-100.444509,
+37.599336
+]
+},
+"ATSF_SUBLETTE_KS": {
+"name": "Sublette, Kan.",
+"p": [
+-100.844303,
+37.483745
+]
+},
+"ATSF_SATANTA_KS": {
+"name": "Satanta, Kan.",
+"p": [
+-100.975778,
+37.444752
+]
+},
+"ATSF_HUGOTON_KS": {
+"name": "Hugoton, Kan.",
+"p": [
+-101.34865,
+37.190042
+]
+},
+"ATSF_ROLLA_KS": {
+"name": "Rolla, Kan.",
+"p": [
+-101.623525,
+37.123855
+]
+},
+"ATSF_ELKHART_KS": {
+"name": "Elkhart, Kan.",
+"p": [
+-101.888617,
+37.00653
+]
+},
+"ATSF_STURGIS_OK": {
+"name": "Sturgis, Okla.",
+"p": [
+-102.065448,
+36.896655
+]
+},
+"ATSF_KEYES_OK": {
+"name": "Keyes, Okla.",
+"p": [
+-102.247339,
+36.814381
+]
+},
+"ATSF_BOISE_CITY_OK": {
+"name": "Boise City, Okla.",
+"p": [
+-102.508006,
+36.71958
+]
+},
+"ATSF_ULYSSES_KS": {
+"name": "Ulysses, Kan.",
+"p": [
+-101.353765,
+37.579323
+]
+},
+"ATSF_BIGBOW_KS": {
+"name": "Bigbow, Kan.",
+"p": [
+-101.556052,
+37.562292
+]
+},
+"ATSF_JOHNSON_KS": {
+"name": "Johnson, Kan.",
+"p": [
+-101.750443,
+37.562329
+]
+},
+"ATSF_MANTER_KS": {
+"name": "Manter, Kan.",
+"p": [
+-101.883655,
+37.522562
+]
+},
+"ATSF_BARTLETT_CO": {
+"name": "Bartlett, Colo.",
+"p": [
+-102.144385,
+37.434574
+]
+},
+"ATSF_WALSH_CO": {
+"name": "Walsh, Colo.",
+"p": [
+-102.279655,
+37.3896
+]
+},
+"ATSF_VILAS_CO": {
+"name": "Vilas, Colo.",
+"p": [
+-102.451832,
+37.380456
+]
+},
+"ATSF_SPRINGFIELD_CO": {
+"name": "Springfield, Colo.",
+"p": [
+-102.613628,
+37.39804
+]
+},
+"ATSF_PRITCHETT_CO": {
+"name": "Pritchett, Colo.",
+"p": [
+-102.868057,
+37.36504
+]
+},
+"ATSF_MILLWOOD_CO": {
+"name": "Millwood, Colo.",
+"p": [
+-102.200571,
+38.102077
+]
+},
+"ATSF_HARTMAN_CO": {
+"name": "Hartman, Colo.",
+"p": [
+-102.220233,
+38.122181
+]
+},
+"ATSF_WARWICK_CO": {
+"name": "Warwick, Colo.",
+"p": [
+-102.275233,
+38.124695
+]
+},
+"ATSF_BRISTOL_CO": {
+"name": "Bristol, Colo.",
+"p": [
+-102.310297,
+38.122096
+]
+},
+"ATSF_PARRISH_CO": {
+"name": "Parrish, Colo.",
+"p": [
+-102.3857,
+38.121762
+]
+},
+"ATSF_GOODALE_CO": {
+"name": "Goodale, Colo.",
+"p": [
+-102.435083,
+38.117945
+]
+},
+"ATSF_KARL_CO": {
+"name": "Karl, Colo.",
+"p": [
+-102.519982,
+38.138877
+]
+},
+"ATSF_CHANNING_CO": {
+"name": "Channing, Colo.",
+"p": [
+-102.547471,
+38.143368
+]
+},
+"ATSF_WILSON_JCT_CO": {
+"name": "Wilson Jct., Colo.",
+"p": [
+-102.61169,
+38.150036
+]
+},
+"ATSF_SUGAR_CO": {
+"name": "Sugar, Colo.",
+"p": [
+-102.668163,
+38.150351
+]
+},
+"ATSF_WILEY_CO": {
+"name": "Wiley, Colo.",
+"p": [
+-102.718041,
+38.150467
+]
+},
+"ATSF_KEESEE_CO": {
+"name": "Keesee, Colo.",
+"p": [
+-102.775995,
+38.136554
+]
+},
+"ATSF_MCCLAVE_CO": {
+"name": "McClave, Colo.",
+"p": [
+-102.84769,
+38.135714
+]
+},
+"ATSF_LUBERS_CO": {
+"name": "Lubers, Colo.",
+"p": [
+-102.924487,
+38.128689
+]
+},
+"ATSF_HASTY_CO": {
+"name": "Hasty, Colo.",
+"p": [
+-102.955045,
+38.113988
+]
+},
+"ATSF_BEETHURST_CO": {
+"name": "Beethurst, Colo.",
+"p": [
+-103.027635,
+38.113946
+]
+},
+"ATSF_KREYBILL_CO": {
+"name": "Kreybill, Colo.",
+"p": [
+-103.097909,
+38.114005
+]
+},
+"ATSF_FORT_LYON_CO": {
+"name": "Fort Lyon, Colo.",
+"p": [
+-103.152297,
+38.099817
+]
+},
+"ATSF_MELINA_CO": {
+"name": "Melina, Colo.",
+"p": [
+-103.188377,
+38.099507
+]
+},
+"ATSF_WAVELAND_CO": {
+"name": "Waveland, Colo.",
+"p": [
+-103.205471,
+38.093642
+]
+},
+"ATSF_CORNELIA_CO": {
+"name": "Cornelia, Colo.",
+"p": [
+-103.28516,
+38.092469
+]
+},
+"ATSF_MARLMAN_CO": {
+"name": "Marlman, Colo.",
+"p": [
+-103.349722,
+38.094206
+]
+},
+"ATSF_CASTIEL_CO": {
+"name": "Castiel, Colo.",
+"p": [
+-103.464231,
+38.107381
+]
+},
+"ATSF_CHERAW_CO": {
+"name": "Cheraw, Colo.",
+"p": [
+-103.51101,
+38.107382
+]
+},
+"ATSF_ORR_CO": {
+"name": "Orr, Colo.",
+"p": [
+-103.543711,
+38.107352
+]
+},
+"ATSF_RANDALL_CO": {
+"name": "Randall, Colo.",
+"p": [
+-103.580695,
+38.095023
+]
+},
+"ATSF_SHELTON_CO": {
+"name": "Shelton, Colo.",
+"p": [
+-103.603746,
+38.084594
+]
+},
+"ATSF_HAYS_CO": {
+"name": "Hays, Colo.",
+"p": [
+-103.618998,
+38.073493
+]
+},
+"ATSF_CULP_CO": {
+"name": "Culp, Colo.",
+"p": [
+-102.60929,
+38.137338
+]
+},
+"ATSF_MARKHAM_CO": {
+"name": "Markham, Colo.",
+"p": [
+-102.608933,
+38.119572
+]
+},
+"ATSF_MORIARTY_NM": {
+"name": "Moriarty, N. Mex.",
+"p": [
+-106.05015,
+34.989863
+]
+},
+"ATSF_ESTANCIA_NM": {
+"name": "Estancia, N. Mex.",
+"p": [
+-106.054631,
+34.758838
+]
+},
+"ATSF_ARKANSAS_CITY_KS": {
+"name": "Arkansas City, Kan.",
+"p": [
+-97.030659,
+37.08324
+]
+},
+"ATSF_NEWKIRK_OK": {
+"name": "Newkirk, Okla.",
+"p": [
+-97.053248,
+36.898293
+]
+},
+"ATSF_UNCAS_OK": {
+"name": "Uncas, Okla.",
+"p": [
+-96.925322,
+36.787943
+]
+},
+"ATSF_KAW_OK": {
+"name": "Kaw, Okla.",
+"p": [
+-96.828913,
+36.763214
+]
+},
+"ATSF_BURBANK_OK": {
+"name": "Burbank, Okla.",
+"p": [
+-96.724549,
+36.696698
+]
+},
+"ATSF_FAIRFAX_OK": {
+"name": "Fairfax, Okla.",
+"p": [
+-96.703499,
+36.574884
+]
+},
+"ATSF_SKEDEE_OK": {
+"name": "Skedee, Okla.",
+"p": [
+-96.702312,
+36.376109
+]
+},
+"ATSF_PAWNEE_OK": {
+"name": "Pawnee, Okla.",
+"p": [
+-96.80493,
+36.341101
+]
+},
+"ATSF_GLENCOE_OK": {
+"name": "Glencoe, Okla.",
+"p": [
+-96.929476,
+36.230572
+]
+},
+"ATSF_STILLWATER_OK": {
+"name": "Stillwater, Okla.",
+"p": [
+-97.052692,
+36.110391
+]
+},
+"ATSF_MEHAN_OK": {
+"name": "Mehan, Okla.",
+"p": [
+-96.937783,
+36.044642
+]
+},
+"ATSF_RIPLEY_OK": {
+"name": "Ripley, Okla.",
+"p": [
+-96.908623,
+36.017699
+]
+},
+"ATSF_CUSHING_OK": {
+"name": "Cushing, Okla.",
+"p": [
+-96.752878,
+35.986014
+]
+},
+"ATSF_AVERY_OK": {
+"name": "Avery, Okla.",
+"p": [
+-96.748535,
+35.901982
+]
+},
+"ATSF_KENDRICK_OK": {
+"name": "Kendrick, Okla.",
+"p": [
+-96.767286,
+35.799519
+]
+},
+"ATSF_DAVENPORT_OK": {
+"name": "Davenport, Okla.",
+"p": [
+-96.768363,
+35.716849
+]
+},
+"ATSF_SPARKS_OK": {
+"name": "Sparks, Okla.",
+"p": [
+-96.815054,
+35.61932
+]
+},
+"ATSF_PAYSON_OK": {
+"name": "Payson, Okla.",
+"p": [
+-96.846522,
+35.551614
+]
+},
+"ATSF_MEEKER_OK": {
+"name": "Meeker, Okla.",
+"p": [
+-96.904268,
+35.504007
+]
+},
+"ATSF_SHAWNEE_OK": {
+"name": "Shawnee, Okla.",
+"p": [
+-96.919766,
+35.338887
+]
+},
+"ATSF_SOUTH_SHAWNEE_OK": {
+"name": "South Shawnee, Okla.",
+"p": [
+-96.916695,
+35.312103
+]
+},
+"ATSF_GUTHRIE_OK": {
+"name": "Guthrie, Okla.",
+"p": [
+-97.428775,
+35.879864
+]
+},
+"ATSF_CRESCENT_OK": {
+"name": "Crescent, Okla.",
+"p": [
+-97.593432,
+35.953828
+]
+},
+"ATSF_LOVELL_OK": {
+"name": "Lovell, Okla.",
+"p": [
+-97.632498,
+36.052384
+]
+},
+"ATSF_MARSHALL_OK": {
+"name": "Marshall, Okla.",
+"p": [
+-97.627283,
+36.150096
+]
+},
+"ATSF_DOUGLAS_OK": {
+"name": "Douglas, Okla.",
+"p": [
+-97.66656,
+36.254839
+]
+},
+"ATSF_FAIRMONT_OK": {
+"name": "Fairmont, Okla.",
+"p": [
+-97.700827,
+36.353105
+]
+},
+"ATSF_ENID_OK": {
+"name": "Enid, Okla.",
+"p": [
+-97.873591,
+36.406704
+]
+},
+"ATSF_HILLSDALE_OK": {
+"name": "Hillsdale, Okla.",
+"p": [
+-97.993681,
+36.562293
+]
+},
+"ATSF_NASH_OK": {
+"name": "Nash, Okla.",
+"p": [
+-98.053579,
+36.666825
+]
+},
+"ATSF_JET_OK": {
+"name": "Jet, Okla.",
+"p": [
+-98.188483,
+36.663085
+]
+},
+"ATSF_CHEROKEE_OK": {
+"name": "Cherokee, Okla.",
+"p": [
+-98.360391,
+36.756784
+]
+},
+"ATSF_BURLINGTON_OK": {
+"name": "Burlington, Okla.",
+"p": [
+-98.42472,
+36.901023
+]
+},
+"ATSF_SANTA_FE_NM": {
+"name": "Santa Fe, N. Mex.",
+"p": [
+-105.948576,
+35.683116
+]
+},
+"ATSF_WATER_CANYON_NM": {
+"name": "Water Canyon, N. Mex.",
+"p": [
+-107.092391,
+34.094966
+]
+},
+"ATSF_MAGDALENA_NM": {
+"name": "Magdalena, N. Mex.",
+"p": [
+-107.22636,
+34.092862
+]
+},
+"ATSF_HATCH_NM": {
+"name": "Hatch, N. Mex.",
+"p": [
+-107.142377,
+32.665662
+]
+},
+"ATSF_HOCKETT_NM": {
+"name": "Hockett, N. Mex.",
+"p": [
+-107.278408,
+32.605699
+]
+},
+"ATSF_NUTT_NM": {
+"name": "Nutt, N. Mex.",
+"p": [
+-107.444656,
+32.57095
+]
+},
+"ATSF_FLORIDA_NM": {
+"name": "Florida, N. Mex.",
+"p": [
+-107.575953,
+32.417316
+]
+},
+"SP_DEMING_NM": {
+"name": "Deming, N. Mex.",
+"p": [
+-107.758947,
+32.271695
+]
+},
+"ATSF_PERUHILL_NM": {
+"name": "Peruhill, N. Mex.",
+"p": [
+-107.806287,
+32.30394
+]
+},
+"ATSF_SPALDING_NM": {
+"name": "Spalding, N. Mex.",
+"p": [
+-107.96577,
+32.448045
+]
+},
+"ATSF_FAYWOOD_NM": {
+"name": "Faywood, N. Mex.",
+"p": [
+-108.050564,
+32.515504
+]
+},
+"ATSF_WHITEWATER_NM": {
+"name": "Whitewater, N. Mex.",
+"p": [
+-108.136331,
+32.582821
+]
+},
+"ATSF_SAN_VINCENTE_NM": {
+"name": "San Vincente, N. Mex.",
+"p": [
+-108.208109,
+32.642397
+]
+},
+"ATSF_SILVER_CITY_NM": {
+"name": "Silver City, N. Mex.",
+"p": [
+-108.276129,
+32.766497
+]
+},
+"ATSF_AMABEL_OK": {
+"name": "Amabel, Okla.",
+"p": [
+-96.83257,
+36.010238
+]
+},
+"ATSF_PERKINS_OK": {
+"name": "Perkins, Okla.",
+"p": [
+-97.040527,
+35.955248
+]
+},
+"ATSF_GOODNIGHT_OK": {
+"name": "Goodnight, Okla.",
+"p": [
+-97.152754,
+35.947163
+]
+},
+"ATSF_COYLE_OK": {
+"name": "Coyle, Okla.",
+"p": [
+-97.241132,
+35.961041
+]
+},
+"ATSF_PLEASANT_VALLEY_OK": {
+"name": "Pleasant Valley, Okla.",
+"p": [
+-97.29627,
+36.002668
+]
+},
+"ATSF_DRUMRIGHT_OK": {
+"name": "Drumright, Okla.",
+"p": [
+-96.597883,
+35.986593
+]
+},
+"ATSF_HURLEY_NM": {
+"name": "Hurley, N. Mex.",
+"p": [
+-108.132841,
+32.699549
+]
+},
+"ATSF_BAYARD_NM": {
+"name": "Bayard, N. Mex.",
+"p": [
+-108.13015,
+32.76246
+]
+},
+"ATSF_HANOVER_JCT_NM": {
+"name": "Hanover Jct., N. Mex.",
+"p": [
+-108.115328,
+32.778516
+]
+},
+"ATSF_COBRE_NM": {
+"name": "Cobre, N. Mex.",
+"p": [
+-108.111274,
+32.779145
+]
+},
+"ATSF_SANTA_RITA_NM": {
+"name": "Santa Rita, N. Mex.",
+"p": [
+-108.08798,
+32.786256
+]
+},
+"ATSF_HANOVER_NM": {
+"name": "Hanover, N. Mex.",
+"p": [
+-108.083278,
+32.820128
+]
+},
+"ATSF_FIERRO_NM": {
+"name": "Fierro, N. Mex.",
+"p": [
+-108.087236,
+32.856215
+]
+},
+"ATSF_RED_LAKE_AZ": {
+"name": "Red Lake, Ariz.",
+"p": [
+-112.162442,
+35.376182
+]
+},
+"ATSF_QUIVERO_AZ": {
+"name": "Quivero, Ariz.",
+"p": [
+-112.190252,
+35.533773
+]
+},
+"ATSF_WILLAHA_AZ": {
+"name": "Willaha, Ariz.",
+"p": [
+-112.264639,
+35.759118
+]
+},
+"ATSF_ANITA_AZ": {
+"name": "Anita, Ariz.",
+"p": [
+-112.249144,
+35.861273
+]
+},
+"ATSF_APEX_AZ": {
+"name": "Apex, Ariz.",
+"p": [
+-112.186203,
+35.942657
+]
+},
+"ATSF_COCONINO_AZ": {
+"name": "Coconino, Ariz.",
+"p": [
+-112.193643,
+35.990457
+]
+},
+"ATSF_GRAND_CANYON_AZ": {
+"name": "Grand Canyon, Ariz.",
+"p": [
+-112.139182,
+36.056104
+]
+},
+"ATSF_HUMBOLDT_AZ": {
+"name": "Humboldt, Ariz.",
+"p": [
+-112.244359,
+34.502903
+]
+},
+"ATSF_MAYER_AZ": {
+"name": "Mayer, Ariz.",
+"p": [
+-112.231878,
+34.397847
+]
+},
+"ATSF_BLUE_BELL_AZ": {
+"name": "Blue Bell, Ariz.",
+"p": [
+-112.212818,
+34.375906
+]
+},
+"ATSF_PERKINSVILLE_AZ": {
+"name": "Perkinsville, Ariz.",
+"p": [
+-112.184451,
+34.895269
+]
+},
+"ATSF_CLARKDALE_AZ": {
+"name": "Clarkdale, Ariz.",
+"p": [
+-112.059468,
+34.773952
+]
+},
+"ATSF_MIDLAND_CA": {
+"name": "Midland, Calif.",
+"p": [
+-114.793798,
+33.85909
+]
+},
+"ATSF_INCA_CA": {
+"name": "Inca, Calif.",
+"p": [
+-114.766291,
+33.805754
+]
+},
+"ATSF_BLYTHE_CA": {
+"name": "Blythe, Calif.",
+"p": [
+-114.600787,
+33.612662
+]
+},
+"ATSF_CORONA_CA": {
+"name": "Corona, Calif.",
+"p": [
+-117.564004,
+33.882184
+]
+},
+"ATSF_ALBERHILL_CA": {
+"name": "Alberhill, Calif.",
+"p": [
+-117.369139,
+33.704815
+]
+},
+"ATSF_ELSINORE_CA": {
+"name": "Elsinore, Calif.",
+"p": [
+-117.298889,
+33.658869
+]
+},
+"UP_COLTON_CA": {
+"name": "Colton, Calif.",
+"p": [
+-117.327314,
+34.069314
+]
+},
+"ATSF_HIGHGROVE_CA": {
+"name": "Highgrove, Calif.",
+"p": [
+-117.333663,
+34.015711
+]
+},
+"ATSF_RIVERSIDE_CA": {
+"name": "Riverside, Calif.",
+"p": [
+-117.366811,
+33.979772
+]
+},
+"ATSF_CASA_BLANCA_CA": {
+"name": "Casa Blanca, Calif.",
+"p": [
+-117.405996,
+33.93148
+]
+},
+"ATSF_ARLINGTON_CA": {
+"name": "Arlington, Calif.",
+"p": [
+-117.44077,
+33.913504
+]
+},
+"ATSF_CORONA_NORCO_CA": {
+"name": "Corona (Norco), Calif.",
+"p": [
+-117.564004,
+33.882184
+]
+},
+"ATSF_ATWOOD_CA": {
+"name": "Atwood, Calif.",
+"p": [
+-117.830811,
+33.86779
+]
+},
+"ATSF_PLACENTIA_CA": {
+"name": "Placentia, Calif.",
+"p": [
+-117.870868,
+33.868622
+]
+},
+"ATSF_WAUKENA_CA": {
+"name": "Waukena, Calif.",
+"p": [
+-119.508627,
+36.138407
+]
+},
+"ATSF_TULARE_CA": {
+"name": "Tulare, Calif.",
+"p": [
+-119.348092,
+36.2118
+]
+},
+"ATSF_VISALIA_CA": {
+"name": "Visalia, Calif.",
+"p": [
+-119.287842,
+36.330529
+]
+},
+"ATSF_PERAL_CA": {
+"name": "Peral, Calif.",
+"p": [
+-119.286996,
+36.426322
+]
+},
+"ATSF_CALGRO_CA": {
+"name": "Calgro, Calif.",
+"p": [
+-119.286319,
+36.489451
+]
+},
+"ATSF_CUTLER_CA": {
+"name": "Cutler, Calif.",
+"p": [
+-119.289022,
+36.522154
+]
+},
+"ATSF_SULTANA_CA": {
+"name": "Sultana, Calif.",
+"p": [
+-119.340401,
+36.544259
+]
+},
+"ATSF_DINUBA_CA": {
+"name": "Dinuba, Calif.",
+"p": [
+-119.39554,
+36.567709
+]
+},
+"ATSF_REEDLEY_CA": {
+"name": "Reedley, Calif.",
+"p": [
+-119.45213,
+36.595876
+]
+},
+"ATSF_LACJAC_CA": {
+"name": "Lacjac, Calif.",
+"p": [
+-119.484934,
+36.611437
+]
+},
+"ATSF_PARLIER_CA": {
+"name": "Parlier, Calif.",
+"p": [
+-119.527589,
+36.611774
+]
+},
+"ATSF_DEL_REY_CA": {
+"name": "Del Rey, Calif.",
+"p": [
+-119.593791,
+36.659684
+]
+},
+"ATSF_LONE_STAR_CA": {
+"name": "Lone Star, Calif.",
+"p": [
+-119.679196,
+36.700188
+]
+},
+"ATSF_BOX_SPRINGS_CA": {
+"name": "Box Springs, Calif.",
+"p": [
+-117.290604,
+33.93309
+]
+},
+"ATSF_MARCH_FIELD_CA": {
+"name": "March Field, Calif.",
+"p": [
+-117.27867,
+33.903216
+]
+},
+"ATSF_ALESSANDRO_CA": {
+"name": "Alessandro, Calif.",
+"p": [
+-117.270998,
+33.887524
+]
+},
+"ATSF_VAL_VERDE_CA": {
+"name": "Val Verde, Calif.",
+"p": [
+-117.253652,
+33.847633
+]
+},
+"ATSF_PERRIS_CA": {
+"name": "Perris, Calif.",
+"p": [
+-117.229406,
+33.782807
+]
+},
+"ATSF_ETHANAC_CA": {
+"name": "Ethanac, Calif.",
+"p": [
+-117.178475,
+33.747513
+]
+},
+"ATSF_MENIFEE_CA": {
+"name": "Menifee, Calif.",
+"p": [
+-117.146644,
+33.728242
+]
+},
+"ATSF_WINCHESTER_CA": {
+"name": "Winchester, Calif.",
+"p": [
+-117.085718,
+33.71089
+]
+},
+"ATSF_EGAN_CA": {
+"name": "Egan, Calif.",
+"p": [
+-117.014047,
+33.731847
+]
+},
+"ATSF_HEMET_CA": {
+"name": "Hemet, Calif.",
+"p": [
+-116.971304,
+33.748953
+]
+},
+"ATSF_SAN_JACINTO_CA": {
+"name": "San Jacinto, Calif.",
+"p": [
+-116.969762,
+33.781933
+]
+},
+"ATSF_KILDARE_OK": {
+"name": "Kildare, Okla.",
+"p": [
+-97.043968,
+36.820815
+]
+},
+"ATSF_MARLAND_OK": {
+"name": "Marland, Okla.",
+"p": [
+-97.147991,
+36.559559
+]
+},
+"ATSF_RED_ROCK_OK": {
+"name": "Red Rock, Okla.",
+"p": [
+-97.174998,
+36.468284
+]
+},
+"ATSF_PERRY_OK": {
+"name": "Perry, Okla.",
+"p": [
+-97.283296,
+36.286443
+]
+},
+"ATSF_ORLANDO_OK": {
+"name": "Orlando, Okla.",
+"p": [
+-97.374631,
+36.149887
+]
+},
+"ATSF_MULHALL_OK": {
+"name": "Mulhall, Okla.",
+"p": [
+-97.407291,
+36.068019
+]
+},
+"ATSF_EDMOND_OK": {
+"name": "Edmond, Okla.",
+"p": [
+-97.483581,
+35.652943
+]
+},
+"ATSF_BRITTON_OK": {
+"name": "Britton, Okla.",
+"p": [
+-97.530764,
+35.566573
+]
+},
+"ATSF_OKLAHOMA_CITY_OK": {
+"name": "Oklahoma City, Okla.",
+"p": [
+-97.512487,
+35.464549
+]
+},
+"ATSF_MOORE_OK": {
+"name": "Moore, Okla.",
+"p": [
+-97.484491,
+35.339135
+]
+},
+"ATSF_NORMAN_OK": {
+"name": "Norman, Okla.",
+"p": [
+-97.443935,
+35.221301
+]
+},
+"ATSF_NOBLE_OK": {
+"name": "Noble, Okla.",
+"p": [
+-97.397573,
+35.138072
+]
+},
+"ATSF_PURCELL_OK": {
+"name": "Purcell, Okla.",
+"p": [
+-97.356786,
+35.01321
+]
+},
+"ATSF_WAYNE_OK": {
+"name": "Wayne, Okla.",
+"p": [
+-97.31324,
+34.919156
+]
+},
+"ATSF_PAULS_VALLEY_OK": {
+"name": "Pauls Valley, Okla.",
+"p": [
+-97.219357,
+34.742779
+]
+},
+"ATSF_WYNNEWOOD_OK": {
+"name": "Wynnewood, Okla.",
+"p": [
+-97.172051,
+34.642899
+]
+},
+"ATSF_DAVIS_OK": {
+"name": "Davis, Okla.",
+"p": [
+-97.122269,
+34.503884
+]
+},
+"ATSF_DOUGHERTY_OK": {
+"name": "Dougherty, Okla.",
+"p": [
+-97.057563,
+34.401111
+]
+},
+"ATSF_GENE_AUTRY_OK": {
+"name": "Gene Autry, Okla.",
+"p": [
+-97.03851,
+34.286819
+]
+},
+"ATSF_ARDMORE_OK": {
+"name": "Ardmore, Okla.",
+"p": [
+-97.121446,
+34.176722
+]
+},
+"ATSF_MARIETTA_OK": {
+"name": "Marietta, Okla.",
+"p": [
+-97.116513,
+33.937519
+]
+},
+"ATSF_THACKERVILLE_OK": {
+"name": "Thackerville, Okla.",
+"p": [
+-97.145171,
+33.792609
+]
+},
+"ATSF_GAINESVILLE_TX": {
+"name": "Gainesville, Tex.",
+"p": [
+-97.140408,
+33.624267
+]
+},
+"ATSF_VALLEY_VIEW_TX": {
+"name": "Valley View, Tex.",
+"p": [
+-97.157665,
+33.471862
+]
+},
+"ATSF_SANGER_TX": {
+"name": "Sanger, Tex.",
+"p": [
+-97.169339,
+33.363944
+]
+},
+"ATSF_KRUM_TX": {
+"name": "Krum, Tex.",
+"p": [
+-97.236371,
+33.260922
+]
+},
+"ATSF_JUSTIN_TX": {
+"name": "Justin, Tex.",
+"p": [
+-97.295334,
+33.084496
+]
+},
+"SP_FORT_WORTH_UNION_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.32379,
+32.74945
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.8084,
+32.7769
+]
+},
+"ATSF_CROWLEY_TX": {
+"name": "Crowley, Tex.",
+"p": [
+-97.359143,
+32.578594
+]
+},
+"ATSF_JOSHUA_TX": {
+"name": "Joshua, Tex.",
+"p": [
+-97.389669,
+32.462039
+]
+},
+"ATSF_CLEBURNE_TX": {
+"name": "Cleburne, Tex.",
+"p": [
+-97.381564,
+32.348176
+]
+},
+"ATSF_RIO_VISTA_TX": {
+"name": "Rio Vista, Tex.",
+"p": [
+-97.378337,
+32.233098
+]
+},
+"ATSF_BLUM_TX": {
+"name": "Blum, Tex.",
+"p": [
+-97.408395,
+32.148766
+]
+},
+"ATSF_KOPPERL_TX": {
+"name": "Kopperl, Tex.",
+"p": [
+-97.50742,
+32.072784
+]
+},
+"ATSF_MORGAN_TX": {
+"name": "Morgan, Tex.",
+"p": [
+-97.603173,
+32.011166
+]
+},
+"ATSF_MERIDIAN_TX": {
+"name": "Meridian, Tex.",
+"p": [
+-97.635676,
+31.920781
+]
+},
+"ATSF_CLIFTON_TX": {
+"name": "Clifton, Tex.",
+"p": [
+-97.572894,
+31.783754
+]
+},
+"ATSF_VALLEY_MILLS_TX": {
+"name": "Valley Mills, Tex.",
+"p": [
+-97.473403,
+31.654466
+]
+},
+"ATSF_CRAWFORD_TX": {
+"name": "Crawford, Tex.",
+"p": [
+-97.442051,
+31.534177
+]
+},
+"ATSF_MCGREGOR_TX": {
+"name": "McGregor, Tex.",
+"p": [
+-97.405447,
+31.445043
+]
+},
+"ATSF_MOODY_TX": {
+"name": "Moody, Tex.",
+"p": [
+-97.360838,
+31.308415
+]
+},
+"ATSF_PENDLETON_TX": {
+"name": "Pendleton, Tex.",
+"p": [
+-97.351501,
+31.195577
+]
+},
+"ATSF_TEMPLE_TX": {
+"name": "Temple, Tex.",
+"p": [
+-97.343541,
+31.094453
+]
+},
+"ATSF_HEIDENHEIMER_TX": {
+"name": "Heidenheimer, Tex.",
+"p": [
+-97.301758,
+31.018721
+]
+},
+"ATSF_ROGERS_TX": {
+"name": "Rogers, Tex.",
+"p": [
+-97.22625,
+30.932437
+]
+},
+"ATSF_BUCKHOLTS_TX": {
+"name": "Buckholts, Tex.",
+"p": [
+-97.124785,
+30.872515
+]
+},
+"ATSF_CAMERON_TX": {
+"name": "Cameron, Tex.",
+"p": [
+-96.974265,
+30.849669
+]
+},
+"ATSF_MILANO_TX": {
+"name": "Milano, Tex.",
+"p": [
+-96.857099,
+30.703475
+]
+},
+"ATSF_CHRIESMAN_TX": {
+"name": "Chriesman, Tex.",
+"p": [
+-96.769428,
+30.595405
+]
+},
+"ATSF_CALDWELL_TX": {
+"name": "Caldwell, Tex.",
+"p": [
+-96.695883,
+30.525393
+]
+},
+"ATSF_LYONS_TX": {
+"name": "Lyons, Tex.",
+"p": [
+-96.561878,
+30.385015
+]
+},
+"ATSF_SOMERVILLE_TX": {
+"name": "Somerville, Tex.",
+"p": [
+-96.527525,
+30.346244
+]
+},
+"ATSF_GAY_HILL_TX": {
+"name": "Gay Hill, Tex.",
+"p": [
+-96.492979,
+30.272789
+]
+},
+"ATSF_BRENHAM_TX": {
+"name": "Brenham, Tex.",
+"p": [
+-96.400191,
+30.166421
+]
+},
+"ATSF_KENNEY_TX": {
+"name": "Kenney, Tex.",
+"p": [
+-96.329518,
+30.050072
+]
+},
+"ATSF_BELLVILLE_TX": {
+"name": "Bellville, Tex.",
+"p": [
+-96.252939,
+29.951398
+]
+},
+"ATSF_SEALY_TX": {
+"name": "Sealy, Tex.",
+"p": [
+-96.154697,
+29.78116
+]
+},
+"ATSF_WALLIS_TX": {
+"name": "Wallis, Tex.",
+"p": [
+-96.065484,
+29.631941
+]
+},
+"ATSF_ORCHARD_TX": {
+"name": "Orchard, Tex.",
+"p": [
+-95.972024,
+29.602626
+]
+},
+"SP_ROSENBERG_TX": {
+"name": "Rosenberg, Tex.",
+"p": [
+-95.806012,
+29.561074
+]
+},
+"SP_RICHMOND_TX": {
+"name": "Richmond, Tex.",
+"p": [
+-95.766148,
+29.582017
+]
+},
+"ATSF_HOUSTON_TX": {
+"name": "Houston, Tex.",
+"p": [
+-95.35671,
+29.75679
+]
+},
+"ATSF_MYKAWA_TX": {
+"name": "Mykawa, Tex.",
+"p": [
+-95.304065,
+29.619765
+]
+},
+"ATSF_PEARLAND_TX": {
+"name": "Pearland, Tex.",
+"p": [
+-95.287359,
+29.563841
+]
+},
+"ATSF_ALVIN_TX": {
+"name": "Alvin, Tex.",
+"p": [
+-95.24326,
+29.424954
+]
+},
+"ATSF_ALGOA_TX": {
+"name": "Algoa, Tex.",
+"p": [
+-95.177666,
+29.402453
+]
+},
+"ATSF_ARCADIA_TX": {
+"name": "Arcadia, Tex.",
+"p": [
+-95.119561,
+29.382508
+]
+},
+"ATSF_HITCHCOCK_TX": {
+"name": "Hitchcock, Tex.",
+"p": [
+-95.016676,
+29.347125
+]
+},
+"SP_GALVESTON_UNION_STATION_TX": {
+"name": "Galveston, Tex.",
+"p": [
+-94.80058,
+29.30265
+]
+},
+"ATSF_PRIMROSE_TX": {
+"name": "Primrose, Tex.",
+"p": [
+-97.425201,
+32.620312
+]
+},
+"ATSF_PLOVER_TX": {
+"name": "Plover, Tex.",
+"p": [
+-97.458301,
+32.573892
+]
+},
+"ATSF_CRESSON_TX": {
+"name": "Cresson, Tex.",
+"p": [
+-97.617392,
+32.5332
+]
+},
+"ATSF_WAPLES_TX": {
+"name": "Waples, Tex.",
+"p": [
+-97.716511,
+32.483977
+]
+},
+"ATSF_GRANBURY_TX": {
+"name": "Granbury, Tex.",
+"p": [
+-97.788136,
+32.448006
+]
+},
+"ATSF_TOLAR_TX": {
+"name": "Tolar, Tex.",
+"p": [
+-97.919876,
+32.388332
+]
+},
+"ATSF_BLUFFDALE_TX": {
+"name": "Bluffdale, Tex.",
+"p": [
+-98.019486,
+32.351871
+]
+},
+"ATSF_IMMERMERE_TX": {
+"name": "Immermere, Tex.",
+"p": [
+-98.128846,
+32.312052
+]
+},
+"ATSF_STEPHENVILLE_TX": {
+"name": "Stephenville, Tex.",
+"p": [
+-98.209568,
+32.22092
+]
+},
+"ATSF_HARBIN_TX": {
+"name": "Harbin, Tex.",
+"p": [
+-98.273087,
+32.11892
+]
+},
+"ATSF_DUBLIN_TX": {
+"name": "Dublin, Tex.",
+"p": [
+-98.338098,
+32.084567
+]
+},
+"ATSF_COMANCHE_TX": {
+"name": "Comanche, Tex.",
+"p": [
+-98.604623,
+31.894779
+]
+},
+"ATSF_WATSON_TX": {
+"name": "Watson, Tex.",
+"p": [
+-98.712458,
+31.880899
+]
+},
+"ATSF_BLANKET_TX": {
+"name": "Blanket, Tex.",
+"p": [
+-98.785527,
+31.82433
+]
+},
+"ATSF_BROWNWOOD_TX": {
+"name": "Brownwood, Tex.",
+"p": [
+-98.980273,
+31.715724
+]
+},
+"ATSF_REINHARDT_TX": {
+"name": "Reinhardt, Tex.",
+"p": [
+-96.690527,
+32.833243
+]
+},
+"ATSF_GARLAND_TX": {
+"name": "Garland, Tex.",
+"p": [
+-96.636626,
+32.911207
+]
+},
+"ATSF_SACHSE_TX": {
+"name": "Sachse, Tex.",
+"p": [
+-96.591675,
+32.979077
+]
+},
+"ATSF_WYLIE_TX": {
+"name": "Wylie, Tex.",
+"p": [
+-96.537315,
+33.013879
+]
+},
+"ATSF_CLEAR_LAKE_TX": {
+"name": "Clear Lake, Tex.",
+"p": [
+-96.462232,
+33.031324
+]
+},
+"ATSF_COPEVILLE_TX": {
+"name": "Copeville, Tex.",
+"p": [
+-96.421481,
+33.07781
+]
+},
+"ATSF_FARMERSVILLE_TX": {
+"name": "Farmersville, Tex.",
+"p": [
+-96.358436,
+33.163002
+]
+},
+"ATSF_MERIT_TX": {
+"name": "Merit, Tex.",
+"p": [
+-96.289975,
+33.214462
+]
+},
+"ATSF_CELESTE_TX": {
+"name": "Celeste, Tex.",
+"p": [
+-96.193748,
+33.293697
+]
+},
+"ATSF_WOLFE_CITY_TX": {
+"name": "Wolfe City, Tex.",
+"p": [
+-96.06993,
+33.372622
+]
+},
+"ATSF_LADONIA_TX": {
+"name": "Ladonia, Tex.",
+"p": [
+-95.945906,
+33.424534
+]
+},
+"ATSF_PECAN_GAP_TX": {
+"name": "Pecan Gap, Tex.",
+"p": [
+-95.844128,
+33.437216
+]
+},
+"ATSF_BEN_FRANKLIN_TX": {
+"name": "Ben Franklin, Tex.",
+"p": [
+-95.770483,
+33.481926
+]
+},
+"ATSF_ROXTON_TX": {
+"name": "Roxton, Tex.",
+"p": [
+-95.723768,
+33.546381
+]
+},
+"ATSF_PARIS_TX": {
+"name": "Paris, Tex.",
+"p": [
+-95.567475,
+33.661369
+]
+},
+"ATSF_BELTON_TX": {
+"name": "Belton, Tex.",
+"p": [
+-97.463064,
+31.069699
+]
+},
+"ATSF_NOLANVILLE_TX": {
+"name": "Nolanville, Tex.",
+"p": [
+-97.606271,
+31.07733
+]
+},
+"ATSF_KILLEEN_TX": {
+"name": "Killeen, Tex.",
+"p": [
+-97.727047,
+31.118817
+]
+},
+"ATSF_COPPERAS_COVE_TX": {
+"name": "Copperas Cove, Tex.",
+"p": [
+-97.903049,
+31.124595
+]
+},
+"ATSF_KEMPNER_TX": {
+"name": "Kempner, Tex.",
+"p": [
+-98.002072,
+31.081456
+]
+},
+"ATSF_LAMPASAS_RADIO_JCT_TX": {
+"name": "Lampasas (Radio Jct.), Tex.",
+"p": [
+-98.16643,
+31.075612
+]
+},
+"ATSF_LOMETA_TX": {
+"name": "Lometa, Tex.",
+"p": [
+-98.392921,
+31.217721
+]
+},
+"ATSF_GOLDTHWAITE_TX": {
+"name": "Goldthwaite, Tex.",
+"p": [
+-98.567802,
+31.450778
+]
+},
+"ATSF_MULLEN_TX": {
+"name": "Mullen, Tex.",
+"p": [
+-98.666326,
+31.555655
+]
+},
+"ATSF_ZEPHYR_TX": {
+"name": "Zephyr, Tex.",
+"p": [
+-98.796452,
+31.673996
+]
+},
+"ATSF_SANTA_ANNA_TX": {
+"name": "Santa Anna, Tex.",
+"p": [
+-99.321711,
+31.741012
+]
+},
+"ATSF_COLEMAN_TX": {
+"name": "Coleman, Tex.",
+"p": [
+-99.422248,
+31.831835
+]
+},
+"ATSF_VALERA_TX": {
+"name": "Valera, Tex.",
+"p": [
+-99.548748,
+31.749159
+]
+},
+"ATSF_TALPA_TX": {
+"name": "Talpa, Tex.",
+"p": [
+-99.707596,
+31.775164
+]
+},
+"ATSF_BALLINGER_TX": {
+"name": "Ballinger, Tex.",
+"p": [
+-99.948757,
+31.739639
+]
+},
+"ATSF_ROWENA_TX": {
+"name": "Rowena, Tex.",
+"p": [
+-100.049884,
+31.650079
+]
+},
+"ATSF_MILES_TX": {
+"name": "Miles, Tex.",
+"p": [
+-100.181559,
+31.59648
+]
+},
+"ATSF_SAN_ANGELO_TX": {
+"name": "San Angelo, Tex.",
+"p": [
+-100.441739,
+31.467827
+]
+},
+"ATSF_MAYSVILLE_OK": {
+"name": "Maysville, Okla.",
+"p": [
+-97.405037,
+34.818441
+]
+},
+"ATSF_LINDSAY_OK": {
+"name": "Lindsay, Okla.",
+"p": [
+-97.602858,
+34.837431
+]
+},
+"ATSF_TECUMSEH_OK": {
+"name": "Tecumseh, Okla.",
+"p": [
+-96.931337,
+35.27755
+]
+},
+"ATSF_WANETTE_OK": {
+"name": "Wanette, Okla.",
+"p": [
+-97.036312,
+34.967902
+]
+},
+"ATSF_BYARS_OK": {
+"name": "Byars, Okla.",
+"p": [
+-97.051129,
+34.87991
+]
+},
+"ATSF_ADA_OK": {
+"name": "Ada, Okla.",
+"p": [
+-96.690636,
+34.756984
+]
+},
+"ATSF_VANOSS_OK": {
+"name": "Vanoss, Okla.",
+"p": [
+-96.884723,
+34.761302
+]
+},
+"ATSF_STRATFORD_OK": {
+"name": "Stratford, Okla.",
+"p": [
+-96.970413,
+34.801403
+]
+},
+"ATSF_BEARD_TX": {
+"name": "Beard, Tex.",
+"p": [
+-96.25459,
+29.673166
+]
+},
+"ATSF_EAGLE_LAKE_TX": {
+"name": "Eagle Lake, Tex.",
+"p": [
+-96.33249,
+29.58761
+]
+},
+"ATSF_MATTHEWS_TX": {
+"name": "Matthews, Tex.",
+"p": [
+-96.32939,
+29.512444
+]
+},
+"ATSF_MCDOW_TX": {
+"name": "McDow, Tex.",
+"p": [
+-96.305956,
+29.48712
+]
+},
+"ATSF_BONUS_TX": {
+"name": "Bonus, Tex.",
+"p": [
+-96.281016,
+29.453094
+]
+},
+"ATSF_NEDRA_TX": {
+"name": "Nedra, Tex.",
+"p": [
+-96.270865,
+29.438172
+]
+},
+"ATSF_EGYPT_TX": {
+"name": "Egypt, Tex.",
+"p": [
+-96.23866,
+29.402949
+]
+},
+"ATSF_GLEN_FLORA_TX": {
+"name": "Glen Flora, Tex.",
+"p": [
+-96.195407,
+29.348675
+]
+},
+"ATSF_WHARTON_TX": {
+"name": "Wharton, Tex.",
+"p": [
+-96.09927,
+29.318963
+]
+},
+"ATSF_LANE_CITY_TX": {
+"name": "Lane City, Tex.",
+"p": [
+-96.027764,
+29.217791
+]
+},
+"ATSF_CANE_JCT_TX": {
+"name": "Cane Jct., Tex.",
+"p": [
+-95.999152,
+29.170552
+]
+},
+"ATSF_MAGNET_TX": {
+"name": "Magnet, Tex.",
+"p": [
+-95.988648,
+29.153252
+]
+},
+"ATSF_MCCROSKEY_TX": {
+"name": "McCroskey, Tex.",
+"p": [
+-95.960331,
+29.100864
+]
+},
+"ATSF_BAY_CITY_TX": {
+"name": "Bay City, Tex.",
+"p": [
+-95.965208,
+28.982963
+]
+},
+"ATSF_WADSWORTH_TX": {
+"name": "Wadsworth, Tex.",
+"p": [
+-95.934498,
+28.831238
+]
+},
+"ATSF_GULF_HILL_TX": {
+"name": "Gulf Hill, Tex.",
+"p": [
+-95.929702,
+28.75263
+]
+},
+"ATSF_MATAGORDA_TX": {
+"name": "Matagorda, Tex.",
+"p": [
+-95.976057,
+28.691222
+]
+},
+"ATSF_CLAY_TX": {
+"name": "Clay, Tex.",
+"p": [
+-96.343438,
+30.388632
+]
+},
+"ATSF_ALLENFARM_TX": {
+"name": "Allenfarm, Tex.",
+"p": [
+-96.24257,
+30.399947
+]
+},
+"ATSF_HERRINGTON_TX": {
+"name": "Herrington, Tex.",
+"p": [
+-96.170129,
+30.402941
+]
+},
+"ATSF_NAVASOTA_TX": {
+"name": "Navasota, Tex.",
+"p": [
+-96.089344,
+30.385036
+]
+},
+"ATSF_YARBORO_TX": {
+"name": "Yarboro, Tex.",
+"p": [
+-95.959219,
+30.336016
+]
+},
+"ATSF_STONEHAM_TX": {
+"name": "Stoneham, Tex.",
+"p": [
+-95.912864,
+30.340456
+]
+},
+"ATSF_PLANTERSVILLE_TX": {
+"name": "Plantersville, Tex.",
+"p": [
+-95.864332,
+30.336858
+]
+},
+"ATSF_BOBVILLE_TX": {
+"name": "Bobville, Tex.",
+"p": [
+-95.778034,
+30.352506
+]
+},
+"ATSF_DOBBIN_TX": {
+"name": "Dobbin, Tex.",
+"p": [
+-95.770133,
+30.364334
+]
+},
+"ATSF_MONTGOMERY_TX": {
+"name": "Montgomery, Tex.",
+"p": [
+-95.696519,
+30.387149
+]
+},
+"ATSF_KEENAN_TX": {
+"name": "Keenan, Tex.",
+"p": [
+-95.644396,
+30.318893
+]
+},
+"ATSF_HONEA_TX": {
+"name": "Honea, Tex.",
+"p": [
+-95.597712,
+30.318664
+]
+},
+"ATSF_CONROE_TX": {
+"name": "Conroe, Tex.",
+"p": [
+-95.454703,
+30.309962
+]
+},
+"ATSF_BEACH_TX": {
+"name": "Beach, Tex.",
+"p": [
+-95.415429,
+30.319633
+]
+},
+"ATSF_YOUENS_TX": {
+"name": "Youens, Tex.",
+"p": [
+-95.377137,
+30.314939
+]
+},
+"ATSF_WAUKEGAN_TX": {
+"name": "Waukegan, Tex.",
+"p": [
+-95.341917,
+30.310672
+]
+},
+"ATSF_TIMBER_TX": {
+"name": "Timber, Tex.",
+"p": [
+-95.278904,
+30.309725
+]
+},
+"ATSF_SECURITY_TX": {
+"name": "Security, Tex.",
+"p": [
+-95.245705,
+30.311467
+]
+},
+"ATSF_FOSTORIA_TX": {
+"name": "Fostoria, Tex.",
+"p": [
+-95.172386,
+30.325111
+]
+},
+"ATSF_CLEVELAND_TX": {
+"name": "Cleveland, Tex.",
+"p": [
+-95.088488,
+30.347312
+]
+},
+"ATSF_HIGHTOWER_TX": {
+"name": "Hightower, Tex.",
+"p": [
+-94.975809,
+30.389506
+]
+},
+"ATSF_RAYBURN_TX": {
+"name": "Rayburn, Tex.",
+"p": [
+-94.928243,
+30.41155
+]
+},
+"ATSF_ROMAYOR_TX": {
+"name": "Romayor, Tex.",
+"p": [
+-94.84494,
+30.451459
+]
+},
+"ATSF_MILVID_TX": {
+"name": "Milvid, Tex.",
+"p": [
+-94.796486,
+30.458287
+]
+},
+"ATSF_RYE_TX": {
+"name": "Rye, Tex.",
+"p": [
+-94.765449,
+30.451724
+]
+},
+"ATSF_FUQUA_TX": {
+"name": "Fuqua, Tex.",
+"p": [
+-94.736448,
+30.446832
+]
+},
+"ATSF_VOTAW_TX": {
+"name": "Votaw, Tex.",
+"p": [
+-94.672407,
+30.435959
+]
+},
+"ATSF_BRAGG_TX": {
+"name": "Bragg, Tex.",
+"p": [
+-94.562722,
+30.417246
+]
+},
+"ATSF_LELAVALE_TX": {
+"name": "Lelavale, Tex.",
+"p": [
+-94.475853,
+30.402364
+]
+},
+"ATSF_HONEY_ISLAND_TX": {
+"name": "Honey Island, Tex.",
+"p": [
+-94.440092,
+30.396298
+]
+},
+"ATSF_DIES_TX": {
+"name": "Dies, Tex.",
+"p": [
+-94.395529,
+30.388563
+]
+},
+"ATSF_KOUNTZE_TX": {
+"name": "Kountze, Tex.",
+"p": [
+-94.313098,
+30.376359
+]
+},
+"ATSF_FRESENIUS_TX": {
+"name": "Fresenius, Tex.",
+"p": [
+-94.234558,
+30.373853
+]
+},
+"ATSF_SILSBEE_TX": {
+"name": "Silsbee, Tex.",
+"p": [
+-94.178,
+30.348919
+]
+},
+"ATSF_BEAUMONT_TX": {
+"name": "Beaumont, Tex.",
+"p": [
+-94.101585,
+30.081569
+]
+},
+"ATSF_DALZELL_TX": {
+"name": "Dalzell, Tex.",
+"p": [
+-99.037459,
+31.628371
+]
+},
+"ATSF_BROOKESMITH_TX": {
+"name": "Brookesmith, Tex.",
+"p": [
+-99.116708,
+31.558906
+]
+},
+"ATSF_WINCHELL_TX": {
+"name": "Winchell, Tex.",
+"p": [
+-99.159556,
+31.477967
+]
+},
+"ATSF_MERCURY_TX": {
+"name": "Mercury, Tex.",
+"p": [
+-99.160717,
+31.416707
+]
+},
+"ATSF_PLACID_TX": {
+"name": "Placid, Tex.",
+"p": [
+-99.185449,
+31.325477
+]
+},
+"ATSF_ROCHELLE_TX": {
+"name": "Rochelle, Tex.",
+"p": [
+-99.20931,
+31.224496
+]
+},
+"ATSF_BRADY_TX": {
+"name": "Brady, Tex.",
+"p": [
+-99.335121,
+31.138953
+]
+},
+"ATSF_WHITELAND_TX": {
+"name": "Whiteland, Tex.",
+"p": [
+-99.503938,
+31.164372
+]
+},
+"ATSF_LIGHTNER_TX": {
+"name": "Lightner, Tex.",
+"p": [
+-99.622918,
+31.124352
+]
+},
+"ATSF_CALLAN_TX": {
+"name": "Callan, Tex.",
+"p": [
+-99.694896,
+31.052982
+]
+},
+"ATSF_SCALP_CREEK_TX": {
+"name": "Scalp Creek, Tex.",
+"p": [
+-99.72387,
+30.995669
+]
+},
+"ATSF_MENARD_TX": {
+"name": "Menard, Tex.",
+"p": [
+-99.785597,
+30.924336
+]
+},
+"ATSF_PULLIAM_TX": {
+"name": "Pulliam, Tex.",
+"p": [
+-100.525518,
+31.554587
+]
+},
+"ATSF_TURNERDALE_TX": {
+"name": "Turnerdale, Tex.",
+"p": [
+-100.586705,
+31.575129
+]
+},
+"ATSF_CARLSBAD_TX": {
+"name": "Carlsbad, Tex.",
+"p": [
+-100.664385,
+31.620076
+]
+},
+"ATSF_WATER_VALLEY_TX": {
+"name": "Water Valley, Tex.",
+"p": [
+-100.740069,
+31.678316
+]
+},
+"ATSF_BROOME_TX": {
+"name": "Broome, Tex.",
+"p": [
+-100.846692,
+31.765516
+]
+},
+"ATSF_STERLING_CITY_TX": {
+"name": "Sterling City, Tex.",
+"p": [
+-100.98439,
+31.842462
+]
+},
+"ATSF_ELDRIDGE_TX": {
+"name": "Eldridge, Tex.",
+"p": [
+-96.370177,
+29.471864
+]
+},
+"ATSF_GARWOOD_TX": {
+"name": "Garwood, Tex.",
+"p": [
+-96.390778,
+29.452024
+]
+},
+"ATSF_EVADALE_TX": {
+"name": "Evadale, Tex.",
+"p": [
+-94.081515,
+30.348146
+]
+},
+"ATSF_BUNA_TX": {
+"name": "Buna, Tex.",
+"p": [
+-93.962456,
+30.43362
+]
+},
+"ATSF_BESSMAY_TX": {
+"name": "Bessmay, Tex.",
+"p": [
+-93.949126,
+30.46463
+]
+},
+"ATSF_CALL_JCT_TX": {
+"name": "Call Jct., Tex.",
+"p": [
+-93.90667,
+30.597668
+]
+},
+"ATSF_KIRBYVILLE_TX": {
+"name": "Kirbyville, Tex.",
+"p": [
+-93.890219,
+30.659898
+]
+},
+"ATSF_ROGANVILLE_TX": {
+"name": "Roganville, Tex.",
+"p": [
+-93.902526,
+30.798701
+]
+},
+"ATSF_JASPER_TX": {
+"name": "Jasper, Tex.",
+"p": [
+-93.98691,
+30.923634
+]
+},
+"ATSF_BROWNDELL_TX": {
+"name": "Browndell, Tex.",
+"p": [
+-93.968268,
+31.10689
+]
+},
+"ATSF_BROOKELAND_TX": {
+"name": "Brookeland, Tex.",
+"p": [
+-93.968607,
+31.15267
+]
+},
+"ATSF_PINELAND_TX": {
+"name": "Pineland, Tex.",
+"p": [
+-93.973115,
+31.247453
+]
+},
+"ATSF_BRONSON_TX": {
+"name": "Bronson, Tex.",
+"p": [
+-94.012185,
+31.343368
+]
+},
+"ATSF_SAN_AUGUSTINE_TX": {
+"name": "San Augustine, Tex.",
+"p": [
+-94.114207,
+31.532585
+]
+},
+"ATSF_CALGARY_TX": {
+"name": "Calgary, Tex.",
+"p": [
+-94.123337,
+31.625143
+]
+},
+"ATSF_CENTER_TX": {
+"name": "Center, Tex.",
+"p": [
+-94.171713,
+31.798029
+]
+},
+"ATSF_FLAT_FORK_TX": {
+"name": "Flat Fork, Tex.",
+"p": [
+-94.212612,
+31.880044
+]
+},
+"ATSF_TENAHA_TX": {
+"name": "Tenaha, Tex.",
+"p": [
+-94.248833,
+31.940378
+]
+},
+"ATSF_SAXET_TX": {
+"name": "Saxet, Tex.",
+"p": [
+-94.298541,
+31.96567
+]
+},
+"ATSF_GARY_TX": {
+"name": "Gary, Tex.",
+"p": [
+-94.371334,
+32.028112
+]
+},
+"ATSF_CARTHAGE_TX": {
+"name": "Carthage, Tex.",
+"p": [
+-94.334947,
+32.158617
+]
+},
+"ATSF_BECKVILLE_TX": {
+"name": "Beckville, Tex.",
+"p": [
+-94.455947,
+32.243557
+]
+},
+"ATSF_TATUM_TX": {
+"name": "Tatum, Tex.",
+"p": [
+-94.512375,
+32.315819
+]
+},
+"ATSF_FLANAGAN_TX": {
+"name": "Flanagan, Tex.",
+"p": [
+-94.533207,
+32.362075
+]
+},
+"ATSF_EASTON_TX": {
+"name": "Easton, Tex.",
+"p": [
+-94.582433,
+32.387998
+]
+},
+"ATSF_TALLYS_TX": {
+"name": "Tallys, Tex.",
+"p": [
+-94.613449,
+32.403011
+]
+},
+"ATSF_LONGVIEW_TX": {
+"name": "Longview, Tex.",
+"p": [
+-94.728799,
+32.492591
+]
+},
+"ATSF_CHADWICK_TX": {
+"name": "Chadwick, Tex.",
+"p": [
+-98.514206,
+31.248701
+]
+},
+"ATSF_SAN_SABA_TX": {
+"name": "San Saba, Tex.",
+"p": [
+-98.717688,
+31.198478
+]
+},
+"ATSF_ALGERITA_TX": {
+"name": "Algerita, Tex.",
+"p": [
+-98.849721,
+31.224569
+]
+},
+"ATSF_RICHLAND_SPGS_TX": {
+"name": "Richland Spgs., Tex.",
+"p": [
+-98.946757,
+31.274099
+]
+},
+"ATSF_HALL_TX": {
+"name": "Hall, Tex.",
+"p": [
+-99.050209,
+31.285896
+]
+},
+"ATSF_SELLMAN_TX": {
+"name": "Sellman, Tex.",
+"p": [
+-99.100624,
+31.253825
+]
+},
+"ATSF_SATUIT_TX": {
+"name": "Satuit, Tex.",
+"p": [
+-99.193936,
+31.201747
+]
+},
+"ATSF_NIBLOCK_TX": {
+"name": "Niblock, Tex.",
+"p": [
+-99.392988,
+31.145166
+]
+},
+"ATSF_MELVIN_TX": {
+"name": "Melvin, Tex.",
+"p": [
+-99.586561,
+31.200141
+]
+},
+"ATSF_WELVIEW_TX": {
+"name": "Welview, Tex.",
+"p": [
+-99.720331,
+31.222554
+]
+},
+"ATSF_EDEN_TX": {
+"name": "Eden, Tex.",
+"p": [
+-99.847266,
+31.212194
+]
+},
+"ATSF_LONE_GROVE_OK": {
+"name": "Lone Grove, Okla.",
+"p": [
+-97.283283,
+34.164551
+]
+},
+"ATSF_WILSON_OK": {
+"name": "Wilson, Okla.",
+"p": [
+-97.438301,
+34.159052
+]
+},
+"ATSF_HEALDTON_OK": {
+"name": "Healdton, Okla.",
+"p": [
+-97.490311,
+34.240315
+]
+},
+"ATSF_RINGLING_OK": {
+"name": "Ringling, Okla.",
+"p": [
+-97.59193,
+34.179707
+]
+},
+"ATSF_BON_WIER_LA": {
+"name": "Bon Wier, La.",
+"p": [
+-93.639532,
+30.738162
+]
+},
+"ATSF_MERRYVILLE_LA": {
+"name": "Merryville, La.",
+"p": [
+-93.540421,
+30.753828
+]
+},
+"ATSF_HITE_LA": {
+"name": "Hite, La.",
+"p": [
+-93.323553,
+30.822423
+]
+},
+"ATSF_DE_RIDDER_LA": {
+"name": "De Ridder, La.",
+"p": [
+-93.272411,
+30.842025
+]
+},
+"ATSF_IKES_LA": {
+"name": "Ikes, La.",
+"p": [
+-93.204027,
+30.883694
+]
+},
+"ATSF_CRAVENS_LA": {
+"name": "Cravens, La.",
+"p": [
+-93.015534,
+30.965053
+]
+},
+"ATSF_PITKIN_LA": {
+"name": "Pitkin, La.",
+"p": [
+-92.937226,
+30.934746
+]
+},
+"ATSF_ELIZABETH_LA": {
+"name": "Elizabeth, La.",
+"p": [
+-92.792907,
+30.868968
+]
+},
+"ATSF_OAKDALE_LA": {
+"name": "Oakdale, La.",
+"p": [
+-92.660088,
+30.812373
+]
+},
+"ATSF_MAYFIELD_KS": {
+"name": "Mayfield, Kan.",
+"p": [
+-97.536987,
+37.261601
+]
+},
+"ATSF_ARGONIA_KS": {
+"name": "Argonia, Kan.",
+"p": [
+-97.759277,
+37.263556
+]
+},
+"ATSF_CRISFIELD_KS": {
+"name": "Crisfield, Kan.",
+"p": [
+-98.307602,
+37.175319
+]
+},
+"ATSF_YEWED_OK": {
+"name": "Yewed, Okla.",
+"p": [
+-98.410229,
+36.683157
+]
+},
+"ATSF_CARMEN_OK": {
+"name": "Carmen, Okla.",
+"p": [
+-98.454115,
+36.577763
+]
+},
+"ATSF_ALINE_OK": {
+"name": "Aline, Okla.",
+"p": [
+-98.453291,
+36.508005
+]
+},
+"ATSF_WEST_CLEO_OK": {
+"name": "West Cleo, Okla.",
+"p": [
+-98.466007,
+36.403494
+]
+},
+"ATSF_ORIENTA_OK": {
+"name": "Orienta, Okla.",
+"p": [
+-98.475681,
+36.358408
+]
+},
+"ATSF_FAIRVIEW_OK": {
+"name": "Fairview, Okla.",
+"p": [
+-98.4813,
+36.268451
+]
+},
+"ATSF_LONGDALE_OK": {
+"name": "Longdale, Okla.",
+"p": [
+-98.550332,
+36.134438
+]
+},
+"ATSF_CANTON_OK": {
+"name": "Canton, Okla.",
+"p": [
+-98.589842,
+36.055073
+]
+},
+"ATSF_OAKWOOD_OK": {
+"name": "Oakwood, Okla.",
+"p": [
+-98.703642,
+35.929886
+]
+},
+"ATSF_NOBSCOTT_OK": {
+"name": "Nobscott, Okla.",
+"p": [
+-98.736193,
+35.846311
+]
+},
+"ATSF_THOMAS_OK": {
+"name": "Thomas, Okla.",
+"p": [
+-98.759828,
+35.748574
+]
+},
+"ATSF_CUSTER_CITY_OK": {
+"name": "Custer City, Okla.",
+"p": [
+-98.883724,
+35.666326
+]
+},
+"ATSF_ARAPAHO_OK": {
+"name": "Arapaho, Okla.",
+"p": [
+-98.94935,
+35.582444
+]
+},
+"ATSF_CLINTON_OK": {
+"name": "Clinton, Okla.",
+"p": [
+-98.983045,
+35.513324
+]
+},
+"ATSF_BRAITHWAITE_OK": {
+"name": "Braithwaite, Okla.",
+"p": [
+-99.060141,
+35.371934
+]
+},
+"ATSF_DILL_CITY_OK": {
+"name": "Dill City, Okla.",
+"p": [
+-99.133296,
+35.276356
+]
+},
+"ATSF_SENTINEL_OK": {
+"name": "Sentinel, Okla.",
+"p": [
+-99.177941,
+35.158983
+]
+},
+"ATSF_CAMBRIDGE_OK": {
+"name": "Cambridge, Okla.",
+"p": [
+-99.205567,
+35.073402
+]
+},
+"ATSF_LONE_WOLF_OK": {
+"name": "Lone Wolf, Okla.",
+"p": [
+-99.240174,
+34.989421
+]
+},
+"ATSF_LUGERT_OK": {
+"name": "Lugert, Okla.",
+"p": [
+-99.278768,
+34.886583
+]
+},
+"ATSF_BLAIR_OK": {
+"name": "Blair, Okla.",
+"p": [
+-99.337264,
+34.778916
+]
+},
+"ATSF_ALTUS_OK": {
+"name": "Altus, Okla.",
+"p": [
+-99.344617,
+34.648867
+]
+},
+"ATSF_ELMER_OKLA_OK": {
+"name": "Elmer, Okla., Okla.",
+"p": [
+-99.353486,
+34.485673
+]
+},
+"ATSF_ODELL_TEX_TX": {
+"name": "Odell, Tex., Tex.",
+"p": [
+-99.415277,
+34.350525
+]
+},
+"ATSF_CHILLICOTHE_TX": {
+"name": "Chillicothe, Tex.",
+"p": [
+-99.519687,
+34.256624
+]
+},
+"ATSF_MEDICINE_MOUND_TX": {
+"name": "Medicine Mound, Tex.",
+"p": [
+-99.591927,
+34.18939
+]
+},
+"ATSF_MARGARET_TX": {
+"name": "Margaret, Tex.",
+"p": [
+-99.643973,
+34.053773
+]
+},
+"ATSF_CROWELL_TX": {
+"name": "Crowell, Tex.",
+"p": [
+-99.720012,
+33.980853
+]
+},
+"ATSF_FOARD_CITY_TX": {
+"name": "Foard City, Tex.",
+"p": [
+-99.792257,
+33.884437
+]
+},
+"ATSF_TRUSCOTT_TX": {
+"name": "Truscott, Tex.",
+"p": [
+-99.814785,
+33.758583
+]
+},
+"ATSF_BENJAMIN_TX": {
+"name": "Benjamin, Tex.",
+"p": [
+-99.797778,
+33.581933
+]
+},
+"ATSF_KNOX_CITY_TX": {
+"name": "Knox City, Tex.",
+"p": [
+-99.822921,
+33.419742
+]
+},
+"ATSF_OBRIEN_TX": {
+"name": "O'Brien, Tex.",
+"p": [
+-99.842131,
+33.385839
+]
+},
+"ATSF_ROCHESTER_TX": {
+"name": "Rochester, Tex.",
+"p": [
+-99.852245,
+33.317355
+]
+},
+"ATSF_RULE_TX": {
+"name": "Rule, Tex.",
+"p": [
+-99.895093,
+33.185332
+]
+},
+"ATSF_SAGERTON_TX": {
+"name": "Sagerton, Tex.",
+"p": [
+-99.959889,
+33.078828
+]
+},
+"ATSF_HAMLIN_TX": {
+"name": "Hamlin, Tex.",
+"p": [
+-100.122675,
+32.882603
+]
+},
+"ATSF_MCCAULLEY_TX": {
+"name": "McCaulley, Tex.",
+"p": [
+-100.209088,
+32.779275
+]
+},
+"ATSF_SYLVESTER_TX": {
+"name": "Sylvester, Tex.",
+"p": [
+-100.2556,
+32.720409
+]
+},
+"ATSF_LONGWORTH_TX": {
+"name": "Longworth, Tex.",
+"p": [
+-100.348757,
+32.646181
+]
+},
+"ATSF_SWEETWATER_TX": {
+"name": "Sweetwater, Tex.",
+"p": [
+-100.412062,
+32.467447
+]
+},
+"ATSF_SHAUFLER_TX": {
+"name": "Shaufler, Tex.",
+"p": [
+-100.436611,
+32.396576
+]
+},
+"ATSF_MARYNEAL_TX": {
+"name": "Maryneal, Tex.",
+"p": [
+-100.453837,
+32.231904
+]
+},
+"ATSF_BLACKWELL_TX": {
+"name": "Blackwell, Tex.",
+"p": [
+-100.320449,
+32.084823
+]
+},
+"ATSF_FT_CHADBOURNE_TX": {
+"name": "Ft. Chadbourne, Tex.",
+"p": [
+-100.289825,
+31.999865
+]
+},
+"ATSF_BRONTE_TX": {
+"name": "Bronte, Tex.",
+"p": [
+-100.295071,
+31.887828
+]
+},
+"ATSF_TENNYSON_TX": {
+"name": "Tennyson, Tex.",
+"p": [
+-100.286362,
+31.745289
+]
+},
+"ATSF_WOOLAND_TX": {
+"name": "Wooland, Tex.",
+"p": [
+-100.331258,
+31.660197
+]
+},
+"ATSF_TANKERSLY_TX": {
+"name": "Tankersly, Tex.",
+"p": [
+-100.590194,
+31.352884
+]
+},
+"ATSF_MERTZON_TX": {
+"name": "Mertzon, Tex.",
+"p": [
+-100.805929,
+31.29089
+]
+},
+"ATSF_BARNHART_TX": {
+"name": "Barnhart, Tex.",
+"p": [
+-101.15576,
+31.132054
+]
+},
+"ATSF_BIG_LAKE_TX": {
+"name": "Big Lake, Tex.",
+"p": [
+-101.461297,
+31.189504
+]
+},
+"ATSF_BEST_TX": {
+"name": "Best, Tex.",
+"p": [
+-101.622625,
+31.222589
+]
+},
+"ATSF_RITA_SANTA_TX": {
+"name": "Rita Santa, Tex.",
+"p": [
+-101.658537,
+31.223633
+]
+},
+"ATSF_TEXON_TX": {
+"name": "Texon, Tex.",
+"p": [
+-101.692861,
+31.224615
+]
+},
+"ATSF_RANKIN_TX": {
+"name": "Rankin, Tex.",
+"p": [
+-101.937789,
+31.222852
+]
+},
+"ATSF_MCCAMEY_TX": {
+"name": "McCamey, Tex.",
+"p": [
+-102.223827,
+31.134989
+]
+},
+"ATSF_GIRVIN_TX": {
+"name": "Girvin, Tex.",
+"p": [
+-102.394796,
+31.078395
+]
+},
+"ATSF_OWEGO_TX": {
+"name": "Owego, Tex.",
+"p": [
+-102.515163,
+31.066648
+]
+},
+"ATSF_FORT_STOCKTON_TX": {
+"name": "Fort Stockton, Tex.",
+"p": [
+-102.878536,
+30.893714
+]
+},
+"ATSF_BELDING_TX": {
+"name": "Belding, Tex.",
+"p": [
+-103.028163,
+30.787595
+]
+},
+"ATSF_CHANCELLOR_TX": {
+"name": "Chancellor, Tex.",
+"p": [
+-103.184842,
+30.684939
+]
+},
+"ATSF_HOVEY_TX": {
+"name": "Hovey, Tex.",
+"p": [
+-103.384103,
+30.607436
+]
+},
+"ATSF_TITLEY_TX": {
+"name": "Titley, Tex.",
+"p": [
+-103.613662,
+30.458682
+]
+},
+"SP_ALPINE_TX": {
+"name": "Alpine, Tex.",
+"p": [
+-103.658899,
+30.357696
+]
+},
+"ATSF_PAISANO_TX": {
+"name": "Paisano, Tex.",
+"p": [
+-103.819152,
+30.275497
+]
+},
+"ATSF_TINAJA_TX": {
+"name": "Tinaja, Tex.",
+"p": [
+-103.99746,
+30.188244
+]
+},
+"ATSF_PRESIDIO_TX": {
+"name": "Presidio, Tex.",
+"p": [
+-104.37065,
+29.555512
+]
+},
+"ATSF_OGG_TX": {
+"name": "Ogg, Tex.",
+"p": [
+-101.890157,
+34.834607
+]
+},
+"ATSF_HAPPY_TX": {
+"name": "Happy, Tex.",
+"p": [
+-101.854591,
+34.744236
+]
+},
+"ATSF_KAFFIR_TX": {
+"name": "Kaffir, Tex.",
+"p": [
+-101.820193,
+34.63203
+]
+},
+"ATSF_TULIA_TX": {
+"name": "Tulia, Tex.",
+"p": [
+-101.778048,
+34.538362
+]
+},
+"ATSF_EUNICE_TX": {
+"name": "Eunice, Tex.",
+"p": [
+-101.769298,
+34.473721
+]
+},
+"ATSF_KRESS_TX": {
+"name": "Kress, Tex.",
+"p": [
+-101.748023,
+34.366467
+]
+},
+"ATSF_FINNEY_TX": {
+"name": "Finney, Tex.",
+"p": [
+-101.715462,
+34.275814
+]
+},
+"ATSF_PLAINVIEW_TX": {
+"name": "Plainview, Tex.",
+"p": [
+-101.703153,
+34.194098
+]
+},
+"ATSF_FURGUSON_TX": {
+"name": "Furguson, Tex.",
+"p": [
+-101.751084,
+34.127288
+]
+},
+"ATSF_HALE_CENTER_TX": {
+"name": "Hale Center, Tex.",
+"p": [
+-101.840168,
+34.062644
+]
+},
+"ATSF_UNDERWOOD_TX": {
+"name": "Underwood, Tex.",
+"p": [
+-101.844549,
+33.982779
+]
+},
+"ATSF_ABERNATHY_TX": {
+"name": "Abernathy, Tex.",
+"p": [
+-101.839197,
+33.833497
+]
+},
+"ATSF_MONROE_TX": {
+"name": "Monroe, Tex.",
+"p": [
+-101.836676,
+33.743294
+]
+},
+"ATSF_LUBBOCK_TX": {
+"name": "Lubbock, Tex.",
+"p": [
+-101.843295,
+33.589118
+]
+},
+"ATSF_LARIAT_TX": {
+"name": "Lariat, Tex.",
+"p": [
+-102.900866,
+34.325398
+]
+},
+"ATSF_MULESHOE_TX": {
+"name": "Muleshoe, Tex.",
+"p": [
+-102.723522,
+34.226915
+]
+},
+"ATSF_SUDAN_TX": {
+"name": "Sudan, Tex.",
+"p": [
+-102.523566,
+34.067855
+]
+},
+"ATSF_AMHERST_TX": {
+"name": "Amherst, Tex.",
+"p": [
+-102.421732,
+33.996466
+]
+},
+"ATSF_LITTLEFIELD_TX": {
+"name": "Littlefield, Tex.",
+"p": [
+-102.321498,
+33.92066
+]
+},
+"ATSF_ANTON_TX": {
+"name": "Anton, Tex.",
+"p": [
+-102.167022,
+33.808455
+]
+},
+"ATSF_ROUNDUP_TX": {
+"name": "Roundup, Tex.",
+"p": [
+-102.107792,
+33.768353
+]
+},
+"ATSF_SHALLOWATER_TX": {
+"name": "Shallowater, Tex.",
+"p": [
+-101.997421,
+33.6893
+]
+},
+"ATSF_POSEY_TX": {
+"name": "Posey, Tex.",
+"p": [
+-101.717203,
+33.486704
+]
+},
+"ATSF_SLATON_TX": {
+"name": "Slaton, Tex.",
+"p": [
+-101.638532,
+33.442893
+]
+},
+"ATSF_SOUTHLAND_TX": {
+"name": "Southland, Tex.",
+"p": [
+-101.55031,
+33.366139
+]
+},
+"ATSF_POST_TX": {
+"name": "Post, Tex.",
+"p": [
+-101.37415,
+33.191579
+]
+},
+"ATSF_JUSTICEBURG_TX": {
+"name": "Justiceburg, Tex.",
+"p": [
+-101.203336,
+33.042512
+]
+},
+"ATSF_DERMOTT_TX": {
+"name": "Dermott, Tex.",
+"p": [
+-101.015952,
+32.853738
+]
+},
+"ATSF_SNYDER_TX": {
+"name": "Snyder, Tex.",
+"p": [
+-100.919215,
+32.733218
+]
+},
+"ATSF_HERMLEIGH_TX": {
+"name": "Hermleigh, Tex.",
+"p": [
+-100.755039,
+32.637616
+]
+},
+"ATSF_BLAIR_TX": {
+"name": "Blair, Tex.",
+"p": [
+-100.06502,
+32.422784
+]
+},
+"ATSF_VIEW_TX": {
+"name": "View, Tex.",
+"p": [
+-99.887602,
+32.3447
+]
+},
+"ATSF_BUFFALO_GAP_TX": {
+"name": "Buffalo Gap, Tex.",
+"p": [
+-99.832277,
+32.274045
+]
+},
+"ATSF_TUSCOLA_TX": {
+"name": "Tuscola, Tex.",
+"p": [
+-99.793748,
+32.210584
+]
+},
+"ATSF_LAWN_TX": {
+"name": "Lawn, Tex.",
+"p": [
+-99.744767,
+32.137088
+]
+},
+"ATSF_NOVICE_TX": {
+"name": "Novice, Tex.",
+"p": [
+-99.627761,
+31.989862
+]
+},
+"ATSF_SILVER_VALLEY_TX": {
+"name": "Silver Valley, Tex.",
+"p": [
+-99.547215,
+31.961774
+]
+},
+"ATSF_BANGS_TX": {
+"name": "Bangs, Tex.",
+"p": [
+-99.132792,
+31.715592
+]
+},
+"ATSF_PORTALES_NM": {
+"name": "Portales, N. Mex.",
+"p": [
+-103.33765,
+34.188655
+]
+},
+"ATSF_ELIDA_NM": {
+"name": "Elida, N. Mex.",
+"p": [
+-103.65661,
+33.948875
+]
+},
+"ATSF_KENNA_NM": {
+"name": "Kenna, N. Mex.",
+"p": [
+-103.774674,
+33.840362
+]
+},
+"ATSF_CAMPBELL_NM": {
+"name": "Campbell, N. Mex.",
+"p": [
+-104.208789,
+33.604409
+]
+},
+"ATSF_ROSWELL_NM": {
+"name": "Roswell, N. Mex.",
+"p": [
+-104.519463,
+33.394618
+]
+},
+"ATSF_CHISUM_NM": {
+"name": "Chisum, N. Mex.",
+"p": [
+-104.417971,
+33.260108
+]
+},
+"ATSF_DEXTER_NM": {
+"name": "Dexter, N. Mex.",
+"p": [
+-104.37244,
+33.197819
+]
+},
+"ATSF_GREENFIELD_NM": {
+"name": "Greenfield, N. Mex.",
+"p": [
+-104.349864,
+33.166935
+]
+},
+"ATSF_HAGERMAN_NM": {
+"name": "Hagerman, N. Mex.",
+"p": [
+-104.327753,
+33.114682
+]
+},
+"ATSF_LAKE_ARTHUR_NM": {
+"name": "Lake Arthur, N. Mex.",
+"p": [
+-104.369046,
+32.996653
+]
+},
+"ATSF_ARTESIA_NM": {
+"name": "Artesia, N. Mex.",
+"p": [
+-104.396829,
+32.843279
+]
+},
+"ATSF_DAYTON_NM": {
+"name": "Dayton, N. Mex.",
+"p": [
+-104.384906,
+32.72921
+]
+},
+"ATSF_LAKEWOOD_NM": {
+"name": "Lakewood, N. Mex.",
+"p": [
+-104.375009,
+32.635531
+]
+},
+"ATSF_CARLSBAD_NM": {
+"name": "Carlsbad, N. Mex.",
+"p": [
+-104.225139,
+32.418691
+]
+},
+"ATSF_OTIS_NM": {
+"name": "Otis, N. Mex.",
+"p": [
+-104.168684,
+32.350814
+]
+},
+"ATSF_LOVING_NM": {
+"name": "Loving, N. Mex.",
+"p": [
+-104.095707,
+32.286523
+]
+},
+"ATSF_MALAGA_NM": {
+"name": "Malaga, N. Mex.",
+"p": [
+-104.071334,
+32.225225
+]
+},
+"ATSF_RED_BLUFF_NM": {
+"name": "Red Bluff, N. Mex.",
+"p": [
+-104.038849,
+32.073854
+]
+},
+"ATSF_CORRAL_TX": {
+"name": "Corral, Tex.",
+"p": [
+-104.004544,
+32.006933
+]
+},
+"ATSF_ANGELES_TX": {
+"name": "Angeles, Tex.",
+"p": [
+-103.960578,
+31.898898
+]
+},
+"ATSF_ORLA_TX": {
+"name": "Orla, Tex.",
+"p": [
+-103.899192,
+31.828486
+]
+},
+"ATSF_ARNO_TX": {
+"name": "Arno, Tex.",
+"p": [
+-103.63217,
+31.660785
+]
+},
+"ATSF_PECOS_TX": {
+"name": "Pecos, Tex.",
+"p": [
+-103.495848,
+31.428113
+]
+},
+"ATSF_FOLLETT_TX": {
+"name": "Follett, Tex.",
+"p": [
+-100.142377,
+36.429491
+]
+},
+"ATSF_DARROUZETT_TX": {
+"name": "Darrouzett, Tex.",
+"p": [
+-100.324914,
+36.442652
+]
+},
+"ATSF_BOOKER_TX": {
+"name": "Booker, Tex.",
+"p": [
+-100.536985,
+36.456125
+]
+},
+"ATSF_PERRYTON_TX": {
+"name": "Perryton, Tex.",
+"p": [
+-100.803567,
+36.400395
+]
+},
+"ATSF_FARNSWORTH_TX": {
+"name": "Farnsworth, Tex.",
+"p": [
+-100.969957,
+36.320147
+]
+},
+"ATSF_WAKA_TX": {
+"name": "Waka, Tex.",
+"p": [
+-101.047044,
+36.282721
+]
+},
+"ATSF_SPEARMAN_TX": {
+"name": "Spearman, Tex.",
+"p": [
+-101.195861,
+36.201188
+]
+},
+"ATSF_SKELLYTOWN_TX": {
+"name": "Skellytown, Tex.",
+"p": [
+-101.170653,
+35.568677
+]
+},
+"ATSF_CASTANEDA_OK": {
+"name": "Castaneda, Okla.",
+"p": [
+-102.52397,
+36.875375
+]
+},
+"ATSF_CAMPO_CO": {
+"name": "Campo, Colo.",
+"p": [
+-102.582369,
+37.094105
+]
+},
+"ATSF_BISONTE_CO": {
+"name": "Bisonte, Colo.",
+"p": [
+-102.591981,
+37.249054
+]
+},
+"ATSF_HARBORD_CO": {
+"name": "Harbord, Colo.",
+"p": [
+-102.811831,
+37.49679
+]
+},
+"ATSF_FRICK_CO": {
+"name": "Frick, Colo.",
+"p": [
+-102.956779,
+37.586214
+]
+},
+"ATSF_RUXTON_CO": {
+"name": "Ruxton, Colo.",
+"p": [
+-103.147646,
+37.749298
+]
+},
+"ATSF_GILPIN_CO": {
+"name": "Gilpin, Colo.",
+"p": [
+-103.183913,
+37.94328
+]
+},
+"ATSF_BORGER_TX": {
+"name": "Borger, Tex.",
+"p": [
+-101.386751,
+35.663239
+]
+},
+"ATSF_LOCKNEY_TX": {
+"name": "Lockney, Tex.",
+"p": [
+-101.444772,
+34.117065
+]
+},
+"ATSF_FLOYDADA_TX": {
+"name": "Floydada, Tex.",
+"p": [
+-101.332117,
+33.987482
+]
+},
+"ATSF_IDALOU_TX": {
+"name": "Idalou, Tex.",
+"p": [
+-101.683437,
+33.667218
+]
+},
+"ATSF_LORENZO_TX": {
+"name": "Lorenzo, Tex.",
+"p": [
+-101.534888,
+33.667551
+]
+},
+"ATSF_RALLS_TX": {
+"name": "Ralls, Tex.",
+"p": [
+-101.387357,
+33.674589
+]
+},
+"ATSF_CROSBYTON_TX": {
+"name": "Crosbyton, Tex.",
+"p": [
+-101.232932,
+33.663307
+]
+},
+"ATSF_DOUD_TX": {
+"name": "Doud, Tex.",
+"p": [
+-101.941304,
+33.552632
+]
+},
+"ATSF_HURLWOOD_TX": {
+"name": "Hurlwood, Tex.",
+"p": [
+-102.040278,
+33.577131
+]
+},
+"ATSF_LEVELLAND_TX": {
+"name": "Levelland, Tex.",
+"p": [
+-102.378362,
+33.59394
+]
+},
+"ATSF_WHITEFACE_TX": {
+"name": "Whiteface, Tex.",
+"p": [
+-102.612174,
+33.597904
+]
+},
+"ATSF_LEHMAN_TX": {
+"name": "Lehman, Tex.",
+"p": [
+-102.806277,
+33.62195
+]
+},
+"ATSF_BLEDSOE_TX": {
+"name": "Bledsoe, Tex.",
+"p": [
+-103.020039,
+33.623572
+]
+},
+"ATSF_MOBEETIE_TX": {
+"name": "Mobeetie, Tex.",
+"p": [
+-100.436708,
+35.538214
+]
+},
+"ATSF_BRISCOE_TX": {
+"name": "Briscoe, Tex.",
+"p": [
+-100.286656,
+35.586355
+]
+},
+"ATSF_ALLISON_TX": {
+"name": "Allison, Tex.",
+"p": [
+-100.099965,
+35.604863
+]
+},
+"ATSF_REYDON_OK": {
+"name": "Reydon, Okla.",
+"p": [
+-99.917184,
+35.65141
+]
+},
+"ATSF_CHEYENNE_OK": {
+"name": "Cheyenne, Okla.",
+"p": [
+-99.671896,
+35.617971
+]
+},
+"ATSF_STRONG_CITY_OK": {
+"name": "Strong City, Okla.",
+"p": [
+-99.594963,
+35.670704
+]
+},
+"ATSF_HAMMON_OK": {
+"name": "Hammon, Okla.",
+"p": [
+-99.385023,
+35.634663
+]
+},
+"ATSF_BUTLER_OK": {
+"name": "Butler, Okla.",
+"p": [
+-99.233226,
+35.63997
+]
+},
+"ATSF_ROPES_TX": {
+"name": "Ropes, Tex.",
+"p": [
+-102.160013,
+33.41091
+]
+},
+"ATSF_MEADOW_TX": {
+"name": "Meadow, Tex.",
+"p": [
+-102.20568,
+33.337167
+]
+},
+"ATSF_BROWNFIELD_TX": {
+"name": "Brownfield, Tex.",
+"p": [
+-102.281948,
+33.184299
+]
+},
+"ATSF_SEAGRAVES_TX": {
+"name": "Seagraves, Tex.",
+"p": [
+-102.56083,
+32.940298
+]
+},
+"ATSF_WILSON_TX": {
+"name": "Wilson, Tex.",
+"p": [
+-101.723204,
+33.317075
+]
+},
+"ATSF_TAHOKA_TX": {
+"name": "Tahoka, Tex.",
+"p": [
+-101.788313,
+33.16621
+]
+},
+"ATSF_ODONNELL_TX": {
+"name": "O'Donnell, Tex.",
+"p": [
+-101.836778,
+32.965846
+]
+},
+"ATSF_LAMESA_TX": {
+"name": "Lamesa, Tex.",
+"p": [
+-101.949772,
+32.738327
+]
+},
+"ATSF_CHRISTOVAL_TX": {
+"name": "Christoval, Tex.",
+"p": [
+-100.49093,
+31.235076
+]
+},
+"ATSF_ELDORADO_TX": {
+"name": "Eldorado, Tex.",
+"p": [
+-100.583137,
+30.868771
+]
+},
+"ATSF_SONORA_TX": {
+"name": "Sonora, Tex.",
+"p": [
+-100.642604,
+30.566371
+]
+}
+}
+}

@@ -1993,6 +1993,31 @@
       ]
     },
     {
+      "name": "atsf_build",
+      "script": "atsf_build.py",
+      "needs": [
+        "nkp_build",
+        "up_build",
+        "sp_build",
+        "milw_build",
+        "ssw_build",
+        "on_build"
+      ],
+      "inputs": [
+        "timetables_atsf/specs.json",
+        "traces/atsf/atsf.geojson",
+        "traces/atsf/atsf_links.geojson",
+        "traces/kcmo/kcmo.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "atsf_track.py"
+      ],
+      "input_globs": [
+        "timetables_atsf/atsf_*.csv"
+      ]
+    },
+    {
       "name": "sirt_build",
       "script": "sirt_build.py",
       "needs": [

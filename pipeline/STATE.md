@@ -1,12 +1,12 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 511). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 512). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
 Brendan Dawe's "digital model railroad": an animated map of passenger trains and steamers running to their summer-1948 timetables: Canada and Newfoundland, Alaska, the
-United States as far as the Official Guide has been worked through (the Nickel Plate, December 2026), parts of Mexico, Cuba, Central America and Panama, plus a GTFS feed of the same.
+United States as far as the Official Guide has been worked through (the Santa Fe, December 2026; not every railway before it), parts of Mexico, Cuba, Central America and Panama, plus a GTFS feed of the same.
 The target week is **Monday 5 to Sunday 11 July 1948**.
 
 **Since 22 October 2026 the project lives in git** (Version 62 was the last zip bundle):
@@ -137,6 +137,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `erie_build` | erie_001 - erie_012 (the Erie; erie_006 the New Jersey & New York) | bo_build, nyc_build, prr_build, lv_build, wab_build, nysw_build | timetables_erie/erie_*.csv, specs.json, written by `python3 -W ignore tools/erie_lines.py` from timetables_erie/src, itself written by `python3 tools/erie_gen/gen.py` from tools/erie_gen/p*.txt (the tables as printed); track erie_track.py, traces/erie/ |
 | `nw_build` | nw_001 - nw_025 (the Norfolk & Western) | erie_build, bo_build, nyc_build, prr_build | timetables_nw/nw_*.csv, specs.json, written by `python3 -W ignore tools/nw_lines.py` from timetables_nw/src, itself written by `python3 tools/nw_gen/gen.py` from tools/nw_gen/p*.txt; stations, shared ids, names and states in timetables_nw/lines.json (_pt, _gid, _names, _st): the shortest way to do another railway; track nw_track.py, traces/nw/ (tools/nw_import.py, tools/nw_hosts.py) |
 | `nkp_build` | nkp_001 - nkp_004 (the Nickel Plate) | nw_build, erie_build, dlw_build, nyc_build | the same with nkp in place of nw (tools/nkp_gen/p474_475.txt has '@tz C' / '@tz E' rows); traces/nkp/ (tools/nkp_import.py, tools/nkp_hosts.py) |
+| `atsf_build` | atsf_001 - (the Santa Fe, G.C.&S.F., P.&S.F., and the Ferrocarril Kansas City, México y Oriente) | nkp_build, up_build, sp_build, milw_build, ssw_build, on_build | timetables_atsf/atsf_*.csv, specs.json. In order: tables as printed tools/atsf_gen/t*.txt (form: FORMAT.md; `python3 tools/atsf_gen/gen.py FILE` checks one), gen.py, make_lines.py (points, shared ids, names: points.json), `python3 -W ignore tools/atsf_lines.py`; track atsf_track.py, traces/atsf/ (tools/atsf_import.py, atsf_hosts.py), traces/kcmo/ (tools/kcmo_import.py). Needs `pip install geonamescache` to lay the lines, not to build |
 | `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
 | `sirt_build` | sirt_t, sirt_b, sirt_a (0 out, 1 in): the Staten Island Rapid Transit | bo_build | timetables_sirt/schedule.txt, traces/bo/bo.geojson; interurban style, B. & O. colour |
 | `lwv_build` | lwv_s, lwv_n (the Laurel Line, Scranton - Wilkes-Barre) | – | timetables_lwv/laurel_line.txt, traces/lwv/laurel_line.geojson (tools/lwv_import.py) |
@@ -371,6 +372,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
 - **Motor trains** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
+- **Transcribing by agents** (24 Dec 2026, the Santa Fe): one agent a page or group of small tables, all writing one checked text form (tools/atsf_gen/FORMAT.md), took about five minutes for 38 pages; condensed tables read apart are the check. Only when he asks for agents.
 - **Freight trains** in a passenger table ("Fht.", "Freight" columns) are left out unless a sign or note shows at least minimal passenger carriage, as in the caboose (Brendan, 22 Dec 2026).
 - **Sidings folders** in the Mississippi Rails files can hold the tracks into a downtown station (Reading Terminal; Brendan, 23 Dec 2026): look there when a line stops short of its terminal.
 - **Railways side by side** are both drawn (Brendan, 22 Dec 2026): `parallel.py`, an assembly pass, draws again what the builders hid as shared track, and the page moves the line and its trains up to 3 px aside (`par`).
@@ -457,6 +459,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 512: the Santa Fe system (atsf_build, 269 trains; G.C.&S.F. and P.&S.F. labels) and the Ferrocarril Kansas City, México y Oriente (12 trains); the U.P. over the Santa Fe in Santa Fe blue.
 - 511: one Washington Avenue station, St. Louis, at the Eads Bridge (N.Y.C. and Nickel Plate).
 - 510: the Norfolk & Western's electric division (Bluefield - Iaeger and branches); the Nickel Plate electric at Cleveland only on the Union Terminal's track.
 - 509: the Norfolk & Western (nw_build, 104 trains) and the Nickel Plate (nkp_build, 10 trains); Pennsylvania and B. & O. mixed trains no longer "MM".

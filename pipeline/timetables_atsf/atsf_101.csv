@@ -1,0 +1,6 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 101 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=57 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=58 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"White Deer, Tex.|ATSF_WHITE_DEER_TX",1,E,8.30a,11.30a
+10.1,"Skellytown, Tex.|ATSF_SKELLYTOWN_TX",1,E,9.00a,11.00a

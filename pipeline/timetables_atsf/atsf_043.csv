@@ -1,0 +1,17 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 43 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="daily" kind=motor
+#train col=c1 num=53 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Guthrie, Okla.|ATSF_GUTHRIE_OK",1,E,9.35a,5.20p
+13.9,"Crescent, Okla.|ATSF_CRESCENT_OK",0,E,10.00a,4.55p
+21.5,"Lovell, Okla.|ATSF_LOVELL_OK",0,E,10.09a,4.45p
+28.3,"Marshall, Okla.|ATSF_MARSHALL_OK",0,E,10.20a,4.35p
+36.3,"Douglas, Okla.|ATSF_DOUGLAS_OK",0,E,10.33a,4.20p
+43.9,"Fairmont, Okla.|ATSF_FAIRMONT_OK",0,E,10.45a,4.05p
+55.4,"Enid, Okla.|ATSF_ENID_OK",1,E,11.10a,3.45p
+68.8,"Hillsdale, Okla.|ATSF_HILLSDALE_OK",0,E,11.35a,3.18p
+76.7,"Nash, Okla.|ATSF_NASH_OK",0,E,11.45a,3.05p
+84.8,"Jet, Okla.|ATSF_JET_OK",0,E,11.57a,2.50p
+97.0,"Cherokee, Okla.|ATSF_CHEROKEE_OK",1,E,12.15p,2.35p
+107.8,"Burlington, Okla.|ATSF_BURLINGTON_OK",0,E,12.30p,2.20p
+116.9,"Kiowa, Kan.|ATSF_KIOWA_KS",1,E,12.45p,2.05p

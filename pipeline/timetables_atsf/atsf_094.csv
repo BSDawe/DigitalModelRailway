@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 94 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=54 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hanover Jct., N. Mex.|ATSF_HANOVER_JCT_NM",1,E,2.45p,3.50p
+3.3,"Hanover, N. Mex.|ATSF_HANOVER_NM",0,E,3.00p,3.35p
+5.8,"Fierro, N. Mex.|ATSF_FIERRO_NM",1,E,3.15p,3.20p

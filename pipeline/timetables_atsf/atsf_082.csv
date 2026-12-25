@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 82 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=26 dir=down days="Mon" kind=mixed
+#train col=c1 num=25 dir=up days="Mon" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Prescott, Ariz.|ATSF_PRESCOTT_AZ",1,E,11.00a,4.45p
+6.1,"Entro, Ariz.|ATSF_ENTRO_AZ",0,E,11.25a,4.25p
+22.8,"Humboldt, Ariz.|ATSF_HUMBOLDT_AZ",0,E,12.50p,3.00p
+32.0,"Mayer, Ariz.|ATSF_MAYER_AZ",1,E,1.30p,2.05p
+34.2,"Blue Bell, Ariz.|ATSF_BLUE_BELL_AZ",1,E,1.40p,1.55p

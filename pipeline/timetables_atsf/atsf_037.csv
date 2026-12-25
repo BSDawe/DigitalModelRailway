@@ -1,0 +1,19 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 37 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=26 dir=down days="daily" kind=passenger
+#train col=c1 num=25 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Carlsbad, N. Mex.|ATSF_CARLSBAD_NM",1,E,9.00p,10.15a
+18.6,"Lakewood, N. Mex.|ATSF_LAKEWOOD_NM",0,E,f9.29p,f9.45a
+25.1,"Dayton, N. Mex.|ATSF_DAYTON_NM",0,E,f9.37p,f9.34a
+33.1,"Artesia, N. Mex.|ATSF_ARTESIA_NM",1,E,9.52p,9.20a
+43.9,"Lake Arthur, N. Mex.|ATSF_LAKE_ARTHUR_NM",0,E,10.10p,8.59a
+52.5,"Hagerman, N. Mex.|ATSF_HAGERMAN_NM",0,E,10.24p,8.44a
+56.4,"Greenfield, N. Mex.|ATSF_GREENFIELD_NM",0,E,f10.31p,f8.37a
+58.8,"Dexter, N. Mex.|ATSF_DEXTER_NM",0,E,10.37p,8.33a
+63.9,"Chisum, N. Mex.|ATSF_CHISUM_NM",0,E,f10.43p,f8.24a
+75.2,"Roswell, N. Mex.|ATSF_ROSWELL_NM",1,E,11.05p,8.05a
+100.6,"Campbell, N. Mex.|ATSF_CAMPBELL_NM",0,E,f11.55p,f7.05a
+130.5,"Kenna, N. Mex.|ATSF_KENNA_NM",0,E,12.44a,f6.17a
+140.8,"Elida, N. Mex.|ATSF_ELIDA_NM",0,E,1.06a,6.00a
+165.4,"Portales, N. Mex.|ATSF_PORTALES_NM",1,E,1.44a,5.20a
+183.7,"Clovis, N. Mex.|ATSF_CLOVIS_NM",1,E,2.20a,4.45a

@@ -1,0 +1,22 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 32 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=69 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=70 dir=up days="Mon,Wed,Fri" kind=mixed
+#train col=c2 num=70 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2
+0.0,"Great Bend, Kan.|ATSF_GREAT_BEND_KS",1,E,10.00a,4.00p,4.00p
+8.3,"Heizer, Kan.|ATSF_HEIZER_KS",0,E,10.20a,3.25p,3.25p
+15.4,"Albert, Kan.|ATSF_ALBERT_KS",0,E,10.45a,3.05p,3.05p
+19.8,"Shaffer, Kan.|ATSF_SHAFFER_KS",0,E,11.00a,2.45p,2.45p
+24.5,"Timken, Kan.|ATSF_TIMKEN_KS",0,E,11.17a,2.25p,2.25p
+32.2,"Rush Center, Kan.|ATSF_RUSH_CENTER_KS",0,E,11.42a,2.05p,2.05p
+39.1,"Nekoma, Kan.|ATSF_NEKOMA_KS",0,E,12.02p,1.45p,1.45p
+45.1,"Alexander, Kan.|ATSF_ALEXANDER_KS",0,E,12.25p,1.25p,1.25p
+52.8,"Bazine, Kan.|ATSF_BAZINE_KS",0,E,1.01p,1.01p,1.01p
+64.4,"Ness City, Kan.|ATSF_NESS_CITY_KS",1,E,1.35p,12.35p,12.35p
+72.8,"Laird, Kan.|ATSF_LAIRD_KS",0,E,f2.00p,f11.42a,f11.42a
+80.5,"Beeler, Kan.|ATSF_BEELER_KS",0,E,2.25p,11.27a,11.27a
+87.2,"Alamota, Kan.|ATSF_ALAMOTA_KS",0,E,2.45p,11.12a,11.12a
+96.0,"Dighton, Kan.|ATSF_DIGHTON_KS",0,E,3.10p,10.55a,10.55a
+103.5,"Amy, Kan.|ATSF_AMY_KS",0,E,3.35p,f10.28a,f10.28a
+109.8,"Grigston, Kan.|ATSF_GRIGSTON_KS",0,E,3.50p,10.15a,10.15a
+120.1,"Scott City, Kan.|ATSF_SCOTT_CITY_KS",1,E,4.35p,9.45a,9.45a

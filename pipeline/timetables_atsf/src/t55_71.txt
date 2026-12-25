@@ -1,0 +1,275 @@
+# Santa Fe, Tables 55 - 71, Official Guide May 1948 (page t55_71.png); left columns read down (s), right columns up (n). Tables 55 - 57 Mountain time, 58 and 62 - 66 Pacific time
+# Table 55, Williams and Grand Canyon, February 29, 1948, Mountain time
+
+@table t55s Williams - Grand Canyon
+@cols 14
+@days daily
+@start 4.15a
+@end a
+@section A M
+0.0 | Williams | 4.15
+9.5 | Red Lake | f4.39
+21.1 | Quivero | f5.04
+38.3 | Willaha | -
+45.5 | Anita | f5.47
+52.6 | Apex | f6.12
+57.8 | Coconino | f6.28
+64.3 | Grand Canyon | 7.00
+
+@table t55n Grand Canyon - Williams
+@cols 15
+@days daily
+@start 8.00p
+@end p
+@section A M
+0.0 | Grand Canyon | 8.00
+6.5 | Coconino | -
+11.7 | Apex | f8.27
+18.8 | Anita | f8.43
+26.0 | Willaha | f8.54
+43.2 | Quivero | f9.25
+54.8 | Red Lake | f9.48
+64.3 | Williams | 10.20
+# Table 55, left out: four bus columns, all daily: Williams lv 7.05 p.m. - Grand Canyon ar 9.05 p.m.; Williams lv 10.20 a.m. - ar 12.20 p.m.; Grand Canyon lv 8.00 a.m. - Williams ar 10.00 a.m.; Grand Canyon lv 4.45 p.m. - Williams ar 6.45 p.m.
+# Table 56, Prescott and Blue Bell, February 29, 1948, Mountain time; both trains Mixed, sign e = Monday only
+
+@table t56s Prescott - Blue Bell
+@cols M26
+@days Mon
+@start 9.00a
+@end a
+@section A M
+0.0 | Prescott | 9.00
+6.1 | Entro | 9.25
+22.8 | Humboldt | 10.50
+32.0 | Mayer | 11.30
+34.2 | Blue Bell | 11.40
+
+@table t56n Blue Bell - Prescott
+@cols M25
+@days Mon
+@start 11.55a
+@end p
+@section A M
+0.0 | Blue Bell | 11.55
+2.2 | Mayer | 12.05
+11.4 | Humboldt | 1.00
+28.1 | Entro | 2.25
+34.2 | Prescott | 2.45
+# Table 57, Drake and Clarkdale, February 29, 1948, Mountain time; both trains Mixed
+
+@table t57s Drake - Clarkdale
+@cols M235
+@days exSun
+@start 12.20p
+@end p
+@section A M
+0.0 | Drake | 12.20
+18.8 | Perkinsville | 1.25
+38.0 | Clarkdale | 2.40
+
+@table t57n Clarkdale - Drake
+@cols M236
+@days exSun
+@start 9.10a
+@end a
+@section A M
+0.0 | Clarkdale | 9.10
+19.2 | Perkinsville | 10.15
+38.0 | Drake | 11.30
+# Table 58, Rice and Blythe, February 29, 1948, Pacific time; both trains Mixed; 25 except Monday, 26 except Sunday (leaves Blythe in the evening, arrives Rice the next morning)
+
+@table t58s Rice - Blythe
+@cols M25
+@days exMon
+@start 4.45a
+@end a
+@section A P
+0.0 | Rice | 4.45
+18.3 | Midland | 6.00
+22.6 | Inca | -
+42.0 | Blythe | 7.30
+
+@table t58n Blythe - Rice
+@cols M26
+@days exSun
+@start 9.30p
+@end a
+@section A P
+0.0 | Blythe | 9.30
+19.4 | Inca | -
+23.7 | Midland | 12.01
+42.0 | Rice | 2.00
+# Table 63, Corona and Elsinore, February 29, 1948, Pacific time; both trains Mixed
+
+@table t63s Corona - Elsinore
+@cols M508
+@days exSun
+@start 10.30a
+@end a
+@section A P
+0.0 | Corona | 10.30
+17.8 | Alberhill | 11.25
+23.4 | Elsinore | 11.50
+
+@table t63n Elsinore - Corona
+@cols M509
+@days exSun
+@start 12.30p
+@end p
+@section A P
+0.0 | Elsinore | 12.30
+5.6 | Alberhill | 1.10
+23.4 | Corona | 2.40
+# Table 64, San Bernardino and Los Angeles, March 21, 1948, Pacific time
+
+@table t64s San Bernardino - Los Angeles
+@cols 23 55 51
+@days daily daily daily
+@start 8.45a 1.40p 7.00a
+@end a p a
+@name 23 The Grand Canyon
+@section A P
+0.0 | San Bernardino | 8.45 1.40 7.00
+3.5 | Colton | - 1.52 7.10
+7.3 | Highgrove | - 1.58 7.16
+10.4 | Riverside | 9.05 2.10 7.25
+14.6 | Casa Blanca | - 2.15 7.32
+17.0 | Arlington | - 2.20 7.36
+24.7 | Corona (Norco) | f9.23 2.35 7.48
+41.3 | Atwood | - 3.02 8.10
+43.6 | Placentia | - 3.06 8.15
+46.6 | Fullerton | f9.51 3.12 8.27
+72.2 | Los Angeles | 10.40 4.10 9.20
+
+@table t64n Los Angeles - San Bernardino
+@cols 24 54
+@days daily daily
+@start 1.30p 5.30p
+@end p p
+@name 24 The Grand Canyon
+@section A P
+0.0 | Los Angeles | 1.30 5.30
+25.6 | Fullerton | 2.05 6.13
+28.6 | Placentia | - 6.18
+30.9 | Atwood | - 6.24
+47.5 | Corona (Norco) | f2.35 6.52
+55.2 | Arlington | - f7.06
+57.6 | Casa Blanca | - f7.11
+61.8 | Riverside | 3.00 7.22
+64.9 | Highgrove | - 7.30
+68.7 | Colton | - 7.40
+72.2 | San Bernardino | 3.25 7.50
+# Table 64, printed between Atwood and Placentia, dotted in every column (no train), the way via Orange: 43.7 Olive, 47.2 Orange, 52.1 Anaheim
+# Table 64, note in the margin: Taxi service provided between Riverside and San Bernardino for interstate travel. Rail-Auto sign at the head of the table, at Riverside and at Los Angeles
+# Table 64a, Fullerton and Long Beach, February 29, 1948: Motor Coach Connections (Daily Service), Via Santa Fe Trailways Bus Service; no block. Connection with train 23: Fullerton ar f9.51 a.m. (train), lv 10.00 a.m., Long Beach ar 11.05 a.m.; with train 24: Long Beach lv 12.30 p.m., Fullerton ar 1.35 p.m., lv 2.05 p.m. (train)
+# Table 65, Corcoran and Fresno (via Visalia), February 29, 1948, Pacific time; triangle = Motor at all four trains; 15 and 26 only Calwa - Fresno
+
+@table t65s Corcoran - Fresno
+@cols 15 25
+@days daily daily
+@start 5.40a 1.00p
+@end a p
+@note motor 15 25
+@section A P
+0.0 | Corcoran | . 1.00
+4.1 | Waukena | . f1.06
+14.7 | Tulare | . 1.25
+24.8 | Visalia | . 1.45
+31.4 | Peral | . f1.55
+35.8 | Calgro | . f2.01
+38.1 | Cutler | . 2.05
+41.3 | Sultana | . f2.10
+44.8 | Dinuba | . f2.16
+48.5 | Reedley | . 2.25
+50.7 | Lacjac | . f2.30
+53.1 | Parlier | . 2.35
+58.2 | Del Rey | . 2.45
+64.1 | Lone Star | . f2.52
+68.6 | Calwa | 5.40 3.02
+71.5 | Fresno | 5.50 3.10
+
+@table t65n Fresno - Corcoran
+@cols 30 26
+@days daily daily
+@start 6.15a 3.20p
+@end a p
+@note motor 30 26
+@section A P
+0.0 | Fresno | 6.15 3.20
+2.9 | Calwa | 6.25 3.27
+7.4 | Lone Star | f6.32 .
+13.3 | Del Rey | 6.41 .
+18.4 | Parlier | 6.51 .
+20.8 | Lacjac | f6.55 .
+23.0 | Reedley | 7.03 .
+26.7 | Dinuba | 7.10 .
+30.2 | Sultana | f7.17 .
+33.4 | Cutler | 7.22 .
+35.7 | Calgro | f7.32 .
+40.1 | Peral | f7.39 .
+46.7 | Visalia | 7.52 .
+56.8 | Tulare | 8.14 .
+67.4 | Waukena | f8.35 .
+71.5 | Corcoran | 8.45 .
+# Table 66, San Bernardino and San Jacinto, February 29, 1948, Pacific time; both trains Mixed
+
+@table t66s San Bernardino - San Jacinto
+@cols M505
+@days exSun
+@start 9.05a
+@end a
+@section A P
+0.0 | San Bernardino | 9.05
+3.5 | Colton | f9.16
+7.3 | Highgrove | 9.25
+14.3 | Box Springs | f9.47
+16.6 | March Field | f9.52
+17.7 | Alessandro | f9.54
+20.6 | Val Verde | f10.00
+25.3 | Perris | 10.15
+29.2 | Ethanac | f10.27
+31.5 | Menifee | f10.34
+35.4 | Winchester | f10.46
+39.8 | Egan | f10.59
+42.5 | Hemet ar | 11.10
+42.5 | Hemet lv | 11.30
+44.8 | San Jacinto | 11.40
+
+@table t66n San Jacinto - San Bernardino
+@cols M506
+@days exSun
+@start 12.01p
+@end p
+@section A P
+0.0 | San Jacinto | 12.01
+2.3 | Hemet ar | 12.15
+2.3 | Hemet lv | 2.00
+5.0 | Egan | f2.10
+9.4 | Winchester | f2.23
+13.3 | Menifee | f2.35
+15.6 | Ethanac | f2.43
+19.5 | Perris | 2.55
+24.2 | Val Verde | f3.05
+27.1 | Alessandro | f3.12
+28.2 | March Field | f3.16
+30.5 | Box Springs | f3.25
+37.5 | Highgrove | 4.05
+41.3 | Colton | f4.15
+44.8 | San Bernardino | 4.30
+# Table 66: Hemet is one row in print, 11.30 (sign: Arrives 11 10 a.m.) for 505 and 2.00 (sign: Arrives 12 15 p.m.) for 506; the arrivals here are from the key of signs
+# Tables without a block (no train with times in any of them)
+# Table 59, Oceanside and Escondido, no date: Freight Service only. 0 Oceanside, 10.2 Vista, 13.4 Buena, 17.2 San Marcos, 22.1 Escondido
+# Table 60, Reedley and Piedra, February 29, 1948: all columns dotted. "Freight train service generally daily, except Sunday, between Reedley and Piedra. Will carry passengers. See agent at Reedley for information." 0 Reedley, 5.9 Wahtoke, 9.3 Minkler, 11.3 Oakhurst, 16.9 Piedra
+# Table 61, Oceanside and Fallbrook, no date: Freight Service only. 0 Oceanside, 9.0 Chappo, 11.4 Jofegan, 18.1 De Luz, 19.9 Fallbrook
+# Table 62, San Bernardino, Redlands and Highland, March 21, 1948, Pacific time: all columns dotted. "Taxi service is provided between San Bernardino and Redlands or vice versa for interstate passengers." 0 San Bernardino, 9.0 Redlands, 12.2 Mentone, 16.3 East Highlands, 18.8 Highland, 19.8 Patton, 21.6 Del Rosa, 27.4 San Bernardino
+# Table 67, Laton and Lanare, no date: Service temporarily discontinued. 0 Laton, 17.4 Lanare
+# Table 68, Sunset Railway, no date: all columns dotted, no note. 0 Bakersfield, 9.7 Gosford, 12.7 Bannister, 19.2 Conner, 23.9 Millux, 37.1 Pentland, 39.3 Kerto, 45.8 Taft
+# Table 69, Cutler and Bakersfield, no date: Freight Service only. 0 Cutler, 4.8 Seville, 12.2 Hillmaid, 20.2 Exeter, 27.7 Lindsay, 39.2 Porterville, 97.0 Bakersfield
+# Table 70 is not on this page
+# Table 71, Pasadena and Long Beach, April, 1948, Pacific time: Motor Coach Connections (Daily Service), Via Santa Fe Trailways Bus Service
+#   Connection to train 20 / 22 / 4 / 18 / 2: Long Beach lv 11.25 a.m. / 11.25 a.m. / 6.00 p.m. / 6.00 p.m. / 6.00 p.m.; Pasadena ar 12.40 / 12.40 / 7.15 / 7.15 / 7.15 p.m.; Pasadena lv (train) 1.00 / 1.58 / 7.30 / 8.28 / 8.43 p.m.
+#   Connection from train 1 / 21 / 3 / 19 / 17: Pasadena ar (train) 6.40 / 6.57 / 7.13 / 7.55 / 8.12 a.m.; Pasadena lv 7.20 / 7.20 / 7.20 / 8.20 / 8.20 a.m.; Long Beach ar 8.35 / 8.35 / 8.35 / 9.35 / 9.35 a.m.
+# Key of signs of the page: * Daily. Dagger: Daily, except Sunday. Paragraph sign: Daily, except Monday. e Monday only. f Flag stop. Triangle: Motor. Natural-like sign: Arrives 11 10 a.m. Sharp-like sign: Arrives 12 15 p.m. + Coupon stations; circle with cross: Telegraph stations. Car: Rail-Auto Service available at this point
+# Numbers following Station Names refer to Tables of Connecting Trains. For number of table upon which each station is located, see General Index of Stations in back part of Guide. Standard of Time: West of Seligman, Pacific time
+# Table numbers at stations: Williams 4, 7, 11; Grand Canyon 4, 7; Prescott 4, 11; Drake 11; Clarkdale 11; Rice 12; Oceanside 6, 61 (Table 59) and 6, 59 (Table 61); Reedley 65 (Table 60) and 60 (Table 65); San Bernardino 4, 64, 66 (Table 62), 4, 62, 66 (Table 64), 4, 62, 64 (Table 66); Corona 64 (Table 63) and 63 (Table 64); Colton and Highgrove 66 (Table 64) and 64 (Table 66); Orange, Anaheim, Fullerton 6; Corcoran, Calwa, Fresno 5; Cutler 69 (Table 65) and 65 (Table 69); Laton 5; Bakersfield 5 (Table 69)

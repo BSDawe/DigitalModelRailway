@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 91 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=95 dir=down days="daily" kind=mixed
+#train col=c1 num=97 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"M. D. Jct., Kan.|ATSF_M_D_JCT_KS",1,E,2.20p,3.50p
+4.6,"Hilltop, Kan.|ATSF_HILLTOP_KS",0,E,f2.45p,f3.30p
+10.0,"Virgil, Kan.|ATSF_VIRGIL_KS",1,E,3.00p,3.10p

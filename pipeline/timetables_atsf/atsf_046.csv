@@ -1,0 +1,16 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 46 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=96 dir=down days="daily" kind=mixed
+#train col=c1 num=95 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,8.30a,5.30p
+10.9,"Olpe, Kan.|ATSF_OLPE_KS",0,E,9.10a,4.50p
+20.2,"Madison, Kan.|ATSF_MADISON_KS",0,E,9.40a,4.15p
+23.8,"M. D. Jct., Kan.|ATSF_M_D_JCT_KS",0,E,,ar 2.20p / lv 3.50p
+32.9,"Hamilton, Kan.|ATSF_HAMILTON_KS",0,E,10.10a,1.55p
+39.8,"Utopia, Kan.|ATSF_UTOPIA_KS",0,E,f10.30a,f1.20p
+47.4,"Eureka, Kan.|ATSF_EUREKA_KS",1,E,10.45a,12.55p
+56.6,"Climax, Kan.|ATSF_CLIMAX_KS",0,E,11.05a,12.05p
+63.7,"Severy, Kan.|ATSF_SEVERY_KS",0,E,11.45a,11.45a
+69.4,"Fiat, Kan.|ATSF_FIAT_KS",0,E,f12.00p,f11.20a
+76.3,"Howard, Kan.|ATSF_HOWARD_KS",0,E,12.20p,11.00a
+84.4,"Moline, Kan.|ATSF_MOLINE_KS",1,E,12.40p,10.30a

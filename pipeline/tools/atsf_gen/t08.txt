@@ -1,0 +1,159 @@
+# Atchison, Topeka & Santa Fe, Official Guide May 1948, Table 8 - Chicago, Kansas City and Tulsa. April 4, 1948. (Central time.) From t08_10.png; Tables 9 and 10 of the page are not here.
+# Column heads: 15-47, 11-211, 13 (read down); 212-12, 14-4, 48-4 (read up). Only the part south of Kansas City is here, under 47, 211, 13, 212, 14, 48. All daily (* at the first time of each).
+@table t08s Kansas City - Tulsa
+@cols 47 211 13
+@code D D D
+@ap a p a
+@end a p a
+@motor 13
+@name 211 The Tulsan
+@tz C
+0 | Kansas City | 2.00 5.20 6.00
+4.2 | K. C., Kan. (Arg. Sta.) | - - 6.12
+6.8 | Turner | - - 6.18
+13.1 | Holliday | - - 6.30
+15.9 | Zarah | - - 6.36
+25.6 | Olathe | f2.33 - 6.55
+34.2 | Gardner | - - 7.10
+39.5 | Edgerton | - - 7.18
+45.1 | Wellsville | - - 7.28
+49.5 | Le Loup | - - f7.35
+56.9 | Ottawa Jct. | - - f7.45
+57.8 | Ottawa ar | 3.20 6.20 7.55
+57.8 | Ottawa lv | 3.20 6.20 7.55
+66.8 | Princeton | - - 8.11
+73.0 | Richmond | - - 8.21
+82.4 | Garnett | - - 8.38
+90.7 | Welda | - - 8.50
+98.8 | Colony | - - 9.02
+104.2 | Carlyle | - - 9.09
+109.4 | Iola | 4.50 7.17 9.19
+117.1 | Humboldt | 4.58 - 9.30
+126.2 | Chanute ar | 5.20 7.35 9.50
+126.2 | Chanute lv | 5.35 7.37 .
+132.9 | Earlton | 5.50 - .
+139.7 | Thayer | 6.01 - .
+147.3 | Morehead | f6.11 - .
+155.5 | Cherryvale | 6.24 8.09 .
+165.2 | Independence | 6.45 8.24 .
+181.5 | Havana | 7.06 - .
+187.5 | Caney | 7.14 8.49 .
+202.3 | Dewey | 7.34 - .
+206.2 | Bartlesville | 7.50 9.12 .
+217.9 | Ochelata | 8.06 - .
+224.0 | Ramona | 8.13 - .
+230.2 | Vera | f8.20 - .
+237.0 | Collinsville | 8.28 - .
+244.6 | Owasso | 8.37 - .
+256.1 | Tulsa | 9.00 10.10 .
+# Garnett, 47 and 211: sign x without a time (written '-'): stops to discharge revenue passengers from Kansas City and beyond and receive revenue passengers for Chanute and beyond. (Table L gives the times: 47 4.04 a.m., 211 6.49 p.m.)
+# Independence, 47: only 6.45 is printed here; Table L has ar 6.35, lv 6.45.
+@table t08n Tulsa - Kansas City
+@up
+@cols 212 14 48
+@code D D D
+@ap a p p
+@end p p p
+@motor 14
+@name 212 The Tulsan
+@tz C
+0 | Kansas City | 1.30 7.40 7.55
+4.2 | K. C., Kan. (Arg. Sta.) | - 7.25 -
+6.8 | Turner | - f7.20 -
+13.1 | Holliday | - 7.10 -
+15.9 | Zarah | - f7.05 -
+25.6 | Olathe | - 6.51 t7.12
+34.2 | Gardner | - 6.34 -
+39.5 | Edgerton | - 6.24 -
+45.1 | Wellsville | - 6.15 -
+49.5 | Le Loup | - f6.07 -
+56.9 | Ottawa Jct. | - - -
+57.8 | Ottawa lv | 12.24 5.52 6.20
+57.8 | Ottawa ar | 12.24 5.52 6.20
+66.8 | Princeton | - 5.32 -
+73.0 | Richmond | - 5.22 -
+82.4 | Garnett | - 5.06 5.53
+90.7 | Welda | - 4.52 -
+98.8 | Colony | - 4.39 -
+104.2 | Carlyle | - 4.28 -
+109.4 | Iola | 11.29 4.19 5.24
+117.1 | Humboldt | - 4.02 5.14
+126.2 | Chanute lv | 11.10 3.45 5.03
+126.2 | Chanute ar | 11.08 . 4.58
+132.9 | Earlton | - . f4.45
+139.7 | Thayer | - . 4.34
+147.3 | Morehead | - . f4.24
+155.5 | Cherryvale | 10.33 . 4.15
+165.2 | Independence | 10.20 . 4.00
+181.5 | Havana | - . f3.38
+187.5 | Caney | 9.51 . 3.30
+202.3 | Dewey | - . 3.12
+206.2 | Bartlesville | 9.30 . 3.06
+217.9 | Ochelata | - . f2.47
+224.0 | Ramona | - . 2.39
+230.2 | Vera | - . f2.31
+237.0 | Collinsville | - . 2.24
+244.6 | Owasso | - . f2.14
+256.1 | Tulsa | 8.40 . 2.00
+# Garnett, 212: signs g and z without a time (written '-'): stops to receive revenue passengers for Kansas City and beyond, and to discharge revenue passengers from Chanute and beyond. (Table L gives the time: 11.57 a.m.)
+# Olathe, 48: t before 7.12 = stops to discharge revenue passengers from beyond Chanute.
+# Cherryvale, 212: a * is printed before 10.33 as well as before 8.40 at Tulsa.
+#
+# OTTAWA JCT. - OTTAWA: no branch block needed: every train runs through Ottawa and the printed miles go up steadily (56.9, 57.8, 66.8).
+# CHERRYVALE - COFFEYVILLE: between Cherryvale and Independence the page has a row, ruled off, "172.1 arr. Coffeyville lve.": 8.45 p.m. in the column of 11-211, *10.00 a.m. in the column of 212-12. Not 211 and 212 themselves:
+#   211 is at Independence at 8.24 p.m., 212 leaves there at 10.20 a.m. They are the connecting motor trains of Table 23 (page t11_25.png): 13-14-113, Cherryvale lv 8.10, Coffeyville ar 8.45 p.m.; 114-13-14, Coffeyville lv 10.00, Cherryvale ar 10.25 a.m.
+#   Table L also has them as connecting trains with the same times. So the blocks are NOT live here, or the trains would be in twice with Table 23. If Table 23 is not used, take these (Cherryvale's times from Table 23 and Table L, not printed in Table 8;
+#   155.5 and 172.1 are Table 8's miles):
+#   @table t08cs Cherryvale - Coffeyville / @cols X1 / @code D / @ap p / @end p / @motor X1 / @tz C / 155.5 | Cherryvale | 8.10 / 172.1 | Coffeyville | 8.45
+#   @table t08cn Coffeyville - Cherryvale / @up / @cols X2 / @code D / @ap a / @end a / @motor X2 / @tz C / 155.5 | Cherryvale | 10.25 / 172.1 | Coffeyville | 10.00
+#
+# Left out: Chicago - Kansas City (Chicago lv 15 *6.00 p.m., 11 *9.30 a.m.; Kansas City ar 1.30 a.m., 5.00 p.m., 451.1 miles; northbound Kansas City lv 12 2.15 p.m., 4 9.00 p.m. in both columns; Chicago ar 9.45 p.m., 7.30 a.m., 7.30 a.m.).
+# Printed up the column of 11-211 and of 212-12: "The Tulsan. Lightweight Streamlined Train. Non Extra Fare Train." In the columns of 13 and 14: "Motor".
+# Sign of a motor car at Chicago, Kansas City and Tulsa: Rail-Auto Service available at this point.
+# Other tables named at the stations: Kansas City 1, 2, 7; Holliday 2, 16; Olathe 2; Gardner 2; Wellsville 2; Ottawa Jct. 2, 22; Ottawa 2, 20, 22; Chanute 18, 19; Cherryvale 23; Coffeyville 23; Independence 23; Caney 39.
+# Coupon stations (+): Kansas City, K. C. Kan., Olathe, Wellsville, Ottawa, Garnett, Colony, Iola, Humboldt, Chanute, Thayer, Cherryvale, Coffeyville, Independence, Caney, Dewey, Bartlesville, Collinsville, Tulsa.
+#
+# EXPLANATION OF SIGNS - Pages 960 and 962.
+# * Daily; (dagger) daily, except Sunday; (paragraph sign) daily, except Monday; (section sign) Sunday only.
+# a Motor Coach Service via Santa Fe Trailways.
+# b Stops to receive revenue passengers for Bakersfield and beyond or San Bernardino and beyond; also to discharge revenue passengers from Belen and beyond.
+# c Stops to discharge revenue passengers from beyond La Junta.
+# d Connecting train.
+# e Stops to discharge revenue passengers from Bakersfield and beyond or San Bernardino and beyond.
+# f Flag stop.
+# g Stops to receive revenue passengers for Kansas City and beyond.
+# h Stops to discharge revenue passengers from Williams; also from Belen and beyond.
+# i Stops to receive paying passengers for Colorado Springs, Pueblo or beyond.
+# j Stops to take paying passengers for Newton or beyond.
+# l Motor coach service. Regular railroad tickets may be exchanged at Williams or Grand Canyon for bus tickets without additional charge. Certain employe and other special rate tickets will be exchanged only on payment of the difference.
+# m Stops to receive revenue passengers for Barstow and beyond and discharge revenue passengers from Belen and beyond.
+# n Stops to take paying passengers for Albuquerque and beyond.
+# o Stops to discharge paying passengers from Albuquerque and beyond destined south of Ash Fork.
+# p Stops to leave paying passengers from Albuquerque and beyond.
+# q Stops to leave paying passengers from Newton or beyond.
+# r Stops to take paying passengers from Prescott and points south for Albuquerque and beyond
+# t Stops to discharge revenue passengers from beyond Chanute.
+# u Stops to receive paying passengers for beyond La Junta.
+# v Stops to discharge revenue passengers from Barstow and beyond.
+# w Stops to receive revenue passengers for Albuquerque and beyond.
+# x Stops to discharge revenue passengers from Kansas City and beyond and receive revenue passengers for Chanute and beyond.
+# y Stops to receive revenue passengers for Williams and beyond.
+# z Stops to discharge revenue passengers from Chanute and beyond.
+# A Stops to receive revenue passengers for Williams and beyond and discharge revenue passengers from Los Angeles.
+# (trident, like a Greek psi) Stops to receive revenue passengers for Las Animas and beyond.
+# (tall narrow V, like a check mark) Stops to discharge paying passengers from beyond Las Animas.
+# (circle with a dot) Stops to receive paying passengers for beyond Las Animas.
+# (natural sign, as in music) Stops to receive or discharge revenue passengers only for or from Albuquerque and beyond.
+# (square with a dot) Stops to receive or discharge revenue passengers for or from Prescott and beyond, and receive or discharge revenue passengers for or from Clovis and beyond.
+# (diamond with a dot) Stops to leave revenue passengers from Williams and beyond and points Phoenix to Cadiz.
+# (open square) Bus leaving Prescott 7 10 a.m., arrives Ash Fork 8 50 a.m.
+# (black triangle, point up) Extra fare between Chicago and La Junta.
+# (heavy colon) Operating stop only.
+# (open circle) Stops to receive revenue passengers for Los Angeles.
+# (black triangle, point down) Stops to take paying passengers for Williams and beyond and points Cadiz to Phoenix.
+# (sharp-like sign, two bars crossed) Stops to discharge revenue passengers from Seligman or beyond.
+# (black square) Stops to take paying passengers for Barstow and points beyond.
+# (a D- or p-like sign) Stops to receive revenue passengers for Belen and beyond.
+# (a star-like sign with a stem) Stops to receive or discharge revenue passengers only for or from Barstow and beyond.
+# + Coupon stations; (circle with a cross on top) Telegraph stations.
+# There is no k and no s in the list. The shapes of the special signs are described from a small scan; their wording is plain.

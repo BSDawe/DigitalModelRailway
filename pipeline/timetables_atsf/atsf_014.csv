@@ -1,0 +1,34 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 14 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="ex Sun" kind=motor
+#train col=c1 num=13 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Pekin, Ill.|ATSF_PEKIN_IL",1,E,8.00a,7.00p
+12.0,"Morton, Ill.|ATSF_MORTON_IL",0,E,8.38a,6.40p
+14.3,"Crandall, Ill.|ATSF_CRANDALL_IL",0,E,f8.43a,f6.33p
+19.7,"Washington, Ill.|ATSF_WASHINGTON_IL",0,E,8.53a,6.25p
+26.6,"Eureka, Ill.|ATSF_EUREKA_IL",1,E,9.08a,6.10p
+33.2,"Roanoke, Ill.|ATSF_ROANOKE_IL",0,E,9.23a,5.55p
+38.7,"Benson, Ill.|ATSF_BENSON_IL",0,E,9.31a,5.46p
+44.7,"Minonk, Ill.|ATSF_MINONK_IL",0,E,9.42a,5.36p
+50.6,"Dana, Ill.|ATSF_DANA_IL",0,E,9.50a,5.25p
+55.2,"Long Point, Ill.|ATSF_LONG_POINT_IL",0,E,9.58a,5.16p
+57.7,"Ancona, Ill.|ATSF_ANCONA_IL",0,E,10.05a,5.12p
+59.6,"Moon, Ill.|ATSF_MOON_IL",0,E,f10.08a,f5.07p
+63.9,"Streator, Ill.|ATSF_STREATOR_IL",1,E,ar 10.15a / lv 10.30a,5.00p
+69.1,"Kernan, Ill.|ATSF_KERNAN_IL",0,E,10.40a,4.46p
+73.8,"Ransom, Ill.|ATSF_RANSOM_IL",0,E,10.48a,4.39p
+78.7,"Kinsman, Ill.|ATSF_KINSMAN_IL",0,E,10.56a,4.32p
+82.7,"Verona, Ill.|ATSF_VERONA_IL",0,E,11.02a,4.26p
+87.4,"Mazon, Ill.|ATSF_MAZON_IL",0,E,11.10a,4.19p
+91.6,"Gorman, Ill.|ATSF_GORMAN_IL",0,E,f11.15a,f4.12p
+95.3,"Coal City, Ill.|ATSF_COAL_CITY_IL",0,E,11.21a,4.07p
+100.7,"Lorenzo, Ill.|ATSF_LORENZO_IL",0,E,f11.29a,f3.58p
+105.3,"Drummond, Ill.|ATSF_DRUMMOND_IL",0,E,f11.37a,f3.53p
+107.4,"Millsdale, Ill.|ATSF_MILLSDALE_IL",0,E,f11.40a,f3.50p
+116.0,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,11.55a,3.40p
+120.8,"Lockport, Ill.|ATSF_LOCKPORT_IL",0,E,12.06p,3.30p
+124.2,"Romeo, Ill.|ATSF_ROMEO_IL",0,E,f12.11p,f3.25p
+128.4,"Lemont, Ill.|ATSF_LEMONT_IL",0,E,12.18p,3.20p
+136.1,"Willow Springs, Ill.|ATSF_WILLOW_SPRINGS_IL",0,E,f12.30p,3.07p
+140.8,"McCook, Ill.|ATSF_MCCOOK_IL",0,E,12.39p,3.00p
+153.5,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,1.10p,2.35p

@@ -1,0 +1,37 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 12 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=86 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Holly, Colo.|ATSF_HOLLY_CO",1,E,8.40a,4.05p
+6.2,"Millwood, Colo.|ATSF_MILLWOOD_CO",0,E,f8.54a,f3.45p
+8.1,"Hartman, Colo.|ATSF_HARTMAN_CO",0,E,8.59a,3.38p
+11.1,"Warwick, Colo.|ATSF_WARWICK_CO",0,E,f9.06a,f3.27p
+13.3,"Bristol, Colo.|ATSF_BRISTOL_CO",0,E,9.13a,3.22p
+17.4,"Parrish, Colo.|ATSF_PARRISH_CO",0,E,f9.21a,f3.13p
+20.1,"Goodale, Colo.|ATSF_GOODALE_CO",0,E,f9.28a,f3.07p
+25.4,"Karl, Colo.|ATSF_KARL_CO",0,E,f9.39a,f2.56p
+27.0,"Channing, Colo.|ATSF_CHANNING_CO",0,E,f9.42a,f2.53p
+30.6,"Wilson Jct., Colo.|ATSF_WILSON_JCT_CO",0,E,ar 9.50a / lv 12.00p,ar 1.40p / lv 2.45p
+33.7,"Sugar, Colo.|ATSF_SUGAR_CO",0,E,f12.10p,f1.30p
+36.4,"Wiley, Colo.|ATSF_WILEY_CO",0,E,12.18p,1.20p
+39.8,"Keesee, Colo.|ATSF_KEESEE_CO",0,E,f12.28p,f1.10p
+43.7,"McClave, Colo.|ATSF_MCCLAVE_CO",0,E,12.40p,12.58p
+48.1,"Lubers, Colo.|ATSF_LUBERS_CO",0,E,f12.55p,f12.45p
+50.2,"Hasty, Colo.|ATSF_HASTY_CO",0,E,1.00p,12.40p
+54.2,"Beethurst, Colo.|ATSF_BEETHURST_CO",0,E,f1.12p,f12.30p
+58.0,"Kreybill, Colo.|ATSF_KREYBILL_CO",0,E,f1.20p,f12.20p
+61.4,"Fort Lyon, Colo.|ATSF_FORT_LYON_CO",0,E,1.30p,12.10p
+63.4,"Melina, Colo.|ATSF_MELINA_CO",0,E,f1.36p,f12.04p
+64.5,"Waveland, Colo.|ATSF_WAVELAND_CO",1,E,1.40p,12.00p
+67.4,"Las Animas, Colo.|ATSF_LAS_ANIMAS_CO",1,E,ar 1.50p / lv 2.15p,ar 11.35a / lv 11.50a
+70.3,"Waveland, Colo.|ATSF_WAVELAND_CO",1,E,2.25p,11.25a
+74.6,"Cornelia, Colo.|ATSF_CORNELIA_CO",0,E,f2.37p,f11.15a
+78.2,"Marlman, Colo.|ATSF_MARLMAN_CO",0,E,f2.48p,f11.07a
+85.6,"Castiel, Colo.|ATSF_CASTIEL_CO",0,E,f3.08p,f10.50a
+88.1,"Cheraw, Colo.|ATSF_CHERAW_CO",1,E,3.15p,10.43a
+89.9,"Orr, Colo.|ATSF_ORR_CO",0,E,f3.20p,f10.38a
+92.2,"Randall, Colo.|ATSF_RANDALL_CO",0,E,f3.27p,f10.34a
+93.7,"Shelton, Colo.|ATSF_SHELTON_CO",0,E,f3.32p,f10.30a
+94.9,"Hays, Colo.|ATSF_HAYS_CO",0,E,f3.35p,f10.27a
+99.3,"Swink, Colo.|ATSF_SWINK_CO",1,E,3.50p,10.15a
+104.2,"La Junta, Colo.|ATSF_LA_JUNTA_CO",1,E,4.05p,10.05a

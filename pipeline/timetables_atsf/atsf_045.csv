@@ -1,0 +1,16 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 45 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="daily" kind=motor
+#train col=c1 num=57 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Topeka, Kan.|ATSF_TOPEKA_KS",1,E,4.40p,11.05a
+11.2,"Meriden, Kan.|ATSF_MERIDEN_KS",0,E,5.01p,10.47a
+15.7,"Rock Creek, Kan.|ATSF_ROCK_CREEK_KS",0,E,5.09p,10.40a
+24.6,"Valley Falls, Kan.|ATSF_VALLEY_FALLS_KS",0,E,5.22p,10.25a
+33.8,"Nortonville, Kan.|ATSF_NORTONVILLE_KS",0,E,5.39p,10.10a
+39.8,"Cummings, Kan.|ATSF_CUMMINGS_KS",0,E,5.48p,9.58a
+41.8,"Hawthorne, Kan.|ATSF_HAWTHORNE_KS",0,E,f5.52p,f9.53a
+44.1,"Parnell, Kan.|ATSF_PARNELL_KS",0,E,f5.56p,f9.50a
+50.6,"Atchison (U. D.), Kan.|ATSF_ATCHISON_U_D_KS",0,E,6.15p,9.35a
+51.0,"Winthrop, Kan.|ATSF_WINTHROP_KS",0,E,6.17p,9.27a
+68.6,"South St. Joseph, Kan.|ATSF_SOUTH_ST_JOSEPH_KS",0,E,6.42p,8.59a
+71.4,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,7.00p,8.45a

@@ -1,0 +1,31 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 15 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=202 dir=down days="daily" kind=motor
+#train col=c1 num=201 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Beaumont, Tex.|ATSF_BEAUMONT_TX",1,E,10.35a,4.15p
+21.0,"Silsbee, Tex.|ATSF_SILSBEE_TX",1,E,11.25a,3.31p
+26.9,"Evadale, Tex.|ATSF_EVADALE_TX",0,E,f11.34a,f3.18p
+36.4,"Buna, Tex.|ATSF_BUNA_TX",0,E,11.50a,3.03p
+38.7,"Bessmay, Tex.|ATSF_BESSMAY_TX",0,E,11.55a,2.58p
+48.3,"Call Jct., Tex.|ATSF_CALL_JCT_TX",0,E,12.09p,2.42p
+52.7,"Kirbyville, Tex.|ATSF_KIRBYVILLE_TX",1,E,12.38p,2.34p
+62.7,"Roganville, Tex.|ATSF_ROGANVILLE_TX",0,E,f12.55p,f1.56p
+73.9,"Jasper, Tex.|ATSF_JASPER_TX",1,E,1.18p,1.37p
+87.7,"Browndell, Tex.|ATSF_BROWNDELL_TX",0,E,f1.43p,f1.03p
+90.9,"Brookeland, Tex.|ATSF_BROOKELAND_TX",0,E,1.49p,12.55p
+97.8,"Pineland, Tex.|ATSF_PINELAND_TX",0,E,2.03p,12.43p
+105.0,"Bronson, Tex.|ATSF_BRONSON_TX",0,E,2.18p,12.31p
+120.7,"San Augustine, Tex.|ATSF_SAN_AUGUSTINE_TX",0,E,2.52p,12.01p
+127.3,"Calgary, Tex.|ATSF_CALGARY_TX",0,E,f3.05p,f11.45a
+140.1,"Center, Tex.|ATSF_CENTER_TX",1,E,3.32p,11.17a
+146.9,"Flat Fork, Tex.|ATSF_FLAT_FORK_TX",0,E,f3.45p,f11.00a
+151.9,"Tenaha, Tex.|ATSF_TENAHA_TX",0,E,3.58p,10.48a
+155.5,"Saxet, Tex.|ATSF_SAXET_TX",0,E,f4.08p,f10.36a
+162.0,"Gary, Tex.|ATSF_GARY_TX",0,E,4.20p,10.25a
+172.0,"Carthage, Tex.|ATSF_CARTHAGE_TX",1,E,4.43p,10.07a
+181.7,"Beckville, Tex.|ATSF_BECKVILLE_TX",0,E,5.00p,9.48a
+188.1,"Tatum, Tex.|ATSF_TATUM_TX",0,E,5.12p,9.37a
+191.8,"Flanagan, Tex.|ATSF_FLANAGAN_TX",0,E,f5.20p,f9.30a
+195.6,"Easton, Tex.|ATSF_EASTON_TX",0,E,f5.27p,f9.23a
+197.8,"Tallys, Tex.|ATSF_TALLYS_TX",0,E,f5.31p,f9.19a
+207.9,"Longview, Tex.|ATSF_LONGVIEW_TX",1,E,6.00p,9.00a

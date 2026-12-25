@@ -1,0 +1,132 @@
+# Table 72 (LEFT half). NEWTON, PURCELL, FT. WORTH, DALLAS, TEMPLE, HOUSTON AND GALVESTON. A. T. & S. F. Ry. - G. C. & S. F. Ry. April, 1948 (no day printed). Central Standard time.
+
+@table t72s Newton - Wichita - Oklahoma City - Purcell - Gainesville - Fort Worth
+@cols 111 5 15 27
+@days daily daily daily daily
+@start 8.42p 12.30p 5.00a 2.05a
+@end a p p a
+@name 111 The Kansas Cityan
+@name 5 The Ranger
+@name 15 Texas Chief
+@section A C
+0.0 | Newton lv | 8.42 12.30 5.00 2.05
+27.2 | Wichita ar | 9.15 1.10 5.35 2.45
+27.2 | Wichita lv | 9.15 1.20 5.35 2.55
+42.8 | Mulvane | - - - -
+65.7 | Winfield | 10.00 2.08 6.20 3.45
+78.3 | Arkansas City | 10.17 2.30 6.40 4.15
+90.7 | Newkirk | - 2.48 - 4.37
+95.9 | Kildare | - f2.54 - -
+103.8 | Ponca City | 10.45 3.10 7.15 5.05
+115.2 | Marland | - f3.25 - -
+121.7 | Red Rock | - f3.35 - -
+136.5 | Perry | 11.22 3.55 f7.50 6.00
+147.6 | Orlando | - - - 6.20
+153.7 | Mulhall | - - - 6.33
+167.5 | Guthrie | 11.56 4.38 8.20 6.55
+185.0 | Edmond | - f5.00 - 7.33
+191.7 | Britton | - - - 7.43
+198.9 | Oklahoma City ar | 12.35 5.25 9.00 8.00
+198.9 | Oklahoma City lv | 12.50 5.35 9.05 .
+208.1 | Moore | 1.05 - - .
+216.7 | Norman | 1.20 6.00 9.23 .
+223.0 | Noble | f1.30 - - .
+232.2 | Purcell ar | 1.45 6.25 9.40 .
+232.2 | Purcell lv | 1.50 6.30 9.45 .
+239.5 | Wayne | f2.11 - - .
+254.2 | Pauls Valley | 2.36 7.07 v10.10 .
+261.7 | Wynnewood | 2.49 - - .
+271.7 | Davis | 3.04 - - .
+280.1 | Dougherty | 3.20 - - .
+289.4 | Gene Autry | f3.38 - - .
+299.1 | Ardmore | 3.59 8.10 11.05 .
+316.6 | Marietta | 4.28 8.33 - .
+326.7 | Thackerville | f4.42 - - .
+339.0 | Gainesville | 5.06 9.05 11.50 .
+349.9 | Valley View | f5.20 - - .
+357.5 | Sanger | f5.33 - - .
+366.1 | Krum | f5.46 - - .
+379.1 | Justin | f6.06 - - .
+403.5 | Fort Worth ar | 6.50 10.25 12.55 .
+
+@table t72n Fort Worth - Gainesville - Purcell - Oklahoma City - Wichita - Newton
+@cols 6 16 112 28
+@days daily daily daily daily
+@start 8.00a 2.00p 11.10p 9.15p
+@end p p a a
+@name 6 The Ranger
+@name 16 Texas Chief
+@name 112 Chicago Express
+@section A C
+0.0 | Fort Worth lv | 8.00 2.00 11.10 .
+24.4 | Justin | - - f11.56 .
+37.4 | Krum | - - f12.18 .
+46.0 | Sanger | - - f12.31 .
+53.6 | Valley View | - - f12.44 .
+64.5 | Gainesville | 9.14 3.06 1.11 .
+76.8 | Thackerville | - - f1.32 .
+86.9 | Marietta | 9.47 - 1.51 .
+104.4 | Ardmore | 10.11 3.52 2.28 .
+114.1 | Gene Autry | - - f2.46 .
+123.4 | Dougherty | - - 3.04 .
+131.8 | Davis | - - 3.21 .
+141.8 | Wynnewood | - - 3.39 .
+149.3 | Pauls Valley | 11.21 x4.48 3.59 .
+164.0 | Wayne | - - f4.26 .
+171.3 | Purcell ar | 11.57 5.15 4.50 .
+171.3 | Purcell lv | 12.02 5.20 4.55 .
+180.5 | Noble | - - 5.10 .
+186.8 | Norman | 12.25 5.38 5.25 .
+195.4 | Moore | - - 5.40 .
+204.6 | Oklahoma City ar | 12.50 5.55 6.00 .
+204.6 | Oklahoma City lv | 1.00 6.00 6.45 9.15
+211.8 | Britton | f1.10 - - -
+218.5 | Edmond | f1.20 - - 9.35
+236.0 | Guthrie | 1.45 6.38 7.20 9.55
+249.8 | Mulhall | - - - 10.12
+255.9 | Orlando | f2.10 - - -
+267.0 | Perry | 2.25 f7.13 f7.50 10.43
+281.8 | Red Rock | - - - 11.05
+288.3 | Marland | f2.50 - - -
+299.7 | Ponca City | 3.10 7.45 8.25 11.35
+307.6 | Kildare | f3.22 - - -
+312.8 | Newkirk | 3.26 - - f11.52
+325.2 | Arkansas City | 3.50 8.22 9.02 12.15
+337.8 | Winfield | 4.12 8.37 9.16 12.35
+360.7 | Mulvane | - - - -
+376.3 | Wichita ar | 5.00 9.30 9.55 1.40
+376.3 | Wichita lv | 5.10 9.30 9.55 1.50
+403.5 | Newton ar | 5.50 10.05 10.30 2.25
+
+@table t72ds Fort Worth - Dallas
+@cols 111
+@days daily
+@start 7.15a
+@end a
+@name 111 The Kansas Cityan
+@section A C
+0.0 | Fort Worth lv | 7.15
+31.0 | Dallas ar | 8.00
+
+@table t72dn Dallas - Fort Worth
+@cols 112
+@days daily
+@start 9.30p
+@end p
+@name 112 Chicago Express
+@section A C
+0.0 | Dallas lv | 9.30
+31.0 | Fort Worth ar | 10.15
+# EXPLANATION OF SIGNS (the page's own, Tables 72 - 76, complete): * Daily; dagger daily, except Sunday; double dagger daily, except Saturday; a stops to discharge revenue passengers from Houston and beyond and to receive for west of Coleman; b stops to discharge revenue passengers from points west of Coleman and to receive for Houston and beyond; f flag stop; v stops to discharge passengers from Wichita and beyond and to receive for Houston and beyond; x stops to discharge passengers from Houston and beyond and to receive for Wichita and beyond; y stops to discharge passengers from Kansas City and beyond and to receive for Houston and beyond; s (or z: italic, small) stops to discharge passengers from Houston and beyond and to receive for Kansas City and beyond. Tick (check-mark sign) Stops to receive paying passengers for west of Brownwood. Trident (psi-like sign) Stops to discharge revenue passengers from west of Brownwood. Double-barred sign (sharp-like) Motor train. Black square Via Texas motor coaches. Black dot Fred Harvey meal stop. Double bar Meal stop (not Fred Harvey service). Triangle Non-agency stations; + Coupon stations; ring with cross Telegraph stations. Car picture: Rail-Auto Service available at this point (in this half: Oklahoma City, Fort Worth, Dallas).
+# Signs met in this half: f; v (15 at Paul's Valley); x (16 at Paul's Valley); * at each column's start. No motor train or mixed train in this half.
+# Headings: 11-111, 1-5, 15, 23-27 (down); 6-2, 16, 112-12, 28-24 (up). 11, 1, 23, 2, 12, 24 are the numbers north / east of Newton.
+# Names in the columns: 11-111 "The Kansas Cityan. Lightweight Streamlined train."; 1-5 "The Ranger."; 15 and 16 "Texas Chief. Lightweight Streamlined train."; 6-2 "The Ranger."; 112-12 "Chicago Express. Lightweight Streamlined train." 23-27 and 28-24 have no name. The names of 111 and 112 are those of the whole column; the page does not say that the name or the streamlined train holds south of Newton or of Oklahoma City.
+# 27 ends and 28 begins at Oklahoma City (dots below it).
+# FORT WORTH - DALLAS (miles 1054.7 - 1085.7): 111 lv 7.15 a.m., ar 8.00 a.m.: NO square = by rail (block t72ds). 112 lv Dallas *9.30 p.m., ar Fort Worth 10.15 p.m.: only the star, no square = by rail (block t72dn). The others have the black square = via Texas motor coaches, left out: 5: square * 11.10 p.m. - square 12.25 a.m.; 15: square 1.05 p.m. - square 2.00 p.m.; 6: Dallas lv square 6.45 a.m. - Fort Worth ar square 7.45 a.m.; 16: Dallas lv square 12.45 p.m. - Fort Worth ar square 1.50 p.m. (stars of 6 and 16 stand at the foot: "*AM", "*PM"). 27 / 28: dots.
+# Table 73 on the same page: "Trains 112-77 and 78-111 carry 10-Section, 2 D.R. Pullman between Dallas and San Angelo." - agrees with rail for 111 and 112.
+# LEFT OUT, head rows (Chicago 0 | Kansas City ar 451.1 | Kansas City lv 451.1 | Newton ar 651.2): 11 *9.30 a, 5.00 p, 5.15 p, 8.38 p; 1 *9.00 p, 7.15 a, 8.00 a, 12.05 p; 15 *6.00 p, 1.30 a, 1.50 a, 4.50 a; 23 *12.01 p, 9.15 p, 9.40 p, 1.45 a.
+# LEFT OUT, head rows, up (Newton lv | Kansas City ar | Kansas City lv | Chicago ar): 2 6.10 p, 10.15 p, 10.45 p, 8.45 a; 16 10.10 p, 1.10 a, 1.30 a, 9.00 a; 12 10.35 a, 2.00 p, 2.15 p, 9.45 p; 24 2.45 a, 6.50 a, 7.00 a, 3.30 p.
+# LEFT OUT, M.-K.-T. rows (Ft. Worth 0 | Waco 88.8 | Austin 198.8 | San Antonio 280.4): column 11-111 *10.10 a, 12.25 p, 3.20 p, 5.35 p; column 1-5 *11.00 p, 1.35 a, 4.55 a, 7.45 a. Up (San Antonio lv | Austin | Waco | Ft. Worth ar): column 6-2 *11.00 p, 1.15 a, 4.30 a, 7.10 a; column 112-12 *12.30 p, 2.55 p, 6.15 p, 8.40 p. Columns 15, 23-27, 16, 28-24: dots.
+# Purcell has two rows: "ar. Purcell" (A. T. & S. F.) and "lv. Purcell (G. C. & S. F.)", the companies' boundary.
+# CROSS-CHECK with Tables P, Q, U (out_OPQRSU.txt): every time they share with these blocks agrees, and rail for 111 / 112 too. Arkansas City: Table Q gives arrivals 2.25 p (5), 10.15 p (11), 4.10 a (27); this table one row only, 2.30 p, 10.17 p, 4.15 a, evidently departures. Table P has the name "The Antelope" among trains 10-27-15 and 16-28-9; it is not printed here at 27 / 28.
+# DOUBTFUL: nothing in the blocks. Left-out motor coach of column 5, Fort Worth lv: last figure blotted, 11.10 p.m. (looks like 11.18); Table Q has 11.10.

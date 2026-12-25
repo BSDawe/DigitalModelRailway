@@ -1,0 +1,225 @@
+# Official Guide, May 1948. Atchison, Topeka & Santa Fe. Tables 5 and 6 (Table 7 of the same page is in another file).
+# Table 5 - Barstow, Los Angeles, Bakersfield and San Francisco. "April, 1948." (Pacific time.) Miles from Chicago, as printed.
+# Table 6 - Los Angeles and San Diego. - Surf Line. "February 29, 1948." (Pac. time.)
+
+@table t05an Barstow - Bakersfield
+@cols 7 23
+@code D D
+@ap p a
+@end p a
+@name 23 The Grand Canyon
+@tz P
+2086.4 | Barstow lv | 5.00 6.20
+2096.6 | Hinkley | - -
+2119.6 | Kramer | - -
+2137.4 | Muroc | 6.10 -
+2157.8 | Mojave | 7.00 8.20
+2227.4 | Bakersfield ar | 9.20 10.50
+
+@table t05as Bakersfield - Barstow
+@up
+@cols 24 2
+@code D D
+@ap p p
+@end p p
+@tz P
+2086.4 | Barstow ar | 6.10 10.50
+2096.6 | Hinkley | - f10.32
+2119.6 | Kramer | - -
+2137.4 | Muroc | - 9.40
+2157.8 | Mojave | 4.40 9.10
+2227.4 | Bakersfield lv | 2.20 6.45
+
+@table t05n Bakersfield - Oakland
+@cols 7 63 23 61
+@code D D D D
+@ap p p a a
+@end a p p p
+@name 63 Golden Gate
+@name 61 Golden Gate
+@name 23 The Grand Canyon
+@tz P
+2227.4 | Bakersfield lv | 9.35 3.45 11.25 11.20
+2245.2 | Shafter | 10.00 - 11.50 -
+2252.7 | Wasco | 10.12 - 12.01 -
+2264.2 | Kernell | - - - -
+2271.7 | Allensworth | f10.35 - - -
+2281.8 | Angiola | f10.47 - - -
+2290.6 | Corcoran | 10.59 - 12.40 -
+2299.8 | Guernsey | - - - -
+2307.6 | Hanford | 11.28 4.55 1.10 12.30
+2313.0 | Shirley | - - - -
+2315.7 | Laton | f11.41 - 1.24 -
+2330.8 | Oleander | - - - -
+2334.9 | Calwa | 12.06 - - -
+2337.8 | Fresno ar | 12.12 5.27 1.56 1.02
+2337.8 | Fresno lv | 12.30 5.30 2.05 1.05
+2345.4 | Figarden | - - - -
+2353.7 | Trigo | - - - -
+2359.3 | Madera | f1.02 - - -
+2365.8 | Kismet | - - - -
+2370.0 | Sharon | - - - -
+2381.2 | LeGrand | f1.27 - f3.10 -
+2387.0 | Planada | - - - -
+2395.8 | Merced | 1.45 6.29 3.30 2.04
+2402.0 | Cuba | - - - -
+2419.3 | Denair | f2.23 - - -
+2425.5 | Hughson | f2.35 - 4.10 -
+2428.9 | Empire | f2.40 - f4.15 -
+2436.0 | Riverbank | 3.00 - 4.30 -
+2441.3 | Escalon | f3.08 - f4.38 -
+2446.7 | Avena | - - - -
+2452.2 | Burnham | - - - -
+2461.1 | Stockton | 3.45 7.31 5.10 3.07
+2469.0 | Holt | f3.57 - - -
+2474.5 | Middle River | f4.05 - - -
+2476.5 | Orwood | - - - -
+2482.7 | Knightsen | f4.19 - - -
+2485.8 | Oakley | f4.25 - - -
+2491.8 | Antioch | 4.38 - 6.05 -
+2495.5 | Pittsburg | f4.45 - 6.14 -
+2503.3 | Port Chicago | f5.00 - f6.29 -
+2508.8 | Vine Hill | - - - -
+2510.5 | Muir | - - - -
+2513.1 | Glen Frazer | - - - -
+2515.0 | Christie | - - - -
+2521.2 | Pinole | f5.39 8.44 f7.11 4.18
+2527.5 | San Pablo | - - - -
+2529.3 | Richmond | 6.00 8.56 7.30 4.30
+2537.3 | Berkeley | 6.20 9.15 7.50 4.50
+2540.2 | Oakland ar | 6.30 9.25 8.00 5.00
+
+@table t05s Oakland - Bakersfield
+@up
+@cols 60 2 62 6
+@code D D D D
+@ap a a p p
+@end p p a a
+@name 60 Golden Gate
+@name 62 Golden Gate
+@tz P
+2227.4 | Bakersfield ar | 2.05 6.30 12.05 7.30
+2245.2 | Shafter | - 5.57 - 6.58
+2252.7 | Wasco | - 5.45 - 6.43
+2264.2 | Kernell | - - - -
+2271.7 | Allensworth | - - - f6.19
+2281.8 | Angiola | - - - -
+2290.6 | Corcoran | - 5.00 - 5.55
+2299.8 | Guernsey | - - - -
+2307.6 | Hanford | 12.45 4.30 10.41 5.30
+2313.0 | Shirley | - - - -
+2315.7 | Laton | - f4.10 - f5.10
+2330.8 | Oleander | - - - -
+2334.9 | Calwa | - 3.47 - -
+2337.8 | Fresno lv | 12.05 3.40 10.07 4.40
+2337.8 | Fresno ar | 12.02 3.30 10.05 4.25
+2345.4 | Figarden | - - - -
+2353.7 | Trigo | - - - -
+2359.3 | Madera | - - - f3.52
+2365.8 | Kismet | - - - -
+2370.0 | Sharon | - - - -
+2381.2 | LeGrand | - 2.28 - f3.25
+2387.0 | Planada | - - - -
+2395.8 | Merced | 11.08 2.04 9.09 3.04
+2402.0 | Cuba | - - - -
+2419.3 | Denair | - f1.28 - f2.23
+2425.5 | Hughson | - 1.18 - 2.14
+2428.9 | Empire | - f1.08 - f2.04
+2436.0 | Riverbank | - 1.00 - 1.55
+2441.3 | Escalon | - f12.47 - f1.42
+2446.7 | Avena | - - - -
+2452.2 | Burnham | - - - -
+2461.1 | Stockton | 10.12 12.20 8.10 1.15
+2469.0 | Holt | - f12.01 - f12.47
+2474.5 | Middle River | - f11.54 - f12.38
+2476.5 | Orwood | - - - -
+2482.7 | Knightsen | - f11.43 - f12.26
+2485.8 | Oakley | - f11.38 - f12.21
+2491.8 | Antioch | - 11.29 - 12.12
+2495.5 | Pittsburg | - 11.21 - 12.03
+2503.3 | Port Chicago | - 11.10 - 11.52
+2508.8 | Vine Hill | - - - -
+2510.5 | Muir | - - - -
+2513.1 | Glen Frazer | - - - -
+2515.0 | Christie | - - - -
+2521.2 | Pinole | 9.00 10.39 7.00 11.20
+2527.5 | San Pablo | - - - -
+2529.3 | Richmond | 8.50 10.25 6.50 11.05
+2537.3 | Berkeley | 8.32 10.05 6.32 10.45
+2540.2 | Oakland lv | 8.22 9.55 6.22 10.35
+
+@table t06s Los Angeles - San Diego
+@cols 78 76 74 72 70
+@code D D D D D
+@ap p p a a a
+@end p p p a a
+@name 78 San Diegan
+@name 76 San Diegan
+@name 74 San Diegan
+@name 72 San Diegan
+@tz P
+0 | Los Angeles lv | 7.30 3.30 11.45 8.00 12.30
+25.6 | Fullerton | - - - - 1.09
+28.3 | Anaheim | - - - - 1.19
+33.2 | Orange | - - - - 1.30
+36.1 | Santa Ana | 8.12 4.12 12.27 8.42 1.43
+48.6 | El Toro | - - - - f2.08
+57.7 | San Juan Capistrano | - - - - f2.20
+64.2 | San Clemente | - - - - f2.35
+79.1 | Las Flores | - - - - -
+86.6 | Oceanside | 9.10 5.06 1.22 9.37 3.22
+98.5 | Encinitas | - - - - f3.47
+104.5 | Del Mar | - - - - f4.05
+113.4 | Linda Vista | - - - - f4.37
+127.9 | San Diego ar | 10.15 6.15 2.30 10.45 5.15
+
+@table t06n San Diego - Los Angeles
+@up
+@cols 71 73 75 77 79
+@code D D D D D
+@ap a a p p p
+@end a p p p p
+@name 71 San Diegan
+@name 73 San Diegan
+@name 77 San Diegan
+@name 79 San Diegan
+@tz P
+0 | Los Angeles ar | 10.45 2.30 6.00 6.30 10.00
+25.6 | Fullerton | - q1.47 5.08 - -
+28.3 | Anaheim | - - 4.56 - -
+33.2 | Orange | - - 4.50 - -
+36.1 | Santa Ana | 9.45 1.32 4.40 5.33 8.57
+48.6 | El Toro | - - f4.10 - -
+57.7 | San Juan Capistrano | - - f3.51 - -
+64.2 | San Clemente | - - f3.38 - -
+79.1 | Las Flores | - - - - -
+86.6 | Oceanside | 8.50 12.38 3.05 4.34 8.10
+98.5 | Encinitas | - - f2.40 - -
+104.5 | Del Mar | - - f2.28 - -
+113.4 | Linda Vista | - - f2.12 - -
+127.9 | San Diego lv | 8.00 11.45 1.45 3.45 7.15
+
+# SIGNS (cells '-' where a sign stands without a time):
+#   f = flag stop.  q = open square (No. 73 Fullerton 1.47).  * (daily) stands at the first time of every train; not copied.
+#   p-: No. 2 Kramer; No. 23 at Kernell, Allensworth, Angiola, Guernsey, Shirley, Oleander, Calwa, Figarden, Trigo, Madera, Kismet, Sharon, Planada, Cuba, Denair, Avena, Burnham, Holt,
+#       Middle River, Orwood, Knightsen, Oakley, Vine Hill, Muir, Glen Frazer, Christie, San Pablo.
+#   g and diamond with a dot: No. 23 Muroc.  sharp: No. 24 Muroc.  g and black square: No. 2 Madera.  y-: No. 62 Shafter, Wasco, Corcoran.
+#   r-: No. 72 Fullerton.  tick (V): Nos. 78, 76, 74, 72 Del Mar.  trident: Nos. 71, 73, 77, 79 Del Mar.
+# EXPLANATION OF SIGNS, as printed (foot of page): "* Daily; [dagger] daily, except Sunday; f flag stop; g stops to take revenue passengers for beyond Bakersfield; o daily motor train;
+#   p stops to leave revenue passengers from Bakersfield and beyond; r stops to discharge revenue passengers from east of Barstow or west of Bakersfield;
+#   t stops to discharge paying passengers from Arizona and California points; x bus service; y stops to discharge revenue passengers from Stockton and beyond. [car] Rail-Auto Service available at this point."
+# Left margin: "[trident] Stops to take revenue passengers for Santa Ana, Los Angeles and beyond. [tick] Stops to discharge revenue passengers from Los Angeles or Santa Ana.
+#   [diamond with dot] Stops to discharge paying passengers from beyond Seligman. [square with dot] Stops to receive paying passengers for Belen and beyond.
+#   [open square] Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m."
+# Right margin: "z Stops to discharge paying passengers from Belen and beyond and to receive paying passengers for Amarillo and beyond. [sharp] Stops to receive revenue passengers for beyond Albuquerque
+#   or Belen and to discharge revenue passengers from beyond Bakersfield. [natural] Stops to discharge revenue passengers from Amarillo and beyond. [black square] Stops to discharge revenue passengers from
+#   Stockton; also Richmond and beyond. [black dot] Fred Harvey meal stop. + Coupon stations; [telegraph sign] Telegraph stations."
+# NOTES
+#   Table 5, Barstow - Bakersfield: No. 23 is printed in two columns with the same figures (one leads to No. 23, one to No. 61 beyond Bakersfield); written once here.
+#   Trains by column: 7 / 7; - / 63; 23 / 23; 23 / 61; reading up 60 / 24; 2 / 2; 62 / -; 6 / -.
+#   Where the train's name is printed down the column (Nos. 60, 61, 62, 63; the San Diegans between Santa Ana and Oceanside) there are no dashes, only the name: taken as "passes".
+#     Nos. 24, 7, 2, 6, 70, 75 have no name printed here.
+#   Left out: buses Los Angeles - Bakersfield (dep. Los Angeles 5.40p, 12.15p, 7.55a, 7.55a; dep. Bakersfield 2.10p, 7.05p, 12.15a, 8.10a) and Oakland (40th & San Pablo Ave.) - San Francisco (mile 2547.2).
+#   "San Francisco-Oakland Terminals: Santa Fe passenger trains, westbound, operate into Oakland Station (40th St. and San Pablo Ave.) thence by motor coach to new Santa Fe Passenger Terminal (44 4th St.,
+#     just off Market St.) San Francisco, eastbound, service is via motor coach San Francisco to Oakland, thence train. Stop is made at Berkeley Station (University Ave. and West St.) both westbound and eastbound."
+#   Table 6: below San Diego stands National City, mile 133.5, without any train; left out.

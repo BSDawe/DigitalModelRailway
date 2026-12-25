@@ -1,0 +1,17 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 38 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=79 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=80 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Abilene, Kan.|ATSF_ABILENE_KS",1,E,9.00a,4.50p
+22.6,"Salina, Kan.|ATSF_SALINA_KS",1,E,10.30a,3.05p
+30.7,"Hedville, Kan.|ATSF_HEDVILLE_KS",0,E,f10.50a,f2.35p
+37.4,"Glendale, Kan.|ATSF_GLENDALE_KS",0,E,11.05a,2.20p
+42.7,"Juniata, Kan.|ATSF_JUNIATA_KS",0,E,f11.15a,f2.07p
+46.0,"Westfall, Kan.|ATSF_WESTFALL_KS",0,E,11.25a,1.58p
+49.5,"Edalgo, Kan.|ATSF_EDALGO_KS",0,E,f11.35a,f1.50p
+57.4,"Lincoln Center, Kan.|ATSF_LINCOLN_CENTER_KS",0,E,12.00p,1.35p
+65.7,"Denmark, Kan.|ATSF_DENMARK_KS",0,E,12.20p,1.15p
+72.2,"Ash Grove, Kan.|ATSF_ASH_GROVE_KS",0,E,12.35p,12.59p
+77.6,"Hunter, Kan.|ATSF_HUNTER_KS",0,E,12.45p,12.45p
+86.5,"Tipton, Kan.|ATSF_TIPTON_KS",0,E,1.05p,12.20p
+103.0,"Osborne, Kan.|ATSF_OSBORNE_KS",1,E,1.40p,11.30a

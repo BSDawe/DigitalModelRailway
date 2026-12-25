@@ -1,0 +1,15 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 42 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=43 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=44 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Henrietta, Mo.|ATSF_HENRIETTA_MO",1,E,9.30a,9.05p
+5.1,"Richmond, Mo.|ATSF_RICHMOND_MO",1,E,10.30a,8.53p
+13.6,"Rayville, Mo.|ATSF_RAYVILLE_MO",0,E,11.00a,f8.33p
+24.8,"Lawson, Mo.|ATSF_LAWSON_MO",0,E,f11.35a,f8.06p
+35.7,"Lathrop, Mo.|ATSF_LATHROP_MO",0,E,12.10p,f7.39p
+43.8,"Plattsburg, Mo.|ATSF_PLATTSBURG_MO",0,E,1.10p,f7.17p
+52.9,"Gower, Mo.|ATSF_GOWER_MO",0,E,1.35p,f6.55p
+61.8,"Agency, Mo.|ATSF_AGENCY_MO",0,E,2.00p,f6.35p
+65.2,"B. C. Jct., Mo.|ATSF_B_C_JCT_MO",0,E,2.10p,f6.25p
+68.6,"Ajax, Mo.|ATSF_AJAX_MO",0,E,f2.20p,f6.17p
+73.1,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,2.45p,6.00p

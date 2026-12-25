@@ -1,0 +1,207 @@
+# Santa Fe, Official Guide May 1948, page with Tables 8 - 10. Here: Table 9 - Chicago, Kansas City, La Junta and Denver (only La Junta - Denver), dated February 29, 1948;
+# Table 10 - Albuquerque and El Paso, dated February 29, 1948. All rows here in Mountain time (Table 9 "(Mountain time.)" from La Junta, Table 10 "(Mt. time.)").
+
+@table t09aw La Junta - Pueblo
+@cols 9 13
+@days daily daily
+@start 9.00a 3.30a
+@end a a
+@section A M
+0.0 | La Junta | 9.00 3.30
+4.9 | Swink | 9.08 -
+7.3 | Newdale | - -
+10.7 | Rocky Ford | 9.20 3.45
+16.1 | Vroman | - -
+19.6 | Manzanola | 9.30 -
+28.2 | Fowler | 9.44 -
+35.3 | Nepesta | - -
+43.7 | Boone | f10.05 -
+48.7 | Avondale | 10.15 -
+50.8 | Nyberg | - -
+54.7 | Devine | f10.25 -
+56.9 | Baxter | - -
+63.9 | Pueblo | 10.45 4.45
+
+@table t09ae Pueblo - La Junta
+@cols 10 14
+@days daily daily
+@start 4.00p 11.05p
+@end p a
+@section A M
+0.0 | Pueblo | 4.00 11.05
+7.0 | Baxter | - -
+9.2 | Devine | - -
+13.1 | Nyberg | - -
+15.2 | Avondale | - -
+20.2 | Boone | - -
+28.6 | Nepesta | - -
+35.7 | Fowler | - 11.48
+44.3 | Manzanola | - f11.58
+47.8 | Vroman | - -
+53.2 | Rocky Ford | 4.49 12.05
+56.6 | Newdale | - -
+59.0 | Swink | - -
+63.9 | La Junta | 5.10 12.30
+
+@table t09bw Pueblo - Denver
+@cols 90 130
+@days daily daily
+@start 10.55a 4.55a
+@end p a
+@section A M
+0.0 | Pueblo | 10.55 4.55
+11.5 | Bragdon | - -
+14.7 | Pinon | - -
+21.0 | Wigwam | - -
+26.6 | Buttes | - -
+32.1 | Fountain | - -
+44.5 | Colorado Spgs. ar | 11.59 6.00
+44.5 | Colorado Spgs. lv | 11.59 6.00
+52.3 | Breed | - -
+63.8 | Monument | f12.32 -
+67.2 | Palmer Lake | - -
+72.4 | Greenland | - -
+76.3 | Larkspur | f12.52 -
+86.8 | Castle Rock | - -
+94.9 | Sedalia | - -
+98.7 | Louviers | . .
+108.7 | Littleton | 1.36 -
+111.4 | Englewood | - -
+115.4 | So. Denver | - -
+119.3 | Denver | 2.00 7.50
+
+@table t09be Denver - Pueblo
+@cols 101 141
+@days daily daily
+@start 1.05p 7.50p
+@end p p
+@section A M
+0.0 | Denver | 1.05 7.50
+3.9 | So. Denver | - -
+7.9 | Englewood | - -
+10.6 | Littleton | - -
+20.6 | Louviers | - -
+24.4 | Sedalia | - -
+32.5 | Castle Rock | f1.52 -
+43.0 | Larkspur | - 9.00
+46.9 | Greenland | - -
+52.1 | Palmer Lake | - -
+55.5 | Monument | - -
+67.0 | Breed | . .
+74.8 | Colorado Spgs. ar | 3.00 10.00
+74.8 | Colorado Spgs. lv | 3.00 10.00
+87.2 | Fountain | f3.15 -
+92.7 | Buttes | - -
+98.3 | Wigwam | . .
+104.6 | Pinon | - -
+107.8 | Bragdon | - -
+119.3 | Pueblo | 3.55 10.55
+
+@table t10s Albuquerque - El Paso
+@cols 37 29 27 25 13
+@days daily daily daily daily daily
+@start 5.40p 2.40p 9.45a 6.30a 10.45p
+@end p p a a a
+@note motor 37 29 27 25
+@section A M
+0.0 | Albuquerque | 5.40 2.40 9.45 6.30 10.45
+12.6 | Isleta | f6.01 f2.59 f10.04 f6.50 f11.07
+20.0 | Los Lunas | f6.10 f3.10 f10.15 f6.59 f11.21
+30.2 | Belen ar | 6.30 3.30 10.35 7.20 11.50
+30.2 | Belen lv | . . . . 11.50
+40.1 | Sabinal | . . . . f12.08
+47.1 | Bernardo | . . . . f12.20
+61.1 | San Acacia | . . . . f12.41
+68.5 | Limitar | . . . . -
+75.4 | Socorro | . . . . 1.06
+85.8 | San Antonio | . . . . 1.22
+92.7 | Elmendorf | . . . . -
+102.7 | San Marcial | . . . . -
+119.0 | Lava | . . . . f2.17
+140.8 | Engel | . . . . 2.56
+149.0 | Cutter | . . . . f3.13
+160.9 | Upham | . . . . f3.33
+171.3 | Grama | . . . . f3.50
+177.3 | Rincon | . . . . 4.20
+185.0 | Tonuco | . . . . f4.33
+193.8 | Radium Springs | . . . . f4.51
+198.8 | Leasburg | . . . . f5.01
+201.2 | Hill | . . . . f5.05
+204.6 | Dona Ana | . . . . f5.12
+210.2 | Las Cruces | . . . . 5.25
+212.7 | Mesilla Park | . . . . 5.31
+221.6 | Mesquite | . . . . f5.50
+229.1 | Berino | . . . . -
+234.1 | La Tuna | . . . . 6.19
+237.5 | Vinton | . . . . -
+240.1 | Canutillo | . . . . 6.33
+252.9 | El Paso | . . . . 7.00
+
+@table t10n El Paso - Albuquerque
+@cols 14 26 28 32 t10n_1x
+@days daily daily daily daily daily
+@start 11.10p 8.05a 11.05a 7.00p 4.05p
+@end a a a p p
+@note motor 26 28 32 t10n_1x
+@section A M
+0.0 | El Paso | 11.10 . . . .
+12.8 | Canutillo | f11.35 . . . .
+15.4 | Vinton | - . . . .
+18.8 | La Tuna | f11.46 . . . .
+23.8 | Berino | - . . . .
+31.3 | Mesquite | f12.10 . . . .
+40.2 | Mesilla Park | 12.26 . . . .
+42.7 | Las Cruces | 12.32 . . . .
+48.3 | Dona Ana | f12.43 . . . .
+51.7 | Hill | f12.47 . . . .
+54.1 | Leasburg | f12.53 . . . .
+59.1 | Radium Springs | f1.01 . . . .
+67.9 | Tonuco | f1.20 . . . .
+75.6 | Rincon | 1.55 . . . .
+81.6 | Grama | f2.07 . . . .
+92.0 | Upham | f2.26 . . . .
+103.9 | Cutter | f2.50 . . . .
+112.1 | Engel | 3.15 . . . .
+133.9 | Lava | f3.43 . . . .
+150.2 | San Marcial | - . . . .
+160.2 | Elmendorf | - . . . .
+167.1 | San Antonio | 4.35 . . . .
+177.5 | Socorro | 4.55 . . . .
+184.4 | Limitar | - . . . .
+191.8 | San Acacia | f5.15 . . . .
+205.8 | Bernardo | f5.35 . . . .
+212.8 | Sabinal | f5.45 . . . .
+222.7 | Belen ar | 6.20 . . . .
+222.7 | Belen lv | 6.20 8.05 11.05 7.00 4.05
+232.9 | Los Lunas | f6.38 8.20 f11.19 f7.15 -
+240.3 | Isleta | f6.50 f8.32 f11.31 f7.27 -
+252.9 | Albuquerque | 7.15 8.55 11.55 7.50 4.55
+# ---- TABLE 9 ----
+# No. 9 / 90 is printed twice, with the same times and signs, under 19 and under 23-23-9: one train, given once. 13 / 130 stands under 3; 10 and 101 under 10-24-24; 14 and 141 under 4.
+# At Pueblo the number changes in the same column: 9 / 90, 13 / 130, 101 / 10, 141 / 14. Note: "Train No. 141-14 connects with train No. 3 at La Junta."
+# No train names are printed in Tables 9 and 10. "Extra fare between Chicago and La Junta." (black triangle) stands at 19 only.
+# Signs WITHOUT a time (given as '-'): c "Stops to discharge revenue passengers from beyond La Junta.": No. 13 at every '-'; Nos. 90 and 130 at every '-'.
+#   tick (V) "Stops to discharge paying passengers from beyond Las Animas.": No. 9 at every '-' (Newdale, Vroman, Nepesta, Nyberg, Baxter).
+#   circle with dot "Stops to receive paying passengers for beyond Las Animas.": No. 10 at every '-'.   u "Stops to receive paying passengers for beyond La Junta.": Nos. 14 and 141 at every '-'.
+#   trident "Stops to receive revenue passengers for Las Animas and beyond.": No. 101 at every '-' but Littleton; there i "Stops to receive paying passengers for Colorado Springs, Pueblo or beyond."
+#   f "Flag stop."; * "Daily" (at the first time of each number, also at Pueblo).
+# Dots (given as '.'): Wigwam and Breed eastbound, Louviers westbound.
+# "Note - Between Denver and Pueblo passengers will take trains at stations indicated in this table as follows: D, Denver & Rio Grande Western Station. S. Santa Fe Station and Union Depots where indicated."
+#   The letter before the name (left, beside the trains read down) / after it (right, beside the trains read up): Bragdon (U.D.); Pinon D / S; Wigwam D / none; Buttes D / S; Fountain D / S; Colorado Spgs. S / D (both rows);
+#   Breed S / none; Monument S / D; Palmer Lake S / none; Greenland D / S; Larkspur D / S; Castle Rock D / S; Sedalia S / D; Louviers none / D; Littleton D / D; Englewood S / none; So. Denver (U.D.); Denver (U.D.).
+#   The side a letter stands on fits the direction: Wigwam and Breed have a left letter only and no eastbound trains, Louviers a right letter only and no westbound trains (inference, not printed). One mile column for both directions.
+# The second row of Colorado Springs is printed "Colo. Spgs."; both rows have the same time for each train (90 11.59 a.m., 130 6.00, 101 3.00, 141 10.00).
+# Left out: the Chicago and Kansas City rows and the La Junta row above the block (19 ar 6.25 a.m., 23-9 ar 8.45 a.m., 3 ar 12.20 a.m.; 10-24 lv 5.20 p.m., 4 lv 3.50 a.m.); the "Bus" columns: two westbound (one under 127, one without a number above; one column from Pueblo), one eastbound (under 128).
+# ---- TABLE 10 ----
+# X1 = the note printed upright under No. 32: "Add'l Motor Train - Leaves Belen *4 05 p.m., arrives Albuquerque 4 55 p.m." No number, no word on Isleta and Los Lunas (given as '-'). No other additional train is named.
+# "Motor." is printed in the columns 37, 29, 27, 25, 26, 28, 32. 13 and 14 have no such word.
+# Between Berino and La Tuna the line "N. M. - Texas State Line. (P. & S. F. Ry.)": no times, no miles. The car sign = "Rail-Auto Service available at this point."
+# No. 13 Belen ar 11.50 and lv 11.50 p.m., No. 14 ar 6.20 and lv 6.20 a.m.: so printed.
+# ---- CROSS-CHECK with Tables M and N ----
+# Table M: every time it gives for these trains (La Junta, Rocky Ford, Pueblo, Colorado Springs, Denver) is the same here. Palmer Lake there is "(D. & R. G. Sta.)", here S on the left.
+# Table N: Albuquerque, Engel, El Paso and northbound Rincon are the same. Southbound Rincon differs: Table N ARRIVE 4.00 a.m., Table 10 one time only, 4.20 a.m. (plain in both): most likely 4.00 is the arrival and 4.20 the departure
+#   (Grama f3.50, 6.0 miles before; Tonuco f4.33). Kept as printed.
+# ---- DOUBTFUL ----
+# No figure is really in doubt. Partly broken but certain by the second look: mile 1042.5 Nyberg (the 4), 1067.1 Bragdon (the 6), 68.5 Limitar (the 6); No. 9 Devine f10.25 (the 0 of 10 broken in the first of the two like columns, whole in the second).
+# The f at No. 14 Canutillo (f11.35) is faint. "Limitar" so printed.
+# gen.py lists No. 13 Grama - Rincon (30 min for 6.0 miles) and No. 14 Tonuco - Rincon (35 min for 7.7 miles): looked at again, so printed; it is the time standing at Rincon.

@@ -1,0 +1,169 @@
+# Santa Fe (Panhandle and Santa Fe Railway), Official Guide May 1948: Tables 99 - 104 (scan t93_104.png). Tables 93 - 98 are in another file.
+# Dates: Tables 99, 100, 102, 103, 104 June 8, 1947; Table 101 April 4, 1948. All Central time.
+@table t99s Lubbock - Crosbyton
+@cols M89
+@code S
+@ap a
+@end a
+@tz C
+0 | Lubbock | 8.50
+12.0 | Idalou | 9.25
+20.3 | Lorenzo | 9.47
+29.1 | Ralls | 10.10
+38.5 | Crosbyton | 10.35
+@table t99n Crosbyton - Lubbock
+@up
+@cols M90
+@code S
+@ap a
+@end p
+@tz C
+0 | Lubbock | 1.00
+12.0 | Idalou | 12.24
+20.3 | Lorenzo | 12.04
+29.1 | Ralls | 11.42
+38.5 | Crosbyton | 11.15
+@table t100s Lubbock - Bledsoe
+@cols M79
+@code S
+@ap a
+@end a
+@tz C
+0 | Lubbock | 8.40
+7.0 | Doud | f8.59
+13.0 | Hurlwood | f9.13
+32.7 | Levelland | 9.55
+46.2 | Whiteface | 10.23
+57.5 | Lehman | 10.45
+69.8 | Bledsoe | 11.10
+@table t100n Bledsoe - Lubbock
+@up
+@cols M80
+@code S
+@ap p
+@end p
+@tz C
+0 | Lubbock | 3.10
+7.0 | Doud | f2.28
+13.0 | Hurlwood | f2.14
+32.7 | Levelland | 1.28
+46.2 | Whiteface | 12.57
+57.5 | Lehman | 12.30
+69.8 | Bledsoe | 12.01
+@table t101s Pampa - Clinton
+@cols M61 63
+@code B A
+@ap a a
+@end p p
+@motor 63
+@tz C
+0 | Pampa | 7.45 7.45
+30.6 | Mobeetie | 9.05 8.38
+39.7 | Briscoe | 9.30 8.52
+50.5 | Allison | 9.50 9.12
+62.1 | Reydon | 10.12 9.27
+80.9 | Cheyenne | 11.30 9.53
+88.1 | Strong City | 12.10 10.08
+107.2 | Hammon | 1.40 11.00
+116.6 | Butler | 2.25 11.30
+137.9 | Clinton | 4.20 12.40
+@table t101n Clinton - Pampa
+@up
+@cols 64 M62
+@code B A
+@ap a a
+@end a p
+@motor 64
+@tz C
+0 | Pampa | 10.40 2.35
+30.6 | Mobeetie | 9.45 12.10
+39.7 | Briscoe | 9.30 11.45
+50.5 | Allison | 9.12 11.20
+62.1 | Reydon | 8.43 10.55
+80.9 | Cheyenne | 8.15 9.53
+88.1 | Strong City | 8.03 9.20
+107.2 | Hammon | 7.22 8.05
+116.6 | Butler | 6.59 7.30
+137.9 | Clinton | 6.15 6.30
+@table t102s Lubbock - Seagraves
+@cols M77
+@code S
+@ap a
+@end a
+@tz C
+0 | Lubbock | 8.30
+7.0 | Doud | f8.49
+23.2 | Ropes | 9.24
+29.0 | Meadow | 9.36
+40.8 | Brownfield | 10.00
+64.0 | Seagraves | 10.45
+@table t102n Seagraves - Lubbock
+@up
+@cols M78
+@code S
+@ap p
+@end p
+@tz C
+0 | Lubbock | 3.00
+7.0 | Doud | f2.18
+23.2 | Ropes | 1.40
+29.0 | Meadow | 1.25
+40.8 | Brownfield | 12.58
+64.0 | Seagraves | 12.01
+@table t103s Slaton - Lamesa
+@cols M83
+@code S
+@ap a
+@end a
+@tz C
+0 | Slaton | 9.00
+11.0 | Wilson | 9.30
+22.3 | Tahoka | 10.00
+37.1 | O'Donnell | 10.45
+54.7 | Lamesa | 11.15
+@table t103n Lamesa - Slaton
+@up
+@cols M84
+@code S
+@ap p
+@end p
+@tz C
+0 | Slaton | 3.20
+11.0 | Wilson | 2.50
+22.3 | Tahoka | 2.15
+37.1 | O'Donnell | 1.30
+54.7 | Lamesa | 12.30
+@table t104s San Angelo - Sonora
+@cols M127
+@code S
+@ap a
+@end a
+@tz C
+0 | San Angelo | 7.30
+18.8 | Christoval | f8.25
+44.7 | Eldorado | 9.40
+66.4 | Sonora | 10.40
+@table t104n Sonora - San Angelo
+@up
+@cols M128
+@code S
+@ap a
+@end p
+@tz C
+0 | San Angelo | 3.00
+18.8 | Christoval | f2.02
+44.7 | Eldorado | 12.45
+66.4 | Sonora | 11.30
+# EXPLANATION OF SIGNS (foot of page, complete):
+# "* Daily. (dagger) Daily, except Sunday. c Monday, Wednesday and Friday. f Flag stop. t Tuesday, Thursday and Saturday. (fork) Motor. (black square) Mixed train. (double bar) Meals. + Coupon stations. (telegraph sign) Telegraph stations. (motor car picture) Rail-Auto Service available at this point."
+# "For number of table upon which each station is located, see General Index of Stations in back part of Guide."
+# "Numbers following Station Names refer to Tables of Connecting Trains."
+# CAUTION: on this page c = Mon Wed Fri and t = Tue Thu Sat (the page of Tables 11 - 25 has a = Mon Wed Fri and c = Tue Thu Sat).
+# Signs as they stand: black square (mixed) at 89, 90, 79, 80, 61, 62, 77, 78, 83, 84, 127, 128; fork (motor) at 63 and 64.
+#   Dagger at 89 Lubbock 8.50, 90 Crosbyton 11.15, 79 Lubbock 8.40, 80 Bledsoe 12.01, 77 Lubbock 8.30, 78 Seagraves 12.01, 83 Slaton 9.00, 84 Lamesa 12.30, 127 San Angelo 7.30, 128 Sonora 11.30.
+#   Table 101: t at 61 Pampa 7.45 and 64 Clinton 6.15; c at 63 Pampa 7.45 and 62 Clinton 6.30. So mixed 61 runs out Tue Thu Sat and 62 back Mon Wed Fri; motor 63 runs out Mon Wed Fri and 64 back Tue Thu Sat.
+#   Motor car picture (Rail-Auto Service) at Lubbock in Tables 99, 100 and 102.
+# Column order in Table 101 as printed: 61 63 left of the miles, 64 62 right of them.
+# No table numbers of connecting trains stand at any name in Tables 99 - 104. No other notes.
+# Doubtful: none.
+# gen.py names nine slow stretches (M80 and M78 Doud - Lubbock 42 min; M61 Reydon - Clinton; M62 Strong City - Cheyenne and Mobeetie - Pampa): all looked at again in two crops, printed so (mixed trains).

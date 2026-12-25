@@ -1,0 +1,12 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 59 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="ex Sun" kind=motor
+#train col=c1 num=57 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Pittsburg, Kan.|ATSF_PITTSBURG_KS",1,E,10.15a,10.10a
+3.9,"Frontenac, Kan.|ATSF_FRONTENAC_KS",0,E,10.30a,9.56a
+13.3,"Girard, Kan.|ATSF_GIRARD_KS",1,E,10.45a,9.40a
+21.1,"Brazilton, Kan.|ATSF_BRAZILTON_KS",0,E,10.57a,9.28a
+28.2,"Walnut, Kan.|ATSF_WALNUT_KS",0,E,11.07a,9.16a
+38.6,"Erie, Kan.|ATSF_ERIE_KS",0,E,11.23a,9.01a
+43.0,"Shaw, Kan.|ATSF_SHAW_KS",0,E,11.30a,8.53a
+54.1,"Chanute, Kan.|ATSF_CHANUTE_KS",1,E,11.50a,8.30a

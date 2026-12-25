@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 90 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=43 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=44 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Socorro, N. Mex.|ATSF_SOCORRO_NM",1,E,10.45a,1.45p
+15.9,"Water Canyon, N. Mex.|ATSF_WATER_CANYON_NM",0,E,f11.35a,f1.00p
+26.8,"Magdalena, N. Mex.|ATSF_MAGDALENA_NM",1,E,12.00p,12.30p

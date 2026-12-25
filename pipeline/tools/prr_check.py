@@ -3,7 +3,7 @@
 Cells: a time as printed, with its sign in front; '-' passes; '.' not in this column. a.m. / p.m. is worked out: each time is the first one at or after the one before it.
 Checks: the foot's a / p; speeds over 85 mph or under 12; the same train number printed in another table with another time at the same station."""
 import glob, os, re, sys
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); Z = {'E': 0, 'C': 60, 'M': 120}
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); Z = {'E': 0, 'C': 60, 'M': 120, 'P': 180}
 T = re.compile(r'^([^\d.]*)(\d{1,2})\.(\d\d)$')
 def load(fn):
     out = []; t = None

@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 96 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=508 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=509 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Corona, Calif.|ATSF_CORONA_CA",1,E,1.30p,5.40p
+17.8,"Alberhill, Calif.|ATSF_ALBERHILL_CA",0,E,2.25p,4.10p
+23.4,"Elsinore, Calif.|ATSF_ELSINORE_CA",1,E,2.50p,3.30p

@@ -1,0 +1,6 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 99 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=60 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=59 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Drumright, Okla.|ATSF_DRUMRIGHT_OK",1,E,2.45p,9.20a
+13.6,"Cushing, Okla.|ATSF_CUSHING_OK",1,E,3.50p,8.30a

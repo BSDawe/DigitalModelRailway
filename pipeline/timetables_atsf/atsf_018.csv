@@ -1,0 +1,28 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 18 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="daily" kind=motor
+#train col=c1 num=48 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,7.00a,5.45p
+9.7,"Schulte, Kan.|ATSF_SCHULTE_KS",0,E,f7.20a,f5.27p
+15.9,"Clonmel, Kan.|ATSF_CLONMEL_KS",0,E,f7.30a,f5.18p
+23.3,"Viola, Kan.|ATSF_VIOLA_KS",0,E,7.42a,5.06p
+28.1,"Anness, Kan.|ATSF_ANNESS_KS",0,E,7.50a,4.55p
+34.9,"Norwich, Kan.|ATSF_NORWICH_KS",0,E,8.03a,4.42p
+42.1,"Adams, Kan.|ATSF_ADAMS_KS",0,E,8.15a,4.29p
+47.8,"Rago, Kan.|ATSF_RAGO_KS",0,E,8.25a,4.18p
+52.3,"Spivey, Kan.|ATSF_SPIVEY_KS",0,E,8.32a,4.08p
+59.0,"Zenda, Kan.|ATSF_ZENDA_KS",0,E,8.45a,3.58p
+66.7,"Nashville, Kan.|ATSF_NASHVILLE_KS",0,E,8.59a,3.44p
+74.0,"Isabel, Kan.|ATSF_ISABEL_KS",0,E,9.14a,3.32p
+81.5,"Sawyer, Kan.|ATSF_SAWYER_KS",0,E,9.28a,3.19p
+89.5,"Coats, Kan.|ATSF_COATS_KS",0,E,9.43a,3.06p
+96.1,"Springvale, Kan.|ATSF_SPRINGVALE_KS",0,E,f9.55a,f2.54p
+99.0,"Crofts, Kan.|ATSF_CROFTS_KS",0,E,10.01a,2.49p
+105.4,"Belvidere, Kan.|ATSF_BELVIDERE_KS",1,E,10.13a,2.36p
+117.5,"Wilmore, Kan.|ATSF_WILMORE_KS",0,E,10.35a,2.11p
+126.0,"Coldwater, Kan.|ATSF_COLDWATER_KS",0,E,10.50a,1.56p
+135.7,"Protection, Kan.|ATSF_PROTECTION_KS",0,E,11.07a,1.39p
+145.5,"Sitka, Kan.|ATSF_SITKA_KS",0,E,11.23a,1.22p
+151.8,"Ashland, Kan.|ATSF_ASHLAND_KS",0,E,11.33a,1.12p
+159.8,"Acres, Kan.|ATSF_ACRES_KS",0,E,11.45a,12.58p
+167.1,"Englewood, Kan.|ATSF_ENGLEWOOD_KS",1,E,12.00p,12.45p

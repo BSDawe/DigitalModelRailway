@@ -1,0 +1,11 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 72 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=83 dir=down days="Mon,Wed,Sat" kind=mixed
+#train col=c1 num=84 dir=up days="Tue,Thu,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"San Angelo, Tex.|ATSF_SAN_ANGELO_TX",1,E,6.30p,5.00p
+9.2,"Pulliam, Tex.|ATSF_PULLIAM_TX",0,E,f7.08p,f4.11p
+13.4,"Turnerdale, Tex.|ATSF_TURNERDALE_TX",0,E,f7.21p,f3.55p
+19.3,"Carlsbad, Tex.|ATSF_CARLSBAD_TX",1,E,7.39p,3.35p
+25.9,"Water Valley, Tex.|ATSF_WATER_VALLEY_TX",0,E,7.59p,3.07p
+35.4,"Broome, Tex.|ATSF_BROOME_TX",0,E,f8.28p,f2.32p
+46.1,"Sterling City, Tex.|ATSF_STERLING_CITY_TX",1,E,9.00p,2.00p

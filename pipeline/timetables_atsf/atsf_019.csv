@@ -1,0 +1,28 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 19 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="daily" kind=motor
+#train col=c1 num=92 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Hutchinson, Kan.|ATSF_HUTCHINSON_KS",1,E,3.30p,12.00p
+8.8,"Darlow, Kan.|ATSF_DARLOW_KS",0,E,f3.49p,f11.37a
+14.2,"Castleton, Kan.|ATSF_CASTLETON_KS",0,E,3.59p,11.27a
+21.0,"Pretty Prairie, Kan.|ATSF_PRETTY_PRAIRIE_KS",0,E,4.10p,11.13a
+25.3,"Varner, Kan.|ATSF_VARNER_KS",0,E,4.16p,11.02a
+33.0,"Kingman, Kan.|ATSF_KINGMAN_KS",1,E,4.28p,10.50a
+40.1,"Carvel, Kan.|ATSF_CARVEL_KS",0,E,4.41p,10.33a
+44.7,"Basil, Kan.|ATSF_BASIL_KS",0,E,f4.47p,f10.24a
+49.4,"Rago, Kan.|ATSF_RAGO_KS",0,E,4.56p,10.15a
+54.0,"Duquoin, Kan.|ATSF_DUQUOIN_KS",0,E,5.05p,10.06a
+61.5,"Harper, Kan.|ATSF_HARPER_KS",1,E,5.20p,9.50a
+71.7,"Anthony, Kan.|ATSF_ANTHONY_KS",1,E,5.40p,9.30a
+82.9,"Manchester, Okla.|ATSF_MANCHESTER_OK",1,E,5.58p,9.06a
+87.9,"Gibbon, Okla.|ATSF_GIBBON_OK",0,E,f6.05p,f8.56a
+92.9,"Wakita, Okla.|ATSF_WAKITA_OK",0,E,6.13p,8.46a
+99.1,"Clyde, Okla.|ATSF_CLYDE_OK",0,E,f6.24p,f8.34a
+104.4,"Medford, Okla.|ATSF_MEDFORD_OK",0,E,6.33p,8.24a
+111.7,"Numa, Okla.|ATSF_NUMA_OK",0,E,f6.47p,f8.09a
+116.5,"Deer Creek, Okla.|ATSF_DEER_CREEK_OK",0,E,6.57p,8.00a
+120.5,"Nardin, Okla.|ATSF_NARDIN_OK",0,E,7.05p,7.52a
+129.7,"Blackwell, Okla.|ATSF_BLACKWELL_OK",0,E,7.30p,7.30a
+136.7,"Autwine, Okla.|ATSF_AUTWINE_OK",0,E,f7.43p,f7.11a
+140.8,"Bodock, Okla.|ATSF_BODOCK_OK",0,E,f7.52p,f7.04a
+146.0,"Ponca City, Okla.|ATSF_PONCA_CITY_OK",1,E,8.05p,6.50a

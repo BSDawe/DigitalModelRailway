@@ -1,0 +1,205 @@
+# Panhandle and Santa Fe Railway (Santa Fe), Tables 93 - 98; Official Guide, May 1948. Dates: 93 December 14, 1947; 94 - 97 April 4, 1948; 98 June 8, 1947.
+# Clock: 93 Clovis (M.T.) - Pecos Mountain; 94, 95, 97, 98 Central; 96 Central to Boise City, Mountain beyond.
+
+@table t93s Clovis and Pecos
+@cols 25 M45
+@days daily Mon,Wed,Fri
+@start 2.45a 1.00p
+@end a p
+@section A M
+0.0 | Clovis | 2.45 .
+18.3 | Portales | 3.20 .
+42.9 | Elida | 4.00 .
+53.2 | Kenna | f4.17 .
+83.1 | Campbell | f5.05 .
+108.5 | Roswell | 6.05 .
+119.8 | Chisum | f6.24 .
+124.9 | Dexter | 6.33 .
+127.3 | Greenfield | f6.37 .
+131.2 | Hagerman | 6.44 .
+139.8 | Lake Arthur | 6.59 .
+150.6 | Artesia | 7.20 .
+158.6 | Dayton | f7.34 .
+165.1 | Lakewood | f7.45 .
+183.7 | Carlsbad ar | 8.15 .
+183.7 | Carlsbad lv | . 1.00
+189.8 | Otis | . f1.16
+196.0 | Loving | . 1.45
+200.5 | Malaga | . f2.10
+211.5 | Red Bluff | . f2.50
+217.2 | Corral | . f3.05
+225.3 | Angeles | . f3.25
+231.4 | Orla | . f3.45
+252.1 | Arno | . f4.45
+272.2 | Pecos | . 6.00
+
+@table t93n Pecos and Clovis
+@cols 26 M46
+@days daily Tue,Thu,Sat
+@start 7.00p 8.30a
+@end a p
+@section A M
+0.0 | Pecos | . 8.30
+20.1 | Arno | . f9.30
+40.8 | Orla | . f10.31
+46.9 | Angeles | . f10.49
+55.0 | Corral | . f11.13
+60.7 | Red Bluff | . f11.31
+71.7 | Malaga | . f12.04
+76.2 | Loving | . f12.19
+82.4 | Otis | . f12.31
+88.5 | Carlsbad ar | . 12.45
+88.5 | Carlsbad lv | 7.00 .
+107.1 | Lakewood | f7.29 .
+113.6 | Dayton | f7.37 .
+121.6 | Artesia | 7.52 .
+132.4 | Lake Arthur | 8.10 .
+141.0 | Hagerman | 8.24 .
+144.9 | Greenfield | f8.31 .
+147.3 | Dexter | 8.37 .
+152.4 | Chisum | f8.43 .
+163.7 | Roswell | 9.05 .
+189.1 | Campbell | f9.55 .
+219.0 | Kenna | 10.44 .
+229.3 | Elida | 11.06 .
+253.9 | Portales | 11.44 .
+272.2 | Clovis | 12.20 .
+
+@table t94s Shattuck and Spearman
+@cols 39
+@days exSun
+@start 10.00a
+@end p
+@note motor 39
+@section A C
+0.0 | Shattuck | 10.00
+18.9 | Follett | 10.31
+30.1 | Darrouzett | 10.48
+42.6 | Booker | 11.10
+58.2 | Perryton | 11.45
+69.0 | Farnsworth | 12.03
+74.1 | Waka | f12.13
+84.2 | Spearman | 12.29
+
+@table t94n Spearman and Shattuck
+@cols 40
+@days exSun
+@start 4.00p
+@end p
+@note motor 40
+@section A C
+0.0 | Spearman | 4.00
+10.1 | Waka | f4.15
+15.2 | Farnsworth | 4.23
+26.0 | Perryton | 4.46
+41.6 | Booker | 5.15
+54.1 | Darrouzett | 5.35
+65.3 | Follett | 5.56
+84.2 | Shattuck | 6.25
+
+@table t95s White Deer and Skellytown
+@cols M57
+@days exSun
+@start 7.30a
+@end a
+@section A C
+0.0 | White Deer | 7.30
+10.1 | Skellytown | 8.00
+
+@table t95n Skellytown and White Deer
+@cols M58
+@days exSun
+@start 10.00a
+@end a
+@section A C
+0.0 | Skellytown | 10.00
+10.1 | White Deer | 10.30
+
+@table t96s Amarillo, Boise City and La Junta
+@cols M53
+@days daily
+@start 8.15a
+@end p
+@section A C
+0.0 | Amarillo | 8.15
+124.0 | Boise City ar | 1.30
+@tz M
+124.0 | Boise City lv | 1.00
+136.3 | Castaneda | f1.30
+152.8 | Campo | 2.00
+163.5 | Bisonte | f2.20
+174.1 | Springfield | 2.47
+187.0 | Harbord | f3.10
+197.6 | Frick | f3.30
+213.9 | Ruxton | f3.58
+227.6 | Gilpin | f4.20
+238.9 | Las Animas | 4.35
+257.8 | La Junta | 5.15
+
+@table t96n La Junta, Boise City and Amarillo
+@cols M54
+@days daily
+@start 9.00a
+@end p
+@section A M
+0.0 | La Junta | 9.00
+18.9 | Las Animas | 9.35
+30.2 | Gilpin | f9.59
+43.9 | Ruxton | f10.27
+60.2 | Frick | f11.05
+70.8 | Harbord | f11.30
+83.7 | Springfield | 12.05
+94.3 | Bisonte | f12.30
+105.0 | Campo | 12.55
+121.5 | Castaneda | f1.30
+133.8 | Boise City ar | 2.30
+@tz C
+133.8 | Boise City lv | 3.45
+257.8 | Amarillo | 9.30
+
+@table t97s Panhandle and Borger
+@cols M59
+@days daily
+@start 9.10a
+@end a
+@section A C
+0.0 | Panhandle | 9.10
+28.9 | Borger | 10.30
+
+@table t97n Borger and Panhandle
+@cols M60
+@days daily
+@start 11.30a
+@end p
+@section A C
+0.0 | Borger | 11.30
+28.9 | Panhandle | 12.40
+
+@table t98s Plainview and Floydada
+@cols M81
+@days exSun
+@start 9.30a
+@end a
+@section A C
+0.0 | Plainview | 9.30
+15.9 | Lockney | 10.15
+26.6 | Floydada | 10.45
+
+@table t98n Floydada and Plainview
+@cols M82
+@days exSun
+@start 11.45a
+@end p
+@section A C
+0.0 | Floydada | 11.45
+10.7 | Lockney | 12.30
+26.6 | Plainview | 1.15
+# EXPLANATION OF SIGNS (complete): * Daily. | dagger Daily, except Sunday. | c Monday, Wednesday and Friday. | f Flag stop. | t Tuesday, Thursday and Saturday. | psi-like fork Motor. | black square Mixed train. | double bar Meals. | + Coupon stations. | circle with cross: Telegraph stations. | motor car: Rail-Auto Service available at this point.
+# Below it: "For number of table upon which each station is located, see General Index of Stations in back part of Guide." "Numbers following Station Names refer to Tables of Connecting Trains."
+# Day signs: 45 c (at Carlsbad), 46 t (at Pecos), both clear at 20 times; 25, 26, 53, 54, 59, 60 *; 39, 40, 57, 58, 81, 82 dagger.
+# Kinds: black square at 45, 46, 59, 60, 81, 82 = Mixed; "Mix." at 57, 58, 53, 54; fork at 39, 40 = Motor.
+# Table 93, head rows left out (columns headed 1-25 and 26-2, "Cent. time"): Chicago lv *9.00 p.m., Kansas City (451.0) lv *8.00 a.m., Clovis (1129.0) ar 2.20 a.m.; back: Clovis lv 2.10 a.m., Kansas City 10.15 p.m., Chicago 8.45 a.m.
+# Table 93, clock: "(M.T.)" is printed only at the lower Clovis row. No change of clock is printed below it, so Carlsbad - Pecos (Texas) is taken as Mountain too. The heading "N. M. - Tex. State Line P. & S. F. Ry." stands between Corral and Angeles.
+# Table 96: P. & S. F. Amarillo - Boise City (Central time), A. T. & S. F. Boise City - La Junta (Mountain time).
+# The three slow sections that gen.py lists (45 Otis - Loving, 54 Castaneda - Boise City, 82 Floydada - Lockney) were looked at again: so printed.
+# No doubtful figures.

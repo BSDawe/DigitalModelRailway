@@ -1,0 +1,17 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 44 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=81 dir=down days="daily" kind=motor
+#train col=c1 num=82 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Brownwood, Tex.|ATSF_BROWNWOOD_TX",1,E,5.45a,9.25p
+7.5,"Dalzell, Tex.|ATSF_DALZELL_TX",0,E,f6.04a,f9.01p
+14.2,"Brookesmith, Tex.|ATSF_BROOKESMITH_TX",0,E,6.19a,8.47p
+20.3,"Winchell, Tex.|ATSF_WINCHELL_TX",0,E,6.33a,8.33p
+24.8,"Mercury, Tex.|ATSF_MERCURY_TX",0,E,6.43a,8.22p
+31.3,"Placid, Tex.|ATSF_PLACID_TX",0,E,f6.55a,f8.07p
+38.9,"Rochelle, Tex.|ATSF_ROCHELLE_TX",0,E,7.12a,7.52p
+48.8,"Brady, Tex.|ATSF_BRADY_TX",1,E,ar 7.38a / lv 7.43a,ar 7.21p / lv 7.26p
+59.3,"Whiteland, Tex.|ATSF_WHITELAND_TX",0,E,8.05a,6.57p
+66.9,"Lightner, Tex.|ATSF_LIGHTNER_TX",0,E,f8.25a,f6.39p
+73.9,"Callan, Tex.|ATSF_CALLAN_TX",0,E,f8.43a,f6.24p
+78.2,"Scalp Creek, Tex.|ATSF_SCALP_CREEK_TX",0,E,f8.53a,f6.15p
+85.6,"Menard, Tex.|ATSF_MENARD_TX",1,E,9.10a,6.00p

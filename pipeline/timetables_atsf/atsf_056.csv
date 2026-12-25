@@ -1,0 +1,13 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 56 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=292 dir=down days="daily" kind=motor
+#train col=c1 num=291 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Kirbyville, Tex.|ATSF_KIRBYVILLE_TX",1,E,2.15p,11.40a
+15.8,"Bon Wier, La.|ATSF_BON_WIER_LA",0,E,f2.45p,f11.09a
+21.6,"Merryville, La.|ATSF_MERRYVILLE_LA",0,E,2.57p,10.57a
+39.7,"De Ridder, La.|ATSF_DE_RIDDER_LA",1,E,3.36p,10.15a
+45.0,"Ikes, La.|ATSF_IKES_LA",0,E,f3.50p,f10.00a
+58.4,"Cravens, La.|ATSF_CRAVENS_LA",0,E,f4.18p,f9.32a
+63.8,"Pitkin, La.|ATSF_PITKIN_LA",0,E,4.28p,9.20a
+73.5,"Elizabeth, La.|ATSF_ELIZABETH_LA",0,E,4.45p,9.00a
+82.3,"Oakdale, La.|ATSF_OAKDALE_LA",1,E,5.00p,8.40a

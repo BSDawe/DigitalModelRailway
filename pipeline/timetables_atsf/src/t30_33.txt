@@ -1,0 +1,201 @@
+# Santa Fe, Official Guide May 1948, page with Tables 26 - 39: only Tables 30, 31, 32, 33. Tables 30, 31, 33 dated April 4, 1948; Table 32 dated February 29, 1948. Central time; Table 32 Mountain time Scott City - Garden City.
+
+@table t30s Hutchinson - Ponca City
+@cols 93
+@days daily
+@start 2.30p
+@end p
+@note motor 93
+@section A C
+0.0 | Hutchinson | 2.30
+8.8 | Darlow | f2.49
+14.2 | Castleton | 2.59
+21.0 | Pretty Prairie | 3.10
+25.3 | Varner | 3.16
+33.0 | Kingman | 3.28
+40.1 | Carvel | 3.41
+44.7 | Basil | f3.47
+49.4 | Rago | 3.56
+54.0 | Duquoin | 4.05
+61.5 | Harper | 4.20
+71.7 | Anthony | 4.40
+82.9 | Manchester | 4.58
+87.9 | Gibbon | f5.05
+92.9 | Wakita | 5.13
+99.1 | Clyde | f5.24
+104.4 | Medford | 5.33
+111.7 | Numa | f5.47
+116.5 | Deer Creek | 5.57
+120.5 | Nardin | 6.05
+129.7 | Blackwell | 6.30
+136.7 | Autwine | f6.43
+140.8 | Bodock | f6.52
+146.0 | Ponca City | 7.05
+
+@table t30n Ponca City - Hutchinson
+@cols 92
+@days daily
+@start 5.50a
+@end a
+@note motor 92
+@section A C
+0.0 | Ponca City | 5.50
+5.2 | Bodock | f6.04
+9.3 | Autwine | f6.11
+16.3 | Blackwell | 6.30
+25.5 | Nardin | 6.52
+29.5 | Deer Creek | 7.00
+34.3 | Numa | f7.09
+41.6 | Medford | 7.24
+46.9 | Clyde | f7.34
+53.1 | Wakita | 7.46
+58.1 | Gibbon | f7.56
+63.1 | Manchester | 8.06
+74.3 | Anthony | 8.30
+84.5 | Harper | 8.50
+92.0 | Duquoin | 9.06
+96.6 | Rago | 9.15
+101.3 | Basil | f9.24
+105.9 | Carvel | 9.33
+113.0 | Kingman | 9.50
+120.7 | Varner | 10.02
+125.0 | Pretty Prairie | 10.13
+131.8 | Castleton | 10.27
+137.2 | Darlow | f10.37
+146.0 | Hutchinson | 11.00
+
+@table t31s Waynoka - Buffalo
+@cols M41
+@days exSun
+@start 8.25a
+@end a
+@section A C
+0.0 | Waynoka | 8.25
+4.6 | McKinley | f8.40
+10.7 | Brace | f8.55
+14.4 | Fair Valley | f9.05
+20.1 | Freedom | 9.20
+26.2 | Edith | f9.35
+32.4 | Salt Springs | f9.50
+37.3 | Lovedale | f10.00
+43.8 | Selman | 10.15
+52.2 | Buffalo | 10.40
+
+@table t31n Buffalo - Waynoka
+@cols M42
+@days exSun
+@start 2.30p
+@end p
+@section A C
+0.0 | Buffalo | 2.30
+8.4 | Selman | 2.50
+14.9 | Lovedale | f3.05
+19.8 | Salt Springs | f3.15
+26.0 | Edith | f3.26
+32.1 | Freedom | 3.42
+37.8 | Fair Valley | f3.54
+41.5 | Brace | f4.00
+47.6 | McKinley | f4.12
+52.2 | Waynoka | 4.25
+
+@table t32s Great Bend - Garden City
+@cols M69 M70
+@days exSun Tue,Thu,Sat
+@start 9.00a 7.30a
+@end p a
+@section A C
+0.0 | Great Bend | 9.00 .
+8.3 | Heizer | 9.20 .
+15.4 | Albert | 9.45 .
+19.8 | Shaffer | 10.00 .
+24.5 | Timken | 10.17 .
+32.2 | Rush Center | 10.42 .
+39.1 | Nekoma | 11.02 .
+45.1 | Alexander | 11.25 .
+52.8 | Bazine | 12.01 .
+64.4 | Ness City | 12.35 .
+72.8 | Laird | f1.00 .
+80.5 | Beeler | 1.25 .
+87.2 | Alamota | 1.45 .
+96.0 | Dighton | 2.10 .
+103.5 | Amy | 2.35 .
+109.8 | Grigston | 2.50 .
+120.1 | Scott City ar | 3.35 .
+@tz M
+120.1 | Scott City lv | . 7.30
+128.3 | Shallow Water | . 7.52
+136.0 | Friend | . 8.27
+142.9 | Tennis | . f8.47
+149.2 | Alfalfa | . f9.07
+152.1 | Gillespie | . f9.15
+157.9 | Garden City | . 9.30
+
+@table t32n Garden City - Great Bend
+@cols M70 M69
+@days exSun Mon,Wed,Fri
+@start 8.45a 10.30a
+@end p p
+@section A M
+0.0 | Garden City | . 10.30
+5.8 | Gillespie | . f10.45
+8.7 | Alfalfa | . f10.53
+15.0 | Tennis | . f11.12
+21.9 | Friend | . 11.32
+29.6 | Shallow Water | . 12.05
+37.8 | Scott City ar | . 12.30
+@tz C
+37.8 | Scott City lv | 8.45 .
+48.1 | Grigston | 9.15 .
+54.4 | Amy | f9.28 .
+61.9 | Dighton | 9.55 .
+70.7 | Alamota | 10.12 .
+77.4 | Beeler | 10.27 .
+85.1 | Laird | f10.42 .
+93.5 | Ness City | 11.35 .
+105.1 | Bazine | 12.01 .
+112.8 | Alexander | 12.25 .
+118.8 | Nekoma | 12.45 .
+125.7 | Rush Center | 1.05 .
+133.4 | Timken | 1.25 .
+138.1 | Shaffer | 1.45 .
+142.5 | Albert | 2.05 .
+149.6 | Heizer | 2.25 .
+157.9 | Great Bend | 3.00 .
+
+@table t33s Manchester - Barnard
+@cols M85
+@days exSun
+@start 7.35a
+@end a
+@section A C
+0.0 | Manchester | 7.35
+5.7 | Vine Creek | 7.50
+14.4 | Wells | 8.20
+24.1 | Minneapolis | 8.53
+34.3 | Ada | 9.26
+38.7 | Milo | 9.40
+43.1 | Barnard | 9.55
+
+@table t33n Barnard - Manchester
+@cols M86
+@days exSun
+@start 10.25a
+@end p
+@section A C
+0.0 | Barnard | 10.25
+4.4 | Milo | 10.35
+8.8 | Ada | 10.45
+19.0 | Minneapolis | 11.26
+28.7 | Wells | 11.45
+37.4 | Vine Creek | 12.05
+43.1 | Manchester | 12.30
+# Explanation of signs (foot of the page, complete): * Daily. dagger Daily, except Sunday. section sign Sunday only. a Monday, Wednesday and Friday. c Tuesday, Thursday and Saturday. f Flag stop. black square Mixed train. black triangle Motor. + Coupon stations; ring with cross Telegraph stations.
+# Table 30: left out the condensed connection at the head: train 92's column goes on Hutchinson lv 1.25 p.m., Kansas City ar 8.00 p.m. (218.0 miles, another line); nothing is printed there for 93.
+# Table 30: Kansas has a Manchester too (Table 33); the Manchester here is between Anthony and Gibbon (Oklahoma).
+# Table 32: no square at the numbers. "Mixed." is printed upright in the empty part of all four columns (69 below Scott City, 70 above it, on both sides), so all four runs are taken as mixed.
+# Table 32: 69 and 70 are each printed twice: 69 Great Bend - Scott City (dagger) and, read up, 69 Garden City - Scott City (a: Mon Wed Fri); 70 Scott City - Garden City (c: Tue Thu Sat) and, read up, 70 Scott City - Great Bend (dagger). No through train at Scott City.
+# Doubtful: Table 32 Laird, 69: the sign before 1.00 is faint, only its lower part printed; read as f (70 has a plain f there); 11.00 is not possible.
+# Doubtful: Table 32 Heizer: first letter not printed ("eizer").
+# Doubtful: Table 32 Grigston, 70: the 9 of 9.15 is broken (looks like 0).
+# Doubtful: Table 32 Ness City, 70: the 3 of 11.35 is broken; 11.25 is less likely.
+# gen.py's slow stretches (Tables 32, 33) looked at again: so printed. Its "differs" lines at Scott City are the two separate runs under each of the numbers 69 and 70.

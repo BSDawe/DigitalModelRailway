@@ -1,0 +1,44 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 10 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="daily" kind=passenger
+#train col=c1 num=211 dir=down days="daily" kind=passenger name="The Tulsan"
+#train col=c2 num=212 dir=up days="daily" kind=passenger name="The Tulsan"
+#train col=c3 num=48 dir=up days="daily" kind=passenger
+#train col=c4 num=14 dir=up days="daily" kind=motor
+#train col=c5 num=13 dir=down days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,3.00a,6.20p,2.30p,8.55p,8.40p,7.00a
+4.2,"Kansas City, Kansas (Argentine Station), Kan.|ATSF_KANSAS_CITY_KANSAS_ARGENTINE_STATION_KS",1,E,,,,,8.25p,7.12a
+6.8,"Turner, Kan.|ATSF_TURNER_KS",0,E,,,,,f8.20p,7.18a
+13.1,"Holliday, Kan.|ATSF_HOLLIDAY_KS",1,E,,,,,8.10p,7.30a
+15.9,"Zarah, Kan.|ATSF_ZARAH_KS",0,E,,,,,f8.05p,7.36a
+25.6,"Olathe, Kan.|ATSF_OLATHE_KS",0,E,f3.33a,,,8.12p,7.51p,7.55a
+34.2,"Gardner, Kan.|ATSF_GARDNER_KS",0,E,,,,,7.34p,8.10a
+39.5,"Edgerton, Kan.|ATSF_EDGERTON_KS",0,E,,,,,7.24p,8.18a
+45.1,"Wellsville, Kan.|ATSF_WELLSVILLE_KS",0,E,,,,,7.15p,8.28a
+49.5,"Le Loup, Kan.|ATSF_LE_LOUP_KS",0,E,,,,,f7.07p,f8.35a
+56.9,"Ottawa Jct., Kan.|ATSF_OTTAWA_JCT_KS",0,E,,,,,,f8.45a
+57.8,"Ottawa, Kan.|ATSF_OTTAWA_KS",1,E,4.20a,7.20p,1.24p,7.20p,6.52p,8.55a
+66.8,"Princeton, Kan.|ATSF_PRINCETON_KS",0,E,,,,,6.32p,9.11a
+73.0,"Richmond, Kan.|ATSF_RICHMOND_KS",1,E,,,,,6.22p,9.21a
+82.4,"Garnett, Kan.|ATSF_GARNETT_KS",0,E,,,,6.53p,6.06p,9.38a
+90.7,"Welda, Kan.|ATSF_WELDA_KS",0,E,,,,,5.52p,9.50a
+98.8,"Colony, Kan.|ATSF_COLONY_KS",0,E,,,,,5.39p,10.02a
+104.2,"Carlyle, Kan.|ATSF_CARLYLE_KS",0,E,,,,,5.28p,10.09a
+109.4,"Iola, Kan.|ATSF_IOLA_KS",1,E,5.50a,8.17p,12.29p,6.24p,5.19p,10.19a
+117.1,"Humboldt, Kan.|ATSF_HUMBOLDT_KS",0,E,5.58a,,,6.14p,5.02p,10.30a
+126.2,"Chanute, Kan.|ATSF_CHANUTE_KS",1,E,ar 6.20a / lv 6.35a,ar 8.35p / lv 8.37p,ar 12.08p / lv 12.10p,ar 5.58p / lv 6.03p,4.45p,10.50a
+132.9,"Earlton, Kan.|ATSF_EARLTON_KS",0,E,6.50a,,,f5.45p,,
+139.7,"Thayer, Kan.|ATSF_THAYER_KS",0,E,7.01a,,,5.34p,,
+147.3,"Morehead, Kan.|ATSF_MOREHEAD_KS",0,E,f7.11a,,,f5.24p,,
+155.5,"Cherryvale, Kan.|ATSF_CHERRYVALE_KS",1,E,7.24a,9.09p,11.33a,5.15p,,
+165.2,"Independence, Kan.|ATSF_INDEPENDENCE_KS",1,E,7.45a,9.24p,11.20a,5.00p,,
+181.5,"Havana, Kan.|ATSF_HAVANA_KS",0,E,8.06a,,,f4.38p,,
+187.5,"Caney, Kan.|ATSF_CANEY_KS",0,E,8.14a,9.49p,10.51a,4.30p,,
+202.3,"Dewey, Okla.|ATSF_DEWEY_OK",0,E,8.34a,,,4.12p,,
+206.2,"Bartlesville, Okla.|ATSF_BARTLESVILLE_OK",1,E,8.50a,10.12p,10.30a,4.06p,,
+217.9,"Ochelata, Okla.|ATSF_OCHELATA_OK",0,E,9.06a,,,f3.47p,,
+224.0,"Ramona, Okla.|ATSF_RAMONA_OK",0,E,9.13a,,,3.39p,,
+230.2,"Vera, Okla.|ATSF_VERA_OK",0,E,f9.20a,,,f3.31p,,
+237.0,"Collinsville, Okla.|ATSF_COLLINSVILLE_OK",0,E,9.28a,,,3.24p,,
+244.6,"Owasso, Okla.|ATSF_OWASSO_OK",0,E,9.37a,,,f3.14p,,
+256.1,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,10.00a,11.10p,9.40a,3.00p,,

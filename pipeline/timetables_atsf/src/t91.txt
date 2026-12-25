@@ -1,0 +1,198 @@
+# Santa Fe, Table 91, Wichita and Presidio, Official Guide May 1948 (page t91_92.png, left half), April 4, 1948, Central time; left column reads down (s), right column up (n)
+
+@table t91s Wichita - Presidio
+@cols 45 145 M129
+@days daily daily Tue,Thu,Sun
+@start 5.40a 7.30a 5.30p
+@end p p a
+@note motor 45 145
+@section A C
+0.0 | Wichita | 5.40 . .
+16.6 | Mulvane | 6.00 . .
+38.1 | Wellington | 6.40 . .
+46.2 | Mayfield | 6.53 . .
+53.3 | Milan | 7.02 . .
+58.4 | Argonia | 7.16 . .
+65.7 | Danville | 7.25 . .
+73.0 | Harper | 7.43 . .
+84.8 | Attica | 8.05 . .
+91.4 | Crisfield | 8.15 . .
+99.0 | Hazelton | 8.25 . .
+106.1 | Kiowa | 8.40 . .
+126.0 | Cherokee | 9.11 . .
+131.8 | Yewed | 9.25 . .
+140.2 | Carmen | 9.41 . .
+145.0 | Aline | 9.50 . .
+152.3 | West Cleo | 10.03 . .
+155.5 | Orienta | 10.09 . .
+161.7 | Fairview | 10.27 . .
+173.3 | Longdale | 10.51 . .
+179.7 | Canton | 11.04 . .
+190.7 | Oakwood | 11.26 . .
+197.0 | Nobscott | f11.37 . .
+204.5 | Thomas | 11.53 . .
+213.7 | Custer City | 12.13 . .
+220.9 | Arapaho | 12.28 . .
+226.5 | Clinton | 12.50 . .
+237.5 | Braithwaite | f1.18 . .
+245.6 | Dill City | 1.33 . .
+254.4 | Sentinel | 1.51 . .
+260.5 | Cambridge | f2.02 . .
+266.6 | Lone Wolf | 2.13 . .
+274.0 | Lugert | 2.26 . .
+283.2 | Blair | 2.42 . .
+293.0 | Altus ar | 3.00 . .
+293.0 | Altus lv | 3.05 . .
+304.0 | Elmer, Okla. | 3.25 . .
+314.0 | Odell, Tex. | 3.43 . .
+323.2 | Chillicothe | 3.59 . .
+330.0 | Medicine Mound | 4.12 . .
+340.3 | Margaret | 4.29 . .
+347.0 | Crowell | 4.43 . .
+354.8 | Foard City | 4.57 . .
+364.1 | Truscott | 5.12 . .
+376.8 | Benjamin | 5.33 . .
+388.8 | Knox City | 5.56 . .
+391.4 | O'Brien | 6.01 . .
+396.2 | Rochester | 6.09 . .
+405.8 | Rule | 6.24 . .
+414.1 | Sagerton | 6.38 . .
+431.5 | Hamlin | 7.15 . .
+440.0 | McCaulley | 7.31 . .
+444.8 | Sylvester | 7.39 . .
+452.2 | Longworth | 7.52 . .
+465.8 | Sweetwater ar | 8.20 . .
+465.8 | Sweetwater lv | . 7.30 .
+471.1 | Shaufler | . f7.39 .
+483.0 | Maryneal | . 8.00 .
+496.7 | Blackwell | . 8.23 .
+503.2 | Ft. Chadbourne | . f8.33 .
+511.0 | Bronte | . 8.46 .
+521.2 | Tennyson | . 9.03 .
+527.8 | Wooland | . 9.14 .
+543.1 | San Angelo ar | . 9.45 .
+543.1 | San Angelo lv | . 10.00 .
+558.1 | Tankersly | . 10.32 .
+571.4 | Mertzon | . 10.52 .
+597.3 | Barnhart | . f11.32 .
+616.3 | Big Lake | . f12.03 .
+626.4 | Best | . 12.19 .
+628.5 | Rita Santa | . f12.23 .
+630.5 | Texon | . 12.29 .
+645.6 | Rankin | . 12.55 .
+664.3 | McCamey | . 1.25 .
+675.3 | Girvin | . 1.41 .
+682.6 | Owego | . f1.52 .
+707.4 | Fort Stockton | . 2.30 5.30
+718.6 | Belding | . . f5.59
+730.0 | Chancellor | . . f6.25
+742.9 | Hovey | . . f6.55
+760.1 | Titley | . . f7.35
+770.0 | Alpine ar | . . 8.45
+770.0 | Alpine lv | . . 8.45
+782.6 | Paisano | . . f9.25
+795.0 | Tinaja | . . f9.54
+852.4 | Presidio | . . 12.15
+
+@table t91n Presidio - Wichita
+@cols 46 146 M130
+@days daily daily Mon,Wed,Fri
+@start 7.45a 12.15p 4.30p
+@end p p p
+@note motor 46 146
+@section A C
+0.0 | Presidio | . . 4.30
+57.4 | Tinaja | . . f6.40
+69.8 | Paisano | . . f7.10
+82.4 | Alpine ar | . . 7.50
+82.4 | Alpine lv | . . 8.35
+92.3 | Titley | . . f8.56
+109.5 | Hovey | . . f9.37
+122.4 | Chancellor | . . f10.07
+133.8 | Belding | . . f10.34
+145.0 | Fort Stockton | . 12.15 11.00
+169.8 | Owego | . f12.51 .
+177.1 | Girvin | . 1.04 .
+188.1 | McCamey | . 1.25 .
+206.8 | Rankin | . 1.56 .
+221.9 | Texon | . 2.18 .
+223.9 | Rita Santa | . f2.21 .
+226.0 | Best | . 2.26 .
+236.1 | Big Lake | . 2.43 .
+255.1 | Barnhart | . 3.13 .
+281.0 | Mertzon | . 3.56 .
+294.3 | Tankersly | . 4.15 .
+309.3 | San Angelo ar | . 4.45 .
+309.3 | San Angelo lv | . 6.00 .
+324.6 | Wooland | . 6.31 .
+331.2 | Tennyson | . 6.42 .
+341.4 | Bronte | . 7.00 .
+349.2 | Ft. Chadbourne | . f7.11 .
+355.7 | Blackwell | . 7.25 .
+369.4 | Maryneal | . 7.46 .
+381.3 | Shaufler | . f8.04 .
+386.6 | Sweetwater ar | . 8.15 .
+386.6 | Sweetwater lv | 7.45 . .
+400.2 | Longworth | 8.10 . .
+407.6 | Sylvester | 8.23 . .
+412.4 | McCaulley | 8.31 . .
+420.9 | Hamlin | 8.50 . .
+438.3 | Sagerton | 9.20 . .
+446.6 | Rule | 9.33 . .
+456.2 | Rochester | 9.48 . .
+461.0 | O'Brien | 9.56 . .
+463.6 | Knox City | 10.00 . .
+475.6 | Benjamin | 10.18 . .
+488.3 | Truscott | 10.39 . .
+497.6 | Foard City | 10.55 . .
+505.4 | Crowell | 11.08 . .
+512.1 | Margaret | 11.19 . .
+522.4 | Medicine Mound | 11.36 . .
+529.2 | Chillicothe | 11.48 . .
+538.4 | Odell, Tex. | 12.04 . .
+548.4 | Elmer, Okla. | 12.20 . .
+559.4 | Altus ar | m12.40 . .
+559.4 | Altus lv | 1.05 . .
+569.2 | Blair | 1.21 . .
+578.4 | Lugert | 1.35 . .
+585.8 | Lone Wolf | 1.48 . .
+591.9 | Cambridge | f2.02 . .
+598.0 | Sentinel | 2.13 . .
+606.8 | Dill City | 2.26 . .
+614.9 | Braithwaite | f2.39 . .
+625.9 | Clinton | 3.15 . .
+631.5 | Arapaho | 3.29 . .
+638.7 | Custer City | 3.42 . .
+647.9 | Thomas | 4.00 . .
+655.4 | Nobscott | f4.15 . .
+661.7 | Oakwood | 4.28 . .
+672.7 | Canton | 4.48 . .
+679.1 | Longdale | 5.00 . .
+690.7 | Fairview | 5.25 . .
+696.9 | Orienta | 5.38 . .
+700.1 | West Cleo | 5.44 . .
+707.4 | Aline | 5.58 . .
+712.2 | Carmen | 6.07 . .
+720.6 | Yewed | 6.25 . .
+726.4 | Cherokee | 6.35 . .
+746.3 | Kiowa | 7.15 . .
+753.4 | Hazelton | 7.30 . .
+761.0 | Crisfield | 7.45 . .
+767.6 | Attica | 7.59 . .
+779.4 | Harper | 8.23 . .
+786.7 | Danville | 8.35 . .
+794.0 | Argonia | 8.47 . .
+799.1 | Milan | 8.57 . .
+806.2 | Mayfield | 9.08 . .
+814.3 | Wellington | 9.25 . .
+835.8 | Mulvane | 10.00 . .
+852.4 | Wichita | 10.30 . .
+# Explanation of signs (printed for Tables 91 and 92 together): * daily; a stops to discharge passengers from points west of Coleman and to receive passengers for Houston and beyond; b Monday, Wednesday and Friday; e Tuesday, Thursday and Sunday; f flag stop; o stops to discharge passengers from Houston and beyond and to receive passengers for points west of Coleman; sign like a barred double bar = meal stop (not Fred Harvey service); + coupon stations; circle with cross = telegraph stations; car = Rail-Auto service available at this point. (a, o and the car are only in Table 92.)
+# m12.40 = the meal stop sign, No. 46 at Altus arr.
+# "Motor Car Trains operate between Wichita and Fort Stockton." (foot of the table); "Motor." over Nos. 45, 145, 46 and 146; "Mixed" over Nos. 129 and 130.
+# Day signs: * at No. 45 Wichita, No. 145 Sweetwater, No. 46 Sweetwater, No. 146 Fort Stockton (daily). No. 129: e at Fort Stockton 5.30 p.m. (Tue Thu Sun) and b at the arrival in Presidio 12.15 a.m., i.e. the next morning; b there says Mon Wed Fri, which agrees. No. 130: b at Presidio 4.30 p.m. (Mon Wed Fri).
+# Connections at Sweetwater are overnight: No. 45 arr. 8.20 p.m., No. 145 lve. 7.30 a.m.; No. 146 arr. 8.15 p.m., No. 46 lve. 7.45 a.m.
+# Left out: the head rows Chicago (0) - Kansas City (451.1) - Wichita (663.4), No. 15 and Nos. 28-24 (other tables' trains).
+# "Okla.-Texas State Line (P. & S. F.)" is printed between Elmer and Odell without miles or times: no row. The column "Elev." is the height in feet, not copied. The column left of No. 145 is dotted throughout as far as it is on the scan.
+# As printed: No. 129 at Alpine arr. and lve. both 8.45 p.m. (70 minutes for the 9.9 miles from Titley; both figures clear). Rita Santa, Wooland, Tankersly spelled so.
+# Doubtful: No. 130 Belding f10.34 and Chancellor f10.07: the second figure of the hour (0) is worn, 10 by the times above and below. Mile 65.7 Danville: the 6 is broken; 293.0 Altus arr.: the 3 is broken (clear in the lve. row).

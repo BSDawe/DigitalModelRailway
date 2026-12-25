@@ -1,0 +1,7 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 93 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=40 dir=down days="Wed,Sat" kind=mixed
+#train col=c1 num=39 dir=up days="Wed,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Moriarty, N. Mex.|ATSF_MORIARTY_NM",1,E,12.40p,12.15p
+16.0,"Estancia, N. Mex.|ATSF_ESTANCIA_NM",0,E,2.01p,11.10a
+27.8,"Willard, N. Mex.|ATSF_WILLARD_NM",1,E,2.30p,10.40a

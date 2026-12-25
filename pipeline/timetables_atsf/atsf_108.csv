@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 108 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="Mon" kind=mixed
+#train col=c1 num=1 dir=up days="Mon" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Los Mochis, Sin.|KCMO_LOS_MOCHIS_SI",1,E,10.00a,1.00p
+0.4,"Empalme Mochis, Sin.|KCMO_EMPALME_MOCHIS_SI",0,E,10.09a,12.50p
+2.9,"Case, Sin.|KCMO_CASE_SI",0,E,10.18a,12.41p
+6.6,"Viznaga, Sin.|KCMO_VIZNAGA_SI",0,E,10.29a,12.24p
+13.4,"Topolobampo, Sin.|KCMO_TOPOLOBAMPO_SI",1,E,10.50a,12.00p

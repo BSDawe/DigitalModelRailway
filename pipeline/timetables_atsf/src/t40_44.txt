@@ -1,0 +1,235 @@
+# Santa Fe, Tables 40 - 44, Official Guide May 1948 (page t40_54.png); left columns read down (s), right columns up (n)
+# Table 40, Dodge City and Boise City, February 29, 1948, Central time (C.T.)
+
+@table t40s Dodge City - Boise City
+@cols M73
+@days daily
+@start 10.00a
+@end p
+@section A C
+0.0 | Dodge City | 10.00
+26.5 | Montezuma | 11.10
+49.8 | Sublette | 12.20
+58.2 | Satanta | 12.40
+87.0 | Hugoton | 2.05
+103.0 | Rolla | 2.50
+119.9 | Elkhart | 3.45
+132.3 | Sturgis | f4.17
+143.8 | Keyes | 4.50
+159.5 | Boise City | 6.00
+
+@table t40n Boise City - Dodge City
+@cols M74
+@days daily
+@start 7.15a
+@end p
+@section A C
+0.0 | Boise City | 7.15
+15.7 | Keyes | 7.50
+27.2 | Sturgis | f8.15
+39.6 | Elkhart | 8.50
+56.5 | Rolla | 9.27
+72.5 | Hugoton | 10.15
+101.3 | Satanta | 12.01
+109.7 | Sublette | 12.20
+133.0 | Montezuma | 1.35
+159.5 | Dodge City | 3.15
+# Table 41, Satanta and Pritchett, February 29, 1948, Central time (C.T.)
+
+@table t41s Satanta - Pritchett
+@cols M85
+@days Mon,Wed,Fri
+@start 12.40p
+@end p
+@section A C
+0.0 | Satanta | 12.40
+23.9 | Ulysses | 2.05
+35.1 | Bigbow | f2.45
+45.7 | Johnson | 3.25
+53.5 | Manter | 3.52
+69.0 | Bartlett | f4.50
+77.0 | Walsh | 5.20
+86.5 | Vilas | f5.55
+95.9 | Springfield | 6.30
+109.6 | Pritchett | 7.45
+
+@table t41n Pritchett - Satanta
+@cols M86
+@days Tue,Thu,Sat
+@start 6.00a
+@end p
+@section A C
+0.0 | Pritchett | 6.00
+13.7 | Springfield | 6.45
+23.1 | Vilas | f7.10
+32.6 | Walsh | 7.45
+40.6 | Bartlett | f8.05
+56.1 | Manter | 8.45
+63.9 | Johnson | 9.05
+74.5 | Bigbow | f9.30
+85.7 | Ulysses | 10.05
+109.6 | Satanta | 12.01
+# Table 42, Holly and La Junta, February 29, 1948, Mountain time
+
+@table t42s Holly - Las Animas
+@cols M85
+@days Tue,Thu,Sat
+@start 6.40a
+@end a
+@section A M
+0.0 | Holly | 6.40
+6.2 | Millwood | f6.54
+8.1 | Hartman | 6.59
+11.1 | Warwick | f7.06
+13.3 | Bristol | 7.13
+17.4 | Parrish | f7.21
+20.1 | Goodale | f7.28
+25.4 | Karl | f7.39
+27.0 | Channing | f7.42
+30.6 | Wilson Jct. ar | 7.50
+30.6 | Wilson Jct. lv | 10.00
+33.7 | Sugar | f10.10
+36.4 | Wiley | 10.18
+39.8 | Keesee | f10.28
+43.7 | McClave | 10.40
+48.1 | Lubers | f10.55
+50.2 | Hasty | 11.00
+54.2 | Beethurst | f11.12
+58.0 | Kreybill | f11.20
+61.4 | Fort Lyon | 11.30
+63.4 | Melina | f11.36
+64.5 | Waveland | 11.40
+67.4 | Las Animas | 11.50
+
+@table t42s_b Las Animas - La Junta
+@cols M85
+@days Tue,Thu,Sat
+@start 12.15p
+@end p
+@section A M
+0.0 | Las Animas | 12.15
+2.9 | Waveland | 12.25
+7.2 | Cornelia | f12.37
+10.8 | Marlman | f12.48
+18.2 | Castiel | f1.08
+20.7 | Cheraw | 1.15
+22.5 | Orr | f1.20
+24.8 | Randall | f1.27
+26.3 | Shelton | f1.32
+27.5 | Hays | f1.35
+31.9 | Swink | 1.50
+36.8 | La Junta | 2.05
+
+@table t42n_b La Junta - Las Animas
+@cols M86
+@days Mon,Wed,Fri
+@start 8.05a
+@end a
+@section A M
+0.0 | La Junta | 8.05
+4.9 | Swink | 8.15
+9.3 | Hays | f8.27
+10.5 | Shelton | f8.30
+12.0 | Randall | f8.34
+14.3 | Orr | f8.38
+16.1 | Cheraw | 8.43
+18.6 | Castiel | f8.50
+26.0 | Marlman | f9.07
+29.6 | Cornelia | f9.15
+33.9 | Waveland | 9.25
+36.8 | Las Animas | 9.35
+
+@table t42n Las Animas - Holly
+@cols M86
+@days Mon,Wed,Fri
+@start 9.50a
+@end p
+@section A M
+0.0 | Las Animas | 9.50
+2.9 | Waveland | 10.00
+4.0 | Melina | f10.04
+6.0 | Fort Lyon | 10.10
+9.4 | Kreybill | f10.20
+13.2 | Beethurst | f10.30
+17.2 | Hasty | 10.40
+19.3 | Lubers | f10.45
+23.7 | McClave | 10.58
+27.6 | Keesee | f11.10
+31.0 | Wiley | 11.20
+33.7 | Sugar | f11.30
+36.8 | Wilson Jct. ar | 11.40
+36.8 | Wilson Jct. lv | 12.45
+40.4 | Channing | f12.53
+42.0 | Karl | f12.56
+47.3 | Goodale | f1.07
+50.0 | Parrish | f1.13
+54.1 | Bristol | 1.22
+56.3 | Warwick | f1.27
+59.3 | Hartman | 1.38
+61.2 | Millwood | f1.45
+67.4 | Holly | 2.05
+# Table 43, Wilson Junction and Lamar, February 29, 1948, Mountain time (M.T.)
+
+@table t43s Wilson Jct. - Lamar
+@cols M83 M89
+@days Mon,Wed,Fri Tue,Thu,Sat
+@start 11.40a 8.00a
+@end a a
+@section A M
+0.0 | Wilson Jct. | 11.40 8.00
+1.0 | Culp | f11.43 f8.03
+2.3 | Markham | f11.48 f8.07
+4.9 | Lamar | 11.55 8.15
+
+@table t43n Lamar - Wilson Jct.
+@cols M82 M90
+@days Tue,Thu,Sat Mon,Wed,Fri
+@start 9.15a 12.30p
+@end a p
+@section A M
+0.0 | Lamar | 9.15 12.30
+2.6 | Markham | f9.23 f12.38
+3.9 | Culp | f9.27 f12.42
+4.9 | Wilson Jct. | 9.30 12.45
+# Table 44, Moriarty and Willard, February 29, 1948, Mountain time
+
+@table t44s Moriarty - Willard
+@cols M40
+@days Wed,Sat
+@start 10.40a
+@end p
+@section A M
+0.0 | Moriarty | 10.40
+16.0 | Estancia | 12.01
+27.8 | Willard | 12.30
+
+@table t44n Willard - Moriarty
+@cols M39
+@days Wed,Sat
+@start 8.40a
+@end a
+@section A M
+0.0 | Willard | 8.40
+11.8 | Estancia | 9.10
+27.8 | Moriarty | 10.15
+# EXPLANATION OF SIGNS (complete, as printed on the page, for Tables 40 - 54):
+# * Daily; dagger daily, except Sunday; reversed P (paragraph sign) daily, except Monday; section sign Sunday only.
+# a Monday, Wednesday and Friday.
+# b Tuesday, Thursday and Saturday.
+# f Flag stop.
+# o Wednesday and Saturday.
+# psi-like fork: Will be operated only when there are passengers arriving or departing Lamy on connecting trains.
+# black triangle Motor. Circled dot Mixed train.
+# + Coupon stations; circle with a cross on top: Telegraph stations.
+# "For number of table upon which each station is located, see General Index of Stations in back part of Guide."
+# NOTES
+# All trains of Tables 40 - 44 are mixed: circled dot at the numbers in Tables 40 - 43, the word "Mixed" in Table 44.
+# Day signs as printed at the first time of each train: 73 *10.00, 74 *7.15; Table 41: 85 a12.40, 86 b6.00; Table 42: 85 b6.40, 86 a8.05; Table 43: 83 a11.40, 89 b8.00, 82 b9.15, 90 a12.30; Table 44: 40 o10.40, 39 o8.40.
+# 85 and 86 are the numbers of two different pairs: Table 41 (Satanta - Pritchett) and Table 42 (Holly - La Junta).
+# Table 42: the train runs Waveland - Las Animas and back to Waveland, so it is split at Las Animas (85 ar. 11.50 a.m., lve. 12.15 p.m.; 86 arr. 9.35, lv. 9.50 a.m.).
+# Table 42, blocks t42s_b and t42n_b: Las Animas is printed 67.4 miles in all its rows; 61.6 here is worked out (Waveland 64.5 less the 2.9 miles Waveland - Las Animas) so that the miles go steadily up. All other miles as printed.
+# Table 42, Wilson Junction: 85 waits 7.50 - 10.00 a.m., 86 waits 11.40 a.m. - 12.45 p.m. In that time Table 43 has 89 and 82 to Lamar and back (Tue Thu Sat) and 83 and 90 (Mon Wed Fri): same days and times that fit; the page does not say that it is the same train.
+# Connecting table numbers printed: Dodge City 2, 3; Satanta 41 / 40; Boise City 96; Springfield 96; Holly 3; Wilson Junc. 43 / 42; Las Animas 3, 96; Swink 9; La Junta 3, 9, 96; Lamar 3; Willard 7.
+# No buses, motors or condensed connections in these five tables.
+# Slow runs flagged by gen.py looked at again on the scan and really printed so: 73 Keyes - Boise City (4.50, 6.00 p.m.); Table 41, 85 Springfield - Pritchett (6.30, 7.45 p.m.), 86 Ulysses - Satanta (10.05 a.m., 12.01 p.m.); 40 Moriarty - Estancia (10.40 a.m., 12.01 p.m.); 39 Estancia - Moriarty (9.10, 10.15 a.m.).
+# Slightly doubtful: Table 42, Warwick, 85: f7.06 (the 6 is blurred; other reading f7.05).

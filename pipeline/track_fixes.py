@@ -12,6 +12,7 @@ TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: line
 
 OWN_FIX = [('gnmwt001ccbq', (-87.6377, 41.8606), 'GN_CHICAGO_IL', 'union'),      # the way into Union Station from 16th Street, the Burlington's and the Pennsylvania's together (Brendan, 22 Dec 2026)
            ('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np'),
+           ('upmw3a', (-116.87988, 34.862402), (-117.377305, 33.965667), 'atsf'),      # the Union Pacific over the Santa Fe, Daggett - Barstow - San Bernardino - Riverside: in the owner's colour now that the Santa Fe is in (Brendan, 2 and 24 Dec 2026)
            ('bo_003', (-87.6856, 41.86341), (-87.68311, 41.86324), 'bo')]   # line key, from point, to station gid or point, owner (the last: the east end of Brendan's wye at Western Avenue, Chicago, hidden as too near the other leg)
 
 def own_fix(viz):

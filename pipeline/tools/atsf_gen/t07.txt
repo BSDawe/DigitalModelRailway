@@ -1,0 +1,189 @@
+# Santa Fe, Official Guide May 1948: Table 7 - Chicago and California (Via Amarillo and Belen.), April 4, 1948. Central time Newton - Clovis, Mountain time Clovis - Belen
+@table t07w Newton - Wichita - Amarillo - Clovis - Belen
+@cols 1 23
+@code D D
+@ap p a
+@end a p
+@name 1 The Scout
+@name 23 The Grand Canyon
+@tz C
+636.2 | Newton ar | 12.05 12.55
+636.2 | Newton lv | 12.50 1.10
+646.3 | Sedgwick | f1.03 -
+652.9 | Valley Center | 1.10 -
+663.4 | Wichita ar | 1.30 1.50
+663.4 | Wichita lv | 1.45 2.05
+679.0 | Mulvane lv | 2.05 -
+684.9 | Belle Plaine | f2.17 -
+697.5 | Wellington ar | 2.45 3.10
+697.5 | Wellington lv | 2.55 3.20
+712.7 | Milan | - -
+725.1 | Danville | - -
+732.4 | Harper | 3.45 -
+744.2 | Attica | 4.02 -
+758.4 | Hazelton | - -
+765.5 | Kiowa | 4.31 4.31
+775.0 | Capron | f4.43 -
+783.3 | Alva | 5.03 4.55
+794.3 | Avard | f5.21 -
+804.1 | Waynoka ar | 5.40 5.20
+804.1 | Waynoka lv | 5.45 5.25
+814.4 | Belva | - -
+819.8 | Quinlan | f6.08 -
+825.7 | Curtis | f6.18 -
+829.6 | Mooreland | 6.28 -
+840.2 | Woodward | 6.55 6.15
+855.7 | Fargo | f7.16 -
+864.1 | Gage | 7.28 -
+871.8 | Shattuck | 7.50 6.52
+886.1 | Higgins | 8.12 -
+901.4 | Glazier | f8.29 -
+912.5 | Canadian ar | 8.45 7.35
+912.5 | Canadian lv | 8.45 7.35
+934.3 | Miami | 9.25 -
+956.3 | Pampa | 9.52 8.21
+963.3 | Kingsmill | f10.22 -
+970.2 | White Deer | 10.30 -
+983.4 | Panhandle | 10.46 -
+1010.4 | Amarillo ar | 11.20 9.30
+1010.4 | Amarillo lv | 11.40 9.40
+1027.8 | Canyon | 12.10 -
+1037.9 | Umbarger | f12.25 -
+1044.0 | Dawn | - -
+1056.9 | Hereford | 12.56 10.36
+1072.1 | Black | - -
+1079.2 | Friona | f1.25 -
+1091.5 | Bovina | f1.43 -
+1104.8 | Farwell-Texico | 2.04 -
+1114.1 | Clovis ar | 2.20 11.40
+@tz M
+1114.1 | Clovis lv | 1.50 10.55
+1119.6 | Gallaher | - -
+1130.3 | St. Vrain | - -
+1138.2 | Melrose | 2.27 -
+1155.9 | Tolar | - -
+1160.2 | Taiban | f2.53 -
+1167.5 | La Lande | - -
+1174.2 | Fort Sumner | 3.13 -
+1187.7 | Ricardo | - -
+1201.3 | Yeso | f3.53 -
+1213.5 | Buchanan | - -
+1226.4 | Duoro | - -
+1244.9 | Vaughn | 4.50 -
+1261.2 | Encino | f5.22 -
+1272.9 | Pedernal | - -
+1286.2 | Lucy | - -
+1299.5 | Willard | 6.14 -
+1313.1 | Mountainair | 6.38 -
+1319.6 | Abo | - -
+1326.3 | Scholle | - -
+1353.9 | Belen ar | 7.45 3.40
+@table t07e Belen - Clovis - Amarillo - Wichita - Newton
+@up
+@cols 2 24
+@code D D
+@ap p a
+@end p a
+@name 2 The Scout
+@name 24 The Grand Canyon
+@tz C
+636.2 | Newton lv | 6.10 3.10
+636.2 | Newton ar | 5.20 3.00
+646.3 | Sedgwick | 5.04 -
+652.9 | Valley Center | 4.55 -
+663.4 | Wichita lv | 4.35 2.20
+663.4 | Wichita ar | 4.25 2.05
+679.0 | Mulvane ar | 3.55 -
+684.9 | Belle Plaine | 3.37 -
+697.5 | Wellington lv | 3.05 1.10
+697.5 | Wellington ar | 2.55 1.00
+712.7 | Milan | f2.24 -
+725.1 | Danville | f2.05 -
+732.4 | Harper | 1.55 -
+744.2 | Attica | 1.31 -
+758.4 | Hazelton | f1.10 -
+765.5 | Kiowa | 1.01 11.44
+775.0 | Capron | f12.43 -
+783.3 | Alva | 12.30 11.20
+794.3 | Avard | f12.09 -
+804.1 | Waynoka lv | 11.50 10.50
+804.1 | Waynoka ar | 11.45 10.45
+814.4 | Belva | - -
+819.8 | Quinlan | f11.12 -
+825.7 | Curtis | f11.01 -
+829.6 | Mooreland | 10.51 -
+840.2 | Woodward | 10.32 10.01
+855.7 | Fargo | f10.05 -
+864.1 | Gage | 9.53 -
+871.8 | Shattuck | 9.38 9.19
+886.1 | Higgins | 9.12 -
+901.4 | Glazier | f8.50 -
+912.5 | Canadian lv | 8.30 8.28
+912.5 | Canadian ar | 8.30 8.28
+934.3 | Miami | 7.44 -
+956.3 | Pampa | 7.14 7.42
+963.3 | Kingsmill | f6.38 -
+970.2 | White Deer | 6.27 -
+983.4 | Panhandle | 6.08 -
+1010.4 | Amarillo lv | 5.30 6.40
+1010.4 | Amarillo ar | 5.10 6.30
+1027.8 | Canyon | 4.42 -
+1037.9 | Umbarger | f4.21 -
+1044.0 | Dawn | f4.11 -
+1056.9 | Hereford | 3.52 5.41
+1072.1 | Black | f3.25 -
+1079.2 | Friona | 3.15 -
+1091.5 | Bovina | f2.53 -
+1104.8 | Farwell-Texico | 2.35 -
+1114.1 | Clovis lv | 2.10 4.35
+@tz M
+1114.1 | Clovis ar | 12.30 3.25
+1119.6 | Gallaher | - -
+1130.3 | St. Vrain | - -
+1138.2 | Melrose | 11.52 -
+1155.9 | Tolar | - -
+1160.2 | Taiban | f11.21 -
+1167.5 | La Lande | - -
+1174.2 | Fort Sumner | 11.02 -
+1187.7 | Ricardo | - -
+1201.3 | Yeso | f10.30 -
+1213.5 | Buchanan | - -
+1226.4 | Duoro | - -
+1244.9 | Vaughn | 9.40 -
+1261.2 | Encino | f9.15 -
+1272.9 | Pedernal | - -
+1286.2 | Lucy | - -
+1299.5 | Willard | f8.32 -
+1313.1 | Mountainair | 8.15 -
+1319.6 | Abo | - -
+1326.3 | Scholle | - -
+1353.9 | Belen lv | 7.00 11.00
+# ---- ROWS LEFT OUT (order Nos. 1, 23 | 2, 24; a / p from light / heavy type) ----
+# Head: 0 Chicago (C.T.) lv *9.00p *12.01p | ar 8.45a 3.30p; 451.1 Kansas City lv 8.00a 9.45p | ar 10.15p 6.30a
+# Belen - Albuquerque, motor train (sign o): 1353.9 Belen lv o8.05a o4.05p | ar 6.30p 10.35a; 1384.1 Albuquerque (printed "Albuqerque") ar 8.55a 4.55p | lv o5.40p o9.45a
+# Albuquerque - Belen, motor train (sign o): 0.0 Albuquerque lv o6.30a o2.40p | ar 7.50p 11.55a; 30.2 Belen ar 7.20a 3.30p | lv o7.00p o11.05a
+# Main line on: 1353.9 Belen lv *8.00a *3.55p | ar 6.45p 10.45a; 1718.9 Williams ar 4.50p 11.00p | lv *11.20a *3.40a
+# 1783.2 Grand Canyon ar x9.05p 7.00a | lv x*8.00a *8.00p; 1783.2 Grand Canyon lv x8.00a 8.00p | ar x9.05p 7.00a (x = bus service, so at Nos. 1 and 2 only)
+# 2085.9 Barstow (P.T.) ar 1.45a 6.00a | lv *12.40a *6.25p; 2223.7 Los Angeles (P.T.) ar 7.15a 10.40a | lv *8.15p *1.30p
+# 2085.9 Barstow (P.T.) lv 6.20a 6.20a | ar 10.50p 6.10p; 2546.7 San Francisco (P.T.) ar 8.30p 5.25p | lv *9.30a *8.00a
+# Lines without times: "Oklahoma-Texas State Line (P.&S.F.)" between Shattuck and Higgins; "N.M.-Texas Line (A.T.&S.F.)" between Farwell-Texico and Clovis: P.&S.F. between the two, A.T.&S.F. outside them.
+# ---- SIGNS WITHOUT A TIME (written -) ----
+# No. 23, square with a dot: Sedgwick, Valley Center, Mulvane, Belle Plaine, Fort Sumner, Vaughn, Mountainair. "Stops to receive paying passengers for Belen and beyond."
+# No. 23, natural sign, beside the square at Fort Sumner, Vaughn, Mountainair: "Stops to discharge revenue passengers from Amarillo and beyond."
+# No. 24, t: Sedgwick, Valley Center, Mulvane, Belle Plaine. "t stops to discharge paying passengers from Arizona and California points"
+# No. 24, z: Fort Sumner, Vaughn, Mountainair. "z Stops to discharge paying passengers from Belen and beyond and to receive paying passengers for Amarillo and beyond."
+# ---- OTHER SIGNS ON THE PAGE ----
+# * Daily; dagger daily, except Sunday; f flag stop; o daily motor train; x bus service; + Coupon stations; circle with a cross Telegraph stations; black dot Fred Harvey meal stop (none seen in Table 7); car: Rail-Auto Service available at this point (Chicago, Kansas City, Amarillo, Los Angeles, San Francisco)
+# Not used in Table 7: g stops to take revenue passengers for beyond Bakersfield; p stops to leave revenue passengers from Bakersfield and beyond; r stops to discharge revenue passengers from east of Barstow or west of Bakersfield; y stops to discharge revenue passengers from Stockton and beyond
+# Not used in Table 7: sharp sign Stops to receive revenue passengers for beyond Albuquerque or Belen and to discharge revenue passengers from beyond Bakersfield; black square Stops to discharge revenue passengers from Stockton; also Richmond and beyond
+# Not used in Table 7: trident Stops to take revenue passengers for Santa Ana, Los Angeles and beyond; tick Stops to discharge revenue passengers from Los Angeles or Santa Ana; diamond with a dot Stops to discharge paying passengers from beyond Seligman
+# Not used in Table 7: open square Passengers from San Diego, Del Mar, Oceanside and Santa Ana destined Williams; also Belen and beyond who wish to use train No. 24 transfer from No. 73 at Fullerton 1 47 p.m. to train No. 24 leaving Fullerton 2 05 p.m.
+# ---- NOTES ----
+# No train names and no By Days column in Table 7: names from Tables D and E; daily from the * at Chicago (1, 23) and at Belen (2, 24).
+# Checked with Tables D and E: every time they share with this table is the same (D and E count No. 1 and 2's miles by Topeka, 15 more; the miles here are by the short line, as printed, for all four trains).
+# ---- DOUBTFUL ----
+# No doubtful time. Worn figures: Hereford mile 1056.9 (the 6 looks like 0: 1050.9; 1056.9 fits the stations beside it); Newton mile 636.2 in the lve. row (6 worn; plain in the row above); Kingsmill No. 2 f6.38 (8 worn).
+# Vaughn No. 24: the sign looks a little like s; there is no s among the signs, read as z as at Fort Sumner and Mountainair.
+# Grand Canyon lv No. 2 (left out): printed "1*8 00", the 1 taken as a broken x.
+# Printed so: Canadian ar and lv the same time for all four trains; "Duoro".
+# Printed so, plain in two crops: Pampa - Kingsmill, 7.0 miles, No. 1 9.52 - f10.22 (30 min), No. 2 f6.38 - 7.14 (36 min): only one time is printed at Pampa, so the stop there is probably inside it.

@@ -1,0 +1,18 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 40 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="Tue,Thu,Sun" kind=mixed
+#train col=c1 num=54 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lometa, Tex.|ATSF_LOMETA_TX",1,E,10.00a,7.40p
+11.0,"Chadwick, Tex.|ATSF_CHADWICK_TX",0,E,,f7.07p
+24.9,"San Saba, Tex.|ATSF_SAN_SABA_TX",0,E,ar 11.17a / lv 11.45a,ar 6.11p / lv 6.22p
+32.8,"Algerita, Tex.|ATSF_ALGERITA_TX",0,E,12.10p,5.45p
+39.6,"Richland Spgs., Tex.|ATSF_RICHLAND_SPGS_TX",0,E,12.40p,5.22p
+46.1,"Hall, Tex.|ATSF_HALL_TX",0,E,1.01p,5.00p
+49.8,"Sellman, Tex.|ATSF_SELLMAN_TX",0,E,f1.14p,f4.48p
+56.6,"Satuit, Tex.|ATSF_SATUIT_TX",0,E,f1.38p,f4.27p
+66.1,"Brady, Tex.|ATSF_BRADY_TX",1,E,ar 2.15p / lv 3.00p,ar 2.48p / lv 4.00p
+69.8,"Niblock, Tex.|ATSF_NIBLOCK_TX",0,E,f3.12p,f2.36p
+76.5,"Whiteland, Tex.|ATSF_WHITELAND_TX",0,E,3.33p,2.15p
+82.1,"Melvin, Tex.|ATSF_MELVIN_TX",0,E,3.54p,1.55p
+90.2,"Welview, Tex.|ATSF_WELVIEW_TX",0,E,f4.20p,f1.24p
+98.0,"Eden, Tex.|ATSF_EDEN_TX",1,E,4.45p,1.01p

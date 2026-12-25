@@ -1,0 +1,14 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 53 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=42 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Waynoka, Okla.|ATSF_WAYNOKA_OK",1,E,9.25a,5.25p
+4.6,"McKinley, Okla.|ATSF_MCKINLEY_OK",0,E,f9.40a,f5.12p
+10.7,"Brace, Okla.|ATSF_BRACE_OK",0,E,f9.55a,f5.00p
+14.4,"Fair Valley, Okla.|ATSF_FAIR_VALLEY_OK",0,E,f10.05a,f4.54p
+20.1,"Freedom, Okla.|ATSF_FREEDOM_OK",0,E,10.20a,4.42p
+26.2,"Edith, Okla.|ATSF_EDITH_OK",0,E,f10.35a,f4.26p
+32.4,"Salt Springs, Okla.|ATSF_SALT_SPRINGS_OK",0,E,f10.50a,f4.15p
+37.3,"Lovedale, Okla.|ATSF_LOVEDALE_OK",0,E,f11.00a,f4.05p
+43.8,"Selman, Okla.|ATSF_SELMAN_OK",0,E,11.15a,3.50p
+52.2,"Buffalo, Okla.|ATSF_BUFFALO_OK",1,E,11.40a,3.30p

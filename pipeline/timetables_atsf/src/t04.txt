@@ -1,0 +1,373 @@
+# Table 4. ALBUQUERQUE AND LOS ANGELES. April, 1948. Westbound (left) read down, eastbound (right) read up. Mountain time Albuquerque / Belen - Seligman, Pacific time Seligman - Los Angeles.
+
+@table t04w Albuquerque - Los Angeles
+@cols 17 21 19 3
+@days daily daily daily daily
+@start 4.30p 3.20p 2.30p 10.50a
+@end a a a a
+@name 17 The Super Chief
+@name 21 El Capitan
+@name 19 The Chief
+@name 3 California Limited
+@section A M
+0.0 | Albuquerque | 4.30 3.20 2.30 10.50
+26.6 | Dalies | - - - -
+35.4 | Rio Puerco | - - - -
+50.2 | Suwanee | - - - -
+71.5 | Laguna | - - - -
+98.9 | Grants | - - - f12.50
+129.1 | Thoreau | - - - -
+149.6 | Wingate | - - - -
+161.1 | Gallup | op7.02 5.52 5.05 2.10
+177.7 | Manuelito | - - - -
+183.9 | Lupton | - - - -
+216.6 | Navajo | - - - -
+236.2 | Adamana | - - - -
+256.6 | Holbrook | - - - 3.44
+266.8 | Joseph City | - - - -
+289.0 | Winslow ar | op8.52 7.42 7.00 4.20
+289.0 | Winslow lv | op8.57 7.47 7.10 4.30
+315.6 | Canyon Diablo | - - - -
+332.1 | Winona | - - - -
+347.4 | Flagstaff | - - - 6.05
+381.3 | Williams ar | - N9.45 9.15 6.55
+381.3 | Williams lv | - J9.45 9.15 6.55
+404.3 | Ash Fork ar | - o10.30 10.05 7.50
+404.3 | Ash Fork lv | - - 10.20 7.50
+431.7 | Seligman ar | op12.20 11.10 11.05 8.40
+@tz P
+431.7 | Seligman lv | op11.22 10.12 10.14 7.50
+455.1 | Yampai | - - - -
+463.0 | Nelson | - - - -
+468.6 | Peach Springs | - - - -
+492.0 | Hackberry | - - - -
+519.4 | Kingman | - - - 9.40
+543.2 | Yucca | - - - -
+568.7 | Topock | - - - -
+580.7 | Needles ar | op1.51 12.36 1.00 10.50
+580.7 | Needles lv | op2.01 12.46 1.10 11.00
+594.9 | Ibis | - - - -
+611.6 | Goffs | - - - -
+621.2 | Fenner | - - - -
+637.2 | Danby | - - - -
+650.6 | Cadiz | - - f2.32 12.51
+671.8 | Bagdad | - - - -
+695.3 | Ludlow | - - - -
+708.5 | Pisgah | - - - -
+739.5 | Daggett | - - - -
+748.3 | Barstow ar | 4.50 3.35 4.15 3.05
+748.3 | Barstow lv | 5.00 3.45 4.30 3.25
+784.9 | Victorville | - - - f4.12
+804.0 | Summit | - - - -
+810.5 | Cajon | - - - -
+819.0 | Devore | - - - -
+824.0 | Ono | - - - -
+829.4 | San Bernardino | 7.03 5.48 6.35 5.50
+833.0 | Rialto | - - - -
+841.8 | Etiwanda | - - - -
+845.8 | Cucamonga | - - - -
+849.0 | Upland (Ontario) | - - - -
+852.9 | Claremont | - - - -
+854.8 | Pomona | - - - -
+856.0 | La Verne | - - - -
+858.3 | San Dimas | - - - -
+862.5 | Glendora | - - - -
+865.0 | Azusa | - - - -
+870.5 | Monrovia | - - - -
+872.3 | Arcadia | - - - -
+873.9 | Santa Anita | - - - -
+876.1 | Lamanda Park | - - - -
+879.7 | Pasadena | 8.12 6.57 7.55 7.13
+881.7 | South Pasadena | - - - -
+883.9 | Highland Park | - - - -
+885.6 | Los Angeles | 8.45 7.30 8.30 7.45
+
+@table t04w_b Belen - Los Angeles
+@cols 23 1
+@days daily daily
+@start 3.55p 8.00a
+@end a a
+@name 23 The Grand Canyon
+@name 1 The Scout
+@section A M
+0.0 | Belen | 3.55 8.00
+10.3 | Dalies | - -
+19.1 | Rio Puerco | - -
+33.9 | Suwanee | - -
+55.2 | Laguna | - f9.16
+82.6 | Grants | - 9.55
+112.8 | Thoreau | - f10.37
+133.3 | Wingate | - -
+144.8 | Gallup | 6.23 11.25
+161.4 | Manuelito | - -
+167.6 | Lupton | - -
+200.3 | Navajo | - -
+219.9 | Adamana | - -
+240.3 | Holbrook | - 1.05
+250.5 | Joseph City | - -
+272.7 | Winslow ar | 8.25 1.40
+272.7 | Winslow lv | 8.35 1.50
+299.3 | Canyon Diablo | - -
+315.8 | Winona | - -
+331.1 | Flagstaff | - 3.50
+365.0 | Williams ar | 11.00 4.50
+365.0 | Williams lv | 11.20 4.50
+388.0 | Ash Fork ar | 12.10 5.45
+388.0 | Ash Fork lv | 12.10 5.45
+415.4 | Seligman ar | 12.50 6.40
+@tz P
+415.4 | Seligman lv | 11.53 5.50
+438.8 | Yampai | - -
+446.7 | Nelson | - -
+452.3 | Peach Springs | - -
+475.7 | Hackberry | - -
+503.1 | Kingman | - 7.45
+526.9 | Yucca | - -
+552.4 | Topock | - -
+564.4 | Needles ar | 2.35 9.10
+564.4 | Needles lv | 2.45 9.20
+578.6 | Ibis | - -
+595.3 | Goffs | - -
+604.9 | Fenner | - -
+620.9 | Danby | - -
+634.3 | Cadiz | - -
+655.5 | Bagdad | - -
+679.0 | Ludlow | - -
+692.2 | Pisgah | - -
+723.2 | Daggett | - -
+732.0 | Barstow ar | 6.00 1.45
+732.0 | Barstow lv | 6.30 2.10
+768.6 | Victorville | - -
+787.7 | Summit | - -
+794.2 | Cajon | - -
+802.7 | Devore | - -
+807.7 | Ono | - -
+813.1 | San Bernardino | 8.45 4.45
+816.7 | Rialto | . -
+825.5 | Etiwanda | . -
+829.5 | Cucamonga | . -
+832.7 | Upland (Ontario) | . -
+836.6 | Claremont | . -
+838.5 | Pomona | . -
+839.7 | La Verne | . -
+842.0 | San Dimas | . -
+846.2 | Glendora | . -
+848.7 | Azusa | . -
+854.2 | Monrovia | . -
+856.0 | Arcadia | . -
+857.6 | Santa Anita | . -
+859.8 | Lamanda Park | . -
+863.4 | Pasadena | . 6.40
+865.4 | South Pasadena | . -
+867.6 | Highland Park | . -
+869.3 | Los Angeles | . 7.15
+
+@table t04e Los Angeles - Albuquerque
+@cols 42 20 22 4 18
+@days daily daily daily daily daily
+@start 10.10a 12.30p 1.30p 7.00p 8.00p
+@end p a a p p
+@name 20 The Chief
+@name 22 El Capitan
+@name 4 California Limited
+@name 18 The Super Chief
+@note motor 42
+@section A P
+0.0 | Los Angeles | 10.10 12.30 1.30 7.00 8.00
+1.7 | Highland Park | f10.23 - - - -
+3.9 | South Pasadena | f10.30 - - - -
+5.9 | Pasadena | 10.45 1.00 1.58 7.30 8.28
+9.5 | Lamanda Park | f10.56 - - - -
+11.7 | Santa Anita | f11.01 - - - -
+13.3 | Arcadia | f11.06 - - - -
+15.1 | Monrovia | f11.11 - - - -
+20.6 | Azusa | 11.22 - - - -
+23.1 | Glendora | 11.30 - - - -
+27.3 | San Dimas | 11.38 - - - -
+29.6 | La Verne | 11.44 - - - -
+30.8 | Pomona | 11.50 - - - -
+32.7 | Claremont | 11.55 - - - -
+36.6 | Upland (Ontario) | 12.06 - - - -
+39.8 | Cucamonga | 12.11 - - - -
+43.8 | Etiwanda | f12.19 - - - -
+52.6 | Rialto | 12.40 - - - -
+56.2 | San Bernardino | 12.50 2.18 3.05 8.55 9.35
+61.6 | Ono | . - - - -
+66.6 | Devore | . - - - -
+75.1 | Cajon | . - - - -
+81.6 | Summit | . - - - -
+100.7 | Victorville | . - - f10.26 -
+137.3 | Barstow ar | . 4.28 4.55 11.10 11.25
+137.3 | Barstow lv | . 4.35 5.00 11.32 11.30
+146.1 | Daggett | . - - - -
+177.1 | Pisgah | . - - - -
+190.3 | Ludlow | . - - - -
+213.8 | Bagdad | . - - - -
+235.0 | Cadiz | . - - f1.14 -
+248.4 | Danby | . - - - -
+264.4 | Fenner | . - - - -
+274.0 | Goffs | . - - - -
+290.7 | Ibis | . - - - -
+304.9 | Needles ar | . 7.18 7.30 2.58 op2.00
+304.9 | Needles lv | . 7.28 7.40 3.08 op2.10
+316.9 | Topock | . - - - -
+342.4 | Yucca | . - - - -
+366.2 | Kingman | . - - 4.51 -
+393.6 | Hackberry | . - - - -
+417.0 | Peach Springs | . - - - -
+422.6 | Nelson | . - - - -
+430.5 | Yampai | . - - - -
+453.9 | Seligman ar | . 10.45 10.52 7.15 op5.22
+@tz M
+453.9 | Seligman lv | . 11.48 11.54 8.25 op6.24
+481.3 | Ash Fork ar | . 12.27 r12.24 9.10 -
+481.3 | Ash Fork lv | . 12.42 r12.24 9.10 -
+504.3 | Williams ar | . 1.41 J1.11 10.10 -
+504.3 | Williams lv | . 1.41 N1.11 10.10 -
+538.2 | Flagstaff | . - - 11.05 -
+553.5 | Winona | . - - - -
+570.0 | Canyon Diablo | . - - - -
+596.6 | Winslow ar | . 3.47 2.55 12.20 op9.25
+596.6 | Winslow lv | . 3.57 3.05 12.30 op9.35
+618.8 | Joseph City | . - - - -
+629.0 | Holbrook | . - - 1.06 -
+649.4 | Adamana | . - - - -
+669.0 | Navajo | . - - - -
+701.7 | Lupton | . - - - -
+707.9 | Manuelito | . - - - -
+724.5 | Gallup | . 6.02 4.57 2.55 op11.27
+736.0 | Wingate | . - - - -
+756.5 | Thoreau | . - - - -
+786.7 | Grants | . - - - -
+814.1 | Laguna | . - - - -
+835.4 | Suwanee | . - - - -
+850.2 | Rio Puerco | . - - - -
+859.0 | Dalies | . - - - -
+885.6 | Albuquerque | . 8.40 7.30 6.15 2.00
+
+@table t04e_b Los Angeles - Belen
+@cols 24 2
+@days daily daily
+@start 3.30p 8.15p
+@end a p
+@name 24 The Grand Canyon
+@name 2 The Scout
+@section A P
+0.0 | Los Angeles | . 8.15
+1.7 | Highland Park | . -
+3.9 | South Pasadena | . -
+5.9 | Pasadena | . 8.43
+9.5 | Lamanda Park | . -
+11.7 | Santa Anita | . -
+13.3 | Arcadia | . -
+15.1 | Monrovia | . -
+20.6 | Azusa | . -
+23.1 | Glendora | . -
+27.3 | San Dimas | . -
+29.6 | La Verne | . -
+30.8 | Pomona | . -
+32.7 | Claremont | . -
+36.6 | Upland (Ontario) | . -
+39.8 | Cucamonga | . -
+43.8 | Etiwanda | . -
+52.6 | Rialto | . -
+56.2 | San Bernardino | 3.30 10.08
+61.6 | Ono | - -
+66.6 | Devore | - -
+75.1 | Cajon | - -
+81.6 | Summit | - -
+100.7 | Victorville | - -
+137.3 | Barstow ar | 5.55 12.20
+137.3 | Barstow lv | 6.25 12.40
+146.1 | Daggett | - -
+177.1 | Pisgah | - -
+190.3 | Ludlow | - -
+213.8 | Bagdad | - -
+235.0 | Cadiz | - -
+248.4 | Danby | - -
+264.4 | Fenner | - -
+274.0 | Goffs | - -
+290.7 | Ibis | - -
+304.9 | Needles ar | 9.05 4.00
+304.9 | Needles lv | 9.15 4.10
+316.9 | Topock | - -
+342.4 | Yucca | - -
+366.2 | Kingman | - 5.57
+393.6 | Hackberry | - -
+417.0 | Peach Springs | - -
+422.6 | Nelson | - -
+430.5 | Yampai | - -
+453.9 | Seligman ar | 12.35 8.30
+@tz M
+453.9 | Seligman lv | 1.38 9.35
+481.3 | Ash Fork ar | 2.20 10.20
+481.3 | Ash Fork lv | 2.20 10.20
+504.3 | Williams ar | 3.20 11.20
+504.3 | Williams lv | 3.40 11.20
+538.2 | Flagstaff | - 12.12
+553.5 | Winona | - -
+570.0 | Canyon Diablo | - -
+596.6 | Winslow ar | 5.45 1.25
+596.6 | Winslow lv | 5.55 1.35
+618.8 | Joseph City | - -
+629.0 | Holbrook | - 2.12
+649.4 | Adamana | - -
+669.0 | Navajo | - -
+701.7 | Lupton | - -
+707.9 | Manuelito | - -
+724.5 | Gallup | 8.10 3.55
+736.0 | Wingate | - -
+756.5 | Thoreau | - -
+786.7 | Grants | - 5.14
+814.1 | Laguna | - -
+835.4 | Suwanee | - -
+850.2 | Rio Puerco | - -
+859.0 | Dalies | - -
+869.3 | Belen | 10.45 6.45
+# EXPLANATION OF SIGNS (this page: "For Explanation of other Signs, see page 962"; the list "Explanation of signs - Pages 960 and 962" stands beside Tables 8 - 10, t08_10.png). Letters in the cells, before times:
+#   f Flag stop.   o Stops to discharge paying passengers from Albuquerque and beyond destined south of Ash Fork (21, Ash Fork).   r Stops to take paying passengers from Prescott and points south for Albuquerque and beyond (22, Ash Fork, both rows).
+#   op (printed as a heavy colon) Operating stop only: every time of 17 and 18 at Gallup, Winslow, Seligman and Needles. NB in t01 the letter o stands for operating stop; here o is the page's own sign o.
+#   N (printed as a natural sign) Stops to receive or discharge revenue passengers only for or from Albuquerque and beyond (21 Williams ar, 22 Williams lv: the upper row).
+#   J (printed as a small tree / anchor sign) Stops to receive or discharge revenue passengers only for or from Barstow and beyond (21 Williams lv, 22 Williams ar: the lower row).
+#   * Daily: on every train; no other day sign on the page.   + Coupon stations.   (circle with cross) Telegraph stations.   (car) Rail-Auto Service available at this point: Chicago, Kansas City, Phoenix, San Bernardino, Pasadena, Los Angeles.
+# Signs WITHOUT a time, written '-' (stops on condition):
+#   p Stops to leave paying passengers from Albuquerque and beyond: 3, every station Dalies - Daggett where no time is printed; 19, every station Rialto - Highland Park except Pasadena.
+#   (diamond with dot) Stops to leave revenue passengers from Williams and beyond and points Phoenix to Cadiz: 3, every station Rialto - Highland Park except Pasadena.
+#   q Stops to leave paying passengers from Newton or beyond: 19 Kingman.
+#   (square with dot) Stops to receive or discharge revenue passengers for or from Prescott and beyond, and receive or discharge revenue passengers for or from Clovis and beyond: 23 Holbrook, 24 Holbrook.
+#   m Stops to receive revenue passengers for Barstow and beyond and discharge revenue passengers from Belen and beyond: 23 Flagstaff.
+#   h Stops to discharge revenue passengers from Williams; also from Belen and beyond, and (circle) Stops to receive revenue passengers for Los Angeles: both, 23 Victorville.
+#   b Stops to receive revenue passengers for Bakersfield and beyond or San Bernardino and beyond; also to discharge revenue passengers from Belen and beyond: 1, every station Yampai - Daggett except Kingman.
+#   v Stops to discharge revenue passengers from Barstow and beyond: 1, every station Rialto - Highland Park except Pasadena; 2, every station Winona - Dalies where no time is printed; 24 Flagstaff.
+#   (a sign like a flat, in the list like a p with an open bowl) Stops to receive revenue passengers for Belen and beyond: with v, 24 Flagstaff; 2 Wingate, Thoreau, Laguna.
+#   e Stops to discharge revenue passengers from Bakersfield and beyond or San Bernardino and beyond: 2, every station Daggett - Yampai except Kingman.
+#   (black square) Stops to take paying passengers for Barstow and points beyond: 2, every station Highland Park - Rialto except Pasadena.
+#   (black triangle, point down) Stops to take paying passengers for Williams and beyond and points Cadiz to Phoenix: 4, every station Highland Park - Rialto except Pasadena.
+#   n Stops to take paying passengers for Albuquerque and beyond, and (sharp) Stops to discharge revenue passengers from Seligman or beyond: both, 4, every station Winona - Dalies where no time is printed (not Flagstaff, Winslow, Holbrook, Gallup).
+#   w Stops to receive revenue passengers for Albuquerque and beyond: 20 Monrovia, Pomona, Claremont, Upland (Ontario).   j Stops to take paying passengers for Newton or beyond: 20 Kingman.   g Stops to receive revenue passengers for Kansas City and beyond: 20 Flagstaff.
+#   A Stops to receive revenue passengers for Williams and beyond and discharge revenue passengers from Los Angeles: 24 Victorville.
+#   All other '-' are plain dashes.
+# Notes in the columns: 17, 18 Extra fare train. Lightweight Streamlined Standard Sleeping Cars only. See page 942 for rules. 21, 22 Lightweight Streamlined extra fare train. Chair Cars only. See page 942 for rules.
+#   19, 20 Extra fare train. Lightweight Streamlined Standard Sleeping Cars only; for interstate passengers only. See page 942 for rules. 23, 24, 3, 4, 1, 2 Non Extra Fare Train. 42 Motor.
+#   Note (at Phoenix): Tickets to or from California honored via Phoenix, without charge, upon application to train conductor.
+# MILES as printed (from Chicago via Albuquerque), except:
+#   Belen: no mile printed here. Table 7 has Belen 1353.9 and Williams 1718.9, Barstow 2085.9, i.e. 0.5 less than this table's 1719.4 and 2086.4; so Belen = 1353.9 + 0.5 = 1354.4 on this table's count (10.3 miles from Dalies).
+#   Via Fullerton (t04w_f, t04e_f): the printed Los Angeles mile 2223.7 is by Pasadena. Table D (No. 23: San Bernardino 2167, Los Angeles 2239; No. 24: 72 miles) gives 72 miles by Fullerton: Los Angeles = 2167.5 + 72 = 2239.5, whole miles only.
+# BLOCKS: 23, 1, 24, 2 are in the _b blocks from / to Belen; San Bernardino has a single row, one time a train, not said whether arr. or lve.. 23 and 24 have dots and "Via Fullerton." between San Bernardino and Los Angeles.
+# 42 Motor runs only Los Angeles - San Bernardino (Pacific time); its westbound partner is not on this page.
+# GRAND CANYON ROWS (Williams 1719.4 - Grand Canyon 1783.7; Grand Canyon 0 - Williams 64.3). l = Motor coach service (regular railroad tickets may be exchanged at Williams or Grand Canyon for bus tickets). l printed = coach, left out; no sign = train. Printed:
+#   Westbound columns, lve. Williams / arr. Grand Canyon: 21, 23, 19: 4.15 a.m. / 7.00 a.m., no sign: train. 3, 1: l7.05 p.m. / l9.05 p.m.: coach. 17: dots.
+#   Westbound columns, lve. Grand Canyon / arr. Williams: 23: 8.00 p.m. / 10.20 p.m., no sign: train. 21, 19, 3: l4.45 p.m. / l6.45 p.m.: coach. 1: l8.00 a.m. / l10.00 a.m.: coach. 17: dots.
+#   Eastbound columns (up), lve. Williams / arr. Grand Canyon: 20, 22, 24: 4.15 a.m. / 7.00 a.m., no sign: train. 4: l10.20 a.m. / l12.20 p.m.: coach. 2: l7.05 p.m. / l9.05 p.m.: coach. 18: dots.
+#   Eastbound columns (up), lve. Grand Canyon / arr. Williams: 20, 22, 24: 8.00 p.m. / 10.20 p.m., no sign: train. 4, 2: l8.00 a.m. / l10.00 a.m.: coach. 18: dots.
+#   The same two times stand in every unsigned column: one train each way, entered once (X1, X2; no number printed). No * at these times here; daily by Table 7 (* at 8.00 p.m., No. 24's column) and Table D.
+# LEFT OUT
+#   Chicago and Kansas City (condensed, Tables 1 - 3), and the arr. (westbound) / lve. (eastbound) row at Albuquerque: 17 4.20 p.m., 21 3.10 p.m., 19 2.20 p.m., 3 10.35 a.m.; 20 8.50 a.m., 22 7.40 a.m., 4 6.30 p.m., 18 2.10 p.m.
+#   Albuquerque times with d = Connecting train (motor trains Albuquerque - Belen, Tables 7 and 10): 23 arr. d4.55 p.m., lve. d2.40 p.m.; 1 arr. d8.55 a.m., lve. d6.30 a.m.; 24 lve. d9.45 a.m., arr. d11.55 a.m.; 2 lve. d5.40 p.m., arr. d7.50 p.m.
+#   Flagstaff / Williams / Ash Fork - Prescott - Phoenix (Table 11 and Santa Fe Trailways coaches, sign a). Long Beach (sign a, Motor Coach Service via Santa Fe Trailways, all columns).
+# DOUBTFUL
+#   No figure of a time is in doubt. 2, Victorville - Ono: the words "Non Extra Fare Train." are printed over the cells, no dash or sign to be seen; written '-'.
+#   Mile 1918.8 at the second Needles row: the last 8 before the point is broken (like 1912.8 or 1916.8); plain 1918.8 in the row above.
+# PRINTED SO, THOUGH ODD
+#   21 has o10.30 at Ash Fork arr. and only a dash at Ash Fork lve.; 22 has r12.24 in both rows. 20 stands at Ash Fork 12.27 - 12.42 a.m. 23 / 24 stand 20 minutes at Williams (11.00 - 11.20 p.m., 3.20 - 3.40 a.m.).
+#   p. 939 (condensed) has earlier times at San Bernardino westbound (17 7.00, 21 5.45, 23 8.40, 19 6.30, 3 5.40, 1 4.35: arrivals); this page has 7.03, 5.48, 8.45, 6.35, 5.50, 4.45 (one row, as it seems departures).

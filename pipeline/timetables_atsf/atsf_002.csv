@@ -1,0 +1,53 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 2 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=20 dir=down days="daily" kind=passenger name="The Chief"
+#train col=c1 num=18 dir=down days="daily" kind=passenger name="The Super Chief"
+#train col=c2 num=22 dir=down days="daily" kind=passenger name="El Capitan"
+#train col=c3 num=19 dir=up days="daily" kind=passenger name="The Chief"
+#train col=c4 num=21 dir=up days="daily" kind=passenger name="El Capitan"
+#train col=c5 num=17 dir=up days="daily" kind=passenger name="The Super Chief"
+#train col=c6 num=68 dir=down days="daily" kind=motor
+#train col=c7 num=61 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Los Angeles, Calif.|UP_LOS_ANGELES_CA",1,E,3.30p,11.00p,4.30p,11.30a,10.30a,11.45a,,
+9.1,"Pasadena, Calif.|ATSF_PASADENA_CA",1,E,4.00p,11.28p,4.58p,10.55a,9.57a,11.12a,,
+59.4,"San Bernardino, Calif.|UP_SAN_BERNARDINO_CA",1,E,5.18p,12.35a,6.05p,9.35a,8.48a,10.03a,,
+140.5,"Barstow, Calif.|UP_BARSTOW_CA",1,E,ar 7.28p / lv 7.35p,ar 2.25a / lv 2.30a,ar 7.55p / lv 8.00p,ar 7.15a / lv 7.30a,ar 6.35a / lv 6.45a,ar 7.50a / lv 8.00a,,
+238.2,"Cadiz, Calif.|ATSF_CADIZ_CA",1,E,,,,f5.32a,,,,
+308.1,"Needles, Calif.|ATSF_NEEDLES_CA",1,E,ar 10.18p / lv 10.28p,ar 5.00a / lv 5.10a,ar 10.30p / lv 10.40p,ar 4.00a / lv 4.10a,ar 3.36a / lv 3.46a,ar 4.51a / lv 5.01a,,
+457.1,"Seligman, Ariz.|ATSF_SELIGMAN_AZ",1,E,ar 1.45a / lv 1.48a,ar 8.22a / lv 8.24a,ar 1.52a / lv 1.54a,ar 1.05a / lv 1.14a,ar 1.10a / lv 1.12a,ar 2.20a / lv 2.22a,,
+484.5,"Ash Fork, Ariz.|ATSF_ASH_FORK_AZ",1,E,ar 2.27a / lv 2.42a,,2.24a,ar 12.05a / lv 12.20a,12.30a,,,
+507.5,"Williams, Ariz.|ATSF_WILLIAMS_AZ",1,E,3.41a,,3.11a,11.15p,11.45p,,,
+599.8,"Winslow, Ariz.|ATSF_WINSLOW_AZ",1,E,ar 5.47a / lv 5.57a,ar 11.25a / lv 11.35a,ar 4.55a / lv 5.05a,ar 9.00p / lv 9.10p,ar 9.42p / lv 9.47p,ar 10.52p / lv 10.57p,,
+727.7,"Gallup, N. Mex.|ATSF_GALLUP_NM",1,E,8.02a,1.27p,6.57a,7.05p,7.52p,9.02p,,
+888.8,"Albuquerque, N. Mex.|ATSF_ALBUQUERQUE_NM",1,E,ar 10.40a / lv 10.50a,ar 4.00p / lv 4.10p,ar 9.30a / lv 9.40a,ar 4.20p / lv 4.30p,ar 5.10p / lv 5.20p,ar 6.20p / lv 6.30p,,
+956.4,"Lamy, N. Mex.|ATSF_LAMY_NM",1,E,12.00p,,10.47a,3.07p,3.50p,,,
+966.1,"Glorieta, N. Mex.|ATSF_GLORIETA_NM",0,E,f12.22p,,,f2.44p,,,,
+1020.6,"Las Vegas, N. Mex.|ATSF_LAS_VEGAS_NM",1,E,ar 1.42p / lv 1.47p,ar 6.56p / lv 6.59p,ar 12.20p / lv 12.23p,ar 1.05p / lv 1.10p,ar 2.01p / lv 2.04p,ar 3.17p / lv 3.20p,,
+1130.6,"Raton, N. Mex.|ATSF_RATON_NM",1,E,3.55p,8.48p,2.23p,11.10a,12.04p,1.19p,,
+1153.4,"Trinidad, Colo.|ATSF_TRINIDAD_CO",1,E,4.55p,,3.20p,10.05a,11.05a,,,
+1235.2,"La Junta, Colo.|ATSF_LA_JUNTA_CO",1,E,ar 6.30p / lv 6.40p,ar 11.15p / lv 11.20p,ar 4.40p / lv 4.45p,ar 8.25a / lv 8.35a,ar 9.42a / lv 9.47a,ar 10.57a / lv 11.02a,,
+1437.6,"Dodge City, Kan.|ATSF_DODGE_CITY_KS",1,E,ar 9.52p / lv 9.57p,ar 1.55a / lv 1.58a,ar 7.20p / lv 7.23p,ar 5.15a / lv 5.20a,ar 6.58a / lv 7.01a,ar 8.17a / lv 8.20a,,
+1473.4,"Kinsley, Kan.|ATSF_KINSLEY_KS",1,E,,,,,,,7.00a,1.30a
+1490.9,"Belpre, Kan.|ATSF_BELPRE_KS",0,E,,,,,,,7.28a,1.01a
+1498.2,"Macksville, Kan.|ATSF_MACKSVILLE_KS",0,E,,,,,,,7.38a,12.47a
+1509.8,"St. John, Kan.|ATSF_ST_JOHN_KS",0,E,,,,,,,7.54a,12.24a
+1518.8,"Stafford, Kan.|ATSF_STAFFORD_KS",0,E,,,,,,,8.07a,12.08a
+1524.7,"Zenith, Kan.|ATSF_ZENITH_KS",0,E,,,,,,,f8.16a,11.56p
+1529.4,"Sylvia, Kan.|ATSF_SYLVIA_KS",0,E,,,,,,,8.25a,11.47p
+1535.1,"Plevna, Kan.|ATSF_PLEVNA_KS",0,E,,,,,,,f8.35a,11.37p
+1540.7,"Abbyville, Kan.|ATSF_ABBYVILLE_KS",0,E,,,,,,,f8.46a,11.25p
+1546.9,"Partridge, Kan.|ATSF_PARTRIDGE_KS",0,E,,,,,,,f8.56a,11.12p
+1557.8,"Hutchinson, Kan.|ATSF_HUTCHINSON_KS",1,E,11.42p,,8.57p,3.20a,5.18a,,ar 9.10a / lv 9.15a,ar 10.45p / lv 10.50p
+1571.7,"Burrton, Kan.|ATSF_BURRTON_KS",0,E,,,,,,,f9.45a,f10.16p
+1581.2,"Halstead, Kan.|ATSF_HALSTEAD_KS",0,E,,,,,,,f10.00a,f10.05p
+1590.7,"Newton, Kan.|ATSF_NEWTON_KS",1,E,ar 12.25a / lv 12.30a,ar 4.00a / lv 4.05a,ar 9.30p / lv 9.35p,ar 2.35a / lv 2.45a,ar 4.45a / lv 4.50a,ar 6.00a / lv 6.05a,10.15a,9.50p
+1663.7,"Emporia, Kan.|ATSF_EMPORIA_KS",1,E,,,,1.15a,,,,
+1682.4,"Lebo, Kan.|ATSF_LEBO_KS",0,E,,,,,,,,
+1704.4,"Quenemo, Kan.|ATSF_QUENEMO_KS",0,E,,,,,,,,
+1718.9,"Ottawa Jct., Kan.|ATSF_OTTAWA_JCT_KS",0,E,,,,,,,,
+1730.7,"Wellsville, Kan.|ATSF_WELLSVILLE_KS",0,E,,,,,,,,
+1762.7,"Holliday, Kan.|ATSF_HOLLIDAY_KS",1,E,,,,,,,,
+1775.8,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 3.40a / lv 3.55a,ar 6.55a / lv 7.10a,ar 12.25a / lv 12.40a,ar 10.50p / lv 11.15p,ar 1.50a / lv 2.00a,ar 3.05a / lv 3.15a,,
+1992.3,"Shopton, Iowa|ATSF_SHOPTON_IA",0,E,7.50a,10.50a,4.15a,6.45p,10.30p,11.45p,,
+1994.0,"Fort Madison, Iowa|ATSF_FORT_MADISON_IA",0,E,7.55a,,4.18a,6.35p,10.20p,,,
+2226.7,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,12.30p,2.45p,8.15a,2.30p,6.45p,8.00p,,

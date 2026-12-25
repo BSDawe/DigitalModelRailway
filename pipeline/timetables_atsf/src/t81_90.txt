@@ -1,0 +1,287 @@
+# Santa Fe, Tables 81 - 83 and 85 - 88 (Official Guide, May 1948; page of Tables 77 - 90). Every table dated April 4, 1948. Central time.
+
+@table t81s Brownwood and Menard
+@cols 81
+@days daily
+@start 4.45a
+@end a
+@note motor 81
+@section A C
+0.0 | Brownwood | 4.45
+7.5 | Dalzell | f5.04
+14.2 | Brookesmith | 5.19
+20.3 | Winchell | 5.33
+24.8 | Mercury | 5.43
+31.3 | Placid | f5.55
+38.9 | Rochelle | 6.12
+48.8 | Brady ar | 6.38
+48.8 | Brady lv | 6.43
+59.3 | Whiteland | 7.05
+66.9 | Lightner | f7.25
+73.9 | Callan | f7.43
+78.2 | Scalp Creek | f7.53
+85.6 | Menard | 8.10
+
+@table t81n Menard and Brownwood
+@cols 82
+@days daily
+@start 5.00p
+@end p
+@note motor 82
+@section A C
+0.0 | Menard | 5.00
+7.4 | Scalp Creek | f5.15
+11.7 | Callan | f5.24
+18.7 | Lightner | f5.39
+26.3 | Whiteland | 5.57
+36.8 | Brady ar | 6.21
+36.8 | Brady lv | 6.26
+46.7 | Rochelle | 6.52
+54.3 | Placid | f7.07
+60.8 | Mercury | 7.22
+65.3 | Winchell | 7.33
+71.4 | Brookesmith | 7.47
+78.1 | Dalzell | f8.01
+85.6 | Brownwood | 8.25
+
+@table t82s San Angelo and Sterling City
+@cols M83
+@days Mon,Wed,Sat
+@start 5.30p
+@end p
+@section A C
+0.0 | San Angelo | 5.30
+9.2 | Pulliam | f6.08
+13.4 | Turnerdale | f6.21
+19.3 | Carlsbad | 6.39
+25.9 | Water Valley | 6.59
+35.4 | Broome | f7.28
+46.1 | Sterling City | 8.00
+
+@table t82n Sterling City and San Angelo
+@cols M84
+@days Sun,Tue,Thu
+@start 1.00p
+@end p
+@section A C
+0.0 | Sterling City | 1.00
+10.7 | Broome | f1.32
+20.2 | Water Valley | 2.07
+26.8 | Carlsbad | 2.35
+32.7 | Turnerdale | f2.55
+36.9 | Pulliam | f3.11
+46.1 | San Angelo | 4.00
+
+@table t83s Eagle Lake and Garwood
+@cols M109
+@days exSun
+@start 7.35a
+@end a
+@section A C
+0.0 | Eagle Lake | 7.35
+10.3 | Eldridge | 8.15
+12.2 | Garwood | 8.30
+
+@table t83n Garwood and Eagle Lake
+@cols M110
+@days exSun
+@start 8.40a
+@end a
+@section A C
+0.0 | Garwood | 8.40
+1.9 | Eldridge | -
+12.2 | Eagle Lake | 9.30
+
+@table t85s Beaumont and Longview
+@cols 202
+@days daily
+@start 9.35a
+@end p
+@note motor 202
+@section A C
+0.0 | Beaumont | 9.35
+21.0 | Silsbee | 10.25
+26.9 | Evadale | f10.34
+36.4 | Buna | 10.50
+38.7 | Bessmay | 10.55
+48.3 | Call Jct. | 11.09
+52.7 | Kirbyville | m11.38
+62.7 | Roganville | f11.55
+73.9 | Jasper | 12.18
+87.7 | Browndell | f12.43
+90.9 | Brookeland | 12.49
+97.8 | Pineland | 1.03
+105.0 | Bronson | 1.18
+120.7 | San Augustine | 1.52
+127.3 | Calgary | f2.05
+140.1 | Center | 2.32
+146.9 | Flat Fork | f2.45
+151.9 | Tenaha | 2.58
+155.5 | Saxet | f3.08
+162.0 | Gary | 3.20
+172.0 | Carthage | 3.43
+181.7 | Beckville | 4.00
+188.1 | Tatum | 4.12
+191.8 | Flanagan | f4.20
+195.6 | Easton | f4.27
+197.8 | Tallys | f4.31
+207.9 | Longview | 5.00
+
+@table t85n Longview and Beaumont
+@cols 201
+@days daily
+@start 8.00a
+@end p
+@note motor 201
+@section A C
+0.0 | Longview | 8.00
+10.1 | Tallys | f8.19
+12.3 | Easton | f8.23
+16.1 | Flanagan | f8.30
+19.8 | Tatum | 8.37
+26.2 | Beckville | 8.48
+35.9 | Carthage | 9.07
+45.9 | Gary | 9.25
+52.4 | Saxet | f9.36
+56.0 | Tenaha | 9.48
+61.0 | Flat Fork | f10.00
+67.8 | Center | 10.17
+80.6 | Calgary | f10.45
+87.2 | San Augustine | 11.01
+102.9 | Bronson | 11.31
+110.1 | Pineland | 11.43
+117.0 | Brookeland | 11.55
+120.2 | Browndell | f12.03
+134.0 | Jasper | 12.37
+145.2 | Roganville | f12.56
+155.2 | Kirbyville | m1.34
+159.6 | Call Jct. | 1.42
+169.2 | Bessmay | 1.58
+171.5 | Buna | 2.03
+181.0 | Evadale | f2.18
+186.9 | Silsbee | 2.31
+207.9 | Beaumont | 3.15
+
+@table t86s Lometa and Eden
+@cols M53
+@days Sun,Tue,Thu
+@start 9.00a
+@end p
+@section A C
+0.0 | Lometa | 9.00
+11.0 | Chadwick | -
+24.9 | San Saba ar | 10.17
+24.9 | San Saba lv | 10.45
+32.8 | Algerita | 11.10
+39.6 | Richland Spgs. | 11.40
+46.1 | Hall | 12.01
+49.8 | Sellman | f12.14
+56.6 | Satuit | f12.38
+66.1 | Brady ar | 1.15
+66.1 | Brady lv | 2.00
+69.8 | Niblock | f2.12
+76.5 | Whiteland | 2.33
+82.1 | Melvin | 2.54
+90.2 | Welview | f3.20
+98.0 | Eden | 3.45
+
+@table t86n Eden and Lometa
+@cols M54
+@days Mon,Wed,Fri
+@start 12.01p
+@end p
+@section A C
+0.0 | Eden | 12.01
+7.8 | Welview | f12.24
+15.9 | Melvin | 12.55
+21.5 | Whiteland | 1.15
+28.2 | Niblock | f1.36
+31.9 | Brady ar | 1.48
+31.9 | Brady lv | 3.00
+41.4 | Satuit | f3.27
+48.2 | Sellman | f3.48
+51.9 | Hall | 4.00
+58.4 | Richland Spgs. | 4.22
+65.2 | Algerita | 4.45
+73.1 | San Saba ar | 5.11
+73.1 | San Saba lv | 5.22
+87.0 | Chadwick | f6.07
+98.0 | Lometa | 6.40
+
+@table t87s Ardmore - Healdton - Ringling
+@cols M311
+@days exSun
+@start 8.00a
+@end a
+@section A C
+0.0 | Ardmore | 8.00
+10.2 | Lone Grove | f8.34
+19.9 | Wilson | 9.10
+30.7 | Healdton ar | 9.47
+30.7 | Healdton lv | 10.10
+41.8 | Ringling | 10.50
+
+@table t87n Ringling - Ardmore
+@cols M310
+@days exSun
+@start 11.10a
+@end p
+@section A C
+0.0 | Ringling | 11.10
+9.7 | Wilson | 11.46
+19.4 | Lone Grove | f12.22
+29.6 | Ardmore | 12.55
+
+@table t88s Kirbyville and Oakdale
+@cols 292
+@days daily
+@start 1.15p
+@end p
+@note motor 292
+@section A C
+0.0 | Kirbyville | 1.15
+15.8 | Bon Wier | f1.45
+21.6 | Merryville | 1.57
+36.2 | Hite | -
+39.7 | De Ridder | 2.36
+45.0 | Ikes | f2.50
+58.4 | Cravens | f3.18
+63.8 | Pitkin | 3.28
+73.5 | Elizabeth | 3.45
+82.3 | Oakdale | 4.00
+
+@table t88n Oakdale and Kirbyville
+@cols 291
+@days daily
+@start 7.40a
+@end a
+@note motor 291
+@section A C
+0.0 | Oakdale | 7.40
+8.8 | Elizabeth | 8.00
+18.5 | Pitkin | 8.20
+23.9 | Cravens | f8.32
+37.3 | Ikes | f9.00
+42.6 | De Ridder | 9.15
+46.1 | Hite | -
+60.7 | Merryville | 9.57
+66.5 | Bon Wier | f10.09
+82.3 | Kirbyville | 10.40
+# EXPLANATION OF SIGNS (whole page, Tables 77 - 90): * Daily; + (dagger) daily, except Sunday; a Monday, Wednesday and Friday; c Tuesday, Thursday and Saturday; d Monday, Wednesday and Saturday; e Sunday, Tuesday and Thursday; f flag stop; z arrives 7 30 a.m.
+#   fork (psi) Mixed train. double sharp Motor. heavy bar Meal stop (not Fred Harvey service). circled dot Telephone stations; triangle Non-agency stations; + Coupon stations; circle with cross Telegraph stations. Central time.
+# In the cells: f = flag stop, m = the meal-stop bar (only at Kirbyville, Table 85, trains 202 and 201; faint at 201).
+# Day signs: 81, 82, 201, 202, 291, 292 *; 109, 110, 310, 311 dagger; 83 (Table 82) d; 84 (Table 82) e; 53 e; 54 a.
+# DOUBTFUL, c or e: train 84 at Sterling City and train 53 at Lometa (also 73 at Temple in Table 86). Much enlarged, all three have the closed eye of the e in the key; the c at train 302's 12 15 in Table 77 is open. e also makes each train return the day after its partner: 83 Mon Wed Sat - 84 Sun Tue Thu; 53 Sun Tue Thu - 54 Mon Wed Fri. The other reading would be c = Tue Thu Sat.
+# Mixed: 83, 84, 109, 110 ("Mix." under the number), 53, 54, 310, 311 (fork). Motor (double sharp): 81, 82, 201, 202, 291, 292.
+# Table 86: the column heads are "motor 73 - mixed 53" and "mixed 54 - motor 74". Temple - Lometa is Table 76's train, no block here: 73 Temple lv e4.10 a.m., Lometa (75.5) ar 6.54 a.m.; 74 Lometa lv 10.56 p.m., Temple ar 1.30 a.m. Miles begin again at 0 at Lometa.
+# Table 87: the row between two rules is "30.7 arr. Healdton lve.": 9.47 in 311's column, dagger 10.10 a.m. in 310's column; next row Ringling 41.8: 311 ar 10.50, 310 lv dagger 11.10 a.m. Read as printed upwards, 310 would leave Ringling at 11.10 and Healdton at 10.10, which cannot be one run.
+#   Taken here (an interpretation) as one trip: Wilson 9.10 - Healdton 9.47 / 10.10 - Ringling 10.50 / 11.10 - Wilson 11.46. So the 10.10 is written as the departure of M311 from Healdton, and M310 begins at Ringling.
+#   Miles: 30.7 and 41.8 are by way of Healdton, up the branch and back. For 310, which goes straight from Ringling to Wilson, Ringling is put at 29.6, NOT PRINTED: 41.8 less twice the Healdton branch, 6.1 miles (length from the line list /tmp/sf/kmz.txt, which has Ardmore - Ringling 29.5).
+# Table 88, Hite: an italic f and a dash without a time for both trains (flag stop, no time given). Table 83, Eldridge: two dashes for 110. Table 86, Chadwick: two dashes for 53.
+# Broken or faint type, read as the likeliest: Table 82 Sterling City 46.1 miles (the 4 is damaged); Table 85 miles Brookeland 90.9, Bronson 105.0, Beckville 181.7, Buna 36.4 (no point), 202 at Call Jct. 11.09 and 201 at Calgary f10.45 (0 looks like c); Table 86 Sellman 53 f12.14 (the f looks like t), Eden 98.0 (no point).
+# No block, no train times printed:
+#   Table 84 Cleburne and Weatherford: Cleburne 0, Godley 11.3, Cresson 19.4, Weatherford 39.8; all columns dotted.
+#   Table 89 Cane Junction - Thompsons: "Freight Service only." Cane Junction 0, Newgulf 6.6, Thompsons 33.9.
+#   Table 90 High Island and Beaumont: High Island 0, White's Ranch 7.1, Sea Breeze 10.6, Stowell 15.5, Winnie 17.6, Hamshire 22.9, Fannett 28.8, Cheek 33.8, Beaumont 42.9; all columns dotted.
+# Tables 77 - 80 of the page are in another file.
+# Slow by the check but clearly so printed: 83 San Angelo - Pulliam, 84 Water Valley - Carlsbad and Pulliam - San Angelo, 110 Garwood - Eagle Lake, 53 Algerita - Richland Spgs. (all mixed trains).

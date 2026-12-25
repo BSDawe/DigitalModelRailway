@@ -1,0 +1,168 @@
+# Santa Fe, Tables 11, 12 and 13 (Official Guide, May 1948). Table 11 and Table 12: February 29, 1948. Table 13: April 4, 1948.
+# Table 11. FLAGSTAFF, WILLIAMS, ASH FORK AND PHOENIX. Mountain time. "For train service between Flagstaff and Ash Fork, see Table 4."
+@table t11s Ash Fork - Phoenix
+@cols 47
+@code D
+@ap a
+@end a
+@tz M
+0 | Ash Fork | 1.00
+21.3 | Drake | f1.46
+33.6 | Del Rio | f2.09
+51.0 | Entro | f2.44
+57.1 | Prescott ar | 3.00
+57.1 | Prescott lv | 3.10
+80.6 | Skull Valley | 4.21
+86.8 | Kirkland | 4.35
+101.5 | Hillside | 5.07
+134.9 | Matthie | -
+139.6 | Wickenburg ar | 6.21
+139.6 | Wickenburg lv | 6.21
+150.3 | Castle Hot Springs | 6.45
+157.6 | Wittmann | f6.53
+169.1 | Beardsley | f7.07
+176.7 | Marinette | f7.17
+179.9 | Peoria | 7.22
+184.2 | Glendale | 7.32
+193.7 | Phoenix | 8.00
+@table t11n Phoenix - Ash Fork
+@up
+@cols 42
+@code D
+@ap p
+@end p
+@tz M
+0 | Ash Fork | 11.30
+21.3 | Drake | f10.46
+33.6 | Del Rio | f10.24
+51.0 | Entro | f9.50
+57.1 | Prescott lv | 9.40
+57.1 | Prescott ar | 9.35
+80.6 | Skull Valley | 8.28
+86.8 | Kirkland | 8.09
+101.5 | Hillside | 7.40
+134.9 | Matthie | -
+139.6 | Wickenburg lv | 6.30
+139.6 | Wickenburg ar | 6.30
+150.3 | Castle Hot Springs | 6.10
+157.6 | Wittmann | f6.01
+169.1 | Beardsley | f5.46
+176.7 | Marinette | f5.37
+179.9 | Peoria | 5.30
+184.2 | Glendale | 5.22
+193.7 | Phoenix | 5.00
+# Table 12. MATTHIE, PARKER AND CADIZ. Phoenix - Parker Mountain time, Parker - Cadiz Pacific time.
+@table t12w Phoenix - Cadiz
+@cols 170-117
+@code D
+@ap p
+@end a
+@tz M
+0 | Phoenix | 6.45
+9.5 | Glendale | 7.06
+13.8 | Peoria | 7.15
+17.0 | Marinette | -
+24.6 | Beardsley | -
+36.1 | Wittmann | -
+43.4 | Castle Hot Springs | f7.52
+54.1 | Wickenburg ar | 8.12
+54.1 | Wickenburg lv | 8.12
+58.8 | Matthie ar | 8.22
+58.8 | Matthie lv | 8.25
+65.0 | Divide | f8.35
+73.3 | Forepaugh | f8.46
+81.0 | Aguila | 8.57
+89.9 | Golden | f9.08
+103.6 | Wenden | f9.25
+108.8 | Salome | 9.34
+119.1 | Vicksburg | f9.48
+138.7 | Bouse | 10.13
+164.6 | Parker ar | 10.50
+@tz P
+164.6 | Parker lv | 9.55
+178.9 | Vidal | f10.19
+199.3 | Rice | 10.48
+223.0 | Milligan | f11.22
+249.3 | Cadiz | 12.15
+@table t12e Cadiz - Phoenix
+@up
+@cols 118-181
+@code D
+@ap a
+@end a
+@tz M
+0 | Phoenix | 9.10
+54.1 | Wickenburg lv | 7.40
+54.1 | Wickenburg ar | 7.40
+58.8 | Matthie | 7.30
+65.0 | Divide | f7.22
+73.3 | Forepaugh | f7.12
+81.0 | Aguila | 7.02
+89.9 | Golden | f6.51
+103.6 | Wenden | f6.34
+108.8 | Salome | 6.27
+119.1 | Vicksburg | f6.03
+138.7 | Bouse | 5.34
+164.6 | Parker lv | 5.00
+@tz P
+164.6 | Parker ar | 3.55
+178.9 | Vidal | f3.27
+199.3 | Rice | 2.55
+223.0 | Milligan | f2.15
+249.3 | Cadiz | 1.30
+# Table 13. STREATOR AND PEKIN. Central time. Miles from Chicago, as printed.
+@table t13s Streator - Pekin
+@cols 13
+@code S
+@ap p
+@end p
+@motor 13
+@tz C
+89.6 | Streator | 4.00
+95.8 | Ancona | 4.12
+98.3 | Long Point | 4.16
+102.9 | Dana | 4.25
+108.8 | Minonk | 4.36
+114.8 | Benson | 4.46
+120.3 | Roanoke | 4.55
+126.9 | Eureka | 5.10
+133.8 | Washington | 5.25
+139.2 | Crandall | f5.33
+141.5 | Morton | 5.40
+153.5 | Pekin | 6.00
+@table t13n Pekin - Streator
+@up
+@cols 14
+@code S
+@ap a
+@end a
+@motor 14
+@tz C
+89.6 | Streator | 9.15
+95.8 | Ancona | 9.05
+98.3 | Long Point | 8.58
+102.9 | Dana | 8.50
+108.8 | Minonk | 8.42
+114.8 | Benson | 8.31
+120.3 | Roanoke | 8.23
+126.9 | Eureka | 8.08
+133.8 | Washington | 7.53
+139.2 | Crandall | f7.43
+141.5 | Morton | 7.38
+153.5 | Pekin | 7.00
+# SIGNS (foot of the page): * Daily; dagger daily, except Sunday; section sign Sunday only; a Monday, Wednesday and Friday; c Tuesday, Thursday and Saturday; f flag stop; black square Mixed train; black triangle Motor; + Coupon stations; Telegraph stations;
+#   motor car picture: "Rail-Auto Service available at this point" (in Table 12 at Phoenix, Los Angeles, San Francisco). Small figures at the station names = tables of connecting trains.
+# TABLE 11, TRAINS: only 47 (down), 42 and 170 (up) are trains. 170 (Phoenix 6.45 p.m. - Matthie 8.22 p.m.) stands in the lower part of the bus column right of 42 (above it, over a double rule, a bus Prescott 7.10 - Drake 8.13 - Ash Fork 8.50 a.m.).
+#   170 is the same train as 170-117 of Table 12: whole in t12w, left out of t11n. Its times at Glendale, Peoria, Castle Hot Springs, the dashes at Marinette, Beardsley, Wittmann and the arrival at Matthie 8.22 come from Table 11,
+#   the miles there worked out from Table 11's (193.7 less the printed mile; Wickenburg 54.1 and Matthie 58.8 come out as Table 12 prints them). Table 12 has at Matthie only "lve. 8.25" p.m.
+# NOTE UNDER TABLE 11: "Additional Train - No. 181 leaves Matthie *7.30 a.m., arrives Phoenix 9.10 a.m." The same train and times as 118-181 of Table 12: whole in t12e, so NO column of its own in t11s (it would be twice).
+#   No times are printed for 181 at Castle Hot Springs, Peoria or Glendale, in either table; whether it stops there is not said.
+# LEFT OUT (buses): all the "Bus." columns of Table 11, five on the left, five on the right and the upper part of the 170 column; the rows Flagstaff, Clarkdale, Williams, Ash Fork arr. / lve. above the line have bus times only. "Additional Buses - Leave Flagstaff for
+#   Wickenburg *4.35, *11.46 a.m., *8.25 p.m. Leaves Ash Fork for Prescott *10.30 a.m. Leave Wickenburg for Flagstaff *4.00, *10.30 a.m., *10.50 p.m."
+# TABLE 12, NUMBERS: the page does not say in words where the number changes. By Table 11 (170 ends at Matthie; "No. 181 leaves Matthie") it is Matthie: 170 Phoenix - Matthie, then 117 Matthie - Cadiz; 118 Cadiz - Matthie, then 181 Matthie - Phoenix.
+# TABLE 12, CLOCK: Parker is printed twice, "Parker (M. time)" and "Parker (P. time)": 117 arr. 10.50 p.m. M.T., lve. 9.55 p.m. P.T. (5 min.); 118 arr. 3.55 a.m. P.T., lve. 5.00 a.m. M.T. (5 min.).
+# TABLE 12, LEFT OUT (repeats of trains beyond Cadiz, Table 4): 170-117 Los Angeles (467.6) ar. 7.45 a.m.; Barstow (337.0) lve. 6.20 a.m., San Francisco (797.8) ar. 8.30 p.m.; 118-181 Los Angeles lv. *7.00 p.m.; San Francisco lve. *9.30 a.m., Barstow arr. 10.50 p.m.
+# TABLE 13, LEFT OUT: the row Chicago (mile 0), above a line: 13 lve. (dagger) 1.35 p.m., 14 arr. 12.10 p.m. 13 is the through motor of Table 1 (Chicago 1.35 p.m. - Streator 4.00 - Ancona 4.12); 14 is the through motor of Table 1 too (t01e.txt: Ancona 9.05 - Streator 9.30 a.m. - Chicago 12.10 p.m.; Table 13 has it ARRIVE at Streator at 9.15).
+#   So Streator - Ancona of 13 and 14 stands both here and in t01w / t01e: whoever joins the tables must count it once.
+# CROSS-CHECK, Table K: 47 and 42 agree at every place it gives (Ash Fork, Prescott, Wickenburg, Castle Hot Springs, Phoenix).
+# DOUBTFUL figures: none; every figure plain in two crops.

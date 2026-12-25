@@ -1,0 +1,9 @@
+# Santa Fe Railroad, Official Guide, May 1948: line 81 of tools/atsf_lines.py (the notes are with the transcriptions, timetables_atsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=83 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=84 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Slaton, Tex.|ATSF_SLATON_TX",1,E,10.00a,4.20p
+11.0,"Wilson, Tex.|ATSF_WILSON_TX",0,E,10.30a,3.50p
+22.3,"Tahoka, Tex.|ATSF_TAHOKA_TX",0,E,11.00a,3.15p
+37.1,"O'Donnell, Tex.|ATSF_ODONNELL_TX",0,E,11.45a,2.30p
+54.7,"Lamesa, Tex.|ATSF_LAMESA_TX",1,E,12.15p,1.30p

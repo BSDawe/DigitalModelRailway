@@ -1,0 +1,198 @@
+# Santa Fe, Tables 26 - 29 (Official Guide, May 1948; page of Tables 26 - 39). Tables dated April 4, 1948. Central time.
+
+@table t26s Emporia and Superior
+@cols M55 51 M73
+@days Sun exSun exSun
+@start 4.15a 4.15a 3.05a
+@end a a p
+@note motor 51
+@section A C
+0.0 | Emporia | 4.15 4.15 .
+19.6 | Strong City | 4.52 4.52 3.05
+31.4 | Hymer | 5.17 5.17 -
+37.2 | Diamond Springs | f5.29 5.29 -
+43.0 | Burdick | 5.41 5.43 -
+49.3 | Lost Springs | 6.02 6.00 -
+60.6 | Hope | 6.26 6.15 -
+68.2 | Navarre | 6.42 6.29 -
+75.9 | Enterprise | 6.58 6.44 -
+82.0 | Abilene | 7.20 6.55 6.00
+90.8 | Talmage | 7.41 7.15 6.22
+96.6 | Manchester | 7.53 7.26 6.35
+102.2 | Longford | 8.05 7.35 6.50
+107.5 | Oak Hill | f8.17 7.46 7.05
+116.8 | Miltonvale | 8.37 8.05 7.30
+125.9 | Aurora | 8.56 8.19 7.55
+137.3 | Concordia ar | 9.30 8.55 8.28
+137.3 | Concordia lv | . . 10.15
+151.5 | Kackley | . . f11.01
+157.5 | Courtland | . . 11.15
+165.0 | Lovewell | . . f11.40
+170.8 | Webber | . . 11.55
+177.6 | Superior | . . 12.15
+
+@table t26n Superior and Emporia
+@cols M74 52 M56
+@days exSun exSun Sun
+@start 10.15a 12.25p 12.25p
+@end p p p
+@note motor 52
+@section A C
+0.0 | Superior | 10.15 . .
+6.8 | Webber | 10.35 . .
+12.6 | Lovewell | f10.50 . .
+20.1 | Courtland | 11.15 . .
+26.1 | Kackley | f11.30 . .
+40.3 | Concordia ar | 12.05 . .
+40.3 | Concordia lv | 1.45 12.25 12.25
+51.7 | Aurora | 2.17 12.47 12.50
+60.8 | Miltonvale | 2.37 1.05 1.12
+70.1 | Oak Hill | 3.00 1.20 f1.32
+75.4 | Longford | 3.13 1.30 1.44
+81.0 | Manchester | 3.26 1.40 1.57
+86.8 | Talmage | 3.40 1.50 2.10
+95.6 | Abilene | 5.25 2.10 2.40
+101.7 | Enterprise | - 2.23 2.55
+109.4 | Navarre | - 2.36 f3.10
+117.0 | Hope | - 2.50 3.26
+128.3 | Lost Springs | - 3.13 3.54
+134.6 | Burdick | - 3.26 4.08
+140.4 | Diamond Springs | - 3.36 f4.20
+146.2 | Hymer | - 3.48 4.32
+158.0 | Strong City | 9.00 4.08 4.56
+177.6 | Emporia | . 4.35 5.40
+
+@table t27s Geuda Springs and Anthony
+@cols M81 M79
+@days Tue,Thu,Sat Tue,Thu,Sat
+@start 11.15a 10.10a
+@end p a
+@section A C
+0.0 | Geuda Springs | . 10.10
+5.1 | Ashton | . 10.30
+9.2 | Portland | . 10.55
+15.0 | South Haven | 11.15 11.15
+19.4 | Drury | 11.35 .
+25.2 | Caldwell | 12.05 .
+29.1 | Johnstons | f12.25 .
+31.7 | Doster | f12.35 .
+35.8 | Metcalf | f12.53 .
+40.9 | Bluff City | 1.15 .
+51.8 | Anthony | 2.00 .
+
+@table t27n Anthony and Geuda Springs
+@cols M80 M82
+@days Tue,Thu,Sat Mon,Wed,Fri
+@start 9.00a 9.00a
+@end a p
+@section A C
+0.0 | Anthony | . 9.00
+10.9 | Bluff City | . 9.45
+16.0 | Metcalf | . f10.01
+20.1 | Doster | . f10.15
+22.7 | Johnstons | . f10.25
+26.6 | Caldwell | . 11.00
+32.4 | Drury | . 11.35
+36.8 | South Haven | 9.00 12.05
+42.6 | Portland | 9.30 .
+46.7 | Ashton | 9.45 .
+51.8 | Geuda Springs | 10.00 .
+
+@table t28s Wichita and Englewood
+@cols 47
+@days daily
+@start 6.00a
+@end a
+@note motor 47
+@section A C
+0.0 | Wichita | 6.00
+9.7 | Schulte | f6.20
+15.9 | Clonmel | f6.30
+23.3 | Viola | 6.42
+28.1 | Anness | 6.50
+34.9 | Norwich | 7.03
+42.1 | Adams | 7.15
+47.8 | Rago | 7.25
+52.3 | Spivey | 7.32
+59.0 | Zenda | 7.45
+66.7 | Nashville | 7.59
+74.0 | Isabel | 8.14
+81.5 | Sawyer | 8.28
+89.5 | Coats | 8.43
+96.1 | Springvale | f8.55
+99.0 | Crofts | 9.01
+105.4 | Belvidere | 9.13
+117.5 | Wilmore | 9.35
+126.0 | Coldwater | 9.50
+135.7 | Protection | 10.07
+145.5 | Sitka | 10.23
+151.8 | Ashland | 10.33
+159.8 | Acres | 10.45
+167.1 | Englewood | 11.00
+
+@table t28n Englewood and Wichita
+@cols 48
+@days daily
+@start 11.45a
+@end p
+@note motor 48
+@section A C
+0.0 | Englewood | 11.45
+7.3 | Acres | 11.58
+15.3 | Ashland | 12.12
+21.6 | Sitka | 12.22
+31.4 | Protection | 12.39
+41.1 | Coldwater | 12.56
+49.6 | Wilmore | 1.11
+61.7 | Belvidere | 1.36
+68.1 | Crofts | 1.49
+71.0 | Springvale | f1.54
+77.6 | Coats | 2.06
+85.6 | Sawyer | 2.19
+93.1 | Isabel | 2.32
+100.4 | Nashville | 2.44
+108.1 | Zenda | 2.58
+114.8 | Spivey | 3.08
+119.3 | Rago | 3.18
+125.0 | Adams | 3.29
+132.2 | Norwich | 3.42
+139.0 | Anness | 3.55
+143.8 | Viola | 4.06
+151.2 | Clonmel | f4.18
+157.4 | Schulte | f4.27
+167.1 | Wichita | 4.45
+
+@table t29s Wichita and Pratt
+@cols M67
+@days exSun
+@start 6.10a
+@end a
+@section A C
+0.0 | Wichita | 6.10
+15.2 | Goddard | 6.53
+27.0 | Cheney | 7.23
+35.3 | Murdock | 7.44
+45.6 | Kingman | 8.30
+63.6 | Cunningham | 9.30
+80.7 | Pratt | 10.15
+
+@table t29n Pratt and Wichita
+@cols M68
+@days exSun
+@start 10.30a
+@end p
+@section A C
+0.0 | Pratt | 10.30
+17.1 | Cunningham | 11.25
+35.1 | Kingman | 1.30
+45.4 | Murdock | 2.05
+53.7 | Cheney | 2.30
+65.5 | Goddard | 3.10
+80.7 | Wichita | 4.30
+# EXPLANATION OF SIGNS (foot of the page, complete): * Daily. | dagger Daily, except Sunday. | section sign Sunday only. | a Monday, Wednesday and Friday. | c Tuesday, Thursday and Saturday. | f Flag stop. | black square Mixed train. | black triangle Motor. | + Coupon stations; circle with cross: Telegraph stations.
+# Table 26: trains 73 and 74 have dashes Hymer - Enterprise: no times printed there (written '-').
+# Table 27: 81 and 82 are headed "Mix."; "Mixed." stands upright in the empty lower part of columns 79 and 80 (beside Caldwell - Metcalf, no times there): taken to mean that 79 and 80 themselves are mixed, not separate trains. Only one trip a column.
+# Table 27: day signs c at 79 (Geuda Springs), 81 and 80 (South Haven); a at 82 (Anthony).
+# Doubtful, Table 27: the sign at 79's first time (Geuda Springs 10.10) runs into the figure 1; read c like 80 and 81, other reading a (Mon Wed Fri). With c, 80 - 79 - 81 connect on the same days.
+# Doubtful, Table 29: the sign at the head of 68 is broken; taken as the black square (Mixed), as at 67.
+# The slow sections that gen.py lists (74 Talmage - Abilene, 81, 80, 82, 67, 68) were looked at again: so printed.
