@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 24 December 2026 (Version 512). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 24 December 2026 (Version 513: 512 the Santa Fe, 513 the journey planner). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -56,6 +56,15 @@ A full `build.py --all` now takes about 70-80 minutes (on_build alone about 60):
   Loading trips and stations by region is the next stage if it is ever needed: with the data tripled (V460) the page is ready in 3.3 s, 11 s on a simulated phone.
 - Before a step is rebuilt, search TODO.md for work filed for that step's next run and do it (the Cuban connections ruled on 8 Dec 2026 were missed until V461). A printed section with no bus sign is a train: enter it.
 - Start-up work must not compare every train or station with every other (V459): index by station or name first.
+
+## The journey planner (Version 513)
+
+`site/planner.html` (source: `planner/`): the best journeys between any two places, by every train and steamer on the map. It has no data of its own: the page fetches the map's data/manifest.json and the step
+files each time, so whatever is on the map is in the planner. make_site.py (planner()) copies in what it shares with the map's page from page_template.html: the colour tokens, SERVICES, shortName, KIND_COLOR,
+BOAT_COLOR and the projection; it stops the build if one of those is renamed.
+- `planner/router.js`: the search (no page code); `planner/page.js`: form, journeys, map; `planner/page.html`. Check: `node tools/check_planner.js 300` (every journey rideable, none later than an independent search finds).
+- Changes: 10 minutes at a station by default; between stations on foot (to 1 km) or across town in the same city (to 6 km), times estimated (links()). Pieces joined by `next` are one train.
+- Dated sailings (d0) run on their dates only; everything else repeats weekly. Local time: ZONE_LINES in router.js, the 1948 zone boundaries drawn by hand (Claude, approximate).
 
 ## Build
 
@@ -459,6 +468,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 513: the journey planner (planner.html), routing over the map's own data files; "Plan a journey" on the map's controls.
 - 512: the Santa Fe system (atsf_build, 269 trains; G.C.&S.F. and P.&S.F. labels) and the Ferrocarril Kansas City, México y Oriente (12 trains); the U.P. over the Santa Fe in Santa Fe blue.
 - 511: one Washington Avenue station, St. Louis, at the Eads Bridge (N.Y.C. and Nickel Plate).
 - 510: the Norfolk & Western's electric division (Bluefield - Iaeger and branches); the Nickel Plate electric at Cleveland only on the Union Terminal's track.

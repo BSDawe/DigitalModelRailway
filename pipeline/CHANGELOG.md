@@ -5355,3 +5355,14 @@ Don - Oriole 9.2 / 10.12 / 9.21; St. Lambert - St. Johns (Central Vermont, round
 - The Union Pacific's trains Daggett - Barstow - San Bernardino - Riverside now run on track in Santa Fe blue (track_fixes.OWN_FIX; Brendan, 2 Dec 2026).
 - The Ferrocarril Kansas City, México y Oriente: Ojinaga - Chihuahua, La Junta - Creel and San Pedro - Los Mochis - Topolobampo, twelve mixed and motor trains on their days, on the line as it was before 1963 (tools/kcmo_import.py). It meets the Santa Fe's Presidio line.
   "Mexico time" is taken as Central Standard. Teal is Claude's pick. The Mexico North Western between Chihuahua and La Junta prints no times and is not drawn beyond Tabalaopa - Chihuahua and La Junta - Miñaca.
+
+## Version 513
+
+24 December 2026 (Brendan: "another tool drawing directly from the digital model railway files ... a sort of routing app between any two points").
+
+- The journey planner, planner.html: from and to (a city with any of its stations, one station, or a tap on the map), leave after or arrive by, the day and time; the journeys with their trains, stops, changes and waits, drawn on the map; each train
+  opens on the main map at the moment it is boarded. The address keeps the question. It reads the map's published data files and nothing else, so it needs no work when a railway is added.
+- "Plan a journey" beside "Copy link" on the map.
+- Claude's choices, to confirm: 10 minutes to change; the walking and cross-town times; the time zone boundaries; connections by bus are not offered, as buses are not on the map.
+- tools/check_planner.js: 900 random pairs, no journey that cannot be ridden, none beaten by a second search written another way.
+- Seen on the way, not changed: a CN station on the Gaspe line (-65.5, 48.1) is named "Bonaventure Station, Montreal": it is Bonaventure, Que.

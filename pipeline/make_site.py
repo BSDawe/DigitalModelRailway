@@ -9,6 +9,7 @@
   site/data/route/<line>.<hash>.json  a line's full track, fetched when it is in view (coarse.py)
   site/tiles/<hash>/...              the basemap (water and borders), copied from basemap/tiles (see basemap/build_tiles.py); the folder
                                      is named by a hash of its index, so a rebuilt basemap gets a new folder and no stale tiles are served
+  site/planner.html, planner.<hash>.js  the journey planner (planner/), which reads the same data files
   site/gtfs.zip                      copied by the Pages workflow
 
 Routes are packed: each route is one list of integers, the first point in millionths of a degree and tenths of a metre along the line, then
@@ -74,13 +75,33 @@ def write(name, obj):
     open(os.path.join(DATA, fn), 'w').write(s)
     return {'name': name, 'file': fn, 'bytes': len(s.encode())}
 
+# ---- the journey planner (planner/): a page of its own that reads the same data files as the map, so a new railway is in it as soon as it is on the map. What it shares with the
+# map's page (colours, service days, name rules, the projection) is taken from page_template.html here, not kept twice.
+SHARED = {'LAT0': 1, 'LCC': '})();', 'shortName': 1, 'KIND_COLOR': 1, 'BOAT_COLOR': 1, 'WKDY': 1, 'MAIN_ALL': 1, 'SERVICES': '] };'}   # 1: one line; else the end of its last line
+
+def planner(tp):
+    rows, out = tp.split('\n'), []
+    for name, end in SHARED.items():
+        i = next((i for i, r in enumerate(rows) if r.startswith(f'const {name} = ')), None)
+        if i is None: raise SystemExit(f'make_site: the planner needs "const {name} =" in page_template.html')
+        j = i
+        while end != 1 and not rows[j].rstrip().endswith(end): j += 1
+        out += rows[i:j + 1]
+    style = tp[tp.index('<style>') + 7:tp.index('</style>')]
+    tokens = [m.group(0) for m in re.finditer(r'(?m)^(?::root(?:\[data-theme="dark"\])? \{[^{}]*\}|@media \(prefers-color-scheme: dark\) \{\s*:root:not\(\[data-theme="light"\]\) \{[^{}]*\}\s*\})', style)]
+    app = '\n'.join(out) + '\n' + open('planner/router.js').read() + '\n' + open('planner/page.js').read()
+    fn = f'planner.{h8(app)}.js'; open(os.path.join(SITE, fn), 'w').write(app)
+    page = open('planner/page.html').read(); mark = re.search(r'/\*TOKENS[^*]*\*/', page)
+    page = page[:mark.start()] + '\n'.join(tokens) + page[mark.end():]
+    open(os.path.join(SITE, 'planner.html'), 'w').write(page.replace('__APP__', fn))
+
 def main():
     viz = json.load(open('viz_data.json'))
     if os.path.isdir(SITE):
         for f in os.listdir(SITE):                                    # old hashed files go; the single-file index.html is replaced below
             p = os.path.join(SITE, f)
             if f in ('data', 'tiles'): shutil.rmtree(p)
-            elif re.match(r'app\.\w+\.js$', f) or f == 'index.html': os.remove(p)
+            elif re.match(r'(app|planner)\.\w+\.js$', f) or f == 'index.html': os.remove(p)
     os.makedirs(os.path.join(DATA, 'route'), exist_ok=True)
     own = owners(); lines = viz.get('lines', [])
     XY.update((L['key'], [coarse.P(a, b) for a, b, _ in L['route']]) for L in lines if L.get('route')); MIXED.update(coarse.mixed_runs(lines, XY))
@@ -115,6 +136,7 @@ def main():
             '<meta name="description" content="Passenger trains and steamships of the summer of 1948, running to their timetables.">\n' + page)
     open(os.path.join(SITE, 'index.html'), 'w').write(page)
     shutil.copyfile('sources.html', os.path.join(SITE, 'sources.html'))   # the Sources page (hand-maintained; Brendan, 30 Nov 2026)
+    planner(tp)
     tot = sum(f['bytes'] for f in files)
     print(f'site: page {len(page)} bytes, app {len(app)} bytes, data {tot} bytes in {len(files)} files; track {FULL[1]} of {FULL[0]} points at once, the rest {FULL[2]} bytes on demand')
 

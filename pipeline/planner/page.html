@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plan a journey by train and steamship to the timetables of the summer of 1948.">
+<title>Journey Planner, 1948 · The Digital Model Railway</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+/*TOKENS: the map's colours, copied from page_template.html by make_site.py*/
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--paper); color: var(--text); font: 400 15px/1.45 var(--ui); }
+.app { display: grid; grid-template-columns: minmax(360px, 430px) 1fr; height: 100%; }
+.side { overflow-y: auto; background: var(--panel); border-right: 1px solid var(--rule); padding: 18px 20px 32px; }
+.mapbox { position: relative; min-width: 0; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+h1 { margin: 0; font: 700 26px/1.1 var(--display); color: var(--ink); text-wrap: balance; }
+.sub { margin: 4px 0 16px; font: italic 400 14px/1.35 var(--display); color: var(--muted); }
+a { color: var(--ink); }
+.sub a { font-style: normal; }
+form { display: grid; gap: 10px; }
+.ends { position: relative; display: grid; gap: 8px; }
+.end { position: relative; display: grid; grid-template-columns: 44px 1fr; align-items: center; }
+.end > label { font: 600 13px/1 var(--ui); color: var(--ink-soft); }
+input, select, button { font: 500 15px/1.2 var(--ui); color: var(--text); }
+input[type=text], input[type=time], select { width: 100%; min-height: 44px; padding: 8px 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 5px; }
+.end input { padding-right: 50px; font-size: 16px; }
+:is(input, select, button, a, summary):focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.swap { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); cursor: pointer; z-index: 2; font-size: 17px; }
+.when { display: grid; grid-template-columns: 1.15fr 1.1fr 1fr; gap: 8px; }
+.opts summary { cursor: pointer; color: var(--ink); font-weight: 500; padding: 6px 0; }
+.opts .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 6px 0 4px; }
+.opts label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+.opts label.chk { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--text); min-height: 32px; }
+.chk input { width: 18px; height: 18px; accent-color: var(--ink); }
+.found { position: absolute; left: 44px; right: 0; top: calc(100% + 3px); z-index: 10; background: var(--panel); border: 1px solid var(--rule); border-radius: 5px; box-shadow: var(--shadow); max-height: 340px; overflow-y: auto; }
+.found button { display: block; width: 100%; text-align: left; padding: 9px 12px; border: 0; border-bottom: 1px solid var(--rule); background: none; cursor: pointer; }
+.found button.on, .found button:hover { background: var(--paper); }
+.found small { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; font-weight: 400; }
+.found .none { padding: 10px 12px; color: var(--muted); }
+#out { margin-top: 16px; }
+.msg { color: var(--muted); padding: 10px 0; }
+.trip { border-top: 1px solid var(--rule); }
+.trip:last-of-type { border-bottom: 1px solid var(--rule); }
+.trip > button { display: grid; gap: 5px; width: 100%; padding: 12px 0; background: none; border: 0; text-align: left; cursor: pointer; }
+.times { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font: 400 23px/1.2 var(--display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.times small { font: 500 13px/1.2 var(--ui); color: var(--muted); }
+.pm { font-weight: 700; }
+.sum { font-size: 14px; color: var(--muted); }
+.sum b { color: var(--text); font-weight: 600; }
+.bar { display: flex; gap: 2px; height: 7px; }
+.bar i { display: block; min-width: 3px; border-radius: 1px; }
+.bar i.gap { background: var(--rule); height: 1px; align-self: center; }
+.legs { padding: 2px 0 16px; }
+.leg { display: grid; grid-template-columns: 78px 14px 1fr; column-gap: 10px; }
+.leg .t { text-align: right; font: 400 17px/1.35 var(--display); font-variant-numeric: tabular-nums; }
+.leg .t small { display: block; font: 400 12px/1.25 var(--ui); color: var(--muted); }
+.leg .rail { position: relative; }
+.leg .rail::before { content: ''; position: absolute; left: 5px; top: 0; bottom: 0; width: 4px; background: var(--c); }
+.leg.a .rail::before { top: 11px; } .leg.z .rail::before { bottom: auto; height: 11px; }
+.leg.a .rail::after, .leg.z .rail::after { content: ''; position: absolute; left: 1px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--panel); border: 3px solid var(--c); }
+.leg.w .rail::before { width: 0; left: 6px; background: none; border-left: 2px dotted var(--muted); }
+.leg .p { font-weight: 600; }
+.leg .body { padding: 3px 0 10px; font-size: 14px; min-width: 0; }
+.leg.w .body { padding: 8px 0; color: var(--muted); }
+.badge { display: inline-block; padding: 2px 7px; border-radius: 3px; background: var(--c); color: var(--panel); font: 600 12.5px/1.3 var(--ui); }
+.badge + b { margin-left: 6px; }
+.body .r { color: var(--muted); }
+.body details { margin-top: 3px; } .body summary { cursor: pointer; color: var(--ink); padding: 3px 0; }
+.body ol { list-style: none; margin: 2px 0 4px; padding: 0; font-size: 13.5px; }
+.body li { display: flex; justify-content: space-between; gap: 10px; padding: 2px 0; } .body li span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.more { width: 100%; min-height: 44px; margin-top: 12px; border: 1px solid var(--rule); border-radius: 5px; background: none; color: var(--ink); cursor: pointer; }
+.notes { margin-top: 20px; font-size: 13px; color: var(--muted); } .notes p { margin: 0 0 8px; }
+.pick { position: absolute; z-index: 5; transform: translate(-50%, calc(-100% - 12px)); background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; box-shadow: var(--shadow); padding: 10px 12px; width: max-content; max-width: 250px; font-size: 14px; }
+.pick b { display: block; margin-bottom: 7px; } .pick div { display: flex; gap: 6px; }
+.pick button { flex: 1; min-height: 38px; padding: 0 12px; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.zoom { position: absolute; right: 12px; bottom: 12px; display: grid; gap: 6px; }
+.zoom button { width: 40px; height: 40px; border: 1px solid var(--rule); border-radius: 5px; background: var(--panel); color: var(--ink); cursor: pointer; font-size: 18px; }
+.hint { position: absolute; left: 12px; bottom: 12px; padding: 5px 9px; border-radius: 4px; background: var(--panel); color: var(--muted); font-size: 13px; pointer-events: none; }
+[hidden] { display: none !important; }
+@media (max-width: 800px) {
+  html, body { height: auto; }
+  .app { display: flex; flex-direction: column; height: auto; }
+  .side { display: contents; }
+  .top { padding: 16px 16px 14px; background: var(--panel); } .low { padding: 0 16px 32px; background: var(--panel); flex: 1; }
+  .mapbox { height: 42vh; min-height: 260px; order: 1; border-block: 1px solid var(--rule); } .low { order: 2; }
+  #out { margin-top: 0; }
+  .when { grid-template-columns: 1fr 1fr; } .when select:first-child { grid-column: 1 / -1; }
+  #zin, #zout { width: 44px; height: 44px; }
+}
+</style>
+<div class="app">
+  <div class="side">
+    <div class="top">
+      <h1>Journey Planner, 1948</h1>
+      <p class="sub">By train and steamship in the week of 5 July 1948 · <a href="./">back to the map</a></p>
+      <form id="f" autocomplete="off">
+        <div class="ends">
+          <div class="end"><label for="from">From</label><input type="text" id="from" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="City, station or landing" spellcheck="false"><div class="found" hidden></div></div>
+          <div class="end"><label for="to">To</label><input type="text" id="to" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="City, station or landing" spellcheck="false"><div class="found" hidden></div></div>
+          <button type="button" class="swap" id="swap" aria-label="Swap from and to">⇅</button>
+        </div>
+        <div class="when">
+          <select id="mode" aria-label="Leave or arrive"><option value="dep">Leave after</option><option value="arr">Arrive by</option></select>
+          <select id="day" aria-label="Day"><option value="0">Mon 5 July</option><option value="1">Tue 6 July</option><option value="2">Wed 7 July</option><option value="3">Thu 8 July</option><option value="4">Fri 9 July</option><option value="5">Sat 10 July</option><option value="6">Sun 11 July</option></select>
+          <input type="time" id="time" value="09:00" aria-label="Time" required>
+        </div>
+        <details class="opts"><summary>Options</summary><div class="grid">
+          <label>Time to change trains<select id="change"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option></select></label>
+          <label>Clock<select id="tz"><option value="">Local time at each place</option><option value="-2">Alaska time</option><option value="0">Pacific time</option><option value="1">Mountain time</option><option value="2">Central time</option><option value="3">Eastern time</option><option value="4">Atlantic time</option><option value="4.5">Newfoundland time</option></select></label>
+          <label class="chk"><input type="checkbox" id="sea" checked>Use steamships and ferries</label>
+        </div></details>
+      </form>
+    </div>
+    <div class="low">
+      <div id="out" aria-live="polite"><p class="msg" id="load">Loading the timetables…</p></div>
+      <div class="notes">
+        <p>Light type is a.m., heavy type p.m. All times are standard time.</p>
+        <p>The trains of the week repeat before and after it; steamers that sailed less than weekly are shown on their real dates only. Local time follows the 1948 zone boundaries approximately. The times for crossing a city between stations are estimates. <a href="sources.html">Sources</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="mapbox"><canvas id="map" aria-label="Map of the journey"></canvas><div class="hint" id="hint">Tap a station to start or end there</div><div class="pick" id="pick" hidden></div>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div></div>
+</div>
+<script src="__APP__"></script>
+</html>
