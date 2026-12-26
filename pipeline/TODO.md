@@ -18,8 +18,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Red Deer (Brendan, 25 Dec 2026: "don't build yet"): his three corrected pieces are on file, traces/red_deer/red_deer_brendan.geojson: the C.P. main line from the north into Red Deer, the C.N. spur, and the C.P. curve south of town. They replace
   the pieces of traces/alberta_railway_bits.kml there (nos. 2, 3); mainly cp_138, cp_142, cn_204 (ab_cp_build, ab_cn_build; ab_lines.py BITS, LATER). Two moves with a reversal, his ruling: C.N. trains come down the C.P. from the north past the spur's junction
   and BACK up the spur to the C.N. station (no wye there), and out the same way; C.P. Rocky Mountain House trains run south from Red Deer to a junction that points toward Calgary, and reverse there onto the branch (and the other way round coming in).
-  Mind spikes.py, track_tidy and track_fixes: they must not take these runs in and back away. The curve's south end stops about 60 m short of the map's main line. Wanted: is the C.N. station at the spur's end (52.27590, -113.80519) or at his earlier
-  point (52.271622, -113.805461)? Fuller trace of the 1958 sheet: the project's RED_DEER_TRACE.md.
+  Mind spikes.py, track_tidy and track_fixes: they must not take these runs in and back away. The curve's south end stops about 60 m short of the map's main line:
+  carry it on southward and bring it in at a shallow angle, pointing toward Calgary; not a short straight join across, which would make a wye (Brendan). The C.N. station stays at his earlier point (52.271622, -113.805461; Brendan):
+  end the spur there, leaving out its last 480 m. By the new way Red Deer Junction - Red Deer is about 10.3 miles for 8.4 printed: his track, the printed times. Fuller trace of the 1958 sheet: the project's RED_DEER_TRACE.md.
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
 
