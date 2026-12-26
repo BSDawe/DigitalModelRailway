@@ -113,6 +113,11 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 
 ### 14 Dec 2026
 - The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.): dropped from the list (Brendan, 14 Dec 2026). The Prescott & Ogdensburg Ferry Co. was built in V410.
+### Done in Version 525 (26 December 2026)
+- Red Deer on Brendan's corrected traces, with both reversals.
+- Summit Street, Toledo: a through station at his pin by the bridge. Brodie: no backing. Nicola and Alix as he noted.
+- Los Angeles: the Santa Fe's curve beside the S.P.; joint track into Union Station.
+
 ### Done in Version 382 (8 Dec 2026)
 - The Arcade & Attica built.
 - Answered (Brendan, 8 Dec 2026): Unnumbered connecting trains: branch sections printed in a parent train's column take the parent's number (e.g. on_cn_t126m / d / p / c / g). Through cars or separate connecting trains? No number, or "connection to No. 41"? (26 Oct) Brendan: much may settle as the branch tables come in. -> no number, the connection in the note. CN Table 116 (Longlac - Fort William, Nos. 79 / 80): the Toronto section may be a connection with Nos. 3 / 4 at Longlac rather than through cars (Brendan not certain). Matters for chaining. (23 Oct) -> disregard: no through chains of that kind.
