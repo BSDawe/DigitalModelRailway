@@ -15,6 +15,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
 ## Fixes queued
+- [ ] Red Deer (Brendan, 25 Dec 2026: "don't build yet"): his three corrected pieces are on file, traces/red_deer/red_deer_brendan.geojson: the C.P. main line from the north into Red Deer, the C.N. spur, and the C.P. curve south of town. They replace
+  the pieces of traces/alberta_railway_bits.kml there (nos. 2, 3); mainly cp_138, cp_142, cn_204 (ab_cp_build, ab_cn_build; ab_lines.py BITS, LATER). Two moves with a reversal, his ruling: C.N. trains come down the C.P. from the north past the spur's junction
+  and BACK up the spur to the C.N. station (no wye there), and out the same way; C.P. Rocky Mountain House trains run south from Red Deer to a junction that points toward Calgary, and reverse there onto the branch (and the other way round coming in).
+  Mind spikes.py, track_tidy and track_fixes: they must not take these runs in and back away. The curve's south end stops about 60 m short of the map's main line. Wanted: is the C.N. station at the spur's end (52.27590, -113.80519) or at his earlier
+  point (52.271622, -113.805461)? Fuller trace of the 1958 sheet: the project's RED_DEER_TRACE.md.
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
 
@@ -40,7 +45,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Junctions with a curve probably missing: tools/junctions_v508.kml (sent 24 Dec 2026), pins J001 - J566 in four folders by how sure it is: 1 trains go round the corner without a stop (158); 2 the printed miles leave no room for the
   run in and back (88); 3 trains stop there and may have backed (188); 4 real or probably real (132; Rycroft is real). Sketched curves are guides; cyan is the map's track. When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
   in and back kept for now: Kennewick 1.65 km, Prinham, St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
-- [ ] CN Red Deer spur: Brendan drew a slight error and will correct it (his trace is folder 0 of the same file; traces/alberta_railway_bits.kml no. 3). Track Red Deer Junction - Red Deer 9.9 miles, printed 8.4.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Nickel Plate: 95th Street - Grand Crossing, Chicago (3 miles, dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
