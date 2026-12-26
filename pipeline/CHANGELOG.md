@@ -5449,3 +5449,9 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 
 - Hammond, Ind.: the Monon's station (41 37 9.28 N, 87 31 12.95 W); one station for the Erie and the Chesapeake & Ohio (41 37 7.40 N, 87 31 8.82 W; ERIE_HAMMOND_IN), 750 m north of the Erie's old point; the Nickel Plate's (41 37 1.49 N, 87 31 1.97 W).
 - Lynchburg, Va.: the Chesapeake & Ohio uses Union Station with the Norfolk & Western (Brendan); Kemper Street is the Southern's.
+
+## Version 523
+
+26 December 2026 (Brendan).
+
+- The Chicago & Western Indiana, State Line - Pullman Junction (95th Street), beside the Nickel Plate, is drawn as solid C. & W. I. track, no longer dashed.
