@@ -27,7 +27,7 @@ mile,station,principal,tz,c0,c1,c2,c3,c4,c5
 127.0,"Walkerford, Va.|CO_WALKERFORD_VA",0,E,f11.43a,f12.20p,f9.43p,f3.12a,,
 137.0,"Joshua Falls, Va.|CO_JOSHUA_FALLS_VA",0,E,f12.01p,f12.01p,f9.56p,f2.52a,,
 145.0,"Tyree, Va.|CO_TYREE_VA",0,E,f12.12p,f11.46a,f10.10p,f2.38a,,
-147.0,"Lynchburg, Va.|CO_LYNCHBURG_VA",1,E,ar 12.20p / lv 12.30p,ar 11.30a / lv 11.38a,10.30p,2.30a,7.00a,7.10p
+147.0,"Lynchburg (Union Station), Va.|NW_LYNCHBURG_UNION_STATION_VA",1,E,ar 12.20p / lv 12.30p,ar 11.30a / lv 11.38a,10.30p,2.30a,7.00a,7.10p
 151.0,"Reusens, Va.|CO_REUSENS_VA",0,E,12.41p,11.21a,,,7.11a,6.45p
 164.0,"Waugh, Va.|CO_WAUGH_VA",0,E,f1.08p,f10.54a,,,f7.37a,f6.03p
 166.0,"Big Island, Va.|CO_BIG_ISLAND_VA",0,E,1.11p,10.50a,,,7.40a,5.58p

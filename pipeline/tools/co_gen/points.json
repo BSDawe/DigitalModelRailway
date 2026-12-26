@@ -137,12 +137,12 @@
 41.637203
 ],
 "Hammond": [
--87.521615,
-41.62586
+-87.519117,
+41.618722
 ],
 "Lynchburg": [
--79.137122,
-37.413308
+-79.1404,
+37.417671
 ],
 "Lexington (Va.)": [
 -79.426893,
@@ -464,7 +464,9 @@
 "Detroit": "WAB_DETROIT_MI",
 "Monroe": "PRR_MONROE_MI",
 "Holly": "CN_HOLLY_MICH",
-"Marion": "NYC_MARION_OHIO"
+"Marion": "NYC_MARION_OHIO",
+"Hammond": "ERIE_HAMMOND_IN",
+"Lynchburg": "NW_LYNCHBURG_UNION_STATION_VA"
 },
 "_names": {
 "Covington (Ky.)": "Covington",
@@ -475,7 +477,8 @@
 "Marion (Ind.)": "Marion",
 "Richmond (Ind.)": "Richmond",
 "Williamsburg (Ind.)": "Williamsburg",
-"Gauley (Branch)": "Gauley (branch line)"
+"Gauley (Branch)": "Gauley (branch line)",
+"Lynchburg": "Lynchburg (Union Station)"
 },
 "_st": {
 "Washington": "DC",

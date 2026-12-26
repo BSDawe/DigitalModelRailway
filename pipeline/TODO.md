@@ -62,11 +62,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: stations (placed by Claude, by miles or trace ends)
 - [ ] Western Maryland: Hillen Station and the last 300 m into it, Hagerstown and Cumberland (its own stations, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
-  Cumberland or at Hagerstown? Monon: Hammond, one station with the Erie? Mitchell, Roachdale and Linden, union stations?
+  Cumberland or at Hagerstown? Monon: Mitchell, Roachdale and Linden, union stations?
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
 - [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
-- [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima, Hammond; Corry, one union station with the P.R.R.?
+- [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
 - [ ] Manistee & Northeastern; Detroit & Mackinac (Alpena, Rogers City); D.M.&I.R. termini; National Railroad of Honduras; Key System stops; Cuba (list in the archive); D.&H. junctions.

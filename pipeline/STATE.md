@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 521). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 522). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -478,6 +478,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 522: Hammond, Ind.: the Monon's, the Erie and C. & O.'s, and the Nickel Plate's stations at Brendan's points; the C. & O. at Union Station, Lynchburg.
 - 521: the C. & W. I. 81st Street - Pullman Junction on Brendan's trace.
 - 520: the Nickel Plate into Grand Crossing and the Monon Dyer - State Line on Brendan's traces.
 - 519: Puerto Rico (arpr_build): the American Railroad of Porto Rico and the Ponce & Guayama.

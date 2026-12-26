@@ -5442,3 +5442,10 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 
 - The Chicago & Western Indiana from 81st Street to Pullman Junction (95th Street) on the path in Brendan's Chicago export of November (Chicago_GTW_Export.kmz, an "Untitled Path" that had been overlooked), in place of Claude's straight dashed line. Erie and Monon trains.
   Still beside the Nickel Plate and dashed: Pullman Junction - State Line; it is in none of his files.
+
+## Version 522
+
+26 December 2026 (Brendan's points).
+
+- Hammond, Ind.: the Monon's station (41 37 9.28 N, 87 31 12.95 W); one station for the Erie and the Chesapeake & Ohio (41 37 7.40 N, 87 31 8.82 W; ERIE_HAMMOND_IN), 750 m north of the Erie's old point; the Nickel Plate's (41 37 1.49 N, 87 31 1.97 W).
+- Lynchburg, Va.: the Chesapeake & Ohio uses Union Station with the Norfolk & Western (Brendan); Kemper Street is the Southern's.
