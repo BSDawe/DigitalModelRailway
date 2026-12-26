@@ -11,7 +11,7 @@ from doubles import _gaps
 RUN, APART, NEAR, STEP = 800, 8.0, 4.0, 250
 INTER = {'it'}
 SKIP = {frozenset(('wp', 'sp'))}                                      # the Western Pacific - Southern Pacific paired track, Weso - Alazon
-GUEST = {'monon_lv': 30200.0, 'erie_002': 31700.0}      # line: to this distance it is a guest on another railway's dashed track (the C. & W. I.), drawn by its sister line: not to be drawn again
+GUEST = {'monon_lv': 30800.0, 'erie_002': 32300.0}      # line: to this distance it is a guest on another railway's dashed track (the C. & W. I.), drawn by its sister line: not to be drawn again
 KY = 111195.0; C = 0.004
 cell = lambda x, y: (int(x // C), int(y // C))
 
