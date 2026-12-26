@@ -17,6 +17,7 @@ SPECS = [
  L('cp_149', ['ab_cp_t149.csv'], ['to High River, Macleod and Lethbridge', 'to Calgary'], 'Calgary – High River – Macleod – Lethbridge', '149'),
  L('cp_139', [('ab_cp_t139b.csv', 'Lacombe', 'Coronation'), ('ab_cp_t139a.csv', 'Coronation', 'Compeer')], ['to Stettler, Coronation and Kerrobert', 'to Lacombe'],
    'Lacombe – Stettler – Coronation – Compeer', '139',
+   places={'Alix': (-113.188941, 52.39957)},     # Brendan's point (26 December 2026)
    noplace=['Stettler']),     # the CP station by its mileage on the east-west line (the names file's point is the CN station, on the north-south line)
  L('cp_141', ['ab_cp_t141.csv'], ['to Leduc, Breton and Lacombe', 'to South Edmonton'], 'South Edmonton – Leduc – Breton – Rimbey – Lacombe', '141'),
  L('cp_142', ['ab_cp_t142.csv'], ['to Rocky Mountain House', 'to Red Deer'], 'Red Deer – Sylvan Lake – Rocky Mountain House', '142',

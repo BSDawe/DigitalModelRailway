@@ -2,11 +2,11 @@
 """The junctions where a curve is probably missing, as a KML for Google Earth, for Brendan to trace (24 December 2026: "a list of junctions with likely missing diverging tracks that I can fill in"). Run after tools/track_review/run.sh:
 python3 tools/junction_list.py OUT.kml. Folders by how sure it is: 1 trains go round the corner without a stop; 2 run in to a station and back though the printed miles leave no room for it; 3 a stop at the corner, so the train may really have
 backed; 4 miles that do agree with the run in and back (probably real; to look at only). Each pin has a sketched curve
-between the two arms a train joins (a guide only); the track the map draws within 1.5 km of a pin is in cyan. Pin numbers never change once sent: tools/junctions_v508.kml is the first list (numbers by its order).
+between the two arms a train joins (a guide only); the track the map draws within 1.5 km of a pin is in cyan. Pin numbers never change once sent (tools/junction_pins.json; tools/junctions_v508.kml was the first list).
 A station the same train calls at twice, before and after the run in, is a real reversal and goes in folder 4 (Rycroft, Alta., 24 December 2026)."""
 import json, sys, math, html
 J = json.load(open('tools/out/junc.json')); KY = 111195.0
-OUT = sys.argv[1]; SKIP = ('Ipala', 'Zacatecoluca', 'Mulgrave switchback'); F = {1: [], 2: [], 3: [], 4: []}; seen = {}
+OUT = sys.argv[1]; VERSION = open('STATE.md').read().split('(Version ')[1].split(')')[0]; SKIP = ('Ipala', 'Zacatecoluca', 'Mulgrave switchback'); F = {1: [], 2: [], 3: [], 4: []}; seen = {}
 for o in J:
     for x in o['legs']:
         if x['inner'] < 18 or any(s in o['name'] for s in SKIP): continue
@@ -37,9 +37,23 @@ def twice(x):
         for ix in g.values():
             if len(ix) > 1 and any(sum(r[0] in ix for r in t['stops']) > 1 for t in l['trips']): return True
 b = []; n = 0; txt = []; ALL = []; real = 0
+# pin numbers never change: a junction within 300 m of a pin already sent keeps its number; new ones go on from the last. DONE: traced or settled by Brendan (tools/junctions_done.json: number -> how)
+import re
+OLD = json.load(open('tools/junction_pins.json')); DONE = json.load(open('tools/junctions_done.json')); LAST = max(int(k[1:]) for k in OLD); used = {}
+dist = lambda a, c: math.hypot((a[0] - c[0]) * math.cos(math.radians(a[1])), a[1] - c[1]) * KY
+CAND = sorted(((dist(q[1]['p'], v['p']) + (0 if v['name'] == q[0]['name'] else 120), k, f, i) for f in F for i, q in enumerate(F[f]) for k, v in OLD.items() if abs(v['p'][1] - q[1]['p'][1]) < .004 and dist(q[1]['p'], v['p']) < 300), key=lambda c: c[0]); num = {}
+for d_, k, f, i in CAND:
+    if k in used or (f, i) in num: continue
+    used[k] = 1; num[(f, i)] = int(k[1:])
+struck = []
 for f in F:
-    F[f].sort(key=lambda q: -q[1]['trips'])
-    for q in F[f]: n += 1; ALL.append((n, f, q))
+    for i in sorted(range(len(F[f])), key=lambda i: -F[f][i][1]['trips']):
+        q = F[f][i]; n = num.get((f, i))
+        if n is None: LAST += 1; n = LAST; OLD[f'J{n:03d}'] = dict(name=q[0]['name'], p=q[1]['p'], v=VERSION); print('new', f'J{n:03d}', f, q[0]['name'], q[1]['labels'], q[1]['p'], q[1]['trips'])
+        if f'J{n:03d}' in DONE: struck.append((f'J{n:03d}', q[0]['name'], q[1]['p'])); continue
+        ALL.append((n, f, q))
+print('struck (settled):', struck); print('no longer found:', sorted(set(OLD) - set(DONE) - {f'J{n:03d}' for n, _, _ in ALL}))
+json.dump(OLD, open('tools/junction_pins.json', 'w'), ensure_ascii=False)
 G = {1: [], 2: [], 3: [], 4: []}
 for n, f, q in ALL:
     t = twice(q[1]); real += bool(t and f < 4); G[4 if t else f].append((n, t, q))
@@ -83,5 +97,5 @@ S += '<Style id="tk"><LineStyle><color>ffffff00</color><width>3</width></LineSty
 b.append('<Folder><name>Track on the map now, near the pins</name>' + ''.join(f"<Placemark><name>{html.escape(k)}</name><styleUrl>#tk</styleUrl><MultiGeometry>{''.join(f'<LineString><tessellate>1</tessellate><coordinates>{q}</coordinates></LineString>' for q in tr[k])}</MultiGeometry></Placemark>" for k in sorted(tr)) + '</Folder>')
 F = G; print('real reversals moved to folder 4:', real)
 extra = open(sys.argv[2]).read() if len(sys.argv) > 2 else ''
-open(OUT, 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Junctions to trace (Version 508)</name>{S}{extra}{"".join(b)}</Document></kml>')
+open(OUT, 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Junctions to trace (Version {VERSION})</name>{S}{extra}{"".join(b)}</Document></kml>')
 print({f: len(F[f]) for f in F}); json.dump(txt, open('tools/out/junction_list.json', 'w'))

@@ -5455,3 +5455,15 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 26 December 2026 (Brendan).
 
 - The Chicago & Western Indiana, State Line - Pullman Junction (95th Street), beside the Nickel Plate, is drawn as solid C. & W. I. track, no longer dashed.
+
+## Version 524
+
+26 December 2026 (Brendan's edits to the junction file, Junctions_to_trace_EDITS_Version_508.kmz).
+
+- 24 junctions on his curves: Arverne (Long Island), South Station, Boston (N.Y.C.), Jersey City (Erie), Greenfield (B.&M.), Newark (C.N.J.), Toledo (three), St. Louis Union Station and Delmar (Wabash), Los Angeles (S.P. Coast Line), Wayne Junction (B.&O.), Tucannon (U.P.),
+  Central Station, Chicago (I.C.), Abilene, Bickerdike and Stratford (C.N.), Sabula (Milwaukee), Agnew (S.P.), Detroit and Saginaw (M.C.), Lacombe (C.P.), Wishram (S.P.&S.), Portola (W.P.), Indiana Harbor (N.Y.C.); and the Terminal Railroad's connecting track at St. Louis.
+  Traces: traces/junctions/brendan_v508.geojson; tools/junction_traces.py turns them into entries of track_tidy.json.
+- Stations at his points: Ghent, N.Y. on the main line (its trains no longer run out and back); Alix, Alta., C.N. and C.P.; Summit Street, Toledo (41 38 52.81 N, 83 32 7.76 W), 800 m on from the end of the Pennsylvania's trace, dashed.
+- Taken as real reversals, his sketches taken out: Alix (M321, M322), Brodie, the C.P. south of Red Deer, Summit Street.
+- Filed, no train uses it: the south side of the wye at Arverne.
+- tools/junction_list.py keeps the pin numbers from file to file (junction_pins.json) and leaves out what is settled (junctions_done.json); the new railways' junctions are added. tools/junctions_v524.kml is the file sent.

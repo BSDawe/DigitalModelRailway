@@ -36,6 +36,8 @@ SPECS = [
 ]
 for _s in SPECS:                                                          # Rosedale, Alta.: one station for CN and CP, by the shared line (Brendan, 4 November 2026: estimated)
     if _s['key'] in ('cn_168', 'cn_209', 'cn_193'): _s['places'] = {**(_s.get('places') or {}), 'Rosedale': (-112.630350, 51.419370)}
+for _s in SPECS:                                                          # Alix: Brendan's point (26 December 2026)
+    if _s['key'] in ('cn_208', 'cn_204', 'cn_217'): _s['places'] = {**(_s.get('places') or {}), 'Alix': (-113.186319, 52.391426)}
 if __name__ == '__main__':
     if os.environ.get('AB_DRY'):
         for s in SPECS:

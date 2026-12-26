@@ -43,9 +43,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
-- [ ] Junctions with a curve probably missing: tools/junctions_v508.kml (sent 24 Dec 2026), pins J001 - J566 in four folders by how sure it is: 1 trains go round the corner without a stop (158); 2 the printed miles leave no room for the
-  run in and back (88); 3 trains stop there and may have backed (188); 4 real or probably real (132; Rycroft is real). Sketched curves are guides; cyan is the map's track. When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
-  in and back kept for now: Kennewick 1.65 km, Prinham, St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
+- [ ] Junctions with a curve probably missing: tools/junctions_v524.kml (sent 26 Dec 2026), 611 pins J007 - J653 in four folders by how sure it is: 1 trains go round the corner without a stop (164); 2 the printed miles leave no room for the
+  run in and back (91); 3 trains stop there and may have backed (205); 4 real or probably real (151). 24 done from his first return (V524). When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
+  viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
+  St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
+- [ ] Toledo, Summit Street: the last 800 m to his point is straight and dashed. His pin in the junction file stood 1.6 km north-east of it (41.658482, -83.521879): the typed point was used.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
   El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.

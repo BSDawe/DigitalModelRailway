@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 523). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 524). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -478,6 +478,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 524: 24 junction curves, the T.R.R.A. connection and four stations from Brendan's edited junction file; pins keep their numbers.
 - 523: the C. & W. I. from State Line to 95th Street solid (Brendan).
 - 522: Hammond, Ind.: the Monon's, the Erie and C. & O.'s, and the Nickel Plate's stations at Brendan's points; the C. & O. at Union Station, Lynchburg.
 - 521: the C. & W. I. 81st Street - Pullman Junction on Brendan's trace.
