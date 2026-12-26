@@ -168,3 +168,21 @@ def washington(viz):
             s['lon'], s['lat'] = W[-1]
             a, b = sorted((s['chain'], mid[0][2] if side == 0 else mid[-1][2])); L.setdefault('segments', []).insert(0, dict(owner='none' if done else 'union', a=a, b=b)); done.append(L['key'])
     return done
+
+LA_GID, LA_JCT = 'UP_LOS_ANGELES_CA', (-118.230580, 34.061950)      # Los Angeles: from where the lines come together to the Union Station it is joint track (Brendan, 26 December 2026)
+def los_angeles(viz):
+    done = []
+    for L in viz.get('lines', []):
+        r = L.get('route') or []
+        if L.get('water') or not L.get('mainline') or len(r) < 3: continue
+        for s in [s for s in L['stations'] if s.get('gid') == LA_GID]:
+            best = None
+            for a, b in zip(r, r[1:]):
+                if abs(a[2] - s['chain']) > 1500: continue
+                k = math.cos(math.radians(34.06)); x, y = (b[0] - a[0]) * k, b[1] - a[1]; m = x * x + y * y
+                t = max(0., min(1., ((LA_JCT[0] - a[0]) * k * x + (LA_JCT[1] - a[1]) * y) / m)) if m else 0.
+                d = _m((a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])), LA_JCT)
+                if best is None or d < best[0]: best = (d, a[2] + t * (b[2] - a[2]))
+            if not best or best[0] > 40: continue
+            lo, hi = sorted((s['chain'], best[1])); L.setdefault('segments', []).insert(0, dict(owner='none' if done else 'union', a=round(lo - 5, 1), b=round(hi, 1))); done.append(L['key'])
+    return done

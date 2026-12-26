@@ -5467,3 +5467,13 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 - Taken as real reversals, his sketches taken out: Alix (M321, M322), Brodie, the C.P. south of Red Deer, Summit Street.
 - Filed, no train uses it: the south side of the wye at Arverne.
 - tools/junction_list.py keeps the pin numbers from file to file (junction_pins.json) and leaves out what is settled (junctions_done.json); the new railways' junctions are added. tools/junctions_v524.kml is the file sent.
+
+## Version 525
+
+26 December 2026 (Brendan).
+
+- Red Deer on his corrected traces (traces/red_deer/): the C.P. main line from the north; C.N. trains come down it past the spur's junction and back up to the C.N. station; Rocky Mountain House trains run 2.8 km south, to a junction that points toward Calgary (the curve
+  carried on by Claude to meet the line at a shallow angle), and reverse. Red Deer Junction - Red Deer (C.N.) is 10.4 miles for 8.4 printed.
+- His notes in the junction file, read late: Summit Street, Toledo, is a through station where the line comes off the bridge (his pin, 41.658482, -83.521879), not V524's typed point; no run in and back, and the C. & O. takes the same curve (drawn by Claude). Brodie, B.C.: the
+  train does not back into the station. Alix: it did, no wye. Nicola: correct as it is, off the junction list.
+- Los Angeles: the Santa Fe curves into Union Station beside the Southern Pacific on its north side; from where the lines meet to the station it is joint track.

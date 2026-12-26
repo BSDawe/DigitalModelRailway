@@ -217,6 +217,7 @@ def finish(state):
     import parallel; _pr, _pn = parallel.apply(viz); print(f"  parallel railways: {sum(_pr.values()) / 1000:.0f} km drawn again ({', '.join(f'{x} beside {y} {m / 1000:.0f}' for (x, y), m in sorted(_pr.items(), key=lambda q: -q[1])[:8])}); {_pn} lines moved aside")   # (Brendan, 22 December 2026)
     print('  Washington Union Station, one line in:', len(terminal_track.washington(viz)))
     print('  junctions closed up:', track_tidy.join(viz))
+    print('  Los Angeles Union Station, joint track:', len(terminal_track.los_angeles(viz)))
     import electrified                                                 # electrified main-line track: solid at main-line width (29 November 2026)
     _el = electrified.apply(viz); print(f'  electrified: {_el[0]} lines', ('; missing lines ' + str(_el[1])) if _el[1] else '')
     RECOLOUR = {',D98A1C,': ',E8582A,', ',E07B1A,': ',E8582A,', ',B87333,': ',3A9A87,'}   # feed colours changed after the steps ran: GN Omaha Orange, BA&P verdigris (Brendan, 30 Nov 2026)

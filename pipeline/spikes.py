@@ -3,6 +3,7 @@ last station a train calls at there is taken out: ends of old joins between trac
 The turning point is kept where a train stops on it (Broad Street, Ghent, Tower ...). Plain Python: runs on the deploy machine."""
 import bisect, csv, io, math
 SIDE, LEAST = 30.0, 50.0
+REAL = {'cp_142': (-113.81847, 52.24594)}      # line: where its trains do run past a junction and back (south of Red Deer; Brendan, 26 December 2026)
 def dist(a, b): k = math.cos(math.radians(b[1])); return math.hypot((a[0] - b[0]) * k, a[1] - b[1]) * 111195
 
 def find(l):
@@ -19,6 +20,7 @@ def find(l):
         while c - L > 5 and c + L < end - 5 and dist(at(c - L), at(c + L)) < SIDE: L += 12.5
         L -= 12.5
         near = min([abs(s - c) for s in called if abs(s - c) <= L + 20] + [9e9])          # the called station farthest out
+        if l['key'] in REAL and dist(at(c), REAL[l['key']]) < 60: continue
         cut = L if near > L else near
         if cut >= LEAST and not (out and c - cut < out[-1][1]): out.append((c - cut, c + cut))
         while i < len(R) - 1 and cs[i] < c + L: i += 1

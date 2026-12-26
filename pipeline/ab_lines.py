@@ -48,8 +48,8 @@ HAND = {('cp', 'edmonton'): (-113.5090, 53.5395),           # the CP station, 10
 #  Suffield, 17 Suffield wye, 18 Rimbey, 19 Warden Jct, 20 Warden - Hanna, 21 the Hemaruka line, 22 Empress - Irricana, 23 Rosemary - Rosedale
 #  (CP; Trefoil - Rosedale joint with CN), 24 Cosway wye, 25 Cosway - Kneehill, 26 Botha - Compeer, 27 Star - Lloydminster,
 #  28 Willingdon - Vegreville, 29 St. Paul - Heinsburg, 30 Abilene - Beaver River
-BITS = {'cp': {0, 1, 2, 10, 11, 12, 13, 14, 15, 16, 17, 18, 22, 23, 24, 25, 26, 27, 28},
-        'cn': {2, 3, 4, 5, 6, 7, 8, 9, 19, 20, 21, 23, 29, 30}}
+BITS = {'cp': {0, 1, 11, 12, 13, 14, 15, 16, 17, 18, 22, 23, 24, 25, 26, 27, 28},
+        'cn': {5, 6, 7, 8, 9, 19, 20, 21, 23, 29, 30}}
 # the CPR's running rights over the CN, Kneehill - Drumheller - Rosedale (1927): CN track in this box is in the CP graph too
 IGNORE_DRAWN = set()   # line keys whose track does not count as already drawn (set by a step: handoffs.py's cut-back lines)
 CP_OVER_CN = (-112.80, -112.60, 51.39, 51.50)
@@ -58,7 +58,9 @@ BIT_OWNER = {2: 'cp'}                                          # a trace in anot
 CN_OVER_CP = (-113.84, -113.78, 52.3145, 52.36)
 # track in the network that was built after 1948 and replaces track Brendan has traced: left out of both graphs (the CP's Red Deer bypass;
 # the 1948 line through town is his trace 2)
-LATER = [(-113.875, -113.8275, 52.2345, 52.3145)]
+LATER = [(-113.875, -113.8275, 52.2345, 52.3145), (-113.875, -113.7925, 52.3145, 52.3435)]
+# Red Deer (Brendan, 25 - 26 December 2026): his corrected traces, joined up, in place of nos. 2, 3, 4 and 10 above. No wye at either junction: C.N. trains back up the spur, Rocky Mountain House trains reverse south of town
+RED_DEER = {'cp': (0, 1, 3), 'cn': (0, 1, 2)}
 def _in(c, box): return all(box[0] <= p[0] <= box[1] and box[2] <= p[1] <= box[3] for p in c)
 
 NOPLACE = {('cn', 'north edmonton')}                     # the names file's point is not the station: placed by its mileage
@@ -110,6 +112,9 @@ def graph(rail):
             for c in _kml('edmonton_terminal.kml') + _kml('nar_watino.kml') + _wkt('nar_barrhead_branch.tsv'): add(_xy(c), 1.0, 't')
         for i, c in enumerate(_kml('alberta_railway_bits.kml')):          # Brendan's Alberta traces (7 October 2026): each to the graph of the railway that used it
             if i in BITS[rail]: add(_xy(c), 1.0, 't', BIT_OWNER.get(i) if BIT_OWNER.get(i) != rail else None)
+        if rail in RED_DEER:                                              # as network track ('n'): joined at their own shared points only, not wherever they run close together
+            F = json.load(open(os.path.join(HERE, 'traces', 'red_deer', 'red_deer_joined.geojson')))['features']
+            for i in RED_DEER[rail]: o = F[i]['properties']['own']; add(_xy(F[i]['geometry']['coordinates']), 1.0, 'n', o if o != rail else None)
     _G[rail] = make_graph(feed)
     return _G[rail]
 

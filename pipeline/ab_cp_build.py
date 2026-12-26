@@ -21,7 +21,7 @@ SPECS = [
    noplace=['Stettler']),     # the CP station by its mileage on the east-west line (the names file's point is the CN station, on the north-south line)
  L('cp_141', ['ab_cp_t141.csv'], ['to Leduc, Breton and Lacombe', 'to South Edmonton'], 'South Edmonton – Leduc – Breton – Rimbey – Lacombe', '141'),
  L('cp_142', ['ab_cp_t142.csv'], ['to Rocky Mountain House', 'to Red Deer'], 'Red Deer – Sylvan Lake – Rocky Mountain House', '142',
-   via=[('Red Deer', 'Forth', 2.0)]),      # the old Alberta Central left the Calgary line at Forth, south of Red Deer
+   via=[('Red Deer', 'Forth', 1.8)], places={'Forth': (-113.81847, 52.24594)}, force=[('Red Deer', 'Forth'), ('Forth', 'Mintlaw')]),      # the old Alberta Central left the Calgary line at Forth, south of Red Deer
  L('cp_143', ['ab_cp_t143a.csv'], ['to Irricana and Kneehill', 'to Calgary'], 'Calgary – Langdon – Irricana – Acme – Kneehill', '143', cols=['M632', 'M631']),
  L('cp_143w', [('ab_cp_t143a.csv', 'Calgary', 'Cosway'), 'ab_cp_t143b.csv'], ['to Irricana and Wimborne', 'to Calgary'], 'Calgary – Irricana – Cosway – Wimborne', '143', cols=['M629', 'M630']),
  L('cp_132', ['ab_cp_t132a.csv', 'ab_cp_t132b.csv'], ['to Bassano and Irricana', 'to Empress'], 'Empress – Bassano – Standard – Irricana', '132'),
