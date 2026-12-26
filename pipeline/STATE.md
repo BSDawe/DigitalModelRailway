@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 25 December 2026 (Version 519). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 520). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -478,6 +478,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 520: the Nickel Plate into Grand Crossing and the Monon Dyer - State Line on Brendan's traces.
 - 519: Puerto Rico (arpr_build): the American Railroad of Porto Rico and the Ponce & Guayama.
 - 518: the C. & O., Pere Marquette and their boats in yellow with dark blue lettering (was too close to the B. & O.).
 - 517: the Chesapeake & Ohio with the Pere Marquette District (co_build), its Lake Michigan car ferries and Norfolk steamer (co_ferry_build), the Buffalo Creek & Gauley and Campbell's Creek; boxcars back on every mixed train (known by the "M" number).

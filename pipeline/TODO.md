@@ -47,11 +47,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   run in and back (88); 3 trains stop there and may have backed (188); 4 real or probably real (132; Rycroft is real). Sketched curves are guides; cyan is the map's track. When traces come back: put them on file, add the curve to tools/track_tidy_extra.json, strike the pin here. Doubtful long runs
   in and back kept for now: Kennewick 1.65 km, Prinham, St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
-- [ ] Nickel Plate: 95th Street - Grand Crossing, Chicago (3 miles, dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
   El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
 - [ ] Erie: the Chicago & Western Indiana from State Line by Pullman Junction to 81st Street (drawn beside the Nickel Plate, then straight); Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
-- [ ] Monon: Dyer - Hammond - State Line (straight), New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
+- [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: Norwood - Winton Place; the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).

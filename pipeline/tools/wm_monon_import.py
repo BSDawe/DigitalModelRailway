@@ -27,8 +27,11 @@ M = kmz(sys.argv[2], ['Rennselaer IN to Dyer IN', 'Monticello IN to Rensselaer I
     'Cloverdale IN to Ellettsville IN', 'Bloomington to Hunters', 'Bloomington IN to Bedford IN', 'new alignment Quarry Jct to Harrodsburg', 'Bedford IN to Salem IN', 'New Albany IN to Salem IN', 'Orleans to French Lick'], 'monon')
 E = load('erie/erie_links.geojson'); cwi = [f for f in E if f['properties']['own'] == 'cwi']
 for f in cwi: M.append(feat(f['properties']['name'], 'est:cwi' if f['properties'].get('est') else 'cwi', f['geometry']['coordinates']))
-state = next(f for f in cwi if 'State Line - Pullman' in f['properties']['name'])['geometry']['coordinates'][0]
-M.append(feat('Dyer - Hammond - State Line (straight, Claude)', 'est:monon', [M[0]['geometry']['coordinates'][-1], [-87.5193, 41.55], [-87.5196, 41.605], state]))
+J = load('shortlines/monon_dyer_state_line_brendan.geojson')[0]['geometry']['coordinates']      # Brendan's trace, 26 Dec 2026
+w = next(f for f in cwi if 'State Line - Pullman' in f['properties']['name'])['geometry']['coordinates']; k = min(range(len(w)), key=lambda i: D(w[i], J[-1]))
+while D(w[k], J[-1]) < 200 or w[k][1] < J[-1][1]: k += 1
+next(f for f in M if 'State Line - Pullman' in f['properties']['name'])['geometry']['coordinates'] = w[k:]      # the C. & W. I. from the join only: the Monon has its own track beside it before that
+M.append(feat('Dyer - Hammond - State Line (Brendan)', 'monon', J)); M.append(feat('State Line, on to the C. & W. I. (join, Claude)', 'monon', [J[-1], w[k]])); print('join', round(D(w[k], J[-1])), 'm')
 nyc = next(f['geometry']['coordinates'] for f in load('nyc/nyc_mw.geojson') if f['properties'].get('name') == 'Indiapolis IN to IN/OH State Line')
 M.append(feat('Massachusetts Avenue - Indianapolis Union Station (New York Central)', 'nyc', [[-86.15989, 39.762092]] + cut(nyc, (-86.15854, 39.76205), (-86.14018, 39.78))))
 M.append(feat('New Albany - Louisville Union Station by the K. & I. Bridge and the south side of the city, the printed 6.6 miles (Claude)', 'est:monon', [M[12]['geometry']['coordinates'][-1], [-85.8035, 38.2815], [-85.8015, 38.2722], [-85.7990, 38.2660], [-85.7990, 38.2370], [-85.7950, 38.2325], [-85.7740, 38.2310], [-85.7690, 38.2350], [-85.769, 38.247]]))

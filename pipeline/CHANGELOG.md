@@ -5425,3 +5425,13 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 - Ponce station at Brendan's point (18 0 23.38 N, 66 36 57.24 W); the P. & G. trains are run into it. Other stations by town and printed kilometre (Claude); Santurce is approximate. Nos. 21 and 22 call at San German on the loop north of the town.
 - Not drawn: Boqueron (km 222, no train timed there), the Northern Porto Rico (Carmen - Dorado, no times), sugar and military track.
 - A view of Puerto Rico; the planner knows its state and Atlantic time.
+
+## Version 520
+
+26 December 2026 (Brendan's traces).
+
+- Nickel Plate: 95th Street - Grand Crossing, Chicago, on Brendan's trace (traces/nkp/chicago_access_brendan.geojson), no longer dashed. Chicago - Buffalo now measures the printed 523.8 miles.
+- Monon: Dyer - Hammond - State Line on Brendan's trace (traces/shortlines/monon_dyer_state_line_brendan.geojson) in place of straight lines; a short join at State Line on to the Chicago & Western Indiana (which is still dashed from there to 81st Street). The branch to the north-west at the end of his first piece (41.5436 to 41.5463) is not used.
+- The Louisville trains no longer draw Monon gold over the C. & W. I., nor the Erie its green (parallel.py GUEST).
+- Red Deer: Brendan's corrected traces filed (traces/red_deer/), not built.
+- co_build changes only its own rows of the feed's routes.txt (it rewrote the whole file, which put the header out of place when an earlier step was rebuilt).

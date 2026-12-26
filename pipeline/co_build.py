@@ -28,7 +28,6 @@ if __name__ == '__main__':
         with open(ap, 'a', newline='') as fh:
             for r, (_k, _l, a, _c, nm, u) in R.items():
                 if not any(x[0] == a for x in rows): csv.writer(fh).writerow([a, nm, u, 'America/Vancouver', 'en', ''])
-        rp = os.path.join(HERE, 'gtfs', 'routes.txt'); rows = list(csv.reader(open(rp)))      # dark blue lettering on the yellow (Brendan, 25 Dec 2026)
-        for r in rows:
-            if re.match(r'CO_\d', r[0]): r[6 if r[5] == 'E8B400' else 7] = '16265C'
-        with open(rp, 'w', newline='') as fh: csv.writer(fh, lineterminator='\n').writerows(rows)
+        rp = os.path.join(HERE, 'gtfs', 'routes.txt')      # dark blue lettering on the yellow (Brendan, 25 Dec 2026); only this step's own rows may change, byte for byte
+        with open(rp, newline='') as fh: T = fh.read()
+        with open(rp, 'w', newline='') as fh: fh.write(re.sub(r'(?m)^(CO_\d.*),E8B400,FFFFFF,', r'\1,E8B400,16265C,', T))
