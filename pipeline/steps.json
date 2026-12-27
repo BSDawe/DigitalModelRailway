@@ -2135,6 +2135,25 @@
       "input_globs": [
         "timetables_arpr/*.csv"
       ]
+    },
+    {
+      "name": "drg_build",
+      "script": "drg_build.py",
+      "needs": [
+        "atsf_build",
+        "ri_build",
+        "up_build",
+        "sp_build"
+      ],
+      "inputs": [
+        "traces/drg/drg.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "places/us/us_cities.csv"
+      ],
+      "input_globs": [
+        "timetables_drg/*.csv"
+      ]
     }
   ]
 }

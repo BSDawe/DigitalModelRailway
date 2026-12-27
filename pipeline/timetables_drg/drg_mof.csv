@@ -1,0 +1,29 @@
+# Denver & Rio Grande Western, Denver - Salt Lake City by the Moffat Tunnel (Table 2) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No5 num=5 dir=down days="daily" kind=passenger name="Exposition Flyer" note="Exposition Flyer, Rio Grande No. 5 (Official Guide, May 1948; Mountain time). With the Burlington and the Western Pacific, Chicago - Oakland Pier."
+#train col=No7 num=7 dir=down days="daily" kind=passenger name="Prospector" note="Prospector, Rio Grande No. 7 (Official Guide, May 1948; Mountain time)."
+#train col=No19 num=19 dir=down days="daily" kind=passenger name="Mountaineer" note="Mountaineer, Rio Grande No. 19 (Official Guide, May 1948; Mountain time)."
+#train col=No6 num=6 dir=up days="daily" kind=passenger name="Exposition Flyer" note="Exposition Flyer, Rio Grande No. 6 (Official Guide, May 1948; Mountain time). With the Western Pacific and the Burlington, Oakland Pier - Chicago."
+#train col=No8 num=8 dir=up days="daily" kind=passenger name="Prospector" note="Prospector, Rio Grande No. 8 (Official Guide, May 1948; Mountain time)."
+#train col=No20 num=20 dir=up days="daily" kind=passenger name="Mountaineer" note="Mountaineer, Rio Grande No. 20 (Official Guide, May 1948; Mountain time)."
+mile,station,principal,prov,tz,No5,No7,No19,No6,No8,No20
+0,"Denver, Colo.",1,CO,M,lv 2.00p,lv 5.30p,lv 8.05p,ar 11.50a,ar 8.15a,ar 7.20a
+129.3,"Bond (Orestod), Colo.",1,CO,M,ar 6.50p / lv 7.00p,ar 9.50p / lv 9.57p,ar 12.57a / lv 1.12a,ar 7.08a / lv 7.18a,ar 3.43a / lv 3.50a,ar 2.23a / lv 2.33a
+134.9,"Glen, Colo.",0,CO,M,,,f1.21a,,,f2.08a
+144.6,"Burns, Colo.",0,CO,M,,,1.36a,,,1.53a
+148.8,"Sylvan, Colo.",0,CO,M,,,f1.44a,,,f1.44a
+157.7,"Sweetwater, Colo.",0,CO,M,,,f1.59a,,,f1.18a
+166.8,"Dotsero, Colo.",0,CO,M,,,2.16a,,,12.55a
+175.4,"Shoshone, Colo.",0,CO,M,,,f2.36a,,,f12.35a
+185,"Glenwood Springs, Colo.",1,CO,M,8.30p,11.22p,3.10a,5.35a,2.06a,12.10a
+197.6,"New Castle, Colo.",1,CO,M,,,3.55a,,,11.27p
+204.4,"Silt, Colo.",0,CO,M,,,4.10a,,,11.10p
+211.5,"Rifle, Colo.",1,CO,M,,,4.35a,,,10.55p
+228.9,"Grand Valley, Colo.",1,CO,M,,,5.05a,,,10.16p
+241.5,"De Beque, Colo.",1,CO,M,,,5.23a,,,9.52p
+261.9,"Palisade, Colo.",1,CO,M,,,6.10a,,,9.17p
+267.4,"Clifton, Colo.",0,CO,M,,,6.25a,,,9.02p
+274.5,"Grand Junction, Colo.",1,CO,M,ar 10.50p / lv 11.00p,ar 1.10a / lv 1.20a,ar 6.40a,ar 3.25a / lv 3.35a,ar 12.05a / lv 12.15a,lv 8.50p
+444,"Price, Utah",1,UT,M,,4.37a,,,8.49p,
+451.4,"Helper, Utah",1,UT,M,3.45a,4.57a,,11.30p,8.37p,
+526.1,"Provo, Utah",1,UT,M,6.21a,7.19a,,8.56p,6.22p,
+570,"Salt Lake City, Utah",1,UT,M,ar 7.25a,ar 8.15a,,lv 8.00p,lv 5.30p,

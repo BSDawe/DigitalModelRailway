@@ -1,0 +1,11 @@
+# Denver & Rio Grande Western, Durango - Silverton, narrow gauge (Table 3) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No461 num=461 dir=down days="Thu" kind=mixed note="Rio Grande No. 461 (Official Guide, May 1948; Mountain time). Thursdays only; narrow gauge (3 ft.)."
+#train col=No462 num=462 dir=up days="Thu" kind=mixed note="Rio Grande No. 462 (Official Guide, May 1948; Mountain time). Thursdays only; narrow gauge (3 ft.)."
+mile,station,principal,prov,tz,No461,No462
+446.7,"Durango, Colo.",1,CO,M,lv 9.15a,ar 4.35p
+455.9,"Trimble, Colo.",0,CO,M,f9.50a,f4.01p
+457.7,"Hermosa, Colo.",0,CO,M,9.57a,3.54p
+464.3,"Rockwood, Colo.",0,CO,M,10.26a,3.28p
+477.5,"Needleton, Colo.",0,CO,M,f11.40a,f2.10p
+485.7,"Elk Park, Colo.",0,CO,M,f12.14p,f1.40p
+491.9,"Silverton, Colo.",1,CO,M,ar 12.40p,lv 1.15p

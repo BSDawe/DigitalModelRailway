@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 539). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 540). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -153,6 +153,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `atsf_build` | atsf_001 - (the Santa Fe, G.C.&S.F., P.&S.F., and the Ferrocarril Kansas City, México y Oriente) | nkp_build, up_build, sp_build, milw_build, ssw_build, on_build | timetables_atsf/atsf_*.csv, specs.json. In order: tables as printed tools/atsf_gen/t*.txt (form: FORMAT.md; `python3 tools/atsf_gen/gen.py FILE` checks one), gen.py, make_lines.py (points, shared ids, names: points.json), `python3 -W ignore tools/atsf_lines.py`; track atsf_track.py, traces/atsf/ (tools/atsf_import.py, atsf_hosts.py), traces/kcmo/ (tools/kcmo_import.py). Needs `pip install geonamescache` to lay the lines, not to build |
 | `co_build` | co_001 - co_064 (the Chesapeake & Ohio and its Pere Marquette District) | atsf_build, bo_build, nw_build, prr_build, wab_build, nyc_build, ic_build, on_build | timetables_co/co_*.csv, specs.json. In order: tools/co_import.py (KMZs, by hand), tools/co_hosts.py (links and other railways' track), tools/co_gen/gen.py (tables t*.txt), tools/co_gen/make_lines.py (points.json), tools/co_lines.py; then this step |
 | `ri_build` | ri_001 - ri_059 (the Rock Island and the Burlington-Rock Island) | atsf_build, bo_build, tpw_build, ic_build, ssw_build, milw_build, up_build, sp_build, nyc_build, on_build | timetables_ri/ri_*.csv, specs.json. In order: tools/ri_import.py (KMZ), ri_hosts.py (other railways' track, links), ri_gen/gen.py (tables by train), ri_gen/make_lines.py (points.json), ri_lines.py; track ri_track.py |
+| `drg_build` | drg_ds, dn, rg, mof, crg, mon, ala, ng, sil, mar (Denver & Rio Grande Western); changes atsf_029, adds atsf_029s | atsf_build, ri_build, up_build, sp_build | timetables_drg/*.csv (tools/drg_gen.py: the tables are in the script), traces/drg/drg.geojson (tools/drg_import.py KMZ) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
 | `bo_build` | bo_001 - (the Baltimore & Ohio, Philadelphia west) | cnj_build, prr_build, rdg_build, nyc_build, ic_build, dlw_build | timetables_bo/bo_*.csv, specs.json, written by `python3 -W ignore tools/bo_lines.py` from timetables_bo/src (tools/bo_gen/bo.py; stations: timetables_bo/lines.json); track: bo_track.py, traces/bo/ (tools/bo_import.py, tools/bo_hosts.py, bo_links.geojson). Never run it while a build is reading the CSVs |
@@ -483,6 +484,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 540: the Denver & Rio Grande Western (drg_build, 28 trains) in green; Denver - Pueblo paired track with the Santa Fe; the Exposition Flyer through to the Western Pacific; Denver and Salt Lake City stations at their buildings.
 - 539: Richmond, Va.: Main Street Station on the C. & O. trace, no dashed line; the James River trains back in.
 - 538: Rendcomb Junction, Cincinnati, on Brendan's trace (grade-separated; the N. & W. trains join the Pennsylvania by Clare).
 - 537: the Pennsylvania and the N. & W. over the B. & O. from East Norwood into Cincinnati, on Brendan's traces; Norwood station at his point.

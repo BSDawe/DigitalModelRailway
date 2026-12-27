@@ -143,6 +143,31 @@ def extend(viz):
             done.append(L['key']); break
     return done
 
+# Stations whose earlier point was some hundred metres short of the building: lines that ended there are carried on (V540). Denver: the tracks behind Union Station; Salt Lake City: the Rio Grande depot, 300 South, on the Rio Grande's station track
+STATIONS = {'UP_DENVER_CO': [(-104.994913, 39.757822), (-104.9972, 39.7560), (-105.0005, 39.7535)], 'WP_SALT_LAKE_CITY_UT': [(-111.905513, 40.766894), (-111.90549, 40.76649), (-111.90545, 40.76397), (-111.905443, 40.762647)]}
+STATION_OWN = {'UP_DENVER_CO': 'union', 'WP_SALT_LAKE_CITY_UT': None}          # None: another line draws it (the Rio Grande's)
+def stations(viz):
+    done = []; drawn = set()
+    for L in viz['lines']:
+        for gid, W in STATIONS.items():
+            S = [s for s in L['stations'] if s['gid'] == gid]; r = L['route']
+            if not S or not r or len(r[0]) < 3: continue
+            for end in (0, -1):
+                if _m(r[end], W[0]) > 40: continue
+                n = [0.0]
+                for a, b in zip(W, W[1:]): n.append(n[-1] + _m(a, b))
+                own = STATION_OWN[gid] if gid not in drawn and STATION_OWN[gid] else 'none'; drawn.add(gid); d = round(n[-1], 1)
+                if end: c = r[-1][2]; r += [[p[0], p[1], round(c + x, 1)] for p, x in zip(W[1:], n[1:])]; seg = dict(owner=own, a=c, b=round(c + d, 1)); at = c + d
+                else:
+                    for p in r: p[2] = round(p[2] + d, 1)
+                    for s in L['stations']: s['chain'] = round(s['chain'] + d, 1)
+                    for g in L.get('segments', []): g['a'] = round(g['a'] + d, 1); g['b'] = round(g['b'] + d, 1)
+                    r[:0] = [[p[0], p[1], round(d - x, 1)] for p, x in zip(W[::-1], n[::-1])][:-1]; seg = dict(owner=own, a=0.0, b=d); at = 0.0
+                L.setdefault('segments', []).insert(0, seg)
+                for s in S: s['lon'], s['lat'] = W[-1]; s['chain'] = round(at, 1)
+                done.append(L['key']); break
+    return done
+
 # Washington (Brendan, 23 Dec 2026): one line in, from the B. & O. / Pennsylvania junction (C Tower) to Union Station, for every railway, in the joint colour (the Washington Terminal Company's track, owned by the two).
 # A route may run through the station (the B. & O.'s trains reverse there): each side of it is done.
 WASHINGTON = ('CN_WASHINGTON_UNION_D_C', [(-77.0023, 38.9081), (-77.0026, 38.9073), (-77.0037, 38.9042), (-77.0042, 38.9027), (-77.0044, 38.9019), (-77.0046, 38.9011), (-77.0055, 38.8987), (-77.0058, 38.8983), (-77.006271, 38.897568)])

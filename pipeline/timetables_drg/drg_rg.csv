@@ -1,0 +1,46 @@
+# Denver & Rio Grande Western, Pueblo - Salt Lake City - Ogden by the Royal Gorge (Table 1) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Royal Gorge" note="Royal Gorge, Rio Grande No. 1 (Official Guide, May 1948; Mountain time). Stops ten minutes in the Royal Gorge."
+#train col=No2 num=2 dir=up days="daily" kind=passenger name="Royal Gorge" note="Royal Gorge, Rio Grande No. 2 (Official Guide, May 1948; Mountain time). Stops ten minutes in the Royal Gorge."
+mile,station,principal,prov,tz,No1,No2
+119.4,"Pueblo, Colo.",1,CO,M,lv 12.05p,ar 3.10p
+145.8,"Portland, Colo.",0,CO,M,,f2.33p
+151.9,"Florence, Colo.",1,CO,M,12.52p,2.25p
+160,"Canon City, Colo.",1,CO,M,1.14p,2.13p
+164.8,"Royal Gorge, Colo.",1,CO,M,ar 1.28p / lv 1.38p,ar 1.46p / lv 1.56p
+184.1,"Texas Creek, Colo.",0,CO,M,2.11p,1.10p
+215.1,"Salida, Colo.",1,CO,M,ar 3.00p / lv 3.10p,ar 12.05p / lv 12.20p
+240.3,"Buena Vista, Colo.",1,CO,M,3.53p,11.25a
+271,"Malta, Colo.",1,CO,M,4.53p,10.45a
+281,"Tennessee Pass, Colo.",0,CO,M,5.23p,10.23a
+288.7,"Pando, Colo.",0,CO,M,f5.45p,f9.56a
+302,"Minturn, Colo.",1,CO,M,6.35p,9.20a
+329,"Eagle, Colo.",0,CO,M,7.11p,f8.22a
+360.1,"Glenwood Springs, Colo.",1,CO,M,8.05p,7.30a
+386.6,"Rifle, Colo.",1,CO,M,8.43p,6.45a
+449.6,"Grand Junction, Colo.",1,CO,M,ar 10.05p / lv 10.25p,ar 5.10a / lv 5.25a
+460.5,"Fruita, Colo.",1,CO,M,10.41p,4.43a
+465.6,"Loma, Colo.",0,CO,M,f10.48p,f4.34a
+468.9,"Mack, Colo.",1,CO,M,f10.52p,4.28a
+488.4,"Westwater, Utah",0,UT,M,f11.20p,4.02a
+504.4,"Cisco, Utah",1,UT,M,f11.45p,3.40a
+528.1,"Thompson, Utah",0,UT,M,12.20a,3.10a
+555.2,"Green River, Utah",1,UT,M,1.06a,2.23a
+581.4,"Woodside, Utah",0,UT,M,f1.44a,1.44a
+603.2,"Mounds, Utah",0,UT,M,f2.19a,f1.16a
+619.1,"Price, Utah",1,UT,M,2.44a,12.57a
+626.5,"Helper, Utah",1,UT,M,3.20a,12.35a
+630.3,"Castle Gate, Utah",0,UT,M,,f12.13a
+644.5,"Colton, Utah",0,UT,M,f4.08a,f11.41p
+651.5,"Soldier Summit, Utah",0,UT,M,f4.23a,f11.30p
+661,"Gilluly, Utah",0,UT,M,f4.44a,f11.08p
+680.9,"Thistle, Utah",1,UT,M,5.24a,10.28p
+695.8,"Springville, Utah",1,UT,M,f5.46a,f9.58p
+701.2,"Provo, Utah",1,UT,M,5.58a,9.51p
+734.5,"Midvale, Utah",0,UT,M,f6.38a,
+745.1,"Salt Lake City, Utah",1,UT,M,ar 7.05a / lv 7.35a,ar 8.25p / lv 8.50p
+750.9,"North Salt Lake, Utah",0,UT,M,f7.51a,f8.07p
+760.6,"Farmington, Utah",0,UT,M,f8.07a,f7.51p
+764.4,"Kaysville, Utah",0,UT,M,f8.13a,f7.45p
+767.2,"Layton, Utah",0,UT,M,f8.18a,f7.40p
+770.8,"Clearfield, Utah",0,UT,M,f8.25a,f7.33p
+782,"Ogden, Utah",1,UT,M,ar 8.50a,lv 7.10p

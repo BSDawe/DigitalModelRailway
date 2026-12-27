@@ -214,6 +214,7 @@ def finish(state):
     import track_fixes; print('  track fixes:', track_fixes.apply(viz), 'lines trimmed')
     import track_tidy; print('  track tidy:', track_tidy.apply(viz))           # misleading spurs, unused wye curves, track drawn twice (track_tidy.json, 24 December 2026)
     import terminal_track; print('  terminal track:', len(terminal_track.apply(viz)), 'lines on the hand-traced terminal approaches;', len(terminal_track.extend(viz)), 'carried on to a union station')   # Boston North Station (18 Dec 2026)
+    print('  stations carried on to the building:', len(terminal_track.stations(viz)))      # Denver, Salt Lake City (27 December 2026)
     import parallel; _pr, _pn = parallel.apply(viz); print(f"  parallel railways: {sum(_pr.values()) / 1000:.0f} km drawn again ({', '.join(f'{x} beside {y} {m / 1000:.0f}' for (x, y), m in sorted(_pr.items(), key=lambda q: -q[1])[:8])}); {_pn} lines moved aside")   # (Brendan, 22 December 2026)
     print('  Washington Union Station, one line in:', len(terminal_track.washington(viz)))
     print('  junctions closed up:', track_tidy.join(viz))

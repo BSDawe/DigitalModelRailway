@@ -5585,3 +5585,13 @@ Pennsylvania's main line by Norwood station, and the leg from Hamilton. Norwood 
 ## Version 539
 
 27 December 2026 (Brendan). Richmond, Va.: the dashed line from Main Street Station towards Fulton is gone. It was Claude's, and not needed: the C. & O. KMZ has the curve from the station onto the James River viaduct and on to the Newport News line. Both Richmond links are out of tools/co_hosts.py and co_links.geojson, and the station is on the traced track. The James River Line has no track straight into the station (Brendan): its trains run past the junction, about 330 m along the viaduct (the distance is Claude's), and back in (a relay for co_005 in track_tidy.json); they had been cutting across.
+
+## Version 540
+
+27 December 2026 (Brendan's images of pages 769 - 771 and Mississippi Rails KMZ). The Denver & Rio Grande Western (drg_build, 10 lines, 28 trains): Table 1 (the Royal Gorge route: Nos. 1, 2, 3, 4, 15, 16), Table 2 (the Moffat Tunnel route: the Exposition Flyer 5 / 6, the Prospector 7 / 8, the Mountaineer 19 / 20,
+on to Montrose as 320 / 319), Table 3 (115 / 116 to Alamosa, the narrow gauge 215 / 216 to Durango and the Thursday mixed 461 / 462 to Silverton), Table 4 (Denver - Craig, 9 / 10 daily, 23 / 24 three times a week), Table 27 (Salt Lake City - Marysvale, 11 / 12). The other tables are Rio Grande
+Trailways buses or freight service only. Stops shown by a letter without a time (for certain passengers) are not entered. All on track; traced against printed miles: Craig 231.0 / 231.0, Marysvale 196.4 / 196.4, Salt Lake City by Moffat 566.5 / 570.0, Durango 326.6 / 327.3.
+The Exposition Flyer runs through Chicago - Oakland Pier (Brendan): Rio Grande 5 - Western Pacific 39, 40 - 6, from and to Chicago; the Burlington east of Denver is not on the map yet.
+Denver - Pueblo: the paired track of the Rio Grande and the Santa Fe, southbound trains on the western line, northbound on the eastern. Both railways' tables print whose station each direction uses, and the letters agree with it at every place. The Santa Fe's trains are on the same two tracks now (atsf_029, atsf_029s).
+Denver Union Station moved some 660 m to the tracks behind the building, the lines that ended short of it carried on (terminal_track.STATIONS); the same at Salt Lake City, the Rio Grande depot (490 m), for the Western Pacific. The old line by Thistle (landslide, 1983) and by Swallows (Pueblo Reservoir, 1970s).
+Dashed (Claude's): Denver Union Station - the Moffat line (0.5 mile), Salt Lake City north of the depot (0.5 mile). Colour, green: Claude's pick, the railway's gold being the Union Pacific's here.

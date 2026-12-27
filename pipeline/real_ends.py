@@ -4,8 +4,10 @@ selected ("Vancouver to Montreal", then "on this map: Vancouver – Wainwright")
 Applied by build.py when the page and feed are put together (finish)."""
 import csv, io
 
+BEYOND = {'DRG-5', 'DRG-6'}      # chains whose end is a railway not on the map yet: the end in REAL is kept
 # trip id -> (real origin or None, real destination or None); None = the end on the map is the real one
 REAL = {
+    'DRG-5': ('Chicago', None), 'DRG-6': (None, 'Chicago'),      # the Exposition Flyer; the Burlington, Chicago - Denver, is not on the map yet (Brendan, 27 Dec 2026)
     'CN-1': ('Montreal', None), 'CN-2': (None, 'Montreal'),
     'CN-3': ('Toronto', None), 'CN-4': (None, 'Toronto'),
     'CN-5': ('Winnipeg', None), 'CN-6': (None, 'Winnipeg'),
@@ -106,7 +108,9 @@ NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'W
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('561', '62', 'Manly'), ('61', '562', 'Manly'), ('48', '44', 'Union Station, Tucumcari'),      # the Rock Island's Zephyr Rocket, columns 561-62 and 61-562 (V533)
+NUM_JOINS = {('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
+             ('5', '39', 'Salt Lake City'), ('40', '6', 'Salt Lake City'),      # the Exposition Flyer, Chicago - Oakland Pier: Burlington, Rio Grande, Western Pacific (Brendan, 27 Dec 2026)
+             ('561', '62', 'Manly'), ('61', '562', 'Manly'), ('48', '44', 'Union Station, Tucumcari'),      # the Rock Island's Zephyr Rocket, columns 561-62 and 61-562 (V533)
              ('3', '103', 'D. B. Tower'), ('104', '4', 'D. B. Tower'), ('36', '55', 'Hellier'), ('55', '36', 'Marrowbone'), ('114', '123', 'W. Va. No. 2'), ('123', '114', 'Cherokee'), ('141', '113', 'Red Warrior'), ('113', '122', 'Cherokee'), ('122', '113', 'Decota'), ('118', '125', 'Decota'), ('125', '118', 'Cherokee'),
              ('114', '142', 'Kayford'), ('118', '144', 'Kayford'), ('143', '142', 'Jarrolds'), ('145', '144', 'Jarrolds'), ('142', '131', 'Ameagle'), ('144', '133', 'Ameagle'), ('130', '141', 'Ameagle'), ('54', '55', 'West Gilbert'),      # the Chesapeake & Ohio's mine-branch trains, renumbered where they turn (V517)
              *((a, b, 'Youngstown') for a, b in (('21', '623'), ('79', '679'), ('85', '685'), ('87', '687'), ('624', '22'), ('626', '26'), ('686', '86'), ('688', '88'))),
@@ -131,7 +135,7 @@ NUM_JOINS = {('561', '62', 'Manly'), ('61', '562', 'Manly'), ('48', '44', 'Union
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -229,8 +233,8 @@ def _spread(viz, extra):
         f0, l0 = first(*chain[0]), last(*chain[-1])
         import re as _re
         def _past(n): m = _re.search(r'to ([^)]+)\)$', n); return m.group(1) if m else n      # 'International Boundary (..., to Port Huron, Mich.)'
-        F = (chain[0][1].get('from') or _past(f0)) if f0.startswith('International Boundary') else f0
-        T = (chain[-1][1].get('to') or _past(l0)) if l0.startswith('International Boundary') else l0
+        F = (chain[0][1].get('from') or _past(f0)) if f0.startswith('International Boundary') or chain[0][1]['id'] in BEYOND else f0
+        T = (chain[-1][1].get('to') or _past(l0)) if l0.startswith('International Boundary') or chain[-1][1]['id'] in BEYOND else l0
         nm = next((q.get('name') for _, q in chain if _nm(q)), None)
         for QL, q in chain:
             if q['id'] in done: continue                                                         # the main train keeps its own ends

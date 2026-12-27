@@ -1,0 +1,15 @@
+# Denver & Rio Grande Western, Pueblo - Denver, northbound (Table 1; Monument, No. 16, from Table 3) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No2 num=2 dir=up days="daily" kind=passenger name="Royal Gorge" note="Royal Gorge, Rio Grande No. 2 (Official Guide, May 1948; Mountain time). Stops ten minutes in the Royal Gorge."
+#train col=No4 num=4 dir=up days="daily" kind=passenger note="Rio Grande No. 4 (Official Guide, May 1948; Mountain time)."
+#train col=No16 num=16 dir=up days="daily" kind=passenger note="Rio Grande No. 16 (Official Guide, May 1948; Mountain time)."
+mile,station,principal,prov,tz,No2,No4,No16
+0,"Denver, Colo.",1,CO,M,ar 6.30p,ar 9.25a,ar 7.15a
+10.3,"Littleton (Santa Fe), Colo.",1,CO,M,6.08p,,f6.50a
+24.5,"Sedalia (Santa Fe), Colo.",0,CO,M,,,f6.28a
+32.5,"Castle Rock, Colo.",1,CO,M,,,6.17a
+43,"Larkspur, Colo.",0,CO,M,,,6.01a
+51.9,"Palmer Lake, Colo.",1,CO,M,,,f5.47a
+55.9,"Monument (Santa Fe), Colo.",0,CO,M,,,f5.40a
+74.9,"Colorado Springs (Santa Fe), Colo.",1,CO,M,ar 4.30p / lv 4.35p,7.45a,ar 5.00a / lv 5.05a
+87.9,"Fountain, Colo.",0,CO,M,,,4.38a
+119.4,"Pueblo, Colo.",1,CO,M,lv 3.30p,lv 6.55a,lv 3.50a

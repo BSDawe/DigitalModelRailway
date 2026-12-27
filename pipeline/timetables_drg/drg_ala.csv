@@ -1,0 +1,25 @@
+# Denver & Rio Grande Western, Pueblo - Alamosa (Table 3) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No115 num=115 dir=down days="daily" kind=passenger note="Rio Grande No. 115 (Official Guide, May 1948; Mountain time)."
+#train col=No116 num=116 dir=up days="daily" kind=passenger note="Rio Grande No. 116 (Official Guide, May 1948; Mountain time)."
+mile,station,principal,prov,tz,No115,No116
+119.4,"Pueblo, Colo.",1,CO,M,lv 11.25p,ar 2.45a
+121.4,"Minnequa, Colo.",0,CO,M,f11.37p,f2.15a
+122.9,"Southern Junction, Colo.",0,CO,M,,
+133.6,"Marnel, Colo.",0,CO,M,f11.58p,f1.52a
+142,"Cedarwood, Colo.",0,CO,M,f12.13a,f1.39a
+149.6,"Mustang, Colo.",0,CO,M,f12.25a,f1.25a
+153.4,"Lascar, Colo.",0,CO,M,f12.32a,f1.17a
+164.2,"Sandy, Colo.",0,CO,M,f12.50a,f12.57a
+170.4,"Walsenburg, Colo.",1,CO,M,1.00a,12.45a
+185.5,"La Veta, Colo.",1,CO,M,1.45a,12.15a
+190.1,"Francisco, Colo.",0,CO,M,f2.01a,f12.01a
+191.4,"Occidental, Colo.",0,CO,M,f2.07a,f11.56p
+197.1,"Codo, Colo.",0,CO,M,f2.27a,f11.37p
+202.4,"Fir (La Veta Pass), Colo.",0,CO,M,2.45a,11.19p
+209.8,"Sierra, Colo.",0,CO,M,f3.07a,f10.52p
+216.3,"Mortimer, Colo.",0,CO,M,f3.23a,f10.35p
+222.9,"Fort Garland, Colo.",1,CO,M,3.40a,10.23p
+227.6,"Blanca, Colo.",1,CO,M,3.55a,10.13p
+235,"Baldy, Colo.",0,CO,M,f4.12a,f10.00p
+243.7,"Hays, Colo.",0,CO,M,f4.32a,f9.47p
+246.9,"Alamosa, Colo.",1,CO,M,ar 4.45a,lv 9.40p

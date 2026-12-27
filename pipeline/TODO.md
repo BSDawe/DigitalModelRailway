@@ -13,6 +13,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
+- [ ] Rio Grande (V540): traces wanted, Denver Union Station - the Moffat line (0.5 mile) and Salt Lake City north of the depot (0.5 mile). Station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick. When the Burlington comes in: the Exposition Flyer on to Chicago (real_ends BEYOND, NUM_JOINS).
 - [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou to Union Station (1.6 miles) and at Belt Junction (0.5); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
   Station points to confirm: Rock Island's own at Colorado Springs, Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 

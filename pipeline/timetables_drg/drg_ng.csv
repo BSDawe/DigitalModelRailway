@@ -1,0 +1,36 @@
+# Denver & Rio Grande Western, Alamosa - Durango, narrow gauge (Table 3) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No215 num=215 dir=down days="daily" kind=passenger note="Rio Grande No. 215 (Official Guide, May 1948; Mountain time). Narrow gauge (3 ft.)."
+#train col=No216 num=216 dir=up days="daily" kind=passenger note="Rio Grande No. 216 (Official Guide, May 1948; Mountain time). Narrow gauge (3 ft.)."
+mile,station,principal,prov,tz,No215,No216
+246.9,"Alamosa, Colo.",1,CO,M,lv 7.00a,ar 8.30p
+252.2,"Henry, Colo.",0,CO,M,f7.10a,f8.19p
+255.1,"Estrella, Colo.",0,CO,M,f7.15a,f8.14p
+261.4,"La Jara, Colo.",1,CO,M,7.30a,7.59p
+264.5,"Bountiful, Colo.",0,CO,M,f7.37a,f7.49p
+268.5,"Romeo, Colo.",1,CO,M,7.45a,7.42p
+275.5,"Antonito, Colo.",1,CO,M,8.05a,7.25p
+286,"Lava, N. Mex.",0,NM,M,f8.31a,f6.55p
+294.6,"Big Horn, N. Mex.",0,NM,M,f8.52a,f6.35p
+301.3,"Sublette, N. Mex.",0,NM,M,f9.09a,f6.15p
+305.7,"Toltec, N. Mex.",0,NM,M,9.22a,6.01p
+313.6,"Osier, Colo.",0,CO,M,f9.45a,f5.35p
+317.3,"Los Pinos, Colo.",0,CO,M,f10.03a,f5.18p
+325.8,"Cumbres, Colo.",0,CO,M,10.20a,5.02p
+330.7,"Cresco, N. Mex.",0,NM,M,f10.39a,f4.39p
+335.2,"Lobato, N. Mex.",0,NM,M,f10.56a,f4.19p
+339.3,"Chama, N. Mex.",1,NM,M,11.15a,4.05p
+344.4,"Willow Creek, N. Mex.",0,NM,M,f11.26a,f3.44p
+358.7,"Monero, N. Mex.",0,NM,M,f11.59a,f3.04p
+362.2,"Amargo, N. Mex.",0,NM,M,f12.10p,f2.53p
+364.8,"Lumberton, N. Mex.",0,NM,M,12.18p,2.47p
+368.6,"Dulce, N. Mex.",0,NM,M,12.27p,2.36p
+372.9,"Navajo, N. Mex.",0,NM,M,f12.40p,f2.23p
+381.9,"Juanita, Colo.",0,CO,M,f1.03p,f1.59p
+385.6,"Gato, Colo.",0,CO,M,1.21p,1.49p
+390.4,"Carracas, Colo.",0,CO,M,f1.35p,f1.35p
+398.8,"Arboles, Colo.",0,CO,M,1.56p,1.13p
+405.9,"Allison, Colo.",0,CO,M,f2.15p,f12.56p
+414.1,"La Boca, Colo.",0,CO,M,f2.35p,f12.37p
+420.9,"Ignacio, Colo.",1,CO,M,2.53p,12.22p
+432.5,"Florida, Colo.",0,CO,M,f3.23p,f11.53a
+446.7,"Durango, Colo.",1,CO,M,ar 4.09p,lv 11.15a

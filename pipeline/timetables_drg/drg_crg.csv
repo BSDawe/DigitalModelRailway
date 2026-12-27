@@ -1,0 +1,46 @@
+# Denver & Rio Grande Western, Denver - Craig (Table 4) (Official Guide, May 1948; Brendan's images, 27 Dec 2026). Mountain time. Written by tools/drg_gen.py: change it there.
+#train col=No9 num=9 dir=down days="daily" kind=passenger note="Rio Grande No. 9 (Official Guide, May 1948; Mountain time)."
+#train col=No23 num=23 dir=down days="Mon,Wed,Fri" kind=passenger note="Rio Grande No. 23 (Official Guide, May 1948; Mountain time)."
+#train col=No10 num=10 dir=up days="daily" kind=passenger note="Rio Grande No. 10 (Official Guide, May 1948; Mountain time)."
+#train col=No24 num=24 dir=up days="Tue,Thu,Sat" kind=passenger note="Rio Grande No. 24 (Official Guide, May 1948; Mountain time)."
+mile,station,principal,prov,tz,No9,No23,No10,No24
+0,"Denver, Colo.",1,CO,M,lv 8.50a,lv 8.20p,ar 2.55p,ar 6.20a
+4,"Zuni, Colo.",0,CO,M,f9.03a,f8.38p,f2.38p,
+7,"Ralston, Colo.",0,CO,M,f9.08a,,f2.34p,
+12,"Leyden Junction, Colo.",0,CO,M,f9.18a,,f2.27p,
+24,"Plainview, Colo.",0,CO,M,f9.48a,f9.35p,f1.56p,4.55a
+31,"Crescent, Colo.",0,CO,M,f10.05a,,f1.38p,
+37,"Pine Cliff, Colo.",0,CO,M,10.25a,10.19p,1.22p,4.12a
+42,"Rollinsville, Colo.",0,CO,M,10.38a,10.33p,1.10p,3.57a
+47,"Tolland, Colo.",0,CO,M,f10.50a,f10.48p,f1.00p,f3.45a
+50,"East Portal, Colo.",0,CO,M,10.57a,10.56p,12.54p,3.35a
+57,"Winter Park, Colo.",0,CO,M,11.12a,11.16p,12.38p,3.15a
+62,"Fraser, Colo.",0,CO,M,11.24a,11.32p,12.24p,2.50a
+66,"Tabernash, Colo.",0,CO,M,11.32a,11.40p,12.16p,2.40a
+76,"Granby, Colo.",0,CO,M,11.55a,12.06a,11.55a,2.10a
+80,"Drowsy Water, Colo.",0,CO,M,f11.58a,,f11.43a,
+86,"Hot Sulphur Springs, Colo.",0,CO,M,12.07p,12.30a,11.35a,1.35a
+91,"Parshall, Colo.",0,CO,M,12.17p,,11.21a,
+103,"Kremmling, Colo.",1,CO,M,12.36p,1.21a,11.05a,12.55a
+106,"Gore, Colo.",0,CO,M,f12.39p,,f10.58a,
+117,"Radium, Colo.",0,CO,M,1.05p,f2.00a,10.32a,f12.20a
+126,"State Bridge, Colo.",0,CO,M,f1.21p,,f10.15a,
+129,"Bond (Orestod), Colo.",1,CO,M,1.29p,2.35a,10.10a,11.50p
+134,"McCoy, Colo.",0,CO,M,1.44p,f2.53a,9.51a,f11.20p
+143,"Volcano, Colo.",0,CO,M,f2.07p,,f9.29a,
+150,"Egeria, Colo.",0,CO,M,f2.27p,,f9.09a,
+153,"Toponas, Colo.",0,CO,M,2.32p,f3.51a,9.04a,f10.23p
+162,"Yampa, Colo.",0,CO,M,2.51p,4.13a,8.50a,10.00p
+168,"Phippsburg, Colo.",0,CO,M,3.10p,4.45a,8.35a,9.35p
+171,"Oak Creek, Colo.",0,CO,M,3.25p,5.05a,8.20a,9.18p
+172,"Oak Hills, Colo.",0,CO,M,f3.27p,f5.07a,f8.18a,f9.17p
+175,"Haybro, Colo.",0,CO,M,3.34p,5.16a,8.11a,f9.10p
+184,"Sidney, Colo.",0,CO,M,f3.48p,f5.30a,f7.56a,f8.53p
+191,"Steamboat Springs, Colo.",1,CO,M,4.13p,6.01a,7.45a,8.40p
+198,"Brookston, Colo.",0,CO,M,f4.21p,f6.11a,f7.28a,f8.18p
+201,"Milner, Colo.",0,CO,M,4.26p,6.19a,7.23a,f8.12p
+206,"Bear River, Colo.",0,CO,M,f4.34p,f6.29a,f7.15a,f8.02p
+208,"Mt. Harris, Colo.",0,CO,M,4.42p,6.40a,7.12a,7.58p
+215,"Hayden, Colo.",1,CO,M,4.55p,7.00a,7.00a,7.43p
+219,"Cary Ranch, Colo.",0,CO,M,f5.03p,f7.10a,f6.50a,f7.34p
+231,"Craig, Colo.",1,CO,M,ar 5.40p,ar 7.45a,lv 6.30a,lv 7.15p

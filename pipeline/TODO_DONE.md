@@ -117,6 +117,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville): freight service only, so not drawn.
 - East Broad Top, Mount Union: its own station, as on the map.
 
+### Done in Version 540 (27 December 2026)
+- [x] The Denver & Rio Grande Western.
+
 ### Done in Version 539 (27 December 2026)
 - [x] Richmond, Va.: dashed line at Main Street Station; James River trains back in (Brendan).
 
