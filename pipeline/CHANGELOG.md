@@ -5519,3 +5519,7 @@ railways seated interstate passengers in Maryland in 1948 (accounts speak of the
   over the N. & W. No. 3 at Bud: "f1200 Noon" cannot be (3.3 miles in 2 minutes), 12.08 p.m. estimated.
 - Electrified Roanoke - Mullens (Brendan).
 - Colours (magenta, teal) are Claude's.
+
+## Version 531
+
+26 December 2026 (Brendan). The Virginian in gloss black with a bright yellow stripe (it was teal): along the cars, as dashes on the track, unbroken where it is electric. In dark mode the black turns to near-white, as the locomotives do.

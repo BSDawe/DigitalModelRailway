@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 _P = '+proj=lcc +lat_1=38 +lat_2=45 +lon_0=-121 +lat_0=41 +datum=WGS84 +units=m +no_defs'
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
-R = {'vgn': ('VG', 'Virginian', 'VGN', '1F6F78', 'Virginian Railway', 'https://en.wikipedia.org/wiki/Virginian_Railway', 'VA'),   # teal: Claude's pick
+R = {'vgn': ('VG', 'Virginian', 'VGN', '0B0C10', 'Virginian Railway', 'https://en.wikipedia.org/wiki/Virginian_Railway', 'VA'),   # gloss black, a bright yellow stripe (Brendan, 26 Dec 2026)
      'tc': ('TC', 'Tennessee Central', 'TC', '8E2F6E', 'Tennessee Central Railway', 'https://en.wikipedia.org/wiki/Tennessee_Central_Railway', 'TN'),   # magenta: Claude's pick
      'ebt': ('EB', 'East Broad Top', 'EBT', '2F6B3C', 'East Broad Top Railroad & Coal Company', 'https://en.wikipedia.org/wiki/East_Broad_Top_Railroad_and_Coal_Company', 'PA'),   # green: Claude's pick; 3 ft. gauge
      'pn': ('PI', 'Piedmont & Northern', 'PN', 'C8621B', 'Piedmont & Northern Railway', 'https://en.wikipedia.org/wiki/Piedmont_and_Northern_Railway', 'SC'),   # an electric interurban; orange: Claude's pick
@@ -277,6 +277,10 @@ if __name__ == '__main__':
         vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp))
         vd['lines'] = [L for L in vd['lines'] if L['key'] not in {S['key'] for S in SPECS}]; open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
         build(SPECS)
+        vd = json.load(open(vp))
+        for L in vd['lines']:
+            if L['key'] in ('vgn', 'vgn_w'): L['livery'] = 'vgn'         # the yellow stripe along the cars
+        open(vp, 'w').write(json.dumps(vd, separators=(',', ':')))
         ap = os.path.join(HERE, 'gtfs', 'agency.txt'); rows = [r for r in csv.reader(open(ap)) if r]
         with open(ap, 'a', newline='') as fh:
             for k, (kind, label, agency, col, full, url, st) in R.items():
