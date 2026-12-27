@@ -676,8 +676,8 @@
 "NYC_ENGLEWOOD_ILL": {
 "name": "Englewood, Ill.",
 "p": [
--87.627013,
-41.779579
+-87.628193,
+41.779824
 ]
 },
 "RI_AUBURN_PARK_IL": {
@@ -1082,8 +1082,8 @@
 "RI_DES_MOINES_IA": {
 "name": "Des Moines, Iowa",
 "p": [
--93.62137,
-41.58385
+-93.621265,
+41.583578
 ]
 },
 "RI_WEST_DES_MOINES_IA": {
@@ -1880,8 +1880,8 @@
 "RI_CARRIE_AVENUE_YARD_MO": {
 "name": "Carrie Avenue Yard, Mo.",
 "p": [
--90.2195,
-38.676
+-90.213499,
+38.685453
 ]
 },
 "RI_LACKLAND_MO": {
@@ -3826,8 +3826,8 @@
 "RI_MELCHER_IA": {
 "name": "Melcher, Iowa",
 "p": [
--93.237857,
-41.220274
+-93.237171,
+41.219118
 ]
 },
 "RI_WILLIAMSON_IA": {
@@ -4267,8 +4267,8 @@
 "SP_DALLAS_UNION_STATION_TX": {
 "name": "Dallas, Tex.",
 "p": [
--96.808996,
-32.775509
+-96.808488,
+32.776038
 ]
 },
 "CP_MINNEAPOLIS": {
@@ -5709,43 +5709,43 @@
 "IC_MEMPHIS_CENTRAL_STATION_TN": {
 "name": "Memphis, Tenn.",
 "p": [
--90.055597,
-35.132453
+-90.059599,
+35.13232
 ]
 },
 "RI_HULBERT_AR": {
 "name": "Hulbert, Ark.",
 "p": [
--90.191142,
-35.129979
+-90.195908,
+35.129059
 ]
 },
 "RI_EDMONDSON_AR": {
 "name": "Edmondson, Ark.",
 "p": [
--90.308638,
-35.107349
+-90.311769,
+35.106746
 ]
 },
 "RI_PROCTOR_AR": {
 "name": "Proctor, Ark.",
 "p": [
--90.36944,
-35.095588
+-90.372607,
+35.094968
 ]
 },
 "RI_HETH_AR": {
 "name": "Heth, Ark.",
 "p": [
--90.496247,
-35.07774
+-90.497826,
+35.077575
 ]
 },
 "RI_WHITMORE_AR": {
 "name": "Whitmore, Ark.",
 "p": [
--90.57026,
-35.069924
+-90.571894,
+35.069749
 ]
 },
 "RI_ROUND_POND_AR": {
@@ -7249,169 +7249,169 @@
 "RI_WAXAHACHIE_TX": {
 "name": "Waxahachie, Tex.",
 "p": [
--96.848,
-32.383
+-96.851713,
+32.383773
 ]
 },
 "RI_REAGOR_SPRINGS_TX": {
 "name": "Reagor Springs, Tex.",
 "p": [
--96.770809,
-32.325153
+-96.766371,
+32.333415
 ]
 },
 "RI_BARDWELL_TX": {
 "name": "Bardwell, Tex.",
 "p": [
--96.6961,
-32.26904
+-96.697451,
+32.26835
 ]
 },
 "RI_EMHOUSE_TX": {
 "name": "Emhouse, Tex.",
 "p": [
--96.571178,
-32.173742
+-96.578748,
+32.165598
 ]
 },
 "RI_CORSICANA_TX": {
 "name": "Corsicana, Tex.",
 "p": [
--96.46887,
-32.09543
+-96.461889,
+32.099468
 ]
 },
 "RI_NAVARRO_TX": {
 "name": "Navarro, Tex.",
 "p": [
--96.385981,
-31.994772
+-96.381953,
+32.003138
 ]
 },
 "RI_STREETMAN_TX": {
 "name": "Streetman, Tex.",
 "p": [
--96.299772,
-31.884592
+-96.32734,
+31.87897
 ]
 },
 "RI_KIRVIN_TX": {
 "name": "Kirvin, Tex.",
 "p": [
--96.328323,
-31.772956
+-96.332152,
+31.768792
 ]
 },
 "RI_TEAGUE_TX": {
 "name": "Teague, Tex.",
 "p": [
--96.28386,
-31.62711
+-96.285699,
+31.626523
 ]
 },
 "RI_FREESTONE_TX": {
 "name": "Freestone, Tex.",
 "p": [
--96.257072,
-31.544249
+-96.246962,
+31.542962
 ]
 },
 "RI_DONIE_TX": {
 "name": "Donie, Tex.",
 "p": [
--96.236475,
-31.480814
+-96.221013,
+31.476531
 ]
 },
 "RI_NEWBY_TX": {
 "name": "Newby, Tex.",
 "p": [
--96.197173,
-31.365636
+-96.179774,
+31.364283
 ]
 },
 "RI_CONCORD_TX": {
 "name": "Concord, Tex.",
 "p": [
--96.161501,
-31.26082
+-96.144914,
+31.263634
 ]
 },
 "RI_FLYNN_TX": {
 "name": "Flynn, Tex.",
 "p": [
--96.124606,
-31.152127
+-96.125902,
+31.153344
 ]
 },
 "RI_NORMANGEE_TX": {
 "name": "Normangee, Tex.",
 "p": [
--96.11468,
-31.02963
+-96.11382,
+31.030043
 ]
 },
 "RI_NORTH_ZULCH_TX": {
 "name": "North Zulch, Tex.",
 "p": [
--96.092418,
-30.919138
+-96.11021,
+30.916486
 ]
 },
 "RI_IOLA_TX": {
 "name": "Iola, Tex.",
 "p": [
--96.091374,
-30.774225
+-96.076986,
+30.779337
 ]
 },
 "RI_SINGLETON_TX": {
 "name": "Singleton, Tex.",
 "p": [
--95.975358,
-30.664564
+-95.957656,
+30.653126
 ]
 },
 "RI_SHIRO_TX": {
 "name": "Shiro, Tex.",
 "p": [
--95.903454,
-30.62215
+-95.887508,
+30.613044
 ]
 },
 "RI_RICHARDS_TX": {
 "name": "Richards, Tex.",
 "p": [
--95.862882,
-30.543243
+-95.837083,
+30.536974
 ]
 },
 "RI_DACUS_TX": {
 "name": "Dacus, Tex.",
 "p": [
--95.815963,
-30.446784
+-95.79234,
+30.447295
 ]
 },
 "RI_DOBBIN_TX": {
 "name": "Dobbin, Tex.",
 "p": [
--95.777048,
-30.367748
+-95.772141,
+30.364605
 ]
 },
 "RI_TOMBALL_TX": {
 "name": "Tomball, Tex.",
 "p": [
--95.61605,
-30.09716
+-95.613542,
+30.0981
 ]
 },
 "RI_BELT_JUNCTION_TX": {
 "name": "Belt Junction, Tex.",
 "p": [
--95.559324,
-30.026549
+-95.5614,
+30.006507
 ]
 },
 "ATSF_HOUSTON_TX": {

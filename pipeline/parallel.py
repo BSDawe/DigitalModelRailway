@@ -76,7 +76,7 @@ def apply(viz):
         for a, b in zip(cuts, cuts[1:]):
             o = _owner(L, (a + b) / 2)
             if o not in ('none', 'est', 'water'): D.add(L['route'], a, b, o, L['key'])
-    rep = {}; pairs = set()
+    rep = {}; pairs = {('rock', 'nyc')}                               # drawn by its own step (ri_build): only moved aside here
     for L in LL:
         found = []
         for p in hid[L['key']]:

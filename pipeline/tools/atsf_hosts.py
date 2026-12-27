@@ -17,7 +17,7 @@ if __name__ == '__main__':
     F += json.load(open(os.path.join(H, 'traces', 'sp', 'fort_worth_atsf_approach.geojson')))['features']
     F += cut('Galveston causeway', 'spsys054', (-94.899902, 29.304222), (-94.869912, 29.289532))
     F += cut('Galveston Union Station', 'spsys054', (-94.869912, 29.289532), (-94.80058, 29.30265))
-    F += link('Houston Belt & Terminal, to Union Station', (-95.328171, 29.699722), (-95.3400, 29.7300), (-95.35671, 29.75679), own='union')
+    F += [f for f in json.load(open(os.path.join(H, 'traces', 'hbt', 'hbt.geojson')))['features'] if f['properties']['name'][-1] in '235'] + link('Houston Union Station', (-95.35609, 29.75702), (-95.35671, 29.75679), est=False, own='union')       # Brendan's KMZ, 26 Dec 2026
     F += cut('Rosenberg - Houston, Texas & New Orleans', 'spsys007a', (-95.8060, 29.5610), (-95.36535, 29.76718))
     F += link('Houston, T. & N. O. - Union Station', (-95.36535, 29.76718), (-95.35671, 29.75679), own='union')
     F += link('Fort Worth - Dallas, Texas & Pacific', (-97.32379, 32.74945), (-97.2150, 32.7370), (-97.1080, 32.7380), (-96.9980, 32.7460), (-96.8084, 32.7769), own='mp')

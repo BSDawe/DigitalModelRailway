@@ -5549,3 +5549,16 @@ Norfolk Southern's junction with it are his too: nothing dashed is left at Norfo
 - Not drawn: freight only (Tables 14, 24, 24a, 26, 30, 31, 55, 56, 58), buses (8, 10, 16), Tinsman - Warren (the Warren & Ouachita Valley, no track).
 - The Louisiana Southern (lsr): New Orleans (Elysian Fields and St. Claude, Brendan) - Braithwaite, motor trains 1 and 2. 17.6 miles of track, 14.6 printed: the difference is all between New Orleans and Meraux. The North Louisiana & Gulf (nlg): Hodge - Bienville, Nos. 9 and 10. shortlines_build, tools/la_short_gen.py.
 - Joliet, St. Joseph, Atchison and Houston union stations named so. Brinkley, Ark.: the Cotton Belt's station moved 1 km north to the crossing with the Rock Island.
+
+## Version 534
+
+26 December 2026 (Brendan: the general rule is to use the printed times). Rock Island No. 18 leaves Iowa Falls at 2.00 a.m. as printed, not the 3.00 estimated in V533. Des Moines - Iowa Falls, 76 miles in 35 minutes, joins the list of impossible hops.
+
+- The Burlington-Rock Island on Brendan's Trinity & Brazos Valley KMZ: Houston - Teague - Waxahachie, and Dallas - Waxahachie over the Missouri-Kansas-Texas (own mkt, green: Claude's pick). Into Houston Union Station by his Houston Belt & Terminal KMZ (traces/hbt/), by the West Belt, only the mile and a half across Buffalo Bayou and half a mile at Belt Junction dashed; the Santa Fe's trains from Alvin on it too. A joint property of the Burlington and
+  the Rock Island (Brendan): kept in the Rock Island's blue under its own label.
+- Chicago: the Rock Island on its own track beside the New York Central's from La Salle Street to Englewood (Brendan), 14 m west of it, and straight through Englewood instead of round by the other platform.
+- St. Louis: the Rock Island's trains over the Terminal Railroad's track by Carrie Avenue Yard, at Brendan's point (38.685914, -90.213608): 6.86 miles from Union Station, 6.9 printed. It was dashed.
+- Kansas City: the trains from St. Louis over the Missouri Pacific from Leeds Junction and its wye to the Kansas City Terminal, on Brendan's traces (traces/rock/kansas_city_mopac_brendan.geojson). It was dashed.
+- "CRI&P" on the station boards' badges (Brendan); "Rock Island" elsewhere.
+- Memphis: the Rock Island's trains on the Illinois Central's track into Central Station (they had run on to Union Station's); the curve joining the two is Claude's.
+- Des Moines: the station on the track (the link to Gowrie had started from the building, 30 m off); the Rock Island drawn beside the Fort Dodge's line north of the junction, where it had gaps.

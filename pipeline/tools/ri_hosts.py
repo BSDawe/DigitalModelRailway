@@ -1,12 +1,18 @@
 """traces/rock/rock_links.geojson: the stretches where the Rock Island ran over other railways and into union terminals, cut from the routes already on the map (each piece in its owner's colour), and links (est: a trace is missing). Run after ri_import.py: python3 tools/ri_hosts.py"""
-import csv, json, os, sys
+import csv, json, math, os, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(H, 'tools'))
 import nw_hosts as N
 N.VL = [l for l in N.VL if not l['key'].startswith('ri_')]; N.L = {l['key']: l for l in N.VL}
 cut = N.cut
 def link(name, *P, est=True, own='rock'): return N.link(name, *P, est=est, own=own)
 if __name__ == '__main__':
-    F = cut('La Salle Street Station - Englewood', 'nycust005', (-87.632009, 41.876315), (-87.627013, 41.779579))
+    # La Salle Street - Englewood: the Rock Island's own track beside the New York Central's all the way in (Brendan, 26 Dec 2026), 14 m west of it (its trace in the KMZ wanders 1 - 13 m from the other)
+    R = [p for f in cut('La Salle Street Station - Englewood', 'nycust005', (-87.632009, 41.876315), (-87.627013, 41.779579)) for p in f['geometry']['coordinates']]; R = R if R[0][1] > R[-1][1] else R[::-1]; W = []
+    for i, p in enumerate(R):
+        if p[1] < 41.784: break
+        a, b = R[max(0, i - 1)], R[i + 1]; k = math.cos(math.radians(p[1])); x, y = (b[0] - a[0]) * k, b[1] - a[1]; l = math.hypot(x, y)
+        if l and p[1] < 41.8755: W.append((round(p[0] + 14 * y / l / 111195 / k, 6), round(p[1] - 14 * x / l / 111195, 6)))
+    F = link('La Salle Street Station - Englewood, the Rock Island\'s', (-87.632009, 41.876315), *W, (-87.62832, 41.7850), (-87.62812, 41.78078), est=False)
     F += cut('Council Bluffs - Omaha Union Station', 'milwmw6', (-95.863997, 41.249732), (-95.928703, 41.25119))
     F += link('South Omaha - Omaha, Union Pacific', (-95.947481, 41.20051), (-95.9440, 41.2140), (-95.9385, 41.2330), (-95.9335, 41.2470), (-95.928703, 41.25119), own='up')
     F += cut('Newport - St. Paul', 'milwmw1', (-92.999713, 44.866578), (-93.084986, 44.947035)) + cut('St. Paul - Minneapolis', 'milwmw14', (-93.084986, 44.947035), (-93.262425, 44.980053))
@@ -14,9 +20,10 @@ if __name__ == '__main__':
     F += cut('Birmingham - Kansas City', 'milwmw8', (-94.452611, 39.168885), (-94.585725, 39.085712))
     F += cut('Topeka - Muncie, Union Pacific', 'upmw6a', (-95.671866, 39.067401), (-94.69123, 39.1039)) + cut('Limon - Denver, Union Pacific', 'upmw6a', (-103.689623, 39.260877), (-104.994913, 39.757822))
     F += [dict(f, properties=dict(name='Kansas City Terminal: ' + f['properties']['name'], own='union')) for f in json.load(open(os.path.join(H, 'traces', 'kct', 'kct.geojson')))['features']]
-    F += link('Kansas City, Leeds Junction - Sheffield', (-94.501619, 39.06954), (-94.5010, 39.0900), (-94.4935, 39.1113), own='union')
-    F += cut('Memphis', 'sswt001m', (-90.103971, 35.146483), (-90.055597, 35.132453))
-    F += link('St. Louis, by Carrie Avenue Yard (Terminal Railroad)', (-90.207959, 38.629009), (-90.1935, 38.6235), (-90.1850, 38.6310), (-90.1830, 38.6450), (-90.1950, 38.6640), (-90.2195, 38.6760), (-90.2430, 38.6950), (-90.2670, 38.7010), (-90.2900, 38.6950), (-90.3200, 38.6880), (-90.35258, 38.683795), own='union')
+    F += json.load(open(os.path.join(H, 'traces', 'rock', 'kansas_city_mopac_brendan.geojson')))['features']       # Leeds Junction - the Kansas City Terminal on the Missouri Pacific
+    F += cut('Memphis', 'sswt001m', (-90.103971, 35.146483), (-90.0625, 35.12711)) + link('Memphis, round to the Illinois Central', (-90.0625, 35.12711), (-90.0606, 35.1273), (-90.05995, 35.1280), (-90.05983, 35.1290), est=False, own='union') + cut('Memphis Central Station', 'ict040', (-90.05983, 35.1290), (-90.0596, 35.13232))      # Central Station, not Union (Brendan, 26 Dec 2026)
+    TR = ('McArthur Bridge to Union Station to Rankin Ave', 'Gratiot St to Merchants Bridge', 'West Approach to Harlem', 'Wellston to Harlem', 'Rock Island Jct to Wellston', 'St. Louis Union Station / NYC bridge side access (Brendan)')       # by Carrie Avenue Yard (Brendan, 26 Dec 2026)
+    F += [dict(f, properties=dict(name='Terminal Railroad: ' + f['properties']['name'], own='union')) for f in json.load(open(os.path.join(H, 'traces', 'nyc', 'trra_stlouis.geojson')))['features'] if f['properties']['name'] in TR]
     F += link('Fort Worth Union Station', (-97.32201, 32.75736), (-97.32379, 32.74945), est=False, own='union') + link('Fort Worth, Union Station - Texas & Pacific Station', (-97.321395, 32.74754), (-97.32379, 32.74945), est=False, own='union')
     F += link('Fort Worth, Texas & Pacific Station', (-97.321395, 32.74754), (-97.3262, 32.7462), est=False, own='mp')
     F += link('Kent - Camden', (-92.813977, 33.623419), (-92.824703, 33.59963)) + link('Malvern', (-92.814458, 34.365533), (-92.81853, 34.367), est=False) + link('Winnfield', (-92.63434, 31.92397), (-92.63435, 31.920925), est=False)
@@ -29,9 +36,7 @@ if __name__ == '__main__':
     for r in csv.DictReader(open(os.path.join(H, 'places', 'us', 'us_cities.csv'))): C[r['CITY'], r['STATE_CODE']] = (float(r['LONGITUDE']), float(r['LATITUDE']))
     import geonamescache
     for c in geonamescache.GeonamesCache(min_city_population=500).get_cities().values():
-        if c['countrycode'] == 'US' and c['admin1code'] in ('IA', 'TX'): C[c['name'], c['admin1code']] = (c['longitude'], c['latitude'])
-    F += link('Des Moines - Gowrie, Minneapolis & St. Louis, by the towns', (-93.62137, 41.58385), *[C[t, 'IA'] for t in ('Waukee', 'Dallas Center', 'Minburn', 'Perry', 'Rippey', 'Grand Junction', 'Paton')], (-94.289979, 42.284642), own='')
-    BR = [t for t in ('Waxahachie', 'Bardwell', 'Emhouse', 'Corsicana', 'Streetman', 'Kirvin', 'Teague', 'Donie', 'Flynn', 'Normangee', 'North Zulch', 'Iola', 'Shiro', 'Richards', 'Dobbin', 'Tomball')]
-    print('no point:', [t for t in BR if (t, 'TX') not in C])
-    F += link('Dallas - Waxahachie, Missouri-Kansas-Texas, by the towns', (-96.808732, 32.776839), (-96.8230, 32.7050), (-96.8570, 32.5890), (-96.8560, 32.5200), (-96.8480, 32.3830), own='') + link('Burlington-Rock Island, by the towns', (-96.8480, 32.3830), *[C[t, 'TX'] for t in BR[1:] if (t, 'TX') in C], (-95.4100, 29.8400), (-95.3700, 29.7900), (-95.35671, 29.75679))
+        if c['countrycode'] == 'US' and c['admin1code'] == 'IA': C[c['name'], c['admin1code']] = (c['longitude'], c['latitude'])
+    F += link('Des Moines - Gowrie, Minneapolis & St. Louis, by the towns', (-93.621265, 41.583578), *[C[t, 'IA'] for t in ('Waukee', 'Dallas Center', 'Minburn', 'Perry', 'Rippey', 'Grand Junction', 'Paton')], (-94.289979, 42.284642), own='')
+    F += json.load(open(os.path.join(H, 'traces', 'hbt', 'hbt.geojson')))['features'] + link('Houston Belt & Terminal, West Belt at Belt Junction', (-95.350313, 29.819751), (-95.350372, 29.812577), own='union') + link('Houston Belt & Terminal, across Buffalo Bayou', (-95.34479, 29.77147), (-95.3452, 29.7600), (-95.34625, 29.74787), own='union') + link('Houston Union Station', (-95.35609, 29.75702), (-95.35671, 29.75679), est=False, own='union')
     json.dump(dict(type='FeatureCollection', source='cut from lines on the map; links', features=F), open(os.path.join(H, 'traces', 'rock', 'rock_links.geojson'), 'w')); print(len(F), 'pieces')

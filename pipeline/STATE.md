@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 533). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 534). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -329,7 +329,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Boston & Maine, 1948** (Brendan, 18 Dec 2026): the B&M's April 1949 public timetable only fills gaps the May 1948 Guide leaves (not imported whole); no trains on the Eastern Route north of North Berwick (Eastern Route trains join the Western Route there).
 - **Through trains and coaches** (Brendan, 7 Dec 2026; not a hard rule): where through coaches go to several destinations, the through train goes to the largest city; trains printed at the same time over a stretch are one train there (drawn once). B&M and MEC trains run through (shared management).
 - **St. Johnsbury and Lake Champlain** (Brendan, 7 Dec 2026): a Boston & Maine subsidiary in 1948: B&M colour; trains and stations name the St. J. & L.C.
-- **Rock Island** (Brendan, 26 Dec 2026): sky blue (--rock; --rock-ink for train numbers), the late "Route Rock" livery, because its red could not be told from the S.P.'s. The Burlington-Rock Island in the same colour under its own label.
+- **Rock Island** (Brendan, 26 Dec 2026): sky blue (--rock; --rock-ink for train numbers), the late "Route Rock" livery, "CRI&P" where an abbreviation is needed (station boards), because its red could not be told from the S.P.'s. The Burlington-Rock Island in the same colour under its own label (owned half and half with the Burlington).
 - **Spokane International** (Brendan, 6 Dec 2026): independent in 1948, not a CP subsidiary (own livery and heading; its station panels read "SI Mile").
 - **Train names** (Brendan, 6 Dec 2026): catch train names wherever a timetable lists them (#train name="..."), and note them in the trip note as the other timetables do; a name from an outside source is noted as such. A name belongs to the train it is printed for, not to every connection or mixed piece joined to it.
 - **Mixed trains in a passenger train's column** (Brendan, 6 Dec 2026): a mixed run printed in a numbered train's column (e.g. B&A Van Buren - Fort Kent under No. 8) is a separate mixed train without a number, not part of the numbered train.
@@ -474,7 +474,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
   all); after a U.S. railway is built or rebuilt run `python3 tools/town_moves.py` (needs `pip install geonamescache`) and read its list. Assembly says when either file is out of date.
 - A misread table shows up as: a hop out of line with the other trains (audit hops), an impossible hop (check_speeds), a station away from its town (town_moves), the same number leaving a
   junction 12 hours after it came in (light and heavy type mixed up: Milwaukee No. 11, B.&M. 5551 and 2559 were). Sideways scans are the risky ones: read them turned, row by row.
-- A time printed that cannot be (the same minute 20 miles on) is entered as '~' with an estimate and a note at the head of the file; everything else stays as printed.
+- Printed times are used as printed, also where they look impossible, with a note at the head of the file and a word to Brendan (his general rule, 26 Dec 2026). The few entered as '~' estimates before that are listed in TODO.md, "Confirm".
 - A line that is cut or dropped may be the one that draws track other lines share: doubles.py hands it on; tools/check_undrawn.py must print 0.0 km.
 - Holidays named in a table (July 5) go in the column's days, not only in its note.
 
@@ -483,6 +483,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 534: the Burlington-Rock Island on Brendan's trace; the Rock Island's ways into St. Louis, Kansas City, Houston and Memphis Central Station; beside the N.Y.C. into La Salle Street and smooth through Englewood; Rock Island No. 18 at its printed time.
 - 533: the Rock Island system (ri_build) in sky blue, with the Burlington-Rock Island; the Louisiana Southern and the North Louisiana & Gulf.
 - 532: no stripe on the Virginian's track; Norfolk Terminal Station at Brendan's point, the Virginian into it over the Norfolk Southern.
 - 531: the Virginian in black with a yellow stripe.

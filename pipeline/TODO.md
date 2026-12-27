@@ -14,8 +14,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
-- [ ] Rock Island (V533), traces wanted: the Burlington-Rock Island, Dallas - Teague - Houston (with the M.-K.-T. Dallas - Waxahachie); the M. & St. L. Des Moines - Gowrie; St. Louis: the Terminal Railroad's way from
-  Union Station by Carrie Avenue Yard to Rock Island Junction; Kansas City: Leeds Junction to the Terminal; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
+- [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou to Union Station (1.6 miles) and at Belt Junction (0.5); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
   Station points to confirm: Rock Island's own at Colorado Springs, Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 ## Fixes queued
@@ -47,7 +46,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
-- [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
+- [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
   El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
@@ -97,7 +96,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).
 - [ ] Norfolk & Western: the local service Radford - Walton that meets Nos. 15 and 16 (no bus sign) is drawn as trains. Its colour, dark maroon, is Claude's pick. Nickel Plate Nos. 5 - 8 carried through cars to Hoboken over the Lackawanna: not joined.
-- [ ] Printed impossibilities entered as estimates, 24 Dec 2026: N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
+- [ ] Printed impossibilities entered as estimates before Brendan's rule of 26 Dec 2026 (use the printed times): put these back to the print too? Virginian 3 Bud (printed 12.00 noon, entered 12.08); N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
 - [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. ones checked again, 24 Dec 2026.
 - [ ] Monday 5 July 1948: I.C. electric suburban on the weekday schedule, though its folder has Sunday service on the Fourth. CA&E Sunday "frequent service": nothing extra drawn.
