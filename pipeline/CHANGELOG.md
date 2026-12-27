@@ -5581,3 +5581,7 @@ Pennsylvania's main line by Norwood station, and the leg from Hamilton. Norwood 
 ## Version 538
 
 27 December 2026 (Brendan). Rendcomb Junction, Cincinnati (J571 of the junction file) on his trace (traces/prr/rendcomb_curve_brendan.geojson). The Pennsylvania's Columbus trains take the curve and no longer run down to the junction and back. The junction is grade-separated, so the N. & W. trains no longer turn at the crossing: they go onto the Pennsylvania just west of Clare, where the two lines run 35 m apart (that crossover, about 400 m, is Claude's), and take the same curve.
+
+## Version 539
+
+27 December 2026 (Brendan). Richmond, Va.: the dashed line from Main Street Station towards Fulton is gone. It was Claude's, and not needed: the C. & O. KMZ has the curve from the station onto the James River viaduct and on to the Newport News line. Both Richmond links are out of tools/co_hosts.py and co_links.geojson, and the station is on the traced track. The James River Line has no track straight into the station (Brendan): its trains run past the junction, about 330 m along the viaduct (the distance is Claude's), and back in (a relay for co_005 in track_tidy.json); they had been cutting across.

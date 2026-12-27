@@ -36,5 +36,5 @@ if __name__ == '__main__':
     F += cut('Toledo - Alexis', 'prr_089', (-83.5278, 41.6298), (-83.521413, 41.708325))
     F += [dict(type='Feature', properties=dict(name='Chillicothe, beside the B. & O. Musselman - Wellston line', own='co'), geometry=dict(type='LineString', coordinates=E['chillicothe']))]
     F += link('Wheelwright', (-82.71675, 37.349727), (-82.7210, 37.3325))
-    F += link('Richmond, Main Street Station', (-77.427264, 37.530759), (-77.4290, 37.5346), (-77.425022, 37.539415), est=False) + link('Richmond, the viaduct', (-77.414028, 37.519718), (-77.4215, 37.5290), (-77.4290, 37.5346))
+    # Richmond, Va.: no links wanted (V539). The KMZ has it all: Doswell line - station - curve onto the James River viaduct - Fulton
     json.dump(dict(type='FeatureCollection', source='cut from lines on the map; Natural Earth; links', features=F), open(os.path.join(H, 'traces', 'co', 'co_links.geojson'), 'w')); print(len(F), 'pieces')

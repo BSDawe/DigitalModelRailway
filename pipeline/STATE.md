@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 538). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 539). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -483,6 +483,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 539: Richmond, Va.: Main Street Station on the C. & O. trace, no dashed line; the James River trains back in.
 - 538: Rendcomb Junction, Cincinnati, on Brendan's trace (grade-separated; the N. & W. trains join the Pennsylvania by Clare).
 - 537: the Pennsylvania and the N. & W. over the B. & O. from East Norwood into Cincinnati, on Brendan's traces; Norwood station at his point.
 - 536: the C. & O. bridge at Cincinnati on Brendan's trace.
