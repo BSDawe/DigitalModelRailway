@@ -113,6 +113,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 
 ### 14 Dec 2026
 - The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.): dropped from the list (Brendan, 14 Dec 2026). The Prescott & Ogdensburg Ferry Co. was built in V410.
+### Done in Version 532 (26 December 2026)
+- The Virginian into Norfolk Terminal Station over the Norfolk Southern (Brendan's trace and curve).
+
 ### Done in Version 530 (26 December 2026)
 - The Tennessee Central (Eastern Division) and the Virginian.
 

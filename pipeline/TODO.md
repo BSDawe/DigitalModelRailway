@@ -45,7 +45,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
   El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
-- [ ] Virginian (V530): Norfolk Terminal Station to its own line, about two miles, dashed (Carolina, mile 4.5, is north of the N.&W. crossing).
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -111,6 +110,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Spain, Youngstown & Suburban, Arkansas Valley, Houston North Shore, San Mateo line.
 
 ## Later
+- [ ] When the railways are all in, reconsider coloured stripes on track (Brendan, 26 Dec 2026), as tried on the Virginian in V531: yellow dashes on black, an unbroken stripe where electric. Easiest next: the railways with a second colour on their cars (Spokane International,
+  White Pass, Fort Dodge, Bamberger). Code: commit "Version 531", page_template.html renderBase, the line for owner 'vgn'.
 - [ ] Milwaukee Table 27: Nos. 182 / 171 start at Reddington on the map (no time printed at Seymour Junction), five miles of track with no train on it. N.Y.C. Augusta - Battle Creek - Marshall, Mich.: two tracks 42 m apart (onmc006, nycusmc028).
 - [ ] Los Angeles harbour ship movements, July 1948 (San Pedro News Pilot): which ships carried passengers. Vancouver Sun ads of 5 July 1948 against the Union Steamships and Harbour Navigation boats.
 - [ ] Licence of the Wikipedia Canadian Government Railways map data (for the credits).

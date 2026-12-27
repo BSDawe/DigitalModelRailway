@@ -37,6 +37,7 @@ def link(name, *P, est=True, own='nw'): return [dict(type='Feature', properties=
 if __name__ == '__main__':
     F = cut('Clare - Cincinnati Union Terminal', 'prr_094', (-84.3752, 39.1398), (-84.5378, 39.1100))
     F += cut('Columbus Union Station', 'prr_001', (-82.9524974, 39.9802666), (-83.000608, 39.971326))
+    F += link('Norfolk, into the Terminal Station (Brendan, 26 Dec 2026)', (-76.275812, 36.843034), *[tuple(p) for p in json.load(open(os.path.join(HERE, 'traces', 'ns', 'norfolk_brendan.geojson')))['features'][3]['geometry']['coordinates'][::-1]], (-76.2819, 36.8431), est=False)
     F += link('Hagerstown station', (-77.7348, 39.6426), (-77.728334, 39.642272), est=False)
     F += link('Lynchburg, Kemper Street Station', (-79.1568, 37.4060), (-79.16644, 37.38850))
     F += link('Lynchburg, Union Station - 12th Street', (-79.14139, 37.41740), (-79.1445, 37.4050), (-79.1549, 37.3912))

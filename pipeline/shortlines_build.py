@@ -66,7 +66,7 @@ TZ = {'vgn': 'America/New_York', 'tc': 'America/Chicago', 'ebt': 'America/New_Yo
 ab_lines.TZ_SHIFT['E'] = -10800                                    # Eastern time printed: three hours earlier on the Pacific clock (ab_table knows P, M, C)
 TIE = {'mne': 300}                                                 # the Provemont branch starts 230 m off the main line at Solon
 # M&NE Kaleva - Traverse City runs over the Chesapeake & Ohio (Mississippi Rails trace, sent by Brendan 5 Dec 2026), drawn in C&O colour (own 'co', Claude's pick of shade)
-SHARED = {'Norfolk (Terminal Station), Va.': ('NW_NORFOLK_TERMINAL_STATION_VA', (-76.27588, 36.84331)), 'Charleston (N.Y.C. Station), W. Va.': ('NYC_CHARLESTON_W_VA', (-81.62528, 38.35115)),
+SHARED = {'Norfolk (Terminal Station), Va.': ('NW_NORFOLK_TERMINAL_STATION_VA', (-76.2819, 36.8431)), 'Charleston (N.Y.C. Station), W. Va.': ('NYC_CHARLESTON_W_VA', (-81.62528, 38.35115)),
           'Dundon, W. Va.': ('BO_DUNDON_WV', (-81.072307, 38.463177)), 'Baltimore (Pennsylvania Station), Md.': ('NH_BALTIMORE_PENNSYLVANIA_STATION_MD', (-76.615837, 39.307715)), 'Chicago (Dearborn Station), Ill.': ('CN_CHICAGO_DEARBORN_ILL', (-87.629208, 41.871672)),
           'Englewood, Ill.': ('WAB_ENGLEWOOD_63D_ST_IL', (-87.639635, 41.77985)), 'Indianapolis (Union Station), Ind.': ('NYC_INDIANAPOLIS_UNION_STATION_IND', (-86.15989, 39.762092)),
           'Louisville (Union Station), Ky.': ('PRR_LOUISVILLE_10TH_AND_BROADWAY_KY', (-85.769, 38.247)),

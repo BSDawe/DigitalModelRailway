@@ -135,6 +135,9 @@ if len(sys.argv) > 1:
     N = {f['properties'].get('name'): f['geometry']['coordinates'] for f in json.load(open(os.path.join(B, 'traces', 'nyc', 'nyc_mw.geojson')))['features']}
     G = N['Gauley Bridge WV to Malden WV']; k = min(range(len(G)), key=lambda i: d(G[i], V[-1])); k += d(G[k], V[-2]) < d(V[-1], V[-2])
     F += [('Vaco Jct to DB Tower', [D[min(range(len(D)), key=lambda i: d(D[i], V[0]))]] + V[1:] + [G[k]], None, 0), ('D. B. Tower to Malden (New York Central)', G[k:], 'nyc', 0), ('Malden to Charleston (New York Central)', N['Charleston WV to Malden WV'], 'nyc', 0)]
-    S = P['Bowers to Sewells Point VA']; J = min(range(len(S)), key=lambda i: d(S[i], (-76.2427, 36.8402)))
-    F += [('Norfolk Terminal Station to the Virginian (no trace: Claude)', [[-76.27588, 36.84331], [-76.2735, 36.8445], [-76.2475, 36.8436], [-76.2440, 36.8426], S[J]], None, 1)]
-    json.dump({'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'properties': {'name': n, **({'own': 'est:vgn' if e else o} if o or e else {})}, 'geometry': {'type': 'LineString', 'coordinates': c}} for n, c, o, e in F]}, open(os.path.join(B, 'traces', 'shortlines', 'vgn.geojson'), 'w'))
+    S = P['Bowers to Sewells Point VA']; J = min(range(len(S)), key=lambda i: d(S[i], (-76.243039, 36.8436))); F[0] = ('Bowers to the Norfolk Southern at Norfolk', S[:J + 1], None, 0)
+    Q = json.load(open(os.path.join(B, 'traces', 'ns', 'norfolk_brendan.geojson')))
+    C, A, W, M = (Q['features'][i]['geometry']['coordinates'] for i in (1, 2, 3, 4)); Q = Q['features'][0]['geometry']['coordinates'][:14]      # to the Terminal Station over the Norfolk Southern, trackage rights (Brendan, 26 Dec 2026)
+    F += [('Norfolk Southern', Q, 'nsr', 0), ('Curve, the Virginian to the Norfolk Southern (Brendan)', [Q[-1]] + C[::-1] + [S[J]], None, 0),
+          ('Terminal Station, on the N. & W. (Brendan)', [[-76.2819, 36.8431]] + W[:5] + [A[-1]], 'nw', 0), ('Norfolk Southern to the station track (Brendan)', A, 'nsr', 0), ('Norfolk Southern, between the two pieces (Brendan)', [Q[0]] + M[1:-1] + [A[0]], 'nsr', 0)]
+    json.dump({'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'properties': {'name': n, **({'own': 'est:' + (o or 'vgn') if e else o} if o or e else {})}, 'geometry': {'type': 'LineString', 'coordinates': c}} for n, c, o, e in F]}, open(os.path.join(B, 'traces', 'shortlines', 'vgn.geojson'), 'w'))

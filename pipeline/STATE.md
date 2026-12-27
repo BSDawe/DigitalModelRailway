@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 531). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 532). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -310,7 +310,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Jersey terminals** (Brendan, 21 Dec 2026): the New Jersey terminals on the Hudson go by their customary names, not the timetables' "Jersey City" etc.: Pavonia Terminal (Erie), Exchange Place (PRR), Communipaw (CNJ) ..., on the map and as origin / destination (station_names.NAMED).
 - Subsidiaries (Brendan, 17 Dec 2026): treat a railway as a subsidiary (own label) only where the timetable names it; otherwise the parent's name (the IC's Y&MV, G&SI, A&V, VS&P lines are all Illinois Central).
 - **Pennsylvania affiliates** (Brendan, 22 Dec 2026): the Wabash, controlled by the PRR like the Lehigh Valley, and its subsidiary the Ann Arbor are drawn in the Lehigh Valley's red (--lv, #a3262a), which echoes the PRR but keeps so large a railway distinct. The Long Island, a core PRR property in 1948, is in the PRR's own red (Brendan, 26 Dec 2026), under its own name.
-- Virginian (Brendan, 26 Dec 2026): gloss black with a bright yellow stripe, on trains and track (--vgn, --vgn-gold).
+- Virginian (Brendan, 26 Dec 2026): gloss black with a bright yellow stripe along the cars (--vgn, --vgn-gold); no coloured stripes on track, for any railway, until he reconsiders at the end.
 - C. & O. colour (Brendan, 25 Dec 2026): the Chesapeake & Ohio, the Pere Marquette and their boats are yellow (--co), train numbers and badges in dark blue (--co-ink); blue was too close to the B. & O.
 - SP colour (Brendan, 15 Dec 2026): the Southern Pacific and its affiliates (T&NO, NWP, SD&AE, SP of Mexico, Inter-California, the Cotton Belt) are drawn in the Pacific Electric red (#B22234), the same as the PE.
 - Washington (Brendan, 23 Dec 2026): junction (C Tower) - Union Station is one joint line for every railway; south of the station the track is the Pennsylvania's to Potomac Yard, electrified (nothing drawn there yet).
@@ -481,6 +481,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 532: no stripe on the Virginian's track; Norfolk Terminal Station at Brendan's point, the Virginian into it over the Norfolk Southern.
 - 531: the Virginian in black with a yellow stripe.
 - 530: the Tennessee Central (Nashville - Harriman) and the Virginian (Norfolk - Roanoke - Charleston, electric Roanoke - Mullens), shortlines_build.
 - 529: the East Broad Top and the Piedmont & Northern (shortlines_build).

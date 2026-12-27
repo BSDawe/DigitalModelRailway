@@ -5523,3 +5523,11 @@ railways seated interstate passengers in Maryland in 1948 (accounts speak of the
 ## Version 531
 
 26 December 2026 (Brendan). The Virginian in gloss black with a bright yellow stripe (it was teal): along the cars, as dashes on the track, unbroken where it is electric. In dark mode the black turns to near-white, as the locomotives do.
+
+## Version 532
+
+26 December 2026 (Brendan). The Virginian's yellow stripe off its track (V531 had put it there): the track is black with the usual pale dashes, solid where electric; the stripe stays along the cars. Coloured stripes on track are to be reconsidered when the railways are all in (TODO, "Later").
+
+Norfolk (Brendan, the same day): the Terminal Station moved 540 m west to his point (36.8431, -76.2819) for the Virginian and the Norfolk & Western. The Virginian reaches it over the (original) Norfolk Southern, on trackage rights, by his trace and his connecting curve
+(traces/ns/norfolk_brendan.geojson), drawn as Norfolk Southern track (own nsr, violet: Claude's pick); Norfolk - Roanoke now 243.3 miles for 243.1 printed. The N. & W.'s own track into the station and the
+Norfolk Southern's junction with it are his too: nothing dashed is left at Norfolk.
