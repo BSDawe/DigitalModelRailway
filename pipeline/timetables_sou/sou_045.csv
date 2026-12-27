@@ -1,0 +1,58 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+#train col=c2 num=15 dir=down days="daily" kind=passenger name="Asheville Special"
+#train col=c3 num=16 dir=up days="daily" kind=passenger name="Asheville Special"
+#train col=c4 num=21 dir=down days="daily" kind=passenger
+#train col=c5 num=22 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Salisbury, N.C.|SOU_SALISBURY_NC",1,E,9.00a,7.30p,3.30a,7.55p,12.05p,4.10p
+11.4,"Barber, N.C.|SOU_BARBER_NC",0,E,9.20a,7.00p,,,12.30p,3.50p
+13.4,"Cleveland, N.C.|SOU_CLEVELAND_NC",0,E,9.25a,6.55p,,,,
+18.4,"Elmwood, N.C.|SOU_ELMWOOD_NC",0,E,9.35a,f6.45p,,,,
+25.6,"Statesville, N.C.|SOU_STATESVILLE_NC",1,E,9.45a,6.35p,4.10a,7.13p,,
+32.8,"Eufola, N.C.|SOU_EUFOLA_NC",0,E,f10.00a,f6.15p,,,,
+38.4,"Catawba, N.C.|SOU_CATAWBA_NC",0,E,10.10a,6.08p,,,,
+42.5,"Claremont, N.C.|SOU_CLAREMONT_NC",0,E,10.18a,6.00p,,,,
+48.2,"Newton, N.C.|SOU_NEWTON_NC",1,E,10.28a,5.50p,4.48a,6.42p,,
+49.9,"Conover, N.C.|SOU_CONOVER_NC",0,E,10.33a,5.45p,4.51a,6.37p,,
+57.6,"Hickory, N.C.|SOU_HICKORY_NC",1,E,11.00a,5.25p,5.15a,6.22p,,
+62.0,"Hildebran, N.C.|SOU_HILDEBRAN_NC",0,E,11.10a,4.55p,,,,
+67.9,"Connelly Springs, N.C.|SOU_CONNELLY_SPRINGS_NC",0,E,11.25a,4.45p,5.35a,6.05p,,
+71.5,"Valdese, N.C.|SOU_VALDESE_NC",0,E,11.35a,4.35p,5.45a,6.00p,,
+74.0,"Drexel, N.C.|SOU_DREXEL_NC",0,E,11.45a,4.22p,,,,
+78.5,"Morganton, N.C.|SOU_MORGANTON_NC",1,E,12.05p,4.10p,6.00a,5.48p,,
+84.5,"Glen Alpine, N.C.|SOU_GLEN_ALPINE_NC",0,E,12.15p,4.00p,f6.10a,f5.40p,,
+89.4,"Bridgewater, N.C.|SOU_BRIDGEWATER_NC",0,E,f12.22p,f3.52p,,,,
+94.3,"Nebo, N.C.|SOU_NEBO_NC",0,E,12.30p,3.45p,,,,
+97.8,"Clinchcross, N.C.|SOU_CLINCHCROSS_NC",0,E,f12.35p,3.40p,,,,
+99.7,"Marion, N.C.|SOU_MARION_NC",1,E,12.49p,3.33p,6.45a,5.14p,,
+105.4,"Greenlee, N.C.|SOU_GREENLEE_NC",0,E,f12.59p,f3.25p,,,,
+111.1,"Old Fort, N.C.|SOU_OLD_FORT_NC",1,E,1.15p,3.12p,7.10a,4.56p,,
+123.2,"Ridgecrest, N.C.|SOU_RIDGECREST_NC",0,E,1.45p,2.40p,7.40a,,,
+125.1,"Black Mountain, N.C.|SOU_BLACK_MOUNTAIN_NC",1,E,1.50p,2.33p,7.45a,4.20p,,
+129.8,"Swannanoa, N.C.|SOU_SWANNANOA_NC",0,E,2.00p,2.23p,7.55a,4.09p,,
+134.3,"Azalea, N.C.|SOU_AZALEA_NC",0,E,2.13p,2.13p,8.05a,4.01p,,
+139.0,"Biltmore, N.C.|SOU_BILTMORE_NC",1,E,2.20p,2.03p,8.15a,3.53p,,
+141.0,"Asheville, N.C.|SOU_ASHEVILLE_NC",1,E,ar 2.30p / lv 2.50p,ar 1.25p / lv 1.55p,8.30a,3.45p,,
+146.1,"Craggy, N.C.|SOU_CRAGGY_NC",0,E,f3.01p,f1.13p,,,,
+152.5,"Alexander, N.C.|SOU_ALEXANDER_NC",0,E,3.13p,1.01p,,,,
+163.3,"Marshall, N.C.|SOU_MARSHALL_NC",1,E,3.33p,12.42p,,,,
+170.9,"Barnard, N.C.|SOU_BARNARD_NC",0,E,3.47p,12.23p,,,,
+173.1,"Sandy Bottom, N.C.|SOU_SANDY_BOTTOM_NC",0,E,f3.52p,f12.18p,,,,
+179.2,"Hot Springs, N.C.|SOU_HOT_SPRINGS_NC",1,E,4.04p,12.06p,,,,
+184.3,"Paint Rock, N.C.|SOU_PAINT_ROCK_NC",0,E,f4.15p,f11.55a,,,,
+189.1,"Wolf Creek, Tenn.|SOU_WOLF_CREEK_TN",0,E,f4.22p,f11.46a,,,,
+194.9,"Delrio, Tenn.|SOU_DELRIO_TN",0,E,4.31p,11.37a,,,,
+201.7,"Bridgeport, Tenn.|SOU_BRIDGEPORT_TN",0,E,4.43p,11.25a,,,,
+206.4,"Newport, Tenn.|SOU_NEWPORT_TN",1,E,4.54p,11.11a,,,,
+219.0,"White Pine, Tenn.|SOU_WHITE_PINE_TN",0,E,5.21p,10.40a,,,,
+222.2,"Witt, Tenn.|SOU_WITT_TN",0,E,,f10.35a,,,,
+228.4,"Morristown, Tenn.|SOU_MORRISTOWN_TN",1,E,ar 5.38p / lv 5.45p,ar 10.13a / lv 10.20a,,,,
+236.5,"Talbott, Tenn.|SOU_TALBOTT_TN",0,E,f5.58p,f9.58a,,,,
+241.2,"Jefferson City, Tenn.|SOU_JEFFERSON_CITY_TN",1,E,6.06p,9.50a,,,,
+245.3,"New Market, Tenn.|SOU_NEW_MARKET_TN",0,E,f6.15p,9.40a,,,,
+250.4,"Hodges, Tenn.|SOU_HODGES_TN",0,E,f6.22p,f9.32a,,,,
+253.6,"Strawberry Plains, Tenn.|SOU_STRAWBERRY_PLAINS_TN",0,E,f6.26p,f9.28a,,,,
+256.4,"Mascot, Tenn.|SOU_MASCOT_TN",0,E,f6.30p,9.23a,,,,
+270.2,"Knoxville, Tenn.|SOU_KNOXVILLE_TN",1,E,6.55p,9.00a,,,,

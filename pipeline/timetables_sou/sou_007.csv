@@ -1,0 +1,67 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger
+#train col=c1 num=24 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,8.50a,7.10p
+3.2,"East St. Louis, Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",1,E,9.10a,6.45p
+17.5,"Belleville, Ill.|SOU_BELLEVILLE_IL",1,E,9.42a,6.07p
+24.1,"Scott Field, Ill.|SOU_SCOTT_FIELD_IL",0,E,9.58a,5.48p
+32.9,"New Baden, Ill.|SOU_NEW_BADEN_IL",0,E,10.08a,5.35p
+38.0,"Albers, Ill.|SOU_ALBERS_IL",0,E,f10.15a,f5.28p
+42.1,"Germantown, Ill.|SOU_GERMANTOWN_IL",0,E,f10.21a,f5.22p
+46.6,"Bartelso, Ill.|SOU_BARTELSO_IL",0,E,f10.28a,f5.15p
+52.9,"Posey, Ill.|SOU_POSEY_IL",0,E,f10.36a,f5.07p
+57.6,"Hoffman, Ill.|SOU_HOFFMAN_IL",0,E,f10.43a,f5.00p
+65.1,"Centralia, Ill.|SOU_CENTRALIA_IL",1,E,10.50a,4.40p
+72.1,"Walnut Hill, Ill.|SOU_WALNUT_HILL_IL",0,E,f11.21a,f4.24p
+78.2,"Dix, Ill.|SOU_DIX_IL",0,E,f11.30a,f4.10p
+87.3,"Mt. Vernon, Ill.|SOU_MT_VERNON_IL",1,E,11.45a,3.50p
+93.4,"Marlow, Ill.|SOU_MARLOW_IL",0,E,f12.05p,f3.34p
+96.1,"Bluford, Ill.|SOU_BLUFORD_IL",0,E,f12.10p,f3.29p
+101.8,"Keenes, Ill.|SOU_KEENES_IL",0,E,f12.18p,f3.20p
+104.7,"Wayne City, Ill.|SOU_WAYNE_CITY_IL",0,E,12.24p,3.13p
+107.8,"Sims, Ill.|SOU_SIMS_IL",0,E,f12.29p,f3.08p
+117.6,"Fairfield, Ill.|SOU_FAIRFIELD_IL",1,E,12.43p,2.51p
+126.1,"Golden Gate, Ill.|SOU_GOLDEN_GATE_IL",0,E,12.56p,f2.34p
+134.4,"Albion, Ill.|SOU_ALBION_IL",1,E,1.11p,2.22p
+138.5,"Brown's, Ill.|SOU_BROWNS_IL",0,E,1.20p,2.15p
+142.6,"Bellmont, Ill.|SOU_BELLMONT_IL",0,E,f1.29p,f2.08p
+145.7,"Maud, Ill.|SOU_MAUD_IL",0,E,f1.34p,f2.03p
+151.1,"Mt. Carmel, Ill.|SOU_MT_CARMEL_IL",1,E,1.55p,1.55p
+162.5,"Princeton, Ind.|SOU_PRINCETON_IN",1,E,2.20p,1.30p
+170.0,"Francisco, Ind.|SOU_FRANCISCO_IN",0,E,f2.38p,f1.06p
+175.6,"Oakland City, Ind.|SOU_OAKLAND_CITY_IN",1,E,2.47p,12.53p
+183.8,"Winslow, Ind.|SOU_WINSLOW_IN",0,E,3.00p,12.40p
+199.6,"Huntingburg, Ind.|SOU_HUNTINGBURG_IN",1,E,3.36p,12.05p
+206.9,"St. Anthony, Ind.|SOU_ST_ANTHONY_IN",0,E,3.51p,11.44a
+214.5,"Birdseye, Ind.|SOU_BIRDSEYE_IN",0,E,4.03p,11.33a
+219.4,"Eckerty, Ind.|SOU_ECKERTY_IN",0,E,f4.12p,f11.23a
+222.8,"Taswell, Ind.|SOU_TASWELL_IN",0,E,f4.19p,f11.16a
+228.9,"English, Ind.|SOU_ENGLISH_IN",1,E,4.31p,11.02a
+236.3,"Marengo, Ind.|SOU_MARENGO_IN",0,E,4.45p,f10.46a
+240.6,"Milltown, Ind.|SOU_MILLTOWN_IN",0,E,4.55p,10.38a
+244.4,"De Pauw, Ind.|SOU_DE_PAUW_IN",0,E,f5.05p,f10.28a
+248.0,"Ramsey, Ind.|SOU_RAMSEY_IN",0,E,5.17p,f10.22a
+251.2,"Corydon Junction, Ind.|SOU_CORYDON_JUNCTION_IN",1,E,5.26p,10.16a
+253.5,"Crandall, Ind.|SOU_CRANDALL_IN",0,E,5.34p,10.10a
+259.4,"Georgetown, Ind.|SOU_GEORGETOWN_IN",0,E,5.44p,f10.01a
+262.4,"Duncan, Ind.|SOU_DUNCAN_IN",0,E,f5.49p,
+268.3,"New Albany, Ind.|SOU_NEW_ALBANY_IN",1,E,6.00p,9.32a
+271.8,"Louisville, Ky.|IC_LOUISVILLE_KY",1,E,7.45p,8.25a
+278.6,"Buechel, Ky.|SOU_BUECHEL_KY",0,E,f7.58p,f8.10a
+282.8,"Jeffersontown, Ky.|SOU_JEFFERSONTOWN_KY",0,E,f8.05p,f8.04a
+285.4,"Tucker, Ky.|SOU_TUCKER_KY",0,E,f8.10p,f8.00a
+289.4,"Fisherville, Ky.|SOU_FISHERVILLE_KY",0,E,f8.17p,f7.51a
+291.9,"Clark, Ky.|SOU_CLARK_KY",0,E,f8.24p,f7.46a
+304.0,"Shelbyville, Ky.|SOU_SHELBYVILLE_KY",1,E,8.48p,7.25a
+308.0,"Hooper, Ky.|SOU_HOOPER_KY",0,E,f8.58p,f7.14a
+311.0,"Hemp Ridge, Ky.|SOU_HEMP_RIDGE_KY",0,E,f9.04p,f7.09a
+313.7,"Waddy, Ky.|SOU_WADDY_KY",0,E,f9.09p,f7.04a
+318.6,"Avenstoke, Ky.|SOU_AVENSTOKE_KY",0,E,f9.16p,f6.56a
+322.9,"Alton, Ky.|SOU_ALTON_KY",0,E,f9.23p,f6.48a
+326.9,"Lawrenceburg, Ky.|SOU_LAWRENCEBURG_KY",1,E,9.43p,6.28a
+333.4,"Nevin, Ky.|SOU_NEVIN_KY",0,E,f9.53p,f6.19a
+335.3,"Salvisa, Ky.|SOU_SALVISA_KY",0,E,f9.57p,f6.16a
+340.3,"Talmage, Ky.|SOU_TALMAGE_KY",0,E,f10.04p,f6.10a
+347.6,"Harrodsburg, Ky.|SOU_HARRODSBURG_KY",1,E,10.30p,5.50a
+356.8,"Danville, Ky.|SOU_DANVILLE_KY",1,E,11.00p,5.30a

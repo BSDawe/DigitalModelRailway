@@ -1,0 +1,51 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=motor name="The Cracker"
+#train col=c1 num=26 dir=up days="daily" kind=motor name="The Cracker"
+#train col=c2 num=7 dir=down days="daily" kind=motor
+#train col=c3 num=8 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Atlanta, Ga.|CGA_ATLANTA_GA",1,E,7.45a,,,
+3.1,"Roseland, Ga.|SOU_ROSELAND_GA",0,E,f7.55a,,,
+6.2,"Constitution, Ga.|SOU_CONSTITUTION_GA",0,E,f8.01a,,,
+12.9,"Ellenwood, Ga.|SOU_ELLENWOOD_GA",0,E,f8.15a,,,
+14.7,"Rex, Ga.|SOU_REX_GA",0,E,8.17a,,,
+18.8,"Stockbridge, Ga.|SOU_STOCKBRIDGE_GA",0,E,8.27a,,,
+24.3,"Flippen, Ga.|SOU_FLIPPEN_GA",0,E,f8.37a,,,
+28.3,"McDonough, Ga.|SOU_MCDONOUGH_GA",1,E,8.50a,,,
+35.5,"Locust Grove, Ga.|SOU_LOCUST_GROVE_GA",0,E,8.59a,,,
+40.4,"Jenkinsburg, Ga.|SOU_JENKINSBURG_GA",0,E,f9.11a,,,
+45.8,"Jackson, Ga.|SOU_JACKSON_GA",1,E,9.22a,,,
+64.3,"Juliette, Ga.|SOU_JULIETTE_GA",0,E,9.55a,,,
+71.9,"Dames' Ferry, Ga.|SOU_DAMES_FERRY_GA",0,E,f10.10a,,,
+79.2,"Arkwright, Ga.|SOU_ARKWRIGHT_GA",0,E,f10.22a,,,
+87.8,"Macon, Ga.|CGA_MACON_GA",1,E,ar 10.40a / lv 11.10a,3.35p,,
+97.1,"Reids, Ga.|SOU_REIDS_GA",0,E,f11.29a,f3.13p,,
+103.8,"Bullard, Ga.|SOU_BULLARD_GA",0,E,f11.38a,f3.03p,,
+107.8,"Adams Park, Ga.|SOU_ADAMS_PARK_GA",0,E,f11.44a,f2.56p,,
+113.9,"Westlake, Ga.|SOU_WESTLAKE_GA",0,E,f11.54a,f2.46p,,
+120.5,"McGriff, Ga.|SOU_MCGRIFF_GA",0,E,f12.04p,f2.36p,,
+126.5,"Cochran, Ga.|SOU_COCHRAN_GA",1,E,12.20p,2.26p,,
+132.2,"Empire, Ga.|SOU_EMPIRE_GA",0,E,12.30p,2.12p,,
+137.8,"Gresston, Ga.|SOU_GRESSTON_GA",0,E,12.37p,2.05p,,
+146.1,"Eastman, Ga.|SOU_EASTMAN_GA",1,E,1.01p,1.52p,,
+155.7,"Chauncey, Ga.|SOU_CHAUNCEY_GA",0,E,1.15p,1.36p,,
+161.5,"Achord, Ga.|SOU_ACHORD_GA",0,E,f1.26p,f1.26p,,
+164.7,"Helena, Ga.|SOU_HELENA_GA",1,E,1.32p,1.20p,,
+166.1,"McRae, Ga.|SOU_MCRAE_GA",1,E,1.40p,1.12p,,
+171.1,"Scotland, Ga.|SOU_SCOTLAND_GA",0,E,1.47p,1.00p,,
+176.1,"Towns, Ga.|SOU_TOWNS_GA",0,E,1.55p,12.49p,,
+182.9,"Lumber City, Ga.|SOU_LUMBER_CITY_GA",1,E,2.07p,12.37p,,
+190.2,"Hazlehurst, Ga.|SOU_HAZLEHURST_GA",1,E,2.20p,12.25p,,
+196.3,"Graham, Ga.|SOU_GRAHAM_GA",0,E,2.30p,12.15p,,
+199.6,"Prentiss, Ga.|SOU_PRENTISS_GA",0,E,f2.40p,f12.06p,,
+202.8,"Baxley, Ga.|SOU_BAXLEY_GA",1,E,2.48p,12.01p,,
+206.7,"Wheaton, Ga.|SOU_WHEATON_GA",0,E,f2.54p,f11.50a,,
+212.3,"Surrency, Ga.|SOU_SURRENCY_GA",0,E,3.04p,11.43a,,
+228.1,"Odum, Ga.|SOU_ODUM_GA",0,E,3.20p,11.29a,,
+237.4,"Jesup, Ga.|SOU_JESUP_GA",1,E,3.40p,11.15a,5.40a,11.00p
+246.9,"Pendarvis, Ga.|SOU_PENDARVIS_GA",0,E,f3.59p,f10.39a,f6.00a,f10.30p
+253.9,"Mt. Pleasant, Ga.|SOU_MT_PLEASANT_GA",0,E,f4.11p,f10.27a,f6.11a,f10.18p
+257.6,"Everett, Ga.|SOU_EVERETT_GA",1,E,4.18p,10.21a,6.19a,10.11p
+267.7,"Sterling, Ga.|SOU_STERLING_GA",0,E,f4.33p,f10.06a,f6.38a,f9.56p
+271.2,"Southern Junction, Ga.|SOU_SOUTHERN_JUNCTION_GA",0,E,4.39p,10.00a,6.47a,9.50p
+276.7,"Brunswick, Ga.|SOU_BRUNSWICK_GA",1,E,5.00p,9.45a,7.10a,9.35p

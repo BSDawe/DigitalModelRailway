@@ -1,0 +1,142 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger name="Royal Palm"
+#train col=c1 num=4 dir=up days="daily" kind=passenger name="Royal Palm"
+#train col=c2 num=1 dir=down days="daily" kind=passenger name="Ponce de Leon"
+#train col=c3 num=2 dir=up days="daily" kind=passenger name="Ponce de Leon"
+#train col=c4 num=15 dir=down days="daily" kind=passenger
+#train col=c5 num=16 dir=up days="daily" kind=passenger
+#train col=c6 num=27 dir=down days="daily" kind=passenger name="Carolina Special"
+#train col=c7 num=28 dir=up days="daily" kind=passenger name="Carolina Special"
+#train col=Mt67s_1x num= dir=down days="daily" kind=mixed
+#train col=Mt67n_1x num= dir=up days="daily" kind=mixed
+#train col=c10 num=26 dir=up days="daily" kind=motor name="The Cracker"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,Mt67s_1x,Mt67n_1x,c10
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,9.00a,9.55p,9.15p,7.55a,8.00a,6.45p,9.50p,7.00a,,,
+3.2,"Ludlow, Ky.|SOU_LUDLOW_KY",1,E,f9.04a,9.45p,9.19p,7.45a,8.05a,6.40p,,,,,
+10.0,"Erlanger, Ky.|SOU_ERLANGER_KY",0,E,,,,,8.22a,6.30p,,,,,
+13.6,"Devon, Ky.|SOU_DEVON_KY",0,E,,,,,f8.27a,f6.22p,,,,,
+17.0,"Richwood, Ky.|SOU_RICHWOOD_KY",0,E,,,,,f8.31a,f6.17p,,,,,
+20.7,"Walton, Ky.|SOU_WALTON_KY",0,E,,,,,f8.36a,f6.12p,,,,,
+24.1,"Bracht, Ky.|SOU_BRACHT_KY",0,E,,,,,f8.41a,f6.08p,,,,,
+27.7,"Crittenden, Ky.|SOU_CRITTENDEN_KY",0,E,,,,,f8.45a,f6.04p,,,,,
+30.7,"Sherman, Ky.|SOU_SHERMAN_KY",0,E,,,,,f8.51a,5.59p,,,,,
+34.5,"Dry Ridge, Ky.|SOU_DRY_RIDGE_KY",0,E,,,,,8.58a,5.52p,,,,,
+38.3,"Williamstown, Ky.|SOU_WILLIAMSTOWN_KY",1,E,,,f10.11p,f7.00a,9.10a,5.45p,,,,,
+42.6,"Mason, Ky.|SOU_MASON_KY",0,E,,,,,f9.15a,f5.36p,,,,,
+46.8,"Blanchet, Ky.|SOU_BLANCHET_KY",0,E,,,,,f9.20a,f5.30p,,,,,
+52.2,"Hinton, Ky.|SOU_HINTON_KY",0,E,,,,,9.30a,f5.20p,,,,,
+57.1,"Sadieville, Ky.|SOU_SADIEVILLE_KY",0,E,,,,,9.37a,5.13p,,,,,
+63.3,"Rogers Gap, Ky.|SOU_ROGERS_GAP_KY",0,E,,,,,f9.47a,f5.05p,,,,,
+65.6,"Delaplain, Ky.|SOU_DELAPLAIN_KY",0,E,,,,,f9.51a,f5.00p,,,,,
+70.3,"Georgetown, Ky.|SOU_GEORGETOWN_KY",1,E,10.28a,,f10.47p,6.20a,10.00a,4.53p,,,,,
+74.5,"Donerail, Ky.|SOU_DONERAIL_KY",0,E,,,,,f10.06a,f4.45p,,,,,
+77.5,"Greendale, Ky.|SOU_GREENDALE_KY",0,E,,,,,f10.11a,f4.41p,,,,,
+82.0,"Lexington, Ky.|SOU_LEXINGTON_KY",1,E,10.50a,8.05p,11.10p,6.05a,10.35a,4.35p,11.45p,5.10a,,,
+88.1,"Brannon, Ky.|SOU_BRANNON_KY",0,E,,,,,f10.44a,f4.15p,,,,,
+93.5,"Nicholasville, Ky.|SOU_NICHOLASVILLE_KY",1,E,,,,5.42a,10.52a,4.07p,12.00a,,,,
+98.7,"Wilmore, Ky.|SOU_WILMORE_KY",0,E,,,,5.34a,11.09a,3.58p,12.06a,,,,
+103.4,"High Bridge, Ky.|SOU_HIGH_BRIDGE_KY",0,E,,,,,f11.20a,f3.50p,,,,,
+109.0,"Burgin, Ky.|SOU_BURGIN_KY",1,E,,,,,11.28a,3.42p,,,,,
+116.6,"Danville, Ky.|SOU_DANVILLE_KY",1,E,ar 11.30a / lv 11.35a,ar 6.55p / lv 7.05p,ar 11.55p / lv 12.10a,ar 5.05a / lv 5.10a,ar 11.40a / lv 11.50a,ar 3.25p / lv 3.30p,ar 12.30a / lv 12.50a,ar 4.00a / lv 4.15a,,,
+120.9,"Junction City, Ky.|SOU_JUNCTION_CITY_KY",1,E,,6.45p,12.20a,,12.00p,3.15p,,,,,
+126.7,"Moreland, Ky.|SOU_MORELAND_KY",0,E,,,,,12.10p,3.03p,,,,,
+131.6,"McKinney, Ky.|SOU_MCKINNEY_KY",0,E,,,,,12.20p,2.53p,,,,,
+135.6,"South Fork, Ky.|SOU_SOUTH_FORK_KY",0,E,,,,,f12.26p,f2.46p,,,,,
+139.3,"King's Mountain, Ky.|SOU_KINGS_MOUNTAIN_KY",0,E,,,,,12.35p,2.40p,,,,,
+146.1,"Eubank, Ky.|SOU_EUBANK_KY",0,E,,,,,12.48p,2.28p,,,,,
+153.7,"Science Hill, Ky.|SOU_SCIENCE_HILL_KY",0,E,,,,,12.59p,2.15p,,,,,
+161.0,"Somerset, Ky.|SOU_SOMERSET_KY",1,E,ar 12.34p / lv 12.40p,ar 5.35p / lv 5.45p,ar 1.17a / lv 1.30a,ar 3.46a / lv 3.55a,ar 1.10p / lv 1.20p,ar 1.50p / lv 2.00p,ar 1.53a / lv 2.05a,ar 2.44a / lv 2.55a,,,
+168.2,"Burnside, Ky.|SOU_BURNSIDE_KY",1,E,,,,f3.33a,1.40p,1.30p,,,,,
+170.1,"Tateville, Ky.|SOU_TATEVILLE_KY",0,E,,,,,f1.45p,f1.25p,,,,,
+173.0,"Sloan's Valley, Ky.|SOU_SLOANS_VALLEY_KY",0,E,,,,,f1.50p,f1.20p,,,,,
+179.1,"Greenwood, Ky.|SOU_GREENWOOD_KY",0,E,,,,,f2.02p,f1.09p,,,,,
+181.9,"Cumberland Falls, Ky.|SOU_CUMBERLAND_FALLS_KY",0,E,,,,,f2.08p,f1.02p,,,,,
+185.8,"Flat Rock, Ky.|SOU_FLAT_ROCK_KY",0,E,,,,,f2.14p,f12.55p,,,,,
+192.6,"Stearns, Ky.|SOU_STEARNS_KY",1,E,1.35p,4.45p,f2.28a,f2.58a,2.30p,12.40p,f3.04a,f1.53a,,,
+196.8,"Pine Knot, Ky.|SOU_PINE_KNOT_KY",0,E,,,,,2.40p,12.30p,,,,,
+203.7,"Winfield, Tenn.|SOU_WINFIELD_TN",0,E,,,,,f2.50p,f12.20p,,,,,
+209.6,"Oneida, Tenn.|SOU_ONEIDA_TN",1,E,1.59p,4.20p,f2.50a,f2.36a,3.05p,12.10p,,1.28a,,,
+215.2,"Helenwood, Tenn.|SOU_HELENWOOD_TN",0,E,,,,,3.13p,11.55a,,,,,
+218.8,"New River, Tenn.|SOU_NEW_RIVER_TN",0,E,,,,,3.20p,11.47a,,,,,
+226.0,"Glen Mary, Tenn.|SOU_GLEN_MARY_TN",0,E,,,,,f3.40p,f11.29a,,,,,
+231.8,"Sunbright, Tenn.|SOU_SUNBRIGHT_TN",0,E,,,,,3.50p,11.20a,,,,,
+234.9,"Pilot Mountain, Tenn.|SOU_PILOT_MOUNTAIN_TN",0,E,,,,,f3.55p,f11.13a,,,,,
+241.3,"Lancing, Tenn.|SOU_LANCING_TN",0,E,,,,,4.05p,11.02a,,,,,
+246.3,"Nemo, Tenn.|SOU_NEMO_TN",0,E,,,,,f4.13p,f10.48a,,,,,
+251.4,"Camp Austin, Tenn.|SOU_CAMP_AUSTIN_TN",0,E,,,,,f4.20p,f10.41a,,,,,
+254.5,"Oakdale, Tenn.|SOU_OAKDALE_TN",1,E,ar 3.05p / lv 3.10p,ar 2.55p / lv 3.00p,ar 4.05a / lv 4.10a,ar 1.15a / lv 1.20a,ar 4.25p / lv 4.30p,ar 10.25a / lv 10.35a,4.45a,12.05a,,,
+258.4,"Harriman, Tenn.|SOU_HARRIMAN_TN",0,E,3.16p,,4.16a,,f4.37p,f10.17a,,,,,
+260.6,"Emory Gap, Tenn.|SOU_EMORY_GAP_TN",0,E,,,,,4.43p,10.12a,,,,,
+264.1,"Cardiff, Tenn.|SOU_CARDIFF_TN",0,E,,,,,f4.49p,f10.06a,,,,,
+267.8,"Rockwood, Tenn.|SOU_ROCKWOOD_TN",1,E,3.30p,2.35p,4.32a,12.52a,5.00p,10.00a,,,,,
+273.2,"Glen Alice, Tenn.|SOU_GLEN_ALICE_TN",0,E,,,,,f5.07p,f9.50a,,,,,
+276.1,"Roddy, Tenn.|SOU_RODDY_TN",0,E,,,,,f5.11p,f9.45a,,,,,
+280.6,"Lorraine, Tenn.|SOU_LORRAINE_TN",0,E,,,,,f5.17p,f9.40a,,,,,
+283.4,"Spring City, Tenn.|SOU_SPRING_CITY_TN",1,E,3.50p,,4.53a,f12.32a,5.25p,9.35a,,,,,
+287.9,"Pennine, Tenn.|SOU_PENNINE_TN",0,E,,,,,f5.31p,f9.27a,,,,,
+293.7,"Evensville, Tenn.|SOU_EVENSVILLE_TN",0,E,,,,,f5.38p,f9.20a,,,,,
+299.9,"Dayton, Tenn.|SOU_DAYTON_TN",1,E,4.10p,,5.15a,f12.10a,5.48p,9.12a,,,,,
+305.2,"Graysville, Tenn.|SOU_GRAYSVILLE_TN",0,E,,,,,f5.56p,f9.00a,,,,,
+307.7,"Coulterville, Tenn.|SOU_COULTERVILLE_TN",0,E,,,,,f6.00p,f8.56a,,,,,
+309.8,"Sale Creek, Tenn.|SOU_SALE_CREEK_TN",0,E,,,,,f6.03p,f8.53a,,,,,
+312.8,"Bakewell, Tenn.|SOU_BAKEWELL_TN",0,E,,,,,f6.07p,f8.49a,,,,,
+317.2,"Rathburn, Tenn.|SOU_RATHBURN_TN",0,E,,,,,6.14p,8.44a,,,,,
+321.1,"Daisy, Tenn.|SOU_DAISY_TN",0,E,,,,,6.24p,8.38a,,,,,
+324.7,"Cave Springs, Tenn.|SOU_CAVE_SPRINGS_TN",0,E,,,,,f6.32p,f8.29a,,,,,
+328.8,"Hixon, Tenn.|SOU_HIXON_TN",0,E,,,,,f6.38p,f8.23a,,,,,
+333.9,"Boyce, Tenn.|SOU_BOYCE_TN",0,E,,,,,f6.47p,f8.15a,,,,,
+338.2,"Chattanooga, Tenn.|SOU_CHATTANOOGA_TN",1,E,ar 5.10p / lv 5.35p,ar 12.40p / lv 1.01p,ar 6.20a / lv 6.40a,ar 10.50p / lv 11.15p,7.00p,8.05a,,,,,
+353.4,"Ooltewah, Tenn.|SOU_OOLTEWAH_TN",0,E,f6.00p,12.05p,,,,,,,,,
+378.3,"Dalton, Ga.|SOU_DALTON_GA",1,E,6.31p,11.28a,7.34a,9.48p,,,,,,,
+418.1,"Rome, Ga.|SOU_ROME_GA",1,E,7.30p,10.35a,8.30a,8.55p,,,,,,,
+440.0,"Rockmart, Ga.|SOU_ROCKMART_GA",1,E,8.08p,9.58a,9.01a,8.08p,,,,,,,
+490.9,"Atlanta, Ga.|CGA_ATLANTA_GA",1,E,ar 9.35p / lv 9.55p,ar 8.00a / lv 8.40a,ar 10.40a / lv 11.00a,ar 6.35p / lv 6.55p,,,,,,,9.45p
+494.0,"Roseland, Ga.|SOU_ROSELAND_GA",0,E,,,,,,,,,,,f9.30p
+497.1,"Constitution, Ga.|SOU_CONSTITUTION_GA",0,E,,,,,,,,,,,f9.24p
+503.8,"Ellenwood, Ga.|SOU_ELLENWOOD_GA",0,E,,,,,,,,,,,f9.13p
+509.7,"Stockbridge, Ga.|SOU_STOCKBRIDGE_GA",0,E,,,,,,,,,,,f9.03p
+515.2,"Flippen, Ga.|SOU_FLIPPEN_GA",0,E,,,,,,,,,,,f8.55p
+519.2,"McDonough, Ga.|SOU_MCDONOUGH_GA",1,E,,,,,,,,,,,8.46p
+526.4,"Locust Grove, Ga.|SOU_LOCUST_GROVE_GA",0,E,,,,,,,,,,,8.36p
+531.3,"Jenkinsburg, Ga.|SOU_JENKINSBURG_GA",0,E,,,,,,,,,,,f8.28p
+536.7,"Jackson, Ga.|SOU_JACKSON_GA",1,E,,,,,,,,,,,8.18p
+555.2,"Juliette, Ga.|SOU_JULIETTE_GA",0,E,,,,,,,,,,,7.48p
+562.8,"Dames' Ferry, Ga.|SOU_DAMES_FERRY_GA",0,E,,,,,,,,,,,f7.32p
+570.1,"Arkwright, Ga.|SOU_ARKWRIGHT_GA",0,E,,,,,,,,,,,f7.24p
+578.7,"Macon, Ga.|CGA_MACON_GA",1,E,ar 12.05a / lv 12.20a,ar 5.35a / lv 5.50a,ar 1.10p / lv 1.20p,ar 4.10p / lv 4.25p,,,,,11.00a,6.35p,7.10p
+586.6,"Sofkee, Ga.|SOU_SOFKEE_GA",0,E,,,,,,,,,f11.19a,f5.57p,
+594.7,"Warner Robins, Ga.|SOU_WARNER_ROBINS_GA",0,E,f12.49a,f4.55a,1.47p,3.39p,,,,,f11.35a,f5.40p,
+600.0,"Bonaire, Ga.|SOU_BONAIRE_GA",0,E,,,,,,,,,f11.44a,f5.27p,
+603.6,"Kathleen, Ga.|SOU_KATHLEEN_GA",0,E,,,,,,,,,f11.50a,f5.19p,
+609.6,"Clinchfield, Ga.|SOU_CLINCHFIELD_GA",0,E,,,,,,,,,f11.59a,5.08p,
+613.6,"Grovania, Ga.|SOU_GROVANIA_GA",0,E,,,,,,,,,f12.12p,f4.58p,
+617.1,"Elko, Ga.|SOU_ELKO_GA",0,E,,,,,,,,,f12.20p,f4.52p,
+622.6,"Unadilla, Ga.|SOU_UNADILLA_GA",1,E,1.28a,4.05a,,,,,,,12.33p,4.41p,
+627.5,"Pinehurst, Ga.|SOU_PINEHURST_GA",0,E,,,,,,,,,f12.41p,f4.30p,
+630.4,"Findlay, Ga.|SOU_FINDLAY_GA",0,E,,,,,,,,,f12.46p,f4.25p,
+634.9,"Vienna, Ga.|SOU_VIENNA_GA",1,E,1.43a,3.42a,,,,,,,12.54p,f4.17p,
+638.2,"Richwood, Ga.|SOU_RICHWOOD_GA",0,E,,,,,,,,,f1.00p,f4.10p,
+643.2,"Cordele, Ga.|SOU_CORDELE_GA",1,E,2.01a,3.30a,2.58p,2.22p,,,,,1.16p,4.01p,
+647.9,"Wenona, Ga.|SOU_WENONA_GA",0,E,,,,,,,,,f1.28p,f3.40p,
+653.3,"Arabi, Ga.|SOU_ARABI_GA",0,E,,,,,,,,,f1.38p,f3.30p,
+658.0,"Dakota, Ga.|SOU_DAKOTA_GA",0,E,,,,,,,,,f1.52p,f3.19p,
+663.5,"Ashburn, Ga.|SOU_ASHBURN_GA",1,E,f2.35a,f2.49a,,,,,,,2.06p,3.05p,
+666.2,"Sycamore, Ga.|SOU_SYCAMORE_GA",0,E,f2.42a,f2.42a,,,,,,,2.12p,2.58p,
+670.4,"Inaha, Ga.|SOU_INAHA_GA",0,E,,,,,,,,,f2.20p,f2.50p,
+676.8,"Chula, Ga.|SOU_CHULA_GA",0,E,,,,,,,,,f2.37p,f2.37p,
+683.9,"Tifton, Ga.|SOU_TIFTON_GA",1,E,3.12a,2.12a,3.58p,1.10p,,,,,2.53p,2.25p,
+690.6,"Eldorado, Ga.|SOU_ELDORADO_GA",0,E,,,,,,,,,f3.10p,f2.09p,
+696.8,"Lenox, Ga.|SOU_LENOX_GA",0,E,,f1.49a,,,,,,,f3.25p,f1.57p,
+704.2,"Sparks, Ga.|SOU_SPARKS_GA",0,E,,f1.39a,,,,,,,f3.40p,f1.46p,
+706.4,"Adel, Ga.|SOU_ADEL_GA",1,E,f3.46a,f1.34a,4.27p,f12.30p,,,,,3.50p,1.41p,
+712.9,"Cecil, Ga.|SOU_CECIL_GA",0,E,,,,,,,,,f4.01p,f1.30p,
+716.8,"Hahira, Ga.|SOU_HAHIRA_GA",0,E,,f1.19a,,,,,,,4.10p,1.24p,
+722.9,"Mineola, Ga.|SOU_MINEOLA_GA",0,E,,,,,,,,,f4.22p,f1.15p,
+730.3,"Valdosta, Ga.|SOU_VALDOSTA_GA",1,E,ar 4.30a / lv 4.40a,ar 12.45a / lv 12.55a,ar 5.01p / lv 5.07p,ar 11.40a / lv 11.50a,,,,,4.40p,1.00p,
+743.7,"Howell, Ga.|SOU_HOWELL_GA",0,E,,,f5.25p,f11.23a,,,,,,,
+752.4,"Haylow, Ga.|SOU_HAYLOW_GA",0,E,f5.13a,f12.08a,f5.37p,f11.08a,,,,,,,
+757.3,"Thelma, Ga.|SOU_THELMA_GA",0,E,,,f5.43p,f11.00a,,,,,,,
+777.1,"Fargo, Ga.|SOU_FARGO_GA",1,E,f5.47a,f11.36p,f6.10p,f10.35a,,,,,,,
+783.0,"Council, Ga.|SOU_COUNCIL_GA",0,E,,,f6.19p,f10.26a,,,,,,,
+813.4,"St. George, Ga.|SOU_ST_GEORGE_GA",0,E,f6.38a,f10.48p,f7.05p,f9.46a,,,,,,,
+840.4,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,7.30a,10.00p,7.55p,9.00a,,,,,,,

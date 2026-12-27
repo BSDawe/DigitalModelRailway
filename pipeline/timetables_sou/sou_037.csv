@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=141 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=142 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Union, S.C.|SOU_UNION_SC",1,E,9.10a,1.15p
+7.9,"Lockhart Junction, S.C.|SOU_LOCKHART_JUNCTION_SC",0,E,9.30a,12.50p
+14.1,"Bald Rock, S.C.|SOU_BALD_ROCK_SC",0,E,f9.55a,f12.25p
+21.7,"Lockhart, S.C.|SOU_LOCKHART_SC",1,E,10.30a,12.01p

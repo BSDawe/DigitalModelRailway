@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="daily" kind=motor name="The Goldenrod"
+#train col=c1 num=20 dir=up days="daily" kind=motor name="The Goldenrod"
+mile,station,principal,tz,c0,c1
+0.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,9.00a,5.45p
+2.8,"West End, Ala.|SOU_WEST_END_AL",0,E,f9.12a,f5.25p
+11.4,"Bessemer, Ala.|SOU_BESSEMER_AL",1,E,9.24a,5.12p
+13.1,"Burstall, Ala.|SOU_BURSTALL_AL",0,E,f9.30a,f5.05p
+19.5,"Morgan, Ala.|SOU_MORGAN_AL",0,E,f9.41a,f4.55p
+27.8,"Turner, Ala.|SOU_TURNER_AL",0,E,f9.54a,f4.42p
+31.7,"Gurnee Junction, Ala.|SOU_GURNEE_JUNCTION_AL",0,E,10.05a,4.35p
+38.7,"Maylene, Ala.|SOU_MAYLENE_AL",0,E,f10.21a,f4.20p
+42.4,"Dogwood, Ala.|SOU_DOGWOOD_AL",0,E,f10.27a,f4.15p
+45.7,"Aldrich, Ala.|SOU_ALDRICH_AL",0,E,10.33a,4.09p
+48.1,"Wilton, Ala.|SOU_WILTON_AL",1,E,10.45a,4.04p
+51.2,"Brierfield, Ala.|SOU_BRIERFIELD_AL",0,E,f10.50a,f3.55p
+52.9,"Ashby, Ala.|SOU_ASHBY_AL",0,E,f10.54a,f3.51p
+61.8,"Randolph, Ala.|SOU_RANDOLPH_AL",0,E,f11.11a,f3.38p
+69.9,"Maplesville, Ala.|SOU_MAPLESVILLE_AL",1,E,11.24a,3.23p
+74.0,"Stanton, Ala.|SOU_STANTON_AL",0,E,f11.34a,f3.15p
+79.4,"Plantersville, Ala.|SOU_PLANTERSVILLE_AL",0,E,11.45a,3.05p
+82.5,"Jones, Ala.|SOU_JONES_AL",0,E,f11.54a,f2.55p
+87.8,"Fremont, Ala.|SOU_FREMONT_AL",0,E,f12.00p,f2.50p
+92.4,"Burnsville, Ala.|SOU_BURNSVILLE_AL",0,E,12.09p,2.43p
+102.9,"Selma, Ala.|SOU_SELMA_AL",1,E,ar 12.30p / lv 1.10p,ar 2.05p / lv 2.25p
+108.3,"Potter, Ala.|SOU_POTTER_AL",0,E,f1.20p,f1.53p
+111.2,"Lake Lanier, Ala.|SOU_LAKE_LANIER_AL",0,E,f1.25p,f1.48p
+115.7,"Marion Junction, Ala.|SOU_MARION_JUNCTION_AL",0,E,1.41p,1.41p
+121.8,"Bogue Chitto, Ala.|SOU_BOGUE_CHITTO_AL",0,E,f1.51p,f1.31p
+128.8,"Safford, Ala.|SOU_SAFFORD_AL",0,E,2.05p,1.18p
+133.1,"Alberta, Ala.|SOU_ALBERTA_AL",0,E,2.12p,1.11p
+135.5,"Gastonburg, Ala.|SOU_GASTONBURG_AL",0,E,2.16p,1.06p
+138.0,"Catherine, Ala.|SOU_CATHERINE_AL",0,E,2.21p,1.01p
+144.9,"Lamison, Ala.|SOU_LAMISON_AL",0,E,f2.32p,f12.48p
+149.5,"Arlington, Ala.|SOU_ARLINGTON_AL",0,E,f2.39p,f12.40p
+151.7,"Kimbrough, Ala.|SOU_KIMBROUGH_AL",0,E,2.44p,12.35p
+156.2,"Pine Hill, Ala.|SOU_PINE_HILL_AL",0,E,2.53p,12.25p
+159.4,"Sunny South, Ala.|SOU_SUNNY_SOUTH_AL",0,E,2.58p,12.18p
+167.6,"Thomasville, Ala.|SOU_THOMASVILLE_AL",1,E,3.14p,12.05p
+171.0,"Rural, Ala.|SOU_RURAL_AL",0,E,f3.19p,f11.56a
+176.3,"Fulton, Ala.|SOU_FULTON_AL",0,E,3.28p,11.48a
+178.4,"Dickenson, Ala.|SOU_DICKENSON_AL",0,E,3.32p,11.42a
+186.4,"Whatley, Ala.|SOU_WHATLEY_AL",0,E,3.45p,11.30a
+190.6,"Suggsville, Ala.|SOU_SUGGSVILLE_AL",0,E,3.53p,11.20a
+196.4,"Walker Springs, Ala.|SOU_WALKER_SPRINGS_AL",0,E,4.03p,11.10a
+203.2,"Jackson, Ala.|SOU_JACKSON_AL",1,E,4.15p,10.52a
+206.7,"Carson, Ala.|SOU_CARSON_AL",0,E,4.25p,10.43a
+210.6,"Wagar, Ala.|SOU_WAGAR_AL",0,E,f4.33p,10.37a
+217.7,"Toinette, Ala.|SOU_TOINETTE_AL",0,E,f4.46p,f10.24a
+223.9,"McIntosh, Ala.|SOU_MCINTOSH_AL",0,E,f4.55p,f10.14a
+230.6,"Calvert, Ala.|SOU_CALVERT_AL",0,E,5.06p,10.04a
+235.7,"Mt. Vernon, Ala.|SOU_MT_VERNON_AL",0,E,5.16p,9.54a
+243.7,"Salco, Ala.|SOU_SALCO_AL",0,E,f5.28p,f9.42a
+249.3,"Creola, Ala.|SOU_CREOLA_AL",0,E,f5.36p,f9.32a
+252.2,"Satsuma, Ala.|SOU_SATSUMA_AL",0,E,f5.41p,9.27a
+259.6,"Chickasaw, Ala.|SOU_CHICKASAW_AL",0,E,f5.50p,9.15a
+265.0,"Mobile, Ala.|SOU_MOBILE_AL",1,E,6.10p,9.00a

@@ -1,0 +1,495 @@
+# written by tools/sou_gen/gen.py
+
+@table t87w T87 Chattanooga - Memphis
+@cols 45 7 35
+@days daily daily daily
+@start 11.50p 4.15p 7.45a
+@name 45 The Tennessean
+@section A C
+0.0 | Chattanooga | 11.50 4.15 7.45
+38.4 | Stevenson | x1.00 5.25 8.55
+44.9 | Fackler | - f5.34 f9.03
+50.7 | Hollywood | - f5.42 f9.10
+56.0 | Scottsboro | x1.21 5.50 9.23
+61.5 | Larkinsville | - f5.59 f9.33
+65.6 | Limrock | - f6.05 f9.38
+71.8 | Woodville | - f6.13 f9.46
+76.5 | Paint Rock (Ala.) | - 6.20 9.54
+80.7 | Gurley | - f6.29 10.00
+86.0 | Brownsboro | - f6.36 f10.07
+88.7 | Ryland | - - -
+92.7 | Chase | - f6.45 f10.19
+97.3 | Huntsville | 2.20 7.05 10.40
+102.4 | Elko (Ala.) | - f7.13 -
+107.1 | Madison (Ala.) | - 7.19 10.55
+112.6 | Greenbrier | - f7.26 f11.02
+114.7 | Belle Mina | - f7.30 f11.06
+118.2 | Irvinton | - - -
+121.7 | Decatur | 3.05 7.53 11.30
+127.8 | Trinity | - f8.02 f11.39
+134.2 | Hillsboro (Ala.) | - f8.10 f11.47
+137.9 | Wheeler | - f8.15 f11.52
+141.3 | Courtland (Ala.) | - 8.21 11.58
+147.0 | Town Creek | - 8.29 12.06
+154.3 | Leighton | - 8.39 12.15
+160.4 | Hobgood | - - -
+165.8 | Sheffield ar | 4.05 9.00 12.35
+165.8 | Sheffield lv | 4.15 9.05 12.45
+167.8 | Tuscumbia | 4.23 9.11 1.03
+179.3 | Barton (Ala.) | - . f1.20
+184.1 | Cherokee | - . 1.29
+189.5 | Margerum | - . 1.38
+197.9 | Iuka | v4.58 . 1.51
+205.5 | Burnsville (Miss.) | - . 2.02
+212.1 | Glens | - . f2.10
+220.2 | Corinth (Miss.) | 5.31 . 2.35
+225.6 | Wenasoga | - . f2.45
+229.4 | Chewalla | - . 2.51
+233.0 | Cypress | - . f2.57
+238.9 | Pocahontas | - . 3.07
+244.0 | Middleton | v6.00 . 3.17
+249.1 | Rogers Spring | - . f3.27
+255.6 | Saulsbury | - . 3.37
+261.3 | Grand Junction | 6.23 . 3.49
+264.3 | La Grange | - . f3.55
+274.2 | Moscow | - . 4.10
+282.2 | Rossville | - . 4.22
+289.3 | Collierville | - . 4.33
+292.8 | Bailey | - . f4.40
+298.6 | Germantown (Tenn.) | - . 4.52
+304.0 | White | - . f4.59
+306.4 | Normal | - . 5.03
+307.7 | Buntyn | 7.19 . 5.07
+313.7 | Memphis | 7.45 . 5.35
+
+@table t87e T87 Chattanooga - Memphis
+@cols 8 36 46
+@days daily daily daily
+@start 5.47a 8.00a 7.40p
+@name 46 The Tennessean
+@section A C
+0.0 | Memphis | . 8.00 7.40
+6.0 | Buntyn | . 8.18 7.58
+7.3 | Normal | . 8.22 -
+9.7 | White | . f8.27 -
+15.1 | Germantown (Tenn.) | . 8.37 -
+20.9 | Bailey | . f8.47 -
+24.4 | Collierville | . 8.55 -
+31.5 | Rossville | . 9.06 -
+39.5 | Moscow | . 9.19 -
+49.4 | La Grange | . f9.34 -
+52.4 | Grand Junction | . 9.42 8.50
+58.1 | Saulsbury | . 9.52 -
+64.6 | Rogers Spring | . f10.01 -
+69.7 | Middleton | . 10.10 t9.10
+74.8 | Pocahontas | . 10.19 -
+80.7 | Cypress | . f10.26 -
+84.3 | Chewalla | . 10.32 -
+88.1 | Wenasoga | . f10.38 -
+93.5 | Corinth (Miss.) | . 11.03 9.50
+101.6 | Glens | . f11.15 -
+108.2 | Burnsville (Miss.) | . 11.26 -
+115.8 | Iuka | . 11.36 t10.19
+124.2 | Margerum | . 11.52 -
+129.6 | Cherokee | . 12.01 -
+134.4 | Barton (Ala.) | . f12.08 -
+145.9 | Tuscumbia | 5.47 12.32 10.57
+147.9 | Sheffield ar | 5.54 12.45 11.05
+147.9 | Sheffield lv | 6.00 1.00 11.15
+153.3 | Hobgood | - - -
+159.4 | Leighton | 6.16 1.20 -
+166.7 | Town Creek | 6.27 1.30 -
+172.4 | Courtland (Ala.) | 6.37 1.40 -
+175.8 | Wheeler | 6.42 f1.46 -
+179.5 | Hillsboro (Ala.) | 6.47 f1.53 -
+185.9 | Trinity | 6.54 f2.01 -
+192.0 | Decatur | 7.15 2.25 12.10
+195.5 | Irvinton | - - -
+199.0 | Belle Mina | 7.29 f2.44 -
+201.1 | Greenbrier | f7.33 f2.48 -
+206.6 | Madison (Ala.) | 7.40 2.57 -
+211.3 | Elko (Ala.) | f7.46 - -
+216.4 | Huntsville | 8.05 3.25 12.45
+221.0 | Chase | 8.13 f3.37 -
+225.0 | Ryland | - - -
+227.7 | Brownsboro | 8.21 f3.46 -
+233.0 | Gurley | 8.27 3.53 -
+237.2 | Paint Rock (Ala.) | 8.33 4.00 -
+241.9 | Woodville | 8.40 f4.08 -
+248.1 | Limrock | 8.48 f4.17 -
+252.2 | Larkinsville | 8.53 f4.23 -
+257.7 | Scottsboro | 9.00 4.30 z1.38
+263.0 | Hollywood | 9.10 f4.45 -
+268.8 | Fackler | 9.18 f4.55 -
+275.3 | Stevenson | 9.30 5.10 z2.00
+313.7 | Chattanooga | 10.50 6.25 3.10
+
+@table t88n T88 Clinton - Jellico - Fonde
+@cols Mt88n_1x Mt88n_2x
+@days exSun exSun
+@start 8.55a 6.40a
+@section A E
+0.0 | Clinton | 8.55 .
+5.9 | Offutt | ~9.19 .
+7.8 | Knapp | ~9.27 .
+10.5 | Lake City (Tenn.) | ~9.38 .
+14.8 | Vasper | ~9.55 .
+17.5 | Careyville | ~10.06 .
+23.4 | Turley | ~10.30 .
+26.1 | Buckeye | ~10.41 .
+28.1 | Pioneer | ~10.49 .
+34.2 | Elk Valley | ~11.14 .
+41.1 | Newcomb | ~11.42 .
+44.4 | Jellico | 11.55 6.40
+53.2 | Hyde | . ~7.50
+55.6 | Anthras | . ~8.09
+56.7 | Dilley | . ~8.18
+58.2 | Clairfield | . ~8.30
+60.4 | Valley Creek | . ~8.48
+62.3 | Pruden | . ~9.03
+63.8 | Fonde | . 9.15
+
+@table t88s T88 Clinton - Jellico - Fonde
+@cols Mt88s_3x Mt88s_4x
+@days exSun exSun
+@start 9.55a 7.30a
+@section A E
+0.0 | Fonde | 9.55 .
+1.5 | Pruden | ~10.03 .
+3.4 | Valley Creek | ~10.13 .
+5.6 | Clairfield | ~10.25 .
+7.1 | Dilley | ~10.33 .
+8.2 | Anthras | ~10.39 .
+10.6 | Hyde | ~10.52 .
+19.4 | Jellico | 11.40 7.30
+22.7 | Newcomb | . ~7.48
+29.6 | Elk Valley | . ~8.25
+35.7 | Pioneer | . ~8.58
+37.7 | Buckeye | . ~9.09
+40.4 | Turley | . ~9.24
+46.3 | Careyville | . ~9.55
+49.0 | Vasper | . ~10.10
+53.3 | Lake City (Tenn.) | . ~10.33
+56.0 | Knapp | . ~10.48
+57.9 | Offutt | . ~10.58
+63.8 | Clinton | . 11.30
+
+@table t93s T93 Macon - Jesup - Jacksonville
+@cols 7 27
+@days daily daily
+@start 12.55a 11.10a
+@name 7 Kansas City-Florida Special
+@name 27 The Cracker
+@note motor 27
+@section A E
+0.0 | Macon | 12.55 11.10
+9.3 | Reids | - f11.29
+16.0 | Bullard | - f11.38
+20.0 | Adams Park | - f11.44
+26.1 | Westlake | - f11.54
+32.7 | McGriff | - f12.04
+38.7 | Cochran | 1.53 12.20
+44.4 | Empire | - 12.30
+50.0 | Gresston | - 12.37
+58.3 | Eastman | 2.32 1.01
+67.9 | Chauncey | f2.47 1.15
+73.7 | Achord | - f1.26
+76.9 | Helena (Ga.) | 2.59 1.32
+78.3 | McRae | 3.07 1.40
+83.3 | Scotland | g3.14 1.47
+88.3 | Towns | - 1.55
+95.1 | Lumber City | 3.35 2.07
+102.4 | Hazlehurst | 3.48 2.20
+108.5 | Graham (Ga.) | h3.58 2.30
+111.8 | Prentiss | - f2.40
+115.0 | Baxley | 4.16 2.48
+118.9 | Wheaton | - f2.54
+124.5 | Surrency | f4.34 3.04
+129.4 | Brentwood | - -
+140.3 | Odum | f4.53 3.20
+149.6 | Jesup | 5.15 3.40
+244.5 | Jacksonville | 7.30 .
+
+@table t93n T93 Macon - Jesup - Jacksonville
+@cols 8 26
+@days daily daily
+@start 9.05p 11.15a
+@name 8 Kansas City-Florida Special
+@name 26 The Cracker
+@note motor 26
+@section A E
+0.0 | Jacksonville | 9.05 .
+94.9 | Jesup | 11.10 11.15
+104.2 | Odum | f11.28 11.29
+115.1 | Brentwood | - -
+120.0 | Surrency | f11.45 11.43
+125.6 | Wheaton | - f11.50
+129.5 | Baxley | 12.01 12.01
+132.7 | Prentiss | - f12.06
+136.0 | Graham (Ga.) | h12.17 12.15
+142.1 | Hazlehurst | 12.28 12.25
+149.4 | Lumber City | 12.40 12.37
+156.2 | Towns | - 12.49
+161.2 | Scotland | g1.00 1.00
+166.2 | McRae | 1.09 1.12
+167.6 | Helena (Ga.) | 1.19 1.20
+170.8 | Achord | - f1.26
+176.6 | Chauncey | f1.33 1.36
+186.2 | Eastman | 1.47 1.52
+194.5 | Gresston | - 2.05
+200.1 | Empire | f2.09 2.12
+205.8 | Cochran | 2.18 2.26
+211.8 | McGriff | - f2.36
+218.4 | Westlake | - f2.46
+224.5 | Adams Park | - f2.56
+228.5 | Bullard | - f3.03
+235.2 | Reids | - f3.13
+244.5 | Macon | 3.40 3.35
+
+@table t93s_b T93b Jesup - Brunswick
+@cols 27 7-a
+@days daily daily
+@start 3.40p 5.40a
+@name 27 The Cracker
+@note motor 27 7-a
+@section A E
+0.0 | Jesup | 3.40 5.40
+6.6 | Gardi | - -
+9.5 | Pendarvis | f3.59 f6.00
+16.5 | Mt. Pleasant (Ga.) | f4.11 f6.11
+20.2 | Everett | 4.18 6.19
+30.3 | Sterling | f4.33 f6.38
+33.8 | Southern Junction | 4.39 6.47
+39.3 | Brunswick | 5.00 7.10
+
+@table t93n_b T93b Jesup - Brunswick
+@cols 26 8-a
+@days daily daily
+@start 9.45a 9.35p
+@name 26 The Cracker
+@note motor 26 8-a
+@section A E
+0.0 | Brunswick | 9.45 9.35
+5.5 | Southern Junction | 10.00 9.50
+9.0 | Sterling | f10.06 f9.56
+19.1 | Everett | 10.21 10.11
+22.8 | Mt. Pleasant (Ga.) | f10.27 f10.18
+29.8 | Pendarvis | f10.39 f10.30
+32.7 | Gardi | - -
+39.3 | Jesup | 11.15 11.00
+
+@table t94s T94 Valdosta - Palatka
+@cols M13
+@days exSun
+@start 7.00a
+@section A E
+0.0 | Valdosta | 7.00
+6.0 | Dasher | -
+11.8 | Lake Park | 7.35
+19.1 | Jennings | 7.50
+30.6 | Jasper (Fla.) | 8.15
+41.2 | Genoa | f8.35
+44.7 | Facil | -
+48.1 | White Springs | 8.50
+54.4 | Winfield (Fla.) | -
+60.0 | Lake City (Fla.) | 9.25
+70.7 | Lulu | f9.50
+81.3 | Lake Butler | 10.15
+87.4 | New River (Fla.) | f10.30
+92.3 | Sampson City | 10.40
+98.0 | Hampton (Fla.) | 11.25
+101.8 | Theressa | 12.05
+106.9 | Keystone Heights | -
+108.3 | Lake Geneva | f12.25
+112.9 | Putnam Hall | f12.45
+115.5 | Grandin | f1.00
+117.5 | Florahome | -
+123.8 | Carraway | -
+135.4 | Palatka | 3.00
+
+@table t94n T94 Valdosta - Palatka
+@cols M14
+@days exSun
+@start 9.00a
+@section A E
+0.0 | Palatka | 9.00
+11.6 | Carraway | -
+17.9 | Florahome | -
+19.9 | Grandin | f10.10
+22.5 | Putnam Hall | f10.20
+27.1 | Lake Geneva | f10.35
+28.5 | Keystone Heights | -
+33.6 | Theressa | 10.55
+37.4 | Hampton (Fla.) | 11.25
+43.1 | Sampson City | 11.45
+48.0 | New River (Fla.) | f11.55
+54.1 | Lake Butler | 12.20
+64.7 | Lulu | f12.55
+75.4 | Lake City (Fla.) | 1.55
+81.0 | Winfield (Fla.) | -
+87.3 | White Springs | 2.40
+90.7 | Facil | -
+94.2 | Genoa | f3.05
+104.8 | Jasper (Fla.) | 3.30
+116.3 | Jennings | 4.00
+123.6 | Lake Park | 4.25
+129.4 | Dasher | -
+135.4 | Valdosta | 6.00
+
+@table t98e T98 St. Louis - Louisville - Danville
+@cols 23
+@days daily
+@start 7.50a
+@section A C
+0.0 | St. Louis | 7.50
+3.2 | East St. Louis | 8.10
+17.5 | Belleville | 8.42
+24.1 | Scott Field | 8.58
+32.9 | New Baden | 9.08
+38.0 | Albers | f9.15
+42.1 | Germantown (Ill.) | f9.21
+46.6 | Bartelso | f9.28
+52.9 | Posey | f9.36
+57.6 | Hoffman | f9.43
+65.1 | Centralia | 9.50
+72.1 | Walnut Hill | f10.21
+78.2 | Dix | f10.30
+87.3 | Mt. Vernon (Ill.) | 10.45
+93.4 | Marlow (Ill.) | f11.05
+96.1 | Bluford | f11.10
+101.8 | Keenes | f11.18
+104.7 | Wayne City | 11.24
+107.8 | Sims | f11.29
+117.6 | Fairfield | 11.43
+121.8 | Merriam | -
+126.1 | Golden Gate | 11.56
+129.1 | Ellery | -
+134.4 | Albion | 12.11
+138.5 | Brown's | 12.20
+142.6 | Bellmont | f12.29
+145.7 | Maud | f12.34
+151.1 | Mt. Carmel | 12.55
+162.5 | Princeton (Ind.) | 1.20
+170.0 | Francisco | f1.38
+175.6 | Oakland City | 1.47
+183.8 | Winslow | 2.00
+190.1 | Velpen | -
+194.9 | Duff | -
+199.6 | Huntingburg | 2.36
+206.9 | St. Anthony | 2.51
+214.5 | Birdseye | 3.03
+216.5 | Riceville (Ind.) | -
+219.4 | Eckerty | f3.12
+222.8 | Taswell | f3.19
+228.9 | English | 3.31
+231.8 | Temple | -
+236.3 | Marengo | 3.45
+240.6 | Milltown | 3.55
+244.4 | De Pauw | f4.05
+248.0 | Ramsey | 4.17
+251.2 | Corydon Junction | 4.26
+253.5 | Crandall | 4.34
+259.4 | Georgetown (Ind.) | 4.44
+262.4 | Duncan (Ind.) | f4.49
+268.3 | New Albany | 5.00
+277.1 | Louisville | 6.45
+283.9 | Buechel | f6.58
+288.1 | Jeffersontown | f7.05
+290.7 | Tucker | f7.10
+294.7 | Fisherville | f7.17
+297.2 | Clark | f7.24
+301.4 | Veechdale | -
+304.8 | Joyes | -
+309.3 | Shelbyville | 7.48
+313.3 | Hooper | f7.58
+316.3 | Hemp Ridge | f8.04
+319.0 | Waddy | f8.09
+323.9 | Avenstoke | f8.16
+328.2 | Alton | f8.23
+332.2 | Lawrenceburg | 8.43
+336.7 | McBrayer | -
+338.7 | Nevin | f8.53
+340.6 | Salvisa | f8.57
+342.7 | Vanarsdell | -
+345.6 | Talmage | f9.04
+352.9 | Harrodsburg | 9.30
+362.1 | Danville (Ky.) | 10.00
+
+@table t98w T98 St. Louis - Louisville - Danville
+@cols 24
+@days daily
+@start 4.30a
+@section A C
+0.0 | Danville (Ky.) | 4.30
+9.2 | Harrodsburg | 4.50
+16.5 | Talmage | f5.10
+19.4 | Vanarsdell | -
+21.5 | Salvisa | f5.16
+23.4 | Nevin | f5.19
+25.4 | McBrayer | -
+29.9 | Lawrenceburg | 5.28
+33.9 | Alton | f5.48
+38.2 | Avenstoke | f5.56
+43.1 | Waddy | f6.04
+45.8 | Hemp Ridge | f6.09
+48.8 | Hooper | f6.14
+52.8 | Shelbyville | 6.25
+57.3 | Joyes | -
+60.7 | Veechdale | -
+64.9 | Clark | f6.46
+67.4 | Fisherville | f6.51
+71.4 | Tucker | f7.00
+74.0 | Jeffersontown | f7.04
+78.2 | Buechel | f7.10
+85.0 | Louisville | 7.25
+93.8 | New Albany | 8.32
+99.7 | Duncan (Ind.) | -
+102.7 | Georgetown (Ind.) | f9.01
+108.6 | Crandall | 9.10
+110.9 | Corydon Junction | 9.16
+114.1 | Ramsey | f9.22
+117.7 | De Pauw | f9.28
+121.5 | Milltown | 9.38
+125.8 | Marengo | f9.46
+130.3 | Temple | -
+133.2 | English | 10.02
+139.3 | Taswell | f10.16
+142.7 | Eckerty | f10.23
+145.6 | Riceville (Ind.) | -
+147.6 | Birdseye | 10.33
+155.2 | St. Anthony | 10.44
+162.5 | Huntingburg | 11.05
+167.2 | Duff | -
+172.0 | Velpen | -
+178.3 | Winslow | 11.40
+186.5 | Oakland City | 11.53
+192.1 | Francisco | f12.06
+199.6 | Princeton (Ind.) | 12.30
+211.0 | Mt. Carmel | 12.55
+216.4 | Maud | f1.03
+219.5 | Bellmont | f1.08
+223.6 | Brown's | 1.15
+227.7 | Albion | 1.22
+233.0 | Ellery | -
+236.0 | Golden Gate | f1.34
+240.3 | Merriam | -
+244.5 | Fairfield | 1.51
+254.3 | Sims | f2.08
+257.4 | Wayne City | 2.13
+260.3 | Keenes | f2.20
+266.0 | Bluford | f2.29
+268.7 | Marlow (Ill.) | f2.34
+274.8 | Mt. Vernon (Ill.) | 2.50
+283.9 | Dix | f3.10
+290.0 | Walnut Hill | f3.24
+297.0 | Centralia | 3.40
+304.5 | Hoffman | f4.00
+309.2 | Posey | f4.07
+315.5 | Bartelso | f4.15
+320.0 | Germantown (Ill.) | f4.22
+324.1 | Albers | f4.28
+329.2 | New Baden | 4.35
+338.0 | Scott Field | 4.48
+344.6 | Belleville | 5.07
+358.9 | East St. Louis | 5.45
+362.1 | St. Louis | 6.10

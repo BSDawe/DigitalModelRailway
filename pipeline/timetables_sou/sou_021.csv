@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=13 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=14 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Valdosta, Ga.|SOU_VALDOSTA_GA",1,E,7.00a,6.00p
+11.8,"Lake Park, Ga.|SOU_LAKE_PARK_GA",0,E,7.35a,4.25p
+19.1,"Jennings, Fla.|SOU_JENNINGS_FL",0,E,7.50a,4.00p
+30.6,"Jasper, Fla.|SOU_JASPER_FL",1,E,8.15a,3.30p
+41.2,"Genoa, Fla.|SOU_GENOA_FL",0,E,f8.35a,f3.05p
+48.1,"White Springs, Fla.|SOU_WHITE_SPRINGS_FL",1,E,8.50a,2.40p
+60.0,"Lake City, Fla.|SOU_LAKE_CITY_FL",1,E,9.25a,1.55p
+70.7,"Lulu, Fla.|SOU_LULU_FL",0,E,f9.50a,f12.55p
+81.3,"Lake Butler, Fla.|SOU_LAKE_BUTLER_FL",1,E,10.15a,12.20p
+87.4,"New River, Fla.|SOU_NEW_RIVER_FL",0,E,f10.30a,f11.55a
+92.3,"Sampson City, Fla.|SOU_SAMPSON_CITY_FL",0,E,10.40a,11.45a
+98.0,"Hampton, Fla.|SOU_HAMPTON_FL",1,E,11.25a,11.25a
+101.8,"Theressa, Fla.|SOU_THERESSA_FL",0,E,12.05p,10.55a
+108.3,"Lake Geneva, Fla.|SOU_LAKE_GENEVA_FL",0,E,f12.25p,f10.35a
+112.9,"Putnam Hall, Fla.|SOU_PUTNAM_HALL_FL",0,E,f12.45p,f10.20a
+115.5,"Grandin, Fla.|SOU_GRANDIN_FL",0,E,f1.00p,f10.10a
+135.4,"Palatka, Fla.|SOU_PALATKA_FL",1,E,3.00p,9.00a

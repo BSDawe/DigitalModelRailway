@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=115 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=116 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Selma, Ala.|SOU_SELMA_AL",1,E,11.01a,6.05p
+5.4,"Potter, Ala.|SOU_POTTER_AL",0,E,f11.15a,f5.50p
+8.3,"Lake Lanier, Ala.|SOU_LAKE_LANIER_AL",0,E,f11.20a,f5.45p
+12.8,"Marion Junction, Ala.|SOU_MARION_JUNCTION_AL",0,E,11.45a,5.33p
+16.0,"Massillon, Ala.|SOU_MASSILLON_AL",0,E,f11.52a,f5.23p
+20.2,"Brown, Ala.|SOU_BROWN_AL",0,E,f12.02p,f5.15p
+24.4,"Tayloe, Ala.|SOU_TAYLOE_AL",0,E,f12.12p,f5.07p
+28.7,"Uniontown, Ala.|SOU_UNIONTOWN_AL",1,E,12.35p,4.57p
+33.7,"Faunsdale, Ala.|SOU_FAUNSDALE_AL",0,E,f12.48p,f4.47p
+40.8,"Gallion, Ala.|SOU_GALLION_AL",0,E,f1.05p,f4.32p
+48.9,"Demopolis, Ala.|SOU_DEMOPOLIS_AL",1,E,2.00p,4.00p

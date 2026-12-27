@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 50 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger
+#train col=c1 num=24 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Charlotte, N.C.|SOU_CHARLOTTE_NC",1,E,7.15p,8.05a
+10.4,"Pineville, N.C.|SOU_PINEVILLE_NC",0,E,7.39p,7.35a
+17.0,"Fort Mill, S.C.|SOU_FORT_MILL_SC",0,E,7.49p,7.25a
+20.5,"Celriver, S.C.|SOU_CELRIVER_SC",0,E,f7.55p,
+25.0,"Rock Hill, S.C.|SOU_ROCK_HILL_SC",1,E,8.10p,7.12a
+30.8,"Ogden, S.C.|SOU_OGDEN_SC",0,E,f8.19p,f6.55a
+34.0,"Smith, S.C.|SOU_SMITH_SC",0,E,f8.24p,f6.50a
+37.3,"Lewis, S.C.|SOU_LEWIS_SC",0,E,f8.29p,f6.45a
+44.2,"Chester, S.C.|SOU_CHESTER_SC",1,E,8.40p,6.33a
+46.9,"Evans, S.C.|SOU_EVANS_SC",0,E,f8.50p,f6.25a
+55.8,"Blackstock, S.C.|SOU_BLACKSTOCK_SC",0,E,9.04p,6.14a
+58.4,"Woodward, S.C.|SOU_WOODWARD_SC",0,E,f9.09p,f6.08a
+66.4,"Adger, S.C.|SOU_ADGER_SC",0,E,f9.19p,f5.56a
+71.2,"Winnsboro, S.C.|SOU_WINNSBORO_SC",1,E,9.30p,5.48a
+77.3,"Simpson, S.C.|SOU_SIMPSON_SC",0,E,f9.40p,f5.34a
+82.8,"Ridgeway, S.C.|SOU_RIDGEWAY_SC",0,E,9.48p,5.27a
+89.9,"Blythewood, S.C.|SOU_BLYTHEWOOD_SC",0,E,9.59p,f5.17a
+108.3,"Columbia, S.C.|SOU_COLUMBIA_SC",1,E,ar 10.30p / lv 11.00p,ar 4.25a / lv 4.45a
+145.2,"Salley, S.C.|SOU_SALLEY_SC",0,E,f12.10a,f3.32a
+150.2,"Springfield, S.C.|SOU_SPRINGFIELD_SC",0,E,f12.19a,f3.25a
+161.2,"Blackville, S.C.|SOU_BLACKVILLE_SC",1,E,12.34a,3.10a
+170.5,"Barnwell, S.C.|SOU_BARNWELL_SC",1,E,f12.56a,f2.52a
+186.8,"Allendale, S.C.|SOU_ALLENDALE_SC",1,E,1.30a,2.25a
+238.9,"Hardeeville, S.C.|SOU_HARDEEVILLE_SC",0,E,2.50a,1.15a
+259.3,"Savannah, Ga.|SOU_SAVANNAH_GA",1,E,ar 3.30a / lv 3.45a,ar 12.30a / lv 12.40a
+316.4,"Jesup, Ga.|SOU_JESUP_GA",1,E,5.05a,11.10p

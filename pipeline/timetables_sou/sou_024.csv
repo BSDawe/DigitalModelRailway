@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=passenger
+#train col=c1 num=13 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"North Wilkesboro, N.C.|SOU_NORTH_WILKESBORO_NC",1,E,2.00p,10.50a
+9.0,"Roaring River, N.C.|SOU_ROARING_RIVER_NC",0,E,2.18p,10.30a
+13.4,"Ronda, N.C.|SOU_RONDA_NC",0,E,2.26p,10.22a
+19.3,"Elkin, N.C.|SOU_ELKIN_NC",1,E,2.45p,10.10a
+29.7,"Crutchfield, N.C.|SOU_CRUTCHFIELD_NC",0,E,3.07p,f9.40a
+35.6,"Rockford, N.C.|SOU_ROCKFORD_NC",0,E,3.19p,9.29a
+42.3,"Siloam, N.C.|SOU_SILOAM_NC",0,E,3.30p,f9.19a
+52.5,"Donnaha, N.C.|SOU_DONNAHA_NC",0,E,3.48p,9.03a
+57.1,"Tobaccoville, N.C.|SOU_TOBACCOVILLE_NC",0,E,f3.56p,f8.55a
+61.7,"Rural Hall, N.C.|SOU_RURAL_HALL_NC",0,E,4.06p,8.48a
+67.0,"Bethania, N.C.|SOU_BETHANIA_NC",0,E,f4.16p,f8.34a
+74.6,"Winston-Salem, N.C.|NW_WINSTON_SALEM_NC",1,E,4.40p,8.20a

@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=Mt88n_2x num= dir=down days="ex Sun" kind=mixed
+#train col=Mt88s_3x num= dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,Mt88n_2x,Mt88s_3x
+0.0,"Jellico, Tenn.|SOU_JELLICO_TN",1,E,6.40a,11.40a
+8.8,"Hyde, Tenn.|SOU_HYDE_TN",0,E,7.50a,10.52a
+11.2,"Anthras, Tenn.|SOU_ANTHRAS_TN",0,E,8.09a,10.39a
+12.3,"Dilley, Tenn.|SOU_DILLEY_TN",0,E,8.18a,10.33a
+13.8,"Clairfield, Tenn.|SOU_CLAIRFIELD_TN",0,E,8.30a,10.25a
+16.0,"Valley Creek, Tenn.|SOU_VALLEY_CREEK_TN",0,E,8.48a,10.13a
+17.9,"Pruden, Tenn.|SOU_PRUDEN_TN",0,E,9.03a,10.03a
+19.4,"Fonde, Ky.|SOU_FONDE_KY",1,E,9.15a,9.55a

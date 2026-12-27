@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Sheffield, Ala.|SOU_SHEFFIELD_AL",1,E,6.00a,10.20p
+2.0,"Tuscumbia, Ala.|SOU_TUSCUMBIA_AL",1,E,6.06a,10.10p
+2.8,"Tuscumbia (5th St.), Ala.|SOU_TUSCUMBIA_5TH_ST_AL",0,E,6.09a,10.07p
+14.2,"Littleville, Ala.|SOU_LITTLEVILLE_AL",0,E,f6.35a,f9.41p
+17.9,"Good Springs, Ala.|SOU_GOOD_SPRINGS_AL",0,E,f6.41a,f9.34p
+21.2,"Russellville, Ala.|SOU_RUSSELLVILLE_AL",1,E,6.55a,9.27p
+24.8,"Isbell, Ala.|SOU_ISBELL_AL",0,E,f7.03a,f9.15p
+30.1,"Spruce Pine, Ala.|SOU_SPRUCE_PINE_AL",0,E,7.18a,9.00p
+33.5,"Phil Campbell, Ala.|SOU_PHIL_CAMPBELL_AL",0,E,7.26a,8.53p
+39.3,"Bear Creek, Ala.|SOU_BEAR_CREEK_AL",0,E,f7.37a,f8.41p
+45.7,"Haleyville, Ala.|SOU_HALEYVILLE_AL",1,E,7.52a,8.30p
+50.0,"Delmar, Ala.|SOU_DELMAR_AL",0,E,f8.02a,f8.20p
+56.7,"Natural Bridge, Ala.|SOU_NATURAL_BRIDGE_AL",0,E,f8.15a,f8.08p
+61.6,"Lynn, Ala.|SOU_LYNN_AL",0,E,8.26a,7.57p
+68.0,"Nauvoo, Ala.|SOU_NAUVOO_AL",0,E,8.37a,7.46p
+73.4,"Prospect, Ala.|SOU_PROSPECT_AL",0,E,f8.48a,f7.34p
+80.2,"Gamble, Ala.|SOU_GAMBLE_AL",0,E,f9.00a,f7.20p
+86.0,"Jasper, Ala.|SOU_JASPER_AL",1,E,9.15a,7.10p
+95.6,"Parrish, Ala.|SOU_PARRISH_AL",1,E,9.35a,6.45p

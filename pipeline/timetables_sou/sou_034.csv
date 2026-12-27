@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=131 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=132 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Edgefield, S.C.|SOU_EDGEFIELD_SC",1,E,8.45a,2.20p
+6.1,"Trenton, S.C.|SOU_TRENTON_SC",1,E,ar 9.20a / lv 10.00a,ar 1.35p / lv 2.00p
+23.6,"Aiken, S.C.|SOU_AIKEN_SC",1,E,10.45a,1.00p

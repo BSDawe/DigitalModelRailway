@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+#train col=c2 num=7 dir=down days="daily" kind=passenger
+#train col=c3 num=14 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Richmond, Va.|SOU_RICHMOND_VA",1,E,11.00p,8.15a,3.00p,5.20p
+3.8,"Granite, Va.|SOU_GRANITE_VA",0,E,,,f3.08p,f5.09p
+7.2,"Bon Air, Va.|SOU_BON_AIR_VA",0,E,f11.20p,7.58a,3.14p,5.03p
+9.8,"Robious, Va.|SOU_ROBIOUS_VA",0,E,,f7.54a,f3.19p,f4.57p
+12.3,"Midlothian, Va.|SOU_MIDLOTHIAN_VA",0,E,f11.28p,7.49a,3.25p,4.51p
+17.1,"Hallsboro, Va.|SOU_HALLSBORO_VA",0,E,,7.39a,f3.33p,f4.42p
+20.3,"Moseley, Va.|SOU_MOSELEY_VA",0,E,f11.40p,7.33a,3.39p,4.35p
+26.1,"Mattoax, Va.|SOU_MATTOAX_VA",0,E,,f7.21a,3.48p,4.25p
+29.7,"Chula, Va.|SOU_CHULA_VA",0,E,f12.01a,7.15a,4.00p,4.20p
+35.2,"Amelia, Va.|SOU_AMELIA_VA",1,E,f12.12a,7.05a,4.10p,4.10p
+42.6,"Jetersville, Va.|SOU_JETERSVILLE_VA",0,E,f12.24a,f6.55a,4.25p,4.00p
+52.7,"Burkeville, Va.|SOU_BURKEVILLE_VA",1,E,12.40a,6.35a,4.40p,3.35p
+60.2,"Green Bay, Va.|SOU_GREEN_BAY_VA",0,E,f12.50a,f6.18a,f4.57p,3.23p
+64.2,"Meherrin, Va.|SOU_MEHERRIN_VA",0,E,f12.56a,6.12a,5.04p,3.18p
+68.0,"Simplicity, Va.|SOU_SIMPLICITY_VA",0,E,,f6.05a,,f3.12p
+72.7,"Keysville, Va.|SOU_KEYSVILLE_VA",1,E,1.18a,5.50a,5.25p,3.02p
+82.6,"Drake's Branch, Va.|SOU_DRAKES_BRANCH_VA",0,E,1.30a,5.39a,5.40p,2.52p
+86.1,"Saxe, Va.|SOU_SAXE_VA",0,E,f1.38a,f5.30a,5.51p,2.40p
+89.0,"Randolph, Va.|SOU_RANDOLPH_VA",0,E,,f5.25a,5.56p,2.34p
+93.5,"Clover, Va.|SOU_CLOVER_VA",0,E,f1.50a,5.18a,6.07p,2.27p
+99.3,"Scottsburg, Va.|SOU_SCOTTSBURG_VA",0,E,f1.58a,f5.06a,6.18p,2.16p
+108.2,"South Boston, Va.|SOU_SOUTH_BOSTON_VA",1,E,2.10a,4.53a,6.30p,2.00p
+116.7,"New's Ferry, Va.|SOU_NEWS_FERRY_VA",0,E,,f4.33a,f6.50p,1.40p
+121.0,"Pace, Va.|SOU_PACE_VA",0,E,f2.43a,f4.25a,6.57p,1.33p
+126.2,"Barksdale, Va.|SOU_BARKSDALE_VA",0,E,,f4.17a,f7.05p,f1.25p
+129.0,"Sutherlin, Va.|SOU_SUTHERLIN_VA",0,E,f2.56a,f4.12a,7.10p,1.20p
+134.8,"Ringgold, Va.|SOU_RINGGOLD_VA",0,E,,f4.02a,7.18p,1.11p
+139.7,"Danville, Va.|SOU_DANVILLE_VA",1,E,3.20a,3.50a,7.30p,1.00p

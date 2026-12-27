@@ -1,0 +1,101 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="daily" kind=passenger name="The Pelican"
+#train col=c1 num=42 dir=up days="daily" kind=passenger name="The Pelican"
+#train col=c2 num=43 dir=down days="daily" kind=passenger
+#train col=c3 num=44 dir=up days="daily" kind=passenger
+#train col=c4 num=17 dir=down days="daily" kind=passenger name="Birmingham Special"
+#train col=c5 num=18 dir=up days="daily" kind=passenger name="Birmingham Special"
+#train col=c6 num=4 dir=up days="daily" kind=passenger
+#train col=c7 num=1 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Bristol, Va.|NW_BRISTOL_VA",1,E,10.10a,7.40p,,,2.10a,2.10a,12.30a,5.00a
+6.0,"Vance, Tenn.|SOU_VANCE_TN",0,E,,,,,,,f12.12a,f5.12a
+11.2,"Bluff City, Tenn.|SOU_BLUFF_CITY_TN",0,E,,,,,,,f12.02a,5.21a
+16.0,"Piney Flats, Tenn.|SOU_PINEY_FLATS_TN",0,E,,,,,,,f11.53p,5.29a
+19.8,"Watauga, Tenn.|SOU_WATAUGA_TN",0,E,,,,,,,11.47p,5.36a
+24.8,"Johnson City, Tenn.|SOU_JOHNSON_CITY_TN",1,E,10.56a,6.47p,,,2.50a,1.31a,11.36p,6.10a
+33.1,"Jonesboro, Tenn.|SOU_JONESBORO_TN",1,E,11.10a,6.30p,,,3.02a,1.15a,10.44p,6.28a
+38.0,"Telford, Tenn.|SOU_TELFORD_TN",0,E,,,,,,,f10.34p,f6.35a
+43.3,"Limestone, Tenn.|SOU_LIMESTONE_TN",0,E,,,,,,,f10.24p,f6.47a
+50.5,"Afton, Tenn.|SOU_AFTON_TN",0,E,,,,,,,f10.15p,f7.00a
+56.7,"Greeneville, Tenn.|SOU_GREENEVILLE_TN",1,E,11.47a,5.53p,,,3.35a,12.44a,10.02p,7.25a
+63.5,"Rader, Tenn.|SOU_RADER_TN",0,E,,,,,,,f9.31p,f7.40a
+67.5,"Midway, Tenn.|SOU_MIDWAY_TN",0,E,,,,,,,f9.24p,f7.52a
+71.4,"Mohawk, Tenn.|SOU_MOHAWK_TN",0,E,,,,,,,9.18p,8.00a
+75.7,"Bulls Gap, Tenn.|SOU_BULLS_GAP_TN",1,E,12.15p,5.22p,,,,,9.10p,8.12a
+79.0,"Whitesburg, Tenn.|SOU_WHITESBURG_TN",0,E,,,,,,,f8.58p,f8.20a
+82.6,"Russellville, Tenn.|SOU_RUSSELLVILLE_TN",0,E,,,,,,,f8.53p,f8.30a
+89.0,"Morristown, Tenn.|SOU_MORRISTOWN_TN",1,E,12.42p,5.00p,,,4.22a,11.57p,8.43p,8.50a
+97.1,"Talbott, Tenn.|SOU_TALBOTT_TN",0,E,,,,,,,f8.23p,f9.08a
+101.8,"Jefferson City, Tenn.|SOU_JEFFERSON_CITY_TN",1,E,12.59p,4.36p,,,,,8.15p,9.20a
+105.9,"New Market, Tenn.|SOU_NEW_MARKET_TN",0,E,,,,,,,f8.07p,f9.30a
+111.0,"Hodges, Tenn.|SOU_HODGES_TN",0,E,,,,,,,f8.00p,f9.39a
+114.2,"Strawberry Plains, Tenn.|SOU_STRAWBERRY_PLAINS_TN",0,E,,,,,,,f7.56p,f9.44a
+117.0,"Mascot, Tenn.|SOU_MASCOT_TN",0,E,,,,,,,f7.52p,f9.50a
+130.8,"Knoxville, Tenn.|SOU_KNOXVILLE_TN",1,E,ar 1.40p / lv 1.50p,ar 3.40p / lv 3.55p,,,ar 5.15a / lv 5.25a,ar 10.50p / lv 11.00p,7.30p,10.20a
+154.1,"Lenoir City, Tenn.|SOU_LENOIR_CITY_TN",1,E,2.22p,3.04p,,,5.58a,10.18p,,
+159.7,"Loudon, Tenn.|SOU_LOUDON_TN",1,E,2.33p,2.53p,,,6.08a,10.04p,,
+165.6,"Philadelphia, Tenn.|SOU_PHILADELPHIA_TN",0,E,f2.43p,f2.43p,,,,,,
+172.1,"Sweetwater, Tenn.|SOU_SWEETWATER_TN",1,E,2.54p,2.29p,,,6.28a,9.48p,,
+179.9,"Niota, Tenn.|SOU_NIOTA_TN",0,E,f3.08p,f2.15p,,,,,,
+186.0,"Athens, Tenn.|SOU_ATHENS_TN",1,E,3.19p,2.05p,,,6.47a,9.28p,,
+193.5,"Riceville, Tenn.|SOU_RICEVILLE_TN",0,E,f3.31p,f1.50p,,,,,,
+201.0,"Charleston, Tenn.|SOU_CHARLESTON_TN",0,E,f3.42p,f1.37p,,,,,,
+212.8,"Cleveland, Tenn.|SOU_CLEVELAND_TN",1,E,4.01p,1.20p,,,7.20a,8.50p,,
+227.0,"Ooltewah, Tenn.|SOU_OOLTEWAH_TN",0,E,4.25p,12.48p,,,,,,
+242.2,"Chattanooga, Tenn.|SOU_CHATTANOOGA_TN",1,E,ar 5.00p / lv 5.30p,ar 12.00p / lv 12.20p,6.45a,10.40p,ar 8.10a / lv 8.25a,ar 7.35p / lv 8.00p,,
+260.1,"Trenton, Ga.|SOU_TRENTON_GA",1,E,5.56p,11.21a,7.10a,f10.00p,,,,
+282.4,"Valley Head, Ala.|SOU_VALLEY_HEAD_AL",1,E,f6.28p,10.52a,7.39a,9.31p,,,,
+292.9,"Fort Payne, Ala.|SOU_FORT_PAYNE_AL",1,E,6.46p,10.37a,8.02a,9.14p,9.30a,6.16p,,
+303.2,"Porterville, Ala.|SOU_PORTERVILLE_AL",0,E,,,f8.15a,f8.56p,,,,
+307.8,"Collinsville, Ala.|SOU_COLLINSVILLE_AL",1,E,7.06p,10.14a,8.22a,8.47p,,,,
+329.4,"Attalla, Ala.|SOU_ATTALLA_AL",1,E,7.45p,9.44a,9.01a,8.18p,10.15a,5.37p,,
+337.8,"Steele, Ala.|SOU_STEELE_AL",0,E,,,f9.10a,f7.58p,,,,
+344.7,"Whitney, Ala.|SOU_WHITNEY_AL",0,E,,,f9.20a,f7.50p,,,,
+357.1,"Springville, Ala.|SOU_SPRINGVILLE_AL",1,E,8.18p,,f9.40a,f7.34p,,,,
+370.8,"Trussville, Ala.|SOU_TRUSSVILLE_AL",0,E,,,f9.59a,f7.14p,,,,
+385.2,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,ar 9.00p / lv 9.30p,ar 8.05a / lv 8.30a,ar 10.30a / lv 10.45a,ar 6.35p / lv 6.50p,11.30a,4.30p,,
+396.6,"Bessemer, Ala.|SOU_BESSEMER_AL",1,E,9.56p,7.32a,11.13a,5.58p,,,,
+414.5,"Woodstock, Ala.|SOU_WOODSTOCK_AL",0,E,,,11.36a,5.24p,,,,
+420.0,"Vance, Ala.|SOU_VANCE_AL",0,E,,,f11.43a,f5.12p,,,,
+426.5,"Coaling, Ala.|SOU_COALING_AL",0,E,,,f11.52a,f5.02p,,,,
+433.3,"Cottondale, Ala.|SOU_COTTONDALE_AL",0,E,,,12.00p,4.52p,,,,
+440.7,"Tuscaloosa, Ala.|SOU_TUSCALOOSA_AL",1,E,11.07p,6.32a,12.23p,4.34p,,,,
+455.5,"Moundville, Ala.|SOU_MOUNDVILLE_AL",0,E,,,12.45p,4.02p,,,,
+466.3,"Akron, Ala.|SOU_AKRON_AL",1,E,11.46p,5.50a,1.10p,3.38p,,,,
+475.2,"Eutaw, Ala.|SOU_EUTAW_AL",1,E,11.59p,5.34a,1.25p,3.15p,,,,
+485.0,"Boligee, Ala.|SOU_BOLIGEE_AL",0,E,,,1.48p,2.58p,,,,
+492.4,"Epes, Ala.|SOU_EPES_AL",0,E,,,f2.04p,f2.47p,,,,
+501.2,"Livingston, Ala.|SOU_LIVINGSTON_AL",1,E,12.48a,4.53a,2.17p,2.33p,,,,
+510.5,"York, Ala.|SOU_YORK_AL",1,E,1.09a,4.38a,2.47p,2.12p,,,,
+516.8,"Cuba, Ala.|SOU_CUBA_AL",0,E,,,f2.57p,f1.56p,,,,
+537.6,"Meridian, Miss.|IC_MERIDIAN_MS",1,E,ar 1.55a / lv 2.10a,ar 3.35a / lv 3.55a,ar 3.40p / lv 3.55p,ar 1.10p / lv 1.25p,,,,
+554.5,"Enterprise, Miss.|SOU_ENTERPRISE_MS",0,E,,,f4.22p,f12.39p,,,,
+564.5,"Pachuta, Miss.|SOU_PACHUTA_MS",0,E,,,f4.34p,f12.25p,,,,
+573.8,"Vossburg, Miss.|SOU_VOSSBURG_MS",0,E,3.10a,,4.50p,12.13p,,,,
+577.5,"Heidelberg, Miss.|SOU_HEIDELBERG_MS",0,E,,,f4.56p,f12.06p,,,,
+585.4,"Sandersville, Miss.|SOU_SANDERSVILLE_MS",0,E,,,f5.06p,f11.55a,,,,
+594.3,"Laurel, Miss.|SOU_LAUREL_MS",1,E,3.32a,2.10a,5.19p,11.38a,,,,
+601.6,"Ellisville, Miss.|SOU_ELLISVILLE_MS",1,E,3.47a,1.51a,5.40p,11.23a,,,,
+610.6,"Moselle, Miss.|SOU_MOSELLE_MS",0,E,,,f5.55p,f11.10a,,,,
+623.2,"Hattiesburg, Miss.|SOU_HATTIESBURG_MS",1,E,ar 4.20a / lv 4.30a,ar 1.10a / lv 1.20a,ar 6.25p / lv 6.35p,ar 10.35a / lv 10.45a,,,,
+628.8,"Richburg, Miss.|SOU_RICHBURG_MS",0,E,,,6.47p,,,,,
+634.2,"Okahola, Miss.|SOU_OKAHOLA_MS",0,E,,,6.53p,,,,,
+639.5,"Purvis, Miss.|SOU_PURVIS_MS",1,E,4.59a,12.43a,7.01p,10.08a,,,,
+644.7,"Talowah, Miss.|SOU_TALOWAH_MS",0,E,,,7.08p,,,,,
+650.3,"Lumberton, Miss.|SOU_LUMBERTON_MS",1,E,5.15a,12.25a,7.17p,9.51a,,,,
+656.0,"Hillsdale, Miss.|SOU_HILLSDALE_MS",0,E,,,7.25p,,,,,
+662.9,"Poplarville, Miss.|SOU_POPLARVILLE_MS",1,E,5.35a,12.08a,7.35p,9.32a,,,,
+669.5,"Derby, Miss.|SOU_DERBY_MS",0,E,,,7.42p,,,,,
+673.4,"Tyler, Miss.|SOU_TYLER_MS",0,E,,,7.47p,,,,,
+676.9,"McNeil, Miss.|SOU_MCNEIL_MS",0,E,,,f7.54p,f9.10a,,,,
+680.4,"Carriere, Miss.|SOU_CARRIERE_MS",0,E,,,f8.01p,f9.04a,,,,
+687.0,"Picayune, Miss.|SOU_PICAYUNE_MS",1,E,6.10a,11.35p,8.10p,8.55a,,,,
+690.5,"Nicholson, Miss.|SOU_NICHOLSON_MS",0,E,,,f8.25p,f8.40a,,,,
+698.0,"Pearl River, La.|SOU_PEARL_RIVER_LA",0,E,f6.28a,f11.14p,f8.37p,f8.28a,,,,
+705.2,"Slidell, La.|SOU_SLIDELL_LA",1,E,6.37a,11.05p,8.45p,8.20a,,,,
+710.0,"North Shore, La.|SOU_NORTH_SHORE_LA",0,E,,10.57p,f8.57p,f8.12a,,,,
+716.4,"South Point, La.|SOU_SOUTH_POINT_LA",0,E,f7.06a,f10.42p,f9.15p,f7.56a,,,,
+722.0,"Little Woods, La.|SOU_LITTLE_WOODS_LA",0,E,,,f9.23p,f7.50a,,,,
+729.6,"Seabrook, La.|SOU_SEABROOK_LA",0,E,,,9.34p,,,,,
+739.8,"New Orleans, La.|SOU_NEW_ORLEANS_LA",1,E,7.55a,10.00p,10.00p,7.15a,,,,

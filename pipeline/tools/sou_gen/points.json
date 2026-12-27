@@ -1,0 +1,836 @@
+{
+"_pt": {
+"Washington": [
+-77.006271,
+38.897568
+],
+"Alexandria": [
+-77.0622,
+38.8063
+],
+"Manassas": [
+-77.472178,
+38.750325
+],
+"Calverton": [
+-77.680609,
+38.626871
+],
+"Culpeper": [
+-77.992985,
+38.472387
+],
+"Orange": [
+-78.110142,
+38.24541
+],
+"Charlottesville": [
+-78.492175,
+38.031279
+],
+"Monroe": [
+-79.1255,
+37.5025
+],
+"Lynchburg": [
+-79.1568,
+37.406
+],
+"Danville (Va.)": [
+-79.3837,
+36.584
+],
+"Greensboro": [
+-79.7873,
+36.0694
+],
+"High Point": [
+-80.0058,
+35.9576
+],
+"Salisbury": [
+-80.465,
+35.667
+],
+"Charlotte": [
+-80.848,
+35.229
+],
+"Gastonia": [
+-81.18,
+35.268
+],
+"Spartanburg": [
+-81.9348,
+34.9537
+],
+"Greenville": [
+-82.4145,
+34.8572
+],
+"Seneca": [
+-82.953,
+34.6858
+],
+"Toccoa": [
+-83.3315,
+34.5786
+],
+"Lula": [
+-83.6665,
+34.3885
+],
+"Atlanta (Peachtree Station)": [
+-84.3919,
+33.7998
+],
+"Atlanta": [
+-84.3977,
+33.7519
+],
+"Birmingham": [
+-86.7993,
+33.5165
+],
+"Anniston": [
+-85.8318,
+33.6595
+],
+"Pinners Point": [
+-76.318,
+36.853
+],
+"Portsmouth": [
+-76.3014,
+36.8271
+],
+"Columbia": [
+-81.0325,
+33.9892
+],
+"Augusta": [
+-81.9645,
+33.4722
+],
+"Savannah": [
+-81.101,
+32.079
+],
+"Jesup": [
+-81.8867,
+31.6015
+],
+"Jacksonville": [
+-81.672,
+30.327
+],
+"Hardeeville": [
+-81.0815,
+32.288
+],
+"Edgefield": [
+-81.929,
+33.79
+],
+"Trenton": [
+-81.8415,
+33.744
+],
+"Aiken": [
+-81.719,
+33.556
+],
+"Athens": [
+-83.382,
+33.962
+],
+"Elberton": [
+-82.867,
+34.111
+],
+"Richmond": [
+-77.4373,
+37.5269
+],
+"Goldsboro": [
+-78.0053,
+35.384
+],
+"Raleigh": [
+-78.647,
+35.7773
+],
+"Durham": [
+-78.904994,
+35.996347
+],
+"Winston-Salem": [
+-80.239513,
+36.097975
+],
+"North Wilkesboro": [
+-81.145,
+36.158
+],
+"Barber": [
+-80.6429,
+35.7249
+],
+"Mooresville": [
+-80.81,
+35.585
+],
+"Asheville": [
+-82.5613,
+35.5853
+],
+"Biltmore": [
+-82.5438,
+35.5679
+],
+"Morristown": [
+-83.2942,
+36.2137
+],
+"Knoxville": [
+-83.9176,
+35.969
+],
+"Oakdale": [
+-84.556,
+35.988
+],
+"Harriman (Devonia St.)": [
+-84.547,
+35.937
+],
+"Oliver Springs": [
+-84.344,
+36.045
+],
+"Clinton": [
+-84.132,
+36.104
+],
+"Charleston": [
+-79.933,
+32.7945
+],
+"Branchville": [
+-80.815,
+33.252
+],
+"Kingville": [
+-80.6944,
+33.7984
+],
+"Alston": [
+-81.317,
+34.243
+],
+"Union": [
+-81.623,
+34.715
+],
+"Lockhart Junction": [
+-81.652718,
+34.819222
+],
+"Lockhart": [
+-81.459786,
+34.792436
+],
+"Hendersonville": [
+-82.4556,
+35.3173
+],
+"Murphy": [
+-84.034,
+35.088
+],
+"Bryson": [
+-83.447,
+35.428
+],
+"Rock Hill": [
+-81.023,
+34.925
+],
+"Blacksburg": [
+-81.516,
+35.121
+],
+"Marion (N.C.)": [
+-82.007,
+35.685
+],
+"Belton": [
+-82.4931,
+34.5213
+],
+"Anderson (S.C.)": [
+-82.6506,
+34.5042
+],
+"Walhalla": [
+-83.064,
+34.765
+],
+"Columbus (Miss.)": [
+-88.4064,
+33.5054
+],
+"Parrish": [
+-87.285,
+33.729
+],
+"Jasper (Ala.)": [
+-87.277,
+33.829
+],
+"Sheffield": [
+-87.698,
+34.76
+],
+"Tuscumbia": [
+-87.7036,
+34.7316
+],
+"Cincinnati": [
+-84.5405,
+39.1096
+],
+"Lexington (Ky.)": [
+-84.5135,
+38.0389
+],
+"Danville (Ky.)": [
+-84.771,
+37.649
+],
+"Somerset": [
+-84.611,
+37.092
+],
+"Chattanooga": [
+-85.3065,
+35.0377
+],
+"Attalla": [
+-86.088,
+34.022
+],
+"Bessemer": [
+-86.952084,
+33.398685
+],
+"Burstall": [
+-86.966,
+33.382
+],
+"Meridian": [
+-88.69962,
+32.361391
+],
+"York": [
+-88.2983,
+32.4845
+],
+"New Orleans": [
+-90.0728,
+29.9569
+],
+"Columbus (Ga.)": [
+-84.9805,
+32.4697
+],
+"McDonough": [
+-84.1489,
+33.4235
+],
+"Macon": [
+-83.6249,
+32.83
+],
+"Ooltewah": [
+-85.062,
+35.074
+],
+"Cohutta": [
+-84.9538,
+34.96
+],
+"Dalton": [
+-84.9667,
+34.77
+],
+"Rome": [
+-85.171,
+34.256
+],
+"Austell": [
+-84.634,
+33.813
+],
+"Valdosta": [
+-83.284,
+30.829
+],
+"Selma": [
+-87.0163,
+32.412
+],
+"Wilton": [
+-86.8818,
+33.079
+],
+"Marion Junction": [
+-87.2373,
+32.4378
+],
+"Demopolis": [
+-87.84,
+32.517
+],
+"Cochran": [
+-83.35752,
+32.38567
+],
+"Hawkinsville": [
+-83.472,
+32.283
+],
+"Akron": [
+-87.7409,
+32.879
+],
+"Mobile": [
+-88.039,
+30.6895
+],
+"Maryville": [
+-83.965,
+35.759
+],
+"Bulls Gap": [
+-83.08,
+36.256
+],
+"Rogersville": [
+-83.005,
+36.407
+],
+"Coran": [
+-83.012,
+36.35
+],
+"Bristol": [
+-82.180054,
+36.594887
+],
+"Johnson City": [
+-82.353,
+36.3166
+],
+"Cleveland (Tenn.)": [
+-84.872,
+35.1666
+],
+"Corryton": [
+-83.783,
+36.15
+],
+"Cumberland Gap": [
+-83.669,
+36.599
+],
+"Huntsville": [
+-86.59,
+34.736
+],
+"Decatur": [
+-86.983,
+34.611
+],
+"Stevenson": [
+-85.8395,
+34.869
+],
+"Memphis": [
+-90.055597,
+35.132453
+],
+"Jellico": [
+-84.127,
+36.588
+],
+"Fonde": [
+-83.869,
+36.594
+],
+"Brunswick": [
+-81.4968,
+31.175
+],
+"Palatka": [
+-81.6401,
+29.6527
+],
+"Lake City (Fla.)": [
+-82.6336,
+30.1962
+],
+"St. Louis": [
+-90.20796,
+38.629009
+],
+"East St. Louis": [
+-90.164282,
+38.627801
+],
+"Centralia": [
+-89.134,
+38.527
+],
+"Louisville": [
+-85.76182,
+38.258445
+],
+"New Albany": [
+-85.8025,
+38.2856
+],
+"Huntingburg": [
+-86.954,
+38.297
+],
+"Princeton (Ind.)": [
+-87.57,
+38.356
+],
+"Leaksville Junction": [
+-79.6712,
+36.5437
+],
+"Leaksville": [
+-79.7593,
+36.5052
+],
+"Fieldale": [
+-79.9367,
+36.698
+],
+"Grand Junction": [
+-89.188,
+35.048
+],
+"Corinth (Miss.)": [
+-88.522,
+34.934
+]
+},
+"_gid": {
+"Washington": "CN_WASHINGTON_UNION_D_C",
+"Alexandria": "CO_ALEXANDRIA_VA",
+"Manassas": "CO_MANASSAS_VA",
+"Calverton": "CO_CALVERTON_VA",
+"Culpeper": "CO_CULPEPER_VA",
+"Orange": "CO_ORANGE_VA",
+"Charlottesville": "CO_CHARLOTTESVILLE_UNION_STA_VA",
+"Lynchburg": "NW_LYNCHBURG_KEMPER_STREET_STATION_VA",
+"Durham": "NW_DURHAM_NC",
+"Winston-Salem": "NW_WINSTON_SALEM_NC",
+"Bristol": "NW_BRISTOL_VA",
+"Cincinnati": "NYC_CINCINNATI_UNION_TERMINAL_OHIO",
+"Meridian": "IC_MERIDIAN_MS",
+"Memphis": "SSW_MEMPHIS_UNION_STATION_TN",
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"East St. Louis": "IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",
+"Louisville": "IC_LOUISVILLE_KY",
+"Macon": "CGA_MACON_GA",
+"Atlanta": "CGA_ATLANTA_GA"
+},
+"_names": {
+"Danville (Va.)": "Danville",
+"Anderson (S.C.)": "Anderson",
+"Denver (S.C.)": "Denver",
+"Paint Rock (Ala.)": "Paint Rock",
+"Elko (Ala.)": "Elko",
+"Madison (Ala.)": "Madison",
+"Hillsboro (Ala.)": "Hillsboro",
+"Courtland (Ala.)": "Courtland",
+"Barton (Ala.)": "Barton",
+"Burnsville (Miss.)": "Burnsville",
+"Corinth (Miss.)": "Corinth",
+"Germantown (Tenn.)": "Germantown",
+"Lake City (Tenn.)": "Lake City",
+"Helena (Ga.)": "Helena",
+"Graham (Ga.)": "Graham",
+"Mt. Pleasant (Ga.)": "Mt. Pleasant",
+"Jasper (Fla.)": "Jasper",
+"Winfield (Fla.)": "Winfield",
+"Lake City (Fla.)": "Lake City",
+"New River (Fla.)": "New River",
+"Hampton (Fla.)": "Hampton",
+"Germantown (Ill.)": "Germantown",
+"Mt. Vernon (Ill.)": "Mt. Vernon",
+"Marlow (Ill.)": "Marlow",
+"Princeton (Ind.)": "Princeton",
+"Riceville (Ind.)": "Riceville",
+"Georgetown (Ind.)": "Georgetown",
+"Duncan (Ind.)": "Duncan",
+"Danville (Ky.)": "Danville",
+"Selma (N.C.)": "Selma",
+"Princeton (N.C.)": "Princeton",
+"Cleveland (N.C.)": "Cleveland",
+"Claremont (N.C.)": "Claremont",
+"Marion (N.C.)": "Marion",
+"Paint Rock (N.C.)": "Paint Rock",
+"Hodges (Tenn.)": "Hodges",
+"Laurel (Tenn.)": "Laurel",
+"Gadsden (S.C.)": "Gadsden",
+"Flat Rock (N.C.)": "Flat Rock",
+"Trenton (Ga.)": "Trenton",
+"Sulphur Springs (Ala.)": "Sulphur Springs",
+"Caldwell (Ala.)": "Caldwell",
+"Hixon (Ala.)": "Hixon",
+"Nicholson (Miss.)": "Nicholson",
+"Greenwood (Ga.)": "Greenwood",
+"Concord (Ga.)": "Concord",
+"Raleigh (Ga.)": "Raleigh",
+"Midland (Ga.)": "Midland",
+"Flat Rock (Ga.)": "Flat Rock",
+"Columbus (Ga.)": "Columbus",
+"Powder Springs (Ga.)": "Powder Springs",
+"Jackson (Ga.)": "Jackson",
+"Elko (Ga.)": "Elko",
+"Richwood (Ga.)": "Richwood",
+"Chula (Ga.)": "Chula",
+"Piedmont (Ala.)": "Piedmont",
+"Jacksonville (Ala.)": "Jacksonville",
+"Randolph (Ala.)": "Randolph",
+"Hamburg (Ala.)": "Hamburg",
+"Marion (Ala.)": "Marion",
+"Greensboro (Ala.)": "Greensboro",
+"Evansville (Ala.)": "Evansville",
+"Thomasville (Ala.)": "Thomasville",
+"Jackson (Ala.)": "Jackson",
+"Richardson (Ala.)": "Richardson",
+"Anderson (Ala.)": "Anderson",
+"Gadsden (Ala.)": "Gadsden",
+"Vance (Tenn.)": "Vance",
+"Midway (Tenn.)": "Midway",
+"Russellville (Tenn.)": "Russellville",
+"Concord (Tenn.)": "Concord",
+"Philadelphia (Tenn.)": "Philadelphia",
+"Athens (Tenn.)": "Athens",
+"Charleston (Tenn.)": "Charleston",
+"Cleveland (Tenn.)": "Cleveland",
+"Powder Springs (Tenn.)": "Powder Springs",
+"Arthur (Tenn.)": "Arthur",
+"Springfield (Va.)": "Springfield",
+"Clifton (Va.)": "Clifton",
+"Somerset (Va.)": "Somerset",
+"Gilbert (Va.)": "Gilbert",
+"Lexington (N.C.)": "Lexington",
+"Lexington (S.C.)": "Lexington",
+"Springfield (S.C.)": "Springfield",
+"Croft (S.C.)": "Croft",
+"Sulphur Springs (N.C.)": "Sulphur Springs",
+"Claremont (S.C.)": "Claremont",
+"York (S.C.)": "York",
+"Helena (S.C.)": "Helena",
+"Greenwood (S.C.)": "Greenwood",
+"Hodges (S.C.)": "Hodges",
+"Jefferson (Ala.)": "Jefferson",
+"Littleton (Ala.)": "Littleton",
+"Columbus (Miss.)": "Columbus",
+"Jasper (Ala.)": "Jasper",
+"Corinth (Ky.)": "Corinth",
+"Georgetown (Ky.)": "Georgetown",
+"Lexington (Ky.)": "Lexington",
+"King's Mountain (Ky.)": "King's Mountain",
+"Greenwood (Ky.)": "Greenwood",
+"Flat Rock (Ky.)": "Flat Rock"
+},
+"_st": {
+"Washington": "DC",
+"Bristol": "VA",
+"Cincinnati": "OH",
+"St. Louis": "MO",
+"Louisville": "KY",
+"Augusta": "GA",
+"Chattanooga": "TN",
+"Meridian": "MS",
+"New Orleans": "LA",
+"Slidell": "LA",
+"Pearl River": "LA",
+"North Shore": "LA",
+"South Point": "LA",
+"Little Woods": "LA",
+"Seabrook": "LA",
+"Fonde": "KY",
+"Sterling": "GA",
+"Danville (Va.)": "VA",
+"Anderson (S.C.)": "SC",
+"Denver (S.C.)": "SC",
+"Paint Rock (Ala.)": "AL",
+"Elko (Ala.)": "AL",
+"Madison (Ala.)": "AL",
+"Hillsboro (Ala.)": "AL",
+"Courtland (Ala.)": "AL",
+"Barton (Ala.)": "AL",
+"Burnsville (Miss.)": "MS",
+"Corinth (Miss.)": "MS",
+"Germantown (Tenn.)": "TN",
+"Lake City (Tenn.)": "TN",
+"Helena (Ga.)": "GA",
+"Graham (Ga.)": "GA",
+"Mt. Pleasant (Ga.)": "GA",
+"Jasper (Fla.)": "FL",
+"Winfield (Fla.)": "FL",
+"Lake City (Fla.)": "FL",
+"New River (Fla.)": "FL",
+"Hampton (Fla.)": "FL",
+"Germantown (Ill.)": "IL",
+"Mt. Vernon (Ill.)": "IL",
+"Marlow (Ill.)": "IL",
+"Princeton (Ind.)": "IN",
+"Riceville (Ind.)": "IN",
+"Georgetown (Ind.)": "IN",
+"Duncan (Ind.)": "IN",
+"Danville (Ky.)": "KY",
+"Selma (N.C.)": "NC",
+"Princeton (N.C.)": "NC",
+"Cleveland (N.C.)": "NC",
+"Claremont (N.C.)": "NC",
+"Marion (N.C.)": "NC",
+"Paint Rock (N.C.)": "NC",
+"Hodges (Tenn.)": "TN",
+"Laurel (Tenn.)": "TN",
+"Gadsden (S.C.)": "SC",
+"Flat Rock (N.C.)": "NC",
+"Trenton (Ga.)": "GA",
+"Sulphur Springs (Ala.)": "AL",
+"Caldwell (Ala.)": "AL",
+"Hixon (Ala.)": "AL",
+"Nicholson (Miss.)": "MS",
+"Greenwood (Ga.)": "GA",
+"Concord (Ga.)": "GA",
+"Raleigh (Ga.)": "GA",
+"Midland (Ga.)": "GA",
+"Flat Rock (Ga.)": "GA",
+"Columbus (Ga.)": "GA",
+"Powder Springs (Ga.)": "GA",
+"Jackson (Ga.)": "GA",
+"Elko (Ga.)": "GA",
+"Richwood (Ga.)": "GA",
+"Chula (Ga.)": "GA",
+"Piedmont (Ala.)": "AL",
+"Jacksonville (Ala.)": "AL",
+"Randolph (Ala.)": "AL",
+"Hamburg (Ala.)": "AL",
+"Marion (Ala.)": "AL",
+"Greensboro (Ala.)": "AL",
+"Evansville (Ala.)": "AL",
+"Thomasville (Ala.)": "AL",
+"Jackson (Ala.)": "AL",
+"Richardson (Ala.)": "AL",
+"Anderson (Ala.)": "AL",
+"Gadsden (Ala.)": "AL",
+"Vance (Tenn.)": "TN",
+"Midway (Tenn.)": "TN",
+"Russellville (Tenn.)": "TN",
+"Concord (Tenn.)": "TN",
+"Philadelphia (Tenn.)": "TN",
+"Athens (Tenn.)": "TN",
+"Charleston (Tenn.)": "TN",
+"Cleveland (Tenn.)": "TN",
+"Powder Springs (Tenn.)": "TN",
+"Arthur (Tenn.)": "TN",
+"Springfield (Va.)": "VA",
+"Clifton (Va.)": "VA",
+"Somerset (Va.)": "VA",
+"Gilbert (Va.)": "VA",
+"Lexington (N.C.)": "NC",
+"Lexington (S.C.)": "SC",
+"Springfield (S.C.)": "SC",
+"Croft (S.C.)": "SC",
+"Sulphur Springs (N.C.)": "NC",
+"Claremont (S.C.)": "SC",
+"York (S.C.)": "SC",
+"Helena (S.C.)": "SC",
+"Greenwood (S.C.)": "SC",
+"Hodges (S.C.)": "SC",
+"Jefferson (Ala.)": "AL",
+"Littleton (Ala.)": "AL",
+"Columbus (Miss.)": "MS",
+"Jasper (Ala.)": "AL",
+"Corinth (Ky.)": "KY",
+"Georgetown (Ky.)": "KY",
+"Lexington (Ky.)": "KY",
+"King's Mountain (Ky.)": "KY",
+"Greenwood (Ky.)": "KY",
+"Flat Rock (Ky.)": "KY"
+},
+"states": {
+"t01": "DC VA NC SC GA",
+"t02": "GA",
+"t03": "GA AL",
+"t05": "VA NC",
+"t12": "NC SC GA",
+"t14": "SC GA FL",
+"t16": "SC",
+"t19": "GA",
+"t20": "VA",
+"t21": "NC",
+"t26": "NC",
+"t28": "NC",
+"t31": "NC",
+"t32": "NC TN",
+"t33": "SC",
+"t34": "SC NC",
+"t35": "SC",
+"t38": "NC",
+"t39": "SC NC",
+"t41": "SC",
+"t43": "GA SC",
+"t47": "AL MS",
+"t48": "AL",
+"t50": "OH KY TN",
+"t52": "TN GA AL MS LA",
+"t55": "GA",
+"t67": "TN GA FL",
+"t68": "GA AL",
+"t69": "GA",
+"t71": "AL",
+"t72": "AL",
+"t73": "GA AL",
+"t78": "TN",
+"t79": "TN",
+"t80": "TN",
+"t81": "TN",
+"t87": "TN AL MS",
+"t88": "TN KY",
+"t93": "GA FL",
+"t94": "GA FL",
+"t98": "MO IL IN KY",
+"t126": "VA NC",
+"t127": "SC"
+},
+"bases": {
+"t68_c": {
+"toward": {
+"McDowell": [
+-87.84,
+32.517
+]
+}
+},
+"t50": {
+"nopt": [
+"Danville (Ky.)"
+]
+}
+}
+}

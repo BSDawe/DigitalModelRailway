@@ -1,0 +1,87 @@
+# written by tools/sou_gen/gen.py
+
+@table t126w T126 Danville - Leaksville Junction - Fieldale (Danville & Western Railway)
+@cols M3
+@days exSun
+@start 7.15a
+@section A E
+0.0 | Danville (Va.) | 7.15
+19.8 | Leaksville Junction ar | 8.00
+19.8 | Leaksville Junction lv | 9.18
+30.3 | Axton | 9.54
+43.1 | Martinsville | 10.45
+47.2 | Koehler | 11.05
+48.4 | Fieldale | 11.10
+
+@table t126e T126 Danville - Leaksville Junction - Fieldale (Danville & Western Railway)
+@cols M4
+@days exSun
+@start 11.40a
+@section A E
+0.0 | Fieldale | 11.40
+1.2 | Koehler | 11.55
+5.3 | Martinsville | 12.22
+18.1 | Axton | 12.57
+28.6 | Leaksville Junction ar | 1.27
+28.6 | Leaksville Junction lv | 1.40
+48.4 | Danville (Va.) | 2.30
+
+@table t126s_b T126b Leaksville Junction - Leaksville (Danville & Western Railway)
+@cols M5
+@days exSun
+@start 8.05a
+@section A E
+0.0 | Leaksville Junction | 8.05
+2.5 | Draper | 8.10
+6.1 | Spray | 8.20
+7.3 | Leaksville | 8.25
+
+@table t126n_b T126b Leaksville Junction - Leaksville (Danville & Western Railway)
+@cols M6
+@days exSun
+@start 8.35a
+@section A E
+0.0 | Leaksville | 8.35
+1.2 | Spray | 8.43
+4.8 | Draper | 8.53
+7.3 | Leaksville Junction | 9.03
+
+@table t127w T127 Belton - Anderson - Walhalla (Blue Ridge Railway)
+@cols M63 M1
+@days exSun daily
+@start 7.00a 10.30a
+@section A E
+0.0 | Belton | 7.00 .
+8.8 | Toxaway | - .
+10.2 | Anderson (S.C.) | 7.25 10.30
+12.0 | West Anderson | . -
+17.3 | Denver (S.C.) | . f10.46
+19.4 | Sandy Springs | . f10.50
+20.4 | La France | . f10.53
+22.9 | Pendleton | . 10.58
+26.7 | Cherry's Crossing | . f11.06
+28.5 | Adams Crossing | . f11.10
+33.8 | Jordania | . -
+34.5 | Seneca | . 11.23
+42.4 | West Union | . 11.43
+44.2 | Walhalla | . 11.48
+
+@table t127e T127 Belton - Anderson - Walhalla (Blue Ridge Railway)
+@cols M62 M2
+@days exSun daily
+@start 1.30p 1.30p
+@section A E
+0.0 | Walhalla | . 1.30
+1.8 | West Union | . 1.35
+9.7 | Seneca | . 1.55
+10.4 | Jordania | . -
+15.7 | Adams Crossing | . f2.08
+17.5 | Cherry's Crossing | . f2.12
+21.3 | Pendleton | . 2.20
+23.8 | La France | . f2.25
+24.8 | Sandy Springs | . f2.28
+26.9 | Denver (S.C.) | . f2.32
+32.2 | West Anderson | . -
+34.0 | Anderson (S.C.) | 1.30 2.50
+35.4 | Toxaway | - .
+44.2 | Belton | 1.55 .

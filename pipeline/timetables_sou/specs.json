@@ -1,0 +1,9830 @@
+{
+"lines": [
+{
+"key": "sou_047",
+"road": "sou",
+"ends": [
+"Washington",
+"New Orleans"
+],
+"src": [
+"t01",
+"t03",
+"t52"
+],
+"n": 26
+},
+{
+"key": "sou_002",
+"road": "sou",
+"ends": [
+"Cincinnati",
+"Jacksonville"
+],
+"src": [
+"t50",
+"t67"
+],
+"n": 11
+},
+{
+"key": "sou_048",
+"road": "sou",
+"ends": [
+"Bristol",
+"New Orleans"
+],
+"src": [
+"t52",
+"t80"
+],
+"n": 8
+},
+{
+"key": "sou_004",
+"road": "sou",
+"ends": [
+"Washington",
+"Augusta"
+],
+"src": [
+"t01",
+"t12"
+],
+"n": 2
+},
+{
+"key": "sou_005",
+"road": "sou",
+"ends": [
+"Bristol",
+"Memphis"
+],
+"src": [
+"t80",
+"t87"
+],
+"n": 6
+},
+{
+"key": "sou_006",
+"road": "sou",
+"ends": [
+"Charleston",
+"Oakdale"
+],
+"src": [
+"t32",
+"t33",
+"t34"
+],
+"n": 6
+},
+{
+"key": "sou_007",
+"road": "sou",
+"ends": [
+"St. Louis",
+"Danville"
+],
+"src": [
+"t98"
+],
+"n": 2
+},
+{
+"key": "sou_008",
+"road": "sou",
+"ends": [
+"Asheville",
+"Goldsboro"
+],
+"src": [
+"t21",
+"t26",
+"t28",
+"t31"
+],
+"n": 10
+},
+{
+"key": "sou_009",
+"road": "sou",
+"ends": [
+"Birmingham",
+"Mobile"
+],
+"src": [
+"t72"
+],
+"n": 2
+},
+{
+"key": "sou_050",
+"road": "sou",
+"ends": [
+"Charlotte",
+"Jesup"
+],
+"src": [
+"t12",
+"t14"
+],
+"n": 2
+},
+{
+"key": "sou_045",
+"road": "sou",
+"ends": [
+"Salisbury",
+"Knoxville"
+],
+"src": [
+"t31",
+"t32"
+],
+"n": 6
+},
+{
+"key": "sou_012",
+"road": "sou",
+"ends": [
+"Atlanta",
+"Brunswick"
+],
+"src": [
+"t67",
+"t93",
+"t93_b"
+],
+"n": 4
+},
+{
+"key": "sou_013",
+"road": "sou",
+"ends": [
+"Rome",
+"Selma"
+],
+"src": [
+"t68"
+],
+"n": 2
+},
+{
+"key": "sou_014",
+"road": "sou",
+"ends": [
+"Atlanta",
+"Jacksonville"
+],
+"src": [
+"t67",
+"t93"
+],
+"n": 2
+},
+{
+"key": "sou_015",
+"road": "sou",
+"ends": [
+"Asheville",
+"Murphy"
+],
+"src": [
+"t38"
+],
+"n": 2
+},
+{
+"key": "sou_016",
+"road": "sou",
+"ends": [
+"Columbus",
+"Atlanta"
+],
+"src": [
+"t55"
+],
+"n": 2
+},
+{
+"key": "sou_017",
+"road": "sou",
+"ends": [
+"Richmond",
+"Danville"
+],
+"src": [
+"t20"
+],
+"n": 4
+},
+{
+"key": "sou_046",
+"road": "sou",
+"ends": [
+"Pinners Point",
+"Greensboro"
+],
+"src": [
+"t05"
+],
+"n": 2
+},
+{
+"key": "sou_018",
+"road": "sou",
+"ends": [
+"Columbia",
+"Greenville"
+],
+"src": [
+"t41"
+],
+"n": 2
+},
+{
+"key": "sou_019",
+"road": "sou",
+"ends": [
+"Birmingham",
+"Columbus"
+],
+"src": [
+"t47"
+],
+"n": 4
+},
+{
+"key": "sou_020",
+"road": "sou",
+"ends": [
+"Attalla",
+"Rome"
+],
+"src": [
+"t73"
+],
+"n": 2
+},
+{
+"key": "sou_021",
+"road": "sou",
+"ends": [
+"Valdosta",
+"Palatka"
+],
+"src": [
+"t94"
+],
+"n": 2
+},
+{
+"key": "sou_022",
+"road": "sou",
+"ends": [
+"Sheffield",
+"Parrish"
+],
+"src": [
+"t48"
+],
+"n": 2
+},
+{
+"key": "sou_023",
+"road": "sou",
+"ends": [
+"Branchville",
+"Augusta"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "sou_024",
+"road": "sou",
+"ends": [
+"North Wilkesboro",
+"Winston-Salem"
+],
+"src": [
+"t26"
+],
+"n": 2
+},
+{
+"key": "sou_025",
+"road": "sou",
+"ends": [
+"Marion",
+"Rock Hill"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "sou_026",
+"road": "sou",
+"ends": [
+"Barber",
+"Charlotte"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "sou_027",
+"road": "sou",
+"ends": [
+"Kingville",
+"Rock Hill"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "sou_028",
+"road": "sou",
+"ends": [
+"Selma",
+"Akron"
+],
+"src": [
+"t71"
+],
+"n": 2
+},
+{
+"key": "sou_029",
+"road": "sou",
+"ends": [
+"Toccoa",
+"Elberton"
+],
+"src": [
+"t02"
+],
+"n": 2
+},
+{
+"key": "sou_030",
+"road": "sou",
+"ends": [
+"Corryton",
+"Cumberland Gap"
+],
+"src": [
+"t81"
+],
+"n": 2
+},
+{
+"key": "sou_031",
+"road": "sou",
+"ends": [
+"Clinton",
+"Jellico"
+],
+"src": [
+"t88"
+],
+"n": 2
+},
+{
+"key": "sou_032",
+"road": "brr",
+"ends": [
+"Anderson",
+"Walhalla"
+],
+"src": [
+"t127"
+],
+"n": 2
+},
+{
+"key": "sou_033",
+"road": "sou",
+"ends": [
+"Selma",
+"Demopolis"
+],
+"src": [
+"t68_b"
+],
+"n": 2
+},
+{
+"key": "sou_034",
+"road": "sou",
+"ends": [
+"Edgefield",
+"Aiken"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "sou_035",
+"road": "sou",
+"ends": [
+"Lula",
+"Athens"
+],
+"src": [
+"t19"
+],
+"n": 2
+},
+{
+"key": "sou_049",
+"road": "sou",
+"ends": [
+"Jellico",
+"Fonde"
+],
+"src": [
+"t88"
+],
+"n": 2
+},
+{
+"key": "sou_037",
+"road": "sou",
+"ends": [
+"Union",
+"Lockhart"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "sou_038",
+"road": "sou",
+"ends": [
+"Bulls Gap",
+"Rogersville"
+],
+"src": [
+"t79"
+],
+"n": 2
+},
+{
+"key": "sou_039",
+"road": "dw",
+"ends": [
+"Danville",
+"Fieldale"
+],
+"src": [
+"t126"
+],
+"n": 2
+},
+{
+"key": "sou_040",
+"road": "sou",
+"ends": [
+"York",
+"McDowell"
+],
+"src": [
+"t68_c"
+],
+"n": 2
+},
+{
+"key": "sou_041",
+"road": "dw",
+"ends": [
+"Leaksville Junction",
+"Leaksville"
+],
+"src": [
+"t126_b"
+],
+"n": 2
+},
+{
+"key": "sou_042",
+"road": "brr",
+"ends": [
+"Belton",
+"Anderson"
+],
+"src": [
+"t127"
+],
+"n": 2
+},
+{
+"key": "sou_043",
+"road": "sou",
+"ends": [
+"Cochran",
+"Hawkinsville"
+],
+"src": [
+"t69"
+],
+"n": 4
+},
+{
+"key": "sou_044",
+"road": "sou",
+"ends": [
+"Knoxville",
+"Maryville"
+],
+"src": [
+"t78"
+],
+"n": 2
+}
+],
+"stations": {
+"CN_WASHINGTON_UNION_D_C": {
+"name": "Washington, D.C.",
+"p": [
+-77.00627,
+38.897568
+]
+},
+"CO_ALEXANDRIA_VA": {
+"name": "Alexandria, Va.",
+"p": [
+-77.0622,
+38.8063
+]
+},
+"SOU_SEMINARY_VA": {
+"name": "Seminary, Va.",
+"p": [
+-77.087011,
+38.80538
+]
+},
+"SOU_EDSALL_VA": {
+"name": "Edsall, Va.",
+"p": [
+-77.158349,
+38.795051
+]
+},
+"SOU_SPRINGFIELD_VA": {
+"name": "Springfield, Va.",
+"p": [
+-77.18466,
+38.797253
+]
+},
+"SOU_RAVENSWORTH_VA": {
+"name": "Ravensworth, Va.",
+"p": [
+-77.23639,
+38.795823
+]
+},
+"SOU_BURKE_VA": {
+"name": "Burke, Va.",
+"p": [
+-77.270748,
+38.795758
+]
+},
+"SOU_SIDEBURN_VA": {
+"name": "Sideburn, Va.",
+"p": [
+-77.309894,
+38.800283
+]
+},
+"SOU_FAIRFAX_VA": {
+"name": "Fairfax, Va.",
+"p": [
+-77.331503,
+38.799158
+]
+},
+"SOU_CLIFTON_VA": {
+"name": "Clifton, Va.",
+"p": [
+-77.386379,
+38.781237
+]
+},
+"CO_MANASSAS_VA": {
+"name": "Manassas, Va.",
+"p": [
+-77.472179,
+38.750325
+]
+},
+"SOU_BRISTOW_VA": {
+"name": "Bristow, Va.",
+"p": [
+-77.537064,
+38.723146
+]
+},
+"SOU_NOKESVILLE_VA": {
+"name": "Nokesville, Va.",
+"p": [
+-77.578917,
+38.698638
+]
+},
+"SOU_CATLETT_VA": {
+"name": "Catlett, Va.",
+"p": [
+-77.645553,
+38.649953
+]
+},
+"CO_CALVERTON_VA": {
+"name": "Calverton, Va.",
+"p": [
+-77.68061,
+38.626871
+]
+},
+"SOU_MIDLAND_VA": {
+"name": "Midland, Va.",
+"p": [
+-77.728315,
+38.59534
+]
+},
+"SOU_BEALETON_VA": {
+"name": "Bealeton, Va.",
+"p": [
+-77.764058,
+38.571692
+]
+},
+"SOU_REMINGTON_VA": {
+"name": "Remington, Va.",
+"p": [
+-77.80507,
+38.533258
+]
+},
+"SOU_BRANDY_VA": {
+"name": "Brandy, Va.",
+"p": [
+-77.891829,
+38.501872
+]
+},
+"SOU_INLET_VA": {
+"name": "Inlet, Va.",
+"p": [
+-77.941843,
+38.487596
+]
+},
+"CO_CULPEPER_VA": {
+"name": "Culpeper, Va.",
+"p": [
+-77.992985,
+38.472387
+]
+},
+"SOU_WINSTON_VA": {
+"name": "Winston, Va.",
+"p": [
+-78.00918,
+38.410639
+]
+},
+"SOU_MITCHELL_VA": {
+"name": "Mitchell, Va.",
+"p": [
+-78.028192,
+38.377364
+]
+},
+"SOU_RAPIDAN_VA": {
+"name": "Rapidan, Va.",
+"p": [
+-78.065757,
+38.315547
+]
+},
+"CO_ORANGE_VA": {
+"name": "Orange, Va.",
+"p": [
+-78.110104,
+38.245254
+]
+},
+"SOU_MONTPELIER_VA": {
+"name": "Montpelier, Va.",
+"p": [
+-78.177622,
+38.227559
+]
+},
+"SOU_SOMERSET_VA": {
+"name": "Somerset, Va.",
+"p": [
+-78.21847,
+38.207438
+]
+},
+"SOU_BARBOURSVILLE_VA": {
+"name": "Barboursville, Va.",
+"p": [
+-78.282254,
+38.171103
+]
+},
+"SOU_BURNLEY_VA": {
+"name": "Burnley, Va.",
+"p": [
+-78.340252,
+38.16769
+]
+},
+"SOU_GILBERT_VA": {
+"name": "Gilbert, Va.",
+"p": [
+-78.373158,
+38.146444
+]
+},
+"SOU_PROFFIT_VA": {
+"name": "Proffit, Va.",
+"p": [
+-78.426655,
+38.107392
+]
+},
+"SOU_RIO_VA": {
+"name": "Rio, Va.",
+"p": [
+-78.464309,
+38.064885
+]
+},
+"CO_CHARLOTTESVILLE_UNION_STA_VA": {
+"name": "Charlottesville, Va.",
+"p": [
+-78.492348,
+38.031714
+]
+},
+"SOU_ARROWHEAD_VA": {
+"name": "Arrowhead, Va.",
+"p": [
+-78.594892,
+37.978902
+]
+},
+"SOU_RED_HILL_VA": {
+"name": "Red Hill, Va.",
+"p": [
+-78.608998,
+37.963947
+]
+},
+"SOU_NORTH_GARDEN_VA": {
+"name": "North Garden, Va.",
+"p": [
+-78.640416,
+37.936841
+]
+},
+"SOU_COVESVILLE_VA": {
+"name": "Covesville, Va.",
+"p": [
+-78.705106,
+37.889315
+]
+},
+"SOU_FABER_VA": {
+"name": "Faber, Va.",
+"p": [
+-78.737475,
+37.832006
+]
+},
+"SOU_ROCKFISH_VA": {
+"name": "Rockfish, Va.",
+"p": [
+-78.753362,
+37.801428
+]
+},
+"SOU_ELMA_VA": {
+"name": "Elma, Va.",
+"p": [
+-78.794188,
+37.754806
+]
+},
+"SOU_SHIPMAN_VA": {
+"name": "Shipman, Va.",
+"p": [
+-78.839188,
+37.72346
+]
+},
+"SOU_ARRINGTON_VA": {
+"name": "Arrington, Va.",
+"p": [
+-78.902972,
+37.682138
+]
+},
+"SOU_TYE_RIVER_VA": {
+"name": "Tye River, Va.",
+"p": [
+-78.944455,
+37.65542
+]
+},
+"SOU_NEW_GLASGOW_VA": {
+"name": "New Glasgow, Va.",
+"p": [
+-78.978679,
+37.622644
+]
+},
+"SOU_AMHERST_VA": {
+"name": "Amherst, Va.",
+"p": [
+-79.046113,
+37.579762
+]
+},
+"SOU_SWEET_BRIAR_VA": {
+"name": "Sweet Briar, Va.",
+"p": [
+-79.063943,
+37.555194
+]
+},
+"SOU_COOLWELL_VA": {
+"name": "Coolwell, Va.",
+"p": [
+-79.086622,
+37.530802
+]
+},
+"SOU_MONROE_VA": {
+"name": "Monroe, Va.",
+"p": [
+-79.128139,
+37.503565
+]
+},
+"NW_LYNCHBURG_KEMPER_STREET_STATION_VA": {
+"name": "Lynchburg, Va.",
+"p": [
+-79.157142,
+37.405998
+]
+},
+"SOU_MONTVIEW_VA": {
+"name": "Montview, Va.",
+"p": [
+-79.181652,
+37.354532
+]
+},
+"SOU_EVINGTON_VA": {
+"name": "Evington, Va.",
+"p": [
+-79.284567,
+37.237126
+]
+},
+"SOU_CLARION_VA": {
+"name": "Clarion, Va.",
+"p": [
+-79.301127,
+37.149765
+]
+},
+"SOU_ALTAVISTA_VA": {
+"name": "Altavista, Va.",
+"p": [
+-79.291043,
+37.112477
+]
+},
+"SOU_GRETNA_VA": {
+"name": "Gretna, Va.",
+"p": [
+-79.358798,
+36.953776
+]
+},
+"SOU_WHITTLE_VA": {
+"name": "Whittle, Va.",
+"p": [
+-79.390745,
+36.889344
+]
+},
+"SOU_CHATHAM_VA": {
+"name": "Chatham, Va.",
+"p": [
+-79.403571,
+36.823556
+]
+},
+"SOU_DANVILLE_VA": {
+"name": "Danville, Va.",
+"p": [
+-79.383508,
+36.583982
+]
+},
+"SOU_STOKESLAND_NC": {
+"name": "Stokesland, N.C.",
+"p": [
+-79.460114,
+36.550461
+]
+},
+"SOU_PELHAM_NC": {
+"name": "Pelham, N.C.",
+"p": [
+-79.47351,
+36.50581
+]
+},
+"SOU_RUFFIN_NC": {
+"name": "Ruffin, N.C.",
+"p": [
+-79.547361,
+36.444405
+]
+},
+"SOU_REIDSVILLE_NC": {
+"name": "Reidsville, N.C.",
+"p": [
+-79.661688,
+36.355863
+]
+},
+"SOU_BROWN_SUMMIT_NC": {
+"name": "Brown Summit, N.C.",
+"p": [
+-79.715418,
+36.211212
+]
+},
+"SOU_GREENSBORO_NC": {
+"name": "Greensboro, N.C.",
+"p": [
+-79.787017,
+36.068954
+]
+},
+"SOU_HIGH_POINT_NC": {
+"name": "High Point, N.C.",
+"p": [
+-80.00585,
+35.957556
+]
+},
+"SOU_THOMASVILLE_NC": {
+"name": "Thomasville, N.C.",
+"p": [
+-80.082312,
+35.882586
+]
+},
+"SOU_LEXINGTON_NC": {
+"name": "Lexington, N.C.",
+"p": [
+-80.250783,
+35.821102
+]
+},
+"SOU_LINWOOD_NC": {
+"name": "Linwood, N.C.",
+"p": [
+-80.31686,
+35.751798
+]
+},
+"SOU_SPENCER_NC": {
+"name": "Spencer, N.C.",
+"p": [
+-80.426989,
+35.688709
+]
+},
+"SOU_SALISBURY_NC": {
+"name": "Salisbury, N.C.",
+"p": [
+-80.465482,
+35.66738
+]
+},
+"SOU_CHINA_GROVE_NC": {
+"name": "China Grove, N.C.",
+"p": [
+-80.581143,
+35.568885
+]
+},
+"SOU_LANDIS_NC": {
+"name": "Landis, N.C.",
+"p": [
+-80.613936,
+35.541505
+]
+},
+"SOU_KANNAPOLIS_NC": {
+"name": "Kannapolis, N.C.",
+"p": [
+-80.627187,
+35.48719
+]
+},
+"SOU_CONCORD_NC": {
+"name": "Concord, N.C.",
+"p": [
+-80.587779,
+35.391999
+]
+},
+"SOU_CHARLOTTE_NC": {
+"name": "Charlotte, N.C.",
+"p": [
+-80.849946,
+35.230394
+]
+},
+"SOU_BELMONT_NC": {
+"name": "Belmont, N.C.",
+"p": [
+-81.037031,
+35.242244
+]
+},
+"SOU_CRAMERTON_NC": {
+"name": "Cramerton, N.C.",
+"p": [
+-81.071291,
+35.23434
+]
+},
+"SOU_LOWELL_NC": {
+"name": "Lowell, N.C.",
+"p": [
+-81.100522,
+35.264828
+]
+},
+"SOU_GASTONIA_NC": {
+"name": "Gastonia, N.C.",
+"p": [
+-81.180073,
+35.265136
+]
+},
+"SOU_BESSEMER_CITY_NC": {
+"name": "Bessemer City, N.C.",
+"p": [
+-81.283727,
+35.284279
+]
+},
+"SOU_KINGS_MOUNTAIN_NC": {
+"name": "King's Mountain, N.C.",
+"p": [
+-81.344671,
+35.239601
+]
+},
+"SOU_GROVER_NC": {
+"name": "Grover, N.C.",
+"p": [
+-81.446802,
+35.170651
+]
+},
+"SOU_BLACKSBURG_SC": {
+"name": "Blacksburg, S.C.",
+"p": [
+-81.517006,
+35.12219
+]
+},
+"SOU_GAFFNEY_SC": {
+"name": "Gaffney, S.C.",
+"p": [
+-81.650953,
+35.072528
+]
+},
+"SOU_THICKETTY_SC": {
+"name": "Thicketty, S.C.",
+"p": [
+-81.723677,
+35.017533
+]
+},
+"SOU_COWPENS_SC": {
+"name": "Cowpens, S.C.",
+"p": [
+-81.802224,
+35.016329
+]
+},
+"SOU_CLIFTON_SC": {
+"name": "Clifton, S.C.",
+"p": [
+-81.819636,
+34.997477
+]
+},
+"SOU_CONVERSE_SC": {
+"name": "Converse, S.C.",
+"p": [
+-81.835824,
+34.991062
+]
+},
+"SOU_ZION_HILL_SC": {
+"name": "Zion Hill, S.C.",
+"p": [
+-81.872526,
+34.98463
+]
+},
+"SOU_SPARTANBURG_SC": {
+"name": "Spartanburg, S.C.",
+"p": [
+-81.935405,
+34.954832
+]
+},
+"SOU_HAYNE_SC": {
+"name": "Hayne, S.C.",
+"p": [
+-81.95915,
+34.962468
+]
+},
+"SOU_FAIR_FOREST_SC": {
+"name": "Fair Forest, S.C.",
+"p": [
+-82.008402,
+34.956632
+]
+},
+"SOU_WELLFORD_SC": {
+"name": "Wellford, S.C.",
+"p": [
+-82.10093,
+34.956996
+]
+},
+"SOU_LYMAN_SC": {
+"name": "Lyman, S.C.",
+"p": [
+-82.128346,
+34.949809
+]
+},
+"SOU_DUNCAN_SC": {
+"name": "Duncan, S.C.",
+"p": [
+-82.142566,
+34.938658
+]
+},
+"SOU_GREER_SC": {
+"name": "Greer, S.C.",
+"p": [
+-82.226061,
+34.935143
+]
+},
+"SOU_TAYLOR_SC": {
+"name": "Taylor, S.C.",
+"p": [
+-82.302232,
+34.919059
+]
+},
+"SOU_GREENVILLE_SC": {
+"name": "Greenville, S.C.",
+"p": [
+-82.413812,
+34.857134
+]
+},
+"SOU_EASLEY_SC": {
+"name": "Easley, S.C.",
+"p": [
+-82.601908,
+34.830662
+]
+},
+"SOU_LIBERTY_SC": {
+"name": "Liberty, S.C.",
+"p": [
+-82.697138,
+34.783851
+]
+},
+"SOU_NORRIS_SC": {
+"name": "Norris, S.C.",
+"p": [
+-82.7551,
+34.760124
+]
+},
+"SOU_CENTRAL_SC": {
+"name": "Central, S.C.",
+"p": [
+-82.785442,
+34.723054
+]
+},
+"SOU_CLEMSON_SC": {
+"name": "Clemson, S.C.",
+"p": [
+-82.835225,
+34.692013
+]
+},
+"SOU_SENECA_SC": {
+"name": "Seneca, S.C.",
+"p": [
+-82.952528,
+34.683949
+]
+},
+"SOU_RICHLAND_SC": {
+"name": "Richland, S.C.",
+"p": [
+-83.026253,
+34.677887
+]
+},
+"SOU_WESTMINSTER_SC": {
+"name": "Westminster, S.C.",
+"p": [
+-83.095704,
+34.665657
+]
+},
+"SOU_HARBIN_SC": {
+"name": "Harbin, S.C.",
+"p": [
+-83.163832,
+34.656232
+]
+},
+"SOU_MADISON_SC": {
+"name": "Madison, S.C.",
+"p": [
+-83.206495,
+34.628762
+]
+},
+"SOU_TUGALO_GA": {
+"name": "Tugalo, Ga.",
+"p": [
+-83.244529,
+34.6114
+]
+},
+"SOU_TOCCOA_GA": {
+"name": "Toccoa, Ga.",
+"p": [
+-83.332209,
+34.578234
+]
+},
+"SOU_AYERSVILLE_GA": {
+"name": "Ayersville, Ga.",
+"p": [
+-83.411951,
+34.560906
+]
+},
+"SOU_MOUNT_AIRY_GA": {
+"name": "Mount Airy, Ga.",
+"p": [
+-83.500958,
+34.518554
+]
+},
+"SOU_CORNELIA_GA": {
+"name": "Cornelia, Ga.",
+"p": [
+-83.524852,
+34.512734
+]
+},
+"SOU_BALDWIN_GA": {
+"name": "Baldwin, Ga.",
+"p": [
+-83.541203,
+34.494428
+]
+},
+"SOU_ALTO_GA": {
+"name": "Alto, Ga.",
+"p": [
+-83.571009,
+34.469086
+]
+},
+"SOU_BELLTON_GA": {
+"name": "Bellton, Ga.",
+"p": [
+-83.656982,
+34.396151
+]
+},
+"SOU_LULA_GA": {
+"name": "Lula, Ga.",
+"p": [
+-83.665774,
+34.38797
+]
+},
+"SOU_GAINESVILLE_GA": {
+"name": "Gainesville, Ga.",
+"p": [
+-83.820114,
+34.288157
+]
+},
+"SOU_OAKWOOD_GA": {
+"name": "Oakwood, Ga.",
+"p": [
+-83.884283,
+34.228059
+]
+},
+"SOU_FLOWERY_BRANCH_GA": {
+"name": "Flowery Branch, Ga.",
+"p": [
+-83.924122,
+34.185649
+]
+},
+"SOU_BUFORD_GA": {
+"name": "Buford, Ga.",
+"p": [
+-84.00427,
+34.121562
+]
+},
+"SOU_SUWANEE_GA": {
+"name": "Suwanee, Ga.",
+"p": [
+-84.071894,
+34.052667
+]
+},
+"SOU_DULUTH_GA": {
+"name": "Duluth, Ga.",
+"p": [
+-84.144417,
+34.002374
+]
+},
+"SOU_NORCROSS_GA": {
+"name": "Norcross, Ga.",
+"p": [
+-84.214213,
+33.940994
+]
+},
+"SOU_DORAVILLE_GA": {
+"name": "Doraville, Ga.",
+"p": [
+-84.27964,
+33.903844
+]
+},
+"SOU_CHAMBLEE_GA": {
+"name": "Chamblee, Ga.",
+"p": [
+-84.299505,
+33.892886
+]
+},
+"SOU_OGLETHORPE_UNIVERSITY_GA": {
+"name": "Oglethorpe University, Ga.",
+"p": [
+-84.327417,
+33.875213
+]
+},
+"SOU_ATLANTA_PEACHTREE_STATION_GA": {
+"name": "Atlanta (Peachtree Station), Ga.",
+"p": [
+-84.391732,
+33.800013
+]
+},
+"CGA_ATLANTA_GA": {
+"name": "Atlanta, Ga.",
+"p": [
+-84.39771,
+33.751864
+]
+},
+"SOU_EASTANOLLEE_GA": {
+"name": "Eastanollee, Ga.",
+"p": [
+-83.25707,
+34.520301
+]
+},
+"SOU_AVALON_GA": {
+"name": "Avalon, Ga.",
+"p": [
+-83.1945,
+34.501545
+]
+},
+"SOU_MARTIN_GA": {
+"name": "Martin, Ga.",
+"p": [
+-83.186801,
+34.489131
+]
+},
+"SOU_LAVONIA_GA": {
+"name": "Lavonia, Ga.",
+"p": [
+-83.106219,
+34.436212
+]
+},
+"SOU_BOWERSVILLE_GA": {
+"name": "Bowersville, Ga.",
+"p": [
+-83.082967,
+34.372539
+]
+},
+"SOU_CANON_GA": {
+"name": "Canon, Ga.",
+"p": [
+-83.108751,
+34.346579
+]
+},
+"SOU_ROYSTON_GA": {
+"name": "Royston, Ga.",
+"p": [
+-83.109418,
+34.285622
+]
+},
+"SOU_BOWMAN_GA": {
+"name": "Bowman, Ga.",
+"p": [
+-83.030597,
+34.205086
+]
+},
+"SOU_DEWEY_ROSE_GA": {
+"name": "Dewey Rose, Ga.",
+"p": [
+-82.9506,
+34.168504
+]
+},
+"SOU_GOSS_GA": {
+"name": "Goss, Ga.",
+"p": [
+-82.917542,
+34.14812
+]
+},
+"SOU_ELBERTON_GA": {
+"name": "Elberton, Ga.",
+"p": [
+-82.867,
+34.111
+]
+},
+"SOU_AUSTELL_GA": {
+"name": "Austell, Ga.",
+"p": [
+-84.634339,
+33.813127
+]
+},
+"SOU_LITHIA_SPRINGS_GA": {
+"name": "Lithia Springs, Ga.",
+"p": [
+-84.66186,
+33.794006
+]
+},
+"SOU_DOUGLASVILLE_GA": {
+"name": "Douglasville, Ga.",
+"p": [
+-84.747656,
+33.751798
+]
+},
+"SOU_VILLA_RICA_GA": {
+"name": "Villa Rica, Ga.",
+"p": [
+-84.919135,
+33.731461
+]
+},
+"SOU_TEMPLE_GA": {
+"name": "Temple, Ga.",
+"p": [
+-85.03208,
+33.73736
+]
+},
+"SOU_BREMEN_GA": {
+"name": "Bremen, Ga.",
+"p": [
+-85.14595,
+33.721055
+]
+},
+"SOU_WACO_GA": {
+"name": "Waco, Ga.",
+"p": [
+-85.189891,
+33.706432
+]
+},
+"SOU_TALLAPOOSA_GA": {
+"name": "Tallapoosa, Ga.",
+"p": [
+-85.288168,
+33.744243
+]
+},
+"SOU_HOOPER_AL": {
+"name": "Hooper, Ala.",
+"p": [
+-85.359551,
+33.740247
+]
+},
+"SOU_MUSCADINE_AL": {
+"name": "Muscadine, Ala.",
+"p": [
+-85.390295,
+33.731508
+]
+},
+"SOU_FRUITHURST_AL": {
+"name": "Fruithurst, Ala.",
+"p": [
+-85.441647,
+33.726372
+]
+},
+"SOU_EDWARDSVILLE_AL": {
+"name": "Edwardsville, Ala.",
+"p": [
+-85.514797,
+33.702183
+]
+},
+"SOU_HEFLIN_AL": {
+"name": "Heflin, Ala.",
+"p": [
+-85.587855,
+33.651073
+]
+},
+"SOU_IRON_CITY_AL": {
+"name": "Iron City, Ala.",
+"p": [
+-85.664381,
+33.668384
+]
+},
+"SOU_CHOCCOLOCCO_AL": {
+"name": "Choccolocco, Ala.",
+"p": [
+-85.704818,
+33.660691
+]
+},
+"SOU_DE_ARMANVILLE_AL": {
+"name": "De Armanville, Ala.",
+"p": [
+-85.74987,
+33.629494
+]
+},
+"SOU_ANNISTON_AL": {
+"name": "Anniston, Ala.",
+"p": [
+-85.834085,
+33.6593
+]
+},
+"SOU_EASTABOGA_AL": {
+"name": "Eastaboga, Ala.",
+"p": [
+-86.021643,
+33.605909
+]
+},
+"SOU_LINCOLN_AL": {
+"name": "Lincoln, Ala.",
+"p": [
+-86.11921,
+33.614362
+]
+},
+"SOU_RIVERSIDE_AL": {
+"name": "Riverside, Ala.",
+"p": [
+-86.199482,
+33.605397
+]
+},
+"SOU_PELL_CITY_AL": {
+"name": "Pell City, Ala.",
+"p": [
+-86.28558,
+33.585193
+]
+},
+"SOU_COOK_SPRINGS_AL": {
+"name": "Cook Springs, Ala.",
+"p": [
+-86.397527,
+33.592503
+]
+},
+"SOU_BROMPTON_AL": {
+"name": "Brompton, Ala.",
+"p": [
+-86.475424,
+33.574969
+]
+},
+"SOU_LEEDS_AL": {
+"name": "Leeds, Ala.",
+"p": [
+-86.545089,
+33.546372
+]
+},
+"SOU_BIRMINGHAM_AL": {
+"name": "Birmingham, Ala.",
+"p": [
+-86.798529,
+33.516075
+]
+},
+"SOU_PINNERS_POINT_VA": {
+"name": "Pinners Point, Va.",
+"p": [
+-76.318,
+36.853
+]
+},
+"SOU_PORTSMOUTH_VA": {
+"name": "Portsmouth, Va.",
+"p": [
+-76.30142,
+36.827104
+]
+},
+"SOU_BOONE_VA": {
+"name": "Boone, Va.",
+"p": [
+-76.404212,
+36.821255
+]
+},
+"SOU_SUFFOLK_VA": {
+"name": "Suffolk, Va.",
+"p": [
+-76.566852,
+36.734326
+]
+},
+"SOU_HOLLAND_VA": {
+"name": "Holland, Va.",
+"p": [
+-76.773563,
+36.681861
+]
+},
+"SOU_FRANKLIN_VA": {
+"name": "Franklin, Va.",
+"p": [
+-76.92244,
+36.680898
+]
+},
+"SOU_COURTLAND_VA": {
+"name": "Courtland, Va.",
+"p": [
+-77.067888,
+36.7179
+]
+},
+"SOU_CAPRON_VA": {
+"name": "Capron, Va.",
+"p": [
+-77.198901,
+36.711417
+]
+},
+"SOU_DREWRYVILLE_VA": {
+"name": "Drewryville, Va.",
+"p": [
+-77.30796,
+36.715833
+]
+},
+"SOU_EMPORIA_VA": {
+"name": "Emporia, Va.",
+"p": [
+-77.538865,
+36.695046
+]
+},
+"SOU_PLEASANT_SHADE_VA": {
+"name": "Pleasant Shade, Va.",
+"p": [
+-77.651225,
+36.748273
+]
+},
+"SOU_LAWRENCEVILLE_VA": {
+"name": "Lawrenceville, Va.",
+"p": [
+-77.846334,
+36.756682
+]
+},
+"SOU_BRODNAX_VA": {
+"name": "Brodnax, Va.",
+"p": [
+-78.037007,
+36.7049
+]
+},
+"SOU_LA_CROSSE_VA": {
+"name": "La Crosse, Va.",
+"p": [
+-78.099841,
+36.700003
+]
+},
+"SOU_SOUTH_HILL_VA": {
+"name": "South Hill, Va.",
+"p": [
+-78.13579,
+36.725627
+]
+},
+"SOU_UNION_LEVEL_VA": {
+"name": "Union Level, Va.",
+"p": [
+-78.236397,
+36.717022
+]
+},
+"SOU_BASKERVILLE_VA": {
+"name": "Baskerville, Va.",
+"p": [
+-78.277155,
+36.6869
+]
+},
+"SOU_BOYDTON_VA": {
+"name": "Boydton, Va.",
+"p": [
+-78.386856,
+36.669265
+]
+},
+"SOU_JEFFRESS_VA": {
+"name": "Jeffress, Va.",
+"p": [
+-78.535519,
+36.654089
+]
+},
+"SOU_CLARKSVILLE_JUNCTION_VA": {
+"name": "Clarksville Junction, Va.",
+"p": [
+-78.557787,
+36.632473
+]
+},
+"SOU_SOUTH_CLARKSVILLE_VA": {
+"name": "South Clarksville, Va.",
+"p": [
+-78.565667,
+36.623395
+]
+},
+"SOU_BUFFALO_JUNCTION_VA": {
+"name": "Buffalo Junction, Va.",
+"p": [
+-78.62899,
+36.604435
+]
+},
+"SOU_VIRGILINA_VA": {
+"name": "Virgilina, Va.",
+"p": [
+-78.775815,
+36.542537
+]
+},
+"SOU_DENNISTON_VA": {
+"name": "Denniston, Va.",
+"p": [
+-78.93609,
+36.572166
+]
+},
+"SOU_MILTON_NC": {
+"name": "Milton, N.C.",
+"p": [
+-79.210799,
+36.545165
+]
+},
+"SOU_GRIFFITH_NC": {
+"name": "Griffith, N.C.",
+"p": [
+-80.870732,
+35.197679
+]
+},
+"SOU_PINEVILLE_NC": {
+"name": "Pineville, N.C.",
+"p": [
+-80.883561,
+35.111505
+]
+},
+"SOU_FORT_MILL_SC": {
+"name": "Fort Mill, S.C.",
+"p": [
+-80.938829,
+35.018365
+]
+},
+"SOU_CELRIVER_SC": {
+"name": "Celriver, S.C.",
+"p": [
+-80.957508,
+34.964994
+]
+},
+"SOU_ROCK_HILL_SC": {
+"name": "Rock Hill, S.C.",
+"p": [
+-81.021858,
+34.926176
+]
+},
+"SOU_OGDEN_SC": {
+"name": "Ogden, S.C.",
+"p": [
+-81.091283,
+34.868401
+]
+},
+"SOU_SMITH_SC": {
+"name": "Smith, S.C.",
+"p": [
+-81.113884,
+34.824431
+]
+},
+"SOU_LEWIS_SC": {
+"name": "Lewis, S.C.",
+"p": [
+-81.133489,
+34.778553
+]
+},
+"SOU_CHESTER_SC": {
+"name": "Chester, S.C.",
+"p": [
+-81.204658,
+34.703852
+]
+},
+"SOU_EVANS_SC": {
+"name": "Evans, S.C.",
+"p": [
+-81.18991,
+34.669775
+]
+},
+"SOU_BLACKSTOCK_SC": {
+"name": "Blackstock, S.C.",
+"p": [
+-81.15263,
+34.558033
+]
+},
+"SOU_WOODWARD_SC": {
+"name": "Woodward, S.C.",
+"p": [
+-81.170645,
+34.525503
+]
+},
+"SOU_WHITE_OAK_SC": {
+"name": "White Oak, S.C.",
+"p": [
+-81.118107,
+34.472029
+]
+},
+"SOU_ADGER_SC": {
+"name": "Adger, S.C.",
+"p": [
+-81.124147,
+34.431991
+]
+},
+"SOU_WINNSBORO_SC": {
+"name": "Winnsboro, S.C.",
+"p": [
+-81.085619,
+34.381029
+]
+},
+"SOU_ROCKTON_SC": {
+"name": "Rockton, S.C.",
+"p": [
+-81.079214,
+34.340878
+]
+},
+"SOU_SIMPSON_SC": {
+"name": "Simpson, S.C.",
+"p": [
+-81.045959,
+34.30952
+]
+},
+"SOU_RIDGEWAY_SC": {
+"name": "Ridgeway, S.C.",
+"p": [
+-80.95978,
+34.305724
+]
+},
+"SOU_BLYTHEWOOD_SC": {
+"name": "Blythewood, S.C.",
+"p": [
+-80.973482,
+34.214249
+]
+},
+"SOU_SHARP_SC": {
+"name": "Sharp, S.C.",
+"p": [
+-80.94872,
+34.171377
+]
+},
+"SOU_KILLIAN_SC": {
+"name": "Killian, S.C.",
+"p": [
+-80.944698,
+34.131303
+]
+},
+"SOU_FAIRWOLD_SC": {
+"name": "Fairwold, S.C.",
+"p": [
+-81.003694,
+34.053853
+]
+},
+"SOU_COLUMBIA_SC": {
+"name": "Columbia, S.C.",
+"p": [
+-81.03256,
+33.989271
+]
+},
+"SOU_CAYCE_SC": {
+"name": "Cayce, S.C.",
+"p": [
+-81.057182,
+33.973344
+]
+},
+"SOU_ARTHUR_SC": {
+"name": "Arthur, S.C.",
+"p": [
+-81.147905,
+33.97138
+]
+},
+"SOU_LEXINGTON_SC": {
+"name": "Lexington, S.C.",
+"p": [
+-81.236812,
+33.965855
+]
+},
+"SOU_BARR_SC": {
+"name": "Barr, S.C.",
+"p": [
+-81.278355,
+33.943427
+]
+},
+"SOU_ELSIE_SC": {
+"name": "Elsie, S.C.",
+"p": [
+-81.333117,
+33.932439
+]
+},
+"SOU_GILBERT_SC": {
+"name": "Gilbert, S.C.",
+"p": [
+-81.394191,
+33.925012
+]
+},
+"SOU_LEESVILLE_SC": {
+"name": "Leesville, S.C.",
+"p": [
+-81.513566,
+33.91739
+]
+},
+"SOU_BATESBURG_SC": {
+"name": "Batesburg, S.C.",
+"p": [
+-81.548341,
+33.905873
+]
+},
+"SOU_HIBERNIA_SC": {
+"name": "Hibernia, S.C.",
+"p": [
+-81.585855,
+33.882043
+]
+},
+"SOU_MONETTA_SC": {
+"name": "Monetta, S.C.",
+"p": [
+-81.610054,
+33.849703
+]
+},
+"SOU_RIDGE_SPRING_SC": {
+"name": "Ridge Spring, S.C.",
+"p": [
+-81.66165,
+33.84493
+]
+},
+"SOU_WARD_SC": {
+"name": "Ward, S.C.",
+"p": [
+-81.732851,
+33.857256
+]
+},
+"SOU_JOHNSTON_SC": {
+"name": "Johnston, S.C.",
+"p": [
+-81.800364,
+33.832502
+]
+},
+"SOU_TRENTON_SC": {
+"name": "Trenton, S.C.",
+"p": [
+-81.841832,
+33.744167
+]
+},
+"SOU_SUNNY_BROOK_SC": {
+"name": "Sunny Brook, S.C.",
+"p": [
+-81.81084,
+33.674374
+]
+},
+"SOU_GRANITEVILLE_SC": {
+"name": "Graniteville, S.C.",
+"p": [
+-81.808049,
+33.563204
+]
+},
+"SOU_WARRENVILLE_SC": {
+"name": "Warrenville, S.C.",
+"p": [
+-81.811489,
+33.54877
+]
+},
+"SOU_LANGLEY_SC": {
+"name": "Langley, S.C.",
+"p": [
+-81.843821,
+33.5194
+]
+},
+"SOU_BATH_SC": {
+"name": "Bath, S.C.",
+"p": [
+-81.868431,
+33.506236
+]
+},
+"SOU_HAMBURG_GA": {
+"name": "Hamburg, Ga.",
+"p": [
+-81.937736,
+33.476943
+]
+},
+"SOU_AUGUSTA_GA": {
+"name": "Augusta, Ga.",
+"p": [
+-81.962659,
+33.472004
+]
+},
+"SOU_STYX_SC": {
+"name": "Styx, S.C.",
+"p": [
+-81.121775,
+33.916223
+]
+},
+"SOU_EDMUND_SC": {
+"name": "Edmund, S.C.",
+"p": [
+-81.199386,
+33.863707
+]
+},
+"SOU_PELION_SC": {
+"name": "Pelion, S.C.",
+"p": [
+-81.244729,
+33.763774
+]
+},
+"SOU_THOR_SC": {
+"name": "Thor, S.C.",
+"p": [
+-81.258774,
+33.713506
+]
+},
+"SOU_BERLIN_SC": {
+"name": "Berlin, S.C.",
+"p": [
+-81.302607,
+33.665652
+]
+},
+"SOU_PERRY_SC": {
+"name": "Perry, S.C.",
+"p": [
+-81.310536,
+33.624483
+]
+},
+"SOU_SALLEY_SC": {
+"name": "Salley, S.C.",
+"p": [
+-81.303722,
+33.567362
+]
+},
+"SOU_SPRINGFIELD_SC": {
+"name": "Springfield, S.C.",
+"p": [
+-81.279747,
+33.497053
+]
+},
+"SOU_WALKER_SC": {
+"name": "Walker, S.C.",
+"p": [
+-81.302523,
+33.406849
+]
+},
+"SOU_BLACKVILLE_SC": {
+"name": "Blackville, S.C.",
+"p": [
+-81.270731,
+33.354984
+]
+},
+"SOU_ASHLEIGH_SC": {
+"name": "Ashleigh, S.C.",
+"p": [
+-81.315304,
+33.30448
+]
+},
+"SOU_YALE_SC": {
+"name": "Yale, S.C.",
+"p": [
+-81.333591,
+33.279965
+]
+},
+"SOU_BARNWELL_SC": {
+"name": "Barnwell, S.C.",
+"p": [
+-81.354554,
+33.245313
+]
+},
+"SOU_YENOME_SC": {
+"name": "Yenome, S.C.",
+"p": [
+-81.34925,
+33.185891
+]
+},
+"SOU_KLINE_SC": {
+"name": "Kline, S.C.",
+"p": [
+-81.342304,
+33.126762
+]
+},
+"SOU_CAVE_SC": {
+"name": "Cave, S.C.",
+"p": [
+-81.332577,
+33.093154
+]
+},
+"SOU_SEIGLING_SC": {
+"name": "Seigling, S.C.",
+"p": [
+-81.317684,
+33.042554
+]
+},
+"SOU_ALLENDALE_SC": {
+"name": "Allendale, S.C.",
+"p": [
+-81.308472,
+33.008521
+]
+},
+"SOU_BARTON_SC": {
+"name": "Barton, S.C.",
+"p": [
+-81.286037,
+32.921754
+]
+},
+"SOU_VALENTINE_SC": {
+"name": "Valentine, S.C.",
+"p": [
+-81.25644,
+32.820007
+]
+},
+"SOU_LENA_SC": {
+"name": "Lena, S.C.",
+"p": [
+-81.217289,
+32.760292
+]
+},
+"SOU_FURMAN_SC": {
+"name": "Furman, S.C.",
+"p": [
+-81.187389,
+32.681329
+]
+},
+"SOU_PINELAND_SC": {
+"name": "Pineland, S.C.",
+"p": [
+-81.156654,
+32.599012
+]
+},
+"SOU_MILBANK_SC": {
+"name": "Milbank, S.C.",
+"p": [
+-81.132123,
+32.533306
+]
+},
+"SOU_TILLMAN_SC": {
+"name": "Tillman, S.C.",
+"p": [
+-81.106921,
+32.463025
+]
+},
+"SOU_DEERFIELD_SC": {
+"name": "Deerfield, S.C.",
+"p": [
+-81.096764,
+32.383811
+]
+},
+"SOU_HARDEEVILLE_SC": {
+"name": "Hardeeville, S.C.",
+"p": [
+-81.081359,
+32.288157
+]
+},
+"SOU_SAVANNAH_GA": {
+"name": "Savannah, Ga.",
+"p": [
+-81.101,
+32.079
+]
+},
+"SOU_JESUP_GA": {
+"name": "Jesup, Ga.",
+"p": [
+-81.886744,
+31.601468
+]
+},
+"SOU_EDGEFIELD_SC": {
+"name": "Edgefield, S.C.",
+"p": [
+-81.925286,
+33.788177
+]
+},
+"SOU_PARK_HILL_SC": {
+"name": "Park Hill, S.C.",
+"p": [
+-81.897454,
+33.7651
+]
+},
+"SOU_BAYNHAM_SC": {
+"name": "Baynham, S.C.",
+"p": [
+-81.794285,
+33.70485
+]
+},
+"SOU_EUREKA_SC": {
+"name": "Eureka, S.C.",
+"p": [
+-81.7678,
+33.694257
+]
+},
+"SOU_MILLEDGEVILLE_SC": {
+"name": "Milledgeville, S.C.",
+"p": [
+-81.751761,
+33.673636
+]
+},
+"SOU_LAKETON_SC": {
+"name": "Laketon, S.C.",
+"p": [
+-81.713817,
+33.64948
+]
+},
+"SOU_CROFT_SC": {
+"name": "Croft, S.C.",
+"p": [
+-81.698036,
+33.620794
+]
+},
+"SOU_AIKEN_SC": {
+"name": "Aiken, S.C.",
+"p": [
+-81.718419,
+33.557055
+]
+},
+"SOU_GILLSVILLE_GA": {
+"name": "Gillsville, Ga.",
+"p": [
+-83.633742,
+34.307999
+]
+},
+"SOU_MAYSVILLE_GA": {
+"name": "Maysville, Ga.",
+"p": [
+-83.561538,
+34.252913
+]
+},
+"SOU_WILSONS_CHURCH_GA": {
+"name": "Wilson's Church, Ga.",
+"p": [
+-83.523995,
+34.240953
+]
+},
+"SOU_COMMERCE_GA": {
+"name": "Commerce, Ga.",
+"p": [
+-83.457934,
+34.203857
+]
+},
+"SOU_NICHOLSON_GA": {
+"name": "Nicholson, Ga.",
+"p": [
+-83.431381,
+34.114516
+]
+},
+"SOU_CENTER_GA": {
+"name": "Center, Ga.",
+"p": [
+-83.419048,
+34.056147
+]
+},
+"SOU_JUNIOR_STATE_GA": {
+"name": "Junior State, Ga.",
+"p": [
+-83.405016,
+34.043246
+]
+},
+"SOU_ATHENS_GA": {
+"name": "Athens, Ga.",
+"p": [
+-83.380461,
+33.962649
+]
+},
+"SOU_RICHMOND_VA": {
+"name": "Richmond, Va.",
+"p": [
+-77.437469,
+37.526584
+]
+},
+"SOU_GRANITE_VA": {
+"name": "Granite, Va.",
+"p": [
+-77.499076,
+37.53541
+]
+},
+"SOU_BON_AIR_VA": {
+"name": "Bon Air, Va.",
+"p": [
+-77.557643,
+37.523555
+]
+},
+"SOU_ROBIOUS_VA": {
+"name": "Robious, Va.",
+"p": [
+-77.60407,
+37.524405
+]
+},
+"SOU_MIDLOTHIAN_VA": {
+"name": "Midlothian, Va.",
+"p": [
+-77.642832,
+37.508039
+]
+},
+"SOU_HALLSBORO_VA": {
+"name": "Hallsboro, Va.",
+"p": [
+-77.72395,
+37.489959
+]
+},
+"SOU_MOSELEY_VA": {
+"name": "Moseley, Va.",
+"p": [
+-77.777062,
+37.475145
+]
+},
+"SOU_MATTOAX_VA": {
+"name": "Mattoax, Va.",
+"p": [
+-77.854129,
+37.422747
+]
+},
+"SOU_CHULA_VA": {
+"name": "Chula, Va.",
+"p": [
+-77.90033,
+37.39212
+]
+},
+"SOU_AMELIA_VA": {
+"name": "Amelia, Va.",
+"p": [
+-77.977434,
+37.346223
+]
+},
+"SOU_JETERSVILLE_VA": {
+"name": "Jetersville, Va.",
+"p": [
+-78.0925,
+37.296305
+]
+},
+"SOU_BURKEVILLE_VA": {
+"name": "Burkeville, Va.",
+"p": [
+-78.196918,
+37.189114
+]
+},
+"SOU_GREEN_BAY_VA": {
+"name": "Green Bay, Va.",
+"p": [
+-78.311817,
+37.134244
+]
+},
+"SOU_MEHERRIN_VA": {
+"name": "Meherrin, Va.",
+"p": [
+-78.364703,
+37.10361
+]
+},
+"SOU_SIMPLICITY_VA": {
+"name": "Simplicity, Va.",
+"p": [
+-78.423655,
+37.079859
+]
+},
+"SOU_KEYSVILLE_VA": {
+"name": "Keysville, Va.",
+"p": [
+-78.484524,
+37.040399
+]
+},
+"SOU_DRAKES_BRANCH_VA": {
+"name": "Drake's Branch, Va.",
+"p": [
+-78.625631,
+36.967065
+]
+},
+"SOU_SAXE_VA": {
+"name": "Saxe, Va.",
+"p": [
+-78.66528,
+36.928222
+]
+},
+"SOU_RANDOLPH_VA": {
+"name": "Randolph, Va.",
+"p": [
+-78.696187,
+36.894773
+]
+},
+"SOU_CLOVER_VA": {
+"name": "Clover, Va.",
+"p": [
+-78.732482,
+36.835855
+]
+},
+"SOU_SCOTTSBURG_VA": {
+"name": "Scottsburg, Va.",
+"p": [
+-78.788829,
+36.764981
+]
+},
+"SOU_SOUTH_BOSTON_VA": {
+"name": "South Boston, Va.",
+"p": [
+-78.900391,
+36.694536
+]
+},
+"SOU_NEWS_FERRY_VA": {
+"name": "New's Ferry, Va.",
+"p": [
+-79.031526,
+36.667395
+]
+},
+"SOU_PACE_VA": {
+"name": "Pace, Va.",
+"p": [
+-79.09668,
+36.647779
+]
+},
+"SOU_BARKSDALE_VA": {
+"name": "Barksdale, Va.",
+"p": [
+-79.160044,
+36.610272
+]
+},
+"SOU_SUTHERLIN_VA": {
+"name": "Sutherlin, Va.",
+"p": [
+-79.202956,
+36.62349
+]
+},
+"SOU_RINGGOLD_VA": {
+"name": "Ringgold, Va.",
+"p": [
+-79.304382,
+36.606738
+]
+},
+"SOU_MCLEANSVILLE_NC": {
+"name": "McLeansville, N.C.",
+"p": [
+-79.657765,
+36.106076
+]
+},
+"SOU_GIBSONVILLE_NC": {
+"name": "Gibsonville, N.C.",
+"p": [
+-79.542203,
+36.105337
+]
+},
+"SOU_ELON_COLLEGE_NC": {
+"name": "Elon College, N.C.",
+"p": [
+-79.508734,
+36.100421
+]
+},
+"SOU_GLEN_RAVEN_NC": {
+"name": "Glen Raven, N.C.",
+"p": [
+-79.469554,
+36.112205
+]
+},
+"SOU_BURLINGTON_NC": {
+"name": "Burlington, N.C.",
+"p": [
+-79.436862,
+36.096163
+]
+},
+"SOU_GRAHAM_NC": {
+"name": "Graham, N.C.",
+"p": [
+-79.412811,
+36.084053
+]
+},
+"SOU_HAW_RIVER_NC": {
+"name": "Haw River, N.C.",
+"p": [
+-79.367052,
+36.088861
+]
+},
+"SOU_MEBANE_NC": {
+"name": "Mebane, N.C.",
+"p": [
+-79.267213,
+36.095911
+]
+},
+"SOU_EFLAND_NC": {
+"name": "Efland, N.C.",
+"p": [
+-79.176617,
+36.078925
+]
+},
+"SOU_HILLSBORO_NC": {
+"name": "Hillsboro, N.C.",
+"p": [
+-79.111871,
+36.071425
+]
+},
+"SOU_GLENN_NC": {
+"name": "Glenn, N.C.",
+"p": [
+-79.036002,
+36.038343
+]
+},
+"SOU_WEST_DURHAM_NC": {
+"name": "West Durham, N.C.",
+"p": [
+-78.918939,
+36.005178
+]
+},
+"NW_DURHAM_NC": {
+"name": "Durham, N.C.",
+"p": [
+-78.904881,
+35.99619
+]
+},
+"SOU_EAST_DURHAM_NC": {
+"name": "East Durham, N.C.",
+"p": [
+-78.881867,
+35.980935
+]
+},
+"SOU_MORRISVILLE_NC": {
+"name": "Morrisville, N.C.",
+"p": [
+-78.825332,
+35.823062
+]
+},
+"SOU_CARY_NC": {
+"name": "Cary, N.C.",
+"p": [
+-78.781417,
+35.788582
+]
+},
+"SOU_RALEIGH_NC": {
+"name": "Raleigh, N.C.",
+"p": [
+-78.647795,
+35.776577
+]
+},
+"SOU_GARNER_NC": {
+"name": "Garner, N.C.",
+"p": [
+-78.604728,
+35.706828
+]
+},
+"SOU_AUBURN_NC": {
+"name": "Auburn, N.C.",
+"p": [
+-78.551185,
+35.691248
+]
+},
+"SOU_CLAYTON_NC": {
+"name": "Clayton, N.C.",
+"p": [
+-78.455227,
+35.650738
+]
+},
+"SOU_WILSON_MILLS_NC": {
+"name": "Wilson Mills, N.C.",
+"p": [
+-78.356434,
+35.583958
+]
+},
+"SOU_SELMA_NC": {
+"name": "Selma, N.C.",
+"p": [
+-78.285181,
+35.535305
+]
+},
+"SOU_PINE_LEVEL_NC": {
+"name": "Pine Level, N.C.",
+"p": [
+-78.244982,
+35.51309
+]
+},
+"SOU_PRINCETON_NC": {
+"name": "Princeton, N.C.",
+"p": [
+-78.160227,
+35.466133
+]
+},
+"SOU_ROSE_NC": {
+"name": "Rose, N.C.",
+"p": [
+-78.077622,
+35.420242
+]
+},
+"SOU_GOLDSBORO_NC": {
+"name": "Goldsboro, N.C.",
+"p": [
+-78.007209,
+35.386287
+]
+},
+"SOU_POMONA_NC": {
+"name": "Pomona, N.C.",
+"p": [
+-79.840052,
+36.060285
+]
+},
+"SOU_TERRA_COTTA_NC": {
+"name": "Terra Cotta, N.C.",
+"p": [
+-79.861245,
+36.062168
+]
+},
+"SOU_GUILFORD_COLLEGE_NC": {
+"name": "Guilford College, N.C.",
+"p": [
+-79.894093,
+36.076194
+]
+},
+"SOU_FRIENDSHIP_NC": {
+"name": "Friendship, N.C.",
+"p": [
+-79.948038,
+36.090183
+]
+},
+"SOU_KERNERSVILLE_NC": {
+"name": "Kernersville, N.C.",
+"p": [
+-80.070675,
+36.121642
+]
+},
+"NW_WINSTON_SALEM_NC": {
+"name": "Winston-Salem, N.C.",
+"p": [
+-80.240692,
+36.097573
+]
+},
+"SOU_BETHANIA_NC": {
+"name": "Bethania, N.C.",
+"p": [
+-80.289552,
+36.171142
+]
+},
+"SOU_RURAL_HALL_NC": {
+"name": "Rural Hall, N.C.",
+"p": [
+-80.29351,
+36.241764
+]
+},
+"SOU_TOBACCOVILLE_NC": {
+"name": "Tobaccoville, N.C.",
+"p": [
+-80.36966,
+36.238799
+]
+},
+"SOU_DONNAHA_NC": {
+"name": "Donnaha, N.C.",
+"p": [
+-80.432388,
+36.226761
+]
+},
+"SOU_SHOAL_NC": {
+"name": "Shoal, N.C.",
+"p": [
+-80.515223,
+36.259525
+]
+},
+"SOU_SILOAM_NC": {
+"name": "Siloam, N.C.",
+"p": [
+-80.558334,
+36.285512
+]
+},
+"SOU_ROCKFORD_NC": {
+"name": "Rockford, N.C.",
+"p": [
+-80.646437,
+36.271408
+]
+},
+"SOU_CRUTCHFIELD_NC": {
+"name": "Crutchfield, N.C.",
+"p": [
+-80.720388,
+36.270966
+]
+},
+"SOU_BURCH_NC": {
+"name": "Burch, N.C.",
+"p": [
+-80.764877,
+36.275061
+]
+},
+"SOU_ELKIN_NC": {
+"name": "Elkin, N.C.",
+"p": [
+-80.848932,
+36.243952
+]
+},
+"SOU_RONDA_NC": {
+"name": "Ronda, N.C.",
+"p": [
+-80.940098,
+36.217965
+]
+},
+"SOU_ROARING_RIVER_NC": {
+"name": "Roaring River, N.C.",
+"p": [
+-81.008004,
+36.204867
+]
+},
+"SOU_NORTH_WILKESBORO_NC": {
+"name": "North Wilkesboro, N.C.",
+"p": [
+-81.145163,
+36.158775
+]
+},
+"SOU_HANES_NC": {
+"name": "Hanes, N.C.",
+"p": [
+-80.282455,
+36.090867
+]
+},
+"SOU_MUDDY_CREEK_NC": {
+"name": "Muddy Creek, N.C.",
+"p": [
+-80.348818,
+36.022507
+]
+},
+"SOU_CLEMMONS_NC": {
+"name": "Clemmons, N.C.",
+"p": [
+-80.386791,
+35.997403
+]
+},
+"SOU_ADVANCE_NC": {
+"name": "Advance, N.C.",
+"p": [
+-80.410753,
+35.945209
+]
+},
+"SOU_CORNATZER_NC": {
+"name": "Cornatzer, N.C.",
+"p": [
+-80.478828,
+35.925654
+]
+},
+"SOU_MOCKSVILLE_NC": {
+"name": "Mocksville, N.C.",
+"p": [
+-80.556189,
+35.892554
+]
+},
+"SOU_COOLEEMEE_JUNCTION_NC": {
+"name": "Cooleemee Junction, N.C.",
+"p": [
+-80.583536,
+35.824535
+]
+},
+"SOU_WOODLEAF_NC": {
+"name": "Woodleaf, N.C.",
+"p": [
+-80.592554,
+35.785521
+]
+},
+"SOU_BARBER_NC": {
+"name": "Barber, N.C.",
+"p": [
+-80.642938,
+35.724877
+]
+},
+"SOU_MOUNT_ULLA_NC": {
+"name": "Mount Ulla, N.C.",
+"p": [
+-80.726995,
+35.658687
+]
+},
+"SOU_MAZEPPA_NC": {
+"name": "Mazeppa, N.C.",
+"p": [
+-80.786641,
+35.639375
+]
+},
+"SOU_MOORESVILLE_NC": {
+"name": "Mooresville, N.C.",
+"p": [
+-80.809743,
+35.585592
+]
+},
+"SOU_MOUNT_MOURNE_NC": {
+"name": "Mount Mourne, N.C.",
+"p": [
+-80.8469,
+35.549962
+]
+},
+"SOU_DAVIDSON_NC": {
+"name": "Davidson, N.C.",
+"p": [
+-80.843278,
+35.507634
+]
+},
+"SOU_CORNELIUS_NC": {
+"name": "Cornelius, N.C.",
+"p": [
+-80.857677,
+35.485193
+]
+},
+"SOU_CALDWELL_NC": {
+"name": "Caldwell, N.C.",
+"p": [
+-80.842525,
+35.455784
+]
+},
+"SOU_HUNTERSVILLE_NC": {
+"name": "Huntersville, N.C.",
+"p": [
+-80.840858,
+35.411176
+]
+},
+"SOU_JOPLER_NC": {
+"name": "Jopler, N.C.",
+"p": [
+-80.819957,
+35.366664
+]
+},
+"SOU_CROFT_NC": {
+"name": "Croft, N.C.",
+"p": [
+-80.82398,
+35.343739
+]
+},
+"SOU_DERITA_NC": {
+"name": "Derita, N.C.",
+"p": [
+-80.798397,
+35.295937
+]
+},
+"SOU_CLEVELAND_NC": {
+"name": "Cleveland, N.C.",
+"p": [
+-80.67845,
+35.731738
+]
+},
+"SOU_ELMWOOD_NC": {
+"name": "Elmwood, N.C.",
+"p": [
+-80.762975,
+35.751848
+]
+},
+"SOU_STATESVILLE_NC": {
+"name": "Statesville, N.C.",
+"p": [
+-80.885155,
+35.776016
+]
+},
+"SOU_EUFOLA_NC": {
+"name": "Eufola, N.C.",
+"p": [
+-80.988379,
+35.720692
+]
+},
+"SOU_CATAWBA_NC": {
+"name": "Catawba, N.C.",
+"p": [
+-81.075703,
+35.708648
+]
+},
+"SOU_CLAREMONT_NC": {
+"name": "Claremont, N.C.",
+"p": [
+-81.139922,
+35.714111
+]
+},
+"SOU_NEWTON_NC": {
+"name": "Newton, N.C.",
+"p": [
+-81.217452,
+35.676033
+]
+},
+"SOU_CONOVER_NC": {
+"name": "Conover, N.C.",
+"p": [
+-81.219101,
+35.700943
+]
+},
+"SOU_HICKORY_NC": {
+"name": "Hickory, N.C.",
+"p": [
+-81.340944,
+35.731868
+]
+},
+"SOU_HILDEBRAN_NC": {
+"name": "Hildebran, N.C.",
+"p": [
+-81.415883,
+35.716832
+]
+},
+"SOU_CONNELLY_SPRINGS_NC": {
+"name": "Connelly Springs, N.C.",
+"p": [
+-81.514063,
+35.741104
+]
+},
+"SOU_VALDESE_NC": {
+"name": "Valdese, N.C.",
+"p": [
+-81.570154,
+35.742502
+]
+},
+"SOU_DREXEL_NC": {
+"name": "Drexel, N.C.",
+"p": [
+-81.604085,
+35.757898
+]
+},
+"SOU_MORGANTON_NC": {
+"name": "Morganton, N.C.",
+"p": [
+-81.67833,
+35.743959
+]
+},
+"SOU_GLEN_ALPINE_NC": {
+"name": "Glen Alpine, N.C.",
+"p": [
+-81.779308,
+35.728706
+]
+},
+"SOU_BRIDGEWATER_NC": {
+"name": "Bridgewater, N.C.",
+"p": [
+-81.85555,
+35.71483
+]
+},
+"SOU_NEBO_NC": {
+"name": "Nebo, N.C.",
+"p": [
+-81.926116,
+35.717134
+]
+},
+"SOU_CLINCHCROSS_NC": {
+"name": "Clinchcross, N.C.",
+"p": [
+-81.979187,
+35.69775
+]
+},
+"SOU_MARION_NC": {
+"name": "Marion, N.C.",
+"p": [
+-82.006368,
+35.683721
+]
+},
+"SOU_GREENLEE_NC": {
+"name": "Greenlee, N.C.",
+"p": [
+-82.092703,
+35.668104
+]
+},
+"SOU_OLD_FORT_NC": {
+"name": "Old Fort, N.C.",
+"p": [
+-82.180471,
+35.628985
+]
+},
+"SOU_GRAPHITE_NC": {
+"name": "Graphite, N.C.",
+"p": [
+-82.252895,
+35.66309
+]
+},
+"SOU_RIDGECREST_NC": {
+"name": "Ridgecrest, N.C.",
+"p": [
+-82.287525,
+35.618127
+]
+},
+"SOU_BLACK_MOUNTAIN_NC": {
+"name": "Black Mountain, N.C.",
+"p": [
+-82.320361,
+35.615498
+]
+},
+"SOU_SWANNANOA_NC": {
+"name": "Swannanoa, N.C.",
+"p": [
+-82.398468,
+35.597362
+]
+},
+"SOU_AZALEA_NC": {
+"name": "Azalea, N.C.",
+"p": [
+-82.47041,
+35.580641
+]
+},
+"SOU_BILTMORE_NC": {
+"name": "Biltmore, N.C.",
+"p": [
+-82.543783,
+35.567903
+]
+},
+"SOU_ASHEVILLE_NC": {
+"name": "Asheville, N.C.",
+"p": [
+-82.565483,
+35.584198
+]
+},
+"SOU_CRAGGY_NC": {
+"name": "Craggy, N.C.",
+"p": [
+-82.601101,
+35.635515
+]
+},
+"SOU_ALEXANDER_NC": {
+"name": "Alexander, N.C.",
+"p": [
+-82.618482,
+35.704236
+]
+},
+"SOU_VOLGA_NC": {
+"name": "Volga, N.C.",
+"p": [
+-82.680466,
+35.740891
+]
+},
+"SOU_MARSHALL_NC": {
+"name": "Marshall, N.C.",
+"p": [
+-82.68392,
+35.796706
+]
+},
+"SOU_BARNARD_NC": {
+"name": "Barnard, N.C.",
+"p": [
+-82.757223,
+35.843299
+]
+},
+"SOU_SANDY_BOTTOM_NC": {
+"name": "Sandy Bottom, N.C.",
+"p": [
+-82.766183,
+35.861429
+]
+},
+"SOU_HOT_SPRINGS_NC": {
+"name": "Hot Springs, N.C.",
+"p": [
+-82.831169,
+35.895775
+]
+},
+"SOU_PAINT_ROCK_NC": {
+"name": "Paint Rock, N.C.",
+"p": [
+-82.89174,
+35.935028
+]
+},
+"SOU_WOLF_CREEK_TN": {
+"name": "Wolf Creek, Tenn.",
+"p": [
+-82.947432,
+35.925422
+]
+},
+"SOU_DELRIO_TN": {
+"name": "Delrio, Tenn.",
+"p": [
+-83.025504,
+35.919722
+]
+},
+"SOU_BRIDGEPORT_TN": {
+"name": "Bridgeport, Tenn.",
+"p": [
+-83.113773,
+35.952063
+]
+},
+"SOU_NEWPORT_TN": {
+"name": "Newport, Tenn.",
+"p": [
+-83.187006,
+35.967791
+]
+},
+"SOU_WHITE_PINE_TN": {
+"name": "White Pine, Tenn.",
+"p": [
+-83.286625,
+36.108453
+]
+},
+"SOU_WITT_TN": {
+"name": "Witt, Tenn.",
+"p": [
+-83.283276,
+36.156902
+]
+},
+"SOU_MORRISTOWN_TN": {
+"name": "Morristown, Tenn.",
+"p": [
+-83.292684,
+36.212552
+]
+},
+"SOU_TALBOTT_TN": {
+"name": "Talbott, Tenn.",
+"p": [
+-83.416132,
+36.151271
+]
+},
+"SOU_JEFFERSON_CITY_TN": {
+"name": "Jefferson City, Tenn.",
+"p": [
+-83.494237,
+36.125704
+]
+},
+"SOU_NEW_MARKET_TN": {
+"name": "New Market, Tenn.",
+"p": [
+-83.55841,
+36.102127
+]
+},
+"SOU_HODGES_TN": {
+"name": "Hodges, Tenn.",
+"p": [
+-83.651782,
+36.07322
+]
+},
+"SOU_STRAWBERRY_PLAINS_TN": {
+"name": "Strawberry Plains, Tenn.",
+"p": [
+-83.700193,
+36.060228
+]
+},
+"SOU_MASCOT_TN": {
+"name": "Mascot, Tenn.",
+"p": [
+-83.745379,
+36.061349
+]
+},
+"SOU_KNOXVILLE_TN": {
+"name": "Knoxville, Tenn.",
+"p": [
+-83.919364,
+35.970744
+]
+},
+"SOU_K_C_JUNCTION_TN": {
+"name": "K. C. Junction, Tenn.",
+"p": [
+-83.940318,
+35.985394
+]
+},
+"SOU_POWELL_TN": {
+"name": "Powell, Tenn.",
+"p": [
+-84.02642,
+36.032739
+]
+},
+"SOU_HEISKELL_TN": {
+"name": "Heiskell, Tenn.",
+"p": [
+-84.055783,
+36.078285
+]
+},
+"SOU_CLINTON_TN": {
+"name": "Clinton, Tenn.",
+"p": [
+-84.133016,
+36.104959
+]
+},
+"SOU_LAUREL_TN": {
+"name": "Laurel, Tenn.",
+"p": [
+-84.184841,
+36.085733
+]
+},
+"SOU_MARLOW_TN": {
+"name": "Marlow, Tenn.",
+"p": [
+-84.245487,
+36.065142
+]
+},
+"SOU_POPLAR_TN": {
+"name": "Poplar, Tenn.",
+"p": [
+-84.310046,
+36.046532
+]
+},
+"SOU_OLIVER_SPRINGS_TN": {
+"name": "Oliver Springs, Tenn.",
+"p": [
+-84.344617,
+36.045575
+]
+},
+"SOU_SCANDLYN_TN": {
+"name": "Scandlyn, Tenn.",
+"p": [
+-84.380771,
+36.013766
+]
+},
+"SOU_ELVERTON_TN": {
+"name": "Elverton, Tenn.",
+"p": [
+-84.438896,
+35.979287
+]
+},
+"SOU_DE_ARMOND_TN": {
+"name": "De Armond, Tenn.",
+"p": [
+-84.486211,
+35.966666
+]
+},
+"SOU_HARRIMAN_DEVONIA_ST_TN": {
+"name": "Harriman (Devonia St.), Tenn.",
+"p": [
+-84.548119,
+35.937898
+]
+},
+"SOU_OAKDALE_TN": {
+"name": "Oakdale, Tenn.",
+"p": [
+-84.55753,
+35.987294
+]
+},
+"SOU_CHARLESTON_SC": {
+"name": "Charleston, S.C.",
+"p": [
+-79.933,
+32.7945
+]
+},
+"SOU_ASHLEY_PHOSPHATE_SC": {
+"name": "Ashley Phosphate, S.C.",
+"p": [
+-80.059509,
+32.931785
+]
+},
+"SOU_LADSON_SC": {
+"name": "Ladson, S.C.",
+"p": [
+-80.110156,
+32.985607
+]
+},
+"SOU_SUMMERVILLE_SC": {
+"name": "Summerville, S.C.",
+"p": [
+-80.176153,
+33.020924
+]
+},
+"SOU_JEDBURG_SC": {
+"name": "Jedburg, S.C.",
+"p": [
+-80.24053,
+33.055612
+]
+},
+"SOU_RIDGEVILLE_SC": {
+"name": "Ridgeville, S.C.",
+"p": [
+-80.315453,
+33.095693
+]
+},
+"SOU_DORCHESTER_SC": {
+"name": "Dorchester, S.C.",
+"p": [
+-80.396567,
+33.139183
+]
+},
+"SOU_PREGNALL_SC": {
+"name": "Pregnall, S.C.",
+"p": [
+-80.466502,
+33.156757
+]
+},
+"SOU_BYRD_SC": {
+"name": "Byrd, S.C.",
+"p": [
+-80.517002,
+33.169043
+]
+},
+"SOU_ST_GEORGES_SC": {
+"name": "St. George's, S.C.",
+"p": [
+-80.575867,
+33.183635
+]
+},
+"SOU_BADHAM_SC": {
+"name": "Badham, S.C.",
+"p": [
+-80.613835,
+33.194678
+]
+},
+"SOU_REEVESVILLE_SC": {
+"name": "Reevesville, S.C.",
+"p": [
+-80.647158,
+33.204533
+]
+},
+"SOU_BRANCHVILLE_SC": {
+"name": "Branchville, S.C.",
+"p": [
+-80.815362,
+33.251532
+]
+},
+"SOU_SIXTY_SIX_SC": {
+"name": "Sixty-Six, S.C.",
+"p": [
+-80.826102,
+33.308623
+]
+},
+"SOU_ROWESVILLE_SC": {
+"name": "Rowesville, S.C.",
+"p": [
+-80.835926,
+33.370308
+]
+},
+"SOU_FELDER_SC": {
+"name": "Felder, S.C.",
+"p": [
+-80.845324,
+33.429256
+]
+},
+"SOU_ORANGEBURG_SC": {
+"name": "Orangeburg, S.C.",
+"p": [
+-80.855305,
+33.491729
+]
+},
+"SOU_STILTON_SC": {
+"name": "Stilton, S.C.",
+"p": [
+-80.841728,
+33.528801
+]
+},
+"SOU_JAMISON_SC": {
+"name": "Jamison, S.C.",
+"p": [
+-80.819929,
+33.577442
+]
+},
+"SOU_RILEY_SC": {
+"name": "Riley, S.C.",
+"p": [
+-80.800354,
+33.621091
+]
+},
+"SOU_ST_MATTHEWS_SC": {
+"name": "St. Matthews, S.C.",
+"p": [
+-80.777228,
+33.664712
+]
+},
+"SOU_SINGLETON_SC": {
+"name": "Singleton, S.C.",
+"p": [
+-80.736955,
+33.685677
+]
+},
+"SOU_FORT_MOTTE_SC": {
+"name": "Fort Motte, S.C.",
+"p": [
+-80.696124,
+33.734799
+]
+},
+"SOU_KINGVILLE_SC": {
+"name": "Kingville, S.C.",
+"p": [
+-80.69442,
+33.798426
+]
+},
+"SOU_GADSDEN_SC": {
+"name": "Gadsden, S.C.",
+"p": [
+-80.762234,
+33.842654
+]
+},
+"SOU_WESTON_SC": {
+"name": "Weston, S.C.",
+"p": [
+-80.814853,
+33.871897
+]
+},
+"SOU_HOPKINS_SC": {
+"name": "Hopkins, S.C.",
+"p": [
+-80.876681,
+33.905631
+]
+},
+"SOU_CHILDS_SC": {
+"name": "Childs', S.C.",
+"p": [
+-80.961631,
+33.951487
+]
+},
+"SOU_BOOKMAN_SC": {
+"name": "Bookman, S.C.",
+"p": [
+-81.155476,
+34.165075
+]
+},
+"SOU_ALSTON_SC": {
+"name": "Alston, S.C.",
+"p": [
+-81.317055,
+34.243634
+]
+},
+"SOU_PARR_SC": {
+"name": "Parr, S.C.",
+"p": [
+-81.327255,
+34.258005
+]
+},
+"SOU_DAWKINS_SC": {
+"name": "Dawkins, S.C.",
+"p": [
+-81.368462,
+34.356298
+]
+},
+"SOU_STROTHER_SC": {
+"name": "Strother, S.C.",
+"p": [
+-81.396395,
+34.396927
+]
+},
+"SOU_BLAIR_SC": {
+"name": "Blair, S.C.",
+"p": [
+-81.406551,
+34.424686
+]
+},
+"SOU_SHELTON_SC": {
+"name": "Shelton, S.C.",
+"p": [
+-81.420331,
+34.498768
+]
+},
+"SOU_HERBERT_SC": {
+"name": "Herbert, S.C.",
+"p": [
+-81.424642,
+34.505413
+]
+},
+"SOU_CARLISLE_SC": {
+"name": "Carlisle, S.C.",
+"p": [
+-81.467743,
+34.594246
+]
+},
+"SOU_SANTUC_SC": {
+"name": "Santuc, S.C.",
+"p": [
+-81.522428,
+34.63521
+]
+},
+"SOU_UNION_SC": {
+"name": "Union, S.C.",
+"p": [
+-81.621791,
+34.716308
+]
+},
+"SOU_BONHAM_SC": {
+"name": "Bonham, S.C.",
+"p": [
+-81.64528,
+34.774951
+]
+},
+"SOU_LOCKHART_JUNCTION_SC": {
+"name": "Lockhart Junction, S.C.",
+"p": [
+-81.652718,
+34.819222
+]
+},
+"SOU_JONESVILLE_SC": {
+"name": "Jonesville, S.C.",
+"p": [
+-81.679689,
+34.835258
+]
+},
+"SOU_PACOLET_SC": {
+"name": "Pacolet, S.C.",
+"p": [
+-81.761531,
+34.89888
+]
+},
+"SOU_WHITESTONE_SC": {
+"name": "Whitestone, S.C.",
+"p": [
+-81.818245,
+34.903926
+]
+},
+"SOU_CAMP_CROFT_SC": {
+"name": "Camp Croft, S.C.",
+"p": [
+-81.856361,
+34.923124
+]
+},
+"SOU_EAST_SPARTANBURG_SC": {
+"name": "East Spartanburg, S.C.",
+"p": [
+-81.900844,
+34.940072
+]
+},
+"SOU_SIGSBEE_SC": {
+"name": "Sigsbee, S.C.",
+"p": [
+-82.00785,
+34.987876
+]
+},
+"SOU_CAMPTON_SC": {
+"name": "Campton, S.C.",
+"p": [
+-82.056692,
+35.021885
+]
+},
+"SOU_INMAN_SC": {
+"name": "Inman, S.C.",
+"p": [
+-82.089553,
+35.047308
+]
+},
+"SOU_MASCOTT_SC": {
+"name": "Mascott, S.C.",
+"p": [
+-82.123439,
+35.062404
+]
+},
+"SOU_GRAMLING_SC": {
+"name": "Gramling, S.C.",
+"p": [
+-82.132346,
+35.076442
+]
+},
+"SOU_CAMPOBELLO_SC": {
+"name": "Campobello, S.C.",
+"p": [
+-82.14734,
+35.11697
+]
+},
+"SOU_LANDRUM_SC": {
+"name": "Landrum, S.C.",
+"p": [
+-82.190558,
+35.176365
+]
+},
+"SOU_TRYON_NC": {
+"name": "Tryon, N.C.",
+"p": [
+-82.238109,
+35.208325
+]
+},
+"SOU_MELROSE_NC": {
+"name": "Melrose, N.C.",
+"p": [
+-82.321476,
+35.219603
+]
+},
+"SOU_SALUDA_NC": {
+"name": "Saluda, N.C.",
+"p": [
+-82.349207,
+35.236186
+]
+},
+"SOU_TUXEDO_NC": {
+"name": "Tuxedo, N.C.",
+"p": [
+-82.411707,
+35.239712
+]
+},
+"SOU_FLAT_ROCK_NC": {
+"name": "Flat Rock, N.C.",
+"p": [
+-82.421164,
+35.276521
+]
+},
+"SOU_HENDERSONVILLE_NC": {
+"name": "Hendersonville, N.C.",
+"p": [
+-82.455627,
+35.317297
+]
+},
+"SOU_SMYTH_NC": {
+"name": "Smyth, N.C.",
+"p": [
+-82.472858,
+35.349689
+]
+},
+"SOU_HILGIRT_NC": {
+"name": "Hilgirt, N.C.",
+"p": [
+-82.485164,
+35.36684
+]
+},
+"SOU_MOUNTAIN_HOME_NC": {
+"name": "Mountain Home, N.C.",
+"p": [
+-82.491954,
+35.373857
+]
+},
+"SOU_NAPLES_NC": {
+"name": "Naples, N.C.",
+"p": [
+-82.500686,
+35.391987
+]
+},
+"SOU_FLETCHER_NC": {
+"name": "Fletcher, N.C.",
+"p": [
+-82.499977,
+35.429565
+]
+},
+"SOU_ARDEN_NC": {
+"name": "Arden, N.C.",
+"p": [
+-82.513355,
+35.462228
+]
+},
+"SOU_SKYLAND_NC": {
+"name": "Skyland, N.C.",
+"p": [
+-82.521942,
+35.482641
+]
+},
+"SOU_BUENA_VISTA_NC": {
+"name": "Buena Vista, N.C.",
+"p": [
+-82.523948,
+35.5397
+]
+},
+"SOU_KELLY_SC": {
+"name": "Kelly, S.C.",
+"p": [
+-81.596013,
+34.812252
+]
+},
+"SOU_BALD_ROCK_SC": {
+"name": "Bald Rock, S.C.",
+"p": [
+-81.557698,
+34.804028
+]
+},
+"SOU_ADAM_SC": {
+"name": "Adam, S.C.",
+"p": [
+-81.538183,
+34.790322
+]
+},
+"SOU_ROBAT_SC": {
+"name": "Robat, S.C.",
+"p": [
+-81.500707,
+34.797857
+]
+},
+"SOU_LOCKHART_SC": {
+"name": "Lockhart, S.C.",
+"p": [
+-81.459786,
+34.792436
+]
+},
+"SOU_EMMA_NC": {
+"name": "Emma, N.C.",
+"p": [
+-82.575989,
+35.595432
+]
+},
+"SOU_BOSWELL_NC": {
+"name": "Boswell, N.C.",
+"p": [
+-82.611558,
+35.577784
+]
+},
+"SOU_SULPHUR_SPRINGS_NC": {
+"name": "Sulphur Springs, N.C.",
+"p": [
+-82.6187,
+35.572932
+]
+},
+"SOU_ENKA_NC": {
+"name": "Enka, N.C.",
+"p": [
+-82.657108,
+35.54578
+]
+},
+"SOU_CANDLER_NC": {
+"name": "Candler, N.C.",
+"p": [
+-82.680824,
+35.543484
+]
+},
+"SOU_HOMINY_NC": {
+"name": "Hominy, N.C.",
+"p": [
+-82.682248,
+35.543081
+]
+},
+"SOU_TURNPIKE_NC": {
+"name": "Turnpike, N.C.",
+"p": [
+-82.747348,
+35.534043
+]
+},
+"SOU_CANTON_NC": {
+"name": "Canton, N.C.",
+"p": [
+-82.838127,
+35.533948
+]
+},
+"SOU_CLYDE_NC": {
+"name": "Clyde, N.C.",
+"p": [
+-82.907901,
+35.532959
+]
+},
+"SOU_LAKE_JUNALUSKA_NC": {
+"name": "Lake Junaluska, N.C.",
+"p": [
+-82.95935,
+35.526825
+]
+},
+"SOU_WAYNESVILLE_NC": {
+"name": "Waynesville, N.C.",
+"p": [
+-82.988195,
+35.495275
+]
+},
+"SOU_HAZELWOOD_NC": {
+"name": "Hazelwood, N.C.",
+"p": [
+-83.003265,
+35.480684
+]
+},
+"SOU_SAUNOOK_NC": {
+"name": "Saunook, N.C.",
+"p": [
+-83.023315,
+35.456762
+]
+},
+"SOU_BALSAM_NC": {
+"name": "Balsam, N.C.",
+"p": [
+-83.085171,
+35.42746
+]
+},
+"SOU_WILLITS_NC": {
+"name": "Willits, N.C.",
+"p": [
+-83.126398,
+35.401458
+]
+},
+"SOU_ADDIE_NC": {
+"name": "Addie, N.C.",
+"p": [
+-83.165413,
+35.402997
+]
+},
+"SOU_BETA_NC": {
+"name": "Beta, N.C.",
+"p": [
+-83.177628,
+35.40175
+]
+},
+"SOU_SYLVA_NC": {
+"name": "Sylva, N.C.",
+"p": [
+-83.226185,
+35.374311
+]
+},
+"SOU_DILLSBORO_NC": {
+"name": "Dillsboro, N.C.",
+"p": [
+-83.251545,
+35.368645
+]
+},
+"SOU_BARKERS_CREEK_NC": {
+"name": "Barker's Creek, N.C.",
+"p": [
+-83.277714,
+35.378642
+]
+},
+"SOU_WILMOT_NC": {
+"name": "Wilmot, N.C.",
+"p": [
+-83.361136,
+35.433259
+]
+},
+"SOU_WHITTIER_NC": {
+"name": "Whittier, N.C.",
+"p": [
+-83.359963,
+35.43575
+]
+},
+"SOU_ELA_NC": {
+"name": "Ela, N.C.",
+"p": [
+-83.388613,
+35.448634
+]
+},
+"SOU_GOVERNORS_ISLAND_NC": {
+"name": "Governors Island, N.C.",
+"p": [
+-83.396656,
+35.451093
+]
+},
+"SOU_BRYSON_NC": {
+"name": "Bryson, N.C.",
+"p": [
+-83.448237,
+35.43005
+]
+},
+"SOU_ALMOND_NC": {
+"name": "Almond, N.C.",
+"p": [
+-83.565226,
+35.37095
+]
+},
+"SOU_NANTAHALA_NC": {
+"name": "Nantahala, N.C.",
+"p": [
+-83.661874,
+35.293701
+]
+},
+"SOU_TOPTON_NC": {
+"name": "Topton, N.C.",
+"p": [
+-83.702962,
+35.248102
+]
+},
+"SOU_RHODO_NC": {
+"name": "Rhodo, N.C.",
+"p": [
+-83.749241,
+35.220431
+]
+},
+"SOU_ANDREWS_NC": {
+"name": "Andrews, N.C.",
+"p": [
+-83.825111,
+35.202335
+]
+},
+"SOU_MARBLE_NC": {
+"name": "Marble, N.C.",
+"p": [
+-83.92277,
+35.178968
+]
+},
+"SOU_TOMOTLA_NC": {
+"name": "Tomotla, N.C.",
+"p": [
+-83.974221,
+35.144804
+]
+},
+"SOU_REGAL_NC": {
+"name": "Regal, N.C.",
+"p": [
+-83.985887,
+35.135572
+]
+},
+"SOU_MURPHY_NC": {
+"name": "Murphy, N.C.",
+"p": [
+-84.037547,
+35.087636
+]
+},
+"SOU_FOXVILLE_SC": {
+"name": "Foxville, S.C.",
+"p": [
+-80.554463,
+33.884757
+]
+},
+"SOU_CLAREMONT_SC": {
+"name": "Claremont, S.C.",
+"p": [
+-80.558533,
+33.974036
+]
+},
+"SOU_HAGOOD_SC": {
+"name": "Hagood, S.C.",
+"p": [
+-80.571586,
+34.057799
+]
+},
+"SOU_BOYKIN_SC": {
+"name": "Boykin, S.C.",
+"p": [
+-80.580977,
+34.118459
+]
+},
+"SOU_CAMDEN_SC": {
+"name": "Camden, S.C.",
+"p": [
+-80.59669,
+34.243385
+]
+},
+"SOU_DEKALB_SC": {
+"name": "DeKalb, S.C.",
+"p": [
+-80.595284,
+34.380826
+]
+},
+"SOU_WESTVILLE_SC": {
+"name": "Westville, S.C.",
+"p": [
+-80.5992,
+34.458602
+]
+},
+"SOU_KERSHAW_SC": {
+"name": "Kershaw, S.C.",
+"p": [
+-80.584383,
+34.551661
+]
+},
+"SOU_HEATH_SPRINGS_SC": {
+"name": "Heath Springs, S.C.",
+"p": [
+-80.67441,
+34.593707
+]
+},
+"SOU_LANCASTER_SC": {
+"name": "Lancaster, S.C.",
+"p": [
+-80.767687,
+34.714965
+]
+},
+"SOU_CATAWBA_JUNCTION_SC": {
+"name": "Catawba Junction, S.C.",
+"p": [
+-80.911326,
+34.852745
+]
+},
+"SOU_YORK_SC": {
+"name": "York, S.C.",
+"p": [
+-81.235889,
+34.990728
+]
+},
+"SOU_SHARON_SC": {
+"name": "Sharon, S.C.",
+"p": [
+-81.340281,
+34.952562
+]
+},
+"SOU_HICKORY_GROVE_SC": {
+"name": "Hickory Grove, S.C.",
+"p": [
+-81.415055,
+34.986463
+]
+},
+"SOU_SHELBY_NC": {
+"name": "Shelby, N.C.",
+"p": [
+-81.541968,
+35.291891
+]
+},
+"SOU_MOORESBORO_NC": {
+"name": "Mooresboro, N.C.",
+"p": [
+-81.703052,
+35.298449
+]
+},
+"SOU_ELLENBORO_NC": {
+"name": "Ellenboro, N.C.",
+"p": [
+-81.774786,
+35.314237
+]
+},
+"SOU_FOREST_CITY_NC": {
+"name": "Forest City, N.C.",
+"p": [
+-81.867378,
+35.332215
+]
+},
+"SOU_SPINDALE_NC": {
+"name": "Spindale, N.C.",
+"p": [
+-81.932783,
+35.358418
+]
+},
+"SOU_RUTHERFORDTON_NC": {
+"name": "Rutherfordton, N.C.",
+"p": [
+-81.947679,
+35.383787
+]
+},
+"SOU_THERMAL_CITY_NC": {
+"name": "Thermal City, N.C.",
+"p": [
+-81.97273,
+35.518674
+]
+},
+"SOU_MONTGOMERY_SC": {
+"name": "Montgomery, S.C.",
+"p": [
+-81.135589,
+34.135789
+]
+},
+"SOU_WALLACEVILLE_SC": {
+"name": "Wallaceville, S.C.",
+"p": [
+-81.253776,
+34.212632
+]
+},
+"SOU_PEAK_SC": {
+"name": "Peak, S.C.",
+"p": [
+-81.324168,
+34.242032
+]
+},
+"SOU_POMARIA_SC": {
+"name": "Pomaria, S.C.",
+"p": [
+-81.412941,
+34.263373
+]
+},
+"SOU_PROSPERITY_SC": {
+"name": "Prosperity, S.C.",
+"p": [
+-81.532833,
+34.210013
+]
+},
+"SOU_NEWBERRY_SC": {
+"name": "Newberry, S.C.",
+"p": [
+-81.621598,
+34.271637
+]
+},
+"SOU_HELENA_SC": {
+"name": "Helena, S.C.",
+"p": [
+-81.641185,
+34.282591
+]
+},
+"SOU_SILVER_STREET_SC": {
+"name": "Silver Street, S.C.",
+"p": [
+-81.717846,
+34.220912
+]
+},
+"SOU_CHAPPELL_SC": {
+"name": "Chappell, S.C.",
+"p": [
+-81.866407,
+34.175552
+]
+},
+"SOU_DYSON_SC": {
+"name": "Dyson, S.C.",
+"p": [
+-81.937337,
+34.160493
+]
+},
+"SOU_NINETY_SIX_SC": {
+"name": "Ninety-six, S.C.",
+"p": [
+-82.02784,
+34.17421
+]
+},
+"SOU_GREENWOOD_SC": {
+"name": "Greenwood, S.C.",
+"p": [
+-82.162561,
+34.194026
+]
+},
+"SOU_COTHRAN_SC": {
+"name": "Cothran, S.C.",
+"p": [
+-82.201104,
+34.225129
+]
+},
+"SOU_HODGES_SC": {
+"name": "Hodges, S.C.",
+"p": [
+-82.250308,
+34.290247
+]
+},
+"SOU_SHOALS_JUNCTION_SC": {
+"name": "Shoals Junction, S.C.",
+"p": [
+-82.303858,
+34.355438
+]
+},
+"SOU_DONALDS_SC": {
+"name": "Donalds, S.C.",
+"p": [
+-82.347432,
+34.377859
+]
+},
+"SOU_HONEA_PATH_SC": {
+"name": "Honea Path, S.C.",
+"p": [
+-82.392074,
+34.446806
+]
+},
+"SOU_BELTON_SC": {
+"name": "Belton, S.C.",
+"p": [
+-82.493069,
+34.521273
+]
+},
+"SOU_WILLIAMSTON_SC": {
+"name": "Williamston, S.C.",
+"p": [
+-82.477679,
+34.618644
+]
+},
+"SOU_PELZER_SC": {
+"name": "Pelzer, S.C.",
+"p": [
+-82.470886,
+34.640931
+]
+},
+"SOU_PIEDMONT_SC": {
+"name": "Piedmont, S.C.",
+"p": [
+-82.459422,
+34.695875
+]
+},
+"SOU_MONTMORENCI_SC": {
+"name": "Montmorenci, S.C.",
+"p": [
+-81.635304,
+33.527662
+]
+},
+"SOU_WINDSOR_SC": {
+"name": "Windsor, S.C.",
+"p": [
+-81.512327,
+33.480402
+]
+},
+"SOU_WHITE_POND_SC": {
+"name": "White Pond, S.C.",
+"p": [
+-81.471813,
+33.427727
+]
+},
+"SOU_WILLISTON_SC": {
+"name": "Williston, S.C.",
+"p": [
+-81.421408,
+33.401379
+]
+},
+"SOU_ELKO_SC": {
+"name": "Elko, S.C.",
+"p": [
+-81.376792,
+33.380085
+]
+},
+"SOU_REYNOLD_SC": {
+"name": "Reynold, S.C.",
+"p": [
+-81.327395,
+33.366177
+]
+},
+"SOU_LEES_SC": {
+"name": "Lees, S.C.",
+"p": [
+-81.20894,
+33.34761
+]
+},
+"SOU_DENMARK_SC": {
+"name": "Denmark, S.C.",
+"p": [
+-81.141025,
+33.325477
+]
+},
+"SOU_SATO_SC": {
+"name": "Sato, S.C.",
+"p": [
+-81.124647,
+33.321146
+]
+},
+"SOU_BAMBERG_SC": {
+"name": "Bamberg, S.C.",
+"p": [
+-81.035407,
+33.297279
+]
+},
+"SOU_MIDWAY_SC": {
+"name": "Midway, S.C.",
+"p": [
+-80.979299,
+33.283825
+]
+},
+"SOU_EMBREE_SC": {
+"name": "Embree, S.C.",
+"p": [
+-80.890784,
+33.260775
+]
+},
+"SOU_NORTH_BIRMINGHAM_AL": {
+"name": "North Birmingham, Ala.",
+"p": [
+-86.810096,
+33.54601
+]
+},
+"SOU_COALBURG_AL": {
+"name": "Coalburg, Ala.",
+"p": [
+-86.859701,
+33.594437
+]
+},
+"SOU_REPUBLIC_AL": {
+"name": "Republic, Ala.",
+"p": [
+-86.887236,
+33.605
+]
+},
+"SOU_BROOKSIDE_AL": {
+"name": "Brookside, Ala.",
+"p": [
+-86.915184,
+33.63881
+]
+},
+"SOU_JEFFERSON_AL": {
+"name": "Jefferson, Ala.",
+"p": [
+-86.94057,
+33.645957
+]
+},
+"SOU_LITTLETON_AL": {
+"name": "Littleton, Ala.",
+"p": [
+-86.999514,
+33.687724
+]
+},
+"SOU_BRYAN_AL": {
+"name": "Bryan, Ala.",
+"p": [
+-87.04166,
+33.696864
+]
+},
+"SOU_BURNWELL_AL": {
+"name": "Burnwell, Ala.",
+"p": [
+-87.084807,
+33.702747
+]
+},
+"SOU_CORDOVA_AL": {
+"name": "Cordova, Ala.",
+"p": [
+-87.183162,
+33.753576
+]
+},
+"SOU_BIG_RIDGE_AL": {
+"name": "Big Ridge, Ala.",
+"p": [
+-87.233085,
+33.744743
+]
+},
+"SOU_AMERICA_JUNCTION_AL": {
+"name": "America Junction, Ala.",
+"p": [
+-87.252741,
+33.737514
+]
+},
+"SOU_PARRISH_AL": {
+"name": "Parrish, Ala.",
+"p": [
+-87.285071,
+33.728574
+]
+},
+"SOU_OAKMAN_AL": {
+"name": "Oakman, Ala.",
+"p": [
+-87.388118,
+33.711545
+]
+},
+"SOU_CORONA_AL": {
+"name": "Corona, Ala.",
+"p": [
+-87.469702,
+33.708016
+]
+},
+"SOU_BERRY_AL": {
+"name": "Berry, Ala.",
+"p": [
+-87.60032,
+33.659297
+]
+},
+"SOU_BANKSTON_AL": {
+"name": "Bankston, Ala.",
+"p": [
+-87.670803,
+33.670655
+]
+},
+"SOU_FAYETTE_AL": {
+"name": "Fayette, Ala.",
+"p": [
+-87.830904,
+33.683369
+]
+},
+"SOU_COVIN_AL": {
+"name": "Covin, Ala.",
+"p": [
+-87.88945,
+33.689806
+]
+},
+"SOU_KENNEDY_AL": {
+"name": "Kennedy, Ala.",
+"p": [
+-87.989116,
+33.585217
+]
+},
+"SOU_MILLPORT_AL": {
+"name": "Millport, Ala.",
+"p": [
+-88.082345,
+33.564328
+]
+},
+"SOU_FERNBANK_AL": {
+"name": "Fernbank, Ala.",
+"p": [
+-88.146825,
+33.577392
+]
+},
+"SOU_STEENS_MS": {
+"name": "Steens, Miss.",
+"p": [
+-88.304218,
+33.562755
+]
+},
+"SOU_COLUMBUS_MS": {
+"name": "Columbus, Miss.",
+"p": [
+-88.406433,
+33.505387
+]
+},
+"SOU_SHEFFIELD_AL": {
+"name": "Sheffield, Ala.",
+"p": [
+-87.698054,
+34.758379
+]
+},
+"SOU_TUSCUMBIA_AL": {
+"name": "Tuscumbia, Ala.",
+"p": [
+-87.703111,
+34.732341
+]
+},
+"SOU_TUSCUMBIA_5TH_ST_AL": {
+"name": "Tuscumbia (5th St.), Ala.",
+"p": [
+-87.691244,
+34.726624
+]
+},
+"SOU_SPRING_VALLEY_AL": {
+"name": "Spring Valley, Ala.",
+"p": [
+-87.646279,
+34.656464
+]
+},
+"SOU_LITTLEVILLE_AL": {
+"name": "Littleville, Ala.",
+"p": [
+-87.674351,
+34.589376
+]
+},
+"SOU_GOOD_SPRINGS_AL": {
+"name": "Good Springs, Ala.",
+"p": [
+-87.696445,
+34.542087
+]
+},
+"SOU_RUSSELLVILLE_AL": {
+"name": "Russellville, Ala.",
+"p": [
+-87.726991,
+34.506574
+]
+},
+"SOU_ISBELL_AL": {
+"name": "Isbell, Ala.",
+"p": [
+-87.749358,
+34.459846
+]
+},
+"SOU_SPRUCE_PINE_AL": {
+"name": "Spruce Pine, Ala.",
+"p": [
+-87.727611,
+34.394379
+]
+},
+"SOU_PHIL_CAMPBELL_AL": {
+"name": "Phil Campbell, Ala.",
+"p": [
+-87.705039,
+34.351522
+]
+},
+"SOU_BEAR_CREEK_AL": {
+"name": "Bear Creek, Ala.",
+"p": [
+-87.698894,
+34.277646
+]
+},
+"SOU_HALEYVILLE_AL": {
+"name": "Haleyville, Ala.",
+"p": [
+-87.625249,
+34.226696
+]
+},
+"SOU_DELMAR_AL": {
+"name": "Delmar, Ala.",
+"p": [
+-87.607736,
+34.171586
+]
+},
+"SOU_NATURAL_BRIDGE_AL": {
+"name": "Natural Bridge, Ala.",
+"p": [
+-87.601634,
+34.096612
+]
+},
+"SOU_LYNN_AL": {
+"name": "Lynn, Ala.",
+"p": [
+-87.549886,
+34.046823
+]
+},
+"SOU_NAUVOO_AL": {
+"name": "Nauvoo, Ala.",
+"p": [
+-87.489804,
+33.987977
+]
+},
+"SOU_PROSPECT_AL": {
+"name": "Prospect, Ala.",
+"p": [
+-87.443794,
+33.932295
+]
+},
+"SOU_GAMBLE_AL": {
+"name": "Gamble, Ala.",
+"p": [
+-87.350668,
+33.880381
+]
+},
+"SOU_JASPER_AL": {
+"name": "Jasper, Ala.",
+"p": [
+-87.276616,
+33.828876
+]
+},
+"NYC_CINCINNATI_UNION_TERMINAL_OHIO": {
+"name": "Cincinnati, Ohio",
+"p": [
+-84.540548,
+39.109071
+]
+},
+"SOU_LUDLOW_KY": {
+"name": "Ludlow, Ky.",
+"p": [
+-84.559289,
+39.068162
+]
+},
+"SOU_ERLANGER_KY": {
+"name": "Erlanger, Ky.",
+"p": [
+-84.605802,
+38.991291
+]
+},
+"SOU_DEVON_KY": {
+"name": "Devon, Ky.",
+"p": [
+-84.621849,
+38.942688
+]
+},
+"SOU_RICHWOOD_KY": {
+"name": "Richwood, Ky.",
+"p": [
+-84.611039,
+38.898091
+]
+},
+"SOU_WALTON_KY": {
+"name": "Walton, Ky.",
+"p": [
+-84.600516,
+38.848983
+]
+},
+"SOU_BRACHT_KY": {
+"name": "Bracht, Ky.",
+"p": [
+-84.592789,
+38.803704
+]
+},
+"SOU_CRITTENDEN_KY": {
+"name": "Crittenden, Ky.",
+"p": [
+-84.605007,
+38.754604
+]
+},
+"SOU_SHERMAN_KY": {
+"name": "Sherman, Ky.",
+"p": [
+-84.590151,
+38.715257
+]
+},
+"SOU_DRY_RIDGE_KY": {
+"name": "Dry Ridge, Ky.",
+"p": [
+-84.578194,
+38.665232
+]
+},
+"SOU_WILLIAMSTOWN_KY": {
+"name": "Williamstown, Ky.",
+"p": [
+-84.570542,
+38.618371
+]
+},
+"SOU_MASON_KY": {
+"name": "Mason, Ky.",
+"p": [
+-84.589261,
+38.561071
+]
+},
+"SOU_BLANCHET_KY": {
+"name": "Blanchet, Ky.",
+"p": [
+-84.563331,
+38.508901
+]
+},
+"SOU_CORINTH_KY": {
+"name": "Corinth, Ky.",
+"p": [
+-84.551985,
+38.483036
+]
+},
+"SOU_HINTON_KY": {
+"name": "Hinton, Ky.",
+"p": [
+-84.526449,
+38.442609
+]
+},
+"SOU_SADIEVILLE_KY": {
+"name": "Sadieville, Ky.",
+"p": [
+-84.536869,
+38.376573
+]
+},
+"SOU_ROGERS_GAP_KY": {
+"name": "Rogers Gap, Ky.",
+"p": [
+-84.539771,
+38.292173
+]
+},
+"SOU_DELAPLAIN_KY": {
+"name": "Delaplain, Ky.",
+"p": [
+-84.554431,
+38.262656
+]
+},
+"SOU_GEORGETOWN_KY": {
+"name": "Georgetown, Ky.",
+"p": [
+-84.549787,
+38.198614
+]
+},
+"SOU_DONERAIL_KY": {
+"name": "Donerail, Ky.",
+"p": [
+-84.533293,
+38.142112
+]
+},
+"SOU_GREENDALE_KY": {
+"name": "Greendale, Ky.",
+"p": [
+-84.52411,
+38.100518
+]
+},
+"SOU_LEXINGTON_KY": {
+"name": "Lexington, Ky.",
+"p": [
+-84.511344,
+38.038287
+]
+},
+"SOU_BRANNON_KY": {
+"name": "Brannon, Ky.",
+"p": [
+-84.546979,
+37.956791
+]
+},
+"SOU_NICHOLASVILLE_KY": {
+"name": "Nicholasville, Ky.",
+"p": [
+-84.577779,
+37.884759
+]
+},
+"SOU_WILMORE_KY": {
+"name": "Wilmore, Ky.",
+"p": [
+-84.659606,
+37.853951
+]
+},
+"SOU_HIGH_BRIDGE_KY": {
+"name": "High Bridge, Ky.",
+"p": [
+-84.721138,
+37.815738
+]
+},
+"SOU_BURGIN_KY": {
+"name": "Burgin, Ky.",
+"p": [
+-84.768015,
+37.753436
+]
+},
+"SOU_DANVILLE_KY": {
+"name": "Danville, Ky.",
+"p": [
+-84.784808,
+37.64374
+]
+},
+"SOU_JUNCTION_CITY_KY": {
+"name": "Junction City, Ky.",
+"p": [
+-84.796572,
+37.58671
+]
+},
+"SOU_MORELAND_KY": {
+"name": "Moreland, Ky.",
+"p": [
+-84.814112,
+37.506062
+]
+},
+"SOU_MCKINNEY_KY": {
+"name": "McKinney, Ky.",
+"p": [
+-84.759846,
+37.455144
+]
+},
+"SOU_SOUTH_FORK_KY": {
+"name": "South Fork, Ky.",
+"p": [
+-84.73474,
+37.406673
+]
+},
+"SOU_KINGS_MOUNTAIN_KY": {
+"name": "King's Mountain, Ky.",
+"p": [
+-84.688818,
+37.372872
+]
+},
+"SOU_WAYNESBURG_KY": {
+"name": "Waynesburg, Ky.",
+"p": [
+-84.671371,
+37.334122
+]
+},
+"SOU_EUBANK_KY": {
+"name": "Eubank, Ky.",
+"p": [
+-84.658631,
+37.281792
+]
+},
+"SOU_PULASKI_KY": {
+"name": "Pulaski, Ky.",
+"p": [
+-84.640814,
+37.210336
+]
+},
+"SOU_SCIENCE_HILL_KY": {
+"name": "Science Hill, Ky.",
+"p": [
+-84.634186,
+37.176764
+]
+},
+"SOU_NORWOOD_KY": {
+"name": "Norwood, Ky.",
+"p": [
+-84.634595,
+37.154985
+]
+},
+"SOU_SOMERSET_KY": {
+"name": "Somerset, Ky.",
+"p": [
+-84.613206,
+37.090835
+]
+},
+"SOU_CEDAR_GROVE_KY": {
+"name": "Cedar Grove, Ky.",
+"p": [
+-84.598134,
+37.023395
+]
+},
+"SOU_BURNSIDE_KY": {
+"name": "Burnside, Ky.",
+"p": [
+-84.597955,
+36.991327
+]
+},
+"SOU_TATEVILLE_KY": {
+"name": "Tateville, Ky.",
+"p": [
+-84.583562,
+36.970819
+]
+},
+"SOU_SLOANS_VALLEY_KY": {
+"name": "Sloan's Valley, Ky.",
+"p": [
+-84.571763,
+36.930945
+]
+},
+"SOU_GREENWOOD_KY": {
+"name": "Greenwood, Ky.",
+"p": [
+-84.498649,
+36.88024
+]
+},
+"SOU_CUMBERLAND_FALLS_KY": {
+"name": "Cumberland Falls, Ky.",
+"p": [
+-84.484738,
+36.84423
+]
+},
+"SOU_FLAT_ROCK_KY": {
+"name": "Flat Rock, Ky.",
+"p": [
+-84.484975,
+36.794324
+]
+},
+"SOU_WHITLEY_KY": {
+"name": "Whitley, Ky.",
+"p": [
+-84.47294,
+36.732907
+]
+},
+"SOU_STEARNS_KY": {
+"name": "Stearns, Ky.",
+"p": [
+-84.475634,
+36.698542
+]
+},
+"SOU_PINE_KNOT_KY": {
+"name": "Pine Knot, Ky.",
+"p": [
+-84.438756,
+36.651558
+]
+},
+"SOU_SILERVILLE_KY": {
+"name": "Silerville, Ky.",
+"p": [
+-84.437492,
+36.623135
+]
+},
+"SOU_WINFIELD_TN": {
+"name": "Winfield, Tenn.",
+"p": [
+-84.451545,
+36.556005
+]
+},
+"SOU_ONEIDA_TN": {
+"name": "Oneida, Tenn.",
+"p": [
+-84.514491,
+36.49776
+]
+},
+"SOU_HELENWOOD_TN": {
+"name": "Helenwood, Tenn.",
+"p": [
+-84.543727,
+36.429481
+]
+},
+"SOU_NEW_RIVER_TN": {
+"name": "New River, Tenn.",
+"p": [
+-84.549447,
+36.380918
+]
+},
+"SOU_ROBBINS_TN": {
+"name": "Robbins, Tenn.",
+"p": [
+-84.589701,
+36.350579
+]
+},
+"SOU_RUGBY_ROAD_TN": {
+"name": "Rugby Road, Tenn.",
+"p": [
+-84.610821,
+36.330127
+]
+},
+"SOU_GLEN_MARY_TN": {
+"name": "Glen Mary, Tenn.",
+"p": [
+-84.622175,
+36.306595
+]
+},
+"SOU_SUNBRIGHT_TN": {
+"name": "Sunbright, Tenn.",
+"p": [
+-84.667114,
+36.241307
+]
+},
+"SOU_PILOT_MOUNTAIN_TN": {
+"name": "Pilot Mountain, Tenn.",
+"p": [
+-84.664898,
+36.199231
+]
+},
+"SOU_ANNADEL_TN": {
+"name": "Annadel, Tenn.",
+"p": [
+-84.666775,
+36.174527
+]
+},
+"SOU_LANCING_TN": {
+"name": "Lancing, Tenn.",
+"p": [
+-84.652206,
+36.118269
+]
+},
+"SOU_NEMO_TN": {
+"name": "Nemo, Tenn.",
+"p": [
+-84.650181,
+36.065369
+]
+},
+"SOU_CAMP_AUSTIN_TN": {
+"name": "Camp Austin, Tenn.",
+"p": [
+-84.576732,
+36.025751
+]
+},
+"SOU_HARRIMAN_TN": {
+"name": "Harriman, Tenn.",
+"p": [
+-84.564463,
+35.94018
+]
+},
+"SOU_EMORY_GAP_TN": {
+"name": "Emory Gap, Tenn.",
+"p": [
+-84.57558,
+35.917847
+]
+},
+"SOU_CARDIFF_TN": {
+"name": "Cardiff, Tenn.",
+"p": [
+-84.628901,
+35.893401
+]
+},
+"SOU_ROCKWOOD_TN": {
+"name": "Rockwood, Tenn.",
+"p": [
+-84.686222,
+35.867256
+]
+},
+"SOU_GLEN_ALICE_TN": {
+"name": "Glen Alice, Tenn.",
+"p": [
+-84.742925,
+35.804175
+]
+},
+"SOU_RODDY_TN": {
+"name": "Roddy, Tenn.",
+"p": [
+-84.77374,
+35.771049
+]
+},
+"SOU_LORRAINE_TN": {
+"name": "Lorraine, Tenn.",
+"p": [
+-84.8276,
+35.722862
+]
+},
+"SOU_SPRING_CITY_TN": {
+"name": "Spring City, Tenn.",
+"p": [
+-84.860876,
+35.692426
+]
+},
+"SOU_PENNINE_TN": {
+"name": "Pennine, Tenn.",
+"p": [
+-84.89832,
+35.635768
+]
+},
+"SOU_EVENSVILLE_TN": {
+"name": "Evensville, Tenn.",
+"p": [
+-84.952922,
+35.567295
+]
+},
+"SOU_DAYTON_TN": {
+"name": "Dayton, Tenn.",
+"p": [
+-85.01474,
+35.495281
+]
+},
+"SOU_GRAYSVILLE_TN": {
+"name": "Graysville, Tenn.",
+"p": [
+-85.081488,
+35.44331
+]
+},
+"SOU_COULTERVILLE_TN": {
+"name": "Coulterville, Tenn.",
+"p": [
+-85.104407,
+35.41298
+]
+},
+"SOU_SALE_CREEK_TN": {
+"name": "Sale Creek, Tenn.",
+"p": [
+-85.112322,
+35.383005
+]
+},
+"SOU_BAKEWELL_TN": {
+"name": "Bakewell, Tenn.",
+"p": [
+-85.131855,
+35.343704
+]
+},
+"SOU_RATHBURN_TN": {
+"name": "Rathburn, Tenn.",
+"p": [
+-85.16846,
+35.289082
+]
+},
+"SOU_DAISY_TN": {
+"name": "Daisy, Tenn.",
+"p": [
+-85.190144,
+35.236581
+]
+},
+"SOU_MONTLAKE_TN": {
+"name": "Montlake, Tenn.",
+"p": [
+-85.20055,
+35.223136
+]
+},
+"SOU_CAVE_SPRINGS_TN": {
+"name": "Cave Springs, Tenn.",
+"p": [
+-85.230837,
+35.197693
+]
+},
+"SOU_HIXON_TN": {
+"name": "Hixon, Tenn.",
+"p": [
+-85.234337,
+35.144216
+]
+},
+"SOU_BOYCE_TN": {
+"name": "Boyce, Tenn.",
+"p": [
+-85.252511,
+35.074967
+]
+},
+"SOU_CHATTANOOGA_TN": {
+"name": "Chattanooga, Tenn.",
+"p": [
+-85.306272,
+35.037696
+]
+},
+"SOU_WAUHATCHIE_TN": {
+"name": "Wauhatchie, Tenn.",
+"p": [
+-85.364612,
+35.019181
+]
+},
+"SOU_MORGANVILLE_GA": {
+"name": "Morganville, Ga.",
+"p": [
+-85.439747,
+34.949534
+]
+},
+"SOU_TRENTON_GA": {
+"name": "Trenton, Ga.",
+"p": [
+-85.501359,
+34.880932
+]
+},
+"SOU_RISING_FAWN_GA": {
+"name": "Rising Fawn, Ga.",
+"p": [
+-85.53299,
+34.767435
+]
+},
+"SOU_SULPHUR_SPRINGS_AL": {
+"name": "Sulphur Springs, Ala.",
+"p": [
+-85.539022,
+34.691977
+]
+},
+"SOU_BATTELLE_AL": {
+"name": "Battelle, Ala.",
+"p": [
+-85.563099,
+34.652019
+]
+},
+"SOU_VALLEY_HEAD_AL": {
+"name": "Valley Head, Ala.",
+"p": [
+-85.614925,
+34.568799
+]
+},
+"SOU_ALLEN_AL": {
+"name": "Allen, Ala.",
+"p": [
+-85.660874,
+34.507655
+]
+},
+"SOU_FORT_PAYNE_AL": {
+"name": "Fort Payne, Ala.",
+"p": [
+-85.71908,
+34.443383
+]
+},
+"SOU_COLLBRAN_AL": {
+"name": "Collbran, Ala.",
+"p": [
+-85.776186,
+34.374934
+]
+},
+"SOU_PORTERVILLE_AL": {
+"name": "Porterville, Ala.",
+"p": [
+-85.81871,
+34.320496
+]
+},
+"SOU_COLLINSVILLE_AL": {
+"name": "Collinsville, Ala.",
+"p": [
+-85.859395,
+34.264041
+]
+},
+"SOU_FLANDERS_AL": {
+"name": "Flanders, Ala.",
+"p": [
+-85.903783,
+34.205747
+]
+},
+"SOU_KEENER_AL": {
+"name": "Keener, Ala.",
+"p": [
+-85.947131,
+34.157649
+]
+},
+"SOU_ATTALLA_AL": {
+"name": "Attalla, Ala.",
+"p": [
+-86.086912,
+34.021414
+]
+},
+"SOU_STEELE_AL": {
+"name": "Steele, Ala.",
+"p": [
+-86.201034,
+33.939008
+]
+},
+"SOU_WHITNEY_AL": {
+"name": "Whitney, Ala.",
+"p": [
+-86.289387,
+33.86941
+]
+},
+"SOU_CALDWELL_AL": {
+"name": "Caldwell, Ala.",
+"p": [
+-86.365379,
+33.811927
+]
+},
+"SOU_SPRINGVILLE_AL": {
+"name": "Springville, Ala.",
+"p": [
+-86.468209,
+33.772721
+]
+},
+"SOU_ARGO_AL": {
+"name": "Argo, Ala.",
+"p": [
+-86.527049,
+33.690114
+]
+},
+"SOU_TRUSSVILLE_AL": {
+"name": "Trussville, Ala.",
+"p": [
+-86.607457,
+33.617716
+]
+},
+"SOU_WEST_END_AL": {
+"name": "West End, Ala.",
+"p": [
+-86.843352,
+33.49467
+]
+},
+"SOU_BESSEMER_AL": {
+"name": "Bessemer, Ala.",
+"p": [
+-86.952084,
+33.398685
+]
+},
+"SOU_BURSTALL_AL": {
+"name": "Burstall, Ala.",
+"p": [
+-86.965659,
+33.381914
+]
+},
+"SOU_MCCALLA_AL": {
+"name": "McCalla, Ala.",
+"p": [
+-87.008255,
+33.334483
+]
+},
+"SOU_WOODSTOCK_AL": {
+"name": "Woodstock, Ala.",
+"p": [
+-87.150543,
+33.207786
+]
+},
+"SOU_VANCE_AL": {
+"name": "Vance, Ala.",
+"p": [
+-87.234106,
+33.174626
+]
+},
+"SOU_COALING_AL": {
+"name": "Coaling, Ala.",
+"p": [
+-87.340053,
+33.160307
+]
+},
+"SOU_GRIMES_AL": {
+"name": "Grimes, Ala.",
+"p": [
+-87.384309,
+33.166245
+]
+},
+"SOU_COTTONDALE_AL": {
+"name": "Cottondale, Ala.",
+"p": [
+-87.445518,
+33.185571
+]
+},
+"SOU_TUSCALOOSA_AL": {
+"name": "Tuscaloosa, Ala.",
+"p": [
+-87.559631,
+33.194157
+]
+},
+"SOU_HULL_AL": {
+"name": "Hull, Ala.",
+"p": [
+-87.602223,
+33.055571
+]
+},
+"SOU_MOUNDVILLE_AL": {
+"name": "Moundville, Ala.",
+"p": [
+-87.630823,
+32.998442
+]
+},
+"SOU_STEWART_AL": {
+"name": "Stewart, Ala.",
+"p": [
+-87.702928,
+32.915231
+]
+},
+"SOU_AKRON_AL": {
+"name": "Akron, Ala.",
+"p": [
+-87.741498,
+32.8796
+]
+},
+"SOU_MCCLURE_AL": {
+"name": "McClure, Ala.",
+"p": [
+-87.842116,
+32.846906
+]
+},
+"SOU_EUTAW_AL": {
+"name": "Eutaw, Ala.",
+"p": [
+-87.885387,
+32.836678
+]
+},
+"SOU_BOLIGEE_AL": {
+"name": "Boligee, Ala.",
+"p": [
+-88.025758,
+32.758805
+]
+},
+"SOU_EPES_AL": {
+"name": "Epes, Ala.",
+"p": [
+-88.122506,
+32.693086
+]
+},
+"SOU_LIVINGSTON_AL": {
+"name": "Livingston, Ala.",
+"p": [
+-88.184023,
+32.583462
+]
+},
+"SOU_HIXON_AL": {
+"name": "Hixon, Ala.",
+"p": [
+-88.225196,
+32.544923
+]
+},
+"SOU_YORK_AL": {
+"name": "York, Ala.",
+"p": [
+-88.298277,
+32.484476
+]
+},
+"SOU_CUBA_AL": {
+"name": "Cuba, Ala.",
+"p": [
+-88.377542,
+32.428059
+]
+},
+"SOU_KEWANEE_MS": {
+"name": "Kewanee, Miss.",
+"p": [
+-88.437201,
+32.423773
+]
+},
+"SOU_TOOMSUBA_MS": {
+"name": "Toomsuba, Miss.",
+"p": [
+-88.506581,
+32.417433
+]
+},
+"SOU_RUSSELL_MS": {
+"name": "Russell, Miss.",
+"p": [
+-88.593931,
+32.404129
+]
+},
+"IC_MERIDIAN_MS": {
+"name": "Meridian, Miss.",
+"p": [
+-88.699609,
+32.361359
+]
+},
+"SOU_ARUNDEL_MS": {
+"name": "Arundel, Miss.",
+"p": [
+-88.760007,
+32.305453
+]
+},
+"SOU_ENTERPRISE_MS": {
+"name": "Enterprise, Miss.",
+"p": [
+-88.82957,
+32.173851
+]
+},
+"SOU_PACHUTA_MS": {
+"name": "Pachuta, Miss.",
+"p": [
+-88.884825,
+32.040927
+]
+},
+"SOU_VOSSBURG_MS": {
+"name": "Vossburg, Miss.",
+"p": [
+-88.941064,
+31.925855
+]
+},
+"SOU_HEIDELBERG_MS": {
+"name": "Heidelberg, Miss.",
+"p": [
+-88.981945,
+31.886864
+]
+},
+"SOU_MARKWALD_MS": {
+"name": "Markwald, Miss.",
+"p": [
+-89.006685,
+31.832094
+]
+},
+"SOU_SANDERSVILLE_MS": {
+"name": "Sandersville, Miss.",
+"p": [
+-89.034473,
+31.78671
+]
+},
+"SOU_HAWKES_MS": {
+"name": "Hawkes, Miss.",
+"p": [
+-89.076101,
+31.755624
+]
+},
+"SOU_LAUREL_MS": {
+"name": "Laurel, Miss.",
+"p": [
+-89.127861,
+31.692939
+]
+},
+"SOU_ELLISVILLE_MS": {
+"name": "Ellisville, Miss.",
+"p": [
+-89.19734,
+31.604947
+]
+},
+"SOU_MOSELLE_MS": {
+"name": "Moselle, Miss.",
+"p": [
+-89.278725,
+31.500037
+]
+},
+"SOU_HATTIESBURG_MS": {
+"name": "Hattiesburg, Miss.",
+"p": [
+-89.289371,
+31.325311
+]
+},
+"SOU_RICHBURG_MS": {
+"name": "Richburg, Miss.",
+"p": [
+-89.348797,
+31.270013
+]
+},
+"SOU_OKAHOLA_MS": {
+"name": "Okahola, Miss.",
+"p": [
+-89.386709,
+31.209679
+]
+},
+"SOU_PURVIS_MS": {
+"name": "Purvis, Miss.",
+"p": [
+-89.411462,
+31.143966
+]
+},
+"SOU_TALOWAH_MS": {
+"name": "Talowah, Miss.",
+"p": [
+-89.425587,
+31.074561
+]
+},
+"SOU_LUMBERTON_MS": {
+"name": "Lumberton, Miss.",
+"p": [
+-89.448266,
+30.998979
+]
+},
+"SOU_HILLSDALE_MS": {
+"name": "Hillsdale, Miss.",
+"p": [
+-89.496079,
+30.929064
+]
+},
+"SOU_POPLARVILLE_MS": {
+"name": "Poplarville, Miss.",
+"p": [
+-89.533496,
+30.840354
+]
+},
+"SOU_DERBY_MS": {
+"name": "Derby, Miss.",
+"p": [
+-89.583103,
+30.758614
+]
+},
+"SOU_MILLARD_MS": {
+"name": "Millard, Miss.",
+"p": [
+-89.596554,
+30.721726
+]
+},
+"SOU_TYLER_MS": {
+"name": "Tyler, Miss.",
+"p": [
+-89.603457,
+30.705319
+]
+},
+"SOU_MCNEIL_MS": {
+"name": "McNeil, Miss.",
+"p": [
+-89.636705,
+30.664101
+]
+},
+"SOU_CARRIERE_MS": {
+"name": "Carriere, Miss.",
+"p": [
+-89.650645,
+30.616678
+]
+},
+"SOU_RICHARDSON_MS": {
+"name": "Richardson, Miss.",
+"p": [
+-89.671965,
+30.559592
+]
+},
+"SOU_PICAYUNE_MS": {
+"name": "Picayune, Miss.",
+"p": [
+-89.680577,
+30.525915
+]
+},
+"SOU_NICHOLSON_MS": {
+"name": "Nicholson, Miss.",
+"p": [
+-89.694142,
+30.475463
+]
+},
+"SOU_PEARL_RIVER_LA": {
+"name": "Pearl River, La.",
+"p": [
+-89.744765,
+30.374589
+]
+},
+"SOU_SLIDELL_LA": {
+"name": "Slidell, La.",
+"p": [
+-89.783779,
+30.276384
+]
+},
+"SOU_NORTH_SHORE_LA": {
+"name": "North Shore, La.",
+"p": [
+-89.824815,
+30.217404
+]
+},
+"SOU_SOUTH_POINT_LA": {
+"name": "South Point, La.",
+"p": [
+-89.885921,
+30.141176
+]
+},
+"SOU_LITTLE_WOODS_LA": {
+"name": "Little Woods, La.",
+"p": [
+-89.943055,
+30.076749
+]
+},
+"SOU_SEABROOK_LA": {
+"name": "Seabrook, La.",
+"p": [
+-90.046913,
+30.021996
+]
+},
+"SOU_NEW_ORLEANS_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.072774,
+29.956877
+]
+},
+"SOU_ROSELAND_GA": {
+"name": "Roseland, Ga.",
+"p": [
+-84.381407,
+33.71913
+]
+},
+"SOU_CONSTITUTION_GA": {
+"name": "Constitution, Ga.",
+"p": [
+-84.342933,
+33.689367
+]
+},
+"SOU_ELLENWOOD_GA": {
+"name": "Ellenwood, Ga.",
+"p": [
+-84.288391,
+33.610943
+]
+},
+"SOU_REX_GA": {
+"name": "Rex, Ga.",
+"p": [
+-84.266449,
+33.592306
+]
+},
+"SOU_STOCKBRIDGE_GA": {
+"name": "Stockbridge, Ga.",
+"p": [
+-84.233132,
+33.544746
+]
+},
+"SOU_FLIPPEN_GA": {
+"name": "Flippen, Ga.",
+"p": [
+-84.178337,
+33.478295
+]
+},
+"SOU_MCDONOUGH_GA": {
+"name": "McDonough, Ga.",
+"p": [
+-84.148866,
+33.423469
+]
+},
+"SOU_GREENWOOD_GA": {
+"name": "Greenwood, Ga.",
+"p": [
+-84.174408,
+33.377341
+]
+},
+"SOU_LUELLA_GA": {
+"name": "Luella, Ga.",
+"p": [
+-84.192157,
+33.337433
+]
+},
+"SOU_TOWALAGA_GA": {
+"name": "Towalaga, Ga.",
+"p": [
+-84.219645,
+33.307572
+]
+},
+"SOU_EXPERIMENT_GA": {
+"name": "Experiment, Ga.",
+"p": [
+-84.27639,
+33.257313
+]
+},
+"SOU_GRIFFIN_GA": {
+"name": "Griffin, Ga.",
+"p": [
+-84.267261,
+33.247197
+]
+},
+"SOU_ROVER_GA": {
+"name": "Rover, Ga.",
+"p": [
+-84.344743,
+33.202369
+]
+},
+"SOU_WILLIAMSON_GA": {
+"name": "Williamson, Ga.",
+"p": [
+-84.363636,
+33.179157
+]
+},
+"SOU_JOLLY_GA": {
+"name": "Jolly, Ga.",
+"p": [
+-84.394876,
+33.121058
+]
+},
+"SOU_CONCORD_GA": {
+"name": "Concord, Ga.",
+"p": [
+-84.438845,
+33.091096
+]
+},
+"SOU_NEAL_GA": {
+"name": "Neal, Ga.",
+"p": [
+-84.487939,
+33.049671
+]
+},
+"SOU_MOLENA_GA": {
+"name": "Molena, Ga.",
+"p": [
+-84.49982,
+33.013087
+]
+},
+"SOU_WOODBURY_GA": {
+"name": "Woodbury, Ga.",
+"p": [
+-84.579199,
+32.980249
+]
+},
+"SOU_RALEIGH_GA": {
+"name": "Raleigh, Ga.",
+"p": [
+-84.63644,
+32.936622
+]
+},
+"SOU_WARM_SPRINGS_GA": {
+"name": "Warm Springs, Ga.",
+"p": [
+-84.681282,
+32.892829
+]
+},
+"SOU_NEBULA_GA": {
+"name": "Nebula, Ga.",
+"p": [
+-84.678928,
+32.848967
+]
+},
+"SOU_SHILOH_GA": {
+"name": "Shiloh, Ga.",
+"p": [
+-84.696164,
+32.806704
+]
+},
+"SOU_OAK_MOUNTAIN_GA": {
+"name": "Oak Mountain, Ga.",
+"p": [
+-84.725483,
+32.741855
+]
+},
+"SOU_WAVERLY_HALL_GA": {
+"name": "Waverly Hall, Ga.",
+"p": [
+-84.738058,
+32.683771
+]
+},
+"SOU_ELLERSLIE_GA": {
+"name": "Ellerslie, Ga.",
+"p": [
+-84.798209,
+32.634415
+]
+},
+"SOU_MIDLAND_GA": {
+"name": "Midland, Ga.",
+"p": [
+-84.828176,
+32.582246
+]
+},
+"SOU_FLAT_ROCK_GA": {
+"name": "Flat Rock, Ga.",
+"p": [
+-84.861875,
+32.555715
+]
+},
+"SOU_COLUMBUS_GA": {
+"name": "Columbus, Ga.",
+"p": [
+-84.980515,
+32.469647
+]
+},
+"SOU_EAST_CHATTANOOGA_TN": {
+"name": "East Chattanooga, Tenn.",
+"p": [
+-85.250962,
+35.062101
+]
+},
+"SOU_JERSEY_TN": {
+"name": "Jersey, Tenn.",
+"p": [
+-85.197327,
+35.069271
+]
+},
+"SOU_TYNER_TN": {
+"name": "Tyner, Tenn.",
+"p": [
+-85.156063,
+35.067038
+]
+},
+"SOU_SUMMIT_TN": {
+"name": "Summit, Tenn.",
+"p": [
+-85.100425,
+35.074007
+]
+},
+"SOU_OOLTEWAH_TN": {
+"name": "Ooltewah, Tenn.",
+"p": [
+-85.061938,
+35.075993
+]
+},
+"SOU_APISON_TN": {
+"name": "Apison, Tenn.",
+"p": [
+-85.027035,
+35.029485
+]
+},
+"SOU_HOWARDVILLE_TN": {
+"name": "Howardville, Tenn.",
+"p": [
+-84.999588,
+35.006756
+]
+},
+"SOU_COHUTTA_GA": {
+"name": "Cohutta, Ga.",
+"p": [
+-84.953698,
+34.96008
+]
+},
+"SOU_VARNELL_GA": {
+"name": "Varnell, Ga.",
+"p": [
+-84.973913,
+34.901486
+]
+},
+"SOU_WARING_GA": {
+"name": "Waring, Ga.",
+"p": [
+-84.976116,
+34.842885
+]
+},
+"SOU_DALTON_GA": {
+"name": "Dalton, Ga.",
+"p": [
+-84.96664,
+34.769441
+]
+},
+"SOU_PHELPS_GA": {
+"name": "Phelps, Ga.",
+"p": [
+-84.979496,
+34.702894
+]
+},
+"SOU_HILL_CITY_GA": {
+"name": "Hill City, Ga.",
+"p": [
+-85.003419,
+34.602309
+]
+},
+"SOU_SUGAR_VALLEY_GA": {
+"name": "Sugar Valley, Ga.",
+"p": [
+-85.012135,
+34.562797
+]
+},
+"SOU_OOSTANAULA_GA": {
+"name": "Oostanaula, Ga.",
+"p": [
+-85.016016,
+34.489163
+]
+},
+"SOU_PLAINVILLE_GA": {
+"name": "Plainville, Ga.",
+"p": [
+-85.032345,
+34.412337
+]
+},
+"SOU_SHANNON_GA": {
+"name": "Shannon, Ga.",
+"p": [
+-85.071796,
+34.35253
+]
+},
+"SOU_FORRESTVILLE_GA": {
+"name": "Forrestville, Ga.",
+"p": [
+-85.146716,
+34.273766
+]
+},
+"SOU_ROME_GA": {
+"name": "Rome, Ga.",
+"p": [
+-85.159919,
+34.253612
+]
+},
+"SOU_LINDALE_GA": {
+"name": "Lindale, Ga.",
+"p": [
+-85.177027,
+34.198671
+]
+},
+"SOU_SILVER_CREEK_GA": {
+"name": "Silver Creek, Ga.",
+"p": [
+-85.163716,
+34.184096
+]
+},
+"SOU_BRICE_GA": {
+"name": "Brice, Ga.",
+"p": [
+-85.155115,
+34.11485
+]
+},
+"SOU_SENEY_GA": {
+"name": "Seney, Ga.",
+"p": [
+-85.126398,
+34.087217
+]
+},
+"SOU_ARAGON_GA": {
+"name": "Aragon, Ga.",
+"p": [
+-85.063531,
+34.044909
+]
+},
+"SOU_ROCKMART_GA": {
+"name": "Rockmart, Ga.",
+"p": [
+-85.05198,
+34.000519
+]
+},
+"SOU_BRASWELL_GA": {
+"name": "Braswell, Ga.",
+"p": [
+-84.964917,
+33.982218
+]
+},
+"SOU_MCPHERSON_GA": {
+"name": "McPherson, Ga.",
+"p": [
+-84.907059,
+33.950919
+]
+},
+"SOU_DALLAS_GA": {
+"name": "Dallas, Ga.",
+"p": [
+-84.842409,
+33.919907
+]
+},
+"SOU_HIRAM_GA": {
+"name": "Hiram, Ga.",
+"p": [
+-84.762639,
+33.875669
+]
+},
+"SOU_POWDER_SPRINGS_GA": {
+"name": "Powder Springs, Ga.",
+"p": [
+-84.686449,
+33.860168
+]
+},
+"SOU_LOCUST_GROVE_GA": {
+"name": "Locust Grove, Ga.",
+"p": [
+-84.108958,
+33.345789
+]
+},
+"SOU_JENKINSBURG_GA": {
+"name": "Jenkinsburg, Ga.",
+"p": [
+-84.034861,
+33.324195
+]
+},
+"SOU_JACKSON_GA": {
+"name": "Jackson, Ga.",
+"p": [
+-83.958391,
+33.297353
+]
+},
+"SOU_JULIETTE_GA": {
+"name": "Juliette, Ga.",
+"p": [
+-83.798035,
+33.104749
+]
+},
+"SOU_DAMES_FERRY_GA": {
+"name": "Dames' Ferry, Ga.",
+"p": [
+-83.725963,
+33.020326
+]
+},
+"SOU_ARKWRIGHT_GA": {
+"name": "Arkwright, Ga.",
+"p": [
+-83.701081,
+32.927434
+]
+},
+"CGA_MACON_GA": {
+"name": "Macon, Ga.",
+"p": [
+-83.62531,
+32.829917
+]
+},
+"SOU_SOFKEE_GA": {
+"name": "Sofkee, Ga.",
+"p": [
+-83.650837,
+32.721426
+]
+},
+"SOU_AVONDALE_GA": {
+"name": "Avondale, Ga.",
+"p": [
+-83.634607,
+32.686148
+]
+},
+"SOU_WARNER_ROBINS_GA": {
+"name": "Warner Robins, Ga.",
+"p": [
+-83.598376,
+32.615297
+]
+},
+"SOU_BONAIRE_GA": {
+"name": "Bonaire, Ga.",
+"p": [
+-83.596383,
+32.541107
+]
+},
+"SOU_KATHLEEN_GA": {
+"name": "Kathleen, Ga.",
+"p": [
+-83.61009,
+32.491776
+]
+},
+"SOU_CLINCHFIELD_GA": {
+"name": "Clinchfield, Ga.",
+"p": [
+-83.639034,
+32.408798
+]
+},
+"SOU_GROVANIA_GA": {
+"name": "Grovania, Ga.",
+"p": [
+-83.66621,
+32.364097
+]
+},
+"SOU_ELKO_GA": {
+"name": "Elko, Ga.",
+"p": [
+-83.707776,
+32.328685
+]
+},
+"SOU_UNADILLA_GA": {
+"name": "Unadilla, Ga.",
+"p": [
+-83.73569,
+32.260685
+]
+},
+"SOU_PINEHURST_GA": {
+"name": "Pinehurst, Ga.",
+"p": [
+-83.759852,
+32.19409
+]
+},
+"SOU_FINDLAY_GA": {
+"name": "Findlay, Ga.",
+"p": [
+-83.771615,
+32.154371
+]
+},
+"SOU_VIENNA_GA": {
+"name": "Vienna, Ga.",
+"p": [
+-83.787307,
+32.091893
+]
+},
+"SOU_RICHWOOD_GA": {
+"name": "Richwood, Ga.",
+"p": [
+-83.786262,
+32.041064
+]
+},
+"SOU_CORDELE_GA": {
+"name": "Cordele, Ga.",
+"p": [
+-83.783347,
+31.96348
+]
+},
+"SOU_WENONA_GA": {
+"name": "Wenona, Ga.",
+"p": [
+-83.761014,
+31.901569
+]
+},
+"SOU_ARABI_GA": {
+"name": "Arabi, Ga.",
+"p": [
+-83.739362,
+31.831735
+]
+},
+"SOU_DAKOTA_GA": {
+"name": "Dakota, Ga.",
+"p": [
+-83.69331,
+31.776922
+]
+},
+"SOU_ASHBURN_GA": {
+"name": "Ashburn, Ga.",
+"p": [
+-83.653757,
+31.70591
+]
+},
+"SOU_SYCAMORE_GA": {
+"name": "Sycamore, Ga.",
+"p": [
+-83.635238,
+31.669312
+]
+},
+"SOU_INAHA_GA": {
+"name": "Inaha, Ga.",
+"p": [
+-83.60414,
+31.614853
+]
+},
+"SOU_SUNSWEET_GA": {
+"name": "Sunsweet, Ga.",
+"p": [
+-83.568106,
+31.573748
+]
+},
+"SOU_CHULA_GA": {
+"name": "Chula, Ga.",
+"p": [
+-83.541506,
+31.547599
+]
+},
+"SOU_TIFTON_GA": {
+"name": "Tifton, Ga.",
+"p": [
+-83.510623,
+31.450105
+]
+},
+"SOU_ELDORADO_GA": {
+"name": "Eldorado, Ga.",
+"p": [
+-83.485404,
+31.357148
+]
+},
+"SOU_LENOX_GA": {
+"name": "Lenox, Ga.",
+"p": [
+-83.464109,
+31.27162
+]
+},
+"SOU_SPARKS_GA": {
+"name": "Sparks, Ga.",
+"p": [
+-83.435662,
+31.167385
+]
+},
+"SOU_ADEL_GA": {
+"name": "Adel, Ga.",
+"p": [
+-83.424708,
+31.136272
+]
+},
+"SOU_CECIL_GA": {
+"name": "Cecil, Ga.",
+"p": [
+-83.392956,
+31.045962
+]
+},
+"SOU_HAHIRA_GA": {
+"name": "Hahira, Ga.",
+"p": [
+-83.373849,
+30.991482
+]
+},
+"SOU_MINEOLA_GA": {
+"name": "Mineola, Ga.",
+"p": [
+-83.344659,
+30.907794
+]
+},
+"SOU_VALDOSTA_GA": {
+"name": "Valdosta, Ga.",
+"p": [
+-83.280974,
+30.826281
+]
+},
+"SOU_HOWELL_GA": {
+"name": "Howell, Ga.",
+"p": [
+-83.05552,
+30.827451
+]
+},
+"SOU_MAYDAY_GA": {
+"name": "Mayday, Ga.",
+"p": [
+-83.012121,
+30.826787
+]
+},
+"SOU_HAYLOW_GA": {
+"name": "Haylow, Ga.",
+"p": [
+-82.908944,
+30.825126
+]
+},
+"SOU_THELMA_GA": {
+"name": "Thelma, Ga.",
+"p": [
+-82.826325,
+30.82426
+]
+},
+"SOU_HEADLIGHT_GA": {
+"name": "Headlight, Ga.",
+"p": [
+-82.711533,
+30.815852
+]
+},
+"SOU_COLON_GA": {
+"name": "Colon, Ga.",
+"p": [
+-82.622114,
+30.756349
+]
+},
+"SOU_FARGO_GA": {
+"name": "Fargo, Ga.",
+"p": [
+-82.561141,
+30.685025
+]
+},
+"SOU_COUNCIL_GA": {
+"name": "Council, Ga.",
+"p": [
+-82.510782,
+30.613884
+]
+},
+"SOU_EDDY_GA": {
+"name": "Eddy, Ga.",
+"p": [
+-82.334848,
+30.541771
+]
+},
+"SOU_ST_GEORGE_GA": {
+"name": "St. George, Ga.",
+"p": [
+-82.03397,
+30.521229
+]
+},
+"SOU_ST_MARYS_GA": {
+"name": "St. Marys, Ga.",
+"p": [
+-81.989232,
+30.521901
+]
+},
+"SOU_KENT_GA": {
+"name": "Kent, Ga.",
+"p": [
+-81.96187,
+30.520814
+]
+},
+"SOU_CRAWFORD_FL": {
+"name": "Crawford, Fla.",
+"p": [
+-81.877203,
+30.507835
+]
+},
+"SOU_SIMPSON_YARD_FL": {
+"name": "Simpson Yard, Fla.",
+"p": [
+-81.718521,
+30.356246
+]
+},
+"SOU_JACKSONVILLE_FL": {
+"name": "Jacksonville, Fla.",
+"p": [
+-81.672345,
+30.32695
+]
+},
+"SOU_CUNNINGHAM_GA": {
+"name": "Cunningham, Ga.",
+"p": [
+-85.25656,
+34.16915
+]
+},
+"SOU_CAVE_SPRING_GA": {
+"name": "Cave Spring, Ga.",
+"p": [
+-85.342111,
+34.10862
+]
+},
+"SOU_PRIOR_GA": {
+"name": "Prior, Ga.",
+"p": [
+-85.378109,
+34.015014
+]
+},
+"SOU_ETNA_GA": {
+"name": "Etna, Ga.",
+"p": [
+-85.393622,
+34.006407
+]
+},
+"SOU_TECUMSEH_GA": {
+"name": "Tecumseh, Ga.",
+"p": [
+-85.424349,
+33.998546
+]
+},
+"SOU_BLUFFTON_GA": {
+"name": "Bluffton, Ga.",
+"p": [
+-85.437472,
+34.003158
+]
+},
+"SOU_SIDHART_GA": {
+"name": "Sidhart, Ga.",
+"p": [
+-85.458782,
+34.005216
+]
+},
+"SOU_ROCK_RUN_AL": {
+"name": "Rock Run, Ala.",
+"p": [
+-85.480153,
+33.988559
+]
+},
+"SOU_SPRING_GARDEN_AL": {
+"name": "Spring Garden, Ala.",
+"p": [
+-85.553231,
+33.973065
+]
+},
+"SOU_PIEDMONT_AL": {
+"name": "Piedmont, Ala.",
+"p": [
+-85.610684,
+33.924607
+]
+},
+"SOU_MERRELTON_AL": {
+"name": "Merrelton, Ala.",
+"p": [
+-85.741835,
+33.863544
+]
+},
+"SOU_JACKSONVILLE_AL": {
+"name": "Jacksonville, Ala.",
+"p": [
+-85.772508,
+33.819177
+]
+},
+"SOU_WEAVER_AL": {
+"name": "Weaver, Ala.",
+"p": [
+-85.812673,
+33.75252
+]
+},
+"SOU_FORT_MCCLELLAN_AL": {
+"name": "Fort McClellan, Ala.",
+"p": [
+-85.821939,
+33.727718
+]
+},
+"SOU_OXFORD_AL": {
+"name": "Oxford, Ala.",
+"p": [
+-85.835629,
+33.616493
+]
+},
+"SOU_JENIFER_AL": {
+"name": "Jenifer, Ala.",
+"p": [
+-85.930754,
+33.552487
+]
+},
+"SOU_MUNFORD_AL": {
+"name": "Munford, Ala.",
+"p": [
+-85.952409,
+33.532178
+]
+},
+"SOU_CURRY_AL": {
+"name": "Curry, Ala.",
+"p": [
+-86.01813,
+33.484659
+]
+},
+"SOU_TALLADEGA_AL": {
+"name": "Talladega, Ala.",
+"p": [
+-86.105632,
+33.439734
+]
+},
+"SOU_BARCLAY_AL": {
+"name": "Barclay, Ala.",
+"p": [
+-86.1717,
+33.415818
+]
+},
+"SOU_NOTTINGHAM_AL": {
+"name": "Nottingham, Ala.",
+"p": [
+-86.222812,
+33.362747
+]
+},
+"SOU_ALPINE_AL": {
+"name": "Alpine, Ala.",
+"p": [
+-86.238358,
+33.349104
+]
+},
+"SOU_KYMULGA_AL": {
+"name": "Kymulga, Ala.",
+"p": [
+-86.299561,
+33.333891
+]
+},
+"SOU_CHILDERSBURG_AL": {
+"name": "Childersburg, Ala.",
+"p": [
+-86.355646,
+33.278959
+]
+},
+"SOU_WILSONVILLE_AL": {
+"name": "Wilsonville, Ala.",
+"p": [
+-86.482967,
+33.233945
+]
+},
+"SOU_NELSON_AL": {
+"name": "Nelson, Ala.",
+"p": [
+-86.571599,
+33.221162
+]
+},
+"SOU_COLUMBIANA_AL": {
+"name": "Columbiana, Ala.",
+"p": [
+-86.615593,
+33.1836
+]
+},
+"SOU_SHELBY_SPRINGS_AL": {
+"name": "Shelby Springs, Ala.",
+"p": [
+-86.69081,
+33.135354
+]
+},
+"SOU_CALERA_AL": {
+"name": "Calera, Ala.",
+"p": [
+-86.753961,
+33.102945
+]
+},
+"SOU_MONTEVALLO_AL": {
+"name": "Montevallo, Ala.",
+"p": [
+-86.864316,
+33.093321
+]
+},
+"SOU_WILTON_AL": {
+"name": "Wilton, Ala.",
+"p": [
+-86.882139,
+33.079223
+]
+},
+"SOU_BRIERFIELD_AL": {
+"name": "Brierfield, Ala.",
+"p": [
+-86.907957,
+33.04168
+]
+},
+"SOU_ASHBY_AL": {
+"name": "Ashby, Ala.",
+"p": [
+-86.91927,
+33.020173
+]
+},
+"SOU_RANDOLPH_AL": {
+"name": "Randolph, Ala.",
+"p": [
+-86.909165,
+32.899684
+]
+},
+"SOU_MAPLESVILLE_AL": {
+"name": "Maplesville, Ala.",
+"p": [
+-86.870219,
+32.790017
+]
+},
+"SOU_STANTON_AL": {
+"name": "Stanton, Ala.",
+"p": [
+-86.895728,
+32.736832
+]
+},
+"SOU_PLANTERSVILLE_AL": {
+"name": "Plantersville, Ala.",
+"p": [
+-86.921906,
+32.665704
+]
+},
+"SOU_JONES_AL": {
+"name": "Jones, Ala.",
+"p": [
+-86.911308,
+32.624751
+]
+},
+"SOU_FREMONT_AL": {
+"name": "Fremont, Ala.",
+"p": [
+-86.894886,
+32.552577
+]
+},
+"SOU_BURNSVILLE_AL": {
+"name": "Burnsville, Ala.",
+"p": [
+-86.895162,
+32.488885
+]
+},
+"SOU_SELMA_AL": {
+"name": "Selma, Ala.",
+"p": [
+-87.015852,
+32.414822
+]
+},
+"SOU_POTTER_AL": {
+"name": "Potter, Ala.",
+"p": [
+-87.109063,
+32.429613
+]
+},
+"SOU_LAKE_LANIER_AL": {
+"name": "Lake Lanier, Ala.",
+"p": [
+-87.159164,
+32.437589
+]
+},
+"SOU_MARION_JUNCTION_AL": {
+"name": "Marion Junction, Ala.",
+"p": [
+-87.237305,
+32.437843
+]
+},
+"SOU_MASSILLON_AL": {
+"name": "Massillon, Ala.",
+"p": [
+-87.293864,
+32.434998
+]
+},
+"SOU_BROWN_AL": {
+"name": "Brown, Ala.",
+"p": [
+-87.366627,
+32.437021
+]
+},
+"SOU_TAYLOE_AL": {
+"name": "Tayloe, Ala.",
+"p": [
+-87.440974,
+32.441242
+]
+},
+"SOU_UNIONTOWN_AL": {
+"name": "Uniontown, Ala.",
+"p": [
+-87.515308,
+32.447279
+]
+},
+"SOU_FAUNSDALE_AL": {
+"name": "Faunsdale, Ala.",
+"p": [
+-87.595829,
+32.461654
+]
+},
+"SOU_GALLION_AL": {
+"name": "Gallion, Ala.",
+"p": [
+-87.710312,
+32.491886
+]
+},
+"SOU_DEMOPOLIS_AL": {
+"name": "Demopolis, Ala.",
+"p": [
+-87.840302,
+32.516274
+]
+},
+"SOU_MCDOWELL_AL": {
+"name": "McDowell, Ala.",
+"p": [
+-87.924191,
+32.522476
+]
+},
+"SOU_COATOPA_AL": {
+"name": "Coatopa, Ala.",
+"p": [
+-88.076252,
+32.48547
+]
+},
+"SOU_LILITA_AL": {
+"name": "Lilita, Ala.",
+"p": [
+-88.131958,
+32.483261
+]
+},
+"SOU_CURL_AL": {
+"name": "Curl, Ala.",
+"p": [
+-88.221677,
+32.489675
+]
+},
+"SOU_COCHRAN_GA": {
+"name": "Cochran, Ga.",
+"p": [
+-83.35752,
+32.38567
+]
+},
+"SOU_HAWKINSVILLE_GA": {
+"name": "Hawkinsville, Ga.",
+"p": [
+-83.471999,
+32.283
+]
+},
+"SOU_HAMBURG_AL": {
+"name": "Hamburg, Ala.",
+"p": [
+-87.28493,
+32.527424
+]
+},
+"SOU_MARION_AL": {
+"name": "Marion, Ala.",
+"p": [
+-87.317439,
+32.617099
+]
+},
+"SOU_SCOTT_STATION_AL": {
+"name": "Scott Station, Ala.",
+"p": [
+-87.43517,
+32.607593
+]
+},
+"SOU_NEWBERN_AL": {
+"name": "Newbern, Ala.",
+"p": [
+-87.532847,
+32.593187
+]
+},
+"SOU_GREENSBORO_AL": {
+"name": "Greensboro, Ala.",
+"p": [
+-87.609489,
+32.700599
+]
+},
+"SOU_HATCHE_AL": {
+"name": "Hatche, Ala.",
+"p": [
+-87.66514,
+32.733285
+]
+},
+"SOU_SAWYERVILLE_AL": {
+"name": "Sawyerville, Ala.",
+"p": [
+-87.730404,
+32.752032
+]
+},
+"SOU_EVANSVILLE_AL": {
+"name": "Evansville, Ala.",
+"p": [
+-87.751078,
+32.841835
+]
+},
+"SOU_MORGAN_AL": {
+"name": "Morgan, Ala.",
+"p": [
+-86.921067,
+33.33557
+]
+},
+"SOU_GENERY_AL": {
+"name": "Genery, Ala.",
+"p": [
+-86.90535,
+33.311865
+]
+},
+"SOU_TURNER_AL": {
+"name": "Turner, Ala.",
+"p": [
+-86.959014,
+33.243622
+]
+},
+"SOU_GURNEE_JUNCTION_AL": {
+"name": "Gurnee Junction, Ala.",
+"p": [
+-86.966181,
+33.197522
+]
+},
+"SOU_BRANTLEYVILLE_AL": {
+"name": "Brantleyville, Ala.",
+"p": [
+-86.875056,
+33.21665
+]
+},
+"SOU_MAYLENE_AL": {
+"name": "Maylene, Ala.",
+"p": [
+-86.863674,
+33.205835
+]
+},
+"SOU_DOGWOOD_AL": {
+"name": "Dogwood, Ala.",
+"p": [
+-86.867124,
+33.152232
+]
+},
+"SOU_ALDRICH_AL": {
+"name": "Aldrich, Ala.",
+"p": [
+-86.890439,
+33.109229
+]
+},
+"SOU_BOGUE_CHITTO_AL": {
+"name": "Bogue Chitto, Ala.",
+"p": [
+-87.298473,
+32.365394
+]
+},
+"SOU_WESTBROOK_AL": {
+"name": "Westbrook, Ala.",
+"p": [
+-87.344646,
+32.309485
+]
+},
+"SOU_SAFFORD_AL": {
+"name": "Safford, Ala.",
+"p": [
+-87.366927,
+32.282513
+]
+},
+"SOU_ALBERTA_AL": {
+"name": "Alberta, Ala.",
+"p": [
+-87.409789,
+32.230521
+]
+},
+"SOU_GASTONBURG_AL": {
+"name": "Gastonburg, Ala.",
+"p": [
+-87.43888,
+32.206117
+]
+},
+"SOU_CATHERINE_AL": {
+"name": "Catherine, Ala.",
+"p": [
+-87.470906,
+32.1833
+]
+},
+"SOU_FLATWOOD_AL": {
+"name": "Flatwood, Ala.",
+"p": [
+-87.523196,
+32.146581
+]
+},
+"SOU_LAMISON_AL": {
+"name": "Lamison, Ala.",
+"p": [
+-87.562317,
+32.120347
+]
+},
+"SOU_ARLINGTON_AL": {
+"name": "Arlington, Ala.",
+"p": [
+-87.560129,
+32.055366
+]
+},
+"SOU_KIMBROUGH_AL": {
+"name": "Kimbrough, Ala.",
+"p": [
+-87.556298,
+32.023246
+]
+},
+"SOU_PINE_HILL_AL": {
+"name": "Pine Hill, Ala.",
+"p": [
+-87.587284,
+31.978822
+]
+},
+"SOU_SUNNY_SOUTH_AL": {
+"name": "Sunny South, Ala.",
+"p": [
+-87.638457,
+31.965817
+]
+},
+"SOU_THOMASVILLE_AL": {
+"name": "Thomasville, Ala.",
+"p": [
+-87.734797,
+31.912973
+]
+},
+"SOU_RURAL_AL": {
+"name": "Rural, Ala.",
+"p": [
+-87.739851,
+31.865594
+]
+},
+"SOU_ALAMEDA_AL": {
+"name": "Alameda, Ala.",
+"p": [
+-87.74048,
+31.830893
+]
+},
+"SOU_FULTON_AL": {
+"name": "Fulton, Ala.",
+"p": [
+-87.727923,
+31.790953
+]
+},
+"SOU_DICKENSON_AL": {
+"name": "Dickenson, Ala.",
+"p": [
+-87.711377,
+31.763392
+]
+},
+"SOU_COBBVILLE_AL": {
+"name": "Cobbville, Ala.",
+"p": [
+-87.692782,
+31.735905
+]
+},
+"SOU_POUNCEY_AL": {
+"name": "Pouncey, Ala.",
+"p": [
+-87.691946,
+31.702342
+]
+},
+"SOU_WHATLEY_AL": {
+"name": "Whatley, Ala.",
+"p": [
+-87.702683,
+31.654091
+]
+},
+"SOU_SUGGSVILLE_AL": {
+"name": "Suggsville, Ala.",
+"p": [
+-87.725705,
+31.599741
+]
+},
+"SOU_KIRVEN_AL": {
+"name": "Kirven, Ala.",
+"p": [
+-87.749372,
+31.559711
+]
+},
+"SOU_WALKER_SPRINGS_AL": {
+"name": "Walker Springs, Ala.",
+"p": [
+-87.790004,
+31.541512
+]
+},
+"SOU_GLENDON_AL": {
+"name": "Glendon, Ala.",
+"p": [
+-87.810564,
+31.527491
+]
+},
+"SOU_JACKSON_AL": {
+"name": "Jackson, Ala.",
+"p": [
+-87.891723,
+31.499382
+]
+},
+"SOU_CARSON_AL": {
+"name": "Carson, Ala.",
+"p": [
+-87.939808,
+31.475377
+]
+},
+"SOU_PRESTWICK_AL": {
+"name": "Prestwick, Ala.",
+"p": [
+-87.960938,
+31.455613
+]
+},
+"SOU_WAGAR_AL": {
+"name": "Wagar, Ala.",
+"p": [
+-87.991215,
+31.442475
+]
+},
+"SOU_CORTELYOU_AL": {
+"name": "Cortelyou, Ala.",
+"p": [
+-88.005703,
+31.426581
+]
+},
+"SOU_SUNFLOWER_AL": {
+"name": "Sunflower, Ala.",
+"p": [
+-88.008354,
+31.385325
+]
+},
+"SOU_TOINETTE_AL": {
+"name": "Toinette, Ala.",
+"p": [
+-88.00907,
+31.345451
+]
+},
+"SOU_MCINTOSH_AL": {
+"name": "McIntosh, Ala.",
+"p": [
+-88.007972,
+31.256554
+]
+},
+"SOU_MALCOLM_AL": {
+"name": "Malcolm, Ala.",
+"p": [
+-88.008137,
+31.189511
+]
+},
+"SOU_CALVERT_AL": {
+"name": "Calvert, Ala.",
+"p": [
+-88.008016,
+31.159039
+]
+},
+"SOU_MT_VERNON_AL": {
+"name": "Mt. Vernon, Ala.",
+"p": [
+-88.015479,
+31.086663
+]
+},
+"SOU_CHASTANG_AL": {
+"name": "Chastang, Ala.",
+"p": [
+-88.02353,
+31.043661
+]
+},
+"SOU_SALCO_AL": {
+"name": "Salco, Ala.",
+"p": [
+-88.023276,
+30.9738
+]
+},
+"SOU_AXIS_AL": {
+"name": "Axis, Ala.",
+"p": [
+-88.02731,
+30.930245
+]
+},
+"SOU_CREOLA_AL": {
+"name": "Creola, Ala.",
+"p": [
+-88.038945,
+30.894175
+]
+},
+"SOU_PENNSYLVANIA_AL": {
+"name": "Pennsylvania, Ala.",
+"p": [
+-88.044102,
+30.873066
+]
+},
+"SOU_SATSUMA_AL": {
+"name": "Satsuma, Ala.",
+"p": [
+-88.056317,
+30.853142
+]
+},
+"SOU_SARALAND_AL": {
+"name": "Saraland, Ala.",
+"p": [
+-88.067738,
+30.820133
+]
+},
+"SOU_CHICKASAW_AL": {
+"name": "Chickasaw, Ala.",
+"p": [
+-88.069991,
+30.754573
+]
+},
+"SOU_MOBILE_AL": {
+"name": "Mobile, Ala.",
+"p": [
+-88.039,
+30.6895
+]
+},
+"SOU_FAIRBANKS_GA": {
+"name": "Fairbanks, Ga.",
+"p": [
+-85.196926,
+34.267371
+]
+},
+"SOU_HUFFAKER_GA": {
+"name": "Huffaker, Ga.",
+"p": [
+-85.242781,
+34.280419
+]
+},
+"SOU_ROBINSON_GA": {
+"name": "Robinson, Ga.",
+"p": [
+-85.28833,
+34.262037
+]
+},
+"SOU_OREBURG_GA": {
+"name": "Oreburg, Ga.",
+"p": [
+-85.312517,
+34.258614
+]
+},
+"SOU_COOSA_GA": {
+"name": "Coosa, Ga.",
+"p": [
+-85.359958,
+34.252314
+]
+},
+"SOU_MT_HOPE_GA": {
+"name": "Mt. Hope, Ga.",
+"p": [
+-85.405804,
+34.245889
+]
+},
+"SOU_EARLY_GA": {
+"name": "Early, Ga.",
+"p": [
+-85.444839,
+34.247081
+]
+},
+"SOU_FARILL_AL": {
+"name": "Farill, Ala.",
+"p": [
+-85.491513,
+34.240317
+]
+},
+"SOU_LAWRENCE_AL": {
+"name": "Lawrence, Ala.",
+"p": [
+-85.530387,
+34.233166
+]
+},
+"SOU_CEDAR_BLUFF_AL": {
+"name": "Cedar Bluff, Ala.",
+"p": [
+-85.607584,
+34.220917
+]
+},
+"SOU_ROUND_MOUNTAIN_AL": {
+"name": "Round Mountain, Ala.",
+"p": [
+-85.684655,
+34.213241
+]
+},
+"SOU_RICHARDSON_AL": {
+"name": "Richardson, Ala.",
+"p": [
+-85.724308,
+34.198811
+]
+},
+"SOU_LEESBURG_AL": {
+"name": "Leesburg, Ala.",
+"p": [
+-85.761642,
+34.180447
+]
+},
+"SOU_MACKEY_AL": {
+"name": "Mackey, Ala.",
+"p": [
+-85.778498,
+34.175185
+]
+},
+"SOU_SLACKLAND_AL": {
+"name": "Slackland, Ala.",
+"p": [
+-85.827134,
+34.150441
+]
+},
+"SOU_MURRAY_CROSS_AL": {
+"name": "Murray Cross, Ala.",
+"p": [
+-85.858015,
+34.125651
+]
+},
+"SOU_TURKEYTOWN_AL": {
+"name": "Turkeytown, Ala.",
+"p": [
+-85.897744,
+34.086067
+]
+},
+"SOU_ANDERSON_AL": {
+"name": "Anderson, Ala.",
+"p": [
+-85.9458,
+34.053975
+]
+},
+"SOU_GADSDEN_AL": {
+"name": "Gadsden, Ala.",
+"p": [
+-86.006749,
+34.017893
+]
+},
+"SOU_ALABAMA_CITY_AL": {
+"name": "Alabama City, Ala.",
+"p": [
+-86.044564,
+34.027946
+]
+},
+"SOU_MARYVILLE_TN": {
+"name": "Maryville, Tenn.",
+"p": [
+-83.964529,
+35.758928
+]
+},
+"SOU_BULLS_GAP_TN": {
+"name": "Bulls Gap, Tenn.",
+"p": [
+-83.080987,
+36.256468
+]
+},
+"SOU_WHITE_HORN_TN": {
+"name": "White Horn, Tenn.",
+"p": [
+-83.052554,
+36.286512
+]
+},
+"SOU_OTES_TN": {
+"name": "Otes, Tenn.",
+"p": [
+-83.020874,
+36.308812
+]
+},
+"SOU_PERSIA_TN": {
+"name": "Persia, Tenn.",
+"p": [
+-83.004034,
+36.335762
+]
+},
+"SOU_CORAN_TN": {
+"name": "Coran, Tenn.",
+"p": [
+-83.010462,
+36.350987
+]
+},
+"SOU_AUSTINS_MILL_TN": {
+"name": "Austins Mill, Tenn.",
+"p": [
+-83.007326,
+36.372177
+]
+},
+"SOU_ROGERSVILLE_TN": {
+"name": "Rogersville, Tenn.",
+"p": [
+-83.001575,
+36.408721
+]
+},
+"NW_BRISTOL_VA": {
+"name": "Bristol, Va.",
+"p": [
+-82.18013,
+36.594708
+]
+},
+"SOU_VANCE_TN": {
+"name": "Vance, Tenn.",
+"p": [
+-82.209394,
+36.527207
+]
+},
+"SOU_BLUFF_CITY_TN": {
+"name": "Bluff City, Tenn.",
+"p": [
+-82.261752,
+36.475039
+]
+},
+"SOU_PINEY_FLATS_TN": {
+"name": "Piney Flats, Tenn.",
+"p": [
+-82.299733,
+36.420544
+]
+},
+"SOU_WATAUGA_TN": {
+"name": "Watauga, Tenn.",
+"p": [
+-82.295711,
+36.370923
+]
+},
+"SOU_CARNEGIE_TN": {
+"name": "Carnegie, Tenn.",
+"p": [
+-82.343358,
+36.328309
+]
+},
+"SOU_JOHNSON_CITY_TN": {
+"name": "Johnson City, Tenn.",
+"p": [
+-82.353104,
+36.316258
+]
+},
+"SOU_MILLER_TN": {
+"name": "Miller, Tenn.",
+"p": [
+-82.434865,
+36.308483
+]
+},
+"SOU_JONESBORO_TN": {
+"name": "Jonesboro, Tenn.",
+"p": [
+-82.477521,
+36.290615
+]
+},
+"SOU_TELFORD_TN": {
+"name": "Telford, Tenn.",
+"p": [
+-82.545491,
+36.248608
+]
+},
+"SOU_WASHINGTON_COLLEGE_TN": {
+"name": "Washington College, Tenn.",
+"p": [
+-82.582758,
+36.242085
+]
+},
+"SOU_LIMESTONE_TN": {
+"name": "Limestone, Tenn.",
+"p": [
+-82.629721,
+36.226971
+]
+},
+"SOU_CHUCKEY_TN": {
+"name": "Chuckey, Tenn.",
+"p": [
+-82.684574,
+36.213941
+]
+},
+"SOU_AFTON_TN": {
+"name": "Afton, Tenn.",
+"p": [
+-82.735366,
+36.193893
+]
+},
+"SOU_GREENEVILLE_TN": {
+"name": "Greeneville, Tenn.",
+"p": [
+-82.836277,
+36.164467
+]
+},
+"SOU_RADER_TN": {
+"name": "Rader, Tenn.",
+"p": [
+-82.93048,
+36.170549
+]
+},
+"SOU_MOSHEIM_TN": {
+"name": "Mosheim, Tenn.",
+"p": [
+-82.958046,
+36.187328
+]
+},
+"SOU_MIDWAY_TN": {
+"name": "Midway, Tenn.",
+"p": [
+-82.993053,
+36.177783
+]
+},
+"SOU_MOHAWK_TN": {
+"name": "Mohawk, Tenn.",
+"p": [
+-83.052799,
+36.201276
+]
+},
+"SOU_WHITESBURG_TN": {
+"name": "Whitesburg, Tenn.",
+"p": [
+-83.132437,
+36.273165
+]
+},
+"SOU_RUSSELLVILLE_TN": {
+"name": "Russellville, Tenn.",
+"p": [
+-83.190747,
+36.254149
+]
+},
+"SOU_KEISTER_TN": {
+"name": "Keister, Tenn.",
+"p": [
+-83.465122,
+36.136239
+]
+},
+"SOU_BEARDEN_TN": {
+"name": "Bearden, Tenn.",
+"p": [
+-83.999715,
+35.931935
+]
+},
+"SOU_EBENEZER_TN": {
+"name": "Ebenezer, Tenn.",
+"p": [
+-84.056798,
+35.899175
+]
+},
+"SOU_CONCORD_TN": {
+"name": "Concord, Tenn.",
+"p": [
+-84.130747,
+35.868983
+]
+},
+"SOU_BOYD_TN": {
+"name": "Boyd, Tenn.",
+"p": [
+-84.169969,
+35.84923
+]
+},
+"SOU_LENOIR_CITY_TN": {
+"name": "Lenoir City, Tenn.",
+"p": [
+-84.253345,
+35.796006
+]
+},
+"SOU_LOUDON_TN": {
+"name": "Loudon, Tenn.",
+"p": [
+-84.332094,
+35.746774
+]
+},
+"SOU_PHILADELPHIA_TN": {
+"name": "Philadelphia, Tenn.",
+"p": [
+-84.402385,
+35.679056
+]
+},
+"SOU_SWEETWATER_TN": {
+"name": "Sweetwater, Tenn.",
+"p": [
+-84.460508,
+35.601224
+]
+},
+"SOU_REAGAN_TN": {
+"name": "Reagan, Tenn.",
+"p": [
+-84.513561,
+35.551553
+]
+},
+"SOU_NIOTA_TN": {
+"name": "Niota, Tenn.",
+"p": [
+-84.546156,
+35.514771
+]
+},
+"SOU_HUTSELL_TN": {
+"name": "Hutsell, Tenn.",
+"p": [
+-84.606364,
+35.461691
+]
+},
+"SOU_ATHENS_TN": {
+"name": "Athens, Tenn.",
+"p": [
+-84.598828,
+35.446665
+]
+},
+"SOU_COILE_TN": {
+"name": "Coile, Tenn.",
+"p": [
+-84.649141,
+35.428307
+]
+},
+"SOU_RICEVILLE_TN": {
+"name": "Riceville, Tenn.",
+"p": [
+-84.691444,
+35.383738
+]
+},
+"SOU_SANFORD_TN": {
+"name": "Sanford, Tenn.",
+"p": [
+-84.716519,
+35.346488
+]
+},
+"SOU_CHARLESTON_TN": {
+"name": "Charleston, Tenn.",
+"p": [
+-84.754425,
+35.285768
+]
+},
+"SOU_TASSO_TN": {
+"name": "Tasso, Tenn.",
+"p": [
+-84.801069,
+35.214265
+]
+},
+"SOU_CLEVELAND_TN": {
+"name": "Cleveland, Tenn.",
+"p": [
+-84.866351,
+35.160951
+]
+},
+"SOU_MCDONALD_TN": {
+"name": "McDonald, Tenn.",
+"p": [
+-84.977097,
+35.109987
+]
+},
+"SOU_CORRYTON_TN": {
+"name": "Corryton, Tenn.",
+"p": [
+-83.78391,
+36.151455
+]
+},
+"SOU_LUTTRELL_TN": {
+"name": "Luttrell, Tenn.",
+"p": [
+-83.747251,
+36.196269
+]
+},
+"SOU_POWDER_SPRINGS_TN": {
+"name": "Powder Springs, Tenn.",
+"p": [
+-83.681444,
+36.243506
+]
+},
+"SOU_WASHBURN_TN": {
+"name": "Washburn, Tenn.",
+"p": [
+-83.60152,
+36.290009
+]
+},
+"SOU_LIBERTY_HILL_TN": {
+"name": "Liberty Hill, Tenn.",
+"p": [
+-83.595528,
+36.326442
+]
+},
+"SOU_WILLIAMS_SPRINGS_TN": {
+"name": "Williams Springs, Tenn.",
+"p": [
+-83.592425,
+36.327679
+]
+},
+"SOU_LONE_MOUNTAIN_TN": {
+"name": "Lone Mountain, Tenn.",
+"p": [
+-83.583799,
+36.398687
+]
+},
+"SOU_TAZEWELL_TN": {
+"name": "Tazewell, Tenn.",
+"p": [
+-83.603693,
+36.439455
+]
+},
+"SOU_CLOUD_TN": {
+"name": "Cloud, Tenn.",
+"p": [
+-83.65415,
+36.462478
+]
+},
+"SOU_ARTHUR_TN": {
+"name": "Arthur, Tenn.",
+"p": [
+-83.669505,
+36.545644
+]
+},
+"SOU_TIPRELL_TN": {
+"name": "Tiprell, Tenn.",
+"p": [
+-83.679396,
+36.579155
+]
+},
+"SOU_CUMBERLAND_GAP_TN": {
+"name": "Cumberland Gap, Tenn.",
+"p": [
+-83.669899,
+36.599328
+]
+},
+"SOU_STEVENSON_AL": {
+"name": "Stevenson, Ala.",
+"p": [
+-85.838456,
+34.868475
+]
+},
+"SOU_FACKLER_AL": {
+"name": "Fackler, Ala.",
+"p": [
+-85.911072,
+34.792378
+]
+},
+"SOU_HOLLYWOOD_AL": {
+"name": "Hollywood, Ala.",
+"p": [
+-85.973961,
+34.72449
+]
+},
+"SOU_SCOTTSBORO_AL": {
+"name": "Scottsboro, Ala.",
+"p": [
+-86.037303,
+34.674941
+]
+},
+"SOU_LARKINSVILLE_AL": {
+"name": "Larkinsville, Ala.",
+"p": [
+-86.125007,
+34.690139
+]
+},
+"SOU_LIMROCK_AL": {
+"name": "Limrock, Ala.",
+"p": [
+-86.188261,
+34.672438
+]
+},
+"SOU_WOODVILLE_AL": {
+"name": "Woodville, Ala.",
+"p": [
+-86.274,
+34.627228
+]
+},
+"SOU_PAINT_ROCK_AL": {
+"name": "Paint Rock, Ala.",
+"p": [
+-86.32793,
+34.661885
+]
+},
+"SOU_GURLEY_AL": {
+"name": "Gurley, Ala.",
+"p": [
+-86.376354,
+34.699157
+]
+},
+"SOU_BROWNSBORO_AL": {
+"name": "Brownsboro, Ala.",
+"p": [
+-86.442883,
+34.749518
+]
+},
+"SOU_RYLAND_AL": {
+"name": "Ryland, Ala.",
+"p": [
+-86.482485,
+34.771022
+]
+},
+"SOU_CHASE_AL": {
+"name": "Chase, Ala.",
+"p": [
+-86.547459,
+34.783141
+]
+},
+"SOU_HUNTSVILLE_AL": {
+"name": "Huntsville, Ala.",
+"p": [
+-86.589869,
+34.735463
+]
+},
+"SOU_ELKO_AL": {
+"name": "Elko, Ala.",
+"p": [
+-86.668936,
+34.709423
+]
+},
+"SOU_MADISON_AL": {
+"name": "Madison, Ala.",
+"p": [
+-86.74592,
+34.694615
+]
+},
+"SOU_GREENBRIER_AL": {
+"name": "Greenbrier, Ala.",
+"p": [
+-86.838055,
+34.666853
+]
+},
+"SOU_BELLE_MINA_AL": {
+"name": "Belle Mina, Ala.",
+"p": [
+-86.872819,
+34.656437
+]
+},
+"SOU_IRVINTON_AL": {
+"name": "Irvinton, Ala.",
+"p": [
+-86.932116,
+34.63851
+]
+},
+"SOU_DECATUR_AL": {
+"name": "Decatur, Ala.",
+"p": [
+-86.985504,
+34.614305
+]
+},
+"SOU_TRINITY_AL": {
+"name": "Trinity, Ala.",
+"p": [
+-87.087755,
+34.607367
+]
+},
+"SOU_HILLSBORO_AL": {
+"name": "Hillsboro, Ala.",
+"p": [
+-87.191466,
+34.639702
+]
+},
+"SOU_WHEELER_AL": {
+"name": "Wheeler, Ala.",
+"p": [
+-87.253588,
+34.653213
+]
+},
+"SOU_COURTLAND_AL": {
+"name": "Courtland, Ala.",
+"p": [
+-87.30939,
+34.666315
+]
+},
+"SOU_TOWN_CREEK_AL": {
+"name": "Town Creek, Ala.",
+"p": [
+-87.40337,
+34.684689
+]
+},
+"SOU_LEIGHTON_AL": {
+"name": "Leighton, Ala.",
+"p": [
+-87.527995,
+34.701984
+]
+},
+"SOU_HOBGOOD_AL": {
+"name": "Hobgood, Ala.",
+"p": [
+-87.631945,
+34.714047
+]
+},
+"SOU_BARTON_AL": {
+"name": "Barton, Ala.",
+"p": [
+-87.889365,
+34.738681
+]
+},
+"SOU_CHEROKEE_AL": {
+"name": "Cherokee, Ala.",
+"p": [
+-87.972606,
+34.755971
+]
+},
+"SOU_MARGERUM_AL": {
+"name": "Margerum, Ala.",
+"p": [
+-88.066416,
+34.76789
+]
+},
+"SOU_IUKA_MS": {
+"name": "Iuka, Miss.",
+"p": [
+-88.190423,
+34.81064
+]
+},
+"SOU_BURNSVILLE_MS": {
+"name": "Burnsville, Miss.",
+"p": [
+-88.314271,
+34.840948
+]
+},
+"SOU_GLENS_MS": {
+"name": "Glens, Miss.",
+"p": [
+-88.413601,
+34.866148
+]
+},
+"SOU_CORINTH_MS": {
+"name": "Corinth, Miss.",
+"p": [
+-88.521592,
+34.933883
+]
+},
+"SOU_WENASOGA_TN": {
+"name": "Wenasoga, Tenn.",
+"p": [
+-88.588464,
+34.987421
+]
+},
+"SOU_CHEWALLA_TN": {
+"name": "Chewalla, Tenn.",
+"p": [
+-88.646591,
+35.011845
+]
+},
+"SOU_CYPRESS_TN": {
+"name": "Cypress, Tenn.",
+"p": [
+-88.708076,
+35.02816
+]
+},
+"SOU_POCAHONTAS_TN": {
+"name": "Pocahontas, Tenn.",
+"p": [
+-88.804038,
+35.053157
+]
+},
+"SOU_MIDDLETON_TN": {
+"name": "Middleton, Tenn.",
+"p": [
+-88.891552,
+35.06388
+]
+},
+"SOU_ROGERS_SPRING_TN": {
+"name": "Rogers Spring, Tenn.",
+"p": [
+-88.975561,
+35.050111
+]
+},
+"SOU_SAULSBURY_TN": {
+"name": "Saulsbury, Tenn.",
+"p": [
+-89.088282,
+35.046972
+]
+},
+"SOU_GRAND_JUNCTION_TN": {
+"name": "Grand Junction, Tenn.",
+"p": [
+-89.187471,
+35.049218
+]
+},
+"SOU_LA_GRANGE_TN": {
+"name": "La Grange, Tenn.",
+"p": [
+-89.240624,
+35.048438
+]
+},
+"SOU_MOSCOW_TN": {
+"name": "Moscow, Tenn.",
+"p": [
+-89.404141,
+35.062441
+]
+},
+"SOU_ROSSVILLE_TN": {
+"name": "Rossville, Tenn.",
+"p": [
+-89.542329,
+35.049054
+]
+},
+"SOU_COLLIERVILLE_TN": {
+"name": "Collierville, Tenn.",
+"p": [
+-89.664531,
+35.041711
+]
+},
+"SOU_BAILEY_TN": {
+"name": "Bailey, Tenn.",
+"p": [
+-89.725996,
+35.049494
+]
+},
+"SOU_GERMANTOWN_TN": {
+"name": "Germantown, Tenn.",
+"p": [
+-89.810633,
+35.086939
+]
+},
+"SOU_WHITE_TN": {
+"name": "White, Tenn.",
+"p": [
+-89.896653,
+35.113038
+]
+},
+"SOU_NORMAL_TN": {
+"name": "Normal, Tenn.",
+"p": [
+-89.937549,
+35.11619
+]
+},
+"SOU_BUNTYN_TN": {
+"name": "Buntyn, Tenn.",
+"p": [
+-89.960358,
+35.11528
+]
+},
+"SSW_MEMPHIS_UNION_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.055597,
+35.132453
+]
+},
+"SOU_OFFUTT_TN": {
+"name": "Offutt, Tenn.",
+"p": [
+-84.12993,
+36.164479
+]
+},
+"SOU_KNAPP_TN": {
+"name": "Knapp, Tenn.",
+"p": [
+-84.145415,
+36.183147
+]
+},
+"SOU_LAKE_CITY_TN": {
+"name": "Lake City, Tenn.",
+"p": [
+-84.15788,
+36.220475
+]
+},
+"SOU_VASPER_TN": {
+"name": "Vasper, Tenn.",
+"p": [
+-84.19317,
+36.268914
+]
+},
+"SOU_CAREYVILLE_TN": {
+"name": "Careyville, Tenn.",
+"p": [
+-84.221729,
+36.297847
+]
+},
+"SOU_TURLEY_TN": {
+"name": "Turley, Tenn.",
+"p": [
+-84.273645,
+36.368785
+]
+},
+"SOU_BUCKEYE_TN": {
+"name": "Buckeye, Tenn.",
+"p": [
+-84.289507,
+36.404953
+]
+},
+"SOU_PIONEER_TN": {
+"name": "Pioneer, Tenn.",
+"p": [
+-84.31592,
+36.421674
+]
+},
+"SOU_ELK_VALLEY_TN": {
+"name": "Elk Valley, Tenn.",
+"p": [
+-84.24684,
+36.482469
+]
+},
+"SOU_NEWCOMB_TN": {
+"name": "Newcomb, Tenn.",
+"p": [
+-84.166908,
+36.553568
+]
+},
+"SOU_JELLICO_TN": {
+"name": "Jellico, Tenn.",
+"p": [
+-84.128471,
+36.589245
+]
+},
+"SOU_HYDE_TN": {
+"name": "Hyde, Tenn.",
+"p": [
+-84.009462,
+36.55392
+]
+},
+"SOU_ANTHRAS_TN": {
+"name": "Anthras, Tenn.",
+"p": [
+-83.97656,
+36.552644
+]
+},
+"SOU_DILLEY_TN": {
+"name": "Dilley, Tenn.",
+"p": [
+-83.961836,
+36.550527
+]
+},
+"SOU_CLAIRFIELD_TN": {
+"name": "Clairfield, Tenn.",
+"p": [
+-83.941497,
+36.557655
+]
+},
+"SOU_VALLEY_CREEK_TN": {
+"name": "Valley Creek, Tenn.",
+"p": [
+-83.911227,
+36.572865
+]
+},
+"SOU_PRUDEN_TN": {
+"name": "Pruden, Tenn.",
+"p": [
+-83.892558,
+36.590805
+]
+},
+"SOU_FONDE_KY": {
+"name": "Fonde, Ky.",
+"p": [
+-83.868889,
+36.594047
+]
+},
+"SOU_REIDS_GA": {
+"name": "Reids, Ga.",
+"p": [
+-83.563297,
+32.711743
+]
+},
+"SOU_BULLARD_GA": {
+"name": "Bullard, Ga.",
+"p": [
+-83.523568,
+32.622368
+]
+},
+"SOU_ADAMS_PARK_GA": {
+"name": "Adams Park, Ga.",
+"p": [
+-83.518854,
+32.564461
+]
+},
+"SOU_WESTLAKE_GA": {
+"name": "Westlake, Ga.",
+"p": [
+-83.480821,
+32.483072
+]
+},
+"SOU_MCGRIFF_GA": {
+"name": "McGriff, Ga.",
+"p": [
+-83.415643,
+32.433005
+]
+},
+"SOU_EMPIRE_GA": {
+"name": "Empire, Ga.",
+"p": [
+-83.293194,
+32.336181
+]
+},
+"SOU_GRESSTON_GA": {
+"name": "Gresston, Ga.",
+"p": [
+-83.239796,
+32.274894
+]
+},
+"SOU_EASTMAN_GA": {
+"name": "Eastman, Ga.",
+"p": [
+-83.169622,
+32.185591
+]
+},
+"SOU_CHAUNCEY_GA": {
+"name": "Chauncey, Ga.",
+"p": [
+-83.05217,
+32.102615
+]
+},
+"SOU_ACHORD_GA": {
+"name": "Achord, Ga.",
+"p": [
+-82.956604,
+32.102
+]
+},
+"SOU_HELENA_GA": {
+"name": "Helena, Ga.",
+"p": [
+-82.913971,
+32.07466
+]
+},
+"SOU_MCRAE_GA": {
+"name": "McRae, Ga.",
+"p": [
+-82.892116,
+32.066839
+]
+},
+"SOU_SCOTLAND_GA": {
+"name": "Scotland, Ga.",
+"p": [
+-82.811263,
+32.048415
+]
+},
+"SOU_TOWNS_GA": {
+"name": "Towns, Ga.",
+"p": [
+-82.747387,
+32.004321
+]
+},
+"SOU_LUMBER_CITY_GA": {
+"name": "Lumber City, Ga.",
+"p": [
+-82.680307,
+31.929064
+]
+},
+"SOU_HAZLEHURST_GA": {
+"name": "Hazlehurst, Ga.",
+"p": [
+-82.598432,
+31.867158
+]
+},
+"SOU_GRAHAM_GA": {
+"name": "Graham, Ga.",
+"p": [
+-82.50794,
+31.832542
+]
+},
+"SOU_PRENTISS_GA": {
+"name": "Prentiss, Ga.",
+"p": [
+-82.458554,
+31.815108
+]
+},
+"SOU_BAXLEY_GA": {
+"name": "Baxley, Ga.",
+"p": [
+-82.409431,
+31.79786
+]
+},
+"SOU_WHEATON_GA": {
+"name": "Wheaton, Ga.",
+"p": [
+-82.351452,
+31.777588
+]
+},
+"SOU_SURRENCY_GA": {
+"name": "Surrency, Ga.",
+"p": [
+-82.266337,
+31.7479
+]
+},
+"SOU_BRENTWOOD_GA": {
+"name": "Brentwood, Ga.",
+"p": [
+-82.192288,
+31.72207
+]
+},
+"SOU_ODUM_GA": {
+"name": "Odum, Ga.",
+"p": [
+-82.028258,
+31.665357
+]
+},
+"SOU_GARDI_GA": {
+"name": "Gardi, Ga.",
+"p": [
+-81.810036,
+31.548682
+]
+},
+"SOU_PENDARVIS_GA": {
+"name": "Pendarvis, Ga.",
+"p": [
+-81.775562,
+31.518654
+]
+},
+"SOU_MT_PLEASANT_GA": {
+"name": "Mt. Pleasant, Ga.",
+"p": [
+-81.694815,
+31.448419
+]
+},
+"SOU_EVERETT_GA": {
+"name": "Everett, Ga.",
+"p": [
+-81.653476,
+31.409005
+]
+},
+"SOU_STERLING_GA": {
+"name": "Sterling, Ga.",
+"p": [
+-81.560499,
+31.289735
+]
+},
+"SOU_SOUTHERN_JUNCTION_GA": {
+"name": "Southern Junction, Ga.",
+"p": [
+-81.528034,
+31.248008
+]
+},
+"SOU_BRUNSWICK_GA": {
+"name": "Brunswick, Ga.",
+"p": [
+-81.496794,
+31.175025
+]
+},
+"SOU_DASHER_GA": {
+"name": "Dasher, Ga.",
+"p": [
+-83.225626,
+30.746505
+]
+},
+"SOU_LAKE_PARK_GA": {
+"name": "Lake Park, Ga.",
+"p": [
+-83.179531,
+30.682233
+]
+},
+"SOU_JENNINGS_FL": {
+"name": "Jennings, Fla.",
+"p": [
+-83.097784,
+30.603635
+]
+},
+"SOU_JASPER_FL": {
+"name": "Jasper, Fla.",
+"p": [
+-82.943905,
+30.519003
+]
+},
+"SOU_GENOA_FL": {
+"name": "Genoa, Fla.",
+"p": [
+-82.836408,
+30.40174
+]
+},
+"SOU_FACIL_FL": {
+"name": "Facil, Fla.",
+"p": [
+-82.795437,
+30.367513
+]
+},
+"SOU_WHITE_SPRINGS_FL": {
+"name": "White Springs, Fla.",
+"p": [
+-82.75325,
+30.335024
+]
+},
+"SOU_WINFIELD_FL": {
+"name": "Winfield, Fla.",
+"p": [
+-82.688046,
+30.264762
+]
+},
+"SOU_LAKE_CITY_FL": {
+"name": "Lake City, Fla.",
+"p": [
+-82.633584,
+30.196218
+]
+},
+"SOU_LULU_FL": {
+"name": "Lulu, Fla.",
+"p": [
+-82.489205,
+30.106025
+]
+},
+"SOU_LAKE_BUTLER_FL": {
+"name": "Lake Butler, Fla.",
+"p": [
+-82.340422,
+30.021578
+]
+},
+"SOU_NEW_RIVER_FL": {
+"name": "New River, Fla.",
+"p": [
+-82.265402,
+29.962964
+]
+},
+"SOU_SAMPSON_CITY_FL": {
+"name": "Sampson City, Fla.",
+"p": [
+-82.205398,
+29.914541
+]
+},
+"SOU_HAMPTON_FL": {
+"name": "Hampton, Fla.",
+"p": [
+-82.137787,
+29.862173
+]
+},
+"SOU_THERESSA_FL": {
+"name": "Theressa, Fla.",
+"p": [
+-82.07932,
+29.843889
+]
+},
+"SOU_KEYSTONE_HEIGHTS_FL": {
+"name": "Keystone Heights, Fla.",
+"p": [
+-82.031955,
+29.786394
+]
+},
+"SOU_LAKE_GENEVA_FL": {
+"name": "Lake Geneva, Fla.",
+"p": [
+-82.014392,
+29.775681
+]
+},
+"SOU_PUTNAM_HALL_FL": {
+"name": "Putnam Hall, Fla.",
+"p": [
+-81.963266,
+29.738858
+]
+},
+"SOU_GRANDIN_FL": {
+"name": "Grandin, Fla.",
+"p": [
+-81.926271,
+29.731134
+]
+},
+"SOU_FLORAHOME_FL": {
+"name": "Florahome, Fla.",
+"p": [
+-81.896137,
+29.732452
+]
+},
+"SOU_CARRAWAY_FL": {
+"name": "Carraway, Fla.",
+"p": [
+-81.803396,
+29.716387
+]
+},
+"SOU_PALATKA_FL": {
+"name": "Palatka, Fla.",
+"p": [
+-81.640127,
+29.652659
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.20796,
+38.629009
+]
+},
+"IC_EAST_ST_LOUIS_RELAY_DEPOT_IL": {
+"name": "East St. Louis, Ill.",
+"p": [
+-90.164282,
+38.627801
+]
+},
+"SOU_BELLEVILLE_IL": {
+"name": "Belleville, Ill.",
+"p": [
+-89.985565,
+38.522711
+]
+},
+"SOU_SCOTT_FIELD_IL": {
+"name": "Scott Field, Ill.",
+"p": [
+-89.868416,
+38.53361
+]
+},
+"SOU_NEW_BADEN_IL": {
+"name": "New Baden, Ill.",
+"p": [
+-89.701384,
+38.531423
+]
+},
+"SOU_ALBERS_IL": {
+"name": "Albers, Ill.",
+"p": [
+-89.610812,
+38.543515
+]
+},
+"SOU_GERMANTOWN_IL": {
+"name": "Germantown, Ill.",
+"p": [
+-89.538029,
+38.555368
+]
+},
+"SOU_BARTELSO_IL": {
+"name": "Bartelso, Ill.",
+"p": [
+-89.459374,
+38.537537
+]
+},
+"SOU_POSEY_IL": {
+"name": "Posey, Ill.",
+"p": [
+-89.344955,
+38.536809
+]
+},
+"SOU_HOFFMAN_IL": {
+"name": "Hoffman, Ill.",
+"p": [
+-89.258997,
+38.541317
+]
+},
+"SOU_CENTRALIA_IL": {
+"name": "Centralia, Ill.",
+"p": [
+-89.136519,
+38.527543
+]
+},
+"SOU_WALNUT_HILL_IL": {
+"name": "Walnut Hill, Ill.",
+"p": [
+-89.042952,
+38.474388
+]
+},
+"SOU_DIX_IL": {
+"name": "Dix, Ill.",
+"p": [
+-88.94278,
+38.437723
+]
+},
+"SOU_MT_VERNON_IL": {
+"name": "Mt. Vernon, Ill.",
+"p": [
+-88.896436,
+38.317598
+]
+},
+"SOU_MARLOW_IL": {
+"name": "Marlow, Ill.",
+"p": [
+-88.77992,
+38.32195
+]
+},
+"SOU_BLUFORD_IL": {
+"name": "Bluford, Ill.",
+"p": [
+-88.726335,
+38.332246
+]
+},
+"SOU_KEENES_IL": {
+"name": "Keenes, Ill.",
+"p": [
+-88.634774,
+38.33826
+]
+},
+"SOU_WAYNE_CITY_IL": {
+"name": "Wayne City, Ill.",
+"p": [
+-88.588633,
+38.346316
+]
+},
+"SOU_SIMS_IL": {
+"name": "Sims, Ill.",
+"p": [
+-88.536481,
+38.360409
+]
+},
+"SOU_FAIRFIELD_IL": {
+"name": "Fairfield, Ill.",
+"p": [
+-88.359952,
+38.373518
+]
+},
+"SOU_MERRIAM_IL": {
+"name": "Merriam, Ill.",
+"p": [
+-88.284099,
+38.363275
+]
+},
+"SOU_GOLDEN_GATE_IL": {
+"name": "Golden Gate, Ill.",
+"p": [
+-88.203544,
+38.359494
+]
+},
+"SOU_ELLERY_IL": {
+"name": "Ellery, Ill.",
+"p": [
+-88.147907,
+38.354381
+]
+},
+"SOU_ALBION_IL": {
+"name": "Albion, Ill.",
+"p": [
+-88.056527,
+38.371115
+]
+},
+"SOU_BROWNS_IL": {
+"name": "Brown's, Ill.",
+"p": [
+-87.982783,
+38.377197
+]
+},
+"SOU_BELLMONT_IL": {
+"name": "Bellmont, Ill.",
+"p": [
+-87.909329,
+38.385893
+]
+},
+"SOU_MAUD_IL": {
+"name": "Maud, Ill.",
+"p": [
+-87.854317,
+38.397704
+]
+},
+"SOU_MT_CARMEL_IL": {
+"name": "Mt. Carmel, Ill.",
+"p": [
+-87.760889,
+38.404269
+]
+},
+"SOU_PRINCETON_IN": {
+"name": "Princeton, Ind.",
+"p": [
+-87.569875,
+38.358222
+]
+},
+"SOU_FRANCISCO_IN": {
+"name": "Francisco, Ind.",
+"p": [
+-87.445909,
+38.335025
+]
+},
+"SOU_OAKLAND_CITY_IN": {
+"name": "Oakland City, Ind.",
+"p": [
+-87.344988,
+38.338821
+]
+},
+"SOU_WINSLOW_IN": {
+"name": "Winslow, Ind.",
+"p": [
+-87.213208,
+38.376465
+]
+},
+"SOU_VELPEN_IN": {
+"name": "Velpen, Ind.",
+"p": [
+-87.105943,
+38.356923
+]
+},
+"SOU_DUFF_IN": {
+"name": "Duff, Ind.",
+"p": [
+-87.030004,
+38.328056
+]
+},
+"SOU_HUNTINGBURG_IN": {
+"name": "Huntingburg, Ind.",
+"p": [
+-86.952756,
+38.299175
+]
+},
+"SOU_ST_ANTHONY_IN": {
+"name": "St. Anthony, Ind.",
+"p": [
+-86.821506,
+38.304798
+]
+},
+"SOU_BIRDSEYE_IN": {
+"name": "Birdseye, Ind.",
+"p": [
+-86.695818,
+38.315839
+]
+},
+"SOU_RICEVILLE_IN": {
+"name": "Riceville, Ind.",
+"p": [
+-86.663262,
+38.324701
+]
+},
+"SOU_ECKERTY_IN": {
+"name": "Eckerty, Ind.",
+"p": [
+-86.613569,
+38.321262
+]
+},
+"SOU_TASWELL_IN": {
+"name": "Taswell, Ind.",
+"p": [
+-86.56176,
+38.334505
+]
+},
+"SOU_ENGLISH_IN": {
+"name": "English, Ind.",
+"p": [
+-86.463193,
+38.333339
+]
+},
+"SOU_TEMPLE_IN": {
+"name": "Temple, Ind.",
+"p": [
+-86.414322,
+38.344044
+]
+},
+"SOU_MARENGO_IN": {
+"name": "Marengo, Ind.",
+"p": [
+-86.341922,
+38.368068
+]
+},
+"SOU_MILLTOWN_IN": {
+"name": "Milltown, Ind.",
+"p": [
+-86.275321,
+38.347267
+]
+},
+"SOU_DE_PAUW_IN": {
+"name": "De Pauw, Ind.",
+"p": [
+-86.212406,
+38.332833
+]
+},
+"SOU_RAMSEY_IN": {
+"name": "Ramsey, Ind.",
+"p": [
+-86.151287,
+38.32203
+]
+},
+"SOU_CORYDON_JUNCTION_IN": {
+"name": "Corydon Junction, Ind.",
+"p": [
+-86.099416,
+38.30298
+]
+},
+"SOU_CRANDALL_IN": {
+"name": "Crandall, Ind.",
+"p": [
+-86.063462,
+38.287535
+]
+},
+"SOU_GEORGETOWN_IN": {
+"name": "Georgetown, Ind.",
+"p": [
+-85.975925,
+38.293898
+]
+},
+"SOU_DUNCAN_IN": {
+"name": "Duncan, Ind.",
+"p": [
+-85.916887,
+38.289961
+]
+},
+"SOU_NEW_ALBANY_IN": {
+"name": "New Albany, Ind.",
+"p": [
+-85.802472,
+38.285642
+]
+},
+"IC_LOUISVILLE_KY": {
+"name": "Louisville, Ky.",
+"p": [
+-85.761821,
+38.258445
+]
+},
+"SOU_BUECHEL_KY": {
+"name": "Buechel, Ky.",
+"p": [
+-85.716458,
+38.192399
+]
+},
+"SOU_JEFFERSONTOWN_KY": {
+"name": "Jeffersontown, Ky.",
+"p": [
+-85.637296,
+38.195007
+]
+},
+"SOU_TUCKER_KY": {
+"name": "Tucker, Ky.",
+"p": [
+-85.587682,
+38.200487
+]
+},
+"SOU_FISHERVILLE_KY": {
+"name": "Fisherville, Ky.",
+"p": [
+-85.517954,
+38.194392
+]
+},
+"SOU_CLARK_KY": {
+"name": "Clark, Ky.",
+"p": [
+-85.470837,
+38.191702
+]
+},
+"SOU_VEECHDALE_KY": {
+"name": "Veechdale, Ky.",
+"p": [
+-85.395816,
+38.195561
+]
+},
+"SOU_JOYES_KY": {
+"name": "Joyes, Ky.",
+"p": [
+-85.33812,
+38.214699
+]
+},
+"SOU_SHELBYVILLE_KY": {
+"name": "Shelbyville, Ky.",
+"p": [
+-85.254422,
+38.205962
+]
+},
+"SOU_HOOPER_KY": {
+"name": "Hooper, Ky.",
+"p": [
+-85.188303,
+38.19372
+]
+},
+"SOU_HEMP_RIDGE_KY": {
+"name": "Hemp Ridge, Ky.",
+"p": [
+-85.149156,
+38.163874
+]
+},
+"SOU_WADDY_KY": {
+"name": "Waddy, Ky.",
+"p": [
+-85.106799,
+38.148005
+]
+},
+"SOU_AVENSTOKE_KY": {
+"name": "Avenstoke, Ky.",
+"p": [
+-85.030188,
+38.116645
+]
+},
+"SOU_ALTON_KY": {
+"name": "Alton, Ky.",
+"p": [
+-84.963043,
+38.090122
+]
+},
+"SOU_LAWRENCEBURG_KY": {
+"name": "Lawrenceburg, Ky.",
+"p": [
+-84.906982,
+38.050963
+]
+},
+"SOU_MCBRAYER_KY": {
+"name": "McBrayer, Ky.",
+"p": [
+-84.889067,
+37.988174
+]
+},
+"SOU_NEVIN_KY": {
+"name": "Nevin, Ky.",
+"p": [
+-84.880164,
+37.960437
+]
+},
+"SOU_SALVISA_KY": {
+"name": "Salvisa, Ky.",
+"p": [
+-84.88189,
+37.93202
+]
+},
+"SOU_VANARSDELL_KY": {
+"name": "Vanarsdell, Ky.",
+"p": [
+-84.875893,
+37.904226
+]
+},
+"SOU_TALMAGE_KY": {
+"name": "Talmage, Ky.",
+"p": [
+-84.872123,
+37.860707
+]
+},
+"SOU_HARRODSBURG_KY": {
+"name": "Harrodsburg, Ky.",
+"p": [
+-84.841017,
+37.762495
+]
+},
+"SOU_LEAKSVILLE_JUNCTION_VA": {
+"name": "Leaksville Junction, Va.",
+"p": [
+-79.671208,
+36.543717
+]
+},
+"SOU_AXTON_VA": {
+"name": "Axton, Va.",
+"p": [
+-79.712349,
+36.659043
+]
+},
+"SOU_MARTINSVILLE_VA": {
+"name": "Martinsville, Va.",
+"p": [
+-79.867422,
+36.693768
+]
+},
+"SOU_KOEHLER_VA": {
+"name": "Koehler, Va.",
+"p": [
+-79.919604,
+36.691607
+]
+},
+"SOU_FIELDALE_VA": {
+"name": "Fieldale, Va.",
+"p": [
+-79.936736,
+36.698028
+]
+},
+"SOU_DRAPER_NC": {
+"name": "Draper, N.C.",
+"p": [
+-79.686366,
+36.52338
+]
+},
+"SOU_SPRAY_NC": {
+"name": "Spray, N.C.",
+"p": [
+-79.744412,
+36.515343
+]
+},
+"SOU_LEAKSVILLE_NC": {
+"name": "Leaksville, N.C.",
+"p": [
+-79.759271,
+36.505198
+]
+},
+"SOU_TOXAWAY_SC": {
+"name": "Toxaway, S.C.",
+"p": [
+-82.62803,
+34.500041
+]
+},
+"SOU_ANDERSON_SC": {
+"name": "Anderson, S.C.",
+"p": [
+-82.650573,
+34.504154
+]
+},
+"SOU_WEST_ANDERSON_SC": {
+"name": "West Anderson, S.C.",
+"p": [
+-82.676738,
+34.521043
+]
+},
+"SOU_DENVER_SC": {
+"name": "Denver, S.C.",
+"p": [
+-82.740067,
+34.580294
+]
+},
+"SOU_SANDY_SPRINGS_SC": {
+"name": "Sandy Springs, S.C.",
+"p": [
+-82.762797,
+34.604655
+]
+},
+"SOU_LA_FRANCE_SC": {
+"name": "La France, S.C.",
+"p": [
+-82.766869,
+34.619326
+]
+},
+"SOU_PENDLETON_SC": {
+"name": "Pendleton, S.C.",
+"p": [
+-82.781698,
+34.654922
+]
+},
+"SOU_CHERRYS_CROSSING_SC": {
+"name": "Cherry's Crossing, S.C.",
+"p": [
+-82.843851,
+34.653842
+]
+},
+"SOU_ADAMS_CROSSING_SC": {
+"name": "Adams Crossing, S.C.",
+"p": [
+-82.872938,
+34.656055
+]
+},
+"SOU_JORDANIA_SC": {
+"name": "Jordania, S.C.",
+"p": [
+-82.940332,
+34.684977
+]
+},
+"SOU_WEST_UNION_SC": {
+"name": "West Union, S.C.",
+"p": [
+-83.036782,
+34.756772
+]
+},
+"SOU_WALHALLA_SC": {
+"name": "Walhalla, S.C.",
+"p": [
+-83.063908,
+34.763225
+]
+}
+}
+}

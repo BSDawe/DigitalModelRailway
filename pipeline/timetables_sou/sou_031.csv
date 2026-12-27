@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=Mt88n_1x num= dir=down days="ex Sun" kind=mixed
+#train col=Mt88s_4x num= dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,Mt88n_1x,Mt88s_4x
+0.0,"Clinton, Tenn.|SOU_CLINTON_TN",1,E,8.55a,11.30a
+5.9,"Offutt, Tenn.|SOU_OFFUTT_TN",0,E,9.19a,10.58a
+7.8,"Knapp, Tenn.|SOU_KNAPP_TN",0,E,9.27a,10.48a
+10.5,"Lake City, Tenn.|SOU_LAKE_CITY_TN",1,E,9.38a,10.33a
+14.8,"Vasper, Tenn.|SOU_VASPER_TN",0,E,9.55a,10.10a
+17.5,"Careyville, Tenn.|SOU_CAREYVILLE_TN",0,E,10.06a,9.55a
+23.4,"Turley, Tenn.|SOU_TURLEY_TN",0,E,10.30a,9.24a
+26.1,"Buckeye, Tenn.|SOU_BUCKEYE_TN",0,E,10.41a,9.09a
+28.1,"Pioneer, Tenn.|SOU_PIONEER_TN",0,E,10.49a,8.58a
+34.2,"Elk Valley, Tenn.|SOU_ELK_VALLEY_TN",0,E,11.14a,8.25a
+41.1,"Newcomb, Tenn.|SOU_NEWCOMB_TN",0,E,11.42a,7.48a
+44.4,"Jellico, Tenn.|SOU_JELLICO_TN",1,E,11.55a,7.30a

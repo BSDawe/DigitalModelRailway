@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=6 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lula, Ga.|SOU_LULA_GA",1,E,8.00a,1.25p
+7.3,"Gillsville, Ga.|SOU_GILLSVILLE_GA",0,E,f8.15a,f12.50p
+13.1,"Maysville, Ga.|SOU_MAYSVILLE_GA",0,E,f8.30a,f12.30p
+15.6,"Wilson's Church, Ga.|SOU_WILSONS_CHURCH_GA",0,E,f8.37a,f12.05p
+20.5,"Commerce, Ga.|SOU_COMMERCE_GA",1,E,9.05a,11.45a
+27.4,"Nicholson, Ga.|SOU_NICHOLSON_GA",0,E,f9.20a,f11.22a
+31.6,"Center, Ga.|SOU_CENTER_GA",0,E,f9.35a,f11.10a
+32.8,"Junior State, Ga.|SOU_JUNIOR_STATE_GA",0,E,f9.40a,f11.05a
+38.9,"Athens, Ga.|SOU_ATHENS_GA",1,E,10.00a,10.50a

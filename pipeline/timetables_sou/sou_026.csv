@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger
+#train col=c1 num=22 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Barber, N.C.|SOU_BARBER_NC",1,E,3.50p,12.35p
+7.0,"Mount Ulla, N.C.|SOU_MOUNT_ULLA_NC",0,E,f4.00p,12.12p
+10.9,"Mazeppa, N.C.|SOU_MAZEPPA_NC",0,E,f4.06p,f12.07p
+15.0,"Mooresville, N.C.|SOU_MOORESVILLE_NC",1,E,4.16p,12.01p
+18.7,"Mount Mourne, N.C.|SOU_MOUNT_MOURNE_NC",0,E,f4.21p,f11.48a
+22.2,"Davidson, N.C.|SOU_DAVIDSON_NC",1,E,4.26p,11.44a
+23.8,"Cornelius, N.C.|SOU_CORNELIUS_NC",0,E,4.29p,11.38a
+25.7,"Caldwell, N.C.|SOU_CALDWELL_NC",0,E,f4.33p,f11.32a
+28.4,"Huntersville, N.C.|SOU_HUNTERSVILLE_NC",0,E,4.38p,11.28a
+33.5,"Croft, N.C.|SOU_CROFT_NC",0,E,f4.46p,f11.20a
+37.9,"Derita, N.C.|SOU_DERITA_NC",0,E,f4.52p,f11.14a
+43.3,"Charlotte, N.C.|SOU_CHARLOTTE_NC",1,E,5.10p,11.00a

@@ -1,0 +1,40 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="daily" kind=passenger name="Aiken-Augusta Special"
+#train col=c1 num=32 dir=up days="daily" kind=passenger name="Aiken-Augusta Special"
+mile,station,principal,tz,c0,c1
+0.0,"Washington, D.C.|CN_WASHINGTON_UNION_D_C",1,E,6.35p,4.20a
+8.2,"Alexandria, Va.|CO_ALEXANDRIA_VA",1,E,6.53p,4.02a
+67.4,"Culpeper, Va.|CO_CULPEPER_VA",1,E,8.13p,
+84.7,"Orange, Va.|CO_ORANGE_VA",1,E,8.38p,
+112.2,"Charlottesville, Va.|CO_CHARLOTTESVILLE_UNION_STA_VA",1,E,9.18p,
+165.1,"Monroe, Va.|SOU_MONROE_VA",1,E,10.40p,12.30a
+172.5,"Lynchburg, Va.|NW_LYNCHBURG_KEMPER_STREET_STATION_VA",1,E,ar 10.50p / lv 10.55p,ar 11.59p / lv 12.05a
+235.8,"Danville, Va.|SOU_DANVILLE_VA",1,E,ar 12.10a / lv 12.20a,ar 10.28p / lv 10.38p
+284.1,"Greensboro, N.C.|SOU_GREENSBORO_NC",1,E,ar 1.23a / lv 1.35a,ar 9.20p / lv 9.30p
+299.2,"High Point, N.C.|SOU_HIGH_POINT_NC",1,E,1.55a,9.00p
+306.0,"Thomasville, N.C.|SOU_THOMASVILLE_NC",1,E,,8.46p
+316.8,"Lexington, N.C.|SOU_LEXINGTON_NC",1,E,,8.33p
+333.7,"Salisbury, N.C.|SOU_SALISBURY_NC",1,E,ar 2.40a / lv 2.50a,ar 8.00p / lv 8.12p
+356.4,"Concord, N.C.|SOU_CONCORD_NC",1,E,3.22a,7.28p
+377.7,"Charlotte, N.C.|SOU_CHARLOTTE_NC",1,E,ar 3.55a / lv 4.25a,ar 6.40p / lv 7.00p
+388.1,"Pineville, N.C.|SOU_PINEVILLE_NC",0,E,f4.45a,f6.13p
+394.7,"Fort Mill, S.C.|SOU_FORT_MILL_SC",0,E,f4.53a,6.05p
+402.7,"Rock Hill, S.C.|SOU_ROCK_HILL_SC",1,E,5.14a,5.54p
+421.9,"Chester, S.C.|SOU_CHESTER_SC",1,E,5.45a,5.27p
+433.5,"Blackstock, S.C.|SOU_BLACKSTOCK_SC",0,E,f6.02a,f5.06p
+448.9,"Winnsboro, S.C.|SOU_WINNSBORO_SC",1,E,6.28a,4.44p
+460.5,"Ridgeway, S.C.|SOU_RIDGEWAY_SC",0,E,f6.46a,f4.27p
+486.0,"Columbia, S.C.|SOU_COLUMBIA_SC",1,E,ar 7.30a / lv 7.45a,ar 3.35p / lv 3.50p
+487.9,"Cayce, S.C.|SOU_CAYCE_SC",0,E,f7.50a,f3.27p
+498.5,"Lexington, S.C.|SOU_LEXINGTON_SC",0,E,f8.09a,f3.11p
+508.7,"Gilbert, S.C.|SOU_GILBERT_SC",0,E,f8.23a,f2.56p
+516.0,"Leesville, S.C.|SOU_LEESVILLE_SC",0,E,f8.37a,f2.43p
+518.2,"Batesburg, S.C.|SOU_BATESBURG_SC",1,E,8.46a,2.38p
+526.8,"Ridge Spring, S.C.|SOU_RIDGE_SPRING_SC",0,E,f9.04a,f2.23p
+531.0,"Ward, S.C.|SOU_WARD_SC",0,E,f9.12a,f2.15p
+535.3,"Johnston, S.C.|SOU_JOHNSTON_SC",1,E,f9.20a,f2.08p
+542.3,"Trenton, S.C.|SOU_TRENTON_SC",1,E,9.40a,1.52p
+547.8,"Sunny Brook, S.C.|SOU_SUNNY_BROOK_SC",0,E,f9.47a,f1.37p
+555.7,"Graniteville, S.C.|SOU_GRANITEVILLE_SC",1,E,f10.02a,f1.26p
+556.8,"Warrenville, S.C.|SOU_WARRENVILLE_SC",0,E,f10.06a,f1.23p
+568.8,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,10.45a,1.00p

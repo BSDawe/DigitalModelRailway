@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="daily" kind=passenger
+#train col=c1 num=36 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Marion, N.C.|SOU_MARION_NC",1,E,4.15p,12.30p
+14.2,"Thermal City, N.C.|SOU_THERMAL_CITY_NC",0,E,f4.50p,f11.54a
+25.1,"Rutherfordton, N.C.|SOU_RUTHERFORDTON_NC",1,E,5.11p,11.36a
+27.2,"Spindale, N.C.|SOU_SPINDALE_NC",0,E,5.16p,11.28a
+31.5,"Forest City, N.C.|SOU_FOREST_CITY_NC",1,E,5.27p,11.20a
+38.8,"Ellenboro, N.C.|SOU_ELLENBORO_NC",0,E,5.43p,f11.06a
+43.1,"Mooresboro, N.C.|SOU_MOORESBORO_NC",0,E,5.51p,10.56a
+55.0,"Shelby, N.C.|SOU_SHELBY_NC",1,E,6.25p,10.30a
+68.4,"Blacksburg, S.C.|SOU_BLACKSBURG_SC",1,E,ar 7.10p / lv 7.40p,ar 9.15a / lv 9.50a
+81.7,"Hickory Grove, S.C.|SOU_HICKORY_GROVE_SC",0,E,8.11p,8.48a
+87.4,"Sharon, S.C.|SOU_SHARON_SC",0,E,8.21p,8.36a
+94.4,"York, S.C.|SOU_YORK_SC",1,E,8.34p,8.25a
+108.7,"Rock Hill, S.C.|SOU_ROCK_HILL_SC",1,E,9.00p,8.00a

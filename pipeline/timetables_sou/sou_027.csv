@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=72 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=71 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Kingville, S.C.|SOU_KINGVILLE_SC",1,E,10.00a,3.50p
+12.1,"Foxville, S.C.|SOU_FOXVILLE_SC",0,E,f10.24a,f3.00p
+18.3,"Claremont, S.C.|SOU_CLAREMONT_SC",0,E,10.36a,f2.45p
+24.1,"Hagood, S.C.|SOU_HAGOOD_SC",0,E,10.54a,2.30p
+28.3,"Boykin, S.C.|SOU_BOYKIN_SC",0,E,f11.04a,f2.15p
+37.1,"Camden, S.C.|SOU_CAMDEN_SC",1,E,11.25a,1.50p
+47.1,"DeKalb, S.C.|SOU_DEKALB_SC",0,E,f11.50a,f1.02p
+52.7,"Westville, S.C.|SOU_WESTVILLE_SC",0,E,f12.03p,f12.45p
+59.4,"Kershaw, S.C.|SOU_KERSHAW_SC",1,E,12.25p,12.25p
+66.0,"Heath Springs, S.C.|SOU_HEATH_SPRINGS_SC",0,E,1.00p,11.30a
+76.6,"Lancaster, S.C.|SOU_LANCASTER_SC",1,E,2.00p,10.40a
+91.3,"Catawba Junction, S.C.|SOU_CATAWBA_JUNCTION_SC",0,E,2.50p,9.52a
+99.8,"Rock Hill, S.C.|SOU_ROCK_HILL_SC",1,E,3.25p,9.30a

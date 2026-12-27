@@ -13,12 +13,16 @@ def cut(name, key, a, b):
         if N.D(x, p) > 3: F += N.link(name + ', tie', x, p, est=N.D(x, p) > 400, own='co')
     return F
 def link(name, *P, est=True, own='co'): return N.link(name, *P, est=est, own=own)
+def southern():
+    """Alexandria - Orange on the Southern's own trace (V541; traces/sou/, tools/sou_import.py), in place of Natural Earth's railway"""
+    c = next(f for f in json.load(open(os.path.join(H, 'traces', 'sou', 'sou.geojson')))['features'] if f['properties']['name'].startswith('Gordonsville VA to Alexandria VA'))['geometry']['coordinates']
+    i = min(range(len(c)), key=lambda i: N.D(c[i], (-78.110142, 38.24541))); return [tuple(p) for p in c[i:][::-1]] + [(-78.110142, 38.24541)]
 if __name__ == '__main__':
     E = json.load(open(os.path.join(H, 'traces', 'co', 'ne_lines.json')))
     F = []
     # Washington Union Station - Long Bridge is the Pennsylvania's (Brendan, 23 Dec 2026), electrified to Potomac Yard
     F += link('Washington, Union Station - Long Bridge', *E['washington'], est=False, own='prr')
-    F += link('Long Bridge - Potomac Yard - Alexandria', *E['yard'], own='prr') + link('Southern Railway, Alexandria - Orange', *E['southern'], (-78.1080, 38.2475), E['orange'], own='sou')
+    F += link('Long Bridge - Potomac Yard - Alexandria', *E['yard'], own='prr') + link('Southern Railway, Alexandria - Orange', (-77.0622, 38.8063), *southern(), own='sou', est=False)
     F += json.load(open(os.path.join(H, 'traces', 'co', 'covington_brendan.geojson')))['features']
     F += cut('Cincinnati Union Terminal, north', 'bo_001', (-84.53851, 39.1096), (-84.539612, 39.116402)) + link('Brighton', (-84.542119, 39.120985), (-84.54404, 39.122183), est=False)
     F += link('Lexington, Union Station', (-84.490407, 38.041078), (-84.4945, 38.0450), (-84.502724, 38.050376))

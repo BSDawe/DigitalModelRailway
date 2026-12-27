@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="daily" kind=passenger name="Kansas City-Florida Special"
+#train col=c1 num=8 dir=up days="daily" kind=passenger name="Kansas City-Florida Special"
+mile,station,principal,tz,c0,c1
+0.0,"Atlanta, Ga.|CGA_ATLANTA_GA",1,E,10.30p,6.30a
+87.8,"Macon, Ga.|CGA_MACON_GA",1,E,ar 12.40a / lv 12.55a,ar 3.40a / lv 4.00a
+126.5,"Cochran, Ga.|SOU_COCHRAN_GA",1,E,1.53a,2.18a
+132.2,"Empire, Ga.|SOU_EMPIRE_GA",0,E,,f2.09a
+146.1,"Eastman, Ga.|SOU_EASTMAN_GA",1,E,2.32a,1.47a
+155.7,"Chauncey, Ga.|SOU_CHAUNCEY_GA",0,E,f2.47a,f1.33a
+164.7,"Helena, Ga.|SOU_HELENA_GA",1,E,2.59a,1.19a
+166.1,"McRae, Ga.|SOU_MCRAE_GA",1,E,3.07a,1.09a
+171.1,"Scotland, Ga.|SOU_SCOTLAND_GA",0,E,3.14a,1.00a
+182.9,"Lumber City, Ga.|SOU_LUMBER_CITY_GA",1,E,3.35a,12.40a
+190.2,"Hazlehurst, Ga.|SOU_HAZLEHURST_GA",1,E,3.48a,12.28a
+196.3,"Graham, Ga.|SOU_GRAHAM_GA",0,E,3.58a,12.17a
+202.8,"Baxley, Ga.|SOU_BAXLEY_GA",1,E,4.16a,12.01a
+212.3,"Surrency, Ga.|SOU_SURRENCY_GA",0,E,f4.34a,f11.45p
+228.1,"Odum, Ga.|SOU_ODUM_GA",0,E,f4.53a,f11.28p
+237.4,"Jesup, Ga.|SOU_JESUP_GA",1,E,5.15a,11.10p
+332.3,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,7.30a,9.05p

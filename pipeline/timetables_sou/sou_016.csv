@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=24 dir=down days="daily" kind=passenger
+#train col=c1 num=25 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Columbus, Ga.|SOU_COLUMBUS_GA",1,E,8.00a,9.20p
+10.4,"Flat Rock, Ga.|SOU_FLAT_ROCK_GA",0,E,f8.30a,f8.49p
+13.6,"Midland, Ga.|SOU_MIDLAND_GA",0,E,f8.35a,8.43p
+18.1,"Ellerslie, Ga.|SOU_ELLERSLIE_GA",0,E,f8.43a,8.35p
+23.4,"Waverly Hall, Ga.|SOU_WAVERLY_HALL_GA",0,E,8.53a,8.25p
+27.8,"Oak Mountain, Ga.|SOU_OAK_MOUNTAIN_GA",0,E,f9.02a,f8.16p
+33.6,"Shiloh, Ga.|SOU_SHILOH_GA",0,E,9.11a,8.06p
+37.6,"Nebula, Ga.|SOU_NEBULA_GA",0,E,f9.18a,f7.59p
+42.0,"Warm Springs, Ga.|SOU_WARM_SPRINGS_GA",1,E,9.27a,7.51p
+46.2,"Raleigh, Ga.|SOU_RALEIGH_GA",0,E,f9.34a,f7.43p
+51.0,"Woodbury, Ga.|SOU_WOODBURY_GA",1,E,9.44a,7.35p
+56.4,"Molena, Ga.|SOU_MOLENA_GA",0,E,9.54a,7.26p
+59.1,"Neal, Ga.|SOU_NEAL_GA",0,E,f9.59a,f7.21p
+63.5,"Concord, Ga.|SOU_CONCORD_GA",0,E,10.10a,7.14p
+67.0,"Jolly, Ga.|SOU_JOLLY_GA",0,E,f10.15a,f7.08p
+71.7,"Williamson, Ga.|SOU_WILLIAMSON_GA",1,E,10.26a,7.00p
+73.7,"Rover, Ga.|SOU_ROVER_GA",0,E,f10.32a,f6.53p
+79.4,"Griffin, Ga.|SOU_GRIFFIN_GA",1,E,10.44a,6.44p
+80.4,"Experiment, Ga.|SOU_EXPERIMENT_GA",0,E,f10.46a,f6.37p
+86.7,"Towalaga, Ga.|SOU_TOWALAGA_GA",0,E,f10.57a,f6.26p
+90.2,"Luella, Ga.|SOU_LUELLA_GA",0,E,f11.03a,f6.19p
+93.7,"Greenwood, Ga.|SOU_GREENWOOD_GA",0,E,f11.09a,f6.13p
+97.7,"McDonough, Ga.|SOU_MCDONOUGH_GA",1,E,11.16a,6.07p
+101.7,"Flippen, Ga.|SOU_FLIPPEN_GA",0,E,f11.22a,f6.01p
+107.2,"Stockbridge, Ga.|SOU_STOCKBRIDGE_GA",0,E,11.33a,5.53p
+111.3,"Rex, Ga.|SOU_REX_GA",0,E,11.38a,
+113.1,"Ellenwood, Ga.|SOU_ELLENWOOD_GA",0,E,f11.43a,f5.41p
+119.8,"Constitution, Ga.|SOU_CONSTITUTION_GA",0,E,f11.53a,f5.31p
+122.9,"Roseland, Ga.|SOU_ROSELAND_GA",0,E,f11.58a,f5.26p
+126.0,"Atlanta, Ga.|CGA_ATLANTA_GA",1,E,12.10p,5.15p

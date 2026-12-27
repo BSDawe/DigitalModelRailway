@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=mixed
+#train col=c1 num=2 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Anderson, S.C.|SOU_ANDERSON_SC",1,E,10.30a,2.50p
+7.1,"Denver, S.C.|SOU_DENVER_SC",0,E,f10.46a,f2.32p
+9.2,"Sandy Springs, S.C.|SOU_SANDY_SPRINGS_SC",0,E,f10.50a,f2.28p
+10.2,"La France, S.C.|SOU_LA_FRANCE_SC",0,E,f10.53a,f2.25p
+12.7,"Pendleton, S.C.|SOU_PENDLETON_SC",1,E,10.58a,2.20p
+16.5,"Cherry's Crossing, S.C.|SOU_CHERRYS_CROSSING_SC",0,E,f11.06a,f2.12p
+18.3,"Adams Crossing, S.C.|SOU_ADAMS_CROSSING_SC",0,E,f11.10a,f2.08p
+24.3,"Seneca, S.C.|SOU_SENECA_SC",1,E,11.23a,1.55p
+32.2,"West Union, S.C.|SOU_WEST_UNION_SC",0,E,11.43a,1.35p
+34.0,"Walhalla, S.C.|SOU_WALHALLA_SC",1,E,11.48a,1.30p

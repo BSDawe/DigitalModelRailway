@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger
+#train col=c1 num=18 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Columbia, S.C.|SOU_COLUMBIA_SC",1,E,7.50p,8.30a
+12.4,"Montgomery, S.C.|SOU_MONTGOMERY_SC",0,E,f8.18p,f8.11a
+21.7,"Wallaceville, S.C.|SOU_WALLACEVILLE_SC",0,E,f8.35p,f8.00a
+26.2,"Alston, S.C.|SOU_ALSTON_SC",0,E,8.43p,7.55a
+26.6,"Peak, S.C.|SOU_PEAK_SC",0,E,8.46p,7.46a
+32.6,"Pomaria, S.C.|SOU_POMARIA_SC",0,E,8.56p,7.35a
+40.9,"Prosperity, S.C.|SOU_PROSPERITY_SC",0,E,9.13p,7.23a
+47.9,"Newberry, S.C.|SOU_NEWBERRY_SC",1,E,9.31p,7.10a
+49.3,"Helena, S.C.|SOU_HELENA_SC",0,E,f9.35p,f6.55a
+55.5,"Silver Street, S.C.|SOU_SILVER_STREET_SC",0,E,9.46p,6.45a
+66.0,"Chappell, S.C.|SOU_CHAPPELL_SC",0,E,10.08p,6.27a
+70.8,"Dyson, S.C.|SOU_DYSON_SC",0,E,f10.18p,f6.15a
+76.4,"Ninety-six, S.C.|SOU_NINETY_SIX_SC",1,E,10.30p,6.05a
+85.5,"Greenwood, S.C.|SOU_GREENWOOD_SC",1,E,11.02p,5.45a
+89.7,"Cothran, S.C.|SOU_COTHRAN_SC",0,E,f11.12p,f5.23a
+95.3,"Hodges, S.C.|SOU_HODGES_SC",0,E,11.20p,5.15a
+101.1,"Shoals Junction, S.C.|SOU_SHOALS_JUNCTION_SC",0,E,11.31p,5.05a
+104.1,"Donalds, S.C.|SOU_DONALDS_SC",0,E,11.36p,4.52a
+109.8,"Honea Path, S.C.|SOU_HONEA_PATH_SC",0,E,11.47p,4.42a
+118.2,"Belton, S.C.|SOU_BELTON_SC",1,E,12.05a,4.27a
+125.6,"Williamston, S.C.|SOU_WILLIAMSTON_SC",1,E,12.17a,4.10a
+127.7,"Pelzer, S.C.|SOU_PELZER_SC",0,E,12.23a,4.05a
+133.2,"Piedmont, S.C.|SOU_PIEDMONT_SC",0,E,12.40a,3.55a
+145.0,"Greenville, S.C.|SOU_GREENVILLE_SC",1,E,1.30a,3.30a

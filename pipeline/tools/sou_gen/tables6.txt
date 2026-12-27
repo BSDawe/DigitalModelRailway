@@ -1,0 +1,21 @@
+# Page 526, subsidiaries under their own names: the Danville & Western (August 1, 1942) and the Blue Ridge (April, 1948), all mixed trains. The Yadkin Railroad is freight service only; the Carolina & Northwestern has no trains (Queen City Coach buses).
+= T126 Danville - Leaksville Junction - Fieldale (Danville & Western Railway)
+0 Danville (Va.);19.8 Leaksville Junction;30.3 Axton;43.1 Martinsville;47.2 Koehler;48.4 Fieldale
+> t126w
+M3 S a: @Danville (Va.) 7.15 8.00/9.18 9.54 10.45 11.05 11.10
+> t126e up
+M4 S a: @Danville (Va.) 2.30 1.27/1.40 12.57 12.22 11.55 11.40
+= T126b Leaksville Junction - Leaksville (Danville & Western Railway)
+0 Leaksville Junction;2.5 Draper;6.1 Spray;7.3 Leaksville
+> t126s_b
+M5 S a: @Leaksville Junction 8.05 8.10 8.20 8.25
+> t126n_b up
+M6 S a: @Leaksville Junction 9.03 8.53 8.43 8.35
+= T127 Belton - Anderson - Walhalla (Blue Ridge Railway)
+0 Belton;8.8 Toxaway;10.2 Anderson (S.C.);12.0 West Anderson;17.3 Denver (S.C.);19.4 Sandy Springs;20.4 La France;22.9 Pendleton;26.7 Cherry's Crossing;28.5 Adams Crossing;33.8 Jordania;34.5 Seneca;42.4 West Union;44.2 Walhalla
+> t127w
+M63 S a: @Belton 7.00 - 7.25
+M1 D a: @Anderson (S.C.) 10.30 - f10.46 f10.50 f10.53 10.58 f11.06 f11.10 - 11.23 11.43 11.48
+> t127e up
+M62 S p: @Belton 1.55 - 1.30
+M2 D p: @Anderson (S.C.) 2.50 - f2.32 f2.28 f2.25 2.20 f2.12 f2.08 - 1.55 1.35 1.30

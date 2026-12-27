@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=115 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+#train col=c1 num=116 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Attalla, Ala.|SOU_ATTALLA_AL",1,E,6.45a,4.15p
+2.9,"Alabama City, Ala.|SOU_ALABAMA_CITY_AL",0,E,f6.55a,f3.50p
+5.6,"Gadsden, Ala.|SOU_GADSDEN_AL",1,E,7.05a,3.40p
+9.9,"Anderson, Ala.|SOU_ANDERSON_AL",0,E,f7.15a,f3.31p
+13.3,"Turkeytown, Ala.|SOU_TURKEYTOWN_AL",0,E,f7.22a,f3.24p
+16.7,"Murray Cross, Ala.|SOU_MURRAY_CROSS_AL",0,E,f7.30a,f3.16p
+19.1,"Slackland, Ala.|SOU_SLACKLAND_AL",0,E,f7.37a,f3.09p
+22.2,"Mackey, Ala.|SOU_MACKEY_AL",0,E,f7.44a,f3.02p
+23.2,"Leesburg, Ala.|SOU_LEESBURG_AL",0,E,7.50a,f2.59p
+26.1,"Richardson, Ala.|SOU_RICHARDSON_AL",0,E,f7.57a,f2.53p
+28.9,"Round Mountain, Ala.|SOU_ROUND_MOUNTAIN_AL",0,E,f8.01a,f2.46p
+33.8,"Cedar Bluff, Ala.|SOU_CEDAR_BLUFF_AL",1,E,8.20a,2.35p
+38.3,"Lawrence, Ala.|SOU_LAWRENCE_AL",0,E,f8.32a,f2.20p
+40.6,"Farill, Ala.|SOU_FARILL_AL",0,E,f8.38a,f2.12p
+43.3,"Early, Ga.|SOU_EARLY_GA",0,E,f8.45a,f2.06p
+45.6,"Mt. Hope, Ga.|SOU_MT_HOPE_GA",0,E,f8.50a,f2.00p
+48.4,"Coosa, Ga.|SOU_COOSA_GA",0,E,f9.05a,f1.52p
+51.2,"Oreburg, Ga.|SOU_OREBURG_GA",0,E,f9.12a,f1.42p
+52.6,"Robinson, Ga.|SOU_ROBINSON_GA",0,E,f9.16a,f1.39p
+55.5,"Huffaker, Ga.|SOU_HUFFAKER_GA",0,E,f9.23a,f1.32p
+58.3,"Fairbanks, Ga.|SOU_FAIRBANKS_GA",0,E,f9.30a,f1.25p
+61.6,"Forrestville, Ga.|SOU_FORRESTVILLE_GA",0,E,f9.45a,f1.15p
+63.3,"Rome, Ga.|SOU_ROME_GA",1,E,9.55a,1.05p

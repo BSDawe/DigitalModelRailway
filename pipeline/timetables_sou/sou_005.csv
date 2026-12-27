@@ -1,0 +1,73 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="daily" kind=passenger name="The Tennessean"
+#train col=c1 num=46 dir=up days="daily" kind=passenger name="The Tennessean"
+#train col=c2 num=35 dir=down days="daily" kind=passenger
+#train col=c3 num=36 dir=up days="daily" kind=passenger
+#train col=c4 num=7 dir=down days="daily" kind=passenger
+#train col=c5 num=8 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Bristol, Va.|NW_BRISTOL_VA",1,E,6.20p,10.40a,,,,
+24.8,"Johnson City, Tenn.|SOU_JOHNSON_CITY_TN",1,E,7.00p,9.52a,,,,
+33.1,"Jonesboro, Tenn.|SOU_JONESBORO_TN",1,E,7.14p,9.37a,,,,
+56.7,"Greeneville, Tenn.|SOU_GREENEVILLE_TN",1,E,7.49p,9.06a,,,,
+71.4,"Mohawk, Tenn.|SOU_MOHAWK_TN",0,E,,,,,,
+75.7,"Bulls Gap, Tenn.|SOU_BULLS_GAP_TN",1,E,,,,,,
+79.0,"Whitesburg, Tenn.|SOU_WHITESBURG_TN",0,E,,,,,,
+89.0,"Morristown, Tenn.|SOU_MORRISTOWN_TN",1,E,8.36p,8.20a,,,,
+130.8,"Knoxville, Tenn.|SOU_KNOXVILLE_TN",1,E,ar 9.30p / lv 9.45p,ar 7.10a / lv 7.25a,,,,
+154.1,"Lenoir City, Tenn.|SOU_LENOIR_CITY_TN",1,E,10.18p,6.37a,,,,
+159.7,"Loudon, Tenn.|SOU_LOUDON_TN",1,E,10.30p,6.26a,,,,
+172.1,"Sweetwater, Tenn.|SOU_SWEETWATER_TN",1,E,10.46p,6.11a,,,,
+186.0,"Athens, Tenn.|SOU_ATHENS_TN",1,E,11.05p,5.53a,,,,
+212.8,"Cleveland, Tenn.|SOU_CLEVELAND_TN",1,E,11.38p,5.21a,,,,
+241.7,"Chattanooga, Tenn.|SOU_CHATTANOOGA_TN",1,E,ar 12.30a / lv 12.50a,ar 4.10a / lv 4.35a,8.45a,7.25p,5.15p,11.50a
+280.1,"Stevenson, Ala.|SOU_STEVENSON_AL",1,E,2.00a,3.00a,9.55a,6.10p,6.25p,10.30a
+286.6,"Fackler, Ala.|SOU_FACKLER_AL",0,E,,,f10.03a,f5.55p,f6.34p,10.18a
+292.4,"Hollywood, Ala.|SOU_HOLLYWOOD_AL",0,E,,,f10.10a,f5.45p,f6.42p,10.10a
+297.7,"Scottsboro, Ala.|SOU_SCOTTSBORO_AL",1,E,2.21a,2.38a,10.23a,5.30p,6.50p,10.00a
+303.2,"Larkinsville, Ala.|SOU_LARKINSVILLE_AL",0,E,,,f10.33a,f5.23p,f6.59p,9.53a
+307.3,"Limrock, Ala.|SOU_LIMROCK_AL",0,E,,,f10.38a,f5.17p,f7.05p,9.48a
+313.5,"Woodville, Ala.|SOU_WOODVILLE_AL",0,E,,,f10.46a,f5.08p,f7.13p,9.40a
+318.2,"Paint Rock, Ala.|SOU_PAINT_ROCK_AL",0,E,,,10.54a,5.00p,7.20p,9.33a
+322.4,"Gurley, Ala.|SOU_GURLEY_AL",0,E,,,11.00a,4.53p,f7.29p,9.27a
+327.7,"Brownsboro, Ala.|SOU_BROWNSBORO_AL",0,E,,,f11.07a,f4.46p,f7.36p,9.21a
+334.4,"Chase, Ala.|SOU_CHASE_AL",0,E,,,f11.19a,f4.37p,f7.45p,9.13a
+339.0,"Huntsville, Ala.|SOU_HUNTSVILLE_AL",1,E,3.20a,1.45a,11.40a,4.25p,8.05p,9.05a
+344.1,"Elko, Ala.|SOU_ELKO_AL",0,E,,,,,f8.13p,f8.46a
+348.8,"Madison, Ala.|SOU_MADISON_AL",0,E,,,11.55a,3.57p,8.19p,8.40a
+354.3,"Greenbrier, Ala.|SOU_GREENBRIER_AL",0,E,,,f12.02p,f3.48p,f8.26p,f8.33a
+356.4,"Belle Mina, Ala.|SOU_BELLE_MINA_AL",0,E,,,f12.06p,f3.44p,f8.30p,8.29a
+363.4,"Decatur, Ala.|SOU_DECATUR_AL",1,E,4.05a,1.10a,12.30p,3.25p,8.53p,8.15a
+369.5,"Trinity, Ala.|SOU_TRINITY_AL",0,E,,,f12.39p,f3.01p,f9.02p,7.54a
+375.9,"Hillsboro, Ala.|SOU_HILLSBORO_AL",0,E,,,f12.47p,f2.53p,f9.10p,7.47a
+379.6,"Wheeler, Ala.|SOU_WHEELER_AL",0,E,,,f12.52p,f2.46p,f9.15p,7.42a
+383.0,"Courtland, Ala.|SOU_COURTLAND_AL",0,E,,,12.58p,2.40p,9.21p,7.37a
+388.7,"Town Creek, Ala.|SOU_TOWN_CREEK_AL",0,E,,,1.06p,2.30p,9.29p,7.27a
+396.0,"Leighton, Ala.|SOU_LEIGHTON_AL",0,E,,,1.15p,2.20p,9.39p,7.16a
+407.5,"Sheffield, Ala.|SOU_SHEFFIELD_AL",1,E,ar 5.05a / lv 5.15a,ar 12.05a / lv 12.15a,ar 1.35p / lv 1.45p,ar 1.45p / lv 2.00p,ar 10.00p / lv 10.05p,ar 6.54a / lv 7.00a
+409.5,"Tuscumbia, Ala.|SOU_TUSCUMBIA_AL",1,E,5.23a,11.57p,2.03p,1.32p,10.11p,6.47a
+421.0,"Barton, Ala.|SOU_BARTON_AL",0,E,,,f2.20p,f1.08p,,
+425.8,"Cherokee, Ala.|SOU_CHEROKEE_AL",1,E,,,2.29p,1.01p,,
+431.2,"Margerum, Ala.|SOU_MARGERUM_AL",0,E,,,2.38p,12.52p,,
+439.6,"Iuka, Miss.|SOU_IUKA_MS",1,E,5.58a,11.19p,2.51p,12.36p,,
+447.2,"Burnsville, Miss.|SOU_BURNSVILLE_MS",0,E,,,3.02p,12.26p,,
+453.8,"Glens, Miss.|SOU_GLENS_MS",0,E,,,f3.10p,f12.15p,,
+461.9,"Corinth, Miss.|SOU_CORINTH_MS",1,E,6.31a,10.50p,3.35p,12.03p,,
+467.3,"Wenasoga, Tenn.|SOU_WENASOGA_TN",0,E,,,f3.45p,f11.38a,,
+471.1,"Chewalla, Tenn.|SOU_CHEWALLA_TN",0,E,,,3.51p,11.32a,,
+474.7,"Cypress, Tenn.|SOU_CYPRESS_TN",0,E,,,f3.57p,f11.26a,,
+480.6,"Pocahontas, Tenn.|SOU_POCAHONTAS_TN",0,E,,,4.07p,11.19a,,
+485.7,"Middleton, Tenn.|SOU_MIDDLETON_TN",1,E,7.00a,10.10p,4.17p,11.10a,,
+490.8,"Rogers Spring, Tenn.|SOU_ROGERS_SPRING_TN",0,E,,,f4.27p,f11.01a,,
+497.3,"Saulsbury, Tenn.|SOU_SAULSBURY_TN",0,E,,,4.37p,10.52a,,
+503.0,"Grand Junction, Tenn.|SOU_GRAND_JUNCTION_TN",1,E,7.23a,9.50p,4.49p,10.42a,,
+506.0,"La Grange, Tenn.|SOU_LA_GRANGE_TN",0,E,,,f4.55p,f10.34a,,
+515.9,"Moscow, Tenn.|SOU_MOSCOW_TN",0,E,,,5.10p,10.19a,,
+523.9,"Rossville, Tenn.|SOU_ROSSVILLE_TN",0,E,,,5.22p,10.06a,,
+531.0,"Collierville, Tenn.|SOU_COLLIERVILLE_TN",1,E,,,5.33p,9.55a,,
+534.5,"Bailey, Tenn.|SOU_BAILEY_TN",0,E,,,f5.40p,f9.47a,,
+540.3,"Germantown, Tenn.|SOU_GERMANTOWN_TN",0,E,,,5.52p,9.37a,,
+545.7,"White, Tenn.|SOU_WHITE_TN",0,E,,,f5.59p,f9.27a,,
+548.1,"Normal, Tenn.|SOU_NORMAL_TN",0,E,,,6.03p,9.22a,,
+549.4,"Buntyn, Tenn.|SOU_BUNTYN_TN",0,E,8.19a,8.58p,6.07p,9.18a,,
+555.4,"Memphis, Tenn.|SSW_MEMPHIS_UNION_STATION_TN",1,E,8.45a,8.40p,6.35p,9.00a,,

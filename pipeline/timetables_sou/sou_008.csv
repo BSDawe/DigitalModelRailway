@@ -1,0 +1,72 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=22 dir=down days="daily" kind=passenger name="Carolina Special"
+#train col=c1 num=21 dir=up days="daily" kind=passenger name="Carolina Special"
+#train col=c2 num=14 dir=down days="daily" kind=passenger
+#train col=c3 num=112 dir=down days="daily" kind=passenger
+#train col=c4 num=13 dir=up days="daily" kind=passenger
+#train col=c5 num=111 dir=up days="daily" kind=passenger
+#train col=c6 num=8 dir=down days="daily" kind=passenger
+#train col=c7 num=5 dir=up days="daily" kind=passenger
+#train col=c8 num=1 dir=up days="daily" kind=passenger
+#train col=c9 num=10 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Asheville, N.C.|SOU_ASHEVILLE_NC",1,E,11.25a,5.00p,,,,,,,,
+2.0,"Biltmore, N.C.|SOU_BILTMORE_NC",1,E,11.32a,4.48p,,,,,,,,
+6.7,"Azalea, N.C.|SOU_AZALEA_NC",0,E,11.42a,4.40p,,,,,,,,
+11.2,"Swannanoa, N.C.|SOU_SWANNANOA_NC",0,E,11.50a,4.30p,,,,,,,,
+15.9,"Black Mountain, N.C.|SOU_BLACK_MOUNTAIN_NC",1,E,12.00p,4.20p,,,,,,,,
+17.8,"Ridgecrest, N.C.|SOU_RIDGECREST_NC",0,E,f12.05p,4.12p,,,,,,,,
+29.9,"Old Fort, N.C.|SOU_OLD_FORT_NC",1,E,12.32p,3.40p,,,,,,,,
+41.3,"Marion, N.C.|SOU_MARION_NC",1,E,12.49p,3.15p,,,,,,,,
+43.2,"Clinchcross, N.C.|SOU_CLINCHCROSS_NC",0,E,f12.55p,3.10p,,,,,,,,
+46.7,"Nebo, N.C.|SOU_NEBO_NC",0,E,,3.05p,,,,,,,,
+56.5,"Glen Alpine, N.C.|SOU_GLEN_ALPINE_NC",0,E,1.15p,2.50p,,,,,,,,
+62.5,"Morganton, N.C.|SOU_MORGANTON_NC",1,E,1.25p,2.40p,,,,,,,,
+67.0,"Drexel, N.C.|SOU_DREXEL_NC",0,E,1.35p,2.33p,,,,,,,,
+69.5,"Valdese, N.C.|SOU_VALDESE_NC",0,E,1.42p,2.28p,,,,,,,,
+73.1,"Connelly Springs, N.C.|SOU_CONNELLY_SPRINGS_NC",0,E,1.50p,2.20p,,,,,,,,
+79.0,"Hildebran, N.C.|SOU_HILDEBRAN_NC",0,E,f2.05p,f2.05p,,,,,,,,
+83.4,"Hickory, N.C.|SOU_HICKORY_NC",1,E,2.15p,1.57p,,,,,,,,
+91.1,"Conover, N.C.|SOU_CONOVER_NC",0,E,f2.30p,1.43p,,,,,,,,
+92.8,"Newton, N.C.|SOU_NEWTON_NC",1,E,2.34p,1.40p,,,,,,,,
+102.6,"Catawba, N.C.|SOU_CATAWBA_NC",0,E,2.52p,f1.28p,,,,,,,,
+115.4,"Statesville, N.C.|SOU_STATESVILLE_NC",1,E,3.12p,1.08p,,,,,,,,
+127.6,"Cleveland, N.C.|SOU_CLEVELAND_NC",0,E,3.30p,12.53p,,,,,,,,
+129.6,"Barber, N.C.|SOU_BARBER_NC",0,E,ar 3.35p / lv 3.45p,ar 12.40p / lv 12.50p,,,,,,,,
+134.8,"Woodleaf, N.C.|SOU_WOODLEAF_NC",0,E,3.54p,f12.15p,,,,,,,,
+137.7,"Cooleemee Junction, N.C.|SOU_COOLEEMEE_JUNCTION_NC",0,E,4.00p,12.05p,,,,,,,,
+142.8,"Mocksville, N.C.|SOU_MOCKSVILLE_NC",1,E,4.12p,11.52a,,,,,,,,
+148.5,"Cornatzer, N.C.|SOU_CORNATZER_NC",0,E,f4.21p,f11.41a,,,,,,,,
+153.0,"Advance, N.C.|SOU_ADVANCE_NC",0,E,f4.31p,f11.33a,,,,,,,,
+157.2,"Clemmons, N.C.|SOU_CLEMMONS_NC",0,E,4.40p,11.26a,,,,,,,,
+166.1,"Hanes, N.C.|SOU_HANES_NC",0,E,f4.52p,f11.12a,,,,,,,,
+169.5,"Winston-Salem, N.C.|NW_WINSTON_SALEM_NC",1,E,ar 5.10p / lv 5.30p,ar 10.45a / lv 11.00a,,,,,10.15p,10.30p,7.55a,8.45a
+180.5,"Kernersville, N.C.|SOU_KERNERSVILLE_NC",1,E,5.44p,10.28a,,,,,10.29p,10.13p,7.34a,8.59a
+188.2,"Friendship, N.C.|SOU_FRIENDSHIP_NC",0,E,f5.54p,f10.17a,,,,,f10.40p,f10.02p,f7.23a,f9.10a
+191.5,"Guilford College, N.C.|SOU_GUILFORD_COLLEGE_NC",0,E,5.59p,f10.12a,,,,,f10.45p,f9.57p,f7.17a,9.15a
+193.7,"Terra Cotta, N.C.|SOU_TERRA_COTTA_NC",0,E,f6.04p,f10.08a,,,,,,f9.53p,f7.12a,f9.20a
+194.9,"Pomona, N.C.|SOU_POMONA_NC",0,E,,,,,,,,f9.50p,f7.10a,f9.22a
+197.9,"Greensboro, N.C.|SOU_GREENSBORO_NC",1,E,ar 6.15p / lv 7.00p,ar 9.25a / lv 10.00a,5.55a,1.20a,9.15p,1.15a,11.00p,9.45p,7.05a,9.30a
+205.9,"McLeansville, N.C.|SOU_MCLEANSVILLE_NC",0,E,,f9.02a,f6.08a,,f8.53p,,,,,
+212.6,"Gibsonville, N.C.|SOU_GIBSONVILLE_NC",0,E,f7.21p,8.52a,6.17a,1.42a,f8.44p,,,,,
+214.6,"Elon College, N.C.|SOU_ELON_COLLEGE_NC",0,E,f7.25p,8.45a,6.22a,f1.45a,8.39p,,,,,
+219.3,"Burlington, N.C.|SOU_BURLINGTON_NC",1,E,7.35p,8.37a,6.40a,2.03a,8.30p,12.43a,,,,
+221.0,"Graham, N.C.|SOU_GRAHAM_NC",1,E,f7.38p,8.23a,6.45a,2.07a,8.15p,,,,,
+223.7,"Haw River, N.C.|SOU_HAW_RIVER_NC",0,E,f7.48p,8.18a,6.50a,2.12a,f8.08p,,,,,
+229.6,"Mebane, N.C.|SOU_MEBANE_NC",0,E,f8.00p,8.10a,7.00a,2.23a,8.00p,12.27a,,,,
+234.9,"Efland, N.C.|SOU_EFLAND_NC",0,E,f8.07p,,f7.08a,,f7.47p,,,,,
+238.8,"Hillsboro, N.C.|SOU_HILLSBORO_NC",1,E,f8.12p,7.55a,7.13a,2.35a,7.40p,,,,,
+244.3,"Glenn, N.C.|SOU_GLENN_NC",0,E,,,f7.22a,,f7.29p,,,,,
+252.9,"Durham, N.C.|NW_DURHAM_NC",1,E,8.50p,7.35a,7.55a,3.15a,7.15p,11.55p,,,,
+266.6,"Morrisville, N.C.|SOU_MORRISVILLE_NC",0,E,,,f8.20a,3.38a,f6.35p,,,,,
+270.7,"Cary, N.C.|SOU_CARY_NC",0,E,f9.19p,6.52a,8.29a,f3.44a,6.29p,,,,,
+279.1,"Raleigh, N.C.|SOU_RALEIGH_NC",1,E,ar 9.36p / lv 9.56p,ar 6.18a / lv 6.40a,ar 8.40a / lv 9.00a,ar 3.55a / lv 4.20a,ar 5.50p / lv 6.15p,ar 10.45p / lv 11.05p,,,,
+284.8,"Garner, N.C.|SOU_GARNER_NC",0,E,f10.07p,6.09a,f9.10a,f4.30a,5.40p,f10.20p,,,,
+288.0,"Auburn, N.C.|SOU_AUBURN_NC",0,E,,,,f4.35a,,,,,,
+294.0,"Clayton, N.C.|SOU_CLAYTON_NC",1,E,f10.23p,5.57a,9.23a,4.42a,5.25p,10.07p,,,,
+301.6,"Wilson Mills, N.C.|SOU_WILSON_MILLS_NC",0,E,f10.35p,f5.47a,f9.35a,f4.53a,f5.12p,f9.55p,,,,
+307.1,"Selma, N.C.|SOU_SELMA_NC",1,E,10.52p,5.40a,9.55a,5.15a,5.05p,9.48p,,,,
+309.8,"Pine Level, N.C.|SOU_PINE_LEVEL_NC",0,E,f11.12p,f5.25a,f10.05a,f5.25a,f4.43p,f9.28p,,,,
+315.6,"Princeton, N.C.|SOU_PRINCETON_NC",0,E,f11.25p,f5.18a,10.15a,f5.35a,4.35p,f9.18p,,,,
+321.6,"Rose, N.C.|SOU_ROSE_NC",0,E,f11.34p,,f10.25a,,f4.25p,,,,,
+327.1,"Goldsboro, N.C.|SOU_GOLDSBORO_NC",1,E,11.46p,5.00a,10.45a,6.00a,4.15p,9.00p,,,,

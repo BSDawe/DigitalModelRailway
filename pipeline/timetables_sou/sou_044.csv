@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=102 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Knoxville, Tenn.|SOU_KNOXVILLE_TN",1,E,8.00a,2.30p
+16.0,"Maryville, Tenn.|SOU_MARYVILLE_TN",1,E,9.00a,1.10p

@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=16 dir=up days="daily" kind=passenger
+#train col=c2 num=15 dir=down days="daily" kind=mixed
+#train col=c3 num=12 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,5.00p,11.30a,8.15a,8.30p
+2.4,"North Birmingham, Ala.|SOU_NORTH_BIRMINGHAM_AL",0,E,5.10p,11.15a,8.30a,8.15p
+8.4,"Coalburg, Ala.|SOU_COALBURG_AL",0,E,f5.26p,f11.02a,f8.48a,f7.49p
+13.4,"Brookside, Ala.|SOU_BROOKSIDE_AL",0,E,f5.40p,f10.49a,f9.04a,f7.36p
+15.2,"Jefferson, Ala.|SOU_JEFFERSON_AL",0,E,f5.45p,f10.44a,f9.10a,f7.31p
+20.4,"Littleton, Ala.|SOU_LITTLETON_AL",0,E,f5.57p,f10.33a,f9.25a,f7.16p
+23.5,"Bryan, Ala.|SOU_BRYAN_AL",0,E,f6.04p,f10.27a,f9.33a,f7.06p
+26.5,"Burnwell, Ala.|SOU_BURNWELL_AL",0,E,f6.12p,f10.21a,f9.40a,f6.57p
+34.0,"Cordova, Ala.|SOU_CORDOVA_AL",0,E,6.32p,10.03a,10.03a,6.32p
+38.6,"America Junction, Ala.|SOU_AMERICA_JUNCTION_AL",0,E,f6.40p,f9.55a,f10.15a,f6.20p
+40.7,"Parrish, Ala.|SOU_PARRISH_AL",1,E,6.45p,9.50a,10.30a,6.05p
+47.4,"Oakman, Ala.|SOU_OAKMAN_AL",1,E,f7.04p,f9.24a,f10.50a,f5.44p
+53.7,"Corona, Ala.|SOU_CORONA_AL",1,E,f7.17p,f9.13a,f11.10a,f5.30p
+64.0,"Berry, Ala.|SOU_BERRY_AL",0,E,f7.40p,f8.53a,f11.38a,f5.05p
+69.2,"Bankston, Ala.|SOU_BANKSTON_AL",0,E,f7.50p,f8.45a,f11.50a,f4.52p
+79.9,"Fayette, Ala.|SOU_FAYETTE_AL",1,E,8.08p,8.25a,12.16p,4.20p
+83.7,"Covin, Ala.|SOU_COVIN_AL",0,E,f8.23p,f8.14a,f12.35p,f4.09p
+93.0,"Kennedy, Ala.|SOU_KENNEDY_AL",0,E,f8.39p,f8.00a,f12.57p,f3.48p
+98.4,"Millport, Ala.|SOU_MILLPORT_AL",0,E,f8.50p,f7.50a,f1.10p,f3.34p
+103.0,"Fernbank, Ala.|SOU_FERNBANK_AL",0,E,f8.59p,f7.42a,f1.20p,f3.25p
+112.9,"Steens, Miss.|SOU_STEENS_MS",0,E,f9.17p,f7.23a,f1.43p,f3.04p
+122.0,"Columbus, Miss.|SOU_COLUMBUS_MS",1,E,9.45p,7.00a,2.15p,2.30p

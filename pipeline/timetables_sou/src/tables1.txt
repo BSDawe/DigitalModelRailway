@@ -1,0 +1,714 @@
+# written by tools/sou_gen/gen.py
+
+@table t01w T1 Washington - Atlanta
+@cols 41 29 39 47 31 37 17 35 45 135 33 11
+@days daily daily daily daily daily daily daily daily daily daily daily daily
+@start 11.55p 11.35p 10.45p 8.50p 6.35p 6.25p 4.50p 1.40p 8.35a 7.50a 2.15a 8.32a
+@name 41 The Pelican
+@name 29 The Peach Queen
+@name 47 The Southerner
+@name 31 Aiken-Augusta Special
+@name 37 The Crescent
+@name 17 Birmingham Special
+@name 45 The Tennessean
+@name 33 Piedmont Limited
+@section A E
+0.0 | Washington | 11.55 11.35 10.45 8.50 6.35 6.25 4.50 1.40 8.35 7.50 2.15 .
+8.2 | Alexandria | 12.13 11.53 11.03 9.08 6.53 6.43 5.08 1.58 8.53 8.12 2.33 .
+9.6 | Seminary | - - - - - - - - - - - .
+13.5 | Edsall | - - - - - - - - - f8.22 - .
+15.1 | Springfield (Va.) | - - - - - - - - - f8.26 - .
+18.0 | Ravensworth | - - - - - - - - - f8.30 - .
+19.9 | Burke | - - - - - - - - - f8.33 - .
+22.1 | Sideburn | - - - - - - - - - f8.37 - .
+23.3 | Fairfax | - - - - - - - - - f8.42 - .
+26.8 | Clifton (Va.) | - - - - - - - - - f8.47 - .
+32.6 | Manassas | - - - - - - - 2.39 - 8.59 - .
+36.6 | Bristow | - - - - - - - - - f9.05 - .
+39.4 | Nokesville | - - - - - - - - - 9.10 - .
+44.0 | Catlett | - - - - - - - - - 9.17 - .
+46.3 | Calverton | - y12.49 - - - - - 2.57 - 9.29 - .
+50.0 | Midland | - - - - - - - - - f9.34 - .
+52.8 | Bealeton | - - - - - - - - - 9.38 - .
+56.3 | Remington | - - - - - - - - - 9.45 - .
+61.5 | Brandy | - - - - - - - - - 10.02 - .
+64.4 | Inlet | - - - - - - - - - f10.08 - .
+67.4 | Culpeper | - f1.11 - - 8.13 - - 3.23 - 10.18 - .
+71.9 | Winston | - - - - - - - - - f10.25 - .
+74.4 | Mitchell | - - - - - - - - - f10.30 - .
+79.1 | Rapidan | - - - - - - - - - 10.38 - .
+84.7 | Orange | - - - - 8.38 - 6.44 3.50 10.30 10.55 - .
+88.8 | Montpelier | - - - - - - - - - f11.01 - .
+91.5 | Somerset (Va.) | - - - - - - - - - 11.06 - .
+95.8 | Barboursville | - - - - - - - - - 11.17 - .
+99.2 | Burnley | - - - - - - - - - f11.22 - .
+101.7 | Gilbert (Va.) | - - - - - - - - - f11.26 - .
+105.7 | Proffit | - - - - - - - - - f11.31 - .
+109.4 | Rio | - - - - - - - - - - - .
+112.2 | Charlottesville | 2.37 2.17 1.29 11.03 9.18 p8.54 7.21 4.30 11.11 11.55 4.55 .
+119.2 | Arrowhead | - - - - - - - - - f12.08 - .
+120.5 | Red Hill | - - - - - - - - - f12.12 - .
+123.1 | North Garden | - - - - - - - x4.47 - 12.18 - .
+128.0 | Covesville | - - - - - - - x4.54 - 12.27 - .
+132.4 | Faber | - - - - - - - - - 12.35 - .
+134.8 | Rockfish | - - - - - - - x5.03 - 12.40 - .
+138.8 | Elma | - - - - - - - - - f12.48 - .
+142.1 | Shipman | - - - - - - - g5.14 - 12.55 - .
+146.7 | Arrington | - - - - - - - 5.21 - 1.04 - .
+149.9 | Tye River | - - - - - - - - - 1.09 - .
+153.0 | New Glasgow | - - - - - - - - - f1.16 - .
+158.0 | Amherst | - - - - - - - - - 1.25 - .
+160.0 | Sweet Briar | - - - - - - - g5.40 - f1.31 y5.59 .
+162.1 | Coolwell | - - - - - - - - - f1.36 - .
+165.1 | Monroe | 4.02 3.45 2.50 12.09 10.40 10.07 8.38 6.00 12.34 2.15 6.30 .
+172.5 | Lynchburg ar | 4.12 3.55 3.00 - 10.50 10.16 8.50 6.13 12.45 2.30 6.43 .
+172.5 | Lynchburg lv | . 4.02 3.08 12.20 10.55 10.25 . 6.20 . 3.00 6.53 .
+176.6 | Montview | . - - - - - . - . - - .
+186.8 | Evington | . - - - - - . - . f3.19 - .
+193.1 | Clarion | . - - - - - . - . f3.28 - .
+195.8 | Altavista | . - - - - - . 6.52 . 3.37 7.24 .
+208.3 | Gretna | . - - - - - . - . 3.59 - .
+213.3 | Whittle | . - - - - - . - . f4.05 - .
+218.2 | Chatham | . - - - - - . 7.24 . 4.15 f7.52 .
+235.8 | Danville (Va.) ar | . 5.15 4.20 1.26 12.10 11.33 . 7.45 . 4.40 8.15 .
+235.8 | Danville (Va.) lv | . 5.30 4.30 1.34 12.20 11.43 . 8.05 . 5.10 8.30 8.32
+241.1 | Stokesland | . - - - - - . - . - - -
+244.3 | Pelham | . - - - - - . - . f5.28 - f8.50
+250.7 | Ruffin | . - - - - - . - . - - -
+259.9 | Reidsville | . a6.08 5.04 - - - . f8.40 . 5.55 f9.03 9.14
+272.4 | Brown Summit | . - - - - - . - . f6.10 - f9.29
+284.1 | Greensboro ar | . 6.40 5.35 - 1.23 12.45 . 9.15 . 6.25 9.35 9.45
+284.1 | Greensboro lv | . 6.55 5.55 2.34 1.35 12.50 . 9.30 . 7.05 9.50 10.20
+299.2 | High Point | . 7.19 6.23 2.52 1.55 - . 9.50 . 7.42 10.10 10.52
+306.0 | Thomasville | . - 6.35 - - - . - . 7.57 - 11.07
+316.8 | Lexington (N.C.) | . - 6.50 - - - . 10.13 . 8.26 - 11.26
+323.0 | Linwood | . - - - - - . - . - - f11.35
+331.1 | Spencer | . - - - - - . - . - - 11.46
+333.7 | Salisbury ar | . 8.10 7.20 3.30 2.40 1.47 . 10.40 . 9.00 10.55 11.55
+333.7 | Salisbury lv | . 8.20 8.30 3.37 2.50 1.55 . 10.50 . 9.45 11.05 12.30
+343.1 | China Grove | . - f8.42 - - - . - . f9.58 - 12.42
+345.6 | Landis | . - f8.46 - - - . - . f10.02 - f12.46
+349.2 | Kannapolis | . f8.40 8.55 - - - . - . 10.09 - 12.54
+356.4 | Concord | . 8.52 9.10 - 3.22 - . 11.19 . 10.31 11.30 1.16
+377.7 | Charlotte ar | . 9.25 9.45 - 3.55 2.45 . 11.48 . 11.15 11.55 1.55
+377.7 | Charlotte lv | . 9.40 10.10 4.30 . 2.50 . 11.59 . 12.15 12.10 2.40
+389.1 | Belmont | . - 10.27 - . - . - . f12.29 - f2.55
+391.3 | Cramerton | . - f10.31 - . - . - . f12.32 - f3.00
+394.1 | Lowell | . - f10.38 - . - . - . f12.36 - f3.05
+399.3 | Gastonia | . 10.13 10.55 4.55 . 3.17 . 12.35 . 12.48 12.40 3.25
+406.0 | Bessemer City | . - 11.08 - . - . - . f1.05 - f3.37
+411.1 | King's Mountain | . - 11.15 - . - . - . f1.11 - f3.45
+418.9 | Grover | . - f11.28 - . - . - . f1.20 - f3.58
+423.9 | Blacksburg | . 10.42 11.45 - . - . - . 1.30 - 4.12
+432.4 | Gaffney | . - 11.59 - . - . f1.22 . 1.43 - 4.27
+438.4 | Thicketty | . - - - . - . - . - - -
+443.4 | Cowpens | . - f12.14 - . - . - . f2.00 - f4.44
+445.1 | Clifton | . - f12.17 - . - . - . - - f4.46
+446.1 | Converse | . - f12.19 - . - . - . - - f4.48
+448.3 | Zion Hill | . - - - . - . - . - - -
+452.6 | Spartanburg | . 11.30 12.50 6.00 . 4.25 . 2.05 . 2.45 2.02 5.35
+454.3 | Hayne | . - - - . - . - . - - -
+457.3 | Fair Forest | . - f1.03 - . - . - . - - f5.44
+463.0 | Wellford | . - f1.15 - . - . - . - - f5.52
+465.0 | Lyman | . - f1.20 - . - . - . - - 5.56
+466.2 | Duncan | . - f1.22 - . - . - . - - f6.00
+471.0 | Greer | . - 1.30 - . - . - . f3.19 - 6.13
+475.7 | Taylor | . - f1.39 - . - . - . - - f6.20
+484.1 | Greenville ar | . 12.15 1.55 6.45 . 5.10 . 3.00 . 3.45 2.50 6.30
+484.1 | Greenville lv | . 12.25 3.20 6.55 . 5.20 . 3.10 . 4.30 3.00 .
+495.8 | Easley | . d12.39 3.35 - . - . - . f4.48 - .
+502.7 | Liberty | . - 3.45 - . - . - . f4.57 - .
+506.6 | Norris | . - f3.50 - . - . - . - - .
+510.2 | Central | . - f3.55 - . - . - . f5.07 - .
+514.2 | Clemson | . 1.01 4.00 - . - . - . f5.12 - .
+522.7 | Seneca | . 1.14 4.15 - . - . 4.05 . 5.36 - .
+527.2 | Richland | . - f4.22 - . - . - . - - .
+531.6 | Westminster | . d1.25 4.30 - . - . - . f5.50 - .
+535.8 | Harbin | . - - - . - . - . - - .
+539.0 | Madison | . - f4.40 - . - . - . - - .
+541.5 | Tugalo | . - f4.45 - . - . - . - - .
+547.3 | Toccoa | . 1.45 5.00 - . - . - . 6.28 4.20 .
+552.2 | Ayersville | . - f5.07 - . - . - . - - .
+558.4 | Mount Airy | . - f5.15 - . - . - . f6.52 - .
+559.9 | Cornelia | . 2.08 5.25 - . - . - . 7.05 - .
+561.5 | Baldwin | . - f5.28 - . - . - . f7.08 - .
+564.0 | Alto | . - f5.32 - . - . - . 7.13 - .
+571.4 | Bellton | . - f5.41 - . - . - . - - .
+572.2 | Lula | . 2.24 5.46 - . - . - . 7.35 - .
+584.6 | Gainesville | . 2.43 6.09 - . 7.18 . 5.34 . 8.05 5.15 .
+590.3 | Oakwood | . - f6.18 - . - . - . f8.15 - .
+594.1 | Flowery Branch | . - 6.24 - . - . - . f8.20 - .
+600.9 | Buford | . f3.02 6.36 - . - . - . 8.35 - .
+607.0 | Suwanee | . - f6.45 - . - . - . 8.45 - .
+612.5 | Duluth | . - f6.54 - . - . - . 8.55 - .
+618.4 | Norcross | . - f7.03 - . - . - . 9.05 - .
+623.1 | Doraville | . - - - . - . - . - - .
+624.5 | Chamblee | . - 7.16 - . - . - . 9.18 - .
+626.7 | Oglethorpe University | . - f7.20 - . - . - . f9.22 - .
+634.0 | Atlanta (Peachtree Station) | . 3.45 7.34 - . 8.14 . 6.40 . 9.40 6.25 .
+637.5 | Atlanta | . 4.00 7.50 10.10 . 8.30 . 7.00 . 10.00 6.45 .
+
+@table t01e T1 Washington - Atlanta
+@cols 34 12 32 38 42 30 40 48 18 136 36 46
+@days daily daily daily daily daily daily daily daily daily daily daily daily
+@start 9.00a 2.00p 7.00p 1.45p 1.58a 1.55p 7.00p 8.30p 7.15a 10.30p 1.10a 3.55p
+@name 34 Piedmont Limited
+@name 32 Aiken-Augusta Special
+@name 38 The Crescent
+@name 42 The Pelican
+@name 30 The Peach Queen
+@name 40 The New Yorker
+@name 48 The Southerner
+@name 18 Birmingham Special
+@name 46 The Tennessean
+@section A E
+0.0 | Atlanta | 9.00 . . 1.45 . 1.55 7.00 8.30 . 10.30 1.10 .
+3.5 | Atlanta (Peachtree Station) | 9.10 . . 1.55 . 2.05 7.10 - . 10.40 1.20 .
+10.8 | Oglethorpe University | - . . - . - - - . f10.50 - .
+13.0 | Chamblee | - . . - . - - - . f10.53 - .
+14.4 | Doraville | - . . - . - - - . - - .
+19.1 | Norcross | - . . - . - - - . f11.00 - .
+25.0 | Duluth | - . . - . - - - . f11.07 - .
+30.5 | Suwanee | - . . - . - - - . f11.15 - .
+36.6 | Buford | 9.54 . . - . 2.47 - - . f11.23 2.10 .
+43.4 | Flowery Branch | - . . - . - - - . f11.30 - .
+47.2 | Oakwood | - . . - . - - - . f11.34 - .
+52.9 | Gainesville | 10.20 . . 2.55 . 3.12 8.12 - . 11.57 2.43 .
+65.3 | Lula | 10.37 . . - . 3.28 - - . f12.12 - .
+66.1 | Bellton | - . . - . - - - . - - .
+73.5 | Alto | - . . - . - - - . f12.21 - .
+76.0 | Baldwin | - . . - . - - - . f12.24 - .
+77.6 | Cornelia | 10.53 . . - . 3.46 - - . 12.30 3.20 .
+79.1 | Mount Airy | - . . - . - - - . f12.34 - .
+85.3 | Ayersville | - . . - . - - - . f12.41 - .
+90.2 | Toccoa | 11.17 . . - . 4.05 - - . 12.55 3.50 .
+96.0 | Tugalo | - . . - . - - - . - - .
+98.5 | Madison | - . . - . - - - . - - .
+101.7 | Harbin | - . . - . - - - . - - .
+105.9 | Westminster | - . . - . 4.25 - - . f1.13 f4.12 .
+110.3 | Richland | - . . - . - - - . - - .
+114.8 | Seneca | 11.49 . . - . 4.40 - - . 1.45 4.30 .
+123.3 | Clemson | - . . - . 4.53 - - . f1.56 - .
+127.3 | Central | - . . - . d4.59 - - . f2.01 f4.46 .
+130.9 | Norris | - . . - . - - - . f2.06 - .
+134.8 | Liberty | - . . - . d5.11 - - . f2.10 f4.58 .
+141.7 | Easley | - . . - . 5.22 - - . f2.24 f5.07 .
+153.4 | Greenville ar | 12.45 . . 4.55 . 5.45 10.10 11.35 . 2.40 5.25 .
+153.4 | Greenville lv | 1.00 2.00 . 5.00 . 5.55 10.15 11.40 . 3.00 5.40 .
+161.8 | Taylor | - 2.12 . - . - - - . - - .
+166.5 | Greer | - 2.20 . - . 6.11 - - . f3.20 5.57 .
+171.3 | Duncan | - f2.28 . - . - - - . - - .
+172.5 | Lyman | - 2.31 . - . - - - . - - .
+174.5 | Wellford | - 2.35 . - . - - - . - - .
+180.2 | Fair Forest | - f2.44 . - . - - - . - - .
+183.2 | Hayne | - 2.49 . - . - - - . - - .
+184.9 | Spartanburg | 2.00 3.20 . 5.50 . 6.45 11.00 12.18 . 4.15 6.35 .
+189.2 | Zion Hill | - - . - . - - - . - - .
+191.4 | Converse | - f3.29 . - . - - - . - - .
+192.4 | Clifton | - f3.30 . - . - - - . - - .
+194.1 | Cowpens | - 3.32 . - . - - - . f4.30 - .
+199.1 | Thicketty | - - . - . - - - . - - .
+205.1 | Gaffney | f2.26 3.50 . - . 7.12 - - . 4.50 7.03 .
+213.6 | Blacksburg | - 4.10 . - . 7.23 - - . 5.05 7.17 .
+218.6 | Grover | - 4.18 . - . - - - . f5.13 - .
+226.4 | King's Mountain | f2.53 4.33 . - . 7.40 - - . f5.30 7.35 .
+231.5 | Bessemer City | - 4.42 . - . - - - . f5.40 - .
+238.2 | Gastonia | 3.12 5.00 . 6.59 . 7.57 12.05 1.14 . 6.18 7.55 .
+243.4 | Lowell | - 5.08 . - . - - - . f6.28 - .
+246.2 | Cramerton | - 5.14 . - . - - - . - x8.08 .
+248.4 | Belmont | - 5.25 . - . - - - . 6.38 8.13 .
+259.8 | Charlotte ar | 3.40 5.40 . 7.25 . 8.25 - - . 6.52 8.30 .
+259.8 | Charlotte lv | 3.50 6.00 7.00 7.30 . 8.40 12.35 1.42 . 7.25 8.40 .
+281.1 | Concord | 4.20 6.35 7.28 v7.57 . 9.08 - - . 8.05 9.08 .
+288.3 | Kannapolis | f4.31 6.55 - - . 9.21 - - . 8.28 9.20 .
+291.9 | Landis | - 7.05 - - . - - - . f8.33 f9.25 .
+294.4 | China Grove | - 7.14 - - . - - - . f8.38 f9.30 .
+303.8 | Salisbury ar | 4.55 7.30 8.00 8.30 . 9.45 1.30 2.30 . 8.55 9.45 .
+303.8 | Salisbury lv | 5.05 8.45 8.12 8.40 . 9.57 1.40 2.37 . 9.20 9.55 .
+306.4 | Spencer | - - - - . - - - . 9.30 - .
+314.5 | Linwood | - f9.00 - - . - - - . - - .
+320.7 | Lexington (N.C.) | 5.29 9.20 d8.33 - . - - - . 10.00 10.18 .
+331.5 | Thomasville | 5.43 9.40 d8.46 - . - - - . 10.20 10.33 .
+338.3 | High Point | 5.55 10.00 9.00 9.20 . 10.50 - 3.15 . 10.40 10.45 .
+353.4 | Greensboro ar | 6.15 10.20 9.20 9.40 . 11.10 2.40 - . 11.00 11.05 .
+353.4 | Greensboro lv | 6.25 10.45 9.30 9.48 . 11.30 2.45 3.35 . 11.25 11.20 .
+365.1 | Brown Summit | - f11.00 - - . - - - . 11.40 - .
+377.6 | Reidsville | 6.54 11.15 - - . - - - . 12.00 11.47 .
+386.8 | Ruffin | - - - - . - - - . - - .
+393.2 | Pelham | - f11.33 - - . - - - . f12.20 - .
+396.4 | Stokesland | - - - - . - - - . - - .
+401.7 | Danville (Va.) ar | 7.25 11.45 10.28 10.49 . 12.30 3.45 4.30 . 12.35 12.20 .
+401.7 | Danville (Va.) lv | 7.38 . 10.38 10.57 . 12.50 3.55 4.38 . 1.10 12.30 .
+419.3 | Chatham | - . - - . - - - . 1.40 - .
+424.2 | Whittle | - . - - . - - - . f1.47 - .
+429.2 | Gretna | - . - - . - - - . 1.57 - .
+441.7 | Altavista | - . - - . - - - . 2.25 - .
+444.4 | Clarion | - . - - . - - - . f2.32 - .
+450.7 | Evington | - . - - . - - - . 2.42 - .
+460.9 | Montview | - . - - . - - - . - - .
+465.0 | Lynchburg ar | 9.00 . 11.59 12.10 . 2.10 - - . 3.03 1.55 .
+465.0 | Lynchburg lv | 9.10 . 12.05 12.20 1.58 2.20 5.15 5.50 7.15 3.25 2.05 3.55
+472.4 | Monroe | 9.32 . 12.30 12.45 2.18 2.42 5.40 6.05 7.30 3.48 2.28 4.15
+475.4 | Coolwell | - . - - - - - - - f3.54 - -
+477.5 | Sweet Briar | - . - - - - - - - f3.58 f2.37 -
+479.5 | Amherst | - . - - - - - - - f4.02 g2.42 -
+484.5 | New Glasgow | - . - - - - - - - f4.09 - -
+487.6 | Tye River | - . - - - - - - - 4.13 - -
+490.8 | Arrington | - . - - - - - - - f4.19 g2.59 -
+495.4 | Shipman | - . - - - - - - - 4.26 f3.06 -
+498.7 | Elma | - . - - - - - - - f4.31 - -
+502.7 | Rockfish | - . - - - - - - - f4.37 - -
+505.1 | Faber | - . - - - - - - - f4.43 - -
+509.5 | Covesville | - . - - - - - - - f4.52 - -
+514.4 | North Garden | - . - - - - - - - f4.59 - -
+517.0 | Red Hill | - . - - - - - - - f5.03 - -
+518.3 | Arrowhead | - . - - - - - - - f5.05 - -
+525.3 | Charlottesville | 10.47 . - f1.55 3.42 3.58 6.48 7.08 8.47 5.45 3.56 5.30
+528.1 | Rio | - . - - - - - - - f5.50 - -
+531.8 | Proffit | - . - - - - - - - f5.57 - -
+535.8 | Gilbert (Va.) | - . - - - - - - - f6.02 - -
+538.3 | Burnley | - . - - - - - - - f6.06 - -
+541.7 | Barboursville | - . - - - - - - - f6.13 4.17 -
+546.0 | Somerset (Va.) | - . - - - - - - - 6.24 - -
+548.7 | Montpelier | - . - - - - - - - f6.29 - -
+552.8 | Orange | - . - - 4.25 f4.37 - - 9.22 6.40 4.36 -
+558.4 | Rapidan | - . - - - - - - - 6.50 - -
+563.1 | Mitchell | - . - - - - - - - f6.57 - -
+565.6 | Winston | - . - - - - - - - f7.01 - -
+570.1 | Culpeper | - . - - 4.54 f5.02 - - - 7.12 5.00 -
+573.1 | Inlet | - . - - - - - - - f7.16 - -
+576.0 | Brandy | - . - - - - - - - f7.20 - -
+581.2 | Remington | - . - - - - - - - f7.29 - -
+584.7 | Bealeton | - . - - - - - - - f7.35 - -
+587.5 | Midland | - . - - - - - - - f7.39 - -
+591.2 | Calverton | - . - - 5.25 f5.32 - - - 7.46 5.28 -
+593.5 | Catlett | - . - - - - - - - f7.51 - -
+598.1 | Nokesville | - . - - - - - - - f7.59 - -
+600.9 | Bristow | - . - - - - - - - f8.04 - -
+604.9 | Manassas | j12.28 . - - 5.44 f5.49 - - - 8.12 5.48 -
+610.7 | Clifton (Va.) | - . - - - - - - - 8.22 - -
+614.2 | Fairfax | - . - - - - - - - f8.30 - -
+615.4 | Sideburn | - . - - - - - - - f8.34 - -
+617.6 | Burke | - . - - - - - - - f8.38 - -
+619.5 | Ravensworth | - . - - - - - - - f8.41 - -
+622.4 | Springfield (Va.) | - . - - - - - - - f8.46 - -
+624.0 | Edsall | - . - - - - - - - f8.49 - -
+627.9 | Seminary | - . - - - - - - - f9.00 - -
+629.3 | Alexandria | 1.10 . 4.02 4.12 6.22 6.27 8.48 9.03 11.08 9.10 6.27 7.53
+637.5 | Washington | 1.30 . 4.20 4.30 6.40 6.45 9.05 9.20 11.25 9.30 6.45 8.10
+
+@table t02s T2 Toccoa - Elberton
+@cols M3
+@days exSun
+@start 7.15a
+@section A E
+0.0 | Toccoa | 7.15
+7.2 | Eastanollee | f7.28
+11.1 | Avalon | f7.35
+12.1 | Martin | f7.40
+18.5 | Lavonia | 7.55
+24.0 | Bowersville | 8.20
+26.4 | Canon | f8.35
+30.8 | Royston | 9.00
+38.3 | Bowman | f9.20
+43.9 | Dewey Rose | f9.40
+46.4 | Goss | f9.45
+50.4 | Elberton | 10.10
+
+@table t02n T2 Toccoa - Elberton
+@cols M4
+@days exSun
+@start 11.00a
+@section A E
+0.0 | Elberton | 11.00
+4.0 | Goss | f11.10
+6.5 | Dewey Rose | f11.15
+12.1 | Bowman | f11.35
+19.6 | Royston | 12.01
+24.0 | Canon | f12.10
+26.4 | Bowersville | 12.15
+31.9 | Lavonia | 12.35
+38.3 | Martin | f12.50
+39.3 | Avalon | f12.53
+43.2 | Eastanollee | f1.01
+50.4 | Toccoa | 1.25
+
+@table t03w T3 Atlanta - Birmingham
+@cols 11 29 47 7
+@days daily daily daily daily
+@start 11.45p 4.15p 10.20a 7.45a
+@name 47 The Southerner
+@section A E
+0.0 | Atlanta | 11.45 4.15 10.20 7.45
+17.4 | Austell | f12.15 a4.45 - a8.15
+19.6 | Lithia Springs | f12.22 - - -
+25.8 | Douglasville | 12.31 a5.00 - a8.30
+36.8 | Villa Rica | f12.52 a5.18 - a8.47
+44.4 | Temple | f1.12 a5.31 - a8.59
+51.9 | Bremen | f1.35 5.52 - 9.18
+54.8 | Waco | f1.41 a5.57 - -
+62.1 | Tallapoosa | 1.52 6.07 - 9.33
+66.7 | Hooper | - - - -
+@tz C
+68.9 | Muscadine | f1.15 - - -
+72.0 | Fruithurst | - - - -
+77.3 | Edwardsville | f1.30 - - -
+83.4 | Heflin | f1.39 a5.44 - 9.10
+89.0 | Iron City | f1.51 - - -
+91.7 | Choccolocco | f1.57 - - -
+95.1 | De Armanville | f2.05 - - -
+102.7 | Anniston | 2.40 6.25 11.53 9.50
+116.5 | Eastaboga | f3.04 - - -
+122.6 | Lincoln | f3.13 a6.52 - -
+127.6 | Riverside | f3.24 - - -
+133.2 | Pell City | f3.39 a7.07 - a10.33
+140.4 | Cook Springs | f3.55 - - -
+145.3 | Brompton | f4.04 - - -
+150.0 | Leeds | f4.18 - - -
+167.6 | Birmingham | 5.00 8.10 1.25 11.40
+
+@table t03e T3 Atlanta - Birmingham
+@cols 30 48 8 12
+@days daily daily daily daily
+@start 7.25a 3.20p 4.20p 10.30p
+@name 48 The Southerner
+@section A C
+0.0 | Birmingham | 7.25 3.20 4.20 10.30
+17.6 | Leeds | - - - f11.10
+22.3 | Brompton | - - - f11.18
+27.2 | Cook Springs | - - - f11.25
+34.4 | Pell City | a8.22 - 5.17 f11.45
+40.0 | Riverside | - - - f11.55
+45.0 | Lincoln | - - - f12.05
+51.1 | Eastaboga | - - - f12.16
+64.9 | Anniston | 9.15 4.45 6.10 1.15
+72.5 | De Armanville | - - - f1.24
+75.9 | Choccolocco | - - - f1.32
+78.6 | Iron City | - - - f1.37
+84.2 | Heflin | a9.49 - 6.36 f1.55
+90.3 | Edwardsville | - - - f2.06
+95.6 | Fruithurst | - - - -
+98.7 | Muscadine | - - - f2.18
+@tz E
+100.9 | Hooper | - - - -
+105.5 | Tallapoosa | a11.30 - 8.15 3.40
+112.8 | Waco | a11.43 - - f3.53
+115.7 | Bremen | a11.53 - 8.39 f4.10
+123.2 | Temple | a12.07 - a8.54 f4.29
+130.8 | Villa Rica | a12.19 - a9.07 f4.48
+141.8 | Douglasville | a12.37 - a9.25 5.11
+148.0 | Lithia Springs | - - - -
+150.2 | Austell | a12.51 - a9.38 f5.25
+167.6 | Atlanta | 1.25 8.20 10.10 6.00
+
+@table t05w T5 Pinners Point - Danville - Greensboro
+@cols 3
+@days daily
+@start 7.20p
+@section A E
+0.0 | Pinners Point | 7.20
+1.5 | Portsmouth | 7.27
+7.2 | Boone | 7.45
+18.7 | Suffolk | 8.13
+30.5 | Holland | 8.37
+38.7 | Franklin | 8.53
+47.2 | Courtland | 9.13
+54.7 | Capron | 9.27
+61.0 | Drewryville | 9.40
+74.7 | Emporia | 10.08
+82.3 | Pleasant Shade | f10.24
+95.3 | Lawrenceville | 11.00
+108.4 | Brodnax | 11.25
+112.2 | La Crosse | 11.35
+115.1 | South Hill | 11.45
+121.6 | Union Level | 11.57
+125.0 | Baskerville | f12.05
+132.0 | Boydton | 12.22
+141.6 | Jeffress | 12.38
+143.6 | Clarksville Junction | -
+144.4 | South Clarksville | 12.57
+148.7 | Buffalo Junction | 1.08
+159.1 | Virgilina | 1.29
+170.7 | Denniston | f2.00
+192.3 | Milton | f2.40
+206.3 | Danville (Va.) | 3.15
+254.7 | Greensboro | 6.40
+
+@table t05e T5 Pinners Point - Danville - Greensboro
+@cols 4
+@days daily
+@start 11.30p
+@section A E
+0.0 | Greensboro | 11.30
+48.4 | Danville (Va.) | 1.00
+62.4 | Milton | 1.23
+84.0 | Denniston | f2.00
+95.6 | Virgilina | 2.24
+106.0 | Buffalo Junction | f2.43
+110.3 | South Clarksville | 2.56
+111.1 | Clarksville Junction | -
+113.1 | Jeffress | 3.14
+122.7 | Boydton | 3.32
+129.7 | Baskerville | 3.47
+133.1 | Union Level | 3.55
+139.6 | South Hill | 4.10
+142.5 | La Crosse | 4.20
+146.3 | Brodnax | 4.28
+159.4 | Lawrenceville | 4.50
+172.4 | Pleasant Shade | f5.20
+180.0 | Emporia | 5.40
+193.7 | Drewryville | 6.01
+200.0 | Capron | 6.11
+207.5 | Courtland | 6.25
+216.0 | Franklin | 6.42
+224.2 | Holland | 6.55
+236.0 | Suffolk | 7.13
+247.5 | Boone | 7.40
+253.2 | Portsmouth | 7.57
+254.7 | Pinners Point | 8.05
+
+@table t12s T12 Charlotte - Columbia - Augusta
+@cols 23 31
+@days daily daily
+@start 7.15p 4.25a
+@name 31 Aiken-Augusta Special
+@section A E
+0.0 | Charlotte | 7.15 4.25
+5.0 | Griffith | - -
+10.4 | Pineville | 7.39 f4.45
+17.0 | Fort Mill | 7.49 f4.53
+20.5 | Celriver | f7.55 -
+25.0 | Rock Hill | 8.10 5.14
+30.8 | Ogden | f8.19 -
+34.0 | Smith | f8.24 -
+37.3 | Lewis | f8.29 -
+44.2 | Chester | 8.40 5.45
+46.9 | Evans | f8.50 -
+55.8 | Blackstock | 9.04 f6.02
+58.4 | Woodward | f9.09 -
+63.5 | White Oak | - -
+66.4 | Adger | f9.19 -
+71.2 | Winnsboro | 9.30 6.28
+74.3 | Rockton | - -
+77.3 | Simpson | f9.40 -
+82.8 | Ridgeway | 9.48 f6.46
+89.9 | Blythewood | 9.59 -
+93.3 | Sharp | - -
+96.2 | Killian | - -
+103.0 | Fairwold | - -
+108.3 | Columbia ar | 10.30 7.30
+108.3 | Columbia lv | . 7.45
+110.2 | Cayce | . f7.50
+115.6 | Arthur | . -
+120.8 | Lexington (S.C.) | . f8.09
+123.8 | Barr | . -
+127.2 | Elsie | . -
+131.0 | Gilbert | . f8.23
+138.3 | Leesville | . f8.37
+140.5 | Batesburg | . 8.46
+143.3 | Hibernia | . -
+146.0 | Monetta | . -
+149.1 | Ridge Spring | . f9.04
+153.3 | Ward | . f9.12
+157.6 | Johnston | . f9.20
+164.6 | Trenton | . 9.40
+170.1 | Sunny Brook | . f9.47
+178.0 | Graniteville | . f10.02
+179.1 | Warrenville | . f10.06
+182.1 | Langley | . -
+183.9 | Bath | . -
+189.1 | Hamburg | . -
+191.1 | Augusta | . 10.45
+
+@table t12n T12 Charlotte - Columbia - Augusta
+@cols 24 32
+@days daily daily
+@start 4.45a 1.00p
+@name 32 Aiken-Augusta Special
+@section A E
+0.0 | Augusta | . 1.00
+2.0 | Hamburg | . -
+7.2 | Bath | . -
+9.0 | Langley | . -
+12.0 | Warrenville | . f1.23
+13.1 | Graniteville | . f1.26
+21.0 | Sunny Brook | . f1.37
+26.5 | Trenton | . 1.52
+33.5 | Johnston | . f2.08
+37.8 | Ward | . f2.15
+42.0 | Ridge Spring | . f2.23
+45.1 | Monetta | . -
+47.8 | Hibernia | . -
+50.6 | Batesburg | . 2.38
+52.8 | Leesville | . f2.43
+60.1 | Gilbert | . f2.56
+63.9 | Elsie | . -
+67.3 | Barr | . -
+70.3 | Lexington (S.C.) | . f3.11
+75.5 | Arthur | . -
+80.9 | Cayce | . f3.27
+82.8 | Columbia ar | . 3.35
+82.8 | Columbia lv | 4.45 3.50
+88.1 | Fairwold | - -
+94.9 | Killian | - -
+97.8 | Sharp | - -
+101.2 | Blythewood | f5.17 -
+108.3 | Ridgeway | 5.27 f4.27
+113.8 | Simpson | f5.34 -
+116.8 | Rockton | - -
+119.9 | Winnsboro | 5.48 4.44
+124.7 | Adger | f5.56 -
+127.6 | White Oak | - -
+132.7 | Woodward | f6.08 -
+135.3 | Blackstock | 6.14 f5.06
+144.2 | Evans | f6.25 -
+146.9 | Chester | 6.33 5.27
+153.8 | Lewis | f6.45 -
+157.1 | Smith | f6.50 -
+160.3 | Ogden | f6.55 -
+166.1 | Rock Hill | 7.12 5.54
+170.6 | Celriver | - -
+174.1 | Fort Mill | 7.25 6.05
+180.7 | Pineville | 7.35 f6.13
+186.1 | Griffith | - -
+191.1 | Charlotte | 8.05 6.40
+
+@table t14s T14 Columbia - Savannah - Jacksonville
+@cols 23
+@days daily
+@start 11.00p
+@section A E
+0.0 | Columbia | 11.00
+1.9 | Cayce | -
+7.4 | Styx | -
+14.1 | Edmund | -
+21.7 | Pelion | -
+25.3 | Thor | -
+29.9 | Berlin | -
+32.9 | Perry | -
+36.9 | Salley | f12.10
+41.9 | Springfield (S.C.) | f12.19
+48.6 | Walker | -
+52.9 | Blackville | 12.34
+57.4 | Ashleigh | -
+59.4 | Yale | -
+62.2 | Barnwell | f12.56
+66.2 | Yenome | -
+70.3 | Kline | -
+72.6 | Cave | -
+76.1 | Seigling | -
+78.5 | Allendale | 1.30
+84.7 | Barton | -
+91.9 | Valentine | -
+97.0 | Lena | -
+102.7 | Furman | -
+108.6 | Pineland | -
+113.4 | Milbank | -
+118.4 | Tillman | -
+123.9 | Deerfield | -
+130.6 | Hardeeville | 2.50
+151.0 | Savannah ar | 3.30
+151.0 | Savannah lv | 3.45
+208.1 | Jesup | 5.05
+303.0 | Jacksonville | .
+
+@table t14n T14 Columbia - Savannah - Jacksonville
+@cols 24
+@days daily
+@start 11.10p
+@section A E
+0.0 | Jacksonville | .
+94.9 | Jesup | 11.10
+152.0 | Savannah ar | 12.30
+152.0 | Savannah lv | 12.40
+172.4 | Hardeeville | 1.15
+179.1 | Deerfield | -
+184.6 | Tillman | -
+189.6 | Milbank | -
+194.4 | Pineland | -
+200.3 | Furman | -
+206.0 | Lena | -
+211.1 | Valentine | -
+218.3 | Barton | -
+224.5 | Allendale | 2.25
+226.9 | Seigling | -
+230.4 | Cave | -
+232.7 | Kline | -
+236.8 | Yenome | -
+240.8 | Barnwell | f2.52
+243.6 | Yale | -
+245.6 | Ashleigh | -
+250.1 | Blackville | 3.10
+254.4 | Walker | -
+261.1 | Springfield (S.C.) | f3.25
+266.1 | Salley | f3.32
+270.1 | Perry | -
+273.1 | Berlin | -
+277.7 | Thor | -
+281.3 | Pelion | -
+288.9 | Edmund | -
+295.6 | Styx | -
+301.1 | Cayce | -
+303.0 | Columbia | 4.25
+
+@table t16s T16 Edgefield - Aiken
+@cols M131
+@days exSun
+@start 8.45a
+@section A E
+0.0 | Edgefield | 8.45
+2.4 | Park Hill | -
+6.1 | Trenton ar | 9.20
+6.1 | Trenton lv | 10.00
+10.2 | Baynham | -
+11.9 | Eureka | -
+13.7 | Milledgeville | -
+16.6 | Laketon | -
+18.8 | Croft (S.C.) | -
+23.6 | Aiken | 10.45
+
+@table t16n T16 Edgefield - Aiken
+@cols M132
+@days exSun
+@start 1.00p
+@section A E
+0.0 | Aiken | 1.00
+4.8 | Croft (S.C.) | -
+7.0 | Laketon | -
+9.9 | Milledgeville | -
+11.7 | Eureka | -
+13.4 | Baynham | -
+17.5 | Trenton ar | 1.35
+17.5 | Trenton lv | 2.00
+21.2 | Park Hill | -
+23.6 | Edgefield | 2.20
+
+@table t19s T19 Lula - Athens
+@cols M5
+@days exSun
+@start 8.00a
+@section A E
+0.0 | Lula | 8.00
+7.3 | Gillsville | f8.15
+13.1 | Maysville | f8.30
+15.6 | Wilson's Church | f8.37
+20.5 | Commerce | 9.05
+27.4 | Nicholson | f9.20
+31.6 | Center | f9.35
+32.8 | Junior State | f9.40
+38.9 | Athens | 10.00
+
+@table t19n T19 Lula - Athens
+@cols M6
+@days exSun
+@start 10.50a
+@section A E
+0.0 | Athens | 10.50
+6.1 | Junior State | f11.05
+7.3 | Center | f11.10
+11.5 | Nicholson | f11.22
+18.4 | Commerce | 11.45
+23.3 | Wilson's Church | f12.05
+25.8 | Maysville | f12.30
+31.6 | Gillsville | f12.50
+38.9 | Lula | 1.25

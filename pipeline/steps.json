@@ -2143,7 +2143,10 @@
         "atsf_build",
         "ri_build",
         "up_build",
-        "sp_build"
+        "sp_build",
+        "co_build",
+        "nw_build",
+        "prr_build"
       ],
       "inputs": [
         "traces/drg/drg.geojson",
@@ -2153,6 +2156,33 @@
       ],
       "input_globs": [
         "timetables_drg/*.csv"
+      ]
+    },
+    {
+      "name": "sou_build",
+      "script": "sou_build.py",
+      "needs": [
+        "co_build",
+        "nw_build",
+        "prr_build",
+        "bo_build",
+        "ic_build",
+        "ssw_build",
+        "ri_build",
+        "cofg_build",
+        "drg_build"
+      ],
+      "inputs": [
+        "timetables_sou/specs.json",
+        "traces/sou/sou.geojson",
+        "traces/sou/sou_links.geojson",
+        "sou_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_sou/sou_*.csv"
       ]
     }
   ]

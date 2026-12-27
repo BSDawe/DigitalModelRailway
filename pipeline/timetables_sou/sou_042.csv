@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 42 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=63 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=62 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Belton, S.C.|SOU_BELTON_SC",1,E,7.00a,1.55p
+10.2,"Anderson, S.C.|SOU_ANDERSON_SC",1,E,7.25a,1.30p

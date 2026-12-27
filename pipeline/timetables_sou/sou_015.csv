@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger
+#train col=c1 num=18 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Asheville, N.C.|SOU_ASHEVILLE_NC",1,E,10.30a,10.30a
+3.8,"Boswell, N.C.|SOU_BOSWELL_NC",0,E,f10.41a,f10.15a
+7.3,"Enka, N.C.|SOU_ENKA_NC",0,E,10.48a,10.10a
+8.8,"Hominy, N.C.|SOU_HOMINY_NC",0,E,f10.52a,f10.07a
+18.1,"Canton, N.C.|SOU_CANTON_NC",1,E,11.14a,9.48a
+22.5,"Clyde, N.C.|SOU_CLYDE_NC",0,E,11.21a,9.38a
+25.7,"Lake Junaluska, N.C.|SOU_LAKE_JUNALUSKA_NC",0,E,11.29a,9.30a
+28.5,"Waynesville, N.C.|SOU_WAYNESVILLE_NC",1,E,11.38a,9.23a
+29.8,"Hazelwood, N.C.|SOU_HAZELWOOD_NC",0,E,11.50a,9.13a
+36.2,"Balsam, N.C.|SOU_BALSAM_NC",0,E,12.08p,9.00a
+40.1,"Willits, N.C.|SOU_WILLITS_NC",0,E,f12.18p,f8.48a
+43.0,"Addie, N.C.|SOU_ADDIE_NC",0,E,12.26p,8.40a
+47.3,"Sylva, N.C.|SOU_SYLVA_NC",1,E,12.40p,8.30a
+48.9,"Dillsboro, N.C.|SOU_DILLSBORO_NC",0,E,12.45p,8.27a
+58.7,"Whittier, N.C.|SOU_WHITTIER_NC",0,E,1.05p,8.09a
+60.9,"Ela, N.C.|SOU_ELA_NC",0,E,f1.10p,f8.04a
+65.3,"Bryson, N.C.|SOU_BRYSON_NC",1,E,1.20p,7.56a
+77.3,"Almond, N.C.|SOU_ALMOND_NC",0,E,f1.46p,f7.34a
+87.3,"Nantahala, N.C.|SOU_NANTAHALA_NC",0,E,2.10p,7.15a
+91.4,"Topton, N.C.|SOU_TOPTON_NC",0,E,2.25p,6.59a
+95.1,"Rhodo, N.C.|SOU_RHODO_NC",0,E,f2.35p,f6.50a
+100.2,"Andrews, N.C.|SOU_ANDREWS_NC",1,E,2.50p,6.40a
+106.0,"Marble, N.C.|SOU_MARBLE_NC",0,E,3.01p,6.32a
+109.8,"Tomotla, N.C.|SOU_TOMOTLA_NC",0,E,f3.09p,f6.25a
+115.3,"Murphy, N.C.|SOU_MURPHY_NC",1,E,3.30p,6.15a

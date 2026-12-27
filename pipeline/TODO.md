@@ -9,7 +9,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] The B.&O.'s double headings at Washington (109-11, 27-9, 10-510, 26-6 ...): two trains, or one through train? Drawn as two, not joined. (He asked to be reminded, 23 Dec 2026.)
 - [ ] No. 82 The Genesee and No. 12 Southwestern Limited (N.Y.C., Buffalo - New York): one train? The Guide's Pullman lists, pages 168 - 176, may settle it. And Nos. 315 / 316 with 347 / 348
   (Detroit - Chicago, Saturday), the same times throughout.
-- [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the Southern Washington - Orange; the P.M. New Buffalo - Porter, Ind.; the L. & N. Anchorage - Louisville; the station approach at Lexington, Ky.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
+- [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the P.M. New Buffalo - Porter, Ind.; the L. & N. Anchorage - Louisville; the station approach at Lexington, Ky.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
@@ -34,10 +34,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, R.F.&P., L.&N., Southern and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, R.F.&P., L.&N. and others are not on the map.
+- [ ] Southern (V541), for Brendan: which way Nos. 3 / 4 ran Suffolk - Pinners Point in 1948 (the trace says Portsmouth - Shoulders Hill was abandoned by 1940; dashed); the station and way in at Louisville (New Albany - Louisville 3.5 miles drawn, 8.8 printed; taken as Central Station); traces for the other dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton); how the Columbia trains got into Charlotte station; which Birmingham station the Illinois Central used (the two are apart on the map); whether the N.Y.C.'s Royal Palm and Ponce de Leon should run through at Cincinnati as one train (separate now).
 - The L.&N.: at Covington, Ky., it is a tenant of the C.&O.'s station (gid CO_COVINGTON_KY; Brendan, 27 Dec 2026).
-- The Southern: the Tennessee Central's Nos. 3 / 4 on from Harriman to Knoxville (lv. 9.40 p.m., ar. 6.50 a.m. Eastern time).
-- The Southern: carry Nos. 17 / 18, 41 / 42, 45 / 46 on from Lynchburg (Kemper Street) and Bristol; they are the N.&W.'s on the map meanwhile. The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
+- The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 

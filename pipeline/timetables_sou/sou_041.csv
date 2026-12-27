@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 41 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=6 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Leaksville Junction, Va.|SOU_LEAKSVILLE_JUNCTION_VA",1,E,8.05a,9.03a
+2.5,"Draper, N.C.|SOU_DRAPER_NC",0,E,8.10a,8.53a
+6.1,"Spray, N.C.|SOU_SPRAY_NC",0,E,8.20a,8.43a
+7.3,"Leaksville, N.C.|SOU_LEAKSVILLE_NC",1,E,8.25a,8.35a

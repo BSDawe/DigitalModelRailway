@@ -8,6 +8,7 @@ BEYOND = {'DRG-5', 'DRG-6'}      # chains whose end is a railway not on the map 
 # trip id -> (real origin or None, real destination or None); None = the end on the map is the real one
 REAL = {
     'DRG-5': ('Chicago', None), 'DRG-6': (None, 'Chicago'),      # the Exposition Flyer; the Burlington, Chicago - Denver, is not on the map yet (Brendan, 27 Dec 2026)
+    'SOU-23-050': (None, 'Jacksonville'), 'SOU-24-050': ('Jacksonville', None),      # with 7 and 8 between Jesup and Jacksonville, one train (V541)
     'CN-1': ('Montreal', None), 'CN-2': (None, 'Montreal'),
     'CN-3': ('Toronto', None), 'CN-4': (None, 'Toronto'),
     'CN-5': ('Winnipeg', None), 'CN-6': (None, 'Winnipeg'),
@@ -108,7 +109,9 @@ NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'W
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
+NUM_JOINS = {*((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'))),      # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
+             ('27', '28', 'Oakdale'), ('8', '7', 'Atlanta'),      # the Carolina Special's columns 27-28; the Kansas City-Florida Special 8-7, Birmingham - Jacksonville (V541)
+             ('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
              ('5', '39', 'Salt Lake City'), ('40', '6', 'Salt Lake City'),      # the Exposition Flyer, Chicago - Oakland Pier: Burlington, Rio Grande, Western Pacific (Brendan, 27 Dec 2026)
              ('561', '62', 'Manly'), ('61', '562', 'Manly'), ('48', '44', 'Union Station, Tucumcari'),      # the Rock Island's Zephyr Rocket, columns 561-62 and 61-562 (V533)
              ('3', '103', 'D. B. Tower'), ('104', '4', 'D. B. Tower'), ('36', '55', 'Hellier'), ('55', '36', 'Marrowbone'), ('114', '123', 'W. Va. No. 2'), ('123', '114', 'Cherokee'), ('141', '113', 'Red Warrior'), ('113', '122', 'Cherokee'), ('122', '113', 'Decota'), ('118', '125', 'Decota'), ('125', '118', 'Cherokee'),
@@ -135,7 +138,7 @@ NUM_JOINS = {('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'A
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):

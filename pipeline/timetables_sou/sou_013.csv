@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=mixed
+#train col=c1 num=16 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Rome, Ga.|SOU_ROME_GA",1,E,8.35a,5.15p
+15.1,"Cave Spring, Ga.|SOU_CAVE_SPRING_GA",1,E,9.16a,4.22p
+23.0,"Etna, Ga.|SOU_ETNA_GA",0,E,f9.36a,f4.00p
+24.9,"Tecumseh, Ga.|SOU_TECUMSEH_GA",0,E,f9.41a,f3.55p
+27.2,"Sidhart, Ga.|SOU_SIDHART_GA",0,E,f9.52a,f3.45p
+29.0,"Rock Run, Ala.|SOU_ROCK_RUN_AL",0,E,10.00a,3.40p
+33.4,"Spring Garden, Ala.|SOU_SPRING_GARDEN_AL",0,E,10.10a,3.30p
+38.1,"Piedmont, Ala.|SOU_PIEDMONT_AL",1,E,10.31a,3.20p
+50.5,"Jacksonville, Ala.|SOU_JACKSONVILLE_AL",1,E,11.12a,2.50p
+62.7,"Anniston, Ala.|SOU_ANNISTON_AL",1,E,12.45p,2.00p
+65.7,"Oxford, Ala.|SOU_OXFORD_AL",0,E,12.50p,1.40p
+73.1,"Jenifer, Ala.|SOU_JENIFER_AL",0,E,f1.05p,f1.20p
+75.1,"Munford, Ala.|SOU_MUNFORD_AL",0,E,f1.15p,f1.15p
+80.0,"Curry, Ala.|SOU_CURRY_AL",0,E,f1.23p,f1.02p
+86.1,"Talladega, Ala.|SOU_TALLADEGA_AL",1,E,1.35p,12.50p
+90.4,"Barclay, Ala.|SOU_BARCLAY_AL",0,E,f1.44p,f12.37p
+95.2,"Nottingham, Ala.|SOU_NOTTINGHAM_AL",0,E,f1.53p,f12.27p
+96.5,"Alpine, Ala.|SOU_ALPINE_AL",0,E,1.55p,12.23p
+100.2,"Kymulga, Ala.|SOU_KYMULGA_AL",0,E,f2.05p,f12.15p
+105.5,"Childersburg, Ala.|SOU_CHILDERSBURG_AL",1,E,2.20p,12.05p
+113.8,"Wilsonville, Ala.|SOU_WILSONVILLE_AL",0,E,2.36p,11.45a
+119.0,"Nelson, Ala.|SOU_NELSON_AL",0,E,f2.47p,f11.35a
+122.6,"Columbiana, Ala.|SOU_COLUMBIANA_AL",1,E,2.53p,11.25a
+128.6,"Shelby Springs, Ala.|SOU_SHELBY_SPRINGS_AL",0,E,f3.05p,f11.10a
+133.2,"Calera, Ala.|SOU_CALERA_AL",1,E,3.15p,11.00a
+140.0,"Montevallo, Ala.|SOU_MONTEVALLO_AL",1,E,3.25p,10.40a
+141.5,"Wilton, Ala.|SOU_WILTON_AL",1,E,3.45p,10.30a
+144.6,"Brierfield, Ala.|SOU_BRIERFIELD_AL",0,E,f3.55p,f10.18a
+146.3,"Ashby, Ala.|SOU_ASHBY_AL",0,E,f4.05p,f10.15a
+155.2,"Randolph, Ala.|SOU_RANDOLPH_AL",0,E,f4.30p,f9.58a
+163.3,"Maplesville, Ala.|SOU_MAPLESVILLE_AL",1,E,4.50p,9.40a
+167.4,"Stanton, Ala.|SOU_STANTON_AL",0,E,f5.00p,f9.30a
+172.8,"Plantersville, Ala.|SOU_PLANTERSVILLE_AL",0,E,5.13p,9.18a
+175.9,"Jones, Ala.|SOU_JONES_AL",0,E,f5.23p,f9.08a
+181.2,"Fremont, Ala.|SOU_FREMONT_AL",0,E,f5.30p,f9.01a
+185.8,"Burnsville, Ala.|SOU_BURNSVILLE_AL",0,E,5.40p,8.52a
+196.3,"Selma, Ala.|SOU_SELMA_AL",1,E,6.05p,8.15a

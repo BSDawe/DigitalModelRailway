@@ -1,0 +1,59 @@
+# The Southern, pages 518 and 519. Table 39: Columbia is a connection (trains 11 and 12 of Table 33); the mixed trains run Kingville - Rock Hill. Table 43: the columns 18-28 and 27-17 are 18 and 17 to and from Branchville; 28, 27, 11 and 12 are Table 33's.
+= T38 Asheville - Murphy
+0 Asheville;1.0 Emma;3.8 Boswell;4.3 Sulphur Springs (N.C.);7.3 Enka;8.7 Candler;8.8 Hominy;12.8 Turnpike;18.1 Canton;22.5 Clyde;25.7 Lake Junaluska;28.5 Waynesville;29.8 Hazelwood;32.0 Saunook;36.2 Balsam;40.1 Willits;43.0 Addie;43.7 Beta;47.3 Sylva;48.9 Dillsboro;50.8 Barker's Creek;58.5 Wilmot;58.7 Whittier;60.9 Ela;61.4 Governors Island;65.3 Bryson;77.3 Almond;87.3 Nantahala;91.4 Topton;95.1 Rhodo;100.2 Andrews;106.0 Marble;109.8 Tomotla;110.7 Regal;115.3 Murphy
+> t38w
+17 D a: @Asheville 10.30 - f10.41 - 10.48 - f10.52 - 11.14 11.21 11.29 11.38 11.50 - 12.08 f12.18 12.26 - 12.40 12.45 - - 1.05 f1.10 - 1.20 f1.46 2.10 2.25 f2.35 2.50 3.01 f3.09 - 3.30
+> t38e up
+18 D a: @Asheville 10.30 - f10.15 - 10.10 - f10.07 - 9.48 9.38 9.30 9.23 9.13 - 9.00 f8.48 8.40 - 8.30 8.27 - - 8.09 f8.04 - 7.56 f7.34 7.15 6.59 f6.50 6.40 6.32 f6.25 - 6.15
+= T39 Kingville - Rock Hill - Marion
+0 Kingville;12.1 Foxville;18.3 Claremont (S.C.);24.1 Hagood;28.3 Boykin;37.1 Camden;47.1 DeKalb;52.7 Westville;59.4 Kershaw;66.0 Heath Springs;76.6 Lancaster;91.3 Catawba Junction;99.8 Rock Hill;114.1 York (S.C.);121.1 Sharon;126.8 Hickory Grove;140.1 Blacksburg;153.5 Shelby;165.4 Mooresboro;169.7 Ellenboro;177.0 Forest City;181.3 Spindale;183.4 Rutherfordton;194.3 Thermal City;208.5 Marion (N.C.)
+> t39n
+M72 S a: @Kingville 10.00 f10.24 10.36 10.54 f11.04 11.25 f11.50 f12.03 12.25 1.00 2.00 2.50 3.25
+36 D a: @Rock Hill 8.00 8.25 8.36 8.48 9.15/9.50 10.30 10.56 f11.06 11.20 11.28 11.36 f11.54 12.30
+> t39s up
+M71 S a: @Kingville 3.50 f3.00 f2.45 2.30 f2.15 1.50 f1.02 f12.45 12.25 11.30 10.40 9.52 9.30
+35 D p: @Rock Hill 9.00 8.34 8.21 8.11 7.10/7.40 6.25 5.51 5.43 5.27 5.16 5.11 f4.50 4.15
+= T41 Columbia - Greenville
+0 Columbia;12.4 Montgomery;21.7 Wallaceville;26.2 Alston;26.6 Peak;32.6 Pomaria;40.9 Prosperity;47.9 Newberry;49.3 Helena (S.C.);55.5 Silver Street;66.0 Chappell;70.8 Dyson;76.4 Ninety-six;85.5 Greenwood (S.C.);89.7 Cothran;95.3 Hodges (S.C.);101.1 Shoals Junction;104.1 Donalds;109.8 Honea Path;118.2 Belton;125.6 Williamston;127.7 Pelzer;133.2 Piedmont;145.0 Greenville
+> t41n
+17 D p: @Columbia 7.50 f8.18 f8.35 8.43 8.46 8.56 9.13 9.31 f9.35 9.46 10.08 f10.18 10.30 11.02 f11.12 11.20 11.31 11.36 11.47 12.05 12.17 12.23 12.40 1.30
+> t41s up
+18 D a: @Columbia 8.30 f8.11 f8.00 7.55 7.46 7.35 7.23 7.10 f6.55 6.45 6.27 f6.15 6.05 5.45 f5.23 5.15 5.05 4.52 4.42 4.27 4.10 4.05 3.55 3.30
+= T43 Augusta - Branchville
+0 Augusta;7.2 Bath;9.0 Langley;12.0 Warrenville;17.5 Aiken;22.7 Montmorenci;30.7 Windsor;35.0 White Pond;38.4 Williston;41.3 Elko;44.2 Reynold;47.5 Blackville;51.2 Lees;55.5 Denmark;56.5 Sato;62.1 Bamberg;65.5 Midway;70.8 Embree;75.2 Branchville
+> t43e
+18 D p: @Augusta 3.00 - - 3.30 3.50 f3.58 f4.11 f4.18 4.24 f4.29 f4.34 4.45 f4.51 4.58 - 5.11 f5.16 - 5.35
+> t43w up
+17 D a: @Augusta 12.10 - - 11.32 11.20 f11.03 f10.50 f10.42 10.36 f10.31 f10.26 10.20 f10.14 10.07 - 9.56 f9.50 - 9.35
+# Table 47: 11 and 16 passenger, 15 and 12 mixed. 16 goes on from Parrish with the passengers of No. 1 (Table 48's column 1-16), 11 meets No. 2 there (11-2).
+= T47 Birmingham - Columbus (Miss.)
+!C
+0 Birmingham;2.4 North Birmingham;8.4 Coalburg;10.5 Republic;13.4 Brookside;15.2 Jefferson (Ala.);20.4 Littleton (Ala.);23.5 Bryan;26.5 Burnwell;34.0 Cordova;37.3 Big Ridge;38.6 America Junction;40.7 Parrish;47.4 Oakman;53.7 Corona;64.0 Berry;69.2 Bankston;79.9 Fayette;83.7 Covin;93.0 Kennedy;98.4 Millport;103.0 Fernbank;112.9 Steens;122.0 Columbus (Miss.)
+> t47w
+11 D p: @Birmingham 4.00 4.10 f4.26 - f4.40 f4.45 f4.57 f5.04 f5.12 5.32 - f5.40 5.45 f6.04 f6.17 f6.40 f6.50 7.08 f7.23 f7.39 f7.50 f7.59 f8.17 8.45
+M15 D a: @Birmingham 7.15 7.30 f7.48 - f8.04 f8.10 f8.25 f8.33 f8.40 9.03 - f9.15 9.30 f9.50 f10.10 f10.38 f10.50 11.16 f11.35 f11.57 f12.10 f12.20 f12.43 1.15
+> t47e up
+16 D a: @Birmingham 10.30 10.15 f10.02 - f9.49 f9.44 f9.33 f9.27 f9.21 9.03 - f8.55 8.50 f8.24 f8.13 f7.53 f7.45 7.25 f7.14 f7.00 f6.50 f6.42 f6.23 6.00
+M12 D p: @Birmingham 7.30 7.15 f6.49 - f6.36 f6.31 f6.16 f6.06 f5.57 5.32 - f5.20 5.05 f4.44 f4.30 f4.05 f3.52 3.20 f3.09 f2.48 f2.34 f2.25 f2.04 1.30
+# Table 48: Sheffield, Tuscumbia and Tuscumbia (5th St.) are all printed 0 miles
+= T48 Sheffield - Parrish
+!C
+0 Sheffield;2.0 Tuscumbia;2.8 Tuscumbia (5th St.);9.0 Spring Valley;14.2 Littleville;17.9 Good Springs;21.2 Russellville;24.8 Isbell;30.1 Spruce Pine;33.5 Phil Campbell;39.3 Bear Creek;45.7 Haleyville;50.0 Delmar;56.7 Natural Bridge;61.6 Lynn;68.0 Nauvoo;73.4 Prospect;80.2 Gamble;86.0 Jasper (Ala.);95.6 Parrish
+> t48s
+1 D a: @Sheffield 5.00 5.06 5.09 - f5.35 f5.41 5.55 f6.03 6.18 6.26 f6.37 6.52 f7.02 f7.15 7.26 7.37 f7.48 f8.00 8.15 8.35
+> t48n up
+2 D p: @Sheffield 9.20 9.10 9.07 - f8.41 f8.34 8.27 f8.15 8.00 7.53 f7.41 7.30 f7.20 f7.08 6.57 6.46 f6.34 f6.20 6.10 5.45
+# Table 50: the columns 1-43 and 44-2 are 1 and 2 here (43 and 44: Table 52). Cincinnati is printed in Eastern and Central time; Central used. The Cincinnati, New Orleans & Texas Pacific Railway.
+= T50 Cincinnati - Chattanooga
+!C
+0 Cincinnati;3.2 Ludlow;10.0 Erlanger;13.6 Devon;17.0 Richwood;20.7 Walton;24.1 Bracht;27.7 Crittenden;30.7 Sherman;34.5 Dry Ridge;38.3 Williamstown;42.6 Mason;46.8 Blanchet;48.8 Corinth (Ky.);52.2 Hinton;57.1 Sadieville;63.3 Rogers Gap;65.6 Delaplain;70.3 Georgetown (Ky.);74.5 Donerail;77.5 Greendale;82.0 Lexington (Ky.);88.1 Brannon;93.5 Nicholasville;98.7 Wilmore;103.4 High Bridge;109.0 Burgin;116.6 Danville (Ky.);120.9 Junction City;126.7 Moreland;131.6 McKinney;135.6 South Fork;139.3 King's Mountain (Ky.);142.3 Waynesburg;146.1 Eubank;151.2 Pulaski;153.7 Science Hill;155.6 Norwood;161.0 Somerset;165.7 Cedar Grove;168.2 Burnside;170.1 Tateville;173.0 Sloan's Valley;179.1 Greenwood (Ky.);181.9 Cumberland Falls;185.8 Flat Rock (Ky.);190.2 Whitley;192.6 Stearns;196.8 Pine Knot;198.8 Silerville;203.7 Winfield;209.6 Oneida;215.2 Helenwood;218.8 New River;222.1 Robbins;224.0 Rugby Road;226.0 Glen Mary;231.8 Sunbright;234.9 Pilot Mountain;236.7 Annadel;241.3 Lancing;246.3 Nemo;251.4 Camp Austin;254.5 Oakdale;258.4 Harriman;260.6 Emory Gap;264.1 Cardiff;267.8 Rockwood;273.2 Glen Alice;276.1 Roddy;280.6 Lorraine;283.4 Spring City;287.9 Pennine;293.7 Evensville;299.9 Dayton;305.2 Graysville;307.7 Coulterville;309.8 Sale Creek;312.8 Bakewell;317.2 Rathburn;321.1 Daisy;322.2 Montlake;324.7 Cave Springs;328.8 Hixon;333.9 Boyce;338.2 Chattanooga
+> t50s
+27 D p Carolina Special: Cincinnati 8.50;Lexington (Ky.) 10.45;Nicholasville t11.00;Wilmore t11.06;Danville (Ky.) 11.30/11.50;Somerset 12.53/1.05;Stearns f2.04;Oakdale 3.45
+1 D p Ponce de Leon: Cincinnati 8.15;Ludlow 8.19;Williamstown f9.11;Georgetown (Ky.) f9.47;Lexington (Ky.) 10.10;Danville (Ky.) 10.55/11.10;Junction City 11.20;Somerset 12.17/12.30;Stearns f1.28;Oneida f1.50;Oakdale 3.05/3.10;Harriman z3.16;Rockwood 3.32;Spring City z3.53;Dayton z4.15;Chattanooga 5.20
+3 D a Royal Palm: Cincinnati 8.00;Ludlow f8.04;Georgetown (Ky.) x9.28;Lexington (Ky.) 9.50;Danville (Ky.) 10.30/10.35;Somerset 11.34/11.40;Stearns 12.35;Oneida 12.59;Oakdale 2.05/2.10;Harriman z2.16;Rockwood z2.30;Spring City z2.50;Dayton z3.10;Chattanooga 4.10
+15 D a: @Cincinnati 7.00 7.05 7.22 f7.27 f7.31 f7.36 f7.41 f7.45 f7.51 7.58 8.10 f8.15 f8.20 - 8.30 8.37 f8.47 f8.51 9.00 f9.06 f9.11 9.35 f9.44 9.52 10.09 f10.20 10.28 10.40/10.50 11.00 11.10 11.20 f11.26 11.35 - 11.48 - 11.59 - 12.10/12.20 - 12.40 f12.45 f12.50 f1.02 f1.08 f1.14 - 1.30 1.40 - f1.50 2.05 2.13 2.20 - - f2.40 2.50 f2.55 - 3.05 f3.13 f3.20 3.25/3.30 f3.37 3.43 f3.49 4.00 f4.07 f4.11 f4.17 4.25 f4.31 f4.38 4.48 f4.56 f5.00 f5.03 f5.07 5.14 5.24 - f5.32 f5.38 f5.47 6.00
+> t50n up
+16 D a: @Cincinnati 5.45 5.40 5.30 f5.22 f5.17 f5.12 f5.08 f5.04 4.59 4.52 4.45 f4.36 f4.30 - f4.20 4.13 f4.05 f4.00 3.53 f3.45 f3.41 3.35 f3.15 3.07 2.58 f2.50 2.42 2.25/2.30 2.15 2.03 1.53 f1.46 1.40 - 1.28 - 1.15 - 12.50/1.00 - 12.30 f12.25 f12.20 f12.09 f12.02 f11.55 - 11.40 11.30 - f11.20 11.10 10.55 10.47 - - f10.29 10.20 f10.13 - 10.02 f9.48 f9.41 9.25/9.35 f9.17 9.12 f9.06 9.00 f8.50 f8.45 f8.40 8.35 f8.27 f8.20 8.12 f8.00 f7.56 f7.53 f7.49 7.44 7.38 - f7.29 f7.23 f7.15 7.05
+4 D p Royal Palm: Chattanooga 12.01;Rockwood h1.35;Oakdale 1.55/2.00;Oneida 3.20;Stearns 3.45;Somerset 4.35/4.45;Junction City 5.45;Danville (Ky.) 5.55/6.05;Lexington (Ky.) 7.05;Ludlow b8.45;Cincinnati 8.55
+28 D p Carolina Special: Oakdale 11.05;Oneida 12.28;Stearns f12.53;Somerset 1.44/1.55;Danville (Ky.) 3.00/3.15;Lexington (Ky.) 4.10;Cincinnati 6.00
+2 D p Ponce de Leon: Chattanooga 10.15;Dayton f11.10;Spring City f11.32;Rockwood 11.52;Oakdale 12.15/12.20;Oneida f1.36;Stearns f1.58;Burnside f2.33;Somerset 2.46/2.55;Danville (Ky.) 4.05/4.10;Wilmore e4.34;Nicholasville e4.42;Lexington (Ky.) 5.05;Georgetown (Ky.) 5.20;Williamstown f6.00;Ludlow 6.45;Cincinnati 6.55

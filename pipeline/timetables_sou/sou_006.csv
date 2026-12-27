@@ -1,0 +1,81 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=passenger name="Carolina Special"
+#train col=c1 num=28 dir=up days="daily" kind=passenger name="Carolina Special"
+#train col=c2 num=10 dir=up days="daily" kind=passenger
+#train col=c3 num=9 dir=down days="daily" kind=passenger
+#train col=c4 num=11 dir=down days="daily" kind=passenger
+#train col=c5 num=12 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Charleston, S.C.|SOU_CHARLESTON_SC",1,E,8.00a,8.15p,,,3.30p,12.45p
+12.5,"Ashley Phosphate, S.C.|SOU_ASHLEY_PHOSPHATE_SC",0,E,,,,,f3.54p,f12.12p
+17.2,"Ladson, S.C.|SOU_LADSON_SC",0,E,,,,,f4.00p,f12.04p
+21.8,"Summerville, S.C.|SOU_SUMMERVILLE_SC",1,E,8.32a,7.32p,,,4.10p,11.55a
+26.2,"Jedburg, S.C.|SOU_JEDBURG_SC",0,E,,,,,f4.17p,f11.44a
+31.4,"Ridgeville, S.C.|SOU_RIDGEVILLE_SC",0,E,,,,,4.27p,11.35a
+37.0,"Dorchester, S.C.|SOU_DORCHESTER_SC",0,E,,,,,f4.37p,f11.25a
+41.2,"Pregnall, S.C.|SOU_PREGNALL_SC",0,E,,,,,f4.44p,f11.18a
+47.8,"St. George's, S.C.|SOU_ST_GEORGES_SC",1,E,9.06a,7.02p,,,4.54p,11.10a
+52.2,"Reevesville, S.C.|SOU_REEVESVILLE_SC",0,E,,,,,5.01p,10.59a
+62.5,"Branchville, S.C.|SOU_BRANCHVILLE_SC",1,E,9.25a,6.43p,,,5.20p,10.45a
+71.0,"Rowesville, S.C.|SOU_ROWESVILLE_SC",0,E,,,,,5.33p,10.30a
+75.2,"Felder, S.C.|SOU_FELDER_SC",0,E,,,,,f5.40p,
+79.6,"Orangeburg, S.C.|SOU_ORANGEBURG_SC",1,E,9.50a,6.18p,,,5.48p,10.20a
+85.9,"Jamison, S.C.|SOU_JAMISON_SC",0,E,,,,,f6.04p,f10.10a
+89.1,"Riley, S.C.|SOU_RILEY_SC",0,E,,,,,f6.10p,f10.05a
+92.4,"St. Matthews, S.C.|SOU_ST_MATTHEWS_SC",1,E,10.10a,5.55p,,,6.16p,9.56a
+95.3,"Singleton, S.C.|SOU_SINGLETON_SC",0,E,,,,,f6.20p,f9.47a
+99.7,"Fort Motte, S.C.|SOU_FORT_MOTTE_SC",0,E,,,,,6.27p,9.39a
+105.8,"Kingville, S.C.|SOU_KINGVILLE_SC",0,E,,,,,6.40p,9.26a
+110.5,"Gadsden, S.C.|SOU_GADSDEN_SC",0,E,,,,,f6.46p,f9.16a
+118.0,"Hopkins, S.C.|SOU_HOPKINS_SC",0,E,,,,,f6.56p,f9.06a
+128.8,"Columbia, S.C.|SOU_COLUMBIA_SC",1,E,ar 11.10a / lv 11.20a,ar 4.45p / lv 5.00p,9.55p,5.30a,7.30p,8.45a
+143.6,"Bookman, S.C.|SOU_BOOKMAN_SC",0,E,,,,5.53a,,
+155.0,"Alston, S.C.|SOU_ALSTON_SC",0,E,f11.57a,f4.00p,f9.12p,f6.15a,,
+156.2,"Parr, S.C.|SOU_PARR_SC",0,E,,,f9.07p,f6.19a,,
+163.8,"Dawkins, S.C.|SOU_DAWKINS_SC",0,E,,,f8.55p,f6.33a,,
+167.1,"Strother, S.C.|SOU_STROTHER_SC",0,E,,,f8.50p,f6.38a,,
+169.1,"Blair, S.C.|SOU_BLAIR_SC",0,E,,,f8.46p,f6.42a,,
+174.7,"Shelton, S.C.|SOU_SHELTON_SC",0,E,,,8.38p,f6.52a,,
+181.9,"Carlisle, S.C.|SOU_CARLISLE_SC",1,E,12.35p,3.20p,8.26p,7.08a,,
+186.1,"Santuc, S.C.|SOU_SANTUC_SC",0,E,,,,f7.17a,,
+194.9,"Union, S.C.|SOU_UNION_SC",1,E,1.00p,3.00p,8.06p,7.40a,,
+199.4,"Bonham, S.C.|SOU_BONHAM_SC",0,E,,,f7.58p,f7.50a,,
+204.8,"Jonesville, S.C.|SOU_JONESVILLE_SC",0,E,,,7.48p,8.02a,,
+211.6,"Pacolet, S.C.|SOU_PACOLET_SC",0,E,,,7.37p,8.15a,,
+214.8,"Whitestone, S.C.|SOU_WHITESTONE_SC",0,E,,,,f8.21a,,
+217.2,"Camp Croft, S.C.|SOU_CAMP_CROFT_SC",0,E,,,f7.25p,f8.27a,,
+220.1,"East Spartanburg, S.C.|SOU_EAST_SPARTANBURG_SC",0,E,,,f7.21p,f8.30a,,
+223.1,"Spartanburg, S.C.|SOU_SPARTANBURG_SC",1,E,ar 1.50p / lv 2.15p,ar 1.55p / lv 2.15p,ar 6.35p / lv 7.15p,ar 8.50a / lv 9.10a,,
+224.8,"Hayne, S.C.|SOU_HAYNE_SC",0,E,,,,,,
+232.4,"Campton, S.C.|SOU_CAMPTON_SC",0,E,,,f6.08p,f9.36a,,
+235.1,"Inman, S.C.|SOU_INMAN_SC",0,E,2.45p,1.25p,6.04p,9.48a,,
+237.4,"Mascott, S.C.|SOU_MASCOTT_SC",0,E,,,,f9.52a,,
+238.5,"Gramling, S.C.|SOU_GRAMLING_SC",0,E,,,f5.54p,f9.54a,,
+241.4,"Campobello, S.C.|SOU_CAMPOBELLO_SC",0,E,,f1.10p,5.48p,9.59a,,
+246.3,"Landrum, S.C.|SOU_LANDRUM_SC",0,E,3.05p,1.00p,5.39p,10.09a,,
+249.9,"Tryon, N.C.|SOU_TRYON_NC",1,E,3.12p,12.52p,5.29p,10.20a,,
+255.7,"Melrose, N.C.|SOU_MELROSE_NC",0,E,,,5.13p,10.35a,,
+258.8,"Saluda, N.C.|SOU_SALUDA_NC",1,E,3.45p,12.30p,5.00p,10.50a,,
+264.1,"Tuxedo, N.C.|SOU_TUXEDO_NC",0,E,3.56p,12.20p,f4.46p,11.02a,,
+267.4,"Flat Rock, N.C.|SOU_FLAT_ROCK_NC",0,E,f4.05p,12.10p,4.39p,11.10a,,
+270.9,"Hendersonville, N.C.|SOU_HENDERSONVILLE_NC",1,E,4.15p,12.03p,4.28p,11.25a,,
+273.3,"Smyth, N.C.|SOU_SMYTH_NC",0,E,,,f4.24p,f11.30a,,
+274.6,"Hilgirt, N.C.|SOU_HILGIRT_NC",0,E,,,f4.20p,f11.32a,,
+275.2,"Mountain Home, N.C.|SOU_MOUNTAIN_HOME_NC",0,E,,,,f11.33a,,
+276.5,"Naples, N.C.|SOU_NAPLES_NC",0,E,,,f4.16p,f11.35a,,
+279.2,"Fletcher, N.C.|SOU_FLETCHER_NC",0,E,4.36p,11.50a,4.12p,11.40a,,
+282.0,"Arden, N.C.|SOU_ARDEN_NC",0,E,,,4.07p,11.45a,,
+283.5,"Skyland, N.C.|SOU_SKYLAND_NC",0,E,4.45p,11.43a,f4.04p,f11.50a,,
+287.6,"Buena Vista, N.C.|SOU_BUENA_VISTA_NC",0,E,,,f3.58p,f11.59a,,
+290.7,"Biltmore, N.C.|SOU_BILTMORE_NC",1,E,5.00p,11.28a,3.48p,12.09p,,
+292.7,"Asheville, N.C.|SOU_ASHEVILLE_NC",1,E,ar 5.10p / lv 5.30p,ar 11.00a / lv 11.20a,3.40p,12.20p,,
+315.0,"Marshall, N.C.|SOU_MARSHALL_NC",1,E,6.10p,10.20a,,,,
+330.9,"Hot Springs, N.C.|SOU_HOT_SPRINGS_NC",1,E,6.38p,9.50a,,,,
+358.1,"Newport, Tenn.|SOU_NEWPORT_TN",1,E,7.21p,9.05a,,,,
+380.1,"Morristown, Tenn.|SOU_MORRISTOWN_TN",1,E,ar 8.05p / lv 8.10p,ar 8.13a / lv 8.17a,,,,
+392.9,"Jefferson City, Tenn.|SOU_JEFFERSON_CITY_TN",1,E,8.29p,7.55a,,,,
+421.9,"Knoxville, Tenn.|SOU_KNOXVILLE_TN",1,E,ar 9.10p / lv 9.40p,ar 6.50a / lv 7.15a,,,,
+442.8,"Clinton, Tenn.|SOU_CLINTON_TN",1,E,10.28p,6.06a,,,,
+457.5,"Oliver Springs, Tenn.|SOU_OLIVER_SPRINGS_TN",1,E,10.58p,5.33a,,,,
+472.5,"Harriman (Devonia St.), Tenn.|SOU_HARRIMAN_DEVONIA_ST_TN",1,E,11.35p,5.05a,,,,
+477.7,"Oakdale, Tenn.|SOU_OAKDALE_TN",1,E,11.50p,4.50a,,,,

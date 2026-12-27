@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=11 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"York, Ala.|SOU_YORK_AL",1,E,8.00a,1.01p
+4.5,"Curl, Ala.|SOU_CURL_AL",0,E,f8.13a,f12.45p
+9.8,"Lilita, Ala.|SOU_LILITA_AL",0,E,8.30a,12.30p
+13.0,"Coatopa, Ala.|SOU_COATOPA_AL",0,E,8.40a,10.15a
+22.7,"McDowell, Ala.|SOU_MCDOWELL_AL",1,E,9.15a,9.45a

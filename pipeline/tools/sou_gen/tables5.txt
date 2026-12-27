@@ -1,0 +1,51 @@
+# The Southern, pages 524 and 525. Table 87: miles between Sheffield and Tuscumbia are printed 165.8 and 164.8 (the station at Sheffield is off the through line); the trains run in and back out: Tuscumbia taken as 167.8, and 3.0 added to the printed miles beyond it.
+= T87 Chattanooga - Memphis
+!C
+0 Chattanooga;38.4 Stevenson;44.9 Fackler;50.7 Hollywood;56.0 Scottsboro;61.5 Larkinsville;65.6 Limrock;71.8 Woodville;76.5 Paint Rock (Ala.);80.7 Gurley;86.0 Brownsboro;88.7 Ryland;92.7 Chase;97.3 Huntsville;102.4 Elko (Ala.);107.1 Madison (Ala.);112.6 Greenbrier;114.7 Belle Mina;118.2 Irvinton;121.7 Decatur;127.8 Trinity;134.2 Hillsboro (Ala.);137.9 Wheeler;141.3 Courtland (Ala.);147.0 Town Creek;154.3 Leighton;160.4 Hobgood;165.8 Sheffield;167.8 Tuscumbia;179.3 Barton (Ala.);184.1 Cherokee;189.5 Margerum;197.9 Iuka;205.5 Burnsville (Miss.);212.1 Glens;220.2 Corinth (Miss.);225.6 Wenasoga;229.4 Chewalla;233.0 Cypress;238.9 Pocahontas;244.0 Middleton;249.1 Rogers Spring;255.6 Saulsbury;261.3 Grand Junction;264.3 La Grange;274.2 Moscow;282.2 Rossville;289.3 Collierville;292.8 Bailey;298.6 Germantown (Tenn.);304.0 White;306.4 Normal;307.7 Buntyn;313.7 Memphis
+> t87w
+45 D p The Tennessean: Chattanooga 11.50;Stevenson x1.00;Scottsboro x1.21;Huntsville 2.20;Decatur 3.05;Sheffield 4.05/4.15;Tuscumbia 4.23;Iuka v4.58;Corinth (Miss.) 5.31;Middleton v6.00;Grand Junction 6.23;Buntyn 7.19;Memphis 7.45
+7 D p: @Chattanooga 4.15 5.25 f5.34 f5.42 5.50 f5.59 f6.05 f6.13 6.20 f6.29 f6.36 - f6.45 7.05 f7.13 7.19 f7.26 f7.30 - 7.53 f8.02 f8.10 f8.15 8.21 8.29 8.39 - 9.00/9.05 9.11
+35 D a: @Chattanooga 7.45 8.55 f9.03 f9.10 9.23 f9.33 f9.38 f9.46 9.54 10.00 f10.07 - f10.19 10.40 - 10.55 f11.02 f11.06 - 11.30 f11.39 f11.47 f11.52 11.58 12.06 12.15 - 12.35/12.45 1.03 f1.20 1.29 1.38 1.51 2.02 f2.10 2.35 f2.45 2.51 f2.57 3.07 3.17 f3.27 3.37 3.49 f3.55 4.10 4.22 4.33 f4.40 4.52 f4.59 5.03 5.07 5.35
+> t87e up
+8 D a: @Chattanooga 10.50 9.30 9.18 9.10 9.00 8.53 8.48 8.40 8.33 8.27 8.21 - 8.13 8.05 f7.46 7.40 f7.33 7.29 - 7.15 6.54 6.47 6.42 6.37 6.27 6.16 - 5.54/6.00 5.47
+36 D a: @Chattanooga 6.25 5.10 f4.55 f4.45 4.30 f4.23 f4.17 f4.08 4.00 3.53 f3.46 - f3.37 3.25 - 2.57 f2.48 f2.44 - 2.25 f2.01 f1.53 f1.46 1.40 1.30 1.20 - 12.45/1.00 12.32 f12.08 12.01 11.52 11.36 11.26 f11.15 11.03 f10.38 10.32 f10.26 10.19 10.10 f10.01 9.52 9.42 f9.34 9.19 9.06 8.55 f8.47 8.37 f8.27 8.22 8.18 8.00
+46 D p The Tennessean: Memphis 7.40;Buntyn 7.58;Grand Junction 8.50;Middleton t9.10;Corinth (Miss.) 9.50;Iuka t10.19;Tuscumbia 10.57;Sheffield 11.05/11.15;Decatur 12.10;Huntsville 12.45;Scottsboro z1.38;Stevenson z2.00;Chattanooga 3.10
+# Table 88: the mixed trains of the note (daily except Sunday, end times only; no number): Clinton 8.55 - Jellico 11.55 a.m., Jellico 6.40 - Fonde 9.15; Fonde 9.55 - Jellico 11.40, Jellico 7.30 - Clinton 11.30 a.m. 27 and 28 are Table 32's.
+= T88 Clinton - Jellico - Fonde
+0 Clinton;5.9 Offutt;7.8 Knapp;10.5 Lake City (Tenn.);14.8 Vasper;17.5 Careyville;23.4 Turley;26.1 Buckeye;28.1 Pioneer;34.2 Elk Valley;41.1 Newcomb;44.4 Jellico;53.2 Hyde;55.6 Anthras;56.7 Dilley;58.2 Clairfield;60.4 Valley Creek;62.3 Pruden;63.8 Fonde
+> t88n
+MX1 S a: Clinton 8.55;Jellico 11.55
+MX2 S a: Jellico 6.40;Fonde 9.15
+> t88s up
+MX3 S a: Fonde 9.55;Jellico 11.40
+MX4 S a: Jellico 7.30;Clinton 11.30
+# Table 93: Jesup - Jacksonville over the Atlantic Coast Line, no miles printed (94.9 taken, as in Table 14). 7 and 8 Jesup - Brunswick are motor trains of their own (-a).
+= T93 Macon - Jesup - Jacksonville
+0 Macon;9.3 Reids;16.0 Bullard;20.0 Adams Park;26.1 Westlake;32.7 McGriff;38.7 Cochran;44.4 Empire;50.0 Gresston;58.3 Eastman;67.9 Chauncey;73.7 Achord;76.9 Helena (Ga.);78.3 McRae;83.3 Scotland;88.3 Towns;95.1 Lumber City;102.4 Hazlehurst;108.5 Graham (Ga.);111.8 Prentiss;115.0 Baxley;118.9 Wheaton;124.5 Surrency;129.4 Brentwood;140.3 Odum;149.6 Jesup;244.5 Jacksonville
+> t93s
+7 D a Kansas City-Florida Special: Macon 12.55;Cochran 1.53;Eastman 2.32;Chauncey f2.47;Helena (Ga.) 2.59;McRae 3.07;Scotland g3.14;Lumber City 3.35;Hazlehurst 3.48;Graham (Ga.) h3.58;Baxley 4.16;Surrency f4.34;Odum f4.53;Jesup 5.15;Jacksonville 7.30
+27 D a motor The Cracker: @Macon 11.10 f11.29 f11.38 f11.44 f11.54 f12.04 12.20 12.30 12.37 1.01 1.15 f1.26 1.32 1.40 1.47 1.55 2.07 2.20 2.30 f2.40 2.48 f2.54 3.04 - 3.20 3.40
+> t93n up
+8 D p Kansas City-Florida Special: Jacksonville 9.05;Jesup 11.10;Odum f11.28;Surrency f11.45;Baxley 12.01;Graham (Ga.) h12.17;Hazlehurst 12.28;Lumber City 12.40;Scotland g1.00;McRae 1.09;Helena (Ga.) 1.19;Chauncey f1.33;Eastman 1.47;Empire f2.09;Cochran 2.18;Macon 3.40
+26 D a motor The Cracker: @Macon 3.35 f3.13 f3.03 f2.56 f2.46 f2.36 2.26 2.12 2.05 1.52 1.36 f1.26 1.20 1.12 1.00 12.49 12.37 12.25 12.15 f12.06 12.01 f11.50 11.43 - 11.29 11.15
+= T93b Jesup - Brunswick
+0 Jesup;6.6 Gardi;9.5 Pendarvis;16.5 Mt. Pleasant (Ga.);20.2 Everett;30.3 Sterling;33.8 Southern Junction;39.3 Brunswick
+> t93s_b
+27 D p motor The Cracker: @Jesup 3.40 - f3.59 f4.11 4.18 f4.33 4.39 5.00
+7-a D a motor: @Jesup 5.40 - f6.00 f6.11 6.19 f6.38 6.47 7.10
+> t93n_b up
+26 D a motor The Cracker: @Jesup 11.15 - f10.39 f10.27 10.21 f10.06 10.00 9.45
+8-a D p motor: @Jesup 11.00 - f10.30 f10.18 10.11 f9.56 9.50 9.35
+= T94 Valdosta - Palatka
+0 Valdosta;6.0 Dasher;11.8 Lake Park;19.1 Jennings;30.6 Jasper (Fla.);41.2 Genoa;44.7 Facil;48.1 White Springs;54.4 Winfield (Fla.);60.0 Lake City (Fla.);70.7 Lulu;81.3 Lake Butler;87.4 New River (Fla.);92.3 Sampson City;98.0 Hampton (Fla.);101.8 Theressa;106.9 Keystone Heights;108.3 Lake Geneva;112.9 Putnam Hall;115.5 Grandin;117.5 Florahome;123.8 Carraway;135.4 Palatka
+> t94s
+M13 S a: @Valdosta 7.00 - 7.35 7.50 8.15 f8.35 - 8.50 - 9.25 f9.50 10.15 f10.30 10.40 11.25 12.05 - f12.25 f12.45 f1.00 - - 3.00
+> t94n up
+M14 S a: @Valdosta 6.00 - 4.25 4.00 3.30 f3.05 - 2.40 - 1.55 f12.55 12.20 f11.55 11.45 11.25 10.55 - f10.35 f10.20 f10.10 - - 9.00
+= T98 St. Louis - Louisville - Danville
+!C
+0 St. Louis;3.2 East St. Louis;17.5 Belleville;24.1 Scott Field;32.9 New Baden;38.0 Albers;42.1 Germantown (Ill.);46.6 Bartelso;52.9 Posey;57.6 Hoffman;65.1 Centralia;72.1 Walnut Hill;78.2 Dix;87.3 Mt. Vernon (Ill.);93.4 Marlow (Ill.);96.1 Bluford;101.8 Keenes;104.7 Wayne City;107.8 Sims;117.6 Fairfield;121.8 Merriam;126.1 Golden Gate;129.1 Ellery;134.4 Albion;138.5 Brown's;142.6 Bellmont;145.7 Maud;151.1 Mt. Carmel;162.5 Princeton (Ind.);170.0 Francisco;175.6 Oakland City;183.8 Winslow;190.1 Velpen;194.9 Duff;199.6 Huntingburg;206.9 St. Anthony;214.5 Birdseye;216.5 Riceville (Ind.);219.4 Eckerty;222.8 Taswell;228.9 English;231.8 Temple;236.3 Marengo;240.6 Milltown;244.4 De Pauw;248.0 Ramsey;251.2 Corydon Junction;253.5 Crandall;259.4 Georgetown (Ind.);262.4 Duncan (Ind.);268.3 New Albany;277.1 Louisville;283.9 Buechel;288.1 Jeffersontown;290.7 Tucker;294.7 Fisherville;297.2 Clark;301.4 Veechdale;304.8 Joyes;309.3 Shelbyville;313.3 Hooper;316.3 Hemp Ridge;319.0 Waddy;323.9 Avenstoke;328.2 Alton;332.2 Lawrenceburg;336.7 McBrayer;338.7 Nevin;340.6 Salvisa;342.7 Vanarsdell;345.6 Talmage;352.9 Harrodsburg;362.1 Danville (Ky.)
+> t98e
+23 D a: @St. Louis 7.50 8.10 8.42 8.58 9.08 f9.15 f9.21 f9.28 f9.36 f9.43 9.50 f10.21 f10.30 10.45 f11.05 f11.10 f11.18 11.24 f11.29 11.43 - 11.56 - 12.11 12.20 f12.29 f12.34 12.55 1.20 f1.38 1.47 2.00 - - 2.36 2.51 3.03 - f3.12 f3.19 3.31 - 3.45 3.55 f4.05 4.17 4.26 4.34 4.44 f4.49 5.00 6.45 f6.58 f7.05 f7.10 f7.17 f7.24 - - 7.48 f7.58 f8.04 f8.09 f8.16 f8.23 8.43 - f8.53 f8.57 - f9.04 9.30 10.00
+> t98w up
+24 D a: @St. Louis 6.10 5.45 5.07 4.48 4.35 f4.28 f4.22 f4.15 f4.07 f4.00 3.40 f3.24 f3.10 2.50 f2.34 f2.29 f2.20 2.13 f2.08 1.51 - f1.34 - 1.22 1.15 f1.08 f1.03 12.55 12.30 f12.06 11.53 11.40 - - 11.05 10.44 10.33 - f10.23 f10.16 10.02 - f9.46 9.38 f9.28 f9.22 9.16 9.10 f9.01 - 8.32 7.25 f7.10 f7.04 f7.00 f6.51 f6.46 - - 6.25 f6.14 f6.09 f6.04 f5.56 f5.48 5.28 - f5.19 f5.16 - f5.10 4.50 4.30

@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=4 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Danville, Va.|SOU_DANVILLE_VA",1,E,7.15a,2.30p
+19.8,"Leaksville Junction, Va.|SOU_LEAKSVILLE_JUNCTION_VA",1,E,ar 8.00a / lv 9.18a,ar 1.27p / lv 1.40p
+30.3,"Axton, Va.|SOU_AXTON_VA",0,E,9.54a,12.57p
+43.1,"Martinsville, Va.|SOU_MARTINSVILLE_VA",0,E,10.45a,12.22p
+47.2,"Koehler, Va.|SOU_KOEHLER_VA",1,E,11.05a,11.55a
+48.4,"Fieldale, Va.|SOU_FIELDALE_VA",1,E,11.10a,11.40a

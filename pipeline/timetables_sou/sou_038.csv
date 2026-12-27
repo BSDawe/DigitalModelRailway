@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=10 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bulls Gap, Tenn.|SOU_BULLS_GAP_TN",1,E,10.30a,4.20p
+2.9,"White Horn, Tenn.|SOU_WHITE_HORN_TN",0,E,f10.40a,f4.07p
+5.6,"Otes, Tenn.|SOU_OTES_TN",0,E,f10.48a,f4.00p
+8.0,"Persia, Tenn.|SOU_PERSIA_TN",0,E,10.53a,f3.55p
+9.3,"Coran, Tenn.|SOU_CORAN_TN",0,E,11.00a,3.50p
+10.8,"Austins Mill, Tenn.|SOU_AUSTINS_MILL_TN",0,E,f11.05a,f3.40p
+13.9,"Rogersville, Tenn.|SOU_ROGERSVILLE_TN",1,E,11.20a,3.30p

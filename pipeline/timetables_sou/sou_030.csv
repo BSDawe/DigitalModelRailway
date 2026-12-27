@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/sou_lines.py (the notes are with the transcriptions, timetables_sou/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=71 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=70 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Corryton, Tenn.|SOU_CORRYTON_TN",1,E,6.42a,2.15p
+3.9,"Luttrell, Tenn.|SOU_LUTTRELL_TN",0,E,f6.52a,f2.05p
+9.2,"Powder Springs, Tenn.|SOU_POWDER_SPRINGS_TN",0,E,f7.07a,f1.50p
+14.8,"Washburn, Tenn.|SOU_WASHBURN_TN",0,E,f7.22a,f1.35p
+19.8,"Liberty Hill, Tenn.|SOU_LIBERTY_HILL_TN",0,E,f7.30a,f1.25p
+20.0,"Williams Springs, Tenn.|SOU_WILLIAMS_SPRINGS_TN",0,E,f7.37a,f1.15p
+27.6,"Lone Mountain, Tenn.|SOU_LONE_MOUNTAIN_TN",0,E,f8.05a,f12.55p
+31.8,"Tazewell, Tenn.|SOU_TAZEWELL_TN",1,E,f8.20a,f12.35p
+35.8,"Cloud, Tenn.|SOU_CLOUD_TN",0,E,f8.30a,f12.05p
+43.5,"Arthur, Tenn.|SOU_ARTHUR_TN",0,E,f8.50a,f11.40a
+46.1,"Tiprell, Tenn.|SOU_TIPRELL_TN",0,E,f9.00a,f11.30a
+47.6,"Cumberland Gap, Tenn.|SOU_CUMBERLAND_GAP_TN",1,E,9.10a,11.00a

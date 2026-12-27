@@ -1,0 +1,84 @@
+# The Southern, pages 516 and 517. The Carolina Special, Goldsboro / Charleston - Cincinnati: 21 (Goldsboro - Greensboro - Winston-Salem - Barber - Asheville), 27 to Oakdale, 28 to Cincinnati; back 27 to Oakdale, 28 to Asheville, 22 to Goldsboro (the columns "27-28": the change taken at Oakdale, where Table 50 meets Table 32).
+# Table 33: Ashley Phosphate and Ladson from Table 43.
+# Table 28's columns 21 and 22 wait at Barber three hours (12.40 - 3.50, 12.35 - 3.45): the train through Barber is Table 31's; the Barber - Charlotte and Barber - Salisbury parts are pieces of their own (-a, -b). Table 27 (Charlotte - Mooresville) is Table 28 again.
+# 11 and 12 of Tables 31 and 32 (-k) are Salisbury - Knoxville trains, not the 11 and 12 of Table 1 (Danville - Greenville): so the list of through coach service, page 521.
+= T20 Richmond - Danville
+0 Richmond;3.8 Granite;7.2 Bon Air;9.8 Robious;12.3 Midlothian;17.1 Hallsboro;20.3 Moseley;26.1 Mattoax;29.7 Chula;35.2 Amelia;42.6 Jetersville;52.7 Burkeville;60.2 Green Bay;64.2 Meherrin;68.0 Simplicity;72.7 Keysville;82.6 Drake's Branch;86.1 Saxe;89.0 Randolph;93.5 Clover;99.3 Scottsburg;108.2 South Boston;116.7 New's Ferry;121.0 Pace;126.2 Barksdale;129.0 Sutherlin;134.8 Ringgold;139.7 Danville (Va.)
+> t20w
+11 D p: @Richmond 11.00 - f11.20 - f11.28 - f11.40 - f12.01 f12.12 f12.24 12.40 f12.50 f12.56 - 1.18 1.30 f1.38 - f1.50 f1.58 2.10 - f2.43 - f2.56 - 3.20
+7 D p: @Richmond 3.00 f3.08 3.14 f3.19 3.25 f3.33 3.39 3.48 4.00 4.10 4.25 4.40 f4.57 5.04 - 5.25 5.40 5.51 5.56 6.07 6.18 6.30 f6.50 6.57 f7.05 7.10 7.18 7.30
+> t20e up
+12 D a: @Richmond 8.15 - 7.58 f7.54 7.49 7.39 7.33 f7.21 7.15 7.05 f6.55 6.35 f6.18 6.12 f6.05 5.50 5.39 f5.30 f5.25 5.18 f5.06 4.53 f4.33 f4.25 f4.17 f4.12 f4.02 3.50
+14 D p: @Richmond 5.20 f5.09 5.03 f4.57 4.51 f4.42 4.35 4.25 4.20 4.10 4.00 3.35 3.23 3.18 f3.12 3.02 2.52 2.40 2.34 2.27 2.16 2.00 1.40 1.33 f1.25 1.20 1.11 1.00
+= T21 Greensboro - Goldsboro
+0 Greensboro;8.0 McLeansville;14.7 Gibsonville;16.7 Elon College;19.2 Glen Raven;21.4 Burlington;23.1 Graham;25.8 Haw River;31.7 Mebane;37.0 Efland;40.9 Hillsboro;46.4 Glenn;54.0 West Durham;55.0 Durham;56.7 East Durham;68.7 Morrisville;72.8 Cary;81.2 Raleigh;86.9 Garner;90.1 Auburn;96.1 Clayton;103.7 Wilson Mills;109.2 Selma (N.C.);111.9 Pine Level;117.7 Princeton (N.C.);123.7 Rose;129.2 Goldsboro
+> t21e
+22 D p Carolina Special: @Greensboro 7.00 - f7.21 f7.25 - 7.35 f7.38 f7.48 f8.00 f8.07 f8.12 - - 8.50 - - f9.19 9.36/9.56 f10.07 - f10.23 f10.35 10.52 f11.12 f11.25 f11.34 11.46
+14 D a: @Greensboro 5.55 f6.08 6.17 6.22 - 6.40 6.45 6.50 7.00 f7.08 7.13 f7.22 - 7.55 - f8.20 8.29 8.40/9.00 f9.10 - 9.23 f9.35 9.55 f10.05 10.15 f10.25 10.45
+112 D a: @Greensboro 1.20 - 1.42 f1.45 - 2.03 2.07 2.12 2.23 - 2.35 - - 3.15 - 3.38 f3.44 3.55/4.20 f4.30 f4.35 4.42 f4.53 5.15 f5.25 f5.35 - 6.00
+> t21w up
+21 D a Carolina Special: @Greensboro 9.25 f9.02 8.52 8.45 - 8.37 8.23 8.18 8.10 - 7.55 - - 7.35 - - 6.52 6.18/6.40 6.09 - 5.57 f5.47 5.40 f5.25 f5.18 - 5.00
+13 D p: @Greensboro 9.15 f8.53 f8.44 8.39 - 8.30 8.15 f8.08 8.00 f7.47 7.40 f7.29 - 7.15 - f6.35 6.29 5.50/6.15 5.40 - 5.25 f5.12 5.05 f4.43 4.35 f4.25 4.15
+111 D p: @Greensboro 1.15 - - - - 12.43 - - 12.27 - - - - 11.55 - - - 10.45/11.05 f10.20 - 10.07 f9.55 9.48 f9.28 f9.18 - 9.00
+= T26 Greensboro - Winston-Salem - North Wilkesboro
+0 Greensboro;3.0 Pomona;4.2 Terra Cotta;6.4 Guilford College;9.7 Friendship;17.4 Kernersville;28.4 Winston-Salem;36.0 Bethania;41.3 Rural Hall;45.9 Tobaccoville;50.5 Donnaha;56.7 Shoal;60.7 Siloam;67.4 Rockford;73.3 Crutchfield;77.5 Burch;83.7 Elkin;89.6 Ronda;94.0 Roaring River;103.0 North Wilkesboro
+> t26w
+5 D p: @Greensboro 9.45 f9.50 f9.53 f9.57 f10.02 10.13 10.30
+21 D a Carolina Special: @Greensboro 10.00 - f10.08 f10.12 f10.17 10.28 10.45
+1 D a: @Greensboro 7.05 f7.10 f7.12 f7.17 f7.23 7.34 7.55
+13 D a: @Winston-Salem 8.20 f8.34 8.48 f8.55 9.03 - f9.19 9.29 f9.40 - 10.10 10.22 10.30 10.50
+> t26e up
+10 D a: @Greensboro 9.30 f9.22 f9.20 9.15 f9.10 8.59 8.45
+22 D p Carolina Special: @Greensboro 6.15 - f6.04 5.59 f5.54 5.44 5.30
+8 D p: @Greensboro 11.00 - - f10.45 f10.40 10.29 10.15
+14 D p: @Winston-Salem 4.40 f4.16 4.06 f3.56 3.48 - 3.30 3.19 3.07 - 2.45 2.26 2.18 2.00
+= T28 Winston-Salem - Barber - Charlotte
+0 Winston-Salem;3.4 Hanes;9.5 Muddy Creek;12.3 Clemmons;16.5 Advance;21.0 Cornatzer;26.7 Mocksville;31.8 Cooleemee Junction;34.7 Woodleaf;39.9 Barber;46.9 Mount Ulla;50.8 Mazeppa;54.9 Mooresville;58.6 Mount Mourne;62.1 Davidson;63.7 Cornelius;65.6 Caldwell;68.3 Huntersville;71.8 Jopler;73.4 Croft;77.8 Derita;83.2 Charlotte
+> t28s
+21 D a Carolina Special: @Winston-Salem 11.00 f11.12 - 11.26 f11.33 f11.41 11.52 12.05 f12.15 12.40
+21-b D p: @Barber 3.50 f4.00 f4.06 4.16 f4.21 4.26 4.29 f4.33 4.38 - f4.46 f4.52 5.10
+> t28n up
+22-b D a: @Barber 12.35 12.12 f12.07 12.01 f11.48 11.44 11.38 f11.32 11.28 - f11.20 f11.14 11.00
+22 D p Carolina Special: @Winston-Salem 5.10 f4.52 - 4.40 f4.31 f4.21 4.12 4.00 3.54 3.45
+= T31 Salisbury - Asheville
+0 Salisbury;11.4 Barber;13.4 Cleveland (N.C.);18.4 Elmwood;25.6 Statesville;32.8 Eufola;38.4 Catawba;42.5 Claremont (N.C.);48.2 Newton;49.9 Conover;57.6 Hickory;62.0 Hildebran;67.9 Connelly Springs;71.5 Valdese;74.0 Drexel;78.5 Morganton;84.5 Glen Alpine;89.4 Bridgewater;94.3 Nebo;97.8 Clinchcross;99.7 Marion (N.C.);105.4 Greenlee;111.1 Old Fort;118.1 Graphite;123.2 Ridgecrest;125.1 Black Mountain;129.8 Swannanoa;134.3 Azalea;139.0 Biltmore;141.0 Asheville
+> t31w
+21-a D p: Salisbury 12.05;Barber 12.30
+21 D p Carolina Special: @Barber 12.50 d12.53 - 1.08 - f1.28 - 1.40 1.43 1.57 f2.05 2.20 2.28 2.33 2.40 2.50 - d3.05 e3.10 3.15 - 3.40 - 4.12 4.20 4.30 d4.40 4.48 5.00
+11-k D a: @Salisbury 9.00 9.20 9.25 9.35 9.45 f10.00 10.10 10.18 10.28 10.33 11.00 11.10 11.25 11.35 11.45 12.05 12.15 f12.22 12.30 f12.35 12.49 f12.59 1.15 - 1.45 1.50 2.00 2.13 2.20 2.30
+15 D a Asheville Special: @Salisbury 3.30 - - - 4.10 - - - 4.48 d4.51 5.15 - d5.35 5.45 - 6.00 f6.10 - - - 6.45 - 7.10 - 7.40 7.45 7.55 e8.05 8.15 8.30
+> t31e up
+22-a D p: Barber 3.50;Salisbury 4.10
+22 D a Carolina Special: @Barber 3.35 d3.30 - 3.12 - 2.52 - 2.34 f2.30 2.15 f2.05 1.50 1.42 1.35 1.25 1.15 - - f12.55 12.49 - 12.32 - f12.05 12.00 11.50 d11.42 11.32 11.25
+12-k D p: @Salisbury 7.30 7.00 6.55 f6.45 6.35 f6.15 6.08 6.00 5.50 5.45 5.25 4.55 4.45 4.35 4.22 4.10 4.00 f3.52 3.45 3.40 3.33 f3.25 3.12 - 2.40 2.33 2.23 2.13 2.03 1.55
+16 D p Asheville Special: @Salisbury 7.55 - - - 7.13 - - - 6.42 d6.37 6.22 - d6.05 d6.00 - 5.48 f5.40 - - - 5.14 - 4.56 - - 4.20 4.09 e4.01 3.53 3.45
+= T32 Asheville - Knoxville - Harriman - Oakdale
+0 Asheville;5.1 Craggy;11.5 Alexander;16.5 Volga;22.3 Marshall;29.9 Barnard;32.1 Sandy Bottom;38.2 Hot Springs;43.3 Paint Rock (N.C.);48.1 Wolf Creek;53.9 Delrio;60.7 Bridgeport;65.4 Newport;78.0 White Pine;81.2 Witt;87.4 Morristown;95.5 Talbott;100.2 Jefferson City;104.3 New Market;109.4 Hodges (Tenn.);112.6 Strawberry Plains;115.4 Mascot;129.2 Knoxville;131.2 K. C. Junction;137.4 Powell;142.6 Heiskell;150.1 Clinton;153.8 Laurel (Tenn.);157.9 Marlow;162.8 Poplar;164.8 Oliver Springs;168.0 Scandlyn;172.2 Elverton;175.2 De Armond;179.8 Harriman (Devonia St.);185.0 Oakdale!C
+> t32w
+27 D p Carolina Special: Asheville 5.30;Marshall 6.10;Hot Springs 6.38;Newport 7.21;Morristown 8.05/8.10;Jefferson City 8.29;Knoxville 9.10/9.40;Clinton 10.28;Oliver Springs 10.58;Harriman (Devonia St.) 11.35;Oakdale 10.50
+11-k D p: @Asheville 2.50 f3.01 3.13 - 3.33 3.47 f3.52 4.04 f4.15 f4.22 4.31 4.43 4.54 5.21 - 5.38/5.45 f5.58 6.06 f6.15 f6.22 f6.26 f6.30 6.55
+> t32e up
+28 D a Carolina Special: Oakdale 3.50;Harriman (Devonia St.) 5.05;Oliver Springs 5.33;Clinton 6.06;Knoxville 6.50/7.15;Jefferson City z7.55;Morristown 8.13/8.17;Newport 9.05;Hot Springs 9.50;Marshall 10.20;Asheville 11.00
+12-k D a: @Asheville 1.25 f1.13 1.01 - 12.42 12.23 f12.18 12.06 f11.55 f11.46 11.37 11.25 11.11 10.40 f10.35 10.13/10.20 f9.58 9.50 9.40 f9.32 f9.28 9.23 9.00
+= T33 Charleston - Columbia
+0 Charleston;12.5 Ashley Phosphate;17.2 Ladson;21.8 Summerville;26.2 Jedburg;31.4 Ridgeville;37.0 Dorchester;41.2 Pregnall;44.3 Byrd;47.8 St. George's;50.2 Badham;52.2 Reevesville;62.5 Branchville;66.6 Sixty-Six;71.0 Rowesville;75.2 Felder;79.6 Orangeburg;82.3 Stilton;85.9 Jamison;89.1 Riley;92.4 St. Matthews;95.3 Singleton;99.7 Fort Motte;105.8 Kingville;110.5 Gadsden (S.C.);114.0 Weston;118.0 Hopkins;123.9 Childs';128.8 Columbia
+> t33n
+11 D p: @Charleston 3.30 f3.54 f4.00 4.10 f4.17 4.27 f4.37 f4.44 - 4.54 - 5.01 5.20 - 5.33 f5.40 5.48 - f6.04 f6.10 6.16 f6.20 6.27 6.40 f6.46 - f6.56 - 7.30
+27 D a Carolina Special: Charleston 8.00;Summerville 8.32;St. George's 9.06;Branchville 9.25;Orangeburg 9.50;St. Matthews 10.10;Columbia 11.10
+> t33s up
+12 D a: @Charleston 12.45 f12.12 f12.04 11.55 f11.44 11.35 f11.25 f11.18 - 11.10 - 10.59 10.45 - 10.30 - 10.20 - f10.10 f10.05 9.56 f9.47 9.39 9.26 f9.16 - f9.06 - 8.45
+28 D p Carolina Special: Columbia 5.00;St. Matthews 5.55;Orangeburg 6.18;Branchville 6.43;St. George's 7.02;Summerville 7.32;Charleston 8.15
+= T34 Columbia - Spartanburg - Asheville
+0 Columbia;14.8 Bookman;26.2 Alston;27.4 Parr;35.0 Dawkins;38.3 Strother;40.3 Blair;45.9 Shelton;46.4 Herbert;53.1 Carlisle;57.3 Santuc;66.1 Union;70.6 Bonham;74.0 Lockhart Junction;76.0 Jonesville;82.8 Pacolet;86.0 Whitestone;88.4 Camp Croft;91.3 East Spartanburg;94.3 Spartanburg;95.8 Hayne;99.7 Sigsbee;103.4 Campton;106.1 Inman;108.4 Mascott;109.5 Gramling;112.4 Campobello;117.3 Landrum;120.9 Tryon;126.7 Melrose;129.8 Saluda;135.1 Tuxedo;138.4 Flat Rock (N.C.);141.9 Hendersonville;144.3 Smyth;145.6 Hilgirt;146.2 Mountain Home;147.5 Naples;150.2 Fletcher;153.0 Arden;154.5 Skyland;158.6 Buena Vista;161.7 Biltmore;163.7 Asheville
+> t34n
+27 D a Carolina Special: Columbia 11.20;Alston f11.57;Carlisle 12.35;Union 1.00;Spartanburg 1.50/2.15;Inman 2.45;Landrum 3.05;Tryon 3.12;Saluda 3.45;Tuxedo d3.56;Flat Rock (N.C.) f4.05;Hendersonville 4.15;Fletcher y4.36;Skyland y4.45;Biltmore 5.00;Asheville 5.10
+9 D a: @Columbia 5.30 c5.53 f6.15 f6.19 f6.33 f6.38 f6.42 f6.52 - 7.08 f7.17 7.40 f7.50 - 8.02 8.15 f8.21 f8.27 f8.30 8.50/9.10 - - f9.36 9.48 f9.52 f9.54 9.59 10.09 10.20 10.35 10.50 11.02 11.10 11.25 f11.30 f11.32 f11.33 f11.35 11.40 11.45 f11.50 f11.59 12.09 12.20
+> t34s up
+28 D a Carolina Special: Asheville 11.20;Biltmore 11.28;Skyland d11.43;Fletcher d11.50;Hendersonville 12.03;Flat Rock (N.C.) 12.10;Tuxedo 12.20;Saluda 12.30;Tryon 12.52;Landrum 1.00;Campobello f1.10;Inman 1.25;Spartanburg 1.55/2.15;Union 3.00;Carlisle 3.20;Alston f4.00;Columbia 4.45
+10 D p: @Columbia 9.55 - f9.12 f9.07 f8.55 f8.50 f8.46 8.38 - 8.26 - 8.06 f7.58 - 7.48 7.37 - f7.25 f7.21 6.35/7.15 - - f6.08 6.04 - f5.54 5.48 5.39 5.29 5.13 5.00 f4.46 4.39 4.28 f4.24 f4.20 - f4.16 4.12 4.07 f4.04 f3.58 3.48 3.40
+= T35 Union - Lockhart
+0 Union;7.9 Lockhart Junction;11.4 Kelly;14.1 Bald Rock;15.9 Adam;18.3 Robat;21.7 Lockhart
+> t35n
+M141 S a: Union 9.10;Lockhart Junction 9.30;Bald Rock f9.55;Lockhart 10.30
+> t35s up
+M142 S p: Lockhart 12.01;Bald Rock f12.25;Lockhart Junction 12.50;Union 1.15

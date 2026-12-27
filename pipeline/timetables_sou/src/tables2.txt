@@ -1,0 +1,621 @@
+# written by tools/sou_gen/gen.py
+
+@table t20w T20 Richmond - Danville
+@cols 11 7
+@days daily daily
+@start 11.00p 3.00p
+@section A E
+0.0 | Richmond | 11.00 3.00
+3.8 | Granite | - f3.08
+7.2 | Bon Air | f11.20 3.14
+9.8 | Robious | - f3.19
+12.3 | Midlothian | f11.28 3.25
+17.1 | Hallsboro | - f3.33
+20.3 | Moseley | f11.40 3.39
+26.1 | Mattoax | - 3.48
+29.7 | Chula | f12.01 4.00
+35.2 | Amelia | f12.12 4.10
+42.6 | Jetersville | f12.24 4.25
+52.7 | Burkeville | 12.40 4.40
+60.2 | Green Bay | f12.50 f4.57
+64.2 | Meherrin | f12.56 5.04
+68.0 | Simplicity | - -
+72.7 | Keysville | 1.18 5.25
+82.6 | Drake's Branch | 1.30 5.40
+86.1 | Saxe | f1.38 5.51
+89.0 | Randolph | - 5.56
+93.5 | Clover | f1.50 6.07
+99.3 | Scottsburg | f1.58 6.18
+108.2 | South Boston | 2.10 6.30
+116.7 | New's Ferry | - f6.50
+121.0 | Pace | f2.43 6.57
+126.2 | Barksdale | - f7.05
+129.0 | Sutherlin | f2.56 7.10
+134.8 | Ringgold | - 7.18
+139.7 | Danville (Va.) | 3.20 7.30
+
+@table t20e T20 Richmond - Danville
+@cols 12 14
+@days daily daily
+@start 3.50a 1.00p
+@section A E
+0.0 | Danville (Va.) | 3.50 1.00
+4.9 | Ringgold | f4.02 1.11
+10.7 | Sutherlin | f4.12 1.20
+13.5 | Barksdale | f4.17 f1.25
+18.7 | Pace | f4.25 1.33
+23.0 | New's Ferry | f4.33 1.40
+31.5 | South Boston | 4.53 2.00
+40.4 | Scottsburg | f5.06 2.16
+46.2 | Clover | 5.18 2.27
+50.7 | Randolph | f5.25 2.34
+53.6 | Saxe | f5.30 2.40
+57.1 | Drake's Branch | 5.39 2.52
+67.0 | Keysville | 5.50 3.02
+71.7 | Simplicity | f6.05 f3.12
+75.5 | Meherrin | 6.12 3.18
+79.5 | Green Bay | f6.18 3.23
+87.0 | Burkeville | 6.35 3.35
+97.1 | Jetersville | f6.55 4.00
+104.5 | Amelia | 7.05 4.10
+110.0 | Chula | 7.15 4.20
+113.6 | Mattoax | f7.21 4.25
+119.4 | Moseley | 7.33 4.35
+122.6 | Hallsboro | 7.39 f4.42
+127.4 | Midlothian | 7.49 4.51
+129.9 | Robious | f7.54 f4.57
+132.5 | Bon Air | 7.58 5.03
+135.9 | Granite | - f5.09
+139.7 | Richmond | 8.15 5.20
+
+@table t21e T21 Greensboro - Goldsboro
+@cols 22 14 112
+@days daily daily daily
+@start 7.00p 5.55a 1.20a
+@name 22 Carolina Special
+@section A E
+0.0 | Greensboro | 7.00 5.55 1.20
+8.0 | McLeansville | - f6.08 -
+14.7 | Gibsonville | f7.21 6.17 1.42
+16.7 | Elon College | f7.25 6.22 f1.45
+19.2 | Glen Raven | - - -
+21.4 | Burlington | 7.35 6.40 2.03
+23.1 | Graham | f7.38 6.45 2.07
+25.8 | Haw River | f7.48 6.50 2.12
+31.7 | Mebane | f8.00 7.00 2.23
+37.0 | Efland | f8.07 f7.08 -
+40.9 | Hillsboro | f8.12 7.13 2.35
+46.4 | Glenn | - f7.22 -
+54.0 | West Durham | - - -
+55.0 | Durham | 8.50 7.55 3.15
+56.7 | East Durham | - - -
+68.7 | Morrisville | - f8.20 3.38
+72.8 | Cary | f9.19 8.29 f3.44
+81.2 | Raleigh ar | 9.36 8.40 3.55
+81.2 | Raleigh lv | 9.56 9.00 4.20
+86.9 | Garner | f10.07 f9.10 f4.30
+90.1 | Auburn | - - f4.35
+96.1 | Clayton | f10.23 9.23 4.42
+103.7 | Wilson Mills | f10.35 f9.35 f4.53
+109.2 | Selma (N.C.) | 10.52 9.55 5.15
+111.9 | Pine Level | f11.12 f10.05 f5.25
+117.7 | Princeton (N.C.) | f11.25 10.15 f5.35
+123.7 | Rose | f11.34 f10.25 -
+129.2 | Goldsboro | 11.46 10.45 6.00
+
+@table t21w T21 Greensboro - Goldsboro
+@cols 21 13 111
+@days daily daily daily
+@start 5.00a 4.15p 9.00p
+@name 21 Carolina Special
+@section A E
+0.0 | Goldsboro | 5.00 4.15 9.00
+5.5 | Rose | - f4.25 -
+11.5 | Princeton (N.C.) | f5.18 4.35 f9.18
+17.3 | Pine Level | f5.25 f4.43 f9.28
+20.0 | Selma (N.C.) | 5.40 5.05 9.48
+25.5 | Wilson Mills | f5.47 f5.12 f9.55
+33.1 | Clayton | 5.57 5.25 10.07
+39.1 | Auburn | - - -
+42.3 | Garner | 6.09 5.40 f10.20
+48.0 | Raleigh ar | 6.18 5.50 10.45
+48.0 | Raleigh lv | 6.40 6.15 11.05
+56.4 | Cary | 6.52 6.29 -
+60.5 | Morrisville | - f6.35 -
+72.5 | East Durham | - - -
+74.2 | Durham | 7.35 7.15 11.55
+75.2 | West Durham | - - -
+82.8 | Glenn | - f7.29 -
+88.3 | Hillsboro | 7.55 7.40 -
+92.2 | Efland | - f7.47 -
+97.5 | Mebane | 8.10 8.00 12.27
+103.4 | Haw River | 8.18 f8.08 -
+106.1 | Graham | 8.23 8.15 -
+107.8 | Burlington | 8.37 8.30 12.43
+110.0 | Glen Raven | - - -
+112.5 | Elon College | 8.45 8.39 -
+114.5 | Gibsonville | 8.52 f8.44 -
+121.2 | McLeansville | f9.02 f8.53 -
+129.2 | Greensboro | 9.25 9.15 1.15
+
+@table t26w T26 Greensboro - Winston-Salem - North Wilkesboro
+@cols 5 21 1 13
+@days daily daily daily daily
+@start 9.45p 10.00a 7.05a 8.20a
+@name 21 Carolina Special
+@section A E
+0.0 | Greensboro | 9.45 10.00 7.05 .
+3.0 | Pomona | f9.50 - f7.10 .
+4.2 | Terra Cotta | f9.53 f10.08 f7.12 .
+6.4 | Guilford College | f9.57 f10.12 f7.17 .
+9.7 | Friendship | f10.02 f10.17 f7.23 .
+17.4 | Kernersville | 10.13 10.28 7.34 .
+28.4 | Winston-Salem | 10.30 10.45 7.55 8.20
+36.0 | Bethania | . . . f8.34
+41.3 | Rural Hall | . . . 8.48
+45.9 | Tobaccoville | . . . f8.55
+50.5 | Donnaha | . . . 9.03
+56.7 | Shoal | . . . -
+60.7 | Siloam | . . . f9.19
+67.4 | Rockford | . . . 9.29
+73.3 | Crutchfield | . . . f9.40
+77.5 | Burch | . . . -
+83.7 | Elkin | . . . 10.10
+89.6 | Ronda | . . . 10.22
+94.0 | Roaring River | . . . 10.30
+103.0 | North Wilkesboro | . . . 10.50
+
+@table t26e T26 Greensboro - Winston-Salem - North Wilkesboro
+@cols 10 22 8 14
+@days daily daily daily daily
+@start 8.45a 5.30p 10.15p 2.00p
+@name 22 Carolina Special
+@section A E
+0.0 | North Wilkesboro | . . . 2.00
+9.0 | Roaring River | . . . 2.18
+13.4 | Ronda | . . . 2.26
+19.3 | Elkin | . . . 2.45
+25.5 | Burch | . . . -
+29.7 | Crutchfield | . . . 3.07
+35.6 | Rockford | . . . 3.19
+42.3 | Siloam | . . . 3.30
+46.3 | Shoal | . . . -
+52.5 | Donnaha | . . . 3.48
+57.1 | Tobaccoville | . . . f3.56
+61.7 | Rural Hall | . . . 4.06
+67.0 | Bethania | . . . f4.16
+74.6 | Winston-Salem | 8.45 5.30 10.15 4.40
+85.6 | Kernersville | 8.59 5.44 10.29 .
+93.3 | Friendship | f9.10 f5.54 f10.40 .
+96.6 | Guilford College | 9.15 5.59 f10.45 .
+98.8 | Terra Cotta | f9.20 f6.04 - .
+100.0 | Pomona | f9.22 - - .
+103.0 | Greensboro | 9.30 6.15 11.00 .
+
+@table t28s T28 Winston-Salem - Barber - Charlotte
+@cols 21 21-b
+@days daily daily
+@start 11.00a 3.50p
+@name 21 Carolina Special
+@section A E
+0.0 | Winston-Salem | 11.00 .
+3.4 | Hanes | f11.12 .
+9.5 | Muddy Creek | - .
+12.3 | Clemmons | 11.26 .
+16.5 | Advance | f11.33 .
+21.0 | Cornatzer | f11.41 .
+26.7 | Mocksville | 11.52 .
+31.8 | Cooleemee Junction | 12.05 .
+34.7 | Woodleaf | f12.15 .
+39.9 | Barber | 12.40 3.50
+46.9 | Mount Ulla | . f4.00
+50.8 | Mazeppa | . f4.06
+54.9 | Mooresville | . 4.16
+58.6 | Mount Mourne | . f4.21
+62.1 | Davidson | . 4.26
+63.7 | Cornelius | . 4.29
+65.6 | Caldwell | . f4.33
+68.3 | Huntersville | . 4.38
+71.8 | Jopler | . -
+73.4 | Croft | . f4.46
+77.8 | Derita | . f4.52
+83.2 | Charlotte | . 5.10
+
+@table t28n T28 Winston-Salem - Barber - Charlotte
+@cols 22-b 22
+@days daily daily
+@start 11.00a 3.45p
+@name 22 Carolina Special
+@section A E
+0.0 | Charlotte | 11.00 .
+5.4 | Derita | f11.14 .
+9.8 | Croft | f11.20 .
+11.4 | Jopler | - .
+14.9 | Huntersville | 11.28 .
+17.6 | Caldwell | f11.32 .
+19.5 | Cornelius | 11.38 .
+21.1 | Davidson | 11.44 .
+24.6 | Mount Mourne | f11.48 .
+28.3 | Mooresville | 12.01 .
+32.4 | Mazeppa | f12.07 .
+36.3 | Mount Ulla | 12.12 .
+43.3 | Barber | 12.35 3.45
+48.5 | Woodleaf | . 3.54
+51.4 | Cooleemee Junction | . 4.00
+56.5 | Mocksville | . 4.12
+62.2 | Cornatzer | . f4.21
+66.7 | Advance | . f4.31
+70.9 | Clemmons | . 4.40
+73.7 | Muddy Creek | . -
+79.8 | Hanes | . f4.52
+83.2 | Winston-Salem | . 5.10
+
+@table t31w T31 Salisbury - Asheville
+@cols 21-a 21 11-k 15
+@days daily daily daily daily
+@start 12.05p 12.50p 9.00a 3.30a
+@name 21 Carolina Special
+@name 15 Asheville Special
+@section A E
+0.0 | Salisbury | 12.05 . 9.00 3.30
+11.4 | Barber | 12.30 12.50 9.20 -
+13.4 | Cleveland (N.C.) | . d12.53 9.25 -
+18.4 | Elmwood | . - 9.35 -
+25.6 | Statesville | . 1.08 9.45 4.10
+32.8 | Eufola | . - f10.00 -
+38.4 | Catawba | . f1.28 10.10 -
+42.5 | Claremont (N.C.) | . - 10.18 -
+48.2 | Newton | . 1.40 10.28 4.48
+49.9 | Conover | . 1.43 10.33 d4.51
+57.6 | Hickory | . 1.57 11.00 5.15
+62.0 | Hildebran | . f2.05 11.10 -
+67.9 | Connelly Springs | . 2.20 11.25 d5.35
+71.5 | Valdese | . 2.28 11.35 5.45
+74.0 | Drexel | . 2.33 11.45 -
+78.5 | Morganton | . 2.40 12.05 6.00
+84.5 | Glen Alpine | . 2.50 12.15 f6.10
+89.4 | Bridgewater | . - f12.22 -
+94.3 | Nebo | . d3.05 12.30 -
+97.8 | Clinchcross | . e3.10 f12.35 -
+99.7 | Marion (N.C.) | . 3.15 12.49 6.45
+105.4 | Greenlee | . - f12.59 -
+111.1 | Old Fort | . 3.40 1.15 7.10
+118.1 | Graphite | . - - -
+123.2 | Ridgecrest | . 4.12 1.45 7.40
+125.1 | Black Mountain | . 4.20 1.50 7.45
+129.8 | Swannanoa | . 4.30 2.00 7.55
+134.3 | Azalea | . d4.40 2.13 e8.05
+139.0 | Biltmore | . 4.48 2.20 8.15
+141.0 | Asheville | . 5.00 2.30 8.30
+
+@table t31e T31 Salisbury - Asheville
+@cols 22-a 22 12-k 16
+@days daily daily daily daily
+@start 3.50p 11.25a 1.55p 3.45p
+@name 22 Carolina Special
+@name 16 Asheville Special
+@section A E
+0.0 | Asheville | . 11.25 1.55 3.45
+2.0 | Biltmore | . 11.32 2.03 3.53
+6.7 | Azalea | . d11.42 2.13 e4.01
+11.2 | Swannanoa | . 11.50 2.23 4.09
+15.9 | Black Mountain | . 12.00 2.33 4.20
+17.8 | Ridgecrest | . f12.05 2.40 -
+22.9 | Graphite | . - - -
+29.9 | Old Fort | . 12.32 3.12 4.56
+35.6 | Greenlee | . - f3.25 -
+41.3 | Marion (N.C.) | . 12.49 3.33 5.14
+43.2 | Clinchcross | . f12.55 3.40 -
+46.7 | Nebo | . - 3.45 -
+51.6 | Bridgewater | . - f3.52 -
+56.5 | Glen Alpine | . 1.15 4.00 f5.40
+62.5 | Morganton | . 1.25 4.10 5.48
+67.0 | Drexel | . 1.35 4.22 -
+69.5 | Valdese | . 1.42 4.35 d6.00
+73.1 | Connelly Springs | . 1.50 4.45 d6.05
+79.0 | Hildebran | . f2.05 4.55 -
+83.4 | Hickory | . 2.15 5.25 6.22
+91.1 | Conover | . f2.30 5.45 d6.37
+92.8 | Newton | . 2.34 5.50 6.42
+98.5 | Claremont (N.C.) | . - 6.00 -
+102.6 | Catawba | . 2.52 6.08 -
+108.2 | Eufola | . - f6.15 -
+115.4 | Statesville | . 3.12 6.35 7.13
+122.6 | Elmwood | . - f6.45 -
+127.6 | Cleveland (N.C.) | . d3.30 6.55 -
+129.6 | Barber | 3.50 3.35 7.00 -
+141.0 | Salisbury | 4.10 . 7.30 7.55
+
+@table t32w T32 Asheville - Knoxville - Harriman - Oakdale
+@cols 27 11-k
+@days daily daily
+@start 5.30p 2.50p
+@name 27 Carolina Special
+@section A E
+0.0 | Asheville | 5.30 2.50
+5.1 | Craggy | - f3.01
+11.5 | Alexander | - 3.13
+16.5 | Volga | - -
+22.3 | Marshall | 6.10 3.33
+29.9 | Barnard | - 3.47
+32.1 | Sandy Bottom | - f3.52
+38.2 | Hot Springs | 6.38 4.04
+43.3 | Paint Rock (N.C.) | - f4.15
+48.1 | Wolf Creek | - f4.22
+53.9 | Delrio | - 4.31
+60.7 | Bridgeport | - 4.43
+65.4 | Newport | 7.21 4.54
+78.0 | White Pine | - 5.21
+81.2 | Witt | - -
+87.4 | Morristown ar | 8.05 5.38
+87.4 | Morristown lv | 8.10 5.45
+95.5 | Talbott | - f5.58
+100.2 | Jefferson City | 8.29 6.06
+104.3 | New Market | - f6.15
+109.4 | Hodges (Tenn.) | - f6.22
+112.6 | Strawberry Plains | - f6.26
+115.4 | Mascot | - f6.30
+129.2 | Knoxville ar | 9.10 6.55
+129.2 | Knoxville lv | 9.40 .
+131.2 | K. C. Junction | - .
+137.4 | Powell | - .
+142.6 | Heiskell | - .
+150.1 | Clinton | 10.28 .
+153.8 | Laurel (Tenn.) | - .
+157.9 | Marlow | - .
+162.8 | Poplar | - .
+164.8 | Oliver Springs | 10.58 .
+168.0 | Scandlyn | - .
+172.2 | Elverton | - .
+175.2 | De Armond | - .
+179.8 | Harriman (Devonia St.) | 11.35 .
+@tz C
+185.0 | Oakdale | 10.50 .
+
+@table t32e T32 Asheville - Knoxville - Harriman - Oakdale
+@cols 28 12-k
+@days daily daily
+@start 3.50a 9.00a
+@name 28 Carolina Special
+@section A C
+0.0 | Oakdale | 3.50 .
+@tz E
+5.2 | Harriman (Devonia St.) | 5.05 .
+9.8 | De Armond | - .
+12.8 | Elverton | - .
+17.0 | Scandlyn | - .
+20.2 | Oliver Springs | 5.33 .
+22.2 | Poplar | - .
+27.1 | Marlow | - .
+31.2 | Laurel (Tenn.) | - .
+34.9 | Clinton | 6.06 .
+42.4 | Heiskell | - .
+47.6 | Powell | - .
+53.8 | K. C. Junction | - .
+55.8 | Knoxville ar | 6.50 .
+55.8 | Knoxville lv | 7.15 9.00
+69.6 | Mascot | - 9.23
+72.4 | Strawberry Plains | - f9.28
+75.6 | Hodges (Tenn.) | - f9.32
+80.7 | New Market | - 9.40
+84.8 | Jefferson City | z7.55 9.50
+89.5 | Talbott | - f9.58
+97.6 | Morristown ar | 8.13 10.13
+97.6 | Morristown lv | 8.17 10.20
+103.8 | Witt | - f10.35
+107.0 | White Pine | - 10.40
+119.6 | Newport | 9.05 11.11
+124.3 | Bridgeport | - 11.25
+131.1 | Delrio | - 11.37
+136.9 | Wolf Creek | - f11.46
+141.7 | Paint Rock (N.C.) | - f11.55
+146.8 | Hot Springs | 9.50 12.06
+152.9 | Sandy Bottom | - f12.18
+155.1 | Barnard | - 12.23
+162.7 | Marshall | 10.20 12.42
+168.5 | Volga | - -
+173.5 | Alexander | - 1.01
+179.9 | Craggy | - f1.13
+185.0 | Asheville | 11.00 1.25
+
+@table t33n T33 Charleston - Columbia
+@cols 11 27
+@days daily daily
+@start 3.30p 8.00a
+@name 27 Carolina Special
+@section A E
+0.0 | Charleston | 3.30 8.00
+12.5 | Ashley Phosphate | f3.54 -
+17.2 | Ladson | f4.00 -
+21.8 | Summerville | 4.10 8.32
+26.2 | Jedburg | f4.17 -
+31.4 | Ridgeville | 4.27 -
+37.0 | Dorchester | f4.37 -
+41.2 | Pregnall | f4.44 -
+44.3 | Byrd | - -
+47.8 | St. George's | 4.54 9.06
+50.2 | Badham | - -
+52.2 | Reevesville | 5.01 -
+62.5 | Branchville | 5.20 9.25
+66.6 | Sixty-Six | - -
+71.0 | Rowesville | 5.33 -
+75.2 | Felder | f5.40 -
+79.6 | Orangeburg | 5.48 9.50
+82.3 | Stilton | - -
+85.9 | Jamison | f6.04 -
+89.1 | Riley | f6.10 -
+92.4 | St. Matthews | 6.16 10.10
+95.3 | Singleton | f6.20 -
+99.7 | Fort Motte | 6.27 -
+105.8 | Kingville | 6.40 -
+110.5 | Gadsden (S.C.) | f6.46 -
+114.0 | Weston | - -
+118.0 | Hopkins | f6.56 -
+123.9 | Childs' | - -
+128.8 | Columbia | 7.30 11.10
+
+@table t33s T33 Charleston - Columbia
+@cols 12 28
+@days daily daily
+@start 8.45a 5.00p
+@name 28 Carolina Special
+@section A E
+0.0 | Columbia | 8.45 5.00
+4.9 | Childs' | - -
+10.8 | Hopkins | f9.06 -
+14.8 | Weston | - -
+18.3 | Gadsden (S.C.) | f9.16 -
+23.0 | Kingville | 9.26 -
+29.1 | Fort Motte | 9.39 -
+33.5 | Singleton | f9.47 -
+36.4 | St. Matthews | 9.56 5.55
+39.7 | Riley | f10.05 -
+42.9 | Jamison | f10.10 -
+46.5 | Stilton | - -
+49.2 | Orangeburg | 10.20 6.18
+53.6 | Felder | - -
+57.8 | Rowesville | 10.30 -
+62.2 | Sixty-Six | - -
+66.3 | Branchville | 10.45 6.43
+76.6 | Reevesville | 10.59 -
+78.6 | Badham | - -
+81.0 | St. George's | 11.10 7.02
+84.5 | Byrd | - -
+87.6 | Pregnall | f11.18 -
+91.8 | Dorchester | f11.25 -
+97.4 | Ridgeville | 11.35 -
+102.6 | Jedburg | f11.44 -
+107.0 | Summerville | 11.55 7.32
+111.6 | Ladson | f12.04 -
+116.3 | Ashley Phosphate | f12.12 -
+128.8 | Charleston | 12.45 8.15
+
+@table t34n T34 Columbia - Spartanburg - Asheville
+@cols 27 9
+@days daily daily
+@start 11.20a 5.30a
+@name 27 Carolina Special
+@section A E
+0.0 | Columbia | 11.20 5.30
+14.8 | Bookman | - c5.53
+26.2 | Alston | f11.57 f6.15
+27.4 | Parr | - f6.19
+35.0 | Dawkins | - f6.33
+38.3 | Strother | - f6.38
+40.3 | Blair | - f6.42
+45.9 | Shelton | - f6.52
+46.4 | Herbert | - -
+53.1 | Carlisle | 12.35 7.08
+57.3 | Santuc | - f7.17
+66.1 | Union | 1.00 7.40
+70.6 | Bonham | - f7.50
+74.0 | Lockhart Junction | - -
+76.0 | Jonesville | - 8.02
+82.8 | Pacolet | - 8.15
+86.0 | Whitestone | - f8.21
+88.4 | Camp Croft | - f8.27
+91.3 | East Spartanburg | - f8.30
+94.3 | Spartanburg ar | 1.50 8.50
+94.3 | Spartanburg lv | 2.15 9.10
+95.8 | Hayne | - -
+99.7 | Sigsbee | - -
+103.4 | Campton | - f9.36
+106.1 | Inman | 2.45 9.48
+108.4 | Mascott | - f9.52
+109.5 | Gramling | - f9.54
+112.4 | Campobello | - 9.59
+117.3 | Landrum | 3.05 10.09
+120.9 | Tryon | 3.12 10.20
+126.7 | Melrose | - 10.35
+129.8 | Saluda | 3.45 10.50
+135.1 | Tuxedo | d3.56 11.02
+138.4 | Flat Rock (N.C.) | f4.05 11.10
+141.9 | Hendersonville | 4.15 11.25
+144.3 | Smyth | - f11.30
+145.6 | Hilgirt | - f11.32
+146.2 | Mountain Home | - f11.33
+147.5 | Naples | - f11.35
+150.2 | Fletcher | y4.36 11.40
+153.0 | Arden | - 11.45
+154.5 | Skyland | y4.45 f11.50
+158.6 | Buena Vista | - f11.59
+161.7 | Biltmore | 5.00 12.09
+163.7 | Asheville | 5.10 12.20
+
+@table t34s T34 Columbia - Spartanburg - Asheville
+@cols 28 10
+@days daily daily
+@start 11.20a 3.40p
+@name 28 Carolina Special
+@section A E
+0.0 | Asheville | 11.20 3.40
+2.0 | Biltmore | 11.28 3.48
+5.1 | Buena Vista | - f3.58
+9.2 | Skyland | d11.43 f4.04
+10.7 | Arden | - 4.07
+13.5 | Fletcher | d11.50 4.12
+16.2 | Naples | - f4.16
+17.5 | Mountain Home | - -
+18.1 | Hilgirt | - f4.20
+19.4 | Smyth | - f4.24
+21.8 | Hendersonville | 12.03 4.28
+25.3 | Flat Rock (N.C.) | 12.10 4.39
+28.6 | Tuxedo | 12.20 f4.46
+33.9 | Saluda | 12.30 5.00
+37.0 | Melrose | - 5.13
+42.8 | Tryon | 12.52 5.29
+46.4 | Landrum | 1.00 5.39
+51.3 | Campobello | f1.10 5.48
+54.2 | Gramling | - f5.54
+55.3 | Mascott | - -
+57.6 | Inman | 1.25 6.04
+60.3 | Campton | - f6.08
+64.0 | Sigsbee | - -
+67.9 | Hayne | - -
+69.4 | Spartanburg ar | 1.55 6.35
+69.4 | Spartanburg lv | 2.15 7.15
+72.4 | East Spartanburg | - f7.21
+75.3 | Camp Croft | - f7.25
+77.7 | Whitestone | - -
+80.9 | Pacolet | - 7.37
+87.7 | Jonesville | - 7.48
+89.7 | Lockhart Junction | - -
+93.1 | Bonham | - f7.58
+97.6 | Union | 3.00 8.06
+106.4 | Santuc | - -
+110.6 | Carlisle | 3.20 8.26
+117.3 | Herbert | - -
+117.8 | Shelton | - 8.38
+123.4 | Blair | - f8.46
+125.4 | Strother | - f8.50
+128.7 | Dawkins | - f8.55
+136.3 | Parr | - f9.07
+137.5 | Alston | f4.00 f9.12
+148.9 | Bookman | - -
+163.7 | Columbia | 4.45 9.55
+
+@table t35n T35 Union - Lockhart
+@cols M141
+@days exSun
+@start 9.10a
+@section A E
+0.0 | Union | 9.10
+7.9 | Lockhart Junction | 9.30
+11.4 | Kelly | -
+14.1 | Bald Rock | f9.55
+15.9 | Adam | -
+18.3 | Robat | -
+21.7 | Lockhart | 10.30
+
+@table t35s T35 Union - Lockhart
+@cols M142
+@days exSun
+@start 12.01p
+@section A E
+0.0 | Lockhart | 12.01
+3.4 | Robat | -
+5.8 | Adam | -
+7.6 | Bald Rock | f12.25
+10.3 | Kelly | -
+13.8 | Lockhart Junction | 12.50
+21.7 | Union | 1.15
