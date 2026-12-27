@@ -19,8 +19,8 @@ if __name__ == '__main__':
     # Washington Union Station - Long Bridge is the Pennsylvania's (Brendan, 23 Dec 2026), electrified to Potomac Yard
     F += link('Washington, Union Station - Long Bridge', *E['washington'], est=False, own='prr')
     F += link('Long Bridge - Potomac Yard - Alexandria', *E['yard'], own='prr') + link('Southern Railway, Alexandria - Orange', *E['southern'], (-78.1080, 38.2475), E['orange'], own='sou')
-    F += link('Cincinnati, the C. & O. bridge', (-84.509001, 39.072573), (-84.5172, 39.0850), (-84.5236, 39.0953), (-84.5312, 39.1010), (-84.5378, 39.1080), (-84.53851, 39.1096))
-    F += cut('Cincinnati Union Terminal, north', 'bo_001', (-84.53851, 39.1096), (-84.54404, 39.122183))
+    F += json.load(open(os.path.join(H, 'traces', 'co', 'covington_brendan.geojson')))['features'] + link('Cincinnati, the C. & O. bridge', (-84.518733, 39.088379), (-84.5205, 39.0933), (-84.5215, 39.096), (-84.5233, 39.0973), (-84.527454, 39.097521))
+    F += cut('Cincinnati Union Terminal, north', 'bo_001', (-84.53851, 39.1096), (-84.539612, 39.116402)) + link('Brighton', (-84.542119, 39.120985), (-84.54404, 39.122183), est=False)
     F += link('Lexington, Union Station', (-84.490407, 38.041078), (-84.4945, 38.0450), (-84.502724, 38.050376))
     F += link('Louisville & Nashville, Anchorage - Louisville', (-85.533229, 38.262573), *E['anch'][1:], (-85.7450, 38.2560), (-85.7618, 38.2585), own='ln')
     F += cut('Columbus Union Station', 'nycust018', (-83.010001, 39.970381), (-83.00061, 39.97133))

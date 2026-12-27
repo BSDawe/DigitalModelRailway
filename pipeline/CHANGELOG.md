@@ -5562,3 +5562,9 @@ Norfolk Southern's junction with it are his too: nothing dashed is left at Norfo
 - "CRI&P" on the station boards' badges (Brendan); "Rock Island" elsewhere.
 - Memphis: the Rock Island's trains on the Illinois Central's track into Central Station (they had run on to Union Station's); the curve joining the two is Claude's.
 - Des Moines: the station on the track (the link to Gowrie had started from the building, 30 m off); the Rock Island drawn beside the Fort Dodge's line north of the junction, where it had gaps.
+
+## Version 535
+
+27 December 2026 (Brendan). Covington, Ky.: the C. & O. from the Licking River line to the south end of its Ohio River bridge on Brendan's trace (traces/co/covington_brendan.geojson), and the station at his point (39.082694, -84.513511): C. & O. owned, the L. & N. a tenant.
+Cincinnati: the viaduct from the bridge into Union Terminal, and the connection on the west side to the Chicago line, on his traces too. Only the river bridge itself is dashed, less than a mile.
+The B. & O.'s and the N.Y.C.'s trains to and from the southwest leave Union Terminal round Brendan's curve (traces/nyc/cincinnati_southwest_brendan.geojson, five relays in track_tidy.json) instead of a straight line cutting across.
