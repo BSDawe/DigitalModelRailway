@@ -5568,3 +5568,7 @@ Norfolk Southern's junction with it are his too: nothing dashed is left at Norfo
 27 December 2026 (Brendan). Covington, Ky.: the C. & O. from the Licking River line to the south end of its Ohio River bridge on Brendan's trace (traces/co/covington_brendan.geojson), and the station at his point (39.082694, -84.513511): C. & O. owned, the L. & N. a tenant.
 Cincinnati: the viaduct from the bridge into Union Terminal, and the connection on the west side to the Chicago line, on his traces too. Only the river bridge itself is dashed, less than a mile.
 The B. & O.'s and the N.Y.C.'s trains to and from the southwest leave Union Terminal round Brendan's curve (traces/nyc/cincinnati_southwest_brendan.geojson, five relays in track_tidy.json) instead of a straight line cutting across.
+
+## Version 536
+
+27 December 2026 (Brendan). The C. & O. bridge over the Ohio at Cincinnati on his trace ("C&O Cincinnati"), in place of the dashed line. It was in none of the files on hand: the C. & O. KMZ ends at the Licking River and Kentucky Central Junction, Covington.

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 535). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 536). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -483,6 +483,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 536: the C. & O. bridge at Cincinnati on Brendan's trace.
 - 535: the C. & O. through Covington, Ky., and into Cincinnati Union Terminal, both sides, on Brendan's traces, and the B. & O. and N.Y.C. out to the southwest, with the station at his point.
 - 534: the Burlington-Rock Island on Brendan's trace; the Rock Island's ways into St. Louis, Kansas City, Houston and Memphis Central Station; beside the N.Y.C. into La Salle Street and smooth through Englewood; Rock Island No. 18 at its printed time.
 - 533: the Rock Island system (ri_build) in sky blue, with the Burlington-Rock Island; the Louisiana Southern and the North Louisiana & Gulf.
