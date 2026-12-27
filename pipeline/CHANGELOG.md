@@ -5572,3 +5572,8 @@ The B. & O.'s and the N.Y.C.'s trains to and from the southwest leave Union Term
 ## Version 536
 
 27 December 2026 (Brendan). The C. & O. bridge over the Ohio at Cincinnati on his trace ("C&O Cincinnati"), in place of the dashed line. It was in none of the files on hand: the C. & O. KMZ ends at the Licking River and Kentucky Central Junction, Covington.
+
+## Version 537
+
+27 December 2026 (Brendan). Norwood, Ohio: the Pennsylvania's trains have trackage rights over the B. & O. from East Norwood to Cincinnati Union Terminal, and the N. & W.'s use the same route. Both of his traces are in (traces/prr/east_norwood_brendan.geojson): the B. & O. to the
+Pennsylvania's main line by Norwood station, and the leg from Hamilton. Norwood station at his point (39.162464, -84.437614). Seven relays in track_tidy.json; "clear" on an entry (track_tidy.py) takes out the dashed stretch it replaces. The dashed line Norwood - Winton Place is gone.

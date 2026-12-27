@@ -20,7 +20,7 @@ def near(R, p, hint=None, reach=4000.0):
         if d < best[0] - 1e-6: best = (d, a[2] + t * (b[2] - a[2]))
     return best
 
-def relay(L, a, b, pts, ha=None, hb=None, tol=30.0, station=None, own=None, est=None):
+def relay(L, a, b, pts, ha=None, hb=None, tol=30.0, station=None, own=None, est=None, clear=None):
     R = L['route']; (da, ca), (db, cb) = near(R, a, ha), near(R, b, hb)
     if max(da, db) > tol + 4 or cb - ca < 5: return False
     P = [a] + pts + [b]; new = []; c = ca; q = None
@@ -39,6 +39,7 @@ def relay(L, a, b, pts, ha=None, hb=None, tol=30.0, station=None, own=None, est=
             e, y = near(new, (s['lon'], s['lat'])); y = near(L['route'], (s['lon'], s['lat']), x, 6000.0)[1] if e > 60 else y; s['chain'] = round(y, 1)
         else: s['chain'] = round(f(x), 1)
     for s in L.get('segments', []): s['a'], s['b'] = round(f(s['a']), 1), round(f(s['b']), 1)
+    if clear: L['segments'] = [s for s in L['segments'] if not (s.get('est') and s['a'] >= ca - 60 and s['b'] <= c + 60)]      # the dashed stretch this takes the place of
     if own: L['segments'] = [dict(owner=own, a=round(ca, 1), b=round(c, 1), **({'est': 1} if est else {}))] + L.get('segments', [])
     return True
 
@@ -80,7 +81,7 @@ def apply(viz):
         L = K.get(e['key'])
         if not L: miss.append(e['key']); continue
         old = next(((s['lon'], s['lat']) for s in L['stations'] if e.get('st') and s['gid'] == e['st'][0] and e['ha'] - 60 <= s['chain'] <= e['hb'] + 60), None)
-        ok = relay(L, e['a'], e['b'], e['pts'], e['ha'], e['hb'], station=e.get('st'), own=e.get('own'), est=e.get('est')); n += ok; spots.append(e['a'])
+        ok = relay(L, e['a'], e['b'], e['pts'], e['ha'], e['hb'], station=e.get('st'), own=e.get('own'), est=e.get('est'), clear=e.get('clear')); n += ok; spots.append(e['a'])
         if ok and old: restation(viz, e['st'][0], old, e['st'][1], e['key']); spots.append(old)
         if not ok: miss.append(f"{e['key']} {e['at']}")
     for e in T['corridor']:
