@@ -1,0 +1,26 @@
+# Piedmont & Northern Railway, Charlotte - Gastonia (Official Guide, May 1948, table dated June 1, 1947; Brendan's image, 26 Dec 2026). Eastern time. An electric interurban. All daily, f stops on signal; "f -" (no time printed):
+# estimated by the miles. The Belmont Branch is freight only.
+#train col=No9 num=9 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 9, daily (Official Guide, May 1948; Eastern time)."
+#train col=No7 num=7 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 7, daily (Official Guide, May 1948; Eastern time)."
+#train col=No5 num=5 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 5, daily (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 3, daily (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 2, daily (Official Guide, May 1948; Eastern time)."
+#train col=No4 num=4 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 4, daily (Official Guide, May 1948; Eastern time)."
+#train col=No6 num=6 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 6, daily (Official Guide, May 1948; Eastern time)."
+#train col=No8 num=8 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 8, daily (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No9,No7,No5,No3,No2,No4,No6,No8
+0,"Charlotte, N.C.",1,NC,E,lv 6.00p,lv 2.00p,lv 10.00a,lv 8.00a,ar 7.55a,ar 9.55a,ar 1.25p,ar 5.30p
+3.6,"Hoskins, N.C.",0,NC,E,f6.09p,f2.09p,f10.09a,f8.09a,f7.45a,f9.45a,f1.15p,f5.15p
+4.2,"Pinoca, N.C.",1,NC,E,f6.11p,f2.11p,f10.11a,f8.11a,f7.43a,f9.43a,f1.13p,f5.13p
+7,"Thrift, N.C.",0,NC,E,6.16p,2.16p,10.16a,8.16a,7.39a,9.39a,1.09p,5.09p
+8.6,"Rhyne, N.C.",0,NC,E,~f6.18p,~f2.18p,~f10.18a,~f8.18a,~f7.36a,~f9.36a,~f1.06p,~f5.06p
+10.7,"Sodyeco, N.C.",1,NC,E,f6.21p,f2.21p,f10.21a,f8.21a,f7.32a,f9.32a,f1.02p,f5.02p
+11.2,"Mount Holly, N.C.",1,NC,E,6.25p,2.25p,10.25a,8.25a,7.30a,9.30a,1.00p,5.00p
+12.2,"Hutchison, N.C.",0,NC,E,~f6.27p,~f2.27p,~f10.27a,~f8.27a,~f7.27a,~f9.27a,~f12.57p,~f4.57p
+13.6,"Belmont Junction, N.C.",1,NC,E,6.30p,2.30p,10.30a,8.30a,7.22a,9.22a,12.52p,4.52p
+16.6,"McAdenville Junction, N.C.",0,NC,E,f6.37p,f2.37p,f10.37a,f8.37a,f7.15a,f9.15a,f12.45p,f4.45p
+18,"Lowell, N.C.",0,NC,E,6.40p,2.40p,10.40a,8.40a,7.13a,9.13a,12.43p,4.43p
+19.8,"Ranlo, N.C.",0,NC,E,f6.43p,f2.43p,f10.43a,f8.43a,f7.09a,f9.09a,f12.39p,f4.39p
+20.9,"Groves, N.C.",0,NC,E,f6.46p,f2.46p,f10.46a,f8.46a,f7.07a,f9.07a,f12.37p,f4.37p
+21.5,"Ozark, N.C.",0,NC,E,~f6.48p,~f2.48p,~f10.48a,~f8.48a,~f7.05a,~f9.05a,~f12.35p,~f4.35p
+23.4,"Gastonia, N.C.",1,NC,E,ar 6.55p,ar 2.55p,ar 10.55a,ar 8.55a,lv 7.00a,lv 9.00a,lv 12.30p,lv 4.30p

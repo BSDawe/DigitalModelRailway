@@ -61,6 +61,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
 - [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
+- [ ] East Broad Top (V529): did it use the Pennsylvania's station at Mount Union? Woodvale is on the main line, not up its spur. Piedmont & Northern: Greenville, by the printed miles.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
@@ -100,7 +101,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] To add when material is in hand: Red Arrow lines, West Penn, Pittsburgh Railways (Washington, Charleroi), Milwaukee Electric (Hales Corners, Waukesha), Denver & Intermountain (Golden),
   Salt Lake Garfield & Western (Saltair). Scope calls: Shaker Heights, Sand Springs.
 - [ ] Did they run in July 1948, and in scope? North Yonge, Sudbury - Copper Cliff, Montreal Tramways suburban routes, Mexico City lines, Torreon - Lerdo, Tampico - Miramar, Kingston (Jamaica), Port of
-  Spain, Piedmont & Northern, Youngstown & Suburban, Arkansas Valley, Houston North Shore, San Mateo line.
+  Spain, Youngstown & Suburban, Arkansas Valley, Houston North Shore, San Mateo line.
 
 ## Later
 - [ ] Milwaukee Table 27: Nos. 182 / 171 start at Reddington on the map (no time printed at Seymour Junction), five miles of track with no train on it. N.Y.C. Augusta - Battle Creek - Marshall, Mich.: two tracks 42 m apart (onmc006, nycusmc028).

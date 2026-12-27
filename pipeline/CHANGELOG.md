@@ -5498,3 +5498,12 @@ railways seated interstate passengers in Maryland in 1948 (accounts speak of the
 ## Version 528
 
 26 December 2026 (Brendan). The Long Island in the Pennsylvania's red (--lirr has the values of --prr; it was an orange-brown of Claude's): in 1948 still a core P.R.R. property. It keeps its own name on trains and stations. The Seashore Lines keep their colour.
+
+## Version 529
+
+26 December 2026 (Brendan's images and Mississippi Rails KMZs). In shortlines_build; tables, points and traces by tools/ebt_pn_gen.py.
+
+- The East Broad Top (ebt): Mount Union - Orbisonia - Robertsdale - Alvan, Pa., narrow gauge, 6 trains daily except Sunday; 32.8 miles of track for 33 printed. No. 7 is headed A M at Alvan, a misprint for P M (heavy type).
+- The Piedmont & Northern (pn, pn_sc), an electric interurban: Charlotte - Gastonia (8 trains daily; 23.1 miles for 23.4; by the old line at Paw Paw and the abandoned piece into Charlotte) and Spartanburg - Greenville - Greenwood (4 daily; 89.2 for 89.4).
+  Belmont and Anderson branches freight only, not drawn.
+- Stops printed "- -" or "f -" have times estimated by the miles. Only the ends, Orbisonia, Robertsdale and Belton stand on known points; the rest by the printed miles. The East Broad Top's Mount Union station is its own, at the end of its track, 200 m from the Pennsylvania's. Colours (green, orange) are Claude's.

@@ -1,0 +1,28 @@
+# Piedmont & Northern Railway, Spartanburg - Greenville - Greenwood (Official Guide, May 1948, table dated June 1, 1947; Brendan's image, 26 Dec 2026). Eastern time. All daily, f stops on signal. Belton - Anderson is freight only.
+#train col=No5 num=5 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 5, daily (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=down days="daily" kind=passenger note="Piedmont & Northern No. 3, daily (Official Guide, May 1948; Eastern time)."
+#train col=No4 num=4 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 4, daily (Official Guide, May 1948; Eastern time)."
+#train col=No6 num=6 dir=up days="daily" kind=passenger note="Piedmont & Northern No. 6, daily (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No5,No3,No4,No6
+0,"Spartanburg, S.C.",1,SC,E,lv 1.30p,lv 9.00a,ar 12.30p,ar 5.00p
+4.9,"Calvert, S.C.",0,SC,E,f1.40p,f9.10a,f12.12p,f4.47p
+6.6,"Clevedale, S.C.",0,SC,E,f1.43p,f9.13a,f12.08p,f4.45p
+10.1,"Tucapau, S.C.",0,SC,E,1.50p,9.20a,12.02p,4.36p
+12,"Lyman, S.C.",0,SC,E,1.56p,9.25a,11.57a,4.31p
+13.3,"Duncan, S.C.",0,SC,E,f2.00p,f9.29a,f11.52a,f4.26p
+18.3,"Greer, S.C.",0,SC,E,2.12p,9.40a,11.42a,4.16p
+21.9,"Chick Springs, S.C.",0,SC,E,f2.20p,f9.50a,f11.30a,f4.06p
+23,"Taylors, S.C.",0,SC,E,2.25p,f9.53a,11.27a,4.03p
+27,"Paris, S.C.",0,SC,E,f2.33p,f10.02a,f11.20a,f3.54p
+31.5,"Greenville, S.C.",1,SC,E,3.05p,10.30a,11.00a,3.30p
+42.1,"Golden Grove, S.C.",0,SC,E,f3.33p,f10.56a,f10.20a,f2.58p
+44.1,"Piedmont, S.C.",0,SC,E,3.38p,11.00a,10.15a,2.54p
+48.8,"Pelzer, S.C.",0,SC,E,3.48p,11.10a,10.05a,2.44p
+50.9,"Williamston, S.C.",0,SC,E,3.53p,f11.15a,10.00a,f2.39p
+54.4,"Cheddar, S.C.",0,SC,E,f4.01p,f11.22a,f9.52a,f2.32p
+58.4,"Belton, S.C.",1,SC,E,4.10p,11.30a,9.45a,2.25p
+66.3,"Honea Path, S.C.",0,SC,E,4.23p,11.43a,9.28a,2.10p
+71.8,"Donalds, S.C.",1,SC,E,f4.33p,f11.53a,f9.18a,f2.00p
+74.7,"Shoals Junction, S.C.",1,SC,E,f4.38p,f11.59a,f9.13a,f1.55p
+80.6,"Hodges, S.C.",1,SC,E,f4.47p,f12.09p,f9.04a,f1.45p
+89.4,"Greenwood, S.C.",1,SC,E,ar 5.00p,ar 12.30p,lv 8.50a,lv 1.30p

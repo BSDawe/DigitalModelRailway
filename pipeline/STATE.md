@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 528). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 529). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -168,7 +168,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `key_build` | key_a_in ... key_f_out (Key System transbay, two lines a route) | – | key_build.py, key_lines.py, timetables_key/key_gen.py (writes the CSVs and key_places.json), traces/key/*.geojson |
 | `us_boats_build` | nwsb, hrdl, cisl, matson, iop, esle (Norfolk & Washington, Hudson River Day Line, Catalina, Matson, Isle of Pines steamers; the Evangeline cruises) | – | us_boats_build.py (timetables in the script), usb_legs.json (lane cache), basemap tiles |
 | `ak_river_build` | arrv (Alaska Railroad steamer Nenana, Nenana - Marshall), ncc (Northern Commercial Co. Agulleit, Marshall - St. Michael): a model week | ak_build (the agency) | ak_river_build.py (times in the script; nenana_1948_estimated.txt), ak_river_legs.json (lane cache), basemap tiles |
-| `shortlines_build` | wm, wm_el, wm_du (Western Maryland), monon, monon_lv, monon_fl (V505; tools/wm_monon_import.py, wm_monon_gen.py), ble, dti (Bessemer & Lake Erie; Detroit, Toledo & Ironton, V502), mga, lgv, unity (Monongahela, Ligonier Valley, Unity Railways, V496; tools/pa_short_gen.py, tools/mga_import.py), hbt (Huntingdon & Broad Top Mountain, V482; its Bedford trains joined to the Pennsylvania's at Mt. Dallas), vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), npr, sv (Narragansett Pier, Suncook Valley), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central), dm, dm_rc (Detroit & Mackinac) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
+| `shortlines_build` | wm, wm_el, wm_du (Western Maryland), monon, monon_lv, monon_fl (V505; tools/wm_monon_import.py, wm_monon_gen.py), ebt, pn, pn_sc (V529; East Broad Top, Piedmont & Northern; tools/ebt_pn_gen.py), ble, dti (Bessemer & Lake Erie; Detroit, Toledo & Ironton, V502), mga, lgv, unity (Monongahela, Ligonier Valley, Unity Railways, V496; tools/pa_short_gen.py, tools/mga_import.py), hbt (Huntingdon & Broad Top Mountain, V482; its Bedford trains joined to the Pennsylvania's at Mt. Dallas), vs, yw, vt, cwr, qrr, tsr (Valley & Siletz, Yreka Western, Virginia & Truckee, California Western, Quincy, Tidewater Southern), tcgb, mne, mne_np, mne_cc, mo, ssr (Tucson, Cornelia & Gila Bend; Manistee & Northeastern; Manchester & Oneida; Stewartstown), bar, bar_fk, bar_li, bar_as, bar_sp, bar_gv, bar_ff, bar_em (Bangor & Aroostook), npr, sv (Narragansett Pier, Suncook Valley), sjlc, bml, aa, mec, mec_bv, mec_ca, mec_lw, mec_fa, mec_ru, mec_lr, mec_ro, mec_md, mec_mt (StJ&LC, B&ML, Arcade & Attica, Maine Central), dm, dm_rc (Detroit & Mackinac) | – | shortlines_build.py, timetables_shortlines/ (tz column: P, M, C, E), traces/shortlines/ (tools/shortlines_import.py) |
 | `cuba_build` | urhn, urhw, urhs, urhm, urhj, urhk, urhe, urhp, urhb, urha, urhsc, urhcr, urhcs (United Railways of Havana), gw, gwb (Guantanamo & Western), hcr, hcrj, hcrb, hcrs, hcrc (Hershey Cuban Railway), gtr (Guantanamo Railroad) | – | cuba_build.py, timetables_cuba/ (also transcribed, unbuilt tables), traces/cuba/ (OSM, private) |
 | `bam_build` | bam (Bamberger Railroad) | – | bam_build.py, timetables_bam/bam_t001.csv, traces/bam/bamberger.geojson |
 | `cp_manitoba_build` | cpmb (CP S.S. Manitoba cruise, Port McNicoll - Owen Sound - Sault - Fort William) | cp_lakes_build (the Sault and Fort William stops), on_build (the two CP stations) | traces/lakes/cp_great_lakes.kml, traces/lakes/northern_navigation_co.kmz, water_east.json, cpmb_legs.json (lane cache) |
@@ -480,6 +480,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 529: the East Broad Top and the Piedmont & Northern (shortlines_build).
 - 528: the Long Island in the Pennsylvania's red.
 - 527: the segregation mark for every train through Maryland.
 - 526: states in the search box; wrong state tags put right (state_tags.py); "Segregated rail travel" in the planner.

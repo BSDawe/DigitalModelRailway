@@ -1,0 +1,25 @@
+# East Broad Top Railroad & Coal Co., Mount Union - Orbisonia - Robertsdale - Alvan (Official Guide, May 1948, table dated April 26, 1948; Brendan's image, 26 Dec 2026). Eastern Standard time. dagger daily except Sunday, f stops on
+# signal. "- -" (no time printed): estimated by the miles. No. 7 is headed A M at Alvan, a misprint: the times are in heavy type and it reaches Orbisonia at 3.15 p.m. Narrow gauge (3 ft.).
+#train col=No4 num=4 dir=down days="ex Sun" kind=passenger note="East Broad Top No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=down days="ex Sun" kind=passenger note="East Broad Top No. 2, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No8 num=8 dir=down days="ex Sun" kind=passenger note="East Broad Top No. 8, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=up days="ex Sun" kind=passenger note="East Broad Top No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=up days="ex Sun" kind=passenger note="East Broad Top No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No7 num=7 dir=up days="ex Sun" kind=passenger note="East Broad Top No. 7, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No4,No2,No8,No1,No3,No7
+0,"Mount Union, Pa.",1,PA,E,lv 3.00p,lv 8.25a,,ar 7.40a,ar 2.00p,
+1,"Allenport, Pa.",0,PA,E,~f3.05p,~f8.30a,,~f7.36a,~f1.56p,
+4,"Aughwick, Pa.",0,PA,E,~f3.20p,~f8.44a,,~f7.25a,~f1.42p,
+5,"Pump Station, Pa.",0,PA,E,~f3.25p,~f8.49a,,~f7.21a,~f1.38p,
+7,"Shirleysburg, Pa.",0,PA,E,3.35p,8.59a,,7.14a,1.29p,
+11,"Orbisonia, Pa.",1,PA,E,ar 3.50p / lv 4.15p,ar 9.13a / lv 9.38a,lv 4.25a,lv 7.00a,ar 1.10p / lv 1.15p,ar 3.15p
+14,"Pogue, Pa.",0,PA,E,f4.25p,f9.49a,f4.34a,,~f12.59p,f3.07p
+17,"Three Springs, Pa.",0,PA,E,4.35p,10.00a,4.42a,,12.48p,3.01p
+19,"Saltillo, Pa.",0,PA,E,ar 4.45p,10.10a,4.49a,,12.40p,2.55p
+23,"Kimmel, Pa.",0,PA,E,,f10.24a,f5.06a,,f12.23p,f2.40p
+24,"Coles, Pa.",0,PA,E,,f10.29a,f5.10a,,f12.15p,f2.37p
+25,"Rocky Ridge, Pa.",0,PA,E,,~f10.33a,f5.14a,,~f12.12p,f2.33p
+27,"Cooks, Pa.",0,PA,E,,f10.41a,f5.21a,,f12.05p,f2.29p
+30,"Robertsdale, Pa.",1,PA,E,,10.54a,5.30a,,11.55a,2.20p
+32,"Woodvale, Pa.",1,PA,E,,ar 11.05a,5.39a,,lv 11.05a,2.10p
+33,"Alvan, Pa.",1,PA,E,,,ar 5.45a,,,lv 2.05p

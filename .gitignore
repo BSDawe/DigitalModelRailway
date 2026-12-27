@@ -54,3 +54,8 @@ pipeline/scans/og1948_hf
 pipeline/traces/co/*.kmz
 pipeline/scans/og1948_co
 pipeline/scans/og1948_pr
+pipeline/traces/shortlines/East_Broad_Top_RR.kmz
+pipeline/traces/shortlines/Piedmont__Northern_Ry.kmz
+pipeline/traces/shortlines/Piedmont__Northern_Ry_sc.kmz
+pipeline/scans/og1948_shortlines_ne/east_broad_top.png
+pipeline/scans/og1948_shortlines_ne/piedmont_northern.png

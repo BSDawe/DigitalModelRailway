@@ -113,6 +113,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 
 ### 14 Dec 2026
 - The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.): dropped from the list (Brendan, 14 Dec 2026). The Prescott & Ogdensburg Ferry Co. was built in V410.
+### Done in Version 529 (26 December 2026)
+- Piedmont & Northern (interurbans list); the East Broad Top. (V528: the Long Island in P.R.R. red.)
+
 ### Done in Version 526 (26 December 2026)
 - States in the search box; stations tagged with the wrong state; segregated rail travel marked in the planner.
 
