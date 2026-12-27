@@ -5494,3 +5494,7 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 
 26 December 2026 (Brendan). "Segregated rail travel" is marked for every journey by steam railway through Maryland, not only those within the state; the note in the opened journey says that the courts had limited the law. No source found yet for how the
 railways seated interstate passengers in Maryland in 1948 (accounts speak of the change of cars at Washington).
+
+## Version 528
+
+26 December 2026 (Brendan). The Long Island in the Pennsylvania's red (--lirr has the values of --prr; it was an orange-brown of Claude's): in 1948 still a core P.R.R. property. It keeps its own name on trains and stations. The Seashore Lines keep their colour.

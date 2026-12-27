@@ -221,7 +221,7 @@ def finish(state):
     import electrified                                                 # electrified main-line track: solid at main-line width (29 November 2026)
     _el = electrified.apply(viz); print(f'  electrified: {_el[0]} lines', ('; missing lines ' + str(_el[1])) if _el[1] else '')
     import state_tags; print('  state tags put right:', len(state_tags.apply(viz, gt)), 'stations')   # last: earlier passes find stations and trains by name (26 December 2026)
-    RECOLOUR = {',D98A1C,': ',E8582A,', ',E07B1A,': ',E8582A,', ',B87333,': ',3A9A87,'}   # feed colours changed after the steps ran: GN Omaha Orange, BA&P verdigris (Brendan, 30 Nov 2026)
+    RECOLOUR = {',D98A1C,': ',E8582A,', ',E07B1A,': ',E8582A,', ',B87333,': ',3A9A87,', ',9A4A2F,': ',7C3030,'}   # feed colours changed after the steps ran: GN Omaha Orange, BA&P verdigris (Brendan, 30 Nov 2026), the Long Island in P.R.R. red (26 Dec 2026)
     if 'routes.txt' in gt:
         for i, l in enumerate(gt['routes.txt']):
             for a, b in RECOLOUR.items(): l = l.replace(a, b)
