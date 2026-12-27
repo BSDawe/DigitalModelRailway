@@ -77,7 +77,7 @@ def write(name, obj):
 
 # ---- the journey planner (planner/): a page of its own that reads the same data files as the map, so a new railway is in it as soon as it is on the map. What it shares with the
 # map's page (colours, service days, name rules, the projection) is taken from page_template.html here, not kept twice.
-SHARED = {'LAT0': 1, 'LCC': '})();', 'shortName': 1, 'KIND_COLOR': 1, 'BOAT_COLOR': 1, 'WKDY': 1, 'MAIN_ALL': 1, 'SERVICES': '] };'}   # 1: one line; else the end of its last line
+SHARED = {'LAT0': 1, 'LCC': '})();', 'shortName': 1, 'inState': 1, 'KIND_COLOR': 1, 'BOAT_COLOR': 1, 'WKDY': 1, 'MAIN_ALL': 1, 'SERVICES': '] };'}   # 1: one line; else the end of its last line
 
 def planner_states(viz):
     import importlib.util
@@ -132,7 +132,7 @@ def main():
     if not m: raise SystemExit('make_site: the template script block was not found')
     app = 'const DATA = window.__DATA, WATER = window.__WATER;\n' + m.group(1)
     app_fn = f'app.{h8(app)}.js'; open(os.path.join(SITE, app_fn), 'w').write(app)
-    st = dumps(planner_states(viz)); st_fn = f'states.{h8(st)}.json'; open(os.path.join(DATA, st_fn), 'w').write(st)   # for the journey planner only; the map does not fetch it
+    st = dumps(planner_states(viz)); st_fn = f'states.{h8(st)}.json'; open(os.path.join(DATA, st_fn), 'w').write(st)   # for the journey planner and the search box
     manifest = {'states': st_fn, 'files': files, 'order': [L['key'] for L in lines], 'app': app_fn, 'tiles': tiles}
     open(os.path.join(DATA, 'manifest.json'), 'w').write(dumps(manifest))
     loader = open('site_loader.js').read()

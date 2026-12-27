@@ -354,7 +354,8 @@ function aside(rk, d, k) {
 }
 const ST = DATA.stations.map((s, i) => { const p = along(s.chain); return { ...s, zname: s.zname || s.name, city: s.city || s.name, line: s.line === 'cp' ? 'cpl' : s.line, i, x: p.x, y: p.y, chains: { main: s.chain }, miles: {} }; });   // 'cp' in the base list is the Central Park Line; LINES uses 'cp' for Canadian Pacific
 const GID = {}; ST.forEach(s => GID[s.id] = s);
-const shortName = n => n.replace(/,\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|D\.\s?C|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Calif|Ariz|La|N\.\s?Mex|Mex|Chih|Son|Sin|Nay|Jal|S\.\s?D|Cuba|Ark|Tenn|N\.\s?J|Del|Va|W\.\s?Va|N\.\s?C|S\.\s?C|Ga|Fla|Ala|Miss|Ky|Okla|P\.\s?E\.\s?I|Nfld|N\.\s?W\.\s?T|Y\.\s?T|NY|ON|NJ|PA|QC|BC)\.?$/, '');   // state / province tags kept in the data, not shown (Brendan, 18 Nov 2026)
+const shortName = n => n.replace(/,\s*(Vt|N\.\s?H|Me|Mass|Mich|N\.\s?Y|Conn|R\.\s?I|Ont|Que|N\.\s?B|N\.\s?S|Man|Sask|Alta|B\.\s?C|Wis|Minn|Ind|Ill|Ohio|Pa|Wash|Ore|Mont|Idaho|N\.\s?D|N\.\s?Dak|S\.\s?Dak|Iowa|Md|D\.\s?C|Tex|Alaska|Guat|Salv|Utah|Mo|Nebr|Neb|Kan|Colo|Wyo|Nev|Baja\s?Calif|Calif|Ariz|La|N\.\s?Mex|Mex|Chih|Son|Sin|Nay|Jal|S\.\s?D|Cuba|Ark|Tenn|N\.\s?J|Del|Va|W\.\s?Va|N\.\s?C|S\.\s?C|Ga|Fla|Ala|Miss|Ky|Okla|P\.\s?E\.\s?I|Nfld|N\.\s?W\.\s?T|Y\.\s?T|NY|ON|NJ|PA|QC|BC)\.?$/, '');   // state / province tags kept in the data, not shown (Brendan, 18 Nov 2026)
+const inState = (name, state, full) => { const m = /^(.*?)\s*(\([^()]*\))?$/.exec(name), base = shortName(m[1]).replace(new RegExp(`(.), (${/^(New York|Quebec|Panama|Guatemala|Mexico)$/.test(full) ? state : full || state})$`), '$1'), paren = m[2] ? ' ' + m[2] : ''; return !state || base === state || base.endsWith(', ' + state) ? base + paren : `${base}, ${state}${paren}`; };   // "Vancouver, B.C. (GN)": the journey planner and the search box only
 for (const L of LINES) L.idx = L.stations.map(b => {
   const key = b.shared || b.gid;
   if (key && GID[key]) {            // shared with another line, or a second call on this line (a spur run out and back)
@@ -1378,24 +1379,35 @@ const viewSel = document.getElementById('view');
 viewSel.onchange = () => { S.follow = false; fit(viewSel.value); if (VIEW_TZ[viewSel.value] !== undefined) setTz(VIEW_TZ[viewSel.value]); try { localStorage.setItem('dmr-view', viewSel.value); } catch (e) {} panelKey = ''; };
 // search (Brendan, 16 Nov 2026): stations, trains by number or name, ships by name
 const qIn = document.getElementById('q'), qOut = document.getElementById('found');
-const fold = x => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const fold = x => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 let qHits = [], qOn = 0;
+// states, provinces and countries in the results (Brendan, 26 Dec 2026), as in the journey planner and from the same file (planner/states.py); without it the names go untagged
+let STATES = {}; const CITY_AT = new Map();
+if (window.__STATES) window.__STATES.then(t => { if (!t) return; STATES = t.names;
+  const put = (key, idx) => { let i = 0; for (const [ab, n] of t.lines[key] || []) for (let k = 0; k < n; k++, i++) { const s = ST[idx[i]]; if (s && !s.state) s.state = ab; } };
+  put('main', DATA.stations.map((_, i) => i)); for (const L of LINES) if (L.key !== 'main' && L.idx) put(L.key, L.idx);
+  for (const s of ST) if (s.state) (CITY_AT.get(s.city) || CITY_AT.set(s.city, []).get(s.city)).push(s); if (qIn.value && !qOut.hidden) qRun(); });
+let calls = null; const CALLS = () => { if (!calls) { calls = new Int32Array(ST.length); for (const t of TRIPS) for (const c of t.stops) calls[c[0]]++; } return calls; };
+const stName = s => inState(s.name, s.state, STATES[s.state]);
+const endState = (real, name, s) => {                                  // a train's end: its own tag if it is beyond the map and has one, else the state of the nearest place of that name
+  if (!real) return inState(name, s.state, STATES[s.state]); const r = real.replace(/\s*\([^)]*\)/g, '').replace(/\s+,/g, ',').trim(); if (shortName(r) !== r) return r;
+  let q = null, bd = 1e18; for (const c of CITY_AT.get(name) || []) { const d = (c.x - s.x) ** 2 + (c.y - s.y) ** 2; if (d < bd) { bd = d; q = c; } } return q ? inState(name, q.state, STATES[q.state]) : name; };
 function qRun() {
   const q = fold(qIn.value); qHits = []; qOn = 0;
   if (q.length < 2) { qOut.hidden = true; return; }
   const rank = n => n === q ? 0 : n.startsWith(q) ? 1 : (' ' + n).includes(' ' + q) ? 2 : n.includes(q) ? 3 : 9;
-  const stn = [], seen = new Set();
-  ST.forEach((s, i) => { const r = rank(fold(s.name)); if (r > 3) return; const k = s.name + '|' + Math.round(s.x / 3000) + '|' + Math.round(s.y / 3000); if (seen.has(k)) return; seen.add(k);
-    stn.push({ r: r + (s.principal ? 0 : .5), kind: 'station', i, a: s.name, b: (LINE_OF[s.line]?.water ? 'Steamer landing · ' : 'Station · ') + (LINE_OF[s.line]?.label || '') }); });
+  const stn = [], seen = new Set(), qw = q.split(' '), words = n => { n = ' ' + n; return qw.every(w => n.includes(' ' + w)) ? 2.5 : 9; };   // "portland oregon", "portland ore"
+  ST.forEach((s, i) => { const r = Math.min(rank(fold(s.name)), rank(fold(s.city)) ? 9 : 0, s.state ? words(fold(stName(s) + ' ' + (STATES[s.state] || ''))) : 9); if (r > 3) return; const k = s.name + '|' + Math.round(s.x / 3000) + '|' + Math.round(s.y / 3000); if (seen.has(k)) return; seen.add(k);
+    stn.push({ r: r + (s.principal ? 0 : .5), kind: 'station', i, n: CALLS()[i], a: stName(s), b: (LINE_OF[s.line]?.water ? 'Steamer landing · ' : 'Station · ') + (LINE_OF[s.line]?.label || '') }); });
   const trn = [], num = q.replace(/^(no|train|car) /, '');
   const got = new Set();
   for (const t of [...TRIPS].sort((x, y) => (x.carry || 0) - (y.carry || 0) || x.start - y.start)) {   // a train in several pieces, or carried over midnight, is listed once
     const r = Math.min(fold(t.num) === num ? 0 : 9, t.water ? rank(fold(t.vessel || t.num)) : 9, t.label && !t.water ? rank(fold(t.label)) + .2 : 9, fold(t.name) === q ? 0 : 9); if (r > 3.5) continue;
     const key = t.id.replace(/[~^]+$/, ''), key2 = t.name + '|' + (t.label || '') + '|' + fromName(t) + '|' + toName(t) + '|' + t.svc; if (got.has(key) || got.has(key2)) continue; got.add(key); got.add(key2);
-    trn.push({ r, kind: 'train', id: t.id, a: (t.water ? (t.vessel || t.name) : t.name) + (t.label && !t.water ? ' · ' + t.label : ''), b: `${fromName(t)} to ${toName(t)} · ${hm(t.start).txt}${hm(t.start).pm ? ' p.m.' : ' a.m.'}` }); }
-  const by = (x, y) => x.r - y.r || x.a.localeCompare(y.a);
+    trn.push({ r, kind: 'train', id: t.id, a: (t.water ? (t.vessel || t.name) : t.name) + (t.label && !t.water ? ' · ' + t.label : ''), b: () => `${endState(t.realFrom, fromName(t), t.origin)} to ${endState(t.realTo, toName(t), t.dest)} · ${hm(t.start).txt}${hm(t.start).pm ? ' p.m.' : ' a.m.'}` }); }
+  const by = (x, y) => x.r - y.r || (y.n || 0) - (x.n || 0) || x.a.localeCompare(y.a);   // the busier station first: Portland, Ore. before Portland, Kan.
   qHits = [...stn.sort(by).slice(0, 7), ...trn.sort(by).slice(0, 9)];
-  qOut.innerHTML = qHits.length ? qHits.map((h, k) => `<button type="button" data-k="${k}"${k === 0 ? ' class="on"' : ''}>${esc(h.a)}<small>${esc(h.b)}</small></button>`).join('') : '<div class="none">Nothing found.</div>';
+  qOut.innerHTML = qHits.length ? qHits.map((h, k) => `<button type="button" data-k="${k}"${k === 0 ? ' class="on"' : ''}>${esc(h.a)}<small>${esc(typeof h.b === 'function' ? h.b() : h.b)}</small></button>`).join('') : '<div class="none">Nothing found.</div>';
   qOut.hidden = false;
 }
 function qGo(h) {

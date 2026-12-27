@@ -51,6 +51,9 @@ input[type=text], input[type=time], select { width: 100%; min-height: 44px; padd
 sub { margin-left: 1px; font: 500 max(11px, .56em)/1 var(--ui); vertical-align: -.18em; letter-spacing: .01em; }
 .sum { font-size: 14px; color: var(--muted); }
 .sum b { color: var(--text); font-weight: 600; }
+:root { --seg: #b3201a; } @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --seg: #ff8d82; } } :root[data-theme="dark"] { --seg: #ff8d82; }
+.sum .seg, .seg.note b { color: var(--seg); font-weight: 600; }
+.seg.note { margin: 0 0 12px; font-size: 13.5px; line-height: 1.45; color: var(--text); }
 .bar { display: flex; gap: 2px; height: 7px; }
 .bar i { display: block; min-width: 3px; border-radius: 1px; }
 .bar i.gap { background: var(--rule); height: 1px; align-self: center; }

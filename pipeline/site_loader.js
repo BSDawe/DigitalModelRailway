@@ -14,6 +14,7 @@
   try {
     const man = await (await fetch('data/manifest.json', { cache: 'no-cache' })).json();
     let done = 0;
+    window.__STATES = man.states ? fetch('data/' + man.states).then(r => r.json()).catch(() => null) : null;   // the states of the stations, for the search box
     const got = await Promise.all(man.files.map(async f => {
       const r = await fetch('data/' + f.file); if (!r.ok) throw new Error(f.file + ': ' + r.status);
       const j = await r.json(); done++; note.textContent = `Loading the timetables… ${done} of ${man.files.length}`; return [f.name, j];

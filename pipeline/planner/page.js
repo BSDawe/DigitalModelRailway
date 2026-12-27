@@ -21,11 +21,7 @@ const colour = p => { const { L, water } = p.trip; return water ? BOAT_COLOR[L.l
 
 // where a place is: "Vancouver, B.C. (GN)", "King Street Station, Seattle, Wash." The states come from data/states.json, worked out from the stations' positions (planner/states.py).
 let STATES = {};
-function inState(name, state) {
-  const m = /^(.*?)\s*(\([^()]*\))?$/.exec(name), base = shortName(m[1]).replace(new RegExp(`(.), (${STATES[state] || state})$`), '$1'), paren = m[2] ? ' ' + m[2] : '';
-  return !state || base === state || base.endsWith(', ' + state) ? base + paren : `${base}, ${state}${paren}`;
-}
-const fullName = s => inState(s.raw, s.state), cityName = s => inState(s.city, s.state);
+const fullName = s => inState(s.raw, s.state, STATES[s.state]), cityName = s => inState(s.city, s.state, STATES[s.state]);
 function setStates(t) { STATES = t.names; for (const L of net.lines) { let i = 0; for (const [ab, n] of t.lines[L.key] || []) for (let k = 0; k < n; k++, i++) { const s = net.st[L.idx[i]]; if (s && !s.state) s.state = ab; } } }
 // a train's destination may be beyond the map: a tag of its own first, else the state of the nearest place of that name
 function destName(trip) {
@@ -39,7 +35,7 @@ function makePlaces() {
   const list = L => { const a = [...L]; return a.slice(0, 3).join(', ') + (a.length > 3 ? ` and ${a.length - 3} more` : ''); };
   const words = (show, list) => ' ' + norm(show + ' ' + list.map(a => STATES[a] || '').join(' '));   // "Portland, Ore." is found by "portland oregon" too
   for (const c of new Set(net.city.values())) { const by = new Map(); for (const i of c.ids) { const s = net.st[i]; if (s.state) by.set(s.state, (by.get(s.state) || 0) + s.calls); }
-    const all = [...by].sort((a, b) => b[1] - a[1]).map(x => x[0]), show = all.length ? inState(c.name, all[0]) + all.slice(1).map(a => ' / ' + a).join('') : c.raw;       // Niagara Falls, Ont. / N.Y.
+    const all = [...by].sort((a, b) => b[1] - a[1]).map(x => x[0]), show = all.length ? inState(c.name, all[0], STATES[all[0]]) + all.slice(1).map(a => ' / ' + a).join('') : c.raw;       // Niagara Falls, Ont. / N.Y.
     places.push({ id: '~' + c.lead.gid, ids: c.ids, label: show, show, sub: `Any of ${c.ids.length} stations`, n: norm(show), words: words(show, all), calls: c.calls * 3, city: true }); }
   for (const s of net.st) if (s.calls && s.lon != null) { const show = fullName(s); places.push({ id: s.gid, ids: [s.i], label: show, show, sub: list(s.lines), n: norm(show), words: words(show, [s.state]), calls: s.calls, city: false }); }
   // two places of one name in one state are told apart by the busiest place near them
@@ -110,13 +106,24 @@ function legHTML(i) {
       ${mapLink(p, a.dep, a.s)}</div></div></div>
     <div class="leg z" ${col}><div class="t">${clock(z.arr, z.s)}${est(z)}<small>${date(z.arr, z.s)}</small></div><div class="rail"></div><div class="p">${placeName(z.s)}</div></div>`;
 }
+// Segregated travel (Brendan, 26 December 2026): the fourteen states whose law made railways seat Black and white passengers apart in July 1948. West Virginia, Missouri, Kansas, New Mexico, Delaware
+// and the District of Columbia had no such law for railways. Maryland's (steam railways; repealed from 1 June 1951) had been held by its courts to reach only journeys within the state.
+const JIM_CROW = new Set(['Ala.', 'Ark.', 'Fla.', 'Ga.', 'Ky.', 'La.', 'Miss.', 'N.C.', 'Okla.', 'S.C.', 'Tenn.', 'Tex.', 'Va.']);
+function segregated(j) {                                               // the states of that kind a journey goes through by rail, in order; every station on the way counts, called at or not
+  if (j.seg) return j.seg; const out = new Set(), inMd = [START(j), END(j)].every(s => net.st[s].state === 'Md.');
+  for (const x of j.info) for (const p of x.parts) { const { L, water } = p.trip; if (water) continue; const lo = Math.min(...p.d) - 1, hi = Math.max(...p.d) + 1, back = p.d[0] > p.d[p.d.length - 1], here = [];
+    L.stations.forEach((s, i) => { const ab = net.st[L.idx[i]].state; if (s.chain >= lo && s.chain <= hi && (JIM_CROW.has(ab) || (ab === 'Md.' && inMd && L.mainline && !['Z', 'HF'].includes(L.kind)))) here.push([s.chain, ab]); });
+    here.sort((a, b) => back ? b[0] - a[0] : a[0] - b[0]).forEach(h => out.add(STATES[h[1]] || h[1])); }
+  return j.seg = [...out];
+}
+const segNote = S => `<p class="seg note"><b>Segregated rail travel.</b> In ${S.length > 1 ? S.slice(0, -1).join(', ') + ' and ' + S[S.length - 1] : S[0]}, state law in 1948 required railways to keep Black and white passengers in separate cars or compartments.${S[0] === 'Maryland' ? '' : ' Southern railways did the same on interstate trains under their own rules.'}</p>`;
 function show(busy) {
   const quick = Math.min(...res.map(j => j.arr - j.dep)), few = Math.min(...res.map(j => j.legs.length)), soon = Math.min(...res.map(j => j.arr));
   $('out').innerHTML = res.map((j, i) => {
     const s = START(j), e = END(j), n = j.legs.length - 1, tag = [res.length > 1 && j.arr === soon && $('mode').value === 'dep' && 'First to arrive', res.length > 1 && j.arr - j.dep === quick && res.some(x => x.arr - x.dep > quick) && 'Quickest', res.length > 1 && j.legs.length === few && res.some(x => x.legs.length > few) && 'Fewest changes'].filter(Boolean);
     let bar = '', at = j.dep; for (const x of j.info) { if (x.dep > at) bar += `<i class="gap" style="flex:${x.dep - at}"></i>`; bar += `<i style="flex:${x.arr - x.dep};background:var(--${colour(x.parts[0])})"></i>`; at = x.arr; } if (j.arr > at) bar += `<i class="gap" style="flex:${j.arr - at}"></i>`;
-    let h = `<div class="trip"><button type="button" data-j="${i}" aria-expanded="${i === cur}"><span class="times"><span>${clock(j.dep, s)} <small>${date(j.dep, s)}</small></span><span>– ${clock(j.arr, e)} <small>${date(j.arr, e)}</small></span></span><span class="bar">${bar}</span><span class="sum"><b>${dur(j.arr - j.dep)}</b>, ${n ? n + (n > 1 ? ' changes' : ' change') : 'no change'}${tag.length ? ' · ' + tag.join(', ') : ''}</span></button>`;
-    if (i === cur) { h += '<div class="legs">'; j.info.forEach((x, k) => { const L = j.legs[k].link; if (L) h += linkRow(L); else if (k) { const w = x.dep - j.info[k - 1].arr; h += `<div class="leg w"><div class="t"></div><div class="rail"></div><div class="body">Change trains, ${dur(w)} to wait</div></div>`; }
+    let h = `<div class="trip"><button type="button" data-j="${i}" aria-expanded="${i === cur}"><span class="times"><span>${clock(j.dep, s)} <small>${date(j.dep, s)}</small></span><span>– ${clock(j.arr, e)} <small>${date(j.arr, e)}</small></span></span><span class="bar">${bar}</span><span class="sum"><b>${dur(j.arr - j.dep)}</b>, ${n ? n + (n > 1 ? ' changes' : ' change') : 'no change'}${tag.length ? ' · ' + tag.join(', ') : ''}${segregated(j).length ? ' · <span class="seg">Segregated rail travel</span>' : ''}</span></button>`;
+    if (i === cur) { h += '<div class="legs">'; if (segregated(j).length) h += segNote(segregated(j)); j.info.forEach((x, k) => { const L = j.legs[k].link; if (L) h += linkRow(L); else if (k) { const w = x.dep - j.info[k - 1].arr; h += `<div class="leg w"><div class="t"></div><div class="rail"></div><div class="body">Change trains, ${dur(w)} to wait</div></div>`; }
       h += legHTML(x); }); if (j.end) h += linkRow(j.end); h += '</div>'; }
     return h + '</div>'; }).join('') + (busy ? '<p class="msg">Looking for more…</p>' : `<button type="button" class="more" id="more">${$('mode').value === 'arr' ? 'Look for earlier journeys' : 'Look for later journeys'}</button>`);
   const more = $('more'); if (more) more.onclick = () => { extra += 4; more.textContent = 'Looking…'; query(true); }; dirty();

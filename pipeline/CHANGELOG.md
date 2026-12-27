@@ -5477,3 +5477,15 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
 - His notes in the junction file, read late: Summit Street, Toledo, is a through station where the line comes off the bridge (his pin, 41.658482, -83.521879), not V524's typed point; no run in and back, and the C. & O. takes the same curve (drawn by Claude). Brodie, B.C.: the
   train does not back into the station. Alix: it did, no wye. Nicola: correct as it is, off the junction list.
 - Los Angeles: the Santa Fe curves into Union Station beside the Southern Pacific on its north side; from where the lines meet to the station it is joint track.
+
+## Version 526
+
+26 December 2026 (Brendan).
+
+- The map's search box shows the state, province or country after each station and at each end of a train's run, as in the journey planner, from the same file (data/states.json); "portland ore", "vancouver bc" work.
+  Results go by the city as well as the station's name, the busiest first.
+- Wrong state tags put right (state_tags.py, the last assembly pass that touches names): 52 stations, as Williamson and Ada, W. Va., South Portsmouth, Ky., Trenton, N. Dak., the Lower California stations ("B.C." before).
+  Station ids keep their old letters: joins, merges, hand lists and saved links use them. The states in the planner itself were wrong for 12 stations by a river or border (Harper's Ferry, White River Jct., Lemmon,
+  Tijuana, Agua Prieta ...): planner/states_by_hand.json. Least sure: Corral (N. Mex. or Tex.), Seymour and W. V. C. Junction (Md. or W. Va.), Lindsey (Ky. or W. Va.), Delmar (on the line).
+- The planner marks journeys "Segregated rail travel", in red, where they go by rail through a state whose law required it in July 1948, and names the states in the opened journey. Fourteen states (JIM_CROW in
+  planner/page.js; sources on the Sources page). Maryland only for journeys within the state on steam railways: its courts held that the law went no further (Hart v. State, 1905). Boats are not marked.

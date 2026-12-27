@@ -113,6 +113,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 
 ### 14 Dec 2026
 - The Prescott - Ogdensburg car ferry (Canadian Pacific Car & Passenger Transfer Co.): dropped from the list (Brendan, 14 Dec 2026). The Prescott & Ogdensburg Ferry Co. was built in V410.
+### Done in Version 526 (26 December 2026)
+- States in the search box; stations tagged with the wrong state; segregated rail travel marked in the planner.
+
 ### Done in Version 525 (26 December 2026)
 - Red Deer on Brendan's corrected traces, with both reversals.
 - Summit Street, Toledo: a through station at his pin by the bridge. Brodie: no backing. Nicola and Alix as he noted.
