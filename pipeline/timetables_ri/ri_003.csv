@@ -1,0 +1,73 @@
+# Rock Island Railroad, Official Guide, May 1948: line 3 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=39 dir=down days="daily" kind=passenger name="The Imperial"
+#train col=c1 num=43 dir=down days="daily" kind=passenger
+#train col=c2 num=3 dir=down days="daily" kind=passenger name="Golden State"
+#train col=c3 num=44 dir=up days="daily" kind=passenger
+#train col=c4 num=4 dir=up days="daily" kind=passenger name="Golden State"
+#train col=c5 num=40 dir=up days="daily" kind=passenger name="The Imperial"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Chicago, Ill.|NYC_CHICAGO_LA_SALLE_STREET_ILL",1,E,12.00p,7.20p,11.15p,11.30a,12.30p,8.45p
+6.6,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,12.12p,7.33p,11.25p,11.16a,12.15p,8.33p
+114.2,"Bureau, Ill.|RI_BUREAU_IL",1,E,2.13p,9.42p,,8.49a,10.23a,
+179.3,"Moline, Ill.|RI_MOLINE_IL",1,E,3.25p,11.08p,,7.33a,,5.17p
+181.2,"Rock Island, Ill.|RI_ROCK_ISLAND_IL",1,E,ar 3.35p / lv 3.45p,ar 11.20p / lv 11.30p,ar 2.35a / lv 2.40a,ar 7.15a / lv 7.25a,ar 9.00a / lv 9.10a,ar 5.00p / lv 5.10p
+182.8,"Davenport, Iowa|RI_DAVENPORT_IA",1,E,3.53p,11.40p,,6.55a,,4.40p
+209.8,"Muscatine, Iowa|MILW_MUSCATINE_IA",1,E,,12.18a,,6.15a,,
+230.8,"Columbus Junction, Iowa|RI_COLUMBUS_JUNCTION_IA",1,E,,12.43a,,5.45a,,
+235.8,"Cotter, Iowa|RI_COTTER_IA",0,E,,,,,,
+240.8,"Ainsworth, Iowa|RI_AINSWORTH_IA",0,E,,,,,,
+247.8,"South Washington, Iowa|RI_SOUTH_WASHINGTON_IA",0,E,,1.17a,,5.17a,,
+274.8,"Fairfield, Iowa|RI_FAIRFIELD_IA",0,E,,1.49a,,4.45a,,
+291.8,"Eldon, Iowa|RI_ELDON_IA",1,E,,2.10a,,4.20a,,
+333.8,"Centerville, Iowa|RI_CENTERVILLE_IA",0,E,,3.18a,,3.18a,,
+413.8,"Trenton, Mo.|RI_TRENTON_MO",1,E,ar 8.45p / lv 8.48p,ar 5.15a / lv 5.25a,,ar 1.30a / lv 1.35a,,12.00p
+478.8,"Excelsior Springs, Mo.|MILW_EXCELSIOR_SPRINGS_MO",1,E,,6.44a,,12.09a,,
+509.8,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 11.15p / lv 11.45p,ar 7.50a / lv 8.20a,ar 9.25a / lv 9.40a,ar 10.50p / lv 11.20p,ar 1.55a / lv 2.10a,ar 9.25a / lv 9.50a
+512.8,"Kansas City, Kansas (Rock Island Station), Kan.|RI_KANSAS_CITY_KANSAS_ROCK_ISLAND_STATION_KS",1,E,,f8.27a,,,,
+578.8,"Topeka, Kan.|RI_TOPEKA_KS",1,E,1.10a,9.50a,10.50a,9.20p,12.35a,8.00a
+610.8,"McFarland, Kan.|RI_MCFARLAND_KS",1,E,,10.48a,,8.35p,,
+660.8,"Herington, Kan.|RI_HERINGTON_KS",1,E,ar 3.10a / lv 3.15a,ar 12.00p / lv 12.10p,ar 12.25p / lv 12.30p,ar 7.10p / lv 7.20p,ar 11.05p / lv 11.10p,ar 6.20a / lv 6.25a
+668.8,"Ramona, Kan.|RI_RAMONA_KS",0,E,,12.24p,,f6.53p,,
+674.8,"Tampa, Kan.|RI_TAMPA_KS",0,E,,12.34p,,f6.43p,,
+680.8,"Durham, Kan.|RI_DURHAM_KS",0,E,,12.44p,,f6.32p,,
+693.8,"Canton, Kan.|RI_CANTON_KS",0,E,,1.09p,,f6.13p,,
+699.8,"Galva, Kan.|RI_GALVA_KS",0,E,,1.19p,,f6.02p,,
+706.8,"McPherson, Kan.|RI_MCPHERSON_KS",0,E,,1.35p,,5.47p,,
+712.8,"Groveland, Kan.|RI_GROVELAND_KS",0,E,,f1.43p,,,,
+718.8,"Inman, Kan.|RI_INMAN_KS",0,E,,1.52p,,f5.34p,,
+724.8,"Medora, Kan.|RI_MEDORA_KS",0,E,,f2.00p,,,,
+734.8,"Hutchinson, Kan.|RI_HUTCHINSON_KS",1,E,4.44a,2.30p,1.50p,5.05p,9.37p,4.44a
+744.8,"Partridge, Kan.|RI_PARTRIDGE_KS",0,E,,2.47p,,f4.40p,,
+751.8,"Arlington, Kan.|RI_ARLINGTON_KS",0,E,,2.57p,,f4.28p,,
+759.8,"Langdon, Kan.|RI_LANGDON_KS",0,E,,3.08p,,f4.17p,,
+766.8,"Turon, Kan.|RI_TURON_KS",0,E,,3.19p,,f4.07p,,
+774.8,"Preston, Kan.|RI_PRESTON_KS",0,E,,3.30p,,f3.56p,,
+786.8,"Pratt, Kan.|RI_PRATT_KS",1,E,6.10a,4.05p,3.00p,3.35p,8.40p,3.48a
+795.8,"Cullison, Kan.|RI_CULLISON_KS",0,E,,,,3.11p,,
+802.8,"Wellsford, Kan.|RI_WELLSFORD_KS",0,E,,,,3.02p,,
+817.8,"Greensburg, Kan.|RI_GREENSBURG_KS",0,E,,4.52p,,2.42p,,
+827.8,"Mullinville, Kan.|RI_MULLINVILLE_KS",0,E,,,,2.29p,,
+836.8,"Bucklin, Kan.|RI_BUCKLIN_KS",1,E,,5.23p,,2.18p,,
+844.8,"Kingsdown, Kan.|RI_KINGSDOWN_KS",0,E,,,,2.07p,,
+851.8,"Bloom, Kan.|RI_BLOOM_KS",0,E,,,,1.57p,,
+858.8,"Minneola, Kan.|RI_MINNEOLA_KS",0,E,,5.57p,,1.47p,,
+869.8,"Fowler, Kan.|RI_FOWLER_KS",0,E,,,,1.31p,,
+879.8,"Meade, Kan.|RI_MEADE_KS",0,E,,6.29p,,1.19p,,
+894.8,"Plains, Kan.|RI_PLAINS_KS",0,E,,,,1.01p,,
+901.8,"Kismet, Kan.|RI_KISMET_KS",0,E,,,,12.49p,,
+918.8,"Liberal, Kan.|RI_LIBERAL_KS",1,E,ar 8.35a / lv 8.45a,ar 7.35p / lv 7.45p,ar 5.05p / lv 5.10p,ar 12.20p / lv 12.30p,ar 6.25p / lv 6.30p,ar 1.28a / lv 1.33a
+928.8,"Tyrone, Okla.|RI_TYRONE_OK",0,E,,,,11.55a,,
+938.8,"Hooker, Okla.|RI_HOOKER_OK",0,E,,,,11.45a,,
+949.8,"Optima, Okla.|RI_OPTIMA_OK",0,E,,,,f11.35a,,
+957.8,"Guymon, Okla.|RI_GUYMON_OK",0,E,,8.42p,,11.25a,,
+968.8,"Goodwell, Okla.|RI_GOODWELL_OK",0,E,,,,11.08a,,
+978.8,"Texhoma, Okla.|RI_TEXHOMA_OK",0,E,,9.10p,,10.56a,,
+988.8,"Stevens, Tex.|RI_STEVENS_TX",0,E,,,,f10.42a,,
+998.8,"Stratford, Tex.|RI_STRATFORD_TX",0,E,,,,10.30a,,
+1020.8,"Chamberlin, Tex.|RI_CHAMBERLIN_TX",0,E,,,,f10.03a,,
+1029.8,"Dalhart, Tex.|RI_DALHART_TX",1,E,ar 11.00a / lv 11.05a,ar 10.30p / lv 10.40p,ar 6.57p / lv 7.01p,ar 9.35a / lv 9.43a,ar 4.40p / lv 4.44p,ar 11.35p / lv 11.40p
+1051.8,"Middlewater, Tex.|RI_MIDDLEWATER_TX",0,E,,,,f9.01a,,
+1063.8,"Romero, N. Mex.|RI_ROMERO_NM",0,E,,,,8.49a,,
+1075.8,"Naravisa, N. Mex.|RI_NARAVISA_NM",0,E,,11.58p,,8.36a,,
+1100.8,"Logan, N. Mex.|RI_LOGAN_NM",0,E,,,,8.07a,,
+1123.8,"Tucumcari, N. Mex.|SP_TUCUMCARI_NM",1,E,12.50p,1.20a,8.45p,7.40a,3.05p,9.55p

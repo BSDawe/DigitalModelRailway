@@ -1,0 +1,14 @@
+# Rock Island Railroad, Official Guide, May 1948: line 9 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="daily" kind=passenger name="Hot Springs Rocket"
+#train col=c1 num=50 dir=up days="daily" kind=passenger name="Hot Springs Rocket"
+mile,station,principal,tz,c0,c1
+0.0,"Memphis, Tenn.|IC_MEMPHIS_CENTRAL_STATION_TN",1,E,9.20a,8.15p
+44.2,"Forrest City, Ark.|SSW_FORREST_CITY_AR",0,E,10.12a,7.04p
+68.6,"Brinkley, Ark.|SSW_BRINKLEY_AR",1,E,10.48a,6.28p
+132.3,"Little Rock, Ark.|RI_LITTLE_ROCK_AR",1,E,ar 12.05p / lv 12.20p,ar 5.05p / lv 5.20p
+167.3,"Francway, Ark.|RI_FRANCWAY_AR",0,E,f1.11p,f4.13p
+175.3,"Butterfield, Ark.|RI_BUTTERFIELD_AR",1,E,f1.24p,f4.01p
+179.3,"Jones Mills, Ark.|RI_JONES_MILLS_AR",0,E,,f3.54p
+184.3,"Price, Ark.|RI_PRICE_AR",0,E,f1.40p,f3.46p
+186.3,"Lake Catherine, Ark.|RI_LAKE_CATHERINE_AR",0,E,f1.45p,f3.41p
+192.3,"Hot Springs, Ark.|RI_HOT_SPRINGS_AR",1,E,2.00p,3.30p

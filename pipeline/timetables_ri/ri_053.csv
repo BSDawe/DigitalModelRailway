@@ -1,0 +1,7 @@
+# Rock Island Railroad, Official Guide, May 1948: line 53 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1015 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=1014 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Menlo, Iowa|RI_MENLO_IA",1,E,12.05p,1.55p
+9.5,"Monteith, Iowa|RI_MONTEITH_IA",0,E,12.37p,1.23p
+14.7,"Guthrie Center, Iowa|RI_GUTHRIE_CENTER_IA",1,E,12.55p,1.05p

@@ -1,0 +1,11 @@
+# Rock Island Railroad, Official Guide, May 1948: line 38 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=437 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=438 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Garner, Iowa|RI_GARNER_IA",1,E,10.25a,1.50p
+5.9,"Miller, Iowa|RI_MILLER_IA",0,E,f10.45a,f1.30p
+11.8,"Forest City, Iowa|RI_FOREST_CITY_IA",0,E,11.10a,1.01p
+17.6,"Neils, Iowa|RI_NEILS_IA",0,E,f11.25a,f12.05p
+22.4,"Thompson, Iowa|RI_THOMPSON_IA",0,E,11.55a,11.50a
+31.4,"Buffalo Center, Iowa|RI_BUFFALO_CENTER_IA",0,E,12.30p,11.05a
+38.9,"Lakota, Iowa|RI_LAKOTA_IA",1,E,1.05p,10.30a

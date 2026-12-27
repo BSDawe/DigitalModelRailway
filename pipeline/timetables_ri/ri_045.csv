@@ -1,0 +1,10 @@
+# Rock Island Railroad, Official Guide, May 1948: line 45 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=789 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=788 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bridgeport, Tex.|RI_BRIDGEPORT_TX",1,E,9.00a,5.30p
+13.0,"Vineyard, Tex.|RI_VINEYARD_TX",0,E,9.35a,4.55p
+21.0,"Stewarton, Tex.|RI_STEWARTON_TX",0,E,f9.55a,f4.35p
+28.0,"Jacksboro, Tex.|RI_JACKSBORO_TX",0,E,10.40a,4.15p
+42.0,"Bryson, Tex.|RI_BRYSON_TX",0,E,11.30a,3.00p
+55.0,"Graham, Tex.|RI_GRAHAM_TX",1,E,12.30p,2.00p

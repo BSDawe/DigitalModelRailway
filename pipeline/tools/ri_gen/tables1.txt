@@ -1,0 +1,180 @@
+# The Rock Island's tables, Official Guide, May 1948, pages 920 - 930, by train: only the calls ("Place time" or "Place arrive/leave"; a letter in front is the printed sign). Form: gen.py's head.
+= T1 Chicago - Omaha
+0 Chicago;6.6 Englewood;8.6 Auburn Park;11.9 Washington Heights;15.7 Blue Island;20.4 Oak Forest;23.5 Tinley Park;29.7 Mokena;33.9 New Lenox;40.4 Joliet;51.1 Minooka;61.8 Morris;65.4 Stockdale;72.0 Seneca;77.3 Marseilles;84.5 Ottawa;94.1 Utica;99.1 La Salle;100.1 Peru;104.4 Spring Valley;110.0 De Pue;114.2 Bureau;122.4 Tiskilwa;128.7 Wyanet;136.6 Sheffield;142.0 Mineral;145.7 Annawan;151.6 Atkinson;159.1 Geneseo;169.7 Colona;174.0 Silvis;175.3 East Moline;179.3 Moline;181.2 Rock Island;182.8 Davenport;195.0 Walcott;199.3 Stockton;202.0 Durant;207.7 Wilton;211.2 Moscow;216.0 Atalissa;221.4 West Liberty;226.8 Downey;236.9 Iowa City;244.8 Tiffin;251.6 Oxford;256.6 Homestead;262.2 South Amana;267.3 Marengo;273.8 Ladora;279.8 Victor;287.6 Brooklyn;293.6 Malcom;302.6 Grinnell;313.7 Kellogg;322.7 Newton;334.6 Colfax;340.5 Mitchellville;346.8 Altoona;357.7 Des Moines;362.5 West Des Moines;366.2 Commerce;372.6 Booneville;376.5 Van Meter;379.6 De Soto;387.2 Earlham;392.9 Dexter;398.1 Stuart;403.0 Menlo;409.9 Casey;417.3 Adair;425.4 Anita;432.4 Wiota;439.8 Atlantic;445.7 Marne;452.3 Walnut;458.6 Avoca;467.1 Shelby;473.5 Minden;478.0 Neola;483.4 Underwood;499.1 Council Bluffs;503.0 Omaha
+> t01w
+9 D a: Chicago 1.00;Englewood 1.12;Morris 2.23;Ottawa 3.10;La Salle 3.38;Bureau 4.25;Tiskilwa 4.37;Sheffield 4.56;Mineral 5.04;Annawan 5.12;Atkinson 5.22;Geneseo 5.36;Silvis 5.55;East Moline 6.05;Moline 6.15;Rock Island 6.25/6.40;Davenport 6.59;Walcott 7.16;Stockton 7.22;Durant 7.27;Wilton 7.36;Moscow 7.41;Atalissa 7.48;West Liberty 8.20;Downey 8.29;Iowa City 8.45;Tiffin 9.01;Oxford 9.10;Homestead 9.18;South Amana 9.26;Marengo 9.39;Ladora 9.48;Victor 9.58;Brooklyn 10.10;Malcom 10.18;Grinnell 10.35;Kellogg 10.53;Newton 11.11;Colfax 11.27;Mitchellville 11.35;Altoona f11.42;Des Moines 12.01
+7 D p Rocky Mountain Rocket: Chicago 1.55;Englewood 2.04;Bureau j3.43;Moline 4.40;Rock Island 4.53;Davenport 4.59;Iowa City 5.50;Des Moines 7.50/7.55;Atlantic p9.18;Council Bluffs 10.20;Omaha 10.51
+505 D p Des Moines Rocket: Chicago 5.00;Englewood 5.09;Bureau 6.47;Moline 7.45;Rock Island 7.53;Davenport 7.59;Iowa City 8.54;Grinnell 9.56;Newton 10.16;Des Moines 11.00
+23 D p Corn Belt Rocket: Chicago 8.05;Englewood 8.18;Bureau 10.15;Moline 11.25;Rock Island 11.35/11.45;Davenport 11.57;West Liberty 12.45;Iowa City 1.07;Grinnell 2.20;Newton 2.45;Des Moines 3.35/3.50;Atlantic 5.35;Council Bluffs 6.55;Omaha 7.25
+5 D p: Chicago 10.45;Englewood 10.57;Joliet 11.35;Bureau 1.14;Moline 2.32;Rock Island 2.45/2.55;Davenport 3.12;West Liberty 4.02;Iowa City 4.28;Grinnell 6.01;Newton 6.40;Des Moines 7.45/8.15;West Des Moines 8.26;Commerce f8.31;Booneville f8.39;Van Meter 8.45;De Soto f8.51;Earlham 9.03;Dexter 9.11;Stuart 9.21;Menlo 9.26;Casey 9.36;Adair 9.49;Anita 10.00;Wiota f10.08;Atlantic 10.26;Marne f10.35;Walnut 10.45;Avoca 11.01;Shelby 11.14;Minden 11.23;Neola 11.30;Underwood 11.38;Council Bluffs 12.15;Omaha 12.45
+21 D a: Chicago 8.45;Englewood 8.57;Joliet 9.40;Morris 10.06;Marseilles 10.24;Ottawa 10.38;La Salle x11.00;Peru 11.06;Bureau 11.35
+39 D a The Imperial: Chicago 11.00;Englewood 11.12;Bureau 1.13;Moline 2.25;Rock Island 2.35
+19 D p: Chicago 3.45;Englewood 3.58;Joliet 4.43;Minooka 5.01;Morris 5.16;Stockdale f5.23;Seneca 5.33;Marseilles 5.43;Ottawa 5.59;Utica 6.12;La Salle 6.20;Peru 6.23;De Pue 6.48;Bureau 7.00/7.20;Tiskilwa f7.35;Geneseo 8.27;East Moline 8.50;Moline 9.00;Rock Island 9.10/9.25;Davenport 9.42;West Liberty 10.40
+43 D p: Chicago 6.20;Englewood 6.33;Bureau 8.42;Moline 10.08;Rock Island 10.20
+3 D p Golden State: Chicago 10.15;Englewood 10.25;Rock Island 1.35
+> t01e up
+8 D p Rocky Mountain Rocket: Omaha 11.59;Council Bluffs 12.16;Des Moines 2.41/2.46;Iowa City 4.42;Davenport 5.34;Rock Island 5.46;Moline 5.53;Bureau l6.49;Englewood 8.36;Chicago 8.50
+506 D a Des Moines Rocket: Des Moines 7.15;Newton 7.56;Grinnell 8.17;Iowa City 9.15;Davenport 10.05;Rock Island 10.15;Moline 10.20;Bureau 11.17;La Salle 11.32;Ottawa 11.48;Englewood 1.03;Chicago 1.15
+10 D a Corn Belt Rocket: Omaha 11.30;Council Bluffs 11.47;Atlantic 12.46;Des Moines 2.10/2.15;Newton 2.56;Grinnell 3.17;Iowa City 4.15;Davenport 5.06;Rock Island 5.15/5.25;Moline 5.32;Bureau 6.29;Englewood 8.18;Chicago 8.30
+12 D p: Rock Island 5.30;Moline 5.35;East Moline f5.41;Geneseo 6.04;Sheffield 6.34;Tiskilwa 6.53;Bureau 7.13;De Pue 7.21;Spring Valley 7.30;Peru 7.39;La Salle 7.47;Ottawa 8.15;Seneca 8.31;Morris 8.49;Minooka f9.00;Joliet 9.20;Englewood 10.03;Chicago 10.15
+6 D p: Des Moines 6.35;Altoona f6.54;Mitchellville 7.04;Colfax 7.19;Newton 7.47;Kellogg 8.03;Grinnell 8.27;Malcom 8.42;Brooklyn 8.54;Victor 9.04;Ladora 9.30;Marengo 9.41;South Amana f9.52;Homestead 10.00;Oxford 10.08;Tiffin f10.17;Iowa City 10.45;Downey f10.58;West Liberty 11.15;Moscow f11.27;Wilton f11.31;Durant f11.38;Stockton f11.41;Walcott f11.46;Davenport 12.15;Rock Island 12.30/12.55;Moline 1.03;East Moline 1.09;Silvis 1.13;Geneseo 1.32;Atkinson 1.42;Annawan 1.50;Mineral 1.56;Sheffield 2.04;Tiskilwa 2.22;Bureau 2.50;La Salle 3.20;Ottawa 3.45;Joliet 5.00;Englewood 5.46;Chicago 6.00
+20 D p: West Liberty 11.45;Davenport 12.32;Rock Island 12.45
+14 D p: Omaha 6.30;Council Bluffs 6.52;Underwood 7.17;Neola 7.25;Minden f7.35;Shelby f7.45;Avoca 8.03;Walnut 8.15;Marne f8.24;Atlantic 8.40;Wiota f8.50;Anita 9.04;Adair 9.18;Casey 9.31;Menlo 9.43;Stuart 9.55;Dexter 10.04;Earlham 10.12;De Soto f10.24;Van Meter 10.31;Booneville f10.37;West Des Moines 10.50;Des Moines 11.10/11.30;Davenport 3.10;Rock Island 3.25/3.35;Moline 3.43;Bureau 5.01;Englewood 7.35;Chicago 7.50
+44 D a: Rock Island 6.25;Moline 6.33;Bureau 7.49;Englewood 10.16;Chicago 10.30
+4 D a Golden State: Rock Island 8.10;Bureau a9.23;Englewood 11.15;Chicago 11.30
+40 D p The Imperial: Rock Island 4.10;Moline 4.17;Englewood 7.33;Chicago 7.45
+212 D a: Bureau 5.25;De Pue 5.33;Spring Valley 5.43;Peru 5.51;La Salle 5.57;Utica 6.07;Ottawa 6.25;Marseilles 6.38;Seneca 6.47;Morris 7.10;Minooka 7.23;Joliet 7.45;Englewood 8.28;Chicago 8.40
+= T1j Chicago - Joliet
+0 Chicago;6.6 Englewood;8.6 Auburn Park;11.9 Washington Heights;15.7 Blue Island;20.4 Oak Forest;23.5 Tinley Park;29.7 Mokena;33.9 New Lenox;40.4 Joliet
+> t01w_j
+259 D a: Chicago 5.25;Englewood 5.37;Auburn Park 5.42;Washington Heights 5.51;Blue Island 5.58;Oak Forest 6.09;Tinley Park 6.15;Mokena 6.25;New Lenox 6.32;Joliet 6.42
+267 D a: Chicago 10.15;Englewood 10.27;Auburn Park 10.33;Washington Heights 10.43;Blue Island 10.49;Oak Forest 10.59;Tinley Park 11.04;Mokena 11.13;New Lenox 11.20;Joliet 11.30
+269 D p: Chicago 12.05;Englewood 12.17;Auburn Park 12.23;Washington Heights 12.33;Blue Island 12.40;Oak Forest 12.50;Tinley Park 12.56;Mokena 1.05;New Lenox 1.12;Joliet 1.23
+273 X p: Chicago 1.15;Englewood 1.27;Auburn Park 1.33;Washington Heights 1.43;Blue Island 1.50;Oak Forest 2.00;Tinley Park 2.05;Mokena 2.14;New Lenox 2.20;Joliet 2.30
+279 S p: Chicago 3.25;Englewood 3.37;Washington Heights 3.48;Blue Island 3.56;Oak Forest 4.05;Tinley Park 4.11;Mokena 4.19;New Lenox 4.26;Joliet 4.35
+287 S p: Chicago 5.01;Englewood 5.13;Washington Heights 5.25;Blue Island 5.32;Oak Forest 5.42;Tinley Park 5.48;Mokena 5.56;New Lenox 6.03;Joliet 6.13
+289 N p: Chicago 5.01;Englewood 5.13;Auburn Park 5.19;Washington Heights 5.29;Blue Island 5.36;Oak Forest 5.45;Tinley Park 5.50;Mokena 5.57;New Lenox 6.03;Joliet 6.13
+291 S p: Chicago 5.25;Englewood 5.37;Washington Heights 5.47;Blue Island 5.54;Oak Forest 6.02;Tinley Park 6.07;Mokena 6.14;New Lenox 6.20;Joliet 6.29
+293 D p: Chicago 7.30;Englewood 7.42;Auburn Park 7.48;Washington Heights 7.58;Blue Island 8.05;Oak Forest 8.16;Tinley Park 8.21;Mokena 8.29;New Lenox 8.35;Joliet 8.45
+295 D p: Chicago 10.50;Englewood 11.02;Washington Heights 11.14;Blue Island 11.21;Oak Forest 11.31;Tinley Park 11.36;Mokena 11.45;New Lenox 11.51;Joliet 12.02
+X1 S a: Chicago 6.30;Blue Island 7.06;Joliet 7.47
+X2 S a: Chicago 7.18;Blue Island 7.52;Joliet 8.35
+X3 K p: Chicago 12.27;Blue Island 12.56;Joliet 1.32
+X4 S p: Chicago 2.20;Blue Island 2.54;Joliet 3.35
+X5 S p: Chicago 4.05;Blue Island 4.43;Joliet 5.12
+X6 U p: Chicago 4.10;Joliet 5.00
+X7 S p: Chicago 4.18;Blue Island 4.46;Joliet 5.28
+X8 U a: Chicago 5.53;Blue Island 6.22
+X9 S a: Chicago 8.35;Blue Island 9.09
+X10 K a: Chicago 11.20;Blue Island 11.55
+X11 U p: Chicago 4.17;Blue Island 4.55
+X12 S p: Chicago 4.25;Blue Island 5.03
+> t01e_j up
+264 D a: Joliet 4.00;New Lenox 4.10;Mokena 4.16;Tinley Park 4.24;Oak Forest 4.29;Blue Island 4.39;Washington Heights 4.45;Englewood 4.58;Chicago 5.10
+270 U a: Joliet 5.15;New Lenox 5.25;Mokena 5.31;Tinley Park 5.39;Oak Forest 5.44;Blue Island 5.57;Washington Heights 6.04;Englewood 6.19;Chicago 6.31
+278 D a: Joliet 7.10;New Lenox 7.19;Mokena 7.26;Tinley Park 7.34;Oak Forest 7.39;Blue Island 7.49;Washington Heights 7.55;Auburn Park 8.06;Englewood 8.12;Chicago 8.25
+280 D a: Joliet 8.45;New Lenox 8.54;Mokena 9.01;Tinley Park 9.09;Oak Forest 9.14;Blue Island 9.24;Washington Heights 9.31;Auburn Park 9.41;Englewood 9.48;Chicago 10.00
+284 S a: Joliet 10.40;New Lenox 10.49;Mokena 10.56;Tinley Park 11.04;Oak Forest 11.09;Blue Island 11.19;Washington Heights 11.26;Auburn Park 11.36;Englewood 11.42;Chicago 11.55
+286 D p: Joliet 12.50;New Lenox 1.00;Mokena 1.06;Tinley Park 1.14;Oak Forest 1.19;Blue Island 1.31;Washington Heights 1.38;Englewood 1.50;Chicago 2.02
+288 S p: Joliet 2.20;New Lenox 2.30;Mokena 2.36;Tinley Park 2.44;Oak Forest 2.49;Blue Island 3.03;Washington Heights 3.10;Auburn Park 3.20;Englewood 3.27;Chicago 3.40
+292 S p: Joliet 3.25;New Lenox 3.34;Mokena 3.40;Tinley Park 3.48;Oak Forest 3.53;Blue Island 4.04;Washington Heights 4.09;Auburn Park 4.20;Englewood 4.28;Chicago 4.40
+294 D p: Joliet 4.20;New Lenox 4.30;Mokena 4.36;Tinley Park 4.44;Oak Forest 4.48;Blue Island 4.59;Washington Heights 5.06;Auburn Park 5.15;Englewood 5.22;Chicago 5.35
+296 S p: Joliet 5.28;New Lenox 5.38;Mokena 5.44;Tinley Park 5.52;Oak Forest 5.57;Blue Island 6.07;Washington Heights 6.14;Englewood 6.28;Chicago 6.40
+300 D p: Joliet 9.40;New Lenox 9.49;Mokena 9.55;Tinley Park 10.02;Oak Forest 10.06;Blue Island 10.15;Washington Heights 10.21;Englewood 10.33;Chicago 10.45
+X1 U a: Joliet 4.25;Blue Island 5.02;Chicago 5.32
+X2 K a: Joliet 4.50;Blue Island 5.30;Chicago 6.06
+X3 N a: Joliet 5.15;Blue Island 5.54;Chicago 6.30
+X4 S a: Joliet 5.45;Blue Island 6.28;Chicago 7.07
+X5 S a: Joliet 6.05;Blue Island 6.46;Chicago 7.23
+X6 S a: Joliet 6.37;Chicago 7.30
+X7 S a: Joliet 9.45;Blue Island 10.24;Chicago 11.01
+X8 N p: Joliet 3.00;Blue Island 3.33;Chicago 4.05
+X9 N p: Joliet 7.15;Blue Island 7.50;Chicago 8.20
+X10 K a: Washington Heights 6.12;Chicago 6.45
+X11 U a: Washington Heights 7.14;Chicago 7.46
+X12 U a: Blue Island 6.20;Chicago 6.57
+X13 K a: Blue Island 6.37;Chicago 7.16
+X14 U a: Blue Island 6.40;Chicago 7.19
+X15 S p: Blue Island 12.45;Chicago 1.20
+X16 K p: Blue Island 1.12;Chicago 1.47
+# Beverly Hills (95th Street), on the suburban line, is not in the table: put in, its times estimated, for the way the trains take.
+= T3as Chicago - Blue Island, suburban line
+0 Chicago;6.6 Englewood;8.6 Auburn Park;10.9 Beverly Hills;15.6 Blue Island;20.3 Oak Forest;23.4 Tinley Park;29.6 Mokena;33.8 New Lenox;40.3 Joliet
+> t03w_s
+257 D p: Chicago 11.55;Englewood 12.07;Auburn Park 12.13;Beverly Hills ~12.21;Blue Island 12.39;Oak Forest 12.50;Tinley Park 12.55;Mokena 1.03;New Lenox 1.10;Joliet 1.20
+X1 N p: Chicago 2.50;Blue Island 3.36;Joliet 4.15
+* Chicago Blue Island : D a 12.47 1.32;S a 6.08 6.56;D a 6.45 7.27;D a 7.20 8.05;S a 7.42 8.27;D a 8.20 9.05;D a 9.05 9.50;U a 9.45 10.30;K a 10.05 10.50;U a 10.40 11.25;N a 11.05 11.50;S a 11.30 12.20;K a 11.45 12.30;K p 12.15 12.55;S p 12.25 1.10;S p 12.57 1.42;S p 1.28 2.13;D p 2.05 2.50;S p 2.50 3.35;D p 3.18 4.05;U p 3.37 4.24;K p 3.50 4.37;U p 3.55 4.42;N p 4.05 4.50;U p 4.08 4.51;S p 4.11 4.59;U p 4.20 5.03;U p 4.28 5.09;S p 4.36 5.23;U p 4.48 5.29;D p 4.54 5.41;U p 5.10 5.57;S p 5.30 6.15;X p 6.05 6.50;K p 6.25 7.10;U p 6.45 7.30;S p 7.20 8.05;D p 8.10 8.55;S p 8.50 9.35;D p 9.38 10.23;D p 10.55 11.40
+> t03e_s up
+* Blue Island Chicago : D a 3.55 4.37;S a 4.15 5.00;S a 4.55 5.37;U a 5.15 6.01;K a 5.20 6.10;U a 5.35 6.20;S a 5.54 6.36;N a 6.07 6.52;S a 6.13 7.04;U a 6.30 7.09;K a 6.35 7.14;U a 6.40 7.18;S a 6.41 7.31;U a 6.53 7.35;S a 6.59 7.41;X a 7.05 7.55;K a 7.15 8.05;U a 7.23 8.13;S a 7.53 8.43;D a 8.42 9.27;S a 9.50 10.35;N a 10.05 10.50;U a 10.35 11.20;S a 11.05 11.50;N a 11.40 12.25;S p 12.06 12.51;D p 12.55 1.40;S p 1.30 2.15;D p 2.00 2.46;S p 2.20 3.05;D p 3.05 3.50;U p 3.38 4.25;U p 4.20 5.05;Sat,Sun p 5.00 5.50;U p 5.10 6.00;S p 5.37 6.25;D p 6.00 6.50;D p 7.25 8.15;S p 8.25 9.10;D p 9.35 10.20;D p 10.32 11.17
+= T2 Omaha - Denver
+0 Omaha;4.7 Albright;14.9 Richfield;21.7 Louisville;27.8 South Bend;33.0 Murdock;39.8 Alvo;47.0 Prairie Home;58.3 Lincoln;66.5 Rokeby;72.0 Martell;79.0 Hallam;85.3 Clatonia;92.3 De Witt;98.7 Plymouth;108.5 Jansen;115.3 Fairbury;122.2 Thompson;129.7 Mahaska;134.2 Narka;141.0 Munden;149.1 Belleville;153.3 Rydal;158.4 Scandia;164.4 Courtland;169.2 Formoso;174.4 Montrose;181.8 Mankato;189.4 Otego;194.2 Esbon;200.8 Lebanon;207.3 Bellaire;213.4 Smith Center;221.5 Athol;227.4 Kensington;232.0 Agra;237.0 Gretna;243.4 Phillipsburg!M;251.0 Stuttgart, Kan.;257.8 Prairie View;266.0 Almena;270.0 Calvert;277.4 Norton;286.3 Dellvale;294.3 Clayton;301.6 Jennings;310.0 Dresden;319.5 Selden;330.1 Rexford;334.3 Breton;339.1 Gem;347.1 Colby;355.3 Levant;365.1 Brewster;374.4 Edson;383.2 Goodland;392.8 Ruleton;400.8 Kanorado;413.3 Burlington, Colo.;431.7 Stratton;439.0 Vona;445.9 Seibert;456.8 Flagler;468.3 Arriba;474.1 Bovina;480.2 Genoa;490.1 Limon;580.0 Denver
+> t02w
+25 D p: Omaha 7.45;Albright f8.04;Richfield f8.22;Louisville 8.30;South Bend f8.40;Murdock 8.50;Alvo 9.01;Prairie Home f9.11;Lincoln 9.35;Rokeby f9.50;Martell 9.58;Hallam 10.16;Clatonia 10.28;De Witt f10.37;Plymouth 10.47;Jansen 11.00;Fairbury 11.15/11.25;Thompson 11.40;Mahaska 11.57;Narka 12.07;Munden 12.19;Belleville 12.45/3.00;Rydal f3.06;Scandia 3.15;Courtland 3.25;Formoso 3.37;Montrose 3.47;Mankato 4.06;Otego 4.18;Esbon 4.29;Lebanon 4.43;Bellaire 4.55;Smith Center 5.10;Athol 5.25;Kensington 5.37;Agra 5.47;Gretna 5.55;Phillipsburg 6.15/5.35;Stuttgart, Kan. 5.48;Prairie View 6.01;Almena 6.15;Calvert 6.21;Norton 6.40;Dellvale 6.53;Clayton 7.06;Jennings 7.19;Dresden 7.33;Selden 7.48;Rexford 8.05;Breton f8.11;Gem 8.19;Colby 8.35;Levant 8.48;Brewster 9.03;Edson 9.15;Goodland 9.30/9.40;Ruleton 9.53;Kanorado 10.06;Burlington, Colo. 10.26;Stratton 10.54;Vona 11.05;Seibert 11.17;Flagler 11.35;Arriba 11.50;Bovina 12.02;Genoa 12.13;Limon 12.35;Denver 3.10
+7 D p Rocky Mountain Rocket: Omaha 11.06;Lincoln 12.20;Fairbury 1.15/1.19;Belleville 1.58;Phillipsburg 3.33/2.35;Goodland 4.46/4.50;Limon 6.31;Denver 8.25
+> t02e up
+8 D p Rocky Mountain Rocket: Denver 1.00;Limon 2.40;Goodland 4.13/4.17;Colby 4.47;Norton 5.47;Phillipsburg 6.20/7.22;Belleville 9.00;Fairbury 9.37/9.41;Lincoln 10.42;Omaha 11.52
+26 D p: Denver 1.05;Limon 3.00;Genoa 3.15;Bovina 3.23;Arriba 3.32;Flagler 3.49;Seibert 4.05;Vona 4.15;Stratton 4.26;Burlington, Colo. 4.55;Kanorado 5.13;Ruleton 5.23;Goodland 5.35/5.55;Edson 6.07;Brewster 6.20;Levant 6.34;Colby 6.48;Gem 7.00;Breton f7.05;Rexford 7.13;Selden 7.27;Dresden 7.41;Jennings 7.55;Clayton 8.05;Dellvale 8.16;Norton 8.33;Calvert 8.44;Almena 8.52;Prairie View 9.06;Stuttgart, Kan. 9.19;Phillipsburg 9.35/10.45;Gretna 10.55;Agra 11.05;Kensington 11.16;Athol 11.27;Smith Center 11.46;Bellaire 11.56;Lebanon 12.07;Esbon 12.18;Otego 12.27;Mankato 12.47;Montrose 12.58;Formoso 1.07;Courtland 1.17;Scandia 1.27;Rydal f1.34;Belleville 1.58/3.50;Munden 4.05;Narka 4.17;Mahaska 4.26;Thompson 4.36;Fairbury 4.55/5.05;Jansen 5.19;Plymouth 5.36;De Witt 5.49;Clatonia 6.02;Hallam 6.16;Martell 6.28;Rokeby f6.35;Lincoln 7.00;Prairie Home 7.23;Alvo 7.35;Murdock 7.47;South Bend 7.57;Louisville 8.07;Richfield f8.17;Omaha 9.00
+= T2c Limon - Colorado Springs
+!M
+490.1 Limon;498.9 Resolis;509.1 Matheson;515.4 Simla;520.3 Ramah;530.1 Calhan;541.2 Peyton;550.5 Falcon;559.5 Elsmere;568.9 Colorado Springs
+> t02w_c
+7 D a Rocky Mountain Rocket: Limon 6.51;Colorado Springs 8.35
+M991 D p: Limon 1.05;Matheson f1.58;Simla 2.18;Ramah f2.28;Calhan 2.48;Peyton f3.11;Falcon f3.31;Colorado Springs 5.00
+> t02e_c up
+8 D p Rocky Mountain Rocket: Colorado Springs 12.45;Calhan x1.36;Simla x1.52;Limon 2.25
+M992 D a: Colorado Springs 1.30;Falcon f2.48;Peyton f3.18;Calhan f3.50;Ramah f4.10;Simla f4.25;Matheson f4.45;Limon 6.00
+= T3 Keokuk - Eldon
+0 Keokuk;15 Sand Prairie;20 Belfast;26 Croton;30 Farmington;36 Bonaparte;39 Bentonsport;46 Mt. Zion;55 Douds;59 Selma;64 Eldon
+> t03n
+M1077 S p: Keokuk 5.30;Sand Prairie f6.00;Belfast f6.15;Croton f6.30;Farmington f6.40;Bonaparte f6.55;Bentonsport f7.10;Mt. Zion 7.25;Douds 7.45;Selma f7.55;Eldon 9.40
+> t03s up
+M1076 S p: Eldon 1.10;Selma f1.19;Douds 1.27;Mt. Zion 1.45
+= T3b Mt. Zion - Keosauqua
+0 Mt. Zion;4 Keosauqua
+> t03s_b
+M1076 S p: Mt. Zion 1.45;Keosauqua 2.20
+= T3c Keosauqua - Keokuk
+0 Keokuk;15 Sand Prairie;20 Belfast;26 Croton;30 Farmington;36 Bonaparte;39 Bentonsport;46 Mt. Zion;50 Keosauqua
+> t03s_c up
+M1076 S p: Keosauqua 2.30;Mt. Zion 2.50;Bentonsport f3.03;Bonaparte f3.11;Farmington f3.20;Croton f3.35;Belfast f3.50;Sand Prairie f4.10;Keokuk 5.15
+= T4 St. Louis - Kansas City
+0 St. Louis;6.9 Carrie Avenue Yard;17.1 Lackland;19.6 Maryland Heights;22.3 Vigus;31.1 Chesterfield;36.2 Monarch;37.7 Centaur;42.2 St. Albans;44.0 Oetters;50.3 Labadie;55.5 Villa Ridge;63.8 Union;69.2 Jeffriesburg;75.9 Beaufort;78.3 Leslie;85.0 Gerald;89.0 Rosebud;95.8 Owensville;99.8 Canaan;104.4 Bland;109.5 Belle;115.1 Summerfield;118.6 Gascondy;122.5 Freeburg;129.4 Argyle;138.9 Meta;149.0 Henley;153.8 Eugene;157.9 Etterville;164.2 Eldon, Mo.;170.2 Barnett;176.0 Marvin;181.3 Versailles;190.2 Stover;198.6 Crest;203.1 Cole Camp;209.7 Ionia;215.2 Brandon;220.6 Windsor;225.0 Bowen;228.0 New Castle;231.3 Leeton;233.9 Post Oak;239.7 Chilhowee;244.6 Denton;249.7 Medford, Mo.;257.3 Hadsell;261.8 Wingate;267.2 Pleasant Hill;273.0 Greenwood;281.3 Vale;285.0 Raytown;299.8 Kansas City
+> t04w
+23 D a motor: St. Louis 8.30;Carrie Avenue Yard 8.55;Lackland 9.17;Maryland Heights f9.22;Vigus f9.26;Chesterfield 9.40;Centaur f9.50;St. Albans f10.01;Oetters f10.05;Labadie f10.10;Villa Ridge f10.20;Union 10.35;Beaufort f10.58;Leslie f11.04;Gerald 11.15;Rosebud 11.22;Owensville 11.34;Canaan f11.40;Bland 11.47;Belle 11.57;Summerfield f12.07;Gascondy f12.15;Freeburg 12.21;Argyle 12.33;Meta 12.52;Henley 1.07;Eugene 1.15;Etterville f1.24;Eldon, Mo. 2.01;Barnett 2.12;Marvin f2.18;Versailles 2.28;Stover 2.42;Cole Camp 3.01;Ionia 3.10;Brandon f3.18;Windsor 3.32;Bowen f3.40;Leeton 3.50;Post Oak f3.54;Chilhowee 4.03;Denton f4.10;Medford, Mo. f4.18;Hadsell f4.30;Wingate f4.37;Pleasant Hill 4.45;Greenwood f4.54;Raytown 5.14;Kansas City 6.00
+> t04e up
+24 D a motor: Kansas City 8.20;Raytown 8.53;Greenwood f9.12;Pleasant Hill 9.23;Wingate f9.28;Hadsell f9.35;Medford, Mo. f9.44;Denton f9.51;Chilhowee 9.59;Post Oak f10.07;Leeton 10.11;Bowen f10.19;Windsor 10.32;Brandon f10.41;Ionia 10.50;Cole Camp f11.00;Stover 11.20;Versailles 11.35;Marvin f11.41;Barnett 11.50;Eldon, Mo. 12.30;Etterville f12.40;Eugene 12.50;Henley 1.07;Meta 1.21;Argyle 1.37;Freeburg 1.47;Gascondy f1.51;Summerfield f1.59;Belle 2.14;Bland 2.22;Canaan f2.28;Owensville 2.37;Rosebud 2.48;Gerald 2.55;Leslie f3.05;Beaufort f3.10;Union 3.31;Villa Ridge f3.43;Labadie 3.54;Oetters f4.00;St. Albans 4.05;Centaur 4.17;Chesterfield 4.31;Vigus f4.48;Maryland Heights f4.53;Lackland 5.00;Carrie Avenue Yard 5.25;St. Louis 5.50
+# Manhattan is printed 418.2, 3.5 miles from Zeandale: read as 421.8 (the track, and the towns beyond)
+= T4b McFarland - Belleville
+400.9 McFarland;409.9 Wabaunsee;414.7 Zeandale;421.8 Manhattan;431.1 Keats;439.7 Riley;446.5 Bala;452.6 Broughton;458.4 Clay Center;465.8 Morganville;474.0 Clifton;480.3 Clyde;488.7 Agenda;495.2 Cuba;505.0 Belleville
+> t04w_b
+225 D p: McFarland 11.10;Manhattan 11.57;Riley x12.21;Clay Center 1.04;Clifton x1.33;Clyde 1.50;Agenda x2.07;Cuba x2.20;Belleville 2.35
+243 D a: McFarland 10.05;Wabaunsee f10.17;Zeandale f10.25;Manhattan 10.39;Keats f10.52;Riley 11.05;Bala f11.16;Broughton f11.29;Clay Center 11.43;Morganville 11.56;Clifton 12.14;Clyde 12.24;Agenda 12.39;Cuba 12.48;Belleville 1.05
+> t04e_b up
+226 D a: Belleville 2.35;Cuba x2.51;Agenda x3.03;Clyde 3.16;Clifton x3.31;Clay Center 3.55;Riley x4.25;Manhattan 4.50;McFarland 5.25
+244 D p: Belleville 3.30;Cuba 3.45;Agenda 3.55;Clyde 4.07;Clifton 4.18;Morganville 4.33;Clay Center 4.48;Broughton f4.58;Bala f5.08;Riley 5.20;Keats f5.31;Manhattan 5.46;Zeandale f6.01;Wabaunsee f6.11;McFarland 6.30
+= T5 Des Moines - Gowrie - Sibley
+-70 Des Moines;0 Gowrie;6.3 Slifer;10.0 Somers;22.0 Manson;25.4 Blanden;29.7 Palmer;34.1 Westview;36.1 Rea;37.5 Pocahontas;43.7 Ware;49.9 Laurens;57.3 Leverett;70.7 Rossie;76.8 Royal;83.6 Moneta;89.2 Hartley;94.5 Plessis;99.5 Melvin;105.1 Cloverdale;109.9 Sibley
+> t05n
+M431 S a: Des Moines 8.05;Gowrie 11.10;Slifer f11.25;Somers 11.35;Manson 12.10;Blanden f12.20;Palmer 12.30;Westview f12.40;Rea f12.45;Pocahontas 1.00;Ware 1.15;Laurens 1.30;Leverett f1.47;Rossie 2.25;Royal 2.45;Moneta 3.05;Hartley 3.25;Plessis f3.40;Melvin 3.55;Cloverdale f4.10;Sibley 4.50
+> t05s up
+M432 S p: Sibley 7.30;Cloverdale f7.40;Melvin 7.55;Plessis f8.05;Hartley 8.25;Moneta f8.40;Royal 9.00;Rossie 9.25;Leverett f10.05;Laurens 10.35;Ware 10.50;Pocahontas 11.20;Rea f11.22;Westview f11.28;Palmer 11.50;Blanden f12.01;Manson 12.10;Somers 12.40;Slifer f12.50;Gowrie 1.10;Des Moines 3.55
+= T7 Horton - Fairbury - Ruskin
+0 Horton;5.6 Mercier;9.8 Powhattan;17.9 Fairview, Kan.;23.7 Sabetha;27.2 Berwick;34.6 Bern;42.7 Du Bois;51.1 Pawnee;59.0 Steinauer;63.5 Mayberry;68.7 Lewiston;73.8 Virginia;79.8 Rockford, Neb.;88.4 Beatrice;96.8 Ellis;102.4 Harbine;108.4 Jansen;115.2 Fairbury;123.1 Gladstone;129.0 Gilead;138.9 Hebron;146.5 Deshler;154.3 Ruskin
+> t07w
+M89 S a: Horton 9.40;Mercier f9.55;Powhattan 10.10;Fairview, Kan. 10.35;Sabetha 10.55;Berwick f11.10;Bern 11.35;Du Bois 12.05;Pawnee 12.35;Steinauer 1.05;Mayberry f1.20;Lewiston 1.40;Virginia 2.00;Rockford, Neb. 2.20;Beatrice 3.00;Ellis 3.25;Harbine 3.45;Jansen 4.00;Fairbury 4.15
+M889 S a: Fairbury 6.30;Gladstone 6.55;Gilead 7.15;Hebron 7.55;Deshler 8.25;Ruskin 8.45
+> t07e up
+M80 S a: Fairbury 6.30;Jansen 6.45;Harbine 7.05;Ellis 7.25;Beatrice 8.25;Rockford, Neb. 8.55;Virginia 9.15;Lewiston 9.30;Mayberry f9.48;Steinauer 10.03;Pawnee 10.35;Du Bois 11.05;Bern 11.35;Berwick f12.05;Sabetha 12.20;Fairview, Kan. 12.45;Powhattan 1.20;Mercier f1.35;Horton 2.00
+M880 S a: Ruskin 9.15;Deshler 9.45;Hebron 10.15;Gilead 11.00;Gladstone 11.25;Fairbury 12.45
+= T9 Rock Island - Kansas City
+181 Rock Island;183 Davenport;192 Buffalo;197 Montpelier;203 Fairport;210 Muscatine;217 Fruitland;223 Letts;231 Columbus Jct.;236 Cotter;241 Ainsworth;248 South Washington;261 Brighton;264 East Pleasant Plain;268 Perlee;275 Fairfield;281 Libertyville;287 County;292 Eldon;299 Floris;306 Belknap;310 Drakesville;316 Paris;334 Centerville;342 Numa;350 Seymour;358 Harvard;363 Allerton;370 Clio;376 Lineville;381 Mercer;391 Princeton;398 Mill Grove;402 Spickards;408 Tindall;414 Trenton;435 Lock Springs;443 Nettleton;450 Shoal;460 Polo;467 Elmira;471 Lawson;479 Excelsior Springs;484 Moseby;487 Stockdale, Mo.;493 Liberty;510 Kansas City
+> t09w
+43 D p: Rock Island 10.30;Davenport 10.40;Muscatine 11.18;Columbus Jct. 11.43;South Washington 12.17;Fairfield 12.49;Eldon 1.10;Centerville 2.18;Trenton 4.15/4.25;Excelsior Springs 5.44;Kansas City 6.50
+39 D p The Imperial: Rock Island 2.45;Davenport 2.53;Trenton 7.45/7.48;Kansas City 10.15
+3 D a Golden State: Rock Island 1.40;Kansas City 8.25
+> t09e up
+44 D p: Kansas City 10.20;Excelsior Springs 11.09;Trenton 12.30/12.35;Centerville 2.18;Eldon 3.20;Fairfield 3.45;South Washington 4.17;Columbus Jct. 4.45;Muscatine 5.15;Davenport 5.55;Rock Island 6.15
+40 D a The Imperial: Kansas City 8.50;Trenton 11.00;Davenport 3.40;Rock Island 4.00
+4 D a Golden State: Kansas City 1.10;Rock Island 8.00
+= T9b Kansas City - Tucumcari
+510 Kansas City;513 Kansas City, Kan.;550 Lawrence;579 Topeka;594 Willard;600 Maple Hill;607 Paxico;611 McFarland;615 Alma;631 Alta Vista;646 White City;661 Herington;669 Ramona;675 Tampa;681 Durham;694 Canton;700 Galva;707 McPherson;713 Groveland;719 Inman;725 Medora;735 Hutchinson;745 Partridge;752 Arlington;760 Langdon;767 Turon;775 Preston;787 Pratt;796 Cullison;803 Wellsford;818 Greensburg;828 Mullinville;837 Bucklin;845 Kingsdown;852 Bloom;859 Minneola;870 Fowler;880 Meade;895 Plains;902 Kismet;919 Liberal;929 Tyrone;939 Hooker;950 Optima;958 Guymon;969 Goodwell;979 Texhoma;989 Stevens;999 Stratford;1021 Chamberlin;1030 Dalhart;1052 Middlewater;1064 Romero;1076 Naravisa;1101 Logan;1124 Tucumcari
+> t09w_b
+43 D a: Kansas City 7.20;Kansas City, Kan. f7.27;Topeka 8.50;McFarland 9.48;Herington 11.00/11.10;Ramona 11.24;Tampa 11.34;Durham 11.44;Canton 12.09;Galva 12.19;McPherson 12.35;Groveland f12.43;Inman 12.52;Medora f1.00;Hutchinson 1.30;Partridge 1.47;Arlington 1.57;Langdon 2.08;Turon 2.19;Preston 2.30;Pratt 3.05;Greensburg 3.52;Bucklin 4.23;Minneola 4.57;Meade 5.29;Liberal 6.35/6.45;Guymon 7.42;Texhoma 8.10;Dalhart 9.30/9.40;Naravisa 10.58;Tucumcari 12.20
+39 D p The Imperial: Kansas City 10.45;Topeka 12.10;Herington 2.10/2.15;Hutchinson 3.44;Pratt 5.10;Liberal 7.35/7.45;Dalhart 10.00/10.05;Tucumcari 11.50
+3 D a Golden State: Kansas City 8.40;Topeka 9.50;Herington 11.25/11.30;Hutchinson 12.50;Pratt 2.00;Liberal 4.05/4.10;Dalhart 5.57/6.01;Tucumcari 7.45
+> t09e_b up
+44 D a: Tucumcari 6.40;Logan 7.07;Naravisa 7.36;Romero 7.49;Middlewater f8.01;Dalhart 8.35/8.43;Chamberlin f9.03;Stratford 9.30;Stevens f9.42;Texhoma 9.56;Goodwell 10.08;Guymon 10.25;Optima f10.35;Hooker 10.45;Tyrone 10.55;Liberal 11.20/11.30;Kismet 11.49;Plains 12.01;Meade 12.19;Fowler 12.31;Minneola 12.47;Bloom 12.57;Kingsdown 1.07;Bucklin 1.18;Mullinville 1.29;Greensburg 1.42;Wellsford 2.02;Cullison 2.11;Pratt 2.35;Preston f2.56;Turon f3.07;Langdon f3.17;Arlington f3.28;Partridge f3.40;Hutchinson 4.05;Inman f4.34;McPherson 4.47;Galva f5.02;Canton f5.13;Durham f5.32;Tampa f5.43;Ramona f5.53;Herington 6.10/6.20;McFarland 7.35;Topeka 8.20;Kansas City 9.50
+40 D p The Imperial: Tucumcari 8.55;Dalhart 10.35/10.40;Liberal 12.28/12.33;Pratt 2.48;Hutchinson 3.44;Herington 5.20/5.25;Topeka 7.00;Kansas City 8.25
+4 D p Golden State: Tucumcari 2.05;Dalhart 3.40/3.44;Liberal 5.25/5.30;Pratt 7.40;Hutchinson 8.37;Herington 10.05/10.10;Topeka 11.35;Kansas City 12.55
+= T10 Chicago - Peoria
+0 Chicago;6.6 Englewood;40.4 Joliet;84.5 Ottawa;99.1 La Salle;114 Bureau;122 Putnam;128 Henry;134 Sparland;143 Chillicothe;151 Mossville;161 Peoria
+> t10w
+501 D a Peoria Rocket: Chicago 10.00;Englewood 10.09;Ottawa 11.18;La Salle 11.32;Peoria 12.35
+503 D p Peoria Rocket: Chicago 6.00;Englewood 6.09;Ottawa 7.18;La Salle 7.32;Peoria 8.35
+209 D a: Bureau 4.30;Putnam 4.40;Henry 4.50;Sparland 5.00;Chillicothe 5.15;Mossville f5.24;Peoria 5.45
+213 D p: Bureau 7.20;Henry f7.37;Sparland f7.45;Chillicothe 7.55;Peoria 8.25
+> t10e up
+502 D a Peoria Rocket: Peoria 6.30;Bureau e7.12;La Salle 7.26;Ottawa 7.41;Englewood 8.58;Chicago 9.10
+504 D p Peoria Rocket: Peoria 2.00;Bureau t2.42;La Salle 2.58;Ottawa 3.14;Englewood 4.33;Chicago 4.45
+230 D a: Peoria 12.30;Chillicothe 12.58;Sparland 1.08;Henry 1.17;Bureau 1.40
+210 D p: Peoria 5.15;Chillicothe 5.38;Sparland f5.47;Henry 5.55;Bureau 6.15

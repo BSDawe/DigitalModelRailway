@@ -1,0 +1,13 @@
+# Rock Island Railroad, Official Guide, May 1948: line 32 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=435 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=436 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Iowa Falls, Iowa|RI_IOWA_FALLS_IA",1,E,7.40a,5.40p
+6.5,"Burdette, Iowa|RI_BURDETTE_IA",0,E,8.00a,f5.25p
+10.3,"Popejoy, Iowa|RI_POPEJOY_IA",0,E,8.15a,5.15p
+16.0,"Dows, Iowa|RI_DOWS_IA",0,E,8.35a,5.00p
+22.6,"Rowan, Iowa|RI_ROWAN_IA",0,E,8.55a,4.40p
+30.8,"Belmond, Iowa|RI_BELMOND_IA",0,E,9.20a,4.15p
+36.3,"Goodell, Iowa|RI_GOODELL_IA",0,E,9.35a,3.50p
+42.1,"Klemme, Iowa|RI_KLEMME_IA",0,E,9.55a,3.30p
+48.6,"Garner, Iowa|RI_GARNER_IA",1,E,10.10a,3.00p

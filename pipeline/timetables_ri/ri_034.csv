@@ -1,0 +1,13 @@
+# Rock Island Railroad, Official Guide, May 1948: line 34 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=703 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=704 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Chickasha, Okla.|RI_CHICKASHA_OK",1,E,8.40a,1.20p
+9.3,"Verden, Okla.|RI_VERDEN_OK",0,E,f9.05a,f12.40p
+18.0,"Anadarko, Okla.|RI_ANADARKO_OK",0,E,ar 9.25a / lv 9.35a,ar 11.20a / lv 12.20p
+28.0,"Stecker, Okla.|RI_STECKER_OK",0,E,f10.05a,f10.35a
+34.0,"Apache, Okla.|RI_APACHE_OK",0,E,10.20a,10.20a
+40.0,"Parker, Okla.|RI_PARKER_OK",0,E,f10.40a,f9.55a
+43.0,"Richards Spur, Okla.|RI_RICHARDS_SPUR_OK",0,E,f10.45a,f9.45a
+50.0,"Fort Sill, Okla.|RI_FORT_SILL_OK",0,E,11.20a,9.15a
+54.0,"Lawton, Okla.|RI_LAWTON_OK",1,E,12.00p,9.00a

@@ -1,0 +1,25 @@
+# Rock Island Railroad, Official Guide, May 1948: line 13 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=431 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=432 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Des Moines, Iowa|RI_DES_MOINES_IA",1,E,9.05a,4.55a
+70.0,"Gowrie, Iowa|RI_GOWRIE_IA",1,E,12.10p,2.10a
+76.3,"Slifer, Iowa|RI_SLIFER_IA",0,E,f12.25p,f1.50a
+80.0,"Somers, Iowa|RI_SOMERS_IA",0,E,12.35p,1.40a
+92.0,"Manson, Iowa|RI_MANSON_IA",0,E,1.10p,1.10a
+95.4,"Blanden, Iowa|RI_BLANDEN_IA",0,E,f1.20p,f1.01a
+99.7,"Palmer, Iowa|RI_PALMER_IA",0,E,1.30p,12.50a
+104.1,"Westview, Iowa|RI_WESTVIEW_IA",0,E,f1.40p,f12.28a
+106.1,"Rea, Iowa|RI_REA_IA",0,E,f1.45p,f12.22a
+107.5,"Pocahontas, Iowa|RI_POCAHONTAS_IA",0,E,2.00p,12.20a
+113.7,"Ware, Iowa|RI_WARE_IA",0,E,2.15p,11.50p
+119.9,"Laurens, Iowa|RI_LAURENS_IA",0,E,2.30p,11.35p
+127.3,"Leverett, Iowa|RI_LEVERETT_IA",0,E,f2.47p,f11.05p
+140.7,"Rossie, Iowa|RI_ROSSIE_IA",0,E,3.25p,10.25p
+146.8,"Royal, Iowa|RI_ROYAL_IA",0,E,3.45p,10.00p
+153.6,"Moneta, Iowa|RI_MONETA_IA",0,E,4.05p,f9.40p
+159.2,"Hartley, Iowa|RI_HARTLEY_IA",0,E,4.25p,9.25p
+164.5,"Plessis, Iowa|RI_PLESSIS_IA",0,E,f4.40p,f9.05p
+169.5,"Melvin, Iowa|RI_MELVIN_IA",0,E,4.55p,8.55p
+175.1,"Cloverdale, Iowa|RI_CLOVERDALE_IA",0,E,f5.10p,f8.40p
+179.9,"Sibley, Iowa|RI_SIBLEY_IA",1,E,5.50p,8.30p

@@ -1,0 +1,7425 @@
+{
+"lines": [
+{
+"key": "ri_001",
+"road": "ri",
+"ends": [
+"Minneapolis",
+"Houston"
+],
+"src": [
+"t16",
+"t16_b",
+"t18",
+"t57"
+],
+"n": 12
+},
+{
+"key": "ri_002",
+"road": "ri",
+"ends": [
+"Chicago",
+"Denver"
+],
+"src": [
+"t01",
+"t01_j",
+"t02"
+],
+"n": 64
+},
+{
+"key": "ri_003",
+"road": "ri",
+"ends": [
+"Chicago",
+"Tucumcari"
+],
+"src": [
+"t01",
+"t09",
+"t09_b"
+],
+"n": 6
+},
+{
+"key": "ri_004",
+"road": "ri",
+"ends": [
+"Memphis",
+"Tucumcari"
+],
+"src": [
+"t41",
+"t41_b"
+],
+"n": 8
+},
+{
+"key": "ri_005",
+"road": "ri",
+"ends": [
+"St. Louis",
+"Kansas City"
+],
+"src": [
+"t04"
+],
+"n": 2
+},
+{
+"key": "ri_054",
+"road": "ri",
+"ends": [
+"Cedar Rapids (Union Station)",
+"Sioux Falls"
+],
+"src": [
+"t19"
+],
+"n": 4
+},
+{
+"key": "ri_055",
+"road": "ri",
+"ends": [
+"Chicago",
+"Cedar Rapids (Union Station)"
+],
+"src": [
+"t01",
+"t18_b"
+],
+"n": 2
+},
+{
+"key": "ri_008",
+"road": "ri",
+"ends": [
+"Little Rock",
+"Winnfield"
+],
+"src": [
+"t44"
+],
+"n": 2
+},
+{
+"key": "ri_009",
+"road": "ri",
+"ends": [
+"Memphis",
+"Hot Springs"
+],
+"src": [
+"t38",
+"t41"
+],
+"n": 2
+},
+{
+"key": "ri_010",
+"road": "ri",
+"ends": [
+"Manly",
+"Burlington"
+],
+"src": [
+"t18_b"
+],
+"n": 4
+},
+{
+"key": "ri_058",
+"road": "bri",
+"ends": [
+"Fort Worth (Texas & Pacific Station)",
+"Houston"
+],
+"src": [
+"t57"
+],
+"n": 4
+},
+{
+"key": "ri_056",
+"road": "ri",
+"ends": [
+"Decorah",
+"Cedar Rapids (Union Station)"
+],
+"src": [
+"t11",
+"t11_b",
+"t11_c"
+],
+"n": 1
+},
+{
+"key": "ri_013",
+"road": "ri",
+"ends": [
+"Des Moines",
+"Sibley"
+],
+"src": [
+"t05"
+],
+"n": 2
+},
+{
+"key": "ri_057",
+"road": "ri",
+"ends": [
+"Cedar Rapids (Union Station)",
+"Decorah"
+],
+"src": [
+"t11"
+],
+"n": 1
+},
+{
+"key": "ri_015",
+"road": "ri",
+"ends": [
+"Horton",
+"Fairbury"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "ri_016",
+"road": "ri",
+"ends": [
+"Amarillo",
+"Liberal"
+],
+"src": [
+"t51"
+],
+"n": 2
+},
+{
+"key": "ri_017",
+"road": "ri",
+"ends": [
+"Iowa City",
+"Montezuma"
+],
+"src": [
+"t13",
+"t13_c"
+],
+"n": 1
+},
+{
+"key": "ri_018",
+"road": "ri",
+"ends": [
+"Ellsworth",
+"Watertown"
+],
+"src": [
+"t19_c"
+],
+"n": 2
+},
+{
+"key": "ri_019",
+"road": "ri",
+"ends": [
+"Washington",
+"Des Moines"
+],
+"src": [
+"t23"
+],
+"n": 4
+},
+{
+"key": "ri_020",
+"road": "ri",
+"ends": [
+"McFarland",
+"Belleville"
+],
+"src": [
+"t04_b"
+],
+"n": 4
+},
+{
+"key": "ri_021",
+"road": "ri",
+"ends": [
+"Montezuma",
+"Iowa City"
+],
+"src": [
+"t13_b"
+],
+"n": 1
+},
+{
+"key": "ri_022",
+"road": "ri",
+"ends": [
+"Eldon",
+"Keokuk"
+],
+"src": [
+"t03",
+"t03_b",
+"t03_c"
+],
+"n": 1
+},
+{
+"key": "ri_023",
+"road": "ri",
+"ends": [
+"Chicago",
+"Peoria"
+],
+"src": [
+"t10"
+],
+"n": 8
+},
+{
+"key": "ri_024",
+"road": "ri",
+"ends": [
+"Des Moines",
+"Winterset"
+],
+"src": [
+"t20",
+"t20_b"
+],
+"n": 1
+},
+{
+"key": "ri_025",
+"road": "ri",
+"ends": [
+"Albert Lea",
+"Estherville"
+],
+"src": [
+"t22"
+],
+"n": 2
+},
+{
+"key": "ri_026",
+"road": "ri",
+"ends": [
+"Chickasha",
+"Mangum"
+],
+"src": [
+"t46"
+],
+"n": 2
+},
+{
+"key": "ri_027",
+"road": "ri",
+"ends": [
+"Keokuk",
+"Eldon"
+],
+"src": [
+"t03"
+],
+"n": 1
+},
+{
+"key": "ri_059",
+"road": "ri",
+"ends": [
+"Chicago",
+"Joliet"
+],
+"src": [
+"t03_s"
+],
+"n": 84
+},
+{
+"key": "ri_028",
+"road": "ri",
+"ends": [
+"Limon",
+"Colorado Springs"
+],
+"src": [
+"t02_c"
+],
+"n": 4
+},
+{
+"key": "ri_029",
+"road": "ri",
+"ends": [
+"Trenton",
+"St. Joseph"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "ri_030",
+"road": "ri",
+"ends": [
+"Tinsman",
+"Crossett"
+],
+"src": [
+"t44_b"
+],
+"n": 2
+},
+{
+"key": "ri_031",
+"road": "ri",
+"ends": [
+"Okeene",
+"Alva"
+],
+"src": [
+"t45"
+],
+"n": 2
+},
+{
+"key": "ri_032",
+"road": "ri",
+"ends": [
+"Iowa Falls",
+"Garner"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "ri_033",
+"road": "ri",
+"ends": [
+"Butterfield",
+"Camden"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "ri_034",
+"road": "ri",
+"ends": [
+"Chickasha",
+"Lawton"
+],
+"src": [
+"t52"
+],
+"n": 2
+},
+{
+"key": "ri_035",
+"road": "ri",
+"ends": [
+"Lake Park",
+"Hardwick"
+],
+"src": [
+"t19_b"
+],
+"n": 2
+},
+{
+"key": "ri_036",
+"road": "ri",
+"ends": [
+"Winterset",
+"Des Moines"
+],
+"src": [
+"t20_c"
+],
+"n": 1
+},
+{
+"key": "ri_037",
+"road": "ri",
+"ends": [
+"Alexandria",
+"Eunice"
+],
+"src": [
+"t44_c"
+],
+"n": 2
+},
+{
+"key": "ri_038",
+"road": "ri",
+"ends": [
+"Garner",
+"Lakota"
+],
+"src": [
+"t21_c"
+],
+"n": 2
+},
+{
+"key": "ri_039",
+"road": "ri",
+"ends": [
+"Herington",
+"Salina"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "ri_040",
+"road": "ri",
+"ends": [
+"Billings Junction",
+"Ponca City Yard"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "ri_041",
+"road": "ri",
+"ends": [
+"Fairbury",
+"Ruskin"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "ri_042",
+"road": "ri",
+"ends": [
+"Atlantic",
+"Audubon"
+],
+"src": [
+"t27"
+],
+"n": 2
+},
+{
+"key": "ri_043",
+"road": "ri",
+"ends": [
+"Okeene",
+"Geary"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "ri_044",
+"road": "ri",
+"ends": [
+"Lawton",
+"Waurika"
+],
+"src": [
+"t52"
+],
+"n": 2
+},
+{
+"key": "ri_045",
+"road": "ri",
+"ends": [
+"Bridgeport",
+"Graham"
+],
+"src": [
+"t54"
+],
+"n": 2
+},
+{
+"key": "ri_046",
+"road": "ri",
+"ends": [
+"Garner",
+"Titonka"
+],
+"src": [
+"t21_b"
+],
+"n": 2
+},
+{
+"key": "ri_047",
+"road": "ri",
+"ends": [
+"Bucklin",
+"Dodge City"
+],
+"src": [
+"t33"
+],
+"n": 4
+},
+{
+"key": "ri_048",
+"road": "ri",
+"ends": [
+"Stuttgart",
+"Mesa"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "ri_049",
+"road": "ri",
+"ends": [
+"Mesa",
+"Searcy"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "ri_050",
+"road": "ri",
+"ends": [
+"Enid",
+"Okeene"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "ri_051",
+"road": "ri",
+"ends": [
+"St. Joseph",
+"Atchison"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "ri_052",
+"road": "ri",
+"ends": [
+"Avoca",
+"Carson"
+],
+"src": [
+"t29"
+],
+"n": 2
+},
+{
+"key": "ri_053",
+"road": "ri",
+"ends": [
+"Menlo",
+"Guthrie Center"
+],
+"src": [
+"t32"
+],
+"n": 2
+}
+],
+"stations": {
+"NYC_CHICAGO_LA_SALLE_STREET_ILL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.632009,
+41.876315
+]
+},
+"NYC_ENGLEWOOD_ILL": {
+"name": "Englewood, Ill.",
+"p": [
+-87.627013,
+41.779579
+]
+},
+"RI_AUBURN_PARK_IL": {
+"name": "Auburn Park, Ill.",
+"p": [
+-87.638826,
+41.752035
+]
+},
+"RI_WASHINGTON_HEIGHTS_IL": {
+"name": "Washington Heights, Ill.",
+"p": [
+-87.655913,
+41.706116
+]
+},
+"RI_BLUE_ISLAND_IL": {
+"name": "Blue Island, Ill.",
+"p": [
+-87.678661,
+41.654065
+]
+},
+"RI_OAK_FOREST_IL": {
+"name": "Oak Forest, Ill.",
+"p": [
+-87.739851,
+41.603305
+]
+},
+"RI_TINLEY_PARK_IL": {
+"name": "Tinley Park, Ill.",
+"p": [
+-87.785467,
+41.574831
+]
+},
+"RI_MOKENA_IL": {
+"name": "Mokena, Ill.",
+"p": [
+-87.890889,
+41.529193
+]
+},
+"RI_NEW_LENOX_IL": {
+"name": "New Lenox, Ill.",
+"p": [
+-87.963656,
+41.514644
+]
+},
+"ATSF_JOLIET_IL": {
+"name": "Joliet, Ill.",
+"p": [
+-88.078665,
+41.524277
+]
+},
+"RI_MINOOKA_IL": {
+"name": "Minooka, Ill.",
+"p": [
+-88.262336,
+41.454809
+]
+},
+"RI_MORRIS_IL": {
+"name": "Morris, Ill.",
+"p": [
+-88.423302,
+41.36418
+]
+},
+"RI_STOCKDALE_IL": {
+"name": "Stockdale, Ill.",
+"p": [
+-88.493411,
+41.352754
+]
+},
+"RI_SENECA_IL": {
+"name": "Seneca, Ill.",
+"p": [
+-88.613808,
+41.318262
+]
+},
+"RI_MARSEILLES_IL": {
+"name": "Marseilles, Ill.",
+"p": [
+-88.709123,
+41.329245
+]
+},
+"RI_OTTAWA_IL": {
+"name": "Ottawa, Ill.",
+"p": [
+-88.842327,
+41.354695
+]
+},
+"RI_UTICA_IL": {
+"name": "Utica, Ill.",
+"p": [
+-89.009347,
+41.342813
+]
+},
+"RI_LA_SALLE_IL": {
+"name": "La Salle, Ill.",
+"p": [
+-89.095496,
+41.327103
+]
+},
+"RI_PERU_IL": {
+"name": "Peru, Ill.",
+"p": [
+-89.11487,
+41.326431
+]
+},
+"RI_SPRING_VALLEY_IL": {
+"name": "Spring Valley, Ill.",
+"p": [
+-89.195578,
+41.318834
+]
+},
+"RI_DE_PUE_IL": {
+"name": "De Pue, Ill.",
+"p": [
+-89.3044,
+41.324951
+]
+},
+"RI_BUREAU_IL": {
+"name": "Bureau, Ill.",
+"p": [
+-89.3644,
+41.288479
+]
+},
+"RI_TISKILWA_IL": {
+"name": "Tiskilwa, Ill.",
+"p": [
+-89.505178,
+41.29314
+]
+},
+"RI_WYANET_IL": {
+"name": "Wyanet, Ill.",
+"p": [
+-89.586915,
+41.353176
+]
+},
+"RI_SHEFFIELD_IL": {
+"name": "Sheffield, Ill.",
+"p": [
+-89.736953,
+41.359379
+]
+},
+"RI_MINERAL_IL": {
+"name": "Mineral, Ill.",
+"p": [
+-89.837278,
+41.381995
+]
+},
+"RI_ANNAWAN_IL": {
+"name": "Annawan, Ill.",
+"p": [
+-89.904842,
+41.397305
+]
+},
+"RI_ATKINSON_IL": {
+"name": "Atkinson, Ill.",
+"p": [
+-90.014138,
+41.421969
+]
+},
+"RI_GENESEO_IL": {
+"name": "Geneseo, Ill.",
+"p": [
+-90.153795,
+41.453455
+]
+},
+"RI_COLONA_IL": {
+"name": "Colona, Ill.",
+"p": [
+-90.354019,
+41.482206
+]
+},
+"RI_SILVIS_IL": {
+"name": "Silvis, Ill.",
+"p": [
+-90.419492,
+41.514679
+]
+},
+"RI_EAST_MOLINE_IL": {
+"name": "East Moline, Ill.",
+"p": [
+-90.444809,
+41.516492
+]
+},
+"RI_MOLINE_IL": {
+"name": "Moline, Ill.",
+"p": [
+-90.518337,
+41.506918
+]
+},
+"RI_ROCK_ISLAND_IL": {
+"name": "Rock Island, Ill.",
+"p": [
+-90.558575,
+41.509019
+]
+},
+"RI_DAVENPORT_IA": {
+"name": "Davenport, Iowa",
+"p": [
+-90.574226,
+41.524576
+]
+},
+"RI_WALCOTT_IA": {
+"name": "Walcott, Iowa",
+"p": [
+-90.771175,
+41.585023
+]
+},
+"RI_STOCKTON_IA": {
+"name": "Stockton, Iowa",
+"p": [
+-90.856924,
+41.591691
+]
+},
+"RI_DURANT_IA": {
+"name": "Durant, Iowa",
+"p": [
+-90.91049,
+41.600089
+]
+},
+"RI_WILTON_IA": {
+"name": "Wilton, Iowa",
+"p": [
+-91.015371,
+41.587965
+]
+},
+"RI_MOSCOW_IA": {
+"name": "Moscow, Iowa",
+"p": [
+-91.0797,
+41.574322
+]
+},
+"RI_ATALISSA_IA": {
+"name": "Atalissa, Iowa",
+"p": [
+-91.163918,
+41.570631
+]
+},
+"RI_WEST_LIBERTY_IA": {
+"name": "West Liberty, Iowa",
+"p": [
+-91.264714,
+41.569757
+]
+},
+"RI_DOWNEY_IA": {
+"name": "Downey, Iowa",
+"p": [
+-91.347483,
+41.616674
+]
+},
+"RI_IOWA_CITY_IA": {
+"name": "Iowa City, Iowa",
+"p": [
+-91.533192,
+41.653302
+]
+},
+"RI_TIFFIN_IA": {
+"name": "Tiffin, Iowa",
+"p": [
+-91.663245,
+41.703458
+]
+},
+"RI_OXFORD_IA": {
+"name": "Oxford, Iowa",
+"p": [
+-91.792411,
+41.722063
+]
+},
+"RI_HOMESTEAD_IA": {
+"name": "Homestead, Iowa",
+"p": [
+-91.868573,
+41.760608
+]
+},
+"RI_SOUTH_AMANA_IA": {
+"name": "South Amana, Iowa",
+"p": [
+-91.973547,
+41.779875
+]
+},
+"RI_MARENGO_IA": {
+"name": "Marengo, Iowa",
+"p": [
+-92.069928,
+41.792603
+]
+},
+"RI_LADORA_IA": {
+"name": "Ladora, Iowa",
+"p": [
+-92.185295,
+41.755132
+]
+},
+"RI_VICTOR_IA": {
+"name": "Victor, Iowa",
+"p": [
+-92.29756,
+41.732458
+]
+},
+"RI_BROOKLYN_IA": {
+"name": "Brooklyn, Iowa",
+"p": [
+-92.443262,
+41.728359
+]
+},
+"RI_MALCOM_IA": {
+"name": "Malcom, Iowa",
+"p": [
+-92.554229,
+41.704573
+]
+},
+"RI_GRINNELL_IA": {
+"name": "Grinnell, Iowa",
+"p": [
+-92.723079,
+41.74155
+]
+},
+"RI_KELLOGG_IA": {
+"name": "Kellogg, Iowa",
+"p": [
+-92.909704,
+41.715844
+]
+},
+"RI_NEWTON_IA": {
+"name": "Newton, Iowa",
+"p": [
+-93.052421,
+41.706115
+]
+},
+"RI_COLFAX_IA": {
+"name": "Colfax, Iowa",
+"p": [
+-93.245681,
+41.679161
+]
+},
+"RI_MITCHELLVILLE_IA": {
+"name": "Mitchellville, Iowa",
+"p": [
+-93.359204,
+41.666619
+]
+},
+"RI_ALTOONA_IA": {
+"name": "Altoona, Iowa",
+"p": [
+-93.468254,
+41.649601
+]
+},
+"RI_DES_MOINES_IA": {
+"name": "Des Moines, Iowa",
+"p": [
+-93.62137,
+41.58385
+]
+},
+"RI_WEST_DES_MOINES_IA": {
+"name": "West Des Moines, Iowa",
+"p": [
+-93.708141,
+41.569329
+]
+},
+"RI_COMMERCE_IA": {
+"name": "Commerce, Iowa",
+"p": [
+-93.759713,
+41.537114
+]
+},
+"RI_BOONEVILLE_IA": {
+"name": "Booneville, Iowa",
+"p": [
+-93.876282,
+41.524975
+]
+},
+"RI_VAN_METER_IA": {
+"name": "Van Meter, Iowa",
+"p": [
+-93.9523,
+41.533017
+]
+},
+"RI_DE_SOTO_IA": {
+"name": "De Soto, Iowa",
+"p": [
+-94.006697,
+41.528399
+]
+},
+"RI_EARLHAM_IA": {
+"name": "Earlham, Iowa",
+"p": [
+-94.124006,
+41.490592
+]
+},
+"RI_DEXTER_IA": {
+"name": "Dexter, Iowa",
+"p": [
+-94.227961,
+41.514956
+]
+},
+"RI_STUART_IA": {
+"name": "Stuart, Iowa",
+"p": [
+-94.318339,
+41.503378
+]
+},
+"RI_MENLO_IA": {
+"name": "Menlo, Iowa",
+"p": [
+-94.403201,
+41.520938
+]
+},
+"RI_CASEY_IA": {
+"name": "Casey, Iowa",
+"p": [
+-94.515511,
+41.50427
+]
+},
+"RI_ADAIR_IA": {
+"name": "Adair, Iowa",
+"p": [
+-94.641971,
+41.497826
+]
+},
+"RI_ANITA_IA": {
+"name": "Anita, Iowa",
+"p": [
+-94.764307,
+41.443888
+]
+},
+"RI_WIOTA_IA": {
+"name": "Wiota, Iowa",
+"p": [
+-94.887284,
+41.399465
+]
+},
+"RI_ATLANTIC_IA": {
+"name": "Atlantic, Iowa",
+"p": [
+-95.016013,
+41.410804
+]
+},
+"RI_MARNE_IA": {
+"name": "Marne, Iowa",
+"p": [
+-95.11253,
+41.448042
+]
+},
+"RI_WALNUT_IA": {
+"name": "Walnut, Iowa",
+"p": [
+-95.222937,
+41.474819
+]
+},
+"RI_AVOCA_IA": {
+"name": "Avoca, Iowa",
+"p": [
+-95.337929,
+41.474763
+]
+},
+"RI_SHELBY_IA": {
+"name": "Shelby, Iowa",
+"p": [
+-95.451344,
+41.516199
+]
+},
+"RI_MINDEN_IA": {
+"name": "Minden, Iowa",
+"p": [
+-95.542467,
+41.465872
+]
+},
+"RI_NEOLA_IA": {
+"name": "Neola, Iowa",
+"p": [
+-95.616711,
+41.4475
+]
+},
+"RI_UNDERWOOD_IA": {
+"name": "Underwood, Iowa",
+"p": [
+-95.67814,
+41.388216
+]
+},
+"RI_COUNCIL_BLUFFS_IA": {
+"name": "Council Bluffs, Iowa",
+"p": [
+-95.852114,
+41.246862
+]
+},
+"MILW_OMAHA_NE": {
+"name": "Omaha, Nebr.",
+"p": [
+-95.928703,
+41.25119
+]
+},
+"RI_BEVERLY_HILLS_IL": {
+"name": "Beverly Hills, Ill.",
+"p": [
+-87.667485,
+41.721123
+]
+},
+"RI_ALBRIGHT_NE": {
+"name": "Albright, Nebr.",
+"p": [
+-95.950819,
+41.187771
+]
+},
+"RI_RICHFIELD_NE": {
+"name": "Richfield, Nebr.",
+"p": [
+-96.082211,
+41.105703
+]
+},
+"RI_LOUISVILLE_NE": {
+"name": "Louisville, Nebr.",
+"p": [
+-96.148935,
+41.027297
+]
+},
+"RI_SOUTH_BEND_NE": {
+"name": "South Bend, Nebr.",
+"p": [
+-96.248689,
+40.990954
+]
+},
+"RI_MURDOCK_NE": {
+"name": "Murdock, Nebr.",
+"p": [
+-96.281324,
+40.92261
+]
+},
+"RI_ALVO_NE": {
+"name": "Alvo, Nebr.",
+"p": [
+-96.389462,
+40.872727
+]
+},
+"RI_PRAIRIE_HOME_NE": {
+"name": "Prairie Home, Nebr.",
+"p": [
+-96.520379,
+40.866305
+]
+},
+"RI_LINCOLN_NE": {
+"name": "Lincoln, Nebr.",
+"p": [
+-96.692831,
+40.814324
+]
+},
+"RI_ROKEBY_NE": {
+"name": "Rokeby, Nebr.",
+"p": [
+-96.735766,
+40.714268
+]
+},
+"RI_MARTELL_NE": {
+"name": "Martell, Nebr.",
+"p": [
+-96.756876,
+40.636373
+]
+},
+"RI_HALLAM_NE": {
+"name": "Hallam, Nebr.",
+"p": [
+-96.78758,
+40.536728
+]
+},
+"RI_CLATONIA_NE": {
+"name": "Clatonia, Nebr.",
+"p": [
+-96.850236,
+40.463516
+]
+},
+"RI_DE_WITT_NE": {
+"name": "De Witt, Nebr.",
+"p": [
+-96.916329,
+40.37873
+]
+},
+"RI_PLYMOUTH_NE": {
+"name": "Plymouth, Nebr.",
+"p": [
+-96.98471,
+40.303731
+]
+},
+"RI_JANSEN_NE": {
+"name": "Jansen, Nebr.",
+"p": [
+-97.079987,
+40.184933
+]
+},
+"RI_FAIRBURY_NE": {
+"name": "Fairbury, Nebr.",
+"p": [
+-97.175622,
+40.132388
+]
+},
+"RI_THOMPSON_NE": {
+"name": "Thompson, Nebr.",
+"p": [
+-97.258601,
+40.067538
+]
+},
+"RI_MAHASKA_KS": {
+"name": "Mahaska, Kan.",
+"p": [
+-97.348948,
+39.994009
+]
+},
+"RI_NARKA_KS": {
+"name": "Narka, Kan.",
+"p": [
+-97.42386,
+39.963492
+]
+},
+"RI_MUNDEN_KS": {
+"name": "Munden, Kan.",
+"p": [
+-97.535182,
+39.913081
+]
+},
+"RI_BELLEVILLE_KS": {
+"name": "Belleville, Kan.",
+"p": [
+-97.62736,
+39.827269
+]
+},
+"RI_RYDAL_KS": {
+"name": "Rydal, Kan.",
+"p": [
+-97.703751,
+39.814291
+]
+},
+"RI_SCANDIA_KS": {
+"name": "Scandia, Kan.",
+"p": [
+-97.786361,
+39.786862
+]
+},
+"RI_COURTLAND_KS": {
+"name": "Courtland, Kan.",
+"p": [
+-97.899271,
+39.780191
+]
+},
+"RI_FORMOSO_KS": {
+"name": "Formoso, Kan.",
+"p": [
+-97.988256,
+39.781055
+]
+},
+"RI_MONTROSE_KS": {
+"name": "Montrose, Kan.",
+"p": [
+-98.085517,
+39.786549
+]
+},
+"RI_MANKATO_KS": {
+"name": "Mankato, Kan.",
+"p": [
+-98.216731,
+39.796337
+]
+},
+"RI_OTEGO_KS": {
+"name": "Otego, Kan.",
+"p": [
+-98.346608,
+39.827449
+]
+},
+"RI_ESBON_KS": {
+"name": "Esbon, Kan.",
+"p": [
+-98.435263,
+39.820693
+]
+},
+"RI_LEBANON_KS": {
+"name": "Lebanon, Kan.",
+"p": [
+-98.556026,
+39.806593
+]
+},
+"RI_BELLAIRE_KS": {
+"name": "Bellaire, Kan.",
+"p": [
+-98.67589,
+39.796734
+]
+},
+"RI_SMITH_CENTER_KS": {
+"name": "Smith Center, Kan.",
+"p": [
+-98.785409,
+39.774397
+]
+},
+"RI_ATHOL_KS": {
+"name": "Athol, Kan.",
+"p": [
+-98.920502,
+39.763244
+]
+},
+"RI_KENSINGTON_KS": {
+"name": "Kensington, Kan.",
+"p": [
+-99.028095,
+39.763562
+]
+},
+"RI_AGRA_KS": {
+"name": "Agra, Kan.",
+"p": [
+-99.112185,
+39.763763
+]
+},
+"RI_GRETNA_KS": {
+"name": "Gretna, Kan.",
+"p": [
+-99.203173,
+39.763367
+]
+},
+"RI_PHILLIPSBURG_KS": {
+"name": "Phillipsburg, Kan.",
+"p": [
+-99.319364,
+39.761115
+]
+},
+"RI_STUTTGART_KS": {
+"name": "Stuttgart, Kan.",
+"p": [
+-99.449309,
+39.797237
+]
+},
+"RI_PRAIRIE_VIEW_KS": {
+"name": "Prairie View, Kan.",
+"p": [
+-99.57155,
+39.82878
+]
+},
+"RI_ALMENA_KS": {
+"name": "Almena, Kan.",
+"p": [
+-99.700064,
+39.887145
+]
+},
+"RI_CALVERT_KS": {
+"name": "Calvert, Kan.",
+"p": [
+-99.759285,
+39.850968
+]
+},
+"RI_NORTON_KS": {
+"name": "Norton, Kan.",
+"p": [
+-99.891446,
+39.827152
+]
+},
+"RI_DELLVALE_KS": {
+"name": "Dellvale, Kan.",
+"p": [
+-100.046695,
+39.779995
+]
+},
+"RI_CLAYTON_KS": {
+"name": "Clayton, Kan.",
+"p": [
+-100.183948,
+39.736049
+]
+},
+"RI_JENNINGS_KS": {
+"name": "Jennings, Kan.",
+"p": [
+-100.298215,
+39.681198
+]
+},
+"RI_DRESDEN_KS": {
+"name": "Dresden, Kan.",
+"p": [
+-100.427757,
+39.616243
+]
+},
+"RI_SELDEN_KS": {
+"name": "Selden, Kan.",
+"p": [
+-100.574486,
+39.541727
+]
+},
+"RI_REXFORD_KS": {
+"name": "Rexford, Kan.",
+"p": [
+-100.749601,
+39.469804
+]
+},
+"RI_BRETON_KS": {
+"name": "Breton, Kan.",
+"p": [
+-100.823962,
+39.447456
+]
+},
+"RI_GEM_KS": {
+"name": "Gem, Kan.",
+"p": [
+-100.908309,
+39.425734
+]
+},
+"RI_COLBY_KS": {
+"name": "Colby, Kan.",
+"p": [
+-101.053026,
+39.401281
+]
+},
+"RI_LEVANT_KS": {
+"name": "Levant, Kan.",
+"p": [
+-101.202013,
+39.385577
+]
+},
+"RI_BREWSTER_KS": {
+"name": "Brewster, Kan.",
+"p": [
+-101.379521,
+39.360038
+]
+},
+"RI_EDSON_KS": {
+"name": "Edson, Kan.",
+"p": [
+-101.547991,
+39.339931
+]
+},
+"RI_GOODLAND_KS": {
+"name": "Goodland, Kan.",
+"p": [
+-101.710621,
+39.340368
+]
+},
+"RI_RULETON_KS": {
+"name": "Ruleton, Kan.",
+"p": [
+-101.888529,
+39.338526
+]
+},
+"RI_KANORADO_KS": {
+"name": "Kanorado, Kan.",
+"p": [
+-102.036103,
+39.333264
+]
+},
+"RI_BURLINGTON_CO": {
+"name": "Burlington, Colo.",
+"p": [
+-102.266452,
+39.307907
+]
+},
+"RI_STRATTON_CO": {
+"name": "Stratton, Colo.",
+"p": [
+-102.603567,
+39.30658
+]
+},
+"RI_VONA_CO": {
+"name": "Vona, Colo.",
+"p": [
+-102.739607,
+39.301395
+]
+},
+"RI_SEIBERT_CO": {
+"name": "Seibert, Colo.",
+"p": [
+-102.870634,
+39.302097
+]
+},
+"RI_FLAGLER_CO": {
+"name": "Flagler, Colo.",
+"p": [
+-103.06744,
+39.289929
+]
+},
+"RI_ARRIBA_CO": {
+"name": "Arriba, Colo.",
+"p": [
+-103.283338,
+39.283553
+]
+},
+"RI_BOVINA_CO": {
+"name": "Bovina, Colo.",
+"p": [
+-103.39289,
+39.280084
+]
+},
+"RI_GENOA_CO": {
+"name": "Genoa, Colo.",
+"p": [
+-103.50742,
+39.276337
+]
+},
+"UP_LIMON_CO": {
+"name": "Limon, Colo.",
+"p": [
+-103.689623,
+39.260877
+]
+},
+"UP_DENVER_CO": {
+"name": "Denver, Colo.",
+"p": [
+-104.994913,
+39.757822
+]
+},
+"RI_RESOLIS_CO": {
+"name": "Resolis, Colo.",
+"p": [
+-103.840761,
+39.270229
+]
+},
+"RI_MATHESON_CO": {
+"name": "Matheson, Colo.",
+"p": [
+-103.976315,
+39.173467
+]
+},
+"RI_SIMLA_CO": {
+"name": "Simla, Colo.",
+"p": [
+-104.083612,
+39.144987
+]
+},
+"RI_RAMAH_CO": {
+"name": "Ramah, Colo.",
+"p": [
+-104.168297,
+39.123306
+]
+},
+"RI_CALHAN_CO": {
+"name": "Calhan, Colo.",
+"p": [
+-104.29909,
+39.038749
+]
+},
+"RI_PEYTON_CO": {
+"name": "Peyton, Colo.",
+"p": [
+-104.472224,
+39.033959
+]
+},
+"RI_FALCON_CO": {
+"name": "Falcon, Colo.",
+"p": [
+-104.591703,
+38.945716
+]
+},
+"RI_ELSMERE_CO": {
+"name": "Elsmere, Colo.",
+"p": [
+-104.695742,
+38.868105
+]
+},
+"RI_COLORADO_SPRINGS_CO": {
+"name": "Colorado Springs, Colo.",
+"p": [
+-104.832384,
+38.863606
+]
+},
+"TPW_KEOKUK_IOWA": {
+"name": "Keokuk, Iowa",
+"p": [
+-91.378655,
+40.391888
+]
+},
+"RI_SAND_PRAIRIE_IA": {
+"name": "Sand Prairie, Iowa",
+"p": [
+-91.573769,
+40.495341
+]
+},
+"RI_BELFAST_IA": {
+"name": "Belfast, Iowa",
+"p": [
+-91.626844,
+40.54562
+]
+},
+"RI_CROTON_IA": {
+"name": "Croton, Iowa",
+"p": [
+-91.698768,
+40.593515
+]
+},
+"RI_FARMINGTON_IA": {
+"name": "Farmington, Iowa",
+"p": [
+-91.738531,
+40.641689
+]
+},
+"RI_BONAPARTE_IA": {
+"name": "Bonaparte, Iowa",
+"p": [
+-91.80526,
+40.699999
+]
+},
+"RI_BENTONSPORT_IA": {
+"name": "Bentonsport, Iowa",
+"p": [
+-91.846097,
+40.722337
+]
+},
+"RI_MT_ZION_IA": {
+"name": "Mt. Zion, Iowa",
+"p": [
+-91.935275,
+40.785924
+]
+},
+"RI_DOUDS_IA": {
+"name": "Douds, Iowa",
+"p": [
+-92.086309,
+40.840556
+]
+},
+"RI_SELMA_IA": {
+"name": "Selma, Iowa",
+"p": [
+-92.151804,
+40.870625
+]
+},
+"RI_ELDON_IA": {
+"name": "Eldon, Iowa",
+"p": [
+-92.221149,
+40.917857
+]
+},
+"RI_KEOSAUQUA_IA": {
+"name": "Keosauqua, Iowa",
+"p": [
+-91.96511,
+40.738099
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.20796,
+38.629009
+]
+},
+"RI_CARRIE_AVENUE_YARD_MO": {
+"name": "Carrie Avenue Yard, Mo.",
+"p": [
+-90.2195,
+38.676
+]
+},
+"RI_LACKLAND_MO": {
+"name": "Lackland, Mo.",
+"p": [
+-90.397731,
+38.686272
+]
+},
+"RI_MARYLAND_HEIGHTS_MO": {
+"name": "Maryland Heights, Mo.",
+"p": [
+-90.428908,
+38.713455
+]
+},
+"RI_VIGUS_MO": {
+"name": "Vigus, Mo.",
+"p": [
+-90.466307,
+38.734714
+]
+},
+"RI_CHESTERFIELD_MO": {
+"name": "Chesterfield, Mo.",
+"p": [
+-90.57642,
+38.664313
+]
+},
+"RI_MONARCH_MO": {
+"name": "Monarch, Mo.",
+"p": [
+-90.66888,
+38.649756
+]
+},
+"RI_CENTAUR_MO": {
+"name": "Centaur, Mo.",
+"p": [
+-90.696729,
+38.645966
+]
+},
+"RI_ST_ALBANS_MO": {
+"name": "St. Albans, Mo.",
+"p": [
+-90.75545,
+38.606632
+]
+},
+"RI_OETTERS_MO": {
+"name": "Oetters, Mo.",
+"p": [
+-90.768926,
+38.583593
+]
+},
+"RI_LABADIE_MO": {
+"name": "Labadie, Mo.",
+"p": [
+-90.849993,
+38.5293
+]
+},
+"RI_VILLA_RIDGE_MO": {
+"name": "Villa Ridge, Mo.",
+"p": [
+-90.886042,
+38.471988
+]
+},
+"RI_UNION_MO": {
+"name": "Union, Mo.",
+"p": [
+-91.008229,
+38.451821
+]
+},
+"RI_JEFFRIESBURG_MO": {
+"name": "Jeffriesburg, Mo.",
+"p": [
+-91.087246,
+38.440062
+]
+},
+"RI_BEAUFORT_MO": {
+"name": "Beaufort, Mo.",
+"p": [
+-91.189783,
+38.42026
+]
+},
+"RI_LESLIE_MO": {
+"name": "Leslie, Mo.",
+"p": [
+-91.230922,
+38.418838
+]
+},
+"RI_GERALD_MO": {
+"name": "Gerald, Mo.",
+"p": [
+-91.331471,
+38.401133
+]
+},
+"RI_ROSEBUD_MO": {
+"name": "Rosebud, Mo.",
+"p": [
+-91.39967,
+38.388177
+]
+},
+"RI_OWENSVILLE_MO": {
+"name": "Owensville, Mo.",
+"p": [
+-91.502911,
+38.347113
+]
+},
+"RI_CANAAN_MO": {
+"name": "Canaan, Mo.",
+"p": [
+-91.55776,
+38.312863
+]
+},
+"RI_BLAND_MO": {
+"name": "Bland, Mo.",
+"p": [
+-91.632932,
+38.302594
+]
+},
+"RI_BELLE_MO": {
+"name": "Belle, Mo.",
+"p": [
+-91.721192,
+38.285613
+]
+},
+"RI_SUMMERFIELD_MO": {
+"name": "Summerfield, Mo.",
+"p": [
+-91.803185,
+38.285292
+]
+},
+"RI_GASCONDY_MO": {
+"name": "Gascondy, Mo.",
+"p": [
+-91.861198,
+38.299364
+]
+},
+"RI_FREEBURG_MO": {
+"name": "Freeburg, Mo.",
+"p": [
+-91.919815,
+38.316285
+]
+},
+"RI_ARGYLE_MO": {
+"name": "Argyle, Mo.",
+"p": [
+-92.025063,
+38.294318
+]
+},
+"RI_META_MO": {
+"name": "Meta, Mo.",
+"p": [
+-92.170484,
+38.312373
+]
+},
+"RI_HENLEY_MO": {
+"name": "Henley, Mo.",
+"p": [
+-92.326296,
+38.343858
+]
+},
+"RI_EUGENE_MO": {
+"name": "Eugene, Mo.",
+"p": [
+-92.406899,
+38.353093
+]
+},
+"RI_ETTERVILLE_MO": {
+"name": "Etterville, Mo.",
+"p": [
+-92.472456,
+38.367509
+]
+},
+"RI_ELDON_MO": {
+"name": "Eldon, Mo.",
+"p": [
+-92.58222,
+38.345354
+]
+},
+"RI_BARNETT_MO": {
+"name": "Barnett, Mo.",
+"p": [
+-92.67751,
+38.379413
+]
+},
+"RI_MARVIN_MO": {
+"name": "Marvin, Mo.",
+"p": [
+-92.771671,
+38.417839
+]
+},
+"RI_VERSAILLES_MO": {
+"name": "Versailles, Mo.",
+"p": [
+-92.844193,
+38.433574
+]
+},
+"RI_STOVER_MO": {
+"name": "Stover, Mo.",
+"p": [
+-92.992781,
+38.439393
+]
+},
+"RI_CREST_MO": {
+"name": "Crest, Mo.",
+"p": [
+-93.135122,
+38.450569
+]
+},
+"RI_COLE_CAMP_MO": {
+"name": "Cole Camp, Mo.",
+"p": [
+-93.204204,
+38.484166
+]
+},
+"RI_IONIA_MO": {
+"name": "Ionia, Mo.",
+"p": [
+-93.32448,
+38.50099
+]
+},
+"RI_BRANDON_MO": {
+"name": "Brandon, Mo.",
+"p": [
+-93.424985,
+38.509501
+]
+},
+"RI_WINDSOR_MO": {
+"name": "Windsor, Mo.",
+"p": [
+-93.516387,
+38.535637
+]
+},
+"RI_BOWEN_MO": {
+"name": "Bowen, Mo.",
+"p": [
+-93.587535,
+38.557655
+]
+},
+"RI_NEW_CASTLE_MO": {
+"name": "New Castle, Mo.",
+"p": [
+-93.637459,
+38.570954
+]
+},
+"RI_LEETON_MO": {
+"name": "Leeton, Mo.",
+"p": [
+-93.695373,
+38.5802
+]
+},
+"RI_POST_OAK_MO": {
+"name": "Post Oak, Mo.",
+"p": [
+-93.741979,
+38.569844
+]
+},
+"RI_CHILHOWEE_MO": {
+"name": "Chilhowee, Mo.",
+"p": [
+-93.848579,
+38.58127
+]
+},
+"RI_DENTON_MO": {
+"name": "Denton, Mo.",
+"p": [
+-93.930109,
+38.612389
+]
+},
+"RI_MEDFORD_MO": {
+"name": "Medford, Mo.",
+"p": [
+-94.00785,
+38.65227
+]
+},
+"RI_HADSELL_MO": {
+"name": "Hadsell, Mo.",
+"p": [
+-94.13609,
+38.698174
+]
+},
+"RI_WINGATE_MO": {
+"name": "Wingate, Mo.",
+"p": [
+-94.207893,
+38.732592
+]
+},
+"RI_PLEASANT_HILL_MO": {
+"name": "Pleasant Hill, Mo.",
+"p": [
+-94.277889,
+38.784563
+]
+},
+"RI_GREENWOOD_MO": {
+"name": "Greenwood, Mo.",
+"p": [
+-94.345325,
+38.859723
+]
+},
+"RI_VALE_MO": {
+"name": "Vale, Mo.",
+"p": [
+-94.432491,
+38.96029
+]
+},
+"RI_RAYTOWN_MO": {
+"name": "Raytown, Mo.",
+"p": [
+-94.465085,
+39.008001
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"RI_MCFARLAND_KS": {
+"name": "McFarland, Kan.",
+"p": [
+-96.239395,
+39.050332
+]
+},
+"RI_WABAUNSEE_KS": {
+"name": "Wabaunsee, Kan.",
+"p": [
+-96.347583,
+39.142774
+]
+},
+"RI_ZEANDALE_KS": {
+"name": "Zeandale, Kan.",
+"p": [
+-96.430559,
+39.161975
+]
+},
+"RI_MANHATTAN_KS": {
+"name": "Manhattan, Kan.",
+"p": [
+-96.560277,
+39.174134
+]
+},
+"RI_KEATS_KS": {
+"name": "Keats, Kan.",
+"p": [
+-96.71144,
+39.221905
+]
+},
+"RI_RILEY_KS": {
+"name": "Riley, Kan.",
+"p": [
+-96.832436,
+39.296725
+]
+},
+"RI_BALA_KS": {
+"name": "Bala, Kan.",
+"p": [
+-96.949616,
+39.306861
+]
+},
+"RI_BROUGHTON_KS": {
+"name": "Broughton, Kan.",
+"p": [
+-97.049492,
+39.319333
+]
+},
+"RI_CLAY_CENTER_KS": {
+"name": "Clay Center, Kan.",
+"p": [
+-97.126821,
+39.374948
+]
+},
+"RI_MORGANVILLE_KS": {
+"name": "Morganville, Kan.",
+"p": [
+-97.205337,
+39.463418
+]
+},
+"RI_CLIFTON_KS": {
+"name": "Clifton, Kan.",
+"p": [
+-97.280093,
+39.564836
+]
+},
+"RI_CLYDE_KS": {
+"name": "Clyde, Kan.",
+"p": [
+-97.397373,
+39.594511
+]
+},
+"RI_AGENDA_KS": {
+"name": "Agenda, Kan.",
+"p": [
+-97.433641,
+39.709583
+]
+},
+"RI_CUBA_KS": {
+"name": "Cuba, Kan.",
+"p": [
+-97.460716,
+39.797643
+]
+},
+"RI_GOWRIE_IA": {
+"name": "Gowrie, Iowa",
+"p": [
+-94.289979,
+42.284642
+]
+},
+"RI_SLIFER_IA": {
+"name": "Slifer, Iowa",
+"p": [
+-94.379649,
+42.343695
+]
+},
+"RI_SOMERS_IA": {
+"name": "Somers, Iowa",
+"p": [
+-94.43303,
+42.37843
+]
+},
+"RI_MANSON_IA": {
+"name": "Manson, Iowa",
+"p": [
+-94.538011,
+42.528978
+]
+},
+"RI_BLANDEN_IA": {
+"name": "Blanden, Iowa",
+"p": [
+-94.560007,
+42.575426
+]
+},
+"RI_PALMER_IA": {
+"name": "Palmer, Iowa",
+"p": [
+-94.602258,
+42.631475
+]
+},
+"RI_WESTVIEW_IA": {
+"name": "Westview, Iowa",
+"p": [
+-94.639091,
+42.690411
+]
+},
+"RI_REA_IA": {
+"name": "Rea, Iowa",
+"p": [
+-94.655614,
+42.717208
+]
+},
+"RI_POCAHONTAS_IA": {
+"name": "Pocahontas, Iowa",
+"p": [
+-94.670558,
+42.733746
+]
+},
+"RI_WARE_IA": {
+"name": "Ware, Iowa",
+"p": [
+-94.762727,
+42.789081
+]
+},
+"RI_LAURENS_IA": {
+"name": "Laurens, Iowa",
+"p": [
+-94.854993,
+42.844965
+]
+},
+"RI_LEVERETT_IA": {
+"name": "Leverett, Iowa",
+"p": [
+-94.974359,
+42.907364
+]
+},
+"RI_ROSSIE_IA": {
+"name": "Rossie, Iowa",
+"p": [
+-95.189807,
+43.012558
+]
+},
+"RI_ROYAL_IA": {
+"name": "Royal, Iowa",
+"p": [
+-95.284472,
+43.067243
+]
+},
+"RI_MONETA_IA": {
+"name": "Moneta, Iowa",
+"p": [
+-95.390777,
+43.128377
+]
+},
+"RI_HARTLEY_IA": {
+"name": "Hartley, Iowa",
+"p": [
+-95.479111,
+43.177856
+]
+},
+"RI_PLESSIS_IA": {
+"name": "Plessis, Iowa",
+"p": [
+-95.548102,
+43.233718
+]
+},
+"RI_MELVIN_IA": {
+"name": "Melvin, Iowa",
+"p": [
+-95.61357,
+43.288268
+]
+},
+"RI_CLOVERDALE_IA": {
+"name": "Cloverdale, Iowa",
+"p": [
+-95.688749,
+43.347839
+]
+},
+"RI_SIBLEY_IA": {
+"name": "Sibley, Iowa",
+"p": [
+-95.751919,
+43.396195
+]
+},
+"RI_HORTON_KS": {
+"name": "Horton, Kan.",
+"p": [
+-95.533331,
+39.65762
+]
+},
+"RI_MERCIER_KS": {
+"name": "Mercier, Kan.",
+"p": [
+-95.606295,
+39.709691
+]
+},
+"RI_POWHATTAN_KS": {
+"name": "Powhattan, Kan.",
+"p": [
+-95.635176,
+39.765346
+]
+},
+"RI_FAIRVIEW_KS": {
+"name": "Fairview, Kan.",
+"p": [
+-95.732795,
+39.841209
+]
+},
+"RI_SABETHA_KS": {
+"name": "Sabetha, Kan.",
+"p": [
+-95.803647,
+39.895036
+]
+},
+"RI_BERWICK_KS": {
+"name": "Berwick, Kan.",
+"p": [
+-95.844329,
+39.933232
+]
+},
+"RI_BERN_KS": {
+"name": "Bern, Kan.",
+"p": [
+-95.971054,
+39.961797
+]
+},
+"RI_DU_BOIS_NE": {
+"name": "Du Bois, Nebr.",
+"p": [
+-96.052371,
+40.036763
+]
+},
+"RI_PAWNEE_NE": {
+"name": "Pawnee, Nebr.",
+"p": [
+-96.156245,
+40.112825
+]
+},
+"RI_STEINAUER_NE": {
+"name": "Steinauer, Nebr.",
+"p": [
+-96.2332,
+40.204654
+]
+},
+"RI_MAYBERRY_NE": {
+"name": "Mayberry, Nebr.",
+"p": [
+-96.312254,
+40.222274
+]
+},
+"RI_LEWISTON_NE": {
+"name": "Lewiston, Nebr.",
+"p": [
+-96.405037,
+40.241738
+]
+},
+"RI_VIRGINIA_NE": {
+"name": "Virginia, Nebr.",
+"p": [
+-96.497951,
+40.247975
+]
+},
+"RI_ROCKFORD_NE": {
+"name": "Rockford, Nebr.",
+"p": [
+-96.602313,
+40.251513
+]
+},
+"RI_BEATRICE_NE": {
+"name": "Beatrice, Nebr.",
+"p": [
+-96.748298,
+40.261179
+]
+},
+"RI_ELLIS_NE": {
+"name": "Ellis, Nebr.",
+"p": [
+-96.876094,
+40.219016
+]
+},
+"RI_HARBINE_NE": {
+"name": "Harbine, Nebr.",
+"p": [
+-96.972259,
+40.193496
+]
+},
+"RI_GLADSTONE_NE": {
+"name": "Gladstone, Nebr.",
+"p": [
+-97.306103,
+40.161411
+]
+},
+"RI_GILEAD_NE": {
+"name": "Gilead, Nebr.",
+"p": [
+-97.411516,
+40.1483
+]
+},
+"RI_HEBRON_NE": {
+"name": "Hebron, Nebr.",
+"p": [
+-97.585511,
+40.164299
+]
+},
+"RI_DESHLER_NE": {
+"name": "Deshler, Nebr.",
+"p": [
+-97.722921,
+40.139447
+]
+},
+"RI_RUSKIN_NE": {
+"name": "Ruskin, Nebr.",
+"p": [
+-97.870421,
+40.142109
+]
+},
+"RI_BUFFALO_IA": {
+"name": "Buffalo, Iowa",
+"p": [
+-90.722829,
+41.455332
+]
+},
+"RI_MONTPELIER_IA": {
+"name": "Montpelier, Iowa",
+"p": [
+-90.816356,
+41.458714
+]
+},
+"RI_FAIRPORT_IL": {
+"name": "Fairport, Ill.",
+"p": [
+-90.920906,
+41.433052
+]
+},
+"MILW_MUSCATINE_IA": {
+"name": "Muscatine, Iowa",
+"p": [
+-91.040422,
+41.422744
+]
+},
+"RI_FRUITLAND_IA": {
+"name": "Fruitland, Iowa",
+"p": [
+-91.127573,
+41.35581
+]
+},
+"RI_LETTS_IA": {
+"name": "Letts, Iowa",
+"p": [
+-91.221594,
+41.328083
+]
+},
+"RI_COLUMBUS_JUNCTION_IA": {
+"name": "Columbus Junction, Iowa",
+"p": [
+-91.360191,
+41.280353
+]
+},
+"RI_COTTER_IA": {
+"name": "Cotter, Iowa",
+"p": [
+-91.454942,
+41.290991
+]
+},
+"RI_AINSWORTH_IA": {
+"name": "Ainsworth, Iowa",
+"p": [
+-91.552195,
+41.288201
+]
+},
+"RI_SOUTH_WASHINGTON_IA": {
+"name": "South Washington, Iowa",
+"p": [
+-91.654873,
+41.251408
+]
+},
+"RI_BRIGHTON_IA": {
+"name": "Brighton, Iowa",
+"p": [
+-91.83125,
+41.152062
+]
+},
+"RI_EAST_PLEASANT_PLAIN_IA": {
+"name": "East Pleasant Plain, Iowa",
+"p": [
+-91.862597,
+41.120641
+]
+},
+"RI_PERLEE_IA": {
+"name": "Perlee, Iowa",
+"p": [
+-91.902676,
+41.077865
+]
+},
+"RI_FAIRFIELD_IA": {
+"name": "Fairfield, Iowa",
+"p": [
+-91.972151,
+41.005877
+]
+},
+"RI_LIBERTYVILLE_IA": {
+"name": "Libertyville, Iowa",
+"p": [
+-92.057926,
+40.964328
+]
+},
+"RI_COUNTY_IA": {
+"name": "County, Iowa",
+"p": [
+-92.153326,
+40.940694
+]
+},
+"RI_FLORIS_IA": {
+"name": "Floris, Iowa",
+"p": [
+-92.321151,
+40.868962
+]
+},
+"RI_BELKNAP_IA": {
+"name": "Belknap, Iowa",
+"p": [
+-92.428563,
+40.82647
+]
+},
+"RI_DRAKESVILLE_IA": {
+"name": "Drakesville, Iowa",
+"p": [
+-92.494391,
+40.811008
+]
+},
+"RI_PARIS_IA": {
+"name": "Paris, Iowa",
+"p": [
+-92.593239,
+40.78464
+]
+},
+"RI_CENTERVILLE_IA": {
+"name": "Centerville, Iowa",
+"p": [
+-92.876574,
+40.691931
+]
+},
+"RI_NUMA_IA": {
+"name": "Numa, Iowa",
+"p": [
+-93.014297,
+40.68516
+]
+},
+"RI_SEYMOUR_IA": {
+"name": "Seymour, Iowa",
+"p": [
+-93.147042,
+40.682486
+]
+},
+"RI_HARVARD_IA": {
+"name": "Harvard, Iowa",
+"p": [
+-93.283938,
+40.694529
+]
+},
+"RI_ALLERTON_IA": {
+"name": "Allerton, Iowa",
+"p": [
+-93.367376,
+40.708875
+]
+},
+"RI_CLIO_IA": {
+"name": "Clio, Iowa",
+"p": [
+-93.446873,
+40.641557
+]
+},
+"RI_LINEVILLE_IA": {
+"name": "Lineville, Iowa",
+"p": [
+-93.521407,
+40.590972
+]
+},
+"RI_MERCER_MO": {
+"name": "Mercer, Mo.",
+"p": [
+-93.531538,
+40.524894
+]
+},
+"RI_PRINCETON_MO": {
+"name": "Princeton, Mo.",
+"p": [
+-93.572564,
+40.396327
+]
+},
+"RI_MILL_GROVE_MO": {
+"name": "Mill Grove, Mo.",
+"p": [
+-93.599214,
+40.304292
+]
+},
+"RI_SPICKARDS_MO": {
+"name": "Spickards, Mo.",
+"p": [
+-93.595652,
+40.250154
+]
+},
+"RI_TINDALL_MO": {
+"name": "Tindall, Mo.",
+"p": [
+-93.609532,
+40.164103
+]
+},
+"RI_TRENTON_MO": {
+"name": "Trenton, Mo.",
+"p": [
+-93.61411,
+40.078912
+]
+},
+"RI_LOCK_SPRINGS_MO": {
+"name": "Lock Springs, Mo.",
+"p": [
+-93.799519,
+39.851451
+]
+},
+"RI_NETTLETON_MO": {
+"name": "Nettleton, Mo.",
+"p": [
+-93.880207,
+39.752588
+]
+},
+"RI_SHOAL_MO": {
+"name": "Shoal, Mo.",
+"p": [
+-93.927516,
+39.657574
+]
+},
+"RI_POLO_MO": {
+"name": "Polo, Mo.",
+"p": [
+-94.039226,
+39.549263
+]
+},
+"RI_ELMIRA_MO": {
+"name": "Elmira, Mo.",
+"p": [
+-94.149009,
+39.509809
+]
+},
+"RI_LAWSON_MO": {
+"name": "Lawson, Mo.",
+"p": [
+-94.189195,
+39.468488
+]
+},
+"MILW_EXCELSIOR_SPRINGS_MO": {
+"name": "Excelsior Springs, Mo.",
+"p": [
+-94.280561,
+39.389581
+]
+},
+"RI_MOSEBY_MO": {
+"name": "Moseby, Mo.",
+"p": [
+-94.303885,
+39.326005
+]
+},
+"RI_STOCKDALE_MO": {
+"name": "Stockdale, Mo.",
+"p": [
+-94.337646,
+39.297792
+]
+},
+"RI_LIBERTY_MO": {
+"name": "Liberty, Mo.",
+"p": [
+-94.408502,
+39.242114
+]
+},
+"RI_KANSAS_CITY_KANSAS_ROCK_ISLAND_STATION_KS": {
+"name": "Kansas City, Kansas (Rock Island Station), Kan.",
+"p": [
+-94.635491,
+39.091456
+]
+},
+"UP_LAWRENCE_KS": {
+"name": "Lawrence, Kan.",
+"p": [
+-95.23331,
+38.978404
+]
+},
+"RI_TOPEKA_KS": {
+"name": "Topeka, Kan.",
+"p": [
+-95.677112,
+39.062715
+]
+},
+"RI_WILLARD_KS": {
+"name": "Willard, Kan.",
+"p": [
+-95.939865,
+39.094528
+]
+},
+"RI_MAPLE_HILL_KS": {
+"name": "Maple Hill, Kan.",
+"p": [
+-96.026118,
+39.080582
+]
+},
+"RI_PAXICO_KS": {
+"name": "Paxico, Kan.",
+"p": [
+-96.169256,
+39.065624
+]
+},
+"RI_ALMA_KS": {
+"name": "Alma, Kan.",
+"p": [
+-96.286895,
+39.011048
+]
+},
+"RI_ALTA_VISTA_KS": {
+"name": "Alta Vista, Kan.",
+"p": [
+-96.491548,
+38.866332
+]
+},
+"RI_WHITE_CITY_KS": {
+"name": "White City, Kan.",
+"p": [
+-96.738334,
+38.79787
+]
+},
+"RI_HERINGTON_KS": {
+"name": "Herington, Kan.",
+"p": [
+-96.949655,
+38.669547
+]
+},
+"RI_RAMONA_KS": {
+"name": "Ramona, Kan.",
+"p": [
+-97.061681,
+38.59525
+]
+},
+"RI_TAMPA_KS": {
+"name": "Tampa, Kan.",
+"p": [
+-97.153303,
+38.545677
+]
+},
+"RI_DURHAM_KS": {
+"name": "Durham, Kan.",
+"p": [
+-97.22672,
+38.483709
+]
+},
+"RI_CANTON_KS": {
+"name": "Canton, Kan.",
+"p": [
+-97.43042,
+38.388858
+]
+},
+"RI_GALVA_KS": {
+"name": "Galva, Kan.",
+"p": [
+-97.538131,
+38.384405
+]
+},
+"RI_MCPHERSON_KS": {
+"name": "McPherson, Kan.",
+"p": [
+-97.651613,
+38.363121
+]
+},
+"RI_GROVELAND_KS": {
+"name": "Groveland, Kan.",
+"p": [
+-97.720539,
+38.302123
+]
+},
+"RI_INMAN_KS": {
+"name": "Inman, Kan.",
+"p": [
+-97.776504,
+38.233201
+]
+},
+"RI_MEDORA_KS": {
+"name": "Medora, Kan.",
+"p": [
+-97.834247,
+38.161116
+]
+},
+"RI_HUTCHINSON_KS": {
+"name": "Hutchinson, Kan.",
+"p": [
+-97.924494,
+38.047322
+]
+},
+"RI_PARTRIDGE_KS": {
+"name": "Partridge, Kan.",
+"p": [
+-98.081374,
+37.970694
+]
+},
+"RI_ARLINGTON_KS": {
+"name": "Arlington, Kan.",
+"p": [
+-98.175822,
+37.898561
+]
+},
+"RI_LANGDON_KS": {
+"name": "Langdon, Kan.",
+"p": [
+-98.314443,
+37.855125
+]
+},
+"RI_TURON_KS": {
+"name": "Turon, Kan.",
+"p": [
+-98.431812,
+37.810315
+]
+},
+"RI_PRESTON_KS": {
+"name": "Preston, Kan.",
+"p": [
+-98.565536,
+37.756272
+]
+},
+"RI_PRATT_KS": {
+"name": "Pratt, Kan.",
+"p": [
+-98.743563,
+37.650027
+]
+},
+"RI_CULLISON_KS": {
+"name": "Cullison, Kan.",
+"p": [
+-98.901153,
+37.633445
+]
+},
+"RI_WELLSFORD_KS": {
+"name": "Wellsford, Kan.",
+"p": [
+-99.024465,
+37.620228
+]
+},
+"RI_GREENSBURG_KS": {
+"name": "Greensburg, Kan.",
+"p": [
+-99.292436,
+37.609412
+]
+},
+"RI_MULLINVILLE_KS": {
+"name": "Mullinville, Kan.",
+"p": [
+-99.475243,
+37.582701
+]
+},
+"RI_BUCKLIN_KS": {
+"name": "Bucklin, Kan.",
+"p": [
+-99.637508,
+37.551463
+]
+},
+"RI_KINGSDOWN_KS": {
+"name": "Kingsdown, Kan.",
+"p": [
+-99.778625,
+37.51958
+]
+},
+"RI_BLOOM_KS": {
+"name": "Bloom, Kan.",
+"p": [
+-99.899988,
+37.487023
+]
+},
+"RI_MINNEOLA_KS": {
+"name": "Minneola, Kan.",
+"p": [
+-100.015837,
+37.44458
+]
+},
+"RI_FOWLER_KS": {
+"name": "Fowler, Kan.",
+"p": [
+-100.191317,
+37.379607
+]
+},
+"RI_MEADE_KS": {
+"name": "Meade, Kan.",
+"p": [
+-100.340466,
+37.292653
+]
+},
+"RI_PLAINS_KS": {
+"name": "Plains, Kan.",
+"p": [
+-100.591141,
+37.25785
+]
+},
+"RI_KISMET_KS": {
+"name": "Kismet, Kan.",
+"p": [
+-100.700401,
+37.204565
+]
+},
+"RI_LIBERAL_KS": {
+"name": "Liberal, Kan.",
+"p": [
+-100.920924,
+37.03823
+]
+},
+"RI_TYRONE_OK": {
+"name": "Tyrone, Okla.",
+"p": [
+-101.067206,
+36.955228
+]
+},
+"RI_HOOKER_OK": {
+"name": "Hooker, Okla.",
+"p": [
+-101.212156,
+36.858073
+]
+},
+"RI_OPTIMA_OK": {
+"name": "Optima, Okla.",
+"p": [
+-101.365767,
+36.754432
+]
+},
+"RI_GUYMON_OK": {
+"name": "Guymon, Okla.",
+"p": [
+-101.47934,
+36.681817
+]
+},
+"RI_GOODWELL_OK": {
+"name": "Goodwell, Okla.",
+"p": [
+-101.632325,
+36.59085
+]
+},
+"RI_TEXHOMA_OK": {
+"name": "Texhoma, Okla.",
+"p": [
+-101.78237,
+36.503568
+]
+},
+"RI_STEVENS_TX": {
+"name": "Stevens, Tex.",
+"p": [
+-101.92603,
+36.419439
+]
+},
+"RI_STRATFORD_TX": {
+"name": "Stratford, Tex.",
+"p": [
+-102.070578,
+36.334186
+]
+},
+"RI_CHAMBERLIN_TX": {
+"name": "Chamberlin, Tex.",
+"p": [
+-102.391129,
+36.144627
+]
+},
+"RI_DALHART_TX": {
+"name": "Dalhart, Tex.",
+"p": [
+-102.522533,
+36.066147
+]
+},
+"RI_MIDDLEWATER_TX": {
+"name": "Middlewater, Tex.",
+"p": [
+-102.793548,
+35.843313
+]
+},
+"RI_ROMERO_NM": {
+"name": "Romero, N. Mex.",
+"p": [
+-102.939628,
+35.723061
+]
+},
+"RI_NARAVISA_NM": {
+"name": "Naravisa, N. Mex.",
+"p": [
+-103.098457,
+35.610703
+]
+},
+"RI_LOGAN_NM": {
+"name": "Logan, N. Mex.",
+"p": [
+-103.409581,
+35.364852
+]
+},
+"SP_TUCUMCARI_NM": {
+"name": "Tucumcari, N. Mex.",
+"p": [
+-103.726322,
+35.180807
+]
+},
+"RI_PUTNAM_IL": {
+"name": "Putnam, Ill.",
+"p": [
+-89.39891,
+41.189678
+]
+},
+"RI_HENRY_IL": {
+"name": "Henry, Ill.",
+"p": [
+-89.363156,
+41.114047
+]
+},
+"RI_SPARLAND_IL": {
+"name": "Sparland, Ill.",
+"p": [
+-89.431223,
+41.045371
+]
+},
+"RI_CHILLICOTHE_IL": {
+"name": "Chillicothe, Ill.",
+"p": [
+-89.484636,
+40.92206
+]
+},
+"RI_MOSSVILLE_IL": {
+"name": "Mossville, Ill.",
+"p": [
+-89.564243,
+40.820909
+]
+},
+"RI_PEORIA_IL": {
+"name": "Peoria, Ill.",
+"p": [
+-89.592083,
+40.687009
+]
+},
+"RI_CEDAR_RAPIDS_UNION_STATION_IA": {
+"name": "Cedar Rapids (Union Station), Iowa",
+"p": [
+-91.663655,
+41.977274
+]
+},
+"RI_LINN_IA": {
+"name": "Linn, Iowa",
+"p": [
+-91.719931,
+42.018385
+]
+},
+"RI_TODDVILLE_IA": {
+"name": "Toddville, Iowa",
+"p": [
+-91.716586,
+42.097906
+]
+},
+"RI_CENTER_POINT_IA": {
+"name": "Center Point, Iowa",
+"p": [
+-91.780551,
+42.19269
+]
+},
+"RI_WALKER_IA": {
+"name": "Walker, Iowa",
+"p": [
+-91.782162,
+42.286144
+]
+},
+"RI_ROWLEY_IA": {
+"name": "Rowley, Iowa",
+"p": [
+-91.844444,
+42.369471
+]
+},
+"RI_INDEPENDENCE_IA": {
+"name": "Independence, Iowa",
+"p": [
+-91.904641,
+42.470069
+]
+},
+"RI_HAZLETON_IA": {
+"name": "Hazleton, Iowa",
+"p": [
+-91.905117,
+42.62014
+]
+},
+"RI_OELWEIN_IA": {
+"name": "Oelwein, Iowa",
+"p": [
+-91.91016,
+42.680434
+]
+},
+"RI_MAYNARD_IA": {
+"name": "Maynard, Iowa",
+"p": [
+-91.882327,
+42.774914
+]
+},
+"RI_RANDALIA_IA": {
+"name": "Randalia, Iowa",
+"p": [
+-91.884425,
+42.862934
+]
+},
+"RI_DONNAN_IA": {
+"name": "Donnan, Iowa",
+"p": [
+-91.877386,
+42.896578
+]
+},
+"RI_WEST_UNION_IA": {
+"name": "West Union, Iowa",
+"p": [
+-91.809141,
+42.954716
+]
+},
+"RI_BRAINARD_IA": {
+"name": "Brainard, Iowa",
+"p": [
+-91.705407,
+42.930408
+]
+},
+"RI_ELGIN_IA": {
+"name": "Elgin, Iowa",
+"p": [
+-91.640969,
+42.957293
+]
+},
+"RI_CLERMONT_IA": {
+"name": "Clermont, Iowa",
+"p": [
+-91.652161,
+43.003345
+]
+},
+"RI_POSTVILLE_JUNCTION_IA": {
+"name": "Postville Junction, Iowa",
+"p": [
+-91.62908,
+43.078187
+]
+},
+"RI_CASTALIA_IA": {
+"name": "Castalia, Iowa",
+"p": [
+-91.678526,
+43.112482
+]
+},
+"RI_OSSIAN_IA": {
+"name": "Ossian, Iowa",
+"p": [
+-91.765239,
+43.146605
+]
+},
+"RI_NORDNESS_IA": {
+"name": "Nordness, Iowa",
+"p": [
+-91.776674,
+43.225214
+]
+},
+"RI_DECORAH_IA": {
+"name": "Decorah, Iowa",
+"p": [
+-91.785629,
+43.295723
+]
+},
+"RI_POSTVILLE_IA": {
+"name": "Postville, Iowa",
+"p": [
+-91.567352,
+43.087453
+]
+},
+"RI_HICKORY_CREEK_MO": {
+"name": "Hickory Creek, Mo.",
+"p": [
+-93.669431,
+40.00009
+]
+},
+"RI_JAMESPORT_MO": {
+"name": "Jamesport, Mo.",
+"p": [
+-93.800955,
+39.973842
+]
+},
+"RI_GALLATIN_MO": {
+"name": "Gallatin, Mo.",
+"p": [
+-93.965958,
+39.920618
+]
+},
+"RI_ALTAMONT_MO": {
+"name": "Altamont, Mo.",
+"p": [
+-94.103948,
+39.892043
+]
+},
+"RI_WEATHERBY_MO": {
+"name": "Weatherby, Mo.",
+"p": [
+-94.246277,
+39.908263
+]
+},
+"RI_MAYSVILLE_MO": {
+"name": "Maysville, Mo.",
+"p": [
+-94.376859,
+39.877303
+]
+},
+"RI_AMITY_MO": {
+"name": "Amity, Mo.",
+"p": [
+-94.445676,
+39.872373
+]
+},
+"RI_CLARKSDALE_MO": {
+"name": "Clarksdale, Mo.",
+"p": [
+-94.553555,
+39.807889
+]
+},
+"ATSF_ST_JOSEPH_MO": {
+"name": "St. Joseph, Mo.",
+"p": [
+-94.8521,
+39.7588
+]
+},
+"RI_KENMOOR_MO": {
+"name": "Kenmoor, Mo.",
+"p": [
+-94.929237,
+39.656101
+]
+},
+"RI_RUSHVILLE_MO": {
+"name": "Rushville, Mo.",
+"p": [
+-95.023563,
+39.600323
+]
+},
+"ATSF_ATCHISON_U_D_KS": {
+"name": "Atchison, Kan.",
+"p": [
+-95.121443,
+39.560249
+]
+},
+"RI_HILLS_IA": {
+"name": "Hills, Iowa",
+"p": [
+-91.536624,
+41.554535
+]
+},
+"RI_RIVERSIDE_IA": {
+"name": "Riverside, Iowa",
+"p": [
+-91.581344,
+41.478809
+]
+},
+"RI_KALONA_IA": {
+"name": "Kalona, Iowa",
+"p": [
+-91.705492,
+41.48191
+]
+},
+"RI_WELLMAN_IA": {
+"name": "Wellman, Iowa",
+"p": [
+-91.837533,
+41.463308
+]
+},
+"RI_NIRA_IA": {
+"name": "Nira, Iowa",
+"p": [
+-91.929999,
+41.452377
+]
+},
+"RI_KINROSS_IA": {
+"name": "Kinross, Iowa",
+"p": [
+-91.984703,
+41.456716
+]
+},
+"RI_SOUTH_ENGLISH_IA": {
+"name": "South English, Iowa",
+"p": [
+-92.075155,
+41.449113
+]
+},
+"RI_WEBSTER_IA": {
+"name": "Webster, Iowa",
+"p": [
+-92.166291,
+41.440818
+]
+},
+"RI_KESWICK_IA": {
+"name": "Keswick, Iowa",
+"p": [
+-92.237774,
+41.452965
+]
+},
+"RI_THORNBURG_IA": {
+"name": "Thornburg, Iowa",
+"p": [
+-92.328255,
+41.45854
+]
+},
+"RI_WHAT_CHEER_IA": {
+"name": "What Cheer, Iowa",
+"p": [
+-92.355543,
+41.40013
+]
+},
+"RI_GIBSON_IA": {
+"name": "Gibson, Iowa",
+"p": [
+-92.379308,
+41.476995
+]
+},
+"RI_BARNES_CITY_IA": {
+"name": "Barnes City, Iowa",
+"p": [
+-92.464356,
+41.509155
+]
+},
+"RI_MONTEZUMA_IA": {
+"name": "Montezuma, Iowa",
+"p": [
+-92.522391,
+41.583795
+]
+},
+"RI_MANLY_IA": {
+"name": "Manly, Iowa",
+"p": [
+-93.20358,
+43.286831
+]
+},
+"RI_MASON_CITY_IA": {
+"name": "Mason City, Iowa",
+"p": [
+-93.210566,
+43.153337
+]
+},
+"RI_SHEFFIELD_IA": {
+"name": "Sheffield, Iowa",
+"p": [
+-93.231567,
+42.893642
+]
+},
+"RI_HAMPTON_IA": {
+"name": "Hampton, Iowa",
+"p": [
+-93.221006,
+42.734857
+]
+},
+"RI_BRADFORD_IA": {
+"name": "Bradford, Iowa",
+"p": [
+-93.244099,
+42.627137
+]
+},
+"RI_IOWA_FALLS_IA": {
+"name": "Iowa Falls, Iowa",
+"p": [
+-93.262043,
+42.515473
+]
+},
+"RI_BUCKEYE_IA": {
+"name": "Buckeye, Iowa",
+"p": [
+-93.375573,
+42.409768
+]
+},
+"RI_GARDEN_CITY_IA": {
+"name": "Garden City, Iowa",
+"p": [
+-93.395475,
+42.243803
+]
+},
+"RI_MCCALLSBURG_IA": {
+"name": "McCallsburg, Iowa",
+"p": [
+-93.39563,
+42.157767
+]
+},
+"RI_FERNALD_IA": {
+"name": "Fernald, Iowa",
+"p": [
+-93.395956,
+42.072476
+]
+},
+"RI_NEVADA_IA": {
+"name": "Nevada, Iowa",
+"p": [
+-93.436525,
+42.016188
+]
+},
+"RI_SHIPLEY_IA": {
+"name": "Shipley, Iowa",
+"p": [
+-93.498781,
+41.985515
+]
+},
+"RI_CAMBRIDGE_IA": {
+"name": "Cambridge, Iowa",
+"p": [
+-93.525269,
+41.899312
+]
+},
+"RI_ELKHART_IA": {
+"name": "Elkhart, Iowa",
+"p": [
+-93.526542,
+41.791155
+]
+},
+"RI_ENTERPRISE_IA": {
+"name": "Enterprise, Iowa",
+"p": [
+-93.529962,
+41.733484
+]
+},
+"RI_CARLISLE_IA": {
+"name": "Carlisle, Iowa",
+"p": [
+-93.483038,
+41.501173
+]
+},
+"RI_HARTFORD_IA": {
+"name": "Hartford, Iowa",
+"p": [
+-93.41073,
+41.46297
+]
+},
+"RI_BEECH_IA": {
+"name": "Beech, Iowa",
+"p": [
+-93.339343,
+41.365154
+]
+},
+"RI_MELCHER_IA": {
+"name": "Melcher, Iowa",
+"p": [
+-93.237857,
+41.220274
+]
+},
+"RI_WILLIAMSON_IA": {
+"name": "Williamson, Iowa",
+"p": [
+-93.256725,
+41.082191
+]
+},
+"RI_CHARITON_IA": {
+"name": "Chariton, Iowa",
+"p": [
+-93.300972,
+41.013921
+]
+},
+"RI_MILLERTON_IA": {
+"name": "Millerton, Iowa",
+"p": [
+-93.312705,
+40.842714
+]
+},
+"RI_CORYDON_IA": {
+"name": "Corydon, Iowa",
+"p": [
+-93.321847,
+40.763608
+]
+},
+"RI_VOLLAND_KS": {
+"name": "Volland, Kan.",
+"p": [
+-96.403061,
+38.944012
+]
+},
+"RI_DWIGHT_KS": {
+"name": "Dwight, Kan.",
+"p": [
+-96.591356,
+38.84486
+]
+},
+"RI_LATIMER_KS": {
+"name": "Latimer, Kan.",
+"p": [
+-96.852812,
+38.73331
+]
+},
+"RI_LOST_SPRINGS_KS": {
+"name": "Lost Springs, Kan.",
+"p": [
+-96.962508,
+38.568252
+]
+},
+"RI_LINCOLNVILLE_KS": {
+"name": "Lincolnville, Kan.",
+"p": [
+-96.962836,
+38.496031
+]
+},
+"RI_MARION_KS": {
+"name": "Marion, Kan.",
+"p": [
+-97.025281,
+38.348636
+]
+},
+"RI_AULNE_KS": {
+"name": "Aulne, Kan.",
+"p": [
+-97.074566,
+38.276872
+]
+},
+"RI_PEABODY_KS": {
+"name": "Peabody, Kan.",
+"p": [
+-97.11073,
+38.169592
+]
+},
+"RI_ELBING_KS": {
+"name": "Elbing, Kan.",
+"p": [
+-97.125385,
+38.050618
+]
+},
+"RI_WHITEWATER_KS": {
+"name": "Whitewater, Kan.",
+"p": [
+-97.150595,
+37.965836
+]
+},
+"RI_FURLEY_KS": {
+"name": "Furley, Kan.",
+"p": [
+-97.213636,
+37.880528
+]
+},
+"RI_KECHI_KS": {
+"name": "Kechi, Kan.",
+"p": [
+-97.27681,
+37.794831
+]
+},
+"RI_WICHITA_KS": {
+"name": "Wichita, Kan.",
+"p": [
+-97.328837,
+37.686191
+]
+},
+"RI_HAYSVILLE_KS": {
+"name": "Haysville, Kan.",
+"p": [
+-97.351496,
+37.564785
+]
+},
+"RI_PECK_KS": {
+"name": "Peck, Kan.",
+"p": [
+-97.373655,
+37.479978
+]
+},
+"RI_RIVERDALE_KS": {
+"name": "Riverdale, Kan.",
+"p": [
+-97.391622,
+37.38012
+]
+},
+"RI_WELLINGTON_KS": {
+"name": "Wellington, Kan.",
+"p": [
+-97.405092,
+37.265294
+]
+},
+"RI_CORBIN_KS": {
+"name": "Corbin, Kan.",
+"p": [
+-97.548229,
+37.12109
+]
+},
+"RI_CALDWELL_KS": {
+"name": "Caldwell, Kan.",
+"p": [
+-97.603778,
+37.031575
+]
+},
+"RI_RENFROW_KS": {
+"name": "Renfrow, Kan.",
+"p": [
+-97.651222,
+36.927211
+]
+},
+"RI_MEDFORD_OK": {
+"name": "Medford, Okla.",
+"p": [
+-97.736087,
+36.800977
+]
+},
+"RI_JEFFERSON_OK": {
+"name": "Jefferson, Okla.",
+"p": [
+-97.786713,
+36.724498
+]
+},
+"RI_POND_CREEK_OK": {
+"name": "Pond Creek, Okla.",
+"p": [
+-97.802809,
+36.668946
+]
+},
+"RI_KREMLIN_OK": {
+"name": "Kremlin, Okla.",
+"p": [
+-97.83027,
+36.561869
+]
+},
+"RI_ENID_OK": {
+"name": "Enid, Okla.",
+"p": [
+-97.873805,
+36.400321
+]
+},
+"RI_WAUKOMIS_OK": {
+"name": "Waukomis, Okla.",
+"p": [
+-97.895581,
+36.279313
+]
+},
+"RI_BISON_OK": {
+"name": "Bison, Okla.",
+"p": [
+-97.888627,
+36.194077
+]
+},
+"RI_HENNESSEY_OK": {
+"name": "Hennessey, Okla.",
+"p": [
+-97.900681,
+36.109328
+]
+},
+"RI_DOVER_OK": {
+"name": "Dover, Okla.",
+"p": [
+-97.91443,
+35.963257
+]
+},
+"RI_KINGFISHER_OK": {
+"name": "Kingfisher, Okla.",
+"p": [
+-97.928372,
+35.861768
+]
+},
+"RI_OKARCHE_OK": {
+"name": "Okarche, Okla.",
+"p": [
+-97.973162,
+35.72505
+]
+},
+"RI_EL_RENO_OK": {
+"name": "El Reno, Okla.",
+"p": [
+-97.958364,
+35.529846
+]
+},
+"RI_UNION_CITY_OK": {
+"name": "Union City, Okla.",
+"p": [
+-97.938604,
+35.392241
+]
+},
+"RI_MINCO_OK": {
+"name": "Minco, Okla.",
+"p": [
+-97.94126,
+35.312073
+]
+},
+"RI_POCASSET_OK": {
+"name": "Pocasset, Okla.",
+"p": [
+-97.951043,
+35.1948
+]
+},
+"RI_CHICKASHA_OK": {
+"name": "Chickasha, Okla.",
+"p": [
+-97.932308,
+35.052676
+]
+},
+"RI_NINNEKAH_OK": {
+"name": "Ninnekah, Okla.",
+"p": [
+-97.928895,
+34.949354
+]
+},
+"RI_RUSH_SPRINGS_OK": {
+"name": "Rush Springs, Okla.",
+"p": [
+-97.952521,
+34.783537
+]
+},
+"RI_MARLOW_OK": {
+"name": "Marlow, Okla.",
+"p": [
+-97.954113,
+34.64835
+]
+},
+"RI_DUNCAN_OK": {
+"name": "Duncan, Okla.",
+"p": [
+-97.954609,
+34.501694
+]
+},
+"RI_COMANCHE_OK": {
+"name": "Comanche, Okla.",
+"p": [
+-97.960675,
+34.368079
+]
+},
+"RI_ADDINGTON_OK": {
+"name": "Addington, Okla.",
+"p": [
+-97.972004,
+34.244138
+]
+},
+"RI_WAURIKA_OK": {
+"name": "Waurika, Okla.",
+"p": [
+-98.000289,
+34.166088
+]
+},
+"RI_RYAN_OK": {
+"name": "Ryan, Okla.",
+"p": [
+-97.96509,
+34.016269
+]
+},
+"RI_TERRAL_OK": {
+"name": "Terral, Okla.",
+"p": [
+-97.941629,
+33.904941
+]
+},
+"RI_RINGGOLD_TX": {
+"name": "Ringgold, Tex.",
+"p": [
+-97.948924,
+33.832662
+]
+},
+"RI_STONEBURG_TX": {
+"name": "Stoneburg, Tex.",
+"p": [
+-97.901611,
+33.664985
+]
+},
+"RI_BOWIE_TX": {
+"name": "Bowie, Tex.",
+"p": [
+-97.855886,
+33.556216
+]
+},
+"RI_PARK_SPRINGS_TX": {
+"name": "Park Springs, Tex.",
+"p": [
+-97.818614,
+33.408605
+]
+},
+"RI_CHICO_TX": {
+"name": "Chico, Tex.",
+"p": [
+-97.803263,
+33.294687
+]
+},
+"RI_BRIDGEPORT_TX": {
+"name": "Bridgeport, Tex.",
+"p": [
+-97.762671,
+33.20908
+]
+},
+"RI_PARADISE_TX": {
+"name": "Paradise, Tex.",
+"p": [
+-97.686884,
+33.152562
+]
+},
+"RI_BOYD_TX": {
+"name": "Boyd, Tex.",
+"p": [
+-97.564266,
+33.080672
+]
+},
+"RI_NEWARK_TX": {
+"name": "Newark, Tex.",
+"p": [
+-97.483403,
+33.001722
+]
+},
+"RI_HICKS_TX": {
+"name": "Hicks, Tex.",
+"p": [
+-97.41498,
+32.932166
+]
+},
+"RI_SAGINAW_TX": {
+"name": "Saginaw, Tex.",
+"p": [
+-97.363147,
+32.860052
+]
+},
+"SP_FORT_WORTH_UNION_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.32379,
+32.74945
+]
+},
+"RI_IRVING_TX": {
+"name": "Irving, Tex.",
+"p": [
+-96.949265,
+32.814981
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.808996,
+32.775509
+]
+},
+"CP_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.262425,
+44.980053
+]
+},
+"CP_ST_PAUL": {
+"name": "St. Paul, Minn.",
+"p": [
+-93.084987,
+44.947035
+]
+},
+"RI_ROSEMOUNT_MN": {
+"name": "Rosemount, Minn.",
+"p": [
+-93.122993,
+44.738755
+]
+},
+"MILW_FARMINGTON_MN": {
+"name": "Farmington, Minn.",
+"p": [
+-93.149397,
+44.62996
+]
+},
+"RI_CASTLE_ROCK_MN": {
+"name": "Castle Rock, Minn.",
+"p": [
+-93.152835,
+44.538597
+]
+},
+"MILW_NORTHFIELD_MN": {
+"name": "Northfield, Minn.",
+"p": [
+-93.167976,
+44.454574
+]
+},
+"RI_FARIBAULT_MN": {
+"name": "Faribault, Minn.",
+"p": [
+-93.265359,
+44.294882
+]
+},
+"RI_MEDFORD_MN": {
+"name": "Medford, Minn.",
+"p": [
+-93.241217,
+44.170663
+]
+},
+"RI_OWATONNA_MN": {
+"name": "Owatonna, Minn.",
+"p": [
+-93.231032,
+44.083338
+]
+},
+"RI_ELLENDALE_MN": {
+"name": "Ellendale, Minn.",
+"p": [
+-93.299377,
+43.87271
+]
+},
+"RI_CLARKS_GROVE_MN": {
+"name": "Clarks Grove, Minn.",
+"p": [
+-93.331202,
+43.764527
+]
+},
+"RI_ALBERT_LEA_MN": {
+"name": "Albert Lea, Minn.",
+"p": [
+-93.370086,
+43.641934
+]
+},
+"RI_GORDON_IA": {
+"name": "Gordon, Iowa",
+"p": [
+-93.250603,
+43.507778
+]
+},
+"RI_NORTHWOOD_IA": {
+"name": "Northwood, Iowa",
+"p": [
+-93.211428,
+43.444631
+]
+},
+"RI_KENSETT_IA": {
+"name": "Kensett, Iowa",
+"p": [
+-93.206952,
+43.353967
+]
+},
+"RI_PLYMOUTH_JUNCTION_IA": {
+"name": "Plymouth Junction, Iowa",
+"p": [
+-93.128716,
+43.230002
+]
+},
+"RI_ROCK_FALLS_IA": {
+"name": "Rock Falls, Iowa",
+"p": [
+-93.080977,
+43.200869
+]
+},
+"RI_NORA_SPRINGS_IA": {
+"name": "Nora Springs, Iowa",
+"p": [
+-93.008305,
+43.136771
+]
+},
+"RI_ROCKFORD_IA": {
+"name": "Rockford, Iowa",
+"p": [
+-92.953589,
+43.051671
+]
+},
+"RI_MARBLE_ROCK_IA": {
+"name": "Marble Rock, Iowa",
+"p": [
+-92.862844,
+42.964353
+]
+},
+"RI_GREENE_IA": {
+"name": "Greene, Iowa",
+"p": [
+-92.801227,
+42.897148
+]
+},
+"RI_CLARKSVILLE_IA": {
+"name": "Clarksville, Iowa",
+"p": [
+-92.675524,
+42.785057
+]
+},
+"RI_SHELL_ROCK_IA": {
+"name": "Shell Rock, Iowa",
+"p": [
+-92.586645,
+42.705608
+]
+},
+"RI_WAVERLY_JUNCTION_IA": {
+"name": "Waverly Junction, Iowa",
+"p": [
+-92.526837,
+42.664585
+]
+},
+"RI_CEDAR_FALLS_IA": {
+"name": "Cedar Falls, Iowa",
+"p": [
+-92.439976,
+42.530572
+]
+},
+"RI_WATERLOO_IA": {
+"name": "Waterloo, Iowa",
+"p": [
+-92.341286,
+42.493344
+]
+},
+"RI_WASHBURN_IA": {
+"name": "Washburn, Iowa",
+"p": [
+-92.265338,
+42.411969
+]
+},
+"RI_LA_PORTE_CITY_IA": {
+"name": "La Porte City, Iowa",
+"p": [
+-92.18975,
+42.317228
+]
+},
+"RI_MOUNT_AUBURN_IA": {
+"name": "Mount Auburn, Iowa",
+"p": [
+-92.095438,
+42.259834
+]
+},
+"RI_VINTON_IA": {
+"name": "Vinton, Iowa",
+"p": [
+-92.025804,
+42.164656
+]
+},
+"RI_SHELLSBURG_IA": {
+"name": "Shellsburg, Iowa",
+"p": [
+-91.870793,
+42.092297
+]
+},
+"RI_PALO_IA": {
+"name": "Palo, Iowa",
+"p": [
+-91.802449,
+42.063643
+]
+},
+"RI_ELY_IA": {
+"name": "Ely, Iowa",
+"p": [
+-91.58427,
+41.873939
+]
+},
+"RI_SOLON_IA": {
+"name": "Solon, Iowa",
+"p": [
+-91.499642,
+41.804225
+]
+},
+"RI_MORSE_IA": {
+"name": "Morse, Iowa",
+"p": [
+-91.43792,
+41.753096
+]
+},
+"RI_OASIS_IA": {
+"name": "Oasis, Iowa",
+"p": [
+-91.388878,
+41.707358
+]
+},
+"RI_WEST_BRANCH_IA": {
+"name": "West Branch, Iowa",
+"p": [
+-91.342691,
+41.67251
+]
+},
+"RI_CENTERDALE_IA": {
+"name": "Centerdale, Iowa",
+"p": [
+-91.306971,
+41.64108
+]
+},
+"RI_NICHOLS_IA": {
+"name": "Nichols, Iowa",
+"p": [
+-91.309358,
+41.481892
+]
+},
+"RI_CONE_IA": {
+"name": "Cone, Iowa",
+"p": [
+-91.34986,
+41.382582
+]
+},
+"RI_WAPELLO_IA": {
+"name": "Wapello, Iowa",
+"p": [
+-91.195764,
+41.180194
+]
+},
+"RI_MORNING_SUN_IA": {
+"name": "Morning Sun, Iowa",
+"p": [
+-91.243022,
+41.096021
+]
+},
+"RI_MEDIAPOLIS_IA": {
+"name": "Mediapolis, Iowa",
+"p": [
+-91.165054,
+41.007586
+]
+},
+"RI_SPERRY_IA": {
+"name": "Sperry, Iowa",
+"p": [
+-91.155121,
+40.958008
+]
+},
+"RI_BURLINGTON_IA": {
+"name": "Burlington, Iowa",
+"p": [
+-91.100458,
+40.806625
+]
+},
+"RI_GARRISON_IA": {
+"name": "Garrison, Iowa",
+"p": [
+-92.146399,
+42.143342
+]
+},
+"RI_DYSART_IA": {
+"name": "Dysart, Iowa",
+"p": [
+-92.306679,
+42.172489
+]
+},
+"RI_TRAER_IA": {
+"name": "Traer, Iowa",
+"p": [
+-92.46537,
+42.192251
+]
+},
+"RI_DINSDALE_IA": {
+"name": "Dinsdale, Iowa",
+"p": [
+-92.547199,
+42.258817
+]
+},
+"RI_REINBECK_IA": {
+"name": "Reinbeck, Iowa",
+"p": [
+-92.59811,
+42.32598
+]
+},
+"RI_MORRISON_IA": {
+"name": "Morrison, Iowa",
+"p": [
+-92.671231,
+42.343891
+]
+},
+"RI_GRUNDY_CENTER_IA": {
+"name": "Grundy Center, Iowa",
+"p": [
+-92.766367,
+42.366852
+]
+},
+"RI_HOLLAND_IA": {
+"name": "Holland, Iowa",
+"p": [
+-92.798809,
+42.397049
+]
+},
+"RI_WELLSBURG_IA": {
+"name": "Wellsburg, Iowa",
+"p": [
+-92.930951,
+42.438771
+]
+},
+"RI_CLEVES_IA": {
+"name": "Cleves, Iowa",
+"p": [
+-93.049055,
+42.473696
+]
+},
+"RI_ABBOTT_CROSSING_IA": {
+"name": "Abbott Crossing, Iowa",
+"p": [
+-93.073979,
+42.495029
+]
+},
+"RI_ROBERTSON_IA": {
+"name": "Robertson, Iowa",
+"p": [
+-93.132774,
+42.507043
+]
+},
+"RI_BURDETTE_IA": {
+"name": "Burdette, Iowa",
+"p": [
+-93.34166,
+42.567709
+]
+},
+"RI_POPEJOY_IA": {
+"name": "Popejoy, Iowa",
+"p": [
+-93.415764,
+42.587579
+]
+},
+"RI_DOWS_IA": {
+"name": "Dows, Iowa",
+"p": [
+-93.495294,
+42.648917
+]
+},
+"RI_GALT_IA": {
+"name": "Galt, Iowa",
+"p": [
+-93.601054,
+42.689905
+]
+},
+"RI_CLARION_IA": {
+"name": "Clarion, Iowa",
+"p": [
+-93.733385,
+42.729741
+]
+},
+"RI_HOLMES_IA": {
+"name": "Holmes, Iowa",
+"p": [
+-93.831517,
+42.737723
+]
+},
+"RI_GOLDFIELD_IA": {
+"name": "Goldfield, Iowa",
+"p": [
+-93.920366,
+42.738836
+]
+},
+"RI_HARDY_IA": {
+"name": "Hardy, Iowa",
+"p": [
+-94.048773,
+42.808179
+]
+},
+"RI_LIVERMORE_IA": {
+"name": "Livermore, Iowa",
+"p": [
+-94.181805,
+42.866564
+]
+},
+"RI_BODE_IA": {
+"name": "Bode, Iowa",
+"p": [
+-94.283213,
+42.868883
+]
+},
+"RI_OTTOSEN_IA": {
+"name": "Ottosen, Iowa",
+"p": [
+-94.376962,
+42.893354
+]
+},
+"RI_WEST_BEND_IA": {
+"name": "West Bend, Iowa",
+"p": [
+-94.441227,
+42.956405
+]
+},
+"RI_RODMAN_IA": {
+"name": "Rodman, Iowa",
+"p": [
+-94.523623,
+43.026708
+]
+},
+"RI_EMMETSBURG_IA": {
+"name": "Emmetsburg, Iowa",
+"p": [
+-94.675015,
+43.112921
+]
+},
+"RI_OSGOOD_IA": {
+"name": "Osgood, Iowa",
+"p": [
+-94.700826,
+43.193907
+]
+},
+"RI_GRAETTINGER_IA": {
+"name": "Graettinger, Iowa",
+"p": [
+-94.749856,
+43.238588
+]
+},
+"RI_WALLINGFORD_IA": {
+"name": "Wallingford, Iowa",
+"p": [
+-94.794314,
+43.318503
+]
+},
+"RI_ESTHERVILLE_IA": {
+"name": "Estherville, Iowa",
+"p": [
+-94.834138,
+43.395541
+]
+},
+"RI_SUPERIOR_IA": {
+"name": "Superior, Iowa",
+"p": [
+-94.942851,
+43.431816
+]
+},
+"RI_ORLEANS_IA": {
+"name": "Orleans, Iowa",
+"p": [
+-94.956442,
+43.433647
+]
+},
+"RI_SPIRIT_LAKE_IA": {
+"name": "Spirit Lake, Iowa",
+"p": [
+-95.108075,
+43.424908
+]
+},
+"RI_MONTGOMERY_IA": {
+"name": "Montgomery, Iowa",
+"p": [
+-95.199906,
+43.442229
+]
+},
+"RI_LAKE_PARK_IA": {
+"name": "Lake Park, Iowa",
+"p": [
+-95.321925,
+43.453086
+]
+},
+"RI_HARRIS_IA": {
+"name": "Harris, Iowa",
+"p": [
+-95.434114,
+43.443916
+]
+},
+"RI_OCHEYEDAN_IA": {
+"name": "Ocheyedan, Iowa",
+"p": [
+-95.533195,
+43.418786
+]
+},
+"RI_LITTLE_ROCK_IA": {
+"name": "Little Rock, Iowa",
+"p": [
+-95.885438,
+43.446069
+]
+},
+"RI_ELLSWORTH_MN": {
+"name": "Ellsworth, Minn.",
+"p": [
+-96.026052,
+43.520539
+]
+},
+"RI_ROCK_RAPIDS_IA": {
+"name": "Rock Rapids, Iowa",
+"p": [
+-96.174999,
+43.433951
+]
+},
+"RI_LESTER_IA": {
+"name": "Lester, Iowa",
+"p": [
+-96.338146,
+43.434851
+]
+},
+"RI_LARCHWOOD_IA": {
+"name": "Larchwood, Iowa",
+"p": [
+-96.434153,
+43.451583
+]
+},
+"RI_GRANITE_SD": {
+"name": "Granite, S. Dak.",
+"p": [
+-96.556362,
+43.468897
+]
+},
+"RI_SHINDLER_SD": {
+"name": "Shindler, S. Dak.",
+"p": [
+-96.648643,
+43.474918
+]
+},
+"RI_SIOUX_FALLS_SD": {
+"name": "Sioux Falls, S. Dak.",
+"p": [
+-96.721515,
+43.544282
+]
+},
+"RI_ROUND_LAKE_MN": {
+"name": "Round Lake, Minn.",
+"p": [
+-95.463518,
+43.539116
+]
+},
+"RI_WORTHINGTON_MN": {
+"name": "Worthington, Minn.",
+"p": [
+-95.600253,
+43.619209
+]
+},
+"RI_READING_MN": {
+"name": "Reading, Minn.",
+"p": [
+-95.712004,
+43.704272
+]
+},
+"RI_WILMONT_MN": {
+"name": "Wilmont, Minn.",
+"p": [
+-95.834848,
+43.768607
+]
+},
+"RI_LISMORE_MN": {
+"name": "Lismore, Minn.",
+"p": [
+-95.961842,
+43.747332
+]
+},
+"RI_KENNETH_MN": {
+"name": "Kenneth, Minn.",
+"p": [
+-96.096255,
+43.753904
+]
+},
+"RI_HARDWICK_MN": {
+"name": "Hardwick, Minn.",
+"p": [
+-96.201154,
+43.774855
+]
+},
+"RI_KANARANZI_MN": {
+"name": "Kanaranzi, Minn.",
+"p": [
+-96.095871,
+43.574196
+]
+},
+"RI_LUVERNE_MN": {
+"name": "Luverne, Minn.",
+"p": [
+-96.20228,
+43.654553
+]
+},
+"RI_TROSKY_MN": {
+"name": "Trosky, Minn.",
+"p": [
+-96.259612,
+43.888301
+]
+},
+"RI_PIPESTONE_MN": {
+"name": "Pipestone, Minn.",
+"p": [
+-96.316171,
+44.00328
+]
+},
+"RI_CAZENOVIA_MN": {
+"name": "Cazenovia, Minn.",
+"p": [
+-96.369566,
+44.065632
+]
+},
+"RI_WARD_SD": {
+"name": "Ward, S. Dak.",
+"p": [
+-96.457907,
+44.15303
+]
+},
+"RI_ELKTON_SD": {
+"name": "Elkton, S. Dak.",
+"p": [
+-96.486888,
+44.234527
+]
+},
+"RI_BUSHNELL_SD": {
+"name": "Bushnell, S. Dak.",
+"p": [
+-96.63922,
+44.32696
+]
+},
+"RI_WHITE_SD": {
+"name": "White, S. Dak.",
+"p": [
+-96.651805,
+44.431491
+]
+},
+"RI_TORONTO_SD": {
+"name": "Toronto, S. Dak.",
+"p": [
+-96.645368,
+44.570822
+]
+},
+"RI_BRANDT_SD": {
+"name": "Brandt, S. Dak.",
+"p": [
+-96.628647,
+44.660785
+]
+},
+"RI_CLEAR_LAKE_SD": {
+"name": "Clear Lake, S. Dak.",
+"p": [
+-96.680819,
+44.758111
+]
+},
+"RI_BEMIS_SD": {
+"name": "Bemis, S. Dak.",
+"p": [
+-96.851208,
+44.833062
+]
+},
+"RI_WATERTOWN_SD": {
+"name": "Watertown, S. Dak.",
+"p": [
+-97.112081,
+44.902126
+]
+},
+"RI_SUMMERSET_JUNCTION_IA": {
+"name": "Summerset Junction, Iowa",
+"p": [
+-93.543695,
+41.444753
+]
+},
+"RI_SUMMERSET_IA": {
+"name": "Summerset, Iowa",
+"p": [
+-93.545886,
+41.437806
+]
+},
+"RI_INDIANOLA_IA": {
+"name": "Indianola, Iowa",
+"p": [
+-93.557559,
+41.365708
+]
+},
+"RI_SPRING_HILL_IA": {
+"name": "Spring Hill, Iowa",
+"p": [
+-93.651172,
+41.409845
+]
+},
+"RI_MARTENSDALE_IA": {
+"name": "Martensdale, Iowa",
+"p": [
+-93.739829,
+41.371425
+]
+},
+"RI_BEVINGTON_IA": {
+"name": "Bevington, Iowa",
+"p": [
+-93.79683,
+41.358125
+]
+},
+"RI_PATTERSON_IA": {
+"name": "Patterson, Iowa",
+"p": [
+-93.88444,
+41.346354
+]
+},
+"RI_WINTERSET_IA": {
+"name": "Winterset, Iowa",
+"p": [
+-94.013135,
+41.337331
+]
+},
+"RI_ROWAN_IA": {
+"name": "Rowan, Iowa",
+"p": [
+-93.548015,
+42.73641
+]
+},
+"RI_BELMOND_IA": {
+"name": "Belmond, Iowa",
+"p": [
+-93.606792,
+42.846009
+]
+},
+"RI_GOODELL_IA": {
+"name": "Goodell, Iowa",
+"p": [
+-93.611342,
+42.925029
+]
+},
+"RI_KLEMME_IA": {
+"name": "Klemme, Iowa",
+"p": [
+-93.604969,
+43.006889
+]
+},
+"RI_GARNER_IA": {
+"name": "Garner, Iowa",
+"p": [
+-93.597843,
+43.101409
+]
+},
+"RI_HAYFIELD_IA": {
+"name": "Hayfield, Iowa",
+"p": [
+-93.690082,
+43.175884
+]
+},
+"RI_CRYSTAL_LAKE_IA": {
+"name": "Crystal Lake, Iowa",
+"p": [
+-93.784336,
+43.224431
+]
+},
+"RI_WODEN_IA": {
+"name": "Woden, Iowa",
+"p": [
+-93.907778,
+43.234202
+]
+},
+"RI_TITONKA_IA": {
+"name": "Titonka, Iowa",
+"p": [
+-94.037277,
+43.234627
+]
+},
+"RI_MILLER_IA": {
+"name": "Miller, Iowa",
+"p": [
+-93.603988,
+43.183857
+]
+},
+"RI_FOREST_CITY_IA": {
+"name": "Forest City, Iowa",
+"p": [
+-93.645941,
+43.262205
+]
+},
+"RI_NEILS_IA": {
+"name": "Neils, Iowa",
+"p": [
+-93.70058,
+43.327579
+]
+},
+"RI_THOMPSON_IA": {
+"name": "Thompson, Iowa",
+"p": [
+-93.770971,
+43.37351
+]
+},
+"RI_BUFFALO_CENTER_IA": {
+"name": "Buffalo Center, Iowa",
+"p": [
+-93.946665,
+43.385321
+]
+},
+"RI_LAKOTA_IA": {
+"name": "Lakota, Iowa",
+"p": [
+-94.098499,
+43.378871
+]
+},
+"RI_CONGER_MN": {
+"name": "Conger, Minn.",
+"p": [
+-93.538628,
+43.615055
+]
+},
+"RI_WALTERS_MN": {
+"name": "Walters, Minn.",
+"p": [
+-93.68114,
+43.607649
+]
+},
+"RI_BRICELYN_MN": {
+"name": "Bricelyn, Minn.",
+"p": [
+-93.8174,
+43.550214
+]
+},
+"RI_RAKE_IA": {
+"name": "Rake, Iowa",
+"p": [
+-93.923758,
+43.482581
+]
+},
+"RI_STEVENS_IA": {
+"name": "Stevens, Iowa",
+"p": [
+-94.011593,
+43.426714
+]
+},
+"RI_SWEA_CITY_IA": {
+"name": "Swea City, Iowa",
+"p": [
+-94.314669,
+43.385875
+]
+},
+"RI_ARMSTRONG_IA": {
+"name": "Armstrong, Iowa",
+"p": [
+-94.480014,
+43.39377
+]
+},
+"RI_MAPLE_HILL_IA": {
+"name": "Maple Hill, Iowa",
+"p": [
+-94.592847,
+43.392571
+]
+},
+"RI_GRUVER_IA": {
+"name": "Gruver, Iowa",
+"p": [
+-94.698645,
+43.392431
+]
+},
+"RI_WASHINGTON_IA": {
+"name": "Washington, Iowa",
+"p": [
+-91.690983,
+41.302689
+]
+},
+"RI_WEST_CHESTER_IA": {
+"name": "West Chester, Iowa",
+"p": [
+-91.827585,
+41.340208
+]
+},
+"RI_KEOTA_IA": {
+"name": "Keota, Iowa",
+"p": [
+-91.953741,
+41.363165
+]
+},
+"RI_HARPER_IA": {
+"name": "Harper, Iowa",
+"p": [
+-92.055231,
+41.359476
+]
+},
+"RI_SIGOURNEY_IA": {
+"name": "Sigourney, Iowa",
+"p": [
+-92.21033,
+41.339607
+]
+},
+"RI_DELTA_IA": {
+"name": "Delta, Iowa",
+"p": [
+-92.344169,
+41.318315
+]
+},
+"RI_ROSE_HILL_IA": {
+"name": "Rose Hill, Iowa",
+"p": [
+-92.46886,
+41.319158
+]
+},
+"RI_OSKALOOSA_IA": {
+"name": "Oskaloosa, Iowa",
+"p": [
+-92.643487,
+41.289164
+]
+},
+"RI_EVANS_IA": {
+"name": "Evans, Iowa",
+"p": [
+-92.736664,
+41.306095
+]
+},
+"RI_LEIGHTON_IA": {
+"name": "Leighton, Iowa",
+"p": [
+-92.795632,
+41.342594
+]
+},
+"RI_PELLA_IA": {
+"name": "Pella, Iowa",
+"p": [
+-92.923772,
+41.40371
+]
+},
+"RI_OTLEY_IA": {
+"name": "Otley, Iowa",
+"p": [
+-93.032696,
+41.46293
+]
+},
+"RI_MONROE_IA": {
+"name": "Monroe, Iowa",
+"p": [
+-93.104153,
+41.521113
+]
+},
+"RI_PRAIRIE_CITY_IA": {
+"name": "Prairie City, Iowa",
+"p": [
+-93.234974,
+41.597518
+]
+},
+"RI_LORAH_IA": {
+"name": "Lorah, Iowa",
+"p": [
+-94.950315,
+41.474335
+]
+},
+"RI_BRAYTON_IA": {
+"name": "Brayton, Iowa",
+"p": [
+-94.920277,
+41.546027
+]
+},
+"RI_EXIRA_IA": {
+"name": "Exira, Iowa",
+"p": [
+-94.889122,
+41.592295
+]
+},
+"RI_HAMLIN_IA": {
+"name": "Hamlin, Iowa",
+"p": [
+-94.904455,
+41.664745
+]
+},
+"RI_AUDUBON_IA": {
+"name": "Audubon, Iowa",
+"p": [
+-94.934569,
+41.719587
+]
+},
+"RI_HANCOCK_IA": {
+"name": "Hancock, Iowa",
+"p": [
+-95.364278,
+41.390211
+]
+},
+"RI_OAKLAND_IA": {
+"name": "Oakland, Iowa",
+"p": [
+-95.39721,
+41.309189
+]
+},
+"RI_CARSON_IA": {
+"name": "Carson, Iowa",
+"p": [
+-95.421586,
+41.237318
+]
+},
+"RI_MONTEITH_IA": {
+"name": "Monteith, Iowa",
+"p": [
+-94.430476,
+41.634635
+]
+},
+"RI_GUTHRIE_CENTER_IA": {
+"name": "Guthrie Center, Iowa",
+"p": [
+-94.50536,
+41.67501
+]
+},
+"RI_FORD_KS": {
+"name": "Ford, Kan.",
+"p": [
+-99.744654,
+37.629254
+]
+},
+"RI_WILROADS_KS": {
+"name": "Wilroads, Kan.",
+"p": [
+-99.879201,
+37.696481
+]
+},
+"RI_SOUTH_DODGE_KS": {
+"name": "South Dodge, Kan.",
+"p": [
+-100.002125,
+37.738422
+]
+},
+"RI_DODGE_CITY_KS": {
+"name": "Dodge City, Kan.",
+"p": [
+-100.017772,
+37.74207
+]
+},
+"RI_WOODBINE_KS": {
+"name": "Woodbine, Kan.",
+"p": [
+-96.959154,
+38.796001
+]
+},
+"RI_PEARL_KS": {
+"name": "Pearl, Kan.",
+"p": [
+-97.043272,
+38.85159
+]
+},
+"RI_ENTERPRISE_KS": {
+"name": "Enterprise, Kan.",
+"p": [
+-97.117841,
+38.90598
+]
+},
+"RI_ABILENE_KS": {
+"name": "Abilene, Kan.",
+"p": [
+-97.213472,
+38.911068
+]
+},
+"RI_SOLOMON_KS": {
+"name": "Solomon, Kan.",
+"p": [
+-97.369984,
+38.909426
+]
+},
+"RI_SALINA_KS": {
+"name": "Salina, Kan.",
+"p": [
+-97.614053,
+38.847399
+]
+},
+"RI_STUTTGART_AR": {
+"name": "Stuttgart, Ark.",
+"p": [
+-91.542804,
+34.50015
+]
+},
+"RI_KAY_AR": {
+"name": "Kay, Ark.",
+"p": [
+-91.547443,
+34.598431
+]
+},
+"RI_BALLE_AR": {
+"name": "Balle, Ark.",
+"p": [
+-91.545817,
+34.683917
+]
+},
+"RI_TOLLVILLE_AR": {
+"name": "Tollville, Ark.",
+"p": [
+-91.53227,
+34.720949
+]
+},
+"RI_MESA_AR": {
+"name": "Mesa, Ark.",
+"p": [
+-91.49068,
+34.78365
+]
+},
+"RI_DES_ARC_AR": {
+"name": "Des Arc, Ark.",
+"p": [
+-91.493904,
+34.977605
+]
+},
+"RI_GRIFFITHVILLE_AR": {
+"name": "Griffithville, Ark.",
+"p": [
+-91.642134,
+35.12082
+]
+},
+"RI_HIGGINSON_AR": {
+"name": "Higginson, Ark.",
+"p": [
+-91.710298,
+35.195456
+]
+},
+"RI_SEARCY_AR": {
+"name": "Searcy, Ark.",
+"p": [
+-91.728875,
+35.245919
+]
+},
+"RI_LITTLE_ROCK_AR": {
+"name": "Little Rock, Ark.",
+"p": [
+-92.258842,
+34.745191
+]
+},
+"RI_GUILFORD_AR": {
+"name": "Guilford, Ark.",
+"p": [
+-92.357644,
+34.638302
+]
+},
+"RI_VIMY_RIDGE_AR": {
+"name": "Vimy Ridge, Ark.",
+"p": [
+-92.409858,
+34.606669
+]
+},
+"RI_BAUXITE_AR": {
+"name": "Bauxite, Ark.",
+"p": [
+-92.49937,
+34.561361
+]
+},
+"RI_BENTON_AR": {
+"name": "Benton, Ark.",
+"p": [
+-92.575744,
+34.55366
+]
+},
+"RI_HASKELL_AR": {
+"name": "Haskell, Ark.",
+"p": [
+-92.632049,
+34.501015
+]
+},
+"RI_FRANCWAY_AR": {
+"name": "Francway, Ark.",
+"p": [
+-92.668667,
+34.465268
+]
+},
+"RI_BUTTERFIELD_AR": {
+"name": "Butterfield, Ark.",
+"p": [
+-92.80816,
+34.427685
+]
+},
+"RI_JONES_MILLS_AR": {
+"name": "Jones Mills, Ark.",
+"p": [
+-92.873207,
+34.435972
+]
+},
+"RI_PRICE_AR": {
+"name": "Price, Ark.",
+"p": [
+-92.942958,
+34.462751
+]
+},
+"RI_LAKE_CATHERINE_AR": {
+"name": "Lake Catherine, Ark.",
+"p": [
+-92.976283,
+34.46507
+]
+},
+"RI_HOT_SPRINGS_AR": {
+"name": "Hot Springs, Ark.",
+"p": [
+-93.051846,
+34.50941
+]
+},
+"RI_BILLINGS_JUNCTION_OK": {
+"name": "Billings Junction, Okla.",
+"p": [
+-97.86191,
+36.438177
+]
+},
+"RI_GARBER_OK": {
+"name": "Garber, Okla.",
+"p": [
+-97.585968,
+36.44067
+]
+},
+"RI_BILLINGS_OK": {
+"name": "Billings, Okla.",
+"p": [
+-97.442752,
+36.529095
+]
+},
+"RI_ALCORN_OK": {
+"name": "Alcorn, Okla.",
+"p": [
+-97.393841,
+36.612668
+]
+},
+"RI_TONKAWA_OK": {
+"name": "Tonkawa, Okla.",
+"p": [
+-97.305497,
+36.672919
+]
+},
+"RI_EDKELLY_OK": {
+"name": "Edkelly, Okla.",
+"p": [
+-97.170457,
+36.673552
+]
+},
+"RI_PONCA_CITY_YARD_OK": {
+"name": "Ponca City Yard, Okla.",
+"p": [
+-97.081756,
+36.690583
+]
+},
+"IC_MEMPHIS_CENTRAL_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.055597,
+35.132453
+]
+},
+"RI_HULBERT_AR": {
+"name": "Hulbert, Ark.",
+"p": [
+-90.191142,
+35.129979
+]
+},
+"RI_EDMONDSON_AR": {
+"name": "Edmondson, Ark.",
+"p": [
+-90.308638,
+35.107349
+]
+},
+"RI_PROCTOR_AR": {
+"name": "Proctor, Ark.",
+"p": [
+-90.36944,
+35.095588
+]
+},
+"RI_HETH_AR": {
+"name": "Heth, Ark.",
+"p": [
+-90.496247,
+35.07774
+]
+},
+"RI_WHITMORE_AR": {
+"name": "Whitmore, Ark.",
+"p": [
+-90.57026,
+35.069924
+]
+},
+"RI_ROUND_POND_AR": {
+"name": "Round Pond, Ark.",
+"p": [
+-90.61978,
+35.05913
+]
+},
+"RI_WIDENER_AR": {
+"name": "Widener, Ark.",
+"p": [
+-90.686422,
+35.023163
+]
+},
+"RI_MADISON_AR": {
+"name": "Madison, Ark.",
+"p": [
+-90.72104,
+35.009858
+]
+},
+"SSW_FORREST_CITY_AR": {
+"name": "Forrest City, Ark.",
+"p": [
+-90.787054,
+35.00709
+]
+},
+"RI_PALESTINE_AR": {
+"name": "Palestine, Ark.",
+"p": [
+-90.903493,
+34.97315
+]
+},
+"RI_GOODWIN_AR": {
+"name": "Goodwin, Ark.",
+"p": [
+-91.023577,
+34.937909
+]
+},
+"RI_WHEATLEY_AR": {
+"name": "Wheatley, Ark.",
+"p": [
+-91.114872,
+34.910967
+]
+},
+"SSW_BRINKLEY_AR": {
+"name": "Brinkley, Ark.",
+"p": [
+-91.193096,
+34.887829
+]
+},
+"RI_EDEN_AR": {
+"name": "Eden, Ark.",
+"p": [
+-91.287743,
+34.859854
+]
+},
+"RI_BISCOE_AR": {
+"name": "Biscoe, Ark.",
+"p": [
+-91.39897,
+34.823455
+]
+},
+"RI_DEVALLS_BLUFF_AR": {
+"name": "Devall's Bluff, Ark.",
+"p": [
+-91.452826,
+34.793415
+]
+},
+"RI_HAZEN_AR": {
+"name": "Hazen, Ark.",
+"p": [
+-91.572014,
+34.780533
+]
+},
+"RI_CARLISLE_AR": {
+"name": "Carlisle, Ark.",
+"p": [
+-91.745871,
+34.782437
+]
+},
+"RI_LONOKE_AR": {
+"name": "Lonoke, Ark.",
+"p": [
+-91.900193,
+34.784153
+]
+},
+"RI_METO_AR": {
+"name": "Meto, Ark.",
+"p": [
+-91.989289,
+34.784983
+]
+},
+"RI_NORTH_LITTLE_ROCK_AR": {
+"name": "North Little Rock, Ark.",
+"p": [
+-92.253934,
+34.756756
+]
+},
+"RI_MAUMELLE_AR": {
+"name": "Maumelle, Ark.",
+"p": [
+-92.443615,
+34.812966
+]
+},
+"RI_PINNACLE_AR": {
+"name": "Pinnacle, Ark.",
+"p": [
+-92.481588,
+34.825337
+]
+},
+"RI_ROLAND_AR": {
+"name": "Roland, Ark.",
+"p": [
+-92.497975,
+34.900859
+]
+},
+"RI_LEDWIDGE_AR": {
+"name": "Ledwidge, Ark.",
+"p": [
+-92.566647,
+34.957689
+]
+},
+"RI_BIGELOW_AR": {
+"name": "Bigelow, Ark.",
+"p": [
+-92.631502,
+35.00198
+]
+},
+"RI_HOUSTON_AR": {
+"name": "Houston, Ark.",
+"p": [
+-92.694217,
+35.033948
+]
+},
+"RI_PERRY_AR": {
+"name": "Perry, Ark.",
+"p": [
+-92.797456,
+35.04888
+]
+},
+"RI_ADONA_AR": {
+"name": "Adona, Ark.",
+"p": [
+-92.901426,
+35.040183
+]
+},
+"RI_CASA_AR": {
+"name": "Casa, Ark.",
+"p": [
+-93.050569,
+35.02387
+]
+},
+"RI_BIRTA_AR": {
+"name": "Birta, Ark.",
+"p": [
+-93.137705,
+35.018243
+]
+},
+"RI_OLA_AR": {
+"name": "Ola, Ark.",
+"p": [
+-93.22051,
+35.035379
+]
+},
+"RI_MICKLES_AR": {
+"name": "Mickles, Ark.",
+"p": [
+-93.296809,
+35.069264
+]
+},
+"RI_DANVILLE_AR": {
+"name": "Danville, Ark.",
+"p": [
+-93.38808,
+35.057582
+]
+},
+"RI_BELLEVILLE_AR": {
+"name": "Belleville, Ark.",
+"p": [
+-93.44559,
+35.09167
+]
+},
+"RI_HAVANA_AR": {
+"name": "Havana, Ark.",
+"p": [
+-93.526948,
+35.109373
+]
+},
+"RI_WAVELAND_AR": {
+"name": "Waveland, Ark.",
+"p": [
+-93.623906,
+35.123603
+]
+},
+"RI_BLUE_MOUNTAIN_AR": {
+"name": "Blue Mountain, Ark.",
+"p": [
+-93.70791,
+35.129041
+]
+},
+"RI_MAGAZINE_AR": {
+"name": "Magazine, Ark.",
+"p": [
+-93.804787,
+35.147121
+]
+},
+"RI_BOONEVILLE_AR": {
+"name": "Booneville, Ark.",
+"p": [
+-93.921521,
+35.137402
+]
+},
+"RI_BARBER_AR": {
+"name": "Barber, Ark.",
+"p": [
+-94.055413,
+35.126325
+]
+},
+"RI_ABBOTT_AR": {
+"name": "Abbott, Ark.",
+"p": [
+-94.199321,
+35.073611
+]
+},
+"RI_MANSFIELD_AR": {
+"name": "Mansfield, Ark.",
+"p": [
+-94.251089,
+35.056321
+]
+},
+"RI_HARTFORD_AR": {
+"name": "Hartford, Ark.",
+"p": [
+-94.380438,
+35.02095
+]
+},
+"RI_MONROE_OK": {
+"name": "Monroe, Okla.",
+"p": [
+-94.522867,
+34.993164
+]
+},
+"RI_HOWE_OK": {
+"name": "Howe, Okla.",
+"p": [
+-94.637698,
+34.951992
+]
+},
+"RI_WISTER_OK": {
+"name": "Wister, Okla.",
+"p": [
+-94.726441,
+34.965164
+]
+},
+"RI_FANSHAWE_OK": {
+"name": "Fanshawe, Okla.",
+"p": [
+-94.908502,
+34.950538
+]
+},
+"RI_RED_OAK_OK": {
+"name": "Red Oak, Okla.",
+"p": [
+-95.079539,
+34.950341
+]
+},
+"RI_WILBURTON_OK": {
+"name": "Wilburton, Okla.",
+"p": [
+-95.308991,
+34.917934
+]
+},
+"RI_HARTSHORNE_OK": {
+"name": "Hartshorne, Okla.",
+"p": [
+-95.557205,
+34.846958
+]
+},
+"RI_HAILEYVILLE_OK": {
+"name": "Haileyville, Okla.",
+"p": [
+-95.590476,
+34.866091
+]
+},
+"RI_MCALESTER_OK": {
+"name": "McAlester, Okla.",
+"p": [
+-95.765999,
+34.930643
+]
+},
+"RI_HAYWOOD_OK": {
+"name": "Haywood, Okla.",
+"p": [
+-95.93114,
+34.88704
+]
+},
+"RI_STUART_OK": {
+"name": "Stuart, Okla.",
+"p": [
+-96.086439,
+34.902991
+]
+},
+"RI_CALVIN_OK": {
+"name": "Calvin, Okla.",
+"p": [
+-96.240472,
+34.967477
+]
+},
+"RI_HOLDENVILLE_OK": {
+"name": "Holdenville, Okla.",
+"p": [
+-96.400177,
+35.079004
+]
+},
+"RI_WEWOKA_OK": {
+"name": "Wewoka, Okla.",
+"p": [
+-96.49127,
+35.161356
+]
+},
+"RI_LIMA_OK": {
+"name": "Lima, Okla.",
+"p": [
+-96.6003,
+35.171818
+]
+},
+"RI_SEMINOLE_OK": {
+"name": "Seminole, Okla.",
+"p": [
+-96.669892,
+35.222446
+]
+},
+"RI_EARLSBORO_OK": {
+"name": "Earlsboro, Okla.",
+"p": [
+-96.80342,
+35.268201
+]
+},
+"RI_SHAWNEE_OK": {
+"name": "Shawnee, Okla.",
+"p": [
+-96.922513,
+35.325801
+]
+},
+"RI_DALE_OK": {
+"name": "Dale, Okla.",
+"p": [
+-97.039698,
+35.387237
+]
+},
+"RI_MCLOUD_OK": {
+"name": "McLoud, Okla.",
+"p": [
+-97.089889,
+35.437695
+]
+},
+"RI_HARRAH_OK": {
+"name": "Harrah, Okla.",
+"p": [
+-97.158123,
+35.485871
+]
+},
+"RI_CHOCTAW_OK": {
+"name": "Choctaw, Okla.",
+"p": [
+-97.2695,
+35.49273
+]
+},
+"RI_OKLAHOMA_CITY_UNION_STATION_OK": {
+"name": "Oklahoma City (Union Station), Okla.",
+"p": [
+-97.517162,
+35.456871
+]
+},
+"RI_YUKON_OK": {
+"name": "Yukon, Okla.",
+"p": [
+-97.762993,
+35.510662
+]
+},
+"RI_FORT_RENO_OK": {
+"name": "Fort Reno, Okla.",
+"p": [
+-98.02861,
+35.567418
+]
+},
+"RI_CALUMET_OK": {
+"name": "Calumet, Okla.",
+"p": [
+-98.118165,
+35.603416
+]
+},
+"RI_GEARY_OK": {
+"name": "Geary, Okla.",
+"p": [
+-98.31614,
+35.628209
+]
+},
+"RI_BRIDGEPORT_OK": {
+"name": "Bridgeport, Okla.",
+"p": [
+-98.386932,
+35.550717
+]
+},
+"RI_HYDRO_OK": {
+"name": "Hydro, Okla.",
+"p": [
+-98.579366,
+35.544603
+]
+},
+"RI_WEATHERFORD_OK": {
+"name": "Weatherford, Okla.",
+"p": [
+-98.707758,
+35.523049
+]
+},
+"RI_INDIANAPOLIS_OK": {
+"name": "Indianapolis, Okla.",
+"p": [
+-98.852783,
+35.557339
+]
+},
+"RI_CLINTON_OK": {
+"name": "Clinton, Okla.",
+"p": [
+-98.967188,
+35.526689
+]
+},
+"RI_FOSS_OK": {
+"name": "Foss, Okla.",
+"p": [
+-99.175369,
+35.451344
+]
+},
+"RI_CANUTE_OK": {
+"name": "Canute, Okla.",
+"p": [
+-99.284635,
+35.424182
+]
+},
+"RI_ELK_CITY_OK": {
+"name": "Elk City, Okla.",
+"p": [
+-99.401832,
+35.409451
+]
+},
+"RI_SAYRE_OK": {
+"name": "Sayre, Okla.",
+"p": [
+-99.639863,
+35.292854
+]
+},
+"RI_ERICK_OK": {
+"name": "Erick, Okla.",
+"p": [
+-99.86686,
+35.21712
+]
+},
+"RI_TEXOLA_OK": {
+"name": "Texola, Okla.",
+"p": [
+-99.994996,
+35.222663
+]
+},
+"RI_SHAMROCK_TX": {
+"name": "Shamrock, Tex.",
+"p": [
+-100.248831,
+35.213552
+]
+},
+"RI_MCLEAN_TX": {
+"name": "McLean, Tex.",
+"p": [
+-100.600365,
+35.231093
+]
+},
+"RI_ALANREED_TX": {
+"name": "Alanreed, Tex.",
+"p": [
+-100.73416,
+35.21041
+]
+},
+"RI_JERICHO_TX": {
+"name": "Jericho, Tex.",
+"p": [
+-100.909684,
+35.173211
+]
+},
+"RI_GROOM_TX": {
+"name": "Groom, Tex.",
+"p": [
+-101.107954,
+35.200191
+]
+},
+"RI_LARK_TX": {
+"name": "Lark, Tex.",
+"p": [
+-101.232958,
+35.207282
+]
+},
+"RI_CONWAY_TX": {
+"name": "Conway, Tex.",
+"p": [
+-101.381012,
+35.207315
+]
+},
+"RI_AMARILLO_TX": {
+"name": "Amarillo, Tex.",
+"p": [
+-101.827534,
+35.212987
+]
+},
+"RI_SONCY_TX": {
+"name": "Soncy, Tex.",
+"p": [
+-101.938691,
+35.188885
+]
+},
+"RI_BUSHLAND_TX": {
+"name": "Bushland, Tex.",
+"p": [
+-102.064417,
+35.191877
+]
+},
+"RI_WILDORADO_TX": {
+"name": "Wildorado, Tex.",
+"p": [
+-102.203996,
+35.210191
+]
+},
+"RI_VEGA_TX": {
+"name": "Vega, Tex.",
+"p": [
+-102.427631,
+35.244873
+]
+},
+"RI_ADRIAN_TX": {
+"name": "Adrian, Tex.",
+"p": [
+-102.666557,
+35.271976
+]
+},
+"RI_BOISE_TX": {
+"name": "Boise, Tex.",
+"p": [
+-102.859312,
+35.215268
+]
+},
+"RI_GLENRIO_NM": {
+"name": "Glenrio, N. Mex.",
+"p": [
+-103.042477,
+35.178273
+]
+},
+"RI_ENDEE_NM": {
+"name": "Endee, N. Mex.",
+"p": [
+-103.118849,
+35.131558
+]
+},
+"RI_BARD_NM": {
+"name": "Bard, N. Mex.",
+"p": [
+-103.240862,
+35.107227
+]
+},
+"RI_SAN_JON_NM": {
+"name": "San Jon, N. Mex.",
+"p": [
+-103.328717,
+35.104428
+]
+},
+"RI_LESBIA_NM": {
+"name": "Lesbia, N. Mex.",
+"p": [
+-103.576612,
+35.161793
+]
+},
+"RI_LAHOMA_OK": {
+"name": "Lahoma, Okla.",
+"p": [
+-98.089168,
+36.383751
+]
+},
+"RI_RINGWOOD_OK": {
+"name": "Ringwood, Okla.",
+"p": [
+-98.243091,
+36.378077
+]
+},
+"RI_ISABELLA_OK": {
+"name": "Isabella, Okla.",
+"p": [
+-98.342702,
+36.235854
+]
+},
+"RI_OKEENE_OK": {
+"name": "Okeene, Okla.",
+"p": [
+-98.319564,
+36.11596
+]
+},
+"RI_HITCHCOCK_OK": {
+"name": "Hitchcock, Okla.",
+"p": [
+-98.347332,
+35.96836
+]
+},
+"RI_BUCHER_OK": {
+"name": "Bucher, Okla.",
+"p": [
+-98.357929,
+35.91415
+]
+},
+"RI_WATONGA_OK": {
+"name": "Watonga, Okla.",
+"p": [
+-98.408967,
+35.844625
+]
+},
+"RI_GREENFIELD_OK": {
+"name": "Greenfield, Okla.",
+"p": [
+-98.380113,
+35.734471
+]
+},
+"RI_MALVERN_AR": {
+"name": "Malvern, Ark.",
+"p": [
+-92.819285,
+34.36438
+]
+},
+"RI_WILLOW_AR": {
+"name": "Willow, Ark.",
+"p": [
+-92.748642,
+34.13249
+]
+},
+"RI_MANNING_AR": {
+"name": "Manning, Ark.",
+"p": [
+-92.79087,
+34.027911
+]
+},
+"RI_SPARKMAN_AR": {
+"name": "Sparkman, Ark.",
+"p": [
+-92.847183,
+33.921028
+]
+},
+"RI_AMY_AR": {
+"name": "Amy, Ark.",
+"p": [
+-92.816335,
+33.743572
+]
+},
+"RI_SHUMAKER_AR": {
+"name": "Shumaker, Ark.",
+"p": [
+-92.81484,
+33.67156
+]
+},
+"RI_KENT_AR": {
+"name": "Kent, Ark.",
+"p": [
+-92.814213,
+33.635567
+]
+},
+"RI_CAMDEN_AR": {
+"name": "Camden, Ark.",
+"p": [
+-92.824703,
+33.59963
+]
+},
+"RI_NYDIA_AR": {
+"name": "Nydia, Ark.",
+"p": [
+-92.636903,
+34.40295
+]
+},
+"RI_FENTER_AR": {
+"name": "Fenter, Ark.",
+"p": [
+-92.638082,
+34.37375
+]
+},
+"RI_POYEN_AR": {
+"name": "Poyen, Ark.",
+"p": [
+-92.640305,
+34.32211
+]
+},
+"RI_THIEL_AR": {
+"name": "Thiel, Ark.",
+"p": [
+-92.615938,
+34.245343
+]
+},
+"RI_LEOLA_AR": {
+"name": "Leola, Ark.",
+"p": [
+-92.591739,
+34.169888
+]
+},
+"RI_CARTHAGE_AR": {
+"name": "Carthage, Ark.",
+"p": [
+-92.553873,
+34.075792
+]
+},
+"RI_BUNN_AR": {
+"name": "Bunn, Ark.",
+"p": [
+-92.495952,
+34.002286
+]
+},
+"RI_IVAN_AR": {
+"name": "Ivan, Ark.",
+"p": [
+-92.444129,
+33.935694
+]
+},
+"RI_FORDYCE_AR": {
+"name": "Fordyce, Ark.",
+"p": [
+-92.410854,
+33.814712
+]
+},
+"RI_LINDALE_AR": {
+"name": "Lindale, Ark.",
+"p": [
+-92.355133,
+33.743131
+]
+},
+"RI_ELLISVILLE_AR": {
+"name": "Ellisville, Ark.",
+"p": [
+-92.354304,
+33.696686
+]
+},
+"RI_TINSMAN_AR": {
+"name": "Tinsman, Ark.",
+"p": [
+-92.351182,
+33.624534
+]
+},
+"RI_HARRELL_AR": {
+"name": "Harrell, Ark.",
+"p": [
+-92.39928,
+33.509252
+]
+},
+"RI_ARTESIAN_AR": {
+"name": "Artesian, Ark.",
+"p": [
+-92.468337,
+33.403231
+]
+},
+"RI_CALION_AR": {
+"name": "Calion, Ark.",
+"p": [
+-92.539975,
+33.331243
+]
+},
+"RI_EL_DORADO_AR": {
+"name": "El Dorado, Ark.",
+"p": [
+-92.663053,
+33.205054
+]
+},
+"RI_JUNCTION_CITY_AR": {
+"name": "Junction City, Ark.",
+"p": [
+-92.720688,
+33.017592
+]
+},
+"RI_RANDOLPH_LA": {
+"name": "Randolph, La.",
+"p": [
+-92.709852,
+33.006328
+]
+},
+"RI_LILLIE_LA": {
+"name": "Lillie, La.",
+"p": [
+-92.655357,
+32.935296
+]
+},
+"RI_COPLEY_LA": {
+"name": "Copley, La.",
+"p": [
+-92.634213,
+32.879504
+]
+},
+"RI_BERNICE_LA": {
+"name": "Bernice, La.",
+"p": [
+-92.656004,
+32.822071
+]
+},
+"RI_DUBACH_LA": {
+"name": "Dubach, La.",
+"p": [
+-92.655934,
+32.69772
+]
+},
+"RI_HILLY_LA": {
+"name": "Hilly, La.",
+"p": [
+-92.678477,
+32.648376
+]
+},
+"RI_VIENNA_LA": {
+"name": "Vienna, La.",
+"p": [
+-92.657549,
+32.589321
+]
+},
+"RI_RUSTON_LA": {
+"name": "Ruston, La.",
+"p": [
+-92.642427,
+32.525335
+]
+},
+"RI_CLAY_LA": {
+"name": "Clay, La.",
+"p": [
+-92.678626,
+32.431291
+]
+},
+"RI_ANSLEY_LA": {
+"name": "Ansley, La.",
+"p": [
+-92.693482,
+32.392993
+]
+},
+"RI_QUITMAN_LA": {
+"name": "Quitman, La.",
+"p": [
+-92.72087,
+32.347675
+]
+},
+"RI_HODGE_LA": {
+"name": "Hodge, La.",
+"p": [
+-92.723702,
+32.272023
+]
+},
+"RI_JONESBORO_LA": {
+"name": "Jonesboro, La.",
+"p": [
+-92.712909,
+32.241557
+]
+},
+"RI_WYATT_LA": {
+"name": "Wyatt, La.",
+"p": [
+-92.703455,
+32.154819
+]
+},
+"RI_DODSON_LA": {
+"name": "Dodson, La.",
+"p": [
+-92.662624,
+32.078219
+]
+},
+"RI_TANNEHILL_LA": {
+"name": "Tannehill, La.",
+"p": [
+-92.654219,
+31.994678
+]
+},
+"RI_WINNFIELD_LA": {
+"name": "Winnfield, La.",
+"p": [
+-92.636162,
+31.924557
+]
+},
+"RI_BANKS_AR": {
+"name": "Banks, Ark.",
+"p": [
+-92.265334,
+33.572849
+]
+},
+"RI_CRANEY_AR": {
+"name": "Craney, Ark.",
+"p": [
+-92.223792,
+33.517522
+]
+},
+"RI_HERMITAGE_AR": {
+"name": "Hermitage, Ark.",
+"p": [
+-92.17907,
+33.445747
+]
+},
+"RI_INGALLS_AR": {
+"name": "Ingalls, Ark.",
+"p": [
+-92.151469,
+33.38374
+]
+},
+"RI_VICK_AR": {
+"name": "Vick, Ark.",
+"p": [
+-92.103698,
+33.326011
+]
+},
+"RI_BROAD_AR": {
+"name": "Broad, Ark.",
+"p": [
+-92.073557,
+33.291762
+]
+},
+"RI_WHITLOW_AR": {
+"name": "Whitlow, Ark.",
+"p": [
+-91.976343,
+33.210095
+]
+},
+"RI_WHITLOW_JUNCTION_AR": {
+"name": "Whitlow Junction, Ark.",
+"p": [
+-91.964479,
+33.199072
+]
+},
+"RI_CROSSETT_AR": {
+"name": "Crossett, Ark.",
+"p": [
+-91.958913,
+33.135738
+]
+},
+"RI_ALEXANDRIA_LA": {
+"name": "Alexandria, La.",
+"p": [
+-92.444,
+31.308
+]
+},
+"RI_LAMOURIE_LA": {
+"name": "Lamourie, La.",
+"p": [
+-92.410026,
+31.133061
+]
+},
+"RI_LECOMPTE_LA": {
+"name": "Lecompte, La.",
+"p": [
+-92.405664,
+31.094662
+]
+},
+"RI_TURKEY_CREEK_LA": {
+"name": "Turkey Creek, La.",
+"p": [
+-92.413485,
+30.876948
+]
+},
+"RI_PINE_PRAIRIE_LA": {
+"name": "Pine Prairie, La.",
+"p": [
+-92.425016,
+30.783793
+]
+},
+"RI_EASTON_LA": {
+"name": "Easton, La.",
+"p": [
+-92.428453,
+30.754864
+]
+},
+"RI_MAMOU_LA": {
+"name": "Mamou, La.",
+"p": [
+-92.425446,
+30.633863
+]
+},
+"RI_EUNICE_LA": {
+"name": "Eunice, La.",
+"p": [
+-92.414817,
+30.508162
+]
+},
+"RI_HOMESTEAD_OK": {
+"name": "Homestead, Okla.",
+"p": [
+-98.388111,
+36.140338
+]
+},
+"RI_RUSK_OK": {
+"name": "Rusk, Okla.",
+"p": [
+-98.429749,
+36.282681
+]
+},
+"RI_CLEO_SPRINGS_OK": {
+"name": "Cleo Springs, Okla.",
+"p": [
+-98.446752,
+36.40477
+]
+},
+"RI_ALINE_OK": {
+"name": "Aline, Okla.",
+"p": [
+-98.43572,
+36.50605
+]
+},
+"RI_AUGUSTA_OK": {
+"name": "Augusta, Okla.",
+"p": [
+-98.485739,
+36.566785
+]
+},
+"RI_LAMBERT_OK": {
+"name": "Lambert, Okla.",
+"p": [
+-98.444707,
+36.670892
+]
+},
+"RI_INGERSOLL_OK": {
+"name": "Ingersoll, Okla.",
+"p": [
+-98.387676,
+36.791046
+]
+},
+"RI_ASHLEY_OK": {
+"name": "Ashley, Okla.",
+"p": [
+-98.522863,
+36.804639
+]
+},
+"RI_ALVA_OK": {
+"name": "Alva, Okla.",
+"p": [
+-98.666243,
+36.808491
+]
+},
+"RI_VERDEN_OK": {
+"name": "Verden, Okla.",
+"p": [
+-98.088323,
+35.084963
+]
+},
+"RI_ANADARKO_OK": {
+"name": "Anadarko, Okla.",
+"p": [
+-98.241396,
+35.072276
+]
+},
+"RI_FORT_COBB_OK": {
+"name": "Fort Cobb, Okla.",
+"p": [
+-98.434651,
+35.095715
+]
+},
+"RI_CARNEGIE_OK": {
+"name": "Carnegie, Okla.",
+"p": [
+-98.604087,
+35.104364
+]
+},
+"RI_MOUNTAIN_VIEW_OK": {
+"name": "Mountain View, Okla.",
+"p": [
+-98.746179,
+35.099476
+]
+},
+"RI_GOTEBO_OK": {
+"name": "Gotebo, Okla.",
+"p": [
+-98.872648,
+35.06816
+]
+},
+"RI_KOMALTY_OK": {
+"name": "Komalty, Okla.",
+"p": [
+-98.992173,
+35.047216
+]
+},
+"RI_HOBART_OK": {
+"name": "Hobart, Okla.",
+"p": [
+-99.091508,
+35.022584
+]
+},
+"RI_LONE_WOLF_OK": {
+"name": "Lone Wolf, Okla.",
+"p": [
+-99.251936,
+34.990624
+]
+},
+"RI_GRANITE_OK": {
+"name": "Granite, Okla.",
+"p": [
+-99.377621,
+34.959001
+]
+},
+"RI_MANGUM_OK": {
+"name": "Mangum, Okla.",
+"p": [
+-99.498768,
+34.884368
+]
+},
+"RI_ST_FRANCIS_TX": {
+"name": "St. Francis, Tex.",
+"p": [
+-101.678827,
+35.310866
+]
+},
+"RI_WILLTON_TX": {
+"name": "Willton, Tex.",
+"p": [
+-101.624392,
+35.385647
+]
+},
+"RI_DEAL_TX": {
+"name": "Deal, Tex.",
+"p": [
+-101.572728,
+35.57477
+]
+},
+"RI_FRITCH_TX": {
+"name": "Fritch, Tex.",
+"p": [
+-101.599137,
+35.642621
+]
+},
+"RI_SANFORD_TX": {
+"name": "Sanford, Tex.",
+"p": [
+-101.540034,
+35.698567
+]
+},
+"RI_OIL_CITY_TX": {
+"name": "Oil City, Tex.",
+"p": [
+-101.511651,
+35.746971
+]
+},
+"RI_STINNETT_TX": {
+"name": "Stinnett, Tex.",
+"p": [
+-101.435178,
+35.825153
+]
+},
+"RI_PRINGLE_TX": {
+"name": "Pringle, Tex.",
+"p": [
+-101.45432,
+35.945628
+]
+},
+"RI_MORSE_TX": {
+"name": "Morse, Tex.",
+"p": [
+-101.475147,
+36.022998
+]
+},
+"RI_GRUVER_TX": {
+"name": "Gruver, Tex.",
+"p": [
+-101.409031,
+36.265362
+]
+},
+"RI_BERNSTEIN_TX": {
+"name": "Bernstein, Tex.",
+"p": [
+-101.355099,
+36.401904
+]
+},
+"RI_HITCHLAND_OK": {
+"name": "Hitchland, Okla.",
+"p": [
+-101.305218,
+36.508867
+]
+},
+"RI_HARDESTY_OK": {
+"name": "Hardesty, Okla.",
+"p": [
+-101.187539,
+36.616943
+]
+},
+"RI_ADAMS_OK": {
+"name": "Adams, Okla.",
+"p": [
+-101.069249,
+36.763686
+]
+},
+"RI_BAKER_OK": {
+"name": "Baker, Okla.",
+"p": [
+-101.015835,
+36.870647
+]
+},
+"RI_STECKER_OK": {
+"name": "Stecker, Okla.",
+"p": [
+-98.314511,
+34.960551
+]
+},
+"RI_APACHE_OK": {
+"name": "Apache, Okla.",
+"p": [
+-98.367918,
+34.894574
+]
+},
+"RI_PARKER_OK": {
+"name": "Parker, Okla.",
+"p": [
+-98.371591,
+34.807587
+]
+},
+"RI_RICHARDS_SPUR_OK": {
+"name": "Richards Spur, Okla.",
+"p": [
+-98.383414,
+34.764219
+]
+},
+"RI_FORT_SILL_OK": {
+"name": "Fort Sill, Okla.",
+"p": [
+-98.380573,
+34.66389
+]
+},
+"RI_LAWTON_OK": {
+"name": "Lawton, Okla.",
+"p": [
+-98.387092,
+34.605799
+]
+},
+"RI_GERONIMO_OK": {
+"name": "Geronimo, Okla.",
+"p": [
+-98.389446,
+34.481931
+]
+},
+"RI_WALTERS_OK": {
+"name": "Walters, Okla.",
+"p": [
+-98.313633,
+34.358
+]
+},
+"RI_TEMPLE_OK": {
+"name": "Temple, Okla.",
+"p": [
+-98.235538,
+34.272481
+]
+},
+"RI_HASTINGS_OK": {
+"name": "Hastings, Okla.",
+"p": [
+-98.099773,
+34.216074
+]
+},
+"RI_VINEYARD_TX": {
+"name": "Vineyard, Tex.",
+"p": [
+-97.952996,
+33.156269
+]
+},
+"RI_STEWARTON_TX": {
+"name": "Stewarton, Tex.",
+"p": [
+-98.054348,
+33.167847
+]
+},
+"RI_JACKSBORO_TX": {
+"name": "Jacksboro, Tex.",
+"p": [
+-98.154632,
+33.200878
+]
+},
+"RI_BRYSON_TX": {
+"name": "Bryson, Tex.",
+"p": [
+-98.384506,
+33.157853
+]
+},
+"RI_GRAHAM_TX": {
+"name": "Graham, Tex.",
+"p": [
+-98.590201,
+33.110752
+]
+},
+"RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX": {
+"name": "Fort Worth (Texas & Pacific Station), Tex.",
+"p": [
+-97.3262,
+32.7462
+]
+},
+"RI_WAXAHACHIE_TX": {
+"name": "Waxahachie, Tex.",
+"p": [
+-96.848,
+32.383
+]
+},
+"RI_REAGOR_SPRINGS_TX": {
+"name": "Reagor Springs, Tex.",
+"p": [
+-96.770809,
+32.325153
+]
+},
+"RI_BARDWELL_TX": {
+"name": "Bardwell, Tex.",
+"p": [
+-96.6961,
+32.26904
+]
+},
+"RI_EMHOUSE_TX": {
+"name": "Emhouse, Tex.",
+"p": [
+-96.571178,
+32.173742
+]
+},
+"RI_CORSICANA_TX": {
+"name": "Corsicana, Tex.",
+"p": [
+-96.46887,
+32.09543
+]
+},
+"RI_NAVARRO_TX": {
+"name": "Navarro, Tex.",
+"p": [
+-96.385981,
+31.994772
+]
+},
+"RI_STREETMAN_TX": {
+"name": "Streetman, Tex.",
+"p": [
+-96.299772,
+31.884592
+]
+},
+"RI_KIRVIN_TX": {
+"name": "Kirvin, Tex.",
+"p": [
+-96.328323,
+31.772956
+]
+},
+"RI_TEAGUE_TX": {
+"name": "Teague, Tex.",
+"p": [
+-96.28386,
+31.62711
+]
+},
+"RI_FREESTONE_TX": {
+"name": "Freestone, Tex.",
+"p": [
+-96.257072,
+31.544249
+]
+},
+"RI_DONIE_TX": {
+"name": "Donie, Tex.",
+"p": [
+-96.236475,
+31.480814
+]
+},
+"RI_NEWBY_TX": {
+"name": "Newby, Tex.",
+"p": [
+-96.197173,
+31.365636
+]
+},
+"RI_CONCORD_TX": {
+"name": "Concord, Tex.",
+"p": [
+-96.161501,
+31.26082
+]
+},
+"RI_FLYNN_TX": {
+"name": "Flynn, Tex.",
+"p": [
+-96.124606,
+31.152127
+]
+},
+"RI_NORMANGEE_TX": {
+"name": "Normangee, Tex.",
+"p": [
+-96.11468,
+31.02963
+]
+},
+"RI_NORTH_ZULCH_TX": {
+"name": "North Zulch, Tex.",
+"p": [
+-96.092418,
+30.919138
+]
+},
+"RI_IOLA_TX": {
+"name": "Iola, Tex.",
+"p": [
+-96.091374,
+30.774225
+]
+},
+"RI_SINGLETON_TX": {
+"name": "Singleton, Tex.",
+"p": [
+-95.975358,
+30.664564
+]
+},
+"RI_SHIRO_TX": {
+"name": "Shiro, Tex.",
+"p": [
+-95.903454,
+30.62215
+]
+},
+"RI_RICHARDS_TX": {
+"name": "Richards, Tex.",
+"p": [
+-95.862882,
+30.543243
+]
+},
+"RI_DACUS_TX": {
+"name": "Dacus, Tex.",
+"p": [
+-95.815963,
+30.446784
+]
+},
+"RI_DOBBIN_TX": {
+"name": "Dobbin, Tex.",
+"p": [
+-95.777048,
+30.367748
+]
+},
+"RI_TOMBALL_TX": {
+"name": "Tomball, Tex.",
+"p": [
+-95.61605,
+30.09716
+]
+},
+"RI_BELT_JUNCTION_TX": {
+"name": "Belt Junction, Tex.",
+"p": [
+-95.559324,
+30.026549
+]
+},
+"ATSF_HOUSTON_TX": {
+"name": "Houston, Tex.",
+"p": [
+-95.35671,
+29.75679
+]
+}
+}
+}

@@ -5531,3 +5531,21 @@ railways seated interstate passengers in Maryland in 1948 (accounts speak of the
 Norfolk (Brendan, the same day): the Terminal Station moved 540 m west to his point (36.8431, -76.2819) for the Virginian and the Norfolk & Western. The Virginian reaches it over the (original) Norfolk Southern, on trackage rights, by his trace and his connecting curve
 (traces/ns/norfolk_brendan.geojson), drawn as Norfolk Southern track (own nsr, violet: Claude's pick); Norfolk - Roanoke now 243.3 miles for 243.1 printed. The N. & W.'s own track into the station and the
 Norfolk Southern's junction with it are his too: nothing dashed is left at Norfolk.
+
+## Version 533
+
+26 December 2026 (Brendan's images, Official Guide pages 920 - 931, and Mississippi Rails KMZs).
+
+- The Rock Island system (ri_build): Tables 1 - 54, 284 trains on 54 lines, with the Burlington-Rock Island (Table 57, its own label). Transcribed by train (tools/ri_gen/tables1.txt, tables2.txt); track by tools/ri_import.py and ri_hosts.py. Joined with the S.P. at Tucumcari
+  (Golden State 3 / 4, Imperial 39 / 40, 43 / 44; the S.P.'s 48 is the Rock Island's 44); the Zephyr Rocket's columns 561-62 and 61-562 cut and joined at Manly.
+- Colour (Brendan): the sky blue of the late "Route Rock" boxcars for the Rock Island, on its track and trains; it was a red hardly to be told from the S.P.'s. Train numbers in a darker blue (rock-ink).
+- Suburban trains: Chicago - Blue Island by the main line and by the suburban line through Beverly Hills. The table prints only their end times: Englewood and Beverly Hills estimated. The additional Joliet trains: the stops between estimated from the time they take.
+- Caboose service (Tables 7, 12, 21, 29, 36, 39, 40, 42 - 46, 52, 54) drawn as mixed trains.
+- Readings: No. 18 at Iowa Falls is printed 2.00 a.m., 35 minutes for the 76 miles from Des Moines: 3.00 estimated. Manhattan, Kan., printed mile 418.2, read 421.8. Table 11's miles beyond Postville Junction count the run to Postville and back: taken off. No. 814's What Cheer - Thornburg
+  is No. 815's own run: not drawn twice.
+- Ainsworth - Allerton on the new line of 1944 - 48; the timetable still prints the old line's miles (6 more Eldon - Allerton, 5 more Ainsworth - Eldon).
+- Dashed, no trace on file: the Burlington-Rock Island Dallas - Houston (by the towns; Dallas - Waxahachie the M.-K.-T.), Des Moines - Gowrie (M. & St. L.), St. Louis - Rock Island Junction by Carrie Avenue, Leeds Junction - Sheffield (Kansas City), South Omaha - Omaha, Kent - Camden,
+  Lecompte - Alexandria, Keokuk.
+- Not drawn: freight only (Tables 14, 24, 24a, 26, 30, 31, 55, 56, 58), buses (8, 10, 16), Tinsman - Warren (the Warren & Ouachita Valley, no track).
+- The Louisiana Southern (lsr): New Orleans (Elysian Fields and St. Claude, Brendan) - Braithwaite, motor trains 1 and 2. 17.6 miles of track, 14.6 printed: the difference is all between New Orleans and Meraux. The North Louisiana & Gulf (nlg): Hodge - Bienville, Nos. 9 and 10. shortlines_build, tools/la_short_gen.py.
+- Joliet, St. Joseph, Atchison and Houston union stations named so. Brinkley, Ark.: the Cotton Belt's station moved 1 km north to the crossing with the Rock Island.

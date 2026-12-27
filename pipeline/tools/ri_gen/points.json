@@ -1,0 +1,596 @@
+{
+"_pt": {
+"Chicago": [
+-87.632009,
+41.876315
+],
+"Englewood": [
+-87.627013,
+41.779579
+],
+"Blue Island": [
+-87.6795,
+41.6545
+],
+"Joliet": [
+-88.079221,
+41.524646
+],
+"Morris": [
+-88.4212,
+41.3602
+],
+"Ottawa": [
+-88.843,
+41.351
+],
+"La Salle": [
+-89.095,
+41.324
+],
+"Bureau": [
+-89.364,
+41.2885
+],
+"Geneseo": [
+-90.1545,
+41.453
+],
+"Moline": [
+-90.518,
+41.5065
+],
+"Rock Island": [
+-90.559,
+41.508
+],
+"Davenport": [
+-90.5743,
+41.525
+],
+"West Liberty": [
+-91.264,
+41.5715
+],
+"Iowa City": [
+-91.5325,
+41.6535
+],
+"Des Moines": [
+-93.62137,
+41.58385
+],
+"West Des Moines": [
+-93.708,
+41.569
+],
+"Atlantic": [
+-95.0165,
+41.411
+],
+"Council Bluffs": [
+-95.85247,
+41.24742
+],
+"Omaha": [
+-95.928703,
+41.25119
+],
+"Peoria": [
+-89.5925,
+40.687
+],
+"Lincoln": [
+-96.6955,
+40.8136
+],
+"Fairbury": [
+-97.176,
+40.133
+],
+"Belleville": [
+-97.6275,
+39.8272
+],
+"Phillipsburg": [
+-99.323,
+39.753
+],
+"Norton": [
+-99.892,
+39.832
+],
+"Goodland": [
+-101.711,
+39.3465
+],
+"Limon": [
+-103.689623,
+39.260877
+],
+"Denver": [
+-104.994913,
+39.757822
+],
+"Colorado Springs": [
+-104.832385,
+38.863606
+],
+"Keokuk": [
+-91.378655,
+40.391888
+],
+"Eldon": [
+-92.2215,
+40.918
+],
+"Mt. Zion": [
+-91.93527,
+40.78592
+],
+"St. Louis": [
+-90.207959,
+38.629009
+],
+"Carrie Avenue Yard": [
+-90.2195,
+38.676
+],
+"Eldon, Mo.": [
+-92.5815,
+38.3485
+],
+"Kansas City": [
+-94.585725,
+39.085712
+],
+"Kansas City, Kan.": [
+-94.634,
+39.0975
+],
+"Lawrence": [
+-95.23331,
+38.978404
+],
+"Topeka": [
+-95.6722,
+39.056
+],
+"McFarland": [
+-96.2395,
+39.051
+],
+"Herington": [
+-96.9495,
+38.6695
+],
+"Manhattan": [
+-96.56,
+39.177
+],
+"Gowrie": [
+-94.289979,
+42.284642
+],
+"Horton": [
+-95.53,
+39.661
+],
+"Beatrice": [
+-96.745,
+40.269
+],
+"Muscatine": [
+-91.040423,
+41.422744
+],
+"Columbus Jct.": [
+-91.361,
+41.28
+],
+"Allerton": [
+-93.367,
+40.708
+],
+"Trenton": [
+-93.613,
+40.079
+],
+"Excelsior Springs": [
+-94.280666,
+39.389344
+],
+"Hutchinson": [
+-97.925,
+38.051
+],
+"Pratt": [
+-98.738,
+37.644
+],
+"Bucklin": [
+-99.637,
+37.551
+],
+"Liberal": [
+-100.922,
+37.04
+],
+"Dalhart": [
+-102.518,
+36.062
+],
+"Tucumcari": [
+-103.726322,
+35.180807
+],
+"Cedar Rapids": [
+-91.6655,
+41.9767
+],
+"Postville Junction": [
+-91.62908,
+43.07819
+],
+"Postville": [
+-91.567352,
+43.087453
+],
+"Decorah": [
+-91.785629,
+43.295723
+],
+"St. Joseph": [
+-94.8521,
+39.7588
+],
+"Atchison": [
+-95.121443,
+39.560249
+],
+"Manly": [
+-93.203,
+43.287
+],
+"Mason City": [
+-93.2,
+43.153
+],
+"Iowa Falls": [
+-93.265,
+42.522
+],
+"Wichita": [
+-97.32896,
+37.68583
+],
+"Enid": [
+-97.874,
+36.4
+],
+"El Reno": [
+-97.954,
+35.532
+],
+"Chickasha": [
+-97.934,
+35.052
+],
+"Waurika": [
+-98.0,
+34.166
+],
+"Fort Worth": [
+-97.32379,
+32.74945
+],
+"Dallas": [
+-96.808488,
+32.776039
+],
+"Minneapolis": [
+-93.262425,
+44.980053
+],
+"St. Paul": [
+-93.084986,
+44.947035
+],
+"Farmington, Minn.": [
+-93.149397,
+44.62996
+],
+"Northfield": [
+-93.16782,
+44.45464
+],
+"Albert Lea": [
+-93.37,
+43.642
+],
+"Burlington": [
+-91.1005,
+40.8066
+],
+"Vinton": [
+-92.026,
+42.165
+],
+"Estherville": [
+-94.834,
+43.395
+],
+"Sioux Falls": [
+-96.721,
+43.5443
+],
+"Watertown": [
+-97.1115,
+44.902
+],
+"Summerset Junction": [
+-93.5437,
+41.44475
+],
+"Garner": [
+-93.603,
+43.101
+],
+"Little Rock": [
+-92.2599,
+34.7458
+],
+"Hot Springs": [
+-93.051846,
+34.50941
+],
+"Memphis": [
+-90.0596,
+35.13232
+],
+"Oklahoma City": [
+-97.5167,
+35.4585
+],
+"Shawnee": [
+-96.92,
+35.33
+],
+"McAlester": [
+-95.766,
+34.931
+],
+"Amarillo": [
+-101.82753,
+35.21299
+],
+"Mesa": [
+-91.4905,
+34.7835
+],
+"Brinkley": [
+-91.1925,
+34.888
+],
+"Camden": [
+-92.824703,
+33.59963
+],
+"Haskell": [
+-92.6325,
+34.501
+],
+"Tinsman": [
+-92.3515,
+33.6245
+],
+"Winnfield": [
+-92.638,
+31.925
+],
+"Alexandria": [
+-92.444,
+31.308
+],
+"Billings Junction": [
+-97.8619,
+36.4382
+],
+"Lawton": [
+-98.387,
+34.606
+],
+"Houston": [
+-95.35671,
+29.75679
+],
+"Corsicana": [
+-96.46887,
+32.09543
+],
+"Teague": [
+-96.28386,
+31.62711
+],
+"Dodge City": [
+-100.018,
+37.748
+],
+"Salina": [
+-97.614,
+38.8474
+],
+"Washington": [
+-91.691,
+41.3
+],
+"Oskaloosa": [
+-92.644,
+41.292
+],
+"Audubon": [
+-94.934,
+41.7205
+],
+"Butterfield": [
+-92.80816,
+34.42769
+],
+"Bridgeport, Tex.": [
+-97.76267,
+33.20908
+],
+"Waxahachie": [
+-96.848,
+32.383
+],
+"What Cheer": [
+-92.35554,
+41.40013
+],
+"Indianola": [
+-93.557559,
+41.365708
+],
+"Thornburg": [
+-92.3283,
+41.4585
+],
+"Fort Worth (T. & P. Station)": [
+-97.3262,
+32.7462
+],
+"Beverly Hills": [
+-87.667484,
+41.721123
+],
+"Minco": [
+-97.9445,
+35.3129
+],
+"Union City": [
+-97.9417,
+35.3912
+],
+"Waukomis": [
+-97.8964,
+36.2795
+],
+"Stinnett": [
+-101.443,
+35.827
+],
+"Raytown": [
+-94.4636,
+39.0086
+],
+"Hallam": [
+-96.787,
+40.537
+],
+"Clatonia": [
+-96.851,
+40.464
+]
+},
+"_gid": {
+"Chicago": "NYC_CHICAGO_LA_SALLE_STREET_ILL",
+"Englewood": "NYC_ENGLEWOOD_ILL",
+"Joliet": "ATSF_JOLIET_IL",
+"Omaha": "MILW_OMAHA_NE",
+"Denver": "UP_DENVER_CO",
+"Limon": "UP_LIMON_CO",
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"Kansas City": "MILW_KANSAS_CITY_MO",
+"Lawrence": "UP_LAWRENCE_KS",
+"Muscatine": "MILW_MUSCATINE_IA",
+"Excelsior Springs": "MILW_EXCELSIOR_SPRINGS_MO",
+"Tucumcari": "SP_TUCUMCARI_NM",
+"St. Joseph": "ATSF_ST_JOSEPH_MO",
+"Atchison": "ATSF_ATCHISON_U_D_KS",
+"Fort Worth": "SP_FORT_WORTH_UNION_STATION_TX",
+"Dallas": "SP_DALLAS_UNION_STATION_TX",
+"Minneapolis": "CP_MINNEAPOLIS",
+"St. Paul": "CP_ST_PAUL",
+"Farmington, Minn.": "MILW_FARMINGTON_MN",
+"Northfield": "MILW_NORTHFIELD_MN",
+"Memphis": "IC_MEMPHIS_CENTRAL_STATION_TN",
+"Brinkley": "SSW_BRINKLEY_AR",
+"Forrest City": "SSW_FORREST_CITY_AR",
+"Keokuk": "TPW_KEOKUK_IOWA",
+"Houston": "ATSF_HOUSTON_TX"
+},
+"_names": {
+"Rockford, Neb.": "Rockford",
+"Medford, Minn.": "Medford",
+"Granite, Iowa": "Granite",
+"Maple Hill, Iowa": "Maple Hill",
+"Sheffield, Iowa": "Sheffield",
+"Monroe, Okla.": "Monroe",
+"Belleville, Ark.": "Belleville",
+"Walters, Minn.": "Walters",
+"Fairview, Kan.": "Fairview",
+"Stockdale, Mo.": "Stockdale",
+"Homestead, Okla.": "Homestead",
+"Burlington, Colo.": "Burlington",
+"Stevens, Iowa": "Stevens",
+"Little Rock, Iowa": "Little Rock",
+"Bridgeport, Okla.": "Bridgeport",
+"Morse, Tex.": "Morse",
+"Rockford, Iowa": "Rockford",
+"Enterprise, Kan.": "Enterprise",
+"Eldon, Mo.": "Eldon",
+"Stuttgart, Kan.": "Stuttgart",
+"Houston, Ark.": "Houston",
+"Granite, Okla.": "Granite",
+"Hartford, Iowa": "Hartford",
+"Enterprise, Iowa": "Enterprise",
+"Farmington, Minn.": "Farmington",
+"Kansas City, Kan.": "Kansas City, Kansas (Rock Island Station)",
+"Thompson, Iowa": "Thompson",
+"Medford, Mo.": "Medford",
+"Carlisle, Iowa": "Carlisle",
+"Gruver, Iowa": "Gruver",
+"Medford, Okla.": "Medford",
+"Perry, Ark.": "Perry",
+"Stuart, Okla.": "Stuart",
+"Bridgeport, Tex.": "Bridgeport",
+"Columbus Jct.": "Columbus Junction",
+"Oklahoma City": "Oklahoma City (Union Station)",
+"Mt. Zion": "Mt. Zion",
+"Cedar Rapids": "Cedar Rapids (Union Station)",
+"Fort Worth (T. & P. Station)": "Fort Worth (Texas & Pacific Station)"
+},
+"_st": {
+"Mahaska": "KS",
+"Narka": "KS",
+"Omaha": "NE",
+"Chicago": "IL"
+},
+"bases": {
+"t01": {
+"pt": {
+"Booneville": [
+-93.876282,
+41.524975
+]
+}
+},
+"t41": {
+"pt": {
+"Booneville": [
+-93.921,
+35.14
+]
+}
+},
+"t39": {
+"pt": {
+"Ponca City Yard": [
+-97.1,
+36.695
+]
+}
+}
+}
+}

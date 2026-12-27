@@ -1,0 +1,16 @@
+# Rock Island Railroad, Official Guide, May 1948: line 22 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1076 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Eldon, Iowa|RI_ELDON_IA",1,E,2.10p
+5.0,"Selma, Iowa|RI_SELMA_IA",0,E,f2.19p
+9.0,"Douds, Iowa|RI_DOUDS_IA",0,E,2.27p
+18.0,"Mt. Zion, Iowa|RI_MT_ZION_IA",1,E,2.45p
+22.0,"Keosauqua, Iowa|RI_KEOSAUQUA_IA",0,E,ar 3.20p / lv 3.30p
+26.0,"Mt. Zion, Iowa|RI_MT_ZION_IA",1,E,3.50p
+33.0,"Bentonsport, Iowa|RI_BENTONSPORT_IA",0,E,f4.03p
+36.0,"Bonaparte, Iowa|RI_BONAPARTE_IA",0,E,f4.11p
+42.0,"Farmington, Iowa|RI_FARMINGTON_IA",0,E,f4.20p
+46.0,"Croton, Iowa|RI_CROTON_IA",0,E,f4.35p
+52.0,"Belfast, Iowa|RI_BELFAST_IA",0,E,f4.50p
+57.0,"Sand Prairie, Iowa|RI_SAND_PRAIRIE_IA",0,E,f5.10p
+72.0,"Keokuk, Iowa|TPW_KEOKUK_IOWA",1,E,6.15p

@@ -1,0 +1,14 @@
+# Rock Island Railroad, Official Guide, May 1948: line 30 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=673 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+#train col=c1 num=674 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Tinsman, Ark.|RI_TINSMAN_AR",1,E,1.30a,11.00p
+6.2,"Banks, Ark.|RI_BANKS_AR",0,E,1.55a,10.10p
+10.9,"Craney, Ark.|RI_CRANEY_AR",0,E,,f9.05p
+16.8,"Hermitage, Ark.|RI_HERMITAGE_AR",0,E,2.30a,8.45p
+21.5,"Ingalls, Ark.|RI_INGALLS_AR",0,E,f2.45a,f7.45p
+26.4,"Vick, Ark.|RI_VICK_AR",0,E,f2.55a,f7.30p
+29.3,"Broad, Ark.|RI_BROAD_AR",0,E,f3.05a,f7.15p
+37.5,"Whitlow, Ark.|RI_WHITLOW_AR",0,E,f3.30a,f6.50p
+38.5,"Whitlow Junction, Ark.|RI_WHITLOW_JUNCTION_AR",0,E,f3.40a,f6.45p
+43.2,"Crossett, Ark.|RI_CROSSETT_AR",1,E,4.00a,6.00p

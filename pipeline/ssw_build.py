@@ -24,6 +24,7 @@ SHARE = {('st louis union station', 'MO'): 'NYC_ST_LOUIS_UNION_STATION_MO', ('da
 HAND = {('valley jct', 'IL'): (-90.15564, 38.59733, 'Valley Junction, where the Cotton Belt (over the Missouri Pacific from Thebes) meets the TRRA (Mississippi Rails / TRRA piece ends)', 300),
         ('memphis union station', 'TN'): (-90.05559690, 35.13245285, 'Memphis Union Station, the end of Brendan\'s Memphis Union Station Co. access trace', 300),
         ('hodge', 'TX'): (-97.313013, 32.81134, 'Hodge, 5 printed miles short of Fort Worth on the Mississippi Rails Commerce - Fort Worth line (Claude, approximate; Brendan: cab service on to Fort Worth)', 800),
+        ('brinkley', 'AR'): (-91.19128, 34.88760, 'Brinkley Union Station, at the crossing of the Cotton Belt and the Rock Island (Claude)', 600),
         ('north little rock yard', 'AR'): (-92.2506359, 34.7636700, 'North Little Rock Yard, the end of the Altheimer - Little Rock line (Mississippi Rails piece end)', 600),
         ('texarkana union station', 'TX'): (-94.0425, 33.42, 'Texarkana Union Station (Brendan, 33 25 12 N 94 2 33 W)', 600),
         ('caraway jct', 'AR'): (-90.31948, 35.75635, 'Caraway Junction, the start of Brendan\'s Rivervale branch trace', 300),

@@ -1,0 +1,14 @@
+# Rock Island Railroad, Official Guide, May 1948: line 29 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=303 dir=down days="ex Sun" kind=motor
+#train col=c1 num=302 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Trenton, Mo.|RI_TRENTON_MO",1,E,8.30a,8.50p
+8.0,"Hickory Creek, Mo.|RI_HICKORY_CREEK_MO",0,E,f8.40a,f8.32p
+16.0,"Jamesport, Mo.|RI_JAMESPORT_MO",0,E,9.00a,8.16p
+25.0,"Gallatin, Mo.|RI_GALLATIN_MO",0,E,9.20a,7.58p
+33.0,"Altamont, Mo.|RI_ALTAMONT_MO",0,E,f9.35a,f7.43p
+42.0,"Weatherby, Mo.|RI_WEATHERBY_MO",0,E,f9.50a,f7.26p
+50.0,"Maysville, Mo.|RI_MAYSVILLE_MO",0,E,10.03a,7.12p
+54.0,"Amity, Mo.|RI_AMITY_MO",0,E,f10.11a,f7.01p
+62.0,"Clarksdale, Mo.|RI_CLARKSDALE_MO",0,E,f10.26a,f6.46p
+82.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,11.15a,6.01p

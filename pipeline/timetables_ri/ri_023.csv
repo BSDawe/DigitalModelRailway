@@ -1,0 +1,21 @@
+# Rock Island Railroad, Official Guide, May 1948: line 23 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=501 dir=down days="daily" kind=passenger name="Peoria Rocket"
+#train col=c1 num=503 dir=down days="daily" kind=passenger name="Peoria Rocket"
+#train col=c2 num=502 dir=up days="daily" kind=passenger name="Peoria Rocket"
+#train col=c3 num=504 dir=up days="daily" kind=passenger name="Peoria Rocket"
+#train col=c4 num=209 dir=down days="daily" kind=passenger
+#train col=c5 num=213 dir=down days="daily" kind=passenger
+#train col=c6 num=230 dir=up days="daily" kind=passenger
+#train col=c7 num=210 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Chicago, Ill.|NYC_CHICAGO_LA_SALLE_STREET_ILL",1,E,11.00a,7.00p,10.10a,5.45p,,,,
+6.6,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,11.09a,7.09p,9.58a,5.33p,,,,
+84.5,"Ottawa, Ill.|RI_OTTAWA_IL",1,E,12.18p,8.18p,8.41a,4.14p,,,,
+99.1,"La Salle, Ill.|RI_LA_SALLE_IL",1,E,12.32p,8.32p,8.26a,3.58p,,,,
+114.2,"Bureau, Ill.|RI_BUREAU_IL",1,E,,,8.12a,3.42p,5.30a,8.20p,2.40a,7.15p
+122.2,"Putnam, Ill.|RI_PUTNAM_IL",0,E,,,,,5.40a,,,
+128.2,"Henry, Ill.|RI_HENRY_IL",0,E,,,,,5.50a,f8.37p,2.17a,6.55p
+134.2,"Sparland, Ill.|RI_SPARLAND_IL",0,E,,,,,6.00a,f8.45p,2.08a,f6.47p
+143.2,"Chillicothe, Ill.|RI_CHILLICOTHE_IL",0,E,,,,,6.15a,8.55p,1.58a,6.38p
+151.2,"Mossville, Ill.|RI_MOSSVILLE_IL",0,E,,,,,f6.24a,,,
+161.2,"Peoria, Ill.|RI_PEORIA_IL",1,E,1.35p,9.35p,7.30a,3.00p,6.45a,9.25p,1.30a,6.15p

@@ -1,0 +1,26 @@
+# Rock Island Railroad, Official Guide, May 1948: line 56 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=810 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Decorah, Iowa|RI_DECORAH_IA",1,E,6.15a
+7.1,"Nordness, Iowa|RI_NORDNESS_IA",0,E,f6.37a
+14.4,"Ossian, Iowa|RI_OSSIAN_IA",0,E,7.00a
+19.5,"Castalia, Iowa|RI_CASTALIA_IA",0,E,7.15a
+23.2,"Postville Junction, Iowa|RI_POSTVILLE_JUNCTION_IA",0,E,7.30a
+26.3,"Postville, Iowa|RI_POSTVILLE_IA",1,E,ar 7.50a / lv 8.00a
+29.4,"Postville Junction, Iowa|RI_POSTVILLE_JUNCTION_IA",0,E,8.15a
+35.9,"Clermont, Iowa|RI_CLERMONT_IA",0,E,8.40a
+39.2,"Elgin, Iowa|RI_ELGIN_IA",0,E,8.55a
+43.3,"Brainard, Iowa|RI_BRAINARD_IA",0,E,f9.10a
+49.9,"West Union, Iowa|RI_WEST_UNION_IA",0,E,9.35a
+55.6,"Donnan, Iowa|RI_DONNAN_IA",0,E,9.55a
+57.9,"Randalia, Iowa|RI_RANDALIA_IA",0,E,10.05a
+64.1,"Maynard, Iowa|RI_MAYNARD_IA",0,E,10.35a
+70.9,"Oelwein, Iowa|RI_OELWEIN_IA",0,E,11.50a
+75.1,"Hazleton, Iowa|RI_HAZLETON_IA",0,E,12.02p
+85.6,"Independence, Iowa|RI_INDEPENDENCE_IA",0,E,12.45p
+93.5,"Rowley, Iowa|RI_ROWLEY_IA",0,E,1.10p
+100.1,"Walker, Iowa|RI_WALKER_IA",0,E,1.35p
+106.8,"Center Point, Iowa|RI_CENTER_POINT_IA",0,E,2.00p
+114.5,"Toddville, Iowa|RI_TODDVILLE_IA",0,E,f2.30p
+120.3,"Linn, Iowa|RI_LINN_IA",0,E,3.00p
+124.8,"Cedar Rapids (Union Station), Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,3.30p

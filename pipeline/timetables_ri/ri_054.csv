@@ -1,0 +1,55 @@
+# Rock Island Railroad, Official Guide, May 1948: line 54 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="daily" kind=motor
+#train col=c1 num=20 dir=up days="daily" kind=motor
+#train col=c2 num=89 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=88 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cedar Rapids (Union Station), Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,2.10a,11.30p,,
+14.2,"Shellsburg, Iowa|RI_SHELLSBURG_IA",0,E,f2.34a,,,
+23.6,"Vinton, Iowa|RI_VINTON_IA",1,E,2.47a,10.50p,10.00a,12.35p
+30.1,"Garrison, Iowa|RI_GARRISON_IA",0,E,2.57a,10.29p,10.15a,11.55a
+39.0,"Dysart, Iowa|RI_DYSART_IA",0,E,3.13a,10.13p,10.40a,11.35a
+47.5,"Traer, Iowa|RI_TRAER_IA",0,E,3.30a,9.58p,11.05a,11.05a
+54.1,"Dinsdale, Iowa|RI_DINSDALE_IA",0,E,3.40a,9.45p,11.30a,10.15a
+59.7,"Reinbeck, Iowa|RI_REINBECK_IA",0,E,3.50a,9.34p,11.50a,10.00a
+63.7,"Morrison, Iowa|RI_MORRISON_IA",0,E,4.00a,9.23p,12.00p,9.45a
+69.0,"Grundy Center, Iowa|RI_GRUNDY_CENTER_IA",0,E,4.10a,9.14p,12.20p,9.25a
+71.7,"Holland, Iowa|RI_HOLLAND_IA",0,E,4.15a,9.05p,12.30p,9.10a
+78.9,"Wellsburg, Iowa|RI_WELLSBURG_IA",0,E,4.27a,8.54p,12.50p,8.50a
+85.4,"Cleves, Iowa|RI_CLEVES_IA",0,E,f4.37a,f8.44p,1.05p,8.30a
+87.3,"Abbott Crossing, Iowa|RI_ABBOTT_CROSSING_IA",0,E,f4.40a,f8.41p,1.10p,8.25a
+90.4,"Robertson, Iowa|RI_ROBERTSON_IA",0,E,f4.45a,f8.37p,f1.20p,f8.15a
+97.4,"Iowa Falls, Iowa|RI_IOWA_FALLS_IA",1,E,ar 5.05a / lv 5.20a,8.25p,1.50p,8.00a
+103.9,"Burdette, Iowa|RI_BURDETTE_IA",0,E,,f7.56p,,
+107.7,"Popejoy, Iowa|RI_POPEJOY_IA",0,E,f5.39a,f7.50p,,
+113.4,"Dows, Iowa|RI_DOWS_IA",0,E,5.48a,7.40p,,
+119.6,"Galt, Iowa|RI_GALT_IA",0,E,5.57a,7.28p,,
+126.8,"Clarion, Iowa|RI_CLARION_IA",0,E,6.12a,7.16p,,
+131.8,"Holmes, Iowa|RI_HOLMES_IA",0,E,6.20a,f7.04p,,
+136.3,"Goldfield, Iowa|RI_GOLDFIELD_IA",0,E,6.29a,6.57p,,
+144.6,"Hardy, Iowa|RI_HARDY_IA",0,E,6.42a,6.44p,,
+152.9,"Livermore, Iowa|RI_LIVERMORE_IA",0,E,6.56a,6.31p,,
+158.3,"Bode, Iowa|RI_BODE_IA",0,E,7.06a,6.20p,,
+163.4,"Ottosen, Iowa|RI_OTTOSEN_IA",0,E,7.14a,6.11p,,
+168.9,"West Bend, Iowa|RI_WEST_BEND_IA",0,E,7.25a,6.02p,,
+175.2,"Rodman, Iowa|RI_RODMAN_IA",0,E,7.34a,5.52p,,
+184.8,"Emmetsburg, Iowa|RI_EMMETSBURG_IA",0,E,7.53a,5.39p,,
+190.7,"Osgood, Iowa|RI_OSGOOD_IA",0,E,8.02a,f5.27p,,
+194.7,"Graettinger, Iowa|RI_GRAETTINGER_IA",0,E,8.08a,5.21p,,
+200.9,"Wallingford, Iowa|RI_WALLINGFORD_IA",0,E,8.18a,f5.10p,,
+207.0,"Estherville, Iowa|RI_ESTHERVILLE_IA",1,E,ar 8.40a / lv 8.50a,ar 4.50p / lv 5.00p,,
+213.9,"Superior, Iowa|RI_SUPERIOR_IA",0,E,9.05a,4.30p,,
+223.5,"Spirit Lake, Iowa|RI_SPIRIT_LAKE_IA",0,E,9.23a,4.14p,,
+228.5,"Montgomery, Iowa|RI_MONTGOMERY_IA",0,E,9.30a,4.04p,,
+234.8,"Lake Park, Iowa|RI_LAKE_PARK_IA",0,E,9.41a,3.55p,,
+240.6,"Harris, Iowa|RI_HARRIS_IA",0,E,9.51a,3.44p,,
+246.0,"Ocheyedan, Iowa|RI_OCHEYEDAN_IA",0,E,10.00a,3.35p,,
+257.4,"Sibley, Iowa|RI_SIBLEY_IA",0,E,10.20a,3.15p,,
+265.0,"Little Rock, Iowa|RI_LITTLE_ROCK_IA",0,E,10.31a,3.00p,,
+273.8,"Ellsworth, Minn.|RI_ELLSWORTH_MN",0,E,10.47a,2.46p,,
+283.5,"Rock Rapids, Iowa|RI_ROCK_RAPIDS_IA",0,E,11.02a,2.28p,,
+292.3,"Lester, Iowa|RI_LESTER_IA",0,E,11.17a,2.13p,,
+297.6,"Larchwood, Iowa|RI_LARCHWOOD_IA",0,E,11.25a,2.02p,,
+304.4,"Granite, S. Dak.|RI_GRANITE_SD",0,E,,f1.52p,,
+309.6,"Shindler, S. Dak.|RI_SHINDLER_SD",0,E,f11.43a,f1.44p,,
+316.2,"Sioux Falls, S. Dak.|RI_SIOUX_FALLS_SD",1,E,12.10p,1.30p,,

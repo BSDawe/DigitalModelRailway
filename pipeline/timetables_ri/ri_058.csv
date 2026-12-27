@@ -1,0 +1,31 @@
+# Rock Island Railroad, Official Guide, May 1948: line 58 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger name="Sam Houston Zephyr"
+#train col=c1 num=4 dir=up days="daily" kind=passenger name="Sam Houston Zephyr"
+#train col=c2 num=12 dir=up days="daily" kind=passenger
+#train col=c3 num=11 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Fort Worth (Texas & Pacific Station), Tex.|RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",1,E,5.00p,2.55p,,
+33.0,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,ar 5.45p / lv 6.00p,ar 2.05p / lv 2.10p,7.50p,1.01p
+63.8,"Waxahachie, Tex.|RI_WAXAHACHIE_TX",1,E,6.39p,1.19p,6.53p,1.56p
+76.1,"Bardwell, Tex.|RI_BARDWELL_TX",0,E,,,f6.32p,f2.12p
+86.4,"Emhouse, Tex.|RI_EMHOUSE_TX",0,E,,,f6.19p,f2.28p
+94.9,"Corsicana, Tex.|RI_CORSICANA_TX",1,E,7.10p,12.50p,6.07p,2.42p
+103.3,"Navarro, Tex.|RI_NAVARRO_TX",0,E,,,f5.53p,f2.55p
+112.4,"Streetman, Tex.|RI_STREETMAN_TX",0,E,,,5.42p,3.07p
+120.2,"Kirvin, Tex.|RI_KIRVIN_TX",0,E,,,f5.31p,f3.19p
+130.6,"Teague, Tex.|RI_TEAGUE_TX",1,E,7.40p,12.15p,ar 5.10p / lv 5.15p,ar 3.36p / lv 3.45p
+136.8,"Freestone, Tex.|RI_FREESTONE_TX",0,E,,,f5.03p,f3.56p
+141.6,"Donie, Tex.|RI_DONIE_TX",0,E,,,f4.56p,f4.04p
+150.3,"Newby, Tex.|RI_NEWBY_TX",0,E,,,4.43p,4.16p
+158.3,"Concord, Tex.|RI_CONCORD_TX",0,E,,,f4.30p,f4.30p
+166.5,"Flynn, Tex.|RI_FLYNN_TX",0,E,,,4.13p,4.44p
+175.4,"Normangee, Tex.|RI_NORMANGEE_TX",0,E,,,3.57p,5.00p
+183.2,"North Zulch, Tex.|RI_NORTH_ZULCH_TX",0,E,,,3.41p,5.12p
+193.2,"Iola, Tex.|RI_IOLA_TX",0,E,,,3.25p,5.28p
+204.5,"Singleton, Tex.|RI_SINGLETON_TX",0,E,,,3.07p,5.47p
+209.7,"Shiro, Tex.|RI_SHIRO_TX",0,E,,,2.51p,5.56p
+215.9,"Richards, Tex.|RI_RICHARDS_TX",0,E,,,2.45p,6.06p
+223.1,"Dacus, Tex.|RI_DACUS_TX",0,E,,,f2.33p,f6.17p
+229.1,"Dobbin, Tex.|RI_DOBBIN_TX",0,E,,,f2.22p,f6.27p
+250.2,"Tomball, Tex.|RI_TOMBALL_TX",0,E,,,1.50p,7.03p
+282.6,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,10.00p,10.00a,1.01p,7.50p

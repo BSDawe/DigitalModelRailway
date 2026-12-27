@@ -1,0 +1,21 @@
+# Rock Island Railroad, Official Guide, May 1948: line 20 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=225 dir=down days="daily" kind=passenger
+#train col=c1 num=243 dir=down days="daily" kind=passenger
+#train col=c2 num=226 dir=up days="daily" kind=passenger
+#train col=c3 num=244 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"McFarland, Kan.|RI_MCFARLAND_KS",1,E,12.10a,11.05a,6.25a,7.30p
+9.0,"Wabaunsee, Kan.|RI_WABAUNSEE_KS",0,E,,f11.17a,,f7.11p
+13.8,"Zeandale, Kan.|RI_ZEANDALE_KS",0,E,,f11.25a,,f7.01p
+20.9,"Manhattan, Kan.|RI_MANHATTAN_KS",1,E,12.57a,11.39a,5.50a,6.46p
+30.2,"Keats, Kan.|RI_KEATS_KS",0,E,,f11.52a,,f6.31p
+38.8,"Riley, Kan.|RI_RILEY_KS",0,E,1.21a,12.05p,5.25a,6.20p
+45.6,"Bala, Kan.|RI_BALA_KS",0,E,,f12.16p,,f6.08p
+51.7,"Broughton, Kan.|RI_BROUGHTON_KS",0,E,,f12.29p,,f5.58p
+57.5,"Clay Center, Kan.|RI_CLAY_CENTER_KS",0,E,2.04a,12.43p,4.55a,5.48p
+64.9,"Morganville, Kan.|RI_MORGANVILLE_KS",0,E,,12.56p,,5.33p
+73.1,"Clifton, Kan.|RI_CLIFTON_KS",0,E,2.33a,1.14p,4.31a,5.18p
+79.4,"Clyde, Kan.|RI_CLYDE_KS",0,E,2.50a,1.24p,4.16a,5.07p
+87.8,"Agenda, Kan.|RI_AGENDA_KS",0,E,3.07a,1.39p,4.03a,4.55p
+94.3,"Cuba, Kan.|RI_CUBA_KS",0,E,3.20a,1.48p,3.51a,4.45p
+104.1,"Belleville, Kan.|RI_BELLEVILLE_KS",1,E,3.35a,2.05p,3.35a,4.30p

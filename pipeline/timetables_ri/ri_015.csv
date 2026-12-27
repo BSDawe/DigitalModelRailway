@@ -1,0 +1,23 @@
+# Rock Island Railroad, Official Guide, May 1948: line 15 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=89 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=80 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Horton, Kan.|RI_HORTON_KS",1,E,10.40a,3.00p
+5.6,"Mercier, Kan.|RI_MERCIER_KS",0,E,f10.55a,f2.35p
+9.8,"Powhattan, Kan.|RI_POWHATTAN_KS",0,E,11.10a,2.20p
+17.9,"Fairview, Kan.|RI_FAIRVIEW_KS",0,E,11.35a,1.45p
+23.7,"Sabetha, Kan.|RI_SABETHA_KS",0,E,11.55a,1.20p
+27.2,"Berwick, Kan.|RI_BERWICK_KS",0,E,f12.10p,f1.05p
+34.6,"Bern, Kan.|RI_BERN_KS",0,E,12.35p,12.35p
+42.7,"Du Bois, Nebr.|RI_DU_BOIS_NE",0,E,1.05p,12.05p
+51.1,"Pawnee, Nebr.|RI_PAWNEE_NE",0,E,1.35p,11.35a
+59.0,"Steinauer, Nebr.|RI_STEINAUER_NE",0,E,2.05p,11.03a
+63.5,"Mayberry, Nebr.|RI_MAYBERRY_NE",0,E,f2.20p,f10.48a
+68.7,"Lewiston, Nebr.|RI_LEWISTON_NE",0,E,2.40p,10.30a
+73.8,"Virginia, Nebr.|RI_VIRGINIA_NE",0,E,3.00p,10.15a
+79.8,"Rockford, Nebr.|RI_ROCKFORD_NE",0,E,3.20p,9.55a
+88.4,"Beatrice, Nebr.|RI_BEATRICE_NE",1,E,4.00p,9.25a
+96.8,"Ellis, Nebr.|RI_ELLIS_NE",0,E,4.25p,8.25a
+102.4,"Harbine, Nebr.|RI_HARBINE_NE",0,E,4.45p,8.05a
+108.4,"Jansen, Nebr.|RI_JANSEN_NE",0,E,5.00p,7.45a
+115.2,"Fairbury, Nebr.|RI_FAIRBURY_NE",1,E,5.15p,7.30a

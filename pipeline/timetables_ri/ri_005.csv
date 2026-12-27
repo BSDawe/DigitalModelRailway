@@ -1,0 +1,53 @@
+# Rock Island Railroad, Official Guide, May 1948: line 5 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=motor
+#train col=c1 num=24 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,9.30a,6.50p
+6.9,"Carrie Avenue Yard, Mo.|RI_CARRIE_AVENUE_YARD_MO",0,E,9.55a,6.25p
+17.1,"Lackland, Mo.|RI_LACKLAND_MO",0,E,10.17a,6.00p
+19.6,"Maryland Heights, Mo.|RI_MARYLAND_HEIGHTS_MO",0,E,f10.22a,f5.53p
+22.3,"Vigus, Mo.|RI_VIGUS_MO",0,E,f10.26a,f5.48p
+31.1,"Chesterfield, Mo.|RI_CHESTERFIELD_MO",0,E,10.40a,5.31p
+37.7,"Centaur, Mo.|RI_CENTAUR_MO",0,E,f10.50a,5.17p
+42.2,"St. Albans, Mo.|RI_ST_ALBANS_MO",0,E,f11.01a,5.05p
+44.0,"Oetters, Mo.|RI_OETTERS_MO",0,E,f11.05a,f5.00p
+50.3,"Labadie, Mo.|RI_LABADIE_MO",0,E,f11.10a,4.54p
+55.5,"Villa Ridge, Mo.|RI_VILLA_RIDGE_MO",0,E,f11.20a,f4.43p
+63.8,"Union, Mo.|RI_UNION_MO",0,E,11.35a,4.31p
+75.9,"Beaufort, Mo.|RI_BEAUFORT_MO",0,E,f11.58a,f4.10p
+78.3,"Leslie, Mo.|RI_LESLIE_MO",0,E,f12.04p,f4.05p
+85.0,"Gerald, Mo.|RI_GERALD_MO",0,E,12.15p,3.55p
+89.0,"Rosebud, Mo.|RI_ROSEBUD_MO",0,E,12.22p,3.48p
+95.8,"Owensville, Mo.|RI_OWENSVILLE_MO",0,E,12.34p,3.37p
+99.8,"Canaan, Mo.|RI_CANAAN_MO",0,E,f12.40p,f3.28p
+104.4,"Bland, Mo.|RI_BLAND_MO",0,E,12.47p,3.22p
+109.5,"Belle, Mo.|RI_BELLE_MO",0,E,12.57p,3.14p
+115.1,"Summerfield, Mo.|RI_SUMMERFIELD_MO",0,E,f1.07p,f2.59p
+118.6,"Gascondy, Mo.|RI_GASCONDY_MO",0,E,f1.15p,f2.51p
+122.5,"Freeburg, Mo.|RI_FREEBURG_MO",0,E,1.21p,2.47p
+129.4,"Argyle, Mo.|RI_ARGYLE_MO",0,E,1.33p,2.37p
+138.9,"Meta, Mo.|RI_META_MO",0,E,1.52p,2.21p
+149.0,"Henley, Mo.|RI_HENLEY_MO",0,E,2.07p,2.07p
+153.8,"Eugene, Mo.|RI_EUGENE_MO",0,E,2.15p,1.50p
+157.9,"Etterville, Mo.|RI_ETTERVILLE_MO",0,E,f2.24p,f1.40p
+164.2,"Eldon, Mo.|RI_ELDON_MO",1,E,3.01p,1.30p
+170.2,"Barnett, Mo.|RI_BARNETT_MO",0,E,3.12p,12.50p
+176.0,"Marvin, Mo.|RI_MARVIN_MO",0,E,f3.18p,f12.41p
+181.3,"Versailles, Mo.|RI_VERSAILLES_MO",0,E,3.28p,12.35p
+190.2,"Stover, Mo.|RI_STOVER_MO",0,E,3.42p,12.20p
+203.1,"Cole Camp, Mo.|RI_COLE_CAMP_MO",0,E,4.01p,f12.00p
+209.7,"Ionia, Mo.|RI_IONIA_MO",0,E,4.10p,11.50a
+215.2,"Brandon, Mo.|RI_BRANDON_MO",0,E,f4.18p,f11.41a
+220.6,"Windsor, Mo.|RI_WINDSOR_MO",0,E,4.32p,11.32a
+225.0,"Bowen, Mo.|RI_BOWEN_MO",0,E,f4.40p,f11.19a
+231.3,"Leeton, Mo.|RI_LEETON_MO",0,E,4.50p,11.11a
+233.9,"Post Oak, Mo.|RI_POST_OAK_MO",0,E,f4.54p,f11.07a
+239.7,"Chilhowee, Mo.|RI_CHILHOWEE_MO",0,E,5.03p,10.59a
+244.6,"Denton, Mo.|RI_DENTON_MO",0,E,f5.10p,f10.51a
+249.7,"Medford, Mo.|RI_MEDFORD_MO",0,E,f5.18p,f10.44a
+257.3,"Hadsell, Mo.|RI_HADSELL_MO",0,E,f5.30p,f10.35a
+261.8,"Wingate, Mo.|RI_WINGATE_MO",0,E,f5.37p,f10.28a
+267.2,"Pleasant Hill, Mo.|RI_PLEASANT_HILL_MO",0,E,5.45p,10.23a
+273.0,"Greenwood, Mo.|RI_GREENWOOD_MO",0,E,f5.54p,f10.12a
+285.0,"Raytown, Mo.|RI_RAYTOWN_MO",1,E,6.14p,9.53a
+299.8,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,7.00p,9.20a

@@ -1,0 +1,8 @@
+# Rock Island Railroad, Official Guide, May 1948: line 51 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1042 dir=down days="ex Sun" kind=motor
+#train col=c1 num=1043 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,11.25a,2.45p
+8.0,"Kenmoor, Mo.|RI_KENMOOR_MO",0,E,f11.45a,
+14.0,"Rushville, Mo.|RI_RUSHVILLE_MO",0,E,11.53a,2.03p
+20.0,"Atchison, Kan.|ATSF_ATCHISON_U_D_KS",1,E,12.05p,1.45p

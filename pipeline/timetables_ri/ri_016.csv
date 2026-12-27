@@ -1,0 +1,21 @@
+# Rock Island Railroad, Official Guide, May 1948: line 16 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=998 dir=down days="daily" kind=mixed
+#train col=c1 num=997 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Amarillo, Tex.|RI_AMARILLO_TX",1,E,6.00a,4.45p
+11.0,"St. Francis, Tex.|RI_ST_FRANCIS_TX",0,E,f6.42a,f2.10p
+17.0,"Willton, Tex.|RI_WILLTON_TX",0,E,f6.59a,f1.30p
+31.0,"Deal, Tex.|RI_DEAL_TX",0,E,f7.36a,f12.50p
+36.0,"Fritch, Tex.|RI_FRITCH_TX",0,E,7.51a,f12.40p
+42.0,"Sanford, Tex.|RI_SANFORD_TX",0,E,8.25a,12.15p
+47.0,"Oil City, Tex.|RI_OIL_CITY_TX",0,E,f8.55a,f11.10a
+55.0,"Stinnett, Tex.|RI_STINNETT_TX",1,E,9.45a,10.47a
+65.0,"Pringle, Tex.|RI_PRINGLE_TX",0,E,f10.17a,f10.17a
+71.0,"Morse, Tex.|RI_MORSE_TX",0,E,11.00a,9.55a
+90.0,"Gruver, Tex.|RI_GRUVER_TX",0,E,12.00p,9.00a
+100.0,"Bernstein, Tex.|RI_BERNSTEIN_TX",0,E,f12.25p,f8.35a
+108.0,"Hitchland, Okla.|RI_HITCHLAND_OK",0,E,12.50p,8.10a
+118.0,"Hardesty, Okla.|RI_HARDESTY_OK",0,E,1.20p,f7.45a
+132.0,"Adams, Okla.|RI_ADAMS_OK",0,E,1.53p,f7.15a
+140.0,"Baker, Okla.|RI_BAKER_OK",0,E,2.11p,f6.45a
+153.0,"Liberal, Kan.|RI_LIBERAL_KS",1,E,2.45p,6.15a

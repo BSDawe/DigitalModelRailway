@@ -1,0 +1,40 @@
+# Rock Island Railroad, Official Guide, May 1948: line 8 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="daily" kind=passenger
+#train col=c1 num=32 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Little Rock, Ark.|RI_LITTLE_ROCK_AR",1,E,10.00a,4.30p
+15.0,"Vimy Ridge, Ark.|RI_VIMY_RIDGE_AR",0,E,f10.25a,f3.56p
+22.0,"Bauxite, Ark.|RI_BAUXITE_AR",0,E,10.36a,3.45p
+26.0,"Benton, Ark.|RI_BENTON_AR",0,E,10.46a,3.37p
+32.0,"Haskell, Ark.|RI_HASKELL_AR",1,E,10.55a,3.30p
+40.8,"Fenter, Ark.|RI_FENTER_AR",0,E,f11.09a,f3.15p
+44.4,"Poyen, Ark.|RI_POYEN_AR",0,E,11.15a,3.09p
+50.0,"Thiel, Ark.|RI_THIEL_AR",0,E,f11.23a,
+55.4,"Leola, Ark.|RI_LEOLA_AR",0,E,11.31a,2.49p
+62.3,"Carthage, Ark.|RI_CARTHAGE_AR",0,E,11.42a,2.37p
+68.4,"Bunn, Ark.|RI_BUNN_AR",0,E,f11.52a,f2.27p
+73.9,"Ivan, Ark.|RI_IVAN_AR",0,E,f12.03p,f2.17p
+82.8,"Fordyce, Ark.|RI_FORDYCE_AR",0,E,12.14p,2.07p
+88.6,"Lindale, Ark.|RI_LINDALE_AR",0,E,f12.24p,f1.55p
+96.6,"Tinsman, Ark.|RI_TINSMAN_AR",1,E,12.35p,1.43p
+105.6,"Harrell, Ark.|RI_HARRELL_AR",0,E,12.47p,1.27p
+114.1,"Artesian, Ark.|RI_ARTESIAN_AR",0,E,f12.57p,f1.16p
+121.0,"Calion, Ark.|RI_CALION_AR",0,E,1.06p,1.06p
+133.1,"El Dorado, Ark.|RI_EL_DORADO_AR",0,E,ar 1.27p / lv 1.45p,ar 12.20p / lv 12.40p
+149.6,"Junction City, Ark.|RI_JUNCTION_CITY_AR",0,E,2.10p,11.51a
+156.4,"Lillie, La.|RI_LILLIE_LA",0,E,2.20p,11.40a
+160.7,"Copley, La.|RI_COPLEY_LA",0,E,f2.29p,f11.33a
+165.1,"Bernice, La.|RI_BERNICE_LA",0,E,2.36p,11.26a
+174.1,"Dubach, La.|RI_DUBACH_LA",0,E,2.51p,11.10a
+178.3,"Hilly, La.|RI_HILLY_LA",0,E,2.57p,11.03a
+183.1,"Vienna, La.|RI_VIENNA_LA",0,E,f3.08p,f10.56a
+187.6,"Ruston, La.|RI_RUSTON_LA",0,E,3.25p,10.49a
+194.7,"Clay, La.|RI_CLAY_LA",0,E,3.35p,10.35a
+197.6,"Ansley, La.|RI_ANSLEY_LA",0,E,3.40p,10.29a
+201.2,"Quitman, La.|RI_QUITMAN_LA",0,E,3.45p,10.22a
+206.9,"Hodge, La.|RI_HODGE_LA",0,E,3.58p,10.13a
+209.2,"Jonesboro, La.|RI_JONESBORO_LA",0,E,4.03p,10.08a
+215.2,"Wyatt, La.|RI_WYATT_LA",0,E,f4.18p,f9.56a
+221.2,"Dodson, La.|RI_DODSON_LA",0,E,4.30p,9.47a
+227.0,"Tannehill, La.|RI_TANNEHILL_LA",0,E,f4.40p,f9.38a
+232.1,"Winnfield, La.|RI_WINNFIELD_LA",1,E,5.00p,9.30a

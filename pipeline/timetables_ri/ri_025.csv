@@ -1,0 +1,16 @@
+# Rock Island Railroad, Official Guide, May 1948: line 25 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=433 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=434 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Albert Lea, Minn.|RI_ALBERT_LEA_MN",1,E,8.30a,6.15a
+9.7,"Conger, Minn.|RI_CONGER_MN",0,E,9.00a,f5.00a
+17.1,"Walters, Minn.|RI_WALTERS_MN",0,E,9.25a,f4.45a
+25.9,"Bricelyn, Minn.|RI_BRICELYN_MN",0,E,10.00a,f4.20a
+33.1,"Rake, Iowa|RI_RAKE_IA",0,E,10.30a,f4.00a
+39.0,"Stevens, Iowa|RI_STEVENS_IA",0,E,f10.45a,f3.45a
+44.6,"Lakota, Iowa|RI_LAKOTA_IA",0,E,11.45a,f3.30a
+55.7,"Swea City, Iowa|RI_SWEA_CITY_IA",0,E,12.45p,f3.05a
+64.4,"Armstrong, Iowa|RI_ARMSTRONG_IA",0,E,1.35p,f2.45a
+70.5,"Maple Hill, Iowa|RI_MAPLE_HILL_IA",0,E,2.00p,f2.25a
+76.0,"Gruver, Iowa|RI_GRUVER_IA",0,E,2.30p,f2.10a
+83.1,"Estherville, Iowa|RI_ESTHERVILLE_IA",1,E,3.00p,1.45a

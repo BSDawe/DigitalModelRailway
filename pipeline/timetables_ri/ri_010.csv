@@ -1,0 +1,39 @@
+# Rock Island Railroad, Official Guide, May 1948: line 10 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=64 dir=down days="daily" kind=passenger
+#train col=c1 num=62 dir=down days="daily" kind=passenger name="Zephyr Rocket"
+#train col=c2 num=61 dir=up days="daily" kind=passenger name="Zephyr Rocket"
+#train col=c3 num=63 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Manly, Iowa|RI_MANLY_IA",1,E,4.20p,9.05p,4.53a,3.00p
+5.3,"Plymouth Junction, Iowa|RI_PLYMOUTH_JUNCTION_IA",0,E,4.27p,,,
+8.4,"Rock Falls, Iowa|RI_ROCK_FALLS_IA",0,E,4.32p,,,
+14.1,"Nora Springs, Iowa|RI_NORA_SPRINGS_IA",0,E,4.39p,9.21p,4.30a,2.27p
+21.2,"Rockford, Iowa|RI_ROCKFORD_IA",0,E,4.53p,,,2.15p
+29.1,"Marble Rock, Iowa|RI_MARBLE_ROCK_IA",0,E,5.04p,,,2.02p
+34.8,"Greene, Iowa|RI_GREENE_IA",0,E,5.14p,,,1.46p
+45.8,"Clarksville, Iowa|RI_CLARKSVILLE_IA",0,E,5.29p,,,1.33p
+52.8,"Shell Rock, Iowa|RI_SHELL_ROCK_IA",0,E,5.38p,,,1.20p
+68.1,"Cedar Falls, Iowa|RI_CEDAR_FALLS_IA",0,E,6.05p,10.24p,3.23a,12.45p
+74.4,"Waterloo, Iowa|RI_WATERLOO_IA",0,E,6.27p,10.35p,3.15a,12.35p
+81.3,"Washburn, Iowa|RI_WASHBURN_IA",0,E,,,,f12.08p
+89.5,"La Porte City, Iowa|RI_LA_PORTE_CITY_IA",0,E,6.51p,,,11.56a
+95.7,"Mount Auburn, Iowa|RI_MOUNT_AUBURN_IA",0,E,6.59p,,,f11.43a
+103.2,"Vinton, Iowa|RI_VINTON_IA",1,E,7.14p,,,11.30a
+112.6,"Shellsburg, Iowa|RI_SHELLSBURG_IA",0,E,7.27p,,,11.10a
+116.7,"Palo, Iowa|RI_PALO_IA",0,E,f7.33p,,,
+126.8,"Cedar Rapids (Union Station), Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,ar 8.00p / lv 8.15p,ar 11.40p / lv 11.50p,ar 1.55a / lv 2.05a,ar 10.20a / lv 10.40a
+135.3,"Ely, Iowa|RI_ELY_IA",0,E,f8.27p,,,f9.58a
+142.5,"Solon, Iowa|RI_SOLON_IA",0,E,8.38p,,,9.50a
+147.3,"Morse, Iowa|RI_MORSE_IA",0,E,f8.45p,,,f9.39a
+151.5,"Oasis, Iowa|RI_OASIS_IA",0,E,f8.50p,,,
+155.1,"West Branch, Iowa|RI_WEST_BRANCH_IA",0,E,8.57p,,,9.28a
+157.9,"Centerdale, Iowa|RI_CENTERDALE_IA",0,E,f9.01p,,,f9.22a
+163.4,"West Liberty, Iowa|RI_WEST_LIBERTY_IA",1,E,9.20p,12.37a,1.07a,9.15a
+170.1,"Nichols, Iowa|RI_NICHOLS_IA",0,E,9.32p,,,8.58a
+177.3,"Cone, Iowa|RI_CONE_IA",0,E,9.43p,,,8.47a
+184.3,"Columbus Junction, Iowa|RI_COLUMBUS_JUNCTION_IA",1,E,10.04p,1.10a,12.32a,8.37a
+195.6,"Wapello, Iowa|RI_WAPELLO_IA",0,E,10.23p,,,8.22a
+202.1,"Morning Sun, Iowa|RI_MORNING_SUN_IA",0,E,10.37p,,,8.12a
+209.7,"Mediapolis, Iowa|RI_MEDIAPOLIS_IA",0,E,10.53p,,,8.00a
+213.3,"Sperry, Iowa|RI_SPERRY_IA",0,E,11.00p,,,7.53a
+225.4,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,11.35p,2.10a,11.40p,7.30a

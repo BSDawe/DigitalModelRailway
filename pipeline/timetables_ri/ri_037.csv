@@ -1,0 +1,12 @@
+# Rock Island Railroad, Official Guide, May 1948: line 37 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=87 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=88 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Alexandria, La.|RI_ALEXANDRIA_LA",1,E,10.00a,12.00p
+12.9,"Lamourie, La.|RI_LAMOURIE_LA",0,E,f11.09a,f11.09a
+15.7,"Lecompte, La.|RI_LECOMPTE_LA",0,E,11.19a,10.50a
+30.7,"Turkey Creek, La.|RI_TURKEY_CREEK_LA",0,E,f1.15p,f9.00a
+37.1,"Pine Prairie, La.|RI_PINE_PRAIRIE_LA",0,E,2.00p,8.10a
+39.1,"Easton, La.|RI_EASTON_LA",0,E,f2.15p,f7.40a
+47.6,"Mamou, La.|RI_MAMOU_LA",0,E,3.10p,7.00a
+56.8,"Eunice, La.|RI_EUNICE_LA",1,E,4.00p,6.00a

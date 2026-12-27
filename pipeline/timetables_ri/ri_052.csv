@@ -1,0 +1,8 @@
+# Rock Island Railroad, Official Guide, May 1948: line 52 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1029 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=1028 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Avoca, Iowa|RI_AVOCA_IA",1,E,12.05p,3.35p
+6.4,"Hancock, Iowa|RI_HANCOCK_IA",0,E,12.30p,3.10p
+12.3,"Oakland, Iowa|RI_OAKLAND_IA",0,E,1.05p,2.30p
+17.7,"Carson, Iowa|RI_CARSON_IA",1,E,1.35p,2.00p

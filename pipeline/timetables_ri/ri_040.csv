@@ -1,0 +1,11 @@
+# Rock Island Railroad, Official Guide, May 1948: line 40 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=712 dir=down days="daily" kind=mixed
+#train col=c1 num=711 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Billings Junction, Okla.|RI_BILLINGS_JUNCTION_OK",1,E,4.00p,12.30a
+15.6,"Garber, Okla.|RI_GARBER_OK",0,E,5.00p,11.15p
+26.0,"Billings, Okla.|RI_BILLINGS_OK",0,E,5.25p,10.30p
+32.8,"Alcorn, Okla.|RI_ALCORN_OK",0,E,f5.45p,f10.00p
+41.1,"Tonkawa, Okla.|RI_TONKAWA_OK",0,E,6.30p,9.40p
+47.5,"Edkelly, Okla.|RI_EDKELLY_OK",0,E,f6.45p,f9.20p
+52.5,"Ponca City Yard, Okla.|RI_PONCA_CITY_YARD_OK",1,E,7.00p,9.00p

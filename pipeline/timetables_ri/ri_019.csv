@@ -1,0 +1,22 @@
+# Rock Island Railroad, Official Guide, May 1948: line 19 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=475 dir=down days="ex Sun" kind=motor
+#train col=c1 num=474 dir=up days="ex Sun" kind=motor
+#train col=c2 num=429 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=430 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Washington, Iowa|RI_WASHINGTON_IA",1,E,4.30p,1.15p,12.30a,8.00a
+8.0,"West Chester, Iowa|RI_WEST_CHESTER_IA",0,E,4.44p,12.57p,12.50a,7.15a
+15.0,"Keota, Iowa|RI_KEOTA_IA",0,E,4.58p,12.44p,1.10a,6.45a
+20.0,"Harper, Iowa|RI_HARPER_IA",0,E,5.08p,12.34p,1.30a,6.30a
+28.0,"Sigourney, Iowa|RI_SIGOURNEY_IA",0,E,5.23p,12.19p,2.00a,6.00a
+36.0,"Delta, Iowa|RI_DELTA_IA",0,E,5.36p,12.06p,2.20a,5.40a
+43.0,"Rose Hill, Iowa|RI_ROSE_HILL_IA",0,E,5.50p,11.53a,2.40a,5.25a
+53.0,"Oskaloosa, Iowa|RI_OSKALOOSA_IA",1,E,6.10p,ar 11.33a / lv 11.35a,3.15a,5.00a
+58.0,"Evans, Iowa|RI_EVANS_IA",0,E,f6.22p,f11.23a,,
+62.0,"Leighton, Iowa|RI_LEIGHTON_IA",0,E,6.30p,11.17a,,
+70.0,"Pella, Iowa|RI_PELLA_IA",0,E,6.50p,11.01a,,
+78.0,"Otley, Iowa|RI_OTLEY_IA",0,E,7.05p,10.43a,,
+84.0,"Monroe, Iowa|RI_MONROE_IA",0,E,7.16p,10.33a,,
+93.0,"Prairie City, Iowa|RI_PRAIRIE_CITY_IA",0,E,7.34p,10.14a,,
+106.0,"Altoona, Iowa|RI_ALTOONA_IA",0,E,7.58p,9.48a,,
+116.9,"Des Moines, Iowa|RI_DES_MOINES_IA",1,E,8.20p,9.30a,,

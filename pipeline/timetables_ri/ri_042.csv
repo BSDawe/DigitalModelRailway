@@ -1,0 +1,10 @@
+# Rock Island Railroad, Official Guide, May 1948: line 42 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1019 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=1018 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Atlantic, Iowa|RI_ATLANTIC_IA",1,E,11.45a,4.00p
+6.8,"Lorah, Iowa|RI_LORAH_IA",0,E,f12.05p,f3.30p
+12.1,"Brayton, Iowa|RI_BRAYTON_IA",0,E,12.20p,3.10p
+15.8,"Exira, Iowa|RI_EXIRA_IA",0,E,12.45p,2.55p
+21.1,"Hamlin, Iowa|RI_HAMLIN_IA",0,E,1.05p,2.30p
+25.2,"Audubon, Iowa|RI_AUDUBON_IA",1,E,1.45p,2.15p

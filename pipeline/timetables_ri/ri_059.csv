@@ -1,0 +1,96 @@
+# Rock Island Railroad, Official Guide, May 1948: line 59 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=257 dir=down days="daily" kind=passenger
+#train col=t03w_s_1x num= dir=down days="Sun" kind=passenger
+#train col=t03w_s_100x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_101x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_102x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_103x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_104x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_105x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_106x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_107x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_108x num= dir=down days="Sat" kind=passenger
+#train col=t03w_s_109x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_110x num= dir=down days="Sun" kind=passenger
+#train col=t03w_s_111x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_112x num= dir=down days="Sat" kind=passenger
+#train col=t03w_s_113x num= dir=down days="Sat" kind=passenger
+#train col=t03w_s_114x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_115x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_116x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_117x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_118x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_119x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_120x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_121x num= dir=down days="Sat" kind=passenger
+#train col=t03w_s_122x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_123x num= dir=down days="Sun" kind=passenger
+#train col=t03w_s_124x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_125x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_126x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_127x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_128x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_129x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_130x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_131x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_132x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_133x num= dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
+#train col=t03w_s_134x num= dir=down days="Sat" kind=passenger
+#train col=t03w_s_135x num= dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03w_s_136x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_137x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_138x num= dir=down days="ex Sun" kind=passenger
+#train col=t03w_s_139x num= dir=down days="daily" kind=passenger
+#train col=t03w_s_140x num= dir=down days="daily" kind=passenger
+#train col=t03e_s_100x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_101x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_102x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_103x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_104x num= dir=up days="Sat" kind=passenger
+#train col=t03e_s_105x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_106x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_107x num= dir=up days="Sun" kind=passenger
+#train col=t03e_s_108x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_109x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_110x num= dir=up days="Sat" kind=passenger
+#train col=t03e_s_111x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_112x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_113x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_114x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_115x num= dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
+#train col=t03e_s_116x num= dir=up days="Sat" kind=passenger
+#train col=t03e_s_117x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_118x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_119x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_120x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_121x num= dir=up days="Sun" kind=passenger
+#train col=t03e_s_122x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_123x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_124x num= dir=up days="Sun" kind=passenger
+#train col=t03e_s_125x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_126x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_127x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_128x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_129x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_130x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_131x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_132x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_133x num= dir=up days="Sat,Sun" kind=passenger
+#train col=t03e_s_134x num= dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=t03e_s_135x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_136x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_137x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_138x num= dir=up days="ex Sun" kind=passenger
+#train col=t03e_s_139x num= dir=up days="daily" kind=passenger
+#train col=t03e_s_140x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,t03w_s_1x,t03w_s_100x,t03w_s_101x,t03w_s_102x,t03w_s_103x,t03w_s_104x,t03w_s_105x,t03w_s_106x,t03w_s_107x,t03w_s_108x,t03w_s_109x,t03w_s_110x,t03w_s_111x,t03w_s_112x,t03w_s_113x,t03w_s_114x,t03w_s_115x,t03w_s_116x,t03w_s_117x,t03w_s_118x,t03w_s_119x,t03w_s_120x,t03w_s_121x,t03w_s_122x,t03w_s_123x,t03w_s_124x,t03w_s_125x,t03w_s_126x,t03w_s_127x,t03w_s_128x,t03w_s_129x,t03w_s_130x,t03w_s_131x,t03w_s_132x,t03w_s_133x,t03w_s_134x,t03w_s_135x,t03w_s_136x,t03w_s_137x,t03w_s_138x,t03w_s_139x,t03w_s_140x,t03e_s_100x,t03e_s_101x,t03e_s_102x,t03e_s_103x,t03e_s_104x,t03e_s_105x,t03e_s_106x,t03e_s_107x,t03e_s_108x,t03e_s_109x,t03e_s_110x,t03e_s_111x,t03e_s_112x,t03e_s_113x,t03e_s_114x,t03e_s_115x,t03e_s_116x,t03e_s_117x,t03e_s_118x,t03e_s_119x,t03e_s_120x,t03e_s_121x,t03e_s_122x,t03e_s_123x,t03e_s_124x,t03e_s_125x,t03e_s_126x,t03e_s_127x,t03e_s_128x,t03e_s_129x,t03e_s_130x,t03e_s_131x,t03e_s_132x,t03e_s_133x,t03e_s_134x,t03e_s_135x,t03e_s_136x,t03e_s_137x,t03e_s_138x,t03e_s_139x,t03e_s_140x
+0.0,"Chicago, Ill.|NYC_CHICAGO_LA_SALLE_STREET_ILL",1,E,12.55a,3.50p,1.47a,7.08a,7.45a,8.20a,8.42a,9.20a,10.05a,10.45a,11.05a,11.40a,12.05p,12.30p,12.45p,1.15p,1.25p,1.57p,2.28p,3.05p,3.50p,4.18p,4.37p,4.50p,4.55p,5.05p,5.08p,5.11p,5.20p,5.28p,5.36p,5.48p,5.54p,6.10p,6.30p,7.05p,7.25p,7.45p,8.20p,9.10p,9.50p,10.38p,11.55p,5.37a,6.00a,6.37a,7.01a,7.10a,7.20a,7.36a,7.52a,8.04a,8.09a,8.14a,8.18a,8.31a,8.35a,8.41a,8.55a,9.05a,9.13a,9.43a,10.27a,11.35a,11.50a,12.20p,12.50p,1.25p,1.51p,2.40p,3.15p,3.46p,4.05p,4.50p,5.25p,6.05p,6.50p,7.00p,7.25p,7.50p,9.15p,10.10p,11.20p,12.17a
+6.6,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,1.07a,4.02p,1.59a,7.21a,7.56a,8.32a,8.54a,9.32a,10.17a,10.57a,11.17a,11.52a,12.17p,12.43p,12.57p,1.26p,1.37p,2.09p,2.40p,3.17p,4.02p,4.31p,4.50p,5.03p,5.08p,5.17p,5.19p,5.24p,5.31p,5.39p,5.49p,5.59p,6.07p,6.23p,6.42p,7.17p,7.37p,7.57p,8.32p,9.22p,10.02p,10.50p,12.07a,5.26a,5.48a,6.26a,6.49a,6.57a,7.08a,7.25a,7.40a,7.50a,7.59a,8.04a,8.08a,8.18a,8.24a,8.30a,8.42a,8.52a,9.00a,9.30a,10.15a,11.23a,11.38a,12.08p,12.38p,1.13p,1.39p,2.28p,3.03p,3.34p,3.53p,4.38p,5.12p,5.53p,6.37p,6.47p,7.12p,7.37p,9.02p,9.58p,11.08p,12.05a
+8.6,"Auburn Park, Ill.|RI_AUBURN_PARK_IL",0,E,1.13a,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+10.9,"Beverly Hills, Ill.|RI_BEVERLY_HILLS_IL",1,E,1.21a,4.11p,2.08a,7.30a,8.05a,8.41a,9.03a,9.41a,10.26a,11.06a,11.26a,12.01p,12.26p,12.53p,1.06p,1.34p,1.46p,2.18p,2.49p,3.26p,4.11p,4.40p,4.59p,5.12p,5.17p,5.26p,5.28p,5.33p,5.40p,5.47p,5.58p,6.07p,6.16p,6.32p,6.51p,7.26p,7.46p,8.06p,8.41p,9.31p,10.11p,10.59p,12.16a,5.17a,5.39a,6.17a,6.40a,6.47a,6.59a,7.16a,7.31a,7.40a,7.51a,7.56a,8.00a,8.08a,8.15a,8.21a,8.32a,8.42a,8.50a,9.20a,10.06a,11.14a,11.29a,11.59a,12.29p,1.04p,1.30p,2.19p,2.54p,3.25p,3.44p,4.29p,5.03p,5.44p,6.27p,6.37p,7.03p,7.27p,8.52p,9.49p,10.59p,11.56p
+15.6,"Blue Island, Ill.|RI_BLUE_ISLAND_IL",1,E,1.39a,4.36p,2.32a,7.56a,8.27a,9.05a,9.27a,10.05a,10.50a,11.30a,11.50a,12.25p,12.50p,1.20p,1.30p,1.55p,2.10p,2.42p,3.13p,3.50p,4.35p,5.05p,5.24p,5.37p,5.42p,5.50p,5.51p,5.59p,6.03p,6.09p,6.23p,6.29p,6.41p,6.57p,7.15p,7.50p,8.10p,8.30p,9.05p,9.55p,10.35p,11.23p,12.40a,4.55a,5.15a,5.55a,6.15a,6.20a,6.35a,6.54a,7.07a,7.13a,7.30a,7.35a,7.40a,7.41a,7.53a,7.59a,8.05a,8.15a,8.23a,8.53a,9.42a,10.50a,11.05a,11.35a,12.05p,12.40p,1.06p,1.55p,2.30p,3.00p,3.20p,4.05p,4.38p,5.20p,6.00p,6.10p,6.37p,7.00p,8.25p,9.25p,10.35p,11.32p
+20.3,"Oak Forest, Ill.|RI_OAK_FOREST_IL",0,E,1.50a,4.46p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+23.4,"Tinley Park, Ill.|RI_TINLEY_PARK_IL",0,E,1.55a,4.51p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+29.6,"Mokena, Ill.|RI_MOKENA_IL",0,E,2.03a,4.59p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+33.8,"New Lenox, Ill.|RI_NEW_LENOX_IL",0,E,2.10a,5.05p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+40.3,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,2.20a,5.15p,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

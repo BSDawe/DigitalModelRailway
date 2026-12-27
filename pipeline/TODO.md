@@ -14,6 +14,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
+- [ ] Rock Island (V533), traces wanted: the Burlington-Rock Island, Dallas - Teague - Houston (with the M.-K.-T. Dallas - Waxahachie); the M. & St. L. Des Moines - Gowrie; St. Louis: the Terminal Railroad's way from
+  Union Station by Carrie Avenue Yard to Rock Island Junction; Kansas City: Leeds Junction to the Terminal; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
+  Station points to confirm: Rock Island's own at Colorado Springs, Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
+
 ## Fixes queued
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
@@ -31,7 +35,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, R.F.&P., L.&N., Southern and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, R.F.&P., L.&N., Southern and others are not on the map.
 - The Southern: the Tennessee Central's Nos. 3 / 4 on from Harriman to Knoxville (lv. 9.40 p.m., ar. 6.50 a.m. Eastern time).
 - The Southern: carry Nos. 17 / 18, 41 / 42, 45 / 46 on from Lynchburg (Kemper Street) and Bristol; they are the N.&W.'s on the map meanwhile. The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on

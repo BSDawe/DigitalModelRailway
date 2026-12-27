@@ -981,6 +981,10 @@
         "traces/shortlines/vgn.geojson",
         "timetables_shortlines/tc_t001.csv",
         "traces/shortlines/tc.geojson",
+        "timetables_shortlines/lsr_t001.csv",
+        "traces/shortlines/lsr.geojson",
+        "timetables_shortlines/nlg_t001.csv",
+        "traces/shortlines/nlg.geojson",
         "timetables_shortlines/ebt_t001.csv",
         "traces/shortlines/ebt.geojson",
         "timetables_shortlines/pn_t001.csv",
@@ -2067,6 +2071,34 @@
       ],
       "inputs": [
         "co_legs.json"
+      ]
+    },
+    {
+      "name": "ri_build",
+      "script": "ri_build.py",
+      "needs": [
+        "atsf_build",
+        "bo_build",
+        "tpw_build",
+        "ic_build",
+        "ssw_build",
+        "milw_build",
+        "up_build",
+        "sp_build",
+        "nyc_build",
+        "on_build"
+      ],
+      "inputs": [
+        "timetables_ri/specs.json",
+        "traces/rock/rock.geojson",
+        "traces/rock/rock_links.geojson",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_track.py",
+        "ri_track.py"
+      ],
+      "input_globs": [
+        "timetables_ri/ri_*.csv"
       ]
     },
     {

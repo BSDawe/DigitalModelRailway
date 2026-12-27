@@ -1,0 +1,17 @@
+# Rock Island Railroad, Official Guide, May 1948: line 21 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=814 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Montezuma, Iowa|RI_MONTEZUMA_IA",1,E,9.10p
+7.0,"Barnes City, Iowa|RI_BARNES_CITY_IA",0,E,f9.25p
+12.0,"Gibson, Iowa|RI_GIBSON_IA",0,E,f9.35p
+15.0,"Thornburg, Iowa|RI_THORNBURG_IA",1,E,9.45p
+20.0,"Keswick, Iowa|RI_KESWICK_IA",0,E,9.57p
+24.0,"Webster, Iowa|RI_WEBSTER_IA",0,E,f10.07p
+29.0,"South English, Iowa|RI_SOUTH_ENGLISH_IA",0,E,10.17p
+34.0,"Kinross, Iowa|RI_KINROSS_IA",0,E,f10.32p
+37.0,"Nira, Iowa|RI_NIRA_IA",0,E,f10.39p
+42.0,"Wellman, Iowa|RI_WELLMAN_IA",0,E,11.15p
+50.0,"Kalona, Iowa|RI_KALONA_IA",0,E,11.30p
+56.0,"Riverside, Iowa|RI_RIVERSIDE_IA",0,E,11.50p
+63.0,"Hills, Iowa|RI_HILLS_IA",0,E,f12.05a
+70.0,"Iowa City, Iowa|RI_IOWA_CITY_IA",1,E,12.25a

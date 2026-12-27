@@ -1,0 +1,13 @@
+# Rock Island Railroad, Official Guide, May 1948: line 33 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=697 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed
+#train col=c1 num=698 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Butterfield, Ark.|RI_BUTTERFIELD_AR",1,E,10.30a,12.50p
+5.0,"Malvern, Ark.|RI_MALVERN_AR",0,E,12.30p,12.30p
+24.1,"Willow, Ark.|RI_WILLOW_AR",0,E,f1.45p,f10.25a
+32.0,"Manning, Ark.|RI_MANNING_AR",0,E,2.15p,10.00a
+40.6,"Sparkman, Ark.|RI_SPARKMAN_AR",0,E,2.45p,9.15a
+53.4,"Amy, Ark.|RI_AMY_AR",0,E,f3.50p,f7.40a
+58.5,"Shumaker, Ark.|RI_SHUMAKER_AR",0,E,4.05p,7.20a
+61.0,"Kent, Ark.|RI_KENT_AR",0,E,4.15p,7.15a
+63.7,"Camden, Ark.|RI_CAMDEN_AR",1,E,4.30p,7.00a

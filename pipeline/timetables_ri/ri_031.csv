@@ -1,0 +1,14 @@
+# Rock Island Railroad, Official Guide, May 1948: line 31 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=714 dir=down days="Tue,Thu,Sun" kind=mixed
+#train col=c1 num=713 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Okeene, Okla.|RI_OKEENE_OK",1,E,12.00p,12.50p
+5.0,"Homestead, Okla.|RI_HOMESTEAD_OK",0,E,12.18p,12.32p
+15.0,"Rusk, Okla.|RI_RUSK_OK",0,E,f12.48p,f12.02p
+24.0,"Cleo Springs, Okla.|RI_CLEO_SPRINGS_OK",0,E,1.18p,11.32a
+31.0,"Aline, Okla.|RI_ALINE_OK",0,E,1.43p,11.07a
+36.0,"Augusta, Okla.|RI_AUGUSTA_OK",0,E,2.03p,10.47a
+44.0,"Lambert, Okla.|RI_LAMBERT_OK",0,E,f2.33p,f10.17a
+53.0,"Ingersoll, Okla.|RI_INGERSOLL_OK",0,E,3.02p,9.48a
+61.0,"Ashley, Okla.|RI_ASHLEY_OK",0,E,f3.27p,f9.23a
+69.0,"Alva, Okla.|RI_ALVA_OK",1,E,3.50p,9.00a

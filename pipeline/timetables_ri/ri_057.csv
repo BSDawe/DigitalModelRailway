@@ -1,0 +1,23 @@
+# Rock Island Railroad, Official Guide, May 1948: line 57 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=811 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Cedar Rapids (Union Station), Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,7.30a
+4.5,"Linn, Iowa|RI_LINN_IA",0,E,7.54a
+10.3,"Toddville, Iowa|RI_TODDVILLE_IA",0,E,f8.15a
+18.0,"Center Point, Iowa|RI_CENTER_POINT_IA",0,E,8.45a
+24.7,"Walker, Iowa|RI_WALKER_IA",0,E,9.10a
+31.3,"Rowley, Iowa|RI_ROWLEY_IA",0,E,9.35a
+39.2,"Independence, Iowa|RI_INDEPENDENCE_IA",0,E,10.15a
+49.7,"Hazleton, Iowa|RI_HAZLETON_IA",0,E,10.45a
+53.9,"Oelwein, Iowa|RI_OELWEIN_IA",0,E,11.50a
+60.7,"Maynard, Iowa|RI_MAYNARD_IA",0,E,12.20p
+66.9,"Randalia, Iowa|RI_RANDALIA_IA",0,E,12.40p
+69.2,"Donnan, Iowa|RI_DONNAN_IA",0,E,12.48p
+74.9,"West Union, Iowa|RI_WEST_UNION_IA",0,E,1.25p
+81.5,"Brainard, Iowa|RI_BRAINARD_IA",0,E,f1.50p
+85.6,"Elgin, Iowa|RI_ELGIN_IA",0,E,2.10p
+88.9,"Clermont, Iowa|RI_CLERMONT_IA",0,E,2.30p
+99.1,"Castalia, Iowa|RI_CASTALIA_IA",0,E,3.10p
+104.2,"Ossian, Iowa|RI_OSSIAN_IA",0,E,3.35p
+111.5,"Nordness, Iowa|RI_NORDNESS_IA",0,E,f4.10p
+118.6,"Decorah, Iowa|RI_DECORAH_IA",1,E,4.45p

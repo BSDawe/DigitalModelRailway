@@ -1,0 +1,11 @@
+# Louisiana Southern Railway, New Orleans - Braithwaite (Official Guide, May 1948, page 931, table dated March, 1948; Brendan's image, 26 Dec 2026). Central time. Motor trains, daily.
+#train col=No1 num=1 dir=down days="daily" kind=motor note="Louisiana Southern No. 1, daily (Official Guide, May 1948; Central time)."
+#train col=No2 num=2 dir=up days="daily" kind=motor note="Louisiana Southern No. 2, daily (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No1,No2
+0,"New Orleans, La.",1,LA,C,lv 1.00p,ar 6.00p
+3.1,"Paris Road Spur, La.",0,LA,C,1.22p,5.38p
+4.9,"Meraux, La.",0,LA,C,1.26p,5.34p
+7.2,"Story, La.",0,LA,C,1.31p,5.29p
+8.9,"Violet, La.",0,LA,C,1.37p,5.23p
+11.2,"Poydras Junction, La.",0,LA,C,1.45p,5.15p
+14.6,"Braithwaite, La.",1,LA,C,ar 1.54p,lv 5.04p

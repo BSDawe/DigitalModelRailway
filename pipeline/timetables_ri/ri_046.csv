@@ -1,0 +1,9 @@
+# Rock Island Railroad, Official Guide, May 1948: line 46 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1069 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=1068 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Garner, Iowa|RI_GARNER_IA",1,E,10.35a,2.20p
+7.9,"Hayfield, Iowa|RI_HAYFIELD_IA",0,E,11.05a,1.45p
+13.9,"Crystal Lake, Iowa|RI_CRYSTAL_LAKE_IA",0,E,11.35a,1.20p
+20.4,"Woden, Iowa|RI_WODEN_IA",0,E,12.00p,12.55p
+27.0,"Titonka, Iowa|RI_TITONKA_IA",1,E,12.40p,12.30p

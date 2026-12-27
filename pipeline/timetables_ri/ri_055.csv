@@ -1,0 +1,28 @@
+# Rock Island Railroad, Official Guide, May 1948: line 55 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="daily" kind=passenger
+#train col=c1 num=20 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|NYC_CHICAGO_LA_SALLE_STREET_ILL",1,E,4.45p,
+6.6,"Englewood, Ill.|NYC_ENGLEWOOD_ILL",1,E,4.58p,
+40.4,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,5.43p,
+51.1,"Minooka, Ill.|RI_MINOOKA_IL",0,E,6.01p,
+61.8,"Morris, Ill.|RI_MORRIS_IL",1,E,6.16p,
+65.4,"Stockdale, Ill.|RI_STOCKDALE_IL",0,E,f6.23p,
+72.0,"Seneca, Ill.|RI_SENECA_IL",0,E,6.33p,
+77.3,"Marseilles, Ill.|RI_MARSEILLES_IL",0,E,6.43p,
+84.5,"Ottawa, Ill.|RI_OTTAWA_IL",1,E,6.59p,
+94.1,"Utica, Ill.|RI_UTICA_IL",0,E,7.12p,
+99.1,"La Salle, Ill.|RI_LA_SALLE_IL",1,E,7.20p,
+100.1,"Peru, Ill.|RI_PERU_IL",0,E,7.23p,
+110.0,"De Pue, Ill.|RI_DE_PUE_IL",0,E,7.48p,
+114.2,"Bureau, Ill.|RI_BUREAU_IL",1,E,ar 8.00p / lv 8.20p,
+122.4,"Tiskilwa, Ill.|RI_TISKILWA_IL",0,E,f8.35p,
+159.1,"Geneseo, Ill.|RI_GENESEO_IL",1,E,9.27p,
+175.3,"East Moline, Ill.|RI_EAST_MOLINE_IL",0,E,9.50p,
+179.3,"Moline, Ill.|RI_MOLINE_IL",1,E,10.00p,
+181.2,"Rock Island, Ill.|RI_ROCK_ISLAND_IL",1,E,ar 10.10p / lv 10.25p,1.45a
+182.8,"Davenport, Iowa|RI_DAVENPORT_IA",1,E,10.42p,1.32a
+221.4,"West Liberty, Iowa|RI_WEST_LIBERTY_IA",1,E,ar 11.40p / lv 11.55p,ar 12.40a / lv 12.45a
+229.7,"West Branch, Iowa|RI_WEST_BRANCH_IA",0,E,f12.06a,f12.31a
+242.3,"Solon, Iowa|RI_SOLON_IA",0,E,f12.39a,
+258.0,"Cedar Rapids (Union Station), Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,1.05a,11.55p

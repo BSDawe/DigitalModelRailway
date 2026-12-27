@@ -1,0 +1,16 @@
+# Rock Island Railroad, Official Guide, May 1948: line 26 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=705 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=706 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Chickasha, Okla.|RI_CHICKASHA_OK",1,E,9.45a,1.45p
+9.3,"Verden, Okla.|RI_VERDEN_OK",0,E,10.10a,1.08p
+18.0,"Anadarko, Okla.|RI_ANADARKO_OK",0,E,10.40a,12.46p
+32.4,"Fort Cobb, Okla.|RI_FORT_COBB_OK",0,E,11.20a,11.35a
+42.7,"Carnegie, Okla.|RI_CARNEGIE_OK",0,E,11.50a,11.05a
+51.2,"Mountain View, Okla.|RI_MOUNTAIN_VIEW_OK",0,E,12.20p,10.35a
+58.7,"Gotebo, Okla.|RI_GOTEBO_OK",0,E,12.50p,10.00a
+65.6,"Komalty, Okla.|RI_KOMALTY_OK",0,E,f1.15p,f9.35a
+71.5,"Hobart, Okla.|RI_HOBART_OK",0,E,2.00p,9.15a
+80.9,"Lone Wolf, Okla.|RI_LONE_WOLF_OK",0,E,2.30p,8.10a
+88.5,"Granite, Okla.|RI_GRANITE_OK",0,E,3.05p,7.50a
+97.3,"Mangum, Okla.|RI_MANGUM_OK",1,E,4.00p,7.30a

@@ -1,0 +1,12 @@
+# Rock Island Railroad, Official Guide, May 1948: line 35 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1065 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=1064 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lake Park, Iowa|RI_LAKE_PARK_IA",1,E,10.50a,5.45p
+9.6,"Round Lake, Minn.|RI_ROUND_LAKE_MN",0,E,11.20a,5.10p
+19.3,"Worthington, Minn.|RI_WORTHINGTON_MN",0,E,12.00p,4.30p
+27.2,"Reading, Minn.|RI_READING_MN",0,E,12.20p,3.55p
+34.4,"Wilmont, Minn.|RI_WILMONT_MN",0,E,12.45p,3.30p
+40.7,"Lismore, Minn.|RI_LISMORE_MN",0,E,1.10p,3.05p
+47.1,"Kenneth, Minn.|RI_KENNETH_MN",0,E,1.35p,2.40p
+54.1,"Hardwick, Minn.|RI_HARDWICK_MN",1,E,2.00p,2.15p

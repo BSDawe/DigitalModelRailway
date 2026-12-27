@@ -1,0 +1,11 @@
+# Rock Island Railroad, Official Guide, May 1948: line 39 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=565 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=566 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Herington, Kan.|RI_HERINGTON_KS",1,E,6.45a,3.00p
+8.9,"Woodbine, Kan.|RI_WOODBINE_KS",0,E,7.20a,2.00p
+15.3,"Pearl, Kan.|RI_PEARL_KS",0,E,f7.37a,f1.40p
+21.6,"Enterprise, Kan.|RI_ENTERPRISE_KS",0,E,8.08a,1.20p
+26.8,"Abilene, Kan.|RI_ABILENE_KS",0,E,8.32a,1.01p
+35.3,"Solomon, Kan.|RI_SOLOMON_KS",0,E,f9.03a,f12.20p
+49.0,"Salina, Kan.|RI_SALINA_KS",1,E,9.45a,11.00a

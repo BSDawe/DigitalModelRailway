@@ -1,0 +1,9 @@
+# Rock Island Railroad, Official Guide, May 1948: line 48 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=680 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=679 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Stuttgart, Ark.|RI_STUTTGART_AR",1,E,5.15p,3.15p
+6.9,"Kay, Ark.|RI_KAY_AR",0,E,f5.40p,f2.50p
+12.9,"Balle, Ark.|RI_BALLE_AR",0,E,f6.00p,f2.30p
+15.6,"Tollville, Ark.|RI_TOLLVILLE_AR",0,E,f6.10p,f2.20p
+20.6,"Mesa, Ark.|RI_MESA_AR",1,E,6.30p,2.00p

@@ -1,0 +1,11 @@
+# Rock Island Railroad, Official Guide, May 1948: line 36 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=830 dir=down days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Winterset, Iowa|RI_WINTERSET_IA",1,E,1.30p
+7.2,"Patterson, Iowa|RI_PATTERSON_IA",0,E,f2.10p
+11.9,"Bevington, Iowa|RI_BEVINGTON_IA",0,E,f2.25p
+15.0,"Martensdale, Iowa|RI_MARTENSDALE_IA",0,E,f2.40p
+20.3,"Spring Hill, Iowa|RI_SPRING_HILL_IA",0,E,f3.00p
+26.3,"Summerset Junction, Iowa|RI_SUMMERSET_JUNCTION_IA",0,E,3.20p
+31.5,"Carlisle, Iowa|RI_CARLISLE_IA",0,E,3.46p
+42.5,"Des Moines, Iowa|RI_DES_MOINES_IA",1,E,4.11p

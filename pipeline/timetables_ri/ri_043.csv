@@ -1,0 +1,10 @@
+# Rock Island Railroad, Official Guide, May 1948: line 43 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=777 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=778 dir=up days="Tue,Thu,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Okeene, Okla.|RI_OKEENE_OK",1,E,1.15p,11.45a
+10.4,"Hitchcock, Okla.|RI_HITCHCOCK_OK",0,E,1.50p,10.45a
+14.2,"Bucher, Okla.|RI_BUCHER_OK",0,E,2.15p,10.30a
+20.4,"Watonga, Okla.|RI_WATONGA_OK",0,E,2.50p,9.45a
+28.5,"Greenfield, Okla.|RI_GREENFIELD_OK",0,E,3.30p,9.10a
+36.7,"Geary, Okla.|RI_GEARY_OK",1,E,4.30p,8.45a

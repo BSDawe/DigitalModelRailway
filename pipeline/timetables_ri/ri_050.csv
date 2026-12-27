@@ -1,0 +1,9 @@
+# Rock Island Railroad, Official Guide, May 1948: line 50 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=709 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=710 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Enid, Okla.|RI_ENID_OK",1,E,8.00a,11.00a
+12.1,"Lahoma, Okla.|RI_LAHOMA_OK",0,E,8.45a,10.45a
+20.8,"Ringwood, Okla.|RI_RINGWOOD_OK",0,E,9.15a,10.15a
+32.3,"Isabella, Okla.|RI_ISABELLA_OK",0,E,10.00a,9.30a
+40.7,"Okeene, Okla.|RI_OKEENE_OK",1,E,10.30a,9.00a

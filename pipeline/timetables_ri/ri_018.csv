@@ -1,0 +1,20 @@
+# Rock Island Railroad, Official Guide, May 1948: line 18 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=821 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=820 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Ellsworth, Minn.|RI_ELLSWORTH_MN",1,E,8.45a,5.15p
+5.5,"Kanaranzi, Minn.|RI_KANARANZI_MN",0,E,9.05a,f4.30p
+13.5,"Luverne, Minn.|RI_LUVERNE_MN",0,E,9.30a,4.10p
+22.6,"Hardwick, Minn.|RI_HARDWICK_MN",0,E,10.00a,f3.40p
+31.3,"Trosky, Minn.|RI_TROSKY_MN",0,E,f10.30a,3.10p
+40.3,"Pipestone, Minn.|RI_PIPESTONE_MN",0,E,11.25a,2.40p
+45.7,"Cazenovia, Minn.|RI_CAZENOVIA_MN",0,E,f11.45a,f1.25p
+54.0,"Ward, S. Dak.|RI_WARD_SD",0,E,f12.10p,f12.50p
+59.8,"Elkton, S. Dak.|RI_ELKTON_SD",0,E,12.35p,12.35p
+69.8,"Bushnell, S. Dak.|RI_BUSHNELL_SD",0,E,f1.15p,f12.00p
+77.3,"White, S. Dak.|RI_WHITE_SD",0,E,1.40p,11.40a
+87.2,"Toronto, S. Dak.|RI_TORONTO_SD",0,E,2.10p,11.10a
+93.6,"Brandt, S. Dak.|RI_BRANDT_SD",0,E,2.30p,10.40a
+101.5,"Clear Lake, S. Dak.|RI_CLEAR_LAKE_SD",0,E,3.00p,10.10a
+111.5,"Bemis, S. Dak.|RI_BEMIS_SD",0,E,f3.25p,f9.35a
+125.6,"Watertown, S. Dak.|RI_WATERTOWN_SD",1,E,4.20p,9.00a

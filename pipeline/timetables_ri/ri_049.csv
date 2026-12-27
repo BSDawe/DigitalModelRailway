@@ -1,0 +1,9 @@
+# Rock Island Railroad, Official Guide, May 1948: line 49 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=684 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=683 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Mesa, Ark.|RI_MESA_AR",1,E,4.00p,12.00p
+13.5,"Des Arc, Ark.|RI_DES_ARC_AR",0,E,5.10p,11.00a
+27.2,"Griffithville, Ark.|RI_GRIFFITHVILLE_AR",0,E,6.00p,10.00a
+33.8,"Higginson, Ark.|RI_HIGGINSON_AR",0,E,6.35p,9.25a
+37.6,"Searcy, Ark.|RI_SEARCY_AR",1,E,7.00p,9.00a

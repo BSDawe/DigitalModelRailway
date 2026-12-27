@@ -1,0 +1,11 @@
+# Rock Island Railroad, Official Guide, May 1948: line 47 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=561 dir=down days="ex Sun" kind=motor
+#train col=c1 num=563 dir=down days="ex Sun" kind=motor
+#train col=c2 num=562 dir=up days="ex Sun" kind=motor
+#train col=c3 num=564 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Bucklin, Kan.|RI_BUCKLIN_KS",1,E,7.30a,11.30a,11.00a,3.30p
+8.5,"Ford, Kan.|RI_FORD_KS",0,E,7.55a,11.55a,10.30a,3.00p
+17.8,"Wilroads, Kan.|RI_WILROADS_KS",0,E,f8.30a,f12.30p,f10.00a,f2.30p
+25.5,"South Dodge, Kan.|RI_SOUTH_DODGE_KS",0,E,f8.50a,f12.50p,f9.40a,f2.10p
+26.5,"Dodge City, Kan.|RI_DODGE_CITY_KS",1,E,9.00a,1.01p,9.30a,2.00p

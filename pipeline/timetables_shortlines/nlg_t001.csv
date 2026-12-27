@@ -1,0 +1,17 @@
+# North Louisiana & Gulf Railroad, Hodge - Bienville (Official Guide, May 1948, page 931, table dated October, 1947; Brendan's image, 26 Dec 2026). Central time. dagger daily except Sunday; 'f -' (stops on signal, no time printed): estimated by the miles.
+#train col=No9 num=9 dir=down days="ex Sun" kind=passenger note="North Louisiana & Gulf No. 9, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No10 num=10 dir=up days="ex Sun" kind=passenger note="North Louisiana & Gulf No. 10, daily except Sunday (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No9,No10
+0,"Hodge, La.",1,LA,C,lv 9.35a,ar 1.46p
+1.1,"Advance, La.",0,LA,C,9.40a,1.40p
+3,"Quarles, La.",0,LA,C,~f9.49a,~f1.32p
+5,"English, La.",0,LA,C,~f9.58a,~f1.23p
+6,"Camp, La.",0,LA,C,~f10.02a,~f1.19p
+6.8,"Loe, La.",0,LA,C,~f10.06a,~f1.15p
+10,"Danville, La.",1,LA,C,10.20a,1.01p
+12,"New Friendship, La.",0,LA,C,~f10.27a,~f12.54p
+14.3,"Cox Crossing, La.",0,LA,C,~f10.34a,~f12.47p
+15.3,"Hunt, La.",0,LA,C,~f10.38a,~f12.43p
+19,"Liberty Hill, La.",0,LA,C,10.50a,12.31p
+22,"Walsh, La.",0,LA,C,~f11.03a,~f12.18p
+25.7,"Bienville, La.",1,LA,C,ar 11.20a,lv 12.01p

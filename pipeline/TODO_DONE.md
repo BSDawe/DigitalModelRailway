@@ -117,6 +117,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville): freight service only, so not drawn.
 - East Broad Top, Mount Union: its own station, as on the map.
 
+### Done in Version 533 (26 December 2026)
+- [x] The Rock Island system, with its colour changed from red to sky blue (Brendan); the Louisiana Southern and the North Louisiana & Gulf.
+
 ### Done in Version 532 (26 December 2026)
 - The Virginian into Norfolk Terminal Station over the Norfolk Southern (Brendan's trace and curve).
 

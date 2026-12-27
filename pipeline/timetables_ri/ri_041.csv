@@ -1,0 +1,10 @@
+# Rock Island Railroad, Official Guide, May 1948: line 41 of tools/ri_lines.py (the notes are with the transcriptions, timetables_ri/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=889 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=880 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fairbury, Nebr.|RI_FAIRBURY_NE",1,E,7.30a,1.45p
+7.9,"Gladstone, Nebr.|RI_GLADSTONE_NE",0,E,7.55a,12.25p
+13.8,"Gilead, Nebr.|RI_GILEAD_NE",0,E,8.15a,12.00p
+23.7,"Hebron, Nebr.|RI_HEBRON_NE",0,E,8.55a,11.15a
+31.3,"Deshler, Nebr.|RI_DESHLER_NE",0,E,9.25a,10.45a
+39.1,"Ruskin, Nebr.|RI_RUSKIN_NE",1,E,9.45a,10.15a

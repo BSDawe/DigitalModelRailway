@@ -1,0 +1,292 @@
+# printed miles beyond Postville Junction count the run to Postville and back (6.2): taken off here
+= T11 Cedar Rapids - Decorah
+0 Cedar Rapids;4.5 Linn;10.3 Toddville;18.0 Center Point;24.7 Walker;31.3 Rowley;39.2 Independence;49.7 Hazleton;53.9 Oelwein;60.7 Maynard;66.9 Randalia;69.2 Donnan;74.9 West Union;81.5 Brainard;85.6 Elgin;88.9 Clermont;95.4 Postville Junction;99.1 Castalia;104.2 Ossian;111.5 Nordness;118.6 Decorah
+> t11n
+811 S a: Cedar Rapids 6.30;Linn 6.54;Toddville f7.15;Center Point 7.45;Walker 8.10;Rowley 8.35;Independence 9.15;Hazleton 9.45;Oelwein 10.50;Maynard 11.20;Randalia 11.40;Donnan 11.48;West Union 12.25;Brainard f12.50;Elgin 1.10;Clermont 1.30;Castalia 2.10;Ossian 2.35;Nordness f3.10;Decorah 3.45
+> t11s up
+810 R a: Decorah 5.15;Nordness f5.37;Ossian 6.00;Castalia 6.15;Postville Junction 6.30
+= T11b Postville
+0 Postville Junction;3.1 Postville
+> t11n_b
+810 R a: Postville Junction 6.30;Postville 6.50
+> t11s_b up
+810 R a: Postville 7.00;Postville Junction 7.15
+= T11c Postville Junction - Cedar Rapids
+0 Cedar Rapids;4.5 Linn;10.3 Toddville;18.0 Center Point;24.7 Walker;31.3 Rowley;39.2 Independence;49.7 Hazleton;53.9 Oelwein;60.7 Maynard;66.9 Randalia;69.2 Donnan;74.9 West Union;81.5 Brainard;85.6 Elgin;88.9 Clermont;95.4 Postville Junction
+> t11s_c up
+810 R a: Postville Junction 7.15;Clermont 7.40;Elgin 7.55;Brainard f8.10;West Union 8.35;Donnan 8.55;Randalia 9.05;Maynard 9.35;Oelwein 10.50;Hazleton 11.02;Independence 11.45;Rowley 12.10;Walker 12.35;Center Point 1.00;Toddville f1.30;Linn 2.00;Cedar Rapids 2.30
+= T12 Trenton - Atchison
+0 Trenton;8 Hickory Creek;16 Jamesport;25 Gallatin;33 Altamont;42 Weatherby;50 Maysville;54 Amity;62 Clarksdale;82 St. Joseph;90 Kenmoor;96 Rushville;102 Atchison
+> t12w
+M303 S a motor: Trenton 7.30;Hickory Creek f7.40;Jamesport 8.00;Gallatin 8.20;Altamont f8.35;Weatherby f8.50;Maysville 9.03;Amity f9.11;Clarksdale f9.26;St. Joseph 10.15
+M1042 S a motor: St. Joseph 10.25;Kenmoor f10.45;Rushville 10.53;Atchison 11.05
+> t12e up
+M1043 S p motor: Atchison 12.45;Rushville 1.03;St. Joseph 1.45
+M302 S p motor: St. Joseph 5.01;Clarksdale f5.46;Amity f6.01;Maysville 6.12;Weatherby f6.26;Altamont f6.43;Gallatin 6.58;Jamesport 7.16;Hickory Creek f7.32;Trenton 7.50
+= T13 Iowa City - What Cheer
+0 Iowa City;7 Hills;14 Riverside;20 Kalona;28 Wellman;33 Nira;36 Kinross;41 South English;46 Webster;50 Keswick;55 Thornburg;60 What Cheer
+> t13w
+M815 S p: Iowa City 2.15;Hills f2.40;Riverside 3.00;Kalona 3.20;Wellman 4.10;Nira f4.25;Kinross f4.35;South English 4.50;Webster f5.05;Keswick 5.20;Thornburg 5.35;What Cheer 5.50
+= T13b What Cheer - Montezuma
+0 What Cheer;5 Thornburg;8 Gibson;13 Barnes City;20 Montezuma
+> t13w_c
+M815 S p: What Cheer 5.55;Thornburg 6.10;Gibson 6.25;Barnes City f6.40;Montezuma 7.10
+# No. 814's column also has What Cheer 5.55 p.m. - Thornburg 6.10 p.m.: that is No. 815's own run on to Montezuma, not entered twice.
+= T13d Montezuma - Iowa City
+0 Iowa City;7 Hills;14 Riverside;20 Kalona;28 Wellman;33 Nira;36 Kinross;41 South English;46 Webster;50 Keswick;55 Thornburg;58 Gibson;63 Barnes City;70 Montezuma
+> t13e_b up
+M814 S p: Montezuma 8.10;Barnes City f8.25;Gibson f8.35;Thornburg 8.45;Keswick 8.57;Webster f9.07;South English 9.17;Kinross f9.32;Nira f9.39;Wellman 10.15;Kalona 10.30;Riverside 10.50;Hills f11.05;Iowa City 11.25
+= T16 Manly - Kansas City
+139 Manly;149 Mason City;167 Sheffield, Iowa;178 Hampton;186 Bradford;194 Iowa Falls;204 Buckeye;216 Garden City;222 McCallsburg;228 Fernald;234 Nevada;238 Shipley;245 Cambridge;252 Elkhart;256 Enterprise, Iowa;270 Des Moines;281 Carlisle, Iowa;286 Hartford, Iowa;294 Beech;307 Melcher;317 Williamson;323 Chariton;336 Millerton;342 Corydon;346 Allerton;353 Clio;359 Lineville;365 Mercer;374 Princeton;381 Mill Grove;385 Spickards;391 Tindall;397 Trenton;418 Lock Springs;426 Nettleton;433 Shoal;443 Polo;450 Elmira;454 Lawson;462 Excelsior Springs;467 Moseby;470 Stockdale, Mo.;476 Liberty;493 Kansas City
+> t16s
+17 D a: Manly 3.25;Mason City 3.45;Sheffield, Iowa f4.13;Hampton 4.30;Iowa Falls 5.00;Garden City f5.28;McCallsburg f5.34;Nevada 6.00;Cambridge 6.13;Des Moines 6.55/7.20;Carlisle, Iowa f7.44;Hartford, Iowa f7.51;Beech f8.02;Melcher f8.21;Williamson f8.34;Chariton 8.51;Millerton f9.10;Corydon 9.20;Allerton 9.30/9.35;Clio f9.45;Lineville f9.54;Mercer 10.02;Princeton 10.12;Mill Grove 10.20;Spickards 10.34;Tindall f10.42;Trenton 11.00/11.20;Polo f12.25;Excelsior Springs 12.53;Kansas City 2.05
+15 D p Mid-Continent Special: Manly 11.15;Mason City 11.35;Iowa Falls 12.39;Des Moines 2.20/2.40;Allerton 4.25;Trenton 5.20/5.25;Excelsior Springs o6.45;Kansas City 7.50
+507 D p Twin Star Rocket: Manly 2.43;Mason City 2.58;Des Moines 4.58/5.03;Trenton 7.17;Kansas City 9.15
+> t16n up
+508 D a Twin Star Rocket: Kansas City 9.00;Trenton 10.45;Des Moines 1.01/1.05;Mason City 2.58;Manly 3.15
+18 D p Mid-Continent Special: Kansas City 8.15;Excelsior Springs d8.58;Trenton 10.20/10.25;Allerton 11.33;Des Moines 1.10/1.25;Iowa Falls ~3.00;Mason City 4.02;Manly 4.20
+16 D p: Kansas City 11.45;Liberty f12.15;Excelsior Springs 12.33;Polo f12.55;Trenton 2.00/2.05;Tindall f2.15;Spickards f2.23;Mill Grove f2.30;Princeton 2.45;Mercer f2.55;Lineville f3.00;Clio f3.10;Allerton 3.45/3.55;Corydon 4.11;Millerton f4.23;Chariton 4.46;Williamson f5.01;Melcher 5.16;Beech f5.35;Hartford, Iowa f5.44;Carlisle, Iowa f5.55;Des Moines 6.30/6.50;Enterprise, Iowa f7.14;Elkhart 7.20;Cambridge 7.27;Nevada 7.45;Fernald 7.53;McCallsburg 8.02;Garden City 8.11;Buckeye 8.26;Iowa Falls 8.52;Bradford 9.04;Hampton 9.15;Sheffield, Iowa 9.30;Mason City 10.02;Manly 10.20
+= T16b Kansas City - Fort Worth - Dallas
+493 Kansas City;496 Kansas City, Kan.;533 Lawrence;562 Topeka;577 Willard;582 Maple Hill;590 Paxico;594 McFarland;598 Alma;606 Volland;614 Alta Vista;620 Dwight;629 White City;636 Latimer;643 Herington;650 Lost Springs;655 Lincolnville;666 Marion;672 Aulne;680 Peabody;688 Elbing;694 Whitewater;701 Furley;708 Kechi;716 Wichita;725 Haysville;731 Peck;738 Riverdale;746 Wellington;759 Corbin;766 Caldwell;774 Renfrow;784 Medford, Okla.;790 Jefferson;794 Pond Creek;802 Kremlin;814 Enid;821 Waukomis;827 Bison;833 Hennessey;843 Dover;850 Kingfisher;860 Okarche;874 El Reno;886 Union City;892 Minco;900 Pocasset;910 Chickasha;917 Ninnekah;930 Rush Springs;939 Marlow;949 Duncan;959 Comanche;968 Addington;974 Waurika;985 Ryan;993 Terral;998 Ringgold;1010 Stoneburg;1018 Bowie;1029 Park Springs;1037 Chico;1044 Bridgeport, Tex.;1050 Paradise;1059 Boyd;1066 Newark;1073 Hicks;1079 Saginaw;1087 Fort Worth;1111 Irving;1120 Dallas
+> t16s_b
+17 D p: Kansas City 8.10;Kansas City, Kan. 8.17;Lawrence f9.00;Topeka 9.40;Willard f10.07;Maple Hill f10.17;Paxico f10.31;McFarland 10.50/11.20;Alma 11.28;Volland f11.42;Alta Vista 11.59;Dwight 12.15;White City 12.35;Latimer f12.50;Herington 1.15/1.30;Lost Springs f1.40;Lincolnville f1.48;Marion 2.06;Aulne f2.16;Peabody 2.27;Elbing f2.39;Whitewater 2.50;Furley f3.01;Kechi f3.10;Wichita 3.37/3.57;Haysville f4.20;Peck f4.32;Riverdale f4.45;Wellington 4.55;Corbin f5.12;Caldwell 5.50;Renfrow 6.10;Medford, Okla. 6.20;Jefferson 6.30;Pond Creek 6.35;Kremlin 6.45;Enid 7.20;Waukomis 7.30;Bison 7.40;Hennessey 7.55;Dover 8.16;Kingfisher 8.28;Okarche 8.43;El Reno 9.10/9.30;Union City f9.42;Minco f9.49;Pocasset f9.59;Chickasha 10.30;Ninnekah f10.40;Rush Springs 10.58;Marlow 11.10;Duncan 11.37;Comanche 11.52;Addington f12.02;Waurika 12.20;Ryan 12.40;Terral f12.51;Ringgold 12.58;Stoneburg f1.12;Bowie 1.25;Park Springs f1.40;Chico f1.50;Bridgeport, Tex. 2.05;Paradise f2.14;Boyd f2.28;Newark f2.38;Hicks f2.47;Saginaw f2.55;Fort Worth 3.20
+509 D a Texas Rocket: Kansas City 9.15;Kansas City, Kan. 9.20;Topeka 10.20;Herington 11.45;Marion x12.06;Wichita 12.59;Caldwell 1.44;Medford, Okla. x2.00;Enid 2.37;Kingfisher x3.16;El Reno 3.50/4.00;Chickasha 4.35;Duncan 5.15;Waurika 5.40;Fort Worth 7.40/7.45;Irving f8.19;Dallas 8.35
+507 D p Twin Star Rocket: Kansas City 9.40;Kansas City, Kan. x9.45;Topeka 10.45;Herington 12.10;Wichita 1.25;Caldwell 2.10;Enid 2.53;El Reno 4.00/4.08;Chickasha 4.43;Duncan 5.26;Waurika 5.53;Fort Worth 7.50/8.05;Dallas 9.00
+> t16n_b up
+508 D p Twin Star Rocket: Dallas 9.10;Fort Worth 9.55/10.05;Waurika 12.01;Duncan 12.29;Chickasha 1.11;El Reno 1.45/1.55;Enid 2.53;Caldwell 3.37;Wichita 4.29;Herington 5.55;Topeka 7.20;Kansas City, Kan. x8.21;Kansas City 8.30
+510 D a Texas Rocket: Dallas 8.00;Irving f8.10;Fort Worth 8.45/8.50;Waurika 10.50;Duncan 11.18;Chickasha 11.56;El Reno 12.35/12.45;Enid 1.42;Caldwell 2.30;Wichita 3.26;Herington 4.50;Topeka 6.10;Kansas City, Kan. 7.11;Kansas City 7.20
+18 D p: Fort Worth 12.15;Saginaw f12.36;Hicks f12.45;Newark f12.54;Boyd f1.05;Paradise f1.17;Bridgeport, Tex. 1.35;Chico f1.50;Park Springs f2.00;Bowie 2.15;Stoneburg f2.25;Ringgold 2.40;Terral f2.47;Ryan f2.58;Waurika 3.25;Addington f3.33;Comanche 3.45;Duncan 4.05;Marlow 4.20;Rush Springs 4.33;Ninnekah f4.58;Chickasha 5.25;Pocasset f5.45;Minco f5.55;Union City f6.05;El Reno 6.30/6.50;Okarche 7.10;Kingfisher 7.25;Dover 7.36;Hennessey 7.49;Bison 7.58;Waukomis 8.06;Enid 8.34;Kremlin 8.50;Pond Creek 9.02;Jefferson 9.10;Medford, Okla. 9.21;Renfrow 9.33;Caldwell 10.00;Corbin 10.12;Wellington 10.34;Riverdale 10.43;Peck 10.56;Haysville 11.06;Wichita 11.17/11.38;Kechi f12.01;Furley f12.10;Whitewater 12.21;Elbing f12.32;Peabody 12.43;Aulne f12.55;Marion 1.10;Lincolnville f1.27;Lost Springs f1.40;Herington 1.55/2.20;Latimer f2.30;White City 2.45;Dwight 3.00;Alta Vista 3.10;Volland f3.21;Alma 3.33;McFarland 3.50/5.45;Paxico f5.51;Maple Hill f6.01;Willard f6.08;Topeka 6.35;Lawrence f7.08;Kansas City, Kan. f7.50;Kansas City 8.00
+= T18 Minneapolis - Manly
+0 Minneapolis;10.9 St. Paul;31.6 Rosemount;38.8 Farmington, Minn.;45.6 Castle Rock;51.7 Northfield;65.2 Faribault;74.7 Medford, Minn.;80.8 Owatonna;96.3 Ellendale;104.1 Clarks Grove;112.3 Albert Lea;124.1 Gordon;129.1 Northwood;135.5 Kensett;140.2 Manly
+> t18s
+17 D p: Minneapolis 10.35;St. Paul 11.25;Farmington, Minn. 12.14;Northfield 12.37;Faribault 1.07;Owatonna 1.33;Clarks Grove f2.06;Albert Lea 2.34;Manly 3.20
+15 D p Mid-Continent Special: Minneapolis 7.30;St. Paul 8.15;Owatonna j9.47;Albert Lea 10.23;Manly 11.10
+507 D p Twin Star Rocket: Minneapolis 12.01;St. Paul 12.25;Owatonna a1.44;Albert Lea 2.15;Manly 2.43
+561 D p Zephyr Rocket: Minneapolis 5.00;St. Paul 5.30;Northfield x6.21;Faribault 6.38;Owatonna 6.57;Albert Lea 7.33;Manly 8.03
+> t18n up
+562 D a Zephyr Rocket: Manly 3.58;Albert Lea 4.36;Owatonna 5.14;Faribault 5.34;Northfield x5.52;St. Paul 6.55;Minneapolis 7.30
+508 D p Twin Star Rocket: Manly 3.15;Albert Lea 3.46;Owatonna 4.19;St. Paul 5.45;Minneapolis 6.15
+18 D a Mid-Continent Special: Manly 4.25;Albert Lea 5.15;Owatonna s5.54;St. Paul 7.45;Minneapolis 8.25
+16 D a: Manly 10.25;Northwood 10.49;Albert Lea 11.17;Ellendale 11.39;Owatonna 11.59;Faribault 12.21;Northfield 12.42;St. Paul 1.40;Minneapolis 2.30
+= T18b Manly - Burlington
+140.2 Manly;145.5 Plymouth Junction;148.6 Rock Falls;154.3 Nora Springs;161.4 Rockford, Iowa;169.3 Marble Rock;175.0 Greene;186.0 Clarksville;193.0 Shell Rock;197.2 Waverly Junction;208.3 Cedar Falls;214.6 Waterloo;221.5 Washburn;229.7 La Porte City;235.9 Mount Auburn;243.4 Vinton;252.8 Shellsburg;256.9 Palo;267.0 Cedar Rapids;275.5 Ely;282.7 Solon;287.5 Morse;291.7 Oasis;295.3 West Branch;298.1 Centerdale;303.6 West Liberty;310.3 Nichols;317.5 Cone;324.5 Columbus Jct.;335.8 Wapello;342.3 Morning Sun;349.9 Mediapolis;353.5 Sperry;365.6 Burlington
+> t18s_b
+64 D p: Manly 3.20;Plymouth Junction 3.27;Rock Falls 3.32;Nora Springs 3.39;Rockford, Iowa 3.53;Marble Rock 4.04;Greene 4.14;Clarksville 4.29;Shell Rock 4.38;Cedar Falls 5.05;Waterloo 5.27;La Porte City 5.51;Mount Auburn 5.59;Vinton 6.14;Shellsburg 6.27;Palo f6.33;Cedar Rapids 7.00/7.15;Ely f7.27;Solon 7.38;Morse f7.45;Oasis f7.50;West Branch 7.57;Centerdale f8.01;West Liberty 8.20;Nichols 8.32;Cone 8.43;Columbus Jct. 9.04;Wapello 9.23;Morning Sun 9.37;Mediapolis 9.53;Sperry 10.00;Burlington 10.35
+62 D p Zephyr Rocket: Manly 8.05;Nora Springs 8.21;Cedar Falls 9.24;Waterloo 9.35;Cedar Rapids 10.40/10.50;West Liberty 11.37;Columbus Jct. 12.10;Burlington 1.10
+20 D p: Cedar Rapids 10.55;West Branch f11.31;West Liberty 11.40
+> t18n_b up
+61 D p Zephyr Rocket: Burlington 10.40;Columbus Jct. 11.32;West Liberty 12.07;Cedar Rapids 12.55/1.05;Waterloo 2.15;Cedar Falls 2.23;Nora Springs a3.30;Manly 3.53
+19 D p: West Liberty 10.55;West Branch f11.06;Solon f11.39;Cedar Rapids 12.05
+63 D a: Burlington 6.30;Sperry 6.53;Mediapolis 7.00;Morning Sun 7.12;Wapello 7.22;Columbus Jct. 7.37;Cone 7.47;Nichols 7.58;West Liberty 8.15;Centerdale f8.22;West Branch 8.28;Morse f8.39;Solon 8.50;Ely f8.58;Cedar Rapids 9.20/9.40;Shellsburg 10.10;Vinton 10.30;Mount Auburn f10.43;La Porte City 10.56;Washburn f11.08;Waterloo 11.35;Cedar Falls 11.45;Shell Rock 12.20;Clarksville 12.33;Greene 12.46;Marble Rock 1.02;Rockford, Iowa 1.15;Nora Springs 1.27;Manly 2.00
+= T19 Cedar Rapids - Sioux Falls
+0 Cedar Rapids;14.2 Shellsburg;23.6 Vinton;30.1 Garrison;39.0 Dysart;47.5 Traer;54.1 Dinsdale;59.7 Reinbeck;63.7 Morrison;69.0 Grundy Center;71.7 Holland;78.9 Wellsburg;85.4 Cleves;87.3 Abbott Crossing;90.4 Robertson;97.4 Iowa Falls;103.9 Burdette;107.7 Popejoy;113.4 Dows;119.6 Galt;126.8 Clarion;131.8 Holmes;136.3 Goldfield;144.6 Hardy;152.9 Livermore;158.3 Bode;163.4 Ottosen;168.9 West Bend;175.2 Rodman;184.8 Emmetsburg;190.7 Osgood;194.7 Graettinger;200.9 Wallingford;207.0 Estherville;213.9 Superior;214.6 Orleans;223.5 Spirit Lake;228.5 Montgomery;234.8 Lake Park;240.6 Harris;246.0 Ocheyedan;257.4 Sibley;265.0 Little Rock, Iowa;273.8 Ellsworth;283.5 Rock Rapids;292.3 Lester;297.6 Larchwood;304.4 Granite, Iowa;309.6 Shindler;316.2 Sioux Falls
+> t19w
+19 D a motor: Cedar Rapids 1.10;Shellsburg f1.34;Vinton 1.47;Garrison 1.57;Dysart 2.13;Traer 2.30;Dinsdale 2.40;Reinbeck 2.50;Morrison 3.00;Grundy Center 3.10;Holland 3.15;Wellsburg 3.27;Cleves f3.37;Abbott Crossing f3.40;Robertson f3.45;Iowa Falls 4.05/4.20;Popejoy f4.39;Dows 4.48;Galt 4.57;Clarion 5.12;Holmes 5.20;Goldfield 5.29;Hardy 5.42;Livermore 5.56;Bode 6.06;Ottosen 6.14;West Bend 6.25;Rodman 6.34;Emmetsburg 6.53;Osgood 7.02;Graettinger 7.08;Wallingford 7.18;Estherville 7.40/7.50;Superior 8.05;Spirit Lake 8.23;Montgomery 8.30;Lake Park 8.41;Harris 8.51;Ocheyedan 9.00;Sibley 9.20;Little Rock, Iowa 9.31;Ellsworth 9.47;Rock Rapids 10.02;Lester 10.17;Larchwood 10.25;Shindler f10.43;Sioux Falls 11.10
+M89 S a: Vinton 9.00;Garrison 9.15;Dysart 9.40;Traer 10.05;Dinsdale 10.30;Reinbeck 10.50;Morrison 11.00;Grundy Center 11.20;Holland 11.30;Wellsburg 11.50;Cleves 12.05;Abbott Crossing 12.10;Robertson f12.20;Iowa Falls 12.50
+> t19e up
+20 D p motor: Sioux Falls 12.30;Shindler f12.44;Granite, Iowa f12.52;Larchwood 1.02;Lester 1.13;Rock Rapids 1.28;Ellsworth 1.46;Little Rock, Iowa 2.00;Sibley 2.15;Ocheyedan 2.35;Harris 2.44;Lake Park 2.55;Montgomery 3.04;Spirit Lake 3.14;Superior 3.30;Estherville 3.50/4.00;Wallingford f4.10;Graettinger 4.21;Osgood f4.27;Emmetsburg 4.39;Rodman 4.52;West Bend 5.02;Ottosen 5.11;Bode 5.20;Livermore 5.31;Hardy 5.44;Goldfield 5.57;Holmes f6.04;Clarion 6.16;Galt 6.28;Dows 6.40;Popejoy f6.50;Burdette f6.56;Iowa Falls 7.25;Robertson f7.37;Abbott Crossing f7.41;Cleves f7.44;Wellsburg 7.54;Holland 8.05;Grundy Center 8.14;Morrison 8.23;Reinbeck 8.34;Dinsdale 8.45;Traer 8.58;Dysart 9.13;Garrison 9.29;Vinton 9.50;Cedar Rapids 10.30
+M88 S a: Iowa Falls 7.00;Robertson f7.15;Abbott Crossing 7.25;Cleves 7.30;Wellsburg 7.50;Holland 8.10;Grundy Center 8.25;Morrison 8.45;Reinbeck 9.00;Dinsdale 9.15;Traer 10.05;Dysart 10.35;Garrison 10.55;Vinton 11.35
+= T19b Lake Park - Hardwick
+234.8 Lake Park;244.4 Round Lake;254.1 Worthington;262.0 Reading;269.2 Wilmont;275.5 Lismore;281.9 Kenneth;288.9 Hardwick
+> t19w_b
+M1065 S a: Lake Park 9.50;Round Lake 10.20;Worthington 11.00;Reading 11.20;Wilmont 11.45;Lismore 12.10;Kenneth 12.35;Hardwick 1.00
+> t19e_b up
+M1064 S p: Hardwick 1.15;Kenneth 1.40;Lismore 2.05;Wilmont 2.30;Reading 2.55;Worthington 3.30;Round Lake 4.10;Lake Park 4.45
+= T19c Ellsworth - Watertown
+273.8 Ellsworth;279.3 Kanaranzi;287.3 Luverne;296.4 Hardwick;305.1 Trosky;314.1 Pipestone;319.5 Cazenovia;327.8 Ward;333.6 Elkton;343.6 Bushnell;351.1 White;361.0 Toronto;367.4 Brandt;375.3 Clear Lake;385.3 Bemis;399.4 Watertown
+> t19w_c
+M821 A a: Ellsworth 7.45;Kanaranzi 8.05;Luverne 8.30;Hardwick 9.00;Trosky f9.30;Pipestone 10.25;Cazenovia f10.45;Ward f11.10;Elkton 11.35;Bushnell f12.15;White 12.40;Toronto 1.10;Brandt 1.30;Clear Lake 2.00;Bemis f2.25;Watertown 3.20
+> t19e_c up
+M820 B a: Watertown 8.00;Bemis f8.35;Clear Lake 9.10;Brandt 9.40;Toronto 10.10;White 10.40;Bushnell f11.00;Elkton 11.35;Ward f11.50;Cazenovia f12.25;Pipestone 1.40;Trosky 2.10;Hardwick f2.40;Luverne 3.10;Kanaranzi f3.30;Ellsworth 4.15
+= T20 Des Moines - Summerset Junction - Indianola
+0 Des Moines;10.7 Carlisle, Iowa;15.9 Summerset Junction;16.4 Summerset;21.9 Indianola
+> t20w
+M829 A a: Des Moines 8.15;Carlisle, Iowa 8.35;Summerset Junction 8.55;Summerset f9.00;Indianola 9.20
+= T20b Indianola - Winterset
+21.9 Indianola;27.4 Summerset;27.9 Summerset Junction;33.9 Spring Hill;39.2 Martensdale;42.3 Bevington;47.0 Patterson;54.2 Winterset
+> t20w_b
+M829 A a: Indianola 9.35;Summerset f9.55;Summerset Junction 10.00;Spring Hill f10.20;Martensdale f10.40;Bevington f10.55;Patterson f11.15;Winterset 11.55
+= T20c Winterset - Des Moines
+0 Des Moines;10.7 Carlisle, Iowa;15.9 Summerset Junction;21.9 Spring Hill;27.2 Martensdale;30.3 Bevington;35.0 Patterson;42.2 Winterset
+> t20e_c up
+M830 A p: Winterset 12.30;Patterson f1.10;Bevington f1.25;Martensdale f1.40;Spring Hill f2.00;Summerset Junction 2.20;Carlisle, Iowa 2.46;Des Moines 3.11
+= T21 Iowa Falls - Garner
+0 Iowa Falls;6.5 Burdette;10.3 Popejoy;16.0 Dows;22.6 Rowan;30.8 Belmond;36.3 Goodell;42.1 Klemme;48.6 Garner
+> t21w
+M435 S a: Iowa Falls 6.40;Burdette 7.00;Popejoy 7.15;Dows 7.35;Rowan 7.55;Belmond 8.20;Goodell 8.35;Klemme 8.55;Garner 9.10
+> t21e up
+M436 S p: Garner 2.00;Klemme 2.30;Goodell 2.50;Belmond 3.15;Rowan 3.40;Dows 4.00;Popejoy 4.15;Burdette f4.25;Iowa Falls 4.40
+= T21b Garner - Titonka
+48.6 Garner;56.5 Hayfield;62.5 Crystal Lake;69.0 Woden;75.6 Titonka
+> t21w_b
+M1069 A a: Garner 9.35;Hayfield 10.05;Crystal Lake 10.35;Woden 11.00;Titonka 11.40
+> t21e_b up
+M1068 B a: Titonka 11.30;Woden 11.55;Crystal Lake 12.20;Hayfield 12.45;Garner 1.20
+= T21c Garner - Lakota
+48.6 Garner;54.5 Miller;60.4 Forest City;66.2 Neils;71.0 Thompson, Iowa;80.0 Buffalo Center;87.5 Lakota
+> t21w_c
+M437 B a: Garner 9.25;Miller f9.45;Forest City 10.10;Neils f10.25;Thompson, Iowa 10.55;Buffalo Center 11.30;Lakota 12.05
+> t21e_c up
+M438 A a: Lakota 9.30;Buffalo Center 10.05;Thompson, Iowa 10.50;Neils f11.05;Forest City 12.01;Miller f12.30;Garner 12.50
+= T22 Albert Lea - Estherville
+0 Albert Lea;9.7 Conger;17.1 Walters, Minn.;25.9 Bricelyn;33.1 Rake;39.0 Stevens, Iowa;44.6 Lakota;55.7 Swea City;64.4 Armstrong;70.5 Maple Hill, Iowa;76.0 Gruver, Iowa;83.1 Estherville
+> t22w
+M433 S a: Albert Lea 7.30;Conger 8.00;Walters, Minn. 8.25;Bricelyn 9.00;Rake 9.30;Stevens, Iowa f9.45;Lakota 10.45;Swea City 11.45;Armstrong 12.35;Maple Hill, Iowa 1.00;Gruver, Iowa 1.30;Estherville 2.00
+> t22e up
+M434 S a: Estherville 12.45;Gruver, Iowa f1.10;Maple Hill, Iowa f1.25;Armstrong f1.45;Swea City f2.05;Lakota f2.30;Stevens, Iowa f2.45;Rake f3.00;Bricelyn f3.20;Walters, Minn. f3.45;Conger f4.00;Albert Lea 5.15
+= T23 Washington - Des Moines
+0 Washington;8 West Chester;15 Keota;20 Harper;28 Sigourney;36 Delta;43 Rose Hill;53 Oskaloosa;58 Evans;62 Leighton;70 Pella;78 Otley;84 Monroe;93 Prairie City;106 Altoona;117 Des Moines
+> t23w
+475 S p motor: Washington 3.30;West Chester 3.44;Keota 3.58;Harper 4.08;Sigourney 4.23;Delta 4.36;Rose Hill 4.50;Oskaloosa 5.10;Evans f5.22;Leighton 5.30;Pella 5.50;Otley 6.05;Monroe 6.16;Prairie City 6.34;Altoona 6.58;Des Moines 7.20
+M429 X p: Washington 11.30;West Chester 11.50;Keota 12.10;Harper 12.30;Sigourney 1.00;Delta 1.20;Rose Hill 1.40;Oskaloosa 2.15
+> t23e up
+474 S a motor: Des Moines 8.30;Altoona 8.48;Prairie City 9.14;Monroe 9.33;Otley 9.43;Pella 10.01;Leighton 10.17;Evans f10.23;Oskaloosa 10.33/10.35;Rose Hill 10.53;Delta 11.06;Sigourney 11.19;Harper 11.34;Keota 11.44;West Chester 11.57;Washington 12.15
+M430 S a: Oskaloosa 4.00;Rose Hill 4.25;Delta 4.40;Sigourney 5.00;Harper 5.30;Keota 5.45;West Chester 6.15;Washington 7.00
+= T27 Atlantic - Audubon
+0 Atlantic;6.8 Lorah;12.1 Brayton;15.8 Exira;21.1 Hamlin;25.2 Audubon
+> t27w
+M1019 S a: Atlantic 10.45;Lorah f11.05;Brayton 11.20;Exira 11.45;Hamlin 12.05;Audubon 12.45
+> t27e up
+M1018 S p: Audubon 1.15;Hamlin 1.30;Exira 1.55;Brayton 2.10;Lorah f2.30;Atlantic 3.00
+= T29 Avoca - Carson
+0 Avoca;6.4 Hancock;12.3 Oakland;17.7 Carson
+> t29w
+M1029 S a: Avoca 11.05;Hancock 11.30;Oakland 12.05;Carson 12.35
+> t29e up
+M1028 S p: Carson 1.00;Oakland 1.30;Hancock 2.10;Avoca 2.35
+= T32 Menlo - Guthrie Center
+0 Menlo;9.5 Monteith;14.7 Guthrie Center
+> t32w
+M1015 S a: Menlo 11.05;Monteith 11.37;Guthrie Center 11.55
+> t32e up
+M1014 S p: Guthrie Center 12.05;Monteith 12.23;Menlo 12.55
+= T33 Bucklin - Dodge City
+0 Bucklin;8.5 Ford;17.8 Wilroads;25.5 South Dodge;26.5 Dodge City
+> t33w
+M561 S a motor: Bucklin 6.30;Ford 6.55;Wilroads f7.30;South Dodge f7.50;Dodge City 8.00
+M563 S a motor: Bucklin 10.30;Ford 10.55;Wilroads f11.30;South Dodge f11.50;Dodge City 12.01
+> t33e up
+M562 S a motor: Dodge City 8.30;South Dodge f8.40;Wilroads f9.00;Ford 9.30;Bucklin 10.00
+M564 S p motor: Dodge City 1.00;South Dodge f1.10;Wilroads f1.30;Ford 2.00;Bucklin 2.30
+= T35 Herington - Salina
+0 Herington;8.9 Woodbine;15.3 Pearl;21.6 Enterprise, Kan.;26.8 Abilene;35.3 Solomon;49.0 Salina
+> t35w
+M565 S a: Herington 5.45;Woodbine 6.20;Pearl f6.37;Enterprise, Kan. 7.08;Abilene 7.32;Solomon f8.03;Salina 8.45
+> t35e up
+M566 S a: Salina 10.00;Solomon f11.20;Abilene 12.01;Enterprise, Kan. 12.20;Pearl f12.40;Woodbine 1.00;Herington 2.00
+= T36 Stuttgart - Mesa - Searcy
+0 Stuttgart;6.9 Kay;12.9 Balle;15.6 Tollville;20.6 Mesa;34.1 Des Arc;47.8 Griffithville;54.4 Higginson;58.2 Searcy
+> t36w
+M680 S p: Stuttgart 4.15;Kay f4.40;Balle f5.00;Tollville f5.10;Mesa 5.30
+M684 A p: Mesa 3.00;Des Arc 4.10;Griffithville 5.00;Higginson 5.35;Searcy 6.00
+> t36e up
+M683 B a: Searcy 8.00;Higginson 8.25;Griffithville 9.00;Des Arc 10.00;Mesa 11.00
+M679 S p: Mesa 1.00;Tollville f1.20;Balle f1.30;Kay f1.50;Stuttgart 2.15
+= T38 Little Rock - Hot Springs
+0 Little Rock;11 Guilford;15 Vimy Ridge;22 Bauxite;26 Benton;32 Haskell;35 Francway;43 Butterfield;47 Jones Mills;52 Price;54 Lake Catherine;60 Hot Springs
+> t38w
+45 D a Hot Springs Rocket: Little Rock 11.20;Francway f12.11;Butterfield f12.24;Price f12.40;Lake Catherine f12.45;Hot Springs 1.00
+> t38e up
+50 D p Hot Springs Rocket: Hot Springs 2.30;Lake Catherine f2.41;Price f2.46;Jones Mills f2.54;Butterfield f3.01;Francway f3.13;Little Rock 4.05
+= T39 Billings Junction - Ponca City Yard
+0 Billings Junction;15.6 Garber;26.0 Billings;32.8 Alcorn;41.1 Tonkawa;47.5 Edkelly;52.5 Ponca City Yard
+> t39e
+M712 D p: Billings Junction 3.00;Garber 4.00;Billings 4.25;Alcorn f4.45;Tonkawa 5.30;Edkelly f5.45;Ponca City Yard 6.00
+> t39w up
+M711 D p: Ponca City Yard 8.00;Edkelly f8.20;Tonkawa 8.40;Alcorn f9.00;Billings 9.30;Garber 10.15;Billings Junction 11.30
+= T41 Memphis - El Reno
+0 Memphis;8.7 Hulbert;15.5 Edmondson;19.0 Proctor;26.3 Heth;30.5 Whitmore;33.4 Round Pond;37.9 Widener;40.1 Madison;44.2 Forrest City;51.2 Palestine;58.4 Goodwin;63.9 Wheatley;68.6 Brinkley;74.6 Eden;81.7 Biscoe;85.7 Devall's Bluff;88.3 Mesa;92.7 Hazen;102.2 Carlisle;111.0 Lonoke;116.0 Meto;131.3 North Little Rock;132.3 Little Rock;149.8 Maumelle;152.3 Pinnacle;158.9 Roland;166.3 Ledwidge;171.7 Bigelow;176.0 Houston, Ark.;183.3 Perry, Ark.;189.3 Adona;198.0 Casa;203.1 Birta;208.1 Ola;213.5 Mickles;219.0 Danville;223.3 Belleville, Ark.;228.1 Havana;234.0 Waveland;238.9 Blue Mountain;244.6 Magazine;251.3 Booneville;259.1 Barber;268.0 Abbott;271.1 Mansfield;279.6 Hartford;288.0 Monroe, Okla.;295.0 Howe;301.4 Wister;312.1 Fanshawe;321.8 Red Oak;335.1 Wilburton;350.0 Hartshorne;352.8 Haileyville;366.9 McAlester;377.0 Haywood;386.1 Stuart, Okla.;396.7 Calvin;410.0 Holdenville;418.0 Wewoka;424.6 Lima;430.5 Seminole;439.1 Earlsboro;447.5 Shawnee;455.8 Dale;460.5 McLoud;465.6 Harrah;472.1 Choctaw;486.2 Oklahoma City;500.4 Yukon;513.2 El Reno
+> t41w
+45 D a Hot Springs Rocket: Memphis 8.20;Forrest City 9.12;Brinkley 9.48;Little Rock 11.05
+111 D p: Memphis 9.15;Hulbert f9.35;Proctor f9.51;Heth f10.01;Widener f10.24;Madison f10.29;Forrest City 10.34;Palestine f10.46;Goodwin f10.55;Wheatley f11.01;Brinkley 11.14;Eden f11.21;Biscoe f11.31;Devall's Bluff f11.38;Mesa f11.42;Hazen 11.52;Carlisle 12.06;Lonoke 12.17;Meto f12.24;North Little Rock f12.42;Little Rock 12.50/1.15;Maumelle f1.42;Pinnacle f1.47;Roland f2.00;Ledwidge f2.13;Bigelow f2.25;Houston, Ark. f2.33;Perry, Ark. f2.48;Adona f2.57;Casa f3.08;Birta f3.15;Ola 3.29;Mickles f3.37;Danville f3.46;Belleville, Ark. f3.55;Havana f4.04;Waveland f4.14;Blue Mountain f4.24;Magazine f4.34;Booneville 4.45;Barber f5.00;Abbott f5.14;Mansfield 5.24;Hartford 5.38;Monroe, Okla. f5.50;Howe 5.58;Wister 6.23;Fanshawe f6.37;Red Oak 6.52;Wilburton 7.11;Hartshorne 7.32;Haileyville 7.40;McAlester 8.15;Haywood f8.29;Stuart, Okla. 8.43;Calvin 9.02;Holdenville 9.29;Wewoka 9.43;Lima f9.52;Seminole 10.07;Earlsboro 10.21;Shawnee 10.39/10.45;Dale f10.57;McLoud f11.02;Harrah f11.09;Choctaw f11.18;Oklahoma City 11.52/12.12;Yukon 12.33;El Reno 12.50
+51 D p Choctaw Rocket: Memphis 8.00;Forrest City 8.51;Brinkley 9.16;Little Rock 10.20/10.25;Booneville 1.11;Howe 1.59;McAlester 3.28;Holdenville 4.28;Wewoka 4.39;Seminole 4.56;Shawnee 5.25;Oklahoma City 6.30/6.35;El Reno 7.10
+511 D a: Oklahoma City 11.45;El Reno 12.25
+513 D p: Oklahoma City 2.55;El Reno 3.40
+> t41e up
+50 D p Hot Springs Rocket: Little Rock 4.20;Brinkley 5.28;Forrest City 6.04;Memphis 7.15
+512 D p: El Reno 12.50;Oklahoma City 1.35
+514 D p: El Reno 4.00;Oklahoma City 4.40
+52 D p Choctaw Rocket: El Reno 7.53;Oklahoma City 8.30/8.40;Shawnee 9.36;Seminole 10.00;Wewoka 10.15;Holdenville 10.28;McAlester 11.27;Howe 12.46;Booneville 1.52;Little Rock 4.43/4.45;Brinkley 5.50;Forrest City 6.20;Memphis 7.20
+112 D p: El Reno 4.35;Yukon 4.54;Oklahoma City 5.13/5.33;Choctaw f5.54;Harrah f6.01;McLoud f6.06;Dale f6.11;Shawnee 6.23/6.31;Earlsboro 6.46;Seminole 7.03;Lima f7.11;Wewoka 7.22;Holdenville 7.40;Calvin 8.00;Stuart, Okla. f8.16;Haywood f8.28;McAlester 8.59;Haileyville 9.21;Hartshorne 9.27;Wilburton 9.49;Red Oak 10.07;Fanshawe f10.19;Wister 10.36;Howe 10.55;Monroe, Okla. 11.06;Hartford 11.19;Mansfield 11.29;Abbott f11.35;Barber f11.46;Booneville 12.05;Magazine f12.20;Blue Mountain f12.30;Waveland f12.43;Havana f12.53;Belleville, Ark. f1.01;Danville f1.09;Mickles f1.16;Ola 1.26;Birta f1.32;Casa f1.40;Adona f1.50;Perry, Ark. 2.00;Houston, Ark. f2.13;Bigelow 2.25;Ledwidge f2.38;Roland f2.52;Pinnacle f3.06;Maumelle f3.11;Little Rock 3.40/4.00;North Little Rock f4.03;Meto f4.19;Lonoke 4.28;Carlisle 4.41;Hazen 4.55;Mesa f5.02;Devall's Bluff 5.07;Biscoe f5.16;Eden f5.27;Brinkley 5.40;Wheatley f6.05;Goodwin f6.14;Palestine f6.25;Forrest City 6.40;Madison f6.48;Widener f6.52;Heth f7.12;Proctor f7.23;Hulbert f7.44;Memphis 8.15
+= T41b El Reno - Amarillo - Tucumcari
+513.2 El Reno;518.3 Fort Reno;523.9 Calumet;535.5 Geary;544.1 Bridgeport, Okla.;555.3 Hydro;563.3 Weatherford;573.8 Indianapolis;582.5 Clinton;597.2 Foss;604.6 Canute;612.2 Elk City;629.8 Sayre;643.8 Erick;651.4 Texola;667.1 Shamrock;690.0 McLean;698.7 Alanreed;710.7 Jericho;722.0 Groom;729.2 Lark;737.7 Conway;763.4 Amarillo;769.8 Soncy;776.6 Bushland;784.7 Wildorado;797.7 Vega;811.5 Adrian;824.2 Boise;835.0 Glenrio;840.6 Endee;848.0 Bard;853.0 San Jon;867.8 Lesbia;876.9 Tucumcari
+> t41w_b
+111 D p: El Reno 1.15;Calumet f1.29;Geary 1.48;Bridgeport, Okla. f2.04;Hydro 2.22;Weatherford 2.40;Indianapolis f2.55;Clinton 3.17;Foss f3.35;Canute f3.45;Elk City 4.05;Sayre 4.30;Erick 5.16;Texola f5.30;Shamrock 5.58;McLean 6.36;Alanreed f6.51;Jericho f7.08;Groom 7.25;Conway f7.47;Amarillo 8.25/8.35;Soncy f8.49;Bushland 8.58;Wildorado 9.09;Vega 9.32;Adrian 9.54;Boise f10.16;Glenrio 10.34;Endee 10.43;Bard 10.56;San Jon 11.08;Lesbia f11.25;Tucumcari 11.45
+51 D a Choctaw Rocket: El Reno 7.15;Clinton 8.39;Elk City 9.19;Sayre 9.42;Shamrock 10.30;Amarillo 12.35
+> t41e_b up
+112 D a: Tucumcari 6.50;Lesbia f7.03;San Jon 7.22;Bard f7.30;Endee 7.41;Glenrio 7.49;Boise f8.03;Adrian 8.22;Vega 8.41;Wildorado 8.58;Bushland f9.08;Soncy f9.17;Amarillo 9.35/9.45;Conway 10.18;Lark f10.27;Groom 10.37;Jericho 10.52;Alanreed 11.14;McLean 11.30;Shamrock 12.07;Texola 12.31;Erick 12.43;Sayre 1.20;Elk City 1.51;Canute f2.02;Foss f2.13;Clinton 2.29;Indianapolis f2.55;Weatherford 3.11;Hydro 3.22;Bridgeport, Okla. f3.37;Geary 3.52;Calumet f4.05;El Reno 4.20
+52 D p Choctaw Rocket: Amarillo 2.45;Shamrock 4.33;Sayre 5.20;Elk City 5.46;Clinton 6.19;El Reno 7.45
+= T42 Enid - Geary
+0 Enid;12.1 Lahoma;20.8 Ringwood;32.3 Isabella;40.7 Okeene;51.1 Hitchcock;54.9 Bucher;61.1 Watonga;69.2 Greenfield;77.4 Geary
+> t42s
+M709 A a: Enid 7.00;Lahoma 7.45;Ringwood 8.15;Isabella 9.00;Okeene 9.30
+M777 A p: Okeene 12.15;Hitchcock 12.50;Bucher 1.15;Watonga 1.50;Greenfield 2.30;Geary 3.30
+> t42n up
+M778 Sun,Tue,Thu a: Geary 7.45;Greenfield 8.10;Watonga 8.45;Bucher 9.30;Hitchcock 9.45;Okeene 10.45
+M710 B a: Okeene 8.00;Isabella 8.30;Ringwood 9.15;Lahoma 9.45;Enid 10.00
+= T43 Butterfield - Camden
+0 Butterfield;5.0 Malvern;24.1 Willow;32.0 Manning;40.6 Sparkman;53.4 Amy;58.5 Shumaker;61.0 Kent;63.7 Camden
+> t43s
+M697 X a: Butterfield 9.30;Malvern 11.30;Willow f12.45;Manning 1.15;Sparkman 1.45;Amy f2.50;Shumaker 3.05;Kent 3.15;Camden 3.30
+> t43n up
+M698 S a: Camden 6.00;Kent 6.15;Shumaker 6.20;Amy f6.40;Sparkman 8.15;Manning 9.00;Willow f9.25;Malvern 11.30;Butterfield 11.50
+= T44 Little Rock - Winnfield
+0 Little Rock;11.0 Guilford;14.9 Vimy Ridge;21.8 Bauxite;26.5 Benton;31.8 Haskell;38.6 Nydia;40.6 Fenter;44.2 Poyen;49.8 Thiel;55.2 Leola;62.1 Carthage;68.2 Bunn;73.7 Ivan;82.6 Fordyce;88.4 Lindale;91.5 Ellisville;96.4 Tinsman;105.4 Harrell;113.9 Artesian;120.8 Calion;132.9 El Dorado;149.4 Junction City;150.4 Randolph;156.2 Lillie;160.5 Copley;164.9 Bernice;173.9 Dubach;178.1 Hilly;182.9 Vienna;187.4 Ruston;194.5 Clay;197.4 Ansley;201.0 Quitman;206.7 Hodge;209.0 Jonesboro;215.0 Wyatt;221.0 Dodson;226.8 Tannehill;231.9 Winnfield
+> t44s
+31 D a: Little Rock 9.00;Vimy Ridge f9.25;Bauxite 9.36;Benton 9.46;Haskell 9.55;Fenter f10.09;Poyen 10.15;Thiel f10.23;Leola 10.31;Carthage 10.42;Bunn f10.52;Ivan f11.03;Fordyce 11.14;Lindale f11.24;Tinsman 11.35;Harrell 11.47;Artesian f11.57;Calion 12.06;El Dorado 12.27/12.45;Junction City 1.10;Lillie 1.20;Copley f1.29;Bernice 1.36;Dubach 1.51;Hilly 1.57;Vienna f2.08;Ruston 2.25;Clay 2.35;Ansley 2.40;Quitman 2.45;Hodge 2.58;Jonesboro 3.03;Wyatt f3.18;Dodson 3.30;Tannehill f3.40;Winnfield 4.00
+> t44n up
+32 D a: Winnfield 8.30;Tannehill f8.38;Dodson 8.47;Wyatt f8.56;Jonesboro 9.08;Hodge 9.13;Quitman 9.22;Ansley 9.29;Clay 9.35;Ruston 9.49;Vienna f9.56;Hilly 10.03;Dubach 10.10;Bernice 10.26;Copley f10.33;Lillie 10.40;Junction City 10.51;El Dorado 11.20/11.40;Calion 12.06;Artesian f12.16;Harrell 12.27;Tinsman 12.43;Lindale f12.55;Fordyce 1.07;Ivan f1.17;Bunn f1.27;Carthage 1.37;Leola 1.49;Poyen 2.09;Fenter f2.15;Haskell 2.30;Benton 2.37;Bauxite 2.45;Vimy Ridge f2.56;Little Rock 3.30
+= T44b Tinsman - Crossett
+96.4 Tinsman;102.6 Banks;107.3 Craney;113.2 Hermitage;117.9 Ingalls;122.8 Vick;125.7 Broad;133.9 Whitlow;134.9 Whitlow Junction;139.6 Crossett
+> t44s_b
+M673 R a: Tinsman 12.30;Banks 12.55;Hermitage 1.30;Ingalls f1.45;Vick f1.55;Broad f2.05;Whitlow f2.30;Whitlow Junction f2.40;Crossett 3.00
+> t44n_b up
+M674 S p: Crossett 5.00;Whitlow Junction f5.45;Whitlow f5.50;Broad f6.15;Vick f6.30;Ingalls f6.45;Hermitage 7.45;Craney f8.05;Banks 9.10;Tinsman 10.00
+= T44c Alexandria - Eunice
+278.2 Alexandria;291.1 Lamourie;293.9 Lecompte;308.9 Turkey Creek;315.3 Pine Prairie;317.3 Easton;325.8 Mamou;335.0 Eunice
+> t44s_c
+M87 A a: Alexandria 9.00;Lamourie f10.09;Lecompte 10.19;Turkey Creek f12.15;Pine Prairie 1.00;Easton f1.15;Mamou 2.10;Eunice 3.00
+> t44n_c up
+M88 B a: Eunice 5.00;Mamou 6.00;Easton f6.40;Pine Prairie 7.10;Turkey Creek f8.00;Lecompte 9.50;Lamourie f10.09;Alexandria 11.00
+= T45 Okeene - Alva
+0 Okeene;5 Homestead, Okla.;15 Rusk;24 Cleo Springs;31 Aline;36 Augusta;44 Lambert;53 Ingersoll;61 Ashley;69 Alva
+> t45w
+M714 Sun,Tue,Thu a: Okeene 11.00;Homestead, Okla. 11.18;Rusk f11.48;Cleo Springs 12.18;Aline 12.43;Augusta 1.03;Lambert f1.33;Ingersoll 2.02;Ashley f2.27;Alva 2.50
+> t45e up
+M713 A a: Alva 8.00;Ashley f8.23;Ingersoll 8.48;Lambert f9.17;Augusta 9.47;Aline 10.07;Cleo Springs 10.32;Rusk f11.02;Homestead, Okla. 11.32;Okeene 11.50
+= T46 Chickasha - Mangum
+0 Chickasha;9.3 Verden;18.0 Anadarko;32.4 Fort Cobb;42.7 Carnegie;51.2 Mountain View;58.7 Gotebo;65.6 Komalty;71.5 Hobart;80.9 Lone Wolf;88.5 Granite, Okla.;97.3 Mangum
+> t46w
+M705 A a: Chickasha 8.45;Verden 9.10;Anadarko 9.40;Fort Cobb 10.20;Carnegie 10.50;Mountain View 11.20;Gotebo 11.50;Komalty f12.15;Hobart 1.00;Lone Wolf 1.30;Granite, Okla. 2.05;Mangum 3.00
+> t46e up
+M706 B a: Mangum 6.30;Granite, Okla. 6.50;Lone Wolf 7.10;Hobart 8.15;Komalty f8.35;Gotebo 9.00;Mountain View 9.35;Carnegie 10.05;Fort Cobb 10.35;Anadarko 11.46;Verden 12.08;Chickasha 12.45
+= T51 Amarillo - Liberal
+0 Amarillo;11 St. Francis;17 Willton;31 Deal;36 Fritch;42 Sanford;47 Oil City;55 Stinnett;65 Pringle;71 Morse, Tex.;90 Gruver;100 Bernstein;108 Hitchland;118 Hardesty;132 Adams;140 Baker;153 Liberal
+> t51e
+M998 D a: Amarillo 5.00;St. Francis f5.42;Willton f5.59;Deal f6.36;Fritch 6.51;Sanford 7.25;Oil City f7.55;Stinnett 8.45;Pringle f9.17;Morse, Tex. 10.00;Gruver 11.00;Bernstein f11.25;Hitchland 11.50;Hardesty 12.20;Adams 12.53;Baker 1.11;Liberal 1.45
+> t51w up
+M997 D a: Liberal 5.15;Baker f5.45;Adams f6.15;Hardesty f6.45;Hitchland 7.10;Bernstein f7.35;Gruver 8.00;Morse, Tex. 8.55;Pringle f9.17;Stinnett 9.47;Oil City f10.10;Sanford 11.15;Fritch f11.40;Deal f11.50;Willton f12.30;St. Francis f1.10;Amarillo 3.45
+= T52 Chickasha - Lawton - Waurika
+0 Chickasha;9 Verden;18 Anadarko;28 Stecker;34 Apache;40 Parker;43 Richards Spur;50 Fort Sill;54 Lawton;62 Geronimo;72 Walters;79 Temple;88 Hastings;95 Waurika
+> t52s
+M703 S a: Chickasha 7.40;Verden f8.05;Anadarko 8.25/8.35;Stecker f9.05;Apache 9.20;Parker f9.40;Richards Spur f9.45;Fort Sill 10.20;Lawton 11.00
+M701 B p: Lawton 2.05;Geronimo f2.40;Walters 3.05;Temple 3.25;Hastings 3.50;Waurika 4.30
+> t52n up
+M702 A a: Waurika 6.00;Hastings 6.20;Temple 6.40;Walters 7.00;Geronimo f7.25;Lawton 8.00
+M704 S a: Lawton 8.00;Fort Sill 8.15;Richards Spur f8.45;Parker f8.55;Apache 9.20;Stecker f9.35;Anadarko 10.20/11.20;Verden f11.40;Chickasha 12.20
+= T54 Bridgeport - Graham
+0 Bridgeport, Tex.;13 Vineyard;21 Stewarton;28 Jacksboro;42 Bryson;55 Graham
+> t54w
+M789 S a: Bridgeport, Tex. 8.00;Vineyard 8.35;Stewarton f8.55;Jacksboro 9.40;Bryson 10.30;Graham 11.30
+> t54e up
+M788 S p: Graham 1.00;Bryson 2.00;Jacksboro 3.15;Stewarton f3.35;Vineyard 3.55;Bridgeport, Tex. 4.30
+= T57 Fort Worth - Dallas - Houston
+-33 Fort Worth (T. & P. Station);0 Dallas;30.8 Waxahachie;37.0 Reagor Springs;43.1 Bardwell;53.4 Emhouse;61.9 Corsicana;70.3 Navarro;79.4 Streetman;87.2 Kirvin;97.6 Teague;103.8 Freestone;108.6 Donie;117.3 Newby;125.3 Concord;133.5 Flynn;142.4 Normangee;150.2 North Zulch;160.2 Iola;171.5 Singleton;176.7 Shiro;182.9 Richards;190.1 Dacus;196.1 Dobbin;217.2 Tomball;224.0 Belt Junction;249.6 Houston
+> t57s
+3 D p Sam Houston Zephyr: Fort Worth (T. & P. Station) 4.00;Dallas 4.45/5.00;Waxahachie 5.39;Corsicana 6.10;Teague 6.40;Houston 9.00
+11 D p: Dallas 12.01;Waxahachie 12.56;Bardwell f1.12;Emhouse f1.28;Corsicana 1.42;Navarro f1.55;Streetman 2.07;Kirvin f2.19;Teague 2.36/2.45;Freestone f2.56;Donie f3.04;Newby 3.16;Concord f3.30;Flynn 3.44;Normangee 4.00;North Zulch 4.12;Iola 4.28;Singleton 4.47;Shiro 4.56;Richards 5.06;Dacus f5.17;Dobbin f5.27;Tomball 6.03;Houston 6.50
+507 D a Twin Star Rocket: Dallas 9.10;Waxahachie 9.49;Corsicana 10.20;Teague 10.50;Houston 1.15
+> t57n up
+4 D a Sam Houston Zephyr: Houston 9.00;Teague 11.15;Corsicana 11.50;Waxahachie 12.19;Dallas 1.05/1.10;Fort Worth (T. & P. Station) 1.55
+12 D p: Houston 12.01;Tomball 12.50;Dobbin f1.22;Dacus f1.33;Richards 1.45;Shiro 1.51;Singleton 2.07;Iola 2.25;North Zulch 2.41;Normangee 2.57;Flynn 3.13;Concord f3.30;Newby 3.43;Donie f3.56;Freestone f4.03;Teague 4.10/4.15;Kirvin f4.31;Streetman 4.42;Navarro f4.53;Corsicana 5.07;Emhouse f5.19;Bardwell f5.32;Waxahachie 5.53;Dallas 6.50
+508 D p Twin Star Rocket: Houston 5.00;Teague 7.16;Corsicana 7.48;Waxahachie 8.16;Dallas 9.00
