@@ -96,7 +96,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).
 - [ ] Norfolk & Western: the local service Radford - Walton that meets Nos. 15 and 16 (no bus sign) is drawn as trains. Its colour, dark maroon, is Claude's pick. Nickel Plate Nos. 5 - 8 carried through cars to Hoboken over the Lackawanna: not joined.
-- [ ] Printed impossibilities entered as estimates before Brendan's rule of 26 Dec 2026 (use the printed times): put these back to the print too? Virginian 3 Bud (printed 12.00 noon, entered 12.08); N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
+- [ ] Printed impossibilities entered as estimates before Brendan's rule of 26 Dec 2026 (use the printed times). He is keeping these on file for future consideration (26 Dec 2026): leave them as they are until he decides. Virginian 3 Bud (printed 12.00 noon, entered 12.08); N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74
   Wolcott (1.10).
 - [ ] Impossible hops left (tools/check_speeds.py at every assembly, 20 now): printed so where the scan is on file; the S.P. ones checked again, 24 Dec 2026.
 - [ ] Monday 5 July 1948: I.C. electric suburban on the weekday schedule, though its folder has Sunday service on the Fourth. CA&E Sunday "frequent service": nothing extra drawn.
