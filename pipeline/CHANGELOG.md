@@ -5577,3 +5577,7 @@ The B. & O.'s and the N.Y.C.'s trains to and from the southwest leave Union Term
 
 27 December 2026 (Brendan). Norwood, Ohio: the Pennsylvania's trains have trackage rights over the B. & O. from East Norwood to Cincinnati Union Terminal, and the N. & W.'s use the same route. Both of his traces are in (traces/prr/east_norwood_brendan.geojson): the B. & O. to the
 Pennsylvania's main line by Norwood station, and the leg from Hamilton. Norwood station at his point (39.162464, -84.437614). Seven relays in track_tidy.json; "clear" on an entry (track_tidy.py) takes out the dashed stretch it replaces. The dashed line Norwood - Winton Place is gone.
+
+## Version 538
+
+27 December 2026 (Brendan). Rendcomb Junction, Cincinnati (J571 of the junction file) on his trace (traces/prr/rendcomb_curve_brendan.geojson). The Pennsylvania's Columbus trains take the curve and no longer run down to the junction and back. The junction is grade-separated, so the N. & W. trains no longer turn at the crossing: they go onto the Pennsylvania just west of Clare, where the two lines run 35 m apart (that crossover, about 400 m, is Claude's), and take the same curve.

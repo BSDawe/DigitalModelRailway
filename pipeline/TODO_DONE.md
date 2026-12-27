@@ -117,6 +117,9 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville): freight service only, so not drawn.
 - East Broad Top, Mount Union: its own station, as on the map.
 
+### Done in Version 538 (27 December 2026)
+- [x] Rendcomb Junction, Cincinnati (J571, Brendan's trace).
+
 ### Done in Version 537 (27 December 2026)
 - [x] P.R.R. Norwood - Winton Place over the B. & O. (Brendan's traces and station point).
 
