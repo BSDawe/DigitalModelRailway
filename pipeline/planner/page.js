@@ -107,16 +107,17 @@ function legHTML(i) {
     <div class="leg z" ${col}><div class="t">${clock(z.arr, z.s)}${est(z)}<small>${date(z.arr, z.s)}</small></div><div class="rail"></div><div class="p">${placeName(z.s)}</div></div>`;
 }
 // Segregated travel (Brendan, 26 December 2026): the fourteen states whose law made railways seat Black and white passengers apart in July 1948. West Virginia, Missouri, Kansas, New Mexico, Delaware
-// and the District of Columbia had no such law for railways. Maryland's (steam railways; repealed from 1 June 1951) had been held by its courts to reach only journeys within the state.
+// and the District of Columbia had no such law for railways. Maryland's (steam railways; repealed from 1 June 1951) had been held by its courts to reach only journeys within the state;
+// it is marked for every train through the state all the same (Brendan), and the note says so.
 const JIM_CROW = new Set(['Ala.', 'Ark.', 'Fla.', 'Ga.', 'Ky.', 'La.', 'Miss.', 'N.C.', 'Okla.', 'S.C.', 'Tenn.', 'Tex.', 'Va.']);
 function segregated(j) {                                               // the states of that kind a journey goes through by rail, in order; every station on the way counts, called at or not
-  if (j.seg) return j.seg; const out = new Set(), inMd = [START(j), END(j)].every(s => net.st[s].state === 'Md.');
+  if (j.seg) return j.seg; const out = new Set();
   for (const x of j.info) for (const p of x.parts) { const { L, water } = p.trip; if (water) continue; const lo = Math.min(...p.d) - 1, hi = Math.max(...p.d) + 1, back = p.d[0] > p.d[p.d.length - 1], here = [];
-    L.stations.forEach((s, i) => { const ab = net.st[L.idx[i]].state; if (s.chain >= lo && s.chain <= hi && (JIM_CROW.has(ab) || (ab === 'Md.' && inMd && L.mainline && !['Z', 'HF'].includes(L.kind)))) here.push([s.chain, ab]); });
+    L.stations.forEach((s, i) => { const ab = net.st[L.idx[i]].state; if (s.chain >= lo && s.chain <= hi && (JIM_CROW.has(ab) || (ab === 'Md.' && L.mainline && !['Z', 'HF'].includes(L.kind)))) here.push([s.chain, ab]); });
     here.sort((a, b) => back ? b[0] - a[0] : a[0] - b[0]).forEach(h => out.add(STATES[h[1]] || h[1])); }
   return j.seg = [...out];
 }
-const segNote = S => `<p class="seg note"><b>Segregated rail travel.</b> In ${S.length > 1 ? S.slice(0, -1).join(', ') + ' and ' + S[S.length - 1] : S[0]}, state law in 1948 required railways to keep Black and white passengers in separate cars or compartments.${S[0] === 'Maryland' ? '' : ' Southern railways did the same on interstate trains under their own rules.'}</p>`;
+const segNote = S => `<p class="seg note"><b>Segregated rail travel.</b> In ${S.length > 1 ? S.slice(0, -1).join(', ') + ' and ' + S[S.length - 1] : S[0]}, state law in 1948 required railways to keep Black and white passengers in separate cars or compartments.${S.some(s => s !== 'Maryland') ? ' Southern railways did the same on interstate trains under their own rules.' : ''}${S.includes('Maryland') ? ' Maryland’s courts had limited its law to journeys within the state.' : ''}</p>`;
 function show(busy) {
   const quick = Math.min(...res.map(j => j.arr - j.dep)), few = Math.min(...res.map(j => j.legs.length)), soon = Math.min(...res.map(j => j.arr));
   $('out').innerHTML = res.map((j, i) => {

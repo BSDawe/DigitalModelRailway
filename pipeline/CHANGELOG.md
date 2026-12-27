@@ -5489,3 +5489,8 @@ them, set low, and keep the light and heavy type (planner/page.js clock(), plann
   Tijuana, Agua Prieta ...): planner/states_by_hand.json. Least sure: Corral (N. Mex. or Tex.), Seymour and W. V. C. Junction (Md. or W. Va.), Lindsey (Ky. or W. Va.), Delmar (on the line).
 - The planner marks journeys "Segregated rail travel", in red, where they go by rail through a state whose law required it in July 1948, and names the states in the opened journey. Fourteen states (JIM_CROW in
   planner/page.js; sources on the Sources page). Maryland only for journeys within the state on steam railways: its courts held that the law went no further (Hart v. State, 1905). Boats are not marked.
+
+## Version 527
+
+26 December 2026 (Brendan). "Segregated rail travel" is marked for every journey by steam railway through Maryland, not only those within the state; the note in the opened journey says that the courts had limited the law. No source found yet for how the
+railways seated interstate passengers in Maryland in 1948 (accounts speak of the change of cars at Washington).

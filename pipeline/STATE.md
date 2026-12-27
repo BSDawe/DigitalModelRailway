@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 26 December 2026 (Version 526). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 26 December 2026 (Version 527). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -480,6 +480,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 527: the segregation mark for every train through Maryland.
 - 526: states in the search box; wrong state tags put right (state_tags.py); "Segregated rail travel" in the planner.
 - 525: Red Deer on Brendan's traces, with both reversals; Summit Street (Toledo) a through station; Brodie; the Santa Fe into Los Angeles and joint track there.
 - 524: 24 junction curves, the T.R.R.A. connection and four stations from Brendan's edited junction file; pins keep their numbers.
