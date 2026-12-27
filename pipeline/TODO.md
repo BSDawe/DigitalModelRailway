@@ -63,7 +63,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
 - [ ] Virginian: Roanoke, its own station (Jefferson Street, approximate). Tennessee Central: Nashville and Harriman at the trace ends; Rockwood by the miles is 2.4 km along from the town.
-- [ ] East Broad Top (V529): did it use the Pennsylvania's station at Mount Union? Woodvale is on the main line, not up its spur. Piedmont & Northern: Greenville, by the printed miles.
+- [ ] East Broad Top (V529): Woodvale is on the main line, not up its spur. Piedmont & Northern: Greenville, by the printed miles.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
 - [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
@@ -79,7 +79,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Chicago & Western Indiana suburban service, Dearborn Station - Dolton (Brendan, 26 Dec 2026: track down a timetable). The Guide (May 1948, note dated March, 1948) gives only stations and miles: Dearborn Station 0, 47th Street 4.6,
   55th Street 5.6, 59th Street 6.1, Englewood 6.6, Normal Park 7.2, Hamilton Park (72d St.) 7.7, Auburn Park (79th St.) 8.6, Oakdale 10.1, Euclid Park 11.0, Fernwood 11.7, North Roseland 12.2, Roseland 12.7, Sheldon Park 13.2, Kensington 13.7,
   Dolton 16.6. Image: scans/og1948_shortlines_ne/chicago_western_indiana.png (private).
-- [ ] Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville), below the Eastern Division on its page; the KMZ has the track.
 - [ ] I.C. page 661 (Tables 40, 56); Southern Pacific public timetable 1948 for the small Mexican railways. C. of Ga. train numbers Macon - Atlanta.
 - [ ] S.P. Table 37 below I.&V. Junction (to Eunice) and Table 46 (St. Martinville - Leonville): cut off or not on file.
 - [ ] CN Montreal suburban folder, 1948 (Cartierville, "via Cartierville" trains). CN Stratford table (No. 10). M.&S.C. suburban folder, 1948.
