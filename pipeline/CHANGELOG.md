@@ -5507,3 +5507,15 @@ railways seated interstate passengers in Maryland in 1948 (accounts speak of the
 - The Piedmont & Northern (pn, pn_sc), an electric interurban: Charlotte - Gastonia (8 trains daily; 23.1 miles for 23.4; by the old line at Paw Paw and the abandoned piece into Charlotte) and Spartanburg - Greenville - Greenwood (4 daily; 89.2 for 89.4).
   Belmont and Anderson branches freight only, not drawn.
 - Stops printed "- -" or "f -" have times estimated by the miles. Only the ends, Orbisonia, Robertsdale and Belton stand on known points; the rest by the printed miles. The East Broad Top's Mount Union station is its own, at the end of its track, 200 m from the Pennsylvania's. Colours (green, orange) are Claude's.
+
+## Version 530
+
+26 December 2026 (Brendan's images and Mississippi Rails KMZs). In shortlines_build.
+
+- The Tennessee Central, Eastern Division (tc; tools/tc_gen.py): Nashville - Lebanon - Cookeville - Harriman, 4 trains daily; 166.1 miles for 165.8. "f -" estimated by the miles, "- -" no stop. Nos. 3 and 4 went on over the Southern to Knoxville (50 miles): not drawn, no
+  track. The Western Division's table is not on file.
+- The Virginian (vgn, vgn_w; tools/vgn_gen.py): Norfolk - Roanoke (242.8 miles for 243.1) and Roanoke - Mullens - Charleston (223.1 for 223.0), a train each way daily on each. West of D. B. Tower on the New York Central's track into its Charleston station; the columns 3-103 and 104-4 cut
+  and joined there (Claude: the table does not say where the number changed). At Norfolk the Terminal Station on Main Street, shared with the N. & W.; the two miles from it to the Virginian's line drawn by Claude, dashed: by the printed miles the trains came in from the north of Carolina, not
+  over the N. & W. No. 3 at Bud: "f1200 Noon" cannot be (3.3 miles in 2 minutes), 12.08 p.m. estimated.
+- Electrified Roanoke - Mullens (Brendan).
+- Colours (magenta, teal) are Claude's.

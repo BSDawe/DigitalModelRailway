@@ -1,0 +1,66 @@
+# The Virginian Railway, Roanoke - Charleston, W. Va. (Official Guide, May 1948, table dated August 5, 1945; Brendan's image, 26 Dec 2026). Eastern time. Daily (*). f flag stop; g (D. B. Tower - Charleston, New York Central track): stops for passengers from, to or by points on the Virginian, entered as f.
+# The columns are headed 3-103 and 104-4: cut at D. B. Tower (Claude). Cannelton is printed with (Montgomery), Pembroke with (Mountain Lake), Celco with (North Pearisburg). Bud, No. 3: "f1200 Noon" printed, 3.3 miles two minutes after Herndon and 0.9 miles eleven minutes before Alpoca: 12.08 p.m. estimated.
+# Connections at Charleston: N.Y.C. for Columbus 4.45 p.m.
+#train col=No3 num=3 dir=down days="daily" kind=passenger note="Virginian No. 3, daily (Official Guide, May 1948; Eastern time). East of D. B. Tower No. 3, west of it over the New York Central No. 103 (one column, 3-103)."
+#train col=No103 num=103 dir=down days="daily" kind=passenger note="Virginian No. 103, daily (Official Guide, May 1948; Eastern time). East of D. B. Tower No. 3, west of it over the New York Central No. 103 (one column, 3-103)."
+#train col=No104 num=104 dir=up days="daily" kind=passenger note="Virginian No. 104, daily (Official Guide, May 1948; Eastern time). East of D. B. Tower No. 4, west of it over the New York Central No. 104 (one column, 104-4)."
+#train col=No4 num=4 dir=up days="daily" kind=passenger note="Virginian No. 4, daily (Official Guide, May 1948; Eastern time). East of D. B. Tower No. 4, west of it over the New York Central No. 104 (one column, 104-4)."
+mile,station,principal,prov,tz,No3,No103,No104,No4
+243.1,"Roanoke, Va.",1,VA,E,lv 7.30a,,,ar 4.35p
+250.9,"Salem, Va.",0,VA,E,7.43a,,,4.20p
+262,"Lafayette, Va.",0,VA,E,f8.03a,,,f3.59p
+266.3,"Ironto, Va.",0,VA,E,f8.11a,,,f3.51p
+272.4,"Ellett, Va.",0,VA,E,f8.21a,,,f3.41p
+278.3,"Merrimac, Va.",1,VA,E,f8.32a,,,f3.29p
+284.2,"Pepper, Va.",0,VA,E,8.44a,,,3.17p
+287.7,"Whitethorne, Va.",0,VA,E,8.52a,,,3.08p
+296,"Goodwin's Ferry, Va.",0,VA,E,f9.10a,,,f2.51p
+298.2,"Eggleston, Va.",0,VA,E,f9.14a,,,f2.47p
+303.4,"Pembroke, Va.",0,VA,E,f9.24a,,,f2.37p
+309.2,"Norcross, Va.",1,VA,E,f9.34a,,,f2.26p
+315,"Celco, Va.",0,VA,E,f9.43a,,,f2.16p
+317.4,"Narrows, Va.",0,VA,E,9.50a,,,2.09p
+320.8,"Rich Creek, Va.",0,VA,E,9.58a,,,2.01p
+327.8,"Kellysville, W. Va.",0,WV,E,f10.12a,,,f1.44p
+329.8,"Oakvale, W. Va.",0,WV,E,f10.17a,,,f1.40p
+340.2,"Princeton, W. Va.",1,WV,E,10.53a,,,1.18p
+345.1,"Kegley, W. Va.",0,WV,E,f11.03a,,,f1.03p
+356.2,"Matoaka, W. Va.",1,WV,E,11.30a,,,12.38p
+361.3,"Algonquin, W. Va.",0,WV,E,11.42a,,,12.27p
+367.8,"Herndon, W. Va.",0,WV,E,11.58a,,,12.10p
+371.1,"Bud, W. Va.",0,WV,E,~f12.08p,,,f11.58a
+372,"Alpoca, W. Va.",0,WV,E,12.11p,,,11.56a
+374.7,"Elmore, W. Va.",1,WV,E,12.21p,,,11.48a
+376.7,"Mullens, W. Va.",1,WV,E,12.36p,,,11.40a
+381.7,"Maben, W. Va.",1,WV,E,12.52p,,,11.15a
+385.6,"Hotchkiss, W. Va.",0,WV,E,f1.00p,,,f11.07a
+387.9,"Slab Fork, W. Va.",0,WV,E,1.06p,,,11.02a
+392.3,"Lester, W. Va.",0,WV,E,1.16p,,,10.52a
+394.6,"Surveyor, W. Va.",0,WV,E,1.22p,,,10.46a
+398.6,"Eccles, W. Va.",0,WV,E,1.34p,,,10.37a
+400.6,"Harper, W. Va.",0,WV,E,1.40p,,,10.32a
+406.2,"Cirtsville, W. Va.",0,WV,E,f1.52p,,,f10.18a
+409.1,"Pax, W. Va.",1,WV,E,1.59p,,,10.12a
+410,"Long Branch, W. Va.",0,WV,E,f2.01p,,,10.10a
+411.6,"Lively, W. Va.",0,WV,E,f2.05p,,,f10.07a
+414.9,"Dothan, W. Va.",0,WV,E,f2.13p,,,f10.00a
+417.7,"Oak Hill Junction, W. Va.",1,WV,E,f2.21p,,,9.52a
+421.2,"Wriston, W. Va.",0,WV,E,f2.29p,,,f9.42a
+426.8,"Page, W. Va.",0,WV,E,2.46p,,,9.28a
+430.3,"Beards Junction, W. Va.",1,WV,E,f2.59p,,,f9.14a
+434.6,"West Deepwater, W. Va.",1,WV,E,3.14p,,,9.03a
+435,"D. B. Tower, W. Va.",0,WV,E,ar 3.20p,lv 3.20p,ar 9.00a,lv 9.00a
+435.3,"Alloy, W. Va.",0,WV,E,,f3.22p,f8.56a,
+436.6,"Boomer, W. Va.",0,WV,E,,f3.24p,f8.54a,
+438.2,"Longacre, W. Va.",0,WV,E,,f3.27p,f8.50a,
+439,"Smithers, W. Va.",0,WV,E,,f3.29p,f8.47a,
+439.8,"Cannelton, W. Va.",0,WV,E,,f3.31p,f8.45a,
+442.8,"London, W. Va.",0,WV,E,,f3.38p,f8.37a,
+447,"Glasgow, W. Va.",0,WV,E,,f3.45p,f8.31a,
+447.8,"Cedar Grove, W. Va.",0,WV,E,,f3.47p,f8.28a,
+452.3,"Dickinson, W. Va.",0,WV,E,,f3.57p,f8.18a,
+454.1,"Witcher, W. Va.",0,WV,E,,f4.00p,f8.15a,
+455.5,"Belle, W. Va.",0,WV,E,,f4.02p,f8.13a,
+458.8,"Levi, W. Va.",0,WV,E,,f4.05p,f8.10a,
+460.4,"Malden, W. Va.",0,WV,E,,f4.07p,f8.08a,
+466.1,"Charleston (N.Y.C. Station), W. Va.",1,WV,E,,ar 4.25p,lv 7.55a,

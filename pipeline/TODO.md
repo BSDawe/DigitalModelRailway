@@ -32,6 +32,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: the next railways
 - [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, Rock Island, R.F.&P., L.&N., Southern and others are not on the map.
+- The Southern: the Tennessee Central's Nos. 3 / 4 on from Harriman to Knoxville (lv. 9.40 p.m., ar. 6.50 a.m. Eastern time).
 - The Southern: carry Nos. 17 / 18, 41 / 42, 45 / 46 on from Lynchburg (Kemper Street) and Bristol; they are the N.&W.'s on the map meanwhile. The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
@@ -44,6 +45,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; Houston Belt & Terminal from the Alvin line and from the T.&N.O. to Union Station;
   El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
+- [ ] Virginian (V530): Norfolk Terminal Station to its own line, about two miles, dashed (Carolina, mile 4.5, is north of the N.&W. crossing).
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -61,6 +63,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
 - [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
+- [ ] Virginian: Roanoke, its own station (Jefferson Street, approximate). Tennessee Central: Nashville and Harriman at the trace ends; Rockwood by the miles is 2.4 km along from the town.
 - [ ] East Broad Top (V529): did it use the Pennsylvania's station at Mount Union? Woodvale is on the main line, not up its spur. Piedmont & Northern: Greenville, by the printed miles.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
@@ -74,6 +77,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## Wanted from Brendan: timetables
 - [ ] Long Island folders of summer 1948 (Brooklyn, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon, Montauk, Oyster Bay, Port Jefferson). C.N.J. Tables 5, 9 - 12. P.R.R. pages 289 - 291.
 - [ ] New Haven folders (April 1949, "Suburban Trains" April 28, 1948), Boston & Albany 1948; Massachusetts Steamship Lines, summer 1948. H.&M. 1948.
+- [ ] Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville), below the Eastern Division on its page; the KMZ has the track.
 - [ ] I.C. page 661 (Tables 40, 56); Southern Pacific public timetable 1948 for the small Mexican railways. C. of Ga. train numbers Macon - Atlanta.
 - [ ] S.P. Table 37 below I.&V. Junction (to Eunice) and Table 46 (St. Martinville - Leonville): cut off or not on file.
 - [ ] CN Montreal suburban folder, 1948 (Cartierville, "via Cartierville" trains). CN Stratford table (No. 10). M.&S.C. suburban folder, 1948.

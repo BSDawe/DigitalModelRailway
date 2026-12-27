@@ -1,0 +1,58 @@
+# Tennessee Central Railway, Eastern Division, Nashville - Harriman (Official Guide, May 1948, table dated July 13, 1947; Brendan's images, 26 Dec 2026). Central time. All daily (*). f flag stop; "f -" (no time printed) estimated by
+# the miles; "- -" no stop: Stone River (9.9) and Campbell Junction (118.8), where nothing stops, are left out. Mount Juliet, No. 4: stops on flag to discharge passengers from Nashville or to receive for Cookeville or beyond.
+# Nos. 3 and 4 run in connection with the Southern, Harriman - Knoxville (50.0 miles), and by it to Washington and New York. The Western Division (Nashville - Clarksville - Hopkinsville) is a table of its own, not on file.
+#train col=No4 num=4 dir=down days="daily" kind=passenger note="Tennessee Central No. 4, daily (Official Guide, May 1948; Central time). Goes on over the Southern Railway to Knoxville, 6.50 a.m. Eastern time (not on the map yet)."
+#train col=No2 num=2 dir=down days="daily" kind=passenger note="Tennessee Central No. 2, daily (Official Guide, May 1948; Central time)."
+#train col=No1 num=1 dir=up days="daily" kind=passenger note="Tennessee Central No. 1, daily (Official Guide, May 1948; Central time)."
+#train col=No3 num=3 dir=up days="daily" kind=passenger note="Tennessee Central No. 3, daily (Official Guide, May 1948; Central time). From Knoxville 9.40 p.m. Eastern time over the Southern Railway (not on the map yet)."
+mile,station,principal,prov,tz,No4,No2,No1,No3
+0,"Nashville, Tenn.",1,TN,C,lv 8.45p,lv 8.30a,ar 6.30p,ar 6.00a
+1.8,"Shops, Tenn.",0,TN,C,,f8.35a,f6.25p,
+7.8,"Donelson, Tenn.",0,TN,C,,f8.47a,f6.08p,f5.37a
+10.6,"Hermitage, Tenn.",0,TN,C,,~f8.52a,~f6.02p,
+12.7,"Tulip Grove, Tenn.",0,TN,C,,~f8.57a,~f5.57p,
+15,"Green Hill, Tenn.",0,TN,C,,f9.01a,f5.52p,
+17,"Mount Juliet, Tenn.",0,TN,C,~f9.20p,,,~f5.19a
+20.9,"Beckwith, Tenn.",0,TN,C,,~f9.12a,~f5.41p,
+23.4,"Martha, Tenn.",0,TN,C,,f9.16a,f5.36p,f5.07a
+26.9,"Horn Springs, Tenn.",0,TN,C,,~f9.26a,~f5.29p,
+28.6,"Egan, Tenn.",0,TN,C,,~f9.31a,~f5.26p,
+32,"Lebanon, Tenn.",1,TN,C,9.50p,9.40a,5.20p,4.50a
+37.5,"Greenwood, Tenn.",0,TN,C,,~f9.51a,~f5.08p,
+39.3,"Shop Springs, Tenn.",0,TN,C,,f9.54a,f5.04p,f4.31a
+43.4,"Cherry Valley, Tenn.",0,TN,C,,~f10.04a,~f4.56p,
+45,"Watertown, Tenn.",0,TN,C,10.15p,10.08a,4.53p,4.20a
+49.5,"Holmes Gap, Tenn.",0,TN,C,,~f10.17a,~f4.44p,
+52.6,"North Alexandria, Tenn.",0,TN,C,f10.28p,10.23a,4.37p,f4.05a
+55.7,"Sykes, Tenn.",0,TN,C,,~f10.29a,~f4.31p,~f3.58a
+58.6,"Hickman, Tenn.",0,TN,C,~f10.44p,,,~f3.52a
+60.9,"Carthage Junction, Tenn.",1,TN,C,10.50p,10.40a,4.20p,3.47a
+64.4,"Sebowisha, Tenn.",0,TN,C,,~f10.49a,~f4.11p,
+65.6,"Lancaster, Tenn.",0,TN,C,f11.01p,10.52a,4.08p,f3.35a
+69,"Caney Fork, Tenn.",0,TN,C,,~f11.00a,~f4.00p,
+70,"Buffalo Valley, Tenn.",0,TN,C,f11.09p,11.02a,3.58p,f3.25a
+75,"Silver Point, Tenn.",0,TN,C,f11.21p,11.16a,3.45p,3.12a
+79.3,"Boma, Tenn.",0,TN,C,,~f11.24a,~f3.37p,
+82.4,"Baxter, Tenn.",0,TN,C,f11.34p,11.30a,3.32p,f2.57a
+85.1,"Double Springs, Tenn.",0,TN,C,f11.39p,11.35a,3.27p,f2.50a
+90.3,"Cookeville, Tenn.",1,TN,C,12.01a,11.55a,3.15p,2.40a
+94.5,"Algood, Tenn.",1,TN,C,12.11a,12.10p,2.57p,2.20a
+97.9,"Parragon, Tenn.",0,TN,C,,f12.21p,f2.45p,
+99.9,"Brotherton, Tenn.",0,TN,C,,~f12.27p,~f2.41p,
+104.1,"Bilbrey, Tenn.",0,TN,C,,~f12.38p,~f2.33p,
+108.4,"Monterey, Tenn.",1,TN,C,12.50a,12.50p,2.25p,1.45a
+112.9,"Dripping Springs, Tenn.",0,TN,C,,~f12.59p,~f2.14p,
+117.3,"Mayland, Tenn.",0,TN,C,f1.08a,1.08p,2.04p,f1.24a
+121.9,"Pomona Road, Tenn.",0,TN,C,,f1.16p,f1.55p,
+125.7,"Creston, Tenn.",0,TN,C,,f1.26p,f1.45p,f1.00a
+130.8,"Crossville, Tenn.",0,TN,C,1.40a,1.40p,1.33p,12.50a
+135,"Dorton, Tenn.",0,TN,C,,f1.50p,f1.20p,
+137.2,"Otter Creek, Tenn.",0,TN,C,,~f1.54p,~f1.16p,
+141.6,"Crab Orchard, Tenn.",0,TN,C,2.03a,2.03p,1.08p,12.16a
+146,"Ozone, Tenn.",0,TN,C,,f2.13p,f12.56p,
+149.4,"Daysville, Tenn.",0,TN,C,,f2.20p,f12.48p,
+152.8,"Westel, Tenn.",0,TN,C,,~f2.29p,~f12.41p,
+156.9,"Rockwood, Tenn.",0,TN,C,2.40a,2.40p,12.33p,11.37p
+160.1,"Cardiff, Tenn.",0,TN,C,,~f2.46p,~f12.27p,
+163.5,"Emory Gap, Tenn.",1,TN,C,2.53a,2.53p,12.21p,11.22p
+165.8,"Harriman, Tenn.",1,TN,C,ar 3.00a,ar 3.00p,lv 12.15p,lv 11.15p
