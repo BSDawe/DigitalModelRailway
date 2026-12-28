@@ -365,7 +365,7 @@ for (const L of LINES) L.idx = L.stations.map(b => {
   }
   const q = b.xy ? P(b.xy[0], b.xy[1]) : null, p = q ? { x: q[0], y: q[1] } : along(b.chain, L.key), i = ST.length;
   const s = { id: L.key + i, name: shortName(b.name), zname: shortName(b.zname || b.name), city: shortName(b.city || b.name), mile: b.mile, chain: b.chain, chains: { [L.key]: b.chain }, miles: { [L.key]: b.lmile ?? b.mile }, slow: !!b.slow, i, x: p.x, y: p.y,
-              principal: !!b.principal, line: L.key, note: b.note || `${L.label} station` + (b.tp === 0 ? ' (flag stop)' : ''), kml: b.kml || '' };
+              principal: !!b.principal, line: L.key, oc: b.oc, note: b.note || `${L.label} station` + (b.tp === 0 ? ' (flag stop)' : ''), kml: b.kml || '' };
   ST.push(s); if (b.gid) { GID[b.gid] = s; s.gid = b.gid; }
   return i;
 });
@@ -892,12 +892,12 @@ function renderBase() {
     if (far && !s.hub && selI !== s.i) continue;
     let [x, y] = toScreen(s.x, s.y); x += M; y += M;
     if (x < -40 || y < -40 || x > w + 40 || y > h + 40) continue;
-    const r = s.principal ? 4.2 : 2.6;
+    const r = s.principal ? 4.2 : 2.6; let big = 1;
     if (LINE_OF[s.line]?.water) { const hh = s.principal ? 5.2 : 3.8; g.beginPath(); g.moveTo(x, y - hh); g.lineTo(x + hh, y); g.lineTo(x, y + hh); g.lineTo(x - hh, y); g.closePath(); g.strokeStyle = colors.tie; }
     else if (s.inter) { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.strokeStyle = colors[KIND_COLOR[LINE_OF[s.line].kind]]; }   // interurban station: a circle in the line's colour
-    else if (LINE_OF[s.line]?.mainline) { const hh = s.principal ? 4.5 : 3.2; g.beginPath(); g.rect(x - hh, y - hh, 2 * hh, 2 * hh); g.strokeStyle = colors.tie; }
+    else if (LINE_OF[s.line]?.mainline) { big = 1.15; g.beginPath(); g.arc(x, y, s.principal ? 4.8 : 3, 0, Math.PI * 2); g.strokeStyle = colors[s.oc] || colors[KIND_COLOR[LINE_OF[s.line].kind]] || colors.tie; }   // steam railway: a circle in the owner's colour (joint stations: the joint colour), a little larger than an interurban's (Brendan, 28 Dec 2026)
     else { g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.strokeStyle = colors.bcer; }   // B.C. Electric station: a red circle (no line colours)
-    g.fillStyle = colors.paper; g.fill(); g.lineWidth = s.principal ? 2 : 1.4; g.stroke();
+    g.fillStyle = colors.paper; g.fill(); g.lineWidth = (s.principal ? 2 : 1.4) * big; g.stroke();
     if (s.principal || zoomedIn || selI === s.i) labels.push({ s, x, y });
   }
   labels.sort((a, b) => (b.s.principal - a.s.principal));

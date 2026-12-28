@@ -5688,3 +5688,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Monday 5 July on the weekday schedule, by the holiday rule (the folder has Sunday service on July Fourth).
 - Not entered: signal stops at Western Austin, east of Aurora; No. 4's Sunday local calls east of Naperville.
 - Halsted Street, Western Avenue, Cicero, Berwyn, Riverside, La Grange Road, Hinsdale, Main Street, Lisle and Naperville placed by Claude, the others by the printed miles.
+
+## Version 553
+
+28 December 2026 (Brendan). Steam railway stations are hollow circles like the interurbans', a little larger, in place of squares: in the colour of the station's owner, and in the joint colour (union grey) where it was owned jointly.
+- `oc` on each station (station_names.token): the owner as the station's panel names it. OWNER_FIX and OWNER_DESC decide where the track does not: a station is joint when a joint company or joint owners are known, never because it is called Union Station (Brendan, the same day). Most stations of that name keep one owner's colour.
+- Owners put right in the panels too, where the railway with most lines had stood for the owner: Grand Central Terminal and 125th Street (New York Central), Springfield and Worcester, Mass. (New York Central), Portland, Me. (Maine Central), North Western Terminal, Chicago (C.&N.W.), East Winona (Burlington), Louisville Union Station (L.&N., in grey until that railway is on the map); the New York & Long Branch's stations joint.
+- Joint, by Claude's knowledge of the terminal companies: Chicago Union Station, Cincinnati, Indianapolis, Columbus, Dayton, Peoria, Marion (Brendan), Englewood, Akron, Dallas, El Paso, Phoenix, Pueblo, Atlanta and Macon Terminal Stations, Meridian, Durham, Winston-Salem, Norfolk Terminal Station.

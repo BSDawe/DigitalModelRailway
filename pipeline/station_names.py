@@ -151,13 +151,20 @@ def cpr(s):    # the Canadian Pacific's period abbreviation
 def tagless(n): return TAG.sub('', n)
 def base(n): return tagless(n).split(' (')[0].strip()
 OWNER_FIX = {**{f'CO_{x}_VA': 'Southern' for x in ('ALEXANDRIA', 'MANASSAS', 'CALVERTON', 'CULPEPER', 'ORANGE', 'CHARLOTTESVILLE_UNION_STA')}, 'NW_LYNCHBURG_KEMPER_STREET_STATION_VA': 'Southern', 'SOU_BIRMINGHAM_AL': 'Union', 'ATSF_HOUSTON_TX': 'Union', 'ATSF_ST_JOSEPH_MO': 'Union', 'ATSF_ATCHISON_U_D_KS': 'Union', 'ATSF_JOLIET_IL': 'Union', 'RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX': 'MP', 'NYC_BRADDOCK_PA': 'NYC', 'CNJ_ELIZABETH_NJ': 'CNJ', 'CNJ_PLAINFIELD_NJ': 'CNJ', 'CNJ_BOUND_BROOK_NJ': 'CNJ', 'CNJ_COMMUNIPAW_NJ': 'CNJ', 'CP_ST_JOHNSBURY_VT': 'StJ&LC', 'MEC_BANGOR_ME': 'Maine Central', 'MEC_LAWRENCE_MASS': 'B&M', 'MEC_HAVERHILL_MASS': 'B&M', 'NYC_CHICAGO_CENTRAL_ILL': 'IC', 'CN_SOUTH_BEND_IND': 'NYC', 'PW_VILLANOVA_PA': 'P&W', 'PW_BRYN_MAWR_PA': 'P&W', 'PW_69TH_STREET_PA': 'P&W',
+             # 28 Dec 2026, when the marks took the owners' colours (Claude): union stations of joint terminal companies, and stations that had come out under a tenant
+             **{g: 'Union' for g in ('GN_CHICAGO_IL', 'NYC_CINCINNATI_UNION_TERMINAL_OHIO', 'NYC_INDIANAPOLIS_UNION_STATION_IND', 'NYC_COLUMBUS_UNION_STATION_OHIO', 'NYC_DAYTON_OHIO', 'NYC_PEORIA_UNION_STATION_ILL', 'NYC_MARION_OHIO', 'NYC_ENGLEWOOD_ILL', 'SP_DALLAS_UNION_STATION_TX', 'SP_EL_PASO_UNION_STATION_TX', 'SP_PHOENIX_AZ', 'CGA_ATLANTA_GA', 'CGA_MACON_GA',
+                                     'IC_MERIDIAN_MS', 'NW_DURHAM_NC', 'NW_WINSTON_SALEM_NC', 'NW_NORFOLK_TERMINAL_STATION_VA', 'PRR_AKRON_OH', 'ATSF_PUEBLO_CO', 'MILW_KANSAS_CITY_MO', 'NYC_CLEVELAND_UNION_TERMINAL_OHIO')},
+             'CP_FREDERICTON': 'CPR', 'RI_KANSAS_CITY_KANSAS_ROCK_ISLAND_STATION_KS': 'CRI&P', 'CN_NEW_YORK_GRAND_CENTRAL_N_Y': 'NYC', 'DH_NEW_YORK_125TH_STREET_N_Y': 'NYC', 'CN_SPRINGFIELD_MASS': 'NYC', 'NYC_WORCESTER_MASS': 'NYC', 'MEC_PORTLAND_UNION_ME': 'Maine Central', 'CP_CHICAGO': 'C&NW', 'GBW_EAST_WINONA_WI': 'CB&Q',
              # Brendan, 23 Nov 2026: owners of the union stations
              'CN_SAINT_JOHN': 'CN', 'OTTAWA_UNION': 'CN', 'CN_NORTON': 'CN', 'WA_SPOKANE_UNION_STATION': 'UP', 'WA_SEATTLE_UNION_STATION': 'UP', 'WA_TACOMA_UNION_STATION': 'NP',
              'WP_SALT_LAKE_CITY_UT': 'D&RGW', 'SP_SAN_DIEGO_CA': 'Santa Fe', 'MILW_CEDAR_RAPIDS_IA': 'CMSt.P&P', 'MILW_OMAHA_NE': 'UP', 'PORTLAND_UNION_STATION': 'Union', 'SP_WELLS_NV': 'SP', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'IC', 'SP_FORT_WORTH_UNION_STATION_TX': 'Union', 'SP_TUCUMCARI_NM': 'Union', 'UP_OGDEN_UT': 'Union', 'UP_DENVER_CO': 'Union', 'UP_LOS_ANGELES_CA': 'Union'}   # the Milwaukee station on Rock Island track (Brendan, 30 Nov 2026)
 # the owner as the station note gives it (Brendan, 23 Nov 2026), where it is a joint company or the tenants are worth naming; the "also served by" list follows as usual
 PIER = re.compile(r'\b(dock|docks|pier|wharf|terminal|building|ferry|ferries|cove|landing|depot|bridge)\b|^foot of', re.I)
 MARK = {'SP_SAN_DIEGO_CA': (-117.170028, 32.717059), 'IC_EAST_ST_LOUIS_RELAY_DEPOT_IL': (-90.164133, 38.627956), 'NYC_TOLEDO_OHIO': (-83.541460, 41.638012)}     # where the station's mark stands, for every line calling there (Brendan, 22 Dec 2026)
-OWNER_DESC = {'SOU_BIRMINGHAM_AL': 'Birmingham Terminal Company station (a joint terminal company)', 'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and Rock Island jointly)', 'SP_FORT_WORTH_UNION_STATION_TX': 'Fort Worth Union Station (Santa Fe and Southern Pacific jointly; Rock Island and Frisco tenants)', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'Illinois Central station (Union Station, New Orleans)', 'PORTLAND_UNION_STATION': 'Portland Terminal Railroad station (a joint terminal company)', 'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
+OWNER_DESC = {'GN_CHICAGO_IL': 'Chicago Union Station Company station (Pennsylvania, Burlington and Milwaukee Road jointly)', 'NYC_CINCINNATI_UNION_TERMINAL_OHIO': 'Cincinnati Union Terminal Company station (a joint terminal of seven railways)', 'NYC_INDIANAPOLIS_UNION_STATION_IND': 'Indianapolis Union Railway station (New York Central and Pennsylvania jointly)',
+              'NYC_DAYTON_OHIO': 'Dayton Union Railway station (New York Central, Pennsylvania and Baltimore & Ohio jointly)', 'NYC_PEORIA_UNION_STATION_ILL': 'Peoria & Pekin Union Railway station (a joint terminal company)', 'CGA_ATLANTA_GA': 'Atlanta Terminal Company station (a joint terminal company)', 'CGA_MACON_GA': 'Macon Terminal Company station (a joint terminal company)',
+              'NW_NORFOLK_TERMINAL_STATION_VA': 'Norfolk Terminal Railway station (a joint terminal company)', 'SP_DALLAS_UNION_STATION_TX': 'Union Terminal Company station (a joint terminal company)', 'PRR_LOUISVILLE_10TH_AND_BROADWAY_KY': 'Louisville & Nashville station',
+              'SOU_BIRMINGHAM_AL': 'Birmingham Terminal Company station (a joint terminal company)', 'SP_TUCUMCARI_NM': 'Tucumcari Union Station (Southern Pacific and Rock Island jointly)', 'SP_FORT_WORTH_UNION_STATION_TX': 'Fort Worth Union Station (Santa Fe and Southern Pacific jointly; Rock Island and Frisco tenants)', 'SP_NEW_ORLEANS_UNION_STATION_LA': 'Illinois Central station (Union Station, New Orleans)', 'PORTLAND_UNION_STATION': 'Portland Terminal Railroad station (a joint terminal company)', 'UP_OGDEN_UT': 'Ogden Union Railway & Depot Company station (Union Pacific and Southern Pacific jointly)', 'UP_DENVER_CO': 'Denver Union Terminal Railway station (a joint terminal company)', 'UP_LOS_ANGELES_CA': 'Los Angeles Union Passenger Terminal (Santa Fe, Southern Pacific and Union Pacific jointly)',
               'MILW_KANSAS_CITY_MO': 'Kansas City Terminal Railway station (Union Station)', 'MILW_DES_MOINES_IA': 'Des Moines Union Railway station (Milwaukee Road and Wabash jointly; Burlington and CGW tenants)', 'TORONTO_UNION': 'Toronto Terminals Railway station (CN and CPR jointly)',
               'OTTAWA_UNION': 'Canadian National station (CPR tracks run through it)',
               'CP_ST_PAUL': 'St. Paul Union Depot Company station (a joint terminal of nine railways)',
@@ -175,6 +182,8 @@ OWNER_DESC = {'SOU_BIRMINGHAM_AL': 'Birmingham Terminal Company station (a joint
               'UP_KANSAS_CITY_KS': 'Stop on the Kansas City Terminal Railway',
               'WAB_DETROIT_MI': 'Fort Street Union Depot (Chesapeake & Ohio and Wabash jointly; the Pennsylvania a tenant)',
               'CP_ST_JOHNSBURY_VT': 'St. Johnsbury and Lake Champlain station (Union Station)'}   # Illinois Central property, the Michigan Central by trackage rights (Brendan, 22 Nov 2026); its approach is a dashed estimate
+JOINT_DESC = re.compile(r'joint|half each|50%|Union Railway station|union station\)|union terminal railroad|Louisville & Nashville')      # drawn in the joint colour; the L. & N. until it is on the map
+NYLB = 'New York & Long Branch station (Pennsylvania and Jersey Central jointly)'
 def owner_at(L, chain):
     for s in L.get('segments', []):
         if s['a'] - 1 <= chain <= s['b'] + 1 and s.get('owner') not in (None, 'none'): return s['owner']
@@ -189,6 +198,16 @@ def apply(viz, gt):
             if o and o != 'water': owners[g][o] += 1; labels[g][(o, L.get('label', ''))] += 1
             served[g].add(served_by(L))
             pos.setdefault(g, (s['lon'], s['lat'])); names_of.setdefault(g, s['name'])
+    for L in lines:                                          # the New York & Long Branch: its stations are the two owners' together
+        for s in L['stations']:
+            g = s.get('gid') or ''
+            if g.startswith(('PRR_', 'CNJ_')) and g.endswith('_NJ') and g not in OWNER_DESC and any(q['a'] - 1 <= s['chain'] <= q['b'] + 1 and q.get('owner') == 'union' for q in L.get('segments', [])): OWNER_DESC[g] = NYLB
+    TOKEN = {v: k for k, v in reversed(list(ABBR_OWN.items()))}
+    TOKEN['StJ&LC'] = 'bm'                                   # a Boston & Maine subsidiary, in its colour
+    def token(g):                                            # the colour of the station's mark (Brendan, 28 Dec 2026): the owner's, the joint colour for a station owned jointly
+        if g in OWNER_FIX and OWNER_FIX[g] in TOKEN and OWNER_FIX[g] != 'Union': return TOKEN[OWNER_FIX[g]]
+        if g in OWNER_FIX and OWNER_FIX[g] == 'Union' or JOINT_DESC.search(OWNER_DESC.get(g, '')): return 'union'
+        return owners[g].most_common(1)[0][0] if owners[g] else None
     def abbr(g):
         if g in OWNER_FIX: return OWNER_FIX[g]
         if not owners[g]: return None
@@ -250,6 +269,8 @@ def apply(viz, gt):
             d = out.get(s.get('gid') or ('NAME:' + s['name']))
             if not d: continue
             if s.get('gid') in MARK: s['xy'] = list(MARK[s['gid']])
+            oc = token(s.get('gid') or ('NAME:' + s['name']))
+            if oc: s['oc'] = oc
             keep = s['name']; s.update(name=d['name'], zname=d['zname'], city=d['city']); n += keep != d['name']
             if d['owner'] and s.get('gid') not in water and not s.get('gid', '').startswith('PORT_'):
                 on = OWNER_NAME.get(d['owner'], d['owner']); others = [x for x in d['served'] if x != d['owner']]

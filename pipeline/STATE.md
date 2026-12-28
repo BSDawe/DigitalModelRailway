@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 552). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 553). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -311,6 +311,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 
 ## Conventions Brendan has set
 
+- **Station marks** (Brendan, 28 Dec 2026): hollow circles for every railway station, in the owner's colour, jointly owned ones in the joint colour; steam railways' a little larger than interurbans'; landings diamonds. No squares, no ticks. A "union station" is not necessarily jointly owned: go by the owner, not the name (OWNER_FIX, OWNER_DESC in station_names.py).
 - **Railway ferries** (Brendan, 21 Dec 2026): a ferry run by a railway company with no ship's name is called "<Railway> Ferry" (NYC Ferry, SP Ferry, Erie Ferry, GTW Ferry), never "Steamer": set the trip's num and name to it, and a livery in the railway's colour. Still no label on the map until clicked. "Steamer" stays the heading for unnamed boats of other companies, and for a railway's long-distance boats that are more than ferries; a ship's name on file (the trip's vessel) is always the heading.
 - **Station and landing names** (Brendan, 22 Nov and 27 Dec 2026; station_names.py, then station_style.py, last): zoomed out the city; zoomed in a proper 1948 name alone (Union Station), a street alone, spelled out (Park Avenue), "Town (RR)" for a station with no name of its own where a place has several, the town where it has one. Never a station's name in brackets after the town. Panels, boards and search: "Union Station, Toronto". Landings the same: the pier alone at close zoom where the place has other stations or landings.
 - **Jersey terminals** (Brendan, 27 Dec 2026, replacing 21 Dec): station names, like union stations: Pavonia Terminal, Exchange Place, Communipaw in Jersey City, Hoboken Terminal in Hoboken; trains go to Jersey City.
@@ -489,6 +490,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 553: stations as circles in the owner's colour, joint stations in the joint colour (station_names.token, `oc`).
 - 552: the Burlington's suburban trains Chicago - Aurora (116), from the folder of July 2, 1949 (tools/cbq_gen/suburban.py).
 - 551: the Black Hawk's whole journey (SPLIT_OFF, PUT_ON in real_ends.py).
 - 550: the Burlington Lines (cbq_build, 91 lines, 284 trains) with the Colorado & Southern, the Fort Worth & Denver City and the Wichita Valley; the Rock Island at the D.&R.G.W. station, Colorado Springs.
