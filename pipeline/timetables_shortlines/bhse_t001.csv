@@ -1,0 +1,10 @@
+# Birmingham & Southeastern Railroad, Milstead - Tallassee (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Central time. All daily (*), motor trains (the sign). No times at Tuckabatchie (mile 4): left out.
+#train col=No28 num=28 dir=down days="daily" kind=motor note="Birmingham & Southeastern motor train No. 28, daily (Official Guide, May 1948; Central time)."
+#train col=No26 num=26 dir=down days="daily" kind=motor note="Birmingham & Southeastern motor train No. 26, daily (Official Guide, May 1948; Central time)."
+#train col=No22 num=22 dir=down days="daily" kind=motor note="Birmingham & Southeastern motor train No. 22, daily (Official Guide, May 1948; Central time)."
+#train col=No21 num=21 dir=up days="daily" kind=motor note="Birmingham & Southeastern motor train No. 21, daily (Official Guide, May 1948; Central time)."
+#train col=No25 num=25 dir=up days="daily" kind=motor note="Birmingham & Southeastern motor train No. 25, daily (Official Guide, May 1948; Central time)."
+#train col=No27 num=27 dir=up days="daily" kind=motor note="Birmingham & Southeastern motor train No. 27, daily (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No28,No26,No22,No21,No25,No27
+0,"Milstead, Ala.",1,AL,C,lv 7.15p,lv 4.50p,lv 11.30a,ar 10.20a,ar 4.35p,ar 6.55p
+7,"Tallassee, Ala.",1,AL,C,ar 7.35p,ar 5.10p,ar 11.50a,lv 10.00a,lv 4.15p,lv 6.35p

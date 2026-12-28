@@ -109,7 +109,8 @@ NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'W
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {*((a, b, 'Cincinnati') for a, b in (('410', '3'), ('4', '437'), ('303', '1'), ('2', '312'), ('406', '27'))),      # the Royal Palm and the Ponce de Leon with the New York Central (Brendan, 27 Dec 2026); the Carolina Special southbound, one name in both tables (V542)
+NUM_JOINS = {('2', '5', 'Mayo Junction'), ('5', '6', 'Mayo'), ('6', '2', 'Mayo Junction'),      # Live Oak, Perry & Gulf: No. 2 to Mayo and back as 5 and 6 (V545)
+             *((a, b, 'Cincinnati') for a, b in (('410', '3'), ('4', '437'), ('303', '1'), ('2', '312'), ('406', '27'))),      # the Royal Palm and the Ponce de Leon with the New York Central (Brendan, 27 Dec 2026); the Carolina Special southbound, one name in both tables (V542)
              *((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'))),      # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
              ('27', '28', 'Oakdale'), ('8', '7', 'Atlanta'),      # the Carolina Special's columns 27-28; the Kansas City-Florida Special 8-7, Birmingham - Jacksonville (V541)
              ('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
@@ -181,7 +182,8 @@ def _auto_chain(viz, gt):
                 if {x['L']['label'], y['L']['label']} == {'Maine Central', 'Boston & Maine'} and x['num'] == y['num']: continue       # only the Bar Harbor Express and the Down Easter (NUM_JOINS); handoffs.py joins the others
                 if {x['L']['label'], y['L']['label']} == {'New York, New Haven & Hartford', 'Boston & Maine'} and x['num'] == y['num'] and not any(x['num'] == p == q for p, q, _ in NUM_JOINS): continue       # only the State of Maine's pairs (NUM_JOINS)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
-                if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
+                if x['L']['label'] == y['L']['label'] == 'Live Oak, Perry & Gulf' and x['num'] == y['num']: continue       # No. 2 by way of Mayo (NUM_JOINS)
+                if y['b']['gid'] == x['a']['gid'] and x['L']['label'] != 'Live Oak, Perry & Gulf': continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400
                 if gap > (4 if x['num'] != y['num'] and x['num'] == '303' else 3) * 3600: continue       # the Ponce de Leon stands 3 1/2 hours at Cincinnati
                 sh = ((ta + gap) // 86400) - (td // 86400)

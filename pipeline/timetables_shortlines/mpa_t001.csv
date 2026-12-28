@@ -1,0 +1,63 @@
+# Maryland & Pennsylvania Railroad, Baltimore - York (Official Guide, May 1948, table dated April 25, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger). f flag stop.
+# Miles as printed: Dallastown 70.5, before Yoe 70.3: it is at the end of a branch of 0.7 mile, run in and back out of. "Minefield" as printed (a broken letter).
+#train col=No7 num=7 dir=down days="ex Sun" kind=passenger note="Maryland & Pennsylvania No. 7, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Maryland & Pennsylvania No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No8 num=8 dir=up days="ex Sun" kind=passenger note="Maryland & Pennsylvania No. 8, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No12 num=12 dir=up days="ex Sun" kind=passenger note="Maryland & Pennsylvania No. 12, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No7,No3,No8,No12
+0,"Baltimore, Md.",1,MD,E,lv 1.50p,lv 7.10a,ar 10.35a,ar 5.20p
+2.6,"Evergreen, Md.",0,MD,E,f1.57p,f7.17a,f10.23a,f5.06p
+3.2,"Notre Dame, Md.",0,MD,E,f2.00p,f7.20a,f10.21a,f5.04p
+4.3,"Homeland, Md.",0,MD,E,f2.04p,f7.24a,f10.18a,f5.01p
+5.1,"Woodbrook, Md.",0,MD,E,f2.06p,f7.26a,f10.16a,f4.59p
+6.2,"Sheppard, Md.",0,MD,E,f2.08p,f7.28a,f10.14a,f4.57p
+7.0,"Towson, Md.",1,MD,E,2.14p,7.35a,10.12a,4.55p
+7.7,"Towson Heights, Md.",0,MD,E,f2.17p,f7.38a,f10.04a,f4.43p
+9.6,"Oakleigh, Md.",0,MD,E,f2.21p,f7.42a,f9.59a,f4.38p
+11.2,"Loch Raven, Md.",0,MD,E,f2.25p,7.46a,f9.55a,4.34p
+11.9,"Maryland School, Md.",0,MD,E,f2.26p,f7.47a,f9.53a,f4.32p
+12.6,"Summerfield, Md.",0,MD,E,f2.27p,f7.48a,f9.52a,f4.31p
+13.4,"Notch Cliff, Md.",0,MD,E,f2.29p,f7.50a,f9.50a,f4.29p
+14.5,"Glenarm, Md.",0,MD,E,2.34p,7.56a,9.48a,4.27p
+15.8,"Long Green, Md.",0,MD,E,f2.38p,f8.00a,f9.43a,f4.23p
+16.8,"Hyde, Md.",0,MD,E,2.41p,8.03a,9.40a,4.20p
+18.4,"Baldwin, Md.",0,MD,E,2.45p,8.07a,9.37a,4.17p
+21.2,"Laurel Brook, Md.",0,MD,E,f2.51p,f8.13a,f9.29a,f4.09p
+22.3,"Fallston, Md.",0,MD,E,2.56p,8.19a,9.26a,4.06p
+24.2,"Vale, Md.",0,MD,E,f3.01p,f8.23a,f9.20a,f4.00p
+26.5,"Bel Air, Md.",1,MD,E,3.12p,8.35a,9.15a,3.55p
+28.5,"Bynum, Md.",0,MD,E,f3.17p,f8.40a,f9.05a,f3.45p
+30.3,"Forest Hill, Md.",0,MD,E,3.23p,8.46a,9.01a,3.41p
+32.3,"Sharon, Md.",0,MD,E,f3.28p,f8.51a,f8.53a,f3.32p
+33.7,"Fern Cliff, Md.",0,MD,E,f3.33p,f8.54a,f8.49a,f3.29p
+35.3,"Rocks, Md.",0,MD,E,3.38p,9.00a,8.45a,3.25p
+37.3,"Minefield, Md.",0,MD,E,f3.46p,f9.08a,f8.39a,f3.19p
+38.6,"Street, Md.",0,MD,E,3.50p,9.12a,8.36a,3.16p
+40.3,"Pylesville, Md.",0,MD,E,3.54p,9.16a,8.31a,3.11p
+42.4,"Whiteford, Md.",0,MD,E,4.00p,9.22a,8.26a,3.06p
+43.3,"Cardiff, Md.",0,MD,E,4.03p,9.25a,8.22a,3.02p
+43.8,"Delta, Pa.",1,PA,E,4.07p,9.30a,8.20a,3.00p
+45.9,"Bryansville, Pa.",0,PA,E,f4.12p,f9.35a,f8.10a,f2.50p
+46.9,"Castle Fin, Pa.",0,PA,E,f4.15p,f9.38a,f8.07a,f2.47p
+49.4,"Southside, Pa.",0,PA,E,f4.21p,f9.44a,f8.01a,f2.41p
+50.6,"Woodbine, Pa.",0,PA,E,4.25p,9.48a,7.57a,2.37p
+51.6,"Bridgeton, Pa.",0,PA,E,4.28p,9.51a,7.54a,2.34p
+53.5,"Bruce, Pa.",0,PA,E,f4.33p,f9.56a,f7.49a,f2.29p
+56.5,"Muddy Creek Forks, Pa.",0,PA,E,4.40p,10.03a,7.42a,2.22p
+57.1,"High Rock, Pa.",0,PA,E,4.43p,10.06a,7.39a,2.19p
+59.4,"Laurel, Pa.",0,PA,E,4.49p,10.12a,7.33a,2.13p
+60.9,"Fenmore, Pa.",0,PA,E,f4.53p,f10.16a,f7.29a,f2.09p
+61.3,"Brogueville, Pa.",0,PA,E,4.55p,10.18a,7.28a,2.08p
+63.6,"Felton, Pa.",0,PA,E,5.01p,10.24a,7.22a,2.02p
+64.8,"Brownton, Pa.",0,PA,E,f5.04p,f10.27a,f7.17a,f1.57p
+66.8,"Springvale, Pa.",0,PA,E,f5.09p,f10.32a,f7.13a,f1.53p
+68.3,"Red Lion, Pa.",1,PA,E,5.16p,10.42a,7.10a,1.50p
+70.5,"Dallastown, Pa.",0,PA,E,5.24p,10.49a,6.58a,1.38p
+70.3,"Yoe, Pa.",0,PA,E,5.32p,10.57a,6.48a,1.28p
+70.8,"Relay, Pa.",0,PA,E,f5.33p,f10.58a,f6.46a,f1.26p
+72.1,"Ore Valley, Pa.",0,PA,E,f5.36p,f11.01a,f6.43a,f1.23p
+72.8,"Ben Roy, Pa.",0,PA,E,f5.37p,f11.02a,f6.41a,f1.21p
+73.3,"Enterprise, Pa.",0,PA,E,f5.38p,f11.03a,f6.40a,f1.20p
+74.4,"Paper Mill, Pa.",0,PA,E,f5.40p,f11.05a,f6.38a,f1.18p
+75.3,"Plank Road, Pa.",0,PA,E,f5.42p,f11.07a,f6.36a,f1.16p
+77.2,"York, Pa.",1,PA,E,ar 5.55p,ar 11.20a,lv 6.30a,lv 1.10p

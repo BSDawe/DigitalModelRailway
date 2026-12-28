@@ -63,6 +63,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 
 ## Wanted from Brendan: stations (placed by Claude, by miles or trace ends)
+- [ ] Short lines of V545: the Maryland & Pennsylvania's Baltimore station at North Avenue (approximate, last 0.6 mile dashed) and its York station (by the printed miles); the Live Oak, Perry & Gulf's Foley and its mile-long spur (dashed, Claude's) and Mayo (by miles).
 - [ ] Western Maryland: Hillen Station and the last 300 m into it, Hagerstown and Cumberland (its own stations, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
   Cumberland or at Hagerstown? Monon: Mitchell, Roachdale and Linden, union stations?
 - [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).

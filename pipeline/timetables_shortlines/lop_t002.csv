@@ -1,0 +1,8 @@
+# Live Oak, Perry & Gulf Railroad, Live Oak and Mayo (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. Mixed trains, daily except Sunday (dagger). f flag stop. Mayo Junction - Live Oak: No. 2 of the first table.
+#train col=No5 num=5 dir=down days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 5, daily except Sunday (Official Guide, May 1948; Eastern time). From Perry as No. 2."
+#train col=No6 num=6 dir=up days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 6, daily except Sunday (Official Guide, May 1948; Eastern time). On to Live Oak as No. 2."
+mile,station,principal,prov,tz,No5,No6
+20.7,"Mayo Junction, Fla.",1,FL,E,lv 10.15a,ar 11.43a
+25.5,"Dell, Fla.",0,FL,E,f10.29a,f11.29a
+29.0,"Peterson, Fla.",0,FL,E,f10.39a,f11.18a
+32.7,"Mayo, Fla.",1,FL,E,ar 10.51a,lv 11.08a

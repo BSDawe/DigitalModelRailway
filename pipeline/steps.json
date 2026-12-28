@@ -997,7 +997,18 @@
         "timetables_shortlines/ccr_t003.csv",
         "traces/shortlines/ccr.geojson",
         "traces/shortlines/unity.geojson",
-        "traces/shortlines/hbt.geojson"
+        "traces/shortlines/hbt.geojson",
+        "timetables_shortlines/mpa_t001.csv",
+        "traces/shortlines/mpa.geojson",
+        "timetables_shortlines/sct_t001.csv",
+        "traces/shortlines/sct.geojson",
+        "timetables_shortlines/tfc_t001.csv",
+        "traces/shortlines/tfc.geojson",
+        "timetables_shortlines/lop_t001.csv",
+        "timetables_shortlines/lop_t002.csv",
+        "traces/shortlines/lop.geojson",
+        "timetables_shortlines/bhse_t001.csv",
+        "traces/shortlines/bhse.geojson"
       ]
     },
     {

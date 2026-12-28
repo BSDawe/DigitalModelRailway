@@ -1,0 +1,18 @@
+# Sumter & Choctaw Railway, Lilita - Bellamy - Choctaw City (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Central time. "Passenger service for Alabama intrastate traffic only."
+# Nos. 3 and 4: daily (*) between Bellamy and Choctaw City, daily except Sunday (dagger) to and from Lilita: the Sunday trains have columns of their own. f stops on signal.
+#train col=No5 num=5 dir=down days="ex Sun" kind=passenger note="Sumter & Choctaw No. 5, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Sumter & Choctaw No. 3, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No3S num=3 dir=down days="Sun" kind=passenger note="Sumter & Choctaw No. 3, Sunday, from Bellamy (Official Guide, May 1948; Central time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Sumter & Choctaw No. 2, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=passenger note="Sumter & Choctaw No. 4, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No4S num=4 dir=up days="Sun" kind=passenger note="Sumter & Choctaw No. 4, Sunday, to Bellamy (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No5,No3,No3S,No2,No4,No4S
+0,"Lilita, Ala.",1,AL,C,lv 11.30a,lv 7.40a,,ar 7.25a,ar 11.15a,
+3,"Bellamy, Ala.",1,AL,C,ar 11.40a,7.50a,lv 7.50a,lv 7.15a,11.00a,ar 11.00a
+6,"Soctum Hill, Ala.",0,AL,C,,f8.00a,f8.00a,,f10.50a,f10.50a
+10,"Whitfield, Ala.",0,AL,C,,8.10a,8.10a,,10.40a,10.40a
+14,"Persimmon Grove, Ala.",0,AL,C,,f8.25a,f8.25a,,f10.25a,f10.25a
+16,"Edna, Ala.",0,AL,C,,8.30a,8.30a,,10.20a,10.20a
+19,"Indian Springs, Ala.",0,AL,C,,f8.40a,f8.40a,,f10.10a,f10.10a
+21,"Deas, Ala.",0,AL,C,,f8.45a,f8.45a,,f10.05a,f10.05a
+23,"Choctaw City, Ala.",1,AL,C,,ar 8.50a,ar 8.50a,,lv 10.00a,lv 10.00a

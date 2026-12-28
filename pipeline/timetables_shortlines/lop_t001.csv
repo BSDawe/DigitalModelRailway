@@ -1,0 +1,23 @@
+# Live Oak, Perry & Gulf Railroad, Live Oak - Perry (Official Guide, May 1948, table dated April, 1948; Brendan's image, 27 Dec 2026). Eastern time. All mixed trains, daily except Sunday (dagger). f flag stop.
+# No. 2 stands at Mayo Junction 10.15 - 11.43 a.m. while its train makes the run to Mayo and back as Nos. 5 and 6 (the second table's column is headed 6-2): cut there, in two columns. Freight service only: Fenholloway (38.0), Perry - Springdale (47.0).
+#train col=No3 num=3 dir=down days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=down days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 2, daily except Sunday (Official Guide, May 1948; Eastern time). On to Mayo as No. 5."
+#train col=No2B num=2 dir=up days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 2, daily except Sunday (Official Guide, May 1948; Eastern time). From Mayo as No. 6."
+#train col=No4 num=4 dir=up days="ex Sun" kind=mixed note="Live Oak, Perry & Gulf mixed train No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No3,No1,No2,No2B,No4
+0,"Live Oak, Fla.",1,FL,E,lv 2.30p,lv 5.00a,,ar 12.48p,ar 8.40p
+3.0,"Slade, Fla.",0,FL,E,2.40p,5.10a,,12.38p,8.30p
+6.5,"Starr, Fla.",0,FL,E,f2.52p,f5.22a,,f12.25p,f8.13p
+8.5,"Mercer, Fla.",0,FL,E,f2.57p,f5.27a,,f12.21p,f8.08p
+10.0,"Newburn, Fla.",0,FL,E,f3.00p,f5.30a,,f12.17p,f8.04p
+14.0,"Lancaster, Fla.",0,FL,E,f3.08p,f5.38a,,f12.08p,f7.54p
+17.0,"Dowling Park, Fla.",0,FL,E,3.15p,5.45a,,12.01p,7.45p
+18.0,"Chancey, Fla.",0,FL,E,f3.23p,f5.53a,,f11.49a,f7.33p
+20.7,"Mayo Junction, Fla.",1,FL,E,f3.28p,f5.58a,ar 10.15a,lv 11.43a,f7.24p
+22.0,"Day, Fla.",0,FL,E,3.33p,6.03a,10.11a,,7.20p
+28.0,"Townsend, Fla.",0,FL,E,f3.49p,f6.19a,f9.53a,,f7.05p
+33.0,"Smith, Fla.",0,FL,E,f4.02p,f6.32a,f9.40a,,f6.50p
+40.0,"Foley Junction, Fla.",0,FL,E,4.24p,6.54a,9.24a,,6.29p
+41.0,"Foley, Fla.",0,FL,E,4.51p,7.25a,9.15a,,6.21p
+44.0,"Perry, Fla.",1,FL,E,ar 5.06p,ar 7.45a,lv 8.45a,,lv 5.36p
