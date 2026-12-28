@@ -46,7 +46,7 @@ HAND = {'DLW_HOBOKEN_N_J': ('Hoboken Terminal', 'Hoboken'), 'HM_HOBOKEN': ('Hobo
         'CN_ST_THOMAS': ('St. Thomas (CN)', 'St. Thomas'), 'CN_SMITHS_FALLS_C_N': ('Smiths Falls (CN)', 'Smiths Falls'), 'NYC_CHARLESTON_W_VA': ('Charleston (NYC)', 'Charleston'),
         'BO_PITTSBURGH_B_O_STATION_PA': ('Pittsburgh (B&O)', 'Pittsburgh'), 'BO_BRADDOCK_B_O_STATION_PA': ('Braddock (B&O)', 'Braddock'), 'BO_CLEVELAND_ERIE_STATION_OH': ('Cleveland (Erie)', 'Cleveland'),
         'NYC_NEW_YORK_CENTRAL_STA_OHIO': ('Youngstown (NYC)', 'Youngstown'), 'RI_KANSAS_CITY_KANSAS_ROCK_ISLAND_STATION_KS': ('Kansas City, Kansas (CRI&P)', 'Kansas City, Kansas'),
-        'ATSF_KANSAS_CITY_KANSAS_ARGENTINE_STATION_KS': ('Argentine', 'Kansas City, Kansas'), 'NKP_EAST_ST_LOUIS_NICKEL_PLATE_TERMINAL_IL': ('East St. Louis (NKP)', 'East St. Louis'),
+        'ATSF_KANSAS_CITY_KANSAS_ARGENTINE_STATION_KS': ('Argentine', 'Kansas City, Kansas'), 'NKP_EAST_ST_LOUIS_NICKEL_PLATE_TERMINAL_IL': ('East St. Louis (Nickel Plate)', 'East St. Louis'),
         'NYC_KANAUGA_ARR_OHIO': ('Kanauga', 'Kanauga'), 'NYC_KANAUGA_LVE_OHIO': ('Kanauga', 'Kanauga'), 'CP_MACKINAW_CITY_MICH': ('Mackinaw City', 'Mackinaw City'),
         'CO_CHARLOTTESVILLE_UNION_STA_VA': (U, 'Charlottesville'), 'NYC_COLUMBUS_UNION_STATION_OHIO': (U, 'Columbus'), 'CN_SPRINGFIELD_MASS': (U, 'Springfield'), 'NH_PROVIDENCE_R_I': (U, 'Providence'),
         'NP_CENT_AVE_SUPERIOR_WI': ('Central Avenue', 'Superior'), 'DMIR_57TH_AVE_W_MN': ('57th Avenue West', 'Duluth'), 'LWV_RIVER_STREET_WILKES_BARRE_PA': ('River Street', 'Wilkes-Barre'),

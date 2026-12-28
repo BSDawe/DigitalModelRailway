@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 542). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 543). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -312,7 +312,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Railway ferries** (Brendan, 21 Dec 2026): a ferry run by a railway company with no ship's name is called "<Railway> Ferry" (NYC Ferry, SP Ferry, Erie Ferry, GTW Ferry), never "Steamer": set the trip's num and name to it, and a livery in the railway's colour. Still no label on the map until clicked. "Steamer" stays the heading for unnamed boats of other companies, and for a railway's long-distance boats that are more than ferries; a ship's name on file (the trip's vessel) is always the heading.
 - **Station and landing names** (Brendan, 22 Nov and 27 Dec 2026; station_names.py, then station_style.py, last): zoomed out the city; zoomed in a proper 1948 name alone (Union Station), a street alone, spelled out (Park Avenue), "Town (RR)" for a station with no name of its own where a place has several, the town where it has one. Never a station's name in brackets after the town. Panels, boards and search: "Union Station, Toronto". Landings the same: the pier alone at close zoom where the place has other stations or landings.
 - **Jersey terminals** (Brendan, 27 Dec 2026, replacing 21 Dec): station names, like union stations: Pavonia Terminal, Exchange Place, Communipaw in Jersey City, Hoboken Terminal in Hoboken; trains go to Jersey City.
-- **Railway abbreviations** (Brendan, 27 Dec 2026): "&" where the railway's name has "and" (CRI&P), unless the usual abbreviation has none (CRANDIC); no full stops, except CMSt.P&P. CPR, but CN.
+- **Railway abbreviations** (Brendan, 27 Dec 2026): "&" where the railway's name has "and" (CRI&P), unless the usual abbreviation has none (CRANDIC); no full stops, except CMSt.P&P. CPR, but CN. Not the later reporting marks (Brendan): CMSt.P&P, not MILW; Reading, not RDG; NYNH&H, not NH; likewise Nickel Plate, Rutland, Virginian, Maine Central. The same form on train badges and in station names.
 - Subsidiaries (Brendan, 17 Dec 2026): treat a railway as a subsidiary (own label) only where the timetable names it; otherwise the parent's name (the IC's Y&MV, G&SI, A&V, VS&P lines are all Illinois Central).
 - **Pennsylvania affiliates** (Brendan, 22 Dec 2026): the Wabash, controlled by the PRR like the Lehigh Valley, and its subsidiary the Ann Arbor are drawn in the Lehigh Valley's red (--lv, #a3262a), which echoes the PRR but keeps so large a railway distinct. The Long Island, a core PRR property in 1948, is in the PRR's own red (Brendan, 26 Dec 2026), under its own name.
 - Virginian (Brendan, 26 Dec 2026): gloss black with a bright yellow stripe along the cars (--vgn, --vgn-gold); no coloured stripes on track, for any railway, until he reconsiders at the end.
@@ -487,6 +487,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 543: railway abbreviations without reporting marks (CMSt.P&P, Reading, NYNH&H), the same on badges and stations.
 - 542: one style for station and landing names (station_style.py), Jersey terminals in Jersey City; the Royal Palm, Ponce de Leon and Carolina Special through at Cincinnati.
 - 541: the Southern Railway System (sou_build, 45 lines, 157 trains) with the Danville & Western and the Blue Ridge; through trains with the Pennsylvania and the Norfolk & Western; the C. & O. on the Southern's trace Alexandria - Orange.
 - 540: the Denver & Rio Grande Western (drg_build, 28 trains) in green; Denver - Pueblo paired track with the Santa Fe; the Exposition Flyer through to the Western Pacific; Denver and Salt Lake City stations at their buildings.
