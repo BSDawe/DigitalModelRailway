@@ -36,7 +36,7 @@ function makePlaces() {
   const words = (show, list) => ' ' + norm(show + ' ' + list.map(a => STATES[a] || '').join(' '));   // "Portland, Ore." is found by "portland oregon" too
   for (const c of new Set(net.city.values())) { const by = new Map(); for (const i of c.ids) { const s = net.st[i]; if (s.state) by.set(s.state, (by.get(s.state) || 0) + s.calls); }
     const all = [...by].sort((a, b) => b[1] - a[1]).map(x => x[0]), show = all.length ? inState(c.name, all[0], STATES[all[0]]) + all.slice(1).map(a => ' / ' + a).join('') : c.raw;       // Niagara Falls, Ont. / N.Y.
-    places.push({ id: '~' + c.lead.gid, ids: c.ids, label: show, show, sub: `Any of ${c.ids.length} stations`, n: norm(show), words: words(show, all), calls: c.calls * 3, city: true }); }
+    places.push({ id: '~' + c.lead.gid, ids: c.ids, label: show, show, sub: c.ids.length === 1 ? net.st[c.ids[0]].name : c.ids.length < c.all.length ? `Any of ${c.ids.length} downtown stations` : `Any of ${c.ids.length} stations`, n: norm(show), words: words(show, all), calls: c.calls * 3, city: true }); }
   for (const s of net.st) if (s.calls && s.lon != null) { const show = fullName(s); places.push({ id: s.gid, ids: [s.i], label: show, show, sub: list(s.lines), n: norm(show), words: words(show, [s.state]), calls: s.calls, city: false }); }
   // two places of one name in one state are told apart by the busiest place near them
   const same = new Map(); for (const p of places) (same.get(p.n) || same.set(p.n, []).get(p.n)).push(p);

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 547). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 548). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -68,6 +68,7 @@ BOAT_COLOR and the projection; it stops the build if one of those is renamed.
 - States and provinces (Brendan, 24 Dec 2026): shown on every place in the planner, though not on the map. planner/states.py works them out from the station's position at assembly (data/states.<hash>.json, not fetched
   by the map), not from the tags in the names, some of which are wrong past a border. A station on the wrong bank of a river goes in planner/states_by_hand.json by gid.
 - Times: light and heavy type as in the Guide, with a small am / pm under the line after each; no 24-hour switch (Brendan, 24 Dec 2026). The map's boards keep the type alone.
+- A large city chosen by name (Brendan, 27 Dec 2026) means its downtown terminals and landings, not every station named for it: downtown() in planner/router.js, for the cities in CITIES (add a city there when its suburban stations come in). The other stations can still be chosen by their own names.
 - Dated sailings (d0) run on their dates only; everything else repeats weekly. Local time: ZONE_LINES in router.js, the 1948 zone boundaries drawn by hand (Claude, approximate).
 
 ## Build
@@ -487,6 +488,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 548: in the planner a large city means its downtown terminals.
 - 547: the Washington & Old Dominion, Rosslyn - Purcellville.
 - 546: four more: Tremont & Gulf, Hampton & Branchville, Sandersville, Talbotton (Brendan's trace).
 - 545: five short lines (shortlines_build): Maryland & Pennsylvania, Sumter & Choctaw, Trans Florida Central, Live Oak, Perry & Gulf, Birmingham & Southeastern.
