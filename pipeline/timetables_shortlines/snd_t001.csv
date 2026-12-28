@@ -1,0 +1,10 @@
+# Sandersville Railroad, Sandersville - Tennille (Official Guide, May 1948, note dated April, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily (*). Only leaving times are printed; 4.0 miles in 20 minutes assumed (~; Claude).
+#train col=TrainA num=Train dir=down days="daily" kind=passenger note="Sandersville Railroad 9.00 a.m. from Sandersville, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+#train col=TrainB num=Train dir=down days="daily" kind=passenger note="Sandersville Railroad 1.00 p.m. from Sandersville, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+#train col=TrainC num=Train dir=down days="daily" kind=passenger note="Sandersville Railroad 5.30 p.m. from Sandersville, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+#train col=TrainD num=Train dir=up days="daily" kind=passenger note="Sandersville Railroad 10.00 a.m. from Tennille, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+#train col=TrainE num=Train dir=up days="daily" kind=passenger note="Sandersville Railroad 1.40 p.m. from Tennille, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+#train col=TrainF num=Train dir=up days="daily" kind=passenger note="Sandersville Railroad 6.40 p.m. from Tennille, daily (Official Guide, May 1948; Eastern time). Arrival not printed: estimated."
+mile,station,principal,prov,tz,TrainA,TrainB,TrainC,TrainD,TrainE,TrainF
+0,"Sandersville, Ga.",1,GA,E,lv 9.00a,lv 1.00p,lv 5.30p,~ar 10.20a,~ar 2.00p,~ar 7.00p
+4.0,"Tennille, Ga.",1,GA,E,~ar 9.20a,~ar 1.20p,~ar 5.50p,lv 10.00a,lv 1.40p,lv 6.40p

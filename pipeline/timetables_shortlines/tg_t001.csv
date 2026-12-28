@@ -1,0 +1,16 @@
+# Tremont & Gulf Railway, Tremont - Winnfield (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Central time. Mixed trains, daily except Sunday (dagger). f flag stop. No times at Cartwright (5) and Gulf Crossing (25): left out.
+# Wood Junction - West Monroe is freight service only. Menefee Junction - Rochelle - Grandstaff (19 miles): "Mixed train service operated, except Sunday", no times printed: not entered.
+#train col=No15 num=15 dir=down days="ex Sun" kind=mixed note="Tremont & Gulf mixed train No. 15, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No16 num=16 dir=up days="ex Sun" kind=mixed note="Tremont & Gulf mixed train No. 16, daily except Sunday (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No15,No16
+0,"Tremont, La.",1,LA,C,lv 11.05a,ar 10.35a
+10,"Eros, La.",0,LA,C,11.40a,10.01a
+14,"Wood Junction, La.",0,LA,C,11.55a,9.50a
+17,"Chatham, La.",0,LA,C,12.20p,9.40a
+22,"Womack, La.",0,LA,C,f12.40p,f9.15a
+28,"Lyons, La.",0,LA,C,f12.50p,f9.05a
+33,"Sikes, La.",0,LA,C,1.05p,8.50a
+40,"Ringwood, La.",0,LA,C,f1.25p,f8.28a
+44,"Menefee Junction, La.",0,LA,C,1.45p,8.15a
+46,"Joyce, La.",0,LA,C,1.50p,8.10a
+49,"Winnfield, La.",1,LA,C,ar 2.01p,lv 8.00a

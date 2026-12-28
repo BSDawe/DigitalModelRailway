@@ -5641,3 +5641,11 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Trans Florida Central (the Fellsmere Railroad), Fellsmere - Sebastian, 10.3 miles (9.9), four unnumbered trains.
 - Live Oak, Perry & Gulf, Live Oak - Perry and Mayo Junction - Mayo, 44.7 and 12.2 miles (44.0, 12.0), all mixed, daily except Sunday. No. 2 stands at Mayo Junction 10.15 - 11.43 a.m. while its train runs to Mayo and back as Nos. 5 and 6: joined as one train, 2 - 5 - 6 - 2. Foley is on a mile-long spur, not on the trace: dashed, and run in and out. Mayo is placed by the printed miles. Fenholloway and Perry - Springdale (freight service only) left out.
 - Birmingham & Southeastern, Milstead - Tallassee, Ala., 6.8 miles (7.0), six daily motor trains. Tuckabatchie has no times and is left out.
+
+## Version 546
+
+27 December 2026 (Brendan's images from the May 1948 Guide, his KMZs of the Mississippi Rails maps and his own trace). Four short lines in shortlines_build (tools/tg_hb_gen.py); the colours are Claude's picks.
+- Tremont & Gulf, Tremont - Winnfield, La., mixed trains Nos. 15 and 16, daily except Sunday. The trace stops 1.2 km short of the Illinois Central's Tremont station; the trains run on to it beside the main line, which makes the 49.0 printed miles exactly. Its own station at Winnfield. West Monroe line (freight only) left out; Menefee Junction - Rochelle - Grandstaff has a mixed train "except Sunday" but no times printed: left out, on the list.
+- Hampton & Branchville, Hampton - Cannadys, S. C., one train each way, daily except Sunday, 36.1 miles (36). H. & B. Junction's times estimated; Cannadys placed by the printed miles.
+- Sandersville, Sandersville - Tennille, Ga., three trains each way daily. Only leaving times are printed: 20 minutes assumed for the 4 miles.
+- Talbotton, Talbotton - Junction City, Ga., one train each way, daily except Sunday, on Brendan's trace from the 1950 U.S.G.S. sheet: 6.9 miles for "8 miles" printed.

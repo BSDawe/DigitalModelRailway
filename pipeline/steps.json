@@ -1008,7 +1008,15 @@
         "timetables_shortlines/lop_t002.csv",
         "traces/shortlines/lop.geojson",
         "timetables_shortlines/bhse_t001.csv",
-        "traces/shortlines/bhse.geojson"
+        "traces/shortlines/bhse.geojson",
+        "timetables_shortlines/tg_t001.csv",
+        "traces/shortlines/tg.geojson",
+        "timetables_shortlines/hbr_t001.csv",
+        "traces/shortlines/hbr.geojson",
+        "timetables_shortlines/snd_t001.csv",
+        "traces/shortlines/snd.geojson",
+        "timetables_shortlines/talb_t001.csv",
+        "traces/shortlines/talb.geojson"
       ]
     },
     {
