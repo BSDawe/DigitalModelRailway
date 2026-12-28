@@ -48,6 +48,7 @@ pipeline/traces/cuba/Cuba_OSM_Export_Placenames.geojson
 pipeline/scans/og1948_cuba/
 pipeline/traces/shortlines/*.kmz
 pipeline/traces/shortlines/*.kml
+!pipeline/traces/shortlines/*_brendan.kml
 pipeline/traces/cuba/Cuba_OSM_Stations.geojson
 pipeline/traces/hf/Potomac_Edison.kmz
 pipeline/scans/og1948_hf

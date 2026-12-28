@@ -5657,3 +5657,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 548
 
 27 December 2026 (Brendan: in the planner "Chicago" should mean one of the downtown terminals, not any station with Chicago in its name). Choosing a large city now means its downtown terminals and landings: a station is left out when nearly all its trains also call at a more central one, or when it is more than 5.5 km from the busiest terminal (downtown() in planner/router.js). Chicago went from 67 stations to 11. Changed in 16 cities: also New York (no 125th Street), Philadelphia, Newark, Boston (no Back Bay), Montreal, Brooklyn, Milwaukee, Baltimore, Pittsburgh, Buffalo, Cleveland, Detroit, Indianapolis, Atlanta and Duluth. The other stations can still be chosen by name.
+
+## Version 549
+
+27 December 2026 (Brendan's trace). The Maryland & Pennsylvania runs into its Baltimore terminal on Brendan's trace, solid; the dashed 0.6 mile and the approximate station point are gone. 78.3 miles Baltimore - York for 77.6 printed. His KML files for the short lines (Talbotton, Rosslyn, Baltimore) are now kept in the repository: .gitignore had left them out.

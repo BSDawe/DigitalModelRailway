@@ -148,5 +148,6 @@ if len(sys.argv) > 1:
     w('lop', [ft(n, x) for n, x in zip(('Live Oak FL existing', 'Live Oak FL to Milepost 31', 'Milepost 31 to Blue Creek Jct', 'Blue Creek Jct to Perry existing', 'Mayo Jct to Alton FL'), q)] + [ft('Foley Junction - Foley (Claude: no track on file; the printed mile, towards the mill)', [fj, fo], own='est:lop')])
     w('bhse', [ft('Milstead to Tallassee', P['Birmin|Mistead to Tallassee'])])
     b = P['Maryla|Baltimore MD to MD/PA State Line']
-    w('mpa', [ft(n, P['Maryla|' + n]) for n in ('Baltimore MD to MD/PA State Line', 'Delta PA to PA/MD State Line', 'York PA to Delta PA', 'Dallstown Jct to Dallstown PA', 'York existing')]
-      + [ft('Baltimore, Falls Road to the station at North Avenue (Claude: no track on file)', [b[0], [-76.6246, 39.3135], [-76.6205, 39.3113]], own='est:mpa')])
+    t = [[round(float(x), 6) for x in p.split(',')[:2]] for p in re.search(r'<coordinates>([^<]*)', open(os.path.join(B, 'traces', 'shortlines', 'mpa_baltimore_brendan.kml')).read())[1].split()]
+    P['Maryla|Baltimore MD to MD/PA State Line'] = t[:0:-1] + b[2:]                # the terminal by Brendan's trace (27 Dec 2026), without its 40 m tick at the junction; the KMZ's first two points gave way
+    w('mpa', [ft(n, P['Maryla|' + n]) for n in ('Baltimore MD to MD/PA State Line', 'Delta PA to PA/MD State Line', 'York PA to Delta PA', 'Dallstown Jct to Dallstown PA', 'York existing')])
