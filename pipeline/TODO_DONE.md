@@ -117,6 +117,10 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville): freight service only, so not drawn.
 - East Broad Top, Mount Union: its own station, as on the map.
 
+### Done in Version 542
+
+- The Royal Palm and the Ponce de Leon through at Cincinnati (Brendan). Station and landing names in one style.
+
 ### Done in Version 541
 
 - The Southern: the Tennessee Central's Nos. 3 / 4 on from Harriman to Knoxville (lv. 9.40 p.m., ar. 6.50 a.m. Eastern time). (No separate train: the cars go in the Southern's 27 / 28.)

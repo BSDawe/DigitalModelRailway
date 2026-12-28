@@ -109,7 +109,8 @@ NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'W
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {*((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'))),      # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
+NUM_JOINS = {*((a, b, 'Cincinnati') for a, b in (('410', '3'), ('4', '437'), ('303', '1'), ('2', '312'), ('406', '27'))),      # the Royal Palm and the Ponce de Leon with the New York Central (Brendan, 27 Dec 2026); the Carolina Special southbound, one name in both tables (V542)
+             *((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'))),      # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
              ('27', '28', 'Oakdale'), ('8', '7', 'Atlanta'),      # the Carolina Special's columns 27-28; the Kansas City-Florida Special 8-7, Birmingham - Jacksonville (V541)
              ('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
              ('5', '39', 'Salt Lake City'), ('40', '6', 'Salt Lake City'),      # the Exposition Flyer, Chicago - Oakland Pier: Burlington, Rio Grande, Western Pacific (Brendan, 27 Dec 2026)
@@ -138,7 +139,7 @@ NUM_JOINS = {*((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), (
 CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
-JOINT = (CPF, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, {'New York Central', 'Southern'}, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -175,13 +176,14 @@ def _auto_chain(viz, gt):
                 if x['L']['label'] != y['L']['label'] and not any({x['L']['label'], y['L']['label']} <= J for J in JOINT): continue
                 if x['L']['label'] != y['L']['label'] and {x['L']['label'], y['L']['label']} == {'Union Pacific', 'Southern Pacific'} and 'Ogden' not in x['b']['name']: continue     # UP - SP only at Ogden (Brendan, 4 Dec 2026: UP No. 19 Spokane - Portland is not the Klamath)
                 if {x['L']['label'], y['L']['label']} == {'United Railways of Havana', 'Cuba Railroad'} and not (x['num'] in ('1', '2') and x['b']['name'].startswith('Santa Clara')): continue   # Havana - Santiago de Cuba Nos. 1 / 2 only (Brendan, 6 Dec 2026)
+                if {x['L']['label'], y['L']['label']} == {'New York Central', 'Southern'} and x['num'] == y['num']: continue       # NUM_JOINS only
                 if {x['L']['label'], y['L']['label']} == {'Wabash', 'Union Pacific'} and not (x['num'] in ('9', '10') and 'Kansas City' in x['b']['name']): continue       # the City of St. Louis runs through
                 if {x['L']['label'], y['L']['label']} == {'Maine Central', 'Boston & Maine'} and x['num'] == y['num']: continue       # only the Bar Harbor Express and the Down Easter (NUM_JOINS); handoffs.py joins the others
                 if {x['L']['label'], y['L']['label']} == {'New York, New Haven & Hartford', 'Boston & Maine'} and x['num'] == y['num'] and not any(x['num'] == p == q for p, q, _ in NUM_JOINS): continue       # only the State of Maine's pairs (NUM_JOINS)
                 if x['nm'] and y['nm'] and x['nm'] != y['nm']: continue
                 if y['b']['gid'] == x['a']['gid']: continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400
-                if gap > 3 * 3600: continue
+                if gap > (4 if x['num'] != y['num'] and x['num'] == '303' else 3) * 3600: continue       # the Ponce de Leon stands 3 1/2 hours at Cincinnati
                 sh = ((ta + gap) // 86400) - (td // 86400)
                 xd = frozenset((d + sh) % 7 for d in x['days'])
                 if not (xd <= y['days'] or y['days'] <= xd): continue                          # the days agree, or one piece runs on some of the other's

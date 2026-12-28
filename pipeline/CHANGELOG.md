@@ -5606,3 +5606,17 @@ Trackage: Hardeeville - Savannah - Jesup and Jesup - Jacksonville over the Atlan
 Printed miles missing beyond Jesup (54.4 and 94.9 taken). Table 88's intermediate stops are estimated. The Danville & Western's table is dated 1942.
 Dashed (Claude's links): Pinners Point - Portsmouth - Shoulders Hill, Louisville, Cochran - Hawkinsville, Jellico - Holton, Elberton, and the union stations of Savannah, Charleston and Mobile. Charlotte: the Columbia line is reached by running past the junction and back (28.4 miles traced, 25.0 printed). Station points were placed by Claude.
 drg_build's part holds the C. & O.'s lines as well, so it now needs co_build (steps.json): otherwise a rebuilt C. & O. is overwritten by the old one.
+
+## Version 542
+
+27 December 2026 (Brendan: "make the station naming consistent"). station_style.py, the last pass of the assembly on names; ids, trips and the timetable files (names as printed) are not touched. 483 stations and landings changed:
+- Abbreviations in names spelled out: Street, Avenue, Junction, Station, Boulevard, Mount, Fort, Harbour; 22nd for 22d.
+- One short form for each railway, without full stops and with "&" where the railway's name has "and" (B&O, P&LE, WCF&N, FDDM&S, DM&CI, H&F, CSS&SB, C&GT), unless the usual form has none (CRANDIC, BAR). Lake Erie & Northern is LE&N, no longer the same as the Louisville & Nashville's L&N. White Pass badge WP&Y (was WP, the Western Pacific's).
+- Two railways' stations that came out alike are told apart (Kingston, Oshawa, Muskegon, Newton Falls, Corsicana and others).
+- A named station or a street never stands in brackets after the town: Mount Royal Station, Baltimore; Federal Street, Camden; Euclid Avenue, Cleveland. A station named only for its railway is "Town (RR)": Pittsburgh (B&O), Cleveland (Erie), Youngstown (NYC).
+- The Jersey terminals are station names (replaces the rule of 21 December): Pavonia Terminal, Exchange Place and Communipaw are in Jersey City, Hoboken Terminal in Hoboken; trains are shown to Jersey City.
+- Landings the same way: the pier alone at close zoom where the place has other stations or landings, the place where it has none; "Colman Dock, Seattle" in panels. A sailing still goes to the place, a harbour ferry to the landing.
+- A train with both ends in one city names the stations ("67th Street to Randolph Street").
+- Station notes: "Southern Railway station", not "SOU station, also served by Southern"; full names for 40 railways; "Car" and "WATER" gone.
+- Union and terminal stations named by Claude, to be checked by Brendan: Terminal Station at Atlanta, Chattanooga, Macon, Birmingham, New Orleans (Southern); Jacksonville Terminal; Union Station at Columbia, Savannah, Charleston (S.C.), Augusta (Ga.), Winston-Salem, Durham, Meridian, Dayton, Columbus (O.), Springfield and Worcester (Mass.), Providence, New London, Hartford, New Haven, Bangor, Burlington (Vt.), South Bend, Grand Rapids, Terre Haute, Erie, Wichita, Phoenix, San Diego; Union Depot at Pueblo and Tulsa; Mount Royal Station. Looked up: Winston-Salem, Erie, Birmingham.
+The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run through at Cincinnati, New York Central and Southern (Brendan). The southbound Carolina Special (406 - 27) too, one name in both tables (Claude).
