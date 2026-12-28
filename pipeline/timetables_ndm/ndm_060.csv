@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 60 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=70 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=69 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=72 dir=down days="Sun" kind=passenger
+#train col=c3 num=74 dir=down days="Wed,Thu,Fri,Sun" kind=passenger
+#train col=c4 num=71 dir=up days="Sun" kind=passenger
+#train col=c5 num=73 dir=up days="Wed,Thu,Fri,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Oaxaca, Oax.|NDM_OAXACA_OAX",1,E,8.45a,3.50p,8.45a,4.35p,12.10p,8.00p
+25.5,"Ocotlan, Oax.|NDM_OCOTLAN_OAX",0,E,10.30a,2.20p,10.00a,5.50p,10.40a,6.30p
+34.8,"Taviche, Oax.|NDM_TAVICHE_OAX",1,E,11.20a,1.05p,,,,

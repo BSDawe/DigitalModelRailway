@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="daily" kind=passenger
+#train col=c1 num=46 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=46 dir=up days="Sun" kind=passenger
+#train col=c3 num=48 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.42a,6.45p,,9.35p
+46.6,"Tres Cumbres, Mor.|NDM_TRES_CUMBRES_MOR",0,E,11.30a,4.21p,,7.21p
+74.6,"Cuernavaca, Mor.|NDM_CUERNAVACA_MOR",1,E,ar 12.40p / lv 1.05p,ar 2.10p / lv 2.30p,2.10p,5.30p
+112.5,"Puente de Ixtla, Mor.|NDM_PUENTE_DE_IXTLA_MOR",1,E,3.02p,12.10p,12.10p,
+147.9,"Iguala, Gro.|NDM_IGUALA_GRO",1,E,ar 4.40p / lv 5.00p,ar 9.50a / lv 10.15a,ar 9.50a / lv 10.15a,
+182.1,"Balsas, Gro.|NDM_BALSAS_GRO",1,E,6.40p,8.15a,8.15a,

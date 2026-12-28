@@ -123,13 +123,14 @@ M707 D a: @Barroteran 11.15 10.58 10.03 9.30
 M709 D p: @Barroteran 3.00 2.43 2.00 1.40
 = T33 Mexico - Veracruz, Short Line (February 1, 1948)
 km
-0 Mexico;21 Lecheria;120 San Lorenzo;236 Oriental;284 Perote;360 Jalapa;415 El Carrizal;447 Cardel;492 Veracruz
+# By El Rey and San Agustin, the way the 99 km Lecheria - San Lorenzo fit (Table 26 has San Lorenzo - San Agustin 38 km); San Agustin is not in the table: its times are estimated, to keep the trains on that way (Claude).
+0 Mexico;21 Lecheria;82 San Agustin;120 San Lorenzo;236 Oriental;284 Perote;360 Jalapa;415 El Carrizal;447 Cardel;492 Veracruz
 > t33e
-102 D p: Mexico 7.40;Lecheria 8.11;San Lorenzo 10.03;Oriental 12.25/12.35;Perote 1.42;Jalapa 3.50/4.10;El Carrizal 5.52;Cardel 6.39;Veracruz 7.40
-104 D a: Mexico 8.00;Lecheria 8.31;San Lorenzo 10.23;Oriental 12.45/1.05;Perote 2.08;Jalapa 4.15/4.35;El Carrizal 6.26;Cardel 7.26;Veracruz 8.30
+102 D p: Mexico 7.40;Lecheria 8.11;San Agustin e9.20;San Lorenzo 10.03;Oriental 12.25/12.35;Perote 1.42;Jalapa 3.50/4.10;El Carrizal 5.52;Cardel 6.39;Veracruz 7.40
+104 D a: Mexico 8.00;Lecheria 8.31;San Agustin e9.40;San Lorenzo 10.23;Oriental 12.45/1.05;Perote 2.08;Jalapa 4.15/4.35;El Carrizal 6.26;Cardel 7.26;Veracruz 8.30
 > t33w up
-101 D p: Veracruz 7.10;Cardel 8.16;El Carrizal 9.12;Jalapa 11.11/11.20;Perote 1.49;Oriental 2.45/2.55;San Lorenzo 5.15;Lecheria 7.01;Mexico 7.30
-103 D a: Veracruz 7.00;Cardel 8.05;El Carrizal 9.08;Jalapa 11.10/11.30;Perote 2.06;Oriental 3.00/3.20;San Lorenzo 5.45;Lecheria 7.31;Mexico 8.00
+101 D p: Veracruz 7.10;Cardel 8.16;El Carrizal 9.12;Jalapa 11.11/11.20;Perote 1.49;Oriental 2.45/2.55;San Lorenzo 5.15;San Agustin e5.56;Lecheria 7.01;Mexico 7.30
+103 D a: Veracruz 7.00;Cardel 8.05;El Carrizal 9.08;Jalapa 11.10/11.30;Perote 2.06;Oriental 3.00/3.20;San Lorenzo 5.45;San Agustin e6.26;Lecheria 7.31;Mexico 8.00
 = T34 Torreon - Durango (August 1946)
 km
 0 Torreon;80 Pedricena;164 Ignacio Allende;253 Durango
@@ -156,7 +157,7 @@ km
 km
 0 Puebla;55 Rosendo Marquez;128 Tehuacan;200 Ignacio Mejia;258 Tomellin;309 Parian;334 Telixtlahuaca;349 Etla;367 Oaxaca
 > t36s
-4 D p: Puebla 12.30;Rosendo Marquez 2.13;Tehuacan 4.05
+4-n D p: Puebla 12.30;Rosendo Marquez 2.13;Tehuacan 4.05
 8-n D a: Puebla 6.20;Rosendo Marquez 8.06;Tehuacan 9.50/10.05;Ignacio Mejia 11.58;Tomellin 1.45/2.05;Parian 4.10;Etla 5.43;Oaxaca 6.10
 14 A p: Puebla 10.05;Rosendo Marquez 11.26;Tehuacan 12.53/1.03;Ignacio Mejia 2.44;Tomellin 4.15/4.25;Parian 5.26;Etla 7.47;Oaxaca 8.10
 16 D p: Puebla 5.20;Rosendo Marquez 7.05;Tehuacan 8.50
@@ -174,30 +175,31 @@ km
 65 Thu,Fri p: @Telixtlahuaca 2.33 2.00 1.30
 67 Wed,Sat p: @Telixtlahuaca 6.43 6.10 5.40
 = T37 Mexico (San Lazaro) - Puebla (August 1946); narrow gauge
-# Columns 42-8 and 42-6-4: No. 42 to Puebla, 8 to Oaxaca, 6 to Oriental, 4 on to Veracruz (the change at Oriental is Claude's reading); the same the other way with 3-5-41. No. 13 comes into Mexico at 12.50 p.m., No. 14 leaves at 5.00 p.m.
+# Columns 42-8 and 42-6-4: No. 42 to Puebla, 8 to Oaxaca, 6 to Oriental, 4 on to Veracruz (the change at Oriental is Claude's reading); the same the other way with 3-5-41. No. 13 comes into Mexico at 12.50 p.m., No. 14 leaves at 5.00 p.m.; only the end times are printed, those between are estimated.
 km
 0 Mexico (San Lazaro);39 Texcoco;102 San Lorenzo;172 San Martin;210 Puebla
 > t37e
-4 D a: @Mexico (San Lazaro) 7.20 8.08 9.39 11.17 12.10
+4-n D a: @Mexico (San Lazaro) 7.20 8.08 9.39 11.17 12.10
 42 D p: @Mexico (San Lazaro) 8.55 10.09 12.35 3.18 4.35
-14 A p: Mexico (San Lazaro) 5.00;Puebla 9.50
+14 A p: Mexico (San Lazaro) 5.00;Texcoco e5.54;San Lorenzo e7.21;San Martin e8.58;Puebla 9.50
 > t37w up
 3-n D p: @Mexico (San Lazaro) 9.20 8.25 6.48 4.50 4.00
 41 D p: @Mexico (San Lazaro) 6.25 5.11 3.15 12.01 10.35
-13 Mon,Wed,Fri a: Puebla 7.50;Mexico (San Lazaro) 12.50
-= T37a Puebla - Oriental - Veracruz (August 1946); narrow gauge
+13 Mon,Wed,Fri a: Puebla 7.50;San Martin e8.44;San Lorenzo e10.24;Texcoco e11.54;Mexico (San Lazaro) 12.50
+= T37a Puebla - Oriental (August 1946); narrow gauge
+# The rest of the table, Oriental - Jalapa - Veracruz, is not drawn: the Short Line of February 1948 (Table 33) had taken its place on that road (put to Brendan, 28 Dec 2026). The lines are kept below behind #-.
 km
-0 Puebla;55 Grajales;81 Oriental;130 Perote;205 Jalapa;261 El Carrizal;292 Cardel;336 Veracruz
+0 Puebla;55 Grajales;81 Oriental
 > t37e_a
 6-n D a: @Puebla 7.45 9.34 10.20
 32-n D p: @Puebla 2.00 3.46 4.30
-4-v D a: Oriental 10.40;Perote 11.59;Jalapa 2.14/2.34;El Carrizal 4.18;Cardel 5.23;Veracruz 7.00
-34-n D a: @Jalapa 7.15 8.58 9.59 11.20
+#- 4-v D a: Oriental 10.40;Perote 11.59;Jalapa 2.14/2.34;El Carrizal 4.18;Cardel 5.23;Veracruz 7.00
+#- 34-n D a: @Jalapa 7.15 8.58 9.59 11.20
 > t37w_a up
 5-n D p: @Puebla 6.00 4.14 3.27
 31-n D a: @Puebla 12.30 10.50 10.03
-3-v D a: Veracruz 6.30;Cardel 7.52;El Carrizal 8.58;Jalapa 11.00/11.20;Perote 2.01;Oriental 3.12
-33-n D p: @Jalapa 7.40 5.38 4.35 3.15
+#- 3-v D a: Veracruz 6.30;Cardel 7.52;El Carrizal 8.58;Jalapa 11.00/11.20;Perote 2.01;Oriental 3.12
+#- 33-n D p: @Jalapa 7.40 5.38 4.35 3.15
 = T37b Oriental - Teziutlan (August 1946); narrow gauge
 km
 0 Oriental;90 Teziutlan
@@ -223,10 +225,10 @@ km
 km
 0 Puebla;8 Los Arcos;14 Cholula;47 Atlixco;85 Matamoros (Pue.);106 Atencingo;141 Pastor;174 Cuautla
 > t39w
-9-p D a: Puebla 8.10;Cholula 8.36;Atlixco 9.28/9.38;Matamoros (Pue.) 10.37/10.44;Atencingo 11.26;Pastor 12.31;Cuautla 1.30
+9-n D a: Puebla 8.10;Cholula 8.36;Atlixco 9.28/9.38;Matamoros (Pue.) 10.37/10.44;Atencingo 11.26;Pastor 12.31;Cuautla 1.30
 47 D p: Puebla 3.50;Los Arcos 4.04;Cholula 4.23;Atlixco 5.35/6.00;Matamoros (Pue.) 7.22;Atencingo 8.05
 > t39e up
-10-p D p: Cuautla 12.15;Pastor 1.10;Atencingo 2.10;Matamoros (Pue.) 2.46/2.56;Atlixco 4.05/4.15;Cholula 5.23;Los Arcos 5.32;Puebla 5.50
+10-n D p: Cuautla 12.15;Pastor 1.10;Atencingo 2.10;Matamoros (Pue.) 2.46/2.56;Atlixco 4.05/4.15;Cholula 5.23;Los Arcos 5.32;Puebla 5.50
 48-n D a: Atencingo 5.55;Matamoros (Pue.) 6.52;Atlixco 8.50;Cholula 10.20;Los Arcos 10.30;Puebla 10.50
 = T39a Atencingo - Tlancualpican (March 1935); narrow gauge
 km

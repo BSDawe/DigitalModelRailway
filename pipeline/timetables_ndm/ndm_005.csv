@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger
+#train col=c1 num=4 dir=up days="daily" kind=passenger
+#train col=c2 num=51 dir=down days="daily" kind=passenger
+#train col=c3 num=53 dir=down days="daily" kind=passenger
+#train col=c4 num=55 dir=down days="daily" kind=passenger
+#train col=c5 num=57 dir=down days="daily" kind=passenger
+#train col=c6 num=52 dir=up days="daily" kind=passenger
+#train col=c7 num=54 dir=up days="daily" kind=passenger
+#train col=c8 num=56 dir=up days="daily" kind=passenger
+#train col=c9 num=58 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,5.01p,12.05p,,,,,,,,
+14.0,"San Cristobal, Mex.|NDM_SAN_CRISTOBAL_MEX",0,E,f5.32p,f11.28a,,,,,,,,
+21.0,"Tepexpan, Mex.|NDM_TEPEXPAN_MEX",1,E,5.45p,11.16a,,,,,,,,
+28.0,"Teotihuacan, Mex.|NDM_TEOTIHUACAN_MEX",0,E,6.00p,11.02a,,,,,,,,
+35.0,"Otumba, Mex.|NDM_OTUMBA_MEX",0,E,6.13p,10.51a,,,,,,,,
+38.0,"La Palma, Mex.|NDM_LA_PALMA_MEX",0,E,6.23p,10.44a,,,,,,,,
+42.0,"Ometusco, Mex.|NDM_OMETUSCO_MEX",1,E,6.34p,10.37a,,,,,,,,
+48.0,"Irolo, Hgo.|NDM_IROLO_HID",0,E,6.47p,10.22a,,,,,,,,
+58.0,"Apam, Hgo.|NDM_APAM_HID",0,E,7.07p,10.06a,,,,,,,,
+70.0,"Soltepec, Tlax.|NDM_SOLTEPEC_TLA",0,E,7.27p,9.45a,,,,,,,,
+77.0,"Guadalupe, Tlax.|NDM_GUADALUPE_TLA",0,E,f7.43p,9.28a,,,,,,,,
+80.0,"Munoz, Tlax.|NDM_MUNOZ_TLA",1,E,7.51p,9.22a,,,,,,,,
+87.0,"Apizaco, Tlax.|NDM_APIZACO_TLA",1,E,ar 8.02p / lv 8.07p,ar 9.02a / lv 9.07a,1.30a,6.01a,11.55a,4.40p,5.25a,11.05a,3.50p,12.55a
+91.0,"San Manuel, Tlax.|NDM_SAN_MANUEL_TLA",0,E,f8.19p,f8.49a,f1.44a,f6.15a,f12.09p,f4.54p,f5.10a,f10.50a,f3.35p,f12.40a
+94.0,"Santa Cruz, Tlax.|NDM_SANTA_CRUZ_TLA",0,E,f8.25p,f8.43a,f1.50a,f6.21a,12.15p,5.02p,f5.03a,10.42a,3.28p,f12.33a
+98.0,"Santa Ana, Tlax.|NDM_SANTA_ANA_TLA",1,E,8.34p,8.35a,f2.04a,f6.35a,12.29p,5.19p,f4.52a,10.29a,3.17p,f12.22a
+105.0,"Zacatelco, Tlax.|NDM_ZACATELCO_TLA",1,E,f8.48p,f8.19a,f2.24a,f6.55a,12.49p,5.42p,f4.28a,9.58a,2.53p,f11.58p
+109.0,"Panzacola, Pue.|NDM_PANZACOLA_PUE",0,E,f8.56p,f8.10a,f2.35a,f7.05a,1.00p,5.55p,f4.15a,9.45a,2.40p,f11.45p
+116.0,"Puebla, Pue.|NDM_PUEBLA_PUE",1,E,9.10p,7.55a,2.55a,7.25a,1.20p,6.15p,3.55a,9.25a,2.20p,11.25p

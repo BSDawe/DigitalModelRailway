@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 62 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=512 dir=down days="daily" kind=passenger
+#train col=c1 num=514 dir=down days="daily" kind=passenger
+#train col=c2 num=511 dir=up days="daily" kind=passenger
+#train col=c3 num=513 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Calles, Tamps.|NDM_CALLES_TAM",1,E,11.55a,5.55p,11.15a,5.20p
+25.0,"El Mante, Tamps.|NDM_EL_MANTE_TAM",1,E,1.35p,7.35p,9.30a,3.35p

@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=204 dir=down days="daily" kind=passenger
+#train col=c1 num=203 dir=up days="daily" kind=passenger
+#train col=c2 num=262 dir=down days="daily" kind=passenger
+#train col=c3 num=261 dir=up days="daily" kind=passenger
+#train col=c4 num=220 dir=down days="daily" kind=passenger
+#train col=c5 num=221 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Ixtepec, Oax.|NDM_IXTEPEC_OAX",1,E,2.10a,12.20a,8.35a,3.45p,,
+11.9,"Juchitan, Oax.|NDM_JUCHITAN_OAX",0,E,2.50a,11.43p,9.26a,2.55p,,
+24.3,"Union Hidalgo, Oax.|NDM_UNION_HIDALGO_OAX",0,E,3.26a,11.06p,10.12a,1.46p,,
+95.7,"Arriaga, Chis.|NDM_ARRIAGA_CHP",0,E,6.50a,7.52p,3.15p,9.42a,,
+110.0,"Tonala, Chis.|NDM_TONALA_CHP",0,E,ar 7.30a / lv 8.10a,ar 6.30p / lv 7.10p,4.00p,8.35a,,
+194.5,"Mapastepec, Chis.|NDM_MAPASTEPEC_CHP",0,E,ar 12.15p / lv 12.40p,ar 1.40p / lv 2.00p,,,8.50a,6.55p
+213.2,"Acapetahua, Chis.|NDM_ACAPETAHUA_CHP",0,E,2.10p,12.21p,,,9.52a,5.57p
+260.4,"Tapachula, Chis.|NDM_TAPACHULA_CHP",1,E,ar 5.30p / lv 6.05p,ar 8.45a / lv 9.10a,,,12.10p,3.45p
+285.9,"Suchiate, Chis.|NDM_SUCHIATE_CHP",1,E,7.30p,7.30a,,,,

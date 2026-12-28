@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="Mon,Tue,Wed,Fri,Sat,Sun" kind=passenger
+#train col=c1 num=202 dir=up days="Mon,Tue,Wed,Fri,Sat,Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Uruapan, Mich.|NDM_URUAPAN_MIC",1,E,4.30p,12.24p
+3.7,"Caltzontzin, Mich.|NDM_CALTZONTZIN_MIC",1,E,4.42p,12.15p
+14.9,"Ziracuaretiro, Mich.|NDM_ZIRACUARETIRO_MIC",0,E,5.20p,11.30a
+42.8,"Nuevo Urecho, Mich.|NDM_NUEVO_URECHO_MIC",0,E,6.54p,9.26a
+64.6,"Cussi, Mich.|NDM_CUSSI_MIC",0,E,8.15p,8.00a
+82.0,"Apatzingan, Mich.|NDM_APATZINGAN_MIC",1,E,9.10p,7.00a

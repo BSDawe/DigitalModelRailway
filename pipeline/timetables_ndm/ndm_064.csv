@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 64 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t11e_a_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t11e_a_2x num= dir=down days="ex Sun" kind=passenger
+#train col=t11w_a_1x num= dir=up days="ex Sun" kind=passenger
+#train col=t11w_a_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t11e_a_1x,t11e_a_2x,t11w_a_1x,t11w_a_2x
+0.0,"San Bartolo, S.L.P.|NDM_SAN_BARTOLO_SLP",1,E,11.40a,4.45p,11.30a,4.05p
+26.1,"Rio Verde, S.L.P.|NDM_RIO_VERDE_SLP",1,E,1.15p,6.05p,10.00a,2.30p

@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=702 dir=down days="daily" kind=passenger
+#train col=c1 num=701 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Piedras Negras, Coah.|NDM_PIEDRAS_NEGRAS_COA",1,E,9.30a,7.20p
+32.3,"Allende, Coah.|NDM_ALLENDE_COA",1,E,10.45a,6.15p
+72.7,"Sabinas, Coah.|NDM_SABINAS_COA",1,E,ar 12.05p / lv 12.15p,ar 4.40p / lv 4.50p
+89.5,"Barroteran, Coah.|NDM_BARROTERAN_COA",1,E,ar 12.43p / lv 12.53p,ar 4.07p / lv 4.14p
+147.9,"Monclova, Coah.|NDM_MONCLOVA_COA",1,E,ar 2.46p / lv 3.06p,ar 2.03p / lv 2.23p
+211.9,"Reata, Coah.|NDM_REATA_COA",0,E,5.29p,11.50a
+229.3,"Paredon, Coah.|NDM_PAREDON_COA",1,E,ar 6.01p / lv 6.15p,ar 10.57a / lv 11.10a
+265.3,"Ramos Arizpe, Coah.|NDM_RAMOS_ARIZPE_COA",1,E,8.05p,9.42a
+274.0,"Saltillo, Coah.|NDM_SALTILLO_COA",1,E,8.30p,9.20a

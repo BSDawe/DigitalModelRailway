@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="Tue,Thu,Sat" kind=passenger
+#train col=c1 num=2 dir=up days="Mon,Wed,Fri" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Madera, Chih.|NDM_MADERA_CHH",1,E,8.00a,9.00p
+11.0,"Las Varas, Chih.|NDM_LAS_VARAS_CHH",0,E,f8.40a,f8.20p
+21.0,"Rincon, Chih.|NDM_RINCON_CHH",0,E,9.10a,7.36p
+24.0,"Yepomera, Chih.|NDM_YEPOMERA_CHH",0,E,9.18a,7.25p
+33.0,"Temosachic, Chih.|NDM_TEMOSACHIC_CHH",0,E,9.45a,6.55p
+38.0,"Loma, Chih.|NDM_LOMA_CHH",0,E,f10.00a,f6.33p
+42.0,"Matachic, Chih.|NDM_MATACHIC_CHH",0,E,10.15a,6.19p
+50.0,"Tejolocachic, Chih.|NDM_TEJOLOCACHIC_CHH",0,E,10.45a,5.48p
+64.0,"Santo Tomas, Chih.|NDM_SANTO_TOMAS_CHH",0,E,11.40a,4.58p
+67.0,"Casa Blanca, Chih.|NDM_CASA_BLANCA_CHH",0,E,f11.48a,f4.41p
+75.0,"San Isidro, Chih.|NDM_SAN_ISIDRO_CHH",0,E,12.20p,4.15p
+80.0,"Basuchil, Chih.|NDM_BASUCHIL_CHH",0,E,f12.35p,3.57p
+83.0,"Saenz, Chih.|NDM_SAENZ_CHH",0,E,f12.45p,f3.45p
+86.0,"La Junta, Chih.|KCMO_LA_JUNTA_CH",0,E,12.55p,3.35p
+93.0,"Rosario, Chih.|NDM_ROSARIO_CHH",0,E,1.50p,3.03p
+97.0,"Paramo, Chih.|NDM_PARAMO_CHH",0,E,f2.00p,f2.53p
+102.0,"Pedernales, Chih.|NDM_PEDERNALES_CHH",0,E,2.20p,2.40p
+107.0,"Mal Paso, Chih.|NDM_MAL_PASO_CHH",0,E,f2.35p,f2.21p
+109.0,"Casa Colorada, Chih.|NDM_CASA_COLORADA_CHH",0,E,f2.40p,f2.17p
+113.0,"Pampas, Chih.|NDM_PAMPAS_CHH",0,E,f2.52p,f2.04p
+117.0,"Cuauhtemoc, Chih.|NDM_CUAUHTEMOC_CHH",1,E,3.05p,1.50p
+126.0,"Llano, Chih.|NDM_LLANO_CHH",0,E,f3.50p,f1.03p
+129.0,"Laguna, Chih.|NDM_LAGUNA_CHH",0,E,f3.57p,f12.54p
+133.0,"Bustillos, Chih.|NDM_BUSTILLOS_CHH",0,E,4.17p,12.39p
+138.0,"Mesa, Chih.|NDM_MESA_CHH",0,E,f4.31p,f12.25p
+142.0,"Aldana, Chih.|NDM_ALDANA_CHH",0,E,f4.45p,f12.10p
+149.0,"San Andres, Chih.|NDM_SAN_ANDRES_CHH",0,E,5.15p,11.40a
+156.0,"Chavarria, Chih.|NDM_CHAVARRIA_CHH",0,E,f5.37p,f11.10a
+164.0,"La Baeza, Chih.|NDM_LA_BAEZA_CHH",0,E,f6.07p,f10.42a
+167.0,"Santa Isabel, Chih.|NDM_SANTA_ISABEL_CHH",0,E,6.17p,10.32a
+178.0,"Palomas, Chih.|NDM_PALOMAS_CHH",0,E,f7.01p,f9.53a
+184.0,"Salas, Chih.|NDM_SALAS_CHH",0,E,f7.16p,f9.35a
+191.0,"Fresno, Chih.|NDM_FRESNO_CHH",0,E,f7.40p,9.05a
+200.0,"Chihuahua (North-Western), Chih.|NDM_CHIHUAHUA_NORTH_WESTERN_CHH",1,E,8.10p,8.30a

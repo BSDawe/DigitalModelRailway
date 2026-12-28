@@ -1,0 +1,3587 @@
+{
+"lines": [
+{
+"key": "ndm_001",
+"road": "fcm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Veracruz"
+],
+"src": [
+"f01"
+],
+"n": 6
+},
+{
+"key": "ndm_002",
+"road": "mnw",
+"ends": [
+"Ciudad Juarez",
+"Madera"
+],
+"src": [
+"m01"
+],
+"n": 6
+},
+{
+"key": "ndm_003",
+"road": "mnw",
+"ends": [
+"Madera",
+"Chihuahua (North-Western)"
+],
+"src": [
+"m01"
+],
+"n": 2
+},
+{
+"key": "ndm_004",
+"road": "ndm",
+"ends": [
+"El Paso (Union Station)",
+"Mexico City (Buenavista Station)"
+],
+"src": [
+"t03",
+"t05",
+"t08"
+],
+"n": 12
+},
+{
+"key": "ndm_005",
+"road": "fcm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Puebla"
+],
+"src": [
+"f01",
+"f02"
+],
+"n": 10
+},
+{
+"key": "ndm_006",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Guadalajara"
+],
+"src": [
+"t15"
+],
+"n": 7
+},
+{
+"key": "ndm_007",
+"road": "ndm",
+"ends": [
+"Nuevo Laredo",
+"Mexico City (Buenavista Station)"
+],
+"src": [
+"t01"
+],
+"n": 6
+},
+{
+"key": "ndm_008",
+"road": "ndm",
+"ends": [
+"Mexico City (San Lazaro Station)",
+"Puebla"
+],
+"src": [
+"t38",
+"t39"
+],
+"n": 5
+},
+{
+"key": "ndm_009",
+"road": "mxn",
+"ends": [
+"Escalon",
+"Sierra Mojada"
+],
+"src": [
+"n01"
+],
+"n": 2
+},
+{
+"key": "ndm_010",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Uruapan"
+],
+"src": [
+"t13"
+],
+"n": 6
+},
+{
+"key": "ndm_011",
+"road": "ndm",
+"ends": [
+"Mexico City (San Lazaro Station)",
+"Oaxaca"
+],
+"src": [
+"t36",
+"t37"
+],
+"n": 18
+},
+{
+"key": "ndm_012",
+"road": "ndm",
+"ends": [
+"Irapuato",
+"Empalme Escobedo"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "ndm_013",
+"road": "ndm",
+"ends": [
+"Uruapan",
+"Empalme Escobedo"
+],
+"src": [
+"t10",
+"t13"
+],
+"n": 4
+},
+{
+"key": "ndm_017",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Veracruz"
+],
+"src": [
+"t33"
+],
+"n": 4
+},
+{
+"key": "ndm_014",
+"road": "ndm",
+"ends": [
+"San Luis Potosi",
+"Tampico"
+],
+"src": [
+"t11"
+],
+"n": 4
+},
+{
+"key": "ndm_015",
+"road": "ndm",
+"ends": [
+"Ixtepec",
+"Suchiate"
+],
+"src": [
+"t27"
+],
+"n": 6
+},
+{
+"key": "ndm_016",
+"road": "ndm",
+"ends": [
+"Piedras Negras",
+"Saltillo"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "ndm_018",
+"road": "ndm",
+"ends": [
+"Guadalajara",
+"Manzanillo"
+],
+"src": [
+"t15"
+],
+"n": 6
+},
+{
+"key": "ndm_019",
+"road": "ndm",
+"ends": [
+"Guadalajara",
+"Los Reyes"
+],
+"src": [
+"t15",
+"t17"
+],
+"n": 2
+},
+{
+"key": "ndm_020",
+"road": "ndm",
+"ends": [
+"Veracruz",
+"Ixtepec"
+],
+"src": [
+"t27"
+],
+"n": 4
+},
+{
+"key": "ndm_021",
+"road": "tnr",
+"ends": [
+"Coatzacoalcos",
+"Salina Cruz"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "ndm_022",
+"road": "ndm",
+"ends": [
+"Torreon",
+"Tlahualilo"
+],
+"src": [
+"t24"
+],
+"n": 2
+},
+{
+"key": "ndm_023",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Honey"
+],
+"src": [
+"t25",
+"t25_a"
+],
+"n": 4
+},
+{
+"key": "ndm_025",
+"road": "ndm",
+"ends": [
+"Puebla",
+"Tlancualpican"
+],
+"src": [
+"t39",
+"t39_a"
+],
+"n": 2
+},
+{
+"key": "ndm_026",
+"road": "ndm",
+"ends": [
+"Uruapan",
+"Apatzingan"
+],
+"src": [
+"t13_d"
+],
+"n": 2
+},
+{
+"key": "ndm_027",
+"road": "ndm",
+"ends": [
+"Irapuato",
+"Ajuno"
+],
+"src": [
+"t15",
+"t16"
+],
+"n": 2
+},
+{
+"key": "ndm_028",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Balsas"
+],
+"src": [
+"t21"
+],
+"n": 4
+},
+{
+"key": "ndm_029",
+"road": "ndm",
+"ends": [
+"Torreon",
+"Hipolito"
+],
+"src": [
+"t22"
+],
+"n": 4
+},
+{
+"key": "ndm_030",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Beristain"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "ndm_031",
+"road": "ndm",
+"ends": [
+"Monclova",
+"El Oro"
+],
+"src": [
+"t30"
+],
+"n": 4
+},
+{
+"key": "ndm_032",
+"road": "ndm",
+"ends": [
+"Felipe Pescador",
+"Durango"
+],
+"src": [
+"t46"
+],
+"n": 2
+},
+{
+"key": "ndm_033",
+"road": "ndm",
+"ends": [
+"Monterrey",
+"Tampico"
+],
+"src": [
+"t04"
+],
+"n": 2
+},
+{
+"key": "ndm_034",
+"road": "ndm",
+"ends": [
+"Zitacuaro",
+"Maravatio"
+],
+"src": [
+"t13_b",
+"t13_c"
+],
+"n": 3
+},
+{
+"key": "ndm_035",
+"road": "ndm",
+"ends": [
+"Saltillo",
+"Torreon"
+],
+"src": [
+"t23"
+],
+"n": 2
+},
+{
+"key": "ndm_036",
+"road": "ndm",
+"ends": [
+"Mexico City (Buenavista Station)",
+"Pachuca"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "ndm_037",
+"road": "ndm",
+"ends": [
+"Cuautla",
+"Puente de Ixtla"
+],
+"src": [
+"t38"
+],
+"n": 4
+},
+{
+"key": "ndm_038",
+"road": "fcm",
+"ends": [
+"Munoz",
+"Chignahuapan"
+],
+"src": [
+"f03"
+],
+"n": 2
+},
+{
+"key": "ndm_039",
+"road": "fcm",
+"ends": [
+"San Marcos",
+"Ixcaquixtla"
+],
+"src": [
+"f04"
+],
+"n": 2
+},
+{
+"key": "ndm_040",
+"road": "fcm",
+"ends": [
+"Ometusco",
+"Pachuca"
+],
+"src": [
+"f05"
+],
+"n": 4
+},
+{
+"key": "ndm_041",
+"road": "fcm",
+"ends": [
+"Cordoba",
+"Coscomatepec"
+],
+"src": [
+"f06"
+],
+"n": 4
+},
+{
+"key": "ndm_042",
+"road": "ndm",
+"ends": [
+"Jimenez",
+"Rosario"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "ndm_043",
+"road": "ndm",
+"ends": [
+"Jimenez",
+"Santa Barbara"
+],
+"src": [
+"t09_a"
+],
+"n": 6
+},
+{
+"key": "ndm_044",
+"road": "ndm",
+"ends": [
+"Guadalajara",
+"Ameca"
+],
+"src": [
+"t19"
+],
+"n": 4
+},
+{
+"key": "ndm_045",
+"road": "ndm",
+"ends": [
+"San Lorenzo",
+"Pachuca"
+],
+"src": [
+"t26"
+],
+"n": 4
+},
+{
+"key": "ndm_046",
+"road": "ndm",
+"ends": [
+"Cordoba",
+"Tierra Blanca"
+],
+"src": [
+"t27_a"
+],
+"n": 2
+},
+{
+"key": "ndm_047",
+"road": "ndm",
+"ends": [
+"Barroteran",
+"Muzquiz"
+],
+"src": [
+"t31"
+],
+"n": 4
+},
+{
+"key": "ndm_048",
+"road": "ndm",
+"ends": [
+"Torreon",
+"Durango"
+],
+"src": [
+"t34"
+],
+"n": 2
+},
+{
+"key": "ndm_049",
+"road": "ndm",
+"ends": [
+"Durango",
+"Tepehuanes"
+],
+"src": [
+"t34_a"
+],
+"n": 2
+},
+{
+"key": "ndm_050",
+"road": "ndm",
+"ends": [
+"Puebla",
+"Teziutlan"
+],
+"src": [
+"t37_a",
+"t37_b"
+],
+"n": 4
+},
+{
+"key": "ndm_051",
+"road": "ndm",
+"ends": [
+"Tampico",
+"Magosal"
+],
+"src": [
+"t45"
+],
+"n": 2
+},
+{
+"key": "ndm_052",
+"road": "ndm",
+"ends": [
+"Rodriguez Clara",
+"San Andres Tuxtla"
+],
+"src": [
+"t47"
+],
+"n": 4
+},
+{
+"key": "ndm_053",
+"road": "ndm",
+"ends": [
+"Aguascalientes",
+"San Luis Potosi"
+],
+"src": [
+"t49"
+],
+"n": 2
+},
+{
+"key": "ndm_054",
+"road": "ndm",
+"ends": [
+"Matehuala",
+"Vanegas"
+],
+"src": [
+"t01_a"
+],
+"n": 4
+},
+{
+"key": "ndm_055",
+"road": "ndm",
+"ends": [
+"Pozos",
+"Rio Laja"
+],
+"src": [
+"t01_b"
+],
+"n": 2
+},
+{
+"key": "ndm_056",
+"road": "ndm",
+"ends": [
+"Matamoros",
+"Monterrey"
+],
+"src": [
+"t02"
+],
+"n": 2
+},
+{
+"key": "ndm_057",
+"road": "ndm",
+"ends": [
+"Hipolito",
+"Monterrey"
+],
+"src": [
+"t22"
+],
+"n": 4
+},
+{
+"key": "ndm_058",
+"road": "ndm",
+"ends": [
+"Ventoquipa",
+"Apulco"
+],
+"src": [
+"t25_b"
+],
+"n": 2
+},
+{
+"key": "ndm_059",
+"road": "ndm",
+"ends": [
+"Tehuacan",
+"Esperanza"
+],
+"src": [
+"t40"
+],
+"n": 2
+},
+{
+"key": "ndm_060",
+"road": "ndm",
+"ends": [
+"Oaxaca",
+"Taviche"
+],
+"src": [
+"t42"
+],
+"n": 6
+},
+{
+"key": "ndm_061",
+"road": "cyz",
+"ends": [
+"Saltillo",
+"Concepcion"
+],
+"src": [
+"z01"
+],
+"n": 2
+},
+{
+"key": "ndm_062",
+"road": "ndm",
+"ends": [
+"Calles",
+"El Mante"
+],
+"src": [
+"t04_a"
+],
+"n": 4
+},
+{
+"key": "ndm_063",
+"road": "ndm",
+"ends": [
+"Silao",
+"Guanajuato"
+],
+"src": [
+"t06"
+],
+"n": 6
+},
+{
+"key": "ndm_064",
+"road": "ndm",
+"ends": [
+"San Bartolo",
+"Rio Verde"
+],
+"src": [
+"t11_a"
+],
+"n": 4
+},
+{
+"key": "ndm_065",
+"road": "ndm",
+"ends": [
+"Tultenango",
+"El Oro"
+],
+"src": [
+"t13_a"
+],
+"n": 2
+},
+{
+"key": "ndm_066",
+"road": "valv",
+"ends": [
+"Veracruz",
+"Alvarado"
+],
+"src": [
+"t14"
+],
+"n": 8
+},
+{
+"key": "ndm_067",
+"road": "ndm",
+"ends": [
+"Ocotlan",
+"Atotonilco"
+],
+"src": [
+"t18"
+],
+"n": 4
+},
+{
+"key": "ndm_068",
+"road": "ndm",
+"ends": [
+"La Vega",
+"San Marcos"
+],
+"src": [
+"t20"
+],
+"n": 2
+},
+{
+"key": "ndm_069",
+"road": "ndm",
+"ends": [
+"Allende",
+"San Carlos"
+],
+"src": [
+"t29"
+],
+"n": 2
+},
+{
+"key": "ndm_070",
+"road": "ndm",
+"ends": [
+"Oaxaca",
+"Tlacolula"
+],
+"src": [
+"t41"
+],
+"n": 4
+},
+{
+"key": "ndm_071",
+"road": "ndm",
+"ends": [
+"Cadena",
+"Dinamita"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "ndm_072",
+"road": "ndm",
+"ends": [
+"Empalme Distrito Sombrerete",
+"Sombrerete"
+],
+"src": [
+"t46_a"
+],
+"n": 4
+},
+{
+"key": "ndm_073",
+"road": "cow",
+"ends": [
+"La Boquilla",
+"Santa Rosalia"
+],
+"src": [
+"c01"
+],
+"n": 2
+},
+{
+"key": "ndm_074",
+"road": "cyz",
+"ends": [
+"Avalos",
+"San Pedro"
+],
+"src": [
+"z02"
+],
+"n": 2
+},
+{
+"key": "ndm_075",
+"road": "mac",
+"ends": [
+"Minatitlan",
+"Hibueras"
+],
+"src": [
+"a01"
+],
+"n": 4
+}
+],
+"stations": {
+"NDM_NUEVO_LAREDO_TAM": {
+"name": "Nuevo Laredo, Tamps.",
+"p": [
+-99.516289,
+27.497391
+]
+},
+"NDM_VILLALDAMA_NLE": {
+"name": "Villaldama, N.L.",
+"p": [
+-100.428565,
+26.475775
+]
+},
+"NDM_MONTERREY_NLE": {
+"name": "Monterrey, N.L.",
+"p": [
+-100.322173,
+25.721941
+]
+},
+"NDM_SALTILLO_COA": {
+"name": "Saltillo, Coah.",
+"p": [
+-101.015726,
+25.420046
+]
+},
+"NDM_VANEGAS_SLP": {
+"name": "Vanegas, S.L.P.",
+"p": [
+-100.95318,
+23.864642
+]
+},
+"NDM_SAN_LUIS_POTOSI_SLP": {
+"name": "San Luis Potosi, S.L.P.",
+"p": [
+-100.968593,
+22.153808
+]
+},
+"NDM_SAN_FELIPE_GUA": {
+"name": "San Felipe, Gto.",
+"p": [
+-101.215,
+21.48
+]
+},
+"NDM_RIO_LAJA_GUA": {
+"name": "Rio Laja, Gto.",
+"p": [
+-100.922505,
+21.210559
+]
+},
+"NDM_SAN_MIGUEL_ALLENDE_GUA": {
+"name": "San Miguel Allende, Gto.",
+"p": [
+-100.769074,
+20.912971
+]
+},
+"NDM_EMPALME_ESCOBEDO_GUA": {
+"name": "Empalme Escobedo, Gto.",
+"p": [
+-100.748913,
+20.669534
+]
+},
+"NDM_MARISCALA_GUA": {
+"name": "Mariscala, Gto.",
+"p": [
+-100.558927,
+20.569287
+]
+},
+"NDM_QUERETARO_QUE": {
+"name": "Queretaro, Qro.",
+"p": [
+-100.382236,
+20.603106
+]
+},
+"NDM_HUICHAPAN_HID": {
+"name": "Huichapan, Hgo.",
+"p": [
+-99.644392,
+20.350691
+]
+},
+"NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF": {
+"name": "Mexico City (Buenavista Station), D.F.",
+"p": [
+-99.153772,
+19.440408
+]
+},
+"NDM_MATEHUALA_SLP": {
+"name": "Matehuala, S.L.P.",
+"p": [
+-100.643067,
+23.657088
+]
+},
+"NDM_CEDRAL_SLP": {
+"name": "Cedral, S.L.P.",
+"p": [
+-100.725175,
+23.82601
+]
+},
+"NDM_POZOS_GUA": {
+"name": "Pozos, Gto.",
+"p": [
+-100.490672,
+21.230453
+]
+},
+"NDM_SAN_LUIS_DE_LA_PAZ_GUA": {
+"name": "San Luis de la Paz, Gto.",
+"p": [
+-100.51319,
+21.29228
+]
+},
+"NDM_MATAMOROS_TAM": {
+"name": "Matamoros, Tamps.",
+"p": [
+-97.505516,
+25.88661
+]
+},
+"NDM_ALDAMAS_NLE": {
+"name": "Aldamas, N.L.",
+"p": [
+-99.199768,
+26.022659
+]
+},
+"SP_EL_PASO_UNION_STATION_TX": {
+"name": "El Paso (Union Station), Tex.",
+"p": [
+-106.494617,
+31.758012
+]
+},
+"NDM_CIUDAD_JUAREZ_CHH": {
+"name": "Ciudad Juarez, Chih.",
+"p": [
+-106.471881,
+31.719502
+]
+},
+"NDM_MOCTEZUMA_CHH": {
+"name": "Moctezuma, Chih.",
+"p": [
+-106.426846,
+30.172188
+]
+},
+"NDM_CHIHUAHUA_CHH": {
+"name": "Chihuahua, Chih.",
+"p": [
+-106.065663,
+28.651915
+]
+},
+"NDM_MEOQUI_CHH": {
+"name": "Meoqui, Chih.",
+"p": [
+-105.472457,
+28.26489
+]
+},
+"NDM_SANTA_ROSALIA_CHH": {
+"name": "Santa Rosalia, Chih.",
+"p": [
+-105.169194,
+27.681937
+]
+},
+"NDM_JIMENEZ_CHH": {
+"name": "Jimenez, Chih.",
+"p": [
+-104.894485,
+27.12398
+]
+},
+"NDM_ESCALON_CHH": {
+"name": "Escalon, Chih.",
+"p": [
+-104.332311,
+26.739341
+]
+},
+"NDM_BERMEJILLO_DUR": {
+"name": "Bermejillo, Dgo.",
+"p": [
+-103.619198,
+25.878616
+]
+},
+"NDM_GOMEZ_PALACIO_DUR": {
+"name": "Gomez Palacio, Dgo.",
+"p": [
+-103.502101,
+25.584392
+]
+},
+"NDM_TORREON_COA": {
+"name": "Torreon, Coah.",
+"p": [
+-103.449849,
+25.529358
+]
+},
+"NDM_JIMULCO_COA": {
+"name": "Jimulco, Coah.",
+"p": [
+-103.354346,
+25.11828
+]
+},
+"NDM_CAMACHO_ZAC": {
+"name": "Camacho, Zac.",
+"p": [
+-102.382262,
+24.428066
+]
+},
+"NDM_LA_COLORADA_ZAC": {
+"name": "La Colorada, Zac.",
+"p": [
+-102.510452,
+23.763171
+]
+},
+"NDM_FELIPE_PESCADOR_ZAC": {
+"name": "Felipe Pescador, Zac.",
+"p": [
+-102.743512,
+23.566742
+]
+},
+"NDM_FRESNILLO_ZAC": {
+"name": "Fresnillo, Zac.",
+"p": [
+-102.759296,
+23.129953
+]
+},
+"NDM_ZACATECAS_ZAC": {
+"name": "Zacatecas, Zac.",
+"p": [
+-102.58305,
+22.765839
+]
+},
+"NDM_RINCON_DE_ROMOS_AGU": {
+"name": "Rincon de Romos, Ags.",
+"p": [
+-102.277612,
+22.219106
+]
+},
+"NDM_AGUASCALIENTES_AGU": {
+"name": "Aguascalientes, Ags.",
+"p": [
+-102.277383,
+21.840865
+]
+},
+"NDM_LAGOS_JAL": {
+"name": "Lagos, Jal.",
+"p": [
+-101.922727,
+21.36422
+]
+},
+"NDM_LEON_GUA": {
+"name": "Leon, Gto.",
+"p": [
+-101.684308,
+21.091326
+]
+},
+"NDM_SILAO_GUA": {
+"name": "Silao, Gto.",
+"p": [
+-101.42129,
+20.912183
+]
+},
+"NDM_IRAPUATO_GUA": {
+"name": "Irapuato, Gto.",
+"p": [
+-101.343181,
+20.683581
+]
+},
+"NDM_SALAMANCA_GUA": {
+"name": "Salamanca, Gto.",
+"p": [
+-101.184016,
+20.569679
+]
+},
+"NDM_CELAYA_GUA": {
+"name": "Celaya, Gto.",
+"p": [
+-100.803304,
+20.533164
+]
+},
+"NDM_SAN_JUAN_DEL_RIO_QUE": {
+"name": "San Juan del Rio, Qro.",
+"p": [
+-99.989362,
+20.387888
+]
+},
+"NDM_TULA_HID": {
+"name": "Tula, Hgo.",
+"p": [
+-99.315401,
+20.035535
+]
+},
+"NDM_LINARES_NLE": {
+"name": "Linares, N.L.",
+"p": [
+-99.566984,
+24.868731
+]
+},
+"NDM_VICTORIA_TAM": {
+"name": "Victoria, Tamps.",
+"p": [
+-99.159968,
+23.746218
+]
+},
+"NDM_CALLES_TAM": {
+"name": "Calles, Tamps.",
+"p": [
+-98.753409,
+23.047173
+]
+},
+"NDM_TAMPICO_VER": {
+"name": "Tampico, Ver.",
+"p": [
+-97.858243,
+22.211996
+]
+},
+"NDM_EL_MANTE_TAM": {
+"name": "El Mante, Tamps.",
+"p": [
+-98.97,
+22.742
+]
+},
+"NDM_GUANAJUATO_GUA": {
+"name": "Guanajuato, Gto.",
+"p": [
+-101.256,
+21.017
+]
+},
+"NDM_CHICO_GUA": {
+"name": "Chico, Gto.",
+"p": [
+-101.264373,
+20.623058
+]
+},
+"NDM_MOLINO_SARABIA_GUA": {
+"name": "Molino Sarabia, Gto.",
+"p": [
+-101.07749,
+20.528212
+]
+},
+"NDM_CORTAZAR_GUA": {
+"name": "Cortazar, Gto.",
+"p": [
+-100.940929,
+20.513318
+]
+},
+"NDM_CRESPO_GUA": {
+"name": "Crespo, Gto.",
+"p": [
+-100.867735,
+20.518388
+]
+},
+"NDM_SANTA_RITA_GUA": {
+"name": "Santa Rita, Gto.",
+"p": [
+-100.785484,
+20.570407
+]
+},
+"NDM_SAN_JUAN_DE_LA_VEGA_GUA": {
+"name": "San Juan de la Vega, Gto.",
+"p": [
+-100.765501,
+20.62792
+]
+},
+"NDM_SORIA_GUA": {
+"name": "Soria, Gto.",
+"p": [
+-100.755732,
+20.65753
+]
+},
+"NDM_PARRAL_CHH": {
+"name": "Parral, Chih.",
+"p": [
+-105.669806,
+26.939364
+]
+},
+"NDM_ADRIAN_CHH": {
+"name": "Adrian, Chih.",
+"p": [
+-105.748399,
+26.829406
+]
+},
+"NDM_ROSARIO_DUR": {
+"name": "Rosario, Dgo.",
+"p": [
+-105.63996,
+26.499168
+]
+},
+"NDM_SANTA_BARBARA_CHH": {
+"name": "Santa Barbara, Chih.",
+"p": [
+-105.818183,
+26.8075
+]
+},
+"NDM_ACAMBARO_GUA": {
+"name": "Acambaro, Gto.",
+"p": [
+-100.72146,
+20.03969
+]
+},
+"NDM_SALVATIERRA_GUA": {
+"name": "Salvatierra, Gto.",
+"p": [
+-100.88378,
+20.182796
+]
+},
+"NDM_CELAYA_NACIONAL_GUA": {
+"name": "Celaya (Nacional), Gto.",
+"p": [
+-100.798644,
+20.532839
+]
+},
+"NDM_SAN_BARTOLO_SLP": {
+"name": "San Bartolo, S.L.P.",
+"p": [
+-100.044938,
+22.302704
+]
+},
+"NDM_CARDENAS_SLP": {
+"name": "Cardenas, S.L.P.",
+"p": [
+-99.644283,
+21.998827
+]
+},
+"NDM_TAMASOPO_SLP": {
+"name": "Tamasopo, S.L.P.",
+"p": [
+-99.377107,
+21.929463
+]
+},
+"NDM_VALLES_SLP": {
+"name": "Valles, S.L.P.",
+"p": [
+-99.02846,
+22.002589
+]
+},
+"NDM_LAS_PALMAS_SLP": {
+"name": "Las Palmas, S.L.P.",
+"p": [
+-98.870896,
+22.037272
+]
+},
+"NDM_TAMUIN_SLP": {
+"name": "Tamuin, S.L.P.",
+"p": [
+-98.810875,
+22.080269
+]
+},
+"NDM_EBANO_SLP": {
+"name": "Ebano, S.L.P.",
+"p": [
+-98.362443,
+22.230206
+]
+},
+"NDM_RIO_VERDE_SLP": {
+"name": "Rio Verde, S.L.P.",
+"p": [
+-99.99,
+21.935
+]
+},
+"NDM_COATZACOALCOS_VER": {
+"name": "Coatzacoalcos, Ver.",
+"p": [
+-94.449551,
+18.126602
+]
+},
+"NDM_HIBUERAS_VER": {
+"name": "Hibueras, Ver.",
+"p": [
+-94.617854,
+18.040744
+]
+},
+"NDM_JUILE_VER": {
+"name": "Juile, Ver.",
+"p": [
+-94.98828,
+17.742952
+]
+},
+"NDM_JESUS_CARRANZA_VER": {
+"name": "Jesus Carranza, Ver.",
+"p": [
+-95.023567,
+17.435381
+]
+},
+"NDM_MATIAS_ROMERO_OAX": {
+"name": "Matias Romero, Oax.",
+"p": [
+-95.042156,
+16.880839
+]
+},
+"NDM_IXTEPEC_OAX": {
+"name": "Ixtepec, Oax.",
+"p": [
+-95.096839,
+16.552656
+]
+},
+"NDM_SALINA_CRUZ_OAX": {
+"name": "Salina Cruz, Oax.",
+"p": [
+-95.194154,
+16.175274
+]
+},
+"NDM_SALAZAR_MEX": {
+"name": "Salazar, Mex.",
+"p": [
+-99.383483,
+19.306731
+]
+},
+"NDM_TOLUCA_MEX": {
+"name": "Toluca, Mex.",
+"p": [
+-99.638357,
+19.291833
+]
+},
+"NDM_FLOR_DE_MARIA_MEX": {
+"name": "Flor de Maria, Mex.",
+"p": [
+-99.905579,
+19.721453
+]
+},
+"NDM_TULTENANGO_MEX": {
+"name": "Tultenango, Mex.",
+"p": [
+-100.08213,
+19.844875
+]
+},
+"NDM_AGUA_BUENA_MIC": {
+"name": "Agua Buena, Mich.",
+"p": [
+-100.216557,
+19.910009
+]
+},
+"NDM_MARAVATIO_MIC": {
+"name": "Maravatio, Mich.",
+"p": [
+-100.433085,
+19.889604
+]
+},
+"NDM_MORELIA_MIC": {
+"name": "Morelia, Mich.",
+"p": [
+-101.22433,
+19.692182
+]
+},
+"NDM_PATZCUARO_MIC": {
+"name": "Patzcuaro, Mich.",
+"p": [
+-101.617044,
+19.535295
+]
+},
+"NDM_AJUNO_MIC": {
+"name": "Ajuno, Mich.",
+"p": [
+-101.757425,
+19.459201
+]
+},
+"NDM_CALTZONTZIN_MIC": {
+"name": "Caltzontzin, Mich.",
+"p": [
+-102.004566,
+19.42306
+]
+},
+"NDM_URUAPAN_MIC": {
+"name": "Uruapan, Mich.",
+"p": [
+-102.052637,
+19.409079
+]
+},
+"NDM_EL_ORO_MEX": {
+"name": "El Oro, Mex.",
+"p": [
+-100.131726,
+19.802856
+]
+},
+"NDM_LA_JUNTA_MIC": {
+"name": "La Junta, Mich.",
+"p": [
+-100.332208,
+19.618936
+]
+},
+"NDM_ANGANGUEO_MIC": {
+"name": "Angangueo, Mich.",
+"p": [
+-100.300402,
+19.611432
+]
+},
+"NDM_ZITACUARO_MIC": {
+"name": "Zitacuaro, Mich.",
+"p": [
+-100.345161,
+19.432662
+]
+},
+"NDM_ZIRACUARETIRO_MIC": {
+"name": "Ziracuaretiro, Mich.",
+"p": [
+-101.907583,
+19.404848
+]
+},
+"NDM_NUEVO_URECHO_MIC": {
+"name": "Nuevo Urecho, Mich.",
+"p": [
+-101.879192,
+19.178223
+]
+},
+"NDM_CUSSI_MIC": {
+"name": "Cussi, Mich.",
+"p": [
+-102.10226,
+19.04176
+]
+},
+"NDM_APATZINGAN_MIC": {
+"name": "Apatzingan, Mich.",
+"p": [
+-102.347941,
+19.079063
+]
+},
+"NDM_VERACRUZ_VER": {
+"name": "Veracruz, Ver.",
+"p": [
+-96.146436,
+19.200814
+]
+},
+"NDM_ALVARADO_VER": {
+"name": "Alvarado, Ver.",
+"p": [
+-95.763657,
+18.769837
+]
+},
+"NDM_PENJAMO_GUA": {
+"name": "Penjamo, Gto.",
+"p": [
+-101.681111,
+20.403211
+]
+},
+"NDM_LA_PIEDAD_GUA": {
+"name": "La Piedad, Gto.",
+"p": [
+-101.979319,
+20.370258
+]
+},
+"NDM_YURECUARO_MIC": {
+"name": "Yurecuaro, Mich.",
+"p": [
+-102.273478,
+20.333169
+]
+},
+"NDM_LA_BARCA_JAL": {
+"name": "La Barca, Jal.",
+"p": [
+-102.528149,
+20.315004
+]
+},
+"NDM_OCOTLAN_JAL": {
+"name": "Ocotlan, Jal.",
+"p": [
+-102.755964,
+20.361189
+]
+},
+"NDM_LA_CAPILLA_JAL": {
+"name": "La Capilla, Jal.",
+"p": [
+-103.191754,
+20.444768
+]
+},
+"SP_GUADALAJARA_JAL": {
+"name": "Guadalajara, Jal.",
+"p": [
+-103.352322,
+20.655897
+]
+},
+"NDM_ZACOALCO_JAL": {
+"name": "Zacoalco, Jal.",
+"p": [
+-103.582069,
+20.235169
+]
+},
+"NDM_SAYULA_JAL": {
+"name": "Sayula, Jal.",
+"p": [
+-103.591819,
+19.899121
+]
+},
+"NDM_CIUDAD_GUZMAN_JAL": {
+"name": "Ciudad Guzman, Jal.",
+"p": [
+-103.49313,
+19.69097
+]
+},
+"NDM_TUXPAN_JAL": {
+"name": "Tuxpan, Jal.",
+"p": [
+-103.381575,
+19.569686
+]
+},
+"NDM_COLIMA_COL": {
+"name": "Colima, Col.",
+"p": [
+-103.726107,
+19.228984
+]
+},
+"NDM_CUYUTLAN_COL": {
+"name": "Cuyutlan, Col.",
+"p": [
+-104.054124,
+18.913707
+]
+},
+"NDM_MANZANILLO_COL": {
+"name": "Manzanillo, Col.",
+"p": [
+-104.314418,
+19.046015
+]
+},
+"NDM_VILLACHUATO_MIC": {
+"name": "Villachuato, Mich.",
+"p": [
+-101.641408,
+20.155075
+]
+},
+"NDM_PANINDICUARO_MIC": {
+"name": "Panindicuaro, Mich.",
+"p": [
+-101.765257,
+19.979689
+]
+},
+"NDM_ZACAPU_MIC": {
+"name": "Zacapu, Mich.",
+"p": [
+-101.777731,
+19.82071
+]
+},
+"NDM_ZAMORA_MIC": {
+"name": "Zamora, Mich.",
+"p": [
+-102.282466,
+19.994022
+]
+},
+"NDM_TINGUINDIN_MIC": {
+"name": "Tinguindin, Mich.",
+"p": [
+-102.493433,
+19.731941
+]
+},
+"NDM_LOS_REYES_MIC": {
+"name": "Los Reyes, Mich.",
+"p": [
+-102.477707,
+19.587321
+]
+},
+"NDM_ATOTONILCO_JAL": {
+"name": "Atotonilco, Jal.",
+"p": [
+-102.508864,
+20.548294
+]
+},
+"SP_EMPALME_DE_ORENDAIN_JAL": {
+"name": "Orendain, Jal.",
+"p": [
+-103.636109,
+20.734291
+]
+},
+"NDM_LA_VEGA_JAL": {
+"name": "La Vega, Jal.",
+"p": [
+-103.856784,
+20.581638
+]
+},
+"NDM_AMECA_JAL": {
+"name": "Ameca, Jal.",
+"p": [
+-104.047094,
+20.557785
+]
+},
+"NDM_SAN_MARCOS_JAL": {
+"name": "San Marcos, Jal.",
+"p": [
+-103.995004,
+20.714449
+]
+},
+"NDM_TRES_CUMBRES_MOR": {
+"name": "Tres Cumbres, Mor.",
+"p": [
+-99.23846,
+19.051743
+]
+},
+"NDM_CUERNAVACA_MOR": {
+"name": "Cuernavaca, Mor.",
+"p": [
+-99.22982,
+18.928961
+]
+},
+"NDM_PUENTE_DE_IXTLA_MOR": {
+"name": "Puente de Ixtla, Mor.",
+"p": [
+-99.321558,
+18.626557
+]
+},
+"NDM_IGUALA_GRO": {
+"name": "Iguala, Gro.",
+"p": [
+-99.547522,
+18.350573
+]
+},
+"NDM_BALSAS_GRO": {
+"name": "Balsas, Gro.",
+"p": [
+-99.758733,
+18.039755
+]
+},
+"NDM_GREGORIO_GARCIA_DUR": {
+"name": "Gregorio Garcia, Dgo.",
+"p": [
+-103.355992,
+25.73875
+]
+},
+"NDM_SAN_PEDRO_COA": {
+"name": "San Pedro, Coah.",
+"p": [
+-102.980477,
+25.764
+]
+},
+"NDM_MADERO_COA": {
+"name": "Madero, Coah.",
+"p": [
+-102.218824,
+25.719495
+]
+},
+"NDM_HIPOLITO_COA": {
+"name": "Hipolito, Coah.",
+"p": [
+-101.414323,
+25.696112
+]
+},
+"NDM_PAREDON_COA": {
+"name": "Paredon, Coah.",
+"p": [
+-100.948901,
+25.954714
+]
+},
+"NDM_GENERAL_CEPEDA_COA": {
+"name": "General Cepeda, Coah.",
+"p": [
+-101.478528,
+25.363974
+]
+},
+"NDM_PARRAS_COA": {
+"name": "Parras, Coah.",
+"p": [
+-102.176172,
+25.448514
+]
+},
+"NDM_HORNOS_COA": {
+"name": "Hornos, Coah.",
+"p": [
+-102.946789,
+25.354842
+]
+},
+"NDM_MATAMOROS_COA": {
+"name": "Matamoros, Coah.",
+"p": [
+-103.2283,
+25.5283
+]
+},
+"NDM_COYOTE_COA": {
+"name": "Coyote, Coah.",
+"p": [
+-103.303999,
+25.65316
+]
+},
+"NDM_ARCINAS_DUR": {
+"name": "Arcinas, Dgo.",
+"p": [
+-103.38557,
+25.863846
+]
+},
+"NDM_HORIZONTE_DUR": {
+"name": "Horizonte, Dgo.",
+"p": [
+-103.400695,
+25.927718
+]
+},
+"NDM_TLAHUALILO_DUR": {
+"name": "Tlahualilo, Dgo.",
+"p": [
+-103.443,
+26.106
+]
+},
+"NDM_LECHERIA_MEX": {
+"name": "Lecheria, Mex.",
+"p": [
+-99.185203,
+19.611852
+]
+},
+"NDM_EL_REY_MEX": {
+"name": "El Rey, Mex.",
+"p": [
+-98.901753,
+19.85942
+]
+},
+"NDM_TEPA_HID": {
+"name": "Tepa, Hgo.",
+"p": [
+-98.693064,
+19.905931
+]
+},
+"NDM_VENTOQUIPA_HID": {
+"name": "Ventoquipa, Hgo.",
+"p": [
+-98.336743,
+20.0328
+]
+},
+"NDM_BERISTAIN_PUE": {
+"name": "Beristain, Pue.",
+"p": [
+-98.131809,
+20.093154
+]
+},
+"NDM_TULANCINGO_HID": {
+"name": "Tulancingo, Hgo.",
+"p": [
+-98.371981,
+20.08673
+]
+},
+"NDM_HONEY_PUE": {
+"name": "Honey, Pue.",
+"p": [
+-98.210902,
+20.237614
+]
+},
+"NDM_APULCO_HID": {
+"name": "Apulco, Hgo.",
+"p": [
+-98.34822,
+20.285362
+]
+},
+"NDM_SAN_LORENZO_HID": {
+"name": "San Lorenzo, Hgo.",
+"p": [
+-98.551367,
+19.659362
+]
+},
+"NDM_SAN_AGUSTIN_HID": {
+"name": "San Agustin, Hgo.",
+"p": [
+-98.720844,
+19.866957
+]
+},
+"NDM_PACHUCA_HID": {
+"name": "Pachuca, Hgo.",
+"p": [
+-98.739463,
+20.120393
+]
+},
+"NDM_PIEDRAS_NEGRAS_VER": {
+"name": "Piedras Negras, Ver.",
+"p": [
+-96.17553,
+18.76055
+]
+},
+"NDM_TIERRA_BLANCA_VER": {
+"name": "Tierra Blanca, Ver.",
+"p": [
+-96.361466,
+18.446588
+]
+},
+"NDM_TRES_VALLES_VER": {
+"name": "Tres Valles, Ver.",
+"p": [
+-96.121671,
+18.230489
+]
+},
+"NDM_RODRIGUEZ_CLARA_VER": {
+"name": "Rodriguez Clara, Ver.",
+"p": [
+-95.402778,
+17.991746
+]
+},
+"NDM_JUCHITAN_OAX": {
+"name": "Juchitan, Oax.",
+"p": [
+-95.009625,
+16.435392
+]
+},
+"NDM_UNION_HIDALGO_OAX": {
+"name": "Union Hidalgo, Oax.",
+"p": [
+-94.830096,
+16.469252
+]
+},
+"NDM_ARRIAGA_CHP": {
+"name": "Arriaga, Chis.",
+"p": [
+-93.900394,
+16.235589
+]
+},
+"NDM_TONALA_CHP": {
+"name": "Tonala, Chis.",
+"p": [
+-93.757882,
+16.086156
+]
+},
+"NDM_MAPASTEPEC_CHP": {
+"name": "Mapastepec, Chis.",
+"p": [
+-92.900324,
+15.432882
+]
+},
+"NDM_ACAPETAHUA_CHP": {
+"name": "Acapetahua, Chis.",
+"p": [
+-92.691023,
+15.280044
+]
+},
+"NDM_TAPACHULA_CHP": {
+"name": "Tapachula, Chis.",
+"p": [
+-92.26638,
+14.897012
+]
+},
+"NDM_SUCHIATE_CHP": {
+"name": "Suchiate, Chis.",
+"p": [
+-92.150263,
+14.676925
+]
+},
+"NDM_CORDOBA_VER": {
+"name": "Cordoba, Ver.",
+"p": [
+-96.930011,
+18.881148
+]
+},
+"NDM_OMEALCA_VER": {
+"name": "Omealca, Ver.",
+"p": [
+-96.801379,
+18.736142
+]
+},
+"NDM_ACATLAN_OAX": {
+"name": "Acatlan, Oax.",
+"p": [
+-96.60339,
+18.534041
+]
+},
+"NDM_PIEDRAS_NEGRAS_COA": {
+"name": "Piedras Negras, Coah.",
+"p": [
+-100.52687,
+28.682413
+]
+},
+"NDM_ALLENDE_COA": {
+"name": "Allende, Coah.",
+"p": [
+-100.840461,
+28.346665
+]
+},
+"NDM_SABINAS_COA": {
+"name": "Sabinas, Coah.",
+"p": [
+-101.112878,
+27.849713
+]
+},
+"NDM_BARROTERAN_COA": {
+"name": "Barroteran, Coah.",
+"p": [
+-101.294363,
+27.692232
+]
+},
+"NDM_MONCLOVA_COA": {
+"name": "Monclova, Coah.",
+"p": [
+-101.45054,
+26.933403
+]
+},
+"NDM_REATA_COA": {
+"name": "Reata, Coah.",
+"p": [
+-101.071325,
+26.134173
+]
+},
+"NDM_RAMOS_ARIZPE_COA": {
+"name": "Ramos Arizpe, Coah.",
+"p": [
+-100.952376,
+25.543286
+]
+},
+"NDM_SAN_CARLOS_COA": {
+"name": "San Carlos, Coah.",
+"p": [
+-100.886035,
+28.98972
+]
+},
+"NDM_NADADORES_COA": {
+"name": "Nadadores, Coah.",
+"p": [
+-101.599826,
+27.016104
+]
+},
+"NDM_BOQUILLAS_COA": {
+"name": "Boquillas, Coah.",
+"p": [
+-101.896712,
+27.000088
+]
+},
+"NDM_CUATRO_CIENEGAS_COA": {
+"name": "Cuatro Cienegas, Coah.",
+"p": [
+-102.060308,
+26.975002
+]
+},
+"NDM_ZACATOSA_COA": {
+"name": "Zacatosa, Coah.",
+"p": [
+-102.724146,
+27.034178
+]
+},
+"NDM_EL_ORO_COA": {
+"name": "El Oro, Coah.",
+"p": [
+-103.530495,
+27.250872
+]
+},
+"NDM_LAS_ESPERANZAS_COA": {
+"name": "Las Esperanzas, Coah.",
+"p": [
+-101.352745,
+27.736656
+]
+},
+"NDM_PALAU_COA": {
+"name": "Palau, Coah.",
+"p": [
+-101.423441,
+27.892073
+]
+},
+"NDM_MUZQUIZ_COA": {
+"name": "Muzquiz, Coah.",
+"p": [
+-101.506284,
+27.890279
+]
+},
+"NDM_ORIENTAL_PUE": {
+"name": "Oriental, Pue.",
+"p": [
+-97.618851,
+19.390388
+]
+},
+"NDM_PEROTE_VER": {
+"name": "Perote, Ver.",
+"p": [
+-97.240114,
+19.584049
+]
+},
+"NDM_JALAPA_VER": {
+"name": "Jalapa, Ver.",
+"p": [
+-96.910993,
+19.52178
+]
+},
+"NDM_EL_CARRIZAL_VER": {
+"name": "El Carrizal, Ver.",
+"p": [
+-96.634299,
+19.364954
+]
+},
+"NDM_CARDEL_VER": {
+"name": "Cardel, Ver.",
+"p": [
+-96.376709,
+19.369431
+]
+},
+"NDM_PEDRICENA_DUR": {
+"name": "Pedricena, Dgo.",
+"p": [
+-103.790386,
+25.11633
+]
+},
+"NDM_IGNACIO_ALLENDE_DUR": {
+"name": "Ignacio Allende, Dgo.",
+"p": [
+-104.000396,
+24.478888
+]
+},
+"NDM_DURANGO_DUR": {
+"name": "Durango, Dgo.",
+"p": [
+-104.657322,
+24.037675
+]
+},
+"NDM_GUATIMAPE_DUR": {
+"name": "Guatimape, Dgo.",
+"p": [
+-104.93906,
+24.783531
+]
+},
+"NDM_SANTIAGO_PAPASQUIARO_DUR": {
+"name": "Santiago Papasquiaro, Dgo.",
+"p": [
+-105.417589,
+25.043532
+]
+},
+"NDM_TEPEHUANES_DUR": {
+"name": "Tepehuanes, Dgo.",
+"p": [
+-105.719283,
+25.348102
+]
+},
+"NDM_LA_SOLEDAD_HID": {
+"name": "La Soledad, Hgo.",
+"p": [
+-98.748733,
+20.029004
+]
+},
+"NDM_PUEBLA_PUE": {
+"name": "Puebla, Pue.",
+"p": [
+-98.207172,
+19.050856
+]
+},
+"NDM_ROSENDO_MARQUEZ_PUE": {
+"name": "Rosendo Marquez, Pue.",
+"p": [
+-97.831538,
+18.90986
+]
+},
+"NDM_TEHUACAN_PUE": {
+"name": "Tehuacan, Pue.",
+"p": [
+-97.400603,
+18.455688
+]
+},
+"NDM_IGNACIO_MEJIA_OAX": {
+"name": "Ignacio Mejia, Oax.",
+"p": [
+-97.115424,
+18.098101
+]
+},
+"NDM_TOMELLIN_OAX": {
+"name": "Tomellin, Oax.",
+"p": [
+-96.959538,
+17.759794
+]
+},
+"NDM_PARIAN_OAX": {
+"name": "Parian, Oax.",
+"p": [
+-97.01111,
+17.427242
+]
+},
+"NDM_TELIXTLAHUACA_OAX": {
+"name": "Telixtlahuaca, Oax.",
+"p": [
+-96.902592,
+17.29665
+]
+},
+"NDM_ETLA_OAX": {
+"name": "Etla, Oax.",
+"p": [
+-96.804881,
+17.207335
+]
+},
+"NDM_OAXACA_OAX": {
+"name": "Oaxaca, Oax.",
+"p": [
+-96.730807,
+17.056854
+]
+},
+"NDM_MEXICO_CITY_SAN_LAZARO_STATION_DIF": {
+"name": "Mexico City (San Lazaro Station), D.F.",
+"p": [
+-99.12201,
+19.432299
+]
+},
+"NDM_TEXCOCO_MEX": {
+"name": "Texcoco, Mex.",
+"p": [
+-98.878282,
+19.512712
+]
+},
+"NDM_SAN_MARTIN_PUE": {
+"name": "San Martin, Pue.",
+"p": [
+-98.438938,
+19.282992
+]
+},
+"NDM_GRAJALES_PUE": {
+"name": "Grajales, Pue.",
+"p": [
+-97.801835,
+19.224627
+]
+},
+"NDM_TEZIUTLAN_PUE": {
+"name": "Teziutlan, Pue.",
+"p": [
+-97.365256,
+19.804168
+]
+},
+"NDM_LOS_REYES_MEX": {
+"name": "Los Reyes, Mex.",
+"p": [
+-98.958482,
+19.345285
+]
+},
+"NDM_TENANGO_MEX": {
+"name": "Tenango, Mex.",
+"p": [
+-98.86283,
+19.153963
+]
+},
+"NDM_AMECAMECA_MEX": {
+"name": "Amecameca, Mex.",
+"p": [
+-98.770928,
+19.129764
+]
+},
+"NDM_OZUMBA_MEX": {
+"name": "Ozumba, Mex.",
+"p": [
+-98.797791,
+19.0333
+]
+},
+"NDM_CUAUTLIXCO_MOR": {
+"name": "Cuautlixco, Mor.",
+"p": [
+-98.946252,
+18.838927
+]
+},
+"NDM_CUAUTLA_MOR": {
+"name": "Cuautla, Mor.",
+"p": [
+-98.953705,
+18.816343
+]
+},
+"NDM_YAUTEPEC_MOR": {
+"name": "Yautepec, Mor.",
+"p": [
+-99.06519,
+18.88963
+]
+},
+"NDM_TLALTIZAPAN_MOR": {
+"name": "Tlaltizapan, Mor.",
+"p": [
+-99.116829,
+18.688433
+]
+},
+"NDM_JOJUTLA_MOR": {
+"name": "Jojutla, Mor.",
+"p": [
+-99.17512,
+18.61839
+]
+},
+"NDM_LOS_ARCOS_PUE": {
+"name": "Los Arcos, Pue.",
+"p": [
+-98.262104,
+19.08076
+]
+},
+"NDM_CHOLULA_PUE": {
+"name": "Cholula, Pue.",
+"p": [
+-98.306174,
+19.05669
+]
+},
+"NDM_ATLIXCO_PUE": {
+"name": "Atlixco, Pue.",
+"p": [
+-98.432533,
+18.905826
+]
+},
+"NDM_MATAMOROS_PUE": {
+"name": "Matamoros, Pue.",
+"p": [
+-98.470658,
+18.604909
+]
+},
+"NDM_ATENCINGO_PUE": {
+"name": "Atencingo, Pue.",
+"p": [
+-98.604779,
+18.515508
+]
+},
+"NDM_PASTOR_MOR": {
+"name": "Pastor, Mor.",
+"p": [
+-98.821121,
+18.633164
+]
+},
+"NDM_TLANCUALPICAN_PUE": {
+"name": "Tlancualpican, Pue.",
+"p": [
+-98.695365,
+18.430688
+]
+},
+"NDM_CANADA_PUE": {
+"name": "Canada, Pue.",
+"p": [
+-97.420077,
+18.737479
+]
+},
+"NDM_ESPERANZA_PUE": {
+"name": "Esperanza, Pue.",
+"p": [
+-97.372251,
+18.86129
+]
+},
+"NDM_TLACOLULA_OAX": {
+"name": "Tlacolula, Oax.",
+"p": [
+-96.48045,
+16.94973
+]
+},
+"NDM_OCOTLAN_OAX": {
+"name": "Ocotlan, Oax.",
+"p": [
+-96.674765,
+16.787484
+]
+},
+"NDM_TAVICHE_OAX": {
+"name": "Taviche, Oax.",
+"p": [
+-96.59281,
+16.720358
+]
+},
+"NDM_CADENA_DUR": {
+"name": "Cadena, Dgo.",
+"p": [
+-103.571786,
+25.759666
+]
+},
+"NDM_DINAMITA_DUR": {
+"name": "Dinamita, Dgo.",
+"p": [
+-103.656481,
+25.71907
+]
+},
+"NDM_EMPALME_TAMOS_VER": {
+"name": "Empalme Tamos, Ver.",
+"p": [
+-97.946955,
+22.210243
+]
+},
+"NDM_CEBADILLA_VER": {
+"name": "Cebadilla, Ver.",
+"p": [
+-98.031068,
+21.873295
+]
+},
+"NDM_MAGOSAL_VER": {
+"name": "Magosal, Ver.",
+"p": [
+-97.97848,
+21.568407
+]
+},
+"NDM_RIO_GRANDE_ZAC": {
+"name": "Rio Grande, Zac.",
+"p": [
+-103.03325,
+23.82156
+]
+},
+"NDM_FRIO_ZAC": {
+"name": "Frio, Zac.",
+"p": [
+-103.517828,
+23.630763
+]
+},
+"NDM_LA_PARADA_ZAC": {
+"name": "La Parada, Zac.",
+"p": [
+-103.603616,
+23.539596
+]
+},
+"NDM_POANAS_DUR": {
+"name": "Poanas, Dgo.",
+"p": [
+-104.119635,
+23.901477
+]
+},
+"NDM_EMPALME_DISTRITO_SOMBRERETE_ZAC": {
+"name": "Empalme Distrito Sombrerete, Zac.",
+"p": [
+-103.552185,
+23.624396
+]
+},
+"NDM_SOMBRERETE_ZAC": {
+"name": "Sombrerete, Zac.",
+"p": [
+-103.626332,
+23.639968
+]
+},
+"NDM_CUATOTOLAPAN_VER": {
+"name": "Cuatotolapan, Ver.",
+"p": [
+-95.297911,
+18.149166
+]
+},
+"NDM_TILAPAM_VER": {
+"name": "Tilapam, Ver.",
+"p": [
+-95.322704,
+18.355387
+]
+},
+"NDM_SAN_ANDRES_TUXTLA_VER": {
+"name": "San Andres Tuxtla, Ver.",
+"p": [
+-95.221709,
+18.447977
+]
+},
+"NDM_CHICALOTE_AGU": {
+"name": "Chicalote, Ags.",
+"p": [
+-102.255897,
+22.004812
+]
+},
+"NDM_SALINAS_SLP": {
+"name": "Salinas, S.L.P.",
+"p": [
+-101.727655,
+22.613888
+]
+},
+"NDM_SAN_CRISTOBAL_MEX": {
+"name": "San Cristobal, Mex.",
+"p": [
+-99.026669,
+19.58272
+]
+},
+"NDM_TEPEXPAN_MEX": {
+"name": "Tepexpan, Mex.",
+"p": [
+-98.92585,
+19.612309
+]
+},
+"NDM_TEOTIHUACAN_MEX": {
+"name": "Teotihuacan, Mex.",
+"p": [
+-98.843987,
+19.672313
+]
+},
+"NDM_OTUMBA_MEX": {
+"name": "Otumba, Mex.",
+"p": [
+-98.749123,
+19.710774
+]
+},
+"NDM_LA_PALMA_MEX": {
+"name": "La Palma, Mex.",
+"p": [
+-98.726824,
+19.744722
+]
+},
+"NDM_OMETUSCO_MEX": {
+"name": "Ometusco, Mex.",
+"p": [
+-98.682807,
+19.768784
+]
+},
+"NDM_IROLO_HID": {
+"name": "Irolo, Hgo.",
+"p": [
+-98.593711,
+19.730437
+]
+},
+"NDM_APAM_HID": {
+"name": "Apam, Hgo.",
+"p": [
+-98.444762,
+19.701832
+]
+},
+"NDM_SOLTEPEC_TLA": {
+"name": "Soltepec, Tlax.",
+"p": [
+-98.310239,
+19.574281
+]
+},
+"NDM_GUADALUPE_TLA": {
+"name": "Guadalupe, Tlax.",
+"p": [
+-98.232803,
+19.500692
+]
+},
+"NDM_MUNOZ_TLA": {
+"name": "Munoz, Tlax.",
+"p": [
+-98.207865,
+19.477801
+]
+},
+"NDM_APIZACO_TLA": {
+"name": "Apizaco, Tlax.",
+"p": [
+-98.133847,
+19.418037
+]
+},
+"NDM_HUAMANTLA_TLA": {
+"name": "Huamantla, Tlax.",
+"p": [
+-97.920373,
+19.321599
+]
+},
+"NDM_SAN_MARCOS_PUE": {
+"name": "San Marcos, Pue.",
+"p": [
+-97.79826,
+19.22526
+]
+},
+"NDM_RINCONADA_PUE": {
+"name": "Rinconada, Pue.",
+"p": [
+-97.672877,
+19.101513
+]
+},
+"NDM_SAN_ANDRES_PUE": {
+"name": "San Andres, Pue.",
+"p": [
+-97.537432,
+18.990735
+]
+},
+"NDM_BOCA_DEL_MONTE_PUE": {
+"name": "Boca del Monte, Pue.",
+"p": [
+-97.325926,
+18.827677
+]
+},
+"NDM_ALTA_LUZ_VER": {
+"name": "Alta Luz, Ver.",
+"p": [
+-97.279148,
+18.831766
+]
+},
+"NDM_MALTRATA_VER": {
+"name": "Maltrata, Ver.",
+"p": [
+-97.267879,
+18.813199
+]
+},
+"NDM_NOGALES_VER": {
+"name": "Nogales, Ver.",
+"p": [
+-97.165103,
+18.813411
+]
+},
+"NDM_ORIZABA_VER": {
+"name": "Orizaba, Ver.",
+"p": [
+-97.108429,
+18.838256
+]
+},
+"NDM_FORTIN_VER": {
+"name": "Fortin, Ver.",
+"p": [
+-96.998437,
+18.901881
+]
+},
+"NDM_PENUELA_VER": {
+"name": "Penuela, Ver.",
+"p": [
+-96.89617,
+18.87279
+]
+},
+"NDM_PARAJE_NUEVO_VER": {
+"name": "Paraje Nuevo, Ver.",
+"p": [
+-96.862417,
+18.876364
+]
+},
+"NDM_ATOYAC_VER": {
+"name": "Atoyac, Ver.",
+"p": [
+-96.774599,
+18.911356
+]
+},
+"NDM_PASO_DEL_MACHO_VER": {
+"name": "Paso del Macho, Ver.",
+"p": [
+-96.719645,
+18.970752
+]
+},
+"NDM_CAMARON_VER": {
+"name": "Camaron, Ver.",
+"p": [
+-96.611567,
+19.022957
+]
+},
+"NDM_SOLEDAD_VER": {
+"name": "Soledad, Ver.",
+"p": [
+-96.421747,
+19.043645
+]
+},
+"NDM_PURGA_VER": {
+"name": "Purga, Ver.",
+"p": [
+-96.345661,
+19.086596
+]
+},
+"NDM_TEJERIA_VER": {
+"name": "Tejeria, Ver.",
+"p": [
+-96.260871,
+19.166399
+]
+},
+"NDM_SAN_MANUEL_TLA": {
+"name": "San Manuel, Tlax.",
+"p": [
+-98.131933,
+19.365448
+]
+},
+"NDM_SANTA_CRUZ_TLA": {
+"name": "Santa Cruz, Tlax.",
+"p": [
+-98.158682,
+19.351543
+]
+},
+"NDM_SANTA_ANA_TLA": {
+"name": "Santa Ana, Tlax.",
+"p": [
+-98.193394,
+19.30527
+]
+},
+"NDM_ZACATELCO_TLA": {
+"name": "Zacatelco, Tlax.",
+"p": [
+-98.214775,
+19.208312
+]
+},
+"NDM_PANZACOLA_PUE": {
+"name": "Panzacola, Pue.",
+"p": [
+-98.221603,
+19.155972
+]
+},
+"NDM_SAN_LUIS_TLA": {
+"name": "San Luis, Tlax.",
+"p": [
+-98.170669,
+19.554165
+]
+},
+"NDM_ASERRADERO_PUE": {
+"name": "Aserradero, Pue.",
+"p": [
+-98.106375,
+19.68595
+]
+},
+"NDM_ATLAMAXAC_PUE": {
+"name": "Atlamaxac, Pue.",
+"p": [
+-98.047982,
+19.805409
+]
+},
+"NDM_CHIGNAHUAPAN_PUE": {
+"name": "Chignahuapan, Pue.",
+"p": [
+-98.03171,
+19.83866
+]
+},
+"NDM_MARTINEZ_ANDRADE_PUE": {
+"name": "Martinez Andrade, Pue.",
+"p": [
+-97.793378,
+19.144152
+]
+},
+"NDM_ACATZINGO_PUE": {
+"name": "Acatzingo, Pue.",
+"p": [
+-97.78363,
+18.98196
+]
+},
+"NDM_IXCAQUIXTLA_PUE": {
+"name": "Ixcaquixtla, Pue.",
+"p": [
+-97.821,
+18.456
+]
+},
+"NDM_VENTA_DE_CRUZ_HID": {
+"name": "Venta de Cruz, Hgo.",
+"p": [
+-98.691172,
+19.847545
+]
+},
+"NDM_ZEMPOALA_HID": {
+"name": "Zempoala, Hgo.",
+"p": [
+-98.666,
+19.91587
+]
+},
+"NDM_SAN_JOSE_HID": {
+"name": "San Jose, Hgo.",
+"p": [
+-98.748176,
+20.027436
+]
+},
+"NDM_SAN_ANTONIO_VER": {
+"name": "San Antonio, Ver.",
+"p": [
+-96.940304,
+18.900487
+]
+},
+"NDM_MONTE_BLANCO_VER": {
+"name": "Monte Blanco, Ver.",
+"p": [
+-96.984727,
+18.983884
+]
+},
+"NDM_TOMATLAN_VER": {
+"name": "Tomatlan, Ver.",
+"p": [
+-97.00986,
+19.03102
+]
+},
+"NDM_COSCOMATEPEC_VER": {
+"name": "Coscomatepec, Ver.",
+"p": [
+-97.04685,
+19.07275
+]
+},
+"NDM_MENDEZ_CHH": {
+"name": "Mendez, Chih.",
+"p": [
+-106.52767,
+31.586598
+]
+},
+"NDM_SAPELLO_CHH": {
+"name": "Sapello, Chih.",
+"p": [
+-106.627022,
+31.473749
+]
+},
+"NDM_MEZQUITE_CHH": {
+"name": "Mezquite, Chih.",
+"p": [
+-106.725175,
+31.413599
+]
+},
+"NDM_MEDANOS_CHH": {
+"name": "Medanos, Chih.",
+"p": [
+-106.903054,
+31.352354
+]
+},
+"NDM_CONEJOS_CHH": {
+"name": "Conejos, Chih.",
+"p": [
+-107.109349,
+31.289239
+]
+},
+"NDM_BARREAL_CHH": {
+"name": "Barreal, Chih.",
+"p": [
+-107.158945,
+31.274591
+]
+},
+"NDM_SAN_BLAS_CHH": {
+"name": "San Blas, Chih.",
+"p": [
+-107.291364,
+31.25392
+]
+},
+"NDM_GUZMAN_CHH": {
+"name": "Guzman, Chih.",
+"p": [
+-107.446549,
+31.223525
+]
+},
+"NDM_URRUTIA_CHH": {
+"name": "Urrutia, Chih.",
+"p": [
+-107.486491,
+31.100238
+]
+},
+"NDM_SABINAL_CHH": {
+"name": "Sabinal, Chih.",
+"p": [
+-107.492147,
+30.950233
+]
+},
+"NDM_SANTA_SOFIA_CHH": {
+"name": "Santa Sofia, Chih.",
+"p": [
+-107.526121,
+30.781444
+]
+},
+"NDM_SAN_PEDRO_CHH": {
+"name": "San Pedro, Chih.",
+"p": [
+-107.62837,
+30.706219
+]
+},
+"NDM_SUMMIT_CHH": {
+"name": "Summit, Chih.",
+"p": [
+-107.671521,
+30.696859
+]
+},
+"NDM_CORRALITOS_CHH": {
+"name": "Corralitos, Chih.",
+"p": [
+-107.88966,
+30.606095
+]
+},
+"NDM_EMBARCADERO_CHH": {
+"name": "Embarcadero, Chih.",
+"p": [
+-107.909907,
+30.476134
+]
+},
+"NDM_COLONIA_DUBLAN_CHH": {
+"name": "Colonia Dublan, Chih.",
+"p": [
+-107.913408,
+30.44142
+]
+},
+"NDM_NUEVA_CASAS_GRANDES_CHH": {
+"name": "Nueva Casas Grandes, Chih.",
+"p": [
+-107.912665,
+30.413738
+]
+},
+"NDM_DON_LUIS_CHH": {
+"name": "Don Luis, Chih.",
+"p": [
+-107.936082,
+30.329151
+]
+},
+"NDM_ANCHONDO_CHH": {
+"name": "Anchondo, Chih.",
+"p": [
+-107.953994,
+30.27477
+]
+},
+"NDM_MATA_ORTIZ_CHH": {
+"name": "Mata Ortiz, Chih.",
+"p": [
+-108.01174,
+30.185861
+]
+},
+"NDM_RUCIO_CHH": {
+"name": "Rucio, Chih.",
+"p": [
+-108.048224,
+30.068891
+]
+},
+"NDM_CUEVITAS_CHH": {
+"name": "Cuevitas, Chih.",
+"p": [
+-107.994975,
+29.961362
+]
+},
+"NDM_RIBA_CHH": {
+"name": "Riba, Chih.",
+"p": [
+-107.995437,
+29.898721
+]
+},
+"NDM_AGUAJE_CHH": {
+"name": "Aguaje, Chih.",
+"p": [
+-108.064002,
+29.82498
+]
+},
+"NDM_CABALLO_CHH": {
+"name": "Caballo, Chih.",
+"p": [
+-108.110029,
+29.758603
+]
+},
+"NDM_CUMBRE_CHH": {
+"name": "Cumbre, Chih.",
+"p": [
+-108.108132,
+29.694941
+]
+},
+"NDM_CHICO_CHH": {
+"name": "Chico, Chih.",
+"p": [
+-108.122028,
+29.642949
+]
+},
+"NDM_DRAKE_CHH": {
+"name": "Drake, Chih.",
+"p": [
+-108.040076,
+29.611334
+]
+},
+"NDM_OJO_CHH": {
+"name": "Ojo, Chih.",
+"p": [
+-107.980481,
+29.531949
+]
+},
+"NDM_BABICORA_CHH": {
+"name": "Babicora, Chih.",
+"p": [
+-108.020211,
+29.499438
+]
+},
+"NDM_CONCHA_CHH": {
+"name": "Concha, Chih.",
+"p": [
+-108.059243,
+29.427911
+]
+},
+"NDM_CEBADILLA_CHH": {
+"name": "Cebadilla, Chih.",
+"p": [
+-108.142062,
+29.321793
+]
+},
+"NDM_MADERA_CHH": {
+"name": "Madera, Chih.",
+"p": [
+-108.138409,
+29.192819
+]
+},
+"NDM_LAS_VARAS_CHH": {
+"name": "Las Varas, Chih.",
+"p": [
+-107.982117,
+29.1455
+]
+},
+"NDM_RINCON_CHH": {
+"name": "Rincon, Chih.",
+"p": [
+-107.879642,
+29.081669
+]
+},
+"NDM_YEPOMERA_CHH": {
+"name": "Yepomera, Chih.",
+"p": [
+-107.864559,
+29.051709
+]
+},
+"NDM_TEMOSACHIC_CHH": {
+"name": "Temosachic, Chih.",
+"p": [
+-107.827579,
+28.962556
+]
+},
+"NDM_LOMA_CHH": {
+"name": "Loma, Chih.",
+"p": [
+-107.786613,
+28.90199
+]
+},
+"NDM_MATACHIC_CHH": {
+"name": "Matachic, Chih.",
+"p": [
+-107.754539,
+28.846832
+]
+},
+"NDM_TEJOLOCACHIC_CHH": {
+"name": "Tejolocachic, Chih.",
+"p": [
+-107.696534,
+28.761606
+]
+},
+"NDM_SANTO_TOMAS_CHH": {
+"name": "Santo Tomas, Chih.",
+"p": [
+-107.572266,
+28.678273
+]
+},
+"NDM_CASA_BLANCA_CHH": {
+"name": "Casa Blanca, Chih.",
+"p": [
+-107.51891,
+28.654223
+]
+},
+"NDM_SAN_ISIDRO_CHH": {
+"name": "San Isidro, Chih.",
+"p": [
+-107.44279,
+28.575051
+]
+},
+"NDM_BASUCHIL_CHH": {
+"name": "Basuchil, Chih.",
+"p": [
+-107.40182,
+28.523287
+]
+},
+"NDM_SAENZ_CHH": {
+"name": "Saenz, Chih.",
+"p": [
+-107.355193,
+28.498595
+]
+},
+"KCMO_LA_JUNTA_CH": {
+"name": "La Junta, Chih.",
+"p": [
+-107.326254,
+28.476585
+]
+},
+"NDM_ROSARIO_CHH": {
+"name": "Rosario, Chih.",
+"p": [
+-107.209461,
+28.453596
+]
+},
+"NDM_PARAMO_CHH": {
+"name": "Paramo, Chih.",
+"p": [
+-107.183807,
+28.452915
+]
+},
+"NDM_PEDERNALES_CHH": {
+"name": "Pedernales, Chih.",
+"p": [
+-107.103596,
+28.41643
+]
+},
+"NDM_MAL_PASO_CHH": {
+"name": "Mal Paso, Chih.",
+"p": [
+-107.053758,
+28.40384
+]
+},
+"NDM_CASA_COLORADA_CHH": {
+"name": "Casa Colorada, Chih.",
+"p": [
+-107.018769,
+28.396184
+]
+},
+"NDM_PAMPAS_CHH": {
+"name": "Pampas, Chih.",
+"p": [
+-106.941977,
+28.398757
+]
+},
+"NDM_CUAUHTEMOC_CHH": {
+"name": "Cuauhtemoc, Chih.",
+"p": [
+-106.866562,
+28.410947
+]
+},
+"NDM_LLANO_CHH": {
+"name": "Llano, Chih.",
+"p": [
+-106.751206,
+28.474876
+]
+},
+"NDM_LAGUNA_CHH": {
+"name": "Laguna, Chih.",
+"p": [
+-106.701917,
+28.493771
+]
+},
+"NDM_BUSTILLOS_CHH": {
+"name": "Bustillos, Chih.",
+"p": [
+-106.628676,
+28.492659
+]
+},
+"NDM_MESA_CHH": {
+"name": "Mesa, Chih.",
+"p": [
+-106.573763,
+28.491753
+]
+},
+"NDM_ALDANA_CHH": {
+"name": "Aldana, Chih.",
+"p": [
+-106.551265,
+28.516914
+]
+},
+"NDM_SAN_ANDRES_CHH": {
+"name": "San Andres, Chih.",
+"p": [
+-106.509095,
+28.535527
+]
+},
+"NDM_CHAVARRIA_CHH": {
+"name": "Chavarria, Chih.",
+"p": [
+-106.463782,
+28.469409
+]
+},
+"NDM_LA_BAEZA_CHH": {
+"name": "La Baeza, Chih.",
+"p": [
+-106.396887,
+28.378562
+]
+},
+"NDM_SANTA_ISABEL_CHH": {
+"name": "Santa Isabel, Chih.",
+"p": [
+-106.368569,
+28.349145
+]
+},
+"NDM_PALOMAS_CHH": {
+"name": "Palomas, Chih.",
+"p": [
+-106.240515,
+28.374222
+]
+},
+"NDM_SALAS_CHH": {
+"name": "Salas, Chih.",
+"p": [
+-106.189226,
+28.438289
+]
+},
+"NDM_FRESNO_CHH": {
+"name": "Fresno, Chih.",
+"p": [
+-106.162436,
+28.544524
+]
+},
+"NDM_CHIHUAHUA_NORTH_WESTERN_CHH": {
+"name": "Chihuahua (North-Western), Chih.",
+"p": [
+-106.069521,
+28.619054
+]
+},
+"NDM_LA_INDIA_CHH": {
+"name": "La India, Chih.",
+"p": [
+-104.232164,
+26.782032
+]
+},
+"NDM_MERCURIO_CHH": {
+"name": "Mercurio, Chih.",
+"p": [
+-104.148108,
+26.851245
+]
+},
+"NDM_MARIPOSA_CHH": {
+"name": "Mariposa, Chih.",
+"p": [
+-104.094841,
+26.867316
+]
+},
+"NDM_LA_MORITA_CHH": {
+"name": "La Morita, Chih.",
+"p": [
+-104.05448,
+26.87228
+]
+},
+"NDM_LA_GLORIA_CHH": {
+"name": "La Gloria, Chih.",
+"p": [
+-103.984213,
+26.880897
+]
+},
+"NDM_CARRILLO_CHH": {
+"name": "Carrillo, Chih.",
+"p": [
+-103.924405,
+26.888206
+]
+},
+"NDM_GUIMBALETE_COA": {
+"name": "Guimbalete, Coah.",
+"p": [
+-103.74026,
+27.011139
+]
+},
+"NDM_ESTANQUE_COA": {
+"name": "Estanque, Coah.",
+"p": [
+-103.568805,
+27.094617
+]
+},
+"NDM_RINCON_COA": {
+"name": "Rincon, Coah.",
+"p": [
+-103.502054,
+27.199516
+]
+},
+"NDM_EL_PUERTO_COA": {
+"name": "El Puerto, Coah.",
+"p": [
+-103.52131,
+27.240504
+]
+},
+"NDM_ATRAVESADA_COA": {
+"name": "Atravesada, Coah.",
+"p": [
+-103.58361,
+27.268389
+]
+},
+"NDM_SIERRA_MOJADA_COA": {
+"name": "Sierra Mojada, Coah.",
+"p": [
+-103.668467,
+27.290264
+]
+},
+"NDM_LA_BOQUILLA_CHH": {
+"name": "La Boquilla, Chih.",
+"p": [
+-105.412,
+27.544
+]
+},
+"NDM_AVALOS_ZAC": {
+"name": "Avalos, Zac.",
+"p": [
+-101.397646,
+24.741259
+]
+},
+"NDM_CONCEPCION_ZAC": {
+"name": "Concepcion, Zac.",
+"p": [
+-101.418896,
+24.613487
+]
+},
+"NDM_SAN_PEDRO_ZAC": {
+"name": "San Pedro, Zac.",
+"p": [
+-101.617373,
+24.818763
+]
+},
+"NDM_MINATITLAN_VER": {
+"name": "Minatitlan, Ver.",
+"p": [
+-94.530311,
+17.990716
+]
+}
+}
+}

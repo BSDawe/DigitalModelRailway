@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 50 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=32 dir=down days="daily" kind=passenger
+#train col=c1 num=31 dir=up days="daily" kind=passenger
+#train col=c2 num=6 dir=down days="daily" kind=passenger
+#train col=c3 num=5 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Puebla, Pue.|NDM_PUEBLA_PUE",1,E,3.00p,1.30p,8.45a,7.00p
+34.2,"Grajales, Pue.|NDM_GRAJALES_PUE",0,E,4.46p,11.50a,10.34a,5.14p
+50.3,"Oriental, Pue.|NDM_ORIENTAL_PUE",1,E,ar 5.30p / lv 5.50p,ar 10.43a / lv 11.03a,11.20a,4.27p
+106.2,"Teziutlan, Pue.|NDM_TEZIUTLAN_PUE",1,E,8.55p,7.20a,,

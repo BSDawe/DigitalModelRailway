@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 42 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=291 dir=down days="daily" kind=passenger
+#train col=c1 num=292 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Jimenez, Chih.|NDM_JIMENEZ_CHH",1,E,6.20a,7.35p
+55.9,"Parral, Chih.|NDM_PARRAL_CHH",1,E,9.35a,5.07p
+67.1,"Adrian, Chih.|NDM_ADRIAN_CHH",1,E,ar 10.15a / lv 11.15a,ar 3.00p / lv 4.05p
+96.3,"Rosario, Dgo.|NDM_ROSARIO_DUR",1,E,12.45p,1.25p

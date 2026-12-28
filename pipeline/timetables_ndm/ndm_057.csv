@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=504 dir=down days="daily" kind=mixed
+#train col=c1 num=506 dir=down days="daily" kind=mixed
+#train col=c2 num=503 dir=up days="daily" kind=mixed
+#train col=c3 num=505 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Hipolito, Coah.|NDM_HIPOLITO_COA",1,E,2.05a,3.50p,2.45a,1.40p
+40.4,"Paredon, Coah.|NDM_PAREDON_COA",1,E,ar 4.00a / lv 4.35a,ar 5.45p / lv 6.20p,ar 12.12a / lv 12.37a,ar 10.46a / lv 11.23a
+96.3,"Monterrey, N.L.|NDM_MONTERREY_NLE",1,E,7.30a,9.15p,9.30p,7.45a

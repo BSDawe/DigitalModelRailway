@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=252 dir=down days="daily" kind=passenger
+#train col=c1 num=251 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Coatzacoalcos, Ver.|NDM_COATZACOALCOS_VER",1,E,7.00a,6.45p
+15.2,"Hibueras, Ver.|NDM_HIBUERAS_VER",1,E,8.08a,5.31p
+50.3,"Juile, Ver.|NDM_JUILE_VER",0,E,10.12a,3.22p
+74.8,"Jesus Carranza, Ver.|NDM_JESUS_CARRANZA_VER",1,E,ar 11.20a / lv 11.50a,ar 1.42p / lv 2.10p
+122.8,"Matias Romero, Oax.|NDM_MATIAS_ROMERO_OAX",1,E,ar 2.30p / lv 3.00p,ar 10.30a / lv 11.00a
+155.3,"Ixtepec, Oax.|NDM_IXTEPEC_OAX",1,E,ar 4.50p / lv 5.20p,ar 8.15a / lv 8.45a
+185.0,"Salina Cruz, Oax.|NDM_SALINA_CRUZ_OAX",1,E,6.50p,7.00a

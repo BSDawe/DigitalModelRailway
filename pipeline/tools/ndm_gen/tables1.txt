@@ -126,10 +126,10 @@ km
 km
 0 Acambaro;29 Salvatierra;71 Celaya (Nacional);80 San Juan de la Vega;86 Empalme Escobedo
 > t10n
-36-e D p: @Acambaro 7.50 8.29 9.40 10.20 10.30
+36 D p: @Acambaro 7.50 8.29 9.40 10.20 10.30
 38 D a: @Acambaro 10.15 11.22 12.27 1.27 1.40
 > t10s up
-35-e D a: @Acambaro 6.15 5.34 4.29 3.39 3.30
+35 D a: @Acambaro 6.15 5.34 4.29 3.39 3.30
 37 D p: @Acambaro 6.05 5.19 3.55 2.55 2.40
 = T11 San Luis Potosi - Tampico (February 1948)
 # San Luis Potosi - Mexico is Nos. 1, 2, 3 and 4 of Table 1.
@@ -187,7 +187,7 @@ km
 > t13w_b
 42-m D p: @Maravatio 2.00 3.34 3.48
 > t13e_b up
-41-n D a: @Maravatio 10.25 8.52 8.42
+41-m D a: @Maravatio 10.25 8.52 8.42
 = T13c Angangueo - Zitacuaro (September 1947); narrow gauge
 km
 0 Angangueo;4 La Junta (Angangueo);47 Zitacuaro

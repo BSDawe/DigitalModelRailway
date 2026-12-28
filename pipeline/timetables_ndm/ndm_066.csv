@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 66 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t14e_1x num= dir=down days="daily" kind=passenger
+#train col=t14e_2x num= dir=down days="daily" kind=passenger
+#train col=t14e_3x num= dir=down days="daily" kind=passenger
+#train col=t14e_4x num= dir=down days="daily" kind=passenger
+#train col=t14w_1x num= dir=up days="daily" kind=passenger
+#train col=t14w_2x num= dir=up days="daily" kind=passenger
+#train col=t14w_3x num= dir=up days="daily" kind=passenger
+#train col=t14w_4x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,t14e_1x,t14e_2x,t14e_3x,t14e_4x,t14w_1x,t14w_2x,t14w_3x,t14w_4x
+0.0,"Veracruz, Ver.|NDM_VERACRUZ_VER",1,E,7.55a,10.20a,2.00p,8.00p,8.45a,1.45p,5.40p,6.45p
+44.0,"Alvarado, Ver.|NDM_ALVARADO_VER",1,E,9.45a,1.00p,3.45p,9.45p,7.00a,12.00p,3.05p,5.00p

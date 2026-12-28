@@ -1,0 +1,2124 @@
+{
+"_pt": {
+"Nuevo Laredo": [
+-99.51619,
+27.497461
+],
+"Villaldama": [
+-100.428629,
+26.475902
+],
+"Monterrey": [
+-100.322057,
+25.722285
+],
+"Saltillo": [
+-101.015651,
+25.419635
+],
+"Vanegas": [
+-100.953314,
+23.864057
+],
+"San Luis Potosi": [
+-100.968489,
+22.153791
+],
+"San Felipe": [
+-101.215,
+21.48
+],
+"Rio Laja": [
+-100.92,
+21.213
+],
+"San Miguel Allende": [
+-100.769158,
+20.912454
+],
+"Empalme Escobedo": [
+-100.748933,
+20.669728
+],
+"Mariscala": [
+-100.558152,
+20.569204
+],
+"Queretaro": [
+-100.3816,
+20.5997
+],
+"Huichapan": [
+-99.644182,
+20.350665
+],
+"Mexico": [
+-99.153772,
+19.440408
+],
+"Matehuala": [
+-100.64334,
+23.64824
+],
+"Cedral": [
+-100.72527,
+23.82099
+],
+"Pozos": [
+-100.4936,
+21.224
+],
+"San Luis de la Paz": [
+-100.51485,
+21.29845
+],
+"Matamoros": [
+-97.50417,
+25.87972
+],
+"Aldamas": [
+-99.199413,
+26.022705
+],
+"El Paso": [
+-106.494617,
+31.758012
+],
+"Ciudad Juarez": [
+-106.471648,
+31.719328
+],
+"Moctezuma": [
+-106.426496,
+30.171661
+],
+"Chihuahua": [
+-106.065,
+28.645
+],
+"Meoqui": [
+-105.47236,
+28.264434
+],
+"Santa Rosalia": [
+-105.17,
+27.683
+],
+"Jimenez": [
+-104.894923,
+27.124284
+],
+"Escalon": [
+-104.332724,
+26.739801
+],
+"Bermejillo": [
+-103.619289,
+25.878827
+],
+"Gomez Palacio": [
+-103.502235,
+25.584728
+],
+"Torreon": [
+-103.45,
+25.533
+],
+"Jimulco": [
+-103.354007,
+25.117973
+],
+"Camacho": [
+-102.382207,
+24.428129
+],
+"Felipe Pescador": [
+-102.743189,
+23.567186
+],
+"Zacatecas": [
+-102.583508,
+22.76614
+],
+"Rincon de Romos": [
+-102.277585,
+22.218445
+],
+"Aguascalientes": [
+-102.277377,
+21.841016
+],
+"Lagos": [
+-101.93311,
+21.35875
+],
+"Leon": [
+-101.684607,
+21.091402
+],
+"Silao": [
+-101.421122,
+20.911802
+],
+"Irapuato": [
+-101.342613,
+20.68332
+],
+"Salamanca": [
+-101.184235,
+20.569916
+],
+"Celaya": [
+-100.803005,
+20.533183
+],
+"San Juan del Rio": [
+-99.99637,
+20.38897
+],
+"Tula": [
+-99.315548,
+20.035393
+],
+"Linares": [
+-99.566644,
+24.868365
+],
+"Victoria": [
+-99.159931,
+23.74563
+],
+"Calles": [
+-98.753402,
+23.047174
+],
+"Tampico": [
+-97.858211,
+22.211985
+],
+"El Mante": [
+-98.97,
+22.742
+],
+"Guanajuato": [
+-101.256,
+21.017
+],
+"Chico": [
+-101.264858,
+20.623376
+],
+"Molino Sarabia": [
+-101.077562,
+20.528222
+],
+"Cortazar": [
+-100.940737,
+20.513323
+],
+"Crespo": [
+-100.868173,
+20.51835
+],
+"San Juan de la Vega": [
+-100.765477,
+20.628158
+],
+"Parral": [
+-105.669772,
+26.939747
+],
+"Adrian": [
+-105.75,
+26.829
+],
+"Rosario": [
+-105.64,
+26.5
+],
+"Santa Barbara": [
+-105.81961,
+26.80257
+],
+"Acambaro": [
+-100.721461,
+20.039691
+],
+"Salvatierra": [
+-100.883778,
+20.182831
+],
+"Celaya (Nacional)": [
+-100.79864,
+20.5329
+],
+"San Bartolo": [
+-100.044935,
+22.302716
+],
+"Cardenas": [
+-99.64418,
+21.998745
+],
+"Tamasopo": [
+-99.376492,
+21.929356
+],
+"Valles": [
+-99.028178,
+22.002385
+],
+"Las Palmas": [
+-98.870975,
+22.037177
+],
+"Tamuin": [
+-98.810725,
+22.080364
+],
+"Ebano": [
+-98.362848,
+22.230163
+],
+"Rio Verde": [
+-99.99,
+21.935
+],
+"Coatzacoalcos": [
+-94.4491,
+18.126614
+],
+"Hibueras": [
+-94.617895,
+18.040644
+],
+"Juile": [
+-94.988523,
+17.742947
+],
+"Jesus Carranza": [
+-95.02637,
+17.43526
+],
+"Matias Romero": [
+-95.039,
+16.88
+],
+"Ixtepec": [
+-95.10375,
+16.56052
+],
+"Salina Cruz": [
+-95.19424,
+16.17535
+],
+"Salazar": [
+-99.383369,
+19.306719
+],
+"Toluca": [
+-99.638403,
+19.291942
+],
+"Flor de Maria": [
+-99.905644,
+19.72099
+],
+"Tultenango": [
+-100.082131,
+19.844875
+],
+"Agua Buena": [
+-100.21699,
+19.910178
+],
+"Maravatio": [
+-100.432936,
+19.889452
+],
+"Morelia": [
+-101.224268,
+19.692236
+],
+"Patzcuaro": [
+-101.617424,
+19.534894
+],
+"Ajuno": [
+-101.757992,
+19.459409
+],
+"Caltzontzin": [
+-102.004432,
+19.423076
+],
+"Uruapan": [
+-102.052451,
+19.409718
+],
+"El Oro": [
+-100.13081,
+19.80272
+],
+"La Junta (Angangueo)": [
+-100.33,
+19.62
+],
+"Angangueo": [
+-100.3,
+19.611
+],
+"Zitacuaro": [
+-100.35,
+19.433
+],
+"Ziracuaretiro": [
+-101.907266,
+19.40462
+],
+"Nuevo Urecho": [
+-101.86806,
+19.16607
+],
+"Apatzingan": [
+-102.35704,
+19.08864
+],
+"Veracruz": [
+-96.144807,
+19.197722
+],
+"Alvarado": [
+-95.76181,
+18.77143
+],
+"Penjamo": [
+-101.681261,
+20.403064
+],
+"La Piedad": [
+-101.979422,
+20.370242
+],
+"Yurecuaro": [
+-102.274036,
+20.333119
+],
+"La Barca": [
+-102.528629,
+20.315019
+],
+"Ocotlan": [
+-102.756251,
+20.361065
+],
+"La Capilla": [
+-103.191857,
+20.444864
+],
+"Guadalajara": [
+-103.352322,
+20.655897
+],
+"Zacoalco": [
+-103.582493,
+20.235279
+],
+"Sayula": [
+-103.591798,
+19.899085
+],
+"Ciudad Guzman": [
+-103.464,
+19.704
+],
+"Tuxpan": [
+-103.381951,
+19.57003
+],
+"Colima": [
+-103.72611,
+19.228952
+],
+"Cuyutlan": [
+-104.054131,
+18.91371
+],
+"Manzanillo": [
+-104.314427,
+19.045906
+],
+"Villachuato": [
+-101.641467,
+20.154924
+],
+"Panindicuaro": [
+-101.765597,
+19.979733
+],
+"Zacapu": [
+-101.777941,
+19.820345
+],
+"Zamora": [
+-102.28634,
+19.98404
+],
+"Tinguindin": [
+-102.48163,
+19.73892
+],
+"Los Reyes": [
+-102.47333,
+19.58854
+],
+"Atotonilco": [
+-102.51,
+20.55
+],
+"Orendain": [
+-103.636113,
+20.734291
+],
+"La Vega": [
+-103.85899,
+20.58352
+],
+"Ameca": [
+-104.0461,
+20.54783
+],
+"San Marcos": [
+-103.99513,
+20.71459
+],
+"Cuernavaca": [
+-99.23075,
+18.9261
+],
+"Puente de Ixtla": [
+-99.321394,
+18.626598
+],
+"Iguala": [
+-99.5413,
+18.34536
+],
+"Balsas": [
+-99.76,
+18.04
+],
+"Gregorio Garcia": [
+-103.355992,
+25.73875
+],
+"San Pedro": [
+-102.98385,
+25.75602
+],
+"Madero": [
+-102.218706,
+25.719486
+],
+"Hipolito": [
+-101.414105,
+25.69619
+],
+"Paredon": [
+-100.948223,
+25.954497
+],
+"General Cepeda": [
+-101.47571,
+25.37767
+],
+"Parras": [
+-102.17808,
+25.44185
+],
+"Matamoros (Coah.)": [
+-103.2283,
+25.5283
+],
+"Tlahualilo": [
+-103.443,
+26.106
+],
+"Lecheria": [
+-99.185215,
+19.611821
+],
+"El Rey": [
+-98.902146,
+19.859324
+],
+"Tepa": [
+-98.693007,
+19.906169
+],
+"Ventoquipa": [
+-98.33778,
+20.03361
+],
+"Beristain": [
+-98.1329,
+20.09426
+],
+"Tulancingo": [
+-98.36288,
+20.08355
+],
+"Apulco": [
+-98.35,
+20.29
+],
+"San Lorenzo": [
+-98.5514,
+19.6594
+],
+"San Agustin": [
+-98.720844,
+19.866957
+],
+"Pachuca": [
+-98.74092,
+20.122233
+],
+"Piedras Negras (Ver.)": [
+-96.175659,
+18.760062
+],
+"Tierra Blanca": [
+-96.35912,
+18.44771
+],
+"Tres Valles": [
+-96.121593,
+18.230419
+],
+"Rodriguez Clara": [
+-95.403269,
+17.991922
+],
+"Union Hidalgo": [
+-94.82952,
+16.4723
+],
+"Arriaga": [
+-93.89972,
+16.23557
+],
+"Tonala": [
+-93.7546,
+16.09007
+],
+"Mapastepec": [
+-92.90039,
+15.43358
+],
+"Acapetahua": [
+-92.68947,
+15.28195
+],
+"Tapachula": [
+-92.25891,
+14.90541
+],
+"Suchiate": [
+-92.15,
+14.68
+],
+"Cordoba": [
+-96.930007,
+18.881157
+],
+"Omealca": [
+-96.801543,
+18.736638
+],
+"Acatlan": [
+-96.603529,
+18.53406
+],
+"Piedras Negras": [
+-100.526995,
+28.682046
+],
+"Allende": [
+-100.846,
+28.345
+],
+"Sabinas": [
+-101.113076,
+27.849589
+],
+"Barroteran": [
+-101.294437,
+27.692111
+],
+"Monclova": [
+-101.4505,
+26.9334
+],
+"Ramos Arizpe": [
+-100.952296,
+25.543872
+],
+"San Carlos": [
+-100.89,
+28.99
+],
+"Nadadores": [
+-101.5942,
+27.02819
+],
+"Cuatro Cienegas": [
+-102.06386,
+26.98542
+],
+"El Oro (Coah.)": [
+-103.530495,
+27.250872
+],
+"Las Esperanzas": [
+-101.35245,
+27.74227
+],
+"Palau": [
+-101.42349,
+27.89243
+],
+"Muzquiz": [
+-101.515,
+27.878
+],
+"Oriental": [
+-97.6188,
+19.39032
+],
+"Perote": [
+-97.240213,
+19.583947
+],
+"Jalapa": [
+-96.91589,
+19.53124
+],
+"El Carrizal": [
+-96.634508,
+19.364987
+],
+"Cardel": [
+-96.37652,
+19.369412
+],
+"Pedricena": [
+-103.78847,
+25.11634
+],
+"Ignacio Allende": [
+-103.99799,
+24.47474
+],
+"Durango": [
+-104.662,
+24.037
+],
+"Santiago Papasquiaro": [
+-105.41917,
+25.04389
+],
+"Tepehuanes": [
+-105.72,
+25.348
+],
+"La Soledad": [
+-98.749163,
+20.028491
+],
+"Puebla": [
+-98.206978,
+19.050768
+],
+"Rosendo Marquez": [
+-97.831537,
+18.909862
+],
+"Tehuacan": [
+-97.400661,
+18.456342
+],
+"Ignacio Mejia": [
+-97.11463,
+18.09829
+],
+"Tomellin": [
+-96.96072,
+17.75937
+],
+"Telixtlahuaca": [
+-96.9,
+17.296
+],
+"Etla": [
+-96.8,
+17.207
+],
+"Oaxaca": [
+-96.72544,
+17.06025
+],
+"Mexico (San Lazaro)": [
+-99.122,
+19.4324
+],
+"Texcoco": [
+-98.878304,
+19.512477
+],
+"San Martin": [
+-98.438824,
+19.282719
+],
+"Grajales": [
+-97.80161,
+19.224592
+],
+"Teziutlan": [
+-97.365326,
+19.804614
+],
+"Los Reyes (Mex.)": [
+-98.957729,
+19.345508
+],
+"Tenango": [
+-98.862364,
+19.153851
+],
+"Amecameca": [
+-98.770985,
+19.129811
+],
+"Ozumba": [
+-98.797858,
+19.03361
+],
+"Cuautlixco": [
+-98.946388,
+18.83885
+],
+"Cuautla": [
+-98.953704,
+18.816342
+],
+"Yautepec": [
+-99.065599,
+18.889391
+],
+"Tlaltizapan": [
+-99.116788,
+18.688461
+],
+"Jojutla": [
+-99.175293,
+18.618238
+],
+"Los Arcos": [
+-98.26224,
+19.080786
+],
+"Cholula": [
+-98.30645,
+19.056491
+],
+"Atlixco": [
+-98.432285,
+18.906391
+],
+"Matamoros (Pue.)": [
+-98.470672,
+18.604461
+],
+"Atencingo": [
+-98.604912,
+18.515322
+],
+"Pastor": [
+-98.821668,
+18.633431
+],
+"Tlancualpican": [
+-98.695242,
+18.430683
+],
+"Canada": [
+-97.420053,
+18.737682
+],
+"Esperanza": [
+-97.371953,
+18.861191
+],
+"Tlacolula": [
+-96.47764,
+16.95525
+],
+"Ocotlan (Oax.)": [
+-96.67504,
+16.79183
+],
+"Taviche": [
+-96.59,
+16.72
+],
+"Cadena": [
+-103.57,
+25.76
+],
+"Dinamita": [
+-103.66,
+25.72
+],
+"Empalme Tamos": [
+-97.95,
+22.21
+],
+"Magosal": [
+-97.98,
+21.57
+],
+"Rio Grande": [
+-103.03408,
+23.82733
+],
+"Empalme Distrito Sombrerete": [
+-103.552185,
+23.624396
+],
+"Sombrerete": [
+-103.64134,
+23.63138
+],
+"San Andres Tuxtla": [
+-95.22,
+18.45
+],
+"Chicalote": [
+-102.255887,
+22.004834
+],
+"Salinas": [
+-101.727557,
+22.614014
+],
+"Tepexpan": [
+-98.926227,
+19.612193
+],
+"Ometusco": [
+-98.682804,
+19.768797
+],
+"Irolo": [
+-98.593709,
+19.730432
+],
+"Guadalupe (Tlax.)": [
+-98.232751,
+19.500674
+],
+"Munoz": [
+-98.207865,
+19.477801
+],
+"Apizaco": [
+-98.13435,
+19.41817
+],
+"Huamantla": [
+-97.920483,
+19.321768
+],
+"San Marcos (Pue.)": [
+-97.79826,
+19.22526
+],
+"Rinconada (Pue.)": [
+-97.672737,
+19.101341
+],
+"San Andres (Pue.)": [
+-97.537385,
+18.990635
+],
+"Boca del Monte": [
+-97.325854,
+18.827671
+],
+"Alta Luz": [
+-97.279108,
+18.831719
+],
+"Maltrata": [
+-97.267878,
+18.813245
+],
+"Nogales (Ver.)": [
+-97.164876,
+18.813647
+],
+"Orizaba": [
+-97.108126,
+18.838384
+],
+"Fortin": [
+-96.998471,
+18.901921
+],
+"Paraje Nuevo": [
+-96.862297,
+18.876376
+],
+"Atoyac": [
+-96.77865,
+18.91205
+],
+"Paso del Macho": [
+-96.719959,
+18.97059
+],
+"Camaron": [
+-96.611569,
+19.022968
+],
+"Soledad": [
+-96.421588,
+19.043623
+],
+"San Manuel": [
+-98.13227,
+19.365359
+],
+"Santa Cruz (Tlax.)": [
+-98.158701,
+19.351525
+],
+"Santa Ana (Tlax.)": [
+-98.193475,
+19.304971
+],
+"Zacatelco": [
+-98.214746,
+19.208468
+],
+"Panzacola": [
+-98.221573,
+19.156273
+],
+"Chignahuapan": [
+-98.03171,
+19.83866
+],
+"Acatzingo": [
+-97.78363,
+18.98196
+],
+"Ixcaquixtla": [
+-97.821,
+18.456
+],
+"Venta de Cruz": [
+-98.690983,
+19.847401
+],
+"Zempoala": [
+-98.666,
+19.91587
+],
+"Tomatlan": [
+-97.00986,
+19.03102
+],
+"Coscomatepec": [
+-97.04685,
+19.07275
+],
+"Mendez": [
+-106.527512,
+31.586788
+],
+"Sapello": [
+-106.627086,
+31.473708
+],
+"Medanos": [
+-106.903498,
+31.352181
+],
+"Conejos": [
+-107.108951,
+31.289357
+],
+"Sabinal": [
+-107.492128,
+30.949719
+],
+"San Pedro (Chih.)": [
+-107.62802,
+30.706585
+],
+"Summit (Chih.)": [
+-107.671592,
+30.696881
+],
+"Corralitos": [
+-107.889777,
+30.605791
+],
+"Embarcadero": [
+-107.909947,
+30.475969
+],
+"Colonia Dublan": [
+-107.91341,
+30.441318
+],
+"Nueva Casas Grandes": [
+-107.912666,
+30.413725
+],
+"Cumbre": [
+-108.10828,
+29.695181
+],
+"Chico (Chih.)": [
+-108.12172,
+29.64245
+],
+"Madera": [
+-108.138408,
+29.192817
+],
+"Las Varas": [
+-107.982317,
+29.146037
+],
+"Rincon (Chih.)": [
+-107.879364,
+29.081178
+],
+"Yepomera": [
+-107.864844,
+29.051364
+],
+"Temosachic": [
+-107.827572,
+28.962553
+],
+"Matachic": [
+-107.754317,
+28.846481
+],
+"Tejolocachic": [
+-107.696703,
+28.761775
+],
+"Santo Tomas": [
+-107.572528,
+28.678364
+],
+"Casa Blanca (Chih.)": [
+-107.518389,
+28.653913
+],
+"San Isidro": [
+-107.442714,
+28.574981
+],
+"Basuchil": [
+-107.401617,
+28.52305
+],
+"Saenz": [
+-107.355575,
+28.498881
+],
+"La Junta": [
+-107.326105,
+28.476635
+],
+"Rosario (Chih.)": [
+-107.208919,
+28.453586
+],
+"Paramo": [
+-107.184366,
+28.452946
+],
+"Pedernales": [
+-107.103968,
+28.416451
+],
+"Mal Paso": [
+-107.053722,
+28.403818
+],
+"Cuauhtemoc": [
+-106.866408,
+28.411032
+],
+"Bustillos": [
+-106.629209,
+28.492684
+],
+"Mesa": [
+-106.57441,
+28.491783
+],
+"Aldana": [
+-106.551594,
+28.517136
+],
+"San Andres (Chih.)": [
+-106.509036,
+28.535055
+],
+"Chavarria": [
+-106.463779,
+28.469389
+],
+"Santa Isabel": [
+-106.369032,
+28.348919
+],
+"Palomas": [
+-106.240544,
+28.374178
+],
+"Salas": [
+-106.189403,
+28.438016
+],
+"Fresno": [
+-106.162647,
+28.544268
+],
+"Chihuahua (Nor-Oeste)": [
+-106.070414,
+28.62256
+],
+"Sierra Mojada": [
+-103.668467,
+27.290264
+],
+"La Boquilla": [
+-105.412,
+27.544
+],
+"Avalos": [
+-101.397557,
+24.740783
+],
+"Concepcion": [
+-101.42,
+24.612
+],
+"San Pedro (Zac.)": [
+-101.617321,
+24.818493
+],
+"Minatitlan": [
+-94.52939,
+17.989317
+],
+"Honey": [
+-98.21,
+20.24
+]
+},
+"_gid": {
+"El Paso": "SP_EL_PASO_UNION_STATION_TX",
+"Guadalajara": "SP_GUADALAJARA_JAL",
+"Orendain": "SP_EMPALME_DE_ORENDAIN_JAL",
+"La Junta": "KCMO_LA_JUNTA_CH"
+},
+"_names": {
+"Mexico": "Mexico City (Buenavista Station)",
+"Mexico (San Lazaro)": "Mexico City (San Lazaro Station)",
+"Celaya (Nacional)": "Celaya (Nacional)",
+"Chihuahua (Nor-Oeste)": "Chihuahua (North-Western)",
+"La Junta (Angangueo)": "La Junta",
+"El Paso": "El Paso (Union Station)",
+"Guadalupe (Tlax.)": "Guadalupe",
+"San Marcos (Pue.)": "San Marcos",
+"El Oro (Coah.)": "El Oro",
+"San Andres (Chih.)": "San Andres",
+"Casa Blanca (Chih.)": "Casa Blanca",
+"San Blas (Chih.)": "San Blas",
+"Rosario (Chih.)": "Rosario",
+"San Jose (Hgo.)": "San Jose",
+"San Cristobal (Mex.)": "San Cristobal",
+"Summit (Chih.)": "Summit",
+"Rincon (Coah.)": "Rincon",
+"Rinconada (Pue.)": "Rinconada",
+"Cebadilla (Chih.)": "Cebadilla",
+"Los Reyes (Mex.)": "Los Reyes",
+"Santa Ana (Tlax.)": "Santa Ana",
+"San Andres (Pue.)": "San Andres",
+"Ocotlan (Oax.)": "Ocotlan",
+"Nogales (Ver.)": "Nogales",
+"Santa Cruz (Tlax.)": "Santa Cruz",
+"Rincon (Chih.)": "Rincon",
+"San Pedro (Zac.)": "San Pedro",
+"Piedras Negras (Ver.)": "Piedras Negras",
+"San Antonio (Ver.)": "San Antonio",
+"San Pedro (Chih.)": "San Pedro",
+"Chico (Chih.)": "Chico",
+"Matamoros (Coah.)": "Matamoros",
+"Matamoros (Pue.)": "Matamoros",
+"San Luis (Tlax.)": "San Luis"
+},
+"_st": {
+"El Rey": "MEX",
+"Perote": "VER",
+"Cortazar": "GUA",
+"Ozumba": "MEX",
+"Sayula": "JAL",
+"Tulancingo": "HID",
+"Fresno": "CHH",
+"Guadalupe (Tlax.)": "TLA",
+"San Luis de la Paz": "GUA",
+"San Marcos (Pue.)": "PUE",
+"Rosendo Marquez": "PUE",
+"El Oro (Coah.)": "COA",
+"Lecheria": "MEX",
+"Orendain": "JAL",
+"Ignacio Allende": "DUR",
+"Los Arcos": "PUE",
+"Coatzacoalcos": "VER",
+"Pedernales": "CHH",
+"Ciudad Guzman": "JAL",
+"San Andres Tuxtla": "VER",
+"Agua Buena": "MIC",
+"San Andres (Chih.)": "CHH",
+"Paso del Macho": "VER",
+"Barroteran": "COA",
+"Telixtlahuaca": "OAX",
+"Adrian": "CHH",
+"Casa Blanca (Chih.)": "CHH",
+"Tuxpan": "JAL",
+"Avalos": "ZAC",
+"Acatlan": "OAX",
+"Torreon": "COA",
+"Tenango": "MEX",
+"Rosario (Chih.)": "CHH",
+"Vanegas": "SLP",
+"Yurecuaro": "MIC",
+"Basuchil": "CHH",
+"Taviche": "OAX",
+"Venta de Cruz": "HID",
+"Manzanillo": "COL",
+"Tlaltizapan": "MOR",
+"Rio Laja": "GUA",
+"Nuevo Laredo": "TAM",
+"General Cepeda": "COA",
+"Monclova": "COA",
+"Empalme Escobedo": "GUA",
+"Ameca": "JAL",
+"Boca del Monte": "PUE",
+"Jimulco": "COA",
+"Ziracuaretiro": "MIC",
+"San Manuel": "TLA",
+"Tepehuanes": "DUR",
+"Escalon": "CHH",
+"Zempoala": "HID",
+"Ixtepec": "OAX",
+"Tapachula": "CHP",
+"Matias Romero": "OAX",
+"Tlahualilo": "DUR",
+"Salas": "CHH",
+"Ramos Arizpe": "COA",
+"Munoz": "TLA",
+"Acambaro": "GUA",
+"El Carrizal": "VER",
+"Cardel": "VER",
+"San Juan del Rio": "QUE",
+"Pastor": "MOR",
+"Parral": "CHH",
+"Huichapan": "HID",
+"Zacatecas": "ZAC",
+"Sabinal": "CHH",
+"Monterrey": "NLE",
+"Puente de Ixtla": "MOR",
+"Tula": "HID",
+"La Piedad": "GUA",
+"Villachuato": "MIC",
+"Cholula": "PUE",
+"Las Esperanzas": "COA",
+"Madera": "CHH",
+"La Capilla": "JAL",
+"Palomas": "CHH",
+"Alta Luz": "VER",
+"Toluca": "MEX",
+"Ignacio Mejia": "OAX",
+"Chihuahua (Nor-Oeste)": "CHH",
+"Etla": "OAX",
+"Gomez Palacio": "DUR",
+"Ebano": "SLP",
+"Santiago Papasquiaro": "DUR",
+"Rio Verde": "SLP",
+"Cuautlixco": "MOR",
+"Matehuala": "SLP",
+"Nadadores": "COA",
+"Summit (Chih.)": "CHH",
+"El Mante": "TAM",
+"Camaron": "VER",
+"Celaya": "GUA",
+"Calles": "TAM",
+"Chicalote": "AGU",
+"Honey": "PUE",
+"La Junta (Angangueo)": "MIC",
+"Atlixco": "PUE",
+"Iguala": "GRO",
+"Piedras Negras": "COA",
+"Flor de Maria": "MEX",
+"Zamora": "MIC",
+"Cadena": "DUR",
+"Cuyutlan": "COL",
+"Veracruz": "VER",
+"Santo Tomas": "CHH",
+"Chico": "GUA",
+"Beristain": "PUE",
+"La Junta": "CHH",
+"Hipolito": "COA",
+"Tultenango": "MEX",
+"Cumbre": "CHH",
+"Santa Isabel": "CHH",
+"Matamoros": "TAM",
+"Gregorio Garcia": "DUR",
+"Valles": "SLP",
+"Mariscala": "GUA",
+"Chihuahua": "CHH",
+"Guadalajara": "JAL",
+"Acapetahua": "CHP",
+"Felipe Pescador": "ZAC",
+"Texcoco": "MEX",
+"Salazar": "MEX",
+"El Oro": "MEX",
+"Santa Rosalia": "CHH",
+"Apulco": "HID",
+"Mapastepec": "CHP",
+"Oriental": "PUE",
+"Tejolocachic": "CHH",
+"Muzquiz": "COA",
+"Rinconada (Pue.)": "PUE",
+"Durango": "DUR",
+"Tlacolula": "OAX",
+"Cuautla": "MOR",
+"Meoqui": "CHH",
+"San Carlos": "COA",
+"Tepa": "HID",
+"Tomatlan": "VER",
+"Mesa": "CHH",
+"Leon": "GUA",
+"Tampico": "VER",
+"Tepexpan": "MEX",
+"Los Reyes (Mex.)": "MEX",
+"Apatzingan": "MIC",
+"Embarcadero": "CHH",
+"Tierra Blanca": "VER",
+"Apizaco": "TLA",
+"Omealca": "VER",
+"San Luis Potosi": "SLP",
+"Salvatierra": "GUA",
+"Suchiate": "CHP",
+"San Pedro": "COA",
+"Saltillo": "COA",
+"Sabinas": "COA",
+"Tehuacan": "PUE",
+"Aldamas": "NLE",
+"Jimenez": "CHH",
+"Jojutla": "MOR",
+"Fortin": "VER",
+"Ixcaquixtla": "PUE",
+"Matachic": "CHH",
+"Silao": "GUA",
+"Paredon": "COA",
+"Salamanca": "GUA",
+"Acatzingo": "PUE",
+"Santa Ana (Tlax.)": "TLA",
+"Saenz": "CHH",
+"Medanos": "CHH",
+"Ajuno": "MIC",
+"San Andres (Pue.)": "PUE",
+"Mexico": "DIF",
+"Irapuato": "GUA",
+"San Marcos": "JAL",
+"San Bartolo": "SLP",
+"Cuauhtemoc": "CHH",
+"Tonala": "CHP",
+"La Vega": "JAL",
+"Sapello": "CHH",
+"Esperanza": "PUE",
+"Villaldama": "NLE",
+"Ocotlan (Oax.)": "OAX",
+"Los Reyes": "MIC",
+"Bustillos": "CHH",
+"Madero": "COA",
+"La Soledad": "HID",
+"Chignahuapan": "PUE",
+"Atoyac": "VER",
+"Atotonilco": "JAL",
+"Rincon de Romos": "AGU",
+"Cuernavaca": "MOR",
+"Palau": "COA",
+"Pedricena": "DUR",
+"Magosal": "VER",
+"Chavarria": "CHH",
+"San Juan de la Vega": "GUA",
+"Allende": "COA",
+"Nueva Casas Grandes": "CHH",
+"Conejos": "CHH",
+"Tinguindin": "MIC",
+"Angangueo": "MIC",
+"Moctezuma": "CHH",
+"Maltrata": "VER",
+"Guanajuato": "GUA",
+"Yautepec": "MOR",
+"Tres Valles": "VER",
+"Juile": "VER",
+"San Isidro": "CHH",
+"Jesus Carranza": "VER",
+"Nogales (Ver.)": "VER",
+"Minatitlan": "VER",
+"Zitacuaro": "MIC",
+"Uruapan": "MIC",
+"Ocotlan": "JAL",
+"San Felipe": "GUA",
+"Colonia Dublan": "CHH",
+"Rodriguez Clara": "VER",
+"San Miguel Allende": "GUA",
+"Penjamo": "GUA",
+"La Barca": "JAL",
+"Paramo": "CHH",
+"San Lorenzo": "HID",
+"Salinas": "SLP",
+"Tamuin": "SLP",
+"Lagos": "JAL",
+"Grajales": "PUE",
+"Puebla": "PUE",
+"Hibueras": "VER",
+"Panindicuaro": "MIC",
+"Irolo": "HID",
+"Santa Cruz (Tlax.)": "TLA",
+"Rosario": "DUR",
+"Caltzontzin": "MIC",
+"Amecameca": "MEX",
+"El Paso": "TX",
+"Zacatelco": "TLA",
+"Rincon (Chih.)": "CHH",
+"Patzcuaro": "MIC",
+"Coscomatepec": "VER",
+"Las Varas": "CHH",
+"Tomellin": "OAX",
+"Zacapu": "MIC",
+"Oaxaca": "OAX",
+"Sierra Mojada": "COA",
+"Paraje Nuevo": "VER",
+"Cuatro Cienegas": "COA",
+"Morelia": "MIC",
+"Colima": "COL",
+"Temosachic": "CHH",
+"Queretaro": "QUE",
+"Molino Sarabia": "GUA",
+"Concepcion": "ZAC",
+"Cordoba": "VER",
+"Jalapa": "VER",
+"Mendez": "CHH",
+"Mexico (San Lazaro)": "DIF",
+"Aldana": "CHH",
+"Crespo": "GUA",
+"Aguascalientes": "AGU",
+"Las Palmas": "SLP",
+"Balsas": "GRO",
+"Tamasopo": "SLP",
+"Bermejillo": "DUR",
+"Yepomera": "CHH",
+"Teziutlan": "PUE",
+"Parras": "COA",
+"Linares": "NLE",
+"San Pedro (Zac.)": "ZAC",
+"Piedras Negras (Ver.)": "VER",
+"Soledad": "VER",
+"Canada": "PUE",
+"Empalme Tamos": "VER",
+"Panzacola": "PUE",
+"Salina Cruz": "OAX",
+"Atencingo": "PUE",
+"Huamantla": "TLA",
+"Rio Grande": "ZAC",
+"Orizaba": "VER",
+"Tlancualpican": "PUE",
+"Victoria": "TAM",
+"San Agustin": "HID",
+"Ventoquipa": "HID",
+"San Martin": "PUE",
+"La Boquilla": "CHH",
+"Celaya (Nacional)": "GUA",
+"Corralitos": "CHH",
+"Cardenas": "SLP",
+"Santa Barbara": "CHH",
+"Camacho": "ZAC",
+"Alvarado": "VER",
+"San Pedro (Chih.)": "CHH",
+"Union Hidalgo": "OAX",
+"Mal Paso": "CHH",
+"Chico (Chih.)": "CHH",
+"Empalme Distrito Sombrerete": "ZAC",
+"Maravatio": "MIC",
+"Sombrerete": "ZAC",
+"Arriaga": "CHP",
+"Cedral": "SLP",
+"Matamoros (Coah.)": "COA",
+"Nuevo Urecho": "MIC",
+"Zacoalco": "JAL",
+"Matamoros (Pue.)": "PUE",
+"Ciudad Juarez": "CHH",
+"Pozos": "GUA",
+"Pachuca": "HID",
+"Dinamita": "DUR",
+"Ometusco": "MEX"
+},
+"t01": {
+"tables": [
+"t01s",
+"t01n"
+],
+"states": "COA DIF GUA HID NLE QUE SLP TAM"
+},
+"t01_a": {
+"tables": [
+"t01s_a",
+"t01n_a"
+],
+"states": "SLP"
+},
+"t01_b": {
+"tables": [
+"t01s_b",
+"t01n_b"
+],
+"states": "GUA"
+},
+"t02": {
+"tables": [
+"t02s",
+"t02n"
+],
+"states": "NLE TAM"
+},
+"t03": {
+"tables": [
+"t03s",
+"t03n"
+],
+"states": "AGU CHH COA DIF DUR GUA HID JAL QUE TX ZAC",
+"nocity": 1
+},
+"t04": {
+"tables": [
+"t04s",
+"t04n"
+],
+"states": "NLE TAM VER"
+},
+"t04_a": {
+"tables": [
+"t04s_a",
+"t04n_a"
+],
+"states": "TAM"
+},
+"t05": {
+"tables": [
+"t05n",
+"t05s"
+],
+"states": "GUA JAL"
+},
+"t06": {
+"tables": [
+"t06e",
+"t06w"
+],
+"states": "GUA"
+},
+"t07": {
+"tables": [
+"t07e",
+"t07w"
+],
+"states": "GUA"
+},
+"t08": {
+"tables": [
+"t08w",
+"t08e"
+],
+"states": "GUA QUE"
+},
+"t09": {
+"tables": [
+"t09w",
+"t09e"
+],
+"states": "CHH DUR"
+},
+"t09_a": {
+"tables": [
+"t09w_a",
+"t09e_a"
+],
+"states": "CHH"
+},
+"t10": {
+"tables": [
+"t10n",
+"t10s"
+],
+"states": "GUA"
+},
+"t11": {
+"tables": [
+"t11e",
+"t11w"
+],
+"states": "SLP VER"
+},
+"t11_a": {
+"tables": [
+"t11e_a",
+"t11w_a"
+],
+"states": "SLP"
+},
+"t12": {
+"tables": [
+"t12s",
+"t12n"
+],
+"states": "OAX VER"
+},
+"t13": {
+"tables": [
+"t13w",
+"t13e"
+],
+"states": "DIF GUA MEX MIC"
+},
+"t13_a": {
+"tables": [
+"t13w_a",
+"t13e_a"
+],
+"states": "MEX"
+},
+"t13_b": {
+"tables": [
+"t13w_b",
+"t13e_b"
+],
+"states": "MIC"
+},
+"t13_c": {
+"tables": [
+"t13w_c",
+"t13e_c"
+],
+"states": "MIC"
+},
+"t13_d": {
+"tables": [
+"t13w_d",
+"t13e_d"
+],
+"states": "MIC"
+},
+"t14": {
+"tables": [
+"t14e",
+"t14w"
+],
+"states": "VER"
+},
+"t15": {
+"tables": [
+"t15w",
+"t15e"
+],
+"states": "COL DIF GUA HID JAL MIC QUE"
+},
+"t16": {
+"tables": [
+"t16s",
+"t16n"
+],
+"states": "GUA MIC"
+},
+"t17": {
+"tables": [
+"t17s",
+"t17n"
+],
+"states": "MIC"
+},
+"t18": {
+"tables": [
+"t18e",
+"t18w"
+],
+"states": "JAL"
+},
+"t19": {
+"tables": [
+"t19w",
+"t19e"
+],
+"states": "JAL"
+},
+"t20": {
+"tables": [
+"t20w",
+"t20e"
+],
+"states": "JAL"
+},
+"t21": {
+"tables": [
+"t21s",
+"t21n"
+],
+"states": "DIF GRO MOR"
+},
+"t22": {
+"tables": [
+"t22e",
+"t22w"
+],
+"states": "COA DUR NLE"
+},
+"t23": {
+"tables": [
+"t23w",
+"t23e"
+],
+"states": "COA"
+},
+"t24": {
+"tables": [
+"t24w",
+"t24e"
+],
+"states": "COA DUR"
+},
+"t25": {
+"tables": [
+"t25e",
+"t25w"
+],
+"states": "DIF HID MEX PUE"
+},
+"t25_a": {
+"tables": [
+"t25e_a",
+"t25w_a"
+],
+"states": "HID PUE"
+},
+"t25_b": {
+"tables": [
+"t25e_b",
+"t25w_b"
+],
+"states": "HID"
+},
+"t26": {
+"tables": [
+"t26w",
+"t26e"
+],
+"states": "HID"
+},
+"t27": {
+"tables": [
+"t27s",
+"t27n"
+],
+"states": "CHP OAX VER"
+},
+"t27_a": {
+"tables": [
+"t27s_a",
+"t27n_a"
+],
+"states": "OAX VER"
+},
+"t28": {
+"tables": [
+"t28s",
+"t28n"
+],
+"states": "COA"
+},
+"t29": {
+"tables": [
+"t29n",
+"t29s"
+],
+"states": "COA"
+},
+"t30": {
+"tables": [
+"t30w",
+"t30e"
+],
+"states": "COA"
+},
+"t31": {
+"tables": [
+"t31w",
+"t31e"
+],
+"states": "COA"
+},
+"t33": {
+"tables": [
+"t33e",
+"t33w"
+],
+"states": "DIF HID MEX PUE VER"
+},
+"t34": {
+"tables": [
+"t34w",
+"t34e"
+],
+"states": "COA DUR"
+},
+"t34_a": {
+"tables": [
+"t34w_a",
+"t34e_a"
+],
+"states": "DUR",
+"nocity": 1
+},
+"t35": {
+"tables": [
+"t35n",
+"t35s"
+],
+"states": "DIF HID MEX"
+},
+"t36": {
+"tables": [
+"t36s",
+"t36n"
+],
+"states": "OAX PUE"
+},
+"t37": {
+"tables": [
+"t37e",
+"t37w"
+],
+"states": "DIF HID MEX PUE"
+},
+"t37_a": {
+"tables": [
+"t37e_a",
+"t37w_a"
+],
+"states": "PUE"
+},
+"t37_b": {
+"tables": [
+"t37e_b",
+"t37w_b"
+],
+"states": "PUE"
+},
+"t38": {
+"tables": [
+"t38s",
+"t38n"
+],
+"states": "DIF MEX MOR"
+},
+"t39": {
+"tables": [
+"t39w",
+"t39e"
+],
+"states": "MOR PUE"
+},
+"t39_a": {
+"tables": [
+"t39w_a",
+"t39e_a"
+],
+"states": "PUE"
+},
+"t40": {
+"tables": [
+"t40n",
+"t40s"
+],
+"states": "PUE"
+},
+"t41": {
+"tables": [
+"t41e",
+"t41w"
+],
+"states": "OAX"
+},
+"t42": {
+"tables": [
+"t42s",
+"t42n"
+],
+"states": "OAX"
+},
+"t43": {
+"tables": [
+"t43w",
+"t43e"
+],
+"states": "DUR"
+},
+"t45": {
+"tables": [
+"t45s",
+"t45n"
+],
+"states": "VER"
+},
+"t46": {
+"tables": [
+"t46w",
+"t46e"
+],
+"states": "DUR ZAC",
+"nocity": 1
+},
+"t46_a": {
+"tables": [
+"t46w_a",
+"t46e_a"
+],
+"states": "ZAC"
+},
+"t47": {
+"tables": [
+"t47n",
+"t47s"
+],
+"states": "VER"
+},
+"t49": {
+"tables": [
+"t49e",
+"t49w"
+],
+"states": "AGU SLP"
+},
+"f01": {
+"tables": [
+"f01e",
+"f01w"
+],
+"states": "DIF HID MEX PUE TLA VER",
+"nocity": 1
+},
+"f02": {
+"tables": [
+"f02s",
+"f02n"
+],
+"states": "PUE TLA"
+},
+"f03": {
+"tables": [
+"f03n",
+"f03s"
+],
+"states": "PUE TLA"
+},
+"f04": {
+"tables": [
+"f04s",
+"f04n"
+],
+"states": "PUE"
+},
+"f05": {
+"tables": [
+"f05n",
+"f05s"
+],
+"states": "HID MEX"
+},
+"f06": {
+"tables": [
+"f06n",
+"f06s"
+],
+"states": "VER"
+},
+"m01": {
+"tables": [
+"m01s",
+"m01n"
+],
+"states": "CHH",
+"nocity": 1
+},
+"n01": {
+"tables": [
+"n01e",
+"n01w"
+],
+"states": "CHH COA",
+"nocity": 1
+},
+"c01": {
+"tables": [
+"c01e",
+"c01w"
+],
+"states": "CHH"
+},
+"z01": {
+"tables": [
+"z01s",
+"z01n"
+],
+"states": "COA ZAC"
+},
+"z02": {
+"tables": [
+"z02s",
+"z02n"
+],
+"states": "ZAC"
+},
+"a01": {
+"tables": [
+"a01e",
+"a01w"
+],
+"states": "VER"
+}
+}

@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 54 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=246 dir=down days="daily" kind=passenger
+#train col=t01s_a_1x num= dir=down days="daily" kind=passenger
+#train col=c2 num=138 dir=up days="daily" kind=passenger
+#train col=t01n_a_1x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,t01s_a_1x,c2,t01n_a_1x
+0.0,"Matehuala, S.L.P.|NDM_MATEHUALA_SLP",1,E,7.30a,2.00p,5.50p,10.50a
+14.0,"Cedral, S.L.P.|NDM_CEDRAL_SLP",0,E,8.05a,2.35p,5.10p,10.12a
+29.0,"Vanegas, S.L.P.|NDM_VANEGAS_SLP",1,E,8.45a,3.15p,4.30p,9.35a

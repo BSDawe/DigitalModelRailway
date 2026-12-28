@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="daily" kind=passenger
+#train col=c1 num=11 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Irapuato, Gto.|NDM_IRAPUATO_GUA",1,E,7.20a,4.20p
+6.2,"Chico, Gto.|NDM_CHICO_GUA",0,E,7.33a,4.04p
+13.1,"Salamanca, Gto.|NDM_SALAMANCA_GUA",1,E,8.03a,3.50p
+21.8,"Molino Sarabia, Gto.|NDM_MOLINO_SARABIA_GUA",0,E,8.23a,12.11p
+29.2,"Cortazar, Gto.|NDM_CORTAZAR_GUA",0,E,8.45a,11.49a
+33.5,"Crespo, Gto.|NDM_CRESPO_GUA",0,E,8.55a,11.36a
+38.5,"Celaya, Gto.|NDM_CELAYA_GUA",1,E,9.17a,11.25a
+41.6,"Santa Rita, Gto.|NDM_SANTA_RITA_GUA",0,E,9.27a,11.02a
+46.0,"San Juan de la Vega, Gto.|NDM_SAN_JUAN_DE_LA_VEGA_GUA",1,E,9.40a,10.51a
+48.5,"Soria, Gto.|NDM_SORIA_GUA",0,E,9.46a,10.44a
+49.7,"Empalme Escobedo, Gto.|NDM_EMPALME_ESCOBEDO_GUA",1,E,9.50a,10.40a

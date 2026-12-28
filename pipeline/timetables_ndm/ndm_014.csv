@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=403 dir=down days="daily" kind=passenger
+#train col=c1 num=405 dir=down days="daily" kind=passenger
+#train col=c2 num=404 dir=up days="daily" kind=passenger
+#train col=c3 num=406 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"San Luis Potosi, S.L.P.|NDM_SAN_LUIS_POTOSI_SLP",1,E,8.35a,10.30p,8.05a,8.40p
+81.4,"San Bartolo, S.L.P.|NDM_SAN_BARTOLO_SLP",1,E,11.35a,2.03a,4.43a,4.40p
+117.4,"Cardenas, S.L.P.|NDM_CARDENAS_SLP",0,E,ar 12.50p / lv 1.15p,ar 3.25a / lv 3.55a,ar 3.00a / lv 3.25a,ar 2.50p / lv 3.15p
+148.5,"Tamasopo, S.L.P.|NDM_TAMASOPO_SLP",0,E,ar 2.55p / lv 3.00p,ar 5.56a / lv 6.06a,ar 1.00a / lv 1.10a,ar 12.30p / lv 12.40p
+188.9,"Valles, S.L.P.|NDM_VALLES_SLP",1,E,4.43p,8.12a,11.00p,10.18a
+205.7,"Las Palmas, S.L.P.|NDM_LAS_PALMAS_SLP",0,E,5.35p,9.15a,10.06p,9.15a
+210.6,"Tamuin, S.L.P.|NDM_TAMUIN_SLP",0,E,5.58p,9.45a,9.44p,8.50a
+241.7,"Ebano, S.L.P.|NDM_EBANO_SLP",0,E,7.25p,11.15a,8.26p,7.28a
+275.9,"Tampico, Ver.|NDM_TAMPICO_VER",1,E,8.50p,1.00p,7.00p,5.45a

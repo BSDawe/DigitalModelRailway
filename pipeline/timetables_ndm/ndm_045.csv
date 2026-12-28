@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=275 dir=down days="daily" kind=passenger
+#train col=c1 num=276 dir=up days="daily" kind=passenger
+#train col=c2 num=73 dir=down days="daily" kind=passenger
+#train col=c3 num=74 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"San Lorenzo, Hgo.|NDM_SAN_LORENZO_HID",1,E,3.45p,3.15p,,
+23.6,"San Agustin, Hgo.|NDM_SAN_AGUSTIN_HID",1,E,5.44p,1.40p,,
+27.3,"Tepa, Hgo.|NDM_TEPA_HID",1,E,6.15p,1.15p,10.50a,10.20a
+43.5,"Pachuca, Hgo.|NDM_PACHUCA_HID",1,E,7.05p,11.55a,11.35a,9.35a

@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=202 dir=down days="daily" kind=passenger
+#train col=c1 num=201 dir=up days="daily" kind=passenger
+#train col=c2 num=216 dir=down days="daily" kind=passenger
+#train col=c3 num=215 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Veracruz, Ver.|NDM_VERACRUZ_VER",1,E,10.45a,5.25p,7.30p,10.20a
+32.9,"Piedras Negras, Ver.|NDM_PIEDRAS_NEGRAS_VER",0,E,12.19p,3.39p,9.23p,8.32a
+60.9,"Tierra Blanca, Ver.|NDM_TIERRA_BLANCA_VER",1,E,ar 1.35p / lv 2.05p,ar 1.30p / lv 2.00p,10.55p,7.00a
+86.4,"Tres Valles, Ver.|NDM_TRES_VALLES_VER",0,E,3.10p,12.30p,,
+150.4,"Rodriguez Clara, Ver.|NDM_RODRIGUEZ_CLARA_VER",1,E,ar 5.48p / lv 6.03p,ar 8.55a / lv 9.15a,,
+205.7,"Jesus Carranza, Ver.|NDM_JESUS_CARRANZA_VER",1,E,ar 8.30p / lv 9.00p,ar 5.35a / lv 6.15a,,
+253.7,"Matias Romero, Oax.|NDM_MATIAS_ROMERO_OAX",1,E,ar 11.30p / lv 11.50p,ar 2.35a / lv 2.55a,,
+286.2,"Ixtepec, Oax.|NDM_IXTEPEC_OAX",1,E,1.35a,12.50a,,

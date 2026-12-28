@@ -1,0 +1,107 @@
+# written by tools/ndm_gen/gen.py
+
+@table n01e N1 Escalon - Sierra Mojada, the Mexican Northern Railway (April 1948); mixed, Saturday only
+@cols M1-n
+@days Sat
+@start 7.00a
+@section A C
+0.0 | Escalon | 7.00
+7.5 | La India | 7.20
+14.9 | Mercurio | 7.43
+18.6 | Mariposa | -
+21.1 | La Morita | 8.00
+25.5 | La Gloria | -
+29.2 | Carrillo | 8.22
+43.5 | Guimbalete | 9.06
+55.9 | Estanque | 9.40
+64.6 | Rincon (Coah.) | 10.08
+67.7 | El Puerto | -
+68.7 | El Oro (Coah.) | 10.26
+72.1 | Atravesada | -
+77.7 | Sierra Mojada | 11.10
+
+@table n01w N1 Escalon - Sierra Mojada, the Mexican Northern Railway (April 1948); mixed, Saturday only
+@cols M2-n
+@days Sat
+@start 1.00p
+@section A C
+0.0 | Sierra Mojada | 1.00
+5.6 | Atravesada | -
+9.0 | El Oro (Coah.) | 1.30
+9.9 | El Puerto | -
+13.0 | Rincon (Coah.) | 1.42
+21.8 | Estanque | 2.10
+34.2 | Guimbalete | 2.50
+48.5 | Carrillo | 3.45
+52.2 | La Gloria | -
+56.5 | La Morita | 4.24
+59.0 | Mariposa | -
+62.8 | Mercurio | 4.54
+70.2 | La India | 5.20
+77.7 | Escalon | 5.45
+
+@table c01e C1 La Boquilla - Santa Rosalia, the Camargo & Western Railroad (April 1948)
+@cols c01e_1x
+@days daily
+@start 9.00a
+@section A C
+0.0 | La Boquilla | 9.00
+20.4 | Santa Rosalia | 10.30
+
+@table c01w C1 La Boquilla - Santa Rosalia, the Camargo & Western Railroad (April 1948)
+@cols c01w_1x
+@days daily
+@start 12.30p
+@section A C
+0.0 | Santa Rosalia | 12.30
+20.4 | La Boquilla | 2.00
+
+@table z01s Z1 Saltillo - Concepcion, the Coahuila & Zacatecas Railway (March 1948)
+@cols z01s_1x
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Saltillo | 7.00
+67.0 | Avalos | 10.48
+78.0 | Concepcion | 11.45
+
+@table z01n Z1 Saltillo - Concepcion, the Coahuila & Zacatecas Railway (March 1948)
+@cols z01n_1x
+@days exSun
+@start 1.00p
+@section A C
+0.0 | Concepcion | 1.00
+11.0 | Avalos | 1.50
+78.0 | Saltillo | 6.00
+
+@table z02s Z2 Avalos - San Pedro, San Pedro Branch of the Coahuila & Zacatecas (March 1948); Wednesday only
+@cols z02s_1x
+@days Wed
+@start 10.55a
+@section A C
+0.0 | Avalos | 10.55
+17.0 | San Pedro (Zac.) | 12.00
+
+@table z02n Z2 Avalos - San Pedro, San Pedro Branch of the Coahuila & Zacatecas (March 1948); Wednesday only
+@cols z02n_1x
+@days Wed
+@start 12.45p
+@section A C
+0.0 | San Pedro (Zac.) | 12.45
+17.0 | Avalos | 1.45
+
+@table a01e A1 Minatitlan - Hibueras, the Minatitlan al Carmen Railroad (March 1948)
+@cols a01e_1x a01e_2x
+@days daily daily
+@start 6.00a 3.40p
+@section A C
+0.0 | Minatitlan | 6.00 3.40
+6.8 | Hibueras | 6.30 4.10
+
+@table a01w A1 Minatitlan - Hibueras, the Minatitlan al Carmen Railroad (March 1948)
+@cols a01w_1x a01w_2x
+@days daily daily
+@start 7.25a 4.45p
+@section A C
+0.0 | Hibueras | 7.25 4.45
+6.8 | Minatitlan | 7.55 5.15

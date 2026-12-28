@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 59 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=259 dir=down days="daily" kind=passenger
+#train col=c1 num=260 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Tehuacan, Pue.|NDM_TEHUACAN_PUE",1,E,11.30a,4.25p
+21.1,"Canada, Pue.|NDM_CANADA_PUE",0,E,12.55p,3.05p
+31.7,"Esperanza, Pue.|NDM_ESPERANZA_PUE",1,E,1.30p,2.30p

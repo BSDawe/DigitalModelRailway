@@ -24,7 +24,9 @@ WAGO = (-76.6971, 40.0892)              # Wago Junction, Pa., where the line fro
 DELAIR, DELAIR_S = (-75.0619, 39.9778), (-75.0653, 39.9753)   # Delair, N.J.: the bridge line's east end, and where its south leg meets the Camden - Trenton line
 TURCOT = (-73.5925, 45.4718)           # CN Turcot yard (Claude's approximate point, 29 Nov 2026)
 COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the east end of the Cleveland electrification (Claude's approximate point, 11 Dec 2026)
-STRETCHES = [   # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
+STRETCHES = [
+    ('ndm_*', 'NDM_ESPERANZA_PUE', 'NDM_PASO_DEL_MACHO_VER'),       # the Mexican Railway's wires, 103 km (Brendan, 28 Dec 2026)
+      # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
     ('vgn_w', 'VGN_ROANOKE_VA', 'VGN_MULLENS_VA'),       # the Virginian, Roanoke - Mullens (Elmore Yard) (Brendan, 26 Dec 2026)
     ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
     ('oncn064m', 'CN_MONTREAL_CENTRAL', 'CN_MONTREAL_NORD'),

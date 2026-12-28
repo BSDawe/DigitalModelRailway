@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 74 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=z02s_1x num= dir=down days="Wed" kind=passenger
+#train col=z02n_1x num= dir=up days="Wed" kind=passenger
+mile,station,principal,tz,z02s_1x,z02n_1x
+0.0,"Avalos, Zac.|NDM_AVALOS_ZAC",1,E,11.55a,2.45p
+17.0,"San Pedro, Zac.|NDM_SAN_PEDRO_ZAC",1,E,1.00p,1.45p

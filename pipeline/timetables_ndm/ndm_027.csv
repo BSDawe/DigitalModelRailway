@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=311 dir=down days="daily" kind=passenger
+#train col=c1 num=312 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Irapuato, Gto.|NDM_IRAPUATO_GUA",1,E,6.00a,8.00p
+31.1,"Penjamo, Gto.|NDM_PENJAMO_GUA",1,E,ar 7.15a / lv 7.40a,ar 6.15p / lv 6.45p
+49.7,"Villachuato, Mich.|NDM_VILLACHUATO_MIC",0,E,8.39a,5.24p
+66.5,"Panindicuaro, Mich.|NDM_PANINDICUARO_MIC",0,E,9.37a,4.15p
+79.6,"Zacapu, Mich.|NDM_ZACAPU_MIC",1,E,10.41a,3.21p
+115.6,"Ajuno, Mich.|NDM_AJUNO_MIC",1,E,12.45p,1.30p

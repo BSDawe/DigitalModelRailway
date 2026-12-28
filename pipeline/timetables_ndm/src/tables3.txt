@@ -1,0 +1,347 @@
+# written by tools/ndm_gen/gen.py
+
+@table f01e F1 Mexico - Vera Cruz
+@cols 1-f 3-f 5-f 7-f
+@days daily daily daily daily
+@start 7.30a 4.01p 9.25p 7.35a
+@section A C
+0.0 | Mexico | 7.30 4.01 9.25 .
+14.0 | San Cristobal (Mex.) | f8.01 f4.32 - .
+21.0 | Tepexpan | 8.14 4.45 f10.09 .
+28.0 | Teotihuacan | 8.30 5.00 f10.23 .
+35.0 | Otumba | 8.45 5.13 f10.36 .
+38.0 | La Palma | 8.55 5.23 f10.46 .
+42.0 | Ometusco | 9.09 5.34 10.57 .
+48.0 | Irolo | 9.22 5.47 f11.09 .
+58.0 | Apam | 9.43 6.07 11.29 .
+70.0 | Soltepec | 10.03 6.27 - .
+77.0 | Guadalupe (Tlax.) | 10.21 f6.43 - .
+80.0 | Munoz | 10.30 6.51 f12.09 .
+87.0 | Apizaco ar | 10.41 7.02 12.20 .
+87.0 | Apizaco lv | 10.55 . 12.30 .
+103.0 | Huamantla | 11.34 . f1.06 .
+113.0 | San Marcos (Pue.) | 11.57 . 1.28 .
+125.0 | Rinconada (Pue.) | 12.18 . f1.47 .
+137.0 | San Andres (Pue.) | 12.45 . f2.13 .
+152.0 | Esperanza | 1.35 . 2.53 .
+155.0 | Boca del Monte | 1.46 . f3.03 .
+160.0 | Alta Luz | - . - .
+169.0 | Maltrata | 2.39 . f3.53 .
+177.0 | Nogales (Ver.) | 3.12 . f4.24 .
+182.0 | Orizaba ar | 3.26 . 4.37 .
+182.0 | Orizaba lv | 3.36 . 4.47 7.35
+193.0 | Fortin | 4.10 . f5.20 8.13
+198.0 | Cordoba | 4.32 . 5.42 8.37
+201.0 | Penuela | 4.41 . f5.50 8.47
+203.0 | Paraje Nuevo | 4.49 . f5.57 8.57
+210.0 | Atoyac | 5.10 . 6.16 9.30
+216.0 | Paso del Macho | 5.33 . 6.39 9.53
+224.0 | Camaron | 5.50 . f6.54 10.12
+238.0 | Soledad | 6.19 . 7.22 10.45
+245.0 | Purga | 6.34 . 7.36 11.02
+254.0 | Tejeria | f6.53 . f7.55 f11.25
+264.0 | Veracruz | 7.20 . 8.20 11.55
+
+@table f01w F1 Mexico - Vera Cruz
+@cols 2-f 4-f 6-f 8-f
+@days daily daily daily daily
+@start 6.50a 8.07a 8.30p 1.01p
+@section A C
+0.0 | Veracruz | 6.50 . 8.30 1.01
+10.0 | Tejeria | f7.16 . f8.54 f1.31
+19.0 | Purga | 7.36 . f9.13 1.58
+26.0 | Soledad | 7.51 . 9.28 2.24
+40.0 | Camaron | 8.24 . f10.01 3.08
+48.0 | Paso del Macho | 8.48 . 10.25 3.43
+54.0 | Atoyac | 9.06 . f10.43 4.05
+61.0 | Paraje Nuevo | 9.24 . f11.01 4.49
+63.0 | Penuela | 9.31 . f11.08 4.59
+66.0 | Cordoba | 9.49 . 11.29 5.19
+71.0 | Fortin | 10.04 . f11.44 5.38
+82.0 | Orizaba ar | 10.37 . 12.17 6.15
+82.0 | Orizaba lv | 10.47 . 12.27 .
+87.0 | Nogales (Ver.) | 11.00 . f12.40 .
+95.0 | Maltrata | 11.33 . f1.13 .
+104.0 | Alta Luz | - . - .
+109.0 | Boca del Monte | 12.29 . - .
+112.0 | Esperanza | 12.59 . 2.28 .
+127.0 | San Andres (Pue.) | 1.31 . f3.00 .
+139.0 | Rinconada (Pue.) | 1.55 . f3.24 .
+151.0 | San Marcos (Pue.) | 2.21 . 3.50 .
+161.0 | Huamantla | 2.46 . f4.15 .
+177.0 | Apizaco ar | 3.18 . 4.47 .
+177.0 | Apizaco lv | 3.30 8.07 5.01 .
+184.0 | Munoz | 3.48 8.22 f5.19 .
+187.0 | Guadalupe (Tlax.) | 3.55 8.28 - .
+194.0 | Soltepec | 4.16 8.45 - .
+206.0 | Apam | 4.40 9.06 6.11 .
+216.0 | Irolo | 4.58 9.22 f6.29 .
+222.0 | Ometusco | 5.15 9.37 6.45 .
+226.0 | La Palma | 5.23 9.44 f6.52 .
+229.0 | Otumba | 5.31 9.51 f7.00 .
+236.0 | Teotihuacan | 5.43 10.02 f7.12 .
+243.0 | Tepexpan | 5.58 10.16 f7.27 .
+250.0 | San Cristobal (Mex.) | f6.10 f10.28 - .
+264.0 | Mexico | 6.50 11.05 8.15 .
+
+@table f02s F2 Apizaco - Puebla
+@cols 3-f 51-f 53-f 55-f 57-f
+@days daily daily daily daily daily
+@start 7.07p 12.30a 5.01a 10.55a 3.40p
+@section A C
+0.0 | Apizaco | 7.07 12.30 5.01 10.55 3.40
+4.0 | San Manuel | f7.19 f12.44 f5.15 f11.09 f3.54
+7.0 | Santa Cruz (Tlax.) | f7.25 f12.50 f5.21 11.15 4.02
+11.0 | Santa Ana (Tlax.) | 7.34 f1.04 f5.35 11.29 4.19
+18.0 | Zacatelco | f7.48 f1.24 f5.55 11.49 4.42
+22.0 | Panzacola | f7.56 f1.35 f6.05 12.00 4.55
+29.0 | Puebla | 8.10 1.55 6.25 12.20 5.15
+
+@table f02n F2 Apizaco - Puebla
+@cols 4-f 52-f 54-f 56-f 58-f
+@days daily daily daily daily daily
+@start 6.55a 2.55a 8.25a 1.20p 10.25p
+@section A C
+0.0 | Puebla | 6.55 2.55 8.25 1.20 10.25
+7.0 | Panzacola | f7.10 f3.15 8.45 1.40 f10.45
+11.0 | Zacatelco | f7.19 f3.28 8.58 1.53 f10.58
+18.0 | Santa Ana (Tlax.) | 7.35 f3.52 9.29 2.17 f11.22
+22.0 | Santa Cruz (Tlax.) | f7.43 f4.03 9.42 2.28 f11.33
+25.0 | San Manuel | f7.49 f4.10 f9.50 f2.35 f11.40
+29.0 | Apizaco | 8.02 4.25 10.05 2.50 11.55
+
+@table f03n F3 Munoz - Chignahuapan (Zacatlan Branch)
+@cols 42-f
+@days daily
+@start 10.35a
+@section A C
+0.0 | Munoz | 10.35
+7.0 | San Luis (Tlax.) | 10.59
+19.0 | Aserradero | f11.47
+30.0 | Atlamaxac | f12.32
+33.0 | Chignahuapan | 12.45
+
+@table f03s F3 Munoz - Chignahuapan (Zacatlan Branch)
+@cols 41-f
+@days daily
+@start 1.10p
+@section A C
+0.0 | Chignahuapan | 1.10
+3.0 | Atlamaxac | f1.24
+14.0 | Aserradero | f2.20
+26.0 | San Luis (Tlax.) | 3.09
+33.0 | Munoz | 3.35
+
+@table f04s F4 San Marcos - Ixcaquixtla (Huajuapam Branch)
+@cols 61-f
+@days daily
+@start 6.30a
+@section A C
+0.0 | San Marcos (Pue.) | 6.30
+7.0 | Martinez Andrade | f6.54
+21.0 | Acatzingo | 7.43
+28.0 | Rosendo Marquez | 8.08
+56.0 | Ixcaquixtla | 9.44
+
+@table f04n F4 San Marcos - Ixcaquixtla (Huajuapam Branch)
+@cols 62-f
+@days daily
+@start 10.10a
+@section A C
+0.0 | Ixcaquixtla | 10.10
+28.0 | Rosendo Marquez | 12.01
+35.0 | Acatzingo | 12.35
+49.0 | Martinez Andrade | f1.40
+56.0 | San Marcos (Pue.) | 1.59
+
+@table f05n F5 Ometusco - Pachuca (Pachuca Branch)
+@cols 22-f 24-f
+@days daily daily
+@start 9.40a 5.40p
+@section A C
+0.0 | Ometusco | 9.40 5.40
+8.0 | Venta de Cruz | f10.01 f6.01
+11.0 | Zempoala | 10.16 6.16
+22.0 | San Jose (Hgo.) | f10.50 6.50
+29.0 | Pachuca | 11.10 7.10
+
+@table f05s F5 Ometusco - Pachuca (Pachuca Branch)
+@cols 21-f 23-f
+@days daily daily
+@start 7.15a 3.15p
+@section A C
+0.0 | Pachuca | 7.15 3.15
+7.0 | San Jose (Hgo.) | f7.33 f3.33
+18.0 | Zempoala | 8.15 4.15
+21.0 | Venta de Cruz | f8.25 f4.25
+29.0 | Ometusco | 8.50 4.50
+
+@table f06n F6 Cordoba - Coscomatepec (Huatusco Branch)
+@cols 72-f 74-f
+@days daily daily
+@start 5.15a 5.19p
+@section A C
+0.0 | Cordoba | 5.15 5.19
+2.0 | San Antonio (Ver.) | 5.30 5.34
+11.0 | Monte Blanco | f6.18 f6.22
+16.0 | Tomatlan | f6.56 f7.00
+20.0 | Coscomatepec | 7.17 7.21
+
+@table f06s F6 Cordoba - Coscomatepec (Huatusco Branch)
+@cols 71-f 73-f
+@days daily daily
+@start 7.37a 7.41p
+@section A C
+0.0 | Coscomatepec | 7.37 7.41
+4.0 | Tomatlan | f7.58 f8.02
+9.0 | Monte Blanco | f8.26 f8.30
+18.0 | San Antonio (Ver.) | 9.07 9.11
+20.0 | Cordoba | 9.17 9.21
+
+@table m01s M1 Ciudad Juarez - Madera - Chihuahua, the Mexico North-Western (September 1942)
+@cols 1-w 1-v 3-w 3-v
+@days Mon Tue,Thu,Sat Wed,Fri Thu
+@start 8.00a 7.00a 8.00a 8.00a
+@section A C
+0.0 | Ciudad Juarez | 8.00 . 8.00 .
+14.0 | Mendez | f8.39 . f8.56 .
+25.0 | Sapello | f9.03 . f9.29 .
+32.0 | Mezquite | f9.19 . f9.51 .
+43.0 | Medanos | f9.46 . f10.28 .
+57.0 | Conejos | f10.18 . f11.11 .
+60.0 | Barreal | f10.24 . f11.20 .
+68.0 | San Blas (Chih.) | f10.46 . f11.52 .
+78.0 | Guzman | 11.11 . 12.26 .
+87.0 | Urrutia | f11.53 . f1.16 .
+97.0 | Sabinal | f12.22 . f1.53 .
+109.0 | Santa Sofia | f12.53 . f2.38 .
+117.0 | San Pedro (Chih.) | 1.21 . 3.12 .
+121.0 | Summit (Chih.) | f1.30 . f3.25 .
+136.0 | Corralitos | f2.07 . f4.14 .
+145.0 | Embarcadero | f2.32 . f4.43 .
+148.0 | Colonia Dublan | 2.43 . 4.51 .
+150.0 | Nueva Casas Grandes | 3.02 . 5.08 .
+156.0 | Don Luis | f3.17 . f5.28 .
+160.0 | Anchondo | f3.30 . f5.42 .
+168.0 | Mata Ortiz ar | 3.49 . 6.08 .
+168.0 | Mata Ortiz lv | 4.20 . . 8.00
+177.0 | Rucio | f4.47 . . f8.30
+187.0 | Cuevitas | 5.25 . . 9.10
+194.0 | Riba | f5.46 . . f9.40
+203.0 | Aguaje | 6.32 . . 10.25
+209.0 | Caballo | 6.59 . . 11.00
+216.0 | Cumbre | 7.39 . . 11.45
+221.0 | Chico (Chih.) | 8.01 . . 12.10
+230.0 | Drake | 8.47 . . 1.10
+238.0 | Ojo | f9.13 . . f1.35
+242.0 | Babicora | 9.24 . . 1.55
+248.0 | Concha | f9.41 . . f2.20
+261.0 | Cebadilla (Chih.) | f10.36 . . f3.30
+272.0 | Madera | 11.10 7.00 . 4.15
+283.0 | Las Varas | . f7.40 . .
+293.0 | Rincon (Chih.) | . 8.10 . .
+296.0 | Yepomera | . 8.18 . .
+305.0 | Temosachic | . 8.45 . .
+310.0 | Loma | . f9.00 . .
+314.0 | Matachic | . 9.15 . .
+322.0 | Tejolocachic | . 9.45 . .
+336.0 | Santo Tomas | . 10.40 . .
+339.0 | Casa Blanca (Chih.) | . f10.48 . .
+347.0 | San Isidro | . 11.20 . .
+352.0 | Basuchil | . f11.35 . .
+355.0 | Saenz | . f11.45 . .
+358.0 | La Junta | . 11.55 . .
+365.0 | Rosario (Chih.) | . 12.50 . .
+369.0 | Paramo | . f1.00 . .
+374.0 | Pedernales | . 1.20 . .
+379.0 | Mal Paso | . f1.35 . .
+381.0 | Casa Colorada | . f1.40 . .
+385.0 | Pampas | . f1.52 . .
+389.0 | Cuauhtemoc | . 2.05 . .
+398.0 | Llano | . f2.50 . .
+401.0 | Laguna | . f2.57 . .
+405.0 | Bustillos | . 3.17 . .
+410.0 | Mesa | . f3.31 . .
+414.0 | Aldana | . f3.45 . .
+421.0 | San Andres (Chih.) | . 4.15 . .
+428.0 | Chavarria | . f4.37 . .
+436.0 | La Baeza | . f5.07 . .
+439.0 | Santa Isabel | . 5.17 . .
+450.0 | Palomas | . f6.01 . .
+456.0 | Salas | . f6.16 . .
+463.0 | Fresno | . f6.40 . .
+472.0 | Chihuahua (Nor-Oeste) | . 7.10 . .
+
+@table m01n M1 Ciudad Juarez - Madera - Chihuahua, the Mexico North-Western (September 1942)
+@cols 2-w 2-v 4-w 4-v
+@days Mon,Wed,Fri Tue Fri Thu,Sat
+@start 7.30a 7.15a 8.30a 8.00a
+@section A C
+0.0 | Chihuahua (Nor-Oeste) | 7.30 . . .
+9.0 | Fresno | 8.05 . . .
+16.0 | Salas | f8.35 . . .
+22.0 | Palomas | f8.53 . . .
+33.0 | Santa Isabel | 9.32 . . .
+36.0 | La Baeza | f9.42 . . .
+44.0 | Chavarria | f10.10 . . .
+51.0 | San Andres (Chih.) | 10.40 . . .
+58.0 | Aldana | f11.10 . . .
+62.0 | Mesa | f11.25 . . .
+67.0 | Bustillos | 11.39 . . .
+71.0 | Laguna | f11.54 . . .
+74.0 | Llano | f12.03 . . .
+83.0 | Cuauhtemoc | 12.50 . . .
+87.0 | Pampas | f1.04 . . .
+91.0 | Casa Colorada | f1.17 . . .
+93.0 | Mal Paso | f1.21 . . .
+98.0 | Pedernales | 1.40 . . .
+103.0 | Paramo | f1.53 . . .
+107.0 | Rosario (Chih.) | 2.03 . . .
+114.0 | La Junta | 2.35 . . .
+117.0 | Saenz | f2.45 . . .
+120.0 | Basuchil | 2.57 . . .
+125.0 | San Isidro | 3.15 . . .
+133.0 | Casa Blanca (Chih.) | f3.41 . . .
+136.0 | Santo Tomas | 3.58 . . .
+150.0 | Tejolocachic | 4.48 . . .
+158.0 | Matachic | 5.19 . . .
+162.0 | Loma | f5.33 . . .
+167.0 | Temosachic | 5.55 . . .
+176.0 | Yepomera | 6.25 . . .
+179.0 | Rincon (Chih.) | 6.36 . . .
+189.0 | Las Varas | f7.20 . . .
+200.0 | Madera | 8.00 7.15 8.30 .
+211.0 | Cebadilla (Chih.) | . f7.54 f9.22 .
+224.0 | Concha | . f8.46 f10.28 .
+230.0 | Babicora | . 9.03 f10.50 .
+234.0 | Ojo | . f9.14 f11.04 .
+242.0 | Drake | . 9.43 11.39 .
+251.0 | Chico (Chih.) | . 10.21 12.12 .
+256.0 | Cumbre | . 10.47 12.38 .
+263.0 | Caballo | . 11.15 1.06 .
+269.0 | Aguaje | . 11.37 1.28 .
+278.0 | Riba | . f12.15 f2.06 .
+285.0 | Cuevitas | . 12.42 2.36 .
+295.0 | Rucio | . f1.23 f3.17 .
+304.0 | Mata Ortiz ar | . 1.50 3.50 .
+304.0 | Mata Ortiz lv | . 2.10 . 8.00
+312.0 | Anchondo | . f2.29 . f8.26
+316.0 | Don Luis | . f2.39 . f8.40
+322.0 | Nueva Casas Grandes | . 3.08 . 9.00
+324.0 | Colonia Dublan | . 3.17 . 9.06
+327.0 | Embarcadero | . f3.23 . f9.14
+336.0 | Corralitos | . f3.45 . 9.43
+351.0 | Summit (Chih.) | . f4.28 . f10.44
+355.0 | San Pedro (Chih.) | . 4.41 . 10.54
+363.0 | Santa Sofia | . f5.01 . f11.21
+375.0 | Sabinal | . f5.28 . f11.58
+385.0 | Urrutia | . f5.50 . f12.28
+394.0 | Guzman | . 6.32 . 1.18
+404.0 | San Blas (Chih.) | . f7.02 . f2.00
+412.0 | Barreal | . f7.21 . f2.25
+415.0 | Conejos | . f7.27 . f2.34
+429.0 | Medanos | . f8.00 . f3.17
+440.0 | Mezquite | . f8.27 . f3.54
+447.0 | Sapello | . f8.43 . f4.16
+458.0 | Mendez | . f9.11 . f4.57
+472.0 | Ciudad Juarez | . 9.45 . 5.37

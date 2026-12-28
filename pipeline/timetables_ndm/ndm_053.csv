@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 53 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=401 dir=down days="daily" kind=mixed
+#train col=c1 num=402 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Aguascalientes, Ags.|NDM_AGUASCALIENTES_AGU",1,E,9.50a,5.30p
+9.3,"Chicalote, Ags.|NDM_CHICALOTE_AGU",0,E,10.16a,5.08p
+68.3,"Salinas, S.L.P.|NDM_SALINAS_SLP",0,E,ar 12.53p / lv 1.18p,ar 2.07p / lv 2.32p
+139.8,"San Luis Potosi, S.L.P.|NDM_SAN_LUIS_POTOSI_SLP",1,E,4.30p,10.45a

@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=36 dir=down days="daily" kind=passenger
+#train col=c1 num=35 dir=up days="daily" kind=passenger
+#train col=c2 num=38 dir=down days="daily" kind=passenger
+#train col=c3 num=37 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Uruapan, Mich.|NDM_URUAPAN_MIC",1,E,1.40p,2.50p,,
+3.7,"Caltzontzin, Mich.|NDM_CALTZONTZIN_MIC",1,E,1.52p,2.41p,,
+36.0,"Ajuno, Mich.|NDM_AJUNO_MIC",1,E,3.40p,1.06p,,
+47.2,"Patzcuaro, Mich.|NDM_PATZCUARO_MIC",1,E,4.30p,12.05p,,
+85.1,"Morelia, Mich.|NDM_MORELIA_MIC",0,E,6.10p,10.25a,,
+139.2,"Acambaro, Gto.|NDM_ACAMBARO_GUA",1,E,ar 8.20p / lv 8.50p,ar 7.15a / lv 8.25a,11.15a,7.05p
+157.2,"Salvatierra, Gto.|NDM_SALVATIERRA_GUA",0,E,9.29p,6.34a,12.22p,6.19p
+183.3,"Celaya (Nacional), Gto.|NDM_CELAYA_NACIONAL_GUA",1,E,10.40p,5.29a,1.27p,4.55p
+188.9,"San Juan de la Vega, Gto.|NDM_SAN_JUAN_DE_LA_VEGA_GUA",1,E,11.20p,4.39a,2.27p,3.55p
+192.6,"Empalme Escobedo, Gto.|NDM_EMPALME_ESCOBEDO_GUA",1,E,11.30p,4.30a,2.40p,3.40p

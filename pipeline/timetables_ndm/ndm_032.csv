@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=601 dir=down days="daily" kind=passenger
+#train col=c1 num=602 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Felipe Pescador, Zac.|NDM_FELIPE_PESCADOR_ZAC",1,E,8.45a,4.35p
+29.2,"Rio Grande, Zac.|NDM_RIO_GRANDE_ZAC",0,E,9.51a,3.30p
+69.6,"Frio, Zac.|NDM_FRIO_ZAC",0,E,11.56a,1.40p
+80.8,"La Parada, Zac.|NDM_LA_PARADA_ZAC",0,E,1.18p,11.50a
+127.4,"Poanas, Dgo.|NDM_POANAS_DUR",0,E,2.49p,10.17a
+166.5,"Durango, Dgo.|NDM_DURANGO_DUR",1,E,4.00p,8.55a

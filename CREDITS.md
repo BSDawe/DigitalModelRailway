@@ -39,6 +39,7 @@ the page.
 - Montreal & Southern Counties Suburban Division: the April 1951 M&SC public timetable posted by **D. J. Gagnon** on Rolly Martin Country ([post](https://rollymartincountry.blogspot.com/2022/02/nyc-m-public-timetables-1924-1951.html)).
 - Liberty Bell Route (Lehigh Valley Transit): **Mike Szilagyi**'s map "Liberty Bell High Speed Line" ([Google My Maps](https://www.google.com/maps/d/viewer?mid=1FMl_IdHTaDeurhUL6Ps0gBKaIoc)).
 - Southern Pacific of Mexico and Nacozari Railroad: track, station buildings and timetable points (FC del Pacifico 1960, Nacozari 1951) from **MexList**, by Lowell G. McManus ([maps](https://www.mexlist.com/maps.htm)).
+- National Railways of Mexico, Mexican Railway, Mexico North-Western and the Mexican short lines: track and station points from **MexList**, by Lowell G. McManus ([maps](https://www.mexlist.com/maps.htm)); timetables: Official Guide, May 1948.
 - Brendan Dawe's own traces (Google Earth and OpenRailwayMap; OpenRailwayMap data © OpenStreetMap contributors).
 
 ## Places and water

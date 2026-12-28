@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger
+#train col=c1 num=4 dir=down days="daily" kind=passenger
+#train col=c2 num=1 dir=up days="daily" kind=passenger
+#train col=c3 num=3 dir=up days="daily" kind=passenger
+#train col=c4 num=40 dir=down days="daily" kind=passenger
+#train col=c5 num=39 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Nuevo Laredo, Tamps.|NDM_NUEVO_LAREDO_TAM",1,E,2.30a,1.45p,9.15p,4.00p,8.35a,1.20p
+110.0,"Villaldama, N.L.|NDM_VILLALDAMA_NLE",0,E,5.50a,5.09p,6.10p,12.30p,12.00p,9.59a
+168.0,"Monterrey, N.L.|NDM_MONTERREY_NLE",1,E,ar 7.50a / lv 8.30a,ar 7.15p / lv 7.50p,ar 3.40p / lv 4.10p,ar 10.00a / lv 10.30a,1.55p,8.00a
+235.0,"Saltillo, Coah.|NDM_SALTILLO_COA",1,E,ar 11.35a / lv 12.00p,ar 10.55p / lv 11.15p,ar 1.10p / lv 1.30p,ar 7.10a / lv 7.35a,,
+356.0,"Vanegas, S.L.P.|NDM_VANEGAS_SLP",1,E,ar 4.15p / lv 4.40p,ar 3.20a / lv 3.45a,ar 9.05a / lv 9.25a,ar 2.35a / lv 3.00a,,
+477.0,"San Luis Potosi, S.L.P.|NDM_SAN_LUIS_POTOSI_SLP",1,E,ar 8.50p / lv 9.20p,ar 8.00a / lv 8.25a,ar 5.00a / lv 5.25a,ar 9.55p / lv 10.25p,,
+530.0,"San Felipe, Gto.|NDM_SAN_FELIPE_GUA",0,E,11.30p,10.22a,3.09a,8.01p,,
+560.0,"Rio Laja, Gto.|NDM_RIO_LAJA_GUA",1,E,12.30a,11.24a,2.03a,6.54p,,
+586.0,"San Miguel Allende, Gto.|NDM_SAN_MIGUEL_ALLENDE_GUA",1,E,1.30a,12.27p,12.58a,5.47p,,
+606.0,"Empalme Escobedo, Gto.|NDM_EMPALME_ESCOBEDO_GUA",1,E,ar 2.15a / lv 2.35a,ar 1.15p / lv 1.45p,ar 11.50p / lv 12.10a,ar 4.20p / lv 4.50p,,
+621.0,"Mariscala, Gto.|NDM_MARISCALA_GUA",1,E,3.11a,2.17p,11.22p,3.48p,,
+634.0,"Queretaro, Qro.|NDM_QUERETARO_QUE",1,E,3.41a,2.47p,11.00p,3.27p,,
+701.0,"Huichapan, Hgo.|NDM_HUICHAPAN_HID",0,E,6.11a,5.35p,8.44p,12.57p,,
+799.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,9.50a,9.40p,5.00p,8.45a,,

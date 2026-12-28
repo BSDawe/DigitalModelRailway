@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 75 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=a01e_1x num= dir=down days="daily" kind=passenger
+#train col=a01e_2x num= dir=down days="daily" kind=passenger
+#train col=a01w_1x num= dir=up days="daily" kind=passenger
+#train col=a01w_2x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,a01e_1x,a01e_2x,a01w_1x,a01w_2x
+0.0,"Minatitlan, Ver.|NDM_MINATITLAN_VER",1,E,7.00a,4.40p,8.55a,6.15p
+6.8,"Hibueras, Ver.|NDM_HIBUERAS_VER",1,E,7.30a,5.10p,8.25a,5.45p

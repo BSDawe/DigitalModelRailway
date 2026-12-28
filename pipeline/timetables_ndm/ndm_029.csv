@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=273 dir=down days="daily" kind=mixed
+#train col=c1 num=274 dir=up days="daily" kind=mixed
+#train col=c2 num=263 dir=down days="daily" kind=mixed
+#train col=c3 num=264 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Torreon, Coah.|NDM_TORREON_COA",1,E,6.40p,9.55a,9.15a,4.40p
+4.0,"Gomez Palacio, Dgo.|NDM_GOMEZ_PALACIO_DUR",1,E,7.00p,9.40a,9.30a,4.25p
+19.6,"Gregorio Garcia, Dgo.|NDM_GREGORIO_GARCIA_DUR",1,E,7.51p,8.41a,10.25a,3.20p
+43.2,"San Pedro, Coah.|NDM_SAN_PEDRO_COA",1,E,ar 9.05p / lv 9.25p,ar 7.18a / lv 7.28a,11.45a,1.55p
+87.3,"Madero, Coah.|NDM_MADERO_COA",0,E,11.30p,5.24a,,
+142.6,"Hipolito, Coah.|NDM_HIPOLITO_COA",1,E,1.35a,3.15a,,

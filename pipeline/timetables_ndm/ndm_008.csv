@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=10 dir=down days="daily" kind=passenger
+#train col=c1 num=9 dir=up days="daily" kind=passenger
+#train col=c2 num=30 dir=down days="daily" kind=passenger
+#train col=c3 num=29 dir=up days="daily" kind=passenger
+#train col=c4 num=11 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Mexico City (San Lazaro Station), D.F.|NDM_MEXICO_CITY_SAN_LAZARO_STATION_DIF",1,E,9.00a,7.10p,6.30p,10.40a,10.50p
+11.2,"Los Reyes, Mex.|NDM_LOS_REYES_MEX",1,E,ar 9.22a / lv 9.25a,ar 6.38p / lv 6.43p,ar 6.58p / lv 7.01p,ar 10.12a / lv 10.15a,ar 10.22p / lv 10.25p
+29.8,"Tenango, Mex.|NDM_TENANGO_MEX",0,E,10.14a,5.54p,7.54p,9.29a,9.34p
+36.0,"Amecameca, Mex.|NDM_AMECAMECA_MEX",0,E,10.42a,5.36p,8.25p,9.10a,9.14p
+43.5,"Ozumba, Mex.|NDM_OZUMBA_MEX",0,E,11.01a,5.08p,8.43p,8.42a,8.43p
+82.6,"Cuautlixco, Mor.|NDM_CUAUTLIXCO_MOR",1,E,12.45p,3.00p,10.35p,6.25a,6.16p
+85.1,"Cuautla, Mor.|NDM_CUAUTLA_MOR",1,E,ar 12.55p / lv 1.15p,ar 2.30p / lv 2.50p,10.45p,6.15a,6.05p
+105.6,"Pastor, Mor.|NDM_PASTOR_MOR",0,E,2.10p,1.31p,,,
+127.3,"Atencingo, Pue.|NDM_ATENCINGO_PUE",1,E,3.10p,12.26p,,,
+140.4,"Matamoros, Pue.|NDM_MATAMOROS_PUE",1,E,ar 3.46p / lv 3.56p,ar 11.37a / lv 11.44a,,,
+164.0,"Atlixco, Pue.|NDM_ATLIXCO_PUE",1,E,ar 5.05p / lv 5.15p,ar 10.28a / lv 10.38a,,,
+184.5,"Cholula, Pue.|NDM_CHOLULA_PUE",1,E,6.23p,9.36a,,,
+188.2,"Los Arcos, Pue.|NDM_LOS_ARCOS_PUE",0,E,6.32p,,,,
+193.2,"Puebla, Pue.|NDM_PUEBLA_PUE",1,E,6.50p,9.10a,,,

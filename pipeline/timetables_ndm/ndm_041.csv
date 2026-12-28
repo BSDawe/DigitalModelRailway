@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 41 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=72 dir=down days="daily" kind=passenger
+#train col=c1 num=74 dir=down days="daily" kind=passenger
+#train col=c2 num=71 dir=up days="daily" kind=passenger
+#train col=c3 num=73 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cordoba, Ver.|NDM_CORDOBA_VER",1,E,6.15a,6.19p,10.17a,10.21p
+2.0,"San Antonio, Ver.|NDM_SAN_ANTONIO_VER",0,E,6.30a,6.34p,10.07a,10.11p
+8.4,"Monte Blanco, Ver.|NDM_MONTE_BLANCO_VER",0,E,f7.18a,f7.22p,f9.26a,f9.30p
+13.4,"Tomatlan, Ver.|NDM_TOMATLAN_VER",0,E,f7.56a,f8.00p,f8.58a,f9.02p
+17.4,"Coscomatepec, Ver.|NDM_COSCOMATEPEC_VER",1,E,8.17a,8.21p,8.37a,8.41p

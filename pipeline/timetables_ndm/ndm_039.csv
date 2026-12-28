@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=61 dir=down days="daily" kind=passenger
+#train col=c1 num=62 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"San Marcos, Pue.|NDM_SAN_MARCOS_PUE",1,E,7.30a,2.59p
+7.0,"Martinez Andrade, Pue.|NDM_MARTINEZ_ANDRADE_PUE",0,E,f7.54a,f2.40p
+18.1,"Acatzingo, Pue.|NDM_ACATZINGO_PUE",0,E,8.43a,1.35p
+25.1,"Rosendo Marquez, Pue.|NDM_ROSENDO_MARQUEZ_PUE",1,E,9.08a,1.01p
+53.1,"Ixcaquixtla, Pue.|NDM_IXCAQUIXTLA_PUE",1,E,10.44a,11.10a

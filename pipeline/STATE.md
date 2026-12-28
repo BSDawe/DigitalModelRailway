@@ -1,12 +1,12 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 28 December 2026 (Version 555). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 28 December 2026 (Version 556). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
 Brendan Dawe's "digital model railroad": an animated map of passenger trains and steamers running to their summer-1948 timetables: Canada and Newfoundland, Alaska, the
-United States as far as the Official Guide has been worked through (the Santa Fe, December 2026; not every railway before it), parts of Mexico, Cuba, Puerto Rico, Central America and Panama, plus a GTFS feed of the same.
+United States as far as the Official Guide has been worked through (the Santa Fe, December 2026; not every railway before it), Mexico, Cuba, Puerto Rico, Central America and Panama, plus a GTFS feed of the same.
 The target week is **Monday 5 to Sunday 11 July 1948**.
 
 **Since 22 October 2026 the project lives in git** (Version 62 was the last zip bundle):
@@ -157,6 +157,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ri_build` | ri_001 - ri_059 (the Rock Island and the Burlington-Rock Island) | atsf_build, bo_build, tpw_build, ic_build, ssw_build, milw_build, up_build, sp_build, nyc_build, on_build | timetables_ri/ri_*.csv, specs.json. In order: tools/ri_import.py (KMZ), ri_hosts.py (other railways' track, links), ri_gen/gen.py (tables by train), ri_gen/make_lines.py (points.json), ri_lines.py; track ri_track.py |
 | `drg_build` | drg_ds, dn, rg, mof, crg, mon, ala, ng, sil, mar (Denver & Rio Grande Western); changes atsf_029, adds atsf_029s | atsf_build, ri_build, up_build, sp_build, co_build, nw_build, prr_build | timetables_drg/*.csv (tools/drg_gen.py: the tables are in the script), traces/drg/drg.geojson (tools/drg_import.py KMZ) |
 | `cbq_build` | cbq_001 ... cbq_095 (Burlington, Colorado & Southern, Fort Worth & Denver City, Wichita Valley) | atsf_build, ri_build, drg_build, sou_build, up_build, milw_build, npmw_build, gnmw_build, wab_build, ic_build, tpw_build, it_build | tools/cbq_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/cbq_lines.py > timetables_cbq/; traces/cbq/ (tools/cbq_import.py KMZ, tools/cbq_hosts.py links). Rebuild drg_build after ri_build |
+| `ndm_build` | ndm_001 ... ndm_074 (National Railways of Mexico, Tehuantepec National, Veracruz to Alvarado, Mexican Railway, Mexico North-Western, Mexican Northern, Camargo & Western, Coahuila & Zacatecas, Minatitlan al Carmen) | sp_build, atsf_build, cbq_build | tools/ndm_import.py (MexList KMZs, private traces/ndm/mexlist) > tools/ndm_gen/pts.py > tools/ndm_links.py > ndm_gen/gen.py (tables1 - 4.txt) > ndm_gen/make_lines.py > tools/ndm_lines.py > timetables_ndm/; track ndm_track.py; hand points and aliases tools/ndm_gen/hand.py, dashed links links.json |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -489,8 +490,11 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 - A train that runs through a place without stopping gets no time there on the page (Brendan, 22 Dec 2026). Where two pieces meet at such a place (the N.Y.C. limiteds at Buffalo) our estimated time is a passing point:
   timepoint 2, set by passing.py; add the station to AT there. The page skips such stops (passes()).
 
+- Mexican railways have a colour each, though the government owned most of them by 1948 (Brendan, 28 Dec 2026: one livery for all would be boring). The Mexican Railway is Tyrian purple, for its first name, the Imperial Mexican Railway.
+
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 556: the railways of Mexico (ndm_build, 74 lines, 281 trains): the National Railways, the Mexican Railway, the Mexico North-Western and six small ones, each in its own colour; El Paso Union Station moved to the depot.
 - 555: the Loop 'L' stations count as Chicago in the planner.
 - 554: how far can one get: isochrones in the planner, with a slider (reach() in planner/router.js).
 - 553: stations as circles in the owner's colour, joint stations in the joint colour (station_names.token, `oc`).

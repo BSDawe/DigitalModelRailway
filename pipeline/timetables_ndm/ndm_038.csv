@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=42 dir=down days="daily" kind=passenger
+#train col=c1 num=41 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Munoz, Tlax.|NDM_MUNOZ_TLA",1,E,11.35a,4.35p
+7.0,"San Luis, Tlax.|NDM_SAN_LUIS_TLA",0,E,11.59a,4.09p
+19.0,"Aserradero, Pue.|NDM_ASERRADERO_PUE",0,E,f12.47p,f3.20p
+30.0,"Atlamaxac, Pue.|NDM_ATLAMAXAC_PUE",0,E,f1.32p,f2.24p
+33.0,"Chignahuapan, Pue.|NDM_CHIGNAHUAPAN_PUE",1,E,1.45p,2.10p

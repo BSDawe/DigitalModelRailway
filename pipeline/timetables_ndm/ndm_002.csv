@@ -1,0 +1,42 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="Mon" kind=passenger
+#train col=c1 num=2 dir=up days="Tue" kind=passenger
+#train col=c2 num=3 dir=down days="Wed,Fri" kind=passenger
+#train col=c3 num=4 dir=up days="Thu,Sat" kind=passenger
+#train col=c4 num=3 dir=down days="Thu" kind=passenger
+#train col=c5 num=4 dir=up days="Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Ciudad Juarez, Chih.|NDM_CIUDAD_JUAREZ_CHH",1,E,9.00a,10.45p,9.00a,6.37p,,
+14.0,"Mendez, Chih.|NDM_MENDEZ_CHH",0,E,f9.39a,f10.11p,f9.56a,f5.57p,,
+25.0,"Sapello, Chih.|NDM_SAPELLO_CHH",0,E,f10.03a,f9.43p,f10.29a,f5.16p,,
+32.0,"Mezquite, Chih.|NDM_MEZQUITE_CHH",0,E,f10.19a,f9.27p,f10.51a,f4.54p,,
+43.0,"Medanos, Chih.|NDM_MEDANOS_CHH",0,E,f10.46a,f9.00p,f11.28a,f4.17p,,
+57.0,"Conejos, Chih.|NDM_CONEJOS_CHH",0,E,f11.18a,f8.27p,f12.11p,f3.34p,,
+60.0,"Barreal, Chih.|NDM_BARREAL_CHH",0,E,f11.24a,f8.21p,f12.20p,f3.25p,,
+68.0,"San Blas, Chih.|NDM_SAN_BLAS_CHH",0,E,f11.46a,f8.02p,f12.52p,f3.00p,,
+78.0,"Guzman, Chih.|NDM_GUZMAN_CHH",0,E,12.11p,7.32p,1.26p,2.18p,,
+87.0,"Urrutia, Chih.|NDM_URRUTIA_CHH",0,E,f12.53p,f6.50p,f2.16p,f1.28p,,
+97.0,"Sabinal, Chih.|NDM_SABINAL_CHH",0,E,f1.22p,f6.28p,f2.53p,f12.58p,,
+109.0,"Santa Sofia, Chih.|NDM_SANTA_SOFIA_CHH",0,E,f1.53p,f6.01p,f3.38p,f12.21p,,
+117.0,"San Pedro, Chih.|NDM_SAN_PEDRO_CHH",0,E,2.21p,5.41p,4.12p,11.54a,,
+121.0,"Summit, Chih.|NDM_SUMMIT_CHH",0,E,f2.30p,f5.28p,f4.25p,f11.44a,,
+136.0,"Corralitos, Chih.|NDM_CORRALITOS_CHH",0,E,f3.07p,f4.45p,f5.14p,10.43a,,
+145.0,"Embarcadero, Chih.|NDM_EMBARCADERO_CHH",0,E,f3.32p,f4.23p,f5.43p,f10.14a,,
+148.0,"Colonia Dublan, Chih.|NDM_COLONIA_DUBLAN_CHH",1,E,3.43p,4.17p,5.51p,10.06a,,
+150.0,"Nueva Casas Grandes, Chih.|NDM_NUEVA_CASAS_GRANDES_CHH",1,E,4.02p,4.08p,6.08p,10.00a,,
+156.0,"Don Luis, Chih.|NDM_DON_LUIS_CHH",0,E,f4.17p,f3.39p,f6.28p,f9.40a,,
+160.0,"Anchondo, Chih.|NDM_ANCHONDO_CHH",0,E,f4.30p,f3.29p,f6.42p,f9.26a,,
+168.0,"Mata Ortiz, Chih.|NDM_MATA_ORTIZ_CHH",0,E,ar 4.49p / lv 5.20p,ar 2.50p / lv 3.10p,7.08p,9.00a,9.00a,4.50p
+177.0,"Rucio, Chih.|NDM_RUCIO_CHH",0,E,f5.47p,f2.23p,,,f9.30a,f4.17p
+187.0,"Cuevitas, Chih.|NDM_CUEVITAS_CHH",0,E,6.25p,1.42p,,,10.10a,3.36p
+194.0,"Riba, Chih.|NDM_RIBA_CHH",0,E,f6.46p,f1.15p,,,f10.40a,f3.06p
+203.0,"Aguaje, Chih.|NDM_AGUAJE_CHH",0,E,7.32p,12.37p,,,11.25a,2.28p
+209.0,"Caballo, Chih.|NDM_CABALLO_CHH",0,E,7.59p,12.15p,,,12.00p,2.06p
+216.0,"Cumbre, Chih.|NDM_CUMBRE_CHH",0,E,8.39p,11.47a,,,12.45p,1.38p
+221.0,"Chico, Chih.|NDM_CHICO_CHH",0,E,9.01p,11.21a,,,1.10p,1.12p
+230.0,"Drake, Chih.|NDM_DRAKE_CHH",0,E,9.47p,10.43a,,,2.10p,12.39p
+238.0,"Ojo, Chih.|NDM_OJO_CHH",0,E,f10.13p,f10.14a,,,f2.35p,f12.04p
+242.0,"Babicora, Chih.|NDM_BABICORA_CHH",0,E,10.24p,10.03a,,,2.55p,f11.50a
+248.0,"Concha, Chih.|NDM_CONCHA_CHH",0,E,f10.41p,f9.46a,,,f3.20p,f11.28a
+261.0,"Cebadilla, Chih.|NDM_CEBADILLA_CHH",0,E,f11.36p,f8.54a,,,f4.30p,f10.22a
+272.0,"Madera, Chih.|NDM_MADERA_CHH",1,E,12.10a,8.15a,,,5.15p,9.30a

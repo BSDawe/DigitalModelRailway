@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 58 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t25e_b_1x num= dir=down days="daily" kind=passenger
+#train col=c1 num=80 dir=up days="daily" kind=passenger
+mile,station,principal,tz,t25e_b_1x,c1
+0.0,"Ventoquipa, Hgo.|NDM_VENTOQUIPA_HID",1,E,3.55p,12.00p
+5.6,"Tulancingo, Hgo.|NDM_TULANCINGO_HID",1,E,,11.45a
+21.8,"Apulco, Hgo.|NDM_APULCO_HID",1,E,4.55p,7.40a

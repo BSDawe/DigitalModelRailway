@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger
+#train col=c1 num=9 dir=down days="daily" kind=passenger
+#train col=c2 num=11 dir=down days="daily" kind=passenger
+#train col=c3 num=6 dir=up days="daily" kind=passenger
+#train col=c4 num=10 dir=up days="daily" kind=passenger
+#train col=c5 num=12 dir=up days="daily" kind=passenger
+#train col=c6 num=313 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.00p,8.05a,8.50p,9.25a,12.05a,10.30a,
+49.0,"Tula, Hgo.|NDM_TULA_HID",1,E,9.53p,10.11a,10.43p,,10.06p,,
+118.0,"San Juan del Rio, Qro.|NDM_SAN_JUAN_DEL_RIO_QUE",1,E,ar 12.34a / lv 12.39a,ar 12.55p / lv 1.05p,ar 1.29a / lv 1.34a,,ar 6.59p / lv 7.09p,,
+153.0,"Queretaro, Qro.|NDM_QUERETARO_QUE",1,E,ar 1.45a / lv 1.55a,ar 2.13p / lv 2.38p,ar 2.43a / lv 2.53a,ar 3.15a / lv 3.23a,ar 5.29p / lv 5.39p,ar 4.15a / lv 4.25a,
+166.0,"Mariscala, Gto.|NDM_MARISCALA_GUA",1,E,2.13a,3.02p,3.11a,2.53a,5.08p,3.56a,
+183.0,"Celaya, Gto.|NDM_CELAYA_GUA",1,E,2.54a,3.52p,4.02a,2.17a,4.25p,3.22a,
+208.0,"Salamanca, Gto.|NDM_SALAMANCA_GUA",1,E,3.46a,4.51p,4.51a,1.23a,3.13p,2.23a,
+221.0,"Irapuato, Gto.|NDM_IRAPUATO_GUA",1,E,ar 4.10a / lv 4.40a,ar 5.15p / lv 5.45p,ar 5.15a / lv 5.45a,ar 12.25a / lv 12.55a,ar 2.05p / lv 2.40p,ar 1.25a / lv 1.55a,
+252.1,"Penjamo, Gto.|NDM_PENJAMO_GUA",1,E,5.34a,6.49p,6.37a,11.29p,1.06p,12.29a,
+273.9,"La Piedad, Gto.|NDM_LA_PIEDAD_GUA",0,E,6.15a,7.42p,7.18a,10.44p,12.13p,11.44p,
+295.0,"Yurecuaro, Mich.|NDM_YURECUARO_MIC",1,E,ar 6.50a / lv 6.55a,ar 8.23p / lv 8.43p,ar 7.53a / lv 7.59a,ar 9.51p / lv 9.57p,ar 10.48a / lv 11.12a,ar 10.46p / lv 10.52p,12.05p
+311.8,"La Barca, Jal.|NDM_LA_BARCA_JAL",0,E,7.22a,9.22p,8.28a,9.24p,10.17a,10.19p,12.54p
+328.6,"Ocotlan, Jal.|NDM_OCOTLAN_JAL",1,E,7.53a,10.05p,9.00a,8.58p,9.39a,9.50p,1.50p
+357.8,"La Capilla, Jal.|NDM_LA_CAPILLA_JAL",0,E,8.41a,11.05p,9.51a,8.04p,8.19a,8.54p,3.04p
+378.3,"Guadalajara, Jal.|SP_GUADALAJARA_JAL",1,E,9.30a,11.55p,10.40a,7.25p,7.30a,8.15p,3.55p

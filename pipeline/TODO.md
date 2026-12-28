@@ -22,11 +22,14 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
-## National Railways of Mexico: waiting for track (28 Dec 2026)
-- [ ] Pages 1181 - 1184 are transcribed (tools/ndm_gen/tables1.txt, tables2.txt; gen.py writes timetables_ndm/src; no impossible speeds). Not built: the track is not on file, but for Empalme de Orendain - Guadalajara. Brendan has MexList files (shortlines, CHP, FSRR,
-  Inter-California, Interoceanico, Mexicano del Sur, FCP, SBC, SPdeM, the present concessions); lines since lifted by Overpass if they are in none of these.
-- Order: concessions first, then Interoceanico and Mexicano del Sur (Tables 33, 36 - 39, 41, 42), then shortlines; list what is still without track. Distances missing in Tables 2, 4 and 36 (Telixtlahuaca) from the track. Honey: beyond Apulco, or its own branch (Table 25)?
-- Questions: the Interoceanic's old narrow-gauge trains Oriental - Veracruz (Table 37, August 1946) beside the Short Line of February 1948 (Table 33) over the same road; tables dated 1935 - 1944 used as printed; the number change at Hipolito and at Oriental is Claude's reading.
+## Mexico: wanted and to confirm (V556, 28 Dec 2026)
+- [ ] Traces wanted (dashed now; Overpass or a drawing): San Luis Potosi - San Felipe - Rio Laja - Dolores Hidalgo - San Miguel Allende, the old main line; the Mexican Railway's branches Munoz - Chignahuapan, San Marcos - Acatzingo - Rosendo Marquez - Ixcaquixtla, Ometusco - Zempoala - Pachuca, Cordoba - Coscomatepec, and La Villa - Xalostoc;
+  San Bartolo - Rio Verde; Calles - El Mante; Torreon - Matamoros - Gregorio Garcia - Tlahualilo; Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
+- [ ] Confirm: tables dated 1935 - 1944 used as printed; Table 37's narrow-gauge trains east of Oriental left out (Table 33 has the road by 1948); the number changes at Hipolito and Oriental (Claude's reading); the Short Line by San Agustin. Colours but the Mexican Railway's are Claude's.
+- [ ] Planner: Perry, N.Y. - Lexington, Va. comes out one minute later than the plain search finds (V556; harmless).
+- [ ] Offered: the Interoceanico and the Mexicano del Sur in colours of their own.
+- [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
+
 ## Fixes queued
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
@@ -109,7 +112,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Puerto Rico (V519): stations placed by town and printed km, Santurce, Lajas and Arecibo least sure; did Nos. 21 and 22 use a San German stop on the loop? Did the Ponce & Guayama use the American Railroad's Ponce station? Colours are Claude's.
   The Northern Porto Rico (Carmen - Dorado, 13 km): no times, no track identified.
 - [ ] C.N. Table 29: does 262 (printed "262-5") go on from New Glasgow or Stellarton as No. 5?
-- [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick. The Mexico North Western (Chihuahua - La Junta - Madera - Ciudad Juárez) is in the same KMZ if its timetable turns up.
+- [ ] Kansas City, México y Oriente: "Mexico time" as Central; its colour, teal, is Claude's pick.
 - [ ] Norfolk & Western wires: how far up Crane Creek? Drawn to Crystal (Claude, by the 17 miles of branches).
 - [ ] Norfolk & Western: the local service Radford - Walton that meets Nos. 15 and 16 (no bus sign) is drawn as trains. Its colour, dark maroon, is Claude's pick. Nickel Plate Nos. 5 - 8 carried through cars to Hoboken over the Lackawanna: not joined.
 - [ ] Printed impossibilities entered as estimates before Brendan's rule of 26 Dec 2026 (use the printed times). He is keeping these on file for future consideration (26 Dec 2026): leave them as they are until he decides. Virginian 3 Bud (printed 12.00 noon, entered 12.08); N.Y.C. 399 Syracuse 1.20 p.m. (11.59 a.m.), Milwaukee 18 Reeder (9.24), G.N. 287 Alexander (10.57), U.P. 187 Sullivan (9.31), St.J.&L.C. 74

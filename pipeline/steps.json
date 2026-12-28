@@ -2236,6 +2236,30 @@
       "input_globs": [
         "timetables_cbq/cbq_*.csv"
       ]
+    },
+    {
+      "name": "ndm_build",
+      "script": "ndm_build.py",
+      "needs": [
+        "sp_build",
+        "atsf_build",
+        "cbq_build"
+      ],
+      "inputs": [
+        "timetables_ndm/specs.json",
+        "traces/ndm/ndm.geojson",
+        "traces/ndm/ndm_links.geojson",
+        "ndm_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py",
+        "traces/spm/ndem_guadalajara.geojson",
+        "tools/ndm_gen/tables1.txt",
+        "tools/ndm_gen/tables2.txt"
+      ],
+      "input_globs": [
+        "timetables_ndm/ndm_*.csv"
+      ]
     }
   ]
 }

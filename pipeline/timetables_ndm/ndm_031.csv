@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=733 dir=down days="Fri" kind=passenger
+#train col=c1 num=734 dir=up days="Sat" kind=passenger
+#train col=c2 num=731 dir=down days="daily" kind=passenger
+#train col=c3 num=732 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Monclova, Coah.|NDM_MONCLOVA_COA",1,E,7.55a,1.50p,3.25p,1.20p
+11.8,"Nadadores, Coah.|NDM_NADADORES_COA",0,E,8.33a,1.05p,4.03p,12.35p
+32.3,"Boquillas, Coah.|NDM_BOQUILLAS_COA",0,E,9.57a,11.32a,5.27p,11.02a
+42.9,"Cuatro Cienegas, Coah.|NDM_CUATRO_CIENEGAS_COA",0,E,ar 10.30a / lv 10.55a,ar 10.35a / lv 11.00a,6.00p,10.30a
+87.0,"Zacatosa, Coah.|NDM_ZACATOSA_COA",0,E,1.41p,8.16a,,
+141.7,"El Oro, Coah.|NDM_EL_ORO_COA",1,E,4.15p,5.25a,,

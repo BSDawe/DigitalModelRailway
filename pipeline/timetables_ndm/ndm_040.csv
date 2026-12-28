@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=22 dir=down days="daily" kind=passenger
+#train col=c1 num=24 dir=down days="daily" kind=passenger
+#train col=c2 num=21 dir=up days="daily" kind=passenger
+#train col=c3 num=23 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Ometusco, Mex.|NDM_OMETUSCO_MEX",1,E,10.40a,6.40p,9.50a,5.50p
+8.0,"Venta de Cruz, Hgo.|NDM_VENTA_DE_CRUZ_HID",0,E,f11.01a,f7.01p,f9.25a,f5.25p
+14.9,"Zempoala, Hgo.|NDM_ZEMPOALA_HID",0,E,11.16a,7.16p,9.15a,5.15p
+25.9,"San Jose, Hgo.|NDM_SAN_JOSE_HID",0,E,f11.50a,7.50p,f8.33a,f4.33p
+32.9,"Pachuca, Hgo.|NDM_PACHUCA_HID",1,E,12.10p,8.10p,8.15a,4.15p

@@ -351,6 +351,7 @@
 @section A C
 0.0 | Mexico | 7.40 8.00
 13.1 | Lecheria | 8.11 8.31
+51.0 | San Agustin | e9.20 e9.40
 74.6 | San Lorenzo | 10.03 10.23
 146.6 | Oriental ar | 12.25 12.45
 146.6 | Oriental lv | 12.35 1.05
@@ -375,6 +376,7 @@
 159.1 | Oriental ar | 2.45 3.00
 159.1 | Oriental lv | 2.55 3.20
 231.1 | San Lorenzo | 5.15 5.45
+254.8 | San Agustin | e5.56 e6.26
 292.7 | Lecheria | 7.01 7.31
 305.7 | Mexico | 7.30 8.00
 
@@ -443,7 +445,7 @@
 60.9 | Mexico | 5.50
 
 @table t36s T36 Puebla - Oaxaca (August 1946); narrow gauge
-@cols 4 8-n 14 16 62-n 64-n 66 68
+@cols 4-n 8-n 14 16 62-n 64-n 66 68
 @days daily daily Mon,Wed,Fri daily Wed Sat,Sun Thu,Fri Wed,Sat
 @start 12.30p 6.20a 10.05p 5.20p 6.08a 10.58a 2.38p 6.48p
 @section A C
@@ -477,14 +479,14 @@
 228.0 | Puebla | 7.35 7.25 11.05 3.40 . . . .
 
 @table t37e T37 Mexico (San Lazaro) - Puebla (August 1946); narrow gauge
-@cols 4 42 14
+@cols 4-n 42 14
 @days daily daily Mon,Wed,Fri
 @start 7.20a 8.55p 5.00p
 @section A C
 0.0 | Mexico (San Lazaro) | 7.20 8.55 5.00
-24.2 | Texcoco | 8.08 10.09 -
-63.4 | San Lorenzo | 9.39 12.35 -
-106.9 | San Martin | 11.17 3.18 -
+24.2 | Texcoco | 8.08 10.09 e5.54
+63.4 | San Lorenzo | 9.39 12.35 e7.21
+106.9 | San Martin | 11.17 3.18 e8.58
 130.5 | Puebla | 12.10 4.35 9.50
 
 @table t37w T37 Mexico (San Lazaro) - Puebla (August 1946); narrow gauge
@@ -493,40 +495,28 @@
 @start 4.00p 10.35p 7.50a
 @section A C
 0.0 | Puebla | 4.00 10.35 7.50
-23.6 | San Martin | 4.50 12.01 -
-67.1 | San Lorenzo | 6.48 3.15 -
-106.3 | Texcoco | 8.25 5.11 -
+23.6 | San Martin | 4.50 12.01 e8.44
+67.1 | San Lorenzo | 6.48 3.15 e10.24
+106.3 | Texcoco | 8.25 5.11 e11.54
 130.5 | Mexico (San Lazaro) | 9.20 6.25 12.50
 
-@table t37e_a T37a Puebla - Oriental - Veracruz (August 1946); narrow gauge
-@cols 6-n 32-n 4-v 34-n
-@days daily daily daily daily
-@start 7.45a 2.00p 10.40a 7.15a
+@table t37e_a T37a Puebla - Oriental (August 1946); narrow gauge
+@cols 6-n 32-n
+@days daily daily
+@start 7.45a 2.00p
 @section A C
-0.0 | Puebla | 7.45 2.00 . .
-34.2 | Grajales | 9.34 3.46 . .
-50.3 | Oriental | 10.20 4.30 10.40 .
-80.8 | Perote | . . 11.59 .
-127.4 | Jalapa ar | . . 2.14 .
-127.4 | Jalapa lv | . . 2.34 7.15
-162.2 | El Carrizal | . . 4.18 8.58
-181.4 | Cardel | . . 5.23 9.59
-208.8 | Veracruz | . . 7.00 11.20
+0.0 | Puebla | 7.45 2.00
+34.2 | Grajales | 9.34 3.46
+50.3 | Oriental | 10.20 4.30
 
-@table t37w_a T37a Puebla - Oriental - Veracruz (August 1946); narrow gauge
-@cols 5-n 31-n 3-v 33-n
-@days daily daily daily daily
-@start 3.27p 10.03a 6.30a 3.15p
+@table t37w_a T37a Puebla - Oriental (August 1946); narrow gauge
+@cols 5-n 31-n
+@days daily daily
+@start 3.27p 10.03a
 @section A C
-0.0 | Veracruz | . . 6.30 3.15
-27.3 | Cardel | . . 7.52 4.35
-46.6 | El Carrizal | . . 8.58 5.38
-81.4 | Jalapa ar | . . 11.00 7.40
-81.4 | Jalapa lv | . . 11.20 .
-128.0 | Perote | . . 2.01 .
-158.4 | Oriental | 3.27 10.03 3.12 .
-174.6 | Grajales | 4.14 10.50 . .
-208.8 | Puebla | 6.00 12.30 . .
+0.0 | Oriental | 3.27 10.03
+16.1 | Grajales | 4.14 10.50
+50.3 | Puebla | 6.00 12.30
 
 @table t37e_b T37b Oriental - Teziutlan (August 1946); narrow gauge
 @cols 32-n
@@ -581,7 +571,7 @@
 135.5 | Mexico (San Lazaro) | 9.40 6.10 9.50 . .
 
 @table t39w T39 Puebla - Atencingo - Cuautla (March 1935); narrow gauge
-@cols 9-p 47
+@cols 9-n 47
 @days daily daily
 @start 8.10a 3.50p
 @section A C
@@ -597,7 +587,7 @@
 108.1 | Cuautla | 1.30 .
 
 @table t39e T39 Puebla - Atencingo - Cuautla (March 1935); narrow gauge
-@cols 10-p 48-n
+@cols 10-n 48-n
 @days daily daily
 @start 12.15p 5.55a
 @section A C

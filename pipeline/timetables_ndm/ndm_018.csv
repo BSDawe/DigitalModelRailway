@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=302 dir=down days="daily" kind=passenger
+#train col=c1 num=94 dir=down days="Wed,Fri,Sun" kind=passenger
+#train col=c2 num=301 dir=up days="daily" kind=passenger
+#train col=c3 num=93 dir=up days="Wed,Fri,Sun" kind=passenger
+#train col=c4 num=334 dir=down days="daily" kind=passenger
+#train col=c5 num=333 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Guadalajara, Jal.|SP_GUADALAJARA_JAL",1,E,10.20a,12.30a,6.05p,6.00a,5.35p,12.50p
+56.5,"Zacoalco, Jal.|NDM_ZACOALCO_JAL",0,E,12.17p,,3.56p,,8.00p,10.04a
+84.5,"Sayula, Jal.|NDM_SAYULA_JAL",0,E,1.27p,,2.55p,,9.24p,8.43a
+105.7,"Ciudad Guzman, Jal.|NDM_CIUDAD_GUZMAN_JAL",1,E,2.35p,4.37a,2.10p,2.03a,10.20p,7.50a
+123.1,"Tuxpan, Jal.|NDM_TUXPAN_JAL",0,E,3.14p,,1.01p,,,
+166.0,"Colima, Col.|NDM_COLIMA_COL",1,E,5.00p,7.02a,11.05a,10.42p,,
+205.8,"Cuyutlan, Col.|NDM_CUYUTLAN_COL",0,E,6.55p,,8.50a,,,
+225.0,"Manzanillo, Col.|NDM_MANZANILLO_COL",1,E,7.35p,9.40a,8.15a,8.15p,,

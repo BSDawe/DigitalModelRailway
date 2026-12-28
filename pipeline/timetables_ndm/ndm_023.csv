@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=63 dir=down days="daily" kind=passenger
+#train col=c1 num=64 dir=up days="daily" kind=passenger
+#train col=c2 num=82 dir=up days="daily" kind=passenger
+#train col=c3 num=79 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,6.05p,12.45p,,
+13.1,"Lecheria, Mex.|NDM_LECHERIA_MEX",1,E,6.38p,12.11p,,
+38.5,"El Rey, Mex.|NDM_EL_REY_MEX",1,E,ar 7.38p / lv 7.40p,ar 11.14a / lv 11.15a,,
+54.7,"Tepa, Hgo.|NDM_TEPA_HID",1,E,ar 8.20p / lv 8.35p,ar 10.25a / lv 10.40a,,
+83.9,"Ventoquipa, Hgo.|NDM_VENTOQUIPA_HID",1,E,ar 9.47p / lv 9.55p,ar 9.03a / lv 9.10a,3.31p,12.15p
+89.5,"Tulancingo, Hgo.|NDM_TULANCINGO_HID",1,E,10.08p,8.49a,3.16p,12.40p
+107.0,"Honey, Pue.|NDM_HONEY_PUE",1,E,11.00p,7.50a,2.05p,1.32p

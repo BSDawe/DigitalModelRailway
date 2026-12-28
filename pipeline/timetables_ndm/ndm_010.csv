@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=29 dir=down days="daily" kind=passenger
+#train col=c1 num=30 dir=up days="daily" kind=passenger
+#train col=c2 num=31 dir=down days="daily" kind=passenger
+#train col=c3 num=32 dir=up days="daily" kind=passenger
+#train col=c4 num=33 dir=down days="daily" kind=passenger
+#train col=c5 num=34 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.15a,8.55p,11.20a,7.10p,5.45p,12.25p
+26.1,"Salazar, Mex.|NDM_SALAZAR_MEX",0,E,9.46a,7.35p,1.06p,5.37p,7.32p,10.54a
+45.4,"Toluca, Mex.|NDM_TOLUCA_MEX",1,E,ar 10.30a / lv 10.40a,ar 6.30p / lv 6.40p,ar 2.00p / lv 2.20p,ar 4.15p / lv 4.30p,ar 8.25p / lv 8.35p,ar 9.35a / lv 9.45a
+83.3,"Flor de Maria, Mex.|NDM_FLOR_DE_MARIA_MEX",0,E,11.54a,5.10p,3.47p,2.43p,10.00p,8.08a
+101.9,"Tultenango, Mex.|NDM_TULTENANGO_MEX",1,E,ar 12.31p / lv 12.36p,ar 4.25p / lv 4.31p,ar 4.31p / lv 4.45p,ar 1.48p / lv 1.58p,10.45p,7.25a
+120.5,"Agua Buena, Mich.|NDM_AGUA_BUENA_MIC",0,E,,,5.34p,12.55p,,
+139.2,"Maravatio, Mich.|NDM_MARAVATIO_MIC",1,E,ar 1.57p / lv 2.17p,ar 2.50p / lv 2.56p,ar 6.20p / lv 6.30p,ar 11.38a / lv 11.58a,,
+177.7,"Acambaro, Gto.|NDM_ACAMBARO_GUA",1,E,ar 3.40p / lv 4.00p,ar 12.58p / lv 1.23p,8.00p,9.55a,,
+231.8,"Morelia, Mich.|NDM_MORELIA_MIC",0,E,5.45p,11.10a,,,,
+269.7,"Patzcuaro, Mich.|NDM_PATZCUARO_MIC",1,E,7.16p,9.40a,,,,
+280.9,"Ajuno, Mich.|NDM_AJUNO_MIC",1,E,7.54p,8.52a,,,,
+313.2,"Caltzontzin, Mich.|NDM_CALTZONTZIN_MIC",1,E,9.21p,7.14a,,,,
+316.9,"Uruapan, Mich.|NDM_URUAPAN_MIC",1,E,9.30p,7.05a,,,,

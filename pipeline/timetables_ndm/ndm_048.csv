@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=608 dir=down days="daily" kind=passenger
+#train col=c1 num=607 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Torreon, Coah.|NDM_TORREON_COA",1,E,4.15p,1.00p
+49.7,"Pedricena, Dgo.|NDM_PEDRICENA_DUR",0,E,ar 5.57p / lv 6.05p,ar 11.10a / lv 11.18a
+101.9,"Ignacio Allende, Dgo.|NDM_IGNACIO_ALLENDE_DUR",0,E,8.09p,9.27a
+157.2,"Durango, Dgo.|NDM_DURANGO_DUR",1,E,10.00p,7.30a

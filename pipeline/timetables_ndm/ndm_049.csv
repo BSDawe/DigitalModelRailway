@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=621 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=622 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Durango, Dgo.|NDM_DURANGO_DUR",1,E,8.30a,2.45p
+59.6,"Guatimape, Dgo.|NDM_GUATIMAPE_DUR",0,E,11.35a,11.45a
+103.8,"Santiago Papasquiaro, Dgo.|NDM_SANTIAGO_PAPASQUIARO_DUR",0,E,2.04p,9.16a
+135.5,"Tepehuanes, Dgo.|NDM_TEPEHUANES_DUR",1,E,3.35p,7.40a

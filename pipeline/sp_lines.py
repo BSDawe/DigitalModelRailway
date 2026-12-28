@@ -162,7 +162,8 @@ def mex():
                 c = ac(n); st = 'SON' if pt[1] > 26.3 else 'SIN' if pt[1] > 22.5 else 'NAY'
                 _MX[(c, st)] = (pt[0], pt[1], 'station')
     return _MX
-MXHAND = {('corral', 'SON'): (-109.9685279, 27.6305526, 'Corral, at the Tonichi branch junction (MexList; Claude)'),
+MXHAND = {('el paso union station', 'TX'): (-106.494617, 31.758012, 'El Paso Union Depot, on the line at the foot of San Francisco Street, 1.2 km west of the town point used before (Claude, 28 Dec 2026)'),
+          ('corral', 'SON'): (-109.9685279, 27.6305526, 'Corral, at the Tonichi branch junction (MexList; Claude)'),
           ('la dura', 'SON'): (-109.5725897, 28.3838022, 'La Dura, 78 mi along the MexList Tonichi branch from Corral (Claude, approximate)'),
           ('eldorado', 'SIN'): (-107.3712008, 24.3153471, 'Eldorado, the end of Brendan\'s Quila - Eldorado trace'),
           ('guadalajara', 'JAL'): (-103.3523223, 20.6558969, 'Guadalajara, the Nacionales de Mexico station: the end of Brendan\'s NdeM trace from Empalme de Orendain'),

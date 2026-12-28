@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=314 dir=down days="daily" kind=passenger
+#train col=c1 num=313 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Guadalajara, Jal.|SP_GUADALAJARA_JAL",1,E,10.00a,
+83.3,"Yurecuaro, Mich.|NDM_YURECUARO_MIC",1,E,ar 1.45p / lv 2.00p,10.45a
+109.4,"Zamora, Mich.|NDM_ZAMORA_MIC",1,E,3.39p,9.26a
+157.2,"Tinguindin, Mich.|NDM_TINGUINDIN_MIC",0,E,6.30p,6.15a
+169.1,"Los Reyes, Mich.|NDM_LOS_REYES_MIC",1,E,7.15p,5.15a

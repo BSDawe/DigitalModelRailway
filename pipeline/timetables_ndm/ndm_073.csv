@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 73 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c01e_1x num= dir=down days="daily" kind=passenger
+#train col=c01w_1x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,c01e_1x,c01w_1x
+0.0,"La Boquilla, Chih.|NDM_LA_BOQUILLA_CHH",1,E,10.00a,3.00p
+17.6,"Santa Rosalia, Chih.|NDM_SANTA_ROSALIA_CHH",1,E,11.30a,1.30p

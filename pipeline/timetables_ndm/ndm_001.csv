@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=5 dir=down days="daily" kind=passenger
+#train col=c2 num=2 dir=up days="daily" kind=passenger
+#train col=c3 num=6 dir=up days="daily" kind=passenger
+#train col=c4 num=7 dir=down days="daily" kind=passenger
+#train col=c5 num=8 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.30a,10.25p,7.50p,9.15a,,
+14.0,"San Cristobal, Mex.|NDM_SAN_CRISTOBAL_MEX",0,E,f9.01a,,f7.10p,,,
+21.0,"Tepexpan, Mex.|NDM_TEPEXPAN_MEX",1,E,9.14a,f11.09p,6.58p,f8.27a,,
+28.0,"Teotihuacan, Mex.|NDM_TEOTIHUACAN_MEX",0,E,9.30a,f11.23p,6.43p,f8.12a,,
+35.0,"Otumba, Mex.|NDM_OTUMBA_MEX",0,E,9.45a,f11.36p,6.31p,f8.00a,,
+38.0,"La Palma, Mex.|NDM_LA_PALMA_MEX",0,E,9.55a,f11.46p,6.23p,f7.52a,,
+42.0,"Ometusco, Mex.|NDM_OMETUSCO_MEX",1,E,10.09a,11.57p,6.15p,7.45a,,
+48.0,"Irolo, Hgo.|NDM_IROLO_HID",0,E,10.22a,f12.09a,5.58p,f7.29a,,
+58.0,"Apam, Hgo.|NDM_APAM_HID",0,E,10.43a,12.29a,5.40p,7.11a,,
+70.0,"Soltepec, Tlax.|NDM_SOLTEPEC_TLA",0,E,11.03a,,5.16p,,,
+77.0,"Guadalupe, Tlax.|NDM_GUADALUPE_TLA",0,E,11.21a,,4.55p,,,
+80.0,"Munoz, Tlax.|NDM_MUNOZ_TLA",1,E,11.30a,f1.09a,4.48p,f6.19a,,
+87.0,"Apizaco, Tlax.|NDM_APIZACO_TLA",1,E,ar 11.41a / lv 11.55a,ar 1.20a / lv 1.30a,ar 4.18p / lv 4.30p,ar 5.47a / lv 6.01a,,
+103.0,"Huamantla, Tlax.|NDM_HUAMANTLA_TLA",1,E,12.34p,f2.06a,3.46p,f5.15a,,
+113.0,"San Marcos, Pue.|NDM_SAN_MARCOS_PUE",1,E,12.57p,2.28a,3.21p,4.50a,,
+125.0,"Rinconada, Pue.|NDM_RINCONADA_PUE",0,E,1.18p,f2.47a,2.55p,f4.24a,,
+137.0,"San Andres, Pue.|NDM_SAN_ANDRES_PUE",0,E,1.45p,f3.13a,2.31p,f4.00a,,
+152.0,"Esperanza, Pue.|NDM_ESPERANZA_PUE",1,E,2.35p,3.53a,1.59p,3.28a,,
+155.0,"Boca del Monte, Pue.|NDM_BOCA_DEL_MONTE_PUE",0,E,2.46p,f4.03a,1.29p,,,
+169.0,"Maltrata, Ver.|NDM_MALTRATA_VER",0,E,3.39p,f4.53a,12.33p,f2.13a,,
+177.0,"Nogales, Ver.|NDM_NOGALES_VER",1,E,4.12p,f5.24a,12.00p,f1.40a,,
+182.0,"Orizaba, Ver.|NDM_ORIZABA_VER",1,E,ar 4.26p / lv 4.36p,ar 5.37a / lv 5.47a,ar 11.37a / lv 11.47a,ar 1.17a / lv 1.27a,8.35a,7.15p
+193.0,"Fortin, Ver.|NDM_FORTIN_VER",0,E,5.10p,f6.20a,11.04a,f12.44a,9.13a,6.38p
+198.0,"Cordoba, Ver.|NDM_CORDOBA_VER",1,E,5.32p,6.42a,10.49a,12.29a,9.37a,6.19p
+201.0,"Penuela, Ver.|NDM_PENUELA_VER",0,E,5.41p,f6.50a,10.31a,f12.08a,9.47a,5.59p
+203.0,"Paraje Nuevo, Ver.|NDM_PARAJE_NUEVO_VER",0,E,5.49p,f6.57a,10.24a,f12.01a,9.57a,5.49p
+210.0,"Atoyac, Ver.|NDM_ATOYAC_VER",0,E,6.10p,7.16a,10.06a,f11.43p,10.30a,5.05p
+216.0,"Paso del Macho, Ver.|NDM_PASO_DEL_MACHO_VER",0,E,6.33p,7.39a,9.48a,11.25p,10.53a,4.43p
+224.0,"Camaron, Ver.|NDM_CAMARON_VER",0,E,6.50p,f7.54a,9.24a,f11.01p,11.12a,4.08p
+238.0,"Soledad, Ver.|NDM_SOLEDAD_VER",0,E,7.19p,8.22a,8.51a,10.28p,11.45a,3.24p
+245.0,"Purga, Ver.|NDM_PURGA_VER",0,E,7.34p,8.36a,8.36a,f10.13p,12.02p,2.58p
+254.0,"Tejeria, Ver.|NDM_TEJERIA_VER",0,E,f7.53p,f8.55a,f8.16a,f9.54p,f12.25p,f2.31p
+264.0,"Veracruz, Ver.|NDM_VERACRUZ_VER",1,E,8.20p,9.20a,7.50a,9.30p,12.55p,2.01p

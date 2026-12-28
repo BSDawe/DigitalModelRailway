@@ -1,0 +1,44 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=8 dir=down days="daily" kind=passenger
+#train col=c1 num=7 dir=up days="daily" kind=passenger
+#train col=c2 num=20 dir=down days="daily" kind=passenger
+#train col=c3 num=19 dir=up days="daily" kind=passenger
+#train col=c4 num=288 dir=down days="Mon,Fri" kind=passenger
+#train col=c5 num=20 dir=down days="daily" kind=passenger
+#train col=c6 num=287 dir=up days="Tue,Sat" kind=passenger
+#train col=c7 num=19 dir=up days="daily" kind=passenger
+#train col=c8 num=81 dir=up days="daily" kind=passenger
+#train col=c9 num=82 dir=down days="daily" kind=passenger
+#train col=c10 num=21 dir=up days="daily" kind=passenger
+#train col=c11 num=22 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"El Paso (Union Station), Tex.|SP_EL_PASO_UNION_STATION_TX",1,E,4.05p,10.15a,,,,,,,,,,
+3.0,"Ciudad Juarez, Chih.|NDM_CIUDAD_JUAREZ_CHH",1,E,5.20p,9.15a,,,,,,,,,,
+114.0,"Moctezuma, Chih.|NDM_MOCTEZUMA_CHH",0,E,ar 8.40p / lv 9.00p,ar 4.46a / lv 4.56a,,,,,,,,,,
+227.0,"Chihuahua, Chih.|NDM_CHIHUAHUA_CHH",1,E,ar 12.40a / lv 12.46a,ar 1.02a / lv 1.05a,,,9.22a,,5.17p,,,,,
+281.0,"Meoqui, Chih.|NDM_MEOQUI_CHH",0,E,2.33a,11.00p,,,11.13a,,3.15p,,,,,
+327.0,"Santa Rosalia, Chih.|NDM_SANTA_ROSALIA_CHH",1,E,4.08a,9.17p,,,12.51p,,1.26p,,,,,
+373.0,"Jimenez, Chih.|NDM_JIMENEZ_CHH",1,E,ar 5.30a / lv 5.50a,ar 7.40p / lv 8.00p,,,2.10p,,12.10p,,,,,
+419.0,"Escalon, Chih.|NDM_ESCALON_CHH",1,E,7.17a,6.02p,,,,,,,,,,
+494.0,"Bermejillo, Dgo.|NDM_BERMEJILLO_DUR",0,E,9.20a,3.46p,,,,,,,,,,
+517.0,"Gomez Palacio, Dgo.|NDM_GOMEZ_PALACIO_DUR",1,E,10.10a,3.00p,,,,,,,,,,
+521.0,"Torreon, Coah.|NDM_TORREON_COA",1,E,ar 10.20a / lv 10.40a,ar 2.25p / lv 2.45p,,,,,,,,,,
+564.0,"Jimulco, Coah.|NDM_JIMULCO_COA",0,E,11.59a,1.10p,,,,,,,,,,
+645.0,"Camacho, Zac.|NDM_CAMACHO_ZAC",0,E,2.56p,10.55a,,,,,,,,,,
+698.0,"La Colorada, Zac.|NDM_LA_COLORADA_ZAC",0,E,4.27p,9.19a,,,,,,,,,,
+719.0,"Felipe Pescador, Zac.|NDM_FELIPE_PESCADOR_ZAC",1,E,ar 5.05p / lv 5.30p,ar 8.15a / lv 8.40a,,,,,,,,,,
+754.0,"Fresnillo, Zac.|NDM_FRESNILLO_ZAC",0,E,,,,,,2.35p,,12.40p,,,,
+788.0,"Zacatecas, Zac.|NDM_ZACATECAS_ZAC",1,E,ar 7.46p / lv 8.06p,ar 6.01a / lv 6.11a,,,,ar 3.52p / lv 4.02p,,ar 11.26a / lv 11.36a,,,,
+839.0,"Rincon de Romos, Ags.|NDM_RINCON_DE_ROMOS_AGU",0,E,9.58p,4.02a,,,,5.48p,,9.26a,,,,
+863.0,"Aguascalientes, Ags.|NDM_AGUASCALIENTES_AGU",1,E,ar 10.45p / lv 11.10p,ar 2.55a / lv 3.15a,8.25a,11.10p,,6.35p,,8.40a,,,,
+931.0,"Lagos, Jal.|NDM_LAGOS_JAL",1,E,1.38a,12.36a,11.02a,8.42p,,,,,11.30a,2.30p,,
+968.0,"Leon, Gto.|NDM_LEON_GUA",1,E,2.57a,11.23p,12.19p,7.25p,,,,,10.16a,3.45p,,
+989.0,"Silao, Gto.|NDM_SILAO_GUA",1,E,3.43a,10.39p,1.01p,6.37p,,,,,9.33a,4.35p,,
+1007.0,"Irapuato, Gto.|NDM_IRAPUATO_GUA",1,E,ar 4.20a / lv 4.50a,ar 9.35p / lv 10.00p,1.45p,5.50p,,,,,8.50a,5.15p,1.40p,5.35p
+1020.0,"Salamanca, Gto.|NDM_SALAMANCA_GUA",1,E,5.18a,9.13p,,,,,,,,,1.15p,6.02p
+1045.0,"Celaya, Gto.|NDM_CELAYA_GUA",1,E,6.21a,8.19p,,,,,,,,,9.20a,7.00p
+1062.0,"Mariscala, Gto.|NDM_MARISCALA_GUA",1,E,6.56a,7.31p,,,,,,,,,,
+1075.0,"Queretaro, Qro.|NDM_QUERETARO_QUE",1,E,7.26a,7.13p,,,,,,,,,8.20a,8.10p
+1110.0,"San Juan del Rio, Qro.|NDM_SAN_JUAN_DEL_RIO_QUE",1,E,ar 8.38a / lv 8.53a,ar 5.45p / lv 5.55p,,,,,,,,,,
+1179.0,"Tula, Hgo.|NDM_TULA_HID",1,E,11.49a,3.02p,,,,,,,,,,
+1228.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,1.55p,12.50p,,,,,,,,,,

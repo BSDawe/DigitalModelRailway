@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=56 dir=down days="Sun" kind=passenger
+#train col=c2 num=53 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=55 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cuautla, Mor.|NDM_CUAUTLA_MOR",1,E,3.15p,6.35p,12.05p,11.05a
+14.3,"Yautepec, Mor.|NDM_YAUTEPEC_MOR",1,E,4.14p,7.34p,11.03a,10.03a
+30.5,"Tlaltizapan, Mor.|NDM_TLALTIZAPAN_MOR",0,E,5.08p,8.28p,9.48a,8.48a
+37.3,"Jojutla, Mor.|NDM_JOJUTLA_MOR",0,E,5.45p,9.05p,9.18a,8.18a
+50.4,"Puente de Ixtla, Mor.|NDM_PUENTE_DE_IXTLA_MOR",1,E,6.25p,9.45p,8.30a,7.30a

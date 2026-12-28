@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="daily" kind=passenger
+#train col=c1 num=48 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Puebla, Pue.|NDM_PUEBLA_PUE",1,E,4.50p,11.50a
+5.0,"Los Arcos, Pue.|NDM_LOS_ARCOS_PUE",0,E,5.04p,11.30a
+8.7,"Cholula, Pue.|NDM_CHOLULA_PUE",1,E,5.23p,11.20a
+29.2,"Atlixco, Pue.|NDM_ATLIXCO_PUE",1,E,ar 6.35p / lv 7.00p,9.50a
+52.8,"Matamoros, Pue.|NDM_MATAMOROS_PUE",1,E,8.22p,7.52a
+65.9,"Atencingo, Pue.|NDM_ATENCINGO_PUE",1,E,ar 9.05p / lv 9.30p,ar 6.30a / lv 6.55a
+78.3,"Tlancualpican, Pue.|NDM_TLANCUALPICAN_PUE",1,E,10.05p,6.00a

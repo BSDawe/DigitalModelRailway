@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V556, 28 Dec 2026
+- [x] National Railways of Mexico, with the Mexican Railway, the Mexico North-Western (asked for since V514) and the short lines: built on MexList's track. Honey and Apulco are separate branches out of Tulancingo.
+
 ## Closed 13 Dec 2026 (Brendan: done; checked by Claude)
 
 - [x] Cleveland Union Terminal named in full (queued 13 Dec 2026): done V404, "Union Terminal, Cleveland".

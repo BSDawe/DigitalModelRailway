@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=708 dir=down days="daily" kind=mixed
+#train col=c1 num=710 dir=down days="daily" kind=mixed
+#train col=c2 num=707 dir=up days="daily" kind=mixed
+#train col=c3 num=709 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Barroteran, Coah.|NDM_BARROTERAN_COA",1,E,12.55p,4.30p,12.15p,4.00p
+6.8,"Las Esperanzas, Coah.|NDM_LAS_ESPERANZAS_COA",0,E,1.15p,4.53p,11.58a,3.43p
+19.9,"Palau, Coah.|NDM_PALAU_COA",0,E,1.58p,5.49p,11.03a,3.00p
+25.5,"Muzquiz, Coah.|NDM_MUZQUIZ_COA",1,E,2.20p,6.15p,10.30a,2.40p

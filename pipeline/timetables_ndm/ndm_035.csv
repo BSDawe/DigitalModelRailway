@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=278 dir=down days="daily" kind=passenger
+#train col=c1 num=277 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Saltillo, Coah.|NDM_SALTILLO_COA",1,E,8.35a,3.35p
+37.3,"General Cepeda, Coah.|NDM_GENERAL_CEPEDA_COA",0,E,10.25a,1.59p
+94.5,"Parras, Coah.|NDM_PARRAS_COA",0,E,ar 12.26p / lv 12.46p,ar 11.35a / lv 11.55a
+151.0,"Hornos, Coah.|NDM_HORNOS_COA",0,E,2.43p,9.34a
+186.4,"Torreon, Coah.|NDM_TORREON_COA",1,E,3.55p,8.20a

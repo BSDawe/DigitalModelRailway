@@ -1,0 +1,39 @@
+# Four short lines of Mexico, Official Guide, May 1948. Central time. f: flag stop; places with 'f -' and no time are passed over.
+= N1 Escalon - Sierra Mojada, the Mexican Northern Railway (April 1948); mixed, Saturday only
+km
+0 Escalon;12 La India;24 Mercurio;30 Mariposa;34 La Morita;41 La Gloria;47 Carrillo;70 Guimbalete;90 Estanque;104 Rincon (Coah.);109 El Puerto;110.5 El Oro (Coah.);116 Atravesada;125 Sierra Mojada
+> n01e
+M1-n K a: @Escalon 7.00 7.20 7.43 - 8.00 - 8.22 9.06 9.40 10.08 - 10.26 - 11.10
+> n01w up
+M2-n K p: @Escalon 5.45 5.20 4.54 - 4.24 - 3.45 2.50 2.10 1.42 - 1.30 - 1.00
+= C1 La Boquilla - Santa Rosalia, the Camargo & Western Railroad (April 1948)
+mi
+0 La Boquilla;20.4 Santa Rosalia
+> c01e
+X1 D a: @La Boquilla 9.00 10.30
+> c01w up
+X1 D p: @La Boquilla 2.00 12.30
+= Z1 Saltillo - Concepcion, the Coahuila & Zacatecas Railway (March 1948)
+mi
+0 Saltillo;67 Avalos;78 Concepcion
+> z01s
+X1 S a: @Saltillo 7.00 10.48 11.45
+> z01n up
+X1 S p: @Saltillo 6.00 1.50 1.00
+= Z2 Avalos - San Pedro, San Pedro Branch of the Coahuila & Zacatecas (March 1948); Wednesday only
+mi
+0 Avalos;17 San Pedro (Zac.)
+> z02s
+X1 Wed a: @Avalos 10.55 12.00
+> z02n up
+X1 Wed p: @Avalos 1.45 12.45
+= A1 Minatitlan - Hibueras, the Minatitlan al Carmen Railroad (March 1948)
+# La Bomba (1.24 miles) has no time printed.
+mi
+0 Minatitlan;6.83 Hibueras
+> a01e
+X1 D a: @Minatitlan 6.00 6.30
+X2 D p: @Minatitlan 3.40 4.10
+> a01w up
+X1 D a: @Minatitlan 7.55 7.25
+X2 D p: @Minatitlan 5.15 4.45

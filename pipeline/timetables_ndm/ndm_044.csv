@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=307 dir=down days="daily" kind=passenger
+#train col=c1 num=308 dir=up days="daily" kind=passenger
+#train col=c2 num=305 dir=down days="daily" kind=passenger
+#train col=c3 num=306 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Guadalajara, Jal.|SP_GUADALAJARA_JAL",1,E,10.10a,5.40p,4.20p,11.35a
+25.5,"Orendain, Jal.|SP_EMPALME_DE_ORENDAIN_JAL",0,E,11.29a,4.00p,5.26p,10.23a
+43.5,"La Vega, Jal.|NDM_LA_VEGA_JAL",1,E,12.36p,2.50p,6.10p,9.35a
+55.9,"Ameca, Jal.|NDM_AMECA_JAL",1,E,1.20p,2.00p,,

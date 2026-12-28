@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 72 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=603 dir=down days="daily" kind=passenger
+#train col=c1 num=605 dir=down days="daily" kind=passenger
+#train col=c2 num=604 dir=up days="daily" kind=passenger
+#train col=c3 num=606 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Empalme Distrito Sombrerete, Zac.|NDM_EMPALME_DISTRITO_SOMBRERETE_ZAC",1,E,12.03p,12.17p,12.53p,1.07p
+5.6,"Sombrerete, Zac.|NDM_SOMBRERETE_ZAC",1,E,12.21p,12.36p,12.36p,12.51p

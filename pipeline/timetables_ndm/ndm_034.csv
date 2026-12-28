@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/ndm_lines.py (the notes are with the transcriptions, timetables_ndm/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="daily" kind=passenger
+#train col=c1 num=42 dir=up days="daily" kind=passenger
+#train col=c2 num=42 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Zitacuaro, Mich.|NDM_ZITACUARO_MIC",1,E,8.05a,,6.10p
+26.7,"La Junta, Mich.|NDM_LA_JUNTA_MIC",1,E,9.28a,,4.58p
+29.2,"Angangueo, Mich.|NDM_ANGANGUEO_MIC",1,E,9.42a,4.48p,4.48p
+31.7,"La Junta, Mich.|NDM_LA_JUNTA_MIC",1,E,9.52a,4.34p,
+60.9,"Maravatio, Mich.|NDM_MARAVATIO_MIC",1,E,11.25a,3.00p,

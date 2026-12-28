@@ -5709,3 +5709,14 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 555
 
 28 December 2026 (Brendan). In the planner the nine 'L' stations on the Loop that the North Shore Line called at count as Chicago (ALSO in planner/router.js). A journey uses the Loop stop that serves best (Clark & Lake northbound, Randolph & Wells inbound) and no longer runs on to Roosevelt Road. Grand Avenue and Merchandise Mart, north of the Loop, are still chosen by name.
+
+## Version 556
+
+28 December 2026 (Brendan). The railways of Mexico, from the Official Guide, May 1948, pages 1181 - 1186 and the short lines, on MexList's track: 74 lines, 281 trains, 383 stations.
+- National Railways of Mexico, Tables 1 - 49; under their own names the Tehuantepec National (12) and the Veracruz to Alvarado (14); the Mexican Railway; the Mexico North-Western; the Mexican Northern; the Camargo & Western; the Coahuila & Zacatecas; the Minatitlan al Carmen. Each in its own colour (Brendan); the Mexican Railway Tyrian purple, its wires Esperanza - Paso del Macho (103 km) drawn solid.
+- The National's tables carry dates of their own, 1935 - 1948; used as printed, the date in each line's source. All Central time, El Paso Mountain. Tables marked "Traffic suspended" (32, 44, 48) are left out.
+- Table 37's narrow-gauge trains Oriental - Jalapa - Veracruz (August 1946) are left out: the Short Line of February 1948 (Table 33) had taken over that road. Kept behind '#-' in tables2.txt.
+- Valley of Mexico: Buenavista at Brendan's point; today's suburban track stands for the old way into it; the Mexican Railway goes out by La Villa, dashed out of the station (1 km) and La Villa - Xalostoc (4 km). The Short Line goes by Lecheria, El Rey and San Agustin, which fits its printed 99 km; San Agustin's times are estimated.
+- Trains that change number in a column are joined: 9 - 94, 93 - 10, 301 - 6 and 313 - 334 at Guadalajara, 202 - 204 and 203 - 201 at Ixtepec, 33 - 3 and 4 - 34 at Tultenango, 46 - 48 at Cuernavaca on Sunday, 273 - 504 and 503 - 274 at Hipolito (Claude's reading).
+- Dashed, no trace on file: San Luis Potosi - San Felipe - Dolores Hidalgo - San Miguel Allende (the old main line), the Mexican Railway's four branches, Rio Verde, El Mante, Tlahualilo and Torreon - Matamoros - Gregorio Garcia, La Boquilla, the last mile to Guanajuato; and track rebuilt after 1948 south of Saltillo, near San Luis Potosi and near Jalapa.
+- El Paso Union Station moved 1.2 km west to the depot; the National's trains cross the river to it.
