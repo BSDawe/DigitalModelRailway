@@ -62,7 +62,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
-  El Paso Union Depot (the S.P.'s trains from the east stop 1.2 km short of it); St. Joseph Union Depot.
+  El Paso Union Depot (and the National Railways of Mexico over the river to it); St. Joseph Union Depot.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
