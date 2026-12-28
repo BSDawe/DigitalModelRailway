@@ -5705,3 +5705,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Waiting for the first train and at changes counts. The train that arrives first is followed, whichever line it is on.
 - `reach()` in planner/router.js: one scan from the start to everywhere. tools/check_planner.js compares it with the independent search on 40 pairs.
 - Also: Kingston (CN) and Oshawa (CN) said Canadian Pacific station in their panels; the key on the map showed a square for a railway station.
+
+## Version 555
+
+28 December 2026 (Brendan). In the planner the nine 'L' stations on the Loop that the North Shore Line called at count as Chicago (ALSO in planner/router.js). A journey uses the Loop stop that serves best (Clark & Lake northbound, Randolph & Wells inbound) and no longer runs on to Roosevelt Road. Grand Avenue and Merchandise Mart, north of the Loop, are still chosen by name.

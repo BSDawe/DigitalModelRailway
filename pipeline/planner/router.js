@@ -110,6 +110,8 @@ function links(net) {
 // the end of the line may be the far end of town (Ocean City).
 const CITIES = new Set(['Chicago', 'New York', 'Brooklyn', 'Newark', 'Philadelphia', 'Boston', 'Baltimore', 'Pittsburgh', 'Buffalo', 'Cleveland', 'Detroit', 'Cincinnati', 'Indianapolis', 'Louisville', 'Milwaukee', 'Minneapolis', 'St. Paul', 'Duluth', 'St. Louis',
   'Kansas City', 'Omaha', 'Denver', 'Atlanta', 'Birmingham', 'Memphis', 'Nashville', 'New Orleans', 'Houston', 'Dallas', 'Richmond', 'Norfolk', 'Los Angeles', 'San Francisco', 'Seattle', 'Vancouver', 'Montreal', 'Toronto']);
+// Stops that count as the city as well, though no train ends there: the 'L' stations on the Loop, for the North Shore Line (Brendan, 28 Dec 2026). One gets on or off at the first that serves, not at the end of the line
+const ALSO = new Set(['CNSM_ADAMS_WABASH', 'CNSM_MADISON_WABASH', 'CNSM_RANDOLPH_WABASH', 'CNSM_CLARK_LAKE', 'CNSM_RANDOLPH_WELLS', 'CNSM_MADISON_WELLS', 'CNSM_QUINCY_WELLS', 'CNSM_LASALLE_VB', 'CNSM_DEARBORN_STATE_VB']);
 function downtown(net, g) {
   if (!CITIES.has(g[0].city)) return g;
   const { cs, ci, start } = net; if (!net.runs) { net.runs = net.st.map(() => new Set()); net.ends = new Int32Array(net.st.length);
@@ -122,6 +124,7 @@ function downtown(net, g) {
     let own = 0; for (const c of net.runs[s.i]) if (!keep.some(t => net.ends[t.i] >= 8 && net.runs[t.i].has(c))) own++;
     if (own >= Math.max(1, 0.1 * n(s)) || (term.includes(s) && own)) keep.push(s);
   }
+  for (const s of g) if (ALSO.has(s.gid) && !keep.includes(s)) keep.push(s);
   return keep.sort((a, b) => (a === lead ? -1 : b === lead ? 1 : 0) || b.calls - a.calls);
 }
 
@@ -242,8 +245,8 @@ function tidy(net, legs, from, to, t0, tEnd, o) {
   }
   const f = legs[0], z = legs[legs.length - 1];
   // the ride is taken from, and to, the last terminal on the train's way, past the city's other stations (Van Buren Street between Central Station and Randolph Street)
-  if (src.size > 1 && !f.link) { const c = net.city.get(cs[f.board]); for (let j = f.board - 1; j >= start[ci[f.board]] && (src.has(cs[j]) || (c && net.city.get(cs[j]) === c)) && cd[j] + f.iw * WEEK >= t0; j--) if (src.has(cs[j])) f.board = j; }
-  if (to.size > 1) { const c = net.city.get(cs[z.alight]); for (let j = z.alight + 1; j < start[ci[z.board] + 1] && (to.get(cs[j]) === 0 || (c && net.city.get(cs[j]) === c)) && ca[j] + z.iw * WEEK <= tEnd; j++) if (to.get(cs[j]) === 0) z.alight = j; }
+  if (src.size > 1 && !f.link && !ALSO.has(st[cs[f.board]].gid)) { const c = net.city.get(cs[f.board]); for (let j = f.board - 1; j >= start[ci[f.board]] && (src.has(cs[j]) || (c && net.city.get(cs[j]) === c)) && cd[j] + f.iw * WEEK >= t0; j--) if (src.has(cs[j])) f.board = j; }
+  if (to.size > 1 && !ALSO.has(st[cs[z.alight]].gid)) { const c = net.city.get(cs[z.alight]); for (let j = z.alight + 1; j < start[ci[z.board] + 1] && (to.get(cs[j]) === 0 || (c && net.city.get(cs[j]) === c)) && ca[j] + z.iw * WEEK <= tEnd; j++) if (to.get(cs[j]) === 0) z.alight = j; }
   return legs;
 }
 
