@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger name="Texas Zephyr"
+#train col=c1 num=27 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Denver, Colo.|UP_DENVER_CO",1,E,3.00p,9.00p
+10.7,"Littleton, Colo.|DRG_LITTLETON_CO",1,E,,f9.19p
+32.1,"Castle Rock, Colo.|ATSF_CASTLE_ROCK_CO",1,E,,f9.47p
+51.4,"Palmer Lake, Colo.|DRG_PALMER_LAKE_CO",1,E,,f10.23p
+74.5,"Colorado Springs, Colo.|DRG_COLORADO_SPRINGS_CO",1,E,4.40p,11.05p
+118.5,"Pueblo, Colo.|ATSF_PUEBLO_CO",1,E,ar 5.27p / lv 5.30p,ar 12.00a / lv 12.20a
+143.4,"Cedarwood, Colo.|DRG_CEDARWOOD_CO",0,E,,f1.11a
+171.6,"Walsenburg, Colo.|DRG_WALSENBURG_CO",1,E,6.40p,2.10a
+179.6,"Mayne, Colo.|CBQ_MAYNE_CO",0,E,,f2.24a
+182.3,"Monson, Colo.|CBQ_MONSON_CO",0,E,,f2.27a
+187.3,"Rugby, Colo.|CBQ_RUGBY_CO",0,E,,f2.36a
+190.8,"Lynn, Colo.|CBQ_LYNN_CO",0,E,,f2.40a
+197.9,"Ludlow, Colo.|CBQ_LUDLOW_CO",0,E,,f2.48a
+212.4,"Trinidad, Colo.|CBQ_TRINIDAD_CO",1,E,ar 7.35p / lv 7.45p,ar 3.15a / lv 3.40a
+228.2,"Garcia, Colo.|CBQ_GARCIA_CO",0,E,,f4.04a
+240.4,"Abeyta, Colo.|CBQ_ABEYTA_CO",0,E,,f4.31a
+250.4,"Trinchera, Colo.|CBQ_TRINCHERA_CO",0,E,,4.49a
+257.6,"Watervale, Colo.|CBQ_WATERVALE_CO",0,E,,f5.05a
+262.3,"Branson, Colo.|CBQ_BRANSON_CO",0,E,,5.15a
+282.1,"Folsom, N. Mex.|CBQ_FOLSOM_NM",1,E,,5.58a
+292.4,"Des Moines, N. Mex.|CBQ_DES_MOINES_NM",0,E,,6.18a
+299.5,"Grande, N. Mex.|CBQ_GRANDE_NM",0,E,,f6.28a
+311.1,"Grenville, N. Mex.|CBQ_GRENVILLE_NM",0,E,,6.46a
+319.8,"Mt. Dora, N. Mex.|CBQ_MT_DORA_NM",0,E,,6.59a
+337.6,"Clayton, N. Mex.|CBQ_CLAYTON_NM",1,E,10.23p,7.30a
+348.4,"Texline, Tex.|CBQ_TEXLINE_TX",1,E,10.37p,7.50a

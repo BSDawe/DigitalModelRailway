@@ -1,0 +1,517 @@
+# The Chicago, Burlington & Quincy, Official Guide, May 1948, pages 1030 - 1037 (g and the double-cross sign on page 1037: Monday, Wednesday, Friday and Tuesday, Thursday, Saturday; Brendan's images, 27 Dec 2026; private repo scans/og1948_burlington/). Form: gen.py's docstring.
+# Columns headed by several numbers are cut where the number changes. Trains 6, 7, 10, 11 of Table 6: motor cars Galesburg - Quincy; their Chicago times are other trains' (Table 1). No. 3 / 4: Hannibal - Quincy by Nos. 18 / 19 (Table 9).
+= T6 Chicago - Quincy - Kansas City
+0 Chicago;14 La Grange;38 Aurora;83 Mendota;104 Princeton;131 Kewanee;162 Galesburg;172 Abingdon;178 St. Augustine;183 Avon;185 Prairie City;191 Bushnell;196 Bardolph;202 Macomb;209 Colchester;212 Tennessee;217 Colmar;222 Plymouth;226 Augusta;232 La Prairie;235 Golden;241 Camp Point;246 Coatsburg;248 Paloma;251 Fowler;255 Ewbanks;262 Quincy;276 Palmyra;280 Woodland;285 Ely;292 Monroe City;298 Hunnewell;303 Lakenan;308 Shelbina;314 Lentner;320 Clarence;324 Anabel;332 Macon;337 Bevier;341 Callao;348 New Cambria;356 Bucklin;362 St. Catherine;366 Brookfield;371 Laclede;378 Meadville;383 Wheeling;392 Chillicothe;397 Utica (Mo.);403 Mooresville;408 Breckenridge;413 Nettleton;419 Hamilton;425 Kidder;432 Cameron;433 Cameron Junction;448 Lathrop;472 Liberty (Mo.);485 North Kansas City;490 Kansas City
+> t06w
+7 S a motor: @Galesburg 7.45 8.07 8.16 8.23 8.30 8.50 8.58 9.05 9.25 9.30 9.40 9.50 10.02 10.14 10.20 10.32 10.40 10.45 10.51 f10.55 11.10
+11 D p motor: @Galesburg 5.00 5.18 5.27 5.35 5.41 5.55 6.05 6.15 6.30 6.34 6.42 6.51 7.01 7.11 7.16 7.28 f7.38 f7.42 f7.48 f7.55 8.10
+3 D a: Galesburg 3.10;Abingdon 3.32;Avon f3.46;Bushnell 4.11;Macomb 4.30;Colchester 4.45;Plymouth 5.06;Augusta 5.17;Golden 5.34;Camp Point 5.50;Quincy 6.30
+3-b D p: @Palmyra 12.31 f12.38 f12.46 12.58 1.09 f1.16 1.28 f1.36 1.48 f1.55 2.10 2.19 2.25 2.36 2.49 f2.59 3.10/3.17 3.33 3.44 3.53 4.08 4.16 4.26 4.33 f4.42 4.52 5.01 - 5.15/5.30 5.55 6.35 f6.58 7.30
+55 D p American Royal: Galesburg 10.30;Abingdon h10.47;Bushnell 11.10;Macomb 11.22;Augusta x11.54;Quincy 12.40/1.00;Palmyra 1.25;Monroe City f1.53;Shelbina 2.17;Clarence f2.34;Macon 2.55;Bevier y3.03;Bucklin 3.31;Brookfield 3.45/3.55;Laclede b4.04;Meadville b4.14;Chillicothe 4.36;Breckenridge b4.58;Hamilton 5.15;Kidder b5.24;Cameron Junction 5.37/5.51;Liberty (Mo.) 6.52;North Kansas City v7.13;Kansas City 7.45
+> t06e up
+56 D p American Royal: Kansas City 8.00;Liberty (Mo.) 8.28;Lathrop u9.02;Cameron Junction 9.22/9.39;Hamilton 10.00;Chillicothe 10.46;Laclede 11.21;Brookfield 11.30/11.40;Bucklin f11.58;Bevier p12.23;Macon 12.36;Clarence f12.53;Shelbina 1.11;Monroe City f1.35;Palmyra f2.03;Quincy 2.37/2.45;Macomb 3.58;Bushnell x4.11;Abingdon c4.34;Galesburg 4.55
+4 D a: @Palmyra 5.36 f5.28 f5.20 5.10 4.59 f4.51 4.43 f4.34 4.25 f4.18 4.08 3.57 3.51 3.40 3.28 f3.18 3.00/3.10 2.45 2.31 2.23 2.10 f1.56 f1.46 1.36 f1.26 1.16 1.05 - 12.35/12.50 11.59 11.15 10.57 10.45
+4-b D p: @Galesburg 1.00 12.43 f12.32 12.27 f12.24 12.15 f12.02 11.55 11.35 - 11.21 11.16 11.08 f10.57 10.54 10.43 f10.31 f10.28 f10.24 - 10.05
+10 S a motor: @Galesburg 9.45 9.22 9.10 9.02 8.55 8.45 8.35 8.27 8.15 8.10 8.01 7.56 7.49 7.40 7.35 7.25 7.15 7.10 7.04 f7.00 6.45
+6-q D p motor: @Galesburg 4.10 3.45 3.32 3.25 3.20 3.10 2.53 2.45 2.30 2.21 2.11 2.03 1.56 1.45 1.40 1.30 1.17 1.12 1.07 1.00 12.45
+= T6b Cameron Junction - St. Joseph
+433 Cameron Junction;439 Osborn;447 Stewartsville;451 Hemple;455 Easton;462 Saxton;468 St. Joseph
+> t06w_j
+MX1 D p: @Cameron Junction 5.30 5.40 5.53 f6.05 f6.15 f6.26 6.55
+X2 D a: @Cameron Junction 6.10 6.23 6.35 f6.45 6.54 f7.09 7.30
+> t06e_j up
+X1 D p: @Cameron Junction 9.10 8.58 8.48 f8.43 f8.36 - 8.15
+MX2 D a: @Cameron Junction 12.48 12.29 12.15 12.05 11.58 f11.48 11.32
+= T7a Hannibal - Palmyra
+120 Hannibal;126 White Bear;128 Withers' Mill;134 Palmyra
+> t07w_h
+3-b D p: Hannibal 12.01;Withers' Mill f12.18;Palmyra 12.31
+> t07e_h up
+4 D p: Palmyra 5.36;Withers' Mill f5.45;Hannibal 6.05
+= T7b St. Joseph - Table Rock
+64 St. Joseph;77 Nodaway;84 Forbes;92 Forest City;98 Napier;102 Fortescue;108 Rulo;113 Preston;118 Falls City;124 Salem (Neb.);132 Dawson;138 Humboldt;146 Table Rock
+> t07w_t
+41 D p: @St. Joseph 12.14 f12.38 f12.47 1.00 1.10 1.15 1.28 1.38 1.51 2.01 2.12 2.22 2.44
+43 D p: St. Joseph 7.42;Falls City 8.53;Humboldt f9.21;Table Rock 9.32
+> t07e_t up
+44 D a: Table Rock 2.35;Humboldt 2.51;Dawson 3.04;Salem (Neb.) 3.17;Falls City 3.36;Rulo 3.55;Fortescue f4.05;St. Joseph 5.00
+42 D p: @St. Joseph 4.10 f3.50 f3.41 3.30 - 3.09 2.59 2.49 2.32 2.22 2.12 1.58 1.45
+= T7c Table Rock - McCook
+0 Table Rock;8 Pawnee;20 Burchard;24 Armour (Neb.);28 Liberty (Neb.);39 Wymore;49 Odell;57 Diller;61 Shea;67 Endicott;81 Reynolds;91 Hubbell;98 Chester;106 Byron;115 Hardy;123 Superior;129 Bostwick;137 Guide Rock;148 Red Cloud;155 Inavale;160 Riverton (Neb.);171 Franklin (Neb.);176 Bloomington;181 Naponee;188 Republican;193 Alma;199 Orleans;212 Oxford;265 McCook
+> t07w_o
+15-b D p: @Table Rock 10.15 10.30 10.50 - 11.05 12.25 12.50 1.05 - 1.22 - - 2.09 f2.22 f2.35 2.54 - 3.18 3.54 f4.04 f4.15 4.35 f4.42 f4.51 5.12 5.23 5.43 6.05
+17 D p motor: @Table Rock 2.50 3.03 3.23 f3.29 3.38 4.05 4.23 4.37 f4.44 4.54 5.19 5.34 5.49 6.05 6.27 6.43 6.55 7.07 7.34 7.44 7.55 8.13 8.20 8.38 8.56 9.11 9.25 9.45
+> t07e_o up
+14 D p: @Table Rock 2.10 1.57 f1.36 - f1.21 1.00 12.28 12.19 - 12.02 - - 11.15 f11.01 f10.49 10.35 - f10.07 9.50 f9.31 f9.20 8.56 f8.47 f8.38 8.28 8.09 7.59 7.35 6.30
+16 D a motor: @Table Rock 1.40 1.28 1.08 f1.00 12.54 12.35 11.45 11.33 f11.24 11.14 10.50 10.34 10.23 10.09 9.41 9.28 9.12 9.01 8.43 8.27 8.17 7.59 7.47 7.38 7.27 7.14 7.02 6.35
+= T8 St. Louis - Galesburg
+0 St. Louis;2 Washington Avenue;3 East St. Louis;23 East Alton;25 Alton Hospital;35 Brighton;40 Piasa;44 Medora;47 Kemper;52 Rockbridge;57 Greenfield (Ill.);62 Wrights;69 Whitehall;72 West Roodhouse;74 Barrow;78 Alsey;84 Winchester;89 Riggston;91 Merritt;94 Chapin;98 Concord;103 Arenzville;107 Hagener;113 Beardstown;117 Frederick;122 Browning (Ill.);126 Bader;130 Astoria;137 Vermont;144 Ipava;154 Lewistown (Ill.);160 Bryant;164 St. David;169 Canton (Ill.);173 Norris;179 Farmington (Ill.);185 Yates City;189 Douglas (Ill.);193 Maquon;198 Gilson;204 Knoxville (Ill.);208 Galesburg
+> t08n
+47 D a: @St. Louis 9.04 9.12 9.15 9.48 f9.53 10.08 10.17 10.25 10.31 10.43 10.53 11.01 11.15 11.21 f11.24 11.32 11.42 11.50 f11.54 12.02 12.09 12.16 f12.23 1.00 1.08 1.18 1.25 1.38 1.55 2.10 2.30 2.40 2.45 2.57 3.08 3.20 3.30/3.38 3.44 3.51 4.01 4.15 4.25
+> t08s up
+48 D a: @St. Louis 6.40 6.30 6.15 5.35 f5.31 5.19 5.11 5.03 4.56 4.48 4.38 4.30 4.20 4.10 f4.07 4.01 3.50 3.42 f3.38 3.32 3.25 3.15 f3.10 3.00 2.28 2.18 2.08 2.01 1.50 1.32 1.15 1.01 12.55 12.45 12.31 12.20 12.05/12.10 11.58 11.51 11.43 11.35 11.25
+= T8b Galesburg - Rock Island - Savanna
+0 Galesburg;6 Henderson (Ill.);12 Rio;18 Alpha;22 Ophiem;26 Lynn;30 Orion;34 Warner;40 Colona;43 Barstow;48 East Moline;51 Moline;55 Rock Island;58 Davenport;67 Pleasant Valley;72 Le Claire;78 Princeton (Iowa);88 Camanche;93 Clinton;96 Fulton;104 Thomson;115 Savanna
+> t08n_s
+51 D p: @Galesburg 6.05 f6.14 6.23 6.32 6.38 6.44 6.52 f6.57 f7.08 7.18 7.28 7.38 7.55/10.00 10.10/10.20 f10.33 f10.44 f10.52 f11.06 11.30 11.45 f12.05 12.35
+> t08s_s up
+50 D a: @Galesburg 10.55 10.45 10.34 10.23 10.15 10.10 10.01 f9.52 f9.40 9.35 9.25 9.12 8.25/8.55 8.00/8.12 f7.36 f7.25 f7.15 f7.00 6.50 6.30 6.20 6.02
+= T9 St. Louis - Burlington
+0 St. Louis;2 Washington Avenue;15 Spanish Lake;18 Ft. Bellefontaine;20 West Alton;27 Machens;34 Orchard Farm;43 Peruque;47 Firma;52 Old Monroe;56 Winfield (Mo.);60 Foley (Mo.);68 Elsberry;75 Annada;84 Clarksville;94 Louisiana;100 Reading;104 Ashburn (Mo.);107 Busch;111 Clemens;113 Saverton;120 Hannibal;134 Mark;140 Quincy;150 La Grange (Mo.);156 Canton (Mo.);167 Gregory;173 Alexandria (Mo.);178 Keokuk;189 Montrose;196 Viele;202 Fort Madison;210 Wever;221 Burlington
+> t09n
+1 D p: St. Louis 11.30;West Alton f12.03;Old Monroe 12.35;Elsberry 12.55;Clarksville f1.13;Louisiana 1.32;Hannibal 2.14/2.25;Quincy 2.56/3.18;La Grange (Mo.) f3.38;Canton (Mo.) 3.48;Keokuk 4.40;Fort Madison 5.28;Burlington 6.05
+15-z D p Zephyr Rocket: St. Louis 5.00;Washington Avenue 5.08;West Alton v5.25;Elsberry 6.09;Clarksville 6.25;Louisiana 6.40;Hannibal 7.16/7.25;Quincy 7.51/8.06;Canton (Mo.) 8.26;Keokuk 8.52;Fort Madison 9.47;Burlington 10.15
+43 D a Mark Twain Zephyr: St. Louis 8.45;Spanish Lake f9.07;West Alton 9.15;Machens f9.23;Orchard Farm 9.31;Peruque f9.42;Old Monroe 9.53;Winfield (Mo.) 10.01;Foley (Mo.) f10.07;Elsberry 10.22;Annada 10.32;Clarksville 10.44;Louisiana 11.01;Ashburn (Mo.) 11.12;Saverton f11.25;Hannibal 11.38/11.48;Quincy 12.16/12.22;La Grange (Mo.) 12.37;Canton (Mo.) 12.47;Gregory f12.59;Alexandria (Mo.) x1.06;Keokuk 1.26;Montrose 1.40;Viele f1.48;Fort Madison 2.03;Burlington 2.35
+19 D p: Hannibal 6.30;Mark f6.54;Quincy 7.07
+> t09s up
+12 D a: Burlington 7.00;Fort Madison 7.31;Montrose 7.52;Keokuk 8.20;Alexandria (Mo.) y8.28;Gregory f8.36;Canton (Mo.) 8.51;La Grange (Mo.) 9.01;Quincy 9.17/9.30;Mark y9.41;Hannibal 10.00/10.08;Saverton f10.20;Ashburn (Mo.) 10.31;Louisiana 10.46;Clarksville 11.05;Annada f11.19;Elsberry 11.34;Winfield (Mo.) f11.52;Old Monroe 12.02;Peruque f12.16;Orchard Farm f12.32;Spanish Lake f1.03;Washington Avenue f1.33;St. Louis 1.43
+44 D p Mark Twain Zephyr: Burlington 4.00;Wever f4.13;Fort Madison 4.25;Viele f4.32;Montrose 4.39;Keokuk 5.00;Alexandria (Mo.) f5.07;Gregory f5.13;Canton (Mo.) 5.25;La Grange (Mo.) 5.33;Quincy 5.48/5.58;Hannibal 6.25/6.43;Ashburn (Mo.) 7.14;Louisiana 7.30;Clarksville 7.45;Annada f7.56;Elsberry 8.05;Foley (Mo.) f8.16;Winfield (Mo.) 8.21;Old Monroe 8.30;Peruque b8.41;Orchard Farm f8.57;Machens z9.07;West Alton 9.17;Washington Avenue f10.00;St. Louis 10.10
+8 D a Zephyr Rocket: Burlington 1.35;Fort Madison 2.05;Keokuk 2.45;Canton (Mo.) 3.11;La Grange (Mo.) 3.19;Quincy 3.35/3.49;Hannibal 4.20/4.30;Louisiana 5.15;Clarksville 5.30;Elsberry 5.50;Winfield (Mo.) 6.06;Peruque 6.24;West Alton o6.54;Washington Avenue f7.35;St. Louis 7.45
+18 D a: Quincy 10.15;Mark f10.27;Hannibal 10.45
+= T10 Bushnell - Rushville
+29 Bushnell;38 Adair;43 Table Grove;48 Vermont;55 Ray;63 Rushville (Ill.)
+> t10s
+190 S a motor: @Bushnell 8.35 8.51 9.00 9.20/9.40 9.50 10.10
+> t10n up
+191 S p motor: @Bushnell 2.30 2.15 2.05 1.40/1.55 1.20 1.05
+= T11 Burlington - Quincy
+0 Burlington;6 Carman;10 Lomax;16 Dallas City;21 Colusa;24 Adrian;28 Ferris;32 Carthage;39 Basco;44 West Point (Ill.);46 Stillwell;51 Loraine;57 Mendon;62 Ursa;65 Rock Creek;72 Quincy
+> t11s
+110 S p motor: @Burlington 3.45 3.58 4.09 4.20 4.31 4.37 4.43 4.54 5.05 5.16 5.20 5.30 5.40 5.50 f5.55 6.15
+> t11n up
+109 S a motor: @Burlington 11.40 11.25 11.12 11.01 10.49 10.43 10.35 10.24 10.10 9.59 9.52 9.42 9.32 9.21 f9.13 9.00
+= T12 Quincy - Rockport
+0 Quincy;7 Marblehead;13 Fall Creek;20 Hulls;28 New Canton;36 Rockport
+> t12s
+M91 S a: @Quincy 9.00 9.20 9.40 10.15 10.40 11.05
+> t12n up
+M92 S a: @Quincy 2.15 1.45 1.15 12.45 12.05 11.30
+= T13 Kansas City - Omaha
+0 Kansas City;12 Parkville;19 Waldron;23 Farley;27 East Leavenworth;29 Beverly;33 Weston;39 Iatan;41 Bean Lake;46 Armour (Mo.);48 Rushville (Mo.);53 Halls;61 South St. Joseph;64 St. Joseph;73 Amazonia;77 Nodaway;84 Forbes;92 Forest City;98 Napier;102 Bigelow;110 Craig;115 Corning (Mo.);120 Nishnabotna;125 Langdon;129 Phelps;134 Watson;142 Hamburg;150 Payne;156 Percival;161 McPaul;166 Bartlett;175 Pacific Junction;191 Council Bluffs;192 Council Bluffs Transfer;195 Omaha;250 Lincoln
+> t13n
+43 D p: Kansas City 6.00;Beverly 6.38;Armour (Mo.) 7.00;St. Joseph 7.30
+41 D a: @Kansas City 10.00 10.20 f10.29 f10.35 f10.38 10.45 10.51 - - 11.13 f11.17 - f11.36 11.50
+23 D p: Kansas City 11.58;Parkville d12.21;Weston z12.50;St. Joseph 1.43/2.00;Amazonia 2.16;Nodaway f2.23;Forbes f2.32;Forest City 2.45;Napier 2.57;Bigelow 3.03;Craig 3.15;Corning (Mo.) h3.24;Langdon 3.40;Watson h3.56;Hamburg 4.10;Payne 4.30;McPaul 5.00;Pacific Junction 5.30;Council Bluffs 6.10;Council Bluffs Transfer 6.40;Omaha 7.00
+21 D p Silver Streak Zephyr: Kansas City 4.00;Beverly 4.31;Armour (Mo.) 4.48;St. Joseph 5.14/5.22;Langdon 6.16;Hamburg 6.36;Payne s6.46;Council Bluffs 7.29;Council Bluffs Transfer 7.50;Omaha 8.00/8.15;Lincoln 9.10
+27 D a: Kansas City 9.00;Beverly 9.40;Armour (Mo.) 10.01;St. Joseph 10.30/10.45;Forest City e11.17;Napier j11.22;Bigelow 11.30;Craig 11.42;Corning (Mo.) 11.53;Nishnabotna f11.58;Langdon 12.08;Phelps f12.14;Watson 12.24;Hamburg 12.38;Payne 12.51;Percival 1.02;McPaul 1.10;Bartlett 1.17;Pacific Junction 1.30;Council Bluffs 1.58;Council Bluffs Transfer 2.15;Omaha 2.30
+> t13s up
+20 D a Silver Streak Zephyr: Lincoln 7.20;Omaha 8.15/9.00;Council Bluffs Transfer 9.10;Council Bluffs 9.14;Payne 9.55;Hamburg 10.06;Langdon 10.24;Corning (Mo.) 10.35;St. Joseph 11.30/11.38;Armour (Mo.) 12.02;Beverly 12.20;Kansas City 12.59
+26 D p: Omaha 4.30;Council Bluffs Transfer 4.42;Council Bluffs 4.48;Pacific Junction 5.11;Payne 5.46;Hamburg 6.03;Langdon 6.25;Craig 6.44;St. Joseph 7.40/7.55;Kansas City 9.25
+22 D p: Omaha 11.45;Council Bluffs Transfer 12.20;Council Bluffs 12.25;Pacific Junction 1.07;Bartlett f1.20;McPaul f1.28;Percival f1.37;Payne 1.48;Hamburg 2.10;Watson f2.22;Phelps f2.32;Langdon f2.40;Nishnabotna f2.48;Corning (Mo.) f2.55;Craig 3.15;Bigelow 3.26;Napier f3.31;Forest City f3.40;Forbes f3.53;Nodaway f4.01;St. Joseph 4.30/4.55;Weston 5.50;Farley f6.04;Waldron f6.12;Parkville 6.22;Kansas City 6.55
+44 D a: St. Joseph 5.30;Beverly n6.28;Kansas City 7.20
+42 D p: @Kansas City 6.35 6.03 - f5.47 5.42 5.37 5.27 f5.19 - 5.10 f4.58 f4.50 4.38 4.25
+= T13a Atchison - Armour, Mo. (motor car service; the times at Armour are the trains' or estimated)
+0 Atchison;4 Armour (Mo.)
+> t13n_a
+X1 D a motor: Atchison 9.40;Armour (Mo.) ~9.55
+X2 D a motor: Atchison 10.56;Armour (Mo.) ~11.11
+X3 D a motor: Atchison 11.40;Armour (Mo.) ~11.55
+X4 D p motor: Atchison 4.35;Armour (Mo.) ~4.47
+X5 D p motor: Atchison 6.35;Armour (Mo.) ~6.50
+> t13s_a up
+X6 D a motor: Armour (Mo.) 10.01;Atchison 10.20
+X7 D a motor: Armour (Mo.) 11.13;Atchison 11.28
+X8 D p motor: Armour (Mo.) 12.02;Atchison 12.16
+X9 D p motor: Armour (Mo.) 5.10;Atchison 5.20
+X10 D p motor: Armour (Mo.) 7.00;Atchison 7.16
+= T13b Payne - Nebraska City
+150 Payne;156 Nebraska City
+> t13n_n
+X1 S a: Payne 9.55;Nebraska City 10.10
+X2 S p: Payne 12.51;Nebraska City 1.10
+X3 S p: Payne 5.46;Nebraska City 6.10
+> t13s_n up
+X4 S a: Nebraska City 9.35;Payne ~9.51
+X5 S p: Nebraska City 12.30;Payne ~12.46
+X6 S p: Nebraska City 5.15;Payne ~5.31
+= T14 Creston - St. Joseph
+0 Creston;9 Kent;17 Lenox;25 Merle;27 Conway;35 Bedford;45 Hopkins;52 Pickering;59 Maryville;73 Barnard;78 Bolckow;82 Rosendale;90 Savannah;95 Amazonia;103 Francis Street, St. Joseph;104 St. Joseph
+> t14s
+30 D a motor: @Creston 6.55 7.10 7.24 f7.36 7.42 7.57 8.15 8.27 8.45 9.12 9.21 9.31 9.48 10.00 10.15 10.20
+> t14n up
+31 D p motor: @Creston 9.15 8.54 8.41 8.25 8.20 8.05 7.48 7.34 7.20 6.43 6.31 6.19 6.05 5.50 5.35 5.32
+= T15 Bigelow - Clearmont
+0 Bigelow;3 Mound City;14 Maitland;21 Skidmore;26 Quitman;32 Burlington Junction;37 Clearmont (Mo.)
+> t15n
+M99 A a: @Bigelow 9.00 9.30 10.00 10.20 10.55 11.30 11.45
+> t15s up
+M98 A p: @Bigelow 2.35 2.20 1.35 1.10 12.45 12.25 12.05
+= T15b Shambaugh - Villisca
+47 Shambaugh;53 Clarinda;61 Hepburn;68 Villisca
+> t15n_v
+M97 S p: @Shambaugh 3.30 3.45/6.15 6.30 6.45
+> t15s_v up
+M96 S p: @Shambaugh 3.15 12.55/2.45 12.40 12.15
+= T16 Corning - Villisca
+0 Corning (Mo.);7 Fairfax;15 Tarkio;22 Westboro;27 Northboro;33 Coin;39 Page Centre;46 Clarinda;53 Hepburn;61 Villisca
+> t16n
+M93 S p: @Corning (Mo.) 12.05 12.40 1.25 1.55 2.15 2.40 f2.55 3.15/3.25 3.40 3.55
+> t16s up
+M94 S a: @Corning (Mo.) 10.15 9.45 9.05 8.25 8.05 7.45 f7.23 7.05/7.10 6.50 6.35
+= T17 Chariton - St. Joseph
+0 Chariton;11 Derby;17 Humeston;23 Garden Grove;37 Leon;44 Davis City;49 Giles;53 Andover;60 Blythedale;67 Ridgeway;78 Bethany;86 New Hampton;95 Albany;97 Albany Junction;99 Darlington;107 Ford City;112 King City;119 Union Star;129 Cosby;144 St. Joseph
+> t17s
+108 N a motor: @Chariton 6.20 6.40 6.55 7.07 7.35 7.50 8.02 f8.10 8.27 8.39 9.02 9.20 9.35 9.40 9.45 9.59 10.11 10.27 10.47 11.25
+112 S a motor: @Chariton 5.15 5.33 5.47 5.59 6.45 7.00 7.10
+112-b S a motor: @Giles 7.50 f7.58 8.10 8.22 8.55 9.13 9.35 9.38 9.43 9.59 10.11 10.24 10.45 11.20
+M118 S a: @Humeston 8.15 8.35 9.25 10.00 10.15
+M124 A a: @Davis City 9.15 9.30 f9.45 10.10 10.30 11.30 11.55 1.00 1.05 f1.10 f1.30 1.55 2.15 f2.47 3.55
+M126 B a: @Davis City 6.10 6.25 f6.40 7.05 7.25 8.05 8.30 9.25 9.35
+M126-b B a: @Albany Junction 11.55 f12.15 f12.40 1.30 1.55 f2.32 3.35
+> t17n up
+111 S p motor: @Giles 9.08 f8.55 8.39 8.23 8.00 7.35 7.15 7.07 7.02 6.50 6.39 6.23 6.02 5.30
+111-b S p motor: @Chariton 11.15 10.55 10.45 10.30 10.05 9.50 9.35
+107 N p motor: @Giles 9.08 f8.55 8.39 8.23 8.00 7.35 7.15 7.07 7.02 6.50 6.39 6.23 6.02 5.30
+107-b N p motor: @Chariton 11.15 10.55 10.45 10.30 10.05 9.52 9.40
+M117 S p: @Humeston 4.30 4.00 3.15 2.45 2.15
+M119 S a: @Davis City 11.30 11.00 f10.35 10.10 9.40 8.55 8.30 7.50 6.25 6.20 f5.55 5.30 4.45 f3.45 2.30
+= T17b Giles - Mount Ayr
+0 Giles;3 Lamoni;12 Kellerton;23 Mount Ayr
+> t17s_m
+112 S a motor: Giles 7.10;Lamoni 7.20
+111 S p motor: Giles 9.08;Lamoni 9.18
+107 N p motor: Giles 9.08;Lamoni 9.18
+M118 S a: @Giles 10.15 10.45 11.15 11.45
+> t17n_m up
+112-b S a motor: Lamoni 7.40;Giles 7.50
+111-b S p motor: Lamoni 9.25;Giles 9.35
+107-b N p motor: Lamoni 9.25;Giles 9.35
+M117 S p: @Giles 2.15 2.00 1.15 12.45
+= T17c Grant City - Albany Junction
+0 Grant City;7 Worth;12 Gentry;21 Albany Junction
+> t17s_g
+M126-b B a: @Grant City 11.05 11.20 11.35 11.55
+> t17n_g up
+M127 B a: @Grant City 10.50 10.25 10.05 9.45
+= T20 Table Rock - Lincoln
+146 Table Rock;155 Elk Creek;162 Tecumseh;168 Smartville;174 Sterling (Neb.);181 Adams;188 Firth;195 Hickman;198 Roca;210 Lincoln
+> t20w
+41 D p: @Table Rock 2.44 2.58 3.09 f3.18 3.28 3.40 3.52 4.09 4.18 4.45
+43 D p: Table Rock 9.43;Tecumseh f10.04;Lincoln 11.05
+> t20e up
+44 D a: @Table Rock 2.35 2.08 1.57 f1.43 1.32 1.20 1.08 12.56 12.49 12.30
+42 D a: @Table Rock 1.45 1.22 1.11 f12.57 12.47 12.36 12.24 12.11 12.04 11.45
+= T20b Lincoln - Billings
+0 Lincoln;8 Emerald;14 Pleasant Dale;20 Milford;24 Ruby;29 Seward;36 Tamora;42 Utica (Neb.);49 Waco;56 York;64 Bradshaw;71 Hampton;77 Aurora (Neb.);83 Murphy;89 Phillips;96 Grand Island;103 Ovina;105 Abbott;112 Cairo;119 St. Michael;128 Ravenna!M;133 Sweetwater;138 Hazard;144 Litchfield (Neb.);154 Mason;160 Ansley;168 Berwyn;176 Broken Bow;185 Merna;196 Anselmo;216 Dunning;225 Halsey;243 Thedford;258 Seneca;269 Mullen;279 Hecla;294 Whitman;307 Hyannis;316 Ashby;324 Bingham;334 Ellsworth;342 Lakeside;350 Antioch;366 Alliance;385 Hemingford;401 Marsland;410 Belmont;423 Crawford;440 Orella;450 Ardmore;459 Rumford;467 Provo;476 Edgemont;496 Dewey;521 Newcastle;535 Osage;549 Upton;569 Moorcroft;597 Gillette;641 Arvada;661 Clearmont (Wyo.);687 Arno;699 Sheridan (Wyo.);708 Kleenburn;715 Ranchester;724 Parkman;750 Lodge Grass;771 Crow Agency;784 Hardin;820 Ballantine;829 Huntley (Mont.);841 Billings
+> t20w_b
+41 D p: @Lincoln 6.45 f7.01 f7.08 7.18 7.23 7.34 f7.44 7.54 8.04 8.30 8.42 8.54 9.05 f9.12 f9.19 9.56 f10.04 f10.08 10.22 10.35 10.55/10.05 f10.15 10.25 10.38 10.52 11.09 11.22 11.43 11.59 12.14 12.44 12.55 1.19 1.45 2.05 f2.20 2.45 3.06 3.30 3.44 4.09 4.22 f4.35 5.00
+43 D p: Lincoln 11.40;Seward 12.20;York 12.51;Aurora (Neb.) 1.24;Grand Island 2.00;Ravenna 2.40/1.50;Ansley 2.32;Broken Bow 3.00;Seneca 4.41;Mullen 4.58;Hyannis 5.42;@Alliance 6.55/7.20 7.47 8.11 8.26 8.56 f9.21 9.38 f9.45 10.00 10.15/10.35 f11.02 11.35 11.59 12.20 12.45 1.40 2.52 3.23 f4.11 4.50 5.05 5.18 5.40 6.17 6.49 7.12 8.04 8.16 8.45
+> t20e_b up
+42 D a: Lincoln 7.00;Seward f6.16;York 5.41;Aurora (Neb.) 5.15;Grand Island 4.49;Ravenna 3.00/4.10;@Litchfield (Neb.) p2.34 p2.21 p2.12 p2.03 1.53 p1.41 p1.29 p1.06 p12.55 p12.35 12.18 11.59;Hyannis 11.10;@Alliance 9.35/10.00 9.09 8.43 8.28 8.06 f7.35 7.19 f7.07 6.57 6.20/6.40 f5.45 5.10 4.49 4.30 4.02 3.20 1.56 1.23 f12.31 12.10 11.32 11.24 11.10 10.22 9.46 9.21 8.34 8.22 8.00
+44 D a: Lincoln 9.55;Seward 9.05;Utica (Neb.) y8.46;Waco y8.39;York 8.30;Bradshaw y8.11;Hampton y8.01;Aurora (Neb.) 7.47;Phillips f7.33;Grand Island 7.24;Cairo 7.00;@Ravenna 5.10/6.40 f5.00 4.49 4.38 4.24 4.15 f4.00 3.45 3.27 3.08 2.39 2.27 2.00 1.37 1.17 f1.02 12.43 12.26 12.14 12.02 11.42 11.34 f11.21 11.00
+X1 D p: Grand Island 6.00;Aurora (Neb.) 6.31;Hampton 6.41;Bradshaw 6.52;York 7.06;Utica (Neb.) 7.28;Tamora 7.48;Lincoln 8.30
+= T21 Alliance - Casper
+!M
+0 Alliance;36 Bridgeport;39 Northport;51 Bayard;61 Minatare;70 Scottsbluff;79 Mitchell;85 Morrill;93 Henry;101 Torrington;111 Lingle;121 Fort Laramie;134 Guernsey;142 Wendover;158 Glendo;173 Orin;188 Douglas (Wyo.);217 Glenrock;241 Casper
+> t21w
+31 D a: @Alliance 7.15 8.15 8.20 8.40 8.55 9.25 9.40 9.52 10.03 10.20 10.34 10.50 11.15 11.31 12.03 12.27 12.50 1.35 2.10
+> t21e up
+32 D p: @Alliance 9.30 8.25 8.10 7.53 7.38 7.25 6.57 6.48 6.38 6.20 6.08 5.54 5.35 5.10 4.42 4.21 4.00 3.15 2.45
+= T22 Denver - Alliance
+!M
+0 Denver;88 Brush;95 Hillrose;99 Union (Colo.);122 Sterling (Colo.);133 Padroni;147 Peetz;154 Lorenzo;162 Sidney (Neb.);168 Huntsman;175 Gurley;181 Dalton;201 Bridgeport;216 Angora;237 Alliance
+> t22n
+302 D a: @Brush 12.40 f12.55 f1.02 1.40/2.00 2.14 2.32 f2.40 2.55 f3.20 3.31 3.40 4.20 4.45 5.30
+> t22s up
+301 D a: @Brush 4.35 f4.18 4.10 3.23/3.35 3.07 2.48 f2.40 2.25 f1.52 1.42 1.33 1.01 12.33 12.01
+= T23 Edgemont - Deadwood
+!M
+0 Edgemont;8 Chilson;16 Minnekahta;25 Argyle (S. D.);28 Loring;32 Pringle;38 Mayo;39 Sanator;45 Custer;51 Berne;55 Oreville;60 Hill City;68 Redfern;75 Mystic;82 Rochford;88 Nahant;94 Dumont;99 Englewood (S. D.);105 Pluma;107 Deadwood
+> t23n
+141 D a: @Edgemont 10.45 f11.04 11.23 f11.41 f11.46 11.55 f12.05 12.09 12.22 f12.36 f12.47 1.01 f1.22 1.40 2.02 f2.15 f2.29 f2.41 3.00 3.15
+> t23s up
+142 D p: @Edgemont 6.00 f5.40 5.25 f5.00 f4.53 4.42 f4.28 4.25 4.14 f3.58 f3.46 3.33 f3.17 2.58 2.30 f2.15 f2.04 f1.54 1.38 1.30
+= T24 Wendover - Billings
+!M
+241 Wendover;257 Glendo;272 Orin;287 Douglas (Wyo.);316 Glenrock;340 Casper;379 Powder River;398 Arminto;422 Lysite;443 Bonneville;475 Thermopolis;482 Lucerne;487 Kirby;492 Chatham;507 Worland;520 Rairden;526 Manderson;535 Basin;543 Greybull;570 Kane;580 Lovell;586 Cowley;592 Deaver;598 Frannie;603 Warren (Mont.);626 East Bridger;632 Fromberg;645 Silesia;655 Laurel;670 Billings
+> t24n
+29 D a: @Wendover 5.15 5.45 6.15 6.40 7.21 7.55/8.20 f9.17 9.46 10.19 11.05 11.59 f12.20 12.30 f12.38 1.05 f1.24 1.35 1.50 2.10 2.50 3.10 3.22 3.30/3.40 4.00 f4.19 4.53 5.05 f5.15 5.45 6.15
+> t24s up
+30 D a: @Wendover 10.45 10.08 9.41 9.20 8.32 7.30/8.00 f6.23 5.52 5.12 4.30 3.15 f2.54 2.45 f2.37 2.05 f1.45 1.35 1.18 1.05 12.20 12.05 11.42 11.20/11.30 11.00 f10.42 10.06 9.55 9.30 9.10 8.45
+= T25 Mendota - Denrock
+0 Mendota;5 Wendel;9 La Moille;13 Van Orin;19 Ohio;26 Walnut;32 Deer Grove;37 Tampico;45 Prophetstown;49 Denrock
+> t25w
+M91 S a: @Mendota 11.05 - 11.25 11.40 11.55 12.20 12.45 1.00 1.40 1.50
+> t25e up
+M92 S p: @Mendota 6.00 - 5.40 5.25 5.10 4.55 4.25 3.55 3.35 2.35
+= T25b Denrock - Barstow
+49 Denrock;55 Erie;61 Hillsdale;66 Joslin;74 Barstow
+> t25w_b
+M80 D p: @Denrock 8.45 f9.01 f9.13 f9.25 10.10
+> t25e_b up
+M81 D a: @Denrock 1.30 f12.50 f12.35 f12.22 12.05
+= T26 Billings - Cody (June 20 to September 11)
+!M
+0 Billings;72 Frannie;118 Cody
+> t26s
+27 D a: @Billings 7.05 9.30 11.00
+> t26n up
+28 D p: @Billings 11.00 9.01 7.45
+= T27 Galesburg - Peoria
+0 Galesburg;5 Knoxville (Ill.);11 Gilson;16 Maquon;20 Douglas (Ill.);24 Yates City;26 Elmwood;32 Oak Hill;38 Olin;39 Edwards;45 Pottstown;53 Peoria
+> t27e
+52 D p: Galesburg 10.35;Knoxville (Ill.) 10.48;Maquon f11.05;Yates City 11.18
+M10 S p: @Yates City 12.15 12.22 12.33 - 12.45 f12.57 1.15
+56-p D a motor: Galesburg 5.30;Knoxville (Ill.) 5.42;Yates City 6.20;Elmwood 6.27;Oak Hill 6.37;Edwards f6.52;Peoria 7.15
+> t27w up
+51-b D a: Yates City 4.00;Maquon f4.12;Knoxville (Ill.) f4.28;Galesburg 4.40
+M11 S p: @Yates City 3.25 3.20 3.05 - 2.50 f2.44 2.25
+1 D p motor: Peoria 7.45;Edwards 8.10;Oak Hill f8.21;Elmwood 8.30;Yates City 8.40;Maquon f8.53;Knoxville (Ill.) f9.12;Galesburg 9.25
+= T28 Galesburg - New Boston
+0 Galesburg;23 Galva;31 Nekoma;37 Woodhull;41 Alpha;44 New Windsor;52 Viola;54 Gilchrist;60 Aledo;67 Joy;71 Arpee;74 New Boston
+> t28w
+177 S p motor: @Galesburg 2.30 3.20 f3.33 3.45 3.55 4.03 4.20 4.25 4.40 4.55 5.01 5.08
+> t28e up
+176-b S a motor: @Galesburg 10.45 10.00 f9.45 9.33 9.25 9.16 9.01 8.55 8.40 8.22 8.11 8.04
+= T29 Aurora - Streator
+0 Aurora;2 Montgomery;6 Oswego;12 Yorkville;15 Fox;18 Millbrook;22 Millington;27 Sheridan (Ill.);29 Burgess Junction;31 Serena;35 Wedron;39 Dayton;43 Ottawa;52 Grand Ridge;60 Streator
+> t29w
+133 S p motor: @Aurora 4.10 4.15 4.20 4.30 f4.36 4.42 4.47 4.55 4.59 5.04 5.12 5.19 5.32 5.48 6.10
+111 S a motor: @Aurora 7.10 7.15 7.23 7.33 f7.39 7.45 7.52 8.00 8.04 8.08 8.17 8.24 8.35 8.50 9.10
+> t29e up
+134 S a motor: @Aurora 6.50 6.45 6.37 6.24 f6.15 6.09 6.02 5.53 5.45 5.40 5.32 5.25 5.17 5.02 4.50
+122 S p motor: @Aurora 3.40 3.35 3.24 3.09 f3.01 2.55 2.47 2.37 2.31 2.26 2.17 2.10 2.01 1.44 1.30
+= T30 Streator - Zearing
+0 Streator;4 Kangley;7 Wilsman;10 Leonore;21 Vroman;26 La Salle;27 Peru;31 Spring Valley;33 Dalzell;36 Ladd;37 N. Y. C. Junction;43 Zearing
+> t30w
+19 S a motor: @Streator 9.35 f9.42 f9.47 9.52 10.14 10.27 10.32 10.42 10.47 10.54 f10.56 11.06
+> t30e up
+14 S a motor: @Streator 12.50 f12.40 f12.34 12.29 f12.08 12.01 11.53 11.45 11.39 11.34 f11.31 11.20
+= T31 Beardstown - Herrin
+0 Beardstown;6 Hagener;10 Arenzville;15 Concord;20 Joy Prairie;26 Jacksonville;32 Pisgah;38 Franklin (Ill.);44 Waverly;50 Lowder;55 Virden;59 Girard;67 Atwater;72 Barnett;78 Litchfield (Ill.);86 Walshville;92 Sorento;96 Reno;99 Ayers;107 Smithboro;112 Hookdale;116 Tamalco;118 Keyesport;123 Boulder (Ill.);129 Shattuc;135 Centralia;143 Cravat;150 Woodlawn (Ill.);159 Waltonville;167 Sesser;173 Valier;176 Christopher;178 Zeigler Junction;186 Herrin Junction;188 Herrin
+> t31s
+12 S a motor: @Beardstown 6.45 f6.56 7.04 7.14 f7.20 7.32 f7.42 7.50 7.59 8.07 8.15 8.25 8.38 f8.48 9.00 9.12 9.22 9.28 f9.34 9.45 9.54 10.01 10.05 10.12 10.21 10.35/10.50 f11.00 11.12 11.23 11.36 11.45 11.52 11.59
+> t31n up
+11 S p motor: @Beardstown 6.45 - 6.25 6.16 f6.10 6.01 f5.47 5.39 5.30 5.18 5.10 5.01 4.47 f4.40 4.30 4.17 4.10 4.01 f3.56 3.45 3.35 3.30 3.26 3.19 3.10 2.50/2.55 f2.36 2.27 2.15 2.03 1.51 1.45 1.35 1.20 1.15
+= T31b Zeigler Junction - Zeigler
+163 Zeigler Junction;166 Zeigler
+> t31s_z
+12 S a motor: Zeigler Junction 11.59;Zeigler 12.09
+> t31n_z up
+12-b S p motor: Zeigler 12.10;Zeigler Junction 12.20
+= T31c Zeigler Junction - West Frankfort - Herrin
+163 Zeigler Junction;171 West Frankfort;179 Herrin Junction;181 Herrin
+> t31s_f
+12-b S p motor: @Zeigler Junction 12.20 12.41 1.04 1.09
+= T32 Quincy - Milan
+0 Quincy;7 Taylor (Mo.);11 Maywood (Mo.);15 Durham (Mo.);18 Ewing;26 Lewistown (Mo.);32 La Belle;37 Knox;47 Edina;53 Hurdland;58 Brashear;64 Bullion;69 Kirksville;77 Novinger;84 Stahl;89 Greencastle;93 Green City;105 Milan
+> t32w
+M41 S a: @Quincy 7.00 7.23 7.35 7.50 8.05 8.35 8.50 9.05 9.45 10.03 10.15 f10.30 11.10 11.35 11.50 12.05 12.20 1.00
+> t32e up
+M42 S p: @Quincy 7.45 f7.15 7.02 f6.50 6.42 6.20 6.05 5.50 5.20 4.52 4.40 f4.25 4.10 3.35 f3.10 2.55 2.45 2.15
+= T32a Rushville - Lewistown
+0 Rushville (Ill.);8 Ray;15 Vermont;22 Ipava;32 Lewistown (Ill.);41 Cuba (Ill.);46 Fiatt;51 Fairview
+> t32w_f
+M193 S a: @Rushville (Ill.) 8.00 8.30 9.25 9.55 10.30/11.45 12.15 12.35 1.00
+> t32e_f up
+M194 S p: @Rushville (Ill.) 4.45 4.25 4.05 3.35 2.55/3.15 2.25 2.05 1.45
+= T33 Buda - Yates City
+0 Buda;8 Lombardville;11 Bradford;16 Castleton;21 Wyoming;27 Duncan;32 Monica;38 Brimfield;45 Elmwood;48 Yates City
+> t33s
+M110 S a: @Buda 8.00 8.20 8.40 8.55 9.25 9.40 9.55 10.15 10.45 10.55
+> t33n up
+M111 S p: @Buda 5.45 5.25 5.15 4.55 4.45 4.30 4.20 4.05 3.50 3.40
+= T34 Burlington - Viele
+0 Burlington;11 Wever;19 Fort Madison;25 Viele
+> t34w_v
+34 S a motor: @Burlington 7.20 f7.40 7.55 8.05
+> t34e_v up
+31 S p motor: @Burlington 10.55 f10.35 10.25 9.59
+= T34b Viele - Centerville
+25 Viele;31 Franklin (Iowa);33 Donnellson;36 Warren (Iowa);44 Farmington (Iowa);50 Willit;55 Mt. Sterling;63 Cantril;69 Milton (Iowa);75 Pulaski;81 Steuben;84 Bloomfield;85 Bloomfield Junction;92 West Grove;99 Moulton;104 Sedan;112 Centerville
+> t34w
+7 S a motor: @Viele 8.05 f8.10 8.16 f8.21 8.37 f8.50 9.00 9.15 9.25 9.37 f9.47 9.55 9.58 10.10 10.30 10.40 11.00
+> t34e up
+8-b S p motor: @Viele 9.59 f9.47 9.42 f9.35 9.20 f9.05 8.55 8.40 8.30 8.17 f8.06 8.01 7.55 7.34 7.23 7.10 6.40
+= T34c Centerville - Laclede
+0 Centerville;8 Sedan;13 Exline;17 Cincinnati (Iowa);22 Mendota (Mo.);26 Howland;32 Unionville;38 Lemons;42 Pollock;48 Boynton;54 Milan;61 Cora;67 Browning (Mo.);74 Purdin;79 Linneus;86 Laclede
+> t34w_l
+7-b S a motor: @Centerville 11.05 11.35 11.45 11.57 12.06 - 12.32 12.42 12.50 1.01 1.25 1.37 1.48 2.02 2.13 2.30
+M83 Tue,Thu,Sat,Sun a: @Centerville 7.45 8.50 9.05 9.23 9.40 - 10.20 10.35 10.50 11.05 12.05 12.20 12.35 12.55 1.15 1.30
+> t34e_l up
+8 S p motor: @Centerville 6.35 6.15 6.05 5.56 5.48 - 5.28 5.18 5.10 5.00 4.49 4.37 4.27 4.15 4.05 3.50
+M80 A a: @Centerville 4.30 1.50 1.35 1.15 1.02 - 12.32 11.50 11.35 11.20 11.01 9.50 9.30 9.10 8.45 8.15
+= T34d Laclede - Carrollton
+182 Laclede;187 Forker;192 Sumner;198 Hale;206 Tina;213 Bogard;221 Carrollton
+> t34w_c
+M11 Tue,Wed,Thu,Fri,Sat a: @Laclede 7.40 7.55 8.15 8.45 9.15 9.40 10.00
+M15 N a: @Laclede 4.25 4.40 5.00 5.25 5.45 6.05 6.35
+> t34e_c up
+M14 N a: @Laclede 9.00 8.45 8.30 8.10 7.45 7.25 7.05
+M12 Tue,Wed,Thu,Fri,Sat p: @Laclede 2.20 2.04 1.47 1.25 1.02 12.37 12.15
+= T35 Keokuk - Humeston
+0 Keokuk;5 Alexandria (Mo.);12 Wayland;20 Kahoka;23 Medill;25 Ashton (Mo.);29 Luray;34 Granger;37 Arbela;45 Memphis (Mo.);51 Crawford (Mo.);56 Downing;66 Lancaster (Mo.);74 Guinn;79 Dean;82 Sedan;90 Centerville;96 Brazil;98 Garfield;101 Plano;107 Promise City;118 Corydon;126 Cambria;131 Humeston
+> t35w
+M95 X p: @Keokuk 9.25 9.45/9.50 10.10 10.45 11.00 f11.05 f11.20 f11.35 f11.45 12.35 f12.50 1.08 1.25 f1.45 f1.57 2.10 2.30
+1 S a motor: @Keokuk 8.30 8.45 8.59 9.16 9.25 9.29 9.37 9.48 9.52 10.12 f10.24 10.35 10.53 f11.09 11.18 11.30 11.59/1.00 1.14 f1.18 1.25 1.37 2.00 2.15 2.30
+> t35e up
+2 S p motor: @Keokuk 7.45 7.30 7.15 6.59 6.49 6.44 6.37 6.25 6.20 6.03 f5.48 5.39 5.21 f5.01 4.52 4.45 4.25/4.30 4.09 f4.05 3.59 3.48 3.27 3.12 3.00
+M94 X a: @Keokuk 11.50 11.30 11.10 10.45 10.30 10.25 10.15 9.59 9.52 9.20 f8.45 8.30 8.05 f7.33 f7.20 7.10 6.45
+= T36 Creston - Cumberland
+0 Creston;8 Spaulding;13 Orient;21 Greenfield (Iowa);29 Fontanelle;36 Bridgewater;41 Massena;47 Cumberland (Iowa)
+> t36w
+M97 S a: @Creston 9.45 f10.05 10.25 11.00 11.30 12.01 12.30 12.50
+> t36e up
+M96 S p: @Creston 5.00 f4.35 4.15 3.45 3.15 2.45 2.30 2.05
+= T37 Albia - Des Moines
+0 Albia;10 Lovilia;12 Hamilton (Iowa);14 Bussey;19 Tracy;23 Harvey;29 Flagler;33 Knoxville (Iowa);37 Donnelley;43 Pleasantville;49 Swan;54 Ford (Iowa);57 Clarkson;67 East Des Moines;68 Des Moines
+> t37w
+27 D a: @Albia 10.10 10.26 10.31 10.38 10.50 10.57 f11.08 11.23 f11.33 11.46 11.59 f12.08 f12.15 f12.40 12.45
+> t37e up
+28 D p: @Albia 8.18 7.56 f7.51 7.46 7.37 7.29 f7.18 7.10 f7.00 6.50 6.39 f6.32 f6.26 f6.05 6.00
+= T39 Burlington - Washington
+0 Burlington;9 Latty;12 Sperry;15 Mediapolis;21 Roscoe;24 Yarmouth;28 Mt. Union;34 Winfield (Iowa);40 Wyman;44 Crawfordsville;47 Havre;50 Washington (Iowa)
+> t39n
+M23 S a: @Burlington 7.20 f7.55 f8.02 8.25 8.40 8.50 9.05 9.45 10.00 10.15 10.25 10.45
+> t39s up
+M22 S a: @Burlington 2.55 f2.25 f2.20 2.10 1.30 1.15 1.00 12.35 12.15 12.01 11.45 11.30
+= T40 Hastings - Carson
+0 Hastings (Iowa);9 Henderson (Iowa);13 Macedonia;16 Carson
+> t40n
+M85 B a: @Hastings (Iowa) 11.30 12.05 12.25 12.45
+> t40s up
+M86 B p: @Hastings (Iowa) 2.00 1.35 1.20 1.05
+= T41 Hastings - Sidney
+0 Hastings (Iowa);11 Randolph (Iowa);17 Anderson (Iowa);21 Sidney (Iowa)
+> t41s
+M82 A a: @Hastings (Iowa) 9.50 10.25 f10.45 11.00
+> t41n up
+M83 A a: @Hastings (Iowa) 12.20 11.55 f11.35 11.20
+= T42 Chariton - Indianola
+0 Chariton;7 Oakley;14 Lacona;22 Milo;28 Ackworth;33 Indianola
+> t42n
+M65 S a: @Chariton 7.30 f7.50 8.10 8.40 - 9.10
+> t42s up
+M66 S a: @Chariton 11.10 f10.50 10.25 10.00 - 9.30
+= T43 Red Oak - Griswold
+0 Red Oak;13 Elliott;19 Griswold
+> t43n
+M93 S p: @Red Oak 12.15 1.20 1.45
+> t43s up
+M94 S p: @Red Oak 3.15 2.30 2.05
+= T44 Fort Madison - Birmingham
+0 Fort Madison;6 Sawyer;11 West Point (Iowa);17 Pilot Grove;23 Salem (Iowa);25 Houghton;30 Hamill;39 Cottonwood;44 Hillsboro;53 Stockport;57 Birmingham (Iowa)
+> t44n
+M97 S a: Fort Madison 8.15;Sawyer 8.45;West Point (Iowa) 9.10;Pilot Grove 9.30;Hillsboro 10.00;Stockport 10.25;Birmingham (Iowa) 10.50
+> t44s up
+M98 S a: Birmingham (Iowa) 11.00;Stockport 11.25;Hillsboro 12.05;Hamill 12.20;Houghton 12.30;Salem (Iowa) 12.50;Pilot Grove 1.45;West Point (Iowa) 2.15;Sawyer 2.35;Fort Madison 3.05
+= T46 Red Oak - Hamburg
+0 Red Oak;7 Coburg;13 Essex;19 Shenandoah;25 Farragut;30 Riverton (Iowa);39 Hamburg
+> t46s
+M103 S p: @Red Oak 1.50 2.06 2.20 2.40 2.55 3.10 3.35
+M101 S a: @Red Oak 6.30 6.43 6.55 7.10 7.23 7.33 7.50
+> t46n up
+M104 S a: @Shenandoah 10.30 9.45 9.30 9.15
+M102 S p: @Red Oak 6.55 6.40 6.30 6.15 5.35 5.20 5.00
+= T49 Earlville - Sterling
+0 Earlville;8 Paw Paw;14 Compton;17 West Brooklyn;22 Shaws;27 Amboy;39 Harmon;47 Rock Falls;48 Sterling (Ill.)
+> t49w
+M93 A p: @Earlville 12.50 1.15 1.40 2.00 2.15 2.50 3.40 4.00 4.15
+> t49e up
+M94 B a: @Earlville 10.20 9.45 9.30 9.16 8.55 8.40 7.55 7.30 7.15
+= T49b Sterling - Denrock
+48 Sterling (Ill.);53 Agnew;61 Lyndon;64 Denrock
+> t49w_d
+M92 S p: @Sterling (Ill.) 6.30 6.45 7.10 7.30
+> t49e_d up
+M93-b R a: @Sterling (Ill.) 3.00 2.45 2.15 2.00
+= T50 Lincoln - Columbus
+0 Lincoln;6 Woodlawn (Neb.);11 Malcolm;18 Garland (Neb.);26 Seward;32 Staplehurst;39 Ulysses;47 Garrison;53 David City;61 Bellwood;71 Columbus (Neb.)
+> t50w
+121 S p motor: @Lincoln 3.30 f3.41 3.51 4.07 4.22 4.34 4.48 5.03 5.15 5.33 5.55
+> t50e up
+120 S a motor: @Lincoln 10.25 f10.12 10.01 9.47 9.32 9.17 9.03 8.47 8.34 8.14 7.55
+= T51 Aurora - Palmer
+0 Aurora (Neb.);11 Marquette;19 Central City;28 Archer;36 Palmer
+> t51w
+M55 S a: @Aurora (Neb.) 7.00 7.25 8.00 8.25 8.45
+> t51e up
+M56 S a: @Aurora (Neb.) 1.15 12.45 12.20 11.45 11.25
+= T51b Palmer - Sargent
+0 Palmer;10 St. Paul (Neb.);15 Midway;19 Farwell;29 Ashton (Neb.);40 Loup City;53 Arcadia;64 Comstock;73 Sargent
+> t51w_s
+M57 A a: @Palmer 9.00 9.30 - 10.05 10.35 11.35 12.20 12.55 1.20
+> t51e_s up
+M58 B a: @Palmer 11.25 11.00 - 10.35 10.10 9.45 9.00 8.25 8.00
+= T51c Palmer - Burwell
+36 Palmer;43 Cushing;51 Wolbach;57 Brayton;64 Greeley Center;72 Horace;88 Ord;95 Elyria;104 Burwell
+> t51w_b
+M59 B a: @Palmer 9.00 f9.25 9.55 10.15 11.00 - 12.20 12.45 1.15
+> t51e_b up
+M60 A a: @Palmer 11.20 f11.00 10.40 10.15 9.55 - 8.50 8.25 8.00
+= T52 Aurora - Hastings
+0 Aurora (Neb.);10 Giltner;19 Trumbull;28 Hastings (Neb.)
+> t52w
+MX1 S a: @Aurora (Neb.) 8.00 8.20 8.40 9.00
+> t52e up
+MX2 S p: @Aurora (Neb.) 3.45 3.25 3.05 2.45
+= T53 Lincoln - Wymore
+0 Lincoln;20 Crete;24 Shestak;31 Wilber;37 De Witt;45 Hoag;50 Beatrice;61 Blue Springs;62 Wymore
+> t53w
+7 S p motor: @Lincoln 6.45 7.15 f7.23 7.36 7.48 f7.58 8.16 8.33 8.40
+M95 B p: @De Witt 2.50 3.05 3.35 4.00 4.05
+89 S a motor: @Lincoln 10.30 11.00 - 11.19 11.32 f11.42 11.59 12.15 12.25
+> t53e up
+90 S p motor: @Lincoln 3.45 3.15 - 2.49 2.34 - 2.15 1.50 1.45
+24 S a motor: @Lincoln 9.30 8.56 f8.43 8.33 8.19 f8.09 8.00 7.35 7.30
+M96 A a: @De Witt 9.40 9.23 9.10 8.38 8.30
+= T53b Wymore - Concordia
+62 Wymore;71 Odell;78 Lanham;86 Hanover;98 Washington (Kan.);105 Morrowville;112 Haddam;122 Cuba (Kan.);130 Wayne;136 Hollis;143 Concordia
+> t53w_c
+M89 S p: @Wymore 1.05 1.25 1.46 2.12 2.50 3.15 3.40 4.15 4.35 4.55 5.25
+> t53e_c up
+M90 S a: @Wymore 11.45 11.29 11.06 10.44 10.05 9.38 9.10 8.36 8.10 7.53 7.30
+= T54 Benedict - Clay Center
+0 Benedict;10 York;18 McCool Junction;26 Lushton;32 Bixby;37 Sutton;44 Verona;50 Clay Center
+> t54s
+M165 B a: @Benedict 11.00 2.30 3.00 3.25 f3.40 4.45 5.05 5.25
+> t54n up
+M166 A a: @Benedict 3.00 2.30 11.50 11.30 f11.12 11.00 10.15 10.00
+= T55 Hastings - Huntley
+0 Hastings (Neb.);10 Ayr Junction;17 Roseland;22 Holstein;30 Norman;38 South Minden;46 Keene;53 Wilcox;61 Ragan;68 Huntley (Neb.)
+> t55w
+M163 A a: @Hastings (Neb.) 9.00 9.25 9.45 10.05 10.30 11.00 11.25 11.50 12.15 12.35
+> t55e up
+M164 B a: @Hastings (Neb.) 1.50 1.25 1.00 12.40 12.15 11.50 11.30 11.06 10.40 10.15
+= T56 Ferry - O'Neill
+4 Ferry;17 Willis;25 Waterbury;31 Stebbins;32 Allen;41 Dixon;46 Laurel (Neb.);53 Belden;56 Wareham;61 Randolph (Neb.);67 McLean;74 Osmond;80 Breslau;84 Plainview;94 Brunswick;102 Royal;108 Orchard;118 Page;130 O'Neill
+> t56w
+M95 A a: @Ferry 7.00 7.45 8.10 f8.25 8.40 9.05 9.38 10.01 f10.16 10.55 11.20 12.05 12.20 12.45 1.30 1.55 2.15 2.50 3.25
+> t56e up
+M96 B a: @Ferry 2.45 2.05 1.45 f1.30 1.25 1.05 12.50 12.30 f12.16 12.01 11.36 11.17 10.57 10.45 10.10 9.50 9.30 9.05 8.30
+= T57 Fairmont - Helvey
+0 Fairmont;14 Milligan;21 Tobias;28 Daykin;32 Helvey
+> t57s
+M134 B a: @Fairmont 11.00 11.50 12.15 12.40 12.55
+> t57n up
+M133 B p: @Fairmont 3.20 2.40 2.10 1.45 1.25
+= T58 Fairmont - Hebron
+0 Fairmont;9 Geneva;17 Strang;24 Bruning;30 Belvidere;36 Hebron
+> t58s
+M104 A a: @Fairmont 9.00 9.40 10.20 10.50 11.15 11.35
+> t58n up
+M101 A p: @Fairmont 3.00 2.25 1.35 1.10 12.45 12.25
+= T62 Lincoln - Sioux City
+0 Lincoln;24 Ashland;32 Wann;39 Yutan;45 Leshara;54 Fremont;62 Nickerson;68 Winslow;77 Uehling;84 Oakland (Neb.);91 Lyons (Neb.);100 Rosalie;106 Walthill;113 Winnebago;119 Homer;126 Dakota City;129 Ferry;129.4 South Sioux City;133 Sioux City
+> t62n
+16 D a motor: @Lincoln 8.15 9.00 9.12 9.25 9.38 9.50 10.03 10.13 10.28 10.45 10.58 11.14 11.26 11.37 11.47 11.57 12.06 12.10 12.35
+> t62s up
+17 D p motor: @Lincoln 5.30 4.50 - 4.13 4.00 3.48 3.18 3.08 2.54 2.39 2.26 2.12 2.00 1.49 1.37 1.27 1.20 1.15 1.00
+= T9b Hannibal - Burlington, by West Quincy
+120 Hannibal;139 West Quincy;150 La Grange (Mo.);156 Canton (Mo.);178 Keokuk;202 Fort Madison;221 Burlington
+> t09n_x
+41 D a: @Hannibal 6.00 6.19 z6.29 6.35 7.04 7.31 8.01
+> t09s_x up
+42 D p: @Hannibal 10.05 9.40 z9.27 9.21 8.57 8.30 8.05
+= T10a Galesburg - Rio - Bushnell
+0 Galesburg;6 Henderson (Ill.);12 Rio;16 North Henderson;21 Alexis;27 Gerlaw;33 Monmouth;39 Larchland;45 Roseville;50 Swan Creek;52 Youngstown (Ill.);56 Walnut Grove (Ill.);62 Bushnell
+> t10s_r
+190 S a motor: @Galesburg 6.15 6.25 6.35/6.40 6.49 7.00 7.11 7.25 f7.37 7.50 7.59 8.05 f8.13 8.22
+> t10n_r up
+191 S p motor: @Galesburg 5.10 5.00 4.45/4.50 4.37 4.28 4.15 4.04 3.51 3.41 3.32 3.28 3.20 3.10
+= T28b New Boston - Burlington
+51 New Boston;54 Arpee;60 Keithsburg;66 Milroy;72 Oquawka;77 Gladstone;87 Burlington
+> t28w_g
+177-b S p motor: @New Boston 5.09 5.16 5.29 f5.44 5.57 6.10 6.30
+> t28e_g up
+176 S a motor: @New Boston 8.01 7.55 7.44 f7.28 7.17 7.05 6.45

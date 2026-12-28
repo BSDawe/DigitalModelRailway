@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 94 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=29 dir=down days="daily" kind=passenger
+#train col=c1 num=30 dir=up days="daily" kind=passenger
+#train col=c2 num=31 dir=down days="daily" kind=passenger
+#train col=c3 num=32 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Denver, Colo.|UP_DENVER_CO",1,E,10.15p,9.15a,10.40a,5.45p
+6.4,"Westminster, Colo.|CBQ_WESTMINSTER_CO",0,E,,8.58a,f10.52a,f5.30p
+9.4,"Semper, Colo.|CBQ_SEMPER_CO",0,E,,8.53a,f10.57a,f5.25p
+14.0,"Broomfield, Colo.|CBQ_BROOMFIELD_CO",0,E,f10.43p,f8.44a,11.04a,f5.18p
+16.6,"Coalton, Colo.|CBQ_COALTON_CO",0,E,,8.40a,,
+19.7,"Louisville, Colo.|CBQ_LOUISVILLE_CO",0,E,f10.53p,f8.33a,11.16a,5.09p
+27.9,"Ara, Colo.|CBQ_ARA_CO",0,E,,,f11.29a,f4.55p
+29.6,"Boulder, Colo.|CBQ_BOULDER_CO",1,E,ar 11.13p / lv 11.25p,ar 8.07a / lv 8.10a,ar 11.35a / lv 11.39a,ar 4.44p / lv 4.49p
+38.1,"Niwot, Colo.|CBQ_NIWOT_CO",0,E,,,f11.55a,f4.28p
+43.6,"Longmont, Colo.|CBQ_LONGMONT_CO",1,E,11.48p,7.42a,12.01p,4.21p
+54.3,"Berthoud, Colo.|CBQ_BERTHOUD_CO",0,E,f12.14a,f7.18a,12.20p,4.02p
+57.3,"Campion, Colo.|CBQ_CAMPION_CO",0,E,,7.13a,f12.25p,f3.57p
+60.7,"Loveland, Colo.|CBQ_LOVELAND_CO",1,E,12.29a,7.05a,12.34p,3.48p
+74.3,"Fort Collins, Colo.|CBQ_FORT_COLLINS_CO",1,E,1.03a,6.45a,1.01p,3.31p
+85.3,"Wellington, Colo.|CBQ_WELLINGTON_CO",0,E,f1.23a,f6.18a,1.17p,3.08p
+91.7,"Bulger, Colo.|CBQ_BULGER_CO",0,E,,6.09a,f1.26p,f3.00p
+107.3,"Warrenton, Colo.|CBQ_WARRENTON_CO",0,E,,5.48a,f1.43p,f2.43p
+112.6,"Speer, Wyo.|CBQ_SPEER_WY",0,E,,5.40a,,
+120.5,"Cheyenne, Wyo.|CBQ_CHEYENNE_WY",1,E,ar 2.35a / lv 3.05a,ar 5.00a / lv 5.20a,2.10p,2.20p
+120.7,"Fort Francis E. Warren, Wyo.|CBQ_FORT_FRANCIS_E_WARREN_WY",0,E,f3.24a,f4.34a,,
+152.4,"Horse Creek, Wyo.|CBQ_HORSE_CREEK_WY",0,E,f4.23a,f3.40a,,
+188.6,"Chugwater, Wyo.|CBQ_CHUGWATER_WY",1,E,5.18a,2.31a,,
+214.0,"Wheatland, Wyo.|CBQ_WHEATLAND_WY",1,E,6.13a,1.37a,,
+240.8,"Wendover, Wyo.|CBQ_WENDOVER_WY",1,E,7.10a,12.50a,,

@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 83 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=97 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=96 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Shambaugh, Iowa|CBQ_SHAMBAUGH_IA",1,E,4.30p,4.15p
+6.0,"Clarinda, Iowa|CBQ_CLARINDA_IA",1,E,ar 4.45p / lv 7.15p,ar 1.55p / lv 3.45p
+14.0,"Hepburn, Iowa|CBQ_HEPBURN_IA",0,E,7.30p,1.40p
+21.0,"Villisca, Iowa|CBQ_VILLISCA_IA",1,E,7.45p,1.15p

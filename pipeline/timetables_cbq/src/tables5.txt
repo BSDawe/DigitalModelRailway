@@ -1,0 +1,177 @@
+# written by tools/cbq_gen/gen.py
+
+@table t83s T83 Denver - Texline
+@cols 27 21
+@days daily daily
+@start 7.00p 1.00p
+@name 21 Texas Zephyr
+@section A M
+0.0 | Denver | 7.00 1.00
+10.7 | Littleton | f7.19 -
+32.1 | Castle Rock | f7.47 -
+51.4 | Palmer Lake | f8.23 -
+74.5 | Colorado Springs | 9.05 2.40
+118.5 | Pueblo ar | 10.00 3.27
+118.5 | Pueblo lv | 10.20 3.30
+143.4 | Cedarwood | f11.11 -
+154.9 | Lascar | - -
+171.6 | Walsenburg | 12.10 4.40
+179.6 | Mayne | f12.24 -
+182.3 | Monson | f12.27 -
+187.3 | Rugby | f12.36 -
+190.8 | Lynn (Colo.) | f12.40 -
+197.9 | Ludlow | f12.48 -
+212.4 | Trinidad ar | 1.15 5.35
+212.4 | Trinidad lv | 1.40 5.45
+228.2 | Garcia | f2.04 -
+240.4 | Abeyta | f2.31 -
+250.4 | Trinchera | 2.49 -
+257.6 | Watervale | f3.05 -
+262.3 | Branson | 3.15 -
+282.1 | Folsom | 3.58 -
+292.4 | Des Moines (N. Mex.) | 4.18 -
+299.5 | Grande | f4.28 -
+311.1 | Grenville | 4.46 -
+319.8 | Mt. Dora | 4.59 -
+337.6 | Clayton | 5.30 8.23
+348.4 | Texline | 5.50 8.37
+
+@table t83n T83 Denver - Texline
+@cols 28 22
+@days daily daily
+@start 11.45a 12.08a
+@name 22 Texas Zephyr
+@section A M
+0.0 | Texline | 11.45 12.08
+10.8 | Clayton | 12.01 12.21
+28.6 | Mt. Dora | 12.32 -
+37.3 | Grenville | 12.45 -
+48.9 | Grande | f1.02 -
+56.0 | Des Moines (N. Mex.) | 1.13 -
+66.3 | Folsom | 1.35 -
+86.1 | Branson | 2.10 -
+90.8 | Watervale | f2.19 -
+98.0 | Trinchera | 2.29 -
+108.0 | Abeyta | f2.44 -
+120.2 | Garcia | f3.03 -
+136.0 | Trinidad ar | 3.29 3.13
+136.0 | Trinidad lv | 3.40 3.23
+150.5 | Ludlow | 4.08 -
+157.6 | Lynn (Colo.) | f4.20 -
+161.1 | Rugby | f4.25 -
+166.1 | Monson | f4.33 -
+168.8 | Mayne | f4.38 -
+176.8 | Walsenburg | 5.02 4.24
+193.5 | Lascar | f5.23 -
+205.0 | Cedarwood | f5.38 -
+229.9 | Pueblo ar | 6.20 5.36
+229.9 | Pueblo lv | 6.35 5.40
+273.9 | Colorado Springs (Santa Fe) | 7.45 6.35
+297.0 | Palmer Lake | f8.27 -
+316.3 | Castle Rock | - -
+337.7 | Littleton | - -
+348.4 | Denver | 9.40 8.15
+
+@table t83s_t T83b Texline - Fort Worth - Dallas
+@cols 7 1
+@days daily daily
+@start 7.00a 9.42p
+@name 1 Texas Zephyr
+@section A C
+0.0 | Texline | 7.00 9.42
+11.1 | Perico | f7.16 -
+35.3 | Dalhart | 8.00 10.23
+49.6 | Hartley | 8.20 -
+64.6 | Channing | 8.45 x10.54
+76.3 | Boys Ranch | f9.02 -
+80.4 | Tascosa | 9.08 -
+117.0 | Amarillo ar | 10.05 12.01
+117.0 | Amarillo lv | 10.30 12.21
+131.6 | Washburn | f10.49 -
+144.8 | Claude | 11.08 12.52
+156.2 | Goodnight | f11.24 -
+164.7 | Ashtola | f11.35 -
+174.8 | Clarendon | 11.50 1.25
+181.8 | Lelia Lake | f12.01 -
+188.8 | Hedley | 12.11 -
+194.5 | Giles (Tex.) | f12.19 -
+201.9 | Memphis (Tex.) | 12.33 1.56
+212.5 | Newlin | f12.47 -
+216.0 | Estelline | f12.52 -
+224.7 | Carey | f1.04 -
+232.5 | Childress ar | 1.30 2.31
+232.5 | Childress lv | 1.40 2.35
+241.4 | Kirkland | 1.53 -
+252.1 | Goodlett | f2.08 -
+255.9 | Acme | f2.14 -
+260.9 | Quanah | 2.27 3.09
+273.9 | Chillicothe (Tex.) | 2.49 x3.23
+289.3 | Vernon | 3.15 3.40
+297.7 | Oklaunion | f3.26 -
+304.9 | Harrold | f3.37 -
+312.3 | Electra | 3.52 4.05
+327.9 | Iowa Park | 4.13 -
+338.7 | Wichita Falls ar | 4.30 4.35
+338.7 | Wichita Falls lv | 4.50 4.42
+357.0 | Henrietta | 5.25 x5.05
+373.2 | Bellevue (Tex.) | 5.45 -
+384.2 | Bowie | 6.03 5.34
+393.1 | Sunset | f6.15 -
+401.0 | Alvord | 6.27 -
+412.5 | Decatur | 6.46 6.05
+427.3 | Rhome | f7.09 -
+453.1 | Fort Worth ar | 7.55 7.00
+453.1 | Fort Worth lv | 8.15 7.20
+486.7 | Dallas | 9.10 8.25
+
+@table t83n_t T83b Texline - Fort Worth - Dallas
+@cols 2 8
+@days daily daily
+@start 2.00p 9.15p
+@name 2 Texas Zephyr
+@section A C
+0.0 | Dallas | 2.00 9.15
+33.6 | Fort Worth ar | 2.50 10.05
+33.6 | Fort Worth lv | 3.10 10.30
+59.4 | Rhome | - f11.14
+74.2 | Decatur | 4.00 11.39
+85.7 | Alvord | - 11.54
+93.6 | Sunset | - f12.05
+102.5 | Bowie | 4.31 12.22
+113.5 | Bellevue (Tex.) | - 12.37
+129.7 | Henrietta | 4.59 1.01
+148.0 | Wichita Falls ar | 5.20 1.29
+148.0 | Wichita Falls lv | 5.30 1.49
+158.8 | Iowa Park | - 2.07
+174.4 | Electra | 6.02 2.29
+181.8 | Harrold | - f2.38
+189.0 | Oklaunion | - f2.49
+197.4 | Vernon | 6.27 3.15
+212.8 | Chillicothe (Tex.) | 6.45 3.52
+225.8 | Quanah | 7.03 4.21
+230.8 | Acme | - f4.28
+234.6 | Goodlett | - f4.34
+245.3 | Kirkland | - 4.50
+254.2 | Childress ar | 7.35 5.05
+254.2 | Childress lv | 7.45 5.20
+262.0 | Carey | - f5.32
+270.7 | Estelline | - f5.45
+274.2 | Newlin | - f5.51
+284.8 | Memphis (Tex.) | 8.23 6.15
+292.2 | Giles (Tex.) | - f6.30
+297.9 | Hedley | - 6.44
+304.9 | Lelia Lake | - f6.56
+311.9 | Clarendon | 8.56 7.06
+322.0 | Ashtola | - f7.31
+330.5 | Goodnight | - f7.45
+341.9 | Claude | 9.31 8.08
+355.1 | Washburn | - f8.28
+369.7 | Amarillo ar | 10.05 8.55
+369.7 | Amarillo lv | 10.25 9.15
+406.3 | Tascosa | - 10.09
+410.4 | Boys Ranch | - f10.15
+422.1 | Channing | x11.40 10.39
+437.1 | Hartley | - 11.03
+451.4 | Dalhart | 12.21 11.40
+475.6 | Perico | - f12.14
+486.7 | Texline | 1.03 12.35

@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger
+#train col=c1 num=14 dir=up days="daily" kind=passenger
+#train col=c2 num=17 dir=down days="daily" kind=motor
+#train col=c3 num=16 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Table Rock, Nebr.|CBQ_TABLE_ROCK_NE",1,E,11.15p,3.10a,3.50p,2.40p
+8.0,"Pawnee, Nebr.|CBQ_PAWNEE_NE",0,E,11.30p,2.57a,4.03p,2.28p
+20.0,"Burchard, Nebr.|CBQ_BURCHARD_NE",0,E,11.50p,f2.36a,4.23p,2.08p
+24.0,"Armour, Nebr.|CBQ_ARMOUR_NE",0,E,,,f4.29p,f2.00p
+28.0,"Liberty, Nebr.|CBQ_LIBERTY_NE",0,E,12.05a,f2.21a,4.38p,1.54p
+39.0,"Wymore, Nebr.|CBQ_WYMORE_NE",1,E,1.25a,2.00a,5.05p,1.35p
+49.0,"Odell, Nebr.|CBQ_ODELL_NE",0,E,1.50a,1.28a,5.23p,12.45p
+57.0,"Diller, Nebr.|CBQ_DILLER_NE",0,E,2.05a,1.19a,5.37p,12.33p
+61.0,"Shea, Nebr.|CBQ_SHEA_NE",0,E,,,f5.44p,f12.24p
+67.0,"Endicott, Nebr.|CBQ_ENDICOTT_NE",0,E,2.22a,1.02a,5.54p,12.14p
+81.0,"Reynolds, Nebr.|CBQ_REYNOLDS_NE",0,E,,,6.19p,11.50a
+91.0,"Hubbell, Nebr.|CBQ_HUBBELL_NE",0,E,,,6.34p,11.34a
+98.0,"Chester, Nebr.|CBQ_CHESTER_NE",0,E,3.09a,12.15a,6.49p,11.23a
+106.0,"Byron, Nebr.|CBQ_BYRON_NE",0,E,f3.22a,f12.01a,7.05p,11.09a
+115.0,"Hardy, Nebr.|CBQ_HARDY_NE",0,E,f3.35a,f11.49p,7.27p,10.41a
+123.0,"Superior, Nebr.|CBQ_SUPERIOR_NE",1,E,3.54a,11.35p,7.43p,10.28a
+129.0,"Bostwick, Nebr.|CBQ_BOSTWICK_NE",0,E,,,7.55p,10.12a
+137.0,"Guide Rock, Nebr.|CBQ_GUIDE_ROCK_NE",0,E,4.18a,f11.07p,8.07p,10.01a
+148.0,"Red Cloud, Nebr.|CBQ_RED_CLOUD_NE",1,E,4.54a,10.50p,8.34p,9.43a
+155.0,"Inavale, Nebr.|CBQ_INAVALE_NE",0,E,f5.04a,f10.31p,8.44p,9.27a
+160.0,"Riverton, Nebr.|CBQ_RIVERTON_NE",0,E,f5.15a,f10.20p,8.55p,9.17a
+171.0,"Franklin, Nebr.|CBQ_FRANKLIN_NE",0,E,5.35a,9.56p,9.13p,8.59a
+176.0,"Bloomington, Nebr.|CBQ_BLOOMINGTON_NE",0,E,f5.42a,f9.47p,9.20p,8.47a
+181.0,"Naponee, Nebr.|CBQ_NAPONEE_NE",0,E,f5.51a,f9.38p,9.38p,8.38a
+188.0,"Republican, Nebr.|CBQ_REPUBLICAN_NE",1,E,6.12a,9.28p,9.56p,8.27a
+193.0,"Alma, Nebr.|CBQ_ALMA_NE",0,E,6.23a,9.09p,10.11p,8.14a
+199.0,"Orleans, Nebr.|CBQ_ORLEANS_NE",0,E,6.43a,8.59p,10.25p,8.02a
+212.0,"Oxford, Nebr.|CBQ_OXFORD_NE",1,E,ar 7.05a / lv 7.30a,8.35p,10.45p,7.35a
+219.0,"Edison, Nebr.|CBQ_EDISON_NE",0,E,7.44a,,,
+226.0,"Arapahoe, Nebr.|CBQ_ARAPAHOE_NE",0,E,7.59a,,,
+232.0,"Holbrook, Nebr.|CBQ_HOLBROOK_NE",0,E,8.11a,,,
+240.0,"Cambridge, Nebr.|CBQ_CAMBRIDGE_NE",0,E,8.26a,,,
+248.0,"Bartley, Nebr.|CBQ_BARTLEY_NE",0,E,8.42a,,,
+254.0,"Indianola, Nebr.|CBQ_INDIANOLA_NE",0,E,8.55a,,,
+265.0,"McCook, Nebr.|CBQ_MCCOOK_NE",1,E,9.15a,7.30p,,

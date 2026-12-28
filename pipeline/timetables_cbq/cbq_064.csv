@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 64 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=112 dir=down days="ex Sun" kind=motor
+#train col=c1 num=118 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=111 dir=up days="ex Sun" kind=motor
+#train col=c3 num=107 dir=up days="Sun" kind=motor
+#train col=c4 num=117 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Chariton, Iowa|CBQ_CHARITON_IA",1,E,6.15a,,12.15a,12.15a,
+11.0,"Derby, Iowa|CBQ_DERBY_IA",0,E,6.33a,,11.55p,11.55p,
+17.0,"Humeston, Iowa|CBQ_HUMESTON_IA",1,E,6.47a,9.15a,11.45p,11.45p,5.30p
+23.0,"Garden Grove, Iowa|CBQ_GARDEN_GROVE_IA",0,E,6.59a,9.35a,11.30p,11.30p,5.00p
+37.0,"Leon, Iowa|CBQ_LEON_IA",1,E,7.45a,10.25a,11.05p,11.05p,4.15p
+44.0,"Davis City, Iowa|CBQ_DAVIS_CITY_IA",0,E,8.00a,11.00a,10.50p,10.52p,3.45p
+49.0,"Giles, Iowa|CBQ_GILES_IA",0,E,8.10a,11.15a,10.35p,ar 10.35p / lv 10.40p,3.15p
+52.0,"Lamoni, Iowa|CBQ_LAMONI_IA",0,E,8.20a,11.45a,10.25p,10.25p,3.00p
+61.0,"Kellerton, Iowa|CBQ_KELLERTON_IA",0,E,,12.15p,,,2.15p
+72.0,"Mount Ayr, Iowa|CBQ_MOUNT_AYR_IA",1,E,,12.45p,,,1.45p

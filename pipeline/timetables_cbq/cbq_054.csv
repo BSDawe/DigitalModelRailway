@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 54 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=163 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=164 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hastings, Nebr.|CBQ_HASTINGS_NE",1,E,10.00a,2.50p
+10.0,"Ayr Junction, Nebr.|CBQ_AYR_JUNCTION_NE",0,E,10.25a,2.25p
+17.0,"Roseland, Nebr.|CBQ_ROSELAND_NE",0,E,10.45a,2.00p
+22.0,"Holstein, Nebr.|CBQ_HOLSTEIN_NE",0,E,11.05a,1.40p
+30.0,"Norman, Nebr.|CBQ_NORMAN_NE",0,E,11.30a,1.15p
+38.0,"South Minden, Nebr.|CBQ_SOUTH_MINDEN_NE",0,E,12.00p,12.50p
+46.0,"Keene, Nebr.|CBQ_KEENE_NE",0,E,12.25p,12.30p
+53.0,"Wilcox, Nebr.|CBQ_WILCOX_NE",0,E,12.50p,12.06p
+61.0,"Ragan, Nebr.|CBQ_RAGAN_NE",0,E,1.15p,11.40a
+68.0,"Huntley, Nebr.|CBQ_HUNTLEY_NE",1,E,1.35p,11.15a

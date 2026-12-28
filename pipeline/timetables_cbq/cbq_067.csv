@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 67 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="daily" kind=passenger
+#train col=c1 num=42 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Hannibal, Mo.|WAB_HANNIBAL_MO",1,E,7.00a,11.05p
+19.0,"West Quincy, Mo.|CBQ_WEST_QUINCY_MO",1,E,7.19a,10.40p
+26.7,"La Grange, Mo.|CBQ_LA_GRANGE_MO",0,E,7.29a,10.27p
+32.7,"Canton, Mo.|CBQ_CANTON_MO",0,E,7.35a,10.21p
+54.7,"Keokuk, Iowa|TPW_KEOKUK_IOWA",1,E,8.04a,9.57p
+78.7,"Fort Madison, Iowa|CBQ_FORT_MADISON_IA",1,E,8.31a,9.30p
+97.7,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,9.01a,9.05p

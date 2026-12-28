@@ -113,8 +113,8 @@
 39.757822
 ],
 "Colorado Springs": [
--104.832385,
-38.863606
+-104.829288,
+38.833847
 ],
 "Keokuk": [
 -91.378655,
@@ -491,6 +491,18 @@
 "Clatonia": [
 -96.851,
 40.464
+],
+"Peyton": [
+-104.472224,
+39.033959
+],
+"Falcon": [
+-104.591703,
+38.945716
+],
+"Elsmere": [
+-104.695742,
+38.868105
 ]
 },
 "_gid": {
@@ -518,7 +530,8 @@
 "Brinkley": "SSW_BRINKLEY_AR",
 "Forrest City": "SSW_FORREST_CITY_AR",
 "Keokuk": "TPW_KEOKUK_IOWA",
-"Houston": "ATSF_HOUSTON_TX"
+"Houston": "ATSF_HOUSTON_TX",
+"Colorado Springs": "DRG_COLORADO_SPRINGS_CO"
 },
 "_names": {
 "Rockford, Neb.": "Rockford",

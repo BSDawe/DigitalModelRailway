@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 72 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=177 dir=down days="ex Sun" kind=motor
+#train col=c1 num=176 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"New Boston, Ill.|CBQ_NEW_BOSTON_IL",1,E,6.09p,9.01a
+3.0,"Arpee, Ill.|CBQ_ARPEE_IL",0,E,6.16p,8.55a
+9.0,"Keithsburg, Ill.|CBQ_KEITHSBURG_IL",0,E,6.29p,8.44a
+15.0,"Milroy, Ill.|CBQ_MILROY_IL",0,E,f6.44p,f8.28a
+21.0,"Oquawka, Ill.|CBQ_OQUAWKA_IL",0,E,6.57p,8.17a
+26.0,"Gladstone, Ill.|CBQ_GLADSTONE_IL",1,E,7.10p,8.05a
+36.0,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,7.30p,7.45a

@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 59 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=141 dir=down days="ex Sun" kind=motor
+#train col=c1 num=142 dir=up days="ex Sun" kind=motor
+#train col=c2 num=143 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c3 num=144 dir=up days="Tue,Thu" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Republican, Nebr.|CBQ_REPUBLICAN_NE",1,E,10.45a,8.00p,10.30a,3.45p
+11.0,"Woodruff, Kan.|CBQ_WOODRUFF_KS",0,E,11.07a,7.36p,11.07a,3.15p
+18.0,"Long Island, Kan.|CBQ_LONG_ISLAND_KS",0,E,11.22a,7.17p,11.45a,2.50p
+28.0,"Almena, Kan.|CBQ_ALMENA_KS",0,E,11.44a,6.55p,12.29p,2.10p
+32.0,"Calvert, Kan.|CBQ_CALVERT_KS",0,E,f11.53a,f6.47p,f12.45p,f1.45p
+39.0,"Norton, Kan.|CBQ_NORTON_KS",1,E,12.15p,6.30p,2.00p,ar 12.15p / lv 1.03p
+57.0,"Norcatur, Kan.|CBQ_NORCATUR_KS",0,E,12.59p,5.45p,3.15p,11.00a
+69.0,"Kanona, Kan.|CBQ_KANONA_KS",0,E,1.26p,f5.19p,3.55p,10.25a
+78.0,"Oberlin, Kan.|CBQ_OBERLIN_KS",1,E,1.45p,5.00p,4.30p,9.45a

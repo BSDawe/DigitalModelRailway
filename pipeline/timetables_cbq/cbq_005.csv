@@ -1,0 +1,71 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=22 dir=down days="daily" kind=passenger name="Morning Zephyr"
+#train col=c1 num=45 dir=up days="daily" kind=passenger
+#train col=c2 num=23 dir=up days="daily" kind=passenger name="Afternoon Zephyr"
+#train col=c3 num=21 dir=up days="daily" kind=passenger name="Morning Zephyr"
+#train col=c4 num=24 dir=down days="daily" kind=passenger name="Afternoon Zephyr"
+#train col=c5 num=52 dir=down days="daily" kind=passenger
+#train col=c6 num=53 dir=up days="daily" kind=passenger name="The Oriental Limited"
+#train col=c7 num=51 dir=up days="daily" kind=passenger name="North Coast Limited and The Black Hawk"
+#train col=c8 num=49 dir=up days="daily" kind=passenger name="The Empire Builder"
+#train col=c9 num=44 dir=down days="daily" kind=passenger name="The Empire Builder"
+#train col=c10 num=50 dir=down days="daily" kind=passenger name="North Coast Limited and The Black Hawk"
+#train col=c11 num=54 dir=down days="daily" kind=passenger name="The Oriental Limited"
+#train col=c12 num=47 dir=up days="daily" kind=passenger name="The Black Hawk"
+#train col=c13 num=48 dir=down days="daily" kind=passenger name="The Black Hawk"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,9.00a,11.40a,11.45p,4.00p,4.30p,9.45p,,,,,,,9.30a,10.55p
+10.0,"St. Paul, Minn.|CP_ST_PAUL",1,E,9.25a,11.00a,11.15p,3.30p,5.00p,10.30p,9.15a,9.00a,8.45p,8.15a,11.45p,12.15a,9.00a,11.45p
+29.0,"Hastings, Minn.|CBQ_HASTINGS_MN",1,E,,f10.15a,,,,f11.03p,,,,,,,,
+31.0,"Prescott, Wis.|CBQ_PRESCOTT_WI",1,E,,10.10a,,,,11.12p,,,,,,,,
+43.0,"Diamond Bluff, Wis.|CBQ_DIAMOND_BLUFF_WI",0,E,,f9.48a,,,,f11.28p,,,,,,,,
+48.0,"Hager, Wis.|CBQ_HAGER_WI",0,E,,9.38a,,,,11.37p,,,,,,,,
+53.0,"Bay City, Wis.|CBQ_BAY_CITY_WI",0,E,,9.29a,,,,11.46p,,,,,,,,
+60.0,"Maiden Rock, Wis.|CBQ_MAIDEN_ROCK_WI",0,E,,9.14a,,,,11.58p,,,,,,,,
+67.0,"Stockholm, Wis.|CBQ_STOCKHOLM_WI",0,E,,9.02a,,,,12.09a,,,,,,,,
+73.0,"Pepin, Wis.|CBQ_PEPIN_WI",0,E,,8.50a,,,,12.23a,,,,,,,,
+80.0,"Nelson, Wis.|CBQ_NELSON_WI",0,E,,8.35a,,,,12.37a,,,,,,,,
+88.0,"Alma, Wis.|CBQ_ALMA_WI",0,E,,8.25a,,,,12.50a,,,,,,,,
+96.0,"Cochrane, Wis.|CBQ_COCHRANE_WI",0,E,,8.12a,,,,1.02a,,,,,,,,
+105.0,"Fountain City, Wis.|CBQ_FOUNTAIN_CITY_WI",0,E,,7.58a,,,,1.15a,,,,,,,,
+111.0,"Winona Junction, Wis.|CBQ_WINONA_JUNCTION_WI",0,E,10.53a,,9.36p,1.51p,6.24p,,7.10a,6.35a,6.56p,9.48a,1.35a,2.05a,,
+113.0,"East Winona, Wis.|GBW_EAST_WINONA_WI",1,E,,7.44a,,,,1.32a,,,,,,,,
+122.0,"Trempealeau, Wis.|CBQ_TREMPEALEAU_WI",0,E,,,,,,1.50a,,,,,,,,
+135.0,"Onalaska, Wis.|CBQ_ONALASKA_WI",0,E,,7.11a,,,,2.12a,,,,,,,,
+138.0,"North La Crosse, Wis.|CBQ_NORTH_LA_CROSSE_WI",1,E,11.15a,7.05a,9.16p,1.31p,6.48p,2.30a,6.38a,6.02a,,,2.15a,2.45a,,
+140.0,"La Crosse, Wis.|CBQ_LA_CROSSE_WI",1,E,11.20a,6.48a,9.07p,1.22p,6.53p,2.45a,6.23a,5.54a,6.21p,10.17a,2.21a,2.51a,,
+151.0,"Stoddard, Wis.|CBQ_STODDARD_WI",0,E,,f6.26a,,,,f3.04a,,,,,,,,
+157.0,"Genoa, Wis.|CBQ_GENOA_WI",0,E,,6.18a,,,,3.13a,,,,,,,,
+164.0,"Victory, Wis.|CBQ_VICTORY_WI",0,E,,f6.10a,,,,f3.21a,,,,,,,,
+168.0,"De Soto, Wis.|CBQ_DE_SOTO_WI",0,E,,6.05a,,,,3.28a,,,,,,,,
+176.0,"Ferryville, Wis.|CBQ_FERRYVILLE_WI",0,E,,5.54a,,,,3.39a,,,,,,,,
+183.0,"Lynxville, Wis.|CBQ_LYNXVILLE_WI",0,E,,5.43a,,,,3.50a,,,,,,,,
+198.0,"Prairie du Chien, Wis.|CBQ_PRAIRIE_DU_CHIEN_WI",1,E,12.02p,5.18a,8.23p,12.38p,7.35p,4.22a,5.21a,4.50a,,,,,,
+206.0,"Wyalusing, Wis.|CBQ_WYALUSING_WI",0,E,,f5.00a,,,,f4.34a,,,,,,,,
+209.0,"Bagley, Wis.|CBQ_BAGLEY_WI",0,E,,4.55a,,,,4.44a,,,,,,,,
+215.0,"Glen Haven, Wis.|CBQ_GLEN_HAVEN_WI",0,E,,4.39a,,,,4.54a,,,,,,,,
+225.0,"Cassville, Wis.|CBQ_CASSVILLE_WI",0,E,,4.26a,,,,5.07a,,,,,,,,
+232.0,"McCartney, Wis.|CBQ_MCCARTNEY_WI",0,E,,f4.14a,,,,,,,,,,,,
+238.0,"Potosi, Wis.|CBQ_POTOSI_WI",0,E,,4.07a,,,,5.27a,,,,,,,,
+253.0,"East Dubuque, Ill.|IC_EAST_DUBUQUE_IL",1,E,12.48p,3.42a,7.44p,11.59a,8.21p,5.57a,4.14a,3.47a,4.55p,11.50a,4.23a,4.53a,,
+274.0,"Blanding, Ill.|CBQ_BLANDING_IL",0,E,,,,,,f6.24a,,,,,,,,
+284.0,"Proving Ground, Ill.|CBQ_PROVING_GROUND_IL",0,E,,2.37a,,,,6.37a,,,,,,,,
+292.0,"Savanna, Ill.|CBQ_SAVANNA_IL",1,E,ar 1.28p / lv 1.29p,ar 1.53a / lv 2.23a,ar 7.05p / lv 7.07p,ar 11.20a / lv 11.22a,ar 9.02p / lv 9.04p,ar 6.50a / lv 7.11a,ar 3.21a / lv 3.33a,ar 3.01a / lv 3.04a,ar 4.15p / lv 4.17p,ar 12.30p / lv 12.32p,ar 5.27a / lv 5.30a,ar 5.57a / lv 6.00a,,
+308.0,"Chadwick, Ill.|CBQ_CHADWICK_IL",0,E,,1.28a,,,,7.42a,,,,,,,,
+315.0,"Milledgeville, Ill.|CBQ_MILLEDGEVILLE_IL",0,E,,1.14a,,,,7.55a,,,,,,,,
+320.0,"Hazelhurst, Ill.|CBQ_HAZELHURST_IL",0,E,,f1.04a,,,,f8.04a,,,,,,,,
+326.0,"Polo, Ill.|CBQ_POLO_IL",0,E,,12.57a,,,,8.18a,,,,,,,,
+330.0,"Stratford, Ill.|CBQ_STRATFORD_IL",0,E,,f12.49a,,,,f8.25a,,,,,,,,
+331.0,"White Pines State Park, Ill.|CBQ_WHITE_PINES_STATE_PARK_IL",0,E,,,,,,8.30a,,,,,,,,
+339.0,"Oregon, Ill.|CBQ_OREGON_IL",1,E,2.09p,12.40a,6.22p,10.38a,9.44p,8.55a,,,,,,,,
+345.0,"Chana, Ill.|CBQ_CHANA_IL",0,E,,12.19a,,,,f9.05a,,,,,,,,
+354.0,"Rochelle, Ill.|CBQ_ROCHELLE_IL",1,E,,12.06a,,,,9.30a,1.59a,,,,6.58a,7.28a,,
+360.0,"Steward, Ill.|CBQ_STEWARD_IL",0,E,,11.51p,,,,9.37a,,,,,,,,
+366.0,"Lee, Ill.|CBQ_LEE_IL",0,E,,11.44p,,,,9.47a,,,,,,,,
+370.0,"Shabbona, Ill.|CBQ_SHABBONA_IL",0,E,,11.37p,,,,9.57a,,,,,,,,
+375.0,"Waterman, Ill.|CBQ_WATERMAN_IL",0,E,,11.29p,,,,10.06a,,,,,,,,
+382.0,"Hinckley, Ill.|CBQ_HINCKLEY_IL",0,E,,11.19p,,,,10.15a,,,,,,,,
+387.0,"Big Rock, Ill.|CBQ_BIG_ROCK_IL",0,E,,11.12p,,,,10.22a,,,,,,,,
+392.0,"Sugar Grove, Ill.|CBQ_SUGAR_GROVE_IL",0,E,,11.04p,,,,10.30a,,,,,,,,
+399.0,"Aurora, Ill.|CBQ_AURORA_IL",1,E,3.02p,ar 10.47p / lv 10.54p,5.34p,9.49a,10.37p,ar 10.40a / lv 10.44a,ar 1.02a / lv 1.03a,ar 12.47a / lv 12.48a,2.36p,2.18p,ar 7.59a / lv 8.04a,ar 8.29a / lv 8.34a,,
+437.0,"Chicago, Ill.|GN_CHICAGO_IL",1,E,3.40p,10.00p,5.00p,9.15a,11.15p,11.30a,12.15a,12.00a,2.00p,3.00p,8.50a,9.20a,,

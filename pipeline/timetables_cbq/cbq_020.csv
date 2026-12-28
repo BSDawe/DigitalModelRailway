@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="daily" kind=passenger
+#train col=c1 num=50 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Galesburg, Ill.|CBQ_GALESBURG_IL",1,E,7.05p,11.55a
+6.0,"Henderson, Ill.|CBQ_HENDERSON_IL",0,E,f7.14p,11.45a
+12.0,"Rio, Ill.|CBQ_RIO_IL",0,E,7.23p,11.34a
+18.0,"Alpha, Ill.|CBQ_ALPHA_IL",0,E,7.32p,11.23a
+22.0,"Ophiem, Ill.|CBQ_OPHIEM_IL",0,E,7.38p,11.15a
+26.0,"Lynn, Ill.|CBQ_LYNN_IL",0,E,7.44p,11.10a
+30.0,"Orion, Ill.|CBQ_ORION_IL",0,E,7.52p,11.01a
+34.0,"Warner, Ill.|CBQ_WARNER_IL",0,E,f7.57p,f10.52a
+40.0,"Colona, Ill.|CBQ_COLONA_IL",0,E,f8.08p,f10.40a
+43.0,"Barstow, Ill.|CBQ_BARSTOW_IL",0,E,8.18p,10.35a
+48.0,"East Moline, Ill.|CBQ_EAST_MOLINE_IL",0,E,8.28p,10.25a
+51.0,"Moline, Ill.|CBQ_MOLINE_IL",1,E,8.38p,10.12a
+55.0,"Rock Island, Ill.|CBQ_ROCK_ISLAND_IL",1,E,ar 8.55p / lv 11.00p,ar 9.25a / lv 9.55a
+58.0,"Davenport, Iowa|MILW_DAVENPORT_IA",1,E,ar 11.10p / lv 11.20p,ar 9.00a / lv 9.12a
+67.0,"Pleasant Valley, Iowa|CBQ_PLEASANT_VALLEY_IA",0,E,f11.33p,f8.36a
+72.0,"Le Claire, Iowa|MILW_LE_CLAIRE_IA",0,E,f11.44p,f8.25a
+78.0,"Princeton, Iowa|MILW_PRINCETON_IA",0,E,f11.52p,f8.15a
+88.0,"Camanche, Iowa|MILW_CAMANCHE_IA",0,E,f12.06a,f8.00a
+93.0,"Clinton, Iowa|MILW_CLINTON_IA",1,E,12.30a,7.50a
+96.0,"Fulton, Ill.|CBQ_FULTON_IL",0,E,12.45a,7.30a
+104.0,"Thomson, Ill.|CBQ_THOMSON_IL",0,E,f1.05a,7.20a
+115.0,"Savanna, Ill.|CBQ_SAVANNA_IL",1,E,1.35a,7.02a

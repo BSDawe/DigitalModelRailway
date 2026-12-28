@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 62 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=motor
+#train col=c1 num=42 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Rochelle, Ill.|CBQ_ROCHELLE_IL",1,E,12.20a,9.10a
+3.0,"Flag Center, Ill.|CBQ_FLAG_CENTER_IL",0,E,12.26a,f9.06a
+8.0,"Kings, Ill.|CBQ_KINGS_IL",0,E,12.34a,8.58a
+12.0,"Holcomb, Ill.|CBQ_HOLCOMB_IL",0,E,12.42a,8.50a
+14.0,"Davis Junction, Ill.|CBQ_DAVIS_JUNCTION_IL",0,E,12.49a,8.45a
+20.0,"New Milford, Ill.|CBQ_NEW_MILFORD_IL",0,E,f12.57a,f8.35a
+22.0,"Camp Grant, Ill.|CBQ_CAMP_GRANT_IL",0,E,f12.59a,f8.33a
+26.0,"Rockford, Ill.|CBQ_ROCKFORD_IL",1,E,1.10a,8.25a

@@ -5661,3 +5661,16 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 549
 
 27 December 2026 (Brendan's trace). The Maryland & Pennsylvania runs into its Baltimore terminal on Brendan's trace, solid; the dashed 0.6 mile and the approximate station point are gone. 78.3 miles Baltimore - York for 77.6 printed. His KML files for the short lines (Talbotton, Rosslyn, Baltimore) are now kept in the repository: .gitignore had left them out.
+
+## Version 550
+
+27 December 2026 (Brendan's 14 pages of the Official Guide, May 1948, pages 1027 - 1040, and his Mississippi Rails KMZ). The Burlington Lines: 91 lines, 284 trains, 1,175 new stations.
+- Labels: Burlington (254 trains), and by their own tables Colorado & Southern (8), Fort Worth & Denver City (18) and Wichita Valley (4), all in one steel grey (Claude's pick, the Zephyrs' stainless steel; badges CB&Q, C&S, FW&DC, WV).
+- Steps: tools/cbq_import.py (KMZ > traces/cbq/cbq.geojson, 308 of its 500 pieces), tools/cbq_hosts.py (other railways' tracks, links), tools/cbq_gen/ (tables1-5.txt, gen.py, pts.py, make_lines.py), tools/cbq_lines.py, cbq_track.py, cbq_build.py.
+- Through trains joined: the Empire Builder and the Oriental Limited (49, 53, 44, 54) with the Great Northern, the North Coast Limited (51, 50) with the Northern Pacific, at St. Paul; the Exposition Flyer (39 / 40) with the Rio Grande and the Western Pacific, its cars standing in Denver from 8.20 a.m. to 2 p.m. westbound; the Zephyr Rocket (15 / 8) with the Rock Island at Burlington; the Texas Zephyr and 7-27 / 8-28 at Texline; 29 / 30 at Wendover, Billings - Denver; the Hannibal train with 5 and 2 at Burlington; the motor car Childress - Sterley - Plainview - Sterley - Lubbock; motor cars at Viele, De Witt and Palmer.
+- gnmwt001ccbq, the Great Northern's trains Chicago - St. Paul without stops, is gone: the Burlington's own trains take its place.
+- Tracks of others: Denver - Pueblo southbound on the Rio Grande's and northbound on the Santa Fe's, each with its own Colorado Springs station (the note at Table 83); Fort Worth - Dallas on the Rock Island's; Davenport - Clinton on the Milwaukee's; East St. Louis - Alton on the Alton's; Laurel - Huntley on the Northern Pacific's; Bloomfield - Moulton on the Wabash's; Mediapolis - Burlington on the Rock Island's.
+- Dashed links, no trace: Rulo - Napier over the Missouri (9.2 miles with 0.4 to the bridge), into Fort Worth (2.8), the Crescent Bridge Rock Island - Davenport (1.0), Quincy along the river (1.1), Sioux City (0.7), Keokuk and St. Joseph.
+- Left out: Table 38 (out of service), 47, 59 and 68 (buses), 48 and 69 (freight trains), 85 (freight only); Table 73's Santa Fe trains and Table 84's Burlington-Rock Island trains are on the map already. The Chicago - Aurora suburban trains are not on the pages.
+- The Rock Island at Colorado Springs uses the Rio Grande's station (Brendan, 27 Dec 2026), 2.1 miles on from Roswell on the Rio Grande's track.
+- tools/check_planner.js: its plain search stops at 14 days; a longer journey is no longer reported.

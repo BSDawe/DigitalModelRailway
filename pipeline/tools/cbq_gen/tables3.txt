@@ -1,0 +1,53 @@
+# The Burlington, Official Guide, May 1948, page 1038. Tables 68 (buses) and 69 (freight trains) not entered. No. 92 goes on from De Witt as 95, No. 99 comes to it as 96 (Table 53).
+= T63 Holdrege - Edgar
+0 Holdrege;12 Wilcox;19 Hildreth;27 Upland;36 Campbell (Neb.);43 Bladen;51 Blue Hill;57 Rosemont;63 Lawrence (Neb.);72 Deweese;81 Edgar
+> t63e
+M102 B a: @Holdrege 7.00 7.35 8.00 8.25 8.55 9.20 9.50 10.05 10.30 10.55 11.15
+> t63w up
+M103 A p: @Holdrege 6.15 5.45 5.15 4.45 4.15 3.45 3.15 2.45 2.25 1.55 1.30
+= T63b Nelson - Edgar
+0 Nelson;14 Edgar
+> t63e_n
+M92 B a: Nelson 10.00;Edgar 10.45
+> t63w_n up
+M99 A p: Edgar 2.00;Nelson 2.45
+= T63c Edgar - De Witt
+81 Edgar;88 Ong;94 Shickley;101 Strang;108 Ohiowa;115 Tobias;123 Western;129 Swanton;138 De Witt
+> t63e_d
+M92 B a: @Edgar 11.40 12.01 12.25 12.45 1.15 1.35 2.00 2.20 2.50
+> t63w_d up
+M99 A a: @Edgar 1.00 12.40 12.20 11.50 11.30 11.05 10.40 10.15 9.50
+= T63a Tecumseh - Nebraska City
+0 Tecumseh;7 Graf;13 Johnson;17 Rohrs;22 Auburn;32 Nemaha;36 Brownville;44 Peru (Neb.);49 Barney;60 Nebraska City
+> t63n_t
+M114 B a: @Tecumseh 9.00 9.35 10.00 f10.15 10.45 11.20 11.40 12.15 f12.30 1.15
+> t63s_t up
+M113 A a: @Tecumseh 1.10 12.45 12.25 f12.10 11.55 11.20 11.05 10.40 f10.15 9.35
+= T64 Republican - Oberlin
+0 Republican;11 Woodruff;18 Long Island;28 Almena;32 Calvert;39 Norton;57 Norcatur;69 Kanona;78 Oberlin
+> t64w
+M143 A a: @Republican 9.30 10.07 10.45 11.29 f11.45 1.00 2.15 2.55 3.30
+141 S a motor: @Republican 9.45 10.07 10.22 10.44 f10.53 11.15 11.59 12.26 12.45
+> t64e up
+M144 Tue,Thu a: @Republican 2.45 2.15 1.50 1.10 f12.45 11.15/12.03 10.00 9.25 8.45
+142 S p motor: @Republican 7.00 6.36 6.17 5.55 f5.47 5.30 4.45 f4.19 4.00
+= T65 Oxford - Saint Francis
+0 Oxford;13 Orleans;20 Stamford;27 Hollinger;33 Beaver City;41 Hendley;49 Wilsonville;59 Lebanon (Neb.);66 Danbury;70 Marion (Neb.);75 Cedar Bluffs;82 Traer;89 Herndon;99 Ludell;104 Atwood;108 Blakeman;115 Beardsley;123 McDonald;131 Bird City;141 Wheeler;147 Saint Francis
+> t65w
+189 S a motor: @Oxford 7.05 7.26/7.40 7.53 8.04 8.16 8.28 8.48 9.10 9.24 9.32 9.42 9.56 10.15 10.33 10.45 10.55 11.12 11.31 11.51 12.10 12.30
+> t65e up
+190 S p motor: @Oxford 6.35 5.57/6.10 5.44 5.31 5.20 5.03 4.39 4.29 4.20 4.09 4.01 3.47 3.35 3.12 3.05 2.55 2.45 2.32 2.16 1.58 1.45
+= T66 Holdrege - Sterling
+!M
+0 Holdrege;8 Loomis;16 Bertrand;22 Smithfield;28 Elwood;40 Eustis;50 Farnam;56 Ingham;62 Moorefield;72 Curtis;79 Maywood (Neb.);88 Wellfleet;97 Somerset;104 Dickens;114 Wallace;126 Elsie;134 Madrid;144 Grant;154 Brandon;162 Venango;170 Amherst;180 Holyoke;189 Paoli;198 Haxtun;209 Fleming;230 Sterling (Colo.)
+> t66w
+151 S a motor: @Holdrege 5.40 6.00 6.15 6.28 6.41 7.04 7.26 7.39 7.54 8.18 8.32 8.50 9.03 9.25 10.05 10.34 10.49 11.10 11.30 11.45 12.02 12.22 12.40 12.57 1.20 2.10
+> t66e up
+152 S a motor: @Holdrege 1.40 1.19 1.04 12.52 12.40 12.18 11.57 11.46 11.33 11.10 10.57 10.42 10.28 10.16 9.56 9.16 9.02 8.46 8.27 8.14 8.00 7.43 7.26 7.12 6.51 6.00
+= T67 Sterling - Cheyenne
+!M
+0 Sterling (Colo.);9 Logan;17 Willard;27 Stoneham;37 New Raymer;44 Buckingham;52 Keota;66 Grover;75 Hereford;87 Arcola;93 Camp Stool;100 Altvan;106 Cheyenne
+> t67w
+M159 A a: @Sterling (Colo.) 5.45 f6.15 6.45 7.20 7.50 8.15 8.40 9.30 10.00 f10.35 f10.50 f11.10 11.30
+> t67e up
+M160 B a: @Sterling (Colo.) 1.00 f12.17 11.52 11.17 10.42 10.17 9.52 9.10 8.43 f8.03 f7.45 f7.22 7.00

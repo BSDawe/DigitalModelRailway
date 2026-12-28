@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 86 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=Mt52w_1x num= dir=down days="ex Sun" kind=mixed
+#train col=Mt52e_2x num= dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,Mt52w_1x,Mt52e_2x
+0.0,"Aurora, Nebr.|CBQ_AURORA_NE",1,E,9.00a,4.45p
+10.0,"Giltner, Nebr.|CBQ_GILTNER_NE",0,E,9.20a,4.25p
+19.0,"Trumbull, Nebr.|CBQ_TRUMBULL_NE",0,E,9.40a,4.05p
+28.0,"Hastings, Nebr.|CBQ_HASTINGS_NE",1,E,10.00a,3.45p

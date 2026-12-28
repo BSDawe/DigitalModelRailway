@@ -353,7 +353,7 @@
 "n": 84
 },
 {
-"key": "ri_028",
+"key": "ri_060",
 "road": "ri",
 "ends": [
 "Limon",
@@ -1779,11 +1779,11 @@
 38.868105
 ]
 },
-"RI_COLORADO_SPRINGS_CO": {
+"DRG_COLORADO_SPRINGS_CO": {
 "name": "Colorado Springs, Colo.",
 "p": [
--104.832384,
-38.863606
+-104.829287,
+38.833847
 ]
 },
 "TPW_KEOKUK_IOWA": {

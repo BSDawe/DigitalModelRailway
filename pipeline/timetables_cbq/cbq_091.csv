@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 91 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t13n_n_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t13n_n_2x num= dir=down days="ex Sun" kind=passenger
+#train col=t13n_n_3x num= dir=down days="ex Sun" kind=passenger
+#train col=t13s_n_4x num= dir=up days="ex Sun" kind=passenger
+#train col=t13s_n_5x num= dir=up days="ex Sun" kind=passenger
+#train col=t13s_n_6x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t13n_n_1x,t13n_n_2x,t13n_n_3x,t13s_n_4x,t13s_n_5x,t13s_n_6x
+0.0,"Payne, Iowa|CBQ_PAYNE_IA",1,E,10.55a,1.51p,6.46p,10.51a,1.46p,6.31p
+6.0,"Nebraska City, Nebr.|CBQ_NEBRASKA_CITY_NE",1,E,11.10a,2.10p,7.10p,10.35a,1.30p,6.15p

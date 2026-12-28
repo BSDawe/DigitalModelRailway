@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=passenger
+#train col=c1 num=28 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Albia, Iowa|WAB_ALBIA_IA",1,E,11.10a,9.18p
+10.0,"Lovilia, Iowa|WAB_LOVILIA_IA",0,E,11.26a,8.56p
+12.0,"Hamilton, Iowa|WAB_HAMILTON_IA",0,E,11.31a,f8.51p
+14.0,"Bussey, Iowa|WAB_BUSSEY_IA",0,E,11.38a,8.46p
+19.0,"Tracy, Iowa|WAB_TRACY_IA",0,E,11.50a,8.37p
+23.0,"Harvey, Iowa|CBQ_HARVEY_IA",0,E,11.57a,8.29p
+29.0,"Flagler, Iowa|CBQ_FLAGLER_IA",0,E,f12.08p,f8.18p
+33.0,"Knoxville, Iowa|CBQ_KNOXVILLE_IA",1,E,12.23p,8.10p
+37.0,"Donnelley, Iowa|CBQ_DONNELLEY_IA",0,E,f12.33p,f8.00p
+43.0,"Pleasantville, Iowa|CBQ_PLEASANTVILLE_IA",0,E,12.46p,7.50p
+49.0,"Swan, Iowa|CBQ_SWAN_IA",0,E,12.59p,7.39p
+54.0,"Ford, Iowa|CBQ_FORD_IA",0,E,f1.08p,f7.32p
+57.0,"Clarkson, Iowa|CBQ_CLARKSON_IA",0,E,f1.15p,f7.26p
+67.0,"East Des Moines, Iowa|CBQ_EAST_DES_MOINES_IA",1,E,f1.40p,f7.05p
+68.0,"Des Moines, Iowa|MILW_DES_MOINES_IA",1,E,1.45p,7.00p

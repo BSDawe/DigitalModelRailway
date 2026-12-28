@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=111 dir=down days="ex Sun" kind=motor
+#train col=c1 num=133 dir=down days="ex Sun" kind=motor
+#train col=c2 num=134 dir=up days="ex Sun" kind=motor
+#train col=c3 num=122 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Aurora, Ill.|CBQ_AURORA_IL",1,E,8.10a,5.10p,7.50a,4.40p
+2.0,"Montgomery, Ill.|CBQ_MONTGOMERY_IL",0,E,8.15a,5.15p,7.45a,4.35p
+6.0,"Oswego, Ill.|CBQ_OSWEGO_IL",0,E,8.23a,5.20p,7.37a,4.24p
+12.0,"Yorkville, Ill.|CBQ_YORKVILLE_IL",0,E,8.33a,5.30p,7.24a,4.09p
+15.0,"Fox, Ill.|CBQ_FOX_IL",0,E,f8.39a,f5.36p,f7.15a,f4.01p
+18.0,"Millbrook, Ill.|CBQ_MILLBROOK_IL",0,E,8.45a,5.42p,7.09a,3.55p
+22.0,"Millington, Ill.|CBQ_MILLINGTON_IL",0,E,8.52a,5.47p,7.02a,3.47p
+27.0,"Sheridan, Ill.|CBQ_SHERIDAN_IL",0,E,9.00a,5.55p,6.53a,3.37p
+29.0,"Burgess Junction, Ill.|CBQ_BURGESS_JUNCTION_IL",0,E,9.04a,5.59p,6.45a,3.31p
+31.0,"Serena, Ill.|CBQ_SERENA_IL",0,E,9.08a,6.04p,6.40a,3.26p
+35.0,"Wedron, Ill.|CBQ_WEDRON_IL",0,E,9.17a,6.12p,6.32a,3.17p
+39.0,"Dayton, Ill.|CBQ_DAYTON_IL",0,E,9.24a,6.19p,6.25a,3.10p
+43.0,"Ottawa, Ill.|CBQ_OTTAWA_IL",0,E,9.35a,6.32p,6.17a,3.01p
+52.0,"Grand Ridge, Ill.|CBQ_GRAND_RIDGE_IL",0,E,9.50a,6.48p,6.02a,2.44p
+60.0,"Streator, Ill.|CBQ_STREATOR_IL",1,E,10.10a,7.10p,5.50a,2.30p

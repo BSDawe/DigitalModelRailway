@@ -1,0 +1,18 @@
+# The Colorado & Southern and the Fort Worth & Denver City, Official Guide, May 1948, page 1040 (Tables 73, 83, 84). The Burlington-Rock Island's trains of Table 84 are the Rock Island's Table 57 (on the map). Table 85: freight service only. The numbers change at Texline (27-7, 21-1, 2-22, 8-28).
+= T83 Denver - Texline
+!M
+0 Denver;10.7 Littleton;32.1 Castle Rock;51.4 Palmer Lake;74.5 Colorado Springs;118.5 Pueblo;143.4 Cedarwood;154.9 Lascar;171.6 Walsenburg;179.6 Mayne;182.3 Monson;187.3 Rugby;190.8 Lynn (Colo.);197.9 Ludlow;212.4 Trinidad;228.2 Garcia;240.4 Abeyta;250.4 Trinchera;257.6 Watervale;262.3 Branson;282.1 Folsom;292.4 Des Moines (N. Mex.);299.5 Grande;311.1 Grenville;319.8 Mt. Dora;337.6 Clayton;348.4 Texline
+> t83s
+27 D p: @Denver 7.00 f7.19 f7.47 f8.23 9.05 10.00/10.20 f11.11 - 12.10 f12.24 f12.27 f12.36 f12.40 f12.48 1.15/1.40 f2.04 f2.31 2.49 f3.05 3.15 3.58 4.18 f4.28 4.46 4.59 5.30 5.50
+21 D p Texas Zephyr: Denver 1.00;Colorado Springs 2.40;Pueblo 3.27/3.30;Walsenburg 4.40;Trinidad 5.35/5.45;Clayton 8.23;Texline 8.37
+> t83n up
+28 D a: @Denver 9.40 - - f8.27 7.45 6.20/6.35 f5.38 f5.23 5.02 f4.38 f4.33 f4.25 f4.20 4.08 3.29/3.40 f3.03 f2.44 2.29 f2.19 2.10 1.35 1.13 f1.02 12.45 12.32 12.01 11.45
+22 D a Texas Zephyr: Texline 12.08;Clayton 12.21;Trinidad 3.13/3.23;Walsenburg 4.24;Pueblo 5.36/5.40;Colorado Springs 6.35;Denver 8.15
+= T83b Texline - Fort Worth - Dallas
+348.4 Texline;359.5 Perico;383.7 Dalhart;398 Hartley;413 Channing;424.7 Boys Ranch;428.8 Tascosa;465.4 Amarillo;480 Washburn;493.2 Claude;504.6 Goodnight;513.1 Ashtola;523.2 Clarendon;530.2 Lelia Lake;537.2 Hedley;542.9 Giles (Tex.);550.3 Memphis (Tex.);560.9 Newlin;564.4 Estelline;573.1 Carey;580.9 Childress;589.8 Kirkland;600.5 Goodlett;604.3 Acme;609.3 Quanah;622.3 Chillicothe (Tex.);637.7 Vernon;646.1 Oklaunion;653.3 Harrold;660.7 Electra;676.3 Iowa Park;687.1 Wichita Falls;705.4 Henrietta;721.6 Bellevue (Tex.);732.6 Bowie;741.5 Sunset;749.4 Alvord;760.9 Decatur;775.7 Rhome;801.5 Fort Worth;835.1 Dallas
+> t83s_t
+7 D a: @Texline 7.00 f7.16 8.00 8.20 8.45 f9.02 9.08 10.05/10.30 f10.49 11.08 f11.24 f11.35 11.50 f12.01 12.11 f12.19 12.33 f12.47 f12.52 f1.04 1.30/1.40 1.53 f2.08 f2.14 2.27 2.49 3.15 f3.26 f3.37 3.52 4.13 4.30/4.50 5.25 5.45 6.03 f6.15 6.27 6.46 f7.09 7.55/8.15 9.10
+1 D p Texas Zephyr: Texline 9.42;Dalhart 10.23;Channing x10.54;Amarillo 12.01/12.21;Claude 12.52;Clarendon 1.25;Memphis (Tex.) 1.56;Childress 2.31/2.35;Quanah 3.09;Chillicothe (Tex.) x3.23;Vernon 3.40;Electra 4.05;Wichita Falls 4.35/4.42;Henrietta x5.05;Bowie 5.34;Decatur 6.05;Fort Worth 7.00/7.20;Dallas 8.25
+> t83n_t up
+2 D p Texas Zephyr: Dallas 2.00;Fort Worth 2.50/3.10;Decatur 4.00;Bowie 4.31;Henrietta 4.59;Wichita Falls 5.20/5.30;Electra 6.02;Vernon 6.27;Chillicothe (Tex.) 6.45;Quanah 7.03;Childress 7.35/7.45;Memphis (Tex.) 8.23;Clarendon 8.56;Claude 9.31;Amarillo 10.05/10.25;Channing x11.40;Dalhart 12.21;Texline 1.03
+8 D p: @Texline 12.35 f12.14 11.40 11.03 10.39 f10.15 10.09 8.55/9.15 f8.28 8.08 f7.45 f7.31 7.06 f6.56 6.44 f6.30 6.15 f5.51 f5.45 f5.32 5.05/5.20 4.50 f4.34 f4.28 4.21 3.52 3.15 f2.49 f2.38 2.29 2.07 1.29/1.49 1.01 12.37 12.22 f12.05 11.54 11.39 f11.14 10.05/10.30 9.15

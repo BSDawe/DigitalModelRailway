@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=301 dir=down days="daily" kind=passenger
+#train col=c1 num=302 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Alliance, Nebr.|CBQ_ALLIANCE_NE",1,E,2.01a,7.30a
+21.0,"Angora, Nebr.|CBQ_ANGORA_NE",0,E,2.33a,6.45a
+36.0,"Bridgeport, Nebr.|CBQ_BRIDGEPORT_NE",1,E,3.01a,6.20a
+56.0,"Dalton, Nebr.|CBQ_DALTON_NE",0,E,3.33a,5.40a
+62.0,"Gurley, Nebr.|CBQ_GURLEY_NE",0,E,3.42a,5.31a
+69.0,"Huntsman, Nebr.|CBQ_HUNTSMAN_NE",0,E,f3.52a,f5.20a
+75.0,"Sidney, Nebr.|CBQ_SIDNEY_NE",1,E,4.25a,4.55a
+83.0,"Lorenzo, Nebr.|CBQ_LORENZO_NE",0,E,f4.40a,f4.40a
+90.0,"Peetz, Colo.|CBQ_PEETZ_CO",0,E,4.48a,4.32a
+104.0,"Padroni, Colo.|CBQ_PADRONI_CO",0,E,5.07a,4.14a
+115.0,"Sterling, Colo.|CBQ_STERLING_CO",1,E,ar 5.23a / lv 5.35a,ar 3.40a / lv 4.00a
+138.0,"Union, Colo.|CBQ_UNION_CO",0,E,6.10a,f3.02a
+142.0,"Hillrose, Colo.|CBQ_HILLROSE_CO",0,E,f6.18a,f2.55a
+149.0,"Brush, Colo.|CBQ_BRUSH_CO",1,E,6.35a,ar 2.35a / lv 2.40a
+159.0,"Fort Morgan, Colo.|CBQ_FORT_MORGAN_CO",1,E,6.52a,2.20a
+173.0,"Wiggins, Colo.|CBQ_WIGGINS_CO",0,E,7.13a,1.53a
+190.0,"Roggen, Colo.|CBQ_ROGGEN_CO",0,E,7.38a,1.33a
+200.0,"Keenesburg, Colo.|CBQ_KEENESBURG_CO",0,E,7.50a,1.19a
+207.0,"Hudson, Colo.|CBQ_HUDSON_CO",0,E,8.01a,1.09a
+219.0,"Barr, Colo.|CBQ_BARR_CO",0,E,f8.19a,f12.54a
+230.0,"Derby, Colo.|CBQ_DERBY_CO",0,E,8.37a,
+237.0,"Denver, Colo.|UP_DENVER_CO",1,E,9.00a,12.30a

@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=30 dir=down days="daily" kind=motor
+#train col=c1 num=31 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Creston, Iowa|CBQ_CRESTON_IA",1,E,7.55a,10.15p
+9.0,"Kent, Iowa|CBQ_KENT_IA",0,E,8.10a,9.54p
+17.0,"Lenox, Iowa|CBQ_LENOX_IA",0,E,8.24a,9.41p
+25.0,"Merle, Iowa|CBQ_MERLE_IA",0,E,f8.36a,9.25p
+27.0,"Conway, Iowa|CBQ_CONWAY_IA",0,E,8.42a,9.20p
+35.0,"Bedford, Iowa|CBQ_BEDFORD_IA",1,E,8.57a,9.05p
+45.0,"Hopkins, Mo.|CBQ_HOPKINS_MO",0,E,9.15a,8.48p
+52.0,"Pickering, Mo.|CBQ_PICKERING_MO",0,E,9.27a,8.34p
+59.0,"Maryville, Mo.|CBQ_MARYVILLE_MO",1,E,9.45a,8.20p
+73.0,"Barnard, Mo.|CBQ_BARNARD_MO",0,E,10.12a,7.43p
+78.0,"Bolckow, Mo.|CBQ_BOLCKOW_MO",0,E,10.21a,7.31p
+82.0,"Rosendale, Mo.|CBQ_ROSENDALE_MO",0,E,10.31a,7.19p
+90.0,"Savannah, Mo.|CBQ_SAVANNAH_MO",0,E,10.48a,7.05p
+95.0,"Amazonia, Mo.|CBQ_AMAZONIA_MO",0,E,11.00a,6.50p
+103.0,"St. Joseph (Francis Street), Mo.|CBQ_ST_JOSEPH_FRANCIS_STREET_MO",1,E,11.15a,6.35p
+104.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,11.20a,6.32p

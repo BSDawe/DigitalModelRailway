@@ -13,9 +13,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
-- [ ] Rio Grande (V540): traces wanted, Denver Union Station - the Moffat line (0.5 mile) and Salt Lake City north of the depot (0.5 mile). Station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick. When the Burlington comes in: the Exposition Flyer on to Chicago (real_ends BEYOND, NUM_JOINS).
+- [ ] Rio Grande (V540): traces wanted, Denver Union Station - the Moffat line (0.5 mile) and Salt Lake City north of the depot (0.5 mile). Station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick.
+- [ ] Burlington (V550): the Chicago - Aurora suburban table is not on file. Traces wanted: Rulo - Napier over the Missouri (9 miles, dashed), into Fort Worth (2.8), the Crescent Bridge at Rock Island, Quincy by the river, Sioux City, Keokuk. Stations placed by Claude: Omaha (Burlington Station), Cheyenne (at the junction west of town), Lincoln, La Crosse, Quincy. Did the Burlington have stations of its own at Centralia, Moline and Beardstown, or share the others'? Colour: steel grey, Claude's pick.
 - [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou to Union Station (1.6 miles) and at Belt Junction (0.5); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
-  Station points to confirm: Rock Island's own at Colorado Springs, Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
+  Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 ## Fixes queued
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
@@ -34,12 +35,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, R.F.&P., L.&N. and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., R.F.&P., L.&N. and others are not on the map.
 - [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the K. & I. bridge line round Louisville; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - The L.&N.: at Covington, Ky., it is a tenant of the C.&O.'s station (gid CO_COVINGTON_KY; Brendan, 27 Dec 2026).
 - The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
-- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Burlington: its half of Birmingham - Hannibal Bridge, the Winona Bridge line, the Kansas City Terminal. Gulf Coast Lines on
+- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track

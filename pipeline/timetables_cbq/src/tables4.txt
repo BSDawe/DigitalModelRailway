@@ -1,0 +1,291 @@
+# written by tools/cbq_gen/gen.py
+
+@table t74n T74 Denver - Wendover
+@cols 29 31
+@days daily daily
+@start 8.15p 8.40a
+@section A M
+0.0 | Denver | 8.15 8.40
+6.4 | Westminster | - f8.52
+9.4 | Semper | - f8.57
+14.0 | Broomfield | f8.43 9.04
+16.6 | Coalton | - -
+19.7 | Louisville (Colo.) | f8.53 9.16
+27.9 | Ara | - f9.29
+29.6 | Boulder ar | 9.13 9.35
+29.6 | Boulder lv | 9.25 9.39
+38.1 | Niwot | - f9.55
+43.6 | Longmont | 9.48 10.01
+54.3 | Berthoud | f10.14 10.20
+57.3 | Campion | - f10.25
+60.7 | Loveland | 10.29 10.34
+74.3 | Fort Collins | 11.03 11.01
+85.3 | Wellington (Colo.) | f11.23 11.17
+91.7 | Bulger | - f11.26
+107.3 | Warrenton | - f11.43
+112.6 | Speer | - -
+120.5 | Cheyenne ar | 12.35 12.10
+120.5 | Cheyenne lv | 1.05 .
+120.7 | Fort Francis E. Warren | f1.24 .
+152.4 | Horse Creek | f2.23 .
+188.6 | Chugwater | 3.18 .
+214.0 | Wheatland | 4.13 .
+240.8 | Wendover | 5.10 .
+
+@table t74s T74 Denver - Wendover
+@cols 30 32
+@days daily daily
+@start 10.50p 12.20p
+@section A M
+0.0 | Wendover | 10.50 .
+26.8 | Wheatland | 11.37 .
+52.2 | Chugwater | 12.31 .
+88.4 | Horse Creek | f1.40 .
+120.1 | Fort Francis E. Warren | f2.34 .
+120.3 | Cheyenne ar | 3.00 .
+120.3 | Cheyenne lv | 3.20 12.20
+128.2 | Speer | z3.40 -
+133.5 | Warrenton | z3.48 f12.43
+149.1 | Bulger | z4.09 f1.00
+155.5 | Wellington (Colo.) | f4.18 1.08
+166.5 | Fort Collins | 4.45 1.31
+180.1 | Loveland | 5.05 1.48
+183.5 | Campion | z5.13 f1.57
+186.5 | Berthoud | f5.18 2.02
+197.2 | Longmont | 5.42 2.21
+202.7 | Niwot | - f2.28
+211.2 | Boulder ar | 6.07 2.44
+211.2 | Boulder lv | 6.10 2.49
+212.9 | Ara | - f2.55
+221.1 | Louisville (Colo.) | f6.33 3.09
+224.2 | Coalton | z6.40 -
+226.8 | Broomfield | f6.44 f3.18
+231.4 | Semper | z6.53 f3.25
+234.4 | Westminster | z6.58 f3.30
+240.8 | Denver | 7.15 3.45
+
+@table t75w T75 Childress - Sterley
+@cols 102
+@days exSun
+@start 7.55p
+@note motor 102
+@section A C
+0.0 | Childress | 7.55
+7.8 | Carey | f8.09
+16.5 | Estelline | 8.21
+16.8 | Plains Junction | 8.22
+27.0 | Parnell | f8.39
+38.5 | Tampico (Tex.) | f8.57
+48.7 | Turkey | 9.16
+59.1 | Quitaque | 9.34
+65.0 | Edgin | f9.42
+74.7 | Johnfarris | f10.02
+81.4 | South Plains | f10.15
+86.2 | Sterley | 10.25
+
+@table t75e T75 Childress - Sterley
+@cols 101
+@days exSun
+@start 10.37a
+@note motor 101
+@section A C
+0.0 | Sterley | 10.37
+4.8 | South Plains | f10.45
+11.5 | Johnfarris | f10.55
+21.2 | Edgin | f11.12
+27.1 | Quitaque | 11.23
+37.5 | Turkey | 11.39
+47.7 | Tampico (Tex.) | f11.55
+59.2 | Parnell | f12.11
+69.4 | Plains Junction | 12.25
+69.7 | Estelline | 12.26
+78.4 | Carey | f12.39
+86.2 | Childress | 12.55
+
+@table t75w_d T75b Sterley - Dimmitt
+@cols 201 203 M375
+@days exSun exSun Mon,Wed,Fri
+@start 10.25p 9.35a 7.30a
+@note motor 201 203
+@section A C
+0.0 | Sterley | 10.25 9.35 7.30
+7.6 | Cereal | f10.37 f9.47 f7.50
+17.9 | Plainview (Tex.) ar | 10.54 10.04 8.15
+17.9 | Plainview (Tex.) lv | . . 9.15
+31.2 | Edmonson | . . f9.50
+45.2 | Hart | . . 10.35
+61.2 | Dimmitt | . . 11.20
+
+@table t75e_d T75b Sterley - Dimmitt
+@cols 202 204 M376
+@days exSun exSun Mon,Wed,Fri
+@start 10.06a 10.56p 12.20p
+@note motor 202 204
+@section A C
+0.0 | Dimmitt | . . 12.20
+16.0 | Hart | . . 1.05
+30.0 | Edmonson | . . f1.45
+43.3 | Plainview (Tex.) ar | . . 2.30
+43.3 | Plainview (Tex.) lv | 10.06 10.56 3.30
+53.6 | Cereal | f10.23 f11.13 f3.53
+61.2 | Sterley | 10.37 11.27 4.15
+
+@table t75w_l T75c Sterley - Lubbock
+@cols 101
+@days exSun
+@start 11.27p
+@note motor 101
+@section A C
+0.0 | Sterley | 11.27
+6.6 | Lockney | 11.40
+17.3 | Barwise | f11.58
+26.3 | Petersburg | 12.12
+34.2 | Becton | f12.23
+43.3 | Kitalou | f12.36
+54.0 | Lubbock | 12.55
+
+@table t75e_l T75c Sterley - Lubbock
+@cols 102
+@days exSun
+@start 8.05a
+@note motor 102
+@section A C
+0.0 | Lubbock | 8.05
+10.7 | Kitalou | f8.22
+19.8 | Becton | f8.36
+27.7 | Petersburg | 8.49
+36.7 | Barwise | f9.04
+47.4 | Lockney | 9.22
+54.0 | Sterley | 9.35
+
+@table t76n T76 Sterley - Silverton
+@cols M402
+@days Tue,Thu,Sat
+@start 11.15a
+@section A C
+0.0 | Sterley | 11.15
+10.4 | Whiteley | f11.50
+19.2 | Silverton (Tex.) | 12.15
+
+@table t76s T76 Sterley - Silverton
+@cols M401
+@days Tue,Thu,Sat
+@start 1.15p
+@section A C
+0.0 | Silverton (Tex.) | 1.15
+8.8 | Whiteley | f1.40
+19.2 | Sterley | 2.15
+
+@table t77n T77 Childress - Pampa
+@cols M92
+@days exSat
+@start 11.45p
+@section A C
+0.0 | Childress | 11.45
+13.8 | Smithdale | f12.35
+24.7 | New Loco | f1.05
+31.8 | Wellington (Tex.) | 1.55
+46.6 | Samnorwood | f2.30
+58.9 | Shamrock | 3.25
+71.7 | Magic City | 4.05
+85.6 | Denworth | f4.55
+97.9 | Lefors | 5.45
+107.9 | Elfco | f6.15
+111.1 | Pampa | 6.30
+
+@table t77s T77 Childress - Pampa
+@cols M91
+@days exSun
+@start 5.30p
+@section A C
+0.0 | Pampa | 5.30
+3.2 | Elfco | f5.45
+13.2 | Lefors | 6.20
+25.5 | Denworth | f7.05
+39.4 | Magic City | 7.50
+52.2 | Shamrock | 8.35
+64.5 | Samnorwood | f9.02
+79.3 | Wellington (Tex.) | 9.55
+86.4 | New Loco | f10.20
+97.3 | Smithdale | f10.50
+111.1 | Childress | 11.30
+
+@table t78e T78 Abilene - Wichita Falls
+@cols 112
+@days daily
+@start 7.00a
+@note motor 112
+@section A C
+0.0 | Abilene | 7.00
+13.7 | Hawley | 7.37
+24.7 | Anson | 8.05
+38.6 | Stamford (Tex.) ar | 8.36
+38.6 | Stamford (Tex.) lv | 8.50
+54.4 | Haskell | 9.20
+66.3 | Weinert | 9.41
+75.4 | Munday | 9.58
+80.9 | Goree | 10.09
+87.6 | Bomarton | 10.22
+99.8 | Seymour (Tex.) | 10.45
+108.9 | Mabelle | 11.03
+115.8 | Fulda | f11.15
+123.9 | Dundee | 11.30
+130.6 | Mankins | 11.42
+136.9 | Holliday | 11.55
+147.5 | Maples | 12.14
+151.3 | Wichita Falls | 12.30
+
+@table t78w T78 Abilene - Wichita Falls
+@cols 111
+@days daily
+@start 5.45p
+@note motor 111
+@section A C
+0.0 | Wichita Falls | 5.45
+3.8 | Maples | 5.59
+14.4 | Holliday | 6.19
+20.7 | Mankins | 6.31
+27.4 | Dundee | 6.43
+35.5 | Fulda | f6.58
+42.4 | Mabelle | 7.10
+51.5 | Seymour (Tex.) | 7.30
+63.7 | Bomarton | 7.55
+70.4 | Goree | 8.08
+75.9 | Munday | 8.20
+85.0 | Weinert | 8.37
+96.9 | Haskell | 9.02
+112.7 | Stamford (Tex.) ar | 9.30
+112.7 | Stamford (Tex.) lv | 9.35
+126.6 | Anson | 10.20
+137.6 | Hawley | 10.47
+151.3 | Abilene | 11.25
+
+@table t78w_s T78b Stamford - Spur
+@cols M117
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Stamford (Tex.) | 9.00
+14.5 | Sagerton | 9.55
+21.2 | Old Glory | 10.20
+31.6 | Aspermont | 11.00
+38.3 | Swenson | 11.20
+44.6 | Peacock | 11.40
+58.5 | Jayton | 12.35
+68.3 | Girard (Tex.) | 1.05
+82.2 | Spur | 1.45
+
+@table t78e_s T78b Stamford - Spur
+@cols M118
+@days exSun
+@start 2.30p
+@section A C
+0.0 | Spur | 2.30
+13.9 | Girard (Tex.) | 3.10
+23.7 | Jayton | 3.50
+37.6 | Peacock | 4.30
+43.9 | Swenson | 4.50
+50.6 | Aspermont | 5.25
+61.0 | Old Glory | 6.00
+67.7 | Sagerton | 6.20
+82.2 | Stamford (Tex.) | 7.15

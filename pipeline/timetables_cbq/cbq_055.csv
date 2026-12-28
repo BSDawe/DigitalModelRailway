@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 55 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=114 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=113 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Tecumseh, Nebr.|CBQ_TECUMSEH_NE",1,E,10.00a,2.10p
+7.0,"Graf, Nebr.|CBQ_GRAF_NE",0,E,10.35a,1.45p
+13.0,"Johnson, Nebr.|CBQ_JOHNSON_NE",0,E,11.00a,1.25p
+17.0,"Rohrs, Nebr.|CBQ_ROHRS_NE",0,E,f11.15a,f1.10p
+22.0,"Auburn, Nebr.|CBQ_AUBURN_NE",1,E,11.45a,12.55p
+32.0,"Nemaha, Nebr.|CBQ_NEMAHA_NE",0,E,12.20p,12.20p
+36.0,"Brownville, Nebr.|CBQ_BROWNVILLE_NE",0,E,12.40p,12.05p
+44.0,"Peru, Nebr.|CBQ_PERU_NE",0,E,1.15p,11.40a
+49.0,"Barney, Nebr.|CBQ_BARNEY_NE",0,E,f1.30p,f11.15a
+60.0,"Nebraska City, Nebr.|CBQ_NEBRASKA_CITY_NE",1,E,2.15p,10.35a

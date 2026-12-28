@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=94 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Earlville, Ill.|CBQ_EARLVILLE_IL",1,E,1.50p,11.20a
+8.0,"Paw Paw, Ill.|CBQ_PAW_PAW_IL",0,E,2.15p,10.45a
+14.0,"Compton, Ill.|CBQ_COMPTON_IL",0,E,2.40p,10.30a
+17.0,"West Brooklyn, Ill.|CBQ_WEST_BROOKLYN_IL",0,E,3.00p,10.16a
+22.0,"Shaws, Ill.|CBQ_SHAWS_IL",0,E,3.15p,9.55a
+27.0,"Amboy, Ill.|CBQ_AMBOY_IL",1,E,3.50p,9.40a
+39.0,"Harmon, Ill.|CBQ_HARMON_IL",0,E,4.40p,8.55a
+47.0,"Rock Falls, Ill.|CBQ_ROCK_FALLS_IL",0,E,5.00p,8.30a
+48.0,"Sterling, Ill.|CBQ_STERLING_IL",1,E,5.15p,8.15a

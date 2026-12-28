@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 80 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=55 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=56 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Aurora, Nebr.|CBQ_AURORA_NE",1,E,8.00a,2.15p
+11.0,"Marquette, Nebr.|CBQ_MARQUETTE_NE",0,E,8.25a,1.45p
+19.0,"Central City, Nebr.|CBQ_CENTRAL_CITY_NE",1,E,9.00a,1.20p
+28.0,"Archer, Nebr.|CBQ_ARCHER_NE",0,E,9.25a,12.45p
+36.0,"Palmer, Nebr.|CBQ_PALMER_NE",1,E,9.45a,12.25p

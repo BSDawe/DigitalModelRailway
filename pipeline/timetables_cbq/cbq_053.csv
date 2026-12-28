@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 53 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=110 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=111 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Buda, Ill.|CBQ_BUDA_IL",1,E,9.00a,6.45p
+8.0,"Lombardville, Ill.|CBQ_LOMBARDVILLE_IL",0,E,9.20a,6.25p
+11.0,"Bradford, Ill.|CBQ_BRADFORD_IL",0,E,9.40a,6.15p
+16.0,"Castleton, Ill.|CBQ_CASTLETON_IL",0,E,9.55a,5.55p
+21.0,"Wyoming, Ill.|CBQ_WYOMING_IL",0,E,10.25a,5.45p
+27.0,"Duncan, Ill.|CBQ_DUNCAN_IL",0,E,10.40a,5.30p
+32.0,"Monica, Ill.|CBQ_MONICA_IL",0,E,10.55a,5.20p
+38.0,"Brimfield, Ill.|CBQ_BRIMFIELD_IL",0,E,11.15a,5.05p
+45.0,"Elmwood, Ill.|CBQ_ELMWOOD_IL",0,E,11.45a,4.50p
+47.0,"Yates City, Ill.|CBQ_YATES_CITY_IL",1,E,11.55a,4.40p

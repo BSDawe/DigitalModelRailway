@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 81 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=134 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=133 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fairmont, Nebr.|CBQ_FAIRMONT_NE",1,E,12.00p,4.20p
+14.0,"Milligan, Nebr.|CBQ_MILLIGAN_NE",0,E,12.50p,3.40p
+21.0,"Tobias, Nebr.|CBQ_TOBIAS_NE",0,E,1.15p,3.10p
+28.0,"Daykin, Nebr.|CBQ_DAYKIN_NE",0,E,1.40p,2.45p
+32.0,"Helvey, Nebr.|CBQ_HELVEY_NE",1,E,1.55p,2.25p

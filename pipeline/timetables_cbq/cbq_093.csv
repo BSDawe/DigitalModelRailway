@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 93 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=30 dir=down days="daily" kind=passenger
+#train col=c1 num=29 dir=up days="daily" kind=passenger
+#train col=c2 num=32 dir=down days="daily" kind=passenger
+#train col=c3 num=31 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Billings, Mont.|GN_BILLINGS_MT",1,E,10.45a,8.15p,,
+15.0,"Laurel, Mont.|NP_LAUREL_MT",1,E,11.10a,7.45p,,
+25.0,"Silesia, Mont.|CBQ_SILESIA_MT",0,E,11.30a,f7.15p,,
+38.0,"Fromberg, Mont.|CBQ_FROMBERG_MT",0,E,11.55a,7.05p,,
+44.0,"East Bridger, Mont.|CBQ_EAST_BRIDGER_MT",0,E,12.06p,6.53p,,
+67.0,"Warren, Mont.|CBQ_WARREN_MT",0,E,f12.42p,f6.19p,,
+72.0,"Frannie, Wyo.|CBQ_FRANNIE_WY",1,E,1.00p,6.00p,,
+78.0,"Deaver, Wyo.|CBQ_DEAVER_WY",0,E,ar 1.20p / lv 1.30p,ar 5.30p / lv 5.40p,,
+84.0,"Cowley, Wyo.|CBQ_COWLEY_WY",0,E,1.42p,5.22p,,
+90.0,"Lovell, Wyo.|CBQ_LOVELL_WY",1,E,2.05p,5.10p,,
+100.0,"Kane, Wyo.|CBQ_KANE_WY",0,E,2.20p,4.50p,,
+127.0,"Greybull, Wyo.|CBQ_GREYBULL_WY",1,E,3.05p,4.10p,,
+135.0,"Basin, Wyo.|CBQ_BASIN_WY",1,E,3.18p,3.50p,,
+144.0,"Manderson, Wyo.|CBQ_MANDERSON_WY",0,E,3.35p,3.35p,,
+150.0,"Rairden, Wyo.|CBQ_RAIRDEN_WY",0,E,f3.45p,f3.24p,,
+163.0,"Worland, Wyo.|CBQ_WORLAND_WY",1,E,4.05p,3.05p,,
+178.0,"Chatham, Wyo.|CBQ_CHATHAM_WY",0,E,f4.37p,f2.38p,,
+183.0,"Kirby, Wyo.|CBQ_KIRBY_WY",0,E,4.45p,2.30p,,
+188.0,"Lucerne, Wyo.|CBQ_LUCERNE_WY",0,E,f4.54p,f2.20p,,
+195.0,"Thermopolis, Wyo.|CBQ_THERMOPOLIS_WY",1,E,5.15p,1.59p,,
+227.0,"Bonneville, Wyo.|CBQ_BONNEVILLE_WY",0,E,6.30p,1.05p,,
+248.0,"Lysite, Wyo.|CBQ_LYSITE_WY",0,E,7.12p,12.19p,,
+272.0,"Arminto, Wyo.|CBQ_ARMINTO_WY",0,E,7.52p,11.46a,,
+291.0,"Powder River, Wyo.|CBQ_POWDER_RIVER_WY",0,E,f8.23p,f11.17a,,
+330.0,"Casper, Wyo.|CBQ_CASPER_WY",1,E,ar 9.30p / lv 10.00p,ar 9.55a / lv 10.20a,4.45p,4.10p
+354.0,"Glenrock, Wyo.|CBQ_GLENROCK_WY",1,E,10.32p,9.21a,5.15p,3.35p
+383.0,"Douglas, Wyo.|CBQ_DOUGLAS_WY",1,E,11.20p,8.40a,6.00p,2.50p
+398.0,"Orin, Wyo.|CBQ_ORIN_WY",1,E,11.41p,8.15a,6.21p,2.27p
+413.0,"Glendo, Wyo.|CBQ_GLENDO_WY",0,E,12.08a,7.45a,6.42p,2.03p
+429.0,"Wendover, Wyo.|CBQ_WENDOVER_WY",1,E,12.45a,7.15a,7.10p,1.31p
+437.0,"Guernsey, Wyo.|CBQ_GUERNSEY_WY",1,E,,,7.35p,1.15p
+450.0,"Fort Laramie, Wyo.|CBQ_FORT_LARAMIE_WY",0,E,,,7.54p,12.50p
+460.0,"Lingle, Wyo.|CBQ_LINGLE_WY",0,E,,,8.08p,12.34p
+470.0,"Torrington, Wyo.|CBQ_TORRINGTON_WY",1,E,,,8.20p,12.20p
+478.0,"Henry, Nebr.|CBQ_HENRY_NE",0,E,,,8.38p,12.03p
+486.0,"Morrill, Nebr.|CBQ_MORRILL_NE",0,E,,,8.48p,11.52a
+492.0,"Mitchell, Nebr.|CBQ_MITCHELL_NE",0,E,,,8.57p,11.40a
+501.0,"Scottsbluff, Nebr.|CBQ_SCOTTSBLUFF_NE",1,E,,,9.25p,11.25a
+510.0,"Minatare, Nebr.|CBQ_MINATARE_NE",0,E,,,9.38p,10.55a
+520.0,"Bayard, Nebr.|CBQ_BAYARD_NE",0,E,,,9.53p,10.40a
+532.0,"Northport, Nebr.|CBQ_NORTHPORT_NE",0,E,,,10.10p,10.20a
+535.0,"Bridgeport, Nebr.|CBQ_BRIDGEPORT_NE",1,E,,,10.25p,10.15a
+571.0,"Alliance, Nebr.|CBQ_ALLIANCE_NE",1,E,,,11.30p,9.15a

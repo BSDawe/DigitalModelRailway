@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 66 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=165 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=166 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Benedict, Nebr.|CBQ_BENEDICT_NE",1,E,12.00p,4.00p
+10.0,"York, Nebr.|CBQ_YORK_NE",1,E,3.30p,3.30p
+18.0,"McCool Junction, Nebr.|CBQ_MCCOOL_JUNCTION_NE",0,E,4.00p,12.50p
+26.0,"Lushton, Nebr.|CBQ_LUSHTON_NE",0,E,4.25p,12.30p
+32.0,"Bixby, Nebr.|CBQ_BIXBY_NE",0,E,f4.40p,f12.12p
+37.0,"Sutton, Nebr.|CBQ_SUTTON_NE",0,E,5.45p,12.00p
+44.0,"Verona, Nebr.|CBQ_VERONA_NE",0,E,6.05p,11.15a
+50.0,"Clay Center, Nebr.|CBQ_CLAY_CENTER_NE",1,E,6.25p,11.00a

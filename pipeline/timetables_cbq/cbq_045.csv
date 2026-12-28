@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=103 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=102 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Edgar, Nebr.|CBQ_EDGAR_NE",1,E,2.30p,12.15p
+9.0,"Deweese, Nebr.|CBQ_DEWEESE_NE",0,E,2.55p,11.55a
+18.0,"Lawrence, Nebr.|CBQ_LAWRENCE_NE",0,E,3.25p,11.30a
+24.0,"Rosemont, Nebr.|CBQ_ROSEMONT_NE",0,E,3.45p,11.05a
+30.0,"Blue Hill, Nebr.|CBQ_BLUE_HILL_NE",0,E,4.15p,10.50a
+38.0,"Bladen, Nebr.|CBQ_BLADEN_NE",0,E,4.45p,10.20a
+45.0,"Campbell, Nebr.|CBQ_CAMPBELL_NE",0,E,5.15p,9.55a
+54.0,"Upland, Nebr.|CBQ_UPLAND_NE",0,E,5.45p,9.25a
+62.0,"Hildreth, Nebr.|CBQ_HILDRETH_NE",0,E,6.15p,9.00a
+69.0,"Wilcox, Nebr.|CBQ_WILCOX_NE",0,E,6.45p,8.35a
+81.0,"Holdrege, Nebr.|CBQ_HOLDREGE_NE",1,E,7.15p,8.00a

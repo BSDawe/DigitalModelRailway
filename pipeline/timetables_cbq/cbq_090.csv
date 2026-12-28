@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 90 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t13n_a_1x num= dir=down days="daily" kind=motor
+#train col=t13n_a_2x num= dir=down days="daily" kind=motor
+#train col=t13n_a_3x num= dir=down days="daily" kind=motor
+#train col=t13n_a_4x num= dir=down days="daily" kind=motor
+#train col=t13n_a_5x num= dir=down days="daily" kind=motor
+#train col=t13s_a_6x num= dir=up days="daily" kind=motor
+#train col=t13s_a_7x num= dir=up days="daily" kind=motor
+#train col=t13s_a_8x num= dir=up days="daily" kind=motor
+#train col=t13s_a_9x num= dir=up days="daily" kind=motor
+#train col=t13s_a_10x num= dir=up days="daily" kind=motor
+mile,station,principal,tz,t13n_a_1x,t13n_a_2x,t13n_a_3x,t13n_a_4x,t13n_a_5x,t13s_a_6x,t13s_a_7x,t13s_a_8x,t13s_a_9x,t13s_a_10x
+0.0,"Atchison, Kan.|ATSF_ATCHISON_U_D_KS",1,E,10.40a,11.56a,12.40p,5.35p,7.35p,11.20a,12.28p,1.16p,6.20p,8.16p
+4.0,"Armour, Mo.|CBQ_ARMOUR_MO",1,E,10.55a,12.11p,12.55p,5.47p,7.50p,11.01a,12.13p,1.02p,6.10p,8.00p

@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 61 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=59 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=60 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Palmer, Nebr.|CBQ_PALMER_NE",1,E,10.00a,12.20p
+7.0,"Cushing, Nebr.|CBQ_CUSHING_NE",0,E,f10.25a,f12.00p
+15.0,"Wolbach, Nebr.|CBQ_WOLBACH_NE",0,E,10.55a,11.40a
+21.0,"Brayton, Nebr.|CBQ_BRAYTON_NE",0,E,11.15a,11.15a
+28.0,"Greeley Center, Nebr.|CBQ_GREELEY_CENTER_NE",0,E,12.00p,10.55a
+52.0,"Ord, Nebr.|CBQ_ORD_NE",1,E,1.20p,9.50a
+59.0,"Elyria, Nebr.|CBQ_ELYRIA_NE",0,E,1.45p,9.25a
+68.0,"Burwell, Nebr.|CBQ_BURWELL_NE",1,E,2.15p,9.00a

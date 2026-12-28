@@ -15,9 +15,8 @@ OVER = {'gn_t001': dict(via=SAB), 'gn_t053': dict(via=[('St. Paul (Union Station
         'gn_t004': dict(force=[('Priest River, Idaho', 'Newport, Wash.'), ('Newport, Wash.', 'Spokane, Wash.'), ('Sand Point, Idaho', 'Priest River, Idaho'), ('Sand Point, Idaho', 'Newport, Wash.'), ("Bonner's Ferry, Idaho", 'Sand Point, Idaho')]),   # keeps Newport on the Washington line's station since Sand Point moved to Brendan's point (28 Nov 2026)
         'gn_t002': dict(via=SAB, cols=['No29', 'No11', 'No199', 'No27', 'No1', 'No12', 'No30', 'No28', 'No2']),   # 200 and 209 by Casselton: gn_t002c, gn_t012c
         'gn_t002c': dict(short='GN Table 2', long='Fargo – Casselton – New Rockford – Minot', force=CAS), 'gn_t012c': dict(short='GN Table 12', long='Fargo – Casselton – Aneta – Devils Lake', force=CAS),   # Nos. 7 / 8: the Winnipeg Limited, built in skgn007
-        'gn_t001c_cbq': dict(short='Burlington Route (GN through trains)', long='Chicago – St. Paul (Burlington Route)', src='Official Guide, May 1948, GN Tables 1 and 2: Burlington connection rows'),
         'gn_duluth_gf': dict(short='GN Duluth – Grand Forks', long='Duluth – Superior – Grand Rapids – Bemidji – Crookston – Grand Forks')}
-FIRST = ['gn_t001c_cbq', 'gn_t001', 'gn_t002', 'gn_t003', 'gn_t004', 'gn_t053', 'gn_t007', 'gn_duluth_gf', 'gn_t008', 'gn_t038', 'gn_t010', 'gn_t002c', 'gn_t012c']
+FIRST = ['gn_t001', 'gn_t002', 'gn_t003', 'gn_t004', 'gn_t053', 'gn_t007', 'gn_duluth_gf', 'gn_t008', 'gn_t038', 'gn_t010', 'gn_t002c', 'gn_t012c']
 def spec(stem):
     o = OVER.get(stem, {}); fn = os.path.join('timetables_gn', stem + '.csv'); R = ab_table.load(os.path.join(HERE, fn))['rows']
     a, b = R[0]['station'], R[-1]['station']

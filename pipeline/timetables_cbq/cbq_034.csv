@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=110 dir=down days="ex Sun" kind=motor
+#train col=c1 num=109 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,4.45p,12.40p
+6.0,"Carman, Ill.|CBQ_CARMAN_IL",0,E,4.58p,12.25p
+10.0,"Lomax, Ill.|CBQ_LOMAX_IL",0,E,5.09p,12.12p
+16.0,"Dallas City, Ill.|CBQ_DALLAS_CITY_IL",0,E,5.20p,12.01p
+21.0,"Colusa, Ill.|CBQ_COLUSA_IL",0,E,5.31p,11.49a
+24.0,"Adrian, Ill.|CBQ_ADRIAN_IL",0,E,5.37p,11.43a
+28.0,"Ferris, Ill.|CBQ_FERRIS_IL",0,E,5.43p,11.35a
+32.0,"Carthage, Ill.|CBQ_CARTHAGE_IL",1,E,5.54p,11.24a
+39.0,"Basco, Ill.|CBQ_BASCO_IL",0,E,6.05p,11.10a
+44.0,"West Point, Ill.|CBQ_WEST_POINT_IL",0,E,6.16p,10.59a
+46.0,"Stillwell, Ill.|CBQ_STILLWELL_IL",0,E,6.20p,10.52a
+51.0,"Loraine, Ill.|CBQ_LORAINE_IL",0,E,6.30p,10.42a
+57.0,"Mendon, Ill.|CBQ_MENDON_IL",0,E,6.40p,10.32a
+62.0,"Ursa, Ill.|CBQ_URSA_IL",0,E,6.50p,10.21a
+65.0,"Rock Creek, Ill.|CBQ_ROCK_CREEK_IL",0,E,f6.55p,f10.13a
+72.0,"Quincy, Ill.|CBQ_QUINCY_IL",1,E,7.15p,10.00a

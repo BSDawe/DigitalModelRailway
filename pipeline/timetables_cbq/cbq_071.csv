@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 71 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=103 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=101 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=102 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=104 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Red Oak, Iowa|CBQ_RED_OAK_IA",1,E,2.50p,7.30a,7.55p,
+7.0,"Coburg, Iowa|CBQ_COBURG_IA",0,E,3.06p,7.43a,7.40p,
+13.0,"Essex, Iowa|CBQ_ESSEX_IA",0,E,3.20p,7.55a,7.30p,
+19.0,"Shenandoah, Iowa|CBQ_SHENANDOAH_IA",1,E,3.40p,8.10a,7.15p,11.30a
+25.0,"Farragut, Iowa|CBQ_FARRAGUT_IA",0,E,3.55p,8.23a,6.35p,10.45a
+30.0,"Riverton, Iowa|CBQ_RIVERTON_IA",0,E,4.10p,8.33a,6.20p,10.30a
+39.0,"Hamburg, Iowa|CBQ_HAMBURG_IA",1,E,4.35p,8.50a,6.00p,10.15a

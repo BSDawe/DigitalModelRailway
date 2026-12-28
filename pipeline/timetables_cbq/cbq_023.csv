@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=141 dir=down days="daily" kind=passenger
+#train col=c1 num=142 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Edgemont, S. Dak.|CBQ_EDGEMONT_SD",1,E,12.45p,8.00p
+8.0,"Chilson, S. Dak.|CBQ_CHILSON_SD",0,E,f1.04p,f7.40p
+16.0,"Minnekahta, S. Dak.|CBQ_MINNEKAHTA_SD",0,E,1.23p,7.25p
+25.0,"Argyle, S. Dak.|CBQ_ARGYLE_SD",0,E,f1.41p,f7.00p
+28.0,"Loring, S. Dak.|CBQ_LORING_SD",0,E,f1.46p,f6.53p
+32.0,"Pringle, S. Dak.|CBQ_PRINGLE_SD",0,E,1.55p,6.42p
+38.0,"Mayo, S. Dak.|CBQ_MAYO_SD",0,E,f2.05p,f6.28p
+39.0,"Sanator, S. Dak.|CBQ_SANATOR_SD",0,E,2.09p,6.25p
+45.0,"Custer, S. Dak.|CBQ_CUSTER_SD",1,E,2.22p,6.14p
+51.0,"Berne, S. Dak.|CBQ_BERNE_SD",0,E,f2.36p,f5.58p
+55.0,"Oreville, S. Dak.|CBQ_OREVILLE_SD",0,E,f2.47p,f5.46p
+60.0,"Hill City, S. Dak.|CBQ_HILL_CITY_SD",1,E,3.01p,5.33p
+68.0,"Redfern, S. Dak.|CBQ_REDFERN_SD",0,E,f3.22p,f5.17p
+75.0,"Mystic, S. Dak.|CBQ_MYSTIC_SD",0,E,3.40p,4.58p
+82.0,"Rochford, S. Dak.|CBQ_ROCHFORD_SD",0,E,4.02p,4.30p
+88.0,"Nahant, S. Dak.|CBQ_NAHANT_SD",0,E,f4.15p,f4.15p
+94.0,"Dumont, S. Dak.|CBQ_DUMONT_SD",0,E,f4.29p,f4.04p
+99.0,"Englewood, S. Dak.|CBQ_ENGLEWOOD_SD",1,E,f4.41p,f3.54p
+105.0,"Pluma, S. Dak.|CBQ_PLUMA_SD",0,E,5.00p,3.38p
+107.0,"Deadwood, S. Dak.|CBQ_DEADWOOD_SD",1,E,5.15p,3.30p

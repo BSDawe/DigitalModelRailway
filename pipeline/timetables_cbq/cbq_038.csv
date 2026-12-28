@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=159 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=160 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sterling, Colo.|CBQ_STERLING_CO",1,E,7.45a,3.00p
+9.0,"Logan, Colo.|CBQ_LOGAN_CO",0,E,f8.15a,f2.17p
+17.0,"Willard, Colo.|CBQ_WILLARD_CO",0,E,8.45a,1.52p
+27.0,"Stoneham, Colo.|CBQ_STONEHAM_CO",0,E,9.20a,1.17p
+37.0,"New Raymer, Colo.|CBQ_NEW_RAYMER_CO",0,E,9.50a,12.42p
+44.0,"Buckingham, Colo.|CBQ_BUCKINGHAM_CO",0,E,10.15a,12.17p
+52.0,"Keota, Colo.|CBQ_KEOTA_CO",0,E,10.40a,11.52a
+66.0,"Grover, Colo.|CBQ_GROVER_CO",0,E,11.30a,11.10a
+75.0,"Hereford, Colo.|CBQ_HEREFORD_CO",0,E,12.00p,10.43a
+87.0,"Arcola, Wyo.|CBQ_ARCOLA_WY",0,E,f12.35p,f10.03a
+93.0,"Camp Stool, Wyo.|CBQ_CAMP_STOOL_WY",0,E,f12.50p,f9.45a
+100.0,"Altvan, Wyo.|CBQ_ALTVAN_WY",0,E,f1.10p,f9.22a
+106.0,"Cheyenne, Wyo.|CBQ_CHEYENNE_WY",1,E,1.30p,9.00a

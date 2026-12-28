@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 79 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0
+0.0,"Zeigler, Ill.|CBQ_ZEIGLER_IL",1,E,1.10p
+3.0,"Zeigler Junction, Ill.|CBQ_ZEIGLER_JUNCTION_IL",0,E,1.20p
+11.0,"West Frankfort, Ill.|CBQ_WEST_FRANKFORT_IL",1,E,1.41p
+19.0,"Herrin Junction, Ill.|CBQ_HERRIN_JUNCTION_IL",0,E,2.04p
+21.0,"Herrin, Ill.|CBQ_HERRIN_IL",1,E,2.09p

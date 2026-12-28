@@ -26,7 +26,7 @@ for (let n = 0; n < N; n++) {
   const near = n % 3 === 0, a = used[rnd(used.length)]; let b = used[rnd(used.length)]; if (near) for (let i = 0; i < 400 && R.KM(a, b) > 300; i++) b = used[rnd(used.length)]; if (a === b) continue;
   const t = rnd(7) * DAY + rnd(288) * 300, T = Date.now(), js = R.plan(net, { ids: [a.i] }, { ids: [b.i] }, t, 'dep', { maxTrains: 12, count: 1, all: true }), took = Date.now() - T, w = `${a.gid} - ${b.gid} at ${t}`; ms += took; worst = Math.max(worst, took);
   const p = plain(a.i, b.i, t, t + 14 * DAY); if (!js.length) { none++; if (p < t + 13 * DAY) say('missed', w, (p - t) / 3600); continue; } found++;
-  const first = Math.min(...js.map(j => j.arr)); if (first > p) say('later than possible', w, (first - p) / 60, 'min'); if (first < p) say('earlier than the plain search', w, (p - first) / 60, 'min');
+  const first = Math.min(...js.map(j => j.arr)); if (first > p) say('later than possible', w, (first - p) / 60, 'min'); if (first < p && first <= t + 14 * DAY) say('earlier than the plain search', w, (p - first) / 60, 'min');
   for (const j of js) { let here = a.i, when = t - CH;
     j.legs.forEach((l, i) => { const x = R.legInfo(net, l), c = x.calls; if (l.link) { if (l.link.from !== here) say('link', w); here = l.link.to; when += l.link.t + (i ? 0 : CH); } else when += CH;
       if (c[0].s !== here || c[0].dep < when) say('cannot board', w, i); for (const q of x.parts) if (!runs(q.trip.t, q.day)) say('does not run', w, q.trip.t.id, q.day); for (let m = 1; m < c.length; m++) if (c[m].arr < c[m - 1].dep) say('runs back', w);

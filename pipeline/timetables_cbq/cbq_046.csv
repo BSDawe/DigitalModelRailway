@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 46 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=121 dir=down days="ex Sun" kind=motor
+#train col=c1 num=120 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Lincoln, Nebr.|CBQ_LINCOLN_NE",1,E,4.30p,11.25a
+6.0,"Woodlawn, Nebr.|CBQ_WOODLAWN_NE",0,E,f4.41p,f11.12a
+11.0,"Malcolm, Nebr.|CBQ_MALCOLM_NE",0,E,4.51p,11.01a
+18.0,"Garland, Nebr.|CBQ_GARLAND_NE",0,E,5.07p,10.47a
+26.0,"Seward, Nebr.|CBQ_SEWARD_NE",1,E,5.22p,10.32a
+32.0,"Staplehurst, Nebr.|CBQ_STAPLEHURST_NE",0,E,5.34p,10.17a
+39.0,"Ulysses, Nebr.|CBQ_ULYSSES_NE",0,E,5.48p,10.03a
+47.0,"Garrison, Nebr.|CBQ_GARRISON_NE",0,E,6.03p,9.47a
+53.0,"David City, Nebr.|CBQ_DAVID_CITY_NE",1,E,6.15p,9.34a
+61.0,"Bellwood, Nebr.|CBQ_BELLWOOD_NE",0,E,6.33p,9.14a
+71.0,"Columbus, Nebr.|UP_COLUMBUS_NE",1,E,6.55p,8.55a

@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 78 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=80 dir=down days="daily" kind=mixed
+#train col=c1 num=81 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Denrock, Ill.|CBQ_DENROCK_IL",1,E,9.45p,2.30a
+6.0,"Erie, Ill.|CBQ_ERIE_IL",0,E,f10.01p,f1.50a
+12.0,"Hillsdale, Ill.|CBQ_HILLSDALE_IL",0,E,f10.13p,f1.35a
+17.0,"Joslin, Ill.|CBQ_JOSLIN_IL",0,E,f10.25p,f1.22a
+25.0,"Barstow, Ill.|CBQ_BARSTOW_IL",1,E,11.10p,1.05a

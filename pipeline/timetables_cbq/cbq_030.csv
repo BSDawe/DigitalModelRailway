@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="ex Sun" kind=motor
+#train col=c1 num=8 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Viele, Iowa|CBQ_VIELE_IA",1,E,9.05a,10.59p
+6.0,"Franklin, Iowa|CBQ_FRANKLIN_IA",0,E,f9.10a,f10.47p
+8.0,"Donnellson, Iowa|CBQ_DONNELLSON_IA",0,E,9.16a,10.42p
+11.0,"Warren, Iowa|CBQ_WARREN_IA",0,E,f9.21a,f10.35p
+19.0,"Farmington, Iowa|CBQ_FARMINGTON_IA",0,E,9.37a,10.20p
+25.0,"Willit, Iowa|CBQ_WILLIT_IA",0,E,f9.50a,f10.05p
+30.0,"Mt. Sterling, Iowa|CBQ_MT_STERLING_IA",0,E,10.00a,9.55p
+38.0,"Cantril, Iowa|CBQ_CANTRIL_IA",0,E,10.15a,9.40p
+44.0,"Milton, Iowa|CBQ_MILTON_IA",0,E,10.25a,9.30p
+50.0,"Pulaski, Iowa|CBQ_PULASKI_IA",0,E,10.37a,9.17p
+56.0,"Steuben, Iowa|CBQ_STEUBEN_IA",0,E,f10.47a,f9.06p
+59.0,"Bloomfield, Iowa|CBQ_BLOOMFIELD_IA",1,E,10.55a,9.01p
+60.0,"Bloomfield Junction, Iowa|CBQ_BLOOMFIELD_JUNCTION_IA",0,E,10.58a,8.55p
+67.0,"West Grove, Iowa|CBQ_WEST_GROVE_IA",0,E,11.10a,8.34p
+74.0,"Moulton, Iowa|WAB_MOULTON_IA",1,E,11.30a,8.23p
+79.0,"Sedan, Iowa|CBQ_SEDAN_IA",0,E,11.40a,8.10p
+87.0,"Centerville, Iowa|CBQ_CENTERVILLE_IA",1,E,12.00p,7.40p

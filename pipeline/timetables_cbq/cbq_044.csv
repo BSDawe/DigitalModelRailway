@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=91 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=92 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Pampa, Tex.|CBQ_PAMPA_TX",1,E,6.30p,7.30a
+3.2,"Elfco, Tex.|CBQ_ELFCO_TX",0,E,f6.45p,f7.15a
+13.2,"Lefors, Tex.|CBQ_LEFORS_TX",0,E,7.20p,6.45a
+25.5,"Denworth, Tex.|CBQ_DENWORTH_TX",0,E,f8.05p,f5.55a
+39.4,"Magic City, Tex.|CBQ_MAGIC_CITY_TX",0,E,8.50p,5.05a
+52.2,"Shamrock, Tex.|CBQ_SHAMROCK_TX",1,E,9.35p,4.25a
+64.5,"Samnorwood, Tex.|CBQ_SAMNORWOOD_TX",0,E,f10.02p,f3.30a
+79.3,"Wellington, Tex.|CBQ_WELLINGTON_TX",1,E,10.55p,2.55a
+86.4,"New Loco, Tex.|CBQ_NEW_LOCO_TX",0,E,f11.20p,f2.05a
+97.3,"Smithdale, Tex.|CBQ_SMITHDALE_TX",0,E,f11.50p,f1.35a
+111.1,"Childress, Tex.|CBQ_CHILDRESS_TX",1,E,12.30a,12.45a

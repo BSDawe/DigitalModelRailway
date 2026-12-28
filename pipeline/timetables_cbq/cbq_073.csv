@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 73 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=102 dir=down days="ex Sun" kind=motor
+#train col=c1 num=101 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Lubbock, Tex.|CBQ_LUBBOCK_TX",1,E,9.05a,1.55a
+10.7,"Kitalou, Tex.|CBQ_KITALOU_TX",0,E,f9.22a,f1.36a
+19.8,"Becton, Tex.|CBQ_BECTON_TX",0,E,f9.36a,f1.23a
+27.7,"Petersburg, Tex.|CBQ_PETERSBURG_TX",0,E,9.49a,1.12a
+36.7,"Barwise, Tex.|CBQ_BARWISE_TX",0,E,f10.04a,f12.58a
+47.4,"Lockney, Tex.|CBQ_LOCKNEY_TX",0,E,10.22a,12.40a
+54.0,"Sterley, Tex.|CBQ_STERLEY_TX",1,E,10.35a,12.27a

@@ -722,3 +722,4 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - [x] Battle Mountain (W.P.) 7.6 km from the town: right. S.P. Table 15 eastbound prints "North Battle Mountain" too (V500).
 - [x] The Agulleit's order of calls and frequency, and the Nenana's miles: leave as built, "it's all very lightly supported simulation" (Brendan, 24 Dec 2026).
 - [x] Campbell's Creek Railroad (Guide page 428): built V517 with his KMZ.
+- [x] The Burlington Lines, the Exposition Flyer on to Chicago, and the Rock Island's Colorado Springs station: done V550 (27 Dec 2026).

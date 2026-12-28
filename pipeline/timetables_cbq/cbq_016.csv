@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=151 dir=down days="ex Sun" kind=motor
+#train col=c1 num=152 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Holdrege, Nebr.|CBQ_HOLDREGE_NE",1,E,7.40a,3.40p
+8.0,"Loomis, Nebr.|CBQ_LOOMIS_NE",0,E,8.00a,3.19p
+16.0,"Bertrand, Nebr.|CBQ_BERTRAND_NE",0,E,8.15a,3.04p
+22.0,"Smithfield, Nebr.|CBQ_SMITHFIELD_NE",0,E,8.28a,2.52p
+28.0,"Elwood, Nebr.|CBQ_ELWOOD_NE",0,E,8.41a,2.40p
+40.0,"Eustis, Nebr.|CBQ_EUSTIS_NE",0,E,9.04a,2.18p
+50.0,"Farnam, Nebr.|CBQ_FARNAM_NE",0,E,9.26a,1.57p
+56.0,"Ingham, Nebr.|CBQ_INGHAM_NE",0,E,9.39a,1.46p
+62.0,"Moorefield, Nebr.|CBQ_MOOREFIELD_NE",0,E,9.54a,1.33p
+72.0,"Curtis, Nebr.|CBQ_CURTIS_NE",1,E,10.18a,1.10p
+79.0,"Maywood, Nebr.|CBQ_MAYWOOD_NE",0,E,10.32a,12.57p
+88.0,"Wellfleet, Nebr.|CBQ_WELLFLEET_NE",0,E,10.50a,12.42p
+97.0,"Somerset, Nebr.|CBQ_SOMERSET_NE",0,E,11.03a,12.28p
+104.0,"Dickens, Nebr.|CBQ_DICKENS_NE",0,E,11.25a,12.16p
+114.0,"Wallace, Nebr.|CBQ_WALLACE_NE",0,E,12.05p,11.56a
+126.0,"Elsie, Nebr.|CBQ_ELSIE_NE",0,E,12.34p,11.16a
+134.0,"Madrid, Nebr.|CBQ_MADRID_NE",0,E,12.49p,11.02a
+144.0,"Grant, Nebr.|CBQ_GRANT_NE",0,E,1.10p,10.46a
+154.0,"Brandon, Nebr.|CBQ_BRANDON_NE",0,E,1.30p,10.27a
+162.0,"Venango, Nebr.|CBQ_VENANGO_NE",0,E,1.45p,10.14a
+170.0,"Amherst, Colo.|CBQ_AMHERST_CO",0,E,2.02p,10.00a
+180.0,"Holyoke, Colo.|CBQ_HOLYOKE_CO",1,E,2.22p,9.43a
+189.0,"Paoli, Colo.|CBQ_PAOLI_CO",0,E,2.40p,9.26a
+198.0,"Haxtun, Colo.|CBQ_HAXTUN_CO",0,E,2.57p,9.12a
+209.0,"Fleming, Colo.|CBQ_FLEMING_CO",0,E,3.20p,8.51a
+230.0,"Sterling, Colo.|CBQ_STERLING_CO",1,E,4.10p,8.00a

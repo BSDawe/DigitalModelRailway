@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=108 dir=down days="Sun" kind=motor
+#train col=c1 num=124 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c2 num=119 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=126 dir=down days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Chariton, Iowa|CBQ_CHARITON_IA",1,E,7.20a,,,
+11.0,"Derby, Iowa|CBQ_DERBY_IA",0,E,7.40a,,,
+17.0,"Humeston, Iowa|CBQ_HUMESTON_IA",1,E,7.55a,,,
+23.0,"Garden Grove, Iowa|CBQ_GARDEN_GROVE_IA",0,E,8.07a,,,
+37.0,"Leon, Iowa|CBQ_LEON_IA",1,E,8.35a,,,
+44.0,"Davis City, Iowa|CBQ_DAVIS_CITY_IA",0,E,8.50a,10.15a,12.30p,7.10a
+49.0,"Giles, Iowa|CBQ_GILES_IA",0,E,9.02a,10.30a,12.00p,7.25a
+53.0,"Andover, Mo.|CBQ_ANDOVER_MO",0,E,f9.10a,f10.45a,f11.35a,f7.40a
+60.0,"Blythedale, Mo.|CBQ_BLYTHEDALE_MO",0,E,9.27a,11.10a,11.10a,8.05a
+67.0,"Ridgeway, Mo.|CBQ_RIDGEWAY_MO",0,E,9.39a,11.30a,10.40a,8.25a
+78.0,"Bethany, Mo.|CBQ_BETHANY_MO",1,E,10.02a,12.30p,9.55a,9.05a
+86.0,"New Hampton, Mo.|CBQ_NEW_HAMPTON_MO",0,E,10.20a,12.55p,9.30a,9.30a
+95.0,"Albany, Mo.|CBQ_ALBANY_MO",1,E,10.35a,2.00p,8.50a,10.25a
+97.0,"Albany Junction, Mo.|CBQ_ALBANY_JUNCTION_MO",0,E,10.40a,2.05p,7.25a,10.35a
+99.0,"Darlington, Mo.|CBQ_DARLINGTON_MO",0,E,10.45a,f2.10p,7.20a,
+107.0,"Ford City, Mo.|CBQ_FORD_CITY_MO",0,E,10.59a,f2.30p,f6.55a,
+112.0,"King City, Mo.|CBQ_KING_CITY_MO",1,E,11.11a,2.55p,6.30a,
+119.0,"Union Star, Mo.|CBQ_UNION_STAR_MO",0,E,11.27a,3.15p,5.45a,
+129.0,"Cosby, Mo.|CBQ_COSBY_MO",0,E,11.47a,f3.47p,f4.45a,
+144.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,12.25p,4.55p,3.30a,

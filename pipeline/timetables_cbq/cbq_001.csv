@@ -1,0 +1,139 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger name="Denver Zephyr"
+#train col=c1 num=3 dir=down days="daily" kind=passenger name="Ak-Sar-Ben"
+#train col=c2 num=15 dir=down days="daily" kind=passenger name="Fast Mail"
+#train col=c3 num=12 dir=up days="daily" kind=passenger name="Nebraska Zephyr"
+#train col=c4 num=14 dir=up days="daily" kind=passenger
+#train col=c5 num=30 dir=up days="daily" kind=passenger name="Ak-Sar-Ben"
+#train col=c6 num=7 dir=down days="daily" kind=passenger
+#train col=c7 num=19 dir=down days="daily" kind=passenger
+#train col=c8 num=3 dir=down days="daily" kind=passenger
+#train col=c9 num=5 dir=down days="daily" kind=passenger name="Pioneer Zephyr"
+#train col=c10 num=22 dir=up days="daily" kind=passenger name="Pioneer Zephyr"
+#train col=c11 num=5 dir=down days="daily" kind=passenger
+#train col=c12 num=2 dir=up days="daily" kind=passenger
+#train col=c13 num=9 dir=down days="daily" kind=passenger
+#train col=c14 num=4 dir=up days="daily" kind=passenger
+#train col=c15 num=33 dir=down days="ex Sun" kind=passenger
+#train col=c16 num=32 dir=up days="ex Sun" kind=passenger
+#train col=c17 num=91 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17
+0.0,"Chicago, Ill.|GN_CHICAGO_IL",1,E,6.30p,11.00p,9.00p,9.45p,8.00a,9.00a,1.30a,12.30p,,,,5.40p,12.35p,10.05a,12.00p,3.45p,7.40a,
+38.0,"Aurora, Ill.|CBQ_AURORA_IL",1,E,7.04p,ar 11.46p / lv 11.48p,,8.57p,ar 7.10a / lv 7.13a,8.16a,ar 2.16a / lv 2.26a,,,,,,ar 11.54a / lv 11.55a,ar 10.51a / lv 10.56a,ar 11.07a / lv 11.12a,ar 5.05p / lv 5.13p,ar 6.33a / lv 6.39a,
+40.0,"Montgomery, Ill.|CBQ_MONTGOMERY_IL",0,E,,,,,,,,,,,,,,,f11.03a,5.16p,f6.28a,
+46.0,"Bristol, Ill.|CBQ_BRISTOL_IL",0,E,,,,,,,,,,,,,,,10.55a,5.24p,6.21a,
+52.0,"Plano, Ill.|CBQ_PLANO_IL",0,E,,,,,,,2.42a,,,,,,11.34a,11.13a,10.46a,5.33p,6.11a,
+56.0,"Sandwich, Ill.|CBQ_SANDWICH_IL",0,E,,,,,,,2.50a,,,,,6.28p,,11.20a,10.34a,5.40p,6.03a,
+59.0,"Somonauk, Ill.|CBQ_SOMONAUK_IL",0,E,,,,,,,,,,,,,,11.26a,10.25a,5.45p,5.57a,
+66.0,"Leland, Ill.|CBQ_LELAND_IL",0,E,,,,,,,,,,,,,,11.34a,10.15a,5.53p,5.48a,
+72.0,"Earlville, Ill.|CBQ_EARLVILLE_IL",0,E,,,,,,,,,,,,,,11.44a,10.05a,6.02p,5.39a,
+78.0,"Meriden, Ill.|CBQ_MERIDEN_IL",0,E,,,,,,,,,,,,,,,,6.09p,5.31a,
+83.0,"Mendota, Ill.|CBQ_MENDOTA_IL",1,E,,12.26a,,,6.24a,,3.32a,,,,,6.54p,11.03a,12.00p,9.50a,6.17p,5.25a,
+92.0,"Arlington, Ill.|CBQ_ARLINGTON_IL",0,E,,,,,,,,,,,,,,12.09p,9.31a,,,
+96.0,"Zearing, Ill.|CBQ_ZEARING_IL",1,E,,,,,,,,,,,,,,12.15p,9.22a,,,
+99.0,"Malden, Ill.|CBQ_MALDEN_IL",0,E,,,,,,,,,,,,,,12.21p,9.15a,,,
+104.0,"Princeton, Ill.|CBQ_PRINCETON_IL",1,E,,,,,6.03a,,4.03a,,,,,7.16p,10.45a,12.31p,9.08a,,,
+111.0,"Wyanet, Ill.|CBQ_WYANET_IL",0,E,,,,,,,,,,,,,,12.40p,8.56a,,,
+117.0,"Buda, Ill.|CBQ_BUDA_IL",0,E,,,,,,,,,,,,,,12.49p,8.46a,,,
+123.0,"Neponset, Ill.|CBQ_NEPONSET_IL",0,E,,,,,,,,,,,,,,12.58p,8.33a,,,
+131.0,"Kewanee, Ill.|CBQ_KEWANEE_IL",1,E,,1.15a,,7.36p,5.34a,,4.53a,2.23p,,,,7.43p,10.23a,1.15p,8.22a,,,
+139.0,"Galva, Ill.|CBQ_GALVA_IL",0,E,,,,,5.22a,,5.15a,,,,,,10.12a,1.23p,8.08a,,,
+147.0,"Altona, Ill.|CBQ_ALTONA_IL",0,E,,,,,,,,,,,,,,,7.54a,,,
+151.0,"Oneida, Ill.|CBQ_ONEIDA_IL",0,E,,,,,,,,,,,,,,,7.48a,,,
+155.0,"Wataga, Ill.|CBQ_WATAGA_IL",0,E,,,,,,,,,,,,,,,7.41a,,,
+162.0,"Galesburg, Ill.|CBQ_GALESBURG_IL",1,E,ar 8.40p / lv 8.42p,ar 1.45a / lv 2.00a,ar 11.20p / lv 11.35p,ar 6.55p / lv 7.00p,ar 4.35a / lv 4.55a,ar 6.00a / lv 6.10a,ar 5.45a / lv 6.00a,ar 2.53p / lv 3.00p,,,,ar 8.14p / lv 8.17p,ar 9.51a / lv 9.54a,2.05p,7.30a,,,
+172.0,"Cameron, Ill.|CBQ_CAMERON_IL",0,E,,,,,,,f6.13a,,,,,,,,,,,
+179.0,"Monmouth, Ill.|CBQ_MONMOUTH_IL",1,E,,f2.20a,,,4.07a,,6.27a,,,,,8.35p,9.31a,,,,,
+185.0,"Kirkwood, Ill.|CBQ_KIRKWOOD_IL",0,E,,,,,,,6.37a,,,,,,,,,,,
+191.0,"Biggsville, Ill.|CBQ_BIGGSVILLE_IL",0,E,,,,,,,f6.47a,,,,,,,,,,,
+196.0,"Gladstone, Ill.|CBQ_GLADSTONE_IL",1,E,,,,,,,f6.57a,,,,,,,,,,,
+206.0,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,9.24p,2.50a,ar 12.17a / lv 12.32a,6.10p,3.30a,5.10a,ar 7.10a / lv 7.40a,3.47p,,,,9.02p,9.05a,,,,,
+219.0,"Danville, Iowa|CBQ_DANVILLE_IA",0,E,,,,,,,8.03a,,,,,,,,,,,
+225.0,"New London, Iowa|CBQ_NEW_LONDON_IA",0,E,,,,,,,8.15a,,,,,,,,,,,
+233.0,"Mount Pleasant, Iowa|CBQ_MOUNT_PLEASANT_IA",1,E,,,1.14a,,2.48a,,8.35a,,,,,,,,,,,
+244.0,"Lockridge, Iowa|CBQ_LOCKRIDGE_IA",0,E,,,,,,,f8.48a,,,,,,,,,,,
+255.0,"Fairfield, Iowa|CBQ_FAIRFIELD_IA",1,E,,,1.50a,5.21p,2.23a,,9.10a,,,,,,,,,,,
+266.0,"Batavia, Iowa|CBQ_BATAVIA_IA",0,E,,,,,,,9.25a,,,,,,,,,,,
+280.0,"Ottumwa, Iowa|CBQ_OTTUMWA_IA",1,E,ar 10.30p / lv 10.32p,ar 4.06a / lv 4.10a,ar 2.24a / lv 2.39a,ar 4.53p / lv 4.55p,ar 1.43a / lv 1.48a,ar 3.47a / lv 3.50a,ar 9.45a / lv 10.00a,ar 5.00p / lv 5.03p,,,,,,,,,,
+304.0,"Albia, Iowa|WAB_ALBIA_IA",1,E,,,3.24a,,1.15a,,10.40a,5.32p,,,,,,,,,,
+319.0,"Melrose, Iowa|CBQ_MELROSE_IA",0,E,,,,,,,11.01a,,,,,,,,,,,
+327.0,"Russell, Iowa|CBQ_RUSSELL_IA",0,E,,,,,,,11.13a,,,,,,,,,,,
+335.0,"Chariton, Iowa|CBQ_CHARITON_IA",1,E,,,4.10a,3.57p,12.25a,,11.32a,6.11p,,,,,,,,,,
+343.0,"Lucas, Iowa|CBQ_LUCAS_IA",0,E,,,,,,,11.45a,,,,,,,,,,,
+351.0,"Woodburn, Iowa|CBQ_WOODBURN_IA",0,E,,,,,,,11.57a,,,,,,,,,,,
+360.0,"Osceola, Iowa|CBQ_OSCEOLA_IA",1,E,,,4.48a,,11.40p,,12.17p,6.44p,,,,,,,,,,
+371.0,"Murray, Iowa|CBQ_MURRAY_IA",0,E,,,,,11.19p,,12.32p,,,,,,,,,,,
+376.0,"Thayer, Iowa|CBQ_THAYER_IA",0,E,,,,,,,f12.40p,,,,,,,,,,,
+384.0,"Afton, Iowa|CBQ_AFTON_IA",0,E,,,,,11.03p,,12.50p,,,,,,,,,,,
+393.0,"Creston, Iowa|CBQ_CRESTON_IA",1,E,ar 12.20a / lv 12.22a,ar 6.10a / lv 6.20a,ar 5.25a / lv 5.35a,ar 3.03p / lv 3.05p,ar 10.35p / lv 10.48p,ar 1.35a / lv 1.42a,ar 1.05p / lv 1.20p,ar 7.19p / lv 7.24p,,,,,,,,,,8.30a
+399.0,"Cromwell, Iowa|CBQ_CROMWELL_IA",0,E,,,,,10.22p,,,,,,,,,,,,,8.45a
+407.0,"Prescott, Iowa|CBQ_PRESCOTT_IA",0,E,,,,,10.08p,,1.37p,,,,,,,,,,,9.00a
+414.0,"Corning, Iowa|CBQ_CORNING_IA",0,E,,,6.03a,,9.56p,,1.47p,7.48p,,,,,,,,,,9.40a
+418.0,"Brooks, Iowa|CBQ_BROOKS_IA",0,E,,,,,9.44p,,,,,,,,,,,,,9.50a
+423.0,"Nodaway, Iowa|CBQ_NODAWAY_IA",0,E,,,,,9.36p,,,,,,,,,,,,,10.01a
+428.0,"Villisca, Iowa|CBQ_VILLISCA_IA",1,E,,,6.25a,,9.28p,,2.10p,8.06p,,,,,,,,,,10.35a
+435.0,"Stanton, Iowa|CBQ_STANTON_IA",0,E,,,,,9.10p,,2.20p,,,,,,,,,,,10.55a
+443.0,"Red Oak, Iowa|CBQ_RED_OAK_IA",1,E,1.04a,7.14a,6.55a,2.18p,9.00p,,2.40p,8.31p,,,,,,,,,,11.30a
+452.0,"Emerson, Iowa|CBQ_EMERSON_IA",0,E,,,,,f8.30p,,2.58p,,,,,,,,,,,
+457.0,"Hastings, Iowa|CBQ_HASTINGS_IA",1,E,,,,,8.23p,,3.09p,,,,,,,,,,,
+462.0,"Malvern, Iowa|CBQ_MALVERN_IA",0,E,,,,,8.16p,,3.19p,,,,,,,,,,,
+472.0,"Glenwood, Iowa|CBQ_GLENWOOD_IA",1,E,,,,,8.02p,,3.38p,,,,,,,,,,,
+475.0,"Pacific Junction, Iowa|CBQ_PACIFIC_JUNCTION_IA",1,E,,,,,7.55p,,f3.47p,,,,,,,,,,,
+492.0,"Council Bluffs, Iowa|CBQ_COUNCIL_BLUFFS_IA",1,E,1.48a,8.15a,,1.29p,,11.46p,4.13p,f9.28p,,,,,,,,,,
+493.0,"Council Bluffs Transfer, Iowa|MILW_U_P_TRANSFER_IA",1,E,2.00a,8.45a,8.30a,,,,4.40p,9.50p,,,,,,,,,,
+496.0,"Omaha (Burlington Station), Nebr.|CBQ_OMAHA_BURLINGTON_STATION_NE",1,E,ar 2.10a / lv 2.15a,ar 9.00a / lv 9.15a,ar 8.45a / lv 9.45a,ar 12.59p / lv 1.15p,ar 6.25p / lv 7.15p,ar 11.10p / lv 11.30p,4.55p,10.05p,5.45p,,,,,,,,,
+500.0,"South Omaha, Nebr.|CBQ_SOUTH_OMAHA_NE",0,E,,,f9.53a,,,,,,,,,,,,,,,
+504.0,"Ralston, Nebr.|CBQ_RALSTON_NE",0,E,,,f9.58a,,,,,,,,,,,,,,,
+511.0,"Chalco, Nebr.|CBQ_CHALCO_NE",0,E,,,f10.06a,,,,,,,,,,,,,,,
+517.0,"Gretna, Nebr.|CBQ_GRETNA_NE",0,E,,,f10.14a,,,,,,,,,,,,,,,
+527.0,"Ashland, Nebr.|CBQ_ASHLAND_NE",1,E,,9.54a,10.30a,,5.40p,,,,6.27p,,,,,,,,,
+534.0,"Greenwood, Nebr.|CBQ_GREENWOOD_NE",0,E,,,f10.39a,,,,,,,,,,,,,,,
+539.0,"Waverly, Nebr.|CBQ_WAVERLY_NE",0,E,,,f10.47a,,,,,,,,,,,,,,,
+546.0,"Havelock, Nebr.|CBQ_HAVELOCK_NE",0,E,,,10.55a,,,,,,,,,,,,,,,
+551.0,"Lincoln, Nebr.|CBQ_LINCOLN_NE",1,E,ar 3.12a / lv 3.19a,10.20a,11.05a,12.00p,5.15p,10.00p,,,ar 7.00p / lv 7.30p,12.15p,10.40a,,,,,,,
+561.0,"Denton, Nebr.|CBQ_DENTON_NE",0,E,,,,,,,,,,12.30p,10.25a,,,,,,,
+571.0,"Crete, Nebr.|CBQ_CRETE_NE",1,E,,,,,,,,,7.56p,12.51p,10.08a,,,,,,,
+580.0,"Dorchester, Nebr.|CBQ_DORCHESTER_NE",0,E,,,,,,,,,8.06p,1.06p,9.48a,,,,,,,
+589.0,"Friend, Nebr.|CBQ_FRIEND_NE",0,E,,,,,,,,,8.16p,1.21p,9.39a,,,,,,,
+597.0,"Exeter, Nebr.|CBQ_EXETER_NE",0,E,,,,,,,,,8.25p,1.34p,9.26a,,,,,,,
+604.0,"Fairmont, Nebr.|CBQ_FAIRMONT_NE",1,E,,,,,,,,,8.42p,1.46p,9.15a,,,,,,,
+611.0,"Grafton, Nebr.|CBQ_GRAFTON_NE",0,E,,,,,,,,,8.50p,1.57p,9.00a,,,,,,,
+619.0,"Sutton, Nebr.|CBQ_SUTTON_NE",0,E,,,,,,,,,9.06p,2.14p,8.50a,,,,,,,
+624.0,"Saronville, Nebr.|CBQ_SARONVILLE_NE",0,E,,,,,,,,,9.11p,2.22p,8.40a,,,,,,,
+632.0,"Harvard, Nebr.|CBQ_HARVARD_NE",0,E,,,,,,,,,9.20p,2.35p,8.30a,,,,,,,
+639.0,"Inland, Nebr.|CBQ_INLAND_NE",0,E,,,,,,,,,,2.51p,f8.19a,,,,,,,
+648.0,"Hastings, Nebr.|CBQ_HASTINGS_NE",1,E,ar 4.44a / lv 4.46a,,,,,,,,ar 9.38p / lv 9.55p,ar 3.05p / lv 3.15p,ar 7.55a / lv 8.10a,,,,,,,
+651.0,"Ingleside, Nebr.|CBQ_INGLESIDE_NE",0,E,,,,,,,,,,3.20p,f7.44a,,,,,,,
+654.0,"Juniata, Nebr.|CBQ_JUNIATA_NE",0,E,,,,,,,,,,3.27p,7.35a,,,,,,,
+663.0,"Kenesaw, Nebr.|CBQ_KENESAW_NE",0,E,,,,,,,,,,3.40p,7.22a,,,,,,,
+670.0,"Heartwell, Nebr.|CBQ_HEARTWELL_NE",0,E,,,,,,,,,,3.50p,7.12a,,,,,,,
+680.0,"Minden, Nebr.|CBQ_MINDEN_NE",0,E,,,,,,,,,10.33p,4.03p,7.01a,,,,,,,
+689.0,"Axtell, Nebr.|CBQ_AXTELL_NE",0,E,,,,,,,,,,4.15p,6.42a,,,,,,,
+696.0,"Funk, Nebr.|CBQ_FUNK_NE",0,E,,,,,,,,,,4.25p,6.30a,,,,,,,
+702.0,"Holdrege, Nebr.|CBQ_HOLDREGE_NE",1,E,5.30a,,,,,,,,11.25p,4.45p,6.17a,,,,,,,
+710.0,"Atlanta, Nebr.|CBQ_ATLANTA_NE",0,E,,,,,,,,,,4.55p,5.57a,,,,,,,
+718.0,"Mascot, Nebr.|CBQ_MASCOT_NE",0,E,,,,,,,,,,5.05p,5.28a,,,,,,,
+726.0,"Oxford, Nebr.|CBQ_OXFORD_NE",1,E,,,,,,,,,12.10a,5.25p,5.20a,,,,,,,
+733.0,"Edison, Nebr.|CBQ_EDISON_NE",0,E,,,,,,,,,,5.35p,4.59a,,,,,,,
+740.0,"Arapahoe, Nebr.|CBQ_ARAPAHOE_NE",0,E,,,,,,,,,,5.46p,4.49a,,,,,,,
+746.0,"Holbrook, Nebr.|CBQ_HOLBROOK_NE",0,E,,,,,,,,,,5.55p,4.39a,,,,,,,
+754.0,"Cambridge, Nebr.|CBQ_CAMBRIDGE_NE",0,E,,,,,,,,,,6.10p,4.28a,,,,,,,
+762.0,"Bartley, Nebr.|CBQ_BARTLEY_NE",0,E,,,,,,,,,,6.22p,4.14a,,,,,,,
+768.0,"Indianola, Nebr.|CBQ_INDIANOLA_NE",0,E,,,,,,,,,,6.33p,4.05a,,,,,,,
+779.0,"McCook, Nebr.|CBQ_MCCOOK_NE",1,E,ar 6.38a / lv 6.40a,,,,,,,,ar 1.05a / lv 1.25a,6.50p,3.45a,,,,,,,
+790.0,"Culbertson, Nebr.|CBQ_CULBERTSON_NE",0,E,,,,,,,,,1.40a,,,,,,,,,
+801.0,"Trenton, Nebr.|CBQ_TRENTON_NE",0,E,,,,,,,,,1.55a,,,,,,,,,
+813.0,"Stratton, Nebr.|CBQ_STRATTON_NE",0,E,,,,,,,,,2.10a,,,,,,,,,
+822.0,"Max, Nebr.|CBQ_MAX_NE",0,E,,,,,,,,,2.28a,,,,,,,,,
+831.0,"Benkelman, Nebr.|CBQ_BENKELMAN_NE",0,E,,,,,,,,,2.44a,,,,,,,,,
+841.0,"Parks, Nebr.|CBQ_PARKS_NE",0,E,,,,,,,,,3.01a,,,,,,,,,
+853.0,"Haigler, Nebr.|CBQ_HAIGLER_NE",0,E,,,,,,,,,3.14a,,,,,,,,,
+862.0,"Laird, Colo.|CBQ_LAIRD_CO",0,E,,,,,,,,,3.25a,,,,,,,,,
+869.0,"Wray, Colo.|CBQ_WRAY_CO",1,E,,,,,,,,,3.34a,,,,,,,,,
+884.0,"Eckley, Colo.|CBQ_ECKLEY_CO",0,E,,,,,,,,,4.09a,,,,,,,,,
+896.0,"Yuma, Colo.|CBQ_YUMA_CO",0,E,,,,,,,,,4.30a,,,,,,,,,
+909.0,"Otis, Colo.|CBQ_OTIS_CO",0,E,,,,,,,,,4.47a,,,,,,,,,
+922.0,"Akron, Colo.|CBQ_AKRON_CO",1,E,,,,,,,,,5.15a,,,,,,,,,
+946.0,"Brush, Colo.|CBQ_BRUSH_CO",1,E,,,,,,,,,5.55a,,,,,,,,,
+956.0,"Fort Morgan, Colo.|CBQ_FORT_MORGAN_CO",1,E,9.15a,,,,,,,,,,,,,,,,,
+1034.0,"Denver, Colo.|UP_DENVER_CO",1,E,10.30a,,,,,,,,8.00a,,,,,,,,,

@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+#train col=c2 num=44 dir=up days="daily" kind=passenger name="Mark Twain Zephyr"
+#train col=c3 num=43 dir=down days="daily" kind=passenger name="Mark Twain Zephyr"
+#train col=c4 num=15 dir=down days="daily" kind=passenger name="Zephyr Rocket"
+#train col=c5 num=8 dir=up days="daily" kind=passenger name="Zephyr Rocket"
+#train col=c6 num=31 dir=down days="ex Sun" kind=motor
+#train col=c7 num=34 dir=up days="ex Sun" kind=motor
+#train col=c8 num=19 dir=down days="daily" kind=passenger
+#train col=c9 num=18 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,12.30a,2.43p,11.10p,9.45a,6.00p,8.45a,,,,
+2.0,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,,f2.33p,f11.00p,,6.08p,f8.35a,,,,
+15.0,"Spanish Lake, Mo.|CBQ_SPANISH_LAKE_MO",0,E,,f2.03p,,f10.07a,,,,,,
+20.0,"West Alton, Mo.|CBQ_WEST_ALTON_MO",0,E,f1.03a,,10.17p,10.15a,6.25p,7.54a,,,,
+27.0,"Machens, Mo.|CBQ_MACHENS_MO",0,E,,,10.07p,f10.23a,,,,,,
+34.0,"Orchard Farm, Ill.|CBQ_ORCHARD_FARM_IL",0,E,,f1.32p,f9.57p,10.31a,,,,,,
+43.0,"Peruque, Ill.|CBQ_PERUQUE_IL",0,E,,f1.16p,9.41p,f10.42a,,7.24a,,,,
+52.0,"Old Monroe, Mo.|CBQ_OLD_MONROE_MO",0,E,1.35a,1.02p,9.30p,10.53a,,,,,,
+56.0,"Winfield, Mo.|CBQ_WINFIELD_MO",0,E,,f12.52p,9.21p,11.01a,,7.06a,,,,
+60.0,"Foley, Mo.|CBQ_FOLEY_MO",0,E,,,f9.16p,f11.07a,,,,,,
+68.0,"Elsberry, Mo.|CBQ_ELSBERRY_MO",1,E,1.55a,12.34p,9.05p,11.22a,7.09p,6.50a,,,,
+75.0,"Annada, Mo.|CBQ_ANNADA_MO",0,E,,f12.19p,f8.56p,11.32a,,,,,,
+84.0,"Clarksville, Mo.|CBQ_CLARKSVILLE_MO",0,E,f2.13a,12.05p,8.45p,11.44a,7.25p,6.30a,,,,
+94.0,"Louisiana, Mo.|CBQ_LOUISIANA_MO",1,E,2.32a,11.46a,8.30p,12.01p,7.40p,6.15a,,,,
+104.0,"Ashburn, Mo.|CBQ_ASHBURN_MO",0,E,,11.31a,8.14p,12.12p,,,,,,
+113.0,"Saverton, Mo.|CBQ_SAVERTON_MO",0,E,,f11.20a,,f12.25p,,,,,,
+120.0,"Hannibal, Mo.|WAB_HANNIBAL_MO",1,E,ar 3.14a / lv 3.25a,ar 11.00a / lv 11.08a,ar 7.25p / lv 7.43p,ar 12.38p / lv 12.48p,ar 8.16p / lv 8.25p,ar 5.20a / lv 5.30a,,,7.30p,11.45a
+134.0,"Mark, Ill.|CBQ_MARK_IL",0,E,,10.41a,,,,,,,f7.54p,f11.27a
+140.0,"Quincy, Ill.|CBQ_QUINCY_IL",1,E,ar 3.56a / lv 4.18a,ar 10.17a / lv 10.30a,ar 6.48p / lv 6.58p,ar 1.16p / lv 1.22p,ar 8.51p / lv 9.06p,ar 4.35a / lv 4.49a,,,8.07p,11.15a
+150.0,"La Grange, Mo.|CBQ_LA_GRANGE_MO",0,E,f4.38a,10.01a,6.33p,1.37p,,4.19a,,,,
+156.0,"Canton, Mo.|CBQ_CANTON_MO",0,E,4.48a,9.51a,6.25p,1.47p,9.26p,4.11a,,,,
+167.0,"Gregory, Mo.|CBQ_GREGORY_MO",0,E,,f9.36a,f6.13p,f1.59p,,,,,,
+173.0,"Alexandria, Mo.|CBQ_ALEXANDRIA_MO",0,E,,9.28a,f6.07p,2.06p,,,,,,
+178.0,"Keokuk, Iowa|TPW_KEOKUK_IOWA",1,E,5.40a,9.20a,6.00p,2.26p,9.52p,3.45a,,,,
+189.0,"Montrose, Iowa|CBQ_MONTROSE_IA",0,E,,8.52a,5.39p,2.40p,,,,,,
+196.0,"Viele, Iowa|CBQ_VIELE_IA",0,E,,,f5.32p,f2.48p,,,10.59p,9.05a,,
+202.0,"Fort Madison, Iowa|CBQ_FORT_MADISON_IA",1,E,6.28a,8.31a,5.25p,3.03p,10.47p,3.05a,11.25p,8.55a,,
+210.0,"Wever, Iowa|CBQ_WEVER_IA",0,E,,,f5.13p,,,,f11.35p,f8.40a,,
+221.0,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,7.05a,8.00a,5.00p,3.35p,11.15p,2.35a,11.55p,8.20a,,

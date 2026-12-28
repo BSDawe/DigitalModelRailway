@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 68 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=Mt06w_j_1x num= dir=down days="daily" kind=mixed
+#train col=t06w_j_2x num= dir=down days="daily" kind=passenger
+#train col=t06e_j_1x num= dir=up days="daily" kind=passenger
+#train col=Mt06e_j_2x num= dir=up days="daily" kind=mixed
+mile,station,principal,tz,Mt06w_j_1x,t06w_j_2x,t06e_j_1x,Mt06e_j_2x
+0.0,"Cameron Junction, Mo.|CBQ_CAMERON_JUNCTION_MO",1,E,6.30p,7.10a,10.10p,1.48p
+6.0,"Osborn, Mo.|CBQ_OSBORN_MO",0,E,6.40p,7.23a,9.58p,1.29p
+14.0,"Stewartsville, Mo.|CBQ_STEWARTSVILLE_MO",0,E,6.53p,7.35a,9.48p,1.15p
+18.0,"Hemple, Mo.|CBQ_HEMPLE_MO",0,E,f7.05p,f7.45a,f9.43p,1.05p
+22.0,"Easton, Mo.|CBQ_EASTON_MO",0,E,f7.15p,7.54a,f9.36p,12.58p
+29.0,"Saxton, Mo.|CBQ_SAXTON_MO",0,E,f7.26p,f8.09a,,f12.48p
+35.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,7.55p,8.30a,9.15p,12.32p

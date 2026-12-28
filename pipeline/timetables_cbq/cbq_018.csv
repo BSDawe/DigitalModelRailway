@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=motor
+#train col=c1 num=2 dir=up days="ex Sun" kind=motor
+#train col=c2 num=94 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed
+#train col=c3 num=95 dir=down days="Mon,Tue,Wed,Thu,Fri,Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Keokuk, Iowa|TPW_KEOKUK_IOWA",1,E,9.30a,8.45p,12.50p,10.25p
+5.0,"Alexandria, Mo.|CBQ_ALEXANDRIA_MO",0,E,9.45a,8.30p,12.30p,ar 10.45p / lv 10.50p
+12.0,"Wayland, Mo.|CBQ_WAYLAND_MO",0,E,9.59a,8.15p,12.10p,11.10p
+20.0,"Kahoka, Mo.|CBQ_KAHOKA_MO",0,E,10.16a,7.59p,11.45a,11.45p
+23.0,"Medill, Mo.|CBQ_MEDILL_MO",0,E,10.25a,7.49p,11.30a,12.00a
+25.0,"Ashton, Mo.|CBQ_ASHTON_MO",0,E,10.29a,7.44p,11.25a,f12.05a
+29.0,"Luray, Mo.|CBQ_LURAY_MO",0,E,10.37a,7.37p,11.15a,f12.20a
+34.0,"Granger, Mo.|CBQ_GRANGER_MO",0,E,10.48a,7.25p,10.59a,f12.35a
+37.0,"Arbela, Mo.|CBQ_ARBELA_MO",0,E,10.52a,7.20p,10.52a,f12.45a
+45.0,"Memphis, Mo.|CBQ_MEMPHIS_MO",1,E,11.12a,7.03p,10.20a,1.35a
+51.0,"Crawford, Mo.|CBQ_CRAWFORD_MO",0,E,f11.24a,f6.48p,f9.45a,f1.50a
+56.0,"Downing, Mo.|CBQ_DOWNING_MO",0,E,11.35a,6.39p,9.30a,2.08a
+66.0,"Lancaster, Mo.|CBQ_LANCASTER_MO",0,E,11.53a,6.21p,9.05a,2.25a
+74.0,"Guinn, Mo.|CBQ_GUINN_MO",0,E,f12.09p,f6.01p,f8.33a,f2.45a
+79.0,"Dean, Iowa|CBQ_DEAN_IA",0,E,12.18p,5.52p,f8.20a,f2.57a
+82.0,"Sedan, Iowa|CBQ_SEDAN_IA",0,E,12.30p,5.45p,8.10a,3.10a
+90.0,"Centerville, Iowa|CBQ_CENTERVILLE_IA",1,E,ar 12.59p / lv 2.00p,ar 5.25p / lv 5.30p,7.45a,3.30a
+96.0,"Brazil, Iowa|CBQ_BRAZIL_IA",0,E,2.14p,5.09p,,
+98.0,"Garfield, Iowa|CBQ_GARFIELD_IA",0,E,f2.18p,f5.05p,,
+101.0,"Plano, Iowa|CBQ_PLANO_IA",0,E,2.25p,4.59p,,
+107.0,"Promise City, Iowa|CBQ_PROMISE_CITY_IA",0,E,2.37p,4.48p,,
+118.0,"Corydon, Iowa|CBQ_CORYDON_IA",1,E,3.00p,4.27p,,
+126.0,"Cambria, Iowa|CBQ_CAMBRIA_IA",0,E,3.15p,4.12p,,
+131.0,"Humeston, Iowa|CBQ_HUMESTON_IA",1,E,3.30p,4.00p,,

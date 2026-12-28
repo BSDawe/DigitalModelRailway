@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=102 dir=down days="ex Sun" kind=motor
+#train col=c1 num=101 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Childress, Tex.|CBQ_CHILDRESS_TX",1,E,8.55p,1.55p
+7.8,"Carey, Tex.|CBQ_CAREY_TX",0,E,f9.09p,f1.39p
+16.5,"Estelline, Tex.|CBQ_ESTELLINE_TX",0,E,9.21p,1.26p
+16.8,"Plains Junction, Tex.|CBQ_PLAINS_JUNCTION_TX",0,E,9.22p,1.25p
+27.0,"Parnell, Tex.|CBQ_PARNELL_TX",0,E,f9.39p,f1.11p
+38.5,"Tampico, Tex.|CBQ_TAMPICO_TX",0,E,f9.57p,f12.55p
+48.7,"Turkey, Tex.|CBQ_TURKEY_TX",0,E,10.16p,12.39p
+59.1,"Quitaque, Tex.|CBQ_QUITAQUE_TX",0,E,10.34p,12.23p
+65.0,"Edgin, Tex.|CBQ_EDGIN_TX",0,E,f10.42p,f12.12p
+74.7,"Johnfarris, Tex.|CBQ_JOHNFARRIS_TX",0,E,f11.02p,f11.55a
+81.4,"South Plains, Tex.|CBQ_SOUTH_PLAINS_TX",0,E,f11.15p,f11.45a
+86.2,"Sterley, Tex.|CBQ_STERLEY_TX",1,E,11.25p,11.37a

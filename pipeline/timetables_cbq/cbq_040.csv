@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="ex Sun" kind=motor
+#train col=c1 num=14 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Streator, Ill.|CBQ_STREATOR_IL",1,E,10.35a,1.50p
+4.0,"Kangley, Ill.|CBQ_KANGLEY_IL",0,E,f10.42a,f1.40p
+7.0,"Wilsman, Ill.|CBQ_WILSMAN_IL",0,E,f10.47a,f1.34p
+10.0,"Leonore, Ill.|CBQ_LEONORE_IL",0,E,10.52a,1.29p
+21.0,"Vroman, Ill.|CBQ_VROMAN_IL",0,E,11.14a,f1.08p
+26.0,"La Salle, Ill.|CBQ_LA_SALLE_IL",1,E,11.27a,1.01p
+27.0,"Peru, Ill.|CBQ_PERU_IL",0,E,11.32a,12.53p
+31.0,"Spring Valley, Ill.|CBQ_SPRING_VALLEY_IL",0,E,11.42a,12.45p
+33.0,"Dalzell, Ill.|CBQ_DALZELL_IL",0,E,11.47a,12.39p
+36.0,"Ladd, Ill.|CBQ_LADD_IL",0,E,11.54a,12.34p
+37.0,"N. Y. C. Junction, Ill.|CBQ_N_Y_C_JUNCTION_IL",0,E,f11.56a,f12.31p
+43.0,"Zearing, Ill.|CBQ_ZEARING_IL",1,E,12.06p,12.20p

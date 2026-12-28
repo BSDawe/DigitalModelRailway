@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 85 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=86 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hastings, Iowa|CBQ_HASTINGS_IA",1,E,12.30p,3.00p
+9.0,"Henderson, Iowa|CBQ_HENDERSON_IA",0,E,1.05p,2.35p
+13.0,"Macedonia, Iowa|CBQ_MACEDONIA_IA",0,E,1.25p,2.20p
+16.0,"Carson, Iowa|CBQ_CARSON_IA",1,E,1.45p,2.05p

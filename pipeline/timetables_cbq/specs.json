@@ -1,0 +1,9657 @@
+{
+"lines": [
+{
+"key": "cbq_001",
+"road": "cbq",
+"ends": [
+"Chicago",
+"Denver"
+],
+"src": [
+"t01",
+"t01_d"
+],
+"n": 18
+},
+{
+"key": "cbq_002",
+"road": "cbq",
+"ends": [
+"Kansas City",
+"Billings"
+],
+"src": [
+"t07_t",
+"t13",
+"t20",
+"t20_b"
+],
+"n": 8
+},
+{
+"key": "cbq_092",
+"road": "cbq",
+"ends": [
+"Chicago",
+"Denver"
+],
+"src": [
+"t01_d",
+"t01_p"
+],
+"n": 5
+},
+{
+"key": "cbq_004",
+"road": "cbq",
+"ends": [
+"Chicago",
+"Kansas City"
+],
+"src": [
+"t01",
+"t06"
+],
+"n": 8
+},
+{
+"key": "cbq_005",
+"road": "cbq",
+"ends": [
+"Minneapolis",
+"Chicago"
+],
+"src": [
+"t02"
+],
+"n": 14
+},
+{
+"key": "cbq_007",
+"road": "cbq",
+"ends": [
+"St. Louis",
+"Galesburg"
+],
+"src": [
+"t08",
+"t27"
+],
+"n": 4
+},
+{
+"key": "cbq_008",
+"road": "fwd",
+"ends": [
+"Texline",
+"Dallas"
+],
+"src": [
+"t83_t"
+],
+"n": 4
+},
+{
+"key": "cbq_009",
+"road": "cbq",
+"ends": [
+"Kansas City",
+"Hannibal"
+],
+"src": [
+"t06",
+"t07_h"
+],
+"n": 2
+},
+{
+"key": "cbq_010",
+"road": "cbq",
+"ends": [
+"Kansas City",
+"Lincoln"
+],
+"src": [
+"t13"
+],
+"n": 6
+},
+{
+"key": "cbq_011",
+"road": "cbq",
+"ends": [
+"Herrin",
+"Beardstown"
+],
+"src": [
+"t31"
+],
+"n": 1
+},
+{
+"key": "cbq_012",
+"road": "cbq",
+"ends": [
+"Table Rock",
+"McCook"
+],
+"src": [
+"t01_d",
+"t07_o"
+],
+"n": 4
+},
+{
+"key": "cbq_013",
+"road": "cbq",
+"ends": [
+"St. Louis",
+"Burlington"
+],
+"src": [
+"t09",
+"t34_v"
+],
+"n": 10
+},
+{
+"key": "cbq_014",
+"road": "cbq",
+"ends": [
+"Beardstown",
+"Zeigler"
+],
+"src": [
+"t31",
+"t31_z"
+],
+"n": 1
+},
+{
+"key": "cbq_093",
+"road": "cbq",
+"ends": [
+"Billings",
+"Alliance"
+],
+"src": [
+"t21",
+"t24"
+],
+"n": 4
+},
+{
+"key": "cbq_015",
+"road": "cs",
+"ends": [
+"Denver",
+"Texline"
+],
+"src": [
+"t83s"
+],
+"n": 2
+},
+{
+"key": "cbq_016",
+"road": "cbq",
+"ends": [
+"Holdrege",
+"Sterling"
+],
+"src": [
+"t66"
+],
+"n": 2
+},
+{
+"key": "cbq_017",
+"road": "cs",
+"ends": [
+"Texline",
+"Denver"
+],
+"src": [
+"t83n"
+],
+"n": 2
+},
+{
+"key": "cbq_018",
+"road": "cbq",
+"ends": [
+"Keokuk",
+"Humeston"
+],
+"src": [
+"t35"
+],
+"n": 4
+},
+{
+"key": "cbq_094",
+"road": "cs",
+"ends": [
+"Denver",
+"Wendover"
+],
+"src": [
+"t74"
+],
+"n": 4
+},
+{
+"key": "cbq_019",
+"road": "cbq",
+"ends": [
+"Alliance",
+"Denver"
+],
+"src": [
+"t01_d",
+"t22"
+],
+"n": 2
+},
+{
+"key": "cbq_020",
+"road": "cbq",
+"ends": [
+"Galesburg",
+"Savanna"
+],
+"src": [
+"t08_s"
+],
+"n": 2
+},
+{
+"key": "cbq_021",
+"road": "cbq",
+"ends": [
+"Saint Francis",
+"Oxford"
+],
+"src": [
+"t65"
+],
+"n": 2
+},
+{
+"key": "cbq_022",
+"road": "cbq",
+"ends": [
+"Chariton",
+"St. Joseph"
+],
+"src": [
+"t17"
+],
+"n": 4
+},
+{
+"key": "cbq_023",
+"road": "cbq",
+"ends": [
+"Edgemont",
+"Deadwood"
+],
+"src": [
+"t23"
+],
+"n": 2
+},
+{
+"key": "cbq_026",
+"road": "cbq",
+"ends": [
+"Sioux City",
+"Lincoln"
+],
+"src": [
+"t62"
+],
+"n": 2
+},
+{
+"key": "cbq_027",
+"road": "cbq",
+"ends": [
+"O'Neill",
+"Ferry"
+],
+"src": [
+"t56"
+],
+"n": 2
+},
+{
+"key": "cbq_028",
+"road": "cbq",
+"ends": [
+"Galesburg",
+"Rushville"
+],
+"src": [
+"t10",
+"t10_r"
+],
+"n": 2
+},
+{
+"key": "cbq_029",
+"road": "cbq",
+"ends": [
+"Quincy",
+"Milan"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "cbq_030",
+"road": "cbq",
+"ends": [
+"Viele",
+"Centerville"
+],
+"src": [
+"t34"
+],
+"n": 2
+},
+{
+"key": "cbq_031",
+"road": "wv",
+"ends": [
+"Abilene",
+"Wichita Falls"
+],
+"src": [
+"t78"
+],
+"n": 2
+},
+{
+"key": "cbq_032",
+"road": "cbq",
+"ends": [
+"Creston",
+"St. Joseph"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "cbq_033",
+"road": "cbq",
+"ends": [
+"Laclede",
+"Centerville"
+],
+"src": [
+"t34_l"
+],
+"n": 4
+},
+{
+"key": "cbq_034",
+"road": "cbq",
+"ends": [
+"Burlington",
+"Quincy"
+],
+"src": [
+"t11"
+],
+"n": 2
+},
+{
+"key": "cbq_035",
+"road": "cbq",
+"ends": [
+"Albia",
+"Des Moines"
+],
+"src": [
+"t37"
+],
+"n": 2
+},
+{
+"key": "cbq_036",
+"road": "cbq",
+"ends": [
+"Lamoni",
+"St. Joseph"
+],
+"src": [
+"t17",
+"t17_m"
+],
+"n": 3
+},
+{
+"key": "cbq_037",
+"road": "cbq",
+"ends": [
+"Aurora",
+"Streator"
+],
+"src": [
+"t29"
+],
+"n": 4
+},
+{
+"key": "cbq_038",
+"road": "cbq",
+"ends": [
+"Sterling",
+"Cheyenne"
+],
+"src": [
+"t67"
+],
+"n": 2
+},
+{
+"key": "cbq_039",
+"road": "cbq",
+"ends": [
+"Peoria",
+"Galesburg"
+],
+"src": [
+"t27"
+],
+"n": 4
+},
+{
+"key": "cbq_040",
+"road": "cbq",
+"ends": [
+"Streator",
+"Zearing"
+],
+"src": [
+"t30"
+],
+"n": 2
+},
+{
+"key": "cbq_041",
+"road": "cbq",
+"ends": [
+"Galesburg",
+"New Boston"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "cbq_042",
+"road": "cbq",
+"ends": [
+"Burlington",
+"Washington"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "cbq_043",
+"road": "fwd",
+"ends": [
+"Childress",
+"Sterley"
+],
+"src": [
+"t75"
+],
+"n": 2
+},
+{
+"key": "cbq_044",
+"road": "fwd",
+"ends": [
+"Pampa",
+"Childress"
+],
+"src": [
+"t77"
+],
+"n": 2
+},
+{
+"key": "cbq_050",
+"road": "cbq",
+"ends": [
+"Birmingham",
+"Fort Madison"
+],
+"src": [
+"t44"
+],
+"n": 1
+},
+{
+"key": "cbq_045",
+"road": "cbq",
+"ends": [
+"Edgar",
+"Holdrege"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
+"key": "cbq_046",
+"road": "cbq",
+"ends": [
+"Lincoln",
+"Columbus"
+],
+"src": [
+"t50"
+],
+"n": 2
+},
+{
+"key": "cbq_047",
+"road": "cbq",
+"ends": [
+"Wymore",
+"Concordia"
+],
+"src": [
+"t53_c"
+],
+"n": 2
+},
+{
+"key": "cbq_048",
+"road": "cbq",
+"ends": [
+"Mendota",
+"Denrock"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "cbq_049",
+"road": "cbq",
+"ends": [
+"Nelson",
+"De Witt"
+],
+"src": [
+"t63_d",
+"t63_n"
+],
+"n": 2
+},
+{
+"key": "cbq_095",
+"road": "cbq",
+"ends": [
+"Fort Madison",
+"Birmingham"
+],
+"src": [
+"t44"
+],
+"n": 1
+},
+{
+"key": "cbq_051",
+"road": "cbq",
+"ends": [
+"Corning",
+"Villisca"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "cbq_052",
+"road": "cbq",
+"ends": [
+"Grant City",
+"St. Joseph"
+],
+"src": [
+"t17",
+"t17_g"
+],
+"n": 2
+},
+{
+"key": "cbq_053",
+"road": "cbq",
+"ends": [
+"Buda",
+"Yates City"
+],
+"src": [
+"t33"
+],
+"n": 2
+},
+{
+"key": "cbq_054",
+"road": "cbq",
+"ends": [
+"Hastings",
+"Huntley"
+],
+"src": [
+"t55"
+],
+"n": 2
+},
+{
+"key": "cbq_055",
+"road": "cbq",
+"ends": [
+"Tecumseh",
+"Nebraska City"
+],
+"src": [
+"t63_t"
+],
+"n": 2
+},
+{
+"key": "cbq_056",
+"road": "cbq",
+"ends": [
+"Lincoln",
+"Wymore"
+],
+"src": [
+"t53"
+],
+"n": 6
+},
+{
+"key": "cbq_057",
+"road": "cbq",
+"ends": [
+"Earlville",
+"Sterling"
+],
+"src": [
+"t49"
+],
+"n": 2
+},
+{
+"key": "cbq_058",
+"road": "wv",
+"ends": [
+"Spur",
+"Stamford"
+],
+"src": [
+"t78_s"
+],
+"n": 2
+},
+{
+"key": "cbq_059",
+"road": "cbq",
+"ends": [
+"Republican",
+"Oberlin"
+],
+"src": [
+"t64"
+],
+"n": 4
+},
+{
+"key": "cbq_060",
+"road": "cbq",
+"ends": [
+"Palmer",
+"Sargent"
+],
+"src": [
+"t51_s"
+],
+"n": 2
+},
+{
+"key": "cbq_061",
+"road": "cbq",
+"ends": [
+"Palmer",
+"Burwell"
+],
+"src": [
+"t51_b"
+],
+"n": 2
+},
+{
+"key": "cbq_062",
+"road": "cbq",
+"ends": [
+"Rochelle",
+"Rockford"
+],
+"src": [
+"t03"
+],
+"n": 2
+},
+{
+"key": "cbq_063",
+"road": "cbq",
+"ends": [
+"Creston",
+"Cumberland"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "cbq_064",
+"road": "cbq",
+"ends": [
+"Chariton",
+"Mount Ayr"
+],
+"src": [
+"t17",
+"t17_m"
+],
+"n": 5
+},
+{
+"key": "cbq_065",
+"road": "cbq",
+"ends": [
+"Rushville",
+"Fairview"
+],
+"src": [
+"t32_f"
+],
+"n": 2
+},
+{
+"key": "cbq_066",
+"road": "cbq",
+"ends": [
+"Benedict",
+"Clay Center"
+],
+"src": [
+"t54"
+],
+"n": 2
+},
+{
+"key": "cbq_067",
+"road": "cbq",
+"ends": [
+"Hannibal",
+"Burlington"
+],
+"src": [
+"t09_x"
+],
+"n": 2
+},
+{
+"key": "cbq_068",
+"road": "cbq",
+"ends": [
+"Cameron Junction",
+"St. Joseph"
+],
+"src": [
+"t06_j"
+],
+"n": 4
+},
+{
+"key": "cbq_069",
+"road": "cbq",
+"ends": [
+"Bigelow",
+"Clearmont"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "cbq_070",
+"road": "cbq",
+"ends": [
+"Laclede",
+"Carrollton"
+],
+"src": [
+"t34_c"
+],
+"n": 4
+},
+{
+"key": "cbq_071",
+"road": "cbq",
+"ends": [
+"Red Oak",
+"Hamburg"
+],
+"src": [
+"t46"
+],
+"n": 4
+},
+{
+"key": "cbq_072",
+"road": "cbq",
+"ends": [
+"New Boston",
+"Burlington"
+],
+"src": [
+"t28_g"
+],
+"n": 2
+},
+{
+"key": "cbq_073",
+"road": "fwd",
+"ends": [
+"Lubbock",
+"Sterley"
+],
+"src": [
+"t75_l"
+],
+"n": 2
+},
+{
+"key": "cbq_074",
+"road": "cbq",
+"ends": [
+"Quincy",
+"Rockport"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "cbq_075",
+"road": "cbq",
+"ends": [
+"Chariton",
+"Indianola"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "cbq_076",
+"road": "cbq",
+"ends": [
+"Hebron",
+"Fairmont"
+],
+"src": [
+"t58"
+],
+"n": 2
+},
+{
+"key": "cbq_077",
+"road": "fwd",
+"ends": [
+"Sterley",
+"Dimmitt"
+],
+"src": [
+"t75_d"
+],
+"n": 6
+},
+{
+"key": "cbq_078",
+"road": "cbq",
+"ends": [
+"Denrock",
+"Barstow"
+],
+"src": [
+"t25_b"
+],
+"n": 2
+},
+{
+"key": "cbq_079",
+"road": "cbq",
+"ends": [
+"Zeigler",
+"Herrin"
+],
+"src": [
+"t31_f",
+"t31_z"
+],
+"n": 1
+},
+{
+"key": "cbq_080",
+"road": "cbq",
+"ends": [
+"Aurora",
+"Palmer"
+],
+"src": [
+"t51"
+],
+"n": 2
+},
+{
+"key": "cbq_081",
+"road": "cbq",
+"ends": [
+"Fairmont",
+"Helvey"
+],
+"src": [
+"t57"
+],
+"n": 2
+},
+{
+"key": "cbq_082",
+"road": "cbq",
+"ends": [
+"Sterling",
+"Denrock"
+],
+"src": [
+"t49_d"
+],
+"n": 2
+},
+{
+"key": "cbq_083",
+"road": "cbq",
+"ends": [
+"Shambaugh",
+"Villisca"
+],
+"src": [
+"t15_v"
+],
+"n": 2
+},
+{
+"key": "cbq_084",
+"road": "cbq",
+"ends": [
+"Sidney",
+"Hastings"
+],
+"src": [
+"t41"
+],
+"n": 2
+},
+{
+"key": "cbq_085",
+"road": "cbq",
+"ends": [
+"Hastings",
+"Carson"
+],
+"src": [
+"t40"
+],
+"n": 2
+},
+{
+"key": "cbq_086",
+"road": "cbq",
+"ends": [
+"Aurora",
+"Hastings"
+],
+"src": [
+"t52"
+],
+"n": 2
+},
+{
+"key": "cbq_087",
+"road": "cbq",
+"ends": [
+"Billings",
+"Cody"
+],
+"src": [
+"t26"
+],
+"n": 2
+},
+{
+"key": "cbq_088",
+"road": "cbq",
+"ends": [
+"Red Oak",
+"Griswold"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "cbq_089",
+"road": "fwd",
+"ends": [
+"Sterley",
+"Silverton"
+],
+"src": [
+"t76"
+],
+"n": 2
+},
+{
+"key": "cbq_090",
+"road": "cbq",
+"ends": [
+"Atchison",
+"Armour"
+],
+"src": [
+"t13_a"
+],
+"n": 10
+},
+{
+"key": "cbq_091",
+"road": "cbq",
+"ends": [
+"Payne",
+"Nebraska City"
+],
+"src": [
+"t13_n"
+],
+"n": 6
+}
+],
+"stations": {
+"GN_CHICAGO_IL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.638975,
+41.878747
+]
+},
+"CBQ_AURORA_IL": {
+"name": "Aurora, Ill.",
+"p": [
+-88.307823,
+41.760197
+]
+},
+"CBQ_MONTGOMERY_IL": {
+"name": "Montgomery, Ill.",
+"p": [
+-88.336984,
+41.740091
+]
+},
+"CBQ_BRISTOL_IL": {
+"name": "Bristol, Ill.",
+"p": [
+-88.423922,
+41.687897
+]
+},
+"CBQ_PLANO_IL": {
+"name": "Plano, Ill.",
+"p": [
+-88.537439,
+41.662229
+]
+},
+"CBQ_SANDWICH_IL": {
+"name": "Sandwich, Ill.",
+"p": [
+-88.618544,
+41.645853
+]
+},
+"CBQ_SOMONAUK_IL": {
+"name": "Somonauk, Ill.",
+"p": [
+-88.680889,
+41.634817
+]
+},
+"CBQ_LELAND_IL": {
+"name": "Leland, Ill.",
+"p": [
+-88.799725,
+41.613243
+]
+},
+"CBQ_EARLVILLE_IL": {
+"name": "Earlville, Ill.",
+"p": [
+-88.923234,
+41.590661
+]
+},
+"CBQ_MERIDEN_IL": {
+"name": "Meriden, Ill.",
+"p": [
+-89.033523,
+41.570318
+]
+},
+"CBQ_MENDOTA_IL": {
+"name": "Mendota, Ill.",
+"p": [
+-89.117941,
+41.547244
+]
+},
+"CBQ_ARLINGTON_IL": {
+"name": "Arlington, Ill.",
+"p": [
+-89.248102,
+41.473568
+]
+},
+"CBQ_ZEARING_IL": {
+"name": "Zearing, Ill.",
+"p": [
+-89.311572,
+41.446099
+]
+},
+"CBQ_MALDEN_IL": {
+"name": "Malden, Ill.",
+"p": [
+-89.365463,
+41.424801
+]
+},
+"CBQ_PRINCETON_IL": {
+"name": "Princeton, Ill.",
+"p": [
+-89.45507,
+41.389282
+]
+},
+"CBQ_WYANET_IL": {
+"name": "Wyanet, Ill.",
+"p": [
+-89.58399,
+41.364118
+]
+},
+"CBQ_BUDA_IL": {
+"name": "Buda, Ill.",
+"p": [
+-89.678522,
+41.325886
+]
+},
+"CBQ_NEPONSET_IL": {
+"name": "Neponset, Ill.",
+"p": [
+-89.7858,
+41.29996
+]
+},
+"CBQ_KEWANEE_IL": {
+"name": "Kewanee, Ill.",
+"p": [
+-89.925315,
+41.24702
+]
+},
+"CBQ_GALVA_IL": {
+"name": "Galva, Ill.",
+"p": [
+-90.042597,
+41.166822
+]
+},
+"CBQ_ALTONA_IL": {
+"name": "Altona, Ill.",
+"p": [
+-90.163161,
+41.112507
+]
+},
+"CBQ_ONEIDA_IL": {
+"name": "Oneida, Ill.",
+"p": [
+-90.226769,
+41.07319
+]
+},
+"CBQ_WATAGA_IL": {
+"name": "Wataga, Ill.",
+"p": [
+-90.281304,
+41.025648
+]
+},
+"CBQ_GALESBURG_IL": {
+"name": "Galesburg, Ill.",
+"p": [
+-90.36403,
+40.943854
+]
+},
+"CBQ_CAMERON_IL": {
+"name": "Cameron, Ill.",
+"p": [
+-90.523557,
+40.889401
+]
+},
+"CBQ_MONMOUTH_IL": {
+"name": "Monmouth, Ill.",
+"p": [
+-90.647903,
+40.906491
+]
+},
+"CBQ_KIRKWOOD_IL": {
+"name": "Kirkwood, Ill.",
+"p": [
+-90.750286,
+40.868733
+]
+},
+"CBQ_BIGGSVILLE_IL": {
+"name": "Biggsville, Ill.",
+"p": [
+-90.862145,
+40.856135
+]
+},
+"CBQ_GLADSTONE_IL": {
+"name": "Gladstone, Ill.",
+"p": [
+-90.95868,
+40.86533
+]
+},
+"RI_BURLINGTON_IA": {
+"name": "Burlington, Iowa",
+"p": [
+-91.100458,
+40.806625
+]
+},
+"CBQ_WEST_BURLINGTON_IA": {
+"name": "West Burlington, Iowa",
+"p": [
+-91.160553,
+40.827968
+]
+},
+"CBQ_MIDDLETOWN_IA": {
+"name": "Middletown, Iowa",
+"p": [
+-91.255776,
+40.829106
+]
+},
+"CBQ_DANVILLE_IA": {
+"name": "Danville, Iowa",
+"p": [
+-91.313313,
+40.866236
+]
+},
+"CBQ_NEW_LONDON_IA": {
+"name": "New London, Iowa",
+"p": [
+-91.398365,
+40.92859
+]
+},
+"CBQ_MOUNT_PLEASANT_IA": {
+"name": "Mount Pleasant, Iowa",
+"p": [
+-91.543425,
+40.969864
+]
+},
+"CBQ_ROME_IA": {
+"name": "Rome, Iowa",
+"p": [
+-91.676335,
+40.984376
+]
+},
+"CBQ_LOCKRIDGE_IA": {
+"name": "Lockridge, Iowa",
+"p": [
+-91.753446,
+40.996227
+]
+},
+"CBQ_FAIRFIELD_IA": {
+"name": "Fairfield, Iowa",
+"p": [
+-91.962292,
+41.010937
+]
+},
+"CBQ_BERNHART_IA": {
+"name": "Bernhart, Iowa",
+"p": [
+-92.092248,
+41.004795
+]
+},
+"CBQ_BATAVIA_IA": {
+"name": "Batavia, Iowa",
+"p": [
+-92.166613,
+40.99231
+]
+},
+"CBQ_AGENCY_CITY_IA": {
+"name": "Agency City, Iowa",
+"p": [
+-92.314797,
+40.991913
+]
+},
+"CBQ_OTTUMWA_IA": {
+"name": "Ottumwa, Iowa",
+"p": [
+-92.415253,
+41.018494
+]
+},
+"CBQ_CHILLICOTHE_IA": {
+"name": "Chillicothe, Iowa",
+"p": [
+-92.531707,
+41.089313
+]
+},
+"CBQ_DUDLEY_IA": {
+"name": "Dudley, Iowa",
+"p": [
+-92.588096,
+41.088119
+]
+},
+"CBQ_AVERY_IA": {
+"name": "Avery, Iowa",
+"p": [
+-92.745111,
+41.060875
+]
+},
+"WAB_ALBIA_IA": {
+"name": "Albia, Iowa",
+"p": [
+-92.808737,
+41.030899
+]
+},
+"CBQ_MELROSE_IA": {
+"name": "Melrose, Iowa",
+"p": [
+-93.052426,
+40.974246
+]
+},
+"CBQ_RUSSELL_IA": {
+"name": "Russell, Iowa",
+"p": [
+-93.199491,
+40.98454
+]
+},
+"CBQ_CHARITON_IA": {
+"name": "Chariton, Iowa",
+"p": [
+-93.309602,
+41.013272
+]
+},
+"CBQ_LUCAS_IA": {
+"name": "Lucas, Iowa",
+"p": [
+-93.452004,
+41.028872
+]
+},
+"CBQ_WOODBURN_IA": {
+"name": "Woodburn, Iowa",
+"p": [
+-93.602926,
+41.011599
+]
+},
+"CBQ_OSCEOLA_IA": {
+"name": "Osceola, Iowa",
+"p": [
+-93.764654,
+41.033833
+]
+},
+"CBQ_MURRAY_IA": {
+"name": "Murray, Iowa",
+"p": [
+-93.950058,
+41.042551
+]
+},
+"CBQ_THAYER_IA": {
+"name": "Thayer, Iowa",
+"p": [
+-94.044866,
+41.029423
+]
+},
+"CBQ_AFTON_IA": {
+"name": "Afton, Iowa",
+"p": [
+-94.197723,
+41.030613
+]
+},
+"CBQ_CRESTON_IA": {
+"name": "Creston, Iowa",
+"p": [
+-94.361419,
+41.056882
+]
+},
+"CBQ_CROMWELL_IA": {
+"name": "Cromwell, Iowa",
+"p": [
+-94.470803,
+41.044535
+]
+},
+"CBQ_PRESCOTT_IA": {
+"name": "Prescott, Iowa",
+"p": [
+-94.614485,
+41.01733
+]
+},
+"CBQ_CORNING_IA": {
+"name": "Corning, Iowa",
+"p": [
+-94.736872,
+40.985292
+]
+},
+"CBQ_BROOKS_IA": {
+"name": "Brooks, Iowa",
+"p": [
+-94.803487,
+40.963512
+]
+},
+"CBQ_NODAWAY_IA": {
+"name": "Nodaway, Iowa",
+"p": [
+-94.889158,
+40.941291
+]
+},
+"CBQ_VILLISCA_IA": {
+"name": "Villisca, Iowa",
+"p": [
+-94.97723,
+40.925432
+]
+},
+"CBQ_STANTON_IA": {
+"name": "Stanton, Iowa",
+"p": [
+-95.104302,
+40.977838
+]
+},
+"CBQ_RED_OAK_IA": {
+"name": "Red Oak, Iowa",
+"p": [
+-95.225133,
+41.004683
+]
+},
+"CBQ_EMERSON_IA": {
+"name": "Emerson, Iowa",
+"p": [
+-95.403079,
+41.015676
+]
+},
+"CBQ_HASTINGS_IA": {
+"name": "Hastings, Iowa",
+"p": [
+-95.503379,
+41.024374
+]
+},
+"CBQ_MALVERN_IA": {
+"name": "Malvern, Iowa",
+"p": [
+-95.592865,
+41.011631
+]
+},
+"CBQ_GLENWOOD_IA": {
+"name": "Glenwood, Iowa",
+"p": [
+-95.74965,
+41.027236
+]
+},
+"CBQ_PACIFIC_JUNCTION_IA": {
+"name": "Pacific Junction, Iowa",
+"p": [
+-95.801231,
+41.017454
+]
+},
+"CBQ_COUNCIL_BLUFFS_IA": {
+"name": "Council Bluffs, Iowa",
+"p": [
+-95.861939,
+41.251602
+]
+},
+"MILW_U_P_TRANSFER_IA": {
+"name": "Council Bluffs Transfer, Iowa",
+"p": [
+-95.880356,
+41.250072
+]
+},
+"CBQ_OMAHA_BURLINGTON_STATION_NE": {
+"name": "Omaha (Burlington Station), Nebr.",
+"p": [
+-95.9297,
+41.2506
+]
+},
+"CBQ_PLATTSMOUTH_NE": {
+"name": "Plattsmouth, Nebr.",
+"p": [
+-95.881094,
+41.011451
+]
+},
+"CBQ_SOUTH_OMAHA_NE": {
+"name": "South Omaha, Nebr.",
+"p": [
+-95.974621,
+41.207462
+]
+},
+"CBQ_RALSTON_NE": {
+"name": "Ralston, Nebr.",
+"p": [
+-96.039788,
+41.199384
+]
+},
+"CBQ_CHALCO_NE": {
+"name": "Chalco, Nebr.",
+"p": [
+-96.151154,
+41.183341
+]
+},
+"CBQ_GRETNA_NE": {
+"name": "Gretna, Nebr.",
+"p": [
+-96.246318,
+41.14519
+]
+},
+"CBQ_MELIA_NE": {
+"name": "Melia, Nebr.",
+"p": [
+-96.278642,
+41.091261
+]
+},
+"CBQ_ASHLAND_NE": {
+"name": "Ashland, Nebr.",
+"p": [
+-96.371395,
+41.034782
+]
+},
+"CBQ_GREENWOOD_NE": {
+"name": "Greenwood, Nebr.",
+"p": [
+-96.441875,
+40.962612
+]
+},
+"CBQ_WAVERLY_NE": {
+"name": "Waverly, Nebr.",
+"p": [
+-96.522091,
+40.920042
+]
+},
+"CBQ_HAVELOCK_NE": {
+"name": "Havelock, Nebr.",
+"p": [
+-96.636796,
+40.859943
+]
+},
+"CBQ_LINCOLN_NE": {
+"name": "Lincoln, Nebr.",
+"p": [
+-96.714315,
+40.815648
+]
+},
+"CBQ_DENTON_NE": {
+"name": "Denton, Nebr.",
+"p": [
+-96.848022,
+40.734644
+]
+},
+"CBQ_CRETE_NE": {
+"name": "Crete, Nebr.",
+"p": [
+-96.962174,
+40.627567
+]
+},
+"CBQ_DORCHESTER_NE": {
+"name": "Dorchester, Nebr.",
+"p": [
+-97.113517,
+40.645292
+]
+},
+"CBQ_FRIEND_NE": {
+"name": "Friend, Nebr.",
+"p": [
+-97.286743,
+40.655135
+]
+},
+"CBQ_EXETER_NE": {
+"name": "Exeter, Nebr.",
+"p": [
+-97.449873,
+40.645533
+]
+},
+"CBQ_FAIRMONT_NE": {
+"name": "Fairmont, Nebr.",
+"p": [
+-97.586166,
+40.637363
+]
+},
+"CBQ_GRAFTON_NE": {
+"name": "Grafton, Nebr.",
+"p": [
+-97.718496,
+40.629265
+]
+},
+"CBQ_SUTTON_NE": {
+"name": "Sutton, Nebr.",
+"p": [
+-97.859888,
+40.607214
+]
+},
+"CBQ_SARONVILLE_NE": {
+"name": "Saronville, Nebr.",
+"p": [
+-97.950426,
+40.603332
+]
+},
+"CBQ_HARVARD_NE": {
+"name": "Harvard, Nebr.",
+"p": [
+-98.097406,
+40.61665
+]
+},
+"CBQ_INLAND_NE": {
+"name": "Inland, Nebr.",
+"p": [
+-98.223959,
+40.594318
+]
+},
+"CBQ_HASTINGS_NE": {
+"name": "Hastings, Nebr.",
+"p": [
+-98.389626,
+40.583708
+]
+},
+"CBQ_INGLESIDE_NE": {
+"name": "Ingleside, Nebr.",
+"p": [
+-98.449464,
+40.582557
+]
+},
+"CBQ_JUNIATA_NE": {
+"name": "Juniata, Nebr.",
+"p": [
+-98.505298,
+40.593038
+]
+},
+"CBQ_KENESAW_NE": {
+"name": "Kenesaw, Nebr.",
+"p": [
+-98.657448,
+40.620223
+]
+},
+"CBQ_HEARTWELL_NE": {
+"name": "Heartwell, Nebr.",
+"p": [
+-98.777774,
+40.573405
+]
+},
+"CBQ_MINDEN_NE": {
+"name": "Minden, Nebr.",
+"p": [
+-98.949132,
+40.503012
+]
+},
+"CBQ_AXTELL_NE": {
+"name": "Axtell, Nebr.",
+"p": [
+-99.12606,
+40.477918
+]
+},
+"CBQ_FUNK_NE": {
+"name": "Funk, Nebr.",
+"p": [
+-99.25818,
+40.459206
+]
+},
+"CBQ_HOLDREGE_NE": {
+"name": "Holdrege, Nebr.",
+"p": [
+-99.369053,
+40.436196
+]
+},
+"CBQ_ATLANTA_NE": {
+"name": "Atlanta, Nebr.",
+"p": [
+-99.474931,
+40.36423
+]
+},
+"CBQ_MASCOT_NE": {
+"name": "Mascot, Nebr.",
+"p": [
+-99.546008,
+40.277792
+]
+},
+"CBQ_OXFORD_NE": {
+"name": "Oxford, Nebr.",
+"p": [
+-99.632166,
+40.249852
+]
+},
+"CBQ_EDISON_NE": {
+"name": "Edison, Nebr.",
+"p": [
+-99.766904,
+40.277749
+]
+},
+"CBQ_ARAPAHOE_NE": {
+"name": "Arapahoe, Nebr.",
+"p": [
+-99.901165,
+40.299706
+]
+},
+"CBQ_HOLBROOK_NE": {
+"name": "Holbrook, Nebr.",
+"p": [
+-100.015935,
+40.303479
+]
+},
+"CBQ_CAMBRIDGE_NE": {
+"name": "Cambridge, Nebr.",
+"p": [
+-100.164815,
+40.280737
+]
+},
+"CBQ_BARTLEY_NE": {
+"name": "Bartley, Nebr.",
+"p": [
+-100.307283,
+40.247946
+]
+},
+"CBQ_INDIANOLA_NE": {
+"name": "Indianola, Nebr.",
+"p": [
+-100.417355,
+40.232768
+]
+},
+"CBQ_MCCOOK_NE": {
+"name": "McCook, Nebr.",
+"p": [
+-100.625514,
+40.197245
+]
+},
+"CBQ_CULBERTSON_NE": {
+"name": "Culbertson, Nebr.",
+"p": [
+-100.835652,
+40.223964
+]
+},
+"CBQ_TRENTON_NE": {
+"name": "Trenton, Nebr.",
+"p": [
+-101.014548,
+40.179411
+]
+},
+"CBQ_STRATTON_NE": {
+"name": "Stratton, Nebr.",
+"p": [
+-101.232391,
+40.146027
+]
+},
+"CBQ_MAX_NE": {
+"name": "Max, Nebr.",
+"p": [
+-101.391971,
+40.116013
+]
+},
+"CBQ_BENKELMAN_NE": {
+"name": "Benkelman, Nebr.",
+"p": [
+-101.531775,
+40.047681
+]
+},
+"CBQ_PARKS_NE": {
+"name": "Parks, Nebr.",
+"p": [
+-101.718313,
+40.042011
+]
+},
+"CBQ_HAIGLER_NE": {
+"name": "Haigler, Nebr.",
+"p": [
+-101.942606,
+40.016979
+]
+},
+"CBQ_LAIRD_CO": {
+"name": "Laird, Colo.",
+"p": [
+-102.091952,
+40.080111
+]
+},
+"CBQ_WRAY_CO": {
+"name": "Wray, Colo.",
+"p": [
+-102.224743,
+40.08091
+]
+},
+"CBQ_ECKLEY_CO": {
+"name": "Eckley, Colo.",
+"p": [
+-102.498382,
+40.115666
+]
+},
+"CBQ_YUMA_CO": {
+"name": "Yuma, Colo.",
+"p": [
+-102.723914,
+40.125733
+]
+},
+"CBQ_OTIS_CO": {
+"name": "Otis, Colo.",
+"p": [
+-102.96883,
+40.148726
+]
+},
+"CBQ_AKRON_CO": {
+"name": "Akron, Colo.",
+"p": [
+-103.215257,
+40.158001
+]
+},
+"CBQ_BRUSH_CO": {
+"name": "Brush, Colo.",
+"p": [
+-103.623012,
+40.253938
+]
+},
+"CBQ_FORT_MORGAN_CO": {
+"name": "Fort Morgan, Colo.",
+"p": [
+-103.799937,
+40.247059
+]
+},
+"CBQ_WIGGINS_CO": {
+"name": "Wiggins, Colo.",
+"p": [
+-104.07462,
+40.231982
+]
+},
+"CBQ_ROGGEN_CO": {
+"name": "Roggen, Colo.",
+"p": [
+-104.369501,
+40.167653
+]
+},
+"CBQ_KEENESBURG_CO": {
+"name": "Keenesburg, Colo.",
+"p": [
+-104.521117,
+40.109281
+]
+},
+"CBQ_HUDSON_CO": {
+"name": "Hudson, Colo.",
+"p": [
+-104.642701,
+40.073391
+]
+},
+"CBQ_BARR_CO": {
+"name": "Barr, Colo.",
+"p": [
+-104.782852,
+39.94207
+]
+},
+"CBQ_DERBY_CO": {
+"name": "Derby, Colo.",
+"p": [
+-104.917475,
+39.826131
+]
+},
+"UP_DENVER_CO": {
+"name": "Denver, Colo.",
+"p": [
+-105.0005,
+39.7535
+]
+},
+"CBQ_LA_GRANGE_IL": {
+"name": "La Grange, Ill.",
+"p": [
+-87.869373,
+41.816253
+]
+},
+"CBQ_SUGAR_GROVE_IL": {
+"name": "Sugar Grove, Ill.",
+"p": [
+-88.444108,
+41.75815
+]
+},
+"CBQ_BIG_ROCK_IL": {
+"name": "Big Rock, Ill.",
+"p": [
+-88.541444,
+41.762265
+]
+},
+"CBQ_HINCKLEY_IL": {
+"name": "Hinckley, Ill.",
+"p": [
+-88.640391,
+41.768601
+]
+},
+"CBQ_WATERMAN_IL": {
+"name": "Waterman, Ill.",
+"p": [
+-88.772982,
+41.768759
+]
+},
+"CBQ_SHABBONA_IL": {
+"name": "Shabbona, Ill.",
+"p": [
+-88.871636,
+41.768463
+]
+},
+"CBQ_LEE_IL": {
+"name": "Lee, Ill.",
+"p": [
+-88.938229,
+41.789697
+]
+},
+"CBQ_STEWARD_IL": {
+"name": "Steward, Ill.",
+"p": [
+-89.01824,
+41.847815
+]
+},
+"CBQ_ROCHELLE_IL": {
+"name": "Rochelle, Ill.",
+"p": [
+-89.068492,
+41.920027
+]
+},
+"CBQ_CHANA_IL": {
+"name": "Chana, Ill.",
+"p": [
+-89.221465,
+41.979047
+]
+},
+"CBQ_OREGON_IL": {
+"name": "Oregon, Ill.",
+"p": [
+-89.333332,
+42.001416
+]
+},
+"CBQ_WHITE_PINES_STATE_PARK_IL": {
+"name": "White Pines State Park, Ill.",
+"p": [
+-89.483556,
+41.997086
+]
+},
+"CBQ_STRATFORD_IL": {
+"name": "Stratford, Ill.",
+"p": [
+-89.502202,
+41.995286
+]
+},
+"CBQ_POLO_IL": {
+"name": "Polo, Ill.",
+"p": [
+-89.579863,
+41.993624
+]
+},
+"CBQ_HAZELHURST_IL": {
+"name": "Hazelhurst, Ill.",
+"p": [
+-89.682842,
+41.963106
+]
+},
+"CBQ_MILLEDGEVILLE_IL": {
+"name": "Milledgeville, Ill.",
+"p": [
+-89.775061,
+41.961949
+]
+},
+"CBQ_CHADWICK_IL": {
+"name": "Chadwick, Ill.",
+"p": [
+-89.892139,
+42.012782
+]
+},
+"CBQ_SAVANNA_IL": {
+"name": "Savanna, Ill.",
+"p": [
+-90.155914,
+42.090996
+]
+},
+"CBQ_PROVING_GROUND_IL": {
+"name": "Proving Ground, Ill.",
+"p": [
+-90.237009,
+42.179212
+]
+},
+"CBQ_BLANDING_IL": {
+"name": "Blanding, Ill.",
+"p": [
+-90.384311,
+42.272909
+]
+},
+"CBQ_GALENA_JUNCTION_IL": {
+"name": "Galena Junction, Ill.",
+"p": [
+-90.442617,
+42.373435
+]
+},
+"IC_EAST_DUBUQUE_IL": {
+"name": "East Dubuque, Ill.",
+"p": [
+-90.642029,
+42.490442
+]
+},
+"CBQ_POTOSI_WI": {
+"name": "Potosi, Wis.",
+"p": [
+-90.740345,
+42.667868
+]
+},
+"CBQ_MCCARTNEY_WI": {
+"name": "McCartney, Wis.",
+"p": [
+-90.858774,
+42.684136
+]
+},
+"CBQ_CASSVILLE_WI": {
+"name": "Cassville, Wis.",
+"p": [
+-90.991024,
+42.713069
+]
+},
+"CBQ_GLEN_HAVEN_WI": {
+"name": "Glen Haven, Wis.",
+"p": [
+-91.075519,
+42.830766
+]
+},
+"CBQ_BAGLEY_WI": {
+"name": "Bagley, Wis.",
+"p": [
+-91.106826,
+42.906637
+]
+},
+"CBQ_WYALUSING_WI": {
+"name": "Wyalusing, Wis.",
+"p": [
+-91.141988,
+42.939291
+]
+},
+"CBQ_PRAIRIE_DU_CHIEN_WI": {
+"name": "Prairie du Chien, Wis.",
+"p": [
+-91.14226,
+43.049285
+]
+},
+"CBQ_LYNXVILLE_WI": {
+"name": "Lynxville, Wis.",
+"p": [
+-91.057895,
+43.248304
+]
+},
+"CBQ_FERRYVILLE_WI": {
+"name": "Ferryville, Wis.",
+"p": [
+-91.086432,
+43.341225
+]
+},
+"CBQ_DE_SOTO_WI": {
+"name": "De Soto, Wis.",
+"p": [
+-91.199269,
+43.418929
+]
+},
+"CBQ_VICTORY_WI": {
+"name": "Victory, Wis.",
+"p": [
+-91.216125,
+43.475886
+]
+},
+"CBQ_GENOA_WI": {
+"name": "Genoa, Wis.",
+"p": [
+-91.228385,
+43.57571
+]
+},
+"CBQ_STODDARD_WI": {
+"name": "Stoddard, Wis.",
+"p": [
+-91.220757,
+43.662026
+]
+},
+"CBQ_LA_CROSSE_WI": {
+"name": "La Crosse, Wis.",
+"p": [
+-91.216118,
+43.811329
+]
+},
+"CBQ_NORTH_LA_CROSSE_WI": {
+"name": "North La Crosse, Wis.",
+"p": [
+-91.228301,
+43.84344
+]
+},
+"CBQ_ONALASKA_WI": {
+"name": "Onalaska, Wis.",
+"p": [
+-91.238118,
+43.887303
+]
+},
+"CBQ_TREMPEALEAU_WI": {
+"name": "Trempealeau, Wis.",
+"p": [
+-91.443386,
+44.004078
+]
+},
+"GBW_EAST_WINONA_WI": {
+"name": "East Winona, Wis.",
+"p": [
+-91.595771,
+44.048363
+]
+},
+"CBQ_WINONA_JUNCTION_WI": {
+"name": "Winona Junction, Wis.",
+"p": [
+-91.626921,
+44.06898
+]
+},
+"CBQ_FOUNTAIN_CITY_WI": {
+"name": "Fountain City, Wis.",
+"p": [
+-91.718792,
+44.131095
+]
+},
+"CBQ_COCHRANE_WI": {
+"name": "Cochrane, Wis.",
+"p": [
+-91.832922,
+44.226592
+]
+},
+"CBQ_ALMA_WI": {
+"name": "Alma, Wis.",
+"p": [
+-91.915475,
+44.320465
+]
+},
+"CBQ_NELSON_WI": {
+"name": "Nelson, Wis.",
+"p": [
+-92.006393,
+44.417755
+]
+},
+"CBQ_PEPIN_WI": {
+"name": "Pepin, Wis.",
+"p": [
+-92.148847,
+44.438855
+]
+},
+"CBQ_STOCKHOLM_WI": {
+"name": "Stockholm, Wis.",
+"p": [
+-92.252915,
+44.478812
+]
+},
+"CBQ_MAIDEN_ROCK_WI": {
+"name": "Maiden Rock, Wis.",
+"p": [
+-92.312499,
+44.562137
+]
+},
+"CBQ_BAY_CITY_WI": {
+"name": "Bay City, Wis.",
+"p": [
+-92.441224,
+44.585196
+]
+},
+"CBQ_HAGER_WI": {
+"name": "Hager, Wis.",
+"p": [
+-92.535221,
+44.600937
+]
+},
+"CBQ_DIAMOND_BLUFF_WI": {
+"name": "Diamond Bluff, Wis.",
+"p": [
+-92.613505,
+44.644658
+]
+},
+"CBQ_PRESCOTT_WI": {
+"name": "Prescott, Wis.",
+"p": [
+-92.80206,
+44.747768
+]
+},
+"CBQ_HASTINGS_MN": {
+"name": "Hastings, Minn.",
+"p": [
+-92.84386,
+44.755738
+]
+},
+"CP_ST_PAUL": {
+"name": "St. Paul, Minn.",
+"p": [
+-93.084986,
+44.947035
+]
+},
+"GN_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.267977,
+44.986012
+]
+},
+"CBQ_FLAG_CENTER_IL": {
+"name": "Flag Center, Ill.",
+"p": [
+-89.118021,
+41.942142
+]
+},
+"CBQ_KINGS_IL": {
+"name": "Kings, Ill.",
+"p": [
+-89.104665,
+42.014448
+]
+},
+"CBQ_HOLCOMB_IL": {
+"name": "Holcomb, Ill.",
+"p": [
+-89.095262,
+42.07212
+]
+},
+"CBQ_DAVIS_JUNCTION_IL": {
+"name": "Davis Junction, Ill.",
+"p": [
+-89.09218,
+42.101195
+]
+},
+"CBQ_NEW_MILFORD_IL": {
+"name": "New Milford, Ill.",
+"p": [
+-89.086326,
+42.185339
+]
+},
+"CBQ_CAMP_GRANT_IL": {
+"name": "Camp Grant, Ill.",
+"p": [
+-89.081995,
+42.213027
+]
+},
+"CBQ_ROCKFORD_IL": {
+"name": "Rockford, Ill.",
+"p": [
+-89.097441,
+42.266272
+]
+},
+"CBQ_ABINGDON_IL": {
+"name": "Abingdon, Ill.",
+"p": [
+-90.39519,
+40.804034
+]
+},
+"CBQ_ST_AUGUSTINE_IL": {
+"name": "St. Augustine, Ill.",
+"p": [
+-90.408305,
+40.726976
+]
+},
+"CBQ_AVON_IL": {
+"name": "Avon, Ill.",
+"p": [
+-90.435542,
+40.664392
+]
+},
+"CBQ_PRAIRIE_CITY_IL": {
+"name": "Prairie City, Ill.",
+"p": [
+-90.453463,
+40.636142
+]
+},
+"CBQ_BUSHNELL_IL": {
+"name": "Bushnell, Ill.",
+"p": [
+-90.508114,
+40.553686
+]
+},
+"CBQ_BARDOLPH_IL": {
+"name": "Bardolph, Ill.",
+"p": [
+-90.565756,
+40.493599
+]
+},
+"CBQ_MACOMB_IL": {
+"name": "Macomb, Ill.",
+"p": [
+-90.672193,
+40.461189
+]
+},
+"CBQ_COLCHESTER_IL": {
+"name": "Colchester, Ill.",
+"p": [
+-90.791711,
+40.425262
+]
+},
+"CBQ_TENNESSEE_IL": {
+"name": "Tennessee, Ill.",
+"p": [
+-90.844474,
+40.409352
+]
+},
+"CBQ_COLMAR_IL": {
+"name": "Colmar, Ill.",
+"p": [
+-90.888144,
+40.348965
+]
+},
+"CBQ_PLYMOUTH_IL": {
+"name": "Plymouth, Ill.",
+"p": [
+-90.917914,
+40.279657
+]
+},
+"CBQ_AUGUSTA_IL": {
+"name": "Augusta, Ill.",
+"p": [
+-90.953875,
+40.230303
+]
+},
+"CBQ_LA_PRAIRIE_IL": {
+"name": "La Prairie, Ill.",
+"p": [
+-91.000371,
+40.151149
+]
+},
+"CBQ_GOLDEN_IL": {
+"name": "Golden, Ill.",
+"p": [
+-91.015943,
+40.109176
+]
+},
+"CBQ_CAMP_POINT_IL": {
+"name": "Camp Point, Ill.",
+"p": [
+-91.068761,
+40.04152
+]
+},
+"CBQ_COATSBURG_IL": {
+"name": "Coatsburg, Ill.",
+"p": [
+-91.160368,
+40.032519
+]
+},
+"CBQ_PALOMA_IL": {
+"name": "Paloma, Ill.",
+"p": [
+-91.196993,
+40.022696
+]
+},
+"CBQ_FOWLER_IL": {
+"name": "Fowler, Ill.",
+"p": [
+-91.250557,
+40.007615
+]
+},
+"CBQ_EWBANKS_IL": {
+"name": "Ewbanks, Ill.",
+"p": [
+-91.315461,
+39.980141
+]
+},
+"CBQ_QUINCY_IL": {
+"name": "Quincy, Ill.",
+"p": [
+-91.4157,
+39.9375
+]
+},
+"CBQ_PALMYRA_MO": {
+"name": "Palmyra, Mo.",
+"p": [
+-91.525551,
+39.792944
+]
+},
+"CBQ_WOODLAND_MO": {
+"name": "Woodland, Mo.",
+"p": [
+-91.583489,
+39.761869
+]
+},
+"CBQ_ELY_MO": {
+"name": "Ely, Mo.",
+"p": [
+-91.626785,
+39.69894
+]
+},
+"CBQ_MONROE_CITY_MO": {
+"name": "Monroe City, Mo.",
+"p": [
+-91.734589,
+39.652799
+]
+},
+"CBQ_HUNNEWELL_MO": {
+"name": "Hunnewell, Mo.",
+"p": [
+-91.852062,
+39.665143
+]
+},
+"CBQ_LAKENAN_MO": {
+"name": "Lakenan, Mo.",
+"p": [
+-91.947648,
+39.67185
+]
+},
+"CBQ_SHELBINA_MO": {
+"name": "Shelbina, Mo.",
+"p": [
+-92.043148,
+39.694156
+]
+},
+"CBQ_LENTNER_MO": {
+"name": "Lentner, Mo.",
+"p": [
+-92.151686,
+39.719475
+]
+},
+"CBQ_CLARENCE_MO": {
+"name": "Clarence, Mo.",
+"p": [
+-92.259137,
+39.742357
+]
+},
+"CBQ_ANABEL_MO": {
+"name": "Anabel, Mo.",
+"p": [
+-92.331626,
+39.745526
+]
+},
+"CBQ_MACON_MO": {
+"name": "Macon, Mo.",
+"p": [
+-92.473153,
+39.73718
+]
+},
+"CBQ_BEVIER_MO": {
+"name": "Bevier, Mo.",
+"p": [
+-92.563018,
+39.747112
+]
+},
+"CBQ_CALLAO_MO": {
+"name": "Callao, Mo.",
+"p": [
+-92.632894,
+39.762637
+]
+},
+"CBQ_NEW_CAMBRIA_MO": {
+"name": "New Cambria, Mo.",
+"p": [
+-92.752603,
+39.773408
+]
+},
+"CBQ_BUCKLIN_MO": {
+"name": "Bucklin, Mo.",
+"p": [
+-92.890514,
+39.781849
+]
+},
+"CBQ_ST_CATHERINE_MO": {
+"name": "St. Catherine, Mo.",
+"p": [
+-92.999582,
+39.790427
+]
+},
+"CBQ_BROOKFIELD_MO": {
+"name": "Brookfield, Mo.",
+"p": [
+-93.073743,
+39.785015
+]
+},
+"CBQ_LACLEDE_MO": {
+"name": "Laclede, Mo.",
+"p": [
+-93.165623,
+39.785867
+]
+},
+"CBQ_MEADVILLE_MO": {
+"name": "Meadville, Mo.",
+"p": [
+-93.291935,
+39.786209
+]
+},
+"CBQ_WHEELING_MO": {
+"name": "Wheeling, Mo.",
+"p": [
+-93.384256,
+39.785538
+]
+},
+"CBQ_CHILLICOTHE_MO": {
+"name": "Chillicothe, Mo.",
+"p": [
+-93.55042,
+39.787444
+]
+},
+"CBQ_UTICA_MO": {
+"name": "Utica, Mo.",
+"p": [
+-93.628198,
+39.747095
+]
+},
+"CBQ_MOORESVILLE_MO": {
+"name": "Mooresville, Mo.",
+"p": [
+-93.714188,
+39.7454
+]
+},
+"CBQ_BRECKENRIDGE_MO": {
+"name": "Breckenridge, Mo.",
+"p": [
+-93.802492,
+39.763272
+]
+},
+"CBQ_NETTLETON_MO": {
+"name": "Nettleton, Mo.",
+"p": [
+-93.888692,
+39.759728
+]
+},
+"CBQ_HAMILTON_MO": {
+"name": "Hamilton, Mo.",
+"p": [
+-93.998735,
+39.743276
+]
+},
+"CBQ_KIDDER_MO": {
+"name": "Kidder, Mo.",
+"p": [
+-94.106647,
+39.778861
+]
+},
+"CBQ_CAMERON_MO": {
+"name": "Cameron, Mo.",
+"p": [
+-94.230611,
+39.741646
+]
+},
+"CBQ_CAMERON_JUNCTION_MO": {
+"name": "Cameron Junction, Mo.",
+"p": [
+-94.25029,
+39.739856
+]
+},
+"CBQ_LATHROP_MO": {
+"name": "Lathrop, Mo.",
+"p": [
+-94.331999,
+39.548906
+]
+},
+"CBQ_LIBERTY_MO": {
+"name": "Liberty, Mo.",
+"p": [
+-94.418454,
+39.244059
+]
+},
+"CBQ_NORTH_KANSAS_CITY_MO": {
+"name": "North Kansas City, Mo.",
+"p": [
+-94.56751,
+39.132988
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.586002,
+39.086346
+]
+},
+"CBQ_OSBORN_MO": {
+"name": "Osborn, Mo.",
+"p": [
+-94.354543,
+39.747382
+]
+},
+"CBQ_STEWARTSVILLE_MO": {
+"name": "Stewartsville, Mo.",
+"p": [
+-94.497067,
+39.750214
+]
+},
+"CBQ_HEMPLE_MO": {
+"name": "Hemple, Mo.",
+"p": [
+-94.563418,
+39.725102
+]
+},
+"CBQ_EASTON_MO": {
+"name": "Easton, Mo.",
+"p": [
+-94.635125,
+39.719267
+]
+},
+"CBQ_SAXTON_MO": {
+"name": "Saxton, Mo.",
+"p": [
+-94.766209,
+39.722826
+]
+},
+"ATSF_ST_JOSEPH_MO": {
+"name": "St. Joseph, Mo.",
+"p": [
+-94.8521,
+39.7588
+]
+},
+"WAB_HANNIBAL_MO": {
+"name": "Hannibal, Mo.",
+"p": [
+-91.357646,
+39.714356
+]
+},
+"CBQ_WHITE_BEAR_MO": {
+"name": "White Bear, Mo.",
+"p": [
+-91.447406,
+39.691247
+]
+},
+"CBQ_WITHERS_MILL_MO": {
+"name": "Withers' Mill, Mo.",
+"p": [
+-91.477908,
+39.71131
+]
+},
+"CBQ_NODAWAY_MO": {
+"name": "Nodaway, Mo.",
+"p": [
+-94.945721,
+39.903605
+]
+},
+"CBQ_FORBES_MO": {
+"name": "Forbes, Mo.",
+"p": [
+-95.074555,
+39.900782
+]
+},
+"CBQ_FOREST_CITY_MO": {
+"name": "Forest City, Mo.",
+"p": [
+-95.186174,
+39.974853
+]
+},
+"CBQ_NAPIER_MO": {
+"name": "Napier, Mo.",
+"p": [
+-95.25392,
+40.044354
+]
+},
+"CBQ_FORTESCUE_NE": {
+"name": "Fortescue, Nebr.",
+"p": [
+-95.325016,
+40.048376
+]
+},
+"CBQ_RULO_NE": {
+"name": "Rulo, Nebr.",
+"p": [
+-95.429777,
+40.054229
+]
+},
+"CBQ_PRESTON_NE": {
+"name": "Preston, Nebr.",
+"p": [
+-95.520054,
+40.036437
+]
+},
+"CBQ_FALLS_CITY_NE": {
+"name": "Falls City, Nebr.",
+"p": [
+-95.600763,
+40.049116
+]
+},
+"CBQ_SALEM_NE": {
+"name": "Salem, Nebr.",
+"p": [
+-95.708916,
+40.078815
+]
+},
+"CBQ_DAWSON_NE": {
+"name": "Dawson, Nebr.",
+"p": [
+-95.841273,
+40.128324
+]
+},
+"CBQ_HUMBOLDT_NE": {
+"name": "Humboldt, Nebr.",
+"p": [
+-95.942953,
+40.158726
+]
+},
+"CBQ_TABLE_ROCK_NE": {
+"name": "Table Rock, Nebr.",
+"p": [
+-96.095268,
+40.176298
+]
+},
+"CBQ_PAWNEE_NE": {
+"name": "Pawnee, Nebr.",
+"p": [
+-96.183595,
+40.101535
+]
+},
+"CBQ_BURCHARD_NE": {
+"name": "Burchard, Nebr.",
+"p": [
+-96.373552,
+40.140945
+]
+},
+"CBQ_ARMOUR_NE": {
+"name": "Armour, Nebr.",
+"p": [
+-96.437201,
+40.111491
+]
+},
+"CBQ_LIBERTY_NE": {
+"name": "Liberty, Nebr.",
+"p": [
+-96.495382,
+40.076289
+]
+},
+"CBQ_WYMORE_NE": {
+"name": "Wymore, Nebr.",
+"p": [
+-96.659011,
+40.120489
+]
+},
+"CBQ_ODELL_NE": {
+"name": "Odell, Nebr.",
+"p": [
+-96.81029,
+40.050894
+]
+},
+"CBQ_DILLER_NE": {
+"name": "Diller, Nebr.",
+"p": [
+-96.932967,
+40.109198
+]
+},
+"CBQ_SHEA_NE": {
+"name": "Shea, Nebr.",
+"p": [
+-97.002341,
+40.114167
+]
+},
+"CBQ_ENDICOTT_NE": {
+"name": "Endicott, Nebr.",
+"p": [
+-97.098535,
+40.079263
+]
+},
+"CBQ_REYNOLDS_NE": {
+"name": "Reynolds, Nebr.",
+"p": [
+-97.341264,
+40.058147
+]
+},
+"CBQ_HUBBELL_NE": {
+"name": "Hubbell, Nebr.",
+"p": [
+-97.500427,
+40.004519
+]
+},
+"CBQ_CHESTER_NE": {
+"name": "Chester, Nebr.",
+"p": [
+-97.613651,
+40.007995
+]
+},
+"CBQ_BYRON_NE": {
+"name": "Byron, Nebr.",
+"p": [
+-97.762711,
+40.002216
+]
+},
+"CBQ_HARDY_NE": {
+"name": "Hardy, Nebr.",
+"p": [
+-97.922874,
+40.006263
+]
+},
+"CBQ_SUPERIOR_NE": {
+"name": "Superior, Nebr.",
+"p": [
+-98.069971,
+40.016811
+]
+},
+"CBQ_BOSTWICK_NE": {
+"name": "Bostwick, Nebr.",
+"p": [
+-98.175644,
+40.042449
+]
+},
+"CBQ_GUIDE_ROCK_NE": {
+"name": "Guide Rock, Nebr.",
+"p": [
+-98.3225,
+40.070197
+]
+},
+"CBQ_RED_CLOUD_NE": {
+"name": "Red Cloud, Nebr.",
+"p": [
+-98.525192,
+40.075728
+]
+},
+"CBQ_INAVALE_NE": {
+"name": "Inavale, Nebr.",
+"p": [
+-98.652959,
+40.087577
+]
+},
+"CBQ_RIVERTON_NE": {
+"name": "Riverton, Nebr.",
+"p": [
+-98.74704,
+40.084213
+]
+},
+"CBQ_FRANKLIN_NE": {
+"name": "Franklin, Nebr.",
+"p": [
+-98.95128,
+40.088546
+]
+},
+"CBQ_BLOOMINGTON_NE": {
+"name": "Bloomington, Nebr.",
+"p": [
+-99.051453,
+40.083299
+]
+},
+"CBQ_NAPONEE_NE": {
+"name": "Naponee, Nebr.",
+"p": [
+-99.147892,
+40.075486
+]
+},
+"CBQ_REPUBLICAN_NE": {
+"name": "Republican, Nebr.",
+"p": [
+-99.282256,
+40.070006
+]
+},
+"CBQ_ALMA_NE": {
+"name": "Alma, Nebr.",
+"p": [
+-99.366609,
+40.094901
+]
+},
+"CBQ_ORLEANS_NE": {
+"name": "Orleans, Nebr.",
+"p": [
+-99.461888,
+40.128536
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"NYC_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.184448,
+38.629427
+]
+},
+"IC_EAST_ST_LOUIS_RELAY_DEPOT_IL": {
+"name": "East St. Louis, Ill.",
+"p": [
+-90.164281,
+38.627802
+]
+},
+"CBQ_EAST_ALTON_IL": {
+"name": "East Alton, Ill.",
+"p": [
+-90.109446,
+38.878699
+]
+},
+"CBQ_ALTON_HOSPITAL_IL": {
+"name": "Alton Hospital, Ill.",
+"p": [
+-90.126653,
+38.901439
+]
+},
+"CBQ_BRIGHTON_IL": {
+"name": "Brighton, Ill.",
+"p": [
+-90.136214,
+39.039245
+]
+},
+"CBQ_PIASA_IL": {
+"name": "Piasa, Ill.",
+"p": [
+-90.127367,
+39.110219
+]
+},
+"CBQ_MEDORA_IL": {
+"name": "Medora, Ill.",
+"p": [
+-90.138822,
+39.167189
+]
+},
+"CBQ_KEMPER_IL": {
+"name": "Kemper, Ill.",
+"p": [
+-90.158951,
+39.207798
+]
+},
+"CBQ_ROCKBRIDGE_IL": {
+"name": "Rockbridge, Ill.",
+"p": [
+-90.203086,
+39.270233
+]
+},
+"CBQ_GREENFIELD_IL": {
+"name": "Greenfield, Ill.",
+"p": [
+-90.214957,
+39.342903
+]
+},
+"CBQ_WRIGHTS_IL": {
+"name": "Wrights, Ill.",
+"p": [
+-90.296827,
+39.376326
+]
+},
+"CBQ_WHITEHALL_IL": {
+"name": "Whitehall, Ill.",
+"p": [
+-90.397265,
+39.43834
+]
+},
+"CBQ_WEST_ROODHOUSE_IL": {
+"name": "West Roodhouse, Ill.",
+"p": [
+-90.403125,
+39.481752
+]
+},
+"CBQ_BARROW_IL": {
+"name": "Barrow, Ill.",
+"p": [
+-90.403018,
+39.510196
+]
+},
+"CBQ_ALSEY_IL": {
+"name": "Alsey, Ill.",
+"p": [
+-90.431729,
+39.560446
+]
+},
+"CBQ_WINCHESTER_IL": {
+"name": "Winchester, Ill.",
+"p": [
+-90.460985,
+39.630492
+]
+},
+"CBQ_RIGGSTON_IL": {
+"name": "Riggston, Ill.",
+"p": [
+-90.423262,
+39.695143
+]
+},
+"CBQ_MERRITT_IL": {
+"name": "Merritt, Ill.",
+"p": [
+-90.413199,
+39.722496
+]
+},
+"CBQ_CHAPIN_IL": {
+"name": "Chapin, Ill.",
+"p": [
+-90.402474,
+39.763507
+]
+},
+"CBQ_CONCORD_IL": {
+"name": "Concord, Ill.",
+"p": [
+-90.363331,
+39.811963
+]
+},
+"CBQ_ARENZVILLE_IL": {
+"name": "Arenzville, Ill.",
+"p": [
+-90.376055,
+39.878426
+]
+},
+"CBQ_HAGENER_IL": {
+"name": "Hagener, Ill.",
+"p": [
+-90.399234,
+39.933174
+]
+},
+"CBQ_BEARDSTOWN_IL": {
+"name": "Beardstown, Ill.",
+"p": [
+-90.426215,
+40.017357
+]
+},
+"CBQ_FREDERICK_IL": {
+"name": "Frederick, Ill.",
+"p": [
+-90.431252,
+40.062228
+]
+},
+"CBQ_BROWNING_IL": {
+"name": "Browning, Ill.",
+"p": [
+-90.425643,
+40.116419
+]
+},
+"CBQ_BADER_IL": {
+"name": "Bader, Ill.",
+"p": [
+-90.419777,
+40.166684
+]
+},
+"CBQ_ASTORIA_IL": {
+"name": "Astoria, Ill.",
+"p": [
+-90.440672,
+40.211999
+]
+},
+"CBQ_VERMONT_IL": {
+"name": "Vermont, Ill.",
+"p": [
+-90.423953,
+40.295551
+]
+},
+"CBQ_IPAVA_IL": {
+"name": "Ipava, Ill.",
+"p": [
+-90.324166,
+40.350053
+]
+},
+"CBQ_LEWISTOWN_IL": {
+"name": "Lewistown, Ill.",
+"p": [
+-90.154062,
+40.392265
+]
+},
+"CBQ_BRYANT_IL": {
+"name": "Bryant, Ill.",
+"p": [
+-90.107769,
+40.460579
+]
+},
+"CBQ_ST_DAVID_IL": {
+"name": "St. David, Ill.",
+"p": [
+-90.047949,
+40.491977
+]
+},
+"CBQ_CANTON_IL": {
+"name": "Canton, Ill.",
+"p": [
+-90.028703,
+40.558181
+]
+},
+"CBQ_NORRIS_IL": {
+"name": "Norris, Ill.",
+"p": [
+-90.028057,
+40.618775
+]
+},
+"CBQ_FARMINGTON_IL": {
+"name": "Farmington, Ill.",
+"p": [
+-90.011955,
+40.698866
+]
+},
+"CBQ_YATES_CITY_IL": {
+"name": "Yates City, Ill.",
+"p": [
+-90.015006,
+40.777532
+]
+},
+"CBQ_DOUGLAS_IL": {
+"name": "Douglas, Ill.",
+"p": [
+-90.089522,
+40.785593
+]
+},
+"CBQ_MAQUON_IL": {
+"name": "Maquon, Ill.",
+"p": [
+-90.159407,
+40.800724
+]
+},
+"CBQ_GILSON_IL": {
+"name": "Gilson, Ill.",
+"p": [
+-90.203909,
+40.862549
+]
+},
+"CBQ_KNOXVILLE_IL": {
+"name": "Knoxville, Ill.",
+"p": [
+-90.285017,
+40.91131
+]
+},
+"CBQ_HENDERSON_IL": {
+"name": "Henderson, Ill.",
+"p": [
+-90.359192,
+41.028751
+]
+},
+"CBQ_RIO_IL": {
+"name": "Rio, Ill.",
+"p": [
+-90.396852,
+41.10902
+]
+},
+"CBQ_ALPHA_IL": {
+"name": "Alpha, Ill.",
+"p": [
+-90.380757,
+41.189706
+]
+},
+"CBQ_OPHIEM_IL": {
+"name": "Ophiem, Ill.",
+"p": [
+-90.384617,
+41.245896
+]
+},
+"CBQ_LYNN_IL": {
+"name": "Lynn, Ill.",
+"p": [
+-90.35965,
+41.300914
+]
+},
+"CBQ_ORION_IL": {
+"name": "Orion, Ill.",
+"p": [
+-90.383764,
+41.355551
+]
+},
+"CBQ_WARNER_IL": {
+"name": "Warner, Ill.",
+"p": [
+-90.375893,
+41.41004
+]
+},
+"CBQ_COLONA_IL": {
+"name": "Colona, Ill.",
+"p": [
+-90.351771,
+41.479201
+]
+},
+"CBQ_BARSTOW_IL": {
+"name": "Barstow, Ill.",
+"p": [
+-90.355085,
+41.516898
+]
+},
+"CBQ_EAST_MOLINE_IL": {
+"name": "East Moline, Ill.",
+"p": [
+-90.455454,
+41.515804
+]
+},
+"CBQ_MOLINE_IL": {
+"name": "Moline, Ill.",
+"p": [
+-90.515532,
+41.507611
+]
+},
+"CBQ_ROCK_ISLAND_IL": {
+"name": "Rock Island, Ill.",
+"p": [
+-90.574762,
+41.5123
+]
+},
+"MILW_DAVENPORT_IA": {
+"name": "Davenport, Iowa",
+"p": [
+-90.568051,
+41.520907
+]
+},
+"CBQ_PLEASANT_VALLEY_IA": {
+"name": "Pleasant Valley, Iowa",
+"p": [
+-90.424057,
+41.56843
+]
+},
+"MILW_LE_CLAIRE_IA": {
+"name": "Le Claire, Iowa",
+"p": [
+-90.343061,
+41.598874
+]
+},
+"MILW_PRINCETON_IA": {
+"name": "Princeton, Iowa",
+"p": [
+-90.340811,
+41.674889
+]
+},
+"MILW_CAMANCHE_IA": {
+"name": "Camanche, Iowa",
+"p": [
+-90.253971,
+41.785052
+]
+},
+"MILW_CLINTON_IA": {
+"name": "Clinton, Iowa",
+"p": [
+-90.188028,
+41.836374
+]
+},
+"CBQ_FULTON_IL": {
+"name": "Fulton, Ill.",
+"p": [
+-90.168192,
+41.86383
+]
+},
+"CBQ_THOMSON_IL": {
+"name": "Thomson, Ill.",
+"p": [
+-90.102235,
+41.959736
+]
+},
+"CBQ_SPANISH_LAKE_MO": {
+"name": "Spanish Lake, Mo.",
+"p": [
+-90.206119,
+38.786916
+]
+},
+"CBQ_FT_BELLEFONTAINE_MO": {
+"name": "Ft. Bellefontaine, Mo.",
+"p": [
+-90.233007,
+38.822118
+]
+},
+"CBQ_WEST_ALTON_MO": {
+"name": "West Alton, Mo.",
+"p": [
+-90.231813,
+38.850697
+]
+},
+"CBQ_MACHENS_MO": {
+"name": "Machens, Mo.",
+"p": [
+-90.322803,
+38.90556
+]
+},
+"CBQ_ORCHARD_FARM_IL": {
+"name": "Orchard Farm, Ill.",
+"p": [
+-90.451814,
+38.878071
+]
+},
+"CBQ_PERUQUE_IL": {
+"name": "Peruque, Ill.",
+"p": [
+-90.613727,
+38.866908
+]
+},
+"CBQ_FIRMA_MO": {
+"name": "Firma, Mo.",
+"p": [
+-90.683682,
+38.892184
+]
+},
+"CBQ_OLD_MONROE_MO": {
+"name": "Old Monroe, Mo.",
+"p": [
+-90.747048,
+38.937816
+]
+},
+"CBQ_WINFIELD_MO": {
+"name": "Winfield, Mo.",
+"p": [
+-90.738037,
+38.99668
+]
+},
+"CBQ_FOLEY_MO": {
+"name": "Foley, Mo.",
+"p": [
+-90.742338,
+39.055524
+]
+},
+"CBQ_ELSBERRY_MO": {
+"name": "Elsberry, Mo.",
+"p": [
+-90.780733,
+39.167459
+]
+},
+"CBQ_ANNADA_MO": {
+"name": "Annada, Mo.",
+"p": [
+-90.826704,
+39.261594
+]
+},
+"CBQ_CLARKSVILLE_MO": {
+"name": "Clarksville, Mo.",
+"p": [
+-90.904668,
+39.37186
+]
+},
+"CBQ_LOUISIANA_MO": {
+"name": "Louisiana, Mo.",
+"p": [
+-91.045763,
+39.451139
+]
+},
+"CBQ_READING_MO": {
+"name": "Reading, Mo.",
+"p": [
+-91.134334,
+39.497596
+]
+},
+"CBQ_ASHBURN_MO": {
+"name": "Ashburn, Mo.",
+"p": [
+-91.16928,
+39.545557
+]
+},
+"CBQ_BUSCH_MO": {
+"name": "Busch, Mo.",
+"p": [
+-91.195407,
+39.583859
+]
+},
+"CBQ_CLEMENS_MO": {
+"name": "Clemens, Mo.",
+"p": [
+-91.241576,
+39.625296
+]
+},
+"CBQ_SAVERTON_MO": {
+"name": "Saverton, Mo.",
+"p": [
+-91.266591,
+39.646005
+]
+},
+"CBQ_MARK_IL": {
+"name": "Mark, Ill.",
+"p": [
+-91.458746,
+39.892094
+]
+},
+"CBQ_LA_GRANGE_MO": {
+"name": "La Grange, Mo.",
+"p": [
+-91.495826,
+40.030354
+]
+},
+"CBQ_CANTON_MO": {
+"name": "Canton, Mo.",
+"p": [
+-91.513327,
+40.118663
+]
+},
+"CBQ_GREGORY_MO": {
+"name": "Gregory, Mo.",
+"p": [
+-91.496688,
+40.279449
+]
+},
+"CBQ_ALEXANDRIA_MO": {
+"name": "Alexandria, Mo.",
+"p": [
+-91.45964,
+40.361428
+]
+},
+"TPW_KEOKUK_IOWA": {
+"name": "Keokuk, Iowa",
+"p": [
+-91.378655,
+40.391888
+]
+},
+"CBQ_MONTROSE_IA": {
+"name": "Montrose, Iowa",
+"p": [
+-91.41449,
+40.533249
+]
+},
+"CBQ_VIELE_IA": {
+"name": "Viele, Iowa",
+"p": [
+-91.432023,
+40.613626
+]
+},
+"CBQ_FORT_MADISON_IA": {
+"name": "Fort Madison, Iowa",
+"p": [
+-91.315331,
+40.62952
+]
+},
+"CBQ_WEVER_IA": {
+"name": "Wever, Iowa",
+"p": [
+-91.227729,
+40.712536
+]
+},
+"CBQ_ADAIR_IL": {
+"name": "Adair, Ill.",
+"p": [
+-90.495897,
+40.423249
+]
+},
+"CBQ_TABLE_GROVE_IL": {
+"name": "Table Grove, Ill.",
+"p": [
+-90.428361,
+40.370964
+]
+},
+"CBQ_RAY_IL": {
+"name": "Ray, Ill.",
+"p": [
+-90.467757,
+40.207059
+]
+},
+"CBQ_RUSHVILLE_IL": {
+"name": "Rushville, Ill.",
+"p": [
+-90.569703,
+40.125621
+]
+},
+"CBQ_CARMAN_IL": {
+"name": "Carman, Ill.",
+"p": [
+-91.060846,
+40.737496
+]
+},
+"CBQ_LOMAX_IL": {
+"name": "Lomax, Ill.",
+"p": [
+-91.06908,
+40.682392
+]
+},
+"CBQ_DALLAS_CITY_IL": {
+"name": "Dallas City, Ill.",
+"p": [
+-91.164474,
+40.635049
+]
+},
+"CBQ_COLUSA_IL": {
+"name": "Colusa, Ill.",
+"p": [
+-91.166922,
+40.563546
+]
+},
+"CBQ_ADRIAN_IL": {
+"name": "Adrian, Ill.",
+"p": [
+-91.167388,
+40.520079
+]
+},
+"CBQ_FERRIS_IL": {
+"name": "Ferris, Ill.",
+"p": [
+-91.164609,
+40.462748
+]
+},
+"CBQ_CARTHAGE_IL": {
+"name": "Carthage, Ill.",
+"p": [
+-91.148551,
+40.408621
+]
+},
+"CBQ_BASCO_IL": {
+"name": "Basco, Ill.",
+"p": [
+-91.195532,
+40.322224
+]
+},
+"CBQ_WEST_POINT_IL": {
+"name": "West Point, Ill.",
+"p": [
+-91.183401,
+40.251002
+]
+},
+"CBQ_STILLWELL_IL": {
+"name": "Stillwell, Ill.",
+"p": [
+-91.183566,
+40.221798
+]
+},
+"CBQ_LORAINE_IL": {
+"name": "Loraine, Ill.",
+"p": [
+-91.215829,
+40.158691
+]
+},
+"CBQ_MENDON_IL": {
+"name": "Mendon, Ill.",
+"p": [
+-91.284615,
+40.091239
+]
+},
+"CBQ_URSA_IL": {
+"name": "Ursa, Ill.",
+"p": [
+-91.372997,
+40.07278
+]
+},
+"CBQ_ROCK_CREEK_IL": {
+"name": "Rock Creek, Ill.",
+"p": [
+-91.398035,
+40.037894
+]
+},
+"CBQ_MARBLEHEAD_IL": {
+"name": "Marblehead, Ill.",
+"p": [
+-91.373094,
+39.841691
+]
+},
+"CBQ_FALL_CREEK_IL": {
+"name": "Fall Creek, Ill.",
+"p": [
+-91.296419,
+39.774939
+]
+},
+"CBQ_HULLS_IL": {
+"name": "Hulls, Ill.",
+"p": [
+-91.202612,
+39.70253
+]
+},
+"CBQ_NEW_CANTON_IL": {
+"name": "New Canton, Ill.",
+"p": [
+-91.093242,
+39.618393
+]
+},
+"CBQ_ROCKPORT_IL": {
+"name": "Rockport, Ill.",
+"p": [
+-91.002727,
+39.52477
+]
+},
+"CBQ_PARKVILLE_MO": {
+"name": "Parkville, Mo.",
+"p": [
+-94.683558,
+39.188548
+]
+},
+"CBQ_WALDRON_MO": {
+"name": "Waldron, Mo.",
+"p": [
+-94.796351,
+39.225046
+]
+},
+"CBQ_FARLEY_MO": {
+"name": "Farley, Mo.",
+"p": [
+-94.830424,
+39.276447
+]
+},
+"CBQ_EAST_LEAVENWORTH_MO": {
+"name": "East Leavenworth, Mo.",
+"p": [
+-94.858337,
+39.329872
+]
+},
+"CBQ_BEVERLY_MO": {
+"name": "Beverly, Mo.",
+"p": [
+-94.869493,
+39.358835
+]
+},
+"CBQ_WESTON_MO": {
+"name": "Weston, Mo.",
+"p": [
+-94.904203,
+39.409356
+]
+},
+"CBQ_IATAN_MO": {
+"name": "Iatan, Mo.",
+"p": [
+-94.982897,
+39.472998
+]
+},
+"CBQ_BEAN_LAKE_MO": {
+"name": "Bean Lake, Mo.",
+"p": [
+-95.003241,
+39.497805
+]
+},
+"CBQ_ARMOUR_MO": {
+"name": "Armour, Mo.",
+"p": [
+-95.060783,
+39.553583
+]
+},
+"CBQ_RUSHVILLE_MO": {
+"name": "Rushville, Mo.",
+"p": [
+-95.042336,
+39.566356
+]
+},
+"CBQ_HALLS_MO": {
+"name": "Halls, Mo.",
+"p": [
+-94.983304,
+39.62736
+]
+},
+"CBQ_SOUTH_ST_JOSEPH_MO": {
+"name": "South St. Joseph, Mo.",
+"p": [
+-94.871395,
+39.716034
+]
+},
+"CBQ_AMAZONIA_MO": {
+"name": "Amazonia, Mo.",
+"p": [
+-94.882669,
+39.876026
+]
+},
+"CBQ_BIGELOW_MO": {
+"name": "Bigelow, Mo.",
+"p": [
+-95.287806,
+40.108506
+]
+},
+"CBQ_CRAIG_MO": {
+"name": "Craig, Mo.",
+"p": [
+-95.384466,
+40.198669
+]
+},
+"CBQ_CORNING_MO": {
+"name": "Corning, Mo.",
+"p": [
+-95.455232,
+40.248292
+]
+},
+"CBQ_NISHNABOTNA_MO": {
+"name": "Nishnabotna, Mo.",
+"p": [
+-95.518663,
+40.304261
+]
+},
+"CBQ_LANGDON_MO": {
+"name": "Langdon, Mo.",
+"p": [
+-95.583443,
+40.361483
+]
+},
+"CBQ_PHELPS_MO": {
+"name": "Phelps, Mo.",
+"p": [
+-95.60311,
+40.418288
+]
+},
+"CBQ_WATSON_MO": {
+"name": "Watson, Mo.",
+"p": [
+-95.626828,
+40.491436
+]
+},
+"CBQ_HAMBURG_IA": {
+"name": "Hamburg, Iowa",
+"p": [
+-95.653737,
+40.603555
+]
+},
+"CBQ_PAYNE_IA": {
+"name": "Payne, Iowa",
+"p": [
+-95.758679,
+40.667731
+]
+},
+"CBQ_PERCIVAL_IA": {
+"name": "Percival, Iowa",
+"p": [
+-95.809794,
+40.744151
+]
+},
+"CBQ_MCPAUL_IA": {
+"name": "McPaul, Iowa",
+"p": [
+-95.804001,
+40.816065
+]
+},
+"CBQ_BARTLETT_IA": {
+"name": "Bartlett, Iowa",
+"p": [
+-95.794625,
+40.88762
+]
+},
+"ATSF_ATCHISON_U_D_KS": {
+"name": "Atchison, Kan.",
+"p": [
+-95.12144,
+39.560249
+]
+},
+"CBQ_NEBRASKA_CITY_NE": {
+"name": "Nebraska City, Nebr.",
+"p": [
+-95.860307,
+40.66846
+]
+},
+"CBQ_KENT_IA": {
+"name": "Kent, Iowa",
+"p": [
+-94.457454,
+40.956111
+]
+},
+"CBQ_LENOX_IA": {
+"name": "Lenox, Iowa",
+"p": [
+-94.558138,
+40.880456
+]
+},
+"CBQ_MERLE_IA": {
+"name": "Merle, Iowa",
+"p": [
+-94.598652,
+40.77572
+]
+},
+"CBQ_CONWAY_IA": {
+"name": "Conway, Iowa",
+"p": [
+-94.620967,
+40.7524
+]
+},
+"CBQ_BEDFORD_IA": {
+"name": "Bedford, Iowa",
+"p": [
+-94.716687,
+40.664484
+]
+},
+"CBQ_HOPKINS_MO": {
+"name": "Hopkins, Mo.",
+"p": [
+-94.823351,
+40.546224
+]
+},
+"CBQ_PICKERING_MO": {
+"name": "Pickering, Mo.",
+"p": [
+-94.838502,
+40.446665
+]
+},
+"CBQ_MARYVILLE_MO": {
+"name": "Maryville, Mo.",
+"p": [
+-94.855486,
+40.347426
+]
+},
+"CBQ_BARNARD_MO": {
+"name": "Barnard, Mo.",
+"p": [
+-94.821729,
+40.171777
+]
+},
+"CBQ_BOLCKOW_MO": {
+"name": "Bolckow, Mo.",
+"p": [
+-94.822918,
+40.102125
+]
+},
+"CBQ_ROSENDALE_MO": {
+"name": "Rosendale, Mo.",
+"p": [
+-94.821162,
+40.044363
+]
+},
+"CBQ_SAVANNAH_MO": {
+"name": "Savannah, Mo.",
+"p": [
+-94.847456,
+39.935609
+]
+},
+"CBQ_ST_JOSEPH_FRANCIS_STREET_MO": {
+"name": "St. Joseph (Francis Street), Mo.",
+"p": [
+-94.86017,
+39.766944
+]
+},
+"CBQ_MOUND_CITY_MO": {
+"name": "Mound City, Mo.",
+"p": [
+-95.238445,
+40.126826
+]
+},
+"CBQ_MAITLAND_MO": {
+"name": "Maitland, Mo.",
+"p": [
+-95.077344,
+40.196451
+]
+},
+"CBQ_SKIDMORE_MO": {
+"name": "Skidmore, Mo.",
+"p": [
+-95.081478,
+40.293495
+]
+},
+"CBQ_QUITMAN_MO": {
+"name": "Quitman, Mo.",
+"p": [
+-95.07621,
+40.364198
+]
+},
+"CBQ_BURLINGTON_JUNCTION_MO": {
+"name": "Burlington Junction, Mo.",
+"p": [
+-95.070526,
+40.445982
+]
+},
+"CBQ_CLEARMONT_MO": {
+"name": "Clearmont, Mo.",
+"p": [
+-95.030542,
+40.522096
+]
+},
+"CBQ_SHAMBAUGH_IA": {
+"name": "Shambaugh, Iowa",
+"p": [
+-95.037204,
+40.673943
+]
+},
+"CBQ_CLARINDA_IA": {
+"name": "Clarinda, Iowa",
+"p": [
+-95.032687,
+40.745082
+]
+},
+"CBQ_HEPBURN_IA": {
+"name": "Hepburn, Iowa",
+"p": [
+-95.012718,
+40.838
+]
+},
+"CBQ_FAIRFAX_MO": {
+"name": "Fairfax, Mo.",
+"p": [
+-95.395591,
+40.338051
+]
+},
+"CBQ_TARKIO_MO": {
+"name": "Tarkio, Mo.",
+"p": [
+-95.374546,
+40.438841
+]
+},
+"CBQ_WESTBORO_MO": {
+"name": "Westboro, Mo.",
+"p": [
+-95.321751,
+40.531484
+]
+},
+"CBQ_NORTHBORO_IA": {
+"name": "Northboro, Iowa",
+"p": [
+-95.295759,
+40.600286
+]
+},
+"CBQ_COIN_IA": {
+"name": "Coin, Iowa",
+"p": [
+-95.229053,
+40.665562
+]
+},
+"CBQ_PAGE_CENTRE_IA": {
+"name": "Page Centre, Iowa",
+"p": [
+-95.133739,
+40.711373
+]
+},
+"CBQ_DERBY_IA": {
+"name": "Derby, Iowa",
+"p": [
+-93.445758,
+40.930622
+]
+},
+"CBQ_HUMESTON_IA": {
+"name": "Humeston, Iowa",
+"p": [
+-93.507709,
+40.84633
+]
+},
+"CBQ_GARDEN_GROVE_IA": {
+"name": "Garden Grove, Iowa",
+"p": [
+-93.579661,
+40.826098
+]
+},
+"CBQ_LEON_IA": {
+"name": "Leon, Iowa",
+"p": [
+-93.752498,
+40.738726
+]
+},
+"CBQ_DAVIS_CITY_IA": {
+"name": "Davis City, Iowa",
+"p": [
+-93.797708,
+40.652873
+]
+},
+"CBQ_GILES_IA": {
+"name": "Giles, Iowa",
+"p": [
+-93.870248,
+40.622278
+]
+},
+"CBQ_ANDOVER_MO": {
+"name": "Andover, Mo.",
+"p": [
+-93.895024,
+40.578807
+]
+},
+"CBQ_BLYTHEDALE_MO": {
+"name": "Blythedale, Mo.",
+"p": [
+-93.918957,
+40.492743
+]
+},
+"CBQ_RIDGEWAY_MO": {
+"name": "Ridgeway, Mo.",
+"p": [
+-93.933544,
+40.397396
+]
+},
+"CBQ_BETHANY_MO": {
+"name": "Bethany, Mo.",
+"p": [
+-94.028229,
+40.267174
+]
+},
+"CBQ_NEW_HAMPTON_MO": {
+"name": "New Hampton, Mo.",
+"p": [
+-94.152494,
+40.259197
+]
+},
+"CBQ_ALBANY_MO": {
+"name": "Albany, Mo.",
+"p": [
+-94.302653,
+40.250653
+]
+},
+"CBQ_ALBANY_JUNCTION_MO": {
+"name": "Albany Junction, Mo.",
+"p": [
+-94.334245,
+40.244814
+]
+},
+"CBQ_DARLINGTON_MO": {
+"name": "Darlington, Mo.",
+"p": [
+-94.366841,
+40.230082
+]
+},
+"CBQ_FORD_CITY_MO": {
+"name": "Ford City, Mo.",
+"p": [
+-94.447895,
+40.133847
+]
+},
+"CBQ_KING_CITY_MO": {
+"name": "King City, Mo.",
+"p": [
+-94.510978,
+40.085188
+]
+},
+"CBQ_UNION_STAR_MO": {
+"name": "Union Star, Mo.",
+"p": [
+-94.573207,
+40.00311
+]
+},
+"CBQ_COSBY_MO": {
+"name": "Cosby, Mo.",
+"p": [
+-94.66453,
+39.880559
+]
+},
+"CBQ_LAMONI_IA": {
+"name": "Lamoni, Iowa",
+"p": [
+-93.938613,
+40.624447
+]
+},
+"CBQ_KELLERTON_IA": {
+"name": "Kellerton, Iowa",
+"p": [
+-94.046035,
+40.710618
+]
+},
+"CBQ_MOUNT_AYR_IA": {
+"name": "Mount Ayr, Iowa",
+"p": [
+-94.234885,
+40.717669
+]
+},
+"CBQ_GRANT_CITY_MO": {
+"name": "Grant City, Mo.",
+"p": [
+-94.411889,
+40.488031
+]
+},
+"CBQ_WORTH_MO": {
+"name": "Worth, Mo.",
+"p": [
+-94.439682,
+40.389746
+]
+},
+"CBQ_GENTRY_MO": {
+"name": "Gentry, Mo.",
+"p": [
+-94.413114,
+40.316212
+]
+},
+"CBQ_ELK_CREEK_NE": {
+"name": "Elk Creek, Nebr.",
+"p": [
+-96.130242,
+40.285757
+]
+},
+"CBQ_TECUMSEH_NE": {
+"name": "Tecumseh, Nebr.",
+"p": [
+-96.196176,
+40.365377
+]
+},
+"CBQ_SMARTVILLE_NE": {
+"name": "Smartville, Nebr.",
+"p": [
+-96.284049,
+40.419384
+]
+},
+"CBQ_STERLING_NE": {
+"name": "Sterling, Nebr.",
+"p": [
+-96.385022,
+40.459304
+]
+},
+"CBQ_ADAMS_NE": {
+"name": "Adams, Nebr.",
+"p": [
+-96.508278,
+40.460945
+]
+},
+"CBQ_FIRTH_NE": {
+"name": "Firth, Nebr.",
+"p": [
+-96.607785,
+40.531629
+]
+},
+"CBQ_HICKMAN_NE": {
+"name": "Hickman, Nebr.",
+"p": [
+-96.632255,
+40.617749
+]
+},
+"CBQ_ROCA_NE": {
+"name": "Roca, Nebr.",
+"p": [
+-96.663124,
+40.653566
+]
+},
+"CBQ_EMERALD_NE": {
+"name": "Emerald, Nebr.",
+"p": [
+-96.845861,
+40.81795
+]
+},
+"CBQ_PLEASANT_DALE_NE": {
+"name": "Pleasant Dale, Nebr.",
+"p": [
+-96.941892,
+40.779326
+]
+},
+"CBQ_MILFORD_NE": {
+"name": "Milford, Nebr.",
+"p": [
+-97.049253,
+40.775273
+]
+},
+"CBQ_RUBY_NE": {
+"name": "Ruby, Nebr.",
+"p": [
+-97.076596,
+40.832566
+]
+},
+"CBQ_SEWARD_NE": {
+"name": "Seward, Nebr.",
+"p": [
+-97.098994,
+40.903975
+]
+},
+"CBQ_TAMORA_NE": {
+"name": "Tamora, Nebr.",
+"p": [
+-97.211637,
+40.894404
+]
+},
+"CBQ_UTICA_NE": {
+"name": "Utica, Nebr.",
+"p": [
+-97.332845,
+40.894484
+]
+},
+"CBQ_WACO_NE": {
+"name": "Waco, Nebr.",
+"p": [
+-97.474238,
+40.894438
+]
+},
+"CBQ_YORK_NE": {
+"name": "York, Nebr.",
+"p": [
+-97.598373,
+40.867914
+]
+},
+"CBQ_BRADSHAW_NE": {
+"name": "Bradshaw, Nebr.",
+"p": [
+-97.749341,
+40.881688
+]
+},
+"CBQ_HAMPTON_NE": {
+"name": "Hampton, Nebr.",
+"p": [
+-97.889792,
+40.877238
+]
+},
+"CBQ_AURORA_NE": {
+"name": "Aurora, Nebr.",
+"p": [
+-98.008406,
+40.862339
+]
+},
+"CBQ_MURPHY_NE": {
+"name": "Murphy, Nebr.",
+"p": [
+-98.114302,
+40.879295
+]
+},
+"CBQ_PHILLIPS_NE": {
+"name": "Phillips, Nebr.",
+"p": [
+-98.220228,
+40.893942
+]
+},
+"CBQ_GRAND_ISLAND_NE": {
+"name": "Grand Island, Nebr.",
+"p": [
+-98.334399,
+40.928606
+]
+},
+"CBQ_OVINA_NE": {
+"name": "Ovina, Nebr.",
+"p": [
+-98.447738,
+40.967693
+]
+},
+"CBQ_ABBOTT_NE": {
+"name": "Abbott, Nebr.",
+"p": [
+-98.482506,
+40.975354
+]
+},
+"CBQ_CAIRO_NE": {
+"name": "Cairo, Nebr.",
+"p": [
+-98.607795,
+41.002535
+]
+},
+"CBQ_ST_MICHAEL_NE": {
+"name": "St. Michael, Nebr.",
+"p": [
+-98.737555,
+41.02454
+]
+},
+"CBQ_RAVENNA_NE": {
+"name": "Ravenna, Nebr.",
+"p": [
+-98.911892,
+41.023274
+]
+},
+"CBQ_SWEETWATER_NE": {
+"name": "Sweetwater, Nebr.",
+"p": [
+-99.003325,
+41.042584
+]
+},
+"CBQ_HAZARD_NE": {
+"name": "Hazard, Nebr.",
+"p": [
+-99.077709,
+41.088431
+]
+},
+"CBQ_LITCHFIELD_NE": {
+"name": "Litchfield, Nebr.",
+"p": [
+-99.148432,
+41.151035
+]
+},
+"CBQ_MASON_NE": {
+"name": "Mason, Nebr.",
+"p": [
+-99.304398,
+41.225784
+]
+},
+"CBQ_ANSLEY_NE": {
+"name": "Ansley, Nebr.",
+"p": [
+-99.383729,
+41.287136
+]
+},
+"CBQ_BERWYN_NE": {
+"name": "Berwyn, Nebr.",
+"p": [
+-99.507874,
+41.350794
+]
+},
+"CBQ_BROKEN_BOW_NE": {
+"name": "Broken Bow, Nebr.",
+"p": [
+-99.638823,
+41.40544
+]
+},
+"CBQ_MERNA_NE": {
+"name": "Merna, Nebr.",
+"p": [
+-99.759882,
+41.487353
+]
+},
+"CBQ_ANSELMO_NE": {
+"name": "Anselmo, Nebr.",
+"p": [
+-99.868293,
+41.620933
+]
+},
+"CBQ_DUNNING_NE": {
+"name": "Dunning, Nebr.",
+"p": [
+-100.114567,
+41.830271
+]
+},
+"CBQ_HALSEY_NE": {
+"name": "Halsey, Nebr.",
+"p": [
+-100.258579,
+41.899914
+]
+},
+"CBQ_THEDFORD_NE": {
+"name": "Thedford, Nebr.",
+"p": [
+-100.575316,
+41.976416
+]
+},
+"CBQ_SENECA_NE": {
+"name": "Seneca, Nebr.",
+"p": [
+-100.830842,
+42.043363
+]
+},
+"CBQ_MULLEN_NE": {
+"name": "Mullen, Nebr.",
+"p": [
+-101.04198,
+42.042322
+]
+},
+"CBQ_HECLA_NE": {
+"name": "Hecla, Nebr.",
+"p": [
+-101.233585,
+42.039687
+]
+},
+"CBQ_WHITMAN_NE": {
+"name": "Whitman, Nebr.",
+"p": [
+-101.519104,
+42.041175
+]
+},
+"CBQ_HYANNIS_NE": {
+"name": "Hyannis, Nebr.",
+"p": [
+-101.761683,
+42.001331
+]
+},
+"CBQ_ASHBY_NE": {
+"name": "Ashby, Nebr.",
+"p": [
+-101.931817,
+42.02236
+]
+},
+"CBQ_BINGHAM_NE": {
+"name": "Bingham, Nebr.",
+"p": [
+-102.083188,
+42.019449
+]
+},
+"CBQ_ELLSWORTH_NE": {
+"name": "Ellsworth, Nebr.",
+"p": [
+-102.268317,
+42.053001
+]
+},
+"CBQ_LAKESIDE_NE": {
+"name": "Lakeside, Nebr.",
+"p": [
+-102.416926,
+42.055223
+]
+},
+"CBQ_ANTIOCH_NE": {
+"name": "Antioch, Nebr.",
+"p": [
+-102.569484,
+42.069252
+]
+},
+"CBQ_ALLIANCE_NE": {
+"name": "Alliance, Nebr.",
+"p": [
+-102.872102,
+42.094422
+]
+},
+"CBQ_HEMINGFORD_NE": {
+"name": "Hemingford, Nebr.",
+"p": [
+-103.071012,
+42.322781
+]
+},
+"CBQ_MARSLAND_NE": {
+"name": "Marsland, Nebr.",
+"p": [
+-103.298808,
+42.440579
+]
+},
+"CBQ_BELMONT_NE": {
+"name": "Belmont, Nebr.",
+"p": [
+-103.355477,
+42.54082
+]
+},
+"CBQ_CRAWFORD_NE": {
+"name": "Crawford, Nebr.",
+"p": [
+-103.408321,
+42.685147
+]
+},
+"CBQ_ORELLA_NE": {
+"name": "Orella, Nebr.",
+"p": [
+-103.578207,
+42.889837
+]
+},
+"CBQ_ARDMORE_SD": {
+"name": "Ardmore, S. Dak.",
+"p": [
+-103.658161,
+43.014757
+]
+},
+"CBQ_RUMFORD_SD": {
+"name": "Rumford, S. Dak.",
+"p": [
+-103.704538,
+43.132469
+]
+},
+"CBQ_PROVO_SD": {
+"name": "Provo, S. Dak.",
+"p": [
+-103.837607,
+43.19292
+]
+},
+"CBQ_EDGEMONT_SD": {
+"name": "Edgemont, S. Dak.",
+"p": [
+-103.822925,
+43.300197
+]
+},
+"CBQ_DEWEY_SD": {
+"name": "Dewey, S. Dak.",
+"p": [
+-104.042073,
+43.532284
+]
+},
+"CBQ_NEWCASTLE_WY": {
+"name": "Newcastle, Wyo.",
+"p": [
+-104.206091,
+43.85395
+]
+},
+"CBQ_OSAGE_WY": {
+"name": "Osage, Wyo.",
+"p": [
+-104.416452,
+43.972939
+]
+},
+"CBQ_UPTON_WY": {
+"name": "Upton, Wyo.",
+"p": [
+-104.630165,
+44.097741
+]
+},
+"CBQ_MOORCROFT_WY": {
+"name": "Moorcroft, Wyo.",
+"p": [
+-104.951237,
+44.261316
+]
+},
+"CBQ_GILLETTE_WY": {
+"name": "Gillette, Wyo.",
+"p": [
+-105.502081,
+44.294531
+]
+},
+"CBQ_ARVADA_WY": {
+"name": "Arvada, Wyo.",
+"p": [
+-106.126773,
+44.651005
+]
+},
+"CBQ_CLEARMONT_WY": {
+"name": "Clearmont, Wyo.",
+"p": [
+-106.381289,
+44.639902
+]
+},
+"CBQ_ARNO_WY": {
+"name": "Arno, Wyo.",
+"p": [
+-106.763246,
+44.800911
+]
+},
+"CBQ_SHERIDAN_WY": {
+"name": "Sheridan, Wyo.",
+"p": [
+-106.951305,
+44.800693
+]
+},
+"CBQ_KLEENBURN_WY": {
+"name": "Kleenburn, Wyo.",
+"p": [
+-107.018664,
+44.902258
+]
+},
+"CBQ_RANCHESTER_WY": {
+"name": "Ranchester, Wyo.",
+"p": [
+-107.163625,
+44.910286
+]
+},
+"CBQ_PARKMAN_WY": {
+"name": "Parkman, Wyo.",
+"p": [
+-107.330193,
+44.953727
+]
+},
+"CBQ_LODGE_GRASS_MT": {
+"name": "Lodge Grass, Mont.",
+"p": [
+-107.362288,
+45.312421
+]
+},
+"CBQ_CROW_AGENCY_MT": {
+"name": "Crow Agency, Mont.",
+"p": [
+-107.463911,
+45.601582
+]
+},
+"CBQ_HARDIN_MT": {
+"name": "Hardin, Mont.",
+"p": [
+-107.607905,
+45.728791
+]
+},
+"CBQ_BALLANTINE_MT": {
+"name": "Ballantine, Mont.",
+"p": [
+-108.130267,
+45.950437
+]
+},
+"NP_HUNTLEY_MT": {
+"name": "Huntley, Mont.",
+"p": [
+-108.299706,
+45.897784
+]
+},
+"GN_BILLINGS_MT": {
+"name": "Billings, Mont.",
+"p": [
+-108.500764,
+45.782728
+]
+},
+"CBQ_BRIDGEPORT_NE": {
+"name": "Bridgeport, Nebr.",
+"p": [
+-103.101594,
+41.664864
+]
+},
+"CBQ_NORTHPORT_NE": {
+"name": "Northport, Nebr.",
+"p": [
+-103.124075,
+41.696886
+]
+},
+"CBQ_BAYARD_NE": {
+"name": "Bayard, Nebr.",
+"p": [
+-103.324942,
+41.75192
+]
+},
+"CBQ_MINATARE_NE": {
+"name": "Minatare, Nebr.",
+"p": [
+-103.504681,
+41.808018
+]
+},
+"CBQ_SCOTTSBLUFF_NE": {
+"name": "Scottsbluff, Nebr.",
+"p": [
+-103.669547,
+41.864636
+]
+},
+"CBQ_MITCHELL_NE": {
+"name": "Mitchell, Nebr.",
+"p": [
+-103.808926,
+41.9384
+]
+},
+"CBQ_MORRILL_NE": {
+"name": "Morrill, Nebr.",
+"p": [
+-103.92608,
+41.961778
+]
+},
+"CBQ_HENRY_NE": {
+"name": "Henry, Nebr.",
+"p": [
+-104.055807,
+42.0043
+]
+},
+"CBQ_TORRINGTON_WY": {
+"name": "Torrington, Wyo.",
+"p": [
+-104.184366,
+42.062204
+]
+},
+"CBQ_LINGLE_WY": {
+"name": "Lingle, Wyo.",
+"p": [
+-104.350558,
+42.136037
+]
+},
+"CBQ_FORT_LARAMIE_WY": {
+"name": "Fort Laramie, Wyo.",
+"p": [
+-104.515975,
+42.211011
+]
+},
+"CBQ_GUERNSEY_WY": {
+"name": "Guernsey, Wyo.",
+"p": [
+-104.739827,
+42.27179
+]
+},
+"CBQ_WENDOVER_WY": {
+"name": "Wendover, Wyo.",
+"p": [
+-104.871108,
+42.323737
+]
+},
+"CBQ_GLENDO_WY": {
+"name": "Glendo, Wyo.",
+"p": [
+-105.027202,
+42.498498
+]
+},
+"CBQ_ORIN_WY": {
+"name": "Orin, Wyo.",
+"p": [
+-105.19535,
+42.652854
+]
+},
+"CBQ_DOUGLAS_WY": {
+"name": "Douglas, Wyo.",
+"p": [
+-105.386143,
+42.758729
+]
+},
+"CBQ_GLENROCK_WY": {
+"name": "Glenrock, Wyo.",
+"p": [
+-105.867812,
+42.873051
+]
+},
+"CBQ_CASPER_WY": {
+"name": "Casper, Wyo.",
+"p": [
+-106.325683,
+42.853969
+]
+},
+"CBQ_HILLROSE_CO": {
+"name": "Hillrose, Colo.",
+"p": [
+-103.525861,
+40.323582
+]
+},
+"CBQ_UNION_CO": {
+"name": "Union, Colo.",
+"p": [
+-103.502063,
+40.375992
+]
+},
+"CBQ_STERLING_CO": {
+"name": "Sterling, Colo.",
+"p": [
+-103.20511,
+40.623359
+]
+},
+"CBQ_PADRONI_CO": {
+"name": "Padroni, Colo.",
+"p": [
+-103.170954,
+40.776143
+]
+},
+"CBQ_PEETZ_CO": {
+"name": "Peetz, Colo.",
+"p": [
+-103.112556,
+40.958795
+]
+},
+"CBQ_LORENZO_NE": {
+"name": "Lorenzo, Nebr.",
+"p": [
+-103.064809,
+41.054328
+]
+},
+"CBQ_SIDNEY_NE": {
+"name": "Sidney, Nebr.",
+"p": [
+-102.975603,
+41.139622
+]
+},
+"CBQ_HUNTSMAN_NE": {
+"name": "Huntsman, Nebr.",
+"p": [
+-102.973158,
+41.21997
+]
+},
+"CBQ_GURLEY_NE": {
+"name": "Gurley, Nebr.",
+"p": [
+-102.973716,
+41.32142
+]
+},
+"CBQ_DALTON_NE": {
+"name": "Dalton, Nebr.",
+"p": [
+-102.976849,
+41.407755
+]
+},
+"CBQ_ANGORA_NE": {
+"name": "Angora, Nebr.",
+"p": [
+-103.119106,
+41.857537
+]
+},
+"CBQ_CHILSON_SD": {
+"name": "Chilson, S. Dak.",
+"p": [
+-103.730855,
+43.328129
+]
+},
+"CBQ_MINNEKAHTA_SD": {
+"name": "Minnekahta, S. Dak.",
+"p": [
+-103.689919,
+43.428134
+]
+},
+"CBQ_ARGYLE_SD": {
+"name": "Argyle, S. Dak.",
+"p": [
+-103.651205,
+43.532316
+]
+},
+"CBQ_LORING_SD": {
+"name": "Loring, S. Dak.",
+"p": [
+-103.640357,
+43.569372
+]
+},
+"CBQ_PRINGLE_SD": {
+"name": "Pringle, S. Dak.",
+"p": [
+-103.602849,
+43.606581
+]
+},
+"CBQ_MAYO_SD": {
+"name": "Mayo, S. Dak.",
+"p": [
+-103.604065,
+43.677917
+]
+},
+"CBQ_SANATOR_SD": {
+"name": "Sanator, S. Dak.",
+"p": [
+-103.604992,
+43.690694
+]
+},
+"CBQ_CUSTER_SD": {
+"name": "Custer, S. Dak.",
+"p": [
+-103.597691,
+43.765643
+]
+},
+"CBQ_BERNE_SD": {
+"name": "Berne, S. Dak.",
+"p": [
+-103.639308,
+43.818999
+]
+},
+"CBQ_OREVILLE_SD": {
+"name": "Oreville, S. Dak.",
+"p": [
+-103.615831,
+43.873708
+]
+},
+"CBQ_HILL_CITY_SD": {
+"name": "Hill City, S. Dak.",
+"p": [
+-103.573437,
+43.932053
+]
+},
+"CBQ_REDFERN_SD": {
+"name": "Redfern, S. Dak.",
+"p": [
+-103.645545,
+44.004722
+]
+},
+"CBQ_MYSTIC_SD": {
+"name": "Mystic, S. Dak.",
+"p": [
+-103.632711,
+44.076313
+]
+},
+"CBQ_ROCHFORD_SD": {
+"name": "Rochford, S. Dak.",
+"p": [
+-103.704084,
+44.121071
+]
+},
+"CBQ_NAHANT_SD": {
+"name": "Nahant, S. Dak.",
+"p": [
+-103.754736,
+44.171042
+]
+},
+"CBQ_DUMONT_SD": {
+"name": "Dumont, S. Dak.",
+"p": [
+-103.798228,
+44.239731
+]
+},
+"CBQ_ENGLEWOOD_SD": {
+"name": "Englewood, S. Dak.",
+"p": [
+-103.783753,
+44.298707
+]
+},
+"CBQ_PLUMA_SD": {
+"name": "Pluma, S. Dak.",
+"p": [
+-103.738232,
+44.354712
+]
+},
+"CBQ_DEADWOOD_SD": {
+"name": "Deadwood, S. Dak.",
+"p": [
+-103.72875,
+44.376003
+]
+},
+"CBQ_POWDER_RIVER_WY": {
+"name": "Powder River, Wyo.",
+"p": [
+-106.957776,
+43.032935
+]
+},
+"CBQ_ARMINTO_WY": {
+"name": "Arminto, Wyo.",
+"p": [
+-107.248587,
+43.176015
+]
+},
+"CBQ_LYSITE_WY": {
+"name": "Lysite, Wyo.",
+"p": [
+-107.688404,
+43.266255
+]
+},
+"CBQ_BONNEVILLE_WY": {
+"name": "Bonneville, Wyo.",
+"p": [
+-108.067272,
+43.266401
+]
+},
+"CBQ_THERMOPOLIS_WY": {
+"name": "Thermopolis, Wyo.",
+"p": [
+-108.207061,
+43.644256
+]
+},
+"CBQ_LUCERNE_WY": {
+"name": "Lucerne, Wyo.",
+"p": [
+-108.171123,
+43.734274
+]
+},
+"CBQ_KIRBY_WY": {
+"name": "Kirby, Wyo.",
+"p": [
+-108.182011,
+43.805811
+]
+},
+"CBQ_CHATHAM_WY": {
+"name": "Chatham, Wyo.",
+"p": [
+-108.164214,
+43.859119
+]
+},
+"CBQ_WORLAND_WY": {
+"name": "Worland, Wyo.",
+"p": [
+-107.961321,
+44.018806
+]
+},
+"CBQ_RAIRDEN_WY": {
+"name": "Rairden, Wyo.",
+"p": [
+-107.904371,
+44.198298
+]
+},
+"CBQ_MANDERSON_WY": {
+"name": "Manderson, Wyo.",
+"p": [
+-107.966922,
+44.268877
+]
+},
+"CBQ_BASIN_WY": {
+"name": "Basin, Wyo.",
+"p": [
+-108.036198,
+44.380304
+]
+},
+"CBQ_GREYBULL_WY": {
+"name": "Greybull, Wyo.",
+"p": [
+-108.056999,
+44.489654
+]
+},
+"CBQ_KANE_WY": {
+"name": "Kane, Wyo.",
+"p": [
+-108.200859,
+44.843043
+]
+},
+"CBQ_LOVELL_WY": {
+"name": "Lovell, Wyo.",
+"p": [
+-108.391459,
+44.842227
+]
+},
+"CBQ_COWLEY_WY": {
+"name": "Cowley, Wyo.",
+"p": [
+-108.491229,
+44.872671
+]
+},
+"CBQ_DEAVER_WY": {
+"name": "Deaver, Wyo.",
+"p": [
+-108.600099,
+44.89609
+]
+},
+"CBQ_FRANNIE_WY": {
+"name": "Frannie, Wyo.",
+"p": [
+-108.622898,
+44.96996
+]
+},
+"CBQ_WARREN_MT": {
+"name": "Warren, Mont.",
+"p": [
+-108.648648,
+45.037955
+]
+},
+"CBQ_EAST_BRIDGER_MT": {
+"name": "East Bridger, Mont.",
+"p": [
+-108.891154,
+45.296391
+]
+},
+"CBQ_FROMBERG_MT": {
+"name": "Fromberg, Mont.",
+"p": [
+-108.913696,
+45.378265
+]
+},
+"CBQ_SILESIA_MT": {
+"name": "Silesia, Mont.",
+"p": [
+-108.840875,
+45.548894
+]
+},
+"NP_LAUREL_MT": {
+"name": "Laurel, Mont.",
+"p": [
+-108.771449,
+45.668609
+]
+},
+"CBQ_WENDEL_IL": {
+"name": "Wendel, Ill.",
+"p": [
+-89.206234,
+41.533958
+]
+},
+"CBQ_LA_MOILLE_IL": {
+"name": "La Moille, Ill.",
+"p": [
+-89.280259,
+41.532562
+]
+},
+"CBQ_VAN_ORIN_IL": {
+"name": "Van Orin, Ill.",
+"p": [
+-89.35184,
+41.549433
+]
+},
+"CBQ_OHIO_IL": {
+"name": "Ohio, Ill.",
+"p": [
+-89.462971,
+41.558997
+]
+},
+"CBQ_WALNUT_IL": {
+"name": "Walnut, Ill.",
+"p": [
+-89.592694,
+41.557516
+]
+},
+"CBQ_DEER_GROVE_IL": {
+"name": "Deer Grove, Ill.",
+"p": [
+-89.690506,
+41.607003
+]
+},
+"CBQ_TAMPICO_IL": {
+"name": "Tampico, Ill.",
+"p": [
+-89.78627,
+41.62988
+]
+},
+"CBQ_PROPHETSTOWN_IL": {
+"name": "Prophetstown, Ill.",
+"p": [
+-89.937116,
+41.668724
+]
+},
+"CBQ_DENROCK_IL": {
+"name": "Denrock, Ill.",
+"p": [
+-89.975949,
+41.699478
+]
+},
+"CBQ_ERIE_IL": {
+"name": "Erie, Ill.",
+"p": [
+-90.080072,
+41.657369
+]
+},
+"CBQ_HILLSDALE_IL": {
+"name": "Hillsdale, Ill.",
+"p": [
+-90.172458,
+41.614003
+]
+},
+"CBQ_JOSLIN_IL": {
+"name": "Joslin, Ill.",
+"p": [
+-90.225467,
+41.554363
+]
+},
+"CBQ_CODY_WY": {
+"name": "Cody, Wyo.",
+"p": [
+-109.068921,
+44.538393
+]
+},
+"CBQ_ELMWOOD_IL": {
+"name": "Elmwood, Ill.",
+"p": [
+-89.977155,
+40.774958
+]
+},
+"CBQ_OAK_HILL_IL": {
+"name": "Oak Hill, Ill.",
+"p": [
+-89.869334,
+40.784208
+]
+},
+"CBQ_OLIN_IL": {
+"name": "Olin, Ill.",
+"p": [
+-89.783269,
+40.75871
+]
+},
+"CBQ_EDWARDS_IL": {
+"name": "Edwards, Ill.",
+"p": [
+-89.766386,
+40.752376
+]
+},
+"CBQ_POTTSTOWN_IL": {
+"name": "Pottstown, Ill.",
+"p": [
+-89.663065,
+40.722005
+]
+},
+"NYC_PEORIA_UNION_STATION_ILL": {
+"name": "Peoria, Ill.",
+"p": [
+-89.594898,
+40.685127
+]
+},
+"CBQ_NEKOMA_IL": {
+"name": "Nekoma, Ill.",
+"p": [
+-90.19772,
+41.172509
+]
+},
+"CBQ_WOODHULL_IL": {
+"name": "Woodhull, Ill.",
+"p": [
+-90.31662,
+41.177796
+]
+},
+"CBQ_NEW_WINDSOR_IL": {
+"name": "New Windsor, Ill.",
+"p": [
+-90.442659,
+41.201901
+]
+},
+"CBQ_VIOLA_IL": {
+"name": "Viola, Ill.",
+"p": [
+-90.586339,
+41.203897
+]
+},
+"CBQ_GILCHRIST_IL": {
+"name": "Gilchrist, Ill.",
+"p": [
+-90.626812,
+41.203524
+]
+},
+"CBQ_ALEDO_IL": {
+"name": "Aledo, Ill.",
+"p": [
+-90.749459,
+41.200667
+]
+},
+"CBQ_JOY_IL": {
+"name": "Joy, Ill.",
+"p": [
+-90.891851,
+41.1971
+]
+},
+"CBQ_ARPEE_IL": {
+"name": "Arpee, Ill.",
+"p": [
+-90.949323,
+41.167159
+]
+},
+"CBQ_NEW_BOSTON_IL": {
+"name": "New Boston, Ill.",
+"p": [
+-90.996934,
+41.17103
+]
+},
+"CBQ_OSWEGO_IL": {
+"name": "Oswego, Ill.",
+"p": [
+-88.353025,
+41.684533
+]
+},
+"CBQ_YORKVILLE_IL": {
+"name": "Yorkville, Ill.",
+"p": [
+-88.446665,
+41.642235
+]
+},
+"CBQ_FOX_IL": {
+"name": "Fox, Ill.",
+"p": [
+-88.494968,
+41.624894
+]
+},
+"CBQ_MILLBROOK_IL": {
+"name": "Millbrook, Ill.",
+"p": [
+-88.54583,
+41.603862
+]
+},
+"CBQ_MILLINGTON_IL": {
+"name": "Millington, Ill.",
+"p": [
+-88.597601,
+41.562601
+]
+},
+"CBQ_SHERIDAN_IL": {
+"name": "Sheridan, Ill.",
+"p": [
+-88.676374,
+41.531005
+]
+},
+"CBQ_BURGESS_JUNCTION_IL": {
+"name": "Burgess Junction, Ill.",
+"p": [
+-88.709886,
+41.522922
+]
+},
+"CBQ_SERENA_IL": {
+"name": "Serena, Ill.",
+"p": [
+-88.728587,
+41.495332
+]
+},
+"CBQ_WEDRON_IL": {
+"name": "Wedron, Ill.",
+"p": [
+-88.766692,
+41.442722
+]
+},
+"CBQ_DAYTON_IL": {
+"name": "Dayton, Ill.",
+"p": [
+-88.793004,
+41.384184
+]
+},
+"CBQ_OTTAWA_IL": {
+"name": "Ottawa, Ill.",
+"p": [
+-88.847324,
+41.351917
+]
+},
+"CBQ_GRAND_RIDGE_IL": {
+"name": "Grand Ridge, Ill.",
+"p": [
+-88.831507,
+41.236501
+]
+},
+"CBQ_STREATOR_IL": {
+"name": "Streator, Ill.",
+"p": [
+-88.835998,
+41.125307
+]
+},
+"CBQ_KANGLEY_IL": {
+"name": "Kangley, Ill.",
+"p": [
+-88.890974,
+41.153772
+]
+},
+"CBQ_WILSMAN_IL": {
+"name": "Wilsman, Ill.",
+"p": [
+-88.938161,
+41.1725
+]
+},
+"CBQ_LEONORE_IL": {
+"name": "Leonore, Ill.",
+"p": [
+-88.986655,
+41.192106
+]
+},
+"CBQ_VROMAN_IL": {
+"name": "Vroman, Ill.",
+"p": [
+-89.03666,
+41.29072
+]
+},
+"CBQ_LA_SALLE_IL": {
+"name": "La Salle, Ill.",
+"p": [
+-89.097243,
+41.326605
+]
+},
+"CBQ_PERU_IL": {
+"name": "Peru, Ill.",
+"p": [
+-89.117291,
+41.324565
+]
+},
+"CBQ_SPRING_VALLEY_IL": {
+"name": "Spring Valley, Ill.",
+"p": [
+-89.186074,
+41.329845
+]
+},
+"CBQ_DALZELL_IL": {
+"name": "Dalzell, Ill.",
+"p": [
+-89.178577,
+41.357369
+]
+},
+"CBQ_LADD_IL": {
+"name": "Ladd, Ill.",
+"p": [
+-89.213768,
+41.383066
+]
+},
+"CBQ_N_Y_C_JUNCTION_IL": {
+"name": "N. Y. C. Junction, Ill.",
+"p": [
+-89.230119,
+41.389215
+]
+},
+"CBQ_JOY_PRAIRIE_IL": {
+"name": "Joy Prairie, Ill.",
+"p": [
+-90.295115,
+39.785923
+]
+},
+"CBQ_JACKSONVILLE_IL": {
+"name": "Jacksonville, Ill.",
+"p": [
+-90.219783,
+39.733885
+]
+},
+"CBQ_PISGAH_IL": {
+"name": "Pisgah, Ill.",
+"p": [
+-90.134432,
+39.676185
+]
+},
+"CBQ_FRANKLIN_IL": {
+"name": "Franklin, Ill.",
+"p": [
+-90.04643,
+39.618326
+]
+},
+"CBQ_WAVERLY_IL": {
+"name": "Waverly, Ill.",
+"p": [
+-89.952805,
+39.595582
+]
+},
+"CBQ_LOWDER_IL": {
+"name": "Lowder, Ill.",
+"p": [
+-89.852713,
+39.553995
+]
+},
+"CBQ_VIRDEN_IL": {
+"name": "Virden, Ill.",
+"p": [
+-89.785846,
+39.503454
+]
+},
+"CBQ_GIRARD_IL": {
+"name": "Girard, Ill.",
+"p": [
+-89.775868,
+39.446504
+]
+},
+"CBQ_ATWATER_IL": {
+"name": "Atwater, Ill.",
+"p": [
+-89.724675,
+39.332678
+]
+},
+"CBQ_BARNETT_IL": {
+"name": "Barnett, Ill.",
+"p": [
+-89.693138,
+39.261473
+]
+},
+"CBQ_LITCHFIELD_IL": {
+"name": "Litchfield, Ill.",
+"p": [
+-89.660988,
+39.175114
+]
+},
+"CBQ_WALSHVILLE_IL": {
+"name": "Walshville, Ill.",
+"p": [
+-89.619999,
+39.065057
+]
+},
+"CBQ_SORENTO_IL": {
+"name": "Sorento, Ill.",
+"p": [
+-89.565581,
+38.995606
+]
+},
+"CBQ_RENO_IL": {
+"name": "Reno, Ill.",
+"p": [
+-89.497671,
+38.973154
+]
+},
+"CBQ_AYERS_IL": {
+"name": "Ayers, Ill.",
+"p": [
+-89.444753,
+38.962293
+]
+},
+"CBQ_SMITHBORO_IL": {
+"name": "Smithboro, Ill.",
+"p": [
+-89.339852,
+38.891007
+]
+},
+"CBQ_HOOKDALE_IL": {
+"name": "Hookdale, Ill.",
+"p": [
+-89.311081,
+38.82193
+]
+},
+"CBQ_TAMALCO_IL": {
+"name": "Tamalco, Ill.",
+"p": [
+-89.289082,
+38.766944
+]
+},
+"CBQ_KEYESPORT_IL": {
+"name": "Keyesport, Ill.",
+"p": [
+-89.26836,
+38.743203
+]
+},
+"CBQ_BOULDER_IL": {
+"name": "Boulder, Ill.",
+"p": [
+-89.220628,
+38.684066
+]
+},
+"CBQ_SHATTUC_IL": {
+"name": "Shattuc, Ill.",
+"p": [
+-89.188876,
+38.60118
+]
+},
+"CBQ_CENTRALIA_IL": {
+"name": "Centralia, Ill.",
+"p": [
+-89.136575,
+38.527359
+]
+},
+"CBQ_CRAVAT_IL": {
+"name": "Cravat, Ill.",
+"p": [
+-89.091703,
+38.420336
+]
+},
+"CBQ_WOODLAWN_IL": {
+"name": "Woodlawn, Ill.",
+"p": [
+-89.047934,
+38.330589
+]
+},
+"CBQ_WALTONVILLE_IL": {
+"name": "Waltonville, Ill.",
+"p": [
+-89.038189,
+38.203309
+]
+},
+"CBQ_SESSER_IL": {
+"name": "Sesser, Ill.",
+"p": [
+-89.047297,
+38.091411
+]
+},
+"CBQ_VALIER_IL": {
+"name": "Valier, Ill.",
+"p": [
+-89.04625,
+38.016316
+]
+},
+"CBQ_CHRISTOPHER_IL": {
+"name": "Christopher, Ill.",
+"p": [
+-89.045281,
+37.962868
+]
+},
+"CBQ_ZEIGLER_JUNCTION_IL": {
+"name": "Zeigler Junction, Ill.",
+"p": [
+-89.023191,
+37.930379
+]
+},
+"CBQ_HERRIN_IL": {
+"name": "Herrin, Ill.",
+"p": [
+-89.028532,
+37.811845
+]
+},
+"CBQ_HERRIN_JUNCTION_IL": {
+"name": "Herrin Junction, Ill.",
+"p": [
+-89.010696,
+37.824498
+]
+},
+"CBQ_ZEIGLER_IL": {
+"name": "Zeigler, Ill.",
+"p": [
+-89.051539,
+37.898879
+]
+},
+"CBQ_WEST_FRANKFORT_IL": {
+"name": "West Frankfort, Ill.",
+"p": [
+-88.930234,
+37.894107
+]
+},
+"CBQ_TAYLOR_MO": {
+"name": "Taylor, Mo.",
+"p": [
+-91.518326,
+39.93816
+]
+},
+"CBQ_MAYWOOD_MO": {
+"name": "Maywood, Mo.",
+"p": [
+-91.590488,
+39.949554
+]
+},
+"CBQ_DURHAM_MO": {
+"name": "Durham, Mo.",
+"p": [
+-91.660056,
+39.971715
+]
+},
+"CBQ_EWING_MO": {
+"name": "Ewing, Mo.",
+"p": [
+-91.703528,
+39.999764
+]
+},
+"CBQ_LEWISTOWN_MO": {
+"name": "Lewistown, Mo.",
+"p": [
+-91.807882,
+40.082662
+]
+},
+"CBQ_LA_BELLE_MO": {
+"name": "La Belle, Mo.",
+"p": [
+-91.913676,
+40.116075
+]
+},
+"CBQ_KNOX_MO": {
+"name": "Knox, Mo.",
+"p": [
+-92.000191,
+40.139449
+]
+},
+"CBQ_EDINA_MO": {
+"name": "Edina, Mo.",
+"p": [
+-92.176318,
+40.162099
+]
+},
+"CBQ_HURDLAND_MO": {
+"name": "Hurdland, Mo.",
+"p": [
+-92.29098,
+40.155568
+]
+},
+"CBQ_BRASHEAR_MO": {
+"name": "Brashear, Mo.",
+"p": [
+-92.384412,
+40.144344
+]
+},
+"CBQ_BULLION_MO": {
+"name": "Bullion, Mo.",
+"p": [
+-92.492869,
+40.172659
+]
+},
+"CBQ_KIRKSVILLE_MO": {
+"name": "Kirksville, Mo.",
+"p": [
+-92.582981,
+40.201164
+]
+},
+"CBQ_NOVINGER_MO": {
+"name": "Novinger, Mo.",
+"p": [
+-92.709504,
+40.229874
+]
+},
+"CBQ_STAHL_MO": {
+"name": "Stahl, Mo.",
+"p": [
+-92.797369,
+40.293769
+]
+},
+"CBQ_GREENCASTLE_MO": {
+"name": "Greencastle, Mo.",
+"p": [
+-92.879179,
+40.265389
+]
+},
+"CBQ_GREEN_CITY_MO": {
+"name": "Green City, Mo.",
+"p": [
+-92.952318,
+40.266832
+]
+},
+"CBQ_MILAN_MO": {
+"name": "Milan, Mo.",
+"p": [
+-93.115493,
+40.200798
+]
+},
+"CBQ_CUBA_IL": {
+"name": "Cuba, Ill.",
+"p": [
+-90.196222,
+40.488471
+]
+},
+"CBQ_FIATT_IL": {
+"name": "Fiatt, Ill.",
+"p": [
+-90.181428,
+40.563672
+]
+},
+"CBQ_FAIRVIEW_IL": {
+"name": "Fairview, Ill.",
+"p": [
+-90.177085,
+40.64628
+]
+},
+"CBQ_LOMBARDVILLE_IL": {
+"name": "Lombardville, Ill.",
+"p": [
+-89.657875,
+41.219004
+]
+},
+"CBQ_BRADFORD_IL": {
+"name": "Bradford, Ill.",
+"p": [
+-89.660756,
+41.178343
+]
+},
+"CBQ_CASTLETON_IL": {
+"name": "Castleton, Ill.",
+"p": [
+-89.708686,
+41.11455
+]
+},
+"CBQ_WYOMING_IL": {
+"name": "Wyoming, Ill.",
+"p": [
+-89.768638,
+41.062198
+]
+},
+"CBQ_DUNCAN_IL": {
+"name": "Duncan, Ill.",
+"p": [
+-89.795174,
+40.979442
+]
+},
+"CBQ_MONICA_IL": {
+"name": "Monica, Ill.",
+"p": [
+-89.8371,
+40.915443
+]
+},
+"CBQ_BRIMFIELD_IL": {
+"name": "Brimfield, Ill.",
+"p": [
+-89.887897,
+40.838954
+]
+},
+"CBQ_FRANKLIN_IA": {
+"name": "Franklin, Iowa",
+"p": [
+-91.527424,
+40.641537
+]
+},
+"CBQ_DONNELLSON_IA": {
+"name": "Donnellson, Iowa",
+"p": [
+-91.564869,
+40.643539
+]
+},
+"CBQ_WARREN_IA": {
+"name": "Warren, Iowa",
+"p": [
+-91.620131,
+40.642647
+]
+},
+"CBQ_FARMINGTON_IA": {
+"name": "Farmington, Iowa",
+"p": [
+-91.743859,
+40.642958
+]
+},
+"CBQ_WILLIT_IA": {
+"name": "Willit, Iowa",
+"p": [
+-91.844728,
+40.632593
+]
+},
+"CBQ_MT_STERLING_IA": {
+"name": "Mt. Sterling, Iowa",
+"p": [
+-91.927892,
+40.618082
+]
+},
+"CBQ_CANTRIL_IA": {
+"name": "Cantril, Iowa",
+"p": [
+-92.061504,
+40.640079
+]
+},
+"CBQ_MILTON_IA": {
+"name": "Milton, Iowa",
+"p": [
+-92.161711,
+40.674392
+]
+},
+"CBQ_PULASKI_IA": {
+"name": "Pulaski, Iowa",
+"p": [
+-92.265314,
+40.693685
+]
+},
+"CBQ_STEUBEN_IA": {
+"name": "Steuben, Iowa",
+"p": [
+-92.367364,
+40.714273
+]
+},
+"CBQ_BLOOMFIELD_IA": {
+"name": "Bloomfield, Iowa",
+"p": [
+-92.401443,
+40.743817
+]
+},
+"CBQ_BLOOMFIELD_JUNCTION_IA": {
+"name": "Bloomfield Junction, Iowa",
+"p": [
+-92.419094,
+40.746242
+]
+},
+"CBQ_WEST_GROVE_IA": {
+"name": "West Grove, Iowa",
+"p": [
+-92.556915,
+40.724033
+]
+},
+"WAB_MOULTON_IA": {
+"name": "Moulton, Iowa",
+"p": [
+-92.682447,
+40.678329
+]
+},
+"CBQ_SEDAN_IA": {
+"name": "Sedan, Iowa",
+"p": [
+-92.759268,
+40.654838
+]
+},
+"CBQ_CENTERVILLE_IA": {
+"name": "Centerville, Iowa",
+"p": [
+-92.873961,
+40.72203
+]
+},
+"CBQ_EXLINE_IA": {
+"name": "Exline, Iowa",
+"p": [
+-92.846797,
+40.649021
+]
+},
+"CBQ_CINCINNATI_IA": {
+"name": "Cincinnati, Iowa",
+"p": [
+-92.911205,
+40.628909
+]
+},
+"CBQ_MENDOTA_MO": {
+"name": "Mendota, Mo.",
+"p": [
+-92.907257,
+40.580088
+]
+},
+"CBQ_HOWLAND_MO": {
+"name": "Howland, Mo.",
+"p": [
+-92.949586,
+40.536893
+]
+},
+"CBQ_UNIONVILLE_MO": {
+"name": "Unionville, Mo.",
+"p": [
+-93.004215,
+40.478105
+]
+},
+"CBQ_LEMONS_MO": {
+"name": "Lemons, Mo.",
+"p": [
+-93.05105,
+40.404492
+]
+},
+"CBQ_POLLOCK_MO": {
+"name": "Pollock, Mo.",
+"p": [
+-93.08657,
+40.359371
+]
+},
+"CBQ_BOYNTON_MO": {
+"name": "Boynton, Mo.",
+"p": [
+-93.084013,
+40.28223
+]
+},
+"CBQ_CORA_MO": {
+"name": "Cora, Mo.",
+"p": [
+-93.134185,
+40.105379
+]
+},
+"CBQ_BROWNING_MO": {
+"name": "Browning, Mo.",
+"p": [
+-93.16477,
+40.029139
+]
+},
+"CBQ_PURDIN_MO": {
+"name": "Purdin, Mo.",
+"p": [
+-93.163943,
+39.944308
+]
+},
+"CBQ_LINNEUS_MO": {
+"name": "Linneus, Mo.",
+"p": [
+-93.187859,
+39.878826
+]
+},
+"CBQ_FORKER_MO": {
+"name": "Forker, Mo.",
+"p": [
+-93.186316,
+39.715064
+]
+},
+"CBQ_SUMNER_MO": {
+"name": "Sumner, Mo.",
+"p": [
+-93.243109,
+39.659552
+]
+},
+"CBQ_HALE_MO": {
+"name": "Hale, Mo.",
+"p": [
+-93.333284,
+39.609809
+]
+},
+"CBQ_TINA_MO": {
+"name": "Tina, Mo.",
+"p": [
+-93.437271,
+39.534791
+]
+},
+"CBQ_BOGARD_MO": {
+"name": "Bogard, Mo.",
+"p": [
+-93.51544,
+39.464418
+]
+},
+"CBQ_CARROLLTON_MO": {
+"name": "Carrollton, Mo.",
+"p": [
+-93.500673,
+39.354451
+]
+},
+"CBQ_WAYLAND_MO": {
+"name": "Wayland, Mo.",
+"p": [
+-91.583378,
+40.394279
+]
+},
+"CBQ_KAHOKA_MO": {
+"name": "Kahoka, Mo.",
+"p": [
+-91.719005,
+40.423116
+]
+},
+"CBQ_MEDILL_MO": {
+"name": "Medill, Mo.",
+"p": [
+-91.773879,
+40.437805
+]
+},
+"CBQ_ASHTON_MO": {
+"name": "Ashton, Mo.",
+"p": [
+-91.81073,
+40.446499
+]
+},
+"CBQ_LURAY_MO": {
+"name": "Luray, Mo.",
+"p": [
+-91.883439,
+40.455611
+]
+},
+"CBQ_GRANGER_MO": {
+"name": "Granger, Mo.",
+"p": [
+-91.97603,
+40.466906
+]
+},
+"CBQ_ARBELA_MO": {
+"name": "Arbela, Mo.",
+"p": [
+-92.032189,
+40.459967
+]
+},
+"CBQ_MEMPHIS_MO": {
+"name": "Memphis, Mo.",
+"p": [
+-92.175002,
+40.454345
+]
+},
+"CBQ_CRAWFORD_MO": {
+"name": "Crawford, Mo.",
+"p": [
+-92.28224,
+40.475332
+]
+},
+"CBQ_DOWNING_MO": {
+"name": "Downing, Mo.",
+"p": [
+-92.370916,
+40.489066
+]
+},
+"CBQ_LANCASTER_MO": {
+"name": "Lancaster, Mo.",
+"p": [
+-92.541886,
+40.529524
+]
+},
+"CBQ_GUINN_MO": {
+"name": "Guinn, Mo.",
+"p": [
+-92.653414,
+40.581456
+]
+},
+"CBQ_DEAN_IA": {
+"name": "Dean, Iowa",
+"p": [
+-92.715188,
+40.628956
+]
+},
+"CBQ_BRAZIL_IA": {
+"name": "Brazil, Iowa",
+"p": [
+-92.957364,
+40.754996
+]
+},
+"CBQ_GARFIELD_IA": {
+"name": "Garfield, Iowa",
+"p": [
+-92.985154,
+40.768858
+]
+},
+"CBQ_PLANO_IA": {
+"name": "Plano, Iowa",
+"p": [
+-93.037099,
+40.756307
+]
+},
+"CBQ_PROMISE_CITY_IA": {
+"name": "Promise City, Iowa",
+"p": [
+-93.144856,
+40.749096
+]
+},
+"CBQ_CORYDON_IA": {
+"name": "Corydon, Iowa",
+"p": [
+-93.324245,
+40.763661
+]
+},
+"CBQ_CAMBRIA_IA": {
+"name": "Cambria, Iowa",
+"p": [
+-93.421869,
+40.842636
+]
+},
+"CBQ_SPAULDING_IA": {
+"name": "Spaulding, Iowa",
+"p": [
+-94.37507,
+41.154999
+]
+},
+"CBQ_ORIENT_IA": {
+"name": "Orient, Iowa",
+"p": [
+-94.428324,
+41.209805
+]
+},
+"CBQ_GREENFIELD_IA": {
+"name": "Greenfield, Iowa",
+"p": [
+-94.465749,
+41.300269
+]
+},
+"CBQ_FONTANELLE_IA": {
+"name": "Fontanelle, Iowa",
+"p": [
+-94.575346,
+41.285154
+]
+},
+"CBQ_BRIDGEWATER_IA": {
+"name": "Bridgewater, Iowa",
+"p": [
+-94.683363,
+41.248311
+]
+},
+"CBQ_MASSENA_IA": {
+"name": "Massena, Iowa",
+"p": [
+-94.769839,
+41.250554
+]
+},
+"CBQ_CUMBERLAND_IA": {
+"name": "Cumberland, Iowa",
+"p": [
+-94.871578,
+41.270817
+]
+},
+"WAB_LOVILIA_IA": {
+"name": "Lovilia, Iowa",
+"p": [
+-92.906339,
+41.135469
+]
+},
+"WAB_HAMILTON_IA": {
+"name": "Hamilton, Iowa",
+"p": [
+-92.904272,
+41.165211
+]
+},
+"WAB_BUSSEY_IA": {
+"name": "Bussey, Iowa",
+"p": [
+-92.890395,
+41.194048
+]
+},
+"WAB_TRACY_IA": {
+"name": "Tracy, Iowa",
+"p": [
+-92.880862,
+41.266334
+]
+},
+"CBQ_HARVEY_IA": {
+"name": "Harvey, Iowa",
+"p": [
+-92.919841,
+41.312649
+]
+},
+"CBQ_FLAGLER_IA": {
+"name": "Flagler, Iowa",
+"p": [
+-93.033097,
+41.324357
+]
+},
+"CBQ_KNOXVILLE_IA": {
+"name": "Knoxville, Iowa",
+"p": [
+-93.108206,
+41.323777
+]
+},
+"CBQ_DONNELLEY_IA": {
+"name": "Donnelley, Iowa",
+"p": [
+-93.177514,
+41.339516
+]
+},
+"CBQ_PLEASANTVILLE_IA": {
+"name": "Pleasantville, Iowa",
+"p": [
+-93.265431,
+41.389168
+]
+},
+"CBQ_SWAN_IA": {
+"name": "Swan, Iowa",
+"p": [
+-93.310554,
+41.467915
+]
+},
+"CBQ_FORD_IA": {
+"name": "Ford, Iowa",
+"p": [
+-93.399986,
+41.485588
+]
+},
+"CBQ_CLARKSON_IA": {
+"name": "Clarkson, Iowa",
+"p": [
+-93.453935,
+41.501005
+]
+},
+"CBQ_EAST_DES_MOINES_IA": {
+"name": "East Des Moines, Iowa",
+"p": [
+-93.603731,
+41.585177
+]
+},
+"MILW_DES_MOINES_IA": {
+"name": "Des Moines, Iowa",
+"p": [
+-93.62288,
+41.58378
+]
+},
+"CBQ_LATTY_IA": {
+"name": "Latty, Iowa",
+"p": [
+-91.126092,
+40.928081
+]
+},
+"CBQ_SPERRY_IA": {
+"name": "Sperry, Iowa",
+"p": [
+-91.16047,
+40.964179
+]
+},
+"RI_MEDIAPOLIS_IA": {
+"name": "Mediapolis, Iowa",
+"p": [
+-91.165055,
+41.007586
+]
+},
+"CBQ_ROSCOE_IA": {
+"name": "Roscoe, Iowa",
+"p": [
+-91.278828,
+41.023345
+]
+},
+"CBQ_YARMOUTH_IA": {
+"name": "Yarmouth, Iowa",
+"p": [
+-91.336786,
+41.033353
+]
+},
+"CBQ_MT_UNION_IA": {
+"name": "Mt. Union, Iowa",
+"p": [
+-91.401559,
+41.068023
+]
+},
+"CBQ_WINFIELD_IA": {
+"name": "Winfield, Iowa",
+"p": [
+-91.45014,
+41.150882
+]
+},
+"CBQ_WYMAN_IA": {
+"name": "Wyman, Iowa",
+"p": [
+-91.528291,
+41.215902
+]
+},
+"CBQ_CRAWFORDSVILLE_IA": {
+"name": "Crawfordsville, Iowa",
+"p": [
+-91.596023,
+41.246962
+]
+},
+"CBQ_HAVRE_IA": {
+"name": "Havre, Iowa",
+"p": [
+-91.64877,
+41.271707
+]
+},
+"CBQ_WASHINGTON_IA": {
+"name": "Washington, Iowa",
+"p": [
+-91.688682,
+41.302529
+]
+},
+"CBQ_HENDERSON_IA": {
+"name": "Henderson, Iowa",
+"p": [
+-95.433725,
+41.138073
+]
+},
+"CBQ_MACEDONIA_IA": {
+"name": "Macedonia, Iowa",
+"p": [
+-95.425818,
+41.195112
+]
+},
+"CBQ_CARSON_IA": {
+"name": "Carson, Iowa",
+"p": [
+-95.423371,
+41.235859
+]
+},
+"CBQ_RANDOLPH_IA": {
+"name": "Randolph, Iowa",
+"p": [
+-95.563364,
+40.874776
+]
+},
+"CBQ_ANDERSON_IA": {
+"name": "Anderson, Iowa",
+"p": [
+-95.605071,
+40.796027
+]
+},
+"CBQ_SIDNEY_IA": {
+"name": "Sidney, Iowa",
+"p": [
+-95.630447,
+40.751315
+]
+},
+"CBQ_OAKLEY_IA": {
+"name": "Oakley, Iowa",
+"p": [
+-93.368029,
+41.093531
+]
+},
+"CBQ_LACONA_IA": {
+"name": "Lacona, Iowa",
+"p": [
+-93.38475,
+41.186215
+]
+},
+"CBQ_MILO_IA": {
+"name": "Milo, Iowa",
+"p": [
+-93.43792,
+41.29147
+]
+},
+"CBQ_ACKWORTH_IA": {
+"name": "Ackworth, Iowa",
+"p": [
+-93.470871,
+41.366308
+]
+},
+"CBQ_INDIANOLA_IA": {
+"name": "Indianola, Iowa",
+"p": [
+-93.553207,
+41.363397
+]
+},
+"CBQ_ELLIOTT_IA": {
+"name": "Elliott, Iowa",
+"p": [
+-95.161112,
+41.152777
+]
+},
+"CBQ_GRISWOLD_IA": {
+"name": "Griswold, Iowa",
+"p": [
+-95.139266,
+41.234796
+]
+},
+"CBQ_SAWYER_IA": {
+"name": "Sawyer, Iowa",
+"p": [
+-91.357833,
+40.700148
+]
+},
+"CBQ_WEST_POINT_IA": {
+"name": "West Point, Iowa",
+"p": [
+-91.448559,
+40.718225
+]
+},
+"CBQ_PILOT_GROVE_IA": {
+"name": "Pilot Grove, Iowa",
+"p": [
+-91.516839,
+40.748984
+]
+},
+"CBQ_SALEM_IA": {
+"name": "Salem, Iowa",
+"p": [
+-91.625565,
+40.849972
+]
+},
+"CBQ_HOUGHTON_IA": {
+"name": "Houghton, Iowa",
+"p": [
+-91.609467,
+40.774212
+]
+},
+"CBQ_HAMILL_IA": {
+"name": "Hamill, Iowa",
+"p": [
+-91.637344,
+40.789441
+]
+},
+"CBQ_COTTONWOOD_IA": {
+"name": "Cottonwood, Iowa",
+"p": [
+-91.687987,
+40.818269
+]
+},
+"CBQ_HILLSBORO_IA": {
+"name": "Hillsboro, Iowa",
+"p": [
+-91.711868,
+40.837101
+]
+},
+"CBQ_STOCKPORT_IA": {
+"name": "Stockport, Iowa",
+"p": [
+-91.869952,
+40.864529
+]
+},
+"CBQ_BIRMINGHAM_IA": {
+"name": "Birmingham, Iowa",
+"p": [
+-91.939452,
+40.875131
+]
+},
+"CBQ_COBURG_IA": {
+"name": "Coburg, Iowa",
+"p": [
+-95.267303,
+40.91597
+]
+},
+"CBQ_ESSEX_IA": {
+"name": "Essex, Iowa",
+"p": [
+-95.308222,
+40.834085
+]
+},
+"CBQ_SHENANDOAH_IA": {
+"name": "Shenandoah, Iowa",
+"p": [
+-95.375636,
+40.766871
+]
+},
+"CBQ_FARRAGUT_IA": {
+"name": "Farragut, Iowa",
+"p": [
+-95.469135,
+40.724727
+]
+},
+"CBQ_RIVERTON_IA": {
+"name": "Riverton, Iowa",
+"p": [
+-95.553493,
+40.695367
+]
+},
+"CBQ_PAW_PAW_IL": {
+"name": "Paw Paw, Ill.",
+"p": [
+-88.98084,
+41.687183
+]
+},
+"CBQ_COMPTON_IL": {
+"name": "Compton, Ill.",
+"p": [
+-89.092068,
+41.692676
+]
+},
+"CBQ_WEST_BROOKLYN_IL": {
+"name": "West Brooklyn, Ill.",
+"p": [
+-89.149599,
+41.693202
+]
+},
+"CBQ_SHAWS_IL": {
+"name": "Shaws, Ill.",
+"p": [
+-89.239943,
+41.706014
+]
+},
+"CBQ_AMBOY_IL": {
+"name": "Amboy, Ill.",
+"p": [
+-89.32845,
+41.718679
+]
+},
+"CBQ_HARMON_IL": {
+"name": "Harmon, Ill.",
+"p": [
+-89.553354,
+41.720196
+]
+},
+"CBQ_ROCK_FALLS_IL": {
+"name": "Rock Falls, Ill.",
+"p": [
+-89.683857,
+41.776563
+]
+},
+"CBQ_STERLING_IL": {
+"name": "Sterling, Ill.",
+"p": [
+-89.695605,
+41.787205
+]
+},
+"CBQ_AGNEW_IL": {
+"name": "Agnew, Ill.",
+"p": [
+-89.80335,
+41.786114
+]
+},
+"CBQ_LYNDON_IL": {
+"name": "Lyndon, Ill.",
+"p": [
+-89.926205,
+41.717886
+]
+},
+"CBQ_WOODLAWN_NE": {
+"name": "Woodlawn, Nebr.",
+"p": [
+-96.778408,
+40.877069
+]
+},
+"CBQ_MALCOLM_NE": {
+"name": "Malcolm, Nebr.",
+"p": [
+-96.859106,
+40.902836
+]
+},
+"CBQ_GARLAND_NE": {
+"name": "Garland, Nebr.",
+"p": [
+-96.972071,
+40.944383
+]
+},
+"CBQ_STAPLEHURST_NE": {
+"name": "Staplehurst, Nebr.",
+"p": [
+-97.166044,
+40.97166
+]
+},
+"CBQ_ULYSSES_NE": {
+"name": "Ulysses, Nebr.",
+"p": [
+-97.201589,
+41.066581
+]
+},
+"CBQ_GARRISON_NE": {
+"name": "Garrison, Nebr.",
+"p": [
+-97.167898,
+41.172702
+]
+},
+"CBQ_DAVID_CITY_NE": {
+"name": "David City, Nebr.",
+"p": [
+-97.13309,
+41.253278
+]
+},
+"CBQ_BELLWOOD_NE": {
+"name": "Bellwood, Nebr.",
+"p": [
+-97.233304,
+41.340651
+]
+},
+"UP_COLUMBUS_NE": {
+"name": "Columbus, Nebr.",
+"p": [
+-97.377017,
+41.426593
+]
+},
+"CBQ_MARQUETTE_NE": {
+"name": "Marquette, Nebr.",
+"p": [
+-98.01017,
+41.010325
+]
+},
+"CBQ_CENTRAL_CITY_NE": {
+"name": "Central City, Nebr.",
+"p": [
+-97.996369,
+41.115343
+]
+},
+"CBQ_ARCHER_NE": {
+"name": "Archer, Nebr.",
+"p": [
+-98.135869,
+41.166915
+]
+},
+"CBQ_PALMER_NE": {
+"name": "Palmer, Nebr.",
+"p": [
+-98.26258,
+41.223077
+]
+},
+"CBQ_ST_PAUL_NE": {
+"name": "St. Paul, Nebr.",
+"p": [
+-98.458861,
+41.217657
+]
+},
+"CBQ_MIDWAY_NE": {
+"name": "Midway, Nebr.",
+"p": [
+-98.552345,
+41.216085
+]
+},
+"CBQ_FARWELL_NE": {
+"name": "Farwell, Nebr.",
+"p": [
+-98.627124,
+41.217809
+]
+},
+"CBQ_ASHTON_NE": {
+"name": "Ashton, Nebr.",
+"p": [
+-98.796228,
+41.25294
+]
+},
+"CBQ_LOUP_CITY_NE": {
+"name": "Loup City, Nebr.",
+"p": [
+-98.970639,
+41.272779
+]
+},
+"CBQ_ARCADIA_NE": {
+"name": "Arcadia, Nebr.",
+"p": [
+-99.121132,
+41.423894
+]
+},
+"CBQ_COMSTOCK_NE": {
+"name": "Comstock, Nebr.",
+"p": [
+-99.243993,
+41.552487
+]
+},
+"CBQ_SARGENT_NE": {
+"name": "Sargent, Nebr.",
+"p": [
+-99.362128,
+41.643149
+]
+},
+"CBQ_CUSHING_NE": {
+"name": "Cushing, Nebr.",
+"p": [
+-98.359963,
+41.29267
+]
+},
+"CBQ_WOLBACH_NE": {
+"name": "Wolbach, Nebr.",
+"p": [
+-98.400202,
+41.399947
+]
+},
+"CBQ_BRAYTON_NE": {
+"name": "Brayton, Nebr.",
+"p": [
+-98.475677,
+41.461753
+]
+},
+"CBQ_GREELEY_CENTER_NE": {
+"name": "Greeley Center, Nebr.",
+"p": [
+-98.533172,
+41.543454
+]
+},
+"CBQ_HORACE_NE": {
+"name": "Horace, Nebr.",
+"p": [
+-98.663454,
+41.541332
+]
+},
+"CBQ_ORD_NE": {
+"name": "Ord, Nebr.",
+"p": [
+-98.92625,
+41.604007
+]
+},
+"CBQ_ELYRIA_NE": {
+"name": "Elyria, Nebr.",
+"p": [
+-99.010869,
+41.685907
+]
+},
+"CBQ_BURWELL_NE": {
+"name": "Burwell, Nebr.",
+"p": [
+-99.137896,
+41.777983
+]
+},
+"CBQ_GILTNER_NE": {
+"name": "Giltner, Nebr.",
+"p": [
+-98.157444,
+40.769867
+]
+},
+"CBQ_TRUMBULL_NE": {
+"name": "Trumbull, Nebr.",
+"p": [
+-98.277418,
+40.674519
+]
+},
+"CBQ_SHESTAK_NE": {
+"name": "Shestak, Nebr.",
+"p": [
+-96.966977,
+40.581448
+]
+},
+"CBQ_WILBER_NE": {
+"name": "Wilber, Nebr.",
+"p": [
+-96.960085,
+40.480929
+]
+},
+"CBQ_DE_WITT_NE": {
+"name": "De Witt, Nebr.",
+"p": [
+-96.919804,
+40.3969
+]
+},
+"CBQ_HOAG_NE": {
+"name": "Hoag, Nebr.",
+"p": [
+-96.821838,
+40.310156
+]
+},
+"CBQ_BEATRICE_NE": {
+"name": "Beatrice, Nebr.",
+"p": [
+-96.75212,
+40.267584
+]
+},
+"CBQ_BLUE_SPRINGS_NE": {
+"name": "Blue Springs, Nebr.",
+"p": [
+-96.663992,
+40.134218
+]
+},
+"CBQ_LANHAM_NE": {
+"name": "Lanham, Nebr.",
+"p": [
+-96.876082,
+40.004633
+]
+},
+"CBQ_HANOVER_KS": {
+"name": "Hanover, Kan.",
+"p": [
+-96.878683,
+39.894297
+]
+},
+"CBQ_WASHINGTON_KS": {
+"name": "Washington, Kan.",
+"p": [
+-97.051557,
+39.82192
+]
+},
+"CBQ_MORROWVILLE_KS": {
+"name": "Morrowville, Kan.",
+"p": [
+-97.176119,
+39.846617
+]
+},
+"CBQ_HADDAM_KS": {
+"name": "Haddam, Kan.",
+"p": [
+-97.300867,
+39.855298
+]
+},
+"CBQ_CUBA_KS": {
+"name": "Cuba, Kan.",
+"p": [
+-97.456974,
+39.803141
+]
+},
+"CBQ_WAYNE_KS": {
+"name": "Wayne, Kan.",
+"p": [
+-97.545313,
+39.713476
+]
+},
+"CBQ_HOLLIS_KS": {
+"name": "Hollis, Kan.",
+"p": [
+-97.554294,
+39.625947
+]
+},
+"CBQ_CONCORDIA_KS": {
+"name": "Concordia, Kan.",
+"p": [
+-97.657995,
+39.574185
+]
+},
+"CBQ_BENEDICT_NE": {
+"name": "Benedict, Nebr.",
+"p": [
+-97.60714,
+41.005462
+]
+},
+"CBQ_MCCOOL_JUNCTION_NE": {
+"name": "McCool Junction, Nebr.",
+"p": [
+-97.588167,
+40.753598
+]
+},
+"CBQ_LUSHTON_NE": {
+"name": "Lushton, Nebr.",
+"p": [
+-97.718955,
+40.72404
+]
+},
+"CBQ_BIXBY_NE": {
+"name": "Bixby, Nebr.",
+"p": [
+-97.784961,
+40.660088
+]
+},
+"CBQ_VERONA_NE": {
+"name": "Verona, Nebr.",
+"p": [
+-97.95851,
+40.55741
+]
+},
+"CBQ_CLAY_CENTER_NE": {
+"name": "Clay Center, Nebr.",
+"p": [
+-98.058906,
+40.521948
+]
+},
+"CBQ_AYR_JUNCTION_NE": {
+"name": "Ayr Junction, Nebr.",
+"p": [
+-98.428679,
+40.459785
+]
+},
+"CBQ_ROSELAND_NE": {
+"name": "Roseland, Nebr.",
+"p": [
+-98.554999,
+40.469991
+]
+},
+"CBQ_HOLSTEIN_NE": {
+"name": "Holstein, Nebr.",
+"p": [
+-98.64759,
+40.46339
+]
+},
+"CBQ_NORMAN_NE": {
+"name": "Norman, Nebr.",
+"p": [
+-98.795056,
+40.480258
+]
+},
+"CBQ_SOUTH_MINDEN_NE": {
+"name": "South Minden, Nebr.",
+"p": [
+-98.944592,
+40.492541
+]
+},
+"CBQ_KEENE_NE": {
+"name": "Keene, Nebr.",
+"p": [
+-99.064473,
+40.426372
+]
+},
+"CBQ_WILCOX_NE": {
+"name": "Wilcox, Nebr.",
+"p": [
+-99.168759,
+40.36297
+]
+},
+"CBQ_RAGAN_NE": {
+"name": "Ragan, Nebr.",
+"p": [
+-99.289884,
+40.308865
+]
+},
+"CBQ_HUNTLEY_NE": {
+"name": "Huntley, Nebr.",
+"p": [
+-99.290917,
+40.209106
+]
+},
+"CBQ_FERRY_NE": {
+"name": "Ferry, Nebr.",
+"p": [
+-96.419336,
+42.43785
+]
+},
+"CBQ_WILLIS_NE": {
+"name": "Willis, Nebr.",
+"p": [
+-96.639822,
+42.470776
+]
+},
+"CBQ_WATERBURY_NE": {
+"name": "Waterbury, Nebr.",
+"p": [
+-96.750967,
+42.462711
+]
+},
+"CBQ_STEBBINS_NE": {
+"name": "Stebbins, Nebr.",
+"p": [
+-96.840517,
+42.4196
+]
+},
+"CBQ_ALLEN_NE": {
+"name": "Allen, Nebr.",
+"p": [
+-96.855286,
+42.41235
+]
+},
+"CBQ_DIXON_NE": {
+"name": "Dixon, Nebr.",
+"p": [
+-97.002137,
+42.414742
+]
+},
+"CBQ_LAUREL_NE": {
+"name": "Laurel, Nebr.",
+"p": [
+-97.089899,
+42.431464
+]
+},
+"CBQ_BELDEN_NE": {
+"name": "Belden, Nebr.",
+"p": [
+-97.216753,
+42.413385
+]
+},
+"CBQ_WAREHAM_NE": {
+"name": "Wareham, Nebr.",
+"p": [
+-97.270052,
+42.40149
+]
+},
+"CBQ_RANDOLPH_NE": {
+"name": "Randolph, Nebr.",
+"p": [
+-97.359619,
+42.381195
+]
+},
+"CBQ_MCLEAN_NE": {
+"name": "McLean, Nebr.",
+"p": [
+-97.470073,
+42.388708
+]
+},
+"CBQ_OSMOND_NE": {
+"name": "Osmond, Nebr.",
+"p": [
+-97.594671,
+42.356411
+]
+},
+"CBQ_BRESLAU_NE": {
+"name": "Breslau, Nebr.",
+"p": [
+-97.711847,
+42.349552
+]
+},
+"CBQ_PLAINVIEW_NE": {
+"name": "Plainview, Nebr.",
+"p": [
+-97.791164,
+42.346265
+]
+},
+"CBQ_BRUNSWICK_NE": {
+"name": "Brunswick, Nebr.",
+"p": [
+-97.982843,
+42.33992
+]
+},
+"CBQ_ROYAL_NE": {
+"name": "Royal, Nebr.",
+"p": [
+-98.137054,
+42.330268
+]
+},
+"CBQ_ORCHARD_NE": {
+"name": "Orchard, Nebr.",
+"p": [
+-98.253507,
+42.336518
+]
+},
+"CBQ_PAGE_NE": {
+"name": "Page, Nebr.",
+"p": [
+-98.424345,
+42.401785
+]
+},
+"CBQ_ONEILL_NE": {
+"name": "O'Neill, Nebr.",
+"p": [
+-98.647905,
+42.454071
+]
+},
+"CBQ_MILLIGAN_NE": {
+"name": "Milligan, Nebr.",
+"p": [
+-97.394568,
+40.506164
+]
+},
+"CBQ_TOBIAS_NE": {
+"name": "Tobias, Nebr.",
+"p": [
+-97.333199,
+40.416471
+]
+},
+"CBQ_DAYKIN_NE": {
+"name": "Daykin, Nebr.",
+"p": [
+-97.297126,
+40.322608
+]
+},
+"CBQ_HELVEY_NE": {
+"name": "Helvey, Nebr.",
+"p": [
+-97.259553,
+40.276559
+]
+},
+"CBQ_GENEVA_NE": {
+"name": "Geneva, Nebr.",
+"p": [
+-97.60661,
+40.519285
+]
+},
+"CBQ_STRANG_NE": {
+"name": "Strang, Nebr.",
+"p": [
+-97.597819,
+40.415932
+]
+},
+"CBQ_BRUNING_NE": {
+"name": "Bruning, Nebr.",
+"p": [
+-97.567308,
+40.328089
+]
+},
+"CBQ_BELVIDERE_NE": {
+"name": "Belvidere, Nebr.",
+"p": [
+-97.554095,
+40.243792
+]
+},
+"CBQ_HEBRON_NE": {
+"name": "Hebron, Nebr.",
+"p": [
+-97.595566,
+40.167498
+]
+},
+"CBQ_WANN_NE": {
+"name": "Wann, Nebr.",
+"p": [
+-96.356271,
+41.146696
+]
+},
+"CBQ_YUTAN_NE": {
+"name": "Yutan, Nebr.",
+"p": [
+-96.39528,
+41.245765
+]
+},
+"CBQ_LESHARA_NE": {
+"name": "Leshara, Nebr.",
+"p": [
+-96.425449,
+41.328015
+]
+},
+"CBQ_FREMONT_NE": {
+"name": "Fremont, Nebr.",
+"p": [
+-96.50785,
+41.432276
+]
+},
+"CBQ_NICKERSON_NE": {
+"name": "Nickerson, Nebr.",
+"p": [
+-96.467889,
+41.535054
+]
+},
+"CBQ_WINSLOW_NE": {
+"name": "Winslow, Nebr.",
+"p": [
+-96.507106,
+41.614925
+]
+},
+"CBQ_UEHLING_NE": {
+"name": "Uehling, Nebr.",
+"p": [
+-96.505043,
+41.738444
+]
+},
+"CBQ_OAKLAND_NE": {
+"name": "Oakland, Nebr.",
+"p": [
+-96.467749,
+41.835998
+]
+},
+"CBQ_LYONS_NE": {
+"name": "Lyons, Nebr.",
+"p": [
+-96.468507,
+41.937309
+]
+},
+"CBQ_ROSALIE_NE": {
+"name": "Rosalie, Nebr.",
+"p": [
+-96.510035,
+42.063645
+]
+},
+"CBQ_WALTHILL_NE": {
+"name": "Walthill, Nebr.",
+"p": [
+-96.485125,
+42.148556
+]
+},
+"CBQ_WINNEBAGO_NE": {
+"name": "Winnebago, Nebr.",
+"p": [
+-96.474851,
+42.234734
+]
+},
+"CBQ_HOMER_NE": {
+"name": "Homer, Nebr.",
+"p": [
+-96.487473,
+42.321293
+]
+},
+"CBQ_DAKOTA_CITY_NE": {
+"name": "Dakota City, Nebr.",
+"p": [
+-96.43524,
+42.401781
+]
+},
+"CBQ_SOUTH_SIOUX_CITY_NE": {
+"name": "South Sioux City, Nebr.",
+"p": [
+-96.419298,
+42.446069
+]
+},
+"GN_SIOUX_CITY_IA": {
+"name": "Sioux City, Iowa",
+"p": [
+-96.39426,
+42.49215
+]
+},
+"CBQ_WEST_QUINCY_MO": {
+"name": "West Quincy, Mo.",
+"p": [
+-91.435774,
+39.933435
+]
+},
+"CBQ_NORTH_HENDERSON_IL": {
+"name": "North Henderson, Ill.",
+"p": [
+-90.46568,
+41.092574
+]
+},
+"CBQ_ALEXIS_IL": {
+"name": "Alexis, Ill.",
+"p": [
+-90.552748,
+41.061929
+]
+},
+"CBQ_GERLAW_IL": {
+"name": "Gerlaw, Ill.",
+"p": [
+-90.607799,
+40.981953
+]
+},
+"CBQ_LARCHLAND_IL": {
+"name": "Larchland, Ill.",
+"p": [
+-90.65249,
+40.821896
+]
+},
+"CBQ_ROSEVILLE_IL": {
+"name": "Roseville, Ill.",
+"p": [
+-90.660142,
+40.731916
+]
+},
+"CBQ_SWAN_CREEK_IL": {
+"name": "Swan Creek, Ill.",
+"p": [
+-90.65262,
+40.666022
+]
+},
+"CBQ_YOUNGSTOWN_IL": {
+"name": "Youngstown, Ill.",
+"p": [
+-90.617309,
+40.659209
+]
+},
+"CBQ_WALNUT_GROVE_IL": {
+"name": "Walnut Grove, Ill.",
+"p": [
+-90.563439,
+40.617335
+]
+},
+"CBQ_KEITHSBURG_IL": {
+"name": "Keithsburg, Ill.",
+"p": [
+-90.926429,
+41.093081
+]
+},
+"CBQ_MILROY_IL": {
+"name": "Milroy, Ill.",
+"p": [
+-90.920965,
+41.011307
+]
+},
+"CBQ_OQUAWKA_IL": {
+"name": "Oquawka, Ill.",
+"p": [
+-90.955021,
+40.934194
+]
+},
+"CBQ_HILDRETH_NE": {
+"name": "Hildreth, Nebr.",
+"p": [
+-99.040954,
+40.339197
+]
+},
+"CBQ_UPLAND_NE": {
+"name": "Upland, Nebr.",
+"p": [
+-98.891028,
+40.318058
+]
+},
+"CBQ_CAMPBELL_NE": {
+"name": "Campbell, Nebr.",
+"p": [
+-98.724045,
+40.301222
+]
+},
+"CBQ_BLADEN_NE": {
+"name": "Bladen, Nebr.",
+"p": [
+-98.594784,
+40.320872
+]
+},
+"CBQ_BLUE_HILL_NE": {
+"name": "Blue Hill, Nebr.",
+"p": [
+-98.450831,
+40.331928
+]
+},
+"CBQ_ROSEMONT_NE": {
+"name": "Rosemont, Nebr.",
+"p": [
+-98.365565,
+40.28592
+]
+},
+"CBQ_LAWRENCE_NE": {
+"name": "Lawrence, Nebr.",
+"p": [
+-98.258088,
+40.290094
+]
+},
+"CBQ_DEWEESE_NE": {
+"name": "Deweese, Nebr.",
+"p": [
+-98.134738,
+40.356129
+]
+},
+"CBQ_EDGAR_NE": {
+"name": "Edgar, Nebr.",
+"p": [
+-97.969547,
+40.367105
+]
+},
+"CBQ_NELSON_NE": {
+"name": "Nelson, Nebr.",
+"p": [
+-98.065326,
+40.200157
+]
+},
+"CBQ_ONG_NE": {
+"name": "Ong, Nebr.",
+"p": [
+-97.843038,
+40.395117
+]
+},
+"CBQ_SHICKLEY_NE": {
+"name": "Shickley, Nebr.",
+"p": [
+-97.731395,
+40.415583
+]
+},
+"CBQ_OHIOWA_NE": {
+"name": "Ohiowa, Nebr.",
+"p": [
+-97.464846,
+40.41593
+]
+},
+"CBQ_WESTERN_NE": {
+"name": "Western, Nebr.",
+"p": [
+-97.191599,
+40.395452
+]
+},
+"CBQ_SWANTON_NE": {
+"name": "Swanton, Nebr.",
+"p": [
+-97.087445,
+40.378701
+]
+},
+"CBQ_GRAF_NE": {
+"name": "Graf, Nebr.",
+"p": [
+-96.095082,
+40.40044
+]
+},
+"CBQ_JOHNSON_NE": {
+"name": "Johnson, Nebr.",
+"p": [
+-95.984223,
+40.409452
+]
+},
+"CBQ_ROHRS_NE": {
+"name": "Rohrs, Nebr.",
+"p": [
+-95.923035,
+40.386337
+]
+},
+"CBQ_AUBURN_NE": {
+"name": "Auburn, Nebr.",
+"p": [
+-95.833878,
+40.372201
+]
+},
+"CBQ_NEMAHA_NE": {
+"name": "Nemaha, Nebr.",
+"p": [
+-95.66007,
+40.342853
+]
+},
+"CBQ_BROWNVILLE_NE": {
+"name": "Brownville, Nebr.",
+"p": [
+-95.654996,
+40.401172
+]
+},
+"CBQ_PERU_NE": {
+"name": "Peru, Nebr.",
+"p": [
+-95.735231,
+40.492944
+]
+},
+"CBQ_BARNEY_NE": {
+"name": "Barney, Nebr.",
+"p": [
+-95.783988,
+40.538493
+]
+},
+"CBQ_WOODRUFF_KS": {
+"name": "Woodruff, Kan.",
+"p": [
+-99.439866,
+39.989145
+]
+},
+"CBQ_LONG_ISLAND_KS": {
+"name": "Long Island, Kan.",
+"p": [
+-99.55143,
+39.944532
+]
+},
+"CBQ_ALMENA_KS": {
+"name": "Almena, Kan.",
+"p": [
+-99.715367,
+39.885136
+]
+},
+"CBQ_CALVERT_KS": {
+"name": "Calvert, Kan.",
+"p": [
+-99.7682,
+39.847294
+]
+},
+"CBQ_NORTON_KS": {
+"name": "Norton, Kan.",
+"p": [
+-99.892301,
+39.831097
+]
+},
+"CBQ_NORCATUR_KS": {
+"name": "Norcatur, Kan.",
+"p": [
+-100.184307,
+39.841566
+]
+},
+"CBQ_KANONA_KS": {
+"name": "Kanona, Kan.",
+"p": [
+-100.393678,
+39.796685
+]
+},
+"CBQ_OBERLIN_KS": {
+"name": "Oberlin, Kan.",
+"p": [
+-100.527742,
+39.817102
+]
+},
+"CBQ_STAMFORD_NE": {
+"name": "Stamford, Nebr.",
+"p": [
+-99.605947,
+40.129895
+]
+},
+"CBQ_HOLLINGER_NE": {
+"name": "Hollinger, Nebr.",
+"p": [
+-99.723241,
+40.160585
+]
+},
+"CBQ_BEAVER_CITY_NE": {
+"name": "Beaver City, Nebr.",
+"p": [
+-99.825779,
+40.131246
+]
+},
+"CBQ_HENDLEY_NE": {
+"name": "Hendley, Nebr.",
+"p": [
+-99.972414,
+40.127569
+]
+},
+"CBQ_WILSONVILLE_NE": {
+"name": "Wilsonville, Nebr.",
+"p": [
+-100.117562,
+40.110183
+]
+},
+"CBQ_LEBANON_NE": {
+"name": "Lebanon, Nebr.",
+"p": [
+-100.285506,
+40.051152
+]
+},
+"CBQ_DANBURY_NE": {
+"name": "Danbury, Nebr.",
+"p": [
+-100.411651,
+40.037799
+]
+},
+"CBQ_MARION_NE": {
+"name": "Marion, Nebr.",
+"p": [
+-100.479312,
+40.014426
+]
+},
+"CBQ_CEDAR_BLUFFS_KS": {
+"name": "Cedar Bluffs, Kan.",
+"p": [
+-100.560483,
+39.980701
+]
+},
+"CBQ_TRAER_KS": {
+"name": "Traer, Kan.",
+"p": [
+-100.667283,
+39.924166
+]
+},
+"CBQ_HERNDON_KS": {
+"name": "Herndon, Kan.",
+"p": [
+-100.794283,
+39.904351
+]
+},
+"CBQ_LUDELL_KS": {
+"name": "Ludell, Kan.",
+"p": [
+-100.962305,
+39.847995
+]
+},
+"CBQ_ATWOOD_KS": {
+"name": "Atwood, Kan.",
+"p": [
+-101.046442,
+39.823111
+]
+},
+"CBQ_BLAKEMAN_KS": {
+"name": "Blakeman, Kan.",
+"p": [
+-101.121228,
+39.821978
+]
+},
+"CBQ_BEARDSLEY_KS": {
+"name": "Beardsley, Kan.",
+"p": [
+-101.235818,
+39.81298
+]
+},
+"CBQ_MCDONALD_KS": {
+"name": "McDonald, Kan.",
+"p": [
+-101.378969,
+39.780997
+]
+},
+"CBQ_BIRD_CITY_KS": {
+"name": "Bird City, Kan.",
+"p": [
+-101.525225,
+39.756749
+]
+},
+"CBQ_WHEELER_KS": {
+"name": "Wheeler, Kan.",
+"p": [
+-101.711479,
+39.764171
+]
+},
+"CBQ_SAINT_FRANCIS_KS": {
+"name": "Saint Francis, Kan.",
+"p": [
+-101.810049,
+39.772036
+]
+},
+"CBQ_LOOMIS_NE": {
+"name": "Loomis, Nebr.",
+"p": [
+-99.50106,
+40.476737
+]
+},
+"CBQ_BERTRAND_NE": {
+"name": "Bertrand, Nebr.",
+"p": [
+-99.63311,
+40.528395
+]
+},
+"CBQ_SMITHFIELD_NE": {
+"name": "Smithfield, Nebr.",
+"p": [
+-99.74349,
+40.571237
+]
+},
+"CBQ_ELWOOD_NE": {
+"name": "Elwood, Nebr.",
+"p": [
+-99.860437,
+40.591505
+]
+},
+"CBQ_EUSTIS_NE": {
+"name": "Eustis, Nebr.",
+"p": [
+-100.043625,
+40.667986
+]
+},
+"CBQ_FARNAM_NE": {
+"name": "Farnam, Nebr.",
+"p": [
+-100.219533,
+40.703452
+]
+},
+"CBQ_INGHAM_NE": {
+"name": "Ingham, Nebr.",
+"p": [
+-100.325165,
+40.726909
+]
+},
+"CBQ_MOOREFIELD_NE": {
+"name": "Moorefield, Nebr.",
+"p": [
+-100.400892,
+40.691665
+]
+},
+"CBQ_CURTIS_NE": {
+"name": "Curtis, Nebr.",
+"p": [
+-100.514535,
+40.62812
+]
+},
+"CBQ_MAYWOOD_NE": {
+"name": "Maywood, Nebr.",
+"p": [
+-100.624488,
+40.665581
+]
+},
+"CBQ_WELLFLEET_NE": {
+"name": "Wellfleet, Nebr.",
+"p": [
+-100.732683,
+40.752084
+]
+},
+"CBQ_SOMERSET_NE": {
+"name": "Somerset, Nebr.",
+"p": [
+-100.8668,
+40.828847
+]
+},
+"CBQ_DICKENS_NE": {
+"name": "Dickens, Nebr.",
+"p": [
+-100.99553,
+40.825173
+]
+},
+"CBQ_WALLACE_NE": {
+"name": "Wallace, Nebr.",
+"p": [
+-101.1694,
+40.835792
+]
+},
+"CBQ_ELSIE_NE": {
+"name": "Elsie, Nebr.",
+"p": [
+-101.385323,
+40.845775
+]
+},
+"CBQ_MADRID_NE": {
+"name": "Madrid, Nebr.",
+"p": [
+-101.538188,
+40.851518
+]
+},
+"CBQ_GRANT_NE": {
+"name": "Grant, Nebr.",
+"p": [
+-101.725792,
+40.839026
+]
+},
+"CBQ_BRANDON_NE": {
+"name": "Brandon, Nebr.",
+"p": [
+-101.909873,
+40.804599
+]
+},
+"CBQ_VENANGO_NE": {
+"name": "Venango, Nebr.",
+"p": [
+-102.048508,
+40.760093
+]
+},
+"CBQ_AMHERST_CO": {
+"name": "Amherst, Colo.",
+"p": [
+-102.163302,
+40.682648
+]
+},
+"CBQ_HOLYOKE_CO": {
+"name": "Holyoke, Colo.",
+"p": [
+-102.30524,
+40.586723
+]
+},
+"CBQ_PAOLI_CO": {
+"name": "Paoli, Colo.",
+"p": [
+-102.465924,
+40.611975
+]
+},
+"CBQ_HAXTUN_CO": {
+"name": "Haxtun, Colo.",
+"p": [
+-102.627937,
+40.639424
+]
+},
+"CBQ_FLEMING_CO": {
+"name": "Fleming, Colo.",
+"p": [
+-102.832043,
+40.678786
+]
+},
+"CBQ_LOGAN_CO": {
+"name": "Logan, Colo.",
+"p": [
+-103.354474,
+40.578316
+]
+},
+"CBQ_WILLARD_CO": {
+"name": "Willard, Colo.",
+"p": [
+-103.48702,
+40.554664
+]
+},
+"CBQ_STONEHAM_CO": {
+"name": "Stoneham, Colo.",
+"p": [
+-103.668246,
+40.603344
+]
+},
+"CBQ_NEW_RAYMER_CO": {
+"name": "New Raymer, Colo.",
+"p": [
+-103.852575,
+40.604404
+]
+},
+"CBQ_BUCKINGHAM_CO": {
+"name": "Buckingham, Colo.",
+"p": [
+-103.975707,
+40.621733
+]
+},
+"CBQ_KEOTA_CO": {
+"name": "Keota, Colo.",
+"p": [
+-104.078429,
+40.705459
+]
+},
+"CBQ_GROVER_CO": {
+"name": "Grover, Colo.",
+"p": [
+-104.229133,
+40.876583
+]
+},
+"CBQ_HEREFORD_CO": {
+"name": "Hereford, Colo.",
+"p": [
+-104.320916,
+40.98434
+]
+},
+"CBQ_ARCOLA_WY": {
+"name": "Arcola, Wyo.",
+"p": [
+-104.478579,
+41.103888
+]
+},
+"CBQ_CAMP_STOOL_WY": {
+"name": "Camp Stool, Wyo.",
+"p": [
+-104.592099,
+41.119994
+]
+},
+"CBQ_ALTVAN_WY": {
+"name": "Altvan, Wyo.",
+"p": [
+-104.725903,
+41.117889
+]
+},
+"CBQ_CHEYENNE_WY": {
+"name": "Cheyenne, Wyo.",
+"p": [
+-104.830859,
+41.136328
+]
+},
+"CBQ_WESTMINSTER_CO": {
+"name": "Westminster, Colo.",
+"p": [
+-105.0466,
+39.83505
+]
+},
+"CBQ_SEMPER_CO": {
+"name": "Semper, Colo.",
+"p": [
+-105.079038,
+39.864742
+]
+},
+"CBQ_BROOMFIELD_CO": {
+"name": "Broomfield, Colo.",
+"p": [
+-105.089101,
+39.917813
+]
+},
+"CBQ_COALTON_CO": {
+"name": "Coalton, Colo.",
+"p": [
+-105.123961,
+39.938989
+]
+},
+"CBQ_LOUISVILLE_CO": {
+"name": "Louisville, Colo.",
+"p": [
+-105.130604,
+39.97996
+]
+},
+"CBQ_ARA_CO": {
+"name": "Ara, Colo.",
+"p": [
+-105.25048,
+40.024195
+]
+},
+"CBQ_BOULDER_CO": {
+"name": "Boulder, Colo.",
+"p": [
+-105.278444,
+40.01606
+]
+},
+"CBQ_NIWOT_CO": {
+"name": "Niwot, Colo.",
+"p": [
+-105.171925,
+40.105014
+]
+},
+"CBQ_LONGMONT_CO": {
+"name": "Longmont, Colo.",
+"p": [
+-105.100478,
+40.16037
+]
+},
+"CBQ_BERTHOUD_CO": {
+"name": "Berthoud, Colo.",
+"p": [
+-105.078232,
+40.308864
+]
+},
+"CBQ_CAMPION_CO": {
+"name": "Campion, Colo.",
+"p": [
+-105.081152,
+40.352216
+]
+},
+"CBQ_LOVELAND_CO": {
+"name": "Loveland, Colo.",
+"p": [
+-105.076165,
+40.397739
+]
+},
+"CBQ_FORT_COLLINS_CO": {
+"name": "Fort Collins, Colo.",
+"p": [
+-105.078911,
+40.585081
+]
+},
+"CBQ_WELLINGTON_CO": {
+"name": "Wellington, Colo.",
+"p": [
+-105.00841,
+40.70407
+]
+},
+"CBQ_BULGER_CO": {
+"name": "Bulger, Colo.",
+"p": [
+-104.983789,
+40.789314
+]
+},
+"CBQ_WARRENTON_CO": {
+"name": "Warrenton, Colo.",
+"p": [
+-104.91189,
+40.993124
+]
+},
+"CBQ_SPEER_WY": {
+"name": "Speer, Wyo.",
+"p": [
+-104.899729,
+41.048808
+]
+},
+"CBQ_FORT_FRANCIS_E_WARREN_WY": {
+"name": "Fort Francis E. Warren, Wyo.",
+"p": [
+-104.834578,
+41.13815
+]
+},
+"CBQ_HORSE_CREEK_WY": {
+"name": "Horse Creek, Wyo.",
+"p": [
+-105.185242,
+41.416477
+]
+},
+"CBQ_CHUGWATER_WY": {
+"name": "Chugwater, Wyo.",
+"p": [
+-104.825912,
+41.753081
+]
+},
+"CBQ_WHEATLAND_WY": {
+"name": "Wheatland, Wyo.",
+"p": [
+-104.950981,
+42.05437
+]
+},
+"CBQ_CHILDRESS_TX": {
+"name": "Childress, Tex.",
+"p": [
+-100.206428,
+34.420777
+]
+},
+"CBQ_CAREY_TX": {
+"name": "Carey, Tex.",
+"p": [
+-100.324898,
+34.471225
+]
+},
+"CBQ_ESTELLINE_TX": {
+"name": "Estelline, Tex.",
+"p": [
+-100.432066,
+34.551494
+]
+},
+"CBQ_PLAINS_JUNCTION_TX": {
+"name": "Plains Junction, Tex.",
+"p": [
+-100.429732,
+34.548507
+]
+},
+"CBQ_PARNELL_TX": {
+"name": "Parnell, Tex.",
+"p": [
+-100.59606,
+34.527831
+]
+},
+"CBQ_TAMPICO_TX": {
+"name": "Tampico, Tex.",
+"p": [
+-100.767473,
+34.48362
+]
+},
+"CBQ_TURKEY_TX": {
+"name": "Turkey, Tex.",
+"p": [
+-100.894333,
+34.400487
+]
+},
+"CBQ_QUITAQUE_TX": {
+"name": "Quitaque, Tex.",
+"p": [
+-101.061749,
+34.367381
+]
+},
+"CBQ_EDGIN_TX": {
+"name": "Edgin, Tex.",
+"p": [
+-101.102894,
+34.288664
+]
+},
+"CBQ_JOHNFARRIS_TX": {
+"name": "Johnfarris, Tex.",
+"p": [
+-101.209565,
+34.219188
+]
+},
+"CBQ_SOUTH_PLAINS_TX": {
+"name": "South Plains, Tex.",
+"p": [
+-101.308964,
+34.223609
+]
+},
+"CBQ_STERLEY_TX": {
+"name": "Sterley, Tex.",
+"p": [
+-101.392061,
+34.210879
+]
+},
+"CBQ_CEREAL_TX": {
+"name": "Cereal, Tex.",
+"p": [
+-101.524019,
+34.202504
+]
+},
+"CBQ_PLAINVIEW_TX": {
+"name": "Plainview, Tex.",
+"p": [
+-101.701351,
+34.192867
+]
+},
+"CBQ_EDMONSON_TX": {
+"name": "Edmonson, Tex.",
+"p": [
+-101.904307,
+34.284945
+]
+},
+"CBQ_HART_TX": {
+"name": "Hart, Tex.",
+"p": [
+-102.116687,
+34.385195
+]
+},
+"CBQ_DIMMITT_TX": {
+"name": "Dimmitt, Tex.",
+"p": [
+-102.308517,
+34.551579
+]
+},
+"CBQ_LOCKNEY_TX": {
+"name": "Lockney, Tex.",
+"p": [
+-101.44359,
+34.127907
+]
+},
+"CBQ_BARWISE_TX": {
+"name": "Barwise, Tex.",
+"p": [
+-101.531248,
+33.98965
+]
+},
+"CBQ_PETERSBURG_TX": {
+"name": "Petersburg, Tex.",
+"p": [
+-101.600843,
+33.870949
+]
+},
+"CBQ_BECTON_TX": {
+"name": "Becton, Tex.",
+"p": [
+-101.659753,
+33.770155
+]
+},
+"CBQ_KITALOU_TX": {
+"name": "Kitalou, Tex.",
+"p": [
+-101.727714,
+33.65372
+]
+},
+"CBQ_LUBBOCK_TX": {
+"name": "Lubbock, Tex.",
+"p": [
+-101.84247,
+33.576606
+]
+},
+"CBQ_WHITELEY_TX": {
+"name": "Whiteley, Tex.",
+"p": [
+-101.332938,
+34.348097
+]
+},
+"CBQ_SILVERTON_TX": {
+"name": "Silverton, Tex.",
+"p": [
+-101.297688,
+34.473728
+]
+},
+"CBQ_SMITHDALE_TX": {
+"name": "Smithdale, Tex.",
+"p": [
+-100.198552,
+34.594246
+]
+},
+"CBQ_NEW_LOCO_TX": {
+"name": "New Loco, Tex.",
+"p": [
+-100.207319,
+34.752209
+]
+},
+"CBQ_WELLINGTON_TX": {
+"name": "Wellington, Tex.",
+"p": [
+-100.209927,
+34.856344
+]
+},
+"CBQ_SAMNORWOOD_TX": {
+"name": "Samnorwood, Tex.",
+"p": [
+-100.280863,
+35.048491
+]
+},
+"CBQ_SHAMROCK_TX": {
+"name": "Shamrock, Tex.",
+"p": [
+-100.253725,
+35.214118
+]
+},
+"CBQ_MAGIC_CITY_TX": {
+"name": "Magic City, Tex.",
+"p": [
+-100.371868,
+35.361005
+]
+},
+"CBQ_DENWORTH_TX": {
+"name": "Denworth, Tex.",
+"p": [
+-100.605423,
+35.391856
+]
+},
+"CBQ_LEFORS_TX": {
+"name": "Lefors, Tex.",
+"p": [
+-100.802251,
+35.438689
+]
+},
+"CBQ_ELFCO_TX": {
+"name": "Elfco, Tex.",
+"p": [
+-100.948609,
+35.491568
+]
+},
+"CBQ_PAMPA_TX": {
+"name": "Pampa, Tex.",
+"p": [
+-100.965952,
+35.531817
+]
+},
+"CBQ_ABILENE_TX": {
+"name": "Abilene, Tex.",
+"p": [
+-99.72455,
+32.446331
+]
+},
+"CBQ_HAWLEY_TX": {
+"name": "Hawley, Tex.",
+"p": [
+-99.812434,
+32.61249
+]
+},
+"CBQ_ANSON_TX": {
+"name": "Anson, Tex.",
+"p": [
+-99.890665,
+32.756099
+]
+},
+"CBQ_STAMFORD_TX": {
+"name": "Stamford, Tex.",
+"p": [
+-99.798109,
+32.941561
+]
+},
+"CBQ_HASKELL_TX": {
+"name": "Haskell, Tex.",
+"p": [
+-99.727887,
+33.15688
+]
+},
+"CBQ_WEINERT_TX": {
+"name": "Weinert, Tex.",
+"p": [
+-99.670272,
+33.32252
+]
+},
+"CBQ_MUNDAY_TX": {
+"name": "Munday, Tex.",
+"p": [
+-99.620669,
+33.448525
+]
+},
+"CBQ_GOREE_TX": {
+"name": "Goree, Tex.",
+"p": [
+-99.52806,
+33.463191
+]
+},
+"CBQ_BOMARTON_TX": {
+"name": "Bomarton, Tex.",
+"p": [
+-99.428956,
+33.506499
+]
+},
+"CBQ_SEYMOUR_TX": {
+"name": "Seymour, Tex.",
+"p": [
+-99.262919,
+33.593704
+]
+},
+"CBQ_MABELLE_TX": {
+"name": "Mabelle, Tex.",
+"p": [
+-99.139269,
+33.667598
+]
+},
+"CBQ_FULDA_TX": {
+"name": "Fulda, Tex.",
+"p": [
+-99.023812,
+33.686942
+]
+},
+"CBQ_DUNDEE_TX": {
+"name": "Dundee, Tex.",
+"p": [
+-98.902421,
+33.738788
+]
+},
+"CBQ_MANKINS_TX": {
+"name": "Mankins, Tex.",
+"p": [
+-98.79688,
+33.781215
+]
+},
+"CBQ_HOLLIDAY_TX": {
+"name": "Holliday, Tex.",
+"p": [
+-98.695034,
+33.814883
+]
+},
+"CBQ_MAPLES_TX": {
+"name": "Maples, Tex.",
+"p": [
+-98.529341,
+33.884657
+]
+},
+"CBQ_WICHITA_FALLS_TX": {
+"name": "Wichita Falls, Tex.",
+"p": [
+-98.490734,
+33.915932
+]
+},
+"CBQ_SAGERTON_TX": {
+"name": "Sagerton, Tex.",
+"p": [
+-99.969212,
+33.075573
+]
+},
+"CBQ_OLD_GLORY_TX": {
+"name": "Old Glory, Tex.",
+"p": [
+-100.052689,
+33.130515
+]
+},
+"CBQ_ASPERMONT_TX": {
+"name": "Aspermont, Tex.",
+"p": [
+-100.226977,
+33.147181
+]
+},
+"CBQ_SWENSON_TX": {
+"name": "Swenson, Tex.",
+"p": [
+-100.313484,
+33.205014
+]
+},
+"CBQ_PEACOCK_TX": {
+"name": "Peacock, Tex.",
+"p": [
+-100.398595,
+33.183979
+]
+},
+"CBQ_JAYTON_TX": {
+"name": "Jayton, Tex.",
+"p": [
+-100.571157,
+33.248985
+]
+},
+"CBQ_GIRARD_TX": {
+"name": "Girard, Tex.",
+"p": [
+-100.667748,
+33.362006
+]
+},
+"CBQ_SPUR_TX": {
+"name": "Spur, Tex.",
+"p": [
+-100.857186,
+33.472874
+]
+},
+"DRG_LITTLETON_CO": {
+"name": "Littleton, Colo.",
+"p": [
+-105.014005,
+39.613295
+]
+},
+"ATSF_CASTLE_ROCK_CO": {
+"name": "Castle Rock, Colo.",
+"p": [
+-104.865617,
+39.371954
+]
+},
+"DRG_PALMER_LAKE_CO": {
+"name": "Palmer Lake, Colo.",
+"p": [
+-104.908427,
+39.126454
+]
+},
+"DRG_COLORADO_SPRINGS_CO": {
+"name": "Colorado Springs, Colo.",
+"p": [
+-104.829288,
+38.833847
+]
+},
+"ATSF_PUEBLO_CO": {
+"name": "Pueblo, Colo.",
+"p": [
+-104.613316,
+38.261288
+]
+},
+"DRG_CEDARWOOD_CO": {
+"name": "Cedarwood, Colo.",
+"p": [
+-104.624284,
+37.92326
+]
+},
+"DRG_LASCAR_CO": {
+"name": "Lascar, Colo.",
+"p": [
+-104.753953,
+37.816503
+]
+},
+"DRG_WALSENBURG_CO": {
+"name": "Walsenburg, Colo.",
+"p": [
+-104.787146,
+37.619524
+]
+},
+"CBQ_MAYNE_CO": {
+"name": "Mayne, Colo.",
+"p": [
+-104.716848,
+37.548011
+]
+},
+"CBQ_MONSON_CO": {
+"name": "Monson, Colo.",
+"p": [
+-104.704541,
+37.514495
+]
+},
+"CBQ_RUGBY_CO": {
+"name": "Rugby, Colo.",
+"p": [
+-104.66187,
+37.467174
+]
+},
+"CBQ_LYNN_CO": {
+"name": "Lynn, Colo.",
+"p": [
+-104.637969,
+37.420976
+]
+},
+"CBQ_LUDLOW_CO": {
+"name": "Ludlow, Colo.",
+"p": [
+-104.583544,
+37.333371
+]
+},
+"CBQ_TRINIDAD_CO": {
+"name": "Trinidad, Colo.",
+"p": [
+-104.505024,
+37.172033
+]
+},
+"CBQ_GARCIA_CO": {
+"name": "Garcia, Colo.",
+"p": [
+-104.337129,
+37.149969
+]
+},
+"CBQ_ABEYTA_CO": {
+"name": "Abeyta, Colo.",
+"p": [
+-104.190179,
+37.083841
+]
+},
+"CBQ_TRINCHERA_CO": {
+"name": "Trinchera, Colo.",
+"p": [
+-104.052298,
+37.044753
+]
+},
+"CBQ_WATERVALE_CO": {
+"name": "Watervale, Colo.",
+"p": [
+-103.958085,
+37.016582
+]
+},
+"CBQ_BRANSON_CO": {
+"name": "Branson, Colo.",
+"p": [
+-103.881924,
+37.012537
+]
+},
+"CBQ_FOLSOM_NM": {
+"name": "Folsom, N. Mex.",
+"p": [
+-103.920271,
+36.843375
+]
+},
+"CBQ_DES_MOINES_NM": {
+"name": "Des Moines, N. Mex.",
+"p": [
+-103.83275,
+36.761981
+]
+},
+"CBQ_GRANDE_NM": {
+"name": "Grande, N. Mex.",
+"p": [
+-103.779448,
+36.67252
+]
+},
+"CBQ_GRENVILLE_NM": {
+"name": "Grenville, N. Mex.",
+"p": [
+-103.607777,
+36.589889
+]
+},
+"CBQ_MT_DORA_NM": {
+"name": "Mt. Dora, N. Mex.",
+"p": [
+-103.484356,
+36.519356
+]
+},
+"CBQ_CLAYTON_NM": {
+"name": "Clayton, N. Mex.",
+"p": [
+-103.185927,
+36.4511
+]
+},
+"CBQ_TEXLINE_TX": {
+"name": "Texline, Tex.",
+"p": [
+-103.023174,
+36.374749
+]
+},
+"ATSF_COLORADO_SPRINGS_CO": {
+"name": "Colorado Springs (Santa Fe), Colo.",
+"p": [
+-104.813367,
+38.834138
+]
+},
+"CBQ_PERICO_TX": {
+"name": "Perico, Tex.",
+"p": [
+-102.863685,
+36.274985
+]
+},
+"CBQ_DALHART_TX": {
+"name": "Dalhart, Tex.",
+"p": [
+-102.513734,
+36.059368
+]
+},
+"CBQ_HARTLEY_TX": {
+"name": "Hartley, Tex.",
+"p": [
+-102.397714,
+35.885907
+]
+},
+"CBQ_CHANNING_TX": {
+"name": "Channing, Tex.",
+"p": [
+-102.331559,
+35.683576
+]
+},
+"CBQ_BOYS_RANCH_TX": {
+"name": "Boys Ranch, Tex.",
+"p": [
+-102.304198,
+35.539812
+]
+},
+"CBQ_TASCOSA_TX": {
+"name": "Tascosa, Tex.",
+"p": [
+-102.248805,
+35.510483
+]
+},
+"CBQ_AMARILLO_TX": {
+"name": "Amarillo, Tex.",
+"p": [
+-101.833469,
+35.213049
+]
+},
+"CBQ_WASHBURN_TX": {
+"name": "Washburn, Tex.",
+"p": [
+-101.579674,
+35.178812
+]
+},
+"CBQ_CLAUDE_TX": {
+"name": "Claude, Tex.",
+"p": [
+-101.362518,
+35.112642
+]
+},
+"CBQ_GOODNIGHT_TX": {
+"name": "Goodnight, Tex.",
+"p": [
+-101.18806,
+35.034858
+]
+},
+"CBQ_ASHTOLA_TX": {
+"name": "Ashtola, Tex.",
+"p": [
+-101.044456,
+35.007065
+]
+},
+"CBQ_CLARENDON_TX": {
+"name": "Clarendon, Tex.",
+"p": [
+-100.88705,
+34.939372
+]
+},
+"CBQ_LELIA_LAKE_TX": {
+"name": "Lelia Lake, Tex.",
+"p": [
+-100.773449,
+34.902558
+]
+},
+"CBQ_HEDLEY_TX": {
+"name": "Hedley, Tex.",
+"p": [
+-100.663709,
+34.867695
+]
+},
+"CBQ_GILES_TX": {
+"name": "Giles, Tex.",
+"p": [
+-100.589034,
+34.81918
+]
+},
+"CBQ_MEMPHIS_TX": {
+"name": "Memphis, Tex.",
+"p": [
+-100.53418,
+34.724936
+]
+},
+"CBQ_NEWLIN_TX": {
+"name": "Newlin, Tex.",
+"p": [
+-100.453934,
+34.592553
+]
+},
+"CBQ_KIRKLAND_TX": {
+"name": "Kirkland, Tex.",
+"p": [
+-100.061019,
+34.380566
+]
+},
+"CBQ_GOODLETT_TX": {
+"name": "Goodlett, Tex.",
+"p": [
+-99.887558,
+34.332479
+]
+},
+"CBQ_ACME_TX": {
+"name": "Acme, Tex.",
+"p": [
+-99.823974,
+34.316282
+]
+},
+"CBQ_QUANAH_TX": {
+"name": "Quanah, Tex.",
+"p": [
+-99.73986,
+34.300174
+]
+},
+"CBQ_CHILLICOTHE_TX": {
+"name": "Chillicothe, Tex.",
+"p": [
+-99.516347,
+34.258068
+]
+},
+"CBQ_VERNON_TX": {
+"name": "Vernon, Tex.",
+"p": [
+-99.265709,
+34.157967
+]
+},
+"CBQ_OKLAUNION_TX": {
+"name": "Oklaunion, Tex.",
+"p": [
+-99.131423,
+34.125123
+]
+},
+"CBQ_HARROLD_TX": {
+"name": "Harrold, Tex.",
+"p": [
+-99.026148,
+34.077436
+]
+},
+"CBQ_ELECTRA_TX": {
+"name": "Electra, Tex.",
+"p": [
+-98.918779,
+34.028708
+]
+},
+"CBQ_IOWA_PARK_TX": {
+"name": "Iowa Park, Tex.",
+"p": [
+-98.669401,
+33.950947
+]
+},
+"CBQ_HENRIETTA_TX": {
+"name": "Henrietta, Tex.",
+"p": [
+-98.199982,
+33.807663
+]
+},
+"CBQ_BELLEVUE_TX": {
+"name": "Bellevue, Tex.",
+"p": [
+-98.015715,
+33.637452
+]
+},
+"CBQ_BOWIE_TX": {
+"name": "Bowie, Tex.",
+"p": [
+-97.849662,
+33.557897
+]
+},
+"CBQ_SUNSET_TX": {
+"name": "Sunset, Tex.",
+"p": [
+-97.765348,
+33.45329
+]
+},
+"CBQ_ALVORD_TX": {
+"name": "Alvord, Tex.",
+"p": [
+-97.693834,
+33.359241
+]
+},
+"CBQ_DECATUR_TX": {
+"name": "Decatur, Tex.",
+"p": [
+-97.580517,
+33.235989
+]
+},
+"CBQ_RHOME_TX": {
+"name": "Rhome, Tex.",
+"p": [
+-97.470911,
+33.054021
+]
+},
+"RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.3262,
+32.7462
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.808488,
+32.776039
+]
+}
+}
+}

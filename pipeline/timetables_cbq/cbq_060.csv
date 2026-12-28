@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 60 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=57 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=58 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Palmer, Nebr.|CBQ_PALMER_NE",1,E,10.00a,12.25p
+10.0,"St. Paul, Nebr.|CBQ_ST_PAUL_NE",0,E,10.30a,12.00p
+19.0,"Farwell, Nebr.|CBQ_FARWELL_NE",0,E,11.05a,11.35a
+29.0,"Ashton, Nebr.|CBQ_ASHTON_NE",0,E,11.35a,11.10a
+40.0,"Loup City, Nebr.|CBQ_LOUP_CITY_NE",1,E,12.35p,10.45a
+53.0,"Arcadia, Nebr.|CBQ_ARCADIA_NE",0,E,1.20p,10.00a
+64.0,"Comstock, Nebr.|CBQ_COMSTOCK_NE",0,E,1.55p,9.25a
+73.0,"Sargent, Nebr.|CBQ_SARGENT_NE",1,E,2.20p,9.00a

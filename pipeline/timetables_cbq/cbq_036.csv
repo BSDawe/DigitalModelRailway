@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=112 dir=down days="ex Sun" kind=motor
+#train col=c1 num=111 dir=up days="ex Sun" kind=motor
+#train col=c2 num=107 dir=up days="Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2
+0.0,"Lamoni, Iowa|CBQ_LAMONI_IA",1,E,8.40a,10.18p,10.18p
+3.0,"Giles, Iowa|CBQ_GILES_IA",0,E,8.50a,10.08p,10.08p
+7.0,"Andover, Mo.|CBQ_ANDOVER_MO",0,E,f8.58a,f9.55p,f9.55p
+14.0,"Blythedale, Mo.|CBQ_BLYTHEDALE_MO",0,E,9.10a,9.39p,9.39p
+21.0,"Ridgeway, Mo.|CBQ_RIDGEWAY_MO",0,E,9.22a,9.23p,9.23p
+32.0,"Bethany, Mo.|CBQ_BETHANY_MO",1,E,9.55a,9.00p,9.00p
+40.0,"New Hampton, Mo.|CBQ_NEW_HAMPTON_MO",0,E,10.13a,8.35p,8.35p
+49.0,"Albany, Mo.|CBQ_ALBANY_MO",1,E,10.35a,8.15p,8.15p
+51.0,"Albany Junction, Mo.|CBQ_ALBANY_JUNCTION_MO",0,E,10.38a,8.07p,8.07p
+53.0,"Darlington, Mo.|CBQ_DARLINGTON_MO",0,E,10.43a,8.02p,8.02p
+61.0,"Ford City, Mo.|CBQ_FORD_CITY_MO",0,E,10.59a,7.50p,7.50p
+66.0,"King City, Mo.|CBQ_KING_CITY_MO",1,E,11.11a,7.39p,7.39p
+73.0,"Union Star, Mo.|CBQ_UNION_STAR_MO",0,E,11.24a,7.23p,7.23p
+83.0,"Cosby, Mo.|CBQ_COSBY_MO",0,E,11.45a,7.02p,7.02p
+98.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,12.20p,6.30p,6.30p

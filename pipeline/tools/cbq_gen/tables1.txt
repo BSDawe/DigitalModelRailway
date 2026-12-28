@@ -1,0 +1,77 @@
+# The Chicago, Burlington & Quincy, Official Guide, May 1948, pages 1027 - 1029: Table 1 and on. Nos. 39, 11, 40, 10 and 6 by Plattsmouth, the others by Council Bluffs. No. 5 and No. 2 go on at Burlington as 41 / 42's train to Hannibal (Table 9).
+= T1 Chicago - Omaha by Council Bluffs
+0 Chicago;38 Aurora;40 Montgomery;46 Bristol (Ill.);52 Plano;56 Sandwich;59 Somonauk;66 Leland;72 Earlville;78 Meriden;83 Mendota;92 Arlington (Ill.);96 Zearing;99 Malden;104 Princeton;111 Wyanet;117 Buda;123 Neponset;131 Kewanee;139 Galva;147 Altona;151 Oneida;155 Wataga;162 Galesburg;172 Cameron (Ill.);179 Monmouth;185 Kirkwood;191 Biggsville;196 Gladstone;206 Burlington;210 West Burlington;215 Middletown;219 Danville (Iowa);225 New London;233 Mount Pleasant;240 Rome;244 Lockridge;255 Fairfield (Iowa);262 Bernhart;266 Batavia;274 Agency City;280 Ottumwa;288 Chillicothe (Iowa);291 Dudley;300 Avery;304 Albia;319 Melrose;327 Russell;335 Chariton;343 Lucas;351 Woodburn;360 Osceola;371 Murray;376 Thayer;384 Afton;393 Creston;399 Cromwell;407 Prescott (Iowa);414 Corning (Iowa);418 Brooks (Iowa);423 Nodaway (Iowa);428 Villisca;435 Stanton;443 Red Oak;452 Emerson;457 Hastings (Iowa);462 Malvern;472 Glenwood;475 Pacific Junction;492 Council Bluffs;493 Council Bluffs Transfer;496 Omaha
+> t01w
+33 S p: @Chicago 2.45 4.05/4.13 4.16 4.24 4.33 4.40 4.45 4.53 5.02 5.09 5.17
+5 D p: Chicago 4.40;Sandwich 5.28;Mendota a5.54;Princeton a6.16;Kewanee a6.43;Galesburg a7.14/7.17;Monmouth a7.35;Burlington a8.02
+9 D a: @Chicago 9.05 9.51/9.56 - - 10.13 10.20 10.26 10.34 10.44 - 11.00 11.09 11.15 11.21 11.31 11.40 11.49 11.58 12.15 12.23 - - - 1.05
+7 D a: Chicago 12.30;Aurora 1.16/1.26;Plano 1.42;Sandwich 1.50;Mendota 2.32;Princeton 3.03;Kewanee 3.53;Galva 4.15;@Galesburg 4.45/5.00 f5.13 5.27 5.37 f5.47 f5.57 6.10/6.40 - - 7.03 7.15 7.35 - f7.48 8.10 - 8.25 - 8.45/9.00 - - - 9.40 10.01 10.13 10.32 10.45 10.57 11.17 11.32 f11.40 11.50 12.05/12.20 - x12.37 12.47 - - 1.10 x1.20 1.40 1.58 2.09 2.19 2.38 f2.47 3.13 3.40 3.55
+3 D p Ak-Sar-Ben: Chicago 10.00;Aurora 10.46/10.48;Mendota 11.26;Kewanee 12.15;Galesburg 12.45/1.00;Monmouth f1.20;Burlington 1.50;Ottumwa 3.06/3.10;Creston 5.10/5.20;Red Oak x6.14;Council Bluffs x7.15;Council Bluffs Transfer 7.45;Omaha 8.00
+15 D p Fast Mail: Chicago 8.00;Galesburg 10.20/10.35;Burlington 11.17/11.32;Mount Pleasant 12.14;Fairfield (Iowa) 12.50;Ottumwa 1.24/1.39;Albia 2.24;Chariton 3.10;Osceola 3.48;Creston 4.25/4.35;Corning (Iowa) 5.03;Villisca 5.25;Red Oak 5.55;Council Bluffs Transfer 7.30;Omaha 7.45
+55 D p American Royal: Chicago 6.30;Aurora 7.16/7.20;Mendota 8.04;Princeton 8.30;Buda 8.50;Kewanee 9.15;Galva 9.27;Galesburg 9.58
+1 D p Denver Zephyr: Chicago 5.30;Aurora x6.04;Galesburg 7.40/7.42;Burlington 8.24;Ottumwa 9.30/9.32;Creston 11.20/11.22;Red Oak x12.04;Council Bluffs x12.48;Council Bluffs Transfer 1.00;Omaha 1.10
+19 D a: Chicago 11.30;Kewanee a1.23;Galesburg a1.53/2.00;Burlington 2.47;Ottumwa 4.00/4.03;Albia 4.32;Chariton 5.11;Osceola 5.44;Creston 6.19/6.24;Corning (Iowa) 6.48;Villisca 7.06;Red Oak 7.31;Council Bluffs f8.28;Council Bluffs Transfer 8.50;Omaha 9.05
+M91 S a: @Creston 7.30 7.45 8.00 8.40 8.50 9.01 9.35 9.55 10.30
+> t01e up
+12 D p Nebraska Zephyr: Omaha 12.15;Council Bluffs 12.29;Red Oak 1.18;Creston 2.03/2.05;Chariton 2.57;Ottumwa 3.53/3.55;Fairfield (Iowa) 4.21;Burlington 5.10;Galesburg 5.55/6.00;Kewanee 6.36;Aurora x7.57;Chicago 8.45
+14 D p: Omaha 6.15;@Creston 9.35/9.48 9.22 9.08 8.56 8.44 8.36 8.28 8.10 8.00 f7.30 7.23 7.16 7.02 6.55;Afton 10.03;Murray 10.19;Osceola 10.40;Chariton 11.25;Albia 12.15;Ottumwa 12.43/12.48;Fairfield (Iowa) 1.23;Mount Pleasant 1.48;Burlington 2.30;Monmouth 3.07;Galesburg 3.35/3.55;Galva 4.22;Kewanee y4.34;Princeton 5.03;Mendota 5.24;Aurora 6.10/6.13;Chicago 7.00
+30 D p Ak-Sar-Ben: Omaha 10.30;Council Bluffs 10.46;Creston 12.35/12.42;Ottumwa 2.47/2.50;Burlington 4.10;Galesburg 5.00/5.10;Aurora 7.16;Chicago 8.00
+56 D a American Royal: Galesburg 5.20;Kewanee 5.58;Princeton g6.26;Aurora a7.40/7.44;Chicago 8.30
+4 D a: @Chicago 11.00 10.07/10.12 f10.03 9.55 9.46 9.34 9.25 9.15 9.05 - 8.50 8.31 8.22 8.15 8.08 7.56 7.46 7.33 7.22 7.08 6.54 6.48 6.41 6.30
+2 D a: Burlington 8.05;Monmouth a8.31;Galesburg a8.51/8.54;Galva a9.12;Kewanee a9.23;Princeton a9.45;Mendota a10.03;Plano 10.34;Aurora a10.54/10.55;Chicago 11.35
+32 S a: @Chicago 6.40 5.33/5.39 f5.28 5.21 5.11 5.03 4.57 4.48 4.39 4.31 4.25
+= T1c Chicago - Omaha by Plattsmouth
+0 Chicago;38 Aurora;83 Mendota;104 Princeton;117 Buda;131 Kewanee;139 Galva;162 Galesburg;172 Cameron (Ill.);179 Monmouth;185 Kirkwood;191 Biggsville;196 Gladstone;206 Burlington;210 West Burlington;215 Middletown;219 Danville (Iowa);225 New London;233 Mount Pleasant;240 Rome;244 Lockridge;255 Fairfield (Iowa);266 Batavia;274 Agency City;280 Ottumwa;304 Albia;335 Chariton;360 Osceola;393 Creston;414 Corning (Iowa);428 Villisca;443 Red Oak;475 Pacific Junction;480 Plattsmouth;501 Omaha
+> t01w_p
+39 D p Exposition Flyer: Chicago 1.30;Galesburg a3.50/3.57;Burlington a4.43;Ottumwa a5.56/5.58;Osceola x7.20;Creston a7.53/7.59;Omaha 10.00
+11 D p Nebraska Zephyr: Chicago 12.45;Galesburg 3.00/3.05;Monmouth 3.25;Burlington 3.55;Mount Pleasant 4.25;Fairfield (Iowa) 4.47;Ottumwa 5.15/5.17;Creston 7.10/7.13;Omaha 9.15
+> t01e_p up
+40 D p Exposition Flyer: Omaha 11.59;Red Oak n1.27;Creston 2.15/2.20;Osceola n2.50;Chariton n3.15;Ottumwa 4.30/4.33;Burlington 5.58;Monmouth n6.30;Galesburg 6.55/7.00;Kewanee n7.32;Princeton n7.57;Mendota n8.18;Aurora 8.58/9.00;Chicago 9.45
+10 D a Denver Zephyr: Omaha 12.45;Creston 2.35/2.37;Ottumwa 4.21/4.23;Burlington 5.33;Galesburg 6.16/6.18;Aurora n7.55;Chicago 8.35
+6 D a: Omaha 9.15;Plattsmouth 9.41;Red Oak 10.32;Villisca 10.55;Corning (Iowa) 11.11;Creston 11.35/11.40;Osceola 12.18;Chariton 12.51;Albia 1.27;Ottumwa 1.55/2.00;Agency City 2.10;Batavia 2.19;Fairfield (Iowa) 2.38;Lockridge f2.48;Rome f2.52;Mount Pleasant 3.09;New London 3.21;Danville (Iowa) 3.31;Middletown f3.35;West Burlington f3.42;Burlington 3.50/4.05;Gladstone f4.15;Biggsville f4.21;Kirkwood 4.34;Monmouth 4.50;Cameron (Ill.) f4.58;Galesburg 5.15/5.35;Galva 6.08;Kewanee 6.25;Buda 6.42;Princeton 7.00;Mendota 7.30;Aurora 8.20/8.25;Chicago 9.15
+= T1d Omaha - Denver
+0 Omaha;4 South Omaha;8 Ralston;15 Chalco;21 Gretna;25 Melia;31 Ashland;38 Greenwood;43 Waverly (Neb.);50 Havelock;55 Lincoln;65 Denton;75 Crete;84 Dorchester;93 Friend;101 Exeter;108 Fairmont;115 Grafton;123 Sutton;128 Saronville;136 Harvard;143 Inland;152 Hastings (Neb.);155 Ingleside;158 Juniata;167 Kenesaw;174 Heartwell;184 Minden;193 Axtell;200 Funk;206 Holdrege;214 Atlanta (Neb.);222 Mascot;230 Oxford;237 Edison;244 Arapahoe;250 Holbrook;258 Cambridge (Neb.);266 Bartley;272 Indianola (Neb.);283 McCook!M;294 Culbertson;305 Trenton (Neb.);317 Stratton;326 Max;335 Benkelman;345 Parks;357 Haigler;366 Laird;373 Wray;388 Eckley;400 Yuma;413 Otis;426 Akron;450 Brush;460 Fort Morgan;474 Wiggins;491 Roggen;501 Keenesburg;508 Hudson;520 Barr;531 Derby (Colo.);538 Denver
+> t01w_d
+3-b D p: Omaha 4.45;Ashland 5.27;Lincoln 6.00/6.30;@Crete e6.56 j7.06 j7.16 j7.25 7.42 j7.50 8.06 j8.11 8.20;Hastings (Neb.) 8.38/8.55;Minden 9.33;Holdrege 10.25;Oxford 11.10;@McCook 12.05/11.25 11.40 11.55 12.10 12.28 12.44 1.01 1.14 1.25 1.34 2.09 2.30 2.47 3.15 3.55;Denver 6.00
+15 D a: @Omaha 8.45 f8.53 f8.58 f9.06 f9.14 - 9.30 f9.39 f9.47 b9.55 10.05
+3 D a Ak-Sar-Ben: Omaha 8.15;Ashland 8.54;Lincoln 9.20
+5-b D a Pioneer Zephyr: @Lincoln 11.15 11.30 11.51 12.06 12.21 12.34 12.46 12.57 1.14 1.22 1.35 1.51 2.05/2.15 2.20 2.27 2.40 2.50 3.03 3.15 3.25 3.45 3.55 4.05 4.25 4.35 4.46 4.55 5.10 5.22 5.33 5.50
+1 D a Denver Zephyr: Omaha 1.15;Lincoln 2.12/2.19;Hastings (Neb.) 3.44/3.46;Holdrege x4.30;McCook 5.38/4.40;Fort Morgan 7.15;Denver 8.30
+39 D p Exposition Flyer: Omaha 10.35;Ashland j11.12;Lincoln 11.45/12.08;Fairmont 1.15;Harvard 1.39;Hastings (Neb.) 2.03/2.15;Minden f2.46;Holdrege 3.28;Oxford 4.10;McCook 5.00/4.10;Akron 6.30;Denver 8.20
+11 D p Nebraska Zephyr: Omaha 9.40;Lincoln 10.40
+15-b D a: @Oxford 6.30 6.44 6.59 7.11 7.26 7.42 7.55 8.15
+301 D a: @Brush 4.35 4.52 5.13 5.38 5.50 6.01 f6.19 6.37 7.00
+> t01e_d up
+40 D p Exposition Flyer: Denver 1.00;Akron 2.51;McCook 4.55/6.05;Oxford 6.59;Holdrege 7.30;Minden 7.59;Hastings (Neb.) 8.40/8.47;Fairmont 9.28;Crete x9.57;Lincoln 10.25/10.50;Omaha 11.55
+10 D p Denver Zephyr: Denver 4.00;Fort Morgan y4.59;McCook 7.22/8.25;Hastings (Neb.) 10.15/10.16;Lincoln 11.36/11.43;Omaha 12.40
+6 D p: Denver 7.45;Fort Morgan 9.01;Brush 9.15;Akron 9.45;Otis 10.02;Yuma 10.16;Eckley 10.30;Wray 10.54;Laird 11.03;Haigler 11.15;Parks 11.28;Benkelman 11.48;Max 12.04;Stratton 12.20;Trenton (Neb.) 12.38;Culbertson 12.53;McCook 1.15/2.25;Oxford 3.20;Holdrege 3.59;Minden p4.33;Hastings (Neb.) 5.25/5.35;Crete p6.42;Lincoln 7.10/7.40;Omaha 8.45
+22 D a Pioneer Zephyr: @Lincoln 9.40 n9.25 9.08 8.48 8.39 8.26 8.15 8.00 7.50 7.40 7.30 f7.19 6.55/7.10 f6.44 6.35 6.22 6.12 6.01 5.42 5.30 5.17 4.57 4.28 4.20 3.59 3.49 3.39 3.28 3.14 3.05 2.45
+12 D a Nebraska Zephyr: Lincoln 11.00;Omaha 11.59
+14 D p: Lincoln 4.15;Ashland x4.40;Omaha 5.25
+30 D p Ak-Sar-Ben: Lincoln 9.00;Omaha 10.10
+302 D p: Denver 10.30;Barr f10.54;Hudson 11.09;Keenesburg 11.19;Roggen 11.33;Wiggins 11.53;Fort Morgan 12.20;Brush 12.35
+= T2 Chicago - Minneapolis
+# Nos. 49, 44, 53, 54 go on over the Great Northern as 1, 2, 3, 4 and Nos. 51, 50 over the Northern Pacific as 1, 2: here as far as St. Paul. Columns 47-51 and 48-50, The Black Hawk, have the times of 51 and 50 (one train) but for St. Paul - Minneapolis.
+0 Chicago;14 La Grange;38 Aurora;45 Sugar Grove;50 Big Rock;55 Hinckley;62 Waterman;67 Shabbona;71 Lee;77 Steward;83 Rochelle;92 Chana;98 Oregon;106 White Pines State Park;107 Stratford;111 Polo;117 Hazelhurst;122 Milledgeville;129 Chadwick;145 Savanna;153 Proving Ground;163 Blanding;171 Galena Junction;184 East Dubuque;199 Potosi;205 McCartney;212 Cassville;222 Glen Haven;228 Bagley;231 Wyalusing;239 Prairie du Chien;254 Lynxville;261 Ferryville;269 De Soto (Wis.);273 Victory;280 Genoa;286 Stoddard;297 La Crosse;299 North La Crosse;302 Onalaska;315 Trempealeau;324 East Winona;326 Winona Junction;332 Fountain City;341 Cochrane;349 Alma (Wis.);357 Nelson (Wis.);364 Pepin;370 Stockholm;377 Maiden Rock;384 Bay City;389 Hager;394 Diamond Bluff;406 Prescott (Wis.);408 Hastings (Minn.);427 St. Paul;437 Minneapolis
+> t02n
+53 D p The Oriental Limited: Chicago 11.15;Aurora 12.02/12.03;Rochelle g12.59;Savanna 2.21/2.33;East Dubuque 3.14;Prairie du Chien 4.21;La Crosse 5.23;North La Crosse 5.38;Winona Junction i6.10;St. Paul 8.15
+51 D p North Coast Limited and The Black Hawk: Chicago 11.00;Aurora 11.47/11.48;Savanna 2.01/2.04;East Dubuque i2.47;Prairie du Chien i3.50;La Crosse 4.54;North La Crosse 5.02;Winona Junction 5.35;St. Paul 8.00
+47 D a The Black Hawk: St. Paul 8.00;Minneapolis 8.30
+45 D p: @Chicago 9.00 - 9.47/9.54 10.04 10.12 10.19 10.29 10.37 10.44 10.51 11.06 11.19 11.40 - f11.49 11.57 f12.04 12.14 12.28 12.53/1.23 1.37 - - 2.42 3.07 f3.14 3.26 3.39 3.55 f4.00 4.18 4.43 4.54 5.05 f5.10 5.18 f5.26 5.48 6.05 6.11 - j6.44 - 6.58 7.12 7.25 7.35 7.50 8.02 8.14 8.29 c8.38 f8.48 9.10 f9.15 10.00 10.40
+23 D p Afternoon Zephyr: Chicago 4.00;Aurora h4.34;Oregon 5.22;Savanna 6.05/6.07;East Dubuque 6.44;Prairie du Chien 7.23;La Crosse 8.07;North La Crosse 8.16;Winona Junction 8.36;St. Paul 10.15;Minneapolis 10.45
+49 D p The Empire Builder: Chicago 1.00;Aurora v1.36;Savanna 3.15/3.17;East Dubuque 3.55;La Crosse 5.21;Winona Junction 5.56;St. Paul 7.45
+21 D a Morning Zephyr: Chicago 8.15;Aurora h8.49;Oregon 9.38;Savanna 10.20/10.22;East Dubuque 10.59;Prairie du Chien 11.38;La Crosse 12.22;North La Crosse 12.31;Winona Junction 12.51;St. Paul 2.30;Minneapolis 3.00
+> t02s up
+44 D a The Empire Builder: St. Paul 7.15;Winona Junction q8.48;La Crosse 9.17;East Dubuque 10.50;Savanna 11.30/11.32;Aurora u1.18;Chicago 2.00
+22 D a Morning Zephyr: Minneapolis 8.00;St. Paul 8.25;Winona Junction 9.53;North La Crosse 10.15;La Crosse 10.20;Prairie du Chien 11.02;East Dubuque 11.48;Savanna 12.28/12.29;Oregon 1.09;Aurora d2.02;Chicago 2.40
+24 D p Afternoon Zephyr: Minneapolis 3.30;St. Paul 4.00;Winona Junction 5.24;North La Crosse 5.48;La Crosse 5.53;Prairie du Chien 6.35;East Dubuque 7.21;Savanna 8.02/8.04;Oregon 8.44;Aurora d9.37;Chicago 10.15
+52 D p: @Chicago 10.30 - 9.40/9.44 9.30 9.22 9.15 9.06 8.57 8.47 8.37 8.30 f8.05 7.55 x7.30 f7.25 7.18 f7.04 6.55 6.42 5.50/6.11 5.37 f5.24 - 4.57 4.27 - 4.07 3.54 3.44 f3.34 3.22 2.50 2.39 2.28 f2.21 2.13 f2.04 1.45 1.30 1.12 12.50 n12.32 - 12.15 12.02 11.50 11.37 11.23 11.09 10.58 10.46 10.37 f10.28 10.12 f10.03 9.30 8.45
+50 D p North Coast Limited and The Black Hawk: St. Paul 10.45;Winona Junction z12.35;North La Crosse 1.15;La Crosse 1.21;East Dubuque q3.23;Savanna 4.27/4.30;Rochelle q5.58;Aurora 6.59/7.04;Chicago 7.50
+48 D p The Black Hawk: Minneapolis 9.55;St. Paul 10.45
+54 D p The Oriental Limited: St. Paul 11.15;Winona Junction q1.05;North La Crosse 1.45;La Crosse 1.51;East Dubuque 3.53;Savanna 4.57/5.00;Rochelle x6.28;Aurora 7.29/7.34;Chicago 8.20
+= T3 Rochelle - Rockford
+83 Rochelle;86 Flag Center;91 Kings;95 Holcomb;97 Davis Junction;103 New Milford;105 Camp Grant;109 Rockford
+> t03n
+41 S p motor: @Rochelle 11.20 11.26 11.34 11.42 11.49 f11.57 f11.59 12.10
+> t03s up
+42 S a motor: @Rochelle 8.10 f8.06 7.58 7.50 7.45 f7.35 f7.33 7.25

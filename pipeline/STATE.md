@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 549). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 550). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -155,6 +155,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `co_build` | co_001 - co_064 (the Chesapeake & Ohio and its Pere Marquette District) | atsf_build, bo_build, nw_build, prr_build, wab_build, nyc_build, ic_build, on_build | timetables_co/co_*.csv, specs.json. In order: tools/co_import.py (KMZs, by hand), tools/co_hosts.py (links and other railways' track), tools/co_gen/gen.py (tables t*.txt), tools/co_gen/make_lines.py (points.json), tools/co_lines.py; then this step |
 | `ri_build` | ri_001 - ri_059 (the Rock Island and the Burlington-Rock Island) | atsf_build, bo_build, tpw_build, ic_build, ssw_build, milw_build, up_build, sp_build, nyc_build, on_build | timetables_ri/ri_*.csv, specs.json. In order: tools/ri_import.py (KMZ), ri_hosts.py (other railways' track, links), ri_gen/gen.py (tables by train), ri_gen/make_lines.py (points.json), ri_lines.py; track ri_track.py |
 | `drg_build` | drg_ds, dn, rg, mof, crg, mon, ala, ng, sil, mar (Denver & Rio Grande Western); changes atsf_029, adds atsf_029s | atsf_build, ri_build, up_build, sp_build, co_build, nw_build, prr_build | timetables_drg/*.csv (tools/drg_gen.py: the tables are in the script), traces/drg/drg.geojson (tools/drg_import.py KMZ) |
+| `cbq_build` | cbq_001 ... cbq_095 (Burlington, Colorado & Southern, Fort Worth & Denver City, Wichita Valley) | atsf_build, ri_build, drg_build, sou_build, up_build, milw_build, npmw_build, gnmw_build, wab_build, ic_build, tpw_build, it_build | tools/cbq_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/cbq_lines.py > timetables_cbq/; traces/cbq/ (tools/cbq_import.py KMZ, tools/cbq_hosts.py links). Rebuild drg_build after ri_build |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -488,6 +489,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 550: the Burlington Lines (cbq_build, 91 lines, 284 trains) with the Colorado & Southern, the Fort Worth & Denver City and the Wichita Valley; the Rock Island at the D.&R.G.W. station, Colorado Springs.
 - 549: the Maryland & Pennsylvania's Baltimore terminal on Brendan's trace.
 - 548: in the planner a large city means its downtown terminals.
 - 547: the Washington & Old Dominion, Rosslyn - Purcellville.

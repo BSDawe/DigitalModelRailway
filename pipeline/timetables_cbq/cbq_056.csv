@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 56 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="ex Sun" kind=motor
+#train col=c1 num=24 dir=up days="ex Sun" kind=motor
+#train col=c2 num=89 dir=down days="ex Sun" kind=motor
+#train col=c3 num=90 dir=up days="ex Sun" kind=motor
+#train col=c4 num=96 dir=up days="Mon,Wed,Fri" kind=mixed
+#train col=c5 num=95 dir=down days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Lincoln, Nebr.|CBQ_LINCOLN_NE",1,E,7.45p,10.30a,11.30a,4.45p,,
+20.0,"Crete, Nebr.|CBQ_CRETE_NE",1,E,8.15p,9.56a,12.00p,4.15p,,
+24.0,"Shestak, Nebr.|CBQ_SHESTAK_NE",0,E,f8.23p,f9.43a,,,,
+31.0,"Wilber, Nebr.|CBQ_WILBER_NE",0,E,8.36p,9.33a,12.19p,3.49p,,
+37.0,"De Witt, Nebr.|CBQ_DE_WITT_NE",1,E,8.48p,9.19a,12.32p,3.34p,10.40a,3.50p
+45.0,"Hoag, Nebr.|CBQ_HOAG_NE",0,E,f8.58p,f9.09a,f12.42p,,10.23a,4.05p
+50.0,"Beatrice, Nebr.|CBQ_BEATRICE_NE",1,E,9.16p,9.00a,12.59p,3.15p,10.10a,4.35p
+61.0,"Blue Springs, Nebr.|CBQ_BLUE_SPRINGS_NE",0,E,9.33p,8.35a,1.15p,2.50p,9.38a,5.00p
+62.0,"Wymore, Nebr.|CBQ_WYMORE_NE",1,E,9.40p,8.30a,1.25p,2.45p,9.30a,5.05p

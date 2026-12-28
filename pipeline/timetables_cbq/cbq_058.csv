@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 58 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=118 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=117 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Spur, Tex.|CBQ_SPUR_TX",1,E,3.30p,2.45p
+13.9,"Girard, Tex.|CBQ_GIRARD_TX",0,E,4.10p,2.05p
+23.7,"Jayton, Tex.|CBQ_JAYTON_TX",0,E,4.50p,1.35p
+37.6,"Peacock, Tex.|CBQ_PEACOCK_TX",0,E,5.30p,12.40p
+43.9,"Swenson, Tex.|CBQ_SWENSON_TX",0,E,5.50p,12.20p
+50.6,"Aspermont, Tex.|CBQ_ASPERMONT_TX",0,E,6.25p,12.00p
+61.0,"Old Glory, Tex.|CBQ_OLD_GLORY_TX",0,E,7.00p,11.20a
+67.7,"Sagerton, Tex.|CBQ_SAGERTON_TX",0,E,7.20p,10.55a
+82.2,"Stamford, Tex.|CBQ_STAMFORD_TX",1,E,8.15p,10.00a

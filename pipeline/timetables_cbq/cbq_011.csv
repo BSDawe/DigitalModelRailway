@@ -1,0 +1,37 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0
+0.0,"Herrin, Ill.|CBQ_HERRIN_IL",1,E,2.15p
+2.0,"Herrin Junction, Ill.|CBQ_HERRIN_JUNCTION_IL",0,E,2.20p
+10.0,"Zeigler Junction, Ill.|CBQ_ZEIGLER_JUNCTION_IL",0,E,2.35p
+12.0,"Christopher, Ill.|CBQ_CHRISTOPHER_IL",0,E,2.45p
+15.0,"Valier, Ill.|CBQ_VALIER_IL",0,E,2.51p
+21.0,"Sesser, Ill.|CBQ_SESSER_IL",0,E,3.03p
+29.0,"Waltonville, Ill.|CBQ_WALTONVILLE_IL",0,E,3.15p
+38.0,"Woodlawn, Ill.|CBQ_WOODLAWN_IL",0,E,3.27p
+45.0,"Cravat, Ill.|CBQ_CRAVAT_IL",0,E,f3.36p
+53.0,"Centralia, Ill.|CBQ_CENTRALIA_IL",1,E,ar 3.50p / lv 3.55p
+59.0,"Shattuc, Ill.|CBQ_SHATTUC_IL",0,E,4.10p
+65.0,"Boulder, Ill.|CBQ_BOULDER_IL",0,E,4.19p
+70.0,"Keyesport, Ill.|CBQ_KEYESPORT_IL",0,E,4.26p
+72.0,"Tamalco, Ill.|CBQ_TAMALCO_IL",0,E,4.30p
+76.0,"Hookdale, Ill.|CBQ_HOOKDALE_IL",0,E,4.35p
+81.0,"Smithboro, Ill.|CBQ_SMITHBORO_IL",0,E,4.45p
+89.0,"Ayers, Ill.|CBQ_AYERS_IL",0,E,f4.56p
+92.0,"Reno, Ill.|CBQ_RENO_IL",0,E,5.01p
+96.0,"Sorento, Ill.|CBQ_SORENTO_IL",0,E,5.10p
+102.0,"Walshville, Ill.|CBQ_WALSHVILLE_IL",0,E,5.17p
+110.0,"Litchfield, Ill.|CBQ_LITCHFIELD_IL",1,E,5.30p
+116.0,"Barnett, Ill.|CBQ_BARNETT_IL",0,E,f5.40p
+121.0,"Atwater, Ill.|CBQ_ATWATER_IL",0,E,5.47p
+129.0,"Girard, Ill.|CBQ_GIRARD_IL",0,E,6.01p
+133.0,"Virden, Ill.|CBQ_VIRDEN_IL",0,E,6.10p
+138.0,"Lowder, Ill.|CBQ_LOWDER_IL",0,E,6.18p
+144.0,"Waverly, Ill.|CBQ_WAVERLY_IL",0,E,6.30p
+150.0,"Franklin, Ill.|CBQ_FRANKLIN_IL",0,E,6.39p
+156.0,"Pisgah, Ill.|CBQ_PISGAH_IL",0,E,f6.47p
+162.0,"Jacksonville, Ill.|CBQ_JACKSONVILLE_IL",1,E,7.01p
+168.0,"Joy Prairie, Ill.|CBQ_JOY_PRAIRIE_IL",0,E,f7.10p
+173.0,"Concord, Ill.|CBQ_CONCORD_IL",0,E,7.16p
+178.0,"Arenzville, Ill.|CBQ_ARENZVILLE_IL",0,E,7.25p
+188.0,"Beardstown, Ill.|CBQ_BEARDSTOWN_IL",1,E,7.45p

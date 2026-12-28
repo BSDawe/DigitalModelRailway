@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=91 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=92 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Mendota, Ill.|CBQ_MENDOTA_IL",1,E,12.05p,7.00p
+9.0,"La Moille, Ill.|CBQ_LA_MOILLE_IL",0,E,12.25p,6.40p
+13.0,"Van Orin, Ill.|CBQ_VAN_ORIN_IL",0,E,12.40p,6.25p
+19.0,"Ohio, Ill.|CBQ_OHIO_IL",0,E,12.55p,6.10p
+26.0,"Walnut, Ill.|CBQ_WALNUT_IL",0,E,1.20p,5.55p
+32.0,"Deer Grove, Ill.|CBQ_DEER_GROVE_IL",0,E,1.45p,5.25p
+37.0,"Tampico, Ill.|CBQ_TAMPICO_IL",0,E,2.00p,4.55p
+45.0,"Prophetstown, Ill.|CBQ_PROPHETSTOWN_IL",0,E,2.40p,4.35p
+49.0,"Denrock, Ill.|CBQ_DENROCK_IL",1,E,2.50p,3.35p

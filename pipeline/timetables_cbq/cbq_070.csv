@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 70 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+#train col=c1 num=15 dir=down days="Sun" kind=mixed
+#train col=c2 num=14 dir=up days="Sun" kind=mixed
+#train col=c3 num=12 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Laclede, Mo.|CBQ_LACLEDE_MO",1,E,8.40a,5.25a,10.00a,3.20p
+5.0,"Forker, Mo.|CBQ_FORKER_MO",0,E,8.55a,5.40a,9.45a,3.04p
+10.0,"Sumner, Mo.|CBQ_SUMNER_MO",0,E,9.15a,6.00a,9.30a,2.47p
+16.0,"Hale, Mo.|CBQ_HALE_MO",0,E,9.45a,6.25a,9.10a,2.25p
+24.0,"Tina, Mo.|CBQ_TINA_MO",0,E,10.15a,6.45a,8.45a,2.02p
+31.0,"Bogard, Mo.|CBQ_BOGARD_MO",0,E,10.40a,7.05a,8.25a,1.37p
+39.0,"Carrollton, Mo.|CBQ_CARROLLTON_MO",1,E,11.00a,7.35a,8.05a,1.15p

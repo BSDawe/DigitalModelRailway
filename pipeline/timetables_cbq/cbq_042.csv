@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 42 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=22 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Burlington, Iowa|RI_BURLINGTON_IA",1,E,8.20a,3.55p
+9.0,"Latty, Iowa|CBQ_LATTY_IA",0,E,f8.55a,f3.25p
+12.0,"Sperry, Iowa|CBQ_SPERRY_IA",0,E,f9.02a,f3.20p
+15.0,"Mediapolis, Iowa|RI_MEDIAPOLIS_IA",1,E,9.25a,3.10p
+21.0,"Roscoe, Iowa|CBQ_ROSCOE_IA",0,E,9.40a,2.30p
+24.0,"Yarmouth, Iowa|CBQ_YARMOUTH_IA",0,E,9.50a,2.15p
+28.0,"Mt. Union, Iowa|CBQ_MT_UNION_IA",0,E,10.05a,2.00p
+34.0,"Winfield, Iowa|CBQ_WINFIELD_IA",0,E,10.45a,1.35p
+40.0,"Wyman, Iowa|CBQ_WYMAN_IA",0,E,11.00a,1.15p
+44.0,"Crawfordsville, Iowa|CBQ_CRAWFORDSVILLE_IA",0,E,11.15a,1.01p
+47.0,"Havre, Iowa|CBQ_HAVRE_IA",0,E,11.25a,12.45p
+50.0,"Washington, Iowa|CBQ_WASHINGTON_IA",1,E,11.45a,12.30p

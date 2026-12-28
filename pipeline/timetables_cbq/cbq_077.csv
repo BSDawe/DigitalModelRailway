@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 77 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=375 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=376 dir=up days="Mon,Wed,Fri" kind=mixed
+#train col=c2 num=201 dir=down days="ex Sun" kind=motor
+#train col=c3 num=203 dir=down days="ex Sun" kind=motor
+#train col=c4 num=202 dir=up days="ex Sun" kind=motor
+#train col=c5 num=204 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Sterley, Tex.|CBQ_STERLEY_TX",1,E,8.30a,5.15p,11.25p,10.35a,11.37a,12.27a
+7.6,"Cereal, Tex.|CBQ_CEREAL_TX",0,E,f8.50a,f4.53p,f11.37p,f10.47a,f11.23a,f12.13a
+17.9,"Plainview, Tex.|CBQ_PLAINVIEW_TX",1,E,ar 9.15a / lv 10.15a,ar 3.30p / lv 4.30p,11.54p,11.04a,11.06a,11.56p
+31.2,"Edmonson, Tex.|CBQ_EDMONSON_TX",0,E,f10.50a,f2.45p,,,,
+45.2,"Hart, Tex.|CBQ_HART_TX",0,E,11.35a,2.05p,,,,
+61.2,"Dimmitt, Tex.|CBQ_DIMMITT_TX",1,E,12.20p,1.20p,,,,

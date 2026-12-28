@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 82 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=92 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=93 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sterling, Ill.|CBQ_STERLING_IL",1,E,7.30p,4.00a
+5.0,"Agnew, Ill.|CBQ_AGNEW_IL",0,E,7.45p,3.45a
+13.0,"Lyndon, Ill.|CBQ_LYNDON_IL",0,E,8.10p,3.15a
+16.0,"Denrock, Ill.|CBQ_DENROCK_IL",1,E,8.30p,3.00a

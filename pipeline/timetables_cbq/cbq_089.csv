@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 89 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=402 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=401 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sterley, Tex.|CBQ_STERLEY_TX",1,E,12.15p,3.15p
+10.4,"Whiteley, Tex.|CBQ_WHITELEY_TX",0,E,f12.50p,f2.40p
+19.2,"Silverton, Tex.|CBQ_SILVERTON_TX",1,E,1.15p,2.15p

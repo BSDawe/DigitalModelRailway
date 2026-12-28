@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 50 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=98 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Birmingham, Iowa|CBQ_BIRMINGHAM_IA",1,E,12.00p
+4.0,"Stockport, Iowa|CBQ_STOCKPORT_IA",0,E,12.25p
+13.0,"Hillsboro, Iowa|CBQ_HILLSBORO_IA",0,E,1.05p
+18.1,"Hamill, Iowa|CBQ_HAMILL_IA",0,E,1.20p
+19.9,"Houghton, Iowa|CBQ_HOUGHTON_IA",0,E,1.30p
+25.3,"Salem, Iowa|CBQ_SALEM_IA",1,E,1.50p
+36.1,"Pilot Grove, Iowa|CBQ_PILOT_GROVE_IA",1,E,2.45p
+42.1,"West Point, Iowa|CBQ_WEST_POINT_IA",0,E,3.15p
+47.1,"Sawyer, Iowa|CBQ_SAWYER_IA",0,E,3.35p
+53.1,"Fort Madison, Iowa|CBQ_FORT_MADISON_IA",1,E,4.05p

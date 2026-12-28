@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=92 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=99 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Nelson, Nebr.|CBQ_NELSON_NE",1,E,11.00a,3.45p
+14.0,"Edgar, Nebr.|CBQ_EDGAR_NE",1,E,ar 11.45a / lv 12.40p,ar 2.00p / lv 3.00p
+21.0,"Ong, Nebr.|CBQ_ONG_NE",0,E,1.01p,1.40p
+27.0,"Shickley, Nebr.|CBQ_SHICKLEY_NE",0,E,1.25p,1.20p
+34.0,"Strang, Nebr.|CBQ_STRANG_NE",0,E,1.45p,12.50p
+41.0,"Ohiowa, Nebr.|CBQ_OHIOWA_NE",0,E,2.15p,12.30p
+48.0,"Tobias, Nebr.|CBQ_TOBIAS_NE",0,E,2.35p,12.05p
+56.0,"Western, Nebr.|CBQ_WESTERN_NE",0,E,3.00p,11.40a
+62.0,"Swanton, Nebr.|CBQ_SWANTON_NE",0,E,3.20p,11.15a
+71.0,"De Witt, Nebr.|CBQ_DE_WITT_NE",1,E,3.50p,10.50a

@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=passenger
+#train col=c1 num=3 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,11.45a,8.30p
+5.0,"North Kansas City, Mo.|CBQ_NORTH_KANSAS_CITY_MO",0,E,11.57a,f7.58p
+18.0,"Liberty, Mo.|CBQ_LIBERTY_MO",0,E,12.15p,7.35p
+42.0,"Lathrop, Mo.|CBQ_LATHROP_MO",0,E,12.59p,6.55p
+57.0,"Cameron Junction, Mo.|CBQ_CAMERON_JUNCTION_MO",1,E,ar 1.35p / lv 1.50p,ar 6.15p / lv 6.30p
+65.0,"Kidder, Mo.|CBQ_KIDDER_MO",0,E,2.05p,6.01p
+71.0,"Hamilton, Mo.|CBQ_HAMILTON_MO",0,E,2.16p,5.52p
+77.0,"Nettleton, Mo.|CBQ_NETTLETON_MO",0,E,f2.26p,f5.42p
+82.0,"Breckenridge, Mo.|CBQ_BRECKENRIDGE_MO",0,E,2.36p,5.33p
+87.0,"Mooresville, Mo.|CBQ_MOORESVILLE_MO",0,E,f2.46p,5.26p
+93.0,"Utica, Mo.|CBQ_UTICA_MO",0,E,f2.56p,5.16p
+98.0,"Chillicothe, Mo.|CBQ_CHILLICOTHE_MO",1,E,3.10p,5.08p
+107.0,"Wheeling, Mo.|CBQ_WHEELING_MO",0,E,3.23p,4.53p
+112.0,"Meadville, Mo.|CBQ_MEADVILLE_MO",0,E,3.31p,4.44p
+119.0,"Laclede, Mo.|CBQ_LACLEDE_MO",1,E,3.45p,4.33p
+124.0,"Brookfield, Mo.|CBQ_BROOKFIELD_MO",1,E,ar 4.00p / lv 4.10p,ar 4.10p / lv 4.17p
+128.0,"St. Catherine, Mo.|CBQ_ST_CATHERINE_MO",0,E,f4.18p,f3.59p
+134.0,"Bucklin, Mo.|CBQ_BUCKLIN_MO",1,E,4.28p,3.49p
+142.0,"New Cambria, Mo.|CBQ_NEW_CAMBRIA_MO",0,E,4.40p,3.36p
+149.0,"Callao, Mo.|CBQ_CALLAO_MO",0,E,4.51p,3.25p
+153.0,"Bevier, Mo.|CBQ_BEVIER_MO",0,E,4.57p,3.19p
+158.0,"Macon, Mo.|CBQ_MACON_MO",1,E,5.08p,3.10p
+166.0,"Anabel, Mo.|CBQ_ANABEL_MO",0,E,f5.18p,f2.55p
+170.0,"Clarence, Mo.|CBQ_CLARENCE_MO",0,E,5.25p,2.48p
+176.0,"Lentner, Mo.|CBQ_LENTNER_MO",0,E,f5.34p,f2.36p
+182.0,"Shelbina, Mo.|CBQ_SHELBINA_MO",1,E,5.43p,2.28p
+187.0,"Lakenan, Mo.|CBQ_LAKENAN_MO",0,E,f5.51p,f2.16p
+192.0,"Hunnewell, Mo.|CBQ_HUNNEWELL_MO",0,E,5.59p,2.09p
+198.0,"Monroe City, Mo.|CBQ_MONROE_CITY_MO",0,E,6.10p,1.58p
+205.0,"Ely, Mo.|CBQ_ELY_MO",0,E,f6.20p,f1.46p
+210.0,"Woodland, Mo.|CBQ_WOODLAND_MO",0,E,f6.28p,f1.38p
+214.0,"Palmyra, Mo.|CBQ_PALMYRA_MO",1,E,6.36p,1.31p
+220.0,"Withers' Mill, Mo.|CBQ_WITHERS_MILL_MO",0,E,f6.45p,f1.18p
+228.0,"Hannibal, Mo.|WAB_HANNIBAL_MO",1,E,7.05p,1.01p

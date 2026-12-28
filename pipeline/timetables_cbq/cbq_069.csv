@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 69 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=99 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=98 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bigelow, Mo.|CBQ_BIGELOW_MO",1,E,10.00a,3.35p
+3.0,"Mound City, Mo.|CBQ_MOUND_CITY_MO",0,E,10.30a,3.20p
+14.0,"Maitland, Mo.|CBQ_MAITLAND_MO",0,E,11.00a,2.35p
+21.0,"Skidmore, Mo.|CBQ_SKIDMORE_MO",0,E,11.20a,2.10p
+26.0,"Quitman, Mo.|CBQ_QUITMAN_MO",0,E,11.55a,1.45p
+32.0,"Burlington Junction, Mo.|CBQ_BURLINGTON_JUNCTION_MO",0,E,12.30p,1.25p
+37.0,"Clearmont, Mo.|CBQ_CLEARMONT_MO",1,E,12.45p,1.05p

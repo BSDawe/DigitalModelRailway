@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=89 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=90 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wymore, Nebr.|CBQ_WYMORE_NE",1,E,2.05p,12.45p
+10.0,"Odell, Nebr.|CBQ_ODELL_NE",0,E,2.25p,12.29p
+17.0,"Lanham, Nebr.|CBQ_LANHAM_NE",0,E,2.46p,12.06p
+25.0,"Hanover, Kan.|CBQ_HANOVER_KS",0,E,3.12p,11.44a
+37.0,"Washington, Kan.|CBQ_WASHINGTON_KS",0,E,3.50p,11.05a
+44.0,"Morrowville, Kan.|CBQ_MORROWVILLE_KS",0,E,4.15p,10.38a
+51.0,"Haddam, Kan.|CBQ_HADDAM_KS",0,E,4.40p,10.10a
+61.0,"Cuba, Kan.|CBQ_CUBA_KS",0,E,5.15p,9.36a
+69.0,"Wayne, Kan.|CBQ_WAYNE_KS",0,E,5.35p,9.10a
+75.0,"Hollis, Kan.|CBQ_HOLLIS_KS",0,E,5.55p,8.53a
+82.0,"Concordia, Kan.|CBQ_CONCORDIA_KS",1,E,6.25p,8.30a

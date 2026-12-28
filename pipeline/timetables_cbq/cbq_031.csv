@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=112 dir=down days="daily" kind=motor
+#train col=c1 num=111 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Abilene, Tex.|CBQ_ABILENE_TX",1,E,8.00a,12.25a
+13.7,"Hawley, Tex.|CBQ_HAWLEY_TX",0,E,8.37a,11.47p
+24.7,"Anson, Tex.|CBQ_ANSON_TX",1,E,9.05a,11.20p
+38.6,"Stamford, Tex.|CBQ_STAMFORD_TX",1,E,ar 9.36a / lv 9.50a,ar 10.30p / lv 10.35p
+54.4,"Haskell, Tex.|CBQ_HASKELL_TX",1,E,10.20a,10.02p
+66.3,"Weinert, Tex.|CBQ_WEINERT_TX",0,E,10.41a,9.37p
+75.4,"Munday, Tex.|CBQ_MUNDAY_TX",0,E,10.58a,9.20p
+80.9,"Goree, Tex.|CBQ_GOREE_TX",0,E,11.09a,9.08p
+87.6,"Bomarton, Tex.|CBQ_BOMARTON_TX",0,E,11.22a,8.55p
+99.8,"Seymour, Tex.|CBQ_SEYMOUR_TX",1,E,11.45a,8.30p
+108.9,"Mabelle, Tex.|CBQ_MABELLE_TX",0,E,12.03p,8.10p
+115.8,"Fulda, Tex.|CBQ_FULDA_TX",0,E,f12.15p,f7.58p
+123.9,"Dundee, Tex.|CBQ_DUNDEE_TX",0,E,12.30p,7.43p
+130.6,"Mankins, Tex.|CBQ_MANKINS_TX",0,E,12.42p,7.31p
+136.9,"Holliday, Tex.|CBQ_HOLLIDAY_TX",0,E,12.55p,7.19p
+147.5,"Maples, Tex.|CBQ_MAPLES_TX",0,E,1.14p,6.59p
+151.3,"Wichita Falls, Tex.|CBQ_WICHITA_FALLS_TX",1,E,1.30p,6.45p

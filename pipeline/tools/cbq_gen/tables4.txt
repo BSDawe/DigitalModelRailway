@@ -1,0 +1,57 @@
+# The Colorado & Southern, the Fort Worth & Denver City and the Wichita Valley, Official Guide, May 1948, page 1039. Table 73's Nos. 101, 141, 90, 130 are the Santa Fe's trains; 21, 22, 27, 28 are in Table 83.
+# Table 75: one motor car runs Childress - Sterley - Plainview - Sterley - Lubbock and back. Table 77: "freight trains handling passengers in the waycar", entered as mixed.
+= T74 Denver - Wendover
+!M
+0 Denver;6.4 Westminster;9.4 Semper;14 Broomfield;16.6 Coalton;19.7 Louisville (Colo.);27.9 Ara;29.6 Boulder;38.1 Niwot;43.6 Longmont;54.3 Berthoud;57.3 Campion;60.7 Loveland;74.3 Fort Collins;85.3 Wellington (Colo.);91.7 Bulger;107.3 Warrenton;112.6 Speer;120.5 Cheyenne;120.7 Fort Francis E. Warren;152.4 Horse Creek;188.6 Chugwater;214 Wheatland;240.8 Wendover
+> t74n
+29 D p: Denver 8.15;Broomfield f8.43;Louisville (Colo.) f8.53;Boulder 9.13/9.25;Longmont 9.48;Berthoud f10.14;Loveland 10.29;Fort Collins 11.03;Wellington (Colo.) f11.23;Cheyenne 12.35/1.05;Fort Francis E. Warren f1.24;Horse Creek f2.23;Chugwater 3.18;Wheatland 4.13;Wendover 5.10
+31 D a: @Denver 8.40 f8.52 f8.57 9.04 - 9.16 f9.29 9.35/9.39 f9.55 10.01 10.20 f10.25 10.34 11.01 11.17 f11.26 f11.43 - 12.10
+> t74s up
+30 D p: @Denver 7.15 z6.58 z6.53 f6.44 z6.40 f6.33 - 6.07/6.10 - 5.42 f5.18 z5.13 5.05 4.45 f4.18 z4.09 z3.48 z3.40 3.00/3.20 f2.34 f1.40 12.31 11.37 10.50
+32 D p: @Denver 3.45 f3.30 f3.25 f3.18 - 3.09 f2.55 2.44/2.49 f2.28 2.21 2.02 f1.57 1.48 1.31 1.08 f1.00 f12.43 - 12.20
+= T75 Childress - Sterley
+0 Childress;7.8 Carey;16.5 Estelline;16.8 Plains Junction;27 Parnell;38.5 Tampico (Tex.);48.7 Turkey;59.1 Quitaque;65 Edgin;74.7 Johnfarris;81.4 South Plains;86.2 Sterley
+> t75w
+102 S p motor: @Childress 7.55 f8.09 8.21 8.22 f8.39 f8.57 9.16 9.34 f9.42 f10.02 f10.15 10.25
+> t75e up
+101 S a motor: @Childress 12.55 f12.39 12.26 12.25 f12.11 f11.55 11.39 11.23 f11.12 f10.55 f10.45 10.37
+= T75b Sterley - Dimmitt
+86.2 Sterley;93.8 Cereal;104.1 Plainview (Tex.);117.4 Edmonson;131.4 Hart;147.4 Dimmitt
+> t75w_d
+201 S p motor: @Sterley 10.25 f10.37 10.54
+203 S a motor: @Sterley 9.35 f9.47 10.04
+M375 A a: @Sterley 7.30 f7.50 8.15/9.15 f9.50 10.35 11.20
+> t75e_d up
+202 S a motor: @Sterley 10.37 f10.23 10.06
+204 S p motor: @Sterley 11.27 f11.13 10.56
+M376 A p: @Sterley 4.15 f3.53 2.30/3.30 f1.45 1.05 12.20
+= T75c Sterley - Lubbock
+86.2 Sterley;92.8 Lockney;103.5 Barwise;112.5 Petersburg;120.4 Becton;129.5 Kitalou;140.2 Lubbock
+> t75w_l
+101 S p motor: @Sterley 11.27 11.40 f11.58 12.12 f12.23 f12.36 12.55
+> t75e_l up
+102 S a motor: @Sterley 9.35 9.22 f9.04 8.49 f8.36 f8.22 8.05
+= T76 Sterley - Silverton
+0 Sterley;10.4 Whiteley;19.2 Silverton (Tex.)
+> t76n
+M402 B a: @Sterley 11.15 f11.50 12.15
+> t76s up
+M401 B p: @Sterley 2.15 f1.40 1.15
+= T77 Childress - Pampa
+0 Childress;13.8 Smithdale;24.7 New Loco;31.8 Wellington (Tex.);46.6 Samnorwood;58.9 Shamrock;71.7 Magic City;85.6 Denworth;97.9 Lefors;107.9 Elfco;111.1 Pampa
+> t77n
+M92 X p: @Childress 11.45 f12.35 f1.05 1.55 f2.30 3.25 4.05 f4.55 5.45 f6.15 6.30
+> t77s up
+M91 S p: @Childress 11.30 f10.50 f10.20 9.55 f9.02 8.35 7.50 f7.05 6.20 f5.45 5.30
+= T78 Abilene - Wichita Falls
+0 Abilene;13.7 Hawley;24.7 Anson;38.6 Stamford (Tex.);54.4 Haskell;66.3 Weinert;75.4 Munday;80.9 Goree;87.6 Bomarton;99.8 Seymour (Tex.);108.9 Mabelle;115.8 Fulda;123.9 Dundee;130.6 Mankins;136.9 Holliday;147.5 Maples;151.3 Wichita Falls
+> t78e
+112 D a motor: @Abilene 7.00 7.37 8.05 8.36/8.50 9.20 9.41 9.58 10.09 10.22 10.45 11.03 f11.15 11.30 11.42 11.55 12.14 12.30
+> t78w up
+111 D p motor: @Abilene 11.25 10.47 10.20 9.30/9.35 9.02 8.37 8.20 8.08 7.55 7.30 7.10 f6.58 6.43 6.31 6.19 5.59 5.45
+= T78b Stamford - Spur
+0 Stamford (Tex.);14.5 Sagerton;21.2 Old Glory;31.6 Aspermont;38.3 Swenson;44.6 Peacock;58.5 Jayton;68.3 Girard (Tex.);82.2 Spur
+> t78w_s
+M117 S a: @Stamford (Tex.) 9.00 9.55 10.20 11.00 11.20 11.40 12.35 1.05 1.45
+> t78e_s up
+M118 S p: @Stamford (Tex.) 7.15 6.20 6.00 5.25 4.50 4.30 3.50 3.10 2.30

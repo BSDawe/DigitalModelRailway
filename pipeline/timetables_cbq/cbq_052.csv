@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 52 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=126 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=127 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Grant City, Mo.|CBQ_GRANT_CITY_MO",1,E,12.05p,11.50a
+7.0,"Worth, Mo.|CBQ_WORTH_MO",0,E,12.20p,11.25a
+12.0,"Gentry, Mo.|CBQ_GENTRY_MO",0,E,12.35p,11.05a
+21.0,"Albany Junction, Mo.|CBQ_ALBANY_JUNCTION_MO",0,E,12.55p,10.45a
+23.0,"Darlington, Mo.|CBQ_DARLINGTON_MO",0,E,f1.15p,
+31.0,"Ford City, Mo.|CBQ_FORD_CITY_MO",0,E,f1.40p,
+36.0,"King City, Mo.|CBQ_KING_CITY_MO",1,E,2.30p,
+43.0,"Union Star, Mo.|CBQ_UNION_STAR_MO",0,E,2.55p,
+53.0,"Cosby, Mo.|CBQ_COSBY_MO",0,E,f3.32p,
+68.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,4.35p,

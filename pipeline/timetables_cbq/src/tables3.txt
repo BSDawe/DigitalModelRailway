@@ -1,0 +1,308 @@
+# written by tools/cbq_gen/gen.py
+
+@table t63e T63 Holdrege - Edgar
+@cols M102
+@days Tue,Thu,Sat
+@start 7.00a
+@section A C
+0.0 | Holdrege | 7.00
+12.0 | Wilcox | 7.35
+19.0 | Hildreth | 8.00
+27.0 | Upland | 8.25
+36.0 | Campbell (Neb.) | 8.55
+43.0 | Bladen | 9.20
+51.0 | Blue Hill | 9.50
+57.0 | Rosemont | 10.05
+63.0 | Lawrence (Neb.) | 10.30
+72.0 | Deweese | 10.55
+81.0 | Edgar | 11.15
+
+@table t63w T63 Holdrege - Edgar
+@cols M103
+@days Mon,Wed,Fri
+@start 1.30p
+@section A C
+0.0 | Edgar | 1.30
+9.0 | Deweese | 1.55
+18.0 | Lawrence (Neb.) | 2.25
+24.0 | Rosemont | 2.45
+30.0 | Blue Hill | 3.15
+38.0 | Bladen | 3.45
+45.0 | Campbell (Neb.) | 4.15
+54.0 | Upland | 4.45
+62.0 | Hildreth | 5.15
+69.0 | Wilcox | 5.45
+81.0 | Holdrege | 6.15
+
+@table t63e_n T63b Nelson - Edgar
+@cols M92
+@days Tue,Thu,Sat
+@start 10.00a
+@section A C
+0.0 | Nelson | 10.00
+14.0 | Edgar | 10.45
+
+@table t63w_n T63b Nelson - Edgar
+@cols M99
+@days Mon,Wed,Fri
+@start 2.00p
+@section A C
+0.0 | Edgar | 2.00
+14.0 | Nelson | 2.45
+
+@table t63e_d T63c Edgar - De Witt
+@cols M92
+@days Tue,Thu,Sat
+@start 11.40a
+@section A C
+0.0 | Edgar | 11.40
+7.0 | Ong | 12.01
+13.0 | Shickley | 12.25
+20.0 | Strang | 12.45
+27.0 | Ohiowa | 1.15
+34.0 | Tobias | 1.35
+42.0 | Western | 2.00
+48.0 | Swanton | 2.20
+57.0 | De Witt | 2.50
+
+@table t63w_d T63c Edgar - De Witt
+@cols M99
+@days Mon,Wed,Fri
+@start 9.50a
+@section A C
+0.0 | De Witt | 9.50
+9.0 | Swanton | 10.15
+15.0 | Western | 10.40
+23.0 | Tobias | 11.05
+30.0 | Ohiowa | 11.30
+37.0 | Strang | 11.50
+44.0 | Shickley | 12.20
+50.0 | Ong | 12.40
+57.0 | Edgar | 1.00
+
+@table t63n_t T63a Tecumseh - Nebraska City
+@cols M114
+@days Tue,Thu,Sat
+@start 9.00a
+@section A C
+0.0 | Tecumseh | 9.00
+7.0 | Graf | 9.35
+13.0 | Johnson | 10.00
+17.0 | Rohrs | f10.15
+22.0 | Auburn | 10.45
+32.0 | Nemaha | 11.20
+36.0 | Brownville | 11.40
+44.0 | Peru (Neb.) | 12.15
+49.0 | Barney | f12.30
+60.0 | Nebraska City | 1.15
+
+@table t63s_t T63a Tecumseh - Nebraska City
+@cols M113
+@days Mon,Wed,Fri
+@start 9.35a
+@section A C
+0.0 | Nebraska City | 9.35
+11.0 | Barney | f10.15
+16.0 | Peru (Neb.) | 10.40
+24.0 | Brownville | 11.05
+28.0 | Nemaha | 11.20
+38.0 | Auburn | 11.55
+43.0 | Rohrs | f12.10
+47.0 | Johnson | 12.25
+53.0 | Graf | 12.45
+60.0 | Tecumseh | 1.10
+
+@table t64w T64 Republican - Oberlin
+@cols M143 141
+@days Mon,Wed,Fri exSun
+@start 9.30a 9.45a
+@note motor 141
+@section A C
+0.0 | Republican | 9.30 9.45
+11.0 | Woodruff | 10.07 10.07
+18.0 | Long Island | 10.45 10.22
+28.0 | Almena | 11.29 10.44
+32.0 | Calvert | f11.45 f10.53
+39.0 | Norton | 1.00 11.15
+57.0 | Norcatur | 2.15 11.59
+69.0 | Kanona | 2.55 12.26
+78.0 | Oberlin | 3.30 12.45
+
+@table t64e T64 Republican - Oberlin
+@cols M144 142
+@days Tue,Thu exSun
+@start 8.45a 4.00p
+@note motor 142
+@section A C
+0.0 | Oberlin | 8.45 4.00
+9.0 | Kanona | 9.25 f4.19
+21.0 | Norcatur | 10.00 4.45
+39.0 | Norton ar | 11.15 -
+39.0 | Norton lv | 12.03 5.30
+46.0 | Calvert | f12.45 f5.47
+50.0 | Almena | 1.10 5.55
+60.0 | Long Island | 1.50 6.17
+67.0 | Woodruff | 2.15 6.36
+78.0 | Republican | 2.45 7.00
+
+@table t65w T65 Oxford - Saint Francis
+@cols 189
+@days exSun
+@start 7.05a
+@note motor 189
+@section A C
+0.0 | Oxford | 7.05
+13.0 | Orleans ar | 7.26
+13.0 | Orleans lv | 7.40
+20.0 | Stamford | 7.53
+27.0 | Hollinger | 8.04
+33.0 | Beaver City | 8.16
+41.0 | Hendley | 8.28
+49.0 | Wilsonville | 8.48
+59.0 | Lebanon (Neb.) | 9.10
+66.0 | Danbury | 9.24
+70.0 | Marion (Neb.) | 9.32
+75.0 | Cedar Bluffs | 9.42
+82.0 | Traer | 9.56
+89.0 | Herndon | 10.15
+99.0 | Ludell | 10.33
+104.0 | Atwood | 10.45
+108.0 | Blakeman | 10.55
+115.0 | Beardsley | 11.12
+123.0 | McDonald | 11.31
+131.0 | Bird City | 11.51
+141.0 | Wheeler | 12.10
+147.0 | Saint Francis | 12.30
+
+@table t65e T65 Oxford - Saint Francis
+@cols 190
+@days exSun
+@start 1.45p
+@note motor 190
+@section A C
+0.0 | Saint Francis | 1.45
+6.0 | Wheeler | 1.58
+16.0 | Bird City | 2.16
+24.0 | McDonald | 2.32
+32.0 | Beardsley | 2.45
+39.0 | Blakeman | 2.55
+43.0 | Atwood | 3.05
+48.0 | Ludell | 3.12
+58.0 | Herndon | 3.35
+65.0 | Traer | 3.47
+72.0 | Cedar Bluffs | 4.01
+77.0 | Marion (Neb.) | 4.09
+81.0 | Danbury | 4.20
+88.0 | Lebanon (Neb.) | 4.29
+98.0 | Wilsonville | 4.39
+106.0 | Hendley | 5.03
+114.0 | Beaver City | 5.20
+120.0 | Hollinger | 5.31
+127.0 | Stamford | 5.44
+134.0 | Orleans ar | 5.57
+134.0 | Orleans lv | 6.10
+147.0 | Oxford | 6.35
+
+@table t66w T66 Holdrege - Sterling
+@cols 151
+@days exSun
+@start 5.40a
+@note motor 151
+@section A M
+0.0 | Holdrege | 5.40
+8.0 | Loomis | 6.00
+16.0 | Bertrand | 6.15
+22.0 | Smithfield | 6.28
+28.0 | Elwood | 6.41
+40.0 | Eustis | 7.04
+50.0 | Farnam | 7.26
+56.0 | Ingham | 7.39
+62.0 | Moorefield | 7.54
+72.0 | Curtis | 8.18
+79.0 | Maywood (Neb.) | 8.32
+88.0 | Wellfleet | 8.50
+97.0 | Somerset | 9.03
+104.0 | Dickens | 9.25
+114.0 | Wallace | 10.05
+126.0 | Elsie | 10.34
+134.0 | Madrid | 10.49
+144.0 | Grant | 11.10
+154.0 | Brandon | 11.30
+162.0 | Venango | 11.45
+170.0 | Amherst | 12.02
+180.0 | Holyoke | 12.22
+189.0 | Paoli | 12.40
+198.0 | Haxtun | 12.57
+209.0 | Fleming | 1.20
+230.0 | Sterling (Colo.) | 2.10
+
+@table t66e T66 Holdrege - Sterling
+@cols 152
+@days exSun
+@start 6.00a
+@note motor 152
+@section A M
+0.0 | Sterling (Colo.) | 6.00
+21.0 | Fleming | 6.51
+32.0 | Haxtun | 7.12
+41.0 | Paoli | 7.26
+50.0 | Holyoke | 7.43
+60.0 | Amherst | 8.00
+68.0 | Venango | 8.14
+76.0 | Brandon | 8.27
+86.0 | Grant | 8.46
+96.0 | Madrid | 9.02
+104.0 | Elsie | 9.16
+116.0 | Wallace | 9.56
+126.0 | Dickens | 10.16
+133.0 | Somerset | 10.28
+142.0 | Wellfleet | 10.42
+151.0 | Maywood (Neb.) | 10.57
+158.0 | Curtis | 11.10
+168.0 | Moorefield | 11.33
+174.0 | Ingham | 11.46
+180.0 | Farnam | 11.57
+190.0 | Eustis | 12.18
+202.0 | Elwood | 12.40
+208.0 | Smithfield | 12.52
+214.0 | Bertrand | 1.04
+222.0 | Loomis | 1.19
+230.0 | Holdrege | 1.40
+
+@table t67w T67 Sterling - Cheyenne
+@cols M159
+@days Mon,Wed,Fri
+@start 5.45a
+@section A M
+0.0 | Sterling (Colo.) | 5.45
+9.0 | Logan | f6.15
+17.0 | Willard | 6.45
+27.0 | Stoneham | 7.20
+37.0 | New Raymer | 7.50
+44.0 | Buckingham | 8.15
+52.0 | Keota | 8.40
+66.0 | Grover | 9.30
+75.0 | Hereford | 10.00
+87.0 | Arcola | f10.35
+93.0 | Camp Stool | f10.50
+100.0 | Altvan | f11.10
+106.0 | Cheyenne | 11.30
+
+@table t67e T67 Sterling - Cheyenne
+@cols M160
+@days Tue,Thu,Sat
+@start 7.00a
+@section A M
+0.0 | Cheyenne | 7.00
+6.0 | Altvan | f7.22
+13.0 | Camp Stool | f7.45
+19.0 | Arcola | f8.03
+31.0 | Hereford | 8.43
+40.0 | Grover | 9.10
+54.0 | Keota | 9.52
+62.0 | Buckingham | 10.17
+69.0 | New Raymer | 10.42
+79.0 | Stoneham | 11.17
+89.0 | Willard | 11.52
+97.0 | Logan | f12.17
+106.0 | Sterling (Colo.) | 1.00

@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=190 dir=down days="ex Sun" kind=motor
+#train col=c1 num=189 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Saint Francis, Kan.|CBQ_SAINT_FRANCIS_KS",1,E,2.45p,1.30p
+6.0,"Wheeler, Kan.|CBQ_WHEELER_KS",0,E,2.58p,1.10p
+16.0,"Bird City, Kan.|CBQ_BIRD_CITY_KS",0,E,3.16p,12.51p
+24.0,"McDonald, Kan.|CBQ_MCDONALD_KS",0,E,3.32p,12.31p
+32.0,"Beardsley, Kan.|CBQ_BEARDSLEY_KS",0,E,3.45p,12.12p
+39.0,"Blakeman, Kan.|CBQ_BLAKEMAN_KS",0,E,3.55p,11.55a
+43.0,"Atwood, Kan.|CBQ_ATWOOD_KS",1,E,4.05p,11.45a
+48.0,"Ludell, Kan.|CBQ_LUDELL_KS",0,E,4.12p,11.33a
+58.0,"Herndon, Kan.|CBQ_HERNDON_KS",0,E,4.35p,11.15a
+65.0,"Traer, Kan.|CBQ_TRAER_KS",0,E,4.47p,10.56a
+72.0,"Cedar Bluffs, Kan.|CBQ_CEDAR_BLUFFS_KS",0,E,5.01p,10.42a
+77.0,"Marion, Nebr.|CBQ_MARION_NE",0,E,5.09p,10.32a
+81.0,"Danbury, Nebr.|CBQ_DANBURY_NE",0,E,5.20p,10.24a
+88.0,"Lebanon, Nebr.|CBQ_LEBANON_NE",0,E,5.29p,10.10a
+98.0,"Wilsonville, Nebr.|CBQ_WILSONVILLE_NE",0,E,5.39p,9.48a
+106.0,"Hendley, Nebr.|CBQ_HENDLEY_NE",0,E,6.03p,9.28a
+114.0,"Beaver City, Nebr.|CBQ_BEAVER_CITY_NE",0,E,6.20p,9.16a
+120.0,"Hollinger, Nebr.|CBQ_HOLLINGER_NE",0,E,6.31p,9.04a
+127.0,"Stamford, Nebr.|CBQ_STAMFORD_NE",0,E,6.44p,8.53a
+134.0,"Orleans, Nebr.|CBQ_ORLEANS_NE",0,E,ar 6.57p / lv 7.10p,ar 8.26a / lv 8.40a
+147.0,"Oxford, Nebr.|CBQ_OXFORD_NE",1,E,7.35p,8.05a

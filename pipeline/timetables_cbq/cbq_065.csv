@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 65 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=193 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=194 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Rushville, Ill.|CBQ_RUSHVILLE_IL",1,E,9.00a,5.45p
+8.0,"Ray, Ill.|CBQ_RAY_IL",0,E,9.30a,5.25p
+15.0,"Vermont, Ill.|CBQ_VERMONT_IL",1,E,10.25a,5.05p
+22.0,"Ipava, Ill.|CBQ_IPAVA_IL",0,E,10.55a,4.35p
+32.0,"Lewistown, Ill.|CBQ_LEWISTOWN_IL",1,E,ar 11.30a / lv 12.45p,ar 3.55p / lv 4.15p
+41.0,"Cuba, Ill.|CBQ_CUBA_IL",0,E,1.15p,3.25p
+46.0,"Fiatt, Ill.|CBQ_FIATT_IL",0,E,1.35p,3.05p
+51.0,"Fairview, Ill.|CBQ_FAIRVIEW_IL",1,E,2.00p,2.45p

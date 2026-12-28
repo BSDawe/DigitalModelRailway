@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 51 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=94 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Corning, Mo.|CBQ_CORNING_MO",1,E,1.05p,11.15a
+7.0,"Fairfax, Mo.|CBQ_FAIRFAX_MO",0,E,1.40p,10.45a
+15.0,"Tarkio, Mo.|CBQ_TARKIO_MO",1,E,2.25p,10.05a
+22.0,"Westboro, Mo.|CBQ_WESTBORO_MO",0,E,2.55p,9.25a
+27.0,"Northboro, Iowa|CBQ_NORTHBORO_IA",0,E,3.15p,9.05a
+33.0,"Coin, Iowa|CBQ_COIN_IA",0,E,3.40p,8.45a
+39.0,"Page Centre, Iowa|CBQ_PAGE_CENTRE_IA",0,E,f3.55p,f8.23a
+46.0,"Clarinda, Iowa|CBQ_CLARINDA_IA",1,E,ar 4.15p / lv 4.25p,ar 8.05a / lv 8.10a
+54.0,"Hepburn, Iowa|CBQ_HEPBURN_IA",0,E,4.40p,7.50a
+61.0,"Villisca, Iowa|CBQ_VILLISCA_IA",1,E,4.55p,7.35a

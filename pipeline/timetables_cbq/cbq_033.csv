@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=8 dir=down days="ex Sun" kind=motor
+#train col=c1 num=80 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c2 num=7 dir=up days="ex Sun" kind=motor
+#train col=c3 num=83 dir=up days="Tue,Thu,Sat,Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Laclede, Mo.|CBQ_LACLEDE_MO",1,E,4.50p,9.15a,3.30p,2.30p
+7.0,"Linneus, Mo.|CBQ_LINNEUS_MO",0,E,5.05p,9.45a,3.13p,2.15p
+12.0,"Purdin, Mo.|CBQ_PURDIN_MO",0,E,5.15p,10.10a,3.02p,1.55p
+19.0,"Browning, Mo.|CBQ_BROWNING_MO",0,E,5.27p,10.30a,2.48p,1.35p
+25.0,"Cora, Mo.|CBQ_CORA_MO",0,E,5.37p,10.50a,2.37p,1.20p
+32.0,"Milan, Mo.|CBQ_MILAN_MO",1,E,5.49p,12.01p,2.25p,1.05p
+38.0,"Boynton, Mo.|CBQ_BOYNTON_MO",0,E,6.00p,12.20p,2.01p,12.05p
+44.0,"Pollock, Mo.|CBQ_POLLOCK_MO",0,E,6.10p,12.35p,1.50p,11.50a
+48.0,"Lemons, Mo.|CBQ_LEMONS_MO",0,E,6.18p,12.50p,1.42p,11.35a
+54.0,"Unionville, Mo.|CBQ_UNIONVILLE_MO",1,E,6.28p,1.32p,1.32p,11.20a
+64.0,"Mendota, Mo.|CBQ_MENDOTA_MO",0,E,6.48p,2.02p,1.06p,10.40a
+69.0,"Cincinnati, Iowa|CBQ_CINCINNATI_IA",0,E,6.56p,2.15p,12.57p,10.23a
+73.0,"Exline, Iowa|CBQ_EXLINE_IA",0,E,7.05p,2.35p,12.45p,10.05a
+78.0,"Sedan, Iowa|CBQ_SEDAN_IA",0,E,7.15p,2.50p,12.35p,9.50a
+86.0,"Centerville, Iowa|CBQ_CENTERVILLE_IA",1,E,7.35p,5.30p,12.05p,8.45a

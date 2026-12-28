@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 41 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=177 dir=down days="ex Sun" kind=motor
+#train col=c1 num=176 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Galesburg, Ill.|CBQ_GALESBURG_IL",1,E,3.30p,11.45a
+23.0,"Galva, Ill.|CBQ_GALVA_IL",0,E,4.20p,11.00a
+31.0,"Nekoma, Ill.|CBQ_NEKOMA_IL",0,E,f4.33p,f10.45a
+37.0,"Woodhull, Ill.|CBQ_WOODHULL_IL",0,E,4.45p,10.33a
+41.0,"Alpha, Ill.|CBQ_ALPHA_IL",0,E,4.55p,10.25a
+44.0,"New Windsor, Ill.|CBQ_NEW_WINDSOR_IL",0,E,5.03p,10.16a
+52.0,"Viola, Ill.|CBQ_VIOLA_IL",0,E,5.20p,10.01a
+54.0,"Gilchrist, Ill.|CBQ_GILCHRIST_IL",0,E,5.25p,9.55a
+60.0,"Aledo, Ill.|CBQ_ALEDO_IL",1,E,5.40p,9.40a
+67.0,"Joy, Ill.|CBQ_JOY_IL",0,E,5.55p,9.22a
+71.0,"Arpee, Ill.|CBQ_ARPEE_IL",0,E,6.01p,9.11a
+74.0,"New Boston, Ill.|CBQ_NEW_BOSTON_IL",1,E,6.08p,9.04a

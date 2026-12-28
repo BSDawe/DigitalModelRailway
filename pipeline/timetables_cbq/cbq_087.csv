@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 87 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=passenger
+#train col=c1 num=28 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Billings, Mont.|GN_BILLINGS_MT",1,E,9.05a,1.00a
+72.0,"Frannie, Wyo.|CBQ_FRANNIE_WY",1,E,11.30a,11.01p
+118.0,"Cody, Wyo.|CBQ_CODY_WY",1,E,1.00p,9.45p

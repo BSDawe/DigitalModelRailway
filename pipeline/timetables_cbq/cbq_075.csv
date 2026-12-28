@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 75 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=65 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=66 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Chariton, Iowa|CBQ_CHARITON_IA",1,E,8.30a,12.10p
+7.0,"Oakley, Iowa|CBQ_OAKLEY_IA",0,E,f8.50a,f11.50a
+14.0,"Lacona, Iowa|CBQ_LACONA_IA",0,E,9.10a,11.25a
+22.0,"Milo, Iowa|CBQ_MILO_IA",0,E,9.40a,11.00a
+33.0,"Indianola, Iowa|CBQ_INDIANOLA_IA",1,E,10.10a,10.30a

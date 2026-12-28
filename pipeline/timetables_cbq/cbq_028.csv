@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=190 dir=down days="ex Sun" kind=motor
+#train col=c1 num=191 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Galesburg, Ill.|CBQ_GALESBURG_IL",1,E,7.15a,6.10p
+6.0,"Henderson, Ill.|CBQ_HENDERSON_IL",0,E,7.25a,6.00p
+12.0,"Rio, Ill.|CBQ_RIO_IL",0,E,ar 7.35a / lv 7.40a,ar 5.45p / lv 5.50p
+16.0,"North Henderson, Ill.|CBQ_NORTH_HENDERSON_IL",0,E,7.49a,5.37p
+21.0,"Alexis, Ill.|CBQ_ALEXIS_IL",0,E,8.00a,5.28p
+27.0,"Gerlaw, Ill.|CBQ_GERLAW_IL",0,E,8.11a,5.15p
+33.0,"Monmouth, Ill.|CBQ_MONMOUTH_IL",1,E,8.25a,5.04p
+39.0,"Larchland, Ill.|CBQ_LARCHLAND_IL",0,E,f8.37a,4.51p
+45.0,"Roseville, Ill.|CBQ_ROSEVILLE_IL",0,E,8.50a,4.41p
+50.0,"Swan Creek, Ill.|CBQ_SWAN_CREEK_IL",0,E,8.59a,4.32p
+52.0,"Youngstown, Ill.|CBQ_YOUNGSTOWN_IL",0,E,9.05a,4.28p
+56.0,"Walnut Grove, Ill.|CBQ_WALNUT_GROVE_IL",0,E,f9.13a,4.20p
+62.0,"Bushnell, Ill.|CBQ_BUSHNELL_IL",1,E,ar 9.22a / lv 9.35a,ar 3.30p / lv 4.10p
+71.0,"Adair, Ill.|CBQ_ADAIR_IL",0,E,9.51a,3.15p
+76.0,"Table Grove, Ill.|CBQ_TABLE_GROVE_IL",0,E,10.00a,3.05p
+81.0,"Vermont, Ill.|CBQ_VERMONT_IL",1,E,ar 10.20a / lv 10.40a,ar 2.40p / lv 2.55p
+88.0,"Ray, Ill.|CBQ_RAY_IL",0,E,10.50a,2.20p
+96.0,"Rushville, Ill.|CBQ_RUSHVILLE_IL",1,E,11.10a,2.05p

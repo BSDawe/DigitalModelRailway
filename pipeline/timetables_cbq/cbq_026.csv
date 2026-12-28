@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=motor
+#train col=c1 num=16 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Sioux City, Iowa|GN_SIOUX_CITY_IA",1,E,2.00p,1.35p
+3.6,"South Sioux City, Nebr.|CBQ_SOUTH_SIOUX_CITY_NE",0,E,2.15p,1.10p
+4.0,"Ferry, Nebr.|CBQ_FERRY_NE",0,E,2.20p,1.06p
+7.0,"Dakota City, Nebr.|CBQ_DAKOTA_CITY_NE",0,E,2.27p,12.57p
+14.0,"Homer, Nebr.|CBQ_HOMER_NE",0,E,2.37p,12.47p
+20.0,"Winnebago, Nebr.|CBQ_WINNEBAGO_NE",0,E,2.49p,12.37p
+27.0,"Walthill, Nebr.|CBQ_WALTHILL_NE",0,E,3.00p,12.26p
+33.0,"Rosalie, Nebr.|CBQ_ROSALIE_NE",0,E,3.12p,12.14p
+42.0,"Lyons, Nebr.|CBQ_LYONS_NE",0,E,3.26p,11.58a
+49.0,"Oakland, Nebr.|CBQ_OAKLAND_NE",1,E,3.39p,11.45a
+56.0,"Uehling, Nebr.|CBQ_UEHLING_NE",0,E,3.54p,11.28a
+65.0,"Winslow, Nebr.|CBQ_WINSLOW_NE",0,E,4.08p,11.13a
+71.0,"Nickerson, Nebr.|CBQ_NICKERSON_NE",0,E,4.18p,11.03a
+79.0,"Fremont, Nebr.|CBQ_FREMONT_NE",1,E,4.48p,10.50a
+88.0,"Leshara, Nebr.|CBQ_LESHARA_NE",0,E,5.00p,10.38a
+94.0,"Yutan, Nebr.|CBQ_YUTAN_NE",0,E,5.13p,10.25a
+101.0,"Wann, Nebr.|CBQ_WANN_NE",0,E,,10.12a
+109.0,"Ashland, Nebr.|CBQ_ASHLAND_NE",1,E,5.50p,10.00a
+133.0,"Lincoln, Nebr.|CBQ_LINCOLN_NE",1,E,6.30p,9.15a

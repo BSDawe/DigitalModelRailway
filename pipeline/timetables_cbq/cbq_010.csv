@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger name="Silver Streak Zephyr"
+#train col=c1 num=20 dir=up days="daily" kind=passenger name="Silver Streak Zephyr"
+#train col=c2 num=22 dir=up days="daily" kind=passenger
+#train col=c3 num=23 dir=down days="daily" kind=passenger
+#train col=c4 num=27 dir=down days="daily" kind=passenger
+#train col=c5 num=26 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,5.00p,1.59p,7.55a,12.58a,10.00a,10.25p
+12.0,"Parkville, Mo.|CBQ_PARKVILLE_MO",0,E,,,7.22a,1.21a,,
+19.0,"Waldron, Mo.|CBQ_WALDRON_MO",0,E,,,f7.12a,,,
+23.0,"Farley, Mo.|CBQ_FARLEY_MO",0,E,,,f7.04a,,,
+29.0,"Beverly, Mo.|CBQ_BEVERLY_MO",0,E,5.31p,1.20p,,,10.40a,
+33.0,"Weston, Mo.|CBQ_WESTON_MO",0,E,,,6.50a,1.50a,,
+46.0,"Armour, Mo.|CBQ_ARMOUR_MO",0,E,5.48p,1.02p,,,11.01a,
+64.0,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,ar 6.14p / lv 6.22p,ar 12.30p / lv 12.38p,ar 5.30a / lv 5.55a,ar 2.43a / lv 3.00a,ar 11.30a / lv 11.45a,ar 8.40p / lv 8.55p
+73.0,"Amazonia, Mo.|CBQ_AMAZONIA_MO",0,E,,,,3.16a,,
+77.0,"Nodaway, Mo.|CBQ_NODAWAY_MO",0,E,,,f5.01a,f3.23a,,
+84.0,"Forbes, Mo.|CBQ_FORBES_MO",0,E,,,f4.53a,f3.32a,,
+92.0,"Forest City, Mo.|CBQ_FOREST_CITY_MO",0,E,,,f4.40a,3.45a,12.17p,
+98.0,"Napier, Mo.|CBQ_NAPIER_MO",0,E,,,f4.31a,3.57a,12.22p,
+102.0,"Bigelow, Mo.|CBQ_BIGELOW_MO",0,E,,,4.26a,4.03a,12.30p,
+110.0,"Craig, Mo.|CBQ_CRAIG_MO",0,E,,,4.15a,4.15a,12.42p,7.44p
+115.0,"Corning, Mo.|CBQ_CORNING_MO",1,E,,11.35a,f3.55a,4.24a,12.53p,
+120.0,"Nishnabotna, Mo.|CBQ_NISHNABOTNA_MO",0,E,,,f3.48a,,f12.58p,
+125.0,"Langdon, Mo.|CBQ_LANGDON_MO",0,E,7.16p,11.24a,f3.40a,4.40a,1.08p,7.25p
+129.0,"Phelps, Mo.|CBQ_PHELPS_MO",0,E,,,f3.32a,,f1.14p,
+134.0,"Watson, Mo.|CBQ_WATSON_MO",0,E,,,f3.22a,4.56a,1.24p,
+142.0,"Hamburg, Iowa|CBQ_HAMBURG_IA",1,E,7.36p,11.06a,3.10a,5.10a,1.38p,7.03p
+150.0,"Payne, Iowa|CBQ_PAYNE_IA",0,E,7.46p,10.55a,2.48a,5.30a,1.51p,6.46p
+156.0,"Percival, Iowa|CBQ_PERCIVAL_IA",0,E,,,f2.37a,,2.02p,
+161.0,"McPaul, Iowa|CBQ_MCPAUL_IA",0,E,,,f2.28a,6.00a,2.10p,
+166.0,"Bartlett, Iowa|CBQ_BARTLETT_IA",0,E,,,f2.20a,,2.17p,
+175.0,"Pacific Junction, Iowa|CBQ_PACIFIC_JUNCTION_IA",1,E,,,2.07a,6.30a,2.30p,6.11p
+192.0,"Council Bluffs, Iowa|CBQ_COUNCIL_BLUFFS_IA",1,E,8.29p,10.14a,1.25a,7.10a,2.58p,5.48p
+193.0,"Council Bluffs Transfer, Iowa|MILW_U_P_TRANSFER_IA",1,E,8.50p,10.10a,1.20a,7.40a,3.15p,5.42p
+196.0,"Omaha (Burlington Station), Nebr.|CBQ_OMAHA_BURLINGTON_STATION_NE",1,E,ar 9.00p / lv 9.15p,ar 9.15a / lv 10.00a,12.45a,8.00a,3.30p,5.30p
+251.0,"Lincoln, Nebr.|CBQ_LINCOLN_NE",1,E,10.10p,8.20a,,,,

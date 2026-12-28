@@ -1,0 +1,37 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0
+0.0,"Beardstown, Ill.|CBQ_BEARDSTOWN_IL",1,E,7.45a
+6.0,"Hagener, Ill.|CBQ_HAGENER_IL",0,E,f7.56a
+10.0,"Arenzville, Ill.|CBQ_ARENZVILLE_IL",0,E,8.04a
+15.0,"Concord, Ill.|CBQ_CONCORD_IL",0,E,8.14a
+20.0,"Joy Prairie, Ill.|CBQ_JOY_PRAIRIE_IL",0,E,f8.20a
+26.0,"Jacksonville, Ill.|CBQ_JACKSONVILLE_IL",1,E,8.32a
+32.0,"Pisgah, Ill.|CBQ_PISGAH_IL",0,E,f8.42a
+38.0,"Franklin, Ill.|CBQ_FRANKLIN_IL",0,E,8.50a
+44.0,"Waverly, Ill.|CBQ_WAVERLY_IL",0,E,8.59a
+50.0,"Lowder, Ill.|CBQ_LOWDER_IL",0,E,9.07a
+55.0,"Virden, Ill.|CBQ_VIRDEN_IL",0,E,9.15a
+59.0,"Girard, Ill.|CBQ_GIRARD_IL",0,E,9.25a
+67.0,"Atwater, Ill.|CBQ_ATWATER_IL",0,E,9.38a
+72.0,"Barnett, Ill.|CBQ_BARNETT_IL",0,E,f9.48a
+78.0,"Litchfield, Ill.|CBQ_LITCHFIELD_IL",1,E,10.00a
+86.0,"Walshville, Ill.|CBQ_WALSHVILLE_IL",0,E,10.12a
+92.0,"Sorento, Ill.|CBQ_SORENTO_IL",0,E,10.22a
+96.0,"Reno, Ill.|CBQ_RENO_IL",0,E,10.28a
+99.0,"Ayers, Ill.|CBQ_AYERS_IL",0,E,f10.34a
+107.0,"Smithboro, Ill.|CBQ_SMITHBORO_IL",0,E,10.45a
+112.0,"Hookdale, Ill.|CBQ_HOOKDALE_IL",0,E,10.54a
+116.0,"Tamalco, Ill.|CBQ_TAMALCO_IL",0,E,11.01a
+118.0,"Keyesport, Ill.|CBQ_KEYESPORT_IL",0,E,11.05a
+123.0,"Boulder, Ill.|CBQ_BOULDER_IL",0,E,11.12a
+129.0,"Shattuc, Ill.|CBQ_SHATTUC_IL",0,E,11.21a
+135.0,"Centralia, Ill.|CBQ_CENTRALIA_IL",1,E,ar 11.35a / lv 11.50a
+143.0,"Cravat, Ill.|CBQ_CRAVAT_IL",0,E,f12.00p
+150.0,"Woodlawn, Ill.|CBQ_WOODLAWN_IL",0,E,12.12p
+159.0,"Waltonville, Ill.|CBQ_WALTONVILLE_IL",0,E,12.23p
+167.0,"Sesser, Ill.|CBQ_SESSER_IL",0,E,12.36p
+173.0,"Valier, Ill.|CBQ_VALIER_IL",0,E,12.45p
+176.0,"Christopher, Ill.|CBQ_CHRISTOPHER_IL",0,E,12.52p
+178.0,"Zeigler Junction, Ill.|CBQ_ZEIGLER_JUNCTION_IL",0,E,12.59p
+181.0,"Zeigler, Ill.|CBQ_ZEIGLER_IL",1,E,1.09p

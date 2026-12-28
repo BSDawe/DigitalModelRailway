@@ -586,7 +586,6 @@
         "traces/milw/mpls_stpaul.geojson",
         "timetables_gn/gn_duluth_gf.csv",
         "timetables_gn/gn_t001.csv",
-        "timetables_gn/gn_t001c_cbq.csv",
         "timetables_gn/gn_t002.csv",
         "timetables_gn/gn_t003.csv",
         "timetables_gn/gn_t004.csv",
@@ -2206,6 +2205,36 @@
       ],
       "input_globs": [
         "timetables_sou/sou_*.csv"
+      ]
+    },
+    {
+      "name": "cbq_build",
+      "script": "cbq_build.py",
+      "needs": [
+        "atsf_build",
+        "ri_build",
+        "drg_build",
+        "sou_build",
+        "up_build",
+        "milw_build",
+        "npmw_build",
+        "gnmw_build",
+        "wab_build",
+        "ic_build",
+        "tpw_build",
+        "it_build"
+      ],
+      "inputs": [
+        "timetables_cbq/specs.json",
+        "traces/cbq/cbq.geojson",
+        "traces/cbq/cbq_links.geojson",
+        "cbq_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_cbq/cbq_*.csv"
       ]
     }
   ]

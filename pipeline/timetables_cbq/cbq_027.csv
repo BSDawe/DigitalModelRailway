@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=96 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=95 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"O'Neill, Nebr.|CBQ_ONEILL_NE",1,E,9.30a,4.25p
+12.0,"Page, Nebr.|CBQ_PAGE_NE",0,E,10.05a,3.50p
+22.0,"Orchard, Nebr.|CBQ_ORCHARD_NE",0,E,10.30a,3.15p
+28.0,"Royal, Nebr.|CBQ_ROYAL_NE",0,E,10.50a,2.55p
+36.0,"Brunswick, Nebr.|CBQ_BRUNSWICK_NE",0,E,11.10a,2.30p
+46.0,"Plainview, Nebr.|CBQ_PLAINVIEW_NE",0,E,11.45a,1.45p
+50.0,"Breslau, Nebr.|CBQ_BRESLAU_NE",0,E,11.57a,1.20p
+56.0,"Osmond, Nebr.|CBQ_OSMOND_NE",0,E,12.17p,1.05p
+63.0,"McLean, Nebr.|CBQ_MCLEAN_NE",0,E,12.36p,12.20p
+69.0,"Randolph, Nebr.|CBQ_RANDOLPH_NE",0,E,1.01p,11.55a
+74.0,"Wareham, Nebr.|CBQ_WAREHAM_NE",0,E,f1.16p,f11.16a
+77.0,"Belden, Nebr.|CBQ_BELDEN_NE",0,E,1.30p,11.01a
+84.0,"Laurel, Nebr.|CBQ_LAUREL_NE",0,E,1.50p,10.38a
+89.0,"Dixon, Nebr.|CBQ_DIXON_NE",0,E,2.05p,10.05a
+98.0,"Allen, Nebr.|CBQ_ALLEN_NE",0,E,2.25p,9.40a
+99.0,"Stebbins, Nebr.|CBQ_STEBBINS_NE",0,E,f2.30p,f9.25a
+105.0,"Waterbury, Nebr.|CBQ_WATERBURY_NE",0,E,2.45p,9.10a
+113.0,"Willis, Nebr.|CBQ_WILLIS_NE",0,E,3.05p,8.45a
+126.0,"Ferry, Nebr.|CBQ_FERRY_NE",1,E,3.45p,8.00a

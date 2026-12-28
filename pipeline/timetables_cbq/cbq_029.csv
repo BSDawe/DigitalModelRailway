@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/cbq_lines.py (the notes are with the transcriptions, timetables_cbq/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=42 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Quincy, Ill.|CBQ_QUINCY_IL",1,E,8.00a,8.45p
+7.0,"Taylor, Mo.|CBQ_TAYLOR_MO",0,E,8.23a,f8.15p
+11.0,"Maywood, Mo.|CBQ_MAYWOOD_MO",0,E,8.35a,8.02p
+15.0,"Durham, Mo.|CBQ_DURHAM_MO",0,E,8.50a,f7.50p
+18.0,"Ewing, Mo.|CBQ_EWING_MO",0,E,9.05a,7.42p
+26.0,"Lewistown, Mo.|CBQ_LEWISTOWN_MO",0,E,9.35a,7.20p
+32.0,"La Belle, Mo.|CBQ_LA_BELLE_MO",0,E,9.50a,7.05p
+37.0,"Knox, Mo.|CBQ_KNOX_MO",0,E,10.05a,6.50p
+47.0,"Edina, Mo.|CBQ_EDINA_MO",1,E,10.45a,6.20p
+53.0,"Hurdland, Mo.|CBQ_HURDLAND_MO",0,E,11.03a,5.52p
+58.0,"Brashear, Mo.|CBQ_BRASHEAR_MO",0,E,11.15a,5.40p
+64.0,"Bullion, Mo.|CBQ_BULLION_MO",0,E,f11.30a,f5.25p
+69.0,"Kirksville, Mo.|CBQ_KIRKSVILLE_MO",1,E,12.10p,5.10p
+77.0,"Novinger, Mo.|CBQ_NOVINGER_MO",0,E,12.35p,4.35p
+84.0,"Stahl, Mo.|CBQ_STAHL_MO",0,E,12.50p,f4.10p
+89.0,"Greencastle, Mo.|CBQ_GREENCASTLE_MO",0,E,1.05p,3.55p
+93.0,"Green City, Mo.|CBQ_GREEN_CITY_MO",0,E,1.20p,3.45p
+105.0,"Milan, Mo.|CBQ_MILAN_MO",1,E,2.00p,3.15p

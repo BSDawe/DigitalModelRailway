@@ -1,0 +1,595 @@
+# written by tools/cbq_gen/gen.py
+
+@table t01w T1 Chicago - Omaha by Council Bluffs
+@cols 33 5 9 7 3 15 55 1 19 M91
+@days exSun daily daily daily daily daily daily daily daily exSun
+@start 2.45p 4.40p 9.05a 12.30a 10.00p 8.00p 6.30p 5.30p 11.30a 7.30a
+@name 3 Ak-Sar-Ben
+@name 15 Fast Mail
+@name 55 American Royal
+@name 1 Denver Zephyr
+@section A C
+0.0 | Chicago | 2.45 4.40 9.05 12.30 10.00 8.00 6.30 5.30 11.30 .
+38.0 | Aurora ar | 4.05 - 9.51 1.16 10.46 - 7.16 - - .
+38.0 | Aurora lv | 4.13 - 9.56 1.26 10.48 - 7.20 x6.04 - .
+40.0 | Montgomery | 4.16 - - - - - - - - .
+46.0 | Bristol (Ill.) | 4.24 - - - - - - - - .
+52.0 | Plano | 4.33 - 10.13 1.42 - - - - - .
+56.0 | Sandwich | 4.40 5.28 10.20 1.50 - - - - - .
+59.0 | Somonauk | 4.45 - 10.26 - - - - - - .
+66.0 | Leland | 4.53 - 10.34 - - - - - - .
+72.0 | Earlville | 5.02 - 10.44 - - - - - - .
+78.0 | Meriden | 5.09 - - - - - - - - .
+83.0 | Mendota | 5.17 a5.54 11.00 2.32 11.26 - 8.04 - - .
+92.0 | Arlington (Ill.) | . - 11.09 - - - - - - .
+96.0 | Zearing | . - 11.15 - - - - - - .
+99.0 | Malden | . - 11.21 - - - - - - .
+104.0 | Princeton | . a6.16 11.31 3.03 - - 8.30 - - .
+111.0 | Wyanet | . - 11.40 - - - - - - .
+117.0 | Buda | . - 11.49 - - - 8.50 - - .
+123.0 | Neponset | . - 11.58 - - - - - - .
+131.0 | Kewanee | . a6.43 12.15 3.53 12.15 - 9.15 - a1.23 .
+139.0 | Galva | . - 12.23 4.15 - - 9.27 - - .
+147.0 | Altona | . - - - - - - - - .
+151.0 | Oneida | . - - - - - - - - .
+155.0 | Wataga | . - - - - - - - - .
+162.0 | Galesburg ar | . a7.14 1.05 4.45 12.45 10.20 9.58 7.40 a1.53 .
+162.0 | Galesburg lv | . a7.17 . 5.00 1.00 10.35 . 7.42 a2.00 .
+172.0 | Cameron (Ill.) | . - . f5.13 - - . - - .
+179.0 | Monmouth | . a7.35 . 5.27 f1.20 - . - - .
+185.0 | Kirkwood | . - . 5.37 - - . - - .
+191.0 | Biggsville | . - . f5.47 - - . - - .
+196.0 | Gladstone | . - . f5.57 - - . - - .
+206.0 | Burlington ar | . a8.02 . 6.10 - 11.17 . - - .
+206.0 | Burlington lv | . . . 6.40 1.50 11.32 . 8.24 2.47 .
+210.0 | West Burlington | . . . - - - . - - .
+215.0 | Middletown | . . . - - - . - - .
+219.0 | Danville (Iowa) | . . . 7.03 - - . - - .
+225.0 | New London | . . . 7.15 - - . - - .
+233.0 | Mount Pleasant | . . . 7.35 - 12.14 . - - .
+240.0 | Rome | . . . - - - . - - .
+244.0 | Lockridge | . . . f7.48 - - . - - .
+255.0 | Fairfield (Iowa) | . . . 8.10 - 12.50 . - - .
+262.0 | Bernhart | . . . - - - . - - .
+266.0 | Batavia | . . . 8.25 - - . - - .
+274.0 | Agency City | . . . - - - . - - .
+280.0 | Ottumwa ar | . . . 8.45 3.06 1.24 . 9.30 4.00 .
+280.0 | Ottumwa lv | . . . 9.00 3.10 1.39 . 9.32 4.03 .
+288.0 | Chillicothe (Iowa) | . . . - - - . - - .
+291.0 | Dudley | . . . - - - . - - .
+300.0 | Avery | . . . - - - . - - .
+304.0 | Albia | . . . 9.40 - 2.24 . - 4.32 .
+319.0 | Melrose | . . . 10.01 - - . - - .
+327.0 | Russell | . . . 10.13 - - . - - .
+335.0 | Chariton | . . . 10.32 - 3.10 . - 5.11 .
+343.0 | Lucas | . . . 10.45 - - . - - .
+351.0 | Woodburn | . . . 10.57 - - . - - .
+360.0 | Osceola | . . . 11.17 - 3.48 . - 5.44 .
+371.0 | Murray | . . . 11.32 - - . - - .
+376.0 | Thayer | . . . f11.40 - - . - - .
+384.0 | Afton | . . . 11.50 - - . - - .
+393.0 | Creston ar | . . . 12.05 5.10 4.25 . 11.20 6.19 .
+393.0 | Creston lv | . . . 12.20 5.20 4.35 . 11.22 6.24 7.30
+399.0 | Cromwell | . . . - - - . - - 7.45
+407.0 | Prescott (Iowa) | . . . x12.37 - - . - - 8.00
+414.0 | Corning (Iowa) | . . . 12.47 - 5.03 . - 6.48 8.40
+418.0 | Brooks (Iowa) | . . . - - - . - - 8.50
+423.0 | Nodaway (Iowa) | . . . - - - . - - 9.01
+428.0 | Villisca | . . . 1.10 - 5.25 . - 7.06 9.35
+435.0 | Stanton | . . . x1.20 - - . - - 9.55
+443.0 | Red Oak | . . . 1.40 x6.14 5.55 . x12.04 7.31 10.30
+452.0 | Emerson | . . . 1.58 - - . - - .
+457.0 | Hastings (Iowa) | . . . 2.09 - - . - - .
+462.0 | Malvern | . . . 2.19 - - . - - .
+472.0 | Glenwood | . . . 2.38 - - . - - .
+475.0 | Pacific Junction | . . . f2.47 - - . - - .
+492.0 | Council Bluffs | . . . 3.13 x7.15 - . x12.48 f8.28 .
+493.0 | Council Bluffs Transfer | . . . 3.40 7.45 7.30 . 1.00 8.50 .
+496.0 | Omaha | . . . 3.55 8.00 7.45 . 1.10 9.05 .
+
+@table t01e T1 Chicago - Omaha by Council Bluffs
+@cols 12 14 30 56 4 2 32
+@days daily daily daily daily daily daily exSun
+@start 12.15p 6.15p 10.30p 5.20a 6.30a 8.05a 4.25a
+@name 12 Nebraska Zephyr
+@name 30 Ak-Sar-Ben
+@name 56 American Royal
+@section A C
+0.0 | Omaha | 12.15 6.15 10.30 . . . .
+3.0 | Council Bluffs Transfer | - - - . . . .
+4.0 | Council Bluffs | 12.29 - 10.46 . . . .
+21.0 | Pacific Junction | - 6.55 - . . . .
+24.0 | Glenwood | - 7.02 - . . . .
+34.0 | Malvern | - 7.16 - . . . .
+39.0 | Hastings (Iowa) | - 7.23 - . . . .
+44.0 | Emerson | - f7.30 - . . . .
+53.0 | Red Oak | 1.18 8.00 - . . . .
+61.0 | Stanton | - 8.10 - . . . .
+68.0 | Villisca | - 8.28 - . . . .
+73.0 | Nodaway (Iowa) | - 8.36 - . . . .
+78.0 | Brooks (Iowa) | - 8.44 - . . . .
+82.0 | Corning (Iowa) | - 8.56 - . . . .
+89.0 | Prescott (Iowa) | - 9.08 - . . . .
+97.0 | Cromwell | - 9.22 - . . . .
+103.0 | Creston ar | 2.03 9.35 12.35 . . . .
+103.0 | Creston lv | 2.05 9.48 12.42 . . . .
+112.0 | Afton | - 10.03 - . . . .
+120.0 | Thayer | - - - . . . .
+125.0 | Murray | - 10.19 - . . . .
+136.0 | Osceola | - 10.40 - . . . .
+145.0 | Woodburn | - - - . . . .
+153.0 | Lucas | - - - . . . .
+161.0 | Chariton | 2.57 11.25 - . . . .
+169.0 | Russell | - - - . . . .
+177.0 | Melrose | - - - . . . .
+192.0 | Albia | - 12.15 - . . . .
+196.0 | Avery | - - - . . . .
+205.0 | Dudley | - - - . . . .
+208.0 | Chillicothe (Iowa) | - - - . . . .
+216.0 | Ottumwa ar | 3.53 12.43 2.47 . . . .
+216.0 | Ottumwa lv | 3.55 12.48 2.50 . . . .
+222.0 | Agency City | - - - . . . .
+230.0 | Batavia | - - - . . . .
+234.0 | Bernhart | - - - . . . .
+241.0 | Fairfield (Iowa) | 4.21 1.23 - . . . .
+252.0 | Lockridge | - - - . . . .
+256.0 | Rome | - - - . . . .
+263.0 | Mount Pleasant | - 1.48 - . . . .
+271.0 | New London | - - - . . . .
+277.0 | Danville (Iowa) | - - - . . . .
+281.0 | Middletown | - - - . . . .
+286.0 | West Burlington | - - - . . . .
+290.0 | Burlington | 5.10 2.30 4.10 . . 8.05 .
+300.0 | Gladstone | - - - . . - .
+305.0 | Biggsville | - - - . . - .
+311.0 | Kirkwood | - - - . . - .
+317.0 | Monmouth | - 3.07 - . . a8.31 .
+324.0 | Cameron (Ill.) | - - - . . - .
+334.0 | Galesburg ar | 5.55 3.35 5.00 . . a8.51 .
+334.0 | Galesburg lv | 6.00 3.55 5.10 5.20 6.30 a8.54 .
+341.0 | Wataga | - - - - 6.41 - .
+345.0 | Oneida | - - - - 6.48 - .
+349.0 | Altona | - - - - 6.54 - .
+357.0 | Galva | - 4.22 - - 7.08 a9.12 .
+365.0 | Kewanee | 6.36 y4.34 - 5.58 7.22 a9.23 .
+373.0 | Neponset | - - - - 7.33 - .
+379.0 | Buda | - - - - 7.46 - .
+385.0 | Wyanet | - - - - 7.56 - .
+392.0 | Princeton | - 5.03 - g6.26 8.08 a9.45 .
+397.0 | Malden | - - - - 8.15 - .
+400.0 | Zearing | - - - - 8.22 - .
+404.0 | Arlington (Ill.) | - - - - 8.31 - .
+413.0 | Mendota | - 5.24 - - 8.50 a10.03 4.25
+418.0 | Meriden | - - - - - - 4.31
+424.0 | Earlville | - - - - 9.05 - 4.39
+430.0 | Leland | - - - - 9.15 - 4.48
+437.0 | Somonauk | - - - - 9.25 - 4.57
+440.0 | Sandwich | - - - - 9.34 - 5.03
+444.0 | Plano | - - - - 9.46 10.34 5.11
+450.0 | Bristol (Ill.) | - - - - 9.55 - 5.21
+456.0 | Montgomery | - - - - f10.03 - f5.28
+458.0 | Aurora ar | - 6.10 - a7.40 10.07 a10.54 5.33
+458.0 | Aurora lv | x7.57 6.13 7.16 a7.44 10.12 a10.55 5.39
+496.0 | Chicago | 8.45 7.00 8.00 8.30 11.00 11.35 6.40
+
+@table t01w_p T1c Chicago - Omaha by Plattsmouth
+@cols 39 11
+@days daily daily
+@start 1.30p 12.45p
+@name 39 Exposition Flyer
+@name 11 Nebraska Zephyr
+@section A C
+0.0 | Chicago | 1.30 12.45
+38.0 | Aurora | - -
+83.0 | Mendota | - -
+104.0 | Princeton | - -
+117.0 | Buda | - -
+131.0 | Kewanee | - -
+139.0 | Galva | - -
+162.0 | Galesburg ar | a3.50 3.00
+162.0 | Galesburg lv | a3.57 3.05
+172.0 | Cameron (Ill.) | - -
+179.0 | Monmouth | - 3.25
+185.0 | Kirkwood | - -
+191.0 | Biggsville | - -
+196.0 | Gladstone | - -
+206.0 | Burlington | a4.43 3.55
+210.0 | West Burlington | - -
+215.0 | Middletown | - -
+219.0 | Danville (Iowa) | - -
+225.0 | New London | - -
+233.0 | Mount Pleasant | - 4.25
+240.0 | Rome | - -
+244.0 | Lockridge | - -
+255.0 | Fairfield (Iowa) | - 4.47
+266.0 | Batavia | - -
+274.0 | Agency City | - -
+280.0 | Ottumwa ar | a5.56 5.15
+280.0 | Ottumwa lv | a5.58 5.17
+304.0 | Albia | - -
+335.0 | Chariton | - -
+360.0 | Osceola | x7.20 -
+393.0 | Creston ar | a7.53 7.10
+393.0 | Creston lv | a7.59 7.13
+414.0 | Corning (Iowa) | - -
+428.0 | Villisca | - -
+443.0 | Red Oak | - -
+475.0 | Pacific Junction | - -
+480.0 | Plattsmouth | - -
+501.0 | Omaha | 10.00 9.15
+
+@table t01e_p T1c Chicago - Omaha by Plattsmouth
+@cols 40 10 6
+@days daily daily daily
+@start 11.59p 12.45a 9.15a
+@name 40 Exposition Flyer
+@name 10 Denver Zephyr
+@section A C
+0.0 | Omaha | 11.59 12.45 9.15
+21.0 | Plattsmouth | - - 9.41
+26.0 | Pacific Junction | - - -
+58.0 | Red Oak | n1.27 - 10.32
+73.0 | Villisca | - - 10.55
+87.0 | Corning (Iowa) | - - 11.11
+108.0 | Creston ar | 2.15 2.35 11.35
+108.0 | Creston lv | 2.20 2.37 11.40
+141.0 | Osceola | n2.50 - 12.18
+166.0 | Chariton | n3.15 - 12.51
+197.0 | Albia | - - 1.27
+221.0 | Ottumwa ar | 4.30 4.21 1.55
+221.0 | Ottumwa lv | 4.33 4.23 2.00
+227.0 | Agency City | - - 2.10
+235.0 | Batavia | - - 2.19
+246.0 | Fairfield (Iowa) | - - 2.38
+257.0 | Lockridge | - - f2.48
+261.0 | Rome | - - f2.52
+268.0 | Mount Pleasant | - - 3.09
+276.0 | New London | - - 3.21
+282.0 | Danville (Iowa) | - - 3.31
+286.0 | Middletown | - - f3.35
+291.0 | West Burlington | - - f3.42
+295.0 | Burlington ar | - - 3.50
+295.0 | Burlington lv | 5.58 5.33 4.05
+305.0 | Gladstone | - - f4.15
+310.0 | Biggsville | - - f4.21
+316.0 | Kirkwood | - - 4.34
+322.0 | Monmouth | n6.30 - 4.50
+329.0 | Cameron (Ill.) | - - f4.58
+339.0 | Galesburg ar | 6.55 6.16 5.15
+339.0 | Galesburg lv | 7.00 6.18 5.35
+362.0 | Galva | - - 6.08
+370.0 | Kewanee | n7.32 - 6.25
+384.0 | Buda | - - 6.42
+397.0 | Princeton | n7.57 - 7.00
+418.0 | Mendota | n8.18 - 7.30
+463.0 | Aurora ar | 8.58 - 8.20
+463.0 | Aurora lv | 9.00 n7.55 8.25
+501.0 | Chicago | 9.45 8.35 9.15
+
+@table t01w_d T1d Omaha - Denver
+@cols 3-b 15 3 5-b 1 39 11 15-b 301
+@days daily daily daily daily daily daily daily daily daily
+@start 4.45p 8.45a 8.15a 11.15a 1.15a 10.35p 9.40p 6.30a 4.35a
+@name 3 Ak-Sar-Ben
+@name 5-b Pioneer Zephyr
+@name 1 Denver Zephyr
+@name 39 Exposition Flyer
+@name 11 Nebraska Zephyr
+@section A C
+0.0 | Omaha | 4.45 8.45 8.15 . 1.15 10.35 9.40 . .
+4.0 | South Omaha | - f8.53 - . - - - . .
+8.0 | Ralston | - f8.58 - . - - - . .
+15.0 | Chalco | - f9.06 - . - - - . .
+21.0 | Gretna | - f9.14 - . - - - . .
+25.0 | Melia | - - - . - - - . .
+31.0 | Ashland | 5.27 9.30 8.54 . - j11.12 - . .
+38.0 | Greenwood | - f9.39 - . - - - . .
+43.0 | Waverly (Neb.) | - f9.47 - . - - - . .
+50.0 | Havelock | - b9.55 - . - - - . .
+55.0 | Lincoln ar | 6.00 10.05 9.20 . 2.12 11.45 10.40 . .
+55.0 | Lincoln lv | 6.30 . . 11.15 2.19 12.08 . . .
+65.0 | Denton | - . . 11.30 - - . . .
+75.0 | Crete | e6.56 . . 11.51 - - . . .
+84.0 | Dorchester | j7.06 . . 12.06 - - . . .
+93.0 | Friend | j7.16 . . 12.21 - - . . .
+101.0 | Exeter | j7.25 . . 12.34 - - . . .
+108.0 | Fairmont | 7.42 . . 12.46 - 1.15 . . .
+115.0 | Grafton | j7.50 . . 12.57 - - . . .
+123.0 | Sutton | 8.06 . . 1.14 - - . . .
+128.0 | Saronville | j8.11 . . 1.22 - - . . .
+136.0 | Harvard | 8.20 . . 1.35 - 1.39 . . .
+143.0 | Inland | - . . 1.51 - - . . .
+152.0 | Hastings (Neb.) ar | 8.38 . . 2.05 3.44 2.03 . . .
+152.0 | Hastings (Neb.) lv | 8.55 . . 2.15 3.46 2.15 . . .
+155.0 | Ingleside | - . . 2.20 - - . . .
+158.0 | Juniata | - . . 2.27 - - . . .
+167.0 | Kenesaw | - . . 2.40 - - . . .
+174.0 | Heartwell | - . . 2.50 - - . . .
+184.0 | Minden | 9.33 . . 3.03 - f2.46 . . .
+193.0 | Axtell | - . . 3.15 - - . . .
+200.0 | Funk | - . . 3.25 - - . . .
+206.0 | Holdrege | 10.25 . . 3.45 x4.30 3.28 . . .
+214.0 | Atlanta (Neb.) | - . . 3.55 - - . . .
+222.0 | Mascot | - . . 4.05 - - . . .
+230.0 | Oxford | 11.10 . . 4.25 - 4.10 . 6.30 .
+237.0 | Edison | - . . 4.35 - - . 6.44 .
+244.0 | Arapahoe | - . . 4.46 - - . 6.59 .
+250.0 | Holbrook | - . . 4.55 - - . 7.11 .
+258.0 | Cambridge (Neb.) | - . . 5.10 - - . 7.26 .
+266.0 | Bartley | - . . 5.22 - - . 7.42 .
+272.0 | Indianola (Neb.) | - . . 5.33 - - . 7.55 .
+283.0 | McCook ar | 12.05 . . 5.50 5.38 5.00 . 8.15 .
+@tz M
+283.0 | McCook lv | 11.25 . . . 4.40 4.10 . . .
+294.0 | Culbertson | 11.40 . . . - - . . .
+305.0 | Trenton (Neb.) | 11.55 . . . - - . . .
+317.0 | Stratton | 12.10 . . . - - . . .
+326.0 | Max | 12.28 . . . - - . . .
+335.0 | Benkelman | 12.44 . . . - - . . .
+345.0 | Parks | 1.01 . . . - - . . .
+357.0 | Haigler | 1.14 . . . - - . . .
+366.0 | Laird | 1.25 . . . - - . . .
+373.0 | Wray | 1.34 . . . - - . . .
+388.0 | Eckley | 2.09 . . . - - . . .
+400.0 | Yuma | 2.30 . . . - - . . .
+413.0 | Otis | 2.47 . . . - - . . .
+426.0 | Akron | 3.15 . . . - 6.30 . . .
+450.0 | Brush | 3.55 . . . - - . . 4.35
+460.0 | Fort Morgan | - . . . 7.15 - . . 4.52
+474.0 | Wiggins | - . . . - - . . 5.13
+491.0 | Roggen | - . . . - - . . 5.38
+501.0 | Keenesburg | - . . . - - . . 5.50
+508.0 | Hudson | - . . . - - . . 6.01
+520.0 | Barr | - . . . - - . . f6.19
+531.0 | Derby (Colo.) | - . . . - - . . 6.37
+538.0 | Denver | 6.00 . . . 8.30 8.20 . . 7.00
+
+@table t01e_d T1d Omaha - Denver
+@cols 40 10 6 22 12 14 30 302
+@days daily daily daily daily daily daily daily daily
+@start 1.00p 4.00p 7.45p 2.45a 11.00a 4.15p 9.00p 10.30p
+@name 40 Exposition Flyer
+@name 10 Denver Zephyr
+@name 22 Pioneer Zephyr
+@name 12 Nebraska Zephyr
+@name 30 Ak-Sar-Ben
+@section A M
+0.0 | Denver | 1.00 4.00 7.45 . . . . 10.30
+7.0 | Derby (Colo.) | - - - . . . . -
+18.0 | Barr | - - - . . . . f10.54
+30.0 | Hudson | - - - . . . . 11.09
+37.0 | Keenesburg | - - - . . . . 11.19
+47.0 | Roggen | - - - . . . . 11.33
+64.0 | Wiggins | - - - . . . . 11.53
+78.0 | Fort Morgan | - y4.59 9.01 . . . . 12.20
+88.0 | Brush | - - 9.15 . . . . 12.35
+112.0 | Akron | 2.51 - 9.45 . . . . .
+125.0 | Otis | - - 10.02 . . . . .
+138.0 | Yuma | - - 10.16 . . . . .
+150.0 | Eckley | - - 10.30 . . . . .
+165.0 | Wray | - - 10.54 . . . . .
+172.0 | Laird | - - 11.03 . . . . .
+181.0 | Haigler | - - 11.15 . . . . .
+193.0 | Parks | - - 11.28 . . . . .
+203.0 | Benkelman | - - 11.48 . . . . .
+212.0 | Max | - - 12.04 . . . . .
+221.0 | Stratton | - - 12.20 . . . . .
+233.0 | Trenton (Neb.) | - - 12.38 . . . . .
+244.0 | Culbertson | - - 12.53 . . . . .
+255.0 | McCook ar | 4.55 7.22 1.15 . . . . .
+@tz C
+255.0 | McCook lv | 6.05 8.25 2.25 2.45 . . . .
+266.0 | Indianola (Neb.) | - - - 3.05 . . . .
+272.0 | Bartley | - - - 3.14 . . . .
+280.0 | Cambridge (Neb.) | - - - 3.28 . . . .
+288.0 | Holbrook | - - - 3.39 . . . .
+294.0 | Arapahoe | - - - 3.49 . . . .
+301.0 | Edison | - - - 3.59 . . . .
+308.0 | Oxford | 6.59 - 3.20 4.20 . . . .
+316.0 | Mascot | - - - 4.28 . . . .
+324.0 | Atlanta (Neb.) | - - - 4.57 . . . .
+332.0 | Holdrege | 7.30 - 3.59 5.17 . . . .
+338.0 | Funk | - - - 5.30 . . . .
+345.0 | Axtell | - - - 5.42 . . . .
+354.0 | Minden | 7.59 - p4.33 6.01 . . . .
+364.0 | Heartwell | - - - 6.12 . . . .
+371.0 | Kenesaw | - - - 6.22 . . . .
+380.0 | Juniata | - - - 6.35 . . . .
+383.0 | Ingleside | - - - f6.44 . . . .
+386.0 | Hastings (Neb.) ar | 8.40 10.15 5.25 6.55 . . . .
+386.0 | Hastings (Neb.) lv | 8.47 10.16 5.35 7.10 . . . .
+395.0 | Inland | - - - f7.19 . . . .
+402.0 | Harvard | - - - 7.30 . . . .
+410.0 | Saronville | - - - 7.40 . . . .
+415.0 | Sutton | - - - 7.50 . . . .
+423.0 | Grafton | - - - 8.00 . . . .
+430.0 | Fairmont | 9.28 - - 8.15 . . . .
+437.0 | Exeter | - - - 8.26 . . . .
+445.0 | Friend | - - - 8.39 . . . .
+454.0 | Dorchester | - - - 8.48 . . . .
+463.0 | Crete | x9.57 - p6.42 9.08 . . . .
+473.0 | Denton | - - - n9.25 . . . .
+483.0 | Lincoln ar | 10.25 11.36 7.10 9.40 . . . .
+483.0 | Lincoln lv | 10.50 11.43 7.40 . 11.00 4.15 9.00 .
+488.0 | Havelock | - - - . - - - .
+495.0 | Waverly (Neb.) | - - - . - - - .
+500.0 | Greenwood | - - - . - - - .
+507.0 | Ashland | - - - . - x4.40 - .
+513.0 | Melia | - - - . - - - .
+517.0 | Gretna | - - - . - - - .
+523.0 | Chalco | - - - . - - - .
+530.0 | Ralston | - - - . - - - .
+534.0 | South Omaha | - - - . - - - .
+538.0 | Omaha | 11.55 12.40 8.45 . 11.59 5.25 10.10 .
+
+@table t02n T2 Chicago - Minneapolis
+@cols 53 51 47 45 23 49 21
+@days daily daily daily daily daily daily daily
+@start 11.15p 11.00p 8.00a 9.00p 4.00p 1.00p 8.15a
+@name 53 The Oriental Limited
+@name 51 North Coast Limited and The Black Hawk
+@name 47 The Black Hawk
+@name 23 Afternoon Zephyr
+@name 49 The Empire Builder
+@name 21 Morning Zephyr
+@section A C
+0.0 | Chicago | 11.15 11.00 . 9.00 4.00 1.00 8.15
+14.0 | La Grange | - - . - - - -
+38.0 | Aurora ar | 12.02 11.47 . 9.47 - - -
+38.0 | Aurora lv | 12.03 11.48 . 9.54 h4.34 v1.36 h8.49
+45.0 | Sugar Grove | - - . 10.04 - - -
+50.0 | Big Rock | - - . 10.12 - - -
+55.0 | Hinckley | - - . 10.19 - - -
+62.0 | Waterman | - - . 10.29 - - -
+67.0 | Shabbona | - - . 10.37 - - -
+71.0 | Lee | - - . 10.44 - - -
+77.0 | Steward | - - . 10.51 - - -
+83.0 | Rochelle | g12.59 - . 11.06 - - -
+92.0 | Chana | - - . 11.19 - - -
+98.0 | Oregon | - - . 11.40 5.22 - 9.38
+106.0 | White Pines State Park | - - . - - - -
+107.0 | Stratford | - - . f11.49 - - -
+111.0 | Polo | - - . 11.57 - - -
+117.0 | Hazelhurst | - - . f12.04 - - -
+122.0 | Milledgeville | - - . 12.14 - - -
+129.0 | Chadwick | - - . 12.28 - - -
+145.0 | Savanna ar | 2.21 2.01 . 12.53 6.05 3.15 10.20
+145.0 | Savanna lv | 2.33 2.04 . 1.23 6.07 3.17 10.22
+153.0 | Proving Ground | - - . 1.37 - - -
+163.0 | Blanding | - - . - - - -
+171.0 | Galena Junction | - - . - - - -
+184.0 | East Dubuque | 3.14 i2.47 . 2.42 6.44 3.55 10.59
+199.0 | Potosi | - - . 3.07 - - -
+205.0 | McCartney | - - . f3.14 - - -
+212.0 | Cassville | - - . 3.26 - - -
+222.0 | Glen Haven | - - . 3.39 - - -
+228.0 | Bagley | - - . 3.55 - - -
+231.0 | Wyalusing | - - . f4.00 - - -
+239.0 | Prairie du Chien | 4.21 i3.50 . 4.18 7.23 - 11.38
+254.0 | Lynxville | - - . 4.43 - - -
+261.0 | Ferryville | - - . 4.54 - - -
+269.0 | De Soto (Wis.) | - - . 5.05 - - -
+273.0 | Victory | - - . f5.10 - - -
+280.0 | Genoa | - - . 5.18 - - -
+286.0 | Stoddard | - - . f5.26 - - -
+297.0 | La Crosse | 5.23 4.54 . 5.48 8.07 5.21 12.22
+299.0 | North La Crosse | 5.38 5.02 . 6.05 8.16 - 12.31
+302.0 | Onalaska | - - . 6.11 - - -
+315.0 | Trempealeau | - - . - - - -
+324.0 | East Winona | - - . j6.44 - - -
+326.0 | Winona Junction | i6.10 5.35 . - 8.36 5.56 12.51
+332.0 | Fountain City | - - . 6.58 - - -
+341.0 | Cochrane | - - . 7.12 - - -
+349.0 | Alma (Wis.) | - - . 7.25 - - -
+357.0 | Nelson (Wis.) | - - . 7.35 - - -
+364.0 | Pepin | - - . 7.50 - - -
+370.0 | Stockholm | - - . 8.02 - - -
+377.0 | Maiden Rock | - - . 8.14 - - -
+384.0 | Bay City | - - . 8.29 - - -
+389.0 | Hager | - - . c8.38 - - -
+394.0 | Diamond Bluff | - - . f8.48 - - -
+406.0 | Prescott (Wis.) | - - . 9.10 - - -
+408.0 | Hastings (Minn.) | - - . f9.15 - - -
+427.0 | St. Paul | 8.15 8.00 8.00 10.00 10.15 7.45 2.30
+437.0 | Minneapolis | . . 8.30 10.40 10.45 . 3.00
+
+@table t02s T2 Chicago - Minneapolis
+@cols 44 22 24 52 50 48 54
+@days daily daily daily daily daily daily daily
+@start 7.15a 8.00a 3.30p 8.45p 10.45p 9.55p 11.15p
+@name 44 The Empire Builder
+@name 22 Morning Zephyr
+@name 24 Afternoon Zephyr
+@name 50 North Coast Limited and The Black Hawk
+@name 48 The Black Hawk
+@name 54 The Oriental Limited
+@section A C
+0.0 | Minneapolis | . 8.00 3.30 8.45 . 9.55 .
+10.0 | St. Paul | 7.15 8.25 4.00 9.30 10.45 10.45 11.15
+29.0 | Hastings (Minn.) | - - - f10.03 - . -
+31.0 | Prescott (Wis.) | - - - 10.12 - . -
+43.0 | Diamond Bluff | - - - f10.28 - . -
+48.0 | Hager | - - - 10.37 - . -
+53.0 | Bay City | - - - 10.46 - . -
+60.0 | Maiden Rock | - - - 10.58 - . -
+67.0 | Stockholm | - - - 11.09 - . -
+73.0 | Pepin | - - - 11.23 - . -
+80.0 | Nelson (Wis.) | - - - 11.37 - . -
+88.0 | Alma (Wis.) | - - - 11.50 - . -
+96.0 | Cochrane | - - - 12.02 - . -
+105.0 | Fountain City | - - - 12.15 - . -
+111.0 | Winona Junction | q8.48 9.53 5.24 - z12.35 . q1.05
+113.0 | East Winona | - - - n12.32 - . -
+122.0 | Trempealeau | - - - 12.50 - . -
+135.0 | Onalaska | - - - 1.12 - . -
+138.0 | North La Crosse | - 10.15 5.48 1.30 1.15 . 1.45
+140.0 | La Crosse | 9.17 10.20 5.53 1.45 1.21 . 1.51
+151.0 | Stoddard | - - - f2.04 - . -
+157.0 | Genoa | - - - 2.13 - . -
+164.0 | Victory | - - - f2.21 - . -
+168.0 | De Soto (Wis.) | - - - 2.28 - . -
+176.0 | Ferryville | - - - 2.39 - . -
+183.0 | Lynxville | - - - 2.50 - . -
+198.0 | Prairie du Chien | - 11.02 6.35 3.22 - . -
+206.0 | Wyalusing | - - - f3.34 - . -
+209.0 | Bagley | - - - 3.44 - . -
+215.0 | Glen Haven | - - - 3.54 - . -
+225.0 | Cassville | - - - 4.07 - . -
+232.0 | McCartney | - - - - - . -
+238.0 | Potosi | - - - 4.27 - . -
+253.0 | East Dubuque | 10.50 11.48 7.21 4.57 q3.23 . 3.53
+266.0 | Galena Junction | - - - - - . -
+274.0 | Blanding | - - - f5.24 - . -
+284.0 | Proving Ground | - - - 5.37 - . -
+292.0 | Savanna ar | 11.30 12.28 8.02 5.50 4.27 . 4.57
+292.0 | Savanna lv | 11.32 12.29 8.04 6.11 4.30 . 5.00
+308.0 | Chadwick | - - - 6.42 - . -
+315.0 | Milledgeville | - - - 6.55 - . -
+320.0 | Hazelhurst | - - - f7.04 - . -
+326.0 | Polo | - - - 7.18 - . -
+330.0 | Stratford | - - - f7.25 - . -
+331.0 | White Pines State Park | - - - x7.30 - . -
+339.0 | Oregon | - 1.09 8.44 7.55 - . -
+345.0 | Chana | - - - f8.05 - . -
+354.0 | Rochelle | - - - 8.30 q5.58 . x6.28
+360.0 | Steward | - - - 8.37 - . -
+366.0 | Lee | - - - 8.47 - . -
+370.0 | Shabbona | - - - 8.57 - . -
+375.0 | Waterman | - - - 9.06 - . -
+382.0 | Hinckley | - - - 9.15 - . -
+387.0 | Big Rock | - - - 9.22 - . -
+392.0 | Sugar Grove | - - - 9.30 - . -
+399.0 | Aurora ar | - - - 9.40 6.59 . 7.29
+399.0 | Aurora lv | u1.18 d2.02 d9.37 9.44 7.04 . 7.34
+423.0 | La Grange | - - - - - . -
+437.0 | Chicago | 2.00 2.40 10.15 10.30 7.50 . 8.20
+
+@table t03n T3 Rochelle - Rockford
+@cols 41
+@days exSun
+@start 11.20p
+@note motor 41
+@section A C
+0.0 | Rochelle | 11.20
+3.0 | Flag Center | 11.26
+8.0 | Kings | 11.34
+12.0 | Holcomb | 11.42
+14.0 | Davis Junction | 11.49
+20.0 | New Milford | f11.57
+22.0 | Camp Grant | f11.59
+26.0 | Rockford | 12.10
+
+@table t03s T3 Rochelle - Rockford
+@cols 42
+@days exSun
+@start 7.25a
+@note motor 42
+@section A C
+0.0 | Rockford | 7.25
+4.0 | Camp Grant | f7.33
+6.0 | New Milford | f7.35
+12.0 | Davis Junction | 7.45
+14.0 | Holcomb | 7.50
+18.0 | Kings | 7.58
+23.0 | Flag Center | f8.06
+26.0 | Rochelle | 8.10
