@@ -1016,7 +1016,9 @@
         "timetables_shortlines/snd_t001.csv",
         "traces/shortlines/snd.geojson",
         "timetables_shortlines/talb_t001.csv",
-        "traces/shortlines/talb.geojson"
+        "traces/shortlines/talb.geojson",
+        "timetables_shortlines/wod_t001.csv",
+        "traces/shortlines/wod.geojson"
       ]
     },
     {

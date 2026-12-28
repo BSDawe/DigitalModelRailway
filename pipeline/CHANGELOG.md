@@ -5649,3 +5649,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Hampton & Branchville, Hampton - Cannadys, S. C., one train each way, daily except Sunday, 36.1 miles (36). H. & B. Junction's times estimated; Cannadys placed by the printed miles.
 - Sandersville, Sandersville - Tennille, Ga., three trains each way daily. Only leaving times are printed: 20 minutes assumed for the 4 miles.
 - Talbotton, Talbotton - Junction City, Ga., one train each way, daily except Sunday, on Brendan's trace from the 1950 U.S.G.S. sheet: 6.9 miles for "8 miles" printed.
+
+## Version 547
+
+27 December 2026 (Brendan's image, his trace of the Rosslyn branch, and the line in Mississippi Rails' Southern Railway file). The Washington & Old Dominion, Rosslyn - Bluemont Junction - Purcellville (shortlines_build; tools/wod_gen.py): six trains, daily except Sunday, Nos. 4, 5 and 8 mixed, Nos. 2 and 3 only to Leesburg. An ordinary railway: the wires came down in the 1940s (Brendan). Herndon, Hamilton and Purcellville at their depots, the other stations by the printed miles. Alexandria - Bluemont Junction (freight service only) left out. The colour, plum, is Claude's pick.

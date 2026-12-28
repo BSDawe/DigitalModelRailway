@@ -1,0 +1,28 @@
+# Washington & Old Dominion Railroad, Rosslyn - Bluemont Junction - Purcellville (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger); Nos. 4, 5 and 8 mixed (the sign).
+# No electric trains since the early 1940s (Brendan). Alexandria - Potomac Yard - Bluemont Junction is freight service only.
+#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Washington & Old Dominion No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No5 num=5 dir=down days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 5, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Washington & Old Dominion No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Washington & Old Dominion No. 2, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No8 num=8 dir=up days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 8, daily except Sunday (Official Guide, May 1948; Eastern time)."
+mile,station,principal,prov,tz,No3,No5,No1,No2,No4,No8
+0,"Rosslyn, Va.",1,VA,E,lv 6.05p,lv 1.55p,lv 6.15a,ar 7.40a,ar 11.05a,ar 7.24p
+2.0,"Thrifton, Va.",0,VA,E,6.10p,2.01p,6.20a,7.35a,10.59a,7.18p
+5.0,"Bluemont Junction, Va.",1,VA,E,6.23p,2.11p,6.28a,7.22a,10.50a,7.09p
+7.0,"Falls Church, Va.",1,VA,E,6.28p,2.16p,6.35a,7.17a,10.45a,7.04p
+8.0,"West End, Va.",0,VA,E,6.34p,2.22p,6.39a,7.11a,10.40a,6.59p
+10.0,"Dunn Loring, Va.",0,VA,E,6.39p,2.28p,6.45a,7.06a,10.34a,6.53p
+11.0,"Wedderburn, Va.",0,VA,E,6.42p,2.30p,6.47a,7.02a,10.32a,6.51p
+12.0,"Vienna, Va.",0,VA,E,6.46p,2.37p,6.56a,6.56a,10.27a,6.46p
+15.0,"Hunter, Va.",0,VA,E,6.54p,2.45p,7.05a,6.49a,10.19a,6.39p
+18.0,"Sunset Hills, Va.",0,VA,E,7.03p,2.55p,7.13a,6.40a,10.09a,6.31p
+21.0,"Herndon, Va.",1,VA,E,7.10p,3.01p,7.20a,6.35a,10.03a,6.25p
+24.0,"Sterling, Va.",0,VA,E,7.19p,3.11p,7.30a,6.25a,9.54a,6.13p
+28.0,"Ashburn, Va.",0,VA,E,7.30p,3.22p,7.39a,6.15a,9.42a,6.03p
+30.0,"Belmont Park, Va.",0,VA,E,7.35p,3.27p,7.44a,6.10a,9.37a,5.58p
+35.0,"Leesburg, Va.",1,VA,E,ar 7.45p,3.40p,7.58a,lv 6.00a,9.27a,5.48p
+38.0,"Clarkes Gap, Va.",0,VA,E,,3.52p,8.13a,,9.12a,5.35p
+39.0,"Paeonian Springs, Va.",0,VA,E,,3.55p,8.16a,,9.10a,5.33p
+41.0,"Hamilton, Va.",0,VA,E,,4.00p,8.21a,,9.04a,5.28p
+45.0,"Purcellville, Va.",1,VA,E,,ar 4.15p,ar 8.32a,,lv 8.55a,lv 5.20p
