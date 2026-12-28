@@ -35,7 +35,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: the next railways
 - [ ] The Guide's railways after the B.&O. in order; the C.&N.W., Burlington, R.F.&P., L.&N. and others are not on the map.
-- [ ] Southern (V541), for Brendan: which way Nos. 3 / 4 ran Suffolk - Pinners Point in 1948 (the trace says Portsmouth - Shoulders Hill was abandoned by 1940; dashed); the station and way in at Louisville (New Albany - Louisville 3.5 miles drawn, 8.8 printed; taken as Central Station); traces for the other dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton); how the Columbia trains got into Charlotte station; the Illinois Central into Birmingham Terminal Station over the Frisco (it used it: Official Guide, Dec. 1954, by Wikipedia); trace wanted, its own point is 5 km short.
+- [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the K. & I. bridge line round Louisville; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - The L.&N.: at Covington, Ky., it is a tenant of the C.&O.'s station (gid CO_COVINGTON_KY; Brendan, 27 Dec 2026).
 - The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
@@ -58,7 +58,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] C.N.J.: how the Philadelphia - Scranton trains crossed at Bethlehem (330 m dashed).
 - [ ] Milwaukee Road Table 27a, Bridge Junction - Maple Avenue, Terre Haute. U.P. St. Joseph. N.P.: Pokegama - Anton, Wis. (5.8 mi, dashed).
-- [ ] Atlanta: East Point - Terminal Station. Dothan: C. of Ga. to the A.&St.A.B. station. Birmingham terminal (I.C., 2 km). Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
+- [ ] Atlanta: East Point - Terminal Station. Dothan: C. of Ga. to the A.&St.A.B. station. Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
 - [ ] Central Vermont, St. Johns - St. Alexander. Rutland: Burlington station track. L.S.&I.: Marquette - West Yard. Newfoundland Railway into Port aux Basques.
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 

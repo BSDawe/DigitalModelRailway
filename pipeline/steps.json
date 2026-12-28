@@ -1535,7 +1535,8 @@
         "ab_lines.py",
         "ab_table.py",
         "up_lines.py",
-        "places/us/us_cities.csv"
+        "places/us/us_cities.csv",
+        "traces/sou/birmingham_terminal.geojson"
       ],
       "needs": [
         "nyc_build",
@@ -2179,7 +2180,8 @@
         "sou_track.py",
         "ab_lines.py",
         "ab_table.py",
-        "prr_build.py"
+        "prr_build.py",
+        "traces/sou/birmingham_terminal.geojson"
       ],
       "input_globs": [
         "timetables_sou/sou_*.csv"

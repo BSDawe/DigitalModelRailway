@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 543). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 544). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -487,6 +487,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 544: the Southern on the Coast Line Boone - Pinners Point; Birmingham Terminal Station at its place, with the Illinois Central; the Southern round Louisville to Central Station.
 - 543: railway abbreviations without reporting marks (CMSt.P&P, Reading, NYNH&H), the same on badges and stations.
 - 542: one style for station and landing names (station_style.py), Jersey terminals in Jersey City; the Royal Palm, Ponce de Leon and Carolina Special through at Cincinnati.
 - 541: the Southern Railway System (sou_build, 45 lines, 157 trains) with the Danville & Western and the Blue Ridge; through trains with the Pennsylvania and the Norfolk & Western; the C. & O. on the Southern's trace Alexandria - Orange.

@@ -117,6 +117,10 @@ Items done, answered or closed, moved out of TODO.md to keep it short (housekeep
 - Tennessee Central, Western Division (Nashville - Clarksville - Hopkinsville): freight service only, so not drawn.
 - East Broad Top, Mount Union: its own station, as on the map.
 
+### Done in Version 544
+
+- The Southern at Pinners Point, Louisville and Birmingham (Brendan's answers).
+
 ### Done in Version 543
 
 - One short form of each railway on badges and in station names, no reporting marks (Brendan).

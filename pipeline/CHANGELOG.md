@@ -5624,3 +5624,11 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 543
 
 27 December 2026 (Brendan: "not a huge fan of reporting marks for this purpose"). Train badges and station names use one form of each railway: CMSt.P&P (was MILW on badges), Reading (RDG), NYNH&H (NH on badges, New Haven at stations). By the same rule (Claude): Nickel Plate, Rutland, Virginian, Maine Central, North Shore, Temiscouata, Camas Prairie, Yreka Western, California Western, Suncook Valley, Narragansett Pier, Grasse River, Ligonier Valley. The Alaska Railroad is Alaska RR and the American Railroad of Porto Rico ARR of P.R. (both were ARR).
+
+## Version 544
+
+27 December 2026 (Brendan's answers on the Southern).
+- Nos. 3 and 4 (Danville) between Boone and Pinners Point on the Atlantic Coast Line, on Brendan's traces: the Southern's West Norfolk line to the diamond (Boone), then the Coast Line by Portsmouth (his point) to the end of Pinners Point. Pinners Point - Boone 7.7 miles for 7.2 printed. No dashed line left there.
+- Louisville: Central Station kept. Sources say the Southern left it for a new station on Fourth Street in 1948, month not found (Louisville Times, 1960; chicagorailfan.com); the May Guide's miles fit Central Station: New Albany 8.8 (7.4 drawn), Buechel 6.8 (7.2 drawn). The trains now come from New Albany by the Kentucky & Indiana bridge and round the city (dashed, as the Monon), not along the river (3.5).
+- Birmingham: Terminal Station at 26th Street and 5th Avenue North (it stood 700 m south, on the main line), on the Birmingham Terminal Company's track, joint colour; the Illinois Central's trains run into it, dashed for the 3 miles of the Frisco's line from the end of the Jasper trace to 9th Avenue (41.5 miles from Jasper, 41.9 printed).
+- Charlotte unchanged: Brendan's trace Griffith - Charlotte is on file (traces/sou/griffith_charlotte_brendan.geojson) but not used: it appears to be the Berryhill cutoff of 1950 (Wikipedia, R-Line), and makes Charlotte - Rock Hill 28.6 miles for 25.0 printed; the old line through South End is 24.8 to the middle of town.

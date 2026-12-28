@@ -19,7 +19,7 @@ ab_lines.RAILS['ic'] = dict(kind='IC', label='Illinois Central', own='ic', agenc
 SHARE = {('chicago central station', 'IL'): 'NYC_CHICAGO_CENTRAL_ILL', ('chicago 63rd street', 'IL'): 'NYC_WOODLAWN_63D_STREET_ILL',
          ('kensington', 'IL'): 'NYC_KENSINGTON_ILL', ('harvey', 'IL'): 'NYC_HARVEY_ILL', ('kankakee', 'IL'): 'NYC_KANKAKEE_ILL',
          ('st louis union station', 'MO'): 'NYC_ST_LOUIS_UNION_STATION_MO', ('new orleans', 'LA'): 'SP_NEW_ORLEANS_UNION_STATION_LA',
-         ('shreveport union station', 'LA'): 'SP_SHREVEPORT_UNION_STATION_LA'}
+         ('shreveport union station', 'LA'): 'SP_SHREVEPORT_UNION_STATION_LA', ('birmingham', 'AL'): 'SOU_BIRMINGHAM_AL'}
 _R = json.load(open(os.path.join(HERE, 'traces', 'nyc', 'stlouis_nyc_route.geojson')))['features'][0]['geometry']['coordinates']
 RELAY = (-90.164133, 38.627956); RELAYPT = tuple(min(_R, key=lambda p: ((p[0] - RELAY[0]) ** 2 * 0.6 + (p[1] - RELAY[1]) ** 2))[:2])
 DEP = json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_depots.json')))
@@ -29,6 +29,7 @@ HAND = {('louisville', 'KY'): (-85.76182, 38.258446, 'Louisville Central Station
         ('macarthur bridge', 'MO'): (-90.183745, 38.614769, 'the west end of the MacArthur Bridge', 200),
         ('ethel', 'LA'): (-91.131339, 30.790053, 'Ethel, on the main line in the topographic maps of the time (Brendan, 22 Dec 2026)', 300),
         ('henderson union station', 'KY'): (-87.577306, 37.836878, 'Henderson Union Station, shared with the L&N (Brendan, 17 Dec 2026)', 300),
+        ('birmingham', 'AL'): (-86.798216, 33.5222, 'Birmingham Terminal Station, 26th Street and 5th Avenue North', 200),
         ('valley junction', 'IL'): (-90.15564, 38.59733, 'Valley Junction (TRRA / Alton & Southern / IC)', 300),
         ('vicksburg cherry street', 'MS'): tuple(DEP['cherry street'][0]['pt']) + ('Vicksburg, the Cherry Street station (A&V; Mississippi Rails depot outline)', 300),
         ('vicksburg levee street', 'MS'): tuple(DEP['vicksburg levee st'][0]['pt']) + ('Vicksburg, the Levee Street station (Y&MV; Mississippi Rails depot outline)', 300)}
@@ -77,6 +78,7 @@ def _graph():
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
         for f in json.load(open(os.path.join(HERE, 'traces', 'ic', 'ic_brendan.geojson')))['features']:          # Brendan's Litchfield & Madison piece (IC trackage rights)
             add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', f['properties']['own'])
+        add(ab_lines._xy(json.load(open(os.path.join(HERE, 'traces', 'sou', 'birmingham_terminal.geojson')))['features'][0]['geometry']['coordinates']), 1.0, 't', 'union')      # into Birmingham Terminal Station (V544)
         for pts, own in LINKS: add(ab_lines._xy(pts), 1.0, 't', own)
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
 # Central Station (Brendan, 18 Dec 2026): the steam / diesel trains run in on one straight track, the Michigan Central's, and the electric suburban service has its own
@@ -89,7 +91,7 @@ def _mc_in():
             return [p[:2] for p in L['route'] if p[2] <= k + 1]
     raise SystemExit('ic_build: the Michigan Central line onmc006 is not on the map')
 LINKS = [([[-87.27342453828913, 33.82682511220248], [-87.27466292181896, 33.828143890214236]], 'ic'),     # Jasper: the Birmingham - Jasper piece to the Haleyville line (187 m)
-         ([[-86.83484955543953, 33.534156686889816], [-86.82348231413133, 33.517805711923785]], 'est')]   # Birmingham: the Jasper line end to the terminal tracks (2.1 km, no track on file: dashed). Henderson: Brendan's piece (shared with the L&N), traces/ic/ic_brendan.geojson
+         ([[-86.8554808, 33.5223561], [-86.803558, 33.529807]], 'est')]   # Birmingham: from the end of the Jasper trace by the Frisco's line to 9th Avenue, the north end of the Birmingham Terminal Company's track (4.9 km, no track on file: dashed; 41.5 miles from Jasper for 41.9 printed). Henderson: Brendan's piece (shared with the L&N), traces/ic/ic_brendan.geojson
 ab_lines.EXT_GRAPH['sk:ic'] = _graph()
 def place(name):
     c, st = key(name)

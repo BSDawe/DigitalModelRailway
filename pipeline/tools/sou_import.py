@@ -11,7 +11,8 @@ def walk(e, p):
                 O.append(((c.findtext(K + 'name') or '').strip(), re.sub(r'<[^>]+>|\s+', ' ', c.findtext(K + 'description') or ''), '/'.join(p[2:]), [[round(float(a), 6) for a in x.split(',')[:2]] for x in l.findtext(K + 'coordinates').split()]))
 walk(ET.fromstring(zipfile.ZipFile(sys.argv[1]).read('doc.kml')), [])
 KEEP = {640, 1626, 1628, 1791, 1792}      # New Orleans Terminal Station's lead, Chattanooga Terminal Station's, the way into Memphis Union Station
-LEFT = {11, 13, 14, 22, 25, 26, 573, 579, 915, 957, 960, 2145, 2159, 2160, 2190, 2220, 2221, 2232, 2250, 2251, 2268, 2316, 2422}
+# 7: Portsmouth - Shoulders Hill, abandoned by 1940: the trains ran on the Atlantic Coast Line (Brendan)
+LEFT = {7, 11, 13, 14, 22, 25, 26, 573, 579, 915, 957, 960, 2145, 2159, 2160, 2190, 2220, 2221, 2232, 2250, 2251, 2268, 2316, 2422}
 OLD = {39, 2140, 2141, 2142, 2143, 2144}          # cheaper than the later line beside them; old alignments in use in 1948
 HOST = {2245: 'acl', 2274: 'acl', 2275: 'acl', 2328: 'ln'}      # trackage rights: the Atlantic Coast Line; the Nashville, Chattanooga & St. Louis (the L. & N.'s subsidiary, in its colour)
 for i, (n, d, f, c) in enumerate(O):
@@ -20,6 +21,5 @@ for i, (n, d, f, c) in enumerate(O):
     if '-v' in sys.argv: print(i, f, '|', n, '|', d[:200])
     low = re.search(r'[Uu]ntitled|[Ss]pur|wye|abandoned$|old route|Old NOT|old wye|old AGS', n) and i not in OLD and i not in KEEP
     own = HOST.get(i, 'sou'); k = dict(cost=.3) if i in OLD else dict(cost=3.0) if low else {}
-    if i == 7: k['est'] = 1                                       # Portsmouth - Shoulders Hill: 'abandoned by 1940'; the way in 1948 is not known
     F.append(dict(type='Feature', properties=dict(name=f'{n} #{i}', own=own, **k), geometry=dict(type='LineString', coordinates=[p for k, p in enumerate(c) if not k or p != c[k - 1]])))
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price), Southern Railway KMZ', features=F), open(os.path.join(H, 'traces', 'sou', 'sou.geojson'), 'w')); print(len(F), 'pieces of', len(O))
