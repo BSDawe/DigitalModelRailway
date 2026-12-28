@@ -5678,3 +5678,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 551
 
 28 December 2026 (Brendan noticed No. 47 running only St. Paul - Minneapolis). The Black Hawk, Nos. 47 and 48, shows its whole journey Chicago - Minneapolis: it is one train with the North Coast Limited (51 / 50) between Chicago and St. Paul (columns 47-51 and 48-50, Burlington Table 2), and its cars run on their own from there. SPLIT_OFF and PUT_ON in real_ends.py: a part taken off or put on a train that runs on; the same way can serve other sections.
+
+## Version 552
+
+28 December 2026 (Brendan sent the folder). The Burlington's suburban service Chicago - Downers Grove - Aurora: 116 trains and 26 new stations, line cbq_096, from the folder of July 2, 1949 (Tim Zukas collection, WX4.org), standing in until one of 1948 turns up. tools/cbq_gen/suburban.py writes tables6.txt.
+- Printed in Chicago daylight time, entered as Eastern Standard, which is the same clock; shown in Pacific standard time, three hours earlier. The Guide's Burlington times are standard time.
+- Its through trains are not taken from the folder: they stay as in the May 1948 Guide, so a few of their times against the suburban trains are a year apart.
+- A train with the same times on Sunday as on weekdays is one train. Numbers with an X (X115) are the Saturday or Sunday form, as printed.
+- Monday 5 July on the weekday schedule, by the holiday rule (the folder has Sunday service on July Fourth).
+- Not entered: signal stops at Western Austin, east of Aurora; No. 4's Sunday local calls east of Naperville.
+- Halsted Street, Western Avenue, Cicero, Berwyn, Riverside, La Grange Road, Hinsdale, Main Street, Lisle and Naperville placed by Claude, the others by the printed miles.

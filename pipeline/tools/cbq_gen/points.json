@@ -1,5 +1,45 @@
 {
 "_pt": {
+"Halsted Street": [
+-87.6468,
+41.86
+],
+"Western Avenue": [
+-87.6855,
+41.8584
+],
+"Cicero": [
+-87.7456,
+41.8441
+],
+"Berwyn (Ill.)": [
+-87.7929,
+41.8332
+],
+"Riverside": [
+-87.8215,
+41.8269
+],
+"La Grange": [
+-87.8712,
+41.8159
+],
+"Hinsdale": [
+-87.928,
+41.8033
+],
+"Downers Grove": [
+-88.01,
+41.7953
+],
+"Lisle": [
+-88.0717,
+41.7981
+],
+"Naperville": [
+-88.1455,
+41.7795
+],
 "Walsenburg": [
 -104.79095,
 37.620888
@@ -538,9 +578,18 @@
 "Moulton": "WAB_MOULTON_IA"
 },
 "_names": {
+"Halsted Street": "Chicago (Halsted Street)",
+"Western Avenue": "Chicago (Western Avenue)",
+"La Grange": "La Grange (La Grange Road)",
+"Stone Avenue": "La Grange (Stone Avenue)",
+"Downers Grove": "Downers Grove (Main Street)",
+"Fairview Avenue": "Downers Grove (Fairview Avenue)",
 "Omaha": "Omaha (Burlington Station)",
 "Francis Street, St. Joseph": "St. Joseph (Francis Street)",
 "Boys Ranch": "Boys Ranch",
+"Berwyn (Ill.)": "Berwyn",
+"Brookfield (Ill.)": "Brookfield",
+"Belmont (Ill.)": "Belmont",
 "Lynn (Colo.)": "Lynn",
 "Des Moines (N. Mex.)": "Des Moines",
 "Giles (Tex.)": "Giles",
@@ -680,6 +729,7 @@
 "Maywood (Neb.)": "Maywood"
 },
 "_st": {
+"La Grange": "IL",
 "Colorado Springs": "CO",
 "Colorado Springs (Santa Fe)": "CO",
 "Chicago": "IL",
@@ -794,6 +844,9 @@
 "Camp Stool": "WY",
 "Altvan": "WY",
 "Grover": "CO",
+"Berwyn (Ill.)": "IL",
+"Brookfield (Ill.)": "IL",
+"Belmont (Ill.)": "IL",
 "Lynn (Colo.)": "CO",
 "Des Moines (N. Mex.)": "NM",
 "Giles (Tex.)": "TX",
@@ -929,6 +982,7 @@
 "Maywood (Neb.)": "NE"
 },
 "states": {
+"t90": "IL",
 "t01": "IL IA",
 "t01_p": "IL IA NE",
 "t01_d": "NE CO",

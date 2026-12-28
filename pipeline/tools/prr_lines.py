@@ -21,7 +21,7 @@ ROAD = {n: r for r, v in (('sal', '127 197 113 114 196 2d176'), ('acl', '195 105
 THEIRS = {'170', '171', '172', '173', '174', '175', '176', '177', '186', '187'}
 ONLY20 = set(ROAD) | {'103'}
 SOU_ = PP.SYS == 'sou'
-UNLINK = {'t74s', 't74n'} if PP.SYS == 'cbq' else {'t192v', 't192w', 't192h', 't192i'} if PP.SYS != 'ri' else {'t19w', 't19e', 't02w_c', 't02e_c'}                     # the Northern Arrow's sections: trains of their own (the Rock Island: the motor trains 19 and 20 beyond Cedar Rapids, the Rocky Mountain Rocket's Colorado Springs section)
+UNLINK = {'t74s', 't74n', 't90w', 't90e'} if PP.SYS == 'cbq' else {'t192v', 't192w', 't192h', 't192i'} if PP.SYS != 'ri' else {'t19w', 't19e', 't02w_c', 't02e_c'}                     # the Northern Arrow's sections: trains of their own (the Rock Island: the motor trains 19 and 20 beyond Cedar Rapids, the Rocky Mountain Rocket's Colorado Springs section)
 base_of = {}
 for b, B in ED.items():
     for k in B['tables']: base_of.setdefault(k, []).append(b)
