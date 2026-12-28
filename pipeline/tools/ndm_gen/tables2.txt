@@ -1,0 +1,312 @@
+# The National Railways of Mexico, Official Guide, May 1948, pages 1183 and 1184 (see tables1.txt).
+= T22 Torreon - Monterrey (September 1946)
+# Column 273-504 / 503-274, mixed: the number is taken to change at Hipolito, where Nos. 505 and 506 of the Monterrey side end (Claude; the table does not say).
+km
+0 Torreon;6 Gomez Palacio;31 Gregorio Garcia;69 San Pedro;140 Madero;229 Hipolito;294 Paredon;384 Monterrey
+> t22e
+M273 D p: Torreon 5.40;Gomez Palacio 6.00;Gregorio Garcia 6.51;San Pedro 8.05/8.25;Madero 10.30;Hipolito 12.35
+M504 D a: Hipolito 1.05;Paredon 3.00/3.35;Monterrey 6.30
+M263 D a: Torreon 8.15;Gomez Palacio 8.30;Gregorio Garcia 9.25;San Pedro 10.45
+M506 D p: Hipolito 2.50;Paredon 4.45/5.20;Monterrey 8.15
+> t22w up
+M503 D p: Monterrey 8.30;Paredon 11.12/11.37;Hipolito 1.45
+M274 D a: Hipolito 2.15;Madero 4.24;San Pedro 6.18/6.28;Gregorio Garcia 7.41;Gomez Palacio 8.40;Torreon 8.55
+M264 D p: San Pedro 12.55;Gregorio Garcia 2.20;Gomez Palacio 3.25;Torreon 3.40
+M505 D a: Monterrey 6.45;Paredon 9.46/10.23;Hipolito 12.40
+= T23 Saltillo - Torreon (September 1947)
+km
+0 Saltillo;60 General Cepeda;152 Parras;243 Hornos;300 Torreon
+> t23w
+278 D a: Saltillo 7.35;General Cepeda 9.25;Parras 11.26/11.46;Hornos 1.43;Torreon 2.55
+> t23e up
+277 D a: Torreon 7.20;Hornos 8.34;Parras 10.35/10.55;General Cepeda 12.59;Saltillo 2.35
+= T24 Torreon - Tlahualilo (September 1943)
+# The trains run in to Gregorio Garcia from the San Pedro junction (Empalme Distrito San Pedro, km 51, no times) and back.
+km
+0 Torreon;25 Matamoros (Coah.);41 Coyote;52 Gregorio Garcia;66 Arcinas;73 Horizonte;93 Tlahualilo
+> t24w
+M267 D a: @Torreon 6.50 7.40 8.25 8.52 9.26 9.43 10.15
+> t24e up
+M268 D a: @Torreon 2.35 1.55 1.05 12.30 11.54 11.40 11.05
+= T25 Mexico - Beristain (September 1947)
+km
+0 Mexico;21 Lecheria;62 El Rey;88 Tepa;135 Ventoquipa;169 Beristain
+> t25e
+61 D a: Mexico 7.25;Lecheria 8.00;El Rey 8.54/8.56;Tepa 9.34/9.49;Ventoquipa 11.02;Beristain 12.13
+63 D p: Mexico 5.05;Lecheria 5.38;El Rey 6.38/6.40;Tepa 7.20/7.35;Ventoquipa 8.47
+> t25w up
+62 D p: Beristain 1.35;Ventoquipa 2.55;Tepa 4.10/4.35;El Rey 5.09/5.10;Lecheria 6.06;Mexico 6.40
+64 D a: Ventoquipa 8.10;Tepa 9.25/9.40;El Rey 10.14/10.15;Lecheria 11.11;Mexico 11.45
+= T25a Ventoquipa - Tulancingo - Honey (September 1947)
+# Honey is printed after Apulco but at km 22 against Apulco's 35: taken as two ways out of Tulancingo until the track shows it.
+km
+0 Ventoquipa;9 Tulancingo;22 Honey
+> t25e_a
+63 D p: @Ventoquipa 8.55 9.08 10.00
+79 D a: @Ventoquipa 11.15 11.40 12.32
+> t25w_a up
+64 D a: @Ventoquipa 8.03 7.49 6.50
+82 D p: @Ventoquipa 2.31 2.16 1.05
+= T25b Ventoquipa - Tulancingo - Apulco (September 1947)
+# The additional train to Apulco, 2.55 to 3.55 p.m., is in a note, without a number.
+km
+0 Ventoquipa;9 Tulancingo;35 Apulco
+> t25e_b
+X1 D p: Ventoquipa 2.55;Apulco 3.55
+> t25w_b up
+80 D a: @Ventoquipa 11.00 10.45 6.40
+= T26 San Lorenzo - Pachuca (February 1948)
+km
+0 San Lorenzo;38 San Agustin;44 Tepa;70 Pachuca
+> t26w
+275 D p: @San Lorenzo 2.45 4.44 5.15 6.05
+73 D a: @Tepa 9.50 10.35
+> t26e up
+276 D a: @San Lorenzo 2.15 12.40 12.15 10.55
+74 D a: @Tepa 9.20 8.35
+= T27 Veracruz - Jesus Carranza - Ixtepec - Suchiate (February 1948)
+# Columns 202-204 and 203-201: the number changes at Ixtepec (Table 12 has 202 and 201 to there). Nos. 252 and 251 are in Table 12.
+km
+0 Veracruz;53 Piedras Negras (Ver.);98 Tierra Blanca;139 Tres Valles;242 Rodriguez Clara;331 Jesus Carranza;408 Matias Romero;461 Ixtepec;480 Juchitan;500 Union Hidalgo;615 Arriaga;638 Tonala;774 Mapastepec;804 Acapetahua;880 Tapachula;921 Suchiate
+> t27s
+202 D a: Veracruz 9.45;Piedras Negras (Ver.) 11.19;Tierra Blanca 12.35/1.05;Tres Valles 2.10;Rodriguez Clara 4.48/5.03;Jesus Carranza 7.30/8.00;Matias Romero 10.30/10.50;Ixtepec 12.35
+204 D a: Ixtepec 1.10;Juchitan 1.50;Union Hidalgo 2.26;Arriaga 5.50;Tonala 6.30/7.10;Mapastepec 11.15/11.40;Acapetahua 1.10;Tapachula 4.30/5.05;Suchiate 6.30
+216 D p: Veracruz 6.30;Piedras Negras (Ver.) 8.23;Tierra Blanca 9.55
+262 D a: Ixtepec 7.35;Juchitan 8.26;Union Hidalgo 9.12;Arriaga 2.15;Tonala 3.00
+220 D a: Mapastepec 7.50;Acapetahua 8.52;Tapachula 11.10
+> t27n up
+203 D a: Suchiate 6.30;Tapachula 7.45/8.10;Acapetahua 11.21;Mapastepec 12.40/1.00;Tonala 5.30/6.10;Arriaga 6.52;Union Hidalgo 10.06;Juchitan 10.43;Ixtepec 11.20
+201 D p: Ixtepec 11.50;Matias Romero 1.35/1.55;Jesus Carranza 4.35/5.15;Rodriguez Clara 7.55/8.15;Tres Valles 11.30;Tierra Blanca 12.30/1.00;Piedras Negras (Ver.) 2.39;Veracruz 4.25
+215 D a: Tierra Blanca 6.00;Piedras Negras (Ver.) 7.32;Veracruz 9.20
+261 D a: Tonala 7.35;Arriaga 8.42;Union Hidalgo 12.46;Juchitan 1.55;Ixtepec 2.45
+221 D p: Tapachula 2.45;Acapetahua 4.57;Mapastepec 5.55
+= T27a Cordoba - Tierra Blanca (February 1948)
+# In the column of 202-204 / 203-201, a connection without a number of its own.
+km
+0 Cordoba;28 Omealca;61 Acatlan;93 Tierra Blanca
+> t27s_a
+X1 D a: @Cordoba 9.00 10.07 11.29 12.25
+> t27n_a up
+X1 D p: @Cordoba 6.05 4.51 3.25 2.25
+= T28 Piedras Negras - Saltillo (April 1, 1946)
+# On from Saltillo, 10.15 p.m., and to it, 6.10 a.m., by Nos. 4 and 3 of Table 1.
+km
+0 Piedras Negras;52 Allende;117 Sabinas;144 Barroteran;238 Monclova;341 Reata;369 Paredon;427 Ramos Arizpe;441 Saltillo
+> t28s
+702 D a: Piedras Negras 8.30;Allende 9.45;Sabinas 11.05/11.15;Barroteran 11.43/11.53;Monclova 1.46/2.06;Reata 4.29;Paredon 5.01/5.15;Ramos Arizpe 7.05;Saltillo 7.30
+> t28n up
+701 D a: Saltillo 8.20;Ramos Arizpe 8.42;Paredon 9.57/10.10;Reata 10.50;Monclova 1.03/1.23;Barroteran 3.07/3.14;Sabinas 3.40/3.50;Allende 5.15;Piedras Negras 6.20
+= T29 Allende - San Carlos (July 1940)
+km
+0 Allende;79 San Carlos
+> t29n
+M713 S p: @Allende 5.25 7.50
+> t29s up
+M714 S a: @Allende 9.15 6.50
+= T30 Monclova - El Oro (September 1938)
+km
+0 Monclova;19 Nadadores;52 Boquillas;69 Cuatro Cienegas;140 Zacatosa;228 El Oro (Coah.)
+> t30w
+731 D p: @Monclova 2.25 3.03 4.27 5.00
+733 Fri a: Monclova 6.55;Nadadores 7.33;Boquillas 8.57;Cuatro Cienegas 9.30/9.55;Zacatosa 12.41;El Oro (Coah.) 3.15
+> t30e up
+732 D a: @Monclova 12.20 11.35 10.02 9.30
+734 Sat a: El Oro (Coah.) 4.25;Zacatosa 7.16;Cuatro Cienegas 9.35/10.00;Boquillas 10.32;Nadadores 12.05;Monclova 12.50
+= T31 Barroteran - Muzquiz (November 1941)
+km
+0 Barroteran;11 Las Esperanzas;32 Palau;41 Muzquiz
+> t31w
+M708 D a: @Barroteran 11.55 12.15 12.58 1.20
+M710 D p: @Barroteran 3.30 3.53 4.49 5.15
+> t31e up
+M707 D a: @Barroteran 11.15 10.58 10.03 9.30
+M709 D p: @Barroteran 3.00 2.43 2.00 1.40
+= T33 Mexico - Veracruz, Short Line (February 1, 1948)
+km
+0 Mexico;21 Lecheria;120 San Lorenzo;236 Oriental;284 Perote;360 Jalapa;415 El Carrizal;447 Cardel;492 Veracruz
+> t33e
+102 D p: Mexico 7.40;Lecheria 8.11;San Lorenzo 10.03;Oriental 12.25/12.35;Perote 1.42;Jalapa 3.50/4.10;El Carrizal 5.52;Cardel 6.39;Veracruz 7.40
+104 D a: Mexico 8.00;Lecheria 8.31;San Lorenzo 10.23;Oriental 12.45/1.05;Perote 2.08;Jalapa 4.15/4.35;El Carrizal 6.26;Cardel 7.26;Veracruz 8.30
+> t33w up
+101 D p: Veracruz 7.10;Cardel 8.16;El Carrizal 9.12;Jalapa 11.11/11.20;Perote 1.49;Oriental 2.45/2.55;San Lorenzo 5.15;Lecheria 7.01;Mexico 7.30
+103 D a: Veracruz 7.00;Cardel 8.05;El Carrizal 9.08;Jalapa 11.10/11.30;Perote 2.06;Oriental 3.00/3.20;San Lorenzo 5.45;Lecheria 7.31;Mexico 8.00
+= T34 Torreon - Durango (August 1946)
+km
+0 Torreon;80 Pedricena;164 Ignacio Allende;253 Durango
+> t34w
+608 D p: Torreon 3.15;Pedricena 4.57/5.05;Ignacio Allende 7.09;Durango 9.00
+> t34e up
+607 D a: Durango 6.30;Ignacio Allende 8.27;Pedricena 10.10/10.18;Torreon 12.00
+= T34a Durango - Tepehuanes (August 1946)
+km
+0 Durango;96 Guatimape;167 Santiago Papasquiaro;218 Tepehuanes
+> t34w_a
+M621 A a: @Durango 7.30 10.35 1.04 2.35
+> t34e_a up
+M622 B a: @Durango 1.45 10.45 8.16 6.40
+= T35 Mexico - Pachuca (February 1948)
+km
+0 Mexico;21 Lecheria;62 El Rey;87 La Soledad;98 Pachuca
+> t35n
+271 D a: @Mexico 10.25 11.18 12.55 1.35 1.55
+> t35s up
+272 D p: @Mexico 5.50 5.13 3.57 3.20 3.00
+= T36 Puebla - Oaxaca (August 1946); narrow gauge
+# Mexico - Puebla is in Table 37, but for Nos. 14 and 13, which have only their end times there. Telixtlahuaca: no distance printed. No. 14 at Rosendo Marquez '1 26', a figure lost: 11.26. No. 61, a worn letter: Wednesday, as No. 62.
+km
+0 Puebla;55 Rosendo Marquez;128 Tehuacan;200 Ignacio Mejia;258 Tomellin;309 Parian;334 Telixtlahuaca;349 Etla;367 Oaxaca
+> t36s
+4 D p: Puebla 12.30;Rosendo Marquez 2.13;Tehuacan 4.05
+8-n D a: Puebla 6.20;Rosendo Marquez 8.06;Tehuacan 9.50/10.05;Ignacio Mejia 11.58;Tomellin 1.45/2.05;Parian 4.10;Etla 5.43;Oaxaca 6.10
+14 A p: Puebla 10.05;Rosendo Marquez 11.26;Tehuacan 12.53/1.03;Ignacio Mejia 2.44;Tomellin 4.15/4.25;Parian 5.26;Etla 7.47;Oaxaca 8.10
+16 D p: Puebla 5.20;Rosendo Marquez 7.05;Tehuacan 8.50
+62-n Wed a: @Telixtlahuaca 6.08 6.43 7.15
+64-n Sat,Sun a: @Telixtlahuaca 10.58 11.33 12.05
+66 Thu,Fri p: @Telixtlahuaca 2.38 3.13 3.45
+68 Wed,Sat p: @Telixtlahuaca 6.48 7.33 7.55
+> t36n up
+7-n D a: Oaxaca 7.15;Etla 7.47;Parian 9.13;Tomellin 10.52/11.12;Ignacio Mejia 12.53;Tehuacan 3.15/3.35;Rosendo Marquez 5.53;Puebla 7.35
+13 Tue,Thu,Sun p: Oaxaca 9.00;Etla 9.25;Parian 10.49;Tomellin 12.31/12.41;Tehuacan 4.17/4.27;Rosendo Marquez 6.05;Puebla 7.25
+15 D a: @Puebla 11.05 9.25 7.15
+3-n D p: @Puebla 3.40 2.11 12.10
+61-n Wed a: @Telixtlahuaca 6.03 5.30 5.00
+63-n Sat,Sun a: @Telixtlahuaca 10.53 10.20 9.50
+65 Thu,Fri p: @Telixtlahuaca 2.33 2.00 1.30
+67 Wed,Sat p: @Telixtlahuaca 6.43 6.10 5.40
+= T37 Mexico (San Lazaro) - Puebla (August 1946); narrow gauge
+# Columns 42-8 and 42-6-4: No. 42 to Puebla, 8 to Oaxaca, 6 to Oriental, 4 on to Veracruz (the change at Oriental is Claude's reading); the same the other way with 3-5-41. No. 13 comes into Mexico at 12.50 p.m., No. 14 leaves at 5.00 p.m.
+km
+0 Mexico (San Lazaro);39 Texcoco;102 San Lorenzo;172 San Martin;210 Puebla
+> t37e
+4 D a: @Mexico (San Lazaro) 7.20 8.08 9.39 11.17 12.10
+42 D p: @Mexico (San Lazaro) 8.55 10.09 12.35 3.18 4.35
+14 A p: Mexico (San Lazaro) 5.00;Puebla 9.50
+> t37w up
+3-n D p: @Mexico (San Lazaro) 9.20 8.25 6.48 4.50 4.00
+41 D p: @Mexico (San Lazaro) 6.25 5.11 3.15 12.01 10.35
+13 Mon,Wed,Fri a: Puebla 7.50;Mexico (San Lazaro) 12.50
+= T37a Puebla - Oriental - Veracruz (August 1946); narrow gauge
+km
+0 Puebla;55 Grajales;81 Oriental;130 Perote;205 Jalapa;261 El Carrizal;292 Cardel;336 Veracruz
+> t37e_a
+6-n D a: @Puebla 7.45 9.34 10.20
+32-n D p: @Puebla 2.00 3.46 4.30
+4-v D a: Oriental 10.40;Perote 11.59;Jalapa 2.14/2.34;El Carrizal 4.18;Cardel 5.23;Veracruz 7.00
+34-n D a: @Jalapa 7.15 8.58 9.59 11.20
+> t37w_a up
+5-n D p: @Puebla 6.00 4.14 3.27
+31-n D a: @Puebla 12.30 10.50 10.03
+3-v D a: Veracruz 6.30;Cardel 7.52;El Carrizal 8.58;Jalapa 11.00/11.20;Perote 2.01;Oriental 3.12
+33-n D p: @Jalapa 7.40 5.38 4.35 3.15
+= T37b Oriental - Teziutlan (August 1946); narrow gauge
+km
+0 Oriental;90 Teziutlan
+> t37e_b
+32-n D p: @Oriental 4.50 7.55
+> t37w_b up
+31-n D a: @Oriental 9.43 6.20
+= T38 Mexico (San Lazaro) - Cuautla - Puente de Ixtla (August 1946); narrow gauge
+km
+0 Mexico (San Lazaro);18 Los Reyes (Mex.);48 Tenango;58 Amecameca;70 Ozumba;133 Cuautlixco;137 Cuautla;160 Yautepec;186 Tlaltizapan;197 Jojutla;218 Puente de Ixtla
+> t38s
+10-n D a: Mexico (San Lazaro) 8.00;Los Reyes (Mex.) 8.22/8.25;Tenango 9.14;Amecameca 9.42;Ozumba 10.01;Cuautlixco 11.45;Cuautla 11.55
+30-n D p: Mexico (San Lazaro) 5.30;Los Reyes (Mex.) 5.58/6.01;Tenango 6.54;Amecameca 7.25;Ozumba 7.43;Cuautlixco 9.35;Cuautla 9.45
+54 S p: @Cuautla 2.15 3.14 4.08 4.45 5.25
+56 N p: @Cuautla 5.35 6.34 7.28 8.05 8.45
+> t38n up
+29-n D a: Cuautla 5.15;Cuautlixco 5.25;Ozumba 7.42;Amecameca 8.10;Tenango 8.29;Los Reyes (Mex.) 9.12/9.15;Mexico (San Lazaro) 9.40
+9-n D p: Cuautla 1.50;Cuautlixco 2.00;Ozumba 4.08;Amecameca 4.36;Tenango 4.54;Los Reyes (Mex.) 5.38/5.43;Mexico (San Lazaro) 6.10
+11-n D p: Cuautla 5.05;Cuautlixco 5.16;Ozumba 7.43;Amecameca 8.14;Tenango 8.34;Los Reyes (Mex.) 9.22/9.25;Mexico (San Lazaro) 9.50
+53 S a: @Cuautla 11.05 10.03 8.48 8.18 7.30
+55 N a: @Cuautla 10.05 9.03 7.48 7.18 6.30
+= T39 Puebla - Atencingo - Cuautla (March 1935); narrow gauge
+km
+0 Puebla;8 Los Arcos;14 Cholula;47 Atlixco;85 Matamoros (Pue.);106 Atencingo;141 Pastor;174 Cuautla
+> t39w
+9-p D a: Puebla 8.10;Cholula 8.36;Atlixco 9.28/9.38;Matamoros (Pue.) 10.37/10.44;Atencingo 11.26;Pastor 12.31;Cuautla 1.30
+47 D p: Puebla 3.50;Los Arcos 4.04;Cholula 4.23;Atlixco 5.35/6.00;Matamoros (Pue.) 7.22;Atencingo 8.05
+> t39e up
+10-p D p: Cuautla 12.15;Pastor 1.10;Atencingo 2.10;Matamoros (Pue.) 2.46/2.56;Atlixco 4.05/4.15;Cholula 5.23;Los Arcos 5.32;Puebla 5.50
+48-n D a: Atencingo 5.55;Matamoros (Pue.) 6.52;Atlixco 8.50;Cholula 10.20;Los Arcos 10.30;Puebla 10.50
+= T39a Atencingo - Tlancualpican (March 1935); narrow gauge
+km
+0 Atencingo;20 Tlancualpican
+> t39w_a
+47 D p: @Atencingo 8.30 9.05
+> t39e_a up
+48-n D a: @Atencingo 5.30 5.00
+= T40 Tehuacan - Esperanza (February 1948); narrow gauge
+km
+0 Tehuacan;34 Canada;51 Esperanza
+> t40n
+259 D a: @Tehuacan 10.30 11.55 12.30
+> t40s up
+260 D p: @Tehuacan 3.25 2.05 1.30
+= T41 Oaxaca - Tlacolula (March 1935); narrow gauge
+km
+0 Oaxaca;33 Tlacolula
+> t41e
+76 Thu,Fri,Sat,Sun a: @Oaxaca 6.50 8.00
+78 N p: @Oaxaca 4.00 5.10
+> t41w up
+75 Thu,Fri,Sat,Sun a: @Oaxaca 9.30 8.20
+77 N p: @Oaxaca 6.40 5.30
+= T42 Oaxaca - Taviche (July 1940); narrow gauge
+km
+0 Oaxaca;41 Ocotlan (Oax.);56 Taviche
+> t42s
+70 S a: @Oaxaca 7.45 9.30 10.20
+72 N a: @Oaxaca 7.45 9.00
+74-n Wed,Thu,Fri,Sun p: @Oaxaca 3.35 4.50
+> t42n up
+69 S p: @Oaxaca 2.50 1.20 12.05
+71 N a: @Oaxaca 11.10 9.40
+73-n Wed,Thu,Fri,Sun p: @Oaxaca 7.00 5.30
+= T43 Cadena - Dinamita (March 1936)
+km
+0 Cadena;10 Dinamita
+> t43w
+265 D a: @Cadena 11.04 11.35
+> t43e up
+266 D p: @Cadena 12.30 12.10
+= T45 Tampico - Magosal (July 1937)
+# The sign, worn, is read as s, daily except Wednesday.
+km
+0 Tampico;9 Empalme Tamos;49 Cebadilla;86 Magosal
+> t45s
+410 Mon,Tue,Thu,Fri,Sat,Sun a: @Tampico 7.30 7.50 9.28 11.00
+> t45n up
+409 Mon,Tue,Thu,Fri,Sat,Sun a: @Tampico 3.25 3.05 1.24 11.45
+= T46 Felipe Pescador - Durango (March 1936)
+# Frio: a stop for meals; it leaves unprinted.
+km
+0 Felipe Pescador;47 Rio Grande;112 Frio;130 La Parada;205 Poanas;268 Durango
+> t46w
+601 D a: @Felipe Pescador 7.45 8.51 10.56 12.18 1.49 3.00
+> t46e up
+602 D a: @Felipe Pescador 3.35 2.30 12.40 10.50 9.17 7.55
+= T46a Empalme Distrito Sombrerete - Sombrerete (March 1936)
+km
+0 Empalme Distrito Sombrerete;9 Sombrerete
+> t46w_a
+603 D a: @Empalme Distrito Sombrerete 11.03 11.21
+605 D a: @Empalme Distrito Sombrerete 11.17 11.36
+> t46e_a up
+604 D a: @Empalme Distrito Sombrerete 11.53 11.36
+606 D a: @Empalme Distrito Sombrerete 12.07 11.51
+= T47 Rodriguez Clara - San Andres Tuxtla (January 1938)
+km
+0 Rodriguez Clara;24 Cuatotolapan;52 Tilapam;72 San Andres Tuxtla
+> t47n
+211 U a: @Rodriguez Clara 8.35 9.35 10.45 11.50
+213 K p: @Rodriguez Clara 5.35 6.35 7.45 8.50
+> t47s up
+212 U a: @Rodriguez Clara 7.50 6.55 4.50 4.00
+214 K p: @Rodriguez Clara 4.50 3.55 1.50 1.00
+= T49 Aguascalientes - San Luis Potosi (May 1941)
+km
+0 Aguascalientes;15 Chicalote;110 Salinas;225 San Luis Potosi
+> t49e
+M401 D a: Aguascalientes 8.50;Chicalote 9.16;Salinas 11.53/12.18;San Luis Potosi 3.30
+> t49w up
+M402 D a: San Luis Potosi 9.45;Salinas 1.07/1.32;Chicalote 4.08;Aguascalientes 4.30

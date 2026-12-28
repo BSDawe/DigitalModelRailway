@@ -1,0 +1,290 @@
+# The National Railways of Mexico, Official Guide, May 1948, pages 1181 - 1184, all in Central time. The tables carry dates of their own (in each title): many are from before the war, as printed. Distances: 'km' the printed kilometres, 'mi' the printed miles.
+# A column headed by several numbers is several trains, each under its own (Brendan, 24 Dec 2026), cut where the number changes. Days: * daily; the letters differ from page to page (keys on pages 1181, 1182, 1183 and 1184).
+# An 'e' in front of a time: estimated, not printed. Not entered: 'Traffic suspended' (Tables 32, 44, 48; Agua Buena - Tepuxtepec in 13); places without times (Velardena in 34, Algodonales in 22); El Mante - Tamuin in 4 (on the 26th of each month only);
+# the Missouri Pacific's part of Table 1. Tables 2, 3 (part), 11 and 28 repeat trains of Tables 1 and 3: each train is entered once.
+= T1 Nuevo Laredo - Mexico (September 1947)
+mi
+0 Nuevo Laredo;110 Villaldama;168 Monterrey;235 Saltillo;356 Vanegas;477 San Luis Potosi;530 San Felipe;560 Rio Laja;586 San Miguel Allende;609 Empalme Escobedo;624 Mariscala;637 Queretaro;704 Huichapan;802 Mexico
+> t01s
+2 D a: Nuevo Laredo 1.30;Villaldama 4.50;Monterrey 6.50/7.30;Saltillo 10.35/11.00;Vanegas 3.15/3.40;San Luis Potosi 7.50/8.20;San Felipe 10.30;Rio Laja 11.30;San Miguel Allende 12.30;Empalme Escobedo 1.15/1.35;Mariscala 2.11;Queretaro 2.41;Huichapan 5.11;Mexico 8.50
+4 D p: Nuevo Laredo 12.45;Villaldama 4.09;Monterrey 6.15/6.50;Saltillo 9.55/10.15;Vanegas 2.20/2.45;San Luis Potosi 7.00/7.25;San Felipe 9.22;Rio Laja 10.24;San Miguel Allende 11.27;Empalme Escobedo 12.15/12.45;Mariscala 1.17;Queretaro 1.47;Huichapan 4.35;Mexico 8.40
+40 D a: Nuevo Laredo 7.35;Villaldama 11.00;Monterrey 12.55
+> t01n up
+1 D p: Mexico 4.00;Huichapan 7.44;Queretaro 10.00;Mariscala 10.22;Empalme Escobedo 10.50/11.10;San Miguel Allende 11.58;Rio Laja 1.03;San Felipe 2.09;San Luis Potosi 4.00/4.25;Vanegas 8.05/8.25;Saltillo 12.10/12.30;Monterrey 2.40/3.10;Villaldama 5.10;Nuevo Laredo 8.15
+3 D a: Mexico 7.45;Huichapan 11.57;Queretaro 2.27;Mariscala 2.48;Empalme Escobedo 3.20/3.50;San Miguel Allende 4.47;Rio Laja 5.54;San Felipe 7.01;San Luis Potosi 8.55/9.25;Vanegas 1.35/2.00;Saltillo 6.10/6.35;Monterrey 9.00/9.30;Villaldama 11.30;Nuevo Laredo 3.00
+39 D a: Monterrey 7.00;Villaldama 8.59;Nuevo Laredo 12.20
+= T1a Matehuala - Vanegas (September 1947)
+# The second pair, in the columns of Nos. 2 and 1, connects with them at Vanegas and has no number of its own.
+mi
+0 Matehuala;14 Cedral;29 Vanegas
+> t01s_a
+246 D a: @Matehuala 6.30 7.05 7.45
+X1 D p: @Matehuala 1.00 1.35 2.15
+> t01n_a up
+138 D p: @Matehuala 4.50 4.10 3.30
+X1 D a: @Matehuala 9.50 9.12 8.35
+= T1b Pozos - Rio Laja (September 1947)
+mi
+0 Pozos;6 San Luis de la Paz;38 Rio Laja
+> t01s_b
+M250 D a: @Pozos 8.05 8.35 10.05
+> t01n_b up
+M249 D a: @Pozos 7.50 7.27 5.45
+= T2 Matamoros - Monterrey (November 1947)
+# No distances printed: 330 km by way of the line, Aldamas at 205, until the track is laid. The rest of the table is Nos. 4 and 3 of Table 1.
+km
+0 Matamoros;205 Aldamas;330 Monterrey
+> t02s
+140 D a: @Matamoros 6.45 11.54 3.15
+> t02n up
+139 D a: @Matamoros 6.10 1.22 9.45
+= T3 El Paso - Mexico (February 1948)
+# El Paso's times are taken as Mountain time, the clock of that city (the table is headed Central only at its foot). No. 20 lies over at Aguascalientes from evening to morning, and No. 19 from 10.10 p.m. to 7.40 a.m.: two pieces each.
+# Column 9-19: No. 9 Mexico - Irapuato (and on to Guadalajara in Table 15), No. 19 from there; column 20-10: No. 20 to Irapuato, No. 10 (from Guadalajara) on to Mexico. Nos. 5, 6, 9 and 10 are entered whole in Table 15.
+mi
+0 El Paso!M;3 Ciudad Juarez!C;114 Moctezuma;227 Chihuahua;281 Meoqui;327 Santa Rosalia;373 Jimenez;419 Escalon;494 Bermejillo;517 Gomez Palacio;521 Torreon;564 Jimulco;645 Camacho;698 La Colorada;719 Felipe Pescador;754 Fresnillo;788 Zacatecas;839 Rincon de Romos;863 Aguascalientes;931 Lagos;968 Leon;989 Silao;1007 Irapuato;1020 Salamanca;1045 Celaya;1062 Mariscala;1073 Queretaro;1108 San Juan del Rio;1177 Tula;1226 Mexico
+> t03s
+8 D p: El Paso 2.05;Ciudad Juarez 4.20;Moctezuma 7.40/8.00;Chihuahua 11.40/11.46;Meoqui 1.33;Santa Rosalia 3.08;Jimenez 4.30/4.50;Escalon 6.17;Bermejillo 8.20;Gomez Palacio 9.10;Torreon 9.20/9.40;Jimulco 10.59;Camacho 1.56;La Colorada 3.27;Felipe Pescador 4.05/4.30;Zacatecas 6.46/7.06;Rincon de Romos 8.58;Aguascalientes 9.45/10.10;Lagos 12.38;Leon 1.57;Silao 2.43;Irapuato 3.20/3.50;Salamanca 4.18;Celaya 5.21;Mariscala 5.56;Queretaro 6.26;San Juan del Rio 7.38/7.53;Tula 10.49;Mexico 12.55
+288 Mon,Fri a: Chihuahua 8.22;Meoqui 10.13;Santa Rosalia 11.51;Jimenez 1.10
+20 D p: Fresnillo 1.35;Zacatecas 2.52/3.02;Rincon de Romos 4.48;Aguascalientes 5.35
+20-b D a: Aguascalientes 7.25;Lagos 10.02;Leon 11.19;Silao 12.01;Irapuato 12.45
+> t03n up
+7 D a: Mexico 11.50;Tula 2.02;San Juan del Rio 4.45/4.55;Queretaro 6.13;Mariscala 6.31;Celaya 7.19;Salamanca 8.13;Irapuato 8.35/9.00;Silao 9.39;Leon 10.23;Lagos 11.36;Aguascalientes 1.55/2.15;Rincon de Romos 3.02;Zacatecas 5.01/5.11;Felipe Pescador 7.15/7.40;La Colorada 8.19;Camacho 9.55;Jimulco 12.10;Torreon 1.25/1.45;Gomez Palacio 2.00;Bermejillo 2.46;Escalon 5.02;Jimenez 6.40/7.00;Santa Rosalia 8.17;Meoqui 10.00;Chihuahua 12.02/12.05;Moctezuma 3.46/3.56;Ciudad Juarez 7.15;El Paso 8.15
+287 Tue,Sat a: Jimenez 11.10;Santa Rosalia 12.26;Meoqui 2.15;Chihuahua 4.17
+19 D p: Irapuato 4.50;Silao 5.37;Leon 6.25;Lagos 7.42;Aguascalientes 10.10
+19-b D a: Aguascalientes 7.40;Rincon de Romos 8.26;Zacatecas 10.26/10.36;Fresnillo 11.40
+= T4 Monterrey - Tampico (August 1946)
+# No distances printed: 518 km from Monterrey to Tampico, the others between by the line, until the track is laid. Nos. 4 and 3 north of Monterrey are in Table 1.
+km
+0 Monterrey;133 Linares;284 Victoria;383 Calles;518 Tampico
+> t04s
+502 D a: @Monterrey 7.00 10.41 2.02 4.06 7.50
+> t04n up
+501 D a: @Monterrey 7.25 4.14 1.06 10.41 7.00
+= T4a Calles - El Mante (August 1946)
+km
+0 Calles;50 El Mante
+> t04s_a
+512 D a: @Calles 10.55 12.35
+514 D p: @Calles 4.55 6.35
+> t04n_a up
+511 D a: @Calles 10.15 8.30
+513 D p: @Calles 4.20 2.35
+= T5 Irapuato - Lagos (February 1948)
+km
+0 Irapuato;30 Silao;63 Leon;123 Lagos
+> t05n
+81 D a: @Irapuato 7.50 8.33 9.16 10.30
+> t05s up
+82 D p: @Irapuato 4.15 3.35 2.45 1.30
+= T6 Silao - Guanajuato (November 1943)
+km
+0 Silao;24 Guanajuato
+> t06e
+M239 D p: @Silao 12.10 12.55
+M241 D p: @Silao 5.55 6.40
+M243 D p: @Silao 9.45 10.30
+> t06w up
+M238 D a: @Silao 11.50 11.10
+M240 D p: @Silao 5.25 4.45
+M242 D p: @Silao 9.25 8.45
+= T7 Irapuato - Empalme Escobedo (July 1937)
+# Nos. 11 and 12 are not the Guadalajara trains of Table 15 with the same numbers. No. 11 waits at Salamanca from noon: 11.11 a.m. at Molino Sarabia, 2.50 p.m. at Salamanca, as printed.
+km
+0 Irapuato;10 Chico;21 Salamanca;35 Molino Sarabia;47 Cortazar;54 Crespo;62 Celaya;67 Santa Rita;74 San Juan de la Vega;78 Soria;80 Empalme Escobedo
+> t07e
+12-e D a: @Irapuato 6.20 6.33 7.03 7.23 7.45 7.55 8.17 8.27 8.40 8.46 8.50
+> t07w up
+11-e D a: @Irapuato 3.20 3.04 2.50 11.11 10.49 10.36 10.25 10.02 9.51 9.44 9.40
+= T8 Queretaro - Irapuato (August 1946)
+# No. 21: 8.20 a.m. at Celaya, 12.15 p.m. at Salamanca, as printed (No. 22 takes an hour).
+km
+0 Queretaro;46 Celaya;87 Salamanca;108 Irapuato
+> t08w
+21 D a: @Queretaro 7.20 8.20 12.15 12.40
+> t08e up
+22 D p: @Queretaro 7.10 6.00 5.02 4.35
+= T9 Jimenez - Rosario (February 1944)
+km
+0 Jimenez;90 Parral;108 Adrian;155 Rosario
+> t09w
+291 D a: Jimenez 5.20;Parral 8.35;Adrian 9.15/10.15;Rosario 11.45
+> t09e up
+292 D p: Rosario 12.25;Adrian 2.00/3.05;Parral 4.07;Jimenez 6.35
+= T9a Jimenez - Santa Barbara (February 1944)
+km
+0 Jimenez;90 Parral;108 Adrian;116 Santa Barbara
+> t09w_a
+289 D p: Jimenez 1.30;Parral 4.20;Adrian 4.55/4.58;Santa Barbara 5.15
+293 B a: Adrian 9.18;Santa Barbara 9.38
+295 B p: Adrian 2.05;Santa Barbara 2.25
+> t09e_a up
+290 D a: Santa Barbara 7.45;Adrian 7.55/8.00;Parral 8.50;Jimenez 10.50
+294 B a: Santa Barbara 9.48;Adrian 10.12
+296 B p: Santa Barbara 2.45;Adrian 3.00
+= T10 Acambaro - Empalme Escobedo (September 1947)
+km
+0 Acambaro;29 Salvatierra;71 Celaya (Nacional);80 San Juan de la Vega;86 Empalme Escobedo
+> t10n
+36-e D p: @Acambaro 7.50 8.29 9.40 10.20 10.30
+38 D a: @Acambaro 10.15 11.22 12.27 1.27 1.40
+> t10s up
+35-e D a: @Acambaro 6.15 5.34 4.29 3.39 3.30
+37 D p: @Acambaro 6.05 5.19 3.55 2.55 2.40
+= T11 San Luis Potosi - Tampico (February 1948)
+# San Luis Potosi - Mexico is Nos. 1, 2, 3 and 4 of Table 1.
+km
+0 San Luis Potosi;131 San Bartolo;189 Cardenas;239 Tamasopo;304 Valles;331 Las Palmas;339 Tamuin;389 Ebano;444 Tampico
+> t11e
+403 D a: San Luis Potosi 7.35;San Bartolo 10.35;Cardenas 11.50/12.15;Tamasopo 1.55/2.00;Valles 3.43;Las Palmas 4.35;Tamuin 4.58;Ebano 6.25;Tampico 7.50
+405 D p: San Luis Potosi 9.30;San Bartolo 1.03;Cardenas 2.25/2.55;Tamasopo 4.56/5.06;Valles 7.12;Las Palmas 8.15;Tamuin 8.45;Ebano 10.15;Tampico 12.00
+> t11w up
+404 D p: Tampico 6.00;Ebano 7.26;Tamuin 8.44;Las Palmas 9.06;Valles 10.00;Tamasopo 12.00/12.10;Cardenas 2.00/2.25;San Bartolo 3.43;San Luis Potosi 7.05
+406 D a: Tampico 4.45;Ebano 6.28;Tamuin 7.50;Las Palmas 8.15;Valles 9.18;Tamasopo 11.30/11.40;Cardenas 1.50/2.15;San Bartolo 3.40;San Luis Potosi 7.40
+= T11a San Bartolo - Rio Verde (February 1948)
+# Only Rio Verde's times are printed; at San Bartolo the trains meet Nos. 403 (10.35 a.m.) and 406 (3.40 p.m.).
+km
+0 San Bartolo;42 Rio Verde
+> t11e_a
+X1 S a: @San Bartolo e10.40 12.15
+X2 S p: @San Bartolo e3.45 5.05
+> t11w_a up
+X1 S a: @San Bartolo e10.30 9.00
+X2 S p: @San Bartolo e3.05 1.30
+= T12 Coatzacoalcos - Salina Cruz, the Tehuantepec National Railway (January 1937)
+# Nos. 202 and 201 between Jesus Carranza and Ixtepec are in Table 27.
+km
+0 Coatzacoalcos;30 Hibueras;86.4 Juile;125.9 Jesus Carranza;203.1 Matias Romero;255.4 Ixtepec;303.2 Salina Cruz
+> t12s
+252 D a: Coatzacoalcos 6.00;Hibueras 7.08;Juile 9.12;Jesus Carranza 10.20/10.50;Matias Romero 1.30/2.00;Ixtepec 3.50/4.20;Salina Cruz 5.50
+> t12n up
+251 D a: Salina Cruz 6.00;Ixtepec 7.15/7.45;Matias Romero 9.30/10.00;Jesus Carranza 12.42/1.10;Juile 2.22;Hibueras 4.31;Coatzacoalcos 5.45
+= T13 Mexico - Acambaro - Uruapan (September 1947); narrow gauge Mexico - Acambaro
+km
+0 Mexico;42 Salazar;73 Toluca;134 Flor de Maria;164 Tultenango;194 Agua Buena;224 Maravatio;286 Acambaro;373 Morelia;434 Patzcuaro;452 Ajuno;504 Caltzontzin;510 Uruapan
+> t13w
+29 D a: Mexico 7.15;Salazar 8.46;Toluca 9.30/9.40;Flor de Maria 10.54;Tultenango 11.31/11.36;Maravatio 12.57/1.17;Acambaro 2.40/3.00;Morelia 4.45;Patzcuaro 6.16;Ajuno 6.54;Caltzontzin 8.21;Uruapan 8.30
+31 D a: Mexico 10.20;Salazar 12.06;Toluca 1.00/1.20;Flor de Maria 2.47;Tultenango 3.31/3.45;Agua Buena 4.34;Maravatio 5.20/5.30;Acambaro 7.00
+33 D p: Mexico 4.45;Salazar 6.32;Toluca 7.25/7.35;Flor de Maria 9.00;Tultenango 9.45
+35 D a: Acambaro 7.25;Morelia 9.25;Patzcuaro 11.05;Ajuno 12.06;Caltzontzin 1.41;Uruapan 1.50
+> t13e up
+30 D a: Uruapan 6.05;Caltzontzin 6.14;Ajuno 7.52;Patzcuaro 8.40;Morelia 10.10;Acambaro 11.58/12.23;Maravatio 1.50/1.56;Tultenango 3.25/3.31;Flor de Maria 4.10;Toluca 5.30/5.40;Salazar 6.35;Mexico 7.55
+32 D a: Acambaro 8.55;Maravatio 10.38/10.58;Agua Buena 11.55;Tultenango 12.48/12.58;Flor de Maria 1.43;Toluca 3.15/3.30;Salazar 4.37;Mexico 6.10
+34 D a: Tultenango 6.25;Flor de Maria 7.08;Toluca 8.35/8.45;Salazar 9.54;Mexico 11.25
+36 D p: Uruapan 12.40;Caltzontzin 12.52;Ajuno 2.40;Patzcuaro 3.30;Morelia 5.10;Acambaro 7.20
+= T13a Tultenango - El Oro (September 1947); narrow gauge
+# Columns 33-3 and 4-34: Nos. 3 and 4 on the branch.
+km
+0 Tultenango;10 El Oro
+> t13w_a
+3-o D p: @Tultenango 9.50 10.15
+> t13e_a up
+4-o D a: @Tultenango 6.10 5.55
+= T13b Maravatio - Angangueo (September 1947); narrow gauge
+# Nos. 41 and 42 go up from La Junta to Angangueo and back down to La Junta on the way.
+km
+0 Maravatio;47 La Junta (Angangueo);51 Angangueo
+> t13w_b
+42-m D p: @Maravatio 2.00 3.34 3.48
+> t13e_b up
+41-n D a: @Maravatio 10.25 8.52 8.42
+= T13c Angangueo - Zitacuaro (September 1947); narrow gauge
+km
+0 Angangueo;4 La Junta (Angangueo);47 Zitacuaro
+> t13w_c
+42-n D p: @Angangueo 3.48 3.58 5.10
+> t13e_c up
+41-m D a: @Angangueo 8.42 8.28 7.05
+= T13d Uruapan - Apatzingan (September 1947)
+km
+0 Uruapan;5 Caltzontzin;23 Ziracuaretiro;68 Nuevo Urecho;103 Cussi;131 Apatzingan
+> t13w_d
+201-a Mon,Tue,Wed,Fri,Sat,Sun p: @Uruapan 3.30 3.42 4.20 5.54 7.15 8.10
+> t13e_d up
+202-a Mon,Tue,Wed,Fri,Sat,Sun a: @Uruapan 11.24 11.15 10.30 8.26 7.00 6.00
+= T14 Veracruz - Alvarado, the Veracruz to Alvarado Railway (no date)
+# 'Trains and Motor Cars', 44 miles, end times only.
+mi
+0 Veracruz;44 Alvarado
+> t14e
+X1 D a: @Veracruz 6.55 8.45
+X2 D a: @Veracruz 9.20 12.00
+X3 D p: @Veracruz 1.00 2.45
+X4 D p: @Veracruz 7.00 8.45
+> t14w up
+X1 D a: @Veracruz 7.45 6.00
+X2 D a: @Veracruz 12.45 11.00
+X3 D p: @Veracruz 4.40 2.05
+X4 D p: @Veracruz 5.45 4.00
+= T15 Mexico - Guadalajara - Manzanillo (March 1948)
+# Additional trains: Irapuato to Penjamo 5.00 a.m. (No. 311, which goes on at 6.40 to Ajuno, Table 16) and Guadalajara to Yurecuaro 9.00 a.m. (No. 314, on at 1.00 p.m. to Los Reyes, Table 17): only the leaving times are printed; the numbers are
+# worked out from Tables 16 and 17, the arrivals from the trains the other way. No. 94 leaves Guadalajara Tue., Thu. and Sat. nights, No. 93 Manzanillo Wed., Fri. and Sun.
+km
+0 Mexico;80 Tula;191 San Juan del Rio;246 Queretaro;264 Mariscala;292 Celaya;333 Salamanca;353 Irapuato;403 Penjamo;445 La Piedad;479 Yurecuaro;506 La Barca;533 Ocotlan;580 La Capilla;613 Guadalajara;704 Zacoalco;749 Sayula;777 Ciudad Guzman;805 Tuxpan;874 Colima;938 Cuyutlan;969 Manzanillo
+> t15w
+5 D p: Mexico 7.00;Tula 8.53;San Juan del Rio 11.34/11.39;Queretaro 12.45/12.55;Mariscala 1.13;Celaya 1.54;Salamanca 2.46;Irapuato 3.10/3.40;Penjamo 4.34;La Piedad 5.15;Yurecuaro 5.50/5.55;La Barca 6.22;Ocotlan 6.53;La Capilla 7.41;Guadalajara 8.30
+302 D a: Guadalajara 9.20;Zacoalco 11.17;Sayula 12.27;Ciudad Guzman 1.35;Tuxpan 2.14;Colima 4.00;Cuyutlan 5.55;Manzanillo 6.35
+9 D a: Mexico 7.05;Tula 9.11;San Juan del Rio 11.55/12.05;Queretaro 1.13/1.38;Mariscala 2.02;Celaya 2.52;Salamanca 3.51;Irapuato 4.15/4.45;Penjamo 5.49;La Piedad 6.42;Yurecuaro 7.23/7.43;La Barca 8.22;Ocotlan 9.05;La Capilla 10.05;Guadalajara 10.55
+94 B p: Guadalajara 11.30;Ciudad Guzman 3.37;Colima 6.02;Manzanillo 8.40
+11 D p: Mexico 7.50;Tula 9.43;San Juan del Rio 12.29/12.34;Queretaro 1.43/1.53;Mariscala 2.11;Celaya 3.02;Salamanca 3.51;Irapuato 4.15/4.45;Penjamo 5.37;La Piedad 6.18;Yurecuaro 6.53/6.59;La Barca 7.28;Ocotlan 8.00;La Capilla 8.51;Guadalajara 9.40
+313 D a: Yurecuaro 11.05;La Barca 11.54;Ocotlan 12.50;La Capilla 2.04;Guadalajara 2.55
+334 D p: Guadalajara 4.35;Zacoalco 7.00;Sayula 8.24;Ciudad Guzman 9.20
+311 D a: Irapuato 5.00;Penjamo e6.15
+> t15e up
+301 D a: Manzanillo 7.15;Cuyutlan 7.50;Colima 10.05;Tuxpan 12.01;Ciudad Guzman 1.10;Sayula 1.55;Zacoalco 2.56;Guadalajara 5.05
+6 D p: Guadalajara 6.25;La Capilla 7.04;Ocotlan 7.58;La Barca 8.24;Yurecuaro 8.51/8.57;La Piedad 9.44;Penjamo 10.29;Irapuato 11.25/11.55;Salamanca 12.23;Celaya 1.17;Mariscala 1.53;Queretaro 2.15/2.23;Mexico 8.25
+93 Wed,Fri,Sun p: Manzanillo 7.15;Colima 9.42;Ciudad Guzman 1.03;Guadalajara 5.00
+10 D a: Guadalajara 6.30;La Capilla 7.19;Ocotlan 8.39;La Barca 9.17;Yurecuaro 9.48/10.12;La Piedad 11.13;Penjamo 12.06;Irapuato 1.05/1.40;Salamanca 2.13;Celaya 3.25;Mariscala 4.08;Queretaro 4.29/4.39;San Juan del Rio 5.59/6.09;Tula 9.06;Mexico 11.05
+12 D p: Guadalajara 7.15;La Capilla 7.54;Ocotlan 8.50;La Barca 9.19;Yurecuaro 9.46/9.52;La Piedad 10.44;Penjamo 11.29;Irapuato 12.25/12.55;Salamanca 1.23;Celaya 2.22;Mariscala 2.56;Queretaro 3.15/3.25;Mexico 9.30
+333 D a: Ciudad Guzman 6.50;Sayula 7.43;Zacoalco 9.04;Guadalajara 11.50
+312 D p: Penjamo 5.45;Irapuato 7.00
+314 D a: Guadalajara 9.00;Yurecuaro e12.45
+= T16 Penjamo - Ajuno (September 1938)
+km
+0 Penjamo;30 Villachuato;57 Panindicuaro;78 Zacapu;136 Ajuno
+> t16s
+311 D a: @Penjamo 6.40 7.39 8.37 9.41 11.45
+> t16n up
+312 D p: @Penjamo 5.15 4.24 3.15 2.21 12.30
+= T17 Yurecuaro - Los Reyes (March 1936)
+km
+0 Yurecuaro;42 Zamora;119 Tinguindin;138 Los Reyes
+> t17s
+314 D p: @Yurecuaro 1.00 2.39 5.30 6.15
+> t17n up
+313 D a: @Yurecuaro 9.45 8.26 5.15 4.15
+= T18 Ocotlan - Atotonilco (August 1946)
+km
+0 Ocotlan;35 Atotonilco
+> t18e
+315 D a: @Ocotlan 11.10 12.20
+317 D p: @Ocotlan 9.15 10.20
+> t18w up
+316 D a: @Ocotlan 6.40 5.35
+318 D p: @Ocotlan 8.20 7.10
+= T19 Guadalajara - Ameca (August 1946)
+km
+0 Guadalajara;41 Orendain;70 La Vega;90 Ameca
+> t19w
+305 D p: @Guadalajara 3.20 4.26 5.10
+307 D a: @Guadalajara 9.10 10.29 11.36 12.20
+> t19e up
+306 D a: @Guadalajara 10.35 9.23 8.35
+308 D p: @Guadalajara 4.40 3.00 1.50 1.00
+= T20 La Vega - San Marcos (August 1946)
+km
+0 La Vega;21 San Marcos
+> t20w
+319 D p: @La Vega 5.30 7.30
+> t20e up
+320 D a: @La Vega 8.25 6.45
+= T21 Mexico - Iguala - Balsas (April 1947)
+# Column 46-48, Sunday only: No. 46 as on other days to Cuernavaca, No. 48 from there at 4.30 p.m.
+km
+0 Mexico;75 Tres Cumbres;120 Cuernavaca;181 Puente de Ixtla;238 Iguala;293 Balsas
+> t21s
+45 D a: Mexico 7.42;Tres Cumbres 10.30;Cuernavaca 11.40/12.05;Puente de Ixtla 2.02;Iguala 3.40/4.00;Balsas 5.40
+> t21n up
+46 S a: Balsas 7.15;Iguala 8.50/9.15;Puente de Ixtla 11.10;Cuernavaca 1.10/1.30;Tres Cumbres 3.21;Mexico 5.45
+46-u N a: Balsas 7.15;Iguala 8.50/9.15;Puente de Ixtla 11.10;Cuernavaca 1.10
+48 N p: Cuernavaca 4.30;Tres Cumbres 6.21;Mexico 8.35

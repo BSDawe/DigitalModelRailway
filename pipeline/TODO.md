@@ -21,6 +21,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou to Union Station (1.6 miles) and at Belt Junction (0.5); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
+
+## National Railways of Mexico: waiting for track (28 Dec 2026)
+- [ ] Pages 1181 - 1184 are transcribed (tools/ndm_gen/tables1.txt, tables2.txt; gen.py writes timetables_ndm/src; no impossible speeds). Not built: the track is not on file, but for Empalme de Orendain - Guadalajara. Brendan has MexList files (shortlines, CHP, FSRR,
+  Inter-California, Interoceanico, Mexicano del Sur, FCP, SBC, SPdeM, the present concessions); lines since lifted by Overpass if they are in none of these.
+- Order: concessions first, then Interoceanico and Mexicano del Sur (Tables 33, 36 - 39, 41, 42), then shortlines; list what is still without track. Distances missing in Tables 2, 4 and 36 (Telixtlahuaca) from the track. Honey: beyond Apulco, or its own branch (Table 25)?
+- Questions: the Interoceanic's old narrow-gauge trains Oriental - Veracruz (Table 37, August 1946) beside the Short Line of February 1948 (Table 33) over the same road; tables dated 1935 - 1944 used as printed; the number change at Hipolito and at Oriental is Claude's reading.
 ## Fixes queued
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.

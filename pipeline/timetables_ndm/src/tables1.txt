@@ -1,0 +1,799 @@
+# written by tools/ndm_gen/gen.py
+
+@table t01s T1 Nuevo Laredo - Mexico (September 1947)
+@cols 2 4 40
+@days daily daily daily
+@start 1.30a 12.45p 7.35a
+@section A C
+0.0 | Nuevo Laredo | 1.30 12.45 7.35
+110.0 | Villaldama | 4.50 4.09 11.00
+168.0 | Monterrey ar | 6.50 6.15 12.55
+168.0 | Monterrey lv | 7.30 6.50 .
+235.0 | Saltillo ar | 10.35 9.55 .
+235.0 | Saltillo lv | 11.00 10.15 .
+356.0 | Vanegas ar | 3.15 2.20 .
+356.0 | Vanegas lv | 3.40 2.45 .
+477.0 | San Luis Potosi ar | 7.50 7.00 .
+477.0 | San Luis Potosi lv | 8.20 7.25 .
+530.0 | San Felipe | 10.30 9.22 .
+560.0 | Rio Laja | 11.30 10.24 .
+586.0 | San Miguel Allende | 12.30 11.27 .
+609.0 | Empalme Escobedo ar | 1.15 12.15 .
+609.0 | Empalme Escobedo lv | 1.35 12.45 .
+624.0 | Mariscala | 2.11 1.17 .
+637.0 | Queretaro | 2.41 1.47 .
+704.0 | Huichapan | 5.11 4.35 .
+802.0 | Mexico | 8.50 8.40 .
+
+@table t01n T1 Nuevo Laredo - Mexico (September 1947)
+@cols 1 3 39
+@days daily daily daily
+@start 4.00p 7.45a 7.00a
+@section A C
+0.0 | Mexico | 4.00 7.45 .
+98.0 | Huichapan | 7.44 11.57 .
+165.0 | Queretaro | 10.00 2.27 .
+178.0 | Mariscala | 10.22 2.48 .
+193.0 | Empalme Escobedo ar | 10.50 3.20 .
+193.0 | Empalme Escobedo lv | 11.10 3.50 .
+216.0 | San Miguel Allende | 11.58 4.47 .
+242.0 | Rio Laja | 1.03 5.54 .
+272.0 | San Felipe | 2.09 7.01 .
+325.0 | San Luis Potosi ar | 4.00 8.55 .
+325.0 | San Luis Potosi lv | 4.25 9.25 .
+446.0 | Vanegas ar | 8.05 1.35 .
+446.0 | Vanegas lv | 8.25 2.00 .
+567.0 | Saltillo ar | 12.10 6.10 .
+567.0 | Saltillo lv | 12.30 6.35 .
+634.0 | Monterrey ar | 2.40 9.00 .
+634.0 | Monterrey lv | 3.10 9.30 7.00
+692.0 | Villaldama | 5.10 11.30 8.59
+802.0 | Nuevo Laredo | 8.15 3.00 12.20
+
+@table t01s_a T1a Matehuala - Vanegas (September 1947)
+@cols 246 t01s_a_1x
+@days daily daily
+@start 6.30a 1.00p
+@section A C
+0.0 | Matehuala | 6.30 1.00
+14.0 | Cedral | 7.05 1.35
+29.0 | Vanegas | 7.45 2.15
+
+@table t01n_a T1a Matehuala - Vanegas (September 1947)
+@cols 138 t01n_a_1x
+@days daily daily
+@start 3.30p 8.35a
+@section A C
+0.0 | Vanegas | 3.30 8.35
+15.0 | Cedral | 4.10 9.12
+29.0 | Matehuala | 4.50 9.50
+
+@table t01s_b T1b Pozos - Rio Laja (September 1947)
+@cols M250
+@days daily
+@start 8.05a
+@section A C
+0.0 | Pozos | 8.05
+6.0 | San Luis de la Paz | 8.35
+38.0 | Rio Laja | 10.05
+
+@table t01n_b T1b Pozos - Rio Laja (September 1947)
+@cols M249
+@days daily
+@start 5.45a
+@section A C
+0.0 | Rio Laja | 5.45
+32.0 | San Luis de la Paz | 7.27
+38.0 | Pozos | 7.50
+
+@table t02s T2 Matamoros - Monterrey (November 1947)
+@cols 140
+@days daily
+@start 6.45a
+@section A C
+0.0 | Matamoros | 6.45
+127.4 | Aldamas | 11.54
+205.1 | Monterrey | 3.15
+
+@table t02n T2 Matamoros - Monterrey (November 1947)
+@cols 139
+@days daily
+@start 9.45a
+@section A C
+0.0 | Monterrey | 9.45
+77.7 | Aldamas | 1.22
+205.1 | Matamoros | 6.10
+
+@table t03s T3 El Paso - Mexico (February 1948)
+@cols 8 288 20 20-b
+@days daily Mon,Fri daily daily
+@start 2.05p 8.22a 1.35p 7.25a
+@section A M
+0.0 | El Paso | 2.05 . . .
+3.0 | Ciudad Juarez ar | - . . .
+@tz C
+3.0 | Ciudad Juarez lv | 4.20 . . .
+114.0 | Moctezuma ar | 7.40 . . .
+114.0 | Moctezuma lv | 8.00 . . .
+227.0 | Chihuahua ar | 11.40 . . .
+227.0 | Chihuahua lv | 11.46 8.22 . .
+281.0 | Meoqui | 1.33 10.13 . .
+327.0 | Santa Rosalia | 3.08 11.51 . .
+373.0 | Jimenez ar | 4.30 1.10 . .
+373.0 | Jimenez lv | 4.50 . . .
+419.0 | Escalon | 6.17 . . .
+494.0 | Bermejillo | 8.20 . . .
+517.0 | Gomez Palacio | 9.10 . . .
+521.0 | Torreon ar | 9.20 . . .
+521.0 | Torreon lv | 9.40 . . .
+564.0 | Jimulco | 10.59 . . .
+645.0 | Camacho | 1.56 . . .
+698.0 | La Colorada | 3.27 . . .
+719.0 | Felipe Pescador ar | 4.05 . . .
+719.0 | Felipe Pescador lv | 4.30 . . .
+754.0 | Fresnillo | - . 1.35 .
+788.0 | Zacatecas ar | 6.46 . 2.52 .
+788.0 | Zacatecas lv | 7.06 . 3.02 .
+839.0 | Rincon de Romos | 8.58 . 4.48 .
+863.0 | Aguascalientes ar | 9.45 . 5.35 .
+863.0 | Aguascalientes lv | 10.10 . . 7.25
+931.0 | Lagos | 12.38 . . 10.02
+968.0 | Leon | 1.57 . . 11.19
+989.0 | Silao | 2.43 . . 12.01
+1007.0 | Irapuato ar | 3.20 . . 12.45
+1007.0 | Irapuato lv | 3.50 . . .
+1020.0 | Salamanca | 4.18 . . .
+1045.0 | Celaya | 5.21 . . .
+1062.0 | Mariscala | 5.56 . . .
+1073.0 | Queretaro | 6.26 . . .
+1108.0 | San Juan del Rio ar | 7.38 . . .
+1108.0 | San Juan del Rio lv | 7.53 . . .
+1177.0 | Tula | 10.49 . . .
+1226.0 | Mexico | 12.55 . . .
+
+@table t03n T3 El Paso - Mexico (February 1948)
+@cols 7 287 19 19-b
+@days daily Tue,Sat daily daily
+@start 11.50a 11.10a 4.50p 7.40a
+@section A C
+0.0 | Mexico | 11.50 . . .
+49.0 | Tula | 2.02 . . .
+118.0 | San Juan del Rio ar | 4.45 . . .
+118.0 | San Juan del Rio lv | 4.55 . . .
+153.0 | Queretaro | 6.13 . . .
+164.0 | Mariscala | 6.31 . . .
+181.0 | Celaya | 7.19 . . .
+206.0 | Salamanca | 8.13 . . .
+219.0 | Irapuato ar | 8.35 . . .
+219.0 | Irapuato lv | 9.00 . 4.50 .
+237.0 | Silao | 9.39 . 5.37 .
+258.0 | Leon | 10.23 . 6.25 .
+295.0 | Lagos | 11.36 . 7.42 .
+363.0 | Aguascalientes ar | 1.55 . 10.10 .
+363.0 | Aguascalientes lv | 2.15 . . 7.40
+387.0 | Rincon de Romos | 3.02 . . 8.26
+438.0 | Zacatecas ar | 5.01 . . 10.26
+438.0 | Zacatecas lv | 5.11 . . 10.36
+472.0 | Fresnillo | - . . 11.40
+507.0 | Felipe Pescador ar | 7.15 . . .
+507.0 | Felipe Pescador lv | 7.40 . . .
+528.0 | La Colorada | 8.19 . . .
+581.0 | Camacho | 9.55 . . .
+662.0 | Jimulco | 12.10 . . .
+705.0 | Torreon ar | 1.25 . . .
+705.0 | Torreon lv | 1.45 . . .
+709.0 | Gomez Palacio | 2.00 . . .
+732.0 | Bermejillo | 2.46 . . .
+807.0 | Escalon | 5.02 . . .
+853.0 | Jimenez ar | 6.40 . . .
+853.0 | Jimenez lv | 7.00 11.10 . .
+899.0 | Santa Rosalia | 8.17 12.26 . .
+945.0 | Meoqui | 10.00 2.15 . .
+999.0 | Chihuahua ar | 12.02 4.17 . .
+999.0 | Chihuahua lv | 12.05 . . .
+1112.0 | Moctezuma ar | 3.46 . . .
+1112.0 | Moctezuma lv | 3.56 . . .
+1223.0 | Ciudad Juarez ar | - . . .
+@tz M
+1223.0 | Ciudad Juarez lv | 7.15 . . .
+1226.0 | El Paso | 8.15 . . .
+
+@table t04s T4 Monterrey - Tampico (August 1946)
+@cols 502
+@days daily
+@start 7.00a
+@section A C
+0.0 | Monterrey | 7.00
+82.6 | Linares | 10.41
+176.5 | Victoria | 2.02
+238.0 | Calles | 4.06
+321.9 | Tampico | 7.50
+
+@table t04n T4 Monterrey - Tampico (August 1946)
+@cols 501
+@days daily
+@start 7.00a
+@section A C
+0.0 | Tampico | 7.00
+83.9 | Calles | 10.41
+145.4 | Victoria | 1.06
+239.2 | Linares | 4.14
+321.9 | Monterrey | 7.25
+
+@table t04s_a T4a Calles - El Mante (August 1946)
+@cols 512 514
+@days daily daily
+@start 10.55a 4.55p
+@section A C
+0.0 | Calles | 10.55 4.55
+31.1 | El Mante | 12.35 6.35
+
+@table t04n_a T4a Calles - El Mante (August 1946)
+@cols 511 513
+@days daily daily
+@start 8.30a 2.35p
+@section A C
+0.0 | El Mante | 8.30 2.35
+31.1 | Calles | 10.15 4.20
+
+@table t05n T5 Irapuato - Lagos (February 1948)
+@cols 81
+@days daily
+@start 7.50a
+@section A C
+0.0 | Irapuato | 7.50
+18.6 | Silao | 8.33
+39.1 | Leon | 9.16
+76.4 | Lagos | 10.30
+
+@table t05s T5 Irapuato - Lagos (February 1948)
+@cols 82
+@days daily
+@start 1.30p
+@section A C
+0.0 | Lagos | 1.30
+37.3 | Leon | 2.45
+57.8 | Silao | 3.35
+76.4 | Irapuato | 4.15
+
+@table t06e T6 Silao - Guanajuato (November 1943)
+@cols M239 M241 M243
+@days daily daily daily
+@start 12.10p 5.55p 9.45p
+@section A C
+0.0 | Silao | 12.10 5.55 9.45
+14.9 | Guanajuato | 12.55 6.40 10.30
+
+@table t06w T6 Silao - Guanajuato (November 1943)
+@cols M238 M240 M242
+@days daily daily daily
+@start 11.10a 4.45p 8.45p
+@section A C
+0.0 | Guanajuato | 11.10 4.45 8.45
+14.9 | Silao | 11.50 5.25 9.25
+
+@table t07e T7 Irapuato - Empalme Escobedo (July 1937)
+@cols 12-e
+@days daily
+@start 6.20a
+@section A C
+0.0 | Irapuato | 6.20
+6.2 | Chico | 6.33
+13.1 | Salamanca | 7.03
+21.8 | Molino Sarabia | 7.23
+29.2 | Cortazar | 7.45
+33.5 | Crespo | 7.55
+38.5 | Celaya | 8.17
+41.6 | Santa Rita | 8.27
+46.0 | San Juan de la Vega | 8.40
+48.5 | Soria | 8.46
+49.7 | Empalme Escobedo | 8.50
+
+@table t07w T7 Irapuato - Empalme Escobedo (July 1937)
+@cols 11-e
+@days daily
+@start 9.40a
+@section A C
+0.0 | Empalme Escobedo | 9.40
+1.2 | Soria | 9.44
+3.7 | San Juan de la Vega | 9.51
+8.1 | Santa Rita | 10.02
+11.2 | Celaya | 10.25
+16.2 | Crespo | 10.36
+20.5 | Cortazar | 10.49
+28.0 | Molino Sarabia | 11.11
+36.7 | Salamanca | 2.50
+43.5 | Chico | 3.04
+49.7 | Irapuato | 3.20
+
+@table t08w T8 Queretaro - Irapuato (August 1946)
+@cols 21
+@days daily
+@start 7.20a
+@section A C
+0.0 | Queretaro | 7.20
+28.6 | Celaya | 8.20
+54.1 | Salamanca | 12.15
+67.1 | Irapuato | 12.40
+
+@table t08e T8 Queretaro - Irapuato (August 1946)
+@cols 22
+@days daily
+@start 4.35p
+@section A C
+0.0 | Irapuato | 4.35
+13.0 | Salamanca | 5.02
+38.5 | Celaya | 6.00
+67.1 | Queretaro | 7.10
+
+@table t09w T9 Jimenez - Rosario (February 1944)
+@cols 291
+@days daily
+@start 5.20a
+@section A C
+0.0 | Jimenez | 5.20
+55.9 | Parral | 8.35
+67.1 | Adrian ar | 9.15
+67.1 | Adrian lv | 10.15
+96.3 | Rosario | 11.45
+
+@table t09e T9 Jimenez - Rosario (February 1944)
+@cols 292
+@days daily
+@start 12.25p
+@section A C
+0.0 | Rosario | 12.25
+29.2 | Adrian ar | 2.00
+29.2 | Adrian lv | 3.05
+40.4 | Parral | 4.07
+96.3 | Jimenez | 6.35
+
+@table t09w_a T9a Jimenez - Santa Barbara (February 1944)
+@cols 289 293 295
+@days daily Tue,Thu,Sat Tue,Thu,Sat
+@start 1.30p 9.18a 2.05p
+@section A C
+0.0 | Jimenez | 1.30 . .
+55.9 | Parral | 4.20 . .
+67.1 | Adrian ar | 4.55 . .
+67.1 | Adrian lv | 4.58 9.18 2.05
+72.1 | Santa Barbara | 5.15 9.38 2.25
+
+@table t09e_a T9a Jimenez - Santa Barbara (February 1944)
+@cols 290 294 296
+@days daily Tue,Thu,Sat Tue,Thu,Sat
+@start 7.45a 9.48a 2.45p
+@section A C
+0.0 | Santa Barbara | 7.45 9.48 2.45
+5.0 | Adrian ar | 7.55 10.12 3.00
+5.0 | Adrian lv | 8.00 . .
+16.2 | Parral | 8.50 . .
+72.1 | Jimenez | 10.50 . .
+
+@table t10n T10 Acambaro - Empalme Escobedo (September 1947)
+@cols 36-e 38
+@days daily daily
+@start 7.50p 10.15a
+@section A C
+0.0 | Acambaro | 7.50 10.15
+18.0 | Salvatierra | 8.29 11.22
+44.1 | Celaya (Nacional) | 9.40 12.27
+49.7 | San Juan de la Vega | 10.20 1.27
+53.4 | Empalme Escobedo | 10.30 1.40
+
+@table t10s T10 Acambaro - Empalme Escobedo (September 1947)
+@cols 35-e 37
+@days daily daily
+@start 3.30a 2.40p
+@section A C
+0.0 | Empalme Escobedo | 3.30 2.40
+3.7 | San Juan de la Vega | 3.39 2.55
+9.3 | Celaya (Nacional) | 4.29 3.55
+35.4 | Salvatierra | 5.34 5.19
+53.4 | Acambaro | 6.15 6.05
+
+@table t11e T11 San Luis Potosi - Tampico (February 1948)
+@cols 403 405
+@days daily daily
+@start 7.35a 9.30p
+@section A C
+0.0 | San Luis Potosi | 7.35 9.30
+81.4 | San Bartolo | 10.35 1.03
+117.4 | Cardenas ar | 11.50 2.25
+117.4 | Cardenas lv | 12.15 2.55
+148.5 | Tamasopo ar | 1.55 4.56
+148.5 | Tamasopo lv | 2.00 5.06
+188.9 | Valles | 3.43 7.12
+205.7 | Las Palmas | 4.35 8.15
+210.6 | Tamuin | 4.58 8.45
+241.7 | Ebano | 6.25 10.15
+275.9 | Tampico | 7.50 12.00
+
+@table t11w T11 San Luis Potosi - Tampico (February 1948)
+@cols 404 406
+@days daily daily
+@start 6.00p 4.45a
+@section A C
+0.0 | Tampico | 6.00 4.45
+34.2 | Ebano | 7.26 6.28
+65.2 | Tamuin | 8.44 7.50
+70.2 | Las Palmas | 9.06 8.15
+87.0 | Valles | 10.00 9.18
+127.4 | Tamasopo ar | 12.00 11.30
+127.4 | Tamasopo lv | 12.10 11.40
+158.4 | Cardenas ar | 2.00 1.50
+158.4 | Cardenas lv | 2.25 2.15
+194.5 | San Bartolo | 3.43 3.40
+275.9 | San Luis Potosi | 7.05 7.40
+
+@table t11e_a T11a San Bartolo - Rio Verde (February 1948)
+@cols t11e_a_1x t11e_a_2x
+@days exSun exSun
+@start 10.40a 3.45p
+@section A C
+0.0 | San Bartolo | e10.40 e3.45
+26.1 | Rio Verde | 12.15 5.05
+
+@table t11w_a T11a San Bartolo - Rio Verde (February 1948)
+@cols t11w_a_1x t11w_a_2x
+@days exSun exSun
+@start 9.00a 1.30p
+@section A C
+0.0 | Rio Verde | 9.00 1.30
+26.1 | San Bartolo | e10.30 e3.05
+
+@table t12s T12 Coatzacoalcos - Salina Cruz, the Tehuantepec National Railway (January 1937)
+@cols 252
+@days daily
+@start 6.00a
+@section A C
+0.0 | Coatzacoalcos | 6.00
+18.6 | Hibueras | 7.08
+53.7 | Juile | 9.12
+78.2 | Jesus Carranza ar | 10.20
+78.2 | Jesus Carranza lv | 10.50
+126.2 | Matias Romero ar | 1.30
+126.2 | Matias Romero lv | 2.00
+158.7 | Ixtepec ar | 3.50
+158.7 | Ixtepec lv | 4.20
+188.4 | Salina Cruz | 5.50
+
+@table t12n T12 Coatzacoalcos - Salina Cruz, the Tehuantepec National Railway (January 1937)
+@cols 251
+@days daily
+@start 6.00a
+@section A C
+0.0 | Salina Cruz | 6.00
+29.7 | Ixtepec ar | 7.15
+29.7 | Ixtepec lv | 7.45
+62.2 | Matias Romero ar | 9.30
+62.2 | Matias Romero lv | 10.00
+110.2 | Jesus Carranza ar | 12.42
+110.2 | Jesus Carranza lv | 1.10
+134.7 | Juile | 2.22
+169.8 | Hibueras | 4.31
+188.4 | Coatzacoalcos | 5.45
+
+@table t13w T13 Mexico - Acambaro - Uruapan (September 1947); narrow gauge Mexico - Acambaro
+@cols 29 31 33 35
+@days daily daily daily daily
+@start 7.15a 10.20a 4.45p 7.25a
+@section A C
+0.0 | Mexico | 7.15 10.20 4.45 .
+26.1 | Salazar | 8.46 12.06 6.32 .
+45.4 | Toluca ar | 9.30 1.00 7.25 .
+45.4 | Toluca lv | 9.40 1.20 7.35 .
+83.3 | Flor de Maria | 10.54 2.47 9.00 .
+101.9 | Tultenango ar | 11.31 3.31 9.45 .
+101.9 | Tultenango lv | 11.36 3.45 . .
+120.5 | Agua Buena | - 4.34 . .
+139.2 | Maravatio ar | 12.57 5.20 . .
+139.2 | Maravatio lv | 1.17 5.30 . .
+177.7 | Acambaro ar | 2.40 7.00 . .
+177.7 | Acambaro lv | 3.00 . . 7.25
+231.8 | Morelia | 4.45 . . 9.25
+269.7 | Patzcuaro | 6.16 . . 11.05
+280.9 | Ajuno | 6.54 . . 12.06
+313.2 | Caltzontzin | 8.21 . . 1.41
+316.9 | Uruapan | 8.30 . . 1.50
+
+@table t13e T13 Mexico - Acambaro - Uruapan (September 1947); narrow gauge Mexico - Acambaro
+@cols 30 32 34 36
+@days daily daily daily daily
+@start 6.05a 8.55a 6.25a 12.40p
+@section A C
+0.0 | Uruapan | 6.05 . . 12.40
+3.7 | Caltzontzin | 6.14 . . 12.52
+36.0 | Ajuno | 7.52 . . 2.40
+47.2 | Patzcuaro | 8.40 . . 3.30
+85.1 | Morelia | 10.10 . . 5.10
+139.2 | Acambaro ar | 11.58 . . 7.20
+139.2 | Acambaro lv | 12.23 8.55 . .
+177.7 | Maravatio ar | 1.50 10.38 . .
+177.7 | Maravatio lv | 1.56 10.58 . .
+196.3 | Agua Buena | - 11.55 . .
+215.0 | Tultenango ar | 3.25 12.48 . .
+215.0 | Tultenango lv | 3.31 12.58 6.25 .
+233.6 | Flor de Maria | 4.10 1.43 7.08 .
+271.5 | Toluca ar | 5.30 3.15 8.35 .
+271.5 | Toluca lv | 5.40 3.30 8.45 .
+290.8 | Salazar | 6.35 4.37 9.54 .
+316.9 | Mexico | 7.55 6.10 11.25 .
+
+@table t13w_a T13a Tultenango - El Oro (September 1947); narrow gauge
+@cols 3-o
+@days daily
+@start 9.50p
+@section A C
+0.0 | Tultenango | 9.50
+6.2 | El Oro | 10.15
+
+@table t13e_a T13a Tultenango - El Oro (September 1947); narrow gauge
+@cols 4-o
+@days daily
+@start 5.55a
+@section A C
+0.0 | El Oro | 5.55
+6.2 | Tultenango | 6.10
+
+@table t13w_b T13b Maravatio - Angangueo (September 1947); narrow gauge
+@cols 42-m
+@days daily
+@start 2.00p
+@section A C
+0.0 | Maravatio | 2.00
+29.2 | La Junta (Angangueo) | 3.34
+31.7 | Angangueo | 3.48
+
+@table t13e_b T13b Maravatio - Angangueo (September 1947); narrow gauge
+@cols 41-n
+@days daily
+@start 8.42a
+@section A C
+0.0 | Angangueo | 8.42
+2.5 | La Junta (Angangueo) | 8.52
+31.7 | Maravatio | 10.25
+
+@table t13w_c T13c Angangueo - Zitacuaro (September 1947); narrow gauge
+@cols 42-n
+@days daily
+@start 3.48p
+@section A C
+0.0 | Angangueo | 3.48
+2.5 | La Junta (Angangueo) | 3.58
+29.2 | Zitacuaro | 5.10
+
+@table t13e_c T13c Angangueo - Zitacuaro (September 1947); narrow gauge
+@cols 41-m
+@days daily
+@start 7.05a
+@section A C
+0.0 | Zitacuaro | 7.05
+26.7 | La Junta (Angangueo) | 8.28
+29.2 | Angangueo | 8.42
+
+@table t13w_d T13d Uruapan - Apatzingan (September 1947)
+@cols 201-a
+@days Mon,Tue,Wed,Fri,Sat,Sun
+@start 3.30p
+@section A C
+0.0 | Uruapan | 3.30
+3.1 | Caltzontzin | 3.42
+14.3 | Ziracuaretiro | 4.20
+42.2 | Nuevo Urecho | 5.54
+64.0 | Cussi | 7.15
+81.4 | Apatzingan | 8.10
+
+@table t13e_d T13d Uruapan - Apatzingan (September 1947)
+@cols 202-a
+@days Mon,Tue,Wed,Fri,Sat,Sun
+@start 6.00a
+@section A C
+0.0 | Apatzingan | 6.00
+17.4 | Cussi | 7.00
+39.2 | Nuevo Urecho | 8.26
+67.1 | Ziracuaretiro | 10.30
+78.3 | Caltzontzin | 11.15
+81.4 | Uruapan | 11.24
+
+@table t14e T14 Veracruz - Alvarado, the Veracruz to Alvarado Railway (no date)
+@cols t14e_1x t14e_2x t14e_3x t14e_4x
+@days daily daily daily daily
+@start 6.55a 9.20a 1.00p 7.00p
+@section A C
+0.0 | Veracruz | 6.55 9.20 1.00 7.00
+44.0 | Alvarado | 8.45 12.00 2.45 8.45
+
+@table t14w T14 Veracruz - Alvarado, the Veracruz to Alvarado Railway (no date)
+@cols t14w_1x t14w_2x t14w_3x t14w_4x
+@days daily daily daily daily
+@start 6.00a 11.00a 2.05p 4.00p
+@section A C
+0.0 | Alvarado | 6.00 11.00 2.05 4.00
+44.0 | Veracruz | 7.45 12.45 4.40 5.45
+
+@table t15w T15 Mexico - Guadalajara - Manzanillo (March 1948)
+@cols 5 302 9 94 11 313 334 311
+@days daily daily daily Tue,Thu,Sat daily daily daily daily
+@start 7.00p 9.20a 7.05a 11.30p 7.50p 11.05a 4.35p 5.00a
+@section A C
+0.0 | Mexico | 7.00 . 7.05 . 7.50 . . .
+49.7 | Tula | 8.53 . 9.11 . 9.43 . . .
+118.7 | San Juan del Rio ar | 11.34 . 11.55 . 12.29 . . .
+118.7 | San Juan del Rio lv | 11.39 . 12.05 . 12.34 . . .
+152.9 | Queretaro ar | 12.45 . 1.13 . 1.43 . . .
+152.9 | Queretaro lv | 12.55 . 1.38 . 1.53 . . .
+164.0 | Mariscala | 1.13 . 2.02 . 2.11 . . .
+181.4 | Celaya | 1.54 . 2.52 . 3.02 . . .
+206.9 | Salamanca | 2.46 . 3.51 . 3.51 . . .
+219.3 | Irapuato ar | 3.10 . 4.15 . 4.15 . . .
+219.3 | Irapuato lv | 3.40 . 4.45 . 4.45 . . 5.00
+250.4 | Penjamo | 4.34 . 5.49 . 5.37 . . e6.15
+276.5 | La Piedad | 5.15 . 6.42 . 6.18 . . .
+297.6 | Yurecuaro ar | 5.50 . 7.23 . 6.53 . . .
+297.6 | Yurecuaro lv | 5.55 . 7.43 . 6.59 11.05 . .
+314.4 | La Barca | 6.22 . 8.22 . 7.28 11.54 . .
+331.2 | Ocotlan | 6.53 . 9.05 . 8.00 12.50 . .
+360.4 | La Capilla | 7.41 . 10.05 . 8.51 2.04 . .
+380.9 | Guadalajara | 8.30 9.20 10.55 11.30 9.40 2.55 4.35 .
+437.4 | Zacoalco | . 11.17 . - . . 7.00 .
+465.4 | Sayula | . 12.27 . - . . 8.24 .
+482.8 | Ciudad Guzman | . 1.35 . 3.37 . . 9.20 .
+500.2 | Tuxpan | . 2.14 . - . . . .
+543.1 | Colima | . 4.00 . 6.02 . . . .
+582.9 | Cuyutlan | . 5.55 . - . . . .
+602.1 | Manzanillo | . 6.35 . 8.40 . . . .
+
+@table t15e T15 Mexico - Guadalajara - Manzanillo (March 1948)
+@cols 301 6 93 10 12 333 312 314
+@days daily daily Wed,Fri,Sun daily daily daily daily daily
+@start 7.15a 6.25p 7.15p 6.30a 7.15p 6.50a 5.45p 9.00a
+@section A C
+0.0 | Manzanillo | 7.15 . 7.15 . . . . .
+19.3 | Cuyutlan | 7.50 . - . . . . .
+59.0 | Colima | 10.05 . 9.42 . . . . .
+101.9 | Tuxpan | 12.01 . - . . . . .
+119.3 | Ciudad Guzman | 1.10 . 1.03 . . 6.50 . .
+136.7 | Sayula | 1.55 . - . . 7.43 . .
+164.7 | Zacoalco | 2.56 . - . . 9.04 . .
+221.2 | Guadalajara | 5.05 6.25 5.00 6.30 7.15 11.50 . 9.00
+241.7 | La Capilla | . 7.04 . 7.19 7.54 . . -
+270.9 | Ocotlan | . 7.58 . 8.39 8.50 . . -
+287.7 | La Barca | . 8.24 . 9.17 9.19 . . -
+304.5 | Yurecuaro ar | . 8.51 . 9.48 9.46 . . e12.45
+304.5 | Yurecuaro lv | . 8.57 . 10.12 9.52 . . .
+325.6 | La Piedad | . 9.44 . 11.13 10.44 . . .
+351.7 | Penjamo | . 10.29 . 12.06 11.29 . 5.45 .
+382.8 | Irapuato ar | . 11.25 . 1.05 12.25 . 7.00 .
+382.8 | Irapuato lv | . 11.55 . 1.40 12.55 . . .
+395.2 | Salamanca | . 12.23 . 2.13 1.23 . . .
+420.7 | Celaya | . 1.17 . 3.25 2.22 . . .
+438.1 | Mariscala | . 1.53 . 4.08 2.56 . . .
+449.2 | Queretaro ar | . 2.15 . 4.29 3.15 . . .
+449.2 | Queretaro lv | . 2.23 . 4.39 3.25 . . .
+483.4 | San Juan del Rio ar | . - . 5.59 - . . .
+483.4 | San Juan del Rio lv | . - . 6.09 - . . .
+552.4 | Tula | . - . 9.06 - . . .
+602.1 | Mexico | . 8.25 . 11.05 9.30 . . .
+
+@table t16s T16 Penjamo - Ajuno (September 1938)
+@cols 311
+@days daily
+@start 6.40a
+@section A C
+0.0 | Penjamo | 6.40
+18.6 | Villachuato | 7.39
+35.4 | Panindicuaro | 8.37
+48.5 | Zacapu | 9.41
+84.5 | Ajuno | 11.45
+
+@table t16n T16 Penjamo - Ajuno (September 1938)
+@cols 312
+@days daily
+@start 12.30p
+@section A C
+0.0 | Ajuno | 12.30
+36.0 | Zacapu | 2.21
+49.1 | Panindicuaro | 3.15
+65.9 | Villachuato | 4.24
+84.5 | Penjamo | 5.15
+
+@table t17s T17 Yurecuaro - Los Reyes (March 1936)
+@cols 314
+@days daily
+@start 1.00p
+@section A C
+0.0 | Yurecuaro | 1.00
+26.1 | Zamora | 2.39
+73.9 | Tinguindin | 5.30
+85.8 | Los Reyes | 6.15
+
+@table t17n T17 Yurecuaro - Los Reyes (March 1936)
+@cols 313
+@days daily
+@start 4.15a
+@section A C
+0.0 | Los Reyes | 4.15
+11.8 | Tinguindin | 5.15
+59.6 | Zamora | 8.26
+85.8 | Yurecuaro | 9.45
+
+@table t18e T18 Ocotlan - Atotonilco (August 1946)
+@cols 315 317
+@days daily daily
+@start 11.10a 9.15p
+@section A C
+0.0 | Ocotlan | 11.10 9.15
+21.8 | Atotonilco | 12.20 10.20
+
+@table t18w T18 Ocotlan - Atotonilco (August 1946)
+@cols 316 318
+@days daily daily
+@start 5.35a 7.10p
+@section A C
+0.0 | Atotonilco | 5.35 7.10
+21.8 | Ocotlan | 6.40 8.20
+
+@table t19w T19 Guadalajara - Ameca (August 1946)
+@cols 305 307
+@days daily daily
+@start 3.20p 9.10a
+@section A C
+0.0 | Guadalajara | 3.20 9.10
+25.5 | Orendain | 4.26 10.29
+43.5 | La Vega | 5.10 11.36
+55.9 | Ameca | . 12.20
+
+@table t19e T19 Guadalajara - Ameca (August 1946)
+@cols 306 308
+@days daily daily
+@start 8.35a 1.00p
+@section A C
+0.0 | Ameca | . 1.00
+12.4 | La Vega | 8.35 1.50
+30.4 | Orendain | 9.23 3.00
+55.9 | Guadalajara | 10.35 4.40
+
+@table t20w T20 La Vega - San Marcos (August 1946)
+@cols 319
+@days daily
+@start 5.30p
+@section A C
+0.0 | La Vega | 5.30
+13.1 | San Marcos | 7.30
+
+@table t20e T20 La Vega - San Marcos (August 1946)
+@cols 320
+@days daily
+@start 6.45a
+@section A C
+0.0 | San Marcos | 6.45
+13.1 | La Vega | 8.25
+
+@table t21s T21 Mexico - Iguala - Balsas (April 1947)
+@cols 45
+@days daily
+@start 7.42a
+@section A C
+0.0 | Mexico | 7.42
+46.6 | Tres Cumbres | 10.30
+74.6 | Cuernavaca ar | 11.40
+74.6 | Cuernavaca lv | 12.05
+112.5 | Puente de Ixtla | 2.02
+147.9 | Iguala ar | 3.40
+147.9 | Iguala lv | 4.00
+182.1 | Balsas | 5.40
+
+@table t21n T21 Mexico - Iguala - Balsas (April 1947)
+@cols 46 46-u 48
+@days exSun Sun Sun
+@start 7.15a 7.15a 4.30p
+@section A C
+0.0 | Balsas | 7.15 7.15 .
+34.2 | Iguala ar | 8.50 8.50 .
+34.2 | Iguala lv | 9.15 9.15 .
+69.6 | Puente de Ixtla | 11.10 11.10 .
+107.5 | Cuernavaca ar | 1.10 1.10 .
+107.5 | Cuernavaca lv | 1.30 . 4.30
+135.5 | Tres Cumbres | 3.21 . 6.21
+182.1 | Mexico | 5.45 . 8.35
