@@ -27,6 +27,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   San Bartolo - Rio Verde; Calles - El Mante; Torreon - Matamoros - Gregorio Garcia - Tlahualilo; Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
 - [ ] Confirm: tables dated 1935 - 1944 used as printed; Table 37's narrow-gauge trains east of Oriental left out (Table 33 has the road by 1948); the number changes at Hipolito and Oriental (Claude's reading); the Short Line by San Agustin. Colours but the Mexican Railway's are Claude's.
 - [ ] Planner: Perry, N.Y. - Lexington, Va. comes out one minute later than the plain search finds (V556; harmless).
+- [ ] Offered: planner crossings Brownsville - Matamoros (5.3 km) and Eagle Pass - Piedras Negras (3.6 km), as at Suchiate (V557).
 - [ ] Offered: the Interoceanico and the Mexicano del Sur in colours of their own.
 - [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
 

@@ -5720,3 +5720,8 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Trains that change number in a column are joined: 9 - 94, 93 - 10, 301 - 6 and 313 - 334 at Guadalajara, 202 - 204 and 203 - 201 at Ixtepec, 33 - 3 and 4 - 34 at Tultenango, 46 - 48 at Cuernavaca on Sunday, 273 - 504 and 503 - 274 at Hipolito (Claude's reading).
 - Dashed, no trace on file: San Luis Potosi - San Felipe - Dolores Hidalgo - San Miguel Allende (the old main line), the Mexican Railway's four branches, Rio Verde, El Mante, Tlahualilo and Torreon - Matamoros - Gregorio Garcia, La Boquilla, the last mile to Guanajuato; and track rebuilt after 1948 south of Saltillo, near San Luis Potosi and near Jalapa.
 - El Paso Union Station moved 1.2 km west to the depot; the National's trains cross the river to it.
+
+## Version 557
+
+28 December 2026 (Brendan). In the planner one can cross the Suchiate between Suchiate, Chiapas (National Railways of Mexico) and Ayutla, Guatemala (I.R.C.A.), 1.6 km apart: CROSS in planner/router.js, 60 minutes allowed (Claude's estimate). Vancouver - San Salvador is about ten days by train.
+- Suchiate was tagged Guatemala by its position; now Chiapas. Jimulco (Coahuila), Tlancualpican and Beristain (Puebla) put right the same way (planner/states_by_hand.json).

@@ -131,7 +131,7 @@ function none() {
   const sea = !$('sea').checked; $('out').innerHTML = `<p class="msg"><b>No journey found within two weeks.</b> ${sea ? 'Steamships are turned off in the options; one may be needed here. ' : ''}The two places may not be joined by the lines on the map, or the only link may be a steamer that sailed on another date.</p>`; dirty(); }
 
 const placeName = s => esc(fullName(net.st[s])), START = j => j.legs[0].link ? j.legs[0].link.from : j.info[0].calls[0].s, END = j => { const c = j.info[j.info.length - 1].calls; return j.end ? j.end.to : c[c.length - 1].s; };
-function linkRow(k) { return `<div class="leg w"><div class="t"></div><div class="rail"></div><div class="body">${k.how === 'walk' ? 'Walk' : 'Cross town'} to ${placeName(k.to)}, ${(k.km * 0.6214).toFixed(1)} miles, allow ${Math.round(k.t / 60)} minutes</div></div>`; }
+function linkRow(k) { return `<div class="leg w"><div class="t"></div><div class="rail"></div><div class="body">${k.how === 'walk' ? 'Walk' : k.how === 'border' ? 'Cross the border' : 'Cross town'} to ${placeName(k.to)}, ${(k.km * 0.6214).toFixed(1)} miles, allow ${Math.round(k.t / 60)} minutes</div></div>`; }
 function mapLink(p, dep, s) {                                          // the train on the map at the moment it is boarded: the map's day runs from 3 a.m. Pacific
   const dd = Math.floor((dep - 3 * 3600) / DAY), k = dd - p.day, T = dep - dd * DAY, dated = p.trip.t.d0 !== undefined; if (k < -1 || (dated && (dd < 0 || dd > 6))) return '';
   const id = p.trip.t.id + (k < 0 ? '^' : '~'.repeat(k)), q = net.st[s], m = Math.floor(T / 60);

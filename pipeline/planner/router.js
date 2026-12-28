@@ -94,6 +94,7 @@ function zoneOf(lon, lat) {
 }
 
 // From one station to another across town: on foot up to a kilometre, by streetcar or taxi up to six in the same city. The times are estimates.
+const CROSS = [['NDM_SUCHIATE_CHP', 'IRCA_AYUTLA_GT', 60]];           // border crossings between two railways' stations, minutes with the formalities, an estimate (Brendan, 28 Dec 2026: over the Suchiate, Mexico - Guatemala)
 function links(net) {
   const { st } = net, C = 0.06, grid = new Map(), used = st.filter(s => s.calls && s.lon != null); net.foot = st.map(() => []);
   for (const s of used) { const k = Math.floor(s.lon / C) + ',' + Math.floor(s.lat / C); (grid.get(k) || grid.set(k, []).get(k)).push(s); }
@@ -103,6 +104,8 @@ function links(net) {
       if (km <= 0.5 || (same && km <= 1)) net.foot[s.i].push({ to: q.i, t: Math.ceil(5 + km * 1.25 / 0.075) * 60, km, how: 'walk' });
       else if (same && km <= 6) net.foot[s.i].push({ to: q.i, t: Math.ceil(12 + km * 1.3 / 0.25) * 60, km, how: 'town' });
     } }
+  for (const [a, b, min] of CROSS) { const s = used.find(x => x.gid === a), q = used.find(x => x.gid === b); if (!s || !q) continue; const km = KM(s, q);
+    for (const [x, y] of [[s, q], [q, s]]) if (!net.foot[x.i].some(f => f.to === y.i)) net.foot[x.i].push({ to: y.i, t: min * 60, km, how: 'border' }); }
 }
 
 // "Chicago" means its downtown terminals, not every station with Chicago in its name (Brendan, 27 Dec 2026). A terminal: a quarter of its trains start or end there. In a city that has one, a station is left out
