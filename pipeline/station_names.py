@@ -212,7 +212,9 @@ def apply(viz, gt):
         if g in OWNER_FIX: return OWNER_FIX[g]
         if not owners[g]: return None
         o = owners[g].most_common(1)[0][0]
-        lab = max((n, l) for (oo, l), n in labels[g].items() if oo == o)[1]
+        L_ = [(n, l) for (oo, l), n in labels[g].items() if oo == o]                   # the lines on the owner's track; a tenant's label (Canadian Pacific trains on CN track at Kingston and Oshawa) does not name the owner
+        if o == 'cn' and g.startswith('CN_'): L_ = [x for x in L_ if x[1] != 'Canadian Pacific'] or L_
+        lab = max(L_)[1]
         return ABBR_LABEL.get(lab) if o in ('cp', 'cn', 'crr', 'bm') and lab in ABBR_LABEL else ABBR_OWN.get(o, o.upper())
     # places with more than one station: same base name within 25 km, different ids (steam railways only; landings and the B.C. Electric keep their names)
     km = lambda a, b: math.hypot((a[0] - b[0]) * 111.3 * math.cos(math.radians(a[1])), (a[1] - b[1]) * 111.0)

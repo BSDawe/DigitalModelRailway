@@ -32,4 +32,8 @@ for (let n = 0; n < N; n++) {
       if (c[0].s !== here || c[0].dep < when) say('cannot board', w, i); for (const q of x.parts) if (!runs(q.trip.t, q.day)) say('does not run', w, q.trip.t.id, q.day); for (let m = 1; m < c.length; m++) if (c[m].arr < c[m - 1].dep) say('runs back', w);
       here = c[c.length - 1].s; when = x.arr; }); if ((j.end ? j.end.to : here) !== b.i) say('ends elsewhere', w); }
 }
+for (let n = 0; n < 40; n++) {                                           // how far one can get: the arrivals against the plain search's
+  const a = used[rnd(used.length)], b = used[rnd(used.length)], t = rnd(7) * DAY + rnd(288) * 300; if (a === b) continue; const e = t + 4 * DAY, p = plain(a.i, b.i, t, e), q = R.reach(net, [a.i], t, 4 * DAY).arr[b.i];
+  if (Math.min(p, e) !== Math.min(q, e)) say('how far differs', a.gid, b.gid, t, (q - p) / 60, 'min');
+}
 console.log(`planner: ${found} journeys found, ${none} pairs without one, ${bad} problems; ${Math.round(ms / N)} ms a search, ${worst} at most`); process.exit(bad ? 1 : 0);

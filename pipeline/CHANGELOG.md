@@ -5695,3 +5695,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - `oc` on each station (station_names.token): the owner as the station's panel names it. OWNER_FIX and OWNER_DESC decide where the track does not: a station is joint when a joint company or joint owners are known, never because it is called Union Station (Brendan, the same day). Most stations of that name keep one owner's colour.
 - Owners put right in the panels too, where the railway with most lines had stood for the owner: Grand Central Terminal and 125th Street (New York Central), Springfield and Worcester, Mass. (New York Central), Portland, Me. (Maine Central), North Western Terminal, Chicago (C.&N.W.), East Winona (Burlington), Louisville Union Station (L.&N., in grey until that railway is on the map); the New York & Long Branch's stations joint.
 - Joint, by Claude's knowledge of the terminal companies: Chicago Union Station, Cincinnati, Indianapolis, Columbus, Dayton, Peoria, Marion (Brendan), Englewood, Akron, Dallas, El Paso, Phoenix, Pueblo, Atlanta and Macon Terminal Stations, Meridian, Durham, Winston-Salem, Norfolk Terminal Station.
+
+## Version 554
+
+28 December 2026 (Brendan). How far can one get? Isochrones in the journey planner: with a start and no destination, the track is coloured by the earliest time it can be reached.
+- A slider sets the time, 1 hour to 1 week, in 25 even steps that grow with the time (half an hour at the left, a day at the right). The five shades stretch to the time chosen: breaks near 1/12, 1/6, 1/3 and 2/3 of it, at round times.
+- Ways in: leave "To" empty; "How far from here?" on a station in the planner; "How far can you get from here?" in a station's panel on the map, which carries the map's day and time.
+- Tapping a station gives the time to it, and the journey there; a button over the journeys goes back. The address keeps the question (`within=`, hours).
+- Waiting for the first train and at changes counts. The train that arrives first is followed, whichever line it is on.
+- `reach()` in planner/router.js: one scan from the start to everywhere. tools/check_planner.js compares it with the independent search on 40 pairs.
+- Also: Kingston (CN) and Oshawa (CN) said Canadian Pacific station in their panels; the key on the map showed a square for a railway station.

@@ -95,6 +95,12 @@ sub { margin-left: 1px; font: 500 max(11px, .56em)/1 var(--ui); vertical-align: 
   .when { grid-template-columns: 1fr 1fr; } .when select:first-child { grid-column: 1 / -1; }
   #zin, #zout { width: 44px; height: 44px; }
 }
+.reach h2 { margin: 6px 0 2px; font: 700 20px/1.25 var(--display); color: var(--ink); } .reach .when { display: block; color: var(--muted); margin: 0 0 16px; }
+.reach .span { display: flex; justify-content: space-between; align-items: baseline; } .reach .span output { font-weight: 700; font-size: 17px; }
+.reach input[type=range] { width: 100%; height: 32px; margin: 2px 0 0; accent-color: var(--ink); cursor: pointer; } .reach .ends2 { display: flex; justify-content: space-between; color: var(--muted); font-size: 12.5px; margin-bottom: 14px; }
+.reach ul { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 7px; } .reach li { display: flex; align-items: center; gap: 10px; } .reach li i { width: 34px; height: 6px; border-radius: 3px; flex: none; } .reach li.no i { height: 2px; }
+.more.back { margin: 0 0 12px; } .reach p { margin: 0 0 8px; } .reach .more { margin-top: 6px; } .pick .far { margin-top: 6px; } .pick small { display: block; color: var(--muted); margin: -4px 0 8px; font-weight: 400; }
+:root { --r1: #4a1206; --r2: #94290f; --r3: #d2571f; --r4: #ee9a5c; --r5: #e3bd92; } @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --r1: #fff0dc; --r2: #ffc48c; --r3: #f58c4a; --r4: #bd5727; --r5: #7f3d20; } } :root[data-theme="dark"] { --r1: #fff0dc; --r2: #ffc48c; --r3: #f58c4a; --r4: #bd5727; --r5: #7f3d20; }   /* how far: near to far */
 </style>
 <div class="app">
   <div class="side">
@@ -104,7 +110,7 @@ sub { margin-left: 1px; font: 500 max(11px, .56em)/1 var(--ui); vertical-align: 
       <form id="f" autocomplete="off">
         <div class="ends">
           <div class="end"><label for="from">From</label><input type="text" id="from" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="City, station or landing" spellcheck="false"><div class="found" hidden></div></div>
-          <div class="end"><label for="to">To</label><input type="text" id="to" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="City, station or landing" spellcheck="false"><div class="found" hidden></div></div>
+          <div class="end"><label for="to">To</label><input type="text" id="to" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Anywhere: how far can I get?" spellcheck="false"><div class="found" hidden></div></div>
           <button type="button" class="swap" id="swap" aria-label="Swap from and to">⇅</button>
         </div>
         <div class="when">

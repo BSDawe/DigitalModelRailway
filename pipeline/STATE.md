@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 553). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 28 December 2026 (Version 554). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -65,6 +65,7 @@ BOAT_COLOR and the projection; it stops the build if one of those is renamed.
 - The line weights on the planner's map stay as they are (Brendan likes them: even up close, a density map zoomed out). After adding a railway run `node tools/check_planner.js 100`: 0 problems.
 - `planner/router.js`: the search (no page code); `planner/page.js`: form, journeys, map; `planner/page.html`. Check: `node tools/check_planner.js 300` (every journey rideable, none later than an independent search finds).
 - Changes: 10 minutes at a station by default; between stations on foot (to 1 km) or across town in the same city (to 6 km), times estimated (links()). Pieces joined by `next` are one train.
+- How far (Brendan, 28 Dec 2026): a start without a destination colours the track by the earliest arrival (reach() in router.js; howFar(), bands(), drawReach() in page.js). The slider's stops grow with the time (SPANS) and the five shades always span the time chosen. Shades: --r1 to --r5 in page.html, light and dark. Cities named first: BIG in page.js.
 - States and provinces (Brendan, 24 Dec 2026): shown on every place in the planner, though not on the map. planner/states.py works them out from the station's position at assembly (data/states.<hash>.json, not fetched
   by the map), not from the tags in the names, some of which are wrong past a border. A station on the wrong bank of a river goes in planner/states_by_hand.json by gid.
 - Times: light and heavy type as in the Guide, with a small am / pm under the line after each; no 24-hour switch (Brendan, 24 Dec 2026). The map's boards keep the type alone.
@@ -490,6 +491,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 554: how far can one get: isochrones in the planner, with a slider (reach() in planner/router.js).
 - 553: stations as circles in the owner's colour, joint stations in the joint colour (station_names.token, `oc`).
 - 552: the Burlington's suburban trains Chicago - Aurora (116), from the folder of July 2, 1949 (tools/cbq_gen/suburban.py).
 - 551: the Black Hawk's whole journey (SPLIT_OFF, PUT_ON in real_ends.py).

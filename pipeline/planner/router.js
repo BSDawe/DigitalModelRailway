@@ -172,6 +172,28 @@ function earliest(net, from, to, t0, o) {
   return out;
 }
 
+/** how far one can get: the earliest arrival at every station within `span` seconds of t0 (arr, INF where there is none), and every hop that can be ridden in that time, at its earliest: [track line, chain at one end, chain at the other, leaving, arriving] */
+function reach(net, from, t0, span, opt = {}) {
+  const { ord, dm, wk, ci, cs, ca, ct, ck, dated, sea, foot, trips } = net, change = (opt.change ?? 10) * 60, w0 = Math.floor(t0 / WEEK), end = t0 + span, n = net.st.length;
+  const arr = new Float64Array(n).fill(INF), ready = new Float64Array(n).fill(INF), on = new Uint8Array(net.nI * SPAN);
+  if (!net.off) { net.off = new Int32Array(trips.length + 1); trips.forEach((a, i) => net.off[i + 1] = net.off[i] + a.stops.length); net.lines.forEach((L, i) => L.n = i); }
+  const h0 = new Float64Array(net.off[trips.length]), h1 = new Float64Array(h0.length).fill(INF);
+  for (const s of from) { arr[s] = ready[s] = t0; } for (const s of from) for (const f of foot[s]) if (t0 + f.t < arr[f.to]) arr[f.to] = ready[f.to] = t0 + f.t;
+  for (let w = w0; w * WEEK <= end; w++) {
+    const W = w * WEEK;
+    for (let i = w === w0 ? lower(dm, t0 - W) : 0; i < ord.length; i++) {
+      const dep = W + dm[i]; if (dep > end) break;
+      const j = ord[i], inst = ci[j], iw = w - wk[j]; if ((dated[inst] && iw !== 0) || (opt.noSea && sea[inst])) continue;
+      const q = inst * SPAN + iw - w0 + OFF; if (!on[q]) { if (ready[cs[j]] > dep) continue; on[q] = 1; }
+      const b = cs[j + 1], at = ca[j + 1] + iw * WEEK, h = net.off[ct[j]] + ck[j]; if (at < h1[h]) { h1[h] = at; h0[h] = dep; }
+      if (at < arr[b]) arr[b] = at; if (at + change < ready[b]) { ready[b] = at + change; for (const f of foot[b]) { if (at + f.t < arr[f.to]) arr[f.to] = at + f.t; if (at + f.t + change < ready[f.to]) ready[f.to] = at + f.t + change; } }
+    }
+  }
+  const best = new Map();                                             // one hop for each stretch of a line between two calls, the first to ride it
+  trips.forEach((a, i) => { for (let k = 0, h = net.off[i]; k + 1 < a.stops.length; k++, h++) { if (h1[h] === INF) continue; const x = a.stops[k].d, y = a.stops[k + 1].d, key = a.L.n * 1e10 + Math.round(Math.min(x, y) / 60) * 1e5 + Math.round(Math.max(x, y) / 60), o = best.get(key); if (!o || h1[h] < o[4]) best.set(key, [a.L, x, y, h0[h], h1[h]]); } });
+  return { t0, span, arr, hops: [...best.values()] };
+}
+
 /** the journey of at most K trains that leaves latest and still arrives by tEnd, not leaving before t0 */
 function latest(net, from, to, tEnd, t0, K, o) {
   const { ord, dm, wk, ci, cs, ca, dated, sea, foot } = net, S = scratch(net, o.K), { ik, ip, lab } = S, w1 = Math.floor(tEnd / WEEK), wLast = Math.floor(t0 / WEEK);
@@ -273,4 +295,4 @@ function legInfo(net, l) {
   }
   return { calls, parts, dep: calls[0].dep, arr: calls[calls.length - 1].arr };
 }
-if (typeof module !== 'undefined') module.exports = { buildNetwork, plan, planSteps, legInfo, zoneOf, DAY, WEEK, KM };
+if (typeof module !== 'undefined') module.exports = { buildNetwork, reach, plan, planSteps, legInfo, zoneOf, DAY, WEEK, KM };
