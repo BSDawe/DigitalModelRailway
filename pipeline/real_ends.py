@@ -7,7 +7,6 @@ import csv, io
 BEYOND = set()      # chains whose end is a railway not on the map yet: the end in REAL is kept
 # trip id -> (real origin or None, real destination or None); None = the end on the map is the real one
 REAL = {
-    'CBQ-47': ('Chicago', None), 'CBQ-48': (None, 'Chicago'),      # the Black Hawk, with the North Coast Limited between Chicago and St. Paul (V550)
     'SOU-23-050': (None, 'Jacksonville'), 'SOU-24-050': ('Jacksonville', None),      # with 7 and 8 between Jesup and Jacksonville, one train (V541)
     'CN-1': ('Montreal', None), 'CN-2': (None, 'Montreal'),
     'CN-3': ('Toronto', None), 'CN-4': (None, 'Toronto'),
@@ -148,6 +147,9 @@ CPF = {'Canadian Pacific', 'Dominion Atlantic', 'Quebec Central'}
 SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 'San Diego & Arizona Eastern', 'Northwestern Pacific', 'Inter-California', 'Cotton Belt', 'Nacozari Railroad'}
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
 CBQF = 'Burlington', 'Colorado & Southern', 'Fort Worth & Denver City', 'Great Northern', 'Northern Pacific', 'Rio Grande', 'Rock Island'
+# a part of a train that runs on: (the train, the part cut off it) and (the part put on, the train); the train keeps its own way, the part shows the whole journey
+SPLIT_OFF = (('CBQ-51', 'CBQ-47'),)      # the Black Hawk's cars, St. Paul - Minneapolis, off and on the train it makes with the North Coast Limited (columns 47-51 and 48-50, Burlington Table 2; Brendan, 27 Dec 2026)
+PUT_ON = (('CBQ-48', 'CBQ-50'),)
 JOINT = (CPF, *({CBQF[0], x} for x in CBQF[1:]), {'Colorado & Southern', 'Fort Worth & Denver City'}, {'New York Central', 'Southern'}, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
@@ -237,10 +239,14 @@ def _spread(viz, extra):
     'to' set earlier (REAL, or by a file) is kept only where the chain runs off the map at an International Boundary (Brendan, 11 Nov 2026: the
     old Prairie guesses, CP 4 'to Montreal' and CP 8 'to Toronto', had them the wrong way round once the pieces were joined)."""
     byid = {t['id']: (L, t) for L in viz.get('lines', []) for t in L.get('trips', [])}
+    for a, b in SPLIT_OFF:
+        if a in byid and b in byid: byid[b][1]['prev'] = a
+    for a, b in PUT_ON:
+        if a in byid and b in byid: byid[a][1]['next'] = b
     first = lambda L, t: L['stations'][t['stops'][0][0]]['name']
     last = lambda L, t: L['stations'][t['stops'][-1][0]]['name']
     done = set()
-    branch = lambda t: t.get('prev') in byid and byid[t['prev']][1].get('next') != t['id']      # a some-days piece off a train that runs on (42s Saturday)
+    branch = lambda t: t['id'] in {a for a, _ in PUT_ON} or t.get('prev') in byid and byid[t['prev']][1].get('next') != t['id']      # a some-days piece off a train that runs on (42s Saturday)
     for L, t in sorted(byid.values(), key=lambda Lt: branch(Lt[1])):
         if not (t.get('next') or t.get('prev')) or t['id'] in done: continue
         chain = [(L, t)]; seen = {t['id']}

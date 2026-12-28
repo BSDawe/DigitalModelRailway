@@ -5674,3 +5674,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Left out: Table 38 (out of service), 47, 59 and 68 (buses), 48 and 69 (freight trains), 85 (freight only); Table 73's Santa Fe trains and Table 84's Burlington-Rock Island trains are on the map already. The Chicago - Aurora suburban trains are not on the pages.
 - The Rock Island at Colorado Springs uses the Rio Grande's station (Brendan, 27 Dec 2026), 2.1 miles on from Roswell on the Rio Grande's track.
 - tools/check_planner.js: its plain search stops at 14 days; a longer journey is no longer reported.
+
+## Version 551
+
+28 December 2026 (Brendan noticed No. 47 running only St. Paul - Minneapolis). The Black Hawk, Nos. 47 and 48, shows its whole journey Chicago - Minneapolis: it is one train with the North Coast Limited (51 / 50) between Chicago and St. Paul (columns 47-51 and 48-50, Burlington Table 2), and its cars run on their own from there. SPLIT_OFF and PUT_ON in real_ends.py: a part taken off or put on a train that runs on; the same way can serve other sections.

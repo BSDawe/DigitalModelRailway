@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 27 December 2026 (Version 550). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 27 December 2026 (Version 551). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -489,6 +489,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 551: the Black Hawk's whole journey (SPLIT_OFF, PUT_ON in real_ends.py).
 - 550: the Burlington Lines (cbq_build, 91 lines, 284 trains) with the Colorado & Southern, the Fort Worth & Denver City and the Wichita Valley; the Rock Island at the D.&R.G.W. station, Colorado Springs.
 - 549: the Maryland & Pennsylvania's Baltimore terminal on Brendan's trace.
 - 548: in the planner a large city means its downtown terminals.
