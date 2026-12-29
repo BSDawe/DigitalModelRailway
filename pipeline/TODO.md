@@ -45,7 +45,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Station boards: name a train's destination by its city, not its station. Region loading of trips, only if start-up gets slow.
 - [ ] S.S. Evangeline leaving Hamilton, Bermuda: a proper departure course (now a figure 8).
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
-- [ ] Pembroke Junction: CN Nos. 1 / 2 straight through.
 
 ## Wanted from Brendan: the next railways
 - [ ] The Guide's railways after the B.&O. in order; the C.&N.W., R.F.&P., L.&N. and others are not on the map.
@@ -57,8 +56,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
-- [ ] Junctions with a curve probably missing: tools/junctions_v524.kml (sent 26 Dec 2026), 611 pins J007 - J653 in four folders by how sure it is: 1 trains go round the corner without a stop (164); 2 the printed miles leave no room for the
-  run in and back (91); 3 trains stop there and may have backed (205); 4 real or probably real (151). 24 done from his first return (V524). When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
+- [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the
+  run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558). To confirm: Jasper, Ala., where the I.C. called (put on his curve); J346 South Portage and J629 Brighton, read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
@@ -68,20 +67,19 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
-- [ ] Winton Place, Cincinnati: Brendan (27 December 2026): there are two B. & O. Winton Place stations, solved in his junction-file KML, not yet sent. Do not merge PRR_WINTON_PLACE_CINCINNATI_OH and NYC_WINTON_PLACE_OHIO; both are the B. & O.'s, the P.R.R. a tenant. Wait for the file. It may also have a version of the Rendcomb curve (in since Version 538).
 - [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] C.N.J.: how the Philadelphia - Scranton trains crossed at Bethlehem (330 m dashed).
 - [ ] Milwaukee Road Table 27a, Bridge Junction - Maple Avenue, Terre Haute. U.P. St. Joseph. N.P.: Pokegama - Anton, Wis. (5.8 mi, dashed).
-- [ ] Atlanta: East Point - Terminal Station. Dothan: C. of Ga. to the A.&St.A.B. station. Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
+- [ ] Atlanta: East Point - Terminal Station. Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
 - [ ] Central Vermont, St. Johns - St. Alexander. Rutland: Burlington station track. L.S.&I.: Marquette - West Yard. Newfoundland Railway into Port aux Basques.
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 
 ## Wanted from Brendan: stations (placed by Claude, by miles or trace ends)
 - [ ] Washington & Old Dominion (V547): check the stations placed by miles (Thrifton, Falls Church, West End, Dunn Loring, Vienna, Leesburg, Clarkes Gap ...) against the station table in Wikipedia's article, once a session can open it (blocked 27 Dec 2026).
 - [ ] Short lines of V545: the Maryland & Pennsylvania's York station (by the printed miles); the Live Oak, Perry & Gulf's Foley and its mile-long spur (dashed, Claude's) and Mayo (by miles).
-- [ ] Western Maryland: Hillen Station and the last 300 m into it, Hagerstown and Cumberland (its own stations, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
+- [ ] Western Maryland: Hillen Station and the last 300 m into it, Cumberland (its own station, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
   Cumberland or at Hagerstown? Monon: Mitchell, Roachdale and Linden, union stations?
-- [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Hagerstown (one station with the P.R.R.?), Kenova (one with the B.&O.?).
+- [ ] Norfolk & Western (placed by Claude): Norfolk Terminal Station, Durham and Winston-Salem (union stations?), Petersburg, Chillicothe, Kenova (one with the B.&O.?).
 - [ ] Santa Fe (placed by Claude): Kansas City, Kan. (Argentine), Hanover Junction, Wilson Junction, Lampasas (Radio Junction); stations shared with the U.P. at Barstow, Victorville, San Bernardino and Colton, with the S.P. at Mojave, Deming, Alpine, Rosenberg and Richmond, Tex.
 - [ ] Nickel Plate: its terminal at Spring and Front Streets, East St. Louis; Washington Avenue, St. Louis, placed where the levee line passes the Eads Bridge; Lima, Fort Wayne, Erie.
 - [ ] Virginian: Roanoke, its own station (Jefferson Street, approximate). Tennessee Central: Nashville and Harriman at the trace ends; Rockwood by the miles is 2.4 km along from the town.

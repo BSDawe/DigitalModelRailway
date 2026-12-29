@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 28 December 2026 (Version 557). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 28 December 2026 (Version 558). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -188,6 +188,7 @@ away: NYC Table 91 into North Adams). terminal_track must not import networkx, n
 track_tidy.py (V508, after track_fixes): puts lines on other points from a list, track_tidy.json (written by tools/track_tidy_gen.py from the review in tools/track_review/run.sh; by-hand entries in tools/track_tidy_extra.json); after a line is
 rebuilt an entry that no longer fits is left alone and named in the build log: take it out or redo it. join(), after parallel, closes junctions up. Rule for a run in and back (Brendan: "sometimes it's a real junction and sometimes it's not"): the
 printed miles decide; doubtful ones go on the junction list (tools/junction_list.py), not away.
+Brendan's returned junction files (traces/junctions/): tools/junction_traces.py --write turns them into track_tidy.json: plain curves by themselves ('relay'), the rest written out in the script and kept under 'returns' (V558): 'ends' (a line's end on other track, its station moved), 'place' (a station at his point), 'split' (trains that skip a spur on a line of their own), 'restop' (a line's station made a station of its own). Run it on a viz_data.json assembled with the 'jt' entries and 'returns' taken out of track_tidy.json.
 philadelphia.py (V507, called by track_fixes): the one lower-level track Zoo - 30th Street - Arsenal for every railway's trains, and which line draws each piece there (DRAW); a new line through Philadelphia goes in its key lists.
 
 Rules that keep this working:
@@ -495,6 +496,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 558: 28 junctions on Brendan's traces and 15 more settled from his second junction file; Syracuse on the 1947 alignment; Williamsport, Franklin, Hagerstown, Burlington, Guelph Junction and Winton Place stations.
 - 557: in the planner, the border crossing Suchiate - Ayutla (CROSS in planner/router.js): by rail from Canada to El Salvador.
 - 556: the railways of Mexico (ndm_build, 74 lines, 281 trains): the National Railways, the Mexican Railway, the Mexico North-Western and six small ones, each in its own colour; El Paso Union Station moved to the depot.
 - 555: the Loop 'L' stations count as Chicago in the planner.

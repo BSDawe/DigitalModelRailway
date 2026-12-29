@@ -5725,3 +5725,16 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 
 28 December 2026 (Brendan). In the planner one can cross the Suchiate between Suchiate, Chiapas (National Railways of Mexico) and Ayutla, Guatemala (I.R.C.A.), 1.6 km apart: CROSS in planner/router.js, 60 minutes allowed (Claude's estimate). Vancouver - San Salvador is about ten days by train.
 - Suchiate was tagged Guatemala by its position; now Chiapas. Jimulco (Coahuila), Tlancualpican and Beristain (Puebla) put right the same way (planner/states_by_hand.json).
+
+## Version 558
+
+28 December 2026 (Brendan). His second junction file (Version 524's list; traces/junctions/Junctions_to_trace_EDITS_Version_524.kmz, brendan_v524.geojson): 29 traces, notes and station points.
+- Curves on his traces: J020, J022, J033, J036, J040, J046, J060 (J066 with it), J072, J146 (grade-separated), J153, J175, J221, J252, J315, J316, J359, J374, J455, J568 (the Wabash's track, for the C. & O. and P.R.R. trains), J570, J574.
+- Syracuse: the main line on the 1947 alignment (from the U.S.G.S. quad), J012 on his trace; Oswego and Watertown trains come out on the main line and back in to the station.
+- Guelph Junction: Hamilton - Guelph trains come in by the east leg of the wye, run through the station and leave by the west leg (J269, J270, his through track). Philadelphia, N.Y.: J271, J282 and the station at his point.
+- Pembroke Junction: trains that do not serve Pembroke run straight through (J266), on a line of their own (oncn075bx); Pembroke's mixed trains still go up the spur.
+- Williamsport, Pa.: the P.R.R. through its downtown station north of the river, no longer over the freight line south of it. Franklin, Ohio: the station on the main line, no spur to the town. Hagerstown: the W.M. and the P.R.R. / N. & W. stations at his points. Burlington, Ont.: trains stay on the main line. Foster, Que.: straight through the station.
+- Winton Place, Cincinnati: one station for the B. & O., N.Y.C., P.R.R. and N. & W.; the B. & O.'s other one on its Dayton line, whose trains (Louisville - Cincinnati - Detroit) now run down that line and into the Union Terminal by Brighton.
+- Dothan, Ala.: the Central of Georgia by his curve and the A. & St. A. B. up to the station, no longer across country.
+- Meadow Bridge, W. Va. (J575): real switchbacks, left. J346 and J629: he took the sketch out and drew nothing: taken as no curve.
+- Jasper, Ala.: the I.C.'s station moved on to his curve (Claude's point).

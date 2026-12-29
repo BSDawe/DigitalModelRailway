@@ -43,6 +43,75 @@ def relay(L, a, b, pts, ha=None, hb=None, tol=30.0, station=None, own=None, est=
     if own: L['segments'] = [dict(owner=own, a=round(ca, 1), b=round(c, 1), **({'est': 1} if est else {}))] + L.get('segments', [])
     return True
 
+def ends(L, e):
+    """a line's end put on other track: from the point 'at' on its route the points 'pts', out to the new end (the station 'st')"""
+    d, c = near(L['route'], e['at'], e['h']); start = e['side'] == 'start'
+    if d > 34: return False
+    if not start:                                                        # turned round, done as a start, turned back
+        z = L['route'][-1][2]; flip(L, z); ok = ends(L, dict(e, side='start', h=z - e['h'])); flip(L, L['route'][-1][2]); return ok
+    P = [list(e['at'])] + e['pts']; ln = sum(D(a, b) for a, b in zip(P, P[1:])); q = []; s = ln
+    for a, b in zip(P, P[1:] + [None]):
+        q.append([round(a[0], 6), round(a[1], 6), round(s, 1)])
+        if b: s -= D(a, b)
+    q[-1][2] = 0.0; d = ln - c; R = L['route']; new = [p for i, p in enumerate(q[::-1]) if i == 0 or p[2] - q[::-1][i - 1][2] > .4]
+    L['route'] = new + [[p[0], p[1], round(p[2] + d, 1)] + list(p[3:]) for p in R if p[2] > c + 1]
+    f = lambda x: x + d if x >= c else (x / c * ln if c > 0 else 0.0)
+    for i, s in enumerate(L['stations']):
+        if s['gid'] == e['st'][0] and s['chain'] < c + 60: s['lon'], s['lat'] = e['st'][1]; s['chain'] = 0.0
+        else: s['chain'] = round(f(s['chain']), 1)
+    for s in L.get('segments', []): s['a'], s['b'] = round(f(s['a']), 1), round(f(s['b']), 1)
+    if e.get('own') and ln > 1: L['segments'] = [dict(owner=e['own'], a=0.0, b=round(ln, 1))] + L.get('segments', [])
+    return True
+
+def flip(L, z):
+    L['route'] = [[p[0], p[1], round(z - p[2], 1)] + list(p[3:]) for p in L['route'][::-1]]
+    for s in L['stations']: s['chain'] = round(z - s['chain'], 1)
+    for s in L.get('segments', []): s['a'], s['b'] = round(z - s['b'], 1), round(z - s['a'], 1)
+
+def place(viz, gid, pos, tol):
+    """a station at the point given, on every line that passes within tol metres"""
+    n = 0
+    for L in viz['lines']:
+        for s in L['stations']:
+            if s['gid'] != gid or L.get('water'): continue
+            e, c = near(L['route'], pos, s['chain'], 2500.0)
+            if e <= tol: s['chain'] = round(c, 1); n += 1
+            s['lon'], s['lat'] = pos
+    return n
+
+def split(viz, e):
+    """the trains that do not call at a station up a spur, on a line of their own that keeps to the main line"""
+    import copy
+    L = next((l for l in viz['lines'] if l['key'] == e['key']), None)
+    if not L: return False
+    I = [i for i, s in enumerate(L['stations']) if s['gid'] == e['not']]; own = L.get('owner') or L['key']
+    go = [t for t in L['trips'] if not any(x[0] in I for x in t['stops'])]; N = copy.deepcopy({k: v for k, v in L.items() if k != 'trips'}); N['key'] = e['new']; N['trips'] = go
+    L['trips'] = [t for t in L['trips'] if t not in go]; keep = {}; S = []; seen = {}
+    for i, s in enumerate(N['stations']):
+        if i in I: continue
+        if s['gid'] == e['once'] and s['gid'] in seen: keep[i] = seen[s['gid']]; continue
+        keep[i] = seen[s['gid']] = len(S); S.append(s)
+    N['stations'] = S
+    for t in go:
+        for x in t['stops']: x[0] = keep[x[0]]
+    N['owner'] = 'none'; N['segments'] = []; ok = relay(N, e['a'], e['b'], e['pts'], e['ha'], e['hb'], own=own); viz['lines'].insert(viz['lines'].index(L) + 1, N); return ok
+
+def restop(viz, gt, e):
+    """a line's station that is another station than the one it was taken for: a new id, on the page and in the feed"""
+    import csv, io
+    L = next(l for l in viz['lines'] if l['key'] == e['key']); n = 0
+    for s in L['stations']:
+        if s['gid'] == e['old']: s.update(gid=e['gid'], name=e['name'], lon=e['p'][0], lat=e['p'][1]); s.pop('zname', None); s['chain'] = round(near(L['route'], e['p'], s['chain'])[1], 1); n += 1
+    if gt and n:
+        R = lambda f: list(csv.reader(io.StringIO(''.join(gt[f]))))
+        def W(f, rows): o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(rows); gt[f] = o.getvalue().splitlines(keepends=True)
+        s = R('stops.txt'); h = s[0]; r = dict(zip(h, next(x for x in s[1:] if x[h.index('stop_id')] == e['old']))); r.update(stop_id=e['gid'], stop_name=e['name'], stop_lon=str(e['p'][0]), stop_lat=str(e['p'][1])); W('stops.txt', s + [[r[k] for k in h]])
+        ids = {t['id'] for t in L['trips']}; s = R('stop_times.txt'); a, b = s[0].index('trip_id'), s[0].index('stop_id')
+        for x in s[1:]:
+            if x[a] in ids and x[b] == e['old']: x[b] = e['gid']
+        W('stop_times.txt', s)
+    return n
+
 def restation(viz, gid, old, new, but):
     """the station moved for the other lines that call there too, where they pass its new place; a line that ended at the old place now ends at the new"""
     n = 0
@@ -73,7 +142,7 @@ def walk(R, step=20.0):
         n = max(1, int((b[2] - a[2]) / step))
         for j in range(n): t = j / n; yield a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1]), a[2] + t * (b[2] - a[2])
 
-def apply(viz):
+def apply(viz, gt=None):
     p = os.path.join(HERE, 'track_tidy.json')
     if not os.path.exists(p): return 'no list'
     T = json.load(open(p)); K = {L['key']: L for L in viz['lines']}; n = m = 0; miss = []; spots = []
@@ -84,6 +153,22 @@ def apply(viz):
         ok = relay(L, e['a'], e['b'], e['pts'], e['ha'], e['hb'], station=e.get('st'), own=e.get('own'), est=e.get('est'), clear=e.get('clear')); n += ok; spots.append(e['a'])
         if ok and old: restation(viz, e['st'][0], old, e['st'][1], e['key']); spots.append(old)
         if not ok: miss.append(f"{e['key']} {e['at']}")
+    J = T.get('returns', {})                                                     # Brendan's answers to the junction file (V558; tools/junction_traces.py)
+    for e in J.get('split', []):
+        if not split(viz, e): miss.append('split ' + e['key'])
+        spots += [e['a'], e['b']]
+    for e in J.get('ends', []):
+        if e['key'] not in K or not ends(K[e['key']], e): miss.append('end ' + e['key'])
+        spots += [e['at'], *e.get('was', []), *e['pts'][::4]]
+    for e in J.get('restop', []): restop(viz, gt, e)
+    for g, p, tol in J.get('place', []):
+        if not place(viz, g, p, tol): miss.append('station ' + g)
+    if gt and J:
+        import csv, io
+        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', [])}
+        for x in s[1:]:
+            if x[h.index('stop_id')] in P: x[h.index('stop_lon')], x[h.index('stop_lat')] = map(str, P[x[h.index('stop_id')]])
+        o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(s); gt['stops.txt'] = o.getvalue().splitlines(keepends=True)
     for e in T['corridor']:
         P = e['pts']; ln = sum(D(a, b) for a, b in zip(P, P[1:])); first = True
         for L in sorted(viz['lines'], key=lambda L: L['key'] != e['by']):
