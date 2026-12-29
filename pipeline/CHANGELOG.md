@@ -5787,3 +5787,8 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Memphis: the Louisville & Nashville by his connection to the Illinois Central (drawn in its colour; the Illinois Central's own file calls the piece trackage rights on the L. & N.), his second one to the Nashville, Chattanooga & St. Louis, along that past Union Station, and backing in. Bowling Green - Memphis is now 266.0 miles, as printed. No dashed line left there.
 - Atlanta: the curve from the Peachtree line toward Terminal Station; the Southern's trains ran past the junction and back.
 - Page 543: South Wind from Chicago July 7 and 10, from Miami July 5 and 8; Dixie Flagler from Chicago July 5, 8 and 11, from Miami July 6 and 9. The days on the map were already these.
+
+## Version 564
+
+29 December 2026.
+- Memphis: in Version 563 the Louisville & Nashville's trains still turned straight into Union Station; now they run past it and back in, as Brendan has it (track_fixes.REROUTE).
