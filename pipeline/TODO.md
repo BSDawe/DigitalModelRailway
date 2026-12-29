@@ -24,8 +24,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## V562 (Louisville & Nashville; Frankfort & Cincinnati; Oneida & Western)
 
-- [ ] Guide page 543: the dates of the South Wind and the Dixie Flagler (every third day). South Wind now by the Pennsylvania's pages; the Dixie Flagler on the days those leave over (Claude).
-- [ ] Trace wanted: Memphis, from the L. & N. at Aulon to Union Station (dashed; by Aulon the miles come to the printed 14 from Bartlett, by the river front one short). Short dashed pieces: Attalla, Louisville Water Street - Central Station (C. & O.), 14th Street (B. & O.).
+- [ ] Traces wanted, short dashed pieces: Attalla, Louisville Water Street - Central Station (C. & O.), 14th Street (B. & O.).
 - [ ] The Crescent and the Piedmont Limited, Atlanta - Montgomery by the West Point Route: not on the map, so the two halves are not joined.
 - [ ] Station points to check (Claude's): Birmingham, Knoxville, Evansville, Owensboro, Baxter Avenue (7.0 miles printed from St. Matthews, 3.9 by the track). One station with the Southern or not: Calera, Gadsden, Anniston, Murphy. Georgetown, Ky.: the Southern's station put where the Frankfort & Cincinnati crosses it ("C. S. Depot").
 

@@ -24,6 +24,6 @@ if __name__ == '__main__':
     F += cut('St. Louis Union Station - East St. Louis', 'bo_001', (-90.20796, 38.629009), (-90.164282, 38.627801)) + link('East St. Louis', (-90.164282, 38.627801), S[2175][0], est=False)
     F += pinners()
     # Charlotte: Brendan's trace Griffith - Charlotte (griffith_charlotte_brendan.geojson, not used) is the Berryhill cutoff of 1950 (Wikipedia, R-Line); 28.6 miles to Rock Hill by it, 25.0 printed, 24.8 by the old line to the middle of town
-    F += link('Charlotte, Columbia line', S[589][-1], (-80.82511, 35.23935), est=False) + brendan('birmingham_terminal') + link('Meridian', S[36][-1], S[31][-1], est=False) + link('Mobile Union Depot', S[548][0], (-88.0425, 30.6955), (-88.0390, 30.6895))
+    F += link('Charlotte, Columbia line', S[589][-1], (-80.82511, 35.23935), est=False) + brendan('birmingham_terminal') + brendan('atlanta_junction_brendan') + link('Meridian', S[36][-1], S[31][-1], est=False) + link('Mobile Union Depot', S[548][0], (-88.0425, 30.6955), (-88.0390, 30.6895))
     F += link('Cochran - Hawkinsville', (-83.35752, 32.38567), (-83.4720, 32.2830)) + link('Jellico - Holton', S[2194][-1], S[2202][0]) + link('Elberton', S[2272][0], (-82.8670, 34.1110))
     json.dump(dict(type='FeatureCollection', source='cut from lines on the map; links', features=F), open(os.path.join(H, 'traces', 'sou', 'sou_links.geojson'), 'w')); print(len(F), 'pieces')

@@ -5780,3 +5780,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Louisville: the Kentucky & Indiana Terminal from Mississippi Rails, in place of straight dashed lines, for the Monon, the Southern and the B. & O.; joint colour. The C. & O. between Lexington and Louisville on the L. & N.'s own track, in its colour. Crescent Hill moved to its place.
 - Frankfort & Cincinnati (Frankfort - Georgetown - Paris, four motor cars) and Oneida & Western (Oneida - Jamestown, two motor cars, two mixed trains), page 555. Bronze and brick, Claude's picks.
 - Georgetown, Ky.: the Southern's station moved to where the Frankfort & Cincinnati crosses it.
+
+## Version 563
+
+29 December 2026 (Brendan's traces and Guide page 543).
+- Memphis: the Louisville & Nashville by his connection to the Illinois Central (drawn in its colour; the Illinois Central's own file calls the piece trackage rights on the L. & N.), his second one to the Nashville, Chattanooga & St. Louis, along that past Union Station, and backing in. Bowling Green - Memphis is now 266.0 miles, as printed. No dashed line left there.
+- Atlanta: the curve from the Peachtree line toward Terminal Station; the Southern's trains ran past the junction and back.
+- Page 543: South Wind from Chicago July 7 and 10, from Miami July 5 and 8; Dixie Flagler from Chicago July 5, 8 and 11, from Miami July 6 and 9. The days on the map were already these.

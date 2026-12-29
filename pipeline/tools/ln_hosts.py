@@ -14,12 +14,19 @@ def cut(name, key, a, b):
         x = min(c, key=lambda q: N.D(q, p))
         if N.D(x, p) > 3: F += link(name + ', tie', x, p, est=N.D(x, p) > 400)
     return F
+def memphis():
+    """Memphis (Brendan, 29 Dec 2026): his connection from the L. & N. to the Illinois Central, down it by trackage rights, his second connection to the Nashville, Chattanooga & St. Louis, along that past the station, and back into Union Station by the lead all its railways used"""
+    a, b, nc = (f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'ln', 'memphis_brendan.geojson')))['features'])
+    ic = next(f for f in json.load(open(os.path.join(H, 'traces', 'ic', 'ic.geojson')))['features'] if 'Leewood to Aulon' in f['properties']['name'])['geometry']['coordinates'][::-1]      # north to south
+    ic = N.put(N.put(ic, a[-1]), b[0]); i, j = N.near(ic, a[-1]), N.near(ic, b[0]); nc = N.put(nc, b[-1]); k = N.near(nc, b[-1])
+    return (link('Memphis, L. & N. - Illinois Central', min(S[1820], key=lambda q: N.D(q, a[0])), *a, ic[i], est=False) + link('Memphis, Illinois Central, Leewood - Aulon', *ic[i:j + 1], est=False, own='ic') + link('Memphis, Illinois Central - N. C. & St. L.', ic[j], *b, nc[k], est=False)
+            + link('Memphis, Nashville, Chattanooga & St. Louis', *nc[:k + 1], est=False) + cut('Memphis Union Station', 'sswt001m', (-90.055597, 35.132453), tuple(nc[0])))
 if __name__ == '__main__':
     F = cut('Cincinnati Union Terminal - Covington, Chesapeake & Ohio', 'co_002', (-84.53851, 39.1096), S[780][-1])
     F += link('Lexington, through tracks (Brendan, 29 Dec 2026)', S[828][-1], *LX, S[827][0], est=False)
     F += link('South Louisville, line to Lagrange', S[779][0], min(S[1369], key=lambda q: N.D(q, S[779][0])), est=False)
     F += cut('St. Louis Union Station - East St. Louis', 'cbq_007', (-90.20796, 38.629009), (-90.164282, 38.627801))
-    F += link('Memphis, Aulon - the Southern', min(S[1820], key=lambda q: N.D(q, (-89.9841, 35.1618))), (-89.9855, 35.1470), (-89.9848, 35.1158)) + cut('Memphis Union Station', 'sou_005', (-89.9848, 35.1158), (-90.0556, 35.13245))
+    F += memphis()
     F += cut('Decatur, the Tennessee River bridge of the Southern', 'sou_005', S[1442][0], S[1662][-1])
     F += link('Attalla, west', S[1014][-1], (-86.0965, 34.0245), (-86.086912, 34.021414)) + cut('Attalla - Gadsden, Southern', 'sou_020', (-86.086912, 34.021414), (-86.006749, 34.017893)) + link('Gadsden', (-86.006749, 34.017893), S[1586][-1], est=False)
     F += link('Boyles', S[1007][-1], min(S[1662], key=lambda q: N.D(q, S[1007][-1])), est=False) + link('Boyles, line to Anniston', S[1014][0], min(S[1662], key=lambda q: N.D(q, S[1014][0])), est=False)

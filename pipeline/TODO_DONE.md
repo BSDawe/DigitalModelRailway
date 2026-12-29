@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V563, 29 Dec 2026
+- [x] Guide page 543 (South Wind, Dixie Flagler dates); the L. & N. into Memphis Union Station; the Southern's junction at Atlanta.
+
 ## V562, 29 Dec 2026
 - [x] Traces: the L. & N. Anchorage - Louisville and Lexington (used by the C. & O.); the Kentucky & Indiana Terminal, New Albany - Louisville (Monon, Southern, B. & O.).
 - [x] The Louisville & Nashville. At Covington, Ky., it is a tenant of the C. & O.'s station (Brendan, 27 Dec 2026).

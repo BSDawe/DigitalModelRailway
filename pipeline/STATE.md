@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 December 2026 (Version 562). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 December 2026 (Version 563). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -500,6 +500,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 563: the L. & N. into Memphis Union Station and the Southern's curve at Atlanta on Brendan's traces; the South Wind's and the Dixie Flagler's days confirmed by Guide page 543.
 - 562: the Louisville & Nashville (ln_build, 36 lines, 128 trains), the Frankfort & Cincinnati and the Oneida & Western; the Kentucky & Indiana bridge at Louisville on a real trace for the Monon, the Southern and the B. & O.; the C. & O. on the L. & N.'s track Lexington - Louisville.
 - 561: the Richmond, Fredericksburg & Potomac with the Coast Line's and Seaboard's trains Washington - Richmond (rfp_build), joined to New York; the Old Bay Line and the S.S. Florida; Washington - Alexandria on a real trace; the C. & W. I. ends at Dolton.
 - 560: the C. & W. I.'s Dolton Branch on Brendan's trace; the National of Mexico's old main line, Rio Verde, Guanajuato and Torreon - Gregorio Garcia on his OpenStreetMap exports; San Luis Potosi station on its stub; Table 37 through to Veracruz; the I.C. at the Southern's Jasper station.
