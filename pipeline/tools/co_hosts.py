@@ -1,6 +1,6 @@
 """traces/co/co_links.geojson: the stretches where the Chesapeake & Ohio and the Pere Marquette ran over other railways and union terminals, cut from the routes already on the map (each piece in its owner's colour), and links (est, dashed) where a trace is
 missing. The Southern Railway Alexandria - Orange, the Pere Marquette New Buffalo - Porter (Indiana, not in its KMZ) and the L.&N. Anchorage - Louisville are Natural Earth's railways (public domain, some 100s of metres out), kept in traces/co/ne_lines.json.
-Run after co_import.py: python3 tools/co_hosts.py"""
+Run after co_import.py: python3 tools/co_hosts.py, then tools/rfp_import.py (Washington - Alexandria on the R.F.&P. trace, V561)"""
 import json, os, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(H, 'tools'))
 import nw_hosts as N

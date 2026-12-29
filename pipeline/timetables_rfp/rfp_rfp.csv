@@ -1,0 +1,28 @@
+# Richmond, Fredericksburg & Potomac: Washington - Richmond, Official Guide, May 1948, pages 596 - 597, table of April 25, 1948. Written by tools/rfp_gen.py from richmond_1948.txt. Eastern Standard Time.
+#train col=No23 num=23 dir=down days="daily" kind=passenger name="" note="Richmond, Fredericksburg & Potomac No. 23, daily (Official Guide, May 1948)."
+#train col=No29 num=29 dir=down days="ex Sun" kind=passenger name="" note="Richmond, Fredericksburg & Potomac No. 29, daily except Sunday (Official Guide, May 1948)."
+#train col=No10 num=10 dir=up days="daily" kind=passenger name="" note="Richmond, Fredericksburg & Potomac No. 10, daily (Official Guide, May 1948)."
+#train col=No14 num=14 dir=up days="daily" kind=passenger name="" note="Richmond, Fredericksburg & Potomac No. 14, daily (Official Guide, May 1948)."
+#train col=No16 num=16 dir=up days="daily" kind=passenger name="" note="Richmond, Fredericksburg & Potomac No. 16, daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,No23,No29,No10,No14,No16
+0,"Washington (Union Station), D. C.",1,DC,E,lv 7.45a,lv 4.40p,ar 7.00a,ar 2.35p,ar 7.35p
+6.9,"Potomac Yard, Va.",0,VA,E,f~8.00a,f~4.55p,f~6.42a,,
+8.2,"Alexandria, Va.",1,VA,E,8.05a,5.00p,6.36a,2.15p,7.13p
+17.8,"Accotink, Va.",0,VA,E,8.24a,5.18p,6.13a,f2.02p,
+21.1,"Lorton, Va.",0,VA,E,8.31a,5.23p,6.04a,,
+24.1,"Occoquan, Va.",0,VA,E,8.38a,5.28p,5.57a,,
+31.1,"Cherry Hill, Va.",0,VA,E,f8.48a,5.37p,5.44a,,
+34.7,"Quantico, Va.",1,VA,E,8.55a,5.42p,5.38a,1.45p,6.40p
+39.1,"Wide Water, Va.",0,VA,E,f9.02a,5.50p,f5.30a,,
+45.4,"Brooke, Va.",0,VA,E,f9.13a,6.02p,f5.18a,,
+54.1,"Fredericksburg, Va.",1,VA,E,9.30a,6.17p,5.04a,1.24p,6.19p
+62.0,"Summit, Va.",0,VA,E,f9.43a,f6.31p,,,
+66.6,"Guinea, Va.",0,VA,E,9.49a,6.37p,,,
+69.0,"Woodford, Va.",0,VA,E,f9.53a,f~6.43p,,,
+75.7,"Milford, Va.",0,VA,E,10.04a,7.00p,,,
+80.5,"Penola, Va.",0,VA,E,10.11a,7.08p,,,
+86.4,"Rutherglen, Va.",0,VA,E,f10.20a,7.18p,,,
+91.7,"Doswell, Va.",1,VA,E,f10.28a,7.25p,,f12.45p,
+98.7,"Ashland, Va.",0,VA,E,10.40a,7.35p,,12.38p,5.33p
+105.3,"Glen Allen, Va.",0,VA,E,,7.46p,,,
+113.5,"Richmond (Broad Street Station), Va.",1,VA,E,ar 11.05a,ar 8.05p,lv 3.30a,lv 12.20p,lv 5.15p

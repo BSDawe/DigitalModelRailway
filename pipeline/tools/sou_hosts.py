@@ -1,4 +1,4 @@
-"""traces/sou/sou_links.geojson: the stretches where the Southern ran over other railways and into union terminals, cut from the routes already on the map (each piece in its owner's colour), and links (est, dashed) where a trace is missing. Run after sou_import.py: python3 tools/sou_hosts.py"""
+"""traces/sou/sou_links.geojson: the stretches where the Southern ran over other railways and into union terminals, cut from the routes already on the map (each piece in its owner's colour), and links (est, dashed) where a trace is missing. Run after sou_import.py: python3 tools/sou_hosts.py, then tools/rfp_import.py (Washington - Alexandria on the R.F.&P. trace, V561)"""
 import json, math, os, sys
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(H, 'tools'))
 import nw_hosts as N

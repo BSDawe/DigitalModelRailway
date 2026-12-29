@@ -39,6 +39,7 @@ STRETCHES = [
     ('nh_t012o', 'NH_NORWALK_AND_SOUTH_NORWALK_CONN', 'NH_DANBURY_CONN'),      # the New Haven's Danbury and New Canaan branches (Claude, 21 Dec 2026)
     ('nh_t014o', 'NH_STAMFORD_CONN', 'NH_NEW_CANAAN_CONN'),
     ('oncn051v', 'CN_NEW_YORK_PENNSYLVANIA_N_Y', 'CN_WASHINGTON_UNION_D_C'),
+    ('rfp', 'CN_WASHINGTON_UNION_D_C', (-77.047882, 38.822955)),                 # the Pennsylvania's wires on to Potomac Yard (Brendan, 23 Dec 2026; V561)
     ('dlw_t001wm', None, 'DLW_DOVER_N_J'),                            # D.L.&W. suburban electrification: Hoboken - Dover by Morristown (Brendan, 22 Dec 2026), Montclair and Gladstone
     ('dlw_t004w', None, None), ('dlw_t017w', None, None),
     ('oncn090s', 'CN_SARNIA', 'CN_PORT_HURON_TUNNEL_MICH'),

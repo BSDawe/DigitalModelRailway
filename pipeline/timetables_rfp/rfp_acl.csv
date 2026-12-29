@@ -1,0 +1,25 @@
+# Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac: Washington - Richmond, Official Guide, May 1948, pages 596 - 597, table of April 25, 1948. Written by tools/rfp_gen.py from richmond_1948.txt. Eastern Standard Time.
+#train col=No75 num=75 dir=down days="daily" kind=passenger name="Havana Special" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 75, daily (Official Guide, May 1948)."
+#train col=No89 num=89 dir=down days="daily" kind=passenger name="" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 89, daily (Official Guide, May 1948)."
+#train col=No375 num=375 dir=down days="daily" kind=passenger name="Everglades" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 375, daily (Official Guide, May 1948)."
+#train col=No91 num=91 dir=down days="daily" kind=passenger name="Champion - West Coast" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 91, daily (Official Guide, May 1948)."
+#train col=No1 num=1 dir=down days="daily" kind=passenger name="Champion - East Coast" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 1, daily (Official Guide, May 1948)."
+#train col=No7 num=7 dir=down days="daily" kind=passenger name="Miamian" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 7, daily (Official Guide, May 1948)."
+#train col=No77 num=77 dir=down days="daily" kind=passenger name="Palmetto" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 77, daily (Official Guide, May 1948)."
+#train col=No2 num=2 dir=up days="daily" kind=passenger name="Champion - East Coast" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 2, daily (Official Guide, May 1948)."
+#train col=No78 num=78 dir=up days="daily" kind=passenger name="Palmetto" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 78, daily (Official Guide, May 1948)."
+#train col=No92 num=92 dir=up days="daily" kind=passenger name="Champion - West Coast" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 92, daily (Official Guide, May 1948)."
+#train col=No8 num=8 dir=up days="daily" kind=passenger name="Miamian" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 8, daily (Official Guide, May 1948)."
+#train col=No376 num=376 dir=up days="daily" kind=passenger name="Everglades" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 376, daily (Official Guide, May 1948)."
+#train col=No80 num=80 dir=up days="daily" kind=passenger name="" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 80, daily (Official Guide, May 1948)."
+#train col=No76 num=76 dir=up days="daily" kind=passenger name="Havana Special" note="Atlantic Coast Line, over the Richmond, Fredericksburg & Potomac No. 76, daily (Official Guide, May 1948)."
+mile,station,principal,prov,tz,No75,No89,No375,No91,No1,No7,No77,No2,No78,No92,No8,No376,No80,No76
+0,"Washington (Union Station), D. C.",1,DC,E,lv 2.20a,lv 5.35a,lv 10.25a,lv 5.50p,lv 7.05p,lv 7.15p,lv 7.30p,ar 6.25a,ar 7.10a,ar 8.05a,ar 10.10a,ar 4.05p,ar 11.10p,ar 1.05a
+8.2,"Alexandria, Va.",1,VA,E,2.38a,5.53a,10.43a,f6.08p,f7.23p,f7.33p,7.48p,,6.48a,,f9.48a,f3.43p,10.48p,f12.43a
+17.8,"Accotink, Va.",0,VA,E,,,f10.59a,,,,,,,,,,f10.32p,
+34.7,"Quantico, Va.",1,VA,E,3.17a,6.30a,11.20a,,,,8.25p,,6.05a,,,3.05p,10.10p,f11.55p
+54.1,"Fredericksburg, Va.",1,VA,E,3.55a,6.58a,11.48a,,,f8.34p,8.53p,,5.40a,6.44a,f8.50a,2.40p,9.45p,11.28p
+75.7,"Milford, Va.",0,VA,E,,,,,,,,,,,,,9.21p,
+91.7,"Doswell, Va.",1,VA,E,,,,,,,,,,,,,9.02p,
+98.7,"Ashland, Va.",0,VA,E,,f7.52a,,,,,,,,,,,8.52p,
+113.5,"Richmond (Broad Street Station), Va.",1,VA,E,ar 5.25a,ar 8.15a,ar 1.05p,ar 8.20p,ar 9.35p,ar 9.45p,ar 10.10p,lv 3.55a,lv 4.25a,lv 5.35a,lv 7.40a,lv 1.30p,lv 8.30p,lv 10.10p

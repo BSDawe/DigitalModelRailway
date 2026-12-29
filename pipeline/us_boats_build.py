@@ -13,6 +13,8 @@
 - Eastern Steamship Lines, S.S. Evangeline, 8-day cruises New York (Pier 18, North River) - Bermuda - Nassau - New York, sailing 4.00 p.m. E.D.T. June 18, 28, July 7,
   16 ...: "a day and a night in Bermuda, a day and an evening in Nassau". In the week: the end of the June 28 cruise (Nassau to New York, Tuesday July 6) and the
   July 7 sailing (Bermuda Friday 9 - Saturday 10, Nassau Monday 12). The port days and hours ESTIMATED (Claude, about 16 knots).
+- Baltimore Steam Packet Co. ("Old Bay Line"; Brendan, 28 Dec 2026, page 618), steamers City of Norfolk and City of Richmond, Baltimore - Old Point Comfort - Norfolk, nightly each way, printed in daylight saving time. Which ship sails on which night is not printed.
+- Peninsular & Occidental Steamship Co. (Brendan, 28 Dec 2026, page 594), S.S. Florida, Miami - Havana, schedule effective April 5, 1948: Miami Mondays and Fridays, Havana Thursdays and Sundays; Eastern Standard Time. She lay in drydock two weeks from about May 14.
 Ports are Claude's approximate points unless noted. Water: the basemap tiles (Brendan's water), lanes by sea.py. Times on the Pacific clock."""
 import csv, json, math, os, re
 from shapely.geometry import MultiPolygon, Polygon
@@ -26,7 +28,8 @@ BOXES = [(-74.10, -73.60, 40.40, 42.70),      # the Hudson and New York harbour
          (-77.10, -75.90, 36.70, 38.95),      # the Potomac and Chesapeake Bay
          (-118.60, -118.10, 33.30, 33.80),    # San Pedro Channel
          (-123.20, -122.30, 37.50, 37.95),    # San Francisco Bay and the Golden Gate
-         (-83.20, -82.00, 21.60, 22.80)]      # the Gulf of Batabano
+         (-83.20, -82.00, 21.60, 22.80),      # the Gulf of Batabano
+         (-82.60, -79.80, 23.00, 25.95)]      # the Florida Straits, Miami - Havana
 _idx = json.load(open(os.path.join(ROOT, 'basemap', 'tiles', 'index.json'))); _PJ = _idx['proj']
 _r = math.pi / 180; _R = _PJ['R']; _p1, _p2, _l0 = _PJ['lat1'] * _r, _PJ['lat2'] * _r, _PJ['lon0'] * _r
 _t = lambda p: math.tan(math.pi / 4 + p / 2)
@@ -257,6 +260,30 @@ EV = [dict(id='ESL-EVANGELINE-0628', num='Evangeline', name='Eastern Steamship L
 mkline('esle', 'New York – Bermuda – Nassau cruises (Eastern Steamship Lines, Evangeline)', ev_route, ev_st, EV, ['to Bermuda and Nassau', 'to New York'],
        'Eastern Steamship Lines, Official Guide, May 1948 (Brendan); sailing dates and New York hour as printed, the rest estimated', 'esl', 'ESL',
        'Eastern Steamship Lines, S.S. Evangeline, New York - Bermuda - Nassau cruises, week of 5 July 1948. Times on the Pacific clock; all but the New York sailing hour estimated.')
+# ---------------- Baltimore Steam Packet Co. (the Old Bay Line)
+BAL = port('Baltimore (Light Street)', -76.6112, 39.2815, 'Baltimore Steam Packet Co. wharf, Light Street, foot of Barre, Baltimore (the point APPROXIMATE, Claude).')
+NOB = port('Norfolk (Old Bay Line)', -76.2965, 36.8455, 'Old Bay Line wharf, Norfolk (the point APPROXIMATE, Claude).')
+ob_route, ob_st = water_route([BAL, OPC, NOB], 200)
+OBN = (' Baltimore Steam Packet Co. ("Old Bay Line"), steamers City of Norfolk and City of Richmond, daily, including Sundays (Official Guide, May 1948; which ship sails on which night is not printed).'
+       ' Printed in daylight saving time, shown an hour earlier in standard time.')
+OB = [trip('OBL-S', '', 'Old Bay Line steamer', SVC['daily'], 0, [(0, None, '6.30p'), (1, '+5.30a', '+5.30a'), (2, '+6.30a', None)], DST, 'Baltimore 6.30 p.m. to Norfolk 6.30 a.m., daily.' + OBN),
+      trip('OBL-N', '', 'Old Bay Line steamer', SVC['daily'], 1, [(2, None, '6.30p'), (1, '7.30p', '7.30p'), (0, '+6.30a', None)], DST, 'Norfolk 6.30 p.m. to Baltimore 6.30 a.m., daily.' + OBN)]
+mkline('obl', 'Baltimore – Norfolk (Old Bay Line)', ob_route, ob_st, OB, ['to Norfolk', 'to Baltimore'],
+       'Baltimore Steam Packet Co. (Old Bay Line): Official Guide, May 1948 (Brendan); daylight time printed, shown in standard time', 'obl', 'OBL',
+       'Baltimore Steam Packet Company, the Old Bay Line, 1948. Times on the Pacific clock, four hours earlier than the daylight saving time printed.')
+
+# ---------------- Peninsular & Occidental Steamship Co., S.S. Florida
+MIA = port('Miami (Municipal Pier No. 2)', -80.1845, 25.7800, 'Municipal Pier No. 2, Miami, Fla. (the point APPROXIMATE, Claude).')
+HAV = port('Havana (Arsenal wharf)', -82.3512, 23.1305, 'Espigon del Arsenal, Havana, by the Central Station (the point APPROXIMATE, Claude).')
+fl_route, fl_st = water_route([MIA, (-80.1300, 25.7610), (-80.0600, 25.6500), (-80.0700, 25.3000), (-80.2500, 24.9500), (-80.7500, 24.5800), (-82.3650, 23.1650), HAV], 250)
+FLN = (' S.S. Florida, Peninsular & Occidental Steamship Co., spring and summer schedule effective April 5, 1948 (Official Guide, May 1948): Miami Mondays and Fridays 6.00 p.m., Havana Tuesdays and Saturdays 8.00 a.m.;'
+       ' Havana Thursdays and Sundays 6.00 p.m., Miami Fridays and Mondays 8.30 a.m. Eastern Standard Time as printed. The course drawn is Claude\'s, outside the Florida reef.')
+SVC.update({'MoFr': 'W_1000100', 'ThSu': 'W_0001001'})
+FL = [trip('PNO-S', 'Florida', 'P. & O. steamer', SVC['MoFr'], 0, [(0, None, '6.00p'), (1, '+8.00a', None)], EST, 'Miami 6.00 p.m. to Havana 8.00 a.m., Mondays and Fridays.' + FLN, 'Florida'),
+      trip('PNO-N', 'Florida', 'P. & O. steamer', SVC['ThSu'], 1, [(1, None, '6.00p'), (0, '+8.30a', None)], EST, 'Havana 6.00 p.m. to Miami 8.30 a.m., Thursdays and Sundays.' + FLN, 'Florida')]
+mkline('pno', 'Miami – Havana (Peninsular & Occidental Steamship Co., Florida)', fl_route, fl_st, FL, ['to Havana', 'to Miami'],
+       'Peninsular & Occidental Steamship Co., Official Guide, May 1948 (Brendan), schedule effective April 5, 1948', 'pno', 'PNO',
+       'Peninsular & Occidental Steamship Co., S.S. Florida, Miami - Havana, summer 1948. Times on the Pacific clock, three hours earlier than the Eastern Standard Time printed.')
 json.dump(CACHE, open(_CF, 'w'))
 
 keys = {L['key'] for L in LINES}
@@ -272,8 +299,10 @@ AG = {'NWSB': ('Norfolk and Washington, D.C. Steamboat Company', 'https://en.wik
       'HRDL': ('Hudson River Day Line', 'https://en.wikipedia.org/wiki/Hudson_River_Day_Line'),
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
       'MATSON': ('Matson Lines', 'https://en.wikipedia.org/wiki/Matson,_Inc.'),
+      'OBL': ('Baltimore Steam Packet Company', 'https://en.wikipedia.org/wiki/Baltimore_Steam_Packet_Company'),
+      'PNO': ('Peninsular & Occidental Steamship Company', 'https://en.wikipedia.org/wiki/Peninsular_and_Occidental_Steamship_Company'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])

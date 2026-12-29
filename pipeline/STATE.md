@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 28 December 2026 (Version 560). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 28 December 2026 (Version 561). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -160,6 +160,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cbq_build` | cbq_001 ... cbq_095 (Burlington, Colorado & Southern, Fort Worth & Denver City, Wichita Valley) | atsf_build, ri_build, drg_build, sou_build, up_build, milw_build, npmw_build, gnmw_build, wab_build, ic_build, tpw_build, it_build | tools/cbq_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/cbq_lines.py > timetables_cbq/; traces/cbq/ (tools/cbq_import.py KMZ, tools/cbq_hosts.py links). Rebuild drg_build after ri_build |
 | `ndm_build` | ndm_001 ... ndm_074 (National Railways of Mexico, Tehuantepec National, Veracruz to Alvarado, Mexican Railway, Mexico North-Western, Mexican Northern, Camargo & Western, Coahuila & Zacatecas, Minatitlan al Carmen) | sp_build, atsf_build, cbq_build | tools/ndm_import.py (MexList KMZs, private traces/ndm/mexlist) > tools/ndm_osm.py (lifted lines from Overpass exports, traces/ndm/*_osm_export.geojson, private; boxes in the script) > tools/ndm_gen/pts.py > tools/ndm_links.py > ndm_gen/gen.py (tables1 - 4.txt) > ndm_gen/make_lines.py > tools/ndm_lines.py > timetables_ndm/; track ndm_track.py; hand points and aliases tools/ndm_gen/hand.py, dashed links links.json |
 | `cwi_build` | cwi (Chicago & Western Indiana suburban trains, Dearborn Station - Dolton, 9 trains) | shortlines_build, wab_build | timetables_cwi/suburban_1947.txt; track from the Monon's line to 81st Street, the Dolton Branch on traces/cwi/dolton_brendan.geojson |
+| `rfp_build` | rfp, rfp_acl, rfp_sal (Richmond, Fredericksburg & Potomac: its own, the Coast Line's and the Seaboard's trains, 31) | prr_build, co_build, sou_build | timetables_rfp/richmond_1948.txt (tools/rfp_gen.py); traces/rfp/rfp.geojson (tools/rfp_import.py, also Washington - Alexandria in the C. & O.'s and Southern's links). After co_build, drg_build must run again |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -498,6 +499,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 561: the Richmond, Fredericksburg & Potomac with the Coast Line's and Seaboard's trains Washington - Richmond (rfp_build), joined to New York; the Old Bay Line and the S.S. Florida; Washington - Alexandria on a real trace; the C. & W. I. ends at Dolton.
 - 560: the C. & W. I.'s Dolton Branch on Brendan's trace; the National of Mexico's old main line, Rio Verde, Guanajuato and Torreon - Gregorio Garcia on his OpenStreetMap exports; San Luis Potosi station on its stub; Table 37 through to Veracruz; the I.C. at the Southern's Jasper station.
 - 559: Peoria Union Station and the railways into it by the Peoria & Pekin Union (Brendan's file); the Chicago & Western Indiana's suburban trains (cwi_build) in the joint colour.
 - 558: 28 junctions on Brendan's traces and 15 more settled from his second junction file; Syracuse on the 1947 alignment; Williamsport, Franklin, Hagerstown, Burlington, Guelph Junction and Winton Place stations.

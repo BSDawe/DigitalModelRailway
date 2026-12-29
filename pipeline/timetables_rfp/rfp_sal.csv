@@ -1,0 +1,34 @@
+# Seaboard Air Line, over the Richmond, Fredericksburg & Potomac: Washington - Richmond, Official Guide, May 1948, pages 596 - 597, table of April 25, 1948. Written by tools/rfp_gen.py from richmond_1948.txt. Eastern Standard Time.
+#train col=No9 num=9 dir=down days="daily" kind=passenger name="The Palmland" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 9, daily (Official Guide, May 1948)."
+#train col=No93 num=93 dir=down days="daily" kind=passenger name="" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 93, daily (Official Guide, May 1948)."
+#train col=No107 num=107 dir=down days="daily" kind=passenger name="The Camellia" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 107, daily (Official Guide, May 1948)."
+#train col=No33 num=33 dir=down days="daily" kind=passenger name="Silver Comet" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 33, daily (Official Guide, May 1948)."
+#train col=No57 num=57 dir=down days="daily" kind=passenger name="Silver Meteor" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 57, daily (Official Guide, May 1948). The hour at Richmond is the Seaboard Air Line's (8.57 p.m., only for passengers to go south)."
+#train col=No95 num=95 dir=down days="daily" kind=passenger name="The Cotton Blossom" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 95, daily (Official Guide, May 1948)."
+#train col=No110 num=110 dir=up days="daily" kind=passenger name="The Palmland" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 110, daily (Official Guide, May 1948)."
+#train col=No58 num=58 dir=up days="daily" kind=passenger name="Silver Meteor" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 58, daily (Official Guide, May 1948). At Richmond only for passengers from points south of it, the hour from the Pennsylvania's Table 20 (Seaboard arrival 3.17 a.m.)."
+#train col=No96 num=96 dir=up days="daily" kind=passenger name="The Cotton Blossom" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 96, daily (Official Guide, May 1948)."
+#train col=No34 num=34 dir=up days="daily" kind=passenger name="Silver Comet" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 34, daily (Official Guide, May 1948)."
+#train col=No108 num=108 dir=up days="daily" kind=passenger name="The Camellia" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 108, daily (Official Guide, May 1948)."
+#train col=No94 num=94 dir=up days="daily" kind=passenger name="" note="Seaboard Air Line, over the Richmond, Fredericksburg & Potomac No. 94, daily (Official Guide, May 1948). Glen Allen and Summit on Sundays only, Rutherglen on Saturdays and Sundays only."
+mile,station,principal,prov,tz,No9,No93,No107,No33,No57,No95,No110,No58,No96,No34,No108,No94
+0,"Washington (Union Station), D. C.",1,DC,E,lv 12.05a,lv 8.45a,lv 4.00p,lv 5.10p,lv 6.10p,lv 8.00p,ar 4.05a,ar 6.10a,ar 8.40a,ar 9.25a,ar 11.30a,ar 9.40p
+8.2,"Alexandria, Va.",1,VA,E,12.23a,9.03a,4.18p,f5.28p,f6.28p,8.18p,f3.43a,,f8.18a,,f11.11a,9.18p
+17.8,"Accotink, Va.",0,VA,E,,,f4.34p,,,f8.34p,,,,,,f9.02p
+21.1,"Lorton, Va.",0,VA,E,,,,,,,,,,,,f8.53p
+24.1,"Occoquan, Va.",0,VA,E,,,,,,,,,,,,f8.47p
+31.1,"Cherry Hill, Va.",0,VA,E,,f9.35a,,,,,,,,,,f8.33p
+34.7,"Quantico, Va.",1,VA,E,1.00a,9.40a,4.55p,,,8.55p,,,7.40a,8.25a,10.32a,8.27p
+39.1,"Wide Water, Va.",0,VA,E,,,,,,,,,,,,f8.19p
+45.4,"Brooke, Va.",0,VA,E,,,,,,,,,,,,f8.10p
+54.1,"Fredericksburg, Va.",1,VA,E,1.28a,10.08a,5.19p,f6.29p,,9.23p,2.41a,,7.12a,,10.07a,7.56p
+62.0,"Summit, Va.",0,VA,E,,,,,,,,,,,,f7.44p
+66.6,"Guinea, Va.",0,VA,E,,,,,,,,,,,,f7.38p
+69.0,"Woodford, Va.",0,VA,E,,,,,,,,,,,,f~7.35p
+75.7,"Milford, Va.",0,VA,E,,,,,,,,,6.45a,,,f7.26p
+80.5,"Penola, Va.",0,VA,E,,,,,,,,,,,,f7.20p
+86.4,"Rutherglen, Va.",0,VA,E,,,,,,,,,,,,f7.13p
+91.7,"Doswell, Va.",1,VA,E,,,,,,,,,6.27a,,,7.06p
+98.7,"Ashland, Va.",0,VA,E,,,6.08p,,,10.17p,,,6.19a,,,6.56p
+105.3,"Glen Allen, Va.",0,VA,E,,,,,,,,,,,,f6.46p
+116.5,"Richmond (Main Street Station), Va.",1,VA,E,ar 3.00a,ar 11.40a,ar 6.45p,ar 7.54p,ar 8.57p,ar 10.55p,lv 1.15a,lv 3.25a,lv 5.45a,lv 6.45a,lv 8.40a,lv 6.15p

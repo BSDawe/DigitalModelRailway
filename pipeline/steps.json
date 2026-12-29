@@ -2274,6 +2274,23 @@
         "traces/cwi/dolton_brendan.geojson"
       ],
       "input_globs": []
+    },
+    {
+      "name": "rfp_build",
+      "script": "rfp_build.py",
+      "needs": [
+        "prr_build",
+        "co_build",
+        "sou_build"
+      ],
+      "inputs": [
+        "traces/rfp/rfp.geojson",
+        "ab_lines.py",
+        "ab_table.py"
+      ],
+      "input_globs": [
+        "timetables_rfp/rfp_*.csv"
+      ]
     }
   ]
 }

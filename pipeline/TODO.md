@@ -22,6 +22,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
+## V561 (Richmond, Fredericksburg & Potomac)
+
+- [ ] Richmond: the loop and station point of Broad Street Station (Claude's; dashed). The Seaboard south to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
+- [ ] Coast Line and Seaboard: join Nos. 1, 7, 9, 33, 57 ... at Richmond when those railways come in; the Norfolk connections likewise.
+- [ ] Wharves to confirm (Claude's points): Old Bay Line at Baltimore and Norfolk, Municipal Pier No. 2 at Miami, the Arsenal at Havana. R.F. & P. blue is Claude's pick.
+
 ## Mexico: wanted and to confirm (V556, 28 Dec 2026)
 - [ ] Traces wanted (dashed now; Overpass or a drawing): the Mexican Railway's branches Munoz - Chignahuapan, San Marcos - Acatzingo - Rosendo Marquez - Ixcaquixtla, Ometusco - Zempoala - Pachuca, Cordoba - Coscomatepec, and Buenavista - La Villa - Xalostoc;
   Calles - El Mante; Gregorio Garcia - Arcinas - Horizonte - Tlahualilo (the export of 28 Dec 2026 has only the roads); Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
@@ -47,7 +53,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., R.F.&P., L.&N. and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., A.C.L., S.A.L., L.&N. and others are not on the map.
 - [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the K. & I. bridge line round Louisville; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - The L.&N.: at Covington, Ky., it is a tenant of the C.&O.'s station (gid CO_COVINGTON_KY; Brendan, 27 Dec 2026).

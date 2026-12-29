@@ -119,7 +119,9 @@ NUM_JOINS = {*((a, b, 'Guadalajara') for a, b in (('301', '6'), ('9', '94'), ('9
              ('34', '7', 'Viele'), ('8', '31', 'Viele'), ('92', '95', 'De Witt'), ('96', '99', 'De Witt'), ('55', '57', 'Palmer'), ('55', '59', 'Palmer'), ('58', '56', 'Palmer'), ('60', '56', 'Palmer'),
              ('2', '5', 'Mayo Junction'), ('5', '6', 'Mayo'), ('6', '2', 'Mayo Junction'),      # Live Oak, Perry & Gulf: No. 2 to Mayo and back as 5 and 6 (V545)
              *((a, b, 'Cincinnati') for a, b in (('410', '3'), ('4', '437'), ('303', '1'), ('2', '312'), ('406', '27'))),      # the Royal Palm and the Ponce de Leon with the New York Central (Brendan, 27 Dec 2026); the Carolina Special southbound, one name in both tables (V542)
-             *((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'))),      # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
+             *((a, b, 'Washington') for a, b in (('149', '37'), ('157', '47'), ('139', '29'), ('38', '118'), ('48', '148'),
+                                                      ('127', '107'), ('197', '33'), ('195', '91'), ('113', '57'), ('105', '1'), ('133', '7'), ('141', '75'), ('58', '114'), ('2', '104'), ('78', '122'), ('92', '194'), ('34', '196'), ('8', '106'), ('108', '2d176'), ('76', '110'))),      # the Atlantic Coast Line's and the Seaboard's trains, by the Pennsylvania's Table 20 (V561); Nos. 7 and 77 both meet 133, which goes on as No. 7
+                  # the Crescent, the Southerner and the Peach Queen to and from New York, the Pennsylvania's numbers (V541)
              ('27', '28', 'Oakdale'), ('8', '7', 'Atlanta'),      # the Carolina Special's columns 27-28; the Kansas City-Florida Special 8-7, Birmingham - Jacksonville (V541)
              ('15', '115', 'Pueblo'), ('116', '16', 'Pueblo'), ('115', '215', 'Alamosa'), ('216', '116', 'Alamosa'), ('19', '320', 'Grand Junction'), ('319', '20', 'Grand Junction'),      # the Rio Grande's columns 15-115-215, 19-320 (V540)
              ('5', '39', 'Salt Lake City'), ('40', '6', 'Salt Lake City'),      # the Exposition Flyer, Chicago - Oakland Pier: Burlington, Rio Grande, Western Pacific (Brendan, 27 Dec 2026)
@@ -152,7 +154,7 @@ CBQF = 'Burlington', 'Colorado & Southern', 'Fort Worth & Denver City', 'Great N
 # a part of a train that runs on: (the train, the part cut off it) and (the part put on, the train); the train keeps its own way, the part shows the whole journey
 SPLIT_OFF = (('CBQ-51', 'CBQ-47'),)      # the Black Hawk's cars, St. Paul - Minneapolis, off and on the train it makes with the North Coast Limited (columns 47-51 and 48-50, Burlington Table 2; Brendan, 27 Dec 2026)
 PUT_ON = (('CBQ-48', 'CBQ-50'),)
-JOINT = (CPF, *({CBQF[0], x} for x in CBQF[1:]), {'Colorado & Southern', 'Fort Worth & Denver City'}, {'New York Central', 'Southern'}, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
+JOINT = (CPF, *({CBQF[0], x} for x in CBQF[1:]), {'Colorado & Southern', 'Fort Worth & Denver City'}, {'New York Central', 'Southern'}, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Pennsylvania', 'Atlantic Coast Line'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
 def _cal(gt):
@@ -177,7 +179,7 @@ def _auto_chain(viz, gt):
         for t in L.get('trips', []):
             if not t.get('stops') or t.get('svc') not in cal: continue
             num = _re.sub(r'^M', '', str(t.get('num') or ''))
-            if not _re.match(r'^\d+$', num): continue
+            if not _re.match(r'^(2d)?\d+$', num): continue
             a, b = st[t['stops'][0][0]], st[t['stops'][-1][0]]
             p = dict(L=L, t=t, num=num, nm=_nm(t), days=cal[t['svc']], a=a, b=b)
             ends.setdefault(b['gid'], []).append(p); starts.setdefault(a['gid'], []).append(p)

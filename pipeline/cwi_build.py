@@ -1,5 +1,5 @@
 """The Chicago & Western Indiana's suburban trains, Dearborn Station - Dolton (Brendan, 28 Dec 2026), from its Suburban Time Table of September 28, 1947 (timetables_cwi/suburban_1947.txt; Jon Roma's collection). A terminal company owned by its tenants, so trains and track are in the joint colour (own cwi, the same as union).
-Track: the C. & W. I. as drawn for the Monon to 81st Street, from there the Dolton Branch on Brendan's trace (traces/cwi/dolton_brendan.geojson). Station points (Claude): by their street on the track; Sheldon Park, Kensington and Dolton by the printed miles. Run after shortlines_build and wab_build."""
+Track: the C. & W. I. as drawn for the Monon to 81st Street, from there the Dolton Branch on Brendan's trace (traces/cwi/dolton_brendan.geojson). Station points (Claude): by their street on the track; Sheldon Park, Kensington and Dolton by the printed miles. The track ends at Dolton station (Brendan, 28 Dec 2026). Run after shortlines_build and wab_build."""
 import csv, json, math, os
 HERE = os.path.dirname(os.path.abspath(__file__)); GT = os.path.join(HERE, 'gtfs'); MI = 1609.344
 vp = os.path.join(HERE, 'viz_data.json'); vd = json.load(open(vp)); K = {L['key']: L for L in vd['lines']}
@@ -28,7 +28,7 @@ ST = []
 for r in rows:
     n = r[0]; g = GID.get(n) or 'CWI_' + n.upper().replace(' ', '_') + '_IL'; q = (old[g]['lon'], old[g]['lat']) if g in old else at_lat(STREET[n]) if n in STREET else at_mile(float(r[1])); ch = chain(q)
     ST.append(dict(name=old[g]['name'] if g in old else n + (', Chicago' if 'Street' in n else ', Ill.'), chain=ch, lon=round(q[0], 6), lat=round(q[1], 6), mile=float(r[1]) if r[1] != '-' else round(13.7 + 2.9 * .82, 1), principal=n in ('Chicago', 'Englewood', 'Kensington', 'Dolton'), kml='', gid=g, note='Chicago & Western Indiana station'))
-assert [s['chain'] for s in ST] == sorted(s['chain'] for s in ST); TOT = R[-1][2]; brk = next(p[2] for p in R if p[1] <= P[-1][1])
+assert [s['chain'] for s in ST] == sorted(s['chain'] for s in ST); R[:] = [q for q in R if q[2] < ST[-1]['chain'] - 1] + [[ST[-1]['lon'], ST[-1]['lat'], ST[-1]['chain']]]; TOT = R[-1][2]; brk = next(p[2] for p in R if p[1] <= P[-1][1])
 DAY = dict(X=('W_1111110', 'daily except Sunday'), W=('W_1111100', 'daily except Saturday and Sunday'), S=('W_0000010', 'Saturday only'))
 def tm(x): h, m = x[:-1].split('.'); return ((int(h) % 12) + (12 if x[-1] == 'p' else 0) - 2) * 3600 + int(m) * 60
 SRC = 'Chicago & Western Indiana Railroad, Suburban Time Table, September 28, 1947 (collection of Jon Roma)'; TR = []

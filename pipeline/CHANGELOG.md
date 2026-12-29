@@ -5755,3 +5755,15 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - San Luis Potosi: the station at the end of its stub (his point, 22.153122, -100.97138); every train runs in and backs out. The stub's last 500 m to the main line dashed.
 - Table 37, Oriental - Jalapa - Veracruz: Nos. 3, 4, 33 and 34 are in, beside the Short Line's trains (Table 33). All the tables are in the May 1948 Guide, whatever date is printed over them (Brendan). Nos. 6 - 4 and 3 - 5 through at Oriental.
 - Jasper, Ala.: the Illinois Central ran from Haleyville over the Southern by trackage rights: that track in the Southern's green, and one station, the Southern's.
+
+## Version 561
+
+28 December 2026 (Brendan's images of Guide pages 594, 596, 597 and 618, and Mississippi Rails KMZ).
+- Richmond, Fredericksburg & Potomac (rfp_build; Washington - Richmond, 31 trains, table of April 25, 1948): its own Nos. 10, 14, 16, 23 and 29 in a new blue (Claude's pick), the Atlantic Coast Line's (Broad Street Station) and the Seaboard's (Main Street Station) in the colours they had over the Pennsylvania.
+- Through at Washington with the Pennsylvania's numbers, by its Table 20: Champion - East Coast 105 - 1 and 2 - 104, Champion - West Coast 195 - 91 and 92 - 194, Miamian 133 - 7 and 8 - 106, Palmetto 78 - 122, Havana Special 141 - 75 and 76 - 110, Silver Meteor 113 - 57 and 58 - 114, Silver Comet 197 - 33 and 34 - 196, Camellia 127 - 107 and 108 - 2d 176. No. 77 also takes passengers off 133, drawn with No. 7. Trains whose sleeping cars alone went on (the Palmland, No. 89, ...) are not joined. No. 141 stays in the Pennsylvania's colour: it also carried passengers for Washington.
+- Hours not on the page: the Silver Meteor at Richmond (8.57 p.m. from the Seaboard's part of the page, 3.25 a.m. from the Pennsylvania's Table 20). Estimated: stops on signal at Potomac Yard and Woodford. No. 94's Sunday-only stops are drawn every day.
+- Track: his file; 113.0 miles to Broad Street (113.5 printed), 116.5 to Main Street (116.5), the Seaboard's track from Acca to the station on his own trace. Dashed, Claude's: the last 0.4 mile into Broad Street Station.
+- Washington - Alexandria for the Southern and the C. & O. on the same track, in place of a straight dashed line; the Pennsylvania's, wired, to Potomac Yard, the R.F. & P.'s beyond. Doswell is one station, at the crossing with the C. & O.
+- Old Bay Line, Baltimore - Old Point Comfort - Norfolk, nightly each way (daylight time printed, shown an hour earlier). The two ships are not told apart: the page does not say which sails when.
+- S.S. Florida, Peninsular & Occidental, Miami - Havana: from Miami Mondays and Fridays, from Havana Thursdays and Sundays. Wharf points and the course outside the reef are Claude's.
+- Chicago & Western Indiana: the track ends at Dolton station; it ran 240 m past it.
