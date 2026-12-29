@@ -23,9 +23,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 
 ## Mexico: wanted and to confirm (V556, 28 Dec 2026)
-- [ ] Traces wanted (dashed now; Overpass or a drawing): San Luis Potosi - San Felipe - Rio Laja - Dolores Hidalgo - San Miguel Allende, the old main line; the Mexican Railway's branches Munoz - Chignahuapan, San Marcos - Acatzingo - Rosendo Marquez - Ixcaquixtla, Ometusco - Zempoala - Pachuca, Cordoba - Coscomatepec, and La Villa - Xalostoc;
-  San Bartolo - Rio Verde; Calles - El Mante; Torreon - Matamoros - Gregorio Garcia - Tlahualilo; Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
-- [ ] Confirm: tables dated 1935 - 1944 used as printed; Table 37's narrow-gauge trains east of Oriental left out (Table 33 has the road by 1948); the number changes at Hipolito and Oriental (Claude's reading); the Short Line by San Agustin. Colours but the Mexican Railway's are Claude's.
+- [ ] Traces wanted (dashed now; Overpass or a drawing): the Mexican Railway's branches Munoz - Chignahuapan, San Marcos - Acatzingo - Rosendo Marquez - Ixcaquixtla, Ometusco - Zempoala - Pachuca, Cordoba - Coscomatepec, and Buenavista - La Villa - Xalostoc;
+  Calles - El Mante; Gregorio Garcia - Arcinas - Horizonte - Tlahualilo (the export of 28 Dec 2026 has only the roads); Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
+- [ ] Confirm: the number changes at Hipolito and Oriental (Claude's reading); the Short Line by San Agustin. Colours but the Mexican Railway's are Claude's.
 - [ ] Planner: Perry, N.Y. - Lexington, Va. comes out one minute later than the plain search finds (V556; harmless).
 - [ ] Offered: planner crossings Brownsville - Matamoros (5.3 km) and Eagle Pass - Piedras Negras (3.6 km), as at Suchiate (V557).
 - [ ] Offered: the Interoceanico and the Mexicano del Sur in colours of their own.
@@ -57,13 +57,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: track
 - [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the
-  run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558). To confirm: Jasper, Ala., where the I.C. called (put on his curve); J346 South Portage and J629 Brighton, read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
+  run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558). To confirm: J346 South Portage and J629 Brighton (sketch taken out, no note), read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
   El Paso Union Depot (and the National Railways of Mexico over the river to it); St. Joseph Union Depot.
-- [ ] Chicago & Western Indiana (V559): the Dolton Branch, 88th Street - Dolton (7 miles, now the Union Pacific's Villa Grove Subdivision), dashed; its stations are placed by street.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle

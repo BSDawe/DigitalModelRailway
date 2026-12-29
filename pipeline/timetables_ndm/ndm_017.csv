@@ -3,14 +3,18 @@
 #train col=c1 num=104 dir=down days="daily" kind=passenger
 #train col=c2 num=101 dir=up days="daily" kind=passenger
 #train col=c3 num=103 dir=up days="daily" kind=passenger
-mile,station,principal,tz,c0,c1,c2,c3
-0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.40p,9.00a,8.30a,9.00p
-13.1,"Lecheria, Mex.|NDM_LECHERIA_MEX",1,E,9.11p,9.31a,8.01a,8.31p
-51.0,"San Agustin, Hgo.|NDM_SAN_AGUSTIN_HID",1,E,10.20p,10.40a,6.56a,7.26p
-74.6,"San Lorenzo, Hgo.|NDM_SAN_LORENZO_HID",1,E,11.03p,11.23a,6.15a,6.45p
-146.6,"Oriental, Pue.|NDM_ORIENTAL_PUE",1,E,ar 1.25a / lv 1.35a,ar 1.45p / lv 2.05p,ar 3.45a / lv 3.55a,ar 4.00p / lv 4.20p
-176.5,"Perote, Ver.|NDM_PEROTE_VER",0,E,2.42a,3.08p,2.49a,3.06p
-223.7,"Jalapa, Ver.|NDM_JALAPA_VER",1,E,ar 4.50a / lv 5.10a,ar 5.15p / lv 5.35p,ar 12.11a / lv 12.20a,ar 12.10p / lv 12.30p
-257.9,"El Carrizal, Ver.|NDM_EL_CARRIZAL_VER",0,E,6.52a,7.26p,10.12p,10.08a
-277.8,"Cardel, Ver.|NDM_CARDEL_VER",0,E,7.39a,8.26p,9.16p,9.05a
-305.7,"Veracruz, Ver.|NDM_VERACRUZ_VER",1,E,8.40a,9.30p,8.10p,8.00a
+#train col=c4 num=4 dir=down days="daily" kind=passenger
+#train col=c5 num=3 dir=up days="daily" kind=passenger
+#train col=c6 num=34 dir=down days="daily" kind=passenger
+#train col=c7 num=33 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Mexico City (Buenavista Station), D.F.|NDM_MEXICO_CITY_BUENAVISTA_STATION_DIF",1,E,8.40p,9.00a,8.30a,9.00p,,,,
+13.1,"Lecheria, Mex.|NDM_LECHERIA_MEX",1,E,9.11p,9.31a,8.01a,8.31p,,,,
+51.0,"San Agustin, Hgo.|NDM_SAN_AGUSTIN_HID",1,E,10.20p,10.40a,6.56a,7.26p,,,,
+74.6,"San Lorenzo, Hgo.|NDM_SAN_LORENZO_HID",1,E,11.03p,11.23a,6.15a,6.45p,,,,
+146.6,"Oriental, Pue.|NDM_ORIENTAL_PUE",1,E,ar 1.25a / lv 1.35a,ar 1.45p / lv 2.05p,ar 3.45a / lv 3.55a,ar 4.00p / lv 4.20p,11.40a,4.12p,,
+176.5,"Perote, Ver.|NDM_PEROTE_VER",1,E,2.42a,3.08p,2.49a,3.06p,12.59p,3.01p,,
+223.7,"Jalapa, Ver.|NDM_JALAPA_VER",1,E,ar 4.50a / lv 5.10a,ar 5.15p / lv 5.35p,ar 12.11a / lv 12.20a,ar 12.10p / lv 12.30p,ar 3.14p / lv 3.34p,ar 12.00p / lv 12.20p,8.15a,8.40p
+257.9,"El Carrizal, Ver.|NDM_EL_CARRIZAL_VER",1,E,6.52a,7.26p,10.12p,10.08a,5.18p,9.58a,9.58a,6.38p
+277.8,"Cardel, Ver.|NDM_CARDEL_VER",1,E,7.39a,8.26p,9.16p,9.05a,6.23p,8.52a,10.59a,5.35p
+305.7,"Veracruz, Ver.|NDM_VERACRUZ_VER",1,E,8.40a,9.30p,8.10p,8.00a,8.00p,7.30a,12.20p,4.15p

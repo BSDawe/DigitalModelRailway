@@ -110,7 +110,7 @@ TURN = {('201', '204', 'Plainview'), ('203', '202', 'Plainview')}      # out and
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
 NUM_JOINS = {*((a, b, 'Guadalajara') for a, b in (('301', '6'), ('9', '94'), ('93', '10'), ('313', '334'))), ('33', '3', 'Tultenango'), ('4', '34', 'Tultenango'), ('202', '204', 'Ixtepec'), ('203', '201', 'Ixtepec'),
-             ('273', '504', 'Hipolito'), ('503', '274', 'Hipolito'), ('46', '48', 'Cuernavaca'),      # the National Railways of Mexico's columns 301-6, 33-3, 202-204 ... (V556)
+             ('273', '504', 'Hipolito'), ('503', '274', 'Hipolito'), ('46', '48', 'Cuernavaca'), ('6', '4', 'Oriental'), ('3', '5', 'Oriental'),      # the National Railways of Mexico's columns 301-6, 33-3, 202-204 ... (V556)
              ('5', '42', 'Burlington'), ('41', '2', 'Burlington'),      # the Burlington's Hannibal train with Nos. 5 and 2 (V550)
              *((a, b, p) for a, b in (('49', '1'), ('53', '3'), ('51', '1'), ('2', '44'), ('4', '54'), ('2', '50')) for p in ('St. Paul', 'Union Depot, St. Paul')),      # the Empire Builder, the Oriental Limited and the North Coast Limited, Burlington - Great Northern / Northern Pacific
              *((a, b, p) for a, b in (('39', '5'), ('6', '40')) for p in ('Denver', 'Union Station, Denver')), ('15', '61', 'Burlington'), ('62', '8', 'Burlington'),      # the Exposition Flyer, Burlington - Rio Grande; the Zephyr Rocket, Burlington - Rock Island

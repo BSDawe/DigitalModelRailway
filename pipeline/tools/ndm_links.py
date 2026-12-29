@@ -1,10 +1,10 @@
 """Links for the Mexican lines that are in none of MexList's files (traces/ndm/ndm_links.geojson): straight from station to station, dashed (est), until there is a trace. '*' at a station: the nearest point of the track. Run after pts.py: python3 -W ignore tools/ndm_links.py"""
 import json, math, os
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = json.load(open(os.path.join(H, 'tools', 'ndm_gen', 'points.json')))['_pt']
-F = json.load(open(os.path.join(H, 'traces', 'ndm', 'ndm.geojson')))['features']; km = lambda a, b: math.hypot((a[0] - b[0]) * math.cos(math.radians(a[1])), a[1] - b[1]) * 111.19
+F = json.load(open(os.path.join(H, 'traces', 'ndm', 'ndm.geojson')))['features'] + json.load(open(os.path.join(H, 'traces', 'ndm', 'ndm_osm.geojson')))['features']; km = lambda a, b: math.hypot((a[0] - b[0]) * math.cos(math.radians(a[1])), a[1] - b[1]) * 111.19
 exec(open(os.path.join(H, 'tools', 'ndm_gen', 'hand.py')).read(), X := {}); PX = {**P, **X['PT']}
-L = [('ndem', '*San Bartolo', 'Rio Verde'), ('ndem', '*Calles', 'El Mante'), ('ndem', '*Gregorio Garcia', 'Tlahualilo'), ('ndem', '*Guanajuato', 'Guanajuato'), ('cow', '*Santa Rosalia', 'La Boquilla'),
-     ('ndem', '*Torreon', 'Matamoros (Coah.)', '*Gregorio Garcia'), ('fcm', '*Munoz', 'Chignahuapan'), ('fcm', '*San Marcos (Pue.)', 'Acatzingo', '*Rosendo Marquez', 'Ixcaquixtla'), ('fcm', '*Ometusco', 'Zempoala', '*Pachuca'), ('fcm', '*Cordoba', 'Tomatlan', 'Coscomatepec')] + [tuple(x) for x in json.load(open(os.path.join(H, 'tools', 'ndm_gen', 'links.json')))]
+L = [('ndem', '*Calles', 'El Mante'), ('ndem', '*Gregorio Garcia', 'Tlahualilo'), ('cow', '*Santa Rosalia', 'La Boquilla'),
+     ('fcm', '*Munoz', 'Chignahuapan'), ('fcm', '*San Marcos (Pue.)', 'Acatzingo', '*Rosendo Marquez', 'Ixcaquixtla'), ('fcm', '*Ometusco', 'Zempoala', '*Pachuca'), ('fcm', '*Cordoba', 'Tomatlan', 'Coscomatepec')] + [tuple(x) for x in json.load(open(os.path.join(H, 'tools', 'ndm_gen', 'links.json')))]
 def joins():
     """pieces of the network that stand apart, joined to the rest at their nearest points (under 1.6 km)"""
     import sys; sys.path.insert(0, H); import networkx as nx, ndm_track; from scipy.spatial import cKDTree

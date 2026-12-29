@@ -124,7 +124,7 @@ at = pt(K['nycust024']['route'], near(K['nycust024']['route'], EP[0], pk['chain'
 end('nycust024', 'start', at, pk['chain'], EP[:1] + cut(EP, EP[0], BR[0])[1:] + IN, 'union', UG, was, UP_)
 end('nkp_003', 'end', EP[-1], 520000, cut(EP, EP[-1], WN[0])[1:] + WN[1:] + cut(BR, WN[-1], BR[-1])[1:] + cut(PM, BR[-1], US)[1:], 'union', UG, was, UP_)
 for k in ('tpw_w', 'cbq_039'): end(k, 'start', US, 100, [], 'none', UG, was, UP_)
-J['place'] += [[gp, cut(t, (-77.1138, 45.81), t[0])[0], 600], [next(s['gid'] for s in K['ict004b']['stations'] if s['name'] == 'Jasper (IC)'), cut(TR['J221 trace'], (-87.2737, 33.8279), TR['J221 trace'][0])[0], 700]]      # Jasper: on his trace (Claude's point)
+J['place'] += [[gp, cut(t, (-77.1138, 45.81), t[0])[0], 600], ['SOU_JASPER_AL', [-87.276616, 33.828876], 60]]      # Jasper: the I.C. at the Southern's station
 print(len(E), 'entries;', {k: len(v) for k, v in J.items()})
 if '--write' in sys.argv:
     for p, g in (('tools/track_tidy_extra.json', lambda j: j), ('track_tidy.json', lambda j: j['relay'])):

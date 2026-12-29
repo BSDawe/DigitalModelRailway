@@ -170,9 +170,10 @@
 "Veracruz"
 ],
 "src": [
-"t33"
+"t33",
+"t37_a"
 ],
-"n": 4
+"n": 8
 },
 {
 "key": "ndm_014",
@@ -940,22 +941,22 @@
 "NDM_SAN_LUIS_POTOSI_SLP": {
 "name": "San Luis Potosi, S.L.P.",
 "p": [
--100.968593,
-22.153808
+-100.971616,
+22.153323
 ]
 },
 "NDM_SAN_FELIPE_GUA": {
 "name": "San Felipe, Gto.",
 "p": [
--101.215,
-21.48
+-101.159476,
+21.469182
 ]
 },
 "NDM_RIO_LAJA_GUA": {
 "name": "Rio Laja, Gto.",
 "p": [
--100.922505,
-21.210559
+-100.919016,
+21.207738
 ]
 },
 "NDM_SAN_MIGUEL_ALLENDE_GUA": {
@@ -1115,8 +1116,8 @@
 "NDM_TORREON_COA": {
 "name": "Torreon, Coah.",
 "p": [
--103.449849,
-25.529358
+-103.449733,
+25.53583
 ]
 },
 "NDM_JIMULCO_COA": {
@@ -1269,8 +1270,8 @@
 "NDM_GUANAJUATO_GUA": {
 "name": "Guanajuato, Gto.",
 "p": [
--101.256,
-21.017
+-101.263687,
+21.01919
 ]
 },
 "NDM_CHICO_GUA": {
@@ -1374,8 +1375,8 @@
 "NDM_SAN_BARTOLO_SLP": {
 "name": "San Bartolo, S.L.P.",
 "p": [
--100.044938,
-22.302704
+-100.044627,
+22.302651
 ]
 },
 "NDM_CARDENAS_SLP": {
@@ -1423,8 +1424,8 @@
 "NDM_RIO_VERDE_SLP": {
 "name": "Rio Verde, S.L.P.",
 "p": [
--99.99,
-21.935
+-100.001644,
+21.926542
 ]
 },
 "NDM_COATZACOALCOS_VER": {
@@ -1885,22 +1886,22 @@
 "NDM_HORNOS_COA": {
 "name": "Hornos, Coah.",
 "p": [
--102.946789,
-25.354842
+-102.963561,
+25.355626
 ]
 },
 "NDM_MATAMOROS_COA": {
 "name": "Matamoros, Coah.",
 "p": [
--103.2283,
-25.5283
+-103.23763,
+25.538327
 ]
 },
 "NDM_COYOTE_COA": {
 "name": "Coyote, Coah.",
 "p": [
--103.303999,
-25.65316
+-103.29401,
+25.692002
 ]
 },
 "NDM_ARCINAS_DUR": {

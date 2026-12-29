@@ -2249,6 +2249,7 @@
         "timetables_ndm/specs.json",
         "traces/ndm/ndm.geojson",
         "traces/ndm/ndm_links.geojson",
+        "traces/ndm/ndm_osm.geojson",
         "ndm_track.py",
         "ab_lines.py",
         "ab_table.py",
@@ -2269,7 +2270,8 @@
         "wab_build"
       ],
       "inputs": [
-        "timetables_cwi/suburban_1947.txt"
+        "timetables_cwi/suburban_1947.txt",
+        "traces/cwi/dolton_brendan.geojson"
       ],
       "input_globs": []
     }

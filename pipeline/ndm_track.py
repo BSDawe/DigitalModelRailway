@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 _P = '+proj=lcc +lat_1=17 +lat_2=30 +lon_0=-101 +lat_0=23 +datum=WGS84 +units=m +no_defs'       # Mexico: its own projection, set for ab_lines too (this module goes in after prr_track)
 _T = Transformer.from_crs(4326, _P, always_xy=True); _I = Transformer.from_crs(_P, 4326, always_xy=True)
 ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._I = _T, _I
-FILES = [os.path.join(HERE, 'traces', 'ndm', f) for f in ('ndm.geojson', 'ndm_links.geojson')] + [os.path.join(HERE, 'traces', 'spm', 'ndem_guadalajara.geojson')]
+FILES = [os.path.join(HERE, 'traces', 'ndm', f) for f in ('ndm.geojson', 'ndm_links.geojson', 'ndm_osm.geojson')] + [os.path.join(HERE, 'traces', 'spm', 'ndem_guadalajara.geojson')]
 NAMES = []
 def features(): return [f for fn in FILES if os.path.exists(fn) for f in json.load(open(fn))['features']]
 def feed(add):

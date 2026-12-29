@@ -5745,3 +5745,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Peoria: Union Station at his point (40.685211, -89.596392), and the New York Central (Peoria & Eastern), the Nickel Plate, the T.P. & W. and the Burlington into it on the Peoria & Pekin Union (his Mississippi Rails file, traces/ppu/), in the joint colour. The N.Y.C. from Pekin and the Nickel Plate from East Peoria share it from Wesley Junction over the bridge. Before, the N.Y.C. ran in a straight line across the river. The station's panel names the owners: Illinois Central, Peoria & Eastern, Nickel Plate, Chicago & North Western, Pennsylvania, Chicago & Illinois Midland.
 - Chicago & Western Indiana suburban trains, Dearborn Station - Dolton: 9 trains from its Suburban Time Table of September 28, 1947 (Jon Roma's collection), in the joint colour. The folder says no trains on Independence Day; holidays are ignored, so they run on Monday 5 July. No. 71's 26 minutes from Sheldon Park to Kensington are as printed. The Dolton Branch south of 88th Street has no trace: straight and dashed, stations by street and printed miles (within 0.2 mile throughout).
 - Planner, "How far from here?": a change of stations across a city no longer costs an extra ten minutes, as in the journeys.
+
+## Version 560
+
+28 December 2026 (Brendan).
+- Chicago & Western Indiana: the Dolton Branch from 81st Street on his trace (traces/cwi/dolton_brendan.geojson); no dashes left. Sheldon Park, Kensington and Dolton by the printed miles.
+- National Railways of Mexico on his OpenStreetMap export (tools/ndm_osm.py): the old main line San Luis Potosi - San Felipe - Rio Laja - San Miguel Allende, the Rio Verde branch, and the line into Guanajuato but for the last 500 m to the old station (dashed). The track agrees with the printed miles.
+- Torreon - Matamoros on OpenStreetMap (the road took the old line), Matamoros - Coyote - Gregorio Garcia on the path he drew in the same export: Torreon - Tlahualilo 58.1 miles for 57.8 printed. Gregorio Garcia - Tlahualilo has only roads in the export: still straight and dashed.
+- San Luis Potosi: the station at the end of its stub (his point, 22.153122, -100.97138); every train runs in and backs out. The stub's last 500 m to the main line dashed.
+- Table 37, Oriental - Jalapa - Veracruz: Nos. 3, 4, 33 and 34 are in, beside the Short Line's trains (Table 33). All the tables are in the May 1948 Guide, whatever date is printed over them (Brendan). Nos. 6 - 4 and 3 - 5 through at Oriental.
+- Jasper, Ala.: the Illinois Central ran from Haleyville over the Southern by trackage rights: that track in the Southern's green, and one station, the Southern's.

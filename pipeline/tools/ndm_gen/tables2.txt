@@ -186,20 +186,20 @@ km
 3-n D p: @Mexico (San Lazaro) 9.20 8.25 6.48 4.50 4.00
 41 D p: @Mexico (San Lazaro) 6.25 5.11 3.15 12.01 10.35
 13 Mon,Wed,Fri a: Puebla 7.50;San Martin e8.44;San Lorenzo e10.24;Texcoco e11.54;Mexico (San Lazaro) 12.50
-= T37a Puebla - Oriental (August 1946); narrow gauge
-# The rest of the table, Oriental - Jalapa - Veracruz, is not drawn: the Short Line of February 1948 (Table 33) had taken its place on that road (put to Brendan, 28 Dec 2026). The lines are kept below behind #-.
+= T37a Puebla - Oriental - Veracruz (August 1946); narrow gauge
+# Oriental - Jalapa - Veracruz: the Short Line (Table 33) had the same road by February 1948, but the May 1948 Guide prints both, and what it prints is drawn (Brendan, 28 Dec 2026).
 km
-0 Puebla;55 Grajales;81 Oriental
+0 Puebla;55 Grajales;81 Oriental;129 Perote;205 Jalapa;260 El Carrizal;292 Cardel;337 Veracruz
 > t37e_a
 6-n D a: @Puebla 7.45 9.34 10.20
 32-n D p: @Puebla 2.00 3.46 4.30
-#- 4-v D a: Oriental 10.40;Perote 11.59;Jalapa 2.14/2.34;El Carrizal 4.18;Cardel 5.23;Veracruz 7.00
-#- 34-n D a: @Jalapa 7.15 8.58 9.59 11.20
+4-v D a: Oriental 10.40;Perote 11.59;Jalapa 2.14/2.34;El Carrizal 4.18;Cardel 5.23;Veracruz 7.00
+34-n D a: @Jalapa 7.15 8.58 9.59 11.20
 > t37w_a up
 5-n D p: @Puebla 6.00 4.14 3.27
 31-n D a: @Puebla 12.30 10.50 10.03
-#- 3-v D a: Veracruz 6.30;Cardel 7.52;El Carrizal 8.58;Jalapa 11.00/11.20;Perote 2.01;Oriental 3.12
-#- 33-n D p: @Jalapa 7.40 5.38 4.35 3.15
+3-v D a: Veracruz 6.30;Cardel 7.52;El Carrizal 8.58;Jalapa 11.00/11.20;Perote 2.01;Oriental 3.12
+33-n D p: @Jalapa 7.40 5.38 4.35 3.15
 = T37b Oriental - Teziutlan (August 1946); narrow gauge
 km
 0 Oriental;90 Teziutlan
