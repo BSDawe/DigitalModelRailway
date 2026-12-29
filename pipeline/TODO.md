@@ -63,6 +63,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
   El Paso Union Depot (and the National Railways of Mexico over the river to it); St. Joseph Union Depot.
+- [ ] Chicago & Western Indiana (V559): the Dolton Branch, 88th Street - Dolton (7 miles, now the Union Pacific's Villa Grove Subdivision), dashed; its stations are placed by street.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
 - [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
@@ -97,9 +98,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Tremont & Gulf (V546): times for the mixed train Menefee Junction - Rochelle - Grandstaff (19 miles, except Sunday; the Guide prints none). Track is on file.
 - [ ] Long Island folders of summer 1948 (Brooklyn, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon, Montauk, Oyster Bay, Port Jefferson). C.N.J. Tables 5, 9 - 12. P.R.R. pages 289 - 291.
 - [ ] New Haven folders (April 1949, "Suburban Trains" April 28, 1948), Boston & Albany 1948; Massachusetts Steamship Lines, summer 1948. H.&M. 1948.
-- [ ] Chicago & Western Indiana suburban service, Dearborn Station - Dolton (Brendan, 26 Dec 2026: track down a timetable). The Guide (May 1948, note dated March, 1948) gives only stations and miles: Dearborn Station 0, 47th Street 4.6,
-  55th Street 5.6, 59th Street 6.1, Englewood 6.6, Normal Park 7.2, Hamilton Park (72d St.) 7.7, Auburn Park (79th St.) 8.6, Oakdale 10.1, Euclid Park 11.0, Fernwood 11.7, North Roseland 12.2, Roseland 12.7, Sheldon Park 13.2, Kensington 13.7,
-  Dolton 16.6. Image: scans/og1948_shortlines_ne/chicago_western_indiana.png (private).
 - [ ] I.C. page 661 (Tables 40, 56); Southern Pacific public timetable 1948 for the small Mexican railways. C. of Ga. train numbers Macon - Atlanta.
 - [ ] S.P. Table 37 below I.&V. Junction (to Eunice) and Table 46 (St. Martinville - Leonville): cut off or not on file.
 - [ ] CN Montreal suburban folder, 1948 (Cartierville, "via Cartierville" trains). CN Stratford table (No. 10). M.&S.C. suburban folder, 1948.

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 28 December 2026 (Version 558). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 28 December 2026 (Version 559). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -159,6 +159,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `drg_build` | drg_ds, dn, rg, mof, crg, mon, ala, ng, sil, mar (Denver & Rio Grande Western); changes atsf_029, adds atsf_029s | atsf_build, ri_build, up_build, sp_build, co_build, nw_build, prr_build | timetables_drg/*.csv (tools/drg_gen.py: the tables are in the script), traces/drg/drg.geojson (tools/drg_import.py KMZ) |
 | `cbq_build` | cbq_001 ... cbq_095 (Burlington, Colorado & Southern, Fort Worth & Denver City, Wichita Valley) | atsf_build, ri_build, drg_build, sou_build, up_build, milw_build, npmw_build, gnmw_build, wab_build, ic_build, tpw_build, it_build | tools/cbq_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/cbq_lines.py > timetables_cbq/; traces/cbq/ (tools/cbq_import.py KMZ, tools/cbq_hosts.py links). Rebuild drg_build after ri_build |
 | `ndm_build` | ndm_001 ... ndm_074 (National Railways of Mexico, Tehuantepec National, Veracruz to Alvarado, Mexican Railway, Mexico North-Western, Mexican Northern, Camargo & Western, Coahuila & Zacatecas, Minatitlan al Carmen) | sp_build, atsf_build, cbq_build | tools/ndm_import.py (MexList KMZs, private traces/ndm/mexlist) > tools/ndm_gen/pts.py > tools/ndm_links.py > ndm_gen/gen.py (tables1 - 4.txt) > ndm_gen/make_lines.py > tools/ndm_lines.py > timetables_ndm/; track ndm_track.py; hand points and aliases tools/ndm_gen/hand.py, dashed links links.json |
+| `cwi_build` | cwi (Chicago & Western Indiana suburban trains, Dearborn Station - Dolton, 9 trains) | shortlines_build, wab_build | timetables_cwi/suburban_1947.txt; track from the Monon's line to 88th Street, the Dolton Branch straight and dashed (points HAND in the script) |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -496,6 +497,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 559: Peoria Union Station and the railways into it by the Peoria & Pekin Union (Brendan's file); the Chicago & Western Indiana's suburban trains (cwi_build) in the joint colour.
 - 558: 28 junctions on Brendan's traces and 15 more settled from his second junction file; Syracuse on the 1947 alignment; Williamsport, Franklin, Hagerstown, Burlington, Guelph Junction and Winton Place stations.
 - 557: in the planner, the border crossing Suchiate - Ayutla (CROSS in planner/router.js): by rail from Canada to El Salvador.
 - 556: the railways of Mexico (ndm_build, 74 lines, 281 trains): the National Railways, the Mexican Railway, the Mexico North-Western and six small ones, each in its own colour; El Paso Union Station moved to the depot.

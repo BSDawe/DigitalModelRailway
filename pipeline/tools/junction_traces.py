@@ -78,7 +78,7 @@ def rel(key, at, why, a, b, pts, own, ha=None, hb=None, **kw):
     if ca > cb: a, b, ca, cb, pts = b, a, cb, ca, pts[::-1]
     E.append(dict(key=key, at=at, why=why, a=list(a), b=list(b), ha=round(ca), hb=round(cb), pts=pts, own=own, jt=1, **kw))
 J = dict(ends=[], place=[], split=[], restop=[]); SY = TR['Syracuse-Retrace (New York Central']; st = lambda k, g: next(s for s in K[k]['stations'] if s['gid'] == g)
-def end(key, side, at, h, pts, own, gid, was=()): J['ends'].append(dict(key=key, side=side, at=list(at), h=round(near(K[key]['route'], at, h)[1]), pts=pts, own=own, st=[gid, pts[-1] if pts else list(at)], was=[list(w) for w in was]))
+def end(key, side, at, h, pts, own, gid, was=(), p=None): J['ends'].append(dict(key=key, side=side, at=list(at), h=round(near(K[key]['route'], at, h)[1]), pts=pts, own=own, st=[gid, p or (pts[-1] if pts else list(at))], was=[list(w) for w in was]))
 s = st('nycust057', next(x['gid'] for x in K['nycust057']['stations'])); G = s['gid']; P = (s['lon'], s['lat'])      # Syracuse: the 1947 alignment; the Oswego and Watertown trains come on to the main line and back in
 end('nycust057', 'start', SY[0], 5200, cut(SY, SY[0], P)[1:], 'none', G)
 for k, o in (('nycust062', 'nyc'), ('nycust069', 'none')): t = TR['j012 trace']; end(k, 'start', t[0], 4970, t[1:] + cut(SY, t[-1], P), 'none', G)
@@ -117,6 +117,13 @@ end('cofg', 'start', t[-1], near(K['cofg']['route'], t[-1])[1], t[::-1][1:] + cu
 t = TR['J266 trace']; L = K['oncn075b']; PJ = [i for i, s in enumerate(L['stations']) if s['gid'] == st('oncn075b', next(s['gid'] for s in L['stations'] if s['name'] == 'Pembroke Junction'))['gid']]; gp = L['stations'][PJ[0]]['gid']      # Pembroke Junction: trains that do not go up to Pembroke straight through
 e0, e1 = passes(L['route'], t[0], 45.), passes(L['route'], t[-1], 45.); lo, hi = min(x[1] for x in e0 + e1), max(x[1] for x in e0 + e1); f = min(e0)[1] < min(e1)[1]; T_ = t if f else t[::-1]
 J['split'].append(dict(key='oncn075b', new='oncn075bx', **{'not': next(s['gid'] for s in L['stations'] if s['name'] == 'Pembroke (CN)')}, once=gp, a=T_[0], b=T_[-1], ha=round(lo), hb=round(hi), pts=T_[1:-1]))
+PU = {f['properties']['name']: [p[:2] for p in f['geometry']['coordinates']] for f in json.load(open('traces/ppu/ppu.geojson'))['features']}; UP_, UG = [-89.596392, 40.685211], 'NYC_PEORIA_UNION_STATION_ILL'      # Peoria Union Station at Brendan's point, and every railway into it by the Peoria & Pekin Union (his Mississippi Rails file, 28 Dec 2026)
+PM, BR = PU['Peoria'], PU['Bridge Jct to Wesley Jct']; US = cut(PM, UP_, PM[0])[0]; IN = BR[1:] + cut(PM, BR[-1], US)[1:]; EP = PU['East Peoria to Pekin']; WN = PU['Wesley Jct north wye']; pk = st('nycust024', 'NYC_PEKIN_ILL'); print('Peoria: station', round(D(UP_, US)), 'm from its track')
+was = [(-89.5949, 40.68513), (-89.5925, 40.688), (-89.61, 40.651)]
+at = pt(K['nycust024']['route'], near(K['nycust024']['route'], EP[0], pk['chain'])[1]); print('Pekin: the P. & P.U. begins', round(D(at, EP[0])), 'm from the P. & E.')
+end('nycust024', 'start', at, pk['chain'], EP[:1] + cut(EP, EP[0], BR[0])[1:] + IN, 'union', UG, was, UP_)
+end('nkp_003', 'end', EP[-1], 520000, cut(EP, EP[-1], WN[0])[1:] + WN[1:] + cut(BR, WN[-1], BR[-1])[1:] + cut(PM, BR[-1], US)[1:], 'union', UG, was, UP_)
+for k in ('tpw_w', 'cbq_039'): end(k, 'start', US, 100, [], 'none', UG, was, UP_)
 J['place'] += [[gp, cut(t, (-77.1138, 45.81), t[0])[0], 600], [next(s['gid'] for s in K['ict004b']['stations'] if s['name'] == 'Jasper (IC)'), cut(TR['J221 trace'], (-87.2737, 33.8279), TR['J221 trace'][0])[0], 700]]      # Jasper: on his trace (Claude's point)
 print(len(E), 'entries;', {k: len(v) for k, v in J.items()})
 if '--write' in sys.argv:

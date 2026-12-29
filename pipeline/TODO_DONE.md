@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V559, 28 Dec 2026
+- [x] Chicago & Western Indiana suburban service: timetable of September 28, 1947 found by Brendan. Peoria Union Station and the Peoria & Pekin Union.
+
 ## V558, 28 Dec 2026
 - [x] Second junction file (43 pins settled); Winton Place's two B. & O. stations; Pembroke Junction straight through; Dothan; Hagerstown stations; Rendcomb was done in V538.
 

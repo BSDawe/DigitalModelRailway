@@ -2260,6 +2260,18 @@
       "input_globs": [
         "timetables_ndm/ndm_*.csv"
       ]
+    },
+    {
+      "name": "cwi_build",
+      "script": "cwi_build.py",
+      "needs": [
+        "shortlines_build",
+        "wab_build"
+      ],
+      "inputs": [
+        "timetables_cwi/suburban_1947.txt"
+      ],
+      "input_globs": []
     }
   ]
 }

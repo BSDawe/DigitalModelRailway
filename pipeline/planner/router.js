@@ -192,7 +192,7 @@ function reach(net, from, t0, span, opt = {}) {
       const j = ord[i], inst = ci[j], iw = w - wk[j]; if ((dated[inst] && iw !== 0) || (opt.noSea && sea[inst])) continue;
       const q = inst * SPAN + iw - w0 + OFF; if (!on[q]) { if (ready[cs[j]] > dep) continue; on[q] = 1; }
       const b = cs[j + 1], at = ca[j + 1] + iw * WEEK, h = net.off[ct[j]] + ck[j]; if (at < h1[h]) { h1[h] = at; h0[h] = dep; }
-      if (at < arr[b]) arr[b] = at; if (at + change < ready[b]) { ready[b] = at + change; for (const f of foot[b]) { if (at + f.t < arr[f.to]) arr[f.to] = at + f.t; if (at + f.t + change < ready[f.to]) ready[f.to] = at + f.t + change; } }
+      if (at < arr[b]) arr[b] = at; if (at + change < ready[b]) { ready[b] = at + change; for (const f of foot[b]) { if (at + f.t < arr[f.to]) arr[f.to] = at + f.t; if (at + f.t < ready[f.to]) ready[f.to] = at + f.t; } }
     }
   }
   const best = new Map();                                             // one hop for each stretch of a line between two calls, the first to ride it

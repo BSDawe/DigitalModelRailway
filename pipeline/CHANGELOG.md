@@ -5738,3 +5738,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Dothan, Ala.: the Central of Georgia by his curve and the A. & St. A. B. up to the station, no longer across country.
 - Meadow Bridge, W. Va. (J575): real switchbacks, left. J346 and J629: he took the sketch out and drew nothing: taken as no curve.
 - Jasper, Ala.: the I.C.'s station moved on to his curve (Claude's point).
+
+## Version 559
+
+28 December 2026 (Brendan).
+- Peoria: Union Station at his point (40.685211, -89.596392), and the New York Central (Peoria & Eastern), the Nickel Plate, the T.P. & W. and the Burlington into it on the Peoria & Pekin Union (his Mississippi Rails file, traces/ppu/), in the joint colour. The N.Y.C. from Pekin and the Nickel Plate from East Peoria share it from Wesley Junction over the bridge. Before, the N.Y.C. ran in a straight line across the river. The station's panel names the owners: Illinois Central, Peoria & Eastern, Nickel Plate, Chicago & North Western, Pennsylvania, Chicago & Illinois Midland.
+- Chicago & Western Indiana suburban trains, Dearborn Station - Dolton: 9 trains from its Suburban Time Table of September 28, 1947 (Jon Roma's collection), in the joint colour. The folder says no trains on Independence Day; holidays are ignored, so they run on Monday 5 July. No. 71's 26 minutes from Sheldon Park to Kensington are as printed. The Dolton Branch south of 88th Street has no trace: straight and dashed, stations by street and printed miles (within 0.2 mile throughout).
+- Planner, "How far from here?": a change of stations across a city no longer costs an extra ten minutes, as in the journeys.
