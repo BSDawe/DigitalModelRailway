@@ -1,0 +1,67 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger name="The Flamingo"
+#train col=c1 num=22 dir=up days="daily" kind=passenger
+#train col=c2 num=23 dir=down days="daily" kind=passenger
+#train col=c3 num=24 dir=up days="daily" kind=passenger name="The Flamingo"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,7.45p,10.35p,9.45a,7.55a
+3.0,"South Louisville, Ky.|LN_SOUTH_LOUISVILLE_KY",0,E,,,9.53a,7.25a
+13.0,"Brooks, Ky.|LN_BROOKS_KY",0,E,,f9.43p,f10.07a,
+18.0,"Shepherdsville, Ky.|LN_SHEPHERDSVILLE_KY",1,E,8.10p,f9.37p,f10.15a,f7.09a
+22.0,"Bardstown Junction, Ky.|LN_BARDSTOWN_JUNCTION_KY",0,E,f8.15p,f9.32p,f10.20a,f7.04a
+25.0,"Belmont, Ky.|LN_BELMONT_KY",0,E,,f9.28p,f10.25a,
+30.0,"Lebanon Junction, Ky.|LN_LEBANON_JUNCTION_KY",1,E,8.30p,9.22p,10.40a,6.56a
+35.0,"Boston, Ky.|LN_BOSTON_KY",0,E,8.35p,f9.13p,f10.49a,6.47a
+45.0,"New Haven, Ky.|LN_NEW_HAVEN_KY",1,E,f8.55p,f8.55p,11.08a,f6.34a
+48.0,"Gethsemane, Ky.|LN_GETHSEMANE_KY",0,E,9.00p,8.50p,11.14a,6.29a
+55.0,"St. Francis, Ky.|LN_ST_FRANCIS_KY",0,E,9.10p,f8.37p,f11.26a,6.18a
+57.0,"Loretto, Ky.|LN_LORETTO_KY",0,E,,f8.33p,11.31a,f6.16a
+62.0,"St. Mary's, Ky.|LN_ST_MARYS_KY",0,E,,,f11.39a,
+67.0,"Lebanon, Ky.|LN_LEBANON_KY",1,E,9.40p,8.15p,12.00p,6.03a
+77.0,"Rileys, Ky.|LN_RILEYS_KY",0,E,,f7.53p,f12.16p,
+89.0,"Parksville, Ky.|LN_PARKSVILLE_KY",0,E,10.09p,f7.33p,f12.37p,5.30a
+95.0,"Junction City, Ky.|SOU_JUNCTION_CITY_KY",1,E,10.21p,7.25p,12.50p,5.21a
+104.0,"Stanford, Ky.|LN_STANFORD_KY",1,E,10.40p,7.10p,1.06p,5.06a
+109.0,"Maywood, Ky.|LN_MAYWOOD_KY",0,E,,,f1.19p,
+115.0,"Crab Orchard, Ky.|LN_CRAB_ORCHARD_KY",0,E,10.55p,6.52p,1.29p,4.48a
+122.0,"Brodhead, Ky.|LN_BRODHEAD_KY",0,E,11.05p,6.43p,1.39p,4.39a
+127.0,"Maretburgh, Ky.|LN_MARETBURGH_KY",0,E,,,f1.54p,
+129.0,"Mount Vernon, Ky.|LN_MOUNT_VERNON_KY",1,E,11.20p,6.28p,1.59p,4.26a
+135.0,"Pine Hill, Ky.|LN_PINE_HILL_KY",0,E,,f6.18p,f2.10p,
+137.0,"Sinks, Ky.|LN_SINKS_KY",0,E,,f6.15p,f2.15p,
+140.0,"Livingston, Ky.|LN_LIVINGSTON_KY",1,E,f11.40p,f6.09p,f2.21p,f4.09a
+152.0,"East Bernstadt, Ky.|LN_EAST_BERNSTADT_KY",0,E,f12.04a,5.45p,2.47p,f3.46a
+158.0,"London, Ky.|LN_LONDON_KY",1,E,12.15a,5.36p,2.57p,3.36a
+162.0,"Fariston, Ky.|LN_FARISTON_KY",0,E,,,f3.05p,
+172.0,"Corbin, Ky.|LN_CORBIN_KY",1,E,ar 12.45a / lv 5.00a,ar 4.15p / lv 5.15p,ar 3.25p / lv 4.05p,ar 12.05a / lv 3.15a
+177.0,"Grays, Ky.|LN_GRAYS_KY",0,E,f5.14a,f4.00p,f4.17p,f11.49p
+183.0,"Emanuel, Ky.|LN_EMANUEL_KY",0,E,,f3.50p,f4.26p,
+184.0,"Baileys, Ky.|LN_BAILEYS_KY",0,E,,f3.43p,f4.31p,
+187.0,"Heidrick, Ky.|LN_HEIDRICK_KY",0,E,f5.33a,f3.38p,f4.36p,f11.30p
+188.0,"Barbourville, Ky.|LN_BARBOURVILLE_KY",1,E,5.48a,3.34p,4.43p,11.26p
+192.0,"Artemus, Ky.|LN_ARTEMUS_KY",0,E,5.54a,f3.25p,f4.51p,f11.17p
+196.0,"Flat Lick, Ky.|LN_FLAT_LICK_KY",0,E,f6.03a,f3.16p,f4.59p,f11.10p
+197.0,"Elys, Ky.|LN_ELYS_KY",0,E,f6.07a,f3.12p,f5.02p,f11.07p
+199.0,"Four Mile, Ky.|LN_FOUR_MILE_KY",0,E,6.12a,f3.08p,f5.07p,f11.03p
+202.0,"Wallsend, Ky.|LN_WALLSEND_KY",0,E,6.17a,f3.03p,f5.12p,f10.58p
+203.0,"Pineville, Ky.|LN_PINEVILLE_KY",1,E,6.31a,2.58p,5.22p,10.53p
+205.0,"Harbell, Ky.|LN_HARBELL_KY",0,E,f6.38a,2.40p,f5.29p,10.45p
+208.0,"Ponza, Ky.|LN_PONZA_KY",0,E,f6.43a,f2.34p,f5.34p,
+210.0,"Page, Ky.|LN_PAGE_KY",0,E,f6.46a,f2.30p,f5.38p,f10.37p
+211.0,"Varilla, Ky.|LN_VARILLA_KY",0,E,,f2.26p,f5.42p,
+215.0,"Miracle, Ky.|LN_MIRACLE_KY",0,E,f6.56a,f2.19p,f5.49p,
+218.0,"Tejay, Ky.|LN_TEJAY_KY",0,E,7.03a,2.12p,5.56p,10.20p
+223.0,"Blackmont, Ky.|LN_BLACKMONT_KY",0,E,7.14a,2.02p,6.06p,10.10p
+226.0,"Molus, Ky.|LN_MOLUS_KY",0,E,7.23a,f1.52p,f6.14p,f10.01p
+232.0,"Wallins, Ky.|LN_WALLINS_KY",0,E,7.35a,1.41p,6.25p,9.51p
+236.0,"Wilhoit, Ky.|LN_WILHOIT_KY",0,E,7.46a,1.31p,,
+239.0,"Loyall, Ky.|LN_LOYALL_KY",0,E,7.58a,1.21p,6.47p,9.35p
+240.0,"Baxter, Ky.|LN_BAXTER_KY",0,E,8.02a,1.16p,6.51p,9.30p
+242.0,"Harlan, Ky.|LN_HARLAN_KY",1,E,ar 8.10a / lv 8.30a,ar 1.01p / lv 1.11p,7.05p,9.25p
+249.0,"Rhea, Ky.|LN_RHEA_KY",0,E,f8.46a,f12.39p,,
+251.0,"Putney, Ky.|LN_PUTNEY_KY",0,E,f8.50a,f12.35p,,
+260.0,"Dione, Ky.|LN_DIONE_KY",0,E,f9.10a,f12.15p,,
+264.0,"Chad, Ky.|LN_CHAD_KY",0,E,f9.20a,f12.07p,,
+266.0,"Cumberland, Ky.|LN_CUMBERLAND_KY",1,E,9.30a,12.02p,,
+268.0,"Benham, Ky.|LN_BENHAM_KY",0,E,9.42a,11.48a,,
+270.0,"Lynch, Ky.|LN_LYNCH_KY",1,E,9.55a,11.40a,,

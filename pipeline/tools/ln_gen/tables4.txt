@@ -1,0 +1,109 @@
+# The Louisville & Nashville, Official Guide, May 1948, page 552 (see tables1.txt). Table 30 is in tables1.txt.
+# Table 29, April 25, 1948: columns 21-17, 23-29 / 18-24, 22: the number changes at Corbin; the rest of those trains is in Table 28.
+= T29 Louisville - Corbin
+!C
+0 Louisville;3 South Louisville;13 Brooks;15 Hubers;18 Shepherdsville;22 Bardstown Junction;25 Belmont;30 Lebanon Junction;35 Boston;39 Nelsonville;43 Lyons;45 New Haven;48 Gethsemane;50 New Hope;55 St. Francis;57 Loretto;62 St. Mary's;67 Lebanon (Ky.);77 Rileys;86 Mitchellsburg;89 Parksville;95 Junction City;104 Stanford;109 Maywood;115 Crab Orchard;122 Brodhead;127 Maretburgh;129 Mount Vernon;135 Pine Hill;137 Sinks;140 Livingston;146 Hazel Patch;152 East Bernstadt;155 Pittsburg;158 London;163 Fariston;172 Corbin
+> t29s
+21 D p The Flamingo: Louisville 6.45;Shepherdsville 7.10;Bardstown Junction f7.15;Lebanon Junction 7.30;Boston q7.35;New Haven f7.55;Gethsemane q8.00;St. Francis q8.10;Lebanon (Ky.) 8.40;Parksville q9.09;Junction City 9.21;Stanford 9.40;Crab Orchard 9.55;Brodhead 10.05;Mount Vernon 10.20;Livingston f10.40;East Bernstadt f11.04;London 11.15;Corbin 11.45
+23 D a: @Louisville 8.45 8.53 f9.07 - f9.15 f9.20 f9.25 9.40 f9.49 - - 10.08 10.14 - f10.26 10.31 f10.39 11.00 f11.16 - f11.37 11.50 12.06 f12.19 12.29 12.39 f12.54 12.59 f1.10 f1.15 f1.21 - 1.47 - 1.57 f2.05 2.25
+> t29n up
+24 D a The Flamingo: @Louisville 6.55 z6.25 - - f6.09 f6.04 - 5.56 o5.47 - - f5.34 o5.29 - o5.18 f5.16 - 5.03 - - o4.30 4.21 4.06 - 3.48 3.39 - 3.26 - - f3.09 - f2.46 - 2.36 - 2.15
+22 D p: @Louisville 9.35 - f8.43 - f8.37 f8.32 f8.28 8.22 f8.13 - - f7.55 7.50 - f7.37 f7.33 - 7.15 f6.53 - f6.33 6.25 6.10 - 5.52 5.43 - 5.28 f5.18 f5.15 f5.09 - 4.45 - 4.36 - 4.15
+# Table 32, February 1, 1948.
+= T32 Louisville - Frankfort - Lexington
+!C
+0 Louisville;2 Baxter Avenue;9 St. Matthews;12 Lyndon;15 Anchorage;20 Pewee Valley;21 Crestwood;26 Buckner;30 Lagrange;36 Jericho;39 Smithfield;43 Eminence;47 Pleasureville;50 Cropper;53 Christiansburg;55 Bagdad;63 Benson;69 Frankfort;74 Jett;76 Duckers;79 Spring Station;83 Midway;87 Paynes;90 Yarnallton;98 Lexington
+> t32e
+20 D a: @Louisville 7.35 7.49 f7.59 - f8.09 f8.16 - - 8.38 f8.50 f8.55 9.04 9.12 9.17 f9.22 9.29 f9.41 10.05 f10.19 f10.24 10.29 10.37 f10.45 f10.52 11.15
+> t32w up
+15-l D p: @Louisville 8.30 8.07 f7.56 - 7.45 f7.36 - f7.24 7.14 f7.02 f6.56 6.46 6.40 f6.34 f6.28 f6.22 f6.05 5.47 f5.33 f5.27 5.21 5.15 f5.08 f5.01 4.45
+# Table 33, April 25, 1948: headed 46-85 and 86-47; the number is taken to change at Anniston.
+= T33 Birmingham - Anniston
+!C
+0 Birmingham;3 Boyles;15 Mt. Pinson;21 Village Springs;25 Remlap;28 Inland;37 Oneonta;39 Champion;42 Taits Gap;48 Altoona;54 Tumlin Gap;61 Ivalee;63 Moragne;65 Attalla;68 Alabama City;70 Gadsden (Ala.);82 Read's Mill;84 Duke;86 Wellington;90 Alexandria;94 Leatherwood;99 Anniston
+> t33e
+46 D a: @Birmingham 8.25 f8.33 9.02 9.18 9.24 f9.30 9.50 f9.56 f10.02 10.10 f10.24 f10.36 f10.43 10.51 10.58 11.08 - - 11.46 11.53 f12.01 12.20
+> t33w up
+47 D p: @Birmingham 5.50 f5.39 5.11 4.58 4.52 - 4.29 f4.21 f4.15 4.05 f3.51 f3.37 f3.32 3.25 3.07 3.00 - - 2.20 2.13 f2.05 1.45
+= T33b Anniston - Calera
+!C
+99 Anniston;107 Coldwater;113 Munford;116 McElderry;121 Ironaton;124 Stockdale;129 Talladega;138 Rendalia;144 Sycamore;151 Sylacauga;154 Gantt's Junction;161 Fayetteville;164 Talladega Springs;168 Mostellers;173 Shelby;184 Calera
+> t33bs
+85 D p: @Anniston 12.35 f12.53 1.05 - f1.17 - 1.40 f1.57 2.07 2.25 2.30 2.40 2.45 - 3.10 3.30
+> t33bn up
+86 D a: @Anniston 1.35 f1.15 1.05 - f12.50 - 12.32 f12.05 11.55 11.37 11.32 11.20 11.15 - 10.55 10.35
+= T37 Georgiana - Graceville
+!C
+0 Georgiana;9 McKenzie (Ala.);14 Brooks (Ala.);19 South;21 Red Level;27 River Falls;33 Andalusia;39 Sanford;45 Poley;48 Opp;55 Kinston;62 Pera;65 Samson;70 Marl;77 Geneva;83 Thurston;86 Black;89 Highnote;92 Esto;93 Noma;100 Graceville
+> t37s
+27 S a: @Georgiana 7.15 7.29 f7.38 - 7.53 8.06 8.24 f8.34 - 8.55 f9.10 f9.26 9.34 - 9.59 - 10.12 - f10.22 f10.25 10.40
+> t37n up
+28 S a: @Georgiana 2.35 2.10 f2.01 - 1.45 1.31 1.20 f1.07 - 12.50 f12.32 f12.16 12.10 - 11.47 - f11.33 - f11.21 f11.17 11.05
+# Louisville - Shelbyville - Bloomfield, mixed, Tuesdays and Fridays (Tables 32 and 43): Nos. 164 and 169 to Shelbyville, 166 and 167 beyond. They start at Baxter Avenue.
+= T32b Louisville - Shelbyville
+!C
+2 Baxter Avenue;9 St. Matthews;12 Lyndon;15 Anchorage;26 Simpsonville;34 Shelbyville
+> t32bs
+M164 Tue,Fri a: @Baxter Avenue 6.18 f6.30 - 6.42 f7.07 7.23
+> t32bn up
+M169 Tue,Fri p: @Baxter Avenue 1.10 f12.57 - 12.45 f12.21 12.05
+= T43 Shelbyville - Bloomfield
+!C
+19 Shelbyville;25 Logan;27 Finchville;29 Veech;31 Normandy;34 Yoder;36 Taylorsville;41 Wakefield;46 Bloomfield
+> t43s
+M166 Tue,Fri a: @Shelbyville 7.42 f8.10 f8.17 f8.25 f8.32 f8.43 8.50 f9.15 9.40
+> t43n up
+M167 Tue,Fri a: @Shelbyville 11.43 f11.12 f11.07 f11.00 f10.55 f10.49 10.34 f10.22 10.10
+# Page 553. Tables 46, 48, 49: freight service only. Table 40, February 1, 1948, Eastern time.
+= T40 Knoxville - Blue Ridge - Atlanta
+!E
+0 Knoxville;3 Kingsley;9 Singleton;12 Mentor;15 Louisville (Tenn.);22 Friendsville;24 Kiser;30 Greenback;31 Jena;35 McGhee;38 Vonore;42 Fagin;46 Madisonville (Tenn.);51 Gudger;56 Englewood;60 Addison;64 Etowah;69 Wetmore;71 Austral;75 Reliance;77 Hiwassee;82 Smith Creek;84 McFarland;90 Apalachia;95 Farner;98 Turtletown;101 Harbuck;106 Ducktown;111 Copperhill;115 Kyle;118 Galloway;119 Curtis;125 Blue Ridge;132 Cherry Log;134 White Path;140 Ellijay;150 Whitestone;154 Talking Rock;161 Jasper;165 Tate;168 Nelson;172 Ball Ground;174 Gober;178 Keithsburg;183 Canton;189 Holly Springs;191 Toonigh;195 Woodstock;200 Blackwells;203 Westoak;205 Elizabeth;207 Marietta;227 Atlanta
+> t40s
+1-k D a: @Knoxville 9.00 f9.09 f9.18 9.26 9.31 9.46 f9.50 10.04 10.10 f10.16 10.20 f10.27 10.34 f10.40 10.48 f10.56 11.05/11.12 f11.22 - 11.32 f11.37 - f11.53 f12.06 12.24 12.30 f12.38 12.48 1.05 f1.13 f1.19 f1.22 1.39 f1.54 f1.59 2.12 2.35 2.45 3.01 3.13 3.20 3.28 f3.34 f3.41 3.55 4.07 f4.11 4.19 f4.29 f4.36 f4.40 4.45 5.30
+> t40n up
+4-k D a: @Knoxville 4.50 f4.37 f4.26 4.20 4.12 3.58 f3.53 3.39 3.34 f3.26 3.23 f3.16 3.10 f3.03 2.55 f2.48 2.33/2.41 f2.21 - 2.12 f2.07 - f1.52 f1.41 1.24 1.18 f1.10 1.02 12.51 f12.40 f12.33 f12.29 12.15 f11.55 f11.49 11.36 11.12 11.02 10.48 10.36 10.28 10.20 f10.14 f10.06 9.54 9.40 f9.36 9.28 f9.18 f9.11 f9.06 9.03 8.15
+# Table 41, February 1, 1948: Nos. 21 - 24 go on under the same numbers from Louisville's trains (Table 29) after a wait at Corbin. Harlan is on a spur from Baxter: in and back; the second time at Baxter (8.36 a.m., 12.53 p.m.) is not entered.
+= T41 Corbin - Harlan
+!E
+0 Corbin;3 Siler;5 Grays;7 Rossland;11 Emanuel;12 Baileys;15 Heidrick;16 Barbourville;20 Artemus;22 Himyar;24 Flat Lick;25 Elys;27 Four Mile;30 Wallsend;31 Pineville;33 Harbell;36 Ponza;38 Page;39 Varilla;43 Miracle;46 Tejay;51 Blackmont;52 Cardinal;54 Molus;57 Layman;57.5 Coldiron;60 Wallins;64 Wilhoit;66 Emerling;67 Loyall;68 Baxter;70 Harlan
+> t41e
+23 D p: @Corbin 4.05 - f4.17 - f4.26 f4.31 f4.36 4.43 f4.51 - f4.59 f5.02 f5.07 f5.12 5.22 f5.29 f5.34 f5.38 f5.42 f5.49 5.56 6.06 - f6.14 - - 6.25 - - 6.47 6.51 7.05
+21 D a: @Corbin 5.00 - f5.14 - - - f5.33 5.48 5.54 - f6.03 f6.07 6.12 6.17 6.31 f6.38 f6.43 f6.46 - f6.56 7.03 7.14 - 7.23 - - 7.35 7.46 - 7.58 8.02 8.10
+> t41w up
+22 D p: @Corbin 4.15 - f4.00 - f3.50 f3.43 f3.38 3.34 f3.25 - f3.16 f3.12 f3.08 f3.03 2.58 2.40 f2.34 f2.30 f2.26 f2.19 2.12 2.02 - f1.52 - - 1.41 1.31 - 1.21 1.16 1.11
+24 D p: @Corbin 12.05 - f11.49 - - - f11.30 11.26 f11.17 - f11.10 f11.07 f11.03 f10.58 10.53 10.45 - f10.37 - - 10.20 10.10 - f10.01 - - 9.51 - - 9.35 9.30 9.25
+= T41b Harlan - Lynch
+!E
+70 Harlan;77 Rhea;79 Putney;80 Dillon;81 Laden;86 Totz;88 Dione;90 Hiram;92 Chad;94 Cumberland;96 Benham;98 Lynch
+> t41be
+21 D a: @Harlan 8.30 f8.46 f8.50 - - - f9.10 - f9.20 9.30 9.42 9.55
+> t41bw up
+22 D a: @Harlan 1.01 f12.39 f12.35 - - - f12.15 - f12.07 12.02 11.48 11.40
+= T42 Louisville - Springfield
+!C
+0 Louisville;3 South Louisville;13 Brooks;18 Shepherdsville;22 Bardstown Junction;24 Limestone Springs;25 Clermont;29 Lotus;32 Deatsville;33 Samuels;37 Bourbon Springs;37.5 Nazareth;40 Bardstown;45 Woodlawn (Ky.);49 Croakes;51 Booker;54 Valley Hill;59 Springfield (Ky.)
+> t42s
+M35 S a: @Louisville 7.00 7.09 f7.27 7.40 8.25 8.35 8.50 f9.00 9.25 9.34 f9.44 f9.47 9.55 f10.15 f10.25 f10.31 f10.41 10.55
+> t42n up
+M36 S a: @Louisville 2.40 2.19 1.58 1.45 1.30 1.15 1.10 f12.57 12.47 12.43 f12.33 f12.30 12.15 f11.57 f11.43 f11.36 f11.28 11.15
+= T44 Barbourville - Manchester
+!E
+0 Barbourville;1 Heidrick;7 Girdler;10 Fount;16 Jonsee;22 Garrard;23 Horse Creek Junction;24 Manchester
+> t44e
+M149 S a: @Barbourville 8.00 f8.05 f8.30 8.40 f8.55 9.10 - 9.20
+> t44w up
+M150 S p: @Barbourville 1.30 f1.15 f12.58 12.45 f12.30 12.15 f12.10 12.05
+= T45 Pineville - Norton
+!E
+31 Pineville;33 Harbell;40 Bear;44 Middlesboro;47 Cumberland Gap;50 Shawanee;55 Wheeler;62 Ewing;67 Rose Hill;71 Hagans;76 Hubbard Springs;81 Ocoonita;84 Ben Hur;88 Pennington;93 Dryden;99 Olinger;104 Big Stone Gap;108 Appalachia;114 Blackwood;116 Dorchester Junction;118 Norton
+> t45e
+11-n D a: @Pineville 6.43 6.49 f7.03 7.25 7.36 7.43 7.52 8.04 8.12 8.20 8.29 8.38 8.45 9.01 9.09 9.18 9.27 9.45 9.56 10.00 10.15
+> t45w up
+12-n D a: @Pineville 2.30 2.22 f2.09 2.02 1.43 1.36 1.26 1.14 1.04 12.54 12.45 12.37 12.29 12.21 12.12 12.02 11.53 11.45 f11.34 11.30 11.25
+= T47 McLeansboro - Shawneetown
+!C
+0 McLeansboro;4 Hoodville;8 Dales;12 Broughton;21 Eldorado;23 Grayson;24 Brooklyn;29 Equality;32 Lawler;35 Junction;41 Shawneetown
+> t47s
+M35-s D a: @McLeansboro 7.15 - f7.30 f7.55 8.20 f8.30 - f8.45 f8.55 9.05 9.35
+> t47n up
+M34 D a: @McLeansboro 12.50 - f11.50 f11.35 11.00 f10.50 - f10.38 f10.28 10.18 10.00

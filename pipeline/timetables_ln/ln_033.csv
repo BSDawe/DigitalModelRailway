@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=203 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=205 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=207 dir=down days="Sat" kind=mixed
+#train col=c3 num=202 dir=up days="ex Sun" kind=mixed
+#train col=c4 num=204 dir=up days="ex Sun" kind=mixed
+#train col=c5 num=206 dir=up days="Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Park City, Ky.|LN_PARK_CITY_KY",1,E,11.00a,5.10p,6.10p,10.24a,4.20p,6.00p
+3.0,"Stovall, Ky.|LN_STOVALL_KY",0,E,f11.10a,f5.18p,,f10.13a,f4.10p,
+10.0,"Glasgow, Ky.|LN_GLASGOW_KY",1,E,11.30a,5.30p,6.25p,10.00a,3.55p,5.40p

@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=164 dir=down days="Tue,Fri" kind=mixed
+#train col=c1 num=169 dir=up days="Tue,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Baxter Avenue, Ky.|LN_BAXTER_AVENUE_KY",1,E,7.18a,2.10p
+3.9,"St. Matthews, Ky.|LN_ST_MATTHEWS_KY",0,E,f7.30a,f1.57p
+9.9,"Anchorage, Ky.|CO_ANCHORAGE_KY",1,E,7.42a,1.45p
+20.9,"Simpsonville, Ky.|LN_SIMPSONVILLE_KY",0,E,f8.07a,f1.21p
+28.9,"Shelbyville, Ky.|LN_SHELBYVILLE_KY",1,E,8.23a,1.05p

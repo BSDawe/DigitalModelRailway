@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=32 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hartford, Ky.|LN_HARTFORD_KY",1,E,12.20p,11.55a
+6.0,"Centertown, Ky.|LN_CENTERTOWN_KY",0,E,f12.35p,f11.40a
+11.0,"Kronos, Ky.|LN_KRONOS_KY",0,E,f12.55p,f11.20a
+15.0,"Moorman, Ky.|LN_MOORMAN_KY",0,E,1.15p,11.00a
+19.0,"Bremen, Ky.|LN_BREMEN_KY",0,E,f1.30p,f10.45a
+21.0,"Lynn City, Ky.|LN_LYNN_CITY_KY",0,E,f1.45p,f10.30a
+23.0,"Millport, Ky.|LN_MILLPORT_KY",0,E,f2.15p,f10.00a
+30.0,"Anton, Ky.|LN_ANTON_KY",0,E,f2.35p,f9.40a
+36.0,"Madisonville, Ky.|LN_MADISONVILLE_KY",1,E,3.10p,9.15a
+40.0,"Earlington, Ky.|LN_EARLINGTON_KY",1,E,3.20p,9.00a

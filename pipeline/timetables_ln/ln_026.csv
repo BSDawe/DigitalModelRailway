@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=149 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=150 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Barbourville, Ky.|LN_BARBOURVILLE_KY",1,E,8.00a,1.30p
+1.0,"Heidrick, Ky.|LN_HEIDRICK_KY",0,E,f8.05a,f1.15p
+7.0,"Girdler, Ky.|LN_GIRDLER_KY",0,E,f8.30a,f12.58p
+10.0,"Fount, Ky.|LN_FOUNT_KY",0,E,8.40a,12.45p
+16.0,"Jonsee, Ky.|LN_JONSEE_KY",0,E,f8.55a,f12.30p
+22.0,"Garrard, Ky.|LN_GARRARD_KY",0,E,9.10a,12.15p
+23.0,"Horse Creek Junction, Ky.|LN_HORSE_CREEK_JUNCTION_KY",0,E,,f12.10p
+24.0,"Manchester, Ky.|LN_MANCHESTER_KY",1,E,9.20a,12.05p

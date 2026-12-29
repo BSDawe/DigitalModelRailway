@@ -1,0 +1,5926 @@
+{
+"lines": [
+{
+"key": "ln_001",
+"road": "ln",
+"ends": [
+"Cincinnati",
+"New Orleans"
+],
+"src": [
+"t01",
+"t08",
+"t30"
+],
+"n": 18
+},
+{
+"key": "ln_002",
+"road": "ln",
+"ends": [
+"Cincinnati",
+"Montgomery"
+],
+"src": [
+"t01",
+"t01b",
+"t08"
+],
+"n": 4
+},
+{
+"key": "ln_037",
+"road": "ln",
+"ends": [
+"Louisville",
+"Lynch"
+],
+"src": [
+"t29",
+"t41",
+"t41b"
+],
+"n": 4
+},
+{
+"key": "ln_004",
+"road": "ln",
+"ends": [
+"Cincinnati",
+"Atlanta"
+],
+"src": [
+"t28",
+"t28s"
+],
+"n": 7
+},
+{
+"key": "ln_005",
+"road": "ln",
+"ends": [
+"St. Louis",
+"Nashville"
+],
+"src": [
+"t20"
+],
+"n": 16
+},
+{
+"key": "ln_006",
+"road": "ln",
+"ends": [
+"Bowling Green",
+"Memphis"
+],
+"src": [
+"t11"
+],
+"n": 6
+},
+{
+"key": "ln_007",
+"road": "ln",
+"ends": [
+"Knoxville",
+"Atlanta"
+],
+"src": [
+"t40"
+],
+"n": 2
+},
+{
+"key": "ln_038",
+"road": "ln",
+"ends": [
+"Selma",
+"Chattahoochee"
+],
+"src": [
+"t58",
+"t69"
+],
+"n": 6
+},
+{
+"key": "ln_009",
+"road": "ln",
+"ends": [
+"Cincinnati",
+"Knoxville"
+],
+"src": [
+"t28",
+"t28j",
+"t28k"
+],
+"n": 2
+},
+{
+"key": "ln_010",
+"road": "ln",
+"ends": [
+"Lexington",
+"Fleming"
+],
+"src": [
+"t57"
+],
+"n": 4
+},
+{
+"key": "ln_011",
+"road": "ln",
+"ends": [
+"Evansville",
+"Louisville"
+],
+"src": [
+"t14"
+],
+"n": 6
+},
+{
+"key": "ln_012",
+"road": "ln",
+"ends": [
+"Corbin",
+"Cincinnati"
+],
+"src": [
+"t28",
+"t28x",
+"t28z",
+"t57"
+],
+"n": 2
+},
+{
+"key": "ln_013",
+"road": "ln",
+"ends": [
+"Louisville",
+"Lexington"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "ln_014",
+"road": "ln",
+"ends": [
+"Birmingham",
+"Anniston"
+],
+"src": [
+"t33"
+],
+"n": 2
+},
+{
+"key": "ln_015",
+"road": "ln",
+"ends": [
+"Georgiana",
+"Graceville"
+],
+"src": [
+"t37"
+],
+"n": 2
+},
+{
+"key": "ln_016",
+"road": "ln",
+"ends": [
+"Pineville",
+"Norton"
+],
+"src": [
+"t45"
+],
+"n": 2
+},
+{
+"key": "ln_017",
+"road": "ln",
+"ends": [
+"Columbia",
+"Florence"
+],
+"src": [
+"t68"
+],
+"n": 2
+},
+{
+"key": "ln_018",
+"road": "ln",
+"ends": [
+"Louisville",
+"Springfield"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "ln_019",
+"road": "ln",
+"ends": [
+"Anniston",
+"Calera"
+],
+"src": [
+"t33b"
+],
+"n": 2
+},
+{
+"key": "ln_020",
+"road": "ln",
+"ends": [
+"Gallatin",
+"Scottsville"
+],
+"src": [
+"t02"
+],
+"n": 2
+},
+{
+"key": "ln_039",
+"road": "ln",
+"ends": [
+"Myrtlewood",
+"Selma"
+],
+"src": [
+"t04"
+],
+"n": 2
+},
+{
+"key": "ln_022",
+"road": "ln",
+"ends": [
+"McLeansboro",
+"Shawneetown"
+],
+"src": [
+"t47"
+],
+"n": 2
+},
+{
+"key": "ln_023",
+"road": "ln",
+"ends": [
+"Hartford",
+"Earlington"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "ln_024",
+"road": "ln",
+"ends": [
+"Shelbyville",
+"Bloomfield"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "ln_025",
+"road": "ln",
+"ends": [
+"Lebanon",
+"Greensburg"
+],
+"src": [
+"t72"
+],
+"n": 2
+},
+{
+"key": "ln_026",
+"road": "ln",
+"ends": [
+"Barbourville",
+"Manchester"
+],
+"src": [
+"t44"
+],
+"n": 2
+},
+{
+"key": "ln_027",
+"road": "ln",
+"ends": [
+"Earlington",
+"Clay"
+],
+"src": [
+"t22"
+],
+"n": 2
+},
+{
+"key": "ln_028",
+"road": "ln",
+"ends": [
+"Baxter Avenue",
+"Shelbyville"
+],
+"src": [
+"t32b"
+],
+"n": 2
+},
+{
+"key": "ln_029",
+"road": "ln",
+"ends": [
+"Bay Minette",
+"Foley"
+],
+"src": [
+"t59"
+],
+"n": 2
+},
+{
+"key": "ln_030",
+"road": "ln",
+"ends": [
+"Murphy",
+"Blue Ridge"
+],
+"src": [
+"t60"
+],
+"n": 2
+},
+{
+"key": "ln_031",
+"road": "ln",
+"ends": [
+"Elkton",
+"Guthrie"
+],
+"src": [
+"t23"
+],
+"n": 2
+},
+{
+"key": "ln_032",
+"road": "ln",
+"ends": [
+"Athens",
+"Tellico Plains"
+],
+"src": [
+"t74"
+],
+"n": 2
+},
+{
+"key": "ln_033",
+"road": "ln",
+"ends": [
+"Park City",
+"Glasgow"
+],
+"src": [
+"t15"
+],
+"n": 6
+},
+{
+"key": "ln_034",
+"road": "ln",
+"ends": [
+"Camden",
+"Nadawah"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "ln_035",
+"road": "ln",
+"ends": [
+"Etowah",
+"Athens"
+],
+"src": [
+"t28s",
+"t74"
+],
+"n": 1
+},
+{
+"key": "ln_036",
+"road": "ln",
+"ends": [
+"Rogana",
+"Hartsville"
+],
+"src": [
+"t02h"
+],
+"n": 2
+}
+],
+"stations": {
+"NYC_CINCINNATI_UNION_TERMINAL_OHIO": {
+"name": "Cincinnati, Ohio",
+"p": [
+-84.538513,
+39.1096
+]
+},
+"CO_COVINGTON_KY": {
+"name": "Covington, Ky.",
+"p": [
+-84.513055,
+39.082446
+]
+},
+"LN_LATONIA_KY": {
+"name": "Latonia, Ky.",
+"p": [
+-84.501158,
+39.055787
+]
+},
+"LN_WALTON_KY": {
+"name": "Walton, Ky.",
+"p": [
+-84.610798,
+38.875486
+]
+},
+"LN_VERONA_KY": {
+"name": "Verona, Ky.",
+"p": [
+-84.647385,
+38.818217
+]
+},
+"LN_ZION_KY": {
+"name": "Zion, Ky.",
+"p": [
+-84.713092,
+38.75036
+]
+},
+"LN_ELLISTON_KY": {
+"name": "Elliston, Ky.",
+"p": [
+-84.739811,
+38.733671
+]
+},
+"LN_GLENCOE_KY": {
+"name": "Glencoe, Ky.",
+"p": [
+-84.818575,
+38.715053
+]
+},
+"LN_SPARTA_KY": {
+"name": "Sparta, Ky.",
+"p": [
+-84.911093,
+38.674714
+]
+},
+"LN_SANDERS_KY": {
+"name": "Sanders, Ky.",
+"p": [
+-84.940462,
+38.660266
+]
+},
+"LN_WORTHVILLE_KY": {
+"name": "Worthville, Ky.",
+"p": [
+-85.063716,
+38.610861
+]
+},
+"LN_ENGLISH_KY": {
+"name": "English, Ky.",
+"p": [
+-85.124607,
+38.625867
+]
+},
+"LN_CAMPBELLSBURG_KY": {
+"name": "Campbellsburg, Ky.",
+"p": [
+-85.203219,
+38.523302
+]
+},
+"LN_SULPHUR_KY": {
+"name": "Sulphur, Ky.",
+"p": [
+-85.275312,
+38.491092
+]
+},
+"LN_LAGRANGE_KY": {
+"name": "Lagrange, Ky.",
+"p": [
+-85.379133,
+38.40748
+]
+},
+"LN_PEWEE_VALLEY_KY": {
+"name": "Pewee Valley, Ky.",
+"p": [
+-85.487365,
+38.310938
+]
+},
+"CO_ANCHORAGE_KY": {
+"name": "Anchorage, Ky.",
+"p": [
+-85.533229,
+38.262573
+]
+},
+"LN_ST_MATTHEWS_KY": {
+"name": "St. Matthews, Ky.",
+"p": [
+-85.655855,
+38.253522
+]
+},
+"LN_BAXTER_AVENUE_KY": {
+"name": "Baxter Avenue, Ky.",
+"p": [
+-85.72675,
+38.252793
+]
+},
+"PRR_LOUISVILLE_10TH_AND_BROADWAY_KY": {
+"name": "Louisville, Ky.",
+"p": [
+-85.768858,
+38.24643
+]
+},
+"LN_SHEPHERDSVILLE_KY": {
+"name": "Shepherdsville, Ky.",
+"p": [
+-85.714519,
+37.987703
+]
+},
+"LN_LEBANON_JUNCTION_KY": {
+"name": "Lebanon Junction, Ky.",
+"p": [
+-85.733045,
+37.834629
+]
+},
+"LN_COLESBURG_KY": {
+"name": "Colesburg, Ky.",
+"p": [
+-85.771741,
+37.78765
+]
+},
+"LN_ELIZABETHTOWN_KY": {
+"name": "Elizabethtown, Ky.",
+"p": [
+-85.854218,
+37.692642
+]
+},
+"LN_GLENDALE_KY": {
+"name": "Glendale, Ky.",
+"p": [
+-85.904592,
+37.59284
+]
+},
+"LN_HOMELAND_KY": {
+"name": "Homeland, Ky.",
+"p": [
+-85.903941,
+37.578768
+]
+},
+"LN_NOLIN_KY": {
+"name": "Nolin, Ky.",
+"p": [
+-85.899321,
+37.549982
+]
+},
+"LN_SONORA_KY": {
+"name": "Sonora, Ky.",
+"p": [
+-85.892531,
+37.520895
+]
+},
+"LN_UPTON_KY": {
+"name": "Upton, Ky.",
+"p": [
+-85.894601,
+37.464489
+]
+},
+"LN_BONNIEVILLE_KY": {
+"name": "Bonnieville, Ky.",
+"p": [
+-85.904686,
+37.367912
+]
+},
+"LN_MUNFORDVILLE_KY": {
+"name": "Munfordville, Ky.",
+"p": [
+-85.903596,
+37.274008
+]
+},
+"LN_ROWLETTS_KY": {
+"name": "Rowletts, Ky.",
+"p": [
+-85.893772,
+37.246936
+]
+},
+"LN_HORSE_CAVE_KY": {
+"name": "Horse Cave, Ky.",
+"p": [
+-85.907708,
+37.179849
+]
+},
+"LN_CAVE_CITY_KY": {
+"name": "Cave City, Ky.",
+"p": [
+-85.958675,
+37.13963
+]
+},
+"LN_PARK_CITY_KY": {
+"name": "Park City, Ky.",
+"p": [
+-86.046024,
+37.093127
+]
+},
+"LN_ROCKY_HILL_KY": {
+"name": "Rocky Hill, Ky.",
+"p": [
+-86.131583,
+37.07117
+]
+},
+"LN_SMITHS_GROVE_KY": {
+"name": "Smith's Grove, Ky.",
+"p": [
+-86.198954,
+37.054034
+]
+},
+"LN_OAKLAND_KY": {
+"name": "Oakland, Ky.",
+"p": [
+-86.234243,
+37.045948
+]
+},
+"LN_SUNNYSIDE_KY": {
+"name": "Sunnyside, Ky.",
+"p": [
+-86.302176,
+37.030542
+]
+},
+"LN_BRISTOW_KY": {
+"name": "Bristow, Ky.",
+"p": [
+-86.355142,
+37.019995
+]
+},
+"LN_BOWLING_GREEN_KY": {
+"name": "Bowling Green, Ky.",
+"p": [
+-86.439543,
+36.999893
+]
+},
+"LN_RICH_POND_KY": {
+"name": "Rich Pond, Ky.",
+"p": [
+-86.506847,
+36.895404
+]
+},
+"LN_WOODBURN_KY": {
+"name": "Woodburn, Ky.",
+"p": [
+-86.529638,
+36.837444
+]
+},
+"LN_SALMON_KY": {
+"name": "Salmon, Ky.",
+"p": [
+-86.561335,
+36.782488
+]
+},
+"LN_FRANKLIN_KY": {
+"name": "Franklin, Ky.",
+"p": [
+-86.575166,
+36.723645
+]
+},
+"LN_MITCHELLVILLE_TN": {
+"name": "Mitchellville, Tenn.",
+"p": [
+-86.540871,
+36.633115
+]
+},
+"LN_PORTLAND_TN": {
+"name": "Portland, Tenn.",
+"p": [
+-86.515466,
+36.582228
+]
+},
+"LN_FOUNTAIN_HEAD_TN": {
+"name": "Fountain Head, Tenn.",
+"p": [
+-86.499066,
+36.55446
+]
+},
+"LN_SOUTH_TUNNEL_TN": {
+"name": "South Tunnel, Tenn.",
+"p": [
+-86.467637,
+36.475842
+]
+},
+"LN_GALLATIN_TN": {
+"name": "Gallatin, Tenn.",
+"p": [
+-86.452312,
+36.389061
+]
+},
+"LN_HENDERSONVILLE_TN": {
+"name": "Hendersonville, Tenn.",
+"p": [
+-86.622339,
+36.30775
+]
+},
+"LN_EDENWOLD_TN": {
+"name": "Edenwold, Tenn.",
+"p": [
+-86.690224,
+36.28981
+]
+},
+"LN_AMQUI_TN": {
+"name": "Amqui, Tenn.",
+"p": [
+-86.713865,
+36.267107
+]
+},
+"LN_NASHVILLE_TN": {
+"name": "Nashville, Tenn.",
+"p": [
+-86.785167,
+36.156886
+]
+},
+"LN_FRANKLIN_TN": {
+"name": "Franklin, Tenn.",
+"p": [
+-86.865569,
+35.921173
+]
+},
+"LN_THOMPSONS_TN": {
+"name": "Thompsons, Tenn.",
+"p": [
+-86.913877,
+35.800491
+]
+},
+"LN_SPRING_HILL_TN": {
+"name": "Spring Hill, Tenn.",
+"p": [
+-86.935661,
+35.765059
+]
+},
+"LN_CARTERS_CREEK_TN": {
+"name": "Carter's Creek, Tenn.",
+"p": [
+-86.994961,
+35.716561
+]
+},
+"LN_COLUMBIA_TN": {
+"name": "Columbia, Tenn.",
+"p": [
+-87.037152,
+35.607711
+]
+},
+"LN_PLEASANT_GROVE_TN": {
+"name": "Pleasant Grove, Tenn.",
+"p": [
+-86.986172,
+35.488881
+]
+},
+"LN_LYNNVILLE_TN": {
+"name": "Lynnville, Tenn.",
+"p": [
+-87.005801,
+35.377099
+]
+},
+"LN_BUFORDS_TN": {
+"name": "Bufords, Tenn.",
+"p": [
+-87.025832,
+35.330681
+]
+},
+"LN_RIVERSBURG_TN": {
+"name": "Riversburg, Tenn.",
+"p": [
+-87.046319,
+35.276787
+]
+},
+"LN_WALES_TN": {
+"name": "Wales, Tenn.",
+"p": [
+-87.082832,
+35.24797
+]
+},
+"LN_PULASKI_TN": {
+"name": "Pulaski, Tenn.",
+"p": [
+-87.041637,
+35.19638
+]
+},
+"LN_ASPEN_HILL_TN": {
+"name": "Aspen Hill, Tenn.",
+"p": [
+-87.003782,
+35.100241
+]
+},
+"LN_PROSPECT_TN": {
+"name": "Prospect, Tenn.",
+"p": [
+-87.002709,
+35.029053
+]
+},
+"LN_VETO_AL": {
+"name": "Veto, Ala.",
+"p": [
+-86.988678,
+34.994258
+]
+},
+"LN_ELKMONT_AL": {
+"name": "Elkmont, Ala.",
+"p": [
+-86.973369,
+34.929011
+]
+},
+"LN_ATHENS_AL": {
+"name": "Athens, Ala.",
+"p": [
+-86.969674,
+34.806123
+]
+},
+"LN_TANNER_AL": {
+"name": "Tanner, Ala.",
+"p": [
+-86.971091,
+34.731952
+]
+},
+"SOU_DECATUR_AL": {
+"name": "Decatur, Ala.",
+"p": [
+-86.985504,
+34.614305
+]
+},
+"LN_LEWISBURG_TN": {
+"name": "Lewisburg, Tenn.",
+"p": [
+-86.80104,
+35.453154
+]
+},
+"LN_ARDMORE_TN": {
+"name": "Ardmore, Tenn.",
+"p": [
+-86.847204,
+34.992092
+]
+},
+"LN_BIRMINGHAM_AL": {
+"name": "Birmingham, Ala.",
+"p": [
+-86.806513,
+33.512375
+]
+},
+"LN_HARTSELLE_AL": {
+"name": "Hartselle, Ala.",
+"p": [
+-86.933093,
+34.443939
+]
+},
+"LN_FALKVILLE_AL": {
+"name": "Falkville, Ala.",
+"p": [
+-86.90736,
+34.369035
+]
+},
+"LN_WILHITES_AL": {
+"name": "Wilhites, Ala.",
+"p": [
+-86.892833,
+34.310522
+]
+},
+"LN_CULLMAN_AL": {
+"name": "Cullman, Ala.",
+"p": [
+-86.842109,
+34.174864
+]
+},
+"LN_HANCEVILLE_AL": {
+"name": "Hanceville, Ala.",
+"p": [
+-86.751849,
+34.063838
+]
+},
+"LN_GARDEN_CITY_AL": {
+"name": "Garden City, Ala.",
+"p": [
+-86.747013,
+34.014998
+]
+},
+"LN_BLOUNT_SPRINGS_AL": {
+"name": "Blount Springs, Ala.",
+"p": [
+-86.782126,
+33.931127
+]
+},
+"LN_HAYDEN_AL": {
+"name": "Hayden, Ala.",
+"p": [
+-86.757689,
+33.893032
+]
+},
+"LN_TRAFFORD_AL": {
+"name": "Trafford, Ala.",
+"p": [
+-86.743126,
+33.818684
+]
+},
+"LN_MONMOUTH_AL": {
+"name": "Monmouth, Ala.",
+"p": [
+-86.748063,
+33.736151
+]
+},
+"LN_BOYLES_AL": {
+"name": "Boyles, Ala.",
+"p": [
+-86.789452,
+33.556654
+]
+},
+"LN_MAGELLA_AL": {
+"name": "Magella, Ala.",
+"p": [
+-86.833632,
+33.479421
+]
+},
+"LN_OXMOOR_AL": {
+"name": "Oxmoor, Ala.",
+"p": [
+-86.848291,
+33.430756
+]
+},
+"LN_PARKWOOD_AL": {
+"name": "Parkwood, Ala.",
+"p": [
+-86.874827,
+33.355246
+]
+},
+"LN_HELENA_AL": {
+"name": "Helena, Ala.",
+"p": [
+-86.843545,
+33.296362
+]
+},
+"LN_LONGVIEW_AL": {
+"name": "Longview, Ala.",
+"p": [
+-86.779593,
+33.19971
+]
+},
+"LN_CALERA_AL": {
+"name": "Calera, Ala.",
+"p": [
+-86.751433,
+33.102934
+]
+},
+"LN_MINOOKA_AL": {
+"name": "Minooka, Ala.",
+"p": [
+-86.757877,
+33.052338
+]
+},
+"LN_JEMISON_AL": {
+"name": "Jemison, Ala.",
+"p": [
+-86.746309,
+32.959758
+]
+},
+"LN_LOMAX_AL": {
+"name": "Lomax, Ala.",
+"p": [
+-86.659182,
+32.876395
+]
+},
+"LN_CLANTON_AL": {
+"name": "Clanton, Ala.",
+"p": [
+-86.632069,
+32.838613
+]
+},
+"LN_VERBENA_AL": {
+"name": "Verbena, Ala.",
+"p": [
+-86.511734,
+32.753013
+]
+},
+"LN_MOUNTAIN_CREEK_AL": {
+"name": "Mountain Creek, Ala.",
+"p": [
+-86.481534,
+32.709455
+]
+},
+"LN_DEATSVILLE_AL": {
+"name": "Deatsville, Ala.",
+"p": [
+-86.397657,
+32.606964
+]
+},
+"LN_SPEIGENER_AL": {
+"name": "Speigener, Ala.",
+"p": [
+-86.347901,
+32.58666
+]
+},
+"LN_ELMORE_AL": {
+"name": "Elmore, Ala.",
+"p": [
+-86.314296,
+32.541263
+]
+},
+"LN_COOSADA_AL": {
+"name": "Coosada, Ala.",
+"p": [
+-86.331047,
+32.49803
+]
+},
+"LN_PRATTVILLE_JUNCTION_AL": {
+"name": "Prattville Junction, Ala.",
+"p": [
+-86.342136,
+32.469903
+]
+},
+"LN_MONTGOMERY_AL": {
+"name": "Montgomery, Ala.",
+"p": [
+-86.314283,
+32.380886
+]
+},
+"LN_MCGEHEES_AL": {
+"name": "McGehees, Ala.",
+"p": [
+-86.374569,
+32.26999
+]
+},
+"LN_TYSON_AL": {
+"name": "Tyson, Ala.",
+"p": [
+-86.438836,
+32.186966
+]
+},
+"LN_LETOHATCHIE_AL": {
+"name": "Letohatchie, Ala.",
+"p": [
+-86.487378,
+32.130776
+]
+},
+"LN_CALHOUN_AL": {
+"name": "Calhoun, Ala.",
+"p": [
+-86.54564,
+32.049885
+]
+},
+"LN_FORT_DEPOSIT_AL": {
+"name": "Fort Deposit, Ala.",
+"p": [
+-86.578148,
+31.985182
+]
+},
+"LN_SEARCY_AL": {
+"name": "Searcy, Ala.",
+"p": [
+-86.605732,
+31.915326
+]
+},
+"LN_GREENVILLE_AL": {
+"name": "Greenville, Ala.",
+"p": [
+-86.627627,
+31.830052
+]
+},
+"LN_BOLLING_AL": {
+"name": "Bolling, Ala.",
+"p": [
+-86.701751,
+31.721364
+]
+},
+"LN_CHAPMAN_AL": {
+"name": "Chapman, Ala.",
+"p": [
+-86.715905,
+31.674433
+]
+},
+"LN_GEORGIANA_AL": {
+"name": "Georgiana, Ala.",
+"p": [
+-86.741914,
+31.636482
+]
+},
+"LN_GARLAND_AL": {
+"name": "Garland, Ala.",
+"p": [
+-86.822173,
+31.557127
+]
+},
+"LN_OWASSA_AL": {
+"name": "Owassa, Ala.",
+"p": [
+-86.923902,
+31.491843
+]
+},
+"LN_EVERGREEN_AL": {
+"name": "Evergreen, Ala.",
+"p": [
+-86.955372,
+31.433159
+]
+},
+"LN_CASTLEBERRY_AL": {
+"name": "Castleberry, Ala.",
+"p": [
+-87.019684,
+31.299306
+]
+},
+"LN_KIRKLAND_AL": {
+"name": "Kirkland, Ala.",
+"p": [
+-87.030223,
+31.190194
+]
+},
+"LN_BREWTON_AL": {
+"name": "Brewton, Ala.",
+"p": [
+-87.070021,
+31.105988
+]
+},
+"LN_POLLARD_AL": {
+"name": "Pollard, Ala.",
+"p": [
+-87.173937,
+31.027451
+]
+},
+"LN_FLOMATON_AL": {
+"name": "Flomaton, Ala.",
+"p": [
+-87.257749,
+30.999393
+]
+},
+"LN_CANOE_AL": {
+"name": "Canoe, Ala.",
+"p": [
+-87.409978,
+31.02664
+]
+},
+"LN_ATMORE_AL": {
+"name": "Atmore, Ala.",
+"p": [
+-87.493191,
+31.02414
+]
+},
+"LN_PERDIDO_AL": {
+"name": "Perdido, Ala.",
+"p": [
+-87.62756,
+31.008422
+]
+},
+"LN_DYAS_AL": {
+"name": "Dyas, Ala.",
+"p": [
+-87.675185,
+30.961958
+]
+},
+"LN_BAY_MINETTE_AL": {
+"name": "Bay Minette, Ala.",
+"p": [
+-87.772223,
+30.881201
+]
+},
+"SOU_MOBILE_AL": {
+"name": "Mobile, Ala.",
+"p": [
+-88.038044,
+30.689453
+]
+},
+"LN_NAVCO_AL": {
+"name": "Navco, Ala.",
+"p": [
+-88.105816,
+30.631241
+]
+},
+"LN_THEODORE_AL": {
+"name": "Theodore, Ala.",
+"p": [
+-88.173414,
+30.546874
+]
+},
+"LN_ST_ELMO_AL": {
+"name": "St. Elmo, Ala.",
+"p": [
+-88.253466,
+30.502424
+]
+},
+"LN_GRAND_BAY_AL": {
+"name": "Grand Bay, Ala.",
+"p": [
+-88.342082,
+30.476739
+]
+},
+"LN_PASCAGOULA_MS": {
+"name": "Pascagoula, Miss.",
+"p": [
+-88.558112,
+30.367453
+]
+},
+"LN_GAUTIER_MS": {
+"name": "Gautier, Miss.",
+"p": [
+-88.613794,
+30.378188
+]
+},
+"LN_FONTAINEBLEAU_MS": {
+"name": "Fontainebleau, Miss.",
+"p": [
+-88.721279,
+30.39989
+]
+},
+"LN_OCEAN_SPRINGS_MS": {
+"name": "Ocean Springs, Miss.",
+"p": [
+-88.826689,
+30.415435
+]
+},
+"LN_BILOXI_MS": {
+"name": "Biloxi, Miss.",
+"p": [
+-88.892362,
+30.398945
+]
+},
+"LN_EDGEWATER_PARK_MS": {
+"name": "Edgewater Park, Miss.",
+"p": [
+-88.989681,
+30.395543
+]
+},
+"LN_MISSISSIPPI_CITY_MS": {
+"name": "Mississippi City, Miss.",
+"p": [
+-89.035708,
+30.384347
+]
+},
+"LN_GULFPORT_MS": {
+"name": "Gulfport, Miss.",
+"p": [
+-89.094841,
+30.368971
+]
+},
+"LN_LONG_BEACH_MS": {
+"name": "Long Beach, Miss.",
+"p": [
+-89.152394,
+30.350312
+]
+},
+"LN_PASS_CHRISTIAN_MS": {
+"name": "Pass Christian, Miss.",
+"p": [
+-89.249088,
+30.318361
+]
+},
+"LN_HENDERSONS_POINT_MS": {
+"name": "Henderson's Point, Miss.",
+"p": [
+-89.290743,
+30.309075
+]
+},
+"LN_BAY_ST_LOUIS_MS": {
+"name": "Bay St. Louis, Miss.",
+"p": [
+-89.331755,
+30.309243
+]
+},
+"LN_WAVELAND_MS": {
+"name": "Waveland, Miss.",
+"p": [
+-89.376397,
+30.286857
+]
+},
+"LN_LAKESHORE_MS": {
+"name": "Lakeshore, Miss.",
+"p": [
+-89.437662,
+30.25327
+]
+},
+"LN_CLAIBORNE_MS": {
+"name": "Claiborne, Miss.",
+"p": [
+-89.529101,
+30.197897
+]
+},
+"LN_ENGLISH_LOOKOUT_LA": {
+"name": "English Lookout, La.",
+"p": [
+-89.55535,
+30.182022
+]
+},
+"LN_RIGOLETS_MS": {
+"name": "Rigolets, Miss.",
+"p": [
+-89.642695,
+30.14867
+]
+},
+"LN_LAKE_CATHERINE_LA": {
+"name": "Lake Catherine, La.",
+"p": [
+-89.71044,
+30.113564
+]
+},
+"LN_CHEF_MENTEUR_LA": {
+"name": "Chef Menteur, La.",
+"p": [
+-89.798112,
+30.065739
+]
+},
+"LN_NEW_ORLEANS_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.064232,
+29.950155
+]
+},
+"LN_TROUSDALE_TN": {
+"name": "Trousdale, Tenn.",
+"p": [
+-86.396035,
+36.402399
+]
+},
+"LN_DESHA_TN": {
+"name": "Desha, Tenn.",
+"p": [
+-86.358388,
+36.433178
+]
+},
+"LN_ROGANA_TN": {
+"name": "Rogana, Tenn.",
+"p": [
+-86.327937,
+36.448229
+]
+},
+"LN_BETHPAGE_TN": {
+"name": "Bethpage, Tenn.",
+"p": [
+-86.3052,
+36.485633
+]
+},
+"LN_BRANSFORD_TN": {
+"name": "Bransford, Tenn.",
+"p": [
+-86.266226,
+36.512611
+]
+},
+"LN_WESTMORELAND_TN": {
+"name": "Westmoreland, Tenn.",
+"p": [
+-86.246925,
+36.561555
+]
+},
+"LN_SUGAR_GROVE_KY": {
+"name": "Sugar Grove, Ky.",
+"p": [
+-86.267616,
+36.626183
+]
+},
+"LN_ADOLPHUS_KY": {
+"name": "Adolphus, Ky.",
+"p": [
+-86.259232,
+36.652722
+]
+},
+"LN_PETROLEUM_KY": {
+"name": "Petroleum, Ky.",
+"p": [
+-86.249753,
+36.692879
+]
+},
+"LN_SCOTTSVILLE_KY": {
+"name": "Scottsville, Ky.",
+"p": [
+-86.185716,
+36.750266
+]
+},
+"LN_HARTSVILLE_TN": {
+"name": "Hartsville, Tenn.",
+"p": [
+-86.163889,
+36.39477
+]
+},
+"LN_MYRTLEWOOD_AL": {
+"name": "Myrtlewood, Ala.",
+"p": [
+-87.945924,
+32.262519
+]
+},
+"LN_LINDEN_AL": {
+"name": "Linden, Ala.",
+"p": [
+-87.798297,
+32.2986
+]
+},
+"LN_THOMASTON_AL": {
+"name": "Thomaston, Ala.",
+"p": [
+-87.62572,
+32.264237
+]
+},
+"LN_CONSUL_AL": {
+"name": "Consul, Ala.",
+"p": [
+-87.539779,
+32.263939
+]
+},
+"LN_CENTRAL_MILLS_AL": {
+"name": "Central Mills, Ala.",
+"p": [
+-87.426468,
+32.283657
+]
+},
+"LN_BLALOCK_AL": {
+"name": "Blalock, Ala.",
+"p": [
+-87.383563,
+32.307684
+]
+},
+"LN_MARTIN_AL": {
+"name": "Martin, Ala.",
+"p": [
+-87.306416,
+32.313185
+]
+},
+"LN_ORRVILLE_AL": {
+"name": "Orrville, Ala.",
+"p": [
+-87.249656,
+32.308958
+]
+},
+"LN_HAZEN_AL": {
+"name": "Hazen, Ala.",
+"p": [
+-87.202705,
+32.339714
+]
+},
+"LN_BELOIT_AL": {
+"name": "Beloit, Ala.",
+"p": [
+-87.149069,
+32.355227
+]
+},
+"SOU_SELMA_AL": {
+"name": "Selma, Ala.",
+"p": [
+-87.016051,
+32.414813
+]
+},
+"LN_MEMPHIS_JUNCTION_KY": {
+"name": "Memphis Junction, Ky.",
+"p": [
+-86.483192,
+36.954498
+]
+},
+"LN_ROCKFIELD_KY": {
+"name": "Rockfield, Ky.",
+"p": [
+-86.555968,
+36.913948
+]
+},
+"LN_SOUTH_UNION_KY": {
+"name": "South Union, Ky.",
+"p": [
+-86.656279,
+36.876284
+]
+},
+"LN_AUBURN_KY": {
+"name": "Auburn, Ky.",
+"p": [
+-86.709764,
+36.865677
+]
+},
+"LN_DENNIS_KY": {
+"name": "Dennis, Ky.",
+"p": [
+-86.796705,
+36.839024
+]
+},
+"LN_RUSSELLVILLE_KY": {
+"name": "Russellville, Ky.",
+"p": [
+-86.890476,
+36.847956
+]
+},
+"LN_CAVE_SPRING_KY": {
+"name": "Cave Spring, Ky.",
+"p": [
+-86.955608,
+36.798105
+]
+},
+"LN_FERGUSON_KY": {
+"name": "Ferguson, Ky.",
+"p": [
+-86.979839,
+36.777336
+]
+},
+"LN_OLMSTEAD_KY": {
+"name": "Olmstead, Ky.",
+"p": [
+-87.020847,
+36.748238
+]
+},
+"LN_ALLENSVILLE_KY": {
+"name": "Allensville, Ky.",
+"p": [
+-87.077171,
+36.710279
+]
+},
+"LN_HADENSVILLE_KY": {
+"name": "Hadensville, Ky.",
+"p": [
+-87.14371,
+36.661632
+]
+},
+"LN_GUTHRIE_KY": {
+"name": "Guthrie, Ky.",
+"p": [
+-87.171494,
+36.642516
+]
+},
+"LN_BELDON_KY": {
+"name": "Beldon, Ky.",
+"p": [
+-87.232213,
+36.609814
+]
+},
+"LN_ST_BETHLEHEM_TN": {
+"name": "St. Bethlehem, Tenn.",
+"p": [
+-87.305515,
+36.566456
+]
+},
+"LN_CLARKSVILLE_TN": {
+"name": "Clarksville, Tenn.",
+"p": [
+-87.353096,
+36.52431
+]
+},
+"LN_STEELES_TN": {
+"name": "Steeles, Tenn.",
+"p": [
+-87.428915,
+36.478806
+]
+},
+"LN_HEMATITE_TN": {
+"name": "Hematite, Tenn.",
+"p": [
+-87.449118,
+36.456229
+]
+},
+"LN_PALMYRA_TN": {
+"name": "Palmyra, Tenn.",
+"p": [
+-87.491377,
+36.441198
+]
+},
+"LN_CORBANDALE_TN": {
+"name": "Corbandale, Tenn.",
+"p": [
+-87.522874,
+36.451843
+]
+},
+"LN_SAILORS_REST_TN": {
+"name": "Sailor's Rest, Tenn.",
+"p": [
+-87.594447,
+36.413401
+]
+},
+"LN_CUMBERLAND_CITY_TN": {
+"name": "Cumberland City, Tenn.",
+"p": [
+-87.637857,
+36.39334
+]
+},
+"LN_ERIN_TN": {
+"name": "Erin, Tenn.",
+"p": [
+-87.693844,
+36.317802
+]
+},
+"LN_TENNESSEE_RIDGE_TN": {
+"name": "Tennessee Ridge, Tenn.",
+"p": [
+-87.761391,
+36.312187
+]
+},
+"LN_STEWART_TN": {
+"name": "Stewart, Tenn.",
+"p": [
+-87.829024,
+36.318872
+]
+},
+"LN_MCKINNON_TN": {
+"name": "McKinnon, Tenn.",
+"p": [
+-87.89718,
+36.316719
+]
+},
+"LN_DANVILLE_TN": {
+"name": "Danville, Tenn.",
+"p": [
+-87.931549,
+36.309668
+]
+},
+"LN_FAXON_TN": {
+"name": "Faxon, Tenn.",
+"p": [
+-87.988238,
+36.260302
+]
+},
+"LN_BIG_SANDY_TN": {
+"name": "Big Sandy, Tenn.",
+"p": [
+-88.084746,
+36.234944
+]
+},
+"LN_SPRINGVILLE_TN": {
+"name": "Springville, Tenn.",
+"p": [
+-88.146018,
+36.285499
+]
+},
+"LN_PORTERS_TN": {
+"name": "Porter's, Tenn.",
+"p": [
+-88.228677,
+36.296812
+]
+},
+"LN_PARIS_TN": {
+"name": "Paris, Tenn.",
+"p": [
+-88.332359,
+36.306952
+]
+},
+"LN_CAMP_TYSON_TN": {
+"name": "Camp Tyson, Tenn.",
+"p": [
+-88.385578,
+36.224387
+]
+},
+"LN_HENRY_TN": {
+"name": "Henry, Tenn.",
+"p": [
+-88.413568,
+36.205605
+]
+},
+"LN_MCKENZIE_TN": {
+"name": "McKenzie, Tenn.",
+"p": [
+-88.518468,
+36.133121
+]
+},
+"LN_JARRELL_TN": {
+"name": "Jarrell, Tenn.",
+"p": [
+-88.579138,
+36.058859
+]
+},
+"LN_TREZEVANT_TN": {
+"name": "Trezevant, Tenn.",
+"p": [
+-88.623301,
+36.011547
+]
+},
+"LN_ATWOOD_TN": {
+"name": "Atwood, Tenn.",
+"p": [
+-88.692053,
+35.965643
+]
+},
+"LN_MILAN_TN": {
+"name": "Milan, Tenn.",
+"p": [
+-88.760171,
+35.920604
+]
+},
+"LN_GIBSON_TN": {
+"name": "Gibson, Tenn.",
+"p": [
+-88.844273,
+35.878468
+]
+},
+"LN_HUMBOLDT_TN": {
+"name": "Humboldt, Tenn.",
+"p": [
+-88.920102,
+35.824748
+]
+},
+"LN_GADSDEN_TN": {
+"name": "Gadsden, Tenn.",
+"p": [
+-88.988993,
+35.775704
+]
+},
+"LN_BELLS_TN": {
+"name": "Bells, Tenn.",
+"p": [
+-89.085905,
+35.709439
+]
+},
+"LN_BROWNSVILLE_TN": {
+"name": "Brownsville, Tenn.",
+"p": [
+-89.260599,
+35.591207
+]
+},
+"LN_SHEPARDS_TN": {
+"name": "Shepards, Tenn.",
+"p": [
+-89.34386,
+35.500503
+]
+},
+"LN_STANTON_TN": {
+"name": "Stanton, Tenn.",
+"p": [
+-89.401868,
+35.462086
+]
+},
+"LN_KEELING_TN": {
+"name": "Keeling, Tenn.",
+"p": [
+-89.483234,
+35.430908
+]
+},
+"LN_MASON_TN": {
+"name": "Mason, Tenn.",
+"p": [
+-89.532666,
+35.411109
+]
+},
+"LN_BRADEN_TN": {
+"name": "Braden, Tenn.",
+"p": [
+-89.566893,
+35.381385
+]
+},
+"LN_GALLAWAY_TN": {
+"name": "Gallaway, Tenn.",
+"p": [
+-89.615611,
+35.325911
+]
+},
+"LN_ARLINGTON_TN": {
+"name": "Arlington, Tenn.",
+"p": [
+-89.672593,
+35.292645
+]
+},
+"LN_BRUNSWICK_TN": {
+"name": "Brunswick, Tenn.",
+"p": [
+-89.774688,
+35.265232
+]
+},
+"LN_BARTLETT_TN": {
+"name": "Bartlett, Tenn.",
+"p": [
+-89.871018,
+35.201962
+]
+},
+"SSW_MEMPHIS_UNION_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.055597,
+35.13245
+]
+},
+"LN_EVANSVILLE_IN": {
+"name": "Evansville, Ind.",
+"p": [
+-87.577833,
+37.976592
+]
+},
+"LN_HOWELL_IN": {
+"name": "Howell, Ind.",
+"p": [
+-87.610518,
+37.959073
+]
+},
+"IC_HENDERSON_UNION_STATION_KY": {
+"name": "Henderson, Ky.",
+"p": [
+-87.577231,
+37.836496
+]
+},
+"LN_BASKETT_KY": {
+"name": "Baskett, Ky.",
+"p": [
+-87.464953,
+37.871263
+]
+},
+"LN_SPOTTSVILLE_KY": {
+"name": "Spottsville, Ky.",
+"p": [
+-87.416244,
+37.873015
+]
+},
+"LN_BEALS_KY": {
+"name": "Beals, Ky.",
+"p": [
+-87.401642,
+37.865771
+]
+},
+"LN_REED_KY": {
+"name": "Reed, Ky.",
+"p": [
+-87.367998,
+37.855861
+]
+},
+"LN_NEWMAN_KY": {
+"name": "Newman, Ky.",
+"p": [
+-87.298534,
+37.837566
+]
+},
+"LN_STANLEY_KY": {
+"name": "Stanley, Ky.",
+"p": [
+-87.245123,
+37.82375
+]
+},
+"LN_OWENSBORO_KY": {
+"name": "Owensboro, Ky.",
+"p": [
+-87.120006,
+37.7665
+]
+},
+"LN_MACEO_KY": {
+"name": "Maceo, Ky.",
+"p": [
+-86.998574,
+37.859211
+]
+},
+"LN_WAITMAN_IN": {
+"name": "Waitman, Ind.",
+"p": [
+-86.960381,
+37.902572
+]
+},
+"LN_LEWISPORT_KY": {
+"name": "Lewisport, Ky.",
+"p": [
+-86.898836,
+37.932935
+]
+},
+"LN_ADAIR_IN": {
+"name": "Adair, Ind.",
+"p": [
+-86.827692,
+37.950539
+]
+},
+"LN_HAWESVILLE_KY": {
+"name": "Hawesville, Ky.",
+"p": [
+-86.750868,
+37.904363
+]
+},
+"LN_SKILLMAN_IN": {
+"name": "Skillman, Ind.",
+"p": [
+-86.670878,
+37.89298
+]
+},
+"LN_CLOVERPORT_KY": {
+"name": "Cloverport, Ky.",
+"p": [
+-86.633782,
+37.835877
+]
+},
+"LN_HOLT_IN": {
+"name": "Holt, Ind.",
+"p": [
+-86.587671,
+37.906505
+]
+},
+"LN_ADDISON_IN": {
+"name": "Addison, Ind.",
+"p": [
+-86.573673,
+37.915148
+]
+},
+"LN_STEPHENSPORT_KY": {
+"name": "Stephensport, Ky.",
+"p": [
+-86.537558,
+37.911541
+]
+},
+"LN_SAMPLE_KY": {
+"name": "Sample, Ky.",
+"p": [
+-86.4889,
+37.904248
+]
+},
+"LN_MYSTIC_KY": {
+"name": "Mystic, Ky.",
+"p": [
+-86.442664,
+37.896614
+]
+},
+"LN_LODIBURG_KY": {
+"name": "Lodiburg, Ky.",
+"p": [
+-86.394108,
+37.904384
+]
+},
+"LN_WEBSTER_KY": {
+"name": "Webster, Ky.",
+"p": [
+-86.335506,
+37.886601
+]
+},
+"LN_IRVINGTON_KY": {
+"name": "Irvington, Ky.",
+"p": [
+-86.282387,
+37.882004
+]
+},
+"LN_GUSTON_KY": {
+"name": "Guston, Ky.",
+"p": [
+-86.229595,
+37.887568
+]
+},
+"LN_EKRON_KY": {
+"name": "Ekron, Ky.",
+"p": [
+-86.179937,
+37.928329
+]
+},
+"LN_BRANDENBURG_KY": {
+"name": "Brandenburg, Ky.",
+"p": [
+-86.135791,
+37.973993
+]
+},
+"LN_LONG_BRANCH_KY": {
+"name": "Long Branch, Ky.",
+"p": [
+-86.092438,
+37.994009
+]
+},
+"LN_ROCK_HAVEN_KY": {
+"name": "Rock Haven, Ky.",
+"p": [
+-86.040798,
+37.955192
+]
+},
+"LN_HOWARD_KY": {
+"name": "Howard, Ky.",
+"p": [
+-85.962392,
+37.988987
+]
+},
+"LN_WEST_POINT_KY": {
+"name": "West Point, Ky.",
+"p": [
+-85.946061,
+37.994479
+]
+},
+"LN_STITES_KY": {
+"name": "Stites, Ky.",
+"p": [
+-85.904144,
+38.017297
+]
+},
+"LN_MEDORA_KY": {
+"name": "Medora, Ky.",
+"p": [
+-85.872184,
+38.048802
+]
+},
+"LN_HIGHLAND_PARK_KY": {
+"name": "Highland Park, Ky.",
+"p": [
+-85.757389,
+38.191155
+]
+},
+"LN_STOVALL_KY": {
+"name": "Stovall, Ky.",
+"p": [
+-86.013737,
+37.058854
+]
+},
+"LN_OIL_CITY_KY": {
+"name": "Oil City, Ky.",
+"p": [
+-85.974026,
+37.030449
+]
+},
+"LN_GLASGOW_KY": {
+"name": "Glasgow, Ky.",
+"p": [
+-85.919564,
+36.997819
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"NYC_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.184448,
+38.629427
+]
+},
+"IC_EAST_ST_LOUIS_RELAY_DEPOT_IL": {
+"name": "East St. Louis, Ill.",
+"p": [
+-90.16428,
+38.627802
+]
+},
+"LN_BELLEVILLE_IL": {
+"name": "Belleville, Ill.",
+"p": [
+-89.971607,
+38.520175
+]
+},
+"LN_RENTCHLER_IL": {
+"name": "Rentchler, Ill.",
+"p": [
+-89.868213,
+38.491625
+]
+},
+"LN_MASCOUTAH_IL": {
+"name": "Mascoutah, Ill.",
+"p": [
+-89.793699,
+38.485072
+]
+},
+"LN_NEW_MEMPHIS_IL": {
+"name": "New Memphis, Ill.",
+"p": [
+-89.674001,
+38.457435
+]
+},
+"LN_QUEENS_LAKE_IL": {
+"name": "Queens Lake, Ill.",
+"p": [
+-89.656829,
+38.454364
+]
+},
+"LN_VENEDY_IL": {
+"name": "Venedy, Ill.",
+"p": [
+-89.605657,
+38.440545
+]
+},
+"LN_OKAWVILLE_IL": {
+"name": "Okawville, Ill.",
+"p": [
+-89.539625,
+38.417283
+]
+},
+"LN_ADDIEVILLE_IL": {
+"name": "Addieville, Ill.",
+"p": [
+-89.477432,
+38.388124
+]
+},
+"LN_NASHVILLE_IL": {
+"name": "Nashville, Ill.",
+"p": [
+-89.384256,
+38.348175
+]
+},
+"LN_BEAUCOUP_IL": {
+"name": "Beaucoup, Ill.",
+"p": [
+-89.293841,
+38.351027
+]
+},
+"LN_ASHLEY_IL": {
+"name": "Ashley, Ill.",
+"p": [
+-89.189508,
+38.330361
+]
+},
+"LN_WOODLAWN_IL": {
+"name": "Woodlawn, Ill.",
+"p": [
+-89.032211,
+38.329682
+]
+},
+"LN_DRIVERS_IL": {
+"name": "Drivers, Ill.",
+"p": [
+-88.992487,
+38.329802
+]
+},
+"LN_MT_VERNON_IL": {
+"name": "Mt. Vernon, Ill.",
+"p": [
+-88.899807,
+38.312857
+]
+},
+"LN_OPDYKE_IL": {
+"name": "Opdyke, Ill.",
+"p": [
+-88.796442,
+38.263281
+]
+},
+"LN_BELLE_RIVE_IL": {
+"name": "Belle Rive, Ill.",
+"p": [
+-88.73847,
+38.232323
+]
+},
+"LN_DAHLGREN_IL": {
+"name": "Dahlgren, Ill.",
+"p": [
+-88.683933,
+38.198826
+]
+},
+"LN_DELAFIELD_IL": {
+"name": "Delafield, Ill.",
+"p": [
+-88.605473,
+38.150029
+]
+},
+"LN_MCLEANSBORO_IL": {
+"name": "McLeansboro, Ill.",
+"p": [
+-88.539314,
+38.090501
+]
+},
+"LN_THACKERAY_IL": {
+"name": "Thackeray, Ill.",
+"p": [
+-88.457717,
+38.120276
+]
+},
+"LN_ENFIELD_IL": {
+"name": "Enfield, Ill.",
+"p": [
+-88.337896,
+38.097215
+]
+},
+"LN_CARMI_IL": {
+"name": "Carmi, Ill.",
+"p": [
+-88.161827,
+38.093437
+]
+},
+"LN_EPWORTH_IL": {
+"name": "Epworth, Ill.",
+"p": [
+-88.117163,
+38.075247
+]
+},
+"LN_MAUNIE_IL": {
+"name": "Maunie, Ill.",
+"p": [
+-88.057427,
+38.042114
+]
+},
+"LN_MT_VERNON_IN": {
+"name": "Mt. Vernon, Ind.",
+"p": [
+-87.896408,
+37.939092
+]
+},
+"LN_LOWLAND_KY": {
+"name": "Lowland, Ky.",
+"p": [
+-87.568505,
+37.740752
+]
+},
+"LN_BUSBYS_CROSSING_KY": {
+"name": "Busby's Crossing, Ky.",
+"p": [
+-87.561938,
+37.713666
+]
+},
+"LN_ROBARDS_KY": {
+"name": "Robards, Ky.",
+"p": [
+-87.547035,
+37.673807
+]
+},
+"LN_SEBREE_KY": {
+"name": "Sebree, Ky.",
+"p": [
+-87.526209,
+37.62118
+]
+},
+"LN_BRETON_KY": {
+"name": "Breton, Ky.",
+"p": [
+-87.525096,
+37.567688
+]
+},
+"LN_ELMWOOD_KY": {
+"name": "Elmwood, Ky.",
+"p": [
+-87.490347,
+37.52467
+]
+},
+"LN_SLAUGHTERS_KY": {
+"name": "Slaughters, Ky.",
+"p": [
+-87.499011,
+37.483695
+]
+},
+"LN_HANSON_KY": {
+"name": "Hanson, Ky.",
+"p": [
+-87.482785,
+37.416785
+]
+},
+"LN_MADISONVILLE_KY": {
+"name": "Madisonville, Ky.",
+"p": [
+-87.499852,
+37.32894
+]
+},
+"LN_EARLINGTON_KY": {
+"name": "Earlington, Ky.",
+"p": [
+-87.511525,
+37.272995
+]
+},
+"LN_BARNSLEY_KY": {
+"name": "Barnsley, Ky.",
+"p": [
+-87.483754,
+37.255522
+]
+},
+"LN_MORTON_KY": {
+"name": "Morton, Ky.",
+"p": [
+-87.475974,
+37.243009
+]
+},
+"LN_NORTONVILLE_KY": {
+"name": "Nortonville, Ky.",
+"p": [
+-87.454518,
+37.191264
+]
+},
+"LN_MANNINGTON_KY": {
+"name": "Mannington, Ky.",
+"p": [
+-87.47773,
+37.111915
+]
+},
+"LN_CROFTON_KY": {
+"name": "Crofton, Ky.",
+"p": [
+-87.486015,
+37.04756
+]
+},
+"LN_KELLY_KY": {
+"name": "Kelly, Ky.",
+"p": [
+-87.479075,
+36.977436
+]
+},
+"LN_HOPKINSVILLE_KY": {
+"name": "Hopkinsville, Ky.",
+"p": [
+-87.484761,
+36.86415
+]
+},
+"LN_CASKY_KY": {
+"name": "Casky, Ky.",
+"p": [
+-87.430077,
+36.815567
+]
+},
+"LN_PEMBROKE_KY": {
+"name": "Pembroke, Ky.",
+"p": [
+-87.355816,
+36.775682
+]
+},
+"LN_TRENTON_KY": {
+"name": "Trenton, Ky.",
+"p": [
+-87.262624,
+36.725302
+]
+},
+"LN_SADLERS_TN": {
+"name": "Sadlers, Tenn.",
+"p": [
+-87.12877,
+36.619662
+]
+},
+"LN_ADAMS_TN": {
+"name": "Adams, Tenn.",
+"p": [
+-87.065753,
+36.580899
+]
+},
+"LN_CEDAR_HILL_TN": {
+"name": "Cedar Hill, Tenn.",
+"p": [
+-87.017591,
+36.557327
+]
+},
+"LN_SPRINGFIELD_TN": {
+"name": "Springfield, Tenn.",
+"p": [
+-86.887203,
+36.504964
+]
+},
+"LN_GREENBRIER_TN": {
+"name": "Greenbrier, Tenn.",
+"p": [
+-86.804094,
+36.427838
+]
+},
+"LN_GOODLETTSVILLE_TN": {
+"name": "Goodlettsville, Tenn.",
+"p": [
+-86.708938,
+36.323451
+]
+},
+"LN_MADISON_TN": {
+"name": "Madison, Tenn.",
+"p": [
+-86.719916,
+36.254548
+]
+},
+"LN_SPRING_LAKE_KY": {
+"name": "Spring Lake, Ky.",
+"p": [
+-84.468361,
+39.002881
+]
+},
+"LN_MORNING_VIEW_KY": {
+"name": "Morning View, Ky.",
+"p": [
+-84.454751,
+38.82751
+]
+},
+"LN_BUTLER_KY": {
+"name": "Butler, Ky.",
+"p": [
+-84.369958,
+38.786412
+]
+},
+"LN_FALMOUTH_KY": {
+"name": "Falmouth, Ky.",
+"p": [
+-84.334627,
+38.678239
+]
+},
+"LN_BOYD_KY": {
+"name": "Boyd, Ky.",
+"p": [
+-84.389588,
+38.544557
+]
+},
+"LN_CYNTHIANA_KY": {
+"name": "Cynthiana, Ky.",
+"p": [
+-84.294966,
+38.389954
+]
+},
+"LN_SHAWHAN_KY": {
+"name": "Shawhan, Ky.",
+"p": [
+-84.274273,
+38.302794
+]
+},
+"LN_PARIS_KY": {
+"name": "Paris, Ky.",
+"p": [
+-84.247912,
+38.2102
+]
+},
+"CO_WINCHESTER_KY": {
+"name": "Winchester, Ky.",
+"p": [
+-84.17642,
+37.998154
+]
+},
+"LN_RICHMOND_KY": {
+"name": "Richmond, Ky.",
+"p": [
+-84.285442,
+37.747552
+]
+},
+"LN_BEREA_KY": {
+"name": "Berea, Ky.",
+"p": [
+-84.299367,
+37.568422
+]
+},
+"LN_WILDIE_KY": {
+"name": "Wildie, Ky.",
+"p": [
+-84.303536,
+37.423129
+]
+},
+"LN_SINKS_KY": {
+"name": "Sinks, Ky.",
+"p": [
+-84.233281,
+37.33344
+]
+},
+"LN_LIVINGSTON_KY": {
+"name": "Livingston, Ky.",
+"p": [
+-84.213728,
+37.297335
+]
+},
+"LN_EAST_BERNSTADT_KY": {
+"name": "East Bernstadt, Ky.",
+"p": [
+-84.118474,
+37.189745
+]
+},
+"LN_PITTSBURG_KY": {
+"name": "Pittsburg, Ky.",
+"p": [
+-84.106871,
+37.158925
+]
+},
+"LN_LONDON_KY": {
+"name": "London, Ky.",
+"p": [
+-84.074527,
+37.13101
+]
+},
+"LN_FARISTON_KY": {
+"name": "Fariston, Ky.",
+"p": [
+-84.05555,
+37.063155
+]
+},
+"LN_CORBIN_KY": {
+"name": "Corbin, Ky.",
+"p": [
+-84.095095,
+36.94704
+]
+},
+"CO_LEXINGTON_KY": {
+"name": "Lexington, Ky.",
+"p": [
+-84.495689,
+38.044134
+]
+},
+"LN_WOODBINE_KY": {
+"name": "Woodbine, Ky.",
+"p": [
+-84.088003,
+36.905695
+]
+},
+"LN_FABER_KY": {
+"name": "Faber, Ky.",
+"p": [
+-84.12952,
+36.869693
+]
+},
+"LN_ROCKHOLD_KY": {
+"name": "Rockhold, Ky.",
+"p": [
+-84.116392,
+36.832177
+]
+},
+"LN_WOFFORD_KY": {
+"name": "Wofford, Ky.",
+"p": [
+-84.136044,
+36.78447
+]
+},
+"LN_WILLIAMSBURG_KY": {
+"name": "Williamsburg, Ky.",
+"p": [
+-84.163267,
+36.741237
+]
+},
+"LN_SAVOY_KY": {
+"name": "Savoy, Ky.",
+"p": [
+-84.159853,
+36.726892
+]
+},
+"LN_PLEASANT_VIEW_KY": {
+"name": "Pleasant View, Ky.",
+"p": [
+-84.135429,
+36.685033
+]
+},
+"LN_SAXTON_KY": {
+"name": "Saxton, Ky.",
+"p": [
+-84.111012,
+36.630591
+]
+},
+"LN_LOT_KY": {
+"name": "Lot, Ky.",
+"p": [
+-84.095492,
+36.599687
+]
+},
+"LN_HIGH_CLIFF_TN": {
+"name": "High Cliff, Tenn.",
+"p": [
+-84.072292,
+36.578317
+]
+},
+"LN_HOLTON_TN": {
+"name": "Holton, Tenn.",
+"p": [
+-84.037564,
+36.561099
+]
+},
+"LN_MORLEY_TN": {
+"name": "Morley, Tenn.",
+"p": [
+-84.049063,
+36.550374
+]
+},
+"LN_CHASKA_TN": {
+"name": "Chaska, Tenn.",
+"p": [
+-84.077055,
+36.521959
+]
+},
+"LN_DUFF_TN": {
+"name": "Duff, Tenn.",
+"p": [
+-84.070837,
+36.444591
+]
+},
+"LN_LAFOLLETTE_TN": {
+"name": "LaFollette, Tenn.",
+"p": [
+-84.126609,
+36.381579
+]
+},
+"LN_JACKSBORO_TN": {
+"name": "Jacksboro, Tenn.",
+"p": [
+-84.177383,
+36.323606
+]
+},
+"LN_LAKE_CITY_TN": {
+"name": "Lake City, Tenn.",
+"p": [
+-84.150869,
+36.210825
+]
+},
+"LN_MEDFORD_TN": {
+"name": "Medford, Tenn.",
+"p": [
+-84.145201,
+36.167798
+]
+},
+"LN_GRANITE_TN": {
+"name": "Granite, Tenn.",
+"p": [
+-84.166472,
+36.127828
+]
+},
+"LN_DOSSETT_TN": {
+"name": "Dossett, Tenn.",
+"p": [
+-84.223034,
+36.060924
+]
+},
+"LN_OAK_RIDGE_TN": {
+"name": "Oak Ridge, Tenn.",
+"p": [
+-84.19832,
+36.045942
+]
+},
+"LN_EDGEMOOR_TN": {
+"name": "Edgemoor, Tenn.",
+"p": [
+-84.153099,
+36.008609
+]
+},
+"LN_BYINGTON_TN": {
+"name": "Byington, Tenn.",
+"p": [
+-84.111157,
+35.965766
+]
+},
+"LN_AMHERST_TN": {
+"name": "Amherst, Tenn.",
+"p": [
+-84.038122,
+35.960634
+]
+},
+"LN_KNOXVILLE_TN": {
+"name": "Knoxville, Tenn.",
+"p": [
+-83.924494,
+35.96231
+]
+},
+"LN_MENTOR_TN": {
+"name": "Mentor, Tenn.",
+"p": [
+-84.001687,
+35.826405
+]
+},
+"LN_ARMONA_TN": {
+"name": "Armona, Tenn.",
+"p": [
+-84.012241,
+35.800284
+]
+},
+"LN_ALNWICK_TN": {
+"name": "Alnwick, Tenn.",
+"p": [
+-84.026111,
+35.761
+]
+},
+"LN_BINFIELD_TN": {
+"name": "Binfield, Tenn.",
+"p": [
+-84.057935,
+35.712423
+]
+},
+"LN_JENA_TN": {
+"name": "Jena, Tenn.",
+"p": [
+-84.154933,
+35.655446
+]
+},
+"LN_MCGHEE_TN": {
+"name": "McGhee, Tenn.",
+"p": [
+-84.202647,
+35.616628
+]
+},
+"LN_MADISONVILLE_TN": {
+"name": "Madisonville, Tenn.",
+"p": [
+-84.36583,
+35.520961
+]
+},
+"LN_ENGLEWOOD_TN": {
+"name": "Englewood, Tenn.",
+"p": [
+-84.487442,
+35.424113
+]
+},
+"LN_ETOWAH_TN": {
+"name": "Etowah, Tenn.",
+"p": [
+-84.523783,
+35.323877
+]
+},
+"LN_BENTON_TN": {
+"name": "Benton, Tenn.",
+"p": [
+-84.682319,
+35.186539
+]
+},
+"LN_OCOEE_TN": {
+"name": "Ocoee, Tenn.",
+"p": [
+-84.720153,
+35.121064
+]
+},
+"LN_CRANDALL_GA": {
+"name": "Crandall, Ga.",
+"p": [
+-84.7461,
+34.866503
+]
+},
+"LN_ETON_GA": {
+"name": "Eton, Ga.",
+"p": [
+-84.76083,
+34.824592
+]
+},
+"LN_CHATSWORTH_GA": {
+"name": "Chatsworth, Ga.",
+"p": [
+-84.766542,
+34.768693
+]
+},
+"LN_RAMHURST_GA": {
+"name": "Ramhurst, Ga.",
+"p": [
+-84.726924,
+34.688887
+]
+},
+"LN_OAKMAN_GA": {
+"name": "Oakman, Ga.",
+"p": [
+-84.70815,
+34.566698
+]
+},
+"LN_RANGER_GA": {
+"name": "Ranger, Ga.",
+"p": [
+-84.709628,
+34.493375
+]
+},
+"LN_FAIRMOUNT_GA": {
+"name": "Fairmount, Ga.",
+"p": [
+-84.702718,
+34.43575
+]
+},
+"LN_RYDAL_GA": {
+"name": "Rydal, Ga.",
+"p": [
+-84.716149,
+34.33515
+]
+},
+"LN_CARTERSVILLE_GA": {
+"name": "Cartersville, Ga.",
+"p": [
+-84.79567,
+34.165823
+]
+},
+"LN_MARIETTA_GA": {
+"name": "Marietta, Ga.",
+"p": [
+-84.551159,
+33.952695
+]
+},
+"LN_ATLANTA_GA": {
+"name": "Atlanta, Ga.",
+"p": [
+-84.392556,
+33.754961
+]
+},
+"SOU_JELLICO_TN": {
+"name": "Jellico, Tenn.",
+"p": [
+-84.127351,
+36.589003
+]
+},
+"LN_HARTFORD_KY": {
+"name": "Hartford, Ky.",
+"p": [
+-86.904964,
+37.45067
+]
+},
+"LN_CENTERTOWN_KY": {
+"name": "Centertown, Ky.",
+"p": [
+-86.992586,
+37.413436
+]
+},
+"LN_KRONOS_KY": {
+"name": "Kronos, Ky.",
+"p": [
+-87.073522,
+37.390599
+]
+},
+"LN_MOORMAN_KY": {
+"name": "Moorman, Ky.",
+"p": [
+-87.139035,
+37.38324
+]
+},
+"LN_BREMEN_KY": {
+"name": "Bremen, Ky.",
+"p": [
+-87.210159,
+37.375582
+]
+},
+"LN_LYNN_CITY_KY": {
+"name": "Lynn City, Ky.",
+"p": [
+-87.247012,
+37.372254
+]
+},
+"LN_MILLPORT_KY": {
+"name": "Millport, Ky.",
+"p": [
+-87.280873,
+37.36248
+]
+},
+"LN_ANTON_KY": {
+"name": "Anton, Ky.",
+"p": [
+-87.404237,
+37.34704
+]
+},
+"LN_MANITOU_KY": {
+"name": "Manitou, Ky.",
+"p": [
+-87.594704,
+37.369939
+]
+},
+"LN_NEBO_KY": {
+"name": "Nebo, Ky.",
+"p": [
+-87.645656,
+37.37789
+]
+},
+"LN_PROVIDENCE_KY": {
+"name": "Providence, Ky.",
+"p": [
+-87.760341,
+37.394248
+]
+},
+"LN_UPLAND_KY": {
+"name": "Upland, Ky.",
+"p": [
+-87.806952,
+37.42447
+]
+},
+"LN_CLAY_KY": {
+"name": "Clay, Ky.",
+"p": [
+-87.813304,
+37.476975
+]
+},
+"LN_ELKTON_KY": {
+"name": "Elkton, Ky.",
+"p": [
+-87.15,
+36.807991
+]
+},
+"LN_BRADSHAW_KY": {
+"name": "Bradshaw, Ky.",
+"p": [
+-87.150712,
+36.778654
+]
+},
+"LN_HERMON_KY": {
+"name": "Hermon, Ky.",
+"p": [
+-87.167797,
+36.7378
+]
+},
+"LN_ANDERSON_KY": {
+"name": "Anderson, Ky.",
+"p": [
+-87.170484,
+36.694851
+]
+},
+"LN_SOUTH_LOUISVILLE_KY": {
+"name": "South Louisville, Ky.",
+"p": [
+-85.761486,
+38.206363
+]
+},
+"LN_BROOKS_KY": {
+"name": "Brooks, Ky.",
+"p": [
+-85.710163,
+38.060791
+]
+},
+"LN_HUBERS_KY": {
+"name": "Hubers, Ky.",
+"p": [
+-85.708879,
+38.032306
+]
+},
+"LN_BARDSTOWN_JUNCTION_KY": {
+"name": "Bardstown Junction, Ky.",
+"p": [
+-85.702283,
+37.938101
+]
+},
+"LN_BELMONT_KY": {
+"name": "Belmont, Ky.",
+"p": [
+-85.713994,
+37.898525
+]
+},
+"LN_BOSTON_KY": {
+"name": "Boston, Ky.",
+"p": [
+-85.670179,
+37.784061
+]
+},
+"LN_NELSONVILLE_KY": {
+"name": "Nelsonville, Ky.",
+"p": [
+-85.644279,
+37.732195
+]
+},
+"LN_LYONS_KY": {
+"name": "Lyons, Ky.",
+"p": [
+-85.613208,
+37.68046
+]
+},
+"LN_NEW_HAVEN_KY": {
+"name": "New Haven, Ky.",
+"p": [
+-85.592203,
+37.656936
+]
+},
+"LN_GETHSEMANE_KY": {
+"name": "Gethsemane, Ky.",
+"p": [
+-85.544126,
+37.642157
+]
+},
+"LN_NEW_HOPE_KY": {
+"name": "New Hope, Ky.",
+"p": [
+-85.514287,
+37.632634
+]
+},
+"LN_ST_FRANCIS_KY": {
+"name": "St. Francis, Ky.",
+"p": [
+-85.431675,
+37.628001
+]
+},
+"LN_LORETTO_KY": {
+"name": "Loretto, Ky.",
+"p": [
+-85.400816,
+37.635586
+]
+},
+"LN_ST_MARYS_KY": {
+"name": "St. Mary's, Ky.",
+"p": [
+-85.343413,
+37.578797
+]
+},
+"LN_LEBANON_KY": {
+"name": "Lebanon, Ky.",
+"p": [
+-85.253252,
+37.570731
+]
+},
+"LN_RILEYS_KY": {
+"name": "Rileys, Ky.",
+"p": [
+-85.087852,
+37.564225
+]
+},
+"LN_MITCHELLSBURG_KY": {
+"name": "Mitchellsburg, Ky.",
+"p": [
+-84.946129,
+37.6005
+]
+},
+"LN_PARKSVILLE_KY": {
+"name": "Parksville, Ky.",
+"p": [
+-84.895,
+37.597823
+]
+},
+"SOU_JUNCTION_CITY_KY": {
+"name": "Junction City, Ky.",
+"p": [
+-84.796152,
+37.586171
+]
+},
+"LN_STANFORD_KY": {
+"name": "Stanford, Ky.",
+"p": [
+-84.662302,
+37.530917
+]
+},
+"LN_MAYWOOD_KY": {
+"name": "Maywood, Ky.",
+"p": [
+-84.614068,
+37.4772
+]
+},
+"LN_CRAB_ORCHARD_KY": {
+"name": "Crab Orchard, Ky.",
+"p": [
+-84.509986,
+37.457356
+]
+},
+"LN_BRODHEAD_KY": {
+"name": "Brodhead, Ky.",
+"p": [
+-84.414668,
+37.403333
+]
+},
+"LN_MARETBURGH_KY": {
+"name": "Maretburgh, Ky.",
+"p": [
+-84.374561,
+37.352263
+]
+},
+"LN_MOUNT_VERNON_KY": {
+"name": "Mount Vernon, Ky.",
+"p": [
+-84.340757,
+37.353837
+]
+},
+"LN_PINE_HILL_KY": {
+"name": "Pine Hill, Ky.",
+"p": [
+-84.263348,
+37.329746
+]
+},
+"LN_HAZEL_PATCH_KY": {
+"name": "Hazel Patch, Ky.",
+"p": [
+-84.195681,
+37.232606
+]
+},
+"LN_LYNDON_KY": {
+"name": "Lyndon, Ky.",
+"p": [
+-85.577437,
+38.270056
+]
+},
+"LN_CRESTWOOD_KY": {
+"name": "Crestwood, Ky.",
+"p": [
+-85.471485,
+38.323741
+]
+},
+"LN_BUCKNER_KY": {
+"name": "Buckner, Ky.",
+"p": [
+-85.441228,
+38.382006
+]
+},
+"LN_JERICHO_KY": {
+"name": "Jericho, Ky.",
+"p": [
+-85.286657,
+38.403404
+]
+},
+"LN_SMITHFIELD_KY": {
+"name": "Smithfield, Ky.",
+"p": [
+-85.243301,
+38.381556
+]
+},
+"LN_EMINENCE_KY": {
+"name": "Eminence, Ky.",
+"p": [
+-85.180356,
+38.369918
+]
+},
+"LN_PLEASUREVILLE_KY": {
+"name": "Pleasureville, Ky.",
+"p": [
+-85.117787,
+38.347022
+]
+},
+"LN_CROPPER_KY": {
+"name": "Cropper, Ky.",
+"p": [
+-85.110049,
+38.308251
+]
+},
+"LN_CHRISTIANSBURG_KY": {
+"name": "Christiansburg, Ky.",
+"p": [
+-85.093225,
+38.276562
+]
+},
+"LN_BAGDAD_KY": {
+"name": "Bagdad, Ky.",
+"p": [
+-85.062199,
+38.263889
+]
+},
+"LN_BENSON_KY": {
+"name": "Benson, Ky.",
+"p": [
+-84.963419,
+38.207691
+]
+},
+"CO_FRANKFORT_KY": {
+"name": "Frankfort, Ky.",
+"p": [
+-84.874817,
+38.198637
+]
+},
+"LN_JETT_KY": {
+"name": "Jett, Ky.",
+"p": [
+-84.814609,
+38.185099
+]
+},
+"LN_DUCKERS_KY": {
+"name": "Duckers, Ky.",
+"p": [
+-84.788451,
+38.17033
+]
+},
+"LN_SPRING_STATION_KY": {
+"name": "Spring Station, Ky.",
+"p": [
+-84.750172,
+38.154873
+]
+},
+"CO_MIDWAY_KY": {
+"name": "Midway, Ky.",
+"p": [
+-84.683718,
+38.150854
+]
+},
+"LN_PAYNES_KY": {
+"name": "Paynes, Ky.",
+"p": [
+-84.620518,
+38.13883
+]
+},
+"LN_YARNALLTON_KY": {
+"name": "Yarnallton, Ky.",
+"p": [
+-84.591689,
+38.109689
+]
+},
+"LN_MT_PINSON_AL": {
+"name": "Mt. Pinson, Ala.",
+"p": [
+-86.684261,
+33.691515
+]
+},
+"LN_VILLAGE_SPRINGS_AL": {
+"name": "Village Springs, Ala.",
+"p": [
+-86.63442,
+33.760602
+]
+},
+"LN_REMLAP_AL": {
+"name": "Remlap, Ala.",
+"p": [
+-86.599648,
+33.815589
+]
+},
+"LN_INLAND_AL": {
+"name": "Inland, Ala.",
+"p": [
+-86.566098,
+33.847441
+]
+},
+"LN_ONEONTA_AL": {
+"name": "Oneonta, Ala.",
+"p": [
+-86.475318,
+33.944304
+]
+},
+"LN_CHAMPION_AL": {
+"name": "Champion, Ala.",
+"p": [
+-86.44532,
+33.936275
+]
+},
+"LN_TAITS_GAP_AL": {
+"name": "Taits Gap, Ala.",
+"p": [
+-86.40029,
+33.970135
+]
+},
+"LN_ALTOONA_AL": {
+"name": "Altoona, Ala.",
+"p": [
+-86.326457,
+34.025825
+]
+},
+"LN_TUMLIN_GAP_AL": {
+"name": "Tumlin Gap, Ala.",
+"p": [
+-86.248732,
+34.014376
+]
+},
+"LN_IVALEE_AL": {
+"name": "Ivalee, Ala.",
+"p": [
+-86.146018,
+34.034258
+]
+},
+"LN_MORAGNE_AL": {
+"name": "Moragne, Ala.",
+"p": [
+-86.111204,
+34.02975
+]
+},
+"SOU_ATTALLA_AL": {
+"name": "Attalla, Ala.",
+"p": [
+-86.086912,
+34.021414
+]
+},
+"LN_ALABAMA_CITY_AL": {
+"name": "Alabama City, Ala.",
+"p": [
+-86.034944,
+34.02801
+]
+},
+"LN_GADSDEN_AL": {
+"name": "Gadsden, Ala.",
+"p": [
+-86.004544,
+34.014903
+]
+},
+"LN_READS_MILL_AL": {
+"name": "Read's Mill, Ala.",
+"p": [
+-85.901334,
+33.873658
+]
+},
+"LN_DUKE_AL": {
+"name": "Duke, Ala.",
+"p": [
+-85.901651,
+33.84976
+]
+},
+"LN_WELLINGTON_AL": {
+"name": "Wellington, Ala.",
+"p": [
+-85.894289,
+33.821269
+]
+},
+"LN_ALEXANDRIA_AL": {
+"name": "Alexandria, Ala.",
+"p": [
+-85.886841,
+33.772644
+]
+},
+"LN_LEATHERWOOD_AL": {
+"name": "Leatherwood, Ala.",
+"p": [
+-85.873797,
+33.71703
+]
+},
+"LN_ANNISTON_AL": {
+"name": "Anniston, Ala.",
+"p": [
+-85.834353,
+33.662106
+]
+},
+"LN_COLDWATER_AL": {
+"name": "Coldwater, Ala.",
+"p": [
+-85.928949,
+33.607796
+]
+},
+"LN_MUNFORD_AL": {
+"name": "Munford, Ala.",
+"p": [
+-85.950501,
+33.530409
+]
+},
+"LN_MCELDERRY_AL": {
+"name": "McElderry, Ala.",
+"p": [
+-85.961601,
+33.486386
+]
+},
+"LN_IRONATON_AL": {
+"name": "Ironaton, Ala.",
+"p": [
+-85.975539,
+33.426343
+]
+},
+"LN_STOCKDALE_AL": {
+"name": "Stockdale, Ala.",
+"p": [
+-86.031442,
+33.426943
+]
+},
+"LN_TALLADEGA_AL": {
+"name": "Talladega, Ala.",
+"p": [
+-86.099988,
+33.434046
+]
+},
+"LN_RENDALIA_AL": {
+"name": "Rendalia, Ala.",
+"p": [
+-86.157313,
+33.318289
+]
+},
+"LN_SYCAMORE_AL": {
+"name": "Sycamore, Ala.",
+"p": [
+-86.202537,
+33.25231
+]
+},
+"LN_SYLACAUGA_AL": {
+"name": "Sylacauga, Ala.",
+"p": [
+-86.250965,
+33.173037
+]
+},
+"LN_GANTTS_JUNCTION_AL": {
+"name": "Gantt's Junction, Ala.",
+"p": [
+-86.295959,
+33.167952
+]
+},
+"LN_FAYETTEVILLE_AL": {
+"name": "Fayetteville, Ala.",
+"p": [
+-86.405726,
+33.146298
+]
+},
+"LN_TALLADEGA_SPRINGS_AL": {
+"name": "Talladega Springs, Ala.",
+"p": [
+-86.442932,
+33.121405
+]
+},
+"LN_MOSTELLERS_AL": {
+"name": "Mostellers, Ala.",
+"p": [
+-86.510919,
+33.105165
+]
+},
+"LN_SHELBY_AL": {
+"name": "Shelby, Ala.",
+"p": [
+-86.595172,
+33.111381
+]
+},
+"LN_MCKENZIE_AL": {
+"name": "McKenzie, Ala.",
+"p": [
+-86.714264,
+31.541546
+]
+},
+"LN_BROOKS_AL": {
+"name": "Brooks, Ala.",
+"p": [
+-86.685069,
+31.482228
+]
+},
+"LN_SOUTH_AL": {
+"name": "South, Ala.",
+"p": [
+-86.614157,
+31.441855
+]
+},
+"LN_RED_LEVEL_AL": {
+"name": "Red Level, Ala.",
+"p": [
+-86.612804,
+31.407724
+]
+},
+"LN_RIVER_FALLS_AL": {
+"name": "River Falls, Ala.",
+"p": [
+-86.539443,
+31.353676
+]
+},
+"LN_ANDALUSIA_AL": {
+"name": "Andalusia, Ala.",
+"p": [
+-86.481579,
+31.305576
+]
+},
+"LN_SANFORD_AL": {
+"name": "Sanford, Ala.",
+"p": [
+-86.389651,
+31.298432
+]
+},
+"LN_POLEY_AL": {
+"name": "Poley, Ala.",
+"p": [
+-86.302614,
+31.27541
+]
+},
+"LN_OPP_AL": {
+"name": "Opp, Ala.",
+"p": [
+-86.255295,
+31.281047
+]
+},
+"LN_KINSTON_AL": {
+"name": "Kinston, Ala.",
+"p": [
+-86.16988,
+31.215717
+]
+},
+"LN_PERA_AL": {
+"name": "Pera, Ala.",
+"p": [
+-86.0913,
+31.135044
+]
+},
+"LN_SAMSON_AL": {
+"name": "Samson, Ala.",
+"p": [
+-86.044118,
+31.113858
+]
+},
+"LN_MARL_AL": {
+"name": "Marl, Ala.",
+"p": [
+-85.980738,
+31.090843
+]
+},
+"LN_GENEVA_AL": {
+"name": "Geneva, Ala.",
+"p": [
+-85.868335,
+31.032072
+]
+},
+"LN_THURSTON_AL": {
+"name": "Thurston, Ala.",
+"p": [
+-85.783907,
+31.014884
+]
+},
+"LN_BLACK_AL": {
+"name": "Black, Ala.",
+"p": [
+-85.744262,
+31.009192
+]
+},
+"LN_HIGHNOTE_FL": {
+"name": "Highnote, Fla.",
+"p": [
+-85.691383,
+30.995968
+]
+},
+"LN_ESTO_FL": {
+"name": "Esto, Fla.",
+"p": [
+-85.645868,
+30.986997
+]
+},
+"LN_NOMA_FL": {
+"name": "Noma, Fla.",
+"p": [
+-85.618827,
+30.980259
+]
+},
+"LN_GRACEVILLE_FL": {
+"name": "Graceville, Fla.",
+"p": [
+-85.514094,
+30.95401
+]
+},
+"LN_SIMPSONVILLE_KY": {
+"name": "Simpsonville, Ky.",
+"p": [
+-85.354332,
+38.224904
+]
+},
+"LN_SHELBYVILLE_KY": {
+"name": "Shelbyville, Ky.",
+"p": [
+-85.225892,
+38.209333
+]
+},
+"LN_LOGAN_KY": {
+"name": "Logan, Ky.",
+"p": [
+-85.310264,
+38.156119
+]
+},
+"LN_FINCHVILLE_KY": {
+"name": "Finchville, Ky.",
+"p": [
+-85.324077,
+38.128192
+]
+},
+"LN_VEECH_KY": {
+"name": "Veech, Ky.",
+"p": [
+-85.341264,
+38.103417
+]
+},
+"LN_NORMANDY_KY": {
+"name": "Normandy, Ky.",
+"p": [
+-85.330937,
+38.075031
+]
+},
+"LN_YODER_KY": {
+"name": "Yoder, Ky.",
+"p": [
+-85.332199,
+38.041127
+]
+},
+"LN_TAYLORSVILLE_KY": {
+"name": "Taylorsville, Ky.",
+"p": [
+-85.344626,
+38.028712
+]
+},
+"LN_WAKEFIELD_KY": {
+"name": "Wakefield, Ky.",
+"p": [
+-85.308335,
+37.969538
+]
+},
+"LN_BLOOMFIELD_KY": {
+"name": "Bloomfield, Ky.",
+"p": [
+-85.317652,
+37.910477
+]
+},
+"LN_KINGSLEY_TN": {
+"name": "Kingsley, Tenn.",
+"p": [
+-83.923151,
+35.928379
+]
+},
+"LN_SINGLETON_TN": {
+"name": "Singleton, Tenn.",
+"p": [
+-83.972909,
+35.858974
+]
+},
+"LN_LOUISVILLE_TN": {
+"name": "Louisville, Tenn.",
+"p": [
+-84.0478,
+35.822265
+]
+},
+"LN_FRIENDSVILLE_TN": {
+"name": "Friendsville, Tenn.",
+"p": [
+-84.135009,
+35.759664
+]
+},
+"LN_KISER_TN": {
+"name": "Kiser, Tenn.",
+"p": [
+-84.164552,
+35.742456
+]
+},
+"LN_GREENBACK_TN": {
+"name": "Greenback, Tenn.",
+"p": [
+-84.171927,
+35.660836
+]
+},
+"LN_VONORE_TN": {
+"name": "Vonore, Tenn.",
+"p": [
+-84.242035,
+35.590223
+]
+},
+"LN_FAGIN_TN": {
+"name": "Fagin, Tenn.",
+"p": [
+-84.308569,
+35.559971
+]
+},
+"LN_GUDGER_TN": {
+"name": "Gudger, Tenn.",
+"p": [
+-84.4276,
+35.472668
+]
+},
+"LN_ADDISON_TN": {
+"name": "Addison, Tenn.",
+"p": [
+-84.521232,
+35.378263
+]
+},
+"LN_WETMORE_TN": {
+"name": "Wetmore, Tenn.",
+"p": [
+-84.551425,
+35.255658
+]
+},
+"LN_AUSTRAL_TN": {
+"name": "Austral, Tenn.",
+"p": [
+-84.542171,
+35.230433
+]
+},
+"LN_RELIANCE_TN": {
+"name": "Reliance, Tenn.",
+"p": [
+-84.498792,
+35.189419
+]
+},
+"LN_HIWASSEE_TN": {
+"name": "Hiwassee, Tenn.",
+"p": [
+-84.468162,
+35.180875
+]
+},
+"LN_SMITH_CREEK_TN": {
+"name": "Smith Creek, Tenn.",
+"p": [
+-84.425956,
+35.186434
+]
+},
+"LN_MCFARLAND_TN": {
+"name": "McFarland, Tenn.",
+"p": [
+-84.397189,
+35.177242
+]
+},
+"LN_APALACHIA_TN": {
+"name": "Apalachia, Tenn.",
+"p": [
+-84.315196,
+35.168698
+]
+},
+"LN_FARNER_TN": {
+"name": "Farner, Tenn.",
+"p": [
+-84.314066,
+35.156033
+]
+},
+"LN_TURTLETOWN_TN": {
+"name": "Turtletown, Tenn.",
+"p": [
+-84.34396,
+35.124527
+]
+},
+"LN_HARBUCK_TN": {
+"name": "Harbuck, Tenn.",
+"p": [
+-84.370734,
+35.093292
+]
+},
+"LN_DUCKTOWN_TN": {
+"name": "Ducktown, Tenn.",
+"p": [
+-84.403036,
+35.033653
+]
+},
+"LN_COPPERHILL_TN": {
+"name": "Copperhill, Tenn.",
+"p": [
+-84.37378,
+34.990163
+]
+},
+"LN_KYLE_GA": {
+"name": "Kyle, Ga.",
+"p": [
+-84.351602,
+34.957663
+]
+},
+"LN_GALLOWAY_GA": {
+"name": "Galloway, Ga.",
+"p": [
+-84.352508,
+34.932653
+]
+},
+"LN_CURTIS_GA": {
+"name": "Curtis, Ga.",
+"p": [
+-84.338493,
+34.927597
+]
+},
+"LN_BLUE_RIDGE_GA": {
+"name": "Blue Ridge, Ga.",
+"p": [
+-84.325695,
+34.86467
+]
+},
+"LN_CHERRY_LOG_GA": {
+"name": "Cherry Log, Ga.",
+"p": [
+-84.391371,
+34.780706
+]
+},
+"LN_WHITE_PATH_GA": {
+"name": "White Path, Ga.",
+"p": [
+-84.409769,
+34.755874
+]
+},
+"LN_ELLIJAY_GA": {
+"name": "Ellijay, Ga.",
+"p": [
+-84.476267,
+34.690852
+]
+},
+"LN_WHITESTONE_GA": {
+"name": "Whitestone, Ga.",
+"p": [
+-84.508052,
+34.563962
+]
+},
+"LN_TALKING_ROCK_GA": {
+"name": "Talking Rock, Ga.",
+"p": [
+-84.509441,
+34.51411
+]
+},
+"LN_JASPER_GA": {
+"name": "Jasper, Ga.",
+"p": [
+-84.428619,
+34.46944
+]
+},
+"LN_TATE_GA": {
+"name": "Tate, Ga.",
+"p": [
+-84.390517,
+34.42163
+]
+},
+"LN_NELSON_GA": {
+"name": "Nelson, Ga.",
+"p": [
+-84.371129,
+34.381752
+]
+},
+"LN_BALL_GROUND_GA": {
+"name": "Ball Ground, Ga.",
+"p": [
+-84.38133,
+34.331732
+]
+},
+"LN_GOBER_GA": {
+"name": "Gober, Ga.",
+"p": [
+-84.400832,
+34.309584
+]
+},
+"LN_KEITHSBURG_GA": {
+"name": "Keithsburg, Ga.",
+"p": [
+-84.447543,
+34.273385
+]
+},
+"LN_CANTON_GA": {
+"name": "Canton, Ga.",
+"p": [
+-84.492145,
+34.239625
+]
+},
+"LN_HOLLY_SPRINGS_GA": {
+"name": "Holly Springs, Ga.",
+"p": [
+-84.500545,
+34.173712
+]
+},
+"LN_TOONIGH_GA": {
+"name": "Toonigh, Ga.",
+"p": [
+-84.507766,
+34.147053
+]
+},
+"LN_WOODSTOCK_GA": {
+"name": "Woodstock, Ga.",
+"p": [
+-84.519295,
+34.101109
+]
+},
+"LN_BLACKWELLS_GA": {
+"name": "Blackwells, Ga.",
+"p": [
+-84.517781,
+34.032433
+]
+},
+"LN_WESTOAK_GA": {
+"name": "Westoak, Ga.",
+"p": [
+-84.527292,
+33.993241
+]
+},
+"LN_ELIZABETH_GA": {
+"name": "Elizabeth, Ga.",
+"p": [
+-84.553294,
+33.975444
+]
+},
+"LN_SILER_KY": {
+"name": "Siler, Ky.",
+"p": [
+-84.047844,
+36.942249
+]
+},
+"LN_GRAYS_KY": {
+"name": "Grays, Ky.",
+"p": [
+-84.014282,
+36.941674
+]
+},
+"LN_ROSSLAND_KY": {
+"name": "Rossland, Ky.",
+"p": [
+-83.988295,
+36.924982
+]
+},
+"LN_EMANUEL_KY": {
+"name": "Emanuel, Ky.",
+"p": [
+-83.928085,
+36.909033
+]
+},
+"LN_BAILEYS_KY": {
+"name": "Baileys, Ky.",
+"p": [
+-83.91126,
+36.911142
+]
+},
+"LN_HEIDRICK_KY": {
+"name": "Heidrick, Ky.",
+"p": [
+-83.883802,
+36.881886
+]
+},
+"LN_BARBOURVILLE_KY": {
+"name": "Barbourville, Ky.",
+"p": [
+-83.880388,
+36.867383
+]
+},
+"LN_ARTEMUS_KY": {
+"name": "Artemus, Ky.",
+"p": [
+-83.835145,
+36.83433
+]
+},
+"LN_HIMYAR_KY": {
+"name": "Himyar, Ky.",
+"p": [
+-83.803715,
+36.833895
+]
+},
+"LN_FLAT_LICK_KY": {
+"name": "Flat Lick, Ky.",
+"p": [
+-83.773864,
+36.822167
+]
+},
+"LN_ELYS_KY": {
+"name": "Elys, Ky.",
+"p": [
+-83.760239,
+36.816436
+]
+},
+"LN_FOUR_MILE_KY": {
+"name": "Four Mile, Ky.",
+"p": [
+-83.749614,
+36.794492
+]
+},
+"LN_WALLSEND_KY": {
+"name": "Wallsend, Ky.",
+"p": [
+-83.712174,
+36.768826
+]
+},
+"LN_PINEVILLE_KY": {
+"name": "Pineville, Ky.",
+"p": [
+-83.695043,
+36.766101
+]
+},
+"LN_HARBELL_KY": {
+"name": "Harbell, Ky.",
+"p": [
+-83.682034,
+36.742591
+]
+},
+"LN_PONZA_KY": {
+"name": "Ponza, Ky.",
+"p": [
+-83.64555,
+36.726338
+]
+},
+"LN_PAGE_KY": {
+"name": "Page, Ky.",
+"p": [
+-83.617205,
+36.724596
+]
+},
+"LN_VARILLA_KY": {
+"name": "Varilla, Ky.",
+"p": [
+-83.605199,
+36.734865
+]
+},
+"LN_MIRACLE_KY": {
+"name": "Miracle, Ky.",
+"p": [
+-83.586127,
+36.755476
+]
+},
+"LN_TEJAY_KY": {
+"name": "Tejay, Ky.",
+"p": [
+-83.562588,
+36.755501
+]
+},
+"LN_BLACKMONT_KY": {
+"name": "Blackmont, Ky.",
+"p": [
+-83.526173,
+36.791287
+]
+},
+"LN_CARDINAL_KY": {
+"name": "Cardinal, Ky.",
+"p": [
+-83.516397,
+36.799603
+]
+},
+"LN_MOLUS_KY": {
+"name": "Molus, Ky.",
+"p": [
+-83.497043,
+36.808708
+]
+},
+"LN_LAYMAN_KY": {
+"name": "Layman, Ky.",
+"p": [
+-83.456372,
+36.825338
+]
+},
+"LN_COLDIRON_KY": {
+"name": "Coldiron, Ky.",
+"p": [
+-83.449385,
+36.824372
+]
+},
+"LN_WALLINS_KY": {
+"name": "Wallins, Ky.",
+"p": [
+-83.414108,
+36.827831
+]
+},
+"LN_WILHOIT_KY": {
+"name": "Wilhoit, Ky.",
+"p": [
+-83.372848,
+36.839308
+]
+},
+"LN_EMERLING_KY": {
+"name": "Emerling, Ky.",
+"p": [
+-83.356311,
+36.848242
+]
+},
+"LN_LOYALL_KY": {
+"name": "Loyall, Ky.",
+"p": [
+-83.345191,
+36.854259
+]
+},
+"LN_BAXTER_KY": {
+"name": "Baxter, Ky.",
+"p": [
+-83.330123,
+36.859138
+]
+},
+"LN_HARLAN_KY": {
+"name": "Harlan, Ky.",
+"p": [
+-83.326846,
+36.845458
+]
+},
+"LN_RHEA_KY": {
+"name": "Rhea, Ky.",
+"p": [
+-83.255668,
+36.89818
+]
+},
+"LN_PUTNEY_KY": {
+"name": "Putney, Ky.",
+"p": [
+-83.224654,
+36.906017
+]
+},
+"LN_DILLON_KY": {
+"name": "Dillon, Ky.",
+"p": [
+-83.208343,
+36.911501
+]
+},
+"LN_LADEN_KY": {
+"name": "Laden, Ky.",
+"p": [
+-83.192466,
+36.915454
+]
+},
+"LN_TOTZ_KY": {
+"name": "Totz, Ky.",
+"p": [
+-83.11607,
+36.944611
+]
+},
+"LN_DIONE_KY": {
+"name": "Dione, Ky.",
+"p": [
+-83.082342,
+36.950353
+]
+},
+"LN_HIRAM_KY": {
+"name": "Hiram, Ky.",
+"p": [
+-83.053717,
+36.965316
+]
+},
+"LN_CHAD_KY": {
+"name": "Chad, Ky.",
+"p": [
+-83.019115,
+36.969283
+]
+},
+"LN_CUMBERLAND_KY": {
+"name": "Cumberland, Ky.",
+"p": [
+-82.988386,
+36.975817
+]
+},
+"LN_BENHAM_KY": {
+"name": "Benham, Ky.",
+"p": [
+-82.954675,
+36.964743
+]
+},
+"LN_LYNCH_KY": {
+"name": "Lynch, Ky.",
+"p": [
+-82.918215,
+36.965076
+]
+},
+"LN_LIMESTONE_SPRINGS_KY": {
+"name": "Limestone Springs, Ky.",
+"p": [
+-85.670651,
+37.93071
+]
+},
+"LN_CLERMONT_KY": {
+"name": "Clermont, Ky.",
+"p": [
+-85.653044,
+37.928055
+]
+},
+"LN_LOTUS_KY": {
+"name": "Lotus, Ky.",
+"p": [
+-85.595288,
+37.918631
+]
+},
+"LN_DEATSVILLE_KY": {
+"name": "Deatsville, Ky.",
+"p": [
+-85.554688,
+37.894466
+]
+},
+"LN_SAMUELS_KY": {
+"name": "Samuels, Ky.",
+"p": [
+-85.539976,
+37.886844
+]
+},
+"LN_BOURBON_SPRINGS_KY": {
+"name": "Bourbon Springs, Ky.",
+"p": [
+-85.48548,
+37.852835
+]
+},
+"LN_NAZARETH_KY": {
+"name": "Nazareth, Ky.",
+"p": [
+-85.478864,
+37.848793
+]
+},
+"LN_BARDSTOWN_KY": {
+"name": "Bardstown, Ky.",
+"p": [
+-85.463716,
+37.8168
+]
+},
+"LN_WOODLAWN_KY": {
+"name": "Woodlawn, Ky.",
+"p": [
+-85.374425,
+37.818119
+]
+},
+"LN_CROAKES_KY": {
+"name": "Croakes, Ky.",
+"p": [
+-85.333107,
+37.776375
+]
+},
+"LN_BOOKER_KY": {
+"name": "Booker, Ky.",
+"p": [
+-85.298215,
+37.780521
+]
+},
+"LN_VALLEY_HILL_KY": {
+"name": "Valley Hill, Ky.",
+"p": [
+-85.262696,
+37.74966
+]
+},
+"LN_SPRINGFIELD_KY": {
+"name": "Springfield, Ky.",
+"p": [
+-85.222645,
+37.683963
+]
+},
+"LN_GIRDLER_KY": {
+"name": "Girdler, Ky.",
+"p": [
+-83.834547,
+36.944635
+]
+},
+"LN_FOUNT_KY": {
+"name": "Fount, Ky.",
+"p": [
+-83.827677,
+36.986466
+]
+},
+"LN_JONSEE_KY": {
+"name": "Jonsee, Ky.",
+"p": [
+-83.800956,
+37.066292
+]
+},
+"LN_GARRARD_KY": {
+"name": "Garrard, Ky.",
+"p": [
+-83.747681,
+37.125405
+]
+},
+"LN_HORSE_CREEK_JUNCTION_KY": {
+"name": "Horse Creek Junction, Ky.",
+"p": [
+-83.757792,
+37.137825
+]
+},
+"LN_MANCHESTER_KY": {
+"name": "Manchester, Ky.",
+"p": [
+-83.760585,
+37.151014
+]
+},
+"LN_BEAR_KY": {
+"name": "Bear, Ky.",
+"p": [
+-83.696617,
+36.664127
+]
+},
+"LN_MIDDLESBORO_KY": {
+"name": "Middlesboro, Ky.",
+"p": [
+-83.711577,
+36.61121
+]
+},
+"SOU_CUMBERLAND_GAP_TN": {
+"name": "Cumberland Gap, Tenn.",
+"p": [
+-83.669873,
+36.599557
+]
+},
+"LN_SHAWANEE_TN": {
+"name": "Shawanee, Tenn.",
+"p": [
+-83.627718,
+36.590974
+]
+},
+"LN_WHEELER_VA": {
+"name": "Wheeler, Va.",
+"p": [
+-83.554991,
+36.621731
+]
+},
+"LN_EWING_VA": {
+"name": "Ewing, Va.",
+"p": [
+-83.440654,
+36.636261
+]
+},
+"LN_ROSE_HILL_VA": {
+"name": "Rose Hill, Va.",
+"p": [
+-83.368749,
+36.673891
+]
+},
+"LN_HAGANS_VA": {
+"name": "Hagans, Va.",
+"p": [
+-83.291692,
+36.706053
+]
+},
+"LN_HUBBARD_SPRINGS_KY": {
+"name": "Hubbard Springs, Ky.",
+"p": [
+-83.209923,
+36.72704
+]
+},
+"LN_OCOONITA_VA": {
+"name": "Ocoonita, Va.",
+"p": [
+-83.125484,
+36.732126
+]
+},
+"LN_BEN_HUR_VA": {
+"name": "Ben Hur, Va.",
+"p": [
+-83.079983,
+36.735577
+]
+},
+"LN_PENNINGTON_VA": {
+"name": "Pennington, Va.",
+"p": [
+-83.019095,
+36.758678
+]
+},
+"LN_DRYDEN_VA": {
+"name": "Dryden, Va.",
+"p": [
+-82.941927,
+36.778199
+]
+},
+"LN_OLINGER_VA": {
+"name": "Olinger, Va.",
+"p": [
+-82.863681,
+36.822017
+]
+},
+"LN_BIG_STONE_GAP_VA": {
+"name": "Big Stone Gap, Va.",
+"p": [
+-82.795807,
+36.85985
+]
+},
+"LN_APPALACHIA_VA": {
+"name": "Appalachia, Va.",
+"p": [
+-82.780583,
+36.906133
+]
+},
+"LN_BLACKWOOD_VA": {
+"name": "Blackwood, Va.",
+"p": [
+-82.692948,
+36.926336
+]
+},
+"LN_DORCHESTER_JUNCTION_VA": {
+"name": "Dorchester Junction, Va.",
+"p": [
+-82.656174,
+36.927457
+]
+},
+"LN_NORTON_VA": {
+"name": "Norton, Va.",
+"p": [
+-82.620797,
+36.935161
+]
+},
+"LN_HOODVILLE_IL": {
+"name": "Hoodville, Ill.",
+"p": [
+-88.517655,
+38.038148
+]
+},
+"LN_DALES_IL": {
+"name": "Dales, Ill.",
+"p": [
+-88.489734,
+37.987974
+]
+},
+"LN_BROUGHTON_IL": {
+"name": "Broughton, Ill.",
+"p": [
+-88.46148,
+37.936974
+]
+},
+"LN_ELDORADO_IL": {
+"name": "Eldorado, Ill.",
+"p": [
+-88.435701,
+37.813668
+]
+},
+"LN_GRAYSON_IL": {
+"name": "Grayson, Ill.",
+"p": [
+-88.417758,
+37.787788
+]
+},
+"LN_BROOKLYN_IL": {
+"name": "Brooklyn, Ill.",
+"p": [
+-88.405774,
+37.777846
+]
+},
+"LN_EQUALITY_IL": {
+"name": "Equality, Ill.",
+"p": [
+-88.340445,
+37.73229
+]
+},
+"LN_LAWLER_IL": {
+"name": "Lawler, Ill.",
+"p": [
+-88.288921,
+37.728258
+]
+},
+"BO_JUNCTION_IL": {
+"name": "Junction, Ill.",
+"p": [
+-88.237187,
+37.724602
+]
+},
+"LN_SHAWNEETOWN_IL": {
+"name": "Shawneetown, Ill.",
+"p": [
+-88.137359,
+37.693917
+]
+},
+"LN_FENWICK_KY": {
+"name": "Fenwick, Ky.",
+"p": [
+-84.345562,
+38.078854
+]
+},
+"LN_AVON_KY": {
+"name": "Avon, Ky.",
+"p": [
+-84.310641,
+38.069747
+]
+},
+"LN_IRVINE_KY": {
+"name": "Irvine, Ky.",
+"p": [
+-83.973773,
+37.698592
+]
+},
+"LN_RAVENNA_KY": {
+"name": "Ravenna, Ky.",
+"p": [
+-83.961647,
+37.688464
+]
+},
+"LN_TEXOLA_KY": {
+"name": "Texola, Ky.",
+"p": [
+-83.874226,
+37.654586
+]
+},
+"LN_OLD_LANDING_KY": {
+"name": "Old Landing, Ky.",
+"p": [
+-83.807201,
+37.643945
+]
+},
+"LN_EVELYN_KY": {
+"name": "Evelyn, Ky.",
+"p": [
+-83.855352,
+37.613978
+]
+},
+"LN_HEIDELBERG_KY": {
+"name": "Heidelberg, Ky.",
+"p": [
+-83.774207,
+37.552659
+]
+},
+"LN_BEATTYVILLE_KY": {
+"name": "Beattyville, Ky.",
+"p": [
+-83.706955,
+37.572652
+]
+},
+"LN_MALONEY_KY": {
+"name": "Maloney, Ky.",
+"p": [
+-83.667933,
+37.578779
+]
+},
+"LN_ST_HELENS_KY": {
+"name": "St. Helens, Ky.",
+"p": [
+-83.649982,
+37.577997
+]
+},
+"LN_TALLEGA_KY": {
+"name": "Tallega, Ky.",
+"p": [
+-83.590699,
+37.56096
+]
+},
+"LN_ATHOL_KY": {
+"name": "Athol, Ky.",
+"p": [
+-83.56217,
+37.548667
+]
+},
+"LN_OAKDALE_KY": {
+"name": "Oakdale, Ky.",
+"p": [
+-83.512369,
+37.553506
+]
+},
+"LN_JACKSON_KY": {
+"name": "Jackson, Ky.",
+"p": [
+-83.384275,
+37.549311
+]
+},
+"LN_KRAGON_KY": {
+"name": "Kragon, Ky.",
+"p": [
+-83.342956,
+37.509687
+]
+},
+"LN_HADDIX_KY": {
+"name": "Haddix, Ky.",
+"p": [
+-83.347802,
+37.496804
+]
+},
+"LN_COPLAND_KY": {
+"name": "Copland, Ky.",
+"p": [
+-83.371348,
+37.454765
+]
+},
+"LN_WHICK_KY": {
+"name": "Whick, Ky.",
+"p": [
+-83.374864,
+37.428061
+]
+},
+"LN_ALTRO_KY": {
+"name": "Altro, Ky.",
+"p": [
+-83.38364,
+37.380651
+]
+},
+"LN_CHAVIES_KY": {
+"name": "Chavies, Ky.",
+"p": [
+-83.35711,
+37.353459
+]
+},
+"LN_KRYPTON_KY": {
+"name": "Krypton, Ky.",
+"p": [
+-83.342012,
+37.310389
+]
+},
+"LN_YERKES_KY": {
+"name": "Yerkes, Ky.",
+"p": [
+-83.306141,
+37.279422
+]
+},
+"LN_TYPO_KY": {
+"name": "Typo, Ky.",
+"p": [
+-83.259886,
+37.275323
+]
+},
+"LN_HAZARD_KY": {
+"name": "Hazard, Ky.",
+"p": [
+-83.194239,
+37.245582
+]
+},
+"LN_LOTHAIR_KY": {
+"name": "Lothair, Ky.",
+"p": [
+-83.180814,
+37.240729
+]
+},
+"LN_JEFF_KY": {
+"name": "Jeff, Ky.",
+"p": [
+-83.131252,
+37.208843
+]
+},
+"LN_VIPER_KY": {
+"name": "Viper, Ky.",
+"p": [
+-83.148812,
+37.188221
+]
+},
+"LN_COOLIDGE_KY": {
+"name": "Coolidge, Ky.",
+"p": [
+-83.09257,
+37.177532
+]
+},
+"LN_CORNETTSVILLE_KY": {
+"name": "Cornettsville, Ky.",
+"p": [
+-83.071488,
+37.136376
+]
+},
+"LN_ULVAH_KY": {
+"name": "Ulvah, Ky.",
+"p": [
+-83.044117,
+37.128776
+]
+},
+"LN_BLACKEY_KY": {
+"name": "Blackey, Ky.",
+"p": [
+-82.984107,
+37.136517
+]
+},
+"LN_HOT_SPOT_KY": {
+"name": "Hot Spot, Ky.",
+"p": [
+-82.911009,
+37.114958
+]
+},
+"LN_WHITESBURG_KY": {
+"name": "Whitesburg, Ky.",
+"p": [
+-82.827034,
+37.116876
+]
+},
+"LN_MAYKING_KY": {
+"name": "Mayking, Ky.",
+"p": [
+-82.766801,
+37.133491
+]
+},
+"LN_MILLSTONE_KY": {
+"name": "Millstone, Ky.",
+"p": [
+-82.744007,
+37.164132
+]
+},
+"LN_KONA_KY": {
+"name": "Kona, Ky.",
+"p": [
+-82.7349,
+37.162002
+]
+},
+"LN_SECO_KY": {
+"name": "Seco, Ky.",
+"p": [
+-82.729127,
+37.173303
+]
+},
+"LN_NEON_KY": {
+"name": "Neon, Ky.",
+"p": [
+-82.709511,
+37.191232
+]
+},
+"LN_FLEMING_KY": {
+"name": "Fleming, Ky.",
+"p": [
+-82.697905,
+37.19626
+]
+},
+"LN_CENTURY_FL": {
+"name": "Century, Fla.",
+"p": [
+-87.260166,
+30.973765
+]
+},
+"LN_BLUFF_SPRINGS_FL": {
+"name": "Bluff Springs, Fla.",
+"p": [
+-87.285139,
+30.931959
+]
+},
+"LN_MCDAVID_FL": {
+"name": "McDavid, Fla.",
+"p": [
+-87.319892,
+30.86785
+]
+},
+"LN_PINE_BARREN_FL": {
+"name": "Pine Barren, Fla.",
+"p": [
+-87.324267,
+30.779036
+]
+},
+"LN_BARTH_FL": {
+"name": "Barth, Fla.",
+"p": [
+-87.322471,
+30.75792
+]
+},
+"LN_MOLINO_FL": {
+"name": "Molino, Fla.",
+"p": [
+-87.312131,
+30.724831
+]
+},
+"LN_QUINTETTE_FL": {
+"name": "Quintette, Fla.",
+"p": [
+-87.312747,
+30.666668
+]
+},
+"LN_COTTAGE_HILL_FL": {
+"name": "Cottage Hill, Fla.",
+"p": [
+-87.319644,
+30.633931
+]
+},
+"LN_NORTH_PENSACOLA_FL": {
+"name": "North Pensacola, Fla.",
+"p": [
+-87.31531,
+30.604833
+]
+},
+"LN_GONZALEZ_FL": {
+"name": "Gonzalez, Fla.",
+"p": [
+-87.294126,
+30.579484
+]
+},
+"LN_PENSACOLA_FL": {
+"name": "Pensacola, Fla.",
+"p": [
+-87.208924,
+30.417823
+]
+},
+"LN_PACE_JUNCTION_FL": {
+"name": "Pace Junction, Fla.",
+"p": [
+-87.121343,
+30.553618
+]
+},
+"LN_MILTON_FL": {
+"name": "Milton, Fla.",
+"p": [
+-87.037957,
+30.616311
+]
+},
+"LN_HAROLD_FL": {
+"name": "Harold, Fla.",
+"p": [
+-86.879834,
+30.659677
+]
+},
+"LN_HOLTS_FL": {
+"name": "Holts, Fla.",
+"p": [
+-86.745739,
+30.716764
+]
+},
+"LN_MILLIGAN_FL": {
+"name": "Milligan, Fla.",
+"p": [
+-86.637159,
+30.746379
+]
+},
+"LN_CRESTVIEW_FL": {
+"name": "Crestview, Fla.",
+"p": [
+-86.568715,
+30.758018
+]
+},
+"LN_DEER_LAND_FL": {
+"name": "Deer Land, Fla.",
+"p": [
+-86.436759,
+30.750889
+]
+},
+"LN_MOSSY_HEAD_FL": {
+"name": "Mossy Head, Fla.",
+"p": [
+-86.314568,
+30.742928
+]
+},
+"LN_DE_FUNIAK_SPRINGS_FL": {
+"name": "De Funiak Springs, Fla.",
+"p": [
+-86.114976,
+30.720114
+]
+},
+"LN_ARGYLE_FL": {
+"name": "Argyle, Fla.",
+"p": [
+-86.044359,
+30.719405
+]
+},
+"LN_PONCE_DE_LEON_FL": {
+"name": "Ponce de Leon, Fla.",
+"p": [
+-85.937147,
+30.723411
+]
+},
+"LN_WESTVILLE_FL": {
+"name": "Westville, Fla.",
+"p": [
+-85.851118,
+30.773585
+]
+},
+"LN_CARYVILLE_FL": {
+"name": "Caryville, Fla.",
+"p": [
+-85.814112,
+30.7752
+]
+},
+"LN_BONIFAY_FL": {
+"name": "Bonifay, Fla.",
+"p": [
+-85.680257,
+30.790777
+]
+},
+"LN_CHIPLEY_FL": {
+"name": "Chipley, Fla.",
+"p": [
+-85.538199,
+30.780684
+]
+},
+"LN_COTTONDALE_FL": {
+"name": "Cottondale, Fla.",
+"p": [
+-85.376747,
+30.795182
+]
+},
+"LN_MARIANNA_FL": {
+"name": "Marianna, Fla.",
+"p": [
+-85.22741,
+30.770971
+]
+},
+"LN_CYPRESS_FL": {
+"name": "Cypress, Fla.",
+"p": [
+-85.074082,
+30.713361
+]
+},
+"LN_GRAND_RIDGE_FL": {
+"name": "Grand Ridge, Fla.",
+"p": [
+-85.020898,
+30.712316
+]
+},
+"LN_SNEADS_FL": {
+"name": "Sneads, Fla.",
+"p": [
+-84.92496,
+30.707308
+]
+},
+"LN_CHATTAHOOCHEE_FL": {
+"name": "Chattahoochee, Fla.",
+"p": [
+-84.841235,
+30.685386
+]
+},
+"LN_STAPLETON_AL": {
+"name": "Stapleton, Ala.",
+"p": [
+-87.792616,
+30.742452
+]
+},
+"LN_LOXLEY_AL": {
+"name": "Loxley, Ala.",
+"p": [
+-87.750961,
+30.624528
+]
+},
+"LN_ROBERTSDALE_AL": {
+"name": "Robertsdale, Ala.",
+"p": [
+-87.708497,
+30.553963
+]
+},
+"LN_SUMMERDALE_AL": {
+"name": "Summerdale, Ala.",
+"p": [
+-87.699731,
+30.48772
+]
+},
+"LN_FOLEY_AL": {
+"name": "Foley, Ala.",
+"p": [
+-87.683109,
+30.40668
+]
+},
+"LN_MURPHY_NC": {
+"name": "Murphy, N.C.",
+"p": [
+-84.037083,
+35.086593
+]
+},
+"LN_RANGER_NC": {
+"name": "Ranger, N.C.",
+"p": [
+-84.131368,
+35.017642
+]
+},
+"LN_CULBERSON_NC": {
+"name": "Culberson, N.C.",
+"p": [
+-84.169966,
+34.993496
+]
+},
+"LN_SWEET_GUM_NC": {
+"name": "Sweet Gum, N.C.",
+"p": [
+-84.206458,
+34.975516
+]
+},
+"LN_MINERAL_BLUFF_GA": {
+"name": "Mineral Bluff, Ga.",
+"p": [
+-84.286435,
+34.907154
+]
+},
+"LN_ASHWOOD_TN": {
+"name": "Ashwood, Tenn.",
+"p": [
+-87.144768,
+35.579119
+]
+},
+"LN_MT_PLEASANT_TN": {
+"name": "Mt. Pleasant, Tenn.",
+"p": [
+-87.203483,
+35.532309
+]
+},
+"LN_SANDY_HOOK_TN": {
+"name": "Sandy Hook, Tenn.",
+"p": [
+-87.239328,
+35.483622
+]
+},
+"LN_ROCKDALE_TN": {
+"name": "Rockdale, Tenn.",
+"p": [
+-87.25613,
+35.471508
+]
+},
+"LN_SUMMERTOWN_TN": {
+"name": "Summertown, Tenn.",
+"p": [
+-87.295948,
+35.435569
+]
+},
+"LN_BRACE_TN": {
+"name": "Brace, Tenn.",
+"p": [
+-87.305579,
+35.372967
+]
+},
+"LN_ETHRIDGE_TN": {
+"name": "Ethridge, Tenn.",
+"p": [
+-87.305998,
+35.323331
+]
+},
+"LN_LAWRENCEBURG_TN": {
+"name": "Lawrenceburg, Tenn.",
+"p": [
+-87.333362,
+35.241295
+]
+},
+"LN_DUNN_TN": {
+"name": "Dunn, Tenn.",
+"p": [
+-87.340673,
+35.194267
+]
+},
+"LN_LEOMA_TN": {
+"name": "Leoma, Tenn.",
+"p": [
+-87.348583,
+35.159446
+]
+},
+"LN_SPRINGERS_TN": {
+"name": "Springer's, Tenn.",
+"p": [
+-87.380935,
+35.146034
+]
+},
+"LN_BUSBY_TN": {
+"name": "Busby, Tenn.",
+"p": [
+-87.411158,
+35.107176
+]
+},
+"LN_LORETTO_TN": {
+"name": "Loretto, Tenn.",
+"p": [
+-87.440102,
+35.076344
+]
+},
+"LN_ST_JOSEPH_TN": {
+"name": "St. Joseph, Tenn.",
+"p": [
+-87.505524,
+35.041851
+]
+},
+"LN_IRON_CITY_TN": {
+"name": "Iron City, Tenn.",
+"p": [
+-87.579448,
+35.019833
+]
+},
+"LN_PRUITTON_AL": {
+"name": "Pruitton, Ala.",
+"p": [
+-87.612749,
+34.990478
+]
+},
+"LN_BIG_CUT_AL": {
+"name": "Big Cut, Ala.",
+"p": [
+-87.645449,
+34.954366
+]
+},
+"LN_JACKSONBURG_AL": {
+"name": "Jacksonburg, Ala.",
+"p": [
+-87.66909,
+34.880098
+]
+},
+"LN_FLORENCE_AL": {
+"name": "Florence, Ala.",
+"p": [
+-87.663968,
+34.796021
+]
+},
+"LN_SARDIS_AL": {
+"name": "Sardis, Ala.",
+"p": [
+-86.989097,
+32.288919
+]
+},
+"LN_BERLIN_AL": {
+"name": "Berlin, Ala.",
+"p": [
+-87.008188,
+32.259895
+]
+},
+"LN_PLEASANT_HILL_AL": {
+"name": "Pleasant Hill, Ala.",
+"p": [
+-86.997208,
+32.163262
+]
+},
+"LN_MINTERS_AL": {
+"name": "Minters, Ala.",
+"p": [
+-86.993287,
+32.078147
+]
+},
+"LN_SNOW_HILL_AL": {
+"name": "Snow Hill, Ala.",
+"p": [
+-87.006922,
+32.004239
+]
+},
+"LN_ALLENTON_AL": {
+"name": "Allenton, Ala.",
+"p": [
+-87.023059,
+31.930678
+]
+},
+"LN_PINE_APPLE_AL": {
+"name": "Pine Apple, Ala.",
+"p": [
+-87.023233,
+31.87506
+]
+},
+"LN_MCWILLIAMS_AL": {
+"name": "McWilliams, Ala.",
+"p": [
+-87.094271,
+31.829229
+]
+},
+"LN_NADAWAH_AL": {
+"name": "Nadawah, Ala.",
+"p": [
+-87.172125,
+31.816432
+]
+},
+"LN_CORDUROY_AL": {
+"name": "Corduroy, Ala.",
+"p": [
+-87.220612,
+31.774524
+]
+},
+"LN_BEATRICE_AL": {
+"name": "Beatrice, Ala.",
+"p": [
+-87.209083,
+31.734497
+]
+},
+"LN_TUNNEL_SPRINGS_AL": {
+"name": "Tunnel Springs, Ala.",
+"p": [
+-87.239172,
+31.642669
+]
+},
+"LN_PETERMAN_AL": {
+"name": "Peterman, Ala.",
+"p": [
+-87.258805,
+31.584474
+]
+},
+"LN_MONROETON_AL": {
+"name": "Monroeton, Ala.",
+"p": [
+-87.275807,
+31.536071
+]
+},
+"LN_DREWRY_AL": {
+"name": "Drewry, Ala.",
+"p": [
+-87.248111,
+31.484434
+]
+},
+"LN_REPTON_AL": {
+"name": "Repton, Ala.",
+"p": [
+-87.239686,
+31.409276
+]
+},
+"LN_DEER_RANGE_AL": {
+"name": "Deer Range, Ala.",
+"p": [
+-87.234855,
+31.309394
+]
+},
+"LN_WALLACE_AL": {
+"name": "Wallace, Ala.",
+"p": [
+-87.218268,
+31.209744
+]
+},
+"LN_CAMDEN_AL": {
+"name": "Camden, Ala.",
+"p": [
+-87.288645,
+31.988453
+]
+},
+"LN_ESTELLE_AL": {
+"name": "Estelle, Ala.",
+"p": [
+-87.210689,
+31.969745
+]
+},
+"LN_NEENAH_AL": {
+"name": "Neenah, Ala.",
+"p": [
+-87.17748,
+31.915263
+]
+},
+"LN_CALVARY_KY": {
+"name": "Calvary, Ky.",
+"p": [
+-85.260935,
+37.508866
+]
+},
+"LN_PHILLIPSBURG_KY": {
+"name": "Phillipsburg, Ky.",
+"p": [
+-85.259929,
+37.454663
+]
+},
+"LN_SPURLINGTON_KY": {
+"name": "Spurlington, Ky.",
+"p": [
+-85.268714,
+37.416614
+]
+},
+"LN_CAMPBELLSVILLE_KY": {
+"name": "Campbellsville, Ky.",
+"p": [
+-85.340054,
+37.341394
+]
+},
+"LN_WRIGHTS_KY": {
+"name": "Wrights, Ky.",
+"p": [
+-85.401714,
+37.308594
+]
+},
+"LN_WHITEWOOD_KY": {
+"name": "Whitewood, Ky.",
+"p": [
+-85.42886,
+37.286063
+]
+},
+"LN_BLUFF_BOOM_KY": {
+"name": "Bluff Boom, Ky.",
+"p": [
+-85.457116,
+37.283349
+]
+},
+"LN_GREENSBURG_KY": {
+"name": "Greensburg, Ky.",
+"p": [
+-85.49956,
+37.260064
+]
+},
+"LN_ATHENS_TN": {
+"name": "Athens, Tenn.",
+"p": [
+-84.600548,
+35.452973
+]
+},
+"LN_NONABURG_TN": {
+"name": "Nonaburg, Tenn.",
+"p": [
+-84.460248,
+35.410924
+]
+},
+"LN_MT_VERNON_TN": {
+"name": "Mt. Vernon, Tenn.",
+"p": [
+-84.375804,
+35.419845
+]
+},
+"LN_TELLICO_PLAINS_TN": {
+"name": "Tellico Plains, Tenn.",
+"p": [
+-84.294799,
+35.365239
+]
+}
+}
+}

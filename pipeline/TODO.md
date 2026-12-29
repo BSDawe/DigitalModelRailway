@@ -9,7 +9,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] The B.&O.'s double headings at Washington (109-11, 27-9, 10-510, 26-6 ...): two trains, or one through train? Drawn as two, not joined. (He asked to be reminded, 23 Dec 2026.)
 - [ ] No. 82 The Genesee and No. 12 Southwestern Limited (N.Y.C., Buffalo - New York): one train? The Guide's Pullman lists, pages 168 - 176, may settle it. And Nos. 315 / 316 with 347 / 348
   (Detroit - Chicago, Saturday), the same times throughout.
-- [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the P.M. New Buffalo - Porter, Ind.; the L. & N. Anchorage - Louisville; the station approach at Lexington, Ky.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
+- [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the P.M. New Buffalo - Porter, Ind.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
 
@@ -21,6 +21,13 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou to Union Station (1.6 miles) and at Belt Junction (0.5); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station; the Warren & Ouachita Valley (Tinsman - Warren, Ark., a train each way daily, Table 44).
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
+
+## V562 (Louisville & Nashville; Frankfort & Cincinnati; Oneida & Western)
+
+- [ ] Guide page 543: the dates of the South Wind and the Dixie Flagler (every third day). South Wind now by the Pennsylvania's pages; the Dixie Flagler on the days those leave over (Claude).
+- [ ] Trace wanted: Memphis, from the L. & N. at Aulon to Union Station (dashed; by Aulon the miles come to the printed 14 from Bartlett, by the river front one short). Short dashed pieces: Attalla, Louisville Water Street - Central Station (C. & O.), 14th Street (B. & O.).
+- [ ] The Crescent and the Piedmont Limited, Atlanta - Montgomery by the West Point Route: not on the map, so the two halves are not joined.
+- [ ] Station points to check (Claude's): Birmingham, Knoxville, Evansville, Owensboro, Baxter Avenue (7.0 miles printed from St. Matthews, 3.9 by the track). One station with the Southern or not: Calera, Gadsden, Anniston, Murphy. Georgetown, Ky.: the Southern's station put where the Frankfort & Cincinnati crosses it ("C. S. Depot").
 
 ## V561 (Richmond, Fredericksburg & Potomac)
 
@@ -36,6 +43,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Offered: planner crossings Brownsville - Matamoros (5.3 km) and Eagle Pass - Piedras Negras (3.6 km), as at Suchiate (V557).
 - [ ] Offered: the Interoceanico and the Mexicano del Sur in colours of their own.
 - [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
+- [ ] Sonora - Baja California: the track is on file (MexList), no table on the Guide's Mexican pages (1181 - 1186). Look in the May 1948 Guide's index, or use a later timetable. Did it carry passengers in July 1948?
 
 ## Fixes queued
 - [ ] Hold (Brendan, 24 Dec 2026): a second reading of the C.N. and C.P. tables against the scans: the 64 stretches tools/audit.py flags, then Ontario and Quebec, then a list of the tables with no scan on file. Two
@@ -53,10 +61,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., A.C.L., S.A.L., L.&N. and others are not on the map.
-- [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the K. & I. bridge line round Louisville; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., A.C.L., S.A.L. and others are not on the map.
+- [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
-- The L.&N.: at Covington, Ky., it is a tenant of the C.&O.'s station (gid CO_COVINGTON_KY; Brendan, 27 Dec 2026).
 - The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
@@ -70,8 +77,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; Fort Worth - Dallas by the T.&P.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
   El Paso Union Depot (and the National Railways of Mexico over the river to it); St. Joseph Union Depot.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
-- [ ] Monon: New Albany - Louisville Union Station by the K.&I. Bridge (Claude's line, fitted to the printed 6.6 miles; the B.&O. crosses there too).
-- [ ] B.&O.: Watson - New Albany - Louisville (K.&I. bridge), Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
+- [ ] B.&O.: Watson - New Albany, Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] C.N.J.: how the Philadelphia - Scranton trains crossed at Bethlehem (330 m dashed).

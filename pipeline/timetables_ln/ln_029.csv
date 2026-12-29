@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=40 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bay Minette, Ala.|LN_BAY_MINETTE_AL",1,E,3.30p,1.25p
+10.0,"Stapleton, Ala.|LN_STAPLETON_AL",0,E,f4.00p,f12.20p
+19.0,"Loxley, Ala.|LN_LOXLEY_AL",0,E,4.40p,12.00p
+24.0,"Robertsdale, Ala.|LN_ROBERTSDALE_AL",1,E,5.10p,11.40a
+29.0,"Summerdale, Ala.|LN_SUMMERDALE_AL",0,E,5.30p,11.20a
+35.0,"Foley, Ala.|LN_FOLEY_AL",1,E,5.50p,11.00a

@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=61 dir=down days="daily" kind=passenger
+#train col=c1 num=60 dir=up days="daily" kind=passenger
+#train col=c2 num=63 dir=down days="daily" kind=passenger
+#train col=c3 num=62 dir=up days="daily" kind=passenger
+#train col=c4 num=65 dir=down days="daily" kind=passenger
+#train col=c5 num=64 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Selma, Ala.|SOU_SELMA_AL",1,E,9.10a,8.25p,,,,
+9.0,"Sardis, Ala.|LN_SARDIS_AL",0,E,9.35a,7.58p,,,,
+11.0,"Berlin, Ala.|LN_BERLIN_AL",0,E,f9.40a,f7.53p,,,,
+18.0,"Pleasant Hill, Ala.|LN_PLEASANT_HILL_AL",0,E,f9.52a,f7.42p,,,,
+24.0,"Minters, Ala.|LN_MINTERS_AL",0,E,10.03a,7.31p,,,,
+29.0,"Snow Hill, Ala.|LN_SNOW_HILL_AL",0,E,10.13a,7.20p,,,,
+34.0,"Allenton, Ala.|LN_ALLENTON_AL",0,E,10.23a,7.10p,,,,
+38.0,"Pine Apple, Ala.|LN_PINE_APPLE_AL",0,E,10.30a,7.04p,,,,
+44.0,"McWilliams, Ala.|LN_MCWILLIAMS_AL",0,E,10.43a,6.51p,,,,
+49.0,"Nadawah, Ala.|LN_NADAWAH_AL",0,E,11.00a,6.41p,,,,
+53.0,"Corduroy, Ala.|LN_CORDUROY_AL",0,E,11.10a,6.30p,,,,
+57.0,"Beatrice, Ala.|LN_BEATRICE_AL",0,E,11.20a,6.22p,,,,
+64.0,"Tunnel Springs, Ala.|LN_TUNNEL_SPRINGS_AL",0,E,11.32a,6.09p,,,,
+68.0,"Peterman, Ala.|LN_PETERMAN_AL",0,E,11.44a,6.00p,,,,
+72.0,"Monroeton, Ala.|LN_MONROETON_AL",1,E,12.00p,5.49p,,,,
+76.0,"Drewry, Ala.|LN_DREWRY_AL",0,E,12.10p,5.34p,,,,
+82.0,"Repton, Ala.|LN_REPTON_AL",0,E,12.23p,5.24p,,,,
+89.0,"Deer Range, Ala.|LN_DEER_RANGE_AL",0,E,12.35p,5.12p,,,,
+96.0,"Wallace, Ala.|LN_WALLACE_AL",0,E,12.47p,4.59p,,,,
+112.0,"Flomaton, Ala.|LN_FLOMATON_AL",1,E,ar 1.20p / lv 2.45p,ar 3.40p / lv 4.25p,5.50a,11.50p,5.05p,1.25p
+114.0,"Century, Fla.|LN_CENTURY_FL",0,E,2.52p,3.32p,f5.58a,f11.34p,5.13p,1.13p
+117.0,"Bluff Springs, Fla.|LN_BLUFF_SPRINGS_FL",0,E,f2.57p,,f6.04a,,5.18p,f1.04p
+122.0,"McDavid, Fla.|LN_MCDAVID_FL",0,E,f3.04p,,f6.11a,f11.19p,5.24p,f12.54p
+129.0,"Pine Barren, Fla.|LN_PINE_BARREN_FL",0,E,f3.15p,,,,5.31p,f12.45p
+132.0,"Molino, Fla.|LN_MOLINO_FL",0,E,3.25p,3.10p,f6.27a,f11.01p,5.35p,12.36p
+137.0,"Quintette, Fla.|LN_QUINTETTE_FL",0,E,f3.32p,,,,5.41p,f12.30p
+141.0,"North Pensacola, Fla.|LN_NORTH_PENSACOLA_FL",0,E,3.40p,2.56p,f6.41a,10.50p,5.45p,12.23p
+156.0,"Pensacola, Fla.|LN_PENSACOLA_FL",1,E,ar 4.05p / lv 7.00p,ar 11.20a / lv 2.30p,ar 7.10a / lv 7.50a,ar 9.35p / lv 10.25p,6.10p,12.00p
+169.0,"Pace Junction, Fla.|LN_PACE_JUNCTION_FL",0,E,f7.29p,f10.53a,,,,
+176.0,"Milton, Fla.|LN_MILTON_FL",1,E,7.45p,10.35a,8.27a,8.43p,,
+186.0,"Harold, Fla.|LN_HAROLD_FL",0,E,f8.02p,f10.22a,,,,
+194.0,"Holts, Fla.|LN_HOLTS_FL",0,E,8.18p,10.11a,,,,
+202.0,"Milligan, Fla.|LN_MILLIGAN_FL",0,E,8.29p,9.58a,,,,
+206.0,"Crestview, Fla.|LN_CRESTVIEW_FL",1,E,8.44p,9.50a,9.17a,8.00p,,
+215.0,"Deer Land, Fla.|LN_DEER_LAND_FL",0,E,f8.56p,f9.30a,,,,
+222.0,"Mossy Head, Fla.|LN_MOSSY_HEAD_FL",0,E,f9.05p,f9.17a,,,,
+235.0,"De Funiak Springs, Fla.|LN_DE_FUNIAK_SPRINGS_FL",1,E,9.28p,8.55a,10.00a,7.10p,,
+240.0,"Argyle, Fla.|LN_ARGYLE_FL",0,E,9.38p,f8.49a,,,,
+247.0,"Ponce de Leon, Fla.|LN_PONCE_DE_LEON_FL",0,E,9.48p,8.36a,f10.16a,6.54p,,
+253.0,"Westville, Fla.|LN_WESTVILLE_FL",0,E,9.58p,8.25a,,,,
+256.0,"Caryville, Fla.|LN_CARYVILLE_FL",0,E,10.05p,8.17a,f10.30a,f6.42p,,
+264.0,"Bonifay, Fla.|LN_BONIFAY_FL",1,E,10.20p,8.03a,10.46a,6.30p,,
+273.0,"Chipley, Fla.|LN_CHIPLEY_FL",1,E,10.38p,7.38a,11.03a,6.05p,,
+282.0,"Cottondale, Fla.|LN_COTTONDALE_FL",0,E,11.03p,7.18a,11.28a,5.45p,,
+291.0,"Marianna, Fla.|LN_MARIANNA_FL",1,E,11.17p,7.03a,11.42a,5.32p,,
+302.0,"Cypress, Fla.|LN_CYPRESS_FL",0,E,11.43p,6.38a,,f5.13p,,
+305.0,"Grand Ridge, Fla.|LN_GRAND_RIDGE_FL",0,E,11.53p,6.30a,,,,
+311.0,"Sneads, Fla.|LN_SNEADS_FL",0,E,12.05a,6.21a,f12.17p,f5.01p,,
+317.0,"Chattahoochee, Fla.|LN_CHATTAHOOCHEE_FL",1,E,12.30a,6.10a,12.30p,4.50p,,

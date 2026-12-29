@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=20 dir=down days="daily" kind=passenger
+#train col=c1 num=15 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,8.35a,9.30p
+4.8,"Baxter Avenue, Ky.|LN_BAXTER_AVENUE_KY",0,E,8.49a,9.07p
+8.7,"St. Matthews, Ky.|LN_ST_MATTHEWS_KY",0,E,f8.59a,f8.56p
+14.7,"Anchorage, Ky.|CO_ANCHORAGE_KY",1,E,f9.09a,8.45p
+19.7,"Pewee Valley, Ky.|LN_PEWEE_VALLEY_KY",0,E,f9.16a,f8.36p
+25.7,"Buckner, Ky.|LN_BUCKNER_KY",0,E,,f8.24p
+29.7,"Lagrange, Ky.|LN_LAGRANGE_KY",1,E,9.38a,8.14p
+35.7,"Jericho, Ky.|LN_JERICHO_KY",0,E,f9.50a,f8.02p
+38.7,"Smithfield, Ky.|LN_SMITHFIELD_KY",0,E,f9.55a,f7.56p
+42.7,"Eminence, Ky.|LN_EMINENCE_KY",1,E,10.04a,7.46p
+46.7,"Pleasureville, Ky.|LN_PLEASUREVILLE_KY",0,E,10.12a,7.40p
+49.7,"Cropper, Ky.|LN_CROPPER_KY",0,E,10.17a,f7.34p
+52.7,"Christiansburg, Ky.|LN_CHRISTIANSBURG_KY",0,E,f10.22a,f7.28p
+54.7,"Bagdad, Ky.|LN_BAGDAD_KY",0,E,10.29a,f7.22p
+62.7,"Benson, Ky.|LN_BENSON_KY",0,E,f10.41a,f7.05p
+68.7,"Frankfort, Ky.|CO_FRANKFORT_KY",1,E,11.05a,6.47p
+73.7,"Jett, Ky.|LN_JETT_KY",0,E,f11.19a,f6.33p
+75.7,"Duckers, Ky.|LN_DUCKERS_KY",0,E,f11.24a,f6.27p
+78.7,"Spring Station, Ky.|LN_SPRING_STATION_KY",0,E,11.29a,6.21p
+82.7,"Midway, Ky.|CO_MIDWAY_KY",1,E,11.37a,6.15p
+86.7,"Paynes, Ky.|LN_PAYNES_KY",0,E,f11.45a,f6.08p
+89.7,"Yarnallton, Ky.|LN_YARNALLTON_KY",0,E,f11.52a,f6.01p
+97.7,"Lexington, Ky.|CO_LEXINGTON_KY",1,E,12.15p,5.45p

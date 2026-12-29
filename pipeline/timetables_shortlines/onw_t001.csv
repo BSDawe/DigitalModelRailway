@@ -1,0 +1,15 @@
+# Oneida & Western Railroad, Oneida - Jamestown (Official Guide, May 1948, page 555, table dated March, 1948; Brendan's image, 29 Dec 2026). Central time. Daily except Sunday (dagger). Nos. 5 and 6 motor cars, 3 and 4 mixed.
+#train col=No3 num=3 dir=down days="ex Sun" kind=mixed note="Oneida & Western mixed train No. 3, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No5 num=5 dir=down days="ex Sun" kind=motor note="Oneida & Western motor car No. 5, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No6 num=6 dir=up days="ex Sun" kind=motor note="Oneida & Western motor car No. 6, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No4 num=4 dir=up days="ex Sun" kind=mixed note="Oneida & Western mixed train No. 4, daily except Sunday (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No3,No5,No6,No4
+0,"Oneida, Tenn.",1,TN,C,lv 7.00a,lv 8.00a,ar 12.35p,ar 2.20p
+2,"Verdun, Tenn.",0,TN,C,7.30a,8.08a,12.25p,2.00p
+6,"Toomey, Tenn.",0,TN,C,7.45a,8.20a,12.10p,1.20p
+15,"Gernt, Tenn.",0,TN,C,8.20a,8.52a,11.40a,12.35p
+17,"Zenith, Tenn.",0,TN,C,8.25a,8.55a,11.34a,12.25p
+20,"Brier Point, Tenn.",0,TN,C,8.35a,9.04a,11.26a,12.15p
+26,"Stockton, Tenn.",0,TN,C,9.00a,9.20a,11.10a,11.50a
+30,"East Jamestown, Tenn.",0,TN,C,9.20a,9.35a,10.55a,11.25a
+38,"Jamestown, Tenn.",1,TN,C,ar 10.00a,ar 10.00a,lv 10.30a,lv 11.00a

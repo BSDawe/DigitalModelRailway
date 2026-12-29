@@ -1,0 +1,378 @@
+# written by tools/ln_gen/gen.py
+
+@table t11s T11 Bowling Green - Memphis
+@cols 103 101 199
+@days daily daily daily
+@start 6.40a 12.15a 2.10p
+@name 101 The Azalean
+@name 199 The Pan-American
+@section A C
+0.0 | Bowling Green | 6.40 12.15 2.10
+4.0 | Memphis Junction | f6.50 - -
+9.0 | Rockfield | f6.59 - -
+15.0 | South Union | f7.09 - -
+18.0 | Auburn | 7.15 - c2.45
+23.0 | Dennis | f7.25 - -
+29.0 | Russellville | 7.38 1.05 f3.02
+34.0 | Cave Spring | f7.45 - -
+36.0 | Ferguson | f7.48 - -
+39.0 | Olmstead | 7.53 - -
+43.0 | Allensville | 8.00 - c3.22
+48.0 | Hadensville | f8.07 - -
+50.0 | Guthrie ar | 8.13 - -
+50.0 | Guthrie lv | 9.15 1.46 3.35
+54.0 | Beldon | - - -
+59.0 | St. Bethlehem | f9.29 - -
+63.0 | Clarksville | 9.40 2.21 3.55
+70.0 | Steeles | - - -
+72.0 | Hematite | f9.58 - -
+75.0 | Palmyra | - - -
+77.0 | Corbandale | f10.05 - -
+82.0 | Sailor's Rest | f10.13 - -
+85.0 | Cumberland City | - - -
+92.0 | Erin | 10.30 3.06 z4.32
+96.0 | Tennessee Ridge | 10.42 - -
+100.0 | Stewart | f10.48 - -
+104.0 | McKinnon | f10.54 - -
+106.0 | Danville | 10.59 - -
+111.0 | Faxon | f11.06 - -
+117.0 | Big Sandy | 11.16 z3.47 c5.12
+122.0 | Springville | f11.25 - -
+127.0 | Porter's | f11.35 - -
+133.0 | Paris (Tenn.) ar | 11.45 4.07 5.32
+133.0 | Paris (Tenn.) lv | 11.55 4.15 5.40
+140.0 | Camp Tyson | f12.07 - -
+142.0 | Henry | f12.12 - -
+150.0 | McKenzie | 12.29 4.40 f6.05
+156.0 | Jarrell | f12.39 - -
+160.0 | Trezevant | 12.47 d4.54 u6.19
+165.0 | Atwood | f12.55 - -
+170.0 | Milan | 1.07 5.13 f6.34
+176.0 | Gibson | 1.18 - -
+182.0 | Humboldt | 1.30 5.33 f6.51
+187.0 | Gadsden | f1.40 - -
+194.0 | Bells | 1.52 5.50 u7.06
+207.0 | Brownsville | 2.14 6.10 f7.25
+215.0 | Shepards | f2.26 - -
+219.0 | Stanton | 2.35 - -
+224.0 | Keeling | f2.45 - -
+227.0 | Mason | 2.53 - -
+230.0 | Braden | f3.00 - -
+235.0 | Gallaway | f3.09 - -
+239.0 | Arlington | 3.15 - -
+245.0 | Brunswick | f3.30 - -
+252.0 | Bartlett | f3.45 - -
+266.0 | Memphis | 4.35 7.45 9.05
+
+@table t11n T11 Bowling Green - Memphis
+@cols 198 102 104
+@days daily daily daily
+@start 7.50a 11.35a 8.15p
+@name 198 The Pan-American
+@name 104 The Azalean
+@section A C
+0.0 | Memphis | 7.50 11.35 8.15
+14.0 | Bartlett | - f12.14 -
+21.0 | Brunswick | - f12.26 -
+27.0 | Arlington | - 12.36 -
+31.0 | Gallaway | - - -
+36.0 | Braden | - f12.48 -
+39.0 | Mason | - 12.53 -
+42.0 | Keeling | - f12.59 -
+47.0 | Stanton | - 1.09 -
+51.0 | Shepards | - f1.15 -
+59.0 | Brownsville | f9.24 1.30 9.49
+72.0 | Bells | u9.39 1.52 u10.06
+79.0 | Gadsden | - f2.04 -
+84.0 | Humboldt | f9.58 2.18 10.25
+90.0 | Gibson | - 2.28 -
+96.0 | Milan | f10.14 2.42 10.44
+101.0 | Atwood | - f2.52 -
+106.0 | Trezevant | u10.25 3.03 n11.03
+110.0 | Jarrell | - f3.10 -
+116.0 | McKenzie | f10.40 3.28 11.19
+124.0 | Henry | - f3.40 -
+126.0 | Camp Tyson | - - -
+133.0 | Paris (Tenn.) ar | 11.03 3.58 11.50
+133.0 | Paris (Tenn.) lv | 11.12 4.08 11.59
+139.0 | Porter's | - f4.15 -
+144.0 | Springville | - f4.27 -
+149.0 | Big Sandy | t11.31 4.36 z12.20
+155.0 | Faxon | - f4.47 -
+160.0 | Danville | - 4.56 -
+162.0 | McKinnon | - f5.00 -
+166.0 | Stewart | - f5.07 -
+170.0 | Tennessee Ridge | - 5.16 -
+174.0 | Erin | z12.13 5.27 1.00
+181.0 | Cumberland City | - - -
+184.0 | Sailor's Rest | - f5.40 -
+189.0 | Corbandale | - f5.49 -
+191.0 | Palmyra | - - -
+194.0 | Hematite | - f5.57 -
+196.0 | Steeles | - - -
+203.0 | Clarksville | 12.54 6.20 1.45
+207.0 | St. Bethlehem | - f6.27 -
+212.0 | Beldon | - - -
+216.0 | Guthrie ar | - 6.45 -
+216.0 | Guthrie lv | 1.15 7.05 2.10
+218.0 | Hadensville | - f7.12 -
+223.0 | Allensville | - 7.20 -
+227.0 | Olmstead | - 7.29 -
+230.0 | Ferguson | - f7.36 -
+232.0 | Cave Spring | - f7.40 -
+237.0 | Russellville | f1.47 7.50 2.41
+243.0 | Dennis | - f8.13 -
+248.0 | Auburn | t2.07 8.25 -
+251.0 | South Union | - f8.32 -
+257.0 | Rockfield | - f8.45 -
+262.0 | Memphis Junction | - f9.00 -
+266.0 | Bowling Green | 2.35 9.15 3.40
+
+@table t14e T14 Evansville - Louisville
+@cols 153 155 151
+@days daily daily daily
+@start 7.05a 3.00a 1.35p
+@section A C
+0.0 | Evansville | 7.05 3.00 1.35
+3.0 | Howell | f7.12 - -
+13.0 | Henderson | 7.30 3.22 1.55
+20.0 | Baskett | f7.40 - -
+23.0 | Spottsville | f7.44 - -
+24.0 | Beals | f7.49 - -
+26.0 | Reed | f7.54 - -
+30.0 | Newman | f7.59 - -
+33.0 | Stanley | f8.05 - -
+42.0 | Owensboro | 8.35 4.02 2.40
+52.0 | Maceo | f8.53 - -
+56.0 | Waitman | f8.58 - -
+60.0 | Lewisport | 9.05 - 3.03
+64.0 | Adair | f9.11 - -
+70.0 | Hawesville | 9.25 4.50 3.19
+75.0 | Skillman | f9.31 - -
+81.0 | Cloverport | 9.47 5.07 3.36
+87.0 | Holt | f9.57 - -
+88.0 | Addison | - - -
+90.0 | Stephensport | 10.03 - 3.51
+94.0 | Sample | f10.10 - -
+97.0 | Mystic | f10.15 - -
+100.0 | Lodiburg | f10.21 - z4.03
+104.0 | Webster | f10.28 - -
+107.0 | Irvington | 10.36 5.50 4.15
+110.0 | Guston | f10.43 - -
+114.0 | Ekron | 10.49 - z4.29
+118.0 | Brandenburg | 10.58 z6.07 4.35
+122.0 | Long Branch | f11.06 - -
+126.0 | Rock Haven | f11.10 - -
+132.0 | Howard | f11.21 - -
+133.0 | West Point | 11.25 f6.32 -
+136.0 | Stites | - - -
+139.0 | Medora | f11.36 - -
+152.0 | Highland Park | - - -
+156.0 | Louisville | 12.15 7.20 5.35
+
+@table t14w T14 Evansville - Louisville
+@cols 152 156 154
+@days daily daily daily
+@start 7.40a 11.00p 2.55p
+@section A C
+0.0 | Louisville | 7.40 11.00 2.55
+4.0 | Highland Park | - - -
+17.0 | Medora | - - -
+20.0 | Stites | - - -
+23.0 | West Point | v8.15 - 3.33
+24.0 | Howard | - - -
+30.0 | Rock Haven | - - f3.46
+34.0 | Long Branch | - - -
+38.0 | Brandenburg | 8.34 s11.51 3.58
+42.0 | Ekron | z8.41 - 4.04
+46.0 | Guston | z8.49 - -
+49.0 | Irvington ar | - - 4.15
+49.0 | Irvington lv | 8.59 12.08 4.25
+52.0 | Webster | - - -
+56.0 | Lodiburg | z9.12 - f4.40
+59.0 | Mystic | - - -
+62.0 | Sample | - - -
+66.0 | Stephensport | 9.26 - 4.58
+68.0 | Addison | - - -
+69.0 | Holt | - - -
+75.0 | Cloverport | 9.37 12.43 5.14
+81.0 | Skillman | - - -
+86.0 | Hawesville | 9.58 z12.59 5.40
+92.0 | Adair | - - -
+96.0 | Lewisport | 10.12 - 5.58
+100.0 | Waitman | - - f6.03
+104.0 | Maceo | - - f6.09
+114.0 | Owensboro | 10.42 1.45 6.45
+123.0 | Stanley | - - -
+126.0 | Newman | - - -
+130.0 | Reed | - - -
+132.0 | Beals | - - f7.10
+133.0 | Spottsville | - - f7.14
+136.0 | Baskett | - - -
+143.0 | Henderson | 11.25 2.34 7.35
+153.0 | Howell | - - f7.52
+156.0 | Evansville | 11.55 3.25 8.15
+
+@table t15e T15 Park City - Glasgow
+@cols M203 M205 M207
+@days exSun exSun Sat
+@start 10.00a 4.10p 5.10p
+@section A C
+0.0 | Park City | 10.00 4.10 5.10
+3.0 | Stovall | f10.10 f4.18 -
+6.0 | Oil City | - - -
+10.0 | Glasgow | 10.30 4.30 5.25
+
+@table t15w T15 Park City - Glasgow
+@cols M202 M204 M206
+@days exSun exSun Sat
+@start 9.00a 2.55p 4.40p
+@section A C
+0.0 | Glasgow | 9.00 2.55 4.40
+4.0 | Oil City | - - -
+7.0 | Stovall | f9.13 f3.10 -
+10.0 | Park City | 9.24 3.20 5.00
+
+@table t20s T20 St. Louis - Evansville - Nashville
+@cols 51 53 55 95 93 89 81 11
+@days daily daily daily daily daily daily daily Mon,Thu,Sun
+@start 8.15a 9.20p 10.40p 6.05a 2.15p 7.45p 8.55a 1.30p
+@name 95 Dixie Flyer
+@name 93 Dixie Limited
+@name 81 The Georgian
+@name 11 Dixie Flagler
+@section A C
+0.0 | St. Louis | 8.15 9.20 10.40 . 2.15 . 8.55 .
+1.0 | Washington Avenue | 8.24 - - . 2.24 . - .
+3.0 | East St. Louis | 8.35 9.40 11.00 . 2.35 . 9.13 .
+17.0 | Belleville | 9.06 10.15 x11.26 . 3.06 . o9.38 .
+23.0 | Rentchler | f9.12 - - . - . - .
+27.0 | Mascoutah | f9.19 z10.28 - . - . - .
+34.0 | New Memphis | f9.28 - - . - . - .
+35.0 | Queens Lake | - - - . - . - .
+38.0 | Venedy | f9.33 - - . - . - .
+42.0 | Okawville | f9.40 f10.44 - . - . - .
+46.0 | Addieville | f9.47 - - . - . - .
+52.0 | Nashville (Ill.) | 9.54 10.56 x12.03 . 3.46 . - .
+57.0 | Beaucoup | f10.02 - - . - . - .
+63.0 | Ashley | 10.09 11.10 x12.15 . 4.00 . - .
+72.0 | Woodlawn | f10.26 - - . - . - .
+74.0 | Drivers | f10.29 - - . - . - .
+79.0 | Mt. Vernon (Ill.) | 10.50 11.40 y12.38 . 4.28 . 10.42 .
+86.0 | Opdyke | f11.02 f11.53 - . - . - .
+90.0 | Belle Rive | f11.09 f11.59 - . z4.43 . - .
+94.0 | Dahlgren | 11.16 f12.05 - . f4.48 . - .
+99.0 | Delafield | f11.22 - - . - . - .
+104.0 | McLeansboro | 11.28 12.17 x1.08 . 5.02 . - .
+110.0 | Thackeray | f11.38 - - . z5.12 . - .
+117.0 | Enfield | 11.50 f12.36 - . z5.22 . - .
+127.0 | Carmi | 12.06 12.52 f1.36 . 5.39 . - .
+130.0 | Epworth | f12.12 - - . - . - .
+134.0 | Maunie | f12.19 - - . z5.50 . - .
+146.0 | Mt. Vernon (Ind.) | 12.34 1.16 x2.00 . 6.06 . - .
+165.0 | Evansville ar | 1.15 2.00 2.40 . 7.00 . 12.25 .
+165.0 | Evansville lv | 1.40 3.05 . 6.05 8.40 7.45 12.32 1.30
+168.0 | Howell | 1.46 - . - - - - -
+178.0 | Henderson | 2.03 3.34 . 6.24 n8.59 8.10 v12.50 -
+185.0 | Lowland | - - . - - - - -
+187.0 | Busby's Crossing | - - . - - - - -
+190.0 | Robards | 2.18 - . - - - - -
+194.0 | Sebree | 2.25 - . z6.50 - t8.32 - -
+198.0 | Breton | t2.32 - . - - - - -
+202.0 | Elmwood | - - . - - - - -
+205.0 | Slaughters | 2.40 - . - - - - -
+210.0 | Hanson | 2.48 - . - - - - -
+217.0 | Madisonville | 3.01 4.20 . 7.19 n9.44 9.05 n1.27 -
+221.0 | Earlington | 3.11 4.30 . 7.31 z9.55 9.20 - -
+223.0 | Barnsley | - - . - - - - -
+224.0 | Morton | 3.19 - . - - - - -
+228.0 | Nortonville | 3.25 4.43 . 7.42 - 9.30 - -
+234.0 | Mannington | f3.34 - . - - - - -
+239.0 | Crofton | 3.44 - . - - - - -
+244.0 | Kelly | f3.52 - . - - - - -
+252.0 | Hopkinsville | 4.15 5.38 . 8.26 n10.44 10.20 n2.09 -
+257.0 | Casky | f4.23 - . - - - - -
+262.0 | Pembroke | 4.30 z5.52 . - - - - -
+268.0 | Trenton | 4.40 z6.03 . - - - - -
+276.0 | Guthrie | 4.55 6.30 . 9.05 z11.22 11.00 o2.32 -
+279.0 | Sadlers | f5.03 - . - - - - -
+283.0 | Adams | 5.09 z6.45 . - - - - -
+286.0 | Cedar Hill | 5.16 z6.53 . - - - - -
+294.0 | Springfield (Tenn.) | 5.29 7.08 . 9.41 - u11.30 - -
+301.0 | Greenbrier | f5.39 - . - - - - -
+310.0 | Goodlettsville | f5.53 - . - - - - -
+314.0 | Amqui | f5.58 - . - - - - -
+315.0 | Madison | - - . - - - - -
+324.0 | Nashville | 6.30 8.10 . 10.35 12.45 12.25 3.45 4.33
+
+@table t20n T20 St. Louis - Evansville - Nashville
+@cols 92 88 52 80 94 54 56 12
+@days daily daily daily daily daily daily daily Wed,Sat
+@start 2.10a 2.30a 6.45a 2.37p 5.30p 7.55p 3.45a 2.30p
+@name 92 Dixie Limited
+@name 80 The Georgian
+@name 94 Dixie Flyer
+@name 12 Dixie Flagler
+@section A C
+0.0 | Nashville | 2.10 2.30 6.45 2.37 5.30 7.55 . 2.30
+9.0 | Madison | - - - - - - . -
+10.0 | Amqui | - - f7.05 - - i8.15 . -
+14.0 | Goodlettsville | - - 7.10 - - - . -
+23.0 | Greenbrier | - - f7.25 - - - . -
+30.0 | Springfield (Tenn.) | - z3.16 7.38 - f6.19 8.44 . -
+38.0 | Cedar Hill | - - 7.50 - - - . -
+41.0 | Adams | - - 7.56 - - - . -
+45.0 | Sadlers | - - f8.01 - - - . -
+48.0 | Guthrie | h3.25 3.50 8.18 z3.38 6.54 9.15 . -
+56.0 | Trenton | - - 8.29 - - - . -
+62.0 | Pembroke | - - 8.39 - - - . -
+67.0 | Casky | - - f8.50 - - - . -
+72.0 | Hopkinsville | p3.52 4.22 9.05 n4.02 7.28 9.54 . -
+80.0 | Kelly | - - f9.20 - - - . -
+85.0 | Crofton | - - 9.28 - - - . -
+90.0 | Mannington | - - f9.38 - - - . -
+96.0 | Nortonville | - 4.55 9.47 - 7.59 10.27 . -
+100.0 | Morton | - - 9.55 - - - . -
+101.0 | Barnsley | - - - - - - . -
+103.0 | Earlington | h4.30 5.11 10.10 - 8.15 10.45 . -
+107.0 | Madisonville | p4.40 5.18 10.16 n4.43 8.20 10.52 . -
+114.0 | Hanson | - - 10.30 - - - . -
+119.0 | Slaughters | - - 10.38 - - z11.13 . -
+122.0 | Elmwood | - - - - - - . -
+126.0 | Breton | - - - - - - . -
+130.0 | Sebree | - 5.47 10.55 - - z11.25 . -
+134.0 | Robards | - - f11.05 - - - . -
+137.0 | Busby's Crossing | - - - - - - . -
+139.0 | Lowland | - - - - - - . -
+146.0 | Henderson | p5.33 6.24 11.30 v5.21 9.24 11.50 . -
+156.0 | Howell | - - f11.46 - - - . -
+159.0 | Evansville ar | 6.15 7.00 11.59 5.50 10.00 12.35 . 5.35
+159.0 | Evansville lv | 7.30 . 12.20 5.57 . 1.05 3.45 .
+178.0 | Mt. Vernon (Ind.) | 8.02 . 12.57 - . 1.44 c4.16 .
+190.0 | Maunie | z8.17 . f1.13 - . - - .
+194.0 | Epworth | - . f1.18 - . - - .
+197.0 | Carmi | 8.31 . 1.28 - . 2.23 f4.41 .
+207.0 | Enfield | f8.45 . 1.41 - . f2.37 - .
+214.0 | Thackeray | z8.56 . f1.51 - . - - .
+220.0 | McLeansboro | 9.05 . 2.00 - . 2.58 c5.07 .
+225.0 | Delafield | - . f2.06 - . - - .
+230.0 | Dahlgren | f9.18 . f2.14 - . f3.10 - .
+234.0 | Belle Rive | z9.24 . f2.19 - . - - .
+238.0 | Opdyke | z9.29 . f2.24 - . - - .
+245.0 | Mt. Vernon (Ill.) | 9.43 . 2.40 7.33 . 3.42 c5.40 .
+250.0 | Drivers | - . f2.46 - . - - .
+252.0 | Woodlawn | v9.51 . f2.50 - . f3.52 - .
+261.0 | Ashley | 10.09 . 3.04 - . 4.09 c6.02 .
+267.0 | Beaucoup | - . f3.11 - . - - .
+272.0 | Nashville (Ill.) | 10.27 . 3.20 - . 4.24 c6.14 .
+278.0 | Addieville | - . f3.29 - . f4.33 - .
+282.0 | Okawville | - . f3.35 - . f4.38 - .
+286.0 | Venedy | - . f3.40 - . - - .
+289.0 | Queens Lake | - . - - . - - .
+290.0 | New Memphis | - . f3.46 - . - - .
+297.0 | Mascoutah | z10.58 . f3.55 - . f4.58 - .
+301.0 | Rentchler | - . f4.04 - . - - .
+307.0 | Belleville | 11.16 . 4.15 v8.35 . 5.16 c6.54 .
+321.0 | East St. Louis | 11.45 . 4.43 8.57 . 5.44 7.21 .
+323.0 | Washington Avenue | 12.09 . 5.04 - . 6.04 7.39 .
+324.0 | St. Louis | 12.20 . 5.15 9.22 . 6.15 7.50 .

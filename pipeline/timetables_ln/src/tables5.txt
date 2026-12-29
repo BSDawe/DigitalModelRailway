@@ -1,0 +1,405 @@
+# written by tools/ln_gen/gen.py
+
+@table t57e T57 Lexington - Hazard - Fleming
+@cols 1-h 3-h 31
+@days daily daily daily
+@start 11.50p 11.40a 8.05p
+@section A C
+0.0 | Lexington | 11.50 11.40 8.05
+9.0 | Fenwick | - f12.04 -
+11.0 | Avon | f12.20 f12.07 f8.29
+20.0 | Winchester ar | 12.39 12.25 8.53
+20.0 | Winchester lv | 12.57 12.50 .
+46.0 | Irvine | 1.46 1.42 .
+47.0 | Ravenna | 2.00 2.00 .
+53.0 | Texola | f2.14 f2.15 .
+57.0 | Old Landing | f2.23 f2.26 .
+62.0 | Evelyn | f2.30 f2.33 .
+74.0 | Heidelberg | 2.51 2.56 .
+80.0 | Beattyville | 3.07 3.15 .
+83.0 | Maloney | - f3.23 .
+84.0 | St. Helens | f3.16 f3.26 .
+88.0 | Tallega | f3.23 f3.35 .
+90.0 | Athol | f3.27 f3.40 .
+93.0 | Oakdale | f3.32 f3.46 .
+102.0 | Jackson | 4.15 4.18 .
+106.0 | Kragon | f4.29 f4.33 .
+108.0 | Haddix | f4.35 f4.39 .
+113.0 | Copland | f4.45 f4.48 .
+117.0 | Whick | f4.52 f4.57 .
+123.0 | Altro | f5.07 f5.16 .
+127.0 | Chavies | 5.17 5.26 .
+131.0 | Krypton | f5.26 f5.37 .
+137.0 | Yerkes | f5.41 f5.52 .
+141.0 | Typo | 5.56 f6.06 .
+147.0 | Hazard | 6.45 6.55 .
+148.0 | Lothair | 7.00 7.03 .
+153.0 | Jeff | 7.21 f7.26 .
+155.0 | Viper | f7.31 f7.36 .
+160.0 | Coolidge | f7.40 f7.46 .
+165.0 | Cornettsville | f7.52 f7.57 .
+167.0 | Ulvah | f7.58 f8.03 .
+172.0 | Blackey | 8.12 8.17 .
+180.0 | Hot Spot | f8.34 f8.36 .
+188.0 | Whitesburg | 9.05 9.00 .
+193.0 | Mayking | - - .
+197.0 | Millstone | - - .
+198.0 | Kona | f9.40 f9.32 .
+199.0 | Seco | - - .
+201.0 | Neon | f9.48 f9.42 .
+202.0 | Fleming | 10.10 10.05 .
+
+@table t57w T57 Lexington - Hazard - Fleming
+@cols 2-h 4-h 34
+@days daily daily daily
+@start 1.10p 4.05a 6.25a
+@section A C
+0.0 | Fleming | 1.10 4.05 .
+1.0 | Neon | f1.15 f4.08 .
+3.0 | Seco | - - .
+4.0 | Kona | f1.23 f4.15 .
+5.0 | Millstone | - - .
+9.0 | Mayking | - - .
+14.0 | Whitesburg | 1.46 4.35 .
+22.0 | Hot Spot | f2.08 f4.54 .
+30.0 | Blackey | 2.25 5.11 .
+35.0 | Ulvah | f2.37 f5.21 .
+37.0 | Cornettsville | f2.43 f5.26 .
+42.0 | Coolidge | f2.52 f5.35 .
+47.0 | Viper | f3.01 f5.44 .
+49.0 | Jeff | 3.07 5.49 .
+54.0 | Lothair | 3.21 6.03 .
+55.0 | Hazard | 3.35 6.15 .
+61.0 | Typo | 3.59 6.38 .
+65.0 | Yerkes | f4.11 f6.53 .
+71.0 | Krypton | f4.24 f7.08 .
+75.0 | Chavies | 4.34 7.17 .
+79.0 | Altro | f4.41 f7.27 .
+85.0 | Whick | f4.57 f7.40 .
+89.0 | Copland | f5.07 f7.48 .
+94.0 | Haddix | f5.17 f7.58 .
+96.0 | Kragon | f5.23 f8.03 .
+100.0 | Jackson | 5.30 8.10 .
+109.0 | Oakdale | f6.02 f8.42 .
+112.0 | Athol | f6.08 f8.49 .
+114.0 | Tallega | f6.13 f8.54 .
+118.0 | St. Helens | f6.21 f9.02 .
+119.0 | Maloney | - f9.06 .
+122.0 | Beattyville | 6.31 9.13 .
+128.0 | Heidelberg | 6.47 9.30 .
+140.0 | Evelyn | f7.12 f9.54 .
+145.0 | Old Landing | f7.19 f10.00 .
+149.0 | Texola | f7.28 f10.08 .
+155.0 | Ravenna | 7.45 10.25 .
+156.0 | Irvine | 7.49 10.30 .
+182.0 | Winchester ar | 8.37 11.22 .
+182.0 | Winchester lv | 8.43 11.40 6.25
+191.0 | Avon | f9.10 f12.07 f6.42
+193.0 | Fenwick | - f12.13 -
+202.0 | Lexington | 9.45 12.45 7.08
+
+@table t58e T58 Flomaton - Pensacola - Chattahoochee
+@cols 65 61 63
+@days daily daily daily
+@start 4.05p 1.45p 4.50a
+@section A C
+0.0 | Flomaton | 4.05 1.45 4.50
+2.0 | Century | a4.13 1.52 f4.58
+5.0 | Bluff Springs | a4.18 f1.57 f5.04
+10.0 | McDavid | a4.24 f2.04 f5.11
+17.0 | Pine Barren | a4.31 f2.15 -
+18.0 | Barth | - - -
+20.0 | Molino | a4.35 2.25 f5.27
+25.0 | Quintette | a4.41 f2.32 -
+27.0 | Cottage Hill | - - -
+29.0 | North Pensacola | a4.45 2.40 f5.41
+31.0 | Gonzalez | - - -
+44.0 | Pensacola ar | 5.10 3.05 6.10
+44.0 | Pensacola lv | . 6.00 6.50
+57.0 | Pace Junction | . f6.29 -
+64.0 | Milton | . 6.45 7.27
+74.0 | Harold | . f7.02 -
+82.0 | Holts | . 7.18 -
+90.0 | Milligan | . 7.29 -
+94.0 | Crestview | . 7.44 8.17
+103.0 | Deer Land | . f7.56 -
+110.0 | Mossy Head | . f8.05 -
+123.0 | De Funiak Springs | . 8.28 9.00
+128.0 | Argyle | . 8.38 -
+135.0 | Ponce de Leon | . 8.48 f9.16
+141.0 | Westville | . 8.58 -
+144.0 | Caryville | . 9.05 f9.30
+152.0 | Bonifay | . 9.20 9.46
+161.0 | Chipley | . 9.38 10.03
+170.0 | Cottondale | . 10.03 10.28
+179.0 | Marianna | . 10.17 10.42
+190.0 | Cypress | . 10.43 -
+193.0 | Grand Ridge | . 10.53 -
+199.0 | Sneads | . 11.05 f11.17
+@tz E
+205.0 | Chattahoochee | . 12.30 12.30
+
+@table t58w T58 Flomaton - Pensacola - Chattahoochee
+@cols 64 60 62
+@days daily daily daily
+@start 11.00a 6.10a 4.50p
+@section A E
+0.0 | Chattahoochee | . 6.10 4.50
+@tz C
+6.0 | Sneads | . 5.21 f4.01
+12.0 | Grand Ridge | . 5.30 -
+15.0 | Cypress | . 5.38 f4.13
+26.0 | Marianna | . 6.03 4.32
+35.0 | Cottondale | . 6.18 4.45
+44.0 | Chipley | . 6.38 5.05
+53.0 | Bonifay | . 7.03 5.30
+61.0 | Caryville | . 7.17 f5.42
+64.0 | Westville | . 7.25 -
+70.0 | Ponce de Leon | . 7.36 z5.54
+77.0 | Argyle | . f7.49 -
+82.0 | De Funiak Springs | . 7.55 6.10
+95.0 | Mossy Head | . f8.17 -
+102.0 | Deer Land | . f8.30 -
+111.0 | Crestview | . 8.50 7.00
+115.0 | Milligan | . 8.58 -
+123.0 | Holts | . 9.11 -
+131.0 | Harold | . f9.22 -
+141.0 | Milton | . 9.35 7.43
+148.0 | Pace Junction | . f9.53 -
+161.0 | Pensacola ar | . 10.20 8.35
+161.0 | Pensacola lv | 11.00 1.30 9.25
+174.0 | Gonzalez | - - -
+176.0 | North Pensacola | 11.23 c1.56 c9.50
+178.0 | Cottage Hill | - - -
+180.0 | Quintette | f11.30 - -
+185.0 | Molino | 11.36 c2.10 f10.01
+187.0 | Barth | - - -
+188.0 | Pine Barren | f11.45 - -
+195.0 | McDavid | f11.54 - f10.19
+200.0 | Bluff Springs | f12.04 - -
+203.0 | Century | 12.13 z2.32 f10.34
+205.0 | Flomaton | 12.25 2.40 10.50
+
+@table t59s T59 Bay Minette - Foley
+@cols M41-f
+@days exSun
+@start 2.30p
+@section A C
+0.0 | Bay Minette | 2.30
+10.0 | Stapleton | f3.00
+19.0 | Loxley | 3.40
+24.0 | Robertsdale | 4.10
+29.0 | Summerdale | 4.30
+35.0 | Foley | 4.50
+
+@table t59n T59 Bay Minette - Foley
+@cols M40-f
+@days exSun
+@start 10.00a
+@section A C
+0.0 | Foley | 10.00
+6.0 | Summerdale | 10.20
+11.0 | Robertsdale | 10.40
+16.0 | Loxley | 11.00
+25.0 | Stapleton | f11.20
+35.0 | Bay Minette | 12.25
+
+@table t60s T60 Murphy - Blue Ridge
+@cols M109
+@days exSun
+@start 10.20a
+@section A E
+0.0 | Murphy | 10.20
+8.0 | Ranger (N.C.) | f10.40
+11.0 | Culberson | 10.50
+14.0 | Sweet Gum | f10.57
+21.0 | Mineral Bluff | 11.15
+25.0 | Blue Ridge | 11.35
+
+@table t60n T60 Murphy - Blue Ridge
+@cols M110
+@days exSun
+@start 1.40p
+@section A E
+0.0 | Blue Ridge | 1.40
+4.0 | Mineral Bluff | 1.55
+11.0 | Sweet Gum | f2.17
+14.0 | Culberson | 2.25
+17.0 | Ranger (N.C.) | f2.32
+25.0 | Murphy | 3.10
+
+@table t68s T68 Columbia - Florence
+@cols 11-c
+@days daily
+@start 10.35a
+@section A C
+0.0 | Columbia | 10.35
+7.0 | Ashwood | 10.52
+11.0 | Mt. Pleasant | 11.05
+16.0 | Sandy Hook | -
+17.0 | Rockdale | 11.16
+23.0 | Summertown | 11.34
+27.0 | Brace | -
+31.0 | Ethridge | 11.49
+37.0 | Lawrenceburg | 12.01
+40.0 | Dunn | f12.18
+43.0 | Leoma | 12.23
+45.0 | Springer's | f12.28
+48.0 | Busby | -
+51.0 | Loretto (Tenn.) | 12.39
+55.0 | St. Joseph | 12.49
+61.0 | Iron City | 12.59
+65.0 | Pruitton | f1.08
+68.0 | Big Cut | f1.15
+73.0 | Jacksonburg | f1.26
+79.0 | Florence | 1.45
+
+@table t68n T68 Columbia - Florence
+@cols 12-c
+@days daily
+@start 2.10p
+@section A C
+0.0 | Florence | 2.10
+6.0 | Jacksonburg | f2.29
+11.0 | Big Cut | f2.39
+14.0 | Pruitton | f2.45
+18.0 | Iron City | 2.57
+24.0 | St. Joseph | 3.13
+28.0 | Loretto (Tenn.) | 3.24
+31.0 | Busby | -
+34.0 | Springer's | f3.34
+36.0 | Leoma | 3.39
+39.0 | Dunn | f3.44
+42.0 | Lawrenceburg | 3.54
+48.0 | Ethridge | 4.04
+52.0 | Brace | -
+56.0 | Summertown | 4.20
+62.0 | Rockdale | 4.30
+63.0 | Sandy Hook | -
+68.0 | Mt. Pleasant | 4.46
+72.0 | Ashwood | 4.55
+79.0 | Columbia | 5.15
+
+@table t69s T69 Selma - Flomaton
+@cols 61
+@days daily
+@start 8.10a
+@section A C
+0.0 | Selma | 8.10
+9.0 | Sardis | 8.35
+11.0 | Berlin | f8.40
+18.0 | Pleasant Hill | f8.52
+24.0 | Minters | 9.03
+29.0 | Snow Hill | 9.13
+34.0 | Allenton | 9.23
+38.0 | Pine Apple | 9.30
+44.0 | McWilliams | 9.43
+49.0 | Nadawah | 10.00
+53.0 | Corduroy | 10.10
+57.0 | Beatrice | 10.20
+64.0 | Tunnel Springs | 10.32
+68.0 | Peterman | 10.44
+72.0 | Monroeton | 11.00
+76.0 | Drewry | 11.10
+82.0 | Repton | 11.23
+89.0 | Deer Range | 11.35
+96.0 | Wallace | 11.47
+112.0 | Flomaton | 12.20
+
+@table t69n T69 Selma - Flomaton
+@cols 60
+@days daily
+@start 3.25p
+@section A C
+0.0 | Flomaton | 3.25
+16.0 | Wallace | 3.59
+23.0 | Deer Range | 4.12
+30.0 | Repton | 4.24
+36.0 | Drewry | 4.34
+40.0 | Monroeton | 4.49
+44.0 | Peterman | 5.00
+48.0 | Tunnel Springs | 5.09
+55.0 | Beatrice | 5.22
+59.0 | Corduroy | 5.30
+63.0 | Nadawah | 5.41
+68.0 | McWilliams | 5.51
+74.0 | Pine Apple | 6.04
+78.0 | Allenton | 6.10
+83.0 | Snow Hill | 6.20
+88.0 | Minters | 6.31
+94.0 | Pleasant Hill | f6.42
+101.0 | Berlin | f6.53
+103.0 | Sardis | 6.58
+112.0 | Selma | 7.25
+
+@table t70e T70 Camden - Nadawah
+@cols M161
+@days exSun
+@start 11.20a
+@section A C
+0.0 | Camden | 11.20
+5.0 | Estelle | f11.43
+9.0 | Neenah | f11.54
+17.0 | Nadawah | 12.25
+
+@table t70w T70 Camden - Nadawah
+@cols M160
+@days exSun
+@start 10.00a
+@section A C
+0.0 | Nadawah | 10.00
+8.0 | Neenah | f10.20
+12.0 | Estelle | f10.30
+17.0 | Camden | 10.45
+
+@table t72s T72 Lebanon - Greensburg
+@cols M47-g
+@days exSun
+@start 11.10a
+@section A C
+0.0 | Lebanon (Ky.) | 11.10
+6.0 | Calvary | f11.25
+10.0 | Phillipsburg | f11.35
+13.0 | Spurlington | f11.45
+20.0 | Campbellsville | 12.00
+24.0 | Wrights | -
+26.0 | Whitewood | f12.39
+28.0 | Bluff Boom | f12.46
+31.0 | Greensburg | 1.00
+
+@table t72n T72 Lebanon - Greensburg
+@cols M46-g
+@days exSun
+@start 1.20p
+@section A C
+0.0 | Greensburg | 1.20
+3.0 | Bluff Boom | f1.28
+5.0 | Whitewood | f1.35
+7.0 | Wrights | -
+11.0 | Campbellsville | 1.50
+18.0 | Spurlington | f2.15
+21.0 | Phillipsburg | f2.25
+25.0 | Calvary | f2.45
+31.0 | Lebanon (Ky.) | 3.08
+
+@table t74e T74 Athens - Tellico Plains
+@cols M303
+@days exSun
+@start 8.10a
+@section A E
+0.0 | Athens (Tenn.) | 8.10
+8.0 | Englewood | 8.40
+10.0 | Nonaburg | f9.00
+16.0 | Mt. Vernon (Tenn.) | f9.20
+23.0 | Tellico Plains | 9.40
+
+@table t74w T74 Athens - Tellico Plains
+@cols M302 M304
+@days exSun exSun
+@start 7.25a 10.00a
+@section A E
+0.0 | Tellico Plains | . 10.00
+7.0 | Mt. Vernon (Tenn.) | . f10.18
+13.0 | Nonaburg | . f10.38
+15.0 | Englewood | 7.25 10.50
+23.0 | Athens (Tenn.) | 7.50 .

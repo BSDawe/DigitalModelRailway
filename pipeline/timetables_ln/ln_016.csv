@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Pineville, Ky.|LN_PINEVILLE_KY",1,E,6.43a,2.30p
+2.0,"Harbell, Ky.|LN_HARBELL_KY",0,E,6.49a,2.22p
+9.0,"Bear, Ky.|LN_BEAR_KY",0,E,f7.03a,f2.09p
+13.0,"Middlesboro, Ky.|LN_MIDDLESBORO_KY",1,E,7.25a,2.02p
+16.0,"Cumberland Gap, Tenn.|SOU_CUMBERLAND_GAP_TN",1,E,7.36a,1.43p
+19.0,"Shawanee, Tenn.|LN_SHAWANEE_TN",0,E,7.43a,1.36p
+24.0,"Wheeler, Va.|LN_WHEELER_VA",0,E,7.52a,1.26p
+31.0,"Ewing, Va.|LN_EWING_VA",0,E,8.04a,1.14p
+36.0,"Rose Hill, Va.|LN_ROSE_HILL_VA",0,E,8.12a,1.04p
+40.0,"Hagans, Va.|LN_HAGANS_VA",0,E,8.20a,12.54p
+45.0,"Hubbard Springs, Ky.|LN_HUBBARD_SPRINGS_KY",0,E,8.29a,12.45p
+50.0,"Ocoonita, Va.|LN_OCOONITA_VA",0,E,8.38a,12.37p
+53.0,"Ben Hur, Va.|LN_BEN_HUR_VA",0,E,8.45a,12.29p
+57.0,"Pennington, Va.|LN_PENNINGTON_VA",1,E,9.01a,12.21p
+62.0,"Dryden, Va.|LN_DRYDEN_VA",0,E,9.09a,12.12p
+68.0,"Olinger, Va.|LN_OLINGER_VA",0,E,9.18a,12.02p
+73.0,"Big Stone Gap, Va.|LN_BIG_STONE_GAP_VA",1,E,9.27a,11.53a
+77.0,"Appalachia, Va.|LN_APPALACHIA_VA",1,E,9.45a,11.45a
+83.0,"Blackwood, Va.|LN_BLACKWOOD_VA",0,E,9.56a,f11.34a
+85.0,"Dorchester Junction, Va.|LN_DORCHESTER_JUNCTION_VA",0,E,10.00a,11.30a
+87.0,"Norton, Va.|LN_NORTON_VA",1,E,10.15a,11.25a

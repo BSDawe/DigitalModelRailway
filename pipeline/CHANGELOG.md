@@ -5767,3 +5767,16 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Old Bay Line, Baltimore - Old Point Comfort - Norfolk, nightly each way (daylight time printed, shown an hour earlier). The two ships are not told apart: the page does not say which sails when.
 - S.S. Florida, Peninsular & Occidental, Miami - Havana: from Miami Mondays and Fridays, from Havana Thursdays and Sundays. Wharf points and the course outside the reef are Claude's.
 - Chicago & Western Indiana: the track ends at Dolton station; it ran 240 m past it.
+
+## Version 562
+
+29 December 2026 (Brendan's images of Guide pages 547 - 555, Mississippi Rails KMZ files, his traces at Lexington and Atlanta).
+- Louisville & Nashville (ln_build; Tables 1 - 74, 36 lines, 128 trains, 782 stations): Cincinnati, Louisville and St. Louis to Nashville, Birmingham, Mobile, New Orleans, Memphis, Knoxville and Atlanta, with the branches. In the slate blue its track already had (Claude's pick). Table lengths come out within a mile or two of the printed miles.
+- Mobile & Gulf, Artemus-Jellico and Tables 24 and 25 are freight service only: not drawn.
+- Through with the Pennsylvania: the South Wind at Louisville (308 - 15, 16 - 309) and the Southland at Cincinnati (200 - 33, 32 - 201). Nos. 46 - 85 and 86 - 47 at Anniston, 55 - 155 and 156 - 56 at Evansville, 164 - 166 and 167 - 169 at Shelbyville are one train each.
+- South Wind and Dixie Flagler ran every third day; the dates are on page 543, not on file. South Wind: from Louisville southbound Wednesday and Saturday, northbound Tuesday and Friday, by the Pennsylvania's pages. Dixie Flagler: the days its two partners leave over (Claude).
+- Track: his file, over other railways where the L. & N. ran on them: the C. & O. bridge at Cincinnati, the Eads Bridge at St. Louis, the Southern's bridge at Decatur and its track Attalla - Gadsden. Lexington, and Atlanta over the Nashville, Chattanooga & St. Louis, on Brendan's traces. Dashed: Memphis (Aulon - the Southern), Attalla.
+- Atlanta: Union Station and Terminal Station at Brendan's points.
+- Louisville: the Kentucky & Indiana Terminal from Mississippi Rails, in place of straight dashed lines, for the Monon, the Southern and the B. & O.; joint colour. The C. & O. between Lexington and Louisville on the L. & N.'s own track, in its colour. Crescent Hill moved to its place.
+- Frankfort & Cincinnati (Frankfort - Georgetown - Paris, four motor cars) and Oneida & Western (Oneida - Jamestown, two motor cars, two mixed trains), page 555. Bronze and brick, Claude's picks.
+- Georgetown, Ky.: the Southern's station moved to where the Frankfort & Cincinnati crosses it.

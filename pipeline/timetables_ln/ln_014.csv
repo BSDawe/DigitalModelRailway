@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=46 dir=down days="daily" kind=passenger
+#train col=c1 num=47 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Birmingham, Ala.|LN_BIRMINGHAM_AL",1,E,9.25a,6.50p
+3.0,"Boyles, Ala.|LN_BOYLES_AL",0,E,f9.33a,f6.39p
+15.0,"Mt. Pinson, Ala.|LN_MT_PINSON_AL",0,E,10.02a,6.11p
+21.0,"Village Springs, Ala.|LN_VILLAGE_SPRINGS_AL",0,E,10.18a,5.58p
+25.0,"Remlap, Ala.|LN_REMLAP_AL",0,E,10.24a,5.52p
+28.0,"Inland, Ala.|LN_INLAND_AL",0,E,f10.30a,
+37.0,"Oneonta, Ala.|LN_ONEONTA_AL",1,E,10.50a,5.29p
+39.0,"Champion, Ala.|LN_CHAMPION_AL",0,E,f10.56a,f5.21p
+42.0,"Taits Gap, Ala.|LN_TAITS_GAP_AL",0,E,f11.02a,f5.15p
+48.0,"Altoona, Ala.|LN_ALTOONA_AL",0,E,11.10a,5.05p
+54.0,"Tumlin Gap, Ala.|LN_TUMLIN_GAP_AL",0,E,f11.24a,f4.51p
+61.0,"Ivalee, Ala.|LN_IVALEE_AL",0,E,f11.36a,f4.37p
+63.0,"Moragne, Ala.|LN_MORAGNE_AL",0,E,f11.43a,f4.32p
+65.0,"Attalla, Ala.|SOU_ATTALLA_AL",1,E,11.51a,4.25p
+68.0,"Alabama City, Ala.|LN_ALABAMA_CITY_AL",0,E,11.58a,4.07p
+70.0,"Gadsden, Ala.|LN_GADSDEN_AL",1,E,12.08p,4.00p
+86.0,"Wellington, Ala.|LN_WELLINGTON_AL",0,E,12.46p,3.20p
+90.0,"Alexandria, Ala.|LN_ALEXANDRIA_AL",0,E,12.53p,3.13p
+94.0,"Leatherwood, Ala.|LN_LEATHERWOOD_AL",0,E,f1.01p,f3.05p
+99.0,"Anniston, Ala.|LN_ANNISTON_AL",1,E,1.20p,2.45p

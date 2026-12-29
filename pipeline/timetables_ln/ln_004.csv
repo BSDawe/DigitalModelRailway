@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="daily" kind=passenger name="The Southland"
+#train col=c1 num=17 dir=down days="daily" kind=passenger name="The Flamingo"
+#train col=c2 num=32 dir=up days="daily" kind=passenger name="The Southland"
+#train col=c3 num=18 dir=up days="daily" kind=passenger name="The Flamingo"
+#train col=c4 num=7 dir=down days="ex Sun" kind=mixed
+#train col=c5 num=8 dir=up days="ex Sun" kind=mixed
+#train col=c6 num=305 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,8.00a,8.00p,9.45p,8.00a,,,
+3.0,"Covington, Ky.|CO_COVINGTON_KY",1,E,8.09a,8.09p,9.32p,7.45a,,,
+5.0,"Latonia, Ky.|LN_LATONIA_KY",0,E,,f8.17p,,f7.38a,,,
+67.0,"Cynthiana, Ky.|LN_CYNTHIANA_KY",1,E,,,8.04p,,,,
+81.0,"Paris, Ky.|LN_PARIS_KY",1,E,9.45a,9.59p,7.46p,5.57a,,,
+98.0,"Winchester, Ky.|CO_WINCHESTER_KY",1,E,10.06a,10.32p,7.23p,5.29a,,,
+120.0,"Richmond, Ky.|LN_RICHMOND_KY",1,E,10.38a,11.08p,6.49p,4.43a,,,
+133.0,"Berea, Ky.|LN_BEREA_KY",1,E,10.54a,11.32p,6.29p,4.17a,,,
+174.0,"London, Ky.|LN_LONDON_KY",1,E,,12.33a,,3.15a,,,
+188.0,"Corbin, Ky.|LN_CORBIN_KY",1,E,ar 12.10p / lv 12.20p,ar 12.59a / lv 1.15a,ar 5.00p / lv 5.10p,ar 2.39a / lv 2.54a,,,
+206.0,"Williamsburg, Ky.|LN_WILLIAMSBURG_KY",1,E,12.43p,1.40a,4.24p,2.08a,,,
+210.0,"Pleasant View, Ky.|LN_PLEASANT_VIEW_KY",0,E,,,,,,,
+214.0,"Saxton, Ky.|LN_SAXTON_KY",0,E,,,,,,,
+219.0,"High Cliff, Tenn.|LN_HIGH_CLIFF_TN",0,E,,,,,,,
+240.0,"LaFollette, Tenn.|LN_LAFOLLETTE_TN",1,E,1.41p,2.41a,3.24p,1.03a,,,
+271.0,"Edgemoor, Tenn.|LN_EDGEMOOR_TN",0,E,2.21p,,2.43p,,,,
+293.0,"Knoxville, Tenn.|LN_KNOXVILLE_TN",1,E,ar 3.00p / lv 3.10p,ar 4.00a / lv 4.20a,ar 1.55p / lv 2.05p,ar 11.25p / lv 11.45p,,,
+345.0,"Englewood, Tenn.|LN_ENGLEWOOD_TN",1,E,,,,,,,12.01p
+353.0,"Etowah, Tenn.|LN_ETOWAH_TN",1,E,4.25p,5.40a,12.45p,10.15p,7.00a,2.10p,12.25p
+367.0,"Benton, Tenn.|LN_BENTON_TN",0,E,,,,,f7.21a,f1.45p,
+372.0,"Ocoee, Tenn.|LN_OCOEE_TN",0,E,,,,,f7.29a,f1.38p,
+390.0,"Crandall, Ga.|LN_CRANDALL_GA",0,E,,,,,f7.57a,f1.13p,
+393.0,"Eton, Ga.|LN_ETON_GA",0,E,,,,,f8.02a,f1.08p,
+397.0,"Chatsworth, Ga.|LN_CHATSWORTH_GA",0,E,,6.25a,,9.08p,f8.08a,f1.03p,
+403.0,"Ramhurst, Ga.|LN_RAMHURST_GA",0,E,,,,,f8.16a,f12.54p,
+412.0,"Oakman, Ga.|LN_OAKMAN_GA",0,E,,,,,f8.30a,f12.37p,
+417.0,"Ranger, Ga.|LN_RANGER_GA",0,E,,,,,f8.38a,f12.31p,
+421.0,"Fairmount, Ga.|LN_FAIRMOUNT_GA",0,E,,,,,f8.46a,f12.25p,
+429.0,"Rydal, Ga.|LN_RYDAL_GA",0,E,,,,,f9.00a,f12.14p,
+442.0,"Cartersville, Ga.|LN_CARTERSVILLE_GA",1,E,6.11p,7.11a,10.58a,8.05p,9.35a,11.30a,
+469.0,"Marietta, Ga.|LN_MARIETTA_GA",1,E,6.49p,7.48a,10.20a,7.24p,,,
+490.0,"Atlanta, Ga.|LN_ATLANTA_GA",1,E,7.30p,8.30a,9.45a,6.50p,,,

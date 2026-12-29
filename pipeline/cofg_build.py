@@ -18,7 +18,7 @@ ALLP = [p for f in G['features'] for p in f['geometry']['coordinates']]
 def snap(q):
     kx = math.cos(math.radians(q[1])); return tuple(min(ALLP, key=lambda p: ((p[0] - q[0]) * kx) ** 2 + (p[1] - q[1]) ** 2))
 DOTHAN = tuple(json.load(open(os.path.join(HERE, 'traces', 'asab', 'asab.geojson')))['points']['Dothan'])
-ATLANTA = (-84.3946, 33.7495)                                       # Atlanta Terminal Station (Spring and Mitchell Streets): Claude's approximate point
+ATLANTA = (-84.397529, 33.753066)      # Atlanta Terminal Station: the Southern's track beside Brendan's point (-84.396631, 33.753272; 29 Dec 2026)
 EASTPOINT = (-84.4401736, 33.6827419)                               # the north end of the KMZ's Griffin - East Point line
 PTS = {'dothan': DOTHAN, 'albany': snap((-84.1557, 31.5785)), 'macon': snap((-83.6262, 32.8338)), 'atlanta': ATLANTA}
 LINKS = [[DOTHAN, snap(DOTHAN)], [EASTPOINT, ATLANTA]]

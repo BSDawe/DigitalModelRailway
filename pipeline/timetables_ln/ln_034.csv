@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=161 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=160 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Camden, Ala.|LN_CAMDEN_AL",1,E,12.20p,11.45a
+5.0,"Estelle, Ala.|LN_ESTELLE_AL",0,E,f12.43p,f11.30a
+9.0,"Neenah, Ala.|LN_NEENAH_AL",0,E,f12.54p,f11.20a
+17.0,"Nadawah, Ala.|LN_NADAWAH_AL",1,E,1.25p,11.00a

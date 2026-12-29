@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="Mon,Thu" kind=mixed
+#train col=c1 num=42 dir=up days="Mon,Thu" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Rogana, Tenn.|LN_ROGANA_TN",1,E,12.20p,2.07p
+12.0,"Hartsville, Tenn.|LN_HARTSVILLE_TN",1,E,1.10p,1.30p

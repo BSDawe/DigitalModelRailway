@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 28 December 2026 (Version 561). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 December 2026 (Version 562). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -161,6 +161,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ndm_build` | ndm_001 ... ndm_074 (National Railways of Mexico, Tehuantepec National, Veracruz to Alvarado, Mexican Railway, Mexico North-Western, Mexican Northern, Camargo & Western, Coahuila & Zacatecas, Minatitlan al Carmen) | sp_build, atsf_build, cbq_build | tools/ndm_import.py (MexList KMZs, private traces/ndm/mexlist) > tools/ndm_osm.py (lifted lines from Overpass exports, traces/ndm/*_osm_export.geojson, private; boxes in the script) > tools/ndm_gen/pts.py > tools/ndm_links.py > ndm_gen/gen.py (tables1 - 4.txt) > ndm_gen/make_lines.py > tools/ndm_lines.py > timetables_ndm/; track ndm_track.py; hand points and aliases tools/ndm_gen/hand.py, dashed links links.json |
 | `cwi_build` | cwi (Chicago & Western Indiana suburban trains, Dearborn Station - Dolton, 9 trains) | shortlines_build, wab_build | timetables_cwi/suburban_1947.txt; track from the Monon's line to 81st Street, the Dolton Branch on traces/cwi/dolton_brendan.geojson |
 | `rfp_build` | rfp, rfp_acl, rfp_sal (Richmond, Fredericksburg & Potomac: its own, the Coast Line's and the Seaboard's trains, 31) | prr_build, co_build, sou_build | timetables_rfp/richmond_1948.txt (tools/rfp_gen.py); traces/rfp/rfp.geojson (tools/rfp_import.py, also Washington - Alexandria in the C. & O.'s and Southern's links). After co_build, drg_build must run again |
+| `ln_build` | ln_001 ... ln_039 (Louisville & Nashville) | co_build, sou_build, prr_build, nyc_build, ic_build, ssw_build, bo_build, cbq_build, drg_build | tools/ln_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/ln_lines.py > timetables_ln/; traces/ln/ (tools/ln_import.py KMZ, tools/ln_hosts.py links). tools/ki_import.py (Kentucky & Indiana Terminal, traces/kit/) runs after ln_import, wm_monon_import, bo_hosts, sou_hosts and co_hosts: it puts the bridge, and the L. & N.'s own track, into their links |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -499,6 +500,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 562: the Louisville & Nashville (ln_build, 36 lines, 128 trains), the Frankfort & Cincinnati and the Oneida & Western; the Kentucky & Indiana bridge at Louisville on a real trace for the Monon, the Southern and the B. & O.; the C. & O. on the L. & N.'s track Lexington - Louisville.
 - 561: the Richmond, Fredericksburg & Potomac with the Coast Line's and Seaboard's trains Washington - Richmond (rfp_build), joined to New York; the Old Bay Line and the S.S. Florida; Washington - Alexandria on a real trace; the C. & W. I. ends at Dolton.
 - 560: the C. & W. I.'s Dolton Branch on Brendan's trace; the National of Mexico's old main line, Rio Verde, Guanajuato and Torreon - Gregorio Garcia on his OpenStreetMap exports; San Luis Potosi station on its stub; Table 37 through to Veracruz; the I.C. at the Southern's Jasper station.
 - 559: Peoria Union Station and the railways into it by the Peoria & Pekin Union (Brendan's file); the Chicago & Western Indiana's suburban trains (cwi_build) in the joint colour.

@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=166 dir=down days="Tue,Fri" kind=mixed
+#train col=c1 num=167 dir=up days="Tue,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Shelbyville, Ky.|LN_SHELBYVILLE_KY",1,E,8.42a,12.43p
+6.0,"Logan, Ky.|LN_LOGAN_KY",0,E,f9.10a,f12.12p
+8.0,"Finchville, Ky.|LN_FINCHVILLE_KY",0,E,f9.17a,f12.07p
+10.0,"Veech, Ky.|LN_VEECH_KY",0,E,f9.25a,f12.00p
+12.0,"Normandy, Ky.|LN_NORMANDY_KY",0,E,f9.32a,f11.55a
+15.0,"Yoder, Ky.|LN_YODER_KY",0,E,f9.43a,f11.49a
+17.0,"Taylorsville, Ky.|LN_TAYLORSVILLE_KY",1,E,9.50a,11.34a
+22.0,"Wakefield, Ky.|LN_WAKEFIELD_KY",0,E,f10.15a,f11.22a
+27.0,"Bloomfield, Ky.|LN_BLOOMFIELD_KY",1,E,10.40a,11.10a

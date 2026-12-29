@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=85 dir=down days="daily" kind=passenger
+#train col=c1 num=86 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Anniston, Ala.|LN_ANNISTON_AL",1,E,1.35p,2.35p
+8.0,"Coldwater, Ala.|LN_COLDWATER_AL",0,E,f1.53p,f2.15p
+14.0,"Munford, Ala.|LN_MUNFORD_AL",0,E,2.05p,2.05p
+22.0,"Ironaton, Ala.|LN_IRONATON_AL",0,E,f2.17p,f1.50p
+30.0,"Talladega, Ala.|LN_TALLADEGA_AL",1,E,2.40p,1.32p
+39.0,"Rendalia, Ala.|LN_RENDALIA_AL",0,E,f2.57p,f1.05p
+45.0,"Sycamore, Ala.|LN_SYCAMORE_AL",0,E,3.07p,12.55p
+52.0,"Sylacauga, Ala.|LN_SYLACAUGA_AL",1,E,3.25p,12.37p
+55.0,"Gantt's Junction, Ala.|LN_GANTTS_JUNCTION_AL",0,E,3.30p,12.32p
+62.0,"Fayetteville, Ala.|LN_FAYETTEVILLE_AL",0,E,3.40p,12.20p
+65.0,"Talladega Springs, Ala.|LN_TALLADEGA_SPRINGS_AL",0,E,3.45p,12.15p
+74.0,"Shelby, Ala.|LN_SHELBY_AL",1,E,4.10p,11.55a
+85.0,"Calera, Ala.|LN_CALERA_AL",1,E,4.30p,11.35a

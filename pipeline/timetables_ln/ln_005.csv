@@ -1,0 +1,73 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="daily" kind=passenger
+#train col=c1 num=53 dir=down days="daily" kind=passenger
+#train col=c2 num=93 dir=down days="daily" kind=passenger name="Dixie Limited"
+#train col=c3 num=81 dir=down days="daily" kind=passenger name="The Georgian"
+#train col=c4 num=92 dir=up days="daily" kind=passenger name="Dixie Limited"
+#train col=c5 num=52 dir=up days="daily" kind=passenger
+#train col=c6 num=80 dir=up days="daily" kind=passenger name="The Georgian"
+#train col=c7 num=54 dir=up days="daily" kind=passenger
+#train col=c8 num=12 dir=up days="Wed,Sat" kind=passenger name="Dixie Flagler"
+#train col=c9 num=95 dir=down days="daily" kind=passenger name="Dixie Flyer"
+#train col=c10 num=89 dir=down days="daily" kind=passenger
+#train col=c11 num=11 dir=down days="Mon,Thu,Sun" kind=passenger name="Dixie Flagler"
+#train col=c12 num=88 dir=up days="daily" kind=passenger
+#train col=c13 num=94 dir=up days="daily" kind=passenger name="Dixie Flyer"
+#train col=c14 num=55 dir=down days="daily" kind=passenger
+#train col=c15 num=56 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,9.15a,10.20p,3.15p,9.55a,1.20p,6.15p,10.22p,7.15a,,,,,,,11.40p,8.50a
+1.0,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,9.24a,,3.24p,,1.09p,6.04p,,7.04a,,,,,,,,8.39a
+3.0,"East St. Louis, Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",1,E,9.35a,10.40p,3.35p,10.13a,12.45p,5.43p,9.57p,6.44a,,,,,,,12.00a,8.21a
+17.0,"Belleville, Ill.|LN_BELLEVILLE_IL",1,E,10.06a,11.15p,4.06p,10.38a,12.16p,5.15p,9.35p,6.16a,,,,,,,12.26a,7.54a
+23.0,"Rentchler, Ill.|LN_RENTCHLER_IL",0,E,f10.12a,,,,,f5.04p,,,,,,,,,,
+27.0,"Mascoutah, Ill.|LN_MASCOUTAH_IL",0,E,f10.19a,11.28p,,,11.58a,f4.55p,,f5.58a,,,,,,,,
+34.0,"New Memphis, Ill.|LN_NEW_MEMPHIS_IL",0,E,f10.28a,,,,,f4.46p,,,,,,,,,,
+38.0,"Venedy, Ill.|LN_VENEDY_IL",0,E,f10.33a,,,,,f4.40p,,,,,,,,,,
+42.0,"Okawville, Ill.|LN_OKAWVILLE_IL",1,E,f10.40a,f11.44p,,,,f4.35p,,f5.38a,,,,,,,,
+46.0,"Addieville, Ill.|LN_ADDIEVILLE_IL",0,E,f10.47a,,,,,f4.29p,,f5.33a,,,,,,,,
+52.0,"Nashville, Ill.|LN_NASHVILLE_IL",1,E,10.54a,11.56p,4.46p,,11.27a,4.20p,,5.24a,,,,,,,1.03a,7.14a
+57.0,"Beaucoup, Ill.|LN_BEAUCOUP_IL",0,E,f11.02a,,,,,f4.11p,,,,,,,,,,
+63.0,"Ashley, Ill.|LN_ASHLEY_IL",1,E,11.09a,12.10a,5.00p,,11.09a,4.04p,,5.09a,,,,,,,1.15a,7.02a
+72.0,"Woodlawn, Ill.|LN_WOODLAWN_IL",0,E,f11.26a,,,,10.51a,f3.50p,,f4.52a,,,,,,,,
+74.0,"Drivers, Ill.|LN_DRIVERS_IL",0,E,f11.29a,,,,,f3.46p,,,,,,,,,,
+79.0,"Mt. Vernon, Ill.|LN_MT_VERNON_IL",1,E,11.50a,12.40a,5.28p,11.42a,10.43a,3.40p,8.33p,4.42a,,,,,,,1.38a,6.40a
+86.0,"Opdyke, Ill.|LN_OPDYKE_IL",0,E,f12.02p,f12.53a,,,10.29a,f3.24p,,,,,,,,,,
+90.0,"Belle Rive, Ill.|LN_BELLE_RIVE_IL",0,E,f12.09p,f12.59a,5.43p,,10.24a,f3.19p,,,,,,,,,,
+94.0,"Dahlgren, Ill.|LN_DAHLGREN_IL",0,E,12.16p,f1.05a,f5.48p,,f10.18a,f3.14p,,f4.10a,,,,,,,,
+99.0,"Delafield, Ill.|LN_DELAFIELD_IL",0,E,f12.22p,,,,,f3.06p,,,,,,,,,,
+104.0,"McLeansboro, Ill.|LN_MCLEANSBORO_IL",1,E,12.28p,1.17a,6.02p,,10.05a,3.00p,,3.58a,,,,,,,2.08a,6.07a
+110.0,"Thackeray, Ill.|LN_THACKERAY_IL",0,E,f12.38p,,6.12p,,9.56a,f2.51p,,,,,,,,,,
+117.0,"Enfield, Ill.|LN_ENFIELD_IL",0,E,12.50p,f1.36a,6.22p,,f9.45a,2.41p,,f3.37a,,,,,,,,
+127.0,"Carmi, Ill.|LN_CARMI_IL",1,E,1.06p,1.52a,6.39p,,9.31a,2.28p,,3.23a,,,,,,,f2.36a,f5.41a
+130.0,"Epworth, Ill.|LN_EPWORTH_IL",0,E,f1.12p,,,,,f2.18p,,,,,,,,,,
+134.0,"Maunie, Ill.|LN_MAUNIE_IL",0,E,f1.19p,,6.50p,,9.17a,f2.13p,,,,,,,,,,
+146.0,"Mt. Vernon, Ind.|LN_MT_VERNON_IN",1,E,1.34p,2.16a,7.06p,,9.02a,1.57p,,2.44a,,,,,,,3.00a,5.16a
+165.0,"Evansville, Ind.|LN_EVANSVILLE_IN",1,E,ar 2.15p / lv 2.40p,ar 3.00a / lv 4.05a,ar 8.00p / lv 9.40p,ar 1.25p / lv 1.32p,ar 7.15a / lv 8.30a,ar 12.59p / lv 1.20p,ar 6.50p / lv 6.57p,ar 1.35a / lv 2.05a,6.35p,7.05a,8.45p,2.30p,8.00a,11.00p,3.40a,4.45a
+168.0,"Howell, Ind.|LN_HOWELL_IN",0,E,2.46p,,,,,f12.46p,,,,,,,,,,
+178.0,"Henderson, Ky.|IC_HENDERSON_UNION_STATION_KY",1,E,3.03p,4.34a,9.59p,1.50p,6.33a,12.30p,6.21p,12.50a,,7.24a,9.10p,,7.24a,10.24p,,
+190.0,"Robards, Ky.|LN_ROBARDS_KY",0,E,3.18p,,,,,f12.05p,,,,,,,,,,
+194.0,"Sebree, Ky.|LN_SEBREE_KY",1,E,3.25p,,,,,11.55a,,12.25a,,7.50a,9.32p,,6.47a,,,
+198.0,"Breton, Ky.|LN_BRETON_KY",0,E,3.32p,,,,,,,,,,,,,,,
+205.0,"Slaughters, Ky.|LN_SLAUGHTERS_KY",0,E,3.40p,,,,,11.38a,,12.13a,,,,,,,,
+210.0,"Hanson, Ky.|LN_HANSON_KY",0,E,3.48p,,,,,11.30a,,,,,,,,,,
+217.0,"Madisonville, Ky.|LN_MADISONVILLE_KY",1,E,4.01p,5.20a,10.44p,2.27p,5.40a,11.16a,5.43p,11.52p,,8.19a,10.05p,,6.18a,9.20p,,
+221.0,"Earlington, Ky.|LN_EARLINGTON_KY",1,E,4.11p,5.30a,10.55p,,5.30a,11.10a,,11.45p,,8.31a,10.20p,,6.11a,9.15p,,
+224.0,"Morton, Ky.|LN_MORTON_KY",0,E,4.19p,,,,,10.55a,,,,,,,,,,
+228.0,"Nortonville, Ky.|LN_NORTONVILLE_KY",1,E,4.25p,5.43a,,,,10.47a,,11.27p,,8.42a,10.30p,,5.55a,8.59p,,
+234.0,"Mannington, Ky.|LN_MANNINGTON_KY",0,E,f4.34p,,,,,f10.38a,,,,,,,,,,
+239.0,"Crofton, Ky.|LN_CROFTON_KY",0,E,4.44p,,,,,10.28a,,,,,,,,,,
+244.0,"Kelly, Ky.|LN_KELLY_KY",0,E,f4.52p,,,,,f10.20a,,,,,,,,,,
+252.0,"Hopkinsville, Ky.|LN_HOPKINSVILLE_KY",1,E,5.15p,6.38a,11.44p,3.09p,4.52a,10.05a,5.02p,10.54p,,9.26a,11.20p,,5.22a,8.28p,,
+257.0,"Casky, Ky.|LN_CASKY_KY",0,E,f5.23p,,,,,f9.50a,,,,,,,,,,
+262.0,"Pembroke, Ky.|LN_PEMBROKE_KY",0,E,5.30p,6.52a,,,,9.39a,,,,,,,,,,
+268.0,"Trenton, Ky.|LN_TRENTON_KY",0,E,5.40p,7.03a,,,,9.29a,,,,,,,,,,
+276.0,"Guthrie, Ky.|LN_GUTHRIE_KY",1,E,5.55p,7.30a,12.22a,3.32p,4.25a,9.18a,4.38p,10.15p,,10.05a,12.00a,,4.50a,7.54p,,
+279.0,"Sadlers, Tenn.|LN_SADLERS_TN",0,E,f6.03p,,,,,f9.01a,,,,,,,,,,
+283.0,"Adams, Tenn.|LN_ADAMS_TN",0,E,6.09p,7.45a,,,,8.56a,,,,,,,,,,
+286.0,"Cedar Hill, Tenn.|LN_CEDAR_HILL_TN",0,E,6.16p,7.53a,,,,8.50a,,,,,,,,,,
+294.0,"Springfield, Tenn.|LN_SPRINGFIELD_TN",1,E,6.29p,8.08a,,,,8.38a,,9.44p,,10.41a,12.30a,,4.16a,f7.19p,,
+301.0,"Greenbrier, Tenn.|LN_GREENBRIER_TN",0,E,f6.39p,,,,,f8.25a,,,,,,,,,,
+310.0,"Goodlettsville, Tenn.|LN_GOODLETTSVILLE_TN",0,E,f6.53p,,,,,8.10a,,,,,,,,,,
+314.0,"Amqui, Tenn.|LN_AMQUI_TN",0,E,f6.58p,,,,,f8.05a,,9.15p,,,,,,,,
+324.0,"Nashville, Tenn.|LN_NASHVILLE_TN",1,E,7.30p,9.10a,1.45a,4.45p,3.10a,7.45a,3.37p,8.55p,3.30p,11.35a,1.25a,5.33p,3.30a,6.30p,,

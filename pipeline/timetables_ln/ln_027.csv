@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=40 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=41 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Earlington, Ky.|LN_EARLINGTON_KY",1,E,2.35p,7.10p
+4.0,"Madisonville, Ky.|LN_MADISONVILLE_KY",1,E,2.40p,6.50p
+14.0,"Nebo, Ky.|LN_NEBO_KY",0,E,3.05p,f6.15p
+21.0,"Providence, Ky.|LN_PROVIDENCE_KY",0,E,3.35p,5.45p
+25.0,"Upland, Ky.|LN_UPLAND_KY",0,E,f4.00p,f4.55p
+29.0,"Clay, Ky.|LN_CLAY_KY",1,E,4.20p,4.30p

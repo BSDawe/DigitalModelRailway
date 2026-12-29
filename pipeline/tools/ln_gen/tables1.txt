@@ -1,0 +1,93 @@
+# The Louisville & Nashville, Official Guide, May 1948, pages 547 and 548 (Brendan's images, 29 Dec 2026; private repo scans/og1948_ln/). Form: tools/sou_gen/gen.py's docstring. Dated April 25, 1948. Central time (Cincinnati and Covington are printed in both times; Central here).
+# Letters before a time are conditional stops; 'n' stands for the page's natural sign, 'w' and others as printed. A letter without a time is not entered. South Wind (15, 16): every third day, dates on page 543 (not on file): by the Pennsylvania's pages from Chicago July 7 and 10, at Louisville northbound July 6 and 9.
+# Tables 1, 30 and 8 follow one another: Cincinnati - Nashville, Nashville - Decatur by Columbia or by Lewisburg, Decatur - New Orleans. Nos. 7 and 8 are two pairs, one north of Birmingham, one south of Montgomery (-m).
+= T1 Cincinnati - Louisville - Nashville
+!C
+0 Cincinnati;3 Covington;5 Latonia;21 Walton;26 Verona;33 Zion;35 Elliston;40 Glencoe;46 Sparta;48 Sanders;56 Worthville;60 English;70 Campbellsburg;75 Sulphur;84 Lagrange;94 Pewee Valley;99 Anchorage;105 St. Matthews;112 Baxter Avenue;114 Louisville;132 Shepherdsville;144 Lebanon Junction;148 Colesburg;156 Elizabethtown;164 Glendale;165 Homeland;167 Nolin;169 Sonora;173 Upton;180 Bonnieville;187 Munfordville;189 Rowletts;195 Horse Cave;199 Cave City;205 Park City;210 Rocky Hill;214 Smith's Grove;216 Oakland;220 Sunnyside;223 Bristow;228 Bowling Green;236 Rich Pond;240 Woodburn;244 Salmon;248 Franklin (Ky.);255 Mitchellville;259 Portland;261 Fountain Head;267 South Tunnel;273 Gallatin;285 Hendersonville;289 Edenwold;291 Amqui;301 Nashville
+> t01s
+3 D p: Cincinnati 9.50;Covington 9.59;Latonia x10.06;Walton f10.35;Verona b10.42;Glencoe a11.02;Sparta 11.10;Worthville 11.32;Campbellsburg 11.59;Baxter Avenue f1.00;Louisville 1.20/1.50;Lebanon Junction 2.30;Elizabethtown 3.14;Munfordville 3.53;Horse Cave 4.06;Cave City 4.30;Park City 4.45;Smith's Grove 4.56;Bowling Green 5.10/5.30;Rich Pond f5.45;Woodburn f5.51;Franklin (Ky.) 6.08;Mitchellville f6.18;Portland 6.28;South Tunnel f6.41;Gallatin 7.02;Amqui f7.37;Nashville 8.05
+1 D p The Azalean: Cincinnati 5.50;Covington 5.59;Latonia v6.06;Sparta d7.05;Worthville 7.22;Baxter Avenue 8.51;Louisville 9.20/9.35;Lebanon Junction 10.11;Elizabethtown 10.36;Bowling Green 11.50/12.05;Franklin (Ky.) l12.36;Gallatin l1.13;Nashville 2.00
+5 D p The Humming Bird: Cincinnati 1.45;Covington 1.54;Baxter Avenue 4.19;Louisville 4.40/4.50;Elizabethtown f5.41;Bowling Green 6.49;Nashville 8.15
+7 D a: @Cincinnati 8.55 9.05 9.14 f9.48 f10.03 f10.13 f10.17 f10.27 f10.38 f10.43 11.02 f11.09 f11.28 f11.36 11.54 f12.11 f12.18 f12.27 12.38 1.05/1.30 s1.57 2.10 f2.21 2.42 2.52 - - 3.00 3.07 f3.16 3.27 f3.32 3.40 3.50 3.59 4.15 4.20 - - f4.30 4.40/5.04 f5.19 5.23 f5.29 5.41 f5.51 6.03 - f6.17 6.30 f7.02 - f7.11 7.40
+99 D a The Pan-American: Cincinnati 8.00;Covington 8.09;Latonia v8.15;Baxter Avenue 10.47;Louisville 11.10/11.25;Elizabethtown f12.26;Cave City n1.12;Bowling Green 1.50/2.00;Nashville 3.40
+15 Wed,Sat p The South Wind: Louisville 2.01;Nashville 5.30
+> t01n up
+98 D p The Pan-American: @Cincinnati 9.05 8.50 x8.42;@Baxter Avenue 5.54 5.25/5.40;@Elizabethtown f4.18;@Cave City z3.16;@Bowling Green 2.40/2.50;@Nashville 12.55
+4 D a The Azalean: @Cincinnati 11.05 10.49 x10.40;@Sparta e9.35;@Worthville 9.11;@Baxter Avenue 7.44 7.15/7.30;@Lebanon Junction 6.19;@Elizabethtown 5.50;@Bowling Green 3.55/4.15;@Franklin (Ky.) f3.30;@Gallatin 3.00;@Nashville 2.20
+6 D p The Humming Bird: @Cincinnati 6.30 6.19;@Baxter Avenue 3.52 3.29/3.38;@Elizabethtown f2.33;@Bowling Green 1.23;@Nashville 11.57
+2 D p: @Cincinnati 6.15 5.59 x5.50 5.20 f5.09 f4.59 f4.53 f4.45 4.35 4.27 4.14 f3.59 3.44 f3.33 3.17 - f2.49 - 2.27 1.30/2.10 - f12.35 - 12.10;@Munfordville 11.29 - f11.17 11.00 10.42 - f10.27;@Bowling Green 9.50/10.10 f9.32 f9.27 - 9.17 f9.05 8.59 - f8.46 8.35 - - f8.02 7.45
+8 D a: @Cincinnati 4.00 3.47 x3.40;@Worthville 2.20;@Baxter Avenue 12.54 12.20/12.40 z11.46 11.31 f11.21 11.07 10.51 - - 10.41 10.32 f10.23 10.13 10.06 9.59 9.51 9.39 9.24 9.17 - - f9.00 8.45/8.53 f8.30 8.25 f8.16 8.10 f8.00 7.54 f7.48 f7.41 7.21 f7.06 - f6.58 6.40
+16 Tue,Fri p The South Wind: @Louisville 4.55;@Nashville 1.17
+= T1b Nashville - Columbia - Decatur
+!C
+301 Nashville;319 Franklin (Tenn.);329 Thompsons;332 Spring Hill;337 Carter's Creek;347 Columbia;356 Pleasant Grove;364 Lynnville;368 Bufords;372 Riversburg;375 Wales;380 Pulaski;387 Aspen Hill;392 Prospect;394 Veto;400 Elkmont;408 Athens (Ala.);413 Tanner;421 Decatur
+> t01bs
+3 D a: @Nashville 8.35 9.13 f9.30 f9.37 f9.45 10.15 f10.29 f10.43 f10.49 - f11.02 11.15 f11.25 f11.35 f11.41 f11.50 12.14 f12.21 12.50
+7 D p: @Nashville 10.25 11.00 f11.16 f11.22 - 11.58 f12.12 12.26 - f12.37 f12.45 12.53 - f1.12 f1.17 1.26 1.50 - 2.10
+> t01bn up
+2 D p: @Nashville 7.20 6.40 f6.20 f6.13 f6.04 5.43 f5.19 5.03 f4.57 - f4.44 4.31 f4.23 4.13 f4.08 4.00 3.43 f3.30 3.15
+8 D a: @Nashville 6.10 5.29 f5.10 f5.03 - 4.40 f4.06 f3.48 - f3.36 f3.27 3.17 - f2.59 f2.54 f2.46 2.30 - 2.00
+# Table 30, the Lewisburg Division (page 552): its other stations are points for freight service only. The South Wind passes Decatur without a stop: its piece runs to Birmingham (85 miles on from Decatur, Table 8).
+= T30 Nashville - Lewisburg - Decatur
+!C
+0 Nashville;54.3 Lewisburg;92.0 Ardmore;107.6 Athens (Ala.);120.9 Decatur;205.9 Birmingham
+> t30s
+1 D a The Azalean: @Nashville 2.25 3.34 4.17 4.42 5.12
+5 D p The Humming Bird: Nashville 8.22;Decatur f10.25
+99 D p The Pan-American: Nashville 3.55;Lewisburg f4.57;Athens (Ala.) o5.57;Decatur 6.19
+15 Wed,Sat p The South Wind: Nashville 5.37;Birmingham 9.23
+> t30n up
+98 D a The Pan-American: @Nashville 12.40 f11.32 - h10.31 10.11
+4 D p The Azalean: @Nashville 1.55 12.42 z11.55 11.35 11.15
+6 D p The Humming Bird: @Nashville 11.50;@Decatur f9.44
+16 Tue,Fri a The South Wind: @Nashville 1.10;@Birmingham 9.22
+= T8 Decatur - Birmingham - Montgomery - Mobile - New Orleans
+!C
+421 Decatur;434 Hartselle;440 Falkville;444 Wilhites;454 Cullman;463 Hanceville;467 Garden City;474 Blount Springs;477 Hayden;482 Trafford;488 Monmouth;503 Boyles;506 Birmingham;509 Magella;513 Oxmoor;519 Parkwood;524 Helena;533 Longview;540 Calera;544 Minooka;551 Jemison;559 Lomax;562 Clanton;572 Verbena;575 Mountain Creek;585 Deatsville;588 Speigener;592 Elmore;595 Coosada;597 Prattville Junction;604 Montgomery;613 McGehees;620 Tyson;624 Letohatchie;631 Calhoun;636 Fort Deposit;641 Searcy;648 Greenville (Ala.);656 Bolling;660 Chapman;663 Georgiana;670 Garland;679 Owassa;684 Evergreen;695 Castleberry;702 Kirkland;709 Brewton;717 Pollard;722 Flomaton;732 Canoe;737 Atmore;745 Perdido;750 Dyas;758 Bay Minette;782 Mobile;788 Navco;795 Theodore;801 St. Elmo;807 Grand Bay;822 Pascagoula;825 Gautier;832 Fontainebleau;838 Ocean Springs;842 Biloxi;848 Edgewater Park;851 Mississippi City;855 Gulfport;859 Long Beach;864 Pass Christian;867 Henderson's Point;870 Bay St. Louis;874 Waveland;877 Lakeshore;883 Claiborne;886 English Lookout;892 Rigolets;896 Lake Catherine;903 Chef Menteur;922 New Orleans
+> t08s
+3 D p: @Decatur 12.50 1.19 1.27 f1.35 2.04 2.15 2.27 f2.40 - 2.58 f3.08 f3.32 3.45/4.05 f4.12 f4.19 f4.29 4.39 f5.01 5.18 f5.25 5.37 f5.53 6.01 6.18 f6.24 6.54 f7.00 7.10 f7.15 f7.18 7.35
+1 D a The Azalean: Decatur 5.12;Hartselle f5.35;Cullman 6.07;Birmingham 7.20/7.45;Helena f8.09;Calera 8.38;Clanton 9.08;Deatsville f9.39;Elmore f9.50;Montgomery 10.10/10.35;Greenville (Ala.) 11.35;Georgiana 11.55;Evergreen 12.23;Brewton 12.50;Flomaton 1.15/1.30;Atmore 1.55;Perdido n2.08;Bay Minette 2.28;Mobile 3.25/3.40;Theodore n3.59;St. Elmo n4.05;Grand Bay f4.12;Pascagoula 4.31;Ocean Springs 4.54;Biloxi 5.06;Edgewater Park p5.15;Gulfport 5.23;Pass Christian 5.40;Bay St. Louis 6.00;Waveland n6.10;New Orleans 7.50
+5 D p The Humming Bird: Decatur f10.25;Birmingham 12.02/12.09;Montgomery 2.00/2.07;Flomaton 4.13;Mobile 5.34/5.44;Pascagoula g6.25;Biloxi g6.53;Gulfport g7.07;New Orleans 9.00
+7 D a: @Decatur 2.45 3.22 f3.29 - 4.10 4.22 4.38 f4.48 - f5.05 f5.14 - 5.50
+99 D p The Pan-American: Decatur 6.19;Cullman a7.07;Birmingham 8.15/8.35;Montgomery 10.45/11.15;Greenville (Ala.) z12.14;Flomaton 1.50/2.05;Mobile 3.45/4.00;Pascagoula p4.44;Biloxi c5.16;Edgewater Park c5.25;Gulfport c5.34;Bay St. Louis 6.00;New Orleans 7.45
+15 Wed,Sat p The South Wind: Birmingham 9.30;Montgomery 11.30
+7-m D a: @Montgomery 3.45 4.02 f4.10 4.19 4.28 4.38 f4.48 5.10 5.20 - 5.55 6.05 - 6.35 6.50 f7.00 7.07 - 7.50/8.00 - 8.25 f8.42 f8.48 9.08 10.05/10.25 f10.40 f10.52 f11.03 f11.14 11.56 12.05 f12.15 12.30 12.50 f1.12 1.19 1.25 1.40 1.50 f1.55 2.15 f2.25 f2.34 - - f3.06 f3.18 f3.30 4.30
+37 D p The Crescent: Montgomery 12.25;Greenville (Ala.) i1.20;Evergreen t1.59;Brewton h2.23;Flomaton 2.45/2.55;Bay Minette t3.45;Mobile 4.35/4.50;Pascagoula 5.34;Biloxi 6.04;Edgewater Park h6.13;Gulfport 6.21;Bay St. Louis 6.50;New Orleans 8.55
+33 D p Piedmont Limited: Montgomery 11.30;Greenville (Ala.) 12.31;Georgiana q12.55;Evergreen q1.25;Brewton q1.53;Flomaton 2.30/2.50;Atmore 3.20;Bay Minette 4.00;Mobile 5.05/5.20;Pascagoula f6.09;Ocean Springs 6.35;Biloxi 6.50;Edgewater Park z7.03;Gulfport 7.11;Pass Christian z7.25;Bay St. Louis 7.38;New Orleans 9.15
+9 S a: @Ocean Springs 6.05 6.17 f6.25 f6.29 6.33 6.39 6.47 f6.52 7.04 7.14 - - - f7.45 f7.51 f8.01 8.40
+> t08n up
+98 D p The Pan-American: @Decatur 10.11;@Cullman b9.20;@Birmingham 7.55/8.15;@Montgomery 5.35/5.55;@Greenville (Ala.) o4.20;@Flomaton 2.32/2.47;@Mobile 12.45/1.00;@Pascagoula f11.50;@Ocean Springs 11.25 11.15 v11.03 - 10.52 v10.44 f10.37 - 10.23 s10.14;@New Orleans 8.50
+2 D a: @Decatur 3.15 2.33 2.21 f2.11 1.53 1.26 1.22 f1.09 - 12.52 f12.40 f12.18 11.50/12.10 f11.39 f11.29 f11.19 11.09 f10.35 10.22 f10.09 10.00 f9.46 9.41 9.13 f9.03 8.45 f8.39 8.30 f8.19 f8.15 8.00
+4 D a The Azalean: @Decatur 11.15 f10.44;@Cullman 10.20;@Birmingham 8.45/9.10;@Calera 7.54;@Clanton 7.22;@Montgomery 6.00/6.30;@Greenville (Ala.) 4.51;@Georgiana 4.31;@Evergreen 4.03;@Brewton 3.33;@Flomaton 2.55/3.10;@Atmore 2.33;@Bay Minette 2.05 12.55/1.10;@Pascagoula 11.56;@Ocean Springs 11.31 11.20 y11.05 - 10.55 - 10.40 - 10.25 s10.16;@Rigolets s9.46 s9.37;@New Orleans 8.45
+6 D a The Humming Bird: @Decatur f9.44;@Birmingham 7.56/8.03;@Montgomery 6.04/6.11;@Flomaton 3.55;@Mobile 2.23/2.33;@Pascagoula g1.40;@Biloxi g1.13;@Gulfport g12.58;@New Orleans 11.20
+8 D p: @Decatur 2.00 1.07 f12.56 - 12.35 f12.09 f12.05 f11.57 - f11.42 f11.32 - 11.05
+8-m D a: @Montgomery 5.00 4.40 f4.30 4.20 4.05 3.55 f3.45 3.35 3.05 - 2.50 2.30 - 1.59 1.43 f1.33 1.25 - 12.35/12.55 - 12.01 11.40 f11.30 11.20 10.15
+34 D p Piedmont Limited: @Montgomery 2.30;@Greenville (Ala.) 1.20;@Georgiana q12.55;@Evergreen q12.20;@Brewton q11.52;@Flomaton 11.15/11.30;@Atmore 10.50;@Bay Minette 10.23 9.15/9.30;@Pascagoula f8.12;@Ocean Springs 7.46;@Gulfport f7.16;@Pass Christian z7.02;@Bay St. Louis 6.30;@New Orleans 5.00
+38 D p The Crescent: @Montgomery 7.15;@Greenville (Ala.) i6.15;@Evergreen z5.25;@Flomaton 4.20/4.40;@Bay Minette z3.37 2.30/2.45;@Pascagoula 1.38;@Biloxi 1.05 e12.54 - 12.45;@Bay St. Louis 12.18;@New Orleans 10.45
+16 Tue,Fri a The South Wind: @Birmingham 9.15;@Montgomery 7.25
+14 K p: @Mobile 7.35 f7.10 f7.00 6.48 6.38 6.17 f6.04 f5.46 5.37 5.27 f5.05 f5.00 4.54 4.44 4.36 f4.30 4.15 3.50 f3.39 f3.28 - f3.06 f2.55 f2.42 2.00
+10 X p: @Mobile 8.45 f8.20 f8.10 8.00 7.50 7.20 f7.05 f6.55 6.45 6.30 f6.06 f6.01 5.56 5.48 5.40 f5.30 5.15 4.56 f4.49 f4.41 - f4.25 f4.16 f4.06 3.25
+12 S p: @Ocean Springs 7.50 7.40 f7.30 f7.25 7.20 f7.15 7.08 f7.02 6.50 6.41;@New Orleans 5.15
+# Table 2: mixed, Mondays and Thursdays. No. 42 gets to Rogana at 11.18 a.m., goes out to Hartsville and back (pieces -h, out in the column of No. 41) and leaves at 1.10 p.m.
+= T2 Gallatin - Scottsville
+!C
+0 Gallatin;4 Trousdale;7 Desha;9 Rogana;12 Bethpage;15 Bransford;19 Westmoreland;24 Sugar Grove;26 Adolphus;29 Petroleum;35 Scottsville
+> t02n
+M41 Mon,Thu a: @Gallatin 7.30 f7.42 - f7.58 f8.07 f8.17 8.37 - f8.58 f9.09 9.30
+> t02s up
+M42 Mon,Thu a: @Gallatin 1.40 f1.27 - 11.18/1.10 f11.08 f10.58 10.43 - f10.21 f10.10 9.50
+= T2h Rogana - Hartsville
+!C
+9 Rogana;21 Hartsville
+> t02ho
+M41-h Mon,Thu a: @Rogana 11.20 12.10
+> t02hi up
+M42-h Mon,Thu p: @Rogana 1.07 12.30
+# Dated February 1, 1948; mixed.
+= T4 Myrtlewood - Selma
+!C
+0 Myrtlewood;10 Linden;21 Thomaston;26 Consul;32 Central Mills;36 Blalock;41 Martin;45 Orrville;48 Hazen;51 Beloit;61 Selma
+> t04e
+M67 D a: @Myrtlewood 9.45 10.20 10.50 f11.00 f11.15 - f11.35 11.45 f11.52 f11.58 12.30
+> t04w up
+M66 D p: @Myrtlewood 7.30 6.50 6.25 f6.10 f5.55 - f5.35 5.25 f5.12 f5.05 4.30

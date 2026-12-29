@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=153 dir=down days="daily" kind=passenger
+#train col=c1 num=155 dir=down days="daily" kind=passenger
+#train col=c2 num=151 dir=down days="daily" kind=passenger
+#train col=c3 num=152 dir=up days="daily" kind=passenger
+#train col=c4 num=156 dir=up days="daily" kind=passenger
+#train col=c5 num=154 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Evansville, Ind.|LN_EVANSVILLE_IN",1,E,8.05a,4.00a,2.35p,12.55p,4.25a,9.15p
+3.0,"Howell, Ind.|LN_HOWELL_IN",0,E,f8.12a,,,,,f8.52p
+13.0,"Henderson, Ky.|IC_HENDERSON_UNION_STATION_KY",1,E,8.30a,4.22a,2.55p,12.25p,3.34a,8.35p
+20.0,"Baskett, Ky.|LN_BASKETT_KY",0,E,f8.40a,,,,,
+23.0,"Spottsville, Ky.|LN_SPOTTSVILLE_KY",0,E,f8.44a,,,,,f8.14p
+24.0,"Beals, Ky.|LN_BEALS_KY",0,E,f8.49a,,,,,f8.10p
+26.0,"Reed, Ky.|LN_REED_KY",0,E,f8.54a,,,,,
+30.0,"Newman, Ky.|LN_NEWMAN_KY",0,E,f8.59a,,,,,
+33.0,"Stanley, Ky.|LN_STANLEY_KY",0,E,f9.05a,,,,,
+42.0,"Owensboro, Ky.|LN_OWENSBORO_KY",1,E,9.35a,5.02a,3.40p,11.42a,2.45a,7.45p
+52.0,"Maceo, Ky.|LN_MACEO_KY",0,E,f9.53a,,,,,f7.09p
+56.0,"Waitman, Ind.|LN_WAITMAN_IN",0,E,f9.58a,,,,,f7.03p
+60.0,"Lewisport, Ky.|LN_LEWISPORT_KY",0,E,10.05a,,4.03p,11.12a,,6.58p
+64.0,"Adair, Ind.|LN_ADAIR_IN",0,E,f10.11a,,,,,
+70.0,"Hawesville, Ky.|LN_HAWESVILLE_KY",1,E,10.25a,5.50a,4.19p,10.58a,1.59a,6.40p
+75.0,"Skillman, Ind.|LN_SKILLMAN_IN",0,E,f10.31a,,,,,
+81.0,"Cloverport, Ky.|LN_CLOVERPORT_KY",1,E,10.47a,6.07a,4.36p,10.37a,1.43a,6.14p
+87.0,"Holt, Ind.|LN_HOLT_IN",0,E,f10.57a,,,,,
+90.0,"Stephensport, Ky.|LN_STEPHENSPORT_KY",0,E,11.03a,,4.51p,10.26a,,5.58p
+94.0,"Sample, Ky.|LN_SAMPLE_KY",0,E,f11.10a,,,,,
+97.0,"Mystic, Ky.|LN_MYSTIC_KY",0,E,f11.15a,,,,,
+100.0,"Lodiburg, Ky.|LN_LODIBURG_KY",0,E,f11.21a,,5.03p,10.12a,,f5.40p
+104.0,"Webster, Ky.|LN_WEBSTER_KY",0,E,f11.28a,,,,,
+107.0,"Irvington, Ky.|LN_IRVINGTON_KY",1,E,11.36a,6.50a,5.15p,9.59a,1.08a,ar 5.15p / lv 5.25p
+110.0,"Guston, Ky.|LN_GUSTON_KY",0,E,f11.43a,,,9.49a,,
+114.0,"Ekron, Ky.|LN_EKRON_KY",0,E,11.49a,,5.29p,9.41a,,5.04p
+118.0,"Brandenburg, Ky.|LN_BRANDENBURG_KY",0,E,11.58a,7.07a,5.35p,9.34a,12.51a,4.58p
+122.0,"Long Branch, Ky.|LN_LONG_BRANCH_KY",0,E,f12.06p,,,,,
+126.0,"Rock Haven, Ky.|LN_ROCK_HAVEN_KY",0,E,f12.10p,,,,,f4.46p
+132.0,"Howard, Ky.|LN_HOWARD_KY",0,E,f12.21p,,,,,
+133.0,"West Point, Ky.|LN_WEST_POINT_KY",1,E,12.25p,f7.32a,,9.15a,,4.33p
+139.0,"Medora, Ky.|LN_MEDORA_KY",0,E,f12.36p,,,,,
+156.0,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,1.15p,8.20a,6.35p,8.40a,12.00a,3.55p

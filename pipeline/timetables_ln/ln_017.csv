@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Columbia, Tenn.|LN_COLUMBIA_TN",1,E,11.35a,6.15p
+7.0,"Ashwood, Tenn.|LN_ASHWOOD_TN",0,E,11.52a,5.55p
+11.0,"Mt. Pleasant, Tenn.|LN_MT_PLEASANT_TN",1,E,12.05p,5.46p
+17.0,"Rockdale, Tenn.|LN_ROCKDALE_TN",0,E,12.16p,5.30p
+23.0,"Summertown, Tenn.|LN_SUMMERTOWN_TN",0,E,12.34p,5.20p
+31.0,"Ethridge, Tenn.|LN_ETHRIDGE_TN",0,E,12.49p,5.04p
+37.0,"Lawrenceburg, Tenn.|LN_LAWRENCEBURG_TN",1,E,1.01p,4.54p
+40.0,"Dunn, Tenn.|LN_DUNN_TN",0,E,f1.18p,f4.44p
+43.0,"Leoma, Tenn.|LN_LEOMA_TN",0,E,1.23p,4.39p
+45.0,"Springer's, Tenn.|LN_SPRINGERS_TN",0,E,f1.28p,f4.34p
+51.0,"Loretto, Tenn.|LN_LORETTO_TN",0,E,1.39p,4.24p
+55.0,"St. Joseph, Tenn.|LN_ST_JOSEPH_TN",0,E,1.49p,4.13p
+61.0,"Iron City, Tenn.|LN_IRON_CITY_TN",0,E,1.59p,3.57p
+65.0,"Pruitton, Ala.|LN_PRUITTON_AL",0,E,f2.08p,f3.45p
+68.0,"Big Cut, Ala.|LN_BIG_CUT_AL",0,E,f2.15p,f3.39p
+73.0,"Jacksonburg, Ala.|LN_JACKSONBURG_AL",0,E,f2.26p,f3.29p
+79.0,"Florence, Ala.|LN_FLORENCE_AL",1,E,2.45p,3.10p

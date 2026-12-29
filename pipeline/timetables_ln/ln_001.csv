@@ -1,0 +1,90 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger name="The Azalean"
+#train col=c1 num=5 dir=down days="daily" kind=passenger name="The Humming Bird"
+#train col=c2 num=99 dir=down days="daily" kind=passenger name="The Pan-American"
+#train col=c3 num=98 dir=up days="daily" kind=passenger name="The Pan-American"
+#train col=c4 num=4 dir=up days="daily" kind=passenger name="The Azalean"
+#train col=c5 num=6 dir=up days="daily" kind=passenger name="The Humming Bird"
+#train col=c6 num=15 dir=down days="Wed,Sat" kind=passenger name="The South Wind"
+#train col=c7 num=16 dir=up days="Tue,Fri" kind=passenger name="The South Wind"
+#train col=c8 num=7 dir=down days="daily" kind=passenger
+#train col=c9 num=37 dir=down days="daily" kind=passenger name="The Crescent"
+#train col=c10 num=33 dir=down days="daily" kind=passenger name="Piedmont Limited"
+#train col=c11 num=34 dir=up days="daily" kind=passenger name="Piedmont Limited"
+#train col=c12 num=38 dir=up days="daily" kind=passenger name="The Crescent"
+#train col=c13 num=8 dir=up days="daily" kind=passenger
+#train col=c14 num=14 dir=up days="Sat" kind=passenger
+#train col=c15 num=10 dir=up days="Mon,Tue,Wed,Thu,Fri,Sun" kind=passenger
+#train col=c16 num=9 dir=down days="ex Sun" kind=passenger
+#train col=c17 num=12 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,6.50p,2.45p,9.00a,10.05p,12.05p,7.30a,,,,,,,,,,,,
+3.0,"Covington, Ky.|CO_COVINGTON_KY",1,E,6.59p,2.54p,9.09a,9.50p,11.49a,7.19a,,,,,,,,,,,,
+5.0,"Latonia, Ky.|LN_LATONIA_KY",0,E,7.06p,,9.15a,9.42p,11.40a,,,,,,,,,,,,,
+46.0,"Sparta, Ky.|LN_SPARTA_KY",0,E,8.05p,,,,10.35a,,,,,,,,,,,,,
+56.0,"Worthville, Ky.|LN_WORTHVILLE_KY",0,E,8.22p,,,,10.11a,,,,,,,,,,,,,
+112.0,"Baxter Avenue, Ky.|LN_BAXTER_AVENUE_KY",0,E,9.51p,5.19p,11.47a,6.54p,8.44a,4.52a,,,,,,,,,,,,
+116.8,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,ar 10.20p / lv 10.35p,ar 5.40p / lv 5.50p,ar 12.10p / lv 12.25p,ar 6.25p / lv 6.40p,ar 8.15a / lv 8.30a,ar 4.29a / lv 4.38a,3.01p,5.55p,,,,,,,,,,
+146.8,"Lebanon Junction, Ky.|LN_LEBANON_JUNCTION_KY",1,E,11.11p,,,,7.19a,,,,,,,,,,,,,
+158.8,"Elizabethtown, Ky.|LN_ELIZABETHTOWN_KY",1,E,11.36p,f6.41p,f1.26p,f5.18p,6.50a,f3.33a,,,,,,,,,,,,
+201.8,"Cave City, Ky.|LN_CAVE_CITY_KY",1,E,,,2.12p,4.16p,,,,,,,,,,,,,,
+230.8,"Bowling Green, Ky.|LN_BOWLING_GREEN_KY",1,E,ar 12.50a / lv 1.05a,7.49p,ar 2.50p / lv 3.00p,ar 3.40p / lv 3.50p,ar 4.55a / lv 5.15a,2.23a,,,,,,,,,,,,
+250.8,"Franklin, Ky.|LN_FRANKLIN_KY",1,E,1.36a,,,,f4.30a,,,,,,,,,,,,,
+275.8,"Gallatin, Tenn.|LN_GALLATIN_TN",1,E,2.13a,,,,4.00a,,,,,,,,,,,,,
+303.8,"Nashville, Tenn.|LN_NASHVILLE_TN",1,E,ar 3.00a / lv 3.25a,ar 9.15p / lv 9.22p,ar 4.40p / lv 4.55p,ar 1.40p / lv 1.55p,ar 2.55a / lv 3.20a,ar 12.50a / lv 12.57a,ar 6.30p / lv 6.37p,ar 2.10p / lv 2.17p,,,,,,,,,,
+358.1,"Lewisburg, Tenn.|LN_LEWISBURG_TN",1,E,4.34a,,f5.57p,f12.32p,1.42a,,,,,,,,,,,,,
+395.8,"Ardmore, Tenn.|LN_ARDMORE_TN",0,E,5.17a,,,,12.55a,,,,,,,,,,,,,
+411.4,"Athens, Ala.|LN_ATHENS_AL",1,E,5.42a,,6.57p,11.31a,12.35a,,,,,,,,,,,,,
+424.4,"Decatur, Ala.|SOU_DECATUR_AL",1,E,6.12a,f11.25p,7.19p,11.11a,12.15a,f10.44p,,,,,,,,,,,,
+437.4,"Hartselle, Ala.|LN_HARTSELLE_AL",1,E,f6.35a,,,,f11.44p,,,,,,,,,,,,,
+457.4,"Cullman, Ala.|LN_CULLMAN_AL",1,E,7.07a,,8.07p,10.20a,11.20p,,,,,,,,,,,,,
+509.4,"Birmingham, Ala.|LN_BIRMINGHAM_AL",1,E,ar 8.20a / lv 8.45a,ar 1.02a / lv 1.09a,ar 9.15p / lv 9.35p,ar 8.55a / lv 9.15a,ar 9.45p / lv 10.10p,ar 8.56p / lv 9.03p,ar 10.23p / lv 10.30p,ar 10.15a / lv 10.22a,,,,,,,,,,
+527.4,"Helena, Ala.|LN_HELENA_AL",0,E,f9.09a,,,,,,,,,,,,,,,,,
+543.4,"Calera, Ala.|LN_CALERA_AL",1,E,9.38a,,,,8.54p,,,,,,,,,,,,,
+565.4,"Clanton, Ala.|LN_CLANTON_AL",1,E,10.08a,,,,8.22p,,,,,,,,,,,,,
+588.4,"Deatsville, Ala.|LN_DEATSVILLE_AL",0,E,f10.39a,,,,,,,,,,,,,,,,,
+595.4,"Elmore, Ala.|LN_ELMORE_AL",0,E,f10.50a,,,,,,,,,,,,,,,,,
+607.4,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,ar 11.10a / lv 11.35a,ar 3.00a / lv 3.07a,ar 11.45p / lv 12.15a,ar 6.35a / lv 6.55a,ar 7.00p / lv 7.30p,ar 7.04p / lv 7.11p,12.30a,8.25a,4.45a,1.25p,12.30a,3.30a,8.15a,6.00p,,,,
+616.4,"McGehees, Ala.|LN_MCGEHEES_AL",0,E,,,,,,,,,5.02a,,,,,5.40p,,,,
+623.4,"Tyson, Ala.|LN_TYSON_AL",0,E,,,,,,,,,f5.10a,,,,,f5.30p,,,,
+627.4,"Letohatchie, Ala.|LN_LETOHATCHIE_AL",0,E,,,,,,,,,5.19a,,,,,5.20p,,,,
+634.4,"Calhoun, Ala.|LN_CALHOUN_AL",0,E,,,,,,,,,5.28a,,,,,5.05p,,,,
+639.4,"Fort Deposit, Ala.|LN_FORT_DEPOSIT_AL",0,E,,,,,,,,,5.38a,,,,,4.55p,,,,
+644.4,"Searcy, Ala.|LN_SEARCY_AL",0,E,,,,,,,,,f5.48a,,,,,f4.45p,,,,
+651.4,"Greenville, Ala.|LN_GREENVILLE_AL",1,E,12.35p,,1.14a,5.20a,5.51p,,,,6.10a,2.20p,1.31a,2.20a,7.15a,4.35p,,,,
+659.4,"Bolling, Ala.|LN_BOLLING_AL",0,E,,,,,,,,,6.20a,,,,,4.05p,,,,
+666.4,"Georgiana, Ala.|LN_GEORGIANA_AL",1,E,12.55p,,,,5.31p,,,,6.55a,,1.55a,1.55a,,3.50p,,,,
+673.4,"Garland, Ala.|LN_GARLAND_AL",0,E,,,,,,,,,7.05a,,,,,3.30p,,,,
+687.4,"Evergreen, Ala.|LN_EVERGREEN_AL",1,E,1.23p,,,,5.03p,,,,7.35a,2.59p,2.25a,1.20a,6.25a,2.59p,,,,
+698.4,"Castleberry, Ala.|LN_CASTLEBERRY_AL",0,E,,,,,,,,,7.50a,,,,,2.43p,,,,
+705.4,"Kirkland, Ala.|LN_KIRKLAND_AL",0,E,,,,,,,,,f8.00a,,,,,f2.33p,,,,
+712.4,"Brewton, Ala.|LN_BREWTON_AL",1,E,1.50p,,,,4.33p,,,,8.07a,3.23p,2.53a,12.52a,,2.25p,,,,
+725.4,"Flomaton, Ala.|LN_FLOMATON_AL",1,E,ar 2.15p / lv 2.30p,5.13a,ar 2.50a / lv 3.05a,ar 3.32a / lv 3.47a,ar 3.55p / lv 4.10p,4.55p,,,ar 8.50a / lv 9.00a,ar 3.45p / lv 3.55p,ar 3.30a / lv 3.50a,ar 12.15a / lv 12.30a,ar 5.20a / lv 5.40a,ar 1.35p / lv 1.55p,,,,
+740.4,"Atmore, Ala.|LN_ATMORE_AL",1,E,2.55p,,,,3.33p,,,,9.25a,,4.20a,11.50p,,1.01p,,,,
+748.4,"Perdido, Ala.|LN_PERDIDO_AL",0,E,3.08p,,,,,,,,f9.42a,,,,,12.40p,,,,
+753.4,"Dyas, Ala.|LN_DYAS_AL",0,E,,,,,,,,,f9.48a,,,,,f12.30p,,,,
+761.4,"Bay Minette, Ala.|LN_BAY_MINETTE_AL",1,E,3.28p,,,,3.05p,,,,10.08a,4.45p,5.00a,11.23p,4.37a,12.20p,,,,
+785.4,"Mobile, Ala.|SOU_MOBILE_AL",1,E,ar 4.25p / lv 4.40p,ar 6.34a / lv 6.44a,ar 4.45a / lv 5.00a,ar 1.45a / lv 2.00a,ar 1.55p / lv 2.10p,ar 3.23p / lv 3.33p,,,ar 11.05a / lv 11.25a,ar 5.35p / lv 5.50p,ar 6.05a / lv 6.20a,ar 10.15p / lv 10.30p,ar 3.30a / lv 3.45a,11.15a,8.35p,9.45p,,
+791.4,"Navco, Ala.|LN_NAVCO_AL",0,E,,,,,,,,,f11.40a,,,,,,f8.10p,f9.20p,,
+798.4,"Theodore, Ala.|LN_THEODORE_AL",0,E,4.59p,,,,,,,,f11.52a,,,,,,f8.00p,f9.10p,,
+804.4,"St. Elmo, Ala.|LN_ST_ELMO_AL",0,E,5.05p,,,,,,,,f12.03p,,,,,,7.48p,9.00p,,
+810.4,"Grand Bay, Ala.|LN_GRAND_BAY_AL",0,E,f5.12p,,,,,,,,f12.14p,,,,,,7.38p,8.50p,,
+825.4,"Pascagoula, Miss.|LN_PASCAGOULA_MS",1,E,5.31p,7.25a,5.44a,f12.50a,12.56p,2.40p,,,12.56p,6.34p,f7.09a,f9.12p,2.38a,,7.17p,8.20p,,
+828.4,"Gautier, Miss.|LN_GAUTIER_MS",0,E,,,,,,,,,1.05p,,,,,,f7.04p,f8.05p,,
+835.4,"Fontainebleau, Miss.|LN_FONTAINEBLEAU_MS",0,E,,,,,,,,,f1.15p,,,,,,f6.46p,f7.55p,,
+841.4,"Ocean Springs, Miss.|LN_OCEAN_SPRINGS_MS",1,E,5.54p,,,12.25a,12.31p,,,,1.30p,,7.35a,8.46p,,,6.37p,7.45p,7.05a,8.50p
+845.4,"Biloxi, Miss.|LN_BILOXI_MS",1,E,6.06p,7.53a,6.16a,12.15a,12.20p,2.13p,,,1.50p,7.04p,7.50a,,2.05a,,6.27p,7.30p,7.17a,8.40p
+851.4,"Edgewater Park, Miss.|LN_EDGEWATER_PARK_MS",0,E,6.15p,,6.25a,12.03a,12.05p,,,,f2.12p,7.13p,8.03a,,1.54a,,f6.05p,f7.06p,f7.25a,f8.30p
+854.4,"Mississippi City, Miss.|LN_MISSISSIPPI_CITY_MS",0,E,,,,,,,,,2.19p,,,,,,f6.00p,f7.01p,f7.29a,f8.25p
+858.4,"Gulfport, Miss.|LN_GULFPORT_MS",1,E,6.23p,8.07a,6.34a,11.52p,11.55a,1.58p,,,2.25p,7.21p,8.11a,f8.16p,1.45a,,5.54p,6.56p,7.33a,8.20p
+862.4,"Long Beach, Miss.|LN_LONG_BEACH_MS",1,E,,,,11.44p,,,,,2.40p,,,,,,5.44p,6.48p,7.39a,f8.15p
+867.4,"Pass Christian, Miss.|LN_PASS_CHRISTIAN_MS",1,E,6.40p,,,f11.37p,11.40a,,,,2.50p,,8.25a,8.02p,,,5.36p,6.40p,7.47a,8.08p
+870.4,"Henderson's Point, Miss.|LN_HENDERSONS_POINT_MS",0,E,,,,,,,,,f2.55p,,,,,,f5.30p,f6.30p,f7.52a,f8.02p
+873.4,"Bay St. Louis, Miss.|LN_BAY_ST_LOUIS_MS",1,E,7.00p,,7.00a,11.23p,11.25a,,,,3.15p,7.50p,8.38a,7.30p,1.18a,,5.15p,6.15p,8.04a,7.50p
+877.4,"Waveland, Miss.|LN_WAVELAND_MS",0,E,7.10p,,,11.14p,11.16a,,,,f3.25p,,,,,,4.50p,5.56p,8.14a,7.41p
+880.4,"Lakeshore, Miss.|LN_LAKESHORE_MS",0,E,,,,,,,,,f3.34p,,,,,,f4.39p,f5.49p,,
+886.4,"Claiborne, Miss.|LN_CLAIBORNE_MS",0,E,,,,,,,,,,,,,,,f4.28p,f5.41p,,
+895.4,"Rigolets, Miss.|LN_RIGOLETS_MS",0,E,,,,,10.46a,,,,f4.06p,,,,,,f4.06p,f5.25p,f8.45a,
+899.4,"Lake Catherine, La.|LN_LAKE_CATHERINE_LA",0,E,,,,,10.37a,,,,f4.18p,,,,,,f3.55p,f5.16p,f8.51a,
+906.4,"Chef Menteur, La.|LN_CHEF_MENTEUR_LA",0,E,,,,,,,,,f4.30p,,,,,,f3.42p,f5.06p,f9.01a,
+925.4,"New Orleans, La.|LN_NEW_ORLEANS_LA",1,E,8.50p,10.00a,8.45a,9.50p,9.45a,12.20p,,,5.30p,9.55p,10.15a,6.00p,11.45p,,3.00p,4.25p,9.40a,6.15p

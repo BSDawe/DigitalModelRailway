@@ -1,0 +1,59 @@
+# The Louisville & Nashville, Official Guide, May 1948, page 549 (see tables1.txt). Central time. Table 12 (Maysville - Paris) is freight service only.
+# Columns 3-103, 1-101, 99-199 / 198-98, 102-2, 104-4: the number changes at Bowling Green; the north part is in Table 1. Nos. 199 and 198 also stop at Cumberland City on Saturdays (no time).
+= T11 Bowling Green - Memphis
+!C
+228 Bowling Green;232 Memphis Junction;237 Rockfield;243 South Union;246 Auburn;251 Dennis;257 Russellville;262 Cave Spring;264 Ferguson;267 Olmstead;271 Allensville;276 Hadensville;278 Guthrie;282 Beldon;287 St. Bethlehem;291 Clarksville;298 Steeles;300 Hematite;303 Palmyra;305 Corbandale;310 Sailor's Rest;313 Cumberland City;320 Erin;324 Tennessee Ridge;328 Stewart;332 McKinnon;334 Danville;339 Faxon;345 Big Sandy;350 Springville;355 Porter's;361 Paris (Tenn.);368 Camp Tyson;370 Henry;378 McKenzie;384 Jarrell;388 Trezevant;393 Atwood;398 Milan;404 Gibson;410 Humboldt;415 Gadsden;422 Bells;435 Brownsville;443 Shepards;447 Stanton;452 Keeling;455 Mason;458 Braden;463 Gallaway;467 Arlington;473 Brunswick;480 Bartlett;494 Memphis
+> t11s
+103 D a: @Bowling Green 6.40 f6.50 f6.59 f7.09 7.15 f7.25 7.38 f7.45 f7.48 7.53 8.00 f8.07 8.13/9.15 - f9.29 9.40 - f9.58 - f10.05 f10.13 - 10.30 10.42 f10.48 f10.54 10.59 f11.06 11.16 f11.25 f11.35 11.45/11.55 f12.07 f12.12 12.29 f12.39 12.47 f12.55 1.07 1.18 1.30 f1.40 1.52 2.14 f2.26 2.35 f2.45 2.53 f3.00 f3.09 3.15 f3.30 f3.45 4.35
+101 D a The Azalean: Bowling Green 12.15;Russellville 1.05;Guthrie 1.46;Clarksville 2.21;Erin 3.06;Big Sandy z3.47;Paris (Tenn.) 4.07/4.15;McKenzie 4.40;Trezevant d4.54;Milan 5.13;Humboldt 5.33;Bells 5.50;Brownsville 6.10;Memphis 7.45
+199 D p The Pan-American: Bowling Green 2.10;Auburn c2.45;Russellville f3.02;Allensville c3.22;Guthrie 3.35;Clarksville 3.55;Erin z4.32;Big Sandy c5.12;Paris (Tenn.) 5.32/5.40;McKenzie f6.05;Trezevant u6.19;Milan f6.34;Humboldt f6.51;Bells u7.06;Brownsville f7.25;Memphis 9.05
+> t11n up
+198 D a The Pan-American: @Bowling Green 2.35;@Auburn t2.07;@Russellville f1.47;@Guthrie 1.15;@Clarksville 12.54;@Erin z12.13;@Big Sandy t11.31;@Paris (Tenn.) 11.03/11.12;@McKenzie f10.40;@Trezevant u10.25;@Milan f10.14;@Humboldt f9.58;@Bells u9.39 f9.24;@Memphis 7.50
+102 D a: @Bowling Green 9.15 f9.00 f8.45 f8.32 8.25 f8.13 7.50 f7.40 f7.36 7.29 7.20 f7.12 6.45/7.05 - f6.27 6.20 - f5.57 - f5.49 f5.40 - 5.27 5.16 f5.07 f5.00 4.56 f4.47 4.36 f4.27 f4.15 3.58/4.08 - f3.40 3.28 f3.10 3.03 f2.52 2.42 2.28 2.18 f2.04 1.52 1.30 f1.15 1.09 f12.59 12.53 f12.48 - 12.36 f12.26 f12.14 11.35
+104 D p The Azalean: @Bowling Green 3.40;@Russellville 2.41;@Guthrie 2.10;@Clarksville 1.45;@Erin 1.00;@Big Sandy z12.20;@Paris (Tenn.) 11.50/11.59;@McKenzie 11.19;@Trezevant n11.03;@Milan 10.44;@Humboldt 10.25;@Bells u10.06 9.49;@Memphis 8.15
+# St. Louis - Evansville is in Table 20. Columns 55-155, 51-151 / 152-52, 156-56: the number changes at Evansville. Highland Park and Fourth and H Streets: no times.
+= T14 Evansville - Louisville
+!C
+165 Evansville;168 Howell;178 Henderson;185 Baskett;188 Spottsville;189 Beals;191 Reed;195 Newman;198 Stanley;207 Owensboro;217 Maceo;221 Waitman;225 Lewisport;229 Adair;235 Hawesville;240 Skillman;246 Cloverport;252 Holt;253 Addison;255 Stephensport;259 Sample;262 Mystic;265 Lodiburg;269 Webster;272 Irvington;275 Guston;279 Ekron;283 Brandenburg;287 Long Branch;291 Rock Haven;297 Howard;298 West Point;301 Stites;304 Medora;317 Highland Park;321 Louisville
+> t14e
+153 D a: @Evansville 7.05 f7.12 7.30 f7.40 f7.44 f7.49 f7.54 f7.59 f8.05 8.35 f8.53 f8.58 9.05 f9.11 9.25 f9.31 9.47 f9.57 - 10.03 f10.10 f10.15 f10.21 f10.28 10.36 f10.43 10.49 10.58 f11.06 f11.10 f11.21 11.25 - f11.36 - 12.15
+155 D a: Evansville 3.00;Henderson 3.22;Owensboro 4.02;Hawesville 4.50;Cloverport 5.07;Irvington 5.50;Brandenburg z6.07;West Point f6.32;Louisville 7.20
+151 D p: Evansville 1.35;Henderson 1.55;Owensboro 2.40;Lewisport 3.03;Hawesville 3.19;Cloverport 3.36;Stephensport 3.51;Lodiburg z4.03;Irvington 4.15;Ekron z4.29;Brandenburg 4.35;Louisville 5.35
+> t14w up
+152 D a: @Evansville 11.55;@Henderson 11.25;@Owensboro 10.42;@Lewisport 10.12;@Hawesville 9.58;@Cloverport 9.37;@Stephensport 9.26;@Lodiburg z9.12;@Irvington 8.59 z8.49 z8.41 8.34;@West Point v8.15;@Louisville 7.40
+156 D p: @Evansville 3.25;@Henderson 2.34;@Owensboro 1.45;@Hawesville z12.59;@Cloverport 12.43;@Irvington 12.08;@Brandenburg s11.51;@Louisville 11.00
+154 D p: @Evansville 8.15 f7.52 7.35 - f7.14 f7.10 - - - 6.45 f6.09 f6.03 5.58 - 5.40 - 5.14 - - 4.58 - - f4.40 - 4.15/4.25 - 4.04 3.58 - f3.46 - 3.33;@Louisville 2.55
+= T15 Park City - Glasgow
+!C
+0 Park City;3 Stovall;6 Oil City;10 Glasgow
+> t15e
+M203 S a: @Park City 10.00 f10.10 - 10.30
+M205 S p: @Park City 4.10 f4.18 - 4.30
+M207 K p: Park City 5.10;Glasgow 5.25
+> t15w up
+M202 S a: @Park City 9.24 f9.13 - 9.00
+M204 S p: @Park City 3.20 f3.10 - 2.55
+M206 K p: @Park City 5.00;@Glasgow 4.40
+# Table 20 (page 550). The columns of two numbers repeat trains: 55-95 and 55-53 are No. 55 to Evansville with a change there, 93-89, 88-92 and 54-56 the same; each train is entered once. Dixie Flagler (11, 12): every third day, dates on page 543 (not on file): the days left by its partners, the City of Miami and the South Wind, which left Chicago in turn (Claude).
+# Stops without a time are not entered (Queens Lake on Saturday and Sunday, Lowland, Busby's Crossing, Elmwood, Barnsley, Madison). North Howell has no times. Washington Avenue, St. Louis: no miles printed.
+= T20 St. Louis - Evansville - Nashville
+!C
+0 St. Louis;1 Washington Avenue;3 East St. Louis;17 Belleville;23 Rentchler;27 Mascoutah;34 New Memphis;35 Queens Lake;38 Venedy;42 Okawville;46 Addieville;52 Nashville (Ill.);57 Beaucoup;63 Ashley;72 Woodlawn;74 Drivers;79 Mt. Vernon (Ill.);86 Opdyke;90 Belle Rive;94 Dahlgren;99 Delafield;104 McLeansboro;110 Thackeray;117 Enfield;127 Carmi;130 Epworth;134 Maunie;146 Mt. Vernon (Ind.);165 Evansville;168 Howell;178 Henderson;185 Lowland;187 Busby's Crossing;190 Robards;194 Sebree;198 Breton;202 Elmwood;205 Slaughters;210 Hanson;217 Madisonville;221 Earlington;223 Barnsley;224 Morton;228 Nortonville;234 Mannington;239 Crofton;244 Kelly;252 Hopkinsville;257 Casky;262 Pembroke;268 Trenton;276 Guthrie;279 Sadlers;283 Adams;286 Cedar Hill;294 Springfield (Tenn.);301 Greenbrier;310 Goodlettsville;314 Amqui;315 Madison;324 Nashville
+> t20s
+51 D a: @St. Louis 8.15 8.24 8.35 9.06 f9.12 f9.19 f9.28 - f9.33 f9.40 f9.47 9.54 f10.02 10.09 f10.26 f10.29 10.50 f11.02 f11.09 11.16 f11.22 11.28 f11.38 11.50 12.06 f12.12 f12.19 12.34 1.15/1.40 1.46 2.03 - - 2.18 2.25 t2.32 - 2.40 2.48 3.01 3.11 - 3.19 3.25 f3.34 3.44 f3.52 4.15 f4.23 4.30 4.40 4.55 f5.03 5.09 5.16 5.29 f5.39 f5.53 f5.58 - 6.30
+53 D p: St. Louis 9.20;East St. Louis 9.40;Belleville 10.15;Mascoutah z10.28;Okawville f10.44;Nashville (Ill.) 10.56;Ashley 11.10;Mt. Vernon (Ill.) 11.40;Opdyke f11.53;Belle Rive f11.59;Dahlgren f12.05;McLeansboro 12.17;Enfield f12.36;Carmi 12.52;Mt. Vernon (Ind.) 1.16;Evansville 2.00/3.05;Henderson 3.34;Madisonville 4.20;Earlington 4.30;Nortonville 4.43;Hopkinsville 5.38;Pembroke z5.52;Trenton z6.03;Guthrie 6.30;Adams z6.45;Cedar Hill z6.53;Springfield (Tenn.) 7.08;Nashville 8.10
+55 D p: St. Louis 10.40;East St. Louis 11.00;Belleville x11.26;Nashville (Ill.) x12.03;Ashley x12.15;Mt. Vernon (Ill.) y12.38;McLeansboro x1.08;Carmi f1.36;Mt. Vernon (Ind.) x2.00;Evansville 2.40
+95 D a Dixie Flyer: Evansville 6.05;Henderson 6.24;Sebree z6.50;Madisonville 7.19;Earlington 7.31;Nortonville 7.42;Hopkinsville 8.26;Guthrie 9.05;Springfield (Tenn.) 9.41;Nashville 10.35
+93 D p Dixie Limited: St. Louis 2.15;Washington Avenue 2.24;East St. Louis 2.35;Belleville 3.06;Nashville (Ill.) 3.46;Ashley 4.00;Mt. Vernon (Ill.) 4.28;Belle Rive z4.43;Dahlgren f4.48;McLeansboro 5.02;Thackeray z5.12;Enfield z5.22;Carmi 5.39;Maunie z5.50;Mt. Vernon (Ind.) 6.06;Evansville 7.00/8.40;Henderson n8.59;Madisonville n9.44;Earlington z9.55;Hopkinsville n10.44;Guthrie z11.22;Nashville 12.45
+89 D p: Evansville 7.45;Henderson 8.10;Sebree t8.32;Madisonville 9.05;Earlington 9.20;Nortonville 9.30;Hopkinsville 10.20;Guthrie 11.00;Springfield (Tenn.) u11.30;Nashville 12.25
+81 D a The Georgian: St. Louis 8.55;East St. Louis 9.13;Belleville o9.38;Mt. Vernon (Ill.) 10.42;Evansville 12.25/12.32;Henderson v12.50;Madisonville n1.27;Hopkinsville n2.09;Guthrie o2.32;Nashville 3.45
+11 Mon,Thu,Sun p Dixie Flagler: Evansville 1.30;Nashville 4.33
+> t20n up
+92 D a Dixie Limited: @St. Louis 12.20 12.09 11.45 11.16 - z10.58;@Nashville (Ill.) 10.27 - 10.09 v9.51 - 9.43 z9.29 z9.24 f9.18 - 9.05 z8.56 f8.45 8.31 - z8.17 8.02 6.15/7.30;@Henderson p5.33;@Madisonville p4.40 h4.30;@Hopkinsville p3.52;@Guthrie h3.25;@Nashville 2.10
+88 D a: @Evansville 7.00;@Henderson 6.24;@Sebree 5.47;@Madisonville 5.18 5.11;@Nortonville 4.55;@Hopkinsville 4.22;@Guthrie 3.50;@Springfield (Tenn.) z3.16;@Nashville 2.30
+52 D a: @St. Louis 5.15 5.04 4.43 4.15 f4.04 f3.55 f3.46 - f3.40 f3.35 f3.29 3.20 f3.11 3.04 f2.50 f2.46 2.40 f2.24 f2.19 f2.14 f2.06 2.00 f1.51 1.41 1.28 f1.18 f1.13 12.57 11.59/12.20 f11.46 11.30 - - f11.05 10.55 - - 10.38 10.30 10.16 10.10 - 9.55 9.47 f9.38 9.28 f9.20 9.05 f8.50 8.39 8.29 8.18 f8.01 7.56 7.50 7.38 f7.25 7.10 f7.05 - 6.45
+80 D p The Georgian: @St. Louis 9.22;@East St. Louis 8.57 v8.35;@Mt. Vernon (Ill.) 7.33;@Evansville 5.50/5.57;@Henderson v5.21;@Madisonville n4.43;@Hopkinsville n4.02;@Guthrie z3.38;@Nashville 2.37
+94 D p Dixie Flyer: @Evansville 10.00;@Henderson 9.24;@Madisonville 8.20 8.15;@Nortonville 7.59;@Hopkinsville 7.28;@Guthrie 6.54;@Springfield (Tenn.) f6.19;@Nashville 5.30
+54 D p: @St. Louis 6.15 6.04 5.44 5.16 - f4.58;@Okawville f4.38 f4.33 4.24 - 4.09 f3.52 - 3.42;@Dahlgren f3.10;@McLeansboro 2.58;@Enfield f2.37 2.23;@Mt. Vernon (Ind.) 1.44 12.35/1.05;@Henderson 11.50;@Sebree z11.25;@Slaughters z11.13;@Madisonville 10.52 10.45;@Nortonville 10.27;@Hopkinsville 9.54;@Guthrie 9.15;@Springfield (Tenn.) 8.44;@Amqui i8.15;@Nashville 7.55
+56 D a: @St. Louis 7.50 7.39 7.21 c6.54;@Nashville (Ill.) c6.14;@Ashley c6.02;@Mt. Vernon (Ill.) c5.40;@McLeansboro c5.07;@Carmi f4.41;@Mt. Vernon (Ind.) c4.16 3.45
+12 Wed,Sat p Dixie Flagler: @Evansville 5.35;@Nashville 2.30

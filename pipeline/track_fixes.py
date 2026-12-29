@@ -12,6 +12,7 @@ TRIM_BEFORE = {'CP_VANCOUVER': ('cp', 'cpm', 'cpc', 'kv')}   # station gid: line
 
 OWN_FIX = [('skcn189', (-92.1317, 46.7563), 'CN_DULUTH', 'np'),
            ('upmw3a', (-116.87988, 34.862402), (-117.377305, 33.965667), 'atsf'),      # the Union Pacific over the Santa Fe, Daggett - Barstow - San Bernardino - Riverside: in the owner's colour now that the Santa Fe is in (Brendan, 2 and 24 Dec 2026)
+           ('co_007', (-84.502724, 38.050376), (-85.53323, 38.262573), 'ln'),      # the Chesapeake & Ohio over the Louisville & Nashville, Lexington - Anchorage (V562)
            ('ict004b', (-87.629508, 34.220064), 'SOU_JASPER_AL', 'sou'),              # the Illinois Central by trackage rights over the Southern, Haleyville - Jasper, Ala. (Brendan, 28 Dec 2026)
            ('bo_003', (-87.6856, 41.86341), (-87.68311, 41.86324), 'bo')]   # line key, from point, to station gid or point, owner (the last: the east end of Brendan's wye at Western Avenue, Chicago, hidden as too near the other leg)
 

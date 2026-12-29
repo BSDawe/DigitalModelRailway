@@ -1,0 +1,16 @@
+# Frankfort & Cincinnati Railway, Frankfort - Georgetown - Paris (Official Guide, May 1948, page 555, table dated March, 1948; Brendan's image, 29 Dec 2026). Central time. Motor cars, daily except Sunday (dagger). C. S. Depot, printed at 23 miles as Georgetown, is the Southern's (Cincinnati Southern) station: 23.6 by the track.
+#train col=No4 num=4 dir=down days="ex Sun" kind=motor note="Frankfort & Cincinnati motor car No. 4, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No2 num=2 dir=down days="ex Sun" kind=motor note="Frankfort & Cincinnati motor car No. 2, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No1 num=1 dir=up days="ex Sun" kind=motor note="Frankfort & Cincinnati motor car No. 1, daily except Sunday (Official Guide, May 1948; Central time)."
+#train col=No3 num=3 dir=up days="ex Sun" kind=motor note="Frankfort & Cincinnati motor car No. 3, daily except Sunday (Official Guide, May 1948; Central time)."
+mile,station,principal,prov,tz,No4,No2,No1,No3
+0,"Frankfort, Ky.",1,KY,C,lv 3.45p,lv 6.45a,ar 10.50a,ar 6.45p
+5,"Elsinore, Ky.",0,KY,C,3.57p,6.57a,10.38a,6.32p
+9,"Switzer, Ky.",0,KY,C,4.05p,7.05a,10.30a,6.24p
+14,"Stamping Ground, Ky.",0,KY,C,4.15p,7.15a,10.21a,6.15p
+23,"Georgetown (F&C), Ky.",1,KY,C,4.35p,7.35a,10.03a,5.57p
+23.6,"Georgetown (Southern), Ky.",0,KY,C,4.38p,7.38a,9.44a,5.54p
+29,"Newtown, Ky.",0,KY,C,f4.48p,f7.48a,f9.34a,f5.44p
+33,"Centerville, Ky.",0,KY,C,4.55p,7.55a,9.27a,5.37p
+35,"Elizabeth, Ky.",0,KY,C,f4.58p,f7.58a,f9.24a,f5.34p
+41,"Paris, Ky.",1,KY,C,ar 5.12p,ar 8.12a,lv 9.10a,lv 5.20p

@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=302 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Etowah, Tenn.|LN_ETOWAH_TN",1,E,7.00a
+8.0,"Englewood, Tenn.|LN_ENGLEWOOD_TN",1,E,7.25a
+16.0,"Athens, Tenn.|LN_ATHENS_TN",1,E,7.50a

@@ -1,0 +1,490 @@
+# written by tools/ln_gen/gen.py
+
+@table t01s T1 Cincinnati - Louisville - Nashville
+@cols 3 1 5 7 99 15
+@days daily daily daily daily daily Wed,Sat
+@start 9.50p 5.50p 1.45p 8.55a 8.00a 2.01p
+@name 1 The Azalean
+@name 5 The Humming Bird
+@name 99 The Pan-American
+@name 15 The South Wind
+@section A C
+0.0 | Cincinnati | 9.50 5.50 1.45 8.55 8.00 .
+3.0 | Covington | 9.59 5.59 1.54 9.05 8.09 .
+5.0 | Latonia | x10.06 v6.06 - 9.14 v8.15 .
+21.0 | Walton | f10.35 - - f9.48 - .
+26.0 | Verona | b10.42 - - f10.03 - .
+33.0 | Zion | - - - f10.13 - .
+35.0 | Elliston | - - - f10.17 - .
+40.0 | Glencoe | a11.02 - - f10.27 - .
+46.0 | Sparta | 11.10 d7.05 - f10.38 - .
+48.0 | Sanders | - - - f10.43 - .
+56.0 | Worthville | 11.32 7.22 - 11.02 - .
+60.0 | English | - - - f11.09 - .
+70.0 | Campbellsburg | 11.59 - - f11.28 - .
+75.0 | Sulphur | - - - f11.36 - .
+84.0 | Lagrange | - - - 11.54 - .
+94.0 | Pewee Valley | - - - f12.11 - .
+99.0 | Anchorage | - - - f12.18 - .
+105.0 | St. Matthews | - - - f12.27 - .
+112.0 | Baxter Avenue | f1.00 8.51 4.19 12.38 10.47 .
+114.0 | Louisville ar | 1.20 9.20 4.40 1.05 11.10 .
+114.0 | Louisville lv | 1.50 9.35 4.50 1.30 11.25 2.01
+132.0 | Shepherdsville | - - - s1.57 - -
+144.0 | Lebanon Junction | 2.30 10.11 - 2.10 - -
+148.0 | Colesburg | - - - f2.21 - -
+156.0 | Elizabethtown | 3.14 10.36 f5.41 2.42 f12.26 -
+164.0 | Glendale | - - - 2.52 - -
+165.0 | Homeland | - - - - - -
+167.0 | Nolin | - - - - - -
+169.0 | Sonora | - - - 3.00 - -
+173.0 | Upton | - - - 3.07 - -
+180.0 | Bonnieville | - - - f3.16 - -
+187.0 | Munfordville | 3.53 - - 3.27 - -
+189.0 | Rowletts | - - - f3.32 - -
+195.0 | Horse Cave | 4.06 - - 3.40 - -
+199.0 | Cave City | 4.30 - - 3.50 n1.12 -
+205.0 | Park City | 4.45 - - 3.59 - -
+210.0 | Rocky Hill | - - - 4.15 - -
+214.0 | Smith's Grove | 4.56 - - 4.20 - -
+216.0 | Oakland | - - - - - -
+220.0 | Sunnyside | - - - - - -
+223.0 | Bristow | - - - f4.30 - -
+228.0 | Bowling Green ar | 5.10 11.50 - 4.40 1.50 -
+228.0 | Bowling Green lv | 5.30 12.05 6.49 5.04 2.00 -
+236.0 | Rich Pond | f5.45 - - f5.19 - -
+240.0 | Woodburn | f5.51 - - 5.23 - -
+244.0 | Salmon | - - - f5.29 - -
+248.0 | Franklin (Ky.) | 6.08 l12.36 - 5.41 - -
+255.0 | Mitchellville | f6.18 - - f5.51 - -
+259.0 | Portland | 6.28 - - 6.03 - -
+261.0 | Fountain Head | - - - - - -
+267.0 | South Tunnel | f6.41 - - f6.17 - -
+273.0 | Gallatin | 7.02 l1.13 - 6.30 - -
+285.0 | Hendersonville | - - - f7.02 - -
+289.0 | Edenwold | - - - - - -
+291.0 | Amqui | f7.37 - - f7.11 - -
+301.0 | Nashville | 8.05 2.00 8.15 7.40 3.40 5.30
+
+@table t01n T1 Cincinnati - Louisville - Nashville
+@cols 98 4 6 2 8 16
+@days daily daily daily daily daily Tue,Fri
+@start 12.55p 2.20a 11.57p 7.45p 6.40a 1.17p
+@name 98 The Pan-American
+@name 4 The Azalean
+@name 6 The Humming Bird
+@name 16 The South Wind
+@section A C
+0.0 | Nashville | 12.55 2.20 11.57 7.45 6.40 1.17
+10.0 | Amqui | - - - f8.02 f6.58 -
+12.0 | Edenwold | - - - - - -
+16.0 | Hendersonville | - - - - f7.06 -
+28.0 | Gallatin | - 3.00 - 8.35 7.21 -
+34.0 | South Tunnel | - - - f8.46 f7.41 -
+40.0 | Fountain Head | - - - - f7.48 -
+42.0 | Portland | - - - 8.59 7.54 -
+46.0 | Mitchellville | - - - f9.05 f8.00 -
+53.0 | Franklin (Ky.) | - f3.30 - 9.17 8.10 -
+57.0 | Salmon | - - - - f8.16 -
+61.0 | Woodburn | - - - f9.27 8.25 -
+65.0 | Rich Pond | - - - f9.32 f8.30 -
+73.0 | Bowling Green ar | 2.40 3.55 - 9.50 8.45 -
+73.0 | Bowling Green lv | 2.50 4.15 1.23 10.10 8.53 -
+78.0 | Bristow | - - - - f9.00 -
+81.0 | Sunnyside | - - - - - -
+85.0 | Oakland | - - - - - -
+87.0 | Smith's Grove | - - - f10.27 9.17 -
+91.0 | Rocky Hill | - - - - 9.24 -
+96.0 | Park City | - - - 10.42 9.39 -
+102.0 | Cave City | z3.16 - - 11.00 9.51 -
+106.0 | Horse Cave | - - - f11.17 9.59 -
+112.0 | Rowletts | - - - - 10.06 -
+114.0 | Munfordville | - - - 11.29 10.13 -
+121.0 | Bonnieville | - - - - f10.23 -
+128.0 | Upton | - - - - 10.32 -
+132.0 | Sonora | - - - - 10.41 -
+134.0 | Nolin | - - - - - -
+136.0 | Homeland | - - - - - -
+137.0 | Glendale | - - - - 10.51 -
+145.0 | Elizabethtown | f4.18 5.50 f2.33 12.10 11.07 -
+153.0 | Colesburg | - - - - f11.21 -
+157.0 | Lebanon Junction | - 6.19 - f12.35 11.31 -
+169.0 | Shepherdsville | - - - - z11.46 -
+187.0 | Louisville ar | 5.25 7.15 3.29 1.30 12.20 4.55
+187.0 | Louisville lv | 5.40 7.30 3.38 2.10 12.40 .
+189.0 | Baxter Avenue | 5.54 7.44 3.52 2.27 12.54 .
+196.0 | St. Matthews | - - - - - .
+202.0 | Anchorage | - - - f2.49 - .
+207.0 | Pewee Valley | - - - - - .
+217.0 | Lagrange | - - - 3.17 - .
+226.0 | Sulphur | - - - f3.33 - .
+231.0 | Campbellsburg | - - - 3.44 - .
+241.0 | English | - - - f3.59 - .
+245.0 | Worthville | - 9.11 - 4.14 2.20 .
+253.0 | Sanders | - - - 4.27 - .
+255.0 | Sparta | - e9.35 - 4.35 - .
+261.0 | Glencoe | - - - f4.45 - .
+266.0 | Elliston | - - - f4.53 - .
+268.0 | Zion | - - - f4.59 - .
+275.0 | Verona | - - - f5.09 - .
+280.0 | Walton | - - - 5.20 - .
+296.0 | Latonia | x8.42 x10.40 - x5.50 x3.40 .
+298.0 | Covington | 8.50 10.49 6.19 5.59 3.47 .
+301.0 | Cincinnati | 9.05 11.05 6.30 6.15 4.00 .
+
+@table t01bs T1b Nashville - Columbia - Decatur
+@cols 3 7
+@days daily daily
+@start 8.35a 10.25p
+@section A C
+0.0 | Nashville | 8.35 10.25
+18.0 | Franklin (Tenn.) | 9.13 11.00
+28.0 | Thompsons | f9.30 f11.16
+31.0 | Spring Hill | f9.37 f11.22
+36.0 | Carter's Creek | f9.45 -
+46.0 | Columbia | 10.15 11.58
+55.0 | Pleasant Grove | f10.29 f12.12
+63.0 | Lynnville | f10.43 12.26
+67.0 | Bufords | f10.49 -
+71.0 | Riversburg | - f12.37
+74.0 | Wales | f11.02 f12.45
+79.0 | Pulaski | 11.15 12.53
+86.0 | Aspen Hill | f11.25 -
+91.0 | Prospect | f11.35 f1.12
+93.0 | Veto | f11.41 f1.17
+99.0 | Elkmont | f11.50 1.26
+107.0 | Athens (Ala.) | 12.14 1.50
+112.0 | Tanner | f12.21 -
+120.0 | Decatur | 12.50 2.10
+
+@table t01bn T1b Nashville - Columbia - Decatur
+@cols 2 8
+@days daily daily
+@start 3.15p 2.00a
+@section A C
+0.0 | Decatur | 3.15 2.00
+8.0 | Tanner | f3.30 -
+13.0 | Athens (Ala.) | 3.43 2.30
+21.0 | Elkmont | 4.00 f2.46
+27.0 | Veto | f4.08 f2.54
+29.0 | Prospect | 4.13 f2.59
+34.0 | Aspen Hill | f4.23 -
+41.0 | Pulaski | 4.31 3.17
+46.0 | Wales | f4.44 f3.27
+49.0 | Riversburg | - f3.36
+53.0 | Bufords | f4.57 -
+57.0 | Lynnville | 5.03 f3.48
+65.0 | Pleasant Grove | f5.19 f4.06
+74.0 | Columbia | 5.43 4.40
+84.0 | Carter's Creek | f6.04 -
+89.0 | Spring Hill | f6.13 f5.03
+92.0 | Thompsons | f6.20 f5.10
+102.0 | Franklin (Tenn.) | 6.40 5.29
+120.0 | Nashville | 7.20 6.10
+
+@table t30s T30 Nashville - Lewisburg - Decatur
+@cols 1 5 99 15
+@days daily daily daily Wed,Sat
+@start 2.25a 8.22p 3.55p 5.37p
+@name 1 The Azalean
+@name 5 The Humming Bird
+@name 99 The Pan-American
+@name 15 The South Wind
+@section A C
+0.0 | Nashville | 2.25 8.22 3.55 5.37
+54.3 | Lewisburg | 3.34 - f4.57 -
+92.0 | Ardmore | 4.17 - - -
+107.6 | Athens (Ala.) | 4.42 - o5.57 -
+120.9 | Decatur | 5.12 f10.25 6.19 -
+205.9 | Birmingham | . . . 9.23
+
+@table t30n T30 Nashville - Lewisburg - Decatur
+@cols 98 4 6 16
+@days daily daily daily Tue,Fri
+@start 10.11a 11.15p 9.44p 9.22a
+@name 98 The Pan-American
+@name 4 The Azalean
+@name 6 The Humming Bird
+@name 16 The South Wind
+@section A C
+0.0 | Birmingham | . . . 9.22
+85.0 | Decatur | 10.11 11.15 f9.44 -
+98.3 | Athens (Ala.) | h10.31 11.35 - -
+113.9 | Ardmore | - z11.55 - -
+151.6 | Lewisburg | f11.32 12.42 - -
+205.9 | Nashville | 12.40 1.55 11.50 1.10
+
+@table t08s T8 Decatur - Birmingham - Montgomery - Mobile - New Orleans
+@cols 3 1 5 7 99 15 7-m 37 33 9
+@days daily daily daily daily daily Wed,Sat daily daily daily exSun
+@start 12.50p 5.12a 10.25p 2.45a 6.19p 9.30p 3.45a 12.25p 11.30p 6.05a
+@name 1 The Azalean
+@name 5 The Humming Bird
+@name 99 The Pan-American
+@name 15 The South Wind
+@name 37 The Crescent
+@name 33 Piedmont Limited
+@section A C
+0.0 | Decatur | 12.50 5.12 f10.25 2.45 6.19 . . . . .
+13.0 | Hartselle | 1.19 f5.35 - 3.22 - . . . . .
+19.0 | Falkville | 1.27 - - f3.29 - . . . . .
+23.0 | Wilhites | f1.35 - - - - . . . . .
+33.0 | Cullman | 2.04 6.07 - 4.10 a7.07 . . . . .
+42.0 | Hanceville | 2.15 - - 4.22 - . . . . .
+46.0 | Garden City | 2.27 - - 4.38 - . . . . .
+53.0 | Blount Springs | f2.40 - - f4.48 - . . . . .
+56.0 | Hayden | - - - - - . . . . .
+61.0 | Trafford | 2.58 - - f5.05 - . . . . .
+67.0 | Monmouth | f3.08 - - f5.14 - . . . . .
+82.0 | Boyles | f3.32 - - - - . . . . .
+85.0 | Birmingham ar | 3.45 7.20 12.02 5.50 8.15 . . . . .
+85.0 | Birmingham lv | 4.05 7.45 12.09 . 8.35 9.30 . . . .
+88.0 | Magella | f4.12 - - . - - . . . .
+92.0 | Oxmoor | f4.19 - - . - - . . . .
+98.0 | Parkwood | f4.29 - - . - - . . . .
+103.0 | Helena | 4.39 f8.09 - . - - . . . .
+112.0 | Longview | f5.01 - - . - - . . . .
+119.0 | Calera | 5.18 8.38 - . - - . . . .
+123.0 | Minooka | f5.25 - - . - - . . . .
+130.0 | Jemison | 5.37 - - . - - . . . .
+138.0 | Lomax | f5.53 - - . - - . . . .
+141.0 | Clanton | 6.01 9.08 - . - - . . . .
+151.0 | Verbena | 6.18 - - . - - . . . .
+154.0 | Mountain Creek | f6.24 - - . - - . . . .
+164.0 | Deatsville | 6.54 f9.39 - . - - . . . .
+167.0 | Speigener | f7.00 - - . - - . . . .
+171.0 | Elmore | 7.10 f9.50 - . - - . . . .
+174.0 | Coosada | f7.15 - - . - - . . . .
+176.0 | Prattville Junction | f7.18 - - . - - . . . .
+183.0 | Montgomery ar | 7.35 10.10 2.00 . 10.45 11.30 . . . .
+183.0 | Montgomery lv | . 10.35 2.07 . 11.15 . 3.45 12.25 11.30 .
+192.0 | McGehees | . - - . - . 4.02 - - .
+199.0 | Tyson | . - - . - . f4.10 - - .
+203.0 | Letohatchie | . - - . - . 4.19 - - .
+210.0 | Calhoun | . - - . - . 4.28 - - .
+215.0 | Fort Deposit | . - - . - . 4.38 - - .
+220.0 | Searcy | . - - . - . f4.48 - - .
+227.0 | Greenville (Ala.) | . 11.35 - . z12.14 . 5.10 i1.20 12.31 .
+235.0 | Bolling | . - - . - . 5.20 - - .
+239.0 | Chapman | . - - . - . - - - .
+242.0 | Georgiana | . 11.55 - . - . 5.55 - q12.55 .
+249.0 | Garland | . - - . - . 6.05 - - .
+258.0 | Owassa | . - - . - . - - - .
+263.0 | Evergreen | . 12.23 - . - . 6.35 t1.59 q1.25 .
+274.0 | Castleberry | . - - . - . 6.50 - - .
+281.0 | Kirkland | . - - . - . f7.00 - - .
+288.0 | Brewton | . 12.50 - . - . 7.07 h2.23 q1.53 .
+296.0 | Pollard | . - - . - . - - - .
+301.0 | Flomaton ar | . 1.15 - . 1.50 . 7.50 2.45 2.30 .
+301.0 | Flomaton lv | . 1.30 4.13 . 2.05 . 8.00 2.55 2.50 .
+311.0 | Canoe | . - - . - . - - - .
+316.0 | Atmore | . 1.55 - . - . 8.25 - 3.20 .
+324.0 | Perdido | . n2.08 - . - . f8.42 - - .
+329.0 | Dyas | . - - . - . f8.48 - - .
+337.0 | Bay Minette | . 2.28 - . - . 9.08 t3.45 4.00 .
+361.0 | Mobile ar | . 3.25 5.34 . 3.45 . 10.05 4.35 5.05 .
+361.0 | Mobile lv | . 3.40 5.44 . 4.00 . 10.25 4.50 5.20 .
+367.0 | Navco | . - - . - . f10.40 - - .
+374.0 | Theodore | . n3.59 - . - . f10.52 - - .
+380.0 | St. Elmo | . n4.05 - . - . f11.03 - - .
+386.0 | Grand Bay | . f4.12 - . - . f11.14 - - .
+401.0 | Pascagoula | . 4.31 g6.25 . p4.44 . 11.56 5.34 f6.09 .
+404.0 | Gautier | . - - . - . 12.05 - - .
+411.0 | Fontainebleau | . - - . - . f12.15 - - .
+417.0 | Ocean Springs | . 4.54 - . - . 12.30 - 6.35 6.05
+421.0 | Biloxi | . 5.06 g6.53 . c5.16 . 12.50 6.04 6.50 6.17
+427.0 | Edgewater Park | . p5.15 - . c5.25 . f1.12 h6.13 z7.03 f6.25
+430.0 | Mississippi City | . - - . - . 1.19 - - f6.29
+434.0 | Gulfport | . 5.23 g7.07 . c5.34 . 1.25 6.21 7.11 6.33
+438.0 | Long Beach | . - - . - . 1.40 - - 6.39
+443.0 | Pass Christian | . 5.40 - . - . 1.50 - z7.25 6.47
+446.0 | Henderson's Point | . - - . - . f1.55 - - f6.52
+449.0 | Bay St. Louis | . 6.00 - . 6.00 . 2.15 6.50 7.38 7.04
+453.0 | Waveland | . n6.10 - . - . f2.25 - - 7.14
+456.0 | Lakeshore | . - - . - . f2.34 - - -
+462.0 | Claiborne | . - - . - . - - - -
+465.0 | English Lookout | . - - . - . - - - -
+471.0 | Rigolets | . - - . - . f3.06 - - f7.45
+475.0 | Lake Catherine | . - - . - . f3.18 - - f7.51
+482.0 | Chef Menteur | . - - . - . f3.30 - - f8.01
+501.0 | New Orleans | . 7.50 9.00 . 7.45 . 4.30 8.55 9.15 8.40
+
+@table t08n T8 Decatur - Birmingham - Montgomery - Mobile - New Orleans
+@cols 98 2 4 6 8 8-m 34 38 16 14 10 12
+@days daily daily daily daily daily daily daily daily Tue,Fri Sat exSat exSun
+@start 8.50p 8.00a 8.45a 11.20a 11.05p 10.15a 5.00p 10.45p 7.25a 2.00p 3.25p 5.15p
+@name 98 The Pan-American
+@name 4 The Azalean
+@name 6 The Humming Bird
+@name 34 Piedmont Limited
+@name 38 The Crescent
+@name 16 The South Wind
+@section A C
+0.0 | New Orleans | 8.50 . 8.45 11.20 . . 5.00 10.45 . 2.00 3.25 5.15
+19.0 | Chef Menteur | - . - - . . - - . f2.42 f4.06 -
+26.0 | Lake Catherine | - . s9.37 - . . - - . f2.55 f4.16 -
+30.0 | Rigolets | - . s9.46 - . . - - . f3.06 f4.25 -
+36.0 | English Lookout | - . - - . . - - . - - -
+39.0 | Claiborne | - . - - . . - - . f3.28 f4.41 -
+45.0 | Lakeshore | - . - - . . - - . f3.39 f4.49 -
+48.0 | Waveland | s10.14 . s10.16 - . . - - . 3.50 4.56 6.41
+52.0 | Bay St. Louis | 10.23 . 10.25 - . . 6.30 12.18 . 4.15 5.15 6.50
+55.0 | Henderson's Point | - . - - . . - - . f4.30 f5.30 f7.02
+58.0 | Pass Christian | f10.37 . 10.40 - . . z7.02 - . 4.36 5.40 7.08
+63.0 | Long Beach | v10.44 . - - . . - - . 4.44 5.48 f7.15
+67.0 | Gulfport | 10.52 . 10.55 g12.58 . . f7.16 12.45 . 4.54 5.56 7.20
+71.0 | Mississippi City | - . - - . . - - . f5.00 f6.01 f7.25
+74.0 | Edgewater Park | v11.03 . y11.05 - . . - e12.54 . f5.05 f6.06 f7.30
+80.0 | Biloxi | 11.15 . 11.20 g1.13 . . - 1.05 . 5.27 6.30 7.40
+84.0 | Ocean Springs | 11.25 . 11.31 - . . 7.46 - . 5.37 6.45 7.50
+90.0 | Fontainebleau | - . - - . . - - . f5.46 f6.55 .
+97.0 | Gautier | - . - - . . - - . f6.04 f7.05 .
+100.0 | Pascagoula | f11.50 . 11.56 g1.40 . . f8.12 1.38 . 6.17 7.20 .
+115.0 | Grand Bay | - . - - . . - - . 6.38 7.50 .
+121.0 | St. Elmo | - . - - . . - - . 6.48 8.00 .
+127.0 | Theodore | - . - - . . - - . f7.00 f8.10 .
+134.0 | Navco | - . - - . . - - . f7.10 f8.20 .
+140.0 | Mobile ar | 12.45 . 12.55 2.23 . . 9.15 2.30 . 7.35 8.45 .
+140.0 | Mobile lv | 1.00 . 1.10 2.33 . 10.15 9.30 2.45 . . . .
+164.0 | Bay Minette | - . 2.05 - . 11.20 10.23 z3.37 . . . .
+172.0 | Dyas | - . - - . f11.30 - - . . . .
+177.0 | Perdido | - . - - . 11.40 - - . . . .
+185.0 | Atmore | - . 2.33 - . 12.01 10.50 - . . . .
+190.0 | Canoe | - . - - . - - - . . . .
+200.0 | Flomaton ar | 2.32 . 2.55 - . 12.35 11.15 4.20 . . . .
+200.0 | Flomaton lv | 2.47 . 3.10 3.55 . 12.55 11.30 4.40 . . . .
+205.0 | Pollard | - . - - . - - - . . . .
+213.0 | Brewton | - . 3.33 - . 1.25 q11.52 - . . . .
+220.0 | Kirkland | - . - - . f1.33 - - . . . .
+227.0 | Castleberry | - . - - . 1.43 - - . . . .
+238.0 | Evergreen | - . 4.03 - . 1.59 q12.20 z5.25 . . . .
+243.0 | Owassa | - . - - . - - - . . . .
+252.0 | Garland | - . - - . 2.30 - - . . . .
+259.0 | Georgiana | - . 4.31 - . 2.50 q12.55 - . . . .
+262.0 | Chapman | - . - - . - - - . . . .
+266.0 | Bolling | - . - - . 3.05 - - . . . .
+274.0 | Greenville (Ala.) | o4.20 . 4.51 - . 3.35 1.20 i6.15 . . . .
+281.0 | Searcy | - . - - . f3.45 - - . . . .
+286.0 | Fort Deposit | - . - - . 3.55 - - . . . .
+291.0 | Calhoun | - . - - . 4.05 - - . . . .
+298.0 | Letohatchie | - . - - . 4.20 - - . . . .
+302.0 | Tyson | - . - - . f4.30 - - . . . .
+309.0 | McGehees | - . - - . 4.40 - - . . . .
+318.0 | Montgomery ar | 5.35 . 6.00 6.04 . 5.00 2.30 7.15 . . . .
+318.0 | Montgomery lv | 5.55 8.00 6.30 6.11 . . . . 7.25 . . .
+325.0 | Prattville Junction | - f8.15 - - . . . . - . . .
+327.0 | Coosada | - f8.19 - - . . . . - . . .
+330.0 | Elmore | - 8.30 - - . . . . - . . .
+334.0 | Speigener | - f8.39 - - . . . . - . . .
+337.0 | Deatsville | - 8.45 - - . . . . - . . .
+347.0 | Mountain Creek | - f9.03 - - . . . . - . . .
+350.0 | Verbena | - 9.13 - - . . . . - . . .
+360.0 | Clanton | - 9.41 7.22 - . . . . - . . .
+363.0 | Lomax | - f9.46 - - . . . . - . . .
+371.0 | Jemison | - 10.00 - - . . . . - . . .
+378.0 | Minooka | - f10.09 - - . . . . - . . .
+382.0 | Calera | - 10.22 7.54 - . . . . - . . .
+389.0 | Longview | - f10.35 - - . . . . - . . .
+398.0 | Helena | - 11.09 - - . . . . - . . .
+403.0 | Parkwood | - f11.19 - - . . . . - . . .
+409.0 | Oxmoor | - f11.29 - - . . . . - . . .
+413.0 | Magella | - f11.39 - - . . . . - . . .
+416.0 | Birmingham ar | 7.55 11.50 8.45 7.56 . . . . 9.15 . . .
+416.0 | Birmingham lv | 8.15 12.10 9.10 8.03 11.05 . . . . . . .
+419.0 | Boyles | - f12.18 - - - . . . . . . .
+434.0 | Monmouth | - f12.40 - - f11.32 . . . . . . .
+440.0 | Trafford | - 12.52 - - f11.42 . . . . . . .
+445.0 | Hayden | - - - - - . . . . . . .
+448.0 | Blount Springs | - f1.09 - - f11.57 . . . . . . .
+455.0 | Garden City | - 1.22 - - f12.05 . . . . . . .
+459.0 | Hanceville | - 1.26 - - f12.09 . . . . . . .
+468.0 | Cullman | b9.20 1.53 10.20 - 12.35 . . . . . . .
+478.0 | Wilhites | - f2.11 - - - . . . . . . .
+482.0 | Falkville | - 2.21 - - f12.56 . . . . . . .
+488.0 | Hartselle | - 2.33 f10.44 - 1.07 . . . . . . .
+501.0 | Decatur | 10.11 3.15 11.15 f9.44 2.00 . . . . . . .
+
+@table t02n T2 Gallatin - Scottsville
+@cols M41
+@days Mon,Thu
+@start 7.30a
+@section A C
+0.0 | Gallatin | 7.30
+4.0 | Trousdale | f7.42
+7.0 | Desha | -
+9.0 | Rogana | f7.58
+12.0 | Bethpage | f8.07
+15.0 | Bransford | f8.17
+19.0 | Westmoreland | 8.37
+24.0 | Sugar Grove | -
+26.0 | Adolphus | f8.58
+29.0 | Petroleum | f9.09
+35.0 | Scottsville | 9.30
+
+@table t02s T2 Gallatin - Scottsville
+@cols M42
+@days Mon,Thu
+@start 9.50a
+@section A C
+0.0 | Scottsville | 9.50
+6.0 | Petroleum | f10.10
+9.0 | Adolphus | f10.21
+11.0 | Sugar Grove | -
+16.0 | Westmoreland | 10.43
+20.0 | Bransford | f10.58
+23.0 | Bethpage | f11.08
+26.0 | Rogana ar | 11.18
+26.0 | Rogana lv | 1.10
+28.0 | Desha | -
+31.0 | Trousdale | f1.27
+35.0 | Gallatin | 1.40
+
+@table t02ho T2h Rogana - Hartsville
+@cols M41-h
+@days Mon,Thu
+@start 11.20a
+@section A C
+0.0 | Rogana | 11.20
+12.0 | Hartsville | 12.10
+
+@table t02hi T2h Rogana - Hartsville
+@cols M42-h
+@days Mon,Thu
+@start 12.30p
+@section A C
+0.0 | Hartsville | 12.30
+12.0 | Rogana | 1.07
+
+@table t04e T4 Myrtlewood - Selma
+@cols M67
+@days daily
+@start 9.45a
+@section A C
+0.0 | Myrtlewood | 9.45
+10.0 | Linden | 10.20
+21.0 | Thomaston | 10.50
+26.0 | Consul | f11.00
+32.0 | Central Mills | f11.15
+36.0 | Blalock | -
+41.0 | Martin | f11.35
+45.0 | Orrville | 11.45
+48.0 | Hazen | f11.52
+51.0 | Beloit | f11.58
+61.0 | Selma | 12.30
+
+@table t04w T4 Myrtlewood - Selma
+@cols M66
+@days daily
+@start 4.30p
+@section A C
+0.0 | Selma | 4.30
+10.0 | Beloit | f5.05
+13.0 | Hazen | f5.12
+16.0 | Orrville | 5.25
+20.0 | Martin | f5.35
+25.0 | Blalock | -
+29.0 | Central Mills | f5.55
+35.0 | Consul | f6.10
+40.0 | Thomaston | 6.25
+51.0 | Linden | 6.50
+61.0 | Myrtlewood | 7.30

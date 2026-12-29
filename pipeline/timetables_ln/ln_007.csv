@@ -1,0 +1,55 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=4 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Knoxville, Tenn.|LN_KNOXVILLE_TN",1,E,9.00a,4.50p
+3.0,"Kingsley, Tenn.|LN_KINGSLEY_TN",0,E,f9.09a,f4.37p
+9.0,"Singleton, Tenn.|LN_SINGLETON_TN",0,E,f9.18a,f4.26p
+12.0,"Mentor, Tenn.|LN_MENTOR_TN",0,E,9.26a,4.20p
+15.0,"Louisville, Tenn.|LN_LOUISVILLE_TN",0,E,9.31a,4.12p
+22.0,"Friendsville, Tenn.|LN_FRIENDSVILLE_TN",0,E,9.46a,3.58p
+24.0,"Kiser, Tenn.|LN_KISER_TN",0,E,f9.50a,f3.53p
+30.0,"Greenback, Tenn.|LN_GREENBACK_TN",0,E,10.04a,3.39p
+31.0,"Jena, Tenn.|LN_JENA_TN",0,E,10.10a,3.34p
+35.0,"McGhee, Tenn.|LN_MCGHEE_TN",0,E,f10.16a,f3.26p
+38.0,"Vonore, Tenn.|LN_VONORE_TN",0,E,10.20a,3.23p
+42.0,"Fagin, Tenn.|LN_FAGIN_TN",0,E,f10.27a,f3.16p
+46.0,"Madisonville, Tenn.|LN_MADISONVILLE_TN",1,E,10.34a,3.10p
+51.0,"Gudger, Tenn.|LN_GUDGER_TN",0,E,f10.40a,f3.03p
+56.0,"Englewood, Tenn.|LN_ENGLEWOOD_TN",1,E,10.48a,2.55p
+60.0,"Addison, Tenn.|LN_ADDISON_TN",0,E,f10.56a,f2.48p
+64.0,"Etowah, Tenn.|LN_ETOWAH_TN",1,E,ar 11.05a / lv 11.12a,ar 2.33p / lv 2.41p
+69.0,"Wetmore, Tenn.|LN_WETMORE_TN",0,E,f11.22a,f2.21p
+75.0,"Reliance, Tenn.|LN_RELIANCE_TN",0,E,11.32a,2.12p
+77.0,"Hiwassee, Tenn.|LN_HIWASSEE_TN",0,E,f11.37a,f2.07p
+84.0,"McFarland, Tenn.|LN_MCFARLAND_TN",0,E,f11.53a,f1.52p
+90.0,"Apalachia, Tenn.|LN_APALACHIA_TN",0,E,f12.06p,f1.41p
+95.0,"Farner, Tenn.|LN_FARNER_TN",0,E,12.24p,1.24p
+98.0,"Turtletown, Tenn.|LN_TURTLETOWN_TN",0,E,12.30p,1.18p
+101.0,"Harbuck, Tenn.|LN_HARBUCK_TN",0,E,f12.38p,f1.10p
+106.0,"Ducktown, Tenn.|LN_DUCKTOWN_TN",0,E,12.48p,1.02p
+111.0,"Copperhill, Tenn.|LN_COPPERHILL_TN",1,E,1.05p,12.51p
+115.0,"Kyle, Ga.|LN_KYLE_GA",0,E,f1.13p,f12.40p
+118.0,"Galloway, Ga.|LN_GALLOWAY_GA",0,E,f1.19p,f12.33p
+119.0,"Curtis, Ga.|LN_CURTIS_GA",0,E,f1.22p,f12.29p
+125.0,"Blue Ridge, Ga.|LN_BLUE_RIDGE_GA",1,E,1.39p,12.15p
+132.0,"Cherry Log, Ga.|LN_CHERRY_LOG_GA",0,E,f1.54p,f11.55a
+134.0,"White Path, Ga.|LN_WHITE_PATH_GA",0,E,f1.59p,f11.49a
+140.0,"Ellijay, Ga.|LN_ELLIJAY_GA",1,E,2.12p,11.36a
+150.0,"Whitestone, Ga.|LN_WHITESTONE_GA",0,E,2.35p,11.12a
+154.0,"Talking Rock, Ga.|LN_TALKING_ROCK_GA",0,E,2.45p,11.02a
+161.0,"Jasper, Ga.|LN_JASPER_GA",1,E,3.01p,10.48a
+165.0,"Tate, Ga.|LN_TATE_GA",0,E,3.13p,10.36a
+168.0,"Nelson, Ga.|LN_NELSON_GA",0,E,3.20p,10.28a
+172.0,"Ball Ground, Ga.|LN_BALL_GROUND_GA",0,E,3.28p,10.20a
+174.0,"Gober, Ga.|LN_GOBER_GA",0,E,f3.34p,f10.14a
+178.0,"Keithsburg, Ga.|LN_KEITHSBURG_GA",0,E,f3.41p,f10.06a
+183.0,"Canton, Ga.|LN_CANTON_GA",1,E,3.55p,9.54a
+189.0,"Holly Springs, Ga.|LN_HOLLY_SPRINGS_GA",0,E,4.07p,9.40a
+191.0,"Toonigh, Ga.|LN_TOONIGH_GA",0,E,f4.11p,f9.36a
+195.0,"Woodstock, Ga.|LN_WOODSTOCK_GA",0,E,4.19p,9.28a
+200.0,"Blackwells, Ga.|LN_BLACKWELLS_GA",0,E,f4.29p,f9.18a
+203.0,"Westoak, Ga.|LN_WESTOAK_GA",0,E,f4.36p,f9.11a
+205.0,"Elizabeth, Ga.|LN_ELIZABETH_GA",0,E,f4.40p,f9.06a
+207.0,"Marietta, Ga.|LN_MARIETTA_GA",1,E,4.45p,9.03a
+228.0,"Atlanta, Ga.|LN_ATLANTA_GA",1,E,5.30p,8.15a

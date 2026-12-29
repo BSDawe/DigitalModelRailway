@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=67 dir=down days="daily" kind=mixed
+#train col=c1 num=66 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Myrtlewood, Ala.|LN_MYRTLEWOOD_AL",1,E,10.45a,8.30p
+10.0,"Linden, Ala.|LN_LINDEN_AL",0,E,11.20a,7.50p
+21.0,"Thomaston, Ala.|LN_THOMASTON_AL",0,E,11.50a,7.25p
+26.0,"Consul, Ala.|LN_CONSUL_AL",0,E,f12.00p,f7.10p
+32.0,"Central Mills, Ala.|LN_CENTRAL_MILLS_AL",0,E,f12.15p,f6.55p
+41.0,"Martin, Ala.|LN_MARTIN_AL",0,E,f12.35p,f6.35p
+45.0,"Orrville, Ala.|LN_ORRVILLE_AL",0,E,12.45p,6.25p
+48.0,"Hazen, Ala.|LN_HAZEN_AL",0,E,f12.52p,f6.12p
+51.0,"Beloit, Ala.|LN_BELOIT_AL",0,E,f12.58p,f6.05p
+61.0,"Selma, Ala.|SOU_SELMA_AL",1,E,1.30p,5.30p

@@ -1,0 +1,102 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+#train col=c2 num=7 dir=down days="daily" kind=passenger
+#train col=c3 num=8 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,10.50p,7.15a,9.55a,5.00p
+3.0,"Covington, Ky.|CO_COVINGTON_KY",1,E,10.59p,6.59a,10.05a,4.47p
+5.0,"Latonia, Ky.|LN_LATONIA_KY",0,E,11.06p,6.50a,10.14a,4.40p
+21.0,"Walton, Ky.|LN_WALTON_KY",0,E,f11.35p,6.20a,f10.48a,
+26.0,"Verona, Ky.|LN_VERONA_KY",0,E,11.42p,f6.09a,f11.03a,
+33.0,"Zion, Ky.|LN_ZION_KY",0,E,,f5.59a,f11.13a,
+35.0,"Elliston, Ky.|LN_ELLISTON_KY",0,E,,f5.53a,f11.17a,
+40.0,"Glencoe, Ky.|LN_GLENCOE_KY",0,E,12.02a,f5.45a,f11.27a,
+46.0,"Sparta, Ky.|LN_SPARTA_KY",0,E,12.10a,5.35a,f11.38a,
+48.0,"Sanders, Ky.|LN_SANDERS_KY",0,E,,5.27a,f11.43a,
+56.0,"Worthville, Ky.|LN_WORTHVILLE_KY",0,E,12.32a,5.14a,12.02p,3.20p
+60.0,"English, Ky.|LN_ENGLISH_KY",0,E,,f4.59a,f12.09p,
+70.0,"Campbellsburg, Ky.|LN_CAMPBELLSBURG_KY",0,E,12.59a,4.44a,f12.28p,
+75.0,"Sulphur, Ky.|LN_SULPHUR_KY",0,E,,f4.33a,f12.36p,
+84.0,"Lagrange, Ky.|LN_LAGRANGE_KY",1,E,,4.17a,12.54p,
+94.0,"Pewee Valley, Ky.|LN_PEWEE_VALLEY_KY",0,E,,,f1.11p,
+99.0,"Anchorage, Ky.|CO_ANCHORAGE_KY",1,E,,f3.49a,f1.18p,
+105.0,"St. Matthews, Ky.|LN_ST_MATTHEWS_KY",0,E,,,f1.27p,
+108.9,"Baxter Avenue, Ky.|LN_BAXTER_AVENUE_KY",0,E,f2.00a,3.27a,1.38p,1.54p
+113.7,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,ar 2.20a / lv 2.50a,ar 2.30a / lv 3.10a,ar 2.05p / lv 2.30p,ar 1.20p / lv 1.40p
+131.7,"Shepherdsville, Ky.|LN_SHEPHERDSVILLE_KY",1,E,,,2.57p,12.46p
+143.7,"Lebanon Junction, Ky.|LN_LEBANON_JUNCTION_KY",1,E,3.30a,f1.35a,3.10p,12.31p
+147.7,"Colesburg, Ky.|LN_COLESBURG_KY",0,E,,,f3.21p,f12.21p
+155.7,"Elizabethtown, Ky.|LN_ELIZABETHTOWN_KY",1,E,4.14a,1.10a,3.42p,12.07p
+163.7,"Glendale, Ky.|LN_GLENDALE_KY",0,E,,,3.52p,11.51a
+168.7,"Sonora, Ky.|LN_SONORA_KY",0,E,,,4.00p,11.41a
+172.7,"Upton, Ky.|LN_UPTON_KY",0,E,,,4.07p,11.32a
+179.7,"Bonnieville, Ky.|LN_BONNIEVILLE_KY",0,E,,,f4.16p,f11.23a
+186.7,"Munfordville, Ky.|LN_MUNFORDVILLE_KY",1,E,4.53a,12.29a,4.27p,11.13a
+188.7,"Rowletts, Ky.|LN_ROWLETTS_KY",0,E,,,f4.32p,11.06a
+194.7,"Horse Cave, Ky.|LN_HORSE_CAVE_KY",1,E,5.06a,f12.17a,4.40p,10.59a
+198.7,"Cave City, Ky.|LN_CAVE_CITY_KY",1,E,5.30a,12.00a,4.50p,10.51a
+204.7,"Park City, Ky.|LN_PARK_CITY_KY",1,E,5.45a,11.42p,4.59p,10.39a
+209.7,"Rocky Hill, Ky.|LN_ROCKY_HILL_KY",0,E,,,5.15p,10.24a
+213.7,"Smith's Grove, Ky.|LN_SMITHS_GROVE_KY",0,E,5.56a,f11.27p,5.20p,10.17a
+222.7,"Bristow, Ky.|LN_BRISTOW_KY",0,E,,,f5.30p,f10.00a
+227.7,"Bowling Green, Ky.|LN_BOWLING_GREEN_KY",1,E,ar 6.10a / lv 6.30a,ar 10.50p / lv 11.10p,ar 5.40p / lv 6.04p,ar 9.45a / lv 9.53a
+235.7,"Rich Pond, Ky.|LN_RICH_POND_KY",0,E,f6.45a,f10.32p,f6.19p,f9.30a
+239.7,"Woodburn, Ky.|LN_WOODBURN_KY",0,E,f6.51a,f10.27p,6.23p,9.25a
+243.7,"Salmon, Ky.|LN_SALMON_KY",0,E,,,f6.29p,f9.16a
+247.7,"Franklin, Ky.|LN_FRANKLIN_KY",1,E,7.08a,10.17p,6.41p,9.10a
+254.7,"Mitchellville, Tenn.|LN_MITCHELLVILLE_TN",0,E,f7.18a,f10.05p,f6.51p,f9.00a
+258.7,"Portland, Tenn.|LN_PORTLAND_TN",0,E,7.28a,9.59p,7.03p,8.54a
+260.7,"Fountain Head, Tenn.|LN_FOUNTAIN_HEAD_TN",0,E,,,,f8.48a
+266.7,"South Tunnel, Tenn.|LN_SOUTH_TUNNEL_TN",0,E,f7.41a,f9.46p,f7.17p,f8.41a
+272.7,"Gallatin, Tenn.|LN_GALLATIN_TN",1,E,8.02a,9.35p,7.30p,8.21a
+284.7,"Hendersonville, Tenn.|LN_HENDERSONVILLE_TN",0,E,,,f8.02p,f8.06a
+290.7,"Amqui, Tenn.|LN_AMQUI_TN",0,E,f8.37a,f9.02p,f8.11p,f7.58a
+300.7,"Nashville, Tenn.|LN_NASHVILLE_TN",1,E,ar 9.05a / lv 9.35a,ar 8.20p / lv 8.45p,ar 8.40p / lv 11.25p,ar 7.10a / lv 7.40a
+318.7,"Franklin, Tenn.|LN_FRANKLIN_TN",1,E,10.13a,7.40p,12.00a,6.29a
+328.7,"Thompsons, Tenn.|LN_THOMPSONS_TN",0,E,f10.30a,f7.20p,f12.16a,f6.10a
+331.7,"Spring Hill, Tenn.|LN_SPRING_HILL_TN",0,E,f10.37a,f7.13p,f12.22a,f6.03a
+336.7,"Carter's Creek, Tenn.|LN_CARTERS_CREEK_TN",0,E,f10.45a,f7.04p,,
+346.7,"Columbia, Tenn.|LN_COLUMBIA_TN",1,E,11.15a,6.43p,12.58a,5.40a
+355.7,"Pleasant Grove, Tenn.|LN_PLEASANT_GROVE_TN",0,E,f11.29a,f6.19p,f1.12a,f5.06a
+363.7,"Lynnville, Tenn.|LN_LYNNVILLE_TN",1,E,f11.43a,6.03p,1.26a,f4.48a
+367.7,"Bufords, Tenn.|LN_BUFORDS_TN",0,E,f11.49a,f5.57p,,
+371.7,"Riversburg, Tenn.|LN_RIVERSBURG_TN",0,E,,,f1.37a,f4.36a
+374.7,"Wales, Tenn.|LN_WALES_TN",0,E,f12.02p,f5.44p,f1.45a,f4.27a
+379.7,"Pulaski, Tenn.|LN_PULASKI_TN",1,E,12.15p,5.31p,1.53a,4.17a
+386.7,"Aspen Hill, Tenn.|LN_ASPEN_HILL_TN",0,E,f12.25p,f5.23p,,
+391.7,"Prospect, Tenn.|LN_PROSPECT_TN",0,E,f12.35p,5.13p,f2.12a,f3.59a
+393.7,"Veto, Ala.|LN_VETO_AL",0,E,f12.41p,f5.08p,f2.17a,f3.54a
+399.7,"Elkmont, Ala.|LN_ELKMONT_AL",0,E,f12.50p,5.00p,2.26a,f3.46a
+407.7,"Athens, Ala.|LN_ATHENS_AL",1,E,1.14p,4.43p,2.50a,3.30a
+412.7,"Tanner, Ala.|LN_TANNER_AL",0,E,f1.21p,f4.30p,,
+420.7,"Decatur, Ala.|SOU_DECATUR_AL",1,E,1.50p,4.15p,ar 3.10a / lv 3.45a,3.00a
+433.7,"Hartselle, Ala.|LN_HARTSELLE_AL",1,E,2.19p,3.33p,4.22a,2.07a
+439.7,"Falkville, Ala.|LN_FALKVILLE_AL",0,E,2.27p,3.21p,f4.29a,f1.56a
+443.7,"Wilhites, Ala.|LN_WILHITES_AL",0,E,f2.35p,f3.11p,,
+453.7,"Cullman, Ala.|LN_CULLMAN_AL",1,E,3.04p,2.53p,5.10a,1.35a
+462.7,"Hanceville, Ala.|LN_HANCEVILLE_AL",0,E,3.15p,2.26p,5.22a,f1.09a
+466.7,"Garden City, Ala.|LN_GARDEN_CITY_AL",0,E,3.27p,2.22p,5.38a,f1.05a
+473.7,"Blount Springs, Ala.|LN_BLOUNT_SPRINGS_AL",0,E,f3.40p,f2.09p,f5.48a,f12.57a
+481.7,"Trafford, Ala.|LN_TRAFFORD_AL",0,E,3.58p,1.52p,f6.05a,f12.42a
+487.7,"Monmouth, Ala.|LN_MONMOUTH_AL",0,E,f4.08p,f1.40p,f6.14a,f12.32a
+502.7,"Boyles, Ala.|LN_BOYLES_AL",0,E,f4.32p,f1.18p,,
+505.7,"Birmingham, Ala.|LN_BIRMINGHAM_AL",1,E,ar 4.45p / lv 5.05p,ar 12.50p / lv 1.10p,6.50a,12.05a
+508.7,"Magella, Ala.|LN_MAGELLA_AL",0,E,f5.12p,f12.39p,,
+512.7,"Oxmoor, Ala.|LN_OXMOOR_AL",0,E,f5.19p,f12.29p,,
+518.7,"Parkwood, Ala.|LN_PARKWOOD_AL",0,E,f5.29p,f12.19p,,
+523.7,"Helena, Ala.|LN_HELENA_AL",0,E,5.39p,12.09p,,
+532.7,"Longview, Ala.|LN_LONGVIEW_AL",0,E,f6.01p,f11.35a,,
+539.7,"Calera, Ala.|LN_CALERA_AL",1,E,6.18p,11.22a,,
+543.7,"Minooka, Ala.|LN_MINOOKA_AL",0,E,f6.25p,f11.09a,,
+550.7,"Jemison, Ala.|LN_JEMISON_AL",0,E,6.37p,11.00a,,
+558.7,"Lomax, Ala.|LN_LOMAX_AL",0,E,f6.53p,f10.46a,,
+561.7,"Clanton, Ala.|LN_CLANTON_AL",1,E,7.01p,10.41a,,
+571.7,"Verbena, Ala.|LN_VERBENA_AL",0,E,7.18p,10.13a,,
+574.7,"Mountain Creek, Ala.|LN_MOUNTAIN_CREEK_AL",0,E,f7.24p,f10.03a,,
+584.7,"Deatsville, Ala.|LN_DEATSVILLE_AL",0,E,7.54p,9.45a,,
+587.7,"Speigener, Ala.|LN_SPEIGENER_AL",0,E,f8.00p,f9.39a,,
+591.7,"Elmore, Ala.|LN_ELMORE_AL",0,E,8.10p,9.30a,,
+594.7,"Coosada, Ala.|LN_COOSADA_AL",0,E,f8.15p,f9.19a,,
+596.7,"Prattville Junction, Ala.|LN_PRATTVILLE_JUNCTION_AL",0,E,f8.18p,f9.15a,,
+603.7,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,8.35p,9.00a,,

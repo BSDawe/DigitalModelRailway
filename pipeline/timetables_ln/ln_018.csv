@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=36 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Louisville, Ky.|PRR_LOUISVILLE_10TH_AND_BROADWAY_KY",1,E,8.00a,3.40p
+3.0,"South Louisville, Ky.|LN_SOUTH_LOUISVILLE_KY",0,E,8.09a,3.19p
+13.0,"Brooks, Ky.|LN_BROOKS_KY",0,E,f8.27a,2.58p
+18.0,"Shepherdsville, Ky.|LN_SHEPHERDSVILLE_KY",1,E,8.40a,2.45p
+22.0,"Bardstown Junction, Ky.|LN_BARDSTOWN_JUNCTION_KY",0,E,9.25a,2.30p
+24.0,"Limestone Springs, Ky.|LN_LIMESTONE_SPRINGS_KY",0,E,9.35a,2.15p
+25.0,"Clermont, Ky.|LN_CLERMONT_KY",0,E,9.50a,2.10p
+29.0,"Lotus, Ky.|LN_LOTUS_KY",0,E,f10.00a,f1.57p
+32.0,"Deatsville, Ky.|LN_DEATSVILLE_KY",0,E,10.25a,1.47p
+33.0,"Samuels, Ky.|LN_SAMUELS_KY",0,E,10.34a,1.43p
+37.0,"Bourbon Springs, Ky.|LN_BOURBON_SPRINGS_KY",0,E,f10.44a,f1.33p
+37.5,"Nazareth, Ky.|LN_NAZARETH_KY",0,E,f10.47a,f1.30p
+40.0,"Bardstown, Ky.|LN_BARDSTOWN_KY",1,E,10.55a,1.15p
+45.0,"Woodlawn, Ky.|LN_WOODLAWN_KY",0,E,f11.15a,f12.57p
+49.0,"Croakes, Ky.|LN_CROAKES_KY",0,E,f11.25a,f12.43p
+51.0,"Booker, Ky.|LN_BOOKER_KY",0,E,f11.31a,f12.36p
+54.0,"Valley Hill, Ky.|LN_VALLEY_HILL_KY",0,E,f11.41a,f12.28p
+59.0,"Springfield, Ky.|LN_SPRINGFIELD_KY",1,E,11.55a,12.15p

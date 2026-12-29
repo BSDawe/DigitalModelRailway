@@ -1,0 +1,76 @@
+# The Louisville & Nashville, Official Guide, May 1948, pages 554 and 555 (see tables1.txt). Tables 61 - 67, 71, 73 and 75: freight service only. McRoberts (Table 57): freight service only.
+# Table 57, February 1, 1948. Nos. 31 and 34 are Table 28's trains by Lexington.
+= T57 Lexington - Hazard - Fleming
+!C
+0 Lexington;9 Fenwick;11 Avon;20 Winchester;46 Irvine;47 Ravenna;53 Texola;57 Old Landing;62 Evelyn;74 Heidelberg;80 Beattyville;83 Maloney;84 St. Helens;88 Tallega;90 Athol;93 Oakdale;102 Jackson;106 Kragon;108 Haddix;113 Copland;117 Whick;123 Altro;127 Chavies;131 Krypton;137 Yerkes;141 Typo;147 Hazard;148 Lothair;153 Jeff;155 Viper;160 Coolidge;165 Cornettsville;167 Ulvah;172 Blackey;180 Hot Spot;188 Whitesburg;193 Mayking;197 Millstone;198 Kona;199 Seco;201 Neon;202 Fleming
+> t57e
+1-h D p: @Lexington 11.50 - f12.20 12.39/12.57 1.46 2.00 f2.14 f2.23 f2.30 2.51 3.07 - f3.16 f3.23 f3.27 f3.32 4.15 f4.29 f4.35 f4.45 f4.52 f5.07 5.17 f5.26 f5.41 5.56 6.45 7.00 7.21 f7.31 f7.40 f7.52 f7.58 8.12 f8.34 9.05 - - f9.40 - f9.48 10.10
+3-h D a: @Lexington 11.40 f12.04 f12.07 12.25/12.50 1.42 2.00 f2.15 f2.26 f2.33 2.56 3.15 f3.23 f3.26 f3.35 f3.40 f3.46 4.18 f4.33 f4.39 f4.48 f4.57 f5.16 5.26 f5.37 f5.52 f6.06 6.55 7.03 f7.26 f7.36 f7.46 f7.57 f8.03 8.17 f8.36 9.00 - - f9.32 - f9.42 10.05
+31 D p: Lexington 8.05;Avon f8.29;Winchester 8.53
+> t57w up
+2-h D p: @Lexington 9.45 - f9.10 8.37/8.43 7.49 7.45 f7.28 f7.19 f7.12 6.47 6.31 - f6.21 f6.13 f6.08 f6.02 5.30 f5.23 f5.17 f5.07 f4.57 f4.41 4.34 f4.24 f4.11 3.59 3.35 3.21 3.07 f3.01 f2.52 f2.43 f2.37 2.25 f2.08 1.46 - - f1.23 - f1.15 1.10
+4-h D a: @Lexington 12.45 f12.13 f12.07 11.22/11.40 10.30 10.25 f10.08 f10.00 f9.54 9.30 9.13 f9.06 f9.02 f8.54 f8.49 f8.42 8.10 f8.03 f7.58 f7.48 f7.40 f7.27 7.17 f7.08 f6.53 6.38 6.15 6.03 5.49 f5.44 f5.35 f5.26 f5.21 5.11 f4.54 4.35 - - f4.15 - f4.08 4.05
+34 D a: @Lexington 7.08;@Avon f6.42 6.25
+# Table 58, February 1, 1948: columns 65-61 and 60-64 repeat Nos. 61 and 60 east of Pensacola. Chattahoochee is printed in Eastern time.
+= T58 Flomaton - Pensacola - Chattahoochee
+!C
+0 Flomaton;2 Century;5 Bluff Springs;10 McDavid;17 Pine Barren;18 Barth;20 Molino;25 Quintette;27 Cottage Hill;29 North Pensacola;31 Gonzalez;44 Pensacola;57 Pace Junction;64 Milton;74 Harold;82 Holts;90 Milligan;94 Crestview;103 Deer Land;110 Mossy Head;123 De Funiak Springs;128 Argyle;135 Ponce de Leon;141 Westville;144 Caryville;152 Bonifay;161 Chipley;170 Cottondale;179 Marianna;190 Cypress;193 Grand Ridge;199 Sneads;205 Chattahoochee!E
+> t58e
+65 D p: @Flomaton 4.05 a4.13 a4.18 a4.24 a4.31 - a4.35 a4.41 - a4.45 - 5.10
+61 D p: @Flomaton 1.45 1.52 f1.57 f2.04 f2.15 - 2.25 f2.32 - 2.40 - 3.05/6.00 f6.29 6.45 f7.02 7.18 7.29 7.44 f7.56 f8.05 8.28 8.38 8.48 8.58 9.05 9.20 9.38 10.03 10.17 10.43 10.53 11.05 12.30
+63 D a: @Flomaton 4.50 f4.58 f5.04 f5.11 - - f5.27 - - f5.41 - 6.10/6.50 - 7.27 - - - 8.17 - - 9.00 - f9.16 - f9.30 9.46 10.03 10.28 10.42 - - f11.17 12.30
+> t58w up
+64 D a: @Flomaton 12.25 12.13 f12.04 f11.54 f11.45 - 11.36 f11.30 - 11.23 - 11.00
+60 D a: @Flomaton 2.40 z2.32 - - - - c2.10 - - c1.56 - 10.20/1.30 f9.53 9.35 f9.22 9.11 8.58 8.50 f8.30 f8.17 7.55 f7.49 7.36 7.25 7.17 7.03 6.38 6.18 6.03 5.38 5.30 5.21 6.10
+62 D p: @Flomaton 10.50 f10.34 - f10.19 - - f10.01 - - c9.50 - 8.35/9.25 - 7.43 - - - 7.00 - - 6.10 - z5.54 - f5.42 5.30 5.05 4.45 4.32 f4.13 - f4.01 4.50
+= T59 Bay Minette - Foley
+!C
+0 Bay Minette;10 Stapleton;19 Loxley;24 Robertsdale;29 Summerdale;35 Foley
+> t59s
+M41-f S p: @Bay Minette 2.30 f3.00 3.40 4.10 4.30 4.50
+> t59n up
+M40-f S a: @Bay Minette 12.25 f11.20 11.00 10.40 10.20 10.00
+= T60 Murphy - Blue Ridge
+!E
+0 Murphy;8 Ranger (N.C.);11 Culberson;14 Sweet Gum;21 Mineral Bluff;25 Blue Ridge
+> t60s
+M109 S a: @Murphy 10.20 f10.40 10.50 f10.57 11.15 11.35
+> t60n up
+M110 S p: @Murphy 3.10 f2.32 2.25 f2.17 1.55 1.40
+= T68 Columbia - Florence
+!C
+0 Columbia;7 Ashwood;11 Mt. Pleasant;16 Sandy Hook;17 Rockdale;23 Summertown;27 Brace;31 Ethridge;37 Lawrenceburg;40 Dunn;43 Leoma;45 Springer's;48 Busby;51 Loretto (Tenn.);55 St. Joseph;61 Iron City;65 Pruitton;68 Big Cut;73 Jacksonburg;79 Florence
+> t68s
+11-c D a: @Columbia 10.35 10.52 11.05 - 11.16 11.34 - 11.49 12.01 f12.18 12.23 f12.28 - 12.39 12.49 12.59 f1.08 f1.15 f1.26 1.45
+> t68n up
+12-c D p: @Columbia 5.15 4.55 4.46 - 4.30 4.20 - 4.04 3.54 f3.44 3.39 f3.34 - 3.24 3.13 2.57 f2.45 f2.39 f2.29 2.10
+= T69 Selma - Flomaton
+!C
+0 Selma;9 Sardis;11 Berlin;18 Pleasant Hill;24 Minters;29 Snow Hill;34 Allenton;38 Pine Apple;44 McWilliams;49 Nadawah;53 Corduroy;57 Beatrice;64 Tunnel Springs;68 Peterman;72 Monroeton;76 Drewry;82 Repton;89 Deer Range;96 Wallace;112 Flomaton
+> t69s
+61 D a: @Selma 8.10 8.35 f8.40 f8.52 9.03 9.13 9.23 9.30 9.43 10.00 10.10 10.20 10.32 10.44 11.00 11.10 11.23 11.35 11.47 12.20
+> t69n up
+60 D p: @Selma 7.25 6.58 f6.53 f6.42 6.31 6.20 6.10 6.04 5.51 5.41 5.30 5.22 5.09 5.00 4.49 4.34 4.24 4.12 3.59 3.25
+= T70 Camden - Nadawah
+!C
+0 Camden;5 Estelle;9 Neenah;17 Nadawah
+> t70e
+M161 S a: @Camden 11.20 f11.43 f11.54 12.25
+> t70w up
+M160 S a: @Camden 10.45 f10.30 f10.20 10.00
+# Table 72: columns 23-47 and 46-22; Nos. 23 and 22 are in Table 29.
+= T72 Lebanon - Greensburg
+!C
+0 Lebanon (Ky.);6 Calvary;10 Phillipsburg;13 Spurlington;20 Campbellsville;24 Wrights;26 Whitewood;28 Bluff Boom;31 Greensburg
+> t72s
+M47-g S a: @Lebanon (Ky.) 11.10 f11.25 f11.35 f11.45 12.00 - f12.39 f12.46 1.00
+> t72n up
+M46-g S p: @Lebanon (Ky.) 3.08 f2.45 f2.25 f2.15 1.50 - f1.35 f1.28 1.20
+= T74 Athens - Tellico Plains
+!E
+0 Athens (Tenn.);8 Englewood;10 Nonaburg;16 Mt. Vernon (Tenn.);23 Tellico Plains
+> t74e
+M303 S a: @Athens (Tenn.) 8.10 8.40 f9.00 f9.20 9.40
+> t74w up
+M302 S a: @Athens (Tenn.) 7.50 7.25
+M304 S a: @Englewood 10.50 f10.38 f10.18 10.00

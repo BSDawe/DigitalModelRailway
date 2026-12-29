@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="Mon,Thu" kind=mixed
+#train col=c1 num=42 dir=up days="Mon,Thu" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Gallatin, Tenn.|LN_GALLATIN_TN",1,E,8.30a,2.40p
+4.0,"Trousdale, Tenn.|LN_TROUSDALE_TN",0,E,f8.42a,f2.27p
+9.0,"Rogana, Tenn.|LN_ROGANA_TN",0,E,f8.58a,ar 12.18p / lv 2.10p
+12.0,"Bethpage, Tenn.|LN_BETHPAGE_TN",0,E,f9.07a,f12.08p
+15.0,"Bransford, Tenn.|LN_BRANSFORD_TN",0,E,f9.17a,f11.58a
+19.0,"Westmoreland, Tenn.|LN_WESTMORELAND_TN",0,E,9.37a,11.43a
+26.0,"Adolphus, Ky.|LN_ADOLPHUS_KY",0,E,f9.58a,f11.21a
+29.0,"Petroleum, Ky.|LN_PETROLEUM_KY",0,E,f10.09a,f11.10a
+35.0,"Scottsville, Ky.|LN_SCOTTSVILLE_KY",1,E,10.30a,10.50a

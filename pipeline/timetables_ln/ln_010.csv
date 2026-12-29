@@ -1,0 +1,45 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=3 dir=down days="daily" kind=passenger
+#train col=c2 num=2 dir=up days="daily" kind=passenger
+#train col=c3 num=4 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Lexington, Ky.|CO_LEXINGTON_KY",1,E,12.50a,12.40p,10.45p,1.45p
+9.0,"Fenwick, Ky.|LN_FENWICK_KY",0,E,,f1.04p,,f1.13p
+11.0,"Avon, Ky.|LN_AVON_KY",0,E,f1.20a,f1.07p,f10.10p,f1.07p
+20.0,"Winchester, Ky.|CO_WINCHESTER_KY",1,E,ar 1.39a / lv 1.57a,ar 1.25p / lv 1.50p,ar 9.37p / lv 9.43p,ar 12.22p / lv 12.40p
+46.0,"Irvine, Ky.|LN_IRVINE_KY",1,E,2.46a,2.42p,8.49p,11.30a
+47.0,"Ravenna, Ky.|LN_RAVENNA_KY",0,E,3.00a,3.00p,8.45p,11.25a
+53.0,"Texola, Ky.|LN_TEXOLA_KY",0,E,f3.14a,f3.15p,f8.28p,f11.08a
+57.0,"Old Landing, Ky.|LN_OLD_LANDING_KY",0,E,f3.23a,f3.26p,f8.19p,f11.00a
+62.0,"Evelyn, Ky.|LN_EVELYN_KY",0,E,f3.30a,f3.33p,f8.12p,f10.54a
+74.0,"Heidelberg, Ky.|LN_HEIDELBERG_KY",0,E,3.51a,3.56p,7.47p,10.30a
+80.0,"Beattyville, Ky.|LN_BEATTYVILLE_KY",1,E,4.07a,4.15p,7.31p,10.13a
+83.0,"Maloney, Ky.|LN_MALONEY_KY",0,E,,f4.23p,,f10.06a
+84.0,"St. Helens, Ky.|LN_ST_HELENS_KY",0,E,f4.16a,f4.26p,f7.21p,f10.02a
+88.0,"Tallega, Ky.|LN_TALLEGA_KY",0,E,f4.23a,f4.35p,f7.13p,f9.54a
+90.0,"Athol, Ky.|LN_ATHOL_KY",0,E,f4.27a,f4.40p,f7.08p,f9.49a
+93.0,"Oakdale, Ky.|LN_OAKDALE_KY",0,E,f4.32a,f4.46p,f7.02p,f9.42a
+102.0,"Jackson, Ky.|LN_JACKSON_KY",1,E,5.15a,5.18p,6.30p,9.10a
+106.0,"Kragon, Ky.|LN_KRAGON_KY",0,E,f5.29a,f5.33p,f6.23p,f9.03a
+108.0,"Haddix, Ky.|LN_HADDIX_KY",0,E,f5.35a,f5.39p,f6.17p,f8.58a
+113.0,"Copland, Ky.|LN_COPLAND_KY",0,E,f5.45a,f5.48p,f6.07p,f8.48a
+117.0,"Whick, Ky.|LN_WHICK_KY",0,E,f5.52a,f5.57p,f5.57p,f8.40a
+123.0,"Altro, Ky.|LN_ALTRO_KY",0,E,f6.07a,f6.16p,f5.41p,f8.27a
+127.0,"Chavies, Ky.|LN_CHAVIES_KY",0,E,6.17a,6.26p,5.34p,8.17a
+131.0,"Krypton, Ky.|LN_KRYPTON_KY",0,E,f6.26a,f6.37p,f5.24p,f8.08a
+137.0,"Yerkes, Ky.|LN_YERKES_KY",0,E,f6.41a,f6.52p,f5.11p,f7.53a
+141.0,"Typo, Ky.|LN_TYPO_KY",0,E,6.56a,f7.06p,4.59p,7.38a
+147.0,"Hazard, Ky.|LN_HAZARD_KY",1,E,7.45a,7.55p,4.35p,7.15a
+148.0,"Lothair, Ky.|LN_LOTHAIR_KY",0,E,8.00a,8.03p,4.21p,7.03a
+153.0,"Jeff, Ky.|LN_JEFF_KY",0,E,8.21a,f8.26p,4.07p,6.49a
+155.0,"Viper, Ky.|LN_VIPER_KY",0,E,f8.31a,f8.36p,f4.01p,f6.44a
+160.0,"Coolidge, Ky.|LN_COOLIDGE_KY",0,E,f8.40a,f8.46p,f3.52p,f6.35a
+165.0,"Cornettsville, Ky.|LN_CORNETTSVILLE_KY",0,E,f8.52a,f8.57p,f3.43p,f6.26a
+167.0,"Ulvah, Ky.|LN_ULVAH_KY",0,E,f8.58a,f9.03p,f3.37p,f6.21a
+172.0,"Blackey, Ky.|LN_BLACKEY_KY",0,E,9.12a,9.17p,3.25p,6.11a
+180.0,"Hot Spot, Ky.|LN_HOT_SPOT_KY",0,E,f9.34a,f9.36p,f3.08p,f5.54a
+188.0,"Whitesburg, Ky.|LN_WHITESBURG_KY",1,E,10.05a,10.00p,2.46p,5.35a
+198.0,"Kona, Ky.|LN_KONA_KY",0,E,f10.40a,f10.32p,f2.23p,f5.15a
+201.0,"Neon, Ky.|LN_NEON_KY",0,E,f10.48a,f10.42p,f2.15p,f5.08a
+202.0,"Fleming, Ky.|LN_FLEMING_KY",1,E,11.10a,11.05p,2.10p,5.05a

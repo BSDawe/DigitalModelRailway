@@ -1014,6 +1014,10 @@
         "traces/shortlines/hbr.geojson",
         "timetables_shortlines/snd_t001.csv",
         "traces/shortlines/snd.geojson",
+        "timetables_shortlines/fcin_t001.csv",
+        "traces/shortlines/fcin.geojson",
+        "timetables_shortlines/onw_t001.csv",
+        "traces/shortlines/onw.geojson",
         "timetables_shortlines/talb_t001.csv",
         "traces/shortlines/talb.geojson",
         "timetables_shortlines/wod_t001.csv",
@@ -2235,6 +2239,33 @@
       ],
       "input_globs": [
         "timetables_cbq/cbq_*.csv"
+      ]
+    },
+    {
+      "name": "ln_build",
+      "script": "ln_build.py",
+      "needs": [
+        "co_build",
+        "sou_build",
+        "prr_build",
+        "nyc_build",
+        "ic_build",
+        "ssw_build",
+        "bo_build",
+        "cbq_build",
+        "drg_build"
+      ],
+      "inputs": [
+        "timetables_ln/specs.json",
+        "traces/ln/ln.geojson",
+        "traces/ln/ln_links.geojson",
+        "ln_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_ln/ln_*.csv"
       ]
     },
     {

@@ -1,0 +1,385 @@
+# written by tools/ln_gen/gen.py
+
+@table t28s T28 Cincinnati - Corbin
+@cols 17 31 29 33
+@days daily daily daily daily
+@start 7.00p 5.05p 8.15a 7.00a
+@name 17 The Flamingo
+@name 33 The Southland
+@section A C
+0.0 | Cincinnati | 7.00 5.05 8.15 7.00
+3.0 | Covington | 7.09 5.14 8.25 7.09
+5.0 | Latonia | f7.17 5.20 8.34 -
+9.0 | Spring Lake | - - f8.46 -
+23.0 | Morning View | - - f9.07 -
+30.0 | Butler | - 5.54 9.21 -
+41.0 | Falmouth | - 6.08 9.36 -
+53.0 | Boyd | - - f9.59 -
+67.0 | Cynthiana | - 6.42 10.20 -
+74.0 | Shawhan | - - f10.37 -
+81.0 | Paris (Ky.) | 8.59 7.10 10.55 8.45
+98.0 | Winchester | 9.32 . 11.30 9.06
+120.0 | Richmond | 10.08 . 12.18 9.38
+133.0 | Berea | 10.32 . 12.42 z9.54
+144.0 | Wildie | - . f1.06 -
+153.0 | Sinks | - . f1.27 -
+156.0 | Livingston | - . - -
+168.0 | East Bernstadt | - . - -
+170.0 | Pittsburg | - . - -
+174.0 | London | y11.33 . 2.09 -
+178.0 | Fariston | - . - -
+188.0 | Corbin | 11.59 . 2.45 11.10
+
+@table t28n T28 Cincinnati - Corbin
+@cols 32 18 34 30
+@days daily daily daily daily
+@start 4.10p 1.54a 8.27a 9.10a
+@name 32 The Southland
+@name 18 The Flamingo
+@section A C
+0.0 | Corbin | 4.10 1.54 . 9.10
+10.0 | Fariston | - - . f9.29
+14.0 | London | - c2.15 . 9.45
+18.0 | Pittsburg | - - . -
+20.0 | East Bernstadt | - - . 10.00
+32.0 | Livingston | - - . 10.25
+35.0 | Sinks | - - . f10.30
+44.0 | Wildie | - - . f10.50
+55.0 | Berea | z5.29 3.17 . 11.13
+68.0 | Richmond | 5.49 3.43 . 11.43
+90.0 | Winchester | 6.23 4.29 . 12.38
+107.0 | Paris (Ky.) | 6.46 4.57 8.27 1.15
+114.0 | Shawhan | - - - f1.27
+121.0 | Cynthiana | 7.04 - 8.45 1.37
+135.0 | Boyd | - - - f2.05
+147.0 | Falmouth | - - 9.27 2.26
+158.0 | Butler | - - 9.44 2.46
+165.0 | Morning View | - - - f2.58
+179.0 | Spring Lake | - - - f3.22
+183.0 | Latonia | - f6.38 10.25 3.32
+185.0 | Covington | 8.32 6.45 10.34 3.39
+188.0 | Cincinnati | 8.45 7.00 10.50 3.55
+
+@table t28zs T28z Winchester - Corbin
+@cols 31
+@days daily
+@start 8.53p
+@section A C
+0.0 | Winchester | 8.53
+22.0 | Richmond | 9.33
+35.0 | Berea | 9.51
+46.0 | Wildie | -
+55.0 | Sinks | -
+58.0 | Livingston | f10.30
+70.0 | East Bernstadt | f10.54
+72.0 | Pittsburg | -
+76.0 | London | 11.04
+80.0 | Fariston | f11.12
+90.0 | Corbin | 11.35
+
+@table t28zn T28z Winchester - Corbin
+@cols 34
+@days daily
+@start 3.55a
+@section A C
+0.0 | Corbin | 3.55
+10.0 | Fariston | f4.09
+14.0 | London | 4.20
+18.0 | Pittsburg | -
+20.0 | East Bernstadt | f4.30
+32.0 | Livingston | f4.52
+35.0 | Sinks | -
+44.0 | Wildie | -
+55.0 | Berea | 5.27
+68.0 | Richmond | 5.49
+90.0 | Winchester | 6.25
+
+@table t28xs T28x Paris - Lexington
+@cols 31
+@days daily
+@start 7.10p
+@section A C
+0.0 | Paris (Ky.) | 7.10
+19.0 | Lexington | 7.50
+
+@table t28xn T28x Paris - Lexington
+@cols 34
+@days daily
+@start 7.45a
+@section A C
+0.0 | Lexington | 7.45
+19.0 | Paris (Ky.) | 8.27
+
+@table t28ss T28s Corbin - Knoxville - Atlanta
+@cols 17 33 M7 M305
+@days daily daily exSun exSun
+@start 1.15a 12.20p 7.00a 12.01p
+@name 17 The Flamingo
+@name 33 The Southland
+@section A E
+0.0 | Corbin | 1.15 12.20 . .
+3.0 | Woodbine | - - . .
+7.0 | Faber | - - . .
+10.0 | Rockhold | - - . .
+14.0 | Wofford | - - . .
+18.0 | Williamsburg | 1.40 z12.43 . .
+19.0 | Savoy | - - . .
+22.0 | Pleasant View | - - . .
+26.0 | Saxton | - - . .
+29.0 | Lot | - - . .
+31.0 | High Cliff | - - . .
+34.0 | Holton | - - . .
+35.0 | Morley | - - . .
+39.0 | Chaska | - - . .
+46.0 | Duff | - - . .
+52.0 | LaFollette | 2.41 z1.41 . .
+57.0 | Jacksboro | - - . .
+66.0 | Lake City | - - . .
+69.0 | Medford | - - . .
+72.0 | Granite | - - . .
+78.0 | Dossett | - - . .
+79.0 | Oak Ridge | - - . .
+83.0 | Edgemoor | - y2.21 . .
+91.0 | Byington | - - . .
+96.0 | Amherst | - - . .
+105.0 | Knoxville ar | 4.00 3.00 . .
+105.0 | Knoxville lv | 4.20 3.10 . .
+117.0 | Mentor | - - . .
+119.0 | Armona | - - . .
+122.0 | Alnwick | - - . .
+126.0 | Binfield | - - . .
+133.0 | Jena | - - . .
+137.0 | McGhee | - - . .
+148.0 | Madisonville (Tenn.) | - - . .
+157.0 | Englewood | - - . 12.01
+165.0 | Etowah | 5.40 4.25 7.00 12.25
+179.0 | Benton | - - f7.21 .
+184.0 | Ocoee | - - f7.29 .
+202.0 | Crandall | - - f7.57 .
+205.0 | Eton | - - f8.02 .
+209.0 | Chatsworth | 6.25 - f8.08 .
+215.0 | Ramhurst | - - f8.16 .
+224.0 | Oakman | - - f8.30 .
+229.0 | Ranger | - - f8.38 .
+233.0 | Fairmount | - - f8.46 .
+241.0 | Rydal | - - f9.00 .
+254.0 | Cartersville | t7.11 a6.11 9.35 .
+281.0 | Marietta | x7.48 x6.49 . .
+302.0 | Atlanta | 8.30 7.30 . .
+
+@table t28sn T28s Corbin - Knoxville - Atlanta
+@cols 32 18 M8 M302
+@days daily daily exSun exSun
+@start 9.45a 6.50p 11.30a 7.00a
+@name 32 The Southland
+@name 18 The Flamingo
+@section A E
+0.0 | Atlanta | 9.45 6.50 . .
+21.0 | Marietta | x10.20 x7.24 . .
+48.0 | Cartersville | b10.58 t8.05 11.30 .
+61.0 | Rydal | - - f12.14 .
+69.0 | Fairmount | - - f12.25 .
+73.0 | Ranger | - - f12.31 .
+78.0 | Oakman | - - f12.37 .
+87.0 | Ramhurst | - - f12.54 .
+93.0 | Chatsworth | - v9.08 f1.03 .
+97.0 | Eton | - - f1.08 .
+100.0 | Crandall | - - f1.13 .
+118.0 | Ocoee | - - f1.38 .
+123.0 | Benton | - - f1.45 .
+137.0 | Etowah | 12.45 10.15 2.10 7.00
+145.0 | Englewood | - - . 7.25
+154.0 | Madisonville (Tenn.) | - - . .
+165.0 | McGhee | - - . .
+169.0 | Jena | - - . .
+176.0 | Binfield | - - . .
+180.0 | Alnwick | - - . .
+183.0 | Armona | - - . .
+185.0 | Mentor | - - . .
+197.0 | Knoxville ar | 1.55 11.25 . .
+197.0 | Knoxville lv | 2.05 11.45 . .
+206.0 | Amherst | - - . .
+211.0 | Byington | - - . .
+219.0 | Edgemoor | n2.43 - . .
+223.0 | Oak Ridge | - - . .
+224.0 | Dossett | - - . .
+230.0 | Granite | - - . .
+233.0 | Medford | - - . .
+236.0 | Lake City | - - . .
+245.0 | Jacksboro | - - . .
+250.0 | LaFollette | v3.24 1.03 . .
+256.0 | Duff | - - . .
+263.0 | Chaska | - - . .
+267.0 | Morley | - - . .
+268.0 | Holton | - - . .
+271.0 | High Cliff | - - . .
+273.0 | Lot | - - . .
+276.0 | Saxton | - - . .
+280.0 | Pleasant View | - - . .
+283.0 | Savoy | - - . .
+284.0 | Williamsburg | 4.24 2.08 . .
+288.0 | Wofford | - - . .
+292.0 | Rockhold | - - . .
+295.0 | Faber | - - . .
+299.0 | Woodbine | - - . .
+302.0 | Corbin | 5.00 2.39 . .
+
+@table t28js T28j Corbin - Jellico
+@cols 29
+@days daily
+@start 4.25p
+@section A E
+0.0 | Corbin | 4.25
+3.0 | Woodbine | 4.32
+7.0 | Faber | f4.40
+10.0 | Rockhold | 4.45
+14.0 | Wofford | f4.50
+18.0 | Williamsburg | 4.59
+19.0 | Savoy | 5.03
+22.0 | Pleasant View | f5.08
+26.0 | Saxton | f5.17
+29.0 | Lot | 5.23
+32.0 | Jellico | 5.31
+
+@table t28jn T28j Corbin - Jellico
+@cols 30
+@days daily
+@start 8.30a
+@section A E
+0.0 | Jellico | 8.30
+3.0 | Lot | 8.40
+6.0 | Saxton | 8.46
+10.0 | Pleasant View | f8.56
+13.0 | Savoy | 9.05
+14.0 | Williamsburg | 9.16
+18.0 | Wofford | f9.24
+22.0 | Rockhold | 9.31
+25.0 | Faber | f9.38
+29.0 | Woodbine | 9.44
+32.0 | Corbin | 10.00
+
+@table t28ks T28k Jellico - Knoxville
+@cols 29
+@days daily
+@start 5.35p
+@section A E
+0.0 | Jellico | 5.35
+5.0 | High Cliff | f5.53
+8.0 | Holton | f6.00
+9.0 | Morley | 6.04
+13.0 | Chaska | 6.13
+20.0 | Duff | f6.32
+26.0 | LaFollette | 6.45
+31.0 | Jacksboro | 6.53
+40.0 | Lake City | 7.08
+43.0 | Medford | f7.12
+46.0 | Granite | f7.17
+52.0 | Dossett | 7.27
+53.0 | Oak Ridge | 7.31
+57.0 | Edgemoor | f7.36
+65.0 | Byington | f7.49
+70.0 | Amherst | f7.57
+79.0 | Knoxville | 8.30
+
+@table t28kn T28k Jellico - Knoxville
+@cols 30
+@days daily
+@start 5.30a
+@section A E
+0.0 | Knoxville | 5.30
+9.0 | Amherst | f5.55
+14.0 | Byington | f6.05
+22.0 | Edgemoor | f6.17
+26.0 | Oak Ridge | 6.23
+27.0 | Dossett | 6.28
+33.0 | Granite | f6.36
+36.0 | Medford | f6.40
+39.0 | Lake City | 6.50
+48.0 | Jacksboro | 7.07
+53.0 | LaFollette | 7.20
+59.0 | Duff | f7.34
+66.0 | Chaska | 7.55
+70.0 | Morley | 8.03
+71.0 | Holton | f8.07
+74.0 | High Cliff | f8.14
+79.0 | Jellico | 8.25
+
+@table t21s T21 Hartford - Earlington
+@cols M31
+@days exSun
+@start 11.20a
+@section A C
+0.0 | Hartford | 11.20
+6.0 | Centertown | f11.35
+11.0 | Kronos | f11.55
+15.0 | Moorman | 12.15
+19.0 | Bremen | f12.30
+21.0 | Lynn City | f12.45
+23.0 | Millport | f1.15
+30.0 | Anton | f1.35
+36.0 | Madisonville | 2.10
+40.0 | Earlington | 2.20
+
+@table t21n T21 Hartford - Earlington
+@cols M32
+@days exSun
+@start 8.00a
+@section A C
+0.0 | Earlington | 8.00
+4.0 | Madisonville | 8.15
+10.0 | Anton | f8.40
+17.0 | Millport | f9.00
+19.0 | Lynn City | f9.30
+21.0 | Bremen | f9.45
+25.0 | Moorman | 10.00
+29.0 | Kronos | f10.20
+34.0 | Centertown | f10.40
+40.0 | Hartford | 10.55
+
+@table t22w T22 Earlington - Clay
+@cols M40
+@days exSun
+@start 1.35p
+@section A C
+0.0 | Earlington | 1.35
+4.0 | Madisonville | 1.40
+11.0 | Manitou | -
+14.0 | Nebo | 2.05
+21.0 | Providence | 2.35
+25.0 | Upland | f3.00
+29.0 | Clay | 3.20
+
+@table t22e T22 Earlington - Clay
+@cols M41-c
+@days exSun
+@start 3.30p
+@section A C
+0.0 | Clay | 3.30
+4.0 | Upland | f3.55
+8.0 | Providence | 4.45
+15.0 | Nebo | f5.15
+18.0 | Manitou | -
+25.0 | Madisonville | 5.50
+29.0 | Earlington | 6.10
+
+@table t23s T23 Elkton - Guthrie
+@cols M23
+@days Tue,Thu,Sat
+@start 7.50a
+@section A C
+0.0 | Elkton | 7.50
+2.0 | Bradshaw | f7.55
+5.0 | Hermon | f8.02
+8.0 | Anderson | f8.10
+12.0 | Guthrie | 8.25
+
+@table t23n T23 Elkton - Guthrie
+@cols M24
+@days Tue,Thu,Sat
+@start 7.00a
+@section A C
+0.0 | Guthrie | 7.00
+4.0 | Anderson | f7.11
+7.0 | Hermon | f7.18
+10.0 | Bradshaw | f7.25
+12.0 | Elkton | 7.35

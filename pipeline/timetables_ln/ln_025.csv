@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=47 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=46 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Lebanon, Ky.|LN_LEBANON_KY",1,E,12.10p,4.08p
+6.0,"Calvary, Ky.|LN_CALVARY_KY",0,E,f12.25p,f3.45p
+10.0,"Phillipsburg, Ky.|LN_PHILLIPSBURG_KY",0,E,f12.35p,f3.25p
+13.0,"Spurlington, Ky.|LN_SPURLINGTON_KY",0,E,f12.45p,f3.15p
+20.0,"Campbellsville, Ky.|LN_CAMPBELLSVILLE_KY",1,E,1.00p,2.50p
+26.0,"Whitewood, Ky.|LN_WHITEWOOD_KY",0,E,f1.39p,f2.35p
+28.0,"Bluff Boom, Ky.|LN_BLUFF_BOOM_KY",0,E,f1.46p,f2.28p
+31.0,"Greensburg, Ky.|LN_GREENSBURG_KY",1,E,2.00p,2.20p

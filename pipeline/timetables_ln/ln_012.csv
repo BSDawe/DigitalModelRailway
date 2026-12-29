@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/ln_lines.py (the notes are with the transcriptions, timetables_ln/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=34 dir=down days="daily" kind=passenger
+#train col=c1 num=31 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Corbin, Ky.|LN_CORBIN_KY",1,E,4.55a,12.35a
+10.0,"Fariston, Ky.|LN_FARISTON_KY",0,E,f5.09a,f12.12a
+14.0,"London, Ky.|LN_LONDON_KY",1,E,5.20a,12.04a
+20.0,"East Bernstadt, Ky.|LN_EAST_BERNSTADT_KY",0,E,f5.30a,f11.54p
+32.0,"Livingston, Ky.|LN_LIVINGSTON_KY",1,E,f5.52a,f11.30p
+55.0,"Berea, Ky.|LN_BEREA_KY",1,E,6.27a,10.51p
+68.0,"Richmond, Ky.|LN_RICHMOND_KY",1,E,6.49a,10.33p
+90.0,"Winchester, Ky.|CO_WINCHESTER_KY",1,E,7.25a,9.53p
+99.0,"Avon, Ky.|LN_AVON_KY",0,E,f7.42a,f9.29p
+110.0,"Lexington, Ky.|CO_LEXINGTON_KY",1,E,ar 8.08a / lv 8.45a,ar 8.50p / lv 9.05p
+129.0,"Paris, Ky.|LN_PARIS_KY",1,E,9.27a,8.10p
+143.0,"Cynthiana, Ky.|LN_CYNTHIANA_KY",1,E,9.45a,7.42p
+169.0,"Falmouth, Ky.|LN_FALMOUTH_KY",1,E,10.27a,7.08p
+180.0,"Butler, Ky.|LN_BUTLER_KY",0,E,10.44a,6.54p
+205.0,"Latonia, Ky.|LN_LATONIA_KY",0,E,11.25a,6.20p
+207.0,"Covington, Ky.|CO_COVINGTON_KY",1,E,11.34a,6.14p
+210.0,"Cincinnati, Ohio|NYC_CINCINNATI_UNION_TERMINAL_OHIO",1,E,11.50a,6.05p
