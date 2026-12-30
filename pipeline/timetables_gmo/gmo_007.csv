@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="daily" kind=passenger
+#train col=c1 num=32 dir=up days="daily" kind=passenger
+#train col=c2 num=25 dir=down days="daily" kind=passenger
+#train col=c3 num=26 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,1.15p,2.55p,1.15a,8.36a
+1.0,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,,,,8.26a
+119.0,"Mexico, Mo.|WAB_MEXICO_MO",1,E,3.19p,12.46p,4.18a,4.40a
+133.2,"Centralia, Mo.|GMO_CENTRALIA_MO",1,E,3.37p,,,
+174.7,"Glasgow, Mo.|GMO_GLASGOW_MO",0,E,4.22p,11.43a,,
+186.8,"Slater, Mo.|GMO_SLATER_MO",0,E,ar 4.34p / lv 4.37p,11.30a,,
+197.7,"Marshall, Mo.|GMO_MARSHALL_MO",1,E,4.50p,11.16a,,
+227.1,"Higginsville, Mo.|GMO_HIGGINSVILLE_MO",1,E,5.24p,10.42a,,
+271.6,"Independence, Mo.|GMO_INDEPENDENCE_MO",1,E,6.17p,9.48a,,
+281.3,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,6.35p,9.30a,,

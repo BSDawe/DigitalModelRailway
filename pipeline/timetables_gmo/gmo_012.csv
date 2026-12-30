@@ -1,0 +1,56 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=16 dir=down days="daily" kind=passenger name="Gulf Coast Rebel"
+#train col=c1 num=15 dir=up days="daily" kind=passenger name="Gulf Coast Rebel"
+#train col=c2 num=11 dir=up days="daily" kind=motor
+#train col=c3 num=12 dir=down days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Mobile, Ala.|SOU_MOBILE_AL",1,E,4.30p,11.15a,,
+3.0,"Prichard, Ala.|GMO_PRICHARD_AL",1,E,4.39p,11.04a,,
+32.0,"Citronelle, Ala.|GMO_CITRONELLE_AL",1,E,5.18p,10.21a,,
+47.0,"Vinegar Bend, Ala.|GMO_VINEGAR_BEND_AL",0,E,5.39p,9.58a,,
+55.0,"Fruitdale, Ala.|GMO_FRUITDALE_AL",0,E,5.50p,9.47a,,
+63.0,"State Line, Miss.|GMO_STATE_LINE_MS",0,E,6.01p,9.35a,,
+71.0,"Buckatunna, Miss.|GMO_BUCKATUNNA_MS",0,E,6.13p,9.22a,,
+82.0,"Waynesboro, Miss.|GMO_WAYNESBORO_MS",1,E,6.30p,9.05a,,
+96.0,"Shubuta, Miss.|GMO_SHUBUTA_MS",0,E,6.48p,8.40a,,
+109.0,"Quitman, Miss.|GMO_QUITMAN_MS",0,E,7.05p,8.24a,,
+117.0,"Stonewall, Miss.|GMO_STONEWALL_MS",0,E,7.17p,8.10a,,
+135.0,"Meridian, Miss.|IC_MERIDIAN_MS",1,E,ar 7.45p / lv 8.00p,ar 7.30a / lv 7.45a,5.20p,11.20a
+153.0,"Lauderdale, Miss.|GMO_LAUDERDALE_MS",0,E,,,4.46p,11.52a
+166.0,"Porterville, Miss.|GMO_PORTERVILLE_MS",0,E,,,4.22p,12.16p
+169.0,"Sucarnoochee, Miss.|GMO_SUCARNOOCHEE_MS",0,E,,,4.16p,12.23p
+172.0,"Electric Mills, Miss.|GMO_ELECTRIC_MILLS_MS",0,E,,,4.08p,12.28p
+176.0,"Scooba, Miss.|GMO_SCOOBA_MS",0,E,,,4.00p,12.36p
+188.0,"Shuqualak, Miss.|GMO_SHUQUALAK_MS",0,E,,,3.39p,12.59p
+198.0,"Macon, Miss.|GMO_MACON_MS",1,E,9.14p,6.13a,3.21p,1.17p
+206.0,"Brooksville, Miss.|GMO_BROOKSVILLE_MS",0,E,,,3.07p,1.33p
+211.0,"Crawford, Miss.|GMO_CRAWFORD_MS",0,E,,,2.57p,1.43p
+219.0,"Artesia, Miss.|GMO_ARTESIA_MS",1,E,ar 9.42p / lv 9.55p,ar 5.28a / lv 5.48a,ar 2.20p / lv 2.40p,ar 2.00p / lv 2.20p
+224.0,"Mayhew, Miss.|GMO_MAYHEW_MS",0,E,,,2.12p,2.28p
+233.0,"West Point, Miss.|GMO_WEST_POINT_MS",1,E,10.17p,5.11a,1.59p,2.45p
+241.0,"Muldon, Miss.|GMO_MULDON_MS",0,E,,,1.39p,3.01p
+246.0,"Prairie, Miss.|GMO_PRAIRIE_MS",0,E,,,1.31p,3.10p
+254.0,"Egypt, Miss.|GMO_EGYPT_MS",0,E,,,1.15p,3.25p
+262.0,"Okolona, Miss.|GMO_OKOLONA_MS",1,E,11.00p,4.31a,1.01p,3.45p
+279.0,"Tupelo, Miss.|GMO_TUPELO_MS",1,E,ar 11.22p / lv 11.32p,ar 3.50a / lv 4.05a,ar 12.05p / lv 12.25p,ar 4.20p / lv 4.30p
+293.0,"Guntown, Miss.|GMO_GUNTOWN_MS",1,E,,,11.42a,4.52p
+298.0,"Baldwyn, Miss.|GMO_BALDWYN_MS",1,E,,,11.35a,5.02p
+309.0,"Booneville, Miss.|GMO_BOONEVILLE_MS",1,E,12.08a,3.17a,11.17a,5.25p
+316.0,"Rienzi, Miss.|GMO_RIENZI_MS",0,E,,,11.00a,5.40p
+329.0,"Corinth, Miss.|SOU_CORINTH_MS",1,E,ar 12.30a / lv 12.40a,ar 2.42a / lv 2.52a,ar 10.30a / lv 10.40a,ar 6.01p / lv 6.15p
+341.0,"Ramer, Tenn.|GMO_RAMER_TN",0,E,,,10.09a,6.34p
+348.0,"Selmer, Tenn.|GMO_SELMER_TN",1,E,1.04a,2.20a,9.54a,6.46p
+353.0,"Bethel Springs, Tenn.|GMO_BETHEL_SPRINGS_TN",0,E,,,9.48a,6.53p
+369.0,"Henderson, Tenn.|GMO_HENDERSON_TN",1,E,1.27a,1.57a,9.24a,7.22p
+375.0,"Pinson, Tenn.|GMO_PINSON_TN",1,E,,,9.11a,7.30p
+386.0,"Jackson, Tenn.|GMO_JACKSON_TN",1,E,ar 1.55a / lv 2.10a,ar 1.20a / lv 1.35a,8.45a,7.55p
+404.0,"Humboldt, Tenn.|GMO_HUMBOLDT_TN",1,E,2.31a,12.58a,,
+415.0,"Trenton, Tenn.|GMO_TRENTON_TN",1,E,2.47a,12.42a,,
+447.0,"Union City, Tenn.|GMO_UNION_CITY_TN",1,E,3.23a,12.05a,,
+496.0,"North Cairo, Ill.|IC_NORTH_CAIRO_IL",1,E,ar 4.32a / lv 4.40a,ar 10.52p / lv 11.00p,,
+528.0,"Jonesboro, Ill.|GMO_JONESBORO_IL",0,E,5.20a,10.12p,,
+555.0,"Murphysboro, Ill.|GMO_MURPHYSBORO_IL",1,E,6.10a,9.25p,,
+591.0,"Sparta, Ill.|GMO_SPARTA_IL",1,E,7.00a,8.42p,,
+645.0,"East St. Louis, Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",1,E,8.35a,7.23p,,
+647.1,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,8.44a,7.14p,,
+648.1,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,9.05a,7.05p,,

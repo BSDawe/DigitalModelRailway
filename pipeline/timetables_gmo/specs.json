@@ -1,0 +1,2466 @@
+{
+"lines": [
+{
+"key": "gmo_001",
+"road": "gmo",
+"ends": [
+"St. Louis",
+"New Orleans"
+],
+"src": [
+"t10",
+"t11"
+],
+"n": 2
+},
+{
+"key": "gmo_012",
+"road": "gmo",
+"ends": [
+"Mobile",
+"St. Louis"
+],
+"src": [
+"t10",
+"t10b"
+],
+"n": 4
+},
+{
+"key": "gmo_003",
+"road": "gmo",
+"ends": [
+"Bloomington",
+"Kansas City"
+],
+"src": [
+"t02",
+"t02b"
+],
+"n": 6
+},
+{
+"key": "gmo_004",
+"road": "gmo",
+"ends": [
+"Chicago",
+"St. Louis"
+],
+"src": [
+"t01"
+],
+"n": 18
+},
+{
+"key": "gmo_005",
+"road": "gmo",
+"ends": [
+"Chicago",
+"St. Louis"
+],
+"src": [
+"t01b"
+],
+"n": 2
+},
+{
+"key": "gmo_006",
+"road": "gmo",
+"ends": [
+"Springfield",
+"Kansas City"
+],
+"src": [
+"t02b"
+],
+"n": 2
+},
+{
+"key": "gmo_007",
+"road": "gmo",
+"ends": [
+"St. Louis",
+"Kansas City"
+],
+"src": [
+"t02b",
+"t03"
+],
+"n": 4
+},
+{
+"key": "gmo_013",
+"road": "cim",
+"ends": [
+"Pekin",
+"Springfield"
+],
+"src": [
+"t60"
+],
+"n": 4
+},
+{
+"key": "gmo_009",
+"road": "gmo",
+"ends": [
+"Artesia",
+"Montgomery"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "gmo_010",
+"road": "gmo",
+"ends": [
+"Dwight",
+"Washington"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "gmo_011",
+"road": "gmo",
+"ends": [
+"Roodhouse",
+"Godfrey"
+],
+"src": [
+"t04"
+],
+"n": 2
+}
+],
+"stations": {
+"GN_CHICAGO_IL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.638972,
+41.8787
+]
+},
+"GMO_HALSTED_STREET_IL": {
+"name": "Halsted Street, Ill.",
+"p": [
+-87.653643,
+41.845028
+]
+},
+"GMO_BRIGHTON_PARK_IL": {
+"name": "Brighton Park, Ill.",
+"p": [
+-87.699129,
+41.826353
+]
+},
+"GMO_GLENN_IL": {
+"name": "Glenn, Ill.",
+"p": [
+-87.788231,
+41.802339
+]
+},
+"GMO_SUMMIT_IL": {
+"name": "Summit, Ill.",
+"p": [
+-87.814954,
+41.791279
+]
+},
+"GMO_WILLOW_SPRINGS_IL": {
+"name": "Willow Springs, Ill.",
+"p": [
+-87.881027,
+41.7309
+]
+},
+"GMO_LEMONT_IL": {
+"name": "Lemont, Ill.",
+"p": [
+-88.002212,
+41.673874
+]
+},
+"GMO_LOCKPORT_IL": {
+"name": "Lockport, Ill.",
+"p": [
+-88.057948,
+41.590104
+]
+},
+"GMO_STATE_PRISON_IL": {
+"name": "State Prison, Ill.",
+"p": [
+-88.076643,
+41.54603
+]
+},
+"ATSF_JOLIET_IL": {
+"name": "Joliet, Ill.",
+"p": [
+-88.079152,
+41.524088
+]
+},
+"GMO_ELWOOD_IL": {
+"name": "Elwood, Ill.",
+"p": [
+-88.109341,
+41.403501
+]
+},
+"GMO_WILMINGTON_IL": {
+"name": "Wilmington, Ill.",
+"p": [
+-88.149548,
+41.311396
+]
+},
+"GMO_BRAIDWOOD_IL": {
+"name": "Braidwood, Ill.",
+"p": [
+-88.211706,
+41.264289
+]
+},
+"GMO_BRACEVILLE_IL": {
+"name": "Braceville, Ill.",
+"p": [
+-88.262131,
+41.224368
+]
+},
+"GMO_GARDNER_IL": {
+"name": "Gardner, Ill.",
+"p": [
+-88.310671,
+41.185823
+]
+},
+"GMO_DWIGHT_IL": {
+"name": "Dwight, Ill.",
+"p": [
+-88.425125,
+41.094734
+]
+},
+"GMO_ODELL_IL": {
+"name": "Odell, Ill.",
+"p": [
+-88.524765,
+41.003467
+]
+},
+"GMO_CAYUGA_IL": {
+"name": "Cayuga, Ill.",
+"p": [
+-88.581193,
+40.942912
+]
+},
+"GMO_PONTIAC_IL": {
+"name": "Pontiac, Ill.",
+"p": [
+-88.634645,
+40.883194
+]
+},
+"GMO_OCOYA_IL": {
+"name": "Ocoya, Ill.",
+"p": [
+-88.6831,
+40.805585
+]
+},
+"GMO_CHENOA_IL": {
+"name": "Chenoa, Ill.",
+"p": [
+-88.722001,
+40.742951
+]
+},
+"GMO_LEXINGTON_IL": {
+"name": "Lexington, Ill.",
+"p": [
+-88.785448,
+40.64319
+]
+},
+"GMO_TOWANDA_IL": {
+"name": "Towanda, Ill.",
+"p": [
+-88.898659,
+40.563801
+]
+},
+"GMO_NORMAL_IL": {
+"name": "Normal, Ill.",
+"p": [
+-88.985437,
+40.50797
+]
+},
+"GMO_BLOOMINGTON_IL": {
+"name": "Bloomington, Ill.",
+"p": [
+-89.003535,
+40.487244
+]
+},
+"GMO_SHIRLEY_IL": {
+"name": "Shirley, Ill.",
+"p": [
+-89.05509,
+40.412952
+]
+},
+"GMO_FUNKS_GROVE_IL": {
+"name": "Funk's Grove, Ill.",
+"p": [
+-89.109473,
+40.366274
+]
+},
+"GMO_MCLEAN_IL": {
+"name": "McLean, Ill.",
+"p": [
+-89.170358,
+40.314048
+]
+},
+"GMO_ATLANTA_IL": {
+"name": "Atlanta, Ill.",
+"p": [
+-89.234357,
+40.259933
+]
+},
+"GMO_LAWNDALE_IL": {
+"name": "Lawndale, Ill.",
+"p": [
+-89.281196,
+40.218954
+]
+},
+"GMO_LINCOLN_IL": {
+"name": "Lincoln, Ill.",
+"p": [
+-89.36375,
+40.147889
+]
+},
+"GMO_BROADWELL_IL": {
+"name": "Broadwell, Ill.",
+"p": [
+-89.443316,
+40.06749
+]
+},
+"GMO_ELKHART_IL": {
+"name": "Elkhart, Ill.",
+"p": [
+-89.483253,
+40.021125
+]
+},
+"GMO_WILLIAMSVILLE_IL": {
+"name": "Williamsville, Ill.",
+"p": [
+-89.548556,
+39.954804
+]
+},
+"GMO_SHERMAN_IL": {
+"name": "Sherman, Ill.",
+"p": [
+-89.597234,
+39.899904
+]
+},
+"GMO_SPRINGFIELD_IL": {
+"name": "Springfield, Ill.",
+"p": [
+-89.651745,
+39.802401
+]
+},
+"GMO_CHATHAM_IL": {
+"name": "Chatham, Ill.",
+"p": [
+-89.702653,
+39.676019
+]
+},
+"GMO_AUBURN_IL": {
+"name": "Auburn, Ill.",
+"p": [
+-89.743905,
+39.590901
+]
+},
+"GMO_THAYER_IL": {
+"name": "Thayer, Ill.",
+"p": [
+-89.756402,
+39.536999
+]
+},
+"GMO_VIRDEN_IL": {
+"name": "Virden, Ill.",
+"p": [
+-89.764495,
+39.500746
+]
+},
+"GMO_GIRARD_IL": {
+"name": "Girard, Ill.",
+"p": [
+-89.777017,
+39.445271
+]
+},
+"GMO_NILWOOD_IL": {
+"name": "Nilwood, Ill.",
+"p": [
+-89.807206,
+39.399006
+]
+},
+"GMO_CARLINVILLE_IL": {
+"name": "Carlinville, Ill.",
+"p": [
+-89.887161,
+39.282458
+]
+},
+"GMO_MACOUPIN_IL": {
+"name": "Macoupin, Ill.",
+"p": [
+-89.95344,
+39.215452
+]
+},
+"GMO_PLAINVIEW_IL": {
+"name": "Plainview, Ill.",
+"p": [
+-89.990685,
+39.158586
+]
+},
+"GMO_SHIPMAN_IL": {
+"name": "Shipman, Ill.",
+"p": [
+-90.044734,
+39.117587
+]
+},
+"GMO_MILES_IL": {
+"name": "Miles, Ill.",
+"p": [
+-90.107522,
+39.069665
+]
+},
+"GMO_BRIGHTON_IL": {
+"name": "Brighton, Ill.",
+"p": [
+-90.140599,
+39.039676
+]
+},
+"GMO_GODFREY_IL": {
+"name": "Godfrey, Ill.",
+"p": [
+-90.186952,
+38.955615
+]
+},
+"GMO_ALTON_IL": {
+"name": "Alton, Ill.",
+"p": [
+-90.184317,
+38.889058
+]
+},
+"GMO_WOOD_RIVER_IL": {
+"name": "Wood River, Ill.",
+"p": [
+-90.103085,
+38.858921
+]
+},
+"GMO_GRANITE_CITY_IL": {
+"name": "Granite City, Ill.",
+"p": [
+-90.153701,
+38.704998
+]
+},
+"NYC_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.182474,
+38.629191
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"GMO_VENICE_IL": {
+"name": "Venice, Ill.",
+"p": [
+-90.173809,
+38.665691
+]
+},
+"IC_EAST_ST_LOUIS_RELAY_DEPOT_IL": {
+"name": "East St. Louis, Ill.",
+"p": [
+-90.16428,
+38.627802
+]
+},
+"GMO_COVEL_IL": {
+"name": "Covel, Ill.",
+"p": [
+-89.100961,
+40.441748
+]
+},
+"GMO_STANFORD_IL": {
+"name": "Stanford, Ill.",
+"p": [
+-89.218278,
+40.435096
+]
+},
+"GMO_MINIER_IL": {
+"name": "Minier, Ill.",
+"p": [
+-89.3151,
+40.434192
+]
+},
+"GMO_HOPEDALE_IL": {
+"name": "Hopedale, Ill.",
+"p": [
+-89.413562,
+40.419226
+]
+},
+"GMO_BROWNWOOD_IL": {
+"name": "Brownwood, Ill.",
+"p": [
+-89.474919,
+40.396313
+]
+},
+"GMO_DELAVAN_IL": {
+"name": "Delavan, Ill.",
+"p": [
+-89.544791,
+40.371944
+]
+},
+"GMO_SAN_JOSE_IL": {
+"name": "San Jose, Ill.",
+"p": [
+-89.603451,
+40.302397
+]
+},
+"GMO_NATRONA_IL": {
+"name": "Natrona, Ill.",
+"p": [
+-89.631724,
+40.270971
+]
+},
+"GMO_MASON_CITY_IL": {
+"name": "Mason City, Ill.",
+"p": [
+-89.695327,
+40.201566
+]
+},
+"GMO_GREENVIEW_IL": {
+"name": "Greenview, Ill.",
+"p": [
+-89.740488,
+40.085197
+]
+},
+"GMO_CURTIS_IL": {
+"name": "Curtis, Ill.",
+"p": [
+-89.798009,
+40.058989
+]
+},
+"GMO_PETERSBURG_IL": {
+"name": "Petersburg, Ill.",
+"p": [
+-89.845965,
+40.011635
+]
+},
+"GMO_TALLULA_IL": {
+"name": "Tallula, Ill.",
+"p": [
+-89.934657,
+39.945397
+]
+},
+"GMO_ASHLAND_IL": {
+"name": "Ashland, Ill.",
+"p": [
+-90.007235,
+39.887947
+]
+},
+"GMO_PRENTICE_IL": {
+"name": "Prentice, Ill.",
+"p": [
+-90.042961,
+39.859715
+]
+},
+"GMO_SINCLAIR_IL": {
+"name": "Sinclair, Ill.",
+"p": [
+-90.123062,
+39.801224
+]
+},
+"GMO_JACKSONVILLE_IL": {
+"name": "Jacksonville, Ill.",
+"p": [
+-90.21945,
+39.734322
+]
+},
+"GMO_WOODSON_IL": {
+"name": "Woodson, Ill.",
+"p": [
+-90.219391,
+39.629099
+]
+},
+"GMO_MURRAYVILLE_IL": {
+"name": "Murrayville, Ill.",
+"p": [
+-90.250471,
+39.584479
+]
+},
+"GMO_MANCHESTER_IL": {
+"name": "Manchester, Ill.",
+"p": [
+-90.333642,
+39.543719
+]
+},
+"GMO_ROODHOUSE_IL": {
+"name": "Roodhouse, Ill.",
+"p": [
+-90.373072,
+39.484707
+]
+},
+"WAB_MEXICO_MO": {
+"name": "Mexico, Mo.",
+"p": [
+-91.888871,
+39.171163
+]
+},
+"GMO_THOMPSON_MO": {
+"name": "Thompson, Mo.",
+"p": [
+-91.985754,
+39.189192
+]
+},
+"GMO_CENTRALIA_MO": {
+"name": "Centralia, Mo.",
+"p": [
+-92.13659,
+39.213817
+]
+},
+"GMO_LARRABEE_MO": {
+"name": "Larrabee, Mo.",
+"p": [
+-92.233073,
+39.245403
+]
+},
+"GMO_CLARK_MO": {
+"name": "Clark, Mo.",
+"p": [
+-92.342768,
+39.28194
+]
+},
+"GMO_HIGBEE_MO": {
+"name": "Higbee, Mo.",
+"p": [
+-92.512963,
+39.303005
+]
+},
+"GMO_YATES_MO": {
+"name": "Yates, Mo.",
+"p": [
+-92.599324,
+39.309463
+]
+},
+"GMO_ARMSTRONG_MO": {
+"name": "Armstrong, Mo.",
+"p": [
+-92.699575,
+39.268454
+]
+},
+"GMO_STEINMETZ_MO": {
+"name": "Steinmetz, Mo.",
+"p": [
+-92.759779,
+39.233562
+]
+},
+"GMO_GLASGOW_MO": {
+"name": "Glasgow, Mo.",
+"p": [
+-92.847125,
+39.22227
+]
+},
+"GMO_GILLIAM_MO": {
+"name": "Gilliam, Mo.",
+"p": [
+-93.01177,
+39.232155
+]
+},
+"GMO_SLATER_MO": {
+"name": "Slater, Mo.",
+"p": [
+-93.068258,
+39.216399
+]
+},
+"GMO_NORTON_MO": {
+"name": "Norton, Mo.",
+"p": [
+-93.141989,
+39.196928
+]
+},
+"GMO_MARSHALL_MO": {
+"name": "Marshall, Mo.",
+"p": [
+-93.199454,
+39.124869
+]
+},
+"GMO_SHACKELFORD_MO": {
+"name": "Shackelford, Mo.",
+"p": [
+-93.295961,
+39.114067
+]
+},
+"GMO_MT_LEONARD_MO": {
+"name": "Mt. Leonard, Mo.",
+"p": [
+-93.396521,
+39.124663
+]
+},
+"GMO_BLACKBURN_MO": {
+"name": "Blackburn, Mo.",
+"p": [
+-93.484603,
+39.104815
+]
+},
+"GMO_ALMA_MO": {
+"name": "Alma, Mo.",
+"p": [
+-93.547397,
+39.095562
+]
+},
+"GMO_CORDER_MO": {
+"name": "Corder, Mo.",
+"p": [
+-93.639174,
+39.098778
+]
+},
+"GMO_HIGGINSVILLE_MO": {
+"name": "Higginsville, Mo.",
+"p": [
+-93.717081,
+39.073264
+]
+},
+"GMO_MAYVIEW_MO": {
+"name": "Mayview, Mo.",
+"p": [
+-93.836761,
+39.053018
+]
+},
+"GMO_ODESSA_MO": {
+"name": "Odessa, Mo.",
+"p": [
+-93.955586,
+38.999735
+]
+},
+"GMO_BATES_CITY_MO": {
+"name": "Bates City, Mo.",
+"p": [
+-94.069966,
+39.00621
+]
+},
+"GMO_OAK_GROVE_MO": {
+"name": "Oak Grove, Mo.",
+"p": [
+-94.129478,
+39.005979
+]
+},
+"GMO_GRAIN_VALLEY_MO": {
+"name": "Grain Valley, Mo.",
+"p": [
+-94.197125,
+39.015093
+]
+},
+"GMO_BLUE_SPRINGS_MO": {
+"name": "Blue Springs, Mo.",
+"p": [
+-94.279568,
+39.017232
+]
+},
+"GMO_SELSA_MO": {
+"name": "Selsa, Mo.",
+"p": [
+-94.340258,
+39.04851
+]
+},
+"GMO_INDEPENDENCE_MO": {
+"name": "Independence, Mo.",
+"p": [
+-94.437296,
+39.082924
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"GMO_DRAKE_IL": {
+"name": "Drake, Ill.",
+"p": [
+-90.467472,
+39.461616
+]
+},
+"GMO_HILLVIEW_IL": {
+"name": "Hillview, Ill.",
+"p": [
+-90.535294,
+39.448576
+]
+},
+"GMO_PEARL_IL": {
+"name": "Pearl, Ill.",
+"p": [
+-90.620231,
+39.458077
+]
+},
+"GMO_STRAUT_IL": {
+"name": "Straut, Ill.",
+"p": [
+-90.704342,
+39.443537
+]
+},
+"GMO_NEBO_IL": {
+"name": "Nebo, Ill.",
+"p": [
+-90.78684,
+39.44106
+]
+},
+"GMO_PLEASANT_HILL_IL": {
+"name": "Pleasant Hill, Ill.",
+"p": [
+-90.873773,
+39.436987
+]
+},
+"GMO_LOUISIANA_MO": {
+"name": "Louisiana, Mo.",
+"p": [
+-91.050192,
+39.444083
+]
+},
+"GMO_VERA_MO": {
+"name": "Vera, Mo.",
+"p": [
+-91.137991,
+39.380406
+]
+},
+"GMO_BOWLING_GREEN_MO": {
+"name": "Bowling Green, Mo.",
+"p": [
+-91.199117,
+39.347891
+]
+},
+"GMO_CURRYVILLE_MO": {
+"name": "Curryville, Mo.",
+"p": [
+-91.334454,
+39.342734
+]
+},
+"GMO_VANDALIA_MO": {
+"name": "Vandalia, Mo.",
+"p": [
+-91.486806,
+39.309704
+]
+},
+"GMO_FARBER_MO": {
+"name": "Farber, Mo.",
+"p": [
+-91.576005,
+39.271924
+]
+},
+"GMO_LADDONIA_MO": {
+"name": "Laddonia, Mo.",
+"p": [
+-91.645353,
+39.242476
+]
+},
+"GMO_RUSH_HILL_MO": {
+"name": "Rush Hill, Mo.",
+"p": [
+-91.726963,
+39.207887
+]
+},
+"GMO_WHITE_HALL_IL": {
+"name": "White Hall, Ill.",
+"p": [
+-90.398354,
+39.442631
+]
+},
+"GMO_BERDAN_IL": {
+"name": "Berdan, Ill.",
+"p": [
+-90.394538,
+39.364834
+]
+},
+"GMO_CARROLLTON_IL": {
+"name": "Carrollton, Ill.",
+"p": [
+-90.398963,
+39.301976
+]
+},
+"GMO_KANE_IL": {
+"name": "Kane, Ill.",
+"p": [
+-90.353985,
+39.191935
+]
+},
+"GMO_JERSEYVILLE_IL": {
+"name": "Jerseyville, Ill.",
+"p": [
+-90.321955,
+39.122998
+]
+},
+"GMO_DELHI_IL": {
+"name": "Delhi, Ill.",
+"p": [
+-90.256722,
+39.050486
+]
+},
+"GMO_NEVADA_IL": {
+"name": "Nevada, Ill.",
+"p": [
+-88.552077,
+41.085407
+]
+},
+"GMO_BLACKSTONE_IL": {
+"name": "Blackstone, Ill.",
+"p": [
+-88.695583,
+41.084609
+]
+},
+"GMO_SMITHDALE_IL": {
+"name": "Smithdale, Ill.",
+"p": [
+-88.785015,
+41.089093
+]
+},
+"GMO_STREATOR_IL": {
+"name": "Streator, Ill.",
+"p": [
+-88.836275,
+41.124591
+]
+},
+"GMO_MUNSTER_IL": {
+"name": "Munster, Ill.",
+"p": [
+-88.90758,
+41.103809
+]
+},
+"GMO_GARFIELD_IL": {
+"name": "Garfield, Ill.",
+"p": [
+-88.959579,
+41.083557
+]
+},
+"GMO_WENONA_IL": {
+"name": "Wenona, Ill.",
+"p": [
+-89.051142,
+41.056443
+]
+},
+"GMO_EVANS_IL": {
+"name": "Evans, Ill.",
+"p": [
+-89.102158,
+41.038275
+]
+},
+"GMO_CUSTER_IL": {
+"name": "Custer, Ill.",
+"p": [
+-89.153432,
+41.037257
+]
+},
+"GMO_VARNA_IL": {
+"name": "Varna, Ill.",
+"p": [
+-89.224264,
+41.035826
+]
+},
+"GMO_LA_ROSE_IL": {
+"name": "La Rose, Ill.",
+"p": [
+-89.235098,
+40.981328
+]
+},
+"GMO_WASHBURN_IL": {
+"name": "Washburn, Ill.",
+"p": [
+-89.289619,
+40.918701
+]
+},
+"GMO_LOW_POINT_IL": {
+"name": "Low Point, Ill.",
+"p": [
+-89.316638,
+40.874273
+]
+},
+"GMO_CAZENOVIA_IL": {
+"name": "Cazenovia, Ill.",
+"p": [
+-89.332977,
+40.851066
+]
+},
+"GMO_METAMORA_IL": {
+"name": "Metamora, Ill.",
+"p": [
+-89.359592,
+40.790063
+]
+},
+"GMO_WASHINGTON_IL": {
+"name": "Washington, Ill.",
+"p": [
+-89.410258,
+40.704223
+]
+},
+"GMO_COLUMBIA_IL": {
+"name": "Columbia, Ill.",
+"p": [
+-90.198721,
+38.446124
+]
+},
+"GMO_WATERLOO_IL": {
+"name": "Waterloo, Ill.",
+"p": [
+-90.158304,
+38.332569
+]
+},
+"GMO_RED_BUD_IL": {
+"name": "Red Bud, Ill.",
+"p": [
+-89.993954,
+38.215997
+]
+},
+"GMO_BALDWIN_IL": {
+"name": "Baldwin, Ill.",
+"p": [
+-89.829033,
+38.181633
+]
+},
+"GMO_SPARTA_IL": {
+"name": "Sparta, Ill.",
+"p": [
+-89.701076,
+38.121474
+]
+},
+"GMO_PERCY_IL": {
+"name": "Percy, Ill.",
+"p": [
+-89.618552,
+38.016641
+]
+},
+"GMO_WILLISVILLE_IL": {
+"name": "Willisville, Ill.",
+"p": [
+-89.590683,
+37.981748
+]
+},
+"GMO_CAMPBELL_HILL_IL": {
+"name": "Campbell Hill, Ill.",
+"p": [
+-89.556197,
+37.933357
+]
+},
+"GMO_AVA_IL": {
+"name": "Ava, Ill.",
+"p": [
+-89.495243,
+37.888637
+]
+},
+"GMO_MURPHYSBORO_IL": {
+"name": "Murphysboro, Ill.",
+"p": [
+-89.342195,
+37.764782
+]
+},
+"GMO_ALTO_PASS_IL": {
+"name": "Alto Pass, Ill.",
+"p": [
+-89.314936,
+37.568639
+]
+},
+"GMO_JONESBORO_IL": {
+"name": "Jonesboro, Ill.",
+"p": [
+-89.266632,
+37.452105
+]
+},
+"GMO_TAMMS_IL": {
+"name": "Tamms, Ill.",
+"p": [
+-89.272435,
+37.231762
+]
+},
+"GMO_HODGES_PARK_IL": {
+"name": "Hodges Park, Ill.",
+"p": [
+-89.272726,
+37.159514
+]
+},
+"IC_NORTH_CAIRO_IL": {
+"name": "North Cairo, Ill.",
+"p": [
+-89.191268,
+37.034344
+]
+},
+"GMO_WICKLIFFE_KY": {
+"name": "Wickliffe, Ky.",
+"p": [
+-89.090468,
+36.963528
+]
+},
+"GMO_BERKLEY_KY": {
+"name": "Berkley, Ky.",
+"p": [
+-89.077082,
+36.784526
+]
+},
+"GMO_COLUMBUS_KY": {
+"name": "Columbus, Ky.",
+"p": [
+-89.099162,
+36.7483
+]
+},
+"GMO_OAKTON_KY": {
+"name": "Oakton, Ky.",
+"p": [
+-89.074963,
+36.670957
+]
+},
+"GMO_CAYCE_TN": {
+"name": "Cayce, Tenn.",
+"p": [
+-89.038912,
+36.565699
+]
+},
+"GMO_JORDAN_KY": {
+"name": "Jordan, Ky.",
+"p": [
+-89.037652,
+36.508128
+]
+},
+"GMO_UNION_CITY_TN": {
+"name": "Union City, Tenn.",
+"p": [
+-89.055374,
+36.423919
+]
+},
+"GMO_RIVES_TN": {
+"name": "Rives, Tenn.",
+"p": [
+-89.04956,
+36.36733
+]
+},
+"GMO_KENTON_TN": {
+"name": "Kenton, Tenn.",
+"p": [
+-89.010619,
+36.202972
+]
+},
+"GMO_RUTHERFORD_TN": {
+"name": "Rutherford, Tenn.",
+"p": [
+-88.986377,
+36.134453
+]
+},
+"GMO_DYER_TN": {
+"name": "Dyer, Tenn.",
+"p": [
+-88.993476,
+36.067585
+]
+},
+"GMO_TRENTON_TN": {
+"name": "Trenton, Tenn.",
+"p": [
+-88.946597,
+35.980767
+]
+},
+"GMO_FRUITLAND_TN": {
+"name": "Fruitland, Tenn.",
+"p": [
+-88.932707,
+35.892282
+]
+},
+"GMO_HUMBOLDT_TN": {
+"name": "Humboldt, Tenn.",
+"p": [
+-88.918814,
+35.817996
+]
+},
+"GMO_JACKSON_TN": {
+"name": "Jackson, Tenn.",
+"p": [
+-88.811889,
+35.614678
+]
+},
+"GMO_PINSON_TN": {
+"name": "Pinson, Tenn.",
+"p": [
+-88.721964,
+35.492379
+]
+},
+"GMO_HENDERSON_TN": {
+"name": "Henderson, Tenn.",
+"p": [
+-88.643002,
+35.438888
+]
+},
+"GMO_BETHEL_SPRINGS_TN": {
+"name": "Bethel Springs, Tenn.",
+"p": [
+-88.605523,
+35.234812
+]
+},
+"GMO_SELMER_TN": {
+"name": "Selmer, Tenn.",
+"p": [
+-88.593183,
+35.167582
+]
+},
+"GMO_RAMER_TN": {
+"name": "Ramer, Tenn.",
+"p": [
+-88.6226,
+35.070736
+]
+},
+"SOU_CORINTH_MS": {
+"name": "Corinth, Miss.",
+"p": [
+-88.522568,
+34.934225
+]
+},
+"GMO_RIENZI_MS": {
+"name": "Rienzi, Miss.",
+"p": [
+-88.525613,
+34.750113
+]
+},
+"GMO_BOONEVILLE_MS": {
+"name": "Booneville, Miss.",
+"p": [
+-88.563346,
+34.654113
+]
+},
+"GMO_BALDWYN_MS": {
+"name": "Baldwyn, Miss.",
+"p": [
+-88.632384,
+34.508321
+]
+},
+"GMO_GUNTOWN_MS": {
+"name": "Guntown, Miss.",
+"p": [
+-88.656146,
+34.445085
+]
+},
+"GMO_TUPELO_MS": {
+"name": "Tupelo, Miss.",
+"p": [
+-88.702747,
+34.258375
+]
+},
+"GMO_VERONA_MS": {
+"name": "Verona, Miss.",
+"p": [
+-88.718516,
+34.20268
+]
+},
+"GMO_SHANNON_MS": {
+"name": "Shannon, Miss.",
+"p": [
+-88.709979,
+34.116743
+]
+},
+"GMO_OKOLONA_MS": {
+"name": "Okolona, Miss.",
+"p": [
+-88.745265,
+34.018294
+]
+},
+"GMO_EGYPT_MS": {
+"name": "Egypt, Miss.",
+"p": [
+-88.72337,
+33.902923
+]
+},
+"GMO_PRAIRIE_MS": {
+"name": "Prairie, Miss.",
+"p": [
+-88.666073,
+33.798057
+]
+},
+"GMO_MULDON_MS": {
+"name": "Muldon, Miss.",
+"p": [
+-88.652287,
+33.726021
+]
+},
+"GMO_WEST_POINT_MS": {
+"name": "West Point, Miss.",
+"p": [
+-88.64846,
+33.608587
+]
+},
+"GMO_MAYHEW_MS": {
+"name": "Mayhew, Miss.",
+"p": [
+-88.63526,
+33.483297
+]
+},
+"GMO_ARTESIA_MS": {
+"name": "Artesia, Miss.",
+"p": [
+-88.642665,
+33.413575
+]
+},
+"GMO_CRAWFORD_MS": {
+"name": "Crawford, Miss.",
+"p": [
+-88.617251,
+33.301114
+]
+},
+"GMO_BROOKSVILLE_MS": {
+"name": "Brooksville, Miss.",
+"p": [
+-88.583818,
+33.23524
+]
+},
+"GMO_MACON_MS": {
+"name": "Macon, Miss.",
+"p": [
+-88.570993,
+33.119792
+]
+},
+"GMO_SHUQUALAK_MS": {
+"name": "Shuqualak, Miss.",
+"p": [
+-88.568384,
+32.97739
+]
+},
+"GMO_SCOOBA_MS": {
+"name": "Scooba, Miss.",
+"p": [
+-88.470042,
+32.830986
+]
+},
+"GMO_ELECTRIC_MILLS_MS": {
+"name": "Electric Mills, Miss.",
+"p": [
+-88.462179,
+32.775696
+]
+},
+"GMO_SUCARNOOCHEE_MS": {
+"name": "Sucarnoochee, Miss.",
+"p": [
+-88.474277,
+32.734418
+]
+},
+"GMO_PORTERVILLE_MS": {
+"name": "Porterville, Miss.",
+"p": [
+-88.472166,
+32.690705
+]
+},
+"GMO_LAUDERDALE_MS": {
+"name": "Lauderdale, Miss.",
+"p": [
+-88.51242,
+32.517577
+]
+},
+"IC_MERIDIAN_MS": {
+"name": "Meridian, Miss.",
+"p": [
+-88.699598,
+32.361366
+]
+},
+"GMO_ENTERPRISE_MS": {
+"name": "Enterprise, Miss.",
+"p": [
+-88.814275,
+32.1724
+]
+},
+"GMO_STONEWALL_MS": {
+"name": "Stonewall, Miss.",
+"p": [
+-88.793073,
+32.132359
+]
+},
+"GMO_QUITMAN_MS": {
+"name": "Quitman, Miss.",
+"p": [
+-88.730597,
+32.039571
+]
+},
+"GMO_SHUBUTA_MS": {
+"name": "Shubuta, Miss.",
+"p": [
+-88.696222,
+31.858356
+]
+},
+"GMO_WAYNESBORO_MS": {
+"name": "Waynesboro, Miss.",
+"p": [
+-88.646845,
+31.675164
+]
+},
+"GMO_BUCKATUNNA_MS": {
+"name": "Buckatunna, Miss.",
+"p": [
+-88.529106,
+31.53876
+]
+},
+"GMO_STATE_LINE_MS": {
+"name": "State Line, Miss.",
+"p": [
+-88.473495,
+31.436234
+]
+},
+"GMO_FRUITDALE_AL": {
+"name": "Fruitdale, Ala.",
+"p": [
+-88.415184,
+31.343944
+]
+},
+"GMO_VINEGAR_BEND_AL": {
+"name": "Vinegar Bend, Ala.",
+"p": [
+-88.338285,
+31.26093
+]
+},
+"GMO_CITRONELLE_AL": {
+"name": "Citronelle, Ala.",
+"p": [
+-88.22718,
+31.09026
+]
+},
+"GMO_PRICHARD_AL": {
+"name": "Prichard, Ala.",
+"p": [
+-88.079926,
+30.732896
+]
+},
+"SOU_MOBILE_AL": {
+"name": "Mobile, Ala.",
+"p": [
+-88.044215,
+30.700955
+]
+},
+"GMO_BEMIS_TN": {
+"name": "Bemis, Tenn.",
+"p": [
+-88.820507,
+35.579199
+]
+},
+"GMO_PARKBURG_TN": {
+"name": "Parkburg, Tenn.",
+"p": [
+-88.804043,
+35.467671
+]
+},
+"GMO_SILERTON_TN": {
+"name": "Silerton, Tenn.",
+"p": [
+-88.806456,
+35.342163
+]
+},
+"GMO_HORNSBY_TN": {
+"name": "Hornsby, Tenn.",
+"p": [
+-88.828879,
+35.224331
+]
+},
+"GMO_SERLES_TN": {
+"name": "Serles, Tenn.",
+"p": [
+-88.843445,
+35.168183
+]
+},
+"GMO_LACY_TN": {
+"name": "Lacy, Tenn.",
+"p": [
+-88.857083,
+35.113321
+]
+},
+"GMO_MIDDLETON_TN": {
+"name": "Middleton, Tenn.",
+"p": [
+-88.889217,
+35.063715
+]
+},
+"GMO_BROWNFIELD_MS": {
+"name": "Brownfield, Miss.",
+"p": [
+-88.89342,
+34.989992
+]
+},
+"GMO_WALNUT_MS": {
+"name": "Walnut, Miss.",
+"p": [
+-88.89954,
+34.94595
+]
+},
+"GMO_TIPLERSVILLE_MS": {
+"name": "Tiplersville, Miss.",
+"p": [
+-88.908162,
+34.892634
+]
+},
+"GMO_FALKNER_MS": {
+"name": "Falkner, Miss.",
+"p": [
+-88.934031,
+34.841584
+]
+},
+"GMO_RIPLEY_MS": {
+"name": "Ripley, Miss.",
+"p": [
+-88.950025,
+34.730282
+]
+},
+"GMO_BLUE_MOUNTAIN_MS": {
+"name": "Blue Mountain, Miss.",
+"p": [
+-89.027172,
+34.671717
+]
+},
+"GMO_COTTON_PLANT_MS": {
+"name": "Cotton Plant, Miss.",
+"p": [
+-89.006437,
+34.603484
+]
+},
+"GMO_NEW_ALBANY_MS": {
+"name": "New Albany, Miss.",
+"p": [
+-89.008028,
+34.494415
+]
+},
+"GMO_ECRU_MS": {
+"name": "Ecru, Miss.",
+"p": [
+-89.025593,
+34.352442
+]
+},
+"GMO_PONTOTOC_MS": {
+"name": "Pontotoc, Miss.",
+"p": [
+-89.001783,
+34.246239
+]
+},
+"GMO_ALGOMA_MS": {
+"name": "Algoma, Miss.",
+"p": [
+-89.02973,
+34.182875
+]
+},
+"GMO_HOULKA_MS": {
+"name": "Houlka, Miss.",
+"p": [
+-89.021387,
+34.038284
+]
+},
+"GMO_HOUSTON_MS": {
+"name": "Houston, Miss.",
+"p": [
+-89.007144,
+33.895541
+]
+},
+"GMO_WOODLAND_MS": {
+"name": "Woodland, Miss.",
+"p": [
+-89.049525,
+33.786487
+]
+},
+"GMO_MANTEE_MS": {
+"name": "Mantee, Miss.",
+"p": [
+-89.054596,
+33.74182
+]
+},
+"GMO_DANCY_MS": {
+"name": "Dancy, Miss.",
+"p": [
+-89.063031,
+33.668955
+]
+},
+"GMO_CUMBERLAND_MS": {
+"name": "Cumberland, Miss.",
+"p": [
+-89.077221,
+33.626697
+]
+},
+"GMO_MABEN_MS": {
+"name": "Maben, Miss.",
+"p": [
+-89.091545,
+33.557006
+]
+},
+"GMO_MATHISTON_MS": {
+"name": "Mathiston, Miss.",
+"p": [
+-89.115688,
+33.53885
+]
+},
+"GMO_REFORM_MS": {
+"name": "Reform, Miss.",
+"p": [
+-89.153022,
+33.430615
+]
+},
+"GMO_WILLIAMS_MS": {
+"name": "Williams, Miss.",
+"p": [
+-89.173653,
+33.38125
+]
+},
+"GMO_ACKERMAN_MS": {
+"name": "Ackerman, Miss.",
+"p": [
+-89.180564,
+33.312646
+]
+},
+"GMO_TOLLISON_MS": {
+"name": "Tollison, Miss.",
+"p": [
+-89.191009,
+33.260522
+]
+},
+"GMO_HIGH_POINT_MS": {
+"name": "High Point, Miss.",
+"p": [
+-89.155504,
+33.195706
+]
+},
+"GMO_LOUISVILLE_MS": {
+"name": "Louisville, Miss.",
+"p": [
+-89.059458,
+33.121885
+]
+},
+"GMO_NOXAPATER_MS": {
+"name": "Noxapater, Miss.",
+"p": [
+-89.062278,
+32.992454
+]
+},
+"GMO_STALLO_MS": {
+"name": "Stallo, Miss.",
+"p": [
+-89.09787,
+32.929246
+]
+},
+"GMO_BURNSIDE_MS": {
+"name": "Burnside, Miss.",
+"p": [
+-89.102715,
+32.856802
+]
+},
+"GMO_PHILADELPHIA_MS": {
+"name": "Philadelphia, Miss.",
+"p": [
+-89.117043,
+32.771831
+]
+},
+"GMO_MCDONALD_MS": {
+"name": "McDonald, Miss.",
+"p": [
+-89.129627,
+32.665442
+]
+},
+"GMO_NESHOBA_MS": {
+"name": "Neshoba, Miss.",
+"p": [
+-89.13351,
+32.624458
+]
+},
+"GMO_UNION_MS": {
+"name": "Union, Miss.",
+"p": [
+-89.122502,
+32.57051
+]
+},
+"GMO_NEVILLE_MS": {
+"name": "Neville, Miss.",
+"p": [
+-89.236635,
+32.581454
+]
+},
+"GMO_KITCHENER_MS": {
+"name": "Kitchener, Miss.",
+"p": [
+-89.269422,
+32.584569
+]
+},
+"GMO_SEBASTOPOL_MS": {
+"name": "Sebastopol, Miss.",
+"p": [
+-89.318483,
+32.571853
+]
+},
+"GMO_WALNUT_GROVE_MS": {
+"name": "Walnut Grove, Miss.",
+"p": [
+-89.45915,
+32.589497
+]
+},
+"GMO_TUSCOLA_MS": {
+"name": "Tuscola, Miss.",
+"p": [
+-89.529648,
+32.622362
+]
+},
+"GMO_LENA_MS": {
+"name": "Lena, Miss.",
+"p": [
+-89.600713,
+32.592624
+]
+},
+"GMO_LUDLOW_MS": {
+"name": "Ludlow, Miss.",
+"p": [
+-89.711366,
+32.566736
+]
+},
+"GMO_KOCH_MS": {
+"name": "Koch, Miss.",
+"p": [
+-89.8825,
+32.50153
+]
+},
+"GMO_GOSHEN_SPRINGS_MS": {
+"name": "Goshen Springs, Miss.",
+"p": [
+-89.911764,
+32.490772
+]
+},
+"GMO_FANNIN_MS": {
+"name": "Fannin, Miss.",
+"p": [
+-89.997802,
+32.419879
+]
+},
+"GMO_LUCKNEY_MS": {
+"name": "Luckney, Miss.",
+"p": [
+-90.074096,
+32.342064
+]
+},
+"GMO_JACKSON_MS": {
+"name": "Jackson, Miss.",
+"p": [
+-90.180833,
+32.289929
+]
+},
+"GMO_ROSEMARY_MS": {
+"name": "Rosemary, Miss.",
+"p": [
+-90.257688,
+32.091074
+]
+},
+"GMO_GATESVILLE_MS": {
+"name": "Gatesville, Miss.",
+"p": [
+-90.240544,
+31.992656
+]
+},
+"GMO_GEORGETOWN_MS": {
+"name": "Georgetown, Miss.",
+"p": [
+-90.165086,
+31.866702
+]
+},
+"GMO_ROCKPORT_MS": {
+"name": "Rockport, Miss.",
+"p": [
+-90.154377,
+31.794486
+]
+},
+"GMO_OMA_MS": {
+"name": "Oma, Miss.",
+"p": [
+-90.143868,
+31.722241
+]
+},
+"GMO_WANILLA_MS": {
+"name": "Wanilla, Miss.",
+"p": [
+-90.131193,
+31.635718
+]
+},
+"GMO_MONTICELLO_MS": {
+"name": "Monticello, Miss.",
+"p": [
+-90.10964,
+31.551648
+]
+},
+"GMO_WHITEBLUFF_MS": {
+"name": "Whitebluff, Miss.",
+"p": [
+-89.964874,
+31.360428
+]
+},
+"GMO_MORGANTOWN_MS": {
+"name": "Morgantown, Miss.",
+"p": [
+-89.915988,
+31.309185
+]
+},
+"SAL_WEST_COLUMBIA_MS": {
+"name": "West Columbia, Miss.",
+"p": [
+-89.870522,
+31.234158
+]
+},
+"GMO_ANGIE_LA": {
+"name": "Angie, La.",
+"p": [
+-89.807759,
+30.972006
+]
+},
+"GMO_VARNADO_LA": {
+"name": "Varnado, La.",
+"p": [
+-89.82844,
+30.901216
+]
+},
+"GMO_BOGALUSA_LA": {
+"name": "Bogalusa, La.",
+"p": [
+-89.86134,
+30.788764
+]
+},
+"GMO_TALISHEEK_LA": {
+"name": "Talisheek, La.",
+"p": [
+-89.881505,
+30.535018
+]
+},
+"SOU_SLIDELL_LA": {
+"name": "Slidell, La.",
+"p": [
+-89.783779,
+30.276384
+]
+},
+"SOU_NEW_ORLEANS_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.072774,
+29.956877
+]
+},
+"GMO_COLUMBUS_MS": {
+"name": "Columbus, Miss.",
+"p": [
+-88.426246,
+33.488102
+]
+},
+"GMO_ETHELSVILLE_AL": {
+"name": "Ethelsville, Ala.",
+"p": [
+-88.210561,
+33.408616
+]
+},
+"GMO_MCSHAN_AL": {
+"name": "McShan, Ala.",
+"p": [
+-88.133941,
+33.381214
+]
+},
+"GMO_REFORM_AL": {
+"name": "Reform, Ala.",
+"p": [
+-88.015239,
+33.378105
+]
+},
+"GMO_GORDO_AL": {
+"name": "Gordo, Ala.",
+"p": [
+-87.903519,
+33.319962
+]
+},
+"GMO_BUHL_AL": {
+"name": "Buhl, Ala.",
+"p": [
+-87.757628,
+33.250888
+]
+},
+"GMO_NORTHPORT_AL": {
+"name": "Northport, Ala.",
+"p": [
+-87.583846,
+33.223689
+]
+},
+"GMO_TUSCALOOSA_AL": {
+"name": "Tuscaloosa, Ala.",
+"p": [
+-87.575711,
+33.211001
+]
+},
+"GMO_DUNCANVILLE_AL": {
+"name": "Duncanville, Ala.",
+"p": [
+-87.449041,
+33.064704
+]
+},
+"GMO_PEARSON_AL": {
+"name": "Pearson, Ala.",
+"p": [
+-87.319844,
+33.024626
+]
+},
+"GMO_EOLINE_AL": {
+"name": "Eoline, Ala.",
+"p": [
+-87.235611,
+32.994521
+]
+},
+"GMO_BRENT_AL": {
+"name": "Brent, Ala.",
+"p": [
+-87.164129,
+32.937213
+]
+},
+"GMO_CENTREVILLE_AL": {
+"name": "Centreville, Ala.",
+"p": [
+-87.131823,
+32.938162
+]
+},
+"GMO_LAWLEY_AL": {
+"name": "Lawley, Ala.",
+"p": [
+-86.946637,
+32.858713
+]
+},
+"GMO_MAPLESVILLE_AL": {
+"name": "Maplesville, Ala.",
+"p": [
+-86.86976,
+32.791293
+]
+},
+"GMO_ADAMS_AL": {
+"name": "Adams, Ala.",
+"p": [
+-86.84847,
+32.744796
+]
+},
+"GMO_PLETCHER_AL": {
+"name": "Pletcher, Ala.",
+"p": [
+-86.79713,
+32.70972
+]
+},
+"GMO_BILLINGSLEY_AL": {
+"name": "Billingsley, Ala.",
+"p": [
+-86.719738,
+32.657695
+]
+},
+"GMO_JOFFRE_AL": {
+"name": "Joffre, Ala.",
+"p": [
+-86.63509,
+32.561072
+]
+},
+"GMO_BOOTH_AL": {
+"name": "Booth, Ala.",
+"p": [
+-86.570115,
+32.499767
+]
+},
+"GMO_PRATTVILLE_AL": {
+"name": "Prattville, Ala.",
+"p": [
+-86.461319,
+32.4616
+]
+},
+"LN_MONTGOMERY_AL": {
+"name": "Montgomery, Ala.",
+"p": [
+-86.314279,
+32.38089
+]
+},
+"GMO_PEKIN_IL": {
+"name": "Pekin, Ill.",
+"p": [
+-89.649835,
+40.570412
+]
+},
+"GMO_CRESCENT_IL": {
+"name": "Crescent, Ill.",
+"p": [
+-89.663821,
+40.552809
+]
+},
+"GMO_POWERTON_IL": {
+"name": "Powerton, Ill.",
+"p": [
+-89.675455,
+40.541665
+]
+},
+"GMO_STOEHRS_IL": {
+"name": "Stoehrs, Ill.",
+"p": [
+-89.692195,
+40.525225
+]
+},
+"GMO_PARKLAND_IL": {
+"name": "Parkland, Ill.",
+"p": [
+-89.748264,
+40.463041
+]
+},
+"GMO_MANITO_IL": {
+"name": "Manito, Ill.",
+"p": [
+-89.78006,
+40.42569
+]
+},
+"GMO_UNION_IL": {
+"name": "Union, Ill.",
+"p": [
+-89.807978,
+40.392819
+]
+},
+"GMO_FOREST_CITY_IL": {
+"name": "Forest City, Ill.",
+"p": [
+-89.827708,
+40.369858
+]
+},
+"GMO_BISHOP_IL": {
+"name": "Bishop, Ill.",
+"p": [
+-89.871932,
+40.347872
+]
+},
+"GMO_TOPEKA_IL": {
+"name": "Topeka, Ill.",
+"p": [
+-89.925512,
+40.329517
+]
+},
+"GMO_ECKARD_IL": {
+"name": "Eckard, Ill.",
+"p": [
+-89.984434,
+40.321549
+]
+},
+"GMO_CIMCO_FARM_IL": {
+"name": "Cimco Farm, Ill.",
+"p": [
+-89.999929,
+40.319596
+]
+},
+"GMO_QUIVER_IL": {
+"name": "Quiver, Ill.",
+"p": [
+-90.032022,
+40.315191
+]
+},
+"GMO_HAVANA_IL": {
+"name": "Havana, Ill.",
+"p": [
+-90.047104,
+40.290218
+]
+},
+"GMO_KELSEY_IL": {
+"name": "Kelsey, Ill.",
+"p": [
+-90.040997,
+40.235309
+]
+},
+"GMO_LONG_BRANCH_IL": {
+"name": "Long Branch, Ill.",
+"p": [
+-90.036098,
+40.210443
+]
+},
+"GMO_CONOVER_IL": {
+"name": "Conover, Ill.",
+"p": [
+-90.021431,
+40.17282
+]
+},
+"GMO_KILBOURNE_IL": {
+"name": "Kilbourne, Ill.",
+"p": [
+-90.009407,
+40.147428
+]
+},
+"GMO_OAKFORD_IL": {
+"name": "Oakford, Ill.",
+"p": [
+-89.962815,
+40.100137
+]
+},
+"GMO_ATTERBERRY_IL": {
+"name": "Atterberry, Ill.",
+"p": [
+-89.923316,
+40.058949
+]
+},
+"GMO_HILL_TOP_IL": {
+"name": "Hill Top, Ill.",
+"p": [
+-89.87346,
+40.023454
+]
+},
+"CIM_PETERSBURG_IL": {
+"name": "Petersburg, Ill.",
+"p": [
+-89.845965,
+40.011635
+]
+},
+"GMO_TICE_IL": {
+"name": "Tice, Ill.",
+"p": [
+-89.795023,
+39.985294
+]
+},
+"GMO_ATHENS_IL": {
+"name": "Athens, Ill.",
+"p": [
+-89.722315,
+39.962949
+]
+},
+"GMO_BARR_IL": {
+"name": "Barr, Ill.",
+"p": [
+-89.698368,
+39.947038
+]
+},
+"GMO_CANTRALL_IL": {
+"name": "Cantrall, Ill.",
+"p": [
+-89.675277,
+39.936846
+]
+},
+"GMO_ANDREW_IL": {
+"name": "Andrew, Ill.",
+"p": [
+-89.637727,
+39.898774
+]
+},
+"GMO_SHOPS_IL": {
+"name": "Shops, Ill.",
+"p": [
+-89.63201,
+39.840052
+]
+},
+"CIM_SPRINGFIELD_IL": {
+"name": "Springfield, Ill.",
+"p": [
+-89.634894,
+39.824039
+]
+}
+}
+}

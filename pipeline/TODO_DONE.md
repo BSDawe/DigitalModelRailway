@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V576, 30 Dec 2026
+- [x] The Gulf, Mobile & Ohio; the Chicago & Illinois Midland; Monongahela checked against Mississippi Rails (Brendan). Mobile: the Southern at the Terminal Station.
+
 ## V575, 30 Dec 2026
 - [x] Planner: slower through trains listed too, the Sunbeam (Brendan).
 

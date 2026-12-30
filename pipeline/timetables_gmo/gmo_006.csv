@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger
+#train col=c1 num=22 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Springfield, Ill.|GMO_SPRINGFIELD_IL",1,E,12.15a,8.25a
+36.6,"Murrayville, Ill.|GMO_MURRAYVILLE_IL",0,E,1.11a,7.29a
+47.0,"Roodhouse, Ill.|GMO_ROODHOUSE_IL",1,E,ar 1.27a / lv 1.35a,ar 7.00a / lv 7.15a
+70.7,"Nebo, Ill.|GMO_NEBO_IL",0,E,2.09a,6.23a
+75.4,"Pleasant Hill, Ill.|GMO_PLEASANT_HILL_IL",1,E,2.15a,6.17a
+84.9,"Louisiana, Mo.|GMO_LOUISIANA_MO",1,E,2.35a,6.04a
+96.6,"Bowling Green, Mo.|GMO_BOWLING_GREEN_MO",1,E,2.54a,5.42a
+112.1,"Vandalia, Mo.|GMO_VANDALIA_MO",1,E,3.19a,5.20a
+135.6,"Mexico, Mo.|WAB_MEXICO_MO",1,E,4.18a,4.40a
+149.8,"Centralia, Mo.|GMO_CENTRALIA_MO",1,E,4.44a,4.09a
+171.3,"Higbee, Mo.|GMO_HIGBEE_MO",0,E,5.13a,3.40a
+191.3,"Glasgow, Mo.|GMO_GLASGOW_MO",0,E,5.38a,3.13a
+203.4,"Slater, Mo.|GMO_SLATER_MO",0,E,ar 6.00a / lv 6.05a,ar 2.47a / lv 2.56a
+214.3,"Marshall, Mo.|GMO_MARSHALL_MO",1,E,6.20a,2.28a
+243.7,"Higginsville, Mo.|GMO_HIGGINSVILLE_MO",1,E,7.05a,1.39a
+258.2,"Odessa, Mo.|GMO_ODESSA_MO",1,E,7.30a,1.13a
+288.2,"Independence, Mo.|GMO_INDEPENDENCE_MO",1,E,8.18a,12.25a
+297.9,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,8.40a,12.00a

@@ -2439,6 +2439,38 @@
       "input_globs": [
         "timetables_sal/sal_*.csv"
       ]
+    },
+    {
+      "name": "gmo_build",
+      "script": "gmo_build.py",
+      "needs": [
+        "acl_build",
+        "atsf_build",
+        "cbq_build",
+        "co_build",
+        "cofg_build",
+        "ln_build",
+        "nc_build",
+        "nw_build",
+        "prr_build",
+        "rfp_build",
+        "sal_build",
+        "sou_build",
+        "wab_build",
+        "wpr_build"
+      ],
+      "inputs": [
+        "timetables_gmo/specs.json",
+        "traces/gmo/gmo.geojson",
+        "traces/gmo/gmo_links.geojson",
+        "gmo_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_gmo/gmo_*.csv"
+      ]
     }
   ]
 }

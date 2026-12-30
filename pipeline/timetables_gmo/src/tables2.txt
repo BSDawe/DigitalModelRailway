@@ -1,0 +1,579 @@
+# written by tools/gmo_gen/gen.py
+
+@table t03s T3 St. Louis - Mexico over the Burlington (the Mexico Cut-off)
+@cols 33 25
+@days daily daily
+@start 12.15p 12.15a
+@section A C
+0.0 | St. Louis | 12.15 12.15
+1.0 | Washington Avenue (levee) | - -
+119.0 | Mexico | 2.19 3.18
+
+@table t03n T3 St. Louis - Mexico over the Burlington (the Mexico Cut-off)
+@cols 32 26
+@days daily daily
+@start 11.46a 3.40a
+@section A C
+0.0 | Mexico | 11.46 3.40
+118.0 | Washington Avenue (levee) | - 7.26
+119.0 | St. Louis | 1.55 7.36
+
+@table t04s T4 Roodhouse - Godfrey
+@cols 35
+@days exSun
+@start 2.40p
+@note motor 35
+@section A C
+0.0 | Roodhouse | 2.40
+3.0 | White Hall | 2.50
+8.0 | Berdan | 3.00
+12.0 | Carrollton | 3.10
+20.0 | Kane | 3.22
+25.0 | Jerseyville | 3.34
+31.0 | Delhi | 3.45
+39.0 | Godfrey | 4.00
+
+@table t04n T4 Roodhouse - Godfrey
+@cols 34
+@days exSun
+@start 10.20a
+@note motor 34
+@section A C
+0.0 | Godfrey | 10.20
+8.0 | Delhi | 10.32
+14.0 | Jerseyville | 10.47
+19.0 | Kane | 10.57
+27.0 | Carrollton | 11.15
+31.0 | Berdan | 11.22
+36.0 | White Hall | 11.30
+39.0 | Roodhouse | 11.40
+
+@table t09s T9 Dwight - Washington
+@cols M111
+@days Mon,Wed,Fri
+@start 8.30a
+@section A C
+0.0 | Dwight | 8.30
+6.6 | Nevada | 8.50
+13.9 | Blackstone | 9.10
+18.5 | Smithdale | -
+22.1 | Streator | 10.20
+26.3 | Munster | 10.30
+29.5 | Garfield | 10.40
+34.9 | Wenona | 11.05
+37.9 | Evans | 11.15
+40.6 | Custer | 11.22
+44.3 | Varna | 11.30
+48.3 | La Rose | 12.00
+53.6 | Washburn | 12.20
+56.9 | Low Point | 12.30
+58.7 | Cazenovia | 12.40
+63.1 | Metamora | 12.55
+69.6 | Washington | 1.30
+
+@table t09n T9 Dwight - Washington
+@cols M110
+@days Tue,Thu,Sat
+@start 8.30a
+@section A C
+0.0 | Washington | 8.30
+6.5 | Metamora | 8.50
+10.9 | Cazenovia | 9.05
+12.7 | Low Point | 9.15
+16.0 | Washburn | 9.30
+21.3 | La Rose | 9.40
+25.3 | Varna | 10.00
+29.0 | Custer | 10.10
+31.7 | Evans | 10.15
+34.7 | Wenona | 10.30
+40.1 | Garfield | 10.50
+43.3 | Munster | 11.00
+47.5 | Streator | 11.35
+51.1 | Smithdale | -
+55.7 | Blackstone | 12.20
+63.0 | Nevada | 12.45
+69.6 | Dwight | 1.15
+
+@table t10s T10 St. Louis - Cairo - Jackson
+@cols 1 15
+@days daily daily
+@start 12.01p 6.05p
+@name 1 The Rebel
+@name 15 Gulf Coast Rebel
+@section A C
+0.0 | St. Louis | 12.01 6.05
+2.0 | Washington Avenue | 12.09 6.14
+3.0 | East St. Louis | 12.19 6.23
+18.0 | Columbia | 12.53 -
+27.0 | Waterloo | 1.10 -
+40.0 | Red Bud | 1.30 -
+49.0 | Baldwin | 1.43 -
+57.0 | Sparta | 2.00 7.42
+67.0 | Percy | 2.12 -
+70.0 | Willisville | 2.18 -
+74.0 | Campbell Hill | 2.26 -
+79.0 | Ava | 2.35 -
+93.0 | Murphysboro | 2.58 8.25
+109.0 | Alto Pass | 3.31 -
+120.0 | Jonesboro | 3.49 9.12
+136.0 | Tamms | 4.15 -
+141.0 | Hodges Park | 4.24 -
+152.0 | North Cairo ar | 4.41 9.52
+152.0 | North Cairo lv | 4.50 10.00
+160.0 | Wickliffe | - -
+174.0 | Berkley | 5.24 -
+177.0 | Columbus (Ky.) | 5.31 -
+183.0 | Oakton | 5.39 -
+191.0 | Cayce | 5.52 -
+195.0 | Jordan | 5.58 -
+201.0 | Union City | 6.10 11.05
+205.0 | Rives | 6.20 -
+217.0 | Kenton | 6.38 -
+222.0 | Rutherford | 6.48 -
+227.0 | Dyer | 6.56 -
+233.0 | Trenton | 7.10 11.42
+239.0 | Fruitland | 7.20 -
+244.0 | Humboldt | 7.30 11.58
+262.0 | Jackson (Tenn.) | 7.55 12.20
+
+@table t10n T10 St. Louis - Cairo - Jackson
+@cols 2 16
+@days daily daily
+@start 8.25a 1.10a
+@name 2 The Rebel
+@name 16 Gulf Coast Rebel
+@section A C
+0.0 | Jackson (Tenn.) | 8.25 1.10
+18.0 | Humboldt | 8.55 1.31
+23.0 | Fruitland | 9.03 -
+29.0 | Trenton | 9.12 1.47
+35.0 | Dyer | 9.26 -
+40.0 | Rutherford | 9.34 -
+45.0 | Kenton | 9.45 -
+57.0 | Rives | 10.03 -
+61.0 | Union City | 10.15 2.23
+67.0 | Jordan | 10.24 -
+71.0 | Cayce | 10.29 -
+79.0 | Oakton | 10.41 -
+85.0 | Columbus (Ky.) | 10.52 -
+88.0 | Berkley | 11.01 -
+102.0 | Wickliffe | - -
+110.0 | North Cairo ar | 11.40 3.32
+110.0 | North Cairo lv | 11.45 3.40
+121.0 | Hodges Park | 12.02 -
+126.0 | Tamms | 12.13 -
+142.0 | Jonesboro | 12.35 4.20
+153.0 | Alto Pass | 12.58 -
+169.0 | Murphysboro | 1.28 5.10
+183.0 | Ava | 1.51 -
+188.0 | Campbell Hill | 1.58 -
+192.0 | Willisville | 2.06 -
+195.0 | Percy | 2.12 -
+205.0 | Sparta | 2.25 6.00
+213.0 | Baldwin | 2.39 -
+222.0 | Red Bud | 2.52 -
+235.0 | Waterloo | 3.13 -
+244.0 | Columbia | 3.25 -
+259.0 | East St. Louis | 4.00 7.35
+260.0 | Washington Avenue | 4.09 7.44
+262.0 | St. Louis | 4.20 8.05
+
+@table t10bs T10b Jackson - Meridian - Mobile
+@cols 11 15
+@days daily daily
+@start 7.45a 12.35a
+@name 15 Gulf Coast Rebel
+@note motor 11
+@section A C
+0.0 | Jackson (Tenn.) | 7.45 12.35
+11.0 | Pinson | 8.11 -
+17.0 | Henderson | 8.24 12.57
+33.0 | Bethel Springs | 8.48 -
+38.0 | Selmer | 8.54 1.20
+45.0 | Ramer | 9.09 -
+57.0 | Corinth ar | 9.30 1.42
+57.0 | Corinth lv | 9.40 1.52
+70.0 | Rienzi | 10.00 -
+77.0 | Booneville | 10.17 2.17
+88.0 | Baldwyn | 10.35 -
+93.0 | Guntown | 10.42 -
+107.0 | Tupelo ar | 11.05 2.50
+107.0 | Tupelo lv | 11.25 3.05
+111.0 | Verona | - -
+117.0 | Shannon | - -
+124.0 | Okolona | 12.01 3.31
+132.0 | Egypt | 12.15 -
+140.0 | Prairie | 12.31 -
+145.0 | Muldon | 12.39 -
+153.0 | West Point | 12.59 4.11
+162.0 | Mayhew | 1.12 -
+167.0 | Artesia ar | 1.20 4.28
+167.0 | Artesia lv | 1.40 4.48
+175.0 | Crawford | 1.57 -
+180.0 | Brooksville | 2.07 -
+188.0 | Macon | 2.21 5.13
+198.0 | Shuqualak | 2.39 -
+210.0 | Scooba | 3.00 -
+214.0 | Electric Mills | 3.08 -
+217.0 | Sucarnoochee | 3.16 -
+220.0 | Porterville | 3.22 -
+233.0 | Lauderdale | 3.46 -
+251.0 | Meridian ar | 4.20 6.30
+251.0 | Meridian lv | . 6.45
+266.0 | Enterprise | . -
+269.0 | Stonewall | . 7.10
+277.0 | Quitman | . 7.24
+290.0 | Shubuta | . 7.40
+304.0 | Waynesboro | . 8.05
+315.0 | Buckatunna | . 8.22
+323.0 | State Line | . 8.35
+331.0 | Fruitdale | . 8.47
+339.0 | Vinegar Bend | . 8.58
+354.0 | Citronelle | . 9.21
+383.0 | Prichard | . 10.04
+386.0 | Mobile | . 10.15
+
+@table t10bn T10b Jackson - Meridian - Mobile
+@cols 12 16
+@days daily daily
+@start 10.20a 3.30p
+@name 16 Gulf Coast Rebel
+@note motor 12
+@section A C
+0.0 | Mobile | . 3.30
+3.0 | Prichard | . 3.39
+32.0 | Citronelle | . 4.18
+47.0 | Vinegar Bend | . 4.39
+55.0 | Fruitdale | . 4.50
+63.0 | State Line | . 5.01
+71.0 | Buckatunna | . 5.13
+82.0 | Waynesboro | . 5.30
+96.0 | Shubuta | . 5.48
+109.0 | Quitman | . 6.05
+117.0 | Stonewall | . 6.17
+120.0 | Enterprise | . -
+135.0 | Meridian ar | . 6.45
+135.0 | Meridian lv | 10.20 7.00
+153.0 | Lauderdale | 10.52 -
+166.0 | Porterville | 11.16 -
+169.0 | Sucarnoochee | 11.23 -
+172.0 | Electric Mills | 11.28 -
+176.0 | Scooba | 11.36 -
+188.0 | Shuqualak | 11.59 -
+198.0 | Macon | 12.17 8.14
+206.0 | Brooksville | 12.33 -
+211.0 | Crawford | 12.43 -
+219.0 | Artesia ar | 1.00 8.42
+219.0 | Artesia lv | 1.20 8.55
+224.0 | Mayhew | 1.28 -
+233.0 | West Point | 1.45 9.17
+241.0 | Muldon | 2.01 -
+246.0 | Prairie | 2.10 -
+254.0 | Egypt | 2.25 -
+262.0 | Okolona | 2.45 10.00
+269.0 | Shannon | - -
+275.0 | Verona | - -
+279.0 | Tupelo ar | 3.20 10.22
+279.0 | Tupelo lv | 3.30 10.32
+293.0 | Guntown | 3.52 -
+298.0 | Baldwyn | 4.02 -
+309.0 | Booneville | 4.25 11.08
+316.0 | Rienzi | 4.40 -
+329.0 | Corinth ar | 5.01 11.30
+329.0 | Corinth lv | 5.15 11.40
+341.0 | Ramer | 5.34 -
+348.0 | Selmer | 5.46 12.04
+353.0 | Bethel Springs | 5.53 -
+369.0 | Henderson | 6.22 12.27
+375.0 | Pinson | 6.30 -
+386.0 | Jackson (Tenn.) | 6.55 12.55
+
+@table t11s T11 Jackson - New Orleans
+@cols 1
+@days daily
+@start 8.15p
+@name 1 The Rebel
+@section A C
+0.0 | Jackson (Tenn.) | 8.15
+4.0 | Bemis | -
+12.0 | Parkburg | -
+21.0 | Silerton | 8.53
+30.0 | Hornsby | 9.07
+34.0 | Serles | -
+38.0 | Lacy | -
+42.0 | Middleton | 9.28
+47.0 | Brownfield | 9.35
+50.0 | Walnut | 9.41
+54.0 | Tiplersville | -
+58.0 | Falkner | 9.54
+66.0 | Ripley | 10.08
+72.0 | Blue Mountain | 10.18
+77.0 | Cotton Plant | -
+85.0 | New Albany ar | 10.35
+85.0 | New Albany lv | 11.00
+96.0 | Ecru | 11.20
+104.0 | Pontotoc | 11.35
+109.0 | Algoma | -
+119.0 | Houlka | 11.58
+129.0 | Houston | 12.15
+137.0 | Woodland | 12.28
+140.0 | Mantee | 12.34
+145.0 | Dancy | -
+148.0 | Cumberland | -
+153.0 | Maben | 12.52
+155.0 | Mathiston | 12.58
+163.0 | Reform (Miss.) | -
+167.0 | Williams | -
+172.0 | Ackerman | 1.27
+176.0 | Tollison | -
+182.0 | High Point | -
+190.0 | Louisville ar | 2.00
+190.0 | Louisville lv | 2.10
+199.0 | Noxapater | 2.25
+204.0 | Stallo | -
+209.0 | Burnside | -
+215.0 | Philadelphia | 2.51
+223.0 | McDonald | -
+226.0 | Neshoba | -
+230.0 | Union ar | 3.12
+230.0 | Union lv | 3.28
+237.0 | Neville | 3.43
+239.0 | Kitchener | 3.46
+242.0 | Sebastopol | 3.52
+252.0 | Walnut Grove | 4.06
+257.0 | Tuscola | 4.14
+262.0 | Lena | 4.23
+269.0 | Ludlow | 4.34
+280.0 | Koch | 4.49
+282.0 | Goshen Springs | 4.54
+289.0 | Fannin | 5.05
+296.0 | Luckney | 5.15
+304.0 | Jackson (Miss.) ar | 5.30
+304.0 | Jackson (Miss.) lv | 6.15
+319.0 | Rosemary | -
+326.0 | Gatesville | 6.43
+336.0 | Georgetown | 6.59
+341.0 | Rockport | 7.05
+346.0 | Oma | -
+352.0 | Wanilla | 7.19
+358.0 | Monticello | 7.30
+375.0 | Whitebluff | 7.48
+380.0 | Morgantown | 7.58
+386.0 | West Columbia | 8.10
+405.0 | Angie | 8.33
+410.0 | Varnado | 8.40
+418.0 | Bogalusa ar | 8.49
+418.0 | Bogalusa lv | 9.00
+436.0 | Talisheek | 9.25
+455.0 | Slidell | 9.55
+489.0 | New Orleans | 10.59
+
+@table t11n T11 Jackson - New Orleans
+@cols 2
+@days daily
+@start 6.00p
+@name 2 The Rebel
+@section A C
+0.0 | New Orleans | 6.00
+34.0 | Slidell | 7.05
+53.0 | Talisheek | 7.27
+71.0 | Bogalusa ar | 7.50
+71.0 | Bogalusa lv | 7.55
+79.0 | Varnado | 8.05
+84.0 | Angie | 8.11
+103.0 | West Columbia | 8.38
+109.0 | Morgantown | 8.45
+114.0 | Whitebluff | 8.54
+131.0 | Monticello | 9.14
+137.0 | Wanilla | 9.25
+143.0 | Oma | -
+148.0 | Rockport | 9.37
+153.0 | Georgetown | 9.47
+163.0 | Gatesville | 9.59
+170.0 | Rosemary | -
+185.0 | Jackson (Miss.) ar | 10.30
+185.0 | Jackson (Miss.) lv | 10.50
+193.0 | Luckney | 11.05
+200.0 | Fannin | 11.17
+207.0 | Goshen Springs | 11.26
+209.0 | Koch | 11.31
+220.0 | Ludlow | 11.47
+227.0 | Lena | 11.58
+232.0 | Tuscola | 12.05
+237.0 | Walnut Grove | 12.15
+247.0 | Sebastopol | 12.29
+250.0 | Kitchener | 12.33
+252.0 | Neville | 12.36
+259.0 | Union ar | 12.52
+259.0 | Union lv | 1.08
+263.0 | Neshoba | -
+266.0 | McDonald | -
+274.0 | Philadelphia | 1.32
+280.0 | Burnside | -
+285.0 | Stallo | -
+290.0 | Noxapater | 1.54
+299.0 | Louisville ar | 2.10
+299.0 | Louisville lv | 2.30
+307.0 | High Point | -
+313.0 | Tollison | -
+317.0 | Ackerman | 3.06
+322.0 | Williams | -
+326.0 | Reform (Miss.) | -
+334.0 | Mathiston | 3.36
+336.0 | Maben | 3.40
+341.0 | Cumberland | -
+344.0 | Dancy | -
+349.0 | Mantee | 3.59
+352.0 | Woodland | 4.04
+360.0 | Houston | 4.21
+370.0 | Houlka | 4.38
+380.0 | Algoma | -
+385.0 | Pontotoc | 5.05
+393.0 | Ecru | 5.17
+404.0 | New Albany ar | 5.37
+404.0 | New Albany lv | 5.47
+412.0 | Cotton Plant | -
+417.0 | Blue Mountain | 6.07
+423.0 | Ripley | 6.18
+431.0 | Falkner | 6.30
+435.0 | Tiplersville | 6.37
+439.0 | Walnut | 6.43
+442.0 | Brownfield | 6.48
+447.0 | Middleton | 6.57
+451.0 | Lacy | -
+455.0 | Serles | -
+459.0 | Hornsby | 7.18
+468.0 | Silerton | 7.32
+477.0 | Parkburg | -
+485.0 | Bemis | -
+489.0 | Jackson (Tenn.) | 8.15
+
+@table t12s T12 Artesia - Tuscaloosa - Montgomery
+@cols 115
+@days daily
+@start 5.05a
+@name 115 Gulf Coast Rebel
+@section A C
+0.0 | Artesia | 5.05
+14.0 | Columbus | 5.41
+29.0 | Ethelsville | 6.03
+35.0 | McShan | 6.12
+43.0 | Reform | 6.26
+51.0 | Gordo | 6.40
+62.0 | Buhl | 6.57
+73.0 | Northport | 7.11
+74.0 | Tuscaloosa | 7.30
+87.0 | Duncanville | 7.50
+95.0 | Pearson | -
+101.0 | Eoline | -
+107.0 | Brent | 8.17
+109.0 | Centreville | 8.22
+123.0 | Lawley | 8.45
+131.0 | Maplesville | 8.58
+135.0 | Adams | -
+139.0 | Pletcher | -
+145.0 | Billingsley | 9.24
+155.0 | Joffre | -
+161.0 | Booth | -
+168.0 | Prattville | 10.00
+181.0 | Montgomery | 10.34
+
+@table t12n T12 Artesia - Tuscaloosa - Montgomery
+@cols 116
+@days daily
+@start 2.55p
+@name 116 Gulf Coast Rebel
+@section A C
+0.0 | Montgomery | 2.55
+13.0 | Prattville | 3.27
+20.0 | Booth | -
+26.0 | Joffre | -
+36.0 | Billingsley | 4.03
+42.0 | Pletcher | -
+46.0 | Adams | -
+50.0 | Maplesville | 4.26
+58.0 | Lawley | -
+72.0 | Centreville | 5.02
+74.0 | Brent | 5.07
+80.0 | Eoline | -
+86.0 | Pearson | -
+94.0 | Duncanville | -
+107.0 | Tuscaloosa | 6.05
+108.0 | Northport | 6.12
+119.0 | Buhl | 6.27
+130.0 | Gordo | 6.43
+138.0 | Reform | 6.58
+146.0 | McShan | 7.13
+152.0 | Ethelsville | 7.22
+167.0 | Columbus | 7.50
+181.0 | Artesia | 8.25
+
+@table t60s T60 Chicago & Illinois Midland: Pekin - Springfield
+@cols 5 7
+@days daily daily
+@start 9.30a 3.30p
+@section A C
+0.0 | Pekin | 9.30 3.30
+1.4 | Crescent | - -
+2.4 | Powerton | 9.44 3.44
+3.8 | Stoehrs | 9.46 3.46
+8.9 | Parkland | 9.52 3.52
+11.9 | Manito | 9.56 3.56
+14.7 | Union (Ill.) | 10.00 4.00
+16.6 | Forest City | 10.04 4.04
+19.5 | Bishop | 10.08 4.08
+22.7 | Topeka | 10.13 4.13
+25.9 | Eckard | 10.18 4.18
+26.8 | Cimco Farm | 10.20 4.20
+28.5 | Quiver | 10.28 4.28
+30.9 | Havana | 10.34 4.34
+34.9 | Kelsey | 10.40 4.40
+36.7 | Long Branch | 10.42 4.42
+39.5 | Conover | 10.45 4.45
+41.4 | Kilbourne | 10.48 4.48
+45.6 | Oakford | 10.55 4.55
+49.3 | Atterberry | 11.02 5.02
+53.0 | Hill Top | 11.07 5.07
+55.1 | Petersburg (CIM) | 11.12 5.12
+59.1 | Tice | 11.19 5.19
+63.4 | Athens | 11.26 5.26
+65.2 | Barr | 11.29 5.29
+66.7 | Cantrall | 11.32 5.32
+70.3 | Andrew | 11.37 5.37
+74.7 | Shops | - -
+75.9 | Springfield (CIM) | 11.45 5.45
+
+@table t60n T60 Chicago & Illinois Midland: Pekin - Springfield
+@cols 6 8
+@days daily daily
+@start 7.00a 1.00p
+@section A C
+0.0 | Springfield (CIM) | 7.00 1.00
+1.2 | Shops | - -
+5.6 | Andrew | 7.09 1.09
+9.2 | Cantrall | 7.15 1.15
+10.7 | Barr | 7.18 1.18
+12.5 | Athens | 7.21 1.21
+16.8 | Tice | 7.28 1.28
+20.8 | Petersburg (CIM) | 7.39 1.39
+22.9 | Hill Top | 7.44 1.44
+26.6 | Atterberry | 7.50 1.50
+30.3 | Oakford | 7.57 1.57
+34.5 | Kilbourne | 8.04 2.04
+36.4 | Conover | 8.07 2.07
+39.2 | Long Branch | 8.11 2.11
+41.0 | Kelsey | 8.13 2.13
+45.0 | Havana | 8.24 2.24
+47.4 | Quiver | 8.28 2.28
+49.1 | Cimco Farm | 8.36 2.36
+50.0 | Eckard | 8.38 2.38
+53.2 | Topeka | 8.43 2.43
+56.4 | Bishop | 8.48 2.48
+59.3 | Forest City | 8.53 2.53
+61.2 | Union (Ill.) | 8.56 2.56
+64.0 | Manito | 9.01 3.01
+67.0 | Parkland | 9.06 3.06
+72.1 | Stoehrs | 9.12 3.12
+73.5 | Powerton | 9.14 3.14
+74.5 | Crescent | - -
+75.9 | Pekin | 9.20 3.20

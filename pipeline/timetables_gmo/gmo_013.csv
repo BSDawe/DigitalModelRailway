@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger
+#train col=c1 num=7 dir=down days="daily" kind=passenger
+#train col=c2 num=6 dir=up days="daily" kind=passenger
+#train col=c3 num=8 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Pekin, Ill.|GMO_PEKIN_IL",1,E,10.30a,4.30p,10.20a,4.20p
+2.4,"Powerton, Ill.|GMO_POWERTON_IL",0,E,10.44a,4.44p,10.14a,4.14p
+3.8,"Stoehrs, Ill.|GMO_STOEHRS_IL",0,E,10.46a,4.46p,10.12a,4.12p
+8.9,"Parkland, Ill.|GMO_PARKLAND_IL",0,E,10.52a,4.52p,10.06a,4.06p
+11.9,"Manito, Ill.|GMO_MANITO_IL",0,E,10.56a,4.56p,10.01a,4.01p
+14.7,"Union, Ill.|GMO_UNION_IL",0,E,11.00a,5.00p,9.56a,3.56p
+16.6,"Forest City, Ill.|GMO_FOREST_CITY_IL",0,E,11.04a,5.04p,9.53a,3.53p
+19.5,"Bishop, Ill.|GMO_BISHOP_IL",0,E,11.08a,5.08p,9.48a,3.48p
+22.7,"Topeka, Ill.|GMO_TOPEKA_IL",0,E,11.13a,5.13p,9.43a,3.43p
+25.9,"Eckard, Ill.|GMO_ECKARD_IL",0,E,11.18a,5.18p,9.38a,3.38p
+26.8,"Cimco Farm, Ill.|GMO_CIMCO_FARM_IL",0,E,11.20a,5.20p,9.36a,3.36p
+28.5,"Quiver, Ill.|GMO_QUIVER_IL",0,E,11.28a,5.28p,9.28a,3.28p
+30.9,"Havana, Ill.|GMO_HAVANA_IL",1,E,11.34a,5.34p,9.24a,3.24p
+34.9,"Kelsey, Ill.|GMO_KELSEY_IL",0,E,11.40a,5.40p,9.13a,3.13p
+36.7,"Long Branch, Ill.|GMO_LONG_BRANCH_IL",0,E,11.42a,5.42p,9.11a,3.11p
+39.5,"Conover, Ill.|GMO_CONOVER_IL",0,E,11.45a,5.45p,9.07a,3.07p
+41.4,"Kilbourne, Ill.|GMO_KILBOURNE_IL",0,E,11.48a,5.48p,9.04a,3.04p
+45.6,"Oakford, Ill.|GMO_OAKFORD_IL",0,E,11.55a,5.55p,8.57a,2.57p
+49.3,"Atterberry, Ill.|GMO_ATTERBERRY_IL",0,E,12.02p,6.02p,8.50a,2.50p
+53.0,"Hill Top, Ill.|GMO_HILL_TOP_IL",0,E,12.07p,6.07p,8.44a,2.44p
+55.1,"Petersburg, Ill.|CIM_PETERSBURG_IL",0,E,12.12p,6.12p,8.39a,2.39p
+59.1,"Tice, Ill.|GMO_TICE_IL",0,E,12.19p,6.19p,8.28a,2.28p
+63.4,"Athens, Ill.|GMO_ATHENS_IL",0,E,12.26p,6.26p,8.21a,2.21p
+65.2,"Barr, Ill.|GMO_BARR_IL",0,E,12.29p,6.29p,8.18a,2.18p
+66.7,"Cantrall, Ill.|GMO_CANTRALL_IL",0,E,12.32p,6.32p,8.15a,2.15p
+70.3,"Andrew, Ill.|GMO_ANDREW_IL",0,E,12.37p,6.37p,8.09a,2.09p
+75.9,"Springfield, Ill.|CIM_SPRINGFIELD_IL",1,E,12.45p,6.45p,8.00a,2.00p

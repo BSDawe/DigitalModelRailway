@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 December 2026 (Version 575). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 December 2026 (Version 576). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -165,6 +165,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `nc_build` | nc_001 ... nc_010 (Nashville, Chattanooga & St. Louis) | ln_build, sou_build, ic_build, ssw_build | tools/nc_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/nc_lines.py > timetables_nc/; traces/nc/ (tools/nc_import.py, tools/nc_hosts.py) |
 | `wpr_build` | wpr_001 ... wpr_006 (West Point Route: Atlanta & West Point and Western Railway of Alabama; Georgia Railroad) | cofg_build, sou_build, ln_build | tools/wpr_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/wpr_lines.py > timetables_wpr/; traces/wpr/ (tools/wpr_import.py, tools/wpr_hosts.py, which also gives cofg_build its way East Point - Atlanta) |
 | `acl_build` | acl_001 ... (Atlantic Coast Line; Charleston & Western Carolina, Columbia, Newberry & Laurens, Clinchfield, Georgia Northern, Georgia, Ashburn, Sylvester & Camilla, Albany & Northern, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama, Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western, Florida East Coast) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build | tools/acl_gen/tables1 - 3.txt > gen.py > pts.py > make_lines.py > tools/acl_lines.py (ROAD: which table is whose) > timetables_acl/; traces/acl/ (tools/acl_import.py: KMZs and state maps, tools/acl_hosts.py). Trip ids ACLR-n: rfp_build has ACL-n |
+| `gmo_build` | gmo_001 ... gmo_013 (Gulf, Mobile & Ohio; gmo_013 Chicago & Illinois Midland) | sal_build, cbq_build, wab_build, nc_build, prr_build, atsf_build, sou_build, ln_build ... (steps.json) | tools/gmo_gen/tables1 - 2.txt > gen.py > pts.py (points.json, principal.txt; hand.json) > make_lines.py > tools/gmo_lines.py > timetables_gmo/; traces/gmo/ (tools/gmo_import.py KMZs, tools/gmo_hosts.py) |
 | `sal_build` | sal_001 ... sal_029 (Seaboard Air Line; Macon, Dublin & Savannah, Savannah & Atlanta, Aberdeen & Rockfish, Cadiz, Smoky Mountain, Fernwood, Columbia & Gulf, Rockdale, Sandow & Southern, Alabama, Tennessee & Northern, Tennessee Railroad) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build, acl_build, ln_build | tools/sal_gen/tables1 - 3.txt > gen.py > pts.py (points.json, principal.txt; hand.json) > make_lines.py > tools/sal_lines.py > timetables_sal/; traces/sal/ (tools/sal_import.py KMZs, tools/sal_hosts.py) |
 | `cnw_build` | cnw_001 ... cnw_101 (Chicago & North Western; Chicago, St. Paul, Minneapolis & Omaha), kind x | up_build, sk_build, cbq_build, milw_build, ri_build, gnmw_build, wab_build | tools/cnw_gen/tables1 - 8.txt > gen.py > pts.py (points.json, principal.txt; hand.json: points by hand, 'base|station' for one table) > make_lines.py > tools/cnw_lines.py > timetables_cnw/; traces/cnw/system/ (tools/cnw_sys_import.py KMZ, tools/cnw_hosts.py) |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
@@ -507,6 +508,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 576: the Gulf, Mobile & Ohio with the Alton, and the Chicago & Illinois Midland (gmo_build); the Southern into the Terminal Station at Mobile.
 - 575: the planner lists slower through trains too (the Sunbeam).
 - 574: the Seaboard Air Line (sal_build, 29 lines, 84 trains) with the Macon, Dublin & Savannah and eight short lines, joined to New York and New Orleans.
 - 573: Duluth: the C. & N. W.'s own depot on Brendan's trace, the D. W. & P. (C. N.) trains into it instead of Union Depot.

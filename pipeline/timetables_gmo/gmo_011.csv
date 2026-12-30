@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="ex Sun" kind=motor
+#train col=c1 num=34 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Roodhouse, Ill.|GMO_ROODHOUSE_IL",1,E,3.40p,12.40p
+3.0,"White Hall, Ill.|GMO_WHITE_HALL_IL",0,E,3.50p,12.30p
+8.0,"Berdan, Ill.|GMO_BERDAN_IL",0,E,4.00p,12.22p
+12.0,"Carrollton, Ill.|GMO_CARROLLTON_IL",0,E,4.10p,12.15p
+20.0,"Kane, Ill.|GMO_KANE_IL",0,E,4.22p,11.57a
+25.0,"Jerseyville, Ill.|GMO_JERSEYVILLE_IL",1,E,4.34p,11.47a
+31.0,"Delhi, Ill.|GMO_DELHI_IL",0,E,4.45p,11.32a
+39.0,"Godfrey, Ill.|GMO_GODFREY_IL",1,E,5.00p,11.20a

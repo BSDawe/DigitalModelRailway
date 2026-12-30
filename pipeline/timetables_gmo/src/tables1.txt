@@ -1,0 +1,420 @@
+# written by tools/gmo_gen/gen.py
+
+@table t01s T1 Chicago - Springfield - St. Louis
+@cols 9 7 505 5 3 17 173 1 19
+@days daily daily Mon,Tue,Wed,Thu,Fri exSun daily Mon,Tue,Wed,Thu,Fri Sat daily daily
+@start 11.59p 11.30p 6.55p 5.00p 4.50p 4.15p 12.30p 11.45a 8.25a
+@name 9 The Midnight Special
+@name 7 The Advance Midnight Special
+@name 3 The Abraham Lincoln
+@name 1 The Alton Limited
+@name 19 The Ann Rutledge
+@section A C
+0.0 | Chicago | 11.59 11.30 6.55 5.00 4.50 4.15 12.30 11.45 8.25
+2.6 | Halsted Street | - - - 5.08 - 4.23 12.38 - -
+5.2 | Brighton Park | - - - 5.15 - 4.27 12.44 - -
+10.3 | Glenn | - - - - - - - - -
+11.9 | Summit | - - - 5.24 - 4.35 12.54 - -
+17.5 | Willow Springs | - - - 5.31 - 4.42 1.03 - -
+25.3 | Lemont | - - 7.30 5.40 - 4.51 1.14 - -
+32.9 | Lockport | - - 7.41 5.52 - 5.07 1.24 - -
+35.8 | State Prison | - - - - - - 1.30 - -
+37.2 | Joliet | - 12.20 7.48 6.03 5.30 5.20 1.35 12.25 9.05
+45.8 | Elwood | - - - - - . . - -
+52.5 | Wilmington | - - - 6.23 - . . - -
+57.3 | Braidwood | - - - 6.29 - . . - -
+61.2 | Braceville | - - - - - . . - -
+64.5 | Gardner | - - - 6.37 - . . - -
+73.6 | Dwight | - 1.05 8.29 6.49 - . . - 9.41
+81.7 | Odell | - - - - - . . - -
+86.9 | Cayuga | - - - - - . . - -
+91.9 | Pontiac | 1.55 1.26 8.48 7.11 - . . - 10.02
+97.7 | Ocoya | - - - - - . . - -
+102.3 | Chenoa | - - - 7.23 - . . - -
+110.3 | Lexington | - - 9.07 7.33 - . . - -
+118.2 | Towanda | - - - - - . . - -
+124.1 | Normal | - - - 7.52 - . . - -
+126.6 | Bloomington ar | - 2.05 - - 6.54 . . 1.48 10.38
+126.6 | Bloomington lv | 3.15 2.20 9.35 8.10 6.57 . . 1.53 10.41
+132.2 | Shirley | - - - - - . . - -
+136.3 | Funk's Grove | - - - - - . . - -
+140.9 | McLean | - - - - - . . - -
+145.8 | Atlanta | - - - - - . . - -
+149.7 | Lawndale | - - - - - . . - -
+156.4 | Lincoln | - 3.03 10.05 8.40 7.26 . . - 11.10
+163.4 | Broadwell | - - - - - . . - -
+167.3 | Elkhart | - - - - - . . - -
+173.0 | Williamsville | - - - - - . . - -
+177.6 | Sherman | - - - - - . . - -
+185.1 | Springfield ar | - 3.40 - - 7.56 . . 2.50 11.40
+185.1 | Springfield lv | 4.40 4.00 10.55 9.30 7.59 . . 2.53 11.45
+194.5 | Chatham | - - - - - . . - -
+200.6 | Auburn | - - - - - . . - -
+204.3 | Thayer | - - - - - . . - -
+207.0 | Virden | - - - - - . . - -
+210.8 | Girard | - - - - - . . - -
+214.5 | Nilwood | - - - - - . . - -
+223.8 | Carlinville | - 4.56 11.36 10.12 - . . - 12.23
+229.7 | Macoupin | - - - - - . . - -
+234.2 | Plainview | - - - - - . . - -
+238.3 | Shipman | - - - - - . . - -
+243.2 | Miles | - - - - - . . - -
+246.0 | Brighton | - - - - - . . - -
+252.1 | Godfrey | - - - - - . . - -
+257.0 | Alton | 6.37 6.00 12.14 10.50 9.07 . . 4.03 12.55
+262.8 | Wood River | - - - - - . . - -
+274.9 | Granite City | - 6.38 - - 9.30 . . - -
+282.9 | Washington Avenue (levee) | 7.32 6.57 - - 9.49 . . 4.44 1.35
+283.9 | St. Louis | 7.43 7.08 1.15 11.55 10.00 . . 4.55 1.45
+
+@table t01n T1 Chicago - Springfield - St. Louis
+@cols 16 524 24 2 4 6 18 8 10
+@days exSun Mon,Tue,Wed,Thu,Fri exSun daily daily daily daily daily daily
+@start 5.25a 5.00a 5.00a 8.58a 11.55a 2.45p 4.30p 11.45p 12.30a
+@name 2 The Abraham Lincoln
+@name 4 The Alton Limited
+@name 6 The Prairie State Express
+@name 18 The Ann Rutledge
+@name 8 The Advance Midnight Special
+@name 10 The Midnight Special
+@section A C
+0.0 | St. Louis | . . . 8.58 11.55 2.45 4.30 11.45 12.30
+1.0 | Washington Avenue (levee) | . . . 9.06 12.03 2.53 4.38 - -
+9.0 | Granite City | . . . - - - 4.52 12.12 -
+21.1 | Wood River | . . . - - - - - -
+26.9 | Alton | . . . 9.38 12.37 3.32 5.10 12.36 -
+31.8 | Godfrey | . . . - - - - - -
+37.9 | Brighton | . . . - - - - - -
+40.7 | Miles | . . . - - - - - -
+45.6 | Shipman | . . . - - - - - -
+49.7 | Plainview | . . . - - - - - -
+54.2 | Macoupin | . . . - - - - - -
+60.1 | Carlinville | . . . - 1.12 4.12 - 1.18 -
+69.4 | Nilwood | . . . - - - - - -
+73.1 | Girard | . . . - - - - - -
+76.9 | Virden | . . . - - - - - -
+79.6 | Thayer | . . . - - - - - -
+83.3 | Auburn | . . . - - - - - -
+89.4 | Chatham | . . . - - - - - -
+98.8 | Springfield ar | . . . 10.46 1.50 4.55 6.18 2.05 -
+98.8 | Springfield lv | . 5.00 5.00 10.48 1.54 5.05 6.21 2.18 3.03
+106.3 | Sherman | . - - - - - - - -
+110.9 | Williamsville | . 5.18 5.18 - - - - - -
+116.6 | Elkhart | . 5.25 5.25 - - - - - -
+120.5 | Broadwell | . 5.30 5.30 - - - - - -
+127.5 | Lincoln | . 5.40 5.40 11.14 - 5.40 6.48 - 3.50
+134.2 | Lawndale | . 5.49 5.49 - - - - - -
+138.1 | Atlanta | . 5.55 5.55 - - - - - -
+143.0 | McLean | . 6.02 6.02 - - - - - -
+147.6 | Funk's Grove | . - - - - - - - -
+151.7 | Shirley | . 6.13 6.13 - - - - - -
+157.3 | Bloomington ar | . - - 11.48 2.50 6.25 7.18 3.35 -
+157.3 | Bloomington lv | . 6.30 6.40 11.51 2.55 6.35 7.23 3.50 4.40
+159.8 | Normal | . - 6.49 - - - - - -
+165.7 | Towanda | . - 6.56 - - - - - -
+173.6 | Lexington | . - 7.05 - - - - - -
+181.6 | Chenoa | . - 7.16 - - 7.02 - - -
+186.2 | Ocoya | . - - - - - - - -
+192.0 | Pontiac | . 7.10 7.34 - 3.30 7.14 - - 5.21
+197.0 | Cayuga | . - - - - - - - -
+202.2 | Odell | . - 7.45 - - - - - -
+210.3 | Dwight | . 7.32 7.55 - - 7.38 - - 5.45
+219.4 | Gardner | . - 8.07 - - - - - -
+222.7 | Braceville | . - - - - - - - -
+226.6 | Braidwood | . - 8.19 - - - - - -
+231.4 | Wilmington | . - 8.28 - - - - - -
+238.1 | Elwood | . - 8.39 - - - - - -
+246.7 | Joliet | 5.25 8.17 9.20 1.19 4.27 8.27 8.50 - 6.40
+248.1 | State Prison | - - - - - - - - -
+251.0 | Lockport | 5.32 8.23 9.32 - - - - - -
+258.6 | Lemont | 5.41 8.31 9.47 - - - - - -
+266.4 | Willow Springs | 5.52 - 9.54 - - - - - -
+272.0 | Summit | 6.01 - 10.25 - - - - - -
+273.6 | Glenn | 6.03 - - - - - - - -
+278.7 | Brighton Park | 6.12 - - - - - - - -
+281.3 | Halsted Street | 6.18 - - - - - - - -
+283.9 | Chicago | 6.28 9.15 11.10 2.08 5.15 9.30 9.40 6.30 7.45
+
+@table t01bs T1b Chicago - St. Louis by the Eads Bridge (Nos. 11 and 12)
+@cols 11
+@days exSun
+@start 8.45a
+@section A C
+0.0 | Chicago | 8.45
+2.6 | Halsted Street | 8.53
+5.2 | Brighton Park | 8.58
+10.3 | Glenn | 9.05
+11.9 | Summit | 9.07
+25.3 | Lemont | 9.24
+32.9 | Lockport | 9.35
+37.2 | Joliet | 9.45
+45.8 | Elwood | 10.00
+52.5 | Wilmington | 10.09
+57.3 | Braidwood | 10.16
+61.2 | Braceville | 10.22
+64.5 | Gardner | 10.30
+73.6 | Dwight | 10.42
+81.7 | Odell | 10.55
+86.9 | Cayuga | 11.02
+91.9 | Pontiac | 11.10
+97.7 | Ocoya | 11.17
+102.3 | Chenoa | 11.24
+110.3 | Lexington | 11.35
+118.2 | Towanda | 11.44
+124.1 | Normal | 11.54
+126.6 | Bloomington ar | 12.05
+126.6 | Bloomington lv | 12.35
+132.2 | Shirley | 12.42
+136.3 | Funk's Grove | 12.48
+140.9 | McLean | 12.53
+145.8 | Atlanta | 1.01
+156.4 | Lincoln | 1.18
+163.4 | Broadwell | 1.29
+167.3 | Elkhart | 1.37
+173.0 | Williamsville | 1.46
+185.1 | Springfield ar | 2.15
+185.1 | Springfield lv | 2.30
+194.5 | Chatham | 2.48
+200.6 | Auburn | 3.19
+204.3 | Thayer | -
+207.0 | Virden | 3.27
+210.8 | Girard | 3.32
+214.5 | Nilwood | 3.41
+223.8 | Carlinville | 3.59
+229.7 | Macoupin | 4.17
+234.2 | Plainview | 4.25
+238.3 | Shipman | 4.32
+246.0 | Brighton | 4.45
+252.1 | Godfrey | 5.20
+257.0 | Alton | 5.30
+262.8 | Wood River | 5.38
+274.9 | Granite City | 6.10
+278.0 | Venice | 6.17
+280.8 | East St. Louis | 6.45
+282.9 | Washington Avenue | 6.54
+283.9 | St. Louis | 7.05
+
+@table t01bn T1b Chicago - St. Louis by the Eads Bridge (Nos. 11 and 12)
+@cols 12
+@days exSun
+@start 7.45a
+@section A C
+0.0 | St. Louis | 7.45
+1.0 | Washington Avenue | 7.54
+3.1 | East St. Louis | 8.09
+5.9 | Venice | 8.26
+9.0 | Granite City | 8.32
+21.1 | Wood River | 8.45
+26.9 | Alton | 8.57
+31.8 | Godfrey | 10.00
+37.9 | Brighton | 10.15
+45.6 | Shipman | 10.30
+49.7 | Plainview | 10.38
+54.2 | Macoupin | 10.44
+60.1 | Carlinville | 10.58
+69.4 | Nilwood | 11.10
+73.1 | Girard | 11.18
+76.9 | Virden | 11.24
+79.6 | Thayer | 11.30
+83.3 | Auburn | 11.38
+89.4 | Chatham | 11.48
+98.8 | Springfield | 12.10
+110.9 | Williamsville | .
+116.6 | Elkhart | .
+120.5 | Broadwell | .
+127.5 | Lincoln | .
+138.1 | Atlanta | .
+143.0 | McLean | .
+147.6 | Funk's Grove | .
+151.7 | Shirley | .
+157.3 | Bloomington | .
+159.8 | Normal | .
+165.7 | Towanda | .
+173.6 | Lexington | .
+181.6 | Chenoa | .
+186.2 | Ocoya | .
+192.0 | Pontiac | .
+197.0 | Cayuga | .
+202.2 | Odell | .
+210.3 | Dwight | .
+219.4 | Gardner | .
+222.7 | Braceville | .
+226.6 | Braidwood | .
+231.4 | Wilmington | .
+238.1 | Elwood | .
+246.7 | Joliet | .
+251.0 | Lockport | .
+258.6 | Lemont | .
+272.0 | Summit | .
+273.6 | Glenn | .
+278.7 | Brighton Park | .
+281.3 | Halsted Street | .
+283.9 | Chicago | .
+
+@table t02s T2 Bloomington - Jacksonville - Roodhouse
+@cols 27 21
+@days exSun exSun
+@start 2.30p 8.10a
+@note motor 27 21
+@section A C
+0.0 | Bloomington | 2.30 8.10
+6.2 | Covel | 2.40 8.20
+12.2 | Stanford | 2.49 8.30
+17.2 | Minier | 2.57 8.39
+22.5 | Hopedale | 3.06 8.50
+26.3 | Brownwood | 3.11 8.55
+30.7 | Delavan | 3.19 9.05
+36.4 | San Jose | 3.28 9.16
+39.1 | Natrona | 3.32 9.20
+44.9 | Mason City | 3.43 9.31
+53.3 | Greenview | 3.56 9.44
+56.5 | Curtis | 4.02 9.49
+61.1 | Petersburg | 4.11 9.59
+68.3 | Tallula | 4.23 10.11
+73.7 | Ashland | 4.33 10.22
+76.4 | Prentice | 4.39 10.28
+82.2 | Sinclair | 4.50 10.38
+89.2 | Jacksonville | 5.10 11.00
+96.8 | Woodson | 5.25 11.14
+102.4 | Murrayville | 5.33 11.22
+108.0 | Manchester | 5.44 11.30
+112.8 | Roodhouse | 5.55 11.40
+
+@table t02n T2 Bloomington - Jacksonville - Roodhouse
+@cols 20 28
+@days exSun exSun
+@start 2.45p 8.00a
+@note motor 20 28
+@section A C
+0.0 | Roodhouse | 2.45 8.00
+4.8 | Manchester | 2.54 8.09
+10.4 | Murrayville | 3.03 8.18
+16.0 | Woodson | 3.09 8.25
+23.6 | Jacksonville | 3.26 8.38
+30.6 | Sinclair | 3.37 8.50
+36.4 | Prentice | 3.46 9.00
+39.1 | Ashland | 3.50 9.06
+44.5 | Tallula | 4.00 9.18
+51.7 | Petersburg | 4.11 9.30
+56.3 | Curtis | 4.23 9.37
+59.5 | Greenview | 4.30 9.44
+67.9 | Mason City | 4.42 9.55
+73.7 | Natrona | 4.52 10.02
+76.4 | San Jose | 4.58 10.07
+82.1 | Delavan | 5.08 10.17
+86.5 | Brownwood | 5.16 10.24
+90.3 | Hopedale | 5.23 10.31
+95.6 | Minier | 5.33 10.41
+100.6 | Stanford | 5.42 10.51
+106.6 | Covel | 5.53 11.03
+112.8 | Bloomington | 6.05 11.15
+
+@table t02bs T2b Springfield - Roodhouse - Kansas City
+@cols 33 M197 23 21
+@days daily Mon,Wed,Fri daily exSun
+@start 2.19p 6.30a 11.15p 12.01p
+@note motor 21
+@section A C
+0.0 | Springfield | . . 11.15 .
+36.6 | Murrayville | . . 12.11 .
+47.0 | Roodhouse ar | . . 12.27 .
+47.0 | Roodhouse lv | . . 12.35 12.01
+52.5 | Drake | . . - 12.12
+56.4 | Hillview | . . - 12.18
+61.0 | Pearl | . . - 12.24
+66.2 | Straut | . . - 12.33
+70.7 | Nebo | . . 1.09 12.40
+75.4 | Pleasant Hill | . . 1.15 12.48
+84.9 | Louisiana | . . 1.35 1.10
+92.1 | Vera | . . - 1.20
+96.6 | Bowling Green | . . 1.54 1.30
+103.7 | Curryville | . . - 1.43
+112.1 | Vandalia | . . 2.19 1.58
+117.4 | Farber | . . - 2.08
+121.6 | Laddonia | . . - 2.15
+126.5 | Rush Hill | . . - 2.21
+135.6 | Mexico | 2.19 . 3.18 2.45
+141.2 | Thompson | - . - 2.55
+149.8 | Centralia | 2.37 . 3.44 3.07
+155.4 | Larrabee | - . - -
+161.8 | Clark | - . - 3.26
+171.3 | Higbee | - . 4.13 3.42
+176.0 | Yates | - . - 3.52
+182.2 | Armstrong | - . - 4.01
+186.4 | Steinmetz | - . - 4.08
+191.3 | Glasgow | 3.22 . 4.38 4.18
+200.3 | Gilliam | - . - 4.35
+203.4 | Slater ar | 3.34 . 5.00 4.45
+203.4 | Slater lv | 3.37 6.30 5.05 4.55
+207.9 | Norton | - 6.45 - 5.03
+214.3 | Marshall | 3.50 7.45 5.20 5.17
+219.7 | Shackelford | - 8.05 - 5.25
+225.2 | Mt. Leonard | - 8.15 - 5.33
+230.4 | Blackburn | - 8.30 - 5.41
+233.9 | Alma | - 8.50 - 5.47
+239.0 | Corder | - 9.18 - 5.55
+243.7 | Higginsville | 4.24 9.45 6.05 6.05
+250.7 | Mayview | - 10.45 - 6.17
+258.2 | Odessa | - 11.20 6.30 6.32
+265.1 | Bates City | - . - 6.45
+268.6 | Oak Grove | - . - 6.52
+272.7 | Grain Valley | - . - 7.00
+277.4 | Blue Springs | - . - 7.08
+281.9 | Selsa | - . - 7.15
+288.2 | Independence | 5.17 . 7.18 7.38
+297.9 | Kansas City | 5.35 . 7.40 8.00
+
+@table t02bn T2b Springfield - Roodhouse - Kansas City
+@cols 20 22 M196 32
+@days exSun daily Tue,Thu,Sat daily
+@start 6.30a 11.00p 11.20a 8.30a
+@note motor 20
+@section A C
+0.0 | Kansas City | 6.30 11.00 . 8.30
+9.7 | Independence | 6.50 11.25 . 8.48
+16.0 | Selsa | 7.06 - . -
+20.5 | Blue Springs | 7.18 - . -
+25.2 | Grain Valley | 7.25 - . -
+29.3 | Oak Grove | 7.32 - . -
+32.8 | Bates City | 7.38 - . -
+39.7 | Odessa | 7.45 12.13 11.20 -
+47.2 | Mayview | 7.58 - 11.45 -
+54.2 | Higginsville | 8.15 12.39 12.15 9.42
+58.9 | Corder | 8.23 - 12.40 -
+64.0 | Alma | 8.33 - 1.00 -
+67.5 | Blackburn | 8.40 - 1.15 -
+72.7 | Mt. Leonard | 8.48 - 1.30 -
+78.2 | Shackelford | 8.56 - 1.45 -
+83.6 | Marshall | 9.10 1.28 2.10 10.16
+90.0 | Norton | 9.18 - 2.40 -
+94.5 | Slater ar | 9.25 1.47 2.55 -
+94.5 | Slater lv | 9.30 1.56 . 10.30
+97.6 | Gilliam | 9.35 - . -
+106.6 | Glasgow | 9.53 2.13 . 10.43
+111.5 | Steinmetz | 10.00 - . -
+115.7 | Armstrong | 10.07 - . -
+121.9 | Yates | 10.16 - . -
+126.6 | Higbee | 10.24 2.40 . -
+136.1 | Clark | 10.45 - . -
+142.5 | Larrabee | - - . -
+148.1 | Centralia | 11.07 3.09 . -
+156.7 | Thompson | 11.19 - . -
+162.3 | Mexico | 11.40 3.40 . 11.46
+171.4 | Rush Hill | 11.55 - . .
+176.3 | Laddonia | 12.03 - . .
+180.5 | Farber | 12.11 - . .
+185.8 | Vandalia | 12.23 4.20 . .
+194.2 | Curryville | 12.40 - . .
+201.3 | Bowling Green | 12.52 4.42 . .
+205.8 | Vera | 1.01 - . .
+213.0 | Louisiana | 1.10 5.04 . .
+222.5 | Pleasant Hill | 1.32 5.17 . .
+227.2 | Nebo | 1.40 5.23 . .
+231.7 | Straut | 1.48 - . .
+236.9 | Pearl | 1.59 - . .
+241.5 | Hillview | 2.07 - . .
+245.4 | Drake | 2.14 - . .
+250.9 | Roodhouse ar | 2.30 6.00 . .
+250.9 | Roodhouse lv | . 6.15 . .
+261.3 | Murrayville | . 6.29 . .
+297.9 | Springfield | . 7.25 . .

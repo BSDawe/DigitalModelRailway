@@ -19,8 +19,7 @@ add('Seaboard_Air_Line.kmz', 'S', {i: 'mds' if i in (107, 108) else 'sal' for i 
 add('Savannah_and_Atlanta.kmz', 'V', {i: 'sna' for i in (0, 1, 2, 3, 4, 5, 6, 10, 11)}); add('Fernwood_Columbia_and_Gulf.kmz', 'F', {i: 'fcg' for i in range(4)})
 add('Florida_State_Map.kmz', 'B', {257: 'sal', 256: 'sal', 261: 'sal', 262: 'sal'}); add('North_Carolina_State_Map.kmz', 'N', {225: 'arf'}); add('Kentucky_State_Map.kmz', 'K', {427: 'cadz'})
 add('Tennessee_State_Map.kmz', 'T', {502: 'smk', 383: 'ln', 385: 'ln', 386: 'ln', **{i: 'tnrr' for i in (532, 533, 534, 535, 536, 537, 539, 543)}}); add('Texas_State_Map.kmz', 'X', {1378: 'rss'})
-add('Alabama_State_Map.kmz', 'A', {955: 'atn', 956: 'atn', 957: 'atn', 958: 'atn', 960: 'atn'}); add('Mississippi_State_Map.kmz', 'M', {900: 'fcg'})
-# M900, Foxworth - Columbia, is the Gulf, Mobile & Ohio's: its owner's colour when that railway is on the map
+add('Alabama_State_Map.kmz', 'A', {955: 'atn', 956: 'atn', 957: 'atn', 958: 'atn', 960: 'atn'}); add('Mississippi_State_Map.kmz', 'M', {900: 'gmo'})
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price)', features=F), open(os.path.join(H, 'traces', 'sal', 'sal.geojson'), 'w')); print(len(F), 'pieces')
 for f in F:
     if f['properties']['name'].split('#')[-1][0] != 'S': print(f['properties'], f['geometry']['coordinates'][0], f['geometry']['coordinates'][-1])

@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=111 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=110 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Dwight, Ill.|GMO_DWIGHT_IL",1,E,9.30a,2.15p
+6.6,"Nevada, Ill.|GMO_NEVADA_IL",0,E,9.50a,1.45p
+13.9,"Blackstone, Ill.|GMO_BLACKSTONE_IL",0,E,10.10a,1.20p
+22.1,"Streator, Ill.|GMO_STREATOR_IL",1,E,11.20a,12.35p
+26.3,"Munster, Ill.|GMO_MUNSTER_IL",0,E,11.30a,12.00p
+29.5,"Garfield, Ill.|GMO_GARFIELD_IL",0,E,11.40a,11.50a
+34.9,"Wenona, Ill.|GMO_WENONA_IL",0,E,12.05p,11.30a
+37.9,"Evans, Ill.|GMO_EVANS_IL",0,E,12.15p,11.15a
+40.6,"Custer, Ill.|GMO_CUSTER_IL",0,E,12.22p,11.10a
+44.3,"Varna, Ill.|GMO_VARNA_IL",0,E,12.30p,11.00a
+48.3,"La Rose, Ill.|GMO_LA_ROSE_IL",0,E,1.00p,10.40a
+53.6,"Washburn, Ill.|GMO_WASHBURN_IL",0,E,1.20p,10.30a
+56.9,"Low Point, Ill.|GMO_LOW_POINT_IL",0,E,1.30p,10.15a
+58.7,"Cazenovia, Ill.|GMO_CAZENOVIA_IL",0,E,1.40p,10.05a
+63.1,"Metamora, Ill.|GMO_METAMORA_IL",1,E,1.55p,9.50a
+69.6,"Washington, Ill.|GMO_WASHINGTON_IL",1,E,2.30p,9.30a

@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=115 dir=down days="daily" kind=passenger name="Gulf Coast Rebel"
+#train col=c1 num=116 dir=up days="daily" kind=passenger name="Gulf Coast Rebel"
+mile,station,principal,tz,c0,c1
+0.0,"Artesia, Miss.|GMO_ARTESIA_MS",1,E,6.05a,9.25p
+14.0,"Columbus, Miss.|GMO_COLUMBUS_MS",1,E,6.41a,8.50p
+29.0,"Ethelsville, Ala.|GMO_ETHELSVILLE_AL",0,E,7.03a,8.22p
+35.0,"McShan, Ala.|GMO_MCSHAN_AL",0,E,7.12a,8.13p
+43.0,"Reform, Ala.|GMO_REFORM_AL",0,E,7.26a,7.58p
+51.0,"Gordo, Ala.|GMO_GORDO_AL",0,E,7.40a,7.43p
+62.0,"Buhl, Ala.|GMO_BUHL_AL",0,E,7.57a,7.27p
+73.0,"Northport, Ala.|GMO_NORTHPORT_AL",1,E,8.11a,7.12p
+74.0,"Tuscaloosa, Ala.|GMO_TUSCALOOSA_AL",1,E,8.30a,7.05p
+87.0,"Duncanville, Ala.|GMO_DUNCANVILLE_AL",0,E,8.50a,
+107.0,"Brent, Ala.|GMO_BRENT_AL",1,E,9.17a,6.07p
+109.0,"Centreville, Ala.|GMO_CENTREVILLE_AL",1,E,9.22a,6.02p
+123.0,"Lawley, Ala.|GMO_LAWLEY_AL",0,E,9.45a,
+131.0,"Maplesville, Ala.|GMO_MAPLESVILLE_AL",0,E,9.58a,5.26p
+145.0,"Billingsley, Ala.|GMO_BILLINGSLEY_AL",0,E,10.24a,5.03p
+168.0,"Prattville, Ala.|GMO_PRATTVILLE_AL",1,E,11.00a,4.27p
+181.0,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,11.34a,3.55p

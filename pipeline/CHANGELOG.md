@@ -5885,3 +5885,14 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 
 30 December 2026.
 - Planner (Brendan: the Sunbeam did not show, Houston - Dallas): a train that goes through without a change is listed also when another leaves later and arrives sooner, if it takes no more than half as long again as the quickest journey; at most six such trains beside the usual journeys (planner/router.js, EXTRA). The Sunbeam leaves Houston at 4.45 p.m. for 9.10; the Twin Star Rocket leaves at 5.00 and is in at 9.00, and had hidden it.
+
+## Version 576
+
+30 December 2026.
+- The Gulf, Mobile & Ohio (Brendan's images, Official Guide, May 1948, pages 637 - 641; the KMZ in his folder; gmo_build): "The Alton Route", Chicago - Springfield - St. Louis and Kansas City; St. Louis - Kansas City over the Burlington's Mexico Cut-off (its track St. Louis - Old Monroe - Francis, in its colour); Roodhouse - Godfrey, Dwight - Washington; and the lines south, St. Louis - Jackson, Tenn. - Mobile, Montgomery and New Orleans (The Rebel, the Gulf Coast Rebel).
+- The Chicago & Illinois Midland, Pekin - Springfield (Brendan's image; table of October 1947; track from the Illinois state map). Peoria - Pekin was freight only. Its Springfield station of 1937 at 15th Street and North Grand Avenue (chicagorailfan.com). Both colours by Claude.
+- Buses are not drawn (nearly half the columns south of St. Louis, and Tables 13 - 21). Nos. 7 and 9 stop at Chenoa on Sundays and Mondays only: left out.
+- Nos. 11 and 12 use the Eads Bridge and the Relay Depot; the others the Merchants Bridge, as the sign says. The Washington Avenue stop of those is put on the levee, where the Nickel Plate's is.
+- Mobile: the Southern's trains end at the Gulf, Mobile & Ohio's Terminal Station (Wikipedia, chicagorailfan.com), not at the Louisville & Nashville's; the dashed link is gone and the L. & N. has its station to itself.
+- Foxworth - Columbia, Miss., is in the G. M. & O.'s colour (Fernwood, Columbia & Gulf trains).
+- The Monongahela Railway checked against Mississippi Rails' state maps (Brendan): the whole line, Brownsville - Fairmont, is within 25 m of theirs. The West Virginia half had come from OpenStreetMap while their site was down. No change.

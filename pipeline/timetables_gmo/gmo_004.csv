@@ -1,0 +1,56 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="daily" kind=passenger name="The Midnight Special"
+#train col=c1 num=7 dir=down days="daily" kind=passenger name="The Advance Midnight Special"
+#train col=c2 num=505 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c3 num=5 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=3 dir=down days="daily" kind=passenger name="The Abraham Lincoln"
+#train col=c5 num=1 dir=down days="daily" kind=passenger name="The Alton Limited"
+#train col=c6 num=19 dir=down days="daily" kind=passenger name="The Ann Rutledge"
+#train col=c7 num=2 dir=up days="daily" kind=passenger name="The Abraham Lincoln"
+#train col=c8 num=4 dir=up days="daily" kind=passenger name="The Alton Limited"
+#train col=c9 num=6 dir=up days="daily" kind=passenger name="The Prairie State Express"
+#train col=c10 num=18 dir=up days="daily" kind=passenger name="The Ann Rutledge"
+#train col=c11 num=8 dir=up days="daily" kind=passenger name="The Advance Midnight Special"
+#train col=c12 num=10 dir=up days="daily" kind=passenger name="The Midnight Special"
+#train col=c13 num=524 dir=up days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c14 num=24 dir=up days="ex Sun" kind=passenger
+#train col=c15 num=17 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c16 num=173 dir=down days="Sat" kind=passenger
+#train col=c17 num=16 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17
+0.0,"Chicago, Ill.|GN_CHICAGO_IL",1,E,12.59a,12.30a,7.55p,6.00p,5.50p,12.45p,9.25a,3.08p,6.15p,10.30p,10.40p,7.30a,8.45a,10.15a,12.10p,5.15p,1.30p,7.28a
+2.6,"Halsted Street, Ill.|GMO_HALSTED_STREET_IL",0,E,,,,6.08p,,,,,,,,,,,,5.23p,1.38p,7.18a
+5.2,"Brighton Park, Ill.|GMO_BRIGHTON_PARK_IL",1,E,,,,6.15p,,,,,,,,,,,,5.27p,1.44p,7.12a
+10.3,"Glenn, Ill.|GMO_GLENN_IL",0,E,,,,,,,,,,,,,,,,,,7.03a
+11.9,"Summit, Ill.|GMO_SUMMIT_IL",1,E,,,,6.24p,,,,,,,,,,,11.25a,5.35p,1.54p,7.01a
+17.5,"Willow Springs, Ill.|GMO_WILLOW_SPRINGS_IL",1,E,,,,6.31p,,,,,,,,,,,10.54a,5.42p,2.03p,6.52a
+25.3,"Lemont, Ill.|GMO_LEMONT_IL",1,E,,,8.30p,6.40p,,,,,,,,,,9.31a,10.47a,5.51p,2.14p,6.41a
+32.9,"Lockport, Ill.|GMO_LOCKPORT_IL",1,E,,,8.41p,6.52p,,,,,,,,,,9.23a,10.32a,6.07p,2.24p,6.32a
+35.8,"State Prison, Ill.|GMO_STATE_PRISON_IL",0,E,,,,,,,,,,,,,,,,,2.30p,
+37.2,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,,1.20a,8.48p,7.03p,6.30p,1.25p,10.05a,2.19p,5.27p,9.27p,9.50p,,7.40a,9.17a,10.20a,6.20p,2.35p,6.25a
+45.8,"Elwood, Ill.|GMO_ELWOOD_IL",0,E,,,,,,,,,,,,,,,9.39a,,,
+52.5,"Wilmington, Ill.|GMO_WILMINGTON_IL",1,E,,,,7.23p,,,,,,,,,,,9.28a,,,
+57.3,"Braidwood, Ill.|GMO_BRAIDWOOD_IL",1,E,,,,7.29p,,,,,,,,,,,9.19a,,,
+64.5,"Gardner, Ill.|GMO_GARDNER_IL",0,E,,,,7.37p,,,,,,,,,,,9.07a,,,
+73.6,"Dwight, Ill.|GMO_DWIGHT_IL",1,E,,2.05a,9.29p,7.49p,,,10.41a,,,8.38p,,,6.45a,8.32a,8.55a,,,
+81.7,"Odell, Ill.|GMO_ODELL_IL",0,E,,,,,,,,,,,,,,,8.45a,,,
+91.9,"Pontiac, Ill.|GMO_PONTIAC_IL",1,E,2.55a,2.26a,9.48p,8.11p,,,11.02a,,4.30p,8.14p,,,6.21a,8.10a,8.34a,,,
+102.3,"Chenoa, Ill.|GMO_CHENOA_IL",0,E,,,,8.23p,,,,,,8.02p,,,,,8.16a,,,
+110.3,"Lexington, Ill.|GMO_LEXINGTON_IL",0,E,,,10.07p,8.33p,,,,,,,,,,,8.05a,,,
+118.2,"Towanda, Ill.|GMO_TOWANDA_IL",0,E,,,,,,,,,,,,,,,7.56a,,,
+124.1,"Normal, Ill.|GMO_NORMAL_IL",1,E,,,,8.52p,,,,,,,,,,,7.49a,,,
+126.6,"Bloomington, Ill.|GMO_BLOOMINGTON_IL",1,E,4.15a,ar 3.05a / lv 3.20a,10.35p,9.10p,ar 7.54p / lv 7.57p,ar 2.48p / lv 2.53p,ar 11.38a / lv 11.41a,ar 12.48p / lv 12.51p,ar 3.50p / lv 3.55p,ar 7.25p / lv 7.35p,ar 8.18p / lv 8.23p,ar 4.35a / lv 4.50a,5.40a,7.30a,7.40a,,,
+132.2,"Shirley, Ill.|GMO_SHIRLEY_IL",0,E,,,,,,,,,,,,,,7.13a,7.13a,,,
+140.9,"McLean, Ill.|GMO_MCLEAN_IL",0,E,,,,,,,,,,,,,,7.02a,7.02a,,,
+145.8,"Atlanta, Ill.|GMO_ATLANTA_IL",0,E,,,,,,,,,,,,,,6.55a,6.55a,,,
+149.7,"Lawndale, Ill.|GMO_LAWNDALE_IL",0,E,,,,,,,,,,,,,,6.49a,6.49a,,,
+156.4,"Lincoln, Ill.|GMO_LINCOLN_IL",1,E,,4.03a,11.05p,9.40p,8.26p,,12.10p,12.14p,,6.40p,7.48p,,4.50a,6.40a,6.40a,,,
+163.4,"Broadwell, Ill.|GMO_BROADWELL_IL",0,E,,,,,,,,,,,,,,6.30a,6.30a,,,
+167.3,"Elkhart, Ill.|GMO_ELKHART_IL",0,E,,,,,,,,,,,,,,6.25a,6.25a,,,
+173.0,"Williamsville, Ill.|GMO_WILLIAMSVILLE_IL",0,E,,,,,,,,,,,,,,6.18a,6.18a,,,
+185.1,"Springfield, Ill.|GMO_SPRINGFIELD_IL",1,E,5.40a,ar 4.40a / lv 5.00a,11.55p,10.30p,ar 8.56p / lv 8.59p,ar 3.50p / lv 3.53p,ar 12.40p / lv 12.45p,ar 11.46a / lv 11.48a,ar 2.50p / lv 2.54p,ar 5.55p / lv 6.05p,ar 7.18p / lv 7.21p,ar 3.05a / lv 3.18a,4.03a,6.00a,6.00a,,,
+223.8,"Carlinville, Ill.|GMO_CARLINVILLE_IL",1,E,,5.56a,12.36a,11.12p,,,1.23p,,2.12p,5.12p,,2.18a,,,,,,
+257.0,"Alton, Ill.|GMO_ALTON_IL",1,E,7.37a,7.00a,1.14a,11.50p,10.07p,5.03p,1.55p,10.38a,1.37p,4.32p,6.10p,1.36a,,,,,,
+274.9,"Granite City, Ill.|GMO_GRANITE_CITY_IL",1,E,,7.38a,,,10.30p,,,,,,5.52p,1.12a,,,,,,
+282.9,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,8.32a,7.57a,,,10.49p,5.44p,2.35p,10.06a,1.03p,3.53p,5.38p,,,,,,,
+283.9,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,8.43a,8.08a,2.15a,12.55a,11.00p,5.55p,2.45p,9.58a,12.55p,3.45p,5.30p,12.45a,1.30a,,,,,

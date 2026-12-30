@@ -1,0 +1,72 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="ex Sun" kind=motor
+#train col=c1 num=20 dir=up days="ex Sun" kind=motor
+#train col=c2 num=27 dir=down days="ex Sun" kind=motor
+#train col=c3 num=28 dir=up days="ex Sun" kind=motor
+#train col=c4 num=197 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c5 num=196 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Bloomington, Ill.|GMO_BLOOMINGTON_IL",1,E,9.10a,7.05p,3.30p,12.15p,,
+6.2,"Covel, Ill.|GMO_COVEL_IL",0,E,9.20a,6.53p,3.40p,12.03p,,
+12.2,"Stanford, Ill.|GMO_STANFORD_IL",0,E,9.30a,6.42p,3.49p,11.51a,,
+17.2,"Minier, Ill.|GMO_MINIER_IL",0,E,9.39a,6.33p,3.57p,11.41a,,
+22.5,"Hopedale, Ill.|GMO_HOPEDALE_IL",0,E,9.50a,6.23p,4.06p,11.31a,,
+26.3,"Brownwood, Ill.|GMO_BROWNWOOD_IL",0,E,9.55a,6.16p,4.11p,11.24a,,
+30.7,"Delavan, Ill.|GMO_DELAVAN_IL",0,E,10.05a,6.08p,4.19p,11.17a,,
+36.4,"San Jose, Ill.|GMO_SAN_JOSE_IL",0,E,10.16a,5.58p,4.28p,11.07a,,
+39.1,"Natrona, Ill.|GMO_NATRONA_IL",0,E,10.20a,5.52p,4.32p,11.02a,,
+44.9,"Mason City, Ill.|GMO_MASON_CITY_IL",0,E,10.31a,5.42p,4.43p,10.55a,,
+53.3,"Greenview, Ill.|GMO_GREENVIEW_IL",0,E,10.44a,5.30p,4.56p,10.44a,,
+56.5,"Curtis, Ill.|GMO_CURTIS_IL",0,E,10.49a,5.23p,5.02p,10.37a,,
+61.1,"Petersburg, Ill.|GMO_PETERSBURG_IL",0,E,10.59a,5.11p,5.11p,10.30a,,
+68.3,"Tallula, Ill.|GMO_TALLULA_IL",0,E,11.11a,5.00p,5.23p,10.18a,,
+73.7,"Ashland, Ill.|GMO_ASHLAND_IL",0,E,11.22a,4.50p,5.33p,10.06a,,
+76.4,"Prentice, Ill.|GMO_PRENTICE_IL",0,E,11.28a,4.46p,5.39p,10.00a,,
+82.2,"Sinclair, Ill.|GMO_SINCLAIR_IL",0,E,11.38a,4.37p,5.50p,9.50a,,
+89.2,"Jacksonville, Ill.|GMO_JACKSONVILLE_IL",1,E,12.00p,4.26p,6.10p,9.38a,,
+96.8,"Woodson, Ill.|GMO_WOODSON_IL",0,E,12.14p,4.09p,6.25p,9.25a,,
+102.4,"Murrayville, Ill.|GMO_MURRAYVILLE_IL",0,E,12.22p,4.03p,6.33p,9.18a,,
+108.0,"Manchester, Ill.|GMO_MANCHESTER_IL",0,E,12.30p,3.54p,6.44p,9.09a,,
+112.8,"Roodhouse, Ill.|GMO_ROODHOUSE_IL",1,E,ar 12.40p / lv 1.01p,ar 3.30p / lv 3.45p,6.55p,9.00a,,
+118.3,"Drake, Ill.|GMO_DRAKE_IL",0,E,1.12p,3.14p,,,,
+122.2,"Hillview, Ill.|GMO_HILLVIEW_IL",0,E,1.18p,3.07p,,,,
+126.8,"Pearl, Ill.|GMO_PEARL_IL",0,E,1.24p,2.59p,,,,
+132.0,"Straut, Ill.|GMO_STRAUT_IL",0,E,1.33p,2.48p,,,,
+136.5,"Nebo, Ill.|GMO_NEBO_IL",0,E,1.40p,2.40p,,,,
+141.2,"Pleasant Hill, Ill.|GMO_PLEASANT_HILL_IL",1,E,1.48p,2.32p,,,,
+150.7,"Louisiana, Mo.|GMO_LOUISIANA_MO",1,E,2.10p,2.10p,,,,
+157.9,"Vera, Mo.|GMO_VERA_MO",0,E,2.20p,2.01p,,,,
+162.4,"Bowling Green, Mo.|GMO_BOWLING_GREEN_MO",1,E,2.30p,1.52p,,,,
+169.5,"Curryville, Mo.|GMO_CURRYVILLE_MO",0,E,2.43p,1.40p,,,,
+177.9,"Vandalia, Mo.|GMO_VANDALIA_MO",1,E,2.58p,1.23p,,,,
+183.2,"Farber, Mo.|GMO_FARBER_MO",0,E,3.08p,1.11p,,,,
+187.4,"Laddonia, Mo.|GMO_LADDONIA_MO",0,E,3.15p,1.03p,,,,
+192.3,"Rush Hill, Mo.|GMO_RUSH_HILL_MO",0,E,3.21p,12.55p,,,,
+201.4,"Mexico, Mo.|WAB_MEXICO_MO",1,E,3.45p,12.40p,,,,
+207.0,"Thompson, Mo.|GMO_THOMPSON_MO",0,E,3.55p,12.19p,,,,
+215.6,"Centralia, Mo.|GMO_CENTRALIA_MO",1,E,4.07p,12.07p,,,,
+227.6,"Clark, Mo.|GMO_CLARK_MO",0,E,4.26p,11.45a,,,,
+237.1,"Higbee, Mo.|GMO_HIGBEE_MO",0,E,4.42p,11.24a,,,,
+241.8,"Yates, Mo.|GMO_YATES_MO",0,E,4.52p,11.16a,,,,
+248.0,"Armstrong, Mo.|GMO_ARMSTRONG_MO",0,E,5.01p,11.07a,,,,
+252.2,"Steinmetz, Mo.|GMO_STEINMETZ_MO",0,E,5.08p,11.00a,,,,
+257.1,"Glasgow, Mo.|GMO_GLASGOW_MO",0,E,5.18p,10.53a,,,,
+266.1,"Gilliam, Mo.|GMO_GILLIAM_MO",0,E,5.35p,10.35a,,,,
+269.2,"Slater, Mo.|GMO_SLATER_MO",0,E,ar 5.45p / lv 5.55p,ar 10.25a / lv 10.30a,,,7.30a,3.55p
+273.7,"Norton, Mo.|GMO_NORTON_MO",0,E,6.03p,10.18a,,,7.45a,3.40p
+280.1,"Marshall, Mo.|GMO_MARSHALL_MO",1,E,6.17p,10.10a,,,8.45a,3.10p
+285.5,"Shackelford, Mo.|GMO_SHACKELFORD_MO",0,E,6.25p,9.56a,,,9.05a,2.45p
+291.0,"Mt. Leonard, Mo.|GMO_MT_LEONARD_MO",0,E,6.33p,9.48a,,,9.15a,2.30p
+296.2,"Blackburn, Mo.|GMO_BLACKBURN_MO",0,E,6.41p,9.40a,,,9.30a,2.15p
+299.7,"Alma, Mo.|GMO_ALMA_MO",0,E,6.47p,9.33a,,,9.50a,2.00p
+304.8,"Corder, Mo.|GMO_CORDER_MO",0,E,6.55p,9.23a,,,10.18a,1.40p
+309.5,"Higginsville, Mo.|GMO_HIGGINSVILLE_MO",1,E,7.05p,9.15a,,,10.45a,1.15p
+316.5,"Mayview, Mo.|GMO_MAYVIEW_MO",0,E,7.17p,8.58a,,,11.45a,12.45p
+324.0,"Odessa, Mo.|GMO_ODESSA_MO",1,E,7.32p,8.45a,,,12.20p,12.20p
+330.9,"Bates City, Mo.|GMO_BATES_CITY_MO",0,E,7.45p,8.38a,,,,
+334.4,"Oak Grove, Mo.|GMO_OAK_GROVE_MO",1,E,7.52p,8.32a,,,,
+338.5,"Grain Valley, Mo.|GMO_GRAIN_VALLEY_MO",1,E,8.00p,8.25a,,,,
+343.2,"Blue Springs, Mo.|GMO_BLUE_SPRINGS_MO",1,E,8.08p,8.18a,,,,
+347.7,"Selsa, Mo.|GMO_SELSA_MO",0,E,8.15p,8.06a,,,,
+354.0,"Independence, Mo.|GMO_INDEPENDENCE_MO",1,E,8.38p,7.50a,,,,
+363.7,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,9.00p,7.30a,,,,

@@ -1,0 +1,55 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/gmo_lines.py (the notes are with the transcriptions, timetables_gmo/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=12 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|GN_CHICAGO_IL",1,E,9.45a,
+2.6,"Halsted Street, Ill.|GMO_HALSTED_STREET_IL",0,E,9.53a,
+5.2,"Brighton Park, Ill.|GMO_BRIGHTON_PARK_IL",1,E,9.58a,
+10.3,"Glenn, Ill.|GMO_GLENN_IL",0,E,10.05a,
+11.9,"Summit, Ill.|GMO_SUMMIT_IL",1,E,10.07a,
+25.3,"Lemont, Ill.|GMO_LEMONT_IL",1,E,10.24a,
+32.9,"Lockport, Ill.|GMO_LOCKPORT_IL",1,E,10.35a,
+37.2,"Joliet, Ill.|ATSF_JOLIET_IL",1,E,10.45a,
+45.8,"Elwood, Ill.|GMO_ELWOOD_IL",0,E,11.00a,
+52.5,"Wilmington, Ill.|GMO_WILMINGTON_IL",1,E,11.09a,
+57.3,"Braidwood, Ill.|GMO_BRAIDWOOD_IL",1,E,11.16a,
+61.2,"Braceville, Ill.|GMO_BRACEVILLE_IL",0,E,11.22a,
+64.5,"Gardner, Ill.|GMO_GARDNER_IL",0,E,11.30a,
+73.6,"Dwight, Ill.|GMO_DWIGHT_IL",1,E,11.42a,
+81.7,"Odell, Ill.|GMO_ODELL_IL",0,E,11.55a,
+86.9,"Cayuga, Ill.|GMO_CAYUGA_IL",0,E,12.02p,
+91.9,"Pontiac, Ill.|GMO_PONTIAC_IL",1,E,12.10p,
+97.7,"Ocoya, Ill.|GMO_OCOYA_IL",0,E,12.17p,
+102.3,"Chenoa, Ill.|GMO_CHENOA_IL",0,E,12.24p,
+110.3,"Lexington, Ill.|GMO_LEXINGTON_IL",0,E,12.35p,
+118.2,"Towanda, Ill.|GMO_TOWANDA_IL",0,E,12.44p,
+124.1,"Normal, Ill.|GMO_NORMAL_IL",1,E,12.54p,
+126.6,"Bloomington, Ill.|GMO_BLOOMINGTON_IL",1,E,ar 1.05p / lv 1.35p,
+132.2,"Shirley, Ill.|GMO_SHIRLEY_IL",0,E,1.42p,
+136.3,"Funk's Grove, Ill.|GMO_FUNKS_GROVE_IL",0,E,1.48p,
+140.9,"McLean, Ill.|GMO_MCLEAN_IL",0,E,1.53p,
+145.8,"Atlanta, Ill.|GMO_ATLANTA_IL",0,E,2.01p,
+156.4,"Lincoln, Ill.|GMO_LINCOLN_IL",1,E,2.18p,
+163.4,"Broadwell, Ill.|GMO_BROADWELL_IL",0,E,2.29p,
+167.3,"Elkhart, Ill.|GMO_ELKHART_IL",0,E,2.37p,
+173.0,"Williamsville, Ill.|GMO_WILLIAMSVILLE_IL",0,E,2.46p,
+185.1,"Springfield, Ill.|GMO_SPRINGFIELD_IL",1,E,ar 3.15p / lv 3.30p,1.10p
+194.5,"Chatham, Ill.|GMO_CHATHAM_IL",1,E,3.48p,12.48p
+200.6,"Auburn, Ill.|GMO_AUBURN_IL",1,E,4.19p,12.38p
+204.3,"Thayer, Ill.|GMO_THAYER_IL",0,E,,12.30p
+207.0,"Virden, Ill.|GMO_VIRDEN_IL",1,E,4.27p,12.24p
+210.8,"Girard, Ill.|GMO_GIRARD_IL",0,E,4.32p,12.18p
+214.5,"Nilwood, Ill.|GMO_NILWOOD_IL",0,E,4.41p,12.10p
+223.8,"Carlinville, Ill.|GMO_CARLINVILLE_IL",1,E,4.59p,11.58a
+229.7,"Macoupin, Ill.|GMO_MACOUPIN_IL",0,E,5.17p,11.44a
+234.2,"Plainview, Ill.|GMO_PLAINVIEW_IL",0,E,5.25p,11.38a
+238.3,"Shipman, Ill.|GMO_SHIPMAN_IL",0,E,5.32p,11.30a
+246.0,"Brighton, Ill.|GMO_BRIGHTON_IL",0,E,5.45p,11.15a
+252.1,"Godfrey, Ill.|GMO_GODFREY_IL",1,E,6.20p,11.00a
+257.0,"Alton, Ill.|GMO_ALTON_IL",1,E,6.30p,9.57a
+262.8,"Wood River, Ill.|GMO_WOOD_RIVER_IL",1,E,6.38p,9.45a
+274.9,"Granite City, Ill.|GMO_GRANITE_CITY_IL",1,E,7.10p,9.32a
+278.0,"Venice, Ill.|GMO_VENICE_IL",0,E,7.17p,9.26a
+280.8,"East St. Louis, Ill.|IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",1,E,7.45p,9.09a
+282.9,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,7.54p,8.54a
+283.9,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,8.05p,8.45a

@@ -1,0 +1,53 @@
+# The Gulf, Mobile & Ohio Railroad, "The Alton Route", Official Guide, May 1948, pages 637 - 639. Stops marked for Sundays and Mondays only (Chenoa, Nos. 7 and 9) are left out.
+= T1 Chicago - Springfield - St. Louis
+!C
+0 Chicago;2.6 Halsted Street;5.2 Brighton Park;10.3 Glenn;11.9 Summit;17.5 Willow Springs;25.3 Lemont;32.9 Lockport;35.8 State Prison;37.2 Joliet;45.8 Elwood;52.5 Wilmington;57.3 Braidwood;61.2 Braceville;64.5 Gardner;73.6 Dwight;81.7 Odell;86.9 Cayuga;91.9 Pontiac;97.7 Ocoya;102.3 Chenoa;110.3 Lexington;118.2 Towanda;124.1 Normal;126.6 Bloomington;132.2 Shirley;136.3 Funk's Grove;140.9 McLean;145.8 Atlanta;149.7 Lawndale;156.4 Lincoln;163.4 Broadwell;167.3 Elkhart;173.0 Williamsville;177.6 Sherman;185.1 Springfield;194.5 Chatham;200.6 Auburn;204.3 Thayer;207.0 Virden;210.8 Girard;214.5 Nilwood;223.8 Carlinville;229.7 Macoupin;234.2 Plainview;238.3 Shipman;243.2 Miles;246.0 Brighton;252.1 Godfrey;257.0 Alton;262.8 Wood River;274.9 Granite City;282.9 Washington Avenue (levee);283.9 St. Louis
+> t01s
+9 D p The Midnight Special: Chicago 11.59;Pontiac 1.55;Bloomington 3.15;Springfield 4.40;Alton 6.37;Washington Avenue (levee) 7.32;St. Louis 7.43
+7 D p The Advance Midnight Special: Chicago 11.30;Joliet 12.20;Dwight 1.05;Pontiac 1.26;Bloomington 2.05/2.20;Lincoln 3.03;Springfield 3.40/4.00;Carlinville 4.56;Alton 6.00;Granite City 6.38;Washington Avenue (levee) 6.57;St. Louis 7.08
+505 U p: Chicago 6.55;Lemont 7.30;Lockport 7.41;Joliet 7.48;Dwight 8.29;Pontiac 8.48;Lexington 9.07;Bloomington 9.35;Lincoln 10.05;Springfield 10.55;Carlinville 11.36;Alton 12.14;St. Louis 1.15
+5 S p: @Chicago 5.00 5.08 5.15 - 5.24 5.31 5.40 5.52 - 6.03 - 6.23 6.29 - 6.37 6.49 - - 7.11 - 7.23 7.33 - 7.52 8.10 - - - - - 8.40 - - - - 9.30 - - - - - - 10.12 - - - - - - 10.50 - - - 11.55
+3 D p The Abraham Lincoln: Chicago 4.50;Joliet 5.30;Bloomington 6.54/6.57;Lincoln 7.26;Springfield 7.56/7.59;Alton 9.07;Granite City 9.30;Washington Avenue (levee) 9.49;St. Louis 10.00
+17 Mon,Tue,Wed,Thu,Fri p: @Chicago 4.15 4.23 4.27 - 4.35 4.42 4.51 5.07 - 5.20
+173 Sat p: @Chicago 12.30 12.38 12.44 - 12.54 1.03 1.14 1.24 1.30 1.35
+1 D a The Alton Limited: Chicago 11.45;Joliet 12.25;Bloomington 1.48/1.53;Springfield 2.50/2.53;Alton 4.03;Washington Avenue (levee) 4.44;St. Louis 4.55
+19 D a The Ann Rutledge: Chicago 8.25;Joliet 9.05;Dwight 9.41;Pontiac 10.02;Bloomington 10.38/10.41;Lincoln 11.10;Springfield 11.40/11.45;Carlinville 12.23;Alton 12.55;Washington Avenue (levee) 1.35;St. Louis 1.45
+> t01n up
+16 S a: @Chicago 6.28 6.18 6.12 6.03 6.01 5.52 5.41 5.32 - 5.25
+524 U a: Chicago 9.15;Lemont 8.31;Lockport 8.23;Joliet 8.17;Dwight 7.32;Pontiac 7.10;Bloomington 6.30;Shirley 6.13;McLean 6.02;Atlanta 5.55;Lawndale 5.49;Lincoln 5.40;Broadwell 5.30;Elkhart 5.25;Williamsville 5.18;Springfield 5.00
+24 S a: @Chicago 11.10 - - - 10.25 9.54 9.47 9.32 - 9.20 8.39 8.28 8.19 - 8.07 7.55 7.45 - 7.34 - 7.16 7.05 6.56 6.49 6.40 6.13 - 6.02 5.55 5.49 5.40 5.30 5.25 5.18 - 5.00
+2 D a The Abraham Lincoln: Chicago 2.08;Joliet 1.19;Bloomington 11.48/11.51;Lincoln 11.14;Springfield 10.46/10.48;Alton 9.38;Washington Avenue (levee) 9.06;St. Louis 8.58
+4 D a The Alton Limited: Chicago 5.15;Joliet 4.27;Pontiac 3.30;Bloomington 2.50/2.55;Springfield 1.50/1.54;Carlinville 1.12;Alton 12.37;Washington Avenue (levee) 12.03;St. Louis 11.55
+6 D p The Prairie State Express: Chicago 9.30;Joliet 8.27;Dwight 7.38;Pontiac 7.14;Chenoa 7.02;Bloomington 6.25/6.35;Lincoln 5.40;Springfield 4.55/5.05;Carlinville 4.12;Alton 3.32;Washington Avenue (levee) 2.53;St. Louis 2.45
+18 D p The Ann Rutledge: Chicago 9.40;Joliet 8.50;Bloomington 7.18/7.23;Lincoln 6.48;Springfield 6.18/6.21;Alton 5.10;Granite City 4.52;Washington Avenue (levee) 4.38;St. Louis 4.30
+8 D p The Advance Midnight Special: Chicago 6.30;Bloomington 3.35/3.50;Springfield 2.05/2.18;Carlinville 1.18;Alton 12.36;Granite City 12.12;St. Louis 11.45
+10 D a The Midnight Special: Chicago 7.45;Joliet 6.40;Dwight 5.45;Pontiac 5.21;Bloomington 4.40;Lincoln 3.50;Springfield 3.03;St. Louis 12.30
+= T1b Chicago - St. Louis by the Eads Bridge (Nos. 11 and 12)
+!C
+0 Chicago;2.6 Halsted Street;5.2 Brighton Park;10.3 Glenn;11.9 Summit;25.3 Lemont;32.9 Lockport;37.2 Joliet;45.8 Elwood;52.5 Wilmington;57.3 Braidwood;61.2 Braceville;64.5 Gardner;73.6 Dwight;81.7 Odell;86.9 Cayuga;91.9 Pontiac;97.7 Ocoya;102.3 Chenoa;110.3 Lexington;118.2 Towanda;124.1 Normal;126.6 Bloomington;132.2 Shirley;136.3 Funk's Grove;140.9 McLean;145.8 Atlanta;156.4 Lincoln;163.4 Broadwell;167.3 Elkhart;173.0 Williamsville;185.1 Springfield;194.5 Chatham;200.6 Auburn;204.3 Thayer;207.0 Virden;210.8 Girard;214.5 Nilwood;223.8 Carlinville;229.7 Macoupin;234.2 Plainview;238.3 Shipman;246.0 Brighton;252.1 Godfrey;257.0 Alton;262.8 Wood River;274.9 Granite City;278.0 Venice;280.8 East St. Louis;282.9 Washington Avenue;283.9 St. Louis
+> t01bs
+11 S a: @Chicago 8.45 8.53 8.58 9.05 9.07 9.24 9.35 9.45 10.00 10.09 10.16 10.22 10.30 10.42 10.55 11.02 11.10 11.17 11.24 11.35 11.44 11.54 12.05/12.35 12.42 12.48 12.53 1.01 1.18 1.29 1.37 1.46 2.15/2.30 2.48 3.19 - 3.27 3.32 3.41 3.59 4.17 4.25 4.32 4.45 5.20 5.30 5.38 6.10 6.17 6.45 6.54 7.05
+> t01bn up
+12 S a: @Springfield 12.10 11.48 11.38 11.30 11.24 11.18 11.10 10.58 10.44 10.38 10.30 10.15 10.00 8.57 8.45 8.32 8.26 8.09 7.54 7.45
+= T2 Bloomington - Jacksonville - Roodhouse
+!C
+126.6 Bloomington;132.8 Covel;138.8 Stanford;143.8 Minier;149.1 Hopedale;152.9 Brownwood;157.3 Delavan;163.0 San Jose;165.7 Natrona;171.5 Mason City;179.9 Greenview;183.1 Curtis;187.7 Petersburg;194.9 Tallula;200.3 Ashland;203.0 Prentice;208.8 Sinclair;215.8 Jacksonville;223.4 Woodson;229.0 Murrayville;234.6 Manchester;239.4 Roodhouse
+> t02s
+27 S p motor: @Bloomington 2.30 2.40 2.49 2.57 3.06 3.11 3.19 3.28 3.32 3.43 3.56 4.02 4.11 4.23 4.33 4.39 4.50 5.10 5.25 5.33 5.44 5.55
+21 S a motor: @Bloomington 8.10 8.20 8.30 8.39 8.50 8.55 9.05 9.16 9.20 9.31 9.44 9.49 9.59 10.11 10.22 10.28 10.38 11.00 11.14 11.22 11.30 11.40
+> t02n up
+20 S p motor: @Bloomington 6.05 5.53 5.42 5.33 5.23 5.16 5.08 4.58 4.52 4.42 4.30 4.23 4.11 4.00 3.50 3.46 3.37 3.26 3.09 3.03 2.54 2.45
+28 S a motor: @Bloomington 11.15 11.03 10.51 10.41 10.31 10.24 10.17 10.07 10.02 9.55 9.44 9.37 9.30 9.18 9.06 9.00 8.50 8.38 8.25 8.18 8.09 8.00
+= T2b Springfield - Roodhouse - Kansas City
+!C
+185.1 Springfield;221.7 Murrayville;232.1 Roodhouse;237.6 Drake;241.5 Hillview;246.1 Pearl;251.3 Straut;255.8 Nebo;260.5 Pleasant Hill;270.0 Louisiana;277.2 Vera;281.7 Bowling Green;288.8 Curryville;297.2 Vandalia;302.5 Farber;306.7 Laddonia;311.6 Rush Hill;320.7 Mexico;326.3 Thompson;334.9 Centralia;340.5 Larrabee;346.9 Clark;356.4 Higbee;361.1 Yates;367.3 Armstrong;371.5 Steinmetz;376.4 Glasgow;385.4 Gilliam;388.5 Slater;393.0 Norton;399.4 Marshall;404.8 Shackelford;410.3 Mt. Leonard;415.5 Blackburn;419.0 Alma;424.1 Corder;428.8 Higginsville;435.8 Mayview;443.3 Odessa;450.2 Bates City;453.7 Oak Grove;457.8 Grain Valley;462.5 Blue Springs;467.0 Selsa;473.3 Independence;483.0 Kansas City
+> t02bs
+33 D p: Mexico 2.19;Centralia 2.37;Glasgow 3.22;Slater 3.34/3.37;Marshall 3.50;Higginsville 4.24;Independence 5.17;Kansas City 5.35
+M197 Mon,Wed,Fri a: @Slater 6.30 6.45 7.45 8.05 8.15 8.30 8.50 9.18 9.45 10.45 11.20
+23 D p: Springfield 11.15;Murrayville 12.11;Roodhouse 12.27/12.35;Nebo 1.09;Pleasant Hill 1.15;Louisiana 1.35;Bowling Green 1.54;Vandalia 2.19;Mexico 3.18;Centralia 3.44;Higbee 4.13;Glasgow 4.38;Slater 5.00/5.05;Marshall 5.20;Higginsville 6.05;Odessa 6.30;Independence 7.18;Kansas City 7.40
+21 S p motor: @Roodhouse 12.01 12.12 12.18 12.24 12.33 12.40 12.48 1.10 1.20 1.30 1.43 1.58 2.08 2.15 2.21 2.45 2.55 3.07 - 3.26 3.42 3.52 4.01 4.08 4.18 4.35 4.45/4.55 5.03 5.17 5.25 5.33 5.41 5.47 5.55 6.05 6.17 6.32 6.45 6.52 7.00 7.08 7.15 7.38 8.00
+> t02bn up
+20 S a motor: @Roodhouse 2.30 2.14 2.07 1.59 1.48 1.40 1.32 1.10 1.01 12.52 12.40 12.23 12.11 12.03 11.55 11.40 11.19 11.07 - 10.45 10.24 10.16 10.07 10.00 9.53 9.35 9.25/9.30 9.18 9.10 8.56 8.48 8.40 8.33 8.23 8.15 7.58 7.45 7.38 7.32 7.25 7.18 7.06 6.50 6.30
+22 D p: Springfield 7.25;Murrayville 6.29;Roodhouse 6.00/6.15;Nebo 5.23;Pleasant Hill 5.17;Louisiana 5.04;Bowling Green 4.42;Vandalia 4.20;Mexico 3.40;Centralia 3.09;Higbee 2.40;Glasgow 2.13;Slater 1.47/1.56;Marshall 1.28;Higginsville 12.39;Odessa 12.13;Independence 11.25;Kansas City 11.00
+M196 Tue,Thu,Sat a: @Slater 2.55 2.40 2.10 1.45 1.30 1.15 1.00 12.40 12.15 11.45 11.20
+32 D a: Mexico 11.46;Glasgow 10.43;Slater 10.30;Marshall 10.16;Higginsville 9.42;Independence 8.48;Kansas City 8.30

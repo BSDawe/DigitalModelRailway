@@ -73,10 +73,10 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
+- [ ] Gulf, Mobile & Ohio (V576), to look at when convenient: Mexico, Mo. as one station with the Wabash; its own station at Jackson, Miss. and Jackson, Tenn. (way through Jackson, Tenn. over the N. C. & St. L., Claude's); the stop "Washington Avenue" of trains over the Merchants Bridge.
 - [ ] Seaboard (V574), to look at when convenient: Wilmington, Plant City, Ocala, Montgomery as shared stations; the St. Petersburg trace, about 2 miles shorter than the timetable; the straight 0.4 mile at Tallahassee between the Cuthbert line and the main line.
-- [ ] With the Gulf, Mobile & Ohio: Foxworth - Columbia, Miss. (Fernwood, Columbia & Gulf trains) in its colour.
-- [ ] The Guide's railways after the B.&O. in order; next the Gulf, Mobile & Ohio.
-- [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
+- [ ] The Guide's railways after the B.&O. in order.
+- [ ] Southern: traces for the dashed links (Savannah and Charleston stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
@@ -111,7 +111,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] East Broad Top (V529): Woodvale is on the main line, not up its spur. Piedmont & Northern: Greenville, by the printed miles.
 - [ ] Erie: Cleveland (the point is approximate), Binghamton, Hornell, Meadville, Lima; Corry, one union station with the P.R.R.?
 - [ ] Bay City, Mich.: two places 3 km apart for one N.Y.C. station. Monroe, Mich. (B.&O. / N.Y.C.). Saginaw, Genesee Avenue: two places 4 km apart.
-- [ ] Laurel Line, Monongahela, Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
+- [ ] Laurel Line, Monongahela (track checked, V576), Ligonier Valley, Unity; Newark (three C.N.J. stations), Kearny, Chrome, Allentown, Bethlehem, Wilkes-Barre, Scranton; the Reading's small stations.
 - [ ] Manistee & Northeastern; Detroit & Mackinac (Alpena, Rogers City); D.M.&I.R. termini; National Railroad of Honduras; Key System stops; Cuba (list in the archive); D.&H. junctions.
 - [ ] Shared or separate stations: Gilman (I.C.), Sheldon (N.Y.C.) with the T.P.&W.; Corsicana, Athens, Lufkin (Cotton Belt / S.P.); Virginia, Minn.; Woodstock, Chipman, Grand Falls,
   St. Leonard, L'Epiphanie (CN / CP).

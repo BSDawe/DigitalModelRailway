@@ -1,0 +1,588 @@
+{
+"_pt": {
+"Chicago": [
+-87.638976,
+41.8787
+],
+"St. Louis": [
+-90.207959,
+38.629009
+],
+"Washington Avenue": [
+-90.184448,
+38.629427
+],
+"Washington Avenue (levee)": [
+-90.182465,
+38.629251
+],
+"East St. Louis": [
+-90.164281,
+38.627802
+],
+"Joliet": [
+-88.078665,
+41.524277
+],
+"Kansas City": [
+-94.585725,
+39.085712
+],
+"Mexico": [
+-91.889445,
+39.171119
+],
+"Meridian": [
+-88.69962,
+32.361391
+],
+"Montgomery": [
+-86.314279,
+32.38089
+],
+"New Orleans": [
+-90.072774,
+29.956877
+],
+"Corinth": [
+-88.521592,
+34.933883
+],
+"Slidell": [
+-89.783779,
+30.276384
+],
+"North Cairo": [
+-89.191268,
+37.034344
+],
+"Mobile": [
+-88.044215,
+30.700955
+],
+"Springfield (CIM)": [
+-89.634885,
+39.8235
+],
+"West Columbia": [
+-89.871163,
+31.233486
+]
+},
+"_gid": {
+"Chicago": "GN_CHICAGO_IL",
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"Washington Avenue": "NYC_WASHINGTON_AVENUE_MO",
+"Washington Avenue (levee)": "NYC_WASHINGTON_AVENUE_MO",
+"East St. Louis": "IC_EAST_ST_LOUIS_RELAY_DEPOT_IL",
+"Joliet": "ATSF_JOLIET_IL",
+"Kansas City": "MILW_KANSAS_CITY_MO",
+"Meridian": "IC_MERIDIAN_MS",
+"Montgomery": "LN_MONTGOMERY_AL",
+"New Orleans": "SOU_NEW_ORLEANS_LA",
+"Corinth": "SOU_CORINTH_MS",
+"Slidell": "SOU_SLIDELL_LA",
+"North Cairo": "IC_NORTH_CAIRO_IL",
+"Mobile": "SOU_MOBILE_AL",
+"Mexico": "WAB_MEXICO_MO",
+"Springfield (CIM)": "CIM_SPRINGFIELD_IL",
+"Petersburg (CIM)": "CIM_PETERSBURG_IL",
+"West Columbia": "SAL_WEST_COLUMBIA_MS"
+},
+"_names": {
+"Washington Avenue (levee)": "Washington Avenue",
+"Petersburg (CIM)": "Petersburg",
+"Springfield (CIM)": "Springfield",
+"Columbus (Ky.)": "Columbus",
+"Jackson (Tenn.)": "Jackson",
+"D a motor: @Jackson (Tenn.)": "D a motor: @Jackson",
+"D a Gulf Coast Rebel: Jackson (Tenn.)": "D a Gulf Coast Rebel: Jackson",
+"D p Gulf Coast Rebel: Jackson (Tenn.)": "D p Gulf Coast Rebel: Jackson",
+"Reform (Miss.)": "Reform",
+"Jackson (Miss.)": "Jackson",
+"D p The Rebel: @Jackson (Tenn.)": "D p The Rebel: @Jackson",
+"Union (Ill.)": "Union"
+},
+"_st": {
+"Petersburg (CIM)": "IL",
+"Springfield (CIM)": "IL",
+"Columbus (Ky.)": "KY",
+"Jackson (Tenn.)": "TN",
+"D a motor: @Jackson (Tenn.)": "TN",
+"D a Gulf Coast Rebel: Jackson (Tenn.)": "TN",
+"D p Gulf Coast Rebel: Jackson (Tenn.)": "TN",
+"Reform (Miss.)": "MS",
+"Jackson (Miss.)": "MS",
+"D p The Rebel: @Jackson (Tenn.)": "TN",
+"Union (Ill.)": "IL",
+"St. Louis": "MO",
+"Kansas City": "MO",
+"Mobile": "AL",
+"Washington Avenue": "MO",
+"Washington Avenue (levee)": "MO",
+"Pleasant Hill": "IL",
+"Pearl": "IL",
+"Louisiana": "MO",
+"Fulton": "KY",
+"Jordan": "KY",
+"Union City": "TN",
+"Corinth": "MS",
+"Columbia": "IL",
+"Middleton": "TN",
+"Louisville": "MS",
+"State Line": "MS",
+"Fruitdale": "AL",
+"Citronelle": "AL",
+"Columbus": "MS",
+"Artesia": "MS",
+"Washington": "IL",
+"New Orleans": "LA",
+"Angie": "LA",
+"Varnado": "LA",
+"Atlanta": "IL",
+"Reform": "AL",
+"Union": "MS",
+"Montgomery": "AL",
+"Oakton": "KY",
+"Trenton": "TN",
+"Humboldt": "TN",
+"Baldwin": "IL",
+"Sparta": "IL",
+"Monticello": "MS"
+},
+"t01": {
+"tables": [
+"t01s",
+"t01n"
+],
+"states": "IL",
+"pt": {
+"Brighton Park": [
+-87.699129,
+41.826353
+],
+"Summit": [
+-87.814954,
+41.791279
+],
+"Lemont": [
+-88.002212,
+41.673874
+],
+"Lockport": [
+-88.057948,
+41.590104
+],
+"Elwood": [
+-88.109341,
+41.403501
+],
+"Wilmington": [
+-88.149548,
+41.311396
+],
+"Braidwood": [
+-88.211706,
+41.264289
+],
+"Braceville": [
+-88.262131,
+41.224368
+],
+"Gardner": [
+-88.310671,
+41.185823
+],
+"Dwight": [
+-88.425125,
+41.094734
+],
+"Odell": [
+-88.524765,
+41.003467
+],
+"Pontiac": [
+-88.634645,
+40.883194
+],
+"Chenoa": [
+-88.722001,
+40.742951
+],
+"Lexington": [
+-88.785448,
+40.64319
+],
+"Normal": [
+-88.985437,
+40.50797
+],
+"Bloomington": [
+-89.003535,
+40.487244
+],
+"McLean": [
+-89.170358,
+40.314048
+],
+"Atlanta": [
+-89.234357,
+40.259933
+],
+"Lincoln": [
+-89.36375,
+40.147889
+],
+"Williamsville": [
+-89.548556,
+39.954804
+],
+"Springfield": [
+-89.651745,
+39.802401
+],
+"Chatham": [
+-89.702653,
+39.676019
+],
+"Auburn": [
+-89.743905,
+39.590901
+],
+"Thayer": [
+-89.756402,
+39.536999
+],
+"Virden": [
+-89.764495,
+39.500746
+],
+"Girard": [
+-89.777017,
+39.445271
+],
+"Carlinville": [
+-89.887161,
+39.282458
+],
+"Shipman": [
+-90.044734,
+39.117587
+],
+"Brighton": [
+-90.140599,
+39.039676
+],
+"Godfrey": [
+-90.186952,
+38.955615
+],
+"Alton": [
+-90.184317,
+38.889058
+],
+"Wood River": [
+-90.103085,
+38.858921
+],
+"Granite City": [
+-90.153701,
+38.704998
+]
+}
+},
+"t01b": {
+"tables": [
+"t01bs",
+"t01bn"
+],
+"states": "IL",
+"pt": {
+"Brighton Park": [
+-87.699129,
+41.826353
+],
+"Summit": [
+-87.814954,
+41.791279
+],
+"Lemont": [
+-88.002212,
+41.673874
+],
+"Lockport": [
+-88.057948,
+41.590104
+],
+"Elwood": [
+-88.109341,
+41.403501
+],
+"Wilmington": [
+-88.149548,
+41.311396
+],
+"Braidwood": [
+-88.211706,
+41.264289
+],
+"Braceville": [
+-88.262131,
+41.224368
+],
+"Gardner": [
+-88.310671,
+41.185823
+],
+"Dwight": [
+-88.425125,
+41.094734
+],
+"Odell": [
+-88.524765,
+41.003467
+],
+"Pontiac": [
+-88.634645,
+40.883194
+],
+"Chenoa": [
+-88.722001,
+40.742951
+],
+"Lexington": [
+-88.785448,
+40.64319
+],
+"Normal": [
+-88.985437,
+40.50797
+],
+"Bloomington": [
+-89.003535,
+40.487244
+],
+"McLean": [
+-89.170358,
+40.314048
+],
+"Atlanta": [
+-89.234357,
+40.259933
+],
+"Lincoln": [
+-89.36375,
+40.147889
+],
+"Williamsville": [
+-89.548556,
+39.954804
+],
+"Springfield": [
+-89.651745,
+39.802401
+],
+"Chatham": [
+-89.702653,
+39.676019
+],
+"Auburn": [
+-89.743905,
+39.590901
+],
+"Thayer": [
+-89.756402,
+39.536999
+],
+"Virden": [
+-89.764495,
+39.500746
+],
+"Girard": [
+-89.777017,
+39.445271
+],
+"Carlinville": [
+-89.887161,
+39.282458
+],
+"Shipman": [
+-90.044734,
+39.117587
+],
+"Brighton": [
+-90.140599,
+39.039676
+],
+"Godfrey": [
+-90.186952,
+38.955615
+],
+"Alton": [
+-90.184317,
+38.889058
+],
+"Wood River": [
+-90.103085,
+38.858921
+],
+"Granite City": [
+-90.153701,
+38.704998
+]
+}
+},
+"t02": {
+"tables": [
+"t02s",
+"t02n"
+],
+"states": "IL",
+"pt": {
+"Bloomington": [
+-89.003535,
+40.487244
+],
+"Murrayville": [
+-90.250471,
+39.584479
+],
+"Roodhouse": [
+-90.373072,
+39.484707
+]
+}
+},
+"t02b": {
+"tables": [
+"t02bs",
+"t02bn"
+],
+"states": "IL MO",
+"pt": {
+"Springfield": [
+-89.651745,
+39.802401
+],
+"Murrayville": [
+-90.250471,
+39.584479
+],
+"Roodhouse": [
+-90.373072,
+39.484707
+]
+}
+},
+"t03": {
+"tables": [
+"t03s",
+"t03n"
+],
+"states": "MO",
+"pt": {}
+},
+"t04": {
+"tables": [
+"t04s",
+"t04n"
+],
+"states": "IL",
+"pt": {
+"Roodhouse": [
+-90.373072,
+39.484707
+],
+"Godfrey": [
+-90.186952,
+38.955615
+]
+}
+},
+"t09": {
+"tables": [
+"t09s",
+"t09n"
+],
+"states": "IL",
+"pt": {
+"Dwight": [
+-88.425125,
+41.094734
+],
+"Washington": [
+-89.410258,
+40.704223
+]
+}
+},
+"t10": {
+"tables": [
+"t10s",
+"t10n"
+],
+"states": "IL KY TN",
+"pt": {
+"Jackson (Tenn.)": [
+-88.811889,
+35.614678
+]
+}
+},
+"t10b": {
+"tables": [
+"t10bs",
+"t10bn"
+],
+"states": "TN MS AL",
+"pt": {
+"Jackson (Tenn.)": [
+-88.811889,
+35.614678
+],
+"Artesia": [
+-88.6427,
+33.4136
+]
+}
+},
+"t11": {
+"tables": [
+"t11s",
+"t11n"
+],
+"states": "TN MS LA",
+"pt": {
+"Jackson (Tenn.)": [
+-88.811889,
+35.614678
+]
+}
+},
+"t12": {
+"tables": [
+"t12s",
+"t12n"
+],
+"states": "MS AL",
+"pt": {
+"Artesia": [
+-88.6427,
+33.4136
+]
+}
+},
+"t60": {
+"tables": [
+"t60s",
+"t60n"
+],
+"states": "IL",
+"pt": {
+"Pekin": [
+-89.649835,
+40.570412
+]
+}
+}
+}
