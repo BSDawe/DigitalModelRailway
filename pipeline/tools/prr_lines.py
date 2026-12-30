@@ -153,7 +153,7 @@ for k, t in T.items():
         C.append(dict(t=k, b=b, col=num, num=num, days=frozenset((d + z0) % 7 for d in dset(t['days'][i])), calls=calls, aux=aux, name=t['names'].get(num, ''), ends=[station(b, strip(t['rows'][j]['st'])) for j in (0, -1)] if PP.SYS == 'bo' else None))
 # ------------------------------------------------ the same number meeting at a station: one train
 by = collections.defaultdict(list)
-if PP.SYS == 'acl': UNLINK = {k for k in T if k[:2] == 't5'}      # the short lines' own numbers
+if PP.SYS == 'acl': UNLINK = {k for k in T if k[:2] in ('t5', 't6')}      # the short lines' own numbers
 for c in C: by[(c['num'] + '|' + c['t'] if c['t'] in UNLINK else c['num'] if PP.SYS != 'prr' else c['num'].split('-')[0]) if not c['aux'] else c['num'].split('-')[0]].append(c)
 LOG0 = []
 def meet(x, y):

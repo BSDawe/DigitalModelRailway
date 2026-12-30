@@ -652,6 +652,38 @@
 -81.935405,
 34.954832
 ],
+"Chattanooga": [
+-85.309384,
+35.041571
+],
+"Kensington": [
+-85.3676,
+34.7672
+],
+"Gadsden": [
+-86.0021,
+34.018
+],
+"Esmont": [
+-78.611918,
+37.843187
+],
+"Guthrie": [
+-78.6162,
+37.8463
+],
+"Damon": [
+-78.6537,
+37.8231
+],
+"Schuyler": [
+-78.6922,
+37.7892
+],
+"Lillington": [
+-78.8134,
+35.3936
+],
 "Ashburn": [
 -83.653757,
 31.70591
@@ -731,7 +763,9 @@
 "Albany": "CGA_ALBANY_GA",
 "Spartanburg": "SOU_SPARTANBURG_SC",
 "Elkhorn City": "CO_ELKHORN_CITY_KY",
-"Ashburn": "SOU_ASHBURN_GA"
+"Ashburn": "SOU_ASHBURN_GA",
+"Chattanooga": "NC_CHATTANOOGA_TN",
+"Esmont": "CO_ESMONT_VA"
 },
 "_names": {
 "Petersburg (Appomattox Street)": "Petersburg",
@@ -748,7 +782,8 @@
 "Boone (Tenn.)": "Boone",
 "Ashford (N.C.)": "Ashford",
 "La Grange (N.C.)": "La Grange",
-"Falling Creek (N.C.)": "Falling Creek"
+"Falling Creek (N.C.)": "Falling Creek",
+"Chelsea (Ga.)": "Chelsea"
 },
 "_st": {
 "Marion (Clinchcross)": "NC",
@@ -804,6 +839,14 @@
 "Vinegar Bend": "AL",
 "Leakesville": "MS",
 "Wadesboro": "NC",
+"Alton Park": "TN",
+"Flintstone": "GA",
+"Menlo": "GA",
+"Burgess": "AL",
+"Jamestown": "AL",
+"Blanche": "AL",
+"Chattanooga": "TN",
+"Gadsden": "AL",
 "Dillon (Ga.)": "GA",
 "Sellers (Ala.)": "AL",
 "Ruskin (Ga.)": "GA",
@@ -815,7 +858,8 @@
 "Boone (Tenn.)": "TN",
 "Ashford (N.C.)": "NC",
 "La Grange (N.C.)": "NC",
-"Falling Creek (N.C.)": "NC"
+"Falling Creek (N.C.)": "NC",
+"Chelsea (Ga.)": "GA"
 },
 "t01": {
 "tables": [
@@ -1175,5 +1219,32 @@
 "t59e"
 ],
 "states": "AL MS"
+},
+"t60": {
+"tables": [
+"t60s",
+"t60n"
+],
+"states": "TN GA AL"
+},
+"t61": {
+"tables": [
+"t61w",
+"t61e"
+],
+"states": "VA"
+},
+"t62": {
+"tables": [
+"t62e",
+"t62w"
+],
+"states": "NC",
+"pt": {
+"Sanford": [
+-79.1761,
+35.4794
+]
+}
 }
 }

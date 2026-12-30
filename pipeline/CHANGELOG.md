@@ -5817,3 +5817,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 29 December 2026.
 - Richmond, Broad Street Station, on Brendan's traces (traces/rfp/broad_street_brendan.geojson): the station on its loop track, no longer dashed. The Coast Line's through trains come in by the west side and go out by the east (northbound the other way about), without backing; trains that end there use the west side both ways. Which way round the trains really ran is not known here.
 - The missing wye track from the station lead to the James River bridge line: the Coast Line's trains no longer reverse at Acca.
+
+## Version 568
+
+29 December 2026.
+- Richmond, Broad Street Station: every train goes round the loop counterclockwise (Brendan). Southbound trains come in by the west side and go out by the east; northbound trains the same, by way of the wye.
+- Tennessee, Alabama & Georgia (Chattanooga Union Station - Gadsden, motor cars), Nelson & Albemarle (Esmont - Schuyler, Va.), Atlantic & Western (Sanford - Lillington, N. C.), Guide tables of March 1948 (Brendan's images); track from the state maps of Mississippi Rails. All in acl_build. Congo, a flag stop printed without a time, is not entered.
+- United Fruit Company, Great White Fleet (us_boats_build, `ufc`): a 17-day cruise from New York every Friday, New York - Havana - Cristobal - Puerto Barrios - New York, folder effective June 4, 1948 (Brendan). Arrivals are printed only as a.m. or p.m.; the hours, piers and courses are Claude's. Four ships are at sea in the week; none is named in the folder.

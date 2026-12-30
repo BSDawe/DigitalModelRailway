@@ -6,7 +6,7 @@ if __name__ == '__main__': subprocess.run([sys.executable, '-W', 'ignore', os.pa
 import prr_lines as Q
 from prr_lines import RUN, INFO, T, dist, build_lines, write
 MOTOR = {(k, n) for k, t in T.items() for x in t['notes'] if x.startswith('motor ') for n in x.split()[1:]}                 # "Diesel electric motor train"
-ROAD = dict(t50='cwc', t51='cnl', t52='cln', t53='gnr', t54='gas', t55='aec', t56='aln', t57='apn', t58='stm', t59='mal')
+ROAD = dict(t50='cwc', t51='cnl', t52='cln', t53='gnr', t54='gas', t55='aec', t56='aln', t57='apn', t58='stm', t59='mal', t60='tag', t61='nal', t62='awn')
 def road(r): return ROAD.get(next(iter(r['bases']))[:3], 'acl')
 if __name__ == '__main__':
     if '-v' in sys.argv: print('\n'.join(Q.LOG))
@@ -16,7 +16,7 @@ if __name__ == '__main__':
         if w: print('  fast:', r['num'], ' '.join(r['tabs']), w[:3])
     for r in RUN: r['mot'] = any((k, r['num']) in MOTOR for k in r['tabs']); r['num'] = re.sub(r'(?<=\d)-[a-z]$', '', r['num'])
     Q.motor, Q.road = (lambda r: r['mot']), road
-    Q.BIG = {n for n in Q.PT if n not in ('Uceta', 'Micanopy Junction', 'Proctor', 'Tyler', 'Fort Mason', 'Sessoms', 'Grimes', 'Waterford', 'Alaga', 'Remini', 'Creston', 'Robbins', 'Drifton', 'Croom', 'Boone', 'Drivers', 'Ticknor', 'Sylvan Lake', 'Pee Dee', 'Elrod', 'Newville', 'Capps', 'Huntdale', 'Altapass', 'Lacoochee', 'Boardman')} | {x.replace('_', ' ') for x in open(os.path.join(H, 'tools', 'acl_gen', 'principal.txt')).read().split()}
+    Q.BIG = {n for n in Q.PT if n not in ('Uceta', 'Micanopy Junction', 'Proctor', 'Tyler', 'Fort Mason', 'Sessoms', 'Grimes', 'Waterford', 'Alaga', 'Remini', 'Creston', 'Robbins', 'Drifton', 'Croom', 'Boone', 'Drivers', 'Ticknor', 'Sylvan Lake', 'Pee Dee', 'Elrod', 'Newville', 'Capps', 'Huntdale', 'Altapass', 'Lacoochee', 'Boardman', 'Kensington', 'Guthrie', 'Damon')} | {x.replace('_', ' ') for x in open(os.path.join(H, 'tools', 'acl_gen', 'principal.txt')).read().split()}
     L = build_lines(RUN); S = write(L, d='timetables_acl', pfx='acl')
     json.dump(dict(lines=S, stations={s: dict(name=I['name'], p=I['p']) for s, I in INFO.items()}), open(os.path.join(H, 'timetables_acl', 'specs.json'), 'w'), ensure_ascii=False, indent=0)
     print(len(RUN), 'trains;', len(S), 'lines;', len(INFO), 'stations')

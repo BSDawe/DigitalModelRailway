@@ -499,3 +499,91 @@
 @section A C
 0.0 | Leakesville | 7.30 3.15
 17.0 | Vinegar Bend | 8.40 4.25
+
+@table t60s T60 Chattanooga - Gadsden
+@cols 1
+@days daily
+@start 7.55a
+@note motor 1
+@section A C
+0.0 | Chattanooga | 7.55
+3.1 | Alton Park | 8.09
+8.4 | Flintstone | 8.20
+11.0 | Conchat | 8.26
+14.1 | High Point | 8.33
+20.0 | Cassandra | 8.47
+21.8 | Kensington | 8.51
+31.5 | Bronco | 9.10
+38.1 | Harrisburg | 9.22
+42.8 | Chelsea (Ga.) | 9.33
+46.2 | Menlo | 9.40
+51.0 | Burgess | 9.48
+55.1 | Jamestown | 9.56
+57.5 | Blanche | 10.00
+59.6 | Taff | 10.05
+63.5 | Congo | -
+68.8 | Blue Pond | 10.27
+73.4 | Bristow | 10.37
+91.7 | Gadsden | 11.15
+
+@table t60n T60 Chattanooga - Gadsden
+@cols 2
+@days daily
+@start 1.40p
+@note motor 2
+@section A C
+0.0 | Gadsden | 1.40
+18.3 | Bristow | 2.21
+22.9 | Blue Pond | 2.32
+28.2 | Congo | -
+32.1 | Taff | 2.55
+34.2 | Blanche | 3.00
+36.6 | Jamestown | 3.07
+40.7 | Burgess | 3.16
+45.5 | Menlo | 3.27
+48.9 | Chelsea (Ga.) | 3.34
+53.6 | Harrisburg | 3.45
+60.2 | Bronco | 3.57
+69.9 | Kensington | 4.19
+71.7 | Cassandra | 4.23
+77.6 | High Point | 4.35
+80.7 | Conchat | 4.42
+83.3 | Flintstone | 4.48
+88.6 | Alton Park | 5.00
+91.7 | Chattanooga | 5.15
+
+@table t61w T61 Esmont - Schuyler
+@cols 3 5
+@days exSun exSun
+@start 10.00a 2.50p
+@section A E
+0.0 | Esmont | 10.00 2.50
+1.0 | Guthrie | 10.05 2.55
+5.0 | Damon | 10.25 3.15
+9.0 | Schuyler | 10.40 3.35
+
+@table t61e T61 Esmont - Schuyler
+@cols 2 4
+@days exSun exSun
+@start 9.00a 11.00a
+@section A E
+0.0 | Schuyler | 9.00 11.00
+4.0 | Damon | 9.15 11.15
+8.0 | Guthrie | 9.30 11.30
+9.0 | Esmont | 9.35 11.35
+
+@table t62e T62 Sanford - Lillington
+@cols t62e_1x t62e_3x t62e_5x
+@days daily exSun daily
+@start 7.00a 10.30a 2.45p
+@section A E
+0.0 | Sanford | 7.00 10.30 2.45
+24.5 | Lillington | 8.10 12.30 3.55
+
+@table t62w T62 Sanford - Lillington
+@cols t62w_2x t62w_4x t62w_6x
+@days daily exSun daily
+@start 8.20a 1.00p 4.05p
+@section A E
+0.0 | Lillington | 8.20 1.00 4.05
+24.5 | Sanford | 9.30 3.00 5.15

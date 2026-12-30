@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t62e_1x num= dir=down days="daily" kind=passenger
+#train col=t62e_3x num= dir=down days="ex Sun" kind=passenger
+#train col=t62e_5x num= dir=down days="daily" kind=passenger
+#train col=t62w_2x num= dir=up days="daily" kind=passenger
+#train col=t62w_4x num= dir=up days="ex Sun" kind=passenger
+#train col=t62w_6x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,t62e_1x,t62e_3x,t62e_5x,t62w_2x,t62w_4x,t62w_6x
+0.0,"Sanford, N.C.|ACL_SANFORD_NC",1,E,7.00a,10.30a,2.45p,9.30a,3.00p,5.15p
+24.5,"Lillington, N.C.|ACL_LILLINGTON_NC",1,E,8.10a,12.30p,3.55p,8.20a,1.00p,4.05p

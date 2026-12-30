@@ -15,6 +15,7 @@
   July 7 sailing (Bermuda Friday 9 - Saturday 10, Nassau Monday 12). The port days and hours ESTIMATED (Claude, about 16 knots).
 - Baltimore Steam Packet Co. ("Old Bay Line"; Brendan, 28 Dec 2026, page 618), steamers City of Norfolk and City of Richmond, Baltimore - Old Point Comfort - Norfolk, nightly each way, printed in daylight saving time. Which ship sails on which night is not printed.
 - Peninsular & Occidental Steamship Co. (Brendan, 28 Dec 2026, page 594), S.S. Florida, Miami - Havana, schedule effective April 5, 1948: Miami Mondays and Fridays, Havana Thursdays and Sundays; Eastern Standard Time. She lay in drydock two weeks from about May 14.
+- United Fruit Company, Great White Fleet (Brendan, 29 Dec 2026, folder effective June 4, 1948): weekly 17-day cruises New York - Havana - Cristobal - Puerto Barrios - New York; hours of arrival ESTIMATED.
 Ports are Claude's approximate points unless noted. Water: the basemap tiles (Brendan's water), lanes by sea.py. Times on the Pacific clock."""
 import csv, json, math, os, re
 from shapely.geometry import MultiPolygon, Polygon
@@ -284,6 +285,36 @@ FL = [trip('PNO-S', 'Florida', 'P. & O. steamer', SVC['MoFr'], 0, [(0, None, '6.
 mkline('pno', 'Miami – Havana (Peninsular & Occidental Steamship Co., Florida)', fl_route, fl_st, FL, ['to Havana', 'to Miami'],
        'Peninsular & Occidental Steamship Co., Official Guide, May 1948 (Brendan), schedule effective April 5, 1948', 'pno', 'PNO',
        'Peninsular & Occidental Steamship Co., S.S. Florida, Miami - Havana, summer 1948. Times on the Pacific clock, three hours earlier than the Eastern Standard Time printed.')
+# ---------------- United Fruit Company, the Great White Fleet (Brendan, 29 Dec 2026)
+NY3 = port('New York (Pier 3, North River)', -74.0172, 40.7068, 'Pier 3, North River, New York: United Fruit Company (the point APPROXIMATE, Claude).')
+UHA = port('Havana (United Fruit)', -82.3478, 23.1368, 'Havana, Cuba: the United Fruit steamers (the point APPROXIMATE, Claude).')
+UCR = port('Cristobal (United Fruit)', -79.9060, 9.3520, 'Cristobal, Canal Zone: the United Fruit steamers (the point APPROXIMATE, Claude); the Panama Railroad at Colon beside it.')
+UPB = port('Puerto Barrios (pier)', -88.6035, 15.7365, 'Puerto Barrios, Guatemala: the railway pier (the point APPROXIMATE, Claude); the International Railways of Central America beside it.')
+_xy = lambda p: (p['lon'], p['lat'])
+COAST = [(-73.90, 39.00), (-74.80, 35.00), (-78.00, 32.00), (-79.90, 29.00), (-79.65, 26.80), (-79.75, 25.20), (-80.60, 24.35)]     # off the coast and through the Florida Straits (courses Claude's)
+HMO = [(-82.3650, 23.1650), (-82.3560, 23.1465), (-82.3470, 23.1420)]             # Havana harbour mouth
+BARR = [(-87.40, 16.50), (-88.15, 15.99), (-88.55, 16.00), (-88.68, 15.97), (-88.68, 15.88), (-88.62, 15.76)]     # into the Bay of Amatique
+_r, _s = water_route([NY3, (-73.80, 40.45)], 200, 2000.0); _ny = [(q[0], q[1]) for q in _r]; _pts = list(_ny); _at = []
+for _way, _p in ((COAST + HMO, UHA), (HMO[::-1] + [(-84.50, 23.05), (-85.30, 21.90), (-84.70, 21.20), (-82.50, 18.50), (-80.90, 14.00), (-80.30, 11.00), (-79.92, 9.50), (-79.915, 9.385)], UCR),
+                 ([(-79.915, 9.385), (-79.92, 9.50), (-81.30, 13.90), (-82.00, 16.30), (-84.50, 16.90)] + BARR, UPB)):
+    _pts += open_sea([_pts[-1]] + _way + [_xy(_p)])[1:]; _at.append(len(_pts) - 1)
+_pts += open_sea([_pts[-1]] + BARR[::-1] + [(-86.00, 18.00), (-85.40, 21.80), (-84.50, 23.20), (-82.50, 23.75)] + COAST[::-1] + [_ny[-1]])[1:] + _ny[::-1][1:]
+uf_route = chain(_pts); uf_st = [stn(NY3, uf_route, 0)] + [stn(_p, uf_route, _i) for _p, _i in zip((UHA, UCR, UPB), _at)] + [stn(NY3, uf_route, len(uf_route) - 1)]
+CST = 2 * H
+UFN = (' United Fruit Company, Great White Fleet, 17-day cruises from New York every Friday (folder effective June 4, 1948): New York (Pier 3, North River) Friday noon; Havana Monday p.m. to Wednesday 5 p.m.;'
+       ' Cristobal Saturday a.m. to Sunday 1 a.m.; Puerto Barrios Tuesday a.m. to Wednesday 7 p.m.; New York Monday p.m. Arrivals are printed only as a.m. or p.m.: the hours here (7 a.m., 2 p.m.) ESTIMATED (Claude).'
+       ' New York in daylight saving time. The ship is not named.')
+_UF = [(0, None, 12 * H - DST), (1, 3 * D + 14 * H - EST, 5 * D + 17 * H - EST), (2, 8 * D + 7 * H - EST, 9 * D + 1 * H - EST), (3, 11 * D + 7 * H - CST, 12 * D + 19 * H - CST), (4, 17 * D + 14 * H - DST, None)]     # from the Friday
+def uft(sail, dt, i0, i1):      # the calls i0..i1 of the cruise that left New York on day `sail` (0 = Monday July 5)
+    c = _UF[i0:i1 + 1]; k = c[0][2] // D; st_ = []
+    for n, (i, a, b) in enumerate(c):
+        a_ = b if n == 0 or a is None else a; b_ = a if n == len(c) - 1 or b is None else b
+        st_.append([i, a_ - k * D, b_ - k * D, 1 if n == 0 else 0])
+    return dict(id=f'UFC-{dt[0]}', num='', name='Great White Fleet', d0=sail + k, svc=_dsvc(sail + k), dir=0, stops=st_, note=f'The cruise from New York of Friday {dt[1]}.' + UFN)
+UF = [uft(-17, ('0618', 'June 18'), 3, 4), uft(-10, ('0625', 'June 25'), 2, 4), uft(-3, ('0702', 'July 2'), 0, 3), uft(4, ('0709', 'July 9'), 0, 1)]
+mkline('ufc', 'New York – Havana – Cristobal – Puerto Barrios (United Fruit Company)', uf_route, uf_st, UF, ['New York – Havana – Cristobal – Puerto Barrios – New York', 'to New York'],
+       'United Fruit Company, Great White Fleet folder effective June 4, 1948 (Brendan; eBay listing 287628051294); hours of arrival estimated', 'ufc', 'UFC',
+       'United Fruit Company, Great White Fleet, weekly 17-day cruises from New York, 1948. Times on the Pacific clock; hours of arrival estimated.')
 json.dump(CACHE, open(_CF, 'w'))
 
 keys = {L['key'] for L in LINES}
@@ -295,14 +326,15 @@ def app(name, rows_):
     with open(os.path.join(GT, name), 'a', newline='') as fh: csv.writer(fh).writerows(rows_)
 def have(name, col=0): return set(r[col] for r in csv.reader(open(os.path.join(GT, name))))
 cal = have('calendar.txt'); app('calendar.txt', [[w, *w[2:], '19490616', '19491231'] for w in sorted({t['svc'] for L in LINES for t in L['trips']}) if w not in cal])
-AG = {'NWSB': ('Norfolk and Washington, D.C. Steamboat Company', 'https://en.wikipedia.org/wiki/Norfolk_and_Washington_Steamboat_Company'),
+AG = {'UFC': ('United Fruit Company', 'https://en.wikipedia.org/wiki/United_Fruit_Company'),
+      'NWSB': ('Norfolk and Washington, D.C. Steamboat Company', 'https://en.wikipedia.org/wiki/Norfolk_and_Washington_Steamboat_Company'),
       'HRDL': ('Hudson River Day Line', 'https://en.wikipedia.org/wiki/Hudson_River_Day_Line'),
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
       'MATSON': ('Matson Lines', 'https://en.wikipedia.org/wiki/Matson,_Inc.'),
       'OBL': ('Baltimore Steam Packet Company', 'https://en.wikipedia.org/wiki/Baltimore_Steam_Packet_Company'),
       'PNO': ('Peninsular & Occidental Steamship Company', 'https://en.wikipedia.org/wiki/Peninsular_and_Occidental_Steamship_Company'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])

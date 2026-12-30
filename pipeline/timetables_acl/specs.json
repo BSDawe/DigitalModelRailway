@@ -153,6 +153,18 @@
 "n": 6
 },
 {
+"key": "acl_044",
+"road": "tag",
+"ends": [
+"Chattanooga",
+"Gadsden"
+],
+"src": [
+"t60"
+],
+"n": 2
+},
+{
 "key": "acl_015",
 "road": "aec",
 "ends": [
@@ -478,6 +490,18 @@
 "n": 2
 },
 {
+"key": "acl_045",
+"road": "nal",
+"ends": [
+"Esmont",
+"Schuyler"
+],
+"src": [
+"t61"
+],
+"n": 4
+},
+{
 "key": "acl_042",
 "road": "stm",
 "ends": [
@@ -500,6 +524,18 @@
 "t59"
 ],
 "n": 4
+},
+{
+"key": "acl_047",
+"road": "awn",
+"ends": [
+"Sanford",
+"Lillington"
+],
+"src": [
+"t62"
+],
+"n": 6
 }
 ],
 "stations": {
@@ -5870,6 +5906,181 @@
 "p": [
 -88.557029,
 31.155528
+]
+},
+"NC_CHATTANOOGA_TN": {
+"name": "Chattanooga, Tenn.",
+"p": [
+-85.309384,
+35.041571
+]
+},
+"ACL_ALTON_PARK_TN": {
+"name": "Alton Park, Tenn.",
+"p": [
+-85.315912,
+35.007769
+]
+},
+"ACL_FLINTSTONE_GA": {
+"name": "Flintstone, Ga.",
+"p": [
+-85.349937,
+34.943199
+]
+},
+"ACL_CONCHAT_GA": {
+"name": "Conchat, Ga.",
+"p": [
+-85.354544,
+34.904294
+]
+},
+"ACL_HIGH_POINT_GA": {
+"name": "High Point, Ga.",
+"p": [
+-85.367811,
+34.85856
+]
+},
+"ACL_CASSANDRA_GA": {
+"name": "Cassandra, Ga.",
+"p": [
+-85.392052,
+34.7768
+]
+},
+"ACL_KENSINGTON_GA": {
+"name": "Kensington, Ga.",
+"p": [
+-85.367644,
+34.767152
+]
+},
+"ACL_BRONCO_GA": {
+"name": "Bronco, Ga.",
+"p": [
+-85.345477,
+34.651466
+]
+},
+"ACL_HARRISBURG_GA": {
+"name": "Harrisburg, Ga.",
+"p": [
+-85.400454,
+34.572385
+]
+},
+"ACL_CHELSEA_GA": {
+"name": "Chelsea, Ga.",
+"p": [
+-85.445478,
+34.517666
+]
+},
+"ACL_MENLO_GA": {
+"name": "Menlo, Ga.",
+"p": [
+-85.480834,
+34.479284
+]
+},
+"ACL_BURGESS_AL": {
+"name": "Burgess, Ala.",
+"p": [
+-85.542786,
+34.436719
+]
+},
+"ACL_JAMESTOWN_AL": {
+"name": "Jamestown, Ala.",
+"p": [
+-85.587663,
+34.392173
+]
+},
+"ACL_BLANCHE_AL": {
+"name": "Blanche, Ala.",
+"p": [
+-85.61133,
+34.364059
+]
+},
+"ACL_TAFF_AL": {
+"name": "Taff, Ala.",
+"p": [
+-85.630596,
+34.338628
+]
+},
+"ACL_CONGO_AL": {
+"name": "Congo, Ala.",
+"p": [
+-85.668333,
+34.293859
+]
+},
+"ACL_BLUE_POND_AL": {
+"name": "Blue Pond, Ala.",
+"p": [
+-85.720634,
+34.235403
+]
+},
+"ACL_BRISTOW_AL": {
+"name": "Bristow, Ala.",
+"p": [
+-85.778406,
+34.193882
+]
+},
+"ACL_GADSDEN_AL": {
+"name": "Gadsden, Ala.",
+"p": [
+-86.002111,
+34.018502
+]
+},
+"CO_ESMONT_VA": {
+"name": "Esmont, Va.",
+"p": [
+-78.611918,
+37.843187
+]
+},
+"ACL_GUTHRIE_VA": {
+"name": "Guthrie, Va.",
+"p": [
+-78.616207,
+37.846316
+]
+},
+"ACL_DAMON_VA": {
+"name": "Damon, Va.",
+"p": [
+-78.653571,
+37.823302
+]
+},
+"ACL_SCHUYLER_VA": {
+"name": "Schuyler, Va.",
+"p": [
+-78.692207,
+37.789185
+]
+},
+"ACL_SANFORD_NC": {
+"name": "Sanford, N.C.",
+"p": [
+-79.176123,
+35.479367
+]
+},
+"ACL_LILLINGTON_NC": {
+"name": "Lillington, N.C.",
+"p": [
+-78.813416,
+35.393607
 ]
 }
 }

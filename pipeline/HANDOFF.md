@@ -5,7 +5,7 @@ Read this first, then STATE.md (about 550 lines: the current state and the stand
 search it, don't read it through.
 
 ## Where things stand
-- Version 567 is published (https://bsdawe.github.io/DigitalModelRailway/); what each version did is in STATE.md, "Recent versions", and CHANGELOG.md.
+- Version 568 is published (https://bsdawe.github.io/DigitalModelRailway/); what each version did is in STATE.md, "Recent versions", and CHANGELOG.md.
 - NEXT: whatever railway Brendan sends (Mexico is in, but for the Yucatan and Sureste lines). Ready to build without him: TODO.md, "Ready to build". Remind him of the B.&O.'s double headings at Washington (TODO.md, first section).
 - Brendan's own copies of the Mississippi Rails files are in his folder "Mississippi Rails webpage" (Cached Railway Geometry: 1 Not yet built, about 90 railways; 2 Already built; 3 State maps), open to Claude while his desktop app is on: copy out, never write there (29 Dec 2026).
 - The Mississippi Rails site lost its Google Earth files on 23 Dec 2026; for what the folder lacks, OpenStreetMap by Overpass is the fallback for track (write him the query; he runs it).

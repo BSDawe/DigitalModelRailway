@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=motor
+#train col=c1 num=2 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Chattanooga, Tenn.|NC_CHATTANOOGA_TN",1,E,8.55a,6.15p
+3.1,"Alton Park, Tenn.|ACL_ALTON_PARK_TN",0,E,9.09a,6.00p
+8.4,"Flintstone, Ga.|ACL_FLINTSTONE_GA",0,E,9.20a,5.48p
+11.0,"Conchat, Ga.|ACL_CONCHAT_GA",0,E,9.26a,5.42p
+14.1,"High Point, Ga.|ACL_HIGH_POINT_GA",0,E,9.33a,5.35p
+20.0,"Cassandra, Ga.|ACL_CASSANDRA_GA",0,E,9.47a,5.23p
+21.8,"Kensington, Ga.|ACL_KENSINGTON_GA",0,E,9.51a,5.19p
+31.5,"Bronco, Ga.|ACL_BRONCO_GA",0,E,10.10a,4.57p
+38.1,"Harrisburg, Ga.|ACL_HARRISBURG_GA",0,E,10.22a,4.45p
+42.8,"Chelsea, Ga.|ACL_CHELSEA_GA",0,E,10.33a,4.34p
+46.2,"Menlo, Ga.|ACL_MENLO_GA",0,E,10.40a,4.27p
+51.0,"Burgess, Ala.|ACL_BURGESS_AL",0,E,10.48a,4.16p
+55.1,"Jamestown, Ala.|ACL_JAMESTOWN_AL",0,E,10.56a,4.07p
+57.5,"Blanche, Ala.|ACL_BLANCHE_AL",0,E,11.00a,4.00p
+59.6,"Taff, Ala.|ACL_TAFF_AL",0,E,11.05a,3.55p
+68.8,"Blue Pond, Ala.|ACL_BLUE_POND_AL",0,E,11.27a,3.32p
+73.4,"Bristow, Ala.|ACL_BRISTOW_AL",0,E,11.37a,3.21p
+91.7,"Gadsden, Ala.|ACL_GADSDEN_AL",1,E,12.15p,2.40p

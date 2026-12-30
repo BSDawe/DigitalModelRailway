@@ -26,4 +26,7 @@ add('Florida_State_Map.kmz', 'F', {248: 'apn', 249: 'apn', 61: 'sal', 64: 'sal'}
 add('North_Carolina_State_Map.kmz', 'N', {101: 'aec', 210: 'sou'})
 add('Virginia_State_Map.kmz', 'V', {184: 'rfp'})
 add('Alabama_State_Map.kmz', 'L', {945: 'mal'}); add('Mississippi_State_Map.kmz', 'M', {3182: 'mal'})
+# Tennessee, Alabama & Georgia; Nelson & Albemarle; Atlantic & Western (Version 568)
+add('Tennessee_State_Map.kmz', 'T', {539: 'tag', 80: 'nc', 81: 'nc'}, {80: (-85.33, 35.0, -85.28, 35.05)}); add('Alabama_State_Map_w_Logging.kmz', 'K', {3588: 'tag'})
+add('Georgia_State_Map.kmz', 'H', {358: 'tag', 359: 'tag'}); add('Virginia_State_Map.kmz', 'W', {353: 'nal', 50: 'co'}, {50: (-78.64, 37.825, -78.60, 37.86)}); add('North_Carolina_State_Map.kmz', 'O', {235: 'awn', 236: 'awn'})
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price)', features=F), open(os.path.join(H, 'traces', 'acl', 'acl.geojson'), 'w')); print(len(F), 'pieces')
