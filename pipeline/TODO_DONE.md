@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V566, 29 Dec 2026
+- [x] The Atlantic Coast Line, joined at Richmond to its trains from New York and Washington; the Southern into Savannah Union Station on real track.
+
 ## V565, 29 Dec 2026
 - [x] Atlanta, East Point - Terminal Station (the A. & W. P.'s track); the Crescent and the Piedmont Limited joined through Atlanta - Montgomery.
 

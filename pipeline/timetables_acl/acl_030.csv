@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=484 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=481 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wilcox, Fla.|ACL_WILCOX_FL",1,E,12.45p,2.30p
+7.8,"Trenton, Fla.|ACL_TRENTON_FL",0,E,1.20p,1.20p
+12.0,"Tyler, Fla.|ACL_TYLER_FL",0,E,1.35p,1.01p
+21.3,"Newberry, Fla.|ACL_NEWBERRY_FL",1,E,2.10p,12.45p
+28.9,"Cadillac, Fla.|ACL_CADILLAC_FL",0,E,2.30p,11.55a
+33.4,"Alachua, Fla.|ACL_ALACHUA_FL",0,E,2.45p,11.45a
+35.1,"Burnetts Lake, Fla.|ACL_BURNETTS_LAKE_FL",1,E,ar 3.00p / lv 3.55p,ar 11.00a / lv 11.30a
+36.8,"East Alachua, Fla.|ACL_EAST_ALACHUA_FL",0,E,4.01p,10.50a
+44.4,"High Springs, Fla.|ACL_HIGH_SPRINGS_FL",1,E,4.15p,10.30a

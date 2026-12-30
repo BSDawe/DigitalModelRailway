@@ -1,0 +1,169 @@
+# The Atlantic Coast Line's western and branch tables, pages 584 - 586; see tables1.txt.
+# The every-third-day trains, in the week of 5 July 1948 (dates carried on from the Guide's May and June lists, as on the N. C. & St. L., L. & N. and Illinois Central): Dixie Flagler, South Wind and City of Miami. Between Waycross and Jacksonville each runs as No. 5 or 6: one of the three each day.
+= T18 Atlanta - Cordele - Waycross
+!E
+0 Atlanta;13.4 Ben Hill;18.6 Dungannon;22.1 Union City;25.2 Fife;30.9 Tyrone;35.4 Aberdeen;43.8 Senoia;49.3 Haralson;53.6 Alvaton;59.0 Gay;64.0 Imlac;67.9 Woodbury;78.2 Manchester;85.9 Woodland;96.0 Talbotton;103.8 Junction City;111.8 Mauk;116.1 Charing;121.1 Rupert;125.4 Southland;128.5 Ideal;138.5 Oglethorpe;140.1 Montezuma;143.3 Fields;148.3 Dooling;150.8 Byromville;155.6 Lilly;161.7 Vienna;167.2 Ross;171.3 Cordele;176.2 Musselwhite;182.6 Hatley;187.1 Double Run;192.6 Rebecca;200.8 Abba;208.2 Fitzgerald;217.3 Osierfield;222.2 Wray;225.3 Ambrose;229.3 Bushnell;236.9 Douglas;244.2 Chatterton;250.0 Nicholls;253.3 Sessoms;260.3 Beach;264.3 Bolen;279.3 Waycross
+> t18s
+101 D a: @Atlanta 8.30 f9.03 f9.11 f9.17 f9.22 f9.31 f9.38 9.53 f10.02 f10.09 10.18 f10.26 10.34 11.00 11.15 11.30 f11.41 f11.52 f11.59 12.06 f12.12 12.17 12.32 12.44 f12.51 f1.01 1.08 1.15 1.24 f1.31 1.40 f1.55 f2.05 f2.12 2.21 f2.35 3.05 f3.18 f3.25 3.31 f3.38 3.57 - 4.20 4.27 f4.38 f4.44 5.15
+11 Mon,Tue,Fri a Dixie Flagler: Atlanta 12.28;Manchester 2.30;Cordele f4.36;Fitzgerald 5.28;Douglas a6.12;Waycross 7.12
+> t18n up
+102 D a: @Atlanta 7.30 f7.03 f6.55 f6.49 f6.44 f6.35 f6.27 6.12 f5.55 f5.46 5.36 f5.28 5.19 5.00 4.40 4.24 4.10 f3.55 f3.44 3.34 f3.25 3.20 3.00 2.50 f2.41 f2.34 2.28 2.22 2.12 f2.02 1.50 f1.42 f1.32 f1.24 1.15 f1.00 12.35 f12.10 f12.02 11.56 f11.49 11.25 - 11.07 11.00 f10.46 f10.40 10.10
+12 Wed,Sat a Dixie Flagler: Waycross 1.43;Douglas b2.38;Fitzgerald 3.19;Cordele f4.10;Manchester 6.25;Atlanta 8.30
+= T19 Nicholls - Brunswick
+!E
+250.0 Nicholls;253.3 Sessoms;257.0 Guysie;260.8 Alma;264.0 Rockingham;271.4 Coffee;275.9 Mershon;278.7 Bristol;285.5 Offerman;290.7 Zirkle;296.2 Hortense;299.5 Needmore;303.0 Fendig;307.2 Browntown;313.1 Thalmann;325.2 Southern Junction;331.0 Brunswick
+> t19e
+201 D p: @Nicholls 4.45 4.55 f5.04 5.16 f5.23 5.38 5.47 5.53 6.08 - 6.30 f6.37 f6.44 f6.53 7.08 f7.33 8.10
+> t19w up
+202 D a: @Nicholls 10.45 10.33 f10.25 10.16 f10.05 9.48 9.37 9.29 9.13 - 8.50 f8.42 f8.34 f8.25 8.05 f7.45 7.30
+= T20 Birmingham - Manchester
+!C
+0 Birmingham;11.1 Bessemer;17.6 Parkwood;25.5 Pelham;39.9 Chelsea;46.2 Westover;53.1 Harpersville;55.4 Arkwright;59.1 Tallacoosa;65.6 St. Ives;74.9 Talladega;89.0 Weathers;91.0 Clairmont Springs;92.9 Erin;97.5 Pyriton;103.5 Lineville;112.4 Cragford;121.5 Malone;127.9 Wadley;131.7 Abanda;135.4 Dickert;142.0 Roanoke;151.3 Standing Rock;156.1 Abbottsford!E;160.0 Pyne;166.3 La Grange;172.9 Knott;179.9 Stovall;185.8 Durand;191.1 Warm Springs;197.1 Manchester
+> t20e
+123 D a: @Birmingham 8.00 8.23 f8.35 8.50 9.17 f9.30 - f9.48 f9.56 f10.08 10.35 f11.10 - f11.20 11.30 11.50 12.10 12.28 12.43 f12.50 - 1.15 1.33 f2.43 f2.51 3.10 f3.25 3.40 f3.50 4.02 4.15
+> t20w up
+122 D p: @Birmingham 11.10 10.37 f10.22 10.06 9.36 f9.16 - f9.00 f8.46 f8.36 8.10 f7.46 - f7.39 7.32 7.20 6.58 6.40 6.27 f6.20 - 6.05 5.45 f6.36 f6.30 6.20 f5.55 5.43 f5.34 5.24 5.10
+= T21 Fitzgerald - Tifton - Thomasville
+!E
+0 Fitzgerald;9.2 Mystic;11.5 Pinetta;15.3 Hansen;18.0 Harding;25.6 Tifton;35.2 Omega;38.9 Crosland;42.5 Norman Park;50.2 Kingwood;52.4 Moultrie;61.4 Murphy;66.0 Coolidge;70.3 Merrillville;74.0 Dillon (Ga.);81.0 Thomasville
+> t21s
+M403 S a: @Fitzgerald 10.15 10.40 - f10.55 - 11.30 11.55 f12.05 12.13 f12.35 1.15 f1.42 f1.56 f2.08 f2.18 2.40
+> t21n up
+M402 S p: @Fitzgerald 8.05 f7.43 f7.37 f7.27 f7.20 7.00 f6.12 f6.03 f5.55 f5.36 5.30 f4.49 4.38 f4.28 f4.20 4.00
+= T23 Albany - Waycross - Jacksonville
+!E
+0 Albany;9.7 Acree;19.6 Sylvester;22.7 Poulan;25.9 Sumner;32.0 Ty Ty;40.7 Tifton;48.4 Brookfield;52.1 Enigma;58.8 Alapaha;69.6 Willacoochee;77.9 Kirkland;81.3 Pearson;88.6 Axson;92.9 Millwood;96.3 Fairfax;104.0 Waresboro;111.8 Waycross;145.7 Folkston;157.3 Hilliard;167.5 Callahan;177.6 Dinsmore;187.2 Jacksonville
+> t23e
+17 D p Flamingo, Dixie Limited: @Albany 4.20 f4.37 4.50 f4.58 f5.04 f5.14 5.28 f5.46 f5.52 6.03 6.19 f6.32 6.37 f6.48 f6.54 - f7.10 7.25/7.45 f8.40 f8.56 f9.08 - 9.40
+15 Wed,Sat a City of Miami: Albany 4.57;Tifton a5.49;Waycross 7.15
+5-a Tue,Fri a Dixie Flagler: Waycross 7.20;Jacksonville 8.45
+5-b Mon,Thu,Sun a South Wind: Waycross 7.20;Jacksonville 8.45
+5-c Wed,Sat a City of Miami: Waycross 7.20;Jacksonville 8.45
+95 D a Southland, Dixie Flyer: Albany 2.45;Sylvester f3.23;Tifton 4.00;Alapaha f4.24;Willacoochee f4.38;Pearson f4.52;Waycross 5.40/6.00;Folkston q6.43;Hilliard q7.00;Callahan q7.11;Dinsmore q7.22;Jacksonville 7.45
+93 D a Seminole: Albany 2.00;Sylvester f2.43;Tifton 3.21;Alapaha f3.46;Willacoochee f4.00;Pearson f4.15;Waycross 5.07/5.22;Folkston f6.14;Hilliard f6.31;Callahan f6.44;Dinsmore f6.57;Jacksonville 7.20
+> t23w up
+6-a Wed,Sat a Dixie Flagler: Jacksonville 12.10;Waycross 1.35
+6-b Tue,Fri a South Wind: Jacksonville 12.10;Waycross 1.35
+6-c Mon,Thu,Sun a City of Miami: Jacksonville 12.10;Waycross 1.35
+14 Mon,Thu,Sun a City of Miami: Waycross 1.40;Tifton b3.06;Albany 3.58
+18 D a Flamingo, Dixie Limited: Jacksonville 7.45;Callahan c8.06;Folkston c8.29;Waycross 9.20/9.30;Waresboro f9.43;Millwood f10.00;Axson f10.11;Pearson 10.21;Kirkland f10.25;Willacoochee 10.39;Alapaha 10.56;Enigma f11.05;Brookfield f11.12;Tifton 11.25;Ty Ty f11.45;Sumner f11.56;Poulan f12.03;Sylvester 12.08;Acree f12.29;Albany 12.45
+94 D p Southland, Dixie Flyer: Jacksonville 9.00;Waycross 10.40/10.50;Pearson f11.34;Willacoochee f11.51;Alapaha f12.09;Tifton 12.45;Sylvester f1.20;Albany 2.00
+90 D p Seminole: Jacksonville 9.15;Dinsmore f9.31;Callahan f9.43;Hilliard f9.57;Folkston 10.16;Waycross 11.05/11.25;Pearson f12.18;Willacoochee f12.38;Alapaha f12.57;Tifton 1.32;Sylvester f2.14;Albany 3.00
+= T25 Albany - Thomasville - Perry - Dunnellon - Tampa
+!E
+0 Albany;8.9 Putney;17.1 Baconton;20.3 Flint;26.8 Camilla;34.5 Pelham;39.7 Meigs;47.0 Ochlocknee;58.5 Thomasville;81.8 Monticello;117.7 Perry;162.0 Cross City;173.1 Wilcox;224.4 Dunnellon;242.4 Inverness;271.2 Trilby;277.7 Dade City;288.1 Zephyrhills;315.3 Tampa
+> t25s
+33 D a Southland: @Albany 1.15 f1.29 f1.40 f1.47 f1.57 f2.11 f2.20 f2.30 2.55/3.05 3.34 4.23 5.19 - 6.39 q7.03 7.40/8.10 x8.20 f8.36 9.25
+> t25n up
+32 D p Southland: @Albany 3.45 f3.30 f3.20 f3.12 f3.02 f2.50 f2.41 f2.30 1.55/2.05 1.10 12.25 11.25 - 10.10 f9.39 8.40/9.05 y8.30 f8.16 7.35
+= T26 Sprague - Luverne
+!C
+0 Sprague;5.6 Sellers (Ala.);12.4 Lapine;17.2 Bradleyton;21.4 Petrey;26.3 Patsburg;32.3 Luverne
+> t26s
+M429 S a: @Sprague 7.15 7.35 8.05 8.20 8.35 8.50 9.15
+> t26n up
+M428 S p: @Sprague 2.00 1.40 1.10 12.55 12.40 12.25 12.00
+= T27 Dothan - Waterford - Elba
+!C
+0 Dothan;6.2 Grimes;17.3 Waterford;25.3 Daleville;34.7 Enterprise;43.9 New Brockton;54.0 Elba
+> t27w
+M425 S a: @Dothan 6.40 6.55/10.05 11.01 11.20 11.50 12.10 12.35
+> t27e up
+M424 S p: @Dothan 4.10 3.50/3.58 3.15 2.48 2.20 1.35 1.10
+= T28 Grimes - Abbeville
+!C
+6.2 Grimes;13.0 Headland;18.6 Newville;25.2 Capps;33.1 Abbeville
+> t28n
+M427 S a: @Grimes 6.55 7.25 7.40 7.55 8.15
+> t28s up
+M426 S a: @Grimes 9.50 9.30 9.10 8.55 8.40
+= T29 Montgomery - Dothan - Thomasville - Waycross
+!C
+0 Montgomery;18.8 Sprague;25.6 Ramer;29.8 Grady;44.3 Youngblood;51.4 Troy;60.6 Banks;68.1 Brundidge;75.7 Tennille;79.8 Ariton;91.7 Ozark;101.6 Waterford;102.7 Newton;106.2 Pinckard;108.8 Midland City;112.8 Grimes;119.0 Dothan;125.4 Cowarts;129.9 Ashford;138.8 Gordon;141.5 Alaga;146.8 Jakin!E;153.5 Donalsonville;158.1 Iron City;163.2 Brinson;174.3 Bainbridge;182.8 Climax;189.4 Whigham;196.4 Cairo;203.1 Pine Park;210.5 Thomasville;222.7 Boston;227.2 Pidcock;230.0 Dixie;236.8 Quitman;244.4 Ousley;248.2 Kinderlou;253.9 Valdosta;266.6 Naylor;272.0 Stockton;280.3 Dupont;284.6 Cutting;288.6 Homerville;294.8 Argyle;299.8 Manor;302.8 Glenmore;308.3 Ruskin (Ga.);314.7 Waycross
+> t29e
+12 Wed,Sat p South Wind: Montgomery 11.40;Dothan 2.18;Thomasville 5.10/5.13;Waycross 7.10
+58 D p: @Montgomery 6.25 f6.53 f7.05 f7.13 +7.33 7.45 f8.06 8.16 f8.27 f8.41 9.01 +9.17 - - - - 9.55 - f10.12 f10.28 - f11.46 11.57 f12.05 f12.12 12.32 12.58 f1.11 1.23 - 1.50/2.30 2.48 f2.56 f3.00 3.09 - - 3.45 f4.12 f4.21 4.33 - f4.47 f4.56 f5.03 - - 5.30
+180 D a: @Montgomery 6.20 7.02 7.14 f7.23 f7.42 7.58 f8.18 8.30 f8.43 f8.53 9.14 f9.31 - f9.42 f9.48 f9.54 10.12 f10.24 10.32 10.47 f10.52 f12.04 12.16 f12.26 f12.34 12.55 1.15 1.28 1.43 f1.55 2.10/2.20 2.39 f2.45 f2.50 3.00 f3.10 f3.16 3.33 3.53 f4.02 4.15 - 4.30 f4.40 f4.48 f4.53 f5.00 5.15
+> t29w up
+11 Tue,Fri a South Wind: Waycross 1.43;Thomasville 3.37/3.40;Dothan 4.26;Montgomery 7.15
+189 D a: @Montgomery 5.50 5.13 f5.05 f4.58 f4.34 4.17 f4.01 3.50 f3.38 f3.28 3.08 f2.52 - f2.44 f2.38 f2.32 2.22 f2.00 1.52 1.38 f1.32 f2.21 2.09 f2.02 f1.54 1.30 1.15 1.05 12.55 f12.45 12.25/12.35 12.03 f11.56 f11.48 11.35 f11.21 f11.16 10.58 10.39 f10.32 10.23 - 10.09 f10.02 f9.54 f9.47 f9.40 9.30
+57 D p: @Montgomery 7.35 f7.02 f6.52 f6.43 +6.24 6.10 f5.55 5.43 f5.10 f5.02 4.41 +4.25 - - - - 4.00 - f3.35 f3.21 - - 3.56 f3.49 - 3.18 3.00 f2.50 2.35 - 2.00/2.15 1.36 f1.28 f1.23 1.12 - - 12.45 f12.23 f12.14 f12.01 - f11.49 f11.40 f11.33 - - 11.10
+= T30 Wilmington - Florence
+!E
+0 Wilmington;19 Delco;29 Bolton;36 Lake Waccamaw;40 Hallsboro;46 Whiteville;54 Chadbourn;59 Cerro Gordo;65 Fair Bluff;74 Nichols;81 Mullins;89 Marion;97 Pee Dee;110 Florence
+> t30w
+55 D p: @Wilmington 3.25 4.01 4.15 4.25 4.32 4.42 4.50/5.00 5.09 5.17 5.32 5.45 6.02 6.20 6.45
+> t30e up
+54 D a: @Wilmington 12.10 11.25 11.05 10.55 10.46 10.35 10.15/10.25 10.03 9.52 9.35 9.21 9.05 8.50 8.30
+= T31 Wilmington - Fayetteville
+!E
+0 Wilmington;9.2 Richards;18.7 Currie;25.0 Atkinson;32.1 Ivanhoe;41.1 Tomahawk;47.4 Garland;52.0 Parkersburg;60.9 Roseboro;65.9 Hayne;69.0 Autryville;72.1 Stedman;83.9 Fayetteville
+> t31w
+57 D p: @Wilmington 2.00 f2.21 2.37 2.48 3.00 f3.16 3.27 f3.35 3.50 f3.59 f4.04 4.10 4.30
+> t31e up
+56 D a: @Wilmington 11.30 f11.04 10.47 10.37 10.26 10.10 10.01 9.52 9.38 f9.30 9.25 9.20 9.00
+= T32 Florence - Sumter - Augusta
+!E
+0 Florence;5.6 Ebenezer;11.7 Timmonsville;17.7 Cartersville;21.1 Lynchburg;30.1 Mayesville;39.1 Sumter;53.7 Pinewood;59.3 Remini;69.2 Creston;74.0 Cameron;83.8 Orangeburg;88.6 Cordova;94.2 Cope;104.1 Denmark;111.0 Hilda;118.2 Barnwell;130.2 Dunbarton;138.5 Robbins;168.2 Augusta
+> t32w
+55 D p: @Florence 7.35 - 7.52 f8.10 8.20 f8.35 8.55/9.20 f9.43 f9.53 f10.10 f10.18 10.36 - f11.00 11.13 f11.25 11.37 f11.54 f12.15 1.10
+51 D a: @Florence 6.05 - 6.23 f6.30 6.35 6.55 7.10/7.30 f7.57 f8.07 8.29 8.37 8.55 f9.09 f9.19 9.30 f9.42 9.54 f10.12 f10.30 11.30
+> t32e up
+54 D a: @Florence 7.45 - 7.22 f7.12 7.04 6.49 6.10/6.35 5.46 f5.36 f5.14 5.06 4.52 f4.40 f4.30 4.17 f4.05 3.54 f3.36 f3.20 2.30
+50 D p: @Florence 8.35 - 8.12 f8.02 7.55 7.39 7.05/7.25 f6.41 f6.30 6.07 5.58 5.43 f5.32 f5.22 5.10 f4.56 4.45 f4.26 f4.10 3.20
+= T34 Palmdale - Everglades
+!E
+0 Palmdale;4.5 Hall City;9.1 Ortona;11.7 Goodno;25.1 Keri;30.0 Felda;37.5 Immokalee;40.3 Bunker Hill;49.9 Sunniland;57.7 Miles City;65.3 Deep Lake;72.0 Copeland;74.4 Carnestown;78.4 Everglades
+> t34s
+M453 S a: @Palmdale 9.15 - - 9.48 10.23 - 11.00 - 11.40 - 12.30 12.53 1.00 1.15
+> t34n up
+M452 S p: @Palmdale 5.30 - - 4.45 4.10 - 3.30 - 2.58 - 2.21 2.05 1.59 1.50
+= T37 Sumter - Columbia
+!E
+0 Sumter;10.0 Wedgefield;12.3 Foxville;20.7 Eastover;27.2 Congaree;33.6 Lykes;36.8 Sims;41.8 Columbia
+> t37w
+65 D p: @Sumter 9.25 9.43 - 10.07 f10.18 f10.27 - 10.45
+59 D a: @Sumter 8.00 f8.18 - f8.42 f8.53 f9.02 - 9.20
+> t37e up
+64 D a: @Sumter 6.00 5.37 - 5.15 f5.06 f4.58 - 4.40
+58 D p: @Sumter 7.00 f6.35 - f6.10 f6.00 f5.49 - 5.30
+= T38 Sanford - Clermont - Trilby
+!E
+0 Sanford;3.2 New Upsala;5.8 Sylvan Lake;16.7 Forest City;23.0 Clarcona;26.8 Fullers;28.1 Crown Point;30.3 Winter Garden;33.1 Oakland;36.9 Cynthiana;43.7 Clermont;49.9 Groveland;52.9 Mascotte;62.1 Linden;73.3 Lacoochee;74.7 Trilby
+> t38w
+M439 S a: @Sanford 2.45 2.55 3.05 3.30 3.50/4.50 - 5.10 5.20 5.35 5.50 6.30 6.50 7.05 7.30 8.10 8.25
+> t38e up
+M438 S a: @Sanford 2.00 1.50 1.45 1.15 12.50 - 12.25 12.15 11.55 11.40 11.10 10.45 10.31 10.05 9.39 9.30
+= T39 Vandemere - Washington
+!E
+0 Vandemere;2.0 Cash Corner;10.0 Royal;12.0 Aurora;17.0 Edward;41.0 Washington
+> t39w
+M421 S p: @Vandemere 12.20 12.25 12.45 12.52 1.05 2.00
+> t39e up
+M420 S a: @Vandemere 12.01 11.55 11.35 11.31 11.21 10.30
+= T40 Climax - Chattahoochee
+# Nos. 31 and 34: "Diesel-electric train"; the Apalachicola Northern prints the same train as "Diesel Electric Motor Train".
+!E
+0 Climax;2.0 Otisca;15.4 Faceville;32.2 Chattahoochee
+> t40s
+M421 S p: @Climax 1.45 1.53 2.25 3.15
+35 N p: @Climax 1.45 f1.50 f2.16 2.45
+31 D a motor: @Climax 3.10 f3.15 f3.41 4.10
+> t40n up
+M420 S a: @Climax 12.30 12.10 11.20 10.30
+36 N a: @Climax 12.30 f12.15 f11.35 11.00
+34 D p motor: @Climax 12.45 f12.34 f12.12 11.45
+= T42 Elrod - Chadbourn - Myrtle Beach
+!E
+0 Elrod;4.0 Raynham;6.0 McDonald;11.0 Fairmont;17.6 Orrum;21.4 Boardman;24.4 Evergreen;32.4 Chadbourn;40.6 Clarendon;45.4 Tabor City;52.1 Loris;56.4 Allsbrook;58.9 Gurley;63.4 Adrian;71.4 Conway;81.4 Pine Island;85.6 Myrtle Beach
+> t42s
+M433 S a: @Elrod 6.45 6.55 7.07 7.35 8.05 8.22 8.35 9.10/11.00 11.25 11.45 12.10 12.21 12.27 12.38 1.00 1.30 1.45
+> t42n up
+M434 S a: @Elrod 6.40 6.29 6.23 6.09 5.50 5.40 5.31 12.45/5.10 12.20 11.45 10.15 10.00 9.52 9.39 8.30/9.15 8.08 8.00
+= T43 Sumter - Lanes
+!E
+0 Sumter;13.8 Alcolu;17.8 Manning;23.3 Wilsons Mill;27.3 Foreston;32.5 Greeleyville;40.3 Lanes
+> t43e
+53 D a: @Sumter 6.50 7.13 7.21 f7.30 f7.38 7.47 8.00
+> t43w up
+52 D p: @Sumter 8.50 8.15 8.05 f7.54 f7.45 7.36 7.20

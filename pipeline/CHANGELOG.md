@@ -5801,3 +5801,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - The Crescent (New York - New Orleans) and the Piedmont Limited (Washington - New Orleans) are whole trains now: Southern, West Point Route, Louisville & Nashville; Nos. 35 and 36 run Washington - Montgomery.
 - The Central of Georgia runs East Point - Atlanta over the A. & W. P.'s track, not a dashed line. Dashed: the Western Railway of Alabama over the river into Selma (2.9 miles; the file stops short).
 - Checks: GTFS 0 problems, 0.0 km undrawn, planner 0 problems, 21 impossible hops (none new).
+
+## Version 566
+
+29 December 2026.
+- Atlantic Coast Line (acl_build; Guide pages 572 - 586), from Brendan's images, on the track in his folder: all its passenger and mixed tables, Richmond - Tampa, Sarasota, St. Petersburg, Fort Myers and Naples, with the former Atlanta, Birmingham & Coast. The Havana Special, Champions, Miamian, Palmetto and Everglades are whole trains from New York or Washington. The Dixie Flagler and South Wind run through from the N. C. & St. L. and L. & N. to Jacksonville; with the City of Miami they share Nos. 5 and 6 south of Waycross, one each day. Their July dates are carried on from the May and June lists.
+- Charleston & Western Carolina (page 589) and Columbia, Newberry & Laurens, in the Coast Line's colour under their own names; Clinchfield; Georgia Northern, Georgia, Ashburn, Sylvester & Camilla and Albany & Northern (one management, one colour); Atlantic & East Carolina; Apalachicola Northern, whose diesel motor train runs through to Climax over the Coast Line (Nos. 31 and 34); St. Marys; Mississippi & Alabama.
+- Not drawn: freight-only tables, buses (Norfolk - Portsmouth, Charleston City Market, Tampa - Fort Myers). Flag stops printed without a time are not entered.
+- Dashed: Grimes - Abbeville, Ala.; Havelock - Cherry Point, N. C.
+- Savannah Union Station moved to the end of the Coast Line's lead; the Southern's trains reach it on real track.
+- Journey planner: "Arrive by" jumped back to "Leave after" when only a starting place was filled in; now it stays, and the page asks for the destination.

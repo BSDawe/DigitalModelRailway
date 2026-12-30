@@ -2366,6 +2366,30 @@
       "input_globs": [
         "timetables_rfp/rfp_*.csv"
       ]
+    },
+    {
+      "name": "acl_build",
+      "script": "acl_build.py",
+      "needs": [
+        "rfp_build",
+        "wpr_build",
+        "nw_build",
+        "co_build",
+        "cofg_build",
+        "sou_build"
+      ],
+      "inputs": [
+        "timetables_acl/specs.json",
+        "traces/acl/acl.geojson",
+        "traces/acl/acl_links.geojson",
+        "acl_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_acl/acl_*.csv"
+      ]
     }
   ]
 }

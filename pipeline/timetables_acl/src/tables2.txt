@@ -1,0 +1,965 @@
+# written by tools/acl_gen/gen.py
+
+@table t18s T18 Atlanta - Cordele - Waycross
+@cols 101 11
+@days daily Mon,Tue,Fri
+@start 8.30a 12.28a
+@name 11 Dixie Flagler
+@section A E
+0.0 | Atlanta | 8.30 12.28
+13.4 | Ben Hill | f9.03 -
+18.6 | Dungannon | f9.11 -
+22.1 | Union City | f9.17 -
+25.2 | Fife | f9.22 -
+30.9 | Tyrone | f9.31 -
+35.4 | Aberdeen | f9.38 -
+43.8 | Senoia | 9.53 -
+49.3 | Haralson | f10.02 -
+53.6 | Alvaton | f10.09 -
+59.0 | Gay | 10.18 -
+64.0 | Imlac | f10.26 -
+67.9 | Woodbury | 10.34 -
+78.2 | Manchester | 11.00 2.30
+85.9 | Woodland | 11.15 -
+96.0 | Talbotton | 11.30 -
+103.8 | Junction City | f11.41 -
+111.8 | Mauk | f11.52 -
+116.1 | Charing | f11.59 -
+121.1 | Rupert | 12.06 -
+125.4 | Southland | f12.12 -
+128.5 | Ideal | 12.17 -
+138.5 | Oglethorpe | 12.32 -
+140.1 | Montezuma | 12.44 -
+143.3 | Fields | f12.51 -
+148.3 | Dooling | f1.01 -
+150.8 | Byromville | 1.08 -
+155.6 | Lilly | 1.15 -
+161.7 | Vienna | 1.24 -
+167.2 | Ross | f1.31 -
+171.3 | Cordele | 1.40 f4.36
+176.2 | Musselwhite | f1.55 -
+182.6 | Hatley | f2.05 -
+187.1 | Double Run | f2.12 -
+192.6 | Rebecca | 2.21 -
+200.8 | Abba | f2.35 -
+208.2 | Fitzgerald | 3.05 5.28
+217.3 | Osierfield | f3.18 -
+222.2 | Wray | f3.25 -
+225.3 | Ambrose | 3.31 -
+229.3 | Bushnell | f3.38 -
+236.9 | Douglas | 3.57 a6.12
+244.2 | Chatterton | - -
+250.0 | Nicholls | 4.20 -
+253.3 | Sessoms | 4.27 -
+260.3 | Beach | f4.38 -
+264.3 | Bolen | f4.44 -
+279.3 | Waycross | 5.15 7.12
+
+@table t18n T18 Atlanta - Cordele - Waycross
+@cols 102 12
+@days daily Wed,Sat
+@start 10.10a 1.43a
+@name 12 Dixie Flagler
+@section A E
+0.0 | Waycross | 10.10 1.43
+15.0 | Bolen | f10.40 -
+19.0 | Beach | f10.46 -
+26.0 | Sessoms | 11.00 -
+29.3 | Nicholls | 11.07 -
+35.1 | Chatterton | - -
+42.4 | Douglas | 11.25 b2.38
+50.0 | Bushnell | f11.49 -
+54.0 | Ambrose | 11.56 -
+57.1 | Wray | f12.02 -
+62.0 | Osierfield | f12.10 -
+71.1 | Fitzgerald | 12.35 3.19
+78.5 | Abba | f1.00 -
+86.7 | Rebecca | 1.15 -
+92.2 | Double Run | f1.24 -
+96.7 | Hatley | f1.32 -
+103.1 | Musselwhite | f1.42 -
+108.0 | Cordele | 1.50 f4.10
+112.1 | Ross | f2.02 -
+117.6 | Vienna | 2.12 -
+123.7 | Lilly | 2.22 -
+128.5 | Byromville | 2.28 -
+131.0 | Dooling | f2.34 -
+136.0 | Fields | f2.41 -
+139.2 | Montezuma | 2.50 -
+140.8 | Oglethorpe | 3.00 -
+150.8 | Ideal | 3.20 -
+153.9 | Southland | f3.25 -
+158.2 | Rupert | 3.34 -
+163.2 | Charing | f3.44 -
+167.5 | Mauk | f3.55 -
+175.5 | Junction City | 4.10 -
+183.3 | Talbotton | 4.24 -
+193.4 | Woodland | 4.40 -
+201.1 | Manchester | 5.00 6.25
+211.4 | Woodbury | 5.19 -
+215.3 | Imlac | f5.28 -
+220.3 | Gay | 5.36 -
+225.7 | Alvaton | f5.46 -
+230.0 | Haralson | f5.55 -
+235.5 | Senoia | 6.12 -
+243.9 | Aberdeen | f6.27 -
+248.4 | Tyrone | f6.35 -
+254.1 | Fife | f6.44 -
+257.2 | Union City | f6.49 -
+260.7 | Dungannon | f6.55 -
+265.9 | Ben Hill | f7.03 -
+279.3 | Atlanta | 7.30 8.30
+
+@table t19e T19 Nicholls - Brunswick
+@cols 201
+@days daily
+@start 4.45p
+@section A E
+0.0 | Nicholls | 4.45
+3.3 | Sessoms | 4.55
+7.0 | Guysie | f5.04
+10.8 | Alma | 5.16
+14.0 | Rockingham | f5.23
+21.4 | Coffee | 5.38
+25.9 | Mershon | 5.47
+28.7 | Bristol | 5.53
+35.5 | Offerman | 6.08
+40.7 | Zirkle | -
+46.2 | Hortense | 6.30
+49.5 | Needmore | f6.37
+53.0 | Fendig | f6.44
+57.2 | Browntown | f6.53
+63.1 | Thalmann | 7.08
+75.2 | Southern Junction | f7.33
+81.0 | Brunswick | 8.10
+
+@table t19w T19 Nicholls - Brunswick
+@cols 202
+@days daily
+@start 7.30a
+@section A E
+0.0 | Brunswick | 7.30
+5.8 | Southern Junction | f7.45
+17.9 | Thalmann | 8.05
+23.8 | Browntown | f8.25
+28.0 | Fendig | f8.34
+31.5 | Needmore | f8.42
+34.8 | Hortense | 8.50
+40.3 | Zirkle | -
+45.5 | Offerman | 9.13
+52.3 | Bristol | 9.29
+55.1 | Mershon | 9.37
+59.6 | Coffee | 9.48
+67.0 | Rockingham | f10.05
+70.2 | Alma | 10.16
+74.0 | Guysie | f10.25
+77.7 | Sessoms | 10.33
+81.0 | Nicholls | 10.45
+
+@table t20e T20 Birmingham - Manchester
+@cols 123
+@days daily
+@start 8.00a
+@section A C
+0.0 | Birmingham | 8.00
+11.1 | Bessemer | 8.23
+17.6 | Parkwood | f8.35
+25.5 | Pelham | 8.50
+39.9 | Chelsea | 9.17
+46.2 | Westover | f9.30
+53.1 | Harpersville | -
+55.4 | Arkwright | f9.48
+59.1 | Tallacoosa | f9.56
+65.6 | St. Ives | f10.08
+74.9 | Talladega | 10.35
+89.0 | Weathers | f11.10
+91.0 | Clairmont Springs | -
+92.9 | Erin | f11.20
+97.5 | Pyriton | 11.30
+103.5 | Lineville | 11.50
+112.4 | Cragford | 12.10
+121.5 | Malone | 12.28
+127.9 | Wadley | 12.43
+131.7 | Abanda | f12.50
+135.4 | Dickert | -
+142.0 | Roanoke | 1.15
+151.3 | Standing Rock | 1.33
+@tz E
+156.1 | Abbottsford | f2.43
+160.0 | Pyne | f2.51
+166.3 | La Grange | 3.10
+172.9 | Knott | f3.25
+179.9 | Stovall | 3.40
+185.8 | Durand | f3.50
+191.1 | Warm Springs | 4.02
+197.1 | Manchester | 4.15
+
+@table t20w T20 Birmingham - Manchester
+@cols 122
+@days daily
+@start 5.10p
+@section A E
+0.0 | Manchester | 5.10
+6.0 | Warm Springs | 5.24
+11.3 | Durand | f5.34
+17.2 | Stovall | 5.43
+24.2 | Knott | f5.55
+30.8 | La Grange | 6.20
+37.1 | Pyne | f6.30
+41.0 | Abbottsford | f6.36
+@tz C
+45.8 | Standing Rock | 5.45
+55.1 | Roanoke | 6.05
+61.7 | Dickert | -
+65.4 | Abanda | f6.20
+69.2 | Wadley | 6.27
+75.6 | Malone | 6.40
+84.7 | Cragford | 6.58
+93.6 | Lineville | 7.20
+99.6 | Pyriton | 7.32
+104.2 | Erin | f7.39
+106.1 | Clairmont Springs | -
+108.1 | Weathers | f7.46
+122.2 | Talladega | 8.10
+131.5 | St. Ives | f8.36
+138.0 | Tallacoosa | f8.46
+141.7 | Arkwright | f9.00
+144.0 | Harpersville | -
+150.9 | Westover | f9.16
+157.2 | Chelsea | 9.36
+171.6 | Pelham | 10.06
+179.5 | Parkwood | f10.22
+186.0 | Bessemer | 10.37
+197.1 | Birmingham | 11.10
+
+@table t21s T21 Fitzgerald - Tifton - Thomasville
+@cols M403
+@days exSun
+@start 10.15a
+@section A E
+0.0 | Fitzgerald | 10.15
+9.2 | Mystic | 10.40
+11.5 | Pinetta | -
+15.3 | Hansen | f10.55
+18.0 | Harding | -
+25.6 | Tifton | 11.30
+35.2 | Omega | 11.55
+38.9 | Crosland | f12.05
+42.5 | Norman Park | 12.13
+50.2 | Kingwood | f12.35
+52.4 | Moultrie | 1.15
+61.4 | Murphy | f1.42
+66.0 | Coolidge | f1.56
+70.3 | Merrillville | f2.08
+74.0 | Dillon (Ga.) | f2.18
+81.0 | Thomasville | 2.40
+
+@table t21n T21 Fitzgerald - Tifton - Thomasville
+@cols M402
+@days exSun
+@start 4.00p
+@section A E
+0.0 | Thomasville | 4.00
+7.0 | Dillon (Ga.) | f4.20
+10.7 | Merrillville | f4.28
+15.0 | Coolidge | 4.38
+19.6 | Murphy | f4.49
+28.6 | Moultrie | 5.30
+30.8 | Kingwood | f5.36
+38.5 | Norman Park | f5.55
+42.1 | Crosland | f6.03
+45.8 | Omega | f6.12
+55.4 | Tifton | 7.00
+63.0 | Harding | f7.20
+65.7 | Hansen | f7.27
+69.5 | Pinetta | f7.37
+71.8 | Mystic | f7.43
+81.0 | Fitzgerald | 8.05
+
+@table t23e T23 Albany - Waycross - Jacksonville
+@cols 17 15 5-a 5-b 5-c 95 93
+@days daily Wed,Sat Tue,Fri Mon,Thu,Sun Wed,Sat daily daily
+@start 4.20p 4.57a 7.20a 7.20a 7.20a 2.45a 2.00a
+@name 17 Flamingo, Dixie Limited
+@name 15 City of Miami
+@name 5-a Dixie Flagler
+@name 5-b South Wind
+@name 5-c City of Miami
+@name 95 Southland, Dixie Flyer
+@name 93 Seminole
+@section A E
+0.0 | Albany | 4.20 4.57 . . . 2.45 2.00
+9.7 | Acree | f4.37 - . . . - -
+19.6 | Sylvester | 4.50 - . . . f3.23 f2.43
+22.7 | Poulan | f4.58 - . . . - -
+25.9 | Sumner | f5.04 - . . . - -
+32.0 | Ty Ty | f5.14 - . . . - -
+40.7 | Tifton | 5.28 a5.49 . . . 4.00 3.21
+48.4 | Brookfield | f5.46 - . . . - -
+52.1 | Enigma | f5.52 - . . . - -
+58.8 | Alapaha | 6.03 - . . . f4.24 f3.46
+69.6 | Willacoochee | 6.19 - . . . f4.38 f4.00
+77.9 | Kirkland | f6.32 - . . . - -
+81.3 | Pearson | 6.37 - . . . f4.52 f4.15
+88.6 | Axson | f6.48 - . . . - -
+92.9 | Millwood | f6.54 - . . . - -
+96.3 | Fairfax | - - . . . - -
+104.0 | Waresboro | f7.10 - . . . - -
+111.8 | Waycross ar | 7.25 7.15 . . . 5.40 5.07
+111.8 | Waycross lv | 7.45 . 7.20 7.20 7.20 6.00 5.22
+145.7 | Folkston | f8.40 . - - - q6.43 f6.14
+157.3 | Hilliard | f8.56 . - - - q7.00 f6.31
+167.5 | Callahan | f9.08 . - - - q7.11 f6.44
+177.6 | Dinsmore | - . - - - q7.22 f6.57
+187.2 | Jacksonville | 9.40 . 8.45 8.45 8.45 7.45 7.20
+
+@table t23w T23 Albany - Waycross - Jacksonville
+@cols 6-a 6-b 6-c 14 18 94 90
+@days Wed,Sat Tue,Fri Mon,Thu,Sun Mon,Thu,Sun daily daily daily
+@start 12.10a 12.10a 12.10a 1.40a 7.45a 9.00p 9.15p
+@name 6-a Dixie Flagler
+@name 6-b South Wind
+@name 6-c City of Miami
+@name 14 City of Miami
+@name 18 Flamingo, Dixie Limited
+@name 94 Southland, Dixie Flyer
+@name 90 Seminole
+@section A E
+0.0 | Jacksonville | 12.10 12.10 12.10 . 7.45 9.00 9.15
+9.6 | Dinsmore | - - - . - - f9.31
+19.7 | Callahan | - - - . c8.06 - f9.43
+29.9 | Hilliard | - - - . - - f9.57
+41.5 | Folkston | - - - . c8.29 - 10.16
+75.4 | Waycross ar | 1.35 1.35 1.35 . 9.20 10.40 11.05
+75.4 | Waycross lv | . . . 1.40 9.30 10.50 11.25
+83.2 | Waresboro | . . . - f9.43 - -
+90.9 | Fairfax | . . . - - - -
+94.3 | Millwood | . . . - f10.00 - -
+98.6 | Axson | . . . - f10.11 - -
+105.9 | Pearson | . . . - 10.21 f11.34 f12.18
+109.3 | Kirkland | . . . - f10.25 - -
+117.6 | Willacoochee | . . . - 10.39 f11.51 f12.38
+128.4 | Alapaha | . . . - 10.56 f12.09 f12.57
+135.1 | Enigma | . . . - f11.05 - -
+138.8 | Brookfield | . . . - f11.12 - -
+146.5 | Tifton | . . . b3.06 11.25 12.45 1.32
+155.2 | Ty Ty | . . . - f11.45 - -
+161.3 | Sumner | . . . - f11.56 - -
+164.5 | Poulan | . . . - f12.03 - -
+167.6 | Sylvester | . . . - 12.08 f1.20 f2.14
+177.5 | Acree | . . . - f12.29 - -
+187.2 | Albany | . . . 3.58 12.45 2.00 3.00
+
+@table t25s T25 Albany - Thomasville - Perry - Dunnellon - Tampa
+@cols 33
+@days daily
+@start 1.15a
+@name 33 Southland
+@section A E
+0.0 | Albany | 1.15
+8.9 | Putney | f1.29
+17.1 | Baconton | f1.40
+20.3 | Flint | f1.47
+26.8 | Camilla | f1.57
+34.5 | Pelham | f2.11
+39.7 | Meigs | f2.20
+47.0 | Ochlocknee | f2.30
+58.5 | Thomasville ar | 2.55
+58.5 | Thomasville lv | 3.05
+81.8 | Monticello | 3.34
+117.7 | Perry | 4.23
+162.0 | Cross City | 5.19
+173.1 | Wilcox | -
+224.4 | Dunnellon | 6.39
+242.4 | Inverness | q7.03
+271.2 | Trilby ar | 7.40
+271.2 | Trilby lv | 8.10
+277.7 | Dade City | x8.20
+288.1 | Zephyrhills | f8.36
+315.3 | Tampa | 9.25
+
+@table t25n T25 Albany - Thomasville - Perry - Dunnellon - Tampa
+@cols 32
+@days daily
+@start 7.35p
+@name 32 Southland
+@section A E
+0.0 | Tampa | 7.35
+27.2 | Zephyrhills | f8.16
+37.6 | Dade City | y8.30
+44.1 | Trilby ar | 8.40
+44.1 | Trilby lv | 9.05
+72.9 | Inverness | f9.39
+90.9 | Dunnellon | 10.10
+142.2 | Wilcox | -
+153.3 | Cross City | 11.25
+197.6 | Perry | 12.25
+233.5 | Monticello | 1.10
+256.8 | Thomasville ar | 1.55
+256.8 | Thomasville lv | 2.05
+268.3 | Ochlocknee | f2.30
+275.6 | Meigs | f2.41
+280.8 | Pelham | f2.50
+288.5 | Camilla | f3.02
+295.0 | Flint | f3.12
+298.2 | Baconton | f3.20
+306.4 | Putney | f3.30
+315.3 | Albany | 3.45
+
+@table t26s T26 Sprague - Luverne
+@cols M429
+@days exSun
+@start 7.15a
+@section A C
+0.0 | Sprague | 7.15
+5.6 | Sellers (Ala.) | 7.35
+12.4 | Lapine | 8.05
+17.2 | Bradleyton | 8.20
+21.4 | Petrey | 8.35
+26.3 | Patsburg | 8.50
+32.3 | Luverne | 9.15
+
+@table t26n T26 Sprague - Luverne
+@cols M428
+@days exSun
+@start 12.00p
+@section A C
+0.0 | Luverne | 12.00
+6.0 | Patsburg | 12.25
+10.9 | Petrey | 12.40
+15.1 | Bradleyton | 12.55
+19.9 | Lapine | 1.10
+26.7 | Sellers (Ala.) | 1.40
+32.3 | Sprague | 2.00
+
+@table t27w T27 Dothan - Waterford - Elba
+@cols M425
+@days exSun
+@start 6.40a
+@section A C
+0.0 | Dothan | 6.40
+6.2 | Grimes ar | 6.55
+6.2 | Grimes lv | 10.05
+17.3 | Waterford | 11.01
+25.3 | Daleville | 11.20
+34.7 | Enterprise | 11.50
+43.9 | New Brockton | 12.10
+54.0 | Elba | 12.35
+
+@table t27e T27 Dothan - Waterford - Elba
+@cols M424
+@days exSun
+@start 1.10p
+@section A C
+0.0 | Elba | 1.10
+10.1 | New Brockton | 1.35
+19.3 | Enterprise | 2.20
+28.7 | Daleville | 2.48
+36.7 | Waterford | 3.15
+47.8 | Grimes ar | 3.50
+47.8 | Grimes lv | 3.58
+54.0 | Dothan | 4.10
+
+@table t28n T28 Grimes - Abbeville
+@cols M427
+@days exSun
+@start 6.55a
+@section A C
+0.0 | Grimes | 6.55
+6.8 | Headland | 7.25
+12.4 | Newville | 7.40
+19.0 | Capps | 7.55
+26.9 | Abbeville | 8.15
+
+@table t28s T28 Grimes - Abbeville
+@cols M426
+@days exSun
+@start 8.40a
+@section A C
+0.0 | Abbeville | 8.40
+7.9 | Capps | 8.55
+14.5 | Newville | 9.10
+20.1 | Headland | 9.30
+26.9 | Grimes | 9.50
+
+@table t29e T29 Montgomery - Dothan - Thomasville - Waycross
+@cols 12 58 180
+@days Wed,Sat daily daily
+@start 11.40p 6.25p 6.20a
+@name 12 South Wind
+@section A C
+0.0 | Montgomery | 11.40 6.25 6.20
+18.8 | Sprague | - f6.53 7.02
+25.6 | Ramer | - f7.05 7.14
+29.8 | Grady | - f7.13 f7.23
+44.3 | Youngblood | - +7.33 f7.42
+51.4 | Troy | - 7.45 7.58
+60.6 | Banks | - f8.06 f8.18
+68.1 | Brundidge | - 8.16 8.30
+75.7 | Tennille | - f8.27 f8.43
+79.8 | Ariton | - f8.41 f8.53
+91.7 | Ozark | - 9.01 9.14
+101.6 | Waterford | - +9.17 f9.31
+102.7 | Newton | - - -
+106.2 | Pinckard | - - f9.42
+108.8 | Midland City | - - f9.48
+112.8 | Grimes | - - f9.54
+119.0 | Dothan | 2.18 9.55 10.12
+125.4 | Cowarts | - - f10.24
+129.9 | Ashford | - f10.12 10.32
+138.8 | Gordon | - f10.28 10.47
+141.5 | Alaga | - - f10.52
+@tz E
+146.8 | Jakin | - f11.46 f12.04
+153.5 | Donalsonville | - 11.57 12.16
+158.1 | Iron City | - f12.05 f12.26
+163.2 | Brinson | - f12.12 f12.34
+174.3 | Bainbridge | - 12.32 12.55
+182.8 | Climax | - 12.58 1.15
+189.4 | Whigham | - f1.11 1.28
+196.4 | Cairo | - 1.23 1.43
+203.1 | Pine Park | - - f1.55
+210.5 | Thomasville ar | 5.10 1.50 2.10
+210.5 | Thomasville lv | 5.13 2.30 2.20
+222.7 | Boston | - 2.48 2.39
+227.2 | Pidcock | - f2.56 f2.45
+230.0 | Dixie | - f3.00 f2.50
+236.8 | Quitman | - 3.09 3.00
+244.4 | Ousley | - - f3.10
+248.2 | Kinderlou | - - f3.16
+253.9 | Valdosta | - 3.45 3.33
+266.6 | Naylor | - f4.12 3.53
+272.0 | Stockton | - f4.21 f4.02
+280.3 | Dupont | - 4.33 4.15
+284.6 | Cutting | - - -
+288.6 | Homerville | - f4.47 4.30
+294.8 | Argyle | - f4.56 f4.40
+299.8 | Manor | - f5.03 f4.48
+302.8 | Glenmore | - - f4.53
+308.3 | Ruskin (Ga.) | - - f5.00
+314.7 | Waycross | 7.10 5.30 5.15
+
+@table t29w T29 Montgomery - Dothan - Thomasville - Waycross
+@cols 11 189 57
+@days Tue,Fri daily daily
+@start 1.43a 9.30a 11.10p
+@name 11 South Wind
+@section A E
+0.0 | Waycross | 1.43 9.30 11.10
+6.4 | Ruskin (Ga.) | - f9.40 -
+11.9 | Glenmore | - f9.47 -
+14.9 | Manor | - f9.54 f11.33
+19.9 | Argyle | - f10.02 f11.40
+26.1 | Homerville | - 10.09 f11.49
+30.1 | Cutting | - - -
+34.4 | Dupont | - 10.23 f12.01
+42.7 | Stockton | - f10.32 f12.14
+48.1 | Naylor | - 10.39 f12.23
+60.8 | Valdosta | - 10.58 12.45
+66.5 | Kinderlou | - f11.16 -
+70.3 | Ousley | - f11.21 -
+77.9 | Quitman | - 11.35 1.12
+84.7 | Dixie | - f11.48 f1.23
+87.5 | Pidcock | - f11.56 f1.28
+92.0 | Boston | - 12.03 1.36
+104.2 | Thomasville ar | 3.37 12.25 2.00
+104.2 | Thomasville lv | 3.40 12.35 2.15
+111.6 | Pine Park | - f12.45 -
+118.3 | Cairo | - 12.55 2.35
+125.3 | Whigham | - 1.05 f2.50
+131.9 | Climax | - 1.15 3.00
+140.4 | Bainbridge | - 1.30 3.18
+151.5 | Brinson | - f1.54 -
+156.6 | Iron City | - f2.02 f3.49
+161.2 | Donalsonville | - 2.09 3.56
+167.9 | Jakin | - f2.21 -
+@tz C
+173.2 | Alaga | - f1.32 -
+175.9 | Gordon | - 1.38 f3.21
+184.8 | Ashford | - 1.52 f3.35
+189.3 | Cowarts | - f2.00 -
+195.7 | Dothan | 4.26 2.22 4.00
+201.9 | Grimes | - f2.32 -
+205.9 | Midland City | - f2.38 -
+208.5 | Pinckard | - f2.44 -
+212.0 | Newton | - - -
+213.1 | Waterford | - f2.52 +4.25
+223.0 | Ozark | - 3.08 4.41
+234.9 | Ariton | - f3.28 f5.02
+239.0 | Tennille | - f3.38 f5.10
+246.6 | Brundidge | - 3.50 5.43
+254.1 | Banks | - f4.01 f5.55
+263.3 | Troy | - 4.17 6.10
+270.4 | Youngblood | - f4.34 +6.24
+284.9 | Grady | - f4.58 f6.43
+289.1 | Ramer | - f5.05 f6.52
+295.9 | Sprague | - 5.13 f7.02
+314.7 | Montgomery | 7.15 5.50 7.35
+
+@table t30w T30 Wilmington - Florence
+@cols 55
+@days daily
+@start 3.25p
+@section A E
+0.0 | Wilmington | 3.25
+19.0 | Delco | 4.01
+29.0 | Bolton | 4.15
+36.0 | Lake Waccamaw | 4.25
+40.0 | Hallsboro | 4.32
+46.0 | Whiteville | 4.42
+54.0 | Chadbourn ar | 4.50
+54.0 | Chadbourn lv | 5.00
+59.0 | Cerro Gordo | 5.09
+65.0 | Fair Bluff | 5.17
+74.0 | Nichols | 5.32
+81.0 | Mullins | 5.45
+89.0 | Marion | 6.02
+97.0 | Pee Dee | 6.20
+110.0 | Florence | 6.45
+
+@table t30e T30 Wilmington - Florence
+@cols 54
+@days daily
+@start 8.30a
+@section A E
+0.0 | Florence | 8.30
+13.0 | Pee Dee | 8.50
+21.0 | Marion | 9.05
+29.0 | Mullins | 9.21
+36.0 | Nichols | 9.35
+45.0 | Fair Bluff | 9.52
+51.0 | Cerro Gordo | 10.03
+56.0 | Chadbourn ar | 10.15
+56.0 | Chadbourn lv | 10.25
+64.0 | Whiteville | 10.35
+70.0 | Hallsboro | 10.46
+74.0 | Lake Waccamaw | 10.55
+81.0 | Bolton | 11.05
+91.0 | Delco | 11.25
+110.0 | Wilmington | 12.10
+
+@table t31w T31 Wilmington - Fayetteville
+@cols 57
+@days daily
+@start 2.00p
+@section A E
+0.0 | Wilmington | 2.00
+9.2 | Richards | f2.21
+18.7 | Currie | 2.37
+25.0 | Atkinson | 2.48
+32.1 | Ivanhoe | 3.00
+41.1 | Tomahawk | f3.16
+47.4 | Garland | 3.27
+52.0 | Parkersburg | f3.35
+60.9 | Roseboro | 3.50
+65.9 | Hayne | f3.59
+69.0 | Autryville | f4.04
+72.1 | Stedman | 4.10
+83.9 | Fayetteville | 4.30
+
+@table t31e T31 Wilmington - Fayetteville
+@cols 56
+@days daily
+@start 9.00a
+@section A E
+0.0 | Fayetteville | 9.00
+11.8 | Stedman | 9.20
+14.9 | Autryville | 9.25
+18.0 | Hayne | f9.30
+23.0 | Roseboro | 9.38
+31.9 | Parkersburg | 9.52
+36.5 | Garland | 10.01
+42.8 | Tomahawk | 10.10
+51.8 | Ivanhoe | 10.26
+58.9 | Atkinson | 10.37
+65.2 | Currie | 10.47
+74.7 | Richards | f11.04
+83.9 | Wilmington | 11.30
+
+@table t32w T32 Florence - Sumter - Augusta
+@cols 55 51
+@days daily daily
+@start 7.35p 6.05a
+@section A E
+0.0 | Florence | 7.35 6.05
+5.6 | Ebenezer | - -
+11.7 | Timmonsville | 7.52 6.23
+17.7 | Cartersville | f8.10 f6.30
+21.1 | Lynchburg | 8.20 6.35
+30.1 | Mayesville | f8.35 6.55
+39.1 | Sumter ar | 8.55 7.10
+39.1 | Sumter lv | 9.20 7.30
+53.7 | Pinewood | f9.43 f7.57
+59.3 | Remini | f9.53 f8.07
+69.2 | Creston | f10.10 8.29
+74.0 | Cameron | f10.18 8.37
+83.8 | Orangeburg | 10.36 8.55
+88.6 | Cordova | - f9.09
+94.2 | Cope | f11.00 f9.19
+104.1 | Denmark | 11.13 9.30
+111.0 | Hilda | f11.25 f9.42
+118.2 | Barnwell | 11.37 9.54
+130.2 | Dunbarton | f11.54 f10.12
+138.5 | Robbins | f12.15 f10.30
+168.2 | Augusta | 1.10 11.30
+
+@table t32e T32 Florence - Sumter - Augusta
+@cols 54 50
+@days daily daily
+@start 2.30a 3.20p
+@section A E
+0.0 | Augusta | 2.30 3.20
+29.7 | Robbins | f3.20 f4.10
+38.0 | Dunbarton | f3.36 f4.26
+50.0 | Barnwell | 3.54 4.45
+57.2 | Hilda | f4.05 f4.56
+64.1 | Denmark | 4.17 5.10
+74.0 | Cope | f4.30 f5.22
+79.6 | Cordova | f4.40 f5.32
+84.4 | Orangeburg | 4.52 5.43
+94.2 | Cameron | 5.06 5.58
+99.0 | Creston | f5.14 6.07
+108.9 | Remini | f5.36 f6.30
+114.5 | Pinewood | 5.46 f6.41
+129.1 | Sumter ar | 6.10 7.05
+129.1 | Sumter lv | 6.35 7.25
+138.1 | Mayesville | 6.49 7.39
+147.1 | Lynchburg | 7.04 7.55
+150.5 | Cartersville | f7.12 f8.02
+156.5 | Timmonsville | 7.22 8.12
+162.6 | Ebenezer | - -
+168.2 | Florence | 7.45 8.35
+
+@table t34s T34 Palmdale - Everglades
+@cols M453
+@days exSun
+@start 9.15a
+@section A E
+0.0 | Palmdale | 9.15
+4.5 | Hall City | -
+9.1 | Ortona | -
+11.7 | Goodno | 9.48
+25.1 | Keri | 10.23
+30.0 | Felda | -
+37.5 | Immokalee | 11.00
+40.3 | Bunker Hill | -
+49.9 | Sunniland | 11.40
+57.7 | Miles City | -
+65.3 | Deep Lake | 12.30
+72.0 | Copeland | 12.53
+74.4 | Carnestown | 1.00
+78.4 | Everglades | 1.15
+
+@table t34n T34 Palmdale - Everglades
+@cols M452
+@days exSun
+@start 1.50p
+@section A E
+0.0 | Everglades | 1.50
+4.0 | Carnestown | 1.59
+6.4 | Copeland | 2.05
+13.1 | Deep Lake | 2.21
+20.7 | Miles City | -
+28.5 | Sunniland | 2.58
+38.1 | Bunker Hill | -
+40.9 | Immokalee | 3.30
+48.4 | Felda | -
+53.3 | Keri | 4.10
+66.7 | Goodno | 4.45
+69.3 | Ortona | -
+73.9 | Hall City | -
+78.4 | Palmdale | 5.30
+
+@table t37w T37 Sumter - Columbia
+@cols 65 59
+@days daily daily
+@start 9.25p 8.00a
+@section A E
+0.0 | Sumter | 9.25 8.00
+10.0 | Wedgefield | 9.43 f8.18
+12.3 | Foxville | - -
+20.7 | Eastover | 10.07 f8.42
+27.2 | Congaree | f10.18 f8.53
+33.6 | Lykes | f10.27 f9.02
+36.8 | Sims | - -
+41.8 | Columbia | 10.45 9.20
+
+@table t37e T37 Sumter - Columbia
+@cols 64 58
+@days daily daily
+@start 4.40a 5.30p
+@section A E
+0.0 | Columbia | 4.40 5.30
+5.0 | Sims | - -
+8.2 | Lykes | f4.58 f5.49
+14.6 | Congaree | f5.06 f6.00
+21.1 | Eastover | 5.15 f6.10
+29.5 | Foxville | - -
+31.8 | Wedgefield | 5.37 f6.35
+41.8 | Sumter | 6.00 7.00
+
+@table t38w T38 Sanford - Clermont - Trilby
+@cols M439
+@days exSun
+@start 2.45a
+@section A E
+0.0 | Sanford | 2.45
+3.2 | New Upsala | 2.55
+5.8 | Sylvan Lake | 3.05
+16.7 | Forest City | 3.30
+23.0 | Clarcona ar | 3.50
+23.0 | Clarcona lv | 4.50
+26.8 | Fullers | -
+28.1 | Crown Point | 5.10
+30.3 | Winter Garden | 5.20
+33.1 | Oakland | 5.35
+36.9 | Cynthiana | 5.50
+43.7 | Clermont | 6.30
+49.9 | Groveland | 6.50
+52.9 | Mascotte | 7.05
+62.1 | Linden | 7.30
+73.3 | Lacoochee | 8.10
+74.7 | Trilby | 8.25
+
+@table t38e T38 Sanford - Clermont - Trilby
+@cols M438
+@days exSun
+@start 9.30a
+@section A E
+0.0 | Trilby | 9.30
+1.4 | Lacoochee | 9.39
+12.6 | Linden | 10.05
+21.8 | Mascotte | 10.31
+24.8 | Groveland | 10.45
+31.0 | Clermont | 11.10
+37.8 | Cynthiana | 11.40
+41.6 | Oakland | 11.55
+44.4 | Winter Garden | 12.15
+46.6 | Crown Point | 12.25
+47.9 | Fullers | -
+51.7 | Clarcona | 12.50
+58.0 | Forest City | 1.15
+68.9 | Sylvan Lake | 1.45
+71.5 | New Upsala | 1.50
+74.7 | Sanford | 2.00
+
+@table t39w T39 Vandemere - Washington
+@cols M421
+@days exSun
+@start 12.20p
+@section A E
+0.0 | Vandemere | 12.20
+2.0 | Cash Corner | 12.25
+10.0 | Royal | 12.45
+12.0 | Aurora | 12.52
+17.0 | Edward | 1.05
+41.0 | Washington | 2.00
+
+@table t39e T39 Vandemere - Washington
+@cols M420
+@days exSun
+@start 10.30a
+@section A E
+0.0 | Washington | 10.30
+24.0 | Edward | 11.21
+29.0 | Aurora | 11.31
+31.0 | Royal | 11.35
+39.0 | Cash Corner | 11.55
+41.0 | Vandemere | 12.01
+
+@table t40s T40 Climax - Chattahoochee
+@cols M421 35 31
+@days exSun Sun daily
+@start 1.45p 1.45p 3.10a
+@note motor 31
+@section A E
+0.0 | Climax | 1.45 1.45 3.10
+2.0 | Otisca | 1.53 f1.50 f3.15
+15.4 | Faceville | 2.25 f2.16 f3.41
+32.2 | Chattahoochee | 3.15 2.45 4.10
+
+@table t40n T40 Climax - Chattahoochee
+@cols M420 36 34
+@days exSun Sun daily
+@start 10.30a 11.00a 11.45p
+@note motor 34
+@section A E
+0.0 | Chattahoochee | 10.30 11.00 11.45
+16.8 | Faceville | 11.20 f11.35 f12.12
+30.2 | Otisca | 12.10 f12.15 f12.34
+32.2 | Climax | 12.30 12.30 12.45
+
+@table t42s T42 Elrod - Chadbourn - Myrtle Beach
+@cols M433
+@days exSun
+@start 6.45a
+@section A E
+0.0 | Elrod | 6.45
+4.0 | Raynham | 6.55
+6.0 | McDonald | 7.07
+11.0 | Fairmont | 7.35
+17.6 | Orrum | 8.05
+21.4 | Boardman | 8.22
+24.4 | Evergreen | 8.35
+32.4 | Chadbourn ar | 9.10
+32.4 | Chadbourn lv | 11.00
+40.6 | Clarendon | 11.25
+45.4 | Tabor City | 11.45
+52.1 | Loris | 12.10
+56.4 | Allsbrook | 12.21
+58.9 | Gurley | 12.27
+63.4 | Adrian | 12.38
+71.4 | Conway | 1.00
+81.4 | Pine Island | 1.30
+85.6 | Myrtle Beach | 1.45
+
+@table t42n T42 Elrod - Chadbourn - Myrtle Beach
+@cols M434
+@days exSun
+@start 8.00a
+@section A E
+0.0 | Myrtle Beach | 8.00
+4.2 | Pine Island | 8.08
+14.2 | Conway ar | 8.30
+14.2 | Conway lv | 9.15
+22.2 | Adrian | 9.39
+26.7 | Gurley | 9.52
+29.2 | Allsbrook | 10.00
+33.5 | Loris | 10.15
+40.2 | Tabor City | 11.45
+45.0 | Clarendon | 12.20
+53.2 | Chadbourn ar | 12.45
+53.2 | Chadbourn lv | 5.10
+61.2 | Evergreen | 5.31
+64.2 | Boardman | 5.40
+68.0 | Orrum | 5.50
+74.6 | Fairmont | 6.09
+79.6 | McDonald | 6.23
+81.6 | Raynham | 6.29
+85.6 | Elrod | 6.40
+
+@table t43e T43 Sumter - Lanes
+@cols 53
+@days daily
+@start 6.50a
+@section A E
+0.0 | Sumter | 6.50
+13.8 | Alcolu | 7.13
+17.8 | Manning | 7.21
+23.3 | Wilsons Mill | f7.30
+27.3 | Foreston | f7.38
+32.5 | Greeleyville | 7.47
+40.3 | Lanes | 8.00
+
+@table t43w T43 Sumter - Lanes
+@cols 52
+@days daily
+@start 7.20p
+@section A E
+0.0 | Lanes | 7.20
+7.8 | Greeleyville | 7.36
+13.0 | Foreston | f7.45
+17.0 | Wilsons Mill | f7.54
+22.5 | Manning | 8.05
+26.5 | Alcolu | 8.15
+40.3 | Sumter | 8.50

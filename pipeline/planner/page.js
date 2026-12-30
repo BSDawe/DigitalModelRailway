@@ -71,8 +71,8 @@ $('tz').onchange = () => query();
 // ---------------------------------------------------------------- the search, in steps, so that the first journeys show while the later ones are looked for
 let extra = 0;
 function query(more = false) {
-  if (!net) return; $('pick').hidden = true; if (A && !B && $('time').value) { save(); return howFar(); } far = null; save(); $('hint').textContent = HINT;
-  if (!A || !B) { res = []; $('out').innerHTML = `<p class="msg">${A || B ? 'Choose the other end of the journey.' : 'Choose where to start and where to go: type a name, or tap a station on the map. With only a start, the map shows how far you can get.'}</p>`; dirty(); return; }
+  if (!net) return; $('pick').hidden = true; if (A && !B && $('mode').value === 'dep' && $('time').value) { save(); return howFar(); } far = null; save(); $('hint').textContent = HINT;
+  if (!A || !B) { res = []; $('out').innerHTML = `<p class="msg">${A && !B ? 'Choose where to arrive by that time. (To see how far you can get, set “Leave after”.)' : B ? 'Choose where to start.' : 'Choose where to start and where to go: type a name, or tap a station on the map. With only a start, the map shows how far you can get.'}</p>`; dirty(); return; }
   if (!$('time').value) return;
   const me = ++run; if (!more) { extra = 0; cur = -1; res = []; $('out').innerHTML = '<p class="msg">Looking through the timetables…</p>'; }
   if (A.ids.some(s => B.ids.includes(s))) { $('out').innerHTML = '<p class="msg">Both ends are the same place. Choose another.</p>'; dirty(); return; }
@@ -90,7 +90,7 @@ const bands = h => { const T = h * 60; return [...[1 / 12, 1 / 6, 1 / 3, 2 / 3].
 const amount = s => { const m = Math.round(s / 60), h = m / 60, q = x => { const w = Math.floor(x), f = Math.round((x - w) * 4); return (w || !f ? w : '') + ['', '¼', '½', '¾'][f % 4]; }; return m < 60 ? `${m} minutes` : h >= 48 && (h * 4) % 24 === 0 ? `${q(h / 24)} days` : m % 15 === 0 ? `${q(h)} ${h > 1 ? 'hours' : 'hour'}` : `${Math.floor(h)} h ${m % 60} min`; };
 const range = (a, b) => { const x = amount(a).split(' '), y = amount(b).split(' '), u = w => w.replace(/s$/, ''); return x.length === 2 && y.length === 2 && u(x[1]) === u(y[1]) ? `${x[0]} to ${y.join(' ')}` : `${amount(a)} to ${amount(b)}`; };
 function howFar() {
-  $('mode').value = 'dep'; res = []; cur = -1; const me = ++run, [h, m] = $('time').value.split(':').map(Number), t = +$('day').value * DAY + h * 3600 + m * 60 - zoneAt(A.ids[0]) * 3600, had = far; $('hint').textContent = 'Tap a station for the journey there';
+  res = []; cur = -1; const me = ++run, [h, m] = $('time').value.split(':').map(Number), t = +$('day').value * DAY + h * 3600 + m * 60 - zoneAt(A.ids[0]) * 3600, had = far; $('hint').textContent = 'Tap a station for the journey there';
   if (!had) $('out').innerHTML = '<p class="msg">Working out how far you can get…</p>';
   setTimeout(() => { if (me !== run) return; const span = SPAN_H <= 72 ? 72 : 168; far = { ...reach(net, A.ids, t, span * 3600, { change: +$('change').value, noSea: !$('sea').checked }), from: A };
     $('out').innerHTML = `<div class="reach"><h2>How far from ${esc(A.show)}?</h2><p class="when">Leaving after ${clock(t, A.ids[0])} on ${date(t, A.ids[0], true)}</p><div class="span"><label for="span">Within</label><output id="spano" for="span"></output></div>
@@ -260,7 +260,7 @@ cv.addEventListener('pointerup', e => { const n = at(e); ptr.delete(e.pointerId)
   const k = $('pick'); if (!hit) { k.hidden = true; return; } const c = net.city.get(hit.i), p = window.__byId.get(view.k < 0.002 && c ? '~' + c.lead.gid : hit.gid); if (!p) return;
   const near = far && far.bands ? Math.min(...p.ids.map(i => far.arr[i])) - far.t0 : -1, got = near >= 0 && near <= SPAN_H * 3600 && p.id !== A.id, is = got && p.ids.reduce((a, b) => far.arr[b] < far.arr[a] ? b : a);
   k.innerHTML = `<b>${esc(p.show)}</b>${got && near > 0 ? `<small>${dur(near)}, arriving ${clock(far.arr[is], is)} ${date(far.arr[is], is)}</small>` : ''}<div>${far ? `<button type="button" data-w="to">Journey there</button>` : '<button type="button" data-w="from">Start here</button><button type="button" data-w="to">Go here</button>'}</div><div class="far"><button type="button" data-w="far">How far from here?</button></div>`; k.hidden = false;
-  const x = Math.max(125, Math.min(W - 125, sx(hit.x))), y = sy(hit.y); k.style.left = x + 'px'; k.style.top = Math.max(105, y) + 'px'; k.onclick = ev => { const b = ev.target.closest('[data-w]'); if (b) { k.hidden = true; if (b.dataset.w === 'far') { setEnd('to', null, false); setEnd('from', p); } else setEnd(b.dataset.w, p); } }; $('hint').hidden = true; });
+  const x = Math.max(125, Math.min(W - 125, sx(hit.x))), y = sy(hit.y); k.style.left = x + 'px'; k.style.top = Math.max(105, y) + 'px'; k.onclick = ev => { const b = ev.target.closest('[data-w]'); if (b) { k.hidden = true; if (b.dataset.w === 'far') { $('mode').value = 'dep'; setEnd('to', null, false); setEnd('from', p); } else setEnd(b.dataset.w, p); } }; $('hint').hidden = true; });
 
 // ---------------------------------------------------------------- start: the map's data files, put together as site_loader.js does
 (async () => {

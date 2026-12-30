@@ -22,11 +22,21 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
+## V566 (Atlantic Coast Line, Clinchfield, short lines of the southeast)
+
+- [ ] Traces wanted (dashed): Grimes - Headland - Abbeville, Ala. (23 miles, not in the A. C. L. file or the Alabama map); Havelock - Cherry Point, N. C. (2.6 miles, the spur to the air station).
+- [ ] When the Florida East Coast comes in: join Nos. 1 / 2, 7 / 8, 75 / 76, 375 / 376 and the every-third-day streamliners (5 / 6) at Jacksonville (pages 572 - 575).
+- [ ] When the Central of Georgia comes in: join at Albany the Southland and Dixie Flyer (95, 33 / 94, 32), Dixie Limited (17 / 18), Seminole (93 / 90) and City of Miami (15 / 14); page 574 has its times.
+- [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
+- [ ] Every-third-day trains: the July dates are carried on from the Guide's lists for May and June; page 578 (equipment and dates) would confirm them.
+- [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.
+- [ ] Station points to check (Claude's): Charleston (A. C. L., in North Charleston), Petersburg main line, Wilmington, Naples, Tampa Union Station, Cordele (one with the Albany & Northern). Shared with the Southern or not: Emporia, Palatka, Valdosta, Denmark, Orangeburg, Barnwell, Allendale, Tifton, Bessemer, Talladega; Perry with the L. O. P. & G.; Dothan with the A. & St. A. B.
+- [ ] Colours are Claude's: Clinchfield olive, the Georgia Northern's three railways one burnt orange, Atlantic & East Carolina blue, Apalachicola Northern wine red, St. Marys green, Mississippi & Alabama violet.
+
 ## V565 (Nashville, Chattanooga & St. Louis; West Point Route; Georgia Railroad)
 
 - [ ] Central of Georgia Nos. 17 - 20, Atlanta - Newnan - Columbus over the A. & W. P. (page 565): build with the Central of Georgia. C. of Ga. and Southern East Point - Atlanta now on real track.
 - [ ] Station points to check (Claude's): Jackson and Paris, Tenn. (N. C. & St. L.), Paducah (with the I. C.), Milledgeville. Hickman, Ky., is put at the end of the track. One station with the Southern or not: Dalton, Chase, Huntsville, Athens, Ga.
-- [ ] When the Atlantic Coast Line comes in: join Georgia Railroad Nos. 1 - 4 at Augusta (through sleepers and coaches).
 - [ ] Sunday trains: page 565 has the Southern's No. 36 in two forms (except Sunday, Sunday only) north of Washington.
 
 ## V562 (Louisville & Nashville; Frankfort & Cincinnati; Oneida & Western)
@@ -37,7 +47,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## V561 (Richmond, Fredericksburg & Potomac)
 
 - [ ] Richmond: the loop and station point of Broad Street Station (Claude's; dashed). The Seaboard south to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
-- [ ] Coast Line and Seaboard: join Nos. 1, 7, 9, 33, 57 ... at Richmond when those railways come in; the Norfolk connections likewise.
+- [ ] Seaboard: join its trains at Richmond (Main Street) when it comes in; the Norfolk connections likewise.
 - [ ] Wharves to confirm (Claude's points): Old Bay Line at Baltimore and Norfolk, Municipal Pier No. 2 at Miami, the Arsenal at Havana. R.F. & P. blue is Claude's pick.
 
 ## Mexico: wanted and to confirm (V556, 28 Dec 2026)
@@ -68,10 +78,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., A.C.L., S.A.L. and others are not on the map.
+- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., S.A.L. and others are not on the map.
 - [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
-- The Atlantic Coast Line: Petersburg - Richmond, where the N.&W.'s through cars went.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 

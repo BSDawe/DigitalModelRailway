@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=6 dir=down days="Sun" kind=passenger
+#train col=c3 num=1 dir=up days="daily" kind=passenger
+#train col=c4 num=5 dir=up days="Sun" kind=passenger
+#train col=c5 num=3 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Cordele, Ga.|ACL_CORDELE_GA",1,E,3.10p,7.30a,7.30a,1.45p,6.30p,6.45p
+12.8,"Warwick, Ga.|ACL_WARWICK_GA",0,E,3.40p,8.13a,8.00a,1.00p,5.50p,6.12p
+17.5,"Oakfield, Ga.|ACL_OAKFIELD_GA",0,E,3.55p,8.25a,8.15a,12.50p,5.40p,5.50p
+20.7,"Philema, Ga.|ACL_PHILEMA_GA",0,E,4.00p,8.35a,8.20a,12.40p,5.30p,5.40p
+36.0,"Albany, Ga.|CGA_ALBANY_GA",1,E,4.40p,9.20a,9.00a,12.15p,5.00p,5.00p

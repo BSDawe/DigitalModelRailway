@@ -1,0 +1,51 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=37 dir=down days="daily" kind=passenger
+#train col=c1 num=39 dir=down days="daily" kind=passenger
+#train col=c2 num=40 dir=up days="daily" kind=passenger
+#train col=c3 num=38 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,11.55p,9.15a,6.20p,6.00a
+19.3,"Baldwin, Fla.|ACL_BALDWIN_FL",0,E,,f9.43a,f5.34p,
+37.9,"Sapp, Fla.|ACL_SAPP_FL",0,E,,f10.07a,f5.05p,
+41.8,"Ellerbee, Fla.|ACL_ELLERBEE_FL",0,E,,f10.12a,f4.59p,
+44.9,"Raiford, Fla.|ACL_RAIFORD_FL",0,E,1.05a,10.17a,4.52p,4.37a
+52.4,"Lake Butler, Fla.|ACL_LAKE_BUTLER_FL",0,E,1.16a,10.27a,4.40p,4.21a
+64.0,"Santa Fe, Fla.|ACL_SANTA_FE_FL",0,E,,f10.47a,f4.20p,
+68.3,"Haynesworth, Fla.|ACL_HAYNESWORTH_FL",0,E,,f10.54a,f4.11p,
+70.9,"Burnetts Lake, Fla.|ACL_BURNETTS_LAKE_FL",1,E,ar 1.45a / lv 1.48a,ar 11.00a / lv 11.05a,ar 3.45p / lv 4.05p,ar 3.35a / lv 3.40a
+74.9,"Hague, Fla.|ACL_HAGUE_FL",0,E,,f11.15a,f3.35p,
+84.9,"Gainesville, Fla.|ACL_GAINESVILLE_FL",1,E,2.25a,ar 11.37a / lv 11.47a,ar 3.07p / lv 3.15p,2.55a
+94.9,"Rochelle, Fla.|ACL_ROCHELLE_FL",1,E,,f12.14p,f2.45p,
+102.9,"Evinston, Fla.|ACL_EVINSTON_FL",0,E,3.15a,12.30p,f2.28p,2.05a
+105.9,"McIntosh, Fla.|ACL_MCINTOSH_FL",0,E,3.22a,12.36p,f2.20p,2.00a
+111.8,"Reddick, Fla.|ACL_REDDICK_FL",0,E,f3.38a,12.49p,1.58p,f1.37a
+114.8,"Lowell, Fla.|ACL_LOWELL_FL",0,E,f3.44a,f12.57p,f1.52p,f1.26a
+117.8,"Martin, Fla.|ACL_MARTIN_FL",0,E,,f1.06p,f1.45p,
+121.2,"Kendrick, Fla.|ACL_KENDRICK_FL",0,E,,f1.14p,f1.39p,
+126.1,"Ocala, Fla.|ACL_OCALA_FL",1,E,4.10a,1.30p,ar 1.20p / lv 1.25p,12.45a
+139.7,"Candler, Fla.|ACL_CANDLER_FL",0,E,f4.49a,f1.59p,f12.54p,f12.10a
+142.7,"Ocklawaha, Fla.|ACL_OCKLAWAHA_FL",0,E,f4.57a,f2.06p,f12.49p,f12.01a
+145.1,"East Lake, Fla.|ACL_EAST_LAKE_FL",0,E,f5.04a,f2.12p,f12.43p,f11.53p
+147.8,"Weirsdale, Fla.|ACL_WEIRSDALE_FL",0,E,f5.11a,2.20p,12.38p,f11.47p
+152.6,"Lady Lake, Fla.|ACL_LADY_LAKE_FL",0,E,f5.21a,2.29p,12.30p,f11.36p
+156.9,"Fruitland Park, Fla.|ACL_FRUITLAND_PARK_FL",0,E,f5.30a,f2.34p,f12.23p,f11.25p
+160.4,"Leesburg, Fla.|ACL_LEESBURG_FL",1,E,5.40a,2.40p,12.15p,11.00p
+165.9,"Okahumpka, Fla.|ACL_OKAHUMPKA_FL",0,E,f6.03a,2.50p,f11.52a,f10.36p
+175.0,"Center Hill, Fla.|ACL_CENTER_HILL_FL",0,E,f6.21a,3.05p,11.39a,f10.20p
+179.6,"Webster, Fla.|ACL_WEBSTER_FL",0,E,f6.32a,3.13p,f11.29a,f10.10p
+184.7,"St. Catherine, Fla.|ACL_ST_CATHERINE_FL",0,E,,f3.21p,f11.19a,
+190.6,"Croom, Fla.|ACL_CROOM_FL",0,E,6.55a,3.30p,11.10a,9.50p
+199.6,"Trilby, Fla.|ACL_TRILBY_FL",1,E,ar 7.15a / lv 8.05a,ar 3.45p / lv 3.55p,ar 10.45a / lv 10.50a,ar 8.40p / lv 9.30p
+204.5,"Blanton, Fla.|ACL_BLANTON_FL",0,E,,f4.05p,f10.38a,
+210.8,"San Antonio, Fla.|ACL_SAN_ANTONIO_FL",0,E,f8.22a,4.15p,10.30a,f8.21p
+214.5,"Pasco, Fla.|ACL_PASCO_FL",0,E,,f4.22p,f10.24a,
+222.8,"Ehren, Fla.|ACL_EHREN_FL",0,E,,f4.35p,f10.14a,
+233.1,"Odessa, Fla.|ACL_ODESSA_FL",0,E,f8.54a,f4.49p,f10.01a,f7.46p
+243.7,"Tarpon Springs, Fla.|ACL_TARPON_SPRINGS_FL",1,E,9.08a,5.05p,9.48a,7.30p
+249.2,"Palm Harbor, Fla.|ACL_PALM_HARBOR_FL",0,E,9.20a,5.15p,9.38a,7.18p
+254.0,"Dunedin, Fla.|ACL_DUNEDIN_FL",0,E,9.30a,5.26p,9.30a,f7.08p
+257.2,"Clearwater, Fla.|ACL_CLEARWATER_FL",1,E,9.40a,5.32p,9.19a,7.00p
+258.2,"Belleair, Fla.|ACL_BELLEAIR_FL",0,E,9.51a,f5.41p,f9.15a,f6.50p
+261.8,"Largo, Fla.|ACL_LARGO_FL",0,E,9.58a,5.48p,9.10a,6.44p
+268.6,"Pinellas Park, Fla.|ACL_PINELLAS_PARK_FL",0,E,f10.12a,f6.00p,f9.01a,f6.30p
+275.0,"St. Petersburg, Fla.|ACL_ST_PETERSBURG_FL",1,E,10.30a,6.30p,8.40a,6.15p

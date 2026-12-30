@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=459 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=458 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fort Myers, Fla.|ACL_FORT_MYERS_FL",1,E,10.30a,3.40p
+14.8,"Estero, Fla.|ACL_ESTERO_FL",0,E,10.58a,3.00p
+22.3,"Bonita Springs, Fla.|ACL_BONITA_SPRINGS_FL",0,E,11.24a,2.40p
+35.5,"Naples, Fla.|ACL_NAPLES_FL",1,E,11.55a,2.10p

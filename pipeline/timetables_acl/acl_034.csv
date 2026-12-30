@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=425 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=424 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Dothan, Ala.|ACL_DOTHAN_AL",1,E,7.40a,5.10p
+6.2,"Grimes, Ala.|ACL_GRIMES_AL",0,E,ar 7.55a / lv 11.05a,ar 4.50p / lv 4.58p
+17.3,"Waterford, Ala.|ACL_WATERFORD_AL",0,E,12.01p,4.15p
+25.3,"Daleville, Ala.|ACL_DALEVILLE_AL",0,E,12.20p,3.48p
+34.7,"Enterprise, Ala.|ACL_ENTERPRISE_AL",0,E,12.50p,3.20p
+43.9,"New Brockton, Ala.|ACL_NEW_BROCKTON_AL",0,E,1.10p,2.35p
+54.0,"Elba, Ala.|ACL_ELBA_AL",1,E,1.35p,2.10p

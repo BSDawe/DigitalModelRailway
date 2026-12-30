@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=275 dir=down days="daily" kind=passenger
+#train col=c1 num=276 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Lake Alfred, Fla.|ACL_LAKE_ALFRED_FL",1,E,5.50a,9.40p
+3.4,"Florence Villa, Fla.|ACL_FLORENCE_VILLA_FL",0,E,f5.58a,f9.30p
+5.1,"Winter Haven, Fla.|ACL_WINTER_HAVEN_FL",1,E,6.02a,9.20p
+8.7,"Eagle Lake, Fla.|ACL_EAGLE_LAKE_FL",0,E,f6.20a,f9.10p
+15.7,"Bartow, Fla.|ACL_BARTOW_FL",1,E,ar 6.40a / lv 6.45a,8.55p
+21.9,"Homeland, Fla.|ACL_HOMELAND_FL",0,E,f6.58a,f8.37p
+26.5,"Fort Meade, Fla.|ACL_FORT_MEADE_FL",0,E,7.05a,8.27p
+34.4,"Bowling Green, Fla.|ACL_BOWLING_GREEN_FL",0,E,7.20a,8.15p
+40.7,"Wauchula, Fla.|ACL_WAUCHULA_FL",0,E,7.32a,8.05p
+44.7,"Zolfo Springs, Fla.|ACL_ZOLFO_SPRINGS_FL",0,E,f7.45a,f7.58p
+64.6,"Arcadia, Fla.|ACL_ARCADIA_FL",1,E,8.15a,7.25p
+75.3,"Fort Ogden, Fla.|ACL_FORT_OGDEN_FL",0,E,f8.50a,f7.07p
+88.7,"Punta Gorda, Fla.|ACL_PUNTA_GORDA_FL",1,E,9.17a,6.45p
+117.2,"Fort Myers, Fla.|ACL_FORT_MYERS_FL",1,E,10.25a,6.00p

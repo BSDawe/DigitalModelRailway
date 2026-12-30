@@ -1,0 +1,950 @@
+# written by tools/acl_gen/gen.py
+
+@table t01s T1 Richmond - Florence - Charleston
+@cols 75 77 7 1 91 375 89 53
+@days daily daily daily daily daily daily daily daily
+@start 6.00a 10.20p 9.55p 9.45p 8.30p 1.15p 8.35a 8.05a
+@name 75 Havana Special
+@name 77 Palmetto
+@name 7 Miamian
+@name 1 Champion - East Coast
+@name 91 Champion - West Coast
+@name 375 Everglades
+@section A E
+0.0 | Richmond | 6.00 10.20 9.55 9.45 8.30 1.15 8.35 .
+16.0 | Centralia | - - - - - - f8.59 .
+18.2 | Chester | - - - - - - 9.03 .
+27.0 | Petersburg ar | 6.40 10.55 - - - - 9.15 .
+27.0 | Petersburg lv | 6.45 11.00 - - f8.59 f1.44 9.25 .
+37.4 | Reams | - - - - - - f9.42 .
+41.5 | Carson | - - - - - - f9.50 .
+47.5 | Stony Creek | - - - - - - 10.00 .
+57.6 | Jarratt | - - - - - - 10.15 .
+67.0 | Emporia | 7.30 11.43 - - - - 10.30 .
+78.6 | Pleasant Hill | - - - - - - f10.50 .
+84.6 | Garysburg | - - - - - - - .
+86.8 | Weldon | 7.55 12.06 - - - u2.39 11.10 .
+94.4 | Halifax | - - - - - - 11.25 .
+105.3 | Enfield | - - - - - - 11.40 .
+111.5 | Whitakers | - - - - - - 11.55 .
+115.7 | Battleboro | - - - - - - 12.05 .
+124.1 | Rocky Mount ar | - 12.50 - - - - 12.15 .
+124.1 | Rocky Mount lv | 8.45 1.10 11.45 11.35 10.20 3.15 12.45 .
+125.1 | South Rocky Mount | - - - - - - - .
+129.5 | Sharpsburg | - - - - - - - .
+133.9 | Elm City | - - - - - - 1.07 .
+140.2 | Wilson ar | - - - - - - 1.17 .
+140.2 | Wilson lv | 9.23 1.44 - - 10.52 3.48 1.25 .
+148.6 | Lucama | - - - - - - 1.36 .
+155.9 | Kenly | - - - - - - 1.46 .
+165.9 | Selma | 9.52 2.12 - - - 4.15 2.00 .
+169.6 | Smithfield | - - - - - - 2.10 .
+176.5 | Four Oaks | - - - - - - 2.24 .
+184.7 | Benson | - o2.32 - - - - 2.37 .
+190.8 | Dunn | l10.21 2.38 - - - - 2.47 .
+198.2 | Godwin | - - - - - - 3.03 .
+214.4 | Fayetteville ar | 10.50 3.05 - - - - 3.29 .
+214.4 | Fayetteville lv | 10.55 3.15 - - 12.04 5.10 3.46 .
+221.3 | Hope Mills | - - - - - - 3.58 .
+227.6 | Parkton | - - - - - - 4.10 .
+234.9 | Rennert | - - - - - - f4.22 .
+246.1 | Pembroke | - 4.03 - - - - 4.37 .
+251.5 | Elrod | - 4.11 - - - - 4.48 .
+257.6 | Rowland | - d4.20 - - - - 4.56 .
+267.0 | Dillon | 11.57 4.35 - - - - 5.10 .
+273.5 | Latta | - f4.48 - - - - 5.28 .
+277.8 | Sellers | - - - - - - 5.40 .
+284.6 | Pee Dee | - h5.05 - - - - f5.54 .
+297.2 | Florence ar | 12.45 5.30 3.00 2.40 1.45 6.50 6.15 .
+297.2 | Florence lv | 1.00 5.50 3.10 2.50 1.55 7.10 . .
+313.5 | Coward | - f6.17 - - - - . .
+320.1 | Lake City | - 6.28 - - - 7.36 . .
+326.5 | Cades | - f6.37 - - - - . .
+335.1 | Kingstree | 1.45 6.44 - - - 7.50 . .
+340.1 | Salters | - - - - - - . .
+345.4 | Lanes | - 7.05 - - - 8.01 . 8.05
+353.7 | St. Stephen | - 7.17 - - - - . b8.18
+360.6 | Bonneau | - f7.28 - - - - . b8.28
+369.1 | Moncks Corner | - 7.40 - - - - . b8.39
+392.4 | Charleston | 2.50 8.15 4.35 4.15 3.20 9.00 . 9.07
+
+@table t01n T1 Richmond - Florence - Charleston
+@cols 80 76 2 78 92 8 376 52
+@days daily daily daily daily daily daily daily daily
+@start 9.00a 1.20p 8.50p 6.15p 10.25p 12.30a 5.15a 5.55p
+@name 76 Havana Special
+@name 2 Champion - East Coast
+@name 78 Palmetto
+@name 92 Champion - West Coast
+@name 8 Miamian
+@name 376 Everglades
+@section A E
+0.0 | Charleston | . 1.20 8.50 6.15 10.25 12.30 5.15 5.55
+23.3 | Moncks Corner | . - - 6.50 - - 5.49 6.34
+31.8 | Bonneau | . - - f7.02 - - - f6.47
+38.7 | St. Stephen | . - - 7.13 - - 6.13 7.00
+47.0 | Lanes | . - - 7.25 - - 6.25 7.15
+52.3 | Salters | . - - - - - - .
+57.3 | Kingstree | . 2.22 - 7.42 - - 6.41 .
+65.9 | Cades | . - - f7.54 - - - .
+72.3 | Lake City | . - - 8.03 - - 7.02 .
+78.9 | Coward | . - - f8.13 - - - .
+95.2 | Florence ar | . 3.10 10.25 8.40 11.59 2.05 7.40 .
+95.2 | Florence lv | 9.00 3.25 10.35 9.00 12.10 2.15 7.50 .
+107.8 | Pee Dee | 9.25 - - 9.20 - - - .
+114.6 | Sellers | 9.37 - - y9.27 - - - .
+118.9 | Latta | 9.45 - - f9.33 - - - .
+125.4 | Dillon | 9.58 f4.02 - 9.42 - - - .
+134.8 | Rowland | 10.15 - - y9.54 - - - .
+140.9 | Elrod | 10.26 - - 10.02 - - - .
+146.3 | Pembroke | 10.36 - - 10.09 - - - .
+157.5 | Rennert | f10.57 - - y10.22 - - - .
+164.8 | Parkton | 11.10 - - y10.31 - - - .
+171.1 | Hope Mills | 11.22 - - 10.39 - - - .
+178.0 | Fayetteville ar | 11.35 5.00 - 10.50 - - 9.10 .
+178.0 | Fayetteville lv | 11.45 5.05 - 10.55 - - 9.15 .
+194.2 | Godwin | 12.33 - - - - - - .
+201.6 | Dunn | 12.50 5.35 - 11.27 - - - .
+207.7 | Benson | 1.04 - - p11.35 - - - .
+215.9 | Four Oaks | 1.22 - - - - - - .
+222.8 | Smithfield | 1.38 - - - - - - .
+226.5 | Selma | 1.47 6.06 - 12.02 - - - .
+236.5 | Kenly | 2.10 - - - - - - .
+243.8 | Lucama | 2.26 - - - - - - .
+252.2 | Wilson | 2.45 6.38 - 12.33 - - 10.36 .
+258.5 | Elm City | 3.00 - - - - - - .
+262.9 | Sharpsburg | - - - - - - - .
+267.3 | South Rocky Mount | - - - - - - - .
+268.3 | Rocky Mount ar | 3.35 7.15 - 1.10 - - - .
+268.3 | Rocky Mount lv | 3.50 7.20 1.40 1.25 3.20 5.20 11.05 .
+276.7 | Battleboro | 4.04 - - - - - - .
+280.9 | Whitakers | 4.12 - - - - - - .
+287.1 | Enfield | 4.23 - - - - - - .
+298.0 | Halifax | 4.44 - - - - - - .
+305.6 | Weldon | 4.58 8.08 - 2.17 - - v11.39 .
+307.8 | Garysburg | - - - - - - - .
+313.8 | Pleasant Hill | f5.13 - - - - - - .
+325.4 | Emporia | 5.35 8.30 - 2.41 - - - .
+334.8 | Jarratt | 5.52 - - - - - - .
+344.9 | Stony Creek | 6.11 - - - - - - .
+350.9 | Carson | f6.23 - - - - - - .
+355.0 | Reams | f6.32 - - - - - - .
+365.4 | Petersburg ar | - 9.15 - - - - - .
+365.4 | Petersburg lv | 7.00 9.20 - 3.30 - a6.51 12.36 .
+374.2 | Chester | f7.17 - - - - - - .
+376.4 | Centralia | - - - - - - - .
+392.4 | Richmond | 8.00 10.00 3.45 4.15 5.25 7.30 1.20 .
+
+@table t02s T2 Charleston - Savannah - Jacksonville
+@cols 75 77 7 1 91 375
+@days daily daily daily daily daily daily
+@start 3.00p 8.20a 4.35a 4.15a 3.20a 9.05p
+@name 75 Havana Special
+@name 77 Palmetto
+@name 7 Miamian
+@name 1 Champion - East Coast
+@name 91 Champion - West Coast
+@name 375 Everglades
+@section A E
+0.0 | Charleston | 3.00 8.20 4.35 4.15 3.20 9.05
+21.0 | Johns Island | - f8.40 - - - -
+29.0 | Ravenel | - 8.52 - - - -
+41.6 | Jacksonboro | - f9.12 - - - -
+50.1 | Green Pond | a3.43 9.28 - - - -
+65.3 | Yemassee ar | 3.55 9.50 - - - -
+65.3 | Yemassee lv | 4.00 9.55 - - - 10.19
+81.6 | Ridgeland | d4.21 10.23 - - - 10.40
+96.1 | Hardeeville | u4.42 10.47 - - - 10.57
+116.7 | Savannah ar | 5.20 11.30 - 6.15 5.30 11.40
+116.7 | Savannah lv | 5.30 . - 6.25 5.40 11.50
+127.9 | Burroughs | - . - - - -
+132.1 | Richmond Hill | - . - - - -
+136.5 | Daniel | - . - - - -
+147.5 | McIntosh | - . - - - -
+154.8 | Walthourville | - . - - - -
+162.5 | Ludowici | - . - - - -
+169.9 | Doctortown | - . - - - -
+173.4 | Jesup ar | 6.40 . - - - 12.53
+173.4 | Jesup lv | 6.45 . - - - 12.58
+201.8 | Nahunta | f7.17 . - - f7.05 -
+227.8 | Folkston | - . - - - -
+239.3 | Hilliard | - . - - - -
+249.6 | Callahan | - . - - - -
+268.9 | Jacksonville | 8.45 . 9.15 9.00 8.25 2.50
+
+@table t02n T2 Charleston - Savannah - Jacksonville
+@cols 76 2 78 92 8 376
+@days daily daily daily daily daily daily
+@start 8.00a 4.25p 3.40p 5.55p 8.15p 12.01a
+@name 76 Havana Special
+@name 2 Champion - East Coast
+@name 78 Palmetto
+@name 92 Champion - West Coast
+@name 8 Miamian
+@name 376 Everglades
+@section A E
+0.0 | Jacksonville | 8.00 4.25 . 5.55 8.15 12.01
+19.3 | Callahan | - - . - - -
+29.6 | Hilliard | - - . - - -
+41.1 | Folkston | - - . - - -
+67.1 | Nahunta | f9.07 - . f6.58 - -
+95.5 | Jesup ar | 9.36 - . - - 1.31
+95.5 | Jesup lv | 9.39 - . - - 1.35
+99.0 | Doctortown | - - . - - -
+106.4 | Ludowici | - - . - - -
+114.1 | Walthourville | - - . - - -
+121.4 | McIntosh | - - . - - -
+132.4 | Daniel | - - . - - -
+136.8 | Richmond Hill | - - . - - -
+141.0 | Burroughs | - - . - - -
+152.2 | Savannah ar | 11.00 6.55 . 8.30 - 2.50
+152.2 | Savannah lv | 11.10 7.00 3.40 8.40 - 3.00
+172.8 | Hardeeville | - - 4.11 - - 3.30
+187.3 | Ridgeland | - - 4.30 - - 3.47
+203.6 | Yemassee ar | - - 4.50 - - -
+203.6 | Yemassee lv | f12.14 - 4.55 - - 4.05
+218.8 | Green Pond | - - 5.13 - - -
+227.3 | Jacksonboro | - - f5.25 - - -
+239.9 | Ravenel | - - 5.42 - - -
+247.9 | Johns Island | - - f5.52 - - -
+268.9 | Charleston | 1.15 8.50 6.10 10.25 12.30 5.10
+
+@table t02bw T2 Savannah - Waycross
+@cols 57 189
+@days daily daily
+@start 7.25p 6.35a
+@section A E
+0.0 | Savannah | 7.25 6.35
+11.2 | Burroughs | f7.42 f6.54
+15.4 | Richmond Hill | f7.48 f6.59
+19.8 | Daniel | - f7.04
+30.8 | McIntosh | 8.09 7.15
+38.1 | Walthourville | 8.19 7.24
+45.8 | Ludowici | 8.29 7.35
+53.2 | Doctortown | f8.40 f7.45
+56.7 | Jesup ar | 8.48 7.51
+56.7 | Jesup lv | 8.58 7.56
+69.1 | Screven | f9.22 f8.12
+75.9 | Offerman | f9.34 8.24
+78.0 | Patterson | f9.40 f8.30
+86.5 | Blackshear | 9.59 8.40
+95.9 | Waycross | 10.20 9.05
+
+@table t02be T2 Savannah - Waycross
+@cols 58 180
+@days daily daily
+@start 6.05a 5.30p
+@section A E
+0.0 | Waycross | 6.05 5.30
+9.4 | Blackshear | 6.20 5.43
+17.9 | Patterson | f6.34 f5.57
+20.0 | Offerman | f6.39 f6.00
+26.8 | Screven | f6.51 f6.10
+39.2 | Jesup | 7.18 6.30
+42.7 | Doctortown | f7.26 f6.37
+50.1 | Ludowici | 7.39 6.47
+57.8 | Walthourville | 7.54 6.57
+65.1 | McIntosh | 8.08 7.08
+76.1 | Daniel | f8.25 f7.23
+80.5 | Richmond Hill | f8.33 f7.30
+84.7 | Burroughs | f8.41 f7.36
+95.9 | Savannah | 9.10 8.00
+
+@table t03s T3 Richmond - Petersburg (Appomattox Street)
+@cols 33 31 27 25 23 29 21
+@days daily daily daily daily daily daily daily
+@start 11.25p 9.25p 3.25p 1.20p 10.00a 8.30a 8.00a
+@section A E
+0.0 | Richmond | 11.25 9.25 3.25 1.20 10.00 8.30 8.00
+11.0 | Falling Creek | - - - - - - -
+13.0 | Bellbluff | - - - - - - -
+16.0 | Centralia | - f9.46 - f1.43 - - -
+18.0 | Chester | - f9.49 - f1.46 - - -
+28.0 | Petersburg (Appomattox Street) | 12.10 10.10 4.10 2.10 10.40 9.05 8.45
+
+@table t03n T3 Richmond - Petersburg (Appomattox Street)
+@cols 22 24 26 28 32 20 34
+@days daily daily daily daily daily daily daily
+@start 6.30a 9.05a 11.15a 2.30p 4.20p 9.10p 10.30p
+@section A E
+0.0 | Petersburg (Appomattox Street) | 6.30 9.05 11.15 2.30 4.20 9.10 10.30
+10.0 | Chester | f6.46 - f11.28 f2.43 f4.33 - -
+12.0 | Centralia | f6.48 - f11.31 f2.45 f4.35 - -
+15.0 | Bellbluff | - - - - - - -
+17.0 | Falling Creek | - - - - - - -
+28.0 | Richmond | 7.15 9.45 11.55 3.10 5.00 9.50 11.10
+
+@table t05s T5 Jacksonville - Orlando - Tampa
+@cols 75 89 91 97 101
+@days daily daily daily daily daily
+@start 10.45p 9.30a 9.00a 9.47p 9.35p
+@name 75 Havana Special
+@name 91 Champion - West Coast
+@section A E
+0.0 | Jacksonville | 10.45 9.30 9.00 . .
+9.4 | Yukon | f11.03 9.50 z9.15 . .
+14.0 | Orange Park | - f10.00 - . .
+20.4 | Doctor's Inlet | - f10.10 - . .
+29.8 | Green Cove Springs | 11.33 10.25 z9.40 . .
+40.2 | West Tocoi | - f10.43 - . .
+45.7 | Bostwick | - f10.51 - . .
+54.9 | Palatka | 12.10 11.06 10.10 . .
+63.9 | Satsuma | - f11.28 - . .
+69.4 | Pomona Park | - f11.36 - . .
+74.2 | Huntington | - f11.43 - . .
+76.4 | Crescent City | f12.51 11.48 z10.36 . .
+83.4 | Seville | f1.03 11.59 - . .
+89.1 | Pierson | f1.11 12.08 - . .
+93.8 | Barberville | f1.18 f12.16 - . .
+99.0 | De Leon Springs | f1.25 f12.26 - . .
+102.2 | Glenwood | - f12.31 - . .
+107.2 | De Land | 1.37 12.40 11.10 . .
+112.3 | Orange City | - - - . .
+118.3 | Benson Junction | - f1.05 - . .
+124.3 | Sanford ar | 2.15 1.20 11.40 . .
+124.3 | Sanford lv | 2.30 1.30 11.45 . .
+133.8 | Longwood | f2.45 f1.46 - . .
+136.7 | Altamonte Springs | - f1.52 - . .
+139.3 | Maitland | f2.54 f1.57 - . .
+141.8 | Winter Park | 3.02 2.05 12.10 . .
+146.6 | Orlando | 3.27 2.35 12.25 . .
+164.4 | Kissimmee | 3.58 3.10 12.53 . .
+168.4 | Campbell | - - - . .
+175.5 | Loughman | - f3.31 - . .
+180.7 | Davenport | - f3.42 - . .
+185.4 | Haines City | 4.28 3.50 1.20 . 9.35
+192.1 | Lake Alfred | 5.15 4.07 1.30 9.47 f9.57
+196.4 | Auburndale | f5.23 4.14 z1.35 f9.53 f10.03
+201.6 | Carters | - - - - -
+207.0 | Lakeland ar | 5.45 4.35 - 10.15 10.25
+207.0 | Lakeland lv | 6.00 4.45 1.50 . .
+211.1 | Winston | - f4.55 - . .
+217.5 | Plant City | 6.23 5.10 2.08 . .
+223.7 | Dover | - f5.20 - . .
+227.7 | Seffner | - - - . .
+229.2 | Mango | - f5.30 - . .
+234.9 | Uceta | - f5.40 - . .
+237.5 | Ybor City | - - - . .
+238.1 | Tampa | 7.00 5.50 2.45 . .
+
+@table t05n T5 Jacksonville - Orlando - Tampa
+@cols 80 92 76 96 102
+@days daily daily daily daily daily
+@start 8.00a 11.40a 10.15p 4.20a 4.30a
+@name 92 Champion - West Coast
+@name 76 Havana Special
+@section A E
+0.0 | Tampa | 8.00 11.40 10.15 . .
+0.6 | Ybor City | - - - . .
+3.2 | Uceta | f8.08 - - . .
+8.9 | Mango | f8.16 - - . .
+10.4 | Seffner | - - - . .
+14.4 | Dover | f8.24 - - . .
+20.6 | Plant City | 8.35 12.09 10.50 . .
+27.0 | Winston | f8.50 - - . .
+31.1 | Lakeland ar | - - 11.10 . .
+31.1 | Lakeland lv | 9.00 12.25 11.25 4.20 4.30
+36.5 | Carters | - - - - -
+41.7 | Auburndale | 9.28 o12.42 f11.39 f4.33 f4.48
+46.0 | Lake Alfred | 9.35 12.48 f11.45 4.45 f4.55
+52.7 | Haines City | 9.45 12.57 11.55 . 5.05
+57.4 | Davenport | f9.55 - - . .
+62.6 | Loughman | f10.04 - - . .
+69.7 | Campbell | - - - . .
+73.7 | Kissimmee | 10.20 1.23 12.26 . .
+91.5 | Orlando | 11.00 1.45 1.00 . .
+96.3 | Winter Park | 11.15 2.05 1.30 . .
+98.8 | Maitland | f11.22 - f1.40 . .
+101.4 | Altamonte Springs | f11.27 - f1.50 . .
+104.3 | Longwood | f11.35 - f2.00 . .
+113.8 | Sanford ar | 12.01 2.32 2.30 . .
+113.8 | Sanford lv | 12.10 2.37 2.40 . .
+119.8 | Benson Junction | f12.20 - - . .
+125.8 | Orange City | - - - . .
+130.9 | De Land | 12.40 3.00 3.09 . .
+135.9 | Glenwood | f12.51 - - . .
+139.1 | De Leon Springs | f12.58 - f3.23 . .
+144.3 | Barberville | f1.08 - f3.30 . .
+149.0 | Pierson | 1.18 - f3.38 . .
+154.7 | Seville | 1.29 - f3.46 . .
+161.7 | Crescent City | 1.49 z3.37 f3.58 . .
+163.9 | Huntington | f1.57 - - . .
+168.7 | Pomona Park | f2.07 - - . .
+174.2 | Satsuma | f2.15 - - . .
+183.2 | Palatka | 2.35 4.02 4.40 . .
+192.4 | Bostwick | f2.55 - - . .
+197.9 | West Tocoi | f3.05 - - . .
+208.3 | Green Cove Springs | 3.25 z4.30 5.18 . .
+217.7 | Doctor's Inlet | f3.47 - - . .
+224.1 | Orange Park | f4.02 - - . .
+228.7 | Yukon | 4.12 z4.55 f6.00 . .
+238.1 | Jacksonville | 4.45 5.25 6.30 . .
+
+@table t06w T6 Portsmouth - Rocky Mount
+@cols 43 49
+@days daily daily
+@start 6.35p 8.55a
+@section A E
+0.0 | Portsmouth | 6.35 8.55
+2.7 | Bruce | f6.42 f9.03
+5.2 | Boone | f6.47 f9.07
+9.3 | Drivers | f6.55 9.15
+17.3 | Suffolk | 7.08 9.26
+23.5 | Nurney | f7.18 f9.36
+28.0 | Whaley | f7.25 9.43
+32.9 | Drum Hill | f7.32 f9.50
+36.3 | Gates | f7.38 9.56
+39.5 | Roduco | f7.45 10.03
+43.3 | Eure | f7.52 10.10
+55.8 | Ahoskie | 8.16 10.34
+64.2 | Aulander | 8.33 10.49
+71.3 | Kelford | 8.41 10.59
+76.2 | Norfleet | f8.49 f11.07
+81.7 | Palmyra | f8.56 11.14
+85.8 | Hobgood | 9.05 11.22
+90.8 | Speed | f9.14 11.31
+98.0 | Tarboro | 9.29 11.45
+105.2 | Kingsboro | f9.42 f11.55
+112.4 | South Rocky Mount | - -
+113.4 | Rocky Mount | 10.05 12.20
+
+@table t06e T6 Portsmouth - Rocky Mount
+@cols 44 48
+@days daily daily
+@start 5.10a 3.00p
+@section A E
+0.0 | Rocky Mount | 5.10 3.00
+1.0 | South Rocky Mount | 5.20 3.10
+8.2 | Kingsboro | f5.32 f3.23
+15.4 | Tarboro | 5.47 3.37
+22.6 | Speed | 5.58 3.48
+27.6 | Hobgood | 6.07 3.57
+31.7 | Palmyra | f6.16 f4.06
+37.2 | Norfleet | f6.24 f4.13
+42.1 | Kelford | 6.33 4.22
+49.2 | Aulander | 6.43 4.32
+57.6 | Ahoskie | 7.00 4.51
+70.1 | Eure | f7.33 5.16
+73.9 | Roduco | f7.41 5.23
+77.1 | Gates | f7.49 5.30
+80.5 | Drum Hill | f7.56 f5.37
+85.4 | Whaley | f8.04 5.44
+89.9 | Nurney | f8.12 f5.52
+96.1 | Suffolk | 8.20 5.59
+104.1 | Drivers | f8.35 f6.17
+108.2 | Boone | f8.45 f6.25
+110.7 | Bruce | f8.49 f6.29
+113.4 | Portsmouth | 9.00 6.40
+
+@table t07s T7 Tampa - Sarasota
+@cols 75
+@days daily
+@start 7.45a
+@name 75 Havana Special
+@section A E
+0.0 | Tampa | 7.45
+3.2 | Uceta | f7.53
+10.3 | East Tampa | f8.09
+22.0 | Ruskin (Fla.) | f8.29
+34.0 | Gillett | f8.46
+38.8 | Palmetto | 8.56
+40.1 | Bradenton | 9.01
+44.3 | Oneco | f9.15
+47.5 | Matoaka | f9.20
+52.2 | Sarasota | 9.30
+
+@table t07n T7 Tampa - Sarasota
+@cols 76
+@days daily
+@start 7.45p
+@name 76 Havana Special
+@section A E
+0.0 | Sarasota | 7.45
+4.7 | Matoaka | f7.52
+7.9 | Oneco | f7.57
+12.1 | Bradenton | 8.05
+13.4 | Palmetto | 8.17
+18.2 | Gillett | f8.28
+30.2 | Ruskin (Fla.) | f8.46
+41.9 | East Tampa | f9.05
+49.0 | Uceta | -
+52.2 | Tampa | 9.45
+
+@table t08s T8 Rocky Mount - Wilmington
+@cols 49 41
+@days daily daily
+@start 1.10p 2.45a
+@section A E
+0.0 | Rocky Mount | 1.10 2.45
+9.0 | Elm City | 1.25 f3.07
+16.0 | Wilson ar | - 3.15
+16.0 | Wilson lv | 1.32 3.25
+23.0 | Black Creek | f1.45 3.36
+30.0 | Fremont | 1.56 3.47
+33.0 | Pikeville | f2.01 3.53
+41.0 | Goldsboro ar | 2.15 4.10
+41.0 | Goldsboro lv | 2.35 4.35
+50.0 | Dudley | f2.55 -
+55.0 | Mount Olive | 3.04 5.00
+59.0 | Calypso | f3.10 f5.05
+62.0 | Faison | 3.15 5.11
+66.0 | Bowden | f3.23 -
+70.0 | Warsaw | 3.39 5.30
+77.0 | Magnolia | f3.52 5.42
+83.0 | Rosehill | 4.02 5.52
+87.0 | Teachey | f4.10 f6.00
+89.0 | Wallace | 4.15 6.05
+92.0 | Willard | f4.20 6.12
+95.0 | Watha | f4.27 f6.18
+102.0 | Burgaw | 4.40 6.32
+110.0 | Rocky Point | f4.55 6.49
+116.0 | Castle Hayne | f5.05 7.00
+125.0 | Wilmington | 5.30 7.30
+
+@table t08n T8 Rocky Mount - Wilmington
+@cols 48 42
+@days daily daily
+@start 11.00a 7.30p
+@section A E
+0.0 | Wilmington | 11.00 7.30
+9.0 | Castle Hayne | f11.13 7.50
+15.0 | Rocky Point | f11.25 f7.59
+23.0 | Burgaw | 11.35 8.12
+30.0 | Watha | f11.45 f8.24
+33.0 | Willard | f11.49 f8.30
+36.0 | Wallace | 11.54 8.35
+38.0 | Teachey | f11.59 f8.38
+42.0 | Rosehill | 12.04 8.46
+48.0 | Magnolia | f12.12 8.55
+55.0 | Warsaw | 12.25 9.12
+59.0 | Bowden | f12.32 -
+63.0 | Faison | f12.38 9.30
+66.0 | Calypso | f12.42 f9.35
+70.0 | Mount Olive | 12.47 9.43
+75.0 | Dudley | f12.55 -
+84.0 | Goldsboro ar | 1.10 10.15
+84.0 | Goldsboro lv | 1.18 10.35
+92.0 | Pikeville | f1.31 10.53
+95.0 | Fremont | 1.36 11.00
+102.0 | Black Creek | f1.45 f11.17
+109.0 | Wilson | 2.05 11.34
+116.0 | Elm City | 2.15 f11.47
+125.0 | Rocky Mount | 2.40 12.15
+
+@table t10s T10 Fort Myers - Naples
+@cols M459
+@days exSun
+@start 10.30a
+@section A E
+0.0 | Fort Myers | 10.30
+10.3 | Amonate | -
+14.8 | Estero | 10.58
+22.3 | Bonita Springs | 11.24
+35.5 | Naples | 11.55
+
+@table t10n T10 Fort Myers - Naples
+@cols M458
+@days exSun
+@start 2.10p
+@section A E
+0.0 | Naples | 2.10
+13.2 | Bonita Springs | 2.40
+20.7 | Estero | 3.00
+25.2 | Amonate | -
+35.5 | Fort Myers | 3.40
+
+@table t11s T11 Jacksonville - Gainesville - Ocala - St. Petersburg
+@cols 37 39
+@days daily daily
+@start 11.55p 9.15a
+@section A E
+0.0 | Jacksonville | 11.55 9.15
+19.3 | Baldwin | - f9.43
+37.9 | Sapp | - f10.07
+41.8 | Ellerbee | - f10.12
+44.9 | Raiford | 1.05 10.17
+47.9 | Johnstown | - -
+52.4 | Lake Butler | 1.16 10.27
+58.6 | Munich | - -
+60.7 | Worthington Springs | - -
+64.0 | Santa Fe | - f10.47
+68.3 | Haynesworth | - f10.54
+70.9 | Burnetts Lake ar | 1.45 11.00
+70.9 | Burnetts Lake lv | 1.48 11.05
+74.9 | Hague | - f11.15
+80.8 | Paradise | - -
+84.9 | Gainesville ar | - 11.37
+84.9 | Gainesville lv | 2.25 11.47
+94.9 | Rochelle | - f12.14
+100.3 | Micanopy Junction | - -
+102.9 | Evinston | 3.15 12.30
+104.4 | Boardman | - -
+105.9 | McIntosh (Fla.) | 3.22 12.36
+107.5 | Orange Lake | - -
+108.3 | Proctor | - -
+111.8 | Reddick | f3.38 12.49
+114.8 | Lowell | f3.44 f12.57
+117.8 | Martin (Fla.) | - f1.06
+121.2 | Kendrick | - f1.14
+126.1 | Ocala | 4.10 1.30
+139.7 | Candler | f4.49 f1.59
+142.7 | Ocklawaha | f4.57 f2.06
+145.1 | East Lake | f5.04 f2.12
+146.1 | Stanton | - -
+147.8 | Weirsdale | f5.11 2.20
+152.6 | Lady Lake | f5.21 2.29
+156.9 | Fruitland Park | f5.30 f2.34
+160.4 | Leesburg | 5.40 2.40
+165.9 | Okahumpka | f6.03 2.50
+175.0 | Center Hill | f6.21 3.05
+179.6 | Webster | f6.32 3.13
+184.7 | St. Catherine | - f3.21
+190.6 | Croom | 6.55 3.30
+199.6 | Trilby ar | 7.15 3.45
+199.6 | Trilby lv | 8.05 3.55
+204.5 | Blanton | - f4.05
+210.8 | San Antonio | f8.22 4.15
+214.5 | Pasco | - f4.22
+222.8 | Ehren | - f4.35
+233.1 | Odessa | f8.54 f4.49
+236.8 | Keystone Park | - -
+243.7 | Tarpon Springs | 9.08 5.05
+247.0 | Crystal Beach | - -
+249.2 | Palm Harbor | 9.20 5.15
+254.0 | Dunedin | 9.30 5.26
+257.2 | Clearwater | 9.40 5.32
+258.2 | Belleair | +9.51 f5.41
+261.8 | Largo | 9.58 5.48
+266.6 | Cross Bayou | - -
+268.6 | Pinellas Park | f10.12 f6.00
+271.0 | Lellman | - -
+275.0 | St. Petersburg | 10.30 6.30
+
+@table t11n T11 Jacksonville - Gainesville - Ocala - St. Petersburg
+@cols 40 38
+@days daily daily
+@start 8.40a 6.15p
+@section A E
+0.0 | St. Petersburg | 8.40 6.15
+4.0 | Lellman | - -
+6.4 | Pinellas Park | f9.01 f6.30
+8.4 | Cross Bayou | - -
+13.2 | Largo | 9.10 6.44
+16.8 | Belleair | f9.15 f6.50
+17.8 | Clearwater | 9.19 7.00
+21.0 | Dunedin | 9.30 f7.08
+25.8 | Palm Harbor | 9.38 7.18
+28.0 | Crystal Beach | - -
+31.3 | Tarpon Springs | 9.48 7.30
+38.2 | Keystone Park | - -
+41.9 | Odessa | f10.01 f7.46
+52.2 | Ehren | f10.14 -
+60.5 | Pasco | f10.24 -
+64.2 | San Antonio | 10.30 f8.21
+70.5 | Blanton | f10.38 -
+75.4 | Trilby ar | 10.45 8.40
+75.4 | Trilby lv | 10.50 9.30
+84.4 | Croom | 11.10 9.50
+90.3 | St. Catherine | f11.19 -
+95.4 | Webster | f11.29 f10.10
+100.0 | Center Hill | 11.39 f10.20
+109.1 | Okahumpka | f11.52 f10.36
+114.6 | Leesburg | 12.15 11.00
+118.1 | Fruitland Park | f12.23 f11.25
+122.4 | Lady Lake | 12.30 f11.36
+127.2 | Weirsdale | 12.38 f11.47
+128.9 | Stanton | - -
+129.9 | East Lake | f12.43 f11.53
+132.3 | Ocklawaha | f12.49 f12.01
+135.3 | Candler | f12.54 f12.10
+148.9 | Ocala ar | 1.20 -
+148.9 | Ocala lv | 1.25 12.45
+153.8 | Kendrick | f1.39 -
+157.2 | Martin (Fla.) | f1.45 -
+160.2 | Lowell | f1.52 f1.26
+163.2 | Reddick | 1.58 f1.37
+166.7 | Proctor | - -
+167.5 | Orange Lake | - -
+169.1 | McIntosh (Fla.) | f2.20 2.00
+170.6 | Boardman | - -
+172.1 | Evinston | f2.28 2.05
+174.7 | Micanopy Junction | - -
+180.1 | Rochelle | f2.45 -
+190.1 | Gainesville ar | 3.07 -
+190.1 | Gainesville lv | 3.15 2.55
+194.2 | Paradise | - -
+200.1 | Hague | f3.35 -
+204.1 | Burnetts Lake ar | 3.45 3.35
+204.1 | Burnetts Lake lv | 4.05 3.40
+206.7 | Haynesworth | f4.11 -
+211.0 | Santa Fe | f4.20 -
+214.3 | Worthington Springs | - -
+216.4 | Munich | - -
+222.6 | Lake Butler | 4.40 4.21
+227.1 | Johnstown | - -
+230.1 | Raiford | 4.52 4.37
+233.2 | Ellerbee | f4.59 -
+237.1 | Sapp | f5.05 -
+255.7 | Baldwin | f5.34 -
+275.0 | Jacksonville | 6.20 6.00
+
+@table t11bs T11 Jacksonville - Dunnellon - St. Petersburg
+@cols 291
+@days daily
+@start 9.00a
+@name 291 Champion - West Coast
+@section A E
+0.0 | Jacksonville | 9.00
+70.9 | Burnetts Lake | z10.26
+116.8 | Dunnellon | z11.39
+134.8 | Inverness | z12.01
+163.6 | Trilby ar | 12.33
+163.6 | Trilby lv | 12.35
+207.7 | Tarpon Springs | z1.31
+218.0 | Dunedin | z1.48
+221.2 | Clearwater | 1.54
+222.2 | Belleair | z2.02
+239.0 | St. Petersburg | 2.40
+
+@table t11bn T11 Jacksonville - Dunnellon - St. Petersburg
+@cols 292
+@days daily
+@start 11.40a
+@name 292 Champion - West Coast
+@section A E
+0.0 | St. Petersburg | 11.40
+16.8 | Belleair | j12.11
+17.8 | Clearwater | 12.14
+21.0 | Dunedin | j12.20
+31.3 | Tarpon Springs | j12.37
+75.4 | Trilby | 1.31
+104.2 | Inverness | j2.06
+122.2 | Dunnellon | j2.32
+168.1 | Burnetts Lake ar | j3.52
+168.1 | Burnetts Lake lv | j3.55
+239.0 | Jacksonville | 5.30
+
+@table t12s T12 Lake Alfred - Fort Myers
+@cols 275
+@days daily
+@start 5.50a
+@section A E
+0.0 | Lake Alfred | 5.50
+3.4 | Florence Villa | f5.58
+5.1 | Winter Haven | 6.02
+8.7 | Eagle Lake | f6.20
+15.7 | Bartow ar | 6.40
+15.7 | Bartow lv | 6.45
+21.9 | Homeland | f6.58
+26.5 | Fort Meade | 7.05
+34.4 | Bowling Green | 7.20
+40.7 | Wauchula | 7.32
+44.7 | Zolfo Springs | f7.45
+64.6 | Arcadia | 8.15
+75.3 | Fort Ogden | f8.50
+88.7 | Punta Gorda | 9.17
+117.2 | Fort Myers | 10.25
+
+@table t12n T12 Lake Alfred - Fort Myers
+@cols 276
+@days daily
+@start 6.00p
+@section A E
+0.0 | Fort Myers | 6.00
+28.5 | Punta Gorda | 6.45
+41.9 | Fort Ogden | f7.07
+52.6 | Arcadia | 7.25
+72.5 | Zolfo Springs | f7.58
+76.5 | Wauchula | 8.05
+82.8 | Bowling Green | 8.15
+90.7 | Fort Meade | 8.27
+95.3 | Homeland | f8.37
+101.5 | Bartow | 8.55
+108.5 | Eagle Lake | f9.10
+112.1 | Winter Haven | 9.20
+113.8 | Florence Villa | f9.30
+117.2 | Lake Alfred | 9.40
+
+@table t14s T14 Thomasville - Perry - Wilcox
+@cols M473 M483
+@days exSun exSun
+@start 6.00a 9.00a
+@section A E
+0.0 | Thomasville | 6.00 .
+10.0 | Metcalf | 6.25 .
+12.5 | Fincher | 6.30 .
+19.0 | Alma (Fla.) | 6.45 .
+23.3 | Monticello | 7.05 .
+27.2 | Drifton | 7.15 .
+36.7 | Lamont | 7.40 .
+43.1 | Eridu | 7.55 .
+54.2 | Secotan | 8.20 .
+59.2 | Perry | 8.30 9.00
+65.6 | Pinland | . 9.20
+70.0 | Athena | . 9.30
+76.2 | Carbur | . 9.45
+86.1 | Clara | . 10.01
+93.2 | Hines | . 10.20
+103.3 | Cross City | . 11.30
+112.9 | Old Town | . 11.50
+114.6 | Wilcox | . 12.05
+
+@table t14n T14 Thomasville - Perry - Wilcox
+@cols M472 M482
+@days exSun exSun
+@start 10.30a 3.30p
+@section A E
+0.0 | Wilcox | . 3.30
+1.7 | Old Town | . 3.45
+11.3 | Cross City | . 5.00
+21.4 | Hines | . 5.25
+28.5 | Clara | . 5.45
+38.4 | Carbur | . 6.10
+44.6 | Athena | . 6.25
+49.0 | Pinland | . 6.35
+55.4 | Perry | 10.30 7.00
+60.4 | Secotan | 10.45 .
+71.5 | Eridu | 11.10 .
+77.9 | Lamont | 11.45 .
+87.4 | Drifton | 12.15 .
+91.3 | Monticello | 12.35 .
+95.6 | Alma (Fla.) | 12.45 .
+102.1 | Fincher | 1.01 .
+104.6 | Metcalf | 1.25 .
+114.6 | Thomasville | 2.00 .
+
+@table t14be T14 Wilcox - High Springs
+@cols M484
+@days exSun
+@start 12.45p
+@section A E
+0.0 | Wilcox | 12.45
+7.8 | Trenton | 1.20
+12.0 | Tyler | 1.35
+21.3 | Newberry | 2.10
+28.9 | Cadillac | 2.30
+33.4 | Alachua | 2.45
+35.1 | Burnetts Lake ar | 3.00
+35.1 | Burnetts Lake lv | 3.55
+36.8 | East Alachua | 4.01
+44.4 | High Springs | 4.15
+
+@table t14bw T14 Wilcox - High Springs
+@cols M481
+@days exSun
+@start 10.30a
+@section A E
+0.0 | High Springs | 10.30
+7.6 | East Alachua | 10.50
+9.3 | Burnetts Lake ar | 11.00
+9.3 | Burnetts Lake lv | 11.30
+11.0 | Alachua | 11.45
+15.5 | Cadillac | 11.55
+23.1 | Newberry | 12.45
+32.4 | Tyler | 1.01
+36.6 | Trenton | 1.20
+44.4 | Wilcox | 2.30
+
+@table t15s T15 Haines City - Clewiston
+@cols 175
+@days daily
+@start 5.50a
+@section A E
+0.0 | Haines City | 5.50
+5.3 | Lake Hamilton | f6.02
+6.9 | Dundee | f6.07
+13.0 | Mountain Lake | f6.17
+15.4 | Lake Wales | 6.25
+21.3 | Babson Park | f6.42
+27.8 | Frostproof | 6.56
+38.5 | Avon Park | 7.19
+46.5 | Sebring | 7.40
+55.6 | Istokpoga | f8.00
+63.4 | Lake Placid | 8.16
+69.4 | Childs | f8.29
+79.9 | Venus | f8.46
+88.9 | Palmdale | 9.01
+105.5 | Moore Haven | 9.35
+119.1 | Clewiston | 10.15
+
+@table t15n T15 Haines City - Clewiston
+@cols 176
+@days daily
+@start 6.00p
+@section A E
+0.0 | Clewiston | 6.00
+13.6 | Moore Haven | 6.25
+30.2 | Palmdale | 6.49
+39.2 | Venus | f7.05
+49.7 | Childs | f7.22
+55.7 | Lake Placid | 7.29
+63.5 | Istokpoga | f7.47
+72.6 | Sebring | 8.02
+80.6 | Avon Park | 8.16
+91.3 | Frostproof | 8.35
+97.8 | Babson Park | f8.49
+103.7 | Lake Wales | 9.01
+106.1 | Mountain Lake | f9.08
+112.2 | Dundee | f9.18
+113.8 | Lake Hamilton | f9.24
+119.1 | Haines City | 9.35
+
+@table t16w T16 Sanford - Umatilla - Altoona
+@cols M433 M435
+@days daily exSun
+@start 2.40p 7.28a
+@section A E
+0.0 | Sanford | 2.40 .
+4.8 | Sylvan Lake | 2.56 .
+5.3 | Paola | - .
+7.3 | Markham | - .
+13.1 | Cassia | 3.20 .
+16.3 | Mount Plymouth | 3.30 .
+17.9 | Sorrento | 3.36 .
+23.4 | Mount Dora | 4.06 .
+28.8 | Tavares | 4.21 .
+33.3 | Eustis | 4.45 .
+35.2 | Fort Mason ar | 5.18 .
+35.2 | Fort Mason lv | 5.20 7.28
+39.3 | Umatilla | 5.30 7.38
+46.5 | Altoona | . 7.46
+
+@table t16e T16 Sanford - Umatilla - Altoona
+@cols M434 M432
+@days exSun exSun
+@start 7.46a 5.30p
+@section A E
+0.0 | Altoona | 7.46 .
+7.2 | Umatilla | 7.54 5.30
+11.3 | Fort Mason ar | 8.06 5.45
+11.3 | Fort Mason lv | 8.07 .
+13.2 | Eustis | 8.45 .
+17.7 | Tavares | 9.00 .
+23.1 | Mount Dora | 9.45 .
+28.6 | Sorrento | 10.00 .
+30.2 | Mount Plymouth | 10.06 .
+33.4 | Cassia | 10.14 .
+39.2 | Markham | - .
+41.2 | Paola | - .
+41.7 | Sylvan Lake | 10.40 .
+46.5 | Sanford | 11.25 .
+
+@table t16bw T16 Fort Mason - Leesburg
+@cols M447
+@days daily
+@start 5.45p
+@section A E
+0.0 | Fort Mason | 5.45
+1.8 | Grand Island | 5.51
+5.3 | Lisbon | 6.00
+13.8 | Leesburg | 6.20
+
+@table t16be T16 Fort Mason - Leesburg
+@cols M446
+@days exSun
+@start 6.45a
+@section A E
+0.0 | Leesburg | 6.45
+8.5 | Lisbon | 7.03
+12.0 | Grand Island | 7.13
+13.8 | Fort Mason | 7.25

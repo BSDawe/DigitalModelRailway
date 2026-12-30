@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=421 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=420 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Vandemere, N.C.|ACL_VANDEMERE_NC",1,E,12.20p,12.01p
+2.0,"Cash Corner, N.C.|ACL_CASH_CORNER_NC",0,E,12.25p,11.55a
+10.0,"Royal, N.C.|ACL_ROYAL_NC",0,E,12.45p,11.35a
+12.0,"Aurora, N.C.|ACL_AURORA_NC",0,E,12.52p,11.31a
+17.0,"Edward, N.C.|ACL_EDWARD_NC",0,E,1.05p,11.21a
+41.0,"Washington, N.C.|ACL_WASHINGTON_NC",1,E,2.00p,10.30a

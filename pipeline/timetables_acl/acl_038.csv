@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=427 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=426 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Grimes, Ala.|ACL_GRIMES_AL",1,E,7.55a,10.50a
+6.8,"Headland, Ala.|ACL_HEADLAND_AL",1,E,8.25a,10.30a
+12.4,"Newville, Ala.|ACL_NEWVILLE_AL",0,E,8.40a,10.10a
+19.0,"Capps, Ala.|ACL_CAPPS_AL",0,E,8.55a,9.55a
+26.9,"Abbeville, Ala.|ACL_ABBEVILLE_AL",1,E,9.15a,9.40a

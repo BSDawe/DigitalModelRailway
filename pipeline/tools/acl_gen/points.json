@@ -1,0 +1,911 @@
+{
+"_pt": {
+"Richmond": [
+-77.4655,
+37.5632
+],
+"Petersburg (Appomattox Street)": [
+-77.40618,
+37.23408
+],
+"Emporia": [
+-77.534,
+36.696
+],
+"Weldon": [
+-77.5957,
+36.4296
+],
+"Rocky Mount": [
+-77.7975,
+35.939
+],
+"Wilson": [
+-77.908,
+35.723
+],
+"Selma": [
+-78.28518,
+35.53531
+],
+"Fayetteville": [
+-78.885,
+35.055
+],
+"Pembroke": [
+-79.195,
+34.68
+],
+"Elrod": [
+-79.2386,
+34.6186
+],
+"Dillon": [
+-79.371,
+34.417
+],
+"Pee Dee": [
+-79.5386,
+34.2056
+],
+"Florence": [
+-79.757,
+34.198
+],
+"Kingstree": [
+-79.829,
+33.664
+],
+"Lanes": [
+-79.8807,
+33.5208
+],
+"Moncks Corner": [
+-80.006,
+33.196
+],
+"Charleston": [
+-79.9989,
+32.8757
+],
+"Yemassee": [
+-80.847,
+32.6879
+],
+"Hardeeville": [
+-81.08,
+32.288
+],
+"Savannah": [
+-81.100328,
+32.072711
+],
+"Jesup": [
+-81.88674,
+31.60147
+],
+"Nahunta": [
+-81.981,
+31.204
+],
+"Folkston": [
+-82.01,
+30.8374
+],
+"Jacksonville": [
+-81.672345,
+30.32695
+],
+"Blackshear": [
+-82.242,
+31.306
+],
+"Waycross": [
+-82.3539,
+31.2132
+],
+"Offerman": [
+-82.113,
+31.408
+],
+"Green Cove Springs": [
+-81.683,
+29.993
+],
+"Palatka": [
+-81.6414,
+29.6465
+],
+"De Land": [
+-81.353,
+29.017
+],
+"Sanford": [
+-81.2836,
+28.8067
+],
+"Orlando": [
+-81.3817,
+28.5263
+],
+"Kissimmee": [
+-81.4047,
+28.2932
+],
+"Haines City": [
+-81.6235,
+28.1153
+],
+"Lake Alfred": [
+-81.7284,
+28.0952
+],
+"Lakeland": [
+-81.951,
+28.046
+],
+"Plant City": [
+-82.121,
+28.017
+],
+"Tampa": [
+-82.450667,
+27.953216
+],
+"Uceta": [
+-82.4005,
+27.9596
+],
+"Bradenton": [
+-82.565,
+27.496
+],
+"Sarasota": [
+-82.5221,
+27.3302
+],
+"Portsmouth": [
+-76.33496,
+36.84332
+],
+"Boone": [
+-76.43383,
+36.84256
+],
+"Drivers": [
+-76.5008,
+36.8238
+],
+"Ahoskie": [
+-76.984,
+36.287
+],
+"Aulander": [
+-77.1092,
+36.2252
+],
+"Hobgood": [
+-77.395,
+36.027
+],
+"Tarboro": [
+-77.5399,
+35.9085
+],
+"Goldsboro": [
+-78.00721,
+35.38629
+],
+"Warsaw": [
+-78.091,
+34.999
+],
+"Burgaw": [
+-77.927,
+34.551
+],
+"Wilmington": [
+-77.951584,
+34.241688
+],
+"Fort Myers": [
+-81.868,
+26.643
+],
+"Naples": [
+-81.76261,
+26.146208
+],
+"Winter Haven": [
+-81.73,
+28.022
+],
+"Bartow": [
+-81.8353,
+27.9021
+],
+"Arcadia": [
+-81.8597,
+27.2165
+],
+"Punta Gorda": [
+-82.047,
+26.934
+],
+"Burnetts Lake": [
+-82.4759,
+29.7875
+],
+"Gainesville": [
+-82.3306,
+29.6524
+],
+"Rochelle": [
+-82.2225,
+29.5952
+],
+"Micanopy Junction": [
+-82.2303,
+29.5217
+],
+"Proctor": [
+-82.2008,
+29.417
+],
+"Ocala": [
+-82.1354,
+29.1928
+],
+"Leesburg": [
+-81.8829,
+28.8097
+],
+"Croom": [
+-82.2278,
+28.5884
+],
+"Trilby": [
+-82.195,
+28.462
+],
+"Tarpon Springs": [
+-82.756,
+28.146
+],
+"Clearwater": [
+-82.799,
+27.966
+],
+"St. Petersburg": [
+-82.63425,
+27.770259
+],
+"Dunnellon": [
+-82.46,
+29.05
+],
+"Inverness": [
+-82.3326,
+28.8422
+],
+"Thomasville": [
+-83.976,
+30.834
+],
+"Monticello": [
+-83.868,
+30.545
+],
+"Drifton": [
+-83.8785,
+30.4955
+],
+"Perry": [
+-83.585,
+30.1127
+],
+"Wilcox": [
+-82.9385,
+29.6118
+],
+"Cross City": [
+-83.124,
+29.635
+],
+"Tyler": [
+-82.7572,
+29.6514
+],
+"Newberry": [
+-82.6128,
+29.6494
+],
+"High Springs": [
+-82.596,
+29.827
+],
+"Lake Wales": [
+-81.585,
+27.901
+],
+"Sebring": [
+-81.4341,
+27.4951
+],
+"Clewiston": [
+-80.9461,
+26.7357
+],
+"Sylvan Lake": [
+-81.358,
+28.794
+],
+"Tavares": [
+-81.7232,
+28.8039
+],
+"Eustis": [
+-81.6861,
+28.8533
+],
+"Fort Mason": [
+-81.7,
+28.876
+],
+"Umatilla": [
+-81.666,
+28.929
+],
+"Altoona": [
+-81.647,
+28.966
+],
+"Atlanta": [
+-84.39252,
+33.75488
+],
+"Manchester": [
+-84.617,
+32.856
+],
+"Montezuma": [
+-84.027,
+32.305
+],
+"Cordele": [
+-83.787787,
+31.97024
+],
+"Fitzgerald": [
+-83.2482,
+31.7161
+],
+"Sessoms": [
+-82.5851,
+31.5158
+],
+"Brunswick": [
+-81.4939,
+31.1393
+],
+"Birmingham": [
+-86.798216,
+33.5222
+],
+"Bessemer": [
+-86.943,
+33.41
+],
+"Talladega": [
+-86.105,
+33.4377
+],
+"Wadley": [
+-85.5624,
+33.1224
+],
+"Roanoke": [
+-85.3812,
+33.1523
+],
+"La Grange": [
+-85.039,
+33.0291
+],
+"Tifton": [
+-83.509,
+31.45
+],
+"Moultrie": [
+-83.789,
+31.18
+],
+"Albany": [
+-84.152424,
+31.58151
+],
+"Camilla": [
+-84.21,
+31.231
+],
+"Sylvester": [
+-83.8357,
+31.5256
+],
+"Dade City": [
+-82.189,
+28.364
+],
+"Zephyrhills": [
+-82.179,
+28.234
+],
+"Sprague": [
+-86.2652,
+32.1324
+],
+"Luverne": [
+-86.2652,
+31.7133
+],
+"Montgomery": [
+-86.314283,
+32.380886
+],
+"Grimes": [
+-85.443727,
+31.306301
+],
+"Waterford": [
+-85.6,
+31.354
+],
+"Dothan": [
+-85.389,
+31.226
+],
+"Elba": [
+-86.0771,
+31.4138
+],
+"Headland": [
+-85.3422,
+31.3512
+],
+"Newville": [
+-85.3377,
+31.4216
+],
+"Abbeville": [
+-85.2505,
+31.5716
+],
+"Troy": [
+-85.969,
+31.803
+],
+"Alaga": [
+-85.06,
+31.129
+],
+"Bainbridge": [
+-84.575,
+30.91
+],
+"Climax": [
+-84.4321,
+30.8751
+],
+"Valdosta": [
+-83.28,
+30.829
+],
+"Dupont": [
+-82.8831,
+30.9835
+],
+"Boston": [
+-83.79,
+30.793
+],
+"Chadbourn": [
+-78.8282,
+34.3208
+],
+"Marion": [
+-79.399,
+34.18
+],
+"Sumter": [
+-80.3426,
+33.9141
+],
+"Remini": [
+-80.5007,
+33.6694
+],
+"Creston": [
+-80.6474,
+33.5922
+],
+"Denmark": [
+-81.1425,
+33.3215
+],
+"Robbins": [
+-81.6562,
+33.1484
+],
+"Augusta": [
+-81.962659,
+33.472004
+],
+"Immokalee": [
+-81.417,
+26.418
+],
+"Everglades": [
+-81.3829,
+25.8572
+],
+"Columbia": [
+-81.03256,
+33.98927
+],
+"Oakland": [
+-81.633,
+28.5575
+],
+"Lacoochee": [
+-82.172,
+28.466
+],
+"Clermont": [
+-81.773,
+28.549
+],
+"Vandemere": [
+-76.662582,
+35.183745
+],
+"Washington": [
+-77.06743,
+35.550907
+],
+"Chattahoochee": [
+-84.837,
+30.6895
+],
+"Fairmont": [
+-79.1185,
+34.5008
+],
+"Conway": [
+-79.0427,
+33.8399
+],
+"Myrtle Beach": [
+-78.8842,
+33.6948
+],
+"Beaufort": [
+-80.69,
+32.433
+],
+"Port Royal": [
+-80.6908,
+32.3716
+],
+"Allendale": [
+-81.308,
+33.008
+],
+"Columbia (Gervais Street)": [
+-81.0424,
+33.9995
+],
+"Laurens": [
+-82.011148,
+34.497122
+],
+"Elkhorn City": [
+-82.3513,
+37.30603
+],
+"Haysi": [
+-82.293,
+37.207
+],
+"Dante": [
+-82.2988,
+36.9775
+],
+"St. Paul": [
+-82.311,
+36.906
+],
+"Erwin": [
+-82.417,
+36.145
+],
+"Huntdale": [
+-82.328,
+36.032
+],
+"Spruce Pine": [
+-82.064,
+35.913
+],
+"Altapass": [
+-82.022,
+35.8939
+],
+"Marion (Clinchcross)": [
+-81.9818,
+35.6987
+],
+"Chesnee": [
+-81.86,
+35.148
+],
+"Spartanburg": [
+-81.935405,
+34.954832
+],
+"Ashburn": [
+-83.653757,
+31.70591
+],
+"Bridgeboro": [
+-83.975,
+31.398
+],
+"Ticknor": [
+-83.9374,
+31.3328
+],
+"Kinston": [
+-77.578,
+35.26
+],
+"New Bern": [
+-77.044,
+35.109
+],
+"Havelock": [
+-76.916877,
+34.87197
+],
+"Cherry Point": [
+-76.892,
+34.903
+],
+"Newport": [
+-76.859,
+34.786
+],
+"Morehead City": [
+-76.71,
+34.7225
+],
+"Apalachicola": [
+-84.992647,
+29.731275
+],
+"Port St. Joe": [
+-85.313245,
+29.821684
+],
+"Kingsland": [
+-81.690802,
+30.797826
+],
+"St. Marys": [
+-81.547,
+30.728
+],
+"Vinegar Bend": [
+-88.341568,
+31.2639
+],
+"Leakesville": [
+-88.554,
+31.157
+]
+},
+"_gid": {
+"Richmond": "RFP_RICHMOND_BROAD_STREET_STATION_VA",
+"Petersburg (Appomattox Street)": "NW_PETERSBURG_VA",
+"Selma": "SOU_SELMA_NC",
+"Goldsboro": "SOU_GOLDSBORO_NC",
+"Savannah": "SOU_SAVANNAH_GA",
+"Jesup": "SOU_JESUP_GA",
+"Jacksonville": "SOU_JACKSONVILLE_FL",
+"Portsmouth": "SOU_PORTSMOUTH_VA",
+"Boone": "SOU_BOONE_VA",
+"Atlanta": "LN_ATLANTA_GA",
+"Birmingham": "SOU_BIRMINGHAM_AL",
+"Montgomery": "LN_MONTGOMERY_AL",
+"Augusta": "SOU_AUGUSTA_GA",
+"Columbia": "SOU_COLUMBIA_SC",
+"Albany": "CGA_ALBANY_GA",
+"Spartanburg": "SOU_SPARTANBURG_SC",
+"Elkhorn City": "CO_ELKHORN_CITY_KY",
+"Ashburn": "SOU_ASHBURN_GA"
+},
+"_names": {
+"Petersburg (Appomattox Street)": "Petersburg",
+"Columbia (Gervais Street)": "Columbia (Gervais Street)",
+"Marion (Clinchcross)": "Marion",
+"Dillon (Ga.)": "Dillon",
+"Sellers (Ala.)": "Sellers",
+"Ruskin (Ga.)": "Ruskin",
+"Ruskin (Fla.)": "Ruskin",
+"McIntosh (Fla.)": "McIntosh",
+"Martin (Fla.)": "Martin",
+"Alma (Fla.)": "Alma",
+"Waycross (Va.)": "Waycross",
+"Boone (Tenn.)": "Boone",
+"Ashford (N.C.)": "Ashford",
+"La Grange (N.C.)": "La Grange",
+"Falling Creek (N.C.)": "Falling Creek"
+},
+"_st": {
+"Marion (Clinchcross)": "NC",
+"Alaga": "AL",
+"Boone": "VA",
+"Portsmouth": "VA",
+"Weldon": "NC",
+"Emporia": "VA",
+"Garysburg": "NC",
+"Pleasant Hill": "NC",
+"Whaley": "VA",
+"Drum Hill": "NC",
+"Gates": "NC",
+"Nurney": "VA",
+"Rowland": "NC",
+"Elrod": "NC",
+"Dillon": "SC",
+"Savannah": "GA",
+"Hardeeville": "SC",
+"Folkston": "GA",
+"Hilliard": "FL",
+"Callahan": "FL",
+"Metcalf": "GA",
+"Fincher": "FL",
+"Monticello": "FL",
+"Thomasville": "GA",
+"Standing Rock": "AL",
+"Abbottsford": "GA",
+"Fair Bluff": "NC",
+"Nichols": "SC",
+"Augusta": "GA",
+"Robbins": "SC",
+"Dunbarton": "SC",
+"Beech Island": "SC",
+"Tabor City": "NC",
+"Loris": "SC",
+"Chattahoochee": "FL",
+"Faceville": "GA",
+"Climax": "GA",
+"Jakin": "GA",
+"Elkhorn City": "KY",
+"Pool Point": "KY",
+"Speer's Ferry": "VA",
+"Kermit": "VA",
+"Cowan": "VA",
+"Frisco": "TN",
+"Kingsport": "TN",
+"Lost Cove": "NC",
+"Poplar": "NC",
+"Harris": "NC",
+"Chesnee": "SC",
+"Spartanburg": "SC",
+"Vinegar Bend": "AL",
+"Leakesville": "MS",
+"Wadesboro": "NC",
+"Dillon (Ga.)": "GA",
+"Sellers (Ala.)": "AL",
+"Ruskin (Ga.)": "GA",
+"Ruskin (Fla.)": "FL",
+"McIntosh (Fla.)": "FL",
+"Martin (Fla.)": "FL",
+"Alma (Fla.)": "FL",
+"Waycross (Va.)": "VA",
+"Boone (Tenn.)": "TN",
+"Ashford (N.C.)": "NC",
+"La Grange (N.C.)": "NC",
+"Falling Creek (N.C.)": "NC"
+},
+"states": {
+"t01": "VA NC SC",
+"t02": "SC GA FL",
+"t02b": "GA",
+"t03": "VA",
+"t05": "FL",
+"t06": "VA NC",
+"t07": "FL",
+"t08": "NC",
+"t10": "FL",
+"t11": "FL",
+"t11b": "FL",
+"t12": "FL",
+"t14": "GA FL",
+"t14b": "FL",
+"t15": "FL",
+"t16": "FL",
+"t16b": "FL",
+"t18": "GA",
+"t19": "GA",
+"t20": "AL GA",
+"t21": "GA",
+"t23": "GA FL",
+"t25": "GA FL",
+"t26": "AL",
+"t27": "AL",
+"t28": "AL",
+"t29": "AL GA",
+"t30": "NC SC",
+"t31": "NC",
+"t32": "SC GA",
+"t34": "FL",
+"t37": "SC",
+"t38": "FL",
+"t39": "NC",
+"t40": "GA FL",
+"t42": "NC SC",
+"t43": "SC",
+"t50": "GA SC",
+"t51": "SC",
+"t52": "KY VA TN NC SC",
+"t53": "GA",
+"t54": "GA",
+"t55": "NC",
+"t56": "GA",
+"t57": "FL",
+"t58": "GA",
+"t59": "AL MS"
+},
+"bases": {
+"t51": {
+"pt": {
+"Newberry": [
+-81.6206,
+34.2708
+]
+}
+},
+"t20": {
+"pt": {
+"Pelham": [
+-86.8146,
+33.2885
+]
+}
+},
+"t50": {
+"pt": {
+"Fairfax": [
+-81.237,
+32.959
+]
+}
+},
+"t42": {
+"pt": {
+"Boardman": [
+-78.94,
+34.4475
+]
+}
+},
+"t52": {
+"pt": {
+"Forest City": [
+-81.865,
+35.334
+]
+}
+}
+}
+}

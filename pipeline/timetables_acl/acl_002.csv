@@ -1,0 +1,85 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="daily" kind=passenger
+#train col=c1 num=37 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Elkhorn City, Ky.|CO_ELKHORN_CITY_KY",1,E,6.00a,6.30p
+2.0,"Pool Point, Ky.|ACL_POOL_POINT_KY",0,E,f6.05a,f6.15p
+8.5,"Bartlick, Va.|ACL_BARTLICK_VA",0,E,6.20a,6.00p
+10.0,"Splashdam, Va.|ACL_SPLASHDAM_VA",0,E,6.25a,5.57p
+11.4,"Haysi, Va.|ACL_HAYSI_VA",1,E,6.28a,5.54p
+14.3,"Delano, Va.|ACL_DELANO_VA",0,E,f6.36a,f5.43p
+17.5,"Clinchco, Va.|ACL_CLINCHCO_VA",0,E,6.44a,5.37p
+18.5,"Riverside, Va.|ACL_RIVERSIDE_VA",0,E,f6.46a,f5.32p
+21.5,"Fremont, Va.|ACL_FREMONT_VA",0,E,6.50a,5.27p
+24.0,"Allen, Va.|ACL_ALLEN_VA",0,E,f6.58a,f5.19p
+26.9,"Nora, Va.|ACL_NORA_VA",0,E,f7.06a,f5.15p
+32.2,"Trammel, Va.|ACL_TRAMMEL_VA",0,E,7.21a,5.04p
+35.1,"Dante, Va.|ACL_DANTE_VA",1,E,7.31a,4.58p
+39.0,"Hamlin, Va.|ACL_HAMLIN_VA",0,E,f7.39a,f4.42p
+42.5,"St. Paul, Va.|ACL_ST_PAUL_VA",1,E,7.57a,4.35p
+43.5,"Quarry, Va.|ACL_QUARRY_VA",0,E,f7.59a,f4.24p
+46.7,"Burton's Ford, Va.|ACL_BURTONS_FORD_VA",0,E,f8.04a,f4.17p
+49.3,"Carfax, Va.|ACL_CARFAX_VA",0,E,f8.10a,f4.12p
+52.5,"Miller Yard, Va.|ACL_MILLER_YARD_VA",0,E,8.18a,f4.05p
+57.0,"Dungannon, Va.|ACL_DUNGANNON_VA",0,E,8.27a,3.56p
+59.3,"Hardwood, Va.|ACL_HARDWOOD_VA",0,E,f8.30a,f3.51p
+61.6,"Wood, Va.|ACL_WOOD_VA",0,E,f8.35a,f3.46p
+64.4,"Fort Blackmore, Va.|ACL_FORT_BLACKMORE_VA",0,E,8.42a,3.36p
+68.8,"Starnes, Va.|ACL_STARNES_VA",0,E,f8.50a,f3.25p
+71.5,"Hill, Va.|ACL_HILL_VA",0,E,f8.56a,f3.20p
+77.4,"Boulder, Va.|ACL_BOULDER_VA",0,E,f9.08a,f3.10p
+80.1,"Speer's Ferry, Va.|ACL_SPEERS_FERRY_VA",0,E,9.14a,3.03p
+81.8,"Kermit, Va.|ACL_KERMIT_VA",0,E,f9.18a,f2.59p
+84.0,"Cowan, Va.|ACL_COWAN_VA",0,E,f9.21a,f2.54p
+87.1,"Waycross, Va.|ACL_WAYCROSS_VA",0,E,f9.28a,f2.48p
+93.9,"Kingsport, Tenn.|ACL_KINGSPORT_TN",1,E,9.48a,2.35p
+97.8,"Pactolus, Tenn.|ACL_PACTOLUS_TN",0,E,f9.57a,f2.12p
+99.9,"Hemlock, Tenn.|ACL_HEMLOCK_TN",0,E,f10.01a,f2.09p
+103.5,"Fordtown, Tenn.|ACL_FORDTOWN_TN",0,E,f10.07a,f2.03p
+107.6,"Gray, Tenn.|ACL_GRAY_TN",0,E,f10.15a,f1.55p
+111.6,"Boone, Tenn.|ACL_BOONE_TN",0,E,f10.23a,f1.48p
+113.2,"Clark, Tenn.|ACL_CLARK_TN",0,E,f10.26a,f1.44p
+114.1,"Indian Ridge, Tenn.|ACL_INDIAN_RIDGE_TN",0,E,f10.28a,f1.42p
+120.3,"Johnson City, Tenn.|ACL_JOHNSON_CITY_TN",1,E,10.56a,1.30p
+124.7,"Okolona, Tenn.|ACL_OKOLONA_TN",0,E,f11.03a,f1.02p
+127.3,"Marbleton, Tenn.|ACL_MARBLETON_TN",0,E,f11.08a,f12.57p
+130.7,"Unicoi, Tenn.|ACL_UNICOI_TN",0,E,11.14a,12.51p
+133.9,"Fishery, Tenn.|ACL_FISHERY_TN",0,E,f11.21a,f12.45p
+136.2,"Erwin, Tenn.|ACL_ERWIN_TN",1,E,11.35a,12.40p
+139.5,"Chestoa, Tenn.|ACL_CHESTOA_TN",0,E,f11.41a,f12.22p
+143.4,"Lost Cove, N.C.|ACL_LOST_COVE_NC",0,E,f11.50a,f12.14p
+148.6,"Poplar, N.C.|ACL_POPLAR_NC",0,E,f12.02p,f12.02p
+153.0,"Huntdale, N.C.|ACL_HUNTDALE_NC",0,E,12.12p,11.53a
+156.0,"Relief, N.C.|ACL_RELIEF_NC",0,E,12.18p,11.45a
+160.2,"Green Mountain, N.C.|ACL_GREEN_MOUNTAIN_NC",0,E,12.26p,11.37a
+164.0,"Forbes, N.C.|ACL_FORBES_NC",0,E,12.34p,11.26a
+166.5,"Toecane, N.C.|ACL_TOECANE_NC",0,E,12.41p,11.22a
+169.3,"Roses Branch, N.C.|ACL_ROSES_BRANCH_NC",0,E,f12.48p,f11.17a
+172.6,"Lunday, N.C.|ACL_LUNDAY_NC",0,E,f12.54p,f11.10a
+173.5,"Kona, N.C.|ACL_KONA_NC",0,E,12.58p,11.07a
+175.1,"Boonford, N.C.|ACL_BOONFORD_NC",0,E,f1.05p,f10.59a
+177.5,"Wing, N.C.|ACL_WING_NC",0,E,f1.10p,f10.53a
+179.6,"Penland, N.C.|ACL_PENLAND_NC",0,E,1.19p,10.49a
+183.1,"Spruce Pine, N.C.|ACL_SPRUCE_PINE_NC",1,E,1.26p,10.40a
+187.0,"Altapass, N.C.|ACL_ALTAPASS_NC",0,E,1.46p,10.26a
+190.4,"Switzerland, N.C.|ACL_SWITZERLAND_NC",0,E,f1.52p,f10.20a
+194.6,"Camp 2, N.C.|ACL_CAMP_2_NC",0,E,f2.00p,f10.12a
+202.4,"Ashford, N.C.|ACL_ASHFORD_NC",0,E,2.14p,9.56a
+205.2,"Avery, N.C.|ACL_AVERY_NC",0,E,f2.24p,f9.49a
+207.5,"North Cove, N.C.|ACL_NORTH_COVE_NC",0,E,f2.28p,f9.40a
+209.8,"Sevier, N.C.|ACL_SEVIER_NC",0,E,f2.33p,f9.35a
+215.4,"Hankins, N.C.|ACL_HANKINS_NC",0,E,f2.43p,f9.25a
+218.5,"Marion, N.C.|ACL_MARION_NC",1,E,2.52p,9.20a
+223.4,"Glenwood, N.C.|ACL_GLENWOOD_NC",0,E,f3.00p,f9.11a
+227.1,"Fero, N.C.|ACL_FERO_NC",0,E,f3.05p,f9.04a
+232.6,"Thermal, N.C.|ACL_THERMAL_NC",0,E,f3.15p,f8.54a
+235.4,"Tate, N.C.|ACL_TATE_NC",0,E,f3.20p,f8.50a
+240.0,"Logan, N.C.|ACL_LOGAN_NC",0,E,f3.28p,f8.43a
+246.0,"Bostic, N.C.|ACL_BOSTIC_NC",0,E,f3.39p,f8.35a
+247.8,"Forest City, N.C.|ACL_FOREST_CITY_NC",0,E,3.43p,8.32a
+254.5,"Harris, N.C.|ACL_HARRIS_NC",0,E,f3.56p,f8.14a
+261.7,"Chesnee, S.C.|ACL_CHESNEE_SC",1,E,4.08p,8.03a
+266.6,"Mayo, S.C.|ACL_MAYO_SC",0,E,4.17p,7.51a
+271.0,"Enola, S.C.|ACL_ENOLA_SC",0,E,4.27p,f7.44a
+275.0,"Lawson, S.C.|ACL_LAWSON_SC",0,E,4.35p,f7.36a
+277.3,"Spartanburg, S.C.|SOU_SPARTANBURG_SC",1,E,4.50p,7.30a

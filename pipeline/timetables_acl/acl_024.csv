@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=453 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=452 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Palmdale, Fla.|ACL_PALMDALE_FL",1,E,9.15a,5.30p
+11.7,"Goodno, Fla.|ACL_GOODNO_FL",0,E,9.48a,4.45p
+25.1,"Keri, Fla.|ACL_KERI_FL",0,E,10.23a,4.10p
+37.5,"Immokalee, Fla.|ACL_IMMOKALEE_FL",1,E,11.00a,3.30p
+49.9,"Sunniland, Fla.|ACL_SUNNILAND_FL",0,E,11.40a,2.58p
+65.3,"Deep Lake, Fla.|ACL_DEEP_LAKE_FL",0,E,12.30p,2.21p
+72.0,"Copeland, Fla.|ACL_COPELAND_FL",0,E,12.53p,2.05p
+74.4,"Carnestown, Fla.|ACL_CARNESTOWN_FL",0,E,1.00p,1.59p
+78.4,"Everglades, Fla.|ACL_EVERGLADES_FL",1,E,1.15p,1.50p

@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=42 dir=down days="daily" kind=passenger
+#train col=c1 num=41 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,9.00a,7.45p
+6.4,"Beech Island, S.C.|ACL_BEECH_ISLAND_SC",0,E,f9.21a,f7.25p
+12.2,"Kathwood, S.C.|ACL_KATHWOOD_SC",0,E,f9.29a,f7.17p
+15.5,"Jackson, S.C.|ACL_JACKSON_SC",0,E,9.37a,7.12p
+22.7,"Ellenton, S.C.|ACL_ELLENTON_SC",0,E,9.50a,7.02p
+29.7,"Robbins, S.C.|ACL_ROBBINS_SC",0,E,10.01a,6.50p
+33.3,"Hattieville, S.C.|ACL_HATTIEVILLE_SC",0,E,f10.06a,f6.39p
+38.1,"Millett, S.C.|ACL_MILLETT_SC",0,E,10.14a,6.32p
+41.8,"Martin, S.C.|ACL_MARTIN_SC",0,E,10.20a,6.27p
+45.2,"Beldoc, S.C.|ACL_BELDOC_SC",0,E,10.25a,6.22p
+49.7,"Appleton, S.C.|ACL_APPLETON_SC",0,E,10.35a,6.15p
+53.7,"Allendale, S.C.|ACL_ALLENDALE_SC",1,E,10.50a,6.07p
+59.1,"Fairfax, S.C.|ACL_FAIRFAX_SC",0,E,11.02a,5.55p
+62.7,"Brunson, S.C.|ACL_BRUNSON_SC",0,E,11.10a,5.45p
+68.5,"Mauldins Mill, S.C.|ACL_MAULDINS_MILL_SC",0,E,11.25a,5.36p
+69.0,"Hampton, S.C.|ACL_HAMPTON_SC",1,E,11.28a,5.34p
+70.9,"Varnville, S.C.|ACL_VARNVILLE_SC",0,E,11.32a,5.30p
+77.7,"Cummings, S.C.|ACL_CUMMINGS_SC",0,E,f11.45a,f5.18p
+82.1,"Early Branch, S.C.|ACL_EARLY_BRANCH_SC",0,E,11.55a,5.10p
+88.4,"Yemassee, S.C.|ACL_YEMASSEE_SC",1,E,ar 12.05p / lv 12.30p,ar 2.55p / lv 5.00p
+93.2,"Tomotley, S.C.|ACL_TOMOTLEY_SC",0,E,f12.37p,f2.43p
+95.4,"Sheldon, S.C.|ACL_SHELDON_SC",0,E,12.42p,2.38p
+99.4,"Coosaw, S.C.|ACL_COOSAW_SC",0,E,f12.50p,f2.30p
+100.6,"Seabrook, S.C.|ACL_SEABROOK_SC",0,E,12.53p,2.27p
+107.6,"Burton, S.C.|ACL_BURTON_SC",0,E,1.05p,2.15p
+109.3,"Beaufort, S.C.|ACL_BEAUFORT_SC",1,E,1.25p,2.10p
+113.4,"Port Royal, S.C.|ACL_PORT_ROYAL_SC",1,E,1.45p,2.00p

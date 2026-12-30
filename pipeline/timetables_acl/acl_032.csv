@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=motor
+#train col=c1 num=2 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Chattahoochee, Fla.|ACL_CHATTAHOOCHEE_FL",1,E,6.15a,11.30p
+12.6,"Greensboro, Fla.|ACL_GREENSBORO_FL",1,E,6.40a,10.57p
+26.8,"Hosford, Fla.|ACL_HOSFORD_FL",0,E,7.02a,10.32p
+29.4,"Telogia, Fla.|ACL_TELOGIA_FL",0,E,7.07a,10.27p
+39.5,"Vilas, Fla.|ACL_VILAS_FL",0,E,7.30a,f10.07p
+55.9,"Sumatra, Fla.|ACL_SUMATRA_FL",0,E,8.03a,9.39p
+79.4,"Apalachicola, Fla.|ACL_APALACHICOLA_FL",1,E,8.57a,8.50p
+102.2,"Port St. Joe, Fla.|ACL_PORT_ST_JOE_FL",1,E,9.45a,7.55p

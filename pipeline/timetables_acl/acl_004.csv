@@ -1,0 +1,67 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=57 dir=down days="daily" kind=passenger
+#train col=c1 num=189 dir=down days="daily" kind=passenger
+#train col=c2 num=58 dir=up days="daily" kind=passenger
+#train col=c3 num=180 dir=up days="daily" kind=passenger
+#train col=c4 num=11 dir=down days="Tue,Fri" kind=passenger name="South Wind"
+#train col=c5 num=12 dir=up days="Thu,Sun" kind=passenger name="South Wind"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Savannah, Ga.|SOU_SAVANNAH_GA",1,E,7.25p,6.35a,9.10a,8.00p,,
+11.2,"Burroughs, Ga.|ACL_BURROUGHS_GA",0,E,f7.42p,f6.54a,f8.41a,f7.36p,,
+15.4,"Richmond Hill, Ga.|ACL_RICHMOND_HILL_GA",0,E,f7.48p,f6.59a,f8.33a,f7.30p,,
+19.8,"Daniel, Ga.|ACL_DANIEL_GA",0,E,,f7.04a,f8.25a,f7.23p,,
+30.8,"McIntosh, Ga.|ACL_MCINTOSH_GA",0,E,8.09p,7.15a,8.08a,7.08p,,
+38.1,"Walthourville, Ga.|ACL_WALTHOURVILLE_GA",0,E,8.19p,7.24a,7.54a,6.57p,,
+45.8,"Ludowici, Ga.|ACL_LUDOWICI_GA",0,E,8.29p,7.35a,7.39a,6.47p,,
+53.2,"Doctortown, Ga.|ACL_DOCTORTOWN_GA",0,E,f8.40p,f7.45a,f7.26a,f6.37p,,
+56.7,"Jesup, Ga.|SOU_JESUP_GA",1,E,ar 8.48p / lv 8.58p,ar 7.51a / lv 7.56a,7.18a,6.30p,,
+69.1,"Screven, Ga.|ACL_SCREVEN_GA",0,E,f9.22p,f8.12a,f6.51a,f6.10p,,
+75.9,"Offerman, Ga.|ACL_OFFERMAN_GA",1,E,f9.34p,8.24a,f6.39a,f6.00p,,
+78.0,"Patterson, Ga.|ACL_PATTERSON_GA",0,E,f9.40p,f8.30a,f6.34a,f5.57p,,
+86.5,"Blackshear, Ga.|ACL_BLACKSHEAR_GA",1,E,9.59p,8.40a,6.20a,5.43p,,
+95.9,"Waycross, Ga.|ACL_WAYCROSS_GA",1,E,ar 10.20p / lv 11.10p,ar 9.05a / lv 9.30a,ar 5.30a / lv 6.05a,ar 5.15p / lv 5.30p,1.43a,7.10a
+102.3,"Ruskin, Ga.|ACL_RUSKIN_GA",0,E,,f9.40a,,f5.00p,,
+107.8,"Glenmore, Ga.|ACL_GLENMORE_GA",0,E,,f9.47a,,f4.53p,,
+110.8,"Manor, Ga.|ACL_MANOR_GA",0,E,f11.33p,f9.54a,f5.03a,f4.48p,,
+115.8,"Argyle, Ga.|ACL_ARGYLE_GA",0,E,f11.40p,f10.02a,f4.56a,f4.40p,,
+122.0,"Homerville, Ga.|ACL_HOMERVILLE_GA",0,E,f11.49p,10.09a,f4.47a,4.30p,,
+130.3,"Dupont, Ga.|ACL_DUPONT_GA",1,E,f12.01a,10.23a,4.33a,4.15p,,
+138.6,"Stockton, Ga.|ACL_STOCKTON_GA",0,E,f12.14a,f10.32a,f4.21a,f4.02p,,
+144.0,"Naylor, Ga.|ACL_NAYLOR_GA",0,E,f12.23a,10.39a,f4.12a,3.53p,,
+156.7,"Valdosta, Ga.|ACL_VALDOSTA_GA",1,E,12.45a,10.58a,3.45a,3.33p,,
+162.4,"Kinderlou, Ga.|ACL_KINDERLOU_GA",0,E,,f11.16a,,f3.16p,,
+166.2,"Ousley, Ga.|ACL_OUSLEY_GA",0,E,,f11.21a,,f3.10p,,
+173.8,"Quitman, Ga.|ACL_QUITMAN_GA",1,E,1.12a,11.35a,3.09a,3.00p,,
+180.6,"Dixie, Ga.|ACL_DIXIE_GA",0,E,f1.23a,f11.48a,f3.00a,f2.50p,,
+183.4,"Pidcock, Ga.|ACL_PIDCOCK_GA",0,E,f1.28a,f11.56a,f2.56a,f2.45p,,
+187.9,"Boston, Ga.|ACL_BOSTON_GA",1,E,1.36a,12.03p,2.48a,2.39p,,
+200.1,"Thomasville, Ga.|ACL_THOMASVILLE_GA",1,E,ar 2.00a / lv 2.15a,ar 12.25p / lv 12.35p,ar 1.50a / lv 2.30a,ar 2.10p / lv 2.20p,ar 3.37a / lv 3.40a,ar 5.10a / lv 5.13a
+207.5,"Pine Park, Ga.|ACL_PINE_PARK_GA",0,E,,f12.45p,,f1.55p,,
+214.2,"Cairo, Ga.|ACL_CAIRO_GA",0,E,2.35a,12.55p,1.23a,1.43p,,
+221.2,"Whigham, Ga.|ACL_WHIGHAM_GA",0,E,f2.50a,1.05p,f1.11a,1.28p,,
+227.8,"Climax, Ga.|ACL_CLIMAX_GA",1,E,3.00a,1.15p,12.58a,1.15p,,
+236.3,"Bainbridge, Ga.|ACL_BAINBRIDGE_GA",1,E,3.18a,1.30p,12.32a,12.55p,,
+247.4,"Brinson, Ga.|ACL_BRINSON_GA",0,E,,f1.54p,f12.12a,f12.34p,,
+252.5,"Iron City, Ga.|ACL_IRON_CITY_GA",0,E,f3.49a,f2.02p,f12.05a,f12.26p,,
+257.1,"Donalsonville, Ga.|ACL_DONALSONVILLE_GA",0,E,3.56a,2.09p,11.57p,12.16p,,
+263.8,"Jakin, Ga.|ACL_JAKIN_GA",0,E,,f2.21p,f11.46p,f12.04p,,
+269.1,"Alaga, Ala.|ACL_ALAGA_AL",0,E,,f2.32p,,f11.52a,,
+271.8,"Gordon, Ala.|ACL_GORDON_AL",0,E,f4.21a,2.38p,f11.28p,11.47a,,
+280.7,"Ashford, Ala.|ACL_ASHFORD_AL",0,E,f4.35a,2.52p,f11.12p,11.32a,,
+285.2,"Cowarts, Ala.|ACL_COWARTS_AL",0,E,,f3.00p,,f11.24a,,
+291.6,"Dothan, Ala.|ACL_DOTHAN_AL",1,E,5.00a,3.22p,10.55p,11.12a,5.26a,3.18a
+297.8,"Grimes, Ala.|ACL_GRIMES_AL",0,E,,f3.32p,,f10.54a,,
+301.8,"Midland City, Ala.|ACL_MIDLAND_CITY_AL",0,E,,f3.38p,,f10.48a,,
+304.4,"Pinckard, Ala.|ACL_PINCKARD_AL",0,E,,f3.44p,,f10.42a,,
+309.0,"Waterford, Ala.|ACL_WATERFORD_AL",0,E,5.25a,f3.52p,10.17p,f10.31a,,
+318.9,"Ozark, Ala.|ACL_OZARK_AL",1,E,5.41a,4.08p,10.01p,10.14a,,
+330.8,"Ariton, Ala.|ACL_ARITON_AL",0,E,f6.02a,f4.28p,f9.41p,f9.53a,,
+334.9,"Tennille, Ala.|ACL_TENNILLE_AL",0,E,f6.10a,f4.38p,f9.27p,f9.43a,,
+342.5,"Brundidge, Ala.|ACL_BRUNDIDGE_AL",0,E,6.43a,4.50p,9.16p,9.30a,,
+350.0,"Banks, Ala.|ACL_BANKS_AL",0,E,f6.55a,f5.01p,f9.06p,f9.18a,,
+359.2,"Troy, Ala.|ACL_TROY_AL",1,E,7.10a,5.17p,8.45p,8.58a,,
+366.3,"Youngblood, Ala.|ACL_YOUNGBLOOD_AL",0,E,7.24a,f5.34p,8.33p,f8.42a,,
+380.8,"Grady, Ala.|ACL_GRADY_AL",0,E,f7.43a,f5.58p,f8.13p,f8.23a,,
+385.0,"Ramer, Ala.|ACL_RAMER_AL",0,E,f7.52a,f6.05p,f8.05p,8.14a,,
+391.8,"Sprague, Ala.|ACL_SPRAGUE_AL",1,E,f8.02a,6.13p,f7.53p,8.02a,,
+410.6,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,8.35a,6.50p,7.25p,7.20a,8.15a,12.40a

@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger name="Flamingo, Dixie Limited"
+#train col=c1 num=95 dir=down days="daily" kind=passenger name="Southland, Dixie Flyer"
+#train col=c2 num=93 dir=down days="daily" kind=passenger name="Seminole"
+#train col=c3 num=18 dir=up days="daily" kind=passenger name="Flamingo, Dixie Limited"
+#train col=c4 num=94 dir=up days="daily" kind=passenger name="Southland, Dixie Flyer"
+#train col=c5 num=90 dir=up days="daily" kind=passenger name="Seminole"
+#train col=c6 num=15 dir=down days="Wed,Sat" kind=passenger name="City of Miami"
+#train col=c7 num=14 dir=up days="Mon,Thu,Sun" kind=passenger name="City of Miami"
+#train col=c8 num=5 dir=down days="Tue,Fri" kind=passenger name="Dixie Flagler"
+#train col=c9 num=5 dir=down days="Mon,Thu,Sun" kind=passenger name="South Wind"
+#train col=c10 num=5 dir=down days="Wed,Sat" kind=passenger name="City of Miami"
+#train col=c11 num=6 dir=up days="Wed,Sat" kind=passenger name="Dixie Flagler"
+#train col=c12 num=6 dir=up days="Tue,Fri" kind=passenger name="South Wind"
+#train col=c13 num=6 dir=up days="Mon,Thu,Sun" kind=passenger name="City of Miami"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Albany, Ga.|CGA_ALBANY_GA",1,E,4.20p,2.45a,2.00a,12.45p,2.00a,3.00a,4.57a,3.58a,,,,,,
+9.7,"Acree, Ga.|ACL_ACREE_GA",0,E,f4.37p,,,f12.29p,,,,,,,,,,
+19.6,"Sylvester, Ga.|ACL_SYLVESTER_GA",1,E,4.50p,f3.23a,f2.43a,12.08p,f1.20a,f2.14a,,,,,,,,
+22.7,"Poulan, Ga.|ACL_POULAN_GA",0,E,f4.58p,,,f12.03p,,,,,,,,,,
+25.9,"Sumner, Ga.|ACL_SUMNER_GA",0,E,f5.04p,,,f11.56a,,,,,,,,,,
+32.0,"Ty Ty, Ga.|ACL_TY_TY_GA",0,E,f5.14p,,,f11.45a,,,,,,,,,,
+40.7,"Tifton, Ga.|ACL_TIFTON_GA",1,E,5.28p,4.00a,3.21a,11.25a,12.45a,1.32a,5.49a,3.06a,,,,,,
+48.4,"Brookfield, Ga.|ACL_BROOKFIELD_GA",0,E,f5.46p,,,f11.12a,,,,,,,,,,
+52.1,"Enigma, Ga.|ACL_ENIGMA_GA",0,E,f5.52p,,,f11.05a,,,,,,,,,,
+58.8,"Alapaha, Ga.|ACL_ALAPAHA_GA",0,E,6.03p,f4.24a,f3.46a,10.56a,f12.09a,f12.57a,,,,,,,,
+69.6,"Willacoochee, Ga.|ACL_WILLACOOCHEE_GA",0,E,6.19p,f4.38a,f4.00a,10.39a,f11.51p,f12.38a,,,,,,,,
+77.9,"Kirkland, Ga.|ACL_KIRKLAND_GA",0,E,f6.32p,,,f10.25a,,,,,,,,,,
+81.3,"Pearson, Ga.|ACL_PEARSON_GA",0,E,6.37p,f4.52a,f4.15a,10.21a,f11.34p,f12.18a,,,,,,,,
+88.6,"Axson, Ga.|ACL_AXSON_GA",0,E,f6.48p,,,f10.11a,,,,,,,,,,
+92.9,"Millwood, Ga.|ACL_MILLWOOD_GA",0,E,f6.54p,,,f10.00a,,,,,,,,,,
+104.0,"Waresboro, Ga.|ACL_WARESBORO_GA",0,E,f7.10p,,,f9.43a,,,,,,,,,,
+111.8,"Waycross, Ga.|ACL_WAYCROSS_GA",1,E,ar 7.25p / lv 7.45p,ar 5.40a / lv 6.00a,ar 5.07a / lv 5.22a,ar 9.20a / lv 9.30a,ar 10.40p / lv 10.50p,ar 11.05p / lv 11.25p,7.15a,1.40a,7.20a,7.20a,7.20a,1.35a,1.35a,1.35a
+145.7,"Folkston, Ga.|ACL_FOLKSTON_GA",1,E,f8.40p,6.43a,f6.14a,8.29a,,10.16p,,,,,,,,
+157.2,"Hilliard, Fla.|ACL_HILLIARD_FL",0,E,f8.56p,7.00a,f6.31a,,,f9.57p,,,,,,,,
+167.5,"Callahan, Fla.|ACL_CALLAHAN_FL",0,E,f9.08p,7.11a,f6.44a,8.06a,,f9.43p,,,,,,,,
+177.6,"Dinsmore, Fla.|ACL_DINSMORE_FL",0,E,,7.22a,f6.57a,,,f9.31p,,,,,,,,
+187.2,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,9.40p,7.45a,7.20a,7.45a,9.00p,9.15p,,,8.45a,8.45a,8.45a,12.10a,12.10a,12.10a

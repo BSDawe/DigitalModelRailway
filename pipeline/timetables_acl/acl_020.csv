@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=403 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=402 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fitzgerald, Ga.|ACL_FITZGERALD_GA",1,E,10.15a,8.05p
+9.2,"Mystic, Ga.|ACL_MYSTIC_GA",0,E,10.40a,f7.43p
+11.5,"Pinetta, Ga.|ACL_PINETTA_GA",0,E,,f7.37p
+15.3,"Hansen, Ga.|ACL_HANSEN_GA",0,E,f10.55a,f7.27p
+18.0,"Harding, Ga.|ACL_HARDING_GA",0,E,,f7.20p
+25.6,"Tifton, Ga.|ACL_TIFTON_GA",1,E,11.30a,7.00p
+35.2,"Omega, Ga.|ACL_OMEGA_GA",0,E,11.55a,f6.12p
+38.9,"Crosland, Ga.|ACL_CROSLAND_GA",0,E,f12.05p,f6.03p
+42.5,"Norman Park, Ga.|ACL_NORMAN_PARK_GA",0,E,12.13p,f5.55p
+50.2,"Kingwood, Ga.|ACL_KINGWOOD_GA",0,E,f12.35p,f5.36p
+52.4,"Moultrie, Ga.|ACL_MOULTRIE_GA",1,E,1.15p,5.30p
+61.4,"Murphy, Ga.|ACL_MURPHY_GA",0,E,f1.42p,f4.49p
+66.0,"Coolidge, Ga.|ACL_COOLIDGE_GA",0,E,f1.56p,4.38p
+70.3,"Merrillville, Ga.|ACL_MERRILLVILLE_GA",0,E,f2.08p,f4.28p
+74.0,"Dillon, Ga.|ACL_DILLON_GA",0,E,f2.18p,f4.20p
+81.0,"Thomasville, Ga.|ACL_THOMASVILLE_GA",1,E,2.40p,4.00p

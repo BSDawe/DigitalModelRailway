@@ -1,0 +1,501 @@
+# written by tools/acl_gen/gen.py
+
+@table t50e T50 Augusta - Yemassee - Port Royal
+@cols 42
+@days daily
+@start 9.00a
+@section A E
+0.0 | Augusta | 9.00
+6.4 | Beech Island | f9.21
+12.2 | Kathwood | f9.29
+15.5 | Jackson | 9.37
+22.7 | Ellenton | 9.50
+29.7 | Robbins | 10.01
+33.3 | Hattieville | f10.06
+38.1 | Millett | 10.14
+41.8 | Martin | 10.20
+45.2 | Beldoc | 10.25
+49.7 | Appleton | 10.35
+53.7 | Allendale | 10.50
+59.1 | Fairfax | 11.02
+62.7 | Brunson | 11.10
+68.5 | Mauldins Mill | 11.25
+69.0 | Hampton | 11.28
+70.9 | Varnville | 11.32
+77.7 | Cummings | f11.45
+82.1 | Early Branch | 11.55
+88.4 | Yemassee ar | 12.05
+88.4 | Yemassee lv | 12.30
+93.2 | Tomotley | f12.37
+95.4 | Sheldon | 12.42
+99.4 | Coosaw | f12.50
+100.6 | Seabrook | 12.53
+107.6 | Burton | 1.05
+109.3 | Beaufort | 1.25
+113.4 | Port Royal | 1.45
+
+@table t50w T50 Augusta - Yemassee - Port Royal
+@cols 41
+@days daily
+@start 2.00p
+@section A E
+0.0 | Port Royal | 2.00
+4.1 | Beaufort | 2.10
+5.8 | Burton | 2.15
+12.8 | Seabrook | 2.27
+14.0 | Coosaw | f2.30
+18.0 | Sheldon | 2.38
+20.2 | Tomotley | f2.43
+25.0 | Yemassee ar | 2.55
+25.0 | Yemassee lv | 5.00
+31.3 | Early Branch | 5.10
+35.7 | Cummings | f5.18
+42.5 | Varnville | 5.30
+44.4 | Hampton | 5.34
+44.9 | Mauldins Mill | 5.36
+50.7 | Brunson | 5.45
+54.3 | Fairfax | 5.55
+59.7 | Allendale | 6.07
+63.7 | Appleton | 6.15
+68.2 | Beldoc | 6.22
+71.6 | Martin | 6.27
+75.3 | Millett | 6.32
+80.1 | Hattieville | f6.39
+83.7 | Robbins | 6.50
+90.7 | Ellenton | 7.02
+97.9 | Jackson | 7.12
+101.2 | Kathwood | f7.17
+107.0 | Beech Island | f7.25
+113.4 | Augusta | 7.45
+
+@table t51w T51 Columbia - Laurens
+@cols M12
+@days daily
+@start 10.30a
+@section A E
+0.0 | Columbia (Gervais Street) | 10.30
+9.0 | Irmo | 11.00
+16.5 | White Rock | f11.15
+21.4 | Chapin | 11.32
+26.9 | Little Mountain | 11.48
+34.3 | Prosperity | 12.10
+41.5 | Newberry | 12.37
+58.0 | Goldville | 1.17
+63.9 | Clinton | 1.44
+73.4 | Laurens | 2.10
+
+@table t51e T51 Columbia - Laurens
+@cols M13
+@days daily
+@start 3.45p
+@section A E
+0.0 | Laurens | 3.45
+9.5 | Clinton | 4.23
+15.4 | Goldville | 4.42
+31.9 | Newberry | 5.35
+39.1 | Prosperity | 5.55
+46.5 | Little Mountain | 6.14
+52.0 | Chapin | 6.25
+56.9 | White Rock | f6.33
+64.4 | Irmo | 6.50
+73.4 | Columbia (Gervais Street) | 7.15
+
+@table t52s T52 Elkhorn City - Spartanburg
+@cols 38
+@days daily
+@start 6.00a
+@section A E
+0.0 | Elkhorn City | 6.00
+2.0 | Pool Point | f6.05
+8.5 | Bartlick | 6.20
+10.0 | Splashdam | 6.25
+11.4 | Haysi | 6.28
+14.3 | Delano | f6.36
+17.5 | Clinchco | 6.44
+18.5 | Riverside | f6.46
+21.5 | Fremont | 6.50
+24.0 | Allen | f6.58
+26.9 | Nora | f7.06
+32.2 | Trammel | 7.21
+35.1 | Dante | 7.31
+39.0 | Hamlin | f7.39
+42.5 | St. Paul | 7.57
+43.5 | Quarry | f7.59
+46.7 | Burton's Ford | f8.04
+49.3 | Carfax | f8.10
+52.5 | Miller Yard | 8.18
+57.0 | Dungannon | 8.27
+59.3 | Hardwood | f8.30
+61.6 | Wood | f8.35
+64.4 | Fort Blackmore | 8.42
+68.8 | Starnes | f8.50
+71.5 | Hill | f8.56
+77.4 | Boulder | f9.08
+80.1 | Speer's Ferry | 9.14
+81.8 | Kermit | f9.18
+84.0 | Cowan | f9.21
+87.1 | Waycross (Va.) | f9.28
+88.0 | Frisco | -
+93.9 | Kingsport | 9.48
+97.8 | Pactolus | f9.57
+99.9 | Hemlock | f10.01
+103.5 | Fordtown | f10.07
+107.6 | Gray | f10.15
+111.6 | Boone (Tenn.) | f10.23
+113.2 | Clark | f10.26
+114.1 | Indian Ridge | f10.28
+120.3 | Johnson City | 10.56
+124.7 | Okolona | f11.03
+127.3 | Marbleton | f11.08
+130.7 | Unicoi | 11.14
+133.9 | Fishery | f11.21
+136.2 | Erwin | 11.35
+139.5 | Chestoa | f11.41
+143.4 | Lost Cove | f11.50
+148.6 | Poplar | f12.02
+153.0 | Huntdale | 12.12
+156.0 | Relief | 12.18
+160.2 | Green Mountain | 12.26
+164.0 | Forbes | 12.34
+166.5 | Toecane | 12.41
+169.3 | Roses Branch | f12.48
+172.6 | Lunday | f12.54
+173.5 | Kona | 12.58
+175.1 | Boonford | f1.05
+177.5 | Wing | f1.10
+179.6 | Penland | 1.19
+183.1 | Spruce Pine | 1.26
+187.0 | Altapass | 1.46
+190.4 | Switzerland | f1.52
+194.6 | Camp 2 | f2.00
+202.4 | Ashford (N.C.) | 2.14
+205.2 | Avery | f2.24
+207.5 | North Cove | f2.28
+209.8 | Sevier | f2.33
+215.4 | Hankins | f2.43
+218.5 | Marion (Clinchcross) | 2.52
+223.4 | Glenwood | f3.00
+227.1 | Fero | f3.05
+232.6 | Thermal | f3.15
+235.4 | Tate | f3.20
+240.0 | Logan | f3.28
+246.0 | Bostic | f3.39
+247.8 | Forest City | 3.43
+254.5 | Harris | f3.56
+261.7 | Chesnee | 4.08
+266.6 | Mayo | 4.17
+271.0 | Enola | 4.27
+275.0 | Lawson | 4.35
+277.3 | Spartanburg | 4.50
+
+@table t52n T52 Elkhorn City - Spartanburg
+@cols 37
+@days daily
+@start 7.30a
+@section A E
+0.0 | Spartanburg | 7.30
+2.3 | Lawson | f7.36
+6.3 | Enola | f7.44
+10.7 | Mayo | 7.51
+15.6 | Chesnee | 8.03
+22.8 | Harris | f8.14
+29.5 | Forest City | 8.32
+31.3 | Bostic | f8.35
+37.3 | Logan | f8.43
+41.9 | Tate | f8.50
+44.7 | Thermal | f8.54
+50.2 | Fero | f9.04
+53.9 | Glenwood | f9.11
+58.8 | Marion (Clinchcross) | 9.20
+61.9 | Hankins | f9.25
+67.5 | Sevier | f9.35
+69.8 | North Cove | f9.40
+72.1 | Avery | f9.49
+74.9 | Ashford (N.C.) | 9.56
+82.7 | Camp 2 | f10.12
+86.9 | Switzerland | f10.20
+90.3 | Altapass | 10.26
+94.2 | Spruce Pine | 10.40
+97.7 | Penland | 10.49
+99.8 | Wing | f10.53
+102.2 | Boonford | f10.59
+103.8 | Kona | 11.07
+104.7 | Lunday | f11.10
+108.0 | Roses Branch | f11.17
+110.8 | Toecane | 11.22
+113.3 | Forbes | 11.26
+117.1 | Green Mountain | 11.37
+121.3 | Relief | 11.45
+124.3 | Huntdale | 11.53
+128.7 | Poplar | f12.02
+133.9 | Lost Cove | f12.14
+137.8 | Chestoa | f12.22
+141.1 | Erwin | 12.40
+143.4 | Fishery | f12.45
+146.6 | Unicoi | 12.51
+150.0 | Marbleton | f12.57
+152.6 | Okolona | f1.02
+157.0 | Johnson City | 1.30
+163.2 | Indian Ridge | f1.42
+164.1 | Clark | f1.44
+165.7 | Boone (Tenn.) | f1.48
+169.7 | Gray | f1.55
+173.8 | Fordtown | f2.03
+177.4 | Hemlock | f2.09
+179.5 | Pactolus | f2.12
+183.4 | Kingsport | 2.35
+189.3 | Frisco | -
+190.2 | Waycross (Va.) | f2.48
+193.3 | Cowan | f2.54
+195.5 | Kermit | f2.59
+197.2 | Speer's Ferry | 3.03
+199.9 | Boulder | f3.10
+205.8 | Hill | f3.20
+208.5 | Starnes | f3.25
+212.9 | Fort Blackmore | 3.36
+215.7 | Wood | f3.46
+218.0 | Hardwood | f3.51
+220.3 | Dungannon | 3.56
+224.8 | Miller Yard | f4.05
+228.0 | Carfax | f4.12
+230.6 | Burton's Ford | f4.17
+233.8 | Quarry | f4.24
+234.8 | St. Paul | 4.35
+238.3 | Hamlin | f4.42
+242.2 | Dante | 4.58
+245.1 | Trammel | 5.04
+250.4 | Nora | f5.15
+253.3 | Allen | f5.19
+255.8 | Fremont | 5.27
+258.8 | Riverside | f5.32
+259.8 | Clinchco | 5.37
+263.0 | Delano | f5.43
+265.9 | Haysi | 5.54
+267.3 | Splashdam | 5.57
+268.8 | Bartlick | 6.00
+275.3 | Pool Point | f6.15
+277.3 | Elkhorn City | 6.30
+
+@table t53n T53 Boston - Moultrie - Albany
+@cols 5 3 M19 1
+@days Sun exSun exSun daily
+@start 7.30p 2.30p 5.00p 8.00a
+@section A E
+0.0 | Boston | . 2.30 . 8.00
+5.6 | Oaklawn | . 2.45 . f8.15
+8.7 | Barwick | . 2.51 . 8.25
+13.3 | Pavo | . 3.00 . 8.40
+16.9 | Ione | . 3.13 . f8.50
+20.7 | Autreyville | . 3.30 . f9.00
+28.8 | Moultrie ar | . 4.00 . 9.20
+28.8 | Moultrie lv | 7.30 7.15 5.00 10.40
+30.0 | Swift | 7.33 7.18 5.10 10.43
+41.8 | Doerun | 7.55 7.40 5.45 11.05
+43.4 | Ticknor | f7.59 7.44 f5.50 11.09
+45.9 | Pritchetts | f8.04 7.49 f5.55 f11.14
+48.5 | Bridgeboro | 8.08 7.53 6.10 11.18
+52.8 | Gantts | f8.17 8.02 f6.20 f11.27
+56.0 | Nelms | f8.21 8.06 f6.25 f11.31
+59.3 | Pecan City | f8.28 8.13 f6.33 f11.38
+64.2 | Dougherty | - - - -
+68.0 | Albany | 9.00 8.45 7.10 12.05
+
+@table t53s T53 Boston - Moultrie - Albany
+@cols 2 M20 4 6
+@days exSun exSun daily Sun
+@start 7.30a 7.00a 4.30p 7.30a
+@section A E
+0.0 | Albany | 7.30 7.00 4.30 7.30
+3.8 | Dougherty | - - - -
+8.7 | Pecan City | f7.50 f7.29 f4.50 f7.50
+12.0 | Nelms | f7.56 f7.35 f4.56 f7.56
+15.2 | Gantts | f8.02 f7.50 f5.02 f8.02
+19.5 | Bridgeboro | 8.12 8.15 5.12 8.12
+22.1 | Pritchetts | f8.17 f8.20 f5.17 f8.17
+24.6 | Ticknor | f8.22 f8.27 f5.22 f8.22
+26.2 | Doerun | 8.28 8.40 5.30 8.28
+38.0 | Swift | 8.50 9.10 5.50 8.50
+39.2 | Moultrie ar | 9.00 9.15 6.05 9.00
+39.2 | Moultrie lv | 1.00 . 6.40 .
+47.3 | Autreyville | f1.20 . f7.00 .
+51.1 | Ione | f1.27 . f7.07 .
+54.7 | Pavo | 1.40 . 7.20 .
+59.3 | Barwick | 1.50 . 7.30 .
+62.4 | Oaklawn | f1.56 . f7.40 .
+68.0 | Boston | 2.20 . 8.00 .
+
+@table t54s T54 Ashburn - Sylvester - Camilla
+@cols 11
+@days exSun
+@start 7.00a
+@section A E
+0.0 | Ashburn | 7.00
+5.4 | Hobby | f8.00
+7.2 | Coverdale | f8.05
+9.1 | Terrell | f8.10
+12.6 | Shingler | f8.15
+17.6 | Sylvester | 8.35
+22.3 | Gorday | f8.47
+24.8 | Alfords | f8.52
+26.8 | Parkerville | f8.57
+30.6 | Bridgeboro | 9.24
+35.6 | Brest | f9.34
+40.5 | Greenough | f9.49
+43.4 | Duffee | f9.54
+45.7 | Adelaide | f9.59
+50.0 | Camilla | 10.35
+
+@table t54n T54 Ashburn - Sylvester - Camilla
+@cols 12
+@days exSun
+@start 11.35a
+@section A E
+0.0 | Camilla | 11.35
+4.3 | Adelaide | f11.50
+6.6 | Duffee | f11.55
+9.5 | Greenough | f12.05
+14.3 | Brest | f12.15
+19.4 | Bridgeboro | 12.55
+23.2 | Parkerville | f1.05
+25.2 | Alfords | f1.10
+27.7 | Gorday | f1.15
+32.3 | Sylvester | 1.35
+37.4 | Shingler | f1.50
+40.9 | Terrell | f2.00
+42.8 | Coverdale | f2.05
+44.6 | Hobby | f2.10
+50.0 | Ashburn | 2.35
+
+@table t55e T55 Goldsboro - Morehead City
+@cols 2
+@days daily
+@start 7.00a
+@section A E
+0.0 | Goldsboro | 7.00
+9.9 | Bests | f7.27
+14.2 | La Grange (N.C.) | 7.42
+20.1 | Falling Creek (N.C.) | f7.56
+24.2 | Hines Junction | f8.03
+26.8 | Kinston | 8.25
+30.5 | Caswell | -
+35.5 | Dover | 8.43
+42.3 | Cove | 8.55
+48.5 | Tuscarora | f9.05
+58.8 | New Bern ar | 9.23
+58.8 | New Bern lv | 9.38
+64.6 | Thurman | -
+67.7 | Riverdale | f10.01
+69.9 | Croatan | -
+76.3 | Havelock | 10.11
+78.3 | Cherry Point | 10.21
+87.9 | Newport | 10.53
+98.0 | Morehead City | 11.20
+
+@table t55w T55 Goldsboro - Morehead City
+@cols 5
+@days daily
+@start 4.00p
+@section A E
+0.0 | Morehead City | 4.00
+10.1 | Newport | 4.25
+19.7 | Cherry Point | 4.56
+21.7 | Havelock | 5.08
+28.1 | Croatan | -
+30.3 | Riverdale | f5.23
+33.4 | Thurman | -
+39.2 | New Bern ar | 5.41
+39.2 | New Bern lv | 5.56
+49.5 | Tuscarora | f6.15
+55.7 | Cove | 6.25
+62.5 | Dover | 6.36
+67.5 | Caswell | -
+71.2 | Kinston | 7.03
+73.8 | Hines Junction | -
+77.9 | Falling Creek (N.C.) | f7.24
+83.8 | La Grange (N.C.) | 7.40
+88.1 | Bests | f7.50
+98.0 | Goldsboro | 8.24
+
+@table t56s T56 Cordele - Albany
+@cols 4 2 6
+@days daily exSun Sun
+@start 3.10p 7.30a 7.30a
+@section A E
+0.0 | Cordele | 3.10 7.30 7.30
+12.8 | Warwick | 3.40 8.13 8.00
+17.5 | Oakfield | 3.55 8.25 8.15
+20.7 | Philema | 4.00 8.35 8.20
+36.0 | Albany | 4.40 9.20 9.00
+
+@table t56n T56 Cordele - Albany
+@cols 1 5 3
+@days daily Sun exSun
+@start 12.15p 5.00p 5.00p
+@section A E
+0.0 | Albany | 12.15 5.00 5.00
+15.3 | Philema | 12.40 5.30 5.40
+18.5 | Oakfield | 12.50 5.40 5.50
+23.2 | Warwick | 1.00 5.50 6.12
+36.0 | Cordele | 1.45 6.30 6.45
+
+@table t57s T57 Chattahoochee - Port St. Joe
+@cols 1
+@days daily
+@start 6.15a
+@note motor 1
+@section A E
+0.0 | Chattahoochee | 6.15
+12.6 | Greensboro | 6.40
+26.8 | Hosford | 7.02
+29.4 | Telogia | 7.07
+39.5 | Vilas | 7.30
+55.9 | Sumatra | 8.03
+79.4 | Apalachicola | 8.57
+102.2 | Port St. Joe | 9.45
+
+@table t57n T57 Chattahoochee - Port St. Joe
+@cols 2
+@days daily
+@start 7.55p
+@note motor 2
+@section A E
+0.0 | Port St. Joe | 7.55
+22.8 | Apalachicola | 8.50
+46.3 | Sumatra | 9.39
+62.7 | Vilas | f10.07
+72.8 | Telogia | 10.27
+75.4 | Hosford | 10.32
+89.6 | Greensboro | 10.57
+102.2 | Chattahoochee | 11.30
+
+@table t58e T58 Kingsland - St. Marys
+@cols t58e_1x t58e_3x t58e_5x t58e_7x t58e_9x t58e_11x
+@days daily daily exSun daily exSun exSun
+@start 6.00a 7.35a 9.50a 2.00p 4.05p 10.00p
+@section A E
+0.0 | Kingsland | 6.00 7.35 9.50 2.00 4.05 10.00
+11.0 | St. Marys | 6.32 8.05 10.22 2.32 4.35 10.29
+
+@table t58w T58 Kingsland - St. Marys
+@cols t58w_2x t58w_4x t58w_6x t58w_8x t58w_10x t58w_12x
+@days daily exSun daily daily exSun daily
+@start 7.00a 8.45a 1.15p 3.30p 5.30p 10.30p
+@section A E
+0.0 | St. Marys | 7.00 8.45 1.15 3.30 5.30 10.30
+11.0 | Kingsland | 7.30 9.12 1.45 4.00 6.00 11.30
+
+@table t59w T59 Vinegar Bend - Leakesville
+@cols t59w_1x t59w_3x
+@days daily exSun
+@start 9.05a 4.45p
+@section A C
+0.0 | Vinegar Bend | 9.05 4.45
+17.0 | Leakesville | 10.15 5.55
+
+@table t59e T59 Vinegar Bend - Leakesville
+@cols t59e_2x t59e_4x
+@days daily exSun
+@start 7.30a 3.15p
+@section A C
+0.0 | Leakesville | 7.30 3.15
+17.0 | Vinegar Bend | 8.40 4.25

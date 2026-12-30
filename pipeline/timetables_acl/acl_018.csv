@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=1 dir=down days="daily" kind=passenger
+#train col=c2 num=2 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=4 dir=up days="daily" kind=passenger
+#train col=c4 num=5 dir=down days="Sun" kind=passenger
+#train col=c5 num=19 dir=down days="ex Sun" kind=mixed
+#train col=c6 num=20 dir=up days="ex Sun" kind=mixed
+#train col=c7 num=6 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Boston, Ga.|ACL_BOSTON_GA",1,E,2.30p,8.00a,2.20p,8.00p,,,,
+5.6,"Oaklawn, Ga.|ACL_OAKLAWN_GA",0,E,2.45p,f8.15a,f1.56p,f7.40p,,,,
+8.7,"Barwick, Ga.|ACL_BARWICK_GA",0,E,2.51p,8.25a,1.50p,7.30p,,,,
+13.3,"Pavo, Ga.|ACL_PAVO_GA",0,E,3.00p,8.40a,1.40p,7.20p,,,,
+16.9,"Ione, Ga.|ACL_IONE_GA",0,E,3.13p,f8.50a,f1.27p,f7.07p,,,,
+20.7,"Autreyville, Ga.|ACL_AUTREYVILLE_GA",0,E,3.30p,f9.00a,f1.20p,f7.00p,,,,
+28.8,"Moultrie, Ga.|ACL_MOULTRIE_GA",1,E,ar 4.00p / lv 7.15p,ar 9.20a / lv 10.40a,ar 9.00a / lv 1.00p,ar 6.05p / lv 6.40p,7.30p,5.00p,9.15a,9.00a
+30.0,"Swift, Ga.|ACL_SWIFT_GA",0,E,7.18p,10.43a,8.50a,5.50p,7.33p,5.10p,9.10a,8.50a
+41.8,"Doerun, Ga.|ACL_DOERUN_GA",0,E,7.40p,11.05a,8.28a,5.30p,7.55p,5.45p,8.40a,8.28a
+43.4,"Ticknor, Ga.|ACL_TICKNOR_GA",0,E,7.44p,11.09a,f8.22a,f5.22p,f7.59p,f5.50p,f8.27a,f8.22a
+45.9,"Pritchetts, Ga.|ACL_PRITCHETTS_GA",0,E,7.49p,f11.14a,f8.17a,f5.17p,f8.04p,f5.55p,f8.20a,f8.17a
+48.5,"Bridgeboro, Ga.|ACL_BRIDGEBORO_GA",1,E,7.53p,11.18a,8.12a,5.12p,8.08p,6.10p,8.15a,8.12a
+52.8,"Gantts, Ga.|ACL_GANTTS_GA",0,E,8.02p,f11.27a,f8.02a,f5.02p,f8.17p,f6.20p,f7.50a,f8.02a
+56.0,"Nelms, Ga.|ACL_NELMS_GA",0,E,8.06p,f11.31a,f7.56a,f4.56p,f8.21p,f6.25p,f7.35a,f7.56a
+59.3,"Pecan City, Ga.|ACL_PECAN_CITY_GA",0,E,8.13p,f11.38a,f7.50a,f4.50p,f8.28p,f6.33p,f7.29a,f7.50a
+68.0,"Albany, Ga.|CGA_ALBANY_GA",1,E,8.45p,12.05p,7.30a,4.30p,9.00p,7.10p,7.00a,7.30a

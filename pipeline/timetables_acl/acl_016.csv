@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=433 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=434 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Elrod, N.C.|ACL_ELROD_NC",1,E,6.45a,6.40p
+4.0,"Raynham, N.C.|ACL_RAYNHAM_NC",0,E,6.55a,6.29p
+6.0,"McDonald, N.C.|ACL_MCDONALD_NC",0,E,7.07a,6.23p
+11.0,"Fairmont, N.C.|ACL_FAIRMONT_NC",1,E,7.35a,6.09p
+17.6,"Orrum, N.C.|ACL_ORRUM_NC",0,E,8.05a,5.50p
+21.4,"Boardman, N.C.|ACL_BOARDMAN_NC",0,E,8.22a,5.40p
+24.4,"Evergreen, N.C.|ACL_EVERGREEN_NC",0,E,8.35a,5.31p
+32.4,"Chadbourn, N.C.|ACL_CHADBOURN_NC",1,E,ar 9.10a / lv 11.00a,ar 12.45p / lv 5.10p
+40.6,"Clarendon, N.C.|ACL_CLARENDON_NC",0,E,11.25a,12.20p
+45.4,"Tabor City, N.C.|ACL_TABOR_CITY_NC",0,E,11.45a,11.45a
+52.1,"Loris, S.C.|ACL_LORIS_SC",0,E,12.10p,10.15a
+56.4,"Allsbrook, S.C.|ACL_ALLSBROOK_SC",0,E,12.21p,10.00a
+58.9,"Gurley, S.C.|ACL_GURLEY_SC",0,E,12.27p,9.52a
+63.4,"Adrian, S.C.|ACL_ADRIAN_SC",0,E,12.38p,9.39a
+71.4,"Conway, S.C.|ACL_CONWAY_SC",1,E,1.00p,ar 8.30a / lv 9.15a
+81.4,"Pine Island, S.C.|ACL_PINE_ISLAND_SC",0,E,1.30p,8.08a
+85.6,"Myrtle Beach, S.C.|ACL_MYRTLE_BEACH_SC",1,E,1.45p,8.00a

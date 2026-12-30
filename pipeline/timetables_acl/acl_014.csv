@@ -1,0 +1,40 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="daily" kind=passenger name="Southland"
+#train col=c1 num=32 dir=up days="daily" kind=passenger name="Southland"
+#train col=c2 num=473 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=472 dir=up days="ex Sun" kind=mixed
+#train col=c4 num=483 dir=down days="ex Sun" kind=mixed
+#train col=c5 num=482 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Albany, Ga.|CGA_ALBANY_GA",1,E,1.15a,3.45a,,,,
+8.9,"Putney, Ga.|ACL_PUTNEY_GA",0,E,f1.29a,f3.30a,,,,
+17.1,"Baconton, Ga.|ACL_BACONTON_GA",0,E,f1.40a,f3.20a,,,,
+20.3,"Flint, Ga.|ACL_FLINT_GA",0,E,f1.47a,f3.12a,,,,
+26.8,"Camilla, Ga.|ACL_CAMILLA_GA",1,E,f1.57a,f3.02a,,,,
+34.5,"Pelham, Ga.|ACL_PELHAM_GA",1,E,f2.11a,f2.50a,,,,
+39.7,"Meigs, Ga.|ACL_MEIGS_GA",0,E,f2.20a,f2.41a,,,,
+47.0,"Ochlocknee, Ga.|ACL_OCHLOCKNEE_GA",0,E,f2.30a,f2.30a,,,,
+58.5,"Thomasville, Ga.|ACL_THOMASVILLE_GA",1,E,ar 2.55a / lv 3.05a,ar 1.55a / lv 2.05a,6.00a,2.00p,,
+68.5,"Metcalf, Ga.|ACL_METCALF_GA",0,E,,,6.25a,1.25p,,
+71.0,"Fincher, Fla.|ACL_FINCHER_FL",0,E,,,6.30a,1.01p,,
+77.5,"Alma, Fla.|ACL_ALMA_FL",0,E,,,6.45a,12.45p,,
+81.8,"Monticello, Fla.|ACL_MONTICELLO_FL",1,E,3.34a,1.10a,7.05a,12.35p,,
+85.7,"Drifton, Fla.|ACL_DRIFTON_FL",0,E,,,7.15a,12.15p,,
+95.2,"Lamont, Fla.|ACL_LAMONT_FL",0,E,,,7.40a,11.45a,,
+101.6,"Eridu, Fla.|ACL_ERIDU_FL",0,E,,,7.55a,11.10a,,
+112.7,"Secotan, Fla.|ACL_SECOTAN_FL",0,E,,,8.20a,10.45a,,
+117.7,"Perry, Fla.|ACL_PERRY_FL",1,E,4.23a,12.25a,8.30a,10.30a,9.00a,7.00p
+124.1,"Pinland, Fla.|ACL_PINLAND_FL",0,E,,,,,9.20a,6.35p
+128.5,"Athena, Fla.|ACL_ATHENA_FL",0,E,,,,,9.30a,6.25p
+134.7,"Carbur, Fla.|ACL_CARBUR_FL",0,E,,,,,9.45a,6.10p
+144.6,"Clara, Fla.|ACL_CLARA_FL",0,E,,,,,10.01a,5.45p
+151.7,"Hines, Fla.|ACL_HINES_FL",0,E,,,,,10.20a,5.25p
+161.8,"Cross City, Fla.|ACL_CROSS_CITY_FL",1,E,5.19a,11.25p,,,11.30a,5.00p
+171.4,"Old Town, Fla.|ACL_OLD_TOWN_FL",0,E,,,,,11.50a,3.45p
+173.1,"Wilcox, Fla.|ACL_WILCOX_FL",1,E,,,,,12.05p,3.30p
+224.4,"Dunnellon, Fla.|ACL_DUNNELLON_FL",1,E,6.39a,10.10p,,,,
+242.4,"Inverness, Fla.|ACL_INVERNESS_FL",1,E,7.03a,f9.39p,,,,
+271.2,"Trilby, Fla.|ACL_TRILBY_FL",1,E,ar 7.40a / lv 8.10a,ar 8.40p / lv 9.05p,,,,
+277.7,"Dade City, Fla.|ACL_DADE_CITY_FL",1,E,8.20a,8.30p,,,,
+288.1,"Zephyrhills, Fla.|ACL_ZEPHYRHILLS_FL",1,E,f8.36a,f8.16p,,,,
+315.3,"Tampa, Fla.|ACL_TAMPA_FL",1,E,9.25a,7.35p,,,,

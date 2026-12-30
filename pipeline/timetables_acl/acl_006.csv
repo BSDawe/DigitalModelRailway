@@ -1,0 +1,53 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="daily" kind=passenger
+#train col=c1 num=102 dir=up days="daily" kind=passenger
+#train col=c2 num=11 dir=down days="Mon,Tue,Fri" kind=passenger name="Dixie Flagler"
+#train col=c3 num=12 dir=up days="Wed,Sat" kind=passenger name="Dixie Flagler"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Atlanta, Ga.|LN_ATLANTA_GA",1,E,8.30a,7.30p,12.28a,8.30a
+13.4,"Ben Hill, Ga.|ACL_BEN_HILL_GA",0,E,f9.03a,f7.03p,,
+18.6,"Dungannon, Ga.|ACL_DUNGANNON_GA",0,E,f9.11a,f6.55p,,
+22.1,"Union City, Ga.|ACL_UNION_CITY_GA",0,E,f9.17a,f6.49p,,
+25.2,"Fife, Ga.|ACL_FIFE_GA",0,E,f9.22a,f6.44p,,
+30.9,"Tyrone, Ga.|ACL_TYRONE_GA",0,E,f9.31a,f6.35p,,
+35.4,"Aberdeen, Ga.|ACL_ABERDEEN_GA",0,E,f9.38a,f6.27p,,
+43.8,"Senoia, Ga.|ACL_SENOIA_GA",0,E,9.53a,6.12p,,
+49.3,"Haralson, Ga.|ACL_HARALSON_GA",0,E,f10.02a,f5.55p,,
+53.6,"Alvaton, Ga.|ACL_ALVATON_GA",0,E,f10.09a,f5.46p,,
+59.0,"Gay, Ga.|ACL_GAY_GA",0,E,10.18a,5.36p,,
+64.0,"Imlac, Ga.|ACL_IMLAC_GA",0,E,f10.26a,f5.28p,,
+67.9,"Woodbury, Ga.|ACL_WOODBURY_GA",0,E,10.34a,5.19p,,
+78.2,"Manchester, Ga.|ACL_MANCHESTER_GA",1,E,11.00a,5.00p,2.30a,6.25a
+85.9,"Woodland, Ga.|ACL_WOODLAND_GA",0,E,11.15a,4.40p,,
+96.0,"Talbotton, Ga.|ACL_TALBOTTON_GA",0,E,11.30a,4.24p,,
+103.8,"Junction City, Ga.|ACL_JUNCTION_CITY_GA",0,E,f11.41a,4.10p,,
+111.8,"Mauk, Ga.|ACL_MAUK_GA",0,E,f11.52a,f3.55p,,
+116.1,"Charing, Ga.|ACL_CHARING_GA",0,E,f11.59a,f3.44p,,
+121.1,"Rupert, Ga.|ACL_RUPERT_GA",0,E,12.06p,3.34p,,
+125.4,"Southland, Ga.|ACL_SOUTHLAND_GA",0,E,f12.12p,f3.25p,,
+128.5,"Ideal, Ga.|ACL_IDEAL_GA",0,E,12.17p,3.20p,,
+138.5,"Oglethorpe, Ga.|ACL_OGLETHORPE_GA",0,E,12.32p,3.00p,,
+140.1,"Montezuma, Ga.|ACL_MONTEZUMA_GA",1,E,12.44p,2.50p,,
+143.3,"Fields, Ga.|ACL_FIELDS_GA",0,E,f12.51p,f2.41p,,
+148.3,"Dooling, Ga.|ACL_DOOLING_GA",0,E,f1.01p,f2.34p,,
+150.8,"Byromville, Ga.|ACL_BYROMVILLE_GA",0,E,1.08p,2.28p,,
+155.6,"Lilly, Ga.|ACL_LILLY_GA",0,E,1.15p,2.22p,,
+161.7,"Vienna, Ga.|ACL_VIENNA_GA",1,E,1.24p,2.12p,,
+167.2,"Ross, Ga.|ACL_ROSS_GA",0,E,f1.31p,f2.02p,,
+171.3,"Cordele, Ga.|ACL_CORDELE_GA",1,E,1.40p,1.50p,f4.36a,f4.10a
+176.2,"Musselwhite, Ga.|ACL_MUSSELWHITE_GA",0,E,f1.55p,f1.42p,,
+182.6,"Hatley, Ga.|ACL_HATLEY_GA",0,E,f2.05p,f1.32p,,
+187.1,"Double Run, Ga.|ACL_DOUBLE_RUN_GA",0,E,f2.12p,f1.24p,,
+192.6,"Rebecca, Ga.|ACL_REBECCA_GA",0,E,2.21p,1.15p,,
+200.8,"Abba, Ga.|ACL_ABBA_GA",0,E,f2.35p,f1.00p,,
+208.2,"Fitzgerald, Ga.|ACL_FITZGERALD_GA",1,E,3.05p,12.35p,5.28a,3.19a
+217.3,"Osierfield, Ga.|ACL_OSIERFIELD_GA",0,E,f3.18p,f12.10p,,
+222.2,"Wray, Ga.|ACL_WRAY_GA",0,E,f3.25p,f12.02p,,
+225.3,"Ambrose, Ga.|ACL_AMBROSE_GA",0,E,3.31p,11.56a,,
+229.3,"Bushnell, Ga.|ACL_BUSHNELL_GA",0,E,f3.38p,f11.49a,,
+236.9,"Douglas, Ga.|ACL_DOUGLAS_GA",1,E,3.57p,11.25a,6.12a,2.38a
+250.0,"Nicholls, Ga.|ACL_NICHOLLS_GA",1,E,4.20p,11.07a,,
+253.3,"Sessoms, Ga.|ACL_SESSOMS_GA",0,E,4.27p,11.00a,,
+260.3,"Beach, Ga.|ACL_BEACH_GA",0,E,f4.38p,f10.46a,,
+264.3,"Bolen, Ga.|ACL_BOLEN_GA",0,E,f4.44p,f10.40a,,
+279.3,"Waycross, Ga.|ACL_WAYCROSS_GA",1,E,5.15p,10.10a,7.12a,1.43a

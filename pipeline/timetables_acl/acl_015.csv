@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger
+#train col=c1 num=5 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Goldsboro, N.C.|SOU_GOLDSBORO_NC",1,E,7.00a,8.24p
+9.9,"Bests, N.C.|ACL_BESTS_NC",0,E,f7.27a,f7.50p
+14.2,"La Grange, N.C.|ACL_LA_GRANGE_NC",0,E,7.42a,7.40p
+20.1,"Falling Creek, N.C.|ACL_FALLING_CREEK_NC",0,E,f7.56a,f7.24p
+24.2,"Hines Junction, N.C.|ACL_HINES_JUNCTION_NC",0,E,f8.03a,
+26.8,"Kinston, N.C.|ACL_KINSTON_NC",1,E,8.25a,7.03p
+35.5,"Dover, N.C.|ACL_DOVER_NC",0,E,8.43a,6.36p
+42.3,"Cove, N.C.|ACL_COVE_NC",0,E,8.55a,6.25p
+48.5,"Tuscarora, N.C.|ACL_TUSCARORA_NC",0,E,f9.05a,f6.15p
+58.8,"New Bern, N.C.|ACL_NEW_BERN_NC",1,E,ar 9.23a / lv 9.38a,ar 5.41p / lv 5.56p
+67.7,"Riverdale, N.C.|ACL_RIVERDALE_NC",0,E,f10.01a,f5.23p
+76.3,"Havelock, N.C.|ACL_HAVELOCK_NC",1,E,10.11a,5.08p
+78.3,"Cherry Point, N.C.|ACL_CHERRY_POINT_NC",1,E,10.21a,4.56p
+87.9,"Newport, N.C.|ACL_NEWPORT_NC",1,E,10.53a,4.25p
+98.0,"Morehead City, N.C.|ACL_MOREHEAD_CITY_NC",1,E,11.20a,4.00p

@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=434 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=433 dir=up days="daily" kind=mixed
+#train col=c2 num=435 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=432 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Altoona, Fla.|ACL_ALTOONA_FL",1,E,7.46a,,7.46a,
+2.8,"Umatilla, Fla.|ACL_UMATILLA_FL",1,E,7.54a,5.30p,7.38a,5.30p
+6.9,"Fort Mason, Fla.|ACL_FORT_MASON_FL",0,E,ar 8.06a / lv 8.07a,ar 5.18p / lv 5.20p,7.28a,5.45p
+8.8,"Eustis, Fla.|ACL_EUSTIS_FL",1,E,8.45a,4.45p,,
+13.3,"Tavares, Fla.|ACL_TAVARES_FL",1,E,9.00a,4.21p,,
+18.7,"Mount Dora, Fla.|ACL_MOUNT_DORA_FL",0,E,9.45a,4.06p,,
+24.2,"Sorrento, Fla.|ACL_SORRENTO_FL",0,E,10.00a,3.36p,,
+25.8,"Mount Plymouth, Fla.|ACL_MOUNT_PLYMOUTH_FL",0,E,10.06a,3.30p,,
+29.0,"Cassia, Fla.|ACL_CASSIA_FL",0,E,10.14a,3.20p,,
+37.3,"Sylvan Lake, Fla.|ACL_SYLVAN_LAKE_FL",0,E,10.40a,2.56p,,
+42.1,"Sanford, Fla.|ACL_SANFORD_FL",1,E,11.25a,2.40p,,

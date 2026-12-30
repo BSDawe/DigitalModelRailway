@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 42 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t58e_1x num= dir=down days="daily" kind=passenger
+#train col=t58e_3x num= dir=down days="daily" kind=passenger
+#train col=t58e_5x num= dir=down days="ex Sun" kind=passenger
+#train col=t58e_7x num= dir=down days="daily" kind=passenger
+#train col=t58e_9x num= dir=down days="ex Sun" kind=passenger
+#train col=t58e_11x num= dir=down days="ex Sun" kind=passenger
+#train col=t58w_2x num= dir=up days="daily" kind=passenger
+#train col=t58w_4x num= dir=up days="ex Sun" kind=passenger
+#train col=t58w_6x num= dir=up days="daily" kind=passenger
+#train col=t58w_8x num= dir=up days="daily" kind=passenger
+#train col=t58w_10x num= dir=up days="ex Sun" kind=passenger
+#train col=t58w_12x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,t58e_1x,t58e_3x,t58e_5x,t58e_7x,t58e_9x,t58e_11x,t58w_2x,t58w_4x,t58w_6x,t58w_8x,t58w_10x,t58w_12x
+0.0,"Kingsland, Ga.|ACL_KINGSLAND_GA",1,E,6.00a,7.35a,9.50a,2.00p,4.05p,10.00p,7.30a,9.12a,1.45p,4.00p,6.00p,11.30p
+11.0,"St. Marys, Ga.|ACL_ST_MARYS_GA",1,E,6.32a,8.05a,10.22a,2.32p,4.35p,10.29p,7.00a,8.45a,1.15p,3.30p,5.30p,10.30p

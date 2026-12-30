@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=123 dir=down days="daily" kind=passenger
+#train col=c1 num=122 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,9.00a,12.10a
+11.1,"Bessemer, Ala.|ACL_BESSEMER_AL",1,E,9.23a,11.37p
+17.6,"Parkwood, Ala.|ACL_PARKWOOD_AL",0,E,f9.35a,f11.22p
+25.5,"Pelham, Ala.|ACL_PELHAM_AL",1,E,9.50a,11.06p
+39.9,"Chelsea, Ala.|ACL_CHELSEA_AL",0,E,10.17a,10.36p
+46.2,"Westover, Ala.|ACL_WESTOVER_AL",0,E,f10.30a,f10.16p
+55.4,"Arkwright, Ala.|ACL_ARKWRIGHT_AL",0,E,f10.48a,f10.00p
+59.1,"Tallacoosa, Ala.|ACL_TALLACOOSA_AL",0,E,f10.56a,f9.46p
+65.6,"St. Ives, Ala.|ACL_ST_IVES_AL",0,E,f11.08a,f9.36p
+74.9,"Talladega, Ala.|ACL_TALLADEGA_AL",1,E,11.35a,9.10p
+89.0,"Weathers, Ala.|ACL_WEATHERS_AL",0,E,f12.10p,f8.46p
+92.9,"Erin, Ala.|ACL_ERIN_AL",0,E,f12.20p,f8.39p
+97.5,"Pyriton, Ala.|ACL_PYRITON_AL",0,E,12.30p,8.32p
+103.5,"Lineville, Ala.|ACL_LINEVILLE_AL",0,E,12.50p,8.20p
+112.4,"Cragford, Ala.|ACL_CRAGFORD_AL",0,E,1.10p,7.58p
+121.5,"Malone, Ala.|ACL_MALONE_AL",0,E,1.28p,7.40p
+127.9,"Wadley, Ala.|ACL_WADLEY_AL",1,E,1.43p,7.27p
+131.7,"Abanda, Ala.|ACL_ABANDA_AL",0,E,f1.50p,f7.20p
+142.0,"Roanoke, Ala.|ACL_ROANOKE_AL",1,E,2.15p,7.05p
+151.3,"Standing Rock, Ala.|ACL_STANDING_ROCK_AL",0,E,2.33p,6.45p
+156.1,"Abbottsford, Ga.|ACL_ABBOTTSFORD_GA",0,E,f2.43p,f6.36p
+160.0,"Pyne, Ga.|ACL_PYNE_GA",0,E,f2.51p,f6.30p
+166.3,"La Grange, Ga.|ACL_LA_GRANGE_GA",1,E,3.10p,6.20p
+172.9,"Knott, Ga.|ACL_KNOTT_GA",0,E,f3.25p,f5.55p
+179.9,"Stovall, Ga.|ACL_STOVALL_GA",0,E,3.40p,5.43p
+185.8,"Durand, Ga.|ACL_DURAND_GA",0,E,f3.50p,f5.34p
+191.1,"Warm Springs, Ga.|ACL_WARM_SPRINGS_GA",0,E,4.02p,5.24p
+197.1,"Manchester, Ga.|ACL_MANCHESTER_GA",1,E,4.15p,5.10p

@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t59w_1x num= dir=down days="daily" kind=passenger
+#train col=t59w_3x num= dir=down days="ex Sun" kind=passenger
+#train col=t59e_2x num= dir=up days="daily" kind=passenger
+#train col=t59e_4x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t59w_1x,t59w_3x,t59e_2x,t59e_4x
+0.0,"Vinegar Bend, Ala.|ACL_VINEGAR_BEND_AL",1,E,10.05a,5.45p,9.40a,5.25p
+17.0,"Leakesville, Miss.|ACL_LEAKESVILLE_MS",1,E,11.15a,6.55p,8.30a,4.15p

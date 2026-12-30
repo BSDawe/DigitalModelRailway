@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="daily" kind=passenger
+#train col=c1 num=52 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Sumter, S.C.|ACL_SUMTER_SC",1,E,6.50a,8.50p
+13.8,"Alcolu, S.C.|ACL_ALCOLU_SC",0,E,7.13a,8.15p
+17.8,"Manning, S.C.|ACL_MANNING_SC",0,E,7.21a,8.05p
+23.3,"Wilsons Mill, S.C.|ACL_WILSONS_MILL_SC",0,E,f7.30a,f7.54p
+27.3,"Foreston, S.C.|ACL_FORESTON_SC",0,E,f7.38a,f7.45p
+32.5,"Greeleyville, S.C.|ACL_GREELEYVILLE_SC",0,E,7.47a,7.36p
+40.3,"Lanes, S.C.|ACL_LANES_SC",1,E,ar 8.00a / lv 8.05a,ar 7.15p / lv 7.20p
+48.6,"St. Stephen, S.C.|ACL_ST_STEPHEN_SC",0,E,8.18a,7.00p
+55.5,"Bonneau, S.C.|ACL_BONNEAU_SC",0,E,8.28a,f6.47p
+64.0,"Moncks Corner, S.C.|ACL_MONCKS_CORNER_SC",1,E,8.39a,6.34p
+87.3,"Charleston, S.C.|ACL_CHARLESTON_SC",1,E,9.07a,5.55p

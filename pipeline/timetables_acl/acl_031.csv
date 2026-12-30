@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="daily" kind=passenger
+#train col=c1 num=65 dir=up days="daily" kind=passenger
+#train col=c2 num=59 dir=up days="daily" kind=passenger
+#train col=c3 num=64 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Columbia, S.C.|SOU_COLUMBIA_SC",1,E,5.30p,10.45p,9.20a,4.40a
+8.2,"Lykes, S.C.|ACL_LYKES_SC",0,E,f5.49p,f10.27p,f9.02a,f4.58a
+14.6,"Congaree, S.C.|ACL_CONGAREE_SC",0,E,f6.00p,f10.18p,f8.53a,f5.06a
+21.1,"Eastover, S.C.|ACL_EASTOVER_SC",0,E,f6.10p,10.07p,f8.42a,5.15a
+31.8,"Wedgefield, S.C.|ACL_WEDGEFIELD_SC",0,E,f6.35p,9.43p,f8.18a,5.37a
+41.8,"Sumter, S.C.|ACL_SUMTER_SC",1,E,7.00p,9.25p,8.00a,6.00a

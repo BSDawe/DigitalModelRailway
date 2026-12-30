@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=429 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=428 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sprague, Ala.|ACL_SPRAGUE_AL",1,E,8.15a,3.00p
+5.6,"Sellers, Ala.|ACL_SELLERS_AL",0,E,8.35a,2.40p
+12.4,"Lapine, Ala.|ACL_LAPINE_AL",0,E,9.05a,2.10p
+17.2,"Bradleyton, Ala.|ACL_BRADLEYTON_AL",0,E,9.20a,1.55p
+21.4,"Petrey, Ala.|ACL_PETREY_AL",0,E,9.35a,1.40p
+26.3,"Patsburg, Ala.|ACL_PATSBURG_AL",0,E,9.50a,1.25p
+32.3,"Luverne, Ala.|ACL_LUVERNE_AL",1,E,10.15a,1.00p

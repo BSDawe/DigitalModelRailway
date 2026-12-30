@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=291 dir=down days="daily" kind=passenger name="Champion - West Coast"
+#train col=c1 num=292 dir=up days="daily" kind=passenger name="Champion - West Coast"
+mile,station,principal,tz,c0,c1
+0.0,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,9.00a,5.30p
+70.9,"Burnetts Lake, Fla.|ACL_BURNETTS_LAKE_FL",1,E,10.26a,ar 3.52p / lv 3.55p
+130.0,"Dunnellon, Fla.|ACL_DUNNELLON_FL",1,E,11.39a,2.32p
+148.0,"Inverness, Fla.|ACL_INVERNESS_FL",1,E,12.01p,2.06p
+176.8,"Trilby, Fla.|ACL_TRILBY_FL",1,E,ar 12.33p / lv 12.35p,1.31p
+220.9,"Tarpon Springs, Fla.|ACL_TARPON_SPRINGS_FL",1,E,1.31p,12.37p
+231.2,"Dunedin, Fla.|ACL_DUNEDIN_FL",0,E,1.48p,12.20p
+234.4,"Clearwater, Fla.|ACL_CLEARWATER_FL",1,E,1.54p,12.14p
+235.4,"Belleair, Fla.|ACL_BELLEAIR_FL",0,E,2.02p,12.11p
+252.2,"St. Petersburg, Fla.|ACL_ST_PETERSBURG_FL",1,E,2.40p,11.40a

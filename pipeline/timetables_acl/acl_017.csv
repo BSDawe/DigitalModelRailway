@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="daily" kind=passenger
+#train col=c1 num=202 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Nicholls, Ga.|ACL_NICHOLLS_GA",1,E,4.45p,10.45a
+3.3,"Sessoms, Ga.|ACL_SESSOMS_GA",0,E,4.55p,10.33a
+7.0,"Guysie, Ga.|ACL_GUYSIE_GA",0,E,f5.04p,f10.25a
+10.8,"Alma, Ga.|ACL_ALMA_GA",0,E,5.16p,10.16a
+14.0,"Rockingham, Ga.|ACL_ROCKINGHAM_GA",0,E,f5.23p,f10.05a
+21.4,"Coffee, Ga.|ACL_COFFEE_GA",0,E,5.38p,9.48a
+25.9,"Mershon, Ga.|ACL_MERSHON_GA",0,E,5.47p,9.37a
+28.7,"Bristol, Ga.|ACL_BRISTOL_GA",0,E,5.53p,9.29a
+35.5,"Offerman, Ga.|ACL_OFFERMAN_GA",1,E,6.08p,9.13a
+46.2,"Hortense, Ga.|ACL_HORTENSE_GA",0,E,6.30p,8.50a
+49.5,"Needmore, Ga.|ACL_NEEDMORE_GA",0,E,f6.37p,f8.42a
+53.0,"Fendig, Ga.|ACL_FENDIG_GA",0,E,f6.44p,f8.34a
+57.2,"Browntown, Ga.|ACL_BROWNTOWN_GA",0,E,f6.53p,f8.25a
+63.1,"Thalmann, Ga.|ACL_THALMANN_GA",0,E,7.08p,8.05a
+75.2,"Southern Junction, Ga.|ACL_SOUTHERN_JUNCTION_GA",0,E,f7.33p,f7.45a
+81.0,"Brunswick, Ga.|ACL_BRUNSWICK_GA",1,E,8.10p,7.30a

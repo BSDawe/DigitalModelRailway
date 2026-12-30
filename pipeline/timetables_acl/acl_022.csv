@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=12 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Ashburn, Ga.|SOU_ASHBURN_GA",1,E,7.00a,2.35p
+5.4,"Hobby, Ga.|ACL_HOBBY_GA",0,E,f8.00a,f2.10p
+7.2,"Coverdale, Ga.|ACL_COVERDALE_GA",0,E,f8.05a,f2.05p
+9.1,"Terrell, Ga.|ACL_TERRELL_GA",0,E,f8.10a,f2.00p
+12.6,"Shingler, Ga.|ACL_SHINGLER_GA",0,E,f8.15a,f1.50p
+17.6,"Sylvester, Ga.|ACL_SYLVESTER_GA",1,E,8.35a,1.35p
+22.3,"Gorday, Ga.|ACL_GORDAY_GA",0,E,f8.47a,f1.15p
+24.8,"Alfords, Ga.|ACL_ALFORDS_GA",0,E,f8.52a,f1.10p
+26.8,"Parkerville, Ga.|ACL_PARKERVILLE_GA",0,E,f8.57a,f1.05p
+30.6,"Bridgeboro, Ga.|ACL_BRIDGEBORO_GA",1,E,9.24a,12.55p
+35.6,"Brest, Ga.|ACL_BREST_GA",0,E,f9.34a,f12.15p
+40.5,"Greenough, Ga.|ACL_GREENOUGH_GA",0,E,f9.49a,f12.05p
+43.4,"Duffee, Ga.|ACL_DUFFEE_GA",0,E,f9.54a,f11.55a
+45.7,"Adelaide, Ga.|ACL_ADELAIDE_GA",0,E,f9.59a,f11.50a
+50.0,"Camilla, Ga.|ACL_CAMILLA_GA",1,E,10.35a,11.35a

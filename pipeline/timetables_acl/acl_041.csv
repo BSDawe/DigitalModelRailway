@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 41 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=447 dir=down days="daily" kind=mixed
+#train col=c1 num=446 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fort Mason, Fla.|ACL_FORT_MASON_FL",1,E,5.45p,7.25a
+1.8,"Grand Island, Fla.|ACL_GRAND_ISLAND_FL",0,E,5.51p,7.13a
+5.3,"Lisbon, Fla.|ACL_LISBON_FL",0,E,6.00p,7.03a
+13.8,"Leesburg, Fla.|ACL_LEESBURG_FL",1,E,6.20p,6.45a

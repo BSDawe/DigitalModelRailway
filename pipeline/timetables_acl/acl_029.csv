@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="daily" kind=mixed
+#train col=c1 num=13 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Columbia (Gervais Street), S.C.|ACL_COLUMBIA_GERVAIS_STREET_SC",1,E,10.30a,7.15p
+9.0,"Irmo, S.C.|ACL_IRMO_SC",0,E,11.00a,6.50p
+16.5,"White Rock, S.C.|ACL_WHITE_ROCK_SC",0,E,f11.15a,f6.33p
+21.4,"Chapin, S.C.|ACL_CHAPIN_SC",0,E,11.32a,6.25p
+26.9,"Little Mountain, S.C.|ACL_LITTLE_MOUNTAIN_SC",0,E,11.48a,6.14p
+34.3,"Prosperity, S.C.|ACL_PROSPERITY_SC",1,E,12.10p,5.55p
+41.5,"Newberry, S.C.|ACL_NEWBERRY_SC",1,E,12.37p,5.35p
+58.0,"Goldville, S.C.|ACL_GOLDVILLE_SC",0,E,1.17p,4.42p
+63.9,"Clinton, S.C.|ACL_CLINTON_SC",1,E,1.44p,4.23p
+73.4,"Laurens, S.C.|ACL_LAURENS_SC",1,E,2.10p,3.45p

@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=55 dir=down days="daily" kind=passenger
+#train col=c1 num=54 dir=up days="daily" kind=passenger
+#train col=c2 num=51 dir=down days="daily" kind=passenger
+#train col=c3 num=50 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Wilmington, N.C.|ACL_WILMINGTON_NC",1,E,3.25p,12.10p,,
+19.0,"Delco, N.C.|ACL_DELCO_NC",0,E,4.01p,11.25a,,
+29.0,"Bolton, N.C.|ACL_BOLTON_NC",0,E,4.15p,11.05a,,
+36.0,"Lake Waccamaw, N.C.|ACL_LAKE_WACCAMAW_NC",0,E,4.25p,10.55a,,
+40.0,"Hallsboro, N.C.|ACL_HALLSBORO_NC",0,E,4.32p,10.46a,,
+46.0,"Whiteville, N.C.|ACL_WHITEVILLE_NC",1,E,4.42p,10.35a,,
+54.0,"Chadbourn, N.C.|ACL_CHADBOURN_NC",1,E,ar 4.50p / lv 5.00p,ar 10.15a / lv 10.25a,,
+59.0,"Cerro Gordo, N.C.|ACL_CERRO_GORDO_NC",0,E,5.09p,10.03a,,
+65.0,"Fair Bluff, N.C.|ACL_FAIR_BLUFF_NC",0,E,5.17p,9.52a,,
+74.0,"Nichols, S.C.|ACL_NICHOLS_SC",0,E,5.32p,9.35a,,
+81.0,"Mullins, S.C.|ACL_MULLINS_SC",1,E,5.45p,9.21a,,
+89.0,"Marion, S.C.|ACL_MARION_SC",1,E,6.02p,9.05a,,
+97.0,"Pee Dee, S.C.|ACL_PEE_DEE_SC",0,E,6.20p,8.50a,,
+109.6,"Florence, S.C.|ACL_FLORENCE_SC",1,E,ar 6.45p / lv 7.35p,ar 7.45a / lv 8.30a,6.05a,8.35p
+121.3,"Timmonsville, S.C.|ACL_TIMMONSVILLE_SC",0,E,7.52p,7.22a,6.23a,8.12p
+127.3,"Cartersville, S.C.|ACL_CARTERSVILLE_SC",0,E,f8.10p,f7.12a,f6.30a,f8.02p
+130.7,"Lynchburg, S.C.|ACL_LYNCHBURG_SC",0,E,8.20p,7.04a,6.35a,7.55p
+139.7,"Mayesville, S.C.|ACL_MAYESVILLE_SC",0,E,f8.35p,6.49a,6.55a,7.39p
+148.7,"Sumter, S.C.|ACL_SUMTER_SC",1,E,ar 8.55p / lv 9.20p,ar 6.10a / lv 6.35a,ar 7.10a / lv 7.30a,ar 7.05p / lv 7.25p
+163.3,"Pinewood, S.C.|ACL_PINEWOOD_SC",0,E,f9.43p,5.46a,f7.57a,f6.41p
+168.9,"Remini, S.C.|ACL_REMINI_SC",0,E,f9.53p,f5.36a,f8.07a,f6.30p
+178.8,"Creston, S.C.|ACL_CRESTON_SC",0,E,f10.10p,f5.14a,8.29a,6.07p
+183.6,"Cameron, S.C.|ACL_CAMERON_SC",0,E,f10.18p,5.06a,8.37a,5.58p
+193.4,"Orangeburg, S.C.|ACL_ORANGEBURG_SC",1,E,10.36p,4.52a,8.55a,5.43p
+198.2,"Cordova, S.C.|ACL_CORDOVA_SC",0,E,,f4.40a,f9.09a,f5.32p
+203.8,"Cope, S.C.|ACL_COPE_SC",0,E,f11.00p,f4.30a,f9.19a,f5.22p
+213.7,"Denmark, S.C.|ACL_DENMARK_SC",1,E,11.13p,4.17a,9.30a,5.10p
+220.6,"Hilda, S.C.|ACL_HILDA_SC",0,E,f11.25p,f4.05a,f9.42a,f4.56p
+227.8,"Barnwell, S.C.|ACL_BARNWELL_SC",1,E,11.37p,3.54a,9.54a,4.45p
+239.8,"Dunbarton, S.C.|ACL_DUNBARTON_SC",0,E,f11.54p,f3.36a,f10.12a,f4.26p
+248.1,"Robbins, S.C.|ACL_ROBBINS_SC",0,E,f12.15a,f3.20a,f10.30a,f4.10p
+277.8,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,1.10a,2.30a,11.30a,3.20p

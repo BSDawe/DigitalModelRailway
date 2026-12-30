@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="daily" kind=motor
+#train col=c1 num=34 dir=up days="daily" kind=motor
+#train col=c2 num=421 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=420 dir=up days="ex Sun" kind=mixed
+#train col=c4 num=35 dir=down days="Sun" kind=passenger
+#train col=c5 num=36 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Climax, Ga.|ACL_CLIMAX_GA",1,E,3.10a,12.45a,1.45p,12.30p,1.45p,12.30p
+2.0,"Otisca, Ga.|ACL_OTISCA_GA",0,E,f3.15a,f12.34a,1.53p,12.10p,f1.50p,f12.15p
+15.4,"Faceville, Ga.|ACL_FACEVILLE_GA",0,E,f3.41a,f12.12a,2.25p,11.20a,f2.16p,f11.35a
+32.2,"Chattahoochee, Fla.|ACL_CHATTAHOOCHEE_FL",1,E,4.10a,11.45p,3.15p,10.30a,2.45p,11.00a
