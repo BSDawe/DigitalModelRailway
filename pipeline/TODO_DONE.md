@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V574, 30 Dec 2026
+- [x] The Seaboard Air Line, joined at Richmond; the small railways up to the Gulf, Mobile & Ohio (Brendan).
+
 ## V573, 30 Dec 2026
 - [x] Duluth: the C. & N. W. depot, with the D. W. & P. (Brendan).
 

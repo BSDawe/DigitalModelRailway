@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=257 dir=down days="daily" kind=passenger
+#train col=c1 num=258 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Durant, Fla.|SAL_DURANT_FL",1,E,2.46p,10.08a
+6.9,"Boyette, Fla.|SAL_BOYETTE_FL",1,E,2.58p,9.58a
+11.6,"Balm, Fla.|SAL_BALM_FL",0,E,3.04p,9.51a
+15.5,"Wimauma, Fla.|SAL_WIMAUMA_FL",1,E,3.09p,9.46a
+21.1,"Willow, Fla.|SAL_WILLOW_FL",0,E,3.17p,9.37a
+27.4,"Parrish, Fla.|SAL_PARRISH_FL",0,E,3.27p,9.29a
+38.0,"Palmetto-Ellenton, Fla.|SAL_PALMETTO_ELLENTON_FL",0,E,3.45p,9.14a
+39.6,"Bradenton, Fla.|SAL_BRADENTON_FL",1,E,3.54p,9.08a
+42.9,"Oneco, Fla.|SAL_ONECO_FL",0,E,4.01p,9.02a
+50.5,"Sarasota, Fla.|SAL_SARASOTA_FL",1,E,4.25p,8.50a
+57.1,"Bee Ridge, Fla.|SAL_BEE_RIDGE_FL",1,E,4.45p,8.25a
+62.0,"Osprey, Fla.|SAL_OSPREY_FL",1,E,4.53p,8.17a
+67.2,"Laurel, Fla.|SAL_LAUREL_FL",1,E,5.01p,8.09a
+68.4,"Nokomis, Fla.|SAL_NOKOMIS_FL",1,E,5.04p,8.07a
+69.7,"Venice, Fla.|SAL_VENICE_FL",1,E,5.10p,8.05a

@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=45 dir=down days="ex Sun" kind=motor
+#train col=c1 num=43 dir=down days="daily" kind=motor
+#train col=c2 num=42 dir=up days="daily" kind=motor
+#train col=c3 num=44 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Columbia, Miss.|SAL_COLUMBIA_MS",1,E,2.45p,9.15a,8.55a,2.25p
+2.7,"West Columbia, Miss.|SAL_WEST_COLUMBIA_MS",0,E,2.55p,9.25a,8.45a,2.15p
+4.7,"Neb, Miss.|SAL_NEB_MS",0,E,3.02p,9.33a,8.37a,2.10p
+6.8,"Sumbax, Miss.|SAL_SUMBAX_MS",0,E,3.07p,9.38a,8.32a,2.05p
+9.3,"Hammage, Miss.|SAL_HAMMAGE_MS",0,E,3.14p,9.45a,8.25a,1.58p
+12.2,"Kokomo, Miss.|SAL_KOKOMO_MS",0,E,3.28p,9.57a,8.18a,1.49p
+17.3,"Knoxo, Miss.|SAL_KNOXO_MS",0,E,3.44p,10.10a,8.05a,1.32p
+19.5,"Carto, Miss.|SAL_CARTO_MS",0,E,3.49p,10.15a,8.00a,1.25p
+21.9,"Davo, Miss.|SAL_DAVO_MS",0,E,3.54p,10.20a,7.55a,1.20p
+23.8,"Tylertown, Miss.|SAL_TYLERTOWN_MS",0,E,4.00p,10.25a,7.50a,1.15p
+26.2,"Rushing, Miss.|SAL_RUSHING_MS",0,E,4.05p,10.30a,7.45a,1.10p
+28.4,"Mesa, Miss.|SAL_MESA_MS",0,E,4.10p,10.37a,7.39a,1.05p
+31.3,"Kioto, Miss.|SAL_KIOTO_MS",0,E,4.21p,10.44a,7.32a,12.58p
+33.1,"Vaughts, Miss.|SAL_VAUGHTS_MS",0,E,4.27p,10.48a,7.28a,12.53p
+34.1,"Conerly, Miss.|SAL_CONERLY_MS",0,E,4.30p,10.51a,7.25a,12.50p
+35.5,"Barto, Miss.|SAL_BARTO_MS",0,E,4.35p,10.55a,7.21a,12.46p
+36.6,"Beardens, Miss.|SAL_BEARDENS_MS",0,E,4.38p,10.58a,7.18a,12.43p
+39.8,"Jennings, Miss.|SAL_JENNINGS_MS",0,E,4.47p,11.06a,7.10a,12.35p
+41.8,"Pitts, Miss.|SAL_PITTS_MS",0,E,4.52p,11.10a,7.05a,12.31p
+44.1,"Fernwood, Miss.|IC_FERNWOOD_MS",1,E,5.00p,11.15a,7.00a,12.25p

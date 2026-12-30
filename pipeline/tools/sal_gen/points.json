@@ -1,0 +1,679 @@
+{
+"_pt": {
+"Richmond (Main Street Station)": [
+-77.429108,
+37.534256
+],
+"Savannah": [
+-81.100328,
+32.072711
+],
+"Jacksonville": [
+-81.672345,
+30.32695
+],
+"Atlanta (Terminal Station)": [
+-84.397529,
+33.753066
+],
+"Birmingham": [
+-86.798216,
+33.5222
+],
+"Montgomery": [
+-86.314283,
+32.380886
+],
+"Tampa": [
+-82.450667,
+27.953216
+],
+"Plant City": [
+-82.121,
+28.0157
+],
+"Ocala": [
+-82.135029,
+29.192837
+],
+"Durham": [
+-78.904881,
+35.99619
+],
+"Wilmington": [
+-77.951584,
+34.241688
+],
+"Chattahoochee": [
+-84.841235,
+30.685386
+],
+"Macon (Terminal Station)": [
+-83.62531,
+32.829917
+],
+"Oneida": [
+-84.51347,
+36.498253
+],
+"York (Southern)": [
+-88.298277,
+32.484476
+],
+"Fernwood": [
+-90.445768,
+31.187646
+],
+"Gracey": [
+-87.665152,
+36.87894
+],
+"Portsmouth": [
+-76.298906,
+36.830747
+],
+"Raleigh": [
+-78.6428,
+35.7886
+],
+"Miami": [
+-80.206391,
+25.795585
+],
+"Knoxville": [
+-83.9258,
+35.9592
+],
+"Mobile": [
+-88.051989,
+30.712025
+]
+},
+"_gid": {
+"Richmond (Main Street Station)": "CO_RICHMOND_MAIN_STREET_STATION_VA",
+"Savannah": "SOU_SAVANNAH_GA",
+"Jacksonville": "SOU_JACKSONVILLE_FL",
+"Atlanta (Terminal Station)": "CGA_ATLANTA_GA",
+"Birmingham": "SOU_BIRMINGHAM_AL",
+"Montgomery": "LN_MONTGOMERY_AL",
+"Tampa": "ACL_TAMPA_FL",
+"Plant City": "ACL_PLANT_CITY_FL",
+"Ocala": "ACL_OCALA_FL",
+"Durham": "NW_DURHAM_NC",
+"Wilmington": "ACL_WILMINGTON_NC",
+"Chattahoochee": "LN_CHATTAHOOCHEE_FL",
+"Macon (Terminal Station)": "CGA_MACON_GA",
+"Oneida": "SOU_ONEIDA_TN",
+"York (Southern)": "SOU_YORK_AL",
+"Fernwood": "IC_FERNWOOD_MS",
+"Gracey": "IC_GRACEY_KY"
+},
+"_names": {
+"York (Southern)": "York",
+"Abbeville (Ga.)": "Abbeville",
+"Edison (Ga.)": "Edison",
+"Franklinton (Ga.)": "Franklinton",
+"Montrose (N.C.)": "Montrose",
+"Columbia (Miss.)": "Columbia",
+"Pitts (Miss.)": "Pitts",
+"S p motor: @Columbia (Miss.)": "S p motor: @Columbia",
+"D a motor: @Columbia (Miss.)": "D a motor: @Columbia",
+"S a motor: @Columbia (Miss.)": "S a motor: @Columbia",
+"Seaboard (Ala.)": "Seaboard",
+"Mount Vernon (Ala.)": "Mount Vernon"
+},
+"_st": {
+"York (Southern)": "AL",
+"Abbeville (Ga.)": "GA",
+"Edison (Ga.)": "GA",
+"Franklinton (Ga.)": "GA",
+"Montrose (N.C.)": "NC",
+"Columbia (Miss.)": "MS",
+"Pitts (Miss.)": "MS",
+"S p motor: @Columbia (Miss.)": "MS",
+"D a motor: @Columbia (Miss.)": "MS",
+"S a motor: @Columbia (Miss.)": "MS",
+"Seaboard (Ala.)": "AL",
+"Mount Vernon (Ala.)": "AL",
+"Norlina": "NC",
+"Hamlet": "NC",
+"Savannah": "GA",
+"Jacksonville": "FL",
+"Paschall": "NC",
+"Kollocks": "SC",
+"Columbia": "SC",
+"Clyo": "GA",
+"Yulee": "FL",
+"Gross": "FL",
+"Kingsland": "GA",
+"Branchville": "VA",
+"Margarettsville": "NC",
+"Monroe": "NC",
+"Waxhaw": "NC",
+"Payne": "SC",
+"Van Wyck": "SC",
+"Calhoun Falls": "SC",
+"Heardmont": "GA",
+"Esom": "GA",
+"Borden Springs": "AL",
+"Gibson": "NC",
+"McColl": "SC",
+"Fletcher": "SC",
+"Levy": "SC",
+"Omaha": "GA",
+"McLendon": "AL",
+"Amsterdam": "GA",
+"Jamieson": "FL",
+"Laingkat": "GA",
+"Edison": "FL",
+"Mullins": "SC",
+"Georgetown": "SC",
+"Charleston": "SC",
+"Fairfax": "SC",
+"Seaboard": "NC",
+"Birmingham": "AL",
+"Dallas": "GA",
+"Auburn": "GA",
+"Clinton": "SC",
+"Athens": "GA",
+"Dillon": "SC"
+},
+"states": {
+"t01": "VA NC SC",
+"t01b": "VA NC",
+"t03": "SC GA FL",
+"t06": "FL",
+"t07": "FL",
+"t11": "FL",
+"t14": "FL",
+"t15": "FL",
+"t16": "FL",
+"t21": "NC",
+"t22": "SC",
+"t27": "NC SC GA AL",
+"t28": "NC SC GA",
+"t29": "NC",
+"t36": "GA AL",
+"t38": "NC",
+"t45": "FL",
+"t46": "GA FL",
+"t47": "FL",
+"t60": "GA",
+"t61": "GA",
+"t62": "NC",
+"t63": "KY",
+"t64": "TN",
+"t65": "MS",
+"t66": "TX",
+"t67": "AL",
+"t68": "AL",
+"t69": "TN",
+"t70": "TN"
+},
+"bases": {
+"t01": {
+"pt": {
+"Chester": [
+-77.453692,
+37.359174
+],
+"La Crosse": [
+-78.092685,
+36.698989
+],
+"Norlina": [
+-78.197579,
+36.444299
+],
+"Henderson": [
+-78.398863,
+36.329351
+],
+"Moncure": [
+-79.077111,
+35.62297
+],
+"Aberdeen": [
+-79.427428,
+35.130809
+],
+"Hamlet": [
+-79.69501,
+34.885713
+],
+"Columbia": [
+-81.038403,
+33.999561
+]
+}
+},
+"t01b": {
+"pt": {
+"Norlina": [
+-78.197579,
+36.444299
+]
+}
+},
+"t03": {
+"pt": {
+"Columbia": [
+-81.038403,
+33.999561
+],
+"Baldwin": [
+-81.974486,
+30.302034
+],
+"Starke": [
+-82.108302,
+29.944047
+],
+"Wildwood": [
+-82.040499,
+28.864953
+]
+}
+},
+"t06": {
+"pt": {
+"Wildwood": [
+-82.040499,
+28.864953
+],
+"Coleman": [
+-82.071033,
+28.800222
+],
+"West Lake Wales": [
+-81.6461,
+27.8882
+]
+}
+},
+"t07": {
+"pt": {
+"Wildwood": [
+-82.040499,
+28.864953
+],
+"Coleman": [
+-82.071033,
+28.800222
+],
+"Valrico": [
+-82.249,
+27.948
+],
+"St. Petersburg": [
+-82.678874,
+27.762715
+]
+}
+},
+"t11": {
+"pt": {
+"Baldwin": [
+-81.974486,
+30.302034
+],
+"Tallahassee": [
+-84.281045,
+30.432814
+]
+}
+},
+"t14": {
+"pt": {
+"Durant": [
+-82.187,
+27.909
+],
+"Venice": [
+-82.440798,
+27.102513
+]
+}
+},
+"t15": {
+"pt": {
+"Welcome": [
+-82.0957,
+27.8655
+],
+"Edison": [
+-82.066,
+27.865
+],
+"West Lake Wales": [
+-81.6461,
+27.8882
+]
+}
+},
+"t16": {
+"pt": {
+"Valrico": [
+-82.249,
+27.948
+],
+"Durant": [
+-82.187,
+27.909
+],
+"Welcome": [
+-82.0957,
+27.8655
+],
+"Edison": [
+-82.066,
+27.865
+],
+"Port Boca Grande": [
+-82.260438,
+26.723398
+]
+}
+},
+"t21": {
+"pt": {
+"Henderson": [
+-78.398863,
+36.329351
+]
+}
+},
+"t22": {
+"pt": {
+"Andrews": [
+-79.556055,
+33.451078
+],
+"Georgetown": [
+-79.295661,
+33.37553
+]
+}
+},
+"t27": {
+"pt": {
+"Hamlet": [
+-79.69501,
+34.885713
+],
+"Rockingham": [
+-79.776266,
+34.935975
+],
+"Pee Dee": [
+-79.891,
+34.936
+],
+"Lilesville": [
+-79.983598,
+34.969493
+],
+"Wadesboro": [
+-80.07203,
+34.976154
+],
+"Polkton": [
+-80.201453,
+35.005685
+],
+"Marshville": [
+-80.366225,
+34.987794
+],
+"Wingate": [
+-80.448819,
+34.983355
+],
+"Monroe": [
+-80.549835,
+34.985322
+],
+"Chester": [
+-81.217599,
+34.708599
+]
+}
+},
+"t28": {
+"pt": {
+"Hamlet": [
+-79.69501,
+34.885713
+],
+"Andrews": [
+-79.556055,
+33.451078
+]
+}
+},
+"t29": {
+"pt": {
+"Moncure": [
+-79.077111,
+35.62297
+],
+"Pittsboro": [
+-79.17271,
+35.71983
+]
+}
+},
+"t36": {
+"pt": {
+"Pembroke": [
+-81.623221,
+32.13557
+],
+"Vidalia": [
+-82.412977,
+32.219226
+]
+}
+},
+"t38": {
+"pt": {
+"Pembroke": [
+-79.193794,
+34.681955
+],
+"Hamlet": [
+-79.69501,
+34.885713
+],
+"Rockingham": [
+-79.776266,
+34.935975
+],
+"Pee Dee": [
+-79.891,
+34.936
+],
+"Lilesville": [
+-79.983598,
+34.969493
+],
+"Wadesboro": [
+-80.07203,
+34.976154
+],
+"Polkton": [
+-80.201453,
+35.005685
+],
+"Marshville": [
+-80.366225,
+34.987794
+],
+"Wingate": [
+-80.448819,
+34.983355
+],
+"Monroe": [
+-80.549835,
+34.985322
+],
+"Rutherfordton": [
+-81.942149,
+35.365734
+]
+}
+},
+"t45": {
+"pt": {
+"Starke": [
+-82.108302,
+29.944047
+],
+"La Crosse": [
+-82.406,
+29.848
+],
+"Bell": [
+-82.8626,
+29.7558
+]
+}
+},
+"t46": {
+"pt": {
+"Cuthbert": [
+-84.797643,
+31.770822
+],
+"Tallahassee": [
+-84.281045,
+30.432814
+]
+}
+},
+"t47": {
+"pt": {
+"Wildwood": [
+-82.040499,
+28.864953
+],
+"Orlando": [
+-81.38087,
+28.544432
+]
+}
+},
+"t60": {
+"pt": {
+"Vidalia": [
+-82.412977,
+32.219226
+]
+}
+},
+"t61": {
+"pt": {
+"Waynesboro": [
+-82.016939,
+33.098863
+]
+}
+},
+"t62": {
+"pt": {
+"Aberdeen": [
+-79.427428,
+35.130809
+],
+"Fayetteville": [
+-78.882932,
+35.052579
+]
+}
+},
+"t63": {
+"pt": {
+"Cadiz": [
+-87.833712,
+36.86743
+]
+}
+},
+"t64": {
+"pt": {
+"Sevierville": [
+-83.561867,
+35.866416
+]
+}
+},
+"t65": {
+"pt": {
+"Columbia (Miss.)": [
+-89.838109,
+31.25013
+]
+}
+},
+"t66": {
+"pt": {
+"Marjorie": [
+-97.080551,
+30.635362
+],
+"Sandow": [
+-97.068792,
+30.555784
+]
+}
+},
+"t67": {
+"pt": {
+"Reform": [
+-88.015625,
+33.378255
+],
+"York": [
+-88.303552,
+32.484938
+]
+}
+},
+"t68": {
+"pt": {
+"York": [
+-88.303552,
+32.484938
+]
+}
+},
+"t69": {
+"pt": {
+"Beech Fork": [
+-84.332488,
+36.237846
+],
+"Clinchmore": [
+-84.279022,
+36.216478
+]
+}
+},
+"t70": {
+"pt": {
+"Clinchmore": [
+-84.279022,
+36.216478
+],
+"Beech Fork": [
+-84.332488,
+36.237846
+],
+"Fork Mountain": [
+-84.428506,
+36.124368
+]
+}
+}
+}
+}

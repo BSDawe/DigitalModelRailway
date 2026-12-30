@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Marjorie, Tex.|SAL_MARJORIE_TX",1,E,4.10p,3.56p
+1.8,"Stalty, Tex.|SAL_STALTY_TX",0,E,4.22p,3.43p
+2.6,"Hill Top, Tex.|SAL_HILL_TOP_TX",0,E,4.37p,3.33p
+6.0,"Sandow, Tex.|SAL_SANDOW_TX",1,E,4.40p,3.30p

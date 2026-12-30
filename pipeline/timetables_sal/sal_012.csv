@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=18 dir=down days="daily" kind=passenger
+#train col=c1 num=17 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Macon (Terminal Station), Ga.|CGA_MACON_GA",1,E,7.00a,2.55p
+5.0,"Smithsonia, Ga.|SAL_SMITHSONIA_GA",0,E,7.15a,2.32p
+7.0,"Franklinton, Ga.|SAL_FRANKLINTON_GA",0,E,7.19a,2.29p
+9.4,"Dry Branch, Ga.|SAL_DRY_BRANCH_GA",0,E,7.23a,2.25p
+15.5,"Fitzpatrick, Ga.|SAL_FITZPATRICK_GA",0,E,7.38a,2.13p
+22.9,"Jeffersonville, Ga.|SAL_JEFFERSONVILLE_GA",0,E,7.51a,2.00p
+31.2,"Danville, Ga.|SAL_DANVILLE_GA",0,E,8.06a,1.44p
+32.2,"Allentown, Ga.|SAL_ALLENTOWN_GA",0,E,8.09a,1.40p
+37.5,"Montrose, Ga.|SAL_MONTROSE_GA",0,E,8.17a,1.30p
+42.4,"Dudley, Ga.|SAL_DUDLEY_GA",0,E,8.27a,1.21p
+45.3,"Shewmake, Ga.|SAL_SHEWMAKE_GA",0,E,8.32a,1.16p
+48.2,"Moores, Ga.|SAL_MOORES_GA",0,E,8.37a,1.11p
+53.5,"Dublin, Ga.|SAL_DUBLIN_GA",1,E,9.00a,1.00p
+59.1,"Catlin, Ga.|SAL_CATLIN_GA",0,E,9.12a,12.41p
+63.1,"Minter, Ga.|SAL_MINTER_GA",0,E,9.20a,12.35p
+68.0,"Rockledge, Ga.|SAL_ROCKLEDGE_GA",0,E,9.30a,12.25p
+69.8,"Orland, Ga.|SAL_ORLAND_GA",0,E,9.34a,12.22p
+76.2,"Soperton, Ga.|SAL_SOPERTON_GA",1,E,9.50a,12.11p
+80.8,"Tarrytown, Ga.|SAL_TARRYTOWN_GA",0,E,9.58a,12.01p
+84.0,"Kibbee, Ga.|SAL_KIBBEE_GA",0,E,10.03a,11.54a
+92.3,"Vidalia, Ga.|SAL_VIDALIA_GA",1,E,10.20a,11.40a

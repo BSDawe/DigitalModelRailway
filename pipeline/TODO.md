@@ -44,8 +44,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## V561 (Richmond, Fredericksburg & Potomac)
 
-- [ ] The Seaboard south from Richmond to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
-- [ ] Seaboard: join its trains at Richmond (Main Street) when it comes in; the Norfolk connections likewise.
 - [ ] Chicago & North Western suburban trains (Brendan, 30 Dec 2026): the Guide leaves nearly all of them out on the West line (Galena Division, to Geneva) and the Northwest line (Wisconsin Division, to Crystal Lake and Harvard); on the North line (Milwaukee Division) the 37 "Additional Trains" Chicago - Waukegan have estimated stops, and any that turned back short of Waukegan are missing.
   Wanted: the division suburban folders, 1948, or 1947 - 1949 as a stand-in. Leads: Northwestern University Library, "Galena division suburban service, 1st ed, 1948" (catalogue only seen; also 1947 and 1949 editions); edgewaterhistory.org, C. & N. W. timetables, Nov. 30, 1949 (Oct. 5, 1948 "to be added"); jonroma.net/rail/ptt, Wisconsin Division, Dec. 20, 1959 (stations only). When in: the folder's trains replace the estimated X trains of tools/cnw_gen/tables8.txt.
 - [ ] Chicago & North Western (V572): which stations it shared (Sioux City with the Illinois Central? Fremont and Norfolk with the Union Pacific? Negaunee, Ishpeming, Merrillan?); Trempealeau - Galesville has no track on file; the numbers in columns with several (Tables 42, 44, 46); the second stations at Kaukauna and Appleton; pier of the Moore-McCormack Lines at New York (32, Claude's).
@@ -75,7 +73,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
-- [ ] The Guide's railways after the B.&O. in order; the C.&N.W., S.A.L. and others are not on the map.
+- [ ] Seaboard (V574), to look at when convenient: Wilmington, Plant City, Ocala, Montgomery as shared stations; the St. Petersburg trace, about 2 miles shorter than the timetable; the straight 0.4 mile at Tallahassee between the Cuthbert line and the main line.
+- [ ] With the Gulf, Mobile & Ohio: Foxworth - Columbia, Miss. (Fernwood, Columbia & Gulf trains) in its colour.
+- [ ] The Guide's railways after the B.&O. in order; next the Gulf, Mobile & Ohio.
 - [ ] Southern: traces for the dashed links (Savannah, Charleston and Mobile stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on

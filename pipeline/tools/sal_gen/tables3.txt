@@ -1,0 +1,77 @@
+# the small railways of these pages: each with its own table number
+= T60 Macon, Dublin & Savannah: Macon - Vidalia
+0 Macon (Terminal Station);5.0 Smithsonia;7.0 Franklinton (Ga.);9.4 Dry Branch;15.5 Fitzpatrick;22.9 Jeffersonville;31.2 Danville;32.2 Allentown;37.5 Montrose;42.4 Dudley;45.3 Shewmake;48.2 Moores;53.5 Dublin;59.1 Catlin;63.1 Minter;68.0 Rockledge;69.8 Orland;76.2 Soperton;80.8 Tarrytown;84.0 Kibbee;92.3 Vidalia
+> t60s
+18 D a: @Macon (Terminal Station) 7.00 7.15 7.19 7.23 7.38 7.51 8.06 8.09 8.17 8.27 8.32 8.37 9.00 9.12 9.20 9.30 9.34 9.50 9.58 10.03 10.20
+> t60n up
+17 D a: @Macon (Terminal Station) 2.55 2.32 2.29 2.25 2.13 2.00 1.44 1.40 1.30 1.21 1.16 1.11 1.00 12.41 12.35 12.25 12.22 12.11 12.01 11.54 11.40
+= T61 Savannah & Atlanta: Savannah - Waynesboro
+0 Savannah;24.4 Springfield;43.4 Newington;48.9 Hunter;57.5 Sylvania;67.9 Hilltonia;71.6 Millhaven;78.0 Sardis;85.4 Alexander;96.1 Waynesboro
+> t61s
+M101 S a: @Savannah 7.00 8.10 9.05 9.15 9.45 10.10 10.30 11.15 11.30 11.50
+> t61n up
+M102 S a: @Savannah 2.00 12.40 11.55 11.37 11.15 10.35 10.20 10.00 8.50 8.30
+= T62 Aberdeen & Rockfish: Aberdeen - Fayetteville
+0 Aberdeen;5 Ashley Heights;9 Sanatorium;10 Montrose (N.C.);13 Timberland;19 Raeford;24 Dundarrach;26 Arabia;30 Rockfish;36 Clifdale;40 Skibo;45 Fayetteville
+> t62s
+38 S a motor: @Aberdeen 8.50 9.03 9.12 9.17 9.24 9.36 9.47 9.53 10.02 10.18 10.27 10.45
+> t62n up
+41 S p motor: @Aberdeen 5.55 5.42 5.37 5.34 5.27 5.17 5.04 4.59 4.50 4.32 4.27 4.12
+= T63 Cadiz Railroad: Cadiz - Gracey
+!C
+0 Cadiz;10 Gracey
+> t63s
+X1 S a: Cadiz 7.00;Gracey 7.30
+> t63n up
+X2 S a: Cadiz 8.30;Gracey 8.00
+= T64 Smoky Mountain Railroad: Knoxville - Sevierville
+0 Knoxville;30 Sevierville
+> t64s
+X1 S a: Knoxville 6.30;Sevierville 9.00
+> t64n up
+X2 S p: Knoxville 3.00;Sevierville 12.00
+= T65 Fernwood, Columbia & Gulf: Columbia - Fernwood
+!C
+0 Columbia (Miss.);2.70 West Columbia;4.72 Neb;6.85 Sumbax;9.35 Hammage;12.25 Kokomo;17.30 Knoxo;19.52 Carto;21.87 Davo;23.84 Tylertown;26.22 Rushing;28.41 Mesa;31.29 Kioto;33.14 Vaughts;34.14 Conerly;35.54 Barto;36.60 Beardens;39.81 Jennings;41.81 Pitts (Miss.);44.14 Fernwood
+> t65w
+45 S p motor: @Columbia (Miss.) 1.45 1.55 2.02 2.07 2.14 2.28 2.44 2.49 2.54 3.00 3.05 3.10 3.21 3.27 3.30 3.35 3.38 3.47 3.52 4.00
+43 D a motor: @Columbia (Miss.) 8.15 8.25 8.33 8.38 8.45 8.57 9.10 9.15 9.20 9.25 9.30 9.37 9.44 9.48 9.51 9.55 9.58 10.06 10.10 10.15
+> t65e up
+42 D a motor: @Columbia (Miss.) 7.55 7.45 7.37 7.32 7.25 7.18 7.05 7.00 6.55 6.50 6.45 6.39 6.32 6.28 6.25 6.21 6.18 6.10 6.05 6.00
+44 S a motor: @Columbia (Miss.) 1.25 1.15 1.10 1.05 12.58 12.49 12.32 12.25 12.20 12.15 12.10 12.05 11.58 11.53 11.50 11.46 11.43 11.35 11.31 11.25
+= T66 Rockdale, Sandow & Southern: Marjorie - Sandow
+!C
+0 Marjorie;1.8 Stalty;2.6 Hill Top;6.0 Sandow
+> t66s
+1 S p: Marjorie 3.10;Stalty 3.22;Hill Top 3.37;Sandow 3.40
+> t66n up
+2 S p: Marjorie 2.56;Stalty 2.43;Hill Top 2.33;Sandow 2.30
+= T67 Alabama, Tennessee & Northern: Reform - York
+!C
+0 Reform;10 Carrollton;20 Aliceville;28 Cochrane;33 Dancy;37 Panola;44 Geiger;54 Emelle;62 Boyd;71 York;71.4 York (Southern)
+> t67s
+1-a D p: @Reform 5.40 6.03 6.27 6.43 6.53 7.03 7.18 7.42 7.58 8.20 8.30
+> t67n up
+2-b D p: @Reform 5.15 4.53 4.29 4.13 4.03 3.53 3.38 3.14 2.58 2.35 2.30
+= T68 Alabama, Tennessee & Northern: York - Mobile
+!C
+70.6 York (Southern);71 York;81 Ward;86 Halsell;90 Cromwell;94 Lisman;98 Riderwood;103 West Butler;105 Land;108 Bogueloosa;114 Toxey;117 Gilbertown;121 Souwilpa;124 Bolinger;125 Silas;129 Cullomburg;135 Millry;142 Yarbo;145 Jordan;148 Chatom;156 Tibbie;161 Seaboard (Ala.);171 Summit;177 Fairford;181 Calvert;185 Mount Vernon (Ala.);190 Bucks;204 Saraland;208 Chickasaw;214 Mobile
+> t68s
+1-b D p: @York (Southern) 2.05 2.15 2.35 2.46 2.56 3.05 3.14 3.27 3.33 3.40 3.52 3.59 4.08 4.17 4.20 4.30 4.42 4.57 5.07 5.14 5.31 5.42 6.03 6.16 6.24 6.33 6.42 7.07 7.17 7.30
+> t68n up
+2-a D a: @York (Southern) 1.02 1.00 12.42 12.29 12.19 12.10 12.01 11.48 11.42 11.35 11.23 11.16 11.07 10.58 10.55 10.45 10.33 10.18 10.08 10.01 9.44 9.33 9.12 8.59 8.51 8.42 8.33 8.08 7.58 7.45
+= T69 Tennessee Railroad: Oneida - Clinchmore
+# miles are printed for Cordell, Norma, Montgomery Junction, Smoky Junction, Nicks Creek and Beech Fork; the others by the track
+!C
+0 Oneida;4.5 Stanley Junction;9 Newtown;13 Winona;16 Cordell;18.5 Bull Creek;22 Norma;23 Montgomery Junction;27 Smoky Junction;30 Nicks Creek;31.5 Brookside;33 Beech Fork;37 Clinchmore
+> t69s
+1-a S a: @Oneida 7.45 8.00 8.14 8.28 8.38 8.45 9.00 9.03 9.18 9.25 9.32 9.40 10.00
+> t69n up
+2 S p: @Oneida 2.15 1.57 1.43 1.29 1.19 1.12 12.57 12.54 12.39 12.32 12.25 12.17
+= T70 Tennessee Railroad: Clinchmore - Fork Mountain
+!C
+29 Clinchmore;33 Beech Fork;35.5 Elijah's Fork;38 Charlie's Branch;40 Rosedale;41 Morco;42 Sagamore;45 Fork Mountain
+> t70s
+1-b S a: @Clinchmore 10.00 10.20 10.30 10.36 10.43 10.55 10.57 11.07
+> t70n up
+2-a S a: @Beech Fork 12.17 12.07 12.01 11.54 11.42 11.40 11.30

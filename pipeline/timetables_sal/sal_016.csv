@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Oneida, Tenn.|SOU_ONEIDA_TN",1,E,8.45a,3.15p
+4.5,"Stanley Junction, Tenn.|SAL_STANLEY_JUNCTION_TN",0,E,9.00a,2.57p
+9.0,"Newtown, Tenn.|SAL_NEWTOWN_TN",0,E,9.14a,2.43p
+13.0,"Winona, Tenn.|SAL_WINONA_TN",0,E,9.28a,2.29p
+16.0,"Cordell, Tenn.|SAL_CORDELL_TN",0,E,9.38a,2.19p
+18.5,"Bull Creek, Tenn.|SAL_BULL_CREEK_TN",0,E,9.45a,2.12p
+22.0,"Norma, Tenn.|SAL_NORMA_TN",0,E,10.00a,1.57p
+23.0,"Montgomery Junction, Tenn.|SAL_MONTGOMERY_JUNCTION_TN",0,E,10.03a,1.54p
+27.0,"Smoky Junction, Tenn.|SAL_SMOKY_JUNCTION_TN",0,E,10.18a,1.39p
+30.0,"Nicks Creek, Tenn.|SAL_NICKS_CREEK_TN",0,E,10.25a,1.32p
+31.5,"Brookside, Tenn.|SAL_BROOKSIDE_TN",0,E,10.32a,1.25p
+33.0,"Beech Fork, Tenn.|SAL_BEECH_FORK_TN",0,E,10.40a,1.17p
+37.0,"Clinchmore, Tenn.|SAL_CLINCHMORE_TN",1,E,11.00a,

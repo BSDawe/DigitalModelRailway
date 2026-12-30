@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=36 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Andrews, S.C.|SAL_ANDREWS_SC",1,E,2.45p,12.35p
+4.7,"Kent, S.C.|SAL_KENT_SC",0,E,2.55p,12.20p
+5.4,"Olin, S.C.|SAL_OLIN_SC",0,E,2.57p,12.18p
+13.3,"Graves, S.C.|SAL_GRAVES_SC",0,E,3.10p,12.03p
+16.7,"Georgetown, S.C.|SAL_GEORGETOWN_SC",1,E,3.20p,11.55a

@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"York, Ala.|SOU_YORK_AL",1,E,3.05p,2.02p
+0.4,"York, Ala.|SAL_YORK_AL",0,E,3.15p,2.00p
+10.4,"Ward, Ala.|SAL_WARD_AL",0,E,3.35p,1.42p
+15.4,"Halsell, Ala.|SAL_HALSELL_AL",0,E,3.46p,1.29p
+19.4,"Cromwell, Ala.|SAL_CROMWELL_AL",0,E,3.56p,1.19p
+23.4,"Lisman, Ala.|SAL_LISMAN_AL",0,E,4.05p,1.10p
+27.4,"Riderwood, Ala.|SAL_RIDERWOOD_AL",0,E,4.14p,1.01p
+32.4,"West Butler, Ala.|SAL_WEST_BUTLER_AL",0,E,4.27p,12.48p
+34.4,"Land, Ala.|SAL_LAND_AL",0,E,4.33p,12.42p
+37.4,"Bogueloosa, Ala.|SAL_BOGUELOOSA_AL",0,E,4.40p,12.35p
+43.4,"Toxey, Ala.|SAL_TOXEY_AL",0,E,4.52p,12.23p
+46.4,"Gilbertown, Ala.|SAL_GILBERTOWN_AL",0,E,4.59p,12.16p
+50.4,"Souwilpa, Ala.|SAL_SOUWILPA_AL",0,E,5.08p,12.07p
+53.4,"Bolinger, Ala.|SAL_BOLINGER_AL",0,E,5.17p,11.58a
+54.4,"Silas, Ala.|SAL_SILAS_AL",0,E,5.20p,11.55a
+58.4,"Cullomburg, Ala.|SAL_CULLOMBURG_AL",0,E,5.30p,11.45a
+64.4,"Millry, Ala.|SAL_MILLRY_AL",0,E,5.42p,11.33a
+71.4,"Yarbo, Ala.|SAL_YARBO_AL",0,E,5.57p,11.18a
+74.4,"Jordan, Ala.|SAL_JORDAN_AL",0,E,6.07p,11.08a
+77.4,"Chatom, Ala.|SAL_CHATOM_AL",0,E,6.14p,11.01a
+85.4,"Tibbie, Ala.|SAL_TIBBIE_AL",0,E,6.31p,10.44a
+90.4,"Seaboard, Ala.|SAL_SEABOARD_AL",0,E,6.42p,10.33a
+100.4,"Summit, Ala.|SAL_SUMMIT_AL",0,E,7.03p,10.12a
+106.4,"Fairford, Ala.|SAL_FAIRFORD_AL",0,E,7.16p,9.59a
+110.4,"Calvert, Ala.|SAL_CALVERT_AL",0,E,7.24p,9.51a
+114.4,"Mount Vernon, Ala.|SAL_MOUNT_VERNON_AL",0,E,7.33p,9.42a
+119.4,"Bucks, Ala.|SAL_BUCKS_AL",0,E,7.42p,9.33a
+133.4,"Saraland, Ala.|SAL_SARALAND_AL",1,E,8.07p,9.08a
+137.4,"Chickasaw, Ala.|SAL_CHICKASAW_AL",1,E,8.17p,8.58a
+143.4,"Mobile, Ala.|SAL_MOBILE_AL",1,E,8.30p,8.45a

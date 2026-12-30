@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 December 2026 (Version 573). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 December 2026 (Version 574). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -165,6 +165,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `nc_build` | nc_001 ... nc_010 (Nashville, Chattanooga & St. Louis) | ln_build, sou_build, ic_build, ssw_build | tools/nc_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/nc_lines.py > timetables_nc/; traces/nc/ (tools/nc_import.py, tools/nc_hosts.py) |
 | `wpr_build` | wpr_001 ... wpr_006 (West Point Route: Atlanta & West Point and Western Railway of Alabama; Georgia Railroad) | cofg_build, sou_build, ln_build | tools/wpr_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/wpr_lines.py > timetables_wpr/; traces/wpr/ (tools/wpr_import.py, tools/wpr_hosts.py, which also gives cofg_build its way East Point - Atlanta) |
 | `acl_build` | acl_001 ... (Atlantic Coast Line; Charleston & Western Carolina, Columbia, Newberry & Laurens, Clinchfield, Georgia Northern, Georgia, Ashburn, Sylvester & Camilla, Albany & Northern, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama, Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western, Florida East Coast) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build | tools/acl_gen/tables1 - 3.txt > gen.py > pts.py > make_lines.py > tools/acl_lines.py (ROAD: which table is whose) > timetables_acl/; traces/acl/ (tools/acl_import.py: KMZs and state maps, tools/acl_hosts.py). Trip ids ACLR-n: rfp_build has ACL-n |
+| `sal_build` | sal_001 ... sal_029 (Seaboard Air Line; Macon, Dublin & Savannah, Savannah & Atlanta, Aberdeen & Rockfish, Cadiz, Smoky Mountain, Fernwood, Columbia & Gulf, Rockdale, Sandow & Southern, Alabama, Tennessee & Northern, Tennessee Railroad) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build, acl_build, ln_build | tools/sal_gen/tables1 - 3.txt > gen.py > pts.py (points.json, principal.txt; hand.json) > make_lines.py > tools/sal_lines.py > timetables_sal/; traces/sal/ (tools/sal_import.py KMZs, tools/sal_hosts.py) |
 | `cnw_build` | cnw_001 ... cnw_101 (Chicago & North Western; Chicago, St. Paul, Minneapolis & Omaha), kind x | up_build, sk_build, cbq_build, milw_build, ri_build, gnmw_build, wab_build | tools/cnw_gen/tables1 - 8.txt > gen.py > pts.py (points.json, principal.txt; hand.json: points by hand, 'base|station' for one table) > make_lines.py > tools/cnw_lines.py > timetables_cnw/; traces/cnw/system/ (tools/cnw_sys_import.py KMZ, tools/cnw_hosts.py) |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
@@ -409,7 +410,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Ships**: a ship is a passenger service if it was advertised for passengers, including passenger-carrying freighters (12 passengers);
   freighters not advertised that way are left out. No need to search for more of them. (V169 - V170)
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
-- **"Motor" in a timetable** (Brendan, 24 Dec 2026): a train printed "Motor" (or with the page's motor sign) is drawn as a motor train.
+- **"Motor" in a timetable** (Brendan, 24 Dec 2026): a train printed "Motor" (or with the page's motor sign) is drawn as a motor train. "Rail-Bus" too (Brendan, 30 Dec 2026, Aberdeen & Rockfish), unless it is plainly a bus connection.
 - **Several numbers over one column** (Brendan, 24 Dec 2026): generally several trains, each under its own number, cut where the number changes and joined; sometimes one train over two railways. Never one train headed "13-14-113".
 - **Motor trains by wires** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
 - **Transcribing by agents** (24 Dec 2026, the Santa Fe): one agent a page or group of small tables, all writing one checked text form (tools/atsf_gen/FORMAT.md), took about five minutes for 38 pages; condensed tables read apart are the check. Only when he asks for agents.
@@ -506,6 +507,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 574: the Seaboard Air Line (sal_build, 29 lines, 84 trains) with the Macon, Dublin & Savannah and eight short lines, joined to New York and New Orleans.
 - 573: Duluth: the C. & N. W.'s own depot on Brendan's trace, the D. W. & P. (C. N.) trains into it instead of Union Depot.
 - 572: the Chicago & North Western System with the Omaha Road (cnw_build, 97 lines, 404 trains), the Union Pacific's trains Chicago - Omaha and the Mountaineer among them; the S.S. Brazil (Moore-McCormack Lines).
 - 571: the steamers: the Old Bay Line no longer into the creeks below Baltimore, the U.S. steamer courses rounded, the S.S. Corsair to Alaska (Pacific Cruise Lines).

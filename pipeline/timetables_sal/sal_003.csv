@@ -1,0 +1,62 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=motor
+#train col=c1 num=12 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Savannah, Ga.|SOU_SAVANNAH_GA",1,E,7.45a,8.15p
+9.7,"Williams, Ga.|SAL_WILLIAMS_GA",0,E,8.07a,7.35p
+17.1,"Meldrim, Ga.|SAL_MELDRIM_GA",0,E,8.22a,7.20p
+23.7,"Ellabell, Ga.|SAL_ELLABELL_GA",0,E,8.34a,7.10p
+26.8,"Lanier, Ga.|SAL_LANIER_GA",0,E,8.40a,7.04p
+31.8,"Pembroke, Ga.|SAL_PEMBROKE_GA",1,E,8.50a,6.55p
+38.9,"Groveland, Ga.|SAL_GROVELAND_GA",0,E,9.03a,6.43p
+44.5,"Daisy, Ga.|SAL_DAISY_GA",0,E,9.12a,6.33p
+48.4,"Claxton, Ga.|SAL_CLAXTON_GA",0,E,9.25a,6.25p
+50.4,"Hagan, Ga.|SAL_HAGAN_GA",0,E,9.30a,6.17p
+52.9,"Bellville, Ga.|SAL_BELLVILLE_GA",0,E,9.36a,6.11p
+55.5,"Manassas, Ga.|SAL_MANASSAS_GA",0,E,9.42a,6.05p
+60.9,"Collins, Ga.|SAL_COLLINS_GA",0,E,9.50a,5.55p
+68.0,"Toombs, Ga.|SAL_TOOMBS_GA",0,E,10.10a,5.40p
+74.6,"Lyons, Ga.|SAL_LYONS_GA",1,E,10.25a,5.28p
+79.8,"Vidalia, Ga.|SAL_VIDALIA_GA",1,E,10.35a,5.12p
+86.2,"McGregor, Ga.|SAL_MCGREGOR_GA",0,E,11.05a,4.53p
+89.8,"Ailey, Ga.|SAL_AILEY_GA",0,E,11.14a,4.46p
+91.6,"Mount Vernon, Ga.|SAL_MOUNT_VERNON_GA",0,E,11.20a,4.41p
+94.6,"Ochwalkee, Ga.|SAL_OCHWALKEE_GA",0,E,11.28a,4.35p
+96.4,"Glenwood, Ga.|SAL_GLENWOOD_GA",0,E,11.34a,4.31p
+103.5,"Alamo, Ga.|SAL_ALAMO_GA",1,E,11.50a,4.18p
+113.6,"Helena, Ga.|SAL_HELENA_GA",1,E,12.11p,3.58p
+124.1,"Milan, Ga.|SAL_MILAN_GA",0,E,12.32p,3.40p
+132.6,"Rhine, Ga.|SAL_RHINE_GA",0,E,12.47p,3.25p
+135.6,"Copeland, Ga.|SAL_COPELAND_GA",0,E,12.52p,3.19p
+139.0,"Abbeville, Ga.|SAL_ABBEVILLE_GA",1,E,1.02p,3.10p
+148.2,"Rochelle, Ga.|SAL_ROCHELLE_GA",0,E,1.21p,2.56p
+153.3,"Pitts, Ga.|SAL_PITTS_GA",0,E,1.31p,2.47p
+157.1,"Seville, Ga.|SAL_SEVILLE_GA",0,E,1.39p,2.40p
+163.1,"Penia, Ga.|SAL_PENIA_GA",0,E,1.50p,2.30p
+168.1,"Cordele, Ga.|SAL_CORDELE_GA",1,E,ar 2.00p / lv 2.20p,ar 2.05p / lv 2.20p
+174.2,"Coney, Ga.|SAL_CONEY_GA",0,E,2.31p,1.48p
+180.7,"Cobb, Ga.|SAL_COBB_GA",0,E,2.42p,1.37p
+185.1,"De Soto, Ga.|SAL_DE_SOTO_GA",0,E,2.51p,1.30p
+186.5,"Leslie, Ga.|SAL_LESLIE_GA",0,E,2.55p,1.26p
+191.1,"Huntington, Ga.|SAL_HUNTINGTON_GA",0,E,3.02p,1.17p
+198.6,"Americus, Ga.|SAL_AMERICUS_GA",1,E,3.30p,12.55p
+203.3,"New Point, Ga.|SAL_NEW_POINT_GA",0,E,3.38p,12.42p
+208.8,"Plains, Ga.|SAL_PLAINS_GA",0,E,3.47p,12.33p
+218.8,"Preston, Ga.|SAL_PRESTON_GA",0,E,4.04p,12.16p
+227.2,"Richland, Ga.|SAL_RICHLAND_GA",0,E,4.25p,12.02p
+235.8,"Lumpkin, Ga.|SAL_LUMPKIN_GA",0,E,4.42p,11.41a
+243.3,"Louvale, Ga.|SAL_LOUVALE_GA",0,E,4.55p,11.24a
+247.5,"Union, Ga.|SAL_UNION_GA",0,E,5.03p,11.17a
+254.4,"Omaha, Ga.|SAL_OMAHA_GA",0,E,5.15p,11.04a
+264.3,"Pittsview, Ala.|SAL_PITTSVIEW_AL",0,E,5.38p,10.47a
+274.2,"Rutherford, Ala.|SAL_RUTHERFORD_AL",0,E,5.56p,10.31a
+281.1,"Hurtsboro, Ala.|SAL_HURTSBORO_AL",0,E,6.07p,10.21a
+287.8,"Hannon, Ala.|SAL_HANNON_AL",0,E,6.22p,10.01a
+298.8,"Fort Davis, Ala.|SAL_FORT_DAVIS_AL",0,E,6.44p,9.46a
+307.7,"Hardaway, Ala.|SAL_HARDAWAY_AL",0,E,7.00p,9.29a
+313.0,"Chesson, Ala.|SAL_CHESSON_AL",0,E,7.08p,9.22a
+317.7,"Cecil, Ala.|SAL_CECIL_AL",0,E,7.17p,9.13a
+323.4,"Merry, Ala.|SAL_MERRY_AL",0,E,7.26p,9.02a
+328.3,"Mitylene, Ala.|SAL_MITYLENE_AL",0,E,7.35p,8.53a
+333.3,"Kilby, Ala.|SAL_KILBY_AL",0,E,7.45p,8.44a
+337.5,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,8.00p,8.30a

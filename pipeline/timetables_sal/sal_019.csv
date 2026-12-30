@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Reform, Ala.|SAL_REFORM_AL",1,E,6.40p,6.15p
+10.0,"Carrollton, Ala.|SAL_CARROLLTON_AL",0,E,7.03p,5.53p
+20.0,"Aliceville, Ala.|SAL_ALICEVILLE_AL",0,E,7.27p,5.29p
+28.0,"Cochrane, Ala.|SAL_COCHRANE_AL",0,E,7.43p,5.13p
+33.0,"Dancy, Ala.|SAL_DANCY_AL",0,E,7.53p,5.03p
+37.0,"Panola, Ala.|SAL_PANOLA_AL",0,E,8.03p,4.53p
+44.0,"Geiger, Ala.|SAL_GEIGER_AL",0,E,8.18p,4.38p
+54.0,"Emelle, Ala.|SAL_EMELLE_AL",0,E,8.42p,4.14p
+62.0,"Boyd, Ala.|SAL_BOYD_AL",0,E,8.58p,3.58p
+71.0,"York, Ala.|SAL_YORK_AL",0,E,9.20p,3.35p
+71.4,"York, Ala.|SOU_YORK_AL",1,E,9.30p,3.30p

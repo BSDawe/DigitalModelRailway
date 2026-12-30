@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t63s_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t63n_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t63s_1x,t63n_2x
+0.0,"Cadiz, Ky.|SAL_CADIZ_KY",1,E,8.00a,9.30a
+10.0,"Gracey, Ky.|IC_GRACEY_KY",1,E,8.30a,9.00a

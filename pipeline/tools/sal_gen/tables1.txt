@@ -1,0 +1,38 @@
+# The Seaboard Air Line Railroad, Official Guide, May 1948, pages 610 - 616 (condensed tables 605 - 609 as a check). Tables 1 and 3.
+= T1 Richmond - Norlina - Raleigh - Hamlet - Columbia
+0 Richmond (Main Street Station);12.9 Chester;22.7 Petersburg;37.3 Dinwiddie;41.6 De Witt Siding;47.4 McKenney;56.9 Warfield;61.0 Alberta;63.7 Cochran;67.6 Grandy;73.8 Skelton;78.7 La Crosse;86.2 Bracey;90.8 Paschall;98.2 Norlina;100.4 Ridgeway;103.2 Manson;106.1 Middleburg;109.5 Greystone;113.4 Henderson;121.5 Kittrell;129.8 Franklinton;136.0 Youngsville;140.0 Wake Forest;146.9 Neuse;157.2 Raleigh;165.7 Cary;171.5 Apex;177.7 New Hill;182.6 Merry Oaks;187.3 Moncure;199.3 Sanford;205.9 Lemon Springs;211.5 Cameron;217.9 Vass;225.2 Southern Pines;229.0 Aberdeen;239.4 Hoffman;253.8 Hamlet;269.6 Kollocks;272.0 Cheraw;285.2 Patrick;300.4 McBee;307.2 Bethune;313.3 Cassatt;326.8 Camden;339.4 Blaney;359.7 Columbia
+> t01s
+9 D a The Palmland: Richmond (Main Street Station) 3.17;Petersburg 3.49;Norlina 5.20;Henderson 5.40;Franklinton 5.57;Wake Forest 6.16;Raleigh 6.40/7.00;Sanford 7.54;Southern Pines 8.24;Aberdeen 8.33;Hamlet 9.10/9.35;Kollocks 9.57;Cheraw 10.05;Patrick 10.22;McBee 10.45;Bethune 10.55;Cassatt 11.03;Camden 11.20;Blaney 11.43;Columbia 12.15
+5 D p The Cotton Blossom: Richmond (Main Street Station) 11.25;Petersburg 12.05;McKenney 12.35;Alberta 12.53;La Crosse 1.18;Norlina 1.45/2.20;Henderson 2.46;Franklinton 3.05;Wake Forest 3.15;Raleigh 3.35/4.10;Moncure 4.55;Sanford 5.16;Southern Pines 5.53;Aberdeen 6.05;Hamlet 6.55
+57 D p The Silver Meteor: Richmond (Main Street Station) 8.57;Petersburg 9.21;Raleigh 11.31/11.37;Hamlet 1.30/1.40;Columbia 3.30
+33 D p The Silver Comet: Richmond (Main Street Station) 7.58;Petersburg 8.25;Henderson 9.56;Raleigh 10.40/10.45;Hamlet 12.30
+7 D p The Camellia: Richmond (Main Street Station) 6.55;Petersburg 7.27;Norlina 8.50;Henderson 9.08;Wake Forest 9.35;Raleigh 9.55/10.05;Sanford 10.55;Southern Pines 11.30;Hamlet 12.10/12.25;Cheraw 12.50;Camden 1.54;Columbia 2.40
+3 D p: @Richmond (Main Street Station) 12.01 - 12.40 12.56 1.01 1.08 1.17 1.21 1.24 1.30 1.38 1.50 1.58 - 2.13/2.32 2.36 2.39 2.44 2.48 3.05 3.15 3.23 3.36 3.45 - 4.10/4.35 - 5.00 5.08 - 5.20 5.41 5.49 5.59 6.07 6.24 6.37 6.53 7.20/7.50 - - - - - - - - 10.05
+> t01n up
+10 D p The Palmland: Richmond (Main Street Station) 12.55;Petersburg 12.21;Norlina 10.52;Henderson 10.32;Franklinton 10.11;Wake Forest 9.59;Raleigh 9.20/9.40;Sanford 8.32;Southern Pines 8.01;Aberdeen 7.46;Hamlet 7.00/7.20;Kollocks 6.31;Cheraw 6.21;Patrick 6.01;McBee 5.40;Bethune 5.29;Cassatt 5.21;Camden 5.03;Blaney 4.44;Columbia 4.15
+58 D p The Silver Meteor: Richmond (Main Street Station) 3.17;Petersburg 2.51;Raleigh 12.26/12.31;Hamlet 10.30/10.40;Columbia 8.35
+6 D p The Cotton Blossom: Richmond (Main Street Station) 5.00;Petersburg 4.25;McKenney 3.40;Alberta 3.24;Cochran 3.17;La Crosse 2.57;Norlina 2.20/2.30;Henderson 1.50;Franklinton 1.28;Wake Forest 1.17;Raleigh 12.40/1.00;Sanford 11.27;Southern Pines 10.50;Aberdeen 10.34;Hamlet 10.10
+34 D a The Silver Comet: Richmond (Main Street Station) 6.33;Petersburg 6.06;Henderson 4.33;Raleigh 3.45/3.50;Hamlet 2.05
+8 D a The Camellia: Richmond (Main Street Station) 8.32;Petersburg 8.05;Norlina 6.45;Henderson 6.16;Wake Forest 5.47;Raleigh 5.20/5.30;Sanford 4.30;Southern Pines 4.00;Hamlet 3.10/3.25;Camden 1.36;Columbia 1.00
+4 D a: @Richmond (Main Street Station) 5.35 5.17 5.03 4.35 4.30 4.21 4.10 4.05 3.58 3.54 3.45 3.37 3.26 3.19 2.45/3.10 2.36 2.25 2.20 2.14 2.08 1.45 1.35 1.22 1.15 1.02 12.30/12.50 12.03 11.55 11.39 11.33 11.25 11.05 10.46 10.38 10.25 10.12 9.43 9.31 8.20/9.10 - 7.44 - 7.09 6.55 - 6.29 - 5.45
+= T1b Portsmouth - Norlina
+0 Portsmouth;7.3 Bowers;17.4 Suffolk;25.9 Purvis;31.2 Carrsville;36.9 Franklin;43.4 Hand;48.8 Newsoms;53.8 Boykins;56.7 Branchville;62.9 Margarettsville;68.9 Seaboard;72.4 Gumberry;76.0 Garysburg;78.6 Weldon;83.0 Roanoke Rapids;91.4 Thelma;98.5 Littleton;104.2 Vaughan;109.3 Macon;113.5 Warren Plains;115.8 Norlina
+> t01bs
+17 D p: @Portsmouth 5.10 5.24 5.40 5.51 5.59 6.08 6.19 6.26 6.38 6.43 6.52 7.02 7.08 7.13 7.24 7.33 - 7.59 8.08 8.15 8.21 8.30
+13 D a: @Portsmouth 10.00 10.18 10.38 10.50 10.58 11.10 11.18 11.26 11.40 11.45 11.53 12.03 12.09 12.14 12.25 12.40 12.52 1.05 1.12 1.20 1.27 1.45
+> t01bn up
+18 D a: @Portsmouth 10.20 10.00 9.46 9.32 9.24 9.15 9.03 8.55 8.46 8.37 8.28 8.19 8.13 8.08 7.57 7.50 - 7.19 7.08 7.01 6.56 6.50
+14 D p: @Portsmouth 7.15 6.54 6.40 6.26 6.16 6.08 5.44 5.36 5.28 5.20 5.11 5.01 4.54 4.48 4.35 4.30 4.11 4.01 3.49 3.42 3.35 3.30
+= T3 Columbia - Savannah - Jacksonville - Wildwood
+# printed: Luray 146.4, Ocala 734.7 (Waldo - Ocala is 45 miles, Ocala - Wildwood 26: 740.7)
+359.7 Columbia;366.7 Dixiana;375.0 Gaston;380.8 Swansea;386.1 Woodford;389.7 North;394.3 Livingston;395.8 Neeses;401.7 Norway;410.3 Denmark;417.6 Govan;420.7 Olar;426.7 Ulmers;430.8 Sycamore;436.4 Fairfax;443.1 Gifford;446.4 Luray;450.5 Estill;455.6 Scotia;460.7 Garnett;469.1 Clyo;476.7 Stillwell;482.5 Rincon;498.3 West Savannah;500.6 Savannah;512.8 Burroughs;517.0 Richmond Hill;525.6 Limerick;528.7 Dorchester;533.3 Riceboro;540.6 Jones;543.7 Warsaw;547.6 Townsend;554.0 Cox;560.3 Everett;567.9 Thalmann;571.4 Bladen;582.3 Waverly;586.1 White Oak;590.6 Woodbine;597.4 Seals;602.4 Kingsland;608.9 Gross;615.5 Yulee;632.9 Panama Park;639.6 Jacksonville;646.4 Marietta;650.0 White House;657.9 Baldwin;665.5 Maxville;671.9 Highland;676.9 Lawtey;683.8 Starke;690.0 Hampton;695.4 Waldo;700.7 Orange Heights;704.7 Campville;709.7 Hawthorne;716.2 Lochloosa;719.8 Island Grove;722.3 Citra;727.8 Sparr;731.1 Anthony;740.7 Ocala;748.5 Santos;752.4 Belleview;756.4 Summerfield;762.2 Oxford;766.8 Wildwood
+> t03s
+9 D p The Palmland: @Columbia 12.25 12.36 12.49 12.58 1.07 1.15 1.24 - 1.37 1.47 2.03 - 2.20 2.28 2.39 2.50 - 3.05 - 3.20 3.33 3.42 3.51 - 4.25/4.35 - 4.58 - 5.15 5.26 5.36 5.41 5.47 5.57 6.09 6.20 - 6.38 6.46 6.56 - 7.18 - 7.35 - 8.30/10.00 - - 10.20 10.30 10.40 10.44 10.53 11.02 11.11 11.18 11.23 11.30 11.38 11.42 11.49 11.54 12.02 12.23 12.34 12.40 12.48 12.57 1.15
+57 D a The Silver Meteor: Columbia 3.35;Savannah 6.00/6.05;Thalmann 7.10;Jacksonville 8.35/8.45;Waldo 9.40;Ocala 10.21;Wildwood 10.55
+7 D a The Camellia: Columbia 2.50;Denmark 3.49;Fairfax 4.21;Savannah 5.40/5.50;Thalmann 6.56;Yulee 7.42;Jacksonville 8.25/8.55;Marietta 9.06;White House 9.08;Baldwin 9.15;Maxville 9.22;Highland 9.29;Lawtey 9.33;Starke 9.42;Hampton 9.50;Waldo 9.55;Orange Heights 10.03;Hawthorne 10.11;Lochloosa 10.20;Citra 10.25;Sparr 10.29;Anthony 10.33;Ocala 10.49;Santos 10.59;Belleview 11.03;Summerfield 11.07;Oxford 11.12;Wildwood 11.25
+3 D p: Columbia 10.15;Denmark 11.26;Savannah 1.30/1.45;Jacksonville 5.00
+> t03n up
+10 D a The Palmland: @Columbia 4.05 3.53 3.41 3.32 3.23 3.16 3.09 - 2.58 2.47 2.34 - 2.20 2.13 2.03 1.53 - 1.42 - 1.26 1.15 1.05 12.58 - 12.20/12.30 - 11.49 - 11.33 11.26 11.13 11.08 11.02 10.52 10.42 10.30 - 10.11 10.03 9.55 - 9.40 - 9.18 - 7.15/8.45 - - 6.33 6.20 6.11 6.04 5.55 5.40 5.32 5.22 5.15 5.07 4.54 4.50 4.45 4.36 4.27 4.15 3.58 3.54 3.46 3.38 3.30
+58 D p The Silver Meteor: Columbia 8.30;Savannah 6.05/6.10;Thalmann 4.55;Jacksonville 3.40/3.48;Waldo 2.38;Ocala 1.58;Wildwood 1.30
+8 D p The Camellia: Columbia 12.50;Denmark 11.47;Fairfax 11.14;Savannah 9.55/10.05;Thalmann 8.43;Yulee 7.56;Jacksonville 7.00/7.25;Marietta 6.42;White House 6.40;Baldwin 6.32;Maxville 6.26;Highland 6.19;Lawtey 6.15;Starke 6.09;Hampton 6.00;Waldo 5.55;Orange Heights 5.48;Hawthorne 5.40;Lochloosa 5.32;Citra 5.27;Sparr 5.23;Anthony 5.20;Ocala 5.10;Santos 4.58;Belleview 4.55;Summerfield 4.51;Oxford 4.46;Wildwood 4.40
+4 D p: Columbia 5.35;Denmark 3.49;Fairfax 3.06;Savannah 1.15/1.40;Yulee 10.51;Jacksonville 10.15

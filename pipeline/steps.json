@@ -2413,6 +2413,32 @@
       "input_globs": [
         "timetables_cnw/cnw_*.csv"
       ]
+    },
+    {
+      "name": "sal_build",
+      "script": "sal_build.py",
+      "needs": [
+        "rfp_build",
+        "wpr_build",
+        "nw_build",
+        "co_build",
+        "cofg_build",
+        "sou_build",
+        "acl_build",
+        "ln_build"
+      ],
+      "inputs": [
+        "timetables_sal/specs.json",
+        "traces/sal/sal.geojson",
+        "traces/sal/sal_links.geojson",
+        "sal_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_sal/sal_*.csv"
+      ]
     }
   ]
 }

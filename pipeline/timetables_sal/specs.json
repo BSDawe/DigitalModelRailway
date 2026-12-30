@@ -1,0 +1,5083 @@
+{
+"lines": [
+{
+"key": "sal_001",
+"road": "sal",
+"ends": [
+"Richmond (Main Street Station)",
+"Miami"
+],
+"src": [
+"t01",
+"t03",
+"t06"
+],
+"n": 8
+},
+{
+"key": "sal_002",
+"road": "sal",
+"ends": [
+"Richmond (Main Street Station)",
+"Birmingham"
+],
+"src": [
+"t01",
+"t27"
+],
+"n": 6
+},
+{
+"key": "sal_003",
+"road": "sal",
+"ends": [
+"Savannah",
+"Montgomery"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "sal_004",
+"road": "sal",
+"ends": [
+"Savannah",
+"Hamlet"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "sal_005",
+"road": "sal",
+"ends": [
+"Wilmington",
+"Rutherfordton"
+],
+"src": [
+"t38"
+],
+"n": 4
+},
+{
+"key": "sal_006",
+"road": "sal",
+"ends": [
+"Wildwood",
+"St. Petersburg"
+],
+"src": [
+"t07",
+"t16"
+],
+"n": 10
+},
+{
+"key": "sal_007",
+"road": "atn",
+"ends": [
+"York",
+"Mobile"
+],
+"src": [
+"t68"
+],
+"n": 2
+},
+{
+"key": "sal_008",
+"road": "sal",
+"ends": [
+"Jacksonville",
+"Chattahoochee"
+],
+"src": [
+"t11"
+],
+"n": 4
+},
+{
+"key": "sal_009",
+"road": "sal",
+"ends": [
+"Tallahassee",
+"Cuthbert"
+],
+"src": [
+"t46"
+],
+"n": 2
+},
+{
+"key": "sal_010",
+"road": "sal",
+"ends": [
+"Portsmouth",
+"Norlina"
+],
+"src": [
+"t01b"
+],
+"n": 4
+},
+{
+"key": "sal_011",
+"road": "sal",
+"ends": [
+"Valrico",
+"Port Boca Grande"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "sal_012",
+"road": "mds",
+"ends": [
+"Macon (Terminal Station)",
+"Vidalia"
+],
+"src": [
+"t60"
+],
+"n": 2
+},
+{
+"key": "sal_030",
+"road": "fcg",
+"ends": [
+"Columbia",
+"Fernwood"
+],
+"src": [
+"t65"
+],
+"n": 4
+},
+{
+"key": "sal_014",
+"road": "sal",
+"ends": [
+"Durant",
+"Venice"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "sal_015",
+"road": "sal",
+"ends": [
+"Wildwood",
+"Orlando"
+],
+"src": [
+"t47"
+],
+"n": 2
+},
+{
+"key": "sal_016",
+"road": "tnrr",
+"ends": [
+"Oneida",
+"Clinchmore"
+],
+"src": [
+"t69"
+],
+"n": 2
+},
+{
+"key": "sal_017",
+"road": "sal",
+"ends": [
+"Starke",
+"Bell"
+],
+"src": [
+"t45"
+],
+"n": 2
+},
+{
+"key": "sal_018",
+"road": "arf",
+"ends": [
+"Aberdeen",
+"Fayetteville"
+],
+"src": [
+"t62"
+],
+"n": 2
+},
+{
+"key": "sal_019",
+"road": "atn",
+"ends": [
+"Reform",
+"York"
+],
+"src": [
+"t67"
+],
+"n": 2
+},
+{
+"key": "sal_020",
+"road": "sal",
+"ends": [
+"Henderson",
+"Durham"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "sal_021",
+"road": "sna",
+"ends": [
+"Savannah",
+"Waynesboro"
+],
+"src": [
+"t61"
+],
+"n": 2
+},
+{
+"key": "sal_022",
+"road": "sal",
+"ends": [
+"Plant City",
+"West Lake Wales"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "sal_023",
+"road": "tnrr",
+"ends": [
+"Clinchmore",
+"Fork Mountain"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "sal_024",
+"road": "sal",
+"ends": [
+"Andrews",
+"Georgetown"
+],
+"src": [
+"t22"
+],
+"n": 2
+},
+{
+"key": "sal_025",
+"road": "rss",
+"ends": [
+"Marjorie",
+"Sandow"
+],
+"src": [
+"t66"
+],
+"n": 2
+},
+{
+"key": "sal_026",
+"road": "sal",
+"ends": [
+"Tampa",
+"Durant"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "sal_027",
+"road": "sal",
+"ends": [
+"Pittsboro",
+"Moncure"
+],
+"src": [
+"t29"
+],
+"n": 2
+},
+{
+"key": "sal_028",
+"road": "cadz",
+"ends": [
+"Cadiz",
+"Gracey"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
+"key": "sal_029",
+"road": "smk",
+"ends": [
+"Knoxville",
+"Sevierville"
+],
+"src": [
+"t64"
+],
+"n": 2
+}
+],
+"stations": {
+"CO_RICHMOND_MAIN_STREET_STATION_VA": {
+"name": "Richmond (Main Street Station), Va.",
+"p": [
+-77.429529,
+37.534597
+]
+},
+"SAL_CHESTER_VA": {
+"name": "Chester, Va.",
+"p": [
+-77.453692,
+37.359174
+]
+},
+"SAL_PETERSBURG_VA": {
+"name": "Petersburg, Va.",
+"p": [
+-77.407362,
+37.230311
+]
+},
+"SAL_DINWIDDIE_VA": {
+"name": "Dinwiddie, Va.",
+"p": [
+-77.588531,
+37.072786
+]
+},
+"SAL_DE_WITT_SIDING_VA": {
+"name": "De Witt Siding, Va.",
+"p": [
+-77.646941,
+37.036792
+]
+},
+"SAL_MCKENNEY_VA": {
+"name": "McKenney, Va.",
+"p": [
+-77.725858,
+36.986461
+]
+},
+"SAL_WARFIELD_VA": {
+"name": "Warfield, Va.",
+"p": [
+-77.830612,
+36.891986
+]
+},
+"SAL_ALBERTA_VA": {
+"name": "Alberta, Va.",
+"p": [
+-77.886732,
+36.862035
+]
+},
+"SAL_COCHRAN_VA": {
+"name": "Cochran, Va.",
+"p": [
+-77.913485,
+36.83044
+]
+},
+"SAL_GRANDY_VA": {
+"name": "Grandy, Va.",
+"p": [
+-77.960914,
+36.797314
+]
+},
+"SAL_SKELTON_VA": {
+"name": "Skelton, Va.",
+"p": [
+-78.045671,
+36.754167
+]
+},
+"SAL_LA_CROSSE_VA": {
+"name": "La Crosse, Va.",
+"p": [
+-78.092685,
+36.698989
+]
+},
+"SAL_BRACEY_VA": {
+"name": "Bracey, Va.",
+"p": [
+-78.142765,
+36.599802
+]
+},
+"SAL_PASCHALL_NC": {
+"name": "Paschall, N.C.",
+"p": [
+-78.157827,
+36.541399
+]
+},
+"SAL_NORLINA_NC": {
+"name": "Norlina, N.C.",
+"p": [
+-78.197579,
+36.444299
+]
+},
+"SAL_RIDGEWAY_NC": {
+"name": "Ridgeway, N.C.",
+"p": [
+-78.23549,
+36.435782
+]
+},
+"SAL_MANSON_NC": {
+"name": "Manson, N.C.",
+"p": [
+-78.278917,
+36.421056
+]
+},
+"SAL_MIDDLEBURG_NC": {
+"name": "Middleburg, N.C.",
+"p": [
+-78.321582,
+36.39976
+]
+},
+"SAL_GREYSTONE_NC": {
+"name": "Greystone, N.C.",
+"p": [
+-78.349073,
+36.363038
+]
+},
+"SAL_HENDERSON_NC": {
+"name": "Henderson, N.C.",
+"p": [
+-78.398863,
+36.329351
+]
+},
+"SAL_KITTRELL_NC": {
+"name": "Kittrell, N.C.",
+"p": [
+-78.442406,
+36.221713
+]
+},
+"SAL_FRANKLINTON_NC": {
+"name": "Franklinton, N.C.",
+"p": [
+-78.457046,
+36.101106
+]
+},
+"SAL_YOUNGSVILLE_NC": {
+"name": "Youngsville, N.C.",
+"p": [
+-78.476751,
+36.024974
+]
+},
+"SAL_WAKE_FOREST_NC": {
+"name": "Wake Forest, N.C.",
+"p": [
+-78.508224,
+35.98256
+]
+},
+"SAL_NEUSE_NC": {
+"name": "Neuse, N.C.",
+"p": [
+-78.560626,
+35.904174
+]
+},
+"SAL_RALEIGH_NC": {
+"name": "Raleigh, N.C.",
+"p": [
+-78.641301,
+35.788668
+]
+},
+"SAL_CARY_NC": {
+"name": "Cary, N.C.",
+"p": [
+-78.780583,
+35.788142
+]
+},
+"SAL_APEX_NC": {
+"name": "Apex, N.C.",
+"p": [
+-78.85012,
+35.731405
+]
+},
+"SAL_NEW_HILL_NC": {
+"name": "New Hill, N.C.",
+"p": [
+-78.936895,
+35.679126
+]
+},
+"SAL_MERRY_OAKS_NC": {
+"name": "Merry Oaks, N.C.",
+"p": [
+-79.011575,
+35.639126
+]
+},
+"SAL_MONCURE_NC": {
+"name": "Moncure, N.C.",
+"p": [
+-79.077111,
+35.62297
+]
+},
+"SAL_SANFORD_NC": {
+"name": "Sanford, N.C.",
+"p": [
+-79.176794,
+35.479665
+]
+},
+"SAL_LEMON_SPRINGS_NC": {
+"name": "Lemon Springs, N.C.",
+"p": [
+-79.196317,
+35.388803
+]
+},
+"SAL_CAMERON_NC": {
+"name": "Cameron, N.C.",
+"p": [
+-79.252462,
+35.324903
+]
+},
+"SAL_VASS_NC": {
+"name": "Vass, N.C.",
+"p": [
+-79.296959,
+35.243453
+]
+},
+"SAL_SOUTHERN_PINES_NC": {
+"name": "Southern Pines, N.C.",
+"p": [
+-79.389926,
+35.17512
+]
+},
+"SAL_ABERDEEN_NC": {
+"name": "Aberdeen, N.C.",
+"p": [
+-79.427428,
+35.130809
+]
+},
+"SAL_HOFFMAN_NC": {
+"name": "Hoffman, N.C.",
+"p": [
+-79.547464,
+35.032264
+]
+},
+"SAL_HAMLET_NC": {
+"name": "Hamlet, N.C.",
+"p": [
+-79.69501,
+34.885713
+]
+},
+"SAL_KOLLOCKS_SC": {
+"name": "Kollocks, S.C.",
+"p": [
+-79.85019,
+34.72033
+]
+},
+"SAL_CHERAW_SC": {
+"name": "Cheraw, S.C.",
+"p": [
+-79.880534,
+34.699525
+]
+},
+"SAL_PATRICK_SC": {
+"name": "Patrick, S.C.",
+"p": [
+-80.04235,
+34.577195
+]
+},
+"SAL_MCBEE_SC": {
+"name": "McBee, S.C.",
+"p": [
+-80.257448,
+34.470018
+]
+},
+"SAL_BETHUNE_SC": {
+"name": "Bethune, S.C.",
+"p": [
+-80.349845,
+34.414039
+]
+},
+"SAL_CASSATT_SC": {
+"name": "Cassatt, S.C.",
+"p": [
+-80.435258,
+34.363795
+]
+},
+"SAL_CAMDEN_SC": {
+"name": "Camden, S.C.",
+"p": [
+-80.614846,
+34.25486
+]
+},
+"SAL_BLANEY_SC": {
+"name": "Blaney, S.C.",
+"p": [
+-80.797026,
+34.169833
+]
+},
+"SAL_COLUMBIA_SC": {
+"name": "Columbia, S.C.",
+"p": [
+-81.038403,
+33.999561
+]
+},
+"SAL_PORTSMOUTH_VA": {
+"name": "Portsmouth, Va.",
+"p": [
+-76.298906,
+36.830747
+]
+},
+"SAL_BOWERS_VA": {
+"name": "Bowers, Va.",
+"p": [
+-76.414125,
+36.785383
+]
+},
+"SAL_SUFFOLK_VA": {
+"name": "Suffolk, Va.",
+"p": [
+-76.584148,
+36.733515
+]
+},
+"SAL_PURVIS_VA": {
+"name": "Purvis, Va.",
+"p": [
+-76.735383,
+36.723435
+]
+},
+"SAL_CARRSVILLE_VA": {
+"name": "Carrsville, Va.",
+"p": [
+-76.829858,
+36.711381
+]
+},
+"SAL_FRANKLIN_VA": {
+"name": "Franklin, Va.",
+"p": [
+-76.921388,
+36.676782
+]
+},
+"SAL_HAND_VA": {
+"name": "Hand, Va.",
+"p": [
+-77.030668,
+36.642458
+]
+},
+"SAL_NEWSOMS_VA": {
+"name": "Newsoms, Va.",
+"p": [
+-77.126194,
+36.624513
+]
+},
+"SAL_BOYKINS_VA": {
+"name": "Boykins, Va.",
+"p": [
+-77.201066,
+36.584119
+]
+},
+"SAL_BRANCHVILLE_VA": {
+"name": "Branchville, Va.",
+"p": [
+-77.250218,
+36.5698
+]
+},
+"SAL_MARGARETTSVILLE_NC": {
+"name": "Margarettsville, N.C.",
+"p": [
+-77.349017,
+36.531347
+]
+},
+"SAL_SEABOARD_NC": {
+"name": "Seaboard, N.C.",
+"p": [
+-77.441922,
+36.490413
+]
+},
+"SAL_GUMBERRY_NC": {
+"name": "Gumberry, N.C.",
+"p": [
+-77.497809,
+36.468625
+]
+},
+"SAL_GARYSBURG_NC": {
+"name": "Garysburg, N.C.",
+"p": [
+-77.556913,
+36.447626
+]
+},
+"SAL_WELDON_NC": {
+"name": "Weldon, N.C.",
+"p": [
+-77.600219,
+36.429668
+]
+},
+"SAL_ROANOKE_RAPIDS_NC": {
+"name": "Roanoke Rapids, N.C.",
+"p": [
+-77.656885,
+36.462168
+]
+},
+"SAL_THELMA_NC": {
+"name": "Thelma, N.C.",
+"p": [
+-77.792726,
+36.472348
+]
+},
+"SAL_LITTLETON_NC": {
+"name": "Littleton, N.C.",
+"p": [
+-77.911722,
+36.435126
+]
+},
+"SAL_VAUGHAN_NC": {
+"name": "Vaughan, N.C.",
+"p": [
+-78.003326,
+36.428255
+]
+},
+"SAL_MACON_NC": {
+"name": "Macon, N.C.",
+"p": [
+-78.085722,
+36.438606
+]
+},
+"SAL_WARREN_PLAINS_NC": {
+"name": "Warren Plains, N.C.",
+"p": [
+-78.157833,
+36.441751
+]
+},
+"SAL_DIXIANA_SC": {
+"name": "Dixiana, S.C.",
+"p": [
+-81.062812,
+33.914531
+]
+},
+"SAL_GASTON_SC": {
+"name": "Gaston, S.C.",
+"p": [
+-81.10315,
+33.818084
+]
+},
+"SAL_SWANSEA_SC": {
+"name": "Swansea, S.C.",
+"p": [
+-81.104611,
+33.73588
+]
+},
+"SAL_WOODFORD_SC": {
+"name": "Woodford, S.C.",
+"p": [
+-81.110224,
+33.66554
+]
+},
+"SAL_NORTH_SC": {
+"name": "North, S.C.",
+"p": [
+-81.103077,
+33.616078
+]
+},
+"SAL_LIVINGSTON_SC": {
+"name": "Livingston, S.C.",
+"p": [
+-81.119742,
+33.551622
+]
+},
+"SAL_NEESES_SC": {
+"name": "Neeses, S.C.",
+"p": [
+-81.12532,
+33.53244
+]
+},
+"SAL_NORWAY_SC": {
+"name": "Norway, S.C.",
+"p": [
+-81.1271,
+33.447962
+]
+},
+"SAL_DENMARK_SC": {
+"name": "Denmark, S.C.",
+"p": [
+-81.14393,
+33.322242
+]
+},
+"SAL_GOVAN_SC": {
+"name": "Govan, S.C.",
+"p": [
+-81.175274,
+33.222209
+]
+},
+"SAL_OLAR_SC": {
+"name": "Olar, S.C.",
+"p": [
+-81.185843,
+33.179231
+]
+},
+"SAL_ULMERS_SC": {
+"name": "Ulmers, S.C.",
+"p": [
+-81.208443,
+33.096094
+]
+},
+"SAL_SYCAMORE_SC": {
+"name": "Sycamore, S.C.",
+"p": [
+-81.221589,
+33.038499
+]
+},
+"SAL_FAIRFAX_SC": {
+"name": "Fairfax, S.C.",
+"p": [
+-81.236804,
+32.959181
+]
+},
+"SAL_GIFFORD_SC": {
+"name": "Gifford, S.C.",
+"p": [
+-81.239012,
+32.861461
+]
+},
+"SAL_LURAY_SC": {
+"name": "Luray, S.C.",
+"p": [
+-81.240167,
+32.813858
+]
+},
+"SAL_ESTILL_SC": {
+"name": "Estill, S.C.",
+"p": [
+-81.241586,
+32.754582
+]
+},
+"SAL_SCOTIA_SC": {
+"name": "Scotia, S.C.",
+"p": [
+-81.243245,
+32.680981
+]
+},
+"SAL_GARNETT_SC": {
+"name": "Garnett, S.C.",
+"p": [
+-81.245065,
+32.606441
+]
+},
+"SAL_CLYO_GA": {
+"name": "Clyo, Ga.",
+"p": [
+-81.268295,
+32.488877
+]
+},
+"SAL_STILLWELL_GA": {
+"name": "Stillwell, Ga.",
+"p": [
+-81.250596,
+32.378938
+]
+},
+"SAL_RINCON_GA": {
+"name": "Rincon, Ga.",
+"p": [
+-81.237065,
+32.295568
+]
+},
+"SAL_WEST_SAVANNAH_GA": {
+"name": "West Savannah, Ga.",
+"p": [
+-81.138697,
+32.074906
+]
+},
+"SOU_SAVANNAH_GA": {
+"name": "Savannah, Ga.",
+"p": [
+-81.100328,
+32.072711
+]
+},
+"SAL_BURROUGHS_GA": {
+"name": "Burroughs, Ga.",
+"p": [
+-81.250628,
+31.973369
+]
+},
+"SAL_RICHMOND_HILL_GA": {
+"name": "Richmond Hill, Ga.",
+"p": [
+-81.303322,
+31.938366
+]
+},
+"SAL_LIMERICK_GA": {
+"name": "Limerick, Ga.",
+"p": [
+-81.385784,
+31.837084
+]
+},
+"SAL_DORCHESTER_GA": {
+"name": "Dorchester, Ga.",
+"p": [
+-81.404956,
+31.795849
+]
+},
+"SAL_RICEBORO_GA": {
+"name": "Riceboro, Ga.",
+"p": [
+-81.433301,
+31.734872
+]
+},
+"SAL_JONES_GA": {
+"name": "Jones, Ga.",
+"p": [
+-81.47961,
+31.635302
+]
+},
+"SAL_WARSAW_GA": {
+"name": "Warsaw, Ga.",
+"p": [
+-81.498831,
+31.593941
+]
+},
+"SAL_TOWNSEND_GA": {
+"name": "Townsend, Ga.",
+"p": [
+-81.523494,
+31.541002
+]
+},
+"SAL_COX_GA": {
+"name": "Cox, Ga.",
+"p": [
+-81.565609,
+31.453656
+]
+},
+"SAL_EVERETT_GA": {
+"name": "Everett, Ga.",
+"p": [
+-81.639811,
+31.39173
+]
+},
+"SAL_THALMANN_GA": {
+"name": "Thalmann, Ga.",
+"p": [
+-81.690234,
+31.293056
+]
+},
+"SAL_BLADEN_GA": {
+"name": "Bladen, Ga.",
+"p": [
+-81.702629,
+31.24287
+]
+},
+"SAL_WAVERLY_GA": {
+"name": "Waverly, Ga.",
+"p": [
+-81.727787,
+31.084408
+]
+},
+"SAL_WHITE_OAK_GA": {
+"name": "White Oak, Ga.",
+"p": [
+-81.730979,
+31.030141
+]
+},
+"SAL_WOODBINE_GA": {
+"name": "Woodbine, Ga.",
+"p": [
+-81.724693,
+30.964279
+]
+},
+"SAL_SEALS_GA": {
+"name": "Seals, Ga.",
+"p": [
+-81.705567,
+30.87025
+]
+},
+"SAL_KINGSLAND_GA": {
+"name": "Kingsland, Ga.",
+"p": [
+-81.691257,
+30.800166
+]
+},
+"SAL_GROSS_FL": {
+"name": "Gross, Fla.",
+"p": [
+-81.671374,
+30.7103
+]
+},
+"SAL_YULEE_FL": {
+"name": "Yulee, Fla.",
+"p": [
+-81.606851,
+30.632022
+]
+},
+"SAL_PANAMA_PARK_FL": {
+"name": "Panama Park, Fla.",
+"p": [
+-81.647281,
+30.386506
+]
+},
+"SOU_JACKSONVILLE_FL": {
+"name": "Jacksonville, Fla.",
+"p": [
+-81.672727,
+30.326745
+]
+},
+"SAL_MARIETTA_FL": {
+"name": "Marietta, Fla.",
+"p": [
+-81.784777,
+30.320609
+]
+},
+"SAL_WHITE_HOUSE_FL": {
+"name": "White House, Fla.",
+"p": [
+-81.845567,
+30.314167
+]
+},
+"SAL_BALDWIN_FL": {
+"name": "Baldwin, Fla.",
+"p": [
+-81.974486,
+30.302034
+]
+},
+"SAL_MAXVILLE_FL": {
+"name": "Maxville, Fla.",
+"p": [
+-82.01386,
+30.199272
+]
+},
+"SAL_HIGHLAND_FL": {
+"name": "Highland, Fla.",
+"p": [
+-82.046741,
+30.111616
+]
+},
+"SAL_LAWTEY_FL": {
+"name": "Lawtey, Fla.",
+"p": [
+-82.07162,
+30.044097
+]
+},
+"SAL_STARKE_FL": {
+"name": "Starke, Fla.",
+"p": [
+-82.108302,
+29.944047
+]
+},
+"SAL_HAMPTON_FL": {
+"name": "Hampton, Fla.",
+"p": [
+-82.138871,
+29.861034
+]
+},
+"SAL_WALDO_FL": {
+"name": "Waldo, Fla.",
+"p": [
+-82.167489,
+29.789699
+]
+},
+"SAL_ORANGE_HEIGHTS_FL": {
+"name": "Orange Heights, Fla.",
+"p": [
+-82.140238,
+29.716118
+]
+},
+"SAL_CAMPVILLE_FL": {
+"name": "Campville, Fla.",
+"p": [
+-82.115678,
+29.660804
+]
+},
+"SAL_HAWTHORNE_FL": {
+"name": "Hawthorne, Fla.",
+"p": [
+-82.085545,
+29.59141
+]
+},
+"SAL_LOCHLOOSA_FL": {
+"name": "Lochloosa, Fla.",
+"p": [
+-82.10223,
+29.49993
+]
+},
+"SAL_ISLAND_GROVE_FL": {
+"name": "Island Grove, Fla.",
+"p": [
+-82.106193,
+29.44726
+]
+},
+"SAL_CITRA_FL": {
+"name": "Citra, Fla.",
+"p": [
+-82.106,
+29.411478
+]
+},
+"SAL_SPARR_FL": {
+"name": "Sparr, Fla.",
+"p": [
+-82.111717,
+29.334897
+]
+},
+"SAL_ANTHONY_FL": {
+"name": "Anthony, Fla.",
+"p": [
+-82.107098,
+29.289384
+]
+},
+"ACL_OCALA_FL": {
+"name": "Ocala, Fla.",
+"p": [
+-82.134979,
+29.193027
+]
+},
+"SAL_SANTOS_FL": {
+"name": "Santos, Fla.",
+"p": [
+-82.087913,
+29.108618
+]
+},
+"SAL_BELLEVIEW_FL": {
+"name": "Belleview, Fla.",
+"p": [
+-82.049765,
+29.063134
+]
+},
+"SAL_SUMMERFIELD_FL": {
+"name": "Summerfield, Fla.",
+"p": [
+-82.034504,
+29.011122
+]
+},
+"SAL_OXFORD_FL": {
+"name": "Oxford, Fla.",
+"p": [
+-82.034569,
+28.929173
+]
+},
+"SAL_WILDWOOD_FL": {
+"name": "Wildwood, Fla.",
+"p": [
+-82.040499,
+28.864953
+]
+},
+"SAL_COLEMAN_FL": {
+"name": "Coleman, Fla.",
+"p": [
+-82.071033,
+28.800222
+]
+},
+"SAL_SUMTERVILLE_FL": {
+"name": "Sumterville, Fla.",
+"p": [
+-82.048266,
+28.740771
+]
+},
+"SAL_CENTER_HILL_FL": {
+"name": "Center Hill, Fla.",
+"p": [
+-82.006074,
+28.645253
+]
+},
+"SAL_MABEL_FL": {
+"name": "Mabel, Fla.",
+"p": [
+-81.982047,
+28.590804
+]
+},
+"SAL_CARTERS_ISLAND_FL": {
+"name": "Carters Island, Fla.",
+"p": [
+-81.947968,
+28.513405
+]
+},
+"SAL_WITHLA_FL": {
+"name": "Withla, Fla.",
+"p": [
+-81.872293,
+28.341526
+]
+},
+"SAL_POLK_CITY_FL": {
+"name": "Polk City, Fla.",
+"p": [
+-81.827845,
+28.182931
+]
+},
+"SAL_NOXON_FL": {
+"name": "Noxon, Fla.",
+"p": [
+-81.823268,
+28.110415
+]
+},
+"SAL_AUBURNDALE_FL": {
+"name": "Auburndale, Fla.",
+"p": [
+-81.801121,
+28.065633
+]
+},
+"SAL_WINTER_HAVEN_FL": {
+"name": "Winter Haven, Fla.",
+"p": [
+-81.73479,
+28.003439
+]
+},
+"SAL_WEST_LAKE_WALES_FL": {
+"name": "West Lake Wales, Fla.",
+"p": [
+-81.646116,
+27.888207
+]
+},
+"SAL_WEST_FROSTPROOF_FL": {
+"name": "West Frostproof, Fla.",
+"p": [
+-81.580869,
+27.732419
+]
+},
+"SAL_AVON_PARK_FL": {
+"name": "Avon Park, Fla.",
+"p": [
+-81.505703,
+27.595685
+]
+},
+"SAL_SEBRING_FL": {
+"name": "Sebring, Fla.",
+"p": [
+-81.434536,
+27.496858
+]
+},
+"SAL_FORT_BASSENGER_FL": {
+"name": "Fort Bassenger, Fla.",
+"p": [
+-81.057569,
+27.346273
+]
+},
+"SAL_OKEECHOBEE_FL": {
+"name": "Okeechobee, Fla.",
+"p": [
+-80.829146,
+27.251822
+]
+},
+"SAL_SHERMAN_FL": {
+"name": "Sherman, Fla.",
+"p": [
+-80.766185,
+27.217344
+]
+},
+"SAL_INDIANTOWN_FL": {
+"name": "Indiantown, Fla.",
+"p": [
+-80.455856,
+27.011743
+]
+},
+"SAL_WEST_PALM_BEACH_FL": {
+"name": "West Palm Beach, Fla.",
+"p": [
+-80.061997,
+26.716271
+]
+},
+"SAL_LAKE_WORTH_FL": {
+"name": "Lake Worth, Fla.",
+"p": [
+-80.068981,
+26.62145
+]
+},
+"SAL_HYPOLUXO_FL": {
+"name": "Hypoluxo, Fla.",
+"p": [
+-80.070474,
+26.558863
+]
+},
+"SAL_BOYNTON_BEACH_FL": {
+"name": "Boynton Beach, Fla.",
+"p": [
+-80.073992,
+26.524895
+]
+},
+"SAL_DELRAY_BEACH_FL": {
+"name": "Delray Beach, Fla.",
+"p": [
+-80.091097,
+26.461865
+]
+},
+"SAL_YAMATO_FL": {
+"name": "Yamato, Fla.",
+"p": [
+-80.090655,
+26.410448
+]
+},
+"SAL_DEERFIELD_BEACH_FL": {
+"name": "Deerfield Beach, Fla.",
+"p": [
+-80.122622,
+26.316218
+]
+},
+"SAL_POMPANO_BEACH_FL": {
+"name": "Pompano Beach, Fla.",
+"p": [
+-80.146075,
+26.220617
+]
+},
+"SAL_FORT_LAUDERDALE_FL": {
+"name": "Fort Lauderdale, Fla.",
+"p": [
+-80.169766,
+26.120691
+]
+},
+"SAL_DANIA_FL": {
+"name": "Dania, Fla.",
+"p": [
+-80.1664,
+26.056384
+]
+},
+"SAL_HOLLYWOOD_FL": {
+"name": "Hollywood, Fla.",
+"p": [
+-80.167659,
+26.013589
+]
+},
+"SAL_HALLANDALE_FL": {
+"name": "Hallandale, Fla.",
+"p": [
+-80.166968,
+25.988441
+]
+},
+"SAL_OPA_LOCKA_FL": {
+"name": "Opa-Locka, Fla.",
+"p": [
+-80.249895,
+25.901418
+]
+},
+"SAL_HIALEAH_FL": {
+"name": "Hialeah, Fla.",
+"p": [
+-80.258629,
+25.809507
+]
+},
+"SAL_MIAMI_FL": {
+"name": "Miami, Fla.",
+"p": [
+-80.206391,
+25.795585
+]
+},
+"SAL_BUSHNELL_FL": {
+"name": "Bushnell, Fla.",
+"p": [
+-82.112292,
+28.664679
+]
+},
+"SAL_ST_CATHERINE_FL": {
+"name": "St. Catherine, Fla.",
+"p": [
+-82.136499,
+28.613375
+]
+},
+"SAL_LACOOCHEE_FL": {
+"name": "Lacoochee, Fla.",
+"p": [
+-82.172093,
+28.465732
+]
+},
+"SAL_DADE_CITY_FL": {
+"name": "Dade City, Fla.",
+"p": [
+-82.190395,
+28.366071
+]
+},
+"SAL_ZEPHYRHILLS_FL": {
+"name": "Zephyrhills, Fla.",
+"p": [
+-82.181271,
+28.233035
+]
+},
+"SAL_CRYSTAL_SPRINGS_FL": {
+"name": "Crystal Springs, Fla.",
+"p": [
+-82.157095,
+28.178515
+]
+},
+"SAL_KNIGHTS_FL": {
+"name": "Knights, Fla.",
+"p": [
+-82.136757,
+28.071908
+]
+},
+"ACL_PLANT_CITY_FL": {
+"name": "Plant City, Fla.",
+"p": [
+-82.12162,
+28.01557
+]
+},
+"SAL_TURKEY_CREEK_FL": {
+"name": "Turkey Creek, Fla.",
+"p": [
+-82.184365,
+27.977654
+]
+},
+"SAL_SYDNEY_FL": {
+"name": "Sydney, Fla.",
+"p": [
+-82.205809,
+27.965134
+]
+},
+"SAL_VALRICO_FL": {
+"name": "Valrico, Fla.",
+"p": [
+-82.248959,
+27.948373
+]
+},
+"SAL_BRANDON_FL": {
+"name": "Brandon, Fla.",
+"p": [
+-82.285031,
+27.944248
+]
+},
+"SAL_LIMONA_FL": {
+"name": "Limona, Fla.",
+"p": [
+-82.300968,
+27.946451
+]
+},
+"SAL_YBOR_CITY_FL": {
+"name": "Ybor City, Fla.",
+"p": [
+-82.437021,
+27.955865
+]
+},
+"ACL_TAMPA_FL": {
+"name": "Tampa, Fla.",
+"p": [
+-82.450319,
+27.953173
+]
+},
+"SAL_SULPHUR_SPRINGS_FL": {
+"name": "Sulphur Springs, Fla.",
+"p": [
+-82.439414,
+28.027934
+]
+},
+"SAL_LAKE_CARROLL_FL": {
+"name": "Lake Carroll, Fla.",
+"p": [
+-82.480942,
+28.032858
+]
+},
+"SAL_TARPON_FL": {
+"name": "Tarpon, Fla.",
+"p": [
+-82.567004,
+28.040009
+]
+},
+"SAL_OLDSMAR_FL": {
+"name": "Oldsmar, Fla.",
+"p": [
+-82.665232,
+28.038368
+]
+},
+"SAL_SAFETY_HARBOR_FL": {
+"name": "Safety Harbor, Fla.",
+"p": [
+-82.69675,
+27.989619
+]
+},
+"SAL_COACHMAN_FL": {
+"name": "Coachman, Fla.",
+"p": [
+-82.738564,
+27.977703
+]
+},
+"SAL_CLEARWATER_FL": {
+"name": "Clearwater, Fla.",
+"p": [
+-82.796899,
+27.965628
+]
+},
+"SAL_BELLEAIR_FL": {
+"name": "Belleair, Fla.",
+"p": [
+-82.7995,
+27.94735
+]
+},
+"SAL_LARGO_FL": {
+"name": "Largo, Fla.",
+"p": [
+-82.800504,
+27.923163
+]
+},
+"SAL_INDIAN_BEACH_JUNCTION_FL": {
+"name": "Indian Beach Junction, Fla.",
+"p": [
+-82.799533,
+27.901413
+]
+},
+"SAL_BAY_PINES_FL": {
+"name": "Bay Pines, Fla.",
+"p": [
+-82.801945,
+27.83995
+]
+},
+"SAL_PASADENA_FL": {
+"name": "Pasadena, Fla.",
+"p": [
+-82.736955,
+27.793249
+]
+},
+"SAL_FLORIDA_MILITARY_ACADEMY_FL": {
+"name": "Florida Military Academy, Fla.",
+"p": [
+-82.736873,
+27.785865
+]
+},
+"SAL_GULFPORT_FL": {
+"name": "Gulfport, Fla.",
+"p": [
+-82.729712,
+27.768321
+]
+},
+"SAL_ST_PETERSBURG_FL": {
+"name": "St. Petersburg, Fla.",
+"p": [
+-82.678874,
+27.762715
+]
+},
+"SAL_MACCLENNY_FL": {
+"name": "Macclenny, Fla.",
+"p": [
+-82.121832,
+30.281605
+]
+},
+"SAL_GLEN_ST_MARY_FL": {
+"name": "Glen St. Mary, Fla.",
+"p": [
+-82.161353,
+30.274899
+]
+},
+"SAL_SANDERSON_FL": {
+"name": "Sanderson, Fla.",
+"p": [
+-82.278024,
+30.248583
+]
+},
+"SAL_OLUSTEE_FL": {
+"name": "Olustee, Fla.",
+"p": [
+-82.440267,
+30.203702
+]
+},
+"SAL_WATERTOWN_FL": {
+"name": "Watertown, Fla.",
+"p": [
+-82.614289,
+30.19246
+]
+},
+"SAL_LAKE_CITY_FL": {
+"name": "Lake City, Fla.",
+"p": [
+-82.651175,
+30.19697
+]
+},
+"SAL_WELLBORN_FL": {
+"name": "Wellborn, Fla.",
+"p": [
+-82.820179,
+30.230937
+]
+},
+"SAL_HOUSTON_FL": {
+"name": "Houston, Fla.",
+"p": [
+-82.903851,
+30.257911
+]
+},
+"SAL_LIVE_OAK_FL": {
+"name": "Live Oak, Fla.",
+"p": [
+-82.982853,
+30.296318
+]
+},
+"SAL_ELLAVILLE_FL": {
+"name": "Ellaville, Fla.",
+"p": [
+-83.177272,
+30.390258
+]
+},
+"SAL_LEE_FL": {
+"name": "Lee, Fla.",
+"p": [
+-83.298817,
+30.418389
+]
+},
+"SAL_MADISON_FL": {
+"name": "Madison, Fla.",
+"p": [
+-83.412089,
+30.459227
+]
+},
+"SAL_GREENVILLE_FL": {
+"name": "Greenville, Fla.",
+"p": [
+-83.630485,
+30.467759
+]
+},
+"SAL_AUCILLA_FL": {
+"name": "Aucilla, Fla.",
+"p": [
+-83.752195,
+30.479909
+]
+},
+"SAL_DRIFTON_FL": {
+"name": "Drifton, Fla.",
+"p": [
+-83.870773,
+30.495186
+]
+},
+"SAL_LLOYD_FL": {
+"name": "Lloyd, Fla.",
+"p": [
+-84.015166,
+30.477907
+]
+},
+"SAL_CAPITOLA_FL": {
+"name": "Capitola, Fla.",
+"p": [
+-84.083713,
+30.456281
+]
+},
+"SAL_CHAIRES_FL": {
+"name": "Chaires, Fla.",
+"p": [
+-84.111495,
+30.439403
+]
+},
+"SAL_TALLAHASSEE_FL": {
+"name": "Tallahassee, Fla.",
+"p": [
+-84.281045,
+30.432814
+]
+},
+"SAL_DALE_MABRY_FIELD_FL": {
+"name": "Dale Mabry Field, Fla.",
+"p": [
+-84.325427,
+30.430602
+]
+},
+"SAL_MIDWAY_FL": {
+"name": "Midway, Fla.",
+"p": [
+-84.453211,
+30.495528
+]
+},
+"SAL_QUINCY_FL": {
+"name": "Quincy, Fla.",
+"p": [
+-84.591923,
+30.582757
+]
+},
+"SAL_GRETNA_FL": {
+"name": "Gretna, Fla.",
+"p": [
+-84.663472,
+30.615408
+]
+},
+"SAL_MT_PLEASANT_FL": {
+"name": "Mt. Pleasant, Fla.",
+"p": [
+-84.693168,
+30.655492
+]
+},
+"LN_CHATTAHOOCHEE_FL": {
+"name": "Chattahoochee, Fla.",
+"p": [
+-84.841254,
+30.685377
+]
+},
+"SAL_DURANT_FL": {
+"name": "Durant, Fla.",
+"p": [
+-82.186881,
+27.908914
+]
+},
+"SAL_BOYETTE_FL": {
+"name": "Boyette, Fla.",
+"p": [
+-82.22233,
+27.818113
+]
+},
+"SAL_BALM_FL": {
+"name": "Balm, Fla.",
+"p": [
+-82.263382,
+27.759929
+]
+},
+"SAL_WIMAUMA_FL": {
+"name": "Wimauma, Fla.",
+"p": [
+-82.297636,
+27.711347
+]
+},
+"SAL_WILLOW_FL": {
+"name": "Willow, Fla.",
+"p": [
+-82.349932,
+27.639952
+]
+},
+"SAL_PARRISH_FL": {
+"name": "Parrish, Fla.",
+"p": [
+-82.435386,
+27.585594
+]
+},
+"SAL_PALMETTO_ELLENTON_FL": {
+"name": "Palmetto-Ellenton, Fla.",
+"p": [
+-82.558115,
+27.502641
+]
+},
+"SAL_BRADENTON_FL": {
+"name": "Bradenton, Fla.",
+"p": [
+-82.572874,
+27.492862
+]
+},
+"SAL_ONECO_FL": {
+"name": "Oneco, Fla.",
+"p": [
+-82.545332,
+27.460747
+]
+},
+"SAL_SARASOTA_FL": {
+"name": "Sarasota, Fla.",
+"p": [
+-82.540711,
+27.345312
+]
+},
+"SAL_BEE_RIDGE_FL": {
+"name": "Bee Ridge, Fla.",
+"p": [
+-82.483762,
+27.283899
+]
+},
+"SAL_OSPREY_FL": {
+"name": "Osprey, Fla.",
+"p": [
+-82.467073,
+27.213712
+]
+},
+"SAL_LAUREL_FL": {
+"name": "Laurel, Fla.",
+"p": [
+-82.449183,
+27.138358
+]
+},
+"SAL_NOKOMIS_FL": {
+"name": "Nokomis, Fla.",
+"p": [
+-82.445117,
+27.121221
+]
+},
+"SAL_VENICE_FL": {
+"name": "Venice, Fla.",
+"p": [
+-82.440798,
+27.102513
+]
+},
+"SAL_WELCOME_FL": {
+"name": "Welcome, Fla.",
+"p": [
+-82.096144,
+27.864661
+]
+},
+"SAL_EDISON_FL": {
+"name": "Edison, Fla.",
+"p": [
+-82.065901,
+27.864673
+]
+},
+"SAL_NICHOLS_FL": {
+"name": "Nichols, Fla.",
+"p": [
+-82.028919,
+27.887181
+]
+},
+"SAL_MULBERRY_FL": {
+"name": "Mulberry, Fla.",
+"p": [
+-81.974006,
+27.893428
+]
+},
+"SAL_BARTOW_FL": {
+"name": "Bartow, Fla.",
+"p": [
+-81.842629,
+27.900358
+]
+},
+"SAL_LAKE_GARFIELD_FL": {
+"name": "Lake Garfield, Fla.",
+"p": [
+-81.764871,
+27.891037
+]
+},
+"SAL_ALTURAS_FL": {
+"name": "Alturas, Fla.",
+"p": [
+-81.714507,
+27.871539
+]
+},
+"SAL_BRADLEY_JUNCTION_FL": {
+"name": "Bradley Junction, Fla.",
+"p": [
+-81.977449,
+27.795269
+]
+},
+"SAL_BREWSTER_FL": {
+"name": "Brewster, Fla.",
+"p": [
+-81.973088,
+27.747515
+]
+},
+"SAL_FORT_GREEN_FL": {
+"name": "Fort Green, Fla.",
+"p": [
+-81.941709,
+27.606123
+]
+},
+"SAL_FORT_GREEN_SPRINGS_FL": {
+"name": "Fort Green Springs, Fla.",
+"p": [
+-81.937087,
+27.57995
+]
+},
+"SAL_ONA_FL": {
+"name": "Ona, Fla.",
+"p": [
+-81.916792,
+27.464924
+]
+},
+"SAL_LIMESTONE_FL": {
+"name": "Limestone, Fla.",
+"p": [
+-81.896011,
+27.346322
+]
+},
+"SAL_ARCADIA_FL": {
+"name": "Arcadia, Fla.",
+"p": [
+-81.862441,
+27.212513
+]
+},
+"SAL_NOCATEE_FL": {
+"name": "Nocatee, Fla.",
+"p": [
+-81.892458,
+27.162245
+]
+},
+"SAL_HULL_FL": {
+"name": "Hull, Fla.",
+"p": [
+-81.940331,
+27.122016
+]
+},
+"SAL_CARR_FL": {
+"name": "Carr, Fla.",
+"p": [
+-81.9562,
+27.094288
+]
+},
+"SAL_PLATT_FL": {
+"name": "Platt, Fla.",
+"p": [
+-81.996713,
+27.096329
+]
+},
+"SAL_MURDOCK_FL": {
+"name": "Murdock, Fla.",
+"p": [
+-82.126987,
+27.01975
+]
+},
+"SAL_EL_JOBEAN_FL": {
+"name": "El Jobean, Fla.",
+"p": [
+-82.205791,
+26.987967
+]
+},
+"SAL_CHARLOTTE_BEACH_FL": {
+"name": "Charlotte Beach, Fla.",
+"p": [
+-82.221485,
+26.936427
+]
+},
+"SAL_PLACIDA_FL": {
+"name": "Placida, Fla.",
+"p": [
+-82.258327,
+26.853873
+]
+},
+"SAL_GASPARILLA_FL": {
+"name": "Gasparilla, Fla.",
+"p": [
+-82.271828,
+26.79332
+]
+},
+"SAL_BOCA_GRANDE_FL": {
+"name": "Boca Grande, Fla.",
+"p": [
+-82.262426,
+26.753716
+]
+},
+"SAL_PORT_BOCA_GRANDE_FL": {
+"name": "Port Boca Grande, Fla.",
+"p": [
+-82.260438,
+26.723398
+]
+},
+"SAL_WATKINS_NC": {
+"name": "Watkins, N.C.",
+"p": [
+-78.500014,
+36.283743
+]
+},
+"SAL_DICKERSON_NC": {
+"name": "Dickerson, N.C.",
+"p": [
+-78.546321,
+36.268929
+]
+},
+"SAL_CLAY_NC": {
+"name": "Clay, N.C.",
+"p": [
+-78.585644,
+36.243946
+]
+},
+"SAL_TAR_RIVER_NC": {
+"name": "Tar River, N.C.",
+"p": [
+-78.626092,
+36.200278
+]
+},
+"SAL_HESTER_NC": {
+"name": "Hester, N.C.",
+"p": [
+-78.671412,
+36.17203
+]
+},
+"SAL_CREEDMOOR_NC": {
+"name": "Creedmoor, N.C.",
+"p": [
+-78.686314,
+36.122215
+]
+},
+"SAL_NORTHSIDE_NC": {
+"name": "Northside, N.C.",
+"p": [
+-78.746875,
+36.084158
+]
+},
+"SAL_BURTON_NC": {
+"name": "Burton, N.C.",
+"p": [
+-78.821195,
+36.030404
+]
+},
+"NW_DURHAM_NC": {
+"name": "Durham, N.C.",
+"p": [
+-78.904881,
+35.99619
+]
+},
+"SAL_ANDREWS_SC": {
+"name": "Andrews, S.C.",
+"p": [
+-79.556055,
+33.451078
+]
+},
+"SAL_KENT_SC": {
+"name": "Kent, S.C.",
+"p": [
+-79.485097,
+33.429939
+]
+},
+"SAL_OLIN_SC": {
+"name": "Olin, S.C.",
+"p": [
+-79.472774,
+33.42694
+]
+},
+"SAL_GRAVES_SC": {
+"name": "Graves, S.C.",
+"p": [
+-79.348004,
+33.394572
+]
+},
+"SAL_GEORGETOWN_SC": {
+"name": "Georgetown, S.C.",
+"p": [
+-79.295661,
+33.37553
+]
+},
+"SAL_ROCKINGHAM_NC": {
+"name": "Rockingham, N.C.",
+"p": [
+-79.776266,
+34.935975
+]
+},
+"SAL_PEE_DEE_NC": {
+"name": "Pee Dee, N.C.",
+"p": [
+-79.890622,
+34.935548
+]
+},
+"SAL_LILESVILLE_NC": {
+"name": "Lilesville, N.C.",
+"p": [
+-79.983598,
+34.969493
+]
+},
+"SAL_WADESBORO_NC": {
+"name": "Wadesboro, N.C.",
+"p": [
+-80.07203,
+34.976154
+]
+},
+"SAL_RUSSELLVILLE_NC": {
+"name": "Russellville, N.C.",
+"p": [
+-80.124302,
+34.983321
+]
+},
+"SAL_POLKTON_NC": {
+"name": "Polkton, N.C.",
+"p": [
+-80.201453,
+35.005685
+]
+},
+"SAL_PEACHLAND_NC": {
+"name": "Peachland, N.C.",
+"p": [
+-80.26621,
+34.993609
+]
+},
+"SAL_MARSHVILLE_NC": {
+"name": "Marshville, N.C.",
+"p": [
+-80.366225,
+34.987794
+]
+},
+"SAL_WINGATE_NC": {
+"name": "Wingate, N.C.",
+"p": [
+-80.448819,
+34.983355
+]
+},
+"SAL_MONROE_NC": {
+"name": "Monroe, N.C.",
+"p": [
+-80.549835,
+34.985322
+]
+},
+"SAL_MINERAL_SPRINGS_NC": {
+"name": "Mineral Springs, N.C.",
+"p": [
+-80.669178,
+34.938848
+]
+},
+"SAL_WAXHAW_NC": {
+"name": "Waxhaw, N.C.",
+"p": [
+-80.744186,
+34.924855
+]
+},
+"SAL_PAYNE_SC": {
+"name": "Payne, S.C.",
+"p": [
+-80.837523,
+34.88294
+]
+},
+"SAL_VAN_WYCK_SC": {
+"name": "Van Wyck, S.C.",
+"p": [
+-80.846649,
+34.860398
+]
+},
+"SAL_CATAWBA_SC": {
+"name": "Catawba, S.C.",
+"p": [
+-80.91054,
+34.852825
+]
+},
+"SAL_EDGMOOR_SC": {
+"name": "Edgmoor, S.C.",
+"p": [
+-81.013158,
+34.804741
+]
+},
+"SAL_RODMAN_SC": {
+"name": "Rodman, S.C.",
+"p": [
+-81.085716,
+34.769793
+]
+},
+"SAL_CHESTER_SC": {
+"name": "Chester, S.C.",
+"p": [
+-81.217599,
+34.708599
+]
+},
+"SAL_LEEDS_SC": {
+"name": "Leeds, S.C.",
+"p": [
+-81.385752,
+34.637129
+]
+},
+"SAL_PRIDE_SC": {
+"name": "Pride, S.C.",
+"p": [
+-81.415002,
+34.623812
+]
+},
+"SAL_CARLISLE_SC": {
+"name": "Carlisle, S.C.",
+"p": [
+-81.462016,
+34.594797
+]
+},
+"SAL_WHITMIRE_SC": {
+"name": "Whitmire, S.C.",
+"p": [
+-81.613281,
+34.505694
+]
+},
+"SAL_RENNO_SC": {
+"name": "Renno, S.C.",
+"p": [
+-81.766163,
+34.473492
+]
+},
+"SAL_CLINTON_SC": {
+"name": "Clinton, S.C.",
+"p": [
+-81.880493,
+34.472835
+]
+},
+"SAL_MOUNTVILLE_SC": {
+"name": "Mountville, S.C.",
+"p": [
+-81.967393,
+34.367214
+]
+},
+"SAL_CROSS_HILL_SC": {
+"name": "Cross Hill, S.C.",
+"p": [
+-81.982801,
+34.309236
+]
+},
+"SAL_GREENWOOD_SC": {
+"name": "Greenwood, S.C.",
+"p": [
+-82.161203,
+34.192451
+]
+},
+"SAL_ABBEVILLE_SC": {
+"name": "Abbeville, S.C.",
+"p": [
+-82.379372,
+34.172978
+]
+},
+"SAL_CALHOUN_FALLS_SC": {
+"name": "Calhoun Falls, S.C.",
+"p": [
+-82.596613,
+34.093254
+]
+},
+"SAL_HEARDMONT_GA": {
+"name": "Heardmont, Ga.",
+"p": [
+-82.692468,
+34.109664
+]
+},
+"SAL_MIDDLETON_GA": {
+"name": "Middleton, Ga.",
+"p": [
+-82.768293,
+34.099369
+]
+},
+"SAL_ELBERTON_GA": {
+"name": "Elberton, Ga.",
+"p": [
+-82.866861,
+34.113113
+]
+},
+"SAL_OGLESBY_GA": {
+"name": "Oglesby, Ga.",
+"p": [
+-82.972373,
+34.074673
+]
+},
+"SAL_BERKELEY_GA": {
+"name": "Berkeley, Ga.",
+"p": [
+-83.034872,
+34.043136
+]
+},
+"SAL_COMER_GA": {
+"name": "Comer, Ga.",
+"p": [
+-83.126505,
+34.062144
+]
+},
+"SAL_COLBERT_GA": {
+"name": "Colbert, Ga.",
+"p": [
+-83.212721,
+34.03831
+]
+},
+"SAL_HULL_GA": {
+"name": "Hull, Ga.",
+"p": [
+-83.293419,
+34.014781
+]
+},
+"SAL_ATHENS_GA": {
+"name": "Athens, Ga.",
+"p": [
+-83.378063,
+33.965915
+]
+},
+"SAL_BOGART_GA": {
+"name": "Bogart, Ga.",
+"p": [
+-83.534292,
+33.948518
+]
+},
+"SAL_STATHAM_GA": {
+"name": "Statham, Ga.",
+"p": [
+-83.597892,
+33.965189
+]
+},
+"SAL_WINDER_GA": {
+"name": "Winder, Ga.",
+"p": [
+-83.721876,
+33.990995
+]
+},
+"SAL_AUBURN_GA": {
+"name": "Auburn, Ga.",
+"p": [
+-83.828406,
+34.013278
+]
+},
+"SAL_DACULA_GA": {
+"name": "Dacula, Ga.",
+"p": [
+-83.898605,
+33.989061
+]
+},
+"SAL_LAWRENCEVILLE_GA": {
+"name": "Lawrenceville, Ga.",
+"p": [
+-83.987523,
+33.961636
+]
+},
+"SAL_GLOSTER_GA": {
+"name": "Gloster, Ga.",
+"p": [
+-84.064621,
+33.910528
+]
+},
+"SAL_LILBURN_GA": {
+"name": "Lilburn, Ga.",
+"p": [
+-84.139441,
+33.883034
+]
+},
+"SAL_TUCKER_GA": {
+"name": "Tucker, Ga.",
+"p": [
+-84.219019,
+33.851065
+]
+},
+"SAL_EMORY_UNIVERSITY_GA": {
+"name": "Emory University, Ga.",
+"p": [
+-84.334592,
+33.804283
+]
+},
+"CGA_ATLANTA_GA": {
+"name": "Atlanta (Terminal Station), Ga.",
+"p": [
+-84.397529,
+33.753066
+]
+},
+"SAL_FLOYD_GA": {
+"name": "Floyd, Ga.",
+"p": [
+-84.592157,
+33.847281
+]
+},
+"SAL_POWDER_SPRINGS_GA": {
+"name": "Powder Springs, Ga.",
+"p": [
+-84.681752,
+33.864295
+]
+},
+"SAL_HIRAM_GA": {
+"name": "Hiram, Ga.",
+"p": [
+-84.758039,
+33.88283
+]
+},
+"SAL_DALLAS_GA": {
+"name": "Dallas, Ga.",
+"p": [
+-84.843499,
+33.912804
+]
+},
+"SAL_HANLIN_GA": {
+"name": "Hanlin, Ga.",
+"p": [
+-84.91653,
+33.947001
+]
+},
+"SAL_ROCKMART_GA": {
+"name": "Rockmart, Ga.",
+"p": [
+-85.057879,
+33.995139
+]
+},
+"SAL_FISH_GA": {
+"name": "Fish, Ga.",
+"p": [
+-85.138578,
+34.001482
+]
+},
+"SAL_CEDARTOWN_GA": {
+"name": "Cedartown, Ga.",
+"p": [
+-85.255966,
+34.008955
+]
+},
+"SAL_AKES_GA": {
+"name": "Akes, Ga.",
+"p": [
+-85.308411,
+33.972698
+]
+},
+"SAL_ESOM_GA": {
+"name": "Esom, Ga.",
+"p": [
+-85.390216,
+33.951588
+]
+},
+"SAL_BORDEN_SPRINGS_AL": {
+"name": "Borden Springs, Ala.",
+"p": [
+-85.473078,
+33.928897
+]
+},
+"SAL_PIEDMONT_AL": {
+"name": "Piedmont, Ala.",
+"p": [
+-85.611689,
+33.922419
+]
+},
+"SAL_MAXWELLBORN_AL": {
+"name": "Maxwellborn, Ala.",
+"p": [
+-85.729719,
+33.874913
+]
+},
+"SAL_TREDEGAR_AL": {
+"name": "Tredegar, Ala.",
+"p": [
+-85.773481,
+33.852859
+]
+},
+"SAL_WELLINGTON_AL": {
+"name": "Wellington, Ala.",
+"p": [
+-85.899164,
+33.820273
+]
+},
+"SAL_OHATCHEE_AL": {
+"name": "Ohatchee, Ala.",
+"p": [
+-86.003388,
+33.783868
+]
+},
+"SAL_LOCK_AL": {
+"name": "Lock, Ala.",
+"p": [
+-86.052006,
+33.775166
+]
+},
+"SAL_RAGLAND_AL": {
+"name": "Ragland, Ala.",
+"p": [
+-86.153063,
+33.740446
+]
+},
+"SAL_WATTSVILLE_AL": {
+"name": "Wattsville, Ala.",
+"p": [
+-86.284432,
+33.682219
+]
+},
+"SAL_HARDWICK_AL": {
+"name": "Hardwick, Ala.",
+"p": [
+-86.354182,
+33.687015
+]
+},
+"SAL_ODENVILLE_AL": {
+"name": "Odenville, Ala.",
+"p": [
+-86.396716,
+33.680396
+]
+},
+"SAL_SANIE_AL": {
+"name": "Sanie, Ala.",
+"p": [
+-86.478169,
+33.668844
+]
+},
+"SAL_PARSONS_AL": {
+"name": "Parsons, Ala.",
+"p": [
+-86.513786,
+33.628922
+]
+},
+"SAL_ROPER_AL": {
+"name": "Roper, Ala.",
+"p": [
+-86.584687,
+33.607485
+]
+},
+"SAL_ALTON_AL": {
+"name": "Alton, Ala.",
+"p": [
+-86.642142,
+33.576737
+]
+},
+"SAL_IRONDALE_AL": {
+"name": "Irondale, Ala.",
+"p": [
+-86.707231,
+33.536351
+]
+},
+"SOU_BIRMINGHAM_AL": {
+"name": "Birmingham, Ala.",
+"p": [
+-86.798216,
+33.5222
+]
+},
+"SAL_SCHOLL_NC": {
+"name": "Scholl, N.C.",
+"p": [
+-79.653113,
+34.816636
+]
+},
+"SAL_GIBSON_NC": {
+"name": "Gibson, N.C.",
+"p": [
+-79.61096,
+34.758797
+]
+},
+"SAL_FLETCHER_SC": {
+"name": "Fletcher, S.C.",
+"p": [
+-79.577134,
+34.71168
+]
+},
+"SAL_MCCOLL_SC": {
+"name": "McColl, S.C.",
+"p": [
+-79.544471,
+34.668847
+]
+},
+"SAL_CLIO_SC": {
+"name": "Clio, S.C.",
+"p": [
+-79.542768,
+34.580502
+]
+},
+"SAL_MINTURN_SC": {
+"name": "Minturn, S.C.",
+"p": [
+-79.474162,
+34.517007
+]
+},
+"SAL_LITTLE_ROCK_SC": {
+"name": "Little Rock, S.C.",
+"p": [
+-79.407268,
+34.473723
+]
+},
+"SAL_DILLON_SC": {
+"name": "Dillon, S.C.",
+"p": [
+-79.376693,
+34.419624
+]
+},
+"SAL_FLOYDALE_SC": {
+"name": "Floydale, S.C.",
+"p": [
+-79.340901,
+34.324858
+]
+},
+"SAL_SMITHBORO_SC": {
+"name": "Smithboro, S.C.",
+"p": [
+-79.30611,
+34.273928
+]
+},
+"SAL_MULLINS_SC": {
+"name": "Mullins, S.C.",
+"p": [
+-79.259342,
+34.204145
+]
+},
+"SAL_RAINS_SC": {
+"name": "Rains, S.C.",
+"p": [
+-79.315457,
+34.09786
+]
+},
+"SAL_CENTENARY_SC": {
+"name": "Centenary, S.C.",
+"p": [
+-79.354908,
+34.032208
+]
+},
+"SAL_GRESHAM_SC": {
+"name": "Gresham, S.C.",
+"p": [
+-79.41108,
+33.929033
+]
+},
+"SAL_POSTON_SC": {
+"name": "Poston, S.C.",
+"p": [
+-79.426275,
+33.875343
+]
+},
+"SAL_JOHNSONVILLE_SC": {
+"name": "Johnsonville, S.C.",
+"p": [
+-79.449075,
+33.817886
+]
+},
+"SAL_HEMINGWAY_SC": {
+"name": "Hemingway, S.C.",
+"p": [
+-79.449148,
+33.755388
+]
+},
+"SAL_HENRY_SC": {
+"name": "Henry, S.C.",
+"p": [
+-79.492061,
+33.69103
+]
+},
+"SAL_NESMITH_SC": {
+"name": "Nesmith, S.C.",
+"p": [
+-79.514661,
+33.659426
+]
+},
+"SAL_MORRISVILLE_SC": {
+"name": "Morrisville, S.C.",
+"p": [
+-79.538283,
+33.610334
+]
+},
+"SAL_WARSAW_SC": {
+"name": "Warsaw, S.C.",
+"p": [
+-79.549662,
+33.512351
+]
+},
+"SAL_OCEDA_SC": {
+"name": "Oceda, S.C.",
+"p": [
+-79.637306,
+33.350334
+]
+},
+"SAL_JAMESTOWN_SC": {
+"name": "Jamestown, S.C.",
+"p": [
+-79.695118,
+33.283008
+]
+},
+"SAL_WITHERBEE_SC": {
+"name": "Witherbee, S.C.",
+"p": [
+-79.844007,
+33.160648
+]
+},
+"SAL_CORDESVILLE_SC": {
+"name": "Cordesville, S.C.",
+"p": [
+-79.894753,
+33.123105
+]
+},
+"SAL_INNESS_SC": {
+"name": "Inness, S.C.",
+"p": [
+-79.982643,
+32.915636
+]
+},
+"SAL_NORTH_CHARLESTON_SC": {
+"name": "North Charleston, S.C.",
+"p": [
+-79.973178,
+32.858794
+]
+},
+"SAL_CHARLESTON_SC": {
+"name": "Charleston, S.C.",
+"p": [
+-79.971613,
+32.797035
+]
+},
+"SAL_ALBEMARLE_SC": {
+"name": "Albemarle, S.C.",
+"p": [
+-80.038404,
+32.785655
+]
+},
+"SAL_STONO_SC": {
+"name": "Stono, S.C.",
+"p": [
+-80.156744,
+32.75173
+]
+},
+"SAL_MEGGETTS_SC": {
+"name": "Meggetts, S.C.",
+"p": [
+-80.277983,
+32.710742
+]
+},
+"SAL_BARRELVILLE_SC": {
+"name": "Barrelville, S.C.",
+"p": [
+-80.370044,
+32.6797
+]
+},
+"SAL_AIRY_HALL_SC": {
+"name": "Airy Hall, S.C.",
+"p": [
+-80.526515,
+32.626543
+]
+},
+"SAL_WIGGINS_SC": {
+"name": "Wiggins, S.C.",
+"p": [
+-80.584089,
+32.606982
+]
+},
+"SAL_DALE_SC": {
+"name": "Dale, S.C.",
+"p": [
+-80.717169,
+32.561779
+]
+},
+"SAL_LOBECO_SC": {
+"name": "Lobeco, S.C.",
+"p": [
+-80.764521,
+32.546264
+]
+},
+"SAL_COOSAW_SC": {
+"name": "Coosaw, S.C.",
+"p": [
+-80.794677,
+32.542366
+]
+},
+"SAL_PRITCHARD_SC": {
+"name": "Pritchard, S.C.",
+"p": [
+-81.006279,
+32.233777
+]
+},
+"SAL_LEVY_SC": {
+"name": "Levy, S.C.",
+"p": [
+-81.035346,
+32.19573
+]
+},
+"SAL_PITTSBORO_NC": {
+"name": "Pittsboro, N.C.",
+"p": [
+-79.17271,
+35.71983
+]
+},
+"SAL_WILLIAMS_GA": {
+"name": "Williams, Ga.",
+"p": [
+-81.255493,
+32.107476
+]
+},
+"SAL_OTTAWA_GA": {
+"name": "Ottawa, Ga.",
+"p": [
+-81.302087,
+32.121339
+]
+},
+"SAL_MELDRIM_GA": {
+"name": "Meldrim, Ga.",
+"p": [
+-81.375509,
+32.142811
+]
+},
+"SAL_ELLABELL_GA": {
+"name": "Ellabell, Ga.",
+"p": [
+-81.484997,
+32.12304
+]
+},
+"SAL_LANIER_GA": {
+"name": "Lanier, Ga.",
+"p": [
+-81.537982,
+32.129551
+]
+},
+"SAL_PEMBROKE_GA": {
+"name": "Pembroke, Ga.",
+"p": [
+-81.623221,
+32.13557
+]
+},
+"SAL_REKA_GA": {
+"name": "Reka, Ga.",
+"p": [
+-81.678345,
+32.139427
+]
+},
+"SAL_GROVELAND_GA": {
+"name": "Groveland, Ga.",
+"p": [
+-81.745475,
+32.144096
+]
+},
+"SAL_DAISY_GA": {
+"name": "Daisy, Ga.",
+"p": [
+-81.838268,
+32.150832
+]
+},
+"SAL_CLAXTON_GA": {
+"name": "Claxton, Ga.",
+"p": [
+-81.904398,
+32.161045
+]
+},
+"SAL_HAGAN_GA": {
+"name": "Hagan, Ga.",
+"p": [
+-81.937126,
+32.155017
+]
+},
+"SAL_BELLVILLE_GA": {
+"name": "Bellville, Ga.",
+"p": [
+-81.977543,
+32.152701
+]
+},
+"SAL_MANASSAS_GA": {
+"name": "Manassas, Ga.",
+"p": [
+-82.02118,
+32.16053
+]
+},
+"SAL_COLLINS_GA": {
+"name": "Collins, Ga.",
+"p": [
+-82.10961,
+32.178925
+]
+},
+"SAL_TOOMBS_GA": {
+"name": "Toombs, Ga.",
+"p": [
+-82.218594,
+32.180749
+]
+},
+"SAL_LYONS_GA": {
+"name": "Lyons, Ga.",
+"p": [
+-82.322083,
+32.204037
+]
+},
+"SAL_VIDALIA_GA": {
+"name": "Vidalia, Ga.",
+"p": [
+-82.412977,
+32.219226
+]
+},
+"SAL_MCGREGOR_GA": {
+"name": "McGregor, Ga.",
+"p": [
+-82.511623,
+32.199865
+]
+},
+"SAL_AILEY_GA": {
+"name": "Ailey, Ga.",
+"p": [
+-82.565449,
+32.187043
+]
+},
+"SAL_MOUNT_VERNON_GA": {
+"name": "Mount Vernon, Ga.",
+"p": [
+-82.594649,
+32.189727
+]
+},
+"SAL_OCHWALKEE_GA": {
+"name": "Ochwalkee, Ga.",
+"p": [
+-82.644705,
+32.193857
+]
+},
+"SAL_GLENWOOD_GA": {
+"name": "Glenwood, Ga.",
+"p": [
+-82.670504,
+32.180988
+]
+},
+"SAL_ALAMO_GA": {
+"name": "Alamo, Ga.",
+"p": [
+-82.778496,
+32.147851
+]
+},
+"SAL_ERICK_GA": {
+"name": "Erick, Ga.",
+"p": [
+-82.826061,
+32.124662
+]
+},
+"SAL_HELENA_GA": {
+"name": "Helena, Ga.",
+"p": [
+-82.914622,
+32.074153
+]
+},
+"SAL_MILAN_GA": {
+"name": "Milan, Ga.",
+"p": [
+-83.062134,
+32.019059
+]
+},
+"SAL_RHINE_GA": {
+"name": "Rhine, Ga.",
+"p": [
+-83.197562,
+31.989037
+]
+},
+"SAL_COPELAND_GA": {
+"name": "Copeland, Ga.",
+"p": [
+-83.248552,
+31.988484
+]
+},
+"SAL_ABBEVILLE_GA": {
+"name": "Abbeville, Ga.",
+"p": [
+-83.306477,
+31.987824
+]
+},
+"SAL_ROCHELLE_GA": {
+"name": "Rochelle, Ga.",
+"p": [
+-83.456393,
+31.951517
+]
+},
+"SAL_PITTS_GA": {
+"name": "Pitts, Ga.",
+"p": [
+-83.542925,
+31.946258
+]
+},
+"SAL_SEVILLE_GA": {
+"name": "Seville, Ga.",
+"p": [
+-83.602693,
+31.960064
+]
+},
+"SAL_PENIA_GA": {
+"name": "Penia, Ga.",
+"p": [
+-83.702918,
+31.969714
+]
+},
+"SAL_CORDELE_GA": {
+"name": "Cordele, Ga.",
+"p": [
+-83.785698,
+31.969543
+]
+},
+"SAL_CONEY_GA": {
+"name": "Coney, Ga.",
+"p": [
+-83.885828,
+31.956404
+]
+},
+"SAL_FLINTSIDE_GA": {
+"name": "Flintside, Ga.",
+"p": [
+-83.954408,
+31.954953
+]
+},
+"SAL_COBB_GA": {
+"name": "Cobb, Ga.",
+"p": [
+-83.989159,
+31.958825
+]
+},
+"SAL_DE_SOTO_GA": {
+"name": "De Soto, Ga.",
+"p": [
+-84.06335,
+31.954954
+]
+},
+"SAL_LESLIE_GA": {
+"name": "Leslie, Ga.",
+"p": [
+-84.08749,
+31.9561
+]
+},
+"SAL_HUNTINGTON_GA": {
+"name": "Huntington, Ga.",
+"p": [
+-84.141665,
+32.002882
+]
+},
+"SAL_AMERICUS_GA": {
+"name": "Americus, Ga.",
+"p": [
+-84.23398,
+32.066874
+]
+},
+"SAL_NEW_POINT_GA": {
+"name": "New Point, Ga.",
+"p": [
+-84.308263,
+32.052432
+]
+},
+"SAL_PLAINS_GA": {
+"name": "Plains, Ga.",
+"p": [
+-84.392923,
+32.033805
+]
+},
+"SAL_PRESTON_GA": {
+"name": "Preston, Ga.",
+"p": [
+-84.540057,
+32.060181
+]
+},
+"SAL_RICHLAND_GA": {
+"name": "Richland, Ga.",
+"p": [
+-84.667332,
+32.088833
+]
+},
+"SAL_LUMPKIN_GA": {
+"name": "Lumpkin, Ga.",
+"p": [
+-84.796815,
+32.056212
+]
+},
+"SAL_LOUVALE_GA": {
+"name": "Louvale, Ga.",
+"p": [
+-84.836679,
+32.1512
+]
+},
+"SAL_UNION_GA": {
+"name": "Union, Ga.",
+"p": [
+-84.904785,
+32.155984
+]
+},
+"SAL_OMAHA_GA": {
+"name": "Omaha, Ga.",
+"p": [
+-85.016904,
+32.150806
+]
+},
+"SAL_MCLENDON_AL": {
+"name": "McLendon, Ala.",
+"p": [
+-85.098092,
+32.15699
+]
+},
+"SAL_PITTSVIEW_AL": {
+"name": "Pittsview, Ala.",
+"p": [
+-85.16606,
+32.18837
+]
+},
+"SAL_RUTHERFORD_AL": {
+"name": "Rutherford, Ala.",
+"p": [
+-85.319669,
+32.189662
+]
+},
+"SAL_HURTSBORO_AL": {
+"name": "Hurtsboro, Ala.",
+"p": [
+-85.415795,
+32.242212
+]
+},
+"SAL_HANNON_AL": {
+"name": "Hannon, Ala.",
+"p": [
+-85.52653,
+32.239664
+]
+},
+"SAL_FORT_DAVIS_AL": {
+"name": "Fort Davis, Ala.",
+"p": [
+-85.714168,
+32.244536
+]
+},
+"SAL_HARDAWAY_AL": {
+"name": "Hardaway, Ala.",
+"p": [
+-85.857845,
+32.286022
+]
+},
+"SAL_CHESSON_AL": {
+"name": "Chesson, Ala.",
+"p": [
+-85.947817,
+32.296239
+]
+},
+"SAL_CECIL_AL": {
+"name": "Cecil, Ala.",
+"p": [
+-86.025758,
+32.30735
+]
+},
+"SAL_MERRY_AL": {
+"name": "Merry, Ala.",
+"p": [
+-86.109452,
+32.350334
+]
+},
+"SAL_MITYLENE_AL": {
+"name": "Mitylene, Ala.",
+"p": [
+-86.183994,
+32.384371
+]
+},
+"SAL_KILBY_AL": {
+"name": "Kilby, Ala.",
+"p": [
+-86.264643,
+32.409019
+]
+},
+"LN_MONTGOMERY_AL": {
+"name": "Montgomery, Ala.",
+"p": [
+-86.314279,
+32.38089
+]
+},
+"ACL_WILMINGTON_NC": {
+"name": "Wilmington, N.C.",
+"p": [
+-77.951584,
+34.241688
+]
+},
+"SAL_NAVASSA_NC": {
+"name": "Navassa, N.C.",
+"p": [
+-77.99667,
+34.258344
+]
+},
+"SAL_EASTBROOK_NC": {
+"name": "Eastbrook, N.C.",
+"p": [
+-78.058924,
+34.279176
+]
+},
+"SAL_NORTH_WEST_NC": {
+"name": "North West, N.C.",
+"p": [
+-78.16916,
+34.315776
+]
+},
+"SAL_ACME_NC": {
+"name": "Acme, N.C.",
+"p": [
+-78.211163,
+34.329686
+]
+},
+"SAL_ARMOUR_NC": {
+"name": "Armour, N.C.",
+"p": [
+-78.26935,
+34.348921
+]
+},
+"SAL_EAST_ARCADIA_NC": {
+"name": "East Arcadia, N.C.",
+"p": [
+-78.343691,
+34.375081
+]
+},
+"SAL_COUNCILS_NC": {
+"name": "Councils, N.C.",
+"p": [
+-78.467576,
+34.420844
+]
+},
+"SAL_ROSINDALE_NC": {
+"name": "Rosindale, N.C.",
+"p": [
+-78.528901,
+34.443431
+]
+},
+"SAL_ELKTON_NC": {
+"name": "Elkton, N.C.",
+"p": [
+-78.607245,
+34.472238
+]
+},
+"SAL_CLARKTON_NC": {
+"name": "Clarkton, N.C.",
+"p": [
+-78.655649,
+34.48991
+]
+},
+"SAL_ABBOTTSBURG_NC": {
+"name": "Abbottsburg, N.C.",
+"p": [
+-78.72662,
+34.515722
+]
+},
+"SAL_BLADENBORO_NC": {
+"name": "Bladenboro, N.C.",
+"p": [
+-78.78753,
+34.537691
+]
+},
+"SAL_ALLENTON_NC": {
+"name": "Allenton, N.C.",
+"p": [
+-78.934257,
+34.590283
+]
+},
+"SAL_LUMBERTON_NC": {
+"name": "Lumberton, N.C.",
+"p": [
+-79.010391,
+34.617186
+]
+},
+"SAL_LOWE_NC": {
+"name": "Lowe, N.C.",
+"p": [
+-79.105152,
+34.650474
+]
+},
+"SAL_PEMBROKE_NC": {
+"name": "Pembroke, N.C.",
+"p": [
+-79.193794,
+34.681955
+]
+},
+"SAL_RED_BANKS_NC": {
+"name": "Red Banks, N.C.",
+"p": [
+-79.248653,
+34.701553
+]
+},
+"SAL_DAYSTROM_NC": {
+"name": "Daystrom, N.C.",
+"p": [
+-79.315933,
+34.725614
+]
+},
+"SAL_MAXTON_NC": {
+"name": "Maxton, N.C.",
+"p": [
+-79.347306,
+34.736822
+]
+},
+"SAL_LAURINBURG_NC": {
+"name": "Laurinburg, N.C.",
+"p": [
+-79.46134,
+34.777635
+]
+},
+"SAL_LAUREL_HILL_NC": {
+"name": "Laurel Hill, N.C.",
+"p": [
+-79.545302,
+34.807865
+]
+},
+"SAL_OLD_HUNDRED_NC": {
+"name": "Old Hundred, N.C.",
+"p": [
+-79.592374,
+34.830767
+]
+},
+"SAL_STOUTS_NC": {
+"name": "Stouts, N.C.",
+"p": [
+-80.635498,
+35.05186
+]
+},
+"SAL_INDIAN_TRAIL_NC": {
+"name": "Indian Trail, N.C.",
+"p": [
+-80.668041,
+35.077602
+]
+},
+"SAL_MATTHEWS_NC": {
+"name": "Matthews, N.C.",
+"p": [
+-80.716541,
+35.114082
+]
+},
+"SAL_RAMA_NC": {
+"name": "Rama, N.C.",
+"p": [
+-80.762827,
+35.168277
+]
+},
+"SAL_CHARLOTTE_NC": {
+"name": "Charlotte, N.C.",
+"p": [
+-80.840319,
+35.237264
+]
+},
+"SAL_THRIFT_NC": {
+"name": "Thrift, N.C.",
+"p": [
+-80.942198,
+35.281441
+]
+},
+"SAL_MOUNT_HOLLY_NC": {
+"name": "Mount Holly, N.C.",
+"p": [
+-81.015763,
+35.297619
+]
+},
+"SAL_STANLEY_NC": {
+"name": "Stanley, N.C.",
+"p": [
+-81.095597,
+35.359324
+]
+},
+"SAL_IRON_NC": {
+"name": "Iron, N.C.",
+"p": [
+-81.140713,
+35.423924
+]
+},
+"SAL_LINCOLNTON_NC": {
+"name": "Lincolnton, N.C.",
+"p": [
+-81.25246,
+35.471266
+]
+},
+"SAL_CROUSE_NC": {
+"name": "Crouse, N.C.",
+"p": [
+-81.309995,
+35.418642
+]
+},
+"SAL_CHERRYVILLE_NC": {
+"name": "Cherryville, N.C.",
+"p": [
+-81.379195,
+35.379705
+]
+},
+"SAL_WACO_NC": {
+"name": "Waco, N.C.",
+"p": [
+-81.428837,
+35.361454
+]
+},
+"SAL_SHELBY_NC": {
+"name": "Shelby, N.C.",
+"p": [
+-81.535079,
+35.298014
+]
+},
+"SAL_LAWNDALE_JUNCTION_NC": {
+"name": "Lawndale Junction, N.C.",
+"p": [
+-81.572217,
+35.300948
+]
+},
+"SAL_LATTIMORE_NC": {
+"name": "Lattimore, N.C.",
+"p": [
+-81.648969,
+35.318169
+]
+},
+"SAL_MOORESBORO_NC": {
+"name": "Mooresboro, N.C.",
+"p": [
+-81.714911,
+35.303826
+]
+},
+"SAL_ELLENBORO_NC": {
+"name": "Ellenboro, N.C.",
+"p": [
+-81.759823,
+35.3285
+]
+},
+"SAL_BOSTIC_NC": {
+"name": "Bostic, N.C.",
+"p": [
+-81.84566,
+35.360913
+]
+},
+"SAL_FOREST_CITY_NC": {
+"name": "Forest City, N.C.",
+"p": [
+-81.885467,
+35.34454
+]
+},
+"SAL_RUTHERFORDTON_NC": {
+"name": "Rutherfordton, N.C.",
+"p": [
+-81.942149,
+35.365734
+]
+},
+"SAL_SAMPSON_CITY_FL": {
+"name": "Sampson City, Fla.",
+"p": [
+-82.209321,
+29.912003
+]
+},
+"SAL_CLAYNO_FL": {
+"name": "Clayno, Fla.",
+"p": [
+-82.271158,
+29.903416
+]
+},
+"SAL_BROOKER_FL": {
+"name": "Brooker, Fla.",
+"p": [
+-82.339303,
+29.887689
+]
+},
+"SAL_LA_CROSSE_FL": {
+"name": "La Crosse, Fla.",
+"p": [
+-82.40606,
+29.848041
+]
+},
+"SAL_HAINESWORTH_FL": {
+"name": "Hainesworth, Fla.",
+"p": [
+-82.44706,
+29.819629
+]
+},
+"SAL_ALACHUA_FL": {
+"name": "Alachua, Fla.",
+"p": [
+-82.496635,
+29.787189
+]
+},
+"SAL_ARNO_FL": {
+"name": "Arno, Fla.",
+"p": [
+-82.578603,
+29.771332
+]
+},
+"SAL_BUDA_FL": {
+"name": "Buda, Fla.",
+"p": [
+-82.623926,
+29.760112
+]
+},
+"SAL_NEALS_FL": {
+"name": "Neals, Fla.",
+"p": [
+-82.711907,
+29.768896
+]
+},
+"SAL_WILLIFORD_FL": {
+"name": "Williford, Fla.",
+"p": [
+-82.791759,
+29.786373
+]
+},
+"SAL_BELL_FL": {
+"name": "Bell, Fla.",
+"p": [
+-82.861938,
+29.75564
+]
+},
+"SAL_CUTHBERT_GA": {
+"name": "Cuthbert, Ga.",
+"p": [
+-84.797643,
+31.770822
+]
+},
+"SAL_CARNEGIE_GA": {
+"name": "Carnegie, Ga.",
+"p": [
+-84.777497,
+31.636482
+]
+},
+"SAL_MOYE_GA": {
+"name": "Moye, Ga.",
+"p": [
+-84.771404,
+31.606947
+]
+},
+"SAL_EDISON_GA": {
+"name": "Edison, Ga.",
+"p": [
+-84.737424,
+31.558644
+]
+},
+"SAL_TURMAN_GA": {
+"name": "Turman, Ga.",
+"p": [
+-84.728613,
+31.496675
+]
+},
+"SAL_ARLINGTON_GA": {
+"name": "Arlington, Ga.",
+"p": [
+-84.713978,
+31.421085
+]
+},
+"SAL_ROWENA_GA": {
+"name": "Rowena, Ga.",
+"p": [
+-84.714285,
+31.363566
+]
+},
+"SAL_DAMASCUS_GA": {
+"name": "Damascus, Ga.",
+"p": [
+-84.717618,
+31.283326
+]
+},
+"SAL_COREA_GA": {
+"name": "Corea, Ga.",
+"p": [
+-84.724428,
+31.219389
+]
+},
+"SAL_COLQUITT_GA": {
+"name": "Colquitt, Ga.",
+"p": [
+-84.720172,
+31.164008
+]
+},
+"SAL_BABCOCK_GA": {
+"name": "Babcock, Ga.",
+"p": [
+-84.682772,
+31.098862
+]
+},
+"SAL_ELDORENDO_GA": {
+"name": "Eldorendo, Ga.",
+"p": [
+-84.649307,
+31.040717
+]
+},
+"SAL_AUSMAC_GA": {
+"name": "Ausmac, Ga.",
+"p": [
+-84.627231,
+31.002278
+]
+},
+"SAL_LYNN_GA": {
+"name": "Lynn, Ga.",
+"p": [
+-84.614567,
+30.980196
+]
+},
+"SAL_WEST_BAINBRIDGE_GA": {
+"name": "West Bainbridge, Ga.",
+"p": [
+-84.585464,
+30.917017
+]
+},
+"SAL_BAINBRIDGE_GA": {
+"name": "Bainbridge, Ga.",
+"p": [
+-84.58291,
+30.903798
+]
+},
+"SAL_BOWER_GA": {
+"name": "Bower, Ga.",
+"p": [
+-84.527978,
+30.802809
+]
+},
+"SAL_ATTAPULGUS_GA": {
+"name": "Attapulgus, Ga.",
+"p": [
+-84.500423,
+30.749629
+]
+},
+"SAL_LAINGKAT_GA": {
+"name": "Laingkat, Ga.",
+"p": [
+-84.488302,
+30.718742
+]
+},
+"SAL_JAMIESON_FL": {
+"name": "Jamieson, Fla.",
+"p": [
+-84.452485,
+30.662424
+]
+},
+"SAL_HINSON_FL": {
+"name": "Hinson, Fla.",
+"p": [
+-84.417243,
+30.64753
+]
+},
+"SAL_HAVANA_FL": {
+"name": "Havana, Fla.",
+"p": [
+-84.416924,
+30.625009
+]
+},
+"SAL_LAKE_JACKSON_FL": {
+"name": "Lake Jackson, Fla.",
+"p": [
+-84.360396,
+30.515831
+]
+},
+"SAL_WHITNEY_FL": {
+"name": "Whitney, Fla.",
+"p": [
+-81.937605,
+28.81714
+]
+},
+"SAL_MONTCLAIR_FL": {
+"name": "Montclair, Fla.",
+"p": [
+-81.913089,
+28.820739
+]
+},
+"SAL_LEESBURG_FL": {
+"name": "Leesburg, Fla.",
+"p": [
+-81.87629,
+28.813776
+]
+},
+"SAL_TAVARES_FL": {
+"name": "Tavares, Fla.",
+"p": [
+-81.727803,
+28.800949
+]
+},
+"SAL_ELLSWORTH_FL": {
+"name": "Ellsworth, Fla.",
+"p": [
+-81.726396,
+28.764472
+]
+},
+"SAL_LAKE_JEM_FL": {
+"name": "Lake Jem, Fla.",
+"p": [
+-81.663208,
+28.740911
+]
+},
+"SAL_ZELLWOOD_FL": {
+"name": "Zellwood, Fla.",
+"p": [
+-81.603457,
+28.728204
+]
+},
+"SAL_MCDONALD_FL": {
+"name": "McDonald, Fla.",
+"p": [
+-81.580748,
+28.706617
+]
+},
+"SAL_PLYMOUTH_FL": {
+"name": "Plymouth, Fla.",
+"p": [
+-81.558196,
+28.693456
+]
+},
+"SAL_APOPKA_FL": {
+"name": "Apopka, Fla.",
+"p": [
+-81.514165,
+28.672831
+]
+},
+"SAL_LOCKHART_FL": {
+"name": "Lockhart, Fla.",
+"p": [
+-81.441938,
+28.622137
+]
+},
+"SAL_FAIRVILLA_FL": {
+"name": "Fairvilla, Fla.",
+"p": [
+-81.408899,
+28.583471
+]
+},
+"SAL_MODELLO_PARK_FL": {
+"name": "Modello Park, Fla.",
+"p": [
+-81.40402,
+28.572631
+]
+},
+"SAL_ORLANDO_FL": {
+"name": "Orlando, Fla.",
+"p": [
+-81.38087,
+28.544432
+]
+},
+"CGA_MACON_GA": {
+"name": "Macon (Terminal Station), Ga.",
+"p": [
+-83.62531,
+32.829917
+]
+},
+"SAL_SMITHSONIA_GA": {
+"name": "Smithsonia, Ga.",
+"p": [
+-83.573695,
+32.807772
+]
+},
+"SAL_FRANKLINTON_GA": {
+"name": "Franklinton, Ga.",
+"p": [
+-83.543835,
+32.802806
+]
+},
+"SAL_DRY_BRANCH_GA": {
+"name": "Dry Branch, Ga.",
+"p": [
+-83.501837,
+32.801484
+]
+},
+"SAL_FITZPATRICK_GA": {
+"name": "Fitzpatrick, Ga.",
+"p": [
+-83.4351,
+32.748683
+]
+},
+"SAL_JEFFERSONVILLE_GA": {
+"name": "Jeffersonville, Ga.",
+"p": [
+-83.346761,
+32.687745
+]
+},
+"SAL_DANVILLE_GA": {
+"name": "Danville, Ga.",
+"p": [
+-83.247432,
+32.6066
+]
+},
+"SAL_ALLENTOWN_GA": {
+"name": "Allentown, Ga.",
+"p": [
+-83.233128,
+32.597424
+]
+},
+"SAL_MONTROSE_GA": {
+"name": "Montrose, Ga.",
+"p": [
+-83.153388,
+32.560125
+]
+},
+"SAL_DUDLEY_GA": {
+"name": "Dudley, Ga.",
+"p": [
+-83.073702,
+32.536275
+]
+},
+"SAL_SHEWMAKE_GA": {
+"name": "Shewmake, Ga.",
+"p": [
+-83.03299,
+32.513226
+]
+},
+"SAL_MOORES_GA": {
+"name": "Moores, Ga.",
+"p": [
+-82.988591,
+32.518849
+]
+},
+"SAL_DUBLIN_GA": {
+"name": "Dublin, Ga.",
+"p": [
+-82.903179,
+32.538017
+]
+},
+"SAL_CATLIN_GA": {
+"name": "Catlin, Ga.",
+"p": [
+-82.82156,
+32.511348
+]
+},
+"SAL_MINTER_GA": {
+"name": "Minter, Ga.",
+"p": [
+-82.762005,
+32.484606
+]
+},
+"SAL_ROCKLEDGE_GA": {
+"name": "Rockledge, Ga.",
+"p": [
+-82.698313,
+32.442958
+]
+},
+"SAL_ORLAND_GA": {
+"name": "Orland, Ga.",
+"p": [
+-82.671827,
+32.431226
+]
+},
+"SAL_SOPERTON_GA": {
+"name": "Soperton, Ga.",
+"p": [
+-82.591405,
+32.377392
+]
+},
+"SAL_TARRYTOWN_GA": {
+"name": "Tarrytown, Ga.",
+"p": [
+-82.5594,
+32.318489
+]
+},
+"SAL_KIBBEE_GA": {
+"name": "Kibbee, Ga.",
+"p": [
+-82.524218,
+32.286769
+]
+},
+"SAL_SPRINGFIELD_GA": {
+"name": "Springfield, Ga.",
+"p": [
+-81.313854,
+32.370418
+]
+},
+"SAL_NEWINGTON_GA": {
+"name": "Newington, Ga.",
+"p": [
+-81.504474,
+32.590691
+]
+},
+"SAL_HUNTER_GA": {
+"name": "Hunter, Ga.",
+"p": [
+-81.551742,
+32.656869
+]
+},
+"SAL_SYLVANIA_GA": {
+"name": "Sylvania, Ga.",
+"p": [
+-81.64051,
+32.748692
+]
+},
+"SAL_HILLTONIA_GA": {
+"name": "Hilltonia, Ga.",
+"p": [
+-81.661795,
+32.884114
+]
+},
+"SAL_MILLHAVEN_GA": {
+"name": "Millhaven, Ga.",
+"p": [
+-81.658004,
+32.935927
+]
+},
+"SAL_SARDIS_GA": {
+"name": "Sardis, Ga.",
+"p": [
+-81.757227,
+32.975415
+]
+},
+"SAL_ALEXANDER_GA": {
+"name": "Alexander, Ga.",
+"p": [
+-81.871275,
+33.020268
+]
+},
+"SAL_WAYNESBORO_GA": {
+"name": "Waynesboro, Ga.",
+"p": [
+-82.016939,
+33.098863
+]
+},
+"SAL_ASHLEY_HEIGHTS_NC": {
+"name": "Ashley Heights, N.C.",
+"p": [
+-79.368396,
+35.089727
+]
+},
+"SAL_SANATORIUM_NC": {
+"name": "Sanatorium, N.C.",
+"p": [
+-79.33452,
+35.04176
+]
+},
+"SAL_MONTROSE_NC": {
+"name": "Montrose, N.C.",
+"p": [
+-79.324127,
+35.030501
+]
+},
+"SAL_TIMBERLAND_NC": {
+"name": "Timberland, N.C.",
+"p": [
+-79.28808,
+35.004308
+]
+},
+"SAL_RAEFORD_NC": {
+"name": "Raeford, N.C.",
+"p": [
+-79.20631,
+34.959404
+]
+},
+"SAL_DUNDARRACH_NC": {
+"name": "Dundarrach, N.C.",
+"p": [
+-79.139371,
+34.936497
+]
+},
+"SAL_ARABIA_NC": {
+"name": "Arabia, N.C.",
+"p": [
+-79.118699,
+34.961196
+]
+},
+"SAL_ROCKFISH_NC": {
+"name": "Rockfish, N.C.",
+"p": [
+-79.065825,
+34.992326
+]
+},
+"SAL_CLIFDALE_NC": {
+"name": "Clifdale, N.C.",
+"p": [
+-79.014743,
+35.061702
+]
+},
+"SAL_SKIBO_NC": {
+"name": "Skibo, N.C.",
+"p": [
+-78.95423,
+35.05104
+]
+},
+"SAL_FAYETTEVILLE_NC": {
+"name": "Fayetteville, N.C.",
+"p": [
+-78.882932,
+35.052579
+]
+},
+"SAL_CADIZ_KY": {
+"name": "Cadiz, Ky.",
+"p": [
+-87.833712,
+36.86743
+]
+},
+"IC_GRACEY_KY": {
+"name": "Gracey, Ky.",
+"p": [
+-87.66563,
+36.879673
+]
+},
+"SAL_KNOXVILLE_TN": {
+"name": "Knoxville, Tenn.",
+"p": [
+-83.923334,
+35.959982
+]
+},
+"SAL_SEVIERVILLE_TN": {
+"name": "Sevierville, Tenn.",
+"p": [
+-83.561867,
+35.866416
+]
+},
+"SAL_COLUMBIA_MS": {
+"name": "Columbia, Miss.",
+"p": [
+-89.838109,
+31.25013
+]
+},
+"SAL_WEST_COLUMBIA_MS": {
+"name": "West Columbia, Miss.",
+"p": [
+-89.871163,
+31.233486
+]
+},
+"SAL_NEB_MS": {
+"name": "Neb, Miss.",
+"p": [
+-89.897443,
+31.228075
+]
+},
+"SAL_SUMBAX_MS": {
+"name": "Sumbax, Miss.",
+"p": [
+-89.931431,
+31.232098
+]
+},
+"SAL_HAMMAGE_MS": {
+"name": "Hammage, Miss.",
+"p": [
+-89.963234,
+31.210912
+]
+},
+"SAL_KOKOMO_MS": {
+"name": "Kokomo, Miss.",
+"p": [
+-90.005106,
+31.195084
+]
+},
+"SAL_KNOXO_MS": {
+"name": "Knoxo, Miss.",
+"p": [
+-90.048013,
+31.135335
+]
+},
+"SAL_CARTO_MS": {
+"name": "Carto, Miss.",
+"p": [
+-90.078687,
+31.121172
+]
+},
+"SAL_DAVO_MS": {
+"name": "Davo, Miss.",
+"p": [
+-90.112365,
+31.105926
+]
+},
+"SAL_TYLERTOWN_MS": {
+"name": "Tylertown, Miss.",
+"p": [
+-90.141817,
+31.114754
+]
+},
+"SAL_RUSHING_MS": {
+"name": "Rushing, Miss.",
+"p": [
+-90.175837,
+31.125845
+]
+},
+"SAL_MESA_MS": {
+"name": "Mesa, Miss.",
+"p": [
+-90.202893,
+31.147576
+]
+},
+"SAL_KIOTO_MS": {
+"name": "Kioto, Miss.",
+"p": [
+-90.246577,
+31.164111
+]
+},
+"SAL_VAUGHTS_MS": {
+"name": "Vaughts, Miss.",
+"p": [
+-90.273965,
+31.174516
+]
+},
+"SAL_CONERLY_MS": {
+"name": "Conerly, Miss.",
+"p": [
+-90.290666,
+31.174928
+]
+},
+"SAL_BARTO_MS": {
+"name": "Barto, Miss.",
+"p": [
+-90.313721,
+31.176286
+]
+},
+"SAL_BEARDENS_MS": {
+"name": "Beardens, Miss.",
+"p": [
+-90.3303,
+31.182732
+]
+},
+"SAL_JENNINGS_MS": {
+"name": "Jennings, Miss.",
+"p": [
+-90.379656,
+31.193881
+]
+},
+"SAL_PITTS_MS": {
+"name": "Pitts, Miss.",
+"p": [
+-90.4135,
+31.189356
+]
+},
+"IC_FERNWOOD_MS": {
+"name": "Fernwood, Miss.",
+"p": [
+-90.445561,
+31.187692
+]
+},
+"SAL_MARJORIE_TX": {
+"name": "Marjorie, Tex.",
+"p": [
+-97.080551,
+30.635362
+]
+},
+"SAL_STALTY_TX": {
+"name": "Stalty, Tex.",
+"p": [
+-97.079474,
+30.612104
+]
+},
+"SAL_HILL_TOP_TX": {
+"name": "Hill Top, Tex.",
+"p": [
+-97.072706,
+30.602004
+]
+},
+"SAL_SANDOW_TX": {
+"name": "Sandow, Tex.",
+"p": [
+-97.068792,
+30.555784
+]
+},
+"SAL_REFORM_AL": {
+"name": "Reform, Ala.",
+"p": [
+-88.015625,
+33.378255
+]
+},
+"SAL_CARROLLTON_AL": {
+"name": "Carrollton, Ala.",
+"p": [
+-88.09114,
+33.262931
+]
+},
+"SAL_ALICEVILLE_AL": {
+"name": "Aliceville, Ala.",
+"p": [
+-88.150992,
+33.127383
+]
+},
+"SAL_COCHRANE_AL": {
+"name": "Cochrane, Ala.",
+"p": [
+-88.252104,
+33.063245
+]
+},
+"SAL_DANCY_AL": {
+"name": "Dancy, Ala.",
+"p": [
+-88.286923,
+33.004838
+]
+},
+"SAL_PANOLA_AL": {
+"name": "Panola, Ala.",
+"p": [
+-88.267064,
+32.950197
+]
+},
+"SAL_GEIGER_AL": {
+"name": "Geiger, Ala.",
+"p": [
+-88.306725,
+32.855294
+]
+},
+"SAL_EMELLE_AL": {
+"name": "Emelle, Ala.",
+"p": [
+-88.314893,
+32.720647
+]
+},
+"SAL_BOYD_AL": {
+"name": "Boyd, Ala.",
+"p": [
+-88.300775,
+32.607669
+]
+},
+"SAL_YORK_AL": {
+"name": "York, Ala.",
+"p": [
+-88.303552,
+32.484938
+]
+},
+"SOU_YORK_AL": {
+"name": "York, Ala.",
+"p": [
+-88.30346,
+32.484272
+]
+},
+"SAL_WARD_AL": {
+"name": "Ward, Ala.",
+"p": [
+-88.280926,
+32.350857
+]
+},
+"SAL_HALSELL_AL": {
+"name": "Halsell, Ala.",
+"p": [
+-88.279579,
+32.280391
+]
+},
+"SAL_CROMWELL_AL": {
+"name": "Cromwell, Ala.",
+"p": [
+-88.276284,
+32.225498
+]
+},
+"SAL_LISMAN_AL": {
+"name": "Lisman, Ala.",
+"p": [
+-88.282455,
+32.168852
+]
+},
+"SAL_RIDERWOOD_AL": {
+"name": "Riderwood, Ala.",
+"p": [
+-88.323659,
+32.124622
+]
+},
+"SAL_WEST_BUTLER_AL": {
+"name": "West Butler, Ala.",
+"p": [
+-88.327761,
+32.06037
+]
+},
+"SAL_LAND_AL": {
+"name": "Land, Ala.",
+"p": [
+-88.32747,
+32.032169
+]
+},
+"SAL_BOGUELOOSA_AL": {
+"name": "Bogueloosa, Ala.",
+"p": [
+-88.331768,
+31.989801
+]
+},
+"SAL_TOXEY_AL": {
+"name": "Toxey, Ala.",
+"p": [
+-88.31059,
+31.911996
+]
+},
+"SAL_GILBERTOWN_AL": {
+"name": "Gilbertown, Ala.",
+"p": [
+-88.32159,
+31.871569
+]
+},
+"SAL_SOUWILPA_AL": {
+"name": "Souwilpa, Ala.",
+"p": [
+-88.330802,
+31.818565
+]
+},
+"SAL_BOLINGER_AL": {
+"name": "Bolinger, Ala.",
+"p": [
+-88.330899,
+31.77885
+]
+},
+"SAL_SILAS_AL": {
+"name": "Silas, Ala.",
+"p": [
+-88.329854,
+31.765007
+]
+},
+"SAL_CULLOMBURG_AL": {
+"name": "Cullomburg, Ala.",
+"p": [
+-88.299832,
+31.716381
+]
+},
+"SAL_MILLRY_AL": {
+"name": "Millry, Ala.",
+"p": [
+-88.314795,
+31.633869
+]
+},
+"SAL_YARBO_AL": {
+"name": "Yarbo, Ala.",
+"p": [
+-88.279488,
+31.540804
+]
+},
+"SAL_JORDAN_AL": {
+"name": "Jordan, Ala.",
+"p": [
+-88.254434,
+31.505965
+]
+},
+"SAL_CHATOM_AL": {
+"name": "Chatom, Ala.",
+"p": [
+-88.255201,
+31.465305
+]
+},
+"SAL_TIBBIE_AL": {
+"name": "Tibbie, Ala.",
+"p": [
+-88.249193,
+31.357089
+]
+},
+"SAL_SEABOARD_AL": {
+"name": "Seaboard, Ala.",
+"p": [
+-88.180239,
+31.315023
+]
+},
+"SAL_SUMMIT_AL": {
+"name": "Summit, Ala.",
+"p": [
+-88.152546,
+31.186124
+]
+},
+"SAL_FAIRFORD_AL": {
+"name": "Fairford, Ala.",
+"p": [
+-88.065769,
+31.169759
+]
+},
+"SAL_CALVERT_AL": {
+"name": "Calvert, Ala.",
+"p": [
+-88.014136,
+31.144373
+]
+},
+"SAL_MOUNT_VERNON_AL": {
+"name": "Mount Vernon, Ala.",
+"p": [
+-88.018573,
+31.086746
+]
+},
+"SAL_BUCKS_AL": {
+"name": "Bucks, Ala.",
+"p": [
+-88.028423,
+31.017417
+]
+},
+"SAL_SARALAND_AL": {
+"name": "Saraland, Ala.",
+"p": [
+-88.067969,
+30.820722
+]
+},
+"SAL_CHICKASAW_AL": {
+"name": "Chickasaw, Ala.",
+"p": [
+-88.073408,
+30.77034
+]
+},
+"SAL_MOBILE_AL": {
+"name": "Mobile, Ala.",
+"p": [
+-88.051989,
+30.712025
+]
+},
+"SOU_ONEIDA_TN": {
+"name": "Oneida, Tenn.",
+"p": [
+-84.513206,
+36.497844
+]
+},
+"SAL_STANLEY_JUNCTION_TN": {
+"name": "Stanley Junction, Tenn.",
+"p": [
+-84.482047,
+36.451733
+]
+},
+"SAL_NEWTOWN_TN": {
+"name": "Newtown, Tenn.",
+"p": [
+-84.444368,
+36.405681
+]
+},
+"SAL_WINONA_TN": {
+"name": "Winona, Tenn.",
+"p": [
+-84.451642,
+36.377172
+]
+},
+"SAL_CORDELL_TN": {
+"name": "Cordell, Tenn.",
+"p": [
+-84.448613,
+36.338352
+]
+},
+"SAL_BULL_CREEK_TN": {
+"name": "Bull Creek, Tenn.",
+"p": [
+-84.422997,
+36.33571
+]
+},
+"SAL_NORMA_TN": {
+"name": "Norma, Tenn.",
+"p": [
+-84.381989,
+36.332863
+]
+},
+"SAL_MONTGOMERY_JUNCTION_TN": {
+"name": "Montgomery Junction, Tenn.",
+"p": [
+-84.374004,
+36.322803
+]
+},
+"SAL_SMOKY_JUNCTION_TN": {
+"name": "Smoky Junction, Tenn.",
+"p": [
+-84.365744,
+36.287375
+]
+},
+"SAL_NICKS_CREEK_TN": {
+"name": "Nicks Creek, Tenn.",
+"p": [
+-84.348929,
+36.263687
+]
+},
+"SAL_BROOKSIDE_TN": {
+"name": "Brookside, Tenn.",
+"p": [
+-84.339759,
+36.25002
+]
+},
+"SAL_BEECH_FORK_TN": {
+"name": "Beech Fork, Tenn.",
+"p": [
+-84.332488,
+36.237846
+]
+},
+"SAL_CLINCHMORE_TN": {
+"name": "Clinchmore, Tenn.",
+"p": [
+-84.279023,
+36.216478
+]
+},
+"SAL_ELIJAHS_FORK_TN": {
+"name": "Elijah's Fork, Tenn.",
+"p": [
+-84.323659,
+36.212099
+]
+},
+"SAL_CHARLIES_BRANCH_TN": {
+"name": "Charlie's Branch, Tenn.",
+"p": [
+-84.341255,
+36.183961
+]
+},
+"SAL_ROSEDALE_TN": {
+"name": "Rosedale, Tenn.",
+"p": [
+-84.359692,
+36.163797
+]
+},
+"SAL_MORCO_TN": {
+"name": "Morco, Tenn.",
+"p": [
+-84.374804,
+36.155205
+]
+},
+"SAL_SAGAMORE_TN": {
+"name": "Sagamore, Tenn.",
+"p": [
+-84.385591,
+36.144092
+]
+},
+"SAL_FORK_MOUNTAIN_TN": {
+"name": "Fork Mountain, Tenn.",
+"p": [
+-84.428506,
+36.124368
+]
+}
+}
+}

@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger
+#train col=c1 num=13 dir=down days="daily" kind=passenger
+#train col=c2 num=18 dir=up days="daily" kind=passenger
+#train col=c3 num=14 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Portsmouth, Va.|SAL_PORTSMOUTH_VA",1,E,5.10p,10.00a,10.20a,7.15p
+7.3,"Bowers, Va.|SAL_BOWERS_VA",0,E,5.24p,10.18a,10.00a,6.54p
+17.4,"Suffolk, Va.|SAL_SUFFOLK_VA",1,E,5.40p,10.38a,9.46a,6.40p
+25.9,"Purvis, Va.|SAL_PURVIS_VA",0,E,5.51p,10.50a,9.32a,6.26p
+31.2,"Carrsville, Va.|SAL_CARRSVILLE_VA",0,E,5.59p,10.58a,9.24a,6.16p
+36.9,"Franklin, Va.|SAL_FRANKLIN_VA",1,E,6.08p,11.10a,9.15a,6.08p
+43.4,"Hand, Va.|SAL_HAND_VA",0,E,6.19p,11.18a,9.03a,5.44p
+48.8,"Newsoms, Va.|SAL_NEWSOMS_VA",0,E,6.26p,11.26a,8.55a,5.36p
+53.8,"Boykins, Va.|SAL_BOYKINS_VA",0,E,6.38p,11.40a,8.46a,5.28p
+56.7,"Branchville, Va.|SAL_BRANCHVILLE_VA",0,E,6.43p,11.45a,8.37a,5.20p
+62.9,"Margarettsville, N.C.|SAL_MARGARETTSVILLE_NC",0,E,6.52p,11.53a,8.28a,5.11p
+68.9,"Seaboard, N.C.|SAL_SEABOARD_NC",0,E,7.02p,12.03p,8.19a,5.01p
+72.4,"Gumberry, N.C.|SAL_GUMBERRY_NC",0,E,7.08p,12.09p,8.13a,4.54p
+76.0,"Garysburg, N.C.|SAL_GARYSBURG_NC",0,E,7.13p,12.14p,8.08a,4.48p
+78.6,"Weldon, N.C.|SAL_WELDON_NC",0,E,7.24p,12.25p,7.57a,4.35p
+83.0,"Roanoke Rapids, N.C.|SAL_ROANOKE_RAPIDS_NC",1,E,7.33p,12.40p,7.50a,4.30p
+91.4,"Thelma, N.C.|SAL_THELMA_NC",0,E,,12.52p,,4.11p
+98.5,"Littleton, N.C.|SAL_LITTLETON_NC",0,E,7.59p,1.05p,7.19a,4.01p
+104.2,"Vaughan, N.C.|SAL_VAUGHAN_NC",0,E,8.08p,1.12p,7.08a,3.49p
+109.3,"Macon, N.C.|SAL_MACON_NC",0,E,8.15p,1.20p,7.01a,3.42p
+113.5,"Warren Plains, N.C.|SAL_WARREN_PLAINS_NC",0,E,8.21p,1.27p,6.56a,3.35p
+115.8,"Norlina, N.C.|SAL_NORLINA_NC",1,E,8.30p,1.45p,6.50a,3.30p

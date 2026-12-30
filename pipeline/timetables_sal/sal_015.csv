@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=607 dir=down days="daily" kind=mixed
+#train col=c1 num=608 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wildwood, Fla.|SAL_WILDWOOD_FL",1,E,7.00a,11.00p
+7.5,"Whitney, Fla.|SAL_WHITNEY_FL",0,E,7.16a,10.40p
+9.0,"Montclair, Fla.|SAL_MONTCLAIR_FL",0,E,7.19a,10.35p
+11.3,"Leesburg, Fla.|SAL_LEESBURG_FL",1,E,7.26a,10.30p
+22.2,"Tavares, Fla.|SAL_TAVARES_FL",1,E,7.55a,9.45p
+25.9,"Ellsworth, Fla.|SAL_ELLSWORTH_FL",0,E,8.10a,9.35p
+30.1,"Lake Jem, Fla.|SAL_LAKE_JEM_FL",0,E,8.19a,9.25p
+33.9,"Zellwood, Fla.|SAL_ZELLWOOD_FL",1,E,8.28a,9.00p
+36.1,"McDonald, Fla.|SAL_MCDONALD_FL",0,E,8.34a,8.45p
+37.9,"Plymouth, Fla.|SAL_PLYMOUTH_FL",0,E,8.39a,8.38p
+41.2,"Apopka, Fla.|SAL_APOPKA_FL",1,E,8.48a,8.30p
+47.2,"Lockhart, Fla.|SAL_LOCKHART_FL",1,E,9.00a,8.16p
+50.6,"Fairvilla, Fla.|SAL_FAIRVILLA_FL",0,E,9.20a,8.08p
+51.3,"Modello Park, Fla.|SAL_MODELLO_PARK_FL",0,E,9.25a,8.06p
+54.0,"Orlando, Fla.|SAL_ORLANDO_FL",1,E,10.30a,8.00p

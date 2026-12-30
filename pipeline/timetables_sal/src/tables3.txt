@@ -1,0 +1,403 @@
+# written by tools/sal_gen/gen.py
+
+@table t60s T60 Macon, Dublin & Savannah: Macon - Vidalia
+@cols 18
+@days daily
+@start 7.00a
+@section A E
+0.0 | Macon (Terminal Station) | 7.00
+5.0 | Smithsonia | 7.15
+7.0 | Franklinton (Ga.) | 7.19
+9.4 | Dry Branch | 7.23
+15.5 | Fitzpatrick | 7.38
+22.9 | Jeffersonville | 7.51
+31.2 | Danville | 8.06
+32.2 | Allentown | 8.09
+37.5 | Montrose | 8.17
+42.4 | Dudley | 8.27
+45.3 | Shewmake | 8.32
+48.2 | Moores | 8.37
+53.5 | Dublin | 9.00
+59.1 | Catlin | 9.12
+63.1 | Minter | 9.20
+68.0 | Rockledge | 9.30
+69.8 | Orland | 9.34
+76.2 | Soperton | 9.50
+80.8 | Tarrytown | 9.58
+84.0 | Kibbee | 10.03
+92.3 | Vidalia | 10.20
+
+@table t60n T60 Macon, Dublin & Savannah: Macon - Vidalia
+@cols 17
+@days daily
+@start 11.40a
+@section A E
+0.0 | Vidalia | 11.40
+8.3 | Kibbee | 11.54
+11.5 | Tarrytown | 12.01
+16.1 | Soperton | 12.11
+22.5 | Orland | 12.22
+24.3 | Rockledge | 12.25
+29.2 | Minter | 12.35
+33.2 | Catlin | 12.41
+38.8 | Dublin | 1.00
+44.1 | Moores | 1.11
+47.0 | Shewmake | 1.16
+49.9 | Dudley | 1.21
+54.8 | Montrose | 1.30
+60.1 | Allentown | 1.40
+61.1 | Danville | 1.44
+69.4 | Jeffersonville | 2.00
+76.8 | Fitzpatrick | 2.13
+82.9 | Dry Branch | 2.25
+85.3 | Franklinton (Ga.) | 2.29
+87.3 | Smithsonia | 2.32
+92.3 | Macon (Terminal Station) | 2.55
+
+@table t61s T61 Savannah & Atlanta: Savannah - Waynesboro
+@cols M101
+@days exSun
+@start 7.00a
+@section A E
+0.0 | Savannah | 7.00
+24.4 | Springfield | 8.10
+43.4 | Newington | 9.05
+48.9 | Hunter | 9.15
+57.5 | Sylvania | 9.45
+67.9 | Hilltonia | 10.10
+71.6 | Millhaven | 10.30
+78.0 | Sardis | 11.15
+85.4 | Alexander | 11.30
+96.1 | Waynesboro | 11.50
+
+@table t61n T61 Savannah & Atlanta: Savannah - Waynesboro
+@cols M102
+@days exSun
+@start 8.30a
+@section A E
+0.0 | Waynesboro | 8.30
+10.7 | Alexander | 8.50
+18.1 | Sardis | 10.00
+24.5 | Millhaven | 10.20
+28.2 | Hilltonia | 10.35
+38.6 | Sylvania | 11.15
+47.2 | Hunter | 11.37
+52.7 | Newington | 11.55
+71.7 | Springfield | 12.40
+96.1 | Savannah | 2.00
+
+@table t62s T62 Aberdeen & Rockfish: Aberdeen - Fayetteville
+@cols 38
+@days exSun
+@start 8.50a
+@note motor 38
+@section A E
+0.0 | Aberdeen | 8.50
+5.0 | Ashley Heights | 9.03
+9.0 | Sanatorium | 9.12
+10.0 | Montrose (N.C.) | 9.17
+13.0 | Timberland | 9.24
+19.0 | Raeford | 9.36
+24.0 | Dundarrach | 9.47
+26.0 | Arabia | 9.53
+30.0 | Rockfish | 10.02
+36.0 | Clifdale | 10.18
+40.0 | Skibo | 10.27
+45.0 | Fayetteville | 10.45
+
+@table t62n T62 Aberdeen & Rockfish: Aberdeen - Fayetteville
+@cols 41
+@days exSun
+@start 4.12p
+@note motor 41
+@section A E
+0.0 | Fayetteville | 4.12
+5.0 | Skibo | 4.27
+9.0 | Clifdale | 4.32
+15.0 | Rockfish | 4.50
+19.0 | Arabia | 4.59
+21.0 | Dundarrach | 5.04
+26.0 | Raeford | 5.17
+32.0 | Timberland | 5.27
+35.0 | Montrose (N.C.) | 5.34
+36.0 | Sanatorium | 5.37
+40.0 | Ashley Heights | 5.42
+45.0 | Aberdeen | 5.55
+
+@table t63s T63 Cadiz Railroad: Cadiz - Gracey
+@cols t63s_1x
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Cadiz | 7.00
+10.0 | Gracey | 7.30
+
+@table t63n T63 Cadiz Railroad: Cadiz - Gracey
+@cols t63n_2x
+@days exSun
+@start 8.00a
+@section A C
+0.0 | Gracey | 8.00
+10.0 | Cadiz | 8.30
+
+@table t64s T64 Smoky Mountain Railroad: Knoxville - Sevierville
+@cols t64s_1x
+@days exSun
+@start 6.30a
+@section A E
+0.0 | Knoxville | 6.30
+30.0 | Sevierville | 9.00
+
+@table t64n T64 Smoky Mountain Railroad: Knoxville - Sevierville
+@cols t64n_2x
+@days exSun
+@start 12.00p
+@section A E
+0.0 | Sevierville | 12.00
+30.0 | Knoxville | 3.00
+
+@table t65w T65 Fernwood, Columbia & Gulf: Columbia - Fernwood
+@cols 45 43
+@days exSun daily
+@start 1.45p 8.15a
+@note motor 45 43
+@section A C
+0.0 | Columbia (Miss.) | 1.45 8.15
+2.7 | West Columbia | 1.55 8.25
+4.7 | Neb | 2.02 8.33
+6.8 | Sumbax | 2.07 8.38
+9.3 | Hammage | 2.14 8.45
+12.2 | Kokomo | 2.28 8.57
+17.3 | Knoxo | 2.44 9.10
+19.5 | Carto | 2.49 9.15
+21.9 | Davo | 2.54 9.20
+23.8 | Tylertown | 3.00 9.25
+26.2 | Rushing | 3.05 9.30
+28.4 | Mesa | 3.10 9.37
+31.3 | Kioto | 3.21 9.44
+33.1 | Vaughts | 3.27 9.48
+34.1 | Conerly | 3.30 9.51
+35.5 | Barto | 3.35 9.55
+36.6 | Beardens | 3.38 9.58
+39.8 | Jennings | 3.47 10.06
+41.8 | Pitts (Miss.) | 3.52 10.10
+44.1 | Fernwood | 4.00 10.15
+
+@table t65e T65 Fernwood, Columbia & Gulf: Columbia - Fernwood
+@cols 42 44
+@days daily exSun
+@start 6.00a 11.25a
+@note motor 42 44
+@section A C
+0.0 | Fernwood | 6.00 11.25
+2.3 | Pitts (Miss.) | 6.05 11.31
+4.3 | Jennings | 6.10 11.35
+7.5 | Beardens | 6.18 11.43
+8.6 | Barto | 6.21 11.46
+10.0 | Conerly | 6.25 11.50
+11.0 | Vaughts | 6.28 11.53
+12.9 | Kioto | 6.32 11.58
+15.7 | Mesa | 6.39 12.05
+17.9 | Rushing | 6.45 12.10
+20.3 | Tylertown | 6.50 12.15
+22.3 | Davo | 6.55 12.20
+24.6 | Carto | 7.00 12.25
+26.8 | Knoxo | 7.05 12.32
+31.9 | Kokomo | 7.18 12.49
+34.8 | Hammage | 7.25 12.58
+37.3 | Sumbax | 7.32 1.05
+39.4 | Neb | 7.37 1.10
+41.4 | West Columbia | 7.45 1.15
+44.1 | Columbia (Miss.) | 7.55 1.25
+
+@table t66s T66 Rockdale, Sandow & Southern: Marjorie - Sandow
+@cols 1
+@days exSun
+@start 3.10p
+@section A C
+0.0 | Marjorie | 3.10
+1.8 | Stalty | 3.22
+2.6 | Hill Top | 3.37
+6.0 | Sandow | 3.40
+
+@table t66n T66 Rockdale, Sandow & Southern: Marjorie - Sandow
+@cols 2
+@days exSun
+@start 2.30p
+@section A C
+0.0 | Sandow | 2.30
+3.4 | Hill Top | 2.33
+4.2 | Stalty | 2.43
+6.0 | Marjorie | 2.56
+
+@table t67s T67 Alabama, Tennessee & Northern: Reform - York
+@cols 1-a
+@days daily
+@start 5.40p
+@section A C
+0.0 | Reform | 5.40
+10.0 | Carrollton | 6.03
+20.0 | Aliceville | 6.27
+28.0 | Cochrane | 6.43
+33.0 | Dancy | 6.53
+37.0 | Panola | 7.03
+44.0 | Geiger | 7.18
+54.0 | Emelle | 7.42
+62.0 | Boyd | 7.58
+71.0 | York | 8.20
+71.4 | York (Southern) | 8.30
+
+@table t67n T67 Alabama, Tennessee & Northern: Reform - York
+@cols 2-b
+@days daily
+@start 2.30p
+@section A C
+0.0 | York (Southern) | 2.30
+0.4 | York | 2.35
+9.4 | Boyd | 2.58
+17.4 | Emelle | 3.14
+27.4 | Geiger | 3.38
+34.4 | Panola | 3.53
+38.4 | Dancy | 4.03
+43.4 | Cochrane | 4.13
+51.4 | Aliceville | 4.29
+61.4 | Carrollton | 4.53
+71.4 | Reform | 5.15
+
+@table t68s T68 Alabama, Tennessee & Northern: York - Mobile
+@cols 1-b
+@days daily
+@start 2.05p
+@section A C
+0.0 | York (Southern) | 2.05
+0.4 | York | 2.15
+10.4 | Ward | 2.35
+15.4 | Halsell | 2.46
+19.4 | Cromwell | 2.56
+23.4 | Lisman | 3.05
+27.4 | Riderwood | 3.14
+32.4 | West Butler | 3.27
+34.4 | Land | 3.33
+37.4 | Bogueloosa | 3.40
+43.4 | Toxey | 3.52
+46.4 | Gilbertown | 3.59
+50.4 | Souwilpa | 4.08
+53.4 | Bolinger | 4.17
+54.4 | Silas | 4.20
+58.4 | Cullomburg | 4.30
+64.4 | Millry | 4.42
+71.4 | Yarbo | 4.57
+74.4 | Jordan | 5.07
+77.4 | Chatom | 5.14
+85.4 | Tibbie | 5.31
+90.4 | Seaboard (Ala.) | 5.42
+100.4 | Summit | 6.03
+106.4 | Fairford | 6.16
+110.4 | Calvert | 6.24
+114.4 | Mount Vernon (Ala.) | 6.33
+119.4 | Bucks | 6.42
+133.4 | Saraland | 7.07
+137.4 | Chickasaw | 7.17
+143.4 | Mobile | 7.30
+
+@table t68n T68 Alabama, Tennessee & Northern: York - Mobile
+@cols 2-a
+@days daily
+@start 7.45a
+@section A C
+0.0 | Mobile | 7.45
+6.0 | Chickasaw | 7.58
+10.0 | Saraland | 8.08
+24.0 | Bucks | 8.33
+29.0 | Mount Vernon (Ala.) | 8.42
+33.0 | Calvert | 8.51
+37.0 | Fairford | 8.59
+43.0 | Summit | 9.12
+53.0 | Seaboard (Ala.) | 9.33
+58.0 | Tibbie | 9.44
+66.0 | Chatom | 10.01
+69.0 | Jordan | 10.08
+72.0 | Yarbo | 10.18
+79.0 | Millry | 10.33
+85.0 | Cullomburg | 10.45
+89.0 | Silas | 10.55
+90.0 | Bolinger | 10.58
+93.0 | Souwilpa | 11.07
+97.0 | Gilbertown | 11.16
+100.0 | Toxey | 11.23
+106.0 | Bogueloosa | 11.35
+109.0 | Land | 11.42
+111.0 | West Butler | 11.48
+116.0 | Riderwood | 12.01
+120.0 | Lisman | 12.10
+124.0 | Cromwell | 12.19
+128.0 | Halsell | 12.29
+133.0 | Ward | 12.42
+143.0 | York | 1.00
+143.4 | York (Southern) | 1.02
+
+@table t69s T69 Tennessee Railroad: Oneida - Clinchmore
+@cols 1-a
+@days exSun
+@start 7.45a
+@section A C
+0.0 | Oneida | 7.45
+4.5 | Stanley Junction | 8.00
+9.0 | Newtown | 8.14
+13.0 | Winona | 8.28
+16.0 | Cordell | 8.38
+18.5 | Bull Creek | 8.45
+22.0 | Norma | 9.00
+23.0 | Montgomery Junction | 9.03
+27.0 | Smoky Junction | 9.18
+30.0 | Nicks Creek | 9.25
+31.5 | Brookside | 9.32
+33.0 | Beech Fork | 9.40
+37.0 | Clinchmore | 10.00
+
+@table t69n T69 Tennessee Railroad: Oneida - Clinchmore
+@cols 2
+@days exSun
+@start 12.17p
+@section A C
+0.0 | Clinchmore | .
+4.0 | Beech Fork | 12.17
+5.5 | Brookside | 12.25
+7.0 | Nicks Creek | 12.32
+10.0 | Smoky Junction | 12.39
+14.0 | Montgomery Junction | 12.54
+15.0 | Norma | 12.57
+18.5 | Bull Creek | 1.12
+21.0 | Cordell | 1.19
+24.0 | Winona | 1.29
+28.0 | Newtown | 1.43
+32.5 | Stanley Junction | 1.57
+37.0 | Oneida | 2.15
+
+@table t70s T70 Tennessee Railroad: Clinchmore - Fork Mountain
+@cols 1-b
+@days exSun
+@start 10.00a
+@section A C
+0.0 | Clinchmore | 10.00
+4.0 | Beech Fork | 10.20
+6.5 | Elijah's Fork | 10.30
+9.0 | Charlie's Branch | 10.36
+11.0 | Rosedale | 10.43
+12.0 | Morco | 10.55
+13.0 | Sagamore | 10.57
+16.0 | Fork Mountain | 11.07
+
+@table t70n T70 Tennessee Railroad: Clinchmore - Fork Mountain
+@cols 2-a
+@days exSun
+@start 11.30a
+@section A C
+0.0 | Fork Mountain | 11.30
+3.0 | Sagamore | 11.40
+4.0 | Morco | 11.42
+5.0 | Rosedale | 11.54
+7.0 | Charlie's Branch | 12.01
+9.5 | Elijah's Fork | 12.07
+12.0 | Beech Fork | 12.17
+16.0 | Clinchmore | .

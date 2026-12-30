@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=39 dir=down days="daily" kind=passenger name="New Orleans-Florida Express"
+#train col=c1 num=37 dir=down days="daily" kind=passenger name="New Orleans-Florida Limited"
+#train col=c2 num=38 dir=up days="daily" kind=passenger name="New Orleans-Florida Express"
+#train col=c3 num=36 dir=up days="daily" kind=passenger name="New Orleans-Florida Limited"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,11.30p,10.40a,7.00a,6.00p
+10.4,"White House, Fla.|SAL_WHITE_HOUSE_FL",0,E,11.45p,10.55a,6.36a,
+18.3,"Baldwin, Fla.|SAL_BALDWIN_FL",1,E,11.54p,11.03a,6.24a,5.25p
+27.2,"Macclenny, Fla.|SAL_MACCLENNY_FL",1,E,12.09a,11.15a,6.11a,5.12p
+29.5,"Glen St. Mary, Fla.|SAL_GLEN_ST_MARY_FL",0,E,12.13a,11.20a,6.07a,5.07p
+36.5,"Sanderson, Fla.|SAL_SANDERSON_FL",0,E,12.21a,11.30a,5.57a,4.58p
+46.3,"Olustee, Fla.|SAL_OLUSTEE_FL",0,E,12.32a,11.43a,5.43a,4.46p
+56.4,"Watertown, Fla.|SAL_WATERTOWN_FL",1,E,12.45a,11.54a,5.28a,
+58.8,"Lake City, Fla.|SAL_LAKE_CITY_FL",1,E,1.05a,12.10p,5.10a,4.21p
+70.2,"Wellborn, Fla.|SAL_WELLBORN_FL",1,E,1.18a,12.23p,4.56a,4.09p
+75.6,"Houston, Fla.|SAL_HOUSTON_FL",0,E,1.26a,12.30p,4.46a,
+81.0,"Live Oak, Fla.|SAL_LIVE_OAK_FL",1,E,1.47a,12.50p,4.36a,3.57p
+94.4,"Ellaville, Fla.|SAL_ELLAVILLE_FL",0,E,2.05a,,4.12a,
+102.0,"Lee, Fla.|SAL_LEE_FL",0,E,2.15a,1.15p,3.58a,3.27p
+109.4,"Madison, Fla.|SAL_MADISON_FL",1,E,2.33a,1.30p,3.46a,3.18p
+123.2,"Greenville, Fla.|SAL_GREENVILLE_FL",0,E,2.55a,1.50p,3.23a,2.58p
+130.6,"Aucilla, Fla.|SAL_AUCILLA_FL",0,E,3.10a,2.00p,3.10a,2.48p
+138.0,"Drifton, Fla.|SAL_DRIFTON_FL",0,E,3.20a,2.10p,2.59a,2.37p
+146.9,"Lloyd, Fla.|SAL_LLOYD_FL",0,E,3.40a,2.24p,2.42a,2.24p
+153.4,"Chaires, Fla.|SAL_CHAIRES_FL",0,E,3.52a,2.35p,2.33a,
+165.0,"Tallahassee, Fla.|SAL_TALLAHASSEE_FL",1,E,4.25a,3.15p,2.15a,2.00p
+177.0,"Midway, Fla.|SAL_MIDWAY_FL",1,E,4.45a,3.35p,1.32a,1.25p
+189.0,"Quincy, Fla.|SAL_QUINCY_FL",1,E,5.18a,4.05p,1.14a,1.09p
+194.3,"Gretna, Fla.|SAL_GRETNA_FL",0,E,5.28a,,1.03a,
+197.7,"Mt. Pleasant, Fla.|SAL_MT_PLEASANT_FL",0,E,5.38a,4.23p,12.56a,
+207.6,"Chattahoochee, Fla.|LN_CHATTAHOOCHEE_FL",1,E,5.55a,4.40p,12.40a,12.40p

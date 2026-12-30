@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="ex Sun" kind=motor
+#train col=c1 num=41 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Aberdeen, N.C.|SAL_ABERDEEN_NC",1,E,8.50a,5.55p
+5.0,"Ashley Heights, N.C.|SAL_ASHLEY_HEIGHTS_NC",0,E,9.03a,5.42p
+9.0,"Sanatorium, N.C.|SAL_SANATORIUM_NC",0,E,9.12a,5.37p
+10.0,"Montrose, N.C.|SAL_MONTROSE_NC",0,E,9.17a,5.34p
+13.0,"Timberland, N.C.|SAL_TIMBERLAND_NC",0,E,9.24a,5.27p
+19.0,"Raeford, N.C.|SAL_RAEFORD_NC",1,E,9.36a,5.17p
+24.0,"Dundarrach, N.C.|SAL_DUNDARRACH_NC",0,E,9.47a,5.04p
+26.0,"Arabia, N.C.|SAL_ARABIA_NC",0,E,9.53a,4.59p
+30.0,"Rockfish, N.C.|SAL_ROCKFISH_NC",1,E,10.02a,4.50p
+36.0,"Clifdale, N.C.|SAL_CLIFDALE_NC",0,E,10.18a,4.32p
+40.0,"Skibo, N.C.|SAL_SKIBO_NC",0,E,10.27a,4.27p
+45.0,"Fayetteville, N.C.|SAL_FAYETTEVILLE_NC",1,E,10.45a,4.12p

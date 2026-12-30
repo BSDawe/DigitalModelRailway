@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=107 dir=down days="daily" kind=passenger name="The Camellia"
+#train col=c1 num=157 dir=down days="daily" kind=passenger name="The Silver Meteor"
+#train col=c2 num=1 dir=down days="daily" kind=passenger name="The Palmland"
+#train col=c3 num=158 dir=up days="daily" kind=passenger name="The Silver Meteor"
+#train col=c4 num=108 dir=up days="daily" kind=passenger name="The Camellia"
+#train col=c5 num=2 dir=up days="daily" kind=passenger name="The Palmland"
+#train col=c6 num=27 dir=down days="daily" kind=passenger
+#train col=c7 num=28 dir=up days="daily" kind=passenger
+#train col=c8 num=30 dir=up days="daily" kind=passenger
+#train col=c9 num=29 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Wildwood, Fla.|SAL_WILDWOOD_FL",1,E,11.45a,11.10a,2.20a,1.05p,4.05p,2.50a,,,,
+4.6,"Coleman, Fla.|SAL_COLEMAN_FL",0,E,11.53a,,2.35a,,,2.30a,,,,
+14.6,"Bushnell, Fla.|SAL_BUSHNELL_FL",1,E,12.03p,,2.49a,,3.36p,2.05a,,,,
+18.4,"St. Catherine, Fla.|SAL_ST_CATHERINE_FL",0,E,12.09p,,2.58a,,,1.53a,,,,
+28.9,"Lacoochee, Fla.|SAL_LACOOCHEE_FL",0,E,12.22p,,3.14a,,,1.31a,,,,
+36.6,"Dade City, Fla.|SAL_DADE_CITY_FL",1,E,12.30p,11.50a,3.32a,12.13p,3.12p,1.15a,,,,
+46.1,"Zephyrhills, Fla.|SAL_ZEPHYRHILLS_FL",1,E,12.43p,,3.50a,,2.58p,12.53a,,,,
+50.1,"Crystal Springs, Fla.|SAL_CRYSTAL_SPRINGS_FL",0,E,12.48p,,3.56a,,,12.48a,,,,
+57.5,"Knights, Fla.|SAL_KNIGHTS_FL",0,E,12.58p,,4.08a,,,12.36a,,,,
+61.5,"Plant City, Fla.|ACL_PLANT_CITY_FL",1,E,1.03p,12.21p,4.15a,11.43a,2.31p,12.15a,3.54a,11.59p,,
+66.4,"Turkey Creek, Fla.|SAL_TURKEY_CREEK_FL",0,E,,,4.31a,,,12.05a,4.04a,11.44p,,
+68.0,"Sydney, Fla.|SAL_SYDNEY_FL",0,E,,,4.35a,,,12.02a,4.07a,11.41p,,
+71.0,"Valrico, Fla.|SAL_VALRICO_FL",1,E,,,4.40a,,,11.59p,4.12a,11.36p,8.26a,8.37p
+73.3,"Brandon, Fla.|SAL_BRANDON_FL",1,E,,,4.43a,,,11.54p,4.16a,11.33p,,
+74.3,"Limona, Fla.|SAL_LIMONA_FL",0,E,,,4.45a,,,,4.18a,11.30p,,
+83.5,"Tampa, Fla.|ACL_TAMPA_FL",1,E,ar 1.50p / lv 2.05p,ar 12.55p / lv 1.05p,ar 5.10a / lv 7.00a,ar 11.05a / lv 11.15a,ar 1.45p / lv 2.00p,ar 10.50p / lv 11.35p,4.40a,11.15p,8.00a,9.10p
+90.0,"Sulphur Springs, Fla.|SAL_SULPHUR_SPRINGS_FL",0,E,2.22p,,7.20a,,1.15p,10.20p,,,,
+103.7,"Oldsmar, Fla.|SAL_OLDSMAR_FL",1,E,2.40p,,7.40a,,12.58p,10.01p,,,,
+108.6,"Safety Harbor, Fla.|SAL_SAFETY_HARBOR_FL",1,E,2.46p,,7.46a,,12.51p,9.55p,,,,
+111.7,"Coachman, Fla.|SAL_COACHMAN_FL",0,E,,,7.53a,,,9.47p,,,,
+116.2,"Clearwater, Fla.|SAL_CLEARWATER_FL",1,E,3.05p,1.58p,8.05a,10.09a,12.37p,9.35p,,,,
+117.6,"Belleair, Fla.|SAL_BELLEAIR_FL",1,E,3.09p,,8.11a,,12.31p,9.24p,,,,
+119.5,"Largo, Fla.|SAL_LARGO_FL",1,E,3.12p,,8.15a,,12.29p,9.22p,,,,
+125.9,"Bay Pines, Fla.|SAL_BAY_PINES_FL",1,E,3.21p,,8.26a,,12.20p,9.10p,,,,
+132.3,"Florida Military Academy, Fla.|SAL_FLORIDA_MILITARY_ACADEMY_FL",0,E,,,,,,8.57p,,,,
+137.4,"St. Petersburg, Fla.|SAL_ST_PETERSBURG_FL",1,E,3.55p,2.45p,8.55a,9.35a,12.01p,8.45p,,,,

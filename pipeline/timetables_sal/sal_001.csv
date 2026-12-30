@@ -1,0 +1,141 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="daily" kind=passenger name="The Palmland"
+#train col=c1 num=57 dir=down days="daily" kind=passenger name="The Silver Meteor"
+#train col=c2 num=7 dir=down days="daily" kind=passenger name="The Camellia"
+#train col=c3 num=10 dir=up days="daily" kind=passenger name="The Palmland"
+#train col=c4 num=58 dir=up days="daily" kind=passenger name="The Silver Meteor"
+#train col=c5 num=8 dir=up days="daily" kind=passenger name="The Camellia"
+#train col=c6 num=3 dir=down days="daily" kind=passenger
+#train col=c7 num=4 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Richmond (Main Street Station), Va.|CO_RICHMOND_MAIN_STREET_STATION_VA",1,E,3.17a,8.57p,6.55p,12.55a,3.17a,8.32a,12.01p,5.35p
+12.9,"Chester, Va.|SAL_CHESTER_VA",1,E,,,,,,,,5.17p
+22.7,"Petersburg, Va.|SAL_PETERSBURG_VA",1,E,3.49a,9.21p,7.27p,12.21a,2.51a,8.05a,12.40p,5.03p
+37.3,"Dinwiddie, Va.|SAL_DINWIDDIE_VA",0,E,,,,,,,12.56p,4.35p
+41.6,"De Witt Siding, Va.|SAL_DE_WITT_SIDING_VA",0,E,,,,,,,1.01p,4.30p
+47.4,"McKenney, Va.|SAL_MCKENNEY_VA",0,E,,,,,,,1.08p,4.21p
+56.9,"Warfield, Va.|SAL_WARFIELD_VA",0,E,,,,,,,1.17p,4.10p
+61.0,"Alberta, Va.|SAL_ALBERTA_VA",0,E,,,,,,,1.21p,4.05p
+63.7,"Cochran, Va.|SAL_COCHRAN_VA",0,E,,,,,,,1.24p,3.58p
+67.6,"Grandy, Va.|SAL_GRANDY_VA",0,E,,,,,,,1.30p,3.54p
+73.8,"Skelton, Va.|SAL_SKELTON_VA",0,E,,,,,,,1.38p,3.45p
+78.7,"La Crosse, Va.|SAL_LA_CROSSE_VA",0,E,,,,,,,1.50p,3.37p
+86.2,"Bracey, Va.|SAL_BRACEY_VA",0,E,,,,,,,1.58p,3.26p
+90.8,"Paschall, N.C.|SAL_PASCHALL_NC",0,E,,,,,,,,3.19p
+98.2,"Norlina, N.C.|SAL_NORLINA_NC",1,E,5.20a,,8.50p,10.52p,,6.45a,ar 2.13p / lv 2.32p,ar 2.45p / lv 3.10p
+100.4,"Ridgeway, N.C.|SAL_RIDGEWAY_NC",0,E,,,,,,,2.36p,2.36p
+103.2,"Manson, N.C.|SAL_MANSON_NC",0,E,,,,,,,2.39p,2.25p
+106.1,"Middleburg, N.C.|SAL_MIDDLEBURG_NC",0,E,,,,,,,2.44p,2.20p
+109.5,"Greystone, N.C.|SAL_GREYSTONE_NC",0,E,,,,,,,2.48p,2.14p
+113.4,"Henderson, N.C.|SAL_HENDERSON_NC",1,E,5.40a,,9.08p,10.32p,,6.16a,3.05p,2.08p
+121.5,"Kittrell, N.C.|SAL_KITTRELL_NC",0,E,,,,,,,3.15p,1.45p
+129.8,"Franklinton, N.C.|SAL_FRANKLINTON_NC",0,E,5.57a,,,10.11p,,,3.23p,1.35p
+136.0,"Youngsville, N.C.|SAL_YOUNGSVILLE_NC",0,E,,,,,,,3.36p,1.22p
+140.0,"Wake Forest, N.C.|SAL_WAKE_FOREST_NC",1,E,6.16a,,9.35p,9.59p,,5.47a,3.45p,1.15p
+146.9,"Neuse, N.C.|SAL_NEUSE_NC",0,E,,,,,,,,1.02p
+157.2,"Raleigh, N.C.|SAL_RALEIGH_NC",1,E,ar 6.40a / lv 7.00a,ar 11.31p / lv 11.37p,ar 9.55p / lv 10.05p,ar 9.20p / lv 9.40p,ar 12.26a / lv 12.31a,ar 5.20a / lv 5.30a,ar 4.10p / lv 4.35p,ar 12.30p / lv 12.50p
+165.7,"Cary, N.C.|SAL_CARY_NC",1,E,,,,,,,,12.03p
+171.5,"Apex, N.C.|SAL_APEX_NC",1,E,,,,,,,5.00p,11.55a
+177.7,"New Hill, N.C.|SAL_NEW_HILL_NC",0,E,,,,,,,5.08p,11.39a
+182.6,"Merry Oaks, N.C.|SAL_MERRY_OAKS_NC",0,E,,,,,,,,11.33a
+187.3,"Moncure, N.C.|SAL_MONCURE_NC",1,E,,,,,,,5.20p,11.25a
+199.3,"Sanford, N.C.|SAL_SANFORD_NC",1,E,7.54a,,10.55p,8.32p,,4.30a,5.41p,11.05a
+205.9,"Lemon Springs, N.C.|SAL_LEMON_SPRINGS_NC",0,E,,,,,,,5.49p,10.46a
+211.5,"Cameron, N.C.|SAL_CAMERON_NC",0,E,,,,,,,5.59p,10.38a
+217.9,"Vass, N.C.|SAL_VASS_NC",0,E,,,,,,,6.07p,10.25a
+225.2,"Southern Pines, N.C.|SAL_SOUTHERN_PINES_NC",1,E,8.24a,,11.30p,8.01p,,4.00a,6.24p,10.12a
+229.0,"Aberdeen, N.C.|SAL_ABERDEEN_NC",1,E,8.33a,,,7.46p,,,6.37p,9.43a
+239.4,"Hoffman, N.C.|SAL_HOFFMAN_NC",0,E,,,,,,,6.53p,9.31a
+253.8,"Hamlet, N.C.|SAL_HAMLET_NC",1,E,ar 9.10a / lv 9.35a,ar 1.30a / lv 1.40a,ar 12.10a / lv 12.25a,ar 7.00p / lv 7.20p,ar 10.30p / lv 10.40p,ar 3.10a / lv 3.25a,ar 7.20p / lv 7.50p,ar 8.20a / lv 9.10a
+269.6,"Kollocks, S.C.|SAL_KOLLOCKS_SC",0,E,9.57a,,,6.31p,,,,
+272.0,"Cheraw, S.C.|SAL_CHERAW_SC",1,E,10.05a,,12.50a,6.21p,,,,7.44a
+285.2,"Patrick, S.C.|SAL_PATRICK_SC",0,E,10.22a,,,6.01p,,,,
+300.4,"McBee, S.C.|SAL_MCBEE_SC",0,E,10.45a,,,5.40p,,,,7.09a
+307.2,"Bethune, S.C.|SAL_BETHUNE_SC",0,E,10.55a,,,5.29p,,,,6.55a
+313.3,"Cassatt, S.C.|SAL_CASSATT_SC",0,E,11.03a,,,5.21p,,,,
+326.8,"Camden, S.C.|SAL_CAMDEN_SC",1,E,11.20a,,1.54a,5.03p,,1.36a,,6.29a
+339.4,"Blaney, S.C.|SAL_BLANEY_SC",0,E,11.43a,,,4.44p,,,,
+359.7,"Columbia, S.C.|SAL_COLUMBIA_SC",1,E,ar 12.15p / lv 12.25p,ar 3.30a / lv 3.35a,ar 2.40a / lv 2.50a,ar 4.05p / lv 4.15p,ar 8.30p / lv 8.35p,ar 12.50a / lv 1.00a,ar 10.05p / lv 10.15p,ar 5.35a / lv 5.45a
+366.7,"Dixiana, S.C.|SAL_DIXIANA_SC",0,E,12.36p,,,3.53p,,,,
+375.0,"Gaston, S.C.|SAL_GASTON_SC",0,E,12.49p,,,3.41p,,,,
+380.8,"Swansea, S.C.|SAL_SWANSEA_SC",0,E,12.58p,,,3.32p,,,,
+386.1,"Woodford, S.C.|SAL_WOODFORD_SC",0,E,1.07p,,,3.23p,,,,
+389.7,"North, S.C.|SAL_NORTH_SC",0,E,1.15p,,,3.16p,,,,
+394.3,"Livingston, S.C.|SAL_LIVINGSTON_SC",0,E,1.24p,,,3.09p,,,,
+401.7,"Norway, S.C.|SAL_NORWAY_SC",0,E,1.37p,,,2.58p,,,,
+410.3,"Denmark, S.C.|SAL_DENMARK_SC",1,E,1.47p,,3.49a,2.47p,,11.47p,11.26p,3.49a
+417.6,"Govan, S.C.|SAL_GOVAN_SC",0,E,2.03p,,,2.34p,,,,
+426.7,"Ulmers, S.C.|SAL_ULMERS_SC",0,E,2.20p,,,2.20p,,,,
+430.8,"Sycamore, S.C.|SAL_SYCAMORE_SC",0,E,2.28p,,,2.13p,,,,
+436.4,"Fairfax, S.C.|SAL_FAIRFAX_SC",0,E,2.39p,,4.21a,2.03p,,11.14p,,3.06a
+443.1,"Gifford, S.C.|SAL_GIFFORD_SC",1,E,2.50p,,,1.53p,,,,
+450.5,"Estill, S.C.|SAL_ESTILL_SC",0,E,3.05p,,,1.42p,,,,
+460.7,"Garnett, S.C.|SAL_GARNETT_SC",0,E,3.20p,,,1.26p,,,,
+469.1,"Clyo, Ga.|SAL_CLYO_GA",0,E,3.33p,,,1.15p,,,,
+476.7,"Stillwell, Ga.|SAL_STILLWELL_GA",0,E,3.42p,,,1.05p,,,,
+482.5,"Rincon, Ga.|SAL_RINCON_GA",1,E,3.51p,,,12.58p,,,,
+500.6,"Savannah, Ga.|SOU_SAVANNAH_GA",1,E,ar 4.25p / lv 4.35p,ar 6.00a / lv 6.05a,ar 5.40a / lv 5.50a,ar 12.20p / lv 12.30p,ar 6.05p / lv 6.10p,ar 9.55p / lv 10.05p,ar 1.30a / lv 1.45a,ar 1.15a / lv 1.40a
+517.0,"Richmond Hill, Ga.|SAL_RICHMOND_HILL_GA",1,E,4.58p,,,11.49a,,,,
+528.7,"Dorchester, Ga.|SAL_DORCHESTER_GA",0,E,5.15p,,,11.33a,,,,
+533.3,"Riceboro, Ga.|SAL_RICEBORO_GA",0,E,5.26p,,,11.26a,,,,
+540.6,"Jones, Ga.|SAL_JONES_GA",0,E,5.36p,,,11.13a,,,,
+543.7,"Warsaw, Ga.|SAL_WARSAW_GA",1,E,5.41p,,,11.08a,,,,
+547.6,"Townsend, Ga.|SAL_TOWNSEND_GA",0,E,5.47p,,,11.02a,,,,
+554.0,"Cox, Ga.|SAL_COX_GA",0,E,5.57p,,,10.52a,,,,
+560.3,"Everett, Ga.|SAL_EVERETT_GA",0,E,6.09p,,,10.42a,,,,
+567.9,"Thalmann, Ga.|SAL_THALMANN_GA",0,E,6.20p,7.10a,6.56a,10.30a,4.55p,8.43p,,
+582.3,"Waverly, Ga.|SAL_WAVERLY_GA",0,E,6.38p,,,10.11a,,,,
+586.1,"White Oak, Ga.|SAL_WHITE_OAK_GA",0,E,6.46p,,,10.03a,,,,
+590.6,"Woodbine, Ga.|SAL_WOODBINE_GA",0,E,6.56p,,,9.55a,,,,
+602.4,"Kingsland, Ga.|SAL_KINGSLAND_GA",1,E,7.18p,,,9.40a,,,,
+615.5,"Yulee, Fla.|SAL_YULEE_FL",1,E,7.35p,,7.42a,9.18a,,7.56p,,10.51p
+639.6,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,ar 8.30p / lv 10.00p,ar 8.35a / lv 8.45a,ar 8.25a / lv 8.55a,ar 7.15a / lv 8.45a,ar 3.40p / lv 3.48p,ar 7.00p / lv 7.25p,5.00a,10.15p
+646.4,"Marietta, Fla.|SAL_MARIETTA_FL",1,E,,,9.06a,,,6.42p,,
+650.0,"White House, Fla.|SAL_WHITE_HOUSE_FL",0,E,,,9.08a,,,6.40p,,
+657.9,"Baldwin, Fla.|SAL_BALDWIN_FL",1,E,10.20p,,9.15a,6.33a,,6.32p,,
+665.5,"Maxville, Fla.|SAL_MAXVILLE_FL",0,E,10.30p,,9.22a,6.20a,,6.26p,,
+671.9,"Highland, Fla.|SAL_HIGHLAND_FL",0,E,10.40p,,9.29a,6.11a,,6.19p,,
+676.9,"Lawtey, Fla.|SAL_LAWTEY_FL",0,E,10.44p,,9.33a,6.04a,,6.15p,,
+683.8,"Starke, Fla.|SAL_STARKE_FL",1,E,10.53p,,9.42a,5.55a,,6.09p,,
+690.0,"Hampton, Fla.|SAL_HAMPTON_FL",1,E,11.02p,,9.50a,5.40a,,6.00p,,
+695.4,"Waldo, Fla.|SAL_WALDO_FL",0,E,11.11p,9.40a,9.55a,5.32a,2.38p,5.55p,,
+700.7,"Orange Heights, Fla.|SAL_ORANGE_HEIGHTS_FL",0,E,11.18p,,10.03a,5.22a,,5.48p,,
+704.7,"Campville, Fla.|SAL_CAMPVILLE_FL",0,E,11.23p,,,5.15a,,,,
+709.7,"Hawthorne, Fla.|SAL_HAWTHORNE_FL",0,E,11.30p,,10.11a,5.07a,,5.40p,,
+716.2,"Lochloosa, Fla.|SAL_LOCHLOOSA_FL",0,E,11.38p,,10.20a,4.54a,,5.32p,,
+719.8,"Island Grove, Fla.|SAL_ISLAND_GROVE_FL",0,E,11.42p,,,4.50a,,,,
+722.3,"Citra, Fla.|SAL_CITRA_FL",1,E,11.49p,,10.25a,4.45a,,5.27p,,
+727.8,"Sparr, Fla.|SAL_SPARR_FL",0,E,11.54p,,10.29a,4.36a,,5.23p,,
+731.1,"Anthony, Fla.|SAL_ANTHONY_FL",0,E,12.02a,,10.33a,4.27a,,5.20p,,
+740.7,"Ocala, Fla.|ACL_OCALA_FL",1,E,12.23a,10.21a,10.49a,4.15a,1.58p,5.10p,,
+748.5,"Santos, Fla.|SAL_SANTOS_FL",0,E,12.34a,,10.59a,3.58a,,4.58p,,
+752.4,"Belleview, Fla.|SAL_BELLEVIEW_FL",1,E,12.40a,,11.03a,3.54a,,4.55p,,
+756.4,"Summerfield, Fla.|SAL_SUMMERFIELD_FL",0,E,12.48a,,11.07a,3.46a,,4.51p,,
+762.2,"Oxford, Fla.|SAL_OXFORD_FL",0,E,12.57a,,11.12a,3.38a,,4.46p,,
+766.8,"Wildwood, Fla.|SAL_WILDWOOD_FL",1,E,ar 1.15a / lv 1.30a,ar 10.55a / lv 11.05a,ar 11.25a / lv 11.40a,ar 3.15a / lv 3.30a,ar 1.20p / lv 1.30p,ar 4.20p / lv 4.40p,,
+771.4,"Coleman, Fla.|SAL_COLEMAN_FL",0,E,,,11.48a,,,4.05p,,
+775.8,"Sumterville, Fla.|SAL_SUMTERVILLE_FL",0,E,,,11.53a,,,3.59p,,
+782.9,"Center Hill, Fla.|SAL_CENTER_HILL_FL",0,E,,,12.02p,,,3.52p,,
+816.8,"Polk City, Fla.|SAL_POLK_CITY_FL",0,E,,,12.38p,,,3.14p,,
+825.4,"Auburndale, Fla.|SAL_AUBURNDALE_FL",1,E,2.34a,,12.51p,1.56a,,3.02p,,
+831.4,"Winter Haven, Fla.|SAL_WINTER_HAVEN_FL",1,E,2.45a,12.13p,1.03p,1.44a,12.13p,2.48p,,
+841.1,"West Lake Wales, Fla.|SAL_WEST_LAKE_WALES_FL",1,E,ar 2.55a / lv 3.10a,12.25p,1.15p,ar 1.21a / lv 1.35a,12.05p,2.40p,,
+853.0,"West Frostproof, Fla.|SAL_WEST_FROSTPROOF_FL",0,E,,,1.25p,,,2.26p,,
+863.8,"Avon Park, Fla.|SAL_AVON_PARK_FL",1,E,,12.46p,1.37p,,11.44a,2.16p,,
+872.8,"Sebring, Fla.|SAL_SEBRING_FL",1,E,,12.59p,1.50p,,11.34a,2.03p,,
+898.6,"Fort Bassenger, Fla.|SAL_FORT_BASSENGER_FL",0,E,,,2.16p,,,,,
+914.3,"Okeechobee, Fla.|SAL_OKEECHOBEE_FL",1,E,4.31a,,2.32p,,,1.19p,,
+919.0,"Sherman, Fla.|SAL_SHERMAN_FL",0,E,,,2.38p,,,1.11p,,
+942.9,"Indiantown, Fla.|SAL_INDIANTOWN_FL",1,E,4.56a,,2.56p,11.41p,,12.53p,,
+975.5,"West Palm Beach, Fla.|SAL_WEST_PALM_BEACH_FL",1,E,ar 5.40a / lv 5.45a,ar 2.25p / lv 2.29p,ar 3.27p / lv 3.34p,11.08p,10.05a,12.20p,,
+982.1,"Lake Worth, Fla.|SAL_LAKE_WORTH_FL",0,E,5.56a,2.37p,3.45p,10.52p,9.54a,12.05p,,
+988.6,"Boynton Beach, Fla.|SAL_BOYNTON_BEACH_FL",1,E,6.04a,,3.52p,10.43p,,11.57a,,
+993.1,"Delray Beach, Fla.|SAL_DELRAY_BEACH_FL",1,E,6.12a,2.49p,4.03p,10.35p,9.42a,11.50a,,
+1003.9,"Deerfield Beach, Fla.|SAL_DEERFIELD_BEACH_FL",1,E,6.27a,3.02p,4.16p,10.18p,9.32a,11.33a,,
+1010.7,"Pompano Beach, Fla.|SAL_POMPANO_BEACH_FL",1,E,6.36a,,4.24p,10.13p,,11.25a,,
+1017.9,"Fort Lauderdale, Fla.|SAL_FORT_LAUDERDALE_FL",1,E,6.55a,3.17p,4.34p,10.02p,9.19a,11.15a,,
+1022.4,"Dania, Fla.|SAL_DANIA_FL",0,E,7.01a,,4.42p,9.53p,,11.10a,,
+1025.3,"Hollywood, Fla.|SAL_HOLLYWOOD_FL",1,E,7.10a,3.27p,4.49p,9.50p,9.10a,11.05a,,
+1035.6,"Opa-Locka, Fla.|SAL_OPA_LOCKA_FL",1,E,7.27a,,5.02p,9.37p,,10.52a,,
+1042.0,"Hialeah, Fla.|SAL_HIALEAH_FL",1,E,7.43a,,5.13p,9.28p,,10.43a,,
+1045.6,"Miami, Fla.|SAL_MIAMI_FL",1,E,7.55a,3.55p,5.30p,9.15p,8.45a,10.30a,,

@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=102 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Starke, Fla.|SAL_STARKE_FL",1,E,7.00a,2.00p
+7.1,"Sampson City, Fla.|SAL_SAMPSON_CITY_FL",0,E,7.25a,1.20p
+11.0,"Clayno, Fla.|SAL_CLAYNO_FL",0,E,7.40a,1.05p
+15.3,"Brooker, Fla.|SAL_BROOKER_FL",0,E,7.55a,12.51p
+20.5,"La Crosse, Fla.|SAL_LA_CROSSE_FL",0,E,8.20a,12.31p
+23.8,"Hainesworth, Fla.|SAL_HAINESWORTH_FL",0,E,8.35a,12.20p
+28.1,"Alachua, Fla.|SAL_ALACHUA_FL",1,E,9.05a,12.05p
+33.4,"Arno, Fla.|SAL_ARNO_FL",0,E,9.25a,11.41a
+41.9,"Neals, Fla.|SAL_NEALS_FL",0,E,9.55a,11.12a
+47.1,"Williford, Fla.|SAL_WILLIFORD_FL",0,E,10.12a,10.55a
+51.9,"Bell, Fla.|SAL_BELL_FL",1,E,10.28a,10.40a

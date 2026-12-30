@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Clinchmore, Tenn.|SAL_CLINCHMORE_TN",1,E,11.00a,
+4.0,"Beech Fork, Tenn.|SAL_BEECH_FORK_TN",0,E,11.20a,1.17p
+6.5,"Elijah's Fork, Tenn.|SAL_ELIJAHS_FORK_TN",0,E,11.30a,1.07p
+9.0,"Charlie's Branch, Tenn.|SAL_CHARLIES_BRANCH_TN",0,E,11.36a,1.01p
+11.0,"Rosedale, Tenn.|SAL_ROSEDALE_TN",0,E,11.43a,12.54p
+12.0,"Morco, Tenn.|SAL_MORCO_TN",0,E,11.55a,12.42p
+13.0,"Sagamore, Tenn.|SAL_SAGAMORE_TN",0,E,11.57a,12.40p
+16.0,"Fork Mountain, Tenn.|SAL_FORK_MOUNTAIN_TN",1,E,12.07p,12.30p

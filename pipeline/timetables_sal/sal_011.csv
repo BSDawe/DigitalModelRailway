@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=321 dir=down days="daily" kind=passenger
+#train col=c1 num=322 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Valrico, Fla.|SAL_VALRICO_FL",1,E,8.26a,8.37p
+5.2,"Durant, Fla.|SAL_DURANT_FL",0,E,8.35a,8.27p
+11.9,"Welcome, Fla.|SAL_WELCOME_FL",0,E,8.47a,8.15p
+13.7,"Edison, Fla.|SAL_EDISON_FL",0,E,8.51a,8.11p
+20.9,"Bradley Junction, Fla.|SAL_BRADLEY_JUNCTION_FL",0,E,9.03a,7.57p
+24.1,"Brewster, Fla.|SAL_BREWSTER_FL",0,E,9.11a,7.51p
+33.9,"Fort Green, Fla.|SAL_FORT_GREEN_FL",0,E,9.27a,7.37p
+35.7,"Fort Green Springs, Fla.|SAL_FORT_GREEN_SPRINGS_FL",0,E,9.30a,7.34p
+43.5,"Ona, Fla.|SAL_ONA_FL",0,E,9.42a,7.21p
+51.5,"Limestone, Fla.|SAL_LIMESTONE_FL",0,E,9.55a,7.08p
+61.5,"Arcadia, Fla.|SAL_ARCADIA_FL",1,E,10.15a,6.50p
+66.4,"Nocatee, Fla.|SAL_NOCATEE_FL",1,E,10.22a,6.39p
+70.8,"Hull, Fla.|SAL_HULL_FL",0,E,10.35a,6.30p
+73.2,"Carr, Fla.|SAL_CARR_FL",0,E,10.38a,6.27p
+76.5,"Platt, Fla.|SAL_PLATT_FL",0,E,10.44a,6.21p
+86.9,"Murdock, Fla.|SAL_MURDOCK_FL",0,E,10.59a,6.06p
+92.8,"El Jobean, Fla.|SAL_EL_JOBEAN_FL",0,E,11.09a,5.57p
+96.8,"Charlotte Beach, Fla.|SAL_CHARLOTTE_BEACH_FL",0,E,11.14a,5.52p
+103.4,"Placida, Fla.|SAL_PLACIDA_FL",0,E,11.25a,5.41p
+108.1,"Gasparilla, Fla.|SAL_GASPARILLA_FL",0,E,11.35a,5.31p
+111.1,"Boca Grande, Fla.|SAL_BOCA_GRANDE_FL",0,E,11.45a,5.25p
+113.4,"Port Boca Grande, Fla.|SAL_PORT_BOCA_GRANDE_FL",1,E,11.55a,5.15p

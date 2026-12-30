@@ -5869,3 +5869,14 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 30 December 2026.
 - Duluth (Brendan): the Chicago & North Western (Omaha Road) had its own depot at 200 Fifth Avenue West, beside Union Depot, and the Duluth, Winnipeg & Pacific's trains used it (Wikipedia, american-rails.com, west2k.com agree). The C. & N. W. now runs to it on Brendan's trace (traces/cnw/system/duluth_brendan.geojson; it had stopped 0.9 mile short), and C. N. Nos. 19 and 20 end there instead of at Union Depot. Union Depot keeps the G. N., N. P. and D. M. & I. R.
 - track_tidy.early(): before the stations are named, a line can be given another railway's station ('early' in track_tidy.json: 'end' the track, 'restop' the station).
+
+## Version 574
+
+30 December 2026.
+- The Seaboard Air Line (Brendan's images, Official Guide, May 1948, pages 605 - 616; the KMZ in his folder; sal_build): every table with times, from Richmond (Main Street Station) to Miami, St. Petersburg, Venice, Port Boca Grande, Chattahoochee, Atlanta, Birmingham, Montgomery and Rutherfordton. Joined to its trains over the R. F. & P. at Richmond (its 95, 93, 107, 110, 96, 108, 94 are the Seaboard's 5, 3, 7, 10, 6, 8, 4) and so to New York, and at Chattahoochee to the Louisville & Nashville's 60 - 63 (New Orleans - Florida Limited and Express).
+- With it the Macon, Dublin & Savannah (the Seaboard's: its livery, its own name), the Savannah & Atlanta, the Aberdeen & Rockfish (its "rail-bus" a motor train: Brendan), the Cadiz, the Smoky Mountain, the Fernwood, Columbia & Gulf, the Rockdale, Sandow & Southern, the Alabama, Tennessee & Northern and the Tennessee Railroad. Colours by Claude.
+- Not drawn: freight service only (tables 8, 8a, 9, 10, 30, 32, 39 - 44, 48, parts of 46 and 47), buses (Yulee - Fernandina, Monticello, Lake Wales, Venice - Fort Myers, the St. Petersburg - West Lake Wales parlor bus), the Useppa Island yacht, the Aberdeen & Rockfish's freights 21 and 22.
+- Shared stations (Claude): Main Street Station, Richmond; Union Stations at Durham, Savannah, Montgomery, Tampa, Ocala, Plant City and Wilmington; Jacksonville Terminal; Terminal Stations at Atlanta, Birmingham and Macon; Chattahoochee. Raleigh is the Seaboard's own station of 1942. Mobile (A. T. & N., Telegraph Road at the State Docks) and Knoxville (Smoky Mountain, 848 West Main Street, over the L. & N.'s bridge) after chicagorailfan.com.
+- Several numbers over one column are cut where the train changes: 28 - 427 and 428 - 27 at Plant City, 26 - 257 at Durant, 30 - 321 at Valrico (the main line's numbers run the other way: Claude).
+- Printed oddities: Ocala's 734.7 miles is taken as 740.7, Luray's 146.4 as 446.4; Marietta - White House, 3.6 miles in 2 minutes, stays as printed. Nos. 9 and 10 stop at Avon Park and Sebring without a time: not shown. No. 5's flag stops at Sanie and Parsons are Saturdays and Sundays only: left out.
+- Duluth's depot is named as the C. & N. W.'s.

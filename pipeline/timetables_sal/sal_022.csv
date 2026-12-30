@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=427 dir=down days="daily" kind=passenger
+#train col=c1 num=428 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Plant City, Fla.|ACL_PLANT_CITY_FL",1,E,11.59p,3.54a
+11.9,"Welcome, Fla.|SAL_WELCOME_FL",0,E,,
+13.7,"Edison, Fla.|SAL_EDISON_FL",0,E,12.24a,3.22a
+16.8,"Nichols, Fla.|SAL_NICHOLS_FL",0,E,12.28a,3.16a
+20.5,"Mulberry, Fla.|SAL_MULBERRY_FL",1,E,12.38a,3.08a
+29.0,"Bartow, Fla.|SAL_BARTOW_FL",1,E,12.55a,2.50a
+33.6,"Lake Garfield, Fla.|SAL_LAKE_GARFIELD_FL",0,E,1.03a,2.43a
+36.8,"Alturas, Fla.|SAL_ALTURAS_FL",1,E,1.10a,2.38a
+41.7,"West Lake Wales, Fla.|SAL_WEST_LAKE_WALES_FL",1,E,1.30a,2.30a

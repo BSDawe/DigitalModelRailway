@@ -1,0 +1,46 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=26 dir=down days="daily" kind=motor
+#train col=c1 num=25 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Savannah, Ga.|SOU_SAVANNAH_GA",1,E,9.15a,6.30p
+13.4,"Levy, S.C.|SAL_LEVY_SC",0,E,9.55a,5.38p
+16.6,"Pritchard, S.C.|SAL_PRITCHARD_SC",0,E,10.02a,5.32p
+42.5,"Coosaw, S.C.|SAL_COOSAW_SC",0,E,10.45a,4.45p
+44.3,"Lobeco, S.C.|SAL_LOBECO_SC",0,E,10.49a,4.42p
+47.4,"Dale, S.C.|SAL_DALE_SC",0,E,10.57a,4.35p
+55.9,"Wiggins, S.C.|SAL_WIGGINS_SC",0,E,11.12a,4.21p
+59.6,"Airy Hall, S.C.|SAL_AIRY_HALL_SC",0,E,11.18a,4.13p
+69.7,"Barrelville, S.C.|SAL_BARRELVILLE_SC",0,E,11.33a,3.56p
+75.6,"Meggetts, S.C.|SAL_MEGGETTS_SC",0,E,11.43a,3.43p
+83.4,"Stono, S.C.|SAL_STONO_SC",0,E,11.57a,3.29p
+91.0,"Albemarle, S.C.|SAL_ALBEMARLE_SC",1,E,12.07p,3.17p
+95.0,"Charleston, S.C.|SAL_CHARLESTON_SC",1,E,12.20p,3.10p
+101.9,"North Charleston, S.C.|SAL_NORTH_CHARLESTON_SC",1,E,12.42p,2.41p
+105.9,"Inness, S.C.|SAL_INNESS_SC",0,E,12.53p,2.31p
+122.4,"Cordesville, S.C.|SAL_CORDESVILLE_SC",0,E,1.13p,2.10p
+126.1,"Witherbee, S.C.|SAL_WITHERBEE_SC",0,E,1.20p,2.03p
+137.8,"Jamestown, S.C.|SAL_JAMESTOWN_SC",1,E,1.43p,1.43p
+143.4,"Oceda, S.C.|SAL_OCEDA_SC",0,E,1.55p,1.30p
+151.5,"Andrews, S.C.|SAL_ANDREWS_SC",1,E,ar 2.25p / lv 2.35p,ar 1.00p / lv 1.10p
+155.8,"Warsaw, S.C.|SAL_WARSAW_SC",1,E,2.42p,12.49p
+162.6,"Morrisville, S.C.|SAL_MORRISVILLE_SC",1,E,2.52p,12.39p
+166.3,"Nesmith, S.C.|SAL_NESMITH_SC",0,E,2.57p,12.31p
+168.9,"Henry, S.C.|SAL_HENRY_SC",0,E,3.01p,12.25p
+174.1,"Hemingway, S.C.|SAL_HEMINGWAY_SC",0,E,3.10p,12.17p
+178.4,"Johnsonville, S.C.|SAL_JOHNSONVILLE_SC",0,E,3.18p,12.10p
+182.6,"Poston, S.C.|SAL_POSTON_SC",0,E,3.28p,12.01p
+186.4,"Gresham, S.C.|SAL_GRESHAM_SC",0,E,3.36p,11.53a
+194.2,"Centenary, S.C.|SAL_CENTENARY_SC",0,E,3.50p,11.41a
+199.2,"Rains, S.C.|SAL_RAINS_SC",0,E,3.58p,11.31a
+207.2,"Mullins, S.C.|SAL_MULLINS_SC",1,E,4.22p,11.15a
+212.8,"Smithboro, S.C.|SAL_SMITHBORO_SC",0,E,4.35p,11.00a
+217.0,"Floydale, S.C.|SAL_FLOYDALE_SC",0,E,4.43p,10.52a
+224.1,"Dillon, S.C.|SAL_DILLON_SC",1,E,4.56p,10.39a
+228.3,"Little Rock, S.C.|SAL_LITTLE_ROCK_SC",0,E,5.06p,10.31a
+233.2,"Minturn, S.C.|SAL_MINTURN_SC",0,E,5.16p,10.21a
+239.0,"Clio, S.C.|SAL_CLIO_SC",0,E,5.29p,10.10a
+245.4,"McColl, S.C.|SAL_MCCOLL_SC",0,E,5.41p,10.01a
+249.0,"Fletcher, S.C.|SAL_FLETCHER_SC",1,E,5.49p,9.54a
+252.8,"Gibson, N.C.|SAL_GIBSON_NC",0,E,5.59p,9.49a
+257.3,"Scholl, N.C.|SAL_SCHOLL_NC",0,E,6.07p,9.41a
+262.9,"Hamlet, N.C.|SAL_HAMLET_NC",1,E,6.30p,9.30a

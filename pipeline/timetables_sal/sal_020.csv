@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/sal_lines.py (the notes are with the transcriptions, timetables_sal/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=285 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=212 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Henderson, N.C.|SAL_HENDERSON_NC",1,E,4.30a,12.40p
+7.1,"Watkins, N.C.|SAL_WATKINS_NC",0,E,4.53a,12.05p
+10.1,"Dickerson, N.C.|SAL_DICKERSON_NC",0,E,ar 5.04a / lv 6.05a,ar 11.00a / lv 11.50a
+13.1,"Clay, N.C.|SAL_CLAY_NC",0,E,6.15a,10.45a
+17.1,"Tar River, N.C.|SAL_TAR_RIVER_NC",0,E,6.25a,10.35a
+24.2,"Creedmoor, N.C.|SAL_CREEDMOOR_NC",1,E,6.55a,10.15a
+28.8,"Northside, N.C.|SAL_NORTHSIDE_NC",0,E,7.10a,9.55a
+41.4,"Durham, N.C.|NW_DURHAM_NC",1,E,7.50a,9.05a
