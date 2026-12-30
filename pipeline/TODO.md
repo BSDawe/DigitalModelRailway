@@ -25,7 +25,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## V565 (Nashville, Chattanooga & St. Louis; West Point Route; Georgia Railroad)
 
 - [ ] Central of Georgia Nos. 17 - 20, Atlanta - Newnan - Columbus over the A. & W. P. (page 565): build with the Central of Georgia. C. of Ga. and Southern East Point - Atlanta now on real track.
-- [ ] Station points to check (Claude's): Chattanooga Union Station (240 m off the track), Jackson and Paris, Tenn. (N. C. & St. L.), Paducah (with the I. C.), Milledgeville. Hickman, Ky., is put at the end of the track. One station with the Southern or not: Dalton, Chase, Huntsville, Athens, Ga.
+- [ ] Station points to check (Claude's): Jackson and Paris, Tenn. (N. C. & St. L.), Paducah (with the I. C.), Milledgeville. Hickman, Ky., is put at the end of the track. One station with the Southern or not: Dalton, Chase, Huntsville, Athens, Ga.
 - [ ] When the Atlantic Coast Line comes in: join Georgia Railroad Nos. 1 - 4 at Augusta (through sleepers and coaches).
 - [ ] Sunday trains: page 565 has the Southern's No. 36 in two forms (except Sunday, Sunday only) north of Washington.
 
@@ -55,6 +55,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
 
 ## Ready to build (nothing wanted)
+- [ ] Chattanooga Union Station (N. C. & St. L.) at 35.045416, -85.311181 (Wikipedia, by Brendan, 29 Dec 2026): tools/nc_gen/pts.py, then make_lines.py, tools/nc_lines.py, nc_build.
 - [ ] Selma: the Western Railway of Alabama over the Alabama River on the L. & N.'s tracks (Brendan, 29 Dec 2026), in place of the 2.9 dashed miles: tools/wpr_hosts.py, the link 'Selma, over the Alabama River' (cut from the L. & N.'s line into Selma, ln_038, own ln), then wpr_build.
 - [ ] McGregor Bay, Ont. (C.P.): the station stands a mile too far from Birch Island (track 4.5 miles, printed 3.5; 8.6 for 8.9 on to Little Current).
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
