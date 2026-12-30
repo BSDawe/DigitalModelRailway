@@ -5863,3 +5863,9 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Dashed: Trempealeau - Galesville, in neither the C. & N. W. file nor the Wisconsin state map.
 - S.S. Brazil, Moore-McCormack Lines (Brendan; brochure of January 1948): every second Friday from New York, 38 days. She sailed on June 4, 1948 (Brooklyn Eagle), so Trinidad is Wednesday July 7, 2 a.m. - 5 p.m., and New York Monday July 12, 7 a.m. She comes in at the edge of the map's water. The Uruguay and the Argentina are off the map all week.
 - Found on the way: Eau Claire, Ont. (Canadian Pacific) had shared a stop in the GTFS feed with Eau Claire, Wis.; it has its own again. The Milwaukee Road draws its own main line in Wisconsin, which the Mountaineer's line had drawn.
+
+## Version 573
+
+30 December 2026.
+- Duluth (Brendan): the Chicago & North Western (Omaha Road) had its own depot at 200 Fifth Avenue West, beside Union Depot, and the Duluth, Winnipeg & Pacific's trains used it (Wikipedia, american-rails.com, west2k.com agree). The C. & N. W. now runs to it on Brendan's trace (traces/cnw/system/duluth_brendan.geojson; it had stopped 0.9 mile short), and C. N. Nos. 19 and 20 end there instead of at Union Depot. Union Depot keeps the G. N., N. P. and D. M. & I. R.
+- track_tidy.early(): before the stations are named, a line can be given another railway's station ('early' in track_tidy.json: 'end' the track, 'restop' the station).

@@ -1,7 +1,7 @@
 """traces/nw/nw_links.geojson: the stretches where the Norfolk & Western ran over other railways and union terminals, cut from the routes already on the map (each piece in its owner's colour), and straight links (est) where a
 trace is missing: Kemper Street Station and the Durham line's way out of Union Station, Lynchburg. Run: python3 tools/nw_hosts.py"""
 import json, math, os
-H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); VL = [l for l in json.load(open(os.path.join(H, 'viz_data.json')))['lines'] if not l.get('water') and l.get('mainline') and not l['key'].startswith(('nw_', 'nkp_'))]; L = {l['key']: l for l in VL}
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); VL = [l for l in json.load(open(os.path.join(H, 'viz_data.json')))['lines'] if not l.get('water') and l.get('mainline') and not l['key'].startswith(('nw_', 'nkp_') + (('cnw_',) if os.environ.get('RAIL_SYS') == 'cnw' else ()))]; L = {l['key']: l for l in VL}
 D = lambda a, b: math.hypot((a[0] - b[0]) * math.cos(math.radians(b[1])), a[1] - b[1]) * 111195
 def near(R, p): i = min(range(len(R)), key=lambda i: D(R[i], p)); return i
 def put(R, p):

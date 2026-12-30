@@ -1,5 +1,6 @@
 """traces/cnw/system/cnw_links.geojson: joins between the pieces of cnw_system.geojson, and the North Western's and the Omaha Road's way over other railways' track into St. Paul, Minneapolis and Omaha, cut from lines on the map. Run after cnw_sys_import.py: python3 tools/cnw_hosts.py"""
 import json, os, sys
+os.environ['RAIL_SYS'] = 'cnw'      # nw_hosts: not by our own lines, or the owners of the shared track come out as ours
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(H, 'tools'))
 import nw_hosts as N
 S = {f['properties']['name'].split('#')[-1]: f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'cnw', 'system', 'cnw_system.geojson')))['features']}
@@ -23,5 +24,6 @@ F += link('Council Bluffs', S['327'][0], CB)
 _k = tuple(S['374'][-1]); _q = N.put([p[:2] for p in N.L['cbq_092']['route']], _k); F += N.cut('South Omaha - Omaha', 'cbq_092', _k, OM) + link('South Omaha', _k, min(_q, key=lambda q: N.D(q, _k)))
 F += link('Duluth - Superior bridge', S['45'][-1], S['46'][0], own='gn') + link('Superior', S['44'][-1], to(S['44'][-1], '45'))
 _w = tuple(S['32'][-1]); _q = N.put([p[:2] for p in N.L['milwmw44']['route']], _w); F += N.cut('Stillwater Union Depot', 'milwmw44', _w, (-92.80619, 45.06103)) + link('Stillwater', _w, min(_q, key=lambda q: N.D(q, _w)))
+F += json.load(open(os.path.join(H, 'traces', 'cnw', 'system', 'duluth_brendan.geojson')))['features']      # Rice's Point to the Omaha depot, Duluth (Brendan's trace)
 F += link('Galesville branch', to((-91.442, 44.006), '260'), (-91.349, 44.081), est=True)      # in neither the C. & N. W. file nor the Wisconsin state map
 json.dump(dict(type='FeatureCollection', source='links; cut from lines on the map', features=F), open(os.path.join(H, 'traces', 'cnw', 'system', 'cnw_links.geojson'), 'w')); print(len(F), 'pieces')

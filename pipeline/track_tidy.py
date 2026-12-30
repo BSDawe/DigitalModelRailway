@@ -105,11 +105,20 @@ def restop(viz, gt, e):
     if gt and n:
         R = lambda f: list(csv.reader(io.StringIO(''.join(gt[f]))))
         def W(f, rows): o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(rows); gt[f] = o.getvalue().splitlines(keepends=True)
-        s = R('stops.txt'); h = s[0]; r = dict(zip(h, next(x for x in s[1:] if x[h.index('stop_id')] == e['old']))); r.update(stop_id=e['gid'], stop_name=e['name'], stop_lon=str(e['p'][0]), stop_lat=str(e['p'][1])); W('stops.txt', s + [[r[k] for k in h]])
+        s = R('stops.txt'); h = s[0]; r = dict(zip(h, next(x for x in s[1:] if x[h.index('stop_id')] == e['old']))); r.update(stop_id=e['gid'], stop_name=e['name'], stop_lon=str(e['p'][0]), stop_lat=str(e['p'][1])); W('stops.txt', s if any(x[h.index('stop_id')] == e['gid'] for x in s[1:]) else s + [[r[k] for k in h]])
         ids = {t['id'] for t in L['trips']}; s = R('stop_times.txt'); a, b = s[0].index('trip_id'), s[0].index('stop_id')
         for x in s[1:]:
             if x[a] in ids and x[b] == e['old']: x[b] = e['gid']
         W('stop_times.txt', s)
+    return n
+
+def early(viz, gt):
+    """before the stations are named: trains that use another railway's station than the one their table was laid to (track_tidy.json, 'early': the D. W. & P. at the Omaha depot, Duluth; Brendan, 30 Dec 2026)"""
+    p = os.path.join(HERE, 'track_tidy.json'); n = []
+    for e in (json.load(open(p)) if os.path.exists(p) else {}).get('early', []):
+        L = next((l for l in viz['lines'] if l['key'] == e['end']['key']), None)
+        if L and ends(L, e['end']) and restop(viz, gt, e['restop']): n.append(e['restop']['gid'])
+        else: n.append('!! ' + e['end']['key'])
     return n
 
 def restation(viz, gid, old, new, but):

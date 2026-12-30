@@ -187,6 +187,7 @@ def part_sha(name):
 def finish(state):
     viz, gt = state
     import boats; print('  boats:', boats.apply(viz, gt))               # boats kept off the land, their distances measured on the ground (24 December 2026)
+    import track_tidy as _te; print('  stations changed:', ' '.join(_te.early(viz, gt)))
     import merge_stations                                              # joint stations: one stop for two railways (Brendan, 17 October 2026)
     unused = merge_stations.apply(viz, gt)
     if unused: print('  merge_stations: no such stations', unused)
