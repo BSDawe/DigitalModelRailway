@@ -609,6 +609,20 @@ service('bgw', AKT, 'Seattle – Ketchikan – Juneau – Skagway – Sitka (Ala
         'S.S. George Washington: the 10 July cruise, sails from Seattle Saturday at 3.00 p.m.; Ketchikan about Monday 12, Juneau, Haines and Skagway, then Sitka and Ketchikan, and home about Sunday 18 July.' + _gw)],
   ['to Alaska', 'to Seattle'])
 
+# ---- Pacific Cruise Lines: S.S. Corsair (J. P. Morgan Jr.'s yacht), from the 1948 brochure (Brendan, 30 Dec 2026): Vancouver (Canadian National Dock) 9.00 p.m.
+# June 4 and 18, July 2, 16 and 30 ..., back at 3.00 p.m. twelve days later; the map in it calls at Ketchikan, Juneau, Sitka and Whittier. The July 2 cruise is out all
+# week. A company of Skinner & Eddy, owners of the Alaska Steamship Co.: the same livery, its own name. All but the Vancouver hours estimated (Claude, about 15 knots).
+PCL = 'Pacific Cruise Lines'
+OPS[PCL] = ('pcl', 'PCL', '1F3A5F'); OPLABEL[PCL] = 'Pacific Cruise Lines'
+SRC[PCL] = 'Pacific Cruise Lines brochure, S.S. Corsair, season 1948 (from Brendan): the Vancouver sailings and arrivals as printed, the ports from its map; the dates and hours of the calls are estimated'
+P['Whittier (steamer dock)'] = (-148.6780, 60.7790, True); PLACED['Whittier (steamer dock)'] = 'Whittier dock, beside the Alaska Railroad (Claude, est.)'; FULL['Whittier (steamer dock)'] = 'Whittier'
+service('bcr', PCL, 'Vancouver – Ketchikan – Juneau – Sitka – Whittier (Alaska cruise)', 'Pacific Cruise Lines brochure, season 1948', 250,
+  ['Vancouver (C.N. dock)', 'Ketchikan', 'Juneau', 'Sitka', 'Whittier (steamer dock)', 'Sitka', 'Ketchikan', 'Vancouver (C.N. dock)'], [
+  dsail('C', 'Corsair', 'Alaska cruise', 'Corsair', -3, [(0, T('9.00p')), (1, Wd(D2)), (2, Wd(D3)), (3, Wd(D4)), (4, T('~8.00a / ~8.00p', D6)), (5, None), (6, None), (7, T('3.00p', 12 * 86400))],
+        'S.S. Corsair, the July 2 cruise: sailed from Vancouver (Canadian National Dock, foot of Main Street) Friday 2 July at 9.00 p.m., back Wednesday 14 July at 3.00 p.m. The brochure\'s map shows Ketchikan, Juneau, Sitka and'
+        ' Whittier, where the passengers left for Mt. McKinley National Park by special train; the dates and hours of the calls, and the way home, are estimated. Pacific Cruise Lines: Skinner & Eddy, owners of the Alaska Steamship Co.' + _wk)],
+  ['to Alaska', 'to Vancouver'])
+
 # ---- CP Table 172, Alaska service: Princess Louise and Princess Norah, Vancouver - Skagway, each about every 10-11 days (cp_t172_skagway_1948.csv;
 # only Vancouver timed, the other calls a.m. or p.m. on a date)
 _cs = (' Canadian Pacific Alaska service (Table 172): the Princess Louise and the Princess Norah sail from Vancouver at 9.00 p.m. on dates about'
@@ -875,6 +889,7 @@ for _ag in (['GIF', 'Gulf Islands Ferry Company', 'https://en.wikipedia.org/wiki
             ['NVF', 'North Vancouver Ferries', 'https://en.wikipedia.org/wiki/North_Vancouver_(city)', 'America/Vancouver', 'en', ''],
             ['HNC', 'Harbour Navigation Co.', 'https://en.wikipedia.org/wiki/Indian_Arm', 'America/Vancouver', 'en', ''],
             ['ASS', 'Alaska Steamship Company', 'https://en.wikipedia.org/wiki/Alaska_Steamship_Company', 'America/Vancouver', 'en', ''],
+            ['PCL', 'Pacific Cruise Lines', 'https://en.wikipedia.org/wiki/Corsair_(yacht)', 'America/Vancouver', 'en', ''],
             ['BYN', 'British Yukon Navigation Company (White Pass & Yukon Route)', 'https://en.wikipedia.org/wiki/White_Pass_and_Yukon_Route', 'America/Vancouver', 'en', ''],
             ['BST', 'Barkley Sound Transportation Company', 'https://en.wikipedia.org/wiki/Barkley_Sound', 'America/Vancouver', 'en', ''],
             ['SNC', 'Selkirk Navigation Company', 'https://en.wikipedia.org/wiki/SS_Keenora', 'America/Vancouver', 'en', '']):

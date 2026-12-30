@@ -1,0 +1,76 @@
+# Page 814: Tables 69 - 71, 73, 74, 76, 78 - 82. Tables 75 and 77 print no times; Table 82a is freight only.
+= T69 Trempealeau - Galesville
+0 Trempealeau;7.1 Galesville
+> t69n
+M37 B a: @Trempealeau 7.50 8.15
+M39 A p: @Trempealeau 1.20 1.45
+> t69s up
+M38 B a: @Trempealeau 8.45 8.20
+M40 A p: @Trempealeau 2.30 2.05
+= T70 Tyler - Astoria
+0 Tyler;8.0 Arco;15.0 Ivanhoe;24.4 Hendricks;31.9 Astoria
+> t70n
+M41 A a: @Tyler 5.05 5.25 5.45 6.20 6.40
+> t70s up
+M40 A a: @Tyler 9.30 9.00 8.20 7.30 7.00
+= T71 Sleepy Eye - Redwood Falls
+0 Sleepy Eye;7.3 Evan;13.5 Morgan;18.0 Gilfillan;25.9 Redwood Falls
+> t71n
+M81 S a: @Sleepy Eye 8.35 8.55 9.15 - 10.10
+> t71s up
+M82 S a: @Sleepy Eye 1.00 12.35 12.15 - 11.30
+= T73 Tracy - Watertown - Redfield
+0 Tracy;7.1 Amiret;17.3 Marshall;24.2 Ghent;30.0 Minneota;34.5 Taunton;40.0 Porter;47.5 Canby;52.4 Burr;58.1 Gary;64.2 Moritz;70.5 Altamont;79.4 Goodwin;83.9 Kranzburg;92.6 Watertown;100.8 Kampeska;110.5 Henry;123.7 Clark;135.9 Raymond;142.9 Doland;152.9 Frankfort;163.7 Redfield
+> t73w
+107 S a motor: @Tracy 3.15 3.30 3.52 4.07 4.20 4.31 4.43 5.03 5.13 5.27 5.40 5.53 6.12 6.20 6.45/7.00 7.16 7.33 7.58 8.18 8.32 8.57 9.20
+M201 B a: @Tracy 9.30 9.50 10.15
+> t73e up
+106 S p motor: @Tracy 11.40 11.25 11.05 10.48 10.36 10.25 10.14 10.01 9.48 9.38 9.26 9.14 8.57 8.50 8.20/8.30 8.04 7.48 7.24 6.59 6.45 6.28 6.10
+M202 A p: @Tracy 3.50 3.30 3.00
+= T73b Huron - Redfield - Gettysburg - Blunt
+# Seneca is printed 226.5
+123.3 Huron;163.7 Redfield;174.3 Zell;178.9 Rockham;187.3 Miranda;196.2 Faulkton;205.7 Burkmere;216.5 Seneca;228.6 Lebanon;239.0 Gettysburg;247.8 Gorman;254.0 Agar;263.7 Onida;270.3 Eakin;279.3 Blunt
+> t73bw
+M29 Mon,Fri a: @Huron 8.00 11.00 11.28 11.55 12.20 1.20 1.55 2.35 3.29 4.15 4.45 5.10 5.45 6.05 6.30
+> t73be up
+M30 Tue,Sat a: @Redfield 1.10 12.40 12.25 11.55 11.25 10.35 10.10 9.37 9.10 8.16 7.55 7.20 6.55 6.30
+= T74 Eyota - Plainview
+0 Eyota;6.1 Viola;11.3 Elgin;16.0 Plainview
+> t74n
+M31 Mon,Tue,Wed,Fri,Sat a: @Eyota 10.45 11.05 11.25 11.40
+> t74s up
+M32 Mon,Tue,Wed,Fri,Sat p: @Eyota 1.00 12.40 12.25 12.10
+= T76 Sleepy Eye - Marshall
+0 Sleepy Eye;7.3 Evan;18.0 Clements;28.5 Wabasso;36.3 Lucan;43.4 Milroy;50.1 Dudley;55.6 Marshall
+> t76w
+203-w A a: @Sleepy Eye 9.00 - 10.15 12.30 12.55 1.25 1.50 2.10
+> t76e up
+204-w B a: @Sleepy Eye 2.00 - 1.05 12.35 12.05 11.45 11.20 11.00
+= T78 Wabasso - Vesta
+0 Wabasso;6.5 Seaforth;11.6 Vesta
+> t78n
+M71 Mon,Fri a: @Wabasso 11.00 11.20 11.40
+> t78s up
+M72 Mon,Fri a: @Wabasso 12.25 12.05 11.50
+= T79 Kasota - New Ulm
+0 Kasota;2.4 St. Peter;6.9 Traverse;12.5 Oshawa;17.1 Nicollet;24.8 Courtland;31.5 New Ulm
+> t79w
+M91 Tue,Fri a: @Kasota 10.00 10.20 10.35 10.55 11.20 11.50 12.20
+= T80 Oshkosh - Hortonville
+0 Oshkosh;10.7 Allenville;14.7 Larsen;17.7 Medina Junction;20.4 Medina;24.6 Hortonville
+> t80n
+123 Sat a Wisconsin Lakes Special: @Oshkosh 12.08 - - - - 1.05
+> t80s up
+124 Mon,Tue a Wisconsin Lakes Special: @Oshkosh 1.10 - - - - 12.15
+= T81 Brookings - Watertown
+0 Brookings;11.7 Bruce;21.8 Estelline;26.5 Dempster;34.0 Castlewood;40.6 Appleby;47.8 Watertown
+> t81n
+M21 S a: @Brookings 7.45 8.45 9.25 9.40 10.10 10.30 10.55
+> t81s up
+20 S p: @Brookings 6.55 6.05 5.35 5.15 4.50 4.31 4.10
+= T82 Pelican Lake - Crandon
+0 Pelican Lake;5.1 Lenox;7.1 Nashville;17.5 Crandon
+> t82e
+M711 S a: @Pelican Lake 6.30 6.50 7.00 7.30
+> t82w up
+M716 S a: @Pelican Lake 9.15 8.55 8.45 8.15

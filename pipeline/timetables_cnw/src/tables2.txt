@@ -1,0 +1,858 @@
+# written by tools/cnw_gen/gen.py
+
+@table t17an T17a Chicago - Milwaukee - Minneapolis (by Adams)
+@cols 403 401 405
+@days daily daily daily
+@start 12.30p 2.45p 11.00p
+@name 403 The Mountaineer
+@name 401 Twin Cities 400
+@name 405 North Western Limited
+@section A C
+0.0 | Chicago | 12.30 2.45 11.00
+12.0 | Evanston | 12.46 2.57 11.18
+16.8 | Winnetka | - - 11.27
+23.2 | Highland Park | - - 11.36
+28.3 | Lake Forest | - - 11.42
+35.9 | Waukegan | - - 11.50
+51.6 | Kenosha | - - 12.07
+61.9 | Racine | 1.33 3.36 12.22
+85.0 | Milwaukee ar | 1.55 - 12.50
+85.0 | Milwaukee lv | 2.00 4.00 1.00
+100.3 | Butler | - - -
+119.7 | Mapleton | - - -
+123.5 | Ashippun | - - -
+129.7 | Lebanon | - - -
+136.5 | Clyman Junction | - - -
+141.6 | North Lowell | - - -
+148.0 | South Beaver Dam | - 4.57 2.10
+155.6 | South Randolph | - - -
+162.0 | Friesland | - - 2.25
+167.9 | Engle | - - -
+170.8 | Dalton | - - 2.34
+181.0 | Glenoak | - - -
+191.5 | Oxford | - - 2.55
+197.0 | Brooks | - - -
+202.4 | Grand Marsh | - - -
+209.5 | Adams | 4.30 5.54 3.24
+238.9 | Wyeville | - 6.23 -
+279.2 | Merrillan | - - -
+319.8 | Altoona | - - 5.39
+323.1 | Eau Claire | 6.51 7.35 5.54
+346.0 | Menomonie Junction | - - 6.19
+389.4 | Hudson | - - 7.11
+408.6 | St. Paul | 8.45 9.00 7.45
+419.2 | Minneapolis | 9.15 9.30 8.25
+
+@table t17as T17a Chicago - Milwaukee - Minneapolis (by Adams)
+@cols 404 400 406
+@days daily daily daily
+@start 6.25a 2.15p 11.00p
+@name 404 The Mountaineer
+@name 400 Twin Cities 400
+@name 406 North Western Limited
+@section A C
+0.0 | Minneapolis | 6.25 2.15 11.00
+10.6 | St. Paul | 7.05 2.45 11.35
+29.8 | Hudson | - - -
+73.2 | Menomonie Junction | - - -
+96.1 | Eau Claire | 8.42 4.09 1.16
+99.4 | Altoona | - - 1.41
+140.0 | Merrillan | - - -
+180.3 | Wyeville | - 5.22 -
+209.7 | Adams | 10.55 5.54 3.43
+216.8 | Grand Marsh | - - -
+222.2 | Brooks | - - -
+227.7 | Oxford | - - 3.59
+238.2 | Glenoak | - - -
+248.4 | Dalton | - - 4.18
+251.3 | Engle | - - -
+257.2 | Friesland | - - 4.25
+263.6 | South Randolph | - - -
+271.2 | South Beaver Dam | - 6.45 4.38
+277.6 | North Lowell | - - -
+282.7 | Clyman Junction | - - -
+289.5 | Lebanon | - - -
+295.7 | Ashippun | - - -
+299.5 | Mapleton | - - -
+318.9 | Butler | - - -
+334.2 | Milwaukee ar | 1.15 7.40 5.45
+334.2 | Milwaukee lv | 1.20 7.45 6.00
+357.3 | Racine | 1.48 - 6.32
+367.6 | Kenosha | - - 6.47
+383.3 | Waukegan | - - -
+390.9 | Lake Forest | - - 7.19
+396.0 | Highland Park | - - -
+402.4 | Winnetka | - - -
+407.2 | Evanston | 2.45 8.45 7.55
+419.2 | Chicago | 3.05 9.00 8.15
+
+@table t17bn T17b Madison - Elroy - St. Paul - Minneapolis
+@cols 501 511 515 M21 M167 M25
+@days daily daily daily exSun Mon,Wed,Fri Tue,Thu,Sat
+@start 12.35p 9.50p 12.25a 6.30a 11.00a 7.35a
+@name 501 The Viking
+@name 511 Duluth-Superior Limited
+@name 515 The Victory
+@section A C
+0.0 | Madison | 12.35 9.50 12.25 . . .
+9.8 | Waunakee | 12.53 - - . . .
+14.6 | Dane | 1.03 - - . . .
+19.4 | Lodi | 1.12 10.15 - . . .
+23.3 | Okee | 1.19 - - . . .
+26.0 | Merrimac | 1.26 - - . . .
+33.8 | Devils Lake | 1.40 - - . . .
+36.9 | Baraboo | 1.50 10.40 1.10 . . .
+43.1 | North Freedom | 2.01 - - . . .
+46.2 | Rock Springs | 2.07 - - . . .
+52.5 | Reedsburg | 2.18 11.04 1.32 . . .
+60.3 | La Valle | 2.29 - - . . .
+67.4 | Wonewoc | 2.40 11.27 - . . .
+70.3 | Union Center | 2.45 - - . . .
+74.2 | Elroy ar | 3.05 11.40 2.10 . . .
+74.2 | Elroy lv | 3.15 11.45 2.35 6.30 . .
+87.6 | Camp Douglas | 3.37 12.09 3.00 7.20 . .
+96.7 | Wyeville | - - - 7.55 . .
+99.3 | Valley Junction | - - - 8.01 . .
+106.1 | Warren | 4.02 - - 8.20 . .
+114.4 | Millston | 4.13 - - 8.40 . .
+124.6 | Black River Falls | 4.35 1.00 - 9.30 . .
+137.0 | Merrillan | 5.01 1.25 4.05 11.05 11.00 .
+142.8 | Humbird | 5.11 - - 11.20 - .
+149.6 | Fairchild | 5.21 - - 12.05 11.20 .
+158.9 | Augusta | 5.32 1.50 - 12.30 . .
+168.8 | Fall Creek | 5.44 1.59 - 12.55 . .
+177.6 | Altoona | - 2.30 5.13 1.15 . .
+180.9 | Eau Claire ar | 6.00 2.40 - . . .
+180.9 | Eau Claire lv | 6.15 . 5.30 . . 7.35
+185.3 | Truax | - . - . . 7.45
+191.7 | Elk Mound | 6.31 . - . . 8.00
+199.1 | Rusk | 6.40 . - . . 8.15
+203.8 | Menomonie Junction | 6.55 . 6.02 . . 8.35
+212.4 | Knapp | 7.06 . - . . 8.55
+217.1 | Wilson | - . - . . 9.15
+223.0 | Woodville | 7.21 . - . . 9.35
+227.1 | Baldwin | 7.28 . - . . 10.35
+230.5 | Hammond | 7.35 . - . . 10.50
+236.3 | Roberts | 7.45 . - . . 11.10
+244.2 | Northline | - . - . . 11.25
+247.2 | Hudson ar | 8.01 . - . . 11.45
+247.2 | Hudson lv | 8.40 . 7.02 . . .
+254.6 | Lake Elmo | 8.50 . - . . .
+266.4 | St. Paul | 9.15 . 7.35 . . .
+277.0 | Minneapolis | 9.50 . 8.15 . . .
+
+@table t17bs T17b Madison - Elroy - St. Paul - Minneapolis
+@cols 502 520 508 514 M22 M168 M26
+@days exSun Sun daily daily exSun Tue,Thu,Sat Mon,Wed,Fri
+@start 5.15a 12.40p 7.30a 6.45p 6.30a 1.00p 7.05a
+@name 508 The Viking
+@name 514 The Victory
+@section A C
+0.0 | Minneapolis | . . 7.30 6.45 . . .
+10.6 | St. Paul | . . 8.15 7.30 . . .
+22.4 | Lake Elmo | . . 8.37 - . . .
+29.8 | Hudson | . . 9.02 8.13 . . 7.05
+32.8 | Northline | . . - - . . 7.15
+40.7 | Roberts | . . 9.21 - . . 8.00
+46.5 | Hammond | . . 9.30 - . . 8.20
+49.9 | Baldwin | . . 9.36 - . . 9.40
+54.0 | Woodville | . . 9.43 - . . 9.50
+59.9 | Wilson | . . - - . . 10.10
+64.6 | Knapp | . . 9.57 - . . 10.45
+73.2 | Menomonie Junction | . . 10.09 9.14 . . 11.30
+77.9 | Rusk | . . 10.16 - . . 11.45
+85.3 | Elk Mound | . . 10.26 - . . 12.15
+91.7 | Truax | . . - - . . 12.30
+96.1 | Eau Claire | . . 10.46 9.50 . . 12.50
+99.4 | Altoona ar | . . - 9.59 . . .
+99.4 | Altoona lv | . . 10.58 10.30 . . .
+108.2 | Fall Creek | . . 11.11 - 6.30 . .
+118.1 | Augusta | . . 11.23 - 6.50 . .
+127.4 | Fairchild | . . 11.36 - 7.25 1.00 .
+134.2 | Humbird | . . 11.45 - 7.40 - .
+140.0 | Merrillan | . . 12.07 11.40 8.55 1.20 .
+152.4 | Black River Falls | . . 12.30 - 10.15 . .
+162.6 | Millston | . . 12.55 - 10.45 . .
+170.9 | Warren | . . 1.07 - 11.10 . .
+177.7 | Valley Junction | . . - - 11.20 . .
+180.3 | Wyeville | . . - - 11.50 . .
+189.4 | Camp Douglas | . . 1.32 12.47 12.20 . .
+202.8 | Elroy ar | . . 1.55 1.15 1.00 . .
+202.8 | Elroy lv | 5.15 12.40 2.10 1.30 . . .
+206.7 | Union Center | 5.23 - 2.18 - . . .
+209.6 | Wonewoc | 5.30 12.50 2.25 - . . .
+216.7 | La Valle | 5.40 - 2.37 - . . .
+224.5 | Reedsburg | 5.51 1.10 2.50 1.55 . . .
+230.8 | Rock Springs | 6.02 - 3.01 - . . .
+233.9 | North Freedom | 6.08 - 3.07 - . . .
+240.1 | Baraboo | 6.21 1.38 3.20 2.15 . . .
+243.2 | Devils Lake | - - 3.25 - . . .
+251.0 | Merrimac | 6.40 - 3.35 - . . .
+253.7 | Okee | - - 3.39 - . . .
+257.6 | Lodi | 6.54 2.06 3.47 - . . .
+262.4 | Dane | 7.05 - 3.56 - . . .
+267.2 | Waunakee | 7.13 2.20 4.05 - . . .
+277.0 | Madison | 7.35 2.40 4.30 3.05 . . .
+
+@table t17cw T17c Menomonie - Woodville - Spring Valley (Tables 17 and 21)
+@cols M32 M33
+@days exSun exSun
+@start 10.40a 10.55a
+@section A C
+0.0 | Menomonie | 10.40 .
+2.9 | Menomonie Junction | 10.55 10.55
+11.5 | Knapp | . 11.10
+16.2 | Wilson | . 11.20
+22.1 | Woodville ar | . 11.40
+22.1 | Woodville lv | . 11.50
+32.5 | Spring Valley | . 12.30
+
+@table t17ce T17c Menomonie - Woodville - Spring Valley (Tables 17 and 21)
+@cols M34 M35
+@days exSun exSun
+@start 1.45p 2.58p
+@section A C
+0.0 | Spring Valley | 1.45 .
+10.4 | Woodville ar | 2.15 .
+10.4 | Woodville lv | 2.20 .
+16.3 | Wilson | 2.34 .
+21.0 | Knapp | 2.43 .
+29.6 | Menomonie Junction | 2.58 2.58
+32.5 | Menomonie | . 3.10
+
+@table t20w T20 Fairchild - Mondovi
+@cols M167
+@days Mon,Wed,Fri
+@start 12.15p
+@section A C
+0.0 | Fairchild | 12.15
+13.9 | Osseo | 1.15
+26.7 | Eleva | 1.55
+36.4 | Mondovi | 2.20
+
+@table t20e T20 Fairchild - Mondovi
+@cols M168
+@days Tue,Thu,Sat
+@start 11.15a
+@section A C
+0.0 | Mondovi | 11.15
+9.7 | Eleva | 11.35
+22.5 | Osseo | 12.20
+36.4 | Fairchild | 12.52
+
+@table t22n T22 Janesville - Fond du Lac
+@cols 25
+@days exSun
+@start 5.45a
+@note motor 25
+@section A C
+0.0 | Janesville | 5.45
+7.8 | Milton Junction | 6.00
+19.7 | Fort Atkinson | 6.30
+25.4 | Jefferson | 6.44
+27.9 | Jefferson Junction | 6.52
+30.8 | Johnson Creek | 6.59
+39.2 | Watertown | 7.15
+47.2 | Clyman | 7.30
+48.3 | Clyman Junction | 7.35
+54.0 | Juneau | 7.47
+57.2 | Minnesota Junction | 7.54
+60.9 | Burnett | 8.02
+69.2 | East Waupun | 8.20
+74.3 | Oak Center | 8.30
+77.4 | Oakfield | 8.37
+85.5 | Fond du Lac | 8.55
+
+@table t22s T22 Janesville - Fond du Lac
+@cols 28
+@days exSun
+@start 1.55p
+@note motor 28
+@section A C
+0.0 | Fond du Lac | 1.55
+8.1 | Oakfield | 2.14
+11.2 | Oak Center | 2.20
+16.3 | East Waupun | 2.29
+24.6 | Burnett | 2.45
+28.3 | Minnesota Junction | 2.53
+31.5 | Juneau | 3.02
+37.2 | Clyman Junction | 3.14
+38.3 | Clyman | 3.18
+46.3 | Watertown | 3.40
+54.7 | Johnson Creek | 3.55
+57.6 | Jefferson Junction | 4.01
+60.1 | Jefferson | 4.10
+65.8 | Fort Atkinson | 4.50
+77.7 | Milton Junction | 5.20
+85.5 | Janesville | 5.42
+
+@table t23w T23 Hudson - Stillwater
+@cols M601 M617
+@days exSun exSun
+@start 7.45a 1.40p
+@section A C
+0.0 | Hudson | 7.45 1.40
+3.4 | Bayport | 8.00 1.53
+6.0 | Stillwater | 8.15 2.10
+
+@table t23e T23 Hudson - Stillwater
+@cols M600 M616
+@days exSun exSun
+@start 8.45a 2.30p
+@section A C
+0.0 | Stillwater | 8.45 2.30
+2.6 | Bayport | 8.55 2.45
+6.0 | Hudson | 9.15 3.00
+
+@table t24s T24 Hudson - Ellsworth
+@cols M626
+@days exSun
+@start 9.30a
+@section A C
+0.0 | Hudson | 9.30
+0.8 | Hudson City | 9.35
+11.7 | River Falls | 10.20
+20.6 | Beldenville | 10.45
+24.7 | Ellsworth | 10.55
+
+@table t24n T24 Hudson - Ellsworth
+@cols M627
+@days exSun
+@start 11.55a
+@section A C
+0.0 | Ellsworth | 11.55
+4.1 | Beldenville | 12.06
+13.0 | River Falls | 12.55
+23.9 | Hudson City | 1.27
+24.7 | Hudson | 1.35
+
+@table t25n T25 Eau Claire - Duluth
+@cols 513 511 303 M103
+@days daily daily Fri exSun
+@start 6.30a 2.55a 7.01p 7.05a
+@name 513 Fast Mail
+@name 511 Duluth-Superior Limited
+@name 303 The Indian Head
+@section A C
+0.0 | Eau Claire | 6.30 2.55 7.01 7.05
+10.0 | Chippewa Falls | 6.52 3.22 7.18 8.30
+17.9 | Eagle Point | 7.06 - - 8.55
+24.7 | Bloomer | 7.18 - 7.36 9.55
+35.2 | New Auburn | 7.32 - 7.46 10.45
+42.1 | Chetek | 7.46 - 7.56 11.05
+50.1 | Cameron | 8.00 4.29 8.08 11.35
+56.8 | Rice Lake | 8.18 4.46 8.22 12.10
+61.3 | Tuscobia | - - - -
+64.0 | Haugen | 8.30 - 8.34 12.50
+71.2 | Sarona | 8.42 - 8.44 1.15
+80.9 | Spooner ar | 8.55 5.19 8.58 1.35
+80.9 | Spooner lv | 9.00 5.31 . .
+87.3 | Trego | 9.10 - . .
+93.6 | Lampson | 9.20 - . .
+101.8 | Minong | 9.33 - . .
+107.0 | Wascott | 9.41 - . .
+112.2 | Gordon | 9.51 - . .
+120.2 | Solon Springs | 10.02 6.36 . .
+127.6 | Bennett | 10.15 - . .
+131.0 | Hawthorne | 10.21 - . .
+134.8 | Hines | 10.27 - . .
+142.4 | South Range | 10.41 - . .
+147.3 | Itasca | 10.50 - . .
+150.3 | Superior East End | 10.58 7.25 . .
+153.4 | Superior | 11.10 7.40 . .
+157.6 | Duluth | 11.30 8.00 . .
+
+@table t25s T25 Eau Claire - Duluth
+@cols 512 510 304 M104
+@days daily daily Mon,Sun exSun
+@start 4.45p 8.15p 1.40p 6.30a
+@name 512 Arrowhead Limited
+@name 304 The Indian Head
+@section A C
+0.0 | Duluth | 4.45 8.15 . .
+4.2 | Superior | 5.05 8.35 . .
+7.3 | Superior East End | 5.13 - . .
+10.3 | Itasca | 5.21 - . .
+15.2 | South Range | 5.30 - . .
+22.8 | Hines | 5.44 - . .
+26.6 | Hawthorne | 5.51 - . .
+30.0 | Bennett | 5.57 - . .
+37.4 | Solon Springs | 6.07 9.27 . .
+45.4 | Gordon | 6.22 - . .
+50.6 | Wascott | 6.30 - . .
+55.8 | Minong | 6.38 - . .
+64.0 | Lampson | 6.50 - . .
+70.3 | Trego | 6.58 - . .
+76.7 | Spooner ar | 7.08 10.20 . .
+76.7 | Spooner lv | 7.13 10.25 1.40 6.30
+86.4 | Sarona | 7.30 - 1.56 6.50
+93.6 | Haugen | 7.41 - 2.06 7.05
+96.3 | Tuscobia | - - - -
+100.8 | Rice Lake | 7.50 10.57 2.15 8.18
+107.5 | Cameron | 8.08 - 2.30 9.00
+115.5 | Chetek | 8.25 - 2.42 9.40
+122.4 | New Auburn | 8.41 - 2.54 10.15
+132.9 | Bloomer | 8.56 - 3.05 11.15
+139.7 | Eagle Point | 9.06 - - 11.35
+147.6 | Chippewa Falls | 9.24 12.01 3.29 12.30
+157.6 | Eau Claire | 9.43 12.25 3.50 1.05
+
+@table t30n T30 Spooner - Ashland
+@cols 361 1301 311 303 M69
+@days daily Mon,Sun Fri,Sat,Sun Fri Mon,Thu
+@start 11.59a 10.20a 5.40a 9.10p 6.50a
+@name 361 The Namekagon
+@name 303 The Indian Head
+@note motor 361
+@section A C
+0.0 | Spooner | 11.59 10.20 5.40 9.10 6.50
+6.2 | Trego | 12.09 - 5.55 - 7.10
+9.4 | Earl | 12.15 - 6.01 - 7.25
+13.8 | Spring Brook | 12.23 - 6.08 9.36 7.40
+25.6 | Hayward | 12.54 - 6.30 9.53 8.45
+36.1 | Seeley | 1.08 - 6.49 - 9.10
+39.9 | Leonards | - - - - -
+42.1 | Cable | 1.18 - 7.00 10.16 9.45
+46.7 | Lake Owen | 1.25 - 7.10 10.23 10.00
+52.0 | Drummond | 1.32 11.40 7.20 10.30 10.50
+56.8 | Sweden | 1.39 . - . -
+60.3 | Grand View | 1.45 . - . 11.20
+66.8 | Mason | 1.55 . - . 11.45
+71.6 | Benoit | 2.02 . - . 12.05
+79.3 | Ashland Junction | 2.17 . - . 12.25
+83.5 | Ashland | 2.27 . 8.10 . 12.40
+
+@table t30s T30 Spooner - Ashland
+@cols 364 1300 310 304 M70
+@days daily Fri Mon,Fri,Sat,Sun Mon,Sun Tue,Fri
+@start 2.45p 10.45p 7.50p 12.15p 7.10a
+@name 364 The Namekagon
+@name 304 The Indian Head
+@note motor 364
+@section A C
+0.0 | Ashland | 2.45 . 7.50 . 7.10
+4.2 | Ashland Junction | 2.53 . - . 7.25
+11.9 | Benoit | 3.07 . - . 7.48
+16.7 | Mason | 3.16 . - . 8.25
+23.2 | Grand View | 3.27 . - . 8.55
+26.7 | Sweden | 3.35 . - . -
+31.5 | Drummond | 3.45 10.45 8.35 12.15 9.40
+36.8 | Lake Owen | 3.55 - 8.45 12.23 9.55
+41.4 | Cable | 4.05 - 8.53 12.30 10.25
+43.6 | Leonards | - - - - -
+47.4 | Seeley | 4.14 - - - 10.40
+57.9 | Hayward | 4.30 - 9.20 12.54 12.54
+69.7 | Spring Brook | 4.45 - 9.36 1.09 1.20
+74.1 | Earl | 4.53 - - - 1.30
+77.3 | Trego | 4.58 - - - 1.35
+83.5 | Spooner | 5.09 12.11 10.05 1.30 1.50
+
+@table t27n T27 Altoona - Cornell
+@cols M237
+@days exSun
+@start 8.45a
+@section A C
+0.0 | Altoona | 8.45
+3.3 | Eau Claire | 9.00
+13.6 | Chippewa Falls | 9.29
+15.9 | Norma | 9.45
+18.7 | Anson | 9.54
+24.3 | Jim Falls | 10.12
+35.2 | Cornell | 10.50
+
+@table t27s T27 Altoona - Cornell
+@cols M236
+@days exSun
+@start 4.45p
+@section A C
+0.0 | Cornell | 4.45
+10.9 | Jim Falls | 5.07
+16.5 | Anson | 5.19
+19.3 | Norma | 5.30
+21.6 | Chippewa Falls | 5.45
+31.9 | Eau Claire | 6.15
+35.2 | Altoona | 6.30
+
+@table t28e T28 Spooner - Park Falls
+@cols M244 M245
+@days Mon,Wed,Fri Mon,Wed,Fri
+@start 9.30a 10.20a
+@section A C
+0.0 | Spooner | 9.30 .
+19.8 | Tuscobia | 10.20 10.20
+24.7 | Brill | . 10.40
+32.2 | Birchwood | . 11.15
+41.0 | Yarnell | . 11.40
+45.2 | Lemington | . 11.55
+49.4 | Couderay | . 12.45
+54.5 | Radisson | . 1.10
+60.1 | Ojibwa | . 1.30
+65.4 | Winter | . 2.05
+74.5 | Loretta | . 2.30
+94.7 | Park Falls | . 3.45
+
+@table t28w T28 Spooner - Park Falls
+@cols M246 M243
+@days Tue,Thu,Sat Tue,Thu,Sat
+@start 9.00a 1.05p
+@section A C
+0.0 | Park Falls | 9.00 .
+20.2 | Loretta | 10.00 .
+29.3 | Winter | 10.25 .
+34.6 | Ojibwa | 10.40 .
+40.2 | Radisson | 10.55 .
+45.3 | Couderay | 11.15 .
+49.5 | Lemington | 11.30 .
+53.7 | Yarnell | 11.45 .
+62.5 | Birchwood | 12.10 .
+70.0 | Brill | 12.35 .
+74.9 | Tuscobia | 1.05 1.05
+94.7 | Spooner | . 1.45
+
+@table t101n T101 Chicago - Harvard - Beloit - Janesville - Madison
+@cols 507 501 635 509 723 717 663 511 695
+@days daily daily Mon,Tue,Wed,Thu,Fri Sat Sat Sat Mon,Tue,Wed,Thu,Fri daily daily
+@start 1.00a 9.00a 11.30a 12.10p 1.35p 3.35p 4.30p 6.30p 11.15p
+@name 501 The Viking
+@name 511 Duluth-Superior Limited
+@section A C
+0.0 | Chicago | 1.00 9.00 11.30 12.10 1.35 3.35 4.30 6.30 11.15
+2.9 | Clybourn | - - - 12.17 1.43 3.42 4.38 - 11.23
+8.7 | Jefferson Park | - 9.15 11.45 - 1.52 - - - 11.34
+13.1 | Park Ridge | - - 11.55 - 1.59 3.56 - - 11.45
+31.6 | Barrington | 1.42 - 12.26 12.48 2.33 4.31 5.24 - 12.24
+42.9 | Crystal Lake | 2.05 9.54 12.46 1.04 2.53 4.50 5.46 7.19 12.50
+45.7 | Ridgefield | - - - - 2.58 - 5.51 - -
+51.3 | Woodstock | 2.18 10.05 1.00 1.18 3.06 5.00 5.59 7.29 1.15
+55.7 | Hartland | - - . - - . 6.04 - -
+62.7 | Harvard ar | 2.35 10.17 . 1.31 3.20 . 6.15 7.43 1.30
+62.7 | Harvard lv | 2.40 10.21 . 1.33 . . . 7.46 .
+69.5 | Capron | 2.50 - . 1.50 . . . - .
+74.6 | Poplar Grove | 3.00 - . 1.58 . . . - .
+78.2 | Caledonia | 3.10 - . 2.05 . . . - .
+91.0 | Beloit | 3.50 11.02 . 2.23 . . . 8.23 .
+97.7 | Afton | 4.00 - . - . . . - .
+103.3 | Janesville ar | 4.15 - . - . . . - .
+103.3 | Janesville lv | 4.35 11.30 . 2.45 . . . 8.47 .
+119.5 | Evansville | 4.57 11.50 . - . . . 9.08 .
+125.9 | Brooklyn | 5.08 12.01 . - . . . - .
+131.5 | Oregon | 5.20 - . - . . . - .
+141.9 | Madison | 6.00 12.25 . 3.45 . . . 9.38 .
+
+@table t101s T101 Chicago - Harvard - Beloit - Janesville - Madison
+@cols 630 646 712 528 506 502 686-w 520 500 522 508
+@days exSun exSun Sun exSun daily exSun Mon,Tue,Wed,Thu,Fri Sun exSun Sun exSun
+@start 5.14a 5.57a 7.30a 4.30a 8.00a 10.45a 2.05p 3.00p 5.00p 5.00p 5.10p
+@name 500 Capitol 400
+@name 508 The Viking
+@section A C
+0.0 | Madison | . . . 4.30 8.00 10.45 . 3.00 5.00 5.00 5.10
+10.4 | Oregon | . . . - - - . - - - 5.25
+16.0 | Brooklyn | . . . - - - . - - - 5.32
+22.4 | Evansville | . . . 4.57 8.24 11.10 . 3.24 - 5.27 5.39
+38.6 | Janesville ar | . . . 5.20 - - . - - - 6.05
+38.6 | Janesville lv | . . . 5.30 8.45 11.30 . 3.47 5.38 5.54 6.25
+44.2 | Afton | . . . 5.40 - - . - - - -
+50.9 | Beloit | . . . 6.00 9.04 11.50 . 4.08 5.55 6.17 7.03
+63.7 | Caledonia | . . . 6.18 - - . - - - -
+67.3 | Poplar Grove | . . . 6.24 - - . - - - -
+72.4 | Capron | . . . 6.33 - - . - - - 7.54
+79.2 | Harvard ar | . . . 6.40 9.40 12.30 . - - 6.54 8.06
+79.2 | Harvard lv | 5.14 5.57 7.30 6.47 9.43 12.33 . 4.44 6.25 6.56 8.10
+86.2 | Hartland | 5.24 - - - - - . - - - -
+90.6 | Woodstock | 5.32 6.12 7.44 7.02 9.56 12.48 2.05 4.59 6.38 7.10 8.28
+96.2 | Ridgefield | 5.40 6.20 - - - - - - - - -
+99.0 | Crystal Lake | 5.48 6.28 7.56 7.16 10.08 12.59 ~2.19 5.08 - 7.22 8.41
+110.3 | Barrington | 6.07 6.47 8.15 7.35 - - . - - - -
+128.8 | Park Ridge | - - 8.42 - - - . - - - -
+133.2 | Jefferson Park | - - 8.51 - - - . - - 8.09 -
+139.0 | Clybourn | 6.54 7.28 9.03 8.08 - - . - - - -
+141.9 | Chicago | 7.02 7.36 9.12 8.15 11.00 2.00 . 6.00 7.30 8.30 9.40
+
+@table t101cn T101c Chicago - Harvard - Clinton Junction - Madison
+@cols 529 515
+@days Mon,Tue,Wed,Thu,Fri daily
+@start 4.25p 9.30p
+@name 529 The Madisonian
+@name 515 The Victory
+@section A C
+0.0 | Chicago | 4.25 9.30
+42.9 | Crystal Lake | 5.20 10.19
+51.3 | Woodstock | 5.30 10.29
+62.7 | Harvard ar | 5.44 -
+62.7 | Harvard lv | 5.48 10.41
+70.8 | Sharon | - 10.51
+78.4 | Clinton Junction | - 11.00
+91.1 | Janesville ar | - 11.15
+91.1 | Janesville lv | 6.25 11.19
+107.3 | Evansville | - -
+113.7 | Brooklyn | - -
+119.3 | Oregon | - -
+129.7 | Madison | 7.25 12.10
+
+@table t101cs T101c Chicago - Harvard - Clinton Junction - Madison
+@cols 514
+@days daily
+@start 3.20a
+@name 514 The Victory
+@section A C
+0.0 | Madison | 3.20
+10.4 | Oregon | -
+16.0 | Brooklyn | -
+22.4 | Evansville | -
+38.6 | Janesville ar | 4.15
+38.6 | Janesville lv | 4.20
+51.3 | Clinton Junction | 4.40
+58.9 | Sharon | 4.49
+67.0 | Harvard ar | 5.00
+67.0 | Harvard lv | 5.05
+78.4 | Woodstock | -
+86.8 | Crystal Lake | 5.28
+129.7 | Chicago | 6.30
+
+@table t102w T102 Milwaukee - Jefferson Junction - Madison
+@cols 601 609 611
+@days daily exSun daily
+@start 10.30a 3.05p 7.22p
+@name 609 Capitol 400
+@section A C
+0.0 | Milwaukee | 10.30 3.05 7.22
+8.5 | West Allis | 10.44 - 7.37
+19.6 | Waukesha | 11.00 3.31 7.53
+27.7 | Wales | 11.11 - -
+32.6 | Dousman | 11.16 - -
+38.5 | Sullivan | 11.22 - 8.18
+44.0 | Helenville | 11.27 - -
+49.1 | Jefferson Junction | 11.34 3.59 8.31
+56.0 | Lake Mills | 11.44 4.06 8.41
+61.5 | London | - - -
+64.8 | Deerfield | 11.56 - -
+71.3 | Cottage Grove | 12.06 - -
+82.0 | Madison | 12.25 4.40 9.17
+
+@table t102e T102 Milwaukee - Jefferson Junction - Madison
+@cols 610 620
+@days daily daily
+@start 8.00a 5.00p
+@section A C
+0.0 | Madison | 8.00 5.00
+10.7 | Cottage Grove | 8.17 5.17
+17.2 | Deerfield | 8.25 5.25
+20.5 | London | 8.30 5.29
+26.0 | Lake Mills | 8.38 5.37
+32.9 | Jefferson Junction | 8.47 5.45
+38.0 | Helenville | - -
+43.5 | Sullivan | 8.59 5.59
+49.4 | Dousman | 9.06 -
+54.3 | Wales | 9.14 6.12
+62.4 | Waukesha | 9.25 6.24
+73.5 | West Allis | - 6.38
+82.0 | Milwaukee | 10.00 6.55
+
+@table t103w T103 Madison - Montfort - Lancaster
+@cols 617 M635
+@days exSun exSun
+@start 6.30a 10.00a
+@note motor 617
+@section A C
+0.0 | Madison | 6.30 .
+11.1 | Verona | 6.52 .
+19.4 | Klevenville | 7.07 .
+23.4 | Mount Horeb | 7.20 10.00
+28.4 | Blue Mounds | 7.30 10.15
+32.5 | Barneveld | 7.39 10.35
+38.2 | Ridgeway | 7.50 11.00
+47.3 | Dodgeville | 8.09 11.20
+54.8 | Edmund | - 12.14
+58.2 | Cobb | 8.29 1.07
+62.7 | Montfort Junction | 8.40 1.17
+63.7 | Montfort | 8.45 1.40
+71.7 | Preston | - 1.55
+75.7 | Lancaster Junction | 9.02 2.15
+78.2 | Fennimore | 9.07 2.40
+84.7 | Stitzer | 9.30 3.10
+92.7 | Lancaster | 9.55 .
+
+@table t103e T103 Madison - Montfort - Lancaster
+@cols 620-m M634
+@days exSun Mon,Wed,Thu,Fri,Sat
+@start 11.59a 7.45a
+@note motor 620-m
+@section A C
+0.0 | Lancaster | 11.59 7.45
+8.0 | Stitzer | 12.16 8.10
+14.5 | Fennimore | 12.33 8.37
+17.0 | Lancaster Junction | 12.38 9.02
+21.0 | Preston | - 9.22
+29.0 | Montfort | 12.55 9.50
+30.0 | Montfort Junction | 12.58 -
+34.5 | Cobb | 1.07 10.15
+37.9 | Edmund | - 10.25
+45.4 | Dodgeville | 1.29 11.20
+54.5 | Ridgeway | 1.45 11.50
+60.2 | Barneveld | 1.55 12.05
+64.3 | Blue Mounds | 2.04 12.20
+69.3 | Mount Horeb | 2.13 12.40
+73.3 | Klevenville | 2.20 .
+81.6 | Verona | 2.35 .
+92.7 | Madison | 3.00 .
+
+@table t103bs T103b Montfort - Platteville - Benton
+@cols M629
+@days exSun
+@start 11.20a
+@section A C
+0.0 | Montfort | 11.20
+1.0 | Montfort Junction | 11.30
+5.9 | Livingston | 12.10
+10.7 | Rewey | 12.30
+22.1 | Ipswich | -
+26.1 | Platteville | 1.35
+45.5 | Cuba City | -
+49.0 | Benton | 3.05
+
+@table t103cn T103c Cuba City - Montfort
+@cols M628
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Cuba City | 9.00
+15.4 | Ipswich | -
+26.8 | Rewey | 9.59
+31.6 | Livingston | 10.20
+36.5 | Montfort Junction | 10.45
+37.5 | Montfort | 10.50
+
+@table t104n T104 Green Bay - Wabeno - Long Lake
+@cols 517
+@days exSun
+@start 9.10a
+@note motor 517
+@section A C
+0.0 | Green Bay | 9.10
+11.0 | Anston | 9.28
+16.6 | Pulaski | 9.38
+22.8 | Krakow | 9.48
+25.4 | Green Valley | 9.52
+32.8 | Gillett | 10.08
+41.4 | Suring | 10.23
+47.5 | Breed | 10.31
+50.9 | Bonita | 10.37
+55.7 | Mountain | 10.46
+65.1 | Lakewood | 11.05
+69.2 | Townsend | 11.12
+74.3 | Carter | 11.20
+79.0 | Wabeno | 11.30
+83.5 | Padus | 11.39
+88.7 | Laona | 11.52
+101.5 | Newald | 12.14
+109.2 | Long Lake | 12.30
+
+@table t104s T104 Green Bay - Wabeno - Long Lake
+@cols 504-m
+@days exSun
+@start 3.20p
+@note motor 504-m
+@section A C
+0.0 | Long Lake | 3.20
+7.7 | Newald | 3.34
+20.5 | Laona | 4.00
+25.7 | Padus | 4.10
+30.2 | Wabeno | 4.19
+34.9 | Carter | 4.28
+40.0 | Townsend | 4.37
+44.1 | Lakewood | 4.45
+53.5 | Mountain | 5.03
+58.3 | Bonita | 5.10
+61.7 | Breed | 5.16
+67.8 | Suring | 5.26
+76.4 | Gillett | 5.43
+83.8 | Green Valley | 5.55
+86.4 | Krakow | 6.00
+92.6 | Pulaski | 6.14
+98.2 | Anston | 6.23
+109.2 | Green Bay | 6.45
+
+@table t106s T106 Eland - Rosholt
+@cols 461
+@days Mon,Wed,Fri
+@start 9.45a
+@section A C
+0.0 | Eland | 9.45
+19.9 | Rosholt | 10.45
+
+@table t106n T106 Eland - Rosholt
+@cols 460
+@days Mon,Wed,Fri
+@start 11.15a
+@section A C
+0.0 | Rosholt | 11.15
+19.9 | Eland | 12.15
+
+@table t109e T109 Antigo - White Lake
+@cols 551
+@days Mon,Thu
+@start 7.20a
+@section A C
+0.0 | Antigo | 7.20
+8.6 | Bryant | 7.45
+11.8 | Polar | 8.15
+24.2 | Elton | 9.45
+30.9 | White Lake | 10.05
+
+@table t109bw T109b White Lake - Antigo
+@cols 552
+@days Mon,Thu
+@start 10.30a
+@section A C
+0.0 | White Lake | 10.30
+6.7 | Elton | 10.55
+15.9 | Bryant | 11.45
+24.5 | Antigo | 12.15
+
+@table t110e T110 Fond du Lac - Sheboygan
+@cols M46
+@days exSun
+@start 11.45a
+@section A C
+0.0 | Fond du Lac (West Cotton Street) | 11.45
+5.5 | Peebles | 12.10
+11.8 | Malone | 12.30
+14.1 | Calvary | 12.45
+18.3 | St. Cloud | 1.00
+24.7 | Glenbeulah | 1.30
+30.3 | Plymouth ar | 2.00
+30.3 | Plymouth lv | 5.00
+39.4 | Sheboygan Falls | 5.30
+44.0 | Sheboygan | 5.50
+
+@table t110w T110 Fond du Lac - Sheboygan
+@cols M47
+@days exSun
+@start 8.15a
+@section A C
+0.0 | Sheboygan | 8.15
+4.6 | Sheboygan Falls | 9.00
+13.7 | Plymouth | 11.45
+19.3 | Glenbeulah | 12.20
+25.7 | St. Cloud | 1.00
+29.9 | Calvary | 1.20
+32.2 | Malone | 1.30
+38.5 | Peebles | 1.48
+44.0 | Fond du Lac (West Cotton Street) | 2.15
+
+@table t112e T112 Conover - Phelps
+@cols M805
+@days Mon,Wed,Fri
+@start 12.15p
+@section A C
+0.0 | Conover | 12.15
+9.3 | Phelps | 12.55
+
+@table t112w T112 Conover - Phelps
+@cols M804
+@days Mon,Wed,Fri
+@start 1.30p
+@section A C
+0.0 | Phelps | 1.30
+9.3 | Conover | 2.20

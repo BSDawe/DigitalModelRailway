@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V571, 30 Dec 2026
+- [x] The Old Bay Line out of the creeks near Baltimore; the U.S. steamer courses rounded (Brendan); the S.S. Corsair.
+
 ## V570, 30 Dec 2026
 - [x] Trans Florida Central at the Florida East Coast's Sebastian station (Brendan).
 - [x] Chattanooga Union Station's own tracks; Selma over the L. & N.; McGregor Bay by the printed miles; sk_cn_t180's trains without a number, and 77-71-75 cut; the Evangeline's course from Bermuda.

@@ -1,0 +1,314 @@
+# written by tools/cnw_gen/gen.py
+
+@table t69n T69 Trempealeau - Galesville
+@cols M37 M39
+@days Tue,Thu,Sat Mon,Wed,Fri
+@start 7.50a 1.20p
+@section A C
+0.0 | Trempealeau | 7.50 1.20
+7.1 | Galesville | 8.15 1.45
+
+@table t69s T69 Trempealeau - Galesville
+@cols M38 M40
+@days Tue,Thu,Sat Mon,Wed,Fri
+@start 8.20a 2.05p
+@section A C
+0.0 | Galesville | 8.20 2.05
+7.1 | Trempealeau | 8.45 2.30
+
+@table t70n T70 Tyler - Astoria
+@cols M41
+@days Mon,Wed,Fri
+@start 5.05a
+@section A C
+0.0 | Tyler | 5.05
+8.0 | Arco | 5.25
+15.0 | Ivanhoe | 5.45
+24.4 | Hendricks | 6.20
+31.9 | Astoria | 6.40
+
+@table t70s T70 Tyler - Astoria
+@cols M40
+@days Mon,Wed,Fri
+@start 7.00a
+@section A C
+0.0 | Astoria | 7.00
+7.5 | Hendricks | 7.30
+16.9 | Ivanhoe | 8.20
+23.9 | Arco | 9.00
+31.9 | Tyler | 9.30
+
+@table t71n T71 Sleepy Eye - Redwood Falls
+@cols M81
+@days exSun
+@start 8.35a
+@section A C
+0.0 | Sleepy Eye | 8.35
+7.3 | Evan | 8.55
+13.5 | Morgan | 9.15
+18.0 | Gilfillan | -
+25.9 | Redwood Falls | 10.10
+
+@table t71s T71 Sleepy Eye - Redwood Falls
+@cols M82
+@days exSun
+@start 11.30a
+@section A C
+0.0 | Redwood Falls | 11.30
+7.9 | Gilfillan | -
+12.4 | Morgan | 12.15
+18.6 | Evan | 12.35
+25.9 | Sleepy Eye | 1.00
+
+@table t73w T73 Tracy - Watertown - Redfield
+@cols 107 M201
+@days exSun Tue,Thu,Sat
+@start 3.15a 9.30a
+@note motor 107
+@section A C
+0.0 | Tracy | 3.15 9.30
+7.1 | Amiret | 3.30 9.50
+17.3 | Marshall | 3.52 10.15
+24.2 | Ghent | 4.07 .
+30.0 | Minneota | 4.20 .
+34.5 | Taunton | 4.31 .
+40.0 | Porter | 4.43 .
+47.5 | Canby | 5.03 .
+52.4 | Burr | 5.13 .
+58.1 | Gary | 5.27 .
+64.2 | Moritz | 5.40 .
+70.5 | Altamont | 5.53 .
+79.4 | Goodwin | 6.12 .
+83.9 | Kranzburg | 6.20 .
+92.6 | Watertown ar | 6.45 .
+92.6 | Watertown lv | 7.00 .
+100.8 | Kampeska | 7.16 .
+110.5 | Henry | 7.33 .
+123.7 | Clark | 7.58 .
+135.9 | Raymond | 8.18 .
+142.9 | Doland | 8.32 .
+152.9 | Frankfort | 8.57 .
+163.7 | Redfield | 9.20 .
+
+@table t73e T73 Tracy - Watertown - Redfield
+@cols 106 M202
+@days exSun Mon,Wed,Fri
+@start 6.10p 3.00p
+@note motor 106
+@section A C
+0.0 | Redfield | 6.10 .
+10.8 | Frankfort | 6.28 .
+20.8 | Doland | 6.45 .
+27.8 | Raymond | 6.59 .
+40.0 | Clark | 7.24 .
+53.2 | Henry | 7.48 .
+62.9 | Kampeska | 8.04 .
+71.1 | Watertown ar | 8.20 .
+71.1 | Watertown lv | 8.30 .
+79.8 | Kranzburg | 8.50 .
+84.3 | Goodwin | 8.57 .
+93.2 | Altamont | 9.14 .
+99.5 | Moritz | 9.26 .
+105.6 | Gary | 9.38 .
+111.3 | Burr | 9.48 .
+116.2 | Canby | 10.01 .
+123.7 | Porter | 10.14 .
+129.2 | Taunton | 10.25 .
+133.7 | Minneota | 10.36 .
+139.5 | Ghent | 10.48 .
+146.4 | Marshall | 11.05 3.00
+156.6 | Amiret | 11.25 3.30
+163.7 | Tracy | 11.40 3.50
+
+@table t73bw T73b Huron - Redfield - Gettysburg - Blunt
+@cols M29
+@days Mon,Fri
+@start 8.00a
+@section A C
+0.0 | Huron | 8.00
+40.4 | Redfield | 11.00
+51.0 | Zell | 11.28
+55.6 | Rockham | 11.55
+64.0 | Miranda | 12.20
+72.9 | Faulkton | 1.20
+82.4 | Burkmere | 1.55
+93.2 | Seneca | 2.35
+105.3 | Lebanon | 3.29
+115.7 | Gettysburg | 4.15
+124.5 | Gorman | 4.45
+130.7 | Agar | 5.10
+140.4 | Onida | 5.45
+147.0 | Eakin | 6.05
+156.0 | Blunt | 6.30
+
+@table t73be T73b Huron - Redfield - Gettysburg - Blunt
+@cols M30
+@days Tue,Sat
+@start 6.30a
+@section A C
+0.0 | Blunt | 6.30
+9.0 | Eakin | 6.55
+15.6 | Onida | 7.20
+25.3 | Agar | 7.55
+31.5 | Gorman | 8.16
+40.3 | Gettysburg | 9.10
+50.7 | Lebanon | 9.37
+62.8 | Seneca | 10.10
+73.6 | Burkmere | 10.35
+83.1 | Faulkton | 11.25
+92.0 | Miranda | 11.55
+100.4 | Rockham | 12.25
+105.0 | Zell | 12.40
+115.6 | Redfield | 1.10
+156.0 | Huron | .
+
+@table t74n T74 Eyota - Plainview
+@cols M31
+@days Mon,Tue,Wed,Fri,Sat
+@start 10.45a
+@section A C
+0.0 | Eyota | 10.45
+6.1 | Viola | 11.05
+11.3 | Elgin | 11.25
+16.0 | Plainview | 11.40
+
+@table t74s T74 Eyota - Plainview
+@cols M32
+@days Mon,Tue,Wed,Fri,Sat
+@start 12.10p
+@section A C
+0.0 | Plainview | 12.10
+4.7 | Elgin | 12.25
+9.9 | Viola | 12.40
+16.0 | Eyota | 1.00
+
+@table t76w T76 Sleepy Eye - Marshall
+@cols 203-w
+@days Mon,Wed,Fri
+@start 9.00a
+@section A C
+0.0 | Sleepy Eye | 9.00
+7.3 | Evan | -
+18.0 | Clements | 10.15
+28.5 | Wabasso | 12.30
+36.3 | Lucan | 12.55
+43.4 | Milroy | 1.25
+50.1 | Dudley | 1.50
+55.6 | Marshall | 2.10
+
+@table t76e T76 Sleepy Eye - Marshall
+@cols 204-w
+@days Tue,Thu,Sat
+@start 11.00a
+@section A C
+0.0 | Marshall | 11.00
+5.5 | Dudley | 11.20
+12.2 | Milroy | 11.45
+19.3 | Lucan | 12.05
+27.1 | Wabasso | 12.35
+37.6 | Clements | 1.05
+48.3 | Evan | -
+55.6 | Sleepy Eye | 2.00
+
+@table t78n T78 Wabasso - Vesta
+@cols M71
+@days Mon,Fri
+@start 11.00a
+@section A C
+0.0 | Wabasso | 11.00
+6.5 | Seaforth | 11.20
+11.6 | Vesta | 11.40
+
+@table t78s T78 Wabasso - Vesta
+@cols M72
+@days Mon,Fri
+@start 11.50a
+@section A C
+0.0 | Vesta | 11.50
+5.1 | Seaforth | 12.05
+11.6 | Wabasso | 12.25
+
+@table t79w T79 Kasota - New Ulm
+@cols M91
+@days Tue,Fri
+@start 10.00a
+@section A C
+0.0 | Kasota | 10.00
+2.4 | St. Peter | 10.20
+6.9 | Traverse | 10.35
+12.5 | Oshawa | 10.55
+17.1 | Nicollet | 11.20
+24.8 | Courtland | 11.50
+31.5 | New Ulm | 12.20
+
+@table t80n T80 Oshkosh - Hortonville
+@cols 123
+@days Sat
+@start 12.08a
+@name 123 Wisconsin Lakes Special
+@section A C
+0.0 | Oshkosh | 12.08
+10.7 | Allenville | -
+14.7 | Larsen | -
+17.7 | Medina Junction | -
+20.4 | Medina | -
+24.6 | Hortonville | 1.05
+
+@table t80s T80 Oshkosh - Hortonville
+@cols 124
+@days Mon,Tue
+@start 12.15a
+@name 124 Wisconsin Lakes Special
+@section A C
+0.0 | Hortonville | 12.15
+4.2 | Medina | -
+6.9 | Medina Junction | -
+9.9 | Larsen | -
+13.9 | Allenville | -
+24.6 | Oshkosh | 1.10
+
+@table t81n T81 Brookings - Watertown
+@cols M21
+@days exSun
+@start 7.45a
+@section A C
+0.0 | Brookings | 7.45
+11.7 | Bruce | 8.45
+21.8 | Estelline | 9.25
+26.5 | Dempster | 9.40
+34.0 | Castlewood | 10.10
+40.6 | Appleby | 10.30
+47.8 | Watertown | 10.55
+
+@table t81s T81 Brookings - Watertown
+@cols 20
+@days exSun
+@start 4.10p
+@section A C
+0.0 | Watertown | 4.10
+7.2 | Appleby | 4.31
+13.8 | Castlewood | 4.50
+21.3 | Dempster | 5.15
+26.0 | Estelline | 5.35
+36.1 | Bruce | 6.05
+47.8 | Brookings | 6.55
+
+@table t82e T82 Pelican Lake - Crandon
+@cols M711
+@days exSun
+@start 6.30a
+@section A C
+0.0 | Pelican Lake | 6.30
+5.1 | Lenox | 6.50
+7.1 | Nashville | 7.00
+17.5 | Crandon | 7.30
+
+@table t82w T82 Pelican Lake - Crandon
+@cols M716
+@days exSun
+@start 8.15a
+@section A C
+0.0 | Crandon | 8.15
+10.4 | Nashville | 8.45
+12.4 | Lenox | 8.55
+17.5 | Pelican Lake | 9.15

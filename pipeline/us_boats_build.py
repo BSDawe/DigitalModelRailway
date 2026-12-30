@@ -18,7 +18,8 @@
 - United Fruit Company, Great White Fleet (Brendan, 29 Dec 2026, folder effective June 4, 1948): weekly 17-day cruises New York - Havana - Cristobal - Puerto Barrios - New York; hours of arrival ESTIMATED.
 Ports are Claude's approximate points unless noted. Water: the basemap tiles (Brendan's water), lanes by sea.py. Times on the Pacific clock."""
 import csv, json, math, os, re
-from shapely.geometry import MultiPolygon, Polygon
+from shapely import STRtree
+from shapely.geometry import LineString, MultiPolygon, Polygon
 from shapely.ops import unary_union, transform
 from nrwn_graph import fwd, MI
 import sea
@@ -26,7 +27,7 @@ from sea import Sea, SEA_VERSION
 HERE = os.path.dirname(os.path.abspath(__file__)); GT = os.path.join(HERE, 'gtfs'); ROOT = os.path.dirname(HERE)
 vd = json.load(open(os.path.join(HERE, 'viz_data.json')))
 BOXES = [(-74.10, -73.60, 40.40, 42.70),      # the Hudson and New York harbour
-         (-77.10, -75.90, 36.70, 38.95),      # the Potomac and Chesapeake Bay
+         (-77.10, -75.90, 36.70, 39.40),      # the Potomac and Chesapeake Bay, up to Baltimore
          (-118.60, -118.10, 33.30, 33.80),    # San Pedro Channel
          (-123.20, -122.30, 37.50, 37.95),    # San Francisco Bay and the Golden Gate
          (-83.20, -82.00, 21.60, 22.80),      # the Gulf of Batabano
@@ -70,6 +71,42 @@ def lane(p, q, res, shore=500.0):
         CACHE[ck] = [[round(x, 6), round(y, 6)] for x, y in leg]
         print(f'   lane {p[0]:.4f},{p[1]:.4f} - {q[0]:.4f},{q[1]:.4f}: over {land * 100:.1f}% land; snaps {S.snap_m(p):.0f} / {S.snap_m(q):.0f} m')
     return [tuple(x) for x in CACHE[ck]]
+_UG = list(sea._U.geoms); _UT = STRtree(_UG)
+def _thin(P, tol):      # Douglas - Peucker, on projected points; the indices kept
+    keep = {0, len(P) - 1}; st = [(0, len(P) - 1)]
+    while st:
+        i, j = st.pop()
+        if j <= i + 1: continue
+        (x0, y0), (x1, y1) = P[i], P[j]; L = math.hypot(x1 - x0, y1 - y0) or 1e-9
+        d, k = max((abs((x1 - x0) * (P[k][1] - y0) - (y1 - y0) * (P[k][0] - x0)) / L if L > 1 else math.dist(P[k], P[i]), k) for k in range(i + 1, j))
+        if d > tol: keep.add(k); st += [(i, k), (k, j)]
+    return sorted(keep)
+_near = lambda p: any(b[0] <= p[0] <= b[1] and b[2] <= p[1] <= b[3] for b in BOXES)
+def _dry(pts):          # metres of a line over land, inside the boxes where the shore is known
+    if not _near(pts[0]) or not _near(pts[-1]): return 0.0
+    l = LineString([sea.to_xy(*p) for p in pts])
+    return l.length - sum(l.intersection(_UG[i]).length for i in _UT.query(l))
+def soft(pts, fixed, tol):      # the corners of a course rounded (Brendan, 30 Dec 2026: "less angular"); the ports stay; no more land than before
+    out, at = [pts[0]], {fixed[0]: 0}
+    for a, b in zip(fixed, fixed[1:]):
+        leg = pts[a:b + 1]; K = _thin([fwd(*p) for p in leg], tol); Q = [leg[0]]
+        for i, j in zip(K, K[1:]):
+            Q += [leg[j]] if _dry([leg[i], leg[j]]) <= _dry(leg[i:j + 1]) + 30 else leg[i + 1:j + 1]
+        for rnd in range(3):
+            R = [Q[0]]
+            for p, q, r in zip(Q, Q[1:], Q[2:]):
+                la, lb = math.dist(fwd(*p), fwd(*q)), math.dist(fwd(*q), fwd(*r)); d = min(0.46 * la, 0.46 * lb, 60000.0) if min(la, lb) > 1 else 0
+                while d > 15:
+                    u = [q[k] + (p[k] - q[k]) * d / la for k in (0, 1)]; v = [q[k] + (r[k] - q[k]) * d / lb for k in (0, 1)]
+                    c = [tuple((1 - t) ** 2 * u[k] + 2 * t * (1 - t) * q[k] + t * t * v[k] for k in (0, 1)) for t in ((0, .5, 1) if rnd < 2 else (0, .2, .4, .6, .8, 1))]
+                    if _dry(c) <= _dry([tuple(u), q, tuple(v)]) + 5: R += c; break
+                    d *= 0.6
+                else: R.append(q)
+            Q = R + [Q[-1]]
+        for p, q in zip(Q, Q[1:]):          # long stretches keep points, so they bend with the projection
+            n = max(1, int(math.dist(fwd(*p), fwd(*q)) / 6000)); out += [(p[0] + (q[0] - p[0]) * k / n, p[1] + (q[1] - p[1]) * k / n) for k in range(1, n + 1)]
+        at[b] = len(out) - 1
+    return out, at
 def chain(pts):
     route, acc, prev = [], 0.0, None
     for lon, lat in pts:
@@ -88,8 +125,8 @@ def water_route(seq, res, shore=500.0):   # ports (dicts) and waypoints (lon, la
         else: pts += lane(prev, q, res, shore)[1:] + [q]
         if isinstance(p, dict): idx.append((p, len(pts) - 1))
         prev = q
-    route = chain(pts)
-    return route, [stn(p, route, i) for p, i in idx]
+    pts, at = soft(pts, [i for _, i in idx] if idx[-1][1] == len(pts) - 1 else [i for _, i in idx] + [len(pts) - 1], 0.8 * res); route = chain(pts)
+    return route, [stn(p, route, at[i]) for p, i in idx]
 def open_sea(seq, step=0.05):
     out = [seq[0]]
     for (a, b), (c, d) in zip(seq, seq[1:]):
@@ -132,7 +169,7 @@ WAS = port('Washington (Seventh Street wharf)', -77.0225, 38.8795, 'Norfolk & Wa
 ALX = port('Alexandria', -77.0383, 38.8046, 'Alexandria, Va., the steamboat wharf, foot of King Street (the point APPROXIMATE, Claude).')
 OPC = port('Old Point Comfort (Government Wharf)', -76.3065, 37.0010, 'Old Point Comfort (Fortress Monroe), Va., Government Wharf (the point APPROXIMATE, Claude).')
 NOR = port('Norfolk (Colley Avenue)', -76.3048, 36.8580, 'Norfolk & Washington Steamboat Co. terminal, foot of Colley Avenue, Norfolk (the point APPROXIMATE, Claude).')
-nw_route, nw_st = water_route([WAS, ALX, OPC, NOR], 150)
+nw_route, nw_st = water_route([WAS, ALX, OPC, NOR], 150, 3000.0)
 NWN = (' Steamer District of Columbia, Norfolk and Washington, D.C. Steamboat Co. ("The Historic Line"), schedule on alternate days (Official Guide, May 1948): in May'
        ' from Washington on odd dates, in June on even dates; in July from Washington on even dates and from Norfolk on odd dates (Claude, by continuity from June).'
        ' Eastern time as printed.')
@@ -202,7 +239,7 @@ mkline('cisl', 'Wilmington – Avalon (Catalina Island Steamship Line)', ca_rout
 SFM = port('San Francisco (Pier 30/32)', -122.3861576803507, 37.78718226946745, 'Matson Lines, Pier 30/32, the Embarcadero, San Francisco (Brendan, 4 Dec 2026).')
 GG = (-122.70, 37.78); EDGE = (-130.70, 35.33)      # outside the Golden Gate; the edge of the map's water on the course for Honolulu (Claude, from the basemap)
 _r, _s = water_route([SFM, GG], 200)
-ma_route = chain([(p[0], p[1]) for p in _r] + open_sea([GG, EDGE])[1:])
+_pts = [(p[0], p[1]) for p in _r] + open_sea([GG, EDGE])[1:]; ma_route = chain(soft(_pts, [0, len(_pts) - 1], 160)[0])
 ma_st = [dict(_s[0], chain=0.0), dict(name='At sea (for Honolulu)', chain=ma_route[-1][2], lon=EDGE[0], lat=EDGE[1], mile=round(ma_route[-1][2] / MI, 1), lmile=round(ma_route[-1][2] / MI, 1),
          principal=False, kml='', gid=gid(f'At sea {EDGE[0]:.1f} {EDGE[1]:.1f}'), xy=list(EDGE), note='At sea: the edge of the map\'s water on the course for Honolulu; the ship sails on beyond it (or comes in from beyond it).')]
 _mh = round(gmi(ma_route, 0, len(ma_route) - 1) / 23.0 * H)       # 20 knots
@@ -248,7 +285,7 @@ BDA_OUT = [(-64.60, 32.34), (-64.70, 32.24), (-64.88, 32.18), (-65.10, 32.12)]  
 _pts += open_sea([(BDA['lon'], BDA['lat'])] + BDA_WAY[:0:-1], 0.005)[1:] + open_sea([BDA_WAY[1]] + BDA_OUT + NEP + [(NAS['lon'], NAS['lat'])])[1:]
 _in = len(_pts) - 1
 _pts += open_sea([(NAS['lon'], NAS['lat'])] + NEP[::-1] + [_ny[-1]])[1:] + _ny[::-1][1:]
-ev_route = chain(_pts)
+_pts, _to = soft(_pts, [0, _ib, _in, len(_pts) - 1], 160); _ib, _in = _to[_ib], _to[_in]; ev_route = chain(_pts)
 ev_st = [stn(NY18, ev_route, 0), stn(BDA, ev_route, _ib), stn(NAS, ev_route, _in), stn(NY18, ev_route, len(ev_route) - 1)]
 EVN = (' S.S. Evangeline, Eastern Steamship Lines, 8-day cruises New York - Bermuda - Nassau - New York (Official Guide, May 1948): sailings 4.00 p.m. E.D.T. June 18, 28,'
        ' July 7, 16, 26 ...; "a day and a night in Bermuda, a day and an evening in Nassau". Port days and hours ESTIMATED (Claude, about 16 knots).')
@@ -265,7 +302,7 @@ mkline('esle', 'New York – Bermuda – Nassau cruises (Eastern Steamship Lines
 # ---------------- Baltimore Steam Packet Co. (the Old Bay Line)
 BAL = port('Baltimore (Light Street)', -76.6112, 39.2815, 'Baltimore Steam Packet Co. wharf, Light Street, foot of Barre, Baltimore (the point APPROXIMATE, Claude).')
 NOB = port('Norfolk (Old Bay Line)', -76.2965, 36.8455, 'Old Bay Line wharf, Norfolk (the point APPROXIMATE, Claude).')
-ob_route, ob_st = water_route([BAL, OPC, NOB], 200)
+ob_route, ob_st = water_route([BAL, OPC, NOB], 200, 4000.0)
 OBN = (' Baltimore Steam Packet Co. ("Old Bay Line"), steamers City of Norfolk and City of Richmond, daily, including Sundays (Official Guide, May 1948; which ship sails on which night is not printed).'
        ' Printed in daylight saving time, shown an hour earlier in standard time.')
 OB = [trip('OBL-S', '', 'Old Bay Line steamer', SVC['daily'], 0, [(0, None, '6.30p'), (1, '+5.30a', '+5.30a'), (2, '+6.30a', None)], DST, 'Baltimore 6.30 p.m. to Norfolk 6.30 a.m., daily.' + OBN),
@@ -300,6 +337,7 @@ for _way, _p in ((COAST + HMO, UHA), (HMO[::-1] + [(-84.50, 23.05), (-85.30, 21.
                  ([(-79.915, 9.385), (-79.92, 9.50), (-81.30, 13.90), (-82.00, 16.30), (-84.50, 16.90)] + BARR, UPB)):
     _pts += open_sea([_pts[-1]] + _way + [_xy(_p)])[1:]; _at.append(len(_pts) - 1)
 _pts += open_sea([_pts[-1]] + BARR[::-1] + [(-86.00, 18.00), (-85.40, 21.80), (-84.50, 23.20), (-82.50, 23.75)] + COAST[::-1] + [_ny[-1]])[1:] + _ny[::-1][1:]
+_pts, _to = soft(_pts, [0] + _at + [len(_pts) - 1], 160); _at = [_to[i] for i in _at]
 uf_route = chain(_pts); uf_st = [stn(NY3, uf_route, 0)] + [stn(_p, uf_route, _i) for _p, _i in zip((UHA, UCR, UPB), _at)] + [stn(NY3, uf_route, len(uf_route) - 1)]
 CST = 2 * H
 UFN = (' United Fruit Company, Great White Fleet, 17-day cruises from New York every Friday (folder effective June 4, 1948): New York (Pier 3, North River) Friday noon; Havana Monday p.m. to Wednesday 5 p.m.;'

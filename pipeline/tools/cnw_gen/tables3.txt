@@ -1,0 +1,108 @@
+# Pages 808 and 809: Tables 31 - 35, 37 - 39, 42 - 46, 48, 49. Tables 36, 40 and 41 print no times.
+= T35 Chicago - Lake Geneva - Williams Bay
+0 Chicago;2.9 Clybourn;8.7 Jefferson Park;16.6 Des Plaines;31.6 Barrington;38.3 Cary;42.9 Crystal Lake;50.8 McHenry;54.3 Ringwood;60.6 Richmond;62.4 Genoa City;65.5 Pell Lake;71.0 Lake Geneva;75.0 Lake Como;76.8 Williams Bay
+> t35n
+649 S p: @Chicago 4.18 4.25 4.32 - 5.01 - - 5.25 5.31 5.43 5.47 5.53 6.04 6.09 6.15
+681 U p: @Chicago 3.40 3.46 - - - - - 4.42 4.47 4.57 5.00 5.06 5.15 5.21 5.27
+775 K p: @Chicago 12.30 12.37 - - - - - 1.35 1.39 1.47 1.51 1.57 2.10 2.16 2.20
+763 N a: @Chicago 7.45 7.52 8.02 8.20 8.48 9.00 - 9.19 9.25 9.35 9.39 9.44 9.52 9.58 10.02
+761 Mon,Sun a: @Chicago 7.30 - - - - - - 8.34 8.40 8.50 8.54 8.59 9.07 9.13 9.17
+627 S a: @Chicago 7.13 7.20 7.31 8.03 8.43 8.55 9.05/9.15 9.32 9.44 9.54 9.58 10.03 10.16 10.21 10.25
+> t35s up
+644 S a: @Chicago 7.10 7.02 6.52 - 6.28 - - 6.01 5.54 5.46 5.42 5.35 5.28 5.20 5.15
+622 S a: @Chicago 8.00 7.53 - - 7.23 - - 7.01 6.56 6.49 6.45 6.39 6.32 6.26 6.22
+686 S p: @Chicago 4.20 - 3.59 3.37 3.08 2.57 2.30/2.50 2.12 2.05 1.56 1.51 1.42 1.35 1.29 1.25
+720 K p: @Chicago 4.50 - 4.36 - - - - 3.41 3.35 3.27 3.23 3.18 3.10 3.04 3.00
+772 Mon,Sun p: @Chicago 8.33 8.24 8.12 - 7.42 - - 7.10 7.02 6.53 6.49 6.43 6.35 6.25 6.20
+= T31 Hudson - Spooner
+29.8 Hudson;35.6 Burkhardt;40.5 Boardman;45.4 New Richmond;54.7 Deer Park;63.0 Clear Lake;70.4 Clayton;75.1 Turtle Lake;87.6 Cumberland;95.0 Barronett;103.8 Shell Lake;109.7 Spooner
+> t31n
+361 D a motor The Namekagon: @Hudson 9.15 9.29 9.37 9.47 10.05 10.19 10.32 10.42 11.03 11.16 11.30 11.39
+M67 S a: @Hudson 7.00 7.20 7.30 8.45 9.30 10.51 11.30 12.00 1.20 2.00 2.45 3.00
+> t31s up
+364 D p motor The Namekagon: @Hudson ~7.55 7.41 7.32 7.24 7.08 6.55 6.41 6.32 6.10 5.57 5.42 5.29
+M68 S a: @Hudson 2.00 1.40 1.30 1.15 11.10 10.41 9.50 9.15 8.25 7.45 7.15 6.45
+= T32 Ashland - Bayfield
+0 Ashland;4.1 Ashland Junction;8.1 Barksdale;12.6 Washburn;21.9 Salmo;22.9 Pureair;25.1 Bayfield
+> t32n
+M181 S a: @Ashland 8.30 8.45 10.30 10.45
+M183 B a: @Washburn 11.00 11.22 11.24 11.30
+> t32s up
+M182 S p: @Ashland 3.30 3.00 2.50 2.00
+M184 B a: @Washburn 12.25 12.03 12.00 11.55
+= T33 Belle Plaine - Mason City - Sanborn
+0 Belle Plaine;9.1 Elberon;15.2 Clutier;24.1 Traer;29.0 Buckingham;34.6 Voorhies;38.0 Hicks;40.1 Zaneta;47.4 Dike;53.9 Stout;60.0 Parkersburg;68.9 Kesley;75.6 Dumont;82.2 Aredale;88.8 Dougherty;107.1 Mason City;114.7 Wheelerwood;119.8 Hanlontown;126.8 Joice;132.8 Lake Mills;138.5 Scarville;145.4 Kiester;150.0 Bricelyn;156.8 Frost;166.5 Blue Earth;173.1 Guckeen;179.2 Imogene;185.2 Fairmont;193.0 Welcome;195.3 Fox Lake;201.6 Triumph;209.1 Odin;215.8 Butterfield;222.8 Darfur;228.0 Comfrey;241.8 Sanborn
+> t33n
+11-a R a: @Belle Plaine 3.30 3.45 3.58 4.13 4.23 4.33 - 4.42 4.54 5.06 5.19 5.34 5.46 5.57 6.09 6.45
+11-b S a: @Mason City 8.15 8.31 8.39 8.52 9.05 9.18 9.32 9.46 9.57 10.22 10.35 10.47 11.02 11.15 11.20/12.05 12.18 12.33 12.53 1.07 1.17 1.45
+> t33s up
+16 S p: @Belle Plaine 11.10 10.47 10.37 10.23 10.15 10.05 - 9.56 9.45 9.34 9.24 9.05 8.55 8.45 8.35 7.20/8.00 7.03 6.55 6.43 6.32 6.21 6.09 5.59 5.48 5.31 5.16 5.06 4.56 4.40 4.35 4.20 4.06 3.55 3.33 3.23 3.00
+= T37 Chicago - Geneva - St. Charles
+0 Chicago;35.5 Geneva;38.0 St. Charles
+> t37w
+53 U p: @Chicago 4.28 5.29 5.39
+> t37e up
+42 S a: @Chicago 7.17 6.19 6.08
+= T38 Tama - Jewell
+0 Tama;2.8 Toledo;11.4 Garwin;18.7 Gladbrook;25.0 Beaman;27.7 Conrad;35.1 Whitten;40.4 Gifford;44.6 Lawn Hill;51.2 Hubbard;58.4 Radcliffe;65.6 Ellsworth;68.8 Jewell
+> t38w
+M31 A a: @Tama 8.10 8.30 9.00 9.35 9.55 10.20 10.50 11.05
+M33 Tue,Sat a: @Gifford 8.45 9.15 9.40 10.05 10.30 11.40
+> t38e up
+M32 B a: @Tama 2.40 2.15 2.00 1.20 12.55 12.40 12.05 11.30
+M34 Mon,Fri p: @Gifford 3.00 2.45 2.30 2.00 1.25 12.55
+= T39 Chicago - Rockford - Freeport
+0 Chicago;3.6 Kedzie;6.7 Austin;8.6 Oak Park;10.4 Maywood;12.8 Bellwood;15.8 Elmhurst;17.7 Villa Park;20.0 Lombard;22.5 Glen Ellyn;24.9 Wheaton;30.0 West Chicago;35.3 Wayne;39.2 South Elgin;42.5 Elgin (West Side);50.0 Gilberts;55.0 Huntley;62.7 Union;66.1 Marengo;72.1 Garden Prairie;78.2 Belvidere;84.2 Cherry Valley;92.0 East Rockford;92.9 Rockford;100.1 Winnebago;107.2 Pecatonica;113.5 Ridott;120.9 Freeport
+> t39w
+703 S a: @Chicago 8.10 8.19 8.25 8.31 8.36 8.43 8.51 8.55 8.59 9.04 9.10 9.20/9.25 9.33 9.39 9.49 9.59 10.07 10.19 10.25 10.33 10.50 10.58 11.09 11.15 11.31 11.45 11.58 12.15
+> t39e up
+706 S p: @Chicago 7.20 7.10 7.03 6.58 6.49 6.42 6.36 6.31 6.28 6.23 6.19 6.10 5.59 5.52 5.45 5.25 5.15 5.03 4.57 4.47 4.35 4.19 4.08 4.05 3.42 3.29 3.18 3.05
+= T42 Ames - Eagle Grove - Hawarden
+326.7 Ames;333.7 Gilbert;339.7 Story City;343.0 Randall;348.9 Jewell;356.2 Kamrar;363.5 Webster City;370.7 Woolstock;378.3 Eagle Grove;386.5 Thor;395.8 Dakota City;401.1 Rutland;408.2 Bradgate;413.9 Rolfe;422.9 Havelock;430.6 Laurens;437.3 Marathon;446.4 Sioux Rapids;453.2 Linn Grove;460.7 Peterson;470.1 Sutherland;480.0 Paullina;489.5 Granville;497.0 Alton;500.0 Orange City;506.2 Maurice;513.8 Ireton;523.3 Hawarden
+> t42w
+52 S a motor: @Ames 6.05 6.17 6.35 6.43 7.00/7.25 7.37 7.58 8.11 8.25
+15 S a motor: @Eagle Grove 8.50 9.10 9.27 9.37 9.51 10.02 10.19 10.32 10.45 11.04 11.17 11.35 11.55 12.15 12.33 12.51 1.02 1.15 1.30 1.55
+M33 B a: @Jewell 11.40 12.05 1.05 1.30 2.00
+> t42e up
+14 S p motor: @Eagle Grove 7.15 7.00 6.42 6.32 6.19 6.07 5.49 5.34 5.19 5.00 4.47 4.32 4.14 3.58 3.40 3.25 3.17 3.04 2.50 2.30
+57 S p motor: @Ames 9.35 9.17 9.07 9.01 8.40/8.50 8.28 8.13 7.52 7.40
+M34 A a: @Jewell 12.55 11.45 11.20 10.20 10.00
+= T43 Nelson - Peoria
+0 Nelson;6.9 Van Petten;11.7 Hahnaman;16.7 Normandy;23.9 Manlius;30.2 Langley;34.4 Buda;46.7 Broadmoor;51.3 Camp Grove;57.8 Speer;63.6 Akron;72.1 Radnor;78.1 Limestone;82.2 Peoria (Adams Street)
+> t43s
+M93 B a: @Nelson 8.10 8.30 8.40 9.11 9.35 9.45 9.55 10.58 11.15 11.35 11.55 12.20 12.40 1.00
+> t43n up
+M92 A a: @Nelson 3.30 3.05 2.53 2.25 2.00 1.15 12.59 12.05 11.15 10.50 10.35 10.15 9.40 9.30
+= T44 Eagle Grove - Burt - Fox Lake (Tables 44 and 46)
+# The numbers as read from the headings: No. 52 Ames - Eagle Grove, No. 11 on; No. 16 to Eagle Grove, No. 57 on (23-11, 16-24 in Table 46)
+86.1 Eagle Grove;90.6 Goldfield;98.4 Renwick;106.5 Luverne;112.3 Galbraith;114.9 Irvington;119.8 Algona;123.0 Plum Creek;129.4 Burt;135.4 Lone Rock;140.6 Fenton;147.5 Ringsted;151.6 Halfa;155.2 Gridley;160.3 Dolliver;165.2 Ceylon;170.2 Manyaska;175.6 Fox Lake
+> t44n
+11-m S a motor: @Eagle Grove 8.45 8.54 9.09 9.23 9.33 9.38 9.52 - 10.13 10.24 10.34 10.47 10.55 11.03 11.15 11.25 11.35 11.45
+> t44s up
+16-m S p motor: @Eagle Grove 7.25 7.17 7.03 6.49 6.39 6.35 6.25 - 6.04 5.51 5.42 5.30 5.23 5.16 5.07 4.58 4.49 4.40
+= T44b Burt - Elmore
+129.4 Burt;136.1 Bancroft;145.6 Ledyard;151.4 Elmore
+> t44bn
+M51 S a: @Burt 11.20 11.40 12.01 12.20
+> t44bs up
+M52 S p: @Burt 2.25 2.05 1.40 1.20
+= T45 Lake Crystal - Elmore
+0 Lake Crystal;5.0 Garden City;11.1 Vernon Center;16.3 Amboy;24.6 Winnebago;34.2 Blue Earth;43.5 Elmore
+> t45s
+M45 S a: @Lake Crystal 7.45 8.05 8.30 9.01 9.35 10.20 10.45
+> t45n up
+M46 S a: @Lake Crystal 2.45 2.25 2.00 1.30 12.50 12.15 11.30
+= T48 Gifford - Iowa Falls - Alden
+0 Gifford;1.2 Eldora Junction;3.2 Secor;7.2 Eldora;11.2 Hughes;15.2 Owasa;23.2 Iowa Falls;28.2 Alden
+> t48n
+M105 A p: @Gifford 12.01 - - 1.00 1.15 1.40 2.35 3.00
+> t48s up
+M106 B a: @Gifford 11.15 11.10 - 10.50 10.15 10.00 9.30 9.00
+= T49 Wyeville - Sparta
+0 Wyeville;6.5 North Tomah;9.4 Tunnel City;17.7 Camp McCoy;23.9 Sparta
+> t49w
+419 D p: @Wyeville 6.28 - - 6.50 7.06
+M475 A a: @Wyeville 8.00 8.15 8.21 8.35 9.55
+> t49e up
+418 D p: @Wyeville 5.10 - - 4.45 4.31
+M470 B a: @Wyeville 12.30 12.01 11.45 11.29 11.10

@@ -5842,3 +5842,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - McGregor Bay, Ont.: moved a mile up the line, by the printed 3.5 miles from Birch Island (station_moves.json, a "hand" entry: keep it when tools/town_moves.py is run again).
 - C. N. Table 180: the motor train headed 77-71-75 cut into No. 77 (Hudson Bay Junction - Crooked River), No. 71 (- Prince Albert) and No. 75 (- North Battleford), joined; that 75 is the last leg's number is read from the heading (Claude). The Tuesday and Thursday train North Battleford - Prince Albert, printed in No. 16's column, has no number of its own and is shown without one.
 - S.S. Evangeline: out of Hamilton by the channel and round the east and south of Bermuda (the course Claude's), no longer across the islands.
+
+## Version 571
+
+30 December 2026.
+- Old Bay Line (Brendan's question): its course ran into Curtis Creek and other creeks near Baltimore for no timetable reason (the Guide has only Baltimore, Old Point Comfort and Norfolk). The shoreline used for the U.S. steamers stopped at 38.95 N., short of Baltimore, so the course was found on wrong water. The box now reaches 39.40 N.; the leg runs down the Patapsco and out into the Bay. The Bay steamers keep further offshore.
+- The U.S. steamer courses (us_boats_build.py) are rounded at the corners ("less angular", Brendan): soft(), which keeps the ports and never adds land.
+- Pacific Cruise Lines, S.S. Corsair (brochure, season 1948, Brendan): the cruise that left Vancouver (Canadian National Dock) Friday July 2 at 9.00 p.m., back July 14 at 3.00 p.m., by Ketchikan, Juneau, Sitka and Whittier, the ports on the brochure's map. Only the Vancouver hours are printed; the calls, two and a half days at Whittier, and the way home by Sitka and Ketchikan are estimated (Claude). Skinner & Eddy owned both this line and the Alaska Steamship Co.: the same livery, its own name. The special train Whittier - McKinley Park is not drawn (no times).

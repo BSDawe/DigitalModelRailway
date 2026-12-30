@@ -1,0 +1,580 @@
+# written by tools/cnw_gen/gen.py
+
+@table t35n T35 Chicago - Lake Geneva - Williams Bay
+@cols 649 681 775 763 761 627
+@days exSun Mon,Tue,Wed,Thu,Fri Sat Sun Mon,Sun exSun
+@start 4.18p 3.40p 12.30p 7.45a 7.30a 7.13a
+@section A C
+0.0 | Chicago | 4.18 3.40 12.30 7.45 7.30 7.13
+2.9 | Clybourn | 4.25 3.46 12.37 7.52 - 7.20
+8.7 | Jefferson Park | 4.32 - - 8.02 - 7.31
+16.6 | Des Plaines | - - - 8.20 - 8.03
+31.6 | Barrington | 5.01 - - 8.48 - 8.43
+38.3 | Cary | - - - 9.00 - 8.55
+42.9 | Crystal Lake ar | - - - - - 9.05
+42.9 | Crystal Lake lv | - - - - - 9.15
+50.8 | McHenry | 5.25 4.42 1.35 9.19 8.34 9.32
+54.3 | Ringwood | 5.31 4.47 1.39 9.25 8.40 9.44
+60.6 | Richmond | 5.43 4.57 1.47 9.35 8.50 9.54
+62.4 | Genoa City | 5.47 5.00 1.51 9.39 8.54 9.58
+65.5 | Pell Lake | 5.53 5.06 1.57 9.44 8.59 10.03
+71.0 | Lake Geneva | 6.04 5.15 2.10 9.52 9.07 10.16
+75.0 | Lake Como | 6.09 5.21 2.16 9.58 9.13 10.21
+76.8 | Williams Bay | 6.15 5.27 2.20 10.02 9.17 10.25
+
+@table t35s T35 Chicago - Lake Geneva - Williams Bay
+@cols 644 622 686 720 772
+@days exSun exSun exSun Sat Mon,Sun
+@start 5.15a 6.22a 1.25p 3.00p 6.20p
+@section A C
+0.0 | Williams Bay | 5.15 6.22 1.25 3.00 6.20
+1.8 | Lake Como | 5.20 6.26 1.29 3.04 6.25
+5.8 | Lake Geneva | 5.28 6.32 1.35 3.10 6.35
+11.3 | Pell Lake | 5.35 6.39 1.42 3.18 6.43
+14.4 | Genoa City | 5.42 6.45 1.51 3.23 6.49
+16.2 | Richmond | 5.46 6.49 1.56 3.27 6.53
+22.5 | Ringwood | 5.54 6.56 2.05 3.35 7.02
+26.0 | McHenry | 6.01 7.01 2.12 3.41 7.10
+33.9 | Crystal Lake ar | - - 2.30 - -
+33.9 | Crystal Lake lv | - - 2.50 - -
+38.5 | Cary | - - 2.57 - -
+45.2 | Barrington | 6.28 7.23 3.08 - 7.42
+60.2 | Des Plaines | - - 3.37 - -
+68.1 | Jefferson Park | 6.52 - 3.59 4.36 8.12
+73.9 | Clybourn | 7.02 7.53 - - 8.24
+76.8 | Chicago | 7.10 8.00 4.20 4.50 8.33
+
+@table t31n T31 Hudson - Spooner
+@cols 361 M67
+@days daily exSun
+@start 9.15a 7.00a
+@name 361 The Namekagon
+@note motor 361
+@section A C
+0.0 | Hudson | 9.15 7.00
+5.8 | Burkhardt | 9.29 7.20
+10.7 | Boardman | 9.37 7.30
+15.6 | New Richmond | 9.47 8.45
+24.9 | Deer Park | 10.05 9.30
+33.2 | Clear Lake | 10.19 10.51
+40.6 | Clayton | 10.32 11.30
+45.3 | Turtle Lake | 10.42 12.00
+57.8 | Cumberland | 11.03 1.20
+65.2 | Barronett | 11.16 2.00
+74.0 | Shell Lake | 11.30 2.45
+79.9 | Spooner | 11.39 3.00
+
+@table t31s T31 Hudson - Spooner
+@cols 364 M68
+@days daily exSun
+@start 5.29p 6.45a
+@name 364 The Namekagon
+@note motor 364
+@section A C
+0.0 | Spooner | 5.29 6.45
+5.9 | Shell Lake | 5.42 7.15
+14.7 | Barronett | 5.57 7.45
+22.1 | Cumberland | 6.10 8.25
+34.6 | Turtle Lake | 6.32 9.15
+39.3 | Clayton | 6.41 9.50
+46.7 | Clear Lake | 6.55 10.41
+55.0 | Deer Park | 7.08 11.10
+64.3 | New Richmond | 7.24 1.15
+69.2 | Boardman | 7.32 1.30
+74.1 | Burkhardt | 7.41 1.40
+79.9 | Hudson | ~7.55 2.00
+
+@table t32n T32 Ashland - Bayfield
+@cols M181 M183
+@days exSun Tue,Thu,Sat
+@start 8.30a 11.00a
+@section A C
+0.0 | Ashland | 8.30 .
+4.1 | Ashland Junction | 8.45 .
+8.1 | Barksdale | 10.30 .
+12.6 | Washburn | 10.45 11.00
+21.9 | Salmo | . 11.22
+22.9 | Pureair | . 11.24
+25.1 | Bayfield | . 11.30
+
+@table t32s T32 Ashland - Bayfield
+@cols M182 M184
+@days exSun Tue,Thu,Sat
+@start 2.00p 11.55a
+@section A C
+0.0 | Bayfield | . 11.55
+2.2 | Pureair | . 12.00
+3.2 | Salmo | . 12.03
+12.5 | Washburn | 2.00 12.25
+17.0 | Barksdale | 2.50 .
+21.0 | Ashland Junction | 3.00 .
+25.1 | Ashland | 3.30 .
+
+@table t33n T33 Belle Plaine - Mason City - Sanborn
+@cols 11-a 11-b
+@days exMon exSun
+@start 3.30a 8.15a
+@section A C
+0.0 | Belle Plaine | 3.30 .
+9.1 | Elberon | 3.45 .
+15.2 | Clutier | 3.58 .
+24.1 | Traer | 4.13 .
+29.0 | Buckingham | 4.23 .
+34.6 | Voorhies | 4.33 .
+38.0 | Hicks | - .
+40.1 | Zaneta | 4.42 .
+47.4 | Dike | 4.54 .
+53.9 | Stout | 5.06 .
+60.0 | Parkersburg | 5.19 .
+68.9 | Kesley | 5.34 .
+75.6 | Dumont | 5.46 .
+82.2 | Aredale | 5.57 .
+88.8 | Dougherty | 6.09 .
+107.1 | Mason City | 6.45 8.15
+114.7 | Wheelerwood | . 8.31
+119.8 | Hanlontown | . 8.39
+126.8 | Joice | . 8.52
+132.8 | Lake Mills | . 9.05
+138.5 | Scarville | . 9.18
+145.4 | Kiester | . 9.32
+150.0 | Bricelyn | . 9.46
+156.8 | Frost | . 9.57
+166.5 | Blue Earth | . 10.22
+173.1 | Guckeen | . 10.35
+179.2 | Imogene | . 10.47
+185.2 | Fairmont | . 11.02
+193.0 | Welcome | . 11.15
+195.3 | Fox Lake ar | . 11.20
+195.3 | Fox Lake lv | . 12.05
+201.6 | Triumph | . 12.18
+209.1 | Odin | . 12.33
+215.8 | Butterfield | . 12.53
+222.8 | Darfur | . 1.07
+228.0 | Comfrey | . 1.17
+241.8 | Sanborn | . 1.45
+
+@table t33s T33 Belle Plaine - Mason City - Sanborn
+@cols 16
+@days exSun
+@start 3.00p
+@section A C
+0.0 | Sanborn | 3.00
+13.8 | Comfrey | 3.23
+19.0 | Darfur | 3.33
+26.0 | Butterfield | 3.55
+32.7 | Odin | 4.06
+40.2 | Triumph | 4.20
+46.5 | Fox Lake | 4.35
+48.8 | Welcome | 4.40
+56.6 | Fairmont | 4.56
+62.6 | Imogene | 5.06
+68.7 | Guckeen | 5.16
+75.3 | Blue Earth | 5.31
+85.0 | Frost | 5.48
+91.8 | Bricelyn | 5.59
+96.4 | Kiester | 6.09
+103.3 | Scarville | 6.21
+109.0 | Lake Mills | 6.32
+115.0 | Joice | 6.43
+122.0 | Hanlontown | 6.55
+127.1 | Wheelerwood | 7.03
+134.7 | Mason City ar | 7.20
+134.7 | Mason City lv | 8.00
+153.0 | Dougherty | 8.35
+159.6 | Aredale | 8.45
+166.2 | Dumont | 8.55
+172.9 | Kesley | 9.05
+181.8 | Parkersburg | 9.24
+187.9 | Stout | 9.34
+194.4 | Dike | 9.45
+201.7 | Zaneta | 9.56
+203.8 | Hicks | -
+207.2 | Voorhies | 10.05
+212.8 | Buckingham | 10.15
+217.7 | Traer | 10.23
+226.6 | Clutier | 10.37
+232.7 | Elberon | 10.47
+241.8 | Belle Plaine | 11.10
+
+@table t37w T37 Chicago - Geneva - St. Charles
+@cols 53
+@days Mon,Tue,Wed,Thu,Fri
+@start 4.28p
+@section A C
+0.0 | Chicago | 4.28
+35.5 | Geneva | 5.29
+38.0 | St. Charles | 5.39
+
+@table t37e T37 Chicago - Geneva - St. Charles
+@cols 42
+@days exSun
+@start 6.08a
+@section A C
+0.0 | St. Charles | 6.08
+2.5 | Geneva | 6.19
+38.0 | Chicago | 7.17
+
+@table t38w T38 Tama - Jewell
+@cols M31 M33
+@days Mon,Wed,Fri Tue,Sat
+@start 8.10a 8.45a
+@section A C
+0.0 | Tama | 8.10 .
+2.8 | Toledo | 8.30 .
+11.4 | Garwin | 9.00 .
+18.7 | Gladbrook | 9.35 .
+25.0 | Beaman | 9.55 .
+27.7 | Conrad | 10.20 .
+35.1 | Whitten | 10.50 .
+40.4 | Gifford | 11.05 8.45
+44.6 | Lawn Hill | . 9.15
+51.2 | Hubbard | . 9.40
+58.4 | Radcliffe | . 10.05
+65.6 | Ellsworth | . 10.30
+68.8 | Jewell | . 11.40
+
+@table t38e T38 Tama - Jewell
+@cols M32 M34
+@days Tue,Thu,Sat Mon,Fri
+@start 11.30a 12.55p
+@section A C
+0.0 | Jewell | . 12.55
+3.2 | Ellsworth | . 1.25
+10.4 | Radcliffe | . 2.00
+17.6 | Hubbard | . 2.30
+24.2 | Lawn Hill | . 2.45
+28.4 | Gifford | 11.30 3.00
+33.7 | Whitten | 12.05 .
+41.1 | Conrad | 12.40 .
+43.8 | Beaman | 12.55 .
+50.1 | Gladbrook | 1.20 .
+57.4 | Garwin | 2.00 .
+66.0 | Toledo | 2.15 .
+68.8 | Tama | 2.40 .
+
+@table t39w T39 Chicago - Rockford - Freeport
+@cols 703
+@days exSun
+@start 8.10a
+@section A C
+0.0 | Chicago | 8.10
+3.6 | Kedzie | 8.19
+6.7 | Austin | 8.25
+8.6 | Oak Park | 8.31
+10.4 | Maywood | 8.36
+12.8 | Bellwood | 8.43
+15.8 | Elmhurst | 8.51
+17.7 | Villa Park | 8.55
+20.0 | Lombard | 8.59
+22.5 | Glen Ellyn | 9.04
+24.9 | Wheaton | 9.10
+30.0 | West Chicago ar | 9.20
+30.0 | West Chicago lv | 9.25
+35.3 | Wayne | 9.33
+39.2 | South Elgin | 9.39
+42.5 | Elgin (West Side) | 9.49
+50.0 | Gilberts | 9.59
+55.0 | Huntley | 10.07
+62.7 | Union | 10.19
+66.1 | Marengo | 10.25
+72.1 | Garden Prairie | 10.33
+78.2 | Belvidere | 10.50
+84.2 | Cherry Valley | 10.58
+92.0 | East Rockford | 11.09
+92.9 | Rockford | 11.15
+100.1 | Winnebago | 11.31
+107.2 | Pecatonica | 11.45
+113.5 | Ridott | 11.58
+120.9 | Freeport | 12.15
+
+@table t39e T39 Chicago - Rockford - Freeport
+@cols 706
+@days exSun
+@start 3.05p
+@section A C
+0.0 | Freeport | 3.05
+7.4 | Ridott | 3.18
+13.7 | Pecatonica | 3.29
+20.8 | Winnebago | 3.42
+28.0 | Rockford | 4.05
+28.9 | East Rockford | 4.08
+36.7 | Cherry Valley | 4.19
+42.7 | Belvidere | 4.35
+48.8 | Garden Prairie | 4.47
+54.8 | Marengo | 4.57
+58.2 | Union | 5.03
+65.9 | Huntley | 5.15
+70.9 | Gilberts | 5.25
+78.4 | Elgin (West Side) | 5.45
+81.7 | South Elgin | 5.52
+85.6 | Wayne | 5.59
+90.9 | West Chicago | 6.10
+96.0 | Wheaton | 6.19
+98.4 | Glen Ellyn | 6.23
+100.9 | Lombard | 6.28
+103.2 | Villa Park | 6.31
+105.1 | Elmhurst | 6.36
+108.1 | Bellwood | 6.42
+110.5 | Maywood | 6.49
+112.3 | Oak Park | 6.58
+114.2 | Austin | 7.03
+117.3 | Kedzie | 7.10
+120.9 | Chicago | 7.20
+
+@table t42w T42 Ames - Eagle Grove - Hawarden
+@cols 52 15 M33
+@days exSun exSun Tue,Thu,Sat
+@start 6.05a 8.50a 11.40a
+@note motor 52 15
+@section A C
+0.0 | Ames | 6.05 . .
+7.0 | Gilbert | 6.17 . .
+13.0 | Story City | 6.35 . .
+16.3 | Randall | 6.43 . .
+22.2 | Jewell ar | 7.00 . .
+22.2 | Jewell lv | 7.25 . 11.40
+29.5 | Kamrar | 7.37 . 12.05
+36.8 | Webster City | 7.58 . 1.05
+44.0 | Woolstock | 8.11 . 1.30
+51.6 | Eagle Grove | 8.25 8.50 2.00
+59.8 | Thor | . 9.10 .
+69.1 | Dakota City | . 9.27 .
+74.4 | Rutland | . 9.37 .
+81.5 | Bradgate | . 9.51 .
+87.2 | Rolfe | . 10.02 .
+96.2 | Havelock | . 10.19 .
+103.9 | Laurens | . 10.32 .
+110.6 | Marathon | . 10.45 .
+119.7 | Sioux Rapids | . 11.04 .
+126.5 | Linn Grove | . 11.17 .
+134.0 | Peterson | . 11.35 .
+143.4 | Sutherland | . 11.55 .
+153.3 | Paullina | . 12.15 .
+162.8 | Granville | . 12.33 .
+170.3 | Alton | . 12.51 .
+173.3 | Orange City | . 1.02 .
+179.5 | Maurice | . 1.15 .
+187.1 | Ireton | . 1.30 .
+196.6 | Hawarden | . 1.55 .
+
+@table t42e T42 Ames - Eagle Grove - Hawarden
+@cols 14 57 M34
+@days exSun exSun Mon,Wed,Fri
+@start 2.30p 7.40p 10.00a
+@note motor 14 57
+@section A C
+0.0 | Hawarden | 2.30 . .
+9.5 | Ireton | 2.50 . .
+17.1 | Maurice | 3.04 . .
+23.3 | Orange City | 3.17 . .
+26.3 | Alton | 3.25 . .
+33.8 | Granville | 3.40 . .
+43.3 | Paullina | 3.58 . .
+53.2 | Sutherland | 4.14 . .
+62.6 | Peterson | 4.32 . .
+70.1 | Linn Grove | 4.47 . .
+76.9 | Sioux Rapids | 5.00 . .
+86.0 | Marathon | 5.19 . .
+92.7 | Laurens | 5.34 . .
+100.4 | Havelock | 5.49 . .
+109.4 | Rolfe | 6.07 . .
+115.1 | Bradgate | 6.19 . .
+122.2 | Rutland | 6.32 . .
+127.5 | Dakota City | 6.42 . .
+136.8 | Thor | 7.00 . .
+145.0 | Eagle Grove | 7.15 7.40 10.00
+152.6 | Woolstock | . 7.52 10.20
+159.8 | Webster City | . 8.13 11.20
+167.1 | Kamrar | . 8.28 11.45
+174.4 | Jewell ar | . 8.40 12.55
+174.4 | Jewell lv | . 8.50 .
+180.3 | Randall | . 9.01 .
+183.6 | Story City | . 9.07 .
+189.6 | Gilbert | . 9.17 .
+196.6 | Ames | . 9.35 .
+
+@table t43s T43 Nelson - Peoria
+@cols M93
+@days Tue,Thu,Sat
+@start 8.10a
+@section A C
+0.0 | Nelson | 8.10
+6.9 | Van Petten | 8.30
+11.7 | Hahnaman | 8.40
+16.7 | Normandy | 9.11
+23.9 | Manlius | 9.35
+30.2 | Langley | 9.45
+34.4 | Buda | 9.55
+46.7 | Broadmoor | 10.58
+51.3 | Camp Grove | 11.15
+57.8 | Speer | 11.35
+63.6 | Akron | 11.55
+72.1 | Radnor | 12.20
+78.1 | Limestone | 12.40
+82.2 | Peoria (Adams Street) | 1.00
+
+@table t43n T43 Nelson - Peoria
+@cols M92
+@days Mon,Wed,Fri
+@start 9.30a
+@section A C
+0.0 | Peoria (Adams Street) | 9.30
+4.1 | Limestone | 9.40
+10.1 | Radnor | 10.15
+18.6 | Akron | 10.35
+24.4 | Speer | 10.50
+30.9 | Camp Grove | 11.15
+35.5 | Broadmoor | 12.05
+47.8 | Buda | 12.59
+52.0 | Langley | 1.15
+58.3 | Manlius | 2.00
+65.5 | Normandy | 2.25
+70.5 | Hahnaman | 2.53
+75.3 | Van Petten | 3.05
+82.2 | Nelson | 3.30
+
+@table t44n T44 Eagle Grove - Burt - Fox Lake (Tables 44 and 46)
+@cols 11-m
+@days exSun
+@start 8.45a
+@note motor 11-m
+@section A C
+0.0 | Eagle Grove | 8.45
+4.5 | Goldfield | 8.54
+12.3 | Renwick | 9.09
+20.4 | Luverne | 9.23
+26.2 | Galbraith | 9.33
+28.8 | Irvington | 9.38
+33.7 | Algona | 9.52
+36.9 | Plum Creek | -
+43.3 | Burt | 10.13
+49.3 | Lone Rock | 10.24
+54.5 | Fenton | 10.34
+61.4 | Ringsted | 10.47
+65.5 | Halfa | 10.55
+69.1 | Gridley | 11.03
+74.2 | Dolliver | 11.15
+79.1 | Ceylon | 11.25
+84.1 | Manyaska | 11.35
+89.5 | Fox Lake | 11.45
+
+@table t44s T44 Eagle Grove - Burt - Fox Lake (Tables 44 and 46)
+@cols 16-m
+@days exSun
+@start 4.40p
+@note motor 16-m
+@section A C
+0.0 | Fox Lake | 4.40
+5.4 | Manyaska | 4.49
+10.4 | Ceylon | 4.58
+15.3 | Dolliver | 5.07
+20.4 | Gridley | 5.16
+24.0 | Halfa | 5.23
+28.1 | Ringsted | 5.30
+35.0 | Fenton | 5.42
+40.2 | Lone Rock | 5.51
+46.2 | Burt | 6.04
+52.6 | Plum Creek | -
+55.8 | Algona | 6.25
+60.7 | Irvington | 6.35
+63.3 | Galbraith | 6.39
+69.1 | Luverne | 6.49
+77.2 | Renwick | 7.03
+85.0 | Goldfield | 7.17
+89.5 | Eagle Grove | 7.25
+
+@table t44bn T44b Burt - Elmore
+@cols M51
+@days exSun
+@start 11.20a
+@section A C
+0.0 | Burt | 11.20
+6.7 | Bancroft | 11.40
+16.2 | Ledyard | 12.01
+22.0 | Elmore | 12.20
+
+@table t44bs T44b Burt - Elmore
+@cols M52
+@days exSun
+@start 1.20p
+@section A C
+0.0 | Elmore | 1.20
+5.8 | Ledyard | 1.40
+15.3 | Bancroft | 2.05
+22.0 | Burt | 2.25
+
+@table t45s T45 Lake Crystal - Elmore
+@cols M45
+@days exSun
+@start 7.45a
+@section A C
+0.0 | Lake Crystal | 7.45
+5.0 | Garden City | 8.05
+11.1 | Vernon Center | 8.30
+16.3 | Amboy | 9.01
+24.6 | Winnebago | 9.35
+34.2 | Blue Earth | 10.20
+43.5 | Elmore | 10.45
+
+@table t45n T45 Lake Crystal - Elmore
+@cols M46
+@days exSun
+@start 11.30a
+@section A C
+0.0 | Elmore | 11.30
+9.3 | Blue Earth | 12.15
+18.9 | Winnebago | 12.50
+27.2 | Amboy | 1.30
+32.4 | Vernon Center | 2.00
+38.5 | Garden City | 2.25
+43.5 | Lake Crystal | 2.45
+
+@table t48n T48 Gifford - Iowa Falls - Alden
+@cols M105
+@days Mon,Wed,Fri
+@start 12.01p
+@section A C
+0.0 | Gifford | 12.01
+1.2 | Eldora Junction | -
+3.2 | Secor | -
+7.2 | Eldora | 1.00
+11.2 | Hughes | 1.15
+15.2 | Owasa | 1.40
+23.2 | Iowa Falls | 2.35
+28.2 | Alden | 3.00
+
+@table t48s T48 Gifford - Iowa Falls - Alden
+@cols M106
+@days Tue,Thu,Sat
+@start 9.00a
+@section A C
+0.0 | Alden | 9.00
+5.0 | Iowa Falls | 9.30
+13.0 | Owasa | 10.00
+17.0 | Hughes | 10.15
+21.0 | Eldora | 10.50
+25.0 | Secor | -
+27.0 | Eldora Junction | 11.10
+28.2 | Gifford | 11.15
+
+@table t49w T49 Wyeville - Sparta
+@cols 419 M475
+@days daily Mon,Wed,Fri
+@start 6.28p 8.00a
+@section A C
+0.0 | Wyeville | 6.28 8.00
+6.5 | North Tomah | - 8.15
+9.4 | Tunnel City | - 8.21
+17.7 | Camp McCoy | 6.50 8.35
+23.9 | Sparta | 7.06 9.55
+
+@table t49e T49 Wyeville - Sparta
+@cols 418 M470
+@days daily Tue,Thu,Sat
+@start 4.31p 11.10a
+@section A C
+0.0 | Sparta | 4.31 11.10
+6.2 | Camp McCoy | 4.45 11.29
+14.5 | Tunnel City | - 11.45
+17.4 | North Tomah | - 12.01
+23.9 | Wyeville | 5.10 12.30

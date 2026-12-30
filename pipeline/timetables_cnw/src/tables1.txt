@@ -1,0 +1,670 @@
+# written by tools/cnw_gen/gen.py
+
+@table t05n T05 Chicago - Sioux City (Carroll - Sioux City by Wall Lake and Onawa)
+@cols 215
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Carroll | 7.00
+3.8 | Maple River | 7.15
+11.4 | Breda | 7.29
+17.2 | Carnarvon | 7.38
+20.9 | Wall Lake | 7.55
+29.9 | Odebolt | 8.10
+35.5 | Arthur | 8.20
+42.3 | Ida Grove | 8.35
+49.3 | Battle Creek | 8.47
+58.0 | Danbury | 9.01
+64.3 | Mapleton | 9.14
+73.2 | Castana | 9.28
+78.2 | Turin | 9.40
+85.0 | Onawa ar | 9.55
+85.0 | Onawa lv | 10.04
+93.0 | Whiting | 10.16
+101.3 | Sloan | 10.28
+107.3 | Salix | 10.38
+114.8 | Sergeant Bluff | 10.49
+122.2 | Sioux City | 11.05
+
+@table t05s T05 Chicago - Sioux City (Carroll - Sioux City by Wall Lake and Onawa)
+@cols 216
+@days exSun
+@start 3.05p
+@section A C
+0.0 | Sioux City | 3.05
+7.4 | Sergeant Bluff | 3.18
+14.9 | Salix | 3.29
+20.9 | Sloan | 3.43
+29.2 | Whiting | 3.56
+37.2 | Onawa ar | 4.08
+37.2 | Onawa lv | 4.13
+44.0 | Turin | 4.25
+49.0 | Castana | 4.35
+57.9 | Mapleton | 4.48
+64.2 | Danbury | 5.00
+72.9 | Battle Creek | 5.14
+79.9 | Ida Grove | 5.27
+86.7 | Arthur | 5.38
+92.3 | Odebolt | 5.50
+101.3 | Wall Lake | 6.20
+105.0 | Carnarvon | 6.35
+110.8 | Breda | 6.50
+118.4 | Maple River | 7.12
+122.2 | Carroll | 7.25
+
+@table t07w T07 Jewell - Wall Lake - Sioux City (Tables 7 and 5: Nos. 217, 218)
+@cols 217
+@days exSun
+@start 7.20a
+@section A C
+0.0 | Jewell | 7.20
+8.2 | Stanhope | 7.33
+15.0 | Stratford | 7.44
+24.1 | Dayton | 8.01
+29.8 | Harcourt | 8.11
+35.8 | Gowrie | 8.21
+41.5 | Farnhamville | 8.31
+48.9 | Lohrville | 8.43
+58.1 | Lake City | 8.59
+65.9 | Auburn | 9.12
+73.5 | Carnarvon | 9.25
+77.2 | Wall Lake ar | 9.32
+77.2 | Wall Lake lv | 9.37
+81.6 | Lake View | 9.46
+90.7 | Sac City | 10.00
+99.0 | Early | 10.13
+107.0 | Schaller | 10.26
+113.5 | Galva | 10.37
+122.4 | Holstein | 10.53
+129.5 | Cushing | 11.04
+135.4 | Correctionville | 11.14
+141.5 | Pierson | 11.25
+148.3 | Kingsley | 11.36
+157.1 | Moville | 11.50
+163.8 | Lawton | 12.04
+169.2 | Bronson | 12.16
+177.1 | Sergeant Bluff ar | 12.31
+177.1 | Sergeant Bluff lv | 12.32
+184.5 | Sioux City | 12.45
+
+@table t07e T07 Jewell - Wall Lake - Sioux City (Tables 7 and 5: Nos. 217, 218)
+@cols 218
+@days exSun
+@start 2.45p
+@section A C
+0.0 | Sioux City | 2.45
+7.4 | Sergeant Bluff | 2.58
+15.3 | Bronson | 3.12
+20.7 | Lawton | 3.23
+27.4 | Moville | 3.36
+36.2 | Kingsley | 3.50
+43.0 | Pierson | 4.02
+49.1 | Correctionville | 4.13
+55.0 | Cushing | 4.23
+62.1 | Holstein | 4.37
+71.0 | Galva | 4.51
+77.5 | Schaller | 5.02
+85.5 | Early | 5.15
+93.8 | Sac City | 5.28
+102.9 | Lake View | 5.43
+107.3 | Wall Lake ar | 5.55
+107.3 | Wall Lake lv | 6.00
+111.0 | Carnarvon | 6.08
+118.6 | Auburn | 6.22
+126.4 | Lake City | 6.36
+135.6 | Lohrville | 6.54
+143.0 | Farnhamville | 7.07
+148.7 | Gowrie | 7.20
+154.7 | Harcourt | 7.31
+160.4 | Dayton | 7.42
+169.5 | Stratford | 8.00
+176.3 | Stanhope | 8.13
+184.5 | Jewell | 8.30
+
+@table t05bn T05b Missouri Valley - Sioux City (Nos. 11 and 22; the others of Table 5 are the trains of Table 11)
+@cols 11
+@days daily
+@start 6.45a
+@section A C
+0.0 | Missouri Valley | 6.45
+5.9 | California Junction | -
+10.3 | Modale | -
+16.6 | Mondamin | -
+23.1 | River Sioux | -
+32.1 | Blencoe | -
+38.7 | Onawa | 7.32
+46.7 | Whiting | 7.44
+55.0 | Sloan | 7.55
+61.0 | Salix | 8.04
+68.5 | Sergeant Bluff | 8.13
+75.9 | Sioux City | 8.30
+
+@table t05bs T05b Missouri Valley - Sioux City (Nos. 11 and 22; the others of Table 5 are the trains of Table 11)
+@cols 22
+@days daily
+@start 8.00p
+@section A C
+0.0 | Sioux City | 8.00
+7.4 | Sergeant Bluff | -
+14.9 | Salix | -
+20.9 | Sloan | -
+29.2 | Whiting | -
+37.2 | Onawa | 8.40
+43.8 | Blencoe | -
+52.8 | River Sioux | -
+59.3 | Mondamin | -
+65.6 | Modale | -
+70.0 | California Junction | -
+75.9 | Missouri Valley | 9.25
+
+@table t06s T06 Wall Lake - Missouri Valley
+@cols 57 M53 M56
+@days Mon,Sat Tue,Sat Tue,Sat
+@start 8.15a 11.45a 2.20p
+@section A C
+0.0 | Wall Lake | 8.15 . .
+10.1 | Boyer | 8.50 . .
+16.5 | Kiron | 9.10 . .
+22.9 | Schleswig | 9.35 . .
+31.5 | Ricketts | 10.00 . .
+40.9 | Ute | 10.30 . .
+46.9 | Soldier | 10.45 . .
+53.2 | Moorhead | . 11.45 .
+60.7 | Pisgah | . 12.15 .
+71.4 | Mondamin | . 1.00 2.20
+77.7 | Modale | . . 2.40
+82.1 | California Junction | . . 2.55
+88.0 | Missouri Valley | . . 3.20
+
+@table t06n T06 Wall Lake - Missouri Valley
+@cols 58 M52 M59
+@days Mon,Sat Tue,Sat Tue,Sat
+@start 11.35a 10.10a 8.25a
+@section A C
+0.0 | Missouri Valley | . . 8.25
+5.9 | California Junction | . . 8.50
+10.3 | Modale | . . 9.05
+16.6 | Mondamin | . 10.10 9.20
+27.3 | Pisgah | . 10.40 .
+34.8 | Moorhead | . 11.10 .
+41.1 | Soldier | 11.35 . .
+47.1 | Ute | 12.00 . .
+56.5 | Ricketts | 12.45 . .
+65.1 | Schleswig | 1.30 . .
+71.5 | Kiron | 2.00 . .
+77.9 | Boyer | 2.30 . .
+88.0 | Wall Lake | 3.00 . .
+
+@table t10w T10 Chicago - Omaha
+@cols 13 1 25 111 105 103 101 27 21 23 15
+@days daily daily exSun daily daily daily daily daily daily daily exSat
+@start 9.15a 12.01p 4.05p 5.00p 6.00p 7.15p 7.30p 8.00p 8.10p 8.30p 11.01p
+@name 13 Utahn
+@name 1 Los Angeles Limited
+@name 111 City of Denver
+@name 105 City of Portland
+@name 103 City of Los Angeles
+@name 101 City of San Francisco
+@name 27 San Francisco Overland
+@name 21 Pacific
+@name 23 Gold Coast
+@section A C
+0.0 | Chicago | 9.15 12.01 4.05 5.00 6.00 7.15 7.30 8.00 8.10 8.30 11.01
+3.6 | Kedzie | - - - - - - - - - - -
+8.6 | Oak Park | 9.31 - - - - - - - 8.23 - -
+10.4 | Maywood | - - - - - - - - - - -
+24.9 | Wheaton | - - - - - - - - - - -
+30.0 | West Chicago | - - - - - - - - - - 11.41
+35.5 | Geneva | 10.03 - 4.47 - - - - - - 9.11 11.51
+40.6 | La Fox | - - 4.54 - - - - - - - -
+44.0 | Elburn | - - 4.59 - - - - - - - 12.04
+50.6 | Maple Park | - - 5.08 - - - - - - - 12.12
+55.4 | Cortland | - - 5.14 - - - - - - - -
+58.3 | De Kalb | 10.35 - 5.28 - - - - - - 9.45 12.38
+64.3 | Malta | - - 5.37 - - - - - - - -
+69.7 | Creston | - - 5.44 - - - - - - - -
+74.8 | Rochelle | 10.55 - 5.52 - - - - - - 10.00 1.03
+83.7 | Ashton | - - 6.03 - - - - - - - -
+88.0 | Franklin Grove | - - 6.09 - - - - - - - -
+92.9 | Nachusa | - - 6.24 - - - - - - - -
+97.9 | Dixon | 11.25 - 6.34 - 7.28 - - - - 10.23 1.48
+104.3 | Nelson | - - 6.43 - - - - - - - -
+109.5 | Sterling | 11.45 - 6.54 - 7.40 - - - - 10.34 2.30
+118.6 | Round Grove | - - 7.03 - - - - - - - -
+123.8 | Morrison | 12.07 - 7.12 - - - - - - 10.50 3.00
+138.1 | Clinton ar | 12.31 2.16 7.35 - - - - 10.15 10.40 11.10 3.40
+138.1 | Clinton lv | 12.45 2.25 . 7.02 8.07 9.27 9.42 10.25 10.50 11.20 3.55
+147.6 | Low Moor | - - . - - - - - - - 4.15
+157.1 | De Witt | 1.09 - . - - - - - - - 4.35
+162.9 | Grand Mound | - - . - - - - - - - 4.48
+168.7 | Calamus | - - . - - - - - - - 5.01
+172.8 | Wheatland | - - . - - - - - - 11.59 5.12
+177.8 | Lowden | - - . - - - - - - - 5.25
+184.8 | Clarence | - - . - - - - - - - 5.38
+189.8 | Stanwood | - - . - - - - - - 12.16 5.53
+195.0 | Mechanicsville | - - . - - - - - - - 6.05
+201.9 | Lisbon | - - . - - - - - - - 6.18
+203.3 | Mount Vernon | 1.57 - . - - - - - 11.59 - 6.33
+219.4 | Cedar Rapids ar | - - . - - - - - - - 7.00
+219.4 | Cedar Rapids lv | 2.35 3.45 . 8.15 9.25 10.40 10.55 11.46 12.30 1.00 7.30
+227.7 | Fairfax | - - . - - - - - - - 7.51
+234.4 | Norway | - - . - - - - - - - 8.02
+238.5 | Watkins | - - . - - - - - - - 8.10
+243.8 | Blairstown | - - . - - - - - - - 8.19
+248.9 | Luzerne | - - . - - - - - - - 8.27
+254.0 | Belle Plaine | 3.25 - . - - - - - - 1.50 8.40
+260.4 | Chelsea | - - . - - - - - - - 8.50
+270.7 | Tama | 3.43 - . - 10.15 - - - - 2.10 9.10
+277.8 | Montour | - - . - - - - - - - 9.20
+281.0 | Le Grand | - - . - - - - - - - 9.26
+289.1 | Marshalltown | 4.10 - . 9.20 - - - - 2.10 2.40 9.45
+296.4 | Lamoille | - - . - - - - - - - 9.56
+303.2 | State Center | - - . - - - - - - - 10.09
+311.1 | Colo | - - . - - - - - - - 10.20
+318.2 | Nevada | 4.42 - . - - - - - - - 10.40
+326.7 | Ames | 5.00 - . 9.54 - 12.16 12.31 - 3.05 3.45 11.05
+330.0 | Ontario | - - . - - - - - - - 11.13
+333.1 | Jordan | - - . - - - - - - - 11.23
+340.2 | Boone | 5.40 6.05 . 10.10 11.30 12.35 12.50 2.05 3.45 4.30 11.55
+348.4 | Ogden | - - . - - - - - - - 12.10
+354.6 | Beaver | - - . - - - - - - - 12.18
+359.5 | Grand Junction | - - . - - - - - - - 12.28
+366.4 | Jefferson | 6.12 - . - - - - - - 5.04 12.40
+375.3 | Scranton | - - . - - - - - - - 12.53
+380.1 | Ralston | - - . - - - - - - - 1.01
+385.1 | Glidden | - - . - - - - - - - 1.10
+392.7 | Carroll | 6.45 - . - 12.20 - - - 4.50 5.40 1.33
+402.6 | Arcadia | - - . - - - - - - - 1.54
+405.6 | West Side | - - . - - - - - - - 2.00
+411.6 | Vail | - - . - - - - - - - 2.10
+420.3 | Denison | 7.20 - . - - - - - 5.30 6.28 2.27
+427.7 | Arion | - - . - - - - - - - 2.41
+429.7 | Dow City | - - . - - - - - - - 2.45
+437.6 | Dunlap | - - . - - - - - - - 2.58
+447.3 | Woodbine | - - . - - - - - - - 3.13
+455.3 | Logan | - - . - - - - - - - 3.25
+463.7 | Missouri Valley | 8.40 - . - - - - - 6.45 - 3.40
+467.8 | Loveland | - - . - - - - - - - 3.48
+472.9 | Honey Creek | - - . - - - - - - - 3.56
+478.2 | Crescent | - - . - - - - - - - 4.03
+485.1 | Council Bluffs | 9.10 8.45 . 12.17 1.55 - - 5.10 7.30 8.10 4.20
+486.5 | Council Bluffs Transfer | 9.25 - . 12.21 - - - - - - 4.30
+487.9 | Omaha | 9.45 9.00 . 12.30 2.10 3.00 3.15 5.30 8.00 8.40 4.50
+
+@table t10e T10 Chicago - Omaha
+@cols 26 112 104 102 106 28 2 16 14 24 22
+@days exSun daily daily daily daily daily daily exSun daily daily daily
+@start 4.20a 1.45a 2.50a 3.00a 3.35a 3.40a 4.55a 11.30a 8.30a 7.50p 8.45p
+@name 112 City of Denver
+@name 104 City of Los Angeles
+@name 102 City of San Francisco
+@name 106 City of Portland
+@name 28 San Francisco Overland
+@name 2 Los Angeles Limited
+@name 14 Utahn
+@name 24 Gold Coast
+@name 22 Pacific
+@section A C
+0.0 | Omaha | . 1.45 2.50 3.00 3.35 3.40 4.55 . 8.30 7.50 8.45
+1.4 | Council Bluffs Transfer | . - - - - - - . 8.40 - -
+2.8 | Council Bluffs | . 1.55 - - 3.45 3.55 5.05 . 8.55 8.05 9.00
+9.7 | Crescent | . - - - - - - . - - -
+15.0 | Honey Creek | . - - - - - - . - - -
+20.1 | Loveland | . - - - - - - . - - -
+24.2 | Missouri Valley | . - - - - - - . 9.25 - 9.35
+32.6 | Logan | . - - - - - - . - - -
+40.6 | Woodbine | . - - - - - - . 9.41 - -
+50.3 | Dunlap | . - - - - - - . - - -
+58.2 | Dow City | . - - - - - - . - - -
+60.2 | Arion | . - - - - - - . - - -
+67.6 | Denison | . - - - - - - . 10.11 - 10.19
+76.3 | Vail | . - - - - - - . - - -
+82.3 | West Side | . - - - - - - . - - -
+85.3 | Arcadia | . - - - - - - . - - -
+95.2 | Carroll | . - - - 5.09 - - . 10.44 9.50 10.50
+102.8 | Glidden | . - - - - - - . - - -
+107.8 | Ralston | . - - - - - - . - - -
+112.6 | Scranton | . - - - - - - . - - -
+121.5 | Jefferson | . - - - - - - . 11.11 - 11.18
+128.4 | Grand Junction | . - - - - - - . - - -
+133.3 | Beaver | . - - - - - - . - - -
+139.5 | Ogden | . - - - - - - . - - -
+147.7 | Boone | . 4.00 5.05 5.15 6.00 6.30 7.40 11.30 11.50 11.00 12.01
+154.8 | Jordan | . - - - - - - - - - -
+157.9 | Ontario | . - - - - - - - - - -
+161.2 | Ames | . 4.15 - - 6.18 - - 11.55 12.10 11.25 12.20
+169.7 | Nevada | . - - - - - - 12.10 12.22 11.36 -
+176.8 | Colo | . - - - - - - - - - -
+184.7 | State Center | . - - - - - - - - - -
+191.5 | Lamoille | . - - - - - - - - - -
+198.8 | Marshalltown | . 4.48 - - 6.56 - - 12.57 12.55 12.15 -
+206.9 | Le Grand | . - - - - - - - - - -
+210.1 | Montour | . - - - - - - - - - -
+217.2 | Tama | . - - - 7.15 - - 1.25 1.15 12.39 -
+227.5 | Chelsea | . - - - - - - - - - -
+233.9 | Belle Plaine | . - - - - - - 1.45 1.33 12.58 -
+239.0 | Luzerne | . - - - - - - - - - -
+244.1 | Blairstown | . - - - - - - - - - -
+249.4 | Watkins | . - - - - - - - - - -
+253.5 | Norway | . - - - - - - - - - -
+260.2 | Fairfax | . - - - - - - - - - -
+268.5 | Cedar Rapids | . 5.55 6.55 7.05 8.10 8.38 9.55 2.45 2.30 2.00 2.40
+284.6 | Mount Vernon | . - - - - - - 3.09 2.54 - -
+286.0 | Lisbon | . - - - - - - - - - -
+292.9 | Mechanicsville | . - - - - - - - - - -
+298.1 | Stanwood | . - - - - - - - - - -
+303.1 | Clarence | . - - - - - - - - - -
+310.1 | Lowden | . - - - - - - - - - -
+315.1 | Wheatland | . - - - - - - - - - -
+319.2 | Calamus | . - - - - - - - - - -
+325.0 | Grand Mound | . - - - - - - - - - -
+330.8 | De Witt | . - - - - - - 4.10 3.43 - -
+340.3 | Low Moor | . - - - - - - - - - -
+349.8 | Clinton ar | . - - - 9.25 10.05 11.35 4.45 4.20 3.50 4.35
+349.8 | Clinton lv | 4.20 7.15 8.15 8.25 9.30 10.15 11.45 5.00 4.30 4.00 4.45
+364.1 | Morrison | 4.40 - - - - - - 5.20 4.48 - -
+369.3 | Round Grove | 4.46 - - - - - - - - - -
+378.4 | Sterling | 5.00 7.41 - - - - - 6.00 5.04 - -
+383.6 | Nelson | 5.07 - - - - - - - - - -
+390.0 | Dixon | 5.18 7.51 - - - - - 6.20 5.17 - -
+395.0 | Nachusa | 5.28 - - - - - - - - - -
+399.9 | Franklin Grove | 5.35 - - - - - - - - - -
+404.2 | Ashton | 5.42 - - - - - - - - - -
+413.1 | Rochelle | 5.55 - - - - - - 6.45 5.43 - -
+418.2 | Creston | 6.03 - - - - - - - - - -
+423.6 | Malta | 6.10 - - - - - - - - - -
+429.6 | De Kalb | 6.20 - - - - - - 7.20 6.03 5.44 6.20
+432.5 | Cortland | 6.28 - - - - - - - - - -
+437.3 | Maple Park | 6.35 - - - - - - - - - -
+443.9 | Elburn | 6.53 - - - - - - - - - -
+447.3 | La Fox | 6.59 - - - - - - - - - -
+452.4 | Geneva | 7.08 - - - - - - 7.50 6.25 6.26 -
+457.9 | West Chicago | - - - - - - - - - - -
+463.0 | Wheaton | - - - - - - - - - - -
+477.5 | Maywood | - - - - - - - - - - -
+479.3 | Oak Park | 7.57 9.15 - - - - - 8.35 7.10 7.10 7.52
+484.3 | Kedzie | - - - - - - - - - - -
+487.9 | Chicago | 8.20 9.35 10.45 10.45 11.50 1.00 2.35 9.00 7.30 7.30 8.15
+
+@table t11s T11 Minneapolis - Sioux City - Omaha
+@cols 209 201 203
+@days daily daily daily
+@start 10.15p 9.15p 9.30a
+@section A C
+0.0 | Minneapolis | 10.15 9.15 9.30
+10.6 | St. Paul | 11.00 9.55 10.10
+16.8 | Mendota | - - 10.25
+29.2 | Savage | 11.33 - 10.42
+38.8 | Shakopee | 11.47 - 10.55
+44.6 | Merriam | - - 11.01
+48.1 | Mudbaden | 12.01 - -
+49.6 | Jordan | - - -
+57.1 | Belle Plaine | 12.16 - 11.16
+61.5 | Blakeley | 12.24 - 11.21
+68.2 | Henderson | 12.34 - 11.30
+72.8 | Le Sueur | 12.46 - 11.38
+78.9 | Ottawa | 12.55 - 11.45
+83.2 | St. Peter | 1.07 - 11.55
+86.3 | Kasota | 1.13 - 11.59
+94.8 | Mankato ar | 1.28 11.50 12.10
+94.8 | Mankato lv | 1.50 12.05 12.30
+107.0 | Lake Crystal | 2.11 - 12.48
+117.8 | Madelia | 2.34 - 1.07
+124.2 | Grogan | - - 1.14
+129.5 | St. James | 3.00 12.55 1.25
+137.5 | Butterfield | 3.16 - 1.40
+144.8 | Mountain Lake | 3.28 - 1.50
+151.0 | Bingham Lake | 3.42 - 1.58
+155.6 | Windom | 3.53 - 2.08
+161.2 | Wilder | 4.02 - 2.17
+167.8 | Heron Lake | 4.21 - 2.25
+171.1 | Miloma | 4.30 - 2.34
+177.8 | Brewster | 4.40 - 2.44
+186.2 | Worthington | 5.20 2.20 3.10
+203.8 | Sibley | 5.49 2.42 3.35
+220.0 | Sheldon | 6.26 3.05 4.05
+227.9 | Hospers | 6.38 - 4.15
+236.1 | Alton | 6.53 - 4.30
+252.1 | Le Mars | 7.20 - 4.50
+277.2 | Sioux City ar | 8.15 4.30 5.35
+277.2 | Sioux City lv | . 5.00 6.05
+291.6 | Salix | . - -
+297.5 | Sloan | . - -
+305.8 | Whiting | . - -
+314.4 | Onawa | . 5.45 6.50
+320.4 | Blencoe | . - -
+329.4 | River Sioux | . - -
+336.5 | Mondamin | . - -
+342.2 | Modale | . - -
+346.6 | California Junction | . - -
+353.1 | Missouri Valley | . - -
+374.5 | Council Bluffs | . 7.10 8.08
+375.9 | Council Bluffs Transfer | . 7.28 8.20
+377.3 | Omaha | . 7.45 8.35
+
+@table t11n T11 Minneapolis - Sioux City - Omaha
+@cols 204 210 202
+@days daily daily daily
+@start 9.00a 10.35p 10.25p
+@section A C
+0.0 | Omaha | 9.00 . 10.25
+1.4 | Council Bluffs Transfer | 9.15 . 10.35
+2.8 | Council Bluffs | 9.25 . 10.45
+24.2 | Missouri Valley | 10.15 . 11.30
+30.7 | California Junction | - . -
+35.1 | Modale | 10.30 . -
+40.8 | Mondamin | 10.40 . -
+47.9 | River Sioux | 10.51 . -
+56.9 | Blencoe | 11.03 . -
+62.9 | Onawa | 11.15 . 12.22
+71.5 | Whiting | - . -
+79.8 | Sloan | - . -
+85.7 | Salix | - . -
+100.1 | Sioux City ar | 12.01 . 1.05
+100.1 | Sioux City lv | 12.35 10.35 1.20
+125.2 | Le Mars | 1.15 11.20 -
+141.2 | Alton | 1.40 11.45 -
+149.4 | Hospers | - 11.57 -
+157.3 | Sheldon | 2.05 12.15 2.40
+173.5 | Sibley | 2.30 12.42 -
+191.1 | Worthington | 3.05 1.25 3.35
+199.5 | Brewster | - 1.35 -
+206.2 | Miloma | 3.24 1.44 -
+209.5 | Heron Lake | 3.32 1.55 -
+216.1 | Wilder | 3.40 2.05 -
+221.7 | Windom | 3.52 2.20 -
+226.3 | Bingham Lake | 3.59 2.28 -
+232.5 | Mountain Lake | 4.10 2.38 -
+239.8 | Butterfield | 4.23 2.50 -
+247.8 | St. James | 4.35 3.10 4.55
+253.1 | Grogan | 4.41 - -
+259.5 | Madelia | 4.52 3.32 -
+270.3 | Lake Crystal | 5.05 3.50 -
+282.5 | Mankato ar | 5.20 4.09 5.35
+282.5 | Mankato lv | 5.30 4.40 5.45
+291.0 | Kasota | 5.42 4.55 -
+294.1 | St. Peter | 5.52 5.02 -
+298.4 | Ottawa | 5.58 - -
+304.5 | Le Sueur | 6.08 5.20 -
+309.1 | Henderson | 6.15 5.27 -
+315.8 | Blakeley | - 5.36 -
+320.2 | Belle Plaine | - 5.44 -
+327.7 | Jordan | 6.37 - -
+329.2 | Mudbaden | 6.38 5.55 -
+332.7 | Merriam | 6.42 - -
+338.5 | Shakopee | 6.52 6.13 -
+348.1 | Savage | 7.04 6.27 -
+360.5 | Mendota | 7.18 - -
+366.7 | St. Paul | 7.40 7.00 7.45
+377.3 | Minneapolis | 8.15 7.35 8.20
+
+@table t12w T12 St. James - Currie (Tables 11 and 12)
+@cols M61
+@days Mon,Wed,Fri
+@start 8.00a
+@section A C
+0.0 | St. James | 8.00
+8.0 | Butterfield | 8.25
+15.3 | Mountain Lake | 8.45
+21.5 | Bingham Lake ar | 9.05
+21.5 | Bingham Lake lv | 9.30
+27.9 | Delft | 9.55
+35.5 | Jeffers | 10.15
+42.0 | Storden | 10.40
+47.7 | Westbrook | 11.10
+53.6 | Dovray | 11.30
+59.8 | Currie | 11.50
+
+@table t12e T12 St. James - Currie (Tables 11 and 12)
+@cols M60-a M60-b
+@days Tue,Thu,Sat Tue,Thu,Sat
+@start 8.30a 10.20a
+@section A C
+0.0 | Currie | 8.30 .
+6.2 | Dovray | 8.50 .
+12.1 | Westbrook | 9.15 .
+17.8 | Storden | 9.40 .
+24.3 | Jeffers | 10.05 .
+31.9 | Delft | 10.30 .
+38.3 | Bingham Lake | 10.50 10.20
+44.5 | Mountain Lake | . 10.50
+51.8 | Butterfield | . 11.30
+59.8 | St. James | . 12.01
+
+@table t14w T14 Worthington - Pipestone (Tables 11 and 14)
+@cols M70 M71
+@days Mon,Wed,Fri Mon,Wed,Fri
+@start 8.00a 9.30a
+@section A C
+0.0 | Worthington | 8.00 .
+8.4 | Brewster | 8.25 .
+15.1 | Miloma | 8.40 .
+18.4 | Heron Lake | 8.55 9.30
+26.6 | Dundee | . 9.50
+38.2 | Avoca | . 10.25
+44.5 | Slayton | . 11.30
+49.6 | Hadley | . 11.45
+54.6 | Lake Wilson | . 12.05
+62.5 | Woodstock | . 12.30
+73.4 | Pipestone | . 12.55
+
+@table t14e T14 Worthington - Pipestone (Tables 11 and 14)
+@cols M72 M73
+@days Tue,Thu,Sat Tue,Thu,Sat
+@start 8.30a 12.10p
+@section A C
+0.0 | Pipestone | 8.30 .
+10.9 | Woodstock | 8.55 .
+18.8 | Lake Wilson | 9.20 .
+23.8 | Hadley | 9.35 .
+28.9 | Slayton | 10.10 .
+35.2 | Avoca | 10.30 .
+46.8 | Dundee | 11.01 .
+55.0 | Heron Lake | 11.15 12.10
+58.3 | Miloma | . 12.20
+65.0 | Brewster | . 12.45
+73.4 | Worthington | . 1.05
+
+@table t15s T15 St. James - Madelia - Fairmont (Tables 11 and 15)
+@cols M50 M51
+@days exSun exSun
+@start 7.00a 8.00a
+@section A C
+0.0 | St. James | 7.00 .
+11.7 | Madelia | 7.25 8.00
+21.3 | Lewisville | . 8.35
+27.9 | Truman | . 9.15
+34.2 | Northrop | . 9.30
+39.9 | Fairmont | . 9.45
+
+@table t15n T15 St. James - Madelia - Fairmont (Tables 11 and 15)
+@cols M52 M53
+@days exSun exSun
+@start 12.30p 2.35p
+@section A C
+0.0 | Fairmont | 12.30 .
+5.7 | Northrop | 12.50 .
+12.0 | Truman | 1.20 .
+18.6 | Lewisville | 1.45 .
+28.2 | Madelia | 2.10 2.35
+39.9 | St. James | . 3.00
+
+@table t16w T16 Worthington - Sioux Falls - Mitchell
+@cols 81 83
+@days exSun daily
+@start 3.15p 5.05a
+@section A C
+0.0 | Worthington | 3.15 5.05
+11.8 | Rushmore | 3.35 5.27
+18.6 | Adrian | 3.47 5.42
+26.1 | Magnolia | 3.59 5.56
+32.7 | Luverne | 4.20 6.30
+41.1 | Beaver Creek | 4.32 6.46
+45.0 | Manley | 4.37 -
+46.8 | Valley Springs | 4.40 6.59
+53.3 | Brandon | 4.50 7.12
+61.9 | Sioux Falls ar | 5.15 7.30
+61.9 | Sioux Falls lv | 5.45 .
+68.5 | Ellis | 5.58 .
+76.1 | Hartford | 6.12 .
+82.9 | Humboldt | 6.24 .
+90.0 | Montrose | 6.40 .
+101.5 | Salem | 7.30 .
+111.0 | Spencer | 7.50 .
+116.3 | Farmer | 7.58 .
+123.0 | Fulton | 8.10 .
+133.9 | Mitchell | 8.30 .
+
+@table t16e T16 Worthington - Sioux Falls - Mitchell
+@cols 80 82
+@days exSun daily
+@start 9.20a 10.50p
+@section A C
+0.0 | Mitchell | 9.20 .
+10.9 | Fulton | 9.40 .
+17.6 | Farmer | 9.50 .
+22.9 | Spencer | 9.58 .
+32.4 | Salem | 10.30 .
+43.9 | Montrose | 10.52 .
+51.0 | Humboldt | 11.10 .
+57.8 | Hartford | 11.20 .
+65.4 | Ellis | 11.35 .
+72.0 | Sioux Falls ar | 11.55 .
+72.0 | Sioux Falls lv | 12.30 10.50
+80.6 | Brandon | 12.45 11.05
+87.1 | Valley Springs | 12.57 11.18
+88.9 | Manley | 1.01 -
+92.8 | Beaver Creek | 1.07 11.30
+101.2 | Luverne | 1.25 11.50
+107.8 | Magnolia | 1.37 12.07
+115.3 | Adrian | 1.52 12.24
+122.1 | Rushmore | 2.06 12.39
+133.9 | Worthington | 2.30 1.05
+
+@table t13s T13 Ames - Des Moines
+@cols 59 53
+@days daily daily
+@start 11.45p 5.40a
+@section A C
+0.0 | Ames | 11.45 5.40
+6.0 | Kelley | 11.58 5.54
+10.6 | Slater | 12.04 6.02
+12.0 | Sheldahl | 12.06 6.05
+16.3 | Polk City Junction | 12.12 6.13
+23.5 | Ankeny | 12.23 6.25
+28.0 | Saylor | - -
+34.5 | Des Moines | 12.45 6.50
+
+@table t13n T13 Ames - Des Moines
+@cols 50 56
+@days daily daily
+@start 1.40a 9.30p
+@section A C
+0.0 | Des Moines | 1.40 9.30
+6.5 | Saylor | 1.54 -
+11.0 | Ankeny | 2.01 9.49
+18.2 | Polk City Junction | - -
+22.5 | Sheldahl | 2.17 10.05
+23.9 | Slater | 2.19 10.07
+28.5 | Kelley | 2.27 10.13
+34.5 | Ames | 2.40 10.25

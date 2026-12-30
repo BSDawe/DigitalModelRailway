@@ -1,0 +1,607 @@
+# written by tools/cnw_gen/gen.py
+
+@table t83n T83 Milwaukee - Fond du Lac - Green Bay - Escanaba - Ishpeming
+@cols 121 421 123 161 209 115 151 239 149 417 217 317-b 125 15-e
+@days daily exSun Fri daily daily exMon exSun Sun exSun Sun exSun exSun exSun daily
+@start 11.40p 6.10a 9.45p 8.45p 5.35p 1.40p 11.15a 11.02a 9.00a 4.05a 4.05a 8.30a 5.15a 8.55a
+@name 123 Wisconsin Lakes Special
+@name 209 Peninsula 400
+@name 115 The Flambeau
+@name 239 Valley 400
+@section A C
+0.0 | Milwaukee | 11.40 . 9.45 8.45 5.35 1.40 11.15 11.02 9.00 4.05 4.05 . . .
+14.0 | Granville | - . - - - - - - - - - . . .
+20.8 | Rockfield | - . - - - - - - 9.27 - - . . .
+25.9 | Jackson | - . - - - - - - 9.37 - - . . .
+33.0 | West Bend | 12.20 . - 9.32 6.10 - 11.59 11.36 9.48 4.54 4.54 . . .
+34.4 | Barton | - . - - - - - - 9.54 - - . . .
+40.6 | Kewaskum | - . - 9.48 - - - - 10.01 - - . . .
+46.8 | Campbellsport | - . - 9.57 - - - - 10.10 - - . . .
+54.5 | Eden | - . - - - - - - 10.21 - - . . .
+62.4 | Fond du Lac ar | 1.10 . 11.25 10.20 - - 12.50 - - 5.45 5.45 . . .
+62.4 | Fond du Lac lv | 1.20 . 11.30 10.25 6.46 2.55 1.00 12.10 10.35 6.00 6.00 . 5.15 .
+79.9 | Oshkosh | 2.05 . 12.08 10.55 7.09 3.20 1.32 12.31 11.02 6.32 6.45 . - .
+84.0 | Winnebago | - . . - - - - - 11.10 6.42 - . - .
+92.4 | Neenah-Menasha | 2.40 . . 11.20 7.26 3.39 1.57 12.47 11.25 7.00 7.20 . - .
+97.8 | Appleton Junction | - . . - 7.36 - - - 11.30 7.10 7.56 . 7.15 .
+99.2 | Appleton | 3.00 . . 11.37 7.42 3.51 2.13 12.58 11.35 7.25 8.07 . . .
+104.2 | Little Chute | - . . - - - - - - 7.43 8.15 . . .
+106.2 | Kaukauna | 3.14 . . 11.48 - - 2.24 - 11.46 7.50 8.21 . . .
+111.9 | Wrightstown | - . . - - - - - 11.55 8.00 8.30 . . .
+121.9 | De Pere | 3.35 . . - - - 2.45 - 12.08 8.15 8.47 . . .
+127.9 | Green Bay ar | 3.50 . . 12.30 8.15 4.35 2.55 1.30 12.20 8.30 9.00 . . .
+127.9 | Green Bay lv | 4.15 . . 12.50 8.25 . . 1.35 . . . 8.30 . .
+136.8 | Big Suamico | 4.32 . . - - . . - . . . 8.44 . .
+142.7 | Little Suamico | 4.40 . . - - . . - . . . 8.53 . .
+151.8 | Pensaukee | 4.53 . . - - . . - . . . - . .
+156.8 | Oconto | 5.09 . . 1.30 8.57 . . 2.08 . . . 9.15 . .
+170.3 | Peshtigo | 5.32 . . 1.50 9.11 . . 2.26 . . . 9.35 . .
+176.9 | Marinette | 5.47 . . 2.08 9.21 . . 2.35 . . . 9.45 . .
+178.6 | Menominee | 6.10 6.10 . 2.18 9.27 . . 2.40 . . . 9.55 . .
+194.2 | Wallace | . 6.30 . - - . . . . . . . . .
+197.7 | Ingalls | . - . - - . . . . . . . . .
+200.3 | Stephenson | . 6.40 . 3.00 9.47 . . . . . . . . .
+203.6 | Daggett | . 6.48 . - - . . . . . . . . .
+210.1 | Bagley | . - . - - . . . . . . . . .
+212.6 | Carney | . 7.02 . - - . . . . . . . . .
+214.3 | Nadeau | . - . - - . . . . . . . . .
+220.0 | Powers | . 7.20 . 3.45 10.08 . . . . . . . . 8.55
+224.6 | Wilson | . 7.27 . - - . . . . . . . . 9.02
+229.0 | Harris | . 7.35 . - - . . . . . . . . 9.08
+231.1 | Bark River | . 7.42 . 4.00 10.19 . . . . . . . . 9.12
+242.8 | Escanaba ar | . 8.05 . 4.15 10.30 . . . . . . . . 9.30
+242.8 | Escanaba lv | . . . 4.25 10.32 . . . . . . . . .
+255.2 | Brampton | . . . 4.50 10.49 . . . . . . . . .
+265.9 | Rock | . . . 5.06 11.01 . . . . . . . . .
+271.9 | Lathrop | . . . - - . . . . . . . . .
+274.4 | McFarland | . . . - - . . . . . . . . .
+283.2 | Little Lake | . . . 5.35 11.19 . . . . . . . . .
+291.7 | Sands | . . . - - . . . . . . . . .
+304.6 | Negaunee | . . . 6.15 11.49 . . . . . . . . .
+307.6 | Ishpeming | . . . 6.45 11.55 . . . . . . . . .
+
+@table t83s T83 Milwaukee - Fond du Lac - Green Bay - Escanaba - Ishpeming
+@cols 124 162 224 244 10-e 206 210 214 240 154 120 216 110 220
+@days Mon,Tue daily exSun Sun daily daily exSun exSun Sun exSun exSun exSun Mon,Wed,Thu,Fri,Sat,Sun Sun
+@start 1.10a 6.30p 3.30p 9.00p 9.30p 7.10a 9.45a 7.10a 7.10a 2.10p 2.30p 4.15p 4.35p 4.25p
+@name 124 Wisconsin Lakes Special
+@name 214 Peninsula 400
+@name 240 Peninsula 400
+@name 216 Valley 400
+@name 110 The Flambeau
+@name 220 Valley 400
+@section A C
+0.0 | Ishpeming | . 6.30 . . . . . 7.10 7.10 . . . . .
+3.0 | Negaunee | . 6.50 . . . . . 7.16 7.16 . . . . .
+15.9 | Sands | . 7.11 . . . . . - - . . . . .
+24.4 | Little Lake | . 7.30 . . . . . 7.43 7.43 . . . . .
+33.2 | McFarland | . - . . . . . - - . . . . .
+35.7 | Lathrop | . 7.45 . . . . . - - . . . . .
+41.7 | Rock | . 7.54 . . . . . 8.01 8.01 . . . . .
+52.4 | Brampton | . 8.11 . . . . . 8.12 8.12 . . . . .
+64.8 | Escanaba ar | . 8.30 . . . . . - - . . . . .
+64.8 | Escanaba lv | . 8.45 3.30 . 9.30 . . 8.28 8.28 . . . . .
+76.5 | Bark River | . - 3.46 . 9.44 . . - - . . . . .
+78.6 | Harris | . - - . 9.47 . . - - . . . . .
+83.0 | Wilson | . - 3.53 . 9.53 . . - - . . . . .
+87.6 | Powers | . 9.25 4.05 . 10.05 . . 8.55 8.55 . . . . .
+93.3 | Nadeau | . - - . . . . - - . . . . .
+95.0 | Carney | . - 4.15 . . . . - - . . . . .
+97.5 | Bagley | . - - . . . . - - . . . . .
+104.0 | Daggett | . - 4.27 . . . . - - . . . . .
+107.3 | Stephenson | . 10.00 4.34 . . . . 9.16 9.16 . . . . .
+109.9 | Ingalls | . - - . . . . - - . . . . .
+113.4 | Wallace | . - 4.45 . . . . - - . . . . .
+129.0 | Menominee | . 10.30 5.15 . . . . 9.39 9.39 . 2.30 . . 4.25
+130.7 | Marinette | . 10.40 5.32 . . . . 9.45 9.45 . 2.34 . . 4.29
+137.3 | Peshtigo | . 10.52 5.42 . . . . 9.52 9.52 . 2.50 . . 4.37
+150.8 | Oconto | . 11.15 6.06 . . . . 10.07 10.07 . 3.10 . . 4.53
+155.8 | Pensaukee | . - 6.16 . . . . - - . - . . -
+164.9 | Little Suamico | . - 6.34 . . . . - - . - . . -
+170.8 | Big Suamico | . - 6.48 . . . . - - . - . . -
+179.7 | Green Bay ar | . 12.10 7.10 . . . . 10.45 10.45 . 3.50 . . 5.25
+179.7 | Green Bay lv | . 12.25 8.40 9.00 . 7.10 9.45 . 11.00 2.10 . 4.15 4.35 5.35
+185.7 | De Pere | . 12.40 8.54 9.10 . 7.20 9.55 . - 2.20 . - - -
+195.7 | Wrightstown | . - 9.08 9.22 . - 10.05 . - 2.33 . - - -
+201.4 | Kaukauna | . - 9.18 9.30 . 7.40 10.13 . - 2.45 . - - -
+203.4 | Little Chute | . - 9.24 - . - - . - - . - - -
+208.4 | Appleton | . 1.15 9.38 9.43 . 7.52 10.24 . 11.29 3.07 . 4.43 5.13 6.06
+209.8 | Appleton Junction | . - 9.43 - . 7.56 10.32 . 11.34 3.17 . - - -
+215.2 | Neenah-Menasha | . 1.33 10.00 10.00 . 8.04 10.42 . 11.42 3.39 . 4.51 5.25 6.19
+223.6 | Winnebago | . - - - . 8.17 - . - - . - - -
+227.7 | Oshkosh | 1.10 2.10 10.47 10.20 . 8.25 11.02 . 11.56 4.08 . 5.06 5.47 6.37
+245.2 | Fond du Lac ar | 1.45 2.40 11.15 - . - 11.23 . - 4.35 . - 6.10 -
+245.2 | Fond du Lac lv | 1.50 2.50 11.20 10.45 . 8.50 11.28 . 12.15 4.40 . 5.25 6.15 7.00
+253.1 | Eden | - - - - . - - . - - . - - -
+260.8 | Campbellsport | - - - 11.07 . 9.09 11.50 . - 5.02 . - - -
+267.0 | Kewaskum | - - - 11.16 . 9.17 11.59 . - 5.12 . - - -
+273.2 | Barton | - - - - . - - . - 5.20 . - - -
+274.6 | West Bend | - 3.35 12.20 11.31 . 9.29 12.18 . 12.46 5.30 . 5.53 - 7.36
+281.7 | Jackson | - - - 11.41 . - - . - - . - - -
+286.8 | Rockfield | - - - - . - - . - - . - - -
+293.6 | Granville | - - - - . - - . - - . - - -
+307.6 | Milwaukee | 4.00 4.25 1.05 12.20 . 10.12 1.00 . 1.20 6.25 . 6.35 7.55 8.15
+
+@table t93an T93a Green Bay - Eland - Antigo - Ironwood - Ashland
+@cols 11 123 5 317 125 125-m
+@days daily Sat exMon exSun exSun exSun
+@start 11.50p 3.05a 4.45p 8.25a 10.50a 12.30p
+@name 11 Ashland Limited
+@name 123 Wisconsin Lakes Special
+@name 5 The Flambeau
+@note motor 317 125-m
+@section A C
+0.0 | Green Bay | 11.50 . 4.45 8.25 . .
+11.0 | Anston | - . - 8.44 . .
+16.6 | Pulaski | 12.19 . - 8.54 . .
+24.1 | Zachow | - . - 9.06 . .
+29.4 | Bonduel | - . - 9.17 . .
+37.8 | Shawano | 12.55 . 5.39 9.35 . .
+42.3 | Thornton | - . - 9.44 . .
+49.0 | Lyndhurst | - . - 9.56 . .
+57.8 | Bowler | - . - 10.12 . .
+63.5 | Shepley | - . - 10.23 . .
+69.7 | Eland ar | 1.52 . 6.15 10.40 . .
+69.7 | Eland lv | 2.15 3.05 6.20 . 10.50 .
+73.9 | Birnamwood | - - - . 11.00 .
+80.0 | Aniwa | - - - . 11.11 .
+84.2 | Elmhurst | - - - . - .
+89.9 | Antigo ar | 2.55 3.45 6.55 . 11.30 .
+89.9 | Antigo lv | 3.10 3.55 7.00 . . 12.30
+96.0 | Deerbrook | - - - . . 12.42
+100.3 | Kempster | - - - . . 12.50
+106.8 | Summit Lake | 3.35 4.25 7.26 . . 1.00
+111.2 | Elcho | 3.45 4.35 7.33 . . 1.08
+116.8 | Pelican Lake | 3.55 4.48 7.42 . . 1.22
+122.4 | Monico | 4.25 5.00 8.00 . . 1.35
+129.5 | Malvern | - . - . . 1.45
+132.5 | Lake George | - . 8.13 . . 1.50
+136.6 | Rhinelander | 5.10 . 8.24 . . 2.02
+144.0 | Newbold | - . - . . 2.17
+147.2 | McNaughton | - . - . . 2.22
+153.7 | Lake Tomahawk | 5.45 . 8.50 . . 2.31
+161.5 | Woodruff | 6.05 . 9.05 . . 2.44
+168.4 | Marlands | 6.16 . - . . 2.54
+172.0 | Lac du Flambeau | 6.24 . 9.21 . . 3.00
+180.5 | Powell | - . - . . 3.12
+184.5 | Manitowish | 6.45 . 9.39 . . 3.18
+188.0 | Mercer | 6.53 . 9.47 . . 3.26
+199.7 | Sand Rock | - . - . . 3.45
+210.1 | Hurley | 7.35 . 10.22 . . 4.08
+211.1 | Ironwood | 7.45 . 10.35 . . 4.12
+218.8 | Kimball | - . . . . 4.43
+224.7 | Saxon | 8.29 . . . . 4.53
+229.1 | Cedar | - . . . . 5.02
+241.8 | Odanah | - . . . . -
+251.2 | Ashland | 9.10 . . . . 5.55
+
+@table t93as T93a Green Bay - Eland - Antigo - Ironwood - Ashland
+@cols 10 116-g 124
+@days Mon,Wed,Thu,Fri,Sat,Sun exSun Mon,Sun
+@start 10.45a 12.48p 9.15p
+@name 10 The Flambeau
+@name 124 Wisconsin Lakes Special
+@note motor 116-g
+@section A C
+0.0 | Ashland | . . .
+9.4 | Odanah | . . .
+22.1 | Cedar | . . .
+26.5 | Saxon | . . .
+32.4 | Kimball | . . .
+40.1 | Ironwood | 10.45 . .
+41.1 | Hurley | 10.50 . .
+51.5 | Sand Rock | - . .
+63.2 | Mercer | 11.22 . .
+66.7 | Manitowish | 11.28 . .
+70.7 | Powell | - . .
+79.2 | Lac du Flambeau | 11.45 . .
+82.8 | Marlands | - . .
+89.7 | Woodruff | 11.59 . .
+97.5 | Lake Tomahawk | 12.10 . .
+104.0 | McNaughton | - . .
+107.2 | Newbold | - . .
+114.6 | Rhinelander | 12.34 . .
+118.7 | Lake George | 12.41 . .
+121.7 | Malvern | - . .
+128.8 | Monico | 1.10 . 9.15
+134.4 | Pelican Lake | 1.22 . 9.24
+140.0 | Elcho | 1.30 . 9.35
+144.4 | Summit Lake | - . 9.44
+150.9 | Kempster | - . -
+155.2 | Deerbrook | - . -
+161.3 | Antigo ar | 2.05 . 10.07
+161.3 | Antigo lv | 2.10 . 10.17
+167.0 | Elmhurst | - . -
+171.2 | Aniwa | - . -
+177.3 | Birnamwood | - . -
+181.5 | Eland | 2.40 12.48 10.46
+187.7 | Shepley | - 12.57 .
+193.4 | Bowler | - 1.07 .
+202.2 | Lyndhurst | - 1.20 .
+208.9 | Thornton | - 1.31 .
+213.4 | Shawano | 3.23 1.41 .
+221.8 | Bonduel | - 1.53 .
+227.1 | Zachow | - 2.01 .
+234.6 | Pulaski | - 2.13 .
+240.2 | Anston | - 2.21 .
+251.2 | Green Bay | 4.20 2.40 .
+
+@table t93bs T93b Ashland - Ironwood - Eland - Green Bay, by Hurley first
+@cols 12 116-m 116
+@days daily exSun exSun
+@start 5.15p 7.05a 12.15p
+@name 12 Ashland Limited
+@note motor 116-m
+@section A C
+0.0 | Ashland | 5.15 7.05 .
+9.4 | Odanah | - 7.22 .
+22.1 | Cedar | - 7.42 .
+26.5 | Saxon | 6.05 7.51 .
+32.4 | Kimball | - 8.01 .
+39.2 | Hurley | 6.34 8.20 .
+40.1 | Ironwood | 6.46 8.30 .
+51.5 | Sand Rock | - 8.53 .
+63.2 | Mercer | 7.31 9.15 .
+66.7 | Manitowish | 7.39 9.21 .
+70.7 | Powell | - 9.27 .
+79.2 | Lac du Flambeau | 7.58 9.39 .
+82.8 | Marlands | 8.04 9.44 .
+89.7 | Woodruff | 8.16 9.55 .
+97.5 | Lake Tomahawk | 8.30 10.06 .
+104.0 | McNaughton | - 10.14 .
+107.2 | Newbold | - 10.19 .
+114.6 | Rhinelander | 9.05 10.35 .
+118.7 | Lake George | - 10.41 .
+121.7 | Malvern | - 10.45 .
+128.8 | Monico | 9.40 11.00 .
+134.4 | Pelican Lake | 9.49 11.12 .
+140.0 | Elcho | 10.00 11.22 .
+144.4 | Summit Lake | - 11.29 .
+150.9 | Kempster | - 11.41 .
+155.2 | Deerbrook | - 11.48 .
+161.3 | Antigo ar | 10.32 12.01 .
+161.3 | Antigo lv | 10.42 . 12.15
+167.0 | Elmhurst | - . 12.25
+171.2 | Aniwa | - . 12.31
+177.3 | Birnamwood | - . 12.39
+181.5 | Eland ar | 11.09 . 12.45
+181.5 | Eland lv | 11.22 . .
+213.4 | Shawano | 12.07 . .
+251.2 | Green Bay | 1.05 . .
+
+@table t93cn T93c Monico - Watersmeet
+@cols 11-w 5-w
+@days daily exMon
+@start 5.05a 8.15p
+@name 5-w The Flambeau
+@section A C
+0.0 | Monico | 5.05 8.15
+7.1 | Gagen | 5.28 -
+9.7 | Hiles Junction | - -
+16.2 | Three Lakes | 5.55 8.44
+20.2 | Clearwater Lake | 6.15 8.54
+25.6 | Eagle River | 6.45 9.09
+35.8 | Conover | 7.05 9.29
+43.6 | Land O'Lakes | 7.20 9.44
+52.2 | Watersmeet | 7.40 10.00
+
+@table t93cs T93c Monico - Watersmeet
+@cols 12-w 10-w
+@days daily Mon,Wed,Thu,Fri,Sat,Sun
+@start 6.55p 11.25a
+@name 10-w The Flambeau
+@section A C
+0.0 | Watersmeet | 6.55 11.25
+8.6 | Land O'Lakes | 7.15 11.43
+16.4 | Conover | 7.30 11.56
+26.6 | Eagle River | 7.55 12.14
+32.0 | Clearwater Lake | 8.06 12.24
+36.0 | Three Lakes | 8.15 12.34
+42.5 | Hiles Junction | - -
+45.1 | Gagen | 8.41 -
+52.2 | Monico | 8.55 1.00
+
+@table t93dn T93d Appleton Junction - Eland
+@cols 109 123 125
+@days daily Sat exSun
+@start 7.40p 1.05a 8.10a
+@name 123 Wisconsin Lakes Special
+@section A C
+0.0 | Appleton Junction | 7.40 . 8.10
+6.7 | Greenville | 7.49 . 8.25
+12.3 | Hortonville | 7.58 1.05 8.45
+18.5 | New London | 8.09 1.18 9.00
+25.1 | Sugar Bush | 8.20 - 9.16
+28.4 | Bear Creek | 8.26 - 9.25
+34.7 | Clintonville | 8.41 1.50 9.40
+42.1 | Marion | 8.52 - 9.52
+46.6 | Hunting | 9.00 - -
+50.0 | Split Rock | 9.05 - 10.05
+53.3 | Tigerton | 9.11 - 10.10
+61.7 | Wittenberg | 9.26 - 10.25
+65.8 | Eland | 9.35 3.05 10.35
+
+@table t93ds T93d Appleton Junction - Eland
+@cols 108 116 124
+@days daily exSun Mon,Sun
+@start 8.15a 12.50p 10.46p
+@name 124 Wisconsin Lakes Special
+@section A C
+0.0 | Eland | 8.15 12.50 10.46
+4.1 | Wittenberg | 8.25 12.58 -
+12.5 | Tigerton | 8.40 1.14 -
+15.8 | Split Rock | 8.46 1.20 -
+19.2 | Hunting | 8.52 - -
+23.7 | Marion | 9.00 1.31 -
+31.1 | Clintonville | 9.16 1.46 11.38
+37.4 | Bear Creek | 9.25 1.56 -
+40.7 | Sugar Bush | 9.30 2.01 -
+47.3 | New London | 9.45 2.16 12.05
+53.5 | Hortonville | 9.56 2.26 12.15
+59.1 | Greenville | 10.04 2.40 .
+65.8 | Appleton Junction | 10.15 2.55 .
+
+@table t95w T95 Eland - Wausau - Marshfield - Merrillan
+@cols 109 M167
+@days daily Mon,Wed,Fri
+@start 9.50p 8.00a
+@section A C
+0.0 | Eland | 9.50 .
+6.4 | Hatley | 10.01 .
+10.9 | Ringle | - .
+18.0 | Kelly | 10.18 .
+22.9 | Wausau | 10.40 .
+33.8 | Marathon City | 11.00 .
+40.1 | Edgar | 11.12 .
+45.1 | Fenwood | 11.22 .
+50.9 | Stratford | 11.32 .
+52.9 | Staadts | - .
+63.6 | Marshfield ar | 11.55 .
+63.6 | Marshfield lv | 12.05 8.00
+73.1 | Chili | 12.18 8.25
+79.1 | Granton | 12.28 8.40
+86.4 | Neillsville | 12.45 9.40
+101.5 | Merrillan | 1.15 10.10
+
+@table t95e T95 Eland - Wausau - Marshfield - Merrillan
+@cols 108 112 M168
+@days daily daily Tue,Thu,Sat
+@start 4.25a 10.10p 4.00p
+@section A C
+0.0 | Merrillan | 4.25 . 4.00
+15.1 | Neillsville | 4.57 . 4.50
+22.4 | Granton | 5.10 . 5.10
+28.4 | Chili | 5.22 . 5.25
+37.9 | Marshfield ar | 5.40 . 5.45
+37.9 | Marshfield lv | 5.45 . .
+48.6 | Staadts | - . .
+50.6 | Stratford | 6.11 . .
+56.4 | Fenwood | 6.22 . .
+61.4 | Edgar | 6.33 . .
+67.7 | Marathon City | 6.46 . .
+78.6 | Wausau | 7.10 10.10 .
+83.5 | Kelly | - 10.18 .
+90.6 | Ringle | 7.33 10.35 .
+95.1 | Hatley | 7.40 10.45 .
+101.5 | Eland | 7.55 11.00 .
+
+@table t96n T96 Milwaukee - Sheboygan - Manitowoc - Green Bay
+@cols 211 153 167 317
+@days daily exSun Sun exSun
+@start 8.15p 12.50p 9.40a 4.15a
+@name 153 Shoreland 400
+@name 167 Shoreland 400
+@section A C
+0.0 | Milwaukee | 8.15 12.50 9.40 4.15
+27.7 | Port Washington | 9.00 1.20 10.14 5.10
+35.8 | Belgium | - - - 5.23
+40.9 | Cedar Grove | 9.17 1.33 10.29 5.31
+44.9 | Oostburg | - 1.37 10.35 5.39
+54.7 | Sheboygan | 9.45 1.50 10.50 6.06
+61.7 | Haven | - - - -
+66.4 | Cleveland | 10.00 2.03 11.06 6.25
+71.9 | Newton | - - - 6.33
+79.2 | Manitowoc | 10.25 2.21 11.24 6.59
+86.8 | Francis Creek | - - - 7.11
+94.1 | Maribel | - - - 7.22
+99.1 | Denmark | 10.52 2.42 11.47 7.31
+107.2 | Bellevue | - - - -
+116.0 | Green Bay | 11.25 3.05 12.10 8.00
+
+@table t96s T96 Milwaukee - Sheboygan - Manitowoc - Green Bay
+@cols 212 306 214 168 120
+@days daily exSun exSun Sun exSun
+@start 1.20a 7.00a 11.00a 4.00p 3.55p
+@name 214 Peninsula 400
+@name 168 Shoreland 400
+@section A C
+0.0 | Green Bay | 1.20 . 11.00 4.00 3.55
+8.8 | Bellevue | - . - - 4.10
+16.9 | Denmark | 1.47 . 11.20 4.20 4.21
+21.9 | Maribel | - . - - 4.29
+29.2 | Francis Creek | - . - - 4.39
+36.8 | Manitowoc | 2.20 7.00 11.41 4.44 5.05
+44.1 | Newton | - - - - 5.15
+49.6 | Cleveland | - 7.17 - 4.59 5.24
+54.3 | Haven | - - - - 5.32
+61.3 | Sheboygan | 3.10 7.35 12.10 5.18 5.55
+71.1 | Oostburg | - 7.50 - - -
+75.1 | Cedar Grove | - 7.57 - 5.37 -
+80.2 | Belgium | - 8.05 - - 6.26
+88.3 | Port Washington | 3.55 8.17 12.37 5.55 6.40
+116.0 | Milwaukee | 4.40 8.50 1.10 6.30 7.25
+
+@table t97w T97 Watersmeet - Ironwood
+@cols M53
+@days Tue,Thu,Sat
+@start 7.30a
+@section A C
+0.0 | Watersmeet | 7.30
+8.5 | Beaton | 8.00
+10.9 | Stickley | 8.10
+14.6 | Thayer | 8.25
+25.8 | Wellington | 9.15
+30.0 | Marenisco | 10.15
+36.7 | Hartleys | 10.42
+40.4 | Ross Siding | 10.55
+45.8 | Wakefield | 11.45
+47.5 | Verona | -
+49.0 | Ramsay | 12.01
+51.5 | Bessemer | 12.25
+54.0 | Siemens | 12.40
+57.8 | Ironwood | 1.00
+
+@table t97e T97 Watersmeet - Ironwood
+@cols M52
+@days Mon,Wed,Fri
+@start 10.25a
+@section A C
+0.0 | Ironwood | 10.25
+3.8 | Siemens | -
+6.3 | Bessemer | 10.50
+8.8 | Ramsay | 11.05
+10.3 | Verona | 11.15
+12.0 | Wakefield | 12.15
+17.4 | Ross Siding | 12.30
+21.1 | Hartleys | 12.45
+27.8 | Marenisco | 1.30
+32.0 | Wellington | 1.50
+43.2 | Thayer | 2.30
+46.9 | Stickley | 2.42
+49.3 | Beaton | -
+57.8 | Watersmeet | 3.30
+
+@table t98w T98 Manitowoc - Kaukauna - Appleton Junction
+@cols 109 109-s
+@days exSun Sun
+@start 5.40p 6.50p
+@section A C
+0.0 | Manitowoc | 5.40 .
+6.4 | Branch | 5.51 .
+9.3 | Whitelaw | 5.57 .
+11.3 | Cato | 6.02 .
+13.1 | Grimms | 6.06 .
+15.6 | Reedsville | 6.12 .
+21.6 | Brillion | 6.20 .
+26.0 | Forest Junction | 6.28 .
+29.4 | Dundas | 6.35 .
+34.7 | Kaukauna | 6.50 6.50
+36.2 | Combined Locks | 6.54 6.54
+38.7 | Kimberly | 7.00 7.00
+42.2 | Appleton | - -
+43.6 | Appleton Junction | 7.15 7.15
+
+@table t98e T98 Manitowoc - Kaukauna - Appleton Junction
+@cols 108 108-s 116
+@days exSun Sun exSun
+@start 10.33a 10.33a 3.00p
+@section A C
+0.0 | Appleton Junction | 10.33 10.33 3.00
+1.4 | Appleton | - - 3.05
+4.9 | Kimberly | 10.48 10.48 3.13
+7.4 | Combined Locks | 10.54 10.54 3.19
+8.9 | Kaukauna ar | - 11.05 3.23
+8.9 | Kaukauna lv | 11.05 . 3.30
+14.2 | Dundas | 11.15 . 3.41
+17.6 | Forest Junction | 11.22 . 3.48
+22.0 | Brillion | 11.30 . 3.58
+28.0 | Reedsville | 11.39 . 4.10
+30.5 | Grimms | 11.44 . 4.15
+32.3 | Cato | 11.48 . 4.19
+34.3 | Whitelaw | 11.52 . 4.24
+37.2 | Branch | 11.57 . 4.30
+43.6 | Manitowoc | 12.08 . 4.40
+
+@table t99w T99 Fond du Lac - Wisconsin Rapids - Marshfield
+@cols 9
+@days exSun
+@start 6.50p
+@section A C
+0.0 | Fond du Lac | 6.50
+9.9 | Eldorado | 7.06
+12.4 | Rosendale | 7.11
+15.1 | West Rosendale | 7.16
+21.0 | Ripon | 7.27
+27.1 | Green Lake | 7.38
+36.1 | Princeton | 7.53
+45.9 | Neshkoro | 8.11
+48.4 | Bannerman | 8.16
+54.8 | Wautoma | 8.28
+62.2 | Wild Rose | 8.42
+72.8 | Almond | 9.03
+78.3 | Bancroft | 9.13
+89.9 | Kellner | 9.29
+96.6 | Wisconsin Rapids | 9.43
+105.9 | Vesper | 10.00
+111.1 | Arpin | 10.11
+122.3 | Marshfield | 10.30
+
+@table t99e T99 Fond du Lac - Wisconsin Rapids - Marshfield
+@cols 10
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Marshfield | 7.00
+11.2 | Arpin | 7.22
+16.4 | Vesper | 7.33
+25.7 | Wisconsin Rapids | 7.52
+32.4 | Kellner | 8.05
+44.0 | Bancroft | 8.24
+49.5 | Almond | 8.35
+60.1 | Wild Rose | 8.53
+67.5 | Wautoma | 9.05
+73.9 | Bannerman | 9.16
+76.4 | Neshkoro | 9.22
+86.2 | Princeton | 9.42
+95.2 | Green Lake | 10.00
+101.3 | Ripon | 10.12
+107.2 | West Rosendale | 10.24
+109.9 | Rosendale | 10.29
+112.4 | Eldorado | 10.36
+122.3 | Fond du Lac | 11.00
+
+@table t100w T100 Powers - Iron River
+@cols 9
+@days daily
+@start 10.10p
+@section A C
+0.0 | Powers | 10.10
+4.3 | Hermansville | 10.18
+12.1 | Waucedah | 10.31
+18.6 | Vulcan | 10.42
+20.9 | Norway | 10.46
+24.6 | Quinnesec | 10.53
+28.9 | Iron Mountain | 11.01
+29.9 | Antoine | 11.03
+35.9 | Spread Eagle | 11.13
+41.0 | Commonwealth | 11.23
+41.7 | Florence | 11.25
+48.9 | Stager | 11.38
+56.5 | Pentoga | -
+61.5 | Scott Lake | 11.59
+65.6 | Caspian | 12.06
+66.8 | Stambaugh | 12.08
+67.7 | Iron River | 12.10
+
+@table t100e T100 Powers - Iron River
+@cols 14
+@days daily
+@start 6.45a
+@section A C
+0.0 | Iron River | 6.45
+0.9 | Stambaugh | 6.47
+2.1 | Caspian | 6.49
+6.2 | Scott Lake | 6.56
+11.2 | Pentoga | -
+18.8 | Stager | 7.18
+26.0 | Florence | 7.31
+26.7 | Commonwealth | 7.32
+31.8 | Spread Eagle | 7.40
+37.8 | Antoine | 7.50
+38.8 | Iron Mountain | 7.55
+43.1 | Quinnesec | 8.03
+46.8 | Norway | 8.10
+49.1 | Vulcan | 8.14
+55.6 | Waucedah | 8.25
+63.4 | Hermansville | 8.37
+67.7 | Powers | 8.50

@@ -1,0 +1,104 @@
+# Chicago & North Western, Official Guide, May 1948, pages 798 - 804 (Brendan's images, 30 Dec 2026), Tables 5, 6, 7, 10 - 16
+= T05 Chicago - Sioux City (Carroll - Sioux City by Wall Lake and Onawa)
+0 Carroll;3.8 Maple River;11.4 Breda;17.2 Carnarvon;20.9 Wall Lake;29.9 Odebolt;35.5 Arthur;42.3 Ida Grove;49.3 Battle Creek;58.0 Danbury;64.3 Mapleton;73.2 Castana;78.2 Turin;85.0 Onawa;93.0 Whiting;101.3 Sloan;107.3 Salix;114.8 Sergeant Bluff;122.2 Sioux City
+> t05n
+215 S a: @Carroll 7.00 7.15 7.29 7.38 7.55 8.10 8.20 8.35 8.47 9.01 9.14 9.28 9.40 9.55/10.04 10.16 10.28 10.38 10.49 11.05
+> t05s up
+216 S p: @Carroll 7.25 7.12 6.50 6.35 6.20 5.50 5.38 5.27 5.14 5.00 4.48 4.35 4.25 4.08/4.13 3.56 3.43 3.29 3.18 3.05
+= T07 Jewell - Wall Lake - Sioux City (Tables 7 and 5: Nos. 217, 218)
+0 Jewell;8.2 Stanhope;15.0 Stratford;24.1 Dayton;29.8 Harcourt;35.8 Gowrie;41.5 Farnhamville;48.9 Lohrville;58.1 Lake City;65.9 Auburn;73.5 Carnarvon;77.2 Wall Lake;81.6 Lake View;90.7 Sac City;99.0 Early;107.0 Schaller;113.5 Galva;122.4 Holstein;129.5 Cushing;135.4 Correctionville;141.5 Pierson;148.3 Kingsley;157.1 Moville;163.8 Lawton;169.2 Bronson;177.1 Sergeant Bluff;184.5 Sioux City
+> t07w
+217 S a: @Jewell 7.20 7.33 7.44 8.01 8.11 8.21 8.31 8.43 8.59 9.12 9.25 9.32/9.37 9.46 10.00 10.13 10.26 10.37 10.53 11.04 11.14 11.25 11.36 11.50 12.04 12.16 12.31/12.32 12.45
+> t07e up
+218 S p: @Jewell 8.30 8.13 8.00 7.42 7.31 7.20 7.07 6.54 6.36 6.22 6.08 5.55/6.00 5.43 5.28 5.15 5.02 4.51 4.37 4.23 4.13 4.02 3.50 3.36 3.23 3.12 2.58 2.45
+= T05b Missouri Valley - Sioux City (Nos. 11 and 22; the others of Table 5 are the trains of Table 11)
+0 Missouri Valley;5.9 California Junction;10.3 Modale;16.6 Mondamin;23.1 River Sioux;32.1 Blencoe;38.7 Onawa;46.7 Whiting;55.0 Sloan;61.0 Salix;68.5 Sergeant Bluff;75.9 Sioux City
+> t05bn
+11 D a: @Missouri Valley 6.45 - - - - - 7.32 7.44 7.55 8.04 8.13 8.30
+> t05bs up
+22 D p: Sioux City 8.00;Onawa 8.40;Missouri Valley 9.25
+= T06 Wall Lake - Missouri Valley
+0 Wall Lake;10.1 Boyer;16.5 Kiron;22.9 Schleswig;31.5 Ricketts;40.9 Ute;46.9 Soldier;53.2 Moorhead;60.7 Pisgah;71.4 Mondamin;77.7 Modale;82.1 California Junction;88.0 Missouri Valley
+> t06s
+57 Mon,Sat a: @Wall Lake 8.15 8.50 9.10 9.35 10.00 10.30 10.45
+M53 Tue,Sat a: @Moorhead 11.45 12.15 1.00
+M56 Tue,Sat p: @Mondamin 2.20 2.40 2.55 3.20
+> t06n up
+58 Mon,Sat a: @Wall Lake 3.00 2.30 2.00 1.30 12.45 12.00 11.35
+M52 Tue,Sat a: @Moorhead 11.10 10.40 10.10
+M59 Tue,Sat a: @Mondamin 9.20 9.05 8.50 8.25
+= T10 Chicago - Omaha
+0 Chicago;3.6 Kedzie;8.6 Oak Park;10.4 Maywood;24.9 Wheaton;30.0 West Chicago;35.5 Geneva;40.6 La Fox;44.0 Elburn;50.6 Maple Park;55.4 Cortland;58.3 De Kalb;64.3 Malta;69.7 Creston;74.8 Rochelle;83.7 Ashton;88.0 Franklin Grove;92.9 Nachusa;97.9 Dixon;104.3 Nelson;109.5 Sterling;118.6 Round Grove;123.8 Morrison;138.1 Clinton;147.6 Low Moor;157.1 De Witt;162.9 Grand Mound;168.7 Calamus;172.8 Wheatland;177.8 Lowden;184.8 Clarence;189.8 Stanwood;195.0 Mechanicsville;201.9 Lisbon;203.3 Mount Vernon;219.4 Cedar Rapids;227.7 Fairfax;234.4 Norway;238.5 Watkins;243.8 Blairstown;248.9 Luzerne;254.0 Belle Plaine;260.4 Chelsea;270.7 Tama;277.8 Montour;281.0 Le Grand;289.1 Marshalltown;296.4 Lamoille;303.2 State Center;311.1 Colo;318.2 Nevada;326.7 Ames;330.0 Ontario;333.1 Jordan;340.2 Boone;348.4 Ogden;354.6 Beaver;359.5 Grand Junction;366.4 Jefferson;375.3 Scranton;380.1 Ralston;385.1 Glidden;392.7 Carroll;402.6 Arcadia;405.6 West Side;411.6 Vail;420.3 Denison;427.7 Arion;429.7 Dow City;437.6 Dunlap;447.3 Woodbine;455.3 Logan;463.7 Missouri Valley;467.8 Loveland;472.9 Honey Creek;478.2 Crescent;485.1 Council Bluffs;486.5 Council Bluffs Transfer;487.9 Omaha
+> t10w
+13 D a Utahn: Chicago 9.15;Oak Park 9.31;Geneva 10.03;De Kalb 10.35;Rochelle 10.55;Dixon 11.25;Sterling 11.45;Morrison 12.07;Clinton 12.31/12.45;De Witt 1.09;Mount Vernon 1.57;Cedar Rapids 2.35;Belle Plaine 3.25;Tama 3.43;Marshalltown 4.10;Nevada 4.42;Ames 5.00;Boone 5.40;Jefferson 6.12;Carroll 6.45;Denison 7.20;Missouri Valley 8.40;Council Bluffs 9.10;Council Bluffs Transfer 9.25;Omaha 9.45
+1 D p Los Angeles Limited: Chicago 12.01;Clinton 2.16/2.25;Cedar Rapids 3.45;Boone 6.05;Council Bluffs 8.45;Omaha 9.00
+25 S p: Chicago 4.05;Geneva 4.47;La Fox 4.54;Elburn 4.59;Maple Park 5.08;Cortland 5.14;De Kalb 5.28;Malta 5.37;Creston 5.44;Rochelle 5.52;Ashton 6.03;Franklin Grove 6.09;Nachusa 6.24;Dixon 6.34;Nelson 6.43;Sterling 6.54;Round Grove 7.03;Morrison 7.12;Clinton 7.35
+111 D p City of Denver: Chicago 5.00;Clinton 7.02;Cedar Rapids 8.15;Marshalltown 9.20;Ames 9.54;Boone 10.10;Council Bluffs 12.17;Council Bluffs Transfer 12.21;Omaha 12.30
+105 D p City of Portland: Chicago 6.00;Dixon 7.28;Sterling 7.40;Clinton 8.07;Cedar Rapids 9.25;Tama 10.15;Boone 11.30;Carroll 12.20;Council Bluffs 1.55;Omaha 2.10
+103 D p City of Los Angeles: Chicago 7.15;Clinton 9.27;Cedar Rapids 10.40;Ames 12.16;Boone 12.35;Omaha 3.00
+101 D p City of San Francisco: Chicago 7.30;Clinton 9.42;Cedar Rapids 10.55;Ames 12.31;Boone 12.50;Omaha 3.15
+27 D p San Francisco Overland: Chicago 8.00;Clinton 10.15/10.25;Cedar Rapids 11.46;Boone 2.05;Council Bluffs 5.10;Omaha 5.30
+21 D p Pacific: Chicago 8.10;Oak Park 8.23;Clinton 10.40/10.50;Mount Vernon 11.59;Cedar Rapids 12.30;Marshalltown 2.10;Ames 3.05;Boone 3.45;Carroll 4.50;Denison 5.30;Missouri Valley 6.45;Council Bluffs 7.30;Omaha 8.00
+23 D p Gold Coast: Chicago 8.30;Geneva 9.11;De Kalb 9.45;Rochelle 10.00;Dixon 10.23;Sterling 10.34;Morrison 10.50;Clinton 11.10/11.20;Wheatland 11.59;Stanwood 12.16;Cedar Rapids 1.00;Belle Plaine 1.50;Tama 2.10;Marshalltown 2.40;Ames 3.45;Boone 4.30;Jefferson 5.04;Carroll 5.40;Denison 6.28;Council Bluffs 8.10;Omaha 8.40
+15 X p: Chicago 11.01;West Chicago 11.41;Geneva 11.51;Elburn 12.04;Maple Park 12.12;De Kalb 12.38;Rochelle 1.03;Dixon 1.48;Sterling 2.30;Morrison 3.00;@Clinton 3.40/3.55 4.15 4.35 4.48 5.01 5.12 5.25 5.38 5.53 6.05 6.18 6.33 7.00/7.30 7.51 8.02 8.10 8.19 8.27 8.40 8.50 9.10 9.20 9.26 9.45 9.56 10.09 10.20 10.40 11.05 11.13 11.23 11.55 12.10 12.18 12.28 12.40 12.53 1.01 1.10 1.33 1.54 2.00 2.10 2.27 2.41 2.45 2.58 3.13 3.25 3.40 3.48 3.56 4.03 4.20 4.30 4.50
+> t10e up
+26 S a: Clinton 4.20;Morrison 4.40;Round Grove 4.46;Sterling 5.00;Nelson 5.07;Dixon 5.18;Nachusa 5.28;Franklin Grove 5.35;Ashton 5.42;Rochelle 5.55;Creston 6.03;Malta 6.10;De Kalb 6.20;Cortland 6.28;Maple Park 6.35;Elburn 6.53;La Fox 6.59;Geneva 7.08;Oak Park 7.57;Chicago 8.20
+112 D a City of Denver: Omaha 1.45;Council Bluffs 1.55;Boone 4.00;Ames 4.15;Marshalltown 4.48;Cedar Rapids 5.55;Clinton 7.15;Sterling 7.41;Dixon 7.51;Oak Park 9.15;Chicago 9.35
+104 D a City of Los Angeles: Omaha 2.50;Boone 5.05;Cedar Rapids 6.55;Clinton 8.15;Chicago 10.45
+102 D a City of San Francisco: Omaha 3.00;Boone 5.15;Cedar Rapids 7.05;Clinton 8.25;Chicago 10.45
+106 D a City of Portland: Omaha 3.35;Council Bluffs 3.45;Carroll 5.09;Boone 6.00;Ames 6.18;Marshalltown 6.56;Tama 7.15;Cedar Rapids 8.10;Clinton 9.25/9.30;Chicago 11.50
+28 D a San Francisco Overland: Omaha 3.40;Council Bluffs 3.55;Boone 6.30;Cedar Rapids 8.38;Clinton 10.05/10.15;Chicago 1.00
+2 D a Los Angeles Limited: Omaha 4.55;Council Bluffs 5.05;Boone 7.40;Cedar Rapids 9.55;Clinton 11.35/11.45;Chicago 2.35
+16 S a: Boone 11.30;Ames 11.55;Nevada 12.10;Marshalltown 12.57;Tama 1.25;Belle Plaine 1.45;Cedar Rapids 2.45;Mount Vernon 3.09;De Witt 4.10;Clinton 4.45/5.00;Morrison 5.20;Sterling 6.00;Dixon 6.20;Rochelle 6.45;De Kalb 7.20;Geneva 7.50;Oak Park 8.35;Chicago 9.00
+14 D a Utahn: Omaha 8.30;Council Bluffs Transfer 8.40;Council Bluffs 8.55;Missouri Valley 9.25;Woodbine 9.41;Denison 10.11;Carroll 10.44;Jefferson 11.11;Boone 11.50;Ames 12.10;Nevada 12.22;Marshalltown 12.55;Tama 1.15;Belle Plaine 1.33;Cedar Rapids 2.30;Mount Vernon 2.54;De Witt 3.43;Clinton 4.20/4.30;Morrison 4.48;Sterling 5.04;Dixon 5.17;Rochelle 5.43;De Kalb 6.03;Geneva 6.25;Oak Park 7.10;Chicago 7.30
+24 D p Gold Coast: Omaha 7.50;Council Bluffs 8.05;Carroll 9.50;Boone 11.00;Ames 11.25;Nevada 11.36;Marshalltown 12.15;Tama 12.39;Belle Plaine 12.58;Cedar Rapids 2.00;Clinton 3.50/4.00;De Kalb 5.44;Geneva 6.26;Oak Park 7.10;Chicago 7.30
+22 D p Pacific: Omaha 8.45;Council Bluffs 9.00;Missouri Valley 9.35;Denison 10.19;Carroll 10.50;Jefferson 11.18;Boone 12.01;Ames 12.20;Cedar Rapids 2.40;Clinton 4.35/4.45;De Kalb 6.20;Oak Park 7.52;Chicago 8.15
+= T11 Minneapolis - Sioux City - Omaha
+0 Minneapolis;10.6 St. Paul;16.8 Mendota;29.2 Savage;38.8 Shakopee;44.6 Merriam;48.1 Mudbaden;49.6 Jordan;57.1 Belle Plaine;61.5 Blakeley;68.2 Henderson;72.8 Le Sueur;78.9 Ottawa;83.2 St. Peter;86.3 Kasota;94.8 Mankato;107.0 Lake Crystal;117.8 Madelia;124.2 Grogan;129.5 St. James;137.5 Butterfield;144.8 Mountain Lake;151.0 Bingham Lake;155.6 Windom;161.2 Wilder;167.8 Heron Lake;171.1 Miloma;177.8 Brewster;186.2 Worthington;203.8 Sibley;220.0 Sheldon;227.9 Hospers;236.1 Alton;252.1 Le Mars;277.2 Sioux City;291.6 Salix;297.5 Sloan;305.8 Whiting;314.4 Onawa;320.4 Blencoe;329.4 River Sioux;336.5 Mondamin;342.2 Modale;346.6 California Junction;353.1 Missouri Valley;374.5 Council Bluffs;375.9 Council Bluffs Transfer;377.3 Omaha
+> t11s
+209 D p: @Minneapolis 10.15 11.00 - 11.33 11.47 - 12.01 - 12.16 12.24 12.34 12.46 12.55 1.07 1.13 1.28/1.50 2.11 2.34 - 3.00 3.16 3.28 3.42 3.53 4.02 4.21 4.30 4.40 5.20 5.49 6.26 6.38 6.53 7.20 8.15
+201 D p: Minneapolis 9.15;St. Paul 9.55;Mankato 11.50/12.05;St. James 12.55;Worthington 2.20;Sibley 2.42;Sheldon 3.05;Sioux City 4.30/5.00;Onawa 5.45;Council Bluffs 7.10;Council Bluffs Transfer 7.28;Omaha 7.45
+203 D a: @Minneapolis 9.30 10.10 10.25 10.42 10.55 11.01 - - 11.16 11.21 11.30 11.38 11.45 11.55 11.59 12.10/12.30 12.48 1.07 1.14 1.25 1.40 1.50 1.58 2.08 2.17 2.25 2.34 2.44 3.10 3.35 4.05 4.15 4.30 4.50 5.35/6.05 - - - 6.50 - - - - - - 8.08 8.20 8.35
+> t11n up
+204 D a: @Minneapolis 8.15 7.40 7.18 7.04 6.52 6.42 6.38 6.37 - - 6.15 6.08 5.58 5.52 5.42 5.20/5.30 5.05 4.52 4.41 4.35 4.23 4.10 3.59 3.52 3.40 3.32 3.24 - 3.05 2.30 2.05 - 1.40 1.15 12.01/12.35 - - - 11.15 11.03 10.51 10.40 10.30 - 10.15 9.25 9.15 9.00
+210 D p: @Minneapolis 7.35 7.00 - 6.27 6.13 - 5.55 - 5.44 5.36 5.27 5.20 - 5.02 4.55 4.09/4.40 3.50 3.32 - 3.10 2.50 2.38 2.28 2.20 2.05 1.55 1.44 1.35 1.25 12.42 12.15 11.57 11.45 11.20 10.35
+202 D p: Omaha 10.25;Council Bluffs Transfer 10.35;Council Bluffs 10.45;Missouri Valley 11.30;Onawa 12.22;Sioux City 1.05/1.20;Sheldon 2.40;Worthington 3.35;St. James 4.55;Mankato 5.35/5.45;St. Paul 7.45;Minneapolis 8.20
+= T12 St. James - Currie (Tables 11 and 12)
+0 St. James;8.0 Butterfield;15.3 Mountain Lake;21.5 Bingham Lake;27.9 Delft;35.5 Jeffers;42.0 Storden;47.7 Westbrook;53.6 Dovray;59.8 Currie
+> t12w
+M61 A a: @St. James 8.00 8.25 8.45 9.05/9.30 9.55 10.15 10.40 11.10 11.30 11.50
+> t12e up
+M60-a B a: @Bingham Lake 10.50 10.30 10.05 9.40 9.15 8.50 8.30
+M60-b B a: @St. James 12.01 11.30 10.50 10.20
+= T14 Worthington - Pipestone (Tables 11 and 14)
+0 Worthington;8.4 Brewster;15.1 Miloma;18.4 Heron Lake;26.6 Dundee;38.2 Avoca;44.5 Slayton;49.6 Hadley;54.6 Lake Wilson;62.5 Woodstock;73.4 Pipestone
+> t14w
+M70 A a: @Worthington 8.00 8.25 8.40 8.55
+M71 A a: @Heron Lake 9.30 9.50 10.25 11.30 11.45 12.05 12.30 12.55
+> t14e up
+M72 B a: @Heron Lake 11.15 11.01 10.30 10.10 9.35 9.20 8.55 8.30
+M73 B p: @Worthington 1.05 12.45 12.20 12.10
+= T15 St. James - Madelia - Fairmont (Tables 11 and 15)
+0 St. James;11.7 Madelia;21.3 Lewisville;27.9 Truman;34.2 Northrop;39.9 Fairmont
+> t15s
+M50 S a: @St. James 7.00 7.25
+M51 S a: @Madelia 8.00 8.35 9.15 9.30 9.45
+> t15n up
+M52 S p: @Madelia 2.10 1.45 1.20 12.50 12.30
+M53 S p: @St. James 3.00 2.35
+= T16 Worthington - Sioux Falls - Mitchell
+0 Worthington;11.8 Rushmore;18.6 Adrian;26.1 Magnolia;32.7 Luverne;41.1 Beaver Creek;45.0 Manley;46.8 Valley Springs;53.3 Brandon;61.9 Sioux Falls;68.5 Ellis;76.1 Hartford;82.9 Humboldt;90.0 Montrose;101.5 Salem;111.0 Spencer;116.3 Farmer;123.0 Fulton;133.9 Mitchell
+> t16w
+81 S p: @Worthington 3.15 3.35 3.47 3.59 4.20 4.32 4.37 4.40 4.50 5.15/5.45 5.58 6.12 6.24 6.40 7.30 7.50 7.58 8.10 8.30
+83 D a: @Worthington 5.05 5.27 5.42 5.56 6.30 6.46 - 6.59 7.12 7.30
+> t16e up
+80 S a: @Worthington 2.30 2.06 1.52 1.37 1.25 1.07 1.01 12.57 12.45 11.55/12.30 11.35 11.20 11.10 10.52 10.30 9.58 9.50 9.40 9.20
+82 D p: @Worthington 1.05 12.39 12.24 12.07 11.50 11.30 - 11.18 11.05 10.50
+= T13 Ames - Des Moines
+0 Ames;6.0 Kelley;10.6 Slater;12.0 Sheldahl;16.3 Polk City Junction;23.5 Ankeny;28.0 Saylor;34.5 Des Moines
+> t13s
+59 D p: @Ames 11.45 11.58 12.04 12.06 12.12 12.23 - 12.45
+53 D a: @Ames 5.40 5.54 6.02 6.05 6.13 6.25 - 6.50
+> t13n up
+50 D a: @Ames 2.40 2.27 2.19 2.17 - 2.01 1.54 1.40
+56 D p: @Ames 10.25 10.13 10.07 10.05 - 9.49 - 9.30

@@ -1,0 +1,541 @@
+# written by tools/cnw_gen/gen.py
+
+@table t50w T50 Sioux City - Hawarden - Huron
+@cols 1 23
+@days exSun exSun
+@start 1.30a 3.20p
+@note motor 1 23
+@section A C
+0.0 | Sioux City | 1.30 3.20
+18.3 | Merrill | - 3.55
+25.0 | Brunsville | 2.12 4.06
+31.5 | Craig | 2.22 4.17
+36.7 | McNally | - 4.27
+43.1 | Hawarden ar | 2.47 4.45
+43.1 | Hawarden lv | 2.52 4.50
+51.7 | Alcester | 3.12 5.10
+60.5 | Beresford | 3.30 5.27
+70.7 | Centerville | 3.52 5.45
+77.3 | Hooker | 4.03 5.56
+83.8 | Hurley | 4.15 6.08
+92.7 | Parker | 4.32 6.24
+100.3 | Monroe | 4.48 6.41
+109.0 | Canistota | 5.05 6.56
+119.1 | Salem ar | - 7.10
+119.1 | Salem lv | 5.25 7.40
+125.2 | Unityville | 5.35 7.50
+131.2 | Canova | 5.46 8.00
+141.3 | Vilas | 6.03 8.16
+146.1 | Argonne | 6.10 8.23
+153.8 | Carthage | 6.23 8.36
+160.7 | Esmond | 6.35 8.48
+169.3 | Iroquois | 6.50 9.10
+178.6 | Cavour | 7.06 9.22
+187.4 | Huron | 7.20 9.40
+
+@table t50e T50 Sioux City - Hawarden - Huron
+@cols 2 24
+@days exSun exSun
+@start 8.40p 8.00a
+@note motor 2 24
+@section A C
+0.0 | Huron | 8.40 8.00
+8.8 | Cavour | - 8.15
+18.1 | Iroquois | 9.18 8.33
+26.7 | Esmond | - 8.48
+33.6 | Carthage | 9.48 9.00
+41.3 | Argonne | - 9.13
+46.1 | Vilas | 10.12 9.23
+56.2 | Canova | 10.30 9.38
+62.2 | Unityville | - 9.47
+68.3 | Salem | 11.05 10.15
+78.4 | Canistota | 11.21 10.33
+87.1 | Monroe | 11.36 10.46
+94.7 | Parker | 11.52 10.59
+103.6 | Hurley | 12.08 11.12
+110.1 | Hooker | - 11.23
+116.7 | Centerville | 12.34 11.35
+126.9 | Beresford | 1.00 11.55
+135.7 | Alcester | 1.15 12.12
+144.3 | Hawarden ar | 1.30 -
+144.3 | Hawarden lv | 1.35 12.30
+150.7 | McNally | - 12.42
+155.9 | Craig | 2.01 12.52
+162.4 | Brunsville | 2.12 1.03
+169.1 | Merrill | - 1.14
+187.4 | Sioux City | 3.05 2.00
+
+@table t50bn T50b Huron - Aberdeen - Oakes
+@cols M1
+@days exSun
+@start 9.15a
+@section A C
+0.0 | Huron | 9.15
+12.4 | Broadland | 9.45
+22.2 | Hitchcock | 10.05
+32.6 | Crandon | 10.25
+40.4 | Redfield | 11.01
+50.4 | Athol | 11.20
+60.6 | Northville | 11.40
+66.6 | Mansfield | 11.55
+74.0 | Rudolph | -
+82.6 | Aberdeen | 1.05
+91.1 | Ordway | 1.25
+96.8 | Columbia | 1.40
+108.5 | Houghton | 2.10
+117.2 | Hecla | 2.30
+126.1 | Ludden | 2.50
+138.1 | Oakes | 3.15
+
+@table t50bs T50b Huron - Aberdeen - Oakes
+@cols M2
+@days exSun
+@start 12.45p
+@section A C
+0.0 | Oakes | 12.45
+12.0 | Ludden | 1.10
+20.9 | Hecla | 1.35
+29.6 | Houghton | 2.10
+41.3 | Columbia | 2.40
+47.0 | Ordway | 2.55
+55.5 | Aberdeen | 3.45
+64.1 | Rudolph | 4.10
+71.5 | Mansfield | 4.29
+77.5 | Northville | 4.45
+87.7 | Athol | 5.10
+97.7 | Redfield | 5.50
+105.5 | Crandon | 6.05
+115.9 | Hitchcock | 6.25
+125.7 | Broadland | 6.45
+138.1 | Huron | 7.20
+
+@table t50cs T50c Centerville - Yankton
+@cols M37
+@days exSun
+@start 6.15a
+@section A C
+0.0 | Centerville | 6.15
+10.5 | Wakonda | 6.42
+28.5 | Yankton | 7.40
+
+@table t50cn T50c Centerville - Yankton
+@cols M38
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Yankton | 9.00
+18.0 | Wakonda | 9.46
+28.5 | Centerville | 10.15
+
+@table t53n T53 Omaha - Emerson - Sioux City
+@cols 10
+@days daily
+@start 6.20p
+@section A C
+0.0 | Omaha (Webster Street) | 6.20
+16.0 | Fort Calhoun | 6.50
+24.8 | Blair | 7.07
+34.9 | Herman | 7.21
+42.0 | Tekamah | 7.35
+51.2 | Craig | 7.51
+57.8 | Oakland | 8.05
+64.6 | Lyons | 8.17
+72.2 | Bancroft | 8.30
+81.8 | Pender | 8.46
+94.3 | Emerson | 9.15
+106.9 | Hubbard | 9.38
+111.2 | Coburn | 9.45
+116.3 | Dakota City | 9.53
+119.5 | South Sioux City | 9.58
+123.4 | Sioux City | 10.15
+
+@table t53s T53 Omaha - Emerson - Sioux City
+@cols 9
+@days daily
+@start 8.30a
+@section A C
+0.0 | Sioux City | 8.30
+3.9 | South Sioux City | 8.45
+7.1 | Dakota City | 8.51
+12.2 | Coburn | -
+16.5 | Hubbard | 9.07
+29.1 | Emerson | 9.40
+41.6 | Pender | 10.03
+51.2 | Bancroft | 10.20
+58.8 | Lyons | 10.33
+65.6 | Oakland | 10.46
+72.2 | Craig | 10.59
+81.4 | Tekamah | 11.20
+88.5 | Herman | 11.32
+98.6 | Blair | 11.53
+107.4 | Fort Calhoun | 12.09
+123.4 | Omaha (Webster Street) | 12.45
+
+@table t54s T54 Carroll - Audubon
+@cols M417
+@days Tue,Thu,Sat
+@start 10.30a
+@section A C
+0.0 | Carroll | 10.30
+8.6 | Halbur | -
+17.3 | Manning | 12.15
+24.8 | Gray | 12.40
+30.4 | Ross | 1.00
+34.6 | Audubon | 1.15
+
+@table t54n T54 Carroll - Audubon
+@cols M416
+@days Tue,Thu,Sat
+@start 2.15p
+@section A C
+0.0 | Audubon | 2.15
+4.2 | Ross | 2.35
+9.8 | Gray | 3.00
+17.3 | Manning | 3.45
+26.0 | Halbur | -
+34.6 | Carroll | 5.00
+
+@table t54bs T54b Carroll - Harlan
+@cols M515
+@days Mon,Wed,Fri
+@start 11.15a
+@section A C
+0.0 | Carroll | 11.15
+8.6 | Halbur | -
+17.3 | Manning ar | 12.25
+17.3 | Manning lv | 12.45
+22.8 | Botna | 1.10
+28.9 | Irwin | 1.40
+34.8 | Kirkman | 2.00
+41.1 | Harlan | 2.15
+
+@table t54bn T54b Carroll - Harlan
+@cols M514
+@days Mon,Wed,Fri
+@start 4.00p
+@section A C
+0.0 | Harlan | 4.00
+6.3 | Kirkman | 4.20
+12.2 | Irwin | 4.45
+18.3 | Botna | 5.00
+23.8 | Manning ar | 5.30
+23.8 | Manning lv | 5.45
+32.5 | Halbur | -
+41.1 | Carroll | 7.00
+
+@table t55w T55 Clinton - Anamosa
+@cols M143
+@days Tue,Thu,Sat
+@start 8.00a
+@section A C
+0.0 | Clinton | 8.00
+2.6 | Lyons | 8.20
+12.8 | Andover | 8.55
+17.2 | Bryant | 9.25
+24.6 | Charlotte | 10.05
+28.7 | Petersville | 10.25
+38.1 | Maquoketa | 11.35
+49.6 | Monmouth | 12.20
+56.8 | Onslow | 12.50
+60.8 | Center Junction | 1.05
+71.4 | Anamosa | 1.45
+
+@table t55e T55 Clinton - Anamosa
+@cols M144
+@days Mon,Wed,Fri
+@start 10.30a
+@section A C
+0.0 | Anamosa | 10.30
+10.6 | Center Junction | 11.05
+14.6 | Onslow | 11.55
+21.8 | Monmouth | 12.25
+33.3 | Maquoketa | 2.00
+42.7 | Petersville | 2.35
+46.8 | Charlotte | 3.15
+54.2 | Bryant | 3.45
+58.6 | Andover | 4.00
+68.8 | Lyons | 4.40
+71.4 | Clinton | 5.00
+
+@table t56w T56 Norfolk - Winner - Wood
+@cols 21 M409
+@days daily Sat
+@start 1.55p 1.20p
+@note motor 21
+@section A C
+0.0 | Norfolk | 1.55 .
+1.5 | Norfolk (Seventh Street) | 2.05 .
+7.0 | Hadar | 2.15 .
+14.5 | Pierce | 2.30 .
+23.3 | Foster | 2.45 .
+31.8 | Plainview | 3.05 .
+42.1 | Creighton | 3.25 .
+46.7 | Winnetoon | 3.33 .
+54.0 | Verdigre | 3.48 .
+65.2 | Niobrara | 4.08 .
+74.4 | Verdel | 4.23 .
+81.6 | Monowi | 4.35 .
+88.7 | Lynch | 4.47 .
+94.5 | Bristow | 4.59 .
+101.0 | Spencer | 5.13 .
+109.5 | Anoka | 5.30 .
+116.6 | Fairfax | 5.50 .
+121.3 | Bonesteel | 6.10 .
+129.0 | St. Charles | 6.25 .
+134.3 | Herrick | 6.39 .
+141.1 | Burke | 6.56 .
+149.2 | Gregory | 7.19 .
+153.8 | Dallas | 7.29 .
+164.3 | Colome | 7.47 .
+175.3 | Winner | 8.15 1.20
+187.7 | Witten | . 1.50
+195.6 | Mosher | . 2.20
+208.9 | Wood | . 2.50
+
+@table t56e T56 Norfolk - Winner - Wood
+@cols 22-n M408
+@days daily Sat
+@start 7.00a 3.50p
+@note motor 22-n
+@section A C
+0.0 | Wood | . 3.50
+13.3 | Mosher | . 4.20
+21.2 | Witten | . 4.50
+33.6 | Winner | 7.00 5.20
+44.6 | Colome | 7.25 .
+55.1 | Dallas | 7.45 .
+59.7 | Gregory | 8.00 .
+67.8 | Burke | 8.15 .
+74.6 | Herrick | 8.27 .
+79.9 | St. Charles | 8.38 .
+87.6 | Bonesteel | 8.55 .
+92.3 | Fairfax | 9.06 .
+99.4 | Anoka | 9.21 .
+107.9 | Spencer | 9.35 .
+114.4 | Bristow | 9.52 .
+120.2 | Lynch | 10.04 .
+127.3 | Monowi | 10.16 .
+134.5 | Verdel | 10.28 .
+143.7 | Niobrara | 10.45 .
+154.9 | Verdigre | 11.08 .
+162.2 | Winnetoon | 11.23 .
+166.8 | Creighton | 11.37 .
+177.1 | Plainview | 11.58 .
+185.6 | Foster | 12.14 .
+194.4 | Pierce | 12.31 .
+201.9 | Hadar | 12.44 .
+207.4 | Norfolk (Seventh Street) | 12.59 .
+208.9 | Norfolk | 1.10 .
+
+@table t57w T57 Missouri Valley - Fremont
+@cols M117
+@days Mon,Wed,Thu,Fri,Sat,Sun
+@start 4.30a
+@section A C
+0.0 | Missouri Valley | 4.30
+5.9 | California Junction | 4.45
+7.5 | Blair | 5.05
+14.3 | Kennard | 5.30
+23.4 | Arlington | 6.00
+31.3 | Fremont | 7.05
+
+@table t57e T57 Missouri Valley - Fremont
+@cols M144-f
+@days exSun
+@start 11.30p
+@section A C
+0.0 | Fremont | 11.30
+7.9 | Arlington | 11.50
+17.0 | Kennard | 12.20
+23.8 | Blair | 1.00
+25.4 | California Junction | 1.25
+31.3 | Missouri Valley | 1.45
+
+@table t58w T58 Omaha - Norfolk - Chadron - Casper
+@cols 13 21 613 M617
+@days daily daily exSun Mon,Wed,Fri
+@start 11.30p 9.30a 1.45p 7.00a
+@note motor 21 613
+@section A C
+0.0 | Omaha | 11.30 9.30 . .
+4.2 | South Omaha | - - . .
+14.0 | Irvington | - 10.02 . .
+20.4 | Bennington | - 10.16 . .
+24.2 | Washington | - 10.24 . .
+33.4 | Arlington | - 10.43 . .
+41.3 | Fremont | 1.00 11.10 . .
+50.5 | Nickerson | - 11.23 . .
+58.2 | Hooper | 1.27 11.38 . .
+65.5 | Scribner | 1.43 11.53 . .
+70.6 | Crowell | - - . .
+77.9 | West Point | 2.08 12.14 . .
+86.8 | Beemer | - 12.29 . .
+93.4 | Wisner | 2.43 12.41 . .
+101.0 | Pilger | 2.58 12.53 . .
+110.8 | Stanton | 3.12 1.08 . .
+122.2 | Norfolk ar | 3.40 1.25 . .
+122.2 | Norfolk lv | 4.05 . . .
+132.5 | Battle Creek | 4.22 . . .
+139.6 | Meadow Grove | 4.35 . . .
+145.0 | Tilden | 4.47 . . .
+151.9 | Oakdale | 5.01 . . .
+157.3 | Neligh | 5.14 . . .
+166.2 | Clearwater | 5.29 . . .
+176.3 | Ewing | 5.46 . . .
+189.1 | Inman | 6.04 . . .
+196.9 | O'Neill | 6.32 . . .
+205.1 | Emmet | 6.45 . . .
+214.9 | Atkinson | 7.03 . . .
+224.5 | Stuart | 7.21 . . .
+234.6 | Newport | 7.40 . . .
+245.8 | Bassett | 8.00 . . .
+@tz M
+254.9 | Long Pine ar | 7.15 . . .
+254.9 | Long Pine lv | 7.45 . . .
+263.3 | Ainsworth | 8.03 . . .
+273.9 | Johnstown | 8.17 . . .
+284.1 | Wood Lake | 8.38 . . .
+309.9 | Valentine | 9.20 . . .
+321.1 | Crookston | 9.40 . . .
+331.8 | Kilgore | 10.00 . . .
+339.7 | Nenzel | 10.15 . . .
+347.6 | Cody | 10.31 . . .
+361.1 | Eli | 10.49 . . .
+372.4 | Merriman | 11.10 . . .
+386.3 | Irwin | 11.30 . . .
+400.2 | Gordon | 11.59 . . .
+408.2 | Clinton | 12.12 . . .
+415.0 | Rushville | 12.30 . . .
+426.9 | Hay Springs | 12.50 . . .
+446.7 | Chadron | 1.20 . 1.45 .
+451.7 | Dakota Junction | . . - .
+462.1 | Whitney | . . 2.08 .
+472.9 | Crawford | . . 2.25 .
+475.9 | Fort Robinson | . . 2.46 .
+483.4 | Glen | . . 3.01 .
+491.7 | Andrews | . . 3.17 .
+500.7 | Harrison | . . 3.37 .
+508.6 | Van Tassell | . . 3.55 .
+522.9 | Node | . . 4.14 .
+531.5 | Lusk | . . 4.30 .
+540.2 | Manville | . . 4.44 .
+547.8 | Keeline | . . 4.56 .
+556.5 | Lost Springs | . . 5.11 .
+561.0 | Shawnee | . . 5.18 .
+568.1 | Fisher | . . - .
+572.3 | Orin | . . 5.38 .
+578.1 | Irvine | . . - .
+586.3 | Douglas | . . 5.58 .
+603.2 | Careyhurst | . . 6.25 .
+615.2 | Glenrock | . . 6.41 .
+620.7 | Parkerton | . . 6.50 .
+639.9 | Casper | . . 7.20 7.00
+652.0 | Cadoma | . . . 7.30
+655.7 | Illco | . . . 7.45
+662.2 | Bucknum | . . . 7.57
+679.8 | Powder River ar | . . . 8.35
+679.8 | Powder River lv | . . . 9.42
+690.8 | Lox | . . . 10.04
+698.8 | Arminto | . . . 10.20
+722.3 | Lysite | . . . 11.07
+741.9 | Shobon | . . . 11.50
+745.3 | Shoshoni | . . . 12.20
+758.5 | Neble | . . . 12.50
+767.6 | Riverton | . . . 2.00
+774.3 | Arapahoe | . . . 2.20
+780.6 | Hudson | . . . 2.35
+790.4 | Lander | . . . 3.00
+
+@table t58e T58 Omaha - Norfolk - Chadron - Casper
+@cols 14 22 614 M618
+@days daily daily exSun Tue,Thu,Sat
+@start 3.55p 2.30p 10.00a 7.45a
+@note motor 22 614
+@section A M
+0.0 | Lander | . . . 7.45
+9.8 | Hudson | . . . 8.10
+16.1 | Arapahoe | . . . 8.25
+22.8 | Riverton | . . . 9.30
+31.9 | Neble | . . . 9.50
+45.1 | Shoshoni | . . . 10.40
+48.5 | Shobon | . . . 10.55
+68.1 | Lysite | . . . 11.35
+91.6 | Arminto | . . . 12.25
+99.6 | Lox | . . . 12.40
+110.6 | Powder River | . . . 1.05
+128.2 | Bucknum | . . . 1.40
+134.7 | Illco | . . . 1.55
+138.4 | Cadoma | . . . 2.30
+150.5 | Casper | . . 10.00 2.55
+169.7 | Parkerton | . . 10.25 .
+175.2 | Glenrock | . . 10.33 .
+187.2 | Careyhurst | . . 10.49 .
+204.1 | Douglas | . . 11.12 .
+212.3 | Irvine | . . - .
+218.1 | Orin | . . 11.35 .
+222.3 | Fisher | . . - .
+229.4 | Shawnee | . . 11.54 .
+233.9 | Lost Springs | . . 12.01 .
+242.6 | Keeline | . . 12.18 .
+250.2 | Manville | . . 12.31 .
+258.9 | Lusk | . . 12.48 .
+267.5 | Node | . . 12.59 .
+281.8 | Van Tassell | . . 1.12 .
+289.7 | Harrison | . . 1.35 .
+298.7 | Andrews | . . 1.51 .
+307.0 | Glen | . . 2.05 .
+314.5 | Fort Robinson | . . 2.20 .
+317.5 | Crawford | . . 2.25 .
+328.3 | Whitney | . . 2.53 .
+338.7 | Dakota Junction | . . - .
+343.7 | Chadron | 3.55 . 3.20 .
+363.5 | Hay Springs | 4.30 . . .
+375.4 | Rushville | 4.50 . . .
+382.2 | Clinton | 5.00 . . .
+390.2 | Gordon | 5.20 . . .
+404.1 | Irwin | 5.39 . . .
+418.0 | Merriman | 6.00 . . .
+429.3 | Eli | 6.15 . . .
+442.8 | Cody | 6.37 . . .
+450.7 | Nenzel | 6.47 . . .
+458.6 | Kilgore | 6.59 . . .
+469.3 | Crookston | 7.13 . . .
+480.5 | Valentine | 7.27 . . .
+506.3 | Wood Lake | 8.20 . . .
+516.5 | Johnstown | 8.34 . . .
+527.1 | Ainsworth | 9.03 . . .
+535.5 | Long Pine ar | 9.15 . . .
+535.5 | Long Pine lv | 9.30 . . .
+@tz C
+544.6 | Bassett | 10.48 . . .
+555.8 | Newport | 11.06 . . .
+565.9 | Stuart | 11.23 . . .
+575.5 | Atkinson | 11.39 . . .
+585.3 | Emmet | 11.53 . . .
+593.5 | O'Neill | 12.18 . . .
+601.3 | Inman | 12.33 . . .
+614.1 | Ewing | 12.51 . . .
+624.2 | Clearwater | 1.07 . . .
+633.1 | Neligh | 1.24 . . .
+638.5 | Oakdale | 1.37 . . .
+645.4 | Tilden | 1.52 . . .
+650.8 | Meadow Grove | 2.05 . . .
+657.9 | Battle Creek | 2.20 . . .
+668.2 | Norfolk ar | 2.35 . . .
+668.2 | Norfolk lv | 2.50 2.30 . .
+679.6 | Stanton | 3.12 2.48 . .
+689.4 | Pilger | 3.27 3.05 . .
+697.0 | Wisner | 3.40 3.18 . .
+703.6 | Beemer | 3.50 3.30 . .
+712.5 | West Point | 4.06 3.45 . .
+719.8 | Crowell | - - . .
+724.9 | Scribner | 4.25 4.07 . .
+732.2 | Hooper | 4.37 4.20 . .
+739.9 | Nickerson | - 4.35 . .
+749.1 | Fremont | 5.10 5.00 . .
+757.0 | Arlington | 5.30 5.18 . .
+766.2 | Washington | - 5.33 . .
+770.0 | Bennington | - 5.41 . .
+776.4 | Irvington | - 5.56 . .
+786.2 | South Omaha | - 6.16 . .
+790.4 | Omaha | 6.30 6.30 . .
