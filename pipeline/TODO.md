@@ -55,7 +55,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
 
 ## Ready to build (nothing wanted)
-- [ ] Chattanooga Union Station (N. C. & St. L.) at 35.045416, -85.311181 (Wikipedia, by Brendan, 29 Dec 2026): tools/nc_gen/pts.py, then make_lines.py, tools/nc_lines.py, nc_build.
+- [ ] Chattanooga Union Station (N. C. & St. L.) at 35.045416, -85.311181 (Wikipedia, by Brendan, 29 Dec 2026): the station tracks are in the N. C. & St. L. KMZ, folder Sidings / Chattanooga, pieces 177 - 203 (left out of KEEP in tools/nc_import.py), stub tracks from the main line (#68) north to the building (#317, 35.0451): #181 from the east side, #192 or #202 from the west; trains that go on back in or out. tools/nc_gen/pts.py, then make_lines.py, tools/nc_lines.py, nc_build.
 - [ ] Selma: the Western Railway of Alabama over the Alabama River on the L. & N.'s tracks (Brendan, 29 Dec 2026), in place of the 2.9 dashed miles: tools/wpr_hosts.py, the link 'Selma, over the Alabama River' (cut from the L. & N.'s line into Selma, ln_038, own ln), then wpr_build.
 - [ ] McGregor Bay, Ont. (C.P.): the station stands a mile too far from Birch Island (track 4.5 miles, printed 3.5; 8.6 for 8.9 on to Little Current).
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
