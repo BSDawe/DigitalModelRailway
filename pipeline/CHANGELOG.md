@@ -5880,3 +5880,8 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Several numbers over one column are cut where the train changes: 28 - 427 and 428 - 27 at Plant City, 26 - 257 at Durant, 30 - 321 at Valrico (the main line's numbers run the other way: Claude).
 - Printed oddities: Ocala's 734.7 miles is taken as 740.7, Luray's 146.4 as 446.4; Marietta - White House, 3.6 miles in 2 minutes, stays as printed. Nos. 9 and 10 stop at Avon Park and Sebring without a time: not shown. No. 5's flag stops at Sanie and Parsons are Saturdays and Sundays only: left out.
 - Duluth's depot is named as the C. & N. W.'s.
+
+## Version 575
+
+30 December 2026.
+- Planner (Brendan: the Sunbeam did not show, Houston - Dallas): a train that goes through without a change is listed also when another leaves later and arrives sooner, if it takes no more than half as long again as the quickest journey; at most six such trains beside the usual journeys (planner/router.js, EXTRA). The Sunbeam leaves Houston at 4.45 p.m. for 9.10; the Twin Star Rocket leaves at 5.00 and is in at 9.00, and had hidden it.

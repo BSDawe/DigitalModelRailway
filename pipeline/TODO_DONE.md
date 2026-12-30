@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V575, 30 Dec 2026
+- [x] Planner: slower through trains listed too, the Sunbeam (Brendan).
+
 ## V574, 30 Dec 2026
 - [x] The Seaboard Air Line, joined at Richmond; the small railways up to the Gulf, Mobile & Ohio (Brendan).
 

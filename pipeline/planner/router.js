@@ -253,6 +253,7 @@ function tidy(net, legs, from, to, t0, tEnd, o) {
   return legs;
 }
 
+const EXTRA = 6;
 /** place: {ids: [station index]}; mode 'dep' (leave at or after t) or 'arr' (arrive at or before t); returns journeys, soonest first */
 function* planSteps(net, A, B, t, mode, opt = {}) {
   const o = { K: opt.maxTrains || 7, change: (opt.change ?? 10) * 60, noSea: !!opt.noSea, exact: false }, want = opt.count || 4;
@@ -287,6 +288,20 @@ function* planSteps(net, A, B, t, mode, opt = {}) {
     if (mode === 'arr' ? Math.min(...out.map(j => j.dep)) < Math.max(...out.map(j => j.dep)) - WEEK : first > Math.min(...out.map(j => j.dep)) + WEEK) break;
     at = mode === 'arr' ? Math.min(...out.map(j => j.raw[1])) - 60 : first + 60;
   }
+  // The through trains among them that a quicker or later one beats (Brendan, 30 Dec 2026: the Sunbeam, Houston 4.45 - Dallas 9.10 p.m., beside a Rocket at 5.00 that is in at 9.00): shown as well, when they take no more
+  // than half as long again as the quickest; the EXTRA quickest of them
+  if (opt.all || !out.length) return;
+  const shown = good(), id = l => net.ci[l.board] + ':' + l.iw, have = new Set(shown.filter(j => j.legs.length === 1).map(j => id(j.legs[0]))), ends = new Set(B.ids), quick = Math.min(...shown.map(j => j.arr - j.dep)), more = [];
+  const w0 = mode === 'arr' ? Math.min(...shown.map(j => j.dep)) : t, w1 = mode === 'arr' ? t : Math.max(...shown.map(j => j.dep)), { cs, ca, cd, ci, start } = net; seen.clear();
+  if (!net.at) { net.at = net.st.map(() => []); for (let j = 0; j < net.N; j++) net.at[cs[j]].push(j); }
+  for (const s of from) for (const j of net.at[s]) {
+    const c = ci[j]; if (o.noSea && net.sea[c]) continue; let k = j + 1; while (k < start[c + 1] && !ends.has(cs[k])) k++; if (k >= start[c + 1] || ca[k] - cd[j] > quick * 1.5) continue;
+    for (let iw = net.dated[c] ? 0 : Math.ceil((w0 - cd[j]) / WEEK); cd[j] + iw * WEEK <= w1; iw++) {
+      const l = { board: j, alight: k, iw }; if (cd[j] + iw * WEEK >= w0 && (mode !== 'arr' || ca[k] + iw * WEEK <= t) && !have.has(id(l))) { have.add(id(l)); const J = finish([l], w0, mode === 'arr' ? t : ca[k] + iw * WEEK + 3 * 3600); if (J && J.arr - J.dep <= quick * 1.5) more.push(J); }
+      if (net.dated[c]) break;
+    }
+  }
+  if (more.length) yield [...shown, ...more.sort((x, y) => (x.arr - x.dep) - (y.arr - y.dep)).slice(0, EXTRA)].sort((x, y) => x.dep - y.dep || x.arr - y.arr);
 }
 /** all the steps at once (the page takes them one by one, to show the first journeys while the later ones are looked for) */
 function plan(...a) { let r = []; for (const x of planSteps(...a)) r = x; return r; }

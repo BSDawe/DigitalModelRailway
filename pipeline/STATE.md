@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 December 2026 (Version 574). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 December 2026 (Version 575). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -507,6 +507,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 575: the planner lists slower through trains too (the Sunbeam).
 - 574: the Seaboard Air Line (sal_build, 29 lines, 84 trains) with the Macon, Dublin & Savannah and eight short lines, joined to New York and New Orleans.
 - 573: Duluth: the C. & N. W.'s own depot on Brendan's trace, the D. W. & P. (C. N.) trains into it instead of Union Depot.
 - 572: the Chicago & North Western System with the Omaha Road (cnw_build, 97 lines, 404 trains), the Union Pacific's trains Chicago - Omaha and the Mountaineer among them; the S.S. Brazil (Moore-McCormack Lines).
