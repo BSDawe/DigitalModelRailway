@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=161 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=162 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Dickson, Tenn.|NC_DICKSON_TN",1,E,10.00a,10.00a
+2.2,"Colesburg, Tenn.|NC_COLESBURG_TN",1,E,10.30a,9.45a
+4.8,"Pomona, Tenn.|NC_POMONA_TN",0,E,f10.38a,f9.36a
+6.5,"Tidwell, Tenn.|NC_TIDWELL_TN",0,E,f10.45a,f9.30a
+8.3,"Iron Hill, Tenn.|NC_IRON_HILL_TN",0,E,f10.51a,f9.22a
+11.0,"Bon Aqua, Tenn.|NC_BON_AQUA_TN",0,E,f11.01a,f9.12a
+14.4,"Lyle, Tenn.|NC_LYLE_TN",1,E,11.30a,9.01a
+22.8,"Graham, Tenn.|NC_GRAHAM_TN",0,E,f11.56a,f8.31a
+24.3,"Nunnelly, Tenn.|NC_NUNNELLY_TN",0,E,12.06p,8.26a
+26.1,"Goodrich, Tenn.|NC_GOODRICH_TN",0,E,f12.14p,f8.18a
+30.1,"Grinders, Tenn.|NC_GRINDERS_TN",0,E,f12.30p,f8.05a
+32.4,"Centreville, Tenn.|NC_CENTREVILLE_TN",1,E,12.45p,7.55a
+33.6,"Twomey, Tenn.|NC_TWOMEY_TN",0,E,12.55p,7.50a
+35.5,"Deans, Tenn.|NC_DEANS_TN",0,E,f1.03p,f7.35a
+38.4,"Watson, Tenn.|NC_WATSON_TN",0,E,f1.15p,f7.25a
+39.4,"Buffalo, Tenn.|NC_BUFFALO_TN",0,E,f1.20p,f7.20a
+42.6,"Aetna, Tenn.|NC_AETNA_TN",0,E,f1.32p,f7.05a
+45.9,"Kimmins, Tenn.|NC_KIMMINS_TN",0,E,f1.47p,f6.55a
+52.3,"Hohenwald, Tenn.|NC_HOHENWALD_TN",1,E,2.10p,6.35a

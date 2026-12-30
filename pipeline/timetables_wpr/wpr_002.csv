@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/wpr_lines.py (the notes are with the transcriptions, timetables_wpr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=3 dir=down days="daily" kind=passenger
+#train col=c2 num=2 dir=up days="daily" kind=passenger
+#train col=c3 num=4 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,12.15p,1.50a,2.40p,2.00a
+10.0,"Belair, Ga.|WPR_BELAIR_GA",0,E,f12.35p,,f2.15p,
+15.0,"Grovetown, Ga.|WPR_GROVETOWN_GA",1,E,12.45p,2.22a,2.05p,1.27a
+21.0,"Berzelia, Ga.|WPR_BERZELIA_GA",0,E,f12.53p,,f1.57p,
+25.0,"Harlem, Ga.|WPR_HARLEM_GA",1,E,1.00p,,1.50p,
+29.0,"Dearing, Ga.|WPR_DEARING_GA",1,E,1.07p,,1.42p,
+33.0,"Boneville, Ga.|WPR_BONEVILLE_GA",0,E,f1.12p,,f1.35p,
+37.0,"Thomson, Ga.|WPR_THOMSON_GA",1,E,1.25p,3.06a,1.25p,12.50a
+43.0,"Mesena, Ga.|WPR_MESENA_GA",0,E,f1.33p,,f1.12p,
+47.0,"Camak, Ga.|WPR_CAMAK_GA",1,E,1.45p,3.22a,1.05p,12.35a
+50.0,"Norwood, Ga.|WPR_NORWOOD_GA",1,E,1.53p,,12.52p,
+58.0,"Barnett, Ga.|WPR_BARNETT_GA",1,E,2.10p,3.41a,12.40p,
+64.0,"Crawfordville, Ga.|WPR_CRAWFORDVILLE_GA",1,E,2.20p,f3.50a,12.26p,f12.07a
+70.0,"Robinson, Ga.|WPR_ROBINSON_GA",0,E,f2.30p,,f12.16p,
+76.0,"Union Point, Ga.|WPR_UNION_POINT_GA",1,E,2.43p,4.12a,12.10p,11.50p
+83.0,"Greensboro, Ga.|WPR_GREENSBORO_GA",1,E,2.53p,4.22a,11.56a,11.34p
+90.0,"Carey, Ga.|WPR_CAREY_GA",0,E,f3.04p,,f11.43a,
+92.0,"Swords, Ga.|WPR_SWORDS_GA",0,E,f3.07p,,f11.39a,
+96.0,"Buckhead, Ga.|WPR_BUCKHEAD_GA",1,E,3.16p,f4.42a,11.31a,f11.10p
+103.0,"Madison, Ga.|WPR_MADISON_GA",1,E,3.30p,4.54a,11.20a,11.00p
+112.0,"Rutledge, Ga.|WPR_RUTLEDGE_GA",1,E,3.45p,f5.10a,11.03a,f10.45p
+119.0,"Social Circle, Ga.|WPR_SOCIAL_CIRCLE_GA",1,E,4.00p,5.25a,10.52a,10.35p
+125.0,"Alcovy, Ga.|WPR_ALCOVY_GA",0,E,f4.07p,,f10.38a,
+130.0,"Covington, Ga.|WPR_COVINGTON_GA",1,E,4.20p,5.45a,10.30a,10.15p
+133.0,"Almon, Ga.|WPR_ALMON_GA",0,E,f4.25p,,f10.17a,
+140.0,"Conyers, Ga.|WPR_CONYERS_GA",1,E,4.37p,,10.06a,9.56p
+146.0,"Lithonia, Ga.|WPR_LITHONIA_GA",1,E,4.49p,,9.55a,9.46p
+150.0,"Redan, Ga.|WPR_REDAN_GA",0,E,f4.55p,,f9.47a,
+155.0,"Stone Mountain, Ga.|WPR_STONE_MOUNTAIN_GA",1,E,5.04p,,9.38a,
+160.0,"Clarkston, Ga.|WPR_CLARKSTON_GA",1,E,f5.12p,,f9.28a,
+162.0,"Scottdale, Ga.|WPR_SCOTTDALE_GA",0,E,f5.16p,,f9.24a,
+165.0,"Decatur, Ga.|WPR_DECATUR_GA",1,E,5.22p,6.40a,9.18a,9.18p
+171.0,"Atlanta, Ga.|LN_ATLANTA_GA",1,E,5.45p,7.00a,9.00a,9.00p

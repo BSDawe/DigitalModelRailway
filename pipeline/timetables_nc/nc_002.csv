@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=104 dir=down days="daily" kind=passenger
+#train col=c1 num=103 dir=up days="daily" kind=passenger
+#train col=c2 num=106 dir=down days="daily" kind=passenger name="City of Memphis"
+#train col=c3 num=105 dir=up days="daily" kind=passenger name="City of Memphis"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Paducah, Ky.|IC_PADUCAH_KY",1,E,8.00a,9.45p,,
+7.6,"Oaks, Ky.|NC_OAKS_KY",0,E,f8.14a,f9.15p,,
+12.6,"Elva, Ky.|NC_ELVA_KY",0,E,f8.24a,f9.05p,,
+16.5,"Iola, Ky.|NC_IOLA_KY",0,E,f8.31a,f8.58p,,
+20.8,"Benton, Ky.|NC_BENTON_KY",1,E,8.41a,8.49p,,
+24.8,"Glade, Ky.|NC_GLADE_KY",0,E,f8.49a,f8.42p,,
+28.9,"Hardin, Ky.|NC_HARDIN_KY",0,E,8.57a,8.34p,,
+30.4,"Dexter, Ky.|NC_DEXTER_KY",0,E,f9.00a,f8.31p,,
+33.7,"Almo, Ky.|NC_ALMO_KY",0,E,f9.07a,f8.25p,,
+39.8,"Murray, Ky.|NC_MURRAY_KY",1,E,9.20a,8.12p,,
+47.6,"Hazel, Ky.|NC_HAZEL_KY",1,E,9.35a,7.53p,,
+51.6,"Puryear, Tenn.|NC_PURYEAR_TN",0,E,9.43a,7.45p,,
+57.1,"Whitlock, Tenn.|NC_WHITLOCK_TN",0,E,9.53a,7.34p,,
+62.6,"Paris, Tenn.|NC_PARIS_TN",1,E,10.04a,7.20p,,
+69.1,"Van Dyke, Tenn.|NC_VAN_DYKE_TN",0,E,f10.22a,f6.59p,,
+73.3,"Mansfield, Tenn.|NC_MANSFIELD_TN",0,E,10.30a,6.51p,,
+79.1,"Vale, Tenn.|NC_VALE_TN",0,E,f10.42a,f6.40p,,
+84.8,"Bruceton, Tenn.|NC_BRUCETON_TN",1,E,ar 11.05a / lv 11.25a,ar 6.10p / lv 6.25p,5.40p,12.05p
+91.0,"Buena Vista, Tenn.|NC_BUENA_VISTA_TN",0,E,11.36a,f5.48p,,
+97.2,"Westport, Tenn.|NC_WESTPORT_TN",0,E,11.48a,5.35p,,
+100.9,"Yuma, Tenn.|NC_YUMA_TN",0,E,11.54a,f5.29p,,
+105.9,"Wildersville, Tenn.|NC_WILDERSVILLE_TN",0,E,12.02p,5.22p,,
+111.4,"Timberlake, Tenn.|NC_TIMBERLAKE_TN",0,E,f12.10p,f5.13p,,
+117.0,"Lexington, Tenn.|NC_LEXINGTON_TN",1,E,12.25p,5.03p,6.17p,11.25a
+126.6,"Huron, Tenn.|NC_HURON_TN",0,E,f12.42p,f4.44p,,
+129.1,"Luray, Tenn.|NC_LURAY_TN",0,E,f12.46p,f4.39p,,
+132.4,"Beech Bluff, Tenn.|NC_BEECH_BLUFF_TN",0,E,f12.51p,f4.33p,,
+142.9,"Jackson, Tenn.|NC_JACKSON_TN",1,E,1.10p,4.05p,6.48p,10.53a
+152.6,"Neely, Tenn.|NC_NEELY_TN",0,E,1.31p,f3.53p,,
+155.9,"Denmark, Tenn.|NC_DENMARK_TN",0,E,1.36p,f3.46p,,
+159.5,"Mercer, Tenn.|NC_MERCER_TN",0,E,1.42p,3.39p,,
+165.7,"Vildo, Tenn.|NC_VILDO_TN",0,E,f1.52p,f3.28p,,
+172.2,"Whiteville, Tenn.|NC_WHITEVILLE_TN",1,E,2.05p,3.15p,,
+178.8,"Laconia, Tenn.|NC_LACONIA_TN",0,E,f2.15p,f3.07p,,
+185.1,"Somerville, Tenn.|NC_SOMERVILLE_TN",1,E,2.28p,2.55p,7.37p,10.03a
+191.2,"Warren, Tenn.|NC_WARREN_TN",0,E,f2.43p,f2.43p,,
+195.4,"Oakland, Tenn.|NC_OAKLAND_TN",0,E,2.50p,2.37p,,
+199.4,"Hickory Withe, Tenn.|NC_HICKORY_WITHE_TN",0,E,f2.57p,f2.32p,,
+203.3,"Eads, Tenn.|NC_EADS_TN",0,E,f3.04p,f2.27p,,
+211.6,"Cordova, Tenn.|NC_CORDOVA_TN",1,E,3.18p,2.17p,,
+222.9,"Aulon, Tenn.|NC_AULON_TN",1,E,f3.35p,f2.01p,,
+224.0,"Lenox, Tenn.|NC_LENOX_TN",0,E,3.40p,1.58p,8.24p,9.16a
+228.2,"Memphis, Tenn.|SSW_MEMPHIS_UNION_STATION_TN",1,E,4.10p,1.45p,8.40p,9.05a

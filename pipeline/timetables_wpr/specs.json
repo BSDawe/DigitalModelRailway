@@ -1,0 +1,862 @@
+{
+"lines": [
+{
+"key": "wpr_001",
+"road": "wpr",
+"ends": [
+"Atlanta",
+"Montgomery"
+],
+"src": [
+"t01"
+],
+"n": 8
+},
+{
+"key": "wpr_002",
+"road": "gar",
+"ends": [
+"Augusta",
+"Atlanta"
+],
+"src": [
+"t03"
+],
+"n": 4
+},
+{
+"key": "wpr_003",
+"road": "gar",
+"ends": [
+"Camak",
+"Macon"
+],
+"src": [
+"t04"
+],
+"n": 2
+},
+{
+"key": "wpr_004",
+"road": "wpr",
+"ends": [
+"Montgomery",
+"Selma"
+],
+"src": [
+"t02"
+],
+"n": 4
+},
+{
+"key": "wpr_005",
+"road": "gar",
+"ends": [
+"Union Point",
+"Athens"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "wpr_006",
+"road": "gar",
+"ends": [
+"Barnett",
+"Washington"
+],
+"src": [
+"t05"
+],
+"n": 6
+}
+],
+"stations": {
+"CGA_ATLANTA_GA": {
+"name": "Atlanta, Ga.",
+"p": [
+-84.397529,
+33.753066
+]
+},
+"WPR_EAST_POINT_GA": {
+"name": "East Point, Ga.",
+"p": [
+-84.439778,
+33.679719
+]
+},
+"WPR_COLLEGE_PARK_GA": {
+"name": "College Park, Ga.",
+"p": [
+-84.449267,
+33.653292
+]
+},
+"WPR_RED_OAK_GA": {
+"name": "Red Oak, Ga.",
+"p": [
+-84.482461,
+33.623441
+]
+},
+"WPR_STONEWALL_GA": {
+"name": "Stonewall, Ga.",
+"p": [
+-84.544862,
+33.600139
+]
+},
+"WPR_UNION_CITY_GA": {
+"name": "Union City, Ga.",
+"p": [
+-84.548492,
+33.5867
+]
+},
+"WPR_FAIRBURN_GA": {
+"name": "Fairburn, Ga.",
+"p": [
+-84.581227,
+33.566394
+]
+},
+"WPR_PALMETTO_GA": {
+"name": "Palmetto, Ga.",
+"p": [
+-84.668986,
+33.517683
+]
+},
+"WPR_MADRAS_GA": {
+"name": "Madras, Ga.",
+"p": [
+-84.738011,
+33.441371
+]
+},
+"WPR_NEWNAN_GA": {
+"name": "Newnan, Ga.",
+"p": [
+-84.795288,
+33.378873
+]
+},
+"WPR_MORELAND_GA": {
+"name": "Moreland, Ga.",
+"p": [
+-84.770407,
+33.285974
+]
+},
+"WPR_ST_CHARLES_GA": {
+"name": "St. Charles, Ga.",
+"p": [
+-84.774158,
+33.272394
+]
+},
+"WPR_GRANTVILLE_GA": {
+"name": "Grantville, Ga.",
+"p": [
+-84.835731,
+33.233898
+]
+},
+"WPR_HOGANSVILLE_GA": {
+"name": "Hogansville, Ga.",
+"p": [
+-84.914429,
+33.172802
+]
+},
+"WPR_LOUISE_GA": {
+"name": "Louise, Ga.",
+"p": [
+-84.932593,
+33.091474
+]
+},
+"WPR_LA_GRANGE_GA": {
+"name": "La Grange, Ga.",
+"p": [
+-85.028835,
+33.036593
+]
+},
+"WPR_GABBETTVILLE_GA": {
+"name": "Gabbettville, Ga.",
+"p": [
+-85.125111,
+32.953076
+]
+},
+"WPR_WEST_POINT_GA": {
+"name": "West Point, Ga.",
+"p": [
+-85.183087,
+32.876691
+]
+},
+"WPR_LANETT_AL": {
+"name": "Lanett, Ala.",
+"p": [
+-85.187208,
+32.863343
+]
+},
+"WPR_CUSSETA_AL": {
+"name": "Cusseta, Ala.",
+"p": [
+-85.310407,
+32.782892
+]
+},
+"WPR_OPELIKA_AL": {
+"name": "Opelika, Ala.",
+"p": [
+-85.380435,
+32.647606
+]
+},
+"WPR_AUBURN_AL": {
+"name": "Auburn, Ala.",
+"p": [
+-85.48082,
+32.610065
+]
+},
+"WPR_LOACHAPOKA_AL": {
+"name": "Loachapoka, Ala.",
+"p": [
+-85.596415,
+32.603514
+]
+},
+"WPR_NOTASULGA_AL": {
+"name": "Notasulga, Ala.",
+"p": [
+-85.670788,
+32.560367
+]
+},
+"WPR_CHEHAW_AL": {
+"name": "Chehaw, Ala.",
+"p": [
+-85.723621,
+32.480636
+]
+},
+"WPR_CLOUGHS_AL": {
+"name": "Cloughs, Ala.",
+"p": [
+-85.771915,
+32.481013
+]
+},
+"WPR_FRANKLIN_AL": {
+"name": "Franklin, Ala.",
+"p": [
+-85.802548,
+32.478164
+]
+},
+"WPR_BALDWIN_FARMS_AL": {
+"name": "Baldwin Farms, Ala.",
+"p": [
+-85.833989,
+32.474826
+]
+},
+"WPR_HORNADY_AL": {
+"name": "Hornady, Ala.",
+"p": [
+-85.863593,
+32.465941
+]
+},
+"WPR_MILSTEAD_AL": {
+"name": "Milstead, Ala.",
+"p": [
+-85.898037,
+32.442606
+]
+},
+"WPR_SHORTERS_AL": {
+"name": "Shorter's, Ala.",
+"p": [
+-85.958458,
+32.418325
+]
+},
+"WPR_TYSONVILLE_AL": {
+"name": "Tysonville, Ala.",
+"p": [
+-85.990213,
+32.406078
+]
+},
+"WPR_MOUNT_MEIGS_AL": {
+"name": "Mount Meigs, Ala.",
+"p": [
+-86.108191,
+32.398774
+]
+},
+"WPR_COOKS_AL": {
+"name": "Cook's, Ala.",
+"p": [
+-86.142594,
+32.405692
+]
+},
+"WPR_MADISON_AL": {
+"name": "Madison, Ala.",
+"p": [
+-86.225056,
+32.425757
+]
+},
+"WPR_BOYLSTON_AL": {
+"name": "Boylston, Ala.",
+"p": [
+-86.292084,
+32.418886
+]
+},
+"LN_MONTGOMERY_AL": {
+"name": "Montgomery, Ala.",
+"p": [
+-86.314279,
+32.38089
+]
+},
+"WPR_STONES_AL": {
+"name": "Stone's, Ala.",
+"p": [
+-86.436547,
+32.331299
+]
+},
+"WPR_MANACK_AL": {
+"name": "Manack, Ala.",
+"p": [
+-86.520115,
+32.328139
+]
+},
+"WPR_BURKEVILLE_AL": {
+"name": "Burkeville, Ala.",
+"p": [
+-86.536681,
+32.328938
+]
+},
+"WPR_ROBINSONS_AL": {
+"name": "Robinson's, Ala.",
+"p": [
+-86.570707,
+32.330583
+]
+},
+"WPR_LOWNDESBORO_AL": {
+"name": "Lowndesboro, Ala.",
+"p": [
+-86.619408,
+32.321564
+]
+},
+"WPR_WHITEHALL_AL": {
+"name": "Whitehall, Ala.",
+"p": [
+-86.718409,
+32.327187
+]
+},
+"WPR_BENTON_AL": {
+"name": "Benton, Ala.",
+"p": [
+-86.815828,
+32.308369
+]
+},
+"WPR_TYLER_AL": {
+"name": "Tyler, Ala.",
+"p": [
+-86.878732,
+32.342805
+]
+},
+"WPR_FELIX_SPUR_AL": {
+"name": "Felix Spur, Ala.",
+"p": [
+-86.988843,
+32.363743
+]
+},
+"SOU_SELMA_AL": {
+"name": "Selma, Ala.",
+"p": [
+-87.015852,
+32.414822
+]
+},
+"SOU_AUGUSTA_GA": {
+"name": "Augusta, Ga.",
+"p": [
+-81.962659,
+33.472004
+]
+},
+"WPR_BELAIR_GA": {
+"name": "Belair, Ga.",
+"p": [
+-82.121457,
+33.441909
+]
+},
+"WPR_GROVETOWN_GA": {
+"name": "Grovetown, Ga.",
+"p": [
+-82.198731,
+33.450579
+]
+},
+"WPR_BERZELIA_GA": {
+"name": "Berzelia, Ga.",
+"p": [
+-82.252862,
+33.406562
+]
+},
+"WPR_CAMPANIA_GA": {
+"name": "Campania, Ga.",
+"p": [
+-82.281844,
+33.410503
+]
+},
+"WPR_HARLEM_GA": {
+"name": "Harlem, Ga.",
+"p": [
+-82.311667,
+33.415884
+]
+},
+"WPR_DEARING_GA": {
+"name": "Dearing, Ga.",
+"p": [
+-82.385755,
+33.41436
+]
+},
+"WPR_BONEVILLE_GA": {
+"name": "Boneville, Ga.",
+"p": [
+-82.447342,
+33.439742
+]
+},
+"WPR_THOMSON_GA": {
+"name": "Thomson, Ga.",
+"p": [
+-82.501216,
+33.465972
+]
+},
+"WPR_MESENA_GA": {
+"name": "Mesena, Ga.",
+"p": [
+-82.591212,
+33.460694
+]
+},
+"WPR_CAMAK_GA": {
+"name": "Camak, Ga.",
+"p": [
+-82.647034,
+33.45259
+]
+},
+"WPR_NORWOOD_GA": {
+"name": "Norwood, Ga.",
+"p": [
+-82.70626,
+33.462816
+]
+},
+"WPR_WALLACE_GA": {
+"name": "Wallace, Ga.",
+"p": [
+-82.75183,
+33.480399
+]
+},
+"WPR_BARNETT_GA": {
+"name": "Barnett, Ga.",
+"p": [
+-82.814312,
+33.516053
+]
+},
+"WPR_CRAWFORDVILLE_GA": {
+"name": "Crawfordville, Ga.",
+"p": [
+-82.895147,
+33.555489
+]
+},
+"WPR_ROBINSON_GA": {
+"name": "Robinson, Ga.",
+"p": [
+-82.986698,
+33.581535
+]
+},
+"WPR_UNION_POINT_GA": {
+"name": "Union Point, Ga.",
+"p": [
+-83.074389,
+33.614894
+]
+},
+"WPR_GREENSBORO_GA": {
+"name": "Greensboro, Ga.",
+"p": [
+-83.184215,
+33.578438
+]
+},
+"WPR_CAREY_GA": {
+"name": "Carey, Ga.",
+"p": [
+-83.280593,
+33.542448
+]
+},
+"WPR_SWORDS_GA": {
+"name": "Swords, Ga.",
+"p": [
+-83.311243,
+33.544612
+]
+},
+"WPR_BUCKHEAD_GA": {
+"name": "Buckhead, Ga.",
+"p": [
+-83.362271,
+33.568639
+]
+},
+"WPR_MADISON_GA": {
+"name": "Madison, Ga.",
+"p": [
+-83.475266,
+33.594891
+]
+},
+"WPR_RUTLEDGE_GA": {
+"name": "Rutledge, Ga.",
+"p": [
+-83.612098,
+33.626105
+]
+},
+"WPR_SOCIAL_CIRCLE_GA": {
+"name": "Social Circle, Ga.",
+"p": [
+-83.717545,
+33.653631
+]
+},
+"WPR_ALCOVY_GA": {
+"name": "Alcovy, Ga.",
+"p": [
+-83.792573,
+33.640634
+]
+},
+"WPR_COVINGTON_GA": {
+"name": "Covington, Ga.",
+"p": [
+-83.858309,
+33.605249
+]
+},
+"WPR_ALMON_GA": {
+"name": "Almon, Ga.",
+"p": [
+-83.910895,
+33.616465
+]
+},
+"WPR_CONYERS_GA": {
+"name": "Conyers, Ga.",
+"p": [
+-84.018278,
+33.666385
+]
+},
+"WPR_LITHONIA_GA": {
+"name": "Lithonia, Ga.",
+"p": [
+-84.105233,
+33.711755
+]
+},
+"WPR_REDAN_GA": {
+"name": "Redan, Ga.",
+"p": [
+-84.145973,
+33.747607
+]
+},
+"WPR_STONE_MOUNTAIN_GA": {
+"name": "Stone Mountain, Ga.",
+"p": [
+-84.171012,
+33.807965
+]
+},
+"WPR_CLARKSTON_GA": {
+"name": "Clarkston, Ga.",
+"p": [
+-84.239301,
+33.809897
+]
+},
+"WPR_SCOTTDALE_GA": {
+"name": "Scottdale, Ga.",
+"p": [
+-84.263494,
+33.793883
+]
+},
+"WPR_DECATUR_GA": {
+"name": "Decatur, Ga.",
+"p": [
+-84.296148,
+33.770034
+]
+},
+"LN_ATLANTA_GA": {
+"name": "Atlanta, Ga.",
+"p": [
+-84.392524,
+33.75488
+]
+},
+"WPR_WARRENTON_GA": {
+"name": "Warrenton, Ga.",
+"p": [
+-82.66408,
+33.40893
+]
+},
+"WPR_MAYFIELD_GA": {
+"name": "Mayfield, Ga.",
+"p": [
+-82.803607,
+33.352397
+]
+},
+"WPR_CULVERTON_GA": {
+"name": "Culverton, Ga.",
+"p": [
+-82.91059,
+33.302705
+]
+},
+"WPR_GRANITE_HILL_GA": {
+"name": "Granite Hill, Ga.",
+"p": [
+-82.926701,
+33.296492
+]
+},
+"WPR_SPARTA_GA": {
+"name": "Sparta, Ga.",
+"p": [
+-82.975442,
+33.279988
+]
+},
+"WPR_DEVEREUX_GA": {
+"name": "Devereux, Ga.",
+"p": [
+-83.08533,
+33.223271
+]
+},
+"WPR_CARRS_GA": {
+"name": "Carrs, Ga.",
+"p": [
+-83.121155,
+33.174821
+]
+},
+"WPR_MILLEDGEVILLE_GA": {
+"name": "Milledgeville, Ga.",
+"p": [
+-83.233173,
+33.090171
+]
+},
+"WPR_BLANDY_GA": {
+"name": "Blandy, Ga.",
+"p": [
+-83.279166,
+33.085796
+]
+},
+"WPR_BROWNS_GA": {
+"name": "Browns, Ga.",
+"p": [
+-83.363806,
+33.045824
+]
+},
+"WPR_HADDOCK_GA": {
+"name": "Haddock, Ga.",
+"p": [
+-83.429141,
+33.031134
+]
+},
+"WPR_JAMES_GA": {
+"name": "James, Ga.",
+"p": [
+-83.478616,
+32.963726
+]
+},
+"WPR_POSTELL_GA": {
+"name": "Postell, Ga.",
+"p": [
+-83.533709,
+32.906998
+]
+},
+"WPR_MOGUL_GA": {
+"name": "Mogul, Ga.",
+"p": [
+-83.568137,
+32.845449
+]
+},
+"CGA_MACON_GA": {
+"name": "Macon, Ga.",
+"p": [
+-83.62531,
+32.829917
+]
+},
+"WPR_SHARON_GA": {
+"name": "Sharon, Ga.",
+"p": [
+-82.795755,
+33.559219
+]
+},
+"WPR_HILLMAN_GA": {
+"name": "Hillman, Ga.",
+"p": [
+-82.797966,
+33.600613
+]
+},
+"WPR_FICKLIN_GA": {
+"name": "Ficklin, Ga.",
+"p": [
+-82.778685,
+33.635542
+]
+},
+"WPR_LITTLE_RIVER_GA": {
+"name": "Little River, Ga.",
+"p": [
+-82.77239,
+33.649097
+]
+},
+"WPR_WASHINGTON_GA": {
+"name": "Washington, Ga.",
+"p": [
+-82.747068,
+33.735606
+]
+},
+"WPR_WOODVILLE_GA": {
+"name": "Woodville, Ga.",
+"p": [
+-83.106366,
+33.674214
+]
+},
+"WPR_BAIRDSTOWN_GA": {
+"name": "Bairdstown, Ga.",
+"p": [
+-83.12066,
+33.697536
+]
+},
+"WPR_MAXEYS_GA": {
+"name": "Maxeys, Ga.",
+"p": [
+-83.174052,
+33.756067
+]
+},
+"WPR_STEPHENS_GA": {
+"name": "Stephens, Ga.",
+"p": [
+-83.161329,
+33.795154
+]
+},
+"WPR_HUTCHINGS_GA": {
+"name": "Hutchings, Ga.",
+"p": [
+-83.168362,
+33.839141
+]
+},
+"WPR_CRAWFORD_GA": {
+"name": "Crawford, Ga.",
+"p": [
+-83.15488,
+33.879546
+]
+},
+"WPR_ARNOLDSVILLE_GA": {
+"name": "Arnoldsville, Ga.",
+"p": [
+-83.219072,
+33.906924
+]
+},
+"WPR_DUNLAP_GA": {
+"name": "Dunlap, Ga.",
+"p": [
+-83.266841,
+33.958884
+]
+},
+"WPR_WINTERVILLE_GA": {
+"name": "Winterville, Ga.",
+"p": [
+-83.279455,
+33.966427
+]
+},
+"WPR_ATHENS_GA": {
+"name": "Athens, Ga.",
+"p": [
+-83.373122,
+33.963787
+]
+}
+}
+}

@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V565, 29 Dec 2026
+- [x] Atlanta, East Point - Terminal Station (the A. & W. P.'s track); the Crescent and the Piedmont Limited joined through Atlanta - Montgomery.
+
 ## V563, 29 Dec 2026
 - [x] Guide page 543 (South Wind, Dixie Flagler dates); the L. & N. into Memphis Union Station; the Southern's junction at Atlanta.
 

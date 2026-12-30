@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/wpr_lines.py (the notes are with the transcriptions, timetables_wpr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=39 dir=down days="daily" kind=mixed
+#train col=c1 num=41 dir=down days="daily" kind=mixed
+#train col=c2 num=40 dir=up days="daily" kind=mixed
+#train col=c3 num=42 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,8.30p,1.40p,11.00a,6.50p
+8.0,"Stone's, Ala.|WPR_STONES_AL",0,E,f8.55p,f2.05p,f10.35a,f6.23p
+13.0,"Manack, Ala.|WPR_MANACK_AL",0,E,f9.05p,f2.15p,f10.23a,f6.12p
+14.0,"Burkeville, Ala.|WPR_BURKEVILLE_AL",0,E,f9.08p,f2.18p,f10.19a,f6.09p
+19.0,"Lowndesboro, Ala.|WPR_LOWNDESBORO_AL",1,E,9.20p,2.30p,10.09a,5.59p
+25.0,"Whitehall, Ala.|WPR_WHITEHALL_AL",0,E,9.30p,2.42p,f9.56a,5.46p
+31.0,"Benton, Ala.|WPR_BENTON_AL",1,E,9.42p,2.55p,f9.43a,5.33p
+37.0,"Tyler, Ala.|WPR_TYLER_AL",0,E,f9.54p,3.10p,f9.31a,5.21p
+50.0,"Selma, Ala.|SOU_SELMA_AL",1,E,10.30p,3.40p,9.00a,4.50p

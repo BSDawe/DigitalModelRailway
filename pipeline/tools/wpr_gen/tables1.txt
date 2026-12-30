@@ -1,0 +1,59 @@
+# The Atlanta & West Point and the Western Railway of Alabama (the West Point Route), Official Guide, May 1948, page 566, tables dated December 1, 1947, and the Georgia Railroad, page 567, April 25, 1948 (Brendan's images, 29 Dec 2026). Transcribed by Claude.
+# Signs: a, b, o, v: conditional stops for through passengers; f, z flag stops. A flag stop printed without a time is not entered. Monroe Branch and Tuskegee Railroad: freight, mail and express only.
+# Central of Georgia trains 17 - 20, Atlanta - Columbus over this line to Newnan (page 565): to come with the Central of Georgia.
+= T1 Atlanta - West Point - Montgomery
+!E
+0 Atlanta;6 East Point;9 College Park;12 Red Oak;16 Stonewall;17 Union City;18 Fairburn;25 Palmetto;33 Madras;39 Newnan;45 Moreland;46 St. Charles;51 Grantville;58 Hogansville;64 Louise;71 La Grange;80 Gabbettville;87 West Point;88 Lanett!C;98 Cusseta;109 Opelika;116 Auburn;123 Loachapoka;129 Notasulga;136 Chehaw;139 Cloughs;141 Franklin;143 Baldwin Farms;145 Hornady;148 Milstead;152 Shorter's;154 Tysonville;161 Mount Meigs;163 Cook's;168 Madison (Ala.);172 Boylston;175 Montgomery
+> t01s
+33 D p Piedmont Limited: Atlanta 7.15;Newnan 8.16;Grantville a8.33;Hogansville a8.42;La Grange 9.02;West Point 9.26;Opelika 9.04;Auburn 9.16;Chehaw 9.45;Montgomery 10.45
+31 D p: @Atlanta 12.55 1.12 1.20 f1.28 f1.34 f1.37 1.42 1.54 f2.05 2.20 2.31 - 2.41 2.52 f3.05 3.20 f3.32 3.50 - 3.08 3.35 3.55 4.05 4.15 4.28 - - f4.38 - 4.48 4.57 - f5.08 - f5.18 5.26 5.40
+37 D a The Crescent: Atlanta 8.55;Newnan 9.55;La Grange 10.35;West Point 10.55;Opelika 10.30;Auburn v10.41;Chehaw 11.10;Montgomery 12.05
+35 D a: @Atlanta 7.15 7.30 7.34 - - - 7.50 8.00 - 8.22 8.33 - 8.43 8.54 - 9.14 - 9.40 - f8.56 9.20 9.35 f9.45 9.55 10.10 - - - - 10.33 f10.42 - - - - - 11.30
+> t01n up
+34 D a Piedmont Limited: Montgomery 2.55;Chehaw o3.45;Auburn v4.15;Opelika 4.33;West Point 6.06;La Grange 6.28;Hogansville v6.46;Grantville v6.57;Newnan 7.20;Atlanta 8.30
+38 D a The Crescent: Montgomery 7.40;Chehaw v8.30;Auburn v9.00;Opelika 9.20;West Point 10.55;La Grange 11.20;Newnan 12.10;Atlanta 1.15
+32 D a: @Atlanta 5.25 f5.00 4.51 f4.45 f4.37 f4.35 4.32 4.20 f4.06 3.55 3.40 - 3.30 3.16 f3.05 2.50 f2.35 2.23 - 12.56 12.39 12.17 12.07 11.57 11.45 - - f11.33 - 11.25 11.07 - f10.55 - f10.44 10.37 10.30
+36 D p: Montgomery 6.30;Shorter's f7.02;Milstead 7.12;Chehaw 7.30;Notasulga 7.43;Loachapoka z7.52;Auburn 8.02;Opelika 8.22;West Point 10.03;La Grange 10.29;Hogansville 10.50;Grantville f11.02;Newnan 11.30;College Park 12.15;Atlanta 12.40
+= T2 Montgomery - Selma
+!C
+175 Montgomery;183 Stone's;188 Manack;189 Burkeville;191 Robinson's;194 Lowndesboro;200 Whitehall;206 Benton;212 Tyler;220 Felix Spur;225 Selma
+> t02w
+M39 D p: @Montgomery 7.30 f7.55 f8.05 f8.08 - 8.20 8.30 8.42 f8.54 - 9.30
+M41 D p: @Montgomery 12.40 f1.05 f1.15 f1.18 - 1.30 1.42 1.55 2.10 - 2.40
+> t02e up
+M40 D a: @Montgomery 10.00 f9.35 f9.23 f9.19 - 9.09 f8.56 f8.43 f8.31 - 8.00
+M42 D p: @Montgomery 5.50 f5.23 f5.12 f5.09 - 4.59 4.46 4.33 4.21 - 3.50
+= T3 Augusta - Atlanta
+!E
+0 Augusta;10 Belair;15 Grovetown;21 Berzelia;23 Campania;25 Harlem;29 Dearing;33 Boneville;37 Thomson;43 Mesena;47 Camak;50 Norwood;53 Wallace;58 Barnett;64 Crawfordville;70 Robinson;76 Union Point;83 Greensboro;90 Carey;92 Swords;96 Buckhead;103 Madison;112 Rutledge;119 Social Circle;125 Alcovy;130 Covington;133 Almon;140 Conyers;146 Lithonia;150 Redan;155 Stone Mountain;160 Clarkston;162 Scottdale;165 Decatur;171 Atlanta (Union Station)
+> t03w
+1 D p: @Augusta 12.15 f12.35 12.45 f12.53 - 1.00 1.07 f1.12 1.25 f1.33 1.45 1.53 - 2.10 2.20 f2.30 2.43 2.53 f3.04 f3.07 3.16 3.30 3.45 4.00 f4.07 4.20 f4.25 4.37 4.49 f4.55 5.04 f5.12 f5.16 5.22 5.45
+3 D a: Augusta 1.50;Grovetown b2.22;Thomson 3.06;Camak 3.22;Barnett 3.41;Crawfordville f3.50;Union Point 4.12;Greensboro 4.22;Buckhead f4.42;Madison 4.54;Rutledge f5.10;Social Circle 5.25;Covington 5.45;Decatur 6.40;Atlanta (Union Station) 7.00
+> t03e up
+2 D a: @Augusta 2.40 f2.15 2.05 f1.57 - 1.50 1.42 f1.35 1.25 f1.12 1.05 12.52 - 12.40 12.26 f12.16 12.10 11.56 f11.43 f11.39 11.31 11.20 11.03 10.52 f10.38 10.30 f10.17 10.06 9.55 f9.47 9.38 f9.28 f9.24 9.18 9.00
+4 D p: Atlanta (Union Station) 9.00;Decatur 9.18;Lithonia 9.46;Conyers 9.56;Covington 10.15;Social Circle 10.35;Rutledge f10.45;Madison 11.00;Buckhead f11.10;Greensboro 11.34;Union Point 11.50;Crawfordville f12.07;Camak 12.35;Thomson 12.50;Grovetown a1.27;Augusta 2.00
+= T4 Camak - Macon
+!E
+0 Camak;4 Warrenton;13 Mayfield;20 Culverton;21 Granite Hill;24 Sparta;32 Devereux;36 Carrs;45 Milledgeville;48 Blandy;54 Browns;58 Haddock;64 James;69 Postell;74 Mogul;78 Macon
+> t04s
+M31 D p: @Camak 1.50 2.00 2.20 f2.35 f2.40 2.50 f3.06 f3.15 3.40 f3.47 - 4.07 f4.19 f4.29 f4.40 5.00
+> t04n up
+M30 D a: @Camak 10.10 9.55 9.35 f9.20 f9.10 9.05 8.45 f8.35 8.15 f7.50 - 7.30 f7.19 f7.10 f7.00 6.45
+= T5 Barnett - Washington
+!E
+0 Barnett;4 Sharon;7 Hillman;10 Ficklin;11 Little River;18 Washington
+> t05n
+M45 D p: @Barnett 2.20 f2.32 f2.38 f2.43 f2.47 3.00
+M43 D p: @Barnett 12.40 12.50 f12.56 f1.01 f1.05 1.20
+M41 D a: @Barnett 9.00 9.12 f9.18 f9.23 f9.27 9.40
+> t05s up
+M40 D a: @Barnett 8.40 8.28 f8.22 f8.17 f8.13 8.00
+M42 D a: @Barnett 12.30 12.18 f12.12 f12.07 f12.03 11.50
+M44 D p: @Barnett 2.10 f1.56 f1.50 f1.45 f1.41 1.30
+= T6 Union Point - Athens
+!E
+0 Union Point;5 Woodville;7 Bairdstown;13 Maxeys;16 Stephens;19 Hutchings;22 Crawford;26 Arnoldsville;31 Dunlap;32 Winterville;39 Athens
+> t06n
+M51 S a: @Union Point 5.45 f5.57 f6.02 f6.17 f6.23 f6.31 6.45 f7.00 f7.10 f7.20 8.00
+> t06s up
+M50 S a: @Union Point 12.30 11.30 f11.07 f10.55 f10.42 f10.30 10.15 f10.00 f9.50 f9.45 9.30

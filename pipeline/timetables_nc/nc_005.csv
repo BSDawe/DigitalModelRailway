@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=147 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=146 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Decherd, Tenn.|NC_DECHERD_TN",1,E,7.30a,7.55p
+3.2,"Winchester, Tenn.|NC_WINCHESTER_TN",1,E,7.45a,7.35p
+7.2,"Kasserman, Tenn.|NC_KASSERMAN_TN",0,E,f7.55a,f7.20p
+9.1,"Belvidere, Tenn.|NC_BELVIDERE_TN",0,E,8.06a,7.13p
+12.0,"Maxwell, Tenn.|NC_MAXWELL_TN",0,E,8.14a,7.06p
+14.5,"Beans Creek, Tenn.|NC_BEANS_CREEK_TN",0,E,8.25a,7.00p
+15.9,"Huntland, Tenn.|NC_HUNTLAND_TN",1,E,8.35a,6.55p
+21.6,"Elora, Tenn.|NC_ELORA_TN",1,E,8.55a,ar 6.35p / lv 6.40p
+26.6,"Flintville, Tenn.|NC_FLINTVILLE_TN",0,E,9.10a,6.25p
+28.2,"Brighton, Tenn.|NC_BRIGHTON_TN",0,E,f9.17a,f6.20p
+31.9,"Kelso, Tenn.|NC_KELSO_TN",0,E,9.29a,6.00p
+38.9,"Fayetteville, Tenn.|NC_FAYETTEVILLE_TN",1,E,ar 10.00a / lv 11.15a,ar 4.45p / lv 5.45p
+45.7,"Howell, Tenn.|NC_HOWELL_TN",0,E,f11.35a,f4.07p
+52.1,"Petersburg, Tenn.|NC_PETERSBURG_TN",1,E,11.55a,3.46p
+56.2,"Talley, Tenn.|NC_TALLEY_TN",0,E,f12.15p,f3.33p
+61.1,"Belfast, Tenn.|NC_BELFAST_TN",1,E,f12.30p,f3.18p
+66.9,"Lewisburg, Tenn.|LN_LEWISBURG_TN",1,E,1.05p,3.00p

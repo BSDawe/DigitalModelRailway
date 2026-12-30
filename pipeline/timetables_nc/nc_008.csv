@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=133 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=132 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Cowan, Tenn.|NC_COWAN_TN",1,E,11.10a,9.35a
+8.0,"Sewanee, Tenn.|NC_SEWANEE_TN",1,E,12.05p,8.55a
+13.7,"Monteagle, Tenn.|NC_MONTEAGLE_TN",1,E,12.35p,8.25a
+19.8,"Tracy City, Tenn.|NC_TRACY_CITY_TN",1,E,12.55p,8.00a

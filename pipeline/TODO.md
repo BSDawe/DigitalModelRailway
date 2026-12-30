@@ -11,7 +11,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   (Detroit - Chicago, Saturday), the same times throughout.
 - [ ] Chesapeake & Ohio (V517): Guide page 486 (Table 2) is not on file. Traces wanted: the P.M. New Buffalo - Porter, Ind.; Campbell's Creek's Rensford branch. Which way did the C. & O. run Monroe - Detroit (on the P.R.R. now: 36.2 miles for 40 printed)? Which side of the New River was Gauley
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
-- [ ] Files that Mississippi Rails has lost (23 Dec 2026): a note to Tony Howe and David Price, if he wants one drafted.
+- [ ] Files that Mississippi Rails has lost (23 Dec 2026; Brendan has copies in his folder): a note to Tony Howe and David Price, if he wants one drafted.
 
 - [ ] Rio Grande (V540): traces wanted, Denver Union Station - the Moffat line (0.5 mile) and Salt Lake City north of the depot (0.5 mile). Station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick.
 - [ ] Owners of union stations to check (V553; the station's circle takes the owner's colour). Drawn joint by Claude, least sure first: Englewood, Phoenix, Winston-Salem, Durham, Meridian, Marion, Akron, Columbus. Drawn with one owner, taken from the track: Galveston (S.P.), Waco (S.P.), Shreveport (I.C.), Louisville Central Station (I.C.), Sioux City (Milwaukee), Grand Rapids and Terre Haute (P.R.R.), Erie (N.Y.C.), Columbia, Augusta and Charleston (Southern), Oklahoma City and Cedar Rapids (Rock Island), Wichita and Tulsa (Santa Fe), Lynchburg (N.&W.).
@@ -22,10 +22,17 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
+## V565 (Nashville, Chattanooga & St. Louis; West Point Route; Georgia Railroad)
+
+- [ ] Trace wanted: the Western Railway of Alabama over the Alabama River into Selma (dashed, 2.9 miles; the file stops south of the river). Did it use the Southern's station there?
+- [ ] Central of Georgia Nos. 17 - 20, Atlanta - Newnan - Columbus over the A. & W. P. (page 565): build with the Central of Georgia. C. of Ga. and Southern East Point - Atlanta now on real track.
+- [ ] Station points to check (Claude's): Chattanooga Union Station (240 m off the track), Jackson and Paris, Tenn. (N. C. & St. L.), Paducah (with the I. C.), Milledgeville. Hickman, Ky., is put at the end of the track. One station with the Southern or not: Dalton, Chase, Huntsville, Athens, Ga.
+- [ ] When the Atlantic Coast Line comes in: join Georgia Railroad Nos. 1 - 4 at Augusta (through sleepers and coaches).
+- [ ] Sunday trains: page 565 has the Southern's No. 36 in two forms (except Sunday, Sunday only) north of Washington.
+
 ## V562 (Louisville & Nashville; Frankfort & Cincinnati; Oneida & Western)
 
 - [ ] Traces wanted, short dashed pieces: Attalla, Louisville Water Street - Central Station (C. & O.), 14th Street (B. & O.).
-- [ ] The Crescent and the Piedmont Limited, Atlanta - Montgomery by the West Point Route: not on the map, so the two halves are not joined.
 - [ ] Station points to check (Claude's): Birmingham, Knoxville, Evansville, Owensboro, Baxter Avenue (7.0 miles printed from St. Matthews, 3.9 by the track). One station with the Southern or not: Calera, Gadsden, Anniston, Murphy. Georgetown, Ky.: the Southern's station put where the Frankfort & Cincinnati crosses it ("C. S. Depot").
 
 ## V561 (Richmond, Fredericksburg & Potomac)
@@ -81,7 +88,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] C.N.J.: how the Philadelphia - Scranton trains crossed at Bethlehem (330 m dashed).
 - [ ] Milwaukee Road Table 27a, Bridge Junction - Maple Avenue, Terre Haute. U.P. St. Joseph. N.P.: Pokegama - Anton, Wis. (5.8 mi, dashed).
-- [ ] Atlanta: East Point - Terminal Station. Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
+- [ ] Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
 - [ ] Central Vermont, St. Johns - St. Alexander. Rutland: Burlington station track. L.S.&I.: Marquette - West Yard. Newfoundland Railway into Port aux Basques.
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 

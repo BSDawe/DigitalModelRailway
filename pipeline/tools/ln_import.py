@@ -11,7 +11,7 @@ def walk(e, p):
 walk(ET.fromstring(zipfile.ZipFile(sys.argv[1]).read('doc.kml')), [])
 KEEP = {0, 1, 43, 60, 103, 104, 105, 153, 154, 576, 577, 683, 684, 685, 686, 687, 688, 696, 701, 704, 713, 718, 720, 721, 728, 733, 734, 747, 749, 750, 757, 759, 760, *range(762, 770), 771, 772, 778, 779, 780, 783, 784, 785, 788, 789, 790, 791, 792, 800, 819, 820, 821, 822, 824, 825, 827, 828, 829, 831,
         1007, 1014, *range(1367, 1386), 1388, 1389, 1390, 1391, 1393, 1394, 1395, 1396, 1399, 1430, 1442, 1443, 1479, 1480, 1585, 1586, 1634, 1662, 1663, 1806, 1812, 1817, 1820, 1821, 1822, 1823, 1826}
-F = [dict(type='Feature', properties=dict(name=f'{O[i][0]} #{i}', own='ln'), geometry=dict(type='LineString', coordinates=[p for k, p in enumerate(O[i][2]) if not k or p != O[i][2][k - 1]])) for i in sorted(KEEP)]      # 747: over the Nashville, Chattanooga & St. Louis, its subsidiary
+F = [dict(type='Feature', properties=dict(name=f'{O[i][0]} #{i}', own='nc' if i == 747 else 'ln'), geometry=dict(type='LineString', coordinates=[p for k, p in enumerate(O[i][2]) if not k or p != O[i][2][k - 1]])) for i in sorted(KEEP)]      # 747: over the Nashville, Chattanooga & St. Louis, its subsidiary
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price), Louisville & Nashville KMZ', features=F), open(os.path.join(H, 'traces', 'ln', 'ln.geojson'), 'w'))
 T = {}
 for n, f, c in O:

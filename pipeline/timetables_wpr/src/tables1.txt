@@ -1,0 +1,311 @@
+# written by tools/wpr_gen/gen.py
+
+@table t01s T1 Atlanta - West Point - Montgomery
+@cols 33 31 37 35
+@days daily daily daily daily
+@start 7.15p 12.55p 8.55a 7.15a
+@name 33 Piedmont Limited
+@name 37 The Crescent
+@section A E
+0.0 | Atlanta | 7.15 12.55 8.55 7.15
+6.0 | East Point | - 1.12 - 7.30
+9.0 | College Park | - 1.20 - 7.34
+12.0 | Red Oak | - f1.28 - -
+16.0 | Stonewall | - f1.34 - -
+17.0 | Union City | - f1.37 - -
+18.0 | Fairburn | - 1.42 - 7.50
+25.0 | Palmetto | - 1.54 - 8.00
+33.0 | Madras | - f2.05 - -
+39.0 | Newnan | 8.16 2.20 9.55 8.22
+45.0 | Moreland | - 2.31 - 8.33
+46.0 | St. Charles | - - - -
+51.0 | Grantville | a8.33 2.41 - 8.43
+58.0 | Hogansville | a8.42 2.52 - 8.54
+64.0 | Louise | - f3.05 - -
+71.0 | La Grange | 9.02 3.20 10.35 9.14
+80.0 | Gabbettville | - f3.32 - -
+87.0 | West Point | 9.26 3.50 10.55 9.40
+@tz C
+88.0 | Lanett | - - - -
+98.0 | Cusseta | - 3.08 - f8.56
+109.0 | Opelika | 9.04 3.35 10.30 9.20
+116.0 | Auburn | 9.16 3.55 v10.41 9.35
+123.0 | Loachapoka | - 4.05 - f9.45
+129.0 | Notasulga | - 4.15 - 9.55
+136.0 | Chehaw | 9.45 4.28 11.10 10.10
+139.0 | Cloughs | - - - -
+141.0 | Franklin | - - - -
+143.0 | Baldwin Farms | - f4.38 - -
+145.0 | Hornady | - - - -
+148.0 | Milstead | - 4.48 - 10.33
+152.0 | Shorter's | - 4.57 - f10.42
+154.0 | Tysonville | - - - -
+161.0 | Mount Meigs | - f5.08 - -
+163.0 | Cook's | - - - -
+168.0 | Madison (Ala.) | - f5.18 - -
+172.0 | Boylston | - 5.26 - -
+175.0 | Montgomery | 10.45 5.40 12.05 11.30
+
+@table t01n T1 Atlanta - West Point - Montgomery
+@cols 34 38 32 36
+@days daily daily daily daily
+@start 2.55a 7.40a 10.30a 6.30p
+@name 34 Piedmont Limited
+@name 38 The Crescent
+@section A C
+0.0 | Montgomery | 2.55 7.40 10.30 6.30
+3.0 | Boylston | - - 10.37 -
+7.0 | Madison (Ala.) | - - f10.44 -
+12.0 | Cook's | - - - -
+14.0 | Mount Meigs | - - f10.55 -
+21.0 | Tysonville | - - - -
+23.0 | Shorter's | - - 11.07 f7.02
+27.0 | Milstead | - - 11.25 7.12
+30.0 | Hornady | - - - -
+32.0 | Baldwin Farms | - - f11.33 -
+34.0 | Franklin | - - - -
+36.0 | Cloughs | - - - -
+39.0 | Chehaw | o3.45 v8.30 11.45 7.30
+46.0 | Notasulga | - - 11.57 7.43
+52.0 | Loachapoka | - - 12.07 z7.52
+59.0 | Auburn | v4.15 v9.00 12.17 8.02
+66.0 | Opelika | 4.33 9.20 12.39 8.22
+77.0 | Cusseta | - - 12.56 -
+87.0 | Lanett | - - - -
+@tz E
+88.0 | West Point | 6.06 10.55 2.23 10.03
+95.0 | Gabbettville | - - f2.35 -
+104.0 | La Grange | 6.28 11.20 2.50 10.29
+111.0 | Louise | - - f3.05 -
+117.0 | Hogansville | v6.46 - 3.16 10.50
+124.0 | Grantville | v6.57 - 3.30 f11.02
+129.0 | St. Charles | - - - -
+130.0 | Moreland | - - 3.40 -
+136.0 | Newnan | 7.20 12.10 3.55 11.30
+142.0 | Madras | - - f4.06 -
+150.0 | Palmetto | - - 4.20 -
+157.0 | Fairburn | - - 4.32 -
+158.0 | Union City | - - f4.35 -
+159.0 | Stonewall | - - f4.37 -
+163.0 | Red Oak | - - f4.45 -
+166.0 | College Park | - - 4.51 12.15
+169.0 | East Point | - - f5.00 -
+175.0 | Atlanta | 8.30 1.15 5.25 12.40
+
+@table t02w T2 Montgomery - Selma
+@cols M39 M41
+@days daily daily
+@start 7.30p 12.40p
+@section A C
+0.0 | Montgomery | 7.30 12.40
+8.0 | Stone's | f7.55 f1.05
+13.0 | Manack | f8.05 f1.15
+14.0 | Burkeville | f8.08 f1.18
+16.0 | Robinson's | - -
+19.0 | Lowndesboro | 8.20 1.30
+25.0 | Whitehall | 8.30 1.42
+31.0 | Benton | 8.42 1.55
+37.0 | Tyler | f8.54 2.10
+45.0 | Felix Spur | - -
+50.0 | Selma | 9.30 2.40
+
+@table t02e T2 Montgomery - Selma
+@cols M40 M42
+@days daily daily
+@start 8.00a 3.50p
+@section A C
+0.0 | Selma | 8.00 3.50
+5.0 | Felix Spur | - -
+13.0 | Tyler | f8.31 4.21
+19.0 | Benton | f8.43 4.33
+25.0 | Whitehall | f8.56 4.46
+31.0 | Lowndesboro | 9.09 4.59
+34.0 | Robinson's | - -
+36.0 | Burkeville | f9.19 f5.09
+37.0 | Manack | f9.23 f5.12
+42.0 | Stone's | f9.35 f5.23
+50.0 | Montgomery | 10.00 5.50
+
+@table t03w T3 Augusta - Atlanta
+@cols 1 3
+@days daily daily
+@start 12.15p 1.50a
+@section A E
+0.0 | Augusta | 12.15 1.50
+10.0 | Belair | f12.35 -
+15.0 | Grovetown | 12.45 b2.22
+21.0 | Berzelia | f12.53 -
+23.0 | Campania | - -
+25.0 | Harlem | 1.00 -
+29.0 | Dearing | 1.07 -
+33.0 | Boneville | f1.12 -
+37.0 | Thomson | 1.25 3.06
+43.0 | Mesena | f1.33 -
+47.0 | Camak | 1.45 3.22
+50.0 | Norwood | 1.53 -
+53.0 | Wallace | - -
+58.0 | Barnett | 2.10 3.41
+64.0 | Crawfordville | 2.20 f3.50
+70.0 | Robinson | f2.30 -
+76.0 | Union Point | 2.43 4.12
+83.0 | Greensboro | 2.53 4.22
+90.0 | Carey | f3.04 -
+92.0 | Swords | f3.07 -
+96.0 | Buckhead | 3.16 f4.42
+103.0 | Madison | 3.30 4.54
+112.0 | Rutledge | 3.45 f5.10
+119.0 | Social Circle | 4.00 5.25
+125.0 | Alcovy | f4.07 -
+130.0 | Covington | 4.20 5.45
+133.0 | Almon | f4.25 -
+140.0 | Conyers | 4.37 -
+146.0 | Lithonia | 4.49 -
+150.0 | Redan | f4.55 -
+155.0 | Stone Mountain | 5.04 -
+160.0 | Clarkston | f5.12 -
+162.0 | Scottdale | f5.16 -
+165.0 | Decatur | 5.22 6.40
+171.0 | Atlanta (Union Station) | 5.45 7.00
+
+@table t03e T3 Augusta - Atlanta
+@cols 2 4
+@days daily daily
+@start 9.00a 9.00p
+@section A E
+0.0 | Atlanta (Union Station) | 9.00 9.00
+6.0 | Decatur | 9.18 9.18
+9.0 | Scottdale | f9.24 -
+11.0 | Clarkston | f9.28 -
+16.0 | Stone Mountain | 9.38 -
+21.0 | Redan | f9.47 -
+25.0 | Lithonia | 9.55 9.46
+31.0 | Conyers | 10.06 9.56
+38.0 | Almon | f10.17 -
+41.0 | Covington | 10.30 10.15
+46.0 | Alcovy | f10.38 -
+52.0 | Social Circle | 10.52 10.35
+59.0 | Rutledge | 11.03 f10.45
+68.0 | Madison | 11.20 11.00
+75.0 | Buckhead | 11.31 f11.10
+79.0 | Swords | f11.39 -
+81.0 | Carey | f11.43 -
+88.0 | Greensboro | 11.56 11.34
+95.0 | Union Point | 12.10 11.50
+101.0 | Robinson | f12.16 -
+107.0 | Crawfordville | 12.26 f12.07
+113.0 | Barnett | 12.40 -
+118.0 | Wallace | - -
+121.0 | Norwood | 12.52 -
+124.0 | Camak | 1.05 12.35
+128.0 | Mesena | f1.12 -
+134.0 | Thomson | 1.25 12.50
+138.0 | Boneville | f1.35 -
+142.0 | Dearing | 1.42 -
+146.0 | Harlem | 1.50 -
+148.0 | Campania | - -
+150.0 | Berzelia | f1.57 -
+156.0 | Grovetown | 2.05 a1.27
+161.0 | Belair | f2.15 -
+171.0 | Augusta | 2.40 2.00
+
+@table t04s T4 Camak - Macon
+@cols M31
+@days daily
+@start 1.50p
+@section A E
+0.0 | Camak | 1.50
+4.0 | Warrenton | 2.00
+13.0 | Mayfield | 2.20
+20.0 | Culverton | f2.35
+21.0 | Granite Hill | f2.40
+24.0 | Sparta | 2.50
+32.0 | Devereux | f3.06
+36.0 | Carrs | f3.15
+45.0 | Milledgeville | 3.40
+48.0 | Blandy | f3.47
+54.0 | Browns | -
+58.0 | Haddock | 4.07
+64.0 | James | f4.19
+69.0 | Postell | f4.29
+74.0 | Mogul | f4.40
+78.0 | Macon | 5.00
+
+@table t04n T4 Camak - Macon
+@cols M30
+@days daily
+@start 6.45a
+@section A E
+0.0 | Macon | 6.45
+4.0 | Mogul | f7.00
+9.0 | Postell | f7.10
+14.0 | James | f7.19
+20.0 | Haddock | 7.30
+24.0 | Browns | -
+30.0 | Blandy | f7.50
+33.0 | Milledgeville | 8.15
+42.0 | Carrs | f8.35
+46.0 | Devereux | 8.45
+54.0 | Sparta | 9.05
+57.0 | Granite Hill | f9.10
+58.0 | Culverton | f9.20
+65.0 | Mayfield | 9.35
+74.0 | Warrenton | 9.55
+78.0 | Camak | 10.10
+
+@table t05n T5 Barnett - Washington
+@cols M45 M43 M41
+@days daily daily daily
+@start 2.20p 12.40p 9.00a
+@section A E
+0.0 | Barnett | 2.20 12.40 9.00
+4.0 | Sharon | f2.32 12.50 9.12
+7.0 | Hillman | f2.38 f12.56 f9.18
+10.0 | Ficklin | f2.43 f1.01 f9.23
+11.0 | Little River | f2.47 f1.05 f9.27
+18.0 | Washington | 3.00 1.20 9.40
+
+@table t05s T5 Barnett - Washington
+@cols M40 M42 M44
+@days daily daily daily
+@start 8.00a 11.50a 1.30p
+@section A E
+0.0 | Washington | 8.00 11.50 1.30
+7.0 | Little River | f8.13 f12.03 f1.41
+8.0 | Ficklin | f8.17 f12.07 f1.45
+11.0 | Hillman | f8.22 f12.12 f1.50
+14.0 | Sharon | 8.28 12.18 f1.56
+18.0 | Barnett | 8.40 12.30 2.10
+
+@table t06n T6 Union Point - Athens
+@cols M51
+@days exSun
+@start 5.45a
+@section A E
+0.0 | Union Point | 5.45
+5.0 | Woodville | f5.57
+7.0 | Bairdstown | f6.02
+13.0 | Maxeys | f6.17
+16.0 | Stephens | f6.23
+19.0 | Hutchings | f6.31
+22.0 | Crawford | 6.45
+26.0 | Arnoldsville | f7.00
+31.0 | Dunlap | f7.10
+32.0 | Winterville | f7.20
+39.0 | Athens | 8.00
+
+@table t06s T6 Union Point - Athens
+@cols M50
+@days exSun
+@start 9.30a
+@section A E
+0.0 | Athens | 9.30
+7.0 | Winterville | f9.45
+8.0 | Dunlap | f9.50
+13.0 | Arnoldsville | f10.00
+17.0 | Crawford | 10.15
+20.0 | Hutchings | f10.30
+23.0 | Stephens | f10.42
+26.0 | Maxeys | f10.55
+32.0 | Bairdstown | f11.07
+34.0 | Woodville | 11.30
+39.0 | Union Point | 12.30

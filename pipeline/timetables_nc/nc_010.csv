@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=221 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=225 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=220 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=224 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Wartrace, Tenn.|NC_WARTRACE_TN",1,E,9.10a,1.15p,12.55p,3.55p
+8.2,"Shelbyville, Tenn.|NC_SHELBYVILLE_TN",1,E,9.40a,1.45p,12.30p,3.30p

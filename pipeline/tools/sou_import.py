@@ -14,7 +14,7 @@ KEEP = {640, 1626, 1628, 1791, 1792}      # New Orleans Terminal Station's lead,
 # 7: Portsmouth - Shoulders Hill, abandoned by 1940: the trains ran on the Atlantic Coast Line (Brendan)
 LEFT = {7, 11, 13, 14, 22, 25, 26, 573, 579, 915, 957, 960, 2145, 2159, 2160, 2190, 2220, 2221, 2232, 2250, 2251, 2268, 2316, 2422}
 OLD = {39, 2140, 2141, 2142, 2143, 2144}          # cheaper than the later line beside them; old alignments in use in 1948
-HOST = {2245: 'acl', 2274: 'acl', 2275: 'acl', 2328: 'ln'}      # trackage rights: the Atlantic Coast Line; the Nashville, Chattanooga & St. Louis (the L. & N.'s subsidiary, in its colour)
+HOST = {2245: 'acl', 2274: 'acl', 2275: 'acl', 2328: 'nc'}      # trackage rights: the Atlantic Coast Line; the Nashville, Chattanooga & St. Louis (the L. & N.'s subsidiary, in its colour)
 for i, (n, d, f, c) in enumerate(O):
     side = re.search(r'[Ss]purs|[Ss]iding|Structures|Yard|Sanborn|Maps', f)
     if len(c) < 2 or i in LEFT or side and i not in KEEP: continue

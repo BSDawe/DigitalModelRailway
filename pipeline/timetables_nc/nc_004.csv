@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=189 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=188 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bridgeport, Ala.|NC_BRIDGEPORT_AL",1,E,7.00a,2.15p
+2.9,"Richard City, Tenn.|NC_RICHARD_CITY_TN",0,E,7.10a,1.43p
+4.9,"South Pittsburg, Tenn.|NC_SOUTH_PITTSBURG_TN",1,E,7.25a,1.33p
+7.7,"Kimball, Tenn.|NC_KIMBALL_TN",0,E,f7.34a,f1.13p
+11.8,"Jasper, Tenn.|NC_JASPER_TN",1,E,7.45a,1.01p
+15.6,"Sequatchie, Tenn.|NC_SEQUATCHIE_TN",0,E,f7.55a,12.45p
+19.0,"Victoria, Tenn.|NC_VICTORIA_TN",0,E,f8.05a,12.32p
+22.6,"Whitwell, Tenn.|NC_WHITWELL_TN",1,E,8.20a,12.20p
+32.4,"Daus, Tenn.|NC_DAUS_TN",0,E,8.43a,11.50a
+37.0,"Dunlap, Tenn.|NC_DUNLAP_TN",1,E,8.58a,11.35a
+42.3,"Mt. Airy, Tenn.|NC_MT_AIRY_TN",0,E,f9.15a,f11.15a
+44.9,"Pailo, Tenn.|NC_PAILO_TN",0,E,f9.24a,f11.05a
+48.3,"College, Tenn.|NC_COLLEGE_TN",0,E,9.32a,10.55a
+51.9,"Lees, Tenn.|NC_LEES_TN",0,E,f9.42a,f10.45a
+56.9,"Pikeville, Tenn.|NC_PIKEVILLE_TN",1,E,10.00a,10.30a

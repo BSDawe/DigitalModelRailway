@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/wpr_lines.py (the notes are with the transcriptions, timetables_wpr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="daily" kind=mixed
+#train col=c1 num=30 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Camak, Ga.|WPR_CAMAK_GA",1,E,1.50p,10.10a
+4.0,"Warrenton, Ga.|WPR_WARRENTON_GA",1,E,2.00p,9.55a
+13.0,"Mayfield, Ga.|WPR_MAYFIELD_GA",0,E,2.20p,9.35a
+20.0,"Culverton, Ga.|WPR_CULVERTON_GA",0,E,f2.35p,f9.20a
+21.0,"Granite Hill, Ga.|WPR_GRANITE_HILL_GA",0,E,f2.40p,f9.10a
+24.0,"Sparta, Ga.|WPR_SPARTA_GA",1,E,2.50p,9.05a
+32.0,"Devereux, Ga.|WPR_DEVEREUX_GA",0,E,f3.06p,8.45a
+36.0,"Carrs, Ga.|WPR_CARRS_GA",0,E,f3.15p,f8.35a
+45.0,"Milledgeville, Ga.|WPR_MILLEDGEVILLE_GA",1,E,3.40p,8.15a
+48.0,"Blandy, Ga.|WPR_BLANDY_GA",0,E,f3.47p,f7.50a
+58.0,"Haddock, Ga.|WPR_HADDOCK_GA",1,E,4.07p,7.30a
+64.0,"James, Ga.|WPR_JAMES_GA",0,E,f4.19p,f7.19a
+69.0,"Postell, Ga.|WPR_POSTELL_GA",0,E,f4.29p,f7.10a
+74.0,"Mogul, Ga.|WPR_MOGUL_GA",0,E,f4.40p,f7.00a
+78.0,"Macon, Ga.|CGA_MACON_GA",1,E,5.00p,6.45a

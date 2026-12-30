@@ -1,0 +1,1523 @@
+{
+"lines": [
+{
+"key": "nc_001",
+"road": "nc",
+"ends": [
+"Atlanta",
+"Hickman"
+],
+"src": [
+"t01",
+"t01b",
+"t04"
+],
+"n": 12
+},
+{
+"key": "nc_002",
+"road": "nc",
+"ends": [
+"Paducah",
+"Memphis"
+],
+"src": [
+"t01c",
+"t02"
+],
+"n": 4
+},
+{
+"key": "nc_003",
+"road": "nc",
+"ends": [
+"Dickson",
+"Hohenwald"
+],
+"src": [
+"t03"
+],
+"n": 2
+},
+{
+"key": "nc_004",
+"road": "nc",
+"ends": [
+"Bridgeport",
+"Pikeville"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "nc_005",
+"road": "nc",
+"ends": [
+"Decherd",
+"Lewisburg"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "nc_006",
+"road": "nc",
+"ends": [
+"Decherd",
+"Huntsville"
+],
+"src": [
+"t14",
+"t15"
+],
+"n": 2
+},
+{
+"key": "nc_007",
+"road": "nc",
+"ends": [
+"Tullahoma",
+"Sparta"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "nc_008",
+"road": "nc",
+"ends": [
+"Cowan",
+"Tracy City"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "nc_009",
+"road": "nc",
+"ends": [
+"Tracy City",
+"Palmer"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "nc_010",
+"road": "nc",
+"ends": [
+"Wartrace",
+"Shelbyville"
+],
+"src": [
+"t10"
+],
+"n": 4
+}
+],
+"stations": {
+"LN_ATLANTA_GA": {
+"name": "Atlanta, Ga.",
+"p": [
+-84.392556,
+33.754961
+]
+},
+"NC_BOLTON_GA": {
+"name": "Bolton, Ga.",
+"p": [
+-84.463273,
+33.820023
+]
+},
+"NC_VININGS_GA": {
+"name": "Vinings, Ga.",
+"p": [
+-84.468011,
+33.866617
+]
+},
+"NC_SMYRNA_GA": {
+"name": "Smyrna, Ga.",
+"p": [
+-84.513975,
+33.883984
+]
+},
+"LN_MARIETTA_GA": {
+"name": "Marietta, Ga.",
+"p": [
+-84.551159,
+33.952695
+]
+},
+"NC_KENNESAW_GA": {
+"name": "Kennesaw, Ga.",
+"p": [
+-84.614829,
+34.023793
+]
+},
+"NC_ACWORTH_GA": {
+"name": "Acworth, Ga.",
+"p": [
+-84.677113,
+34.066153
+]
+},
+"NC_EMERSON_GA": {
+"name": "Emerson, Ga.",
+"p": [
+-84.756198,
+34.126947
+]
+},
+"LN_CARTERSVILLE_GA": {
+"name": "Cartersville, Ga.",
+"p": [
+-84.79567,
+34.165823
+]
+},
+"NC_KINGSTON_GA": {
+"name": "Kingston, Ga.",
+"p": [
+-84.943546,
+34.236205
+]
+},
+"NC_HALLS_GA": {
+"name": "Halls, Ga.",
+"p": [
+-84.938458,
+34.298539
+]
+},
+"NC_ADAIRSVILLE_GA": {
+"name": "Adairsville, Ga.",
+"p": [
+-84.935406,
+34.369175
+]
+},
+"NC_MCDANIELS_GA": {
+"name": "McDaniels, Ga.",
+"p": [
+-84.947255,
+34.456155
+]
+},
+"NC_CALHOUN_GA": {
+"name": "Calhoun, Ga.",
+"p": [
+-84.952628,
+34.503606
+]
+},
+"NC_RESACA_GA": {
+"name": "Resaca, Ga.",
+"p": [
+-84.942493,
+34.579605
+]
+},
+"NC_TILTON_GA": {
+"name": "Tilton, Ga.",
+"p": [
+-84.935279,
+34.663613
+]
+},
+"NC_DALTON_GA": {
+"name": "Dalton, Ga.",
+"p": [
+-84.966852,
+34.771774
+]
+},
+"NC_RINGGOLD_GA": {
+"name": "Ringgold, Ga.",
+"p": [
+-85.107332,
+34.91542
+]
+},
+"NC_GRAYSVILLE_GA": {
+"name": "Graysville, Ga.",
+"p": [
+-85.142218,
+34.975759
+]
+},
+"NC_CHICKAMAUGA_TN": {
+"name": "Chickamauga, Tenn.",
+"p": [
+-85.19403,
+35.034546
+]
+},
+"NC_TYNER_TN": {
+"name": "Tyner, Tenn.",
+"p": [
+-85.219054,
+35.068465
+]
+},
+"NC_CHATTANOOGA_TN": {
+"name": "Chattanooga, Tenn.",
+"p": [
+-85.309384,
+35.041571
+]
+},
+"NC_HOOKER_GA": {
+"name": "Hooker, Ga.",
+"p": [
+-85.438707,
+34.982155
+]
+},
+"NC_SHELLMOUND_TN": {
+"name": "Shellmound, Tenn.",
+"p": [
+-85.607882,
+34.993567
+]
+},
+"NC_LONG_ISLAND_AL": {
+"name": "Long Island, Ala.",
+"p": [
+-85.67368,
+34.971817
+]
+},
+"NC_BRIDGEPORT_AL": {
+"name": "Bridgeport, Ala.",
+"p": [
+-85.714117,
+34.946393
+]
+},
+"SOU_STEVENSON_AL": {
+"name": "Stevenson, Ala.",
+"p": [
+-85.838711,
+34.868434
+]
+},
+"NC_BASS_AL": {
+"name": "Bass, Ala.",
+"p": [
+-85.913654,
+34.933371
+]
+},
+"NC_ANDERSON_AL": {
+"name": "Anderson, Ala.",
+"p": [
+-85.903818,
+34.998078
+]
+},
+"NC_SHERWOOD_TN": {
+"name": "Sherwood, Tenn.",
+"p": [
+-85.926187,
+35.079619
+]
+},
+"NC_COWAN_TN": {
+"name": "Cowan, Tenn.",
+"p": [
+-86.010814,
+35.164326
+]
+},
+"NC_DECHERD_TN": {
+"name": "Decherd, Tenn.",
+"p": [
+-86.079385,
+35.210189
+]
+},
+"NC_ESTILL_SPRINGS_TN": {
+"name": "Estill Springs, Tenn.",
+"p": [
+-86.127651,
+35.270537
+]
+},
+"NC_TULLAHOMA_TN": {
+"name": "Tullahoma, Tenn.",
+"p": [
+-86.208701,
+35.361496
+]
+},
+"NC_NORMANDY_TN": {
+"name": "Normandy, Tenn.",
+"p": [
+-86.260042,
+35.450051
+]
+},
+"NC_HALEY_TN": {
+"name": "Haley, Tenn.",
+"p": [
+-86.316886,
+35.501342
+]
+},
+"NC_WARTRACE_TN": {
+"name": "Wartrace, Tenn.",
+"p": [
+-86.33372,
+35.527013
+]
+},
+"NC_BELL_BUCKLE_TN": {
+"name": "Bell Buckle, Tenn.",
+"p": [
+-86.355632,
+35.589263
+]
+},
+"NC_FOSTERVILLE_TN": {
+"name": "Fosterville, Tenn.",
+"p": [
+-86.404256,
+35.655138
+]
+},
+"NC_CHRISTIANA_TN": {
+"name": "Christiana, Tenn.",
+"p": [
+-86.400162,
+35.709643
+]
+},
+"NC_MURFREESBORO_TN": {
+"name": "Murfreesboro, Tenn.",
+"p": [
+-86.398314,
+35.843495
+]
+},
+"NC_SMYRNA_TN": {
+"name": "Smyrna, Tenn.",
+"p": [
+-86.519314,
+35.982194
+]
+},
+"NC_LAVERGNE_TN": {
+"name": "Lavergne, Tenn.",
+"p": [
+-86.581177,
+36.018834
+]
+},
+"NC_ANTIOCH_TN": {
+"name": "Antioch, Tenn.",
+"p": [
+-86.672078,
+36.060595
+]
+},
+"LN_NASHVILLE_TN": {
+"name": "Nashville, Tenn.",
+"p": [
+-86.785153,
+36.157018
+]
+},
+"NC_BELLEVUE_TN": {
+"name": "Bellevue, Tenn.",
+"p": [
+-86.940186,
+36.06482
+]
+},
+"NC_NEWSOM_TN": {
+"name": "Newsom, Tenn.",
+"p": [
+-86.995839,
+36.078879
+]
+},
+"NC_PEGRAM_TN": {
+"name": "Pegram, Tenn.",
+"p": [
+-87.051857,
+36.100617
+]
+},
+"NC_KINGSTON_SPRINGS_TN": {
+"name": "Kingston Springs, Tenn.",
+"p": [
+-87.114446,
+36.102035
+]
+},
+"NC_WHITE_BLUFF_TN": {
+"name": "White Bluff, Tenn.",
+"p": [
+-87.220557,
+36.104782
+]
+},
+"NC_BURNS_TN": {
+"name": "Burns, Tenn.",
+"p": [
+-87.311066,
+36.055992
+]
+},
+"NC_COLESBURG_TN": {
+"name": "Colesburg, Tenn.",
+"p": [
+-87.347316,
+36.064727
+]
+},
+"NC_DICKSON_TN": {
+"name": "Dickson, Tenn.",
+"p": [
+-87.388872,
+36.075564
+]
+},
+"NC_POND_TN": {
+"name": "Pond, Tenn.",
+"p": [
+-87.428942,
+36.10484
+]
+},
+"NC_TENNESSEE_CITY_TN": {
+"name": "Tennessee City, Tenn.",
+"p": [
+-87.51652,
+36.092323
+]
+},
+"NC_MCEWEN_TN": {
+"name": "McEwen, Tenn.",
+"p": [
+-87.633514,
+36.11
+]
+},
+"NC_GORMAN_TN": {
+"name": "Gorman, Tenn.",
+"p": [
+-87.711153,
+36.103156
+]
+},
+"NC_WAVERLY_TN": {
+"name": "Waverly, Tenn.",
+"p": [
+-87.794754,
+36.087497
+]
+},
+"NC_DENVER_TN": {
+"name": "Denver, Tenn.",
+"p": [
+-87.928027,
+36.049435
+]
+},
+"NC_JOHNSONVILLE_TN": {
+"name": "Johnsonville, Tenn.",
+"p": [
+-87.983245,
+36.01907
+]
+},
+"NC_CAMDEN_TN": {
+"name": "Camden, Tenn.",
+"p": [
+-88.097293,
+36.048573
+]
+},
+"NC_BRUCETON_TN": {
+"name": "Bruceton, Tenn.",
+"p": [
+-88.248245,
+36.041999
+]
+},
+"NC_BUENA_VISTA_TN": {
+"name": "Buena Vista, Tenn.",
+"p": [
+-88.287841,
+35.97851
+]
+},
+"NC_WESTPORT_TN": {
+"name": "Westport, Tenn.",
+"p": [
+-88.31289,
+35.897971
+]
+},
+"NC_YUMA_TN": {
+"name": "Yuma, Tenn.",
+"p": [
+-88.334568,
+35.851317
+]
+},
+"NC_WILDERSVILLE_TN": {
+"name": "Wildersville, Tenn.",
+"p": [
+-88.354184,
+35.786168
+]
+},
+"NC_TIMBERLAKE_TN": {
+"name": "Timberlake, Tenn.",
+"p": [
+-88.381011,
+35.717079
+]
+},
+"NC_LEXINGTON_TN": {
+"name": "Lexington, Tenn.",
+"p": [
+-88.391667,
+35.643302
+]
+},
+"NC_HURON_TN": {
+"name": "Huron, Tenn.",
+"p": [
+-88.536866,
+35.589277
+]
+},
+"NC_LURAY_TN": {
+"name": "Luray, Tenn.",
+"p": [
+-88.580328,
+35.591978
+]
+},
+"NC_BEECH_BLUFF_TN": {
+"name": "Beech Bluff, Tenn.",
+"p": [
+-88.637524,
+35.596713
+]
+},
+"NC_JACKSON_TN": {
+"name": "Jackson, Tenn.",
+"p": [
+-88.819197,
+35.606987
+]
+},
+"NC_NEELY_TN": {
+"name": "Neely, Tenn.",
+"p": [
+-88.954031,
+35.541694
+]
+},
+"NC_DENMARK_TN": {
+"name": "Denmark, Tenn.",
+"p": [
+-89.002467,
+35.516056
+]
+},
+"NC_MERCER_TN": {
+"name": "Mercer, Tenn.",
+"p": [
+-89.044307,
+35.478339
+]
+},
+"NC_HATCHIE_TN": {
+"name": "Hatchie, Tenn.",
+"p": [
+-89.078829,
+35.43715
+]
+},
+"NC_VILDO_TN": {
+"name": "Vildo, Tenn.",
+"p": [
+-89.103681,
+35.405396
+]
+},
+"NC_WHITEVILLE_TN": {
+"name": "Whiteville, Tenn.",
+"p": [
+-89.150095,
+35.327048
+]
+},
+"NC_LACONIA_TN": {
+"name": "Laconia, Tenn.",
+"p": [
+-89.251243,
+35.282871
+]
+},
+"NC_SOMERVILLE_TN": {
+"name": "Somerville, Tenn.",
+"p": [
+-89.345738,
+35.245449
+]
+},
+"NC_WARREN_TN": {
+"name": "Warren, Tenn.",
+"p": [
+-89.443483,
+35.238247
+]
+},
+"NC_OAKLAND_TN": {
+"name": "Oakland, Tenn.",
+"p": [
+-89.514299,
+35.225322
+]
+},
+"NC_HICKORY_WITHE_TN": {
+"name": "Hickory Withe, Tenn.",
+"p": [
+-89.583383,
+35.218349
+]
+},
+"NC_EADS_TN": {
+"name": "Eads, Tenn.",
+"p": [
+-89.648304,
+35.202261
+]
+},
+"NC_CORDOVA_TN": {
+"name": "Cordova, Tenn.",
+"p": [
+-89.775828,
+35.155766
+]
+},
+"NC_AULON_TN": {
+"name": "Aulon, Tenn.",
+"p": [
+-89.971975,
+35.134046
+]
+},
+"NC_LENOX_TN": {
+"name": "Lenox, Tenn.",
+"p": [
+-89.98922,
+35.127326
+]
+},
+"SSW_MEMPHIS_UNION_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.055597,
+35.132453
+]
+},
+"NC_VALE_TN": {
+"name": "Vale, Tenn.",
+"p": [
+-88.257289,
+36.105801
+]
+},
+"NC_MANSFIELD_TN": {
+"name": "Mansfield, Tenn.",
+"p": [
+-88.285252,
+36.176318
+]
+},
+"NC_VAN_DYKE_TN": {
+"name": "Van Dyke, Tenn.",
+"p": [
+-88.29976,
+36.221059
+]
+},
+"NC_PARIS_TN": {
+"name": "Paris, Tenn.",
+"p": [
+-88.327472,
+36.301532
+]
+},
+"NC_WHITLOCK_TN": {
+"name": "Whitlock, Tenn.",
+"p": [
+-88.358241,
+36.369891
+]
+},
+"NC_PURYEAR_TN": {
+"name": "Puryear, Tenn.",
+"p": [
+-88.334528,
+36.444326
+]
+},
+"NC_HAZEL_KY": {
+"name": "Hazel, Ky.",
+"p": [
+-88.326434,
+36.503465
+]
+},
+"NC_MURRAY_KY": {
+"name": "Murray, Ky.",
+"p": [
+-88.297595,
+36.609789
+]
+},
+"NC_ALMO_KY": {
+"name": "Almo, Ky.",
+"p": [
+-88.277745,
+36.695574
+]
+},
+"NC_DEXTER_KY": {
+"name": "Dexter, Ky.",
+"p": [
+-88.291842,
+36.742375
+]
+},
+"NC_HARDIN_KY": {
+"name": "Hardin, Ky.",
+"p": [
+-88.297935,
+36.763984
+]
+},
+"NC_GLADE_KY": {
+"name": "Glade, Ky.",
+"p": [
+-88.309216,
+36.818426
+]
+},
+"NC_BENTON_KY": {
+"name": "Benton, Ky.",
+"p": [
+-88.345912,
+36.862351
+]
+},
+"NC_IOLA_KY": {
+"name": "Iola, Ky.",
+"p": [
+-88.410378,
+36.897628
+]
+},
+"NC_ELVA_KY": {
+"name": "Elva, Ky.",
+"p": [
+-88.469348,
+36.925649
+]
+},
+"NC_OAKS_KY": {
+"name": "Oaks, Ky.",
+"p": [
+-88.540257,
+36.96788
+]
+},
+"IC_PADUCAH_KY": {
+"name": "Paducah, Ky.",
+"p": [
+-88.600314,
+37.061513
+]
+},
+"NC_POMONA_TN": {
+"name": "Pomona, Tenn.",
+"p": [
+-87.347665,
+36.032201
+]
+},
+"NC_TIDWELL_TN": {
+"name": "Tidwell, Tenn.",
+"p": [
+-87.333297,
+36.00984
+]
+},
+"NC_IRON_HILL_TN": {
+"name": "Iron Hill, Tenn.",
+"p": [
+-87.319016,
+35.98514
+]
+},
+"NC_BON_AQUA_TN": {
+"name": "Bon Aqua, Tenn.",
+"p": [
+-87.332285,
+35.947863
+]
+},
+"NC_LYLE_TN": {
+"name": "Lyle, Tenn.",
+"p": [
+-87.353708,
+35.914628
+]
+},
+"NC_BROWN_TN": {
+"name": "Brown, Tenn.",
+"p": [
+-87.45635,
+35.88808
+]
+},
+"NC_GRAHAM_TN": {
+"name": "Graham, Tenn.",
+"p": [
+-87.462364,
+35.869511
+]
+},
+"NC_NUNNELLY_TN": {
+"name": "Nunnelly, Tenn.",
+"p": [
+-87.476292,
+35.860596
+]
+},
+"NC_GOODRICH_TN": {
+"name": "Goodrich, Tenn.",
+"p": [
+-87.477312,
+35.841173
+]
+},
+"NC_MOORE_TN": {
+"name": "Moore, Tenn.",
+"p": [
+-87.48319,
+35.810968
+]
+},
+"NC_GRINDERS_TN": {
+"name": "Grinders, Tenn.",
+"p": [
+-87.485145,
+35.790616
+]
+},
+"NC_CENTREVILLE_TN": {
+"name": "Centreville, Tenn.",
+"p": [
+-87.469225,
+35.776527
+]
+},
+"NC_TWOMEY_TN": {
+"name": "Twomey, Tenn.",
+"p": [
+-87.465284,
+35.760996
+]
+},
+"NC_DEANS_TN": {
+"name": "Deans, Tenn.",
+"p": [
+-87.474668,
+35.735447
+]
+},
+"NC_WATSON_TN": {
+"name": "Watson, Tenn.",
+"p": [
+-87.488961,
+35.698421
+]
+},
+"NC_BUFFALO_TN": {
+"name": "Buffalo, Tenn.",
+"p": [
+-87.486342,
+35.686188
+]
+},
+"NC_AETNA_TN": {
+"name": "Aetna, Tenn.",
+"p": [
+-87.506502,
+35.653916
+]
+},
+"NC_KIMMINS_TN": {
+"name": "Kimmins, Tenn.",
+"p": [
+-87.537993,
+35.619195
+]
+},
+"NC_HOHENWALD_TN": {
+"name": "Hohenwald, Tenn.",
+"p": [
+-87.549973,
+35.547735
+]
+},
+"NC_HOLLOW_ROCK_TN": {
+"name": "Hollow Rock, Tenn.",
+"p": [
+-88.27252,
+36.037478
+]
+},
+"NC_ROSSER_TN": {
+"name": "Rosser, Tenn.",
+"p": [
+-88.357501,
+36.029718
+]
+},
+"NC_HUNTINGDON_TN": {
+"name": "Huntingdon, Tenn.",
+"p": [
+-88.428794,
+36.002391
+]
+},
+"NC_HICO_TN": {
+"name": "Hico, Tenn.",
+"p": [
+-88.493814,
+36.072177
+]
+},
+"LN_MCKENZIE_TN": {
+"name": "McKenzie, Tenn.",
+"p": [
+-88.52001,
+36.131093
+]
+},
+"NC_GLEASON_TN": {
+"name": "Gleason, Tenn.",
+"p": [
+-88.61245,
+36.21323
+]
+},
+"NC_DRESDEN_TN": {
+"name": "Dresden, Tenn.",
+"p": [
+-88.70979,
+36.287836
+]
+},
+"NC_RALSTON_TN": {
+"name": "Ralston, Tenn.",
+"p": [
+-88.802067,
+36.32623
+]
+},
+"IC_MARTIN_TN": {
+"name": "Martin, Tenn.",
+"p": [
+-88.847824,
+36.344825
+]
+},
+"NC_GARDNER_TN": {
+"name": "Gardner, Tenn.",
+"p": [
+-88.894315,
+36.362381
+]
+},
+"NC_TERRELL_TN": {
+"name": "Terrell, Tenn.",
+"p": [
+-88.943907,
+36.385488
+]
+},
+"IC_GIBBS_TN": {
+"name": "Gibbs, Tenn.",
+"p": [
+-89.00069,
+36.411172
+]
+},
+"NC_UNION_CITY_TN": {
+"name": "Union City, Tenn.",
+"p": [
+-89.055778,
+36.424741
+]
+},
+"NC_WOODLAND_MILLS_TN": {
+"name": "Woodland Mills, Tenn.",
+"p": [
+-89.115249,
+36.490515
+]
+},
+"NC_STATE_LINE_KY": {
+"name": "State Line, Ky.",
+"p": [
+-89.120006,
+36.510872
+]
+},
+"NC_RYAN_KY": {
+"name": "Ryan, Ky.",
+"p": [
+-89.177809,
+36.571021
+]
+},
+"NC_HICKMAN_KY": {
+"name": "Hickman, Ky.",
+"p": [
+-89.196115,
+36.573392
+]
+},
+"NC_RICHARD_CITY_TN": {
+"name": "Richard City, Tenn.",
+"p": [
+-85.722161,
+34.986123
+]
+},
+"NC_SOUTH_PITTSBURG_TN": {
+"name": "South Pittsburg, Tenn.",
+"p": [
+-85.703386,
+35.012221
+]
+},
+"NC_KIMBALL_TN": {
+"name": "Kimball, Tenn.",
+"p": [
+-85.672742,
+35.041852
+]
+},
+"NC_JASPER_TN": {
+"name": "Jasper, Tenn.",
+"p": [
+-85.624495,
+35.074196
+]
+},
+"NC_SEQUATCHIE_TN": {
+"name": "Sequatchie, Tenn.",
+"p": [
+-85.589634,
+35.118967
+]
+},
+"NC_VICTORIA_TN": {
+"name": "Victoria, Tenn.",
+"p": [
+-85.551245,
+35.157707
+]
+},
+"NC_WHITWELL_TN": {
+"name": "Whitwell, Tenn.",
+"p": [
+-85.517211,
+35.200399
+]
+},
+"NC_SHIRLEYTON_TN": {
+"name": "Shirleyton, Tenn.",
+"p": [
+-85.492876,
+35.238941
+]
+},
+"NC_CARTWRIGHT_TN": {
+"name": "Cartwright, Tenn.",
+"p": [
+-85.457086,
+35.280351
+]
+},
+"NC_DAUS_TN": {
+"name": "Daus, Tenn.",
+"p": [
+-85.432277,
+35.31648
+]
+},
+"NC_DUNLAP_TN": {
+"name": "Dunlap, Tenn.",
+"p": [
+-85.391592,
+35.371099
+]
+},
+"NC_MT_AIRY_TN": {
+"name": "Mt. Airy, Tenn.",
+"p": [
+-85.347333,
+35.440068
+]
+},
+"NC_PAILO_TN": {
+"name": "Pailo, Tenn.",
+"p": [
+-85.320205,
+35.470384
+]
+},
+"NC_COLLEGE_TN": {
+"name": "College, Tenn.",
+"p": [
+-85.284577,
+35.51048
+]
+},
+"NC_LEES_TN": {
+"name": "Lees, Tenn.",
+"p": [
+-85.251363,
+35.555791
+]
+},
+"NC_PIKEVILLE_TN": {
+"name": "Pikeville, Tenn.",
+"p": [
+-85.193301,
+35.610476
+]
+},
+"NC_MANCHESTER_TN": {
+"name": "Manchester, Tenn.",
+"p": [
+-86.084994,
+35.481671
+]
+},
+"NC_SUMMITVILLE_TN": {
+"name": "Summitville, Tenn.",
+"p": [
+-85.990624,
+35.557519
+]
+},
+"NC_MORRISON_TN": {
+"name": "Morrison, Tenn.",
+"p": [
+-85.91964,
+35.603881
+]
+},
+"NC_SMARTTS_TN": {
+"name": "Smartts, Tenn.",
+"p": [
+-85.836934,
+35.642321
+]
+},
+"NC_MCMINNVILLE_TN": {
+"name": "McMinnville, Tenn.",
+"p": [
+-85.768242,
+35.682059
+]
+},
+"NC_ROWLAND_TN": {
+"name": "Rowland, Tenn.",
+"p": [
+-85.678522,
+35.748441
+]
+},
+"NC_CAMPAIGN_TN": {
+"name": "Campaign, Tenn.",
+"p": [
+-85.633098,
+35.774361
+]
+},
+"NC_ROCK_ISLAND_TN": {
+"name": "Rock Island, Tenn.",
+"p": [
+-85.611873,
+35.795902
+]
+},
+"NC_WALLING_TN": {
+"name": "Walling, Tenn.",
+"p": [
+-85.596582,
+35.809995
+]
+},
+"NC_QUEBECK_TN": {
+"name": "Quebeck, Tenn.",
+"p": [
+-85.564155,
+35.816926
+]
+},
+"NC_DOYLE_TN": {
+"name": "Doyle, Tenn.",
+"p": [
+-85.513674,
+35.853549
+]
+},
+"NC_SPARTA_TN": {
+"name": "Sparta, Tenn.",
+"p": [
+-85.464587,
+35.921561
+]
+},
+"NC_SHELBYVILLE_TN": {
+"name": "Shelbyville, Tenn.",
+"p": [
+-86.456811,
+35.481209
+]
+},
+"NC_ELORA_TN": {
+"name": "Elora, Tenn.",
+"p": [
+-86.355815,
+35.013992
+]
+},
+"NC_PLEVNA_AL": {
+"name": "Plevna, Ala.",
+"p": [
+-86.41519,
+34.964879
+]
+},
+"NC_NEW_MARKET_AL": {
+"name": "New Market, Ala.",
+"p": [
+-86.430329,
+34.912886
+]
+},
+"NC_DEPOSIT_AL": {
+"name": "Deposit, Ala.",
+"p": [
+-86.452219,
+34.857086
+]
+},
+"NC_BELL_FACTORY_AL": {
+"name": "Bell Factory, Ala.",
+"p": [
+-86.466388,
+34.828864
+]
+},
+"NC_CHASE_AL": {
+"name": "Chase, Ala.",
+"p": [
+-86.537507,
+34.785464
+]
+},
+"NC_HUNTSVILLE_AL": {
+"name": "Huntsville, Ala.",
+"p": [
+-86.595269,
+34.737148
+]
+},
+"NC_WINCHESTER_TN": {
+"name": "Winchester, Tenn.",
+"p": [
+-86.110244,
+35.183615
+]
+},
+"NC_KASSERMAN_TN": {
+"name": "Kasserman, Tenn.",
+"p": [
+-86.165563,
+35.145655
+]
+},
+"NC_BELVIDERE_TN": {
+"name": "Belvidere, Tenn.",
+"p": [
+-86.190685,
+35.125969
+]
+},
+"NC_MAXWELL_TN": {
+"name": "Maxwell, Tenn.",
+"p": [
+-86.222773,
+35.092332
+]
+},
+"NC_BEANS_CREEK_TN": {
+"name": "Beans Creek, Tenn.",
+"p": [
+-86.247796,
+35.060771
+]
+},
+"NC_HUNTLAND_TN": {
+"name": "Huntland, Tenn.",
+"p": [
+-86.26907,
+35.051192
+]
+},
+"NC_FLINTVILLE_TN": {
+"name": "Flintville, Tenn.",
+"p": [
+-86.41995,
+35.062688
+]
+},
+"NC_BRIGHTON_TN": {
+"name": "Brighton, Tenn.",
+"p": [
+-86.43908,
+35.080019
+]
+},
+"NC_KELSO_TN": {
+"name": "Kelso, Tenn.",
+"p": [
+-86.468069,
+35.125636
+]
+},
+"NC_FAYETTEVILLE_TN": {
+"name": "Fayetteville, Tenn.",
+"p": [
+-86.566848,
+35.149536
+]
+},
+"NC_HOWELL_TN": {
+"name": "Howell, Tenn.",
+"p": [
+-86.610626,
+35.228651
+]
+},
+"NC_PETERSBURG_TN": {
+"name": "Petersburg, Tenn.",
+"p": [
+-86.63479,
+35.318002
+]
+},
+"NC_TALLEY_TN": {
+"name": "Talley, Tenn.",
+"p": [
+-86.683314,
+35.355195
+]
+},
+"NC_BELFAST_TN": {
+"name": "Belfast, Tenn.",
+"p": [
+-86.696193,
+35.415261
+]
+},
+"LN_LEWISBURG_TN": {
+"name": "Lewisburg, Tenn.",
+"p": [
+-86.80095,
+35.4532
+]
+},
+"NC_SEWANEE_TN": {
+"name": "Sewanee, Tenn.",
+"p": [
+-85.916941,
+35.194733
+]
+},
+"NC_ST_ANDREWS_TN": {
+"name": "St. Andrews, Tenn.",
+"p": [
+-85.892577,
+35.211285
+]
+},
+"NC_MONTEAGLE_TN": {
+"name": "Monteagle, Tenn.",
+"p": [
+-85.839682,
+35.240866
+]
+},
+"NC_SUMMERFIELD_TN": {
+"name": "Summerfield, Tenn.",
+"p": [
+-85.804199,
+35.250825
+]
+},
+"NC_TRACY_CITY_TN": {
+"name": "Tracy City, Tenn.",
+"p": [
+-85.736689,
+35.260266
+]
+},
+"NC_COALMONT_TN": {
+"name": "Coalmont, Tenn.",
+"p": [
+-85.704141,
+35.334678
+]
+},
+"NC_PALMER_TN": {
+"name": "Palmer, Tenn.",
+"p": [
+-85.564137,
+35.355713
+]
+}
+}
+}

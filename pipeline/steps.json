@@ -1611,7 +1611,8 @@
         "traces/cofg/cofg.geojson",
         "traces/asab/asab.geojson",
         "ab_lines.py",
-        "ab_table.py"
+        "ab_table.py",
+        "traces/wpr/eastpoint_atlanta.json"
       ]
     },
     {
@@ -2266,6 +2267,49 @@
       ],
       "input_globs": [
         "timetables_ln/ln_*.csv"
+      ]
+    },
+    {
+      "name": "nc_build",
+      "script": "nc_build.py",
+      "needs": [
+        "ln_build",
+        "sou_build",
+        "ic_build",
+        "ssw_build"
+      ],
+      "inputs": [
+        "timetables_nc/specs.json",
+        "traces/nc/nc.geojson",
+        "traces/nc/nc_links.geojson",
+        "nc_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_nc/nc_*.csv"
+      ]
+    },
+    {
+      "name": "wpr_build",
+      "script": "wpr_build.py",
+      "needs": [
+        "cofg_build",
+        "ln_build",
+        "sou_build"
+      ],
+      "inputs": [
+        "timetables_wpr/specs.json",
+        "traces/wpr/wpr.geojson",
+        "traces/wpr/wpr_links.geojson",
+        "wpr_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_wpr/wpr_*.csv"
       ]
     },
     {

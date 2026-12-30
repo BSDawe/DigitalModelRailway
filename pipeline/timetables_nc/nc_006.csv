@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=149 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=148 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Decherd, Tenn.|NC_DECHERD_TN",1,E,10.15a,5.55p
+3.2,"Winchester, Tenn.|NC_WINCHESTER_TN",1,E,10.27a,5.45p
+7.2,"Kasserman, Tenn.|NC_KASSERMAN_TN",0,E,10.37a,5.36p
+9.1,"Belvidere, Tenn.|NC_BELVIDERE_TN",0,E,10.43a,5.32p
+12.0,"Maxwell, Tenn.|NC_MAXWELL_TN",0,E,10.49a,5.25p
+14.5,"Beans Creek, Tenn.|NC_BEANS_CREEK_TN",0,E,10.55a,5.20p
+15.9,"Huntland, Tenn.|NC_HUNTLAND_TN",1,E,11.02a,5.15p
+21.6,"Elora, Tenn.|NC_ELORA_TN",1,E,11.20a,5.00p
+26.7,"Plevna, Ala.|NC_PLEVNA_AL",0,E,11.32a,4.45p
+30.8,"New Market, Ala.|NC_NEW_MARKET_AL",1,E,11.42a,4.30p
+35.0,"Deposit, Ala.|NC_DEPOSIT_AL",0,E,f11.51a,f4.17p
+37.2,"Bell Factory, Ala.|NC_BELL_FACTORY_AL",0,E,f11.57a,f4.09p
+42.4,"Chase, Ala.|NC_CHASE_AL",1,E,f12.10p,f3.55p
+48.5,"Huntsville, Ala.|NC_HUNTSVILLE_AL",1,E,12.30p,3.40p

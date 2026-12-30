@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/wpr_lines.py (the notes are with the transcriptions, timetables_wpr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=50 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Union Point, Ga.|WPR_UNION_POINT_GA",1,E,5.45a,12.30p
+5.0,"Woodville, Ga.|WPR_WOODVILLE_GA",0,E,f5.57a,11.30a
+7.0,"Bairdstown, Ga.|WPR_BAIRDSTOWN_GA",0,E,f6.02a,f11.07a
+13.0,"Maxeys, Ga.|WPR_MAXEYS_GA",1,E,f6.17a,f10.55a
+16.0,"Stephens, Ga.|WPR_STEPHENS_GA",0,E,f6.23a,f10.42a
+19.0,"Hutchings, Ga.|WPR_HUTCHINGS_GA",0,E,f6.31a,f10.30a
+22.0,"Crawford, Ga.|WPR_CRAWFORD_GA",1,E,6.45a,10.15a
+26.0,"Arnoldsville, Ga.|WPR_ARNOLDSVILLE_GA",1,E,f7.00a,f10.00a
+31.0,"Dunlap, Ga.|WPR_DUNLAP_GA",0,E,f7.10a,f9.50a
+32.0,"Winterville, Ga.|WPR_WINTERVILLE_GA",1,E,f7.20a,f9.45a
+39.0,"Athens, Ga.|WPR_ATHENS_GA",1,E,8.00a,9.30a

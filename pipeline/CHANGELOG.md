@@ -5792,3 +5792,12 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 
 29 December 2026.
 - Memphis: in Version 563 the Louisville & Nashville's trains still turned straight into Union Station; now they run past it and back in, as Brendan has it (track_fixes.REROUTE).
+
+## Version 565
+
+29 December 2026.
+- Nashville, Chattanooga & St. Louis (nc_build; Guide pages 560 - 562): 10 lines, 34 trains, 199 stations, on Mississippi Rails' track. Same colour as the Louisville & Nashville, which controlled it. Its trains go on as the L. & N.'s at Nashville under the same numbers; the City of Memphis changes number at Bruceton (6 - 106, 105 - 5). At Memphis its trains run past Union Station and back in. Not drawn: freight-only tables (below Huntsville, Metropolis), the taxi columns of Table 17. Flag stops printed without a time are not entered.
+- West Point Route (Atlanta & West Point, Western Railway of Alabama; page 566) and Georgia Railroad (page 567), wpr_build: 6 lines, 26 trains, 112 stations, one colour (Brendan: effectively one company), each with its own name. The two halves of the West Point Route have one name, as in the Guide, so that through trains are not split at West Point. The Monroe Branch and the Tuskegee Railroad carried no passengers by the tables.
+- The Crescent (New York - New Orleans) and the Piedmont Limited (Washington - New Orleans) are whole trains now: Southern, West Point Route, Louisville & Nashville; Nos. 35 and 36 run Washington - Montgomery.
+- The Central of Georgia runs East Point - Atlanta over the A. & W. P.'s track, not a dashed line. Dashed: the Western Railway of Alabama over the river into Selma (2.9 miles; the file stops short).
+- Checks: GTFS 0 problems, 0.0 km undrawn, planner 0 problems, 21 impossible hops (none new).

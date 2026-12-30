@@ -1,0 +1,304 @@
+{
+"_pt": {
+"Atlanta": [
+-84.397529,
+33.753066
+],
+"East Point": [
+-84.4394,
+33.6795
+],
+"College Park": [
+-84.4494,
+33.6534
+],
+"Union City": [
+-84.5424,
+33.5871
+],
+"Fairburn": [
+-84.581,
+33.5671
+],
+"Palmetto": [
+-84.6697,
+33.5179
+],
+"Newnan": [
+-84.795,
+33.379
+],
+"Moreland": [
+-84.768,
+33.286
+],
+"Grantville": [
+-84.836,
+33.235
+],
+"Hogansville": [
+-84.914,
+33.173
+],
+"La Grange": [
+-85.032,
+33.038
+],
+"West Point": [
+-85.183,
+32.877
+],
+"Opelika": [
+-85.378,
+32.645
+],
+"Auburn": [
+-85.481,
+32.611
+],
+"Loachapoka": [
+-85.597,
+32.604
+],
+"Notasulga": [
+-85.672,
+32.561
+],
+"Montgomery": [
+-86.314283,
+32.380886
+],
+"Selma": [
+-87.015852,
+32.414822
+],
+"Milstead": [
+-85.898,
+32.444
+],
+"Chehaw": [
+-85.724,
+32.476
+],
+"Lowndesboro": [
+-86.611,
+32.299
+],
+"Benton": [
+-86.817,
+32.306
+],
+"Augusta": [
+-81.962659,
+33.472004
+],
+"Grovetown": [
+-82.198,
+33.45
+],
+"Harlem": [
+-82.312,
+33.415
+],
+"Dearing": [
+-82.385,
+33.415
+],
+"Thomson": [
+-82.504,
+33.471
+],
+"Camak": [
+-82.647,
+33.4526
+],
+"Norwood": [
+-82.706,
+33.463
+],
+"Barnett": [
+-82.8143,
+33.516
+],
+"Crawfordville": [
+-82.896,
+33.554
+],
+"Union Point": [
+-83.0744,
+33.6149
+],
+"Greensboro": [
+-83.182,
+33.576
+],
+"Buckhead": [
+-83.362,
+33.569
+],
+"Madison": [
+-83.473,
+33.593
+],
+"Rutledge": [
+-83.612,
+33.626
+],
+"Social Circle": [
+-83.718,
+33.656
+],
+"Covington": [
+-83.858,
+33.606
+],
+"Conyers": [
+-84.017,
+33.668
+],
+"Lithonia": [
+-84.105,
+33.712
+],
+"Stone Mountain": [
+-84.17,
+33.808
+],
+"Clarkston": [
+-84.24,
+33.81
+],
+"Decatur": [
+-84.296,
+33.771
+],
+"Atlanta (Union Station)": [
+-84.392556,
+33.754961
+],
+"Warrenton": [
+-82.662,
+33.407
+],
+"Sparta": [
+-82.976,
+33.276
+],
+"Milledgeville": [
+-83.23,
+33.075
+],
+"Haddock": [
+-83.429,
+33.033
+],
+"Macon": [
+-83.62531,
+32.829917
+],
+"Sharon": [
+-82.794,
+33.559
+],
+"Washington": [
+-82.74,
+33.736
+],
+"Maxeys": [
+-83.174,
+33.756
+],
+"Crawford": [
+-83.1548,
+33.8792
+],
+"Arnoldsville": [
+-83.215,
+33.909
+],
+"Winterville": [
+-83.278,
+33.967
+],
+"Athens": [
+-83.3731,
+33.9638
+]
+},
+"_gid": {
+"Atlanta": "CGA_ATLANTA_GA",
+"Atlanta (Union Station)": "LN_ATLANTA_GA",
+"Montgomery": "LN_MONTGOMERY_AL",
+"Selma": "SOU_SELMA_AL",
+"Augusta": "SOU_AUGUSTA_GA",
+"Macon": "CGA_MACON_GA"
+},
+"_names": {
+"Atlanta (Union Station)": "Atlanta",
+"Madison (Ala.)": "Madison"
+},
+"_st": {
+"Lanett": "AL",
+"Cusseta": "AL",
+"Opelika": "AL",
+"Auburn": "AL",
+"Loachapoka": "AL",
+"Notasulga": "AL",
+"Chehaw": "AL",
+"Cloughs": "AL",
+"Franklin": "AL",
+"Baldwin Farms": "AL",
+"Hornady": "AL",
+"Milstead": "AL",
+"Shorter's": "AL",
+"Tysonville": "AL",
+"Mount Meigs": "AL",
+"Cook's": "AL",
+"Madison (Ala.)": "AL",
+"Boylston": "AL",
+"Montgomery": "AL",
+"West Point": "GA"
+},
+"t01": {
+"tables": [
+"t01s",
+"t01n"
+],
+"states": "GA AL"
+},
+"t02": {
+"tables": [
+"t02w",
+"t02e"
+],
+"states": "AL"
+},
+"t03": {
+"tables": [
+"t03w",
+"t03e"
+],
+"states": "GA"
+},
+"t04": {
+"tables": [
+"t04s",
+"t04n"
+],
+"states": "GA"
+},
+"t05": {
+"tables": [
+"t05n",
+"t05s"
+],
+"states": "GA"
+},
+"t06": {
+"tables": [
+"t06n",
+"t06s"
+],
+"states": "GA"
+}
+}

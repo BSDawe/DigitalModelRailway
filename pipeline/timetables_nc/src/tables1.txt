@@ -1,0 +1,586 @@
+# written by tools/nc_gen/gen.py
+
+@table t01n T1 Atlanta - Chattanooga - Nashville
+@cols 4 92 94 80 12
+@days daily daily daily daily Wed,Sat
+@start 9.00p 6.45p 9.45a 9.30a 8.40a
+@name 92 Dixie Limited
+@name 94 Dixie Flyer
+@name 80 The Georgian
+@name 12 Dixie Flagler
+@section A E
+0.0 | Atlanta | 9.00 6.45 9.45 9.30 8.40
+6.7 | Bolton | z9.14 - - - -
+10.8 | Vinings | z9.20 - - - -
+14.7 | Smyrna (Ga.) | z9.28 - - - -
+20.1 | Marietta | 9.40 d7.20 10.26 - -
+28.3 | Kennesaw | z9.51 - - - -
+34.3 | Acworth | 10.01 - - - -
+42.7 | Emerson | z10.17 - - - -
+46.6 | Cartersville | 10.30 - 11.10 - -
+57.7 | Kingston | 10.50 - - - -
+62.6 | Halls | z11.00 - - - -
+67.3 | Adairsville | 11.12 - - - -
+73.5 | McDaniels | z11.22 - - - -
+76.9 | Calhoun | 11.32 - 11.57 - -
+82.7 | Resaca | z11.42 - - - -
+88.8 | Tilton | z11.52 - - - -
+97.6 | Dalton | 12.10 9.16 12.24 - -
+113.1 | Ringgold | 12.35 f9.35 - - -
+118.8 | Graysville | z12.43 - - - -
+@tz C
+124.5 | Chickamauga | z11.50 - - - -
+127.4 | Tyner | - - - - -
+135.3 | Chattanooga ar | 12.25 9.25 12.35 11.25 10.55
+135.3 | Chattanooga lv | 12.45 9.35 12.45 11.30 11.02
+146.1 | Hooker | - - - - -
+157.6 | Shellmound | z1.21 - - - -
+162.1 | Long Island | - - - - -
+165.0 | Bridgeport | 1.43 - 1.34 - -
+174.5 | Stevenson | 2.01 - 1.46 - -
+180.9 | Bass | z2.09 - z1.53 - -
+185.4 | Anderson | z2.18 - - - -
+191.2 | Sherwood | 2.30 - 2.09 - -
+200.3 | Cowan | 3.00 v11.12 g2.30 g12.48 -
+205.3 | Decherd | 3.20 11.30 2.50 - -
+210.4 | Estill Springs | 3.30 - - - -
+218.5 | Tullahoma | 3.55 11.55 3.12 - o12.53
+225.3 | Normandy | z4.08 - - - -
+230.5 | Haley | - - - - -
+232.5 | Wartrace | 4.30 - 3.34 - -
+236.9 | Bell Buckle | 4.40 - g3.40 - -
+242.3 | Fosterville | z4.52 - - - -
+246.2 | Christiana | - - - - -
+255.9 | Murfreesboro | 5.20 v12.43 4.10 - -
+267.4 | Smyrna (Tenn.) | 5.45 - z4.30 - -
+271.9 | Lavergne | z5.55 - - - -
+278.1 | Antioch | z6.05 - - - -
+287.6 | Nashville | 6.30 1.40 5.15 2.30 2.20
+
+@table t01s T1 Atlanta - Chattanooga - Nashville
+@cols 93 95 81 11 3
+@days daily daily daily Mon,Thu,Sun daily
+@start 1.10a 10.50a 3.52p 4.43p 9.00p
+@name 93 Dixie Limited
+@name 95 Dixie Flyer
+@name 81 The Georgian
+@name 11 Dixie Flagler
+@section A C
+0.0 | Nashville | 1.10 10.50 3.52 4.43 9.00
+9.5 | Antioch | - - - - z9.18
+15.7 | Lavergne | - - - - z9.28
+20.2 | Smyrna (Tenn.) | - z11.18 - - 9.38
+31.7 | Murfreesboro | - 11.35 - - 10.00
+41.4 | Christiana | - - - - -
+45.3 | Fosterville | - - - - z10.18
+50.7 | Bell Buckle | - h11.59 - - 10.27
+55.1 | Wartrace | - 12.10 - - 10.40
+57.1 | Haley | - - - - -
+62.3 | Normandy | - - - - z10.50
+69.1 | Tullahoma | 2.37 12.32 - p6.03 11.10
+77.2 | Estill Springs | - - - - z11.20
+82.3 | Decherd | 2.54 12.53 - - 11.30
+87.3 | Cowan | q3.00 h1.15 h5.21 - 12.02
+96.4 | Sherwood | - - - - z12.30
+102.2 | Anderson | - - - - z12.40
+106.7 | Bass | - z1.53 - - z12.47
+113.1 | Stevenson | - 2.02 - - 1.00
+122.6 | Bridgeport | - 2.17 - - 1.20
+125.5 | Long Island | - - - - -
+130.0 | Shellmound | - - - - z1.35
+141.5 | Hooker | - - - - -
+152.3 | Chattanooga ar | 5.05 3.20 6.52 8.00 2.30
+152.3 | Chattanooga lv | 5.15 3.30 6.57 8.07 2.50
+160.2 | Tyner | - - - - -
+163.1 | Chickamauga | - - - - z3.12
+@tz E
+168.8 | Graysville | - - - - z4.20
+174.5 | Ringgold | f6.50 - - - 4.33
+190.0 | Dalton | r7.08 5.26 - - 5.05
+198.8 | Tilton | - - - - z5.20
+204.9 | Resaca | - - - - z5.30
+210.7 | Calhoun | - 5.57 - - 5.44
+214.1 | McDaniels | - - - - z5.49
+220.3 | Adairsville | - - - - 6.00
+225.0 | Halls | - - - - z6.07
+229.9 | Kingston | - - - - 6.17
+241.0 | Cartersville | - 6.44 - - 6.40
+244.9 | Emerson | - - - - z6.49
+253.3 | Acworth | - - - - 7.03
+259.3 | Kennesaw | - - - - 7.14
+267.5 | Marietta | l9.01 7.31 - - 7.30
+272.9 | Smyrna (Ga.) | - - - - z7.43
+276.8 | Vinings | - - - - z7.50
+280.9 | Bolton | - - - - z7.57
+287.6 | Atlanta | 9.55 8.20 10.52 12.23 8.25
+
+@table t01bw T1b Nashville - Bruceton
+@cols 4 6
+@days daily daily
+@start 7.00a 2.40p
+@name 6 City of Memphis
+@section A C
+0.0 | Nashville | 7.00 2.40
+12.7 | Bellevue | z7.21 -
+16.2 | Newsom | - -
+20.1 | Pegram | z7.32 -
+24.3 | Kingston Springs | 7.39 -
+30.4 | White Bluff | 7.50 -
+37.3 | Burns | 7.59 -
+39.6 | Colesburg | z8.03 -
+41.8 | Dickson | 8.15 3.33
+44.9 | Pond | z8.20 -
+50.0 | Tennessee City | 8.27 -
+57.1 | McEwen | 8.37 -
+61.8 | Gorman | z8.44 -
+66.8 | Waverly | 8.55 -
+75.3 | Denver | - -
+79.7 | Johnsonville | f9.14 -
+86.7 | Camden | 9.30 -
+95.6 | Bruceton | 10.00 4.35
+
+@table t01be T1b Nashville - Bruceton
+@cols 5 3
+@days daily daily
+@start 11.10a 5.30p
+@name 5 City of Memphis
+@section A C
+0.0 | Bruceton | 11.10 5.30
+8.9 | Camden | - 5.48
+15.9 | Johnsonville | - f5.58
+20.3 | Denver | - -
+28.8 | Waverly | - 6.18
+33.8 | Gorman | - -
+38.5 | McEwen | - 6.33
+45.6 | Tennessee City | - f6.44
+50.7 | Pond | - z6.51
+53.8 | Dickson | 12.12 7.00
+56.0 | Colesburg | - f7.05
+58.3 | Burns | - 7.10
+65.2 | White Bluff | - 7.20
+71.3 | Kingston Springs | - 7.32
+75.5 | Pegram | - z7.39
+79.4 | Newsom | - -
+82.9 | Bellevue | - z7.50
+95.6 | Nashville | 1.05 8.30
+
+@table t01cw T1c Bruceton - Memphis
+@cols 104 106
+@days daily daily
+@start 10.25a 4.40p
+@name 106 City of Memphis
+@section A C
+0.0 | Bruceton | 10.25 4.40
+6.2 | Buena Vista | 10.36 -
+12.4 | Westport | 10.48 -
+16.1 | Yuma | 10.54 -
+21.1 | Wildersville | 11.02 -
+26.6 | Timberlake | f11.10 -
+32.2 | Lexington | 11.25 5.17
+41.8 | Huron | f11.42 -
+44.3 | Luray | f11.46 -
+47.6 | Beech Bluff | f11.51 -
+58.1 | Jackson | 12.10 5.48
+67.8 | Neely | z12.31 -
+71.1 | Denmark | z12.36 -
+74.7 | Mercer | 12.42 -
+78.2 | Hatchie | - -
+80.9 | Vildo | f12.52 -
+87.4 | Whiteville | 1.05 -
+94.0 | Laconia | f1.15 -
+100.3 | Somerville | 1.28 6.37
+106.4 | Warren | f1.43 -
+110.6 | Oakland | 1.50 -
+114.6 | Hickory Withe | f1.57 -
+118.5 | Eads | f2.04 -
+126.8 | Cordova | 2.18 -
+138.1 | Aulon | f2.35 -
+139.2 | Lenox | 2.40 7.24
+143.4 | Memphis | 3.10 7.40
+
+@table t01ce T1c Bruceton - Memphis
+@cols 105 103
+@days daily daily
+@start 8.05a 12.45p
+@name 105 City of Memphis
+@section A C
+0.0 | Memphis | 8.05 12.45
+4.2 | Lenox | 8.16 12.58
+5.3 | Aulon | - f1.01
+16.6 | Cordova | - 1.17
+24.9 | Eads | - f1.27
+28.8 | Hickory Withe | - f1.32
+32.8 | Oakland | - 1.37
+37.0 | Warren | - f1.43
+43.1 | Somerville | 9.03 1.55
+49.4 | Laconia | - f2.07
+56.0 | Whiteville | - 2.15
+62.5 | Vildo | - f2.28
+65.2 | Hatchie | - -
+68.7 | Mercer | - 2.39
+72.3 | Denmark | - f2.46
+75.6 | Neely | - f2.53
+85.3 | Jackson | 9.53 3.05
+95.8 | Beech Bluff | - f3.33
+99.1 | Luray | - f3.39
+101.6 | Huron | - f3.44
+111.2 | Lexington | 10.25 4.03
+116.8 | Timberlake | - f4.13
+122.3 | Wildersville | - 4.22
+127.3 | Yuma | - f4.29
+131.0 | Westport | - 4.35
+137.2 | Buena Vista | - f4.48
+143.4 | Bruceton | 11.05 5.10
+
+@table t02n T2 Bruceton - Paducah
+@cols 103
+@days daily
+@start 5.25p
+@section A C
+0.0 | Bruceton | 5.25
+5.7 | Vale | f5.40
+11.5 | Mansfield | 5.51
+15.7 | Van Dyke | f5.59
+22.2 | Paris | 6.20
+27.7 | Whitlock | 6.34
+33.2 | Puryear | 6.45
+37.2 | Hazel | 6.53
+45.0 | Murray | 7.12
+51.1 | Almo | f7.25
+54.4 | Dexter | f7.31
+55.9 | Hardin | 7.34
+60.0 | Glade | f7.42
+64.0 | Benton | 7.49
+68.3 | Iola | f7.58
+72.2 | Elva | f8.05
+77.2 | Oaks | f8.15
+84.8 | Paducah | 8.45
+
+@table t02s T2 Bruceton - Paducah
+@cols 104
+@days daily
+@start 7.00a
+@section A C
+0.0 | Paducah | 7.00
+7.6 | Oaks | f7.14
+12.6 | Elva | f7.24
+16.5 | Iola | f7.31
+20.8 | Benton | 7.41
+24.8 | Glade | f7.49
+28.9 | Hardin | 7.57
+30.4 | Dexter | f8.00
+33.7 | Almo | f8.07
+39.8 | Murray | 8.20
+47.6 | Hazel | 8.35
+51.6 | Puryear | 8.43
+57.1 | Whitlock | 8.53
+62.6 | Paris | 9.04
+69.1 | Van Dyke | f9.22
+73.3 | Mansfield | 9.30
+79.1 | Vale | f9.42
+84.8 | Bruceton | 10.05
+
+@table t03s T3 Dickson - Centreville - Hohenwald
+@cols M161
+@days Mon,Wed,Fri
+@start 9.00a
+@section A C
+0.0 | Dickson | 9.00
+2.2 | Colesburg | 9.30
+4.8 | Pomona | f9.38
+6.5 | Tidwell | f9.45
+8.3 | Iron Hill | f9.51
+11.0 | Bon Aqua | f10.01
+14.4 | Lyle | 10.30
+21.3 | Brown | -
+22.8 | Graham | f10.56
+24.3 | Nunnelly | 11.06
+26.1 | Goodrich | f11.14
+28.5 | Moore | -
+30.1 | Grinders | f11.30
+32.4 | Centreville | 11.45
+33.6 | Twomey | 11.55
+35.5 | Deans | f12.03
+38.4 | Watson | f12.15
+39.4 | Buffalo | f12.20
+42.6 | Aetna | f12.32
+45.9 | Kimmins | f12.47
+52.3 | Hohenwald | 1.10
+
+@table t03n T3 Dickson - Centreville - Hohenwald
+@cols M162
+@days Tue,Thu,Sat
+@start 5.35a
+@section A C
+0.0 | Hohenwald | 5.35
+6.4 | Kimmins | f5.55
+9.7 | Aetna | f6.05
+12.9 | Buffalo | f6.20
+13.9 | Watson | f6.25
+16.8 | Deans | f6.35
+18.7 | Twomey | 6.50
+19.9 | Centreville | 6.55
+22.2 | Grinders | f7.05
+23.8 | Moore | -
+26.2 | Goodrich | f7.18
+28.0 | Nunnelly | 7.26
+29.5 | Graham | f7.31
+31.0 | Brown | -
+37.9 | Lyle | 8.01
+41.3 | Bon Aqua | f8.12
+44.0 | Iron Hill | f8.22
+45.8 | Tidwell | f8.30
+47.5 | Pomona | f8.36
+50.1 | Colesburg | 8.45
+52.3 | Dickson | 9.00
+
+@table t04w T4 Bruceton - Hickman
+@cols 4
+@days daily
+@start 10.20a
+@section A C
+0.0 | Bruceton | 10.20
+1.7 | Hollow Rock | 10.25
+6.3 | Rosser | z10.33
+10.5 | Huntingdon | 10.40
+17.5 | Hico | f10.55
+22.2 | McKenzie | 11.10
+30.0 | Gleason | 11.24
+37.3 | Dresden | 11.38
+43.5 | Ralston | 11.55
+46.5 | Martin | 12.08
+49.3 | Gardner | 12.15
+52.5 | Terrell | 12.22
+56.1 | Gibbs | 12.32
+59.3 | Union City | 12.45
+65.1 | Woodland Mills | 12.57
+66.6 | State Line | f1.02
+73.0 | Ryan | f1.15
+76.6 | Hickman | 1.30
+
+@table t04e T4 Bruceton - Hickman
+@cols 3
+@days daily
+@start 2.00p
+@section A C
+0.0 | Hickman | 2.00
+3.6 | Ryan | z2.10
+10.0 | State Line | f2.22
+11.5 | Woodland Mills | 2.25
+17.3 | Union City | 2.43
+20.5 | Gibbs | 2.53
+24.1 | Terrell | 3.00
+27.3 | Gardner | 3.07
+30.1 | Martin | 3.12
+33.1 | Ralston | 3.25
+39.3 | Dresden | 3.40
+46.6 | Gleason | 3.55
+54.4 | McKenzie | 4.10
+59.1 | Hico | f4.25
+66.1 | Huntingdon | 4.40
+70.3 | Rosser | z4.48
+74.9 | Hollow Rock | 4.55
+76.6 | Bruceton | 5.10
+
+@table t06n T6 Bridgeport - Pikeville
+@cols M189
+@days exSun
+@start 6.00a
+@section A C
+0.0 | Bridgeport | 6.00
+2.9 | Richard City | 6.10
+4.9 | South Pittsburg | 6.25
+7.7 | Kimball | f6.34
+11.8 | Jasper | 6.45
+15.6 | Sequatchie | f6.55
+19.0 | Victoria | f7.05
+22.6 | Whitwell | 7.20
+25.8 | Shirleyton | -
+29.5 | Cartwright | -
+32.4 | Daus | 7.43
+37.0 | Dunlap | 7.58
+42.3 | Mt. Airy | f8.15
+44.9 | Pailo | f8.24
+48.3 | College | 8.32
+51.9 | Lees | f8.42
+56.9 | Pikeville | 9.00
+
+@table t06s T6 Bridgeport - Pikeville
+@cols M188
+@days exSun
+@start 9.30a
+@section A C
+0.0 | Pikeville | 9.30
+5.0 | Lees | f9.45
+8.6 | College | 9.55
+12.0 | Pailo | f10.05
+14.6 | Mt. Airy | f10.15
+19.9 | Dunlap | 10.35
+24.5 | Daus | 10.50
+27.4 | Cartwright | -
+31.1 | Shirleyton | -
+34.3 | Whitwell | 11.20
+37.9 | Victoria | 11.32
+41.3 | Sequatchie | 11.45
+45.1 | Jasper | 12.01
+49.2 | Kimball | f12.13
+52.0 | South Pittsburg | 12.33
+54.0 | Richard City | 12.43
+56.9 | Bridgeport | 1.15
+
+@table t09e T9 Tullahoma - Sparta
+@cols M185
+@days exSun
+@start 5.25a
+@section A C
+0.0 | Tullahoma | 5.25
+11.7 | Manchester | 6.05
+19.2 | Summitville | 6.30
+24.3 | Morrison | 6.45
+29.5 | Smartts | 7.00
+34.2 | McMinnville | 7.55
+41.3 | Rowland | f8.15
+44.5 | Campaign | 8.25
+46.4 | Rock Island | 8.32
+47.9 | Walling | 8.37
+49.8 | Quebeck | 8.45
+54.2 | Doyle | 9.07
+60.5 | Sparta | 9.22
+
+@table t09w T9 Tullahoma - Sparta
+@cols M184
+@days exSun
+@start 11.00a
+@section A C
+0.0 | Sparta | 11.00
+6.3 | Doyle | 11.15
+10.7 | Quebeck | 11.27
+12.6 | Walling | 11.33
+14.1 | Rock Island | 11.39
+16.0 | Campaign | 11.49
+19.2 | Rowland | f11.59
+26.3 | McMinnville | 1.00
+31.0 | Smartts | 1.15
+36.2 | Morrison | 1.30
+41.3 | Summitville | 1.45
+48.8 | Manchester | 2.10
+60.5 | Tullahoma | 3.00
+
+@table t10w T10 Wartrace - Shelbyville
+@cols M221 M225
+@days exSun exSun
+@start 8.10a 12.15p
+@section A C
+0.0 | Wartrace | 8.10 12.15
+8.2 | Shelbyville | 8.40 12.45
+
+@table t10e T10 Wartrace - Shelbyville
+@cols M220 M224
+@days exSun exSun
+@start 11.30a 2.30p
+@section A C
+0.0 | Shelbyville | 11.30 2.30
+8.2 | Wartrace | 11.55 2.55
+
+@table t14s T14 Elora - Huntsville
+@cols M149
+@days exSun
+@start 10.20a
+@section A C
+0.0 | Elora | 10.20
+5.1 | Plevna | 10.32
+9.2 | New Market | 10.42
+13.4 | Deposit | f10.51
+15.6 | Bell Factory | f10.57
+20.8 | Chase | f11.10
+26.9 | Huntsville | 11.30
+
+@table t14n T14 Elora - Huntsville
+@cols M148
+@days exSun
+@start 2.40p
+@section A C
+0.0 | Huntsville | 2.40
+6.1 | Chase | f2.55
+11.3 | Bell Factory | f3.09
+13.5 | Deposit | f3.17
+17.7 | New Market | 3.30
+21.8 | Plevna | 3.45
+26.9 | Elora | 4.00
+
+@table t15w T15 Decherd - Elora - Fayetteville - Lewisburg
+@cols M147 M149
+@days exSun exSun
+@start 6.30a 9.15a
+@section A C
+0.0 | Decherd | 6.30 9.15
+3.2 | Winchester | 6.45 c9.27
+7.2 | Kasserman | f6.55 c9.37
+9.1 | Belvidere | 7.06 c9.43
+12.0 | Maxwell | 7.14 c9.49
+14.5 | Beans Creek | 7.25 c9.55
+15.9 | Huntland | 7.35 c10.02
+21.6 | Elora | 7.55 10.20
+26.6 | Flintville | 8.10 .
+28.2 | Brighton | f8.17 .
+31.9 | Kelso | 8.29 .
+38.9 | Fayetteville ar | 9.00 .
+38.9 | Fayetteville lv | 10.15 .
+45.7 | Howell | f10.35 .
+52.1 | Petersburg | 10.55 .
+56.2 | Talley | f11.15 .
+61.1 | Belfast | f11.30 .
+66.9 | Lewisburg | 12.05 .
+
+@table t15e T15 Decherd - Elora - Fayetteville - Lewisburg
+@cols M146 M148
+@days exSun exSun
+@start 2.00p 4.00p
+@section A C
+0.0 | Lewisburg | 2.00 .
+5.8 | Belfast | f2.18 .
+10.7 | Talley | f2.33 .
+14.8 | Petersburg | 2.46 .
+21.2 | Howell | f3.07 .
+28.0 | Fayetteville ar | 3.45 .
+28.0 | Fayetteville lv | 4.45 .
+35.0 | Kelso | 5.00 .
+38.7 | Brighton | f5.20 .
+40.3 | Flintville | 5.25 .
+45.3 | Elora ar | 5.35 .
+45.3 | Elora lv | 5.40 4.00
+51.0 | Huntland | 5.55 d4.15
+52.4 | Beans Creek | 6.00 d4.20
+54.9 | Maxwell | 6.06 d4.25
+57.8 | Belvidere | 6.13 d4.32
+59.7 | Kasserman | f6.20 d4.36
+63.7 | Winchester | 6.35 d4.45
+66.9 | Decherd | 6.55 4.55
+
+@table t17e T17 Cowan - Tracy City - Palmer
+@cols M133 M131
+@days exSun exSun
+@start 10.10a 8.00a
+@section A C
+0.0 | Cowan | 10.10 .
+8.0 | Sewanee | 11.05 .
+9.9 | St. Andrews | - .
+13.7 | Monteagle | 11.35 .
+16.0 | Summerfield | - .
+19.8 | Tracy City | 11.55 8.00
+26.8 | Coalmont | . 8.20
+37.6 | Palmer | . 9.00
+
+@table t17w T17 Cowan - Tracy City - Palmer
+@cols M132 M130
+@days exSun exSun
+@start 7.00a 10.00a
+@section A C
+0.0 | Palmer | . 10.00
+10.8 | Coalmont | . 10.50
+17.8 | Tracy City | 7.00 11.15
+21.6 | Summerfield | - .
+23.9 | Monteagle | 7.25 .
+27.7 | St. Andrews | - .
+29.6 | Sewanee | 7.55 .
+37.6 | Cowan | 8.35 .

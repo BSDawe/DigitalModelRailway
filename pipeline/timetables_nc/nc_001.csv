@@ -1,0 +1,86 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=passenger
+#train col=c1 num=3 dir=up days="daily" kind=passenger
+#train col=c2 num=92 dir=down days="daily" kind=passenger name="Dixie Limited"
+#train col=c3 num=94 dir=down days="daily" kind=passenger name="Dixie Flyer"
+#train col=c4 num=80 dir=down days="daily" kind=passenger name="The Georgian"
+#train col=c5 num=12 dir=down days="Wed,Sat" kind=passenger name="Dixie Flagler"
+#train col=c6 num=93 dir=up days="daily" kind=passenger name="Dixie Limited"
+#train col=c7 num=95 dir=up days="daily" kind=passenger name="Dixie Flyer"
+#train col=c8 num=81 dir=up days="daily" kind=passenger name="The Georgian"
+#train col=c9 num=11 dir=up days="Mon,Thu,Sun" kind=passenger name="Dixie Flagler"
+#train col=c10 num=6 dir=down days="daily" kind=passenger name="City of Memphis"
+#train col=c11 num=5 dir=up days="daily" kind=passenger name="City of Memphis"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"Atlanta, Ga.|LN_ATLANTA_GA",1,E,9.00p,8.25a,6.45p,9.45a,9.30a,8.40a,9.55a,8.20p,10.52p,12.23a,,
+6.7,"Bolton, Ga.|NC_BOLTON_GA",0,E,9.14p,7.57a,,,,,,,,,,
+10.8,"Vinings, Ga.|NC_VININGS_GA",1,E,9.20p,7.50a,,,,,,,,,,
+14.7,"Smyrna, Ga.|NC_SMYRNA_GA",1,E,9.28p,7.43a,,,,,,,,,,
+20.1,"Marietta, Ga.|LN_MARIETTA_GA",1,E,9.40p,7.30a,7.20p,10.26a,,,9.01a,7.31p,,,,
+28.3,"Kennesaw, Ga.|NC_KENNESAW_GA",1,E,9.51p,7.14a,,,,,,,,,,
+34.3,"Acworth, Ga.|NC_ACWORTH_GA",1,E,10.01p,7.03a,,,,,,,,,,
+42.7,"Emerson, Ga.|NC_EMERSON_GA",1,E,10.17p,6.49a,,,,,,,,,,
+46.6,"Cartersville, Ga.|LN_CARTERSVILLE_GA",1,E,10.30p,6.40a,,11.10a,,,,6.44p,,,,
+57.7,"Kingston, Ga.|NC_KINGSTON_GA",1,E,10.50p,6.17a,,,,,,,,,,
+62.6,"Halls, Ga.|NC_HALLS_GA",0,E,11.00p,6.07a,,,,,,,,,,
+67.3,"Adairsville, Ga.|NC_ADAIRSVILLE_GA",1,E,11.12p,6.00a,,,,,,,,,,
+73.5,"McDaniels, Ga.|NC_MCDANIELS_GA",0,E,11.22p,5.49a,,,,,,,,,,
+76.9,"Calhoun, Ga.|NC_CALHOUN_GA",1,E,11.32p,5.44a,,11.57a,,,,5.57p,,,,
+82.7,"Resaca, Ga.|NC_RESACA_GA",1,E,11.42p,5.30a,,,,,,,,,,
+88.8,"Tilton, Ga.|NC_TILTON_GA",0,E,11.52p,5.20a,,,,,,,,,,
+97.6,"Dalton, Ga.|NC_DALTON_GA",1,E,12.10a,5.05a,9.16p,12.24p,,,7.08a,5.26p,,,,
+113.1,"Ringgold, Ga.|NC_RINGGOLD_GA",1,E,12.35a,4.33a,f9.35p,,,,f6.50a,,,,,
+118.8,"Graysville, Ga.|NC_GRAYSVILLE_GA",1,E,12.43a,4.20a,,,,,,,,,,
+124.5,"Chickamauga, Tenn.|NC_CHICKAMAUGA_TN",0,E,12.50a,4.12a,,,,,,,,,,
+135.3,"Chattanooga, Tenn.|NC_CHATTANOOGA_TN",1,E,ar 1.25a / lv 1.45a,ar 3.30a / lv 3.50a,ar 10.25p / lv 10.35p,ar 1.35p / lv 1.45p,ar 12.25p / lv 12.30p,ar 11.55a / lv 12.02p,ar 6.05a / lv 6.15a,ar 4.20p / lv 4.30p,ar 7.52p / lv 7.57p,ar 9.00p / lv 9.07p,,
+157.6,"Shellmound, Tenn.|NC_SHELLMOUND_TN",0,E,2.21a,2.35a,,,,,,,,,,
+165.0,"Bridgeport, Ala.|NC_BRIDGEPORT_AL",1,E,2.43a,2.20a,,2.34p,,,,3.17p,,,,
+174.5,"Stevenson, Ala.|SOU_STEVENSON_AL",1,E,3.01a,2.00a,,2.46p,,,,3.02p,,,,
+180.9,"Bass, Ala.|NC_BASS_AL",0,E,3.09a,1.47a,,2.53p,,,,2.53p,,,,
+185.4,"Anderson, Ala.|NC_ANDERSON_AL",0,E,3.18a,1.40a,,,,,,,,,,
+191.2,"Sherwood, Tenn.|NC_SHERWOOD_TN",1,E,3.30a,1.30a,,3.09p,,,,,,,,
+200.3,"Cowan, Tenn.|NC_COWAN_TN",1,E,4.00a,1.02a,12.12a,3.30p,1.48p,,4.00a,2.15p,6.21p,,,
+205.3,"Decherd, Tenn.|NC_DECHERD_TN",1,E,4.20a,12.30a,12.30a,3.50p,,,3.54a,1.53p,,,,
+210.4,"Estill Springs, Tenn.|NC_ESTILL_SPRINGS_TN",1,E,4.30a,12.20a,,,,,,,,,,
+218.5,"Tullahoma, Tenn.|NC_TULLAHOMA_TN",1,E,4.55a,12.10a,12.55a,4.12p,,1.53p,3.37a,1.32p,,7.03p,,
+225.3,"Normandy, Tenn.|NC_NORMANDY_TN",1,E,5.08a,11.50p,,,,,,,,,,
+232.5,"Wartrace, Tenn.|NC_WARTRACE_TN",1,E,5.30a,11.40p,,4.34p,,,,1.10p,,,,
+236.9,"Bell Buckle, Tenn.|NC_BELL_BUCKLE_TN",1,E,5.40a,11.27p,,4.40p,,,,12.59p,,,,
+242.3,"Fosterville, Tenn.|NC_FOSTERVILLE_TN",0,E,5.52a,11.18p,,,,,,,,,,
+255.9,"Murfreesboro, Tenn.|NC_MURFREESBORO_TN",1,E,6.20a,11.00p,1.43a,5.10p,,,,12.35p,,,,
+267.4,"Smyrna, Tenn.|NC_SMYRNA_TN",1,E,6.45a,10.38p,,5.30p,,,,12.18p,,,,
+271.9,"Lavergne, Tenn.|NC_LAVERGNE_TN",1,E,6.55a,10.28p,,,,,,,,,,
+278.1,"Antioch, Tenn.|NC_ANTIOCH_TN",1,E,7.05a,10.18p,,,,,,,,,,
+287.6,"Nashville, Tenn.|LN_NASHVILLE_TN",1,E,ar 7.30a / lv 8.00a,ar 9.30p / lv 10.00p,2.40a,6.15p,3.30p,3.20p,2.10a,11.50a,4.52p,5.43p,3.40p,2.05p
+300.3,"Bellevue, Tenn.|NC_BELLEVUE_TN",0,E,8.21a,8.50p,,,,,,,,,,
+307.7,"Pegram, Tenn.|NC_PEGRAM_TN",0,E,8.32a,8.39p,,,,,,,,,,
+311.9,"Kingston Springs, Tenn.|NC_KINGSTON_SPRINGS_TN",1,E,8.39a,8.32p,,,,,,,,,,
+318.0,"White Bluff, Tenn.|NC_WHITE_BLUFF_TN",1,E,8.50a,8.20p,,,,,,,,,,
+324.9,"Burns, Tenn.|NC_BURNS_TN",0,E,8.59a,8.10p,,,,,,,,,,
+327.2,"Colesburg, Tenn.|NC_COLESBURG_TN",1,E,9.03a,f8.05p,,,,,,,,,,
+329.4,"Dickson, Tenn.|NC_DICKSON_TN",1,E,9.15a,8.00p,,,,,,,,,4.33p,1.12p
+332.5,"Pond, Tenn.|NC_POND_TN",0,E,9.20a,7.51p,,,,,,,,,,
+337.6,"Tennessee City, Tenn.|NC_TENNESSEE_CITY_TN",0,E,9.27a,f7.44p,,,,,,,,,,
+344.7,"McEwen, Tenn.|NC_MCEWEN_TN",1,E,9.37a,7.33p,,,,,,,,,,
+349.4,"Gorman, Tenn.|NC_GORMAN_TN",0,E,9.44a,,,,,,,,,,,
+354.4,"Waverly, Tenn.|NC_WAVERLY_TN",1,E,9.55a,7.18p,,,,,,,,,,
+367.3,"Johnsonville, Tenn.|NC_JOHNSONVILLE_TN",0,E,f10.14a,f6.58p,,,,,,,,,,
+374.3,"Camden, Tenn.|NC_CAMDEN_TN",1,E,10.30a,6.48p,,,,,,,,,,
+383.2,"Bruceton, Tenn.|NC_BRUCETON_TN",1,E,ar 11.00a / lv 11.20a,ar 6.10p / lv 6.30p,,,,,,,,,5.35p,12.10p
+384.9,"Hollow Rock, Tenn.|NC_HOLLOW_ROCK_TN",1,E,11.25a,5.55p,,,,,,,,,,
+389.5,"Rosser, Tenn.|NC_ROSSER_TN",0,E,11.33a,5.48p,,,,,,,,,,
+393.7,"Huntingdon, Tenn.|NC_HUNTINGDON_TN",1,E,11.40a,5.40p,,,,,,,,,,
+400.7,"Hico, Tenn.|NC_HICO_TN",0,E,f11.55a,f5.25p,,,,,,,,,,
+405.4,"McKenzie, Tenn.|LN_MCKENZIE_TN",1,E,12.10p,5.10p,,,,,,,,,,
+413.2,"Gleason, Tenn.|NC_GLEASON_TN",1,E,12.24p,4.55p,,,,,,,,,,
+420.5,"Dresden, Tenn.|NC_DRESDEN_TN",1,E,12.38p,4.40p,,,,,,,,,,
+426.7,"Ralston, Tenn.|NC_RALSTON_TN",0,E,12.55p,4.25p,,,,,,,,,,
+429.7,"Martin, Tenn.|IC_MARTIN_TN",1,E,1.08p,4.12p,,,,,,,,,,
+432.5,"Gardner, Tenn.|NC_GARDNER_TN",0,E,1.15p,4.07p,,,,,,,,,,
+435.7,"Terrell, Tenn.|NC_TERRELL_TN",0,E,1.22p,4.00p,,,,,,,,,,
+439.3,"Gibbs, Tenn.|IC_GIBBS_TN",1,E,1.32p,3.53p,,,,,,,,,,
+442.5,"Union City, Tenn.|NC_UNION_CITY_TN",1,E,1.45p,3.43p,,,,,,,,,,
+448.3,"Woodland Mills, Tenn.|NC_WOODLAND_MILLS_TN",0,E,1.57p,3.25p,,,,,,,,,,
+449.8,"State Line, Ky.|NC_STATE_LINE_KY",0,E,f2.02p,f3.22p,,,,,,,,,,
+456.2,"Ryan, Ky.|NC_RYAN_KY",0,E,f2.15p,3.10p,,,,,,,,,,
+459.8,"Hickman, Ky.|NC_HICKMAN_KY",1,E,2.30p,3.00p,,,,,,,,,,

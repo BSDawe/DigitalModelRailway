@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 December 2026 (Version 564). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 December 2026 (Version 565). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -162,6 +162,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `cwi_build` | cwi (Chicago & Western Indiana suburban trains, Dearborn Station - Dolton, 9 trains) | shortlines_build, wab_build | timetables_cwi/suburban_1947.txt; track from the Monon's line to 81st Street, the Dolton Branch on traces/cwi/dolton_brendan.geojson |
 | `rfp_build` | rfp, rfp_acl, rfp_sal (Richmond, Fredericksburg & Potomac: its own, the Coast Line's and the Seaboard's trains, 31) | prr_build, co_build, sou_build | timetables_rfp/richmond_1948.txt (tools/rfp_gen.py); traces/rfp/rfp.geojson (tools/rfp_import.py, also Washington - Alexandria in the C. & O.'s and Southern's links). After co_build, drg_build must run again |
 | `ln_build` | ln_001 ... ln_039 (Louisville & Nashville) | co_build, sou_build, prr_build, nyc_build, ic_build, ssw_build, bo_build, cbq_build, drg_build | tools/ln_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/ln_lines.py > timetables_ln/; traces/ln/ (tools/ln_import.py KMZ, tools/ln_hosts.py links). tools/ki_import.py (Kentucky & Indiana Terminal, traces/kit/) runs after ln_import, wm_monon_import, bo_hosts, sou_hosts and co_hosts: it puts the bridge, and the L. & N.'s own track, into their links |
+| `nc_build` | nc_001 ... nc_010 (Nashville, Chattanooga & St. Louis) | ln_build, sou_build, ic_build, ssw_build | tools/nc_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/nc_lines.py > timetables_nc/; traces/nc/ (tools/nc_import.py, tools/nc_hosts.py) |
+| `wpr_build` | wpr_001 ... wpr_006 (West Point Route: Atlanta & West Point and Western Railway of Alabama; Georgia Railroad) | cofg_build, sou_build, ln_build | tools/wpr_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/wpr_lines.py > timetables_wpr/; traces/wpr/ (tools/wpr_import.py, tools/wpr_hosts.py, which also gives cofg_build its way East Point - Atlanta) |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -436,6 +438,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **State and province tags** (", Vt.", ", Mich." ...) stay in the data and the feed but are not shown on the page (shortName in the template and TAG in station_names.py, two copies of one list: add a new state to both; Brendan, 18 Nov 2026). Since V449 every assembly prints "state tags: N not hidden" and "!!" with any tag missing from the list or a difference between the two copies: add a new railway's states the moment it is built (Brendan, 21 Dec 2026). Michigan station ids carry _MICH (on_lines.register).
 - **Springfield, Mass.**: every railway's trains call at Springfield Union Station (42.106238, -72.593270), on the New York Central (Boston & Albany) line: NYC (B&A), B&M (and the Central Vermont trains it hosts) and the New Haven. North - south through trains reverse there (Brendan, 18 Nov 2026).
 - **The Soo Line** and the **Duluth, South Shore & Atlantic** (CP subsidiaries) are drawn as CP with their own labels, Soo Line (like the Central Vermont and the GTW under CN; Brendan, 19 Nov 2026); its trains use the CP station at Sault Ste. Marie, Ont. The **B&O** is dark blue (#1D3461; Grand Central Station, Chicago, is B&O property). Short union / terminal railways (union depots, the C&WI) share one union-station colour, own 'union' (warm grey #8C8279; Brendan, 19 Nov 2026); a railway running through (the Milwaukee Road at St. Paul) keeps its own. Other railways' columns in a table (through-ticket arrangements) are not entered.
+- Brendan's own copies of the Mississippi Rails files are in his folder "Mississippi Rails webpage" (Cached Railway Geometry: 1 Not yet built, about 90 railways; 2 Already built; 3 State maps), open to Claude while his desktop app is on: copy out, never write there (29 Dec 2026).
 - **U.S. traces are from Mississippi Rails** (Tony Howe and David Price) unless Brendan says otherwise (17 Nov 2026); credit them so.
 - **Train panels show the source and note for every railway** (Brendan, 23 Nov 2026: he likes the sources being available); a new kind needs no entry for it.
 - **Test the page in a browser before every push** (V202 broke the page: a colour edit landed in the boat colour map).
@@ -500,6 +503,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 565: the Nashville, Chattanooga & St. Louis (nc_build, 10 lines, 34 trains), the West Point Route and the Georgia Railroad (wpr_build, 6 lines, 26 trains); the Crescent and the Piedmont Limited whole, New York / Washington - New Orleans.
 - 564: the L. & N. backs into Memphis Union Station.
 - 563: the L. & N. into Memphis Union Station and the Southern's curve at Atlanta on Brendan's traces; the South Wind's and the Dixie Flagler's days confirmed by Guide page 543.
 - 562: the Louisville & Nashville (ln_build, 36 lines, 128 trains), the Frankfort & Cincinnati and the Oneida & Western; the Kentucky & Indiana bridge at Louisville on a real trace for the Monon, the Southern and the B. & O.; the C. & O. on the L. & N.'s track Lexington - Louisville.

@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=131 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=130 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Tracy City, Tenn.|NC_TRACY_CITY_TN",1,E,9.00a,12.15p
+7.0,"Coalmont, Tenn.|NC_COALMONT_TN",1,E,9.20a,11.50a
+17.8,"Palmer, Tenn.|NC_PALMER_TN",1,E,10.00a,11.00a

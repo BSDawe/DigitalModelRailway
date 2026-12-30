@@ -1,0 +1,496 @@
+{
+"_pt": {
+"Atlanta": [
+-84.392556,
+33.754961
+],
+"Vinings": [
+-84.466,
+33.865
+],
+"Smyrna (Ga.)": [
+-84.514,
+33.884
+],
+"Marietta": [
+-84.55116,
+33.95269
+],
+"Kennesaw": [
+-84.6155,
+34.0237
+],
+"Acworth": [
+-84.6768,
+34.066
+],
+"Emerson": [
+-84.756,
+34.127
+],
+"Cartersville": [
+-84.79567,
+34.16582
+],
+"Kingston": [
+-84.944,
+34.237
+],
+"Adairsville": [
+-84.934,
+34.369
+],
+"Calhoun": [
+-84.951,
+34.503
+],
+"Resaca": [
+-84.943,
+34.579
+],
+"Dalton": [
+-84.9667,
+34.7713
+],
+"Ringgold": [
+-85.109,
+34.916
+],
+"Graysville": [
+-85.143,
+34.975
+],
+"Chattanooga": [
+-85.3095,
+35.0437
+],
+"Bridgeport": [
+-85.7145,
+34.9475
+],
+"Stevenson": [
+-85.83846,
+34.86847
+],
+"Sherwood": [
+-85.927,
+35.079
+],
+"Cowan": [
+-86.011,
+35.164
+],
+"Decherd": [
+-86.08,
+35.21
+],
+"Estill Springs": [
+-86.128,
+35.27
+],
+"Tullahoma": [
+-86.209,
+35.362
+],
+"Normandy": [
+-86.259,
+35.45
+],
+"Wartrace": [
+-86.334,
+35.527
+],
+"Bell Buckle": [
+-86.354,
+35.59
+],
+"Murfreesboro": [
+-86.397,
+35.844
+],
+"Smyrna (Tenn.)": [
+-86.519,
+35.983
+],
+"Lavergne": [
+-86.582,
+36.016
+],
+"Antioch": [
+-86.672,
+36.06
+],
+"Nashville": [
+-86.78515,
+36.1572
+],
+"Kingston Springs": [
+-87.115,
+36.101
+],
+"White Bluff": [
+-87.22,
+36.108
+],
+"Colesburg": [
+-87.3473,
+36.0647
+],
+"Dickson": [
+-87.388,
+36.077
+],
+"McEwen": [
+-87.633,
+36.108
+],
+"Waverly": [
+-87.795,
+36.084
+],
+"Camden": [
+-88.098,
+36.059
+],
+"Bruceton": [
+-88.246,
+36.04
+],
+"Lexington": [
+-88.393,
+35.65
+],
+"Jackson": [
+-88.819,
+35.6065
+],
+"Whiteville": [
+-89.149,
+35.326
+],
+"Somerville": [
+-89.35,
+35.243
+],
+"Cordova": [
+-89.776,
+35.156
+],
+"Aulon": [
+-89.9721,
+35.134
+],
+"Memphis": [
+-90.055597,
+35.132453
+],
+"Paris": [
+-88.327,
+36.302
+],
+"Hazel": [
+-88.325,
+36.503
+],
+"Murray": [
+-88.315,
+36.61
+],
+"Benton": [
+-88.35,
+36.857
+],
+"Paducah": [
+-88.5968,
+37.06119
+],
+"Lyle": [
+-87.35,
+35.902
+],
+"Centreville": [
+-87.467,
+35.779
+],
+"Hohenwald": [
+-87.552,
+35.548
+],
+"Hollow Rock": [
+-88.273,
+36.036
+],
+"Huntingdon": [
+-88.428,
+36.001
+],
+"McKenzie": [
+-88.51847,
+36.13312
+],
+"Gleason": [
+-88.612,
+36.214
+],
+"Dresden": [
+-88.708,
+36.291
+],
+"Martin": [
+-88.84961,
+36.34172
+],
+"Gibbs": [
+-89.00019,
+36.41162
+],
+"Union City": [
+-89.057,
+36.424
+],
+"Hickman": [
+-89.196115,
+36.573392
+],
+"South Pittsburg": [
+-85.704,
+35.012
+],
+"Jasper": [
+-85.626,
+35.074
+],
+"Whitwell": [
+-85.519,
+35.201
+],
+"Dunlap": [
+-85.39,
+35.371
+],
+"Pikeville": [
+-85.188,
+35.606
+],
+"Manchester": [
+-86.088,
+35.482
+],
+"McMinnville": [
+-85.77,
+35.683
+],
+"Sparta": [
+-85.464,
+35.926
+],
+"Shelbyville": [
+-86.46,
+35.483
+],
+"Winchester": [
+-86.112,
+35.186
+],
+"Huntland": [
+-86.269,
+35.052
+],
+"Elora": [
+-86.356,
+35.014
+],
+"Fayetteville": [
+-86.5702,
+35.152
+],
+"Petersburg": [
+-86.638,
+35.317
+],
+"Belfast": [
+-86.706,
+35.408
+],
+"Lewisburg": [
+-86.80104,
+35.45315
+],
+"New Market": [
+-86.427,
+34.91
+],
+"Chase": [
+-86.542,
+34.791
+],
+"Huntsville": [
+-86.5953,
+34.7371
+],
+"Monteagle": [
+-85.84,
+35.24
+],
+"Tracy City": [
+-85.736,
+35.26
+],
+"Coalmont": [
+-85.707,
+35.337
+],
+"Palmer": [
+-85.564,
+35.356
+],
+"Sewanee": [
+-85.916953,
+35.194725
+],
+"St. Andrews": [
+-85.892564,
+35.211286
+],
+"Summerfield": [
+-85.803848,
+35.250968
+]
+},
+"_gid": {
+"Atlanta": "LN_ATLANTA_GA",
+"Marietta": "LN_MARIETTA_GA",
+"Cartersville": "LN_CARTERSVILLE_GA",
+"Stevenson": "SOU_STEVENSON_AL",
+"Nashville": "LN_NASHVILLE_TN",
+"Memphis": "SSW_MEMPHIS_UNION_STATION_TN",
+"McKenzie": "LN_MCKENZIE_TN",
+"Martin": "IC_MARTIN_TN",
+"Gibbs": "IC_GIBBS_TN",
+"Paducah": "IC_PADUCAH_KY",
+"Lewisburg": "LN_LEWISBURG_TN"
+},
+"_names": {
+"Smyrna (Ga.)": "Smyrna",
+"Smyrna (Tenn.)": "Smyrna"
+},
+"_st": {
+"Atlanta": "GA",
+"Bolton": "GA",
+"Vinings": "GA",
+"Marietta": "GA",
+"Kennesaw": "GA",
+"Acworth": "GA",
+"Emerson": "GA",
+"Cartersville": "GA",
+"Kingston": "GA",
+"Halls": "GA",
+"Adairsville": "GA",
+"McDaniels": "GA",
+"Calhoun": "GA",
+"Resaca": "GA",
+"Tilton": "GA",
+"Dalton": "GA",
+"Ringgold": "GA",
+"Graysville": "GA",
+"Hooker": "GA",
+"Long Island": "AL",
+"Bridgeport": "AL",
+"Stevenson": "AL",
+"Bass": "AL",
+"Anderson": "AL",
+"Smyrna (Ga.)": "GA",
+"Smyrna (Tenn.)": "TN",
+"Hazel": "KY",
+"Hickman": "KY",
+"State Line": "KY",
+"Chickamauga": "TN",
+"Sherwood": "TN",
+"Shellmound": "TN",
+"Paducah": "KY"
+},
+"t01": {
+"tables": [
+"t01n",
+"t01s"
+],
+"states": "GA TN AL"
+},
+"t01b": {
+"tables": [
+"t01bw",
+"t01be"
+],
+"states": "TN"
+},
+"t01c": {
+"tables": [
+"t01cw",
+"t01ce"
+],
+"states": "TN"
+},
+"t02": {
+"tables": [
+"t02n",
+"t02s"
+],
+"states": "TN KY"
+},
+"t03": {
+"tables": [
+"t03s",
+"t03n"
+],
+"states": "TN"
+},
+"t04": {
+"tables": [
+"t04w",
+"t04e"
+],
+"states": "TN KY"
+},
+"t06": {
+"tables": [
+"t06n",
+"t06s"
+],
+"states": "AL TN"
+},
+"t09": {
+"tables": [
+"t09e",
+"t09w"
+],
+"states": "TN"
+},
+"t10": {
+"tables": [
+"t10w",
+"t10e"
+],
+"states": "TN"
+},
+"t14": {
+"tables": [
+"t14s",
+"t14n"
+],
+"states": "TN AL"
+},
+"t15": {
+"tables": [
+"t15w",
+"t15e"
+],
+"states": "TN"
+},
+"t17": {
+"tables": [
+"t17e",
+"t17w"
+],
+"states": "TN"
+}
+}

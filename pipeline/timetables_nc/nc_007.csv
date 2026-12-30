@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/nc_lines.py (the notes are with the transcriptions, timetables_nc/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=185 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=184 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Tullahoma, Tenn.|NC_TULLAHOMA_TN",1,E,6.25a,4.00p
+11.7,"Manchester, Tenn.|NC_MANCHESTER_TN",1,E,7.05a,3.10p
+19.2,"Summitville, Tenn.|NC_SUMMITVILLE_TN",0,E,7.30a,2.45p
+24.3,"Morrison, Tenn.|NC_MORRISON_TN",0,E,7.45a,2.30p
+29.5,"Smartts, Tenn.|NC_SMARTTS_TN",0,E,8.00a,2.15p
+34.2,"McMinnville, Tenn.|NC_MCMINNVILLE_TN",1,E,8.55a,2.00p
+41.3,"Rowland, Tenn.|NC_ROWLAND_TN",0,E,f9.15a,f12.59p
+44.5,"Campaign, Tenn.|NC_CAMPAIGN_TN",0,E,9.25a,12.49p
+46.4,"Rock Island, Tenn.|NC_ROCK_ISLAND_TN",0,E,9.32a,12.39p
+47.9,"Walling, Tenn.|NC_WALLING_TN",0,E,9.37a,12.33p
+49.8,"Quebeck, Tenn.|NC_QUEBECK_TN",0,E,9.45a,12.27p
+54.2,"Doyle, Tenn.|NC_DOYLE_TN",0,E,10.07a,12.15p
+60.5,"Sparta, Tenn.|NC_SPARTA_TN",1,E,10.22a,12.00p

@@ -1,7 +1,7 @@
 """Central of Georgia, Dothan - Albany - Macon - Atlanta (Brendan, 18 Dec 2026): the Panama City - Atlanta through Pullman beyond the Atlanta & St. Andrews Bay (Nos. 4 and 1,
 joined to the A&StAB trains at Dothan: real_ends JOINT), timetables_cofg/cofg_t001.csv from the A&StAB table (Official Guide, May 1948; dated January 4, 1948).
 Track: Brendan's two Central of Georgia KMZs (Mississippi Rails; tools/cofg_import.py -> traces/cofg/cofg.geojson). Dashed (est): Dothan, the A&StAB station to the C. of Ga.
-line (about 0.8 km); Atlanta, the end of the trace at East Point to Terminal Station (about 8.5 km; no trace on file). Stations: Dothan shared with the A&StAB (its station,
+line (about 0.8 km); East Point to Atlanta Terminal Station over the Atlanta & West Point. Stations: Dothan shared with the A&StAB (its station,
 as printed); Albany and Macon at the nearest track to the town points; Atlanta Terminal Station at Claude's approximate point. Colour: Claude's pick (#6B2FA0)."""
 import csv, json, math, os
 from pyproj import Transformer
@@ -21,10 +21,12 @@ DOTHAN = tuple(json.load(open(os.path.join(HERE, 'traces', 'asab', 'asab.geojson
 ATLANTA = (-84.397529, 33.753066)      # Atlanta Terminal Station: the Southern's track beside Brendan's point (-84.396631, 33.753272; 29 Dec 2026)
 EASTPOINT = (-84.4401736, 33.6827419)                               # the north end of the KMZ's Griffin - East Point line
 PTS = {'dothan': DOTHAN, 'albany': snap((-84.1557, 31.5785)), 'macon': snap((-83.6262, 32.8338)), 'atlanta': ATLANTA}
-LINKS = [[DOTHAN, snap(DOTHAN)], [EASTPOINT, ATLANTA]]
+LINKS = [[DOTHAN, snap(DOTHAN)]]
+AWP = [list(EASTPOINT)] + json.load(open(os.path.join(HERE, 'traces', 'wpr', 'eastpoint_atlanta.json'))) + [list(ATLANTA)]      # over the Atlanta & West Point (V565)
 def _feed(add):
     for f in G['features']: add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', None)
     for c in LINKS: add(ab_lines._xy(c), 1.0, 'b', 'est')
+    add(ab_lines._xy(AWP), 1.0, 'b', 'wpr')
 ab_lines.EXT_GRAPH['sk:cofg'] = lambda: ab_lines.make_graph(_feed, tie_end=150, tie_loose=60, tie_each=True)
 def place(name):
     k = name.split(',')[0].lower(); return (PTS[k][0], PTS[k][1], 'hand', 400) if k in PTS else None

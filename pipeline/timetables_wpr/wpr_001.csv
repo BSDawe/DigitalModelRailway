@@ -1,0 +1,40 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/wpr_lines.py (the notes are with the transcriptions, timetables_wpr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="daily" kind=passenger name="Piedmont Limited"
+#train col=c1 num=31 dir=down days="daily" kind=passenger
+#train col=c2 num=37 dir=down days="daily" kind=passenger name="The Crescent"
+#train col=c3 num=35 dir=down days="daily" kind=passenger
+#train col=c4 num=34 dir=up days="daily" kind=passenger name="Piedmont Limited"
+#train col=c5 num=38 dir=up days="daily" kind=passenger name="The Crescent"
+#train col=c6 num=32 dir=up days="daily" kind=passenger
+#train col=c7 num=36 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Atlanta, Ga.|CGA_ATLANTA_GA",1,E,7.15p,12.55p,8.55a,7.15a,8.30a,1.15p,5.25p,12.40a
+6.0,"East Point, Ga.|WPR_EAST_POINT_GA",1,E,,1.12p,,7.30a,,,f5.00p,
+9.0,"College Park, Ga.|WPR_COLLEGE_PARK_GA",0,E,,1.20p,,7.34a,,,4.51p,12.15a
+12.0,"Red Oak, Ga.|WPR_RED_OAK_GA",0,E,,f1.28p,,,,,f4.45p,
+16.0,"Stonewall, Ga.|WPR_STONEWALL_GA",0,E,,f1.34p,,,,,f4.37p,
+17.0,"Union City, Ga.|WPR_UNION_CITY_GA",1,E,,f1.37p,,,,,f4.35p,
+18.0,"Fairburn, Ga.|WPR_FAIRBURN_GA",1,E,,1.42p,,7.50a,,,4.32p,
+25.0,"Palmetto, Ga.|WPR_PALMETTO_GA",1,E,,1.54p,,8.00a,,,4.20p,
+33.0,"Madras, Ga.|WPR_MADRAS_GA",0,E,,f2.05p,,,,,f4.06p,
+39.0,"Newnan, Ga.|WPR_NEWNAN_GA",1,E,8.16p,2.20p,9.55a,8.22a,7.20a,12.10p,3.55p,11.30p
+45.0,"Moreland, Ga.|WPR_MORELAND_GA",1,E,,2.31p,,8.33a,,,3.40p,
+51.0,"Grantville, Ga.|WPR_GRANTVILLE_GA",1,E,8.33p,2.41p,,8.43a,6.57a,,3.30p,f11.02p
+58.0,"Hogansville, Ga.|WPR_HOGANSVILLE_GA",1,E,8.42p,2.52p,,8.54a,6.46a,,3.16p,10.50p
+64.0,"Louise, Ga.|WPR_LOUISE_GA",0,E,,f3.05p,,,,,f3.05p,
+71.0,"La Grange, Ga.|WPR_LA_GRANGE_GA",1,E,9.02p,3.20p,10.35a,9.14a,6.28a,11.20a,2.50p,10.29p
+80.0,"Gabbettville, Ga.|WPR_GABBETTVILLE_GA",0,E,,f3.32p,,,,,f2.35p,
+87.0,"West Point, Ga.|WPR_WEST_POINT_GA",1,E,9.26p,3.50p,10.55a,9.40a,6.06a,10.55a,2.23p,10.03p
+98.0,"Cusseta, Ala.|WPR_CUSSETA_AL",0,E,,4.08p,,f9.56a,,,1.56p,
+109.0,"Opelika, Ala.|WPR_OPELIKA_AL",1,E,10.04p,4.35p,11.30a,10.20a,5.33a,10.20a,1.39p,9.22p
+116.0,"Auburn, Ala.|WPR_AUBURN_AL",1,E,10.16p,4.55p,11.41a,10.35a,5.15a,10.00a,1.17p,9.02p
+123.0,"Loachapoka, Ala.|WPR_LOACHAPOKA_AL",1,E,,5.05p,,f10.45a,,,1.07p,8.52p
+129.0,"Notasulga, Ala.|WPR_NOTASULGA_AL",1,E,,5.15p,,10.55a,,,12.57p,8.43p
+136.0,"Chehaw, Ala.|WPR_CHEHAW_AL",1,E,10.45p,5.28p,12.10p,11.10a,4.45a,9.30a,12.45p,8.30p
+143.0,"Baldwin Farms, Ala.|WPR_BALDWIN_FARMS_AL",0,E,,f5.38p,,,,,f12.33p,
+148.0,"Milstead, Ala.|WPR_MILSTEAD_AL",1,E,,5.48p,,11.33a,,,12.25p,8.12p
+152.0,"Shorter's, Ala.|WPR_SHORTERS_AL",0,E,,5.57p,,f11.42a,,,12.07p,f8.02p
+161.0,"Mount Meigs, Ala.|WPR_MOUNT_MEIGS_AL",0,E,,f6.08p,,,,,f11.55a,
+168.0,"Madison, Ala.|WPR_MADISON_AL",0,E,,f6.18p,,,,,f11.44a,
+172.0,"Boylston, Ala.|WPR_BOYLSTON_AL",0,E,,6.26p,,,,,11.37a,
+175.0,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,11.45p,6.40p,1.05p,12.30p,3.55a,8.40a,11.30a,7.30p

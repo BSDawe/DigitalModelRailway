@@ -1,0 +1,107 @@
+# The Nashville, Chattanooga & St. Louis, Official Guide, May 1948, pages 561 and 562 (Brendan's images, 29 Dec 2026). Transcribed by Claude.
+# Signs: d, g, h, o, p, r, v: conditional stops for through passengers; l stands for the printed number sign, q for the black square (likewise); z flag stop for revenue passengers only; f flag stop.
+# A flag stop printed without a time is not entered. Table 14 below Huntsville and Metropolis (Table 2): freight service only. Table 17's columns A are taxis.
+# Dixie Flagler (11, 12): every third day, from Chicago July 5, 8 and 11, from Miami July 6 and 9 (page 543).
+= T1 Atlanta - Chattanooga - Nashville
+!E
+0 Atlanta;6.7 Bolton;10.8 Vinings;14.7 Smyrna (Ga.);20.1 Marietta;28.3 Kennesaw;34.3 Acworth;42.7 Emerson;46.6 Cartersville;57.7 Kingston;62.6 Halls;67.3 Adairsville;73.5 McDaniels;76.9 Calhoun;82.7 Resaca;88.8 Tilton;97.6 Dalton;113.1 Ringgold;118.8 Graysville;124.5 Chickamauga!C;127.4 Tyner;135.3 Chattanooga;146.1 Hooker;157.6 Shellmound;162.1 Long Island;165 Bridgeport;174.5 Stevenson;180.9 Bass;185.4 Anderson;191.2 Sherwood;200.3 Cowan;205.3 Decherd;210.4 Estill Springs;218.5 Tullahoma;225.3 Normandy;230.5 Haley;232.5 Wartrace;236.9 Bell Buckle;242.3 Fosterville;246.2 Christiana;255.9 Murfreesboro;267.4 Smyrna (Tenn.);271.9 Lavergne;278.1 Antioch;287.6 Nashville
+> t01n
+4 D p: @Atlanta 9.00 z9.14 z9.20 z9.28 9.40 z9.51 10.01 z10.17 10.30 10.50 z11.00 11.12 z11.22 11.32 z11.42 z11.52 12.10 12.35 z12.43 z11.50 - 12.25/12.45 - z1.21 - 1.43 2.01 z2.09 z2.18 2.30 3.00 3.20 3.30 3.55 z4.08 - 4.30 4.40 z4.52 - 5.20 5.45 z5.55 z6.05 6.30
+92 D p Dixie Limited: Atlanta 6.45;Marietta d7.20;Dalton 9.16;Ringgold f9.35;Chattanooga 9.25/9.35;Cowan v11.12;Decherd 11.30;Tullahoma 11.55;Murfreesboro v12.43;Nashville 1.40
+94 D a Dixie Flyer: Atlanta 9.45;Marietta 10.26;Cartersville 11.10;Calhoun 11.57;Dalton 12.24;Chattanooga 12.35/12.45;Bridgeport 1.34;Stevenson 1.46;Bass z1.53;Sherwood 2.09;Cowan g2.30;Decherd 2.50;Tullahoma 3.12;Wartrace 3.34;Bell Buckle g3.40;Murfreesboro 4.10;Smyrna (Tenn.) z4.30;Nashville 5.15
+80 D a The Georgian: Atlanta 9.30;Chattanooga 11.25/11.30;Cowan g12.48;Nashville 2.30
+12 Wed,Sat a Dixie Flagler: Atlanta 8.40;Chattanooga 10.55/11.02;Tullahoma o12.53;Nashville 2.20
+> t01s up
+93 D a Dixie Limited: Nashville 1.10;Tullahoma 2.37;Decherd 2.54;Cowan q3.00;Chattanooga 5.05/5.15;Ringgold f6.50;Dalton r7.08;Marietta l9.01;Atlanta 9.55
+95 D a Dixie Flyer: Nashville 10.50;Smyrna (Tenn.) z11.18;Murfreesboro 11.35;Bell Buckle h11.59;Wartrace 12.10;Tullahoma 12.32;Decherd 12.53;Cowan h1.15;Bass z1.53;Stevenson 2.02;Bridgeport 2.17;Chattanooga 3.20/3.30;Dalton 5.26;Calhoun 5.57;Cartersville 6.44;Marietta 7.31;Atlanta 8.20
+81 D p The Georgian: Nashville 3.52;Cowan h5.21;Chattanooga 6.52/6.57;Atlanta 10.52
+11 Mon,Thu,Sun p Dixie Flagler: Nashville 4.43;Tullahoma p6.03;Chattanooga 8.00/8.07;Atlanta 12.23
+3 D p: @Atlanta 8.25 z7.57 z7.50 z7.43 7.30 7.14 7.03 z6.49 6.40 6.17 z6.07 6.00 z5.49 5.44 z5.30 z5.20 5.05 4.33 z4.20 z3.12 - 2.30/2.50 - z1.35 - 1.20 1.00 z12.47 z12.40 z12.30 12.02 11.30 z11.20 11.10 z10.50 - 10.40 10.27 z10.18 - 10.00 9.38 z9.28 z9.18 9.00
+= T1b Nashville - Bruceton
+!C
+287.6 Nashville;300.3 Bellevue;303.8 Newsom;307.7 Pegram;311.9 Kingston Springs;318 White Bluff;324.9 Burns;327.2 Colesburg;329.4 Dickson;332.5 Pond;337.6 Tennessee City;344.7 McEwen;349.4 Gorman;354.4 Waverly;362.9 Denver;367.3 Johnsonville;374.3 Camden;383.2 Bruceton
+> t01bw
+4 D a: @Nashville 7.00 z7.21 - z7.32 7.39 7.50 7.59 z8.03 8.15 z8.20 8.27 8.37 z8.44 8.55 - f9.14 9.30 10.00
+6 D p City of Memphis: Nashville 2.40;Dickson 3.33;Bruceton 4.35
+> t01be up
+5 D a City of Memphis: Bruceton 11.10;Dickson 12.12;Nashville 1.05
+3 D p: @Nashville 8.30 z7.50 - z7.39 7.32 7.20 7.10 f7.05 7.00 z6.51 f6.44 6.33 - 6.18 - f5.58 5.48 5.30
+= T1c Bruceton - Memphis
+!C
+383.2 Bruceton;389.4 Buena Vista;395.6 Westport;399.3 Yuma;404.3 Wildersville;409.8 Timberlake;415.4 Lexington;425 Huron;427.5 Luray;430.8 Beech Bluff;441.3 Jackson;451 Neely;454.3 Denmark;457.9 Mercer;461.4 Hatchie;464.1 Vildo;470.6 Whiteville;477.2 Laconia;483.5 Somerville;489.6 Warren;493.8 Oakland;497.8 Hickory Withe;501.7 Eads;510 Cordova;521.3 Aulon;522.4 Lenox;526.6 Memphis
+> t01cw
+104 D a: @Bruceton 10.25 10.36 10.48 10.54 11.02 f11.10 11.25 f11.42 f11.46 f11.51 12.10 z12.31 z12.36 12.42 - f12.52 1.05 f1.15 1.28 f1.43 1.50 f1.57 f2.04 2.18 f2.35 2.40 3.10
+106 D p City of Memphis: Bruceton 4.40;Lexington 5.17;Jackson 5.48;Somerville 6.37;Lenox 7.24;Memphis 7.40
+> t01ce up
+105 D a City of Memphis: Memphis 8.05;Lenox 8.16;Somerville 9.03;Jackson 9.53;Lexington 10.25;Bruceton 11.05
+103 D p: @Bruceton 5.10 f4.48 4.35 f4.29 4.22 f4.13 4.03 f3.44 f3.39 f3.33 3.05 f2.53 f2.46 2.39 - f2.28 2.15 f2.07 1.55 f1.43 1.37 f1.32 f1.27 1.17 f1.01 12.58 12.45
+= T2 Bruceton - Paducah
+!C
+0 Bruceton;5.7 Vale;11.5 Mansfield;15.7 Van Dyke;22.2 Paris;27.7 Whitlock;33.2 Puryear;37.2 Hazel;45 Murray;51.1 Almo;54.4 Dexter;55.9 Hardin;60 Glade;64 Benton;68.3 Iola;72.2 Elva;77.2 Oaks;84.8 Paducah
+> t02n
+103 D p: @Bruceton 5.25 f5.40 5.51 f5.59 6.20 6.34 6.45 6.53 7.12 f7.25 f7.31 7.34 f7.42 7.49 f7.58 f8.05 f8.15 8.45
+> t02s up
+104 D a: @Bruceton 10.05 f9.42 9.30 f9.22 9.04 8.53 8.43 8.35 8.20 f8.07 f8.00 7.57 f7.49 7.41 f7.31 f7.24 f7.14 7.00
+= T3 Dickson - Centreville - Hohenwald
+!C
+0 Dickson;2.2 Colesburg;4.8 Pomona;6.5 Tidwell;8.3 Iron Hill;11 Bon Aqua;14.4 Lyle;21.3 Brown;22.8 Graham;24.3 Nunnelly;26.1 Goodrich;28.5 Moore;30.1 Grinders;32.4 Centreville;33.6 Twomey;35.5 Deans;38.4 Watson;39.4 Buffalo;42.6 Aetna;45.9 Kimmins;52.3 Hohenwald
+> t03s
+M161 A a: @Dickson 9.00 9.30 f9.38 f9.45 f9.51 f10.01 10.30 - f10.56 11.06 f11.14 - f11.30 11.45 11.55 f12.03 f12.15 f12.20 f12.32 f12.47 1.10
+> t03n up
+M162 B a: @Dickson 9.00 8.45 f8.36 f8.30 f8.22 f8.12 8.01 - f7.31 7.26 f7.18 - f7.05 6.55 6.50 f6.35 f6.25 f6.20 f6.05 f5.55 5.35
+= T4 Bruceton - Hickman
+!C
+0 Bruceton;1.7 Hollow Rock;6.3 Rosser;10.5 Huntingdon;17.5 Hico;22.2 McKenzie;30 Gleason;37.3 Dresden;43.5 Ralston;46.5 Martin;49.3 Gardner;52.5 Terrell;56.1 Gibbs;59.3 Union City;65.1 Woodland Mills;66.6 State Line;73 Ryan;76.6 Hickman
+> t04w
+4 D a: @Bruceton 10.20 10.25 z10.33 10.40 f10.55 11.10 11.24 11.38 11.55 12.08 12.15 12.22 12.32 12.45 12.57 f1.02 f1.15 1.30
+> t04e up
+3 D p: @Bruceton 5.10 4.55 z4.48 4.40 f4.25 4.10 3.55 3.40 3.25 3.12 3.07 3.00 2.53 2.43 2.25 f2.22 z2.10 2.00
+= T6 Bridgeport - Pikeville
+!C
+0 Bridgeport;2.9 Richard City;4.9 South Pittsburg;7.7 Kimball;11.8 Jasper;15.6 Sequatchie;19 Victoria;22.6 Whitwell;25.8 Shirleyton;29.5 Cartwright;32.4 Daus;37 Dunlap;42.3 Mt. Airy;44.9 Pailo;48.3 College;51.9 Lees;56.9 Pikeville
+> t06n
+M189 S a: @Bridgeport 6.00 6.10 6.25 f6.34 6.45 f6.55 f7.05 7.20 - - 7.43 7.58 f8.15 f8.24 8.32 f8.42 9.00
+> t06s up
+M188 S a: @Bridgeport 1.15 12.43 12.33 f12.13 12.01 11.45 11.32 11.20 - - 10.50 10.35 f10.15 f10.05 9.55 f9.45 9.30
+= T9 Tullahoma - Sparta
+!C
+0 Tullahoma;11.7 Manchester;19.2 Summitville;24.3 Morrison;29.5 Smartts;34.2 McMinnville;41.3 Rowland;44.5 Campaign;46.4 Rock Island;47.9 Walling;49.8 Quebeck;54.2 Doyle;60.5 Sparta
+> t09e
+M185 S a: @Tullahoma 5.25 6.05 6.30 6.45 7.00 7.55 f8.15 8.25 8.32 8.37 8.45 9.07 9.22
+> t09w up
+M184 S a: @Tullahoma 3.00 2.10 1.45 1.30 1.15 1.00 f11.59 11.49 11.39 11.33 11.27 11.15 11.00
+= T10 Wartrace - Shelbyville
+!C
+0 Wartrace;8.2 Shelbyville
+> t10w
+M221 S a: Wartrace 8.10;Shelbyville 8.40
+M225 S p: Wartrace 12.15;Shelbyville 12.45
+> t10e up
+M220 S a: Shelbyville 11.30;Wartrace 11.55
+M224 S p: Shelbyville 2.30;Wartrace 2.55
+# Table 14, April 1948: Decherd - Elora with the small stations is in Table 15.
+= T14 Elora - Huntsville
+!C
+21.6 Elora;26.7 Plevna;30.8 New Market;35 Deposit;37.2 Bell Factory;42.4 Chase;48.5 Huntsville
+> t14s
+M149 S a: @Elora 10.20 10.32 10.42 f10.51 f10.57 f11.10 11.30
+> t14n up
+M148 S p: @Elora 4.00 3.45 3.30 f3.17 f3.09 f2.55 2.40
+= T15 Decherd - Elora - Fayetteville - Lewisburg
+!C
+0 Decherd;3.2 Winchester;7.2 Kasserman;9.1 Belvidere;12 Maxwell;14.5 Beans Creek;15.9 Huntland;21.6 Elora;26.6 Flintville;28.2 Brighton;31.9 Kelso;38.9 Fayetteville;45.7 Howell;52.1 Petersburg;56.2 Talley;61.1 Belfast;66.9 Lewisburg
+> t15w
+M147 S a: @Decherd 6.30 6.45 f6.55 7.06 7.14 7.25 7.35 7.55 8.10 f8.17 8.29 9.00/10.15 f10.35 10.55 f11.15 f11.30 12.05
+M149 S a: @Decherd 9.15 c9.27 c9.37 c9.43 c9.49 c9.55 c10.02 10.20
+> t15e up
+M146 S p: @Decherd 6.55 6.35 f6.20 6.13 6.06 6.00 5.55 5.35/5.40 5.25 f5.20 5.00 3.45/4.45 f3.07 2.46 f2.33 f2.18 2.00
+M148 S p: @Decherd 4.55 d4.45 d4.36 d4.32 d4.25 d4.20 d4.15 4.00
+= T17 Cowan - Tracy City - Palmer
+!C
+0 Cowan;8 Sewanee;9.9 St. Andrews;13.7 Monteagle;16 Summerfield;19.8 Tracy City;26.8 Coalmont;37.6 Palmer
+> t17e
+M133 S a: Cowan 10.10;Sewanee 11.05;Monteagle 11.35;Tracy City 11.55
+M131 S a: Tracy City 8.00;Coalmont 8.20;Palmer 9.00
+> t17w up
+M132 S a: Tracy City 7.00;Monteagle 7.25;Sewanee 7.55;Cowan 8.35
+M130 S a: Palmer 10.00;Coalmont 10.50;Tracy City 11.15
