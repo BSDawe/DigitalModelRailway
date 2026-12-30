@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=116 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,1.15p
+5.7,"Elmhurst, Wis.|CNW_ELMHURST_WI",1,E,1.25p
+9.9,"Aniwa, Wis.|CNW_ANIWA_WI",0,E,1.31p
+16.0,"Birnamwood, Wis.|CNW_BIRNAMWOOD_WI",0,E,1.39p
+20.2,"Eland, Wis.|CNW_ELAND_WI",1,E,ar 1.45p / lv 1.50p
+24.3,"Wittenberg, Wis.|CNW_WITTENBERG_WI",0,E,1.58p
+32.7,"Tigerton, Wis.|CNW_TIGERTON_WI",0,E,2.14p
+36.0,"Split Rock, Wis.|CNW_SPLIT_ROCK_WI",0,E,2.20p
+43.9,"Marion, Wis.|CNW_MARION_WI",0,E,2.31p
+51.3,"Clintonville, Wis.|CNW_CLINTONVILLE_WI",1,E,2.46p
+57.6,"Bear Creek, Wis.|CNW_BEAR_CREEK_WI",0,E,2.56p
+60.9,"Sugar Bush, Wis.|CNW_SUGAR_BUSH_WI",0,E,3.01p
+67.5,"New London, Wis.|CNW_NEW_LONDON_WI",1,E,3.16p
+73.7,"Hortonville, Wis.|CNW_HORTONVILLE_WI",1,E,3.26p
+79.3,"Greenville, Wis.|CNW_GREENVILLE_WI",0,E,3.40p
+86.0,"Appleton Junction, Wis.|CNW_APPLETON_JUNCTION_WI",1,E,ar 3.55p / lv 4.00p
+87.4,"Appleton (South), Wis.|CNW_APPLETON_SOUTH_WI",1,E,4.05p
+90.9,"Kimberly, Wis.|CNW_KIMBERLY_WI",1,E,4.13p
+93.4,"Combined Locks, Wis.|CNW_COMBINED_LOCKS_WI",1,E,4.19p
+94.9,"Kaukauna (South), Wis.|CNW_KAUKAUNA_SOUTH_WI",1,E,ar 4.23p / lv 4.30p
+100.2,"Dundas, Wis.|CNW_DUNDAS_WI",0,E,4.41p
+103.6,"Forest Junction, Wis.|CNW_FOREST_JUNCTION_WI",0,E,4.48p
+108.0,"Brillion, Wis.|CNW_BRILLION_WI",1,E,4.58p
+114.0,"Reedsville, Wis.|CNW_REEDSVILLE_WI",0,E,5.10p
+116.5,"Grimms, Wis.|CNW_GRIMMS_WI",0,E,5.15p
+118.3,"Cato, Wis.|CNW_CATO_WI",0,E,5.19p
+120.3,"Whitelaw, Wis.|CNW_WHITELAW_WI",0,E,5.24p
+123.2,"Branch, Wis.|CNW_BRANCH_WI",0,E,5.30p
+129.6,"Manitowoc, Wis.|CNW_MANITOWOC_WI",1,E,5.40p

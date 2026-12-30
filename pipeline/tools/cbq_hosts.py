@@ -29,7 +29,8 @@ if __name__ == '__main__':
     F += [dict(f, properties=dict(name='Terminal Railroad: ' + f['properties']['name'], own='union')) for f in json.load(open(os.path.join(H, 'traces', 'nyc', 'trra_stlouis.geojson')))['features'] if f['properties']['name'] in TR] + link('St. Louis, North Market Street', (-90.1833, 38.6430), S[298][-1], est=False)
     F += cut('Peoria Union Station', 'tpw_w', (-89.6364, 40.65858), (-89.5925, 40.688))
     q = at('milwmw8', (-90.5955, 41.5185)); F += link('Rock Island - Davenport, Crescent Bridge', S[134][-1], (-90.5905, 41.5112), q, own='union') + cut('Davenport - Clinton', 'milwmw8', q, (-90.188028, 41.836374))
-    c = at('upmw1x', S[139][0]); F += cut('Clinton - Fulton, Chicago & North Western bridge', 'upmw1x', (-90.188028, 41.836374), c) + link('East Clinton', c, S[139][0], est=False) + link('Clinton', (-90.188028, 41.836374), at('upmw1x', (-90.188028, 41.836374)), est=False, own='milw')
+    # V572: the line was upmw1x (the Union Pacific's trains Chicago - Omaha); the C. & N. W.'s own line now
+    c = at('cnw_003', S[139][0]); F += cut('Clinton - Fulton, Chicago & North Western bridge', 'cnw_003', (-90.188028, 41.836374), c) + link('East Clinton', c, S[139][0], est=False) + link('Clinton', (-90.188028, 41.836374), at('cnw_003', (-90.188028, 41.836374)), est=False, own='milw')
     F += link('Quincy, along the river to the station', S[156][0], (-91.4157, 39.9375), (-91.4165, 39.9450), S[122][0])
     F += link('Keokuk Union Station', S[289][-1], (-91.3880, 40.3868), (-91.378655, 40.391888)) + link('Des Moines Union Station', S[366][-1], (-93.62288, 41.58378), est=False, own='union')
     F += cut('Columbus, Neb.', 'upmw1a', S[186][-1], (-97.37705, 41.426837)) + link('Sioux City Union Depot', S[205][-1], (-96.3880, 42.4905), (-96.39426, 42.49215))

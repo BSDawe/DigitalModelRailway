@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 39 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=25 dir=down days="ex Sun" kind=motor
+#train col=c1 num=28 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Janesville, Wis.|CNW_JANESVILLE_WI",1,E,6.45a,6.42p
+7.8,"Milton Junction, Wis.|CNW_MILTON_JUNCTION_WI",0,E,7.00a,6.20p
+19.7,"Fort Atkinson, Wis.|CNW_FORT_ATKINSON_WI",1,E,7.30a,5.50p
+25.4,"Jefferson, Wis.|CNW_JEFFERSON_WI",1,E,7.44a,5.10p
+27.9,"Jefferson Junction, Wis.|CNW_JEFFERSON_JUNCTION_WI",0,E,7.52a,5.01p
+30.8,"Johnson Creek, Wis.|CNW_JOHNSON_CREEK_WI",1,E,7.59a,4.55p
+39.2,"Watertown, Wis.|CNW_WATERTOWN_WI",1,E,8.15a,4.40p
+47.2,"Clyman, Wis.|CNW_CLYMAN_WI",0,E,8.30a,4.18p
+48.3,"Clyman Junction, Wis.|CNW_CLYMAN_JUNCTION_WI",0,E,8.35a,4.14p
+54.0,"Juneau, Wis.|CNW_JUNEAU_WI",1,E,8.47a,4.02p
+57.2,"Minnesota Junction, Wis.|CNW_MINNESOTA_JUNCTION_WI",0,E,8.54a,3.53p
+60.9,"Burnett, Wis.|CNW_BURNETT_WI",0,E,9.02a,3.45p
+69.2,"East Waupun, Wis.|CNW_EAST_WAUPUN_WI",0,E,9.20a,3.29p
+74.3,"Oak Center, Wis.|CNW_OAK_CENTER_WI",0,E,9.30a,3.20p
+77.4,"Oakfield, Wis.|CNW_OAKFIELD_WI",0,E,9.37a,3.14p
+85.5,"Fond du Lac, Wis.|CNW_FOND_DU_LAC_WI",1,E,9.55a,2.55p

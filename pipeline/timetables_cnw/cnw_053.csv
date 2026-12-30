@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 53 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=46 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=47 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fond du Lac (West Cotton Street), Wis.|CNW_FOND_DU_LAC_WEST_COTTON_STREET_WI",1,E,12.45p,3.15p
+5.5,"Peebles, Wis.|CNW_PEEBLES_WI",0,E,1.10p,2.48p
+11.8,"Malone, Wis.|CNW_MALONE_WI",0,E,1.30p,2.30p
+14.1,"Calvary, Wis.|CNW_CALVARY_WI",0,E,1.45p,2.20p
+18.3,"St. Cloud, Wis.|CNW_ST_CLOUD_WI",0,E,2.00p,2.00p
+24.7,"Glenbeulah, Wis.|CNW_GLENBEULAH_WI",0,E,2.30p,1.20p
+30.3,"Plymouth, Wis.|CNW_PLYMOUTH_WI",1,E,ar 3.00p / lv 6.00p,12.45p
+39.4,"Sheboygan Falls, Wis.|CNW_SHEBOYGAN_FALLS_WI",1,E,6.30p,10.00a
+44.0,"Sheboygan, Wis.|CNW_SHEBOYGAN_WI",1,E,6.50p,9.15a

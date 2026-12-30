@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 70 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=628 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Cuba City, Wis.|CNW_CUBA_CITY_WI",1,E,10.00a
+19.0,"Rewey, Wis.|CNW_REWEY_WI",0,E,10.59a
+23.8,"Livingston, Wis.|CNW_LIVINGSTON_WI",0,E,11.20a
+28.7,"Montfort Junction, Wis.|CNW_MONTFORT_JUNCTION_WI",0,E,11.45a
+29.7,"Montfort, Wis.|CNW_MONTFORT_WI",1,E,11.50a

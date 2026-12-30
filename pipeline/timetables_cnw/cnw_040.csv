@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=2 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Huron, S. Dak.|CNW_HURON_SD",1,E,10.15a,8.20p
+12.4,"Broadland, S. Dak.|CNW_BROADLAND_SD",0,E,10.45a,7.45p
+22.2,"Hitchcock, S. Dak.|CNW_HITCHCOCK_SD",0,E,11.05a,7.25p
+32.6,"Crandon, S. Dak.|CNW_CRANDON_SD",1,E,11.25a,7.05p
+40.4,"Redfield, S. Dak.|CNW_REDFIELD_SD",1,E,12.01p,6.50p
+50.4,"Athol, S. Dak.|CNW_ATHOL_SD",0,E,12.20p,6.10p
+60.6,"Northville, S. Dak.|CNW_NORTHVILLE_SD",0,E,12.40p,5.45p
+66.6,"Mansfield, S. Dak.|CNW_MANSFIELD_SD",0,E,12.55p,5.29p
+74.0,"Rudolph, S. Dak.|CNW_RUDOLPH_SD",0,E,,5.10p
+82.6,"Aberdeen, S. Dak.|CNW_ABERDEEN_SD",1,E,2.05p,4.45p
+91.1,"Ordway, S. Dak.|CNW_ORDWAY_SD",0,E,2.25p,3.55p
+96.8,"Columbia, S. Dak.|CNW_COLUMBIA_SD",0,E,2.40p,3.40p
+108.5,"Houghton, S. Dak.|CNW_HOUGHTON_SD",0,E,3.10p,3.10p
+117.2,"Hecla, S. Dak.|CNW_HECLA_SD",0,E,3.30p,2.35p
+126.1,"Ludden, N. Dak.|CNW_LUDDEN_ND",0,E,3.50p,2.10p
+138.1,"Oakes, N. Dak.|CNW_OAKES_ND",1,E,4.15p,1.45p

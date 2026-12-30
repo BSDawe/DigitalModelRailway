@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 80 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=74 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Belle Fourche, S. Dak.|CNW_BELLE_FOURCHE_SD",1,E,8.20a,11.05a
+8.5,"Fruitdale, S. Dak.|CNW_FRUITDALE_SD",0,E,8.45a,10.40a
+15.9,"Nisland, S. Dak.|CNW_NISLAND_SD",0,E,9.10a,10.20a
+23.1,"Newell, S. Dak.|CNW_NEWELL_SD",1,E,9.30a,9.50a

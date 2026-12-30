@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 72 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=117 dir=down days="Mon,Wed,Thu,Fri,Sat,Sun" kind=mixed
+#train col=c1 num=144 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Missouri Valley, Iowa|CNW_MISSOURI_VALLEY_IA",1,E,5.30a,2.45a
+5.9,"California Junction, Iowa|CNW_CALIFORNIA_JUNCTION_IA",0,E,5.45a,2.25a
+12.8,"Blair, Nebr.|CNW_BLAIR_NE",1,E,6.05a,2.00a
+19.6,"Kennard, Nebr.|CNW_KENNARD_NE",0,E,6.30a,1.20a
+28.7,"Arlington, Nebr.|CNW_ARLINGTON_NE",0,E,7.00a,12.50a
+36.6,"Fremont, Nebr.|CNW_FREMONT_NE",1,E,8.05a,12.30a

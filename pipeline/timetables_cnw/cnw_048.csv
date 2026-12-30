@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=245 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=246 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Tuscobia, Wis.|CNW_TUSCOBIA_WI",1,E,11.20a,2.05p
+4.9,"Brill, Wis.|CNW_BRILL_WI",0,E,11.40a,1.35p
+12.4,"Birchwood, Wis.|CNW_BIRCHWOOD_WI",0,E,12.15p,1.10p
+21.2,"Yarnell, Wis.|CNW_YARNELL_WI",0,E,12.40p,12.45p
+25.4,"Lemington, Wis.|CNW_LEMINGTON_WI",0,E,12.55p,12.30p
+29.6,"Couderay, Wis.|CNW_COUDERAY_WI",0,E,1.45p,12.15p
+34.7,"Radisson, Wis.|CNW_RADISSON_WI",0,E,2.10p,11.55a
+40.3,"Ojibwa, Wis.|CNW_OJIBWA_WI",0,E,2.30p,11.40a
+45.6,"Winter, Wis.|CNW_WINTER_WI",0,E,3.05p,11.25a
+54.7,"Loretta, Wis.|CNW_LORETTA_WI",0,E,3.30p,11.00a
+74.9,"Park Falls, Wis.|CNW_PARK_FALLS_WI",1,E,4.45p,10.00a

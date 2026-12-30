@@ -99,13 +99,13 @@ M53 B a: @Watersmeet 7.30 8.00 8.10 8.25 9.15 10.15 10.42 10.55 11.45 - 12.01 12
 > t97e up
 M52 A a: @Watersmeet 3.30 - 2.42 2.30 1.50 1.30 12.45 12.30 12.15 11.15 11.05 10.50 - 10.25
 = T98 Manitowoc - Kaukauna - Appleton Junction
-0 Manitowoc;6.4 Branch;9.3 Whitelaw;11.3 Cato;13.1 Grimms;15.6 Reedsville;21.6 Brillion;26.0 Forest Junction;29.4 Dundas;34.7 Kaukauna;36.2 Combined Locks;38.7 Kimberly;42.2 Appleton;43.6 Appleton Junction
+0 Manitowoc;6.4 Branch;9.3 Whitelaw;11.3 Cato;13.1 Grimms;15.6 Reedsville;21.6 Brillion;26.0 Forest Junction;29.4 Dundas;34.7 Kaukauna (South);36.2 Combined Locks;38.7 Kimberly;42.2 Appleton (South);43.6 Appleton Junction
 > t98w
 109 S p: @Manitowoc 5.40 5.51 5.57 6.02 6.06 6.12 6.20 6.28 6.35 6.50 6.54 7.00 - 7.15
-109-s N p: @Kaukauna 6.50 6.54 7.00 - 7.15
+109-s N p: @Kaukauna (South) 6.50 6.54 7.00 - 7.15
 > t98e up
 108 S a: @Manitowoc 12.08 11.57 11.52 11.48 11.44 11.39 11.30 11.22 11.15 11.05 10.54 10.48 - 10.33
-108-s N a: @Kaukauna 11.05 10.54 10.48 - 10.33
+108-s N a: @Kaukauna (South) 11.05 10.54 10.48 - 10.33
 116 S p: @Manitowoc 4.40 4.30 4.24 4.19 4.15 4.10 3.58 3.48 3.41 3.23/3.30 3.19 3.13 3.05 3.00
 = T99 Fond du Lac - Wisconsin Rapids - Marshfield
 147.4 Fond du Lac;157.3 Eldorado;159.8 Rosendale;162.5 West Rosendale;168.4 Ripon;174.5 Green Lake;183.5 Princeton;193.3 Neshkoro;195.8 Bannerman;202.2 Wautoma;209.6 Wild Rose;220.2 Almond;225.7 Bancroft;237.3 Kellner;244.0 Wisconsin Rapids;253.3 Vesper;258.5 Arpin;269.7 Marshfield

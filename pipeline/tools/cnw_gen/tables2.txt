@@ -2,11 +2,9 @@
 = T17a Chicago - Milwaukee - Minneapolis (by Adams)
 0 Chicago;12.0 Evanston;16.8 Winnetka;23.2 Highland Park;28.3 Lake Forest;35.9 Waukegan;51.6 Kenosha;61.9 Racine;85.0 Milwaukee;100.3 Butler;119.7 Mapleton;123.5 Ashippun;129.7 Lebanon;136.5 Clyman Junction;141.6 North Lowell;148.0 South Beaver Dam;155.6 South Randolph;162.0 Friesland;167.9 Engle;170.8 Dalton;181.0 Glenoak;191.5 Oxford;197.0 Brooks;202.4 Grand Marsh;209.5 Adams;238.9 Wyeville;279.2 Merrillan;319.8 Altoona;323.1 Eau Claire;346.0 Menomonie Junction;389.4 Hudson;408.6 St. Paul;419.2 Minneapolis
 > t17an
-403 D p The Mountaineer: Chicago 12.30;Evanston 12.46;Racine 1.33;Milwaukee 1.55/2.00;Adams 4.30;Eau Claire 6.51;St. Paul 8.45;Minneapolis 9.15
 401 D p Twin Cities 400: Chicago 2.45;Evanston 2.57;Racine 3.36;Milwaukee 4.00;South Beaver Dam 4.57;Adams 5.54;Wyeville 6.23;Eau Claire 7.35;St. Paul 9.00;Minneapolis 9.30
 405 D p North Western Limited: Chicago 11.00;Evanston 11.18;Winnetka 11.27;Highland Park 11.36;Lake Forest 11.42;Waukegan 11.50;Kenosha 12.07;Racine 12.22;Milwaukee 12.50/1.00;South Beaver Dam 2.10;Friesland 2.25;Dalton 2.34;Oxford 2.55;Adams 3.24;Altoona 5.39;Eau Claire 5.54;Menomonie Junction 6.19;Hudson 7.11;St. Paul 7.45;Minneapolis 8.25
 > t17as up
-404 D a The Mountaineer: Minneapolis 6.25;St. Paul 7.05;Eau Claire 8.42;Adams 10.55;Milwaukee 1.15/1.20;Racine 1.48;Evanston 2.45;Chicago 3.05
 400 D p Twin Cities 400: Minneapolis 2.15;St. Paul 2.45;Eau Claire 4.09;Wyeville 5.22;Adams 5.54;South Beaver Dam 6.45;Milwaukee 7.40/7.45;Evanston 8.45;Chicago 9.00
 406 D p North Western Limited: Minneapolis 11.00;St. Paul 11.35;Eau Claire 1.16;Altoona 1.41;Adams 3.43;Oxford 3.59;Dalton 4.18;Friesland 4.25;South Beaver Dam 4.38;Milwaukee 5.45/6.00;Racine 6.32;Kenosha 6.47;Lake Forest 7.19;Evanston 7.55;Chicago 8.15
 = T17b Madison - Elroy - St. Paul - Minneapolis
@@ -190,3 +188,10 @@ M47 S a: @Fond du Lac (West Cotton Street) 2.15 1.48 1.30 1.20 1.00 12.20 11.45 
 M805 A p: @Conover 12.15 12.55
 > t112w up
 M804 A p: @Conover 2.20 1.30
+
+= T17m The Mountaineer, Chicago - Minneapolis: into the Milwaukee Road's station, for the Soo Line (Brendan, 18 Oct 2026)
+0 Chicago;12.0 Evanston;61.9 Racine;85.0 Milwaukee;209.5 Adams;323.1 Eau Claire;408.6 St. Paul;420.9 Minneapolis (Milwaukee Station)
+> t17mn
+403 D p The Mountaineer: Chicago 12.30;Evanston 12.46;Racine 1.33;Milwaukee 1.55/2.00;Adams 4.30;Eau Claire 6.51;St. Paul 8.45;Minneapolis (Milwaukee Station) 9.15
+> t17ms up
+404 D a The Mountaineer: Minneapolis (Milwaukee Station) 6.25;St. Paul 7.05;Eau Claire 8.42;Adams 10.55;Milwaukee 1.15/1.20;Racine 1.48;Evanston 2.45;Chicago 3.05

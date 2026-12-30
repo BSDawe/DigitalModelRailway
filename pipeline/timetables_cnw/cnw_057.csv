@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=59 dir=down days="daily" kind=passenger
+#train col=c1 num=53 dir=down days="daily" kind=passenger
+#train col=c2 num=50 dir=up days="daily" kind=passenger
+#train col=c3 num=56 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Ames, Iowa|CNW_AMES_IA",1,E,12.45a,6.40a,3.40a,11.25p
+6.0,"Kelley, Iowa|CNW_KELLEY_IA",0,E,12.58a,6.54a,3.27a,11.13p
+10.6,"Slater, Iowa|CNW_SLATER_IA",0,E,1.04a,7.02a,3.19a,11.07p
+12.0,"Sheldahl, Iowa|CNW_SHELDAHL_IA",0,E,1.06a,7.05a,3.17a,11.05p
+16.3,"Polk City Junction, Iowa|CNW_POLK_CITY_JUNCTION_IA",0,E,1.12a,7.13a,,
+23.5,"Ankeny, Iowa|CNW_ANKENY_IA",1,E,1.23a,7.25a,3.01a,10.49p
+28.0,"Saylor, Iowa|CNW_SAYLOR_IA",0,E,,,2.54a,
+34.5,"Des Moines, Iowa|CNW_DES_MOINES_IA",1,E,1.45a,7.50a,2.40a,10.30p

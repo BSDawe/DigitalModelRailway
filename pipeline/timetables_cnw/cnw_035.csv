@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=10 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=9 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Marshfield, Wis.|CNW_MARSHFIELD_WI",1,E,8.00a,11.30p
+11.2,"Arpin, Wis.|CNW_ARPIN_WI",0,E,8.22a,11.11p
+16.4,"Vesper, Wis.|CNW_VESPER_WI",0,E,8.33a,11.00p
+25.7,"Wisconsin Rapids, Wis.|CNW_WISCONSIN_RAPIDS_WI",1,E,8.52a,10.43p
+32.4,"Kellner, Wis.|CNW_KELLNER_WI",0,E,9.05a,10.29p
+44.0,"Bancroft, Wis.|CNW_BANCROFT_WI",0,E,9.24a,10.13p
+49.5,"Almond, Wis.|CNW_ALMOND_WI",0,E,9.35a,10.03p
+60.1,"Wild Rose, Wis.|CNW_WILD_ROSE_WI",0,E,9.53a,9.42p
+67.5,"Wautoma, Wis.|CNW_WAUTOMA_WI",0,E,10.05a,9.28p
+73.9,"Bannerman, Wis.|CNW_BANNERMAN_WI",0,E,10.16a,9.16p
+76.4,"Neshkoro, Wis.|CNW_NESHKORO_WI",0,E,10.22a,9.11p
+86.2,"Princeton, Wis.|CNW_PRINCETON_WI",0,E,10.42a,8.53p
+95.2,"Green Lake, Wis.|CNW_GREEN_LAKE_WI",0,E,11.00a,8.38p
+101.3,"Ripon, Wis.|CNW_RIPON_WI",1,E,11.12a,8.27p
+107.2,"West Rosendale, Wis.|CNW_WEST_ROSENDALE_WI",0,E,11.24a,8.16p
+109.9,"Rosendale, Wis.|CNW_ROSENDALE_WI",0,E,11.29a,8.11p
+112.4,"Eldorado, Wis.|CNW_ELDORADO_WI",0,E,11.36a,8.06p
+122.3,"Fond du Lac, Wis.|CNW_FOND_DU_LAC_WI",1,E,12.00p,7.50p

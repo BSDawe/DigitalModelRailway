@@ -354,6 +354,23 @@ UF = [uft(-17, ('0618', 'June 18'), 3, 4), uft(-10, ('0625', 'June 25'), 2, 4), 
 mkline('ufc', 'New York – Havana – Cristobal – Puerto Barrios (United Fruit Company)', uf_route, uf_st, UF, ['New York – Havana – Cristobal – Puerto Barrios – New York', 'to New York'],
        'United Fruit Company, Great White Fleet folder effective June 4, 1948 (Brendan; eBay listing 287628051294); hours of arrival estimated', 'ufc', 'UFC',
        'United Fruit Company, Great White Fleet, weekly 17-day cruises from New York, 1948. Times on the Pacific clock; hours of arrival estimated.')
+# ---------------- Moore-McCormack Lines, the Good Neighbor Fleet (Brendan, 30 Dec 2026: the brochure of January 1948): every second Friday from New York, 38 days, Rio de Janeiro, Santos, Montevideo, Buenos Aires,
+# Santos, Rio, Trinidad (Wednesday 2 a.m. - 5 p.m.), New York Monday 7 a.m. The S.S. Brazil sailed on Friday June 4, 1948 (Brooklyn Eagle, June 20, 1948), so she calls at Trinidad on Wednesday July 7. The other two ships are off the map all week.
+NYM = port('New York (Pier 32, North River)', -74.0130, 40.7262, 'Pier 32, North River, New York: Moore-McCormack Lines (the point APPROXIMATE, Claude).')
+POS = port('Port of Spain', -61.5300, 10.6450, 'Port of Spain, Trinidad: the Moore-McCormack steamers (the point APPROXIMATE, Claude).')
+EDG = (-60.0500, 10.8500)       # the edge of the map's water on the course from Rio de Janeiro
+_in = [(-60.55, 10.98), (-61.00, 10.95), (-61.50, 10.86), (-61.78, 10.72), (-61.66, 10.66)]; _out = [(-61.66, 10.66), (-61.80, 10.73), (-62.30, 12.50), (-63.20, 16.50), (-63.80, 18.35), (-66.60, 21.50), (-67.60, 26.00), (-70.80, 34.50)]
+_r, _s = water_route([NYM, (-73.80, 40.45)], 200, 2000.0); _ny = [(q[0], q[1]) for q in _r]
+_pts = open_sea([EDG] + _in + [(POS['lon'], POS['lat'])], 0.01); _k = len(_pts) - 1
+_pts += open_sea([(POS['lon'], POS['lat'])] + _out + [_ny[-1]])[1:] + _ny[::-1][1:]
+_pts, _to = soft(_pts, [0, _k, len(_pts) - 1], 160); mm_route = chain(_pts); _k = _to[_k]
+mm_st = [dict(name='At sea (from Rio de Janeiro)', chain=0.0, lon=EDG[0], lat=EDG[1], mile=0.0, lmile=0.0, principal=False, kml='', gid=gid('At sea off Trinidad'), xy=list(EDG), note="At sea: the edge of the map's water on the course from Rio de Janeiro; the ship comes in from beyond it."),
+         stn(POS, mm_route, _k), stn(NYM, mm_route, len(mm_route) - 1)]
+_ma = 2 * H - DST + D; _mt = _ma - round(gmi(mm_route, 0, _k) / 20.0 * H)       # Trinidad time: as New York's daylight time; from Tuesday; 17 knots
+MM = [dict(id='MML-BRAZIL-0604', num='Brazil', name='Good Neighbor Fleet', d0=1, svc=_dsvc(1), dir=0, vessel='Brazil', stops=[[0, _mt, _mt, 0], [1, _ma, D + 17 * H - DST, 1], [2, 6 * D + 7 * H - DST, 6 * D + 7 * H - DST, 0]],
+           note='S.S. Brazil, the 38-day cruise from New York of Friday June 4: from Rio de Janeiro (Wednesday June 30, 2 a.m.); Trinidad Wednesday July 7, 2 a.m. to 5 p.m.; New York Monday July 12, about 7 a.m. Moore-McCormack Lines, the Good Neighbor Fleet to South America, every second Friday (brochure, January 1948). The hour at the edge of the map is estimated; New York in daylight saving time.')]
+mkline('mml', 'New York – Rio de Janeiro – Buenos Aires – Trinidad (Moore-McCormack Lines)', mm_route, mm_st, MM, ['to Trinidad and New York', ''],
+       'Moore-McCormack Lines brochure, January 1948 (Brendan; eBay listing 327515108276)', 'mml', 'MML', 'Moore-McCormack Lines, S.S. Brazil, northbound by Trinidad to New York, week of 5 July 1948. Times on the Pacific clock.')
 json.dump(CACHE, open(_CF, 'w'))
 
 keys = {L['key'] for L in LINES}
@@ -365,7 +382,8 @@ def app(name, rows_):
     with open(os.path.join(GT, name), 'a', newline='') as fh: csv.writer(fh).writerows(rows_)
 def have(name, col=0): return set(r[col] for r in csv.reader(open(os.path.join(GT, name))))
 cal = have('calendar.txt'); app('calendar.txt', [[w, *w[2:], '19490616', '19491231'] for w in sorted({t['svc'] for L in LINES for t in L['trips']}) if w not in cal])
-AG = {'UFC': ('United Fruit Company', 'https://en.wikipedia.org/wiki/United_Fruit_Company'),
+AG = {'MML': ('Moore-McCormack Lines', 'https://en.wikipedia.org/wiki/Moore-McCormack'),
+      'UFC': ('United Fruit Company', 'https://en.wikipedia.org/wiki/United_Fruit_Company'),
       'NWSB': ('Norfolk and Washington, D.C. Steamboat Company', 'https://en.wikipedia.org/wiki/Norfolk_and_Washington_Steamboat_Company'),
       'HRDL': ('Hudson River Day Line', 'https://en.wikipedia.org/wiki/Hudson_River_Day_Line'),
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
@@ -373,7 +391,7 @@ AG = {'UFC': ('United Fruit Company', 'https://en.wikipedia.org/wiki/United_Frui
       'OBL': ('Baltimore Steam Packet Company', 'https://en.wikipedia.org/wiki/Baltimore_Steam_Packet_Company'),
       'PNO': ('Peninsular & Occidental Steamship Company', 'https://en.wikipedia.org/wiki/Peninsular_and_Occidental_Steamship_Company'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'MML': '2F6B4A', 'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])

@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 86 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=711 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=716 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Pelican Lake, Wis.|CNW_PELICAN_LAKE_WI",1,E,7.30a,10.15a
+5.1,"Lenox, Wis.|CNW_LENOX_WI",0,E,7.50a,9.55a
+7.1,"Nashville, Wis.|CNW_NASHVILLE_WI",0,E,8.00a,9.45a
+17.5,"Crandon, Wis.|CNW_CRANDON_WI",1,E,8.30a,9.15a

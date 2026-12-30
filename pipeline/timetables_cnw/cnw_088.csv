@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 88 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=71 dir=down days="Mon,Fri" kind=mixed
+#train col=c1 num=72 dir=up days="Mon,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wabasso, Minn.|CNW_WABASSO_MN",1,E,12.00p,1.25p
+6.5,"Seaforth, Minn.|CNW_SEAFORTH_MN",0,E,12.20p,1.05p
+11.6,"Vesta, Minn.|CNW_VESTA_MN",1,E,12.40p,12.50p

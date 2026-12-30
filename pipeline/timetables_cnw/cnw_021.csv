@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=703 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=706 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,9.10a,8.20p
+3.6,"Kedzie, Ill.|CNW_KEDZIE_IL",0,E,9.19a,8.10p
+6.7,"Austin, Ill.|CNW_AUSTIN_IL",0,E,9.25a,8.03p
+8.6,"Oak Park, Ill.|CNW_OAK_PARK_IL",1,E,9.31a,7.58p
+10.4,"Maywood, Ill.|CNW_MAYWOOD_IL",1,E,9.36a,7.49p
+12.8,"Bellwood, Ill.|CNW_BELLWOOD_IL",1,E,9.43a,7.42p
+15.8,"Elmhurst, Ill.|CNW_ELMHURST_IL",1,E,9.51a,7.36p
+17.7,"Villa Park, Ill.|CNW_VILLA_PARK_IL",1,E,9.55a,7.31p
+20.0,"Lombard, Ill.|CNW_LOMBARD_IL",1,E,9.59a,7.28p
+22.5,"Glen Ellyn, Ill.|CNW_GLEN_ELLYN_IL",1,E,10.04a,7.23p
+24.9,"Wheaton, Ill.|CNW_WHEATON_IL",1,E,10.10a,7.19p
+30.0,"West Chicago, Ill.|CNW_WEST_CHICAGO_IL",1,E,ar 10.20a / lv 10.25a,7.10p
+35.3,"Wayne, Ill.|CNW_WAYNE_IL",1,E,10.33a,6.59p
+39.2,"South Elgin, Ill.|CNW_SOUTH_ELGIN_IL",1,E,10.39a,6.52p
+42.5,"Elgin (West Side), Ill.|CNW_ELGIN_WEST_SIDE_IL",1,E,10.49a,6.45p
+50.0,"Gilberts, Ill.|CNW_GILBERTS_IL",1,E,10.59a,6.25p
+55.0,"Huntley, Ill.|CNW_HUNTLEY_IL",1,E,11.07a,6.15p
+62.7,"Union, Ill.|CNW_UNION_IL",0,E,11.19a,6.03p
+66.1,"Marengo, Ill.|CNW_MARENGO_IL",1,E,11.25a,5.57p
+72.1,"Garden Prairie, Ill.|CNW_GARDEN_PRAIRIE_IL",0,E,11.33a,5.47p
+78.2,"Belvidere, Ill.|CNW_BELVIDERE_IL",1,E,11.50a,5.35p
+84.2,"Cherry Valley, Ill.|CNW_CHERRY_VALLEY_IL",1,E,11.58a,5.19p
+92.0,"East Rockford, Ill.|CNW_EAST_ROCKFORD_IL",0,E,12.09p,5.08p
+92.9,"Rockford, Ill.|CNW_ROCKFORD_IL",1,E,12.15p,5.05p
+100.1,"Winnebago, Ill.|CNW_WINNEBAGO_IL",1,E,12.31p,4.42p
+107.2,"Pecatonica, Ill.|CNW_PECATONICA_IL",0,E,12.45p,4.29p
+113.5,"Ridott, Ill.|CNW_RIDOTT_IL",0,E,12.58p,4.18p
+120.9,"Freeport, Ill.|CNW_FREEPORT_IL",1,E,1.15p,4.05p

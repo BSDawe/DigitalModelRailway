@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=339 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=340 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fremont, Nebr.|CNW_FREMONT_NE",1,E,7.30a,10.15p
+15.6,"Morse Bluff, Nebr.|CNW_MORSE_BLUFF_NE",0,E,8.20a,9.30p
+24.2,"Linwood, Nebr.|CNW_LINWOOD_NE",0,E,8.50a,9.05p
+30.4,"Abie, Nebr.|CNW_ABIE_NE",0,E,9.10a,8.40p
+34.0,"Bruno, Nebr.|CNW_BRUNO_NE",0,E,9.40a,8.25p
+41.8,"Brainard, Nebr.|CNW_BRAINARD_NE",0,E,10.05a,7.55p
+49.2,"Dwight, Nebr.|CNW_DWIGHT_NE",0,E,10.30a,7.35p
+55.1,"Bee, Nebr.|CNW_BEE_NE",0,E,10.50a,7.05p
+62.9,"Seward, Nebr.|CNW_SEWARD_NE",1,E,11.25a,6.35p
+71.0,"Goehner, Nebr.|CNW_GOEHNER_NE",0,E,11.45a,5.35p
+76.6,"Beaver Crossing, Nebr.|CNW_BEAVER_CROSSING_NE",0,E,12.15p,5.15p
+82.2,"Cordova, Nebr.|CNW_CORDOVA_NE",0,E,12.35p,4.50p
+89.4,"Exeter, Nebr.|CNW_EXETER_NE",0,E,12.55p,4.25p
+101.2,"Geneva, Nebr.|CNW_GENEVA_NE",1,E,1.45p,3.35p
+107.4,"Martland, Nebr.|CNW_MARTLAND_NE",0,E,2.00p,2.05p
+111.3,"Shickley, Nebr.|CNW_SHICKLEY_NE",0,E,2.25p,1.50p
+116.3,"Carlisle, Nebr.|CNW_CARLISLE_NE",0,E,2.35p,1.35p
+120.1,"Davenport, Nebr.|CNW_DAVENPORT_NE",0,E,3.10p,1.25p
+127.7,"Oak, Nebr.|CNW_OAK_NE",0,E,3.40p,12.55p
+134.5,"Nora, Nebr.|CNW_NORA_NE",0,E,4.10p,12.30p
+140.0,"Cadams, Nebr.|CNW_CADAMS_NE",0,E,4.30p,12.05p
+146.5,"Superior, Wis.|CNW_SUPERIOR_WI_2",1,E,4.50p,11.45a

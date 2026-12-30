@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 75 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=626 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=627 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hudson, Wis.|CNW_HUDSON_WI",1,E,10.30a,2.35p
+0.8,"Hudson City, Wis.|CNW_HUDSON_CITY_WI",0,E,10.35a,2.27p
+11.7,"River Falls, Wis.|CNW_RIVER_FALLS_WI",1,E,11.20a,1.55p
+20.6,"Beldenville, Wis.|CNW_BELDENVILLE_WI",0,E,11.45a,1.06p
+24.7,"Ellsworth, Wis.|CNW_ELLSWORTH_WI",1,E,11.55a,12.55p

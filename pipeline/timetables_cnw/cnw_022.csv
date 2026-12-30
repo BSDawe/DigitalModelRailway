@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=217 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=218 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Jewell, Iowa|CNW_JEWELL_IA",1,E,8.20a,9.30p
+8.2,"Stanhope, Iowa|CNW_STANHOPE_IA",0,E,8.33a,9.13p
+15.0,"Stratford, Iowa|CNW_STRATFORD_IA",0,E,8.44a,9.00p
+24.1,"Dayton, Iowa|CNW_DAYTON_IA",0,E,9.01a,8.42p
+29.8,"Harcourt, Iowa|CNW_HARCOURT_IA",0,E,9.11a,8.31p
+35.8,"Gowrie, Iowa|CNW_GOWRIE_IA",0,E,9.21a,8.20p
+41.5,"Farnhamville, Iowa|CNW_FARNHAMVILLE_IA",0,E,9.31a,8.07p
+48.9,"Lohrville, Iowa|CNW_LOHRVILLE_IA",0,E,9.43a,7.54p
+58.1,"Lake City, Iowa|CNW_LAKE_CITY_IA",0,E,9.59a,7.36p
+65.9,"Auburn, Iowa|CNW_AUBURN_IA",0,E,10.12a,7.22p
+73.5,"Carnarvon, Iowa|CNW_CARNARVON_IA",0,E,10.25a,7.08p
+77.2,"Wall Lake, Iowa|CNW_WALL_LAKE_IA",1,E,ar 10.32a / lv 10.37a,ar 6.55p / lv 7.00p
+81.6,"Lake View, Iowa|CNW_LAKE_VIEW_IA",0,E,10.46a,6.43p
+90.7,"Sac City, Iowa|CNW_SAC_CITY_IA",0,E,11.00a,6.28p
+99.0,"Early, Iowa|CNW_EARLY_IA",0,E,11.13a,6.15p
+107.0,"Schaller, Iowa|CNW_SCHALLER_IA",0,E,11.26a,6.02p
+113.5,"Galva, Iowa|CNW_GALVA_IA",0,E,11.37a,5.51p
+122.4,"Holstein, Iowa|CNW_HOLSTEIN_IA",0,E,11.53a,5.37p
+129.5,"Cushing, Iowa|CNW_CUSHING_IA",0,E,12.04p,5.23p
+135.4,"Correctionville, Iowa|CNW_CORRECTIONVILLE_IA",0,E,12.14p,5.13p
+141.5,"Pierson, Iowa|CNW_PIERSON_IA",0,E,12.25p,5.02p
+148.3,"Kingsley, Iowa|CNW_KINGSLEY_IA",0,E,12.36p,4.50p
+157.1,"Moville, Iowa|CNW_MOVILLE_IA",0,E,12.50p,4.36p
+163.8,"Lawton, Iowa|CNW_LAWTON_IA",0,E,1.04p,4.23p
+169.2,"Bronson, Iowa|CNW_BRONSON_IA",0,E,1.16p,4.12p
+177.1,"Sergeant Bluff, Iowa|CNW_SERGEANT_BLUFF_IA",1,E,ar 1.31p / lv 1.32p,3.58p
+184.5,"Sioux City, Iowa|CNW_SIOUX_CITY_IA",1,E,1.45p,3.45p

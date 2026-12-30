@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 65 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=20 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Brookings, S. Dak.|CNW_BROOKINGS_SD",1,E,8.45a,7.55p
+11.7,"Bruce, S. Dak.|CNW_BRUCE_SD",0,E,9.45a,7.05p
+21.8,"Estelline, S. Dak.|CNW_ESTELLINE_SD",0,E,10.25a,6.35p
+26.5,"Dempster, S. Dak.|CNW_DEMPSTER_SD",0,E,10.40a,6.15p
+34.0,"Castlewood, S. Dak.|CNW_CASTLEWOOD_SD",0,E,11.10a,5.50p
+40.6,"Appleby, S. Dak.|CNW_APPLEBY_SD",0,E,11.30a,5.31p
+47.8,"Watertown, S. Dak.|CNW_WATERTOWN_SD",1,E,11.55a,5.10p

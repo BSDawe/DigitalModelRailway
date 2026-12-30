@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 63 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=203 dir=down days="Mon,Wed,Fri" kind=passenger
+#train col=c1 num=204 dir=up days="Tue,Thu,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Sleepy Eye, Minn.|CNW_SLEEPY_EYE_MN",1,E,10.00a,3.00p
+18.0,"Clements, Minn.|CNW_CLEMENTS_MN",0,E,11.15a,2.05p
+28.5,"Wabasso, Minn.|CNW_WABASSO_MN",1,E,1.30p,1.35p
+36.3,"Lucan, Minn.|CNW_LUCAN_MN",0,E,1.55p,1.05p
+43.4,"Milroy, Minn.|CNW_MILROY_MN",0,E,2.25p,12.45p
+50.1,"Dudley, Minn.|CNW_DUDLEY_MN",0,E,2.50p,12.20p
+55.6,"Marshall, Minn.|CNW_MARSHALL_MN",1,E,3.10p,12.00p

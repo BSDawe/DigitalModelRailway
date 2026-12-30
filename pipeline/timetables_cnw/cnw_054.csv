@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 54 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=92 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=91 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bloomfield, Nebr.|CNW_BLOOMFIELD_NE",1,E,3.30p,3.00p
+9.3,"Wausa, Nebr.|CNW_WAUSA_NE",0,E,4.00p,2.30p
+13.9,"Magnet, Nebr.|CNW_MAGNET_NE",0,E,4.15p,2.06p
+22.0,"Randolph, Nebr.|CNW_RANDOLPH_NE",0,E,4.35p,1.51p
+26.6,"Sholes, Nebr.|CNW_SHOLES_NE",0,E,4.50p,1.16p
+33.1,"Carroll, Nebr.|CNW_CARROLL_NE",1,E,5.05p,1.01p
+42.6,"Wayne, Nebr.|CNW_WAYNE_NE",1,E,5.30p,12.30p
+51.7,"Wakefield, Nebr.|CNW_WAKEFIELD_NE",0,E,6.05p,11.20a
+61.0,"Emerson, Nebr.|CNW_EMERSON_NE",1,E,6.25p,10.55a

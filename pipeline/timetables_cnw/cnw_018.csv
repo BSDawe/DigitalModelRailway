@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=12 dir=down days="daily" kind=passenger name="Ashland Limited"
+#train col=c1 num=116 dir=down days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Ashland, Wis.|CNW_ASHLAND_WI",1,E,6.15p,8.05a
+9.4,"Odanah, Wis.|CNW_ODANAH_WI",0,E,,8.22a
+22.1,"Cedar, Wis.|CNW_CEDAR_WI",0,E,,8.42a
+26.5,"Saxon, Wis.|CNW_SAXON_WI",0,E,7.05p,8.51a
+32.4,"Kimball, Wis.|CNW_KIMBALL_WI",0,E,,9.01a
+41.1,"Hurley, Wis.|CNW_HURLEY_WI_2",0,E,7.34p,9.20a
+42.1,"Ironwood, Mich.|CNW_IRONWOOD_MI",1,E,7.46p,9.30a
+53.5,"Sand Rock, Wis.|CNW_SAND_ROCK_WI",0,E,,9.53a
+65.2,"Mercer, Wis.|CNW_MERCER_WI",0,E,8.31p,10.15a
+68.7,"Manitowish, Wis.|CNW_MANITOWISH_WI",0,E,8.39p,10.21a
+72.7,"Powell, Wis.|CNW_POWELL_WI",0,E,,10.27a
+81.2,"Lac du Flambeau, Wis.|CNW_LAC_DU_FLAMBEAU_WI",0,E,8.58p,10.39a
+84.8,"Marlands, Wis.|CNW_MARLANDS_WI",0,E,9.04p,10.44a
+91.7,"Woodruff, Wis.|CNW_WOODRUFF_WI",0,E,9.16p,10.55a
+99.5,"Lake Tomahawk, Wis.|CNW_LAKE_TOMAHAWK_WI",0,E,9.30p,11.06a
+106.0,"McNaughton, Wis.|CNW_MCNAUGHTON_WI",0,E,,11.14a
+109.2,"Newbold, Wis.|CNW_NEWBOLD_WI",0,E,,11.19a
+116.6,"Rhinelander, Wis.|CNW_RHINELANDER_WI",1,E,10.05p,11.35a
+120.7,"Lake George, Wis.|CNW_LAKE_GEORGE_WI",0,E,,11.41a
+123.7,"Malvern, Wis.|CNW_MALVERN_WI",0,E,,11.45a
+130.8,"Monico, Wis.|CNW_MONICO_WI",1,E,10.40p,12.00p
+136.4,"Pelican Lake, Wis.|CNW_PELICAN_LAKE_WI",1,E,10.49p,12.12p
+142.0,"Elcho, Wis.|CNW_ELCHO_WI",0,E,11.00p,12.22p
+146.4,"Summit Lake, Wis.|CNW_SUMMIT_LAKE_WI",0,E,,12.29p
+152.9,"Kempster, Wis.|CNW_KEMPSTER_WI",0,E,,12.41p
+157.2,"Deerbrook, Wis.|CNW_DEERBROOK_WI",0,E,,12.48p
+163.3,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,ar 11.32p / lv 11.42p,1.01p
+183.5,"Eland, Wis.|CNW_ELAND_WI",1,E,ar 12.09a / lv 12.22a,
+215.4,"Shawano, Wis.|CNW_SHAWANO_WI",1,E,1.07a,
+253.2,"Green Bay, Wis.|CNW_GREEN_BAY_WI",1,E,2.05a,

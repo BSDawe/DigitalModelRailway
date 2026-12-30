@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=123 dir=down days="Fri" kind=passenger name="Wisconsin Lakes Special"
+#train col=c1 num=124 dir=up days="Mon,Sun" kind=passenger name="Wisconsin Lakes Special"
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,8.30p,7.40a
+12.0,"Evanston, Ill.|CNW_EVANSTON_IL",1,E,8.50p,
+23.2,"Highland Park, Ill.|CNW_HIGHLAND_PARK_IL",1,E,9.05p,
+28.3,"Lake Forest, Ill.|CNW_LAKE_FOREST_IL",1,E,9.13p,
+35.9,"Waukegan, Ill.|CNW_WAUKEGAN_IL",1,E,9.24p,
+51.6,"Kenosha, Wis.|CNW_KENOSHA_WI",1,E,9.45p,6.04a
+61.9,"Racine, Wis.|CNW_RACINE_WI",1,E,10.02p,5.47a
+85.0,"Milwaukee, Wis.|CNW_MILWAUKEE_WI",1,E,ar 10.40p / lv 10.45p,ar 5.00a / lv 5.10a
+147.4,"Fond du Lac, Wis.|CNW_FOND_DU_LAC_WI",1,E,ar 12.25a / lv 12.30a,ar 2.45a / lv 2.50a
+164.9,"Oshkosh, Wis.|CNW_OSHKOSH_WI",1,E,1.08a,2.10a
+189.5,"Hortonville, Wis.|CNW_HORTONVILLE_WI",1,E,2.05a,1.15a
+195.7,"New London, Wis.|CNW_NEW_LONDON_WI",1,E,2.18a,1.05a
+211.9,"Clintonville, Wis.|CNW_CLINTONVILLE_WI",1,E,2.50a,12.38a
+243.0,"Eland, Wis.|CNW_ELAND_WI",1,E,4.05a,11.46p
+263.2,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,ar 4.45a / lv 4.55a,ar 11.07p / lv 11.17p
+280.1,"Summit Lake, Wis.|CNW_SUMMIT_LAKE_WI",0,E,5.25a,10.44p
+284.5,"Elcho, Wis.|CNW_ELCHO_WI",0,E,5.35a,10.35p
+290.1,"Pelican Lake, Wis.|CNW_PELICAN_LAKE_WI",1,E,5.48a,10.24p
+295.7,"Monico, Wis.|CNW_MONICO_WI",1,E,6.00a,10.15p

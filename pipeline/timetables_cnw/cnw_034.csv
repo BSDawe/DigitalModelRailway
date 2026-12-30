@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="ex Sun" kind=motor
+#train col=c1 num=16 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Eagle Grove, Iowa|CNW_EAGLE_GROVE_IA",1,E,9.45a,8.25p
+4.5,"Goldfield, Iowa|CNW_GOLDFIELD_IA",0,E,9.54a,8.17p
+12.3,"Renwick, Iowa|CNW_RENWICK_IA",0,E,10.09a,8.03p
+20.4,"Luverne, Iowa|CNW_LUVERNE_IA",1,E,10.23a,7.49p
+26.2,"Galbraith, Iowa|CNW_GALBRAITH_IA",0,E,10.33a,7.39p
+28.8,"Irvington, Iowa|CNW_IRVINGTON_IA",0,E,10.38a,7.35p
+33.7,"Algona, Iowa|CNW_ALGONA_IA",1,E,10.52a,7.25p
+43.3,"Burt, Iowa|CNW_BURT_IA",1,E,11.13a,7.04p
+49.3,"Lone Rock, Iowa|CNW_LONE_ROCK_IA",0,E,11.24a,6.51p
+54.5,"Fenton, Iowa|CNW_FENTON_IA",0,E,11.34a,6.42p
+61.4,"Ringsted, Iowa|CNW_RINGSTED_IA",0,E,11.47a,6.30p
+65.5,"Halfa, Iowa|CNW_HALFA_IA",0,E,11.55a,6.23p
+69.1,"Gridley, Iowa|CNW_GRIDLEY_IA",0,E,12.03p,6.16p
+74.2,"Dolliver, Iowa|CNW_DOLLIVER_IA",0,E,12.15p,6.07p
+79.1,"Ceylon, Minn.|CNW_CEYLON_MN",0,E,12.25p,5.58p
+84.1,"Manyaska, Minn.|CNW_MANYASKA_MN",0,E,12.35p,5.49p
+89.5,"Fox Lake, Minn.|CNW_FOX_LAKE_MN",1,E,12.45p,5.40p

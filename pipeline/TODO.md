@@ -46,6 +46,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 - [ ] The Seaboard south from Richmond to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
 - [ ] Seaboard: join its trains at Richmond (Main Street) when it comes in; the Norfolk connections likewise.
+- [ ] Chicago & North Western (V572): which stations it shared (Sioux City with the Illinois Central? Fremont and Norfolk with the Union Pacific? Negaunee, Ishpeming, Merrillan?); Trempealeau - Galesville has no track on file; the numbers in columns with several (Tables 42, 44, 46); the second stations at Kaukauna and Appleton; pier of the Moore-McCormack Lines at New York (32, Claude's).
 - [ ] S.S. Corsair (Pacific Cruise Lines): hours and dates of the calls at Ketchikan, Juneau, Sitka and Whittier, and the special train Whittier - Mt. McKinley Park, are not in the brochure photograph; a newspaper (Daily Alaska Empire, July 1948) would have them.
 - [ ] Wharves to confirm (Claude's points): Old Bay Line at Baltimore and Norfolk, Municipal Pier No. 2 at Miami, the Arsenal at Havana. R.F. & P. blue is Claude's pick.
 

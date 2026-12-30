@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 98 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=401 dir=down days="daily" kind=passenger name="Twin Cities 400"
+#train col=c1 num=405 dir=down days="daily" kind=passenger name="North Western Limited"
+#train col=c2 num=400 dir=up days="daily" kind=passenger name="Twin Cities 400"
+#train col=c3 num=406 dir=up days="daily" kind=passenger name="North Western Limited"
+#train col=c4 num=433 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c5 num=434 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,3.45p,12.00a,10.00p,9.15a,,
+12.0,"Evanston, Ill.|CNW_EVANSTON_IL",1,E,3.57p,12.18a,9.45p,8.55a,,
+16.8,"Winnetka, Ill.|CNW_WINNETKA_IL",1,E,,12.27a,,,,
+23.2,"Highland Park, Ill.|CNW_HIGHLAND_PARK_IL",1,E,,12.36a,,,,
+28.3,"Lake Forest, Ill.|CNW_LAKE_FOREST_IL",1,E,,12.42a,,8.19a,,
+35.9,"Waukegan, Ill.|CNW_WAUKEGAN_IL",1,E,,12.50a,,,,
+51.6,"Kenosha, Wis.|CNW_KENOSHA_WI",1,E,,1.07a,,7.47a,,
+61.9,"Racine, Wis.|CNW_RACINE_WI",1,E,4.36p,1.22a,,7.32a,,
+85.0,"Milwaukee, Wis.|CNW_MILWAUKEE_WI",1,E,5.00p,ar 1.50a / lv 2.00a,ar 8.40p / lv 8.45p,ar 6.45a / lv 7.00a,8.00a,4.00p
+107.7,"Sussex, Wis.|CNW_SUSSEX_WI",1,E,,,,,9.00a,3.00p
+114.6,"North Lake, Wis.|CNW_NORTH_LAKE_WI",0,E,,,,,9.35a,2.30p
+119.7,"Mapleton, Wis.|CNW_MAPLETON_WI",0,E,,,,,9.55a,2.10p
+123.5,"Ashippun, Wis.|CNW_ASHIPPUN_WI",0,E,,,,,10.15a,2.00p
+129.7,"Lebanon, Wis.|CNW_LEBANON_WI",1,E,,,,,10.35a,1.30p
+136.5,"Clyman Junction, Wis.|CNW_CLYMAN_JUNCTION_WI",0,E,,,,,11.30a,1.10p
+141.6,"North Lowell, Wis.|CNW_NORTH_LOWELL_WI",0,E,,,,,11.40a,12.15p
+148.0,"South Beaver Dam, Wis.|CNW_SOUTH_BEAVER_DAM_WI",0,E,5.57p,3.10a,7.45p,5.38a,12.30p,12.00p
+155.6,"South Randolph, Wis.|CNW_SOUTH_RANDOLPH_WI",0,E,,,,,12.48p,11.15a
+162.0,"Friesland, Wis.|CNW_FRIESLAND_WI",0,E,,3.25a,,5.25a,1.15p,11.00a
+167.9,"Engle, Wis.|CNW_ENGLE_WI",0,E,,,,,1.25p,10.35a
+170.8,"Dalton, Wis.|CNW_DALTON_WI",0,E,,3.34a,,5.18a,2.00p,10.30a
+181.0,"Glenoak, Wis.|CNW_GLENOAK_WI",0,E,,,,,2.30p,9.55a
+191.5,"Oxford, Wis.|CNW_OXFORD_WI",0,E,,3.55a,,4.59a,3.00p,9.15a
+197.0,"Brooks, Wis.|CNW_BROOKS_WI",0,E,,,,,3.15p,8.55a
+202.4,"Grand Marsh, Wis.|CNW_GRAND_MARSH_WI",0,E,,,,,3.30p,8.40a
+209.5,"Adams, Wis.|CNW_ADAMS_WI",1,E,6.54p,4.24a,6.54p,4.43a,3.55p,8.20a
+238.9,"Wyeville, Wis.|CNW_WYEVILLE_WI",1,E,7.23p,,6.22p,,,
+319.8,"Altoona, Wis.|CNW_ALTOONA_WI",1,E,,6.39a,,2.41a,,
+323.1,"Eau Claire, Wis.|CNW_EAU_CLAIRE_WI",1,E,8.35p,6.54a,5.09p,2.16a,,
+346.0,"Menomonie Junction, Wis.|CNW_MENOMONIE_JUNCTION_WI",0,E,,7.19a,,,,
+389.4,"Hudson, Wis.|CNW_HUDSON_WI",1,E,,8.11a,,,,
+408.6,"St. Paul, Minn.|CP_ST_PAUL",1,E,10.00p,8.45a,3.45p,12.35a,,
+419.2,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,10.30p,9.25a,3.15p,12.00a,,

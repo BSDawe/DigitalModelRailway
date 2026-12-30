@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=515 dir=down days="daily" kind=passenger name="The Victory"
+#train col=c1 num=514 dir=up days="daily" kind=passenger name="The Victory"
+#train col=c2 num=529 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger name="The Madisonian"
+mile,station,principal,tz,c0,c1,c2
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,10.30p,7.30a,5.25p
+42.9,"Crystal Lake, Ill.|CNW_CRYSTAL_LAKE_IL",1,E,11.19p,6.28a,6.20p
+51.3,"Woodstock, Ill.|CNW_WOODSTOCK_IL",1,E,11.29p,,6.30p
+62.7,"Harvard, Ill.|CNW_HARVARD_IL",1,E,11.41p,ar 6.00a / lv 6.05a,ar 6.44p / lv 6.48p
+70.8,"Sharon, Wis.|CNW_SHARON_WI",0,E,11.51p,5.49a,
+78.4,"Clinton Junction, Wis.|CNW_CLINTON_JUNCTION_WI",0,E,12.00a,5.40a,
+91.1,"Janesville, Wis.|CNW_JANESVILLE_WI",1,E,ar 12.15a / lv 12.19a,ar 5.15a / lv 5.20a,7.25p
+129.7,"Madison, Wis.|CNW_MADISON_WI",1,E,ar 1.10a / lv 1.25a,ar 4.05a / lv 4.20a,8.25p
+166.6,"Baraboo, Wis.|CNW_BARABOO_WI",1,E,2.10a,3.15a,
+182.2,"Reedsburg, Wis.|CNW_REEDSBURG_WI",1,E,2.32a,2.55a,
+203.9,"Elroy, Wis.|CNW_ELROY_WI",1,E,ar 3.10a / lv 3.35a,ar 2.15a / lv 2.30a,
+217.3,"Camp Douglas, Wis.|CNW_CAMP_DOUGLAS_WI",0,E,4.00a,1.47a,
+226.4,"Wyeville, Wis.|CNW_WYEVILLE_WI",1,E,,,
+235.8,"Warren, Wis.|CNW_WARREN_WI",0,E,,,
+266.7,"Merrillan, Wis.|CNW_MERRILLAN_WI",1,E,5.05a,12.40a,
+307.3,"Altoona, Wis.|CNW_ALTOONA_WI",1,E,6.13a,ar 10.59p / lv 11.30p,
+310.6,"Eau Claire, Wis.|CNW_EAU_CLAIRE_WI",1,E,6.30a,10.50p,
+333.5,"Menomonie Junction, Wis.|CNW_MENOMONIE_JUNCTION_WI",0,E,7.02a,10.14p,
+346.8,"Wilson, Wis.|CNW_WILSON_WI",0,E,,,
+352.7,"Woodville, Wis.|CNW_WOODVILLE_WI",0,E,,,
+356.8,"Baldwin, Wis.|CNW_BALDWIN_WI",1,E,,,
+376.9,"Hudson, Wis.|CNW_HUDSON_WI",1,E,8.02a,9.13p,
+396.1,"St. Paul, Minn.|CP_ST_PAUL",1,E,8.35a,8.30p,
+406.7,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,9.15a,7.45p,

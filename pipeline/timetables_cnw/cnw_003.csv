@@ -1,0 +1,87 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=13 dir=down days="daily" kind=passenger name="Utahn"
+#train col=c1 num=1 dir=down days="daily" kind=passenger name="Los Angeles Limited"
+#train col=c2 num=111 dir=down days="daily" kind=passenger name="City of Denver"
+#train col=c3 num=105 dir=down days="daily" kind=passenger name="City of Portland"
+#train col=c4 num=103 dir=down days="daily" kind=passenger name="City of Los Angeles"
+#train col=c5 num=101 dir=down days="daily" kind=passenger name="City of San Francisco"
+#train col=c6 num=27 dir=down days="daily" kind=passenger name="San Francisco Overland"
+#train col=c7 num=21 dir=down days="daily" kind=passenger name="Pacific"
+#train col=c8 num=23 dir=down days="daily" kind=passenger name="Gold Coast"
+#train col=c9 num=15 dir=down days="ex Sun" kind=passenger
+#train col=c10 num=112 dir=up days="daily" kind=passenger name="City of Denver"
+#train col=c11 num=104 dir=up days="daily" kind=passenger name="City of Los Angeles"
+#train col=c12 num=102 dir=up days="daily" kind=passenger name="City of San Francisco"
+#train col=c13 num=106 dir=up days="daily" kind=passenger name="City of Portland"
+#train col=c14 num=28 dir=up days="daily" kind=passenger name="San Francisco Overland"
+#train col=c15 num=2 dir=up days="daily" kind=passenger name="Los Angeles Limited"
+#train col=c16 num=14 dir=up days="daily" kind=passenger name="Utahn"
+#train col=c17 num=24 dir=up days="daily" kind=passenger name="Gold Coast"
+#train col=c18 num=22 dir=up days="daily" kind=passenger name="Pacific"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,10.15a,1.01p,6.00p,7.00p,8.15p,8.30p,9.00p,9.10p,9.30p,12.01a,10.35a,11.45a,11.45a,12.50p,2.00p,3.35p,8.30p,8.30a,
+8.6,"Oak Park, Ill.|CNW_OAK_PARK_IL",1,E,10.31a,,,,,,,9.23p,,,10.15a,,,,,,8.10p,8.10a,
+30.0,"West Chicago, Ill.|CNW_WEST_CHICAGO_IL",1,E,,,,,,,,,,12.41a,,,,,,,,,
+35.5,"Geneva, Ill.|CNW_GENEVA_IL",1,E,11.03a,,,,,,,,10.11p,12.51a,,,,,,,7.25p,7.26a,
+44.0,"Elburn, Ill.|CNW_ELBURN_IL",1,E,,,,,,,,,,1.04a,,,,,,,,,
+50.6,"Maple Park, Ill.|CNW_MAPLE_PARK_IL",0,E,,,,,,,,,,1.12a,,,,,,,,,
+58.3,"De Kalb, Ill.|CNW_DE_KALB_IL",0,E,11.35a,,,,,,,,10.45p,1.38a,,,,,,,7.03p,6.44a,
+74.8,"Rochelle, Ill.|CNW_ROCHELLE_IL",1,E,11.55a,,,,,,,,11.00p,2.03a,,,,,,,6.43p,,
+97.9,"Dixon, Ill.|CNW_DIXON_IL",1,E,12.25p,,,8.28p,,,,,11.23p,2.48a,8.51a,,,,,,6.17p,,
+109.5,"Sterling, Ill.|CNW_STERLING_IL",1,E,12.45p,,,8.40p,,,,,11.34p,3.30a,8.41a,,,,,,6.04p,,
+123.8,"Morrison, Ill.|CNW_MORRISON_IL",1,E,1.07p,,,,,,,,11.50p,4.00a,,,,,,,5.48p,,
+138.1,"Clinton, Iowa|MILW_CLINTON_IA",1,E,ar 1.31p / lv 1.45p,ar 3.16p / lv 3.25p,8.02p,9.07p,10.27p,10.42p,ar 11.15p / lv 11.25p,ar 11.40p / lv 11.50p,ar 12.10a / lv 12.20a,ar 4.40a / lv 4.55a,8.15a,9.15a,9.25a,ar 10.25a / lv 10.30a,ar 11.05a / lv 11.15a,ar 12.35p / lv 12.45p,ar 5.20p / lv 5.30p,ar 4.50a / lv 5.00a,
+147.6,"Low Moor, Iowa|CNW_LOW_MOOR_IA",0,E,,,,,,,,,,5.15a,,,,,,,,,
+157.1,"De Witt, Iowa|CNW_DE_WITT_IA",1,E,2.09p,,,,,,,,,5.35a,,,,,,,4.43p,,
+162.9,"Grand Mound, Iowa|CNW_GRAND_MOUND_IA",0,E,,,,,,,,,,5.48a,,,,,,,,,
+168.7,"Calamus, Iowa|CNW_CALAMUS_IA",0,E,,,,,,,,,,6.01a,,,,,,,,,
+172.8,"Wheatland, Iowa|CNW_WHEATLAND_IA",0,E,,,,,,,,,12.59a,6.12a,,,,,,,,,
+177.8,"Lowden, Iowa|CNW_LOWDEN_IA",0,E,,,,,,,,,,6.25a,,,,,,,,,
+184.8,"Clarence, Iowa|CNW_CLARENCE_IA",0,E,,,,,,,,,,6.38a,,,,,,,,,
+189.8,"Stanwood, Iowa|CNW_STANWOOD_IA",0,E,,,,,,,,,1.16a,6.53a,,,,,,,,,
+195.0,"Mechanicsville, Iowa|CNW_MECHANICSVILLE_IA",0,E,,,,,,,,,,7.05a,,,,,,,,,
+201.9,"Lisbon, Iowa|CNW_LISBON_IA",0,E,,,,,,,,,,7.18a,,,,,,,,,
+203.3,"Mount Vernon, Iowa|CNW_MOUNT_VERNON_IA",1,E,2.57p,,,,,,,12.59a,,7.33a,,,,,,,3.54p,,
+219.4,"Cedar Rapids, Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,3.35p,4.45p,9.15p,10.25p,11.40p,11.55p,12.46a,1.30a,2.00a,ar 8.00a / lv 8.30a,6.55a,7.55a,8.05a,9.10a,9.38a,10.55a,3.30p,3.00a,
+227.7,"Fairfax, S. Dak.|CNW_FAIRFAX_SD",0,E,,,,,,,,,,8.51a,,,,,,,,,
+234.4,"Norway, Iowa|CNW_NORWAY_IA",1,E,,,,,,,,,,9.02a,,,,,,,,,
+238.5,"Watkins, Iowa|CNW_WATKINS_IA",0,E,,,,,,,,,,9.10a,,,,,,,,,
+243.8,"Blairstown, Iowa|CNW_BLAIRSTOWN_IA",0,E,,,,,,,,,,9.19a,,,,,,,,,
+248.9,"Luzerne, Iowa|CNW_LUZERNE_IA",0,E,,,,,,,,,,9.27a,,,,,,,,,
+254.0,"Belle Plaine, Iowa|CNW_BELLE_PLAINE_IA",1,E,4.25p,,,,,,,,2.50a,9.40a,,,,,,,2.33p,1.58a,
+260.4,"Chelsea, Iowa|CNW_CHELSEA_IA",0,E,,,,,,,,,,9.50a,,,,,,,,,
+270.7,"Tama, Iowa|CNW_TAMA_IA",1,E,4.43p,,,11.15p,,,,,3.10a,10.10a,,,,8.15a,,,2.15p,1.39a,
+277.8,"Montour, Iowa|CNW_MONTOUR_IA",0,E,,,,,,,,,,10.20a,,,,,,,,,
+281.0,"Le Grand, Iowa|CNW_LE_GRAND_IA",0,E,,,,,,,,,,10.26a,,,,,,,,,
+289.1,"Marshalltown, Iowa|CNW_MARSHALLTOWN_IA",1,E,5.10p,,10.20p,,,,,3.10a,3.40a,10.45a,5.48a,,,7.56a,,,1.55p,1.15a,
+296.4,"Lamoille, Iowa|CNW_LAMOILLE_IA",0,E,,,,,,,,,,10.56a,,,,,,,,,
+303.2,"State Center, Iowa|CNW_STATE_CENTER_IA",0,E,,,,,,,,,,11.09a,,,,,,,,,
+311.1,"Colo, Iowa|CNW_COLO_IA",0,E,,,,,,,,,,11.20a,,,,,,,,,
+318.2,"Nevada, Iowa|CNW_NEVADA_IA",1,E,5.42p,,,,,,,,,11.40a,,,,,,,1.22p,12.36a,
+326.7,"Ames, Iowa|CNW_AMES_IA",1,E,6.00p,,10.54p,,1.16a,1.31a,,4.05a,4.45a,12.05p,5.15a,,,7.18a,,,1.10p,12.25a,
+330.0,"Ontario, Iowa|CNW_ONTARIO_IA",0,E,,,,,,,,,,12.13p,,,,,,,,,
+333.1,"Jordan, Iowa|CNW_JORDAN_IA",1,E,,,,,,,,,,12.23p,,,,,,,,,
+340.2,"Boone, Iowa|CNW_BOONE_IA",1,E,6.40p,7.05p,11.10p,12.30a,1.35a,1.50a,3.05a,4.45a,5.30a,12.55p,5.00a,6.05a,6.15a,7.00a,7.30a,8.40a,12.50p,12.00a,
+348.4,"Ogden, Iowa|CNW_OGDEN_IA",0,E,,,,,,,,,,1.10p,,,,,,,,,
+354.6,"Beaver, Iowa|CNW_BEAVER_IA",0,E,,,,,,,,,,1.18p,,,,,,,,,
+359.5,"Grand Junction, Iowa|CNW_GRAND_JUNCTION_IA",0,E,,,,,,,,,,1.28p,,,,,,,,,
+366.4,"Jefferson, Iowa|CNW_JEFFERSON_IA",1,E,7.12p,,,,,,,,6.04a,1.40p,,,,,,,12.11p,,
+375.3,"Scranton, Iowa|CNW_SCRANTON_IA",0,E,,,,,,,,,,1.53p,,,,,,,,,
+380.1,"Ralston, Iowa|CNW_RALSTON_IA",1,E,,,,,,,,,,2.01p,,,,,,,,,
+385.1,"Glidden, Iowa|CNW_GLIDDEN_IA",0,E,,,,,,,,,,2.10p,,,,,,,,,
+392.7,"Carroll, Iowa|CNW_CARROLL_IA",1,E,7.45p,,,1.20a,,,,5.50a,6.40a,2.33p,,,,6.09a,,,11.44a,10.50p,
+402.6,"Arcadia, Iowa|CNW_ARCADIA_IA",0,E,,,,,,,,,,2.54p,,,,,,,,,
+405.6,"West Side, Iowa|CNW_WEST_SIDE_IA",0,E,,,,,,,,,,3.00p,,,,,,,,,
+411.6,"Vail, Iowa|CNW_VAIL_IA",0,E,,,,,,,,,,3.10p,,,,,,,,,
+420.3,"Denison, Iowa|CNW_DENISON_IA",1,E,8.20p,,,,,,,6.30a,7.28a,3.27p,,,,,,,11.11a,,
+427.7,"Arion, Iowa|CNW_ARION_IA",0,E,,,,,,,,,,3.41p,,,,,,,,,
+429.7,"Dow City, Iowa|CNW_DOW_CITY_IA",0,E,,,,,,,,,,3.45p,,,,,,,,,
+437.6,"Dunlap, Iowa|CNW_DUNLAP_IA",0,E,,,,,,,,,,3.58p,,,,,,,,,
+447.3,"Woodbine, Iowa|CNW_WOODBINE_IA",0,E,,,,,,,,,,4.13p,,,,,,,10.41a,,
+455.3,"Logan, Iowa|CNW_LOGAN_IA",0,E,,,,,,,,,,4.25p,,,,,,,,,
+463.7,"Missouri Valley, Iowa|CNW_MISSOURI_VALLEY_IA",1,E,9.40p,,,,,,,7.45a,,4.40p,,,,,,,10.25a,,10.35p
+467.8,"Loveland, Iowa|CNW_LOVELAND_IA",0,E,,,,,,,,,,4.48p,,,,,,,,,
+472.9,"Honey Creek, Iowa|CNW_HONEY_CREEK_IA",0,E,,,,,,,,,,4.56p,,,,,,,,,
+478.2,"Crescent, Iowa|CNW_CRESCENT_IA",0,E,,,,,,,,,,5.03p,,,,,,,,,
+485.1,"Council Bluffs, Iowa|CNW_COUNCIL_BLUFFS_IA",1,E,ar 10.10p / lv 10.25p,9.45p,ar 1.17a / lv 1.21a,2.55a,,,6.10a,8.30a,9.10a,ar 5.20p / lv 5.30p,2.55a,,,4.45a,4.55a,6.05a,ar 9.40a / lv 9.55a,9.05p,10.00p
+487.9,"Omaha, Nebr.|MILW_OMAHA_NE",1,E,10.45p,10.00p,1.30a,3.10a,4.00a,4.15a,6.30a,9.00a,9.40a,5.50p,2.45a,3.50a,4.00a,4.35a,4.40a,5.55a,9.30a,8.50p,9.45p

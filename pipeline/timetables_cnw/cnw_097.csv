@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 97 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger name="Ashland Limited"
+#train col=c1 num=10 dir=up days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger name="The Flambeau"
+#train col=c2 num=5 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger name="The Flambeau"
+#train col=c3 num=125 dir=down days="ex Sun" kind=motor
+#train col=c4 num=317 dir=down days="ex Sun" kind=motor
+#train col=c5 num=116 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Milwaukee, Wis.|CNW_MILWAUKEE_WI",1,E,,,,,5.15a,
+27.7,"Port Washington, Wis.|CNW_PORT_WASHINGTON_WI",1,E,,,,,6.10a,
+35.8,"Belgium, Wis.|CNW_BELGIUM_WI",0,E,,,,,6.23a,
+40.9,"Cedar Grove, Wis.|CNW_CEDAR_GROVE_WI",0,E,,,,,6.31a,
+44.9,"Oostburg, Wis.|CNW_OOSTBURG_WI",1,E,,,,,6.39a,
+54.7,"Sheboygan, Wis.|CNW_SHEBOYGAN_WI",1,E,,,,,7.06a,
+66.4,"Cleveland, Wis.|CNW_CLEVELAND_WI",0,E,,,,,7.25a,
+71.9,"Newton, Wis.|CNW_NEWTON_WI",0,E,,,,,7.33a,
+79.2,"Manitowoc, Wis.|CNW_MANITOWOC_WI",1,E,,,,,7.59a,
+86.8,"Francis Creek, Wis.|CNW_FRANCIS_CREEK_WI",0,E,,,,,8.11a,
+94.1,"Maribel, Wis.|CNW_MARIBEL_WI",0,E,,,,,8.22a,
+99.1,"Denmark, Wis.|CNW_DENMARK_WI",0,E,,,,,8.31a,
+116.0,"Green Bay, Wis.|CNW_GREEN_BAY_WI",1,E,12.50a,5.20p,5.45p,,ar 9.00a / lv 9.25a,3.40p
+127.0,"Anston, Wis.|CNW_ANSTON_WI",0,E,,,,,9.44a,3.21p
+132.6,"Pulaski, Wis.|CNW_PULASKI_WI",1,E,1.19a,,,,9.54a,3.13p
+140.1,"Zachow, Wis.|CNW_ZACHOW_WI",0,E,,,,,10.06a,3.01p
+145.4,"Bonduel, Wis.|CNW_BONDUEL_WI",0,E,,,,,10.17a,2.53p
+153.8,"Shawano, Wis.|CNW_SHAWANO_WI",1,E,1.55a,4.23p,6.39p,,10.35a,2.41p
+158.3,"Thornton, Wis.|CNW_THORNTON_WI",0,E,,,,,10.44a,2.31p
+165.0,"Lyndhurst, Wis.|CNW_LYNDHURST_WI",0,E,,,,,10.56a,2.20p
+173.8,"Bowler, Wis.|CNW_BOWLER_WI",0,E,,,,,11.12a,2.07p
+179.5,"Shepley, Wis.|CNW_SHEPLEY_WI",0,E,,,,,11.23a,1.57p
+185.7,"Eland, Wis.|CNW_ELAND_WI",1,E,ar 2.52a / lv 3.15a,3.40p,ar 7.15p / lv 7.20p,,11.40a,1.48p
+205.9,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,ar 3.55a / lv 4.10a,ar 3.05p / lv 3.10p,ar 7.55p / lv 8.00p,1.30p,,
+212.0,"Deerbrook, Wis.|CNW_DEERBROOK_WI",0,E,,,,1.42p,,
+216.3,"Kempster, Wis.|CNW_KEMPSTER_WI",0,E,,,,1.50p,,
+222.8,"Summit Lake, Wis.|CNW_SUMMIT_LAKE_WI",0,E,4.35a,,8.26p,2.00p,,
+227.2,"Elcho, Wis.|CNW_ELCHO_WI",0,E,4.45a,2.30p,8.33p,2.08p,,
+232.8,"Pelican Lake, Wis.|CNW_PELICAN_LAKE_WI",1,E,4.55a,2.22p,8.42p,2.22p,,
+238.4,"Monico, Wis.|CNW_MONICO_WI",1,E,5.25a,2.10p,9.00p,2.35p,,
+245.5,"Malvern, Wis.|CNW_MALVERN_WI",0,E,,,,2.45p,,
+248.5,"Lake George, Wis.|CNW_LAKE_GEORGE_WI",0,E,,1.41p,9.13p,2.50p,,
+252.6,"Rhinelander, Wis.|CNW_RHINELANDER_WI",1,E,6.10a,1.34p,9.24p,3.02p,,
+260.0,"Newbold, Wis.|CNW_NEWBOLD_WI",0,E,,,,3.17p,,
+263.2,"McNaughton, Wis.|CNW_MCNAUGHTON_WI",0,E,,,,3.22p,,
+269.7,"Lake Tomahawk, Wis.|CNW_LAKE_TOMAHAWK_WI",0,E,6.45a,1.10p,9.50p,3.31p,,
+277.5,"Woodruff, Wis.|CNW_WOODRUFF_WI",0,E,7.05a,12.59p,10.05p,3.44p,,
+284.4,"Marlands, Wis.|CNW_MARLANDS_WI",0,E,7.16a,,,3.54p,,
+288.0,"Lac du Flambeau, Wis.|CNW_LAC_DU_FLAMBEAU_WI",0,E,7.24a,12.45p,10.21p,4.00p,,
+296.5,"Powell, Wis.|CNW_POWELL_WI",0,E,,,,4.12p,,
+300.5,"Manitowish, Wis.|CNW_MANITOWISH_WI",0,E,7.45a,12.28p,10.39p,4.18p,,
+304.0,"Mercer, Wis.|CNW_MERCER_WI",0,E,7.53a,12.22p,10.47p,4.26p,,
+315.7,"Sand Rock, Wis.|CNW_SAND_ROCK_WI",0,E,,,,4.45p,,
+326.1,"Hurley, Wis.|CNW_HURLEY_WI_2",0,E,8.35a,11.50a,11.22p,5.08p,,
+327.1,"Ironwood, Mich.|CNW_IRONWOOD_MI",1,E,8.45a,11.45a,11.35p,5.12p,,
+334.8,"Kimball, Wis.|CNW_KIMBALL_WI",0,E,,,,5.43p,,
+340.7,"Saxon, Wis.|CNW_SAXON_WI",0,E,9.29a,,,5.53p,,
+345.1,"Cedar, Wis.|CNW_CEDAR_WI",0,E,,,,6.02p,,
+367.2,"Ashland, Wis.|CNW_ASHLAND_WI",1,E,10.10a,,,6.55p,,

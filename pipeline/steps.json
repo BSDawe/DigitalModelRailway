@@ -1268,8 +1268,6 @@
         "traces/sp/benicia_bridge.geojson",
         "traces/cnw/cnw_overland.geojson",
         "traces/cnw/council_bluffs_connector.geojson",
-        "timetables_up/up_t001x_cnw.csv",
-        "timetables_up/up_t002x_cnw.csv",
         "traces/up/slc_approach.geojson",
         "timetables_sp/sp_t015a.csv",
         "timetables_sp/sp_t015b.csv",
@@ -2389,6 +2387,31 @@
       ],
       "input_globs": [
         "timetables_acl/acl_*.csv"
+      ]
+    },
+    {
+      "name": "cnw_build",
+      "script": "cnw_build.py",
+      "needs": [
+        "up_build",
+        "sk_build",
+        "cbq_build",
+        "milw_build",
+        "ri_build",
+        "gnmw_build",
+        "wab_build"
+      ],
+      "inputs": [
+        "timetables_cnw/specs.json",
+        "traces/cnw/system/cnw_system.geojson",
+        "traces/cnw/system/cnw_links.geojson",
+        "cnw_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_cnw/cnw_*.csv"
       ]
     }
   ]

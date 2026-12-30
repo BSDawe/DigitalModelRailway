@@ -1,0 +1,51 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=22 dir=down days="daily" kind=passenger name="Pacific"
+#train col=c1 num=16 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=25 dir=up days="ex Sun" kind=passenger
+#train col=c3 num=26 dir=down days="ex Sun" kind=passenger
+#train col=c4 num=11 dir=up days="daily" kind=passenger
+#train col=c5 num=56 dir=down days="Tue,Sat" kind=mixed
+#train col=c6 num=59 dir=up days="Tue,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6
+0.0,"Sioux City, Iowa|CNW_SIOUX_CITY_IA",1,E,9.00p,,,,9.30a,,
+7.4,"Sergeant Bluff, Iowa|CNW_SERGEANT_BLUFF_IA",1,E,,,,,9.13a,,
+14.9,"Salix, Iowa|CNW_SALIX_IA",0,E,,,,,9.04a,,
+20.9,"Sloan, Iowa|CNW_SLOAN_IA",0,E,,,,,8.55a,,
+29.2,"Whiting, Iowa|CNW_WHITING_IA",0,E,,,,,8.44a,,
+37.2,"Onawa, Iowa|CNW_ONAWA_IA",1,E,9.40p,,,,8.32a,,
+59.3,"Mondamin, Iowa|CNW_MONDAMIN_IA",0,E,,,,,,3.20p,10.20a
+65.6,"Modale, Iowa|CNW_MODALE_IA",0,E,,,,,,3.40p,10.05a
+70.0,"California Junction, Iowa|CNW_CALIFORNIA_JUNCTION_IA",0,E,,,,,,3.55p,9.50a
+75.9,"Missouri Valley, Iowa|CNW_MISSOURI_VALLEY_IA",1,E,10.25p,,,,7.45a,4.20p,9.25a
+119.3,"Denison, Iowa|CNW_DENISON_IA",1,E,11.19p,,,,,,
+146.9,"Carroll, Iowa|CNW_CARROLL_IA",1,E,11.50p,,,,,,
+173.2,"Jefferson, Iowa|CNW_JEFFERSON_IA",1,E,12.18a,,,,,,
+199.4,"Boone, Iowa|CNW_BOONE_IA",1,E,1.01a,12.30p,,,,,
+212.9,"Ames, Iowa|CNW_AMES_IA",1,E,1.20a,12.55p,,,,,
+221.4,"Nevada, Iowa|CNW_NEVADA_IA",1,E,,1.10p,,,,,
+250.5,"Marshalltown, Iowa|CNW_MARSHALLTOWN_IA",1,E,,1.57p,,,,,
+268.9,"Tama, Iowa|CNW_TAMA_IA",1,E,,2.25p,,,,,
+285.6,"Belle Plaine, Iowa|CNW_BELLE_PLAINE_IA",1,E,,2.45p,,,,,
+320.2,"Cedar Rapids, Iowa|RI_CEDAR_RAPIDS_UNION_STATION_IA",1,E,3.40a,3.45p,,,,,
+336.3,"Mount Vernon, Iowa|CNW_MOUNT_VERNON_IA",1,E,,4.09p,,,,,
+382.5,"De Witt, Iowa|CNW_DE_WITT_IA",1,E,,5.10p,,,,,
+401.5,"Clinton, Iowa|MILW_CLINTON_IA",1,E,ar 5.35a / lv 5.45a,ar 5.45p / lv 6.00p,8.35p,5.20a,,,
+415.8,"Morrison, Ill.|CNW_MORRISON_IL",1,E,,6.20p,8.12p,5.40a,,,
+421.0,"Round Grove, Ill.|CNW_ROUND_GROVE_IL",0,E,,,8.03p,5.46a,,,
+430.1,"Sterling, Ill.|CNW_STERLING_IL",1,E,,7.00p,7.54p,6.00a,,,
+435.3,"Nelson, Ill.|CNW_NELSON_IL",1,E,,,7.43p,6.07a,,,
+441.7,"Dixon, Ill.|CNW_DIXON_IL",1,E,,7.20p,7.34p,6.18a,,,
+446.7,"Nachusa, Ill.|CNW_NACHUSA_IL",0,E,,,7.24p,6.28a,,,
+451.6,"Franklin Grove, Ill.|CNW_FRANKLIN_GROVE_IL",0,E,,,7.09p,6.35a,,,
+455.9,"Ashton, Ill.|CNW_ASHTON_IL",0,E,,,7.03p,6.42a,,,
+464.8,"Rochelle, Ill.|CNW_ROCHELLE_IL",1,E,,7.45p,6.52p,6.55a,,,
+469.9,"Creston, Ill.|CNW_CRESTON_IL",1,E,,,6.44p,7.03a,,,
+475.3,"Malta, Ill.|CNW_MALTA_IL",0,E,,,6.37p,7.10a,,,
+481.3,"De Kalb, Ill.|CNW_DE_KALB_IL",0,E,7.20a,8.20p,6.28p,7.20a,,,
+484.2,"Cortland, Ill.|CNW_CORTLAND_IL",1,E,,,6.14p,7.28a,,,
+489.0,"Maple Park, Ill.|CNW_MAPLE_PARK_IL",0,E,,,6.08p,7.35a,,,
+495.6,"Elburn, Ill.|CNW_ELBURN_IL",1,E,,,5.59p,7.53a,,,
+499.0,"La Fox, Ill.|CNW_LA_FOX_IL",0,E,,,5.54p,7.59a,,,
+504.1,"Geneva, Ill.|CNW_GENEVA_IL",1,E,,8.50p,5.47p,8.08a,,,
+531.0,"Oak Park, Ill.|CNW_OAK_PARK_IL",1,E,8.52a,9.35p,,8.57a,,,
+539.6,"Chicago, Ill.|CP_CHICAGO",1,E,9.15a,10.00p,5.05p,9.20a,,,

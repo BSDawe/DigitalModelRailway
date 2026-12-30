@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 61 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=105 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=106 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Gifford, Iowa|CNW_GIFFORD_IA",1,E,1.01p,12.15p
+1.2,"Eldora Junction, Iowa|CNW_ELDORA_JUNCTION_IA",0,E,,12.10p
+7.2,"Eldora, Iowa|CNW_ELDORA_IA",1,E,2.00p,11.50a
+11.2,"Hughes, Iowa|CNW_HUGHES_IA",0,E,2.15p,11.15a
+15.2,"Owasa, Iowa|CNW_OWASA_IA",0,E,2.40p,11.00a
+23.2,"Iowa Falls, Iowa|CNW_IOWA_FALLS_IA",1,E,3.35p,10.30a
+28.2,"Alden, Iowa|CNW_ALDEN_IA",1,E,4.00p,10.00a

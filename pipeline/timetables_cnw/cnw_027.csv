@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=106 dir=down days="ex Sun" kind=motor
+#train col=c1 num=107 dir=up days="ex Sun" kind=motor
+#train col=c2 num=201 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c3 num=202 dir=down days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Redfield, S. Dak.|CNW_REDFIELD_SD",1,E,7.10p,10.20a,,
+10.8,"Frankfort, S. Dak.|CNW_FRANKFORT_SD",0,E,7.28p,9.57a,,
+20.8,"Doland, S. Dak.|CNW_DOLAND_SD",0,E,7.45p,9.32a,,
+27.8,"Raymond, S. Dak.|CNW_RAYMOND_SD",0,E,7.59p,9.18a,,
+40.0,"Clark, S. Dak.|CNW_CLARK_SD",0,E,8.24p,8.58a,,
+53.2,"Henry, S. Dak.|CNW_HENRY_SD",0,E,8.48p,8.33a,,
+62.9,"Kampeska, S. Dak.|CNW_KAMPESKA_SD",0,E,9.04p,8.16a,,
+71.1,"Watertown, S. Dak.|CNW_WATERTOWN_SD",1,E,ar 9.20p / lv 9.30p,ar 7.45a / lv 8.00a,,
+79.8,"Kranzburg, S. Dak.|CNW_KRANZBURG_SD",0,E,9.50p,7.20a,,
+84.3,"Goodwin, S. Dak.|CNW_GOODWIN_SD",0,E,9.57p,7.12a,,
+93.2,"Altamont, S. Dak.|CNW_ALTAMONT_SD",0,E,10.14p,6.53a,,
+99.5,"Moritz, S. Dak.|CNW_MORITZ_SD",0,E,10.26p,6.40a,,
+105.6,"Gary, S. Dak.|CNW_GARY_SD",0,E,10.38p,6.27a,,
+111.3,"Burr, Minn.|CNW_BURR_MN",0,E,10.48p,6.13a,,
+116.2,"Canby, Minn.|CNW_CANBY_MN",0,E,11.01p,6.03a,,
+123.7,"Porter, Minn.|CNW_PORTER_MN",0,E,11.14p,5.43a,,
+129.2,"Taunton, Minn.|CNW_TAUNTON_MN",0,E,11.25p,5.31a,,
+133.7,"Minneota, Minn.|CNW_MINNEOTA_MN",0,E,11.36p,5.20a,,
+139.5,"Ghent, Minn.|CNW_GHENT_MN",0,E,11.48p,5.07a,,
+146.4,"Marshall, Minn.|CNW_MARSHALL_MN",1,E,12.05a,4.52a,11.15a,4.00p
+156.6,"Amiret, Minn.|CNW_AMIRET_MN",0,E,12.25a,4.30a,10.50a,4.30p
+163.7,"Tracy, Minn.|CNW_TRACY_MN",1,E,12.40a,4.15a,10.30a,4.50p

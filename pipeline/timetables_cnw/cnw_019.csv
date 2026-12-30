@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=419 dir=down days="daily" kind=passenger name="Minnesota 400"
+#train col=c1 num=418 dir=up days="daily" kind=passenger name="Minnesota 400"
+#train col=c2 num=475 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c3 num=470 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Wyeville, Wis.|CNW_WYEVILLE_WI",1,E,7.28p,6.10p,9.00a,1.30p
+6.5,"North Tomah, Wis.|CNW_NORTH_TOMAH_WI",0,E,,,9.15a,1.01p
+9.4,"Tunnel City, Wis.|CNW_TUNNEL_CITY_WI",0,E,,,9.21a,12.45p
+17.7,"Camp McCoy, Wis.|CNW_CAMP_MCCOY_WI",0,E,7.50p,5.45p,9.35a,12.29p
+23.9,"Sparta, Wis.|CNW_SPARTA_WI",1,E,8.06p,5.31p,10.55a,12.10p
+47.5,"Onalaska, Wis.|CNW_ONALASKA_WI",1,E,8.38p,5.00p,,
+74.6,"Winona, Minn.|CNW_WINONA_MN",1,E,ar 9.20p / lv 9.25p,ar 4.20p / lv 4.25p,,
+102.6,"St. Charles, Minn.|CNW_ST_CHARLES_MN",1,E,10.04p,3.40p,,
+124.6,"Rochester, Minn.|CNW_ROCHESTER_MN",1,E,ar 10.40p / lv 10.45p,3.10p,,
+145.1,"Dodge Center, Minn.|CNW_DODGE_CENTER_MN",1,E,11.16p,,,
+152.1,"Claremont, Minn.|CNW_CLAREMONT_MN",0,E,11.26p,,,
+164.6,"Owatonna, Minn.|CNW_OWATONNA_MN",1,E,11.45p,2.12p,,
+179.6,"Waseca, Minn.|CNW_WASECA_MN",1,E,12.10a,1.52p,,
+208.7,"Mankato, Minn.|MILW_MANKATO_MN",1,E,12.55a,1.10p,,

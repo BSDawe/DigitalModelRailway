@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=565 dir=down days="Mon,Thu" kind=mixed
+#train col=c1 num=566 dir=up days="Tue,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Scribner, Nebr.|CNW_SCRIBNER_NE",1,E,8.00a,5.25p
+6.9,"Snyder, Nebr.|CNW_SNYDER_NE",0,E,8.25a,4.55p
+12.1,"Dodge, Nebr.|CNW_DODGE_NE",0,E,8.50a,4.25p
+20.7,"Howells, Nebr.|CNW_HOWELLS_NE",0,E,9.25a,3.45p
+27.8,"Clarkson, Nebr.|CNW_CLARKSON_NE",0,E,10.00a,3.05p
+35.2,"Leigh, Nebr.|CNW_LEIGH_NE",0,E,10.40a,2.35p
+42.5,"Creston, Nebr.|CNW_CRESTON_NE",1,E,11.05a,2.05p
+50.5,"Humphrey, Nebr.|CNW_HUMPHREY_NE",0,E,11.25a,1.30p
+54.9,"Cornlea, Nebr.|CNW_CORNLEA_NE",0,E,11.40a,1.15p
+62.0,"Lindsay, Nebr.|CNW_LINDSAY_NE",0,E,12.15p,12.50p
+67.5,"Newman Grove, Nebr.|CNW_NEWMAN_GROVE_NE",0,E,1.05p,12.30p
+82.3,"Albion, Nebr.|CNW_ALBION_NE",0,E,2.10p,11.45a
+89.0,"Loretto, Nebr.|CNW_LORETTO_NE",0,E,2.25p,11.15a
+95.4,"Petersburg, Nebr.|CNW_PETERSBURG_NE",0,E,2.55p,11.00a
+98.7,"Raeville, Nebr.|CNW_RAEVILLE_NE",0,E,3.05p,10.45a
+105.0,"Elgin, Nebr.|CNW_ELGIN_NE",0,E,3.40p,10.30a
+115.3,"Oakdale, Nebr.|CNW_OAKDALE_NE",1,E,4.00p,10.00a

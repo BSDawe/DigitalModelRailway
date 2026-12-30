@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 46 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=92 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Nelson, Ill.|CNW_NELSON_IL",1,E,9.10a,4.30p
+6.9,"Van Petten, Ill.|CNW_VAN_PETTEN_IL",0,E,9.30a,4.05p
+11.7,"Hahnaman, Ill.|CNW_HAHNAMAN_IL",0,E,9.40a,3.53p
+16.7,"Normandy, Ill.|CNW_NORMANDY_IL",0,E,10.11a,3.25p
+23.9,"Manlius, Ill.|CNW_MANLIUS_IL",0,E,10.35a,3.00p
+30.2,"Langley, Ill.|CNW_LANGLEY_IL",0,E,10.45a,2.15p
+34.4,"Buda, Ill.|CNW_BUDA_IL",0,E,10.55a,1.59p
+46.7,"Broadmoor, Ill.|CNW_BROADMOOR_IL",0,E,11.58a,1.05p
+51.3,"Camp Grove, Ill.|CNW_CAMP_GROVE_IL",0,E,12.15p,12.15p
+57.8,"Speer, Ill.|CNW_SPEER_IL",0,E,12.35p,11.50a
+63.6,"Akron, Ill.|CNW_AKRON_IL",0,E,12.55p,11.35a
+72.1,"Radnor, Ill.|CNW_RADNOR_IL",0,E,1.20p,11.15a
+78.1,"Limestone, Ill.|CNW_LIMESTONE_IL",0,E,1.40p,10.40a
+82.2,"Peoria (Adams Street), Ill.|CNW_PEORIA_ADAMS_STREET_IL",1,E,2.00p,10.30a

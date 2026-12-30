@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 83 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=181 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=182 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Ashland, Wis.|CNW_ASHLAND_WI",1,E,9.30a,4.30p
+4.2,"Ashland Junction, Wis.|CNW_ASHLAND_JUNCTION_WI",0,E,9.45a,4.00p
+8.2,"Barksdale, Wis.|CNW_BARKSDALE_WI",0,E,11.30a,3.50p
+12.7,"Washburn, Wis.|CNW_WASHBURN_WI",1,E,11.45a,3.00p

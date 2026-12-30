@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=143 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=144 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Clinton, Iowa|MILW_CLINTON_IA",1,E,9.00a,6.00p
+2.6,"Lyons, Iowa|CNW_LYONS_IA",0,E,9.20a,5.40p
+12.8,"Andover, Iowa|CNW_ANDOVER_IA",0,E,9.55a,5.00p
+17.2,"Bryant, Iowa|CNW_BRYANT_IA",0,E,10.25a,4.45p
+24.6,"Charlotte, Iowa|CNW_CHARLOTTE_IA",0,E,11.05a,4.15p
+28.7,"Petersville, Iowa|CNW_PETERSVILLE_IA",0,E,11.25a,3.35p
+38.1,"Maquoketa, Iowa|CNW_MAQUOKETA_IA",1,E,12.35p,3.00p
+49.6,"Monmouth, Iowa|CNW_MONMOUTH_IA",0,E,1.20p,1.25p
+56.8,"Onslow, Iowa|CNW_ONSLOW_IA",0,E,1.50p,12.55p
+60.8,"Center Junction, Iowa|CNW_CENTER_JUNCTION_IA",0,E,2.05p,12.05p
+71.4,"Anamosa, Iowa|CNW_ANAMOSA_IA",1,E,2.45p,11.30a

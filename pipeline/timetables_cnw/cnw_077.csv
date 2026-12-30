@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 77 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=40 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=41 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Astoria, S. Dak.|CNW_ASTORIA_SD",1,E,8.00a,7.40a
+7.5,"Hendricks, Minn.|CNW_HENDRICKS_MN",0,E,8.30a,7.20a
+16.9,"Ivanhoe, Minn.|CNW_IVANHOE_MN",0,E,9.20a,6.45a
+23.9,"Arco, Minn.|CNW_ARCO_MN",0,E,10.00a,6.25a
+31.9,"Tyler, Minn.|CNW_TYLER_MN",1,E,10.30a,6.05a

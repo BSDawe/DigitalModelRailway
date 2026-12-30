@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=361 dir=down days="daily" kind=motor name="The Namekagon"
+#train col=c1 num=364 dir=up days="daily" kind=motor name="The Namekagon"
+#train col=c2 num=70 dir=up days="Tue,Fri" kind=mixed
+#train col=c3 num=311 dir=down days="Fri,Sat,Sun" kind=passenger
+#train col=c4 num=69 dir=down days="Mon,Thu" kind=mixed
+#train col=c5 num=310 dir=up days="Mon,Fri,Sat,Sun" kind=passenger
+#train col=c6 num=67 dir=down days="ex Sun" kind=mixed
+#train col=c7 num=68 dir=up days="ex Sun" kind=mixed
+#train col=c8 num=1301 dir=down days="Mon,Sun" kind=passenger
+#train col=c9 num=1300 dir=up days="Fri" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Hudson, Wis.|CNW_HUDSON_WI",1,E,10.15a,8.55p,,,,,8.00a,3.00p,,
+5.8,"Burkhardt, Wis.|CNW_BURKHARDT_WI",0,E,10.29a,8.41p,,,,,8.20a,2.40p,,
+10.7,"Boardman, Wis.|CNW_BOARDMAN_WI",0,E,10.37a,8.32p,,,,,8.30a,2.30p,,
+15.6,"New Richmond, Wis.|CNW_NEW_RICHMOND_WI",1,E,10.47a,8.24p,,,,,9.45a,2.15p,,
+24.9,"Deer Park, Wis.|CNW_DEER_PARK_WI",0,E,11.05a,8.08p,,,,,10.30a,12.10p,,
+33.2,"Clear Lake, Wis.|CNW_CLEAR_LAKE_WI",0,E,11.19a,7.55p,,,,,11.51a,11.41a,,
+40.6,"Clayton, Wis.|CNW_CLAYTON_WI",0,E,11.32a,7.41p,,,,,12.30p,10.50a,,
+45.3,"Turtle Lake, Wis.|CNW_TURTLE_LAKE_WI",0,E,11.42a,7.32p,,,,,1.00p,10.15a,,
+57.8,"Cumberland, Wis.|CNW_CUMBERLAND_WI",0,E,12.03p,7.10p,,,,,2.20p,9.25a,,
+65.2,"Barronett, Wis.|CNW_BARRONETT_WI",0,E,12.16p,6.57p,,,,,3.00p,8.45a,,
+74.0,"Shell Lake, Wis.|CNW_SHELL_LAKE_WI",0,E,12.30p,6.42p,,,,,3.45p,8.15a,,
+79.9,"Spooner, Wis.|CNW_SPOONER_WI",1,E,ar 12.39p / lv 12.59p,ar 6.09p / lv 6.29p,2.50p,6.40a,7.50a,11.05p,4.00p,7.45a,11.20a,1.11a
+86.3,"Trego, Wis.|CNW_TREGO_WI",0,E,1.09p,5.58p,2.35p,6.55a,8.10a,,,,,
+89.5,"Earl, Wis.|CNW_EARL_WI",0,E,1.15p,5.53p,2.30p,7.01a,8.25a,,,,,
+93.9,"Spring Brook, Wis.|CNW_SPRING_BROOK_WI",0,E,1.23p,5.45p,2.20p,7.08a,8.40a,10.36p,,,,
+105.7,"Hayward, Wis.|CNW_HAYWARD_WI",0,E,1.54p,5.30p,1.54p,7.30a,9.45a,10.20p,,,,
+116.2,"Seeley, Wis.|CNW_SEELEY_WI",0,E,2.08p,5.14p,11.40a,7.49a,10.10a,,,,,
+122.2,"Cable, Wis.|CNW_CABLE_WI",0,E,2.18p,5.05p,11.25a,8.00a,10.45a,9.53p,,,,
+126.8,"Lake Owen, Wis.|CNW_LAKE_OWEN_WI",0,E,2.25p,4.55p,10.55a,8.10a,11.00a,9.45p,,,,
+132.1,"Drummond, Wis.|CNW_DRUMMOND_WI",0,E,2.32p,4.45p,10.40a,8.20a,11.50a,9.35p,,,12.40p,11.45p
+136.9,"Sweden, Wis.|CNW_SWEDEN_WI",0,E,2.39p,4.35p,,,,,,,,
+140.4,"Grand View, Wis.|CNW_GRAND_VIEW_WI",0,E,2.45p,4.27p,9.55a,,12.20p,,,,,
+146.9,"Mason, Wis.|CNW_MASON_WI",0,E,2.55p,4.16p,9.25a,,12.45p,,,,,
+151.7,"Benoit, Wis.|CNW_BENOIT_WI",0,E,3.02p,4.07p,8.48a,,1.05p,,,,,
+159.4,"Ashland Junction, Wis.|CNW_ASHLAND_JUNCTION_WI",0,E,3.17p,3.53p,8.25a,,1.25p,,,,,
+163.6,"Ashland, Wis.|CNW_ASHLAND_WI",1,E,3.27p,3.45p,8.10a,9.10a,1.40p,8.50p,,,,

@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 55 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=5 dir=down days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger name="The Flambeau"
+#train col=c2 num=12 dir=up days="daily" kind=passenger
+#train col=c3 num=10 dir=up days="Mon,Wed,Thu,Fri,Sat,Sun" kind=passenger name="The Flambeau"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Monico, Wis.|CNW_MONICO_WI",1,E,6.05a,9.15p,9.55p,2.00p
+7.1,"Gagen, Wis.|CNW_GAGEN_WI",0,E,6.28a,,9.41p,
+16.2,"Three Lakes, Wis.|CNW_THREE_LAKES_WI",0,E,6.55a,9.44p,9.15p,1.34p
+20.2,"Clearwater Lake, Wis.|CNW_CLEARWATER_LAKE_WI",0,E,7.15a,9.54p,9.06p,1.24p
+25.6,"Eagle River, Wis.|CNW_EAGLE_RIVER_WI",0,E,7.45a,10.09p,8.55p,1.14p
+35.8,"Conover, Wis.|CNW_CONOVER_WI",1,E,8.05a,10.29p,8.30p,12.56p
+43.6,"Land O'Lakes, Wis.|CNW_LAND_OLAKES_WI",0,E,8.20a,10.44p,8.15p,12.43p
+52.2,"Watersmeet, Mich.|CNW_WATERSMEET_MI",1,E,8.40a,11.00p,7.55p,12.25p

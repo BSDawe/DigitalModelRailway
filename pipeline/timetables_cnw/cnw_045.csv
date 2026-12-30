@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=52 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Watersmeet, Mich.|CNW_WATERSMEET_MI",1,E,8.30a,4.30p
+8.5,"Beaton, Mich.|CNW_BEATON_MI",0,E,9.00a,
+10.9,"Stickley, Mich.|CNW_STICKLEY_MI",0,E,9.10a,3.42p
+14.6,"Thayer, Mich.|CNW_THAYER_MI",0,E,9.25a,3.30p
+25.8,"Wellington, Mich.|CNW_WELLINGTON_MI",0,E,10.15a,2.50p
+30.0,"Marenisco, Mich.|CNW_MARENISCO_MI",0,E,11.15a,2.30p
+36.7,"Hartleys, Mich.|CNW_HARTLEYS_MI",0,E,11.42a,1.45p
+40.4,"Ross Siding, Mich.|CNW_ROSS_SIDING_MI",0,E,11.55a,1.30p
+45.8,"Wakefield, Mich.|CNW_WAKEFIELD_MI",0,E,12.45p,1.15p
+47.5,"Verona, Mich.|CNW_VERONA_MI",1,E,,12.15p
+49.0,"Ramsay, Mich.|CNW_RAMSAY_MI",0,E,1.01p,12.05p
+51.5,"Bessemer, Mich.|CNW_BESSEMER_MI",0,E,1.25p,11.50a
+54.0,"Siemens, Mich.|CNW_SIEMENS_MI",0,E,1.40p,
+57.8,"Ironwood, Mich.|CNW_IRONWOOD_MI",1,E,2.00p,11.25a

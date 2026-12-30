@@ -1,0 +1,40 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=16 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=11 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=11 dir=up days="Tue,Wed,Thu,Fri,Sat,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Sanborn, Minn.|CNW_SANBORN_MN",1,E,4.00p,2.45p,
+13.8,"Comfrey, Minn.|CNW_COMFREY_MN",0,E,4.23p,2.17p,
+19.0,"Darfur, Minn.|CNW_DARFUR_MN",0,E,4.33p,2.07p,
+26.0,"Butterfield, Minn.|CNW_BUTTERFIELD_MN",0,E,4.55p,1.53p,
+32.7,"Odin, Minn.|CNW_ODIN_MN",0,E,5.06p,1.33p,
+40.2,"Triumph, Minn.|CNW_TRIUMPH_MN",0,E,5.20p,1.18p,
+46.5,"Fox Lake, Minn.|CNW_FOX_LAKE_MN",1,E,5.35p,ar 12.20p / lv 1.05p,
+48.8,"Welcome, Minn.|CNW_WELCOME_MN",0,E,5.40p,12.15p,
+56.6,"Fairmont, Minn.|CNW_FAIRMONT_MN",1,E,5.56p,12.02p,
+62.6,"Imogene, Minn.|CNW_IMOGENE_MN",0,E,6.06p,11.47a,
+68.7,"Guckeen, Minn.|CNW_GUCKEEN_MN",0,E,6.16p,11.35a,
+75.3,"Blue Earth, Minn.|CNW_BLUE_EARTH_MN",1,E,6.31p,11.22a,
+85.0,"Frost, Minn.|CNW_FROST_MN",0,E,6.48p,10.57a,
+91.8,"Bricelyn, Minn.|CNW_BRICELYN_MN",0,E,6.59p,10.46a,
+96.4,"Kiester, Minn.|CNW_KIESTER_MN",0,E,7.09p,10.32a,
+103.3,"Scarville, Iowa|CNW_SCARVILLE_IA",0,E,7.21p,10.18a,
+109.0,"Lake Mills, Iowa|CNW_LAKE_MILLS_IA_2",1,E,7.32p,10.05a,
+115.0,"Joice, Iowa|CNW_JOICE_IA",0,E,7.43p,9.52a,
+122.0,"Hanlontown, Iowa|CNW_HANLONTOWN_IA",0,E,7.55p,9.39a,
+127.1,"Wheelerwood, Iowa|CNW_WHEELERWOOD_IA",0,E,8.03p,9.31a,
+134.7,"Mason City, Iowa|CNW_MASON_CITY_IA",1,E,ar 8.20p / lv 9.00p,9.15a,7.45a
+153.0,"Dougherty, Iowa|CNW_DOUGHERTY_IA",0,E,9.35p,,7.09a
+159.6,"Aredale, Iowa|CNW_AREDALE_IA",0,E,9.45p,,6.57a
+166.2,"Dumont, Iowa|CNW_DUMONT_IA",0,E,9.55p,,6.46a
+172.9,"Kesley, Iowa|CNW_KESLEY_IA",0,E,10.05p,,6.34a
+181.8,"Parkersburg, Iowa|CNW_PARKERSBURG_IA",0,E,10.24p,,6.19a
+187.9,"Stout, Iowa|CNW_STOUT_IA",0,E,10.34p,,6.06a
+194.4,"Dike, Iowa|CNW_DIKE_IA",0,E,10.45p,,5.54a
+201.7,"Zaneta, Iowa|CNW_ZANETA_IA",0,E,10.56p,,5.42a
+207.2,"Voorhies, Iowa|CNW_VOORHIES_IA",0,E,11.05p,,5.33a
+212.8,"Buckingham, Iowa|CNW_BUCKINGHAM_IA",0,E,11.15p,,5.23a
+217.7,"Traer, Iowa|CNW_TRAER_IA",0,E,11.23p,,5.13a
+226.6,"Clutier, Iowa|CNW_CLUTIER_IA",0,E,11.37p,,4.58a
+232.7,"Elberon, Iowa|CNW_ELBERON_IA",0,E,11.47p,,4.45a
+241.8,"Belle Plaine, Iowa|CNW_BELLE_PLAINE_IA",1,E,12.10a,,4.30a

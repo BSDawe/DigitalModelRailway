@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 95 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=37 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=38 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c2 num=39 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c3 num=40 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Trempealeau, Wis.|CNW_TREMPEALEAU_WI",1,E,8.50a,9.45a,2.20p,3.30p
+7.1,"Galesville, Wis.|CNW_GALESVILLE_WI",1,E,9.15a,9.20a,2.45p,3.05p

@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 51 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="Tue,Sat" kind=mixed
+#train col=c1 num=34 dir=up days="Mon,Fri" kind=mixed
+#train col=c2 num=33 dir=down days="Thu" kind=mixed
+#train col=c3 num=34 dir=up days="Wed" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Gifford, Iowa|CNW_GIFFORD_IA",1,E,9.45a,4.00p,,
+4.2,"Lawn Hill, Iowa|CNW_LAWN_HILL_IA",0,E,10.15a,3.45p,,
+10.8,"Hubbard, Iowa|CNW_HUBBARD_IA",0,E,10.40a,3.30p,,
+18.0,"Radcliffe, Iowa|CNW_RADCLIFFE_IA",0,E,11.05a,3.00p,,
+25.2,"Ellsworth, Iowa|CNW_ELLSWORTH_IA",1,E,11.30a,2.25p,,
+28.4,"Jewell, Iowa|CNW_JEWELL_IA",1,E,12.40p,1.55p,12.40p,1.55p
+35.7,"Kamrar, Iowa|CNW_KAMRAR_IA",0,E,1.05p,12.45p,1.05p,12.45p
+43.0,"Webster City, Iowa|CNW_WEBSTER_CITY_IA",1,E,2.05p,12.20p,2.05p,12.20p
+50.2,"Woolstock, Iowa|CNW_WOOLSTOCK_IA",0,E,2.30p,11.20a,2.30p,11.20a
+57.8,"Eagle Grove, Iowa|CNW_EAGLE_GROVE_IA",1,E,3.00p,11.00a,3.00p,11.00a

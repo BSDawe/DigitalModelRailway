@@ -8,7 +8,7 @@ def walk(e, path):
         elif t == 'Placemark':
             for g in c.iter(K + 'LineString'): O.append((n, '/'.join(path[2:]), [[round(float(a), 6) for a in x.split(',')[:2]] for x in g.findtext(K + 'coordinates').split()]))
 z = zipfile.ZipFile(os.path.join(H, 'traces', 'cnw', 'kmz', 'Chicago_and_Northwestern_2019.kmz')); walk(ET.fromstring(z.read(next(n for n in z.namelist() if n.endswith('.kml')))), [])
-OUT = {*range(18), 49, 61, 77, *range(120, 126), 145, 146, *range(156, 163), *range(168, 174), *range(175, 186), 187, 188, 189, *range(192, 202), 202, 203, 204, 206, 208, 209, 210, 212, 213, 214, 216, 217, 218, 219, 220, 222, *range(226, 231), 234, 235, 236, 237, 238, 249, 252,
+OUT = {*range(18), 49, 61, 77, *range(120, 126), 145, 146, 156, 157, 158, 160, 161, 162, *range(168, 174), *range(175, 186), 187, 188, 189, *range(192, 202), 202, 203, 204, 206, 208, 209, 210, 213, 214, 216, 217, 218, 222, *range(226, 231), 234, 235, 236, 237, 249, 252,
        264, 269, 273, 281, 294, 295, *range(300, 312), 333, 338, 339, *range(346, 369), 372, 373, 378, 385, 395, 396}
 for i, (n, f, c) in enumerate(O):
     if i in OUT or i > 556 or 397 <= i <= 552 or 'Sidings' in f or 'Struct' in f: continue

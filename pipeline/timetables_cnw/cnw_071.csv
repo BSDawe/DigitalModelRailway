@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 71 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=417 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=416 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Carroll, Iowa|CNW_CARROLL_IA",1,E,11.30a,6.00p
+17.3,"Manning, Iowa|CNW_MANNING_IA",0,E,1.15p,4.45p
+24.8,"Gray, Iowa|CNW_GRAY_IA",0,E,1.40p,4.00p
+30.4,"Ross, Iowa|CNW_ROSS_IA",0,E,2.00p,3.35p
+34.6,"Audubon, Iowa|CNW_AUDUBON_IA",1,E,2.15p,3.15p

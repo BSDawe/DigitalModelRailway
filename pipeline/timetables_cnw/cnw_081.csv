@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 81 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=32 dir=down days="Mon,Tue,Wed,Fri,Sat" kind=mixed
+#train col=c1 num=31 dir=up days="Mon,Tue,Wed,Fri,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Plainview, Minn.|CNW_PLAINVIEW_MN",1,E,1.10p,12.40p
+4.7,"Elgin, Minn.|CNW_ELGIN_MN",0,E,1.25p,12.25p
+9.9,"Viola, Minn.|CNW_VIOLA_MN",0,E,1.40p,12.05p
+16.0,"Eyota, Minn.|CNW_EYOTA_MN",1,E,2.00p,11.45a

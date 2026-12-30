@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 90 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=601 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=617 dir=down days="ex Sun" kind=mixed
+#train col=c2 num=600 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=616 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Hudson, Wis.|CNW_HUDSON_WI",1,E,8.45a,2.40p,10.15a,4.00p
+3.4,"Bayport, Minn.|CNW_BAYPORT_MN",1,E,9.00a,2.53p,9.55a,3.45p
+6.0,"Stillwater, Minn.|MILW_STILLWATER_MN",1,E,9.15a,3.10p,9.45a,3.30p

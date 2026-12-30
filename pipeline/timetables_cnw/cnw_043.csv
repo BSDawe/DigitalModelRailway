@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=649 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=681 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c2 num=775 dir=down days="Sat" kind=passenger
+#train col=c3 num=763 dir=down days="Sun" kind=passenger
+#train col=c4 num=761 dir=down days="Mon,Sun" kind=passenger
+#train col=c5 num=627 dir=down days="ex Sun" kind=passenger
+#train col=c6 num=644 dir=up days="ex Sun" kind=passenger
+#train col=c7 num=622 dir=up days="ex Sun" kind=passenger
+#train col=c8 num=686 dir=up days="ex Sun" kind=passenger
+#train col=c9 num=720 dir=up days="Sat" kind=passenger
+#train col=c10 num=772 dir=up days="Mon,Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,5.18p,4.40p,1.30p,8.45a,8.30a,8.13a,8.10a,9.00a,5.20p,5.50p,9.33p
+2.9,"Clybourn, Ill.|CNW_CLYBOURN_IL",0,E,5.25p,4.46p,1.37p,8.52a,,8.20a,8.02a,8.53a,,,9.24p
+8.7,"Jefferson Park, Ill.|CNW_JEFFERSON_PARK_IL",0,E,5.32p,,,9.02a,,8.31a,7.52a,,4.59p,5.36p,9.12p
+16.6,"Des Plaines, Ill.|CNW_DES_PLAINES_IL",1,E,,,,9.20a,,9.03a,,,4.37p,,
+31.6,"Barrington, Ill.|CNW_BARRINGTON_IL",1,E,6.01p,,,9.48a,,9.43a,7.28a,8.23a,4.08p,,8.42p
+38.3,"Cary, Ill.|CNW_CARY_IL",1,E,,,,10.00a,,9.55a,,,3.57p,,
+42.9,"Crystal Lake, Ill.|CNW_CRYSTAL_LAKE_IL",1,E,,,,,,ar 10.05a / lv 10.15a,,,ar 3.30p / lv 3.50p,,
+50.8,"McHenry, Ill.|CNW_MCHENRY_IL",1,E,6.25p,5.42p,2.35p,10.19a,9.34a,10.32a,7.01a,8.01a,3.12p,4.41p,8.10p
+54.3,"Ringwood, Ill.|CNW_RINGWOOD_IL",0,E,6.31p,5.47p,2.39p,10.25a,9.40a,10.44a,6.54a,7.56a,3.05p,4.35p,8.02p
+60.6,"Richmond, Ill.|CNW_RICHMOND_IL",1,E,6.43p,5.57p,2.47p,10.35a,9.50a,10.54a,6.46a,7.49a,2.56p,4.27p,7.53p
+62.4,"Genoa City, Wis.|CNW_GENOA_CITY_WI",1,E,6.47p,6.00p,2.51p,10.39a,9.54a,10.58a,6.42a,7.45a,2.51p,4.23p,7.49p
+65.5,"Pell Lake, Wis.|CNW_PELL_LAKE_WI",1,E,6.53p,6.06p,2.57p,10.44a,9.59a,11.03a,6.35a,7.39a,2.42p,4.18p,7.43p
+71.0,"Lake Geneva, Wis.|CNW_LAKE_GENEVA_WI",1,E,7.04p,6.15p,3.10p,10.52a,10.07a,11.16a,6.28a,7.32a,2.35p,4.10p,7.35p
+75.0,"Lake Como, Wis.|CNW_LAKE_COMO_WI",0,E,7.09p,6.21p,3.16p,10.58a,10.13a,11.21a,6.20a,7.26a,2.29p,4.04p,7.25p
+76.8,"Williams Bay, Wis.|CNW_WILLIAMS_BAY_WI",1,E,7.15p,6.27p,3.20p,11.02a,10.17a,11.25a,6.15a,7.22a,2.25p,4.00p,7.20p

@@ -12,7 +12,8 @@ from ab_lines import build, trace, report
 HERE = os.path.dirname(os.path.abspath(__file__))
 TZ = ' Shown in Pacific time: two hours earlier than the Central time printed, an hour earlier than the Mountain time.'
 SRC = 'Official Guide, May 1948'
-SKIP = {'up_t001e', 'up_t002b', 'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
+SKIP = {'up_t001x_cnw', 'up_t002x_cnw',      # Chicago - Omaha: the C. & N. W.'s own trains now (cnw_build, V572)
+        'up_t001e', 'up_t002b', 'up_t001f', 'up_t002a', 'up_t005g', 'up_t005h', 'up_t005i', 'up_t005j', 'up_t005k', 'up_t005l', 'up_t056a', 'up_t056b',
         'up_t058a', 'up_t058b', 'up_t060', 'up_t061', 'up_t062', 'up_t065', 'up_t074'}
 FIRST = ['up_t001a', 'up_t001b', 'up_t002c', 'up_t002d', 'up_t003a', 'up_t003d', 'up_t005a', 'up_t005b', 'up_t005e', 'up_t005f',
          'up_t006a', 'up_t006b', 'up_t006c', 'up_t001c', 'up_t002f', 'up_t001d', 'up_t002e', 'up_t029a']

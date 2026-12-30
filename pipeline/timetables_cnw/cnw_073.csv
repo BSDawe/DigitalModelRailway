@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 73 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=52 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=51 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fairmont, Minn.|CNW_FAIRMONT_MN",1,E,1.30p,10.45a
+5.7,"Northrop, Minn.|CNW_NORTHROP_MN",0,E,1.50p,10.30a
+12.0,"Truman, Minn.|CNW_TRUMAN_MN",0,E,2.20p,10.15a
+18.6,"Lewisville, Minn.|CNW_LEWISVILLE_MN",0,E,2.45p,9.35a
+28.2,"Madelia, Minn.|CNW_MADELIA_MN",1,E,3.10p,9.00a

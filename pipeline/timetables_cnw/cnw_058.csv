@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 58 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=32 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=31 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Gifford, Iowa|CNW_GIFFORD_IA",1,E,12.30p,12.05p
+5.3,"Whitten, Iowa|CNW_WHITTEN_IA",0,E,1.05p,11.50a
+12.7,"Conrad, Iowa|CNW_CONRAD_IA",0,E,1.40p,11.20a
+15.4,"Beaman, Iowa|CNW_BEAMAN_IA",0,E,1.55p,10.55a
+21.7,"Gladbrook, Iowa|CNW_GLADBROOK_IA",0,E,2.20p,10.35a
+29.0,"Garwin, Iowa|CNW_GARWIN_IA",0,E,3.00p,10.00a
+37.6,"Toledo, Iowa|CNW_TOLEDO_IA",0,E,3.15p,9.30a
+40.4,"Tama, Iowa|CNW_TAMA_IA",1,E,3.40p,9.10a

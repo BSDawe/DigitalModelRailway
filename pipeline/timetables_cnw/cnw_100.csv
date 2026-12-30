@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 100 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=601 dir=down days="daily" kind=passenger
+#train col=c1 num=609 dir=down days="ex Sun" kind=passenger name="Capitol 400"
+#train col=c2 num=611 dir=down days="daily" kind=passenger
+#train col=c3 num=610 dir=up days="daily" kind=passenger
+#train col=c4 num=620 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Milwaukee, Wis.|CNW_MILWAUKEE_WI",1,E,11.30a,4.05p,8.22p,11.00a,7.55p
+8.5,"West Allis, Wis.|CNW_WEST_ALLIS_WI",1,E,11.44a,,8.37p,,7.38p
+19.6,"Waukesha, Wis.|CNW_WAUKESHA_WI",1,E,12.00p,4.31p,8.53p,10.25a,7.24p
+27.7,"Wales, Wis.|CNW_WALES_WI",1,E,12.11p,,,10.14a,7.12p
+32.6,"Dousman, Wis.|CNW_DOUSMAN_WI",0,E,12.16p,,,10.06a,
+38.5,"Sullivan, Wis.|CNW_SULLIVAN_WI",0,E,12.22p,,9.18p,9.59a,6.59p
+44.0,"Helenville, Wis.|CNW_HELENVILLE_WI",0,E,12.27p,,,,
+49.1,"Jefferson Junction, Wis.|CNW_JEFFERSON_JUNCTION_WI",0,E,12.34p,4.59p,9.31p,9.47a,6.45p
+56.0,"Lake Mills, Iowa|CNW_LAKE_MILLS_IA",1,E,12.44p,5.06p,9.41p,9.38a,6.37p
+61.5,"London, Wis.|CNW_LONDON_WI",0,E,,,,9.30a,6.29p
+64.8,"Deerfield, Wis.|CNW_DEERFIELD_WI",0,E,12.56p,,,9.25a,6.25p
+71.3,"Cottage Grove, Wis.|CNW_COTTAGE_GROVE_WI",1,E,1.06p,,,9.17a,6.17p
+82.0,"Madison, Wis.|CNW_MADISON_WI",1,E,1.25p,5.40p,10.17p,9.00a,6.00p

@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=motor
+#train col=c1 num=23 dir=down days="ex Sun" kind=motor
+#train col=c2 num=2 dir=up days="ex Sun" kind=motor
+#train col=c3 num=24 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Sioux City, Iowa|CNW_SIOUX_CITY_IA",1,E,2.30a,4.20p,4.05a,3.00p
+18.3,"Merrill, Iowa|CNW_MERRILL_IA",0,E,,4.55p,,2.14p
+25.0,"Brunsville, Iowa|CNW_BRUNSVILLE_IA",0,E,3.12a,5.06p,3.12a,2.03p
+31.5,"Craig, Iowa|CNW_CRAIG_IA",0,E,3.22a,5.17p,3.01a,1.52p
+36.7,"McNally, Iowa|CNW_MCNALLY_IA",0,E,,5.27p,,1.42p
+43.1,"Hawarden, Iowa|CNW_HAWARDEN_IA",1,E,ar 3.47a / lv 3.52a,ar 5.45p / lv 5.50p,ar 2.30a / lv 2.35a,1.30p
+51.7,"Alcester, S. Dak.|CNW_ALCESTER_SD",0,E,4.12a,6.10p,2.15a,1.12p
+60.5,"Beresford, S. Dak.|CNW_BERESFORD_SD",0,E,4.30a,6.27p,2.00a,12.55p
+70.7,"Centerville, S. Dak.|CNW_CENTERVILLE_SD",1,E,4.52a,6.45p,1.34a,12.35p
+77.3,"Hooker, S. Dak.|CNW_HOOKER_SD",0,E,5.03a,6.56p,,12.23p
+83.8,"Hurley, Wis.|CNW_HURLEY_WI",0,E,5.15a,7.08p,1.08a,12.12p
+92.7,"Parker, S. Dak.|CNW_PARKER_SD",0,E,5.32a,7.24p,12.52a,11.59a
+100.3,"Monroe, S. Dak.|CNW_MONROE_SD",0,E,5.48a,7.41p,12.36a,11.46a
+109.0,"Canistota, S. Dak.|CNW_CANISTOTA_SD",0,E,6.05a,7.56p,12.21a,11.33a
+119.1,"Salem, S. Dak.|CNW_SALEM_SD",0,E,6.25a,ar 8.10p / lv 8.40p,12.05a,11.15a
+125.2,"Unityville, S. Dak.|CNW_UNITYVILLE_SD",0,E,6.35a,8.50p,,10.47a
+131.2,"Canova, S. Dak.|CNW_CANOVA_SD",0,E,6.46a,9.00p,11.30p,10.38a
+141.3,"Vilas, S. Dak.|CNW_VILAS_SD",0,E,7.03a,9.16p,11.12p,10.23a
+146.1,"Argonne, S. Dak.|CNW_ARGONNE_SD",0,E,7.10a,9.23p,,10.13a
+153.8,"Carthage, S. Dak.|CNW_CARTHAGE_SD",0,E,7.23a,9.36p,10.48p,10.00a
+160.7,"Esmond, S. Dak.|CNW_ESMOND_SD",0,E,7.35a,9.48p,,9.48a
+169.3,"Iroquois, S. Dak.|CNW_IROQUOIS_SD",0,E,7.50a,10.10p,10.18p,9.33a
+178.6,"Cavour, S. Dak.|CNW_CAVOUR_SD",0,E,8.06a,10.22p,,9.15a
+187.4,"Huron, S. Dak.|CNW_HURON_SD",1,E,8.20a,10.40p,9.40p,9.00a

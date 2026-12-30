@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 69 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=91 dir=down days="Tue,Fri" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Kasota, Minn.|CNW_KASOTA_MN",1,E,11.00a
+3.1,"St. Peter, Minn.|CNW_ST_PETER_MN",1,E,11.20a
+13.2,"Traverse, Minn.|CNW_TRAVERSE_MN",0,E,11.35a
+18.8,"Oshawa, Minn.|CNW_OSHAWA_MN",0,E,11.55a
+23.4,"Nicollet, Minn.|CNW_NICOLLET_MN",0,E,12.20p
+31.1,"Courtland, Minn.|CNW_COURTLAND_MN",0,E,12.50p
+37.8,"New Ulm, Minn.|CNW_NEW_ULM_MN",1,E,1.20p

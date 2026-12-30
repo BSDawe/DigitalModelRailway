@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 62 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=75 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=76 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Rapid City, S. Dak.|CNW_RAPID_CITY_SD",1,E,9.45a,3.10p
+13.8,"Piedmont, S. Dak.|CNW_PIEDMONT_SD",0,E,10.25a,2.20p
+19.0,"Tilford, S. Dak.|CNW_TILFORD_SD",0,E,10.40a,2.05p
+28.7,"Sturgis, S. Dak.|CNW_STURGIS_SD",1,E,11.10a,1.35p
+35.4,"Whitewood, S. Dak.|CNW_WHITEWOOD_SD",1,E,ar 11.30a / lv 2.20p,1.00p
+42.8,"St. Onge, S. Dak.|CNW_ST_ONGE_SD",0,E,2.56p,12.10p
+48.9,"Redwater, S. Dak.|CNW_REDWATER_SD",0,E,3.10p,11.45a
+54.3,"Belle Fourche, S. Dak.|CNW_BELLE_FOURCHE_SD",1,E,3.25p,11.30a

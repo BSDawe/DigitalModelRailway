@@ -44,7 +44,7 @@ OVER = {
 # waiting for a point from Brendan for an end station (no Manitoba names file; North Regina is not in the Saskatchewan one)
 OVER['sk_cp_t108s'] = dict(short='Soo Line Table 2', long='Minneapolis – Glenwood – Enderlin – Minot – Portal (The Mountaineer)')
 OVER['sk_cn_t192d'] = dict(skip=True)   # 61 / 62 Winnipeg - Melville = through cars on CN Nos. 3 / 2 (sk_cn_t166w), same times (Brendan, 19 October)
-OVER['sk_cnw_t017'] = dict(long='Chicago – Milwaukee – Eau Claire – St. Paul – Minneapolis (The Mountaineer)', force=[('St. Paul', 'Minneapolis')])   # over the Milwaukee Road to its station (Brendan): 12.3 mi, the C&NW prints 10.6 to its own
+OVER['sk_cnw_t017'] = dict(skip=True)   # the Mountaineer, C. & N. W. 403 / 404: with the railway's other trains in cnw_build (V572), joined at Minneapolis (real_ends.NUM_JOINS)
 OVER['sk_cp_t091'] = dict(names={'No109': 'The Winnipeger', 'No110': 'The Winnipeger'})                 # train names (Brendan, 19 October)
 OVER['sk_gn_t007'] = dict(names={'No7': 'The Winnipeg Limited', 'No8': 'The Winnipeg Limited'})
 OVER['sk_cn_t161a'] = dict(noplace=['Holmfield'])   # CN Holmfield on its own line, by mileage (Brendan, 20 October: separate stations)

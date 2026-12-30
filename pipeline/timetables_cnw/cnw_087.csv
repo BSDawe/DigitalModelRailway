@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 87 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="Tue,Sat" kind=mixed
+#train col=c1 num=52 dir=up days="Tue,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Moorhead, Iowa|CNW_MOORHEAD_IA",1,E,12.45p,12.10p
+7.5,"Pisgah, Iowa|CNW_PISGAH_IA",0,E,1.15p,11.40a
+18.2,"Mondamin, Iowa|CNW_MONDAMIN_IA",1,E,2.00p,11.10a

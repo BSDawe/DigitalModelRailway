@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 56 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=71 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=72 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Heron Lake, Minn.|CNW_HERON_LAKE_MN",1,E,10.30a,12.15p
+8.2,"Dundee, Minn.|CNW_DUNDEE_MN",0,E,10.50a,12.01p
+19.8,"Avoca, Minn.|CNW_AVOCA_MN",0,E,11.25a,11.30a
+26.1,"Slayton, Minn.|CNW_SLAYTON_MN",0,E,12.30p,11.10a
+31.2,"Hadley, Minn.|CNW_HADLEY_MN",0,E,12.45p,10.35a
+36.2,"Lake Wilson, Minn.|CNW_LAKE_WILSON_MN",0,E,1.05p,10.20a
+44.1,"Woodstock, Minn.|CNW_WOODSTOCK_MN",1,E,1.30p,9.55a
+55.0,"Pipestone, Minn.|CNW_PIPESTONE_MN",1,E,1.55p,9.30a

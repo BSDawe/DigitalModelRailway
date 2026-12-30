@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 64 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=57 dir=down days="Mon,Sat" kind=passenger
+#train col=c1 num=58 dir=up days="Mon,Sat" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wall Lake, Iowa|CNW_WALL_LAKE_IA",1,E,9.15a,4.00p
+10.1,"Boyer, Iowa|CNW_BOYER_IA",0,E,9.50a,3.30p
+16.5,"Kiron, Iowa|CNW_KIRON_IA",0,E,10.10a,3.00p
+22.9,"Schleswig, Iowa|CNW_SCHLESWIG_IA",0,E,10.35a,2.30p
+31.5,"Ricketts, Iowa|CNW_RICKETTS_IA",0,E,11.00a,1.45p
+40.9,"Ute, Iowa|CNW_UTE_IA",0,E,11.30a,1.00p
+46.9,"Soldier, Iowa|CNW_SOLDIER_IA",1,E,11.45a,12.35p

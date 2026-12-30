@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 67 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=46 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=45 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Elmore, Minn.|CNW_ELMORE_MN",1,E,12.30p,11.45a
+9.3,"Blue Earth, Minn.|CNW_BLUE_EARTH_MN",1,E,1.15p,11.20a
+18.9,"Winnebago, Minn.|CNW_WINNEBAGO_MN",1,E,1.50p,10.35a
+27.2,"Amboy, Minn.|CNW_AMBOY_MN",0,E,2.30p,10.01a
+32.4,"Vernon Center, Minn.|CNW_VERNON_CENTER_MN",0,E,3.00p,9.30a
+38.5,"Garden City, Minn.|CNW_GARDEN_CITY_MN",0,E,3.25p,9.05a
+43.5,"Lake Crystal, Minn.|CNW_LAKE_CRYSTAL_MN",1,E,3.45p,8.45a

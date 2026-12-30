@@ -42,7 +42,7 @@ CHAINS = {
  'cp449': (C('skcp092a:M449', 'skcp113:M449'), C('skcp113:M450', 'skcp092a:M450')),
  'cp481': (C('skcp117a:M481', 'skcp092a:M481'), C('skcp092a:M480', 'skcp117a:M480')),
  # the Mountaineer, one CP train Chicago - Medicine Hat (Brendan, 19 October): C&NW 403 / 404, the Soo leg, CP Table 108, CP Tables 6 (and the Medicine Hat file)
- 'cp13': (C('skcnw017:No403', 'skcp108s:M13', 'skcp108:No13M', 'skcp005:No13'), C('skcp005:No14', 'skcp108:No14M', 'skcp108s:M14', 'skcnw017:No404')),
+ 'cp13': (C('skcp108s:M13', 'skcp108:No13M', 'skcp005:No13'), C('skcp005:No14', 'skcp108:No14M', 'skcp108s:M14')),
 }
 
 def _cell(txt):
@@ -69,9 +69,9 @@ def _pieces(spec, col):
 
 # through trains over several railways, drawn as one railway's train: chain name -> dict(rail spec key whose railway it is, notes)
 OPTS = {
- 'cp13': dict(rail='skcp108', long='Chicago – Milwaukee – St. Paul – Minneapolis – Portal – Moose Jaw – Medicine Hat (The Mountaineer)',
-              note_d="The Mountaineer (CP No. 13), June 29 to September 3 from Chicago. Chicago - Minneapolis as C&NW No. 403 (over the Milwaukee Road St. Paul - Minneapolis); Minneapolis - Portal over the Soo Line (times of Soo No. 3, September 1947 table: the summer Soo table is not in hand); CP No. 13 from North Portal (Table 108) by Moose Jaw (Tables 6) on to Vancouver.",
-              note_u="The Mountaineer (CP No. 14), July 5 to September 4 into Chicago. CP No. 14 by Moose Jaw to North Portal (Table 108); Portal - Minneapolis over the Soo Line (times of Soo No. 4, September 1947 table: they do not meet C&NW 404's 6.25 a.m. Minneapolis departure); Minneapolis - Chicago as C&NW No. 404."),
+ 'cp13': dict(rail='skcp108', long='Minneapolis – Portal – Moose Jaw – Medicine Hat (The Mountaineer)',
+              note_d="The Mountaineer (CP No. 13), June 29 to September 3 from Chicago (C&NW No. 403 to Minneapolis). Minneapolis - Portal over the Soo Line (times of Soo No. 3, September 1947 table: the summer Soo table is not in hand); CP No. 13 from North Portal (Table 108) by Moose Jaw (Tables 6) on to Vancouver.",
+              note_u="The Mountaineer (CP No. 14), July 5 to September 4 into Chicago. CP No. 14 by Moose Jaw to North Portal (Table 108); Portal - Minneapolis over the Soo Line (times of Soo No. 4, September 1947 table: they do not meet C&NW 404's 6.25 a.m. Minneapolis departure) and on to Chicago as C&NW No. 404."),
 }
 
 def build(specs):

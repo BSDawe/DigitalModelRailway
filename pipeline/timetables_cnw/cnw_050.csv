@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 50 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=61 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=60 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"St. James, Minn.|CNW_ST_JAMES_MN",1,E,9.00a,
+8.0,"Butterfield, Minn.|CNW_BUTTERFIELD_MN",0,E,9.25a,
+15.3,"Mountain Lake, Minn.|CNW_MOUNTAIN_LAKE_MN",0,E,9.45a,
+21.5,"Bingham Lake, Minn.|CNW_BINGHAM_LAKE_MN",0,E,ar 10.05a / lv 10.30a,11.50a
+27.9,"Delft, Minn.|CNW_DELFT_MN",0,E,10.55a,11.30a
+35.5,"Jeffers, Minn.|CNW_JEFFERS_MN",0,E,11.15a,11.05a
+42.0,"Storden, Minn.|CNW_STORDEN_MN",0,E,11.40a,10.40a
+47.7,"Westbrook, Minn.|CNW_WESTBROOK_MN",0,E,12.10p,10.15a
+53.6,"Dovray, Minn.|CNW_DOVRAY_MN",0,E,12.30p,9.50a
+59.8,"Currie, Minn.|CNW_CURRIE_MN",1,E,12.50p,9.30a

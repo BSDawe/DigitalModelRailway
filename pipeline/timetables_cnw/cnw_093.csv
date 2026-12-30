@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 93 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=461 dir=down days="Mon,Wed,Fri" kind=passenger
+#train col=c1 num=460 dir=up days="Mon,Wed,Fri" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Eland, Wis.|CNW_ELAND_WI",1,E,10.45a,1.15p
+19.9,"Rosholt, Wis.|CNW_ROSHOLT_WI",1,E,11.45a,12.15p

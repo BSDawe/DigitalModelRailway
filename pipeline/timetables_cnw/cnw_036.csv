@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=14 dir=down days="daily" kind=passenger
+#train col=c1 num=9 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Iron River, Mich.|CNW_IRON_RIVER_MI",1,E,7.45a,1.10a
+0.9,"Stambaugh, Mich.|CNW_STAMBAUGH_MI",0,E,7.47a,1.08a
+2.1,"Caspian, Mich.|CNW_CASPIAN_MI",0,E,7.49a,1.06a
+6.2,"Scott Lake, Mich.|CNW_SCOTT_LAKE_MI",0,E,7.56a,12.59a
+18.8,"Stager, Mich.|CNW_STAGER_MI",0,E,8.18a,12.38a
+26.0,"Florence, Wis.|CNW_FLORENCE_WI",0,E,8.31a,12.25a
+26.7,"Commonwealth, Wis.|CNW_COMMONWEALTH_WI",0,E,8.32a,12.23a
+31.8,"Spread Eagle, Wis.|CNW_SPREAD_EAGLE_WI",0,E,8.40a,12.13a
+37.8,"Antoine, Mich.|CNW_ANTOINE_MI",0,E,8.50a,12.03a
+38.8,"Iron Mountain, Mich.|CNW_IRON_MOUNTAIN_MI",1,E,8.55a,12.01a
+43.1,"Quinnesec, Mich.|CNW_QUINNESEC_MI",0,E,9.03a,11.53p
+46.8,"Norway, Mich.|CNW_NORWAY_MI",1,E,9.10a,11.46p
+49.1,"Vulcan, Mich.|CNW_VULCAN_MI",0,E,9.14a,11.42p
+55.6,"Waucedah, Mich.|CNW_WAUCEDAH_MI",0,E,9.25a,11.31p
+63.4,"Hermansville, Mich.|CNW_HERMANSVILLE_MI",0,E,9.37a,11.18p
+67.7,"Powers, Mich.|CNW_POWERS_MI",1,E,9.50a,11.10p

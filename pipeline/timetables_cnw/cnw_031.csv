@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=215 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=216 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Carroll, Iowa|CNW_CARROLL_IA",1,E,8.00a,8.25p
+3.8,"Maple River, Iowa|CNW_MAPLE_RIVER_IA",0,E,8.15a,8.12p
+11.4,"Breda, Iowa|CNW_BREDA_IA",0,E,8.29a,7.50p
+17.2,"Carnarvon, Iowa|CNW_CARNARVON_IA",0,E,8.38a,7.35p
+20.9,"Wall Lake, Iowa|CNW_WALL_LAKE_IA",1,E,8.55a,7.20p
+29.9,"Odebolt, Iowa|CNW_ODEBOLT_IA",0,E,9.10a,6.50p
+35.5,"Arthur, Iowa|CNW_ARTHUR_IA",0,E,9.20a,6.38p
+42.3,"Ida Grove, Iowa|CNW_IDA_GROVE_IA",0,E,9.35a,6.27p
+49.3,"Battle Creek, Iowa|CNW_BATTLE_CREEK_IA",0,E,9.47a,6.14p
+58.0,"Danbury, Iowa|CNW_DANBURY_IA",0,E,10.01a,6.00p
+64.3,"Mapleton, Iowa|CNW_MAPLETON_IA",0,E,10.14a,5.48p
+73.2,"Castana, Iowa|CNW_CASTANA_IA",0,E,10.28a,5.35p
+78.2,"Turin, Iowa|CNW_TURIN_IA",0,E,10.40a,5.25p
+85.0,"Onawa, Iowa|CNW_ONAWA_IA",1,E,ar 10.55a / lv 11.04a,ar 5.08p / lv 5.13p
+93.0,"Whiting, Iowa|CNW_WHITING_IA",0,E,11.16a,4.56p
+101.3,"Sloan, Iowa|CNW_SLOAN_IA",0,E,11.28a,4.43p
+107.3,"Salix, Iowa|CNW_SALIX_IA",0,E,11.38a,4.29p
+114.8,"Sergeant Bluff, Iowa|CNW_SERGEANT_BLUFF_IA",1,E,11.49a,4.18p
+122.2,"Sioux City, Iowa|CNW_SIOUX_CITY_IA",1,E,12.05p,4.05p

@@ -1,0 +1,9639 @@
+{
+"lines": [
+{
+"key": "cnw_001",
+"road": "cnw",
+"ends": [
+"Elroy",
+"Rapid City"
+],
+"src": [
+"t67b",
+"t67c"
+],
+"n": 4
+},
+{
+"key": "cnw_002",
+"road": "cnw",
+"ends": [
+"Sioux City",
+"Chicago"
+],
+"src": [
+"t05b",
+"t06",
+"t10"
+],
+"n": 7
+},
+{
+"key": "cnw_003",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Omaha"
+],
+"src": [
+"t10"
+],
+"n": 19
+},
+{
+"key": "cnw_004",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Duluth"
+],
+"src": [
+"t101",
+"t17b",
+"t25",
+"t28"
+],
+"n": 28
+},
+{
+"key": "cnw_005",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Ishpeming"
+],
+"src": [
+"t83",
+"t90"
+],
+"n": 89
+},
+{
+"key": "cnw_006",
+"road": "cnw",
+"ends": [
+"Ishpeming",
+"Chicago"
+],
+"src": [
+"t83",
+"t90",
+"t96"
+],
+"n": 8
+},
+{
+"key": "cnw_007",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Minneapolis"
+],
+"src": [
+"t101",
+"t17b"
+],
+"n": 5
+},
+{
+"key": "cnw_008",
+"road": "cnw",
+"ends": [
+"Omaha",
+"Rapid City"
+],
+"src": [
+"t58",
+"t59"
+],
+"n": 5
+},
+{
+"key": "cnw_009",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Monico"
+],
+"src": [
+"t80",
+"t83",
+"t90",
+"t93a",
+"t93d"
+],
+"n": 2
+},
+{
+"key": "cnw_010",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Minneapolis"
+],
+"src": [
+"t101c",
+"t17b"
+],
+"n": 3
+},
+{
+"key": "cnw_011",
+"road": "cnw",
+"ends": [
+"Minneapolis",
+"Omaha"
+],
+"src": [
+"t11",
+"t12",
+"t14",
+"t15"
+],
+"n": 11
+},
+{
+"key": "cnw_097",
+"road": "cnw",
+"ends": [
+"Milwaukee",
+"Ashland"
+],
+"src": [
+"t93a",
+"t96"
+],
+"n": 6
+},
+{
+"key": "cnw_013",
+"road": "cnw",
+"ends": [
+"Omaha",
+"Winner"
+],
+"src": [
+"t56",
+"t58"
+],
+"n": 2
+},
+{
+"key": "cnw_014",
+"road": "cnw",
+"ends": [
+"Manitowoc",
+"Mondovi"
+],
+"src": [
+"t17b",
+"t20",
+"t93d",
+"t95",
+"t98"
+],
+"n": 10
+},
+{
+"key": "cnw_015",
+"road": "cnw",
+"ends": [
+"Sanborn",
+"Belle Plaine"
+],
+"src": [
+"t33"
+],
+"n": 3
+},
+{
+"key": "cnw_098",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Minneapolis"
+],
+"src": [
+"t17a",
+"t67d"
+],
+"n": 6
+},
+{
+"key": "cnw_017",
+"road": "cnw",
+"ends": [
+"Elroy",
+"Mankato"
+],
+"src": [
+"t67a"
+],
+"n": 3
+},
+{
+"key": "cnw_018",
+"road": "cnw",
+"ends": [
+"Ashland",
+"Green Bay"
+],
+"src": [
+"t93b"
+],
+"n": 2
+},
+{
+"key": "cnw_019",
+"road": "cnw",
+"ends": [
+"Wyeville",
+"Mankato"
+],
+"src": [
+"t49",
+"t67b"
+],
+"n": 4
+},
+{
+"key": "cnw_020",
+"road": "cnw",
+"ends": [
+"Antigo",
+"Manitowoc"
+],
+"src": [
+"t93b",
+"t93d",
+"t98"
+],
+"n": 1
+},
+{
+"key": "cnw_021",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Freeport"
+],
+"src": [
+"t39"
+],
+"n": 2
+},
+{
+"key": "cnw_022",
+"road": "cnw",
+"ends": [
+"Jewell",
+"Sioux City"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "cnw_023",
+"road": "cnw",
+"ends": [
+"Hudson",
+"Ashland"
+],
+"src": [
+"t30",
+"t31"
+],
+"n": 10
+},
+{
+"key": "cnw_024",
+"road": "cnw",
+"ends": [
+"Sioux City",
+"Huron"
+],
+"src": [
+"t50"
+],
+"n": 4
+},
+{
+"key": "cnw_025",
+"road": "cnw",
+"ends": [
+"Chadron",
+"Casper"
+],
+"src": [
+"t58"
+],
+"n": 2
+},
+{
+"key": "cnw_026",
+"road": "cnw",
+"ends": [
+"Fremont",
+"Superior"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
+"key": "cnw_027",
+"road": "cnw",
+"ends": [
+"Redfield",
+"Tracy"
+],
+"src": [
+"t73"
+],
+"n": 4
+},
+{
+"key": "cnw_099",
+"road": "cnw",
+"ends": [
+"Eau Claire",
+"Drummond"
+],
+"src": [
+"t25",
+"t30"
+],
+"n": 2
+},
+{
+"key": "cnw_029",
+"road": "cnw",
+"ends": [
+"Fond du Lac",
+"Antigo"
+],
+"src": [
+"t83",
+"t93a",
+"t93d"
+],
+"n": 1
+},
+{
+"key": "cnw_030",
+"road": "cnw",
+"ends": [
+"Eagle Grove",
+"Hawarden"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "cnw_031",
+"road": "cnw",
+"ends": [
+"Carroll",
+"Sioux City"
+],
+"src": [
+"t05"
+],
+"n": 2
+},
+{
+"key": "cnw_032",
+"road": "cnw",
+"ends": [
+"Worthington",
+"Mitchell"
+],
+"src": [
+"t16"
+],
+"n": 4
+},
+{
+"key": "cnw_033",
+"road": "cnw",
+"ends": [
+"Green Bay",
+"Long Lake"
+],
+"src": [
+"t104"
+],
+"n": 2
+},
+{
+"key": "cnw_034",
+"road": "cnw",
+"ends": [
+"Eagle Grove",
+"Fox Lake"
+],
+"src": [
+"t44"
+],
+"n": 2
+},
+{
+"key": "cnw_035",
+"road": "cnw",
+"ends": [
+"Marshfield",
+"Fond du Lac"
+],
+"src": [
+"t99"
+],
+"n": 2
+},
+{
+"key": "cnw_036",
+"road": "cnw",
+"ends": [
+"Iron River",
+"Powers"
+],
+"src": [
+"t100"
+],
+"n": 2
+},
+{
+"key": "cnw_037",
+"road": "cnw",
+"ends": [
+"Madison",
+"Lancaster"
+],
+"src": [
+"t103"
+],
+"n": 4
+},
+{
+"key": "cnw_038",
+"road": "cnw",
+"ends": [
+"Scribner",
+"Oakdale"
+],
+"src": [
+"t60"
+],
+"n": 2
+},
+{
+"key": "cnw_039",
+"road": "cnw",
+"ends": [
+"Janesville",
+"Fond du Lac"
+],
+"src": [
+"t22"
+],
+"n": 2
+},
+{
+"key": "cnw_040",
+"road": "cnw",
+"ends": [
+"Huron",
+"Oakes"
+],
+"src": [
+"t50b"
+],
+"n": 2
+},
+{
+"key": "cnw_041",
+"road": "cnw",
+"ends": [
+"Omaha (Webster Street)",
+"Sioux City"
+],
+"src": [
+"t53"
+],
+"n": 2
+},
+{
+"key": "cnw_042",
+"road": "cnw",
+"ends": [
+"Casper",
+"Lander"
+],
+"src": [
+"t58"
+],
+"n": 2
+},
+{
+"key": "cnw_043",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Williams Bay"
+],
+"src": [
+"t35"
+],
+"n": 11
+},
+{
+"key": "cnw_044",
+"road": "cnw",
+"ends": [
+"Huron",
+"Blunt"
+],
+"src": [
+"t73b"
+],
+"n": 2
+},
+{
+"key": "cnw_045",
+"road": "cnw",
+"ends": [
+"Watersmeet",
+"Ironwood"
+],
+"src": [
+"t97"
+],
+"n": 2
+},
+{
+"key": "cnw_046",
+"road": "cnw",
+"ends": [
+"Nelson",
+"Peoria (Adams Street)"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "cnw_100",
+"road": "cnw",
+"ends": [
+"Milwaukee",
+"Madison"
+],
+"src": [
+"t102"
+],
+"n": 5
+},
+{
+"key": "cnw_048",
+"road": "cnw",
+"ends": [
+"Tuscobia",
+"Park Falls"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "cnw_049",
+"road": "cnw",
+"ends": [
+"Clinton",
+"Anamosa"
+],
+"src": [
+"t55"
+],
+"n": 2
+},
+{
+"key": "cnw_050",
+"road": "cnw",
+"ends": [
+"St. James",
+"Currie"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "cnw_051",
+"road": "cnw",
+"ends": [
+"Gifford",
+"Eagle Grove"
+],
+"src": [
+"t38",
+"t42"
+],
+"n": 4
+},
+{
+"key": "cnw_052",
+"road": "cnw",
+"ends": [
+"Eagle Grove",
+"Ames"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "cnw_053",
+"road": "cnw",
+"ends": [
+"Fond du Lac (West Cotton Street)",
+"Sheboygan"
+],
+"src": [
+"t110"
+],
+"n": 2
+},
+{
+"key": "cnw_054",
+"road": "cnw",
+"ends": [
+"Bloomfield",
+"Emerson"
+],
+"src": [
+"t65"
+],
+"n": 2
+},
+{
+"key": "cnw_055",
+"road": "cnw",
+"ends": [
+"Monico",
+"Watersmeet"
+],
+"src": [
+"t93c"
+],
+"n": 4
+},
+{
+"key": "cnw_056",
+"road": "cnw",
+"ends": [
+"Heron Lake",
+"Pipestone"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "cnw_057",
+"road": "cnw",
+"ends": [
+"Ames",
+"Des Moines"
+],
+"src": [
+"t13"
+],
+"n": 4
+},
+{
+"key": "cnw_058",
+"road": "cnw",
+"ends": [
+"Gifford",
+"Tama"
+],
+"src": [
+"t38"
+],
+"n": 2
+},
+{
+"key": "cnw_059",
+"road": "cnw",
+"ends": [
+"Crofton",
+"Emerson"
+],
+"src": [
+"t64"
+],
+"n": 2
+},
+{
+"key": "cnw_060",
+"road": "cnw",
+"ends": [
+"Montfort",
+"Benton"
+],
+"src": [
+"t103b"
+],
+"n": 1
+},
+{
+"key": "cnw_101",
+"road": "cnw",
+"ends": [
+"Chicago",
+"Minneapolis"
+],
+"src": [
+"t17m"
+],
+"n": 2
+},
+{
+"key": "cnw_061",
+"road": "cnw",
+"ends": [
+"Gifford",
+"Alden"
+],
+"src": [
+"t48"
+],
+"n": 2
+},
+{
+"key": "cnw_062",
+"road": "cnw",
+"ends": [
+"Rapid City",
+"Belle Fourche"
+],
+"src": [
+"t59b"
+],
+"n": 2
+},
+{
+"key": "cnw_063",
+"road": "cnw",
+"ends": [
+"Sleepy Eye",
+"Marshall"
+],
+"src": [
+"t76"
+],
+"n": 2
+},
+{
+"key": "cnw_064",
+"road": "cnw",
+"ends": [
+"Wall Lake",
+"Soldier"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "cnw_065",
+"road": "cnw",
+"ends": [
+"Brookings",
+"Watertown"
+],
+"src": [
+"t81"
+],
+"n": 2
+},
+{
+"key": "cnw_066",
+"road": "cnw",
+"ends": [
+"Altoona",
+"Cornell"
+],
+"src": [
+"t27"
+],
+"n": 2
+},
+{
+"key": "cnw_067",
+"road": "cnw",
+"ends": [
+"Elmore",
+"Lake Crystal"
+],
+"src": [
+"t45"
+],
+"n": 2
+},
+{
+"key": "cnw_068",
+"road": "cnw",
+"ends": [
+"Carroll",
+"Harlan"
+],
+"src": [
+"t54b"
+],
+"n": 2
+},
+{
+"key": "cnw_069",
+"road": "cnw",
+"ends": [
+"Kasota",
+"New Ulm"
+],
+"src": [
+"t79"
+],
+"n": 1
+},
+{
+"key": "cnw_070",
+"road": "cnw",
+"ends": [
+"Cuba City",
+"Montfort"
+],
+"src": [
+"t103c"
+],
+"n": 1
+},
+{
+"key": "cnw_071",
+"road": "cnw",
+"ends": [
+"Carroll",
+"Audubon"
+],
+"src": [
+"t54"
+],
+"n": 2
+},
+{
+"key": "cnw_072",
+"road": "cnw",
+"ends": [
+"Missouri Valley",
+"Fremont"
+],
+"src": [
+"t57"
+],
+"n": 2
+},
+{
+"key": "cnw_073",
+"road": "cnw",
+"ends": [
+"Fairmont",
+"Madelia"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "cnw_074",
+"road": "cnw",
+"ends": [
+"Menomonie Junction",
+"Spring Valley"
+],
+"src": [
+"t17c"
+],
+"n": 2
+},
+{
+"key": "cnw_075",
+"road": "cnw",
+"ends": [
+"Hudson",
+"Ellsworth"
+],
+"src": [
+"t24"
+],
+"n": 2
+},
+{
+"key": "cnw_076",
+"road": "cnw",
+"ends": [
+"Antigo",
+"White Lake"
+],
+"src": [
+"t109"
+],
+"n": 1
+},
+{
+"key": "cnw_077",
+"road": "cnw",
+"ends": [
+"Astoria",
+"Tyler"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "cnw_078",
+"road": "cnw",
+"ends": [
+"Sleepy Eye",
+"Redwood Falls"
+],
+"src": [
+"t71"
+],
+"n": 2
+},
+{
+"key": "cnw_079",
+"road": "cnw",
+"ends": [
+"Elmore",
+"Burt"
+],
+"src": [
+"t44b"
+],
+"n": 2
+},
+{
+"key": "cnw_080",
+"road": "cnw",
+"ends": [
+"Belle Fourche",
+"Newell"
+],
+"src": [
+"t59b"
+],
+"n": 2
+},
+{
+"key": "cnw_081",
+"road": "cnw",
+"ends": [
+"Plainview",
+"Eyota"
+],
+"src": [
+"t74"
+],
+"n": 2
+},
+{
+"key": "cnw_082",
+"road": "cnw",
+"ends": [
+"White Lake",
+"Antigo"
+],
+"src": [
+"t109b"
+],
+"n": 1
+},
+{
+"key": "cnw_083",
+"road": "cnw",
+"ends": [
+"Ashland",
+"Washburn"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "cnw_084",
+"road": "cnw",
+"ends": [
+"Washburn",
+"Bayfield"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "cnw_085",
+"road": "cnw",
+"ends": [
+"Winner",
+"Wood"
+],
+"src": [
+"t56"
+],
+"n": 2
+},
+{
+"key": "cnw_086",
+"road": "cnw",
+"ends": [
+"Pelican Lake",
+"Crandon"
+],
+"src": [
+"t82"
+],
+"n": 2
+},
+{
+"key": "cnw_087",
+"road": "cnw",
+"ends": [
+"Moorhead",
+"Mondamin"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "cnw_088",
+"road": "cnw",
+"ends": [
+"Wabasso",
+"Vesta"
+],
+"src": [
+"t78"
+],
+"n": 2
+},
+{
+"key": "cnw_089",
+"road": "cnw",
+"ends": [
+"Chicago",
+"St. Charles"
+],
+"src": [
+"t37"
+],
+"n": 2
+},
+{
+"key": "cnw_090",
+"road": "cnw",
+"ends": [
+"Hudson",
+"Stillwater"
+],
+"src": [
+"t23"
+],
+"n": 4
+},
+{
+"key": "cnw_091",
+"road": "cnw",
+"ends": [
+"Centerville",
+"Yankton"
+],
+"src": [
+"t50c"
+],
+"n": 2
+},
+{
+"key": "cnw_092",
+"road": "cnw",
+"ends": [
+"Menomonie",
+"Menomonie Junction"
+],
+"src": [
+"t17c"
+],
+"n": 2
+},
+{
+"key": "cnw_093",
+"road": "cnw",
+"ends": [
+"Eland",
+"Rosholt"
+],
+"src": [
+"t106"
+],
+"n": 2
+},
+{
+"key": "cnw_094",
+"road": "cnw",
+"ends": [
+"Conover",
+"Phelps"
+],
+"src": [
+"t112"
+],
+"n": 2
+},
+{
+"key": "cnw_095",
+"road": "cnw",
+"ends": [
+"Trempealeau",
+"Galesville"
+],
+"src": [
+"t69"
+],
+"n": 4
+},
+{
+"key": "cnw_096",
+"road": "cnw",
+"ends": [
+"Whitewood",
+"Deadwood"
+],
+"src": [
+"t59c"
+],
+"n": 2
+}
+],
+"stations": {
+"CNW_CARROLL_IA": {
+"name": "Carroll, Iowa",
+"p": [
+-94.868155,
+42.063722
+]
+},
+"CNW_MAPLE_RIVER_IA": {
+"name": "Maple River, Iowa",
+"p": [
+-94.930039,
+42.09684
+]
+},
+"CNW_BREDA_IA": {
+"name": "Breda, Iowa",
+"p": [
+-94.974866,
+42.186885
+]
+},
+"CNW_CARNARVON_IA": {
+"name": "Carnarvon, Iowa",
+"p": [
+-95.031972,
+42.259403
+]
+},
+"CNW_WALL_LAKE_IA": {
+"name": "Wall Lake, Iowa",
+"p": [
+-95.092244,
+42.269559
+]
+},
+"CNW_ODEBOLT_IA": {
+"name": "Odebolt, Iowa",
+"p": [
+-95.249858,
+42.312673
+]
+},
+"CNW_ARTHUR_IA": {
+"name": "Arthur, Iowa",
+"p": [
+-95.346238,
+42.333435
+]
+},
+"CNW_IDA_GROVE_IA": {
+"name": "Ida Grove, Iowa",
+"p": [
+-95.471162,
+42.346371
+]
+},
+"CNW_BATTLE_CREEK_IA": {
+"name": "Battle Creek, Iowa",
+"p": [
+-95.597683,
+42.315194
+]
+},
+"CNW_DANBURY_IA": {
+"name": "Danbury, Iowa",
+"p": [
+-95.718167,
+42.234271
+]
+},
+"CNW_MAPLETON_IA": {
+"name": "Mapleton, Iowa",
+"p": [
+-95.794872,
+42.167244
+]
+},
+"CNW_CASTANA_IA": {
+"name": "Castana, Iowa",
+"p": [
+-95.913035,
+42.071391
+]
+},
+"CNW_TURIN_IA": {
+"name": "Turin, Iowa",
+"p": [
+-95.970582,
+42.019081
+]
+},
+"CNW_ONAWA_IA": {
+"name": "Onawa, Iowa",
+"p": [
+-96.094315,
+42.027284
+]
+},
+"CNW_WHITING_IA": {
+"name": "Whiting, Iowa",
+"p": [
+-96.150197,
+42.12671
+]
+},
+"CNW_SLOAN_IA": {
+"name": "Sloan, Iowa",
+"p": [
+-96.228959,
+42.23239
+]
+},
+"CNW_SALIX_IA": {
+"name": "Salix, Iowa",
+"p": [
+-96.285748,
+42.308264
+]
+},
+"CNW_SERGEANT_BLUFF_IA": {
+"name": "Sergeant Bluff, Iowa",
+"p": [
+-96.358163,
+42.404687
+]
+},
+"CNW_SIOUX_CITY_IA": {
+"name": "Sioux City, Iowa",
+"p": [
+-96.392052,
+42.500439
+]
+},
+"CNW_JEWELL_IA": {
+"name": "Jewell, Iowa",
+"p": [
+-93.640452,
+42.309463
+]
+},
+"CNW_STANHOPE_IA": {
+"name": "Stanhope, Iowa",
+"p": [
+-93.796623,
+42.287324
+]
+},
+"CNW_STRATFORD_IA": {
+"name": "Stratford, Iowa",
+"p": [
+-93.926851,
+42.269815
+]
+},
+"CNW_DAYTON_IA": {
+"name": "Dayton, Iowa",
+"p": [
+-94.066452,
+42.259383
+]
+},
+"CNW_HARCOURT_IA": {
+"name": "Harcourt, Iowa",
+"p": [
+-94.174688,
+42.264461
+]
+},
+"CNW_GOWRIE_IA": {
+"name": "Gowrie, Iowa",
+"p": [
+-94.291763,
+42.277271
+]
+},
+"CNW_FARNHAMVILLE_IA": {
+"name": "Farnhamville, Iowa",
+"p": [
+-94.405355,
+42.274988
+]
+},
+"CNW_LOHRVILLE_IA": {
+"name": "Lohrville, Iowa",
+"p": [
+-94.551195,
+42.271307
+]
+},
+"CNW_LAKE_CITY_IA": {
+"name": "Lake City, Iowa",
+"p": [
+-94.732545,
+42.263748
+]
+},
+"CNW_AUBURN_IA": {
+"name": "Auburn, Iowa",
+"p": [
+-94.88426,
+42.248594
+]
+},
+"CNW_LAKE_VIEW_IA": {
+"name": "Lake View, Iowa",
+"p": [
+-95.050493,
+42.307579
+]
+},
+"CNW_SAC_CITY_IA": {
+"name": "Sac City, Iowa",
+"p": [
+-94.999714,
+42.423178
+]
+},
+"CNW_EARLY_IA": {
+"name": "Early, Iowa",
+"p": [
+-95.151686,
+42.459842
+]
+},
+"CNW_SCHALLER_IA": {
+"name": "Schaller, Iowa",
+"p": [
+-95.29213,
+42.500959
+]
+},
+"CNW_GALVA_IA": {
+"name": "Galva, Iowa",
+"p": [
+-95.416106,
+42.509008
+]
+},
+"CNW_HOLSTEIN_IA": {
+"name": "Holstein, Iowa",
+"p": [
+-95.546548,
+42.490559
+]
+},
+"CNW_CUSHING_IA": {
+"name": "Cushing, Iowa",
+"p": [
+-95.673004,
+42.466557
+]
+},
+"CNW_CORRECTIONVILLE_IA": {
+"name": "Correctionville, Iowa",
+"p": [
+-95.782375,
+42.476695
+]
+},
+"CNW_PIERSON_IA": {
+"name": "Pierson, Iowa",
+"p": [
+-95.865662,
+42.541172
+]
+},
+"CNW_KINGSLEY_IA": {
+"name": "Kingsley, Iowa",
+"p": [
+-95.967332,
+42.586256
+]
+},
+"CNW_MOVILLE_IA": {
+"name": "Moville, Iowa",
+"p": [
+-96.075495,
+42.490355
+]
+},
+"CNW_LAWTON_IA": {
+"name": "Lawton, Iowa",
+"p": [
+-96.185815,
+42.479242
+]
+},
+"CNW_BRONSON_IA": {
+"name": "Bronson, Iowa",
+"p": [
+-96.212608,
+42.408668
+]
+},
+"CNW_MISSOURI_VALLEY_IA": {
+"name": "Missouri Valley, Iowa",
+"p": [
+-95.887281,
+41.554987
+]
+},
+"CNW_CALIFORNIA_JUNCTION_IA": {
+"name": "California Junction, Iowa",
+"p": [
+-95.999748,
+41.559332
+]
+},
+"CNW_MODALE_IA": {
+"name": "Modale, Iowa",
+"p": [
+-96.010572,
+41.623791
+]
+},
+"CNW_MONDAMIN_IA": {
+"name": "Mondamin, Iowa",
+"p": [
+-96.023649,
+41.70709
+]
+},
+"CNW_RIVER_SIOUX_IA": {
+"name": "River Sioux, Iowa",
+"p": [
+-96.04808,
+41.810408
+]
+},
+"CNW_BLENCOE_IA": {
+"name": "Blencoe, Iowa",
+"p": [
+-96.083413,
+41.938663
+]
+},
+"CNW_BOYER_IA": {
+"name": "Boyer, Iowa",
+"p": [
+-95.235717,
+42.180207
+]
+},
+"CNW_KIRON_IA": {
+"name": "Kiron, Iowa",
+"p": [
+-95.328508,
+42.192401
+]
+},
+"CNW_SCHLESWIG_IA": {
+"name": "Schleswig, Iowa",
+"p": [
+-95.436062,
+42.164426
+]
+},
+"CNW_RICKETTS_IA": {
+"name": "Ricketts, Iowa",
+"p": [
+-95.575066,
+42.126507
+]
+},
+"CNW_UTE_IA": {
+"name": "Ute, Iowa",
+"p": [
+-95.705896,
+42.04491
+]
+},
+"CNW_SOLDIER_IA": {
+"name": "Soldier, Iowa",
+"p": [
+-95.778201,
+41.984422
+]
+},
+"CNW_MOORHEAD_IA": {
+"name": "Moorhead, Iowa",
+"p": [
+-95.85183,
+41.920545
+]
+},
+"CNW_PISGAH_IA": {
+"name": "Pisgah, Iowa",
+"p": [
+-95.927167,
+41.833283
+]
+},
+"CP_CHICAGO": {
+"name": "Chicago, Ill.",
+"p": [
+-87.640786,
+41.883484
+]
+},
+"CNW_KEDZIE_IL": {
+"name": "Kedzie, Ill.",
+"p": [
+-87.706982,
+41.888264
+]
+},
+"CNW_OAK_PARK_IL": {
+"name": "Oak Park, Ill.",
+"p": [
+-87.802913,
+41.887049
+]
+},
+"CNW_MAYWOOD_IL": {
+"name": "Maywood, Ill.",
+"p": [
+-87.840649,
+41.888554
+]
+},
+"CNW_WHEATON_IL": {
+"name": "Wheaton, Ill.",
+"p": [
+-88.106905,
+41.864668
+]
+},
+"CNW_WEST_CHICAGO_IL": {
+"name": "West Chicago, Ill.",
+"p": [
+-88.205057,
+41.882982
+]
+},
+"CNW_GENEVA_IL": {
+"name": "Geneva, Ill.",
+"p": [
+-88.304433,
+41.881738
+]
+},
+"CNW_LA_FOX_IL": {
+"name": "La Fox, Ill.",
+"p": [
+-88.405671,
+41.886291
+]
+},
+"CNW_ELBURN_IL": {
+"name": "Elburn, Ill.",
+"p": [
+-88.472649,
+41.891431
+]
+},
+"CNW_MAPLE_PARK_IL": {
+"name": "Maple Park, Ill.",
+"p": [
+-88.598627,
+41.90809
+]
+},
+"CNW_CORTLAND_IL": {
+"name": "Cortland, Ill.",
+"p": [
+-88.689489,
+41.921417
+]
+},
+"CNW_DE_KALB_IL": {
+"name": "De Kalb, Ill.",
+"p": [
+-88.744692,
+41.929178
+]
+},
+"CNW_MALTA_IL": {
+"name": "Malta, Ill.",
+"p": [
+-88.860349,
+41.930363
+]
+},
+"CNW_CRESTON_IL": {
+"name": "Creston, Ill.",
+"p": [
+-88.964277,
+41.930513
+]
+},
+"CNW_ROCHELLE_IL": {
+"name": "Rochelle, Ill.",
+"p": [
+-89.064444,
+41.921304
+]
+},
+"CNW_ASHTON_IL": {
+"name": "Ashton, Ill.",
+"p": [
+-89.221228,
+41.865396
+]
+},
+"CNW_FRANKLIN_GROVE_IL": {
+"name": "Franklin Grove, Ill.",
+"p": [
+-89.297794,
+41.842386
+]
+},
+"CNW_NACHUSA_IL": {
+"name": "Nachusa, Ill.",
+"p": [
+-89.389526,
+41.83209
+]
+},
+"CNW_DIXON_IL": {
+"name": "Dixon, Ill.",
+"p": [
+-89.483123,
+41.832469
+]
+},
+"CNW_NELSON_IL": {
+"name": "Nelson, Ill.",
+"p": [
+-89.60354,
+41.797841
+]
+},
+"CNW_STERLING_IL": {
+"name": "Sterling, Ill.",
+"p": [
+-89.698346,
+41.786775
+]
+},
+"CNW_ROUND_GROVE_IL": {
+"name": "Round Grove, Ill.",
+"p": [
+-89.872174,
+41.784738
+]
+},
+"CNW_MORRISON_IL": {
+"name": "Morrison, Ill.",
+"p": [
+-89.965947,
+41.808146
+]
+},
+"MILW_CLINTON_IA": {
+"name": "Clinton, Iowa",
+"p": [
+-90.187969,
+41.836334
+]
+},
+"CNW_LOW_MOOR_IA": {
+"name": "Low Moor, Iowa",
+"p": [
+-90.355605,
+41.802652
+]
+},
+"CNW_DE_WITT_IA": {
+"name": "De Witt, Iowa",
+"p": [
+-90.537153,
+41.815182
+]
+},
+"CNW_GRAND_MOUND_IA": {
+"name": "Grand Mound, Iowa",
+"p": [
+-90.647536,
+41.824837
+]
+},
+"CNW_CALAMUS_IA": {
+"name": "Calamus, Iowa",
+"p": [
+-90.759975,
+41.826296
+]
+},
+"CNW_WHEATLAND_IA": {
+"name": "Wheatland, Iowa",
+"p": [
+-90.83937,
+41.830281
+]
+},
+"CNW_LOWDEN_IA": {
+"name": "Lowden, Iowa",
+"p": [
+-90.928497,
+41.856624
+]
+},
+"CNW_CLARENCE_IA": {
+"name": "Clarence, Iowa",
+"p": [
+-91.056071,
+41.889739
+]
+},
+"CNW_STANWOOD_IA": {
+"name": "Stanwood, Iowa",
+"p": [
+-91.154878,
+41.89214
+]
+},
+"CNW_MECHANICSVILLE_IA": {
+"name": "Mechanicsville, Iowa",
+"p": [
+-91.255389,
+41.902246
+]
+},
+"CNW_LISBON_IA": {
+"name": "Lisbon, Iowa",
+"p": [
+-91.384892,
+41.927924
+]
+},
+"CNW_MOUNT_VERNON_IA": {
+"name": "Mount Vernon, Iowa",
+"p": [
+-91.41207,
+41.929718
+]
+},
+"RI_CEDAR_RAPIDS_UNION_STATION_IA": {
+"name": "Cedar Rapids, Iowa",
+"p": [
+-91.663755,
+41.977352
+]
+},
+"CNW_FAIRFAX_SD": {
+"name": "Fairfax, S. Dak.",
+"p": [
+-91.78154,
+41.920506
+]
+},
+"CNW_NORWAY_IA": {
+"name": "Norway, Iowa",
+"p": [
+-91.921572,
+41.902007
+]
+},
+"CNW_WATKINS_IA": {
+"name": "Watkins, Iowa",
+"p": [
+-91.994658,
+41.890643
+]
+},
+"CNW_BLAIRSTOWN_IA": {
+"name": "Blairstown, Iowa",
+"p": [
+-92.084585,
+41.909863
+]
+},
+"CNW_LUZERNE_IA": {
+"name": "Luzerne, Iowa",
+"p": [
+-92.187489,
+41.903797
+]
+},
+"CNW_BELLE_PLAINE_IA": {
+"name": "Belle Plaine, Iowa",
+"p": [
+-92.292698,
+41.897739
+]
+},
+"CNW_CHELSEA_IA": {
+"name": "Chelsea, Iowa",
+"p": [
+-92.402571,
+41.92184
+]
+},
+"CNW_TAMA_IA": {
+"name": "Tama, Iowa",
+"p": [
+-92.578777,
+41.961571
+]
+},
+"CNW_MONTOUR_IA": {
+"name": "Montour, Iowa",
+"p": [
+-92.720559,
+41.980623
+]
+},
+"CNW_LE_GRAND_IA": {
+"name": "Le Grand, Iowa",
+"p": [
+-92.779329,
+42.000834
+]
+},
+"CNW_MARSHALLTOWN_IA": {
+"name": "Marshalltown, Iowa",
+"p": [
+-92.907637,
+42.043121
+]
+},
+"CNW_LAMOILLE_IA": {
+"name": "Lamoille, Iowa",
+"p": [
+-93.038002,
+42.029198
+]
+},
+"CNW_STATE_CENTER_IA": {
+"name": "State Center, Iowa",
+"p": [
+-93.162895,
+42.017179
+]
+},
+"CNW_COLO_IA": {
+"name": "Colo, Iowa",
+"p": [
+-93.314323,
+42.019004
+]
+},
+"CNW_NEVADA_IA": {
+"name": "Nevada, Iowa",
+"p": [
+-93.452723,
+42.025748
+]
+},
+"CNW_AMES_IA": {
+"name": "Ames, Iowa",
+"p": [
+-93.626277,
+42.033154
+]
+},
+"CNW_ONTARIO_IA": {
+"name": "Ontario, Iowa",
+"p": [
+-93.677422,
+42.036989
+]
+},
+"CNW_JORDAN_IA": {
+"name": "Jordan, Iowa",
+"p": [
+-93.739257,
+42.04379
+]
+},
+"CNW_BOONE_IA": {
+"name": "Boone, Iowa",
+"p": [
+-93.880021,
+42.065303
+]
+},
+"CNW_OGDEN_IA": {
+"name": "Ogden, Iowa",
+"p": [
+-94.02752,
+42.039693
+]
+},
+"CNW_BEAVER_IA": {
+"name": "Beaver, Iowa",
+"p": [
+-94.146375,
+42.035655
+]
+},
+"CNW_GRAND_JUNCTION_IA": {
+"name": "Grand Junction, Iowa",
+"p": [
+-94.241537,
+42.032273
+]
+},
+"CNW_JEFFERSON_IA": {
+"name": "Jefferson, Iowa",
+"p": [
+-94.378271,
+42.02217
+]
+},
+"CNW_SCRANTON_IA": {
+"name": "Scranton, Iowa",
+"p": [
+-94.546077,
+42.01913
+]
+},
+"CNW_RALSTON_IA": {
+"name": "Ralston, Iowa",
+"p": [
+-94.63496,
+42.040075
+]
+},
+"CNW_GLIDDEN_IA": {
+"name": "Glidden, Iowa",
+"p": [
+-94.728744,
+42.055186
+]
+},
+"CNW_ARCADIA_IA": {
+"name": "Arcadia, Iowa",
+"p": [
+-95.039621,
+42.078437
+]
+},
+"CNW_WEST_SIDE_IA": {
+"name": "West Side, Iowa",
+"p": [
+-95.096814,
+42.075718
+]
+},
+"CNW_VAIL_IA": {
+"name": "Vail, Iowa",
+"p": [
+-95.199422,
+42.0594
+]
+},
+"CNW_DENISON_IA": {
+"name": "Denison, Iowa",
+"p": [
+-95.354017,
+42.010752
+]
+},
+"CNW_ARION_IA": {
+"name": "Arion, Iowa",
+"p": [
+-95.464903,
+41.946601
+]
+},
+"CNW_DOW_CITY_IA": {
+"name": "Dow City, Iowa",
+"p": [
+-95.497397,
+41.930289
+]
+},
+"CNW_DUNLAP_IA": {
+"name": "Dunlap, Iowa",
+"p": [
+-95.603897,
+41.855718
+]
+},
+"CNW_WOODBINE_IA": {
+"name": "Woodbine, Iowa",
+"p": [
+-95.699663,
+41.737526
+]
+},
+"CNW_LOGAN_IA": {
+"name": "Logan, Iowa",
+"p": [
+-95.785188,
+41.640744
+]
+},
+"CNW_LOVELAND_IA": {
+"name": "Loveland, Iowa",
+"p": [
+-95.895626,
+41.501427
+]
+},
+"CNW_HONEY_CREEK_IA": {
+"name": "Honey Creek, Iowa",
+"p": [
+-95.868564,
+41.43038
+]
+},
+"CNW_CRESCENT_IA": {
+"name": "Crescent, Iowa",
+"p": [
+-95.879914,
+41.355673
+]
+},
+"CNW_COUNCIL_BLUFFS_IA": {
+"name": "Council Bluffs, Iowa",
+"p": [
+-95.860742,
+41.261875
+]
+},
+"MILW_OMAHA_NE": {
+"name": "Omaha, Nebr.",
+"p": [
+-95.928703,
+41.25119
+]
+},
+"GN_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.267977,
+44.986012
+]
+},
+"CP_ST_PAUL": {
+"name": "St. Paul, Minn.",
+"p": [
+-93.084992,
+44.947033
+]
+},
+"CNW_MENDOTA_MN": {
+"name": "Mendota, Minn.",
+"p": [
+-93.165799,
+44.888341
+]
+},
+"CNW_SAVAGE_MN": {
+"name": "Savage, Minn.",
+"p": [
+-93.33671,
+44.779474
+]
+},
+"CNW_SHAKOPEE_MN": {
+"name": "Shakopee, Minn.",
+"p": [
+-93.527305,
+44.797437
+]
+},
+"CNW_MERRIAM_MN": {
+"name": "Merriam, Minn.",
+"p": [
+-93.593644,
+44.73694
+]
+},
+"CNW_MUDBADEN_MN": {
+"name": "Mudbaden, Minn.",
+"p": [
+-93.61978,
+44.69055
+]
+},
+"CNW_JORDAN_MN": {
+"name": "Jordan, Minn.",
+"p": [
+-93.639525,
+44.673673
+]
+},
+"CNW_BELLE_PLAINE_MN": {
+"name": "Belle Plaine, Minn.",
+"p": [
+-93.768602,
+44.628965
+]
+},
+"CNW_BLAKELEY_MN": {
+"name": "Blakeley, Minn.",
+"p": [
+-93.854738,
+44.610422
+]
+},
+"CNW_HENDERSON_MN": {
+"name": "Henderson, Minn.",
+"p": [
+-93.884271,
+44.524059
+]
+},
+"CNW_LE_SUEUR_MN": {
+"name": "Le Sueur, Minn.",
+"p": [
+-93.916162,
+44.462203
+]
+},
+"CNW_OTTAWA_MN": {
+"name": "Ottawa, Minn.",
+"p": [
+-93.944425,
+44.378103
+]
+},
+"CNW_ST_PETER_MN": {
+"name": "St. Peter, Minn.",
+"p": [
+-93.949668,
+44.322036
+]
+},
+"CNW_KASOTA_MN": {
+"name": "Kasota, Minn.",
+"p": [
+-93.968037,
+44.293471
+]
+},
+"MILW_MANKATO_MN": {
+"name": "Mankato, Minn.",
+"p": [
+-94.014721,
+44.163817
+]
+},
+"CNW_LAKE_CRYSTAL_MN": {
+"name": "Lake Crystal, Minn.",
+"p": [
+-94.224058,
+44.103235
+]
+},
+"CNW_MADELIA_MN": {
+"name": "Madelia, Minn.",
+"p": [
+-94.420795,
+44.053688
+]
+},
+"CNW_GROGAN_MN": {
+"name": "Grogan, Minn.",
+"p": [
+-94.535237,
+44.017093
+]
+},
+"CNW_ST_JAMES_MN": {
+"name": "St. James, Minn.",
+"p": [
+-94.627669,
+43.983307
+]
+},
+"CNW_BUTTERFIELD_MN": {
+"name": "Butterfield, Minn.",
+"p": [
+-94.793872,
+43.957606
+]
+},
+"CNW_MOUNTAIN_LAKE_MN": {
+"name": "Mountain Lake, Minn.",
+"p": [
+-94.928664,
+43.937214
+]
+},
+"CNW_BINGHAM_LAKE_MN": {
+"name": "Bingham Lake, Minn.",
+"p": [
+-95.045001,
+43.905894
+]
+},
+"CNW_WINDOM_MN": {
+"name": "Windom, Minn.",
+"p": [
+-95.113585,
+43.866375
+]
+},
+"CNW_WILDER_MN": {
+"name": "Wilder, Minn.",
+"p": [
+-95.197587,
+43.82467
+]
+},
+"CNW_HERON_LAKE_MN": {
+"name": "Heron Lake, Minn.",
+"p": [
+-95.321161,
+43.795624
+]
+},
+"CNW_MILOMA_MN": {
+"name": "Miloma, Minn.",
+"p": [
+-95.369662,
+43.76419
+]
+},
+"CNW_BREWSTER_MN": {
+"name": "Brewster, Minn.",
+"p": [
+-95.470374,
+43.698906
+]
+},
+"CNW_WORTHINGTON_MN": {
+"name": "Worthington, Minn.",
+"p": [
+-95.594863,
+43.617926
+]
+},
+"CNW_SIBLEY_IA": {
+"name": "Sibley, Iowa",
+"p": [
+-95.753203,
+43.399181
+]
+},
+"CNW_SHELDON_IA": {
+"name": "Sheldon, Iowa",
+"p": [
+-95.85772,
+43.181142
+]
+},
+"CNW_HOSPERS_IA": {
+"name": "Hospers, Iowa",
+"p": [
+-95.906945,
+43.073165
+]
+},
+"CNW_ALTON_IA": {
+"name": "Alton, Iowa",
+"p": [
+-96.007518,
+42.987131
+]
+},
+"CNW_LE_MARS_IA": {
+"name": "Le Mars, Iowa",
+"p": [
+-96.164068,
+42.793349
+]
+},
+"CNW_DELFT_MN": {
+"name": "Delft, Minn.",
+"p": [
+-95.09198,
+43.985876
+]
+},
+"CNW_JEFFERS_MN": {
+"name": "Jeffers, Minn.",
+"p": [
+-95.195262,
+44.054678
+]
+},
+"CNW_STORDEN_MN": {
+"name": "Storden, Minn.",
+"p": [
+-95.320624,
+44.039831
+]
+},
+"CNW_WESTBROOK_MN": {
+"name": "Westbrook, Minn.",
+"p": [
+-95.436364,
+44.039611
+]
+},
+"CNW_DOVRAY_MN": {
+"name": "Dovray, Minn.",
+"p": [
+-95.5537,
+44.05376
+]
+},
+"CNW_CURRIE_MN": {
+"name": "Currie, Minn.",
+"p": [
+-95.674535,
+44.076643
+]
+},
+"CNW_DUNDEE_MN": {
+"name": "Dundee, Minn.",
+"p": [
+-95.466739,
+43.846064
+]
+},
+"CNW_AVOCA_MN": {
+"name": "Avoca, Minn.",
+"p": [
+-95.6428,
+43.948779
+]
+},
+"CNW_SLAYTON_MN": {
+"name": "Slayton, Minn.",
+"p": [
+-95.754757,
+43.989298
+]
+},
+"CNW_HADLEY_MN": {
+"name": "Hadley, Minn.",
+"p": [
+-95.853962,
+44.003036
+]
+},
+"CNW_LAKE_WILSON_MN": {
+"name": "Lake Wilson, Minn.",
+"p": [
+-95.95346,
+43.996714
+]
+},
+"CNW_WOODSTOCK_MN": {
+"name": "Woodstock, Minn.",
+"p": [
+-96.103183,
+44.011246
+]
+},
+"CNW_PIPESTONE_MN": {
+"name": "Pipestone, Minn.",
+"p": [
+-96.315942,
+44.002755
+]
+},
+"CNW_LEWISVILLE_MN": {
+"name": "Lewisville, Minn.",
+"p": [
+-94.439077,
+43.921936
+]
+},
+"CNW_TRUMAN_MN": {
+"name": "Truman, Minn.",
+"p": [
+-94.438829,
+43.827302
+]
+},
+"CNW_NORTHROP_MN": {
+"name": "Northrop, Minn.",
+"p": [
+-94.4386,
+43.734978
+]
+},
+"CNW_FAIRMONT_MN": {
+"name": "Fairmont, Minn.",
+"p": [
+-94.462532,
+43.657984
+]
+},
+"CNW_RUSHMORE_MN": {
+"name": "Rushmore, Minn.",
+"p": [
+-95.799761,
+43.617756
+]
+},
+"CNW_ADRIAN_MN": {
+"name": "Adrian, Minn.",
+"p": [
+-95.931819,
+43.636606
+]
+},
+"CNW_MAGNOLIA_MN": {
+"name": "Magnolia, Minn.",
+"p": [
+-96.08117,
+43.643489
+]
+},
+"CNW_LUVERNE_MN": {
+"name": "Luverne, Minn.",
+"p": [
+-96.212173,
+43.65162
+]
+},
+"CNW_BEAVER_CREEK_MN": {
+"name": "Beaver Creek, Minn.",
+"p": [
+-96.36798,
+43.612943
+]
+},
+"CNW_MANLEY_MN": {
+"name": "Manley, Minn.",
+"p": [
+-96.434421,
+43.589719
+]
+},
+"CNW_VALLEY_SPRINGS_SD": {
+"name": "Valley Springs, S. Dak.",
+"p": [
+-96.467807,
+43.583261
+]
+},
+"CNW_BRANDON_SD": {
+"name": "Brandon, S. Dak.",
+"p": [
+-96.595369,
+43.596877
+]
+},
+"CNW_SIOUX_FALLS_SD": {
+"name": "Sioux Falls, S. Dak.",
+"p": [
+-96.730003,
+43.539508
+]
+},
+"CNW_ELLIS_SD": {
+"name": "Ellis, S. Dak.",
+"p": [
+-96.839793,
+43.56493
+]
+},
+"CNW_HARTFORD_SD": {
+"name": "Hartford, S. Dak.",
+"p": [
+-96.943246,
+43.620838
+]
+},
+"CNW_HUMBOLDT_SD": {
+"name": "Humboldt, S. Dak.",
+"p": [
+-97.07395,
+43.645872
+]
+},
+"CNW_MONTROSE_SD": {
+"name": "Montrose, S. Dak.",
+"p": [
+-97.182401,
+43.70093
+]
+},
+"CNW_SALEM_SD": {
+"name": "Salem, S. Dak.",
+"p": [
+-97.389751,
+43.724249
+]
+},
+"CNW_SPENCER_SD": {
+"name": "Spencer, S. Dak.",
+"p": [
+-97.580997,
+43.723948
+]
+},
+"CNW_FARMER_SD": {
+"name": "Farmer, S. Dak.",
+"p": [
+-97.687785,
+43.723867
+]
+},
+"CNW_FULTON_SD": {
+"name": "Fulton, S. Dak.",
+"p": [
+-97.824338,
+43.724247
+]
+},
+"CNW_MITCHELL_SD": {
+"name": "Mitchell, S. Dak.",
+"p": [
+-98.030194,
+43.716565
+]
+},
+"CNW_KELLEY_IA": {
+"name": "Kelley, Iowa",
+"p": [
+-93.66383,
+41.949791
+]
+},
+"CNW_SLATER_IA": {
+"name": "Slater, Iowa",
+"p": [
+-93.688856,
+41.879898
+]
+},
+"CNW_SHELDAHL_IA": {
+"name": "Sheldahl, Iowa",
+"p": [
+-93.696067,
+41.861379
+]
+},
+"CNW_POLK_CITY_JUNCTION_IA": {
+"name": "Polk City Junction, Iowa",
+"p": [
+-93.697186,
+41.800403
+]
+},
+"CNW_ANKENY_IA": {
+"name": "Ankeny, Iowa",
+"p": [
+-93.606972,
+41.728581
+]
+},
+"CNW_SAYLOR_IA": {
+"name": "Saylor, Iowa",
+"p": [
+-93.596177,
+41.675302
+]
+},
+"CNW_DES_MOINES_IA": {
+"name": "Des Moines, Iowa",
+"p": [
+-93.611818,
+41.601208
+]
+},
+"CNW_EVANSTON_IL": {
+"name": "Evanston, Ill.",
+"p": [
+-87.683835,
+42.046558
+]
+},
+"CNW_WINNETKA_IL": {
+"name": "Winnetka, Ill.",
+"p": [
+-87.735048,
+42.108011
+]
+},
+"CNW_HIGHLAND_PARK_IL": {
+"name": "Highland Park, Ill.",
+"p": [
+-87.797191,
+42.182579
+]
+},
+"CNW_LAKE_FOREST_IL": {
+"name": "Lake Forest, Ill.",
+"p": [
+-87.841708,
+42.258676
+]
+},
+"CNW_WAUKEGAN_IL": {
+"name": "Waukegan, Ill.",
+"p": [
+-87.827925,
+42.362335
+]
+},
+"CNW_KENOSHA_WI": {
+"name": "Kenosha, Wis.",
+"p": [
+-87.826141,
+42.585171
+]
+},
+"CNW_RACINE_WI": {
+"name": "Racine, Wis.",
+"p": [
+-87.796713,
+42.724854
+]
+},
+"CNW_MILWAUKEE_WI": {
+"name": "Milwaukee, Wis.",
+"p": [
+-87.899028,
+43.039235
+]
+},
+"CNW_BUTLER_WI": {
+"name": "Butler, Wis.",
+"p": [
+-88.094356,
+43.124893
+]
+},
+"CNW_MAPLETON_WI": {
+"name": "Mapleton, Wis.",
+"p": [
+-88.462438,
+43.178456
+]
+},
+"CNW_ASHIPPUN_WI": {
+"name": "Ashippun, Wis.",
+"p": [
+-88.518807,
+43.213755
+]
+},
+"CNW_LEBANON_WI": {
+"name": "Lebanon, Wis.",
+"p": [
+-88.625053,
+43.257828
+]
+},
+"CNW_CLYMAN_JUNCTION_WI": {
+"name": "Clyman Junction, Wis.",
+"p": [
+-88.717221,
+43.32528
+]
+},
+"CNW_NORTH_LOWELL_WI": {
+"name": "North Lowell, Wis.",
+"p": [
+-88.798039,
+43.372235
+]
+},
+"CNW_SOUTH_BEAVER_DAM_WI": {
+"name": "South Beaver Dam, Wis.",
+"p": [
+-88.884774,
+43.440178
+]
+},
+"CNW_SOUTH_RANDOLPH_WI": {
+"name": "South Randolph, Wis.",
+"p": [
+-89.001792,
+43.512912
+]
+},
+"CNW_FRIESLAND_WI": {
+"name": "Friesland, Wis.",
+"p": [
+-89.066149,
+43.590643
+]
+},
+"CNW_ENGLE_WI": {
+"name": "Engle, Wis.",
+"p": [
+-89.164969,
+43.635306
+]
+},
+"CNW_DALTON_WI": {
+"name": "Dalton, Wis.",
+"p": [
+-89.214503,
+43.657632
+]
+},
+"CNW_GLENOAK_WI": {
+"name": "Glenoak, Wis.",
+"p": [
+-89.372868,
+43.745175
+]
+},
+"CNW_OXFORD_WI": {
+"name": "Oxford, Wis.",
+"p": [
+-89.572082,
+43.783391
+]
+},
+"CNW_BROOKS_WI": {
+"name": "Brooks, Wis.",
+"p": [
+-89.64809,
+43.833192
+]
+},
+"CNW_GRAND_MARSH_WI": {
+"name": "Grand Marsh, Wis.",
+"p": [
+-89.713317,
+43.891157
+]
+},
+"CNW_ADAMS_WI": {
+"name": "Adams, Wis.",
+"p": [
+-89.820273,
+43.951754
+]
+},
+"CNW_WYEVILLE_WI": {
+"name": "Wyeville, Wis.",
+"p": [
+-90.380526,
+44.025929
+]
+},
+"CNW_MERRILLAN_WI": {
+"name": "Merrillan, Wis.",
+"p": [
+-90.840402,
+44.451932
+]
+},
+"CNW_ALTOONA_WI": {
+"name": "Altoona, Wis.",
+"p": [
+-91.441165,
+44.809257
+]
+},
+"CNW_EAU_CLAIRE_WI": {
+"name": "Eau Claire, Wis.",
+"p": [
+-91.487533,
+44.815324
+]
+},
+"CNW_MENOMONIE_JUNCTION_WI": {
+"name": "Menomonie Junction, Wis.",
+"p": [
+-91.930341,
+44.915678
+]
+},
+"CNW_HUDSON_WI": {
+"name": "Hudson, Wis.",
+"p": [
+-92.758119,
+44.974113
+]
+},
+"CNW_MADISON_WI": {
+"name": "Madison, Wis.",
+"p": [
+-89.385467,
+43.067508
+]
+},
+"CNW_WAUNAKEE_WI": {
+"name": "Waunakee, Wis.",
+"p": [
+-89.455191,
+43.192176
+]
+},
+"CNW_DANE_WI": {
+"name": "Dane, Wis.",
+"p": [
+-89.498251,
+43.249764
+]
+},
+"CNW_LODI_WI": {
+"name": "Lodi, Wis.",
+"p": [
+-89.530451,
+43.312695
+]
+},
+"CNW_OKEE_WI": {
+"name": "Okee, Wis.",
+"p": [
+-89.581341,
+43.355657
+]
+},
+"CNW_MERRIMAC_WI": {
+"name": "Merrimac, Wis.",
+"p": [
+-89.626233,
+43.373278
+]
+},
+"CNW_DEVILS_LAKE_WI": {
+"name": "Devils Lake, Wis.",
+"p": [
+-89.728041,
+43.426591
+]
+},
+"CNW_BARABOO_WI": {
+"name": "Baraboo, Wis.",
+"p": [
+-89.74555,
+43.465364
+]
+},
+"CNW_NORTH_FREEDOM_WI": {
+"name": "North Freedom, Wis.",
+"p": [
+-89.866939,
+43.462306
+]
+},
+"CNW_ROCK_SPRINGS_WI": {
+"name": "Rock Springs, Wis.",
+"p": [
+-89.91565,
+43.480023
+]
+},
+"CNW_REEDSBURG_WI": {
+"name": "Reedsburg, Wis.",
+"p": [
+-90.006148,
+43.529285
+]
+},
+"CNW_LA_VALLE_WI": {
+"name": "La Valle, Wis.",
+"p": [
+-90.132332,
+43.582955
+]
+},
+"CNW_WONEWOC_WI": {
+"name": "Wonewoc, Wis.",
+"p": [
+-90.22391,
+43.653248
+]
+},
+"CNW_UNION_CENTER_WI": {
+"name": "Union Center, Wis.",
+"p": [
+-90.263042,
+43.683504
+]
+},
+"CNW_ELROY_WI": {
+"name": "Elroy, Wis.",
+"p": [
+-90.271542,
+43.741127
+]
+},
+"CNW_CAMP_DOUGLAS_WI": {
+"name": "Camp Douglas, Wis.",
+"p": [
+-90.269762,
+43.923626
+]
+},
+"CNW_VALLEY_JUNCTION_WI": {
+"name": "Valley Junction, Wis.",
+"p": [
+-90.413644,
+44.054265
+]
+},
+"CNW_WARREN_WI": {
+"name": "Warren, Wis.",
+"p": [
+-90.499591,
+44.130968
+]
+},
+"CNW_MILLSTON_WI": {
+"name": "Millston, Wis.",
+"p": [
+-90.641805,
+44.190642
+]
+},
+"CNW_BLACK_RIVER_FALLS_WI": {
+"name": "Black River Falls, Wis.",
+"p": [
+-90.800678,
+44.28083
+]
+},
+"CNW_HUMBIRD_WI": {
+"name": "Humbird, Wis.",
+"p": [
+-90.888302,
+44.527835
+]
+},
+"CNW_FAIRCHILD_WI": {
+"name": "Fairchild, Wis.",
+"p": [
+-90.962371,
+44.600405
+]
+},
+"CNW_AUGUSTA_WI": {
+"name": "Augusta, Wis.",
+"p": [
+-91.123684,
+44.675524
+]
+},
+"CNW_FALL_CREEK_WI": {
+"name": "Fall Creek, Wis.",
+"p": [
+-91.275951,
+44.765202
+]
+},
+"CNW_TRUAX_WI": {
+"name": "Truax, Wis.",
+"p": [
+-91.56411,
+44.847392
+]
+},
+"CNW_ELK_MOUND_WI": {
+"name": "Elk Mound, Wis.",
+"p": [
+-91.691185,
+44.873704
+]
+},
+"CNW_RUSK_WI": {
+"name": "Rusk, Wis.",
+"p": [
+-91.834526,
+44.908133
+]
+},
+"CNW_KNAPP_WI": {
+"name": "Knapp, Wis.",
+"p": [
+-92.089489,
+44.954788
+]
+},
+"CNW_WILSON_WI": {
+"name": "Wilson, Wis.",
+"p": [
+-92.179064,
+44.952565
+]
+},
+"CNW_WOODVILLE_WI": {
+"name": "Woodville, Wis.",
+"p": [
+-92.291644,
+44.953087
+]
+},
+"CNW_BALDWIN_WI": {
+"name": "Baldwin, Wis.",
+"p": [
+-92.370286,
+44.967511
+]
+},
+"CNW_HAMMOND_WI": {
+"name": "Hammond, Wis.",
+"p": [
+-92.441556,
+44.972892
+]
+},
+"CNW_ROBERTS_WI": {
+"name": "Roberts, Wis.",
+"p": [
+-92.561774,
+44.98532
+]
+},
+"CNW_NORTHLINE_WI": {
+"name": "Northline, Wis.",
+"p": [
+-92.722473,
+44.988078
+]
+},
+"CNW_LAKE_ELMO_MN": {
+"name": "Lake Elmo, Minn.",
+"p": [
+-92.880063,
+44.998481
+]
+},
+"CNW_MENOMONIE_WI": {
+"name": "Menomonie, Wis.",
+"p": [
+-91.933365,
+44.875759
+]
+},
+"CNW_SPRING_VALLEY_WI": {
+"name": "Spring Valley, Wis.",
+"p": [
+-92.239444,
+44.845111
+]
+},
+"CNW_OSSEO_WI": {
+"name": "Osseo, Wis.",
+"p": [
+-91.231393,
+44.577808
+]
+},
+"CNW_ELEVA_WI": {
+"name": "Eleva, Wis.",
+"p": [
+-91.47177,
+44.572936
+]
+},
+"CNW_MONDOVI_WI": {
+"name": "Mondovi, Wis.",
+"p": [
+-91.667464,
+44.563101
+]
+},
+"CNW_JANESVILLE_WI": {
+"name": "Janesville, Wis.",
+"p": [
+-89.027993,
+42.685101
+]
+},
+"CNW_MILTON_JUNCTION_WI": {
+"name": "Milton Junction, Wis.",
+"p": [
+-88.962279,
+42.784296
+]
+},
+"CNW_FORT_ATKINSON_WI": {
+"name": "Fort Atkinson, Wis.",
+"p": [
+-88.839172,
+42.929648
+]
+},
+"CNW_JEFFERSON_WI": {
+"name": "Jefferson, Wis.",
+"p": [
+-88.808539,
+43.005616
+]
+},
+"CNW_JEFFERSON_JUNCTION_WI": {
+"name": "Jefferson Junction, Wis.",
+"p": [
+-88.789907,
+43.03696
+]
+},
+"CNW_JOHNSON_CREEK_WI": {
+"name": "Johnson Creek, Wis.",
+"p": [
+-88.775642,
+43.077452
+]
+},
+"CNW_WATERTOWN_WI": {
+"name": "Watertown, Wis.",
+"p": [
+-88.734596,
+43.195082
+]
+},
+"CNW_CLYMAN_WI": {
+"name": "Clyman, Wis.",
+"p": [
+-88.719944,
+43.309344
+]
+},
+"CNW_JUNEAU_WI": {
+"name": "Juneau, Wis.",
+"p": [
+-88.698322,
+43.407337
+]
+},
+"CNW_MINNESOTA_JUNCTION_WI": {
+"name": "Minnesota Junction, Wis.",
+"p": [
+-88.697067,
+43.452795
+]
+},
+"CNW_BURNETT_WI": {
+"name": "Burnett, Wis.",
+"p": [
+-88.705955,
+43.507084
+]
+},
+"CNW_EAST_WAUPUN_WI": {
+"name": "East Waupun, Wis.",
+"p": [
+-88.686319,
+43.624894
+]
+},
+"CNW_OAK_CENTER_WI": {
+"name": "Oak Center, Wis.",
+"p": [
+-88.600079,
+43.661186
+]
+},
+"CNW_OAKFIELD_WI": {
+"name": "Oakfield, Wis.",
+"p": [
+-88.547559,
+43.686004
+]
+},
+"CNW_FOND_DU_LAC_WI": {
+"name": "Fond du Lac, Wis.",
+"p": [
+-88.454355,
+43.77543
+]
+},
+"CNW_BAYPORT_MN": {
+"name": "Bayport, Minn.",
+"p": [
+-92.777687,
+45.021219
+]
+},
+"MILW_STILLWATER_MN": {
+"name": "Stillwater, Minn.",
+"p": [
+-92.806187,
+45.06103
+]
+},
+"CNW_HUDSON_CITY_WI": {
+"name": "Hudson City, Wis.",
+"p": [
+-92.752828,
+44.964683
+]
+},
+"CNW_RIVER_FALLS_WI": {
+"name": "River Falls, Wis.",
+"p": [
+-92.625711,
+44.861247
+]
+},
+"CNW_BELDENVILLE_WI": {
+"name": "Beldenville, Wis.",
+"p": [
+-92.520877,
+44.773749
+]
+},
+"CNW_ELLSWORTH_WI": {
+"name": "Ellsworth, Wis.",
+"p": [
+-92.470712,
+44.739811
+]
+},
+"CNW_CHIPPEWA_FALLS_WI": {
+"name": "Chippewa Falls, Wis.",
+"p": [
+-91.381631,
+44.938869
+]
+},
+"CNW_EAGLE_POINT_WI": {
+"name": "Eagle Point, Wis.",
+"p": [
+-91.398271,
+45.038131
+]
+},
+"CNW_BLOOMER_WI": {
+"name": "Bloomer, Wis.",
+"p": [
+-91.4853,
+45.101683
+]
+},
+"CNW_NEW_AUBURN_WI": {
+"name": "New Auburn, Wis.",
+"p": [
+-91.582876,
+45.228825
+]
+},
+"CNW_CHETEK_WI": {
+"name": "Chetek, Wis.",
+"p": [
+-91.65326,
+45.312446
+]
+},
+"CNW_CAMERON_WI": {
+"name": "Cameron, Wis.",
+"p": [
+-91.744071,
+45.408847
+]
+},
+"CNW_RICE_LAKE_WI": {
+"name": "Rice Lake, Wis.",
+"p": [
+-91.739226,
+45.505927
+]
+},
+"CNW_TUSCOBIA_WI": {
+"name": "Tuscobia, Wis.",
+"p": [
+-91.759204,
+45.569986
+]
+},
+"CNW_HAUGEN_WI": {
+"name": "Haugen, Wis.",
+"p": [
+-91.774651,
+45.607423
+]
+},
+"CNW_SARONA_WI": {
+"name": "Sarona, Wis.",
+"p": [
+-91.807119,
+45.708257
+]
+},
+"CNW_SPOONER_WI": {
+"name": "Spooner, Wis.",
+"p": [
+-91.888629,
+45.822357
+]
+},
+"CNW_TREGO_WI": {
+"name": "Trego, Wis.",
+"p": [
+-91.821668,
+45.9002
+]
+},
+"CNW_LAMPSON_WI": {
+"name": "Lampson, Wis.",
+"p": [
+-91.818379,
+45.983602
+]
+},
+"CNW_MINONG_WI": {
+"name": "Minong, Wis.",
+"p": [
+-91.824621,
+46.099626
+]
+},
+"CNW_WASCOTT_WI": {
+"name": "Wascott, Wis.",
+"p": [
+-91.799768,
+46.172171
+]
+},
+"CNW_GORDON_WI": {
+"name": "Gordon, Wis.",
+"p": [
+-91.798708,
+46.247135
+]
+},
+"CNW_SOLON_SPRINGS_WI": {
+"name": "Solon Springs, Wis.",
+"p": [
+-91.82013,
+46.353054
+]
+},
+"CNW_BENNETT_WI": {
+"name": "Bennett, Wis.",
+"p": [
+-91.851253,
+46.454552
+]
+},
+"CNW_HAWTHORNE_WI": {
+"name": "Hawthorne, Wis.",
+"p": [
+-91.860471,
+46.503213
+]
+},
+"CNW_HINES_WI": {
+"name": "Hines, Wis.",
+"p": [
+-91.90995,
+46.54517
+]
+},
+"CNW_SOUTH_RANGE_WI": {
+"name": "South Range, Wis.",
+"p": [
+-91.983806,
+46.60761
+]
+},
+"CNW_ITASCA_WI": {
+"name": "Itasca, Wis.",
+"p": [
+-92.010472,
+46.675604
+]
+},
+"CNW_SUPERIOR_EAST_END_WI": {
+"name": "Superior East End, Wis.",
+"p": [
+-92.056904,
+46.704352
+]
+},
+"CNW_SUPERIOR_WI": {
+"name": "Superior, Wis.",
+"p": [
+-92.104355,
+46.728605
+]
+},
+"CNW_DULUTH_MN": {
+"name": "Duluth, Minn.",
+"p": [
+-92.114523,
+46.771205
+]
+},
+"CNW_EARL_WI": {
+"name": "Earl, Wis.",
+"p": [
+-91.760685,
+45.910072
+]
+},
+"CNW_SPRING_BROOK_WI": {
+"name": "Spring Brook, Wis.",
+"p": [
+-91.688997,
+45.947251
+]
+},
+"CNW_HAYWARD_WI": {
+"name": "Hayward, Wis.",
+"p": [
+-91.484393,
+46.012039
+]
+},
+"CNW_SEELEY_WI": {
+"name": "Seeley, Wis.",
+"p": [
+-91.349132,
+46.130634
+]
+},
+"CNW_LEONARDS_WI": {
+"name": "Leonards, Wis.",
+"p": [
+-91.316221,
+46.179877
+]
+},
+"CNW_CABLE_WI": {
+"name": "Cable, Wis.",
+"p": [
+-91.294334,
+46.207528
+]
+},
+"CNW_LAKE_OWEN_WI": {
+"name": "Lake Owen, Wis.",
+"p": [
+-91.255062,
+46.267582
+]
+},
+"CNW_DRUMMOND_WI": {
+"name": "Drummond, Wis.",
+"p": [
+-91.258858,
+46.3368
+]
+},
+"CNW_SWEDEN_WI": {
+"name": "Sweden, Wis.",
+"p": [
+-91.17643,
+46.362586
+]
+},
+"CNW_GRAND_VIEW_WI": {
+"name": "Grand View, Wis.",
+"p": [
+-91.106344,
+46.3703
+]
+},
+"CNW_MASON_WI": {
+"name": "Mason, Wis.",
+"p": [
+-91.06231,
+46.436101
+]
+},
+"CNW_BENOIT_WI": {
+"name": "Benoit, Wis.",
+"p": [
+-91.077266,
+46.503842
+]
+},
+"CNW_ASHLAND_JUNCTION_WI": {
+"name": "Ashland Junction, Wis.",
+"p": [
+-90.973229,
+46.573367
+]
+},
+"CNW_ASHLAND_WI": {
+"name": "Ashland, Wis.",
+"p": [
+-90.885209,
+46.59319
+]
+},
+"CNW_NORMA_WI": {
+"name": "Norma, Wis.",
+"p": [
+-91.361852,
+44.962985
+]
+},
+"CNW_ANSON_WI": {
+"name": "Anson, Wis.",
+"p": [
+-91.331488,
+44.992579
+]
+},
+"CNW_JIM_FALLS_WI": {
+"name": "Jim Falls, Wis.",
+"p": [
+-91.269242,
+45.049305
+]
+},
+"CNW_CORNELL_WI": {
+"name": "Cornell, Wis.",
+"p": [
+-91.15264,
+45.166691
+]
+},
+"CNW_BRILL_WI": {
+"name": "Brill, Wis.",
+"p": [
+-91.672885,
+45.60285
+]
+},
+"CNW_BIRCHWOOD_WI": {
+"name": "Birchwood, Wis.",
+"p": [
+-91.553921,
+45.658507
+]
+},
+"CNW_YARNELL_WI": {
+"name": "Yarnell, Wis.",
+"p": [
+-91.418244,
+45.729807
+]
+},
+"CNW_LEMINGTON_WI": {
+"name": "Lemington, Wis.",
+"p": [
+-91.35376,
+45.754577
+]
+},
+"CNW_COUDERAY_WI": {
+"name": "Couderay, Wis.",
+"p": [
+-91.305017,
+45.7953
+]
+},
+"CNW_RADISSON_WI": {
+"name": "Radisson, Wis.",
+"p": [
+-91.217304,
+45.769428
+]
+},
+"CNW_OJIBWA_WI": {
+"name": "Ojibwa, Wis.",
+"p": [
+-91.113147,
+45.798929
+]
+},
+"CNW_WINTER_WI": {
+"name": "Winter, Wis.",
+"p": [
+-91.009042,
+45.823439
+]
+},
+"CNW_LORETTA_WI": {
+"name": "Loretta, Wis.",
+"p": [
+-90.849817,
+45.88555
+]
+},
+"CNW_PARK_FALLS_WI": {
+"name": "Park Falls, Wis.",
+"p": [
+-90.453962,
+45.937683
+]
+},
+"CNW_CLYBOURN_IL": {
+"name": "Clybourn, Ill.",
+"p": [
+-87.668253,
+41.916871
+]
+},
+"CNW_JEFFERSON_PARK_IL": {
+"name": "Jefferson Park, Ill.",
+"p": [
+-87.764664,
+41.972191
+]
+},
+"CNW_PARK_RIDGE_IL": {
+"name": "Park Ridge, Ill.",
+"p": [
+-87.838132,
+42.013754
+]
+},
+"CNW_BARRINGTON_IL": {
+"name": "Barrington, Ill.",
+"p": [
+-88.136208,
+42.154932
+]
+},
+"CNW_CRYSTAL_LAKE_IL": {
+"name": "Crystal Lake, Ill.",
+"p": [
+-88.315565,
+42.241457
+]
+},
+"CNW_RIDGEFIELD_IL": {
+"name": "Ridgefield, Ill.",
+"p": [
+-88.358487,
+42.266207
+]
+},
+"CNW_WOODSTOCK_IL": {
+"name": "Woodstock, Ill.",
+"p": [
+-88.446094,
+42.315789
+]
+},
+"CNW_HARTLAND_IL": {
+"name": "Hartland, Ill.",
+"p": [
+-88.506903,
+42.361626
+]
+},
+"CNW_HARVARD_IL": {
+"name": "Harvard, Ill.",
+"p": [
+-88.616275,
+42.419014
+]
+},
+"CNW_CAPRON_IL": {
+"name": "Capron, Ill.",
+"p": [
+-88.739449,
+42.39872
+]
+},
+"CNW_POPLAR_GROVE_IL": {
+"name": "Poplar Grove, Ill.",
+"p": [
+-88.824812,
+42.366852
+]
+},
+"CNW_CALEDONIA_IL": {
+"name": "Caledonia, Ill.",
+"p": [
+-88.893767,
+42.370764
+]
+},
+"CNW_BELOIT_WI": {
+"name": "Beloit, Wis.",
+"p": [
+-89.039061,
+42.507859
+]
+},
+"CNW_AFTON_WI": {
+"name": "Afton, Wis.",
+"p": [
+-89.070345,
+42.606268
+]
+},
+"CNW_EVANSVILLE_WI": {
+"name": "Evansville, Wis.",
+"p": [
+-89.29635,
+42.781562
+]
+},
+"CNW_BROOKLYN_WI": {
+"name": "Brooklyn, Wis.",
+"p": [
+-89.371157,
+42.853541
+]
+},
+"CNW_OREGON_WI": {
+"name": "Oregon, Wis.",
+"p": [
+-89.386221,
+42.925762
+]
+},
+"CNW_SHARON_WI": {
+"name": "Sharon, Wis.",
+"p": [
+-88.729711,
+42.501588
+]
+},
+"CNW_CLINTON_JUNCTION_WI": {
+"name": "Clinton Junction, Wis.",
+"p": [
+-88.865399,
+42.553772
+]
+},
+"CNW_WEST_ALLIS_WI": {
+"name": "West Allis, Wis.",
+"p": [
+-88.006638,
+43.010096
+]
+},
+"CNW_WAUKESHA_WI": {
+"name": "Waukesha, Wis.",
+"p": [
+-88.22988,
+43.005802
+]
+},
+"CNW_WALES_WI": {
+"name": "Wales, Wis.",
+"p": [
+-88.376395,
+43.004051
+]
+},
+"CNW_DOUSMAN_WI": {
+"name": "Dousman, Wis.",
+"p": [
+-88.469257,
+43.014071
+]
+},
+"CNW_SULLIVAN_WI": {
+"name": "Sullivan, Wis.",
+"p": [
+-88.588666,
+43.01168
+]
+},
+"CNW_HELENVILLE_WI": {
+"name": "Helenville, Wis.",
+"p": [
+-88.694881,
+43.019263
+]
+},
+"CNW_LAKE_MILLS_IA": {
+"name": "Lake Mills, Iowa",
+"p": [
+-88.914482,
+43.064272
+]
+},
+"CNW_LONDON_WI": {
+"name": "London, Wis.",
+"p": [
+-89.016172,
+43.045983
+]
+},
+"CNW_DEERFIELD_WI": {
+"name": "Deerfield, Wis.",
+"p": [
+-89.075064,
+43.055535
+]
+},
+"CNW_COTTAGE_GROVE_WI": {
+"name": "Cottage Grove, Wis.",
+"p": [
+-89.199647,
+43.076847
+]
+},
+"CNW_VERONA_WI": {
+"name": "Verona, Wis.",
+"p": [
+-89.531489,
+42.988772
+]
+},
+"CNW_KLEVENVILLE_WI": {
+"name": "Klevenville, Wis.",
+"p": [
+-89.66676,
+43.025009
+]
+},
+"CNW_MOUNT_HOREB_WI": {
+"name": "Mount Horeb, Wis.",
+"p": [
+-89.738904,
+43.007489
+]
+},
+"CNW_BLUE_MOUNDS_WI": {
+"name": "Blue Mounds, Wis.",
+"p": [
+-89.830698,
+43.018063
+]
+},
+"CNW_BARNEVELD_WI": {
+"name": "Barneveld, Wis.",
+"p": [
+-89.895745,
+43.015396
+]
+},
+"CNW_RIDGEWAY_WI": {
+"name": "Ridgeway, Wis.",
+"p": [
+-89.993989,
+42.999598
+]
+},
+"CNW_DODGEVILLE_WI": {
+"name": "Dodgeville, Wis.",
+"p": [
+-90.131363,
+42.976361
+]
+},
+"CNW_EDMUND_WI": {
+"name": "Edmund, Wis.",
+"p": [
+-90.264145,
+42.969064
+]
+},
+"CNW_COBB_WI": {
+"name": "Cobb, Wis.",
+"p": [
+-90.328734,
+42.969659
+]
+},
+"CNW_MONTFORT_JUNCTION_WI": {
+"name": "Montfort Junction, Wis.",
+"p": [
+-90.4167,
+42.963217
+]
+},
+"CNW_MONTFORT_WI": {
+"name": "Montfort, Wis.",
+"p": [
+-90.432517,
+42.968076
+]
+},
+"CNW_PRESTON_WI": {
+"name": "Preston, Wis.",
+"p": [
+-90.543186,
+42.976584
+]
+},
+"CNW_LANCASTER_JUNCTION_WI": {
+"name": "Lancaster Junction, Wis.",
+"p": [
+-90.59891,
+42.978535
+]
+},
+"CNW_FENNIMORE_WI": {
+"name": "Fennimore, Wis.",
+"p": [
+-90.616924,
+42.96273
+]
+},
+"CNW_STITZER_WI": {
+"name": "Stitzer, Wis.",
+"p": [
+-90.643908,
+42.906838
+]
+},
+"CNW_LANCASTER_WI": {
+"name": "Lancaster, Wis.",
+"p": [
+-90.712368,
+42.850138
+]
+},
+"CNW_LIVINGSTON_WI": {
+"name": "Livingston, Wis.",
+"p": [
+-90.429156,
+42.900766
+]
+},
+"CNW_REWEY_WI": {
+"name": "Rewey, Wis.",
+"p": [
+-90.392996,
+42.845501
+]
+},
+"CNW_IPSWICH_WI": {
+"name": "Ipswich, Wis.",
+"p": [
+-90.411048,
+42.716209
+]
+},
+"CNW_PLATTEVILLE_WI": {
+"name": "Platteville, Wis.",
+"p": [
+-90.472127,
+42.729909
+]
+},
+"CNW_CUBA_CITY_WI": {
+"name": "Cuba City, Wis.",
+"p": [
+-90.430277,
+42.604503
+]
+},
+"CNW_BENTON_WI": {
+"name": "Benton, Wis.",
+"p": [
+-90.386026,
+42.565559
+]
+},
+"CNW_GREEN_BAY_WI": {
+"name": "Green Bay, Wis.",
+"p": [
+-88.020487,
+44.516397
+]
+},
+"CNW_ANSTON_WI": {
+"name": "Anston, Wis.",
+"p": [
+-88.162387,
+44.618124
+]
+},
+"CNW_PULASKI_WI": {
+"name": "Pulaski, Wis.",
+"p": [
+-88.235101,
+44.67559
+]
+},
+"CNW_KRAKOW_WI": {
+"name": "Krakow, Wis.",
+"p": [
+-88.261211,
+44.762169
+]
+},
+"CNW_GREEN_VALLEY_WI": {
+"name": "Green Valley, Wis.",
+"p": [
+-88.267562,
+44.799072
+]
+},
+"CNW_GILLETT_WI": {
+"name": "Gillett, Wis.",
+"p": [
+-88.307418,
+44.890926
+]
+},
+"CNW_SURING_WI": {
+"name": "Suring, Wis.",
+"p": [
+-88.372149,
+44.99903
+]
+},
+"CNW_BREED_WI": {
+"name": "Breed, Wis.",
+"p": [
+-88.436153,
+45.0734
+]
+},
+"CNW_BONITA_WI": {
+"name": "Bonita, Wis.",
+"p": [
+-88.459689,
+45.11962
+]
+},
+"CNW_MOUNTAIN_WI": {
+"name": "Mountain, Wis.",
+"p": [
+-88.474151,
+45.185398
+]
+},
+"CNW_LAKEWOOD_WI": {
+"name": "Lakewood, Wis.",
+"p": [
+-88.522482,
+45.300931
+]
+},
+"CNW_TOWNSEND_WI": {
+"name": "Townsend, Wis.",
+"p": [
+-88.589228,
+45.328468
+]
+},
+"CNW_CARTER_WI": {
+"name": "Carter, Wis.",
+"p": [
+-88.625109,
+45.3914
+]
+},
+"CNW_WABENO_WI": {
+"name": "Wabeno, Wis.",
+"p": [
+-88.661074,
+45.439626
+]
+},
+"CNW_PADUS_WI": {
+"name": "Padus, Wis.",
+"p": [
+-88.664845,
+45.491629
+]
+},
+"CNW_LAONA_WI": {
+"name": "Laona, Wis.",
+"p": [
+-88.673583,
+45.564674
+]
+},
+"CNW_NEWALD_WI": {
+"name": "Newald, Wis.",
+"p": [
+-88.705559,
+45.742704
+]
+},
+"CNW_LONG_LAKE_WI": {
+"name": "Long Lake, Wis.",
+"p": [
+-88.667631,
+45.846928
+]
+},
+"CNW_ELAND_WI": {
+"name": "Eland, Wis.",
+"p": [
+-89.211774,
+44.865844
+]
+},
+"CNW_ROSHOLT_WI": {
+"name": "Rosholt, Wis.",
+"p": [
+-89.303688,
+44.627979
+]
+},
+"CNW_ANTIGO_WI": {
+"name": "Antigo, Wis.",
+"p": [
+-89.157389,
+45.140695
+]
+},
+"CNW_BRYANT_WI": {
+"name": "Bryant, Wis.",
+"p": [
+-89.024491,
+45.204716
+]
+},
+"CNW_POLAR_WI": {
+"name": "Polar, Wis.",
+"p": [
+-88.991198,
+45.169408
+]
+},
+"CNW_ELTON_WI": {
+"name": "Elton, Wis.",
+"p": [
+-88.882753,
+45.169902
+]
+},
+"CNW_WHITE_LAKE_WI": {
+"name": "White Lake, Wis.",
+"p": [
+-88.76563,
+45.158341
+]
+},
+"CNW_FOND_DU_LAC_WEST_COTTON_STREET_WI": {
+"name": "Fond du Lac (West Cotton Street), Wis.",
+"p": [
+-88.454355,
+43.77543
+]
+},
+"CNW_PEEBLES_WI": {
+"name": "Peebles, Wis.",
+"p": [
+-88.377472,
+43.814803
+]
+},
+"CNW_MALONE_WI": {
+"name": "Malone, Wis.",
+"p": [
+-88.286243,
+43.859422
+]
+},
+"CNW_CALVARY_WI": {
+"name": "Calvary, Wis.",
+"p": [
+-88.244606,
+43.847423
+]
+},
+"CNW_ST_CLOUD_WI": {
+"name": "St. Cloud, Wis.",
+"p": [
+-88.167734,
+43.82281
+]
+},
+"CNW_GLENBEULAH_WI": {
+"name": "Glenbeulah, Wis.",
+"p": [
+-88.051006,
+43.797167
+]
+},
+"CNW_PLYMOUTH_WI": {
+"name": "Plymouth, Wis.",
+"p": [
+-87.980152,
+43.747357
+]
+},
+"CNW_SHEBOYGAN_FALLS_WI": {
+"name": "Sheboygan Falls, Wis.",
+"p": [
+-87.818267,
+43.726768
+]
+},
+"CNW_SHEBOYGAN_WI": {
+"name": "Sheboygan, Wis.",
+"p": [
+-87.714583,
+43.747182
+]
+},
+"CNW_CONOVER_WI": {
+"name": "Conover, Wis.",
+"p": [
+-89.25723,
+46.05775
+]
+},
+"CNW_PHELPS_WI": {
+"name": "Phelps, Wis.",
+"p": [
+-89.08704,
+46.067289
+]
+},
+"CP_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.262425,
+44.980053
+]
+},
+"CNW_DES_PLAINES_IL": {
+"name": "Des Plaines, Ill.",
+"p": [
+-87.879855,
+42.037309
+]
+},
+"CNW_CARY_IL": {
+"name": "Cary, Ill.",
+"p": [
+-88.241715,
+42.209236
+]
+},
+"CNW_MCHENRY_IL": {
+"name": "McHenry, Ill.",
+"p": [
+-88.276671,
+42.34502
+]
+},
+"CNW_RINGWOOD_IL": {
+"name": "Ringwood, Ill.",
+"p": [
+-88.295354,
+42.3927
+]
+},
+"CNW_RICHMOND_IL": {
+"name": "Richmond, Ill.",
+"p": [
+-88.307665,
+42.475718
+]
+},
+"CNW_GENOA_CITY_WI": {
+"name": "Genoa City, Wis.",
+"p": [
+-88.324827,
+42.496957
+]
+},
+"CNW_PELL_LAKE_WI": {
+"name": "Pell Lake, Wis.",
+"p": [
+-88.362555,
+42.532341
+]
+},
+"CNW_LAKE_GENEVA_WI": {
+"name": "Lake Geneva, Wis.",
+"p": [
+-88.431599,
+42.593287
+]
+},
+"CNW_LAKE_COMO_WI": {
+"name": "Lake Como, Wis.",
+"p": [
+-88.50376,
+42.589983
+]
+},
+"CNW_WILLIAMS_BAY_WI": {
+"name": "Williams Bay, Wis.",
+"p": [
+-88.536899,
+42.578934
+]
+},
+"CNW_BURKHARDT_WI": {
+"name": "Burkhardt, Wis.",
+"p": [
+-92.670291,
+45.010659
+]
+},
+"CNW_BOARDMAN_WI": {
+"name": "Boardman, Wis.",
+"p": [
+-92.596146,
+45.06115
+]
+},
+"CNW_NEW_RICHMOND_WI": {
+"name": "New Richmond, Wis.",
+"p": [
+-92.539232,
+45.122607
+]
+},
+"CNW_DEER_PARK_WI": {
+"name": "Deer Park, Wis.",
+"p": [
+-92.390382,
+45.18788
+]
+},
+"CNW_CLEAR_LAKE_WI": {
+"name": "Clear Lake, Wis.",
+"p": [
+-92.271733,
+45.252559
+]
+},
+"CNW_CLAYTON_WI": {
+"name": "Clayton, Wis.",
+"p": [
+-92.172791,
+45.332509
+]
+},
+"CNW_TURTLE_LAKE_WI": {
+"name": "Turtle Lake, Wis.",
+"p": [
+-92.140737,
+45.394618
+]
+},
+"CNW_CUMBERLAND_WI": {
+"name": "Cumberland, Wis.",
+"p": [
+-92.019615,
+45.53228
+]
+},
+"CNW_BARRONETT_WI": {
+"name": "Barronett, Wis.",
+"p": [
+-91.991319,
+45.631865
+]
+},
+"CNW_SHELL_LAKE_WI": {
+"name": "Shell Lake, Wis.",
+"p": [
+-91.925221,
+45.739615
+]
+},
+"CNW_BARKSDALE_WI": {
+"name": "Barksdale, Wis.",
+"p": [
+-90.934247,
+46.620138
+]
+},
+"CNW_WASHBURN_WI": {
+"name": "Washburn, Wis.",
+"p": [
+-90.892092,
+46.670683
+]
+},
+"CNW_SALMO_WI": {
+"name": "Salmo, Wis.",
+"p": [
+-90.863086,
+46.7858
+]
+},
+"CNW_PUREAIR_WI": {
+"name": "Pureair, Wis.",
+"p": [
+-90.844435,
+46.789519
+]
+},
+"CNW_BAYFIELD_WI": {
+"name": "Bayfield, Wis.",
+"p": [
+-90.813376,
+46.810734
+]
+},
+"CNW_ELBERON_IA": {
+"name": "Elberon, Iowa",
+"p": [
+-92.340537,
+42.010516
+]
+},
+"CNW_CLUTIER_IA": {
+"name": "Clutier, Iowa",
+"p": [
+-92.405719,
+42.07882
+]
+},
+"CNW_TRAER_IA": {
+"name": "Traer, Iowa",
+"p": [
+-92.455106,
+42.195029
+]
+},
+"CNW_BUCKINGHAM_IA": {
+"name": "Buckingham, Iowa",
+"p": [
+-92.448605,
+42.264855
+]
+},
+"CNW_VOORHIES_IA": {
+"name": "Voorhies, Iowa",
+"p": [
+-92.484959,
+42.33757
+]
+},
+"CNW_HICKS_IA": {
+"name": "Hicks, Iowa",
+"p": [
+-92.537383,
+42.368084
+]
+},
+"CNW_ZANETA_IA": {
+"name": "Zaneta, Iowa",
+"p": [
+-92.551893,
+42.395671
+]
+},
+"CNW_DIKE_IA": {
+"name": "Dike, Iowa",
+"p": [
+-92.628663,
+42.462701
+]
+},
+"CNW_STOUT_IA": {
+"name": "Stout, Iowa",
+"p": [
+-92.71435,
+42.527243
+]
+},
+"CNW_PARKERSBURG_IA": {
+"name": "Parkersburg, Iowa",
+"p": [
+-92.787246,
+42.579652
+]
+},
+"CNW_KESLEY_IA": {
+"name": "Kesley, Iowa",
+"p": [
+-92.913493,
+42.666066
+]
+},
+"CNW_DUMONT_IA": {
+"name": "Dumont, Iowa",
+"p": [
+-92.977398,
+42.75008
+]
+},
+"CNW_AREDALE_IA": {
+"name": "Aredale, Iowa",
+"p": [
+-93.010026,
+42.838974
+]
+},
+"CNW_DOUGHERTY_IA": {
+"name": "Dougherty, Iowa",
+"p": [
+-93.043274,
+42.924944
+]
+},
+"CNW_MASON_CITY_IA": {
+"name": "Mason City, Iowa",
+"p": [
+-93.21014,
+43.153031
+]
+},
+"CNW_WHEELERWOOD_IA": {
+"name": "Wheelerwood, Iowa",
+"p": [
+-93.297807,
+43.2385
+]
+},
+"CNW_HANLONTOWN_IA": {
+"name": "Hanlontown, Iowa",
+"p": [
+-93.377207,
+43.281949
+]
+},
+"CNW_JOICE_IA": {
+"name": "Joice, Iowa",
+"p": [
+-93.451623,
+43.362224
+]
+},
+"CNW_LAKE_MILLS_IA_2": {
+"name": "Lake Mills, Iowa",
+"p": [
+-93.536146,
+43.418003
+]
+},
+"CNW_SCARVILLE_IA": {
+"name": "Scarville, Iowa",
+"p": [
+-93.61427,
+43.468255
+]
+},
+"CNW_KIESTER_MN": {
+"name": "Kiester, Minn.",
+"p": [
+-93.70911,
+43.533959
+]
+},
+"CNW_BRICELYN_MN": {
+"name": "Bricelyn, Minn.",
+"p": [
+-93.793981,
+43.556156
+]
+},
+"CNW_FROST_MN": {
+"name": "Frost, Minn.",
+"p": [
+-93.924049,
+43.582676
+]
+},
+"CNW_BLUE_EARTH_MN": {
+"name": "Blue Earth, Minn.",
+"p": [
+-94.094308,
+43.637826
+]
+},
+"CNW_GUCKEEN_MN": {
+"name": "Guckeen, Minn.",
+"p": [
+-94.219231,
+43.650984
+]
+},
+"CNW_IMOGENE_MN": {
+"name": "Imogene, Minn.",
+"p": [
+-94.341616,
+43.659434
+]
+},
+"CNW_WELCOME_MN": {
+"name": "Welcome, Minn.",
+"p": [
+-94.613462,
+43.669637
+]
+},
+"CNW_FOX_LAKE_MN": {
+"name": "Fox Lake, Minn.",
+"p": [
+-94.655258,
+43.673472
+]
+},
+"CNW_TRIUMPH_MN": {
+"name": "Triumph, Minn.",
+"p": [
+-94.704817,
+43.760583
+]
+},
+"CNW_ODIN_MN": {
+"name": "Odin, Minn.",
+"p": [
+-94.745855,
+43.869481
+]
+},
+"CNW_DARFUR_MN": {
+"name": "Darfur, Minn.",
+"p": [
+-94.831635,
+44.048279
+]
+},
+"CNW_COMFREY_MN": {
+"name": "Comfrey, Minn.",
+"p": [
+-94.898396,
+44.106612
+]
+},
+"CNW_SANBORN_MN": {
+"name": "Sanborn, Minn.",
+"p": [
+-95.127474,
+44.211276
+]
+},
+"CNW_ST_CHARLES_IL": {
+"name": "St. Charles, Ill.",
+"p": [
+-88.314197,
+41.912363
+]
+},
+"CNW_TOLEDO_IA": {
+"name": "Toledo, Iowa",
+"p": [
+-92.584364,
+41.997199
+]
+},
+"CNW_GARWIN_IA": {
+"name": "Garwin, Iowa",
+"p": [
+-92.678623,
+42.092175
+]
+},
+"CNW_GLADBROOK_IA": {
+"name": "Gladbrook, Iowa",
+"p": [
+-92.714088,
+42.18863
+]
+},
+"CNW_BEAMAN_IA": {
+"name": "Beaman, Iowa",
+"p": [
+-92.82527,
+42.218148
+]
+},
+"CNW_CONRAD_IA": {
+"name": "Conrad, Iowa",
+"p": [
+-92.87512,
+42.223223
+]
+},
+"CNW_WHITTEN_IA": {
+"name": "Whitten, Iowa",
+"p": [
+-93.011756,
+42.263815
+]
+},
+"CNW_GIFFORD_IA": {
+"name": "Gifford, Iowa",
+"p": [
+-93.101511,
+42.293353
+]
+},
+"CNW_LAWN_HILL_IA": {
+"name": "Lawn Hill, Iowa",
+"p": [
+-93.176471,
+42.299209
+]
+},
+"CNW_HUBBARD_IA": {
+"name": "Hubbard, Iowa",
+"p": [
+-93.300243,
+42.30803
+]
+},
+"CNW_RADCLIFFE_IA": {
+"name": "Radcliffe, Iowa",
+"p": [
+-93.434819,
+42.31245
+]
+},
+"CNW_ELLSWORTH_IA": {
+"name": "Ellsworth, Iowa",
+"p": [
+-93.579048,
+42.31093
+]
+},
+"CNW_AUSTIN_IL": {
+"name": "Austin, Ill.",
+"p": [
+-87.767196,
+41.887541
+]
+},
+"CNW_BELLWOOD_IL": {
+"name": "Bellwood, Ill.",
+"p": [
+-87.884913,
+41.893409
+]
+},
+"CNW_ELMHURST_IL": {
+"name": "Elmhurst, Ill.",
+"p": [
+-87.939762,
+41.899573
+]
+},
+"CNW_VILLA_PARK_IL": {
+"name": "Villa Park, Ill.",
+"p": [
+-87.975898,
+41.896597
+]
+},
+"CNW_LOMBARD_IL": {
+"name": "Lombard, Ill.",
+"p": [
+-88.018975,
+41.886406
+]
+},
+"CNW_GLEN_ELLYN_IL": {
+"name": "Glen Ellyn, Ill.",
+"p": [
+-88.065192,
+41.876342
+]
+},
+"CNW_WAYNE_IL": {
+"name": "Wayne, Ill.",
+"p": [
+-88.248756,
+41.948938
+]
+},
+"CNW_SOUTH_ELGIN_IL": {
+"name": "South Elgin, Ill.",
+"p": [
+-88.291669,
+41.996525
+]
+},
+"CNW_ELGIN_WEST_SIDE_IL": {
+"name": "Elgin (West Side), Ill.",
+"p": [
+-88.28252,
+42.037075
+]
+},
+"CNW_GILBERTS_IL": {
+"name": "Gilberts, Ill.",
+"p": [
+-88.373961,
+42.10242
+]
+},
+"CNW_HUNTLEY_IL": {
+"name": "Huntley, Ill.",
+"p": [
+-88.423649,
+42.164842
+]
+},
+"CNW_UNION_IL": {
+"name": "Union, Ill.",
+"p": [
+-88.542842,
+42.233797
+]
+},
+"CNW_MARENGO_IL": {
+"name": "Marengo, Ill.",
+"p": [
+-88.605319,
+42.250272
+]
+},
+"CNW_GARDEN_PRAIRIE_IL": {
+"name": "Garden Prairie, Ill.",
+"p": [
+-88.721223,
+42.254356
+]
+},
+"CNW_BELVIDERE_IL": {
+"name": "Belvidere, Ill.",
+"p": [
+-88.836392,
+42.265378
+]
+},
+"CNW_CHERRY_VALLEY_IL": {
+"name": "Cherry Valley, Ill.",
+"p": [
+-88.949679,
+42.2366
+]
+},
+"CNW_EAST_ROCKFORD_IL": {
+"name": "East Rockford, Ill.",
+"p": [
+-89.08253,
+42.260781
+]
+},
+"CNW_ROCKFORD_IL": {
+"name": "Rockford, Ill.",
+"p": [
+-89.097496,
+42.266932
+]
+},
+"CNW_WINNEBAGO_IL": {
+"name": "Winnebago, Ill.",
+"p": [
+-89.24154,
+42.266919
+]
+},
+"CNW_PECATONICA_IL": {
+"name": "Pecatonica, Ill.",
+"p": [
+-89.359085,
+42.314742
+]
+},
+"CNW_RIDOTT_IL": {
+"name": "Ridott, Ill.",
+"p": [
+-89.476067,
+42.299205
+]
+},
+"CNW_FREEPORT_IL": {
+"name": "Freeport, Ill.",
+"p": [
+-89.614969,
+42.299769
+]
+},
+"CNW_GILBERT_IA": {
+"name": "Gilbert, Iowa",
+"p": [
+-93.645524,
+42.124341
+]
+},
+"CNW_STORY_CITY_IA": {
+"name": "Story City, Iowa",
+"p": [
+-93.600788,
+42.194925
+]
+},
+"CNW_RANDALL_IA": {
+"name": "Randall, Iowa",
+"p": [
+-93.604054,
+42.240719
+]
+},
+"CNW_KAMRAR_IA": {
+"name": "Kamrar, Iowa",
+"p": [
+-93.728981,
+42.390133
+]
+},
+"CNW_WEBSTER_CITY_IA": {
+"name": "Webster City, Iowa",
+"p": [
+-93.815663,
+42.470113
+]
+},
+"CNW_WOOLSTOCK_IA": {
+"name": "Woolstock, Iowa",
+"p": [
+-93.843606,
+42.564461
+]
+},
+"CNW_EAGLE_GROVE_IA": {
+"name": "Eagle Grove, Iowa",
+"p": [
+-93.900984,
+42.664802
+]
+},
+"CNW_THOR_IA": {
+"name": "Thor, Iowa",
+"p": [
+-94.046632,
+42.690813
+]
+},
+"CNW_DAKOTA_CITY_IA": {
+"name": "Dakota City, Iowa",
+"p": [
+-94.194952,
+42.722371
+]
+},
+"CNW_RUTLAND_IA": {
+"name": "Rutland, Iowa",
+"p": [
+-94.285404,
+42.759936
+]
+},
+"CNW_BRADGATE_IA": {
+"name": "Bradgate, Iowa",
+"p": [
+-94.415126,
+42.800246
+]
+},
+"CNW_ROLFE_IA": {
+"name": "Rolfe, Iowa",
+"p": [
+-94.526898,
+42.81072
+]
+},
+"CNW_HAVELOCK_IA": {
+"name": "Havelock, Iowa",
+"p": [
+-94.702581,
+42.831224
+]
+},
+"CNW_LAURENS_IA": {
+"name": "Laurens, Iowa",
+"p": [
+-94.851891,
+42.848361
+]
+},
+"CNW_MARATHON_IA": {
+"name": "Marathon, Iowa",
+"p": [
+-94.985118,
+42.86347
+]
+},
+"CNW_SIOUX_RAPIDS_IA": {
+"name": "Sioux Rapids, Iowa",
+"p": [
+-95.152166,
+42.893955
+]
+},
+"CNW_LINN_GROVE_IA": {
+"name": "Linn Grove, Iowa",
+"p": [
+-95.251807,
+42.893561
+]
+},
+"CNW_PETERSON_IA": {
+"name": "Peterson, Iowa",
+"p": [
+-95.348421,
+42.919648
+]
+},
+"CNW_SUTHERLAND_IA": {
+"name": "Sutherland, Iowa",
+"p": [
+-95.497192,
+42.97558
+]
+},
+"CNW_PAULLINA_IA": {
+"name": "Paullina, Iowa",
+"p": [
+-95.688032,
+42.980441
+]
+},
+"CNW_GRANVILLE_IA": {
+"name": "Granville, Iowa",
+"p": [
+-95.8731,
+42.986188
+]
+},
+"CNW_ORANGE_CITY_IA": {
+"name": "Orange City, Iowa",
+"p": [
+-96.061698,
+42.995821
+]
+},
+"CNW_MAURICE_IA": {
+"name": "Maurice, Iowa",
+"p": [
+-96.176341,
+42.967152
+]
+},
+"CNW_IRETON_IA": {
+"name": "Ireton, Iowa",
+"p": [
+-96.318135,
+42.97821
+]
+},
+"CNW_HAWARDEN_IA": {
+"name": "Hawarden, Iowa",
+"p": [
+-96.487351,
+42.9936
+]
+},
+"CNW_VAN_PETTEN_IL": {
+"name": "Van Petten, Ill.",
+"p": [
+-89.623751,
+41.699094
+]
+},
+"CNW_HAHNAMAN_IL": {
+"name": "Hahnaman, Ill.",
+"p": [
+-89.63546,
+41.6301
+]
+},
+"CNW_NORMANDY_IL": {
+"name": "Normandy, Ill.",
+"p": [
+-89.651326,
+41.558594
+]
+},
+"CNW_MANLIUS_IL": {
+"name": "Manlius, Ill.",
+"p": [
+-89.670599,
+41.456403
+]
+},
+"CNW_LANGLEY_IL": {
+"name": "Langley, Ill.",
+"p": [
+-89.688845,
+41.365835
+]
+},
+"CNW_BUDA_IL": {
+"name": "Buda, Ill.",
+"p": [
+-89.687181,
+41.311419
+]
+},
+"CNW_BROADMOOR_IL": {
+"name": "Broadmoor, Ill.",
+"p": [
+-89.630651,
+41.142187
+]
+},
+"CNW_CAMP_GROVE_IL": {
+"name": "Camp Grove, Ill.",
+"p": [
+-89.63155,
+41.075613
+]
+},
+"CNW_SPEER_IL": {
+"name": "Speer, Ill.",
+"p": [
+-89.650661,
+40.983021
+]
+},
+"CNW_AKRON_IL": {
+"name": "Akron, Ill.",
+"p": [
+-89.654322,
+40.898794
+]
+},
+"CNW_RADNOR_IL": {
+"name": "Radnor, Ill.",
+"p": [
+-89.653783,
+40.778376
+]
+},
+"CNW_LIMESTONE_IL": {
+"name": "Limestone, Ill.",
+"p": [
+-89.647744,
+40.699741
+]
+},
+"CNW_PEORIA_ADAMS_STREET_IL": {
+"name": "Peoria (Adams Street), Ill.",
+"p": [
+-89.625059,
+40.665858
+]
+},
+"CNW_GOLDFIELD_IA": {
+"name": "Goldfield, Iowa",
+"p": [
+-93.913592,
+42.729808
+]
+},
+"CNW_RENWICK_IA": {
+"name": "Renwick, Iowa",
+"p": [
+-93.982127,
+42.82785
+]
+},
+"CNW_LUVERNE_IA": {
+"name": "Luverne, Iowa",
+"p": [
+-94.083638,
+42.917799
+]
+},
+"CNW_GALBRAITH_IA": {
+"name": "Galbraith, Iowa",
+"p": [
+-94.159873,
+42.980885
+]
+},
+"CNW_IRVINGTON_IA": {
+"name": "Irvington, Iowa",
+"p": [
+-94.195956,
+43.008812
+]
+},
+"CNW_ALGONA_IA": {
+"name": "Algona, Iowa",
+"p": [
+-94.226218,
+43.069422
+]
+},
+"CNW_PLUM_CREEK_IA": {
+"name": "Plum Creek, Iowa",
+"p": [
+-94.195673,
+43.110042
+]
+},
+"CNW_BURT_IA": {
+"name": "Burt, Iowa",
+"p": [
+-94.217603,
+43.198374
+]
+},
+"CNW_LONE_ROCK_IA": {
+"name": "Lone Rock, Iowa",
+"p": [
+-94.324556,
+43.219359
+]
+},
+"CNW_FENTON_IA": {
+"name": "Fenton, Iowa",
+"p": [
+-94.425965,
+43.220051
+]
+},
+"CNW_RINGSTED_IA": {
+"name": "Ringsted, Iowa",
+"p": [
+-94.506663,
+43.294081
+]
+},
+"CNW_HALFA_IA": {
+"name": "Halfa, Iowa",
+"p": [
+-94.542859,
+43.346875
+]
+},
+"CNW_GRIDLEY_IA": {
+"name": "Gridley, Iowa",
+"p": [
+-94.570918,
+43.394999
+]
+},
+"CNW_DOLLIVER_IA": {
+"name": "Dolliver, Iowa",
+"p": [
+-94.61036,
+43.462224
+]
+},
+"CNW_CEYLON_MN": {
+"name": "Ceylon, Minn.",
+"p": [
+-94.629798,
+43.530009
+]
+},
+"CNW_MANYASKA_MN": {
+"name": "Manyaska, Minn.",
+"p": [
+-94.628885,
+43.601329
+]
+},
+"CNW_BANCROFT_IA": {
+"name": "Bancroft, Iowa",
+"p": [
+-94.219595,
+43.293479
+]
+},
+"CNW_LEDYARD_IA": {
+"name": "Ledyard, Iowa",
+"p": [
+-94.155104,
+43.429727
+]
+},
+"CNW_ELMORE_MN": {
+"name": "Elmore, Minn.",
+"p": [
+-94.089554,
+43.504993
+]
+},
+"CNW_GARDEN_CITY_MN": {
+"name": "Garden City, Minn.",
+"p": [
+-94.174331,
+44.044314
+]
+},
+"CNW_VERNON_CENTER_MN": {
+"name": "Vernon Center, Minn.",
+"p": [
+-94.164068,
+43.959634
+]
+},
+"CNW_AMBOY_MN": {
+"name": "Amboy, Minn.",
+"p": [
+-94.158851,
+43.887355
+]
+},
+"CNW_WINNEBAGO_MN": {
+"name": "Winnebago, Minn.",
+"p": [
+-94.157852,
+43.767429
+]
+},
+"CNW_ELDORA_JUNCTION_IA": {
+"name": "Eldora Junction, Iowa",
+"p": [
+-93.071843,
+42.292967
+]
+},
+"CNW_SECOR_IA": {
+"name": "Secor, Iowa",
+"p": [
+-93.070454,
+42.315614
+]
+},
+"CNW_ELDORA_IA": {
+"name": "Eldora, Iowa",
+"p": [
+-93.094559,
+42.360378
+]
+},
+"CNW_HUGHES_IA": {
+"name": "Hughes, Iowa",
+"p": [
+-93.141828,
+42.401483
+]
+},
+"CNW_OWASA_IA": {
+"name": "Owasa, Iowa",
+"p": [
+-93.205654,
+42.433531
+]
+},
+"CNW_IOWA_FALLS_IA": {
+"name": "Iowa Falls, Iowa",
+"p": [
+-93.278925,
+42.51679
+]
+},
+"CNW_ALDEN_IA": {
+"name": "Alden, Iowa",
+"p": [
+-93.374762,
+42.52178
+]
+},
+"CNW_NORTH_TOMAH_WI": {
+"name": "North Tomah, Wis.",
+"p": [
+-90.506311,
+44.011416
+]
+},
+"CNW_TUNNEL_CITY_WI": {
+"name": "Tunnel City, Wis.",
+"p": [
+-90.562716,
+44.006213
+]
+},
+"CNW_CAMP_MCCOY_WI": {
+"name": "Camp McCoy, Wis.",
+"p": [
+-90.719247,
+43.985767
+]
+},
+"CNW_SPARTA_WI": {
+"name": "Sparta, Wis.",
+"p": [
+-90.809507,
+43.931843
+]
+},
+"CNW_MERRILL_IA": {
+"name": "Merrill, Iowa",
+"p": [
+-96.24945,
+42.71974
+]
+},
+"CNW_BRUNSVILLE_IA": {
+"name": "Brunsville, Iowa",
+"p": [
+-96.271087,
+42.810048
+]
+},
+"CNW_CRAIG_IA": {
+"name": "Craig, Iowa",
+"p": [
+-96.311349,
+42.895465
+]
+},
+"CNW_MCNALLY_IA": {
+"name": "McNally, Iowa",
+"p": [
+-96.391195,
+42.94065
+]
+},
+"CNW_ALCESTER_SD": {
+"name": "Alcester, S. Dak.",
+"p": [
+-96.630815,
+43.019629
+]
+},
+"CNW_BERESFORD_SD": {
+"name": "Beresford, S. Dak.",
+"p": [
+-96.770508,
+43.081624
+]
+},
+"CNW_CENTERVILLE_SD": {
+"name": "Centerville, S. Dak.",
+"p": [
+-96.964908,
+43.116036
+]
+},
+"CNW_HOOKER_SD": {
+"name": "Hooker, S. Dak.",
+"p": [
+-97.024884,
+43.200568
+]
+},
+"CNW_HURLEY_WI": {
+"name": "Hurley, Wis.",
+"p": [
+-97.08338,
+43.284321
+]
+},
+"CNW_PARKER_SD": {
+"name": "Parker, S. Dak.",
+"p": [
+-97.136958,
+43.400618
+]
+},
+"CNW_MONROE_SD": {
+"name": "Monroe, S. Dak.",
+"p": [
+-97.217199,
+43.484619
+]
+},
+"CNW_CANISTOTA_SD": {
+"name": "Canistota, S. Dak.",
+"p": [
+-97.289421,
+43.597638
+]
+},
+"CNW_UNITYVILLE_SD": {
+"name": "Unityville, S. Dak.",
+"p": [
+-97.451103,
+43.799251
+]
+},
+"CNW_CANOVA_SD": {
+"name": "Canova, S. Dak.",
+"p": [
+-97.503785,
+43.878645
+]
+},
+"CNW_VILAS_SD": {
+"name": "Vilas, S. Dak.",
+"p": [
+-97.59696,
+44.008988
+]
+},
+"CNW_ARGONNE_SD": {
+"name": "Argonne, S. Dak.",
+"p": [
+-97.640598,
+44.070692
+]
+},
+"CNW_CARTHAGE_SD": {
+"name": "Carthage, S. Dak.",
+"p": [
+-97.711317,
+44.168291
+]
+},
+"CNW_ESMOND_SD": {
+"name": "Esmond, S. Dak.",
+"p": [
+-97.76679,
+44.259521
+]
+},
+"CNW_IROQUOIS_SD": {
+"name": "Iroquois, S. Dak.",
+"p": [
+-97.848556,
+44.368536
+]
+},
+"CNW_CAVOUR_SD": {
+"name": "Cavour, S. Dak.",
+"p": [
+-98.036014,
+44.368081
+]
+},
+"CNW_HURON_SD": {
+"name": "Huron, S. Dak.",
+"p": [
+-98.21239,
+44.366316
+]
+},
+"CNW_BROADLAND_SD": {
+"name": "Broadland, S. Dak.",
+"p": [
+-98.346954,
+44.492837
+]
+},
+"CNW_HITCHCOCK_SD": {
+"name": "Hitchcock, S. Dak.",
+"p": [
+-98.406573,
+44.629021
+]
+},
+"CNW_CRANDON_SD": {
+"name": "Crandon, S. Dak.",
+"p": [
+-98.459139,
+44.774985
+]
+},
+"CNW_REDFIELD_SD": {
+"name": "Redfield, S. Dak.",
+"p": [
+-98.518512,
+44.873885
+]
+},
+"CNW_ATHOL_SD": {
+"name": "Athol, S. Dak.",
+"p": [
+-98.594563,
+45.002462
+]
+},
+"CNW_NORTHVILLE_SD": {
+"name": "Northville, S. Dak.",
+"p": [
+-98.578506,
+45.14363
+]
+},
+"CNW_MANSFIELD_SD": {
+"name": "Mansfield, S. Dak.",
+"p": [
+-98.567386,
+45.2283
+]
+},
+"CNW_RUDOLPH_SD": {
+"name": "Rudolph, S. Dak.",
+"p": [
+-98.541481,
+45.330721
+]
+},
+"CNW_ABERDEEN_SD": {
+"name": "Aberdeen, S. Dak.",
+"p": [
+-98.484055,
+45.445165
+]
+},
+"CNW_ORDWAY_SD": {
+"name": "Ordway, S. Dak.",
+"p": [
+-98.423299,
+45.557562
+]
+},
+"CNW_COLUMBIA_SD": {
+"name": "Columbia, S. Dak.",
+"p": [
+-98.339986,
+45.60199
+]
+},
+"CNW_HOUGHTON_SD": {
+"name": "Houghton, S. Dak.",
+"p": [
+-98.227756,
+45.734666
+]
+},
+"CNW_HECLA_SD": {
+"name": "Hecla, S. Dak.",
+"p": [
+-98.170685,
+45.850913
+]
+},
+"CNW_LUDDEN_ND": {
+"name": "Ludden, N. Dak.",
+"p": [
+-98.127654,
+45.971739
+]
+},
+"CNW_OAKES_ND": {
+"name": "Oakes, N. Dak.",
+"p": [
+-98.095885,
+46.138173
+]
+},
+"CNW_WAKONDA_SD": {
+"name": "Wakonda, S. Dak.",
+"p": [
+-97.10424,
+43.012181
+]
+},
+"CNW_YANKTON_SD": {
+"name": "Yankton, S. Dak.",
+"p": [
+-97.381774,
+42.876167
+]
+},
+"CNW_OMAHA_WEBSTER_STREET_NE": {
+"name": "Omaha (Webster Street), Nebr.",
+"p": [
+-95.934312,
+41.260894
+]
+},
+"CNW_FORT_CALHOUN_NE": {
+"name": "Fort Calhoun, Nebr.",
+"p": [
+-96.023639,
+41.456236
+]
+},
+"CNW_BLAIR_NE": {
+"name": "Blair, Nebr.",
+"p": [
+-96.125269,
+41.544274
+]
+},
+"CNW_HERMAN_NE": {
+"name": "Herman, Nebr.",
+"p": [
+-96.214252,
+41.673464
+]
+},
+"CNW_TEKAMAH_NE": {
+"name": "Tekamah, Nebr.",
+"p": [
+-96.224227,
+41.776258
+]
+},
+"CNW_CRAIG_NE": {
+"name": "Craig, Nebr.",
+"p": [
+-96.368111,
+41.794818
+]
+},
+"CNW_OAKLAND_NE": {
+"name": "Oakland, Nebr.",
+"p": [
+-96.468302,
+41.835927
+]
+},
+"CNW_LYONS_NE": {
+"name": "Lyons, Nebr.",
+"p": [
+-96.478896,
+41.936663
+]
+},
+"CNW_BANCROFT_NE": {
+"name": "Bancroft, Nebr.",
+"p": [
+-96.57592,
+42.017134
+]
+},
+"CNW_PENDER_NE": {
+"name": "Pender, Nebr.",
+"p": [
+-96.705051,
+42.115788
+]
+},
+"CNW_EMERSON_NE": {
+"name": "Emerson, Nebr.",
+"p": [
+-96.725158,
+42.276527
+]
+},
+"CNW_HUBBARD_NE": {
+"name": "Hubbard, Nebr.",
+"p": [
+-96.589619,
+42.385639
+]
+},
+"CNW_COBURN_NE": {
+"name": "Coburn, Nebr.",
+"p": [
+-96.519701,
+42.418733
+]
+},
+"CNW_DAKOTA_CITY_NE": {
+"name": "Dakota City, Nebr.",
+"p": [
+-96.421155,
+42.418922
+]
+},
+"CNW_SOUTH_SIOUX_CITY_NE": {
+"name": "South Sioux City, Nebr.",
+"p": [
+-96.416919,
+42.462526
+]
+},
+"CNW_HALBUR_IA": {
+"name": "Halbur, Iowa",
+"p": [
+-94.970479,
+42.005156
+]
+},
+"CNW_MANNING_IA": {
+"name": "Manning, Iowa",
+"p": [
+-95.067142,
+41.910517
+]
+},
+"CNW_GRAY_IA": {
+"name": "Gray, Iowa",
+"p": [
+-94.983288,
+41.838655
+]
+},
+"CNW_ROSS_IA": {
+"name": "Ross, Iowa",
+"p": [
+-94.92211,
+41.774729
+]
+},
+"CNW_AUDUBON_IA": {
+"name": "Audubon, Iowa",
+"p": [
+-94.935689,
+41.72069
+]
+},
+"CNW_BOTNA_IA": {
+"name": "Botna, Iowa",
+"p": [
+-95.135639,
+41.854978
+]
+},
+"CNW_IRWIN_IA": {
+"name": "Irwin, Iowa",
+"p": [
+-95.206386,
+41.788615
+]
+},
+"CNW_KIRKMAN_IA": {
+"name": "Kirkman, Iowa",
+"p": [
+-95.263151,
+41.729801
+]
+},
+"CNW_HARLAN_IA": {
+"name": "Harlan, Iowa",
+"p": [
+-95.315329,
+41.652726
+]
+},
+"CNW_LYONS_IA": {
+"name": "Lyons, Iowa",
+"p": [
+-90.174608,
+41.873042
+]
+},
+"CNW_ANDOVER_IA": {
+"name": "Andover, Iowa",
+"p": [
+-90.253141,
+41.97792
+]
+},
+"CNW_BRYANT_IA": {
+"name": "Bryant, Iowa",
+"p": [
+-90.335021,
+41.963058
+]
+},
+"CNW_CHARLOTTE_IA": {
+"name": "Charlotte, Iowa",
+"p": [
+-90.474757,
+41.963123
+]
+},
+"CNW_PETERSVILLE_IA": {
+"name": "Petersville, Iowa",
+"p": [
+-90.54992,
+41.965777
+]
+},
+"CNW_MAQUOKETA_IA": {
+"name": "Maquoketa, Iowa",
+"p": [
+-90.671157,
+42.056134
+]
+},
+"CNW_MONMOUTH_IA": {
+"name": "Monmouth, Iowa",
+"p": [
+-90.885334,
+42.080315
+]
+},
+"CNW_ONSLOW_IA": {
+"name": "Onslow, Iowa",
+"p": [
+-91.013677,
+42.106926
+]
+},
+"CNW_CENTER_JUNCTION_IA": {
+"name": "Center Junction, Iowa",
+"p": [
+-91.089278,
+42.117318
+]
+},
+"CNW_ANAMOSA_IA": {
+"name": "Anamosa, Iowa",
+"p": [
+-91.280451,
+42.108564
+]
+},
+"CNW_NORFOLK_NE": {
+"name": "Norfolk, Nebr.",
+"p": [
+-97.413033,
+42.014861
+]
+},
+"CNW_NORFOLK_SEVENTH_STREET_NE": {
+"name": "Norfolk (Seventh Street), Nebr.",
+"p": [
+-97.416694,
+42.034594
+]
+},
+"CNW_HADAR_NE": {
+"name": "Hadar, Nebr.",
+"p": [
+-97.454151,
+42.107249
+]
+},
+"CNW_PIERCE_NE": {
+"name": "Pierce, Nebr.",
+"p": [
+-97.525741,
+42.199448
+]
+},
+"CNW_FOSTER_NE": {
+"name": "Foster, Nebr.",
+"p": [
+-97.663862,
+42.271639
+]
+},
+"CNW_PLAINVIEW_NE": {
+"name": "Plainview, Nebr.",
+"p": [
+-97.794182,
+42.348116
+]
+},
+"CNW_CREIGHTON_NE": {
+"name": "Creighton, Nebr.",
+"p": [
+-97.899207,
+42.467963
+]
+},
+"CNW_WINNETOON_NE": {
+"name": "Winnetoon, Nebr.",
+"p": [
+-97.960182,
+42.513534
+]
+},
+"CNW_VERDIGRE_NE": {
+"name": "Verdigre, Nebr.",
+"p": [
+-98.031852,
+42.596327
+]
+},
+"CNW_NIOBRARA_NE": {
+"name": "Niobrara, Nebr.",
+"p": [
+-98.038014,
+42.752557
+]
+},
+"CNW_VERDEL_SD": {
+"name": "Verdel, S. Dak.",
+"p": [
+-98.190075,
+42.810083
+]
+},
+"CNW_MONOWI_NE": {
+"name": "Monowi, Nebr.",
+"p": [
+-98.330365,
+42.82834
+]
+},
+"CNW_LYNCH_NE": {
+"name": "Lynch, Nebr.",
+"p": [
+-98.46824,
+42.828475
+]
+},
+"CNW_BRISTOW_NE": {
+"name": "Bristow, Nebr.",
+"p": [
+-98.582562,
+42.837864
+]
+},
+"CNW_SPENCER_NE": {
+"name": "Spencer, Nebr.",
+"p": [
+-98.694375,
+42.879107
+]
+},
+"CNW_ANOKA_NE": {
+"name": "Anoka, Nebr.",
+"p": [
+-98.829185,
+42.945454
+]
+},
+"CNW_FAIRFAX_SD_2": {
+"name": "Fairfax, S. Dak.",
+"p": [
+-98.88924,
+43.031781
+]
+},
+"CNW_BONESTEEL_SD": {
+"name": "Bonesteel, S. Dak.",
+"p": [
+-98.949391,
+43.080237
+]
+},
+"CNW_ST_CHARLES_SD": {
+"name": "St. Charles, S. Dak.",
+"p": [
+-99.098528,
+43.086267
+]
+},
+"CNW_HERRICK_SD": {
+"name": "Herrick, S. Dak.",
+"p": [
+-99.188819,
+43.12525
+]
+},
+"CNW_BURKE_SD": {
+"name": "Burke, S. Dak.",
+"p": [
+-99.294678,
+43.17993
+]
+},
+"CNW_GREGORY_SD": {
+"name": "Gregory, S. Dak.",
+"p": [
+-99.433763,
+43.22796
+]
+},
+"CNW_DALLAS_SD": {
+"name": "Dallas, S. Dak.",
+"p": [
+-99.519871,
+43.239797
+]
+},
+"CNW_COLOME_SD": {
+"name": "Colome, S. Dak.",
+"p": [
+-99.714131,
+43.263712
+]
+},
+"CNW_WINNER_SD": {
+"name": "Winner, S. Dak.",
+"p": [
+-99.858464,
+43.378409
+]
+},
+"CNW_WITTEN_SD": {
+"name": "Witten, S. Dak.",
+"p": [
+-100.085351,
+43.442998
+]
+},
+"CNW_MOSHER_SD": {
+"name": "Mosher, S. Dak.",
+"p": [
+-100.234433,
+43.459666
+]
+},
+"CNW_WOOD_SD": {
+"name": "Wood, S. Dak.",
+"p": [
+-100.489399,
+43.499907
+]
+},
+"CNW_KENNARD_NE": {
+"name": "Kennard, Nebr.",
+"p": [
+-96.195918,
+41.475209
+]
+},
+"CNW_ARLINGTON_NE": {
+"name": "Arlington, Nebr.",
+"p": [
+-96.350294,
+41.45069
+]
+},
+"CNW_FREMONT_NE": {
+"name": "Fremont, Nebr.",
+"p": [
+-96.498858,
+41.431077
+]
+},
+"CNW_SOUTH_OMAHA_NE": {
+"name": "South Omaha, Nebr.",
+"p": [
+-95.980965,
+41.218607
+]
+},
+"CNW_IRVINGTON_NE": {
+"name": "Irvington, Nebr.",
+"p": [
+-96.060659,
+41.323261
+]
+},
+"CNW_BENNINGTON_NE": {
+"name": "Bennington, Nebr.",
+"p": [
+-96.158989,
+41.363411
+]
+},
+"CNW_WASHINGTON_NE": {
+"name": "Washington, Nebr.",
+"p": [
+-96.211702,
+41.396172
+]
+},
+"CNW_NICKERSON_NE": {
+"name": "Nickerson, Nebr.",
+"p": [
+-96.468646,
+41.535785
+]
+},
+"CNW_HOOPER_NE": {
+"name": "Hooper, Nebr.",
+"p": [
+-96.548368,
+41.610356
+]
+},
+"CNW_SCRIBNER_NE": {
+"name": "Scribner, Nebr.",
+"p": [
+-96.666841,
+41.665716
+]
+},
+"CNW_CROWELL_NE": {
+"name": "Crowell, Nebr.",
+"p": [
+-96.707127,
+41.73127
+]
+},
+"CNW_WEST_POINT_NE": {
+"name": "West Point, Nebr.",
+"p": [
+-96.713504,
+41.841224
+]
+},
+"CNW_BEEMER_NE": {
+"name": "Beemer, Nebr.",
+"p": [
+-96.813307,
+41.9285
+]
+},
+"CNW_WISNER_NE": {
+"name": "Wisner, Nebr.",
+"p": [
+-96.915044,
+41.986603
+]
+},
+"CNW_PILGER_NE": {
+"name": "Pilger, Nebr.",
+"p": [
+-97.051633,
+42.007165
+]
+},
+"CNW_STANTON_NE": {
+"name": "Stanton, Nebr.",
+"p": [
+-97.22252,
+41.949058
+]
+},
+"CNW_BATTLE_CREEK_NE": {
+"name": "Battle Creek, Nebr.",
+"p": [
+-97.59835,
+42.002431
+]
+},
+"CNW_MEADOW_GROVE_NE": {
+"name": "Meadow Grove, Nebr.",
+"p": [
+-97.731856,
+42.027031
+]
+},
+"CNW_TILDEN_NE": {
+"name": "Tilden, Nebr.",
+"p": [
+-97.832976,
+42.048592
+]
+},
+"CNW_OAKDALE_NE": {
+"name": "Oakdale, Nebr.",
+"p": [
+-97.969502,
+42.075214
+]
+},
+"CNW_NELIGH_NE": {
+"name": "Neligh, Nebr.",
+"p": [
+-98.039319,
+42.131933
+]
+},
+"CNW_CLEARWATER_NE": {
+"name": "Clearwater, Nebr.",
+"p": [
+-98.193874,
+42.173515
+]
+},
+"CNW_EWING_NE": {
+"name": "Ewing, Nebr.",
+"p": [
+-98.349464,
+42.25927
+]
+},
+"CNW_INMAN_NE": {
+"name": "Inman, Nebr.",
+"p": [
+-98.531503,
+42.385242
+]
+},
+"CNW_ONEILL_NE": {
+"name": "O'Neill, Nebr.",
+"p": [
+-98.650011,
+42.453208
+]
+},
+"CNW_EMMET_NE": {
+"name": "Emmet, Nebr.",
+"p": [
+-98.807568,
+42.473654
+]
+},
+"CNW_ATKINSON_NE": {
+"name": "Atkinson, Nebr.",
+"p": [
+-98.977625,
+42.532343
+]
+},
+"CNW_STUART_NE": {
+"name": "Stuart, Nebr.",
+"p": [
+-99.143556,
+42.598233
+]
+},
+"CNW_NEWPORT_NE": {
+"name": "Newport, Nebr.",
+"p": [
+-99.327656,
+42.599939
+]
+},
+"CNW_BASSETT_NE": {
+"name": "Bassett, Nebr.",
+"p": [
+-99.539031,
+42.587197
+]
+},
+"CNW_LONG_PINE_NE": {
+"name": "Long Pine, Nebr.",
+"p": [
+-99.70155,
+42.532746
+]
+},
+"CNW_AINSWORTH_NE": {
+"name": "Ainsworth, Nebr.",
+"p": [
+-99.863144,
+42.545088
+]
+},
+"CNW_JOHNSTOWN_NE": {
+"name": "Johnstown, Nebr.",
+"p": [
+-100.063685,
+42.571889
+]
+},
+"CNW_WOOD_LAKE_NE": {
+"name": "Wood Lake, Nebr.",
+"p": [
+-100.23478,
+42.636753
+]
+},
+"CNW_VALENTINE_NE": {
+"name": "Valentine, Nebr.",
+"p": [
+-100.55047,
+42.871419
+]
+},
+"CNW_CROOKSTON_NE": {
+"name": "Crookston, Nebr.",
+"p": [
+-100.751657,
+42.926166
+]
+},
+"CNW_KILGORE_NE": {
+"name": "Kilgore, Nebr.",
+"p": [
+-100.948245,
+42.936184
+]
+},
+"CNW_NENZEL_NE": {
+"name": "Nenzel, Nebr.",
+"p": [
+-101.09554,
+42.927569
+]
+},
+"CNW_CODY_NE": {
+"name": "Cody, Nebr.",
+"p": [
+-101.245273,
+42.934935
+]
+},
+"CNW_ELI_NE": {
+"name": "Eli, Nebr.",
+"p": [
+-101.489688,
+42.943987
+]
+},
+"CNW_MERRIMAN_NE": {
+"name": "Merriman, Nebr.",
+"p": [
+-101.699171,
+42.920311
+]
+},
+"CNW_IRWIN_NE": {
+"name": "Irwin, Nebr.",
+"p": [
+-101.953784,
+42.878788
+]
+},
+"CNW_GORDON_NE": {
+"name": "Gordon, Nebr.",
+"p": [
+-102.20203,
+42.803188
+]
+},
+"CNW_CLINTON_NE": {
+"name": "Clinton, Nebr.",
+"p": [
+-102.345426,
+42.759559
+]
+},
+"CNW_RUSHVILLE_NE": {
+"name": "Rushville, Nebr.",
+"p": [
+-102.464286,
+42.719927
+]
+},
+"CNW_HAY_SPRINGS_NE": {
+"name": "Hay Springs, Nebr.",
+"p": [
+-102.689702,
+42.682106
+]
+},
+"CNW_CHADRON_NE": {
+"name": "Chadron, Nebr.",
+"p": [
+-102.998396,
+42.832676
+]
+},
+"CNW_DAKOTA_JUNCTION_NE": {
+"name": "Dakota Junction, Nebr.",
+"p": [
+-103.091348,
+42.859167
+]
+},
+"CNW_WHITNEY_NE": {
+"name": "Whitney, Nebr.",
+"p": [
+-103.258907,
+42.781177
+]
+},
+"CNW_CRAWFORD_NE": {
+"name": "Crawford, Nebr.",
+"p": [
+-103.417034,
+42.683915
+]
+},
+"CNW_FORT_ROBINSON_NE": {
+"name": "Fort Robinson, Nebr.",
+"p": [
+-103.465933,
+42.661909
+]
+},
+"CNW_GLEN_NE": {
+"name": "Glen, Nebr.",
+"p": [
+-103.585654,
+42.60716
+]
+},
+"CNW_ANDREWS_NE": {
+"name": "Andrews, Nebr.",
+"p": [
+-103.735674,
+42.63256
+]
+},
+"CNW_HARRISON_NE": {
+"name": "Harrison, Nebr.",
+"p": [
+-103.883494,
+42.685652
+]
+},
+"CNW_VAN_TASSELL_WY": {
+"name": "Van Tassell, Wyo.",
+"p": [
+-104.031529,
+42.666061
+]
+},
+"CNW_NODE_WY": {
+"name": "Node, Wyo.",
+"p": [
+-104.29664,
+42.718271
+]
+},
+"CNW_LUSK_WY": {
+"name": "Lusk, Wyo.",
+"p": [
+-104.450972,
+42.765743
+]
+},
+"CNW_MANVILLE_WY": {
+"name": "Manville, Wyo.",
+"p": [
+-104.616572,
+42.782459
+]
+},
+"CNW_KEELINE_WY": {
+"name": "Keeline, Wyo.",
+"p": [
+-104.757938,
+42.75833
+]
+},
+"CNW_LOST_SPRINGS_WY": {
+"name": "Lost Springs, Wyo.",
+"p": [
+-104.926909,
+42.763854
+]
+},
+"CNW_SHAWNEE_WY": {
+"name": "Shawnee, Wyo.",
+"p": [
+-105.012503,
+42.74628
+]
+},
+"CNW_FISHER_WY": {
+"name": "Fisher, Wyo.",
+"p": [
+-105.125249,
+42.687535
+]
+},
+"CNW_ORIN_WY": {
+"name": "Orin, Wyo.",
+"p": [
+-105.192807,
+42.654109
+]
+},
+"CNW_IRVINE_WY": {
+"name": "Irvine, Wyo.",
+"p": [
+-105.30449,
+42.664676
+]
+},
+"CNW_DOUGLAS_WY": {
+"name": "Douglas, Wyo.",
+"p": [
+-105.387675,
+42.759333
+]
+},
+"CNW_CAREYHURST_WY": {
+"name": "Careyhurst, Wyo.",
+"p": [
+-105.665139,
+42.849012
+]
+},
+"CNW_GLENROCK_WY": {
+"name": "Glenrock, Wyo.",
+"p": [
+-105.872841,
+42.862708
+]
+},
+"CNW_PARKERTON_WY": {
+"name": "Parkerton, Wyo.",
+"p": [
+-105.975256,
+42.850405
+]
+},
+"CNW_CASPER_WY": {
+"name": "Casper, Wyo.",
+"p": [
+-106.320277,
+42.848255
+]
+},
+"CNW_CADOMA_WY": {
+"name": "Cadoma, Wyo.",
+"p": [
+-106.452359,
+42.956215
+]
+},
+"CNW_ILLCO_WY": {
+"name": "Illco, Wyo.",
+"p": [
+-106.48727,
+43.001855
+]
+},
+"CNW_BUCKNUM_WY": {
+"name": "Bucknum, Wyo.",
+"p": [
+-106.609031,
+43.019795
+]
+},
+"CNW_POWDER_RIVER_WY": {
+"name": "Powder River, Wyo.",
+"p": [
+-106.944757,
+43.025978
+]
+},
+"CNW_LOX_WY": {
+"name": "Lox, Wyo.",
+"p": [
+-107.142896,
+43.030142
+]
+},
+"CNW_ARMINTO_WY": {
+"name": "Arminto, Wyo.",
+"p": [
+-107.276143,
+43.067858
+]
+},
+"CNW_LYSITE_WY": {
+"name": "Lysite, Wyo.",
+"p": [
+-107.690723,
+43.150757
+]
+},
+"CNW_SHOBON_WY": {
+"name": "Shobon, Wyo.",
+"p": [
+-108.049312,
+43.224978
+]
+},
+"CNW_SHOSHONI_WY": {
+"name": "Shoshoni, Wyo.",
+"p": [
+-108.110463,
+43.233627
+]
+},
+"CNW_NEBLE_WY": {
+"name": "Neble, Wyo.",
+"p": [
+-108.2611,
+43.111191
+]
+},
+"CNW_RIVERTON_WY": {
+"name": "Riverton, Wyo.",
+"p": [
+-108.386691,
+43.028266
+]
+},
+"CNW_ARAPAHOE_WY": {
+"name": "Arapahoe, Wyo.",
+"p": [
+-108.489479,
+42.96136
+]
+},
+"CNW_HUDSON_WI_2": {
+"name": "Hudson, Wis.",
+"p": [
+-108.581677,
+42.908788
+]
+},
+"CNW_LANDER_WY": {
+"name": "Lander, Wyo.",
+"p": [
+-108.727318,
+42.831912
+]
+},
+"CNW_WAYSIDE_SD": {
+"name": "Wayside, S. Dak.",
+"p": [
+-103.238262,
+42.984966
+]
+},
+"CNW_OELRICHS_SD": {
+"name": "Oelrichs, S. Dak.",
+"p": [
+-103.229608,
+43.182175
+]
+},
+"CNW_SMITHWICK_SD": {
+"name": "Smithwick, S. Dak.",
+"p": [
+-103.220202,
+43.308301
+]
+},
+"CNW_ORAL_SD": {
+"name": "Oral, S. Dak.",
+"p": [
+-103.268529,
+43.404102
+]
+},
+"CNW_BUFFALO_GAP_SD": {
+"name": "Buffalo Gap, S. Dak.",
+"p": [
+-103.31023,
+43.492349
+]
+},
+"CNW_MELVIN_SD": {
+"name": "Melvin, S. Dak.",
+"p": [
+-103.278911,
+43.593771
+]
+},
+"CNW_FAIRBURN_SD": {
+"name": "Fairburn, S. Dak.",
+"p": [
+-103.210743,
+43.687671
+]
+},
+"CNW_URBAN_SD": {
+"name": "Urban, S. Dak.",
+"p": [
+-103.202817,
+43.771059
+]
+},
+"CNW_HERMOSA_SD": {
+"name": "Hermosa, S. Dak.",
+"p": [
+-103.188768,
+43.839812
+]
+},
+"CNW_WARBONNET_SD": {
+"name": "Warbonnet, S. Dak.",
+"p": [
+-103.131846,
+43.996589
+]
+},
+"CNW_RAPID_CITY_SD": {
+"name": "Rapid City, S. Dak.",
+"p": [
+-103.229841,
+44.082645
+]
+},
+"CNW_PIEDMONT_SD": {
+"name": "Piedmont, S. Dak.",
+"p": [
+-103.386463,
+44.232214
+]
+},
+"CNW_TILFORD_SD": {
+"name": "Tilford, S. Dak.",
+"p": [
+-103.427617,
+44.296783
+]
+},
+"CNW_STURGIS_SD": {
+"name": "Sturgis, S. Dak.",
+"p": [
+-103.514254,
+44.407335
+]
+},
+"CNW_WHITEWOOD_SD": {
+"name": "Whitewood, S. Dak.",
+"p": [
+-103.637895,
+44.461419
+]
+},
+"CNW_ST_ONGE_SD": {
+"name": "St. Onge, S. Dak.",
+"p": [
+-103.721244,
+44.546074
+]
+},
+"CNW_REDWATER_SD": {
+"name": "Redwater, S. Dak.",
+"p": [
+-103.794303,
+44.613212
+]
+},
+"CNW_BELLE_FOURCHE_SD": {
+"name": "Belle Fourche, S. Dak.",
+"p": [
+-103.852211,
+44.670357
+]
+},
+"CNW_FRUITDALE_SD": {
+"name": "Fruitdale, S. Dak.",
+"p": [
+-103.695547,
+44.666987
+]
+},
+"CNW_NISLAND_SD": {
+"name": "Nisland, S. Dak.",
+"p": [
+-103.549768,
+44.674341
+]
+},
+"CNW_NEWELL_SD": {
+"name": "Newell, S. Dak.",
+"p": [
+-103.413232,
+44.707457
+]
+},
+"CNW_DEADWOOD_SD": {
+"name": "Deadwood, S. Dak.",
+"p": [
+-103.729476,
+44.376588
+]
+},
+"CNW_SNYDER_NE": {
+"name": "Snyder, Nebr.",
+"p": [
+-96.788344,
+41.702037
+]
+},
+"CNW_DODGE_NE": {
+"name": "Dodge, Nebr.",
+"p": [
+-96.88423,
+41.719849
+]
+},
+"CNW_HOWELLS_NE": {
+"name": "Howells, Nebr.",
+"p": [
+-97.001468,
+41.725743
+]
+},
+"CNW_CLARKSON_NE": {
+"name": "Clarkson, Nebr.",
+"p": [
+-97.121481,
+41.727671
+]
+},
+"CNW_LEIGH_NE": {
+"name": "Leigh, Nebr.",
+"p": [
+-97.236346,
+41.702906
+]
+},
+"CNW_CRESTON_NE": {
+"name": "Creston, Nebr.",
+"p": [
+-97.363535,
+41.704208
+]
+},
+"CNW_HUMPHREY_NE": {
+"name": "Humphrey, Nebr.",
+"p": [
+-97.480147,
+41.687549
+]
+},
+"CNW_CORNLEA_NE": {
+"name": "Cornlea, Nebr.",
+"p": [
+-97.561999,
+41.678412
+]
+},
+"CNW_LINDSAY_NE": {
+"name": "Lindsay, Nebr.",
+"p": [
+-97.693626,
+41.696766
+]
+},
+"CNW_NEWMAN_GROVE_NE": {
+"name": "Newman Grove, Nebr.",
+"p": [
+-97.777609,
+41.744481
+]
+},
+"CNW_ALBION_NE": {
+"name": "Albion, Nebr.",
+"p": [
+-98.000365,
+41.694531
+]
+},
+"CNW_LORETTO_NE": {
+"name": "Loretto, Nebr.",
+"p": [
+-98.081715,
+41.76633
+]
+},
+"CNW_PETERSBURG_NE": {
+"name": "Petersburg, Nebr.",
+"p": [
+-98.081264,
+41.854022
+]
+},
+"CNW_RAEVILLE_NE": {
+"name": "Raeville, Nebr.",
+"p": [
+-98.061798,
+41.89636
+]
+},
+"CNW_ELGIN_NE": {
+"name": "Elgin, Nebr.",
+"p": [
+-98.086034,
+41.983685
+]
+},
+"CNW_PLATTE_RIVER_NE": {
+"name": "Platte River, Nebr.",
+"p": [
+-96.608732,
+41.429796
+]
+},
+"CNW_MORSE_BLUFF_NE": {
+"name": "Morse Bluff, Nebr.",
+"p": [
+-96.771407,
+41.433499
+]
+},
+"CNW_LINWOOD_NE": {
+"name": "Linwood, Nebr.",
+"p": [
+-96.933172,
+41.414749
+]
+},
+"CNW_ABIE_NE": {
+"name": "Abie, Nebr.",
+"p": [
+-96.951705,
+41.3321
+]
+},
+"CNW_BRUNO_NE": {
+"name": "Bruno, Nebr.",
+"p": [
+-96.961781,
+41.283631
+]
+},
+"CNW_BRAINARD_NE": {
+"name": "Brainard, Nebr.",
+"p": [
+-97.003552,
+41.183201
+]
+},
+"CNW_DWIGHT_NE": {
+"name": "Dwight, Nebr.",
+"p": [
+-97.018149,
+41.082646
+]
+},
+"CNW_BEE_NE": {
+"name": "Bee, Nebr.",
+"p": [
+-97.06024,
+41.006965
+]
+},
+"CNW_SEWARD_NE": {
+"name": "Seward, Nebr.",
+"p": [
+-97.105579,
+40.908544
+]
+},
+"CNW_GOEHNER_NE": {
+"name": "Goehner, Nebr.",
+"p": [
+-97.220829,
+40.83452
+]
+},
+"CNW_BEAVER_CROSSING_NE": {
+"name": "Beaver Crossing, Nebr.",
+"p": [
+-97.285684,
+40.776402
+]
+},
+"CNW_CORDOVA_NE": {
+"name": "Cordova, Nebr.",
+"p": [
+-97.355527,
+40.716224
+]
+},
+"CNW_EXETER_NE": {
+"name": "Exeter, Nebr.",
+"p": [
+-97.44955,
+40.643691
+]
+},
+"CNW_GENEVA_NE": {
+"name": "Geneva, Nebr.",
+"p": [
+-97.605163,
+40.527495
+]
+},
+"CNW_MARTLAND_NE": {
+"name": "Martland, Nebr.",
+"p": [
+-97.671783,
+40.457049
+]
+},
+"CNW_SHICKLEY_NE": {
+"name": "Shickley, Nebr.",
+"p": [
+-97.718731,
+40.414056
+]
+},
+"CNW_CARLISLE_NE": {
+"name": "Carlisle, Nebr.",
+"p": [
+-97.762567,
+40.35543
+]
+},
+"CNW_DAVENPORT_NE": {
+"name": "Davenport, Nebr.",
+"p": [
+-97.802686,
+40.312064
+]
+},
+"CNW_OAK_NE": {
+"name": "Oak, Nebr.",
+"p": [
+-97.90633,
+40.244521
+]
+},
+"CNW_NORA_NE": {
+"name": "Nora, Nebr.",
+"p": [
+-97.96138,
+40.164099
+]
+},
+"CNW_CADAMS_NE": {
+"name": "Cadams, Nebr.",
+"p": [
+-98.012248,
+40.100941
+]
+},
+"CNW_SUPERIOR_WI_2": {
+"name": "Superior, Wis.",
+"p": [
+-98.057337,
+40.017294
+]
+},
+"CNW_WAKEFIELD_NE": {
+"name": "Wakefield, Nebr.",
+"p": [
+-96.864598,
+42.270836
+]
+},
+"CNW_CONCORD_NE": {
+"name": "Concord, Nebr.",
+"p": [
+-96.991165,
+42.382625
+]
+},
+"CNW_LAUREL_NE": {
+"name": "Laurel, Nebr.",
+"p": [
+-97.088687,
+42.431416
+]
+},
+"CNW_COLERIDGE_NE": {
+"name": "Coleridge, Nebr.",
+"p": [
+-97.20259,
+42.507188
+]
+},
+"CNW_HARTINGTON_NE": {
+"name": "Hartington, Nebr.",
+"p": [
+-97.263066,
+42.623469
+]
+},
+"CNW_FORDYCE_NE": {
+"name": "Fordyce, Nebr.",
+"p": [
+-97.361411,
+42.70022
+]
+},
+"CNW_CROFTON_NE": {
+"name": "Crofton, Nebr.",
+"p": [
+-97.496629,
+42.725995
+]
+},
+"CNW_WAYNE_NE": {
+"name": "Wayne, Nebr.",
+"p": [
+-97.016934,
+42.229198
+]
+},
+"CNW_CARROLL_NE": {
+"name": "Carroll, Nebr.",
+"p": [
+-97.188168,
+42.277261
+]
+},
+"CNW_SHOLES_NE": {
+"name": "Sholes, Nebr.",
+"p": [
+-97.293289,
+42.331706
+]
+},
+"CNW_RANDOLPH_NE": {
+"name": "Randolph, Nebr.",
+"p": [
+-97.355859,
+42.379841
+]
+},
+"CNW_MAGNET_NE": {
+"name": "Magnet, Nebr.",
+"p": [
+-97.471538,
+42.457983
+]
+},
+"CNW_WAUSA_NE": {
+"name": "Wausa, Nebr.",
+"p": [
+-97.539686,
+42.501368
+]
+},
+"CNW_BLOOMFIELD_NE": {
+"name": "Bloomfield, Nebr.",
+"p": [
+-97.64305,
+42.601795
+]
+},
+"CNW_KENDALLS_WI": {
+"name": "Kendalls, Wis.",
+"p": [
+-90.368806,
+43.793397
+]
+},
+"CNW_WILTON_WI": {
+"name": "Wilton, Wis.",
+"p": [
+-90.530201,
+43.815118
+]
+},
+"CNW_NORWALK_WI": {
+"name": "Norwalk, Wis.",
+"p": [
+-90.619001,
+43.831357
+]
+},
+"CNW_ROCKLAND_WI": {
+"name": "Rockland, Wis.",
+"p": [
+-90.917567,
+43.903468
+]
+},
+"CNW_BANGOR_WI": {
+"name": "Bangor, Wis.",
+"p": [
+-90.990225,
+43.88957
+]
+},
+"CNW_WEST_SALEM_WI": {
+"name": "West Salem, Wis.",
+"p": [
+-91.081157,
+43.894799
+]
+},
+"CNW_LA_CROSSE_WI": {
+"name": "La Crosse, Wis.",
+"p": [
+-91.251626,
+43.8138
+]
+},
+"CNW_ONALASKA_WI": {
+"name": "Onalaska, Wis.",
+"p": [
+-91.236022,
+43.884379
+]
+},
+"CNW_MIDWAY_WI": {
+"name": "Midway, Wis.",
+"p": [
+-91.263405,
+43.929579
+]
+},
+"CNW_TREMPEALEAU_WI": {
+"name": "Trempealeau, Wis.",
+"p": [
+-91.434685,
+44.009861
+]
+},
+"CNW_WINONA_MN": {
+"name": "Winona, Minn.",
+"p": [
+-91.636893,
+44.054728
+]
+},
+"CNW_MINNESOTA_CITY_MN": {
+"name": "Minnesota City, Minn.",
+"p": [
+-91.746879,
+44.090433
+]
+},
+"CNW_STOCKTON_MN": {
+"name": "Stockton, Minn.",
+"p": [
+-91.771746,
+44.028341
+]
+},
+"CNW_LEWISTON_MN": {
+"name": "Lewiston, Minn.",
+"p": [
+-91.868899,
+43.984092
+]
+},
+"CNW_UTICA_MN": {
+"name": "Utica, Minn.",
+"p": [
+-91.935362,
+43.978682
+]
+},
+"CNW_ST_CHARLES_MN": {
+"name": "St. Charles, Minn.",
+"p": [
+-92.067244,
+43.966918
+]
+},
+"CNW_DOVER_MN": {
+"name": "Dover, Minn.",
+"p": [
+-92.13836,
+43.975925
+]
+},
+"CNW_EYOTA_MN": {
+"name": "Eyota, Minn.",
+"p": [
+-92.227865,
+43.988648
+]
+},
+"CNW_HAVERHILL_MN": {
+"name": "Haverhill, Minn.",
+"p": [
+-92.360771,
+44.007018
+]
+},
+"CNW_ROCHESTER_MN": {
+"name": "Rochester, Minn.",
+"p": [
+-92.466771,
+44.027681
+]
+},
+"CNW_BYRON_MN": {
+"name": "Byron, Minn.",
+"p": [
+-92.645973,
+44.031594
+]
+},
+"CNW_KASSON_MN": {
+"name": "Kasson, Minn.",
+"p": [
+-92.750257,
+44.028955
+]
+},
+"CNW_DODGE_CENTER_MN": {
+"name": "Dodge Center, Minn.",
+"p": [
+-92.854009,
+44.027462
+]
+},
+"CNW_CLAREMONT_MN": {
+"name": "Claremont, Minn.",
+"p": [
+-92.998134,
+44.043302
+]
+},
+"CNW_OWATONNA_MN": {
+"name": "Owatonna, Minn.",
+"p": [
+-93.224837,
+44.090101
+]
+},
+"CNW_MERIDEN_MN": {
+"name": "Meriden, Minn.",
+"p": [
+-93.39397,
+44.073523
+]
+},
+"CNW_WASECA_MN": {
+"name": "Waseca, Minn.",
+"p": [
+-93.507381,
+44.075654
+]
+},
+"CNW_JANESVILLE_MN": {
+"name": "Janesville, Minn.",
+"p": [
+-93.708262,
+44.114738
+]
+},
+"CNW_SMITHS_MILL_MN": {
+"name": "Smiths Mill, Minn.",
+"p": [
+-93.766579,
+44.133226
+]
+},
+"CNW_EAGLE_LAKE_MN": {
+"name": "Eagle Lake, Minn.",
+"p": [
+-93.881644,
+44.164775
+]
+},
+"CNW_JUDSON_MN": {
+"name": "Judson, Minn.",
+"p": [
+-94.205173,
+44.197091
+]
+},
+"CNW_CAMBRIA_MN": {
+"name": "Cambria, Minn.",
+"p": [
+-94.320208,
+44.240361
+]
+},
+"CNW_NEW_ULM_MN": {
+"name": "New Ulm, Minn.",
+"p": [
+-94.454951,
+44.314695
+]
+},
+"CNW_ESSIG_MN": {
+"name": "Essig, Minn.",
+"p": [
+-94.606775,
+44.322891
+]
+},
+"CNW_SLEEPY_EYE_MN": {
+"name": "Sleepy Eye, Minn.",
+"p": [
+-94.724576,
+44.298337
+]
+},
+"CNW_COBDEN_MN": {
+"name": "Cobden, Minn.",
+"p": [
+-94.84715,
+44.287928
+]
+},
+"CNW_SPRINGFIELD_MN": {
+"name": "Springfield, Minn.",
+"p": [
+-94.975333,
+44.237963
+]
+},
+"CNW_LAMBERTON_MN": {
+"name": "Lamberton, Minn.",
+"p": [
+-95.264779,
+44.232792
+]
+},
+"CNW_REVERE_MN": {
+"name": "Revere, Minn.",
+"p": [
+-95.365075,
+44.224327
+]
+},
+"CNW_WALNUT_GROVE_MN": {
+"name": "Walnut Grove, Minn.",
+"p": [
+-95.468807,
+44.224625
+]
+},
+"CNW_TRACY_MN": {
+"name": "Tracy, Minn.",
+"p": [
+-95.620283,
+44.231485
+]
+},
+"CNW_GARVIN_MN": {
+"name": "Garvin, Minn.",
+"p": [
+-95.758988,
+44.217885
+]
+},
+"CNW_BALATON_MN": {
+"name": "Balaton, Minn.",
+"p": [
+-95.870542,
+44.234566
+]
+},
+"CNW_BURCHARD_MN": {
+"name": "Burchard, Minn.",
+"p": [
+-95.986201,
+44.257873
+]
+},
+"CNW_TYLER_MN": {
+"name": "Tyler, Minn.",
+"p": [
+-96.135456,
+44.276503
+]
+},
+"CNW_LAKE_BENTON_MN": {
+"name": "Lake Benton, Minn.",
+"p": [
+-96.288304,
+44.262663
+]
+},
+"CNW_VERDI_MN": {
+"name": "Verdi, Minn.",
+"p": [
+-96.351703,
+44.209927
+]
+},
+"CNW_ELKTON_SD": {
+"name": "Elkton, S. Dak.",
+"p": [
+-96.481214,
+44.23823
+]
+},
+"CNW_AURORA_SD": {
+"name": "Aurora, S. Dak.",
+"p": [
+-96.686989,
+44.282784
+]
+},
+"CNW_BROOKINGS_SD": {
+"name": "Brookings, S. Dak.",
+"p": [
+-96.800994,
+44.307242
+]
+},
+"CNW_VOLGA_SD": {
+"name": "Volga, S. Dak.",
+"p": [
+-96.926309,
+44.325548
+]
+},
+"CNW_ARLINGTON_SD": {
+"name": "Arlington, S. Dak.",
+"p": [
+-97.132472,
+44.364524
+]
+},
+"CNW_HETLAND_SD": {
+"name": "Hetland, S. Dak.",
+"p": [
+-97.234954,
+44.376999
+]
+},
+"CNW_LAKE_PRESTON_SD": {
+"name": "Lake Preston, S. Dak.",
+"p": [
+-97.377109,
+44.365609
+]
+},
+"CNW_DE_SMET_SD": {
+"name": "De Smet, S. Dak.",
+"p": [
+-97.549557,
+44.388122
+]
+},
+"CNW_MANCHESTER_SD": {
+"name": "Manchester, S. Dak.",
+"p": [
+-97.720249,
+44.368804
+]
+},
+"CNW_WOLSEY_SD": {
+"name": "Wolsey, S. Dak.",
+"p": [
+-98.476478,
+44.41191
+]
+},
+"CNW_WESSINGTON_SD": {
+"name": "Wessington, S. Dak.",
+"p": [
+-98.697444,
+44.454821
+]
+},
+"CNW_VAYLAND_SD": {
+"name": "Vayland, S. Dak.",
+"p": [
+-98.79793,
+44.492813
+]
+},
+"CNW_ST_LAWRENCE_SD": {
+"name": "St. Lawrence, S. Dak.",
+"p": [
+-98.9381,
+44.514592
+]
+},
+"CNW_MILLER_SD": {
+"name": "Miller, S. Dak.",
+"p": [
+-98.988051,
+44.515345
+]
+},
+"CNW_REE_HEIGHTS_SD": {
+"name": "Ree Heights, S. Dak.",
+"p": [
+-99.200836,
+44.518418
+]
+},
+"CNW_HIGHMORE_SD": {
+"name": "Highmore, S. Dak.",
+"p": [
+-99.442159,
+44.521437
+]
+},
+"CNW_HOLABIRD_SD": {
+"name": "Holabird, S. Dak.",
+"p": [
+-99.604948,
+44.523199
+]
+},
+"CNW_HARROLD_SD": {
+"name": "Harrold, S. Dak.",
+"p": [
+-99.746289,
+44.524507
+]
+},
+"CNW_BLUNT_SD": {
+"name": "Blunt, S. Dak.",
+"p": [
+-99.989915,
+44.504144
+]
+},
+"CNW_CANNING_SD": {
+"name": "Canning, S. Dak.",
+"p": [
+-100.041418,
+44.394993
+]
+},
+"CNW_PIERRE_SD": {
+"name": "Pierre, S. Dak.",
+"p": [
+-100.351892,
+44.366933
+]
+},
+"CNW_FORT_PIERRE_SD": {
+"name": "Fort Pierre, S. Dak.",
+"p": [
+-100.376317,
+44.359355
+]
+},
+"CNW_TETON_SD": {
+"name": "Teton, S. Dak.",
+"p": [
+-100.501035,
+44.29177
+]
+},
+"CNW_WENDTE_SD": {
+"name": "Wendte, S. Dak.",
+"p": [
+-100.664026,
+44.245775
+]
+},
+"CNW_VAN_METRE_SD": {
+"name": "Van Metre, S. Dak.",
+"p": [
+-100.794523,
+44.159863
+]
+},
+"CNW_CAPA_SD": {
+"name": "Capa, S. Dak.",
+"p": [
+-100.975491,
+44.109049
+]
+},
+"CNW_MIDLAND_SD": {
+"name": "Midland, S. Dak.",
+"p": [
+-101.153683,
+44.069626
+]
+},
+"CNW_NOWLIN_SD": {
+"name": "Nowlin, S. Dak.",
+"p": [
+-101.301071,
+44.048102
+]
+},
+"CNW_POWELL_SD": {
+"name": "Powell, S. Dak.",
+"p": [
+-101.490501,
+44.044278
+]
+},
+"CNW_PHILIP_SD": {
+"name": "Philip, S. Dak.",
+"p": [
+-101.664495,
+44.037807
+]
+},
+"CNW_COTTONWOOD_SD": {
+"name": "Cottonwood, S. Dak.",
+"p": [
+-101.905534,
+43.965286
+]
+},
+"CNW_QUINN_SD": {
+"name": "Quinn, S. Dak.",
+"p": [
+-102.12587,
+43.986406
+]
+},
+"CNW_WALL_SD": {
+"name": "Wall, S. Dak.",
+"p": [
+-102.243366,
+43.993286
+]
+},
+"CNW_WASTA_SD": {
+"name": "Wasta, S. Dak.",
+"p": [
+-102.446403,
+44.066397
+]
+},
+"CNW_OWANKA_SD": {
+"name": "Owanka, S. Dak.",
+"p": [
+-102.590102,
+44.021628
+]
+},
+"CNW_UNDERWOOD_SD": {
+"name": "Underwood, S. Dak.",
+"p": [
+-102.83729,
+44.090859
+]
+},
+"CNW_BOX_ELDER_SD": {
+"name": "Box Elder, S. Dak.",
+"p": [
+-103.068355,
+44.112793
+]
+},
+"CNW_SUSSEX_WI": {
+"name": "Sussex, Wis.",
+"p": [
+-88.221049,
+43.139207
+]
+},
+"CNW_NORTH_LAKE_WI": {
+"name": "North Lake, Wis.",
+"p": [
+-88.354195,
+43.160867
+]
+},
+"CNW_GALESVILLE_WI": {
+"name": "Galesville, Wis.",
+"p": [
+-91.349,
+44.081
+]
+},
+"CNW_ARCO_MN": {
+"name": "Arco, Minn.",
+"p": [
+-96.182011,
+44.381783
+]
+},
+"CNW_IVANHOE_MN": {
+"name": "Ivanhoe, Minn.",
+"p": [
+-96.246339,
+44.464536
+]
+},
+"CNW_HENDRICKS_MN": {
+"name": "Hendricks, Minn.",
+"p": [
+-96.425619,
+44.504473
+]
+},
+"CNW_ASTORIA_SD": {
+"name": "Astoria, S. Dak.",
+"p": [
+-96.551627,
+44.561098
+]
+},
+"CNW_EVAN_MN": {
+"name": "Evan, Minn.",
+"p": [
+-94.840747,
+44.354694
+]
+},
+"CNW_MORGAN_MN": {
+"name": "Morgan, Minn.",
+"p": [
+-94.929107,
+44.414732
+]
+},
+"CNW_GILFILLAN_MN": {
+"name": "Gilfillan, Minn.",
+"p": [
+-94.995563,
+44.459914
+]
+},
+"CNW_REDWOOD_FALLS_MN": {
+"name": "Redwood Falls, Minn.",
+"p": [
+-95.117084,
+44.53292
+]
+},
+"CNW_AMIRET_MN": {
+"name": "Amiret, Minn.",
+"p": [
+-95.695916,
+44.316161
+]
+},
+"CNW_MARSHALL_MN": {
+"name": "Marshall, Minn.",
+"p": [
+-95.790186,
+44.44627
+]
+},
+"CNW_GHENT_MN": {
+"name": "Ghent, Minn.",
+"p": [
+-95.891657,
+44.512009
+]
+},
+"CNW_MINNEOTA_MN": {
+"name": "Minneota, Minn.",
+"p": [
+-95.986763,
+44.558338
+]
+},
+"CNW_TAUNTON_MN": {
+"name": "Taunton, Minn.",
+"p": [
+-96.065542,
+44.592474
+]
+},
+"CNW_PORTER_MN": {
+"name": "Porter, Minn.",
+"p": [
+-96.165291,
+44.633519
+]
+},
+"CNW_CANBY_MN": {
+"name": "Canby, Minn.",
+"p": [
+-96.277617,
+44.708398
+]
+},
+"CNW_BURR_MN": {
+"name": "Burr, Minn.",
+"p": [
+-96.359075,
+44.748032
+]
+},
+"CNW_GARY_SD": {
+"name": "Gary, S. Dak.",
+"p": [
+-96.45567,
+44.791792
+]
+},
+"CNW_MORITZ_SD": {
+"name": "Moritz, S. Dak.",
+"p": [
+-96.557592,
+44.834582
+]
+},
+"CNW_ALTAMONT_SD": {
+"name": "Altamont, S. Dak.",
+"p": [
+-96.685803,
+44.840451
+]
+},
+"CNW_GOODWIN_SD": {
+"name": "Goodwin, S. Dak.",
+"p": [
+-96.851311,
+44.876994
+]
+},
+"CNW_KRANZBURG_SD": {
+"name": "Kranzburg, S. Dak.",
+"p": [
+-96.938998,
+44.890039
+]
+},
+"CNW_WATERTOWN_SD": {
+"name": "Watertown, S. Dak.",
+"p": [
+-97.113223,
+44.9023
+]
+},
+"CNW_KAMPESKA_SD": {
+"name": "Kampeska, S. Dak.",
+"p": [
+-97.273138,
+44.876951
+]
+},
+"CNW_HENRY_SD": {
+"name": "Henry, S. Dak.",
+"p": [
+-97.468913,
+44.879943
+]
+},
+"CNW_CLARK_SD": {
+"name": "Clark, S. Dak.",
+"p": [
+-97.73303,
+44.877294
+]
+},
+"CNW_RAYMOND_SD": {
+"name": "Raymond, S. Dak.",
+"p": [
+-97.958712,
+44.90777
+]
+},
+"CNW_DOLAND_SD": {
+"name": "Doland, S. Dak.",
+"p": [
+-98.100245,
+44.894223
+]
+},
+"CNW_FRANKFORT_SD": {
+"name": "Frankfort, S. Dak.",
+"p": [
+-98.300379,
+44.874722
+]
+},
+"CNW_ZELL_SD": {
+"name": "Zell, S. Dak.",
+"p": [
+-98.725756,
+44.899259
+]
+},
+"CNW_ROCKHAM_SD": {
+"name": "Rockham, S. Dak.",
+"p": [
+-98.820698,
+44.905287
+]
+},
+"CNW_MIRANDA_SD": {
+"name": "Miranda, S. Dak.",
+"p": [
+-98.963656,
+44.968854
+]
+},
+"CNW_FAULKTON_SD": {
+"name": "Faulkton, S. Dak.",
+"p": [
+-99.12425,
+45.029347
+]
+},
+"CNW_BURKMERE_SD": {
+"name": "Burkmere, S. Dak.",
+"p": [
+-99.308205,
+45.049282
+]
+},
+"CNW_SENECA_SD": {
+"name": "Seneca, S. Dak.",
+"p": [
+-99.52625,
+45.059033
+]
+},
+"CNW_LEBANON_SD": {
+"name": "Lebanon, S. Dak.",
+"p": [
+-99.761548,
+45.068119
+]
+},
+"CNW_GETTYSBURG_SD": {
+"name": "Gettysburg, S. Dak.",
+"p": [
+-99.955049,
+45.015724
+]
+},
+"CNW_GORMAN_SD": {
+"name": "Gorman, S. Dak.",
+"p": [
+-100.075003,
+44.927896
+]
+},
+"CNW_AGAR_SD": {
+"name": "Agar, S. Dak.",
+"p": [
+-100.075869,
+44.83779
+]
+},
+"CNW_ONIDA_SD": {
+"name": "Onida, S. Dak.",
+"p": [
+-100.071653,
+44.706244
+]
+},
+"CNW_EAKIN_SD": {
+"name": "Eakin, S. Dak.",
+"p": [
+-100.032957,
+44.618515
+]
+},
+"CNW_VIOLA_MN": {
+"name": "Viola, Minn.",
+"p": [
+-92.269323,
+44.061624
+]
+},
+"CNW_ELGIN_MN": {
+"name": "Elgin, Minn.",
+"p": [
+-92.252914,
+44.13075
+]
+},
+"CNW_PLAINVIEW_MN": {
+"name": "Plainview, Minn.",
+"p": [
+-92.172857,
+44.164208
+]
+},
+"CNW_CLEMENTS_MN": {
+"name": "Clements, Minn.",
+"p": [
+-95.051454,
+44.37871
+]
+},
+"CNW_WABASSO_MN": {
+"name": "Wabasso, Minn.",
+"p": [
+-95.257952,
+44.401383
+]
+},
+"CNW_LUCAN_MN": {
+"name": "Lucan, Minn.",
+"p": [
+-95.411253,
+44.41107
+]
+},
+"CNW_MILROY_MN": {
+"name": "Milroy, Minn.",
+"p": [
+-95.555752,
+44.420305
+]
+},
+"CNW_DUDLEY_MN": {
+"name": "Dudley, Minn.",
+"p": [
+-95.692455,
+44.424683
+]
+},
+"CNW_SEAFORTH_MN": {
+"name": "Seaforth, Minn.",
+"p": [
+-95.329055,
+44.479306
+]
+},
+"CNW_VESTA_MN": {
+"name": "Vesta, Minn.",
+"p": [
+-95.422407,
+44.50655
+]
+},
+"CNW_TRAVERSE_MN": {
+"name": "Traverse, Minn.",
+"p": [
+-94.020992,
+44.34682
+]
+},
+"CNW_OSHAWA_MN": {
+"name": "Oshawa, Minn.",
+"p": [
+-94.106711,
+44.299587
+]
+},
+"CNW_NICOLLET_MN": {
+"name": "Nicollet, Minn.",
+"p": [
+-94.187507,
+44.27726
+]
+},
+"CNW_COURTLAND_MN": {
+"name": "Courtland, Minn.",
+"p": [
+-94.340802,
+44.267424
+]
+},
+"CNW_OSHKOSH_WI": {
+"name": "Oshkosh, Wis.",
+"p": [
+-88.547884,
+44.020168
+]
+},
+"CNW_ALLENVILLE_WI": {
+"name": "Allenville, Wis.",
+"p": [
+-88.624452,
+44.15024
+]
+},
+"CNW_LARSEN_WI": {
+"name": "Larsen, Wis.",
+"p": [
+-88.618882,
+44.204157
+]
+},
+"CNW_MEDINA_JUNCTION_WI": {
+"name": "Medina Junction, Wis.",
+"p": [
+-88.624076,
+44.243271
+]
+},
+"CNW_MEDINA_WI": {
+"name": "Medina, Wis.",
+"p": [
+-88.630615,
+44.279013
+]
+},
+"CNW_HORTONVILLE_WI": {
+"name": "Hortonville, Wis.",
+"p": [
+-88.641982,
+44.331287
+]
+},
+"CNW_BRUCE_SD": {
+"name": "Bruce, S. Dak.",
+"p": [
+-96.888273,
+44.437176
+]
+},
+"CNW_ESTELLINE_SD": {
+"name": "Estelline, S. Dak.",
+"p": [
+-96.904247,
+44.573944
+]
+},
+"CNW_DEMPSTER_SD": {
+"name": "Dempster, S. Dak.",
+"p": [
+-96.953941,
+44.631328
+]
+},
+"CNW_CASTLEWOOD_SD": {
+"name": "Castlewood, S. Dak.",
+"p": [
+-97.032728,
+44.722261
+]
+},
+"CNW_APPLEBY_SD": {
+"name": "Appleby, S. Dak.",
+"p": [
+-97.051497,
+44.817458
+]
+},
+"CNW_PELICAN_LAKE_WI": {
+"name": "Pelican Lake, Wis.",
+"p": [
+-89.163382,
+45.501904
+]
+},
+"CNW_LENOX_WI": {
+"name": "Lenox, Wis.",
+"p": [
+-89.064318,
+45.515259
+]
+},
+"CNW_NASHVILLE_WI": {
+"name": "Nashville, Wis.",
+"p": [
+-89.028906,
+45.523735
+]
+},
+"CNW_CRANDON_WI": {
+"name": "Crandon, Wis.",
+"p": [
+-88.904862,
+45.573343
+]
+},
+"CNW_GRANVILLE_WI": {
+"name": "Granville, Wis.",
+"p": [
+-88.049748,
+43.178799
+]
+},
+"CNW_ROCKFIELD_WI": {
+"name": "Rockfield, Wis.",
+"p": [
+-88.125395,
+43.258767
+]
+},
+"CNW_JACKSON_WI": {
+"name": "Jackson, Wis.",
+"p": [
+-88.166206,
+43.324085
+]
+},
+"CNW_WEST_BEND_WI": {
+"name": "West Bend, Wis.",
+"p": [
+-88.181168,
+43.425262
+]
+},
+"CNW_BARTON_WI": {
+"name": "Barton, Wis.",
+"p": [
+-88.180556,
+43.442389
+]
+},
+"CNW_KEWASKUM_WI": {
+"name": "Kewaskum, Wis.",
+"p": [
+-88.227139,
+43.521136
+]
+},
+"CNW_CAMPBELLSPORT_WI": {
+"name": "Campbellsport, Wis.",
+"p": [
+-88.285219,
+43.594976
+]
+},
+"CNW_EDEN_WI": {
+"name": "Eden, Wis.",
+"p": [
+-88.363259,
+43.692486
+]
+},
+"CNW_WINNEBAGO_WI": {
+"name": "Winnebago, Wis.",
+"p": [
+-88.529591,
+44.066934
+]
+},
+"CNW_NEENAH_MENASHA_WI": {
+"name": "Neenah-Menasha, Wis.",
+"p": [
+-88.457492,
+44.187938
+]
+},
+"CNW_APPLETON_JUNCTION_WI": {
+"name": "Appleton Junction, Wis.",
+"p": [
+-88.430449,
+44.254777
+]
+},
+"CNW_APPLETON_WI": {
+"name": "Appleton, Wis.",
+"p": [
+-88.412768,
+44.262989
+]
+},
+"CNW_LITTLE_CHUTE_WI": {
+"name": "Little Chute, Wis.",
+"p": [
+-88.319408,
+44.285301
+]
+},
+"CNW_KAUKAUNA_WI": {
+"name": "Kaukauna, Wis.",
+"p": [
+-88.272668,
+44.286946
+]
+},
+"CNW_WRIGHTSTOWN_WI": {
+"name": "Wrightstown, Wis.",
+"p": [
+-88.176425,
+44.326264
+]
+},
+"CNW_DE_PERE_WI": {
+"name": "De Pere, Wis.",
+"p": [
+-88.073876,
+44.444573
+]
+},
+"CNW_BIG_SUAMICO_WI": {
+"name": "Big Suamico, Wis.",
+"p": [
+-88.052918,
+44.627891
+]
+},
+"CNW_LITTLE_SUAMICO_WI": {
+"name": "Little Suamico, Wis.",
+"p": [
+-88.009353,
+44.708524
+]
+},
+"CNW_PENSAUKEE_WI": {
+"name": "Pensaukee, Wis.",
+"p": [
+-87.913905,
+44.821408
+]
+},
+"CNW_OCONTO_WI": {
+"name": "Oconto, Wis.",
+"p": [
+-87.881963,
+44.889429
+]
+},
+"CNW_PESHTIGO_WI": {
+"name": "Peshtigo, Wis.",
+"p": [
+-87.745991,
+45.047098
+]
+},
+"CNW_MARINETTE_WI": {
+"name": "Marinette, Wis.",
+"p": [
+-87.636336,
+45.100317
+]
+},
+"CNW_MENOMINEE_MI": {
+"name": "Menominee, Mich.",
+"p": [
+-87.617452,
+45.118148
+]
+},
+"CNW_WALLACE_MI": {
+"name": "Wallace, Mich.",
+"p": [
+-87.617329,
+45.333343
+]
+},
+"CNW_INGALLS_MI": {
+"name": "Ingalls, Mich.",
+"p": [
+-87.611829,
+45.380053
+]
+},
+"CNW_STEPHENSON_MI": {
+"name": "Stephenson, Mich.",
+"p": [
+-87.609955,
+45.415516
+]
+},
+"CNW_DAGGETT_MI": {
+"name": "Daggett, Mich.",
+"p": [
+-87.605294,
+45.462974
+]
+},
+"CNW_BAGLEY_MI": {
+"name": "Bagley, Mich.",
+"p": [
+-87.576571,
+45.554321
+]
+},
+"CNW_CARNEY_MI": {
+"name": "Carney, Mich.",
+"p": [
+-87.557207,
+45.587273
+]
+},
+"CNW_NADEAU_MI": {
+"name": "Nadeau, Mich.",
+"p": [
+-87.5556,
+45.611866
+]
+},
+"CNW_POWERS_MI": {
+"name": "Powers, Mich.",
+"p": [
+-87.52633,
+45.689687
+]
+},
+"CNW_WILSON_MI": {
+"name": "Wilson, Mich.",
+"p": [
+-87.435215,
+45.705127
+]
+},
+"CNW_HARRIS_MI": {
+"name": "Harris, Mich.",
+"p": [
+-87.345544,
+45.70377
+]
+},
+"CNW_BARK_RIVER_MI": {
+"name": "Bark River, Mich.",
+"p": [
+-87.304111,
+45.710284
+]
+},
+"CNW_ESCANABA_MI": {
+"name": "Escanaba, Mich.",
+"p": [
+-87.06948,
+45.750753
+]
+},
+"CNW_BRAMPTON_MI": {
+"name": "Brampton, Mich.",
+"p": [
+-87.070538,
+45.926994
+]
+},
+"CNW_ROCK_MI": {
+"name": "Rock, Mich.",
+"p": [
+-87.165696,
+46.067848
+]
+},
+"CNW_LATHROP_MI": {
+"name": "Lathrop, Mich.",
+"p": [
+-87.220335,
+46.145419
+]
+},
+"CNW_MCFARLAND_MI": {
+"name": "McFarland, Mich.",
+"p": [
+-87.243726,
+46.178455
+]
+},
+"CNW_LITTLE_LAKE_MI": {
+"name": "Little Lake, Mich.",
+"p": [
+-87.335189,
+46.286601
+]
+},
+"CNW_SANDS_MI": {
+"name": "Sands, Mich.",
+"p": [
+-87.429573,
+46.378362
+]
+},
+"CNW_NEGAUNEE_MI": {
+"name": "Negaunee, Mich.",
+"p": [
+-87.597939,
+46.500295
+]
+},
+"CNW_ISHPEMING_MI": {
+"name": "Ishpeming, Mich.",
+"p": [
+-87.667134,
+46.491373
+]
+},
+"CNW_ZACHOW_WI": {
+"name": "Zachow, Wis.",
+"p": [
+-88.353162,
+44.729988
+]
+},
+"CNW_BONDUEL_WI": {
+"name": "Bonduel, Wis.",
+"p": [
+-88.445541,
+44.748073
+]
+},
+"CNW_SHAWANO_WI": {
+"name": "Shawano, Wis.",
+"p": [
+-88.608647,
+44.773673
+]
+},
+"CNW_THORNTON_WI": {
+"name": "Thornton, Wis.",
+"p": [
+-88.688775,
+44.798585
+]
+},
+"CNW_LYNDHURST_WI": {
+"name": "Lyndhurst, Wis.",
+"p": [
+-88.809967,
+44.84061
+]
+},
+"CNW_BOWLER_WI": {
+"name": "Bowler, Wis.",
+"p": [
+-88.979778,
+44.86485
+]
+},
+"CNW_SHEPLEY_WI": {
+"name": "Shepley, Wis.",
+"p": [
+-89.09463,
+44.862462
+]
+},
+"CNW_BIRNAMWOOD_WI": {
+"name": "Birnamwood, Wis.",
+"p": [
+-89.2071,
+44.933234
+]
+},
+"CNW_ANIWA_WI": {
+"name": "Aniwa, Wis.",
+"p": [
+-89.213455,
+45.013109
+]
+},
+"CNW_ELMHURST_WI": {
+"name": "Elmhurst, Wis.",
+"p": [
+-89.181365,
+45.064608
+]
+},
+"CNW_DEERBROOK_WI": {
+"name": "Deerbrook, Wis.",
+"p": [
+-89.15584,
+45.230487
+]
+},
+"CNW_KEMPSTER_WI": {
+"name": "Kempster, Wis.",
+"p": [
+-89.164906,
+45.291044
+]
+},
+"CNW_SUMMIT_LAKE_WI": {
+"name": "Summit Lake, Wis.",
+"p": [
+-89.196463,
+45.379326
+]
+},
+"CNW_ELCHO_WI": {
+"name": "Elcho, Wis.",
+"p": [
+-89.180682,
+45.439123
+]
+},
+"CNW_MONICO_WI": {
+"name": "Monico, Wis.",
+"p": [
+-89.154293,
+45.576288
+]
+},
+"CNW_MALVERN_WI": {
+"name": "Malvern, Wis.",
+"p": [
+-89.284676,
+45.607497
+]
+},
+"CNW_LAKE_GEORGE_WI": {
+"name": "Lake George, Wis.",
+"p": [
+-89.340089,
+45.615768
+]
+},
+"CNW_RHINELANDER_WI": {
+"name": "Rhinelander, Wis.",
+"p": [
+-89.413372,
+45.635816
+]
+},
+"CNW_NEWBOLD_WI": {
+"name": "Newbold, Wis.",
+"p": [
+-89.510739,
+45.697958
+]
+},
+"CNW_MCNAUGHTON_WI": {
+"name": "McNaughton, Wis.",
+"p": [
+-89.547575,
+45.735693
+]
+},
+"CNW_LAKE_TOMAHAWK_WI": {
+"name": "Lake Tomahawk, Wis.",
+"p": [
+-89.593361,
+45.815118
+]
+},
+"CNW_WOODRUFF_WI": {
+"name": "Woodruff, Wis.",
+"p": [
+-89.697919,
+45.896874
+]
+},
+"CNW_MARLANDS_WI": {
+"name": "Marlands, Wis.",
+"p": [
+-89.806225,
+45.953357
+]
+},
+"CNW_LAC_DU_FLAMBEAU_WI": {
+"name": "Lac du Flambeau, Wis.",
+"p": [
+-89.854759,
+45.991345
+]
+},
+"CNW_POWELL_WI": {
+"name": "Powell, Wis.",
+"p": [
+-89.957062,
+46.087356
+]
+},
+"CNW_MANITOWISH_WI": {
+"name": "Manitowish, Wis.",
+"p": [
+-90.010396,
+46.130393
+]
+},
+"CNW_MERCER_WI": {
+"name": "Mercer, Wis.",
+"p": [
+-90.061258,
+46.165839
+]
+},
+"CNW_SAND_ROCK_WI": {
+"name": "Sand Rock, Wis.",
+"p": [
+-90.144942,
+46.314499
+]
+},
+"CNW_HURLEY_WI_2": {
+"name": "Hurley, Wis.",
+"p": [
+-90.186682,
+46.4498
+]
+},
+"CNW_IRONWOOD_MI": {
+"name": "Ironwood, Mich.",
+"p": [
+-90.171,
+46.455123
+]
+},
+"CNW_KIMBALL_WI": {
+"name": "Kimball, Wis.",
+"p": [
+-90.307447,
+46.481979
+]
+},
+"CNW_SAXON_WI": {
+"name": "Saxon, Wis.",
+"p": [
+-90.417037,
+46.492998
+]
+},
+"CNW_CEDAR_WI": {
+"name": "Cedar, Wis.",
+"p": [
+-90.50163,
+46.50844
+]
+},
+"CNW_ODANAH_WI": {
+"name": "Odanah, Wis.",
+"p": [
+-90.695961,
+46.60635
+]
+},
+"CNW_GAGEN_WI": {
+"name": "Gagen, Wis.",
+"p": [
+-89.136877,
+45.670366
+]
+},
+"CNW_HILES_JUNCTION_WI": {
+"name": "Hiles Junction, Wis.",
+"p": [
+-89.146202,
+45.707543
+]
+},
+"CNW_THREE_LAKES_WI": {
+"name": "Three Lakes, Wis.",
+"p": [
+-89.171155,
+45.796497
+]
+},
+"CNW_CLEARWATER_LAKE_WI": {
+"name": "Clearwater Lake, Wis.",
+"p": [
+-89.190215,
+45.852622
+]
+},
+"CNW_EAGLE_RIVER_WI": {
+"name": "Eagle River, Wis.",
+"p": [
+-89.252273,
+45.915259
+]
+},
+"CNW_LAND_OLAKES_WI": {
+"name": "Land O'Lakes, Wis.",
+"p": [
+-89.217864,
+46.16987
+]
+},
+"CNW_WATERSMEET_MI": {
+"name": "Watersmeet, Mich.",
+"p": [
+-89.176271,
+46.274169
+]
+},
+"CNW_GREENVILLE_WI": {
+"name": "Greenville, Wis.",
+"p": [
+-88.539055,
+44.30827
+]
+},
+"CNW_NEW_LONDON_WI": {
+"name": "New London, Wis.",
+"p": [
+-88.733836,
+44.396078
+]
+},
+"CNW_SUGAR_BUSH_WI": {
+"name": "Sugar Bush, Wis.",
+"p": [
+-88.73502,
+44.488225
+]
+},
+"CNW_BEAR_CREEK_WI": {
+"name": "Bear Creek, Wis.",
+"p": [
+-88.72721,
+44.535154
+]
+},
+"CNW_CLINTONVILLE_WI": {
+"name": "Clintonville, Wis.",
+"p": [
+-88.764698,
+44.616572
+]
+},
+"CNW_MARION_WI": {
+"name": "Marion, Wis.",
+"p": [
+-88.887102,
+44.667831
+]
+},
+"CNW_HUNTING_WI": {
+"name": "Hunting, Wis.",
+"p": [
+-88.970083,
+44.68234
+]
+},
+"CNW_SPLIT_ROCK_WI": {
+"name": "Split Rock, Wis.",
+"p": [
+-89.027463,
+44.705845
+]
+},
+"CNW_TIGERTON_WI": {
+"name": "Tigerton, Wis.",
+"p": [
+-89.063374,
+44.741929
+]
+},
+"CNW_WITTENBERG_WI": {
+"name": "Wittenberg, Wis.",
+"p": [
+-89.170921,
+44.826327
+]
+},
+"CNW_HATLEY_WI": {
+"name": "Hatley, Wis.",
+"p": [
+-89.339055,
+44.888028
+]
+},
+"CNW_RINGLE_WI": {
+"name": "Ringle, Wis.",
+"p": [
+-89.4258,
+44.891714
+]
+},
+"CNW_KELLY_WI": {
+"name": "Kelly, Wis.",
+"p": [
+-89.561566,
+44.911977
+]
+},
+"CNW_WAUSAU_WI": {
+"name": "Wausau, Wis.",
+"p": [
+-89.631596,
+44.958865
+]
+},
+"CNW_MARATHON_CITY_WI": {
+"name": "Marathon City, Wis.",
+"p": [
+-89.838658,
+44.931295
+]
+},
+"CNW_EDGAR_WI": {
+"name": "Edgar, Wis.",
+"p": [
+-89.963521,
+44.921112
+]
+},
+"CNW_FENWOOD_WI": {
+"name": "Fenwood, Wis.",
+"p": [
+-90.011453,
+44.863275
+]
+},
+"CNW_STRATFORD_WI": {
+"name": "Stratford, Wis.",
+"p": [
+-90.077192,
+44.800432
+]
+},
+"CNW_STAADTS_WI": {
+"name": "Staadts, Wis.",
+"p": [
+-90.104097,
+44.78323
+]
+},
+"CNW_MARSHFIELD_WI": {
+"name": "Marshfield, Wis.",
+"p": [
+-90.169699,
+44.670271
+]
+},
+"CNW_CHILI_WI": {
+"name": "Chili, Wis.",
+"p": [
+-90.344259,
+44.631313
+]
+},
+"CNW_GRANTON_WI": {
+"name": "Granton, Wis.",
+"p": [
+-90.452957,
+44.590124
+]
+},
+"CNW_NEILLSVILLE_WI": {
+"name": "Neillsville, Wis.",
+"p": [
+-90.596394,
+44.561726
+]
+},
+"CNW_PORT_WASHINGTON_WI": {
+"name": "Port Washington, Wis.",
+"p": [
+-87.885103,
+43.397936
+]
+},
+"CNW_BELGIUM_WI": {
+"name": "Belgium, Wis.",
+"p": [
+-87.853914,
+43.50326
+]
+},
+"CNW_CEDAR_GROVE_WI": {
+"name": "Cedar Grove, Wis.",
+"p": [
+-87.819743,
+43.568513
+]
+},
+"CNW_OOSTBURG_WI": {
+"name": "Oostburg, Wis.",
+"p": [
+-87.798825,
+43.623896
+]
+},
+"CNW_HAVEN_WI": {
+"name": "Haven, Wis.",
+"p": [
+-87.745882,
+43.844778
+]
+},
+"CNW_CLEVELAND_WI": {
+"name": "Cleveland, Wis.",
+"p": [
+-87.746375,
+43.915175
+]
+},
+"CNW_NEWTON_WI": {
+"name": "Newton, Wis.",
+"p": [
+-87.724675,
+43.998551
+]
+},
+"CNW_MANITOWOC_WI": {
+"name": "Manitowoc, Wis.",
+"p": [
+-87.664948,
+44.091873
+]
+},
+"CNW_FRANCIS_CREEK_WI": {
+"name": "Francis Creek, Wis.",
+"p": [
+-87.717437,
+44.201693
+]
+},
+"CNW_MARIBEL_WI": {
+"name": "Maribel, Wis.",
+"p": [
+-87.808558,
+44.27941
+]
+},
+"CNW_DENMARK_WI": {
+"name": "Denmark, Wis.",
+"p": [
+-87.828569,
+44.347216
+]
+},
+"CNW_BELLEVUE_WI": {
+"name": "Bellevue, Wis.",
+"p": [
+-87.920856,
+44.443884
+]
+},
+"CNW_BEATON_MI": {
+"name": "Beaton, Mich.",
+"p": [
+-89.343965,
+46.298259
+]
+},
+"CNW_STICKLEY_MI": {
+"name": "Stickley, Mich.",
+"p": [
+-89.389904,
+46.311596
+]
+},
+"CNW_THAYER_MI": {
+"name": "Thayer, Mich.",
+"p": [
+-89.456306,
+46.329378
+]
+},
+"CNW_WELLINGTON_MI": {
+"name": "Wellington, Mich.",
+"p": [
+-89.658414,
+46.331211
+]
+},
+"CNW_MARENISCO_MI": {
+"name": "Marenisco, Mich.",
+"p": [
+-89.695154,
+46.378992
+]
+},
+"CNW_HARTLEYS_MI": {
+"name": "Hartleys, Mich.",
+"p": [
+-89.815394,
+46.389657
+]
+},
+"CNW_ROSS_SIDING_MI": {
+"name": "Ross Siding, Mich.",
+"p": [
+-89.845727,
+46.435011
+]
+},
+"CNW_WAKEFIELD_MI": {
+"name": "Wakefield, Mich.",
+"p": [
+-89.939674,
+46.472006
+]
+},
+"CNW_VERONA_MI": {
+"name": "Verona, Mich.",
+"p": [
+-89.974749,
+46.472165
+]
+},
+"CNW_RAMSAY_MI": {
+"name": "Ramsay, Mich.",
+"p": [
+-90.004263,
+46.474667
+]
+},
+"CNW_BESSEMER_MI": {
+"name": "Bessemer, Mich.",
+"p": [
+-90.048794,
+46.480881
+]
+},
+"CNW_SIEMENS_MI": {
+"name": "Siemens, Mich.",
+"p": [
+-90.098693,
+46.475409
+]
+},
+"CNW_BRANCH_WI": {
+"name": "Branch, Wis.",
+"p": [
+-87.761445,
+44.144679
+]
+},
+"CNW_WHITELAW_WI": {
+"name": "Whitelaw, Wis.",
+"p": [
+-87.822357,
+44.147008
+]
+},
+"CNW_CATO_WI": {
+"name": "Cato, Wis.",
+"p": [
+-87.866117,
+44.143763
+]
+},
+"CNW_GRIMMS_WI": {
+"name": "Grimms, Wis.",
+"p": [
+-87.903641,
+44.14621
+]
+},
+"CNW_REEDSVILLE_WI": {
+"name": "Reedsville, Wis.",
+"p": [
+-87.956654,
+44.15539
+]
+},
+"CNW_BRILLION_WI": {
+"name": "Brillion, Wis.",
+"p": [
+-88.064743,
+44.177018
+]
+},
+"CNW_FOREST_JUNCTION_WI": {
+"name": "Forest Junction, Wis.",
+"p": [
+-88.141705,
+44.208824
+]
+},
+"CNW_DUNDAS_WI": {
+"name": "Dundas, Wis.",
+"p": [
+-88.200602,
+44.233839
+]
+},
+"CNW_KAUKAUNA_SOUTH_WI": {
+"name": "Kaukauna (South), Wis.",
+"p": [
+-88.271585,
+44.278587
+]
+},
+"CNW_COMBINED_LOCKS_WI": {
+"name": "Combined Locks, Wis.",
+"p": [
+-88.296189,
+44.270222
+]
+},
+"CNW_KIMBERLY_WI": {
+"name": "Kimberly, Wis.",
+"p": [
+-88.342579,
+44.265761
+]
+},
+"CNW_APPLETON_SOUTH_WI": {
+"name": "Appleton (South), Wis.",
+"p": [
+-88.410999,
+44.255444
+]
+},
+"CNW_ELDORADO_WI": {
+"name": "Eldorado, Wis.",
+"p": [
+-88.624452,
+43.811325
+]
+},
+"CNW_ROSENDALE_WI": {
+"name": "Rosendale, Wis.",
+"p": [
+-88.673846,
+43.814317
+]
+},
+"CNW_WEST_ROSENDALE_WI": {
+"name": "West Rosendale, Wis.",
+"p": [
+-88.722957,
+43.823448
+]
+},
+"CNW_RIPON_WI": {
+"name": "Ripon, Wis.",
+"p": [
+-88.833755,
+43.844967
+]
+},
+"CNW_GREEN_LAKE_WI": {
+"name": "Green Lake, Wis.",
+"p": [
+-88.945658,
+43.857826
+]
+},
+"CNW_PRINCETON_WI": {
+"name": "Princeton, Wis.",
+"p": [
+-89.121829,
+43.851692
+]
+},
+"CNW_NESHKORO_WI": {
+"name": "Neshkoro, Wis.",
+"p": [
+-89.215545,
+43.963842
+]
+},
+"CNW_BANNERMAN_WI": {
+"name": "Bannerman, Wis.",
+"p": [
+-89.226188,
+43.994903
+]
+},
+"CNW_WAUTOMA_WI": {
+"name": "Wautoma, Wis.",
+"p": [
+-89.285167,
+44.074081
+]
+},
+"CNW_WILD_ROSE_WI": {
+"name": "Wild Rose, Wis.",
+"p": [
+-89.253143,
+44.175061
+]
+},
+"CNW_ALMOND_WI": {
+"name": "Almond, Wis.",
+"p": [
+-89.418169,
+44.267188
+]
+},
+"CNW_BANCROFT_WI": {
+"name": "Bancroft, Wis.",
+"p": [
+-89.518593,
+44.301438
+]
+},
+"CNW_KELLNER_WI": {
+"name": "Kellner, Wis.",
+"p": [
+-89.733485,
+44.357637
+]
+},
+"CNW_WISCONSIN_RAPIDS_WI": {
+"name": "Wisconsin Rapids, Wis.",
+"p": [
+-89.832158,
+44.395869
+]
+},
+"CNW_VESPER_WI": {
+"name": "Vesper, Wis.",
+"p": [
+-89.963384,
+44.483103
+]
+},
+"CNW_ARPIN_WI": {
+"name": "Arpin, Wis.",
+"p": [
+-90.034033,
+44.539898
+]
+},
+"CNW_HERMANSVILLE_MI": {
+"name": "Hermansville, Mich.",
+"p": [
+-87.602387,
+45.708717
+]
+},
+"CNW_WAUCEDAH_MI": {
+"name": "Waucedah, Mich.",
+"p": [
+-87.737154,
+45.759631
+]
+},
+"CNW_VULCAN_MI": {
+"name": "Vulcan, Mich.",
+"p": [
+-87.859444,
+45.777951
+]
+},
+"CNW_NORWAY_MI": {
+"name": "Norway, Mich.",
+"p": [
+-87.902726,
+45.78953
+]
+},
+"CNW_QUINNESEC_MI": {
+"name": "Quinnesec, Mich.",
+"p": [
+-87.983924,
+45.805474
+]
+},
+"CNW_IRON_MOUNTAIN_MI": {
+"name": "Iron Mountain, Mich.",
+"p": [
+-88.066776,
+45.820701
+]
+},
+"CNW_ANTOINE_MI": {
+"name": "Antoine, Mich.",
+"p": [
+-88.0599,
+45.834434
+]
+},
+"CNW_SPREAD_EAGLE_WI": {
+"name": "Spread Eagle, Wis.",
+"p": [
+-88.149439,
+45.885294
+]
+},
+"CNW_COMMONWEALTH_WI": {
+"name": "Commonwealth, Wis.",
+"p": [
+-88.242321,
+45.914994
+]
+},
+"CNW_FLORENCE_WI": {
+"name": "Florence, Wis.",
+"p": [
+-88.254599,
+45.919865
+]
+},
+"CNW_STAGER_MI": {
+"name": "Stager, Mich.",
+"p": [
+-88.352314,
+45.991682
+]
+},
+"CNW_PENTOGA_MI": {
+"name": "Pentoga, Mich.",
+"p": [
+-88.498118,
+46.004939
+]
+},
+"CNW_SCOTT_LAKE_MI": {
+"name": "Scott Lake, Mich.",
+"p": [
+-88.584517,
+46.023134
+]
+},
+"CNW_CASPIAN_MI": {
+"name": "Caspian, Mich.",
+"p": [
+-88.633883,
+46.067496
+]
+},
+"CNW_STAMBAUGH_MI": {
+"name": "Stambaugh, Mich.",
+"p": [
+-88.638653,
+46.083596
+]
+},
+"CNW_IRON_RIVER_MI": {
+"name": "Iron River, Mich.",
+"p": [
+-88.641368,
+46.0952
+]
+},
+"CNW_RAVENSWOOD_WILSON_AVENUE_IL": {
+"name": "Ravenswood-Wilson Avenue, Ill.",
+"p": [
+-87.674309,
+41.963617
+]
+},
+"CNW_ROGERS_PARK_IL": {
+"name": "Rogers Park, Ill.",
+"p": [
+-87.675611,
+42.010127
+]
+},
+"CNW_WILMETTE_IL": {
+"name": "Wilmette, Ill.",
+"p": [
+-87.708128,
+42.075815
+]
+},
+"CNW_KENILWORTH_IL": {
+"name": "Kenilworth, Ill.",
+"p": [
+-87.718401,
+42.088037
+]
+},
+"CNW_GLENCOE_IL": {
+"name": "Glencoe, Ill.",
+"p": [
+-87.758588,
+42.135925
+]
+},
+"CNW_FORT_SHERIDAN_IL": {
+"name": "Fort Sheridan, Ill.",
+"p": [
+-87.822391,
+42.219036
+]
+},
+"CNW_LAKE_BLUFF_IL": {
+"name": "Lake Bluff, Ill.",
+"p": [
+-87.846836,
+42.284766
+]
+},
+"CNW_GREAT_LAKES_IL": {
+"name": "Great Lakes, Ill.",
+"p": [
+-87.845973,
+42.312805
+]
+},
+"CNW_NORTH_CHICAGO_IL": {
+"name": "North Chicago, Ill.",
+"p": [
+-87.838645,
+42.326204
+]
+},
+"CNW_ZION_IL": {
+"name": "Zion, Ill.",
+"p": [
+-87.818317,
+42.446964
+]
+},
+"CNW_CAMP_LOGAN_IL": {
+"name": "Camp Logan, Ill.",
+"p": [
+-87.817203,
+42.461039
+]
+},
+"CNW_WINTHROP_HARBOR_IL": {
+"name": "Winthrop Harbor, Ill.",
+"p": [
+-87.816101,
+42.478691
+]
+},
+"CNW_SOUTH_MILWAUKEE_WI": {
+"name": "South Milwaukee, Wis.",
+"p": [
+-87.863415,
+42.910422
+]
+},
+"CNW_CUDAHY_WI": {
+"name": "Cudahy, Wis.",
+"p": [
+-87.862793,
+42.957469
+]
+}
+}
+}

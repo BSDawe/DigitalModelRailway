@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 84 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=183 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=184 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Washburn, Wis.|CNW_WASHBURN_WI",1,E,12.00p,1.25p
+9.3,"Salmo, Wis.|CNW_SALMO_WI",0,E,12.22p,1.03p
+10.3,"Pureair, Wis.|CNW_PUREAIR_WI",0,E,12.24p,1.00p
+12.5,"Bayfield, Wis.|CNW_BAYFIELD_WI",1,E,12.30p,12.55p

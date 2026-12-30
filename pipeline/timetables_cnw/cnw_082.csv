@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 82 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=552 dir=down days="Mon,Thu" kind=passenger
+mile,station,principal,tz,c0
+0.0,"White Lake, Wis.|CNW_WHITE_LAKE_WI",1,E,11.30a
+6.7,"Elton, Wis.|CNW_ELTON_WI",0,E,11.55a
+16.1,"Bryant, Wis.|CNW_BRYANT_WI",0,E,12.45p
+24.7,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,1.15p

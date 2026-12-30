@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 42 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=617 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=618 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Casper, Wyo.|CNW_CASPER_WY",1,E,9.00a,4.55p
+12.1,"Cadoma, Wyo.|CNW_CADOMA_WY",0,E,9.30a,4.30p
+15.8,"Illco, Wyo.|CNW_ILLCO_WY",0,E,9.45a,3.55p
+22.3,"Bucknum, Wyo.|CNW_BUCKNUM_WY",0,E,9.57a,3.40p
+39.9,"Powder River, Wyo.|CNW_POWDER_RIVER_WY",0,E,ar 10.35a / lv 11.42a,3.05p
+50.9,"Lox, Wyo.|CNW_LOX_WY",0,E,12.04p,2.40p
+58.9,"Arminto, Wyo.|CNW_ARMINTO_WY",0,E,12.20p,2.25p
+82.4,"Lysite, Wyo.|CNW_LYSITE_WY",0,E,1.07p,1.35p
+102.0,"Shobon, Wyo.|CNW_SHOBON_WY",0,E,1.50p,12.55p
+105.4,"Shoshoni, Wyo.|CNW_SHOSHONI_WY",0,E,2.20p,12.40p
+118.6,"Neble, Wyo.|CNW_NEBLE_WY",0,E,2.50p,11.50a
+127.7,"Riverton, Wyo.|CNW_RIVERTON_WY",1,E,4.00p,11.30a
+134.4,"Arapahoe, Wyo.|CNW_ARAPAHOE_WY",0,E,4.20p,10.25a
+140.7,"Hudson, Wis.|CNW_HUDSON_WI_2",1,E,4.35p,10.10a
+150.5,"Lander, Wyo.|CNW_LANDER_WY",1,E,5.00p,9.45a

@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=125 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0
+0.0,"Fond du Lac, Wis.|CNW_FOND_DU_LAC_WI",1,E,6.15a
+17.5,"Oshkosh, Wis.|CNW_OSHKOSH_WI",1,E,
+21.6,"Winnebago, Wis.|CNW_WINNEBAGO_WI",1,E,
+35.4,"Appleton Junction, Wis.|CNW_APPLETON_JUNCTION_WI",1,E,ar 8.15a / lv 9.10a
+42.1,"Greenville, Wis.|CNW_GREENVILLE_WI",0,E,9.25a
+47.7,"Hortonville, Wis.|CNW_HORTONVILLE_WI",1,E,9.45a
+53.9,"New London, Wis.|CNW_NEW_LONDON_WI",1,E,10.00a
+60.5,"Sugar Bush, Wis.|CNW_SUGAR_BUSH_WI",0,E,10.16a
+63.8,"Bear Creek, Wis.|CNW_BEAR_CREEK_WI",0,E,10.25a
+70.1,"Clintonville, Wis.|CNW_CLINTONVILLE_WI",1,E,10.40a
+77.5,"Marion, Wis.|CNW_MARION_WI",0,E,10.52a
+85.4,"Split Rock, Wis.|CNW_SPLIT_ROCK_WI",0,E,11.05a
+88.7,"Tigerton, Wis.|CNW_TIGERTON_WI",0,E,11.10a
+97.1,"Wittenberg, Wis.|CNW_WITTENBERG_WI",0,E,11.25a
+101.2,"Eland, Wis.|CNW_ELAND_WI",1,E,ar 11.35a / lv 11.50a
+105.4,"Birnamwood, Wis.|CNW_BIRNAMWOOD_WI",0,E,12.00p
+111.5,"Aniwa, Wis.|CNW_ANIWA_WI",0,E,12.11p
+121.4,"Antigo, Wis.|CNW_ANTIGO_WI",1,E,12.30p

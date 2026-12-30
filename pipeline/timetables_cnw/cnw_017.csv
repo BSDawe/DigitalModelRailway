@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=501 dir=down days="daily" kind=passenger
+#train col=c1 num=514 dir=up days="daily" kind=passenger
+#train col=c2 num=508 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Elroy, Wis.|CNW_ELROY_WI",1,E,4.20p,2.30a,3.10p
+6.2,"Kendalls, Wis.|CNW_KENDALLS_WI",0,E,4.30p,1.56a,2.28p
+15.4,"Wilton, Wis.|CNW_WILTON_WI",0,E,4.50p,1.37a,2.09p
+20.9,"Norwalk, Wis.|CNW_NORWALK_WI",0,E,5.02p,1.26a,1.58p
+33.7,"Sparta, Wis.|CNW_SPARTA_WI",1,E,5.41p,1.01a,1.35p
+39.3,"Rockland, Wis.|CNW_ROCKLAND_WI",0,E,,,1.22p
+43.1,"Bangor, Wis.|CNW_BANGOR_WI",0,E,5.57p,12.39a,1.17p
+47.8,"West Salem, Wis.|CNW_WEST_SALEM_WI",1,E,6.07p,12.32a,1.10p
+58.9,"La Crosse, Wis.|CNW_LA_CROSSE_WI",1,E,6.28p,12.10a,12.51p
+65.1,"Onalaska, Wis.|CNW_ONALASKA_WI",1,E,6.45p,11.49p,12.37p
+68.6,"Midway, Wis.|CNW_MIDWAY_WI",0,E,6.51p,,12.32p
+78.9,"Trempealeau, Wis.|CNW_TREMPEALEAU_WI",1,E,7.07p,11.29p,12.19p
+92.2,"Winona, Minn.|CNW_WINONA_MN",1,E,ar 7.30p / lv 7.45p,ar 10.53p / lv 11.08p,ar 11.45a / lv 12.00p
+98.2,"Minnesota City, Minn.|CNW_MINNESOTA_CITY_MN",0,E,7.57p,,11.35a
+103.2,"Stockton, Minn.|CNW_STOCKTON_MN",0,E,8.03p,,11.29a
+111.2,"Lewiston, Minn.|CNW_LEWISTON_MN",0,E,8.20p,10.24p,11.15a
+114.2,"Utica, Minn.|CNW_UTICA_MN",0,E,8.27p,,11.07a
+120.2,"St. Charles, Minn.|CNW_ST_CHARLES_MN",1,E,8.38p,10.04p,10.59a
+124.2,"Dover, Minn.|CNW_DOVER_MN",0,E,8.44p,9.56p,10.53a
+129.2,"Eyota, Minn.|CNW_EYOTA_MN",1,E,8.54p,9.50p,10.45a
+136.2,"Haverhill, Minn.|CNW_HAVERHILL_MN",0,E,,,10.33a
+142.2,"Rochester, Minn.|CNW_ROCHESTER_MN",1,E,ar 9.15p / lv 9.30p,ar 9.10p / lv 9.30p,ar 10.10a / lv 10.25a
+151.5,"Byron, Minn.|CNW_BYRON_MN",1,E,,8.55p,9.55a
+156.7,"Kasson, Minn.|CNW_KASSON_MN",1,E,9.55p,8.45p,9.45a
+162.7,"Dodge Center, Minn.|CNW_DODGE_CENTER_MN",1,E,10.07p,8.32p,9.32a
+169.7,"Claremont, Minn.|CNW_CLAREMONT_MN",0,E,10.18p,8.21p,9.23a
+182.2,"Owatonna, Minn.|CNW_OWATONNA_MN",1,E,10.40p,8.02p,9.07a
+191.2,"Meriden, Minn.|CNW_MERIDEN_MN",0,E,,,8.54a
+197.2,"Waseca, Minn.|CNW_WASECA_MN",1,E,11.10p,7.35p,8.45a
+207.5,"Janesville, Minn.|CNW_JANESVILLE_MN",1,E,11.26p,7.07p,8.25a
+210.8,"Smiths Mill, Minn.|CNW_SMITHS_MILL_MN",0,E,,6.59p,8.18a
+217.1,"Eagle Lake, Minn.|CNW_EAGLE_LAKE_MN",1,E,,6.49p,8.08a
+226.3,"Mankato, Minn.|MILW_MANKATO_MN",1,E,12.00a,6.30p,7.50a

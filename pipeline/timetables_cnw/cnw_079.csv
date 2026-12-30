@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 79 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=52 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=51 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Elmore, Minn.|CNW_ELMORE_MN",1,E,2.20p,1.20p
+5.8,"Ledyard, Iowa|CNW_LEDYARD_IA",0,E,2.40p,1.01p
+15.3,"Bancroft, Iowa|CNW_BANCROFT_IA",0,E,3.05p,12.40p
+22.0,"Burt, Iowa|CNW_BURT_IA",1,E,3.25p,12.20p

@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=29 dir=down days="Mon,Fri" kind=mixed
+#train col=c1 num=30 dir=up days="Tue,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Huron, S. Dak.|CNW_HURON_SD",1,E,9.00a,
+40.4,"Redfield, S. Dak.|CNW_REDFIELD_SD",1,E,12.00p,2.10p
+51.0,"Zell, S. Dak.|CNW_ZELL_SD",0,E,12.28p,1.40p
+55.6,"Rockham, S. Dak.|CNW_ROCKHAM_SD",0,E,12.55p,1.25p
+64.0,"Miranda, S. Dak.|CNW_MIRANDA_SD",0,E,1.20p,12.55p
+72.9,"Faulkton, S. Dak.|CNW_FAULKTON_SD",0,E,2.20p,12.25p
+82.4,"Burkmere, S. Dak.|CNW_BURKMERE_SD",0,E,2.55p,11.35a
+93.2,"Seneca, S. Dak.|CNW_SENECA_SD",0,E,3.35p,11.10a
+105.3,"Lebanon, S. Dak.|CNW_LEBANON_SD",1,E,4.29p,10.37a
+115.7,"Gettysburg, S. Dak.|CNW_GETTYSBURG_SD",0,E,5.15p,10.10a
+124.5,"Gorman, S. Dak.|CNW_GORMAN_SD",0,E,5.45p,9.16a
+130.7,"Agar, S. Dak.|CNW_AGAR_SD",0,E,6.10p,8.55a
+140.4,"Onida, S. Dak.|CNW_ONIDA_SD",0,E,6.45p,8.20a
+147.0,"Eakin, S. Dak.|CNW_EAKIN_SD",0,E,7.05p,7.55a
+156.0,"Blunt, S. Dak.|CNW_BLUNT_SD",1,E,7.30p,7.30a

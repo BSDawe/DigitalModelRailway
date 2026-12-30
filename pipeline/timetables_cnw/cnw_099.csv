@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 99 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=303 dir=down days="Fri" kind=passenger name="The Indian Head"
+#train col=c1 num=304 dir=up days="Mon,Sun" kind=passenger name="The Indian Head"
+mile,station,principal,tz,c0,c1
+0.0,"Eau Claire, Wis.|CNW_EAU_CLAIRE_WI",1,E,8.01p,4.50p
+10.0,"Chippewa Falls, Wis.|CNW_CHIPPEWA_FALLS_WI",1,E,8.18p,4.29p
+24.7,"Bloomer, Wis.|CNW_BLOOMER_WI",1,E,8.36p,4.05p
+35.2,"New Auburn, Wis.|CNW_NEW_AUBURN_WI",0,E,8.46p,3.54p
+42.1,"Chetek, Wis.|CNW_CHETEK_WI",0,E,8.56p,3.42p
+50.1,"Cameron, Wis.|CNW_CAMERON_WI",0,E,9.08p,3.30p
+56.8,"Rice Lake, Wis.|CNW_RICE_LAKE_WI",1,E,9.22p,3.15p
+64.0,"Haugen, Wis.|CNW_HAUGEN_WI",0,E,9.34p,3.06p
+71.2,"Sarona, Wis.|CNW_SARONA_WI",0,E,9.44p,2.56p
+80.9,"Spooner, Wis.|CNW_SPOONER_WI",1,E,ar 9.58p / lv 10.10p,ar 2.30p / lv 2.40p
+94.7,"Spring Brook, Wis.|CNW_SPRING_BROOK_WI",0,E,10.36p,2.09p
+106.5,"Hayward, Wis.|CNW_HAYWARD_WI",0,E,10.53p,1.54p
+123.0,"Cable, Wis.|CNW_CABLE_WI",0,E,11.16p,1.30p
+127.6,"Lake Owen, Wis.|CNW_LAKE_OWEN_WI",0,E,11.23p,1.23p
+132.9,"Drummond, Wis.|CNW_DRUMMOND_WI",1,E,11.30p,1.15p

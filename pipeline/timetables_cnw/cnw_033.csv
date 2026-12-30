@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=517 dir=down days="ex Sun" kind=motor
+#train col=c1 num=504 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Green Bay, Wis.|CNW_GREEN_BAY_WI",1,E,10.10a,7.45p
+11.0,"Anston, Wis.|CNW_ANSTON_WI",0,E,10.28a,7.23p
+16.6,"Pulaski, Wis.|CNW_PULASKI_WI",1,E,10.38a,7.14p
+22.8,"Krakow, Wis.|CNW_KRAKOW_WI",0,E,10.48a,7.00p
+25.4,"Green Valley, Wis.|CNW_GREEN_VALLEY_WI",0,E,10.52a,6.55p
+32.8,"Gillett, Wis.|CNW_GILLETT_WI",0,E,11.08a,6.43p
+41.4,"Suring, Wis.|CNW_SURING_WI",0,E,11.23a,6.26p
+47.5,"Breed, Wis.|CNW_BREED_WI",0,E,11.31a,6.16p
+50.9,"Bonita, Wis.|CNW_BONITA_WI",0,E,11.37a,6.10p
+55.7,"Mountain, Wis.|CNW_MOUNTAIN_WI",0,E,11.46a,6.03p
+65.1,"Lakewood, Wis.|CNW_LAKEWOOD_WI",0,E,12.05p,5.45p
+69.2,"Townsend, Wis.|CNW_TOWNSEND_WI",0,E,12.12p,5.37p
+74.3,"Carter, Wis.|CNW_CARTER_WI",0,E,12.20p,5.28p
+79.0,"Wabeno, Wis.|CNW_WABENO_WI",0,E,12.30p,5.19p
+83.5,"Padus, Wis.|CNW_PADUS_WI",0,E,12.39p,5.10p
+88.7,"Laona, Wis.|CNW_LAONA_WI",0,E,12.52p,5.00p
+101.5,"Newald, Wis.|CNW_NEWALD_WI",0,E,1.14p,4.34p
+109.2,"Long Lake, Wis.|CNW_LONG_LAKE_WI",1,E,1.30p,4.20p

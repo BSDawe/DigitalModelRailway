@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 66 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=237 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=236 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Altoona, Wis.|CNW_ALTOONA_WI",1,E,9.45a,7.30p
+3.3,"Eau Claire, Wis.|CNW_EAU_CLAIRE_WI",1,E,10.00a,7.15p
+13.3,"Chippewa Falls, Wis.|CNW_CHIPPEWA_FALLS_WI",1,E,10.29a,6.45p
+15.6,"Norma, Wis.|CNW_NORMA_WI",0,E,10.45a,6.30p
+18.4,"Anson, Wis.|CNW_ANSON_WI",0,E,10.54a,6.19p
+24.0,"Jim Falls, Wis.|CNW_JIM_FALLS_WI",0,E,11.12a,6.07p
+34.9,"Cornell, Wis.|CNW_CORNELL_WI",1,E,11.50a,5.45p

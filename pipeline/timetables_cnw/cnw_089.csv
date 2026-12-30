@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 89 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="Mon,Tue,Wed,Thu,Fri" kind=passenger
+#train col=c1 num=42 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,5.28p,8.17a
+35.5,"Geneva, Ill.|CNW_GENEVA_IL",1,E,6.29p,7.19a
+38.0,"St. Charles, Ill.|CNW_ST_CHARLES_IL",1,E,6.39p,7.08a

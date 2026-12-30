@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=81 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=80 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=83 dir=down days="daily" kind=passenger
+#train col=c3 num=82 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Worthington, Minn.|CNW_WORTHINGTON_MN",1,E,4.15p,3.30p,6.05a,2.05a
+11.8,"Rushmore, Minn.|CNW_RUSHMORE_MN",0,E,4.35p,3.06p,6.27a,1.39a
+18.6,"Adrian, Minn.|CNW_ADRIAN_MN",0,E,4.47p,2.52p,6.42a,1.24a
+26.1,"Magnolia, Minn.|CNW_MAGNOLIA_MN",0,E,4.59p,2.37p,6.56a,1.07a
+32.7,"Luverne, Minn.|CNW_LUVERNE_MN",1,E,5.20p,2.25p,7.30a,12.50a
+41.1,"Beaver Creek, Minn.|CNW_BEAVER_CREEK_MN",0,E,5.32p,2.07p,7.46a,12.30a
+45.0,"Manley, Minn.|CNW_MANLEY_MN",0,E,5.37p,2.01p,,
+46.8,"Valley Springs, S. Dak.|CNW_VALLEY_SPRINGS_SD",0,E,5.40p,1.57p,7.59a,12.18a
+53.3,"Brandon, S. Dak.|CNW_BRANDON_SD",1,E,5.50p,1.45p,8.12a,12.05a
+61.9,"Sioux Falls, S. Dak.|CNW_SIOUX_FALLS_SD",1,E,ar 6.15p / lv 6.45p,ar 12.55p / lv 1.30p,8.30a,11.50p
+68.5,"Ellis, S. Dak.|CNW_ELLIS_SD",0,E,6.58p,12.35p,,
+76.1,"Hartford, S. Dak.|CNW_HARTFORD_SD",1,E,7.12p,12.20p,,
+82.9,"Humboldt, S. Dak.|CNW_HUMBOLDT_SD",0,E,7.24p,12.10p,,
+90.0,"Montrose, S. Dak.|CNW_MONTROSE_SD",1,E,7.40p,11.52a,,
+101.5,"Salem, S. Dak.|CNW_SALEM_SD",0,E,8.30p,11.30a,,
+111.0,"Spencer, S. Dak.|CNW_SPENCER_SD",0,E,8.50p,10.58a,,
+116.3,"Farmer, S. Dak.|CNW_FARMER_SD",0,E,8.58p,10.50a,,
+123.0,"Fulton, S. Dak.|CNW_FULTON_SD",0,E,9.10p,10.40a,,
+133.9,"Mitchell, S. Dak.|CNW_MITCHELL_SD",1,E,9.30p,10.20a,,

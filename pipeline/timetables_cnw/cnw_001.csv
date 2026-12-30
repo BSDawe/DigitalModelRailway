@@ -1,0 +1,91 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=515 dir=down days="daily" kind=passenger
+#train col=c1 num=514 dir=up days="daily" kind=passenger
+#train col=c2 num=503 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=504 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Elroy, Wis.|CNW_ELROY_WI",1,E,4.00a,,,
+6.2,"Kendalls, Wis.|CNW_KENDALLS_WI",0,E,4.12a,,,
+15.4,"Wilton, Wis.|CNW_WILTON_WI",0,E,4.34a,,,
+20.9,"Norwalk, Wis.|CNW_NORWALK_WI",0,E,4.47a,,,
+33.7,"Sparta, Wis.|CNW_SPARTA_WI",1,E,5.24a,,,
+47.8,"West Salem, Wis.|CNW_WEST_SALEM_WI",1,E,5.42a,,,
+57.3,"Onalaska, Wis.|CNW_ONALASKA_WI",1,E,5.58a,,,
+60.8,"Midway, Wis.|CNW_MIDWAY_WI",0,E,6.04a,,,
+71.1,"Trempealeau, Wis.|CNW_TREMPEALEAU_WI",1,E,6.21a,,,
+84.4,"Winona, Minn.|CNW_WINONA_MN",1,E,ar 6.45a / lv 7.05a,,,
+90.4,"Minnesota City, Minn.|CNW_MINNESOTA_CITY_MN",0,E,7.17a,,,
+103.4,"Lewiston, Minn.|CNW_LEWISTON_MN",0,E,7.42a,,,
+106.4,"Utica, Minn.|CNW_UTICA_MN",0,E,7.50a,,,
+112.4,"St. Charles, Minn.|CNW_ST_CHARLES_MN",1,E,8.00a,,,
+121.4,"Eyota, Minn.|CNW_EYOTA_MN",1,E,8.17a,,,
+128.4,"Haverhill, Minn.|CNW_HAVERHILL_MN",0,E,8.31a,,,
+134.4,"Rochester, Minn.|CNW_ROCHESTER_MN",1,E,ar 8.45a / lv 9.15a,,,
+143.7,"Byron, Minn.|CNW_BYRON_MN",1,E,9.30a,,,
+148.9,"Kasson, Minn.|CNW_KASSON_MN",1,E,9.45a,,,
+154.9,"Dodge Center, Minn.|CNW_DODGE_CENTER_MN",1,E,10.01a,,,
+161.9,"Claremont, Minn.|CNW_CLAREMONT_MN",0,E,10.14a,,,
+174.4,"Owatonna, Minn.|CNW_OWATONNA_MN",1,E,10.40a,,,
+183.4,"Meriden, Minn.|CNW_MERIDEN_MN",0,E,10.55a,,,
+189.4,"Waseca, Minn.|CNW_WASECA_MN",1,E,11.15a,,,
+199.7,"Janesville, Minn.|CNW_JANESVILLE_MN",1,E,11.31a,,,
+209.3,"Eagle Lake, Minn.|CNW_EAGLE_LAKE_MN",1,E,11.47a,,,
+218.5,"Mankato, Minn.|MILW_MANKATO_MN",1,E,ar 12.05p / lv 1.10p,12.45p,12.57a,5.10a
+228.9,"Judson, Minn.|CNW_JUDSON_MN",0,E,1.21p,,,4.52a
+235.4,"Cambria, Minn.|CNW_CAMBRIA_MN",0,E,1.31p,,,4.43a
+244.3,"New Ulm, Minn.|CNW_NEW_ULM_MN",1,E,1.52p,12.06p,1.47a,4.25a
+252.6,"Essig, Minn.|CNW_ESSIG_MN",0,E,2.05p,,,4.09a
+258.7,"Sleepy Eye, Minn.|CNW_SLEEPY_EYE_MN",1,E,2.17p,11.40a,2.17a,4.01a
+264.9,"Cobden, Minn.|CNW_COBDEN_MN",0,E,2.29p,,,3.47a
+272.2,"Springfield, Minn.|CNW_SPRINGFIELD_MN",0,E,2.45p,11.17a,2.40a,3.36a
+280.5,"Sanborn, Minn.|CNW_SANBORN_MN",1,E,3.00p,11.02a,2.55a,3.22a
+287.6,"Lamberton, Minn.|CNW_LAMBERTON_MN",0,E,3.12p,,3.07a,3.07a
+292.6,"Revere, Minn.|CNW_REVERE_MN",0,E,3.20p,,,2.54a
+297.8,"Walnut Grove, Minn.|CNW_WALNUT_GROVE_MN",0,E,3.30p,,3.22a,2.47a
+305.4,"Tracy, Minn.|CNW_TRACY_MN",1,E,ar 3.45p / lv 4.10p,ar 10.05a / lv 10.25a,ar 3.35a / lv 3.55a,ar 2.05a / lv 2.35a
+312.6,"Garvin, Minn.|CNW_GARVIN_MN",0,E,4.25p,,4.10a,1.51a
+318.4,"Balaton, Minn.|CNW_BALATON_MN",0,E,4.36p,,4.22a,1.41a
+324.8,"Burchard, Minn.|CNW_BURCHARD_MN",0,E,4.48p,,,
+332.6,"Tyler, Minn.|CNW_TYLER_MN",1,E,5.02p,9.28a,4.50a,1.18a
+340.4,"Lake Benton, Minn.|CNW_LAKE_BENTON_MN",0,E,5.16p,9.16a,5.07a,12.55a
+346.5,"Verdi, Minn.|CNW_VERDI_MN",0,E,5.26p,,5.18a,12.41a
+353.2,"Elkton, S. Dak.|CNW_ELKTON_SD",0,E,5.37p,8.57a,5.31a,12.31a
+364.0,"Aurora, S. Dak.|CNW_AURORA_SD",0,E,5.53p,,5.48a,12.13a
+369.7,"Brookings, S. Dak.|CNW_BROOKINGS_SD",1,E,6.10p,8.34a,6.05a,12.03a
+376.3,"Volga, S. Dak.|CNW_VOLGA_SD",0,E,6.23p,,6.16a,11.40p
+387.2,"Arlington, S. Dak.|CNW_ARLINGTON_SD",0,E,6.45p,8.07a,6.35a,11.23p
+392.7,"Hetland, S. Dak.|CNW_HETLAND_SD",0,E,6.55p,,6.44a,11.09p
+399.8,"Lake Preston, S. Dak.|CNW_LAKE_PRESTON_SD",0,E,7.07p,7.50a,6.56a,10.57p
+408.4,"De Smet, S. Dak.|CNW_DE_SMET_SD",0,E,7.22p,7.37a,7.10a,10.42p
+417.2,"Manchester, S. Dak.|CNW_MANCHESTER_SD",0,E,7.34p,,7.24a,10.25p
+423.6,"Iroquois, S. Dak.|CNW_IROQUOIS_SD",0,E,7.48p,7.15a,7.36a,ar 9.55p / lv 10.15p
+432.9,"Cavour, S. Dak.|CNW_CAVOUR_SD",0,E,8.01p,,7.49a,9.39p
+441.7,"Huron, S. Dak.|CNW_HURON_SD",1,E,ar 8.20p / lv 11.00p,ar 6.30a / lv 6.50a,ar 8.05a / lv 10.10a,ar 8.50p / lv 9.25p
+455.1,"Wolsey, S. Dak.|CNW_WOLSEY_SD",0,E,11.27p,6.08a,10.35a,8.20p
+466.5,"Wessington, S. Dak.|CNW_WESSINGTON_SD",0,E,11.47p,5.49a,10.55a,7.58p
+472.1,"Vayland, S. Dak.|CNW_VAYLAND_SD",0,E,11.57p,,11.06a,7.49p
+479.3,"St. Lawrence, S. Dak.|CNW_ST_LAWRENCE_SD",0,E,12.09a,,11.18a,7.37p
+481.8,"Miller, S. Dak.|CNW_MILLER_SD",0,E,12.17a,5.28a,11.25a,7.32p
+492.3,"Ree Heights, S. Dak.|CNW_REE_HEIGHTS_SD",0,E,12.35a,5.13a,11.44a,7.12p
+504.2,"Highmore, S. Dak.|CNW_HIGHMORE_SD",0,E,12.57a,4.57a,12.06p,6.54p
+512.1,"Holabird, S. Dak.|CNW_HOLABIRD_SD",0,E,1.10a,,12.18p,6.37p
+518.9,"Harrold, S. Dak.|CNW_HARROLD_SD",0,E,1.22a,4.30a,12.29p,6.24p
+531.3,"Blunt, S. Dak.|CNW_BLUNT_SD",1,E,1.44a,4.12a,12.49p,6.03p
+540.1,"Canning, S. Dak.|CNW_CANNING_SD",0,E,,,1.03p,5.47p
+560.8,"Pierre, S. Dak.|CNW_PIERRE_SD",1,E,ar 2.30a / lv 2.55a,ar 3.15a / lv 3.25a,1.35p,5.15p
+563.2,"Fort Pierre, S. Dak.|CNW_FORT_PIERRE_SD",0,E,3.09a,3.09a,,
+582.1,"Wendte, S. Dak.|CNW_WENDTE_SD",0,E,3.49a,2.41a,,
+591.9,"Van Metre, S. Dak.|CNW_VAN_METRE_SD",0,E,4.06a,2.24a,,
+602.4,"Capa, S. Dak.|CNW_CAPA_SD",0,E,4.26a,2.05a,,
+612.2,"Midland, S. Dak.|CNW_MIDLAND_SD",0,E,4.44a,1.47a,,
+619.8,"Nowlin, S. Dak.|CNW_NOWLIN_SD",0,E,5.00a,1.30a,,
+629.9,"Powell, S. Dak.|CNW_POWELL_SD",0,E,5.18a,1.12a,,
+638.7,"Philip, S. Dak.|CNW_PHILIP_SD",0,E,5.40a,12.56a,,
+652.4,"Cottonwood, S. Dak.|CNW_COTTONWOOD_SD",0,E,6.04a,12.28a,,
+663.5,"Quinn, S. Dak.|CNW_QUINN_SD",0,E,6.24a,12.08a,,
+670.0,"Wall, S. Dak.|CNW_WALL_SD",0,E,6.40a,11.55p,,
+683.9,"Wasta, S. Dak.|CNW_WASTA_SD",0,E,7.16a,11.22p,,
+694.4,"Owanka, S. Dak.|CNW_OWANKA_SD",0,E,7.34a,11.02p,,
+708.0,"Underwood, S. Dak.|CNW_UNDERWOOD_SD",0,E,7.56a,10.40p,,
+719.7,"Box Elder, S. Dak.|CNW_BOX_ELDER_SD",1,E,8.18a,10.18p,,
+728.5,"Rapid City, S. Dak.|CNW_RAPID_CITY_SD",1,E,8.45a,10.00p,,

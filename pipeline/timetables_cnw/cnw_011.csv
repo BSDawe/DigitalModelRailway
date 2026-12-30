@@ -1,0 +1,56 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=201 dir=down days="daily" kind=passenger
+#train col=c1 num=203 dir=down days="daily" kind=passenger
+#train col=c2 num=204 dir=up days="daily" kind=passenger
+#train col=c3 num=202 dir=up days="daily" kind=passenger
+#train col=c4 num=209 dir=down days="daily" kind=passenger
+#train col=c5 num=210 dir=up days="daily" kind=passenger
+#train col=c6 num=60 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c7 num=70 dir=up days="Mon,Wed,Fri" kind=mixed
+#train col=c8 num=73 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c9 num=53 dir=down days="ex Sun" kind=mixed
+#train col=c10 num=50 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10
+0.0,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,10.15p,10.30a,9.15p,9.20a,11.15p,8.35a,,,,,
+10.6,"St. Paul, Minn.|CP_ST_PAUL",1,E,10.55p,11.10a,8.40p,8.45a,12.00a,8.00a,,,,,
+16.8,"Mendota, Minn.|CNW_MENDOTA_MN",0,E,,11.25a,8.18p,,,,,,,,
+29.2,"Savage, Minn.|CNW_SAVAGE_MN",1,E,,11.42a,8.04p,,12.33a,7.27a,,,,,
+38.8,"Shakopee, Minn.|CNW_SHAKOPEE_MN",1,E,,11.55a,7.52p,,12.47a,7.13a,,,,,
+44.6,"Merriam, Minn.|CNW_MERRIAM_MN",0,E,,12.01p,7.42p,,,,,,,,
+48.1,"Mudbaden, Minn.|CNW_MUDBADEN_MN",0,E,,,7.38p,,1.01a,6.55a,,,,,
+49.6,"Jordan, Minn.|CNW_JORDAN_MN",1,E,,,7.37p,,,,,,,,
+57.1,"Belle Plaine, Minn.|CNW_BELLE_PLAINE_MN",1,E,,12.16p,,,1.16a,6.44a,,,,,
+61.5,"Blakeley, Minn.|CNW_BLAKELEY_MN",0,E,,12.21p,,,1.24a,6.36a,,,,,
+68.2,"Henderson, Minn.|CNW_HENDERSON_MN",0,E,,12.30p,7.15p,,1.34a,6.27a,,,,,
+72.8,"Le Sueur, Minn.|CNW_LE_SUEUR_MN",1,E,,12.38p,7.08p,,1.46a,6.20a,,,,,
+78.9,"Ottawa, Minn.|CNW_OTTAWA_MN",0,E,,12.45p,6.58p,,1.55a,,,,,,
+83.2,"St. Peter, Minn.|CNW_ST_PETER_MN",1,E,,12.55p,6.52p,,2.07a,6.02a,,,,,
+86.3,"Kasota, Minn.|CNW_KASOTA_MN",1,E,,12.59p,6.42p,,2.13a,5.55a,,,,,
+94.8,"Mankato, Minn.|MILW_MANKATO_MN",1,E,ar 12.50a / lv 1.05a,ar 1.10p / lv 1.30p,ar 6.20p / lv 6.30p,ar 6.35a / lv 6.45a,ar 2.28a / lv 2.50a,ar 5.09a / lv 5.40a,,,,,
+107.0,"Lake Crystal, Minn.|CNW_LAKE_CRYSTAL_MN",1,E,,1.48p,6.05p,,3.11a,4.50a,,,,,
+117.8,"Madelia, Minn.|CNW_MADELIA_MN",0,E,,2.07p,5.52p,,3.34a,4.32a,,,,3.35p,8.25a
+124.2,"Grogan, Minn.|CNW_GROGAN_MN",0,E,,2.14p,5.41p,,,,,,,,
+129.5,"St. James, Minn.|CNW_ST_JAMES_MN",1,E,1.55a,2.25p,5.35p,5.55a,4.00a,4.10a,1.01p,,,4.00p,8.00a
+137.5,"Butterfield, Minn.|CNW_BUTTERFIELD_MN",0,E,,2.40p,5.23p,,4.16a,3.50a,12.30p,,,,
+144.8,"Mountain Lake, Minn.|CNW_MOUNTAIN_LAKE_MN",0,E,,2.50p,5.10p,,4.28a,3.38a,11.50a,,,,
+151.0,"Bingham Lake, Minn.|CNW_BINGHAM_LAKE_MN",0,E,,2.58p,4.59p,,4.42a,3.28a,11.20a,,,,
+155.6,"Windom, Minn.|CNW_WINDOM_MN",1,E,,3.08p,4.52p,,4.53a,3.20a,,,,,
+161.2,"Wilder, Minn.|CNW_WILDER_MN",0,E,,3.17p,4.40p,,5.02a,3.05a,,,,,
+167.8,"Heron Lake, Minn.|CNW_HERON_LAKE_MN",0,E,,3.25p,4.32p,,5.21a,2.55a,,9.55a,1.10p,,
+171.1,"Miloma, Minn.|CNW_MILOMA_MN",0,E,,3.34p,4.24p,,5.30a,2.44a,,9.40a,1.20p,,
+177.8,"Brewster, Minn.|CNW_BREWSTER_MN",0,E,,3.44p,,,5.40a,2.35a,,9.25a,1.45p,,
+186.2,"Worthington, Minn.|CNW_WORTHINGTON_MN",1,E,3.20a,4.10p,4.05p,4.35a,6.20a,2.25a,,9.00a,2.05p,,
+203.8,"Sibley, Iowa|CNW_SIBLEY_IA",1,E,3.42a,4.35p,3.30p,,6.49a,1.42a,,,,,
+220.0,"Sheldon, Iowa|CNW_SHELDON_IA",1,E,4.05a,5.05p,3.05p,3.40a,7.26a,1.15a,,,,,
+227.9,"Hospers, Iowa|CNW_HOSPERS_IA",0,E,,5.15p,,,7.38a,12.57a,,,,,
+236.1,"Alton, Iowa|CNW_ALTON_IA",0,E,,5.30p,2.40p,,7.53a,12.45a,,,,,
+252.1,"Le Mars, Iowa|CNW_LE_MARS_IA",1,E,,5.50p,2.15p,,8.20a,12.20a,,,,,
+277.2,"Sioux City, Iowa|CNW_SIOUX_CITY_IA",1,E,ar 5.30a / lv 6.00a,ar 6.35p / lv 7.05p,ar 1.01p / lv 1.35p,ar 2.05a / lv 2.20a,9.15a,11.35p,,,,,
+314.4,"Onawa, Iowa|CNW_ONAWA_IA",1,E,6.45a,7.50p,12.15p,1.22a,,,,,,,
+321.0,"Blencoe, Iowa|CNW_BLENCOE_IA",0,E,,,12.03p,,,,,,,,
+330.0,"River Sioux, Iowa|CNW_RIVER_SIOUX_IA",0,E,,,11.51a,,,,,,,,
+336.5,"Mondamin, Iowa|CNW_MONDAMIN_IA",0,E,,,11.40a,,,,,,,,
+342.8,"Modale, Iowa|CNW_MODALE_IA",0,E,,,11.30a,,,,,,,,
+353.1,"Missouri Valley, Iowa|CNW_MISSOURI_VALLEY_IA",1,E,,,11.15a,12.30a,,,,,,,
+374.5,"Council Bluffs, Iowa|CNW_COUNCIL_BLUFFS_IA",1,E,ar 8.10a / lv 8.28a,ar 9.08p / lv 9.20p,ar 10.15a / lv 10.25a,ar 11.35p / lv 11.45p,,,,,,,
+377.3,"Omaha, Nebr.|MILW_OMAHA_NE",1,E,8.45a,9.35p,10.00a,11.25p,,,,,,,

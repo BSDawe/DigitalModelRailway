@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V572, 30 Dec 2026
+- [x] The Chicago & North Western System; the S.S. Brazil.
+
 ## V571, 30 Dec 2026
 - [x] The Old Bay Line out of the creeks near Baltimore; the U.S. steamer courses rounded (Brendan); the S.S. Corsair.
 

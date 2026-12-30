@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 91 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=37 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=38 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Centerville, S. Dak.|CNW_CENTERVILLE_SD",1,E,7.15a,11.15a
+10.5,"Wakonda, S. Dak.|CNW_WAKONDA_SD",0,E,7.42a,10.46a
+28.5,"Yankton, S. Dak.|CNW_YANKTON_SD",1,E,8.40a,10.00a

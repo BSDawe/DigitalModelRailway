@@ -1,0 +1,54 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=109 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=108 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=109 dir=down days="Sun" kind=passenger
+#train col=c3 num=108 dir=up days="Sun" kind=passenger
+#train col=c4 num=167 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c5 num=168 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c6 num=112 dir=up days="daily" kind=passenger
+#train col=c7 num=168 dir=up days="Tue,Thu,Sat" kind=mixed
+#train col=c8 num=109 dir=down days="Sun" kind=passenger
+#train col=c9 num=108 dir=up days="Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Manitowoc, Wis.|CNW_MANITOWOC_WI",1,E,6.40p,1.08p,,,,,,,,
+6.4,"Branch, Wis.|CNW_BRANCH_WI",0,E,6.51p,12.57p,,,,,,,,
+9.3,"Whitelaw, Wis.|CNW_WHITELAW_WI",0,E,6.57p,12.52p,,,,,,,,
+11.3,"Cato, Wis.|CNW_CATO_WI",0,E,7.02p,12.48p,,,,,,,,
+13.1,"Grimms, Wis.|CNW_GRIMMS_WI",0,E,7.06p,12.44p,,,,,,,,
+15.6,"Reedsville, Wis.|CNW_REEDSVILLE_WI",0,E,7.12p,12.39p,,,,,,,,
+21.6,"Brillion, Wis.|CNW_BRILLION_WI",1,E,7.20p,12.30p,,,,,,,,
+26.0,"Forest Junction, Wis.|CNW_FOREST_JUNCTION_WI",0,E,7.28p,12.22p,,,,,,,,
+29.4,"Dundas, Wis.|CNW_DUNDAS_WI",0,E,7.35p,12.15p,,,,,,,,
+34.7,"Kaukauna (South), Wis.|CNW_KAUKAUNA_SOUTH_WI",1,E,7.50p,12.05p,,,,,,,7.50p,12.05p
+36.2,"Combined Locks, Wis.|CNW_COMBINED_LOCKS_WI",1,E,7.54p,11.54a,,,,,,,7.54p,11.54a
+38.7,"Kimberly, Wis.|CNW_KIMBERLY_WI",1,E,8.00p,11.48a,,,,,,,8.00p,11.48a
+43.6,"Appleton Junction, Wis.|CNW_APPLETON_JUNCTION_WI",1,E,ar 8.15p / lv 8.40p,ar 11.15a / lv 11.33a,8.40p,11.15a,,,,,8.15p,11.33a
+50.3,"Greenville, Wis.|CNW_GREENVILLE_WI",0,E,8.49p,11.04a,8.49p,11.04a,,,,,,
+55.9,"Hortonville, Wis.|CNW_HORTONVILLE_WI",1,E,8.58p,10.56a,8.58p,10.56a,,,,,,
+62.1,"New London, Wis.|CNW_NEW_LONDON_WI",1,E,9.09p,10.45a,9.09p,10.45a,,,,,,
+68.7,"Sugar Bush, Wis.|CNW_SUGAR_BUSH_WI",0,E,9.20p,10.30a,9.20p,10.30a,,,,,,
+72.0,"Bear Creek, Wis.|CNW_BEAR_CREEK_WI",0,E,9.26p,10.25a,9.26p,10.25a,,,,,,
+78.3,"Clintonville, Wis.|CNW_CLINTONVILLE_WI",1,E,9.41p,10.16a,9.41p,10.16a,,,,,,
+85.7,"Marion, Wis.|CNW_MARION_WI",0,E,9.52p,10.00a,9.52p,10.00a,,,,,,
+90.2,"Hunting, Wis.|CNW_HUNTING_WI",0,E,10.00p,9.52a,10.00p,9.52a,,,,,,
+93.6,"Split Rock, Wis.|CNW_SPLIT_ROCK_WI",0,E,10.05p,9.46a,10.05p,9.46a,,,,,,
+96.9,"Tigerton, Wis.|CNW_TIGERTON_WI",0,E,10.11p,9.40a,10.11p,9.40a,,,,,,
+105.3,"Wittenberg, Wis.|CNW_WITTENBERG_WI",0,E,10.26p,9.25a,10.26p,9.25a,,,,,,
+109.4,"Eland, Wis.|CNW_ELAND_WI",1,E,ar 10.35p / lv 10.50p,ar 8.55a / lv 9.15a,ar 10.35p / lv 10.50p,ar 8.55a / lv 9.15a,,,12.00a,,,
+115.8,"Hatley, Wis.|CNW_HATLEY_WI",0,E,11.01p,8.40a,11.01p,8.40a,,,11.45p,,,
+120.3,"Ringle, Wis.|CNW_RINGLE_WI",0,E,,8.33a,,8.33a,,,11.35p,,,
+127.4,"Kelly, Wis.|CNW_KELLY_WI",0,E,11.18p,,11.18p,,,,11.18p,,,
+132.3,"Wausau, Wis.|CNW_WAUSAU_WI",1,E,11.40p,8.10a,11.40p,8.10a,,,11.10p,,,
+143.2,"Marathon City, Wis.|CNW_MARATHON_CITY_WI",0,E,12.00a,7.46a,12.00a,7.46a,,,,,,
+149.5,"Edgar, Wis.|CNW_EDGAR_WI",0,E,12.12a,7.33a,12.12a,7.33a,,,,,,
+154.5,"Fenwood, Wis.|CNW_FENWOOD_WI",0,E,12.22a,7.22a,12.22a,7.22a,,,,,,
+160.3,"Stratford, Wis.|CNW_STRATFORD_WI",0,E,12.32a,7.11a,12.32a,7.11a,,,,,,
+173.0,"Marshfield, Wis.|CNW_MARSHFIELD_WI",1,E,ar 12.55a / lv 1.05a,ar 6.40a / lv 6.45a,ar 12.55a / lv 1.05a,ar 6.40a / lv 6.45a,9.00a,,,6.45p,,
+182.5,"Chili, Wis.|CNW_CHILI_WI",0,E,1.18a,6.22a,1.18a,6.22a,9.25a,,,6.25p,,
+188.5,"Granton, Wis.|CNW_GRANTON_WI",0,E,1.28a,6.10a,1.28a,6.10a,9.40a,,,6.10p,,
+195.8,"Neillsville, Wis.|CNW_NEILLSVILLE_WI",0,E,1.45a,5.57a,1.45a,5.57a,10.40a,,,5.50p,,
+210.9,"Merrillan, Wis.|CNW_MERRILLAN_WI",1,E,2.15a,5.25a,2.15a,5.25a,ar 11.10a / lv 12.00p,2.20p,,5.00p,,
+223.5,"Fairchild, Wis.|CNW_FAIRCHILD_WI",1,E,,,,,ar 12.20p / lv 1.15p,ar 1.52p / lv 2.00p,,,,
+237.4,"Osseo, Wis.|CNW_OSSEO_WI",0,E,,,,,2.15p,1.20p,,,,
+250.2,"Eleva, Wis.|CNW_ELEVA_WI",0,E,,,,,2.55p,12.35p,,,,
+259.9,"Mondovi, Wis.|CNW_MONDOVI_WI",1,E,,,,,3.20p,12.15p,,,,

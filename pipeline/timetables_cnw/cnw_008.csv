@@ -1,0 +1,62 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=13 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=14 dir=up days="ex Sun" kind=passenger
+#train col=c2 num=13 dir=down days="Sun" kind=passenger
+#train col=c3 num=14 dir=up days="Sun" kind=passenger
+#train col=c4 num=22 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Omaha, Nebr.|MILW_OMAHA_NE",1,E,12.30a,7.30a,12.30a,7.30a,7.30p
+4.2,"South Omaha, Nebr.|CNW_SOUTH_OMAHA_NE",0,E,,,,,7.16p
+14.0,"Irvington, Nebr.|CNW_IRVINGTON_NE",0,E,,,,,6.56p
+20.4,"Bennington, Nebr.|CNW_BENNINGTON_NE",0,E,,,,,6.41p
+24.2,"Washington, Nebr.|CNW_WASHINGTON_NE",0,E,,,,,6.33p
+33.4,"Arlington, Nebr.|CNW_ARLINGTON_NE",0,E,,6.30a,,6.30a,6.18p
+41.3,"Fremont, Nebr.|CNW_FREMONT_NE",1,E,2.00a,6.10a,2.00a,6.10a,6.00p
+50.5,"Nickerson, Nebr.|CNW_NICKERSON_NE",0,E,,,,,5.35p
+58.2,"Hooper, Nebr.|CNW_HOOPER_NE",0,E,2.27a,5.37a,2.27a,5.37a,5.20p
+65.5,"Scribner, Nebr.|CNW_SCRIBNER_NE",1,E,2.43a,5.25a,2.43a,5.25a,5.07p
+77.9,"West Point, Nebr.|CNW_WEST_POINT_NE",1,E,3.08a,5.06a,3.08a,5.06a,4.45p
+86.8,"Beemer, Nebr.|CNW_BEEMER_NE",0,E,,4.50a,,4.50a,4.30p
+93.4,"Wisner, Nebr.|CNW_WISNER_NE",0,E,3.43a,4.40a,3.43a,4.40a,4.18p
+101.0,"Pilger, Nebr.|CNW_PILGER_NE",0,E,3.58a,4.27a,3.58a,4.27a,4.05p
+110.8,"Stanton, Nebr.|CNW_STANTON_NE",0,E,4.12a,4.12a,4.12a,4.12a,3.48p
+122.2,"Norfolk, Nebr.|CNW_NORFOLK_NE",1,E,ar 4.40a / lv 5.05a,ar 3.35a / lv 3.50a,ar 4.40a / lv 5.05a,ar 3.35a / lv 3.50a,3.30p
+132.5,"Battle Creek, Nebr.|CNW_BATTLE_CREEK_NE",0,E,5.22a,3.20a,5.22a,3.20a,
+139.6,"Meadow Grove, Nebr.|CNW_MEADOW_GROVE_NE",0,E,5.35a,3.05a,5.35a,3.05a,
+145.0,"Tilden, Nebr.|CNW_TILDEN_NE",0,E,5.47a,2.52a,5.47a,2.52a,
+151.9,"Oakdale, Nebr.|CNW_OAKDALE_NE",1,E,6.01a,2.37a,6.01a,2.37a,
+157.3,"Neligh, Nebr.|CNW_NELIGH_NE",0,E,6.14a,2.24a,6.14a,2.24a,
+166.2,"Clearwater, Nebr.|CNW_CLEARWATER_NE",0,E,6.29a,2.07a,6.29a,2.07a,
+176.3,"Ewing, Nebr.|CNW_EWING_NE",0,E,6.46a,1.51a,6.46a,1.51a,
+189.1,"Inman, Nebr.|CNW_INMAN_NE",0,E,7.04a,1.33a,7.04a,1.33a,
+196.9,"O'Neill, Nebr.|CNW_ONEILL_NE",1,E,7.32a,1.18a,7.32a,1.18a,
+205.1,"Emmet, Nebr.|CNW_EMMET_NE",0,E,7.45a,12.53a,7.45a,12.53a,
+214.9,"Atkinson, Nebr.|CNW_ATKINSON_NE",0,E,8.03a,12.39a,8.03a,12.39a,
+224.5,"Stuart, Nebr.|CNW_STUART_NE",0,E,8.21a,12.23a,8.21a,12.23a,
+234.6,"Newport, Nebr.|CNW_NEWPORT_NE",0,E,8.40a,12.06a,8.40a,12.06a,
+245.8,"Bassett, Nebr.|CNW_BASSETT_NE",0,E,9.00a,11.48p,9.00a,11.48p,
+254.9,"Long Pine, Nebr.|CNW_LONG_PINE_NE",0,E,ar 9.15a / lv 9.45a,ar 11.15p / lv 11.30p,ar 9.15a / lv 9.45a,ar 11.15p / lv 11.30p,
+263.3,"Ainsworth, Nebr.|CNW_AINSWORTH_NE",0,E,10.03a,11.03p,10.03a,11.03p,
+273.9,"Johnstown, Nebr.|CNW_JOHNSTOWN_NE",0,E,10.17a,10.34p,10.17a,10.34p,
+284.1,"Wood Lake, Nebr.|CNW_WOOD_LAKE_NE",0,E,10.38a,10.20p,10.38a,10.20p,
+309.9,"Valentine, Nebr.|CNW_VALENTINE_NE",1,E,11.20a,9.27p,11.20a,9.27p,
+321.1,"Crookston, Nebr.|CNW_CROOKSTON_NE",0,E,11.40a,9.13p,11.40a,9.13p,
+331.8,"Kilgore, Nebr.|CNW_KILGORE_NE",0,E,12.00p,8.59p,12.00p,8.59p,
+339.7,"Nenzel, Nebr.|CNW_NENZEL_NE",0,E,12.15p,8.47p,12.15p,8.47p,
+347.6,"Cody, Nebr.|CNW_CODY_NE",1,E,12.31p,8.37p,12.31p,8.37p,
+361.1,"Eli, Nebr.|CNW_ELI_NE",0,E,12.49p,8.15p,12.49p,8.15p,
+372.4,"Merriman, Nebr.|CNW_MERRIMAN_NE",0,E,1.10p,8.00p,1.10p,8.00p,
+386.3,"Irwin, Nebr.|CNW_IRWIN_NE",0,E,1.30p,7.39p,1.30p,7.39p,
+400.2,"Gordon, Nebr.|CNW_GORDON_NE",0,E,1.59p,7.20p,1.59p,7.20p,
+408.2,"Clinton, Nebr.|CNW_CLINTON_NE",0,E,2.12p,7.00p,2.12p,7.00p,
+415.0,"Rushville, Nebr.|CNW_RUSHVILLE_NE",0,E,2.30p,6.50p,2.30p,6.50p,
+426.9,"Hay Springs, Nebr.|CNW_HAY_SPRINGS_NE",0,E,2.50p,6.30p,2.50p,6.30p,
+446.7,"Chadron, Nebr.|CNW_CHADRON_NE",1,E,ar 3.20p / lv 3.50p,ar 5.30p / lv 5.55p,3.20p,5.55p,
+463.5,"Wayside, S. Dak.|CNW_WAYSIDE_SD",0,E,4.18p,5.03p,,,
+478.5,"Oelrichs, S. Dak.|CNW_OELRICHS_SD",0,E,4.42p,4.42p,,,
+488.1,"Smithwick, S. Dak.|CNW_SMITHWICK_SD",0,E,5.00p,4.22p,,,
+495.3,"Oral, S. Dak.|CNW_ORAL_SD",0,E,5.15p,4.08p,,,
+502.4,"Buffalo Gap, S. Dak.|CNW_BUFFALO_GAP_SD",0,E,5.30p,3.55p,,,
+518.8,"Fairburn, S. Dak.|CNW_FAIRBURN_SD",0,E,6.01p,3.27p,,,
+530.5,"Hermosa, S. Dak.|CNW_HERMOSA_SD",0,E,6.24p,3.05p,,,
+551.5,"Rapid City, S. Dak.|CNW_RAPID_CITY_SD",1,E,7.00p,2.30p,,,

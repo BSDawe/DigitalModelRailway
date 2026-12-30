@@ -1,0 +1,60 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=501 dir=down days="daily" kind=passenger name="The Viking"
+#train col=c1 num=508 dir=up days="ex Sun" kind=passenger name="The Viking"
+#train col=c2 num=508 dir=up days="Sun" kind=passenger name="The Viking"
+#train col=c3 num=25 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c4 num=26 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4
+0.0,"Chicago, Ill.|CP_CHICAGO",1,E,10.00a,10.40p,,,
+8.7,"Jefferson Park, Ill.|CNW_JEFFERSON_PARK_IL",0,E,10.15a,,,,
+42.9,"Crystal Lake, Ill.|CNW_CRYSTAL_LAKE_IL",1,E,10.54a,9.41p,,,
+51.3,"Woodstock, Ill.|CNW_WOODSTOCK_IL",1,E,11.05a,9.28p,,,
+62.7,"Harvard, Ill.|CNW_HARVARD_IL",1,E,ar 11.17a / lv 11.21a,ar 9.06p / lv 9.10p,,,
+69.5,"Capron, Ill.|CNW_CAPRON_IL",0,E,,8.54p,,,
+91.0,"Beloit, Wis.|CNW_BELOIT_WI",1,E,12.02p,8.03p,,,
+103.3,"Janesville, Wis.|CNW_JANESVILLE_WI",1,E,12.30p,ar 7.05p / lv 7.25p,,,
+119.5,"Evansville, Wis.|CNW_EVANSVILLE_WI",1,E,12.50p,6.39p,,,
+125.9,"Brooklyn, Wis.|CNW_BROOKLYN_WI",0,E,1.01p,6.32p,,,
+131.5,"Oregon, Wis.|CNW_OREGON_WI",1,E,,6.25p,,,
+141.9,"Madison, Wis.|CNW_MADISON_WI",1,E,ar 1.25p / lv 1.35p,ar 5.30p / lv 6.10p,5.30p,,
+151.7,"Waunakee, Wis.|CNW_WAUNAKEE_WI",1,E,1.53p,5.05p,5.05p,,
+156.5,"Dane, Wis.|CNW_DANE_WI",0,E,2.03p,4.56p,4.56p,,
+161.3,"Lodi, Wis.|CNW_LODI_WI",1,E,2.12p,4.47p,4.47p,,
+165.2,"Okee, Wis.|CNW_OKEE_WI",0,E,2.19p,4.39p,4.39p,,
+167.9,"Merrimac, Wis.|CNW_MERRIMAC_WI",0,E,2.26p,4.35p,4.35p,,
+175.7,"Devils Lake, Wis.|CNW_DEVILS_LAKE_WI",0,E,2.40p,4.25p,4.25p,,
+178.8,"Baraboo, Wis.|CNW_BARABOO_WI",1,E,2.50p,4.20p,4.20p,,
+185.0,"North Freedom, Wis.|CNW_NORTH_FREEDOM_WI",0,E,3.01p,4.07p,4.07p,,
+188.1,"Rock Springs, Wis.|CNW_ROCK_SPRINGS_WI",0,E,3.07p,4.01p,4.01p,,
+194.4,"Reedsburg, Wis.|CNW_REEDSBURG_WI",1,E,3.18p,3.50p,3.50p,,
+202.2,"La Valle, Wis.|CNW_LA_VALLE_WI",0,E,3.29p,3.37p,3.37p,,
+209.3,"Wonewoc, Wis.|CNW_WONEWOC_WI",0,E,3.40p,3.25p,3.25p,,
+212.2,"Union Center, Wis.|CNW_UNION_CENTER_WI",0,E,3.45p,3.18p,3.18p,,
+216.1,"Elroy, Wis.|CNW_ELROY_WI",1,E,ar 4.05p / lv 4.15p,ar 2.55p / lv 3.10p,ar 2.55p / lv 3.10p,,
+229.5,"Camp Douglas, Wis.|CNW_CAMP_DOUGLAS_WI",0,E,4.37p,2.32p,2.32p,,
+238.6,"Wyeville, Wis.|CNW_WYEVILLE_WI",1,E,,,,,
+248.0,"Warren, Wis.|CNW_WARREN_WI",0,E,5.02p,2.07p,2.07p,,
+256.3,"Millston, Wis.|CNW_MILLSTON_WI",0,E,5.13p,1.55p,1.55p,,
+266.5,"Black River Falls, Wis.|CNW_BLACK_RIVER_FALLS_WI",1,E,5.35p,1.30p,1.30p,,
+278.9,"Merrillan, Wis.|CNW_MERRILLAN_WI",1,E,6.01p,1.07p,1.07p,,
+284.7,"Humbird, Wis.|CNW_HUMBIRD_WI",0,E,6.11p,12.45p,12.45p,,
+291.5,"Fairchild, Wis.|CNW_FAIRCHILD_WI",1,E,6.21p,12.36p,12.36p,,
+300.8,"Augusta, Wis.|CNW_AUGUSTA_WI",0,E,6.32p,12.23p,12.23p,,
+310.7,"Fall Creek, Wis.|CNW_FALL_CREEK_WI",0,E,6.44p,12.11p,12.11p,,
+319.5,"Altoona, Wis.|CNW_ALTOONA_WI",1,E,,11.58a,11.58a,,
+322.8,"Eau Claire, Wis.|CNW_EAU_CLAIRE_WI",1,E,ar 7.00p / lv 7.15p,11.46a,11.46a,8.35a,1.50p
+327.2,"Truax, Wis.|CNW_TRUAX_WI",0,E,,,,8.45a,1.30p
+333.6,"Elk Mound, Wis.|CNW_ELK_MOUND_WI",0,E,7.31p,11.26a,11.26a,9.00a,1.15p
+341.0,"Rusk, Wis.|CNW_RUSK_WI",0,E,7.40p,11.16a,11.16a,9.15a,12.45p
+345.7,"Menomonie Junction, Wis.|CNW_MENOMONIE_JUNCTION_WI",0,E,7.55p,11.09a,11.09a,9.35a,12.30p
+354.3,"Knapp, Wis.|CNW_KNAPP_WI",0,E,8.06p,10.57a,10.57a,9.55a,11.45a
+359.0,"Wilson, Wis.|CNW_WILSON_WI",0,E,,,,10.15a,11.10a
+364.9,"Woodville, Wis.|CNW_WOODVILLE_WI",0,E,8.21p,10.43a,10.43a,10.35a,10.50a
+369.0,"Baldwin, Wis.|CNW_BALDWIN_WI",1,E,8.28p,10.36a,10.36a,11.35a,10.40a
+372.4,"Hammond, Wis.|CNW_HAMMOND_WI",0,E,8.35p,10.30a,10.30a,11.50a,9.20a
+378.2,"Roberts, Wis.|CNW_ROBERTS_WI",0,E,8.45p,10.21a,10.21a,12.10p,9.00a
+386.1,"Northline, Wis.|CNW_NORTHLINE_WI",0,E,,,,12.25p,8.15a
+389.1,"Hudson, Wis.|CNW_HUDSON_WI",1,E,ar 9.01p / lv 9.40p,10.02a,10.02a,12.45p,8.05a
+396.5,"Lake Elmo, Minn.|CNW_LAKE_ELMO_MN",1,E,9.50p,9.37a,9.37a,,
+408.3,"St. Paul, Minn.|CP_ST_PAUL",1,E,10.15p,9.15a,9.15a,,
+418.9,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,10.50p,8.30a,8.30a,,

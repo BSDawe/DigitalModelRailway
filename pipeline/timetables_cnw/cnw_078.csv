@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 78 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=81 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=82 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sleepy Eye, Minn.|CNW_SLEEPY_EYE_MN",1,E,9.35a,2.00p
+7.3,"Evan, Minn.|CNW_EVAN_MN",0,E,9.55a,1.35p
+13.5,"Morgan, Minn.|CNW_MORGAN_MN",0,E,10.15a,1.15p
+25.9,"Redwood Falls, Minn.|CNW_REDWOOD_FALLS_MN",1,E,11.10a,12.30p

@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=617 dir=down days="ex Sun" kind=motor
+#train col=c1 num=620 dir=up days="ex Sun" kind=motor
+#train col=c2 num=634 dir=up days="Mon,Wed,Thu,Fri,Sat" kind=mixed
+#train col=c3 num=635 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Madison, Wis.|CNW_MADISON_WI",1,E,7.30a,4.00p,,
+11.1,"Verona, Wis.|CNW_VERONA_WI",1,E,7.52a,3.35p,,
+19.4,"Klevenville, Wis.|CNW_KLEVENVILLE_WI",0,E,8.07a,3.20p,,
+23.4,"Mount Horeb, Wis.|CNW_MOUNT_HOREB_WI",1,E,8.20a,3.13p,1.40p,11.00a
+28.4,"Blue Mounds, Wis.|CNW_BLUE_MOUNDS_WI",0,E,8.30a,3.04p,1.20p,11.15a
+32.5,"Barneveld, Wis.|CNW_BARNEVELD_WI",0,E,8.39a,2.55p,1.05p,11.35a
+38.2,"Ridgeway, Wis.|CNW_RIDGEWAY_WI",0,E,8.50a,2.45p,12.50p,12.00p
+47.3,"Dodgeville, Wis.|CNW_DODGEVILLE_WI",1,E,9.09a,2.29p,12.20p,12.20p
+54.8,"Edmund, Wis.|CNW_EDMUND_WI",0,E,,,11.25a,1.14p
+58.2,"Cobb, Wis.|CNW_COBB_WI",0,E,9.29a,2.07p,11.15a,2.07p
+62.7,"Montfort Junction, Wis.|CNW_MONTFORT_JUNCTION_WI",0,E,9.40a,1.58p,,2.17p
+63.7,"Montfort, Wis.|CNW_MONTFORT_WI",1,E,9.45a,1.55p,10.50a,2.40p
+71.7,"Preston, Wis.|CNW_PRESTON_WI",0,E,,,10.22a,2.55p
+75.7,"Lancaster Junction, Wis.|CNW_LANCASTER_JUNCTION_WI",0,E,10.02a,1.38p,10.02a,3.15p
+78.2,"Fennimore, Wis.|CNW_FENNIMORE_WI",0,E,10.07a,1.33p,9.37a,3.40p
+84.7,"Stitzer, Wis.|CNW_STITZER_WI",0,E,10.30a,1.16p,9.10a,4.10p
+92.7,"Lancaster, Wis.|CNW_LANCASTER_WI",1,E,10.55a,12.59p,8.45a,

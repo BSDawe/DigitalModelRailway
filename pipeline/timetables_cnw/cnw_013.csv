@@ -1,0 +1,43 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=motor
+#train col=c1 num=22 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Omaha, Nebr.|MILW_OMAHA_NE",1,E,10.30a,
+14.0,"Irvington, Nebr.|CNW_IRVINGTON_NE",0,E,11.02a,
+20.4,"Bennington, Nebr.|CNW_BENNINGTON_NE",0,E,11.16a,
+24.2,"Washington, Nebr.|CNW_WASHINGTON_NE",0,E,11.24a,
+33.4,"Arlington, Nebr.|CNW_ARLINGTON_NE",0,E,11.43a,
+41.3,"Fremont, Nebr.|CNW_FREMONT_NE",1,E,12.10p,
+50.5,"Nickerson, Nebr.|CNW_NICKERSON_NE",0,E,12.23p,
+58.2,"Hooper, Nebr.|CNW_HOOPER_NE",0,E,12.38p,
+65.5,"Scribner, Nebr.|CNW_SCRIBNER_NE",1,E,12.53p,
+77.9,"West Point, Nebr.|CNW_WEST_POINT_NE",1,E,1.14p,
+86.8,"Beemer, Nebr.|CNW_BEEMER_NE",0,E,1.29p,
+93.4,"Wisner, Nebr.|CNW_WISNER_NE",0,E,1.41p,
+101.0,"Pilger, Nebr.|CNW_PILGER_NE",0,E,1.53p,
+110.8,"Stanton, Nebr.|CNW_STANTON_NE",0,E,2.08p,
+122.2,"Norfolk, Nebr.|CNW_NORFOLK_NE",1,E,ar 2.25p / lv 2.55p,2.10p
+123.7,"Norfolk (Seventh Street), Nebr.|CNW_NORFOLK_SEVENTH_STREET_NE",1,E,3.05p,1.59p
+129.2,"Hadar, Nebr.|CNW_HADAR_NE",0,E,3.15p,1.44p
+136.7,"Pierce, Nebr.|CNW_PIERCE_NE",0,E,3.30p,1.31p
+145.5,"Foster, Nebr.|CNW_FOSTER_NE",0,E,3.45p,1.14p
+154.0,"Plainview, Nebr.|CNW_PLAINVIEW_NE",1,E,4.05p,12.58p
+164.3,"Creighton, Nebr.|CNW_CREIGHTON_NE",0,E,4.25p,12.37p
+168.9,"Winnetoon, Nebr.|CNW_WINNETOON_NE",0,E,4.33p,12.23p
+176.2,"Verdigre, Nebr.|CNW_VERDIGRE_NE",0,E,4.48p,12.08p
+187.4,"Niobrara, Nebr.|CNW_NIOBRARA_NE",0,E,5.08p,11.45a
+196.6,"Verdel, S. Dak.|CNW_VERDEL_SD",0,E,5.23p,11.28a
+203.8,"Monowi, Nebr.|CNW_MONOWI_NE",0,E,5.35p,11.16a
+210.9,"Lynch, Nebr.|CNW_LYNCH_NE",0,E,5.47p,11.04a
+216.7,"Bristow, Nebr.|CNW_BRISTOW_NE",0,E,5.59p,10.52a
+223.2,"Spencer, Nebr.|CNW_SPENCER_NE",0,E,6.13p,10.35a
+231.7,"Anoka, Nebr.|CNW_ANOKA_NE",0,E,6.30p,10.21a
+238.8,"Fairfax, S. Dak.|CNW_FAIRFAX_SD_2",0,E,6.50p,10.06a
+243.5,"Bonesteel, S. Dak.|CNW_BONESTEEL_SD",0,E,7.10p,9.55a
+251.2,"St. Charles, S. Dak.|CNW_ST_CHARLES_SD",1,E,7.25p,9.38a
+256.5,"Herrick, S. Dak.|CNW_HERRICK_SD",0,E,7.39p,9.27a
+263.3,"Burke, S. Dak.|CNW_BURKE_SD",0,E,7.56p,9.15a
+271.4,"Gregory, S. Dak.|CNW_GREGORY_SD",0,E,8.19p,9.00a
+276.0,"Dallas, S. Dak.|CNW_DALLAS_SD",0,E,8.29p,8.45a
+286.5,"Colome, S. Dak.|CNW_COLOME_SD",0,E,8.47p,8.25a
+297.5,"Winner, S. Dak.|CNW_WINNER_SD",1,E,9.15p,8.00a

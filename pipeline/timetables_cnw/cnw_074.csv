@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 74 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=34 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Menomonie Junction, Wis.|CNW_MENOMONIE_JUNCTION_WI",1,E,11.55a,3.58p
+8.6,"Knapp, Wis.|CNW_KNAPP_WI",0,E,12.10p,3.43p
+13.3,"Wilson, Wis.|CNW_WILSON_WI",0,E,12.20p,3.34p
+19.2,"Woodville, Wis.|CNW_WOODVILLE_WI",0,E,ar 12.40p / lv 12.50p,ar 3.15p / lv 3.20p
+29.6,"Spring Valley, Wis.|CNW_SPRING_VALLEY_WI",1,E,1.30p,2.45p

@@ -1,0 +1,47 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=214 dir=down days="ex Sun" kind=passenger name="Peninsula 400"
+#train col=c1 num=120 dir=down days="ex Sun" kind=passenger
+#train col=c2 num=211 dir=up days="daily" kind=passenger
+#train col=c3 num=153 dir=up days="ex Sun" kind=passenger name="Shoreland 400"
+#train col=c4 num=167 dir=up days="Sun" kind=passenger name="Shoreland 400"
+#train col=c5 num=212 dir=down days="daily" kind=passenger
+#train col=c6 num=168 dir=down days="Sun" kind=passenger name="Shoreland 400"
+#train col=c7 num=306 dir=down days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Ishpeming, Mich.|CNW_ISHPEMING_MI",1,E,8.10a,,,,,,,
+3.0,"Negaunee, Mich.|CNW_NEGAUNEE_MI",1,E,8.16a,,,,,,,
+24.4,"Little Lake, Mich.|CNW_LITTLE_LAKE_MI",0,E,8.43a,,,,,,,
+41.7,"Rock, Mich.|CNW_ROCK_MI",0,E,9.01a,,,,,,,
+52.4,"Brampton, Mich.|CNW_BRAMPTON_MI",0,E,9.12a,,,,,,,
+64.8,"Escanaba, Mich.|CNW_ESCANABA_MI",1,E,9.28a,,,,,,,
+87.6,"Powers, Mich.|CNW_POWERS_MI",1,E,9.55a,,,,,,,
+107.3,"Stephenson, Mich.|CNW_STEPHENSON_MI",0,E,10.16a,,,,,,,
+129.0,"Menominee, Mich.|CNW_MENOMINEE_MI",1,E,10.39a,3.30p,,,,,,
+130.7,"Marinette, Wis.|CNW_MARINETTE_WI",1,E,10.45a,3.34p,,,,,,
+137.3,"Peshtigo, Wis.|CNW_PESHTIGO_WI",1,E,10.52a,3.50p,,,,,,
+150.8,"Oconto, Wis.|CNW_OCONTO_WI",1,E,11.07a,4.10p,,,,,,
+179.7,"Green Bay, Wis.|CNW_GREEN_BAY_WI",1,E,ar 11.45a / lv 12.00p,ar 4.50p / lv 4.55p,12.25a,4.05p,1.10p,2.20a,5.00p,
+188.5,"Bellevue, Wis.|CNW_BELLEVUE_WI",1,E,,5.10p,,,,,,
+196.6,"Denmark, Wis.|CNW_DENMARK_WI",0,E,12.20p,5.21p,11.52p,3.42p,12.47p,2.47a,5.20p,
+201.6,"Maribel, Wis.|CNW_MARIBEL_WI",0,E,,5.29p,,,,,,
+208.9,"Francis Creek, Wis.|CNW_FRANCIS_CREEK_WI",0,E,,5.39p,,,,,,
+216.5,"Manitowoc, Wis.|CNW_MANITOWOC_WI",1,E,12.41p,6.05p,11.25p,3.21p,12.24p,3.20a,5.44p,8.00a
+223.8,"Newton, Wis.|CNW_NEWTON_WI",0,E,,6.15p,,,,,,
+229.3,"Cleveland, Wis.|CNW_CLEVELAND_WI",0,E,,6.24p,11.00p,3.03p,12.06p,,5.59p,8.17a
+234.0,"Haven, Wis.|CNW_HAVEN_WI",0,E,,6.32p,,,,,,
+241.0,"Sheboygan, Wis.|CNW_SHEBOYGAN_WI",1,E,1.10p,6.55p,10.45p,2.50p,11.50a,4.10a,6.18p,8.35a
+250.8,"Oostburg, Wis.|CNW_OOSTBURG_WI",1,E,,,,2.37p,11.35a,,,8.50a
+254.8,"Cedar Grove, Wis.|CNW_CEDAR_GROVE_WI",0,E,,,10.17p,2.33p,11.29a,,6.37p,8.57a
+259.9,"Belgium, Wis.|CNW_BELGIUM_WI",0,E,,7.26p,,,,,,9.05a
+268.0,"Port Washington, Wis.|CNW_PORT_WASHINGTON_WI",1,E,1.37p,7.40p,10.00p,2.20p,11.14a,4.55a,6.55p,9.17a
+295.7,"Milwaukee, Wis.|CNW_MILWAUKEE_WI",1,E,ar 2.10p / lv 2.15p,ar 8.25p / lv 9.25p,ar 9.00p / lv 9.15p,ar 1.40p / lv 1.50p,ar 10.35a / lv 10.40a,ar 5.40a / lv 5.50a,ar 7.30p / lv 7.35p,9.50a
+318.8,"Racine, Wis.|CNW_RACINE_WI",1,E,2.35p,9.53p,8.26p,1.17p,10.10a,6.27a,7.58p,
+329.1,"Kenosha, Wis.|CNW_KENOSHA_WI",1,E,2.47p,10.07p,8.10p,1.05p,9.58a,6.43a,8.09p,
+344.8,"Waukegan, Ill.|CNW_WAUKEGAN_IL",1,E,,10.28p,,12.50p,9.41a,7.06a,8.25p,
+352.4,"Lake Forest, Ill.|CNW_LAKE_FOREST_IL",1,E,,10.40p,,,,,,
+357.5,"Highland Park, Ill.|CNW_HIGHLAND_PARK_IL",1,E,,10.49p,,,,,,
+361.5,"Glencoe, Ill.|CNW_GLENCOE_IL",1,E,,10.56p,,,,,,
+363.9,"Winnetka, Ill.|CNW_WINNETKA_IL",1,E,,11.01p,,,,,,
+368.7,"Evanston, Ill.|CNW_EVANSTON_IL",1,E,3.20p,11.10p,7.20p,12.27p,9.17a,7.52a,8.50p,
+374.5,"Ravenswood-Wilson Avenue, Ill.|CNW_RAVENSWOOD_WILSON_AVENUE_IL",0,E,,11.19p,,,,,,
+380.7,"Chicago, Ill.|CP_CHICAGO",1,E,3.35p,11.35p,7.00p,12.15p,9.00a,8.15a,9.10p,

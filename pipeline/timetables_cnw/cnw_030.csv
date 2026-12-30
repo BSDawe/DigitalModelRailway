@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/cnw_lines.py (the notes are with the transcriptions, timetables_cnw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="ex Sun" kind=motor
+#train col=c1 num=14 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Eagle Grove, Iowa|CNW_EAGLE_GROVE_IA",1,E,9.50a,8.15p
+8.2,"Thor, Iowa|CNW_THOR_IA",0,E,10.10a,8.00p
+17.5,"Dakota City, Iowa|CNW_DAKOTA_CITY_IA",0,E,10.27a,7.42p
+22.8,"Rutland, Iowa|CNW_RUTLAND_IA",0,E,10.37a,7.32p
+29.9,"Bradgate, Iowa|CNW_BRADGATE_IA",0,E,10.51a,7.19p
+35.6,"Rolfe, Iowa|CNW_ROLFE_IA",0,E,11.02a,7.07p
+44.6,"Havelock, Iowa|CNW_HAVELOCK_IA",0,E,11.19a,6.49p
+52.3,"Laurens, Iowa|CNW_LAURENS_IA",0,E,11.32a,6.34p
+59.0,"Marathon, Iowa|CNW_MARATHON_IA",0,E,11.45a,6.19p
+68.1,"Sioux Rapids, Iowa|CNW_SIOUX_RAPIDS_IA",0,E,12.04p,6.00p
+74.9,"Linn Grove, Iowa|CNW_LINN_GROVE_IA",0,E,12.17p,5.47p
+82.4,"Peterson, Iowa|CNW_PETERSON_IA",0,E,12.35p,5.32p
+91.8,"Sutherland, Iowa|CNW_SUTHERLAND_IA",0,E,12.55p,5.14p
+101.7,"Paullina, Iowa|CNW_PAULLINA_IA",0,E,1.15p,4.58p
+111.2,"Granville, Iowa|CNW_GRANVILLE_IA",0,E,1.33p,4.40p
+118.7,"Alton, Iowa|CNW_ALTON_IA",0,E,1.51p,4.25p
+121.7,"Orange City, Iowa|CNW_ORANGE_CITY_IA",1,E,2.02p,4.17p
+127.9,"Maurice, Iowa|CNW_MAURICE_IA",0,E,2.15p,4.04p
+135.5,"Ireton, Iowa|CNW_IRETON_IA",0,E,2.30p,3.50p
+145.0,"Hawarden, Iowa|CNW_HAWARDEN_IA",1,E,2.55p,3.30p
