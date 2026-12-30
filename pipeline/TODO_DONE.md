@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V569, 29 Dec 2026
+- [x] The Florida East Coast joined at Jacksonville to its trains from New York and Chicago.
+
 ## V568, 29 Dec 2026
 - [x] Richmond, Broad Street Station: every train counterclockwise round the loop (Brendan).
 - [x] The dates of the every-third-day Florida trains in July: the Florida East Coast's page 622 prints them, and they are those on the map.

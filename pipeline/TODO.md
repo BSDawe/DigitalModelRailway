@@ -25,7 +25,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## V566 (Atlantic Coast Line, Clinchfield, short lines of the southeast)
 
 - [ ] Traces wanted (dashed): Grimes - Headland - Abbeville, Ala. (23 miles, not in the A. C. L. file or the Alabama map); Havelock - Cherry Point, N. C. (2.6 miles, the spur to the air station).
-- [ ] When the Florida East Coast comes in: join Nos. 1 / 2, 7 / 8, 75 / 76, 375 / 376 and the every-third-day streamliners (5 / 6) at Jacksonville (pages 572 - 575).
+- [ ] Florida East Coast: is there more than Table 1 (branch lines, page 624 on)? The Havana Special is two trains at Jacksonville (Tampa and Miami): the planner changes there.
 - [ ] When the Central of Georgia comes in: join at Albany the Southland and Dixie Flyer (95, 33 / 94, 32), Dixie Limited (17 / 18), Seminole (93 / 90) and City of Miami (15 / 14); page 574 has its times.
 - [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
 - [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.

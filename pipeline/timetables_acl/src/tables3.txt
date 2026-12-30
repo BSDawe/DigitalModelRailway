@@ -587,3 +587,264 @@
 @section A E
 0.0 | Lillington | 8.20 1.00 4.05
 24.5 | Sanford | 9.30 3.00 5.15
+
+@table t63s T63 Jacksonville - Miami (via East Palatka)
+@cols 29
+@days daily
+@start 10.00a
+@section A E
+0.0 | Jacksonville | 10.00
+1.0 | South Jacksonville | 10.06
+10.0 | Sunbeam | -
+13.0 | Greenland | -
+15.0 | Bayard | 10.23
+21.0 | Durbin | -
+37.0 | St. Augustine | 10.44
+39.0 | College Park | -
+44.0 | Vermont Heights | 11.10
+47.0 | Elkton | 11.15
+49.0 | Armstrong | 11.17
+51.0 | Spuds | -
+54.0 | Hastings | 11.30
+58.0 | Orange Mills | 11.35
+61.0 | East Palatka | 11.45
+67.0 | Yelvington | 11.51
+69.0 | Roy | 11.54
+76.0 | Dinner Island | 12.05
+81.0 | Neoga | 12.12
+82.0 | Espanola | 12.17
+87.0 | Bunnell | 12.27
+95.0 | Favorita | -
+99.0 | National Garden | 12.43
+104.0 | Ormond | 12.52
+107.0 | Holly Hill | 12.56
+110.0 | Daytona Beach | 1.13
+115.0 | Port Orange | 1.21
+125.0 | New Smyrna Beach | 2.02
+127.0 | Edgewater | 2.08
+136.0 | Oak Hill | 2.22
+144.0 | Scottsmoor | 2.32
+150.0 | Wiley | -
+154.0 | Titusville | 2.53
+158.0 | Indian River City | 2.59
+165.0 | Frontenac | 3.08
+167.0 | Sharpes | 3.11
+169.0 | City Point | 3.13
+174.0 | Cocoa-Rockledge | 3.22
+190.0 | Eau Gallie | 3.40
+194.0 | Melbourne | 3.50
+198.0 | Palm Bay | -
+200.0 | Malabar | 3.57
+203.0 | Valkaria | -
+206.0 | Grant | 4.04
+209.0 | Micco | 4.08
+212.0 | Roseland | -
+215.0 | Sebastian | 4.16
+219.0 | Wabasso | 4.25
+222.0 | Winter Beach | 4.29
+226.0 | Gifford | 4.36
+228.0 | Vero Beach | 4.47
+235.0 | Viking | 5.00
+236.0 | Indrio | 5.04
+239.0 | St. Lucie | 5.08
+242.0 | Fort Pierce ar | 5.23
+242.0 | Fort Pierce lv | 5.31
+246.0 | White City | 5.37
+252.0 | Walton | -
+257.0 | Jensen Beach | 5.48
+261.0 | Stuart | 5.59
+264.0 | Port Sewall | -
+267.0 | Salerno | 6.05
+272.0 | Gomez | 6.11
+275.0 | Hobe Sound | 6.16
+283.0 | Jupiter | 6.31
+291.0 | Monet | 6.38
+293.0 | Lake Park | 6.44
+295.0 | Riviera | -
+299.0 | West Palm Beach ar | 6.59
+299.0 | West Palm Beach lv | 7.09
+306.0 | Lake Worth | 7.24
+309.0 | Hypoluxo | 7.29
+312.0 | Boynton Beach | 7.36
+317.0 | Delray Beach | 7.46
+321.0 | Villa Rica | -
+325.0 | Boca Raton | 7.59
+327.0 | Deerfield Beach | 8.05
+333.0 | Pompano Beach | 8.15
+337.0 | Oakland Park | -
+341.0 | Fort Lauderdale | 8.29
+346.0 | Dania | 8.43
+348.0 | Hollywood | 8.51
+351.0 | Hallandale | 8.57
+355.0 | North Miami Beach | 9.06
+357.0 | North Miami | 9.10
+361.0 | Little River | 9.15
+366.0 | Miami | 9.30
+
+@table t63n T63 Jacksonville - Miami (via East Palatka)
+@cols 30
+@days daily
+@start 6.40a
+@section A E
+0.0 | Miami | 6.40
+5.0 | Little River | 6.53
+9.0 | North Miami | 6.58
+11.0 | North Miami Beach | 7.02
+15.0 | Hallandale | 7.12
+18.0 | Hollywood | 7.18
+20.0 | Dania | 7.23
+25.0 | Fort Lauderdale | 7.32
+29.0 | Oakland Park | -
+33.0 | Pompano Beach | 7.44
+39.0 | Deerfield Beach | 7.51
+41.0 | Boca Raton | 7.56
+45.0 | Villa Rica | -
+49.0 | Delray Beach | 8.08
+54.0 | Boynton Beach | 8.16
+57.0 | Hypoluxo | 8.19
+60.0 | Lake Worth | 8.25
+67.0 | West Palm Beach ar | 8.39
+67.0 | West Palm Beach lv | 8.49
+71.0 | Riviera | -
+73.0 | Lake Park | 8.56
+75.0 | Monet | 9.00
+83.0 | Jupiter | 9.09
+91.0 | Hobe Sound | 9.24
+94.0 | Gomez | 9.27
+99.0 | Salerno | 9.35
+102.0 | Port Sewall | -
+105.0 | Stuart | 9.48
+109.0 | Jensen Beach | 9.59
+114.0 | Walton | -
+120.0 | White City | 10.14
+124.0 | Fort Pierce ar | 10.30
+124.0 | Fort Pierce lv | 10.40
+127.0 | St. Lucie | 10.41
+130.0 | Indrio | 10.44
+131.0 | Viking | 10.46
+138.0 | Vero Beach | 11.02
+140.0 | Gifford | 11.04
+144.0 | Winter Beach | 11.09
+147.0 | Wabasso | 11.15
+151.0 | Sebastian | 11.23
+154.0 | Roseland | -
+157.0 | Micco | 11.35
+160.0 | Grant | 11.39
+163.0 | Valkaria | -
+166.0 | Malabar | 11.45
+168.0 | Palm Bay | -
+172.0 | Melbourne | 11.57
+176.0 | Eau Gallie | 12.06
+192.0 | Cocoa-Rockledge | 12.30
+197.0 | City Point | 12.35
+199.0 | Sharpes | 12.38
+201.0 | Frontenac | 12.45
+208.0 | Indian River City | 12.55
+212.0 | Titusville | 1.05
+216.0 | Wiley | -
+222.0 | Scottsmoor | 1.25
+230.0 | Oak Hill | 1.38
+239.0 | Edgewater | 1.51
+241.0 | New Smyrna Beach | 2.17
+251.0 | Port Orange | 2.28
+256.0 | Daytona Beach | 2.50
+259.0 | Holly Hill | 2.56
+262.0 | Ormond | 3.04
+267.0 | National Garden | 3.11
+271.0 | Favorita | -
+279.0 | Bunnell | 3.26
+284.0 | Espanola | 3.35
+285.0 | Neoga | 3.38
+290.0 | Dinner Island | 3.43
+297.0 | Roy | 3.51
+299.0 | Yelvington | 3.54
+305.0 | East Palatka | 4.08
+308.0 | Orange Mills | 4.12
+312.0 | Hastings | 4.21
+315.0 | Spuds | -
+317.0 | Armstrong | 4.27
+319.0 | Elkton | 4.31
+322.0 | Vermont Heights | 4.36
+327.0 | College Park | -
+329.0 | St. Augustine | 5.10
+345.0 | Durbin | -
+351.0 | Bayard | 5.35
+353.0 | Greenland | -
+356.0 | Sunbeam | -
+365.0 | South Jacksonville | 5.57
+366.0 | Jacksonville | 6.10
+
+@table t64s T64 Jacksonville - Miami (via Moultrie Cut-off)
+@cols 5 1 7 75 3 3-b 3-c
+@days daily daily daily daily Tue,Fri Wed,Sat Mon,Thu,Sun
+@start 9.10a 9.15a 9.35a 11.00p 9.05a 9.05a 9.05a
+@name 5 Gulf Stream
+@name 1 Champion - East Coast
+@name 7 Miamian
+@name 75 Havana Special
+@name 3 Dixie Flagler
+@name 3-b City of Miami
+@name 3-c South Wind
+@section A E
+0.0 | Jacksonville | 9.10 9.15 9.35 11.00 9.05 9.05 9.05
+37.0 | St. Augustine | 9.44 9.51 10.10 11.39 9.38 9.38 9.38
+67.0 | Bunnell | - - - - 10.07 10.07 10.07
+84.0 | Ormond | - - - 12.36 - - -
+90.0 | Daytona Beach | 10.38 10.51 11.06 12.57 10.32 10.32 10.32
+105.0 | New Smyrna Beach ar | 10.57 11.16 11.28 1.25 10.50 10.50 10.50
+105.0 | New Smyrna Beach lv | 11.12 11.28 11.42 1.40 10.57 10.57 10.57
+134.0 | Titusville | 11.39 11.57 12.15 2.20 11.28 11.28 11.28
+154.0 | Cocoa-Rockledge | 11.57 12.15 12.37 2.48 11.47 11.47 11.47
+170.0 | Eau Gallie | - - - 3.06 - - -
+174.0 | Melbourne | 12.17 12.37 1.02 3.17 12.07 12.07 12.07
+208.0 | Vero Beach | 12.52 1.13 1.39 4.07 12.40 12.40 12.40
+222.0 | Fort Pierce ar | 1.12 1.33 2.01 4.31 12.58 12.58 12.58
+222.0 | Fort Pierce lv | 1.21 1.40 2.09 4.40 1.03 1.03 1.03
+241.0 | Stuart | 1.42 2.01 2.31 5.03 1.24 1.24 1.24
+255.0 | Hobe Sound | 1.56 2.15 2.45 5.16 1.38 1.38 1.38
+279.0 | West Palm Beach ar | - - - 5.47 - - -
+279.0 | West Palm Beach lv | 2.31 2.46 3.16 5.57 2.12 2.12 2.12
+286.0 | Lake Worth | 2.44 2.59 3.30 6.10 2.25 2.25 2.25
+297.0 | Delray Beach | 2.56 3.11 3.42 6.23 2.37 2.37 2.37
+305.0 | Boca Raton | 3.05 3.20 3.53 6.34 2.48 2.48 2.48
+313.0 | Pompano Beach | 3.13 3.28 4.01 6.44 2.56 2.56 2.56
+321.0 | Fort Lauderdale | 3.25 3.40 4.13 7.05 3.07 3.07 3.07
+328.0 | Hollywood | 3.38 3.53 4.27 7.25 3.19 3.19 3.19
+346.0 | Miami | 4.05 4.20 4.55 8.00 3.45 3.45 3.45
+
+@table t64n T64 Jacksonville - Miami (via Moultrie Cut-off)
+@cols 2 8 6 76 4 4-b 4-c
+@days daily daily daily daily Tue,Fri Wed,Sat Mon,Thu,Sun
+@start 9.10a 12.35p 1.45p 10.00p 5.35p 5.35p 5.35p
+@name 2 Champion - East Coast
+@name 8 Miamian
+@name 6 Gulf Stream
+@name 76 Havana Special
+@name 4 Dixie Flagler
+@name 4-b City of Miami
+@name 4-c South Wind
+@section A E
+0.0 | Miami | 9.10 12.35 1.45 10.00 5.35 5.35 5.35
+18.0 | Hollywood | 9.31 12.57 2.06 10.26 5.57 5.57 5.57
+25.0 | Fort Lauderdale | 9.43 1.09 2.18 10.41 6.08 6.08 6.08
+33.0 | Pompano Beach | 9.52 1.19 2.26 10.54 6.16 6.16 6.16
+41.0 | Boca Raton | 10.01 1.28 2.35 11.03 6.24 6.24 6.24
+49.0 | Delray Beach | 10.12 1.39 2.46 11.13 6.33 6.33 6.33
+60.0 | Lake Worth | 10.25 1.53 2.59 11.27 6.45 6.45 6.45
+67.0 | West Palm Beach ar | - - - 11.42 - - -
+67.0 | West Palm Beach lv | 10.41 2.09 3.15 11.52 7.00 7.00 7.00
+91.0 | Hobe Sound | 11.07 2.35 3.40 12.22 7.23 7.23 7.23
+105.0 | Stuart | 11.25 2.53 3.57 12.42 7.38 7.38 7.38
+124.0 | Fort Pierce ar | 11.53 3.20 4.25 1.12 8.01 8.01 8.01
+124.0 | Fort Pierce lv | 12.01 3.27 4.33 1.21 8.05 8.05 8.05
+138.0 | Vero Beach | 12.15 3.46 4.48 1.39 8.21 8.21 8.21
+172.0 | Melbourne | 12.46 4.22 5.19 2.21 8.50 8.50 8.50
+176.0 | Eau Gallie | - - - 2.31 - - -
+192.0 | Cocoa-Rockledge | 1.07 4.44 5.40 2.53 9.10 9.10 9.10
+212.0 | Titusville | 1.23 5.01 5.57 3.14 9.28 9.28 9.28
+241.0 | New Smyrna Beach | 2.12 5.49 6.45 4.12 10.05 10.05 10.05
+256.0 | Daytona Beach | 2.33 6.11 7.06 4.38 10.23 10.23 10.23
+262.0 | Ormond | - - - - - - -
+279.0 | Bunnell | - - - - - - -
+309.0 | St. Augustine | 3.26 7.08 7.59 5.46 11.13 11.13 11.13
+346.0 | Jacksonville | 4.10 7.55 8.40 6.35 11.55 11.55 11.55

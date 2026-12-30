@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 December 2026 (Version 568). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 December 2026 (Version 569). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -164,7 +164,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `ln_build` | ln_001 ... ln_039 (Louisville & Nashville) | co_build, sou_build, prr_build, nyc_build, ic_build, ssw_build, bo_build, cbq_build, drg_build | tools/ln_gen/tables*.txt > gen.py > pts.py > make_lines.py > tools/ln_lines.py > timetables_ln/; traces/ln/ (tools/ln_import.py KMZ, tools/ln_hosts.py links). tools/ki_import.py (Kentucky & Indiana Terminal, traces/kit/) runs after ln_import, wm_monon_import, bo_hosts, sou_hosts and co_hosts: it puts the bridge, and the L. & N.'s own track, into their links |
 | `nc_build` | nc_001 ... nc_010 (Nashville, Chattanooga & St. Louis) | ln_build, sou_build, ic_build, ssw_build | tools/nc_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/nc_lines.py > timetables_nc/; traces/nc/ (tools/nc_import.py, tools/nc_hosts.py) |
 | `wpr_build` | wpr_001 ... wpr_006 (West Point Route: Atlanta & West Point and Western Railway of Alabama; Georgia Railroad) | cofg_build, sou_build, ln_build | tools/wpr_gen/tables1.txt > gen.py > pts.py > make_lines.py > tools/wpr_lines.py > timetables_wpr/; traces/wpr/ (tools/wpr_import.py, tools/wpr_hosts.py, which also gives cofg_build its way East Point - Atlanta) |
-| `acl_build` | acl_001 ... (Atlantic Coast Line; Charleston & Western Carolina, Columbia, Newberry & Laurens, Clinchfield, Georgia Northern, Georgia, Ashburn, Sylvester & Camilla, Albany & Northern, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama, Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build | tools/acl_gen/tables1 - 3.txt > gen.py > pts.py > make_lines.py > tools/acl_lines.py (ROAD: which table is whose) > timetables_acl/; traces/acl/ (tools/acl_import.py: KMZs and state maps, tools/acl_hosts.py). Trip ids ACLR-n: rfp_build has ACL-n |
+| `acl_build` | acl_001 ... (Atlantic Coast Line; Charleston & Western Carolina, Columbia, Newberry & Laurens, Clinchfield, Georgia Northern, Georgia, Ashburn, Sylvester & Camilla, Albany & Northern, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama, Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western, Florida East Coast) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build | tools/acl_gen/tables1 - 3.txt > gen.py > pts.py > make_lines.py > tools/acl_lines.py (ROAD: which table is whose) > timetables_acl/; traces/acl/ (tools/acl_import.py: KMZs and state maps, tools/acl_hosts.py). Trip ids ACLR-n: rfp_build has ACL-n |
 | `sou_build` | sou_002 ... sou_050 (Southern, Danville & Western, Blue Ridge) | co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build, drg_build | tools/sou_gen/tables*.txt > gen.py > make_lines.py > tools/sou_lines.py > timetables_sou/; traces/sou/ (tools/sou_import.py KMZ, tools/sou_hosts.py links) |
 | `co_ferry_build` | cof_manitowoc, cof_milwaukee, cof_jones, cof_norfolk | co_build | the times in the script (Tables 55 and 1); lanes kept in co_legs.json |
 | `arpr_build` | arpr_1 - arpr_3 (American Railroad of Porto Rico), png_1 (Ponce & Guayama) | – | timetables_arpr/*.csv, traces/arpr/arpr.geojson, both written by `python3 tools/arpr_gen.py` (tables and station points in the script) from traces/arpr/porto_rico_railways_1940s.geojson |
@@ -505,6 +505,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 569: the Florida East Coast (acl_build), Jacksonville - Miami, with the Champion, the Miamian and the three Chicago streamliners whole.
 - 568: Broad Street Station's loop run counterclockwise by every train; the Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western (acl_build); the United Fruit steamers (us_boats_build).
 - 567: Broad Street Station, Richmond: Brendan's loop, and his wye toward the James River bridge; through trains run on without backing.
 - 566: the Atlantic Coast Line (acl_build, 31 lines, 128 trains) with the Charleston & Western Carolina and the Columbia, Newberry & Laurens; the Clinchfield; the Georgia Northern group, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama; "Arrive by" in the planner stays chosen.

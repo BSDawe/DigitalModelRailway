@@ -5824,3 +5824,11 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Richmond, Broad Street Station: every train goes round the loop counterclockwise (Brendan). Southbound trains come in by the west side and go out by the east; northbound trains the same, by way of the wye.
 - Tennessee, Alabama & Georgia (Chattanooga Union Station - Gadsden, motor cars), Nelson & Albemarle (Esmont - Schuyler, Va.), Atlantic & Western (Sanford - Lillington, N. C.), Guide tables of March 1948 (Brendan's images); track from the state maps of Mississippi Rails. All in acl_build. Congo, a flag stop printed without a time, is not entered.
 - United Fruit Company, Great White Fleet (us_boats_build, `ufc`): a 17-day cruise from New York every Friday, New York - Havana - Cristobal - Puerto Barrios - New York, folder effective June 4, 1948 (Brendan). Arrivals are printed only as a.m. or p.m.; the hours, piers and courses are Claude's. Four ships are at sea in the week; none is named in the folder.
+
+## Version 569
+
+29 December 2026.
+- Florida East Coast (acl_build, 16 trains; Guide pages 622 - 624, schedules effective May 8, 1948, Brendan's images), Table 1, Jacksonville - Miami, on Mississippi Rails' track from Brendan's folder. Nos. 29 and 30 go by East Palatka, all the others by the Moultrie Cut-off, whose miles are the printed ones less 20 south of Bunnell.
+- Through trains at Jacksonville: the Champion and the Miamian from New York; the Dixie Flagler, City of Miami and South Wind from Chicago, one each day as Nos. 3 and 4 (Nos. 5 and 6 on the Coast Line); on the map the South Wind runs from Chicago, the Dixie Flagler from Evansville and the City of Miami from Albany, Ga., until the Chicago & Eastern Illinois and the Central of Georgia are built. Page 622 prints their July dates: the ones carried on from May and June in V566 were right. Arrivals at New Smyrna Beach are from page 622 too.
+- The Havana Special's Miami part (Nos. 75 and 76) starts at Jacksonville: the Coast Line's own Nos. 75 and 76 go on to Tampa. The Gulf Stream carries only through cars from other trains.
+- As printed: No. 30 leaves Fort Pierce 10.40 a.m. and stops on signal at St. Lucie, 3 miles on, at 10.41. Flag stops without a time are not entered.

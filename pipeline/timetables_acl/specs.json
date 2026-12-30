@@ -16,6 +16,18 @@
 "n": 18
 },
 {
+"key": "acl_048",
+"road": "fec",
+"ends": [
+"Jacksonville",
+"Miami"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
 "key": "acl_002",
 "road": "cln",
 "ends": [
@@ -136,6 +148,18 @@
 ],
 "src": [
 "t23"
+],
+"n": 14
+},
+{
+"key": "acl_049",
+"road": "fec",
+"ends": [
+"Jacksonville",
+"Miami"
+],
+"src": [
+"t64"
 ],
 "n": 14
 },
@@ -6081,6 +6105,594 @@
 "p": [
 -78.813416,
 35.393607
+]
+},
+"ACL_SOUTH_JACKSONVILLE_FL": {
+"name": "South Jacksonville, Fla.",
+"p": [
+-81.654843,
+30.311291
+]
+},
+"ACL_SUNBEAM_FL": {
+"name": "Sunbeam, Fla.",
+"p": [
+-81.57239,
+30.197059
+]
+},
+"ACL_GREENLAND_FL": {
+"name": "Greenland, Fla.",
+"p": [
+-81.538371,
+30.162966
+]
+},
+"ACL_BAYARD_FL": {
+"name": "Bayard, Fla.",
+"p": [
+-81.515915,
+30.140818
+]
+},
+"ACL_DURBIN_FL": {
+"name": "Durbin, Fla.",
+"p": [
+-81.453784,
+30.07921
+]
+},
+"ACL_ST_AUGUSTINE_FL": {
+"name": "St. Augustine, Fla.",
+"p": [
+-81.321384,
+29.896093
+]
+},
+"ACL_COLLEGE_PARK_FL": {
+"name": "College Park, Fla.",
+"p": [
+-81.350439,
+29.885119
+]
+},
+"ACL_VERMONT_HEIGHTS_FL": {
+"name": "Vermont Heights, Fla.",
+"p": [
+-81.397032,
+29.824709
+]
+},
+"ACL_ELKTON_FL": {
+"name": "Elkton, Fla.",
+"p": [
+-81.421511,
+29.786987
+]
+},
+"ACL_ARMSTRONG_FL": {
+"name": "Armstrong, Fla.",
+"p": [
+-81.444503,
+29.76516
+]
+},
+"ACL_SPUDS_FL": {
+"name": "Spuds, Fla.",
+"p": [
+-81.467767,
+29.743317
+]
+},
+"ACL_HASTINGS_FL": {
+"name": "Hastings, Fla.",
+"p": [
+-81.508826,
+29.718993
+]
+},
+"ACL_ORANGE_MILLS_FL": {
+"name": "Orange Mills, Fla.",
+"p": [
+-81.576476,
+29.686041
+]
+},
+"ACL_EAST_PALATKA_FL": {
+"name": "East Palatka, Fla.",
+"p": [
+-81.602605,
+29.647094
+]
+},
+"ACL_YELVINGTON_FL": {
+"name": "Yelvington, Fla.",
+"p": [
+-81.511889,
+29.627056
+]
+},
+"ACL_ROY_FL": {
+"name": "Roy, Fla.",
+"p": [
+-81.482893,
+29.614616
+]
+},
+"ACL_DINNER_ISLAND_FL": {
+"name": "Dinner Island, Fla.",
+"p": [
+-81.388864,
+29.564287
+]
+},
+"ACL_NEOGA_FL": {
+"name": "Neoga, Fla.",
+"p": [
+-81.329138,
+29.519275
+]
+},
+"ACL_ESPANOLA_FL": {
+"name": "Espanola, Fla.",
+"p": [
+-81.316767,
+29.509855
+]
+},
+"ACL_BUNNELL_FL": {
+"name": "Bunnell, Fla.",
+"p": [
+-81.258486,
+29.465072
+]
+},
+"ACL_FAVORITA_FL": {
+"name": "Favorita, Fla.",
+"p": [
+-81.179877,
+29.372468
+]
+},
+"ACL_NATIONAL_GARDEN_FL": {
+"name": "National Garden, Fla.",
+"p": [
+-81.129671,
+29.33191
+]
+},
+"ACL_ORMOND_FL": {
+"name": "Ormond, Fla.",
+"p": [
+-81.065659,
+29.284005
+]
+},
+"ACL_HOLLY_HILL_FL": {
+"name": "Holly Hill, Fla.",
+"p": [
+-81.045759,
+29.247597
+]
+},
+"ACL_DAYTONA_BEACH_FL": {
+"name": "Daytona Beach, Fla.",
+"p": [
+-81.025783,
+29.211105
+]
+},
+"ACL_PORT_ORANGE_FL": {
+"name": "Port Orange, Fla.",
+"p": [
+-80.994255,
+29.145997
+]
+},
+"ACL_NEW_SMYRNA_BEACH_FL": {
+"name": "New Smyrna Beach, Fla.",
+"p": [
+-80.928882,
+29.027009
+]
+},
+"ACL_EDGEWATER_FL": {
+"name": "Edgewater, Fla.",
+"p": [
+-80.915054,
+28.997164
+]
+},
+"ACL_OAK_HILL_FL": {
+"name": "Oak Hill, Fla.",
+"p": [
+-80.855129,
+28.864845
+]
+},
+"ACL_SCOTTSMOOR_FL": {
+"name": "Scottsmoor, Fla.",
+"p": [
+-80.845693,
+28.752296
+]
+},
+"ACL_WILEY_FL": {
+"name": "Wiley, Fla.",
+"p": [
+-80.824683,
+28.666636
+]
+},
+"ACL_TITUSVILLE_FL": {
+"name": "Titusville, Fla.",
+"p": [
+-80.810493,
+28.611648
+]
+},
+"ACL_INDIAN_RIVER_CITY_FL": {
+"name": "Indian River City, Fla.",
+"p": [
+-80.800587,
+28.554836
+]
+},
+"ACL_FRONTENAC_FL": {
+"name": "Frontenac, Fla.",
+"p": [
+-80.772079,
+28.458847
+]
+},
+"ACL_SHARPES_FL": {
+"name": "Sharpes, Fla.",
+"p": [
+-80.765917,
+28.430823
+]
+},
+"ACL_CITY_POINT_FL": {
+"name": "City Point, Fla.",
+"p": [
+-80.756919,
+28.408321
+]
+},
+"ACL_COCOA_ROCKLEDGE_FL": {
+"name": "Cocoa-Rockledge, Fla.",
+"p": [
+-80.733502,
+28.355347
+]
+},
+"ACL_EAU_GALLIE_FL": {
+"name": "Eau Gallie, Fla.",
+"p": [
+-80.634092,
+28.12999
+]
+},
+"ACL_MELBOURNE_FL": {
+"name": "Melbourne, Fla.",
+"p": [
+-80.605939,
+28.080952
+]
+},
+"ACL_PALM_BAY_FL": {
+"name": "Palm Bay, Fla.",
+"p": [
+-80.580558,
+28.028863
+]
+},
+"ACL_MALABAR_FL": {
+"name": "Malabar, Fla.",
+"p": [
+-80.56615,
+28.003666
+]
+},
+"ACL_VALKARIA_FL": {
+"name": "Valkaria, Fla.",
+"p": [
+-80.543243,
+27.962673
+]
+},
+"ACL_GRANT_FL": {
+"name": "Grant, Fla.",
+"p": [
+-80.523297,
+27.920685
+]
+},
+"ACL_MICCO_FL": {
+"name": "Micco, Fla.",
+"p": [
+-80.503526,
+27.878974
+]
+},
+"ACL_ROSELAND_FL": {
+"name": "Roseland, Fla.",
+"p": [
+-80.500901,
+27.842041
+]
+},
+"ACL_SEBASTIAN_FL": {
+"name": "Sebastian, Fla.",
+"p": [
+-80.470529,
+27.816697
+]
+},
+"ACL_WABASSO_FL": {
+"name": "Wabasso, Fla.",
+"p": [
+-80.443919,
+27.760445
+]
+},
+"ACL_WINTER_BEACH_FL": {
+"name": "Winter Beach, Fla.",
+"p": [
+-80.422913,
+27.718963
+]
+},
+"ACL_GIFFORD_FL": {
+"name": "Gifford, Fla.",
+"p": [
+-80.40681,
+27.665961
+]
+},
+"ACL_VERO_BEACH_FL": {
+"name": "Vero Beach, Fla.",
+"p": [
+-80.397688,
+27.640285
+]
+},
+"ACL_VIKING_FL": {
+"name": "Viking, Fla.",
+"p": [
+-80.362465,
+27.543208
+]
+},
+"ACL_INDRIO_FL": {
+"name": "Indrio, Fla.",
+"p": [
+-80.356691,
+27.530373
+]
+},
+"ACL_ST_LUCIE_FL": {
+"name": "St. Lucie, Fla.",
+"p": [
+-80.339254,
+27.488541
+]
+},
+"ACL_FORT_PIERCE_FL": {
+"name": "Fort Pierce, Fla.",
+"p": [
+-80.324889,
+27.447404
+]
+},
+"ACL_WHITE_CITY_FL": {
+"name": "White City, Fla.",
+"p": [
+-80.302882,
+27.394063
+]
+},
+"ACL_WALTON_FL": {
+"name": "Walton, Fla.",
+"p": [
+-80.26606,
+27.317563
+]
+},
+"ACL_JENSEN_BEACH_FL": {
+"name": "Jensen Beach, Fla.",
+"p": [
+-80.230451,
+27.254175
+]
+},
+"ACL_STUART_FL": {
+"name": "Stuart, Fla.",
+"p": [
+-80.2531,
+27.197797
+]
+},
+"ACL_PORT_SEWALL_FL": {
+"name": "Port Sewall, Fla.",
+"p": [
+-80.224775,
+27.169433
+]
+},
+"ACL_SALERNO_FL": {
+"name": "Salerno, Fla.",
+"p": [
+-80.193758,
+27.14283
+]
+},
+"ACL_GOMEZ_FL": {
+"name": "Gomez, Fla.",
+"p": [
+-80.148602,
+27.097279
+]
+},
+"ACL_HOBE_SOUND_FL": {
+"name": "Hobe Sound, Fla.",
+"p": [
+-80.131302,
+27.062875
+]
+},
+"ACL_JUPITER_FL": {
+"name": "Jupiter, Fla.",
+"p": [
+-80.093936,
+26.93432
+]
+},
+"ACL_MONET_FL": {
+"name": "Monet, Fla.",
+"p": [
+-80.087444,
+26.823306
+]
+},
+"ACL_LAKE_PARK_FL": {
+"name": "Lake Park, Fla.",
+"p": [
+-80.073217,
+26.798238
+]
+},
+"ACL_RIVIERA_FL": {
+"name": "Riviera, Fla.",
+"p": [
+-80.061821,
+26.770848
+]
+},
+"ACL_WEST_PALM_BEACH_FL": {
+"name": "West Palm Beach, Fla.",
+"p": [
+-80.055281,
+26.712284
+]
+},
+"ACL_LAKE_WORTH_FL": {
+"name": "Lake Worth, Fla.",
+"p": [
+-80.059393,
+26.61683
+]
+},
+"ACL_HYPOLUXO_FL": {
+"name": "Hypoluxo, Fla.",
+"p": [
+-80.053813,
+26.571294
+]
+},
+"ACL_BOYNTON_BEACH_FL": {
+"name": "Boynton Beach, Fla.",
+"p": [
+-80.060144,
+26.525122
+]
+},
+"ACL_DELRAY_BEACH_FL": {
+"name": "Delray Beach, Fla.",
+"p": [
+-80.070354,
+26.461398
+]
+},
+"ACL_VILLA_RICA_FL": {
+"name": "Villa Rica, Fla.",
+"p": [
+-80.079948,
+26.400906
+]
+},
+"ACL_BOCA_RATON_FL": {
+"name": "Boca Raton, Fla.",
+"p": [
+-80.089543,
+26.340568
+]
+},
+"ACL_DEERFIELD_BEACH_FL": {
+"name": "Deerfield Beach, Fla.",
+"p": [
+-80.102327,
+26.314784
+]
+},
+"ACL_POMPANO_BEACH_FL": {
+"name": "Pompano Beach, Fla.",
+"p": [
+-80.125435,
+26.232958
+]
+},
+"ACL_OAKLAND_PARK_FL": {
+"name": "Oakland Park, Fla.",
+"p": [
+-80.131562,
+26.175567
+]
+},
+"ACL_FORT_LAUDERDALE_FL": {
+"name": "Fort Lauderdale, Fla.",
+"p": [
+-80.145579,
+26.122805
+]
+},
+"ACL_DANIA_FL": {
+"name": "Dania, Fla.",
+"p": [
+-80.145948,
+26.0533
+]
+},
+"ACL_HOLLYWOOD_FL": {
+"name": "Hollywood, Fla.",
+"p": [
+-80.149062,
+26.011379
+]
+},
+"ACL_HALLANDALE_FL": {
+"name": "Hallandale, Fla.",
+"p": [
+-80.147619,
+25.967936
+]
+},
+"ACL_NORTH_MIAMI_BEACH_FL": {
+"name": "North Miami Beach, Fla.",
+"p": [
+-80.158381,
+25.910957
+]
+},
+"ACL_NORTH_MIAMI_FL": {
+"name": "North Miami, Fla.",
+"p": [
+-80.173106,
+25.885568
+]
+},
+"ACL_LITTLE_RIVER_FL": {
+"name": "Little River, Fla.",
+"p": [
+-80.18829,
+25.838058
+]
+},
+"ACL_MIAMI_FL": {
+"name": "Miami, Fla.",
+"p": [
+-80.196086,
+25.776479
 ]
 }
 }

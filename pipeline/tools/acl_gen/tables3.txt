@@ -122,3 +122,31 @@ X5 D p: @Sanford 2.45 3.55
 X2 D a: @Sanford 9.30 8.20
 X4 S p: @Sanford 3.00 1.00
 X6 D p: @Sanford 5.15 4.05
+= T63 Jacksonville - Miami (via East Palatka)
+# Florida East Coast, Table 1, schedules effective May 8, 1948 (pages 622, 623).
+!E
+0 Jacksonville;1 South Jacksonville;10 Sunbeam;13 Greenland;15 Bayard;21 Durbin;37 St. Augustine;39 College Park;44 Vermont Heights;47 Elkton;49 Armstrong;51 Spuds;54 Hastings;58 Orange Mills;61 East Palatka;67 Yelvington;69 Roy;76 Dinner Island;81 Neoga;82 Espanola;87 Bunnell;95 Favorita;99 National Garden;104 Ormond;107 Holly Hill;110 Daytona Beach;115 Port Orange;125 New Smyrna Beach;127 Edgewater;136 Oak Hill;144 Scottsmoor;150 Wiley;154 Titusville;158 Indian River City;165 Frontenac;167 Sharpes;169 City Point;174 Cocoa-Rockledge;190 Eau Gallie;194 Melbourne;198 Palm Bay;200 Malabar;203 Valkaria;206 Grant;209 Micco;212 Roseland;215 Sebastian;219 Wabasso;222 Winter Beach;226 Gifford;228 Vero Beach;235 Viking;236 Indrio;239 St. Lucie;242 Fort Pierce;246 White City;252 Walton;257 Jensen Beach;261 Stuart;264 Port Sewall;267 Salerno;272 Gomez;275 Hobe Sound;283 Jupiter;291 Monet;293 Lake Park;295 Riviera;299 West Palm Beach;306 Lake Worth;309 Hypoluxo;312 Boynton Beach;317 Delray Beach;321 Villa Rica;325 Boca Raton;327 Deerfield Beach;333 Pompano Beach;337 Oakland Park;341 Fort Lauderdale;346 Dania;348 Hollywood;351 Hallandale;355 North Miami Beach;357 North Miami;361 Little River;366 Miami
+> t63s
+29 D a: @Jacksonville 10.00 10.06 - - 10.23 - 10.44 - 11.10 11.15 11.17 - 11.30 11.35 11.45 11.51 11.54 12.05 12.12 12.17 12.27 - 12.43 12.52 12.56 1.13 1.21 2.02 2.08 2.22 2.32 - 2.53 2.59 3.08 3.11 3.13 3.22 3.40 3.50 - 3.57 - 4.04 4.08 - 4.16 4.25 4.29 4.36 4.47 5.00 5.04 5.08 5.23/5.31 5.37 - 5.48 5.59 - 6.05 6.11 6.16 6.31 6.38 6.44 - 6.59/7.09 7.24 7.29 7.36 7.46 - 7.59 8.05 8.15 - 8.29 8.43 8.51 8.57 9.06 9.10 9.15 9.30
+> t63n up
+30 D a: @Jacksonville 6.10 5.57 - - 5.35 - 5.10 - 4.36 4.31 4.27 - 4.21 4.12 4.08 3.54 3.51 3.43 3.38 3.35 3.26 - 3.11 3.04 2.56 2.50 2.28 2.17 1.51 1.38 1.25 - 1.05 12.55 12.45 12.38 12.35 12.30 12.06 11.57 - 11.45 - 11.39 11.35 - 11.23 11.15 11.09 11.04 11.02 10.46 10.44 10.41 10.30/10.40 10.14 - 9.59 9.48 - 9.35 9.27 9.24 9.09 9.00 8.56 - 8.39/8.49 8.25 8.19 8.16 8.08 - 7.56 7.51 7.44 - 7.32 7.23 7.18 7.12 7.02 6.58 6.53 6.40
+= T64 Jacksonville - Miami (via Moultrie Cut-off)
+# Miles south of St. Augustine: the printed miles (by way of East Palatka) less 20. Arrivals at New Smyrna Beach from page 622. The every-third-day streamliners by their July dates (page 622).
+!E
+0 Jacksonville;37 St. Augustine;67 Bunnell;84 Ormond;90 Daytona Beach;105 New Smyrna Beach;134 Titusville;154 Cocoa-Rockledge;170 Eau Gallie;174 Melbourne;208 Vero Beach;222 Fort Pierce;241 Stuart;255 Hobe Sound;279 West Palm Beach;286 Lake Worth;297 Delray Beach;305 Boca Raton;313 Pompano Beach;321 Fort Lauderdale;328 Hollywood;346 Miami
+> t64s
+5 D a Gulf Stream: @Jacksonville 9.10 9.44 - - 10.38 10.57/11.12 11.39 11.57 - 12.17 12.52 1.12/1.21 1.42 1.56 2.31 2.44 2.56 3.05 3.13 3.25 3.38 4.05
+1 D a Champion - East Coast: @Jacksonville 9.15 9.51 - - 10.51 11.16/11.28 11.57 12.15 - 12.37 1.13 1.33/1.40 2.01 2.15 2.46 2.59 3.11 3.20 3.28 3.40 3.53 4.20
+7 D a Miamian: @Jacksonville 9.35 10.10 - - 11.06 11.28/11.42 12.15 12.37 - 1.02 1.39 2.01/2.09 2.31 2.45 3.16 3.30 3.42 3.53 4.01 4.13 4.27 4.55
+75 D p Havana Special: @Jacksonville 11.00 11.39 - 12.36 12.57 1.25/1.40 2.20 2.48 3.06 3.17 4.07 4.31/4.40 5.03 5.16 5.47/5.57 6.10 6.23 6.34 6.44 7.05 7.25 8.00
+3 Tue,Fri a Dixie Flagler: @Jacksonville 9.05 9.38 10.07 - 10.32 10.50/10.57 11.28 11.47 - 12.07 12.40 12.58/1.03 1.24 1.38 2.12 2.25 2.37 2.48 2.56 3.07 3.19 3.45
+3-b Wed,Sat a City of Miami: @Jacksonville 9.05 9.38 10.07 - 10.32 10.50/10.57 11.28 11.47 - 12.07 12.40 12.58/1.03 1.24 1.38 2.12 2.25 2.37 2.48 2.56 3.07 3.19 3.45
+3-c Mon,Thu,Sun a South Wind: @Jacksonville 9.05 9.38 10.07 - 10.32 10.50/10.57 11.28 11.47 - 12.07 12.40 12.58/1.03 1.24 1.38 2.12 2.25 2.37 2.48 2.56 3.07 3.19 3.45
+> t64n up
+2 D a Champion - East Coast: @Jacksonville 4.10 3.26 - - 2.33 2.12 1.23 1.07 - 12.46 12.15 11.53/12.01 11.25 11.07 10.41 10.25 10.12 10.01 9.52 9.43 9.31 9.10
+8 D p Miamian: @Jacksonville 7.55 7.08 - - 6.11 5.49 5.01 4.44 - 4.22 3.46 3.20/3.27 2.53 2.35 2.09 1.53 1.39 1.28 1.19 1.09 12.57 12.35
+6 D p Gulf Stream: @Jacksonville 8.40 7.59 - - 7.06 6.45 5.57 5.40 - 5.19 4.48 4.25/4.33 3.57 3.40 3.15 2.59 2.46 2.35 2.26 2.18 2.06 1.45
+76 D p Havana Special: @Jacksonville 6.35 5.46 - - 4.38 4.12 3.14 2.53 2.31 2.21 1.39 1.12/1.21 12.42 12.22 11.42/11.52 11.27 11.13 11.03 10.54 10.41 10.26 10.00
+4 Tue,Fri p Dixie Flagler: @Jacksonville 11.55 11.13 - - 10.23 10.05 9.28 9.10 - 8.50 8.21 8.01/8.05 7.38 7.23 7.00 6.45 6.33 6.24 6.16 6.08 5.57 5.35
+4-b Wed,Sat p City of Miami: @Jacksonville 11.55 11.13 - - 10.23 10.05 9.28 9.10 - 8.50 8.21 8.01/8.05 7.38 7.23 7.00 6.45 6.33 6.24 6.16 6.08 5.57 5.35
+4-c Mon,Thu,Sun p South Wind: @Jacksonville 11.55 11.13 - - 10.23 10.05 9.28 9.10 - 8.50 8.21 8.01/8.05 7.38 7.23 7.00 6.45 6.33 6.24 6.16 6.08 5.57 5.35

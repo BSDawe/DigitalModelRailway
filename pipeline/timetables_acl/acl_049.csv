@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/acl_lines.py (the notes are with the transcriptions, timetables_acl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger name="Gulf Stream"
+#train col=c1 num=1 dir=down days="daily" kind=passenger name="Champion - East Coast"
+#train col=c2 num=7 dir=down days="daily" kind=passenger name="Miamian"
+#train col=c3 num=75 dir=down days="daily" kind=passenger name="Havana Special"
+#train col=c4 num=3 dir=down days="Tue,Fri" kind=passenger name="Dixie Flagler"
+#train col=c5 num=3 dir=down days="Wed,Sat" kind=passenger name="City of Miami"
+#train col=c6 num=3 dir=down days="Mon,Thu,Sun" kind=passenger name="South Wind"
+#train col=c7 num=2 dir=up days="daily" kind=passenger name="Champion - East Coast"
+#train col=c8 num=8 dir=up days="daily" kind=passenger name="Miamian"
+#train col=c9 num=6 dir=up days="daily" kind=passenger name="Gulf Stream"
+#train col=c10 num=76 dir=up days="daily" kind=passenger name="Havana Special"
+#train col=c11 num=4 dir=up days="Tue,Fri" kind=passenger name="Dixie Flagler"
+#train col=c12 num=4 dir=up days="Wed,Sat" kind=passenger name="City of Miami"
+#train col=c13 num=4 dir=up days="Mon,Thu,Sun" kind=passenger name="South Wind"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Jacksonville, Fla.|SOU_JACKSONVILLE_FL",1,E,9.10a,9.15a,9.35a,11.00p,9.05a,9.05a,9.05a,4.10p,7.55p,8.40p,6.35a,11.55p,11.55p,11.55p
+37.0,"St. Augustine, Fla.|ACL_ST_AUGUSTINE_FL",1,E,9.44a,9.51a,10.10a,11.39p,9.38a,9.38a,9.38a,3.26p,7.08p,7.59p,5.46a,11.13p,11.13p,11.13p
+67.9,"Bunnell, Fla.|ACL_BUNNELL_FL",0,E,,,,,10.07a,10.07a,10.07a,,,,,,,
+84.9,"Ormond, Fla.|ACL_ORMOND_FL",0,E,,,,12.36a,,,,,,,,,,
+90.9,"Daytona Beach, Fla.|ACL_DAYTONA_BEACH_FL",1,E,10.38a,10.51a,11.06a,12.57a,10.32a,10.32a,10.32a,2.33p,6.11p,7.06p,4.38a,10.23p,10.23p,10.23p
+105.9,"New Smyrna Beach, Fla.|ACL_NEW_SMYRNA_BEACH_FL",1,E,ar 10.57a / lv 11.12a,ar 11.16a / lv 11.28a,ar 11.28a / lv 11.42a,ar 1.25a / lv 1.40a,ar 10.50a / lv 10.57a,ar 10.50a / lv 10.57a,ar 10.50a / lv 10.57a,2.12p,5.49p,6.45p,4.12a,10.05p,10.05p,10.05p
+134.9,"Titusville, Fla.|ACL_TITUSVILLE_FL",1,E,11.39a,11.57a,12.15p,2.20a,11.28a,11.28a,11.28a,1.23p,5.01p,5.57p,3.14a,9.28p,9.28p,9.28p
+154.9,"Cocoa-Rockledge, Fla.|ACL_COCOA_ROCKLEDGE_FL",1,E,11.57a,12.15p,12.37p,2.48a,11.47a,11.47a,11.47a,1.07p,4.44p,5.40p,2.53a,9.10p,9.10p,9.10p
+170.9,"Eau Gallie, Fla.|ACL_EAU_GALLIE_FL",0,E,,,,3.06a,,,,,,,2.31a,,,
+174.9,"Melbourne, Fla.|ACL_MELBOURNE_FL",1,E,12.17p,12.37p,1.02p,3.17a,12.07p,12.07p,12.07p,12.46p,4.22p,5.19p,2.21a,8.50p,8.50p,8.50p
+208.9,"Vero Beach, Fla.|ACL_VERO_BEACH_FL",1,E,12.52p,1.13p,1.39p,4.07a,12.40p,12.40p,12.40p,12.15p,3.46p,4.48p,1.39a,8.21p,8.21p,8.21p
+222.9,"Fort Pierce, Fla.|ACL_FORT_PIERCE_FL",1,E,ar 1.12p / lv 1.21p,ar 1.33p / lv 1.40p,ar 2.01p / lv 2.09p,ar 4.31a / lv 4.40a,ar 12.58p / lv 1.03p,ar 12.58p / lv 1.03p,ar 12.58p / lv 1.03p,ar 11.53a / lv 12.01p,ar 3.20p / lv 3.27p,ar 4.25p / lv 4.33p,ar 1.12a / lv 1.21a,ar 8.01p / lv 8.05p,ar 8.01p / lv 8.05p,ar 8.01p / lv 8.05p
+241.9,"Stuart, Fla.|ACL_STUART_FL",1,E,1.42p,2.01p,2.31p,5.03a,1.24p,1.24p,1.24p,11.25a,2.53p,3.57p,12.42a,7.38p,7.38p,7.38p
+255.9,"Hobe Sound, Fla.|ACL_HOBE_SOUND_FL",0,E,1.56p,2.15p,2.45p,5.16a,1.38p,1.38p,1.38p,11.07a,2.35p,3.40p,12.22a,7.23p,7.23p,7.23p
+279.9,"West Palm Beach, Fla.|ACL_WEST_PALM_BEACH_FL",1,E,2.31p,2.46p,3.16p,ar 5.47a / lv 5.57a,2.12p,2.12p,2.12p,10.41a,2.09p,3.15p,ar 11.42p / lv 11.52p,7.00p,7.00p,7.00p
+286.9,"Lake Worth, Fla.|ACL_LAKE_WORTH_FL",0,E,2.44p,2.59p,3.30p,6.10a,2.25p,2.25p,2.25p,10.25a,1.53p,2.59p,11.27p,6.45p,6.45p,6.45p
+297.9,"Delray Beach, Fla.|ACL_DELRAY_BEACH_FL",1,E,2.56p,3.11p,3.42p,6.23a,2.37p,2.37p,2.37p,10.12a,1.39p,2.46p,11.13p,6.33p,6.33p,6.33p
+305.9,"Boca Raton, Fla.|ACL_BOCA_RATON_FL",0,E,3.05p,3.20p,3.53p,6.34a,2.48p,2.48p,2.48p,10.01a,1.28p,2.35p,11.03p,6.24p,6.24p,6.24p
+313.9,"Pompano Beach, Fla.|ACL_POMPANO_BEACH_FL",0,E,3.13p,3.28p,4.01p,6.44a,2.56p,2.56p,2.56p,9.52a,1.19p,2.26p,10.54p,6.16p,6.16p,6.16p
+321.9,"Fort Lauderdale, Fla.|ACL_FORT_LAUDERDALE_FL",1,E,3.25p,3.40p,4.13p,7.05a,3.07p,3.07p,3.07p,9.43a,1.09p,2.18p,10.41p,6.08p,6.08p,6.08p
+328.9,"Hollywood, Fla.|ACL_HOLLYWOOD_FL",1,E,3.38p,3.53p,4.27p,7.25a,3.19p,3.19p,3.19p,9.31a,12.57p,2.06p,10.26p,5.57p,5.57p,5.57p
+346.9,"Miami, Fla.|ACL_MIAMI_FL",1,E,4.05p,4.20p,4.55p,8.00a,3.45p,3.45p,3.45p,9.10a,12.35p,1.45p,10.00p,5.35p,5.35p,5.35p

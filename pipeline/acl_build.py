@@ -16,6 +16,7 @@ R = dict(acl=('AC', 'Atlantic Coast Line', 'ACL', '7D2FA6', 'Atlantic Coast Line
          apn=('APN', 'Apalachicola Northern', 'APNR', '8F2F4A', 'Apalachicola Northern', _W + 'Apalachicola_Northern_Railroad'),
          stm=('STM', 'St. Marys Railroad', 'STMR', '4F7A2E', 'St. Marys Railroad', _W + 'St._Marys_Railroad'),
          mal=('MAL', 'Mississippi & Alabama', 'MSAL', '6A4FA3', 'Mississippi & Alabama', _W + 'Mississippi_and_Alabama_Railroad'),
+         fec=('FEC', 'Florida East Coast', 'FEC', 'C4312F', 'Florida East Coast', _W + 'Florida_East_Coast_Railway'),
          tag=('TAG', 'Tennessee, Alabama & Georgia', 'TAGR', 'B8461F', 'Tennessee, Alabama & Georgia', _W + 'Tennessee,_Alabama_and_Georgia_Railway'),
          nal=('NAL', 'Nelson & Albemarle', 'NLAL', '3A7D7B', 'Nelson & Albemarle', _W + 'Nelson_and_Albemarle_Railway'),
          awn=('AWN', 'Atlantic & Western', 'ATWR', 'A3722A', 'Atlantic & Western', _W + 'Atlantic_and_Western_Railway'))
