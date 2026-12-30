@@ -1508,7 +1508,7 @@ function frame(now) {
     let t = tripById(S.sel.id);
     // a through train shown in two pieces (Saskatchewan and Alberta): once one piece has arrived, the selection goes on with the next
     if (t?.next && T >= t.end) {
-      const nx = activeTrips(S.day).find(x => x.id.replace(/~+$/, '') === t.next && x.start <= T + 60 && x.end >= T);
+      const nx = activeTrips(S.day).find(x => (x.id.replace(/~+$/, '') === t.next || x.prev === t.id.replace(/~+$/, '')) && x.start <= T + 60 && x.end >= T);
       if (nx) { S.sel = { kind: 'train', id: nx.id }; t = nx; panelKey = ''; }
     }
     if (!activeTrips(S.day).includes(t)) { S.sel = null; panelKey = ''; renderList(states, T); }

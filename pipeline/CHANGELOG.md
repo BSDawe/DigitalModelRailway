@@ -5896,3 +5896,11 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Mobile: the Southern's trains end at the Gulf, Mobile & Ohio's Terminal Station (Wikipedia, chicagorailfan.com), not at the Louisville & Nashville's; the dashed link is gone and the L. & N. has its station to itself.
 - Foxworth - Columbia, Miss., is in the G. M. & O.'s colour (Fernwood, Columbia & Gulf trains).
 - The Monongahela Railway checked against Mississippi Rails' state maps (Brendan): the whole line, Brownsville - Fairmont, is within 25 m of theirs. The West Virginia half had come from OpenStreetMap while their site was down. No change.
+
+## Version 577
+
+30 December 2026.
+- Stops made on some days of the week only are now shown, by a second version of the train for those days (Brendan). Gulf, Mobile & Ohio Nos. 7 and 9 at Chenoa: "Stops Sunday and Monday to discharge passengers", at 1.36 and 2.15 a.m., so the trains that leave Chicago on Saturday and Sunday night. Seaboard No. 5, The Cotton Blossom, at Sanie and Parsons, Ala., Saturday and Sunday.
+- Correction: the G. M. & O.'s Nos. 505 and 524 run on Sundays only (the section sign); Version 576 had them Monday to Friday.
+- Montreal & Southern Counties No. 431's four Sunday signal stops have no printed times: still left out.
+- The journey planner and the page follow a train on to whichever of several later pieces runs that day (no change of trains shown at Hamlet).

@@ -8,14 +8,14 @@ const net = R.buildNetwork(JSON.parse(fs.readFileSync('viz_data.json')), env), {
 const D = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'], runs = (t, d) => t.d0 !== undefined ? d === t.d0 : (d = ((d % 7) + 7) % 7, /^W_[01]{7}$/.test(t.svc) ? t.svc[2 + d] === '1' : env.SERVICES[D[d]].includes(t.svc));
 let seed = 1948; const rnd = n => (seed = (seed * 1103515245 + 12345) % 2147483648) % n;
 const used = net.st.filter(s => s.calls && s.lon != null), at = net.st.map(() => []); for (const a of net.trips) a.stops.forEach((c, k) => { if (k < a.stops.length - 1) at[c.s].push([a, k]); });
-const byId = new Map(net.trips.map(a => [a.t.id, a]));
+const byId = new Map(net.trips.map(a => [a.t.id, a])); const later = new Map(); for (const a of net.trips) if (a.t.prev) later.set(a.t.prev, [...(later.get(a.t.prev) || []), a]);
 // the plain search: label-setting by arrival time, station by station; through trains count as a change with no time needed
 function plain(from, to, t0, cap) {
   const best = new Map([[from, t0]]), heap = [[t0, from, 1]], done = new Set(), got = new Map(); const push = x => { heap.push(x); let i = heap.length - 1; while (i) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
   const pop = () => { const r = heap[0], l = heap.pop(); if (heap.length) { heap[0] = l; let i = 0; for (;;) { let c = 2 * i + 1; if (c >= heap.length) break; if (c + 1 < heap.length && heap[c + 1][0] < heap[c][0]) c++; if (heap[c][0] >= heap[i][0]) break; [heap[c], heap[i]] = [heap[i], heap[c]]; i = c; } } return r; };
   let ans = Infinity; const ride = (a, k, day) => { const key = a.i + '@' + day; if ((got.get(key) ?? 1e9) <= k) return; got.set(key, k); const o = day * DAY;
     for (let m = k + 1; m < a.stops.length; m++) { const c = a.stops[m], arr = c.arr + o; if (c.s === to && arr < ans) ans = arr; for (const f of net.foot[c.s]) { if (f.to === to) ans = Math.min(ans, arr + f.t); if (arr + f.t < (best.get(f.to) ?? 1e18)) { best.set(f.to, arr + f.t); push([arr + f.t, f.to]); } } if (arr + CH < (best.get(c.s) ?? 1e18)) { best.set(c.s, arr + CH); push([arr + CH, c.s]); } }
-    const b = byId.get(a.t.next), z = a.stops[a.stops.length - 1]; if (b && a.t.d0 === undefined && b.t.d0 === undefined && b.stops[0].s === z.s) { const g = (((b.stops[0].dep - z.arr) % DAY) + DAY) % DAY, nd = day + Math.round((z.arr + g - b.stops[0].dep) / DAY); if (g < 6 * 3600 && runs(b.t, nd)) ride(b, 0, nd); } };
+    const z = a.stops[a.stops.length - 1]; if (a.t.next) for (const b of new Set([byId.get(a.t.next), ...(later.get(a.t.id) || [])])) if (b && a.t.d0 === undefined && b.t.d0 === undefined && b.stops[0].s === z.s) { const g = (((b.stops[0].dep - z.arr) % DAY) + DAY) % DAY, nd = day + Math.round((z.arr + g - b.stops[0].dep) / DAY); if (g < 6 * 3600 && runs(b.t, nd)) ride(b, 0, nd); } };
   for (const f of net.foot[from]) { best.set(f.to, t0 + f.t); push([t0 + f.t, f.to]); }
   while (heap.length) { const [t, s] = pop(); if (t > ans || t > cap) break; if (done.has(s)) continue; done.add(s);
     for (const [a, k] of at[s]) { const dep = a.stops[k].dep; for (let d = Math.ceil((t - dep) / DAY), n = 0; n < 7; d++, n++) if (runs(a.t, d)) { ride(a, k, d); break; } if (a.t.d0 !== undefined && a.t.d0 * DAY + dep >= t) ride(a, k, a.t.d0); } }

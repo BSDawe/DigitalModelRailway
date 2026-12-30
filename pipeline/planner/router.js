@@ -37,12 +37,13 @@ function buildNetwork(DATA, env) {
   for (const s of st) s.zone = zoneOf(s.lon, s.lat);
 
   // instances: one train on one day, with the pieces it runs on as (next) joined to it, so that staying aboard is not a change
-  const nextOf = trips.map(a => {
-    const j = tid.get(a.t.next); if (j === undefined || a.t.d0 !== undefined) return null;
+  const later = new Map();                                // the pieces that point back to a train: one for each set of days (the Cotton Blossom south of Hamlet)
+  for (const b of trips) if (b.t.prev) { if (!later.has(b.t.prev)) later.set(b.t.prev, []); later.get(b.t.prev).push(b.i); }
+  const nextOf = trips.map(a => a.t.d0 !== undefined ? [] : [...new Set([tid.get(a.t.next), ...(a.t.next ? later.get(a.t.id) || [] : [])])].filter(j => j !== undefined).map(j => {
     const b = trips[j], z = a.stops[a.stops.length - 1], y = b.stops[0], gap = (((y.dep - z.arr) % DAY) + DAY) % DAY;
     return z.s === y.s && gap < 6 * 3600 && b.t.d0 === undefined ? { j, shift: Math.round((z.arr + gap - y.dep) / DAY) } : null;
-  });
-  const into = new Set(nextOf.filter(Boolean).map(n => n.j)), covered = new Set();
+  }).filter(Boolean));
+  const into = new Set(nextOf.flat().map(n => n.j)), covered = new Set();
   const cs = [], ca = [], cd = [], ct = [], ck = [], start = [], dated = [], sea = [];
   const add = (a, day) => {
     start.push(cs.length); dated.push(a.t.d0 !== undefined ? 1 : 0); sea.push(a.water ? 1 : 0);
@@ -52,7 +53,7 @@ function buildNetwork(DATA, env) {
         if (n && !k) { const e = cs.length - 1; cd[e] = Math.max(ca[e], o + c.dep); ct[e] = a.i; ck[e] = 0; return; }   // the joining station: one call, leaving as the new piece
         cs.push(c.s); ca.push(o + c.arr); cd.push(o + c.dep); ct.push(a.i); ck.push(k);
       });
-      const nx = nextOf[a.i]; if (!nx || !runs(trips[nx.j].t.svc, d + nx.shift)) break;
+      const nx = nextOf[a.i].find(n => runs(trips[n.j].t.svc, d + n.shift)); if (!nx) break;
       a = trips[nx.j]; d += nx.shift;
     }
   };

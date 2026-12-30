@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V577, 30 Dec 2026
+- [x] Stops on some days of the week only: Chenoa (G. M. & O. 7 and 9), Sanie and Parsons (Seaboard 5) (Brendan). Nos. 505 and 524 Sundays only.
+
 ## V576, 30 Dec 2026
 - [x] The Gulf, Mobile & Ohio; the Chicago & Illinois Midland; Monongahela checked against Mississippi Rails (Brendan). Mobile: the Southern at the Terminal Station.
 

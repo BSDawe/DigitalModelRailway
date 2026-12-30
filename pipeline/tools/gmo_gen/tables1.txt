@@ -1,11 +1,13 @@
-# The Gulf, Mobile & Ohio Railroad, "The Alton Route", Official Guide, May 1948, pages 637 - 639. Stops marked for Sundays and Mondays only (Chenoa, Nos. 7 and 9) are left out.
+# The Gulf, Mobile & Ohio Railroad, "The Alton Route", Official Guide, May 1948, pages 637 - 639. Nos. 7 and 9 stop at Chenoa "Sunday and Monday to discharge passengers", at 1.36 and 2.15 a.m.: the trains that leave Chicago on Saturday and Sunday night (-s).
 = T1 Chicago - Springfield - St. Louis
 !C
 0 Chicago;2.6 Halsted Street;5.2 Brighton Park;10.3 Glenn;11.9 Summit;17.5 Willow Springs;25.3 Lemont;32.9 Lockport;35.8 State Prison;37.2 Joliet;45.8 Elwood;52.5 Wilmington;57.3 Braidwood;61.2 Braceville;64.5 Gardner;73.6 Dwight;81.7 Odell;86.9 Cayuga;91.9 Pontiac;97.7 Ocoya;102.3 Chenoa;110.3 Lexington;118.2 Towanda;124.1 Normal;126.6 Bloomington;132.2 Shirley;136.3 Funk's Grove;140.9 McLean;145.8 Atlanta;149.7 Lawndale;156.4 Lincoln;163.4 Broadwell;167.3 Elkhart;173.0 Williamsville;177.6 Sherman;185.1 Springfield;194.5 Chatham;200.6 Auburn;204.3 Thayer;207.0 Virden;210.8 Girard;214.5 Nilwood;223.8 Carlinville;229.7 Macoupin;234.2 Plainview;238.3 Shipman;243.2 Miles;246.0 Brighton;252.1 Godfrey;257.0 Alton;262.8 Wood River;274.9 Granite City;282.9 Washington Avenue (levee);283.9 St. Louis
 > t01s
-9 D p The Midnight Special: Chicago 11.59;Pontiac 1.55;Bloomington 3.15;Springfield 4.40;Alton 6.37;Washington Avenue (levee) 7.32;St. Louis 7.43
-7 D p The Advance Midnight Special: Chicago 11.30;Joliet 12.20;Dwight 1.05;Pontiac 1.26;Bloomington 2.05/2.20;Lincoln 3.03;Springfield 3.40/4.00;Carlinville 4.56;Alton 6.00;Granite City 6.38;Washington Avenue (levee) 6.57;St. Louis 7.08
-505 U p: Chicago 6.55;Lemont 7.30;Lockport 7.41;Joliet 7.48;Dwight 8.29;Pontiac 8.48;Lexington 9.07;Bloomington 9.35;Lincoln 10.05;Springfield 10.55;Carlinville 11.36;Alton 12.14;St. Louis 1.15
+9 Mon,Tue,Wed,Thu,Fri p The Midnight Special: Chicago 11.59;Pontiac 1.55;Bloomington 3.15;Springfield 4.40;Alton 6.37;Washington Avenue (levee) 7.32;St. Louis 7.43
+9-s Sat,Sun p The Midnight Special: Chicago 11.59;Pontiac 1.55;Chenoa 2.15;Bloomington 3.15;Springfield 4.40;Alton 6.37;Washington Avenue (levee) 7.32;St. Louis 7.43
+7 Mon,Tue,Wed,Thu,Fri p The Advance Midnight Special: Chicago 11.30;Joliet 12.20;Dwight 1.05;Pontiac 1.26;Bloomington 2.05/2.20;Lincoln 3.03;Springfield 3.40/4.00;Carlinville 4.56;Alton 6.00;Granite City 6.38;Washington Avenue (levee) 6.57;St. Louis 7.08
+7-s Sat,Sun p The Advance Midnight Special: Chicago 11.30;Joliet 12.20;Dwight 1.05;Pontiac 1.26;Chenoa 1.36;Bloomington 2.05/2.20;Lincoln 3.03;Springfield 3.40/4.00;Carlinville 4.56;Alton 6.00;Granite City 6.38;Washington Avenue (levee) 6.57;St. Louis 7.08
+505 N p: Chicago 6.55;Lemont 7.30;Lockport 7.41;Joliet 7.48;Dwight 8.29;Pontiac 8.48;Lexington 9.07;Bloomington 9.35;Lincoln 10.05;Springfield 10.55;Carlinville 11.36;Alton 12.14;St. Louis 1.15
 5 S p: @Chicago 5.00 5.08 5.15 - 5.24 5.31 5.40 5.52 - 6.03 - 6.23 6.29 - 6.37 6.49 - - 7.11 - 7.23 7.33 - 7.52 8.10 - - - - - 8.40 - - - - 9.30 - - - - - - 10.12 - - - - - - 10.50 - - - 11.55
 3 D p The Abraham Lincoln: Chicago 4.50;Joliet 5.30;Bloomington 6.54/6.57;Lincoln 7.26;Springfield 7.56/7.59;Alton 9.07;Granite City 9.30;Washington Avenue (levee) 9.49;St. Louis 10.00
 17 Mon,Tue,Wed,Thu,Fri p: @Chicago 4.15 4.23 4.27 - 4.35 4.42 4.51 5.07 - 5.20
@@ -14,7 +16,7 @@
 19 D a The Ann Rutledge: Chicago 8.25;Joliet 9.05;Dwight 9.41;Pontiac 10.02;Bloomington 10.38/10.41;Lincoln 11.10;Springfield 11.40/11.45;Carlinville 12.23;Alton 12.55;Washington Avenue (levee) 1.35;St. Louis 1.45
 > t01n up
 16 S a: @Chicago 6.28 6.18 6.12 6.03 6.01 5.52 5.41 5.32 - 5.25
-524 U a: Chicago 9.15;Lemont 8.31;Lockport 8.23;Joliet 8.17;Dwight 7.32;Pontiac 7.10;Bloomington 6.30;Shirley 6.13;McLean 6.02;Atlanta 5.55;Lawndale 5.49;Lincoln 5.40;Broadwell 5.30;Elkhart 5.25;Williamsville 5.18;Springfield 5.00
+524 N a: Chicago 9.15;Lemont 8.31;Lockport 8.23;Joliet 8.17;Dwight 7.32;Pontiac 7.10;Bloomington 6.30;Shirley 6.13;McLean 6.02;Atlanta 5.55;Lawndale 5.49;Lincoln 5.40;Broadwell 5.30;Elkhart 5.25;Williamsville 5.18;Springfield 5.00
 24 S a: @Chicago 11.10 - - - 10.25 9.54 9.47 9.32 - 9.20 8.39 8.28 8.19 - 8.07 7.55 7.45 - 7.34 - 7.16 7.05 6.56 6.49 6.40 6.13 - 6.02 5.55 5.49 5.40 5.30 5.25 5.18 - 5.00
 2 D a The Abraham Lincoln: Chicago 2.08;Joliet 1.19;Bloomington 11.48/11.51;Lincoln 11.14;Springfield 10.46/10.48;Alton 9.38;Washington Avenue (levee) 9.06;St. Louis 8.58
 4 D a The Alton Limited: Chicago 5.15;Joliet 4.27;Pontiac 3.30;Bloomington 2.50/2.55;Springfield 1.50/1.54;Carlinville 1.12;Alton 12.37;Washington Avenue (levee) 12.03;St. Louis 11.55
