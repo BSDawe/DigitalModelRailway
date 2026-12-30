@@ -5832,3 +5832,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Through trains at Jacksonville: the Champion and the Miamian from New York; the Dixie Flagler, City of Miami and South Wind from Chicago, one each day as Nos. 3 and 4 (Nos. 5 and 6 on the Coast Line); on the map the South Wind runs from Chicago, the Dixie Flagler from Evansville and the City of Miami from Albany, Ga., until the Chicago & Eastern Illinois and the Central of Georgia are built. Page 622 prints their July dates: the ones carried on from May and June in V566 were right. Arrivals at New Smyrna Beach are from page 622 too.
 - The Havana Special's Miami part (Nos. 75 and 76) starts at Jacksonville: the Coast Line's own Nos. 75 and 76 go on to Tampa. The Gulf Stream carries only through cars from other trains.
 - As printed: No. 30 leaves Fort Pierce 10.40 a.m. and stops on signal at St. Lucie, 3 miles on, at 10.41. Flag stops without a time are not entered.
+
+## Version 570
+
+30 December 2026.
+- Sebastian, Fla.: the Trans Florida Central uses the Florida East Coast's station (Brendan); its trains run the last third of a mile on the F. E. C.'s track. The F. E. C.'s other tables are freight only (Brendan).
+- Chattanooga Union Station (Brendan's point): on its own stub tracks, from the Sidings folder of the N. C. & St. L. file, nos. 181, 183 and 184 of it. Trains from Nashville go in by the west side and out by the east, and the other way round; the Tennessee, Alabama & Georgia by the east side. The station point is on the platform tracks, 70 m from the point given.
+- Selma, Ala.: the Western Railway of Alabama over the Alabama River on the Louisville & Nashville's track (Brendan), no longer dashed.
+- McGregor Bay, Ont.: moved a mile up the line, by the printed 3.5 miles from Birch Island (station_moves.json, a "hand" entry: keep it when tools/town_moves.py is run again).
+- C. N. Table 180: the motor train headed 77-71-75 cut into No. 77 (Hudson Bay Junction - Crooked River), No. 71 (- Prince Albert) and No. 75 (- North Battleford), joined; that 75 is the last leg's number is read from the heading (Claude). The Tuesday and Thursday train North Battleford - Prince Albert, printed in No. 16's column, has no number of its own and is shown without one.
+- S.S. Evangeline: out of Hamilton by the channel and round the east and south of Bermuda (the course Claude's), no longer across the islands.

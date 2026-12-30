@@ -12,11 +12,11 @@
 # ADDITIONAL TRAINS note under the table: "Leave Reserve u7.25, b11.05 a.m., arrive Crooked River 9.58 a.m., 1.35 p.m. Leave Crooked River a2.35, u6.05 p.m.,
 #   arrive Reserve 4.55, 8.23 p.m." - entered as four trains AddRC1 (Fri), AddRC2 (Tue Thu Sat), AddCR1 (Mon Wed Fri), AddCR2 (Fri); no numbers or kinds printed.
 #train col=M269 num=269 dir=down days="Mon,Wed" kind=mixed note="Reserve 9.00 a.m. marked o (Monday and Wednesday)."
-#train col=No72 num=72 dir=down days="Tue,Thu" kind=passenger from="North Battleford" note="Crooked River 7.46 p.m. marked p (Tue and Thu); continues Table 180 column 16 (North Battleford - Prince Albert - Crooked River) on those days. Kind not printed."
+#train col=No72 num=72 dir=down days="Tue,Thu" kind=passenger from="Prince Albert" note="Crooked River 7.46 p.m. marked p (Tue and Thu); continues Table 180 column 16 (North Battleford - Prince Albert - Crooked River) on those days. Kind not printed."
 #train col=AddRC1 num="" dir=down days="Fri" kind=passenger note="Additional Trains note: leave Reserve u7.25 a.m. (Friday), arrive Crooked River 9.58 a.m."
 #train col=AddRC2 num="" dir=down days="Tue,Thu,Sat" kind=passenger note="Additional Trains note: leave Reserve b11.05 a.m., arrive Crooked River 1.35 p.m."
 #train col=M270 num=270 dir=up days="Tue,Thu,Sat" kind=mixed to="Hudson Bay Jn." note="Arborfield 7.00 a.m. and Crooked River ar 8.30 a.m. marked p (Tue and Thu) but Crooked River lv 9.25 a.m. and Reserve 2.05 p.m. marked b (Tue Thu Sat): on Saturday it may start at Crooked River. Continues Reserve - Hudson Bay Jn. (Table 192)."
-#train col=Mot71 num=71 dir=up days="Wed,Fri" kind=motor to="North Battleford" note="Arborfield 4.45 a.m. marked e (Wednesday and Friday); continues from Crooked River 5.35 a.m. in Table 180 (motor column 77-71-75) to Prince Albert and North Battleford."
+#train col=Mot71 num=71 dir=up days="Wed,Fri" kind=motor to="Prince Albert" note="Arborfield 4.45 a.m. marked e (Wednesday and Friday); continues from Crooked River 5.35 a.m. in Table 180 (motor column 77-71-75) to Prince Albert and North Battleford."
 #train col=AddCR1 num="" dir=up days="Mon,Wed,Fri" kind=passenger note="Additional Trains note: leave Crooked River a2.35 p.m., arrive Reserve 4.55 p.m."
 #train col=AddCR2 num="" dir=up days="Fri" kind=passenger note="Additional Trains note: leave Crooked River u6.05 p.m. (Friday), arrive Reserve 8.23 p.m."
 mile,station,principal,prov,tz,M269,No72,AddRC1,AddRC2,M270,Mot71,AddCR1,AddCR2

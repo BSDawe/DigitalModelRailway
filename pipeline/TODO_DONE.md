@@ -2,7 +2,13 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V570, 30 Dec 2026
+- [x] Trans Florida Central at the Florida East Coast's Sebastian station (Brendan).
+- [x] Chattanooga Union Station's own tracks; Selma over the L. & N.; McGregor Bay by the printed miles; sk_cn_t180's trains without a number, and 77-71-75 cut; the Evangeline's course from Bermuda.
+- [x] Station boards name a train's destination by its city: already so since 12 Dec 2026.
+
 ## V569, 29 Dec 2026
+- [x] Florida East Coast: its other tables are freight only (Brendan, 30 Dec 2026), so Table 1 is the whole passenger service.
 - [x] The Florida East Coast joined at Jacksonville to its trains from New York and Chicago.
 
 ## V568, 29 Dec 2026

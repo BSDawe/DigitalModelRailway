@@ -109,7 +109,7 @@ HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at t
 TURN = {('201', '204', 'Plainview'), ('203', '202', 'Plainview')}      # out and back, the car going on beyond
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {('5', '3', 'Jacksonville'), ('4', '6', 'Jacksonville'),      # the Dixie Flagler, City of Miami and South Wind, Coast Line - Florida East Coast (V569)
+NUM_JOINS = {('77', '71', 'Crooked River'), ('71', '75', 'Prince Albert'), ('5', '3', 'Jacksonville'), ('4', '6', 'Jacksonville'),      # the Dixie Flagler, City of Miami and South Wind, Coast Line - Florida East Coast (V569)
              *((a, b, 'Guadalajara') for a, b in (('301', '6'), ('9', '94'), ('93', '10'), ('313', '334'))), ('33', '3', 'Tultenango'), ('4', '34', 'Tultenango'), ('202', '204', 'Ixtepec'), ('203', '201', 'Ixtepec'),
              ('273', '504', 'Hipolito'), ('503', '274', 'Hipolito'), ('46', '48', 'Cuernavaca'), ('6', '4', 'Oriental'), ('3', '5', 'Oriental'),      # the National Railways of Mexico's columns 301-6, 33-3, 202-204 ... (V556)
              *((a, b, 'Bowling Green') for a, b in (('3', '103'), ('1', '101'), ('99', '199'), ('198', '98'), ('102', '2'), ('104', '4'))), *((a, b, p) for a, b in (('55', '155'), ('51', '151'), ('152', '52'), ('156', '56')) for p in ('Evansville', 'Union Station, Evansville')),
@@ -208,7 +208,7 @@ def _auto_chain(viz, gt):
                 if x['L']['label'] == y['L']['label'] == 'Live Oak, Perry & Gulf' and x['num'] == y['num']: continue       # No. 2 by way of Mayo (NUM_JOINS)
                 if y['b']['gid'] == x['a']['gid'] and x['L']['label'] != 'Live Oak, Perry & Gulf' and not any((x['num'], y['num']) == q[:2] for q in TURN): continue                                    # a turnaround
                 ta, td = x['t']['stops'][-1][1], y['t']['stops'][0][2]; gap = (td - ta) % 86400
-                if gap > (4 if x['num'] != y['num'] and x['num'] in ('303', '46') else 6 if (x['num'], y['num']) == ('39', '5') else 3) * 3600: continue       # the Exposition Flyer's cars stand in Denver from 8.20 a.m. to 2 p.m.;       # the Ponce de Leon stands 3 1/2 hours at Cincinnati
+                if gap > (4 if x['num'] != y['num'] and x['num'] in ('303', '46') else 6 if (x['num'], y['num']) == ('39', '5') else 4 if (x['num'], y['num']) == ('71', '75') else 3) * 3600: continue       # the Exposition Flyer's cars stand in Denver from 8.20 a.m. to 2 p.m.;       # the Ponce de Leon stands 3 1/2 hours at Cincinnati
                 sh = ((ta + gap) // 86400) - (td // 86400)
                 xd = frozenset((d + sh) % 7 for d in x['days'])
                 if not (xd <= y['days'] or y['days'] <= xd): continue                          # the days agree, or one piece runs on some of the other's

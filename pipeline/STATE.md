@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 December 2026 (Version 569). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 December 2026 (Version 570). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -505,6 +505,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 570: Sebastian, Chattanooga Union Station, Selma, McGregor Bay, C. N. Table 180's numbers, the Evangeline's course.
 - 569: the Florida East Coast (acl_build), Jacksonville - Miami, with the Champion, the Miamian and the three Chicago streamliners whole.
 - 568: Broad Street Station's loop run counterclockwise by every train; the Tennessee, Alabama & Georgia, Nelson & Albemarle, Atlantic & Western (acl_build); the United Fruit steamers (us_boats_build).
 - 567: Broad Street Station, Richmond: Brendan's loop, and his wye toward the James River bridge; through trains run on without backing.

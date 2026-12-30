@@ -25,7 +25,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 ## V566 (Atlantic Coast Line, Clinchfield, short lines of the southeast)
 
 - [ ] Traces wanted (dashed): Grimes - Headland - Abbeville, Ala. (23 miles, not in the A. C. L. file or the Alabama map); Havelock - Cherry Point, N. C. (2.6 miles, the spur to the air station).
-- [ ] Florida East Coast: is there more than Table 1 (branch lines, page 624 on)? The Havana Special is two trains at Jacksonville (Tampa and Miami): the planner changes there.
+- [ ] Florida East Coast: the Havana Special is two trains at Jacksonville (Tampa and Miami): the planner changes there.
 - [ ] When the Central of Georgia comes in: join at Albany the Southland and Dixie Flyer (95, 33 / 94, 32), Dixie Limited (17 / 18), Seminole (93 / 90) and City of Miami (15 / 14); page 574 has its times.
 - [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
 - [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.
@@ -63,16 +63,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   impossible hops there: C.N. 32 Luceville - Mont Joli, C.P. M253 Wickham - Tourvilles.
 
 ## Ready to build (nothing wanted)
-- [ ] Chattanooga Union Station (N. C. & St. L.) at 35.045416, -85.311181 (Wikipedia, by Brendan, 29 Dec 2026): the station tracks are in the N. C. & St. L. KMZ, folder Sidings / Chattanooga, pieces 177 - 203 (left out of KEEP in tools/nc_import.py), stub tracks from the main line (#68) north to the building (#317, 35.0451): #181 from the east side, #192 or #202 from the west; trains that go on back in or out. tools/nc_gen/pts.py, then make_lines.py, tools/nc_lines.py, nc_build.
-- [ ] Selma: the Western Railway of Alabama over the Alabama River on the L. & N.'s tracks (Brendan, 29 Dec 2026), in place of the 2.9 dashed miles: tools/wpr_hosts.py, the link 'Selma, over the Alabama River' (cut from the L. & N.'s line into Selma, ln_038, own ln), then wpr_build.
-- [ ] McGregor Bay, Ont. (C.P.): the station stands a mile too far from Birch Island (track 4.5 miles, printed 3.5; 8.6 for 8.9 on to Little Current).
 - [ ] Interurban miles: printed miles where a table has them (North Shore, CA&E, South Shore, B&A, L.V.T., N.St.C.&T. and others measure the map, which is right within 0.5 %).
-- [ ] Unnumbered connecting trains still under a parent's number: sk_cn_t180. (S.P. and N.P. Tacoma done V497.)
 - [ ] "Expansion joints" and joined trains: every place a train is split without a printed stop, and every same-number meeting real_ends does not join, handled one way (as at Ogden).
 - [ ] A train with one printed time at a station where it stood (Jackson, Mich. No. 360; Fonda No. 134; Summit No. 428 ...) crawls there and leaves at once: show the usual running time, then the
   wait, as an estimate. Ask first: it changes how about 60 trains look.
-- [ ] Station boards: name a train's destination by its city, not its station. Region loading of trips, only if start-up gets slow.
-- [ ] S.S. Evangeline leaving Hamilton, Bermuda: a proper departure course (now a figure 8).
+- [ ] Region loading of trips, only if start-up gets slow.
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways

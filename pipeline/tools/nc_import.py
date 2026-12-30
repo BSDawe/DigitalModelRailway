@@ -10,7 +10,7 @@ def walk(e, p):
         elif t == 'Placemark':
             for l in c.iter(K + 'coordinates'): O.append(((c.findtext(K + 'name') or '').strip(), '/'.join(p), [[round(float(a), 6) for a in x.split(',')[:2]] for x in l.text.split()]))
 walk(ET.fromstring(z.read(next(x for x in z.namelist() if x.endswith('.kml')))), [])
-KEEP = [0, 1, 2, 3, 4, 15, 22, 23, 24, 25, 26, 28, 30, 31, 32, *range(46, 57), 59, 60, 61, 62, 63, 66, 68, 72, 73]
+KEEP = [0, 1, 2, 3, 4, 15, 22, 23, 24, 25, 26, 28, 30, 31, 32, *range(46, 57), 59, 60, 61, 62, 63, 66, 68, 72, 73, 181, 183, 184]      # 181 - 184: Chattanooga Union Station's tracks (Sidings folder)
 F = [dict(type='Feature', properties=dict(name=f'{O[i][0]} #{i}', own="nc"), geometry=dict(type='LineString', coordinates=[p for k, p in enumerate(O[i][2]) if not k or p != O[i][2][k - 1]])) for i in KEEP]
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price), Nashville, Chattanooga & St. Louis KMZ', features=F), open(os.path.join(H, 'traces', 'nc', 'nc.geojson'), 'w'))
 json.dump({n: c[0] for n, f, c in O if len(c) == 1 and f.endswith('Towns') and n}, open(os.path.join(H, 'tools', 'nc_gen', 'towns.json'), 'w'), indent=0); print(len(F), 'pieces')

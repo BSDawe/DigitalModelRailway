@@ -78,7 +78,7 @@ def specs():
         short = o.get('short', f'{rw} Table {table}')
         out.append(dict(key=key, rail=rail, graph='sk:' + rail[2:], legs=legs, dirs=['to ' + b, 'to ' + a], short=short,
                         long=o.get('long', f'{a} – {b}'), src=f'{short} ({SRC[rail]})', cols=o.get('cols'), shift=-3600, tzrows=True, tznote=TZ,
-                        names=o.get('names', {}), notes=o.get('notes', {}), via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), ends=True, realends=True))
+                        names=o.get('names', {}), notes=o.get('notes', {}), via=o.get('via', ()), noplace=o.get('noplace', ()), force=o.get('force', ()), ends=True, realends=True, nottid=('CN-75',)))      # No. 75 of Table 180: the Toronto - London No. 75 has the plain id
     return out
 import sk_join                                              # through trains split across section files, joined (19 October)
 _base, _joined = sk_join.build(specs())

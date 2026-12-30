@@ -31,66 +31,70 @@
 #   [9.35?] p.m." (figures unreadable), and the last train, "Leave Prince Albert ..." (cut off).
 #train col=No15 num=15 dir=down days="Mon,Wed,Fri" kind=passenger note="Winnipeg 10.35 a.m. marked a (Mon Wed Fri); arrives Prince Albert b9.35 a.m. the next day (Tue Thu Sat)."
 #train col=M239 num=239 dir=down days="Tue,Thu,Sat" kind=mixed note="Dauphin 9.00 a.m. marked b (Tue Thu Sat)."
-#train col=Mot77 num=77 dir=down days="Mon" kind=motor note="Column '77-71-75', motor train. Hudson Bay Jn. 1.15 a.m. marked c (Monday only); Crooked River and Prince Albert marked a; on to North Battleford (No. 75?). See comments: split by days."
-#train col=Mot71 num=71 dir=down days="Wed,Fri" kind=motor from="Arborfield" note="From Arborfield (e4.45 a.m., Table 193a, sk_cn_t193a.csv, No. 71 - which confirms this number). Column '77-71-75', motor train, the Wednesday and Friday run from Crooked River (a5.35 a.m., Mon Wed Fri; Hudson Bay Jn. Monday only). On to North Battleford (No. 75?). Split by days - see comments."
+#train col=Mot77 num=77 dir=down days="Mon" kind=motor note="Column '77-71-75', motor train. Hudson Bay Jn. 1.15 a.m. marked c (Monday only); on from Crooked River as No. 71."
+#train col=Mot71 num=71 dir=down days="Wed,Fri" kind=motor from="Arborfield" note="From Arborfield (e4.45 a.m., Table 193a, sk_cn_t193a.csv, No. 71 - which confirms this number). Column '77-71-75', motor train, the Wednesday and Friday run from Crooked River (a5.35 a.m., Mon Wed Fri; Hudson Bay Jn. Monday only). On from Prince Albert as No. 75."
+#train col=Mot71M num=71 dir=down days="Mon" kind=motor note="Column '77-71-75', motor train, the Monday run, from Hudson Bay Jn. as No. 77. On from Prince Albert as No. 75."
+#train col=Mot75 num=75 dir=down days="Mon,Wed,Fri" kind=motor note="Column '77-71-75', motor train: No. 71 to Prince Albert; the third number, 75, is taken to be this one's (its place in the heading)."
 #train col=AddHM num="" dir=down days="Fri" kind=passenger note="Additional Trains note: leave Hudson Bay Junction 6.10 a.m. (natural sign, Friday only), arrive Melfort 11.40 a.m. No number printed; intermediate stations not given."
 #train col=AddMP num="" dir=down days="Fri" kind=mixed note="Additional Trains note: leave Melfort 4.20 p.m. (M, natural sign: mixed, Friday only), arrive Prince Albert 7.05 p.m. No number printed."
 #train col=No16 num=16 dir=up days="Mon,Wed,Fri" kind=passenger note="Prince Albert 3.35 p.m. marked x (daily except Sat and Sun) but Hudson Bay Jn. ar a10.20 p.m. (Mon Wed Fri), lv b12.01 a.m., Winnipeg b3.30 p.m. (Tue Thu Sat): entered as the Mon Wed Fri through run. See comments."
-#train col=No16TT num=16 dir=up days="Tue,Thu" kind=passenger to="Arborfield" note="Continues from Crooked River 7.46 p.m. as No. 72 to Arborfield (Table 193a, sk_cn_t193a.csv, sign p = Tue and Thu there); possibly this whole Tue/Thu run is No. 72. Column 16 on Tuesday and Thursday by the signs: North Battleford r9.45 a.m. - Prince Albert r3.05 p.m.; Prince Albert x3.35 p.m. - Crooked River x7.46 p.m. (daily ex Sat and Sun), not beyond (Hudson Bay Jn. a = Mon Wed Fri). My reading - in doubt."
+#train col=No16TT num=16 dir=up days="Tue,Thu" kind=passenger to="Arborfield" note="Column 16 on Tuesday and Thursday: Prince Albert 3.35 p.m. (x, daily except Saturday and Sunday) - Crooked River 7.46 p.m.; goes on as No. 72 to Arborfield (Table 193a)."
+#train col=AddNB num="" dir=up days="Tue,Thu" kind=passenger note="North Battleford 9.45 a.m. - Prince Albert 3.05 p.m., Tuesday and Thursday (r), printed in column 16 without a number of its own; connects at Prince Albert with No. 16."
 #train col=M240 num=240 dir=up days="Mon,Wed,Fri" kind=mixed note="Swan River 7.30 a.m. marked a (Mon Wed Fri)."
 #train col=No176 num=176 dir=up days="Sat" kind=passenger note="Headed 176 in the North Battleford section of the 'Motor 78' column; North Battleford 11.00 a.m. marked k (Saturday only). Kind not printed (probably the motor car)."
 #train col=Mot78 num=78 dir=up days="Sat" kind=motor note="Motor 78: Prince Albert k10.30 p.m. (Saturday), Kinistino and Hudson Bay Jn. Section (Sunday): overnight Saturday-Sunday."
-mile,station,principal,prov,tz,No15,M239,Mot77,Mot71,AddHM,AddMP,No16,No16TT,M240,No176,Mot78
-0.0,Winnipeg,1,MB,C,lv 10.35a,,,,,,ar 3.30p,,,,
-55.0,Portage la Prairie,1,MB,C,12.20p,,,,,,1.43p,,,,
-82.5,Muir,1,MB,C,1.19p,,,,,,12.48p,,,,
-109.6,Hallboro,0,MB,C,2.26p,,,,,,11.45a,,,,
-115.8,Neepawa,1,MB,C,3.00p,,,,,,11.30a,,,,
-120.4,Rossburn Junction,1,MB,C,f3.10p,,,,,,f11.03a,,,,
-126.2,Eden,0,MB,C,3.24p,,,,,,10.49a,,,,
-131.5,Birnie,0,MB,C,3.36p,,,,,,10.37a,,,,
-137.4,Riding Mountain,0,MB,C,3.49p,,,,,,10.24a,,,,
-143.7,Kelwood,0,MB,C,4.03p,,,,,,10.10a,,,,
-147.8,Norgate,0,MB,C,4.12p,,,,,,10.00a,,,,
-154.3,McCreary,0,MB,C,4.27p,,,,,,9.46a,,,,
-162.8,Laurier,0,MB,C,4.43p,,,,,,9.30a,,,,
-171.2,Makinak,0,MB,C,4.58p,,,,,,9.15a,,,,
-181.5,Ochre River,1,MB,C,5.09p,,,,,,9.01a,,,,
-186.4,Paulson,0,MB,C,f5.25p,,,,,,f8.45a,,,,
-192.1,Dauphin,1,MB,C,ar 5.40p / lv 6.10p,lv 9.00a,,,,,ar 8.05a / lv 8.35a,,ar 1.40p,,
-200.4,Valley River,0,MB,C,6.32p,9.30a,,,,,7.43a,,1.10p,,
-208.0,Sifton,0,MB,C,6.52p,9.55a,,,,,7.26a,,12.50p,,
-224.6,Ethelbert,0,MB,C,7.32p,11.10a,,,,,6.49a,,11.55a,,
-282.0,Minitonas,0,MB,C,9.41p,3.30p,,,,,4.50a,,8.10a,,
-293.3,Swan River,1,MB,C,ar 10.05p / lv 10.25p,ar 4.05p,,,,,ar 4.05a / lv 4.25a,,lv 7.30a,,
-303.0,Bowsman,0,MB,C,10.51p,,,,,,3.40a,,,,
-314.7,Birch River,0,MB,C,11.16p,,,,,,3.16a,,,,
-324.2,Novra,0,MB,C,11.39p,,,,,,f2.55a,,,,
-343.7,Baden,0,MB,C,12.34a,,,,,,f1.59a,,,,
-360.0,National Mills,0,MB,C,1.06a,,,,,,1.21a,,,,
-363.2,Westgate,0,MB,C,1.14a,,,,,,f1.14a,,,,
-394.3,Hudson Bay Jn.,1,SK,C/M,ar 2.40a / lv 3.15a,,lv 1.15a,,lv 6.10a,,ar 10.20p / lv 12.01a,,,,ar 6.35a
-453.5,Crooked River,1,SK,M,5.35a,,5.35a,lv 5.35a,,,7.46p,ar 7.46p,,,2.15a
-467.1,Tisdale,1,SK,M,6.07a,,6.07a,6.07a,,,7.13p,7.13p,,,1.46a
-472.7,Valparaiso,0,SK,M,6.18a,,6.18a,6.18a,,,6.55p,6.55p,,,1.30a
-479.4,Star City,0,SK,M,6.32a,,6.32a,6.32a,,,6.41p,6.41p,,,1.16a
-493.0,Melfort,1,SK,M,7.20a,,7.20a,7.20a,ar 11.40a,lv 4.20p,6.15p,6.15p,,,12.50a
-501.3,Beatty,0,SK,M,7.37a,,7.37a,7.37a,,,5.33p,5.33p,,,12.30a
-511.7,Kinistino,0,SK,M,7.59a,,7.59a,7.59a,,,5.10p,5.10p,,,12.07a
-517.8,Weldon,0,SK,M,8.12a,,8.12a,8.12a,,,4.57p,4.57p,,,11.54p
-522.7,Brancepeth,0,SK,M,8.23a,,8.23a,8.23a,,,4.46p,4.46p,,,11.43p
-529.9,Birch Hills,0,SK,M,8.38a,,8.38a,8.38a,,,4.26p,4.26p,,,11.23p
-555.4,Prince Albert,1,SK,M,ar 9.35a,,ar 9.35a / lv 12.45p,ar 9.35a / lv 12.45p,,ar 7.05p,lv 3.35p,ar 3.05p / lv 3.35p,,ar 4.05p,lv 10.30p
-584.1,Shellbrook,1,SK,M,,,1.40p,1.40p,,,,2.00p,,2.56p,
-591.3,Parkside,0,SK,M,,,1.55p,1.55p,,,,1.40p,,2.37p,
-605.1,Leask,0,SK,M,,,2.30p,2.30p,,,,1.09p,,2.07p,
-612.1,Marcelin,0,SK,M,,,2.45p,2.45p,,,,12.53p,,1.52p,
-619.8,Blaine Lake,1,SK,M,,,3.05p,3.05p,,,,12.35p,,1.35p,
-629.3,Krydor,0,SK,M,,,3.30p,3.30p,,,,11.57a,,1.12p,
-642.3,Hafford,0,SK,M,,,4.05p,4.05p,,,,11.25a,,12.40p,
-651.1,Speers,1,SK,M,,,4.30p,4.30p,,,,11.04a,,12.19p,
-657.8,Richard,0,SK,M,,,4.45p,4.45p,,,,10.46a,,12.01p,
-664.3,Lilac,0,SK,M,,,5.00p,5.00p,,,,10.32a,,11.47a,
-672.2,Denholm,1,SK,M,,,5.20p,5.20p,,,,10.16a,,11.31a,
-679.7,Brada,0,SK,M,,,f5.35p,f5.35p,,,,f9.58a,,f11.13a,
-686.6,North Battleford,1,SK,M,,,ar 5.45p,ar 5.45p,,,,lv 9.45a,,lv 11.00a,
+#   30 Dec 2026: the columns 77-71-75 and 16 cut where the number changes (Brendan's rule: several numbers over one column are several trains joined; a connecting train without a number is shown without).
+mile,station,principal,prov,tz,No15,M239,Mot77,Mot71,AddHM,AddMP,No16,No16TT,M240,No176,Mot78,Mot71M,Mot75,AddNB
+0.0,Winnipeg,1,MB,C,lv 10.35a,,,,,,ar 3.30p,,,,,,,
+55.0,Portage la Prairie,1,MB,C,12.20p,,,,,,1.43p,,,,,,,
+82.5,Muir,1,MB,C,1.19p,,,,,,12.48p,,,,,,,
+109.6,Hallboro,0,MB,C,2.26p,,,,,,11.45a,,,,,,,
+115.8,Neepawa,1,MB,C,3.00p,,,,,,11.30a,,,,,,,
+120.4,Rossburn Junction,1,MB,C,f3.10p,,,,,,f11.03a,,,,,,,
+126.2,Eden,0,MB,C,3.24p,,,,,,10.49a,,,,,,,
+131.5,Birnie,0,MB,C,3.36p,,,,,,10.37a,,,,,,,
+137.4,Riding Mountain,0,MB,C,3.49p,,,,,,10.24a,,,,,,,
+143.7,Kelwood,0,MB,C,4.03p,,,,,,10.10a,,,,,,,
+147.8,Norgate,0,MB,C,4.12p,,,,,,10.00a,,,,,,,
+154.3,McCreary,0,MB,C,4.27p,,,,,,9.46a,,,,,,,
+162.8,Laurier,0,MB,C,4.43p,,,,,,9.30a,,,,,,,
+171.2,Makinak,0,MB,C,4.58p,,,,,,9.15a,,,,,,,
+181.5,Ochre River,1,MB,C,5.09p,,,,,,9.01a,,,,,,,
+186.4,Paulson,0,MB,C,f5.25p,,,,,,f8.45a,,,,,,,
+192.1,Dauphin,1,MB,C,ar 5.40p / lv 6.10p,lv 9.00a,,,,,ar 8.05a / lv 8.35a,,ar 1.40p,,,,,
+200.4,Valley River,0,MB,C,6.32p,9.30a,,,,,7.43a,,1.10p,,,,,
+208.0,Sifton,0,MB,C,6.52p,9.55a,,,,,7.26a,,12.50p,,,,,
+224.6,Ethelbert,0,MB,C,7.32p,11.10a,,,,,6.49a,,11.55a,,,,,
+282.0,Minitonas,0,MB,C,9.41p,3.30p,,,,,4.50a,,8.10a,,,,,
+293.3,Swan River,1,MB,C,ar 10.05p / lv 10.25p,ar 4.05p,,,,,ar 4.05a / lv 4.25a,,lv 7.30a,,,,,
+303.0,Bowsman,0,MB,C,10.51p,,,,,,3.40a,,,,,,,
+314.7,Birch River,0,MB,C,11.16p,,,,,,3.16a,,,,,,,
+324.2,Novra,0,MB,C,11.39p,,,,,,f2.55a,,,,,,,
+343.7,Baden,0,MB,C,12.34a,,,,,,f1.59a,,,,,,,
+360.0,National Mills,0,MB,C,1.06a,,,,,,1.21a,,,,,,,
+363.2,Westgate,0,MB,C,1.14a,,,,,,f1.14a,,,,,,,
+394.3,Hudson Bay Jn.,1,SK,C/M,ar 2.40a / lv 3.15a,,lv 1.15a,,lv 6.10a,,ar 10.20p / lv 12.01a,,,,ar 6.35a,,,
+453.5,Crooked River,1,SK,M,5.35a,,ar 5.35a,lv 5.35a,,,7.46p,ar 7.46p,,,2.15a,lv 5.35a,,
+467.1,Tisdale,1,SK,M,6.07a,,,6.07a,,,7.13p,7.13p,,,1.46a,6.07a,,
+472.7,Valparaiso,0,SK,M,6.18a,,,6.18a,,,6.55p,6.55p,,,1.30a,6.18a,,
+479.4,Star City,0,SK,M,6.32a,,,6.32a,,,6.41p,6.41p,,,1.16a,6.32a,,
+493.0,Melfort,1,SK,M,7.20a,,,7.20a,ar 11.40a,lv 4.20p,6.15p,6.15p,,,12.50a,7.20a,,
+501.3,Beatty,0,SK,M,7.37a,,,7.37a,,,5.33p,5.33p,,,12.30a,7.37a,,
+511.7,Kinistino,0,SK,M,7.59a,,,7.59a,,,5.10p,5.10p,,,12.07a,7.59a,,
+517.8,Weldon,0,SK,M,8.12a,,,8.12a,,,4.57p,4.57p,,,11.54p,8.12a,,
+522.7,Brancepeth,0,SK,M,8.23a,,,8.23a,,,4.46p,4.46p,,,11.43p,8.23a,,
+529.9,Birch Hills,0,SK,M,8.38a,,,8.38a,,,4.26p,4.26p,,,11.23p,8.38a,,
+555.4,Prince Albert,1,SK,M,ar 9.35a,,,ar 9.35a,,ar 7.05p,lv 3.35p,lv 3.35p,,ar 4.05p,lv 10.30p,ar 9.35a,lv 12.45p,ar 3.05p
+584.1,Shellbrook,1,SK,M,,,,,,,,,,2.56p,,,1.40p,2.00p
+591.3,Parkside,0,SK,M,,,,,,,,,,2.37p,,,1.55p,1.40p
+605.1,Leask,0,SK,M,,,,,,,,,,2.07p,,,2.30p,1.09p
+612.1,Marcelin,0,SK,M,,,,,,,,,,1.52p,,,2.45p,12.53p
+619.8,Blaine Lake,1,SK,M,,,,,,,,,,1.35p,,,3.05p,12.35p
+629.3,Krydor,0,SK,M,,,,,,,,,,1.12p,,,3.30p,11.57a
+642.3,Hafford,0,SK,M,,,,,,,,,,12.40p,,,4.05p,11.25a
+651.1,Speers,1,SK,M,,,,,,,,,,12.19p,,,4.30p,11.04a
+657.8,Richard,0,SK,M,,,,,,,,,,12.01p,,,4.45p,10.46a
+664.3,Lilac,0,SK,M,,,,,,,,,,11.47a,,,5.00p,10.32a
+672.2,Denholm,1,SK,M,,,,,,,,,,11.31a,,,5.20p,10.16a
+679.7,Brada,0,SK,M,,,,,,,,,,f11.13a,,,f5.35p,f9.58a
+686.6,North Battleford,1,SK,M,,,,,,,,,,lv 11.00a,,,ar 5.45p,lv 9.45a

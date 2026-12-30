@@ -24,6 +24,8 @@ F += N.cut('Albany Union Station', 'cofg', (-84.1499, 31.583), (-84.152424, 31.5
 F += link('Grimes - Abbeville', to((-85.443727, 31.306301), 'A60'), (-85.3422, 31.3512), (-85.3377, 31.4216), (-85.2505, 31.5716), est=True) + link('Havelock - Cherry Point', to((-76.9013, 34.8791), 'N101'), (-76.8920, 34.9030), est=True, own='aec')
 F += link('Drifton', S['F64'][0], to(S['F64'][0], 'A137')) + link('Drifton', to(S['F64'][0], 'A137'), S['A77'][0])
 F += link('Cordele, the Albany & Northern', S['G282'][-1], to(S['G282'][-1], 'A184'), own='aln')
+_c = next(f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'nc', 'nc.geojson')))['features'] if f['properties']['name'].endswith('#181')); _t = min((to(_c[0], k) for k in ('T80', 'T81')), key=lambda q: N.D(q, _c[0])); print('Chattanooga', round(N.D(_t, _c[0])), 'm')
+F += link('Chattanooga Union Station (Brendan, 29 Dec 2026)', _t, *_c, (-85.31054, 35.045015), own='nc')
 for _a, _i, _b in (('E23', 0, 'E4'), ('E23', -1, 'E6'), ('E7', 0, 'E4'), ('E7', -1, 'E6'), ('E23', 0, 'E6'), ('E23', -1, 'E4'), ('E7', 0, 'E6'), ('E7', -1, 'E4')):      # the Florida East Coast's junctions: East Palatka, Bunnell, Tocoi Junction, Moultrie Junction
     _p = S[_a][_i]; _q = to(_p, _b); _d = N.D(_p, _q)
     print(_a, _i, _b, round(_d, 1))
